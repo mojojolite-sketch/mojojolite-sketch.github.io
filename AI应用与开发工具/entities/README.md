@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 29 | 34 | 22 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 53 | 120 | 34 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 55 | 125 | 35 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 8 | 4 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 23 | 15 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 24 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -33,6 +33,7 @@
 | Google | [Official Site](https://one.google.com/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://support.google.com/) | [查看档案](companies/Google.md) |
 | IDEA研究院 (International Digital Economy Academy) | [arXiv](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) | [查看档案](people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) |
+| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [查看档案](companies/moonbitlang.md) |
@@ -45,6 +46,7 @@
 | Stably AI (Orca) | [Official Site](https://orca.dev/) | [查看档案](companies/Stably%20AI%20%28Orca%29.md) |
 | Surrogate Models | [Official Website](https://surrogatemodels.com/) | [查看档案](companies/Surrogate%20Models.md) |
 | Team Beef Studios | [Official Site](https://www.teambeefvr.com/) | [查看档案](companies/Team%20Beef%20Studios.md) |
+| WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [查看档案](companies/WhipScribe.md) |
 | Zixuan Wu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) | [查看档案](people/Zixuan%20Wu.md) |
 | 视启未来 (Visincept) | [Official Site](https://visincept.com/) | [查看档案](companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) |
 
@@ -102,7 +104,7 @@
 | Broccoli | [FinanceWire / Webdisclosure（分发）](https://broccoli.com/)、[Official Site](https://www.broccoli.com/) | [Broccoli Raises \$52M Led by Khosla Ventures t…](https://www.webdisclosure.com/press-release/broccoli-raises-52m-led-by-khosla-ventures-to-help-home-services-businesses-book-more-jobs-and-keep-customers-So2mNmsdWQy) +1 | 1 | 2 | 3 | • 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披… | [查看档案](companies/Broccoli.md) |
 | Chroma | [Official Site](https://www.trychroma.com/) | [Context Rot: How Increasing Input Tokens Impa…](https://www.trychroma.com/research/context-rot) | 1 | 1 | 2 | Chroma 官网主入口 | [查看档案](companies/Chroma.md) |
 | Cloudflare | [Official Site](https://www.cloudflare.com/) | [Pricing · Cloudflare R2 docs](https://developers.cloudflare.com/r2/pricing/) +1 | 2 | 2 | 13 | 全球边缘网络与 Serverless 执行云平台，旗下 Cloudflare R2 主打 \$0.015/GB/月零出口费对象存储。 | [查看档案](companies/Cloudflare.md) |
-| Cognition | [Official Site](https://cognition.com/) | [Do it all with Devin: Announcing our Series E](https://cognition.com/blog/series-e) +16 | 3 | 17 | 6 | Cognition 官网主入口 | [查看档案](companies/Cognition.md) |
+| Cognition | [Official Site](https://cognition.com/) | [Do it all with Devin: Announcing our Series E](https://cognition.com/blog/series-e) +19 | 4 | 20 | 8 | Cognition AI 官方技术博客与产品主站 | [查看档案](companies/Cognition.md) |
 | Cognizant | [Official Site](https://www.cognizant.com/) | [Cognizant and Cognition put autonomous AI eng…](https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving) | 1 | 1 | 3 | IT 服务集成商，与 Cognition 合作培训超 3,000 名员工并主导 Odyssey Logistics 交付 | [查看档案](companies/Cognizant.md) |
 | Conductor (Melty Labs) | [Official Site](https://conductor.build/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | AI 编程多 Agent 并行编排客户端开发商（YC S24），2026年3月完成 Spark 与 Matrix 领投的 2,200 万美元… | [查看档案](companies/Conductor%20%28Melty%20Labs%29.md) |
 | Cursor (Anysphere) | [Official Site](https://www.cursor.com/)、[GitHub](https://github.com/cursor)、[Official Site](https://cursor.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 3 | 3 | 9 | 头部 AI 原生代码编辑器与云端后台 Agent 平台（Background Agents 基于独立远程虚拟机沙盒并行执行分支任务），202… | [查看档案](companies/Cursor%20%28Anysphere%29.md) |
@@ -116,6 +118,7 @@
 | Google | [Official Site](https://one.google.com/)、[Official Site](https://support.google.com/)、[Official Site](https://developers.google.com/)、[Official Site](https://aistudio.google.com/)、[Official Site](https://antigravity.google/)、[Official Site](https://developers.googleblog.com/)、[GitHub](https://github.com/googlecolab)、[GitHub](https://github.com/googleworkspace) | [Google AI plans with cloud storage](https://one.google.com/about/google-ai-plans/) +10 | 1 | 11 | 2 | Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发… | [查看档案](companies/Google.md) |
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
 | Hex | [机构官网](https://hex.tech/) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) +1 | 1 | 2 | 2 | • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，… | [查看档案](companies/Hex.md) |
+| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | 发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breakin… | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [AI-Native Software Companies Lead on Growth, …](https://www.prnewswire.com/news-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-followed-302939303.html) | 1 | 1 | 3 | KeyCorp 旗下企业及投资银行部门，连续 17 年发布年度软件基准调研。 | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | Mercor | [Hugging Face](https://huggingface.co/mercor) | [APEX-Agents: AI Productivity Index for Agents…](https://arxiv.org/abs/2601.14242) +1 | 1 | 2 | 6 | Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 11 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
@@ -143,6 +146,7 @@
 | Tigris Data | [Official Site](https://www.tigrisdata.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +5 | 2 | 6 | 12 | 前 Uber 存储基础设施核心团队创立的全球分布式、零出口费、S3 兼容 AI 对象存储平台。 | [查看档案](companies/Tigris%20Data.md) |
 | Together AI | [Official Site](https://www.together.ai/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 头部开源大模型推理与训练云平台，2024年12月全资收购 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照… | [查看档案](companies/Together%20AI.md) |
 | Vercel | [Official Site](https://vercel.com/) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) +5 | 1 | 6 | 4 | Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。 | [查看档案](companies/Vercel.md) |
+| WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [Scott Wu: Invest Like the Best Ep. 502 Full T…](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the) | 1 | 1 | 2 | 非原始版权方，仅作第 502 期完整逐字稿文本取证入口 | [查看档案](companies/WhipScribe.md) |
 | Xometry | [Official Website](https://www.xometry.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | 1 | 1 | 1 | Xometry 官网主体入口 | [查看档案](companies/Xometry.md) |
 | 视启未来 (Visincept) | [Official Site](https://visincept.com/) | [EgoTwin: High-Quality Ego 3D Hand Alignment E…](https://visincept.com/en/engine/egotwin) | 1 | 1 | 3 | IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。 | [查看档案](companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) |
 
@@ -170,6 +174,7 @@
 | AIPressRoom | [News Media](https://aipressroom.com/) | [Arda Industries Lands \$232M to Automate US Ma…](https://aipressroom.com/arda-industries-232m-manufacturing-ai/) | 1 | 1 | 3 | 跟踪 AI 工业自动化与大额融资交易的新闻站点。 | [查看档案](labs/AIPressRoom.md) |
 | Business Insider | [News Media](https://www.businessinsider.com/) | [Shopify CEO Says Jensen Huang's Ouster Looked…](https://www.businessinsider.com/shopify-ceo-says-jensen-huangs-ouster-looked-choreographed-2026-11) | 1 | 1 | 2 | 美国商业科技媒体，提供 David Senra Ep. 57 逐字原话新闻报道 | [查看档案](labs/Business%20Insider.md) |
 | CNBC | [CNBC Press Room](https://pressroom.versantmedia.com/cnbc/press-releases) | [CNBC Exclusive: Transcript: Prometheus Co-Fou…](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik) | 1 | 1 | 3 | • CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。 | [查看档案](labs/CNBC.md) |
+| Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | Colossus 音频研究矩阵（含 Invest Like the Best 等长访谈节目） | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Crunchbase News | [News Media](https://news.crunchbase.com/) | [A Startup General Counsel Knew What Corporate…](https://news.crunchbase.com/venture/nontech-startup-general-counsel-built-legal-tech-gc-ai-ziniti/) | 1 | 1 | 2 | 美国创投媒体 Crunchbase News 官方报道入口。 | [查看档案](labs/Crunchbase%20News.md) |
 | Delphi | [YouTube](https://www.youtube.com/@withdelphi) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) | 1 | 1 | 4 | • 海外AI访谈平台，推出数字分身与对话播客。 • 深度对谈全球顶尖科技创始人与工程师。 • 原视频发布频道，非受访者个人账号。 | [查看档案](labs/Delphi.md) |
 | Fortune | [Media Site](https://fortune.com/) | [Exclusive: Cognition launches Devin Bots to c…](https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/) | 1 | 1 | 3 | 刊载 Scott Wu 独家专访并引述花旗 CEO 2026-10-13 财报电话会原文 | [查看档案](labs/Fortune.md) |

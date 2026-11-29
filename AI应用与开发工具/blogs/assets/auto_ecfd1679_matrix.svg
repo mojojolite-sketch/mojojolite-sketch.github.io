@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="960" height="418" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="418" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI应用与开发工具</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Cognition (Devin / Devin Security) vs 基础模型原厂代…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">三、赛道横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Cognition (Devin / Devin Security)</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">开发界面重心</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">去本地终端化：云端异步沙盒 + 90 % 事件/API</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">自动触发 + Devin Desktop</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">安全与合规切入点</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">活体威胁模型 + 全库扫描 + 运行时监控 + 独立</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">VM 验证 PR（10-26 升级 + Corridor 并购）</text>
+  <line x1="50.0" y1="269" x2="303.3" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">模型供应链与议价</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">开源（Kimi K3 后训练 SWE-2.1）与多闭源前沿</text>
+  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">混用，靠算力油价机制控本</text>
+  <rect x="337.3" y="96" width="285.3" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">基础模型原厂代理 (Claude Code / OpenAI</text>
+  <text x="353.3" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">Co…</text>
+  <text x="353.3" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">开发界面重心</text>
+  <text x="353.3" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">CLI / 原生终端深度集成 + 云端并行沙盒延伸</text>
+  <line x1="353.3" y1="204" x2="606.7" y2="204" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="218.0" fill="#5A554C" font-size="11.2" font-weight="400">安全与合规切入点</text>
+  <text x="353.3" y="234.0" fill="#2E322F" font-size="11.8" font-weight="400">依赖前沿基座自身网络能力（如 Claude Mythos</text>
+  <text x="353.3" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">），偏向模型层暴露检测</text>
+  <line x1="353.3" y1="272" x2="606.7" y2="272" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="286.0" fill="#5A554C" font-size="11.2" font-weight="400">模型供应链与议价</text>
+  <text x="353.3" y="302.0" fill="#2E322F" font-size="11.8" font-weight="400">独占第一方前沿推理边际成本与算力池，向上整</text>
+  <text x="353.3" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">合威胁中立执行层</text>
+  <rect x="640.7" y="96" width="285.3" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">本地多代理与 IDE 阵营 (Cursor /</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">Windsurf…</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">开发界面重心</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">本地编辑器 + Git Worktree 并行视图为主，正</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">补齐后台云代理</text>
+  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">安全与合规切入点</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">偏重本地代码辅助与扩展生态安全（10-29 曾曝</text>
+  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">Cursor 扩展供应链事件）</text>
+  <line x1="656.7" y1="288" x2="910.0" y2="288" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="302.0" fill="#5A554C" font-size="11.2" font-weight="400">模型供应链与议价</text>
+  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">并入 SpaceX/xAI 算力体系或外采多模型 API</text>
+  <text x="34.0" y="382.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍 原文表格自动编译</text>
+</svg>
