@@ -4486,6 +4486,7 @@ renderArchive();
   const paneTopics = document.getElementById('pane-topics');
   const paneNet = document.getElementById('pane-network');
   const paneStack = document.getElementById('pane-stack');
+  const paneFocus = secEl.querySelector('#sec-focus');
   let networkBuilt = false;
   let stackBuilt = false;
 
@@ -4496,11 +4497,8 @@ renderArchive();
   const SLOT_COLORS = ['#22543d', '#8f4310', '#2c5268'];
 
   const stackState = {
-    subView: 'coupling', // 'coupling' | 'consensus'
     couplingBasis: 'auto', // 'auto' | 'entity' | 'blog'
     couplingSort: 'cluster', // 'cluster' | 'layer'
-    consensusSort: 'layer', // 'layer' | 'entropy' | 'count'
-    consensusBasis: 'entity', // 'entity' | 'claim'
     lockedEntityKey: null,
     lockedLayerId: null,
     lockedClusterKey: null,
@@ -4509,9 +4507,9 @@ renderArchive();
     lockedArchetypeId: null,
   };
 
-  function shortPatLabel(label) {
+  function shortPatLabel(label, maxLen = 8) {
     const s = String(label || '').replace(/（.*?）|(.*?)/g, '').trim();
-    return s.length > 10 ? s.slice(0, 10) + '…' : s;
+    return s.length > maxLen ? s.slice(0, maxLen) + '…' : s;
   }
   function shortLayerLabel(label) {
     const s = String(label || '').trim();
@@ -4710,7 +4708,10 @@ renderArchive();
           groups[gj] = null;
           g2.forEach(x => groupOf.set(x, gi));
         }
-        const finalGroups = groups.filter(Boolean).sort((a, b) => (b.length - a.length) || (a[0] - b[0]));
+        const finalGroups = groups
+          .filter(Boolean)
+          .map(g => g.slice().sort((a, b) => (nodes[a].layerIdx - nodes[b].layerIdx) || (nodes[b].pattern.count - nodes[a].pattern.count) || (a - b)))
+          .sort((a, b) => (b.length - a.length) || (nodes[a[0]].layerIdx - nodes[b[0]].layerIdx) || (a[0] - b[0]));
         perm = [];
         for (const g of finalGroups) {
           const start = perm.length;
@@ -4729,7 +4730,8 @@ renderArchive();
               .filter(([, cnt]) => cnt >= 2)
               .sort((a, b) => b[1] - a[1])
               .map(([uid, cnt]) => ({ unit: multiUnits[uid], hitCount: cnt }));
-            clusters.push({ id: cid, start, end: perm.length - 1, indices: g, coreUnits });
+            const layerSpan = new Set(g.map(ni => nodes[ni].layer.id)).size;
+            clusters.push({ id: cid, start, end: perm.length - 1, indices: g, coreUnits, layerSpan });
           }
         }
       }
@@ -4762,9 +4764,11 @@ renderArchive();
   }
 
   function updateStackTopPills() {
-    document.querySelectorAll('#stack-subtabs [data-sview]').forEach(btn => {
-      const on = btn.getAttribute('data-sview') === stackState.subView;
-      btn.classList.toggle('active', on);
+    document.querySelectorAll('#stack-coupling-controls [data-sc-basis]').forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('data-sc-basis') === stackState.couplingBasis);
+    });
+    document.querySelectorAll('#stack-coupling-controls [data-sc-sort]').forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('data-sc-sort') === stackState.couplingSort);
     });
     document.querySelectorAll('#stack-entity-pills .pill-btn').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-sentity') === stackState.lockedEntityKey);
@@ -4802,32 +4806,19 @@ renderArchive();
     }
 
     const ctrlHtml = `
-      <div class="stack-ctrl-bar">
-        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-          <div class="stack-seg-group" aria-label="统计口径">
-            <button type="button" class="stack-seg-btn${stackState.couplingBasis === 'auto' ? ' active' : ''}" data-sc-basis="auto">自动口径</button>
-            <button type="button" class="stack-seg-btn${stackState.couplingBasis === 'entity' ? ' active' : ''}" data-sc-basis="entity">主体共现</button>
-            <button type="button" class="stack-seg-btn${stackState.couplingBasis === 'blog' ? ' active' : ''}" data-sc-basis="blog">文献共现</button>
-          </div>
-          <div class="stack-seg-group" aria-label="矩阵排序">
-            <button type="button" class="stack-seg-btn${stackState.couplingSort === 'cluster' ? ' active' : ''}" data-sc-sort="cluster">流派聚类</button>
-            <button type="button" class="stack-seg-btn${stackState.couplingSort === 'layer' ? ' active' : ''}" data-sc-sort="layer">工程层序</button>
-          </div>
-        </div>
-        <span class="muted" style="font-size:11.5px;font-family:var(--font-mono);">${useBasis === 'blog' ? '口径：文献同现' : '口径：实体跨层共现'} · ${stats.multiCount} 多层样本</span>
-      </div>
       ${autoDegraded ? `<div class="stack-basis-note">当前赛道以单层专精为主（实体跨层两两共现 ≥2 的组合数为 ${entPairs}），已自动切至「文献共现」；同一篇文献并置讨论两条路线，不等价于同一家公司同时采用。</div>` : ''}
       <div class="stack-layer-key" aria-label="工程层色点索引">
         <span style="color:var(--faint);">层色标：</span>
         ${stackModel.layers.map(L => `<button type="button" class="stack-layer-btn${stackState.lockedLayerId === L.id ? ' is-active' : ''}" data-sc-layer="${escHtml(L.id)}"><span class="stack-dot" style="background:${L.color};"></span>${escHtml(L.code)} ${escHtml(shortLayerLabel(L.label))}</button>`).join('')}
+        <span class="muted" style="margin-left:auto;font-size:11px;font-family:var(--font-mono);">${useBasis === 'blog' ? '口径：文献同现' : '口径：实体跨层共现'} · ${stats.multiCount} 多层样本</span>
       </div>
     `;
 
     if (isMobile) {
       const mobileClusters = clusters.map(cl => {
-        const names = cl.indices.map(ni => `[${stackModel.nodes[ni].layer.code}] ${shortPatLabel(stackModel.nodes[ni].pattern.patternLabel)}`).join(' + ');
+        const names = cl.indices.map(ni => `[${stackModel.nodes[ni].layer.code}] ${shortPatLabel(stackModel.nodes[ni].pattern.patternLabel, 9)}`).join(' + ');
         return `<div class="stack-cluster-card" data-sc-arch="${escHtml(cl.id)}">
-          <div style="display:flex;justify-content:space-between;font-size:12px;"><span>流派 ${escHtml(cl.id)}（${cl.indices.length} 条路线）</span><span style="font-family:var(--font-mono);color:var(--accent);">${cl.coreUnits.length} 核心${useBasis === 'blog' ? '文献' : '主体'}</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;"><span>流派 ${escHtml(cl.id)}（${cl.indices.length} 条 · 跨 ${cl.layerSpan} 层）</span><span style="font-family:var(--font-mono);color:var(--accent);">${cl.coreUnits.length} 核心${useBasis === 'blog' ? '文献' : '主体'}</span></div>
           <div style="font-size:11.5px;color:var(--muted);margin-top:3px;">${escHtml(names)}</div>
         </div>`;
       }).join('');
@@ -4835,7 +4826,7 @@ renderArchive();
         const ndA = stackModel.nodes[pr.i];
         const ndB = stackModel.nodes[pr.j];
         return `<div class="stack-pair-card" data-sc-pair="${pr.i}::${pr.j}">
-          <div>${escHtml(ndA.layer.code)} ${escHtml(shortPatLabel(ndA.pattern.patternLabel))} ↔ ${escHtml(ndB.layer.code)} ${escHtml(shortPatLabel(ndB.pattern.patternLabel))}</div>
+          <div>${escHtml(ndA.layer.code)} ${escHtml(shortPatLabel(ndA.pattern.patternLabel, 9))} ↔ ${escHtml(ndB.layer.code)} ${escHtml(shortPatLabel(ndB.pattern.patternLabel, 9))}</div>
           <div style="font-size:11px;font-family:var(--font-mono);color:var(--accent);margin-top:2px;">${pr.co} ${unitWord} · φ=${(pr.phi >= 0 ? '+' : '') + pr.phi.toFixed(2)} · 选前→后 ${pr.condAB}%</div>
         </div>`;
       }).join('');
@@ -4843,7 +4834,7 @@ renderArchive();
         const ndA = stackModel.nodes[pr.i];
         const ndB = stackModel.nodes[pr.j];
         return `<div class="stack-pair-card is-gap" data-sc-pair="${pr.i}::${pr.j}">
-          <div>${escHtml(ndA.layer.code)} ${escHtml(shortPatLabel(ndA.pattern.patternLabel))} (${pr.fa}) × ${escHtml(ndB.layer.code)} ${escHtml(shortPatLabel(ndB.pattern.patternLabel))} (${pr.fb})</div>
+          <div>${escHtml(ndA.layer.code)} ${escHtml(shortPatLabel(ndA.pattern.patternLabel, 9))} (${pr.fa}) × ${escHtml(ndB.layer.code)} ${escHtml(shortPatLabel(ndB.pattern.patternLabel, 9))} (${pr.fb})</div>
           <div style="font-size:11px;color:#8f4310;margin-top:2px;">各自常见但 0 共现（点选对照阵营）</div>
         </div>`;
       }).join('');
@@ -4853,15 +4844,14 @@ renderArchive();
     }
 
     const P = stackModel.nodes.length;
-    const labelW = 148;
-    const cellSize = Math.max(18, Math.min(22, Math.floor(356 / Math.max(1, P))));
-    const matW = P * cellSize;
-    const topH = 38;
+    const labelW = 192;
     const W = 680;
-    const H = topH + matW + 14;
-    const maxCo = Math.max(1, ...stats.pairs.map(p => p.co));
+    const cellSize = Math.max(22, Math.min(28, Math.floor((W - labelW - 20) / Math.max(1, P))));
+    const matW = P * cellSize;
+    const topH = 30;
+    const H = topH + matW + 10;
 
-    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="跨层路线耦合与自动流派矩阵">
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="跨层路线下三角耦合流派矩阵">
       <defs>
         <pattern id="sc-same-layer" width="5" height="5" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
           <rect width="5" height="5" fill="#f1efe8" />
@@ -4869,28 +4859,32 @@ renderArchive();
         </pattern>
       </defs>`;
 
-    // Hover crosshair layer placeholders
     svg += `<g id="sc-crosshairs" pointer-events="none"></g>`;
 
-    // Column header numbers & layer color dots (same sequence as rows)
+    // Column indices & layer dots tucked right above each diagonal cell
     perm.forEach((origIdx, colPos) => {
       const cx = labelW + colPos * cellSize + cellSize / 2;
+      const diagY = topH + colPos * cellSize;
       const nd = stackModel.nodes[origIdx];
-      svg += `<circle cx="${cx}" cy="${topH - 21}" r="3" fill="${nd.layer.color}" />
-        <text x="${cx}" y="${topH - 7}" font-size="9.5" font-family="var(--font-mono)" text-anchor="middle" fill="#4b524c">${String(colPos + 1).padStart(2, '0')}</text>`;
+      svg += `<circle cx="${cx}" cy="${diagY - 17}" r="3" fill="${nd.layer.color}" />
+        <text x="${cx}" y="${diagY - 5}" font-size="9.5" font-family="var(--font-mono)" text-anchor="middle" fill="#4b524c">${String(colPos + 1).padStart(2, '0')}</text>`;
     });
 
     perm.forEach((origI, rPos) => {
       const ndI = stackModel.nodes[origI];
       const ry = topH + rPos * cellSize;
       const isRowEntLit = traceHitIdx.has(origI);
-      svg += `<g class="sc-row-label" data-sc-pat="${escHtml(ndI.key)}" data-tip="${escHtml(ndI.layer.code + ' ' + ndI.layer.label + ' · ' + ndI.pattern.patternLabel + '：' + ndI.pattern.count + '条 / ' + ndI.pattern.entityCount + '主体')}" style="cursor:pointer;">
-        <text x="2" y="${ry + cellSize * 0.68}" font-size="9.5" font-family="var(--font-mono)" fill="#4b524c">${String(rPos + 1).padStart(2, '0')}</text>
-        <circle cx="22" cy="${ry + cellSize * 0.54}" r="3.2" fill="${ndI.layer.color}" />
-        <text x="29" y="${ry + cellSize * 0.68}" font-size="10.5" fill="${isRowEntLit ? '#a6462e' : '#171c19'}">${escHtml(shortPatLabel(ndI.pattern.patternLabel))}</text>
+      const tipRow = `[${ndI.layer.code}] ${ndI.layer.label} · ${ndI.pattern.patternLabel}（占本层 ${ndI.pattern.pct}%，共 ${ndI.pattern.count} 条 / ${ndI.pattern.entityCount} 主体）`;
+      svg += `<g class="sc-row-label" data-sc-row="${rPos}" data-sc-pat="${escHtml(ndI.key)}" data-tip="${escHtml(tipRow)}" style="cursor:pointer;transition:opacity 120ms ease;">
+        <rect class="sc-row-bg" x="0" y="${ry + 1}" width="${labelW - 4}" height="${cellSize - 2}" rx="2" fill="transparent" />
+        <text x="3" y="${ry + cellSize * 0.66}" font-size="9.5" font-family="var(--font-mono)" fill="#4b524c">${String(rPos + 1).padStart(2, '0')}</text>
+        <circle cx="23" cy="${ry + cellSize * 0.52}" r="3.2" fill="${ndI.layer.color}" />
+        <text x="31" y="${ry + cellSize * 0.66}" font-size="11" fill="${isRowEntLit ? '#a6462e' : '#171c19'}">${escHtml(shortPatLabel(ndI.pattern.patternLabel, 8))}</text>
+        <text x="${labelW - 9}" y="${ry + cellSize * 0.66}" font-size="10" font-family="var(--font-mono)" text-anchor="end" fill="#4b524c">${ndI.pattern.pct}%</text>
       </g>`;
 
       perm.forEach((origJ, cPos) => {
+        if (cPos > rPos) return; // Lower-triangular + diagonal only
         const cx = labelW + cPos * cellSize;
         const cell = stats.mat[origI][origJ];
         const ndJ = stackModel.nodes[origJ];
@@ -4898,41 +4892,68 @@ renderArchive();
         const isEntHighlight = traceHitIdx.has(origI) && traceHitIdx.has(origJ);
 
         if (cell.type === 'diag') {
-          svg += `<g class="sc-diag" data-sc-pat="${escHtml(ndI.key)}" data-sc-pos="${rPos}:${cPos}" data-tip="${escHtml('[' + ndI.layer.code + '] ' + ndI.pattern.patternLabel + '：共 ' + cell.count + ' 条切片 / ' + ndI.pattern.entityCount + ' 家主体 — 点击右侧看全量列表与强耦合拍档')}" style="cursor:pointer;">
-            <rect x="${cx}" y="${ry}" width="${cellSize}" height="${cellSize}" fill="#e9e5db" stroke="${isEntHighlight ? '#a6462e' : '#ccc6b8'}" stroke-width="${isEntHighlight ? 1.6 : 0.7}" />
-            <text x="${cx + cellSize / 2}" y="${ry + cellSize * 0.68}" font-size="9.5" font-family="var(--font-mono)" text-anchor="middle" fill="#171c19">${cell.count}</text>
+          svg += `<g class="sc-diag" data-sc-pat="${escHtml(ndI.key)}" data-sc-pos="${rPos}:${cPos}" data-tip="${escHtml('[' + ndI.layer.code + '] ' + ndI.pattern.patternLabel + '：共 ' + cell.count + ' 条切片（占该层 ' + ndI.pattern.pct + '% / ' + ndI.pattern.entityCount + ' 家主体）— 点击右侧看明细与强耦合拍档')}" style="cursor:pointer;">
+            <rect x="${cx}" y="${ry}" width="${cellSize}" height="${cellSize}" fill="#e9e5db" stroke="${isEntHighlight ? '#a6462e' : '#ccc6b8'}" stroke-width="${isEntHighlight ? 1.8 : 0.7}" />
+            <text x="${cx + cellSize / 2}" y="${ry + cellSize * 0.66}" font-size="10.5" font-family="var(--font-mono)" text-anchor="middle" fill="#171c19">${cell.count}</text>
           </g>`;
         } else if (cell.type === 'sameLayer') {
           const tip = `同属「${ndI.layer.label}」（同层两条路线不计入跨层耦合${cell.hedgeCo ? '；当前有 ' + cell.hedgeCo + ' 家主体在同层双押这两条' : ''}）`;
           svg += `<rect class="sc-same" data-sc-pos="${rPos}:${cPos}" data-tip="${escHtml(tip)}" x="${cx}" y="${ry}" width="${cellSize}" height="${cellSize}" fill="url(#sc-same-layer)" stroke="#e4dfd4" stroke-width="0.6" />`;
         } else {
           const isZeroGap = cell.co === 0 && cell.fa >= 4 && cell.fb >= 4;
-          const posOp = cell.phi > 0 ? Math.min(0.46, 0.08 + cell.phi * 0.6) : 0;
-          const bg = cell.phi > 0 ? `rgba(34, 84, 61, ${posOp.toFixed(2)})` : isZeroGap ? 'rgba(143, 67, 16, 0.09)' : '#faf9f5';
-          const sq = cell.co > 0 ? Math.max(4, Math.min(cellSize - 5, (Math.log(1 + cell.co) / Math.log(1 + maxCo)) * (cellSize - 6))) : 0;
+          const alpha = cell.co >= 2 ? Math.min(0.88, Math.max(0.22, 0.18 + Math.max(0, cell.phi) * 0.95)) : 0;
+          const bg = cell.co >= 2
+            ? `rgba(34, 84, 61, ${alpha.toFixed(2)})`
+            : isZeroGap ? 'rgba(143, 67, 16, 0.10)' : '#faf9f5';
+          const textCol = alpha >= 0.48 ? '#f8f7f2' : '#171c19';
           const tip = formatPairReadout(ndI, ndJ, cell, useBasis);
           svg += `<g class="sc-cell" data-sc-pair="${origI}::${origJ}" data-sc-pos="${rPos}:${cPos}" data-tip="${escHtml(tip)}" style="cursor:pointer;">
-            <rect x="${cx}" y="${ry}" width="${cellSize}" height="${cellSize}" fill="${bg}" stroke="${isPairLocked || isEntHighlight ? '#a6462e' : '#e4dfd4'}" stroke-width="${isPairLocked || isEntHighlight ? 1.8 : 0.6}" />
-            ${sq > 0 ? `<rect x="${(cx + (cellSize - sq) / 2).toFixed(1)}" y="${(ry + (cellSize - sq) / 2).toFixed(1)}" width="${sq.toFixed(1)}" height="${sq.toFixed(1)}" fill="#22543d" rx="1" />` : ''}
-            ${isZeroGap ? `<text x="${cx + cellSize / 2}" y="${ry + cellSize * 0.66}" font-size="9.5" text-anchor="middle" fill="#8f4310">×</text>` : ''}
+            <rect x="${cx}" y="${ry}" width="${cellSize}" height="${cellSize}" fill="${bg}" stroke="${isPairLocked || isEntHighlight ? '#a6462e' : '#e4dfd4'}" stroke-width="${isPairLocked || isEntHighlight ? 1.9 : 0.6}" />
+            ${cell.co >= 2 ? `<text x="${cx + cellSize / 2}" y="${ry + cellSize * 0.66}" font-size="11" font-family="var(--font-mono)" text-anchor="middle" fill="${textCol}">${cell.co}</text>` : ''}
+            ${cell.co === 1 ? `<circle cx="${cx + cellSize / 2}" cy="${ry + cellSize / 2}" r="2.6" fill="#9eb3a7" />` : ''}
+            ${isZeroGap ? `<text x="${cx + cellSize / 2}" y="${ry + cellSize * 0.66}" font-size="10.5" text-anchor="middle" fill="#8f4310">×</text>` : ''}
           </g>`;
         }
       });
     });
 
-    const rightRailX = labelW + matW + 10;
+    // Lower-triangular stepped cluster contour + snug corner tag in freed upper-right whitespace
     clusters.forEach(cl => {
-      const x = labelW + cl.start * cellSize;
-      const y = topH + cl.start * cellSize;
-      const sz = (cl.end - cl.start + 1) * cellSize;
+      const s = cl.start;
+      const e = cl.end;
+      const x0 = labelW + s * cellSize;
+      const y0 = topH + s * cellSize;
+      const yBot = topH + (e + 1) * cellSize;
+      let pts = [`${x0} ${y0}`];
+      for (let k = s; k <= e; k += 1) {
+        const xR = labelW + (k + 1) * cellSize;
+        const yT = topH + k * cellSize;
+        const yB = topH + (k + 1) * cellSize;
+        pts.push(`${xR} ${yT}`, `${xR} ${yB}`);
+      }
+      pts.push(`${x0} ${yBot}`);
       const isArchLocked = stackState.lockedArchetypeId === cl.id;
-      const cNames = cl.indices.slice(0, 2).map(ni => shortPatLabel(stackModel.nodes[ni].pattern.patternLabel).slice(0, 4)).join('+');
-      svg += `<rect x="${x}" y="${y}" width="${sz}" height="${sz}" fill="none" stroke="${isArchLocked ? '#8f4310' : '#22543d'}" stroke-width="${isArchLocked ? 2 : 1.5}" pointer-events="none" />
-        <text x="${x + 3}" y="${topH - 29}" font-size="9.5" font-family="var(--font-mono)" fill="#22543d">${cl.id}</text>`;
-      if (rightRailX + 95 <= W) {
-        svg += `<g class="sc-arch-hit" data-sc-arch="${escHtml(cl.id)}" data-tip="${escHtml(cl.id + ' 自动聚类流派（含 ' + cl.indices.length + ' 条高协同跨层路线）— 点击看流派全栈档案')}" style="cursor:pointer;">
-          <path d="M ${rightRailX} ${y + 3} L ${rightRailX + 5} ${y + 3} L ${rightRailX + 5} ${y + sz - 3} L ${rightRailX} ${y + sz - 3}" fill="none" stroke="${isArchLocked ? '#8f4310' : '#22543d'}" stroke-width="1.3" />
-          <text x="${rightRailX + 9}" y="${y + sz / 2 + 3}" font-size="10" fill="${isArchLocked ? '#8f4310' : '#22543d'}">${cl.id}（${cl.indices.length}路线·${escHtml(cNames)}）</text>
+      const strokeCol = isArchLocked ? '#8f4310' : '#22543d';
+      svg += `<polygon points="${pts.join(' ')}" fill="none" stroke="${strokeCol}" stroke-width="${isArchLocked ? 2 : 1.6}" pointer-events="none" />`;
+
+      const tagText = `${cl.id} · ${cl.indices.length}路线 · 跨${cl.layerSpan}层`;
+      // Tuck corner tag to the right of column (s+1) where diagonal header only occupies (s+1, s)
+      const xTry = labelW + (s + 2) * cellSize + 10;
+      const yRow = topH + s * cellSize + cellSize * 0.65;
+      if (xTry + 118 <= W) {
+        svg += `<g class="sc-arch-hit" data-sc-arch="${escHtml(cl.id)}" data-tip="${escHtml(cl.id + ' 自动聚类流派（含 ' + cl.indices.length + ' 条路线、跨 ' + cl.layerSpan + ' 个工程层）— 点击右侧看全栈档案')}" style="cursor:pointer;">
+          <line x1="${labelW + (s + 1) * cellSize + 2}" y1="${topH + s * cellSize + cellSize * 0.5}" x2="${xTry - 4}" y2="${topH + s * cellSize + cellSize * 0.5}" stroke="${strokeCol}" stroke-width="0.9" stroke-dasharray="2 2" />
+          <text x="${xTry}" y="${yRow}" font-size="10.5" font-family="var(--font-mono)" fill="${strokeCol}">${escHtml(tagText)}</text>
+        </g>`;
+      } else {
+        // Bottom cluster near right edge: place neatly 2 rows above cluster start in wide-open right half
+        const anchorRow = Math.max(0, s - 2);
+        const yFallback = topH + anchorRow * cellSize + cellSize * 0.65;
+        const cornerX = labelW + (s + 1) * cellSize;
+        const cornerY = topH + s * cellSize;
+        svg += `<g class="sc-arch-hit" data-sc-arch="${escHtml(cl.id)}" data-tip="${escHtml(cl.id + ' 自动聚类流派（含 ' + cl.indices.length + ' 条路线、跨 ' + cl.layerSpan + ' 个工程层）— 点击右侧看全栈档案')}" style="cursor:pointer;">
+          <line x1="${cornerX}" y1="${cornerY}" x2="${W - 118}" y2="${yFallback - 3}" stroke="${strokeCol}" stroke-width="0.9" stroke-dasharray="2 2" />
+          <text x="${W - 4}" y="${yFallback}" font-size="10.5" font-family="var(--font-mono)" text-anchor="end" fill="${strokeCol}">${escHtml(tagText)}</text>
         </g>`;
       }
     });
@@ -4940,8 +4961,8 @@ renderArchive();
 
     const bridges = stackModel.multiEntities.slice(0, 5);
     const defaultReadout = clusters.length
-      ? `行=工程路线（左侧色点分工程层），列与行完全同序。主对角绿框（${clusters.map(c => c.id).join('/')}）为算法自动聚出的跨层流派；把鼠标移到任意方格上会直接翻译成白话结论。`
-      : '行与列同序排列；绿方块表示同一主体（或同篇文献）跨越不同工程层同时采用的路线组合，悬停或点击任意方格看明细。';
+      ? `行与列同序（按 L1→L${stackModel.layers.length} 排列）；悬停任意格会同步加亮左右相交的两条路线并给出白话解读。`
+      : '下三角矩阵中，绿色数字格表示同一主体（或同篇文献）跨越不同工程层同时采用的次数；悬停或点击看明细。';
 
     stackCanvasEl.innerHTML = `
       ${ctrlHtml}
@@ -4950,11 +4971,12 @@ renderArchive();
         <span>${escHtml(defaultReadout)}</span>
       </div>
       <div class="stack-read-key" id="stack-read-key">
-        <span><span class="stack-swatch" style="background:#e9e5db;border-color:#ccc6b8;"></span>灰底数字=该路线总条数</span>
-        <span><span class="stack-swatch" style="background:#22543d;"></span>绿方越大底越深=同时采用越多且绑定越强(φ)</span>
-        <span><span class="stack-swatch" style="background:#f1efe8;"></span>斜纹灰=同一工程层(不计跨层)</span>
-        <span><span class="stack-swatch" style="background:rgba(143,67,16,0.12);border-color:#8f4310;"></span>赭色 ×=各自常见但从未同现</span>
-        <span><span class="stack-swatch" style="background:transparent;border:1.5px solid #22543d;"></span>绿框 C1/C2=自动聚出流派</span>
+        <span><span class="stack-swatch" style="background:#e9e5db;border-color:#ccc6b8;"></span>灰底数字=单路线总条数</span>
+        <span><span class="stack-swatch" style="background:#22543d;"></span>绿底数字=共现主体数(底色越深绑定φ越强)</span>
+        <span><span class="stack-swatch" style="background:#faf9f5;border-color:#9eb3a7;"></span>浅点=仅1家偶发</span>
+        <span><span class="stack-swatch" style="background:#f1efe8;"></span>斜纹灰=同层不计耦合</span>
+        <span><span class="stack-swatch" style="background:rgba(143,67,16,0.12);border-color:#8f4310;"></span>赭色 ×=各自常见但0共现</span>
+        <span><span class="stack-swatch" style="background:transparent;border:1.5px solid #22543d;"></span>绿框=自动流派(块内L1→L${stackModel.layers.length})</span>
       </div>
       ${bridges.length ? `<div class="stack-bridge-strip">
         <span>跨流派桥接主体：</span>
@@ -4962,24 +4984,10 @@ renderArchive();
       </div>` : ''}
     `;
 
-    bindCouplingDomEvents(ctx, { labelW, topH, cellSize, matW });
+    bindCouplingDomEvents(ctx, { labelW, topH, cellSize, matW, P });
   }
 
   function bindCouplingDomEvents(ctx, geom) {
-    stackCanvasEl.querySelectorAll('[data-sc-basis]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        stackState.couplingBasis = btn.getAttribute('data-sc-basis');
-        stackState.lockedPair = null;
-        stackState.lockedArchetypeId = null;
-        renderStackView();
-      });
-    });
-    stackCanvasEl.querySelectorAll('[data-sc-sort]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        stackState.couplingSort = btn.getAttribute('data-sc-sort');
-        renderStackView();
-      });
-    });
     stackCanvasEl.querySelectorAll('[data-sc-layer]').forEach(btn => {
       btn.addEventListener('click', () => {
         const lid = btn.getAttribute('data-sc-layer');
@@ -5020,18 +5028,33 @@ renderArchive();
     });
 
     const crossLayer = document.getElementById('sc-crosshairs');
+    const rowLabels = [...stackCanvasEl.querySelectorAll('.sc-row-label')];
     function showCrosshair(posStr) {
       if (!crossLayer || !geom || !posStr) return;
       const [r, c] = posStr.split(':').map(Number);
-      const y = geom.topH + r * geom.cellSize;
-      const x = geom.labelW + c * geom.cellSize;
+      const yRow = geom.topH + r * geom.cellSize;
+      const xCol = geom.labelW + c * geom.cellSize;
+      const rowBandW = (r + 1) * geom.cellSize;
+      const colBandH = (geom.P - c) * geom.cellSize;
       crossLayer.innerHTML = `
-        <rect x="${geom.labelW}" y="${y}" width="${geom.matW}" height="${geom.cellSize}" fill="rgba(250, 240, 200, 0.45)" />
-        <rect x="${x}" y="${geom.topH}" width="${geom.cellSize}" height="${geom.matW}" fill="rgba(250, 240, 200, 0.45)" />
+        <rect x="${geom.labelW}" y="${yRow}" width="${rowBandW}" height="${geom.cellSize}" fill="rgba(250, 240, 200, 0.55)" />
+        <rect x="${xCol}" y="${geom.topH + c * geom.cellSize}" width="${geom.cellSize}" height="${colBandH}" fill="rgba(250, 240, 200, 0.55)" />
       `;
+      rowLabels.forEach(rl => {
+        const idx = Number(rl.getAttribute('data-sc-row'));
+        const hit = idx === r || idx === c;
+        rl.style.opacity = hit ? '1' : '0.32';
+        const bg = rl.querySelector('.sc-row-bg');
+        if (bg) bg.setAttribute('fill', hit ? '#faf0c8' : 'transparent');
+      });
     }
     function hideCrosshair() {
       if (crossLayer) crossLayer.innerHTML = '';
+      rowLabels.forEach(rl => {
+        rl.style.opacity = '1';
+        const bg = rl.querySelector('.sc-row-bg');
+        if (bg) bg.setAttribute('fill', 'transparent');
+      });
     }
 
     stackCanvasEl.querySelectorAll('[data-sc-pos]').forEach(el => {
@@ -5048,198 +5071,6 @@ renderArchive();
         const [i, j] = el.getAttribute('data-sc-pair').split('::').map(Number);
         clearStackLocks();
         stackState.lockedPair = { i, j };
-        renderStackView();
-      });
-    });
-  }
-
-  function renderConsensusCanvas() {
-    const layers = stackModel.layers.slice();
-    if (stackState.consensusSort === 'entropy') layers.sort((a, b) => b.entropyEntity - a.entropyEntity);
-    else if (stackState.consensusSort === 'count') layers.sort((a, b) => b.count - a.count);
-
-    const traceEnt = stackState.lockedEntityKey ? stackModel.entities.find(e => e.entityKey === stackState.lockedEntityKey) : null;
-    const isMobile = window.innerWidth <= 680;
-    const ctrlHtml = `
-      <div class="stack-ctrl-bar">
-        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-          <div class="stack-seg-group">
-            <button type="button" class="stack-seg-btn${stackState.consensusSort === 'layer' ? ' active' : ''}" data-se-sort="layer">分层顺序</button>
-            <button type="button" class="stack-seg-btn${stackState.consensusSort === 'entropy' ? ' active' : ''}" data-se-sort="entropy">分歧熵↓</button>
-            <button type="button" class="stack-seg-btn${stackState.consensusSort === 'count' ? ' active' : ''}" data-se-sort="count">密度↓</button>
-          </div>
-          <div class="stack-seg-group">
-            <button type="button" class="stack-seg-btn${stackState.consensusBasis === 'entity' ? ' active' : ''}" data-se-basis="entity">独立主体</button>
-            <button type="button" class="stack-seg-btn${stackState.consensusBasis === 'claim' ? ' active' : ''}" data-se-basis="claim">切片条数</button>
-          </div>
-        </div>
-        <span class="muted" style="font-size:11.5px;font-family:var(--font-mono);">面积 = 层体量 × 路线份额 · 右栏为平滑分歧熵</span>
-      </div>
-    `;
-
-    if (isMobile) {
-      const cards = layers.map(L => `
-        <div class="stack-pair-card" data-se-layer="${escHtml(L.id)}">
-          <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
-            <span>${escHtml(L.code)} ${escHtml(shortLayerLabel(L.label))}</span>
-            <span style="font-family:var(--font-mono);font-size:11px;color:var(--muted);">H=${L.entropyEntity.toFixed(2)} · ${L.count}条</span>
-          </div>
-          <div style="display:flex;height:18px;border:1px solid var(--rule);overflow:hidden;margin-bottom:5px;">
-            ${L.patterns.map((p, idx) => `<div data-se-pat="${escHtml(L.id)}::${escHtml(p.patternId)}" style="width:${p.pct}%;background:${SLOT_COLORS[idx % 3]};color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;">${p.pct >= 14 ? p.pct + '%' : ''}</div>`).join('')}
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:4px;">
-            ${L.patterns.map((p, idx) => `<button type="button" class="pill-btn" data-se-pat="${escHtml(L.id)}::${escHtml(p.patternId)}" style="font-size:11px;padding:1px 6px;"><span class="stack-swatch" style="background:${SLOT_COLORS[idx % 3]};"></span>${escHtml(shortPatLabel(p.patternLabel))} ${p.pct}%</button>`).join('')}
-          </div>
-        </div>
-      `).join('');
-      stackCanvasEl.innerHTML = `${ctrlHtml}<div class="stack-mobile-cards">${cards}</div>`;
-      bindConsensusDomEvents();
-      return;
-    }
-
-    const W = 680;
-    const midX = 148;
-    const midW = 368;
-    const rightX = 528;
-    const rightW = W - rightX - 8;
-    const gap = 8;
-    const rawH = layers.map(L => Math.max(44, Math.sqrt(Math.max(1, L.count)) * 12));
-    const sumRawH = rawH.reduce((a, b) => a + b, 0);
-    const targetH = 380;
-    const heights = rawH.map(h => Math.max(44, Math.round((h / sumRawH) * targetH)));
-    const totalH = 26 + heights.reduce((a, b) => a + b, 0) + (layers.length - 1) * gap + 12;
-
-    let svg = `<svg viewBox="0 0 ${W} ${totalH}" role="img" aria-label="工程路线共识度与分歧熵谱图">
-      <defs>
-        <pattern id="se-low-n" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
-          <rect width="7" height="7" fill="transparent" />
-          <line x1="0" y1="0" x2="0" y2="7" stroke="#f8f7f2" stroke-opacity="0.45" stroke-width="1.6" />
-        </pattern>
-      </defs>
-      <text x="${midX}" y="14" font-size="10.5" fill="#4b524c">0%</text>
-      <text x="${midX + midW * 0.5}" y="14" font-size="10.5" text-anchor="middle" fill="#4b524c">50% 过半共识线</text>
-      <text x="${midX + midW}" y="14" font-size="10.5" text-anchor="end" fill="#4b524c">100%</text>
-      <text x="${rightX + rightW / 2}" y="14" font-size="10.5" text-anchor="middle" fill="#4b524c">收敛 ←0.5→ 分歧</text>
-      <line x1="${midX + midW * 0.5}" y1="20" x2="${midX + midW * 0.5}" y2="${totalH - 4}" stroke="#b6b1a4" stroke-dasharray="3 3" />
-      <line x1="${rightX + rightW * 0.5}" y1="20" x2="${rightX + rightW * 0.5}" y2="${totalH - 4}" stroke="#b6b1a4" stroke-width="1.2" />`;
-
-    let cy = 24;
-    const blockCenters = new Map();
-    layers.forEach((L, idx) => {
-      const h = heights[idx];
-      svg += `<g data-se-layer="${escHtml(L.id)}" data-tip="${escHtml(L.code + ' ' + L.label + '：' + L.count + '条 / ' + L.uniqueEntityCount + '主体，平滑分歧熵 H=' + L.entropyEntity.toFixed(2))}" style="cursor:pointer;">
-        <text x="2" y="${cy + 16}" font-size="11.5" fill="#171c19">${escHtml(L.seqCode)} ${escHtml(shortLayerLabel(L.label))}</text>
-        <text x="2" y="${cy + 31}" font-size="10" font-family="var(--font-mono)" fill="#4b524c">${L.count}条 · ${L.uniqueEntityCount}主体${L.count < 8 ? ' · n<8' : ''}</text>
-      </g>`;
-
-      const tot = stackState.consensusBasis === 'entity'
-        ? Math.max(1, L.patterns.reduce((s, p) => s + p.entityCount, 0))
-        : Math.max(1, L.count);
-      let bx = midX;
-      L.patterns.forEach((p, pi) => {
-        const val = stackState.consensusBasis === 'entity' ? p.entityCount : p.count;
-        const pct = Math.round((val / tot) * 100);
-        const bw = (val / tot) * midW;
-        const col = SLOT_COLORS[pi % 3];
-        const op = pi === 0 ? (pct >= 60 ? 0.9 : 0.74) : pi === 1 ? 0.78 : 0.66;
-        blockCenters.set(`${L.id}::${p.patternId}`, { cx: bx + bw / 2, cy: cy + h / 2 });
-        if (bw > 0.5) {
-          const charFit = Math.max(0, Math.floor((bw - 12) / 11));
-          const pName = shortPatLabel(p.patternLabel);
-          svg += `<g data-se-pat="${escHtml(L.id)}::${escHtml(p.patternId)}" data-tip="${escHtml(L.label + ' · ' + p.patternLabel + '：' + val + (stackState.consensusBasis === 'entity' ? '主体' : '条') + ' (' + pct + '%)')}" style="cursor:pointer;">
-            <rect x="${bx.toFixed(1)}" y="${cy}" width="${bw.toFixed(1)}" height="${h}" fill="${col}" fill-opacity="${op}" stroke="#f8f7f2" stroke-width="1" />
-            ${L.count < 8 ? `<rect x="${bx.toFixed(1)}" y="${cy}" width="${bw.toFixed(1)}" height="${h}" fill="url(#se-low-n)" />` : ''}
-            ${charFit >= 2 ? `<text x="${(bx + 6).toFixed(1)}" y="${cy + 16}" font-size="10.5" fill="#f8f7f2">${escHtml(pName.slice(0, charFit))}</text>` : ''}
-            ${bw >= 28 ? `<text x="${(bx + 6).toFixed(1)}" y="${cy + 31}" font-size="10" font-family="var(--font-mono)" fill="#f8f7f2">${pct}%</text>` : ''}
-          </g>`;
-        }
-        bx += bw;
-      });
-
-      const midE = rightX + rightW * 0.5;
-      const eClaimX = rightX + Math.min(1, Math.max(0, L.entropyClaim)) * rightW;
-      const eEntX = rightX + Math.min(1, Math.max(0, L.entropyEntity)) * rightW;
-      const barCol = L.entropyEntity < 0.5 ? '#295f48' : '#8f4310';
-      const barStart = Math.min(midE, eEntX);
-      const barLen = Math.max(2, Math.abs(eEntX - midE));
-      svg += `<g data-se-layer="${escHtml(L.id)}" data-tip="${escHtml('平滑熵 H_entity=' + L.entropyEntity.toFixed(2) + ' vs H_claim=' + L.entropyClaim.toFixed(2) + (L.hedging.length ? '；同层双押 ' + L.hedging.length + ' 家' : ''))}" style="cursor:pointer;">
-        <line x1="${rightX}" y1="${cy + h / 2 - 4}" x2="${rightX + rightW}" y2="${cy + h / 2 - 4}" stroke="#e6e1d6" stroke-width="1" />
-        <rect x="${barStart.toFixed(1)}" y="${cy + h / 2 - 8}" width="${barLen.toFixed(1)}" height="8" fill="${barCol}" fill-opacity="0.32" />
-        <line x1="${eClaimX.toFixed(1)}" y1="${cy + h / 2 - 4}" x2="${eEntX.toFixed(1)}" y2="${cy + h / 2 - 4}" stroke="#171c19" stroke-width="1.2" />
-        <circle cx="${eClaimX.toFixed(1)}" cy="${cy + h / 2 - 4}" r="3" fill="#171c19" />
-        <circle cx="${eEntX.toFixed(1)}" cy="${cy + h / 2 - 4}" r="4" fill="#f8f7f2" stroke="#8f4310" stroke-width="1.5" />
-        <text x="${rightX + 2}" y="${cy + h / 2 + 13}" font-size="9.5" font-family="var(--font-mono)" fill="#4b524c">H=${L.entropyEntity.toFixed(2)}${L.hedging.length ? ' · 双押' + L.hedging.length : ''}</text>
-      </g>`;
-      cy += h + gap;
-    });
-
-    if (traceEnt) {
-      const pts = [];
-      layers.forEach(L => {
-        const lp = traceEnt.layerPats.get(L.id);
-        if (!lp) return;
-        for (const pid of lp.keys()) {
-          const pt = blockCenters.get(`${L.id}::${pid}`);
-          if (pt) pts.push(pt);
-        }
-      });
-      for (let i = 0; i < pts.length - 1; i += 1) {
-        svg += `<line x1="${pts[i].cx}" y1="${pts[i].cy}" x2="${pts[i + 1].cx}" y2="${pts[i + 1].cy}" stroke="#171c19" stroke-width="2" stroke-dasharray="3 2" pointer-events="none" />`;
-      }
-      pts.forEach(pt => {
-        svg += `<circle cx="${pt.cx}" cy="${pt.cy}" r="5" fill="#faf0c8" stroke="#171c19" stroke-width="2" pointer-events="none" />`;
-      });
-    }
-    svg += `</svg>`;
-
-    stackCanvasEl.innerHTML = `
-      ${ctrlHtml}
-      <div class="stack-svg-stage">${svg}</div>
-      <div class="stack-hover-readout" id="stack-hover-readout">
-        <span>行高=资料体量权重；竖虚线=50%过半共识线；右栏 ●=切片熵 vs ○=主体熵（哑铃越长说明少数主体刷屏越显著）。</span>
-      </div>
-      <div class="stack-read-key">
-        <span><span class="stack-swatch" style="background:var(--accent);"></span>Rank1 主导路线</span>
-        <span><span class="stack-swatch" style="background:#8f4310;"></span>Rank2 次主导路线</span>
-        <span><span class="stack-swatch" style="background:#2c5268;"></span>Rank3 探索路线</span>
-        <span>斜纹=样本量 n&lt;8（谨慎下结论）</span>
-      </div>
-    `;
-    bindConsensusDomEvents();
-  }
-
-  function bindConsensusDomEvents() {
-    stackCanvasEl.querySelectorAll('[data-se-sort]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        stackState.consensusSort = btn.getAttribute('data-se-sort');
-        renderStackView();
-      });
-    });
-    stackCanvasEl.querySelectorAll('[data-se-basis]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        stackState.consensusBasis = btn.getAttribute('data-se-basis');
-        renderStackView();
-      });
-    });
-    stackCanvasEl.querySelectorAll('[data-se-pat]').forEach(el => {
-      el.addEventListener('mouseenter', () => {
-        const ro = document.getElementById('stack-hover-readout');
-        if (ro) ro.firstElementChild.textContent = el.getAttribute('data-tip') || '';
-      });
-      el.addEventListener('click', () => {
-        clearStackLocks();
-        stackState.lockedClusterKey = el.getAttribute('data-se-pat');
-        renderStackView();
-      });
-    });
-    stackCanvasEl.querySelectorAll('[data-se-layer]').forEach(el => {
-      el.addEventListener('mouseenter', () => {
-        const ro = document.getElementById('stack-hover-readout');
-        if (ro) ro.firstElementChild.textContent = el.getAttribute('data-tip') || '';
-      });
-      el.addEventListener('click', () => {
-        clearStackLocks();
-        stackState.lockedLayerId = el.getAttribute('data-se-layer');
         renderStackView();
       });
     });
@@ -5462,74 +5293,52 @@ renderArchive();
       }
     }
 
-    // Default overview drawer aligned with active subView
-    if (stackState.subView === 'coupling') {
-      const topPairs = stats.pairs.slice(0, 6);
-      const topGaps = stats.zeroGaps.slice(0, 4);
-      stackDrawerEl.innerHTML = `
-        <div class="drawer-head">
-          <div>
-            <h3 class="drawer-title">跨层耦合流派导读</h3>
-            <div class="drawer-sub">${stackModel.layers.length} 个工程层 · ${stackData.blogCount} 篇来源 · ${stackData.totalClaims} 条切片 · ${stats.multiCount} 跨层${useBasis === 'blog' ? '文献' : '主体'}</div>
-          </div>
+    // Default overview drawer for coupling matrix
+    const topPairs = stats.pairs.slice(0, 6);
+    const topGaps = stats.zeroGaps.slice(0, 4);
+    stackDrawerEl.innerHTML = `
+      <div class="drawer-head">
+        <div>
+          <h3 class="drawer-title">跨层耦合流派导读</h3>
+          <div class="drawer-sub">${stackModel.layers.length} 个工程层 · ${stackData.blogCount} 篇来源 · ${stackData.totalClaims} 条切片 · ${stats.multiCount} 跨层${useBasis === 'blog' ? '文献' : '主体'}</div>
         </div>
-        <div class="drawer-scroll">
-          <div class="stack-guide-box">
-            这张图回答「做上游 A 路线的团队，下游通常配套哪种 B 路线」。矩阵横纵坐标完全一样，交叉格里的绿方越大、底色越深，说明两者被同一个主体（或同篇文献）跨层配套的绑定越强；主对角线的绿框 C1/C2 是算法自动归纳出的全栈流派。
-          </div>
-          ${clusters.length ? `<div class="pnp-subhead">算法自动聚出的架构流派（${clusters.length} 个 · 点击看档案）</div>
-            ${clusters.map(cl => {
-              const routeList = cl.indices.map(ni => `[${stackModel.nodes[ni].layer.code}] ${shortPatLabel(stackModel.nodes[ni].pattern.patternLabel)}`).join(' + ');
-              const repNames = cl.coreUnits.slice(0, 3).map(cu => useBasis === 'blog' ? cu.unit.title.slice(0, 14) : cu.unit.entity).join('、');
-              return `<div class="stack-cluster-card" data-jump-arch="${escHtml(cl.id)}">
-                <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--ink);">
-                  <span>流派 ${escHtml(cl.id)}（包含 ${cl.indices.length} 条路线）</span>
-                  <span style="font-family:var(--font-mono);font-size:11px;color:var(--accent);">${cl.coreUnits.length} 核心${useBasis === 'blog' ? '文献' : '主体'} →</span>
-                </div>
-                <div class="muted" style="font-size:11.5px;margin-top:3px;">${escHtml(routeList)}</div>
-                ${repNames ? `<div style="font-size:11px;color:var(--ink-blue);margin-top:3px;">代表：${escHtml(repNames)}</div>` : ''}
-              </div>`;
-            }).join('')}` : '<div class="muted" style="font-size:12px;margin-bottom:8px;">当前样本未形成 ≥2 条跨层强正相关流派块，可直接点选下方最强共现路线对。</div>'}
-          ${topPairs.length ? `<div class="pnp-subhead">跨层强绑定组合 Top ${topPairs.length}（点击对读）</div>
-            ${topPairs.map(pr => {
-              const ndA = stackModel.nodes[pr.i];
-              const ndB = stackModel.nodes[pr.j];
-              return `<div class="stack-pair-card" data-jump-pair="${pr.i}::${pr.j}">
-                <div style="color:var(--ink);">[${escHtml(ndA.layer.code)}] ${escHtml(shortPatLabel(ndA.pattern.patternLabel))} ↔ [${escHtml(ndB.layer.code)}] ${escHtml(shortPatLabel(ndB.pattern.patternLabel))}</div>
-                <div style="font-size:11px;font-family:var(--font-mono);color:var(--accent);margin-top:2px;">${pr.co} ${unitWord}同时采用 · φ=${(pr.phi >= 0 ? '+' : '') + pr.phi.toFixed(2)} · 配套率 ${pr.condAB}% / ${pr.condBA}%</div>
-              </div>`;
-            }).join('')}` : ''}
-          ${topGaps.length ? `<div class="pnp-subhead">高边际零共现组合（各自热门但从未同现）</div>
-            ${topGaps.map(pr => {
-              const ndA = stackModel.nodes[pr.i];
-              const ndB = stackModel.nodes[pr.j];
-              return `<div class="stack-pair-card is-gap" data-jump-pair="${pr.i}::${pr.j}">
-                <div style="color:var(--ink);">[${escHtml(ndA.layer.code)}] ${escHtml(shortPatLabel(ndA.pattern.patternLabel))} (${pr.fa}) × [${escHtml(ndB.layer.code)}] ${escHtml(shortPatLabel(ndB.pattern.patternLabel))} (${pr.fb})</div>
-                <div style="font-size:11px;color:#8f4310;margin-top:2px;">0 共现 — 点击对照两侧各自阵营</div>
-              </div>`;
-            }).join('')}` : ''}
-        </div>`;
-    } else {
-      const sortedByEnt = stackModel.layers.slice().sort((a, b) => a.entropyEntity - b.entropyEntity);
-      const hedgingAll = stackModel.layers.flatMap(L => L.hedging.map(h => ({ ...h, layerCode: L.code, layerLabel: L.label })));
-      stackDrawerEl.innerHTML = `
-        <div class="drawer-head">
-          <div>
-            <h3 class="drawer-title">路线共识与分歧总览</h3>
-            <div class="drawer-sub">${stackModel.layers.length} 个工程层 · ${stackData.blogCount} 篇来源 · ${stackData.totalClaims} 条切片</div>
-          </div>
+      </div>
+      <div class="drawer-scroll">
+        <div class="stack-guide-box">
+          这张下三角矩阵只画了一半格子，每个绿格直接标出跨层共现数、底色越深绑定越强。算法先把强协同路线归进对角绿框流派，再按 L1→L${stackModel.layers.length} 由上到下排好，顺着看就是一套完整技术栈。
         </div>
-        <div class="drawer-scroll">
-          <div class="stack-guide-box">
-            中栏高度体现该工程层的讨论权重，竖虚线代表 50% 单路线过半门槛；右栏用 Jeffreys 平滑熵剔除小样本错觉，当 ●（切片熵）明显低于 ○（主体熵）时，说明少数高产玩家或长综述拉偏了单层占比。
-          </div>
-          <div class="pnp-subhead">从最收敛到最混战（点击层看详情）</div>
-          <div class="pnp-art-list">
-            ${sortedByEnt.map(L => `<div class="pnp-art-row"><div class="pnp-art-meta">${escHtml(L.seqCode)} · ${L.count}条/${L.uniqueEntityCount}主体 · H=${L.entropyEntity.toFixed(2)}${L.count < 8 ? ' (样本偏少)' : ''}</div><div class="pnp-art-ttl"><button type="button" class="pnp-row-btn" data-jump-layer="${escHtml(L.id)}">${escHtml(L.label)}</button></div></div>`).join('')}
-          </div>
-          ${hedgingAll.length ? `<div class="pnp-subhead">同层双轨对冲主体（同层 ≥2 路线 · ${hedgingAll.length} 处）</div><div class="pnp-edge-chips">${hedgingAll.slice(0, 12).map(h => `<button type="button" class="pnp-edge-chip" data-jump-entity="${escHtml(h.entityKey)}">${escHtml(h.entity)} @ ${escHtml(h.layerCode)} (${h.patternCount}线)</button>`).join('')}</div>` : ''}
-        </div>`;
-    }
+        ${clusters.length ? `<div class="pnp-subhead">算法自动聚出的架构流派（${clusters.length} 个 · 点击看档案）</div>
+          ${clusters.map(cl => {
+            const routeList = cl.indices.map(ni => `[${stackModel.nodes[ni].layer.code}] ${shortPatLabel(stackModel.nodes[ni].pattern.patternLabel, 10)}`).join(' → ');
+            const repNames = cl.coreUnits.slice(0, 3).map(cu => useBasis === 'blog' ? cu.unit.title.slice(0, 14) : cu.unit.entity).join('、');
+            return `<div class="stack-cluster-card" data-jump-arch="${escHtml(cl.id)}">
+              <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--ink);">
+                <span>流派 ${escHtml(cl.id)}（${cl.indices.length} 条路线 · 跨 ${cl.layerSpan} 层）</span>
+                <span style="font-family:var(--font-mono);font-size:11px;color:var(--accent);">${cl.coreUnits.length} 核心${useBasis === 'blog' ? '文献' : '主体'} →</span>
+              </div>
+              <div class="muted" style="font-size:11.5px;margin-top:3px;">${escHtml(routeList)}</div>
+              ${repNames ? `<div style="font-size:11px;color:var(--ink-blue);margin-top:3px;">代表：${escHtml(repNames)}</div>` : ''}
+            </div>`;
+          }).join('')}` : '<div class="muted" style="font-size:12px;margin-bottom:8px;">当前样本未形成 ≥2 条跨层强正相关流派块，可直接点选下方最强共现路线对。</div>'}
+        ${topPairs.length ? `<div class="pnp-subhead">跨层强绑定组合 Top ${topPairs.length}（点击对读）</div>
+          ${topPairs.map(pr => {
+            const ndA = stackModel.nodes[pr.i];
+            const ndB = stackModel.nodes[pr.j];
+            return `<div class="stack-pair-card" data-jump-pair="${pr.i}::${pr.j}">
+              <div style="color:var(--ink);">[${escHtml(ndA.layer.code)}] ${escHtml(shortPatLabel(ndA.pattern.patternLabel, 10))} ↔ [${escHtml(ndB.layer.code)}] ${escHtml(shortPatLabel(ndB.pattern.patternLabel, 10))}</div>
+              <div style="font-size:11px;font-family:var(--font-mono);color:var(--accent);margin-top:2px;">${pr.co} ${unitWord}同时采用 · φ=${(pr.phi >= 0 ? '+' : '') + pr.phi.toFixed(2)} · 配套率 ${pr.condAB}% / ${pr.condBA}%</div>
+            </div>`;
+          }).join('')}` : ''}
+        ${topGaps.length ? `<div class="pnp-subhead">高边际零共现组合（各自热门但从未同现）</div>
+          ${topGaps.map(pr => {
+            const ndA = stackModel.nodes[pr.i];
+            const ndB = stackModel.nodes[pr.j];
+            return `<div class="stack-pair-card is-gap" data-jump-pair="${pr.i}::${pr.j}">
+              <div style="color:var(--ink);">[${escHtml(ndA.layer.code)}] ${escHtml(shortPatLabel(ndA.pattern.patternLabel, 10))} (${pr.fa}) × [${escHtml(ndB.layer.code)}] ${escHtml(shortPatLabel(ndB.pattern.patternLabel, 10))} (${pr.fb})</div>
+              <div style="font-size:11px;color:#8f4310;margin-top:2px;">0 共现 — 点击对照两侧各自阵营</div>
+            </div>`;
+          }).join('')}` : ''}
+      </div>`;
     bindStackDrawerNav();
   }
 
@@ -5592,15 +5401,22 @@ renderArchive();
     if (!stackCanvasEl) return;
     updateStackTopPills();
     const ctx = getActiveCouplingContext();
-    if (stackState.subView === 'consensus') renderConsensusCanvas();
-    else renderCouplingCanvas(ctx);
+    renderCouplingCanvas(ctx);
     renderStackDrawer(ctx);
   }
 
-  document.querySelectorAll('#stack-subtabs [data-sview]').forEach(btn => {
+  document.querySelectorAll('#stack-coupling-controls [data-sc-basis]').forEach(btn => {
     btn.addEventListener('click', () => {
-      stackState.subView = btn.getAttribute('data-sview') || 'coupling';
-      clearStackLocks();
+      stackState.couplingBasis = btn.getAttribute('data-sc-basis') || 'auto';
+      stackState.lockedPair = null;
+      stackState.lockedArchetypeId = null;
+      renderStackView();
+    });
+  });
+
+  document.querySelectorAll('#stack-coupling-controls [data-sc-sort]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      stackState.couplingSort = btn.getAttribute('data-sc-sort') || 'cluster';
       renderStackView();
     });
   });
@@ -5636,25 +5452,33 @@ renderArchive();
     }
   });
 
+  function activateLandscapeTab(target) {
+    tabs.forEach(t => {
+      const on = t.getAttribute('data-ltab') === target;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (paneTopics) paneTopics.style.display = target === 'topics' ? 'block' : 'none';
+    if (paneNet) paneNet.style.display = target === 'network' ? 'block' : 'none';
+    if (paneStack) paneStack.style.display = target === 'stack' ? 'block' : 'none';
+    if (paneFocus) paneFocus.style.display = target === 'focus' ? 'block' : 'none';
+    if (target === 'network' && !networkBuilt) {
+      buildEntityNetwork();
+      networkBuilt = true;
+    }
+    if (target === 'stack' && !stackBuilt) {
+      renderStackView();
+      stackBuilt = true;
+    }
+    if (target === 'focus' && typeof window.__mountSectorLineageTree === 'function') {
+      window.__mountSectorLineageTree();
+    }
+  }
+  window.__activateLandscapeTab = activateLandscapeTab;
+
   tabs.forEach(tab => {
     tab.addEventListener('click', () => {
-      const target = tab.getAttribute('data-ltab');
-      tabs.forEach(t => {
-        const on = t === tab;
-        t.classList.toggle('active', on);
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-      });
-      if (paneTopics) paneTopics.style.display = target === 'topics' ? 'block' : 'none';
-      if (paneNet) paneNet.style.display = target === 'network' ? 'block' : 'none';
-      if (paneStack) paneStack.style.display = target === 'stack' ? 'block' : 'none';
-      if (target === 'network' && !networkBuilt) {
-        buildEntityNetwork();
-        networkBuilt = true;
-      }
-      if (target === 'stack' && !stackBuilt) {
-        renderStackView();
-        stackBuilt = true;
-      }
+      activateLandscapeTab(tab.getAttribute('data-ltab'));
     });
   });
   if (paneStack && paneStack.style.display !== 'none' && !stackBuilt) {
@@ -6386,8 +6210,9 @@ function handleHashDeepLink() {
       selectNode(target, true);
       document.getElementById('sec-map')?.scrollIntoView({ behavior: 'smooth' });
     }
-  } else if (h === '#ontology') {
+  } else if (h === '#ontology' || h === '#sec-focus') {
     if (readerDialog && readerDialog.open) readerDialog.close();
+    if (typeof window.__activateLandscapeTab === 'function') window.__activateLandscapeTab('focus');
     document.getElementById('sec-focus')?.scrollIntoView({ behavior: 'smooth' });
   } else if (h === '#entities' || h === '#blogs' || h === '#blogs-anchor' || h === '#charts' || h === '#sec-charts') {
     if (readerDialog && readerDialog.open) readerDialog.close();
@@ -6408,9 +6233,11 @@ window.addEventListener('popstate', handleHashDeepLink);
   function bootSectorLineageTree() {
     const host = document.getElementById('sector-lineage-tree-host');
     const dataEl = document.getElementById('sector-lineage-tree-data');
-    if (!host || !dataEl || !window.LineageTree) return;
+    if (!host || !dataEl || !window.LineageTree || host.dataset.mounted === '1') return;
+    if (host.offsetParent === null) return;
     let treeData = null;
     try { treeData = JSON.parse(dataEl.textContent); } catch (_) { return; }
+    host.dataset.mounted = '1';
     window.LineageTree.mount(host, treeData, {
       compactHeader: true,
       layout: 'horizontal',
@@ -6435,6 +6262,7 @@ window.addEventListener('popstate', handleHashDeepLink);
       },
     });
   }
+  window.__mountSectorLineageTree = bootSectorLineageTree;
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', bootSectorLineageTree);
   } else {
