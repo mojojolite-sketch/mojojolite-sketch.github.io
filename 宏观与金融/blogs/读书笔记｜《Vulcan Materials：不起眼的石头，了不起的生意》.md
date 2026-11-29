@@ -95,6 +95,5 @@ topic_confidence: 0.4894
 
 - `unavailable`：Colossus 官方节目页完整英文逐字稿受免费注册登录墙拦截，公开页面仅含简介与 13 段章节时间戳，本次以微信公众号「长发蒲公英」完整中译问答稿与公开元数据交叉锚定。 [线索](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/)
 - `not_disclosed`：Vulcan Materials 2025 Form 10-K 披露 425 个骨料运营地点与 16.6B 吨储量，但未按单个城市/MSA 细分披露地方市场 CR4 市占率及卡车/驳船/铁路精确运距占比（仅见于 Rob Hansen 访谈估算的 ~80% 卡车、~25% 驳船/铁路转运及 \$0.25/0.01/0.08-0.10 每吨英里成本口径）。 [线索](https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm)
-- `unverified_claim`：实体关系入库跳过 (Vulcan Materials Company --acquired--\> U.S. Concrete)：valid\_from 非法日期（需完整 YYYY-MM-DD）
 
 [返回赛道总览](../赛道总览.md#digest-d41cf256d715fb35) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)
