@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 深度揭秘量化巨头 G-Research：隐形亿万富豪、千人量化工厂与离岸交易帝国 | Financial Times · G-Research (Alastair LLP) · UK Companies House · The Guardian | 4 | 有来源缺口 | [查看导读](%E6%B7%B1%E5%BA%A6%E6%8F%AD%E7%A7%98%E9%87%8F%E5%8C%96%E5%B7%A8%E5%A4%B4%20G-Research%EF%BC%9A%E9%9A%90%E5%BD%A2%E4%BA%BF%E4%B8%87%E5%AF%8C%E8%B1%AA%E3%80%81%E5%8D%83%E4%BA%BA%E9%87%8F%E5%8C%96%E5%B7%A5%E5%8E%82%E4%B8%8E%E7%A6%BB%E5%B2%B8%E4%BA%A4%E6%98%93%E5%B8%9D%E5%9B%BD.md) |
 | 2026-11-23 | \$500M Data Center Debt Auction Fizzles, Leaving Du… | Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20) | 3 | 有来源缺口 | [查看导读](%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md) |
 | 2026-11-17 | 被杠杆干趴后，「AI股神」换了个赌法 | Situational Awareness LP · SEC Form 13F-HR | 1 | 有来源缺口 | [查看导读](%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md) |
 | 2026-11-16 | Duquesne Family Office LLC Q3 2026 Form 13F Holdin… | Duquesne Family Office | 3 | 有来源缺口 | [查看导读](Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md) |
