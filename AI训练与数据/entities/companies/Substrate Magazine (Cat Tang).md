@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Substack（Substrate Magazine (Cat Tang)）：[机构／作者主页](https://read.substratemag.com/) · 登记对象 `digest-publisher-581d0fdba285561f19e402ee` — 承载一手长篇文字实录与音频节目。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 创立背景与主理人：聚焦人工智能与底层硬科技的独立研究媒体及 Substack 出版物，主站位于 [read.substratemag.com](https://read.substratemag.com/)，同步运营 [YouTube 频道](https://www.youtube.com/@substratemag)。由科技作家兼研究者 Cat Tang（曾供稿于 Directionally，并曾在 AI 芯片公司 Etched 与工作流平台 Parabola 任职）创立并担任主理人。
+- 内容定位与商业模式：核心产出为围绕 AI 推理基础设施、开源模型商业化、持续学习、芯片供应链与机器人赛道的长篇人物对谈、行业特写与一手技术实录（如 2026-11-17 专访 Baseten 联合研发负责人 [Charlie O'Neill](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca)，另曾专访 Dylan Patel、Neil Movva 等），采取部分免费阅读加付费订阅墙模式。具体创刊年份、付费订阅体量及独立公司注册/融资情况公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Pi (Earendil Inc.)）：[机构／作者主页](https://pi.dev/) · 登记对象 `digest-publisher-fc13252fcf800545b4eccfc7` — Mario Zechner (badlogic) 主导的极简编码 Agent 工具链
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：Pi（官网 [pi.dev](https://pi.dev/)）是由奥地利开发者、libGDX 游戏框架作者 Mario Zechner（badlogic）创建的极简开源 AI 编程代理框架（MIT 协议）；2026 年 4 月起并入总部位于奥地利维也纳的 AI 软件公司 Earendil Inc.（由 Flask 作者 Armin Ronacher 与 Colin Hanna 联合创立），目前托管于 [earendil-works](https://github.com/earendil-works) 组织并由 Zechner 继续主导开发。
+- 核心产品与定位：奉行极简哲学与高可扩展性，核心仅内置短系统提示词与 read、write、edit、bash 四个基础工具，摒弃臃肿预设流而通过 TypeScript 扩展系统热重载自定义工具与工作流。其单体仓库涵盖多模型统一接口 pi-ai、代理循环 pi-agent-core、差量终端 UI pi-tui（支持 /tree 会话分支）及命令行 pi-coding-agent，2026 年发布 Pi 1.0 与 Pi Durable，并已被 Orca、T3 Code、Herdr 等上层编排器广泛集成。
+- 融资与商业化：开源部分永久免费，Earendil Inc. 融资轮次、估值与商业化营收公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》

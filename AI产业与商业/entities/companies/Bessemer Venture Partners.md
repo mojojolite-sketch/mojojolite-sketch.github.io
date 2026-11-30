@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - VC Official Site（Bessemer Venture Partners）：[机构／作者主页](https://www.bvp.com/) · 登记对象 `digest-publisher-0ddfee448ccbef3c2a4635cf` — 领投 Fal \\\$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与规模：[Bessemer Venture Partners](https://www.bvp.com/) 源起于 1911 年 Henry Phipps 家族投资办公室，风险投资部门于 1981 年独立分拆运营；总部设于美国旧金山，并在硅谷、纽约、波士顿、印度、以色列及英国设有办公室，管理资产规模（AUM）超 \$20B。
+- 投资定位与代表案例：主投云计算、企业级 SaaS、AI 基础设施、金融科技与医疗健康等早期及成长期项目，过往重点标的包括 ServiceTitan、Perplexity 与 Discord。
+- 近期核心动态：合伙人 Talia Goldberg（2019 年以 28 岁成为该机构史上最年轻合伙人）于 2026-11-03 代表机构领投生成式媒体推理云 [Fal \$1.3B F 轮融资](https://www.bvp.com/atlas/investing-in-fal-the-generative-media-company)（投后估值 \$16B）并加入董事会。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

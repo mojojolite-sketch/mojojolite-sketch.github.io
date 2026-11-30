@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Nicolas Dufour）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Dufour%2C+N) · 登记对象 `digest-publisher-d34e9219925b0461e91ec1f9` — • 生成模型与计算机视觉研究者（巴黎高科桥路学院 ENPC / Inria）。 • 针对本论文指出Recap-DataComp-1B依赖LLaVA看图生成好视角的关键前提约束。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术履历与机构隶属：法国计算机视觉与生成式模型研究者，2025 年底在巴黎高科桥路学校（ENPC, IMAGINE 实验室）及巴黎综合理工学院（École Polytechnique, VISTA 实验室）完成博士学位（导师为 David Picard 与 Vicky Kalogeiton，论文聚焦生成模型的可控性与效率），研究合作关联 Inria（含 Ockham 团队），并曾在开源 AI 实验室 Kyutai 与 UC Berkeley 从事研究/博士后工作，论文索引见 [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Dufour%2C+N)。
+- 研究贡献与学术观点：代表产出涵盖大规模视觉地理定位项目 *OpenStreetView-5m* 等视觉生成与定位研究；在针对 LeCun 与 Balestriero 论文（[arXiv:2610.39302](https://arxiv.org/abs/2610.39302)）的行业讨论中，指出 Recap-DataComp-1B 依赖 LLaVA 看图重标注构造正样本对的前提边界。其当前最新固定教职或全职机构归属公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Emerald Cloud Lab）：[机构／作者主页](https://www.emeraldcloudlab.com/) · 登记对象 `digest-publisher-c79ad134b460d0445f9d6605` — 远程云实验室先驱，开发SLL符号实验室语言接入200+台仪器；因重资产自建实验室高折旧与低满载率于2024年关闭南旧金山实验室，转向为药企输出Cloud Lab Operating System软件。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体与创立背景：Emerald Cloud Lab（ECL）起源于卡内基梅隆大学校友 Brian Frezza 与 D.J. Kleinbaum 于 2010 年联合创立的 Emerald Therapeutics，随后演进为全球早期远程自动化云实验室商业先驱，累计融资超过 \$150M。
+- 技术架构与商业转型：公司自主研发符号实验室语言（Symbolic Lab Language, SLL），可远程编排调度 200 余台标准分析与合成仪器（并曾与卡内基梅隆大学共建高校云实验室）。由于自建重资产中央实验室折旧高企且满载率承压，ECL 于 2024 年关闭南旧金山自建实验设施，将商业模式全面转向向制药企业输出 Cloud Lab Operating System 软件系统。
+- 行业坐标：其从重资产实体托管转向纯软件授权的路径，为 AI 制药界评估「传统操作远程自动化 vs 底层化学机制重构」提供了关键商业对照组（[公司官网](https://www.emeraldcloudlab.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

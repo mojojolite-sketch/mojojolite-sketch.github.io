@@ -8,6 +8,13 @@
   - Official Website（Dassault Systèmes）：[机构／作者主页](https://www.3ds.com/) · 登记对象 `digest-publisher-226f5fc94c18eb7a26a74108` — • 全球工业软件与虚拟孪生龙头（DSY.PA），截至 2026 年服务超 39 万企业客户。 • 2026 CMD 确立 3D UNIV+RSES 与 Generation 7 智能体“席位 + 用量”双轨变现方向。
   - SOLIDWORKS Official Blog（Dassault Systèmes）：[机构／作者主页](https://blogs.solidworks.com/) · 登记对象 `digest-publisher-3aeef612854b3ea7c7d2889c` — 归并至 Dassault Systèmes。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 1981 年，总部位于法国韦利济-维拉库布莱（Vélizy-Villacoublay），泛欧交易所上市（Euronext Paris: DSY.PA），现任 CEO 为 Pascal Daloz、CFO 为 Rouven Bergmann，官网为 [3ds.com](https://www.3ds.com/)。
+- 核心产品与业务：全球工业软件、CAD/PLM 与虚拟孪生龙头，截至 2026 年服务超 39 万家企业客户。旗下拥有航空汽车级 CAD 套件 CATIA、通用三维机械 CAD 平台 SOLIDWORKS（1997 年以约 \$310M 收购，社区超 800 万用户）及 3DEXPERIENCE 云平台；2026 年推出三大 AI 虚拟伙伴 AURA、LEO 与 MARIE 及跨平台按量计费货币 [Blue Tokens](https://www.3ds.com/store/blue-tokens)（\$1,250/年含 25,000 枚）。
+- 财务规模：据 [2026 Q3 财报新闻稿](https://www.3ds.com/newsroom/press-releases/dassault-systemes-strong-q3-performance-improved-fy26-objectives-and-step-change-life-sciences)，2026 年前三季度 IFRS 营收 €4.62B，全年营收指引 €6.399B–€6.459B，并在 2026 资本市场日提出 2029 年营收超 €8B 目标。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费…》

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Ronak Malde）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Malde%2C+Ronak) · 登记对象 `digest-publisher-9d8da2e792372cc233f60baf`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与职业轨迹：AI 研究者与创业者，毕业于斯坦福大学（Stanford University）计算机科学硕士项目（AI 方向）。创业前先后在编程智能体初创公司 Codeium（Windsurf）负责智能体系统研发并参与训练 SWE-1 等编程模型，随后进入 Google DeepMind 担任研究员并参与 Gemini 等相关工作。
+- 创业角色与代表产品：2025 年与斯坦福校友 Michael Elabd、Arjun Karanam 共同创立持续后训练基础设施公司 [Trajectory](https://trajectory.ai/) 并出任 CEO，主导推出 Continual Grading 专家反馈工作台与 GS1 持续后训练算法；公司于 2026-10-15 披露完成由 Sequoia Capital 领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投的 \$4,500 万 Series A 融资（投后估值 \$3 亿，见 [Sequoia 投资页](https://www.sequoiacap.com/companies/trajectory/)）。个人独立官网与社交账号公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

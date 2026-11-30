@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（The Prompting Company）：[机构／作者主页](https://promptingcompany.com/) · 登记对象 `digest-publisher-a72dbff8374264ad0d1259ff` — 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司定位与团队：[The Prompting Company](https://promptingcompany.com/) 创立于 2025 年，定位为生成式引擎优化（GEO）与 Agent 可见性平台，由 Kevin Chandra（CEO）、Michelle Marcelline（COO）与 Albert Purnama（CTO）联合创立（核心成员此前创办并出售了 Typedream 与 Cotter）。
+- 融资背景与边界：公司入选 Y Combinator S25 批次，并完成由 Peak XV Partners 领投的 \$6.5M 种子轮融资（Base10 Partners 等跟投）；具体投后估值与 ARR 规模公开资料未披露。
+- 业务与产业合作：协助软件与消费品牌优化在 ChatGPT、Claude、Grok、Muse 等个人 Agent 中的检索引用与结账转化，客户包括 NVIDIA、Google、Databricks、Cloudflare 与 Vercel，并与 a16z 联合完成 [11,307 次个人 Agent 购物实测研究](https://promptingcompany.com/research/how-personal-agents-choose)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

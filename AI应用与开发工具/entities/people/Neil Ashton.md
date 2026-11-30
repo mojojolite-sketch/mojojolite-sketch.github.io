@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Neil Ashton）：[作者索引](https://arxiv.org/search/physics?searchtype=author&query=Ashton%2C+N) · 登记对象 `digest-publisher-ab418cec7c7c2d91929072d6` — 汽车外流场高保真公开数据集 DrivAerML（arXiv:2408.11969）第一作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术与产业履历：Neil Ashton 博士，计算流体力学（CFD）、高性能计算（HPC）与物理 AI 研究者及技术负责人。早年曾任牛津大学（University of Oxford）工程科学系 Osney 热流体研究所高级研究员，专注车辆空气动力学与湍流建模；随后加入亚马逊云科技（AWS）担任计算机辅助工程（CAE）全球技术负责人，后加入 NVIDIA 出任杰出工程师（Distinguished Engineer）推进加速计算工程仿真与物理基础模型。
+- 现任职务与代表贡献：现任 Mistral AI 计算工程副总裁（VP of Computational Engineering）。作为核心作者与发起人，牵头发布汽车外流场高保真公开 CFD 数据集 DrivAerML（arXiv:2408.11969，含 500 种车型、约 1.6 亿单元混合 RANS-LES 仿真），并参与构建 AhmedML 与 WindsorML 等开源工程机器学习基准。
+- 研究方向：面向工业 CAE 代理模型的开源高保真数据集、物理神经求解器与大规模工程计算架构（[个人主页](https://neilashton.co.uk/) · [DrivAerML 论文](https://arxiv.org/abs/2408.11969)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

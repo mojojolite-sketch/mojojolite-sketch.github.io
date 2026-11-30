@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - x（Jason Lemkin）：[账号主页](https://x.com/jasonlk) · 登记对象 `digest-publisher-c1c3f875dc3c7cd0e8d5c0c8` — SaaStr 创始人兼主理人，长期披露内部 3 人 + 20 Agent 实战运营数据。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 创业与高管履历：Jason Lemkin，企业级软件创业者与早期风险投资人。此前联合创立电子签名 SaaS 公司 EchoSign 并担任 CEO；2011 年 EchoSign 被 Adobe 收购后，其留任 Adobe Web 业务服务副总裁（VP of Web Business Services），主导文档云与电子签名产品商业化扩张。
+- 现任职务与机构布局：离开 Adobe 后创立 B2B 软件创始人社区与媒体平台 SaaStr（运营全球规模最大的 SaaS 峰会与行业研究内容），并设立早期风投基金 SaaStr Fund。截至 2026 年，SaaStr 内部以 3 名全职员工搭配约 20 个生产环境 AI Agent 支撑近 \$20M 年营收，长期作为 AI 重塑 SaaS 组织人效的前线样本。
+- 研究关注：B2B 软件净收入留存率（NRR）、AI 预算对毛利率的挤压、客户 Vibe Coding 自建替代及人均 ARR 基准变迁（[SaaStr 官网](https://www.saastr.com/) · [X 主页](https://x.com/jasonlk)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

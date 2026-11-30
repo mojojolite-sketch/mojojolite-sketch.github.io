@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（Xingang Guo）：[账号主页](https://github.com/xingang2) · 登记对象 `digest-publisher-d4d07700eb2d869306643fab` — Scale AI 研究员，Humanity's Sixth Sense (HSS) 共同第一作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构隶属与学术背景：伊利诺伊大学厄巴纳-香槟分校（UIUC）电子与计算机工程系（ECE）博士生，现任数据与评测平台 Scale AI（SEAL 实验室）研究员，官方代码主页见 [github.com/xingang2](https://github.com/xingang2)。
+- 代表科研产出：2026-10-14 作为共同第一作者（与 Elorian / UCSC 的 Jing Gu、Scale AI 的 Brian Jang，以及 Yunzhong He、Chenguang Wang、Yinfei Yang、Dustin Tran 等）发布直觉视觉与时空推理基准论文《Humanity's Sixth Sense (HSS)》（[arXiv:2610.08966](https://arxiv.org/abs/2610.08966)），并担任开源评测框架 [HSS-Eval](https://github.com/xingang2/HSS-Eval) 主维护者（522 道开放题集开源于 [ScaleAI/HSS](https://huggingface.co/datasets/ScaleAI/HSS)），量化揭示前沿多模态模型在无声长尾视频直觉推理上相对人类的显著感知缺口。其博士入学年份及 Scale AI 内部具体职级公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

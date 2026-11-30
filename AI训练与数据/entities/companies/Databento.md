@@ -8,6 +8,13 @@
   - GitHub（Databento）：[账号主页](https://github.com/databento) · 登记对象 `digest-publisher-22d4b8c815df79c9d81fe2d1` — Databento 官方 GitHub 组织入口，Apache-2.0 协议开源维护 dbn、databento-python、databento-cpp 与 databento-rs。
   - Official Website（Databento）：[机构／作者主页](https://databento.com/) · 登记对象 `digest-publisher-c3badd81f1430469c4a97a92` — 金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加价牌照透传与按 GB 计费 API。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 创立背景与架构：金融与 AI 基础设施市场数据平台，2019 年由前高频量化基金 Domeyard LP 联合创始人 Christina Qi（CEO）与 Luca Lin（CTO）共同创立，团队分布于波士顿、盐湖城及全球主要金融数据中心节点（见 [Databento 官网](https://databento.com/) 与 [GitHub 组织](https://github.com/databento)）。全员 39 人且工程师不足 30 人，86% 具科学技术背景、46% 具买方机构经验。
+- 产品与商业模式：在 Equinix NY4/FR2 与 CyrusOne Aurora 自建裸金属及 Napatech 100G FPGA 抓包节点，接入超 70 家交易所，以 C++23 解析器与 Rust 分发网关搭配开源协议 [DBN](https://github.com/databento/dbn)，实行交易所牌照零加价透传及历史数据按未压缩二进制 \$0.50/GB 计费。
+- 融资与商业进展：2026-07-09 完成 NEA 领投 \$97M Series B（[公告](https://databento.com/blog/databento-raises-97-million-series-b)），2026-11-12 完成 Fifth Down Capital 领投、Fitch Ventures 参投 \$100M Series C，投后估值 \$1.1B（[公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)）。已签约全球前六大前沿 AI 实验室中的 5 家并保持盈利；具体营收绝对额及完整客户名单公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

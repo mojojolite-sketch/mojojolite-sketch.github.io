@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Orchestra Bio）：[机构／作者主页](https://orchestra.bio/) · 登记对象 `digest-publisher-da7dc39c4bd1f6458150e115` — 药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体与创立背景：Orchestra Bio Inc. 于 2022 年在旧金山创立，由前 Benchling 产品经理 Ashoka Rajendra（创始人兼 CEO）与 Andy Xu（联合创始人兼 CTO）共同创办。多家二级创投媒体称其曾获约 \$20M 种子轮融资（传闻投资方含 a16z、8VC 等，尚待 SEC Form D 一手备案核验）。
+- 核心产品定位：专注构建面向生物制药团队的药物研发多智能体协同平台，覆盖药物发现、临床前、CMO/CDMO 生产排产与临床入组管理，将跨部门与外包供应商的进度追踪及异常依赖重算委派给 AI Agent 处理。
+- 并购整合动态：2026 年 10 月 20 日，OpenAI 正式宣布收购 Orchestra Bio（交易作价未公开），其创始团队与技术栈整体并入 OpenAI Rosalind 生命科学体系（对接 GPT-Rosalind 与 Rosalind Workbench）（[公司官网](https://orchestra.bio/) · [OpenAI 并购公告](https://openai.com/index/openai-to-acquire-orchestra-bio/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

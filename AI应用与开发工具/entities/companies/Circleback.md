@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Circleback）：[机构／作者主页](https://circleback.ai/) · 登记对象 `digest-publisher-beaf12372d84a4212e73d019` — Circleback 官方主站
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：2023 年创立、总部位于美国加州旧金山，由前 Stripe/Twitter 工程师 Ali Haghani（CEO）与前 Tableau 工程师 Kevin Jacyna（CPO）联合创立，曾入选 Y Combinator Winter 2024 批次（[YC 档案](https://www.ycombinator.com/companies/circleback)），官网为 [circleback.ai](https://circleback.ai/)。
+- 核心产品与业务：AI 会议纪要与组织记忆平台，采用原生 Swift 桌面端（ScreenCaptureKit / OBSKit）实现无 Bot 会议录制、屏幕画面解析、时间戳溯源纪要与行动项提取，并开放统一远程 [MCP 服务器](https://circleback.ai/blog/how-to-connect-circleback-mcp) 与 CLI 对接 Claude、ChatGPT 与 Cursor。截至 2026 年 11 月团队约 8 人，自述服务超 11,000 名付费客户及 350 家 YC 公司。
+- 融资与财务：2024 年 11 月公开完成 \$2.5M 种子轮融资（[官方公告](https://circleback.ai/blog/seed-funding)，YC、Rebel Fund、Pioneer Fund 等参与）；团队在访谈中称人均 ARR 超 \$1M（未经第三方审计），官方订阅定价从 Free 至 Enterprise \$35/人/月。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

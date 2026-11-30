@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Omarchy）：[机构／作者主页](https://omarchy.org/) · 登记对象 `digest-publisher-e1a2ea2c71abe9c151d4feb5` — Omarchy 官方手册
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：本词条为开源桌面操作系统项目，由 Ruby on Rails 创建者兼 37signals 联合所有人 David Heinemeier Hansson（DHH）于 2025 年年中发起并由 37signals 孵化（前身为 Omakub 配置项目），2026 年 8 月正式设立非营利组织 Omacom Foundation 持有商标并统筹研发与上游开源资助，官网为 [omarchy.org](https://omarchy.org/)。
+- 核心产品与技术栈：定位「Agent 时代的可塑桌面操作系统（malleable OS）」，基于 Arch Linux、Hyprland 平铺窗口管理器与 Quickshell 构建，借助纯文本配置与 CLI 透明度使 AI 代理可直接通过自然语言修改系统设置；预置 20 余款无默认锁定的编程代理启动器，2026 年发布 Quattro（18 天 ISO 下载超 20 万次）与 Omarchy 4.5（支持 Mac 双系统适配）。
+- 资助与生态：据 [Omacom Foundation 公告](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)，基金从 \$8M 起步扩至约 \$24M 多年期现金与 Token 承诺，涵盖 12 位 \$1M 个人赞助人（含 Tobi Lütke、Patrick Collison、Michael Dell、Jack Dorsey 等）及 DigitalOcean、Alibaba Cloud、Meta、SpaceXSI、OpenAI 等企业支持，日活留存（DAU）公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Jiarui Yao）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yao%2C+Jiarui) · 登记对象 `digest-publisher-eaeb385d7554d34778c396bf`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术隶属与师承：伊利诺伊大学厄巴纳-香槟分校（UIUC）计算机科学系在读博士生，师从 Tong Zhang（张潼）教授，研究方向涵盖强化学习、大语言模型推理与自主视觉智能体，论文索引见 [arXiv](https://arxiv.org/search/?searchtype=author&query=Yao%2C+Jiarui)。
+- 代表成果与研究贡献：2026-11-20 与 Mark Zhao、Pengcheng Wang、Rui Yang、Tong Zhang、Huan Zhang 及 Georgia Tech、Northwestern University 合作者共同发表论文《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》（[arXiv:2611.28202v2](https://arxiv.org/abs/2611.28202v2)，项目主页 [autopilot-harness.github.io](https://autopilot-harness.github.io/)），提出面向实时环境的开环宏与无网沙箱闭环 Python 控制器架构，并构建 120 款游戏组成的双时钟基准 AFK-Bench。其本科毕业院校及产业界实习任职记录公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

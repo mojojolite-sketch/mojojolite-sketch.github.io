@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@ashokaraj\_ (X)）：[账号主页](https://x.com/ashokaraj_) · 登记对象 `digest-publisher-1835995bced615bac4639ae7`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与现任归属：X 账号 @ashokaraj_ 的实名主体为 Ashoka Rajendra，AI 生命科学创业者与产品负责人。2026 年 10 月 20 日随其创办的 Orchestra Bio 被 OpenAI 收购后，率团队加入 OpenAI Rosalind 生命科学项目体系（OpenAI Life Sciences）。
+- 过往履历与创业经历：创立 Orchestra Bio 前曾任职于生物技术云端研发软件平台 Benchling，担任研发与生产软件产品经理（Product Manager），负责科研自动化与机器学习数据底座相关产品。2022 年在旧金山与 Andy Xu 联合创立药物研发多智能体协同平台 Orchestra Bio 并担任 CEO。
+- 关注领域：AI 智能体在药物发现、临床试验入组追踪、CDMO 生产异常联动与药政申报工作流中的协同调度（[Orchestra Bio 官网](https://orchestra.bio/) · [OpenAI 并购公告](https://openai.com/index/openai-to-acquire-orchestra-bio/) · [X 主页](https://x.com/ashokaraj_)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Surrogate Models）：[机构／作者主页](https://surrogatemodels.com/) · 登记对象 `digest-publisher-dbe9e0478e34f5da10d8da35` — 非商业化行业跟踪网站，系统编目物理代理模型动态、论文与公开数据集。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：本词条对应独立非商业化工程信息网站 [surrogatemodels.com](https://surrogatemodels.com/)，并非商业实体公司。据该站公开说明，其完全独立运营，无商业公司赞助、广告或追踪器，具体创始人姓名、注册主体与运营所在地公开资料未披露。
+- 核心定位与代表栏目：专注于物理人工智能（Physics AI）与工程数值仿真代理模型（Surrogate Modeling）领域，为工程与科研社区系统编目行业动态（如 2026 年 10 月收录《[BeyondMath opens Physics Factory to everyone](https://surrogatemodels.com/news/beyondmath-physics-factory)》）、学术预印本论文、开源基准数据集及免费代理模型构建入门教程。
+- 融资与商业化：纯非营利/公益性质知识索引站，无已知外部融资或商业收费项目。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

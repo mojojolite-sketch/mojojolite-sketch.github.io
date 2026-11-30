@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Mercor Research）：[机构／作者主页](https://www.mercor.com/research/) · 登记对象 `digest-publisher-cd4f09e023de226cec280b69` — Mercor 研究主页
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：本词条为 AI 专家数据与强化学习环境平台 Mercor 旗下的研究部门主页（[mercor.com/research](https://www.mercor.com/research/)）。母公司 Mercor 于 2023 年 4 月创立、总部位于美国加州旧金山（181 Fremont St），由 Brendan Foody（CEO）、Adarsh Hiremath（CTO/Co-CEO）与 Surya Midha（COO/董事长）联合创办；研究与评测团队由首席科学家 Jason Wei 及前 Meta/图灵研究所专家 Bertie Vidgen、Osvald Nitski 等领衔。
+- 核心产品与代表成果：Mercor 连接超 500 万名领域专家为前沿模型实验室提供高阶后训练数据、Rubric 量表与可重置企业软件仿真世界；2026 年收购 Sepal AI 与多并发软件仿真沙盒 Deeptune 并参投 Daytona。Mercor Research 开源代表性评测基准 [APEX-Agents（arXiv:2601.14242）](https://arxiv.org/abs/2601.14242)、Archipelago 执行框架、消费端联网基准 [ACE（arXiv:2512.04921）](https://arxiv.org/abs/2512.04921) 与 OWE-Bench。
+- 融资与估值：母公司 2026 年 11 月完成 \$750M D 轮融资（投后估值 \$20B，Benchmark、Felicis、General Catalyst、NVIDIA 等参投）；平台毛流水据报道达 \$2B–\$3B（含日均约 \$5M 专家分账），经审计 GAAP 净收入公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》

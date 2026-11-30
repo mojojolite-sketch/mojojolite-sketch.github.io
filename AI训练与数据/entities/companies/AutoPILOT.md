@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub Pages（AutoPILOT）：[机构／作者主页](https://autopilot-harness.github.io/) · 登记对象 `digest-publisher-4afdacc525152fbd2b9ebae0` — AutoPILOT 与 AFK-Bench 项目主页
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体性质与研发团队：无训练实时视觉智能体脚手架（Agent Harness）与双时钟评测基准 AFK-Bench 的开源研究项目，由伊利诺伊大学厄巴纳-香槟分校（UIUC，Mark Zhao、Pengcheng Wang、Rui Yang、Jiarui Yao、Tong Zhang、Huan Zhang 等）、佐治亚理工学院（Georgia Tech）与西北大学（Northwestern University）联合研发，项目主页位于 [autopilot-harness.github.io](https://autopilot-harness.github.io/)，论文发表于 [arXiv:2611.28202v2](https://arxiv.org/abs/2611.28202v2)（2026-11-20 提交）。
+- 核心技术与实测定位：针对大模型思考延迟导致实时动作陈旧与调用耗尽问题，在单步动作外新增开环宏与无网沙箱闭环 Python 控制器，配合 6 类唤醒事件交还控制权；同步构建含 120 款网页游戏的 AFK-Bench。GPT-6.1 Sol 在实时测试胜率达 68.6%（VISTA 为 38.3%），API 成本降至后者五分之一。项目属学术研究框架，公开资料未披露独立商业化公司实体或融资信息。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

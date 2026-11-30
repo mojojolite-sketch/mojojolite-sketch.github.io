@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Peter Holderrieth）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) · 登记对象 `digest-publisher-b65307c4d82623240745d35d` — MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术隶属与师承：麻省理工学院计算机科学与人工智能实验室（MIT CSAIL）在读博士生，师从 Tommi Jaakkola 教授，学术论文索引见 [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter)。
+- 核心研究与代表成果：研究聚焦生成式建模（Flow Matching 与扩散模型）、多模态生成及大模型后训练强化学习。作为第一作者提出用无穷小生成元统一连续流与离散扩散的框架论文 *Generator Matching*（[arXiv:2410.20587](https://arxiv.org/abs/2410.20587)），并与 Ezra Erives 共同编写及讲授 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（[arXiv:2506.02070](https://arxiv.org/abs/2506.02070)，2025-06-02），另合著 *Continuously Tempered Diffusion Samplers* 等分子采样方法研究。其本科毕业院校及全职产业界任职记录公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Discrete Diffusion Models》

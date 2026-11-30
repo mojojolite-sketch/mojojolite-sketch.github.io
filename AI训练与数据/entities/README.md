@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 31 | 20 | 16 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 21 | 29 | 16 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 32 | 20 | 17 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 23 | 32 | 17 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 2 | 2 | 2 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 12 | 10 | 8 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 12 | 11 | 9 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -27,6 +27,7 @@
 | Huan Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Huan) | [查看档案](people/Huan%20Zhang.md) |
 | Jonas Mueller | [Hugging Face](https://huggingface.co/jonasmueller) | [查看档案](companies/Jonas%20Mueller.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [查看档案](companies/Mercor%20Intelligence.md) |
+| ORC (Orchestrator) | [Website](https://orc.ai/) | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [查看档案](people/Peter%20Holderrieth.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
@@ -49,6 +50,7 @@
 | Edward Hu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Hu%2C+Edward) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Edward%20Hu.md) |
 | Ezra Erives | [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) | 1 | 1 | 2 | MIT 6.S184 Flow Matching and Diffusion Models 讲义共同作者。 | [查看档案](people/Ezra%20Erives.md) |
 | Feng Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Feng%20Luo.md) |
+| Gabe Greenberg | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gabe%20Greenberg.md) |
 | Huan Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Huan) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | UIUC 教授，论文资深作者 | [查看档案](people/Huan%20Zhang.md) |
 | Jacob Cole | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Cole%2C+Jacob) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Jacob%20Cole.md) |
 | Jiarui Yao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yao%2C+Jiarui) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | — | [查看档案](people/Jiarui%20Yao.md) |
@@ -84,6 +86,7 @@
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
 | Databento | [Official Website](https://databento.com/)、[GitHub](https://github.com/databento) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) +5 | 1 | 6 | 3 | 金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加… | [查看档案](companies/Databento.md) |
 | Elorian | [机构官网](https://elorian.ai/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI … | [查看档案](companies/Elorian.md) |
+| G2i | [Website](https://www.g2i.ai/) | [G2i.ai — The engineering layer powering AI tr…](https://www.g2i.ai/) +1 | 1 | 2 | 4 | G2i 官方研究与样本数据发布入口 | [查看档案](companies/G2i.md) |
 | Game2Player | [GitHub Pages](https://game2player.github.io/) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | 项目官网（关联 GitHub 代码仓库与 Hugging Face 模型集合） | [查看档案](companies/Game2Player.md) |
 | Generalist AI | [Official Website](https://generalistai.com/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | — | [查看档案](companies/Generalist%20AI.md) |
 | Handshake AI | [Official Website](https://joinhandshake.com/) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +2 | 1 | 3 | 2 | 涵盖 9 个行业与 20 余种金融分析方法。 | [查看档案](companies/Handshake%20AI.md) |
@@ -94,6 +97,7 @@
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [A benchmark map of the US economy \| Mercor](https://www.mercor.com/research/labor-index/benchmark-map/) +2 | 3 | 3 | 1 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | OpenAI | [Official Website](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 1 | 与波士顿儿童医院及哈佛大学联合开展罕见病研究 | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
+| ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 4 | G2i 孵化的企业级 Rust 多 Agent 编排平台 | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Scale AI Labs | [official\_blog](https://labs.scale.com/)、[Hugging Face](https://huggingface.co/ScaleAI) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | 完整HTML清洗提取文本共72,670字符 Scale AI 官方 Hugging Face 组织账号。 | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Skild AI | [Official Website](https://www.skild.ai/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | — | [查看档案](companies/Skild%20AI.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 承载一手长篇文字实录与音频节目。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
@@ -122,7 +126,7 @@
 | GalilAI Group | [GitHub](https://github.com/galilai-group) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 布朗大学Randall Balestriero团队官方GitHub开源组织。 • 托管prh-proof（柏拉图表征定理证明与345组实… | [查看档案](labs/GalilAI%20Group.md) |
 | Google DeepMind | [Official Site](https://deepmind.google/) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) | 1 | 1 | 0 | Google DeepMind 官方站点 | [查看档案](labs/Google%20DeepMind.md) |
 | Handshake-AI-Research | [GitHub](https://github.com/Handshake-AI-Research) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +1 | 1 | 2 | 2 | 含 VIALS 开源仓库。 | [查看档案](labs/Handshake-AI-Research.md) |
-| Latent Space | [Official Website](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +1 | 1 | 2 | 2 | 由 Shawn Wang (swyx) 与 Alessio Fanelli 联合创立的 AI 工程师媒体与播客，官方 Firehose RS… | [查看档案](labs/Latent%20Space.md) |
+| Latent Space | [Website](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +2 | 2 | 3 | 6 | 由 Shawn Wang (swyx) 与 Alessio Fanelli 联合创立的 AI 工程师播客与媒体 Latent Space 官… | [查看档案](labs/Latent%20Space.md) |
 | Latent Space (X) | [X](https://x.com/latentspacepod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) | 1 | 1 | 2 | 播客更新、Newsletter 与 AI Engineer 大会官方社媒入口。 | [查看档案](labs/Latent%20Space%20%28X%29.md) |
 | MTS | [YouTube](https://www.youtube.com/@mtsituation) | [Why AI Research Won't Hit Fast Takeoff \| Char…](https://www.youtube.com/watch?v=xE3ZtaomcxI) | 1 | 1 | 2 | Monitoring the Situation (MTS) 科技与商业直播访谈频道 | [查看档案](labs/MTS.md) |
 | No Priors | [youtube](https://www.youtube.com/@NoPriorsPodcast) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 2 | Sarah Guo 与 Elad Gil 联合主持的 AI 播客主发布频道 | [查看档案](labs/No%20Priors.md) |

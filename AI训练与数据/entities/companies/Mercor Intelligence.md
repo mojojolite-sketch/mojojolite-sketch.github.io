@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（Mercor Intelligence (GitHub)）：[账号主页](https://github.com/Mercor-Intelligence) · 登记对象 `digest-publisher-e9b3f568fb76251215764106` — GitHub 官方组织入口
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体归属与背景：AI 专家数据与模型评测基础设施平台 Mercor（2023 年由 Brendan Foody、Adarsh Hiremath 与 Surya Midha 创立，总部位于旧金山）旗下的智能体与工程基准开源研发组织，官方代码托管于 [github.com/Mercor-Intelligence](https://github.com/Mercor-Intelligence)（母公司主站见 [mercor.com](https://www.mercor.com/)）。
+- 核心产出与业务边界：承接 Mercor Code Data 与研究团队在软件工程、物理工程、机器学习与科学计算领域的长程任务沙盒及评测交付，代表项目为 2026-11-12 开源发布的 OpenWorldEngineer（OWE-Bench，见 [官方发布页](https://www.mercor.com/blog/introducing-owe-bench/)），涵盖 26 项 4 至 18 小时连续评分任务与无网隔离隐藏验证器。母公司 Mercor 于 2026-11-10 完成 \$7.5 亿 D 轮融资（投后估值 \$200 亿）；关于 Mercor Intelligence 是否设独立法人或单独核算营收，公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

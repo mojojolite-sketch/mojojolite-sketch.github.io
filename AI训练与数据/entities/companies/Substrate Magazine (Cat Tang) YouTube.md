@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - YouTube（Substrate Magazine (Cat Tang) YouTube）：[账号主页](https://www.youtube.com/@substratemag) · 登记对象 `digest-publisher-9a3b7fdb15e692186719519c` — 对应库内既有主体档案 Substrate Magazine（Cat Tang）登记之 YouTube 入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 频道归属与主理人：深度科技媒体 Substrate Magazine 的官方 YouTube 视频与音频访谈分发频道，主页位于 [youtube.com/@substratemag](https://www.youtube.com/@substratemag)，由独立科技作家及研究者 Cat Tang 创立并主持，与 Substack 主站 [read.substratemag.com](https://read.substratemag.com/) 构成同一内容品牌矩阵。
+- 内容定位与代表节目：频道聚焦 AI 芯片硬件、开源大模型经济性、推理/后训练基础设施与机器人领域的一线从业者长篇访谈，已发布受访嘉宾包括 Baseten 联合研发负责人 Charlie O'Neill、SemiAnalysis 创始人 Dylan Patel 及 Neil Movva 等，部分节目完整逐字稿同步托管于 Substack 订阅平台。关于频道具体创立时间、全职团队配置与商业赞助营收，公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

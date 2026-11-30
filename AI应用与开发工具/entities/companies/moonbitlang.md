@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（moonbitlang (GitHub)）：[账号主页](https://github.com/moonbitlang) · 登记对象 `digest-publisher-0f981ff8e80763491048ee70` — 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：本词条为开源代码组织账号（[github.com/moonbitlang](https://github.com/moonbitlang)），其背后研发与运营主体为位于中国深圳的粤港澳大湾区数字经济研究院（IDEA 研究院）基础软件中心及其孵化的商业主体「深圳月比特科技有限公司」，由 IDEA 研究院基础软件中心首席科学家张宏波（前 OCaml 核心开发者、ReScript 作者）于 2022 年 9–10 月立项创立。
+- 核心项目与代表仓库：该 GitHub 组织作为 AI 原生编程语言 MoonBit（月兔）的官方开源代码托管枢纽，维护编译器文档 moonbit-docs、核心标准库、办公文档处理引擎 [office.mbt](https://github.com/moonbitlang/office.mbt)（覆盖 DOCX/XLSX/PPTX/PDF 九大模块），以及面向长程自主编程代理的规格驱动评测套件 [SWE-AGI（arXiv:2602.09447）](https://arxiv.org/abs/2602.09447) 与 SWE-AGI-Eval。
+- 融资与商业化：早期依托 IDEA 研究院科研体系推进，独立市场化融资与商业营收情况公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》

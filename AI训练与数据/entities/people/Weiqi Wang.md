@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Weiqi Wang）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+W) · 登记对象 `digest-publisher-229ec70be293f0b597e7c9b8` — • 论文作者，聚焦弹性RL训练长时程智能体。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与机构隶属：香港科技大学（HKUST）博士，现任阿里巴巴集团通义实验室 Qwen 团队（Alibaba Token Hub）研究员，研究聚焦超长程大语言模型智能体（xLong-horizon Agents）与分布式异步强化学习系统，论文索引见 [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+W)。
+- 代表科研产出：2026-10 作为核心作者联合阿里巴巴 Qwen 团队及中国科学技术大学、清华大学研究人员发布论文《QwenGyre: An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents》（[arXiv:2609.33848](https://arxiv.org/abs/2609.33848)），提出 Elastic Scheduler 动态回收空闲 rollout 算力用于训练，以解决单次运行数小时、百万 Token 级仓库编码智能体的异步 RL 调度难题。其在阿里巴巴内部具体职级与个人社交主页公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 - 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。

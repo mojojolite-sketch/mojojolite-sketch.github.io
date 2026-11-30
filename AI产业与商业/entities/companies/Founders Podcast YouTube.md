@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - YouTube（Founders Podcast YouTube）：[账号主页](https://www.youtube.com/@founderspodcast1) · 登记对象 `digest-publisher-c2c3e3fcee7e8683ff84f227` — @founderspodcast1
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道身份与归属：[@founderspodcast1](https://www.youtube.com/@founderspodcast1) 为商业传记播客 Founders 的官方 YouTube 视频频道，由美国播客主理人 David Senra 个人运营并经 [Founders 官网](https://www.founderspodcast.com/) 页脚官方链出。
+- 内容与定位：频道同步分发历史商业人物与创始人传记精读视频、高密度片段切片及部分访谈内容，覆盖 Elon Musk、Jeff Bezos、黄仁勋、郑周永等逾 400 本纸质传记样本，累计频道播放量已超 660 万次。
+- 商业闭环与边界：频道承担免费受众漏斗角色，与单期独家年费赞助（如 Ramp）及 [Ask Sage / Founders Notes](https://www.founderspodcast.com/sage)（\$1,500 一次性终身买断）配套变现；视频端分项收入与付费转化率公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

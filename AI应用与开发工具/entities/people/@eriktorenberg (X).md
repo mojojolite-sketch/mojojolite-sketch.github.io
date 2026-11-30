@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@eriktorenberg (X)）：[账号主页](https://x.com/eriktorenberg) · 登记对象 `digest-publisher-5470c003340360337051f841`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与现任职务：X 账号 @eriktorenberg 的实名主体为 Erik Torenberg，现任风险投资机构 Andreessen Horowitz（a16z）General Partner（2025 年 4 月随 a16z 收购其创办的科技播客媒体网络 Turpentine 加入），主导机构媒体矩阵、社区生态与科技投资。
+- 过往履历与创业记录：曾任 Product Hunt 早期核心成员，联合创立早期风投基金 Village Global 与创业加速器/人才网络 On Deck（ODX，任联合创始人及前主席），并创办聚焦科技与商业的媒体网络 Turpentine；个人早期天使投资覆盖 Scale AI、Applied Intuition、Figma 与 Pave。
+- 核心关注方向：通过 The a16z Show 等官方节目追踪 AI 应用、开发者工具、AI 基础设施与垂直创业生态（[a16z 官网](https://a16z.com/) · [个人主页](https://eriktorenberg.com/) · [X 主页](https://x.com/eriktorenberg)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

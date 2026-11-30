@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Generate Biomedicines）：[机构／作者主页](https://generatebiomedicines.com/) · 登记对象 `digest-publisher-cfcbed2dc7c9547664bc55e4` — Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司（Chroma模型），2026年2月完成4亿美元纳斯达克IPO，从头设计超长效抗TSLP单抗GB-0895（半年一针）已进入全球III期哮喘临床。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体与创立背景：Generate:Biomedicines（NASDAQ: GENB）于 2018 年在 Flagship Pioneering 内部孵化创立（2020 年 9 月正式公开），联合创始人包括 Gevorg Grigoryan（CTO）、Molly Gibson、Geoffrey von Maltzahn 与 Avak Kahvejian，前默沙东高管 Mike Nally 于 2021 年起出任 CEO。
+- 技术平台与管线进展：依托 Chroma 蛋白质生成扩散模型及冷冻电镜（Cryo-EM）高通量干湿实验平台，聚焦计算设计蛋白与抗体药物；核心管线从头设计超长效抗 TSLP 单抗 GB-0895（半年给药一次）已推进至重度哮喘全球 III 期临床（SOLAIRIA-1/2）。
+- 资本与药企合作：2026 年 2 月完成 \$400M 纳斯达克 IPO 上市，并已与安进（Amgen，总额达 \$1.9B 合作）及诺华（Novartis，首付 \$65M、里程碑总额超 \$1B）达成跨国药企开发协议（[公司官网](https://generatebiomedicines.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

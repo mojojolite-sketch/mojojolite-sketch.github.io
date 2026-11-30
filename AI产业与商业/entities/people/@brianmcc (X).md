@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@brianmcc (X)）：[账号主页](https://x.com/brianmcc) · 登记对象 `digest-publisher-04b933a50d8610de04e6844f` — Brian McCullough（《How the Internet Happened》作者）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实主体与身份：[@brianmcc](https://x.com/brianmcc) 为美国科技史作家、播客主理人兼连续创业者 Brian McCullough 的官方 X 账号，个人历史播客站点为 [internethistorypodcast.com](https://www.internethistorypodcast.com/)。
+- 创业、投资与著作履历：自 1990 年代末起创办 ResumeWriters.com 等互联网企业，2016 年入选 TED Resident，并通过 Ride Home Fund 开展早期科技投资；著有互联网商业史著作《How the Internet Happened: From Netscape to the iPhone》（W.W. Norton 出版）。
+- 研究与媒体定位：担任日更科技新闻播客 Techmeme Ride Home 主持人及 Internet History Podcast 制作人，长期研究跨周期技术采用门槛、基础带宽/终端约束与相邻商业模式嫁接规律。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

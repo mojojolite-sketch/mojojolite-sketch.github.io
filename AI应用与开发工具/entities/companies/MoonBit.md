@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（MoonBit）：[机构／作者主页](https://www.moonbitlang.com/) · 登记对象 `digest-publisher-a0eed806fad4007332091d66` — 由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：MoonBit（中文名「月兔」）是由前微软执行副总裁沈向洋创立的粤港澳大湾区数字经济研究院（IDEA 研究院，位于中国深圳福田区河套深港科技创新合作区）基础软件中心孵化的 AI 原生编程语言与端到端工具链平台，于 2022 年 9–10 月立项、2023 年 8 月公开发布，并已孵化成立商业运营实体「深圳月比特科技有限公司」，官网为 [moonbitlang.com](https://www.moonbitlang.com/)。项目由 IDEA 研究院基础软件中心首席科学家、前 OCaml 核心开发者及 ReScript 作者张宏波（Hongbo Zhang）领衔。
+- 核心技术与产品：主打 AI 编程高语义密度、亚秒级增量类型检查（moon check）、语言级 Wasm 微秒沙箱（moonx）、内建形式化验证（moon prove，对接 Why3/SMT 求解器）及智能体开发环境 SeekMoon；支持编译至 Wasm、JS 与原生二进制，并在 2026 年推出 [minisql 基准](https://github.com/bobzhang/minisql-moonbit-vs-rust)、office.mbt 与 SWE-AGI。
+- 融资与商业化：早期依托 IDEA 研究院科研体系支持，独立市场化 VC 融资轮次、估值及商业收入数据公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》

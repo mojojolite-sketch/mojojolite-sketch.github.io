@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - LinkedIn（Arda Industries）：[账号主页](https://www.linkedin.com/company/arda-industries/) · 登记对象 `digest-publisher-7c3210738f171c6082af7b24` — • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：2025 年创立、总部位于美国加州旧金山，2026 年 10 月解除隐身（stealth）并发布产品，官网为 [arda.ai](https://arda.ai/)。创始人兼 CEO 为前 OpenAI 首席研究官及前 Palantir 早期工程负责人 Bob McGrew，联合创始团队包括 CAIO Augustus Odena（前 Google Brain 研究员、Adept 联合创始人）与 CTO Alex Mark（前 Palantir Project Maven 工程负责人）。
+- 核心产品与客户：定位「制造工程（ME/IE）的 AI IDE」，通过 Translate、Plan、Optimize、Adapt 四步流程将异构 CAD、PDF 图纸与 PLM 清单编译为实时工艺路线（Bill of Process）与作业指导书，并原型研发工业机器人动作执行模型。国防硬件商 Anduril 为早期设计伙伴，已在 ArsenalOS 产线部署。
+- 融资与估值：据 [Tectonic Defense](https://www.tectonicdefense.com/arda-emerges-from-stealth-with-232m-for-automated-manufacturing/) 披露，累计融资 \$232M，含 \$72M 种子轮（Accel、Founders Fund 领投）与 \$160M A 轮（Altimeter Capital、Accel、Khosla Ventures 联合领投，投后估值 \$1.5B），独立商业 ARR 公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

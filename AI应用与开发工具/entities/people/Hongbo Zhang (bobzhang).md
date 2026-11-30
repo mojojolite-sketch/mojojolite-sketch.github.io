@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（Hongbo Zhang (bobzhang)）：[账号主页](https://github.com/bobzhang) · 登记对象 `digest-publisher-8a1ee4e1cf3e0d912c7abb51` — IDEA 研究院基础软件中心首席科学家、MoonBit 项目负责人。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 核心身份与学术产业履历：张宏波（Hongbo Zhang，GitHub 账号 bobzhang），编程语言架构师，曾于宾夕法尼亚大学（University of Pennsylvania）攻读计算机博士学位，后赴彭博（Bloomberg）担任软件工程师并主导创建 OCaml 至 JavaScript 编译器 BuckleScript（随后与 Meta/Facebook 生态协同演进为 ReScript），并参与 OCaml 编译器与 Flow 类型系统相关工作。
+- 现任职务与代表成果：现任深圳粤港澳大湾区数字经济研究院（IDEA 研究院）基础软件中心首席科学家及 MoonBit 编程语言项目负责人（2022 年立项，兼任孵化公司月比特负责人）。主导设计面向 AI 编程代理与云计算的 Wasm 优先语言及工具链（含 SeekMoon ADE、office.mbt、moon prove 形式化验证与 minisql 基准实验）。
+- 研究关注：AI 原生编程语言语义密度、KV-Cache 局部性、亚秒级静态类型检查与语言级 Wasm 沙箱（[GitHub 主页](https://github.com/bobzhang) · [MoonBit 官方博客](https://www.moonbitlang.com/blog/) · [minisql 基准仓库](https://github.com/bobzhang/minisql-moonbit-vs-rust)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》

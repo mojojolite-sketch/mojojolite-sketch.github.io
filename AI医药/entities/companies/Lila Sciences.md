@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Lila Sciences）：[机构／作者主页](https://www.lila.ai/) · 登记对象 `digest-publisher-00f974ba0571af7df69b277e` — Flagship Pioneering于2025年推出的科学超级智能与自主实验室公司，累计完成2亿美元种子轮及3.5亿美元A轮融资（估值超13亿美元），构建跨生命科学与材料科学的AI闭环实验室。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体与创立背景：Lila Sciences 由 Flagship Pioneering 于 2023 年在内部孵化、2025 年 3 月正式公开亮相，由 Flagship 普通合伙人 Geoffrey von Maltzahn 担任联合创始人兼 CEO，哈佛医学院遗传学家 George Church 担任首席科学家（Chief Scientist）。
+- 技术定位与布局：提出构建跨生命科学、化学与材料科学的「科学超级智能（Scientific Superintelligence）」平台与自主科学工厂（Autonomous Science Units / AI Science Factories），由 AI 智能体自主提出科学假设、调度机器人执行湿实验并分析结果迭代验证。
+- 融资规模：2025 年先后完成 \$200M 种子轮及 \$350M A 轮融资，累计融资达 \$550M，投后估值超过 \$1.3B；目前仍处于重资产基建与多学科自动化平台建设期（[公司官网](https://www.lila.ai/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

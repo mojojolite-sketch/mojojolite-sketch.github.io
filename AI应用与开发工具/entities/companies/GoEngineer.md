@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（GoEngineer）：[机构／作者主页](https://www.goengineer.com/) · 登记对象 `digest-publisher-c4a42c98ca7fc05c75c27254` — 负责企业级 SOLIDWORKS 许可与 Blue Tokens 线下/企业租户交付。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 1984 年，总部位于美国犹他州米德韦尔（Midvale，盐湖城大区），由 Ken Coburn 创立并长期担任 CEO，官网为 [goengineer.com](https://www.goengineer.com/)。
+- 核心业务与地位：北美头部工程软件增值分销商（VAR）与技术服务商，长期代理交付达索系统 SOLIDWORKS 3D CAD、PLM/PDM 许可及 Stratasys 工业级 3D 打印设备，并提供企业部署实施与培训支持；其发布的 [SOLIDWORKS AI Blue Tokens FAQ](https://www.goengineer.com/blog/solidworks-ai-blue-tokens-faq) 是渠道一线交付机制的重要参考。
+- 资本与并购：2021 年底至 2022 年初获私募股权机构 Court Square Capital Partners 控股型资本重组投资，2022 年 8 月收购同业大型代理商 Computer Aided Technology（CATI）大幅扩展美中及美东业务版图；具体营收与估值公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费…》

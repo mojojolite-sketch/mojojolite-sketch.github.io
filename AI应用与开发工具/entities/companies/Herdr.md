@@ -8,6 +8,13 @@
   - GitHub（Herdr (GitHub)）：[账号主页](https://github.com/herdrdev) · 登记对象 `digest-publisher-4c63bee53f14431af2f5c7e4` — Herdr 开源组织
   - Official Site（Herdr）：[机构／作者主页](https://herdr.dev/) · 登记对象 `digest-publisher-f5fffc082ae0b32cd256ce26` — herdrdev/herdr 官网
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：对应开源项目与开发主体 [herdrdev/herdr](https://github.com/herdrdev)（官网 [herdr.dev](https://herdr.dev/)），由土耳其安卡拉开发者 Can Celik（GitHub: ogulcancelik）于 2026 年创立并主导开发。
+- 核心产品与定位：面向 AI 编程智能体（Claude Code、Codex、OpenCode、Pi 等）的持久化终端运行时与工作区复用器。底层由 Rust 守护进程 herdr-core 驱动，客户端断连或合盖后会话不中断；按 Space 与 Tab 组织多代理会话，向上冒泡 working、blocked、done 状态，支持 hc run --bg 后台互调及自然语言自定制 UI mods。
+- 融资与商业化：该项目以开源项目与初创主体形态推进，外部机构融资、估值及商业收入数据公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》

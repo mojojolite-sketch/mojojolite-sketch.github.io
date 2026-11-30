@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@JayRughani (X)）：[账号主页](https://x.com/JayRughani) · 登记对象 `digest-publisher-570daba4db0904bdae35fc68`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与现任职务：X 账号 @JayRughani 的实名主体为 Jay Rughani，现任风险投资机构 Andreessen Horowitz（a16z）Bio + Health 团队合伙人（Partner），于 2018 年加入 a16z，专注医疗健康科技、AI 生命科学软件与生物医药领域投资。
+- 过往产业履历：加入 a16z 前，曾作为早期核心团队成员任职于肿瘤电子病历与真实世界数据（RWE）平台 Flatiron Health（该公司后被罗氏集团以约 \$2B 收购），负责早期医疗软件与数据产品建设及高速增长期的商业合作管理。
+- 关注与公开活动：作为 The a16z Show 生物医药专题联合主持人之一（如与 Jorge Conde 共同对话 OpenAI 生命科学负责人 Joy Jiao 与 Orchestra Bio 创始人 Ashoka Rajendra），重点关注 AI 药物研发协调层、临床试验自动化与医疗支付流程革新（[a16z 简介](https://a16z.com/author/jay-rughani/) · [个人主页](https://jrughani.com/) · [X 主页](https://x.com/JayRughani)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

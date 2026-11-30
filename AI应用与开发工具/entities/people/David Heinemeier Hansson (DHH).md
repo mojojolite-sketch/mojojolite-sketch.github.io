@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（David Heinemeier Hansson (DHH)）：[机构／作者主页](https://dhh.dk/) · 登记对象 `digest-publisher-b577b06a1a9cfae7501ac3ee` — DHH 官方主页
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 核心身份与任职：David Heinemeier Hansson（DHH），丹麦程序员与软件架构师，Ruby on Rails 开源 Web 框架创建者（2004 年发布），软件公司 37signals 联合所有人兼 CTO（主导 Basecamp 与 HEY 产品及 Kamal 云下迁），同时担任 Shopify 董事会成员（2024 年 11 月加入）及非营利组织 Omacom Foundation 主席。
+- 近期 AI 与系统工程实践：发起基于 Arch Linux 与 Hyprland 的代理原生桌面发行版 Omarchy（Quattro 版本在 18 天内录得 200,000 次 ISO 下载），获 Omacom Foundation 约 \$24M 现金与算力 Token 承诺资助；推动 37signals 全员从 MacBook 迁往 Omarchy，并将 Basecamp 全量 API 重构为 CLI 与 Agent Skill。
+- 关注领域：本地可塑操作系统（Agent Harness）、开源权重模型制衡闭源巨头、去云化基础设施与软件工程品味把关（[个人主页](https://dhh.dk/) · [Omarchy 官网](https://omarchy.org/) · [Omacom 基金公告](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

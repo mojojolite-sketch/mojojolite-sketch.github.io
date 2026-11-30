@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - YouTube（Greg Isenberg）：[账号主页](https://www.youtube.com/@GregIsenberg) · 登记对象 `digest-publisher-ab42e48ad8430a0c97cf3d04` — • Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork。 • 频道聚焦创业点子、社区与AI机会。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与创业履历：Greg Isenberg 现任控股型产品工作室与投资机构 Late Checkout（2020 年创立）CEO，专注孵化、收购与投资互联网社区及 AI 原生软件业务。此前于 2012 年创办社交视频发现应用 5by（2013 年被 StumbleUpon 收购），随后创办校园群组社交平台 Islands（2017 年被 WeWork 收购，其本人曾出任 WeWork 产品战略负责人）。
+- 媒体创作与社区生态：通过同名 YouTube 频道与 Startup Ideas 播客访谈一线 AI 创业者（如 Gamma 联合创始人兼 CPO Jon Noronha 等），围绕垂直 Agent Harness、Prompt 工程栈与小团队高 ARR 商业模式输出实战拆解。
+- 核心关注方向：社区驱动分销、AI 原生工作流创业机会及轻资产高人效 SaaS 产品（[个人官网](https://www.gregisenberg.com/) · [YouTube 频道](https://www.youtube.com/@GregIsenberg)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Feng Luo）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng) · 登记对象 `digest-publisher-52e17ddbafc3e47b3971762b`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术隶属与研究方向：加州大学圣塔芭芭拉分校（UC Santa Barbara, UCSB）计算机科学系在读博士生，研究方向集中于视觉智能体、多模态大模型与交互式强化学习环境构建，论文索引见 [arXiv](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng)。
+- 代表成果与合作网络：2026-11-18 作为共同第一作者（与 UIUC 研究者 Xirui Jiang、Yuxi Chen、项目负责人 Rui Yang，UCSB 学者 Shiyu Chang 及 UIUC 教授 Tong Zhang、Huan Zhang 等合作）发布论文《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》（[arXiv:2611.24154v1](https://arxiv.org/abs/2611.24154v1)，项目主页 [game2player.github.io](https://game2player.github.io/)），联合提出 Builder 与双玩家协同除错并建成 568 款网页游戏环境与 PlayerBench。其本科毕业院校及产业界实习/任职记录公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

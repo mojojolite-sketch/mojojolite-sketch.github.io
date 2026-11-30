@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（ffroliva）：[账号主页](https://github.com/ffroliva) · 登记对象 `digest-publisher-c9cfcad0b8bc821c5e2af5aa` — MIT 协议独立第三方作者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与所属机构：GitHub 账号 ffroliva 的实名作者为独立软件开发者 Flavio Oliva；截至目前，其个人全职任职机构与教育履历等详细信息在公开资料中未披露。
+- 开源项目与代表成果：在 GitHub 以 MIT 开源协议开发并维护第三方命令行工具与 MCP Server 项目 gflow-cli（非 Google 官方支持项目，已发布至 PyPI 并收录于官方 MCP Registry），包含超过 70 项命令与 29 个 MCP 工具，支持用户在 Claude Code、Cursor、VS Code 等编程代理环境中调用自身 Google AI Pro/Ultra 账户的 Google Flow 积分，自动化生成 Veo 视频及 Imagen/Nano Banana 图像（需配合本地 Playwright 浏览器会话运行）。
+- 关注方向：AI 媒体生成工作流自动化、消费级 AI 订阅权益封装与 MCP 生态工具链集成（[GitHub 主页](https://github.com/ffroliva) · [gflow-cli 仓库](https://github.com/ffroliva/gflow-cli)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

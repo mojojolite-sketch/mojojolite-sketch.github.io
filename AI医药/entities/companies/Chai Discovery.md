@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Chai Discovery）：[机构／作者主页](https://www.chaidiscovery.com/) · 登记对象 `digest-publisher-064209fcf91eac9014d57c93` — 由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融资（估值38亿美元），实现~20%零样本全长抗体湿实验命中率并与礼来、辉瑞、诺华达成合作。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体与创立背景：Chai Discovery 于 2024 年在旧金山创立，由前 Meta（ESM 蛋白质语言模型共同创建者）及 OpenAI、Absci 研究员 Joshua Meier（CEO）、前 Stripe 产品与工程高管 Jack Dent（President）、前 Absci 算法负责人 Matthew McPartlon（CTO）与前 Aqemia 研究负责人 Jacques Boitreaud 联合创办。
+- 技术路线与产品进展：专注全原子生物分子基础模型研发（已迭代发布 Chai-1、Chai-2 与 Chai-3），实现零样本从头设计全长抗体并取得约 20% 首轮湿实验命中率。
+- 融资与商业化合作：2026 年 7 月完成 \$400M C 轮融资，投后估值达 \$3.8B（累计融资超 \$600M，投资方包括 General Catalyst、Thrive Capital 与 OpenAI）；2026 年已与礼来（Eli Lilly）、辉瑞（Pfizer）及诺华（Novartis）达成商业授权合作（[公司官网](https://www.chaidiscovery.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

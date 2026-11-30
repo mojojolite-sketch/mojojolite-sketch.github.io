@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - YouTube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de` — a16z 官方 YouTube 频道
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道身份与机构母体：[@a16z](https://www.youtube.com/@a16z) 为风险投资机构 Andreessen Horowitz（[a16z](https://a16z.com/)）运营的官方 YouTube 视频主频道。a16z 由 Marc Andreessen 与 Ben Horowitz 于 2009 年创立，总部位于加州门洛帕克。
+- 内容与媒体定位：作为该机构「媒体驱动投资分发」战略的核心视频窗口，持续发布 The a16z Show、a16z Speedrun、In the Vault 及投资人与创始人对谈视频，覆盖支付基础设施、双边网络冷启动、企业级 AI 与技术周期研究。
+- 使用与核验边界：部分历史重播（Replay）及短视频条目在 YouTube 端未开放可自动提取的完整逐字稿，关键事实现已回溯至 a16z 官网首播节目页或上游原片交叉印证。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

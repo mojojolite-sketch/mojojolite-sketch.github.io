@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Chroma）：[机构／作者主页](https://www.trychroma.com/) · 登记对象 `digest-publisher-095d2c9fb3f127bf5ce51db8` — Chroma 官网主入口
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：总部位于美国加州旧金山，由 Jeff Huber 与 Anton Troynikov 于 2022–2023 年间联合创立，官网为 [trychroma.com](https://www.trychroma.com/)。
+- 核心产品与研究：主打开源 AI 原生嵌入与向量数据库 Chroma（支持 Python/JS 与托管云服务 Chroma Cloud），为大模型与检索增强生成（RAG）应用提供语义检索、元数据过滤与状态记忆底座；同时发布面向长上下文退化的实证研究，代表作包括《[Context Rot](https://www.trychroma.com/research/context-rot)》（2025-07-14）。
+- 融资与估值：公开报道显示公司完成 \$2.3M 种子前轮及 \$18M 种子轮融资（Quiet Capital 领投，投后估值 \$75M，Naval Ravikant、Max Altman、Guillermo Rauch 等参投），后续轮次与商业营收数据公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（SolidBoris）：[机构／作者主页](https://solidboris.com/) · 登记对象 `digest-publisher-a3f2c7080cd2dc7fe587d488` — • CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXPERIENCE 云迁移与 CAD 知识产权存证合规。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与品牌归属：SolidBoris 并非独立个人学者，而是荷兰工业法律科技初创公司 CADChain 联合创始人兼前 CEO Violetta Bonenkamp 运营的商业博客与产品品牌，对应其核心软件插件 BORIS for SOLIDWORKS（同时支持 Autodesk Inventor）。
+- 业务定位与产品机制：CADChain 面向机械与工业设计团队提供基于区块链智能合约与加密时间戳的 3D 模型及 CAD 文件知识产权（IP）存证方案，用于防范数据泄露与未授权篡改；博客 solidboris.com 在解读行业许可变更的同时亦承担插件商业导流功能。
+- 关注领域：长期追踪达索系统（Dassault Systèmes）SOLIDWORKS 许可体系、3DEXPERIENCE 云端迁移、AI 虚拟伙伴按量计费规则（Blue Tokens）及云端 CAD 设计数据隐私合规（[SolidBoris 官网](https://solidboris.com/) · [CADChain 官网](https://cadchain.com/) · [Blue Tokens 分析原文](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

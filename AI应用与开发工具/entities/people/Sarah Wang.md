@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Sarah Wang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Sarah) · 登记对象 `digest-publisher-6a7390c6f0bf619ef2568349`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与机构：Sarah Wang，风险投资机构 Andreessen Horowitz（a16z）General Partner，专注增长基金（Growth Fund）后期与成长期投资。2019 年加入 a16z Growth 团队，2022 年 1 月晋升为普通合伙人。
+- 教育与职业履历：本科毕业于哈佛大学（Harvard University），获斯坦福大学商学院（Stanford GSB）MBA 学位；加入 a16z 前曾任私募股权机构 TA Associates 副总裁（参与 ZoomInfo/DiscoverOrg 等董事会），早期先后任职于 DCM Ventures、Radicle Impact、波士顿咨询（BCG）及摩根士丹利（Morgan Stanley）。
+- 投资方向与公开输出：重点覆盖企业软件、AI 基础设施与应用层（代表投资及董事席位包括 Wiz、Hex、Sourcegraph、Crossbeam 与 Character.AI 等），并作为主讲人参与 State of Markets（Sep 2026）深度复盘软件商业化分化与 AI 渗透率（[a16z 主页](https://a16z.com/author/sarah-wang/) · [State of Markets 播客](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

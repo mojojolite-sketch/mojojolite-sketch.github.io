@@ -8,6 +8,13 @@
   - Official Site（Philipp Schmid）：[机构／作者主页](https://www.philschmid.de/) · 登记对象 `digest-publisher-8e705e0ef5c001ff76c3d9bf` — Philipp Schmid 个人博客与 Context Engineering 一手文章发布站
   - X（Philipp Schmid）：[账号主页](https://x.com/_philschmid) · 登记对象 `digest-publisher-f6cf7434a036a24067651c3c` — Philipp Schmid 官方 X 账号
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与核心工作：Philipp Schmid，机器学习工程师与开发者关系技术负责人，2025 年加入 Google DeepMind 担任 Staff Engineer / Member of Technical Staff（MTS），负责 AI Agents 与 Gemini API 开发者体验及技术生态建设。
+- 过往履历：加入 Google DeepMind 前曾任开源 AI 平台 Hugging Face 技术负责人（Technical Lead）及开发者关系总监，主导与 AWS、Google Cloud 等云厂商的战略技术合作，并长期撰写大模型训练、微调与推理部署工程指南。
+- 近期研究与文章聚焦：个人站点 philschmid.de 为 Context Engineering 一手实践首发渠道，近期围绕 Gemini 4 Neon 总结长程编码代理的五层上下文重构策略（简化全局指令、强类型工具 Schema、按需加载 Skills、多模态自检及阶段交接以保全 Prompt Cache）（[个人博客](https://www.philschmid.de/) · [Gemini 4 Neon 长文](https://www.philschmid.de/gemini-4-neon-context-engineering) · [X 主页](https://x.com/_philschmid)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

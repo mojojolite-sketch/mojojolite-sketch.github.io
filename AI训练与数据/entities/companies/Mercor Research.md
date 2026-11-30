@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Mercor Research）：[机构／作者主页](https://www.mercor.com/research/) · 登记对象 `digest-publisher-cd4f09e023de226cec280b69` — Mercor 研究主页
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构归属与创立背景：AI 专家数据与模型评测平台 Mercor（2023 年由 Brendan Foody、Adarsh Hiremath 与 Surya Midha 创立）旗下的专职研究部门，官方主页位于 [mercor.com/research](https://www.mercor.com/research/)。
+- 核心研究与基准产品：围绕经济价值职业任务覆盖度与长程智能体能力验证开展研究，核心产出包括基于 O\*NET 923 种职业与 18,797 项任务测绘的 [Benchmark Map of the US economy](https://www.mercor.com/research/labor-index/benchmark-map/)（2026-10-16 发布，显示 90% 美国工作小时缺少现有 AI 基准覆盖）、APEX 评测体系及长程工程基准 [OWE-Bench](https://www.mercor.com/blog/introducing-owe-bench/)（2026-11-12 发布，对应论文 arXiv:2611.30017v1）。
+- 母体融资与独立披露边界：母公司 Mercor 于 2026-11-10 宣布完成 \$7.5 亿 D 轮融资（投后估值 \$200 亿，参投方包括 NVIDIA、Salesforce、Benchmark 等，见 [融资公告](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy)）；Mercor Research 作为内部研发机构，单独团队人数与经费预算公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

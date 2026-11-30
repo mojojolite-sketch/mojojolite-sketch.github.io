@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（Ping Labs (T3 Tools)）：[账号主页](https://github.com/pingdotgg) · 登记对象 `digest-publisher-fc6f5a1b86c38ce4c168f04b` — pingdotgg GitHub 组织
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：Ping Labs（实体名称包括 T3 Tools, Inc.，GitHub 组织为 [pingdotgg](https://github.com/pingdotgg)）于 2021 年左右创立、总部位于美国加州旧金山，曾入选 Y Combinator Winter 2022 批次（YC W22），由前 Twitch 工程师兼技术创作者 Theo Browne（t3dotgg）与 Mark Florkowski 联合创立，核心工程团队包括 Julius Marminge。
+- 核心产品与代表作品：早期以创作者视频协同工具 Ping.gg 起步，后全面拓展至全栈 TypeScript 与 AI 开发者工具生态，代表产品包括开源全栈脚手架 Create T3 App（T3 Stack）、全栈文件上传工具 UploadThing、多模型聚合对话应用 [T3 Chat](https://t3.chat/)，以及 2026 年 2 月开源的跨代理统一控制平面 [T3 Code](https://t3.codes/)（截至 2026 年 11 月 GitHub 星标超 8.3 万）。
+- 融资与商业化：获 Y Combinator 早期孵化与种子轮支持，通过 T3 Chat 订阅与 UploadThing 开发者服务变现；具体后期融资额、估值与营收公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》

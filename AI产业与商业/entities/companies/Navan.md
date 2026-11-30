@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Navan）：[机构／作者主页](https://navan.com/) · 登记对象 `digest-publisher-fd399d4ada84e0009c695ed4`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司定位与沿革：[Navan](https://navan.com/)（前身为 TripActions，2023 年更名）由 Ariel Cohen（CEO）与 Ilan Twig（CTO）于 2015 年创立，总部位于美国加州帕洛阿尔托，主营企业级差旅预订、企业支付卡与费用报销自动化平台。
+- 核心产品与 AI 能力：平台内嵌 AI 差旅与客服代理 Ava，直接接管高波动退改签与费用审批工作流；据 [a16z News 披露实证](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen)，Ava 在美国 FAA 空域停飞导致酒店租车预订翻倍、并发会话增至近 5 倍的脉冲下仍维持约 80% 自主解决率。
+- 资本与上市状态：公司于 2025-10-30 在纳斯达克上市（NASDAQ: NAVN），发行价 \$25.00/股、募资约 \$923M、IPO 初始估值约 \$6.2B（低于 2022 年 G 轮 \$9.2B 峰值），早期及上市后股东包括 Andreessen Horowitz（a16z）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

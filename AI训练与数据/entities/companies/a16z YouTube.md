@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - YouTube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de` — a16z 官方 YouTube 频道
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体归属与创立背景：美国风险投资机构 Andreessen Horowitz（a16z，2009 年由 Marc Andreessen 与 Ben Horowitz 创立，总部位于加州门洛帕克）的官方 YouTube 视频与播客分发频道，主页位于 [youtube.com/@a16z](https://www.youtube.com/@a16z)（机构主站见 [a16z.com](https://a16z.com/)）。
+- 内容定位与核心栏目：作为 a16z 投研观点、产业生态与创始人访谈的对外视频主入口，频道长期发布旗舰播客 *The a16z Show* 及硬核技术访谈子系列 *Working Theory*（由普通合伙人 Sarah Wang 等主持，2026-11 首期邀请 OpenAI CRO Mark Chen 与 Thinking Machines Lab 首席科学家 John Schulman 探讨「模型对齐模型」与递归自我改进，见 [视频切片](https://www.youtube.com/shorts/5OszlMNUZD0)），覆盖 AI 基础设施、企业软件、加密网络与生物科技领域。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

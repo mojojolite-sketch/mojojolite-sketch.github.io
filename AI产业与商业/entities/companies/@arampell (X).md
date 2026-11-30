@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@arampell (X)）：[账号主页](https://x.com/arampell) · 登记对象 `digest-publisher-bb31bb762e2987f62ac189f0`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实主体与任职：[@arampell](https://x.com/arampell) 为美国风险投资机构 Andreessen Horowitz（[a16z](https://a16z.com/)）普通合伙人（General Partner）Alex Rampell 的官方 X 账号。
+- 教育与创业履历：本科毕业于哈佛大学应用数学与计算机科学专业；作为连续创业者，曾于 2006 年将反欺诈公司 FraudEliminator 售予 McAfee，联合创立交易广告与支付平台 TrialPay（累计营收超 \$300M，2015 年被 Visa 收购），并参与联合创立先买后付平台 Affirm（NASDAQ: AFRM）。
+- 投资与研究定位：2015 年加入 a16z 出任普通合伙人，主投金融科技、支付清算、企业软件与消费互联网，兼任 Wise 等公司董事，长期关注支付网络冷启动与硬件端侧控制点演进。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

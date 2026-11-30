@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（英硅智能 (Insilico Medicine)）：[机构／作者主页](https://insilico.com/) · 登记对象 `digest-publisher-e74b428f5e3304442c919874` — 英硅智能（3696.HK），构建Pharma.AI（PandaOmics + Chemistry42）平台，特发性肺纤维化候选药Rentosertib（ISM001-055）完成IIa期临床；2026上半年营收1.063亿美元（+280% YoY）、净利润3,550万美元。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体与创立背景：英硅智能（Insilico Medicine，港交所代码 3696.HK）由 Alex Zhavoronkov 于 2014 年创立，是临床阶段生成式人工智能生物医药公司，于 2025 年 12 月在香港交易所主板上市。
+- 技术平台与管线：自主构建整合靶点发现（PandaOmics / Biology42）、生成式小分子设计（Chemistry42）与临床试验预测（InClinico / Medicine42）的 Pharma.AI 平台，并在苏州建有自动化机器人湿实验设施；核心自研特发性肺纤维化（IPF）候选药物 Rentosertib（ISM001-055）已完成 IIa 期临床试验。
+- 商业化与财务：依托软件授权及跨国药企管线 BD 授权变现，2026 上半年实现营收 \$106.3M（同比增 280%）、净利润 \$35.5M（[公司官网](https://insilico.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

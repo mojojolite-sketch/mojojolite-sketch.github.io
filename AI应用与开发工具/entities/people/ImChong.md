@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（ImChong）：[账号主页](https://github.com/ImChong) · 登记对象 `digest-publisher-0a41d763828de90272a133cf` — 独立具身智能与机器人工程笔记开源维护者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与教育任职：GitHub 账号 ImChong 的实名主体为常驻深圳的机器人控制与具身智能工程师刘冲（Chong Liu），本科毕业于迈阿密大学（Miami University），硕士毕业于哥伦比亚大学（Columbia University）机械工程系（机器人与控制方向），目前就职于人形机器人企业 BridgeDP Robotics，专注全身运动控制（WBC）、强化学习（RL）、模仿学习（IL）与 Sim2Real 迁移。
+- 开源项目与知识整理：长期维护高星开源仓库 Robotics_Notebooks（涵盖机器人工程知识图谱、课程逐页笔记与 Stanford CS146S 等 AI 原生软件工程一手核读），以及 Robot_Learning_Paper_Notebooks、Robot_Description_Gallery_Online 与 Robot_Retarget_Online 等可视化工具集。
+- 核心关注方向：具身智能学习管线、多智能体编程工作流与工程规范化评估（[个人主页](https://imchong.github.io/) · [GitHub 主页](https://github.com/ImChong) · [Robotics_Notebooks](https://github.com/ImChong/Robotics_Notebooks)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -8,6 +8,13 @@
   - Apple Podcasts（Founders Podcast）：[账号主页](https://podcasts.apple.com/us/podcast/founders/id1141877104) · 登记对象 `digest-publisher-25139973fa5e7b2d7c12502f` — Apple Podcasts 频道 ID 1141877104。
   - Spotify（Founders Podcast）：[账号主页](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) · 登记对象 `digest-publisher-654e9d5d43764f0d9a32f642` — Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体身份与入口：Founders Podcast 为 David Senra 于 2016 年 9 月在迈阿密创办的一人商业传记播客，官方网站为 [founderspodcast.com](https://www.founderspodcast.com/)，官方 RSS 托管于 [Megaphone](https://feeds.megaphone.fm/DSLLC6297708582)，并同步上线 Apple Podcasts（ID 1141877104）与 Spotify。
+- 内容运营与受众：仅由 David Senra 1 名全职员工配 2 名外包负责切片与封面，十年间精读 415 本纸质传记并累积 465 条音频条目，月均下载量超 20 万次，长期听众覆盖 Jeff Bezos、Tobi Lütke、Brian Armstrong 与 Michael Dell。
+- 商业模式与边界：放弃泛流量 CPM 插播，采用单期独家年费赞助（Ramp 为最大赞助商）及 \$1,500 终身买断的 [Ask Sage](https://www.founderspodcast.com/sage) 知识库双引擎变现，曾拒绝超 \$50M 收购邀约；精确年营收与利润数字公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

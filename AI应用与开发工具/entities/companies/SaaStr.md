@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（SaaStr）：[机构／作者主页](https://www.saastr.com/) · 登记对象 `digest-publisher-d86ba6dfaa2045e63567e11d` — B2B 软件创始人社区与基准研究发布平台。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：本词条为 B2B 软件行业社区、会议及基准研究平台，位于美国旧金山湾区，由 Jason Lemkin（电子签名公司 EchoSign 联合创始人兼前 CEO，该公司于 2011 年被 Adobe 以约 \$400M 收购）于 2012 年从个人博客与 Quora 专栏起步创立，官网为 [saastr.com](https://www.saastr.com/)。
+- 核心业务与代表作：运营全球规模领先的 B2B SaaS 创始人社区与年度大会 SaaStr Annual，同步运作专注于 B2B 与 AI 创业公司种子及 A 轮的附属风投基金 SaaStr Fund（曾投 Talkdesk、Pipedrive、Salesloft、Algolia 等）。2026 年团队精简至 3 名全职员工配合约 20 个生产级 AI 智能体（如基于 Replit 构建的 GTM 代理 10K 与 Muse）运营，核心研究输出包括对 [KeyBanc 2026 软件调研](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) 及 ICONIQ 人均 ARR 基准的深度拆解。
+- 财务与规模：2026 年自述整体营收逼近 \$20M（未经第三方审计），未接受外部 VC 股权融资。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

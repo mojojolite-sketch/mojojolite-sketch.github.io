@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@JorgeCondeBio (X)）：[账号主页](https://x.com/JorgeCondeBio) · 登记对象 `digest-publisher-3c6ae0e96dc805ef322682f0`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与现任职务：X 账号 @JorgeCondeBio 的实名主体为 Jorge Conde，现任风险投资机构 Andreessen Horowitz（a16z）Bio + Health 团队普通合伙人（General Partner），于 2017 年加入 a16z，主导生物技术、计算生物学、诊断工具与生命科学软件投资并担任多家被投企业董事。
+- 创业与高管履历：早年曾与基因组学先驱 George Church 联合创立人类基因组解读公司 Knome 并任 CEO（2015 年被 Tute Genomics 收购）；加入 a16z 前在基因调控药物公司 Syros Pharmaceuticals（NASDAQ: SYRS）历任首席战略官（CSO）、首席财务官（CFO）与首席产品官（CPO）。
+- 关注方向与行业对话：通过 a16z Bio + Health 播客与专栏长期探讨 AI 原生生物医药范式、药物研发全周期（Discovery/Development/Distribution）重构及临床监管智能化（[a16z 简介](https://a16z.com/author/jorge-conde/) · [X 主页](https://x.com/JorgeCondeBio)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

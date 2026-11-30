@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - website（KeyBanc Capital Markets）：[机构／作者主页](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) · 登记对象 `digest-publisher-d4bd5ceacfc224825dab936f` — KeyCorp 旗下企业及投资银行部门，连续 17 年发布年度软件基准调研。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：KeyBanc Capital Markets Inc.（简称 KBCM）是美国大型银行金融控股集团 KeyCorp（NYSE: KEY，总部位于俄亥俄州克利夫兰）旗下的企业与投资银行及证券经纪部门；其前身可追溯至 1998 年 KeyCorp 以约 \$580M 收购的克利夫兰投行 McDonald & Co.，2007 年起统一以 KeyBanc Capital Markets 品牌开展资本市场业务，官网为 [key.com](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html)。
+- 核心业务与研究产出：主营机构股债承销、并购顾问、杠杆融资与行业卖方研究。在科技与企业软件投研领域，KBCM 连续 17 年发布非上市 SaaS/软件基准年度调研（常与 Sapphire Ventures 联合发布），追踪 ARR 增速、毛利率、NDR 与销售效率等指标；[2026 年第 17 届 AI x Software Benchmark](https://www.prnewswire.com/news-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-followed-302939303.html)（81 家样本）系统披露了软件商在 Token 成本与客户 AI 自研替代下的财务分化。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

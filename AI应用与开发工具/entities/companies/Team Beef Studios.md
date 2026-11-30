@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Team Beef Studios）：[机构／作者主页](https://www.teambeefvr.com/) · 登记对象 `digest-publisher-e4ec4307de9ec6d1d723a836` — 2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引擎 VR 移植与商业 VR 发行。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：Team Beef 最初于 2019 年作为独立 VR 模组开发集体成立，2025 年正式注册成立商业游戏移植公司 Team Beef Studios（官网 [teambeefvr.com](https://www.teambeefvr.com/)），核心创始人包括 Simon Brown（DrBeef，技术总监）、Grant Bagwell（BaggyG，工作室负责人）与 Mark Diekneite（设计总监），团队以远程分布式协作（核心成员主要位于英国等欧洲地区）方式运营。
+- 核心产品与代表作品：长期专注于经典第一人称射击游戏 6DoF VR 移植。开源免费侧载模组涵盖 Doom3Quest、QuestZDoom、QuakeQuest、Quake2Quest、Quake3Quest 与 RTCWQuest；2025 年起转向商业官方移植发行，2026 年 4 月在 Steam、PSVR2 与 Meta Quest 上线商业版《WRATH: Aeon of Ruin VR》，并正开发《Postal 2 VR》与《Postal 2 Redux》。2025–2026 年获前 id Software 联合创始人 [John Carmack](https://x.com/ID_AA_Carmack/status/2075319665564234012) 公开提出 \$1M 销售担保以推动微软授权经典 VR 移植上架 Quest 商店。
+- 融资与财务：依托社区 Patreon 捐赠及商业发行合作分成运营，外部股权融资与营收数据公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Ezra Erives）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) · 登记对象 `digest-publisher-48b26cd762151bca17ce0088` — MIT 6.S184 Flow Matching and Diffusion Models 讲义共同作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术履历与机构隶属：麻省理工学院（MIT）数学与计算机科学理学学士（2020–2024），2024–2025 年于 MIT CSAIL 完成工程硕士（M.Eng.）学位，师从 Tommi Jaakkola 教授并与 Bowen Jing、Peter Holderrieth 长期合作，个人主页位于 [eerives.me](https://eerives.me/)，论文索引见 [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra)。
+- 产业经历与代表产出：研究聚焦生成式建模、随机微分方程与计算结构生物学，代表成果包括与 Peter Holderrieth 合著的 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（[arXiv:2506.02070](https://arxiv.org/abs/2506.02070)，第 7 章系统梳理连续时间马尔可夫链离散扩散）、蛋白质结构预测模型 *EigenFold*、*Verlet Flows* 及 *Continuously Tempered Diffusion Samplers*；并曾任职于 D.E. Shaw Research 与 Divergence Labs。其当前最新全职就职机构与职级公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Discrete Diffusion Models》

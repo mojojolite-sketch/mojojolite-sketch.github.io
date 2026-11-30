@@ -8,6 +8,13 @@
   - FinanceWire / Webdisclosure（分发）（Broccoli）：[机构入口](https://broccoli.com/) · 登记对象 `digest-publisher-1b10759ea092a3c315ecbd9a` — • 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披露。
   - Official Site（Broccoli）：[机构／作者主页](https://www.broccoli.com/) · 登记对象 `digest-publisher-fd531c2acb1186e6f2bd8863` — 面向美国家庭服务承包商的垂直 AI Workforce 平台（HQ: San Francisco, CA），前身为 YC W22 Telematica。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：总部位于美国加州旧金山，由 AJ Jain（CEO）与 Aditya Ketkar 联合创立，前身为 Y Combinator Winter 2022 批次的欧洲能源管理公司 Telematica，2024 年初转型切入美国家庭服务业，并吸纳首位客户 Armstrong Plumbing 原 CEO Marcelle Flowers 出任 Chief Industry Officer，官网为 [broccoli.com](https://www.broccoli.com/)。
+- 核心产品与业务：面向 HVAC、水暖、屋顶、光伏与清洁等蓝领承包商提供 AI Workforce 平台，封装 8 类岗位代理与 Voice Studio 声纹克隆，双向读写 ServiceTitan、Housecall Pro 等派工系统；据官方新闻稿已服务超 1,500 家企业、处理逾 1,000 万次对话与 250 万次预约，团队规模达 160 人。
+- 融资与估值：据 [FinanceWire 官方新闻稿](https://www.webdisclosure.com/press-release/broccoli-raises-52m-led-by-khosla-ventures-to-help-home-services-businesses-book-more-jobs-and-keep-customers-So2mNmsdWQy)（2026-10-28）与媒体拆解，A 轮（\$22M）与 B 轮（\$30M）累计融资 \$52M，均由 Khosla Ventures 领投、YC 与 Operator Partners 参投；Fortune 报道投后估值达 \$300M，但官方新闻稿未披露估值及具体 ARR 数值。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

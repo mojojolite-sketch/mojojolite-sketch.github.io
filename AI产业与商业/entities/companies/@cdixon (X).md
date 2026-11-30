@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@cdixon (X)）：[账号主页](https://x.com/cdixon) · 登记对象 `digest-publisher-44c1c15e7a3fbf5a7c48847d` — Chris Dixon（a16z General Partner / Managing Partner）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实主体与任职：[@cdixon](https://x.com/cdixon) 为风险投资机构 [Andreessen Horowitz（a16z）](https://a16z.com/) 普通合伙人兼 [a16z crypto](https://a16zcrypto.com/) 创始人及管理合伙人 Chris Dixon 的官方 X 账号。
+- 教育与创业履历：获哥伦比亚大学哲学学士与硕士学位及哈佛商学院 MBA；曾联合创立网络安全公司 SiteAdvisor（2006 年被 McAfee 收购）与推荐引擎 Hunch（2011 年被 eBay 收购），并作为早期天使投资人参与 Stripe、Pinterest 与 Oculus 投资。
+- 投资与研究定位：2012 年底加入 a16z，2018 年创立加密基金 a16z crypto（管理规模超 \$7B），2024 年出版《[Read Write Own](https://readwriteown.com/)》，聚焦开放协议生态、去中心化网络与技术周期演化。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

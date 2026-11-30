@@ -8,6 +8,12 @@
   - Official Website（Christina Qi）：[机构／作者主页](https://www.christinaqi.com/) · 登记对象 `digest-publisher-e140d7df94d9ddb9781c489f` — Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。
   - X（Christina Qi）：[账号主页](https://x.com/christinaqi) · 登记对象 `digest-publisher-03c74f2b0385ef66f1118a2d` — Databento CEO Christina Qi 官方 X 账号主页。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与早期创业：麻省理工学院（MIT）理学学士（2013 年毕业）。2012 年本科就读期间与团队联合创立高频量化对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元，该基金于 2020 年结束运营（个人主页见 [christinaqi.com](https://www.christinaqi.com/)，官方 X 见 [@christinaqi](https://x.com/christinaqi)）。
+- 现任职务与代表成果：2019 年与前 Domeyard 核心成员 Luca Lin（CTO）共同创立实时及历史市场数据平台 [Databento](https://databento.com/) 并出任 CEO，主导以 39 人精简团队建设 Equinix NY4/FR2 等共置抓包节点及开源格式 DBN；2026 年 7 月与 11 月公司连续完成 \$97M B 轮与 \$100M C 轮融资（投后估值 \$1.1B，见 [C 轮公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)），签约全球前六大前沿 AI 实验室中的 5 家。个人持股比例公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

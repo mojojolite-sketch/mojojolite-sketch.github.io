@@ -10,6 +10,13 @@
   - rss（David Senra）：[账号主页](https://feeds.megaphone.fm/david-senra) · 登记对象 `digest-publisher-171d6162f8d2ca52cb958850` — David Senra 节目可自动采集 RSS 源
   - x（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — David Senra 个人官方 X 账号
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 核心身份与履历：David Senra，美国科技与商业播客创作者，毕业于中佛罗里达大学（University of Central Florida），早期曾经营小型服务企业与反骚扰电话软件创业公司，2016 年在迈阿密创立 Founders 播客并常驻迈阿密独立制作，同期运营同名长篇访谈节目 David Senra（davidsenra.com）。
+- 内容与研究模式：以系统性精读历史企业家与工业家传记（Founders 已累计数百期）为基础，延伸至与当代一线科技公司创始人的数小时深度对话，代表访谈包括 Shopify CEO Tobi Lütke 与 Coinbase CEO Brian Armstrong 等双期长篇实录。
+- 关注方向：聚焦创始人模式（Founder Mode）、组织规则代码化治理（如 Shopify OS 与 Coinbase Brain）、企业级 AI 研发工作流及资本配置决策（[官网与文字实录](https://www.davidsenra.com/) · [Founders 播客](https://www.founderspodcast.com/) · [X 主页](https://x.com/davidsenra)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Official Site（Cognizant）：[机构／作者主页](https://www.cognizant.com/) · 登记对象 `digest-publisher-44c90218b366ea08d1e4ae36` — IT 服务集成商，与 Cognition 合作培训超 3,000 名员工并主导 Odyssey Logistics 交付
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：Cognizant Technology Solutions（NASDAQ: CTSH）创立于 1994 年 1 月（最初为 Dun & Bradstreet 旗下技术部门，1998 年上市），总部位于美国新泽西州 Teaneck，现任 CEO 为 Ravi Kumar S.（2023 年 1 月履新），官网为 [cognizant.com](https://www.cognizant.com/)。
+- 核心业务与 AI 合作：全球大型信息技术咨询、企业软件系统现代化与业务流程外包（BPO）服务商，2025 财年营收约 \$21.11B。在 AI 编码交付领域与 Cognition 建立战略合作，培训超 3,000 名内部顾问认证使用 Devin，并联合为 [Odyssey Logistics](https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving) 完成运输管理系统重构，实现约 37% 净成本节约。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
