@@ -68,6 +68,6 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
-- ← Ziwei Liu · 任职 / 隶属 · Advisor（rule_verified/verified）
+- ← [Ziwei Liu](../people/Ziwei%20Liu.md) · 任职 / 隶属 · Advisor（rule_verified/verified）
 - ← Hao Li · 任职 / 隶属 · Project Lead（rule_verified/verified）
 - ← Zhaoxi Chen · 任职 / 隶属 · Project Lead（rule_verified/verified）

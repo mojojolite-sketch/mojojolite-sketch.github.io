@@ -204,6 +204,39 @@
     .rec-score { font-family: var(--font-mono); font-size: 14.5px; color: var(--accent); }
     .rec-act { font-size: 12.5px; color: var(--ink-blue); margin-top: 3px; }
     .rec-accent { font-size: 12.5px; color: var(--accent); margin-top: 3px; }
+    .bw-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      padding: 12px 16px;
+      margin: -4px 0 14px;
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+    }
+    .bw-stat {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .bw-stat-lbl {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .bw-stat-val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .bw-table { table-layout: auto; width: 100%; }
+    .col-bw-date { min-width: 102px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+    .col-bw-subj { min-width: 180px; width: 24%; }
+    .col-bw-cap { min-width: 145px; width: 18%; font-size: 13px; }
+    .col-bw-mech { min-width: 240px; width: 38%; font-size: 13.5px; line-height: 1.55; }
+    .col-bw-src { min-width: 112px; font-size: 13px; white-space: nowrap; }
+    .col-bw-src a { color: var(--ink-blue); }
+    .bw-co { font-size: 14.5px; color: var(--ink); }
+    .bw-status { color: var(--accent); }
     .muted { color: var(--muted); }
     @media (max-width: 960px) {
       .signal-spread { grid-template-columns: minmax(0, 1fr); gap: 16px; }
@@ -222,18 +255,20 @@
         align-items: center;
       }
       .signal-media .living-frame { height: 210px; }
-      .rec-table, .rec-table tbody, .rec-table tr, .rec-table td {
+      .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
+      .bw-table, .bw-table tbody, .bw-table tr, .bw-table td {
         display: block;
         width: 100%;
         min-width: 0;
         white-space: normal;
       }
-      .rec-table thead { display: none; }
-      .rec-table tr {
+      .rec-table thead, .bw-table thead { display: none; }
+      .rec-table tr, .bw-table tr {
         padding: 10px 0;
         border-bottom: 1px solid var(--rule);
       }
-      .rec-table th, .rec-table td {
+      .rec-table th, .rec-table td,
+      .bw-table th, .bw-table td {
         min-width: 0;
         width: 100%;
         white-space: normal;
@@ -269,6 +304,7 @@
           <a href="#signals">当日更新 (10)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
+          <a href="#bubble-watch">泡沫追踪 (7)</a>
           <a href="../研究工具与信源/信源库.md">信源库</a>
         </nav>
       </div>
@@ -451,13 +487,13 @@
                         <span class="signal-idx">10</span>
                         <span class="signal-sec">AI应用与开发工具</span>
                       </div>
-                      <div class="signal-rail-src">信源：<a href="https://sources.news/p/factory-ceo-agi-is-already" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
+                      <div class="signal-rail-src">信源：<a href="https://sources.news/p/factory-ceo-agi-is-already" target="_blank" rel="noopener">Sources (Alex Heath) · Factory ↗</a></div>
                       <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
                     </div>
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md">AI coding CEO isn&#x27;t sure &quot;engineering&quot; will exist in the future</a></h3>
                       <p class="signal-takeaway">Thanks to the show&#x27;s premier sponsors: Granola, Atlassian, and Mercury.</p>
-                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://sources.news/p/factory-ceo-agi-is-already" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://sources.news/p/factory-ceo-agi-is-already" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath) · Factory) ↗</a></div>
                     </div>
                   </div>
                 </article>
@@ -512,33 +548,167 @@
               <td class="col-rec-subj"><a href="https://www.youtube.com/@ycombinator" target="_blank" rel="noopener" class="rec-name">Y Combinator ↗</a><div class="rec-sub">血缘拓荒 · AI应用与开发工具 · 专栏/账号 · 利益标注：投资方叙事</div></td>
               <td class="col-rec-chan"><a href="https://www.youtube.com/@ycombinator" target="_blank" rel="noopener">YouTube @ycombinator ↗</a><br><a href="https://www.youtube.com/watch?v=Zyw-YA0k3xo" target="_blank" rel="noopener">YouTube RSS ↗</a><br><a href="https://www.ycombinator.com/" target="_blank" rel="noopener">官网 (ycombinator.com) ↗</a><div class="rec-sub">自动Feed</div></td>
               <td class="col-rec-ev"><div><span class="muted">血缘：</span>Y Combinator ─引用→ a16z ─同一主体/引用→ a16z · YouTube频道</div><div><span class="muted">代表作：</span><a href="https://www.ycombinator.com/companies/circleback" target="_blank" rel="noopener">Circleback: AI-powered meeting notes and automations | Y Combinator ↗</a> <span class="rec-mono">(1.3/1.0/0.0)</span></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.67</div><div class="rec-sub">先验 0.85 · 品味 0.45 (n=6) · 关系网 4 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-score"><div class="rec-score">0.67</div><div class="rec-sub">先验 0.85 · 品味 0.45 (n=6) · 关系网 8 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener" class="rec-name">Amazon Web Services (AWS) ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号 · 利益标注：厂商</div></td>
               <td class="col-rec-chan"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener">SEC CIK:0001018724 ↗</a><br><a href="https://aws.amazon.com/" target="_blank" rel="noopener">官网 (aws.amazon.com) ↗</a><br><a href="https://ir.aboutamazon.com/" target="_blank" rel="noopener">官网 (ir.aboutamazon.com) ↗</a><div class="rec-sub">自动Feed</div></td>
               <td class="col-rec-ev"><div><span class="muted">血缘：</span>Amazon Web Services (AWS) ─被投→ OpenAI ─合著/同一主体→ OpenAI</div><div><span class="muted">代表作：</span><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm" target="_blank" rel="noopener">Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+3 ↗</a> <span class="rec-mono">(1.7/1.2/0.0)</span></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.58</div><div class="rec-sub">先验 0.52 · 品味 0.53 (n=4) · 关系网 30 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-score"><div class="rec-score">0.58</div><div class="rec-sub">先验 0.52 · 品味 0.53 (n=4) · 关系网 31 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener" class="rec-name">Amazon.com, Inc. (NASDAQ: AMZN) ↗</a><div class="rec-sub">试用转正 · 分布式计算 · 公司 · 利益标注：厂商</div></td>
               <td class="col-rec-chan"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener">SEC CIK:0001018724 ↗</a><br><a href="https://ir.aboutamazon.com/" target="_blank" rel="noopener">官网 (ir.aboutamazon.com) ↗</a><br><a href="https://www.aboutamazon.com/" target="_blank" rel="noopener">官网 (aboutamazon.com) ↗</a><div class="rec-sub">自动Feed</div></td>
               <td class="col-rec-ev"><div><span class="muted">血缘：</span>Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─合著/同一主体→ OpenAI</div><div><span class="muted">代表作：</span><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm" target="_blank" rel="noopener">Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+3 ↗</a> <span class="rec-mono">(1.7/1.2/0.0)</span></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.57</div><div class="rec-sub">先验 0.50 · 品味 0.53 (n=4) · 关系网 30 边</div><div class="rec-act">建议继续验证/转正</div></td>
+              <td class="col-rec-score"><div class="rec-score">0.57</div><div class="rec-sub">先验 0.50 · 品味 0.53 (n=4) · 关系网 31 边</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
-              <td class="col-rec-subj"><a href="https://github.com/mihail911" target="_blank" rel="noopener" class="rec-name">Mihail Eric ↗</a><div class="rec-sub">血缘拓荒 · AI应用与开发工具 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://github.com/mihail911" target="_blank" rel="noopener">GitHub @mihail911 ↗</a><br><a href="https://x.com/mihail_eric" target="_blank" rel="noopener">X @mihail_eric ↗</a><br><a href="https://www.mihaileric.com/" target="_blank" rel="noopener">官网 (mihaileric.com) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Mihail Eric ─同一主体→ Mihail Eric ─任职→ Stanford University ─任职→ Andrew Huberman</div><div><span class="muted">代表作：</span><a href="https://github.com/mihail911/modern-software-dev-assignments" target="_blank" rel="noopener">mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici ↗</a> <span class="rec-mono">(1.0/1.2/0.0)</span></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.51</div><div class="rec-sub">先验 0.44 · 品味 0.47 (n=1) · 关系网 5 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-subj"><a href="https://github.com/xingang2" target="_blank" rel="noopener" class="rec-name">Xingang Guo ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号</div></td>
+              <td class="col-rec-chan"><a href="https://github.com/xingang2" target="_blank" rel="noopener">GitHub @xingang2 ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Xingang Guo ─同一主体→ Xingang Guo ─任职→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a> <span class="rec-mono">(1.3/1.5/0.0)</span></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.52</div><div class="rec-sub">先验 0.44 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
         </table>
       </div>
       <p class="rec-caption">低信噪比降级观察：海伦子Hellen · YouTube频道（30d 采纳 0 / 忽略 54，SNR 0.02）</p>
+    </section>
+
+    <section class="panel" id="bubble-watch">
+      <div class="ed-sec-head">
+        <h2><span class="sec-no">04</span>泡沫消散追踪</h2>
+        <span class="sec-aside">1 家/30天 · 累计 7 家</span>
+      </div>
+      <p class="rec-caption">追踪高估值或明星 AI 公司倒闭、清算与折价退场案例，量化周期冷却速率与资本消耗轨迹。</p>
+      <div class="bw-metrics" aria-label="泡沫消散滚动指标"><div class="bw-stat"><span class="bw-stat-lbl">近 30 天</span><span class="bw-stat-val">1 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">近 90 天</span><span class="bw-stat-val">2 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计收录</span><span class="bw-stat-val">7 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计融资耗散</span><span class="bw-stat-val">$3.2B</span></div></div>
+      <div class="table-wrap">
+        <table class="bw-table">
+          <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="col-bw-date">2026-11-29</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Rocket (Rocket.new / DhiWise)</div>
+                <div class="rec-sub"><span class="bw-status">关服清算</span> · AI应用与开发工具 · 投资方：Salesforce Ventures、Accel、Together Fund</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 $25.2M</div>
+                <div class="rec-sub">峰值 约 $60M 实收估值（曾按 $500M 洽谈 B 轮）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服</div>
+                <div class="rec-sub">冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">一手报道 ↗</a> · <a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md">导读</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2026-10-13</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Character.AI</div>
+                <div class="rec-sub"><span class="bw-status">破产重整</span> · AI产业与商业</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 $150M+ 股权融资</div>
+                <div class="rec-sub">峰值 $2.7B（2024 Google 交易口径；2022 独角兽）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney</div>
+                <div class="rec-sub">核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2025-05-20</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Builder.ai (Engineer.ai)</div>
+                <div class="rec-sub"><span class="bw-status">破产重整</span> · AI应用与开发工具 · 投资方：Qatar Investment Authority、Microsoft、Insight Partners</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $450M</div>
+                <div class="rec-sub">峰值 逾 $1B（约 $1.5B）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零</div>
+                <div class="rec-sub">多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2025-02-18</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Humane</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Sam Altman、Tiger Global、SoftBank</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $230M</div>
+                <div class="rec-sub">峰值 未公开披露</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服</div>
+                <div class="rec-sub">无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-11-13</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Forward (Forward Health)</div>
+                <div class="rec-sub"><span class="bw-status">关服清算</span> · AI医药 · 投资方：Khosla Ventures、Founders Fund、SoftBank</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $400M（报道口径约 $657M）</div>
+                <div class="rec-sub">峰值 $1B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人</div>
+                <div class="rec-sub">脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本</div>
+              </td>
+              <td class="col-bw-src"><a href="https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-06-28</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Adept AI</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI应用与开发工具 · 投资方：NVIDIA、Microsoft、Atlassian</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $415M</div>
+                <div class="rec-sub">峰值 约 $1B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型</div>
+                <div class="rec-sub">同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-03-21</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Inflection AI</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Microsoft、Reid Hoffman、Greylock</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 约 $1.525B</div>
+                <div class="rec-sub">峰值 约 $4B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室</div>
+                <div class="rec-sub">面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            </tbody>
+        </table>
+      </div>
     </section>
 
     <footer class="folio-foot">

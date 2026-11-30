@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 核心定位与说明：披露 Rocket.new 2025-09 \$15M 种子轮详细运营指标与投资人邮件置评
 - 关联账号与官方入口：
-  - media（TechCrunch）：[机构／作者主页](https://techcrunch.com/) · 登记对象 `digest-publisher-b2f30b8ca0dd850e32cf1fa9`
+  - web（TechCrunch）：[机构／作者主页](https://techcrunch.com/) · 登记对象 `digest-publisher-b2f30b8ca0dd850e32cf1fa9` — 披露 Rocket.new 2025-09 \$15M 种子轮详细运营指标与投资人邮件置评
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 

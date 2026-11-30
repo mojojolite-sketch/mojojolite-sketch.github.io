@@ -34,5 +34,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Skild AI · 任职 / 隶属 · CEO（decision1_verified/verified）
+- → [Skild AI](../companies/Skild%20AI.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
 - → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 任职 / 隶属 · 教授/作者（rule_verified/verified）
