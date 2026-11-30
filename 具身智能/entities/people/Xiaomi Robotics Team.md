@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Xiaomi Robotics Team）：[作者索引](https://arxiv.org/search/cs?query=Xiaomi+Robotics&searchtype=all) · 登记对象 `digest-publisher-031e58088a0982d9c3fd4c4f`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 团队性质与核心成员：本条目为小米集团旗下 [Xiaomi Robotics](../companies/Xiaomi%20Robotics.md)（[Xiaomi Tech](../companies/Xiaomi%20Tech.md) 机器人实验室与事业部）研发团队的集体署名入口，由小米机器人事业部副总经理向迪昀（Diyun Xiang）等核心研发骨干及算法工程团队构成（核心论文署名涵盖 Jun Guo、Piaopiao Jin、Yifei Su、Qiao Sun、Quanyun Zhou 等）。
+- 核心研究与产品主业：推进人形机器人从传统运控向端侧实时 VLA 及大规模 UMI/真机数据驱动范式转型，研发开源大小脑混合 VLA 模型 Xiaomi-Robotics-0（[arXiv:2602.12684](https://arxiv.org/abs/2602.12684)，RTX 4090 上 80 ms 延迟）与依托超 10 万小时 UMI 预训练的 Xiaomi-Robotics-1（[arXiv:2607.15330](https://arxiv.org/abs/2607.15330)）。
+- 产线落地与入口：推动全尺寸人形机器人在小米汽车工厂中控台侧盖板分拣工位开展 8 小时作业验证；代码与模型见 [Xiaomi-Robotics-1 官方仓库](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) 及 [arXiv 团队检索](https://arxiv.org/search/cs?query=Xiaomi+Robotics&searchtype=all)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,9 @@
   > , an advanced vision-language-action (VLA) model optimized for high performance and fast and smooth real-time execution. — 原文提取
 - Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories（Xiaomi Robotics）· [原站](https://arxiv.org/abs/2607.15330) · [本地原件](../../../../raw/0862d4689280e14668e215bb74daa62ef02baa9fe709b7307f843dc0333dfdc2) · 版本 `digest-material-0862d4689280e14668e215bb74daa62ef02baa9fe709b7307f843dc0333dfdc2@1`
   > , a foundational vision-language-action (VLA) model capable of (1) following diverse language instructions to perform a wide range of mobile manipulation tasks in unseen environments out-of-the-box, and (2) efficiently adapting to novel downstream tasks with minimal fine-tuning data. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Xiaomi Tech](../companies/Xiaomi%20Tech.md) · 任职 / 隶属 · robotics R&D division（rule_verified/verified）
+- → [Xiaomi Robotics](../companies/Xiaomi%20Robotics.md) · 任职 / 隶属 · Research & Engineering Team（rule_verified/verified）

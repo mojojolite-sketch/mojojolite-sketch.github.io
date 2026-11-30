@@ -8,6 +8,13 @@
   - X（Perceptron Inc.）：[账号主页](https://x.com/perceptroninc) · 登记对象 `digest-publisher-adfc26a1e9dd36e77f27f0c8` — Perceptron 官方社交账号，发布模型与 API 动态。
   - 机构官网（Perceptron）：[机构／作者主页](https://perceptron.inc/) · 登记对象 `digest-publisher-ae82d6c798439455aaadc2cd` — 物理智能基础模型公司，研发第一视角视频理解与机器人训练 API（Egocentric 1.0 与 Mk1.5 系列）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：2024 年 11 月创立的美国物理 AI 与视觉基础模型初创公司（官方 X 为 `@perceptroninc`，与同名 Web3 项目 Perceptron Network 无关），由前 Meta FAIR 研究科学家 Armen Aghajanyan 与 Akshat Shrivastava 联合创立，总部位于美国，具体所在城市公开资料未披露（[官网](https://perceptron.inc/)）。
+- 核心产品与技术：专注面向空间计算与机器人训练的第一视角视觉模型与 API，早期推出基础模型 Isaac 0.5；2026 年 11 月 4 日发布自助式异步批处理 API [Egocentric 1.0](https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0) 及 3D 手部重建模型 Mk1.5，将无标定单目视频转为亚秒级子任务时间线（\$9/小时）、单手标签与 3D 手部网格（全套 \$29/小时）。
+- 融资情况：2026 年 8 月披露完成 Bessemer Venture Partners 领投的 \$21M 风险融资。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,10 @@
 
 - Introducing Perceptron Egocentric 1.0（Perceptron AI）· [原站](https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1G5dJo66Oc3eUUX2eTCnu4HZx8eiLPIGp/view?usp=drivesdk) · 版本 `digest-material-d30c8a2328407de82a32187a2df30a4343b5e55b8bf34e890407e9ae2c40b63c@1`
   > Today we're releasing Perceptron Egocentric 1.0, a self-service API that turns first-person human and robot video into structured training data for robotics. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Akshat Shrivastava · 创立 · Co-founder & CTO（rule_verified/verified）
+- ← Armen Aghajanyan · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← Bessemer Venture Partners · 投资 / 领投 · Lead · Early（rule_verified/verified）

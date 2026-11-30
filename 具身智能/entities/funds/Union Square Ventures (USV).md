@@ -35,4 +35,4 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → [Machenta](../companies/Machenta.md) · 投资 / 领投 · \$40M · Seed Co-Lead [2026-10-27..至今]（decision1_verified/verified）
+- → [Machenta](../companies/Machenta.md) · 投资 / 领投 · Co-lead · \$40M · Seed [2026-10-27..至今]（rule_verified/verified）

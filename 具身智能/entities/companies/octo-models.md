@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（octo-models）：[账号主页](https://github.com/octo-models) · 登记对象 `digest-publisher-fdb416a38895da353123d87f` — 发布 Octo-Small 27M 与 Octo-Base 93M 权重
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号穿透与研究联盟：GitHub 组织 `octo-models`（[GitHub 主页](https://github.com/octo-models)）为开源通用机器人策略项目 Octo 的官方代码与权重发布仓库，由学术研究合作组 Octo Model Team 联合维护，并非商业企业。核心团队汇聚 UC Berkeley（BAIR，含 Dibya Ghosh、Homer Rich Walke、Karl Pertsch、Kevin Black、Sergey Levine）、斯坦福大学（Chelsea Finn、Dorsa Sadigh、Joey Hejna）、CMU 与 Google DeepMind（Quan Vuong、Ted Xiao）学者。
+- 核心成果与定位：2024 年 5 月发表论文 [Octo](https://arxiv.org/abs/2405.12213)（arXiv:2405.12213），基于 Open X-Embodiment 80 万条轨迹预训练模块化 Transformer 策略，开源 Octo-Small（27M）与 Octo-Base（93M）权重，首创 Readout Tokens 与 Diffusion Action Head 解决连续动作均值塌缩。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

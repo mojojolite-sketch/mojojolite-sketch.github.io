@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（KUKA）：[机构／作者主页](https://www.kuka.com/) · 登记对象 `digest-publisher-f0bfc5063a51e7b6c7de2c2c` — 记录1973年KR FAMULUS及2019 QUANTEC等里程碑
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：1898 年由 Johann Joseph Keller 与 Jakob Knappich 创立于德国奥格斯堡，总部至今设于奥格斯堡（[KUKA 官网](https://www.kuka.com/)）。2016 年美的集团发起要约收购成为控股股东，2022 年美的以每股 80.77 欧元完成全面私有化退市，KUKA 现为美的全资子公司。
+- 核心产品与历史：全球工业机器人「四大家族」之一，1973 年推出全球首台 6 轴全机电驱动工业机械臂 KR FAMULUS，1996 年推出 PC-based 控制器 KR C1，2010 年发布重载系列 KR QUANTEC（2019 年累计交付破 10 万台），并拓展 LBR iiwa 协作臂（[历史档案](https://www.kuka.com/en-de/company/iimagazine/2023/12/homeofrobotik-robotikgeschichte)）。
+- 商业规模：依托汽车焊装系统集成与欧洲工业总线生态构建壁垒，公开媒体报道其 2023 年年营收约 40.5 亿欧元。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,11 @@
 
 - KUKA: Home of Robotik - Robotikgeschichte（KUKA）· [原站](https://www.kuka.com/en-de/company/iimagazine/2023/12/homeofrobotik-robotikgeschichte) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1lfsPIc5ht7MDRd3dbjABvtRHdsGRAE4x/view?usp=drivesdk) · 版本 `digest-material-2c12f05c45696985e6ce905d4fcf4d5d72a35e83295b31e28801e907983bcb70@2`
   > Robots that make work and life easier for people: 50 years ago, this vision became reality in Augsburg. With the KR FAMULUS, the world's first industrial robot with an electric motor started work. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Yaskawa Electric Corporation](../companies/Yaskawa%20Electric%20Corporation.md) · 竞争 / 对标（rule_verified/verified）
+- ← [FANUC](../companies/FANUC.md) · 竞争 / 对标（rule_verified/verified）
+- ← Midea Group · 并购 / 接盘（rule_verified/verified）
+- ← [ABB](../companies/ABB.md) · 竞争 / 对标（rule_verified/verified）

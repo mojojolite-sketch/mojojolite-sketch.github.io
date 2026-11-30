@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 播客 RSS（Huberman Lab Podcast RSS）：[账号主页](https://feeds.megaphone.fm/hubermanlab) · 登记对象 `digest-publisher-9f927302ecdf1b4c7d691b8f` — 播客音频与单集元数据官方分发源
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与幕后主体：本条目为《Huberman Lab》播客依托 Megaphone 托管分发的官方 RSS 音频订阅源（feeds.megaphone.fm/hubermanlab），提供完整单集发布日期、音频流与结构化 Show Notes 元数据。背后主持与核心内容主体为斯坦福大学医学院神经生物学与眼科学副教授 Andrew D. Huberman，商业制播由其联合创立的 Scicomm Media LLC 运营。
+- 学术与信源用途：RSS 源与官网 Show Notes 共同构成节目索引底座（如 2023-12-18 Robert Lustig 糖代谢专题与 2026-11-16 Paul Stamets 菌菇专题），在 YouTube 原片或付费墙逐字稿受限时可作为官方单集元数据与引文核对通道。
+- 一手入口：[官方 RSS Feed](https://feeds.megaphone.fm/hubermanlab) · [Huberman Lab 官网](https://www.hubermanlab.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

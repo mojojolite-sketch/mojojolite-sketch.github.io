@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Hugging Face（Cylingo (心言集团)）：[账号主页](https://huggingface.co/Cylingo) · 登记对象 `digest-publisher-696c61fdaf5b005dcd4029ff`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：前身为 2011 年成立于北京的力拓飞远科技（测测集团），2024 年 6 月更名为心言集团，总部位于中国北京，创始人、董事长兼 CEO 为任永亮（[集团官网](https://www.cylingo.com/)）。
+- 核心产品与具身布局：旗下拥有泛心理平台「测测 App」（累计超 6,600 万注册用户），在 Hugging Face 开源基于 Qwen3-14B 与 Qwen2-VL-2B 微调的心元大模型（[模型主页](https://huggingface.co/Cylingo)）；2025 年孵化子公司心言机器人，2026 年 10 月发售家庭陪伴机器人 Bubbo 1（售价 9,499 元，[官网](https://www.xyrobot.com/)）。
+- 融资历程：集团曾获九合创投、远瞻资本、百合网、腾讯双百（B 轮）及复星资本等投资；机器人子公司独立融资细节公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,9 @@
   > ## Xinyuan-LLM-14B-0428 Highlights Xinyuan-LLM-14B-0428 is the first foundational model in the mental health industry, launched by Cylingo Group. — 原文提取
 - Cylingo/Xinyuan-VL-2B 端侧多模态模型卡（Cylingo Group (心言集团)）· [原站](https://huggingface.co/Cylingo/Xinyuan-VL-2B) · [本地原件](../../../../raw/5e34b086c50bd2a9d58b3c6626979268dc50c5647a9ef7194a19629468210e3d) · 版本 `digest-material-5e34b086c50bd2a9d58b3c6626979268dc50c5647a9ef7194a19629468210e3d@1`
   > Xinyuan-VL-2B is a high-performance multimodal large model for the end-side from the Cylingo Group, which is fine-tuned with Qwen/Qwen2-VL-2B-Instruct, and uses more than 5M of multimodal data as well as a small amount of plain text data. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 任永亮 · 创立 · Founder, Chairman & CEO（rule_verified/verified）
+- ← 腾讯双百 · 投资 / 领投 · Series B strategic（rule_verified/verified）

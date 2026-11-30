@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - journal（International Journal of Obesity）：[机构／作者主页](https://www.nature.com/ijo/) · 登记对象 `digest-publisher-0d7f5ac8014d7961a9bd4ff5` — Peer-reviewed obesity research journal
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 期刊沿革与出版主体：《International Journal of Obesity》（IJO）创刊于 1977 年，现由 Springer Nature 集团旗下 Nature Portfolio 出版发行，创刊早期与肥胖研究协会（ASO）及国际肥胖研究协会（IASO，现世界肥胖联合会 World Obesity Federation）渊源密切，是肥胖症、脂肪代谢与体重管理领域的多学科同行评审核心期刊。
+- 学术方向与入库实证：该刊覆盖人类能量代谢、内分泌调控、营养干预随机试验及公共卫生流行病学研究。本工作台在复核糖与甜味剂代谢争议时，收录其发表的 Tey et al. 2016 随机交叉试验（PMID 27956737，对比阿斯巴甜、罗汉果苷、甜菊糖苷与 65 g 蔗糖对健康男性餐后血糖及胰岛素的影响）。
+- 官方入口：[International Journal of Obesity 期刊主页](https://www.nature.com/ijo/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - Effects of aspartame-, monk fruit-, stevia- and sucrose-sweetened beverages on postprandial glucose, insulin and energy intake (Tey et al., Int J Obes 2016)（International Journal of Obesity）· [原站](https://pubmed.ncbi.nlm.nih.gov/27956737/) · [本地原件](../../../../raw/a0af117320c3209b4baa70a35b5fea999979ee9a58b9fcf80f12e1ca9e553763) · 版本 `digest-material-a0af117320c3209b4baa70a35b5fea999979ee9a58b9fcf80f12e1ca9e553763@1`
   > BACKGROUND: Substituting sweeteners with non-nutritive sweeteners (NNS) may aid in glycaemic control and body weight management. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Springer Nature · 任职 / 隶属 · Published under Nature Portfolio（rule_verified/verified）

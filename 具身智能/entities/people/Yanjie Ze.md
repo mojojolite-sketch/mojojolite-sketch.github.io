@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Yanjie Ze）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Ze%2C+Y) · 登记对象 `digest-publisher-95529ca3f071159fba6c49be` — • 论文作者，聚焦可扩展便携式人形机器人采集。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：[Stanford University](../labs/Stanford%20University.md) 计算机科学系博士生，师从 [Karen Liu](Karen%20Liu.md) 与 Jiajun Wu 教授。
+- 核心研究主业：聚焦人形机器人全身模仿控制、三维视觉表征学习（DP3）与低成本便携式人形机器人数据采集系统。
+- 代表成果与入口：第一作者主导开源全身遥操作与数采框架 TWIST（CoRL）及升级版 TWIST2（[arXiv:2511.02832](https://arxiv.org/abs/2511.02832)），摆脱昂贵光学动捕场地约束，通过消费级 PICO VR 头显与定制 2-DoF 主动双目颈部实现高成功率的移动灵巧全身演示采集，论文详见 [arXiv 作者索引](https://arxiv.org/search/cs?searchtype=author&query=Ze%2C+Y)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,8 @@
 
 - TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System（论文作者）· [原站](https://arxiv.org/abs/2511.02832) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1IziIPgRcalKMCiu5ls2imcYWzroYlSl_/view?usp=drivesdk) · 版本 `digest-material-7c627455b7b8d4a86c321002c757150f36a6de5fccda7f4d3a017df18352dd11@1`
   > Fig. 1: We introduce TWIST2, a holistic humanoid data collection system designed with scalability and portability. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）

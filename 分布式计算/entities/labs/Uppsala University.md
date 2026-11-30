@@ -40,3 +40,8 @@
 
 - Who Needs DRAM? We Have Fiber（Uppsala University (Atmer et al.)）· [原站](https://arxiv.org/abs/2607.08407) · [本地原件](../../../../raw/0347504fbad8e2c577179241661661b5aafd82926156649644c5ed5ca56f6e9b) · 版本 `digest-material-0347504fbad8e2c577179241661661b5aafd82926156649644c5ed5ca56f6e9b@1`
   > Primary Source Dossier 2: Uppsala University — arXiv:2607.08407 (July 2026) - Title: Who Needs DRAM? We Have Fiber - arXiv Identifier: arXiv:2607.08407 (https://arxiv.org/abs/2607.08407) - Published Date: July 2026 - Authors: — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Stefanos Kaxiras](../people/Stefanos%20Kaxiras.md) · 任职 / 隶属 · Professor of Computer Architecture（rule_verified/verified）

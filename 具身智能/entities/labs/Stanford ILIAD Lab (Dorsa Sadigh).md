@@ -62,4 +62,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Joey Hejna](../people/Joey%20Hejna.md) · 任职 / 隶属 · PhD Researcher（rule_verified/verified）
 - ← [Chelsea Finn](../people/Chelsea%20Finn.md) · Stanford 具身操控学派（曾任） [已离任/曾任]（human_certified/verified）

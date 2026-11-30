@@ -86,6 +86,7 @@
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
+- ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← Peter Toth · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）

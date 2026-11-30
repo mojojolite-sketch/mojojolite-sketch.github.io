@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Huabin Peng）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Peng%2C+Huabin) · 登记对象 `digest-publisher-8b031dc35c323d4a45b8a301` — Lumos SZ Lab / THU / CUHK / NTU联合研究一作
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与机构归属：Huabin Peng 隶属香港中文大学（CUHK）及 Lumos Robotics 旗下研究团队 Lumos SZ Lab（其具体学位阶段与个人主页公开资料未披露）。
+- 研究方向与代表产出：主攻具身智能视觉-语言-动作（VLA）模型与世界模型物理先验融合；作为第一作者联合 Lumos SZ Lab、清华大学（THU）、香港中文大学（CUHK）与南洋理工大学（NTU）发布论文 [PRIME W0: Physical Priors from World Models for Embodied Manipulation (arXiv:2610.39528)](https://arxiv.org/abs/2610.39528)，构建异步世界模型前瞻与阶段自适应 MoE 流匹配框架。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +39,9 @@
 
 - PRIME W0: Physical Priors from World Models for Embodied Manipulation（PRIME W0论文作者）· [原站](https://arxiv.org/abs/2610.39528) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1FxMJARiX00RzA6KhyhcZseDFlaGGl_Qx/view?usp=drivesdk) · 版本 `digest-material-0b0a472aa1b06d3ffe14a6c280b2022fd5b058b55937f62812f37944a40f51c0@1`
   > Vision-Language-Action (VLA) models \[6, 15, 5\] have emerged as a dominant paradigm for generalist robot policies, casting manipulation as conditional generation over visual and language tokens. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Lumos Robotics · 任职 / 隶属 · Lumos SZ Lab Team（rule_verified/verified）
+- → The Chinese University of Hong Kong (CUHK) · 任职 / 隶属 · Researcher（rule_verified/verified）

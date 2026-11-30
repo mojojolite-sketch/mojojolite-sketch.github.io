@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - journal（The American Journal of Clinical Nutrition）：[机构／作者主页](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) · 登记对象 `digest-publisher-b8ecaa775b371ce675ec60f6` — Peer-reviewed nutrition journal
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 期刊定位与出版归属：《The American Journal of Clinical Nutrition》（AJCN）创刊于 1952 年（1954 年更为现名），是美国营养学会（ASN）官方月刊，现由 Elsevier 代表 ASN 出版发行，为人类临床营养学核心同行评审期刊之一。
+- 核心范围与入库实证：该刊重点发表人体营养代谢、慢性病饮食干预 RCT 与流行病学证据。本工作台收录其发表的 Maersk et al. 2012 六个月随机对照试验（PMID 22205311），以 1H-MRS 与 MRI 证实每日 1 L 蔗糖软饮显著推高肝脏、骨骼肌与内脏脂肪沉积。
+- 官方入口：[AJCN 期刊主页](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) · [Maersk et al. 2012 文献](https://pubmed.ncbi.nlm.nih.gov/22205311/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - Sucrose-sweetened beverages increase fat storage in the liver, muscle, and visceral fat depot: a 6-mo randomized intervention study (Maersk et al., AJCN 2012)（The American Journal of Clinical Nutrition）· [原站](https://pubmed.ncbi.nlm.nih.gov/22205311/) · [本地原件](../../../../raw/ed698bb34197abbde74e31b8b176bda56c59d2318fb5808a6da93c7f53422cfa) · 版本 `digest-material-ed698bb34197abbde74e31b8b176bda56c59d2318fb5808a6da93c7f53422cfa@1`
   > BACKGROUND: The consumption of sucrose-sweetened soft drinks (SSSDs) has been associated with obesity, the metabolic syndrome, and cardiovascular disorders in observational and short-term intervention studies. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → American Society for Nutrition · 任职 / 隶属 · Official monthly publication（rule_verified/verified）

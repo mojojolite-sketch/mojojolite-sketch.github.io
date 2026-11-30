@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Geek+ (极智嘉)）：[机构／作者主页](https://www.geekplus.com/) · 登记对象 `digest-publisher-fd98caaa253ab2aef859284e` — HKEX: 2590.HK，具身智能与物流 AMR 上市公司。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与上市：2015 年 2 月创立，创始人、董事长兼 CEO 为郑勇，联合创始人包括李洪波、刘凯、陈曦等；运营总部位于北京（2026 年 2 月总部正式落户雄安新区），2025 年 7 月 9 日在港交所主板上市（HKEX: 2590.HK，[官网](https://www.geekplus.com/)）。
+- 核心产品与具身路线：全球仓储自主移动机器人（AMR）龙头，2026 年推出「一核双引擎」与 24/7 自主仓战略，软件层由 RMS、WES 与云原生平台 IOP 协同调度，硬件与模型层发布 Gravity 框架、无人拣选机械臂工作站（获 2026 RBR50 奖，试点施耐德上海仓）及人形机器人 Gino 1（[WAIC 公告](https://www.geekplus.com/resources/news/geek-debuts-gravity-and-its-one-core-dual-engine-strategy-at-waic-2026-accelerating-the-next-era-of-embodied-ai)）。
+- 部署规模：2026 年上半年英文官方披露累计部署超 66,000 台（服务 950+ 客户），同年 11 月中文报道口径已超 81,000 台。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -42,3 +49,9 @@
   > Stuttgart, March 11, 2026 - Geekplus (Stock Code: 2590.HK), the global leader in autonomous mobile robot (AMR) warehouse solutions, spearheads an expanded vision for intelligent logistics at Europe’s largest annual intralogistics trade show, LogiMAT 2026. — 原文提取
 - Geekplus unveils new Robot Arm Picking Station, ushering in an era of fully unmanned warehouses（Geek+）· [原站](https://www.geekplus.com/resources/news/geekplus-unveils-new-robot-arm-picking-station-ushering-in-an-era-of-fully-unmanned-warehouses) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1AoE4qnD8WUOnSSA_Yq1CTwtF9MfHth9q/view?usp=drivesdk) · 版本 `digest-material-39b08c059c6767174a543827c1858ae290ab89661403906f27672416638b2a47@2`
   > Geekplus (Stock Code: 2590.HK), the global leader in warehouse robotics, today unveiled its new Robot Arm Picking Station, marking the industry's first end-to-end unmanned picking solution, and a major leap from "partial automation" to "full-process intelligence". — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Schneider Electric · 供应 / 服务（rule_verified/verified）
+- ← 郑勇 (Yong Zheng) · 创立 · Founder, Chairman & CEO（rule_verified/verified）

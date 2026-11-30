@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv作者检索（Mathilde Papillon）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Papillon%2C+Mathilde) · 登记对象 `digest-publisher-053c850f72137250a47b50e5` — 加州大学圣塔芭芭拉分校（UCSB）Geometric Intelligence Lab（导师Nina Miolane）与Goodfire AI研究者，专注拓扑深度学习与VLA神经几何表征（arXiv:2610.20840共同第一作者）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：加州大学圣塔芭芭拉分校（UCSB）[Geometric Intelligence Lab](../labs/UCSB%20Geometric%20Intelligence%20Lab.md) 物理学博士（导师 Nina Miolane，2026 年 11 月通过博士论文答辩）；曾任洛杉矶道奇队棒球创新部首位 AI 研究科学家（2025–2026），现于旧金山全职任职于机械可解释性公司 [Goodfire AI](../companies/Goodfire%20AI.md)（此前为 Research Fellow）。
+- 核心研究主业：聚焦拓扑深度学习、非欧几里得时空动力学建模与具身视觉—语言—动作（VLA）模型神经几何可解释性。
+- 代表成果与入口：共同第一作者发表《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（[arXiv:2610.20840](https://arxiv.org/abs/2610.20840)），通过受控扫描与激活干预测绘 MolmoBot、$\pi_{0.5}$ 与 MolmoAct2 内部 3D 位置子空间、双尺度距离尺、运动暂停阶段幻觉及状态信念反向补偿，学术检索见 [arXiv 作者索引](https://arxiv.org/search/cs?searchtype=author&query=Papillon%2C+Mathilde)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
@@ -39,3 +46,10 @@
 
 - A Phenomenology of Neural Geometry in Vision-Language-Action Models (arXiv:2610.20840)（Goodfire AI · Harvard University · Stanford University · UC Santa Barbara (arXiv:2610.20840)）· [原站](https://arxiv.org/abs/2610.20840) · [本地原件](../../../../raw/c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52) · 版本 `digest-material-c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52@1`
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Goodfire AI](../companies/Goodfire%20AI.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
+- → [UCSB Geometric Intelligence Lab](../labs/UCSB%20Geometric%20Intelligence%20Lab.md) · 任职 / 隶属 · Ph.D. researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- → Los Angeles Dodgers · 任职 / 隶属 · AI Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）

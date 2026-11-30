@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Tokyo Shoko Research）：[机构／作者主页](https://www.tsr-net.co.jp/) · 登记对象 `digest-publisher-6a253f8529ba5e3684f3c6fd` — 日本主要企业信用调查与倒产统计一手机构（TSR）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与定位：株式会社東京商工リサーチ（Tokyo Shoko Research, Ltd.，简称 TSR）创立于 1892 年，总部位于日本东京都千代田区大手町，是日本历史最悠久的企业信用调查与企业倒产统计机构之一，并与美国 Dun & Bradstreet（D&B）建立日本独家战略合作关系，负责日本法人 D-U-N-S 编码管理。
+- 统计口径与研究价值：TSR 与帝国数据银行（TDB）并列日本两大民间征信与倒产统计权威来源。其月度与半年度《全国企业倒产状况》及「人手不足」倒产专项调查严格统计负债额 1,000 万日元以上法定整理案件，是追踪日本加薪压力、中小企业退出及区域银行信用风险的一手基准数据。
+- 官方入口：[Tokyo Shoko Research 官网](https://www.tsr-net.co.jp/) · [FY2026 H1 人手不足倒产报告](https://www.tsr-net.co.jp/data/detail/1203295_1527.html)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +37,9 @@
 
 - 年度上半期の「人手不足」倒産 過去最多の240件 深刻な“賃上げ疲れ”、『賃上げ倒産』が1.7倍に増加（Tokyo Shoko Research）· [原站](https://www.tsr-net.co.jp/data/detail/1203295_1527.html) · [本地原件](../../../../raw/0850e90955c715cfeb3c268db4173ad1c6271fcfad3e9c7e41332ae54aee4c37) · 版本 `digest-material-0850e90955c715cfeb3c268db4173ad1c6271fcfad3e9c7e41332ae54aee4c37@1`
   > 采集说明：沙箱无直连外网权限，本文件为基于 search\_web 多次检索核验汇总的官方公开数据摘要（TSR 原始网页全文 HTML 暂未本地归档）。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Teikoku Databank · 竞争 / 对标（rule_verified/verified）
+- → Dun & Bradstreet · 合作 / 联合研发 · Exclusive Japan strategic partner and D-U-N-S administration（rule_verified/verified）

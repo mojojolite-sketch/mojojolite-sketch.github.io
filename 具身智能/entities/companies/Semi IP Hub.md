@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Semi IP Hub）：[机构／作者主页](https://semiiphub.com/) · 登记对象 `digest-publisher-626fea56be7a52e792c7ed39` — 半导体 IP 信息分发与选型平台（Semi IP Hub）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 平台定位与核心业务：Semi IP Hub 为面向半导体行业的知识产权（IP）核选型引擎、技术目录与资讯门户（[官网](https://semiiphub.com/)），主要服务 SoC 架构师、ASIC 设计团队与采购工程师，提供按接口协议、晶圆代工工艺节点与供应商检索对比处理器、存储控制器及高速 SerDes IP 的数据库服务。
+- 内容与物理 AI 关联：站点旗下设立「The Pulse」行业专栏，同步刊发原厂架构技术文章，包括 Cadence 专家 Ray Davtyan 阐述物理 AI 机内控制、机云筛选与 AI 工厂三层数据移动网络的第一方专家稿件（[原文](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai)）。
+- 主体与融资边界：运营母体公司全称、创始人、成立年份及融资记录在公开资料中未披露，部分商业目录将其关联至新加坡数字运营实体。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

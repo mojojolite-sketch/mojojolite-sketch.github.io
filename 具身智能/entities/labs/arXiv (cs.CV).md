@@ -2,7 +2,7 @@
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
-- 主体类别：🏢 公司与产业主体 (Companies)
+- 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 核心定位与说明：开放预印本归档。
 - 关联账号与官方入口：
   - arXiv（arXiv (cs.CV)）：[机构入口](https://arxiv.org/) · 登记对象 `digest-publisher-28bacb8b68411b9d16906af5` — 开放预印本归档。
@@ -34,3 +34,8 @@
   > We present InSpatio-WorldFM, an open-source real-time frame model for spatial intelligence. — 原文提取
 - QuerySplat: Decoupling Geometry and Appearance Representations in 3DGS Prediction (arXiv:2608.01186v1)（InSpatio Research & Beihang / ZJU (arXiv)）· [原站](https://arxiv.org/abs/2608.01186) · [本地原件](../../../../raw/ee06ff5600d77ae51c1aaa64522a914d790a73619d8c8261a958a175616cb362) · 版本 `digest-material-ee06ff5600d77ae51c1aaa64522a914d790a73619d8c8261a958a175616cb362@1`
   > In-the-wild comparison with a pose-required query model. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Cornell University · 任职 / 隶属 · operating host（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（ABB）：[机构／作者主页](https://global.abb/) · 登记对象 `digest-publisher-8a241fe29a8b896d1aa59a81` — 确认1998年IRB 340 FlexPicker首发参数，勘误IRB 360误称
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：1988 年由瑞典 ASEA（1883 年创立）与瑞士 BBC Brown Boveri（1891 年创立）合并组建，总部位于瑞士苏黎世，现任集团 CEO 为 Morten Wierod（[ABB 官网](https://global.abb/)）。
+- 核心产品与产业定位：全球工业机器人「四大家族」之一，覆盖电气化、运动控制与机器人自动化；代表作包括 1974 年全电微处理器控制机械臂 IRB 6、1998 年高速并联分拣机 IRB 340 FlexPicker、双臂协作机器人 YuMi 及 S4/IRC5 控制器（[ABB 特刊](https://library.e.abb.com/public/ef27d6c7e1c59be1c1256fc500385aed/ABB%20SP%201-05_72dpi.pdf)）。
+- 资本与剥离动态：2025 年 10 月与软银集团签署协议，拟以约 \$5.375B 企业价值出售 ABB Robotics 业务；2026 年 11 月中国外商投资安全审查机制禁止交易涉华部分交割，双方正协商后续安排（[软银公告](https://group.softbank/en/news/press/20251008)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,10 @@
 
 - ABB Review Robotics Special Report（ABB）· [原站](https://library.e.abb.com/public/ef27d6c7e1c59be1c1256fc500385aed/ABB%20SP%201-05_72dpi.pdf) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1kPBc5hOsBtDh2f7RnNIrZy1zFTGRCs-2/view?usp=drivesdk) · 版本 `digest-material-9dbde2306d68d34af60950a7814202492b5d424ce5cdb3c729a906bf3f0c2c16@2`
   > offers a great combination of speed and flexibility. Thanks to picking rates exceeding 120 items per minute products such as metal parts, pralines or even pizza can be econom- ically picked and placed. — PDF p.2
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Yaskawa Electric Corporation](../companies/Yaskawa%20Electric%20Corporation.md) · 竞争 / 对标（rule_verified/verified）
+- → [FANUC](../companies/FANUC.md) · 竞争 / 对标（rule_verified/verified）
+- → [KUKA](../companies/KUKA.md) · 竞争 / 对标（rule_verified/verified）

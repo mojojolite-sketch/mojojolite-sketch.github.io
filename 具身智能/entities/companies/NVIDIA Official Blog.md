@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Blog（NVIDIA Official Blog）：[机构／作者主页](https://blogs.nvidia.com/) · 登记对象 `digest-publisher-2951527db1490d93a3a378b5` — 同主体 NVIDIA 官网新闻发布入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与母体背景：该条目为半导体与 AI 算力企业 NVIDIA Corporation（NASDAQ: NVDA）的官方博客新闻出口（[博客主页](https://blogs.nvidia.com/)）。母公司由黄仁勋、Chris Malachowsky 与 Curtis Priem 于 1993 年创立，总部位于美国加州圣克拉拉。
+- 物理 AI 版图：NVIDIA 将机器人业务拆分为云端算力底座、物理仿真与世界模型（Omniverse、Isaac Lab 3.0、Newton、Cosmos，由 Rev Lebaredian 与 Ming-Yu Liu 统筹）及端侧芯片生态（Jetson Orin/Thor，由 Deepu Talla 负责），研发侧由 Jim Fan 与朱玉可共同领导 GEAR Lab。
+- 核心发布：该博客于 CoRL 2026 联合发布世界动作模型 GR00T 2（含 2B 端侧 Turbo 版）、开源 10 万小时人类第一视角视频数据集 PhysicalAI-Human-1M-100K 及工业基准 DexBench（[CoRL 原文](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Jeff Pu 蒲得宇 (@sssjeffpu) · X账号）：[账号主页](https://x.com/sssjeffpu) · 登记对象 `digest-publisher-3925dd7dc07e925c22dda574` — 科技供应链与存储价格周期核心分析师
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 履历与任职机构：卖方科技硬件与半导体分析师，中文名蒲得宇，2025 年 1 月加入广发证券（香港）（GF Securities Hong Kong）担任海外科技与通信研究主管，统筹港股、美股及台股科技硬件供应链研究。此前曾任海通国际证券（Haitong International）科技研究分析师，长期以亚洲消费电子与半导体供应链草根调研见长。
+- 覆盖领域与代表观点：专注苹果硬件路线图、AI 加速卡、存储价格周期（DRAM/NAND/HBM）及太空算力产业链。2026 年 11 月在黄仁勋辞任 CEO 后将英伟达评级下调至持有（目标价由 \$235 调降至 \$188），测算 SpaceX 至 2028 年可部署约 1 万台 Vera Rubin Kessel 机柜，并在 11 月 26 日专题报告中下调 2027 年 DRAM 涨幅预测并提出 2028 年常规 DRAM 均价 \$8/GB 基准情景（[X 账号](https://x.com/sssjeffpu) · [Longbridge 研报纪要](https://longbridge.com/en/news/306912924)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -43,3 +49,9 @@
 
 - Nvidia attempts to rebound after Huang's resignation; GF joins the downgrade parade（Jeff Pu 蒲得宇 (@sssjeffpu) / GF Securities (via Seeking Alpha)）· [原站](https://seekingalpha.com/news/4534731-nvidia-attempts-to-rebound-after-huangs-resignation-gf-joins-the-downgrade-parade) · [本地原件](../../../../raw/0ce81baa1b476e25890eecd1b920d5d71dc6c2dfb8229ed01e74120916b70540) · 版本 `digest-material-0ce81baa1b476e25890eecd1b920d5d71dc6c2dfb8229ed01e74120916b70540@1`
   > 【信源巡检核心摘要】 广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [广发证券（GF Securities）](../companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) · 任职 / 隶属 · Head of Overseas Technology and Communication Research (GF Securities Hong Kong)（rule_verified/verified）
+- → Haitong International Securities · 任职 / 隶属 · Former Tech Analyst（曾任） [已离任/曾任]（rule_verified/verified）

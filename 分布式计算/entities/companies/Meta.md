@@ -57,4 +57,5 @@
 - → UT Austin · 合作 / 联合研发 · The Art of Scaling Reinforcement Learning Compute for LLMs（rule_verified/verified）
 - ← Lauren Tan · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
 - → Oculus VR · 并购 / 接盘（rule_verified/verified）
+- ← [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
 - ← David Brandfonbrener · 任职 / 隶属 · researcher（rule_verified/verified）

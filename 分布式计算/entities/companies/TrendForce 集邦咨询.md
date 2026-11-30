@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（TrendForce 集邦咨询）：[机构／作者主页](https://www.trendforce.com/) · 登记对象 `digest-publisher-0717feda953cabb51bbd48ff` — TrendForce 官网主页
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况：2000 年在台湾台北创立的全球科技产业研究与市场情报机构，最初以半导体与存储供应链研究起家，随后扩展至显示面板、LED 及新能源等领域。
+- 核心研究部门与产出：旗下 DRAMeXchange（集邦咨询存储研究部门）与 WitsView（面板研究部门）长期追踪全球 DRAM 与 NAND Flash 现货及合约价格、晶圆资本开支与原厂产能分配，其定价指数与供需预测为卖方投行与半导体供应链的重要行业参考基准。
+- 算力存储追踪动态：2026 年 11 月 25 日发布最新存储预测，因中国云厂商削减部分 2027 年服务器存储订单及消费电子降配，将 2027 年全球 DRAM 产值预期调整至 \$1.15 万亿、NAND Flash 调整至 \$4,193 亿（[TrendForce 官网](https://www.trendforce.com/) · [2026-11-25 存储预测新闻稿](https://www.trendforce.com/presscenter/news/20261125-13321.html)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

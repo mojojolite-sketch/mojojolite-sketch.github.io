@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Maniformer (觅蜂科技)）：[机构／作者主页](https://www.maniformer.ai/) · 登记对象 `digest-publisher-e392ebbedbe375f5960711ec` — 上海觅蜂具身智能科技有限公司（Maniformer）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：全称上海觅蜂具身智能科技有限公司，由智元机器人关联孵化，于 2026 年 2 月 3 日成立，总部位于上海市浦东新区；创始人兼董事长、CEO 为姚卯青（清华大学毕业，兼任智元机器人合伙人及高级副总裁，曾任职 Waymo 与蔚来，[官网](https://www.maniformer.ai/)）。
+- 核心产品与研究：专注无本体物理 AI 数据采集硬件与 4D 重建工具链，推出三目 60 fps 鱼眼+双腕头戴设备 MEgo View、数采夹爪 MEgo Gripper、MEgoDeploy GPU 管线及众包平台「觅蜂派」；2026 年提出 4D 重建框架 [MEgoVista](https://arxiv.org/abs/2609.16684)（arXiv:2609.16684，青瞳动捕指态误差 4.29 mm）。
+- 融资进展：成立半年内完成多轮数亿元融资，投资方涵盖国方创投、中国电信、张江集团、红杉中国、均普智能、鼎晖 VGC 与上海国资平台。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -37,3 +44,12 @@
   > Learning manipulation from human video requires high-fidelity hand-motion re- construction in metric units. — PDF p.1
 - MEgo Series | Maniformer (MEgo Gripper & MEgo View Core Parameters)（Maniformer (觅蜂科技)）· [原站](https://www.maniformer.ai/en/mego) · [本地原件](../../../../raw/aa0c51fd5412303c80491c29d413d3647ca5280d612eff388a803a7d8e5109a2) · 版本 `digest-material-aa0c51fd5412303c80491c29d413d3647ca5280d612eff388a803a7d8e5109a2@1`
   > The MEgo Gripper is a high-precision data acquisition gripper specially designed for robotic arm end-effectors. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 姚卯青 · 创立 · Founder, Chairman & CEO [2026-02-03..至今]（rule_verified/verified）
+- ← 中国电信 · 投资 / 领投 · Strategic lead（rule_verified/verified）
+- ← Sequoia China · 投资 / 领投 · Follow-on（rule_verified/verified）
+- ← [Jiangong Xiao](../people/Jiangong%20Xiao.md) · 任职 / 隶属 · MEgoVista author（rule_verified/verified）
+- ← 国方创投 · 投资 / 领投 · Angel+ / Strategic（rule_verified/verified）

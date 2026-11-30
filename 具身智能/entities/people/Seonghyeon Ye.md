@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Seonghyeon Ye）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Seonghyeon) · 登记对象 `digest-publisher-ca0ecfad66f3582cfcba348b`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：韩国科学技术院（KAIST）人工智能研究生院博士候选人（导师 Minjoon Seo 与 Kimin Lee），长期在 [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) 担任研究实习生并与 [Jim Fan](Jim%20Fan.md)、[Yuke Zhu](Yuke%20Zhu.md) 团队联合攻关。
+- 核心研究主业：聚焦世界—动作模型（World-Action Models, WAM）、视频扩散策略、无标签人类视频潜动作预训练（LAPA）与生成式仿真数据合成（DreamGen）。
+- 代表成果与入口：作为核心主创主导 DreamZero（[arXiv:2602.15922](https://arxiv.org/abs/2602.15922)，14B 视频扩散 WAM 实现 7 Hz 零样本跨本体迁移），并核心参与 GR00T N1 与 [GR00T 2 官方技术发布](https://research.nvidia.com/labs/gear/gr00t-2/)（基于 402,730 小时人类视频与 Jetson Thor 2B Turbo 124 ms 闭环），完整论文见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Seonghyeon)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -45,3 +52,9 @@
 
 - GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo（NVIDIA GEAR Lab）· [原站](https://research.nvidia.com/labs/gear/gr00t-2/) · [本地原件](../../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654) · 版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1`
   > 【信源巡检核心摘要】 NVIDIA GEAR Lab 在 CoRL 2026 正式上线下一代机器人基础模型 GR00T 2 官方技术页与白皮书（https://research.nvidia.com/labs/gear/gr00t-2/ ，代码栈关联 https://github.com/NVIDIA/Isaac-GR00T ）。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → KAIST · 任职 / 隶属 · Ph.D. candidate（rule_verified/verified）
+- → [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research Intern（rule_verified/verified）

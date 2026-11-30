@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - YouTube（Huberman Lab YouTube Channel）：[账号主页](https://www.youtube.com/@hubermanlab) · 登记对象 `digest-publisher-aa87cd834ef2c5519916ffce` — 单集视频发布渠道（本集视频 ID: 7mEK5wZHpto）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与运营实体：本条目为神经科学家 Andrew Huberman 官方播客节目《Huberman Lab》的 YouTube 视频分发主频道（频道 ID：UC2D2CMWXMOVWx7giW1n3LIg，2021 年随播客同步开播）。其背后实际运营主体为 Andrew Huberman 联合创立的独立媒体制作公司 Scicomm Media LLC，独立于其作为斯坦福大学医学院神经生物学与眼科学副教授的学术教职。
+- 内容定位与信源边界：该频道每期发布 2 至 3.5 小时神经科学、内分泌、睡眠、代谢与长寿干预长对话（如访谈 Robert Lustig 拆解糖代谢与 Paul Stamets 探讨药用真菌），并在官网配套 Show Notes 文献索引。本工作台将其定位于长篇视角与同行评审论文索引枢纽，具体医学定量主张须下钻 PubMed 原文献核验。
+- 一手入口：[YouTube 官方频道](https://www.youtube.com/@hubermanlab) · [Huberman Lab 官网](https://www.hubermanlab.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

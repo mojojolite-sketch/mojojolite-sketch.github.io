@@ -35,6 +35,8 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Modine Manufacturing (NYSE: MOD)](../companies/Modine%20Manufacturing.md) · 竞争 / 对标 · 标准化 CDU · Data center liquid cooling & thermal management（rule_verified/verified）
 - → PurgeRite · 并购 / 接盘（rule_verified/verified）
+- ← [nVent Electric (NYSE: NVT)](../companies/nVent%20Electric.md) · 竞争 / 对标 · 标准化 CDU · Data center liquid cooling manifolds and power distribution（rule_verified/verified）
 - → [King Environmental Services (KES)](../companies/King%20Environmental%20Services%20%28KES%29.md) · 并购 / 接盘（rule_verified/verified）
 - → CoolTera · 并购 / 接盘（rule_verified/verified）

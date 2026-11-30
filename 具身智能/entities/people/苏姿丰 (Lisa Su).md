@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（苏姿丰 (Lisa Su)）：[账号主页](https://x.com/LisaSu) · 登记对象 `digest-publisher-9ea9e7265eb3c2db8f2dec1f` — AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收购赛灵思（Xilinx）与 World Labs（\$8.2B）的异构 AI 算力布局。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：[AMD](../companies/AMD.md) 董事长（Chair）、总裁兼 CEO（2014 年出任 CEO 以来主导 Zen 架构及数据中心计算转型）；麻省理工学院（MIT）电气工程学士、硕士与博士，曾在 IBM 任职 13 年（官至半导体研发中心副总裁，推动铜互连工艺商业化）。
+- 产品架构与并购布局：统筹 EPYC 处理器、Instinct GPU 与 ROCm 软件栈，主导完成约 490 亿美元并购 FPGA 厂商 Xilinx，并于 2026-09-28 宣布 AMD 以约 82 亿美元（\$8.2B）全股票交易收购空间智能公司 [World Labs](../companies/World%20Labs.md)（预计 2026 年底交割，交割后 [李飞飞](李飞飞%20%28Fei-Fei%20Li%29.md) 出任 AMD 执行副总裁兼首席科学家）。
+- 具身智能路线与入口：在 [CoRL 2026](https://www.corl.org/program) 炉边对谈中提出「云端 Instinct 训空间世界模型 + 边缘 Ryzen AI NPU 与 Versal FPGA 低延迟推理」的异构算力方案，个人发声入口见 [X 官方账号](https://x.com/LisaSu) 与 [AMD 新闻中心](https://ir.amd.com/news-events/press-releases)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
@@ -40,3 +47,8 @@
 
 - CoRL 2026 (10th Conference on Robot Learning, Austin) Keynote & Fireside Chat: Fei-Fei Li (World Labs) × Lisa Su (AMD)（CoRL 2026 · Fei-Fei Li × Lisa Su 对谈）· [原站](https://www.corl.org/program) · [本地原件](../../../../raw/da2a9b642e13355199453ee13c76e5af7f4886454e95c773e5ffcba5ff3f15c2) · 版本 `digest-material-da2a9b642e13355199453ee13c76e5af7f4886454e95c773e5ffcba5ff3f15c2@1`
   > - Dates & Location: November 9–12, 2026 (Main Conference: Nov 9–11; Workshops: Nov 12), Austin, Texas (Hilton Austin, Bass Concert Hall at UT Austin, JW Marriott Austin). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [AMD](../companies/AMD.md) · 任职 / 隶属 · Chair, President & CEO（rule_verified/verified）

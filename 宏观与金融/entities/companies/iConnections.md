@@ -8,6 +8,13 @@
   - website（iConnections）：[机构／作者主页](https://www.iconnections.io/) · 登记对象 `digest-publisher-39ba882f67cf18d0755c964b` — LP-GP 资本对接平台与 TomorrowX Summit 主办方
   - youtube（iConnections）：[账号主页](https://www.youtube.com/@iconnections) · 登记对象 `digest-publisher-0db4a96c39eb34e320bdf91a` — TomorrowX Summit 官方频道
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况与运营模式：iConnections 由联合创始人兼 CEO Ron Biscardi 于 2020 年创立，是全球另类资产管理行业的 LP-GP 资本对接技术平台与大型机构会议主办方；公司采用分布式“团队无边界”办公模式，核心管理层与业务枢纽分布于纽约、迈阿密、伦敦与新加坡。
+- 旗舰会议与研究价值：公司主办全球规模领先的另类投资系列峰会 Global Alts（覆盖迈阿密、纽约、新加坡及巴黎），并与 Atreides Management、Valor Equity Partners 联合发起聚焦科技、AI 算力基建与资本配置的 TomorrowX Summit（首届于得克萨斯州奥斯汀举办）。其官方 YouTube 频道持续放出 Stanley Druckenmiller、Brad Gerstner 等一线买方机构负责人的完整访谈一手视频。
+- 官方入口：[iConnections 官网](https://www.iconnections.io/) · [YouTube 官方频道](https://www.youtube.com/@iconnections)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -51,3 +58,10 @@
 
 - Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit（iConnections · TomorrowX Summit）· [原站](https://www.youtube.com/watch?v=6r3D-CMJkuI) · [本地原件](../../../../raw/8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12) · 版本 `digest-material-8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12@1`
   > I can’t remember a period when I had less clarity on where we’re going to be in 12 months. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Atreides Management · 合作 / 联合研发 · Co-creator of TomorrowX Summit（rule_verified/verified）
+- ← Ron Biscardi · 创立 · Co-founder & CEO（rule_verified/verified）
+- → Valor Equity Partners · 合作 / 联合研发 · Co-creator of TomorrowX Summit（rule_verified/verified）

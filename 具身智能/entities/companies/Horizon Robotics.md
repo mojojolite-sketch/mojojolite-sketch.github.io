@@ -64,5 +64,6 @@
 ## 4. 关联实体网络（Verified Entity Ontology）
 
 - ← [Zuxuan Wu](../people/Zuxuan%20Wu.md) · 产学研联培 (HoloMotion-1)（human_certified/verified）
+- ← [Zhihao Sun](../people/Zhihao%20Sun.md) · 合作 / 联合研发 · Ego4WAM joint research [2026-10-09..至今]（rule_verified/verified）
 - ← Liu Liu · 任职 / 隶属（decision1_verified/verified）
 - ← Xinjiang Wang · 任职 / 隶属（decision1_verified/verified）

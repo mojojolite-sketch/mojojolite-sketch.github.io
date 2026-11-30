@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Hyperliquid）：[机构／作者主页](https://hyperliquid.xyz/) · 登记对象 `digest-publisher-d567e158691b2171f12e58db` — Hyperliquid Layer-1 protocol official site
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 协议主体与创始团队：Hyperliquid 是专注于链上订单簿永续合约与现货交易的高性能 Layer-1 区块链协议，由 Jeff Yan（哈佛数学与计算机背景，前高频交易从业者）与匿名联合创始人 iliensinc 通过新加坡开发团队 Hyperliquid Labs 自筹资金研发上线，未引入风险投资机构或付费做市商。
+- 技术架构与 HIP-3 生态：底层采用自研 HyperBFT 共识机制与协议级撮合引擎 HyperCore，并集成兼容以太坊的 HyperEVM 及原生质押与 Gas 代币 HYPE。通过 HIP-3 升级开放无许可市场部署后，第三方构建方（如 Trade[XYZ]）可基于其底座发行股指、大宗商品与外汇等 RWA 永续合约；公开市场另有独立纳斯达克上市金库公司 Hyperliquid Strategies Inc.（NASDAQ: PURR）专门囤积质押 HYPE。
+- 官方入口：[Hyperliquid 官网](https://hyperliquid.xyz/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -43,3 +50,9 @@
 
 - Stanley Druckenmiller (@standuquesne) & ICE Strategic Investment in Trade\[XYZ\] on Hyperliquid + Hyperliquid Strategies (NASDAQ: PURR) Filings（Stanley Druckenmiller (@standuquesne) · ICE & Trade\[XYZ\]）· [原站](https://hyperliquid.xyz/) · [本地原件](../../../../raw/7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292) · 版本 `digest-material-7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292@1`
   > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered: (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- ← Jeff Yan · 创立 · Co-founder & CEO (Hyperliquid Labs)（rule_verified/verified）
+- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 合作 / 联合研发 · HIP-3 permissionless perpetuals market deployment（rule_verified/verified）

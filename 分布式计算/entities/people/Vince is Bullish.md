@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - YouTube（Vince is Bullish）：[账号主页](https://www.youtube.com/@vinceisbullish) · 登记对象 `digest-publisher-7086a3940103da2e1b5991e2` — 社区型航天投资观察者，与 Dave G、Scott O、Matt 联合制作 Rocket Lab Weekly。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号主体与公开信息边界：YouTube 航天基建与美股长线投资分析频道（@vinceisbullish），由个人创作者 Vince 运营，其完整真实姓名及职业机构背景公开资料未披露，属社区型零售投资者与行业观察信源。
+- 代表栏目与覆盖领域：长期追踪商业航天、运载火箭与卫星产业链，主理常态化直播访谈节目 Rocket Lab Weekly（与 Dave G Investing、Scott O、Matt 联合制作），高频拆解 Rocket Lab（NASDAQ: RKLB）发射排期、财报表现与端到端太空系统并购整合。2026 年 11 月 21 日联合主持对 Rocket Lab CEO Sir Peter Beck 与 CFO Adam Spice 的 1 小时深度联播专访（[YouTube 主页](https://www.youtube.com/@vinceisbullish) · [RKLB 专访视频](https://www.youtube.com/watch?v=_JTTELcDtbE)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +38,8 @@
 
 - Rocket Lab Q3 2026 Earnings Summary (SEC Form 8-K & Exhibit 99.1)（Rocket Lab (SEC Form 8-K 口径汇总 · Orbit Alpha)）· [原站](https://www.orbitalpha.cloud/results/rklb-q3-2026) · [本地原件](../../../../raw/f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4) · 版本 `digest-material-f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4@1`
   > Rocket Lab revenue rose 73% to a record \$267.8M and backlog grew 52% in the quarter to \$3.57B, while the net loss widened to \$79.7M from \$18.3M. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Dave G Investing](../people/Dave%20G%20Investing.md) · 合作 / 联合研发 · Co-hosts of Rocket Lab Weekly（rule_verified/verified）

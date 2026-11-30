@@ -36,4 +36,4 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← [WHOOP](../companies/WHOOP%20Inc..md) · 合作 / 联合研发（decision1_verified/verified）
+- ← [WHOOP](../companies/WHOOP%20Inc..md) · 合作 / 联合研发 · Healthspan white paper collaboration [2025-09-04..至今]（rule_verified/verified）

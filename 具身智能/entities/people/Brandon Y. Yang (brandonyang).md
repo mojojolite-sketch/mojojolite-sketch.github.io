@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Hugging Face（Brandon Y. Yang (brandonyang)）：[账号主页](https://huggingface.co/brandonyang) · 登记对象 `digest-publisher-dad884128120c8431986fea8` — 提供3,255条示范序列与39.705小时LeRobot v3实测数据集
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与学术背景：Hugging Face 账号 `brandonyang`（[HF 主页](https://huggingface.co/brandonyang)）背后主体为机器人研究者 Brandon Yifan Yang（个人主页 [brandonyifanyang.com](https://brandonyifanyang.com/)），目前在宾夕法尼亚大学（UPenn）攻读机器人学工学硕士（M.S.E. in Robotics），隶属 Penn Perception, Action, & Learning（PAL）Lab。
+- 研究方向与代表产出：主攻机器人学习、视觉-语言-动作（VLA）模型与便携式数采基础设施；作为核心作者参与 AfterQuery Research 团队及多校联合项目 [UMI-Live (arXiv:2610.39385)](https://arxiv.org/abs/2610.39385)（[项目页](https://umi-live.github.io/)），负责并托管包含 3,255 段双臂示范、共计 39.705 小时的 LeRobot v3 开源合并数据集 [umi-live-dataset](https://huggingface.co/datasets/brandonyang/umi-live-dataset)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +38,8 @@
 
 - brandonyang/umi-live-dataset · Datasets at Hugging Face（Brandon Y. Yang / UMI-Live Team）· [原站](https://huggingface.co/datasets/brandonyang/umi-live-dataset) · [本地原件](../../../../raw/3a24fb16ca6e6d0109c85f30ad4328fbee324e9a9b76101b8fcb6738e5c9b6d3) · 版本 `digest-material-3a24fb16ca6e6d0109c85f30ad4328fbee324e9a9b76101b8fcb6738e5c9b6d3@1`
   > . Paired time is counted once, not once per wrist camera. All episodes from the four pinned sources are retained without filtering or deduplication. Original datasets are unchanged. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Penn PAL Lab](../labs/Penn%20PAL%20Lab.md) · 任职 / 隶属 · M.S.E. Researcher（rule_verified/verified）

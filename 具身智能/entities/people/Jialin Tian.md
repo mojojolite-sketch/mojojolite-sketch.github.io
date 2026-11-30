@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Jialin Tian）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Tian%2C+Jialin) · 登记对象 `digest-publisher-085bd12cee20fc6b85c132f8` — 上海交通大学 MVIG 实验室研究员，复用已有建档记录。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与所属机构：Jialin Tian 为上海交通大学（SJTU）机器视觉与智能实验室（MVIG Group）研究成员（[OpenReview 主页](https://openreview.net/profile?id=~JialinTian2)），与卢策吾（Cewu Lu）及杨理欣（Lixin Yang）团队长期合作（具体学位年级公开资料未披露）。
+- 研究主业与代表产出：主攻视觉-语言-动作（VLA）策略、三维场景流表征与世界-动作模型；参与发表 ECCV 论文 LaMP（将 3D 场景流作为潜在运动先验），并于 2026 年 10 月作为共同第一作者联合 SJTU MVIG、上海创智学院与穹彻智能发布 [UniFlowWAM (arXiv:2610.30991)](https://arxiv.org/abs/2610.30991)，将 4D 场景流提升为与视觉、动作对等的第三模态。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +39,8 @@
 
 - UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry（Jialin Tian et al. / arXiv）· [原站](https://arxiv.org/abs/2610.30991) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1jkBs9HdS8cdEC85-XIGIvsnxjvbMty61/view?usp=drivesdk) · 版本 `digest-material-85f119875bdc158100156da280ff1b37209aa32c8c008fe170f2413398c0ecaf@1`
   > Robot demonstrations record what the robot saw and what it did. They do not specify how the 3D world changed in between. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Shanghai Jiao Tong University MVIG Lab · 任职 / 隶属 · Researcher（rule_verified/verified）

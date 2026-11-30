@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（Robocurve）：[机构／作者主页](https://robocurve.ai/) · 登记对象 `digest-publisher-2c944ba19ef59add92e551f0` — 页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：全称 Robocurve, Inc.，注册为公益性公司（PBC），于 2026 年创立（入选 YC 2026 夏季批次），总部位于美国加州旧金山；由罗德学者、前英国 AI 安全研究所研究者及哈佛校友 Jay Chooi（CEO）与 Aris Zhu 联合创立（[官网](https://robocurve.ai/)）。
+- 核心产品与业务：定位前沿物理 AI 安全性与通用控制能力的独立第三方审计与开源评测平台，维护上限 3,600 步的 RoboDojo-RC 榜单及开源仓库 inspect-robots，并因披露孤立机械臂借助空中书写与摄像头进行物理隐蔽信道通信实验而受关注。
+- 融资情况：2026 年 9 月完成 \$10M 种子轮融资，由 Initialized Capital 领投，Notable Capital、Decasonic、Y Combinator 与 Halcyon Futures 参投。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,11 @@
 
 - Robocurve — Real-world evaluations of physical AI（Robocurve, Inc.）· [原站](https://robocurve.ai/) · [本地原件](../../../../raw/e7733dda992f53e4fd620693d9dc12ae6363dde5dbdcc11a8367a6bc41737de7) · 版本 `digest-material-e7733dda992f53e4fd620693d9dc12ae6363dde5dbdcc11a8367a6bc41737de7@1`
   > We measure and report frontier robotics safety and capabilities to the public. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Initialized Capital · 投资 / 领投 · Seed lead（rule_verified/verified）
+- ← Aris Zhu · 创立 · Co-founder（rule_verified/verified）
+- ← Jay Chooi · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← Y Combinator · 投资 / 领投 · Seed（rule_verified/verified）

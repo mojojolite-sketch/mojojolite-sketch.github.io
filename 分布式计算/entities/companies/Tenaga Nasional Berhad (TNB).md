@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - TNB Official Site（Tenaga Nasional Berhad (TNB)）：[机构／作者主页](https://www.tnb.com.my/) · 登记对象 `digest-publisher-6cda93aa165eeb150e0795ad` — 马来西亚国家电网运营商与算力供电核心审批方。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与治理：马来西亚唯一公用事业级国家电网运营与主要电力公司（MYX: 5347 / TENAGA），1990 年改制成立（前身为马来亚国家电力局），总部位于吉隆坡，现任总裁兼 CEO 为 Megat Jalaluddin Megat Hassan。
+- 核心业务与算力政策：统筹马来西亚半岛发电、输电与配电主网运行。面对柔佛州（截至 2026H1 在运 1,110 MW、管线 3,088 MW）数据中心用电极速膨胀，公司推行 Green Lane Pathway 加速合规园区接入，并配合政府推出企业可再生能源供应计划（CRESS）以开放双边绿电直购。
+- 电价与风控机制：针对高耗能数据中心设立超高压（UHV）专属电价，按成本归因原则要求开发商全额承担输电网升级投资，并引入照付不议（Take-or-Pay）容量预订及低利用率惩罚条款以防范圈电套利（[TNB 官网](https://www.tnb.com.my/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
@@ -35,3 +42,8 @@
 
 - Southeast Asia & US Data Centre Regulatory, Grid, Water & CapEx Verification Dossier (Cushman & Wakefield H1 2026, Johor JPPPDNJ / TNB, Thailand BOI, BDx CGK4)（Cushman & Wakefield · Johor JPPPDNJ · Thailand BOI）· [原站](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) · [本地原件](../../../../raw/3da739de9deac5142b51a6a69433d51ef3b77fff2e6a7e5d52ed8e211943e979) · 版本 `digest-material-3da739de9deac5142b51a6a69433d51ef3b77fff2e6a7e5d52ed8e211943e979@1`
   > 2. Thailand: BOI Approvals, September 4 Pause on 166 Projects, and Category 9 LNG Cost Internalization - BOI Approval Surge (H1 2026): Thailand's Board of Investment (BOI) approved 88 data centre and cloud projects in H1 2026. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Megat Jalaluddin Megat Hassan · 任职 / 隶属 · President & CEO（rule_verified/verified）

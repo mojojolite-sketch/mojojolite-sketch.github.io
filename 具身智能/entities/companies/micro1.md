@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（micro1）：[机构／作者主页](https://www.micro1.ai/) · 登记对象 `digest-publisher-3101364b0c6df0b3072661bd` — 前沿模型数据实验室与 agent 评测公司；服务 AI labs，提供专家数据与 RL 环境。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：约于 2021—2022 年由创始人兼 CEO Ali Ansari（曾就读于 UC Berkeley 与斯坦福大学）创立，总部位于美国加州旧金山湾区，并在加州马里布建有机器人硬件安全评测实验室（[官网](https://www.micro1.ai/)）。公司早期运营 AI 招聘筛选平台 Zara，后全面转型为前沿 AI 与具身智能实验室提供专家数据及 RL 环境。
+- 核心产品与具身基准：2026 年 10 月推出基于 NVIDIA Isaac Sim 与 Isaac Lab 构建的双 Franka Panda 手术室推车评测基准 [Dual-Arm Sim](https://www.micro1.ai/benchmark/dual-arm-sim)，实测 10 款前沿大模型在 800 次试验中仅完成 11 次且出现 213 次全误报完成声明，确立独立物理 Verifier 门槛。
+- 营收与融资：公开媒体报道其转型后 ARR 已突破数亿美元规模，并完成超 \$100M 融资、投后估值达 \$4B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - Dual-Arm Sim Benchmark（micro1）· [原站](https://www.micro1.ai/benchmark/dual-arm-sim) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1sdzpiK9UN5oeIMbE3j_DS9JGGlz0KOqj/view?usp=drivesdk) · 版本 `digest-material-2ef4719e3f1d1c3f222da8222042281bfe982c1299a4f1e8777247b1f9641c0d@4`
   > Picking up a vial is easy. Picking up the right vial, without touching its neighbour, carrying it without letting go and placing it exactly where it belongs is not. Knowing for certain that it worked is harder still. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Ali Ansari · 创立 · Founder & CEO（rule_verified/verified）

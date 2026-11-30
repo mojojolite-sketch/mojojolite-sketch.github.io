@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv作者检索（Aiden Swann）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Swann%2C+Aiden) · 登记对象 `digest-publisher-74b3a05d3aafa0432ed9457a` — 斯坦福大学（Stanford University）与Goodfire AI研究者，专注机器人基础模型（VLA）神经几何、多维特征提取与因果分析（arXiv:2610.20840 / 2610.20767 / 2610.20750共同第一作者）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与师承：Aiden Swann（个人主页 [aidenswann.com](https://aidenswann.com/)）为斯坦福大学（Stanford University）机械工程系在读博士生，由 Monroe Kennedy 与 Mac Schwager 联合指导，隶属 ARM Lab 与 Multi-Robot Systems Lab，获 NSF-GRFP 与斯坦福研究生奖学金（SGF）。
+- 产业经历：曾于 AI 可解释性公司 Goodfire AI 完成 Research Fellowship，与 Thomas McGrath、Thomas Fel 等联合攻关机器人基础模型可解释性。
+- 研究主业与代表作：聚焦安全物理 AGI、VLA 机械可解释性与灵巧操作；参与研发高斯泼溅导航系统 Splat-nav、稀疏自编码器 VLA 解析工作 Dr.VLA（CoRL），并于 2026 年 10 月共同一作发表 VLA 神经几何与因果分析系列论文（[arXiv:2610.20840](https://arxiv.org/abs/2610.20840)、2610.20767、2610.20750）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
@@ -39,3 +46,9 @@
 
 - A Phenomenology of Neural Geometry in Vision-Language-Action Models (arXiv:2610.20840)（Goodfire AI · Harvard University · Stanford University · UC Santa Barbara (arXiv:2610.20840)）· [原站](https://arxiv.org/abs/2610.20840) · [本地原件](../../../../raw/c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52) · 版本 `digest-material-c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52@1`
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Goodfire AI](../companies/Goodfire%20AI.md) · 任职 / 隶属 · Research Fellow（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）

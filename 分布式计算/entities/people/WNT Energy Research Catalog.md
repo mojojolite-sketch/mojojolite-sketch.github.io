@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Research Portal（WNT Energy Research Catalog）：[机构／作者主页](https://research.wntenergy.ca/) · 登记对象 `digest-publisher-bc4e8ecb7e6676cc03eea3b8` — 非商业研究目录门户
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 平台归属与定位：加拿大温哥华能源开发与工程咨询机构 WNT Energy Inc. 旗下的中英双语公开研究目录与数据门户（research.wntenergy.ca），由公司 CTO Tony Hwong（Tony Huang / 微信公众号「加村Energy这些事」主理人）牵头编撰，面向非商业行业研究与工程经济分析。
+- 核心覆盖领域与代表产出：系统收录并持续更新四大方向技术报告与实时看板——① 北美 AIDC 算力造价解构与冗余降本白皮书（含 Pre-FEED WBS 成本模型）；② 燃气轮机与表后微网（BTM）供能部署追踪；③ 阿尔伯塔 AECO、ERCOT 与 PJM 电力市场及监管政策深潜；④ 区域能源数据看板（如 Alberta Energy Dashboard 与 Texas Gas Power Monitor）（[研究目录门户](https://research.wntenergy.ca/) · [WNT Energy 官网](https://www.wntenergy.ca/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +38,8 @@
 
 - WNT Energy Inc. Corporate Profile & Dongfang G50 Canada Cooperation Disclosure（WNT Energy Inc.）· [原站](https://www.wntenergy.ca/) · [本地原件](../../../../raw/12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271) · 版本 `digest-material-12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271@1`
   > Practical power solutions for data centers, computing loads, and industrial users. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Tony Hwong (Tony老师傅) · 任职 / 隶属 · Lead author（rule_verified/verified）

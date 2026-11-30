@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Cadence Design Systems）：[机构／作者主页](https://www.cadence.com/) · 登记对象 `digest-publisher-9147379edce13e52e2f1e878` — 全球 EDA 与半导体接口 IP（MIPI/PCIe/CXL/UCIe/TSN/1.6T Ethernet/UALink 200G）核心供应商。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：1988 年 6 月由 ECAD 与 SDA Systems 合并成立，总部位于美国加州圣何塞（NASDAQ: CDNS），现任总裁兼 CEO 为 Anirudh Devgan（[Cadence 官网](https://www.cadence.com/)）。
+- 核心产品与物理 AI 布局：全球电子设计自动化（EDA）与半导体接口 IP 龙头；在物理 AI 领域提供机内互连（MIPI CSI-2、SerDes、LPDDR、UCIe、PCIe/CXL、TSN/EtherCAT/CAN）、ISO 26262 ASIL / IEC 61508 SIL 功能安全 IP，及面向训练集群的 3nm UALink 200G 与 1.6T ESUN 方案（[技术全文](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai)）。
+- 商业定位：以软件工具链、接口 IP 授权与 Chiplet 预验证平台服务车规 SoC、具身主控芯片及云端 AI 加速卡厂商。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - Data Movement Enabling Physical AI（Ray Davtyan）· [原站](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1reyoGymxGADbAqGj4tntAvcTywWWhjgN/view?usp=drivesdk) · 版本 `digest-material-8388fc924ee0716b39c2baecc2712610635a0db22a7c2883ac4d85c5c768f4cd@5`
   > Most discussions around physical AI center on the models and compute that enable robots, vehicles, drones, and other autonomous machines to see, reason, and act in the physical world. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Anirudh Devgan · 任职 / 隶属 · President & CEO（rule_verified/verified）

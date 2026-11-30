@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Shaun Maguire）：[账号主页](https://x.com/shaunmmaguire) · 登记对象 `digest-publisher-3e52bbbb2b4dce5c34e756f6` — Sequoia Capital 合伙人，SpaceX 与 xAI 重要机构投资人
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术背景与投资履历：红杉资本（Sequoia Capital）合伙人（2019 年加入），获加州理工学院（Caltech）控制与动力系统硕士及物理学博士学位。在红杉主要负责前沿硬科技、AI 基础设施、国防科技与商业航天投资，主导管理红杉对 SpaceX、xAI、The Boring Company 及 X 的重仓投资。
+- 代表观点与公开测算：长期在 X 平台（@shaunmmaguire）及机构研讨中输出硬科技重估观点。2026 年 10 月 30 日发布《People don't understand SpaceX》财务模型，预测 SpaceX 合并营收将从 2026 年 \$51.5B 扩至 2028 年 \$731.1B（其中地面 AI 算力占 \$569B），并多次与 Elon Musk 在公开帖子中讨论 StarMind AI1 轨道辐射散热参数（[X 账号主页](https://x.com/shaunmmaguire) · [Sequoia Capital](https://www.sequoiacap.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《@Greg01000111 (Greg)：He has. Multiple …》
@@ -84,3 +90,8 @@
 
 - Shaun Maguire (@shaunmmaguire): "People don't understand SpaceX" — SpaceX AI Compute Data Center Revenue Projections (X Article Summary)（Shaun Maguire）· [原站](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaNY93JRHg0GrJg6HcbdvEby7Cn6oA_xIqafO4bCueuHH2eQhY7_5ON3APayZFQU4B8G7RWz0mvSiFg7ZawRaPS60AGI4ept08lph2z5REYC00JBT8maBmWuhJjlTIqgqO4MeA6pRv_aZ13CLlXcb6UbeK89XpRgjJfRTSz1L-ngS1wfvtamUxWfd0-Elrw7SbtO_QuL97sHCEWYabGr_q7oQu-i6R7u_jFLZzmsg=) · [本地原件](../../../../raw/d9e0837157447e1da4955db7243c4b15ece3413c4ed950d9e4886d23e55aa907) · 版本 `digest-material-d9e0837157447e1da4955db7243c4b15ece3413c4ed950d9e4886d23e55aa907@1`
   > Author & Disclosure: Sequoia Capital partner and major SpaceX investor Shaun Maguire (@shaunmmaguire) published a viral bottom-up financial model and long-form X Article titled "People don't understand SpaceX" on October 30, 2026 (following SpaceX's Q3 2026 earnings webcast on October 20, 2026). — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → [Sequoia Capital](../funds/Sequoia%20Capital.md) · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）

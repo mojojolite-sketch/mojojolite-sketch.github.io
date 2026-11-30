@@ -55,6 +55,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Haixu Wu（吴海旭）](../people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) · 任职 / 隶属 · Postdoctoral Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Peter Holderrieth · 任职 / 隶属 · PhD Student（rule_verified/verified）
 - ← [Andrew J. Barry](../people/Andrew%20J.%20Barry.md) · 无人机高速避障博士师承（曾任） [已离任/曾任]（human_certified/pending）
 - ← Ezra Erives · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）

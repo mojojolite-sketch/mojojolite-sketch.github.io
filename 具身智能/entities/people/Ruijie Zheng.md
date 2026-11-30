@@ -8,6 +8,13 @@
   - arXiv（Ruijie Zheng）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Zheng%2C+R) · 登记对象 `digest-publisher-99dc431c9db69ad1a374119c` — • 论文第一作者，聚焦第一视角人类数据与灵巧操作。 • 马里兰大学博士生，与NVIDIA GEAR合作完成。 • 共同提出EgoScale多模态数据规模化架构。
   - arXiv Author Index（Ruijie Zheng）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zheng%2C+Ruijie) · 登记对象 `digest-publisher-b378784ca120f1d267b2c7cc`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：马里兰大学帕克分校（UMD）计算机科学博士生（本科以高荣誉毕业于 UMD 计算机科学与数学系），长期作为核心合作研究者实习并任职于 [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md)（合作导师 [Jim Fan](Jim%20Fan.md) 与 [Yuke Zhu](Yuke%20Zhu.md)）。
+- 核心研究主业：聚焦第一视角人类视频数据规模化（egocentric scaling）、多指灵巧手迁移、长上下文机器人基础模型与强化学习。
+- 代表成果与入口：第一作者发表《EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data》（[arXiv:2602.16710](https://arxiv.org/abs/2602.16710)），在 20,854 小时人类视频上测得对数线性缩放律并将 22-DoF Sharpa 灵巧手成功率由 2% 拉升至 56%；共同主导 CoRL 2026 最佳论文决选工作 RoboTTT（[arXiv:2607.15275](https://arxiv.org/abs/2607.15275)），通过测试时训练快权重将策略上下文扩展至 8,000 步（[arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Zheng%2C+Ruijie)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -68,3 +75,9 @@
 
 - EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data（论文作者）· [原站](https://arxiv.org/abs/2602.16710) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1CUTnSUejWUAe8aHEIJZunMgoxTmzCkL1/view?usp=drivesdk) · 版本 `digest-material-39c691baf374a154e26ffc0098b97037875909495013d4017d97761716ff2735@1`
   > Human behavior is among the most scalable sources of data for learning physical intelligence, yet how to effectively leverage it for dexterous manipulation remains unclear. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → University of Maryland, College Park · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
+- → [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · researcher / intern collaborator（rule_verified/verified）

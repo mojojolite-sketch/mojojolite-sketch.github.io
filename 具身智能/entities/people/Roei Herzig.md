@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Roei Herzig）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Herzig%2C+Roei) · 登记对象 `digest-publisher-af43bbad1597cb609db15ac8`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：加州大学伯克利分校 [BAIR (Berkeley AI Research)](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 博士后研究员（合作导师 [Trevor Darrell](Trevor%20Darrell.md)）兼 MIT-IBM Watson AI Lab 研究科学家，即将出任西蒙菲莎大学（SFU）计算机科学学院助理教授；博士毕业于以色列特拉维夫大学（导师 Amir Globerson）。
+- 核心研究主业：聚焦结构化物理 AI（Structured Physical AI）、具身机器人学习、视觉—语言—动作（VLA）模型与三维场景表征。
+- 代表成果与入口：合著发表《ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations》（[arXiv:2502.13142](https://arxiv.org/abs/2502.13142)），提出从无深度传感器的 Epic-Kitchens 人类第一视角视频提取 4D 时空点云轨迹以预训练自回归机械臂策略，将 Kinova Gen3 13 项真机任务平均成功率提升至 83.1%（[arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Herzig%2C+Roei)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
@@ -27,3 +34,9 @@
 
 - ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv:2502.13142)（Trevor Darrell）· [原站](https://arxiv.org/abs/2502.13142) · [本地原件](../../../../raw/a7a8db26ba80e8694422edea9a914657a614686601c9f65e22e71451af5c67cd) · 版本 `digest-material-a7a8db26ba80e8694422edea9a914657a614686601c9f65e22e71451af5c67cd@2`
   > 【信源巡检核心摘要】 UC Berkeley BAIR 实验室 Trevor Darrell 团队发表 ARM4R 论文（https://arxiv.org/abs/2502.13142，配套视觉动作指令微调代码库 https://github.com/Dantong88/LLARVA ）。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [BAIR (Berkeley AI Research)](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 任职 / 隶属 · Postdoctoral Scholar（rule_verified/verified）
+- → MIT-IBM Watson AI Lab · 任职 / 隶属 · Research Scientist（rule_verified/verified）

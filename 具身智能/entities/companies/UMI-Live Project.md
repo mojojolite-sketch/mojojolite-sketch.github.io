@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - official\_website（UMI-Live Project）：[机构／作者主页](https://umi-live.github.io/) · 登记对象 `digest-publisher-2123e1bcbcf0ac6c969fbe0c` — 收录完整硬件组装指引与数据管线说明
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 项目定位与联合团队：UMI-Live Project 为 CoRL 2026 UMI Arena Workshop 发布的开源无基站双手示范采集工具链项目，非独立商业实体（[项目页](https://umi-live.github.io/) · [arXiv:2610.39385](https://arxiv.org/abs/2610.39385)）。项目由 AI 初创公司 AfterQuery（AfterQuery-Research）赞助，联合耶鲁、CMU、宾大与哈佛研究团队（Govind Velamoor、Adrian Lin、Sam Jung、Spencer Mateega、Brandon Y. Yang、Amish Sethi）共同研发。
+- 核心产出与开源资产：提供端侧搭载 SVPRO 全局快门相机、RoboSense Airy 激光雷达、200 Hz IMU 与树莓派 5 的全套硬件 BOM（一对约 \$1,930、单只重 1.42 kg）及 STL/STEP 组装指引，配套 GLIM SLAM 异步管线与 Hugging Face 3,255 段（39.705 小时）LeRobot v3 数据集。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

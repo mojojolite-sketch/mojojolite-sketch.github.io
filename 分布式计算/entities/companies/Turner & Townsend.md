@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Turner & Townsend）：[机构／作者主页](https://www.turnerandtownsend.com/) · 登记对象 `digest-publisher-43f9d5da61d80178802f5b7b` — 全球基础设施与工料测量咨询机构
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 沿革与股权：1946 年创立于英国达灵顿，总部位于利兹，是全球项目管理与工料测量咨询机构，覆盖地产、基建与自然资源。CBRE 持有其 70% 多数股权，公司保持独立品牌与管理团队运营。
+- 行业基准产出：年度《全球数据中心建设成本指数》是衡量全球算力基建纯建安造价与技工产能的重要标尺。
+- 2026–27 指数锚点：第 10 版指数（2026 年 10 月发布）覆盖 62 个市场、500 余个项目与 401 位受访者，测算 60 MW 风冷项目全球均价达 11.70 US\$/W（上海 5.79、多伦多 11.76、美国均值 12.08、东京 18.28），AI 液冷升级需另增 7%–10%（[Turner & Townsend 官网](https://www.turnerandtownsend.com/) · [2026–27 成本指数](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - Turner & Townsend Data Centre Construction Cost Index 2026-27（Turner & Townsend）· [原站](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/) · [本地原件](../../../../raw/6638a367a6b468ecfeaa13ce9d71fec4d0834d495a4601ddc72845d1ac03c836) · 版本 `digest-material-6638a367a6b468ecfeaa13ce9d71fec4d0834d495a4601ddc72845d1ac03c836@1`
   > Our tenth annual index is here and it's the broadest view of the global data centre market we've ever produced. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← CBRE Group · 投资 / 领投（rule_verified/verified）

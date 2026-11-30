@@ -43,3 +43,8 @@
 
 - Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning (arXiv:2109.11978)（ETH RSL / NVIDIA）· [原站](https://arxiv.org/abs/2109.11978) · [本地原件](../../../../raw/cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc) · 版本 `digest-material-cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc@1`
   > In this work, we present and study a training set-up that achieves fast policy generation for real-world robotic tasks by using massive parallelism on a single workstation GPU. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- ← [Nikita Rudin](../people/Nikita%20Rudin.md) · 任职 / 隶属 · Ph.D. graduate（曾任） [已离任/曾任]（rule_verified/verified）

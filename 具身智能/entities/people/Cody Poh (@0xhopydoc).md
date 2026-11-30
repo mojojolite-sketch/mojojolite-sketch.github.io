@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Cody Poh (@0xhopydoc)）：[账号主页](https://x.com/0xhopydoc) · 登记对象 `digest-publisher-02e8b09200dcfb2bf2a08a80` — Pantera Capital 投资分析师（前麦肯锡顾问），合著 Pantera 机器人研报《Machines Have Entered The Loop》，聚焦具身智能与数据基础设施投资。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：X 账号 `@0xhopydoc`（[X 主页](https://x.com/0xhopydoc)）背后真实主体为投资人 Cody Poh，现任加密与前沿科技投资机构 [Pantera Capital](https://panteracapital.com/) 投资分析师；此前曾任 Spartan Capital（Spartan Group）投资分析师/助理，职业早期于麦肯锡（McKinsey & Company）香港办公室担任咨询顾问（覆盖医疗板块）。
+- 投研主业与产出：聚焦 Web3 基础设施、物理 AI 与去中心化机器人数据基建投资（Pantera 曾领投 OpenMind \$2,000 万融资）；与合伙人 Cosmo Jiang 合著 Pantera 机器人行业调研报告《Machines Have Entered The Loop》，并在 [X 长文](https://x.com/0xhopydoc/status/2126359696009241078) 中系统拆解具身数据采集行业规模、数据上游化机制与寡头收敛逻辑。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +38,9 @@
 
 - @0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。（Cody Poh (@0xhopydoc)）· [原站](https://x.com/0xhopydoc/status/2126359696009241078) · [本地原件](../../../../raw/80f243455ce4db7e87bc6dec776f8dfc91745ec3303cfd030297d65dd776cb4c) · 版本 `digest-material-80f243455ce4db7e87bc6dec776f8dfc91745ec3303cfd030297d65dd776cb4c@2`
   > 【作者简介 @0xhopydoc (Cody Poh)】：investing @panteracapital | prev @mckinsey（粉丝数：3610） — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → McKinsey & Company · 任职 / 隶属 · Consultant（曾任） [已离任/曾任]（rule_verified/verified）
+- → Pantera Capital · 任职 / 隶属 · Investment Analyst（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（招商局集团 (China Merchants Group)）：[机构入口](https://www.cmhk.com/) · 登记对象 `digest-publisher-b9ff1572822d11b88238da8e` — • 百年央企招商局集团官方网站，统筹招商局创新科技集团（招商创科）及招商局先进技术研究院。 • 为狮子山人工智能实验室提供产业场景（港口物流、工业制造、航运）与算力研发支撑。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况与科创布局：招商局集团（China Merchants Group，官网 [cmhk.com](https://www.cmhk.com/)）为中央直接管理的国有重要骨干企业（创立于 1872 年，总部位于香港），主营交通物流、综合金融与城市园区开发，旗下设招商局创新科技（集团）有限公司（2023 年 12 月注册于深圳河套）及招商局先进技术研究院（CMRIAT）统筹第四板块科创业务。
+- 具身智能研发平台：2024 年 9 月 12 日，招商局集团在香港科学园正式揭牌成立首个在港前沿科研平台「招商局狮子山人工智能实验室」（LionRock AI Lab），依托港口物流、航运及工业制造场景与集团算力资源推进具身通用底座研究。
+- 核心产出：2026 年 11 月，狮子山实验室开源发布基于 Qwen3.6-35B-A3B MoE 底座的 System 2 具身推理模型「驭物 Lion-ER-35B-A3B」（[cmriat/lion-ER-35B-A3B](https://huggingface.co/cmriat/lion-ER-35B-A3B)），312,380 条精选样本训练，10 项离线具身 VQA 基准均分达 65.29。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《不靠堆砌数据，让机器人看懂真实物理世界 | 招商局狮子山人工智能实验室发布「…》
@@ -40,3 +47,8 @@
 
 - cmriat/lion-ER-35B-A3B (驭物™ Lion-ER-35B-A3B — LionRock Embodied Reasoner Model Card & Release Specification)（招商局先进技术研究院狮子山人工智能实验室 (China Merchants Research Institute of Advanced Technology / LionRock AI Lab)）· [原站](https://huggingface.co/cmriat/lion-ER-35B-A3B) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1iXIx93psFiM2r5t72SchzC_VPTvXwDav/view?usp=drivesdk) · 版本 `digest-material-8add2770c48924595bc085e93d1050621ad0eee4df44abaeecf6df6ad7de7d6c@1`
   > -------------------------------------------------------------------------------- 1. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [招商局狮子山人工智能实验室 (LionRock AI Lab)](../labs/%E6%8B%9B%E5%95%86%E5%B1%80%E7%8B%AE%E5%AD%90%E5%B1%B1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%20%28LionRock%20AI%20Lab%29.md) · 任职 / 隶属 · Corporate Research Lab [2024-09-12..至今]（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Intercontinental Exchange (ICE)）：[机构／作者主页](https://www.ice.com/) · 登记对象 `digest-publisher-68481b77c54d570bb2a51529` — Intercontinental Exchange official site
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与市场地位：Intercontinental Exchange, Inc.（NYSE: ICE，洲际交易所）由 Jeffrey Sprecher 于 2000 年创立，双总部位于美国佐治亚州亚特兰大与纽约，2005 年上市并于 2013 年完成对纽约证券交易所（NYSE）母公司的收购，现为全球核心的受监管交易所、清算所、金融数据及按揭技术运营商。
+- 业务线与 2026 年动态：旗下运营 NYSE 及多家全球期货与衍生品清算基础设施（覆盖能源、利率、外汇与股票指数）。2026 年 10 月 29 日，ICE 宣布对 Hyperliquid HIP-3 生态头部构建方 Trade[XYZ] 进行战略少数股权投资，并出任其美国受监管市场（拟定名 ICE[XYZ]）独家运营商，待 CFTC 批准后提供合规 24/7 永续期货清算服务。
+- 官方入口：[ICE 官网](https://www.ice.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -43,3 +50,11 @@
 
 - Stanley Druckenmiller (@standuquesne) & ICE Strategic Investment in Trade\[XYZ\] on Hyperliquid + Hyperliquid Strategies (NASDAQ: PURR) Filings（Stanley Druckenmiller (@standuquesne) · ICE & Trade\[XYZ\]）· [原站](https://hyperliquid.xyz/) · [本地原件](../../../../raw/7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292) · 版本 `digest-material-7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292@1`
   > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered: (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 投资 / 领投 · Strategic minority equity investment · Strategic minority equity investment [2026-10-29..至今]（rule_verified/verified）
+- → New York Stock Exchange (NYSE) · 并购 / 接盘（rule_verified/verified）
+- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 合作 / 联合研发 · Exclusive U.S. regulated market operator for ICE\[XYZ\] pending CFTC approval [2026-10-29..至今]（rule_verified/verified）
+- ← Jeffrey Sprecher · 创立 · Founder & CEO（rule_verified/verified）

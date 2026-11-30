@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（Heron Power）：[机构／作者主页](https://www.heronpower.com/) · 登记对象 `digest-publisher-6b25f79c321314927b2eaff0` — Heron Power Electronics 官网主页（前 Tesla 高管 Drew Baglino 创立）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 创始与融资：由前特斯拉高级副总裁 Drew Baglino 于 2024 年创立，总部位于加州 Scotts Valley。2025 年 5 月完成 \$38M A 轮，2026 年 2 月完成由 a16z 与 Breakthrough Energy Ventures 领投的 \$140M B 轮并获 \$60M 信贷额度。
+- 核心产品：研发 5 MW（5.5 MVA）模块化碳化硅（SiC）固态中压转换平台 Heron Link，将 700–1,500 V 直流电以 98.6% 效率直转为 34.5 kV 交流电，绕开交期长达 18–36 个月的传统油浸变压器。
+- 产能与订单：在加州 Morgan Hill 建设 Heron Factory One（2027 年末量产、远期 40 GW/年）；2026 年 11 月获 Intersect Power 预订 1.5 GW 产能，2028 年起交付（[Heron Power 官网](https://www.heronpower.com/) · [Intersect 公告](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +37,11 @@
 
 - Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar（Heron Power · Intersect Power）· [原站](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar) · [本地原件](../../../../raw/e93825f96fc9d3cab0958173ae7a88630b379398e073b1bf9de2b8f32d9de10a) · 版本 `digest-material-e93825f96fc9d3cab0958173ae7a88630b379398e073b1bf9de2b8f32d9de10a@1`
   > Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar Publishers: Heron Power Electronics & Intersect (Intersect Power) Published: 2026-11-12 Primary URL: — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Intersect Power](../companies/Intersect%20Power.md) · 供应 / 服务 [2026-11-12..至今]（rule_verified/verified）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投 · Series B (\$140M co-lead) [2026-02-01..至今]（rule_verified/verified）
+- ← Drew Baglino · 创立 · Founder & CEO [2024-01-01..至今]（rule_verified/verified）
+- ← Breakthrough Energy Ventures · 投资 / 领投 · Series B (\$140M co-lead) [2026-02-01..至今]（rule_verified/verified）

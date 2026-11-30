@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Stereolabs）：[机构／作者主页](https://www.stereolabs.com/) · 登记对象 `digest-publisher-12136b4948a889e7363fd512` — 同主体官网入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：2010 年创立于法国巴黎，由 Cécile Schmollgruber、Edwin Azzam（现任 CTO）与 Olivier Braun 联合创办，法律主体为 Stereolabs SAS，在巴黎与美国旧金山均设有运营研发总部（[官网](https://www.stereolabs.com/)）。
+- 核心产品：专注 3D 立体视觉相机、空间感知 SDK 与边缘 AI 计算盒，主力产品包括 ZED X / ZED X Mini / ZED X One GS 系列工业相机、ZED SDK，以及 2026 年 10 月发布的 ZED Box 2 与 ZED Box 2 Max 系列边缘计算盒（分别搭载 Jetson Orin NX 与 AGX Thor，支持 8 路 GMSL2 硬件帧同步，定价 \$1,799—\$7,999，[商城页](https://www.stereolabs.com/store/products/zed-box-2)）。
+- 营收与被并购：2025 年未经审计营收约 \$1,600 万且 EBITDA 为正；2026 年 2 月 4 日被激光雷达企业 Ouster（Nasdaq: OUST）以约 \$35M 现金加 180 万股普通股全资收购。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,12 @@
   > The high-performance edge AI series brings up to 2070 TFLOPS of compute, innovative cooling, and native support for up to 8 synchronized GMSL2 cameras for 360° multi-view perception. — 原文提取
 - Stereolabs Store: ZED Box 2 / Max T4000 / Max T5000 Official Pricing & Hardware Specs（Stereolabs）· [原站](https://www.stereolabs.com/store/products/zed-box-2) · [本地原件](../../../../raw/6e798a891e9019d0286d9616e8d2e6db24744358138d2ca815d5639ef67f1e5f) · 版本 `digest-material-6e798a891e9019d0286d9616e8d2e6db24744358138d2ca815d5639ef67f1e5f@1`
   > = https://www.stereolabs.com/store/products/zed-box-2 = ZED Box 2 | Embedded PC | Stereolabs Skip to content Meet the New ZED Box 2 Series – Physical AI Power for Robotics. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Edwin Azzam · 创立 · Co-founder & CTO（rule_verified/verified）
+- ← Cécile Schmollgruber · 创立 · Co-founder（rule_verified/verified）
+- ← Ouster, Inc. (NYSE: OUST) · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
+- ← Olivier Braun · 创立 · Co-founder（rule_verified/verified）
+- → [Unidata](../companies/Unidata.md) · 供应 / 服务（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Xiaoyu Yang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Xiaoyu) · 登记对象 `digest-publisher-2ac7bf9488c8048651acb3dc` — AcrossDEX 1.0合著者，全仿真评测
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与归属边界：双臂灵巧操作预印本《AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments》（[arXiv:2610.40210](https://arxiv.org/abs/2610.40210)）第一作者；同篇合著者 Nan Wu 所属机构为 Across Physics (Beijing) Technology Co., Ltd.，但 Xiaoyu Yang 本人的具体毕业院校、职务与正式机构归属公开资料未披露（arXiv 同名检索涵盖多位不同研究方向学者，不作跨主体合并）。
+- 核心研究主业：聚焦人类手眼视频预训练向多构型机器人灵巧手的跨本体迁移。
+- 代表成果与边界：在 AcrossDEX 1.0 中基于 99 条 HOT3D 人类手眼轨迹预训练共享腕部与时序编码器，结合 Genesis 仿真环境下的 DexMachina PPO 专家实现 6 通道 Inspire 手与 16 关节 Allegro 手双臂迁移控制（目前评测限于纯仿真环境），论文索引见 [arXiv 作者检索](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Xiaoyu)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

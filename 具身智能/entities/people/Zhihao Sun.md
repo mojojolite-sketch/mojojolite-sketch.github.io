@@ -8,6 +8,13 @@
   - arXiv Author Index（Zhihao Sun）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao) · 登记对象 `digest-publisher-586d948f06bace16c9c6f4b7`
   - 个人主页（Zhihao Sun）：[机构／作者主页](https://sunzhihao18.github.io/) · 登记对象 `digest-publisher-d200d2e32645d3fa60beec60` — • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第一作者，聚焦第一视角人类视频规模化预训练与机器人世界—动作模型（World-Action Models）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：孙志浩，复旦大学视觉与学习实验室（[Fudan Vision and Learning Lab](../labs/Fudan%20Vision%20and%20Learning%20Lab.md) / 可信具身智能研究所）博士候选人，师从 [Zuxuan Wu](Zuxuan%20Wu.md)（吴祖煊）教授，并与 [Horizon Robotics](../companies/Horizon%20Robotics.md) 开展具身基础模型联合研发。
+- 核心研究主业：聚焦第一视角人类视频规模化预训练、手部动作重建与世界—动作模型（World-Action Models, WAM）。
+- 代表成果与入口：第一作者发表《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（[arXiv:2609.40341](https://arxiv.org/abs/2609.40341)），以双分支 OpenWAM 解耦人类数据时长的对齐税与长尾任务多样性干扰边界（叠衣真机需求压缩 15 倍），另有 HandWorld、UniHand 等成果发表于 CVPR/ICLR/NeurIPS，详见 [个人学术主页](https://sunzhihao18.github.io/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
@@ -59,3 +66,9 @@
 
 - HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)（Horizon Robotics）· [原站](https://arxiv.org/abs/2605.15336) · [本地原件](../../../../raw/4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa) · 版本 `digest-material-4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa@2`
   > 【信源巡检核心摘要】 Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。 — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → [Fudan Vision and Learning Lab](../labs/Fudan%20Vision%20and%20Learning%20Lab.md) · 任职 / 隶属 · Ph.D. candidate（rule_verified/verified）
+- → [Horizon Robotics](../companies/Horizon%20Robotics.md) · 合作 / 联合研发 · Ego4WAM joint research [2026-10-09..至今]（rule_verified/verified）

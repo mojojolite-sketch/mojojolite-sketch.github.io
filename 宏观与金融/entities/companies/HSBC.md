@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（HSBC）：[机构／作者主页](https://www.hsbc.com/) · 登记对象 `digest-publisher-537b0e67c48d408dda51ba8d` — HSBC Holdings plc
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况与治理：HSBC Holdings plc（汇丰控股，LSE: HSBA / NYSE: HSBC / HKEX: 0005）是总部位于英国伦敦的跨国银行与金融服务集团，业务渊源可追溯至 1865 年于香港创立的香港上海汇丰银行（控股公司于 1991 年在伦敦设立），现任集团行政总裁（CEO）为 Georges Elhedery。
+- 业务线与数据中心信贷动态：集团核心覆盖财富及个人银行、工商金融与环球银行及资本市场，深度参与全球银团项目融资。2026 年 11 月初，针对 Blue Owl 与 Oracle 关联新墨西哥州 Project Jupiter（总融资含 \$3B 股权与 20 家银行 \$18B 银团建设贷）发出的不可抗力租金顺延风险，HSBC 以低于面值 90 美分率先在二级市场出清 \$300M 建设贷份额。
+- 官方入口：[HSBC 官网](https://www.hsbc.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - \$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers（Bisnow (Matt Wasielewski)）· [原站](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) · [本地原件](../../../../raw/a9ef37800a4ff5697d1eccc2086a0de7c98cc992dc3e49c4a5362564361cd3a5) · 版本 `digest-material-a9ef37800a4ff5697d1eccc2086a0de7c98cc992dc3e49c4a5362564361cd3a5@1`
   > An auction for \$500M worth of data center debt stumbled out of the gate, and the lender is now at the door of buyers looking to make a deal. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Georges Elhedery · 任职 / 隶属 · CEO（rule_verified/verified）

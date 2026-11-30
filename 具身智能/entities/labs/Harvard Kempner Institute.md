@@ -43,4 +43,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Thomas Fel](../people/Thomas%20Fel.md) · 任职 / 隶属 · Research Fellow（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Mozes Jacobs](../people/Mozes%20Jacobs.md) · 任职 / 隶属 · Ph.D. candidate & Graduate Fellow（rule_verified/verified）
 - ← [Goodfire AI](../companies/Goodfire%20AI.md) · 联合发表 VLA 神经几何与因果干预研究 [2026-10-16..至今]（rule_verified/verified）

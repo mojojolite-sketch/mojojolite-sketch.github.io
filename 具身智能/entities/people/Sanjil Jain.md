@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - LinkedIn（Sanjil Jain）：[账号主页](https://www.linkedin.com/in/sanjiljain) · 登记对象 `digest-publisher-b6b131015a293b8bcdd2dcab` — Drift 联合创始人兼 CEO，前创立电商 AI 搜索公司 benny 并退出。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：机器人仿真与部署验证初创公司 [Drift](../companies/Drift.md)（Ramankind Inc.）联合创始人兼 CEO；此前与联合创始人 Nikhil Kumar 在印度创立电商 AI 搜索平台 benny 并成功被收购，后获 Antler 投资于旧金山湾区创立 Drift。
+- 核心产品与产业判断：Drift 构建跨 Isaac Sim、MuJoCo、Gazebo 与 Genesis 的定制世界模型仿真与百万场景验证基础设施，帮助机器人团队在产线交付前定位部署失效；Jain 在公开行业讨论中主张，未来两年灵巧手与机械臂的操作可靠性及触觉感知在工厂经济账与技能复用上比双足行走更具决定性。
+- 官方入口：团队信息详见 [Drift 官方团队页](https://www.godrift.ai/team)，核心观点原帖见 [LinkedIn 公开文章](https://www.linkedin.com/posts/sanjiljain_myth-robots-fail-because-they-cant-walk-activity-7480662482315833346-I8IV)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,10 @@
 
 - Myth - robots fail because they cannot walk properly（Sanjil Jain）· [原站](https://www.linkedin.com/posts/sanjiljain_myth-robots-fail-because-they-cant-walk-activity-7480662482315833346-I8IV) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1aBGVsGttEOAl564aHM0AoFEJunIvumrf/view?usp=drivesdk) · 版本 `digest-material-f861cd806cd4664c1745dffc1f3b343df7ba6276b34b28000c8e6a9ff653407e@2`
   > Myth - robots fail because they can’t walk properly. Reality - they fail because they can’t use their hands properly. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Drift](../companies/Drift.md) · 创立 · Co-Founder & CEO（rule_verified/verified）
+- → [Drift](../companies/Drift.md) · 任职 / 隶属 · Co-Founder & CEO（rule_verified/verified）
+- → benny · 创立 · Co-Founder（曾任） [已离任/曾任]（rule_verified/verified）

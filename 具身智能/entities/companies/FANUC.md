@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（FANUC）：[机构／作者主页](https://www.fanuc.co.jp/) · 登记对象 `digest-publisher-13f056e55146808cf755775b` — 确认企业分拆沿革与全球工业机器人产线演进
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：起源于 1955 年富士通内部由稻叶清右卫门领导的数控（NC）与伺服团队，1972 年分拆为独立公司，总部位于日本山梨县忍野村（TYO: 6954），现任社长兼 CEO 为山口贤治（[FANUC 官网](https://www.fanuc.co.jp/)）。
+- 核心产品与历史：全球工业机器人「四大家族」之一，主营 CNC 数控系统、伺服电机、ROBODRILL 加工中心及全系列工业/协作机械臂（1977 年量产 MODEL 1、R-2000iA 与 CRX 系列），2017 年累计机器人出货 50 万台，2023 年突破 100 万台（[历史页](https://www.fanuc.co.jp/en/profile/history)）。
+- 商业壁垒：曾于 1982—1992 年与通用汽车合资设立 GMFanuc Robotics；凭借全栈自制封闭控制器与 CNC 产线协同占据全球高份额，机器人业务约占集团营收四成。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,11 @@
 
 - FANUC History（FANUC）· [原站](https://www.fanuc.co.jp/en/profile/history) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1Xf49W964AFTgG25gmwLb7Rm2GulPkota/view?usp=drivesdk) · 版本 `digest-material-1b9e9e439a7ef5ac539e3c1cfa334aaf8a488eacb538a5781df356cc0be6e41e@2`
   > In 1956, the first NC in Japanese private sector was developed successfully. Since then, FANUC have continued to develop new technology into their products. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [ABB](../companies/ABB.md) · 竞争 / 对标（rule_verified/verified）
+- → [KUKA](../companies/KUKA.md) · 竞争 / 对标（rule_verified/verified）
+- → [Yaskawa Electric Corporation](../companies/Yaskawa%20Electric%20Corporation.md) · 竞争 / 对标（rule_verified/verified）
+- ← Kenji Yamaguchi · 任职 / 隶属 · President & CEO（rule_verified/verified）

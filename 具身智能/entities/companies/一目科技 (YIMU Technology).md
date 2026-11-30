@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（一目科技 (YIMU Technology)）：[机构／作者主页](https://www.yimu.ai/) · 登记对象 `digest-publisher-e10bb5ea00b43c428c8d1aea` — 同主体官网入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与据点：深圳一目科技股份有限公司（YIMU Technology，官网 [yimu.ai](https://www.yimu.ai/)）于 2016 年 5 月成立，总部位于广东省深圳市，并在南京（研发运营中心及 APEX 精密制造工厂）、深圳、苏州（具身超级数采基地）及北京布局研发制造协同网络（[生态页](https://www.yimu.ai/zh-cn/ecosystem)）。
+- 创始团队与融资：由卡内基梅隆大学博士李智强创立并任董事长兼 CEO。早期曾获顺为资本、TCL、赛富投资基金等投资，2026 年 7 月完成超 10 亿元人民币 E 轮融资、投后估值突破 100 亿元（完整投资方明细公开资料未披露）。
+- 主营业务与产品：早期以微流控与微光谱芯片（SENTRA E0）起家，近三年转向具身智能光学视触觉感知与灵巧操作；主力传感器为厚度压至 3 mm 以内的 [SENTRA T0](https://www.yimu.ai/zh-cn/sensing) 及一体化执行端 DEXTRA，2026 年 11 月宣布升级 R-AGI / YIMU xEco 灵巧操作生态（含 World Action Model、xHand、xStudio、xWorld）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -36,3 +43,8 @@
   > # 一目科技 SENTRA T0 视触觉传感器与 SENTRA E0 官方规格（yimu.ai/zh-cn/sensing） URL: https://www.yimu.ai/zh-cn/sensing Fetched: 2026-11-26 一目科技 | 构建物理世界的 AI 基础设施 | 一目科技 感知 模型 生态 关于我们 物理智能不止于 数字世界 它立足于真实交互与持续反馈 捕捉接触动态、 物理信号 让模型扎根于现实世界的因果逻辑 物理 AI — 原文提取
 - 一目科技 World Action Model 与触觉驱动强化学习三层架构（一目科技 (YIMU Technology)）· [原站](https://www.yimu.ai/zh-cn/models) · [本地原件](../../../../raw/48e4edac266b8ad7da5928e9260b45232fe5c42e33d5d330c4e373749601e223) · 版本 `digest-material-48e4edac266b8ad7da5928e9260b45232fe5c42e33d5d330c4e373749601e223@1`
   > Diverse robot operation videos, human demonstrations, and proprioceptive recordings — providing broad priors about objects, motion, and environmental dynamics. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 李智强 · 创立 · Founder, Chairman & CEO [2016-05-23..至今]（rule_verified/verified）

@@ -59,4 +59,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Abdul Dakkak](../people/Abdul%20Dakkak.md) · 任职 / 隶属 · Chief Scientist（rule_verified/verified）
 - ← [Chris Lattner](../people/Chris%20Lattner.md) · 创立并研发 Mojo Blackwell 超 cuBLAS 内核（human_certified/verified）
+- ← [Qualcomm](../companies/Qualcomm.md) · 并购 / 接盘 · Mojo / MAX 推理编译器，26亿美元会计价 [2026-07-28..至今]（rule_verified/verified）

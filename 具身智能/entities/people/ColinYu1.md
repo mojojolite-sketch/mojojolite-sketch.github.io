@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（ColinYu1）：[账号主页](https://github.com/ColinYu1) · 登记对象 `digest-publisher-a7651518fadbf0c56a2397e9` — Kelin Yu 官方代码托管入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：GitHub 账号 `ColinYu1`（[GitHub 主页](https://github.com/ColinYu1)）背后主体为机器人研究者於柯霖（Kelin Yu，主页 [colinyu1.github.io](https://colinyu1.github.io/)），现为马里兰大学（UMD）计算机系在读博士生（2024 年 8 月入学），隶属 Multisensory Machine Intelligence Lab，导师高若寒（Ruohan Gao）。
+- 学历与产业经历：获佐治亚理工学院（Georgia Tech）电子工程与数学双学士（2022）及计算机硕士（2024，师从 Danfei Xu、Ye Zhao），曾任 Amazon Robotics 及 Amazon Industrial Robotics 实习生。
+- 研究主业与代表作：专注人类示范迁移、视触觉感知与真机残差强化学习；共同一作发表 CoRL 2026 论文 [OmniTacTune (arXiv:2607.03723)](https://arxiv.org/abs/2607.03723)（[项目页](https://colinyu1.github.io/omnitactune-site/)），并参与 MimicTouch、GenFlowRL 与 ControlTac。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

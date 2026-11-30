@@ -33,5 +33,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Kunyang Lin](../people/Kunyang%20Lin.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
 - ← [Ping Luo](../people/Ping%20Luo.md) · 任职 / 隶属 · 课题组负责人（rule_verified/verified）
 - → Kinetix AI · 合作 / 联合研发 · EgoWild2Dex（rule_verified/verified）

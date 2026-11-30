@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Trade\[XYZ\]）：[机构／作者主页](https://trade.xyz/) · 登记对象 `digest-publisher-0c294c4f74131c05078f39d4` — Trade\[XYZ\] perpetuals platform
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 主体身份与技术底座：Trade[XYZ]（trade.xyz）是构建于 Hyperliquid Layer-1 区块链及 HIP-3 无许可市场协议之上的独立永续合约协议构建方，由化名为 Shoku 的创始人发起（真实法人注册地与团队全名公开资料未完整披露），主要面向链上交易者提供追踪美股、股票指数、外汇与大宗商品等现实世界资产（RWA）的 24/7 永续合约市场。
+- 战略合作与资本背书：2026 年 10 月 29 日，纽约证券交易所母公司 Intercontinental Exchange（ICE）宣布对 Trade[XYZ] 进行战略少数股权投资，并签约出任其美国受监管市场（拟定名 ICE[XYZ]）独家运营商；同日知名宏观投资人 Stanley Druckenmiller 开通个人 X 账号确认投资 Trade[XYZ] 并将其产品纳入投研流程。
+- 官方入口：[Trade[XYZ] 官网](https://trade.xyz/) · [Hyperliquid 官网](https://hyperliquid.xyz/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -43,3 +50,12 @@
 
 - Stanley Druckenmiller (@standuquesne) & ICE Strategic Investment in Trade\[XYZ\] on Hyperliquid + Hyperliquid Strategies (NASDAQ: PURR) Filings（Stanley Druckenmiller (@standuquesne) · ICE & Trade\[XYZ\]）· [原站](https://hyperliquid.xyz/) · [本地原件](../../../../raw/7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292) · 版本 `digest-material-7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292@1`
   > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered: (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- ← [Intercontinental Exchange (ICE)](../companies/Intercontinental%20Exchange%20%28ICE%29.md) · 投资 / 领投 · Strategic minority equity investment · Strategic minority equity investment [2026-10-29..至今]（rule_verified/verified）
+- ← Stanley Druckenmiller · 投资 / 领投 · Private equity stake [2026-10-29..至今]（rule_verified/verified）
+- ← Shoku · 创立 · Founder (pseudonymous)（rule_verified/verified）
+- ← [Intercontinental Exchange (ICE)](../companies/Intercontinental%20Exchange%20%28ICE%29.md) · 合作 / 联合研发 · Exclusive U.S. regulated market operator for ICE\[XYZ\] pending CFTC approval [2026-10-29..至今]（rule_verified/verified）
+- ← [Hyperliquid](../companies/Hyperliquid.md) · 合作 / 联合研发 · HIP-3 permissionless perpetuals market deployment（rule_verified/verified）

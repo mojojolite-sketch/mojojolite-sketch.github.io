@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Samuel Indyk）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel) · 登记对象 `digest-publisher-104fcbb7612783d4d015935a` — University of Austin (UATX) 研究人员，arXiv:2604.07760 共同作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与所属机构：得克萨斯州奥斯汀大学（University of Austin, UATX）首批本科成员及研究参与者，在科学学院院长 Clinton Staley 教授指导下参与太空飞行及轨道计算系统工程研究，既往职业背景及详细研究履历公开资料未披露。
+- 代表成果与研究聚焦：2026 年 4 月与芯片系统工程师 Stephen Gaalema、UATX 教授 Clinton Staley 联合在 arXiv 发表轨道算力架构论文（arXiv:2604.07760），共同提出面向晨昏太阳同步轨道（SSO）的集成光伏-计算-均温板散热面板（ISCR）方案，旨在以 40 °C 低结温运行规避高温漏电并实现单发星舰 16 MW / 150 吨轻量化部署（[arXiv:2604.07760](https://arxiv.org/abs/2604.07760) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +36,9 @@
 
 - Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels (arXiv:2604.07760)（arXiv (Stephen Gaalema, Samuel Indyk, Clinton Staley / UATX)）· [原站](https://arxiv.org/abs/2604.07760) · [本地原件](../../../../raw/8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4) · 版本 `digest-material-8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4@1`
   > Abstract & Verified Technical Specifications (arXiv:2604.07760): We describe and analyze a distributed compute architecture for sun-synchronous orbit (SSO) computational satellites that can potentially provide \>100 kW compute power per launched metric ton (including deployment and station keeping mass). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Clinton Staley](../people/Clinton%20Staley.md) · 合作 / 联合研发 · Co-authored arXiv:2604.07760 ISCR orbital AI architecture [2026-04-09..至今]（rule_verified/verified）
+- → University of Austin · 任职 / 隶属 · Undergraduate student & researcher（rule_verified/verified）

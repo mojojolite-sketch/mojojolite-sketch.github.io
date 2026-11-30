@@ -35,3 +35,8 @@
 
 - Evaluating π0 in the Wild: Strengths, Problems, and the Future of Generalist Robot Policies（Penn PAL Lab (University of Pennsylvania GRASP Lab)）· [原站](https://penn-pal-lab.github.io/Pi0-Experiment-in-the-Wild/) · [本地原件](../../../../raw/7906fe0a53d19c81c79688861f6909b69c32b61ebe24e3977813135d65cde9aa) · 版本 `digest-material-7906fe0a53d19c81c79688861f6909b69c32b61ebe24e3977813135d65cde9aa@1`
   > sensible behavior in new situations, reducing the burden on the end user. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Brandon Y. Yang (brandonyang)](../people/Brandon%20Y.%20Yang%20%28brandonyang%29.md) · 任职 / 隶属 · M.S.E. Researcher（rule_verified/verified）

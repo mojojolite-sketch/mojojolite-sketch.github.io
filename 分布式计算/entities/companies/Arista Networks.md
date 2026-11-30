@@ -8,6 +8,13 @@
   - 公司IR（Arista Networks Investor Relations）：[机构／作者主页](https://investors.arista.com/) · 登记对象 `digest-publisher-f85fc2806b9962f47e70350c`
   - 公司官网（Arista Networks）：[机构／作者主页](https://www.arista.com/) · 登记对象 `digest-publisher-cd80b973e7d2f35d34e27e20`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 发展沿革与治理：2004 年由 Andy Bechtolsheim、David Cheriton 与 Kenneth Duda 创立（原名 Arastra，2008 年更名），总部位于加州圣克拉拉，2014 年上市（NYSE: ANET），现任 CEO 为 Jayshree Ullal，2026 年 9 月纳入标普 100。
+- 产品与技术：主营云与 AI 数据中心高速以太网交换机及 EOS 系统，推出 ESUN 标准的 Etherlink SU-144（支持 144–1,024 颗 XPU）与 7800 AI Spine。
+- 财务指标：2026Q3 营收 \$3.66B（+58.5% YoY），Q4 指引 \$3.90B–\$4.00B，递延收入 \$6.84B，账外采购承诺 \$11.4B；前两大客户占 2025 年营收 16% 与 26%（[Arista 官网](https://www.arista.com/) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001596532)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,10 @@
 
 - Arista Networks, Inc. (NYSE: ANET) Q3 2026 Form 10-Q (2026-11-04) & Form 8-K Ex-99.1 (2026-11-03) Dossier（Arista Networks, Inc. (SEC 10-Q)）· [原站](https://www.sec.gov/edgar/browse/?CIK=0001596532) · [本地原件](../../../../raw/52890f6b3eb42910b87461a30629379850e7fa5c0b53e1e42e3836afcd95ecf0) · 版本 `digest-material-52890f6b3eb42910b87461a30629379850e7fa5c0b53e1e42e3836afcd95ecf0@1`
   > •Delivered total revenues in Q3 2026 of approximately \$3.66 billion, exceeding guidance of \$3.3 billion while growing 58.5%, the highest year-over-year revenue growth since our IPO. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Jayshree Ullal · 任职 / 隶属 · President & CEO [2008-10-01..至今]（rule_verified/verified）
+- ← Andy Bechtolsheim · 创立 · co-founder & Chief Architect [2004-01-01..至今]（rule_verified/verified）
+- → NVIDIA · 竞争 / 对标 · NVLink / Spectrum-X Scale-Up 与后端互联 · AI backend Scale-Up and Scale-Out networking（rule_verified/verified）

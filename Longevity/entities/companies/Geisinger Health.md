@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Geisinger Health）：[机构／作者主页](https://www.geisinger.org/) · 登记对象 `digest-publisher-821f3bcc499198b95a89973b` — Geisinger 医疗系统官网
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与整合归属：Geisinger Health 创立于 1915 年、总部位于美国宾夕法尼亚州丹维尔（Danville），为非营利性整合型医疗服务与健康保险系统。2024 年 3 月 31 日，Kaiser Permanente 旗下 Risant Health 完成对 Geisinger 的收购并使其成为首个成员系统，现任总裁兼 CEO 为 Terry Gilliland（前任 Jaewon Ryu 转任 Risant Health CEO）。
+- 营养干预与研究贡献：旗下在 Dr. Andrea Feinberg 推动下设立 Fresh Food Farmacy 生鲜食物处方项目；其 2018 年单臂先导报告与 2024 年 JAMA Internal Medicine 随机对照试验（N = 500，PMID 38147326）分别成为评估门诊生鲜处方降糖实证边界的关键对照基准。
+- 官方入口：[Geisinger Health 官网](https://www.geisinger.org/) · [2024 RCT 文献](https://pubmed.ncbi.nlm.nih.gov/38147326/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,10 @@
 
 - Effect of an Intensive Food-as-Medicine Program on Health and Health Care Use: A Randomized Clinical Trial (JAMA Intern Med 2024)（JAMA Internal Medicine / Geisinger & MIT）· [原站](https://pubmed.ncbi.nlm.nih.gov/38147326/) · [本地原件](../../../../raw/c30f2ab58c7e73fb0a2c1e395a12db8a08543c12cc442ad8ed7ab598c55ece94) · 版本 `digest-material-c30f2ab58c7e73fb0a2c1e395a12db8a08543c12cc442ad8ed7ab598c55ece94@1`
   > Title: Effect of an Intensive Food-as-Medicine Program on Health and Health Care Use: A Randomized Clinical Trial. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Dr. Andrea Feinberg · 任职 / 隶属 · Founder & former Medical Director, Fresh Food Farmacy（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Terry Gilliland · 任职 / 隶属 · President & CEO（rule_verified/verified）
+- ← Risant Health · 并购 / 接盘 [2024-03-31..至今]（rule_verified/verified）

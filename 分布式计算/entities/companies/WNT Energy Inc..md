@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（WNT Energy Inc.）：[机构／作者主页](https://www.wntenergy.ca/) · 登记对象 `digest-publisher-8797f02e5dbfc3fbcd4398f2` — CTO Tony Hwong（Tony老师傅）所属能源开发与工程咨询主体
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司定位与团队：总部位于加拿大不列颠哥伦比亚省温哥华的能源项目开发与工程咨询机构，聚焦北美数据中心（AIDC）、高密度算力负荷及工业用户的天然气表后发电（BTM）、光储混合微网及离网电力方案，具体成立年份与股权结构公开资料未披露。由 Tony Hwong（Tony Huang，微信公众号「加村Energy这些事」主理人 Tony老师傅）担任首席技术官（CTO）。
+- 技术路线与商业合作：于 2026 年 9 月 15 日与东方汽轮机（Dongfang Turbine Co., Ltd.）签署合作协议，在加拿大市场推广 50 Hz Dongfang G50 燃气轮机，并提出结合中国合规预制电气/液冷撬块、高温 DLC 与寒区闭式干冷器的全园降本架构。
+- 研究产出：旗下运营双语研究目录平台（research.wntenergy.ca），发布阿尔伯塔及德州电力市场跟踪与北美 AIDC 造价解构白皮书（[WNT Energy 官网](https://www.wntenergy.ca/) · [研究目录门户](https://research.wntenergy.ca/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,9 @@
 
 - WNT Energy Inc. Corporate Profile & Dongfang G50 Canada Cooperation Disclosure（WNT Energy Inc.）· [原站](https://www.wntenergy.ca/) · [本地原件](../../../../raw/12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271) · 版本 `digest-material-12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271@1`
   > Practical power solutions for data centers, computing loads, and industrial users. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Dongfang Turbine Co., Ltd. · 合作 / 联合研发 · 50 Hz Dongfang G50 加拿大推广合作 · Promotion of Dongfang G50 50 Hz gas turbine in Canada [2026-09-15..至今]（rule_verified/verified）
+- ← Tony Hwong (Tony老师傅) · 任职 / 隶属 · CTO（rule_verified/verified）

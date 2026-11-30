@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Stefanos Kaxiras）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Kaxiras%2C+Stefanos) · 登记对象 `digest-publisher-2d07699522b26c35aa75d532` — 乌普萨拉大学计算机体系结构讲席教授，长期深耕缓存一致性、内存层级能效与超算互连，主导 Fiber Memory 延迟线权重广播研究。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与核心领域：瑞典乌普萨拉大学（Uppsala University）计算机体系结构讲席教授，乌普萨拉体系结构研究团队（UART）核心负责人。长期深耕处理器微架构、虚拟缓存一致性协议、内存一致性模型、低功耗内存层级及超算基准测试（曾参与合著 Splash-3 基准套件）。
+- 光纤内存研究代表作：2026 年 7 月率团队发表《Who Needs DRAM? We Have Fiber》（arXiv:2607.08407），提出面向万卡推理集群的 Fiber Memory 架构——利用 1,000 公里级联多芯光纤（MCF）与 DWDM 构成循环延迟线广播 70 GB 只读冻结权重，计算芯片经 0.7 pJ/bit 无源分光 CPO 接收机同步读取，旨在省去百 TB 级冗余 HBM 并压低权重投送能耗（[乌普萨拉大学团队页](https://www.uu.se/) · [arXiv:2607.08407](https://arxiv.org/abs/2607.08407) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Kaxiras%2C+Stefanos)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》
@@ -40,3 +46,8 @@
 
 - Who Needs DRAM? We Have Fiber（Uppsala University (Atmer et al.)）· [原站](https://arxiv.org/abs/2607.08407) · [本地原件](../../../../raw/0347504fbad8e2c577179241661661b5aafd82926156649644c5ed5ca56f6e9b) · 版本 `digest-material-0347504fbad8e2c577179241661661b5aafd82926156649644c5ed5ca56f6e9b@1`
   > Primary Source Dossier 2: Uppsala University — arXiv:2607.08407 (July 2026) - Title: Who Needs DRAM? We Have Fiber - arXiv Identifier: arXiv:2607.08407 (https://arxiv.org/abs/2607.08407) - Published Date: July 2026 - Authors: — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Uppsala University](../labs/Uppsala%20University.md) · 任职 / 隶属 · Professor of Computer Architecture（rule_verified/verified）

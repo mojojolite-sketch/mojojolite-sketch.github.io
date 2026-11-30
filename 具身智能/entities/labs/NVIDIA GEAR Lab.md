@@ -224,9 +224,15 @@
 - ← [Jim Fan](../people/Jim%20Fan.md) · 实验室联合负责人 (GR00T/VFlash)（human_certified/verified）
 - → RLWRLD · 合作 / 联合研发 · DexBench（decision1_verified/verified）
 - → Bones Studio · 合作 / 联合研发 · BONES-SEED（decision1_verified/verified）
+- ← [Yuvan Sharma](../people/Yuvan%20Sharma.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
 - → UT Austin · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - → UC Berkeley · 合作 / 联合研发 · VABAR（decision1_verified/verified）
+- ← [Yunhao Ge](../people/Yunhao%20Ge.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Ruijie Zheng](../people/Ruijie%20Zheng.md) · 任职 / 隶属 · researcher / intern collaborator（rule_verified/verified）
 - ← [罗正宜](../people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) · SONIC 42M 全身运控一作（human_certified/verified）
+- ← [Joel Jang](../people/Joel%20Jang.md) · 任职 / 隶属 · Senior Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Seonghyeon Ye](../people/Seonghyeon%20Ye.md) · 任职 / 隶属 · Research Intern（rule_verified/verified）
 - ← [NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md) · 合作 / 联合研发（rule_verified/verified）
+- ← [Yunfan Jiang](../people/Yunfan%20Jiang.md) · 任职 / 隶属 · Research Intern（rule_verified/verified）
 - → [Stanford University](../labs/Stanford%20University.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - ← [Yuke Zhu](../people/Yuke%20Zhu.md) · 实验室联合负责人 (GR00T N1.5)（human_certified/verified）

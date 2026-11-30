@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Kohei Nakajima）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Nakajima%2C+Kohei) · 登记对象 `digest-publisher-deac21b6b4e1393d11a8e13e` — 东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与 NTT 提出 SS-DFA + Single-map 光电深度学习框架。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与研究方向：中嶋浩平（Kohei Nakajima），东京大学信息理工学系研究科（兼跨情报学环）副教授，物理储备池计算（Physical Reservoir Computing, PRC）、软体机器人动力学与具身智能领域核心学者，长期探索利用材料形变、光学延迟环及量子/自旋系统等真实物理非线性动力学替代数字神经网络计算。
+- 代表成果与光电算力突破：2026 年 11 月联合东京大学一作张永博（Yongbo Zhang）、国吉康夫教授及日本 NTT 器件技术研究所在《Nature Computational Science》发表论文（DOI: 10.1038/s43588-026-01075-w），提出状态跳过直接反馈对齐（SS-DFA）与单映射（Single-map）架构，在 200 米光纤光电延迟环上实现无需逐层测量与内部耦合矩阵校准的物理深度学习（[Nature Computational Science 论文](https://doi.org/10.1038/s43588-026-01075-w) · [东京大学官方报道](https://www.u-tokyo.ac.jp/focus/en/articles/z0105_00457.html) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Nakajima%2C+Kohei)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》
@@ -40,3 +46,9 @@
 
 - Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture（东京大学中嶋实验室 & NTT · Nat. Comput. Sci.）· [原站](https://doi.org/10.1038/s43588-026-01075-w) · [本地原件](../../../../raw/5d3305afaece42afeab2bcf18db2ea89db961ae924b2b42e4f06cbb51deff3b0) · 版本 `digest-material-5d3305afaece42afeab2bcf18db2ea89db961ae924b2b42e4f06cbb51deff3b0@1`
   > Primary Source Dossier 1: University of Tokyo & NTT Corporation — Nature Computational Science (2026-11-05) - Article Title: Scalable physical deep learning using optical dynamics with state-skipping training and single-map — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [University of Tokyo](../labs/University%20of%20Tokyo%20%28Nakajima%20Lab%29.md) · 任职 / 隶属 · Associate Professor（rule_verified/verified）
+- → NTT · 合作 / 联合研发 · Optical physical deep learning (Nat. Comput. Sci. 2026) [2026-11-05..至今]（rule_verified/verified）

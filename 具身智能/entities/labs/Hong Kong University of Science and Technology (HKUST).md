@@ -50,4 +50,4 @@
 - ← Weiqi Wang · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Sirui Han](../people/Sirui%20Han.md) · 任职 / 隶属（rule_verified/verified）
 - ← 权龙（Long Quan） · 任职 / 隶属 · Professor, CSE & VisGraph Founder [2001-01-01..至今]（rule_verified/verified）
-- ← [Rui Zhou](../people/Rui%20Zhou.md) · 任职 / 隶属（rule_verified/verified）
+- ← [Rui Zhou](../people/Rui%20Zhou.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）

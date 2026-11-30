@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Nikita Rudin）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Rudin%2C+Nikita) · 登记对象 `digest-publisher-8d460fc6a6f990c196defc47` — arXiv 作者索引
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：通用人形机器人软件与智能初创公司 Flexion Robotics 联合创始人兼 CEO；此前于苏黎世联邦理工学院机器人系统实验室（[ETH Robotic Systems Lab (RSL)](../labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md)）师从 Marco Hutter 教授获博士学位，并曾任 [NVIDIA](../companies/NVIDIA.md) 研究科学家。
+- 核心研究主业：长期深耕足式与人形机器人的大规模 GPU 并行深度强化学习、复杂地形敏捷运动控制与 sim-to-real 迁移，核心参与开源强化学习框架 rsl-rl 以及英伟达 Isaac Gym、Isaac Lab（Orbit）仿真训练平台研发。
+- 代表学术贡献：第一作者发表《Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning》（[arXiv:2109.11978](https://arxiv.org/abs/2109.11978)），确立 4096 并行环境、50 Hz 策略 / 200 Hz PD 仿真及超时截断（time-out bootstrapping）运控工程范式，论文详见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Rudin%2C+Nikita)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -43,3 +50,11 @@
 
 - Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning (arXiv:2109.11978)（ETH RSL / NVIDIA）· [原站](https://arxiv.org/abs/2109.11978) · [本地原件](../../../../raw/cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc) · 版本 `digest-material-cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc@1`
   > In this work, we present and study a training set-up that achieves fast policy generation for real-world robotic tasks by using massive parallelism on a single workstation GPU. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → Flexion Robotics · 创立 · Co-Founder & CEO（rule_verified/verified）
+- → Flexion Robotics · 任职 / 隶属 · Co-Founder & CEO（rule_verified/verified）
+- → [NVIDIA](../companies/NVIDIA.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- → [ETH Robotic Systems Lab (RSL)](../labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md) · 任职 / 隶属 · Ph.D. graduate（曾任） [已离任/曾任]（rule_verified/verified）

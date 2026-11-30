@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Yichen Lin）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Yichen) · 登记对象 `digest-publisher-cf2eb9a47bb9def636e9fe47`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与未核实边界：本条目当前以 [arXiv 作者检索](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Yichen)（Lin, Yichen）建档，在站内关联至 [Horizon Robotics](../companies/Horizon%20Robotics.md) 发布的《HoloMotion-1 Technical Report》（[arXiv:2605.15336](https://arxiv.org/abs/2605.15336)）。
+- 核查结论与公开资料缺口：经核对《HoloMotion-1 Technical Report》公开署名作者列表（Maiyue Chen、Kaihui Wang、Bo Zhang、Xihan Ma、Zhiyuan Yang、Yi Ren、Qijun Huang、Zihao Zhu、Yucheng Wang、Zhizhong Su 共 10 位作者）及公开学术检索，未见 Yichen Lin 列于该论文公开署名名单中；该主体的真实所属机构、职务与独立研究主业公开资料未披露（同名作者检索涉及不同研究方向学者，不作跨主体合并），与 HoloMotion-1 的实际关联尚待复核。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

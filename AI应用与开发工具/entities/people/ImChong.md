@@ -53,3 +53,8 @@
   > \> 阅读日期：2026-11-12；仅针对2026 秋季版。这是教师原始课件的阅读笔记，不将社区转述、2025 年旧版幻灯片或未取得的课堂实录混写成当期一手资料。 — 原文提取
 - Stanford CS146S 课程与前五周作业一手核读（Robotics\_Notebooks 补全对照）（Robotics\_Notebooks (ImChong)）· [原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/sources/courses/cs146s-modern-software-developer.md) · [本地原件](../../../../raw/0c1cd5265310614f86547f3d7d20f076607dc04589ac9afb80cc5676effe1368) · 版本 `digest-material-0c1cd5265310614f86547f3d7d20f076607dc04589ac9afb80cc5676effe1368@1`
   > \> 核查日期：2026-11-12。对应 Wiki 实体页。 — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → BridgeDP Robotics · 任职 / 隶属 · Robotics Control Engineer / Product Manager（rule_verified/verified）

@@ -8,6 +8,13 @@
   - GitHub（video-db）：[账号主页](https://github.com/video-db) · 登记对象 `digest-publisher-059990f8c7d330da0ce42df6` — VideoDB 开源 SDK 与 StreamRAG/Director 等视频基础设施代码仓库。
   - 机构官网（VideoDB）：[机构／作者主页](https://videodb.io/) · 登记对象 `digest-publisher-47722a25f0a33df81f7d1c03` — 视频基础设施公司，让 agents 搜索、剪辑与记忆视频；推出 RoboPeek 浏览器端机器人数据集检视工具。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：约于 2023 年创立的 AI 原生视频基础设施企业（[官网](https://videodb.io/) · [GitHub](https://github.com/video-db)），由创始人兼 CEO Ashutosh Trivedi 领衔，总部位于美国加州旧金山，核心工程团队驻旧金山与印度班加罗尔。
+- 核心产品与具身应用：聚焦将非结构化视频流转化为面向 AI 智能体的可检索、可剪辑结构化数据，推出 VideoDB SDK、StreamRAG 与 Director；在具身数据基建方向开发浏览器端可视化工具 RoboPeek，支持在线核验 Hugging Face 上的 LeRobot v3、RLDS 与 MCAP 机器人数据集结构（[技术长文](https://videodb.io/blog/understanding-robotics-datasets)）。
+- 融资情况：已获 Mango Capital、Strange Ventures、Village Global 与 OVO Fund 等机构早期风险投资，具体融资金额公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,10 @@
 
 - Robotics datasets: LeRobot, RLDS and MCAP · VideoDB（Om Gate / VideoDB）· [原站](https://videodb.io/blog/understanding-robotics-datasets) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/19npuZBU2LqfYj1iBwamdhgnSAFJ7gE5x/view?usp=drivesdk) · 版本 `digest-material-c548f52fc4cc02936cf8dc1db3850eb5cd671788179b54a716a4fd3ecf289a2a@1`
   > connects rows in Parquet files to camera frames in videos. Episode metadata tells us which rows and video segments belong together. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Ashutosh Trivedi · 创立 · Founder & CEO（rule_verified/verified）
+- ← Mango Capital · 投资 / 领投（rule_verified/verified）
+- ← Village Global · 投资 / 领投（rule_verified/verified）

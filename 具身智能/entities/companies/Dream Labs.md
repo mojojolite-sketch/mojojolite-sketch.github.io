@@ -36,4 +36,8 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Yunhao Ge](../people/Yunhao%20Ge.md) · 任职 / 隶属 · Co-Founder & CTO（rule_verified/verified）
+- ← [Joel Jang](../people/Joel%20Jang.md) · 创立 · Co-founder（rule_verified/verified）
+- ← [Yunhao Ge](../people/Yunhao%20Ge.md) · 创立 · Co-Founder & CTO（rule_verified/verified）
+- ← [MakerMods](../companies/MakerMods.md) · 合作 / 联合研发 · Dream-1 桌面操控集成 · Dream-1 desktop control demo（rule_verified/verified）
 - ← [Kaushil Kundalia](../people/Kaushil%20Kundalia.md) · 任职 / 隶属 · Founding Researcher / Dream API Lead（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Apple Podcasts（The Diary Of A CEO）：[机构／作者主页](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) · 登记对象 `digest-publisher-4bc86a7fe452a3a73d704755` — 官方音频播客主页
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与幕后主体：本条目对应英国创业者、投资人 Steven Bartlett 于 2017 年创办并亲自担任主持的旗舰长对话音视频播客节目《The Diary Of A CEO》（DOAC），现由 Steven Bartlett 联合 Georgie Holt 与 Christiana Brenton 创立的媒体公司 FlightStory Studio（原 Flight Studio，隶属 Flight Story 生态）负责制作与商业化运营。
+- 节目定位与研究价值：节目以 1.5–2 小时深度人物访谈为主，覆盖商业创业、宏观金融、人工智能投资与健康科学等领域（如 2026 年 11 月专访知名基金经理 Steve Eisman 拆解 AI 资本开支与信贷集中度风险），是本工作台追踪海外一线投资人与行业创始人口述观点的一手音视频渠道。
+- 一手入口：[Apple Podcasts 节目页](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) · [Flight Story 官网](https://flightstory.com/) · [Steven Bartlett 官网](https://stevenbartlett.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -31,3 +38,9 @@
 
 - Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman (Apple Podcasts Official Episode)（The Diary Of A CEO）· [原站](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) · [本地原件](../../../../raw/1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958) · 版本 `digest-material-1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958@1`
   > Episode Description: Are we on the verge of a catastrophic economic recession driven by the AI boom? — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Steven Bartlett · 创立 · Founder & Host（rule_verified/verified）
+- → FlightStory Studio · 任职 / 隶属 · Flagship podcast produced by FlightStory Studio（rule_verified/verified）

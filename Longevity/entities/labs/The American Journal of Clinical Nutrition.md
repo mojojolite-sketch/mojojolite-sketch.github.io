@@ -32,3 +32,8 @@
 
 - Lycopene is more bioavailable from tomato paste than from fresh tomatoes (Gärtner et al., AJCN 1997)（The American Journal of Clinical Nutrition）· [原站](https://pubmed.ncbi.nlm.nih.gov/9209178/) · [本地原件](../../../../raw/a1e0fc8bf8e84b2962ea15bb5e88d439757e0aec54d46a92099f1496f4839fe7) · 版本 `digest-material-a1e0fc8bf8e84b2962ea15bb5e88d439757e0aec54d46a92099f1496f4839fe7@1`
   > Title: Lycopene is more bioavailable from tomato paste than from fresh tomatoes. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → American Society for Nutrition · 任职 / 隶属 · Official monthly publication（rule_verified/verified）

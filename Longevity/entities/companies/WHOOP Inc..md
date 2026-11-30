@@ -74,8 +74,9 @@
 
 - ← Emily R. Capodilupo · 任职 / 隶属 · SVP of Research, Algorithms, and Data（decision1_verified/verified）
 - ← U.S. Food and Drug Administration · 监管 / 诉讼（decision1_verified/verified）
+- ← Will Ahmed · 创立 · Founder & CEO（rule_verified/verified）
 - → [Central Queensland University](../labs/Central%20Queensland%20University.md) · 合作 / 联合研发（decision1_verified/verified）
 - → [Yale School of Medicine](../labs/Yale%20School%20of%20Medicine.md) · 合作 / 联合研发（decision1_verified/verified）
 - ← Gregory J. Grosicki · 任职 / 隶属 · Department of Performance Science and Health Outcomes（decision1_verified/verified）
 - ← David M. Presby · 任职 / 隶属 · Department of Data Science and Research（decision1_verified/verified）
-- → [Buck Institute for Research on Aging](../labs/Buck%20Institute%20for%20Research%20on%20Aging.md) · 合作 / 联合研发（decision1_verified/verified）
+- → [Buck Institute for Research on Aging](../labs/Buck%20Institute%20for%20Research%20on%20Aging.md) · 合作 / 联合研发 · Healthspan white paper collaboration [2025-09-04..至今]（rule_verified/verified）

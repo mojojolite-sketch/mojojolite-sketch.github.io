@@ -76,9 +76,13 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - ← Stanford CS146S · 任职 / 隶属（decision1_verified/verified）
+- ← [Yunfan Jiang](../people/Yunfan%20Jiang.md) · 任职 / 隶属 · Ph.D. student (SVL)（rule_verified/verified）
 - ← [Goodfire AI](../companies/Goodfire%20AI.md) · 联合发表 VLA 神经几何与因果干预研究 [2026-10-16..至今]（rule_verified/verified）
 - → Amazon FAR · 合作 / 联合研发 · FPO++（rule_verified/verified）
 - ← [Shuran Song](../people/Shuran%20Song.md) · 任职 / 隶属 · Associate Professor（rule_verified/verified）
+- ← [Karen Liu](../people/Karen%20Liu.md) · 任职 / 隶属 · Professor of Computer Science, Director of The Movement Lab（rule_verified/verified）
+- ← [Yanjie Ze](../people/Yanjie%20Ze.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
+- ← [Mengdi Xu](../people/Mengdi%20Xu.md) · 任职 / 隶属 · Postdoctoral Researcher (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Ronak Malde · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suhas Kotha · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
@@ -88,10 +92,15 @@
 - ← Percy Liang · 任职 / 隶属 · Professor（rule_verified/verified）
 - ← Jack Clark · 任职 / 隶属 · AI Index Co-Chair（rule_verified/verified）
 - ← [Zhanyi Sun](../people/Zhanyi%20Sun.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [Ruoqu Chen](../people/Ruoqu%20Chen.md) · 任职 / 隶属 · Research Intern (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Tony Z. Zhao · 任职 / 隶属 · Ph.D. student (IRIS Lab)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Andrew Huberman · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）
 - → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 合作 / 联合研发 · Beyond Validation Loss (arXiv:2611.01565) · joint\_research（rule_verified/verified）
 - ← [Ruohan Gao](../people/Ruohan%20Gao.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发（rule_verified/verified）
+- ← [Joao Pedro Araujo](../people/Joao%20Pedro%20Araujo.md) · 任职 / 隶属 · PhD, The Movement Lab（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
 - → Jane Street · 合作 / 联合研发 · Rewriting Scaling Laws (arXiv:2610.31867)（rule_verified/verified）
 - ← [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - ← [Scale AI Labs](../companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
+- ← [Aiden Swann](../people/Aiden%20Swann.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）

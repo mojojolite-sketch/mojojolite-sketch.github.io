@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（CyrusOne）：[机构／作者主页](https://www.cyrusone.com/) · 登记对象 `digest-publisher-e3dce194b868eeb754f0c6ba` — CyrusOne
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 企业概况与股权结构：CyrusOne 总部位于美国得克萨斯州达拉斯，为全球大型超大规模及企业级数据中心开发与运营商；2022 年由 KKR 与 Global Infrastructure Partners（GIP）以约 \$15B 全现金收购并从纳斯达克私有化退市，现任 CEO 为 John Hatem（2026 年 7 月接替 Eric Schwartz）。
+- 业务与信贷关联：在北美、欧洲及亚太布局大规模托管与超大规模园区，提供电力、液冷与网络互联基建。在 2026 年 11 月数据中心信贷市场重定价窗口中，荷兰银行 ING 挂牌流拍的 \$500M（12 笔）数据中心贷款 BWIC 资产包中包含 CyrusOne 相关项目债权敞口。
+- 官方入口：[CyrusOne 官网](https://www.cyrusone.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,10 @@
 
 - \$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers（Bisnow (Matt Wasielewski)）· [原站](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) · [本地原件](../../../../raw/a9ef37800a4ff5697d1eccc2086a0de7c98cc992dc3e49c4a5362564361cd3a5) · 版本 `digest-material-a9ef37800a4ff5697d1eccc2086a0de7c98cc992dc3e49c4a5362564361cd3a5@1`
   > An auction for \$500M worth of data center debt stumbled out of the gate, and the lender is now at the door of buyers looking to make a deal. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← KKR · 并购 / 接盘（rule_verified/verified）
+- ← John Hatem · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Global Infrastructure Partners · 并购 / 接盘（rule_verified/verified）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - YouTube（micro1 YouTube）：[账号主页](https://www.youtube.com/@micro1_ai) · 登记对象 `digest-publisher-38336d54b0d527f851d3787e` — micro1 官方视频与评测演示发布频道。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与母体背景：该条目为 AI 训练数据实验室与评测基础设施公司 micro1 的官方 YouTube 视频频道（[YouTube 主页](https://www.youtube.com/@micro1_ai) · [官网](https://www.micro1.ai/)），用于发布物理 AI 评测演示与研究视频。母公司 micro1 约于 2021—2022 年由创始人兼 CEO Ali Ansari（先后就读于 UC Berkeley 与斯坦福大学）创立，总部位于美国加州旧金山湾区（帕洛阿尔托/旧金山），早期曾运营 AI 招聘平台 Zara，后转型深耕前沿模型专家数据与强化学习环境，并在加州马里布建有硬件安全评测室。
+- 具身产出与融资：在具身领域基于 NVIDIA Isaac Sim 发布 [Dual-Arm Sim](https://www.micro1.ai/benchmark/dual-arm-sim) 双臂手术室仿真基准；公开报道显示公司年化营收（ARR）已达数亿美元，近期完成超 \$100M 融资、投后估值 \$4B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

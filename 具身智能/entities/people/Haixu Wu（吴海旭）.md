@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Haixu Wu（吴海旭））：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) · 登记对象 `digest-publisher-83fd91b1ccec71a2d5969b14` — TensorWorld（北京物原科技）创始人兼 CEO（1998年生，清华软件学院本博、导师龙明盛、2022年清华特奖；MIT CSAIL 博士后，合作导师 Wojciech Matusik / 何恺明）；代表作 Autoformer、TimesNet、Transolver、GeoPT。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术背景与创业职务：吴海旭（Haixu Wu，1998 年生）本硕博均就读于清华大学软件学院（导师龙明盛，2022 年清华大学特等奖学金得主），后赴 MIT CSAIL 担任博士后研究员（合作导师 Wojciech Matusik 与何恺明）。2026 年 7 月创立北京物原科技有限公司（品牌 [TensorWorld](https://tensorworld.com/)）并担任创始人兼 CEO（董事长）。
+- 研究主业与代表作：长期研究时序预测、科学计算神经偏微分方程（PDE）求解器与神经物理仿真；代表学术成果包括 Autoformer、TimesNet、物理注意力网络 Transolver 系列（[Transolver-3 arXiv:2602.04940](https://arxiv.org/abs/2602.04940)）及几何预训练物理模拟模型 [GeoPT (arXiv:2602.20399)](https://arxiv.org/abs/2602.20399)。
+- 公司进展：TensorWorld 主打「神经物理世界模型」，媒体披露于 2026 年 11 月完成约 \$1.05 亿（7.05 亿元人民币）种子轮融资，投资方含红杉中国、蚂蚁集团、美团、蔚来资本等，公司级模型权重尚待公开。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
@@ -43,3 +50,9 @@
   > Neural simulators promise efficient surrogates for physics simulation, but scaling them is bottlenecked by the prohibitive cost of generating high-fidelity training data. — 原文提取
 - Transolver-3: Scaling Up Transformer Solvers to Industrial-Scale Geometries (arXiv:2602.04940)（清华大学 THUML (Hang Zhou / Haixu Wu 等)）· [原站](https://arxiv.org/abs/2602.04940) · [本地原件](../../../../raw/6a66a1a3737a822af0b3f0ad4db077c77195332330128bc31a8b9dbffaf46556) · 版本 `digest-material-6a66a1a3737a822af0b3f0ad4db077c77195332330128bc31a8b9dbffaf46556@1`
   > Abstract:Deep learning has emerged as a transformative tool for the neural surrogate modeling of partial differential equations (PDEs), known as neural PDE solvers. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [MIT CSAIL](../labs/MIT%20CSAIL.md) · 任职 / 隶属 · Postdoctoral Researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- → [TensorWorld（物原科技）](../companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) · 创立 · Founder, Chairman & CEO · Transolver / GeoPT [2026-07-01..至今]（rule_verified/verified）

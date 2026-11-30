@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（Saxo Bank）：[机构／作者主页](https://www.home.saxo/) · 登记对象 `digest-publisher-39affbd517ef1a2fc10aff9e` — 盛宝银行（Saxo Bank）官方网站
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与股权变更：Saxo Bank（盛宝银行）由 Kim Fournais 与 Lars Seier Christensen 于 1992 年在丹麦哥本哈根创立（总部位于哥本哈根 Hellerup），主营多资产在线交易、金融科技基础设施与机构经纪服务。2026 年 3 月瑞士私人银行集团 J. Safra Sarasin 收购吉利金融丹麦与 Mandatum 等股东持有的约 71% 股权，并于 2026 年 7 月推进收购剩余少数股权实现全资控股；联合创始人 Kim Fournais 转任董事会主席，Daniel Belfer 出任 CEO。
+- 研究内容与信源角色：该行围绕美股期权隐含波动率曲面（VIX / VVIX）、跨资产避险与宏观市场流动性常态化发布《Options Brief》等市场简报，作为衍生品盘口与波动率定价的一手观察参考。
+- 官方入口：[Saxo Bank 官网](https://www.home.saxo/) · [2026-11-23 期权简报](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,11 @@
 
 - Capitulation touched, not confirmed - Options Brief - 23 November 2026（Saxo Bank）· [原站](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) · [本地原件](../../../../raw/12347d4a40fef9fb26933384d979ad52f65bb872fc2ce65a972d7b7050357b42) · 版本 `digest-material-12347d4a40fef9fb26933384d979ad52f65bb872fc2ce65a972d7b7050357b42@1`
   > On Friday the VIX touched 40 and four of five panic gauges flashed during the session. By the close only two still held, and futures bounced overnight. Was that the low, or only the first wave? — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Daniel Belfer · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Kim Fournais · 创立 · Co-founder & Chairman (former CEO)（rule_verified/verified）
+- ← J. Safra Sarasin · 并购 / 接盘（rule_verified/verified）
+- ← Lars Seier Christensen · 创立 · Co-founder（rule_verified/verified）

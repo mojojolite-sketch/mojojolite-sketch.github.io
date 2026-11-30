@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（瞬恒智能 (SynDexy)）：[机构／作者主页](https://syndexy.tech/) · 登记对象 `digest-publisher-e906d14dea710fca27dd6f96` — 官方页面确认10月30日交付通稿与0.02N等核心规格
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与团队：瞬恒智能科技（北京）有限公司（SynDexy，官网 [syndexy.tech](https://syndexy.tech/)）于 2025 年 6 月在北京注册成立，研发人员占比超 90%。首席科学家方斌为北京邮电大学人工智能学院教授（曾任教于清华大学计算机系），联合创始人史媛媛参与公司核心业务推进。
+- 融资情况：2026 年初连续完成天使轮、天使+轮及天使++轮融资，投资方包括英诺天使基金、中新资本/中新产投、峰瑞资本、清科控股等（具体融资金额公开资料未披露）。
+- 主营产品与进展：聚焦消费电子与精密制造「接触后力控」场景，全栈自研双臂轮式人形机器人 [SynDexy C1](https://syndexy.tech/products/syndexy-c1)（22 DOF、128 GB Blackwell 端侧算力、1 ms 控制周期）、视触觉传感器 [SynDexy TS](https://syndexy.tech/products/syndexy-ts)（0.02 N 最小识别力）、视触力三态融合模型 SynDexy M1 与数采平台 D1；2026 年 10 月 30 日宣布 [SynDexy C1 完成首次小批量交付](https://syndexy.tech/news/sycdexcyc1)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -57,3 +64,9 @@
   > ，产品正式从研发验证迈向工程化交付与场景应用新阶段，进一步推动具身智能在工业制造领域的商业化落地。 — 原文提取
 - 工业高精度灵巧操作人形机器人 | 瞬恒智能 SynDexy（瞬恒智能（SynDexy））· [原站](https://syndexy.tech/) · [本地原件](../../../../raw/0cf61e7e014e875c1dfa531e150e61b95a12b2306478e60a985c42846b5f637e) · 版本 `digest-material-0cf61e7e014e875c1dfa531e150e61b95a12b2306478e60a985c42846b5f637e@1`
   > 瞬恒智能以「感知 — 数据 — 模型 — 场景」的全栈闭环能力，打造面向工业精密制造场景的高性能具身智能平台，涵盖人形机器人本体SynDexy C1、视触觉传感器SynDexy TS、视触力三态融合操作模型SynDexy M1、高精度多模态数采平台SynDexy D1等自研产品，让灵巧操作成为真实工业世界的可靠生产力。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 史媛媛 · 创立 · Co-founder（rule_verified/verified）
+- ← 方斌 · 任职 / 隶属 · Chief Scientist（rule_verified/verified）

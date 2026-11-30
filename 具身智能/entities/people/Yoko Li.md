@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Substack（Yoko Li）：[账号主页](https://substack.com/@stuffyokodraws) · 登记对象 `digest-publisher-f4157a09baf5cc55ea9a8684` — a16z 投资人及技术通讯作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：风险投资机构 [a16z](../funds/a16z.md)（Andreessen Horowitz）合伙人（Partner），专注于人工智能、开发者工具（DevTools）、基础架构与创意工具领域早期至成长期投资（曾参与或担任 Resend、Relace、Mintlify、Clerk 与 Inngest 董事或观察员）；此前曾任 AppDynamics 工程师、Transposit 创始工程师兼产品经理，并在 HashiCorp 主导 Terraform Cloud 产品。
+- 具身智能投资与发声：在物理 AI 赛道联合 [Raghu Raghuram](Raghu%20Raghuram.md) 撰写 [a16z 官方投资备忘录](https://www.a16z.news/p/investing-in-eka-robotics)，代表 a16z 领投力感知机器人公司 [Eka Robotics](../companies/Eka%20Robotics.md) 1.5 亿美元 A 轮融资（押注 Vision-Force-Action 软硬协同与物理仿真强化学习），同时以科技漫画作者身份运营 [Substack 专栏](https://substack.com/@stuffyokodraws)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -48,3 +54,8 @@
 
 - Investing in Eka Robotics - by Raghu Raghuram and Yoko Li（Raghu Raghuram and Yoko Li / a16z）· [原站](https://www.a16z.news/p/investing-in-eka-robotics) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1Fx0X4AXLBg8IWvFcgCz_ViM-vn4YUxoo/view?usp=drivesdk) · 版本 `digest-material-abf1a732f8eb96b73c0a6a30868178b61623684472c4aaf0afc9c9bcca8f9d8f@1`
   > The human hand may be the most economically important machine ever built. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · Partner（rule_verified/verified）

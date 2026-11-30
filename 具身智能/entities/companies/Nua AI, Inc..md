@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_blog（Nua AI, Inc.）：[机构／作者主页](https://usenua.com/) · 登记对象 `digest-publisher-f591ef153cb1db8c73e66372` — 此次补充提取了完整基准对比明细表共3,185字符
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：美国人工智能初创公司 Nua AI, Inc.（[官网](https://usenua.com/)），总部位于美国加州旧金山，获 Y Combinator 孵化支持（具体成立年份及完整创始团队名单公开资料未披露，产品由 Sunny Wan 等开发者公开分享）。
+- 核心产品与技术：专注面向机器人与物理智能的视频决策与任务进度评估模型，代表作是 4B 参数轻量级评估器 [Artificer](https://usenua.com/blog/artificer)，用于在训练、仿真评测与真机部署阶段替代高价闭源前沿模型执行操作视频成败判定与进度打分。
+- 评测与融资：官方自测 Artificer 4B 在 ArmNet268 取得 92.84% 平衡准确率、RoboReward MAE 为 0.4308；融资除 Y Combinator 早期孵化支持外，更大规模机构轮次公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,8 @@
 
 - Artificer by Nua: Frontier robotics task evaluation in 4B parameters（Nua）· [原站](https://usenua.com/blog/artificer) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1mtpPE_-FnzMTJDzP_bjir2NC2UGh8-ip/view?usp=drivesdk) · 版本 `digest-material-3083ebf8a07ed04b44bc799bc2fb652f32bc8f0d6821fe5db27bdb52d2d80239@2`
   > Robot systems need feedback during training, evaluation, and deployment. An arm might grasp the right object, but place it in the wrong bin. A robot might have only completed part of its task before it stopped. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Y Combinator · 投资 / 领投（rule_verified/verified）

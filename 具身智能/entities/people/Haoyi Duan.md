@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Haoyi Duan）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Duan%2C+Haoyi) · 登记对象 `digest-publisher-983c5634c59b6effbb95f71c` — WorldOracle 动作条件世界模型评测基准（Princeton / UT Austin / NVIDIA / AgiBot 联合发布，arXiv:2610.18826）第一作者，非 TensorWorld 团队成员。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与所属机构：Haoyi Duan 为普林斯顿大学（Princeton University）计算机科学系在读博士生兼 Gordon Wu Fellow（其博士导师及本科院校公开资料未披露完整详情），非 TensorWorld 创业团队成员。
+- 研究方向与代表作：专注计算机视觉、具身智能机器人及多模态世界模型评测；2026 年 10 月作为第一作者联合普林斯顿大学（Dhruv Shah 等）、UT Austin、多伦多大学、NVIDIA（Yuke Zhu 等）及智元机器人（AgiBot）发表动作条件世界模型评测基准 [WorldOracle (arXiv:2610.18826)](https://arxiv.org/abs/2610.18826)，基于 335 条配对真机轨迹定量检验世界模型在物体物理状态一致性上的短板。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
@@ -41,3 +47,8 @@
 
 - WorldOracle: Benchmarking Action-Conditioned World Models against Real-World Executions (arXiv:2610.18826)（Princeton / UT Austin / Toronto / NVIDIA / AgiBot (Haoyi Duan 等)）· [原站](https://arxiv.org/abs/2610.18826) · [本地原件](../../../../raw/98c65ab7b6543d5ae85294c10c763180007f1e498b6575b7e5b2a085b55815ab) · 版本 `digest-material-98c65ab7b6543d5ae85294c10c763180007f1e498b6575b7e5b2a085b55815ab@1`
   > Recent advances in video generation \[1, 22, 13, 30, 35\] have opened a new path toward learned world simulation for robotic manipulation. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Princeton University · 任职 / 隶属 · PhD Student（rule_verified/verified）

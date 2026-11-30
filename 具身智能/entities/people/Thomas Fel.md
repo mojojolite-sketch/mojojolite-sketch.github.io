@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 学者个人主页（Thomas Fel）：[机构／作者主页](https://thomasfel.fr/) · 登记对象 `digest-publisher-c8d9440a495006cbccd550cf` — Goodfire AI研究科学家、哈佛大学Kempner Institute研究员，视觉与多模态大模型机械可解释性、稀疏字典学习与神经几何领域核心学者，arXiv:2610.20840共同资深作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：机械可解释性研究公司 [Goodfire AI](../companies/Goodfire%20AI.md) 研究员（Member of Technical Staff）及哈佛大学研究附属成员；此前任哈佛大学 [Kempner Institute](../labs/Harvard%20Kempner%20Institute.md) 研究员，博士联合培养毕业于美国布朗大学与法国图卢兹大学 / ANITI（导师 Thomas Serre）。
+- 核心研究主业：专注神经几何（Neural Geometry）、视觉与多模态大模型可解释性及稀疏自编码器，主导开发开源可解释性工具库 Xplique、CRAFT 与 Overcomplete。
+- 代表成果与入口：共同资深作者发表《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（[arXiv:2610.20840](https://arxiv.org/abs/2610.20840)）及《Structuring Sparsity》（arXiv:2610.20767），推动以多维几何表征替代一维线性假说来引导和调试机器人基础模型；详见 [个人学术主页](https://thomasfel.fr/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
@@ -39,3 +46,9 @@
 
 - A Phenomenology of Neural Geometry in Vision-Language-Action Models (arXiv:2610.20840)（Goodfire AI · Harvard University · Stanford University · UC Santa Barbara (arXiv:2610.20840)）· [原站](https://arxiv.org/abs/2610.20840) · [本地原件](../../../../raw/c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52) · 版本 `digest-material-c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52@1`
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Harvard University](../labs/Harvard%20Kempner%20Institute.md) · 任职 / 隶属 · Research Fellow（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Goodfire AI](../companies/Goodfire%20AI.md) · 任职 / 隶属 · Member of Technical Staff（rule_verified/verified）

@@ -36,4 +36,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Xiaomi Robotics Team](../people/Xiaomi%20Robotics%20Team.md) · 任职 / 隶属 · robotics R&D division（rule_verified/verified）
 - ← 向迪昀 · 任职 / 隶属 · General Manager, Robotics Division（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Justine Moore (@venturetwins)）：[账号主页](https://x.com/venturetwins) · 登记对象 `digest-publisher-6af0196ad710c1406b40677b` — a16z AI 合伙人、Investing in Embo 联合署名作者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份穿透与现任职务：X 账号 `@venturetwins` 的背后主体为风险投资机构 Andreessen Horowitz（a16z）AI 团队合伙人 Justine Moore，该联合品牌账号由其与孪生姐妹、同为 a16z 合伙人的 Olivia Moore 共同运营（[X 主页](https://x.com/venturetwins)）。
+- 教育与从业履历：本科荣誉毕业于斯坦福大学经济学系（在校联合创办孵化器 Cardinal Ventures），并获斯坦福商学院（GSB）MBA 学位；加入 a16z 前曾任高盛私募股权分析师、CRV 投资人（2017—2021）及 Canal 市场负责人，并联合创办科技通讯 Accelerated。
+- 投资与发声方向：长期聚焦生成式 AI 工具、多模态模型与具身智能应用，曾联合署名 a16z 官方投资备忘录《Investing in Embo》，参与领投具身大脑公司 Embo 的 \$110M 种子轮融资（[a16z 公告](https://a16z.com/announcement/investing-in-embo/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,9 @@
 
 - Investing in Embo（a16z）· [原站](https://a16z.com/announcement/investing-in-embo/) · [本地原件](../../../../raw/802ef6fad46978306afde0c0fc9bb1ca68777502c3328c5150658fc77964340d) · 版本 `digest-material-802ef6fad46978306afde0c0fc9bb1ca68777502c3328c5150658fc77964340d@1`
   > Robots can already do remarkable things in demos: fold laundry, prepare food, and sort objects. But demos often hide how fragile those skills still are. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → CRV · 任职 / 隶属 · Investor（曾任） [已离任/曾任]（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · Partner (AI)（rule_verified/verified）

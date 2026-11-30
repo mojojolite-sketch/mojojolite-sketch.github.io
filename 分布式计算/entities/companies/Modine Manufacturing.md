@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Investor Relations（Modine Manufacturing (NYSE: MOD)）：[机构／作者主页](https://investors.modine.com/) · 登记对象 `digest-publisher-943284bc1780bf7aa8dcbedc`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 沿革与转型：1916 年由 Arthur B. Modine 在威斯康星州拉辛创立的热管理企业（NYSE: MOD），现任 CEO 为 Neil Brinker（2020 年就任）。2026 年 10 月完成剥离车载 Performance Technologies 业务，全面聚焦数据中心与暖通散热。
+- 液冷产品：依托旗下 Airedale 品牌提供数据中心精密空调、不锈钢冷水机组及液冷分配单元（CDU），适配 60–160 kW 以上高密机柜。
+- 财务与订单：FY27Q2 合并营收 \$9.944 亿（+35% YoY），数据中心板块同比增 95% 至 \$4.397 亿，单季订单首破 \$10 亿，并与头部云厂签署至 2029 年的 \$40 亿长期产能协议（含 \$1.65 亿预付款）（[Modine 投资者关系](https://investors.modine.com/) · [FY27Q2 公告](https://investors.modine.com/news-releases/2026-11-q2-fy27-results)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -31,3 +38,10 @@
 
 - 2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含 \$1.65 亿预付款）、Vertiv 营收 \$43 亿 (+61%) 并购 KES 扩充 EMEA 流体服务、nVent 积压订单达 \$25 亿（SEC 10-Q Filings (Vertiv / Modine / nVent)）· [原站](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) · [本地原件](../../../../raw/896a63b3514afdbc8455f7a90a528c42f369224902f910d0382fcb5b0e3f746c) · 版本 `digest-material-896a63b3514afdbc8455f7a90a528c42f369224902f910d0382fcb5b0e3f746c@1`
   > 2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含 \$1.65 亿预付款）、Vertiv 营收 \$43 亿 (+61%) 并购 KES 扩充 EMEA 流体服务、nVent 积压订单达 \$25 亿 一手发布主体：SEC 10-Q Filings (Vertiv / Modine / — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Neil Brinker · 任职 / 隶属 · President & CEO [2020-12-01..至今]（rule_verified/verified）
+- → [Vertiv Holdings (NYSE: VRT)](../companies/Vertiv%20Holdings.md) · 竞争 / 对标 · 标准化 CDU · Data center liquid cooling & thermal management（rule_verified/verified）
+- ← Arthur B. Modine · 创立 · Founder [1916-06-23..至今]（rule_verified/verified）

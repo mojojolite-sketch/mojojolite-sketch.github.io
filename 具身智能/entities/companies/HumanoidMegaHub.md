@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（HumanoidMegaHub）：[机构／作者主页](https://www.humanoidmegahub.com/) · 登记对象 `digest-publisher-9d7fd268fcaff20328df3bba` — 汇总追踪 Bloomberg 融资报道及部署伙伴公开信息
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 平台定位与运营团队：HumanoidMegaHub 为追踪全球人形机器人与物理 AI 生态的垂直行业门户、企业数据库及展会媒体平台（[官网](https://www.humanoidmegahub.com/)）。其核心管理与采编团队包括创始人兼总编辑 John Koetsier（Forbes 科技撰稿人，兼任 Humanoid Daily 播客主理人）、CEO Tony Robinson、董事总经理 Rebecca Would 与销售市场负责人 Simon Edmands。
+- 主体与资本披露：该平台的法人注册实体、具体成立年份、办公总部地址及外部风险融资信息在公开资料中未披露，商业上主要依托线上行业资讯追踪与 B2B 会议展览协同运营。
+- 信源角色：在具身研究流中作为融资传闻与行业动态聚合参考（如转述 Bloomberg 关于 Physical Intelligence 洽谈 \$20B 估值融资报道），关键财务条款仍须追溯当事方一手公告复核。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -35,3 +42,9 @@
 
 - Physical Intelligence wants a \$20 billion valuation. Here's the bull and bear case.（HumanoidMegaHub (citing Bloomberg)）· [原站](https://www.humanoidmegahub.com/news/physical-intelligence-wants-a-20-billion-valuation-and-has-zero-revenue-heres-th) · [本地原件](../../../../raw/71fa0796cc179ec36fa051fc82bf017d4a6c57e42c6a3b37369b49f8c86fddd9) · 版本 `digest-material-71fa0796cc179ec36fa051fc82bf017d4a6c57e42c6a3b37369b49f8c86fddd9@1`
   > Physical Intelligence wants a \$20 billion valuation. Here's the bull and bear case. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← John Koetsier · 创立 · Founder & Editor-in-Chief（rule_verified/verified）
+- ← Tony Robinson · 任职 / 隶属 · CEO（rule_verified/verified）

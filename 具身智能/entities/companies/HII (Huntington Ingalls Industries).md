@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（HII (Huntington Ingalls Industries)）：[机构／作者主页](https://www.hii.com/) · 登记对象 `digest-publisher-b9c209e746b84e74af830721` — 美国最大军用造船企业（NYSE: HII），HYPR高产能生产机器人项目主导方。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：2011 年 3 月 31 日自 Northrop Grumman 分拆独立上市，总部位于美国弗吉尼亚州纽波特纽斯（NYSE: HII），现任总裁兼 CEO 为 Chris Kastner（[HII 官网](https://www.hii.com/)）。
+- 核心业务：美国最大的军用造船企业与国防技术承包商，旗下拥有 Newport News Shipbuilding（美军现役核动力航母与核潜艇主承建商）、Ingalls Shipbuilding 及 Mission Technologies 三大业务板块。
+- 具身制造采购：作为重工买方主导高产能生产机器人（HYPR）计划，2026 年 8 月与自主焊接公司 Path Robotics 及表面处理公司 GrayMatter Robotics 签署 7 年期绩效框架协议，总上限达 \$900M（其中 Path 焊接部分上限 \$600M），推进舰船结构自动化制造（[HII 公告](https://www.hii.com/news/hii-signs-performance-based-production-agreements-with-path-robotics-and-graymatter-robotics)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -44,3 +51,10 @@
 
 - HII Signs Performance-based Production Agreements with Path Robotics and GrayMatter Robotics（HII (Huntington Ingalls Industries)）· [原站](https://www.hii.com/news/hii-signs-performance-based-production-agreements-with-path-robotics-and-graymatter-robotics) · [本地原件](../../../../raw/83c1c2852e2c6ca0bbf8333bb4f16b73c9ccf88ad128bf2c5daff93625f7d00d) · 版本 `digest-material-83c1c2852e2c6ca0bbf8333bb4f16b73c9ccf88ad128bf2c5daff93625f7d00d@1`
   > The multi-year deal, which expands shipbuilding capacity, is worth up to \$900 million, and is a commitment by the three companies to transform how complex shipbuilding structures are fabricated, assembled, and outfitted. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → GrayMatter Robotics · 合作 / 联合研发 [2026-08-06..至今]（rule_verified/verified）
+- ← Chris Kastner · 任职 / 隶属 · President & CEO（rule_verified/verified）
+- → [Path Robotics](../companies/Path%20Robotics.md) · 合作 / 联合研发 [2026-08-06..至今]（rule_verified/verified）

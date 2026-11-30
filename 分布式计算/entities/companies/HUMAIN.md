@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（HUMAIN）：[机构／作者主页](https://www.humain.com/) · 登记对象 `digest-publisher-dba86ca91919ee7e4cbe8dd0` — • 沙特主权AI全栈旗舰公司（PIF持股51% + 沙特阿美持股49%，CEO Tareq Amin）。 • 统筹沙特GW级AI数据中心（HUMAIN Core）、阿拉伯语大模型（ALLaM）与企业智能体系统（HUMAIN ONE），通过主权资本入股绑定xAI（\$3B / 500MW）与Luma AI（\$900M / 2GW），并采购高通200MW、NVIDIA 500MW、AMD/Cisco 1GW与Groq算力。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 股权与治理：2025 年 5 月在利雅得成立的沙特主权全栈 AI 旗舰企业，PIF 持股 51%、沙特阿美持股 49%，CEO 为 Tareq Amin，规划 2030 年建成 1.9 GW、2034 年达 6.6 GW 数据中心。
+- 业务与客户绑定：覆盖 GW 级数据中心（HUMAIN Core）、阿拉伯语模型 ALLaM 及智能体平台 HUMAIN ONE；依托 \$0.02–\$0.03/kWh 低电价，以主权资本入股绑定 xAI（\$3B 建 500 MW 集群）、Luma AI（领投 \$900M 建 2 GW Project Halo）、AWS（50 MW）及 Groq 集群。
+- 芯片采购：已宣布部署高通 200 MW AI200/AI250、NVIDIA 500 MW 与 AMD/Cisco 1 GW 集群（[HUMAIN 官网](https://www.humain.com/) · [高通公告](https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-center-inference-performance-for-the-ai-era)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《高通争夺数据中心推理订单，近存计算能帮客户省钱吗？》
@@ -40,3 +47,13 @@
 
 - Qualcomm Unveils AI200 and AI250 with Saudi HUMAIN 200MW Deployment & Saudi Sovereign AI Data Center Tenant Map (xAI 500MW, Luma 2GW, AWS, Groq, NVIDIA, AMD/Cisco)（Qualcomm Technologies, Inc. & HUMAIN (Public Investment Fund / Saudi Aramco Sovereign AI Company)）· [原站](https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-center-inference-performance-for-the-ai-era) · [本地原件](../../../../raw/591775cc61581e54054a95caa600163c52f585c6534fbb0aacc3b3082b655540) · 版本 `digest-material-591775cc61581e54054a95caa600163c52f585c6534fbb0aacc3b3082b655540@1`
   > 3. Downstream Tenants: Which Model Labs & Workloads Actually Use Saudi Arabia's Data Centers? — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Tareq Amin · 任职 / 隶属 · CEO [2025-05-01..至今]（rule_verified/verified）
+- → xAI · 投资 / 领投 · 30亿美元 E 轮战略注资及 500MW 集群合作 · Series E investment tied to 500 MW Saudi AI cluster（rule_verified/verified）
+- ← Saudi Aramco · 投资 / 领投 [2025-05-01..至今]（rule_verified/verified）
+- → Luma AI · 投资 / 领投 · 9亿美元 C 轮领投及 2GW Project Halo 绑定 · Series C lead tied to 2 GW Project Halo cluster（rule_verified/verified）
+- ← Public Investment Fund (PIF) · 投资 / 领投 [2025-05-01..至今]（rule_verified/verified）
+- ← [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · 200 MW AI200/AI250 推理方案 · AI200/AI250 rack-scale inference [2025-10-01..至今]（rule_verified/verified）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Fanqi Lin）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Lin%2C+F) · 登记对象 `digest-publisher-2de45335092a628994c0f5a6` — • 论文作者，聚焦机器人模仿学习数据scaling law。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与所属机构：Fanqi Lin（个人主页 [fanqi-lin.github.io](https://fanqi-lin.github.io/)）为清华大学交叉信息研究院（IIIS）在读博士生，导师为高阳（Yang Gao）教授；同时担任 LiberAI 模型联合创始人（Model Co-founder），聚焦具身智能与机器人学习。
+- 研究主业与代表产出：主攻机器人模仿学习的数据扩展规律（Data Scaling Laws）、跨环境泛化与数据采集方法；代表性论文《Data Scaling Laws in Imitation Learning for Robotic Manipulation》（[arXiv:2410.18647](https://arxiv.org/abs/2410.18647)、[项目页](https://data-scaling-laws.github.io/)、[GitHub 仓](https://github.com/Fanqi-Lin/Data-Scaling-Laws)）通过超 40,000 条真机示范实证操作策略泛化能力随环境与物体数量呈幂律增长。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +40,8 @@
 
 - Data Scaling Laws in Imitation Learning for Robotic Manipulation（论文作者）· [原站](https://arxiv.org/abs/2410.18647) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1GGJSlUeP_nHDFCezx-SWpZ1A8DjBKJCo/view?usp=drivesdk) · 版本 `digest-material-e3ee296bdf1b34dde4816d36207a0b2b496c66ab352299702e9efc8187e7ec07@1`
   > Data scaling has revolutionized fields like natural language processing and com- puter vision, providing models with remarkable generalization capabilities. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Tsinghua University IIIS · 任职 / 隶属 · PhD Student（rule_verified/verified）

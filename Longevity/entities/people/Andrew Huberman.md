@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Andrew Huberman）：[机构／作者主页](https://www.hubermanlab.com/) · 登记对象 `digest-publisher-725d32a8ff9dfc26f6670662` — Scicomm Media LLC 运营，Andrew Huberman 官方播客与 Show Notes 归档平台
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与实验室方向：Andrew D. Huberman（Ph.D.）是美国神经科学家，现任斯坦福大学医学院神经生物学系与眼科学系终身副教授（兼任精神病学与行为科学系礼任教授），主持 Stanford Huberman Laboratory，学术研究聚焦视觉系统发育、神经可塑性、组织再生与应激自主神经调控。
+- 媒体载体与研究定位：2021 年 1 月其创办《Huberman Lab》播客并联合成立独立制作公司 Scicomm Media LLC（独立于斯坦福大学教职运营），系统拆解神经科学、睡眠节律、营养代谢及长寿干预实证。本工作台将其作为长寿与生物医学文献的视角索引枢纽，具体效应边界仍以 Show Notes 关联同行评审论文为准。
+- 一手入口：[Huberman Lab 官网](https://www.hubermanlab.com/) · [Stanford 学者主页](https://med.stanford.edu/profiles/andrew-huberman)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -48,3 +55,9 @@
 
 - How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig (Huberman Lab Official Episode)（Huberman Lab (Scicomm Media LLC)）· [原站](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) · [本地原件](../../../../raw/f5b97ab93497a967875be530fabae16802e50c2c6402141d2f61bdc83447f1c4) · 版本 `digest-material-f5b97ab93497a967875be530fabae16802e50c2c6402141d2f61bdc83447f1c4@1`
   > Aim for at least 10-15 minutes of sunlight right after waking, especially if you're waking before sunrise. If it's dark, consider using bright artificial lights to mimic natural cues. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Scicomm Media · 创立 · Co-founder（rule_verified/verified）
+- → Stanford University · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）

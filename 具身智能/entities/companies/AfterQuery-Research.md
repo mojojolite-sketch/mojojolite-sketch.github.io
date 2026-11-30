@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（AfterQuery-Research）：[账号主页](https://github.com/AfterQuery-Research) · 登记对象 `digest-publisher-d6e40c517dbb7fee5d500304` — 包含数据采集脚本与LeRobot训练管线代码
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号穿透与母体背景：GitHub 组织 AfterQuery-Research 隶属美国 AI 初创公司 AfterQuery（[GitHub 主页](https://github.com/AfterQuery-Research)）。该公司由 Spencer Mateega（CEO）与 Carlos Georgescu 于 2025 年创立（YC W25），总部位于美国加州旧金山。
+- 核心业务与具身研究：AfterQuery 主营前沿模型训练数据、专家推理工作流与评测基准；其团队联合耶鲁、CMU、宾大及哈佛发起开源手持双臂数采项目 [UMI-Live](https://umi-live.github.io/)（[arXiv:2610.39385](https://arxiv.org/abs/2610.39385)），提供激光惯性 SLAM 硬件指南与 LeRobot v3 异步管线。
+- 融资与规模：2026 年 4 月获 Altos Ventures 领投 \$30M A 轮融资；同年 9 月在 ARR 突破 \$100M 后完成 a16z 与 Sequoia Capital 参投的新轮融资，估值达 \$3.2B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Journal Publisher（MDPI）：[机构／作者主页](https://www.mdpi.com/) · 登记对象 `digest-publisher-38d46c7de72d50387c957951` — Sensors 与 Biosensors 出版商
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与出版定位：MDPI（Multidisciplinary Digital Publishing Institute）源自 1996 年林树坤博士在瑞士巴塞尔发起的化学样本存档项目，现总部位于瑞士巴塞尔，是全球大型全开放获取（Open Access）学术期刊出版机构之一。
+- 核心期刊与穿戴验证关联：旗下出版创刊于 2001 年的传感器工程期刊《Sensors》及生物传感专刊《Biosensors》。在可穿戴生理指标评估领域，中央昆士兰大学（CQUniversity）受 WHOOP 赞助完成的早期 PPG 心率变异性验证与六款穿戴设备多导睡眠图（PSG）对照论文（2021–2022）均集中发表于 MDPI《Sensors》与《Biosensors》。
+- 官方入口：[MDPI 官网](https://www.mdpi.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -36,3 +43,8 @@
   > ## Abstract Heart rate (HR) and HR variability (HRV) infer readiness to perform exercise in athletic populations. Technological advancements have facilitated HR and HRV quantification via photoplethysmography (PPG). — 原文提取
 - A Validation Study of a Commercial Wearable Device to Automatically Detect and Estimate Sleep (Biosensors 2021)（Central Queensland University）· [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC8226553/) · [本地原件](../../../../raw/857f502fa89a047633455e94426b1179f7bfc3c5a3a9b4daf59a7a2829b67cb1) · 版本 `digest-material-857f502fa89a047633455e94426b1179f7bfc3c5a3a9b4daf59a7a2829b67cb1@1`
   > ## 1. Introduction Polysomnography (PSG) is the gold standard method of objectively assessing sleep \[1\]. However, PSG is expensive, time consuming and impractical in some field settings \[2\]. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Shu-Kun Lin · 创立 · Founder（rule_verified/verified）

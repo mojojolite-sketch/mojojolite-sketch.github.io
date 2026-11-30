@@ -8,6 +8,13 @@
   - GitHub（Alex Zheng (@AIex\_3)）：[账号主页](https://github.com/alexzh3) · 登记对象 `digest-publisher-4c0d9709d6f395322b5d7464`
   - X（Alex Zheng (@AIex\_3)）：[账号主页](https://x.com/AIex_3) · 登记对象 `digest-publisher-ad7ace52461e0c2ce3293281` — • TU Delft具身智能研究者，前DFKI研究员。 • ETH HACK2026亚军、Unicorn Mafia旧金山优胜者。 • 撰写Physical AI旧金山一线访谈与产业终局报告。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：X 账号 `@AIex_3`（[X 主页](https://x.com/AIex_3)）与 GitHub 账号 `alexzh3`（[GitHub 主页](https://github.com/alexzh3)）背后真实主体为具身智能研究者 Alex Zheng，现任荷兰代尔夫特理工大学（TU Delft）人工智能研究者，此前曾任德国人工智能研究中心（DFKI）不来梅分部研究员（具体职级公开资料未披露）。
+- 研究主业与开源贡献：主攻持续学习、强化学习与具身智能；带领团队在苏黎世联邦理工学院机器人俱乐部 HACK2026 凭借语音双足运控项目 [OpenHumanoid](https://github.com/alexzh3/OpenHumanoid) 获第 2 名，并开源 AgileX Piper 机械臂对接 LeRobot 采集管线 `lerobot_piper`。
+- 行业交流与产出：2026 年 10 月凭数字孪生项目 CafeTwin 在 Unicorn Mafia 黑客松获奖并驻留旧金山三周，基于对 Physical Intelligence、General Intuition 等一线团队的面对面访谈撰写行业报告 [Where Physical AI Is Heading](https://x.com/i/article/2116833690626248704)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Where Physical AI Is Heading》
@@ -56,3 +63,9 @@
 
 - alexzh3/OpenHumanoid — OpenHumanoid provides voice-controlled locomotion for a Unitree G1 humanoid robot. Won 2nd place at ETH Robotics Club hackathon.（Alex Zheng (@AIex\_3) · GitHub）· [原站](https://github.com/alexzh3/OpenHumanoid) · [本地原件](../../../../raw/78300bed77582f4a74738bec66d65856686863ff8e59201a3a5ea8077b0175b4) · 版本 `digest-material-78300bed77582f4a74738bec66d65856686863ff8e59201a3a5ea8077b0175b4@1`
   > Open-source agentic AI framework for voice-controlled humanoid robots. Currently running voice-driven locomotion on the Unitree G1 via OpenClaw and GR00T Whole-Body Control. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → DFKI · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- → TU Delft · 任职 / 隶属 · AI Researcher（rule_verified/verified）

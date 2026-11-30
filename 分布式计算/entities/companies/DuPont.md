@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official IR / SEC Filings（DuPont (NYSE: DD)）：[机构／作者主页](https://www.investors.dupont.com/) · 登记对象 `digest-publisher-590b935f5c72e90483147f81` — 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF) 与 AmberLite 半导体级离子交换树脂
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与架构重组：总部位于美国特拉华州威明顿的特种材料与水处理技术公司（NYSE: DD），现任 CEO 为 Lori Koch（2024 年 6 月就任）。2025 年 1 月撤回水务分拆计划，并于 2025 年 11 月完成电子业务 Qnity Electronics（NYSE: Q）独立分拆，将水务留作核心引擎。
+- 水务技术与算力卡位：旗下 DuPont Water Solutions（年营收约 \$1.5B）主营 FilmTec 抗污染反渗透膜（RO）、Inge / IntegraFlux 超滤膜（UF）及 AmberLite 半导体级离子交换树脂，是晶圆厂超纯水（UPW）与高密 AIDC 高浓缩倍数中水回用系统的底层核心耗材供应商。
+- 财务表现：2026Q3 Healthcare & Water Technologies 板块单季营收达 \$865M（+4% 有机增长），营业 EBITDA 达 \$263M，利润率达 30.4%（[杜邦投资者关系](https://www.investors.dupont.com/) · [杜邦官网](https://www.dupont.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
@@ -35,3 +42,8 @@
 
 - Singapore Green Data Centre Roadmap & BCA-IMDA Green Mark for Data Centres (GMDC: 2024) / SS 564 / SS 715 Technical Reference Dossier（IMDA & BCA · Cushman & Wakefield）· [原站](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) · [本地原件](../../../../raw/ba2055af0f99a165d2f2103f28019d4b1e222ccca4cfec65373cdd7ee95ca704) · 版本 `digest-material-ba2055af0f99a165d2f2103f28019d4b1e222ccca4cfec65373cdd7ee95ca704@1`
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Lori Koch · 任职 / 隶属 · CEO [2024-06-01..至今]（rule_verified/verified）

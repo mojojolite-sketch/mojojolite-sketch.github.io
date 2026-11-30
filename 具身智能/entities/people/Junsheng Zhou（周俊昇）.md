@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Junsheng Zhou（周俊昇））：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Junsheng) · 登记对象 `digest-publisher-522aa407db39b3a9a26edb1d` — 清华大学软件学院博士（导师刘玉申 / Yu-Shen Liu，百度奖学金得主），主要研究 3D 统一表征（Uni3D）与 4D 动态高斯重建（4C4D，CVPR 2026）；在 TensorWorld 拼图中负责从二维/点云观测反演三维空间结构。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与履历：周俊昇（Junsheng Zhou）于清华大学软件学院攻读博士学位（导师刘玉申 / Yu-Shen Liu），曾获百度奖学金。其参与神经物理世界模型公司北京物原科技（[TensorWorld](https://tensorworld.com/)）的创始学术拼图，在公司内部具体正式职务公开资料未披露。
+- 研究方向与代表作：专注三维几何表征学习与四维动态场景重建；第一作者发表 ICLR 2024 Spotlight 论文 [Uni3D (arXiv:2310.06773)](https://arxiv.org/abs/2310.06773)（将三维点云统一表征扩展至十亿参数规模）及 CVPR 2026 论文 4C4D（四视角动态高斯重建），负责从二维/点云观测反演三维空间结构的技术路线。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
@@ -41,3 +47,8 @@
 
 - Uni3D: Exploring Unified 3D Representation at Scale (arXiv:2310.06773)（清华大学 & 智源研究院 BAAI (Junsheng Zhou 等)）· [原站](https://arxiv.org/abs/2310.06773) · [本地原件](../../../../raw/9031aec8756b38238a87811b7acdfdad95d7acb9cecae44f0dfe1aa11066349f) · 版本 `digest-material-9031aec8756b38238a87811b7acdfdad95d7acb9cecae44f0dfe1aa11066349f@1`
   > Abstract:Scaling up representations for images or text has been extensively investigated in the past few years and has led to revolutions in learning vision and language. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Tsinghua University · 任职 / 隶属 · PhD, School of Software（rule_verified/verified）

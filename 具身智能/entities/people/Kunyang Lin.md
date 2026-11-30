@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Kunyang Lin）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Kunyang) · 登记对象 `digest-publisher-7aba6e10db30de9d53689aea`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：香港大学（[The University of Hong Kong](../labs/The%20University%20of%20Hong%20Kong.md) / [HKU MMLab](../labs/HKU%20MMLab.md)）博士生（导师 [Ping Luo](Ping%20Luo.md)），并与具身研发团队 Kinetix AI 开展合作研究。
+- 核心研究主业：聚焦具身智能、灵巧操作、空间推理与视觉语言导航（VLN），代表工作包括从野外第一视角人类经验迁移学习双臂灵巧操作的 EgoWild2Dex（[arXiv:2609.23755](https://arxiv.org/abs/2609.23755)）与组合世界模型自改进策略 RISE（RSS）。
+- 代表实证与入口：在 EgoWild2Dex 中构建 538.9 小时、179,049 个片段的野外第一视角语料 EgoWild，并设计可微几何变换器 GeoFormer 将视角对齐延迟降至 7.43 ms（较三维重投影降本 95.4%），在 AgileX Piper 与 BrainCo Revo2 双臂灵巧手长程任务上取得 96.7% 平均成功率；个人主页与商业职务公开资料未披露，论文见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Kunyang)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -29,3 +36,10 @@
 
 - EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)（arXiv · HKU / Kinetix AI (Ping Luo Lab)）· [原站](https://arxiv.org/abs/2609.23755) · [本地原件](../../../../raw/15fe7188bc75491b47624b55f6bc9238b7f0ed3f42058a3cdfb92f5fa0717c50) · 版本 `digest-material-15fe7188bc75491b47624b55f6bc9238b7f0ed3f42058a3cdfb92f5fa0717c50@1`
   > Grip glue gun, glue shelf center, place figure on spot. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [HKU MMLab](../labs/HKU%20MMLab.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
+- → [The University of Hong Kong](../labs/The%20University%20of%20Hong%20Kong.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
+- → Kinetix AI · 合作 / 联合研发 · EgoWild2Dex joint research [2026-09-28..至今]（rule_verified/verified）

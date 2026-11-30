@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（tonyzhaozh (Tony Z. Zhao)）：[账号主页](https://github.com/tonyzhaozh) · 登记对象 `digest-publisher-df16193942053efbb6848e18` — Action Chunking with Transformers 开源实现
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与核心履历：本条目对应机器人学者及创业者 Tony Z. Zhao 的 GitHub 开源账号（[github.com/tonyzhaozh](https://github.com/tonyzhaozh)）。Zhao 本科毕业于加州大学伯克利分校 EECS（2021 年，曾随 [Sergey Levine](Sergey%20Levine.md) 与 Dan Klein 研究），后于 [Stanford University](../labs/Stanford%20University.md) IRIS Lab 攻读计算机科学博士（导师 [Chelsea Finn](Chelsea%20Finn.md)），并曾任 Google DeepMind 学生研究员及 Tesla Autopilot、Google X Intrinsic 实习生。
+- 创业与研发主业：离开博士项目后与 Cheng Chi 联合创立家用机器人公司 Sunday Robotics 并担任 CEO，研发轮式家务机器人 Memo 及穿戴式 Skill Capture Glove 数采体系；在学术界作为核心创造者提出低成本双臂遥操作系统 ALOHA / Mobile ALOHA 与动作分块算法 ACT（[arXiv:2304.13705](https://arxiv.org/abs/2304.13705)），成为当代模仿学习与 Action Chunking 基础范式之一。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（Xiaomi Robotics）：[账号主页](https://github.com/XiaomiRobotics) · 登记对象 `digest-publisher-9e86e68cab552e8490b253a9`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号穿透与组织架构：GitHub 组织 `XiaomiRobotics`（[GitHub 主页](https://github.com/XiaomiRobotics)）对应小米集团（HKEX: 1810，2010 年由雷军等创立，总部位于北京）旗下的小米机器人实验室与机器人事业部。小米于 2021 年组建机器人实验室，2023 年 3 月成立机器人事业部，由许多任总经理、向迪昀任副总经理统筹产业化落地。
+- 核心硬件与模型产出：硬件先后推出仿生四足 CyberDog（2021）与全尺寸人形 CyberOne（2022），并投入小米北京亦庄汽车工厂执行 8 小时中控台侧盖板分拣作业（[X 公告](https://x.com/XiaomiTech_/status/2117542298238222588)）；模型端开源 4.7B 实时 VLA [Xiaomi-Robotics-0](https://arxiv.org/abs/2602.12684)（RTX 4090 延迟 80 ms）及经 10 万小时 UMI 预训练的 [Xiaomi-Robotics-1](https://arxiv.org/abs/2607.15330)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -36,3 +42,9 @@
   > , a foundational vision-language-action (VLA) model capable of (1) following diverse language instructions to perform a wide range of mobile manipulation tasks in unseen environments out-of-the-box, and (2) efficiently adapting to novel downstream tasks with minimal fine-tuning data. — 原文提取
 - XiaomiRobotics/Xiaomi-Robotics-1 Official Repository（Xiaomi Robotics (GitHub)）· [原站](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) · [本地原件](../../../../raw/1a02673b6c64b4e00226104ff551486d39f61a34f8c61c283ed950b6264dfbfa) · 版本 `digest-material-1a02673b6c64b4e00226104ff551486d39f61a34f8c61c283ed950b6264dfbfa@1`
   > Xiaomi-Robotics-1 is a robot foundation model trained on over 100K hours of real-world manipulation trajectories. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Xiaomi Robotics Team](../people/Xiaomi%20Robotics%20Team.md) · 任职 / 隶属 · Research & Engineering Team（rule_verified/verified）
+- ← 向迪昀 · 任职 / 隶属 · VP, Robotics BU（rule_verified/verified）

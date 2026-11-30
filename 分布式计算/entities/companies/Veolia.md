@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official IR（Veolia (EPA: VIE)）：[机构／作者主页](https://www.veolia.com/en/veolia-group/finance) · 登记对象 `digest-publisher-92ec2fab91761ec32fced238` — 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025 年斥资 \$1.75B 收回 CDPQ 30% 股权
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：创立于 1853 年（前身法国通用水务公司），总部位于巴黎北郊欧贝维利耶（Euronext Paris: VIE），现任 CEO 为 Estelle Brachlianoff，集团年营收约 453 亿欧元。
+- 工业水务与 ZLD：2025 年 5 月斥资 \$17.5 亿向 CDPQ 买断水务技术平台 WTS 剩余 30% 股权实现 100% 控股；依托 ZeeWeed 超滤膜、Sievers 分析仪及核心 HPD 强制循环蒸发结晶零液体排放（ZLD）系统，垄断高盐浓水零排放工程。
+- 算力与半导体订单：已斩获美国中西部半导体基地 16 年 \$5.5 亿 DBO 合同及新加坡/美国晶圆厂 2.43 亿欧元 UPW+ZLD 订单，设定 2030 年微电子与数据中心水务营收达 10 亿欧元目标（[Veolia 投资者关系](https://www.veolia.com/en/veolia-group/finance) · [Veolia 官网](https://www.veolia.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
@@ -35,3 +42,9 @@
 
 - Singapore Green Data Centre Roadmap & BCA-IMDA Green Mark for Data Centres (GMDC: 2024) / SS 564 / SS 715 Technical Reference Dossier（IMDA & BCA · Cushman & Wakefield）· [原站](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) · [本地原件](../../../../raw/ba2055af0f99a165d2f2103f28019d4b1e222ccca4cfec65373cdd7ee95ca704) · 版本 `digest-material-ba2055af0f99a165d2f2103f28019d4b1e222ccca4cfec65373cdd7ee95ca704@1`
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Estelle Brachlianoff · 任职 / 隶属 · CEO（rule_verified/verified）
+- → Veolia Water Technologies & Solutions (WTS) · 并购 / 接盘 [2025-05-01..至今]（rule_verified/verified）

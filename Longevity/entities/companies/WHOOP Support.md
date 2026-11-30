@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Documentation（WHOOP Support）：[机构／作者主页](https://support.whoop.com/) · 登记对象 `digest-publisher-033a1eac59fa4103bf6c6b84` — Healthspan 与算法指标官方口径入口
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与母体公司：本条目为美国可穿戴健康科技公司 WHOOP, Inc. 的官方技术支持与产品指标文档入口。WHOOP 由 Will Ahmed（现任 CEO）于 2012 年创立，总部位于美国马萨诸塞州波士顿，主打无屏腕戴式 PPG 生理传感硬件与订阅制恢复/睡眠/衰老评估服务。
+- 研究团队与公开边界：公司内部设有 Performance Science 与 Data Science 研究部门（Emily R. Capodilupo、David M. Presby、Gregory J. Grosicki 等主导），并与 Buck Institute 联合发布 Healthspan 白皮书及呼吸率/疫苗/心理健康论文，但四阶段睡眠、Recovery 与 Strain 核心权重保持闭源；2025 年 7 月其血压估算功能曾收到 FDA 警告信。
+- 一手入口：[WHOOP Support 官方文档](https://support.whoop.com/) · [WHOOP 官网](https://www.whoop.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

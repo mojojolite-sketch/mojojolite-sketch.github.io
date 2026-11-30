@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（优必选 (UBTECH Robotics)）：[机构／作者主页](https://www.ubtrobot.com/) · 登记对象 `digest-publisher-a8e2c3160b73377eaf16f196` — 港股代码 09880.HK。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与上市地位：深圳市优必选科技股份有限公司（UBTECH Robotics，官网 [ubtrobot.com](https://www.ubtrobot.com/)）成立于 2012 年 3 月 31 日，总部位于广东省深圳市南山区，于 2023 年 12 月 29 日在香港交易所主板上市（股票代码 09880.HK）。
+- 核心团队：由周剑创立，周剑现任公司董事会主席、执行董事兼 CEO。
+- 主营产品与经营数据：专注人形机器人与智能服务机器人全栈软硬件研发（自研伺服驱动器、运动规划与控制及具身大模型），核心全尺寸人形产品为面向汽车与工业制造产线的 Walker 系列（Walker、Walker S 等）。据港交所 [2026 年中期业绩公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf)，2026 年上半年公司总营收 12.691 亿元人民币，全尺寸人形机器人销量 921 台（贡献收入 5.903 亿元），同期净亏损 3.388 亿元。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,8 @@
 
 - UBTECH ROBOTICS CORP LTD Interim Results Announcement for the Six Months Ended June 30, 2026（优必选（UBTECH））· [原站](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) · [本地原件](../../../../raw/a33a418c8c9d3d628774d586d112b051b985da7da6af767f4a63e2d72ecda9e9) · 版本 `digest-material-a33a418c8c9d3d628774d586d112b051b985da7da6af767f4a63e2d72ecda9e9@1`
   > Due to changes in the business segments, adjustments have been made to the revenue disclosure categories. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 周剑 · 创立 · Founder, Chairman & CEO [2012-03-31..至今]（rule_verified/verified）

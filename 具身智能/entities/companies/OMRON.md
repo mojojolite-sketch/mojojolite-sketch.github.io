@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（OMRON）：[机构／作者主页](https://www.omron.com/global/en/) · 登记对象 `digest-publisher-2c0cf51569d8e48508b16a30` — • 日本工业自动化公司，覆盖工厂与边缘计算。 • 文章披露收购OnLogic补边缘算力。 • 全球入口本机Akamai拒绝，人工入口待复核。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：1933 年 5 月 10 日由立石一真（Kazuma Tateisi）创立于日本（前身立石电机制作所），现为跨国工业自动化与电子控制集团，总部位于日本京都市，东京证券交易所上市（TYO: 6645），现任社长兼 CEO 为辻永顺太（[官网](https://www.omron.com/global/en/)）。
+- 核心业务：涵盖工业自动化（PLC 控制器、传感、伺服运动、机器视觉与工业机器人）、健康医疗设备、社会系统及电子元器件，业务覆盖全球 130 余个国家和地区。
+- 边缘 AI 并购：2026 年 10 月 13 日签署约 \$675M 全现金协议，拟收购美国按需定制工业计算机厂商 OnLogic（及母公司 Interlogic），预计 2027 年 1 月完成监管交割，交割后 OnLogic 保留佛蒙特州总部与独立运营以补齐工厂边缘 AI 算力节点（[OMRON 公告](https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,9 @@
 
 - Omron signs agreement to acquire OnLogic（OMRON Industrial Automation）· [原站](https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1pM5Qt8z3--pmcHJgEgm7geLAjZQgifrU/view?usp=drivesdk) · 版本 `digest-material-12dc49291db83bc6aaf594a1a24eca486f3aa4dca8faef025b84448d7efe6436@1`
   > Acquisition brings together industrial automation and edge processing to help customers address data- and AI-intensive applications. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 立石一真 (Kazuma Tateisi) · 创立 · Founder [1933-05-10..至今]（rule_verified/verified）
+- ← Junta Tsujinaga · 任职 / 隶属 · President & CEO（rule_verified/verified）

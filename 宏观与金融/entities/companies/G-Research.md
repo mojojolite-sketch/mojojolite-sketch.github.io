@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（G-Research）：[机构／作者主页](https://www.gresearch.com/) · 登记对象 `digest-publisher-a7bfd899d41104da01489718`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 法律主体与实控结构：G-Research 源于 Peter de Putron 于 2001 年创立的 Gloucester Research，现为英国有限合伙 Alastair LLP（OC451515，2024 年 3 月设立，驻伦敦 One Soho Place；原 G-Research Limited 与 Trenchant Limited 于 2025 年 1 月注销）的商业品牌，Peter de Putron 持股 >=75%。
+- 业务与离岸分工：公司在伦敦与达拉斯约有 1,000 名研发与工程人员，主攻数小时至数天的中频统计套利；2009 年退还外部 LP 后转以自有资本运作（同业推估 \$10B–\$12B）。在岸实体仅作研究服务商，IP 归马绍尔群岛 Corbiere Limited，交易执行由 Airain Limited 等离岸主体承担。
+- 一手入口：[G-Research 官网](https://www.gresearch.com/) · [法律条款声明](https://www.gresearch.com/terms/) · [Companies House](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,12 @@
 
 - G-Research: Terms of Use & Legal Information & About Us（G-Research (Alastair LLP)）· [原站](https://www.gresearch.com/terms/) · [本地原件](../../../../raw/9a731c42ccac11cdd2eacaf53461ad4ad2209bc121a7f2f2a029264ee0d9f527) · 版本 `digest-material-9a731c42ccac11cdd2eacaf53461ad4ad2209bc121a7f2f2a029264ee0d9f527@1`
   > We find patterns in noisy, real-world datasets to predict movement in global financial markets – blending mathematical precision with state-of-the-art machine learning. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Quadrature Capital · 竞争 / 对标（rule_verified/verified）
+- ← Peter de Putron · 创立 · Founder & Beneficial Owner (\>=75% PSC)（rule_verified/verified）
+- ← Greg Skinner · 任职 / 隶属 · Former researcher (departed in 2008 to co-found Quadrature Capital)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Bell Rock Capital Management](../companies/Bell%20Rock%20Capital%20Management.md) · 合作 / 联合研发（rule_verified/verified）
+- ← Suneil Setiya · 任职 / 隶属 · Former researcher (departed in 2008 to co-found Quadrature Capital)（曾任） [已离任/曾任]（rule_verified/verified）

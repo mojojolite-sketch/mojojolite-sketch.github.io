@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Investor Relations（nVent Electric (NYSE: NVT)）：[机构／作者主页](https://investors.nvent.com/) · 登记对象 `digest-publisher-2d9ba696c388be96c652b7fc`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 历史与公司概况：2018 年 5 月由 Pentair plc 免税分拆电气连接与保护业务独立上市（NYSE: NVT），法定注册地位于英国伦敦，美国核心运营位于明尼苏达州，由 Beth Wozniak 自独立以来担任董事长兼 CEO。旗下拥有 Hoffman 机柜与 Schroff 等品牌。
+- 数据中心液冷与供电产品：面向高密 AI 机房提供机柜级液冷分液歧管（Manifolds）、机架式液冷分配单元（Rack CDU）、高密机柜及面向下一代 GPU 机架的 800 VDC 配电架构，并在明尼苏达州 Blaine 扩建 16 万平方英尺液冷制造基地。
+- 财务表现：2026Q3（截至 2026-09-30）实现合并营收 \$15.1 亿（+43.7% YoY），期末在手积压订单（Backlog）攀升至 \$25 亿美元，液冷与高密配电成为其核心增长引擎（[nVent 投资者关系](https://investors.nvent.com/) · [nVent 官网](https://www.nvent.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -31,3 +38,9 @@
 
 - 2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含 \$1.65 亿预付款）、Vertiv 营收 \$43 亿 (+61%) 并购 KES 扩充 EMEA 流体服务、nVent 积压订单达 \$25 亿（SEC 10-Q Filings (Vertiv / Modine / nVent)）· [原站](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) · [本地原件](../../../../raw/896a63b3514afdbc8455f7a90a528c42f369224902f910d0382fcb5b0e3f746c) · 版本 `digest-material-896a63b3514afdbc8455f7a90a528c42f369224902f910d0382fcb5b0e3f746c@1`
   > 2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含 \$1.65 亿预付款）、Vertiv 营收 \$43 亿 (+61%) 并购 KES 扩充 EMEA 流体服务、nVent 积压订单达 \$25 亿 一手发布主体：SEC 10-Q Filings (Vertiv / Modine / — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Vertiv Holdings (NYSE: VRT)](../companies/Vertiv%20Holdings.md) · 竞争 / 对标 · 标准化 CDU · Data center liquid cooling manifolds and power distribution（rule_verified/verified）
+- ← Beth Wozniak · 任职 / 隶属 · Chair & CEO [2018-05-01..至今]（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Unidata）：[机构／作者主页](https://unidata.pro/) · 登记对象 `digest-publisher-a356ad013d6a3f0abe41d72c` — AI 训练数据与标注服务商，提供 Egocentric Video (4,050h) 与 Robotic Household Activities (1,000h) 商用数据集。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：成立于 2016 年的 AI 训练数据采集与标注服务商（法律主体 Unidata L.L.C-FZ，与意大利上市电信企业 Unidata S.p.A. 无关），总部位于阿联酋迪拜 Meydan Grandstand（[官网](https://unidata.pro/)）。
+- 核心产品与采集方案：面向全球 AI 实验室提供多模态数据定制与现货数据集，具身方向推出 4,050 小时 Egocentric Video Dataset 与 1,000 小时 Robotic Household Activities Dataset；生产管线规模化部署 Pico 4 Ultra 头显与可选 4 颗 Stereolabs ZED 相机及 Jetson Orin（500 ms NTP 软件同步与 4 级 QA 门控，[工程博客](https://unidata.pro/blog/pico-4-ultra-for-egocentric-data-collection/)）。
+- 创始人与融资：作为私营服务企业运营，具体创始人姓名与风险融资轮次公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,8 @@
 
 - Pico 4 Ultra for Egocentric Data Collection: Specs and Production Workflow — Unidata（Unidata）· [原站](https://unidata.pro/blog/pico-4-ultra-for-egocentric-data-collection/) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/16qN7xlt9NROFJg6E7OQBFHUJtfbEw6Sh/view?usp=drivesdk) · 版本 `digest-material-2f958e380bd7c8819eea008eb9a9caa2596a5c5a5ab2518e25abda3c55f92919@2`
   > You can put your own recording service on a Pico 4 Ultra and read its cameras, its hand tracking and full-body pose straight off the headset. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Stereolabs](../companies/Stereolabs.md) · 供应 / 服务（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - prnewswire（OlloBot）：[账号主页](https://www.prnewswire.com/news/ollobot/) · 登记对象 `digest-publisher-f11c49c6f4371db5dbb7156f` — SourceMind参考链接\[4\]原件
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 品牌隶属与管理：OlloBot（实体涉及 Ollobot Robotics Limited）是深圳创业板上市公司上海会畅科技股份有限公司（原名会畅通讯，SZSE: 300578，2006 年 2 月由黄元庚等创立，总部位于上海，董事长何飞）于 2026 年推出的家庭情感陪伴机器人品牌，由集团总经理方艺霖兼任 OlloBot 负责人/CEO（[PRNewswire 公告](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html)）。
+- 核心产品与进展：主打非家务作业型消费级情感陪伴与桌面交互终端，首代产品 OlloNi（OlloNi SS1）于 CES 2026 及柏林 IFA 2026 展出并获 IFA 创新奖家庭娱乐类荣誉奖；2026 年 10 月 31 日预告将于 CES 2027 推出桌灯形态新品 OlloBot Gen 2 与 OlloVerse。
+- 融资与商业数据：依托上市公司体系孵化，独立融资轮次、零售定价与实际出货量公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,8 @@
 
 - From IFA Berlin to CES 2027: OlloBot Continues Its Journey in Emotional Companionship（OlloBot（公司新闻稿，PRNewswire分发））· [原站](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1cfrrJGOnao65RFkke6qmUeVfiC0tSR5R/view?usp=drivesdk) · 版本 `digest-material-3d82dcf0096bf4643f80e3133ae719e69cca8e0b87803707ad238666c737ad64@1`
   > was named an Honoree in the Best in Home & Entertainment category of the IFA Innovation Awards. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 方艺霖 · 任职 / 隶属 · Head / CEO（rule_verified/verified）

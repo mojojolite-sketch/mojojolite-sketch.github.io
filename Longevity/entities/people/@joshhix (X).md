@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@joshhix (X)）：[账号主页](https://x.com/joshhix) · 登记对象 `digest-publisher-7a0def2bc1c6409945675c53`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与创业履历：本条目为美国连续创业者 Josh Hix 的个人 X 账号入口。Josh Hix 于 2012 年联合创立生鲜半成品电商 Plated 并担任 CEO，2017 年推动 Plated 被美国大型连锁商超 Albertsons 收购；2019 年其再次联合创立数字化“食物即药物（Food as Medicine）”慢性病营养平台 Season Health 并出任 CEO。
+- 资本与并购归宿：Season Health 结合注册营养师临床随访与医学定制餐食配送，于 2022 年 4 月获 a16z（Julie Yoo 主导）领投 \$34M A 轮融资（前序另有 \$11M 种子轮）；2026 年 4 月远距医疗基础设施公司 OpenLoop Health 收购 Season Health，将其营养团队并入 GLP-1 减重与虚拟慢病护理体系。
+- 一手入口：[X 账号主页](https://x.com/joshhix) · [个人官网](https://joshhix.com/) · [a16z 投资公告](https://a16z.com/announcement/investing-in-season-health/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,9 @@
 
 - Replay: On Food as Medicine (2020)（The a16z Show (a16z Podcast)）· [原站](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) · [本地原件](../../../../raw/e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46) · 版本 `digest-material-e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46@1`
   > What if one of healthcare’s most powerful interventions isn’t a drug, but food? Originally recorded in 2020, this conversation looks at how nutrition could help prevent and manage chronic disease while lowering healthcare costs. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Plated · 创立 · Co-founder & former CEO（曾任） [已离任/曾任]（rule_verified/verified）
+- → Season Health · 创立 · Co-founder & CEO（曾任） [已离任/曾任]（rule_verified/verified）

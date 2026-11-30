@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - ResearchGate（Jiawei Jing）：[机构入口](https://www.researchgate.net/search/publication?q=Jiawei+Jing+Makuhari+Development+Corporation) · 登记对象 `digest-publisher-07b6f09096c7408e00308ed8` — 围绕轨道 AI 数据中心热物理、太空碎片避让（DOI 10.21203/rs.3.rs-11500348/v1）及发射生命周期评估发表多项预印本。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职机构与学术身份：独立航天与算力物理研究者，任职于位于日本千叶的 Makuhari Development Corporation，主要通过 ResearchGate 与 Research Square 平台发表轨道基础设施系统工程研究预印本，具体学历背景与既往任职履历公开资料未披露。
+- 代表成果与研究焦点：长期聚焦千米级轨道 AI 数据中心的热力学耦合、超高速太空碎片碰撞风险评估（DOI 10.21203/rs.3.rs-11500348/v1）与发射生命周期评价。2026 年 10 月发表《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》（DOI 10.21203/rs.3.rs-11473415），指出硅晶体管静态漏电在 85 °C 附近每 22 K 翻倍将吞噬 90% 的高温辐射器减重收益（[ResearchGate 论文页](https://www.researchgate.net/publication/406874564)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +36,8 @@
 
 - Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance（Jiawei Jing (Makuhari Development Corporation)）· [原站](https://www.researchgate.net/publication/406874564) · [本地原件](../../../../raw/4f16432e5656295c62e186035d48d1d535625f7f586fb0712e6be7dbfccaaffb) · 版本 `digest-material-4f16432e5656295c62e186035d48d1d535625f7f586fb0712e6be7dbfccaaffb@1`
   > 2. Transistor Leakage Penalty vs. Thermal Tolerance: - Static transistor leakage power grows exponentially with rising silicon junction temperature: near 85 °C (median baseline), leakage power doubles roughly every 22 K. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Makuhari Development Corporation · 任职 / 隶属 · Researcher（rule_verified/verified）

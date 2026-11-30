@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official IR / SEC Filings（Xylem (NYSE: XYL)）：[机构／作者主页](https://www.xylem.com/en-us/investors/) · 登记对象 `digest-publisher-92aa8f042f299e03fc08d63d` — 2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gossett 外循环泵阀，2026Q3 Adjusted EBITDA Margin 创 23.9% 新高
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 沿革与治理：2011 年 10 月由 ITT Corporation 分拆独立上市（NYSE: XYL），总部位于美国华盛顿特区，现任 CEO 为 Matthew Pine（2024 年 1 月就任）。2023 年 5 月以 \$75 亿全股票收购工业水处理龙头 Evoqua；2026 年 10 月宣布剥离约 9% 营收的低利润率非核心资产。
+- 算力水务布局：通过原 Evoqua 供应数据中心与晶圆厂前置 UF+RO+EDI 超纯水撬装站，通过 Bell & Gossett 供应冷冻水循环泵与板换；直接数据中心营收占比约 2%–4%。
+- 经营与订单：2026Q2 与陶氏化学签下 23 年期 \$8.5 亿外包长单；2026Q3 调整后 EBITDA 利润率达 23.9%，期末积压订单 \$55 亿（[Xylem 投资者关系](https://www.xylem.com/en-us/investors/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
@@ -35,3 +42,11 @@
 
 - Singapore Green Data Centre Roadmap & BCA-IMDA Green Mark for Data Centres (GMDC: 2024) / SS 564 / SS 715 Technical Reference Dossier（IMDA & BCA · Cushman & Wakefield）· [原站](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) · [本地原件](../../../../raw/ba2055af0f99a165d2f2103f28019d4b1e222ccca4cfec65373cdd7ee95ca704) · 版本 `digest-material-ba2055af0f99a165d2f2103f28019d4b1e222ccca4cfec65373cdd7ee95ca704@1`
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Dow Inc. · 供应 / 服务 · 23 年期工业水务基础设施外包 · 23-year industrial water outsourcing agreement [2026-04-01..至今]（rule_verified/verified）
+- → [Xylem Inc. (NYSE: XYL)](../companies/Xylem.md) · 并购 / 接盘 [2023-05-24..至今]（rule_verified/verified）
+- ← [Xylem Inc. (NYSE: XYL)](../companies/Xylem.md) · 并购 / 接盘 [2023-05-24..至今]（rule_verified/verified）
+- ← Matthew Pine · 任职 / 隶属 · President & CEO [2024-01-01..至今]（rule_verified/verified）

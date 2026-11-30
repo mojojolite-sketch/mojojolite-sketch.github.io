@@ -40,3 +40,8 @@
 
 - Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture（东京大学中嶋实验室 & NTT · Nat. Comput. Sci.）· [原站](https://doi.org/10.1038/s43588-026-01075-w) · [本地原件](../../../../raw/5d3305afaece42afeab2bcf18db2ea89db961ae924b2b42e4f06cbb51deff3b0) · 版本 `digest-material-5d3305afaece42afeab2bcf18db2ea89db961ae924b2b42e4f06cbb51deff3b0@1`
   > Primary Source Dossier 1: University of Tokyo & NTT Corporation — Nature Computational Science (2026-11-05) - Article Title: Scalable physical deep learning using optical dynamics with state-skipping training and single-map — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Kohei Nakajima](../people/Kohei%20Nakajima.md) · 任职 / 隶属 · Associate Professor（rule_verified/verified）

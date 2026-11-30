@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Hugging Face（zhourui9813）：[账号主页](https://huggingface.co/zhourui9813) · 登记对象 `digest-publisher-8331fd1ef78ba07100fd1339` — DexRoam 数据集发布入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与主体：Hugging Face 账号 zhourui9813（[HF 主页](https://huggingface.co/zhourui9813)）与同名 GitHub 账号均归属具身智能研究者周睿（Rui Zhou，个人学术主页 [zhourui9813.github.io](https://zhourui9813.github.io/)），并非独立公司实体。
+- 学术背景与履历：周睿本科毕业于武汉大学电子信息工程专业（2022–2026），现为香港科技大学（HKUST）2026 级人工智能博士生，师从韩斯睿（Sirui Han）与郭毅可（Yike Guo）；此前曾任清华大学 IIIS EVAR Lab（高阳团队）、北京大学 HMI Lab（张尚杭团队）及北京智源人工智能研究院（BAAI）科研实习生。
+- 研究方向与产出：专注移动双臂灵巧操作与第一视角人类示范动作迁移，是 CoRL 2026 录用论文 [DexRoam (arXiv:2609.35761)](https://arxiv.org/abs/2609.35761) 共同第一作者（亦参与 MotionTrans、TwinRL、STAG-VIO 等研究），并通过该账号发布 [DexRoam\_Realworld\_Data](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data) 真机样例集。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

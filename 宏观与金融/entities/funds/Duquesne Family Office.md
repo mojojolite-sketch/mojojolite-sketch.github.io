@@ -83,6 +83,7 @@
 
 - → Natera · 投资 / 领投（rule_verified/verified）
 - → Barrick Mining · 投资 / 领投 · \$42.89M equity stake（rule_verified/verified）
+- → Hyperliquid Strategies Inc. · 投资 / 领投 · 2,941,500 shares (NASDAQ: PURR) [2026-06-30..至今]（rule_verified/verified）
 - → Newmont · 投资 / 领投 · 380,400 shares (\$43.88M)（rule_verified/verified）
 - → Agnico Eagle · 投资 / 领投 · \$42.35M equity stake（rule_verified/verified）
 - → SpaceX · 投资 / 领投（rule_verified/verified）

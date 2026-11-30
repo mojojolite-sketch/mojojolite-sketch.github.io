@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人学术主页（Peter Stone）：[账号主页](https://www.cs.utexas.edu/~pstone/) · 登记对象 `digest-publisher-05b7f4ff10bf542b94362bef` — UT Austin 计算机系讲席教授、Texas Robotics 主任、Sony AI 执行董事，CoRL 2026 炉边对谈主持人。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：德克萨斯大学奥斯汀分校（UT Austin）计算机科学系 Truchard Foundation 讲席教授、Learning Agents Research Group（LARG）主任、Texas Robotics 创始主任，兼任 Sony AI 首席科学家兼副社长（Deputy President）。
+- 核心研究主业：长期深耕多智能体系统、强化学习与自主机器人控制，亦是足球机器人领域核心推动者；2026 年在奥斯汀核心承办第 10 届机器人学习国际会议（[CoRL 2026 官方议程](https://www.corl.org/program)），并受邀主持李飞飞与苏姿丰关于世界模型与算力架构的炉边对谈。
+- 学术入口：个人简介、实验室出版物及教学履历详见 [UT Austin 个人学术主页](https://www.cs.utexas.edu/~pstone/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
@@ -40,3 +47,9 @@
 
 - CoRL 2026 (10th Conference on Robot Learning, Austin) Keynote & Fireside Chat: Fei-Fei Li (World Labs) × Lisa Su (AMD)（CoRL 2026 · Fei-Fei Li × Lisa Su 对谈）· [原站](https://www.corl.org/program) · [本地原件](../../../../raw/da2a9b642e13355199453ee13c76e5af7f4886454e95c773e5ffcba5ff3f15c2) · 版本 `digest-material-da2a9b642e13355199453ee13c76e5af7f4886454e95c773e5ffcba5ff3f15c2@1`
   > - Dates & Location: November 9–12, 2026 (Main Conference: Nov 9–11; Workshops: Nov 12), Austin, Texas (Hilton Austin, Bass Concert Hall at UT Austin, JW Marriott Austin). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Sony AI · 任职 / 隶属 · Chief Scientist & Deputy President（rule_verified/verified）
+- → University of Texas at Austin · 任职 / 隶属 · Professor of CS & Founding Director of Texas Robotics（rule_verified/verified）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Jade Choghari）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Choghari%2C+Jade) · 登记对象 `digest-publisher-09b7667a3d7f7363aa767843` — Scale AI & Hugging Face合作论文一作
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：Jade Choghari 现就职于数据基建公司 [Scale AI](https://labs.scale.com/blog/fineart) 具身研究团队（具体职务头衔公开资料未披露详细分级），此前曾作为核心早期成员参与创立 Hugging Face 开源机器人项目 LeRobot。
+- 研究方向与代表产出：专注双臂精细操作数据基建与分层 VLA 策略训练；作为第一作者主导 Scale AI 与 Hugging Face 联合发布的开源项目 [FineART (arXiv:2609.36416)](https://arxiv.org/html/2609.36416v1)，在 ALOHA 平台构建含 40,543 段轨迹（1,718 小时、533,913 条密集子任务标注）的 `lerobot/FineART` 数据集及分层策略 `FineART-VLA`。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +39,9 @@
 
 - FineART: Fine-grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation（Jade Choghari et al. (Scale AI & Hugging Face)）· [原站](https://arxiv.org/html/2609.36416v1) · [本地原件](../../../../raw/e3cbd248d636cc9867a1d8190fc91eabb65494a69b6ffd02b03971340fdda9fa) · 版本 `digest-material-e3cbd248d636cc9867a1d8190fc91eabb65494a69b6ffd02b03971340fdda9fa@1`
   > Robots operating in real-world environments must execute complex, multi-step bimanual tasks over long horizons rather than single, isolated actions. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Scale AI Labs](../companies/Scale%20AI%20Labs.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
+- → [Hugging Face](../companies/huggingface.md) · 任职 / 隶属 · LeRobot Founding Team（曾任） [已离任/曾任]（rule_verified/verified）

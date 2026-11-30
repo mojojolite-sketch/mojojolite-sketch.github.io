@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Noematrix (穹彻智能)）：[机构／作者主页](https://www.noematrix.ai/) · 登记对象 `digest-publisher-6ee35edb7c0d40d55491fd62` — 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：全称上海穹彻智能科技有限公司，2023 年 11 月由非夕科技（Flexiv）战略孵化，注册地位于上海市闵行区（并设徐汇分公司）；由上海交大教授卢策吾与非夕科技创始人兼 CEO 王世全联合创立，王世全任法定代表人兼董事长（[官网](https://www.noematrix.ai/)）。
+- 核心产品与研究：聚焦「以力为中心」的具身大脑与数据基建，硬件含口袋式采数器 RoboPocket 与双模外骨骼 CoMiner（100 Hz / RK3588），模型与软件涵盖 Noematrix Brain、AnySkill、Toolchain、具身世界模型 [Noe-0](https://www.noematrix.ai/news/Noematrix-Noe-0) 及联合上海交大发布的 4D 流模型 [UniFlowWAM](https://arxiv.org/abs/2610.30991)。
+- 融资与落地：2023—2026 年完成 7 轮融资，获红杉中国、阿里巴巴、Prosperity7、C 资本、Sea Limited 与无锡数据集团等注资；落地连锁药房 3,000+ SKU 拣选与酒店洗烘试点。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -65,3 +72,15 @@
 
 - UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry（Jialin Tian et al. / arXiv）· [原站](https://arxiv.org/abs/2610.30991) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1jkBs9HdS8cdEC85-XIGIvsnxjvbMty61/view?usp=drivesdk) · 版本 `digest-material-85f119875bdc158100156da280ff1b37209aa32c8c008fe170f2413398c0ecaf@1`
   > Robot demonstrations record what the robot saw and what it did. They do not specify how the 3D world changed in between. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← C资本 · 投资 / 领投 · Series A lead（rule_verified/verified）
+- ← 阿里巴巴集团 · 投资 / 领投（rule_verified/verified）
+- ← Sea Limited · 投资 / 领投 · Series A · Series A（rule_verified/verified）
+- → SJTU MVIG · 合作 / 联合研发 · UniFlowWAM joint research [2026-10-22..至今]（rule_verified/verified）
+- ← Prosperity7 Ventures · 投资 / 领投 · Series A follow-on（rule_verified/verified）
+- ← 卢策吾 · 创立 · Co-founder & Chief Scientist（rule_verified/verified）
+- ← 王世全 · 创立 · Co-founder, Legal Rep & Chairman（rule_verified/verified）
+- ← Sequoia China · 投资 / 领投 · Pre-A+ lead（rule_verified/verified）

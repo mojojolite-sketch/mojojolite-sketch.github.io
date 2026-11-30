@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Ruoqu Chen）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Ruoqu) · 登记对象 `digest-publisher-2f969f265be66777017824b8`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：清华大学交叉信息研究院（Tsinghua IIIS）在读博士生，师从 [Mengdi Xu](Mengdi%20Xu.md) 教授；本科毕业于清华大学自动化系，并曾任斯坦福大学视觉与学习实验室（SVL）研究实习生。
+- 核心研究主业：聚焦机器人灵巧操作、视触觉交互、世界模型辅助技能学习与强化学习。
+- 代表成果与入口：合著发表人形全身灵巧移动操作框架 Weave（[arXiv:2609.16683](https://arxiv.org/abs/2609.16683)），并参与研发融合视触觉的 Dex-X、以世界模型充当组合技能教练的 RoboCoach、人形遥操作系统 HuMiT 及机器人行为评测基准 R2S-Eval；公开学术成果见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Ruoqu)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -29,3 +36,9 @@
 
 - Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions (arXiv:2609.16683)（arXiv · Tsinghua / CUHK）· [原站](https://arxiv.org/abs/2609.16683) · [本地原件](../../../../raw/593052d04a83591d6136563f86cfc50b1249e3dfc50f04de56b962655b4a5cc4) · 版本 `digest-material-593052d04a83591d6136563f86cfc50b1249e3dfc50f04de56b962655b4a5cc4@1`
   > Abstract—Learning humanoid–object interaction requires co- ordinating whole-body balance, locomotion, and dexterous hand contact to control both robot and object motion. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · Research Intern (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
+- → Tsinghua University IIIS · 任职 / 隶属 · Ph.D. student（rule_verified/verified）

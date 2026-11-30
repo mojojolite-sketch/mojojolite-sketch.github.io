@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（厚生労働省 (MHLW)）：[机构／作者主页](https://www.mhlw.go.jp/) · 登记对象 `digest-publisher-a9318dca2559f100d2a558cf` — 日本厚生劳动省官方发布主站
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构沿革与职能：厚生労働省（Ministry of Health, Labour and Welfare，简称 MHLW）于 2001 年 1 月 6 日日本中央省厅再编时由原厚生省与原劳动省合并组建，办公地位于东京都千代田区霞关中央合同厅舍第 5 号馆，统筹日本医疗卫生、社会保障、雇佣劳动标准与年金制度。
+- 宏观与薪酬政策角色：在宏观与劳动市场研究中，厚生劳动省下设中央最低工资审议会（由劳方、资方及公益代表构成），每年发布日本 47 个都道府县地域别最低工资改定基准目安及官方生效汇总（如 2026 年 10 月起全国加权平均时薪上调 56 日元至 1,177 日元），直接决定日本中小微企业用工底薪与工资成本传导强度。
+- 官方入口：[厚生劳动省官网](https://www.mhlw.go.jp/) · [令和 8 年度地域别最低工资答申页](https://www.mhlw.go.jp/stf/newpage_75950.html)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +37,8 @@
 
 - 全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）（厚生労働省 (MHLW)）· [原站](https://www.mhlw.go.jp/stf/newpage_75950.html) · [本地原件](../../../../raw/e94be045a2269977e21bf3ed1b5fe1685d29050ad1b8a66dd1c60f9b94bf6928) · 版本 `digest-material-e94be045a2269977e21bf3ed1b5fe1685d29050ad1b8a66dd1c60f9b94bf6928@1`
   > 采集说明：沙箱无直连外网权限，本文件为基于 search\_web 检索核验的厚生劳动省官方发布数据摘要（47都道府县改定明细 PDF 暂未本地归档）。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 中央最低賃金審議会 · 任职 / 隶属 · Advisory council on statutory regional minimum wages（rule_verified/verified）

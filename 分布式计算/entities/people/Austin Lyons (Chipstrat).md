@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Substack（Austin Lyons / Chipstrat）：[账号主页](https://newsletter.chipstrat.com/) · 登记对象 `digest-publisher-db55c96b901672bddd20ba52` — • 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis与Bernstein分析师。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 个人履历与学术背景：独立半导体与 AI 战略分析师，拥有伊利诺伊大学厄巴纳-香槟分校（UIUC）电子工程研究生学位（师从 Eric Pop 教授从事纳米电子学与半导体物理研究）及爱荷华大学 MBA 学位，曾任 Intel 硬件工程师、创业团队成员及高级技术分析师。
+- 研究专栏与代表产出：全职运营 Substack 半导体研究专栏 Chipstrat（订阅超 1.3 万名科技高管与投资人）并联合主持 Semi Doped 播客，内容定位介于底层器件工程分析与半导体商业战略之间，覆盖先进封装、光互连、存储、Chiplet 及 GPU 与自研 XPU 竞争。2026 年 10 月在 CASPA CEO Summit 主持 SemiAnalysis 创始人 Dylan Patel 与伯恩斯坦分析师 Stacy Rasgon 深度对话（[Chipstrat 专栏主页](https://newsletter.chipstrat.com/) · [CASPA 对话原文](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 - 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。
@@ -27,3 +33,8 @@
 
 - My Conversation with Dylan Patel and Stacy Rasgon（Austin Lyons）· [原站](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel) · [NotebookLM](https://notebook.google.com/notebook/aebbbb1d-f497-4850-ab5d-f6b2f53c5e05) · [Drive](https://drive.google.com/file/d/1m1myjntIhHvcgJdjBv1WZl7NiW8qC026/view?usp=drivesdk) · 版本 `digest-material-043fd7a2c7d8969e0f9ff134532ae5f649e26cf9f1e4b362d6a64b24cb76162c@5`
   > Financing, bottlenecks, pricing power, Nvidia, GPUs vs XPUs, enterprise AI. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Intel · 任职 / 隶属 · Former hardware engineer（曾任） [已离任/曾任]（rule_verified/verified）

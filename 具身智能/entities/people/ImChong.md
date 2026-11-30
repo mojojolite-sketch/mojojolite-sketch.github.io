@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（ImChong）：[账号主页](https://github.com/ImChong) · 登记对象 `digest-publisher-0a41d763828de90272a133cf` — 独立具身智能与机器人工程笔记开源维护者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与职业背景：GitHub 账号 `ImChong`（[GitHub 主页](https://github.com/ImChong)、个人主页 [imchong.github.io](https://imchong.github.io/)）背后真实主体为刘冲（Chong Liu），现常驻中国深圳，担任机器人类公司 BridgeDP Robotics 机器人控制工程师 / 产品经理，主攻定制化人形机器人运动控制方案；此前毕业于美国迈阿密大学（本科）及哥伦比亚大学机械工程硕士项目（机器人与控制方向）。
+- 开源贡献与研究主业：长期围绕人形机器人强化学习、模仿学习、Sim2Real 与世界模型建设系列开源工程项目与知识库，代表仓库包括 [Robotics\_Notebooks](https://github.com/ImChong/Robotics_Notebooks)（含 Machenta VDA 工程基准审计）、Robot\_Learning\_Paper\_Notebooks 及在线 URDF/MJCF/USD 可视化与 Sim2Sim 仿真工具链。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +36,8 @@
 
 - Machenta 即时机器人学习（Instant Robot Learning）（ImChong (Robotics\_Notebooks)）· [原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md) · [本地原件](../../../../raw/368575a065316594de8aa6ffca6d759629300e579453602231823af47640aba2) · 版本 `digest-material-368575a065316594de8aa6ffca6d759629300e579453602231823af47640aba2@1`
   > Machenta 的 即时机器人学习将单次示范作为任务条件，结合实时图像生成动作；公司称模型仅在仿真中训练，新任务部署时不再进行任务专属训练。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → BridgeDP Robotics · 任职 / 隶属 · Robotics Control Engineer / Product Manager（rule_verified/verified）

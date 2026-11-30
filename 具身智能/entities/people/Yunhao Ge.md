@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Yunhao Ge）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ge%2C+Yunhao) · 登记对象 `digest-publisher-ee0aabf292f7d59a043d60f4`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：具身与生成式世界模型初创公司 [Dream Labs](../companies/Dream%20Labs.md) 联合创始人兼 CTO；此前于南加州大学（USC）获博士学位，并曾任 [NVIDIA](../companies/NVIDIA.md) [GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) 与 Cosmos Lab 研究科学家。
+- 核心研究主业：聚焦多模态具身智能、视频生成世界模型与世界—动作模型（World-Action Models, WAM）。
+- 代表成果与入口：在英伟达期间深度参与 Project GR00T、视频扩散世界—动作模型 DreamZero（[arXiv:2602.15922](https://arxiv.org/abs/2602.15922)）及 [GR00T 2 官方技术发布](https://research.nvidia.com/labs/gear/gr00t-2/)，推动将 40.27 万小时无标签人类视频预训练与 2B 端侧实时动作解码打通，学术论文见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Ge%2C+Yunhao)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -45,3 +52,10 @@
 
 - GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo（NVIDIA GEAR Lab）· [原站](https://research.nvidia.com/labs/gear/gr00t-2/) · [本地原件](../../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654) · 版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1`
   > 【信源巡检核心摘要】 NVIDIA GEAR Lab 在 CoRL 2026 正式上线下一代机器人基础模型 GR00T 2 官方技术页与白皮书（https://research.nvidia.com/labs/gear/gr00t-2/ ，代码栈关联 https://github.com/NVIDIA/Isaac-GR00T ）。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Dream Labs](../labs/Dream%20Labs.md) · 任职 / 隶属 · Co-Founder & CTO（rule_verified/verified）
+- → [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Dream Labs](../labs/Dream%20Labs.md) · 创立 · Co-Founder & CTO（rule_verified/verified）

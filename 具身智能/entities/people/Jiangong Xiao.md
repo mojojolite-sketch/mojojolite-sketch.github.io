@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Jiangong Xiao）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Xiao%2C+J) · 登记对象 `digest-publisher-553e3c3660188dd8364db3f2` — 论文第一贡献者，聚焦 4D 手部与头部自我感知运动估计。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与机构归属：Jiangong Xiao 隶属西北工业大学（NPU）及中国电信人工智能研究院（TeleAI），并与上海觅蜂具身智能科技有限公司（Maniformer，官网 [maniformer.ai](https://www.maniformer.ai/en/mego)）及西安交通大学研究团队保持科研合作（具体职级与学位状态公开资料未披露）。
+- 研究主业与代表作：专注计算机视觉、光学图像处理与第一视角 4D 运动重建；作为论文第一作者/核心贡献者发布 [MEgoVista (arXiv:2609.16684)](https://arxiv.org/abs/2609.16684)，依托标定三目鱼眼头戴终端 MEgo View 与 MEgoDeploy GPU 管线，实现真实米制尺度下的双手姿态（PA-MPJPE-p 4.29 mm）与头部 6-DoF 轨迹重建。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -35,3 +41,10 @@
 
 - \[2609.16684\] MEgoVista: Multi-view Ego-aware Motion Estimation for Metric 4D Hands and Head in the Wild（MEgoVista authors）· [原站](https://arxiv.org/abs/2609.16684) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1fIYN8LpxR94H60t9Xtb0kcngcbS2z1mr/view?usp=drivesdk) · 版本 `digest-material-41d9198cfd5853a326d21dc71c7dc29adafc5117a8135e33899f13c1dd98c9dc@3`
   > Learning manipulation from human video requires high-fidelity hand-motion re- construction in metric units. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → China Telecom TeleAI · 任职 / 隶属 · Researcher（rule_verified/verified）
+- → Northwestern Polytechnical University · 任职 / 隶属 · Researcher（rule_verified/verified）
+- → [Maniformer (觅蜂科技)](../companies/Maniformer%20%28%E8%A7%85%E8%9C%82%E7%A7%91%E6%8A%80%29.md) · 任职 / 隶属 · MEgoVista author（rule_verified/verified）

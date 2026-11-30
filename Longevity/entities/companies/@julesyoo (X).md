@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@julesyoo (X)）：[账号主页](https://x.com/julesyoo) · 登记对象 `digest-publisher-3169846ae399ee47c9fbe725`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与现任职务：本条目为风险投资人 Julie Yoo 的个人 X 账号入口。Julie Yoo 于 2019 年加入 Andreessen Horowitz（a16z）任 Bio + Health 基金普通合伙人（General Partner），主导医疗科技、支付与患者准入投资（涵盖 Season Health、Ambience Healthcare、Hippocratic AI 等），并于 2022 年 4 月领投 Season Health \$34M A 轮。
+- 创业履历与学术背景：此前联合创立患者排班与准入平台 Kyruus 并任 CPO，曾任 Generation Health 产品副总裁及 Knome 产品经理。持有 MIT 计算机与医学预科理学学士、Harvard-MIT HST 硕士及 MIT Sloan MBA 学位。
+- 一手入口：[X 账号主页](https://x.com/julesyoo) · [a16z 领投公告](https://a16z.com/announcement/investing-in-season-health/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

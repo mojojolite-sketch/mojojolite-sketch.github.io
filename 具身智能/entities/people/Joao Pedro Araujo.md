@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Joao Pedro Araujo）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Araujo%2C+J+P) · 登记对象 `digest-publisher-ccefce2a9b95eebedaf6b0bc` — • 论文作者，聚焦人形机器人通用运动重定向。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与师承：João Pedro Araújo（部分系统记为 Joao Pedro Araujo）于斯坦福大学（Stanford University）取得计算机科学博士学位，隶属 C. Karen Liu 教授领导的 The Movement Lab（毕业后最新任职去向公开资料未披露）。
+- 研究方向与代表作：主攻角色物理动画、人体动作捕捉及人类动作向人形机器人的运动学重定向（Motion Retargeting）；作为核心作者与 Yanjie Ze、Jiajun Wu、Karen Liu 联合发表 [Retargeting Matters (arXiv:2510.02252)](https://arxiv.org/abs/2510.02252) 提出 CPU 实时通用运动重定向器 GMR，并参与 TWIST（CoRL）与 CIRCLE（CVPR）等工作。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +40,8 @@
 
 - Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking（论文作者）· [原站](https://arxiv.org/abs/2510.02252) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1eivKlvu0CVc4zHTj8XVSOuIxzO6PXU_1/view?usp=drivesdk) · 版本 `digest-material-cc910a8606c2de1d87c5f34a9e1753165f3cdbefe2b1d61f1bf608dbd419f0a5@1`
   > Abstract— Humanoid motion tracking policies are central to building teleoperation pipelines and hierarchical controllers, yet they face a fundamental challenge: the embodiment gap between humans and humanoid robots. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · PhD, The Movement Lab（曾任） [已离任/曾任]（rule_verified/verified）

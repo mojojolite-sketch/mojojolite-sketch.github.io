@@ -48,4 +48,5 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
+- ← [Zhihao Sun](../people/Zhihao%20Sun.md) · 任职 / 隶属 · Ph.D. candidate（rule_verified/verified）
 - ← [Zuxuan Wu](../people/Zuxuan%20Wu.md) · 实验室负责人 (Ego4WAM)（human_certified/verified）

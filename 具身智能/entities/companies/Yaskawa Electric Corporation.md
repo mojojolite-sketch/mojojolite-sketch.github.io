@@ -68,4 +68,7 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
+- ← [KUKA](../companies/KUKA.md) · 竞争 / 对标（rule_verified/verified）
+- ← [ABB](../companies/ABB.md) · 竞争 / 对标（rule_verified/verified）
 - → [Path Robotics](../companies/Path%20Robotics.md) · Yaskawa Motoman 工业六轴臂战略合作伙伴（decision1_verified/verified）
+- ← [FANUC](../companies/FANUC.md) · 竞争 / 对标（rule_verified/verified）

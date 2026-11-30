@@ -50,6 +50,7 @@
 ## 4. 关联实体网络（Verified Entity Ontology）
 
 - ← [Haode Zhang](../people/Haode%20Zhang.md) · 师承（曾任） [已离任/曾任]（rule_verified/verified）
+- → University of Maryland · 任职 / 隶属 · PhD Student（rule_verified/verified）
 - → Amazon.com, Inc. · 任职 / 隶属（rule_verified/verified）
 - → [Ruohan Gao](../people/Ruohan%20Gao.md) · 师承（rule_verified/verified）
 - → [Danfei Xu](../people/Danfei%20Xu.md) · 师承（曾任） [已离任/曾任]（rule_verified/verified）

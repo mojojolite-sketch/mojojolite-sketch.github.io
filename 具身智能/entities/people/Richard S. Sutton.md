@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Personal Site（Richard S. Sutton）：[机构／作者主页](http://incompleteideas.net/) · 登记对象 `digest-publisher-6cd5caefadbe6c4f2399ed22` — 个人学者主页（University of Alberta / Amii）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：加拿大阿尔伯塔大学（University of Alberta）计算科学教授及强化学习与人工智能实验室（RLAI Lab）创始人，加拿大阿尔伯塔机器智能研究院（Amii）首席科学顾问兼会士，2024 年 ACM A.M. 图灵奖得主（因奠定现代计算强化学习理论与算法基石，与 Andrew G. Barto 共同获奖）。
+- 核心研究主业：开创时序差分（TD）学习、Dyna 规划与学习统一架构及策略梯度方法，并提出强调算力与通用搜索方法长期胜出的《The Bitter Lesson》。
+- 代表著作与入口：与 Andrew G. Barto 合著强化学习标准教材《Reinforcement Learning: An Introduction》（[教材主页](http://incompleteideas.net/book/the-book-2nd.html)），完整论文与思想文集见 [个人学术主页](http://incompleteideas.net/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -43,3 +50,9 @@
 
 - Reinforcement Learning: An Introduction (2nd ed., Ch. 3 Finite MDPs)（Richard S. Sutton & Andrew G. Barto）· [原站](http://incompleteideas.net/book/the-book-2nd.html) · [本地原件](../../../../raw/5569c63e1d51d2a0588587e1ec3fbc8d54d73200e9d72ed83ed5b11b22304941) · 版本 `digest-material-5569c63e1d51d2a0588587e1ec3fbc8d54d73200e9d72ed83ed5b11b22304941@1`
   > sources cited in the book (Many thanks to Daniel Plop!) — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → University of Alberta · 任职 / 隶属 · Professor of Computing Science（rule_verified/verified）
+- → Amii (Alberta Machine Intelligence Institute) · 任职 / 隶属 · Chief Scientific Advisor & Fellow（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Company IR（Ouster IR）：[机构／作者主页](https://investors.ouster.com/) · 登记对象 `digest-publisher-2b6c531d1b8e572c41c75ef2` — Ouster IR 官方入口
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与母体公司：本条目为 Ouster, Inc.（NYSE: OUST，CIK 0001816581）的官方投资者关系门户。Ouster 由 Angus Pacala（CEO）于 2015 年创立、总部位于旧金山，2023 年 2 月与 Velodyne Lidar 合并，2026 年 2 月以 \$55.2M 收购法国 3D 视觉公司 Stereolabs SAS。
+- 业务与财务口径：主营基于 CMOS SPAD 的非车规数字激光雷达（REV7 / REV8 / OS / DF）、Stereolabs ZED 相机与边缘软件栈（Gemini / BlueCity / ZED SDK），服务工业、交通与国防场景。2026Q3 营收 \$59.33M（+50.1% YoY），Non-GAAP 毛利率 47%，现金及短投 \$421M 且零负债。
+- 一手入口：[Ouster IR 官网](https://investors.ouster.com/) · [Ouster 官网](https://ouster.com/) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001816581)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

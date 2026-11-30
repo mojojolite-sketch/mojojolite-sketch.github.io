@@ -53,5 +53,6 @@
 - → Saronic Technologies · Saronic 船厂首发试用四足焊接平台 Rove [2026-04-16..至今]（decision1_verified/verified）
 - ← [Alex Lonsberry](../people/Alex%20Lonsberry.md) · 创立 · Co-Founder & CTO [2018-01-01..至今]（decision1_verified/verified）
 - ← [Yaskawa Electric Corporation](../companies/Yaskawa%20Electric%20Corporation.md) · Yaskawa Motoman 工业六轴臂战略合作伙伴（decision1_verified/verified）
+- ← [HII (Huntington Ingalls Industries)](../companies/HII%20%28Huntington%20Ingalls%20Industries%29.md) · 合作 / 联合研发 [2026-08-06..至今]（rule_verified/verified）
 - → GrayMatter Robotics · 联合中标 HII HYPR 最高 \$900M 造船机器人绩效协议 [2026-08-06..至今]（decision1_verified/verified）
 - ← [Andy Lonsberry](../people/Andy%20Lonsberry.md) · 创立 · Co-Founder & CEO [2018-01-01..至今]（decision1_verified/verified）

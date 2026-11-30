@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Yuefan Wang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Yuefan) · 登记对象 `digest-publisher-0e331aeed9369ce29fe2c231` — • 论文第一作者，西湖大学博士生。 • 师从王东林，聚焦机器人全身遥控与基础小脑。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：王悦凡，[西湖大学](../labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md)（与浙江大学联合培养）机器智能实验室（MiLAB）博士生，师从王东林教授，本科毕业于哈尔滨工业大学。
+- 核心研究主业：聚焦人形机器人全身遥操作、基础运动小脑与深度强化学习，为通用动作专家 GAE（[arXiv:2609.34233](https://arxiv.org/abs/2609.34233)）第一作者。
+- 代表成果与入口：在 GAE 中整合超 10,000 小时 MoCap 与视频动作库、目标连杆比例 SMPL 重定向与 852M MoE 两阶段 Generator-Executor 架构，并借 RoPE 随机延迟偏置（最高 100 ms 前瞻）在 Unitree G1、Westlake O1 与 ENGINEAI PM01 上实现 1,300 km 跨城远程遥操作及灵巧手协同，论文详见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Yuefan)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,8 @@
 
 - GAE: General Action Expert for Real-Time Humanoid Teleoperation（Yuefan Wang et al. / arXiv）· [原站](https://arxiv.org/abs/2609.34233) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1QExSXvrnpQ0BcXJO5FSGMXHGM4Hpzcyb/view?usp=drivesdk) · 版本 `digest-material-d6a0b0605bb196aab7ec539afa9f83e1d49f5494027903fd0c96df1079431064@1`
   > Fig. 1: Real-time whole-body humanoid teleoperation with GAE. GAE enables humanoid robots to act as responsive physical avatars of human users across diverse motions, tasks, and hardware. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [西湖大学](../labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) · 任职 / 隶属 · Ph.D. student (MiLAB)（rule_verified/verified）

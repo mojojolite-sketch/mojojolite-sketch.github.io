@@ -100,4 +100,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - ← [Fei-Fei Li（李飞飞）](../people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) · 创立 · Co-Founder & CEO · Marble / Atlas（decision1_verified/verified）
-- ← [AMD](../companies/AMD.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（decision1_verified/verified）
+- ← [AMD](../companies/AMD.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）

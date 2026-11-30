@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Register（Bell Rock Capital Management）：[机构／作者主页](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) · 登记对象 `digest-publisher-3b4f9f70868dce302512167f`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构身份与监管主体：Bell Rock Capital Management LLP 是总部位于英国伦敦的受监管另类资产管理机构，英国公司注册处编号 OC355426（2010 年 6 月设立，原名 De Putron Fund Management / DPFM LLP，2012 年 5 月更名），受英国金融行为监管局（FCA，编号 582907）授权监管。
+- 核心策略与关联网络：该公司由金融家 Peter de Putron 创立，团队约 50 人，主要从事股票市场中性与并购套利等对冲基金策略；在同一关联网络内，其作为受监管资管与原创策略实体，与承担非持牌量化研发外包的 G-Research（Alastair LLP）形成合规职能分工。
+- 一手参考入口：[FCA 注册档案](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) · [UK Companies House (OC355426)](https://find-and-update.company-information.service.gov.uk/company/OC355426)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,9 @@
 
 - UK Companies House: G-RESEARCH LIMITED (09649367), ALASTAIR LLP (OC451515) & BELL ROCK CAPITAL MANAGEMENT LLP (OC355426)（Bell Rock Capital Management）· [原站](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control) · [本地原件](../../../../raw/d0f8fb2f9be843c51d40c6ce6c4cf91802312d78d155ac7102630c0780e0ec46) · 版本 `digest-material-d0f8fb2f9be843c51d40c6ce6c4cf91802312d78d155ac7102630c0780e0ec46@1`
   > = UK Companies House: G-RESEARCH LIMITED (09649367) = URL: https://find-and-update.company-information.service.gov.uk/company/09649367 G-RESEARCH LIMITED overview - Find and update company information - GOV.UK Cookies on Companies House services We use some essential cookies to make our services work. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Peter de Putron · 创立 · Founder [2010-06-04..至今]（rule_verified/verified）
+- → [G-Research](../companies/G-Research.md) · 合作 / 联合研发（rule_verified/verified）

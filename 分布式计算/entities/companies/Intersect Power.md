@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（Intersect Power）：[机构／作者主页](https://www.intersectpower.com/) · 登记对象 `digest-publisher-8665b49fa8b7be03ed101d42` — Intersect Power 官网主页（Alphabet 收购的清洁能源与数据中心开发平台）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 沿革与并购：2016 年由 Sheldon Kimber 创立，总部位于加州旧金山，原由 TPG Rise Climate 等控股。2024 年 12 月获 Google 等领投逾 \$8 亿并启动 \$200 亿园区合作；2025 年 12 月 Alphabet 宣布以 \$47.5 亿现金加承债收购其开发平台，2026 年 3 月交割（存量纯发电资产剥离给原股东）。
+- 核心业务：专注“电力先行”的多吉瓦风光储及燃气调峰与数据中心同址（Co-located）园区开发，含德州 Haskell County 等基地。
+- 供应链动作：交割后由 Sheldon Kimber 继续掌舵，2026 年 11 月向 Heron Power 预订 1.5 GW Heron Link 固态中压转换产能，2028 年起交付（[Intersect Power 官网](https://www.intersectpower.com/) · [Heron Link 公告](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
@@ -65,3 +72,10 @@
 
 - Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Slot Takeover & Form S-1/A Disclosures, xAI Three-Tier Gas Turbine Blitz (Doosan 12×380MW + FTAI 1GW + APR Energy) & Alphabet \$4.75B Intersect Power Buyout Dossier（Anthropic S-1/A · FT & Caterpillar 披露 / Doosan Enerbility / FTAI Aviation / Alphabet）· [原站](https://www.sec.gov/) · [本地原件](../../../../raw/bb0c3b133b4503b907e10eaff39b7d2a87ec26721a84f19ac96a05b54cf2e37e) · 版本 `digest-material-bb0c3b133b4503b907e10eaff39b7d2a87ec26721a84f19ac96a05b54cf2e37e@1`
   > Compiled: 2026-11-10 Target Article ID: 4fdab661dd1758f4227196e321f8ce3ec6167b60d3ef3b859438529849cf58d6 Title: 《Anthropic 为什么要亲自下场买发电机？》 Primary Sources Verified: 1. Anthropic, PBC Form S-1 & Amendment No. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- ← [Heron Power](../companies/Heron%20Power.md) · 供应 / 服务 [2026-11-12..至今]（rule_verified/verified）
+- ← Alphabet · 并购 / 接盘 · 开发平台及同址园区管线 [2026-03-10..至今]（rule_verified/verified）
+- ← Sheldon Kimber · 创立 · Founder & CEO [2016-01-01..至今]（rule_verified/verified）

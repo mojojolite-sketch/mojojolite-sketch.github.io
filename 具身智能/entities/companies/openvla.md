@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（openvla）：[账号主页](https://github.com/openvla) · 登记对象 `digest-publisher-ce65e769e02a144d1419ab1e` — 开源 7B VLA 权重与 OFT 微调仓
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与主体：GitHub 组织账号 openvla（[GitHub 主页](https://github.com/openvla)、[项目主页](https://openvla.github.io/)）并非独立公司，而是 OpenVLA 开源 VLA 项目的代码与权重发布入口（模型权重托管于 Hugging Face openvla）。
+- 研发团队：由 Stanford、UC Berkeley、MIT、丰田研究院（TRI）及 Google DeepMind 研究者联合发起（含 Moo Jin Kim、Karl Pertsch、Chelsea Finn、Sergey Levine、Dorsa Sadigh 等）。
+- 核心产出：代表工作为基于 OXE 97 万条轨迹微调 Prismatic-7B 的开源 7B VLA 模型（[arXiv:2406.09246](https://arxiv.org/abs/2406.09246)），以及采用并行解码、动作分块与连续 L1 回归头的 OpenVLA-OFT（[arXiv:2502.19645](https://arxiv.org/abs/2502.19645)），将 LIBERO 均分由 76.5% 升至 97.1%；无独立商业实体与融资（公开资料未披露）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

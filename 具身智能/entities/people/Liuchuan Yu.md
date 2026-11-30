@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Liuchuan Yu）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+L) · 登记对象 `digest-publisher-e8ec401c8ff8e03c0394cf20` — • 论文作者，聚焦异构设备低成本第一视角采集。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：Liuchuan "Luffy" Yu，乔治梅森大学（George Mason University）计算机科学博士（2026 年 7 月毕业，隶属 DCXR 研究组，导师 Lap-Fai Yu），2025 年 5 月至 8 月曾任字节跳动 PICO Lab 遥操作研究实习生。
+- 核心研究主业：聚焦 AI 与扩展现实（XR）交叉、人类动作增强、低成本第一视角（egocentric）数据采集与机器人遥操作，为异构设备统一采集框架 EgoKit（[arXiv:2605.16797](https://arxiv.org/abs/2605.16797)）第一作者。
+- 代表实证与入口：在 EgoKit 中利用约 151 美元消费级外设打通 Pico 4 Ultra、Apple Vision Pro、Project Aria、Meta Quest 3 及手机等 6 类设备的统一头腕多目采集与 OpenXR 26 关键点记录，实证 Pico 4 Ultra（1280×960 @ 89 fps）可低成本替代研究级 Project Aria；详情见 [EgoKit 项目主页](https://egokit.chuange.org/) 与 [arXiv 作者索引](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+L)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,9 @@
 
 - EgoKit: Towards Unified Low-Cost Egocentric Data Collection with Heterogeneous Devices（论文作者）· [原站](https://arxiv.org/abs/2605.16797) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1VMmLsUHRpkg-5S9VRYjVyLLs48NxubEP/view?usp=drivesdk) · 版本 `digest-material-f48ae57d9f085844bfce681aec7c375e7712e4652ccf5710e552891631fc1738@1`
   > to any supported host without custom hardware fabrication. EgoKit is available at https://egokit.chuange.org/. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → George Mason University · 任职 / 隶属 · Ph.D. graduate (DCXR Group)（曾任） [已离任/曾任]（rule_verified/verified）
+- → ByteDance PICO Lab · 任职 / 隶属 · Teleoperation Research Intern（曾任） [已离任/曾任]（rule_verified/verified）

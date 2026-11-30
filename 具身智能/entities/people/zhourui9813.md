@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - GitHub（zhourui9813）：[账号主页](https://github.com/zhourui9813) · 登记对象 `digest-publisher-3f43a7baf2868ef2b265d7c7` — DexRoam 策略训练仓库维护者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与核心履历：本条目对应香港科技大学（[HKUST](../labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md)）计算机与人工智能方向 2026 级博士生周睿（[Rui Zhou](Rui%20Zhou.md)）的 GitHub 开发者账号（[github.com/zhourui9813](https://github.com/zhourui9813)），博士导师为 [Sirui Han](Sirui%20Han.md) 与郭毅可教授；本科毕业于武汉大学电子信息工程专业（2022–2026），曾任清华大学 EVAR Lab、北京大学 HMI Lab 及北京智源研究院（[BAAI](../labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md)）科研实习生。
+- 核心研究与开源主业：聚焦移动双臂灵巧操作与人类第一视角全身示范迁移，共同第一作者发表 CoRL 2026 论文 DexRoam（[arXiv:2609.35761](https://arxiv.org/abs/2609.35761)）并维护运动捕捉对齐与 VLA 训练代码库，实证无追踪器头显人类示范可将星尘智能 Astribot + XHand 真机数据需求减半（[DexRoam 项目主页](https://dexroam.github.io/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

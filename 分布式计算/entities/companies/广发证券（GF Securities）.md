@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（广发证券（GF Securities））：[机构／作者主页](https://www.gfgroup.com.hk/) · 登记对象 `digest-publisher-b5b2c8fc7e8fc596ecdb9593` — 广发证券香港机构主页
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况：1991 年 9 月在广州设立的中国首批综合类券商，总部位于广州，深交所与港交所两地上市（000776.SZ / 01776.HK）；广发控股（香港）为其全资境外业务平台。
+- 科技研究布局：广发证券（香港）深耕港美台半导体、存储及 AI 硬件供应链研究，由前海通国际分析师蒲得宇（Jeff Pu，2025 年 1 月加入）任海外科技与通信研究主管。
+- 近期代表判断：2026 年 11 月在黄仁勋辞任 CEO 后将英伟达评级下调至持有（目标价由 \$235 降至 \$188）并测算 SpaceX 2028 年机柜部署；随后采纳 TrendForce 口径下调 2027 年 DRAM 涨幅预期并预测 2028 年均价基准跌半（[广发证券香港](https://www.gfgroup.com.hk/) · [广发官网](https://www.gf.com.cn/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -29,3 +36,8 @@
 
 - GF SECURITIES Lowers Forecast for DRAM Price Increases Next Year, but Remains Bullish on the Three Major Manufacturers（广发证券（GF Securities · Jeff Pu 蒲得宇，经智通/Longbridge 英文全文纪要））· [原站](https://longbridge.com/en/news/306912924) · [本地原件](../../../../raw/56d7f3c068815f27cb8df894c54a560537f0fa2fa8c965a582cbed15f75bd435) · 版本 `digest-material-56d7f3c068815f27cb8df894c54a560537f0fa2fa8c965a582cbed15f75bd435@1`
   > - GF Securities (Hong Kong) lowered its 2027 quarterly DRAM contract price QoQ growth forecasts from 10%/7%/5%/3% to 6%/3%/0%/0% due to weaker-than-expected demand from Chinese cloud service providers and consumer electronics. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Jeff Pu 蒲得宇](../people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) · 任职 / 隶属 · Head of Overseas Technology and Communication Research (GF Securities Hong Kong)（rule_verified/verified）

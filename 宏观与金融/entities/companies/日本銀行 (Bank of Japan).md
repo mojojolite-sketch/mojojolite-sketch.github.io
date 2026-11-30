@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Central Bank Official Site（日本銀行 (Bank of Japan)）：[机构／作者主页](https://www.boj.or.jp/) · 登记对象 `digest-publisher-9b9f2fe82c9a06dbb2312516`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况与领导层：日本銀行（Bank of Japan，简称 BOJ）依《日本银行法》设立，于 1882 年 10 月开业，本店位于东京都中央区日本桥，是日本唯一的中央银行，现行第 32 任总裁为经济学者植田和男，法定使命为维护物价稳定与金融体系稳定。
+- 宏观审慎职能与报告体系：除货币政策利率决议外，日本银行金融机构局每半年（4 月与 10 月）发布权威《金融系统报告》（Financial System Report, FSR），汇总监测 10 家大型行、95 家地方行及 247 家信用金库的资本充足率、利率久期估值风险、浮动房贷重定价压力及日资银行对海外非银金融机构（NBFI）跨境敞口。
+- 官方入口：[日本银行官网](https://www.boj.or.jp/) · [金融系统报告 (2026年10月号) 英文全本 PDF](https://www.boj.or.jp/en/research/brp/fsr/data/fsr261023a.pdf)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +37,8 @@
 
 - Financial System Report (October 2026) — Full Text（日本銀行 (Bank of Japan)）· [原站](https://www.boj.or.jp/en/research/brp/fsr/data/fsr261023a.pdf) · [本地原件](../../../../raw/e0054c8c79dc0aef488edb21c07dded5db6e47178ea8d3bafbac82c29e472b7a) · 版本 `digest-material-e0054c8c79dc0aef488edb21c07dded5db6e47178ea8d3bafbac82c29e472b7a@1`
   > Not to be released until 3:00 p.m. Japan Standard Time on Friday, October 23, 2026. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 植田和男 · 任职 / 隶属 · Governor（rule_verified/verified）

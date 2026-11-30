@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - YouTube（VideoDB YouTube）：[账号主页](https://www.youtube.com/@video_db) · 登记对象 `digest-publisher-df6a55175c24842ba5505a28` — VideoDB 官方演示与技术发布视频频道。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与母体背景：该条目为 AI 原生视频基础设施公司 VideoDB 的官方 YouTube 技术演示频道（[YouTube 主页](https://www.youtube.com/@video_db) · [公司官网](https://videodb.io/)）。母公司 VideoDB 约于 2023 年由创始人兼 CEO Ashutosh Trivedi 创立，总部位于美国加州旧金山，并在印度班加罗尔设有核心工程团队。
+- 核心业务与具身应用：VideoDB 构建面向 AI 智能体与开发者的可检索、可编程视频数据库（含开源 SDK、StreamRAG 与 Director）；在具身智能领域推出浏览器端机器人数据集检视工具 RoboPeek，并发布 LeRobot v3、RLDS 与 MCAP 存储格式的实操拆解（[技术博客](https://videodb.io/blog/understanding-robotics-datasets)）。
+- 融资背景：母公司获 Mango Capital、Strange Ventures、Village Global 与 OVO Fund 等早期风投支持，具体融资金额公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

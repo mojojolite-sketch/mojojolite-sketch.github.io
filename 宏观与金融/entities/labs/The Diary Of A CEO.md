@@ -31,3 +31,9 @@
 
 - Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman (The Diary Of A CEO, 2026-11-23)（The Diary Of A CEO）· [原站](https://www.youtube.com/watch?v=GegpGb8a6Pw) · [本地原件](../../../../raw/bcfb5297a8a561ffd2ec69c0babac80ff7f81bae2eb7d69da1ed5a6466e9204b) · 版本 `digest-material-bcfb5297a8a561ffd2ec69c0babac80ff7f81bae2eb7d69da1ed5a6466e9204b@1`
   > When evaluating any investment or industry, map the incentive structure before assessing quality. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Steven Bartlett · 创立 · Founder & Host（rule_verified/verified）
+- → FlightStory Studio · 任职 / 隶属 · Flagship podcast produced by FlightStory Studio（rule_verified/verified）

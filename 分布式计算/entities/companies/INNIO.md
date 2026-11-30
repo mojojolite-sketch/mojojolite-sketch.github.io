@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（INNIO）：[机构／作者主页](https://www.innio.com/) · 登记对象 `digest-publisher-e89b13c393f06b335a7fe966` — • 颜巴赫与瓦克夏燃气内燃机母公司（Nasdaq: INIO）。 • 数据中心微电网推动在手订单达80亿美元、排产至2031年。 • 上市后股价破发，业绩会聚焦在手订单客户质量与违约率。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 历史沿革与资本结构：总部位于奥地利延巴赫（Jenbach）的分布式发电与燃气发动机系统集团（Nasdaq: INIO），现任总裁兼 CEO 为 Olaf Berlien（前欧司朗 CEO）。2018 年由私募股权机构 Advent International 从通用电气（GE）收购分拆（后引入 ADIA 共同投资），2026 年 6 月在纳斯达克上市（每股 \$27 发行 9,000 万股，募资约 \$24.3 亿）。
+- 核心产品矩阵：旗下运营 Jenbacher（颜巴赫）与 Waukesha（瓦克夏）两大燃气往复式内燃机品牌，提供高电效率、支持掺氢运行的模块化热电联产及微电网发电装备。
+- 算力基建业务与风险焦点：受数据中心表后供电需求驱动，公司在手订单达 \$80 亿并排产至 2031 年（含单一数据中心客户 1.72 GW 订单及与 Aggreko 合作）；但上市后股价破发，资本市场高度关注其远期订单履约质量与客户违约敞口（[INNIO 官网](https://www.innio.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》
@@ -35,3 +42,9 @@
 
 - ING Groep \$500M Data Center Loan Portfolio BWIC, Project Jupiter Force Majeure & SoftBank Turbine Default Dossier（Reuters / Bloomberg / Oracle / Bloom Energy / SB Energy / INNIO Primary Source Compilation）· [原站](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) · [本地原件](../../../../raw/dd8178df02028c602cc83a76b8de641b1bf4e0c5ea06ff7908d06e900b32c8f6) · 版本 `digest-material-dd8178df02028c602cc83a76b8de641b1bf4e0c5ea06ff7908d06e900b32c8f6@1`
   > 1. Transaction Structure & BWIC Parameters: Dutch banking group ING Groep N.V. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Olaf Berlien · 任职 / 隶属 · President & CEO（rule_verified/verified）
+- ← Advent International · 并购 / 接盘 [2018-01-01..至今]（rule_verified/verified）

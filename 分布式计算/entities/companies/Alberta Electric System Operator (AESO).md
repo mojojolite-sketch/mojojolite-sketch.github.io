@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Alberta Electric System Operator (AESO)）：[机构／作者主页](https://www.aeso.ca/) · 登记对象 `digest-publisher-4f877a117ae94123f0231217` — 负责阿省电网实时调度、警报发布与大负荷并网队列管理
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构性质与历史：依据阿尔伯塔省《电力公用事业法》（Electric Utilities Act）于 2003 年 6 月 1 日设立的非营利法定机构（Independent System Operator），总部位于加拿大卡尔加里，法定禁止持有任何发电、输电或配电资产股权。
+- 核心职能与行业角色：统筹阿尔伯塔省互联电力系统（AIES）实时安全调度、无歧视电网准入、大负荷并网队列管理及批发电力市场运营，负责在极寒或供应吃紧时发布电网警报（如 EEA 3 级轮流停电预警）。
+- 算力基建关联与信源：在北美 AI 数据中心扩张中负责审批阿省大型算力负荷接入配额（如 Greenlight 1,864 MW 电厂及邻近 Meta Sturgeon County 园区 P2936 负荷），是评估当地并网排队与 BTM 表后供电经济性的制度基准（[AESO 官网](https://www.aeso.ca/) · [2024 电网警报公告](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Kathi Wilhelm）：[账号主页](https://x.com/Kathi_Wilhelm) · 登记对象 `digest-publisher-5da4dc3c87dfd8bbf49d7756` — Creandum 合伙人，执笔 Machenta \$40M 种子轮投资文章
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 职业职务与履历：Kathi Wilhelm（本名 Katharina Wilhelm）现任欧洲早期风险投资机构 Creandum 合伙人（Partner），常驻德国柏林办公室；加入 Creandum 前，曾任 Index Ventures 投资人（主导工业 AI 公司 EthonAI A 轮融资）、Cherry Ventures 早期投资人及波士顿咨询（BCG）战略顾问。
+- 投资主业与代表案例：专注欧美 B2B 人工智能应用、物理 AI（Physical AI）、工业自动化制造与 AI for Science 领域投资；2026 年 10 月代表 Creandum 联合 Union Square Ventures（USV）领投英国伦敦纯仿真具身学习公司 Machenta 的 \$4,000 万种子轮融资，并执笔官方投资手记 [Backing Machenta](https://creandum.com/stories/backing-machenta/)（X 账号 [@Kathi\_Wilhelm](https://x.com/Kathi_Wilhelm)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -60,3 +66,8 @@
 
 - Backing Machenta: the era of Instant Robot Learning（Creandum）· [原站](https://creandum.com/stories/backing-machenta/) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/11yFF-t1QBeLzapsYKNE3SSzxIilxbvVB/view?usp=drivesdk) · 版本 `digest-material-4c0f11c1c2453ab272964732b066d516d7d2940c7974fee0461fb998e5ac226f@2`
   > We never expected Creandum caps to become a diligence tool. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → [Creandum](../funds/Creandum.md) · 任职 / 隶属 · Partner（rule_verified/verified）

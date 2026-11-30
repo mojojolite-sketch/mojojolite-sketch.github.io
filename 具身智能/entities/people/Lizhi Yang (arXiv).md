@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Lizhi Yang (arXiv)）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Lizhi) · 登记对象 `digest-publisher-c484896ffbd71f5e659e5f42` — 学术署名索引入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与本体：本条目为加州理工学院（Caltech）机械工程系在读博士候选人 [Lizhi Yang](Lizhi%20Yang.md)（GitHub 账号 [lzyang2000](https://github.com/lzyang2000)）的 [arXiv 作者署名索引](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Lizhi)，与站内主档案对应同一真实个人主体。
+- 所属机构与研究主业：隶属 Caltech AMBER Lab（导师 Aaron D. Ames 教授），主要研究方向为机器人学习、跨形态人形全身动作追踪、移动操作（loco-manipulation）与安全控制。
+- 代表成果与入口：以第一作者联合 Caltech 与 Georgia Tech 推出 MorphMimic（[官方项目页](https://lzyang2000.github.io/morphmimic/)），通过 29 关节语义槽、125 维物理形态描述符、FiLM 调制与 32 维潜空间对齐，让 [宇树科技](../companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) Unitree G1、智元 AgiBot X2 Ultra 与加速进化 Booster T2 共用单个可微世界模型与统一策略，并在真实 G1 上完成行走、舞蹈与 PICO 遥操作部署。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -31,3 +38,8 @@
 
 - MorphMimic: One World, One Policy（MorphMimic authors）· [原站](https://lzyang2000.github.io/morphmimic/) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1Fj0uV_IhyWbBR0lsG14cr7bd5dLLyCK6/view?usp=drivesdk) · 版本 `digest-material-b4259b6c9f569a477a65775b9fc264351ec3eb45212d13ec9eb391274f790467@2`
   > Abstract—As more humanoid platforms become available, training a separate whole-body motion tracker for each robot becomes costly. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → California Institute of Technology (Caltech) · 任职 / 隶属 · Ph.D. candidate (AMBER Lab)（rule_verified/verified）

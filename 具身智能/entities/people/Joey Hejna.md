@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - 个人学术主页（Joey Hejna）：[机构／作者主页](https://jhejna.github.io/) · 登记对象 `digest-publisher-f2945a462a53f668b37cf3e7` — • 斯坦福大学ILIAD实验室博士研究员（导师Dorsa Sadigh）。 • Re-Mix第一作者、Octo核心贡献者，专注于大规模机器人模仿学习数据配比优化与偏好强化学习（CPL）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与所属实验室：Joey Hejna（个人主页 [joeyhejna.com](https://joeyhejna.com/) / [jhejna.github.io](https://jhejna.github.io/)）为斯坦福大学（Stanford University）计算机科学系博士研究员，隶属 Dorsa Sadigh 教授领导的 [ILIAD 实验室](https://iliad.stanford.edu/)。
+- 研究主业与代表作：专注大规模机器人模仿学习的数据混合配比优化、偏好强化学习（CPL）及通用操作策略预训练；为 CoRL 2024 论文 [Re-Mix (arXiv:2408.14037)](https://arxiv.org/abs/2408.14037) 第一作者（用 Group DRO 重调 OXE/Bridge 数据域权重将真机操作成功率提升 38 至 40 个百分点），同时是开源通用策略 Octo（arXiv:2405.12213）核心贡献者。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《不靠堆砌数据，让机器人看懂真实物理世界 | 招商局狮子山人工智能实验室发布「…》
@@ -40,3 +46,8 @@
 
 - Re-Mix: Optimizing Data Mixtures for Large Scale Imitation Learning (with Cross-Referenced OXE Mixture Ablations from Octo & OpenVLA)（Joey Hejna, Chethan Bhateja, Yichen Jiang, Karl Pertsch, Dorsa Sadigh / Stanford University (ILIAD Lab) & UC Berkeley）· [原站](https://arxiv.org/abs/2408.14037) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/14GawASFIdDJO5efpQI3AvtCos6Msa9ac/view?usp=drivesdk) · 版本 `digest-material-d314cf998f457681794e647127516bd4f6a8822b42495ea32b8e53a99af9c107@1`
   > Cross-Referenced Primary Robotics & VLM Data Mixture Papers in Workbench: 1. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Stanford ILIAD Lab (Dorsa Sadigh)](../labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) · 任职 / 隶属 · PhD Researcher（rule_verified/verified）

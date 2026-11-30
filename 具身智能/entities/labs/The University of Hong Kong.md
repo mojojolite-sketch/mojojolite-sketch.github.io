@@ -36,6 +36,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Kunyang Lin](../people/Kunyang%20Lin.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
 - ← Xianzhe Fan · 任职 / 隶属（rule_verified/verified）
 - ← [NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md) · 合作 / 联合研发（rule_verified/verified）
 - ← Hengshuang Zhao · 任职 / 隶属（rule_verified/verified）

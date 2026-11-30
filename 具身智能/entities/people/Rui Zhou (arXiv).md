@@ -48,6 +48,6 @@
 ## 4. 关联实体网络（Verified Entity Ontology）
 
 - → Shanghang Zhang · 师承（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Beijing Academy of Artificial Intelligence (BAAI)](../labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Hong Kong University of Science and Technology (HKUST)](../labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属（rule_verified/verified）
+- → [Beijing Academy of Artificial Intelligence (BAAI)](../labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Hong Kong University of Science and Technology (HKUST)](../labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
 - → [Sirui Han](../people/Sirui%20Han.md) · 师承（rule_verified/verified）

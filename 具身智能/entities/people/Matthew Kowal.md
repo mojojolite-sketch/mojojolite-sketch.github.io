@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 学者个人主页（Matthew Kowal）：[机构／作者主页](https://mkowal2.github.io/) · 登记对象 `digest-publisher-65fd685e595bd7c4314ce5d6` — Goodfire AI研究科学家，专注视频理解、具身VLA策略内部表征几何与概念干预，arXiv:2610.20840共同资深作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：[Goodfire AI](../companies/Goodfire%20AI.md) 研究员；博士毕业于约克大学（导师 Kosta Derpanis），曾任 TRI 与 Ubisoft La Forge 实习生，此前任职于 FAR.AI。
+- 核心研究主业：聚焦视频与多模态模型机械可解释性、稀疏字典学习（SAE）、具身 VLA 内部表征几何及对齐监控。
+- 代表成果与入口：共同资深作者发表 VLA 神经几何研究（[arXiv:2610.20840](https://arxiv.org/abs/2610.20840)）及面向机器人模型引导的多维块稀疏特征研究（arXiv:2610.20767），揭示单向引导的信念补偿陷阱；详见 [个人主页](https://mkowal2.github.io/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
@@ -39,3 +46,10 @@
 
 - A Phenomenology of Neural Geometry in Vision-Language-Action Models (arXiv:2610.20840)（Goodfire AI · Harvard University · Stanford University · UC Santa Barbara (arXiv:2610.20840)）· [原站](https://arxiv.org/abs/2610.20840) · [本地原件](../../../../raw/c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52) · 版本 `digest-material-c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52@1`
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → York University · 任职 / 隶属 · Ph.D. graduate（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Goodfire AI](../companies/Goodfire%20AI.md) · 任职 / 隶属 · Member of Technical Staff（rule_verified/verified）
+- → FAR.AI · 任职 / 隶属 · Member of Technical Staff（曾任） [已离任/曾任]（rule_verified/verified）

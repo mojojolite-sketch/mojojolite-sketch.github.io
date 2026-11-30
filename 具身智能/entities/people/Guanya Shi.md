@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Guanya Shi）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Guanya) · 登记对象 `digest-publisher-2ec0e788e27948e4e53b54aa` — CMU 机器人研究所（RI）助理教授、Amazon FAR 研究者；面向极端动态与非线性系统的安全强化学习、敏捷控制与全身运控专家。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术身份与履历：Guanya Shi（个人主页 [gshi.me](https://gshi.me/)）现任卡内基梅隆大学（CMU）机器人研究所（Robotics Institute）助理教授兼 LeCAR Lab（Learning and Control for Agile Robotics）主任，同时担任亚马逊前沿人工智能与机器人团队（Amazon FAR）Amazon Scholar。2022 年获加州理工学院（Caltech）博士学位（导师 Soon-Jo Chung 与 Yisong Yue），曾获 Simoudis Discovery Prize 等奖项。
+- 研究方向与代表作：专注机器学习与控制论交叉领域的敏捷控制、安全强化学习、物理仿真（如 Genesis）及人形机器人全身动态运控；主导 Neural-Fly 等代表工作，并作为合作作者参与 CoRL 2026 Oral 论文 [FPO++ (arXiv:2602.02481)](https://arxiv.org/abs/2602.02481)，推动无似然流匹配策略的在线强化学习闭环。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
@@ -27,3 +33,9 @@
 
 - Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid & Manipulation Policies (CoRL 2026 Oral · arXiv:2602.02481)（CoRL 2026 Oral (Amazon FAR / UC Berkeley / Stanford / CMU)）· [原站](https://arxiv.org/abs/2602.02481) · [本地原件](../../../../raw/011ae5ad5185ffad30357a307fe8d3ecd7700d214e23442b61e8de11617d7ca7) · 版本 `digest-material-011ae5ad5185ffad30357a307fe8d3ecd7700d214e23442b61e8de11617d7ca7@1`
   > 【信源巡检核心摘要】 CoRL 2026 Oral 报告（Amazon FAR 联合 UC Berkeley、Stanford、CMU、HKU，项目与代码公开于 https://github.com/BrentYi/fpo）。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 任职 / 隶属 · Assistant Professor（rule_verified/verified）
+- → Amazon FAR · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）

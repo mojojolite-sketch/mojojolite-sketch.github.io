@@ -46,3 +46,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - ← [Weirui Ye（叶葳蕤）](../people/Weirui%20Ye%EF%BC%88%E5%8F%B6%E8%91%B3%E8%95%A4%EF%BC%89.md) · 任职 / 隶属 · Core Researcher · EfficientZero（decision1_verified/verified）
+- ← [Haixu Wu（吴海旭）](../people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) · 创立 · Founder, Chairman & CEO · Transolver / GeoPT [2026-07-01..至今]（rule_verified/verified）

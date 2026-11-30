@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Alberta Market Surveillance Administrator (MSA)）：[机构／作者主页](https://www.albertamsa.ca/) · 登记对象 `digest-publisher-dbb3ee4349e0c9faa2516f6a` — 阿省电力与天然气市场独立监管机构
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构性质与法定授权：总部位于加拿大阿尔伯塔省卡尔加里的独立公共监管与执法机构，依据《阿尔伯塔省公用事业委员会法》（AUCA）第 39 条及《电力公用事业法》《天然气公用事业法》设立。
+- 核心职能与权限：持续监测阿省批发电力及零售电/气市场运行秩序，依法拥有调查与调取文件权限；针对市场操纵或违反 ISO 规则、可靠性标准的行为，向阿尔伯塔公用事业委员会（AUC）提起执法程序并寻求行政处罚或利润追缴。
+- 算力基建关联与信源：其发布的 2024 年 1 月 13 日极寒高负荷及 4 月 5 日电网事件审查报告，定量记录了极寒集输冻堵与机组跳闸对电网备用的冲击，为评估阿省 AIDC 双燃料冷启冗余提供一手实证（[MSA 官网](https://www.albertamsa.ca/) · [2024 电网事件报告 PDF](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

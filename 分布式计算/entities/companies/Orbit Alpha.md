@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Website（Orbit Alpha）：[机构／作者主页](https://www.orbitalpha.cloud/) · 登记对象 `digest-publisher-4277496f3387f32b48b2d4aa` — 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 平台定位与运营主体：面向公开上市商业航天与太空基础设施企业（如 Rocket Lab、AST SpaceMobile 等）的独立财务追踪与数据聚合平台，其具体公司实体、创立时间及运营团队成员信息公开资料未披露。
+- 核心服务与代表产出：直接同步 SEC EDGAR 文件库并结构化整理航天上市公司 Form 8-K 重大事项公告、季度财报核心表、订单积压（Backlog）及国防融资新闻（如汇总 Rocket Lab 2026Q3 营收 \$267.8M 与积压订单 \$3.57B，以及五角大楼战略资本办公室 \$150M 有条件贷款承诺详情）。
+- 研究引用角色：在航天公司官网或商业通稿站触发反爬拦截时，作为辅助核验 SEC 8-K 财务口径与政府合约细节的二次索引入口（[Orbit Alpha 官网](https://www.orbitalpha.cloud/) · [RKLB 26Q3 财报汇总](https://www.orbitalpha.cloud/results/rklb-q3-2026)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

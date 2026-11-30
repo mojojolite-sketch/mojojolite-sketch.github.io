@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Company IR（Ouster IR）：[机构／作者主页](https://investors.ouster.com/) · 登记对象 `digest-publisher-2b6c531d1b8e572c41c75ef2` — Ouster IR 官方入口
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道穿透与母体背景：该条目为美国数字激光雷达上市公司 Ouster, Inc.（Nasdaq: OUST）的官方投资者关系入口（[IR 主页](https://investors.ouster.com/)）。Ouster 由 Angus Pacala（CEO）与 Mark Frichtl（CTO）于 2015 年创立，总部位于美国加州旧金山，2023 年 2 月与 Velodyne Lidar 完成对等合并。
+- 产品与并购整合：主营数字激光雷达（OS0/OS1/OS2/REV7/REV8）与空间感知软件（Gemini、BlueCity）；2026 年 2 月 4 日以约 \$35M 现金加 180 万股普通股收购法国 3D 视觉公司 Stereolabs SAS，并在 2026 年 10 月联合推出支持 8 路 GMSL2 同步与 Jetson 算力的 ZED Box 2 系列（[新闻稿](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision)）。
+- 财务表现：2026 年 Q3 单季营收达 \$59.33M（同比增长 50%），Non-GAAP 毛利率 47%，单季出货超 27,000 台套。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

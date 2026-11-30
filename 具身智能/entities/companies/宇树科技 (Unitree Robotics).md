@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（宇树科技 (Unitree Robotics)）：[机构／作者主页](https://www.unitree.com/) · 登记对象 `digest-publisher-c24b1ef57c371b95a49571f0` — A 股科创板股票代码 688836.SH。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与上市地位：宇树科技股份有限公司（Unitree Robotics，官网 [unitree.com](https://www.unitree.com/)）于 2016 年 8 月在浙江省杭州市成立，总部位于杭州高新区（滨江），于 2026 年 8 月 19 日在上海证券交易所科创板挂牌上市（股票代码 688836.SH）。
+- 核心团队：由王兴兴创立并担任核心负责人，早期从四足机器人 XDog 起步，实现电机、减速器、控制器及整机全栈自研。
+- 主营产品与财务披露：研发并量产四足机器人（Laikago、A1、Go2、B2 等）、双足人形机器人（H1、G1）及 22 主动自由度五指灵巧手 [Dex5-S / Dex5-S Pro](https://www.unitree.com/dex5-s)（标准版单手定价 39,900 元）。据上交所 [IPO 审核意见落实函回复](https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002178_20260525_V4H0.pdf)，公司 2025 年营收 16.99 亿元（毛利率 60.44%），2026 年 Q1 营收 4.23 亿元、扣非净利润 4,025.36 万元。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -63,3 +70,8 @@
 
 - alexzh3/OpenHumanoid — OpenHumanoid provides voice-controlled locomotion for a Unitree G1 humanoid robot. Won 2nd place at ETH Robotics Club hackathon.（Alex Zheng (@AIex\_3) · GitHub）· [原站](https://github.com/alexzh3/OpenHumanoid) · [本地原件](../../../../raw/78300bed77582f4a74738bec66d65856686863ff8e59201a3a5ea8077b0175b4) · 版本 `digest-material-78300bed77582f4a74738bec66d65856686863ff8e59201a3a5ea8077b0175b4@1`
   > Open-source agentic AI framework for voice-controlled humanoid robots. Currently running voice-driven locomotion on the Unitree G1 via OpenClaw and GR00T Whole-Body Control. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 王兴兴 · 创立 · Founder（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人官网（Paul Stamets）：[机构／作者主页](https://paulstamets.com/) · 登记对象 `digest-publisher-bc3d578025c17085a131e267` — 关联 Fungi Perfecti, LLC（https://fungi.com/）与 Host Defense 商业线
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 个人身份与商业布局：Paul Stamets 是常驻美国华盛顿州奥林匹亚的应用真菌学家、科普作者与真菌生物技术创业者。其于 1980 年创立家族企业 Fungi Perfecti, LLC（专研真菌培育、真菌修复及旗下功能性菌菇膳食补充剂品牌 Host Defense Mushrooms），并联合创立公益药物研发公司 MycoMedica Life Sciences, PBC（曾任创始人兼早期 CEO、董事），推动裸盖菇素、猴头菇与烟酸联用（Stamets Stack）管线研发。
+- 学术合作与利益边界：其长期与 UC San Diego、明尼苏达大学等机构合作发表菌丝体免疫调节与新冠疫苗佐剂（如 BMC Immunology 2026 FoTv RCT）及微剂量观察研究（Sci Rep 2022），评估其功效主张时须同步审视与 Fungi Perfecti / MycoMedica 的商业利益关联。
+- 一手入口：[个人官网](https://paulstamets.com/) · [Fungi Perfecti 官网](https://fungi.com/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +37,9 @@
 
 - Polypore mushroom mycelia as an adjunct to COVID-19 vaccination: a randomized clinical trial (Saxe et al., BMC Immunology 2026)（BMC Immunology (UC San Diego / Fungi Perfecti)）· [原站](https://bmcimmunol.biomedcentral.com/articles/10.1186/s12865-026-00809-9) · [本地原件](../../../../raw/6fb1f7cbb78bc5eaab92ed34fe420e372accf6a2d4341d487633198a46e38111) · 版本 `digest-material-6fb1f7cbb78bc5eaab92ed34fe420e372accf6a2d4341d487633198a46e38111@1`
   > Polypore mushroom mycelia as an adjunct to COVID-19 vaccination: a randomized clinical trial | BMC Immunology | Springer Nature Link Skip to main content Advertisement BMC journals have moved to Springer Nature Link. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → MycoMedica Life Sciences, PBC · 创立 · Co-founder & Board Member (former CEO)（rule_verified/verified）
+- → Fungi Perfecti · 创立 · Founder & Owner（rule_verified/verified）

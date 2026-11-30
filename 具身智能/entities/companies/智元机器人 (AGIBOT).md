@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（智元机器人 (AGIBOT)）：[机构／作者主页](https://www.agibot.com/) · 登记对象 `digest-publisher-32bd315d6044ecb67752c262` — 2026 H1 全球人形/具身出货量领先厂商。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与创始团队：智元机器人（AGIBOT，官网 [agibot.com](https://www.agibot.com/)）成立于 2023 年 2 月，总部位于上海；由前华为公司副总裁、计算产品线总裁邓泰华担任创始人、董事长兼 CEO，前华为「天才少年」彭志辉（稚晖君）担任联合创始人、总裁兼 CTO。
+- 融资与股东：成立后获高瓴资本、红杉中国、腾讯、比亚迪、京东等机构与产业方投资（完整最新估值及分轮金额以工商与公告为准，部分条款公开资料未披露）。
+- 主营产品与出货进展：坚持「本体 + 具身大模型」全栈路线，产品线涵盖远征（A1/A2）双足通用人形、灵犀（X 系列）多形态科研交互机、精灵（Genie 系列）工业作业机等。据公司援引 Counterpoint 报告发布（[官网新闻稿](https://www.agibot.com/news/newsroom/agibot-ranks-no-1-in-global-humanoid-rob-89)），2026 年上半年智元人形机器人出货约 9,700 台（全球份额超 43%，位居第一），2026 年 9 月累计下线突破 2 万台。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,10 @@
 
 - AGIBOT Ranks No.1 in Global Humanoid Robot Shipments in H1 2026, According to Counterpoint Research（智元机器人（AGIBOT））· [原站](https://www.agibot.com/news/newsroom/agibot-ranks-no-1-in-global-humanoid-rob-89) · [本地原件](../../../../raw/8739dd6aa95c32ce1e823be7e3ca99c3785e5341e09cb9c34ee2730e740fb105) · 版本 `digest-material-8739dd6aa95c32ce1e823be7e3ca99c3785e5341e09cb9c34ee2730e740fb105@1`
   > AGIBOT ranked first globally in humanoid robot shipments in the first half of 2026, shipping approximately 9,700 units and accounting for more than 43% of global shipments, according to Counterpoint Research. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 邓泰华 · 创立 · Founder, Chairman & CEO（rule_verified/verified）
+- ← 姚卯青 · 任职 / 隶属 · Partner & SVP（rule_verified/verified）
+- ← 彭志辉 · 创立 · Co-founder, President & CTO（rule_verified/verified）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Slava G. Turyshev）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) · 登记对象 `digest-publisher-1f2af2e0b93e5af6d2dfb2f8` — NASA Jet Propulsion Laboratory (JPL) / Caltech 研究员，长期研究航天器系统工程与轨道数据中心可行性。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与研究专长：美国国家航空航天局喷气推进实验室（NASA JPL / 加州理工学院 Caltech）资深研究员与物理学家，担任 JPL Table Mountain 天文台先进月球激光测距设施项目科学家。研究横跨理论与实验广义相对论、航天器精密导航、激光测距 metrology 及太阳引力透镜（SGL，NASA NIAC 首席研究员）深空成像任务设计。
+- 轨道算力研究代表成果：2026 年 4 月发表独立系统工程论文 arXiv:2604.27197，将光伏发电、地影储能电池、300 K 辐射排热、空地带宽与硬件寿命纳入全闭合质量模型，测算 1 MW 节点整星部署质量达 34–59 kg/kW，指出在当前发射成本下轨道通用算力难以与地面竞争，近期商业切口在于太空原生数据预处理（[arXiv:2604.27197](https://arxiv.org/abs/2604.27197) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +36,9 @@
 
 - Orbital Data Centers: Spacecraft Constraints and Economic Viability (arXiv:2604.27197)（arXiv (Slava G. Turyshev / JPL, Caltech)）· [原站](https://arxiv.org/abs/2604.27197) · [本地原件](../../../../raw/291f3cacd08f894ad3f492db60ab67a4f6d41775b2daa4fc53be9842e199ff55) · 版本 `digest-material-291f3cacd08f894ad3f492db60ab67a4f6d41775b2daa4fc53be9842e199ff55@1`
   > Title: Orbital Data Centers: Spacecraft Constraints and Economic Viability Identifier: arXiv:2604.27197 \[physics.gen-ph\] URL: https://arxiv.org/abs/2604.27197 Submitted / Announced: 2026-04-29 (manuscript dated 2026-05-01) Author: Slava G. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → NASA Jet Propulsion Laboratory · 任职 / 隶属 · Research Scientist（rule_verified/verified）
+- → Caltech · 任职 / 隶属 · Research Scientist (JPL/Caltech)（rule_verified/verified）

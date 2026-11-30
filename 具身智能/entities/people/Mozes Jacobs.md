@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv作者检索（Mozes Jacobs）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Jacobs%2C+Mozes) · 登记对象 `digest-publisher-60fb286b27b54fcb7d54c49e` — 哈佛大学（Harvard University）与Goodfire AI研究者，《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（arXiv:2610.20840）与《Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models》（arXiv:2610.20767）共同第一作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：哈佛大学 SEAS 及 [Harvard Kempner Institute](../labs/Harvard%20Kempner%20Institute.md) 计算机科学博士候选人（导师 Demba Ba 教授，Kempner 研究生会士），曾任 [Goodfire AI](../companies/Goodfire%20AI.md) 研究员（Research Fellow）。
+- 核心研究主业：聚焦神经表征现象学、机械可解释性及视觉—语言—动作（VLA）基础模型的内部几何测绘与安全对齐。
+- 代表成果与入口：共同第一作者发表 VLA 神经几何研究（[arXiv:2610.20840](https://arxiv.org/abs/2610.20840)）与多维块稀疏特征引导研究（arXiv:2610.20767），构建 VLA 内部七类概念的多维流形分类体系，详见 [arXiv 作者检索](https://arxiv.org/search/cs?searchtype=author&query=Jacobs%2C+Mozes)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
@@ -39,3 +46,9 @@
 
 - A Phenomenology of Neural Geometry in Vision-Language-Action Models (arXiv:2610.20840)（Goodfire AI · Harvard University · Stanford University · UC Santa Barbara (arXiv:2610.20840)）· [原站](https://arxiv.org/abs/2610.20840) · [本地原件](../../../../raw/c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52) · 版本 `digest-material-c258bb5cca57be1832c362a8399b5b2974e4e34f5917a8dc2c6feb64fd7aec52@1`
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Goodfire AI](../companies/Goodfire%20AI.md) · 任职 / 隶属 · Research Fellow（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Harvard University](../labs/Harvard%20Kempner%20Institute.md) · 任职 / 隶属 · Ph.D. candidate & Graduate Fellow（rule_verified/verified）

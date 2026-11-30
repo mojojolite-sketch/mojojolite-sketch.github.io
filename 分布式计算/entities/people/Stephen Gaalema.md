@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Stephen Gaalema）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) · 登记对象 `digest-publisher-5b351c9baa6596b75d31214e` — 芯片与系统设计工程师（曾任职 Black Forest Engineering / Luminar Technologies），arXiv:2604.07760 共同作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 工程履历与产业背景：芯片与光电系统设计工程师，曾在美国科罗拉多斯普林斯创立高精度 InGaAs 焦平面阵列与激光雷达（Lidar）接收芯片设计公司 Black Forest Engineering 并长期担任总裁；该公司于 2018 年被车载激光雷达企业 Luminar Technologies 收购以实现专用 ASIC 芯片自研降本，Gaalema 随后进入 Luminar 研发体系。
+- 轨道算力架构研究：2026 年 4 月作为第一作者联合 Samuel Indyk 与 UATX 教授 Clinton Staley 发表预印本 arXiv:2604.07760，提出将光伏电池、计算芯片与均温板散热面共定位的 ISCR 模块化集成面板设计（面板比功率 500 W/kg、整星超 100 kW/吨），以 40 °C 低温运行规避芯片高温降频（[arXiv:2604.07760](https://arxiv.org/abs/2604.07760) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +36,9 @@
 
 - Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels (arXiv:2604.07760)（arXiv (Stephen Gaalema, Samuel Indyk, Clinton Staley / UATX)）· [原站](https://arxiv.org/abs/2604.07760) · [本地原件](../../../../raw/8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4) · 版本 `digest-material-8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4@1`
   > Abstract & Verified Technical Specifications (arXiv:2604.07760): We describe and analyze a distributed compute architecture for sun-synchronous orbit (SSO) computational satellites that can potentially provide \>100 kW compute power per launched metric ton (including deployment and station keeping mass). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Black Forest Engineering · 创立 · Founder & President（rule_verified/verified）
+- → [Clinton Staley](../people/Clinton%20Staley.md) · 合作 / 联合研发 · Co-authored arXiv:2604.07760 ISCR orbital AI architecture [2026-04-09..至今]（rule_verified/verified）

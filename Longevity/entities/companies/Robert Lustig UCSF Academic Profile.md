@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - university（Robert Lustig UCSF Academic Profile）：[账号主页](https://profiles.ucsf.edu/robert.lustig) · 登记对象 `digest-publisher-ce035bf29ccf5b28ddfd2c05` — UCSF institutional verification for Dr. Robert Lustig
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实身份与学术履历：本条目对应神经内分泌学家与儿科医生 Robert H. Lustig（M.D., M.S.L.）在加州大学旧金山分校（UCSF）的官方学术档案页。Dr. Lustig 现任 UCSF 儿科内分泌学荣誉教授（Professor Emeritus of Pediatrics），曾主管 UCSF 儿童肥胖临床项目，2013 年获 UC Hastings 法律硕士（M.S.L.）。
+- 研究方向与产业关联：研究聚焦果糖肝脏线粒体代谢毒性、胰岛素抵抗与超加工食品成瘾机制，曾发起 SugarScience、任食品数据科学公司 Perfact 首席医疗官（CMO）并著有《Metabolical》；2023 年发表 Metabolic Matrix 配方重构论文（PMID 37063330）。
+- 一手入口：[UCSF 官方学者档案](https://profiles.ucsf.edu/robert.lustig) · [个人官网](https://robertlustig.com/) · [2023 论文](https://pubmed.ncbi.nlm.nih.gov/37063330/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

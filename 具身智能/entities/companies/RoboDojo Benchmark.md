@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（RoboDojo Benchmark）：[账号主页](https://github.com/robodojo-benchmark) · 登记对象 `digest-publisher-3c1cd0956e796c9d59b61a7f` — 维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 项目定位与主体：RoboDojo Benchmark 为由学术研究联盟 RoboDojo Committee 与 XPolicyLab 联合发起维护的开源具身操作统一评测基准与公开榜单，非商业注册公司（[GitHub 主页](https://github.com/robodojo-benchmark) · [arXiv:2607.04434](https://arxiv.org/abs/2607.04434)）。
+- 参与团队与机构：2026 年 7 月由香港大学 MMLab（Ping Luo）、清华大学（Wenbo Ding）、浙江大学（Mingyu Ding）、UC Berkeley（Masayoshi Tomizuka）以及北大、斯坦福、MIT、CMU、NUS、NTU、港中文、帝国理工、上海交大、耶鲁等 18 所高校团队联合发布，共同一作为 Tianxing Chen、Yue Chen、Zixuan Li 等。
+- 基准架构：覆盖 42 项仿真基准与 18 项真机评估（RoboDojo-RealWorld），区分纯策略与 Agent 系统双轨打分，细化考核操作、记忆（Memory）与开放指令（Open）泛化能力。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》

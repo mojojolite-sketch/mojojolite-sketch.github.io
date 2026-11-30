@@ -91,10 +91,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
-- ← [Sergey Levine](../people/Sergey%20Levine.md) · UC Berkeley 强化学习领军（human_certified/verified）
-- ← [Qiayuan Liao](../people/Qiayuan%20Liao.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
-- ← [Trevor Darrell](../people/Trevor%20Darrell.md) · BAIR 联合主任 (ARM4R/VideoMimic)（human_certified/verified）
-- → UC Berkeley · 任职 / 隶属（rule_verified/verified）
-- ← [Dantong Niu](../people/Dantong%20Niu.md) · 任职 / 隶属（rule_verified/verified）
-- ← Angjoo Kanazawa · 任职 / 隶属（decision1_verified/verified）
+- ← [Roei Herzig](../people/Roei%20Herzig.md) · 任职 / 隶属 · Postdoctoral Scholar（rule_verified/verified）
+- ← [Hongsuk Choi](../people/Hongsuk%20Choi.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [Yuvan Sharma](../people/Yuvan%20Sharma.md) · 任职 / 隶属 · Research Engineer（曾任） [已离任/曾任]（rule_verified/verified）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Chenwei Dong）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Dong%2C+Chenwei) · 登记对象 `digest-publisher-c618054342103b02b6d59886`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术背景与所属机构：Chenwei Dong 为中国农业大学（China Agricultural University）研究成员，其具体学位阶段、导师及独立个人学术主页公开资料未披露。
+- 核心研究与成果：研究聚焦具身人工智能中的多模态视听感知与移动操作规划；作为署名作者参与中国农业大学、MBZUAI 与 UC Berkeley 联合完成的论文 [Audio-Visual Rearrangement (arXiv:2611.30171v1)](https://arxiv.org/abs/2611.30171v1)，构建基于 Habitat 3.0 与 SoundSpaces 2.0 的视听物体重排基准（2,000 条开发轨迹与 400 条评测轨迹），并将 32 层运动感知空间音频编码器与位姿适配器接入 Qwen2.5-Omni-7B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
@@ -27,3 +33,8 @@
 
 - Audio-Visual Rearrangement（Dantong Niu）· [原站](https://arxiv.org/abs/2611.30171v1) · [本地原件](../../../../raw/c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a) · 版本 `digest-material-c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a@1`
   > We introduce Audio-Visual Rearrangement (AVR), a novel task in which an agent hears a spoken request, retrieves a suitable object, and delivers it to the requesting user or an instruction-specified destination. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → China Agricultural University · 任职 / 隶属 · Researcher（rule_verified/verified）

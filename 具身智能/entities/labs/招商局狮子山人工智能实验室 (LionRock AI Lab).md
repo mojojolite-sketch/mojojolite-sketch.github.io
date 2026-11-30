@@ -40,3 +40,8 @@
 
 - cmriat/lion-ER-35B-A3B (驭物™ Lion-ER-35B-A3B — LionRock Embodied Reasoner Model Card & Release Specification)（招商局先进技术研究院狮子山人工智能实验室 (China Merchants Research Institute of Advanced Technology / LionRock AI Lab)）· [原站](https://huggingface.co/cmriat/lion-ER-35B-A3B) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1iXIx93psFiM2r5t72SchzC_VPTvXwDav/view?usp=drivesdk) · 版本 `digest-material-8add2770c48924595bc085e93d1050621ad0eee4df44abaeecf6df6ad7de7d6c@1`
   > -------------------------------------------------------------------------------- 1. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [招商局集团 (China Merchants Group)](../companies/%E6%8B%9B%E5%95%86%E5%B1%80%E9%9B%86%E5%9B%A2%20%28China%20Merchants%20Group%29.md) · 任职 / 隶属 · Corporate Research Lab [2024-09-12..至今]（rule_verified/verified）

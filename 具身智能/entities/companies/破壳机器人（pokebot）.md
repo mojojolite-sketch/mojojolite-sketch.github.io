@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（破壳机器人（pokebot））：[机构／作者主页](https://pokebot.com/) · 登记对象 `digest-publisher-cd84f83bf2e914d391380000` — 页面未标明精确Web发布日期
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况与创始人：破壳机器人（PokeBot，工商主体为破壳时刻（上海）智能科技有限责任公司，官网 [pokebot.com](https://pokebot.com/ai)）由清华大学交叉信息研究院助理教授、TEA Lab 负责人许华哲（Huazhe Xu，前星海图联合创始人兼首席科学家）于 2026 年初创立，核心团队位于上海徐汇。
+- 融资进展：2026 年 4 月前后完成数千万美元天使轮融资（云启资本领投，顺为资本、弘晖基金、小米战投、星海图、BV 百度风投、英诺天使基金等跟投）；2026 年 8 月完成亿美元级 Pre-A 轮融资（顺为资本与经纬创投共同领投，老股东持续加注）。
+- 主营产品与技术：瞄准通用家庭与桌面操作具身智能赛道，自研世界动作模型 Poke-Aurora；2026 年 10 月 30 日面向非商业开发者开放 RoboAPI 技术预览，接收腕部鱼眼图像、状态与语言指令预测动作块，兼容 UR7e、Franka 与 YAM 等机械臂平台。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,8 @@
 
 - pokebot | 破壳机器人（破壳机器人）· [原站](https://pokebot.com/ai) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1IPLKJV4XpsyDiYoR7HXwDVBUVywQeiMb/view?usp=drivesdk) · 版本 `digest-material-0a4a01d2dc53175d9ec23c9e535f2fe18fdb26a886daaba57c4b8487b40d866d@1`
   > Physical AI has advanced at an unprecedented pace over the past few years. As embodied models become more capable and robots learn increasingly complex tasks, generalization has become one of the most important challenges. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← 许华哲 · 创立 · Founder（rule_verified/verified）

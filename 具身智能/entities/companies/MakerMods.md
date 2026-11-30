@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - official\_website（MakerMods）：[机构／作者主页](https://www.makermods.ai/) · 登记对象 `digest-publisher-439a19cc244804d47f67c004` — 由Founders, Inc.支持，Metal Arm文档按MIT开源
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 成立与总部：总部位于美国马萨诸塞州波士顿，由 Ryan Chan 与 Isaac Sin 联合创立（与 2015 年同名 Kickstarter 桌面制造项目 MakerArm 无关），具体工商成立年份公开资料未披露，获 Founders, Inc. 早期投资支持（[官网](https://www.makermods.ai/)）。
+- 核心产品与定位：聚焦平价物理 AI 硬件与模块化机械臂基础设施，基于 RobStride 准直驱执行器推出 \$999 DIY 套件版 Maker Arm（整机 \$1,199，负载 1.5 kg）及 \$2,499 全铝结构 Metal Arm，其中 Metal Arm 硬件设计文档按 MIT 协议开源。
+- 生态应用：以低成本门槛服务高校实验室与独立开发者桌面操控测试，曾联合 Dream Labs 的 Dream-1 演示桌面与浏览器控制闭环（累计出货量与财务营收公开资料未披露）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -33,3 +40,11 @@
 
 - MakerMods Physical AI Infrastructure（MakerMods）· [原站](https://www.makermods.ai/) · [本地原件](../../../../raw/e347a101e7b7f53d10af37398df72e9a131658a16f8125c1b13c08b445fc6e3b) · 版本 `digest-material-e347a101e7b7f53d10af37398df72e9a131658a16f8125c1b13c08b445fc6e3b@1`
   > Hey Maker Arm, hey Metal Arm: help me put my tools back, clear my desk, set the table. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Isaac Sin · 创立 · Co-founder（rule_verified/verified）
+- ← Ryan Chan · 创立 · Co-founder（rule_verified/verified）
+- ← Founders, Inc. · 投资 / 领投（rule_verified/verified）
+- → [Dream Labs](../labs/Dream%20Labs.md) · 合作 / 联合研发 · Dream-1 桌面操控集成 · Dream-1 desktop control demo（rule_verified/verified）

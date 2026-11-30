@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Clinton Staley）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) · 登记对象 `digest-publisher-a5a00dcedc60f1703eeb616d` — University of Austin (UATX) 科学学院院长兼计算机科学教授，arXiv:2604.07760 共同作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术履历与任职：计算机科学家与软件系统学者，现任得克萨斯州奥斯汀大学（University of Austin, UATX）科学学院院长兼计算机科学教授。本科毕业于 Principia College（数学与英语），于加州大学圣巴巴拉分校（UCSB）获电子与计算机工程硕士及博士学位。此前曾长期任教于加州理工州立大学圣路易斯奥比斯波分校（Cal Poly SLO）计算机科学系，并担任 Principia College 计算机科学系主任，曾联合创立多家小型软件公司并持有 8 项美国专利。
+- 研究领域与轨道算力贡献：研究跨越系统编程、计算机教育数据挖掘与分布式计算架构；2026 年 4 月与 Stephen Gaalema、Samuel Indyk 联合发表预印本 arXiv:2604.07760，提出面向晨昏太阳同步轨道的三合一集成面板架构（ISCR），通过均温板与光伏共面集成尝试将整星比功率提升至每吨 100 kW 以上（[UATX 官网](https://www.uaustin.org/) · [arXiv:2604.07760](https://arxiv.org/abs/2604.07760)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -30,3 +36,11 @@
 
 - Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels (arXiv:2604.07760)（arXiv (Stephen Gaalema, Samuel Indyk, Clinton Staley / UATX)）· [原站](https://arxiv.org/abs/2604.07760) · [本地原件](../../../../raw/8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4) · 版本 `digest-material-8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4@1`
   > Abstract & Verified Technical Specifications (arXiv:2604.07760): We describe and analyze a distributed compute architecture for sun-synchronous orbit (SSO) computational satellites that can potentially provide \>100 kW compute power per launched metric ton (including deployment and station keeping mass). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Stephen Gaalema](../people/Stephen%20Gaalema.md) · 合作 / 联合研发 · Co-authored arXiv:2604.07760 ISCR orbital AI architecture [2026-04-09..至今]（rule_verified/verified）
+- → Cal Poly SLO · 任职 / 隶属 · Professor of Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
+- → University of Austin · 任职 / 隶属 · Dean of Sciences & Professor of Computer Science（rule_verified/verified）
+- ← [Samuel Indyk](../people/Samuel%20Indyk.md) · 合作 / 联合研发 · Co-authored arXiv:2604.07760 ISCR orbital AI architecture [2026-04-09..至今]（rule_verified/verified）

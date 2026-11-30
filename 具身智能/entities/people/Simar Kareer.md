@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Simar Kareer）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Kareer%2C+S) · 登记对象 `digest-publisher-c616be765cc093df7e6d2445` — • 论文作者，聚焦第一视角视频扩展模仿学习。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与所属机构：佐治亚理工学院（Georgia Institute of Technology）计算机科学博士生，与 [Danfei Xu](Danfei%20Xu.md)、Judy Hoffman 等教授及研究团队合作开展具身机器人学习研究。
+- 核心研究主业：聚焦第一视角（egocentric）人类视频向机器人模仿学习的规模化迁移、跨本体视觉—动作对齐与双臂家庭操作策略。
+- 代表成果与入口：第一作者发表《EgoMimic: Scaling Imitation Learning via Egocentric Video》（[arXiv:2410.24221](https://arxiv.org/abs/2410.24221)），采用 Project Aria 眼镜采集伴随 3D 手部轨迹的人类第一视角视频，并与低成本双臂机械臂数据联合训练统一策略，在单臂与双臂长程任务上实证人类视频小时级缩放收益优于等时长真机遥操作（[arXiv 作者索引](https://arxiv.org/search/cs?searchtype=author&query=Kareer%2C+S)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -34,3 +41,8 @@
 
 - EgoMimic: Scaling Imitation Learning via Egocentric Video（论文作者）· [原站](https://arxiv.org/abs/2410.24221) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/13hhjhZ5rc8Ha4TwcYSEvrpySle0Rdzix/view?usp=drivesdk) · 版本 `digest-material-227fe304bd198d2c54242ec3aaf5c7eaa78579059820228f46005734a3784c85@1`
   > Fig. 1: EgoMimic unlocks human embodiment data—egocentric videos paired with 3D hand tracks—as a new scalable data source for imitation learning. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Georgia Institute of Technology · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
