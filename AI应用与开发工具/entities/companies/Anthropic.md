@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：前沿 AI 模型与 Claude 开发商，2026-11 提交 SEC Form S-1/A-3 推进上市并触发 RSP AI R&D 加速阈值。 Claude 官方入口
+- 核心定位与说明：Anthropic 官方网站（对齐库内 Anthropic 主体） Claude 官方入口
 - 关联账号与官方入口：
   - Official Site（Anthropic）：[机构／作者主页](https://claude.com/) · 登记对象 `digest-publisher-8b508401560d90364161320c` — Claude 官方入口
-  - 机构官网（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — 前沿 AI 模型与 Claude 开发商，2026-11 提交 SEC Form S-1/A-3 推进上市并触发 RSP AI R&D 加速阈值。
+  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic 官方网站（对齐库内 Anthropic 主体）
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -99,6 +99,7 @@
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
 - ← OnePWR Solutions · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
 - ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
+- ← Altimeter Capital · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← Microsoft · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Akamai Technologies, Inc.](../companies/Akamai.md) · 7 年 \$11.6B 专用 CPU 集群 + Agent 沙盒（human_certified/verified）
 - ← Amazon Web Services (AWS) · 供应 / 服务 · \$110.0B（rule_verified/verified）

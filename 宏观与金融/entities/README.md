@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 0 | 0 | 0 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 19 | 19 | 15 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 5 | 5 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 1 | 1 | 1 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 21 | 22 | 16 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 6 | 6 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 5 | 5 | 4 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -22,6 +22,7 @@
 | HSBC | [Official Site](https://www.hsbc.com/) | [查看档案](companies/HSBC.md) |
 | iConnections | [website](https://www.iconnections.io/) | [查看档案](companies/iConnections.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
+| Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
 | Vulcan Materials Company | [Official Website / Investor Relations](https://www.vulcanmaterials.com/) | [查看档案](companies/Vulcan%20Materials%20Company.md) |
@@ -38,6 +39,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -46,14 +48,16 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | 1 | 1 | 3 | Anthropic 官方网站（对齐库内 Anthropic 主体） | [查看档案](companies/Anthropic.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [UK Companies House: G-RESEARCH LIMITED (09649…](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control) | 1 | 1 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
 | CyrusOne | [Official Site](https://www.cyrusone.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | CyrusOne | [查看档案](companies/CyrusOne.md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [G-Research: Terms of Use & Legal Information …](https://www.gresearch.com/terms/) | 1 | 1 | 2 | — | [查看档案](companies/G-Research.md) |
 | HSBC | [Official Site](https://www.hsbc.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | HSBC Holdings plc | [查看档案](companies/HSBC.md) |
 | Hyperliquid | [Official Site](https://hyperliquid.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Hyperliquid Layer-1 protocol official site | [查看档案](companies/Hyperliquid.md) |
-| iConnections | [youtube](https://www.youtube.com/@iconnections)、[website](https://www.iconnections.io/) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) | 1 | 1 | 3 | TomorrowX Summit 主办平台与官方视频频道 LP-GP 资本对接平台与 TomorrowX Summit 主办方 | [查看档案](companies/iConnections.md) |
+| iConnections | [website](https://www.iconnections.io/)、[youtube](https://www.youtube.com/@iconnections) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | LP-GP 资本对接平台与 TomorrowX Summit 主办方 TomorrowX Summit 官方频道 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
+| Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [Financial Crash Expert: Biggest Money Mistake…](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) | 1 | 1 | 1 | 官方音频播客主页 | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [年度上半期の「人手不足」倒産 過去最多の240件 深刻な“賃上げ疲れ”、『賃上げ倒産』が1…](https://www.tsr-net.co.jp/data/detail/1203295_1527.html) | 1 | 1 | 2 | 日本主要企业信用调查与倒产统计一手机构（TSR） | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
@@ -73,9 +77,10 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Altimeter Capital | [website](https://www.altimeter.com/) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Altimeter Capital 官方网站 | [查看档案](funds/Altimeter%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Dorilton Capital | [Official Site](https://www.doriltoncapital.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](funds/Dorilton%20Capital.md) |
-| Duquesne Family Office | [x](https://x.com/standuquesne) | [Duquesne Family Office LLC — SEC Form 13F-HR …](https://www.sec.gov/edgar/browse/?CIK=0001536411) +1 | 2 | 2 | 5 | Stanley Druckenmiller 与 Duquesne 官方发声入口 | [查看档案](funds/Duquesne%20Family%20Office.md) |
+| Duquesne Family Office | [x](https://x.com/standuquesne) | [Duquesne Family Office LLC — SEC Form 13F-HR …](https://www.sec.gov/edgar/browse/?CIK=0001536411) +1 | 3 | 2 | 8 | Duquesne Family Office 官方账号 | [查看档案](funds/Duquesne%20Family%20Office.md) |
 | ING Groep N.V. | [Official Site](https://www.ing.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | ING Groep N.V. (NYSE: ING) | [查看档案](funds/ING%20Groep%20N.V..md) |
 | Situational Awareness LP | [机构官网](https://situational-awareness.ai/) | [Situational Awareness LP — SEC Form 13F-HR & …](https://www.sec.gov/edgar/browse/?CIK=0002045724) | 1 | 1 | 1 | Letter 5 Q3 2026 原信发布主体 | [查看档案](funds/Situational%20Awareness%20LP.md) |
 

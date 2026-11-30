@@ -47,7 +47,7 @@
 ## 4. 关联实体网络（Verified Entity Ontology）
 
 - ← Leopold Aschenbrenner · 创立 · founder（human_certified/verified）
-- → Anthropic · 投资 / 领投（rule_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
 - → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
 - → SK Hynix · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
 - → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
