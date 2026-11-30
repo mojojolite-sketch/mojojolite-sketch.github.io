@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Sources 官方主页 发布完整视频 wOkZQD\_2wTY 与切片 yxndxNh5Rek Silicon Valley 科技记者与 Sources 创始人
+- 核心定位与说明：发布完整视频 wOkZQD\_2wTY 与切片 yxndxNh5Rek Silicon Valley 科技记者与 Sources 创始人
 - 关联账号与官方入口：
-  - Substack（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Sources 官方主页
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — Silicon Valley 科技记者与 Sources 创始人
   - YouTube（Sources (Alex Heath)）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — 发布完整视频 wOkZQD\_2wTY 与切片 yxndxNh5Rek
+  - substack（Alex Heath）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -40,3 +40,4 @@
 
 - → [Sources (Alex Heath)](../people/Alex%20Heath.md) · 创立 · founder（human_certified/verified）
 - ← [Alex Heath](../people/Alex%20Heath.md) · 创立 · founder（human_certified/verified）
+- → Sound Ventures · 任职 / 隶属 · Partner（rule_verified/verified）

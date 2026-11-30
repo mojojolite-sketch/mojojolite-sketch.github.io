@@ -74,6 +74,7 @@
 - ← NVIDIA GEAR Lab · 任职 / 隶属 · Research（decision1_verified/verified）
 - ← [NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md) · 任职 / 隶属 · Research（rule_verified/verified）
 - ← Johan Bjorck · 任职 / 隶属 · 核心研究员（rule_verified/verified）
+- → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
 - ← 光轮智能（Lightwheel） · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - → 星动纪元 · 合作 / 联合研发 · Dexterous hand / humanoid demo hardware（decision1_verified/verified）

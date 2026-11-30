@@ -135,9 +135,11 @@
 - ← Cerebras Systems Inc. · 供应 / 服务（rule_verified/verified）
 - → Itaú Unibanco · 供应 / 服务（rule_verified/verified）
 - ← LTM · 合作 / 联合研发（rule_verified/verified）
+- ← Chris Degnan · 任职 / 隶属 · CRO [2026-09-30..至今]（rule_verified/verified）
 - → Linktree · 供应 / 服务（rule_verified/verified）
 - ← [Anthropic](../companies/Anthropic.md) · 供应 / 服务（rule_verified/verified）
 - ← [OpenAI](../companies/OpenAI.md) · 供应 / 服务（rule_verified/verified）
+- ← [Factory](../companies/Factory.md) · 竞争 / 对标（rule_verified/verified）
 - ← Applied Compute · 合作 / 联合研发（rule_verified/verified）
 - ← Amazon Web Services (AWS) · 合作 / 联合研发（rule_verified/verified）
 - ← Moonshot AI · 供应 / 服务（rule_verified/verified）
