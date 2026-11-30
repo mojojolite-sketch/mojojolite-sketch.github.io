@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 29 | 34 | 22 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 59 | 132 | 36 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 60 | 137 | 37 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 8 | 4 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 24 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -105,6 +105,7 @@
 | BeyondMath | [Official Website](https://beyondmath.com/)、[Developer Blog](https://blog.beyondmath.com/)、[Physics Factory Platform](https://physicsfactory.beyondmath.com/)、[X (Twitter)](https://x.com/BeyondMathLtd)、[LinkedIn](https://www.linkedin.com/company/beyondmath/) | [Built Autonomously, Achieves 1st Place on Dri…](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/) +3 | 1 | 4 | 3 | 英国伦敦生成式物理与 AI CAE 软件公司（2022 年由 Alan Patterson 与 Darren Garvey 创立），研发 P… | [查看档案](companies/BeyondMath.md) |
 | Broccoli | [FinanceWire / Webdisclosure（分发）](https://broccoli.com/)、[Official Site](https://www.broccoli.com/) | [Broccoli Raises \$52M Led by Khosla Ventures t…](https://www.webdisclosure.com/press-release/broccoli-raises-52m-led-by-khosla-ventures-to-help-home-services-businesses-book-more-jobs-and-keep-customers-So2mNmsdWQy) +1 | 1 | 2 | 3 | • 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披… | [查看档案](companies/Broccoli.md) |
 | Chroma | [Official Site](https://www.trychroma.com/) | [Context Rot: How Increasing Input Tokens Impa…](https://www.trychroma.com/research/context-rot) | 1 | 1 | 2 | Chroma 官网主入口 | [查看档案](companies/Chroma.md) |
+| Circleback | [Official Site](https://circleback.ai/) | [Circleback raises \$2.5M in seed funding](https://circleback.ai/blog/seed-funding) +4 | 1 | 5 | 3 | Circleback 官方主站 | [查看档案](companies/Circleback.md) |
 | Cloudflare | [Official Site](https://www.cloudflare.com/) | [Pricing · Cloudflare R2 docs](https://developers.cloudflare.com/r2/pricing/) +1 | 2 | 2 | 13 | 全球边缘网络与 Serverless 执行云平台，旗下 Cloudflare R2 主打 \$0.015/GB/月零出口费对象存储。 | [查看档案](companies/Cloudflare.md) |
 | Cognition | [Official Site](https://cognition.com/) | [Do it all with Devin: Announcing our Series E](https://cognition.com/blog/series-e) +19 | 4 | 20 | 8 | Cognition AI 官方技术博客与产品主站 | [查看档案](companies/Cognition.md) |
 | Cognizant | [Official Site](https://www.cognizant.com/) | [Cognizant and Cognition put autonomous AI eng…](https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving) | 1 | 1 | 3 | IT 服务集成商，与 Cognition 合作培训超 3,000 名员工并主导 Odyssey Logistics 交付 | [查看档案](companies/Cognizant.md) |
