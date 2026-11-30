@@ -2,7 +2,7 @@
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
-- 主体类别：🏢 公司与产业主体 (Companies)
+- 主体类别：👤 个人与学者 (People)
 - 核心定位与说明：MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。
 - 关联账号与官方入口：
   - Official（Pulkit Agrawal）：[机构／作者主页](https://people.csail.mit.edu/pulkitag/) · 登记对象 `digest-publisher-99de8f7225e0e6bd78831fc7` — MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。

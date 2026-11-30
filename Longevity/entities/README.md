@@ -20,6 +20,7 @@
 | @julesyoo (X) | [X](https://x.com/julesyoo) | [查看档案](companies/%40julesyoo%20%28X%29.md) |
 | Community Servings | [Official Site](https://www.servings.org/) | [查看档案](companies/Community%20Servings.md) |
 | Geisinger Health | [Official Site](https://www.geisinger.org/) | [查看档案](companies/Geisinger%20Health.md) |
+| Huberman Lab Podcast RSS | [播客 RSS](https://feeds.megaphone.fm/hubermanlab) | [查看档案](people/Huberman%20Lab%20Podcast%20RSS.md) |
 | Huberman Lab YouTube Channel | [YouTube](https://www.youtube.com/@hubermanlab) | [查看档案](companies/Huberman%20Lab%20YouTube%20Channel.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [查看档案](companies/JMIR%20Publications.md) |

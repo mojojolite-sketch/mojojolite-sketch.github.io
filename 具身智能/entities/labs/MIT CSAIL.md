@@ -59,5 +59,5 @@
 - ← Peter Holderrieth · 任职 / 隶属 · PhD Student（rule_verified/verified）
 - ← [Andrew J. Barry](../people/Andrew%20J.%20Barry.md) · 无人机高速避障博士师承（曾任） [已离任/曾任]（human_certified/pending）
 - ← Ezra Erives · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [Pulkit Agrawal](../companies/Pulkit%20Agrawal.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
+- ← [Pulkit Agrawal](../people/Pulkit%20Agrawal.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
 - ← Josh Gruenstein · 任职 / 隶属 · Graduate（曾任） [已离任/曾任]（decision1_verified/verified）

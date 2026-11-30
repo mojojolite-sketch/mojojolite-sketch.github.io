@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 27 | 24 | 23 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 59 | 43 | 34 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 29 | 25 | 23 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 57 | 42 | 34 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 11 | 8 | 6 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -21,9 +21,9 @@
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [查看档案](people/Clinton%20Staley.md) |
-| Martin Casado | [X](https://x.com/martin_casado) | [查看档案](companies/Martin%20Casado.md) |
+| Martin Casado | [X](https://x.com/martin_casado) | [查看档案](people/Martin%20Casado.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [查看档案](companies/Orbit%20Alpha.md) |
-| Raghu Raghuram | [X](https://x.com/RaghuRaghuram) | [查看档案](companies/Raghu%20Raghuram.md) |
+| Raghu Raghuram | [X](https://x.com/RaghuRaghuram) | [查看档案](people/Raghu%20Raghuram.md) |
 | Samuel Indyk | [arXiv](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel) | [查看档案](people/Samuel%20Indyk.md) |
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [查看档案](people/Slava%20G.%20Turyshev.md) |
 | Stephen Gaalema | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) | [查看档案](people/Stephen%20Gaalema.md) |
@@ -54,10 +54,12 @@
 | Jiawei Jing | [ResearchGate](https://www.researchgate.net/search/publication?q=Jiawei+Jing+Makuhari+Development+Corporation) | [Running orbital AI data centers hot: chip lea…](https://www.researchgate.net/publication/406874564) | 1 | 1 | 2 | 围绕轨道 AI 数据中心热物理、太空碎片避让（DOI 10.21203/rs.3.rs-11500348/v1）及发射生命周期评估发表多项预… | [查看档案](people/Jiawei%20Jing.md) |
 | John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack & Elon Musk X Technical Thread o…](https://www.techspot.com/news/111952-john-carmack-proposes-fiber-optic-loops-high-speed.html) +1 | 2 | 2 | 4 | — | [查看档案](people/John%20Carmack.md) |
 | Kohei Nakajima | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Nakajima%2C+Kohei) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与… | [查看档案](people/Kohei%20Nakajima.md) |
+| Martin Casado | [X](https://x.com/martin_casado) | [Why This Isn't the Dot-Com Bubble \| Martin Ca…](https://a16z.com/podcast/why-this-isnt-the-dot-com-bubble-martin-casado-on-wsjs-bold-names/) | 1 | 1 | 2 | 主导 a16z 基础设施投资。 | [查看档案](people/Martin%20Casado.md) |
 | Matt Garman | [LinkedIn](https://www.linkedin.com/in/matt-garman) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 2 | 1 | 4 | 2024 年 6 月出任 AWS CEO；2005 年加入 Amazon，曾任 EC2 首位产品经理、计算业务副总裁及全球销售与营销高级副总… | [查看档案](people/Matt%20Garman.md) |
 | Mike Volpi | [X](https://x.com/mavolpi) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期唯一受访嘉宾。 | [查看档案](people/Mike%20Volpi.md) |
 | Myron Xie | [SemiAnalysis Author](https://semianalysis.com/myron-xie/) | [Revising Down Accelerator Demand and Shipment…](https://semianalysis.com/institutional/revising-down-accelerator-demand-and-shipment-outlook-nvidia-bears-the-brunt/) | 1 | 1 | 2 | SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outloo… | [查看档案](people/Myron%20Xie.md) |
 | Pat Gelsinger (X) | [X](https://x.com/PGelsinger) | [Former Intel CEO: Why This is the Best Time t…](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) | 1 | 1 | 2 | 现任 Playground Global 普通合伙人，前 Intel CEO（2021–2024）与前 VMware CEO。 | [查看档案](people/Pat%20Gelsinger%20%28X%29.md) |
+| Raghu Raghuram | [X](https://x.com/RaghuRaghuram) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期主持之一。 | [查看档案](people/Raghu%20Raghuram.md) |
 | Samuel Indyk | [arXiv](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel) | [Reduced-Mass Orbital AI Inference via Integra…](https://arxiv.org/abs/2604.07760) | 1 | 1 | 2 | University of Austin (UATX) 研究人员，arXiv:2604.07760 共同作者。 | [查看档案](people/Samuel%20Indyk.md) |
 | Shaun Maguire | [X](https://x.com/shaunmmaguire) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) +1 | 3 | 2 | 6 | Sequoia Capital 合伙人，SpaceX 与 xAI 重要机构投资人 | [查看档案](people/Shaun%20Maguire.md) |
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [Orbital Data Centers: Spacecraft Constraints …](https://arxiv.org/abs/2604.27197) | 1 | 1 | 2 | NASA Jet Propulsion Laboratory (JPL) / Caltech 研究员，长期研究航天器系统工程与轨道数据中心可… | [查看档案](people/Slava%20G.%20Turyshev.md) |
@@ -99,7 +101,6 @@
 | INNIO | [机构官网](https://www.innio.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 颜巴赫与瓦克夏燃气内燃机母公司（Nasdaq: INIO）。 • 数据中心微电网推动在手订单达80亿美元、排产至2031年。 • 上市后… | [查看档案](companies/INNIO.md) |
 | Intersect Power | [website](https://www.intersectpower.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 5 | Intersect Power 官网主页（Alphabet 收购的清洁能源与数据中心开发平台） | [查看档案](companies/Intersect%20Power.md) |
 | King Environmental Services (KES) | [Official Website](https://www.kingenvironmental.co.uk/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/King%20Environmental%20Services%20%28KES%29.md) |
-| Martin Casado | [X](https://x.com/martin_casado) | [Why This Isn't the Dot-Com Bubble \| Martin Ca…](https://a16z.com/podcast/why-this-isnt-the-dot-com-bubble-martin-casado-on-wsjs-bold-names/) | 1 | 1 | 2 | 主导 a16z 基础设施投资。 | [查看档案](companies/Martin%20Casado.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | Meta | [Official Site](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat F… | [查看档案](companies/Meta.md) |
 | Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
@@ -111,7 +112,6 @@
 | Oracle | [机构官网](https://www.oracle.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天… | [查看档案](companies/Oracle.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。 | [查看档案](companies/Orbit%20Alpha.md) |
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | • 全球移动SoC与无线通信芯片龙头（NASDAQ: QCOM）。 • 借自研Hexagon NPU与HBC近存计算，叠加并购Nuvia（\… | [查看档案](companies/Qualcomm.md) |
-| Raghu Raghuram | [X](https://x.com/RaghuRaghuram) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期主持之一。 | [查看档案](companies/Raghu%20Raghuram.md) |
 | Rocket Lab | [Official Website](https://www.rocketlabcorp.com/)、[Investor Relations](https://investors.rocketlabcorp.com/)、[GitHub](https://github.com/rocketlab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 资金指向 Neutron 复材、发动机产能与海上回收基础设施。 承载 Q3 2026 业绩通稿、Electron 第 100 次发射公告及并… | [查看档案](companies/Rocket%20Lab.md) |
 | Rocket Lab (X) | [X](https://x.com/RocketLab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 发布发射任务实时动态与硬件测试进展。 | [查看档案](companies/Rocket%20Lab%20%28X%29.md) |
 | SB Energy | [机构官网](https://sbenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 软银集团旗下能源与AI数据中心基础设施开发平台。 • 主导俄亥俄州10GW PORTS-Pike园区（OpenAI包销8GW-IT）。 … | [查看档案](companies/SB%20Energy.md) |

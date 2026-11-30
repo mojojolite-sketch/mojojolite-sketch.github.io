@@ -79,4 +79,4 @@
 
 - ← [a16z](../funds/a16z.md) · 领投 A 轮（Vision-Force-Action 触力控与仿真 RL） [2026-10-20..至今]（rule_verified/verified）
 - ← Tuomas Haarnoja · 创立 · Co-Founder [2025-01-01..至今]（decision1_verified/verified）
-- ← [Pulkit Agrawal](../companies/Pulkit%20Agrawal.md) · 创立 · Co-Founder · VFA [2025-01-01..至今]（decision1_verified/verified）
+- ← [Pulkit Agrawal](../people/Pulkit%20Agrawal.md) · 创立 · Co-Founder · VFA [2025-01-01..至今]（decision1_verified/verified）

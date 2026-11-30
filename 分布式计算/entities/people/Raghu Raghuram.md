@@ -2,15 +2,16 @@
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
-- 主体类别：🏢 公司与产业主体 (Companies)
+- 主体类别：👤 个人与学者 (People)
 - 核心定位与说明：Simplecast Show Notes 显式列明的本期主持之一。
 - 关联账号与官方入口：
   - X（Raghu Raghuram）：[账号主页](https://x.com/RaghuRaghuram) · 登记对象 `digest-publisher-2ffe06f77da046098e1b3de8` — Simplecast Show Notes 显式列明的本期主持之一。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 身份说明：Raghu Raghuram 为自然人高管及投资人（工作表暂按公司类别登记），现任 Andreessen Horowitz（a16z）管理合伙人兼普通合伙人，重点覆盖 AI 基础设施与成长期投资。
-- 职业履历：拥有 IIT Madras、IIT Bombay 学位及宾大沃顿商学院 MBA，早年曾任职 Netscape、AOL 与 Bang Networks；2003 至 2023 年在 VMware 任职二十年，2021 至 2023 年担任 VMware CEO，主导其从 Dell 分拆及 Broadcom \$690 亿收购案。近期在 The a16z Show 深度探讨智算基建周期与信贷重定价（[X 主页](https://x.com/RaghuRaghuram)）。
+- 现任职务与投资方向：2025 年 10 月加入风险投资机构 Andreessen Horowitz（a16z），担任管理合伙人兼普通合伙人（Managing Partner & General Partner），横跨 AI 基础设施与成长期（Growth）投资团队，重点布局企业级 AI、云基础设施与物理世界机器人（曾领投 Tutor Intelligence、Eka Robotics），并联合主持《The a16z Show》。
+- 过往高管履历：2003 年加入 VMware 并任职二十年，历任产品副总裁、软件定义数据中心（SDDC）总经理及首席运营官（COO），主导 Nicira 并购与多云架构转型；2021 年至 2023 年出任 VMware CEO，领导公司从戴尔分拆独立运营，直至 2023 年底完成与博通（Broadcom）的 \$69B 并购。
+- 早年经历：研究生毕业后由 Ben Horowitz 招募进入 Netscape 担任产品经理，长期深耕虚拟化、数据中心基础架构与企业软件规模化运营。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

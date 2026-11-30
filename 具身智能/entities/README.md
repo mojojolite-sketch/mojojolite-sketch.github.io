@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 124 | 85 | 64 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 97 | 183 | 90 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 125 | 87 | 65 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 95 | 182 | 89 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 59 | 77 | 54 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -49,7 +49,7 @@
 | perceptron-ai-inc | [GitHub](https://github.com/perceptron-ai-inc) | [查看档案](companies/perceptron-ai-inc.md) |
 | PrismaX | [Official](https://www.prismax.ai/) | [查看档案](companies/PrismaX.md) |
 | PrismaX | [X](https://x.com/PrismaXai) | [查看档案](companies/PrismaX.md) |
-| Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [查看档案](companies/Pulkit%20Agrawal.md) |
+| Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [查看档案](people/Pulkit%20Agrawal.md) |
 | Qian Wang (王潜) | [Personal / arXiv Author](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) | [查看档案](people/Qian%20Wang%20%28%E7%8E%8B%E6%BD%9C%29.md) |
 | Qiayuan Liao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) | [查看档案](people/Qiayuan%20Liao.md) |
 | RoboDojo Benchmark | [GitHub](https://github.com/robodojo-benchmark) | [查看档案](companies/RoboDojo%20Benchmark.md) |
@@ -64,7 +64,7 @@
 | Weirui Ye（叶葳蕤） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Weirui) | [查看档案](people/Weirui%20Ye%EF%BC%88%E5%8F%B6%E8%91%B3%E8%95%A4%EF%BC%89.md) |
 | Wenqiao Li | [arXiv](https://arxiv.org/search/?searchtype=author&query=Li%2C+Wenqiao) | [查看档案](people/Wenqiao%20Li.md) |
 | Xiaoyu Yang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Xiaoyu) | [查看档案](people/Xiaoyu%20Yang.md) |
-| zhourui9813 | [Hugging Face](https://huggingface.co/zhourui9813) | [查看档案](companies/zhourui9813.md) |
+| zhourui9813 | [Hugging Face](https://huggingface.co/zhourui9813) | [查看档案](people/zhourui9813.md) |
 | Zipline | [official\_site](https://www.zipline.com/) | [查看档案](companies/Zipline.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
@@ -147,6 +147,7 @@
 | Peter Stone | [个人学术主页](https://www.cs.utexas.edu/~pstone/) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | UT Austin 计算机系讲席教授、Texas Robotics 主任、Sony AI 执行董事，CoRL 2026 炉边对谈主持人。 | [查看档案](people/Peter%20Stone.md) |
 | Pieter Abbeel | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Abbeel%2C+Pieter) | [Flow Policy Gradients for Robot Control (FPO+…](https://arxiv.org/abs/2602.02481) | 1 | 1 | 0 | UC Berkeley EECS 教授（BAIR 联合主任）、Covariant 联合创始人、Amazon FAR 核心领军研究者；深度强化… | [查看档案](people/Pieter%20Abbeel.md) |
 | Ping Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Ping) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](people/Ping%20Luo.md) |
+| Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) | 1 | 1 | 2 | MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。 | [查看档案](people/Pulkit%20Agrawal.md) |
 | Qian Wang (王潜) | [Personal / arXiv Author](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) | [ManipArena: Comprehensive Real-world Evaluati…](https://arxiv.org/abs/2603.28545) | 1 | 1 | 3 | 清华大学本硕、USC 博士，自变量机器人创始人兼 CEO。 | [查看档案](people/Qian%20Wang%20%28%E7%8E%8B%E6%BD%9C%29.md) |
 | Qiayuan Liao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) | [SuperMimic: Scaling Humanoid Whole-Body Contr…](https://arxiv.org/abs/2610.28480) | 1 | 1 | 3 | UC Berkeley BAIR 核心博士研究员（SuperMimic / BeyondMimic 一作）。 | [查看档案](people/Qiayuan%20Liao.md) |
 | Raghu Raghuram | [Substack](https://substack.com/@raghuraghuram1) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +1 | 3 | 2 | 6 | 前 VMware CEO，现 a16z 普通合伙人。 | [查看档案](people/Raghu%20Raghuram.md) |
@@ -195,7 +196,7 @@
 | Zhanyi Sun | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhanyi) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) | 1 | 1 | 1 | 论文第一作者（Stanford University），负责模型训练与真机实验。 | [查看档案](people/Zhanyi%20Sun.md) |
 | Zhiding Yu | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+Z) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) | 1 | 1 | 3 | • 英伟达LPR实验室首席研究科学家，CMU博士。 • 主攻多模态视觉语言模型、自动驾驶与物理AI规划。 • VFlash通讯作者与项目负责… | [查看档案](people/Zhiding%20Yu.md) |
 | Zhihao Sun | [个人主页](https://sunzhihao18.github.io/)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第… | [查看档案](people/Zhihao%20Sun.md) |
-| zhourui9813 | [GitHub](https://github.com/zhourui9813) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) +3 | 1 | 4 | 2 | DexRoam 策略训练仓库维护者。 | [查看档案](people/zhourui9813.md) |
+| zhourui9813 | [GitHub](https://github.com/zhourui9813)、[Hugging Face](https://huggingface.co/zhourui9813) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) +4 | 1 | 5 | 2 | DexRoam 策略训练仓库维护者。 DexRoam 数据集发布入口。 | [查看档案](people/zhourui9813.md) |
 | Ziming Liu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ziming%20Liu.md) |
 | Ziwei Liu | [personal\_site](https://liuziwei7.github.io/) | [LEAP: Lean as Policy for Verifiable Robot Con…](https://arxiv.org/abs/2611.36564) | 1 | 1 | 3 | Ziwei Liu（刘子纬），NTU Associate Professor (Provost's Chair in AI) | [查看档案](people/Ziwei%20Liu.md) |
 | Zuxuan Wu | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Zuxuan) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论… | [查看档案](people/Zuxuan%20Wu.md) |
@@ -266,7 +267,6 @@
 | Physical Intelligence | [Official Website](https://www.pi.website/)、[GitHub](https://github.com/Physical-Intelligence)、[Official](https://www.physicalintelligence.company/) | [π0.7: a Steerable Generalist Robotic Foundati…](https://arxiv.org/abs/2604.15483) +6 | 7 | 7 | 14 | 通用机器人基础模型机构（π 系列） openpi 代码与权重发布仓 | [查看档案](companies/Physical%20Intelligence.md) |
 | PrismaX | [Official](https://www.prismax.ai/)、[GitHub](https://github.com/PrismaXAI)、[X](https://x.com/PrismaXai) | [Quick Note: π0.5 Inference in 16 GB](https://www.prismax.ai/blog/pi05-inference-in-16gb) +1 | 1 | 2 | 2 | 由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。 机器人数据采集… | [查看档案](companies/PrismaX.md) |
 | Project Prometheus | [Website](https://prometheus.co/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，… | [查看档案](companies/Project%20Prometheus.md) |
-| Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) | 1 | 1 | 2 | MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。 | [查看档案](companies/Pulkit%20Agrawal.md) |
 | Robocurve | [official\_website](https://robocurve.ai/) | [Robocurve — Real-world evaluations of physica…](https://robocurve.ai/) | 1 | 1 | 3 | 页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表 | [查看档案](companies/Robocurve.md) |
 | RoboDojo Benchmark | [GitHub](https://github.com/robodojo-benchmark) | [RoboDojo: A Unified Sim-and-Real Benchmark fo…](https://arxiv.org/abs/2607.04434) | 1 | 1 | 3 | 维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。 | [查看档案](companies/RoboDojo%20Benchmark.md) |
 | Ropedia | [GitHub](https://github.com/Ropedia)、[Hugging Face](https://huggingface.co/ropedia-ai) | [Ropedia/Ropedia-Xperience-2: Scene Registrati…](https://github.com/Ropedia/Ropedia-Xperience-2) +1 | 1 | 2 | 2 | 托管 Ropedia-Xperience-2 开源配准代码。 托管 Xperience 2 数据集。 | [查看档案](companies/Ropedia.md) |
@@ -289,7 +289,6 @@
 | Xiaomi Tech | [X](https://x.com/XiaomiTech_) | [Xiaomi Tech: 8 hours on the production line](https://x.com/XiaomiTech_/status/2117542298238222588) | 1 | 1 | 2 | • 小米技术@XiaomiTech\_官方账号，非集团主页。 • 文章称人形机器人在汽车工厂连做8小时。 • 用于跟踪小米机器人试点，不代表… | [查看档案](companies/Xiaomi%20Tech.md) |
 | Yaskawa Electric Corporation | [official\_website](https://www.yaskawa-global.com/)、[Motoman战略合作官网](https://www.motoman.com/) | [Yaskawa MOTOMAN Production Reaches 500,000 un…](https://www.yaskawa-global.com/newsrelease/news/38960) +1 | 2 | 2 | 5 | 提供官方工业机器人出货规模证明 Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。 | [查看档案](companies/Yaskawa%20Electric%20Corporation.md) |
 | Zebra Robotics Automation | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Zebra%20Robotics%20Automation.md) |
-| zhourui9813 | [Hugging Face](https://huggingface.co/zhourui9813) | [DexRoam\_Realworld\_Data (Push Chair and Close …](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data) | 1 | 1 | 2 | DexRoam 数据集发布入口。 | [查看档案](companies/zhourui9813.md) |
 | Zipline | [official\_site](https://www.zipline.com/) | [Zipline Raises \$1.5 Billion to Build Nationwi…](https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network) | 1 | 1 | 5 | Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。 | [查看档案](companies/Zipline.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [一目科技 R-AGI 物理智能开放生态与五地协同网络](https://www.yimu.ai/zh-cn/ecosystem) +2 | 1 | 3 | 2 | 同主体官网入口。 | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
 | 优必选 (UBTECH Robotics) | [Official Website](https://www.ubtrobot.com/) | [UBTECH ROBOTICS CORP LTD Interim Results Anno…](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) | 1 | 1 | 3 | 港股代码 09880.HK。 | [查看档案](companies/%E4%BC%98%E5%BF%85%E9%80%89%20%28UBTECH%20Robotics%29.md) |

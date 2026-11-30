@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：arXiv 作者检索入口（Ari Spiesberger）
+- 核心定位与说明：arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本） arXiv 作者检索入口（Ari Spiesberger）
 - 关联账号与官方入口：
+  - GitHub（Ari Spiesberger (GitHub)）：[账号主页](https://github.com/AriSpiesberger) · 登记对象 `digest-publisher-45d0894233a6721a6eb778da` — arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本）
   - arXiv（Ari Spiesberger）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) · 登记对象 `digest-publisher-ebed69a6b6fe0cb79db8e8ca` — arXiv 作者检索入口（Ari Spiesberger）
 
 <!-- curated-profile:begin -->

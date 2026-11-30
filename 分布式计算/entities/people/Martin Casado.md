@@ -2,7 +2,7 @@
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
-- 主体类别：🏢 公司与产业主体 (Companies)
+- 主体类别：👤 个人与学者 (People)
 - 核心定位与说明：主导 a16z 基础设施投资。
 - 关联账号与官方入口：
   - X（Martin Casado）：[账号主页](https://x.com/martin_casado) · 登记对象 `digest-publisher-a79e733c868fdabc5ce19f71` — 主导 a16z 基础设施投资。

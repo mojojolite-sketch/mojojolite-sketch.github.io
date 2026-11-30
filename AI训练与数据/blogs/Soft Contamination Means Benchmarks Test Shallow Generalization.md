@@ -138,7 +138,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 一手材料：
 
-- Soft Contamination Means Benchmarks Test Shallow Generalization · Arb Research (Spiesberger et al.) · [原站](https://arxiv.org/abs/2602.12413) · [主体档案：Arb Research](../entities/labs/Arb%20Research.md) / [主体档案：Ari Spiesberger](../entities/companies/Ari%20Spiesberger.md) / [主体档案：Ari Spiesberger](../entities/people/Ari%20Spiesberger.md) · [本地原件](../../../raw/e8a802ec719c8afc6ad5c4136796898d9be541a6a4a53d2803e54d2d2c72da54)
+- Soft Contamination Means Benchmarks Test Shallow Generalization · Arb Research (Spiesberger et al.) · [原站](https://arxiv.org/abs/2602.12413) · [主体档案：Arb Research](../entities/labs/Arb%20Research.md) / [主体档案：Ari Spiesberger](../entities/people/Ari%20Spiesberger.md) · [本地原件](../../../raw/e8a802ec719c8afc6ad5c4136796898d9be541a6a4a53d2803e54d2d2c72da54)
   材料版本 `digest-material-e8a802ec719c8afc6ad5c4136796898d9be541a6a4a53d2803e54d2d2c72da54@1`；获取方式 `tg_approved_full_text`。
   > Authors: Ari Spiesberger\* (Arb Research), Juan J. — 原文提取
   > Training on benchmark test items is a classic way to overestimate generalization to unseen problems. — 原文提取

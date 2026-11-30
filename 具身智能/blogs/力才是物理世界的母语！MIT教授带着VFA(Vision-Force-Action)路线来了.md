@@ -87,7 +87,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 一手材料：
 
-- Actuate 26 | Force Intelligence: A Path to General Dexterity by Pulkit Agrawal · Pulkit Agrawal / Foxglove Actuate · [原站](https://www.youtube.com/watch?v=42TLt69ajes) · [主体档案：Eka Robotics](../entities/companies/Eka%20Robotics.md) / [主体档案：Foxglove](../entities/companies/Foxglove.md) / [主体档案：Pulkit Agrawal](../entities/companies/Pulkit%20Agrawal.md) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1L-YYau5Ia0X1l9ZMPhW9JXd-2G5Bu76t/view?usp=drivesdk)
+- Actuate 26 | Force Intelligence: A Path to General Dexterity by Pulkit Agrawal · Pulkit Agrawal / Foxglove Actuate · [原站](https://www.youtube.com/watch?v=42TLt69ajes) · [主体档案：Eka Robotics](../entities/companies/Eka%20Robotics.md) / [主体档案：Foxglove](../entities/companies/Foxglove.md) / [主体档案：Pulkit Agrawal](../entities/people/Pulkit%20Agrawal.md) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1L-YYau5Ia0X1l9ZMPhW9JXd-2G5Bu76t/view?usp=drivesdk)
   材料版本 `digest-material-9ced34690082adac3789ae4b4b6339a283b3788fab9b47a3b3f9e3f8cdc5d585@1`；获取方式 `notebooklm_youtube_transcript`。
   > good afternoon everyone i'm Pulkit i'm the co-founder and CEO of Echar Robotics MIT professor and previously co-founder of Safelyu and today I'm going to talk to you about robotics and manipulation you know trillions of dollars — 原文提取
   > takes you from point A to B faster than you would go if you were just walking that's the same reason you use a calculator it does math faster than we can do in our heads and perhaps same reason many of you in the room are using — 原文提取

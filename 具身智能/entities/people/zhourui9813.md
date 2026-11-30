@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：DexRoam 策略训练仓库维护者。
+- 核心定位与说明：DexRoam 策略训练仓库维护者。 DexRoam 数据集发布入口。
 - 关联账号与官方入口：
   - GitHub（zhourui9813）：[账号主页](https://github.com/zhourui9813) · 登记对象 `digest-publisher-3f43a7baf2868ef2b265d7c7` — DexRoam 策略训练仓库维护者。
+  - Hugging Face（zhourui9813）：[账号主页](https://huggingface.co/zhourui9813) · 登记对象 `digest-publisher-8331fd1ef78ba07100fd1339` — DexRoam 数据集发布入口。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -55,3 +56,5 @@
   > DexRoam unlocks motion-level human data for mobile bimanual dexterous manipulation by transforming egocentric whole-body demonstrations into a continuous, coupled, robot-compatible action space. — 原文提取
 - DexRoam-Policy-Training: OpenPI π0.5 & GR00T N1.7 VLA Training Code（zhourui9813 (GitHub)）· [原站](https://github.com/zhourui9813/DexRoam-Policy-Training) · [本地原件](../../../../raw/722581810ccfeb4ee36757b39a13a761b9f85a42d4cdcc83c513a716d62f5012) · 版本 `digest-material-722581810ccfeb4ee36757b39a13a761b9f85a42d4cdcc83c513a716d62f5012@1`
   > This repository contains the VLA training code for DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations, built on the OpenPI π0.5 codebase from Physical Intelligence and the Isaac GR00T N1.7 codebase from NVIDIA. — 原文提取
+- DexRoam\_Realworld\_Data (Push Chair and Close Laptop 50-Episode Sample)（zhourui9813 (Hugging Face)）· [原站](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data) · [本地原件](../../../../raw/0786b946076f1d440d236d9ec3617448fcc5e19128d9a58a26aebfffbe107580) · 版本 `digest-material-0786b946076f1d440d236d9ec3617448fcc5e19128d9a58a26aebfffbe107580@1`
+  > This repository contains real-robot demonstrations of an Astribot robot pushing a chair and then closing a laptop. — 原文提取

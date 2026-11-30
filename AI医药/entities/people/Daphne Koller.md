@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
-- 关联账号与官方入口：—
+- 核心定位与说明：insitro 创始人兼 CEO
+- 关联账号与官方入口：
+  - Official Profile（Daphne Koller）：[机构／作者主页](https://www.insitro.com/people/) · 登记对象 `digest-publisher-e577e8c0a8b0ab680f874c39` — insitro 创始人兼 CEO
 
 <!-- curated-profile:begin -->
 Daphne Koller（达芙妮·科勒）是机器学习与计算生物学领域学者及创业者，现任 insitro 创始人兼 CEO（2018 年创立至今）。她曾任斯坦福大学计算机科学系终身教授，研究方向涵盖概率图模型与生物信息学，获麦克阿瑟天才奖（MacArthur Fellowship）；2012 年联合创立在线教育平台 Coursera 并曾任联合 CEO，后出任 Alphabet 旗下抗衰老公司 Calico 首席计算官。2018 年创立 insitro 后，Koller 主导「以自动化湿实验为 AI 生成高可信扰动数据」路线，在公司官方 Substack《Deep Phenotype》撰写《Drug Discovery Has No Magic Wands》系列长文，系统阐述药物研发的核心瓶颈在于人体因果机制而非单纯分子生成能力，并推动公司在 2026 年向临床阶段转型。
@@ -31,3 +32,8 @@ Daphne Koller（达芙妮·科勒）是机器学习与计算生物学领域学�
 > 这是 insitro 实验室里真实发生过的事故，被 Daphne Koller 写进了 11 月 5 日的第三篇长文。八年里这家公司在湿实验室踩过的坑，她一次摊开了讲。文章标题很简单，《Getting Data to Grow in a Dish》，让数据在培养皿里长出来。
 
 > 她后面给出的那张账单，比这起事故更抓人。一次全基因组筛选，从 52 个人周压到 4 个，从 27.5 块板压到 10 块，试剂从 20 万美元压到 5 万。52 个人周是什么概念，等于一个人不吃不喝干满一年。
+
+关联一手材料：
+
+- Drug Discovery Has No Magic Wands Part 3: Getting Data to Grow in a Dish（insitro (Deep Phenotype)）· [原站](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) · [本地原件](../../../../raw/1bdcf821cf282d0e0a2b0211112eedd1039ff1ddd7106649f9c755edd50415ef) · 版本 `digest-material-1bdcf821cf282d0e0a2b0211112eedd1039ff1ddd7106649f9c755edd50415ef@1`
+  > \_Suppose you were handed the recipes of Joël Robuchon, who earned more Michelin stars than any chef in history, along with his equipment and a skilled crew. Could you serve his dishes at his standard, night after night? — 原文提取

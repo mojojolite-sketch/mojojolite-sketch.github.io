@@ -51,6 +51,6 @@
 - ← Sahil Bhaiwala · 任职 / 隶属（rule_verified/verified）
 - ← Garrett Lord · 创立（rule_verified/verified）
 - ← Nishant Ranka · 任职 / 隶属（rule_verified/verified）
-- ← [Jonas Mueller](../companies/Jonas%20Mueller.md) · 任职 / 隶属（rule_verified/verified）
+- ← [Jonas Mueller](../people/Jonas%20Mueller.md) · 任职 / 隶属（rule_verified/verified）
 - ← Nick Magazine · 任职 / 隶属（rule_verified/verified）
 - ← Steve Kelling · 任职 / 隶属（rule_verified/verified）

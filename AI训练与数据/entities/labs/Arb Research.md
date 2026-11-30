@@ -37,7 +37,7 @@
 - → Charles University · 合作 / 联合研发（rule_verified/verified）
 - ← Juan J. Vazquez · 任职 / 隶属（rule_verified/verified）
 - ← Peli Grietzer · 任职 / 隶属（rule_verified/verified）
-- ← [Ari Spiesberger](../companies/Ari%20Spiesberger.md) · 任职 / 隶属（rule_verified/verified）
+- ← [Ari Spiesberger](../people/Ari%20Spiesberger.md) · 任职 / 隶属（rule_verified/verified）
 - ← Nicky Pochinkov · 任职 / 隶属（rule_verified/verified）
 - ← Gavin Leech · 任职 / 隶属（rule_verified/verified）
 - → University of Oxford · 合作 / 联合研发（rule_verified/verified）
