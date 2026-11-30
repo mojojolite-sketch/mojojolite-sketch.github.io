@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>高营养密度饮食：第一性原理四层框架、活性成分图谱与实操拼盘</title>
+<link rel="stylesheet" href="../../../assets/leuchtturm-base.css">
+<style>
+  .notebook-sheet {
+    max-width: 1140px;
+    padding: 32px 44px 60px;
+  }
+  .page-header-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+  .page-header-links a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(38, 35, 30, 0.28);
+    text-transform: none;
+    letter-spacing: 0.01em;
+    font-size: 12px;
+  }
+  .page-header-links a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .hero-title {
+    font-size: 26px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+  }
+  .hero-sub {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 13.5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .thesis-box {
+    background: var(--paper-alt);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 15px 18px;
+    margin: 16px 0 26px;
+  }
+  .thesis-box h2 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+  }
+  .thesis-box p {
+    margin: 0 0 8px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .thesis-box p:last-child {
+    margin-bottom: 0;
+  }
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+    margin: 28px 0 14px;
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  .sec-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  .chart-frame {
+    background: rgba(250, 247, 239, 0.84);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 14px;
+    margin-bottom: 16px;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 12px 0 20px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: rgba(250, 247, 239, 0.78);
+  }
+  .cmp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .cmp-table th,
+  .cmp-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    vertical-align: top;
+  }
+  .cmp-table th {
+    background: var(--paper-alt);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11.5px;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .cmp-table tr:last-child td {
+    border-bottom: none;
+  }
+  .tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .tag-red {
+    color: var(--accent);
+    background: rgba(139, 58, 43, 0.09);
+    border: 1px solid rgba(139, 58, 43, 0.25);
+  }
+  .tag-blue {
+    color: var(--ink-blue);
+    background: rgba(35, 75, 94, 0.09);
+    border: 1px solid rgba(35, 75, 94, 0.25);
+  }
+  .tag-warn {
+    color: #8c5312;
+    background: rgba(154, 91, 19, 0.10);
+    border: 1px solid rgba(154, 91, 19, 0.28);
+  }
+  .tag-ink {
+    color: var(--ink);
+    background: rgba(38, 35, 30, 0.06);
+    border: 1px solid rgba(38, 35, 30, 0.20);
+  }
+  .clash-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 14px;
+    margin: 14px 0 22px;
+  }
+  .slot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+    margin: 14px 0 22px;
+  }
+  .card {
+    background: rgba(250, 247, 239, 0.84);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 14px 16px;
+  }
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  .card p, .card li {
+    margin: 0 0 7px;
+    font-size: 13.5px;
+    line-height: 1.62;
+  }
+  .card p:last-child, .card li:last-child {
+    margin-bottom: 0;
+  }
+  .card ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .layer-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    margin: 10px 0 22px;
+  }
+  .baseline-strip {
+    background: var(--paper-alt);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin: 10px 0 16px;
+    font-size: 13.5px;
+    line-height: 1.62;
+  }
+  .baseline-strip p {
+    margin: 0 0 6px;
+  }
+  .baseline-strip p:last-child {
+    margin-bottom: 0;
+  }
+  .falsify-box {
+    background: rgba(35, 75, 94, 0.05);
+    border: 1px solid rgba(35, 75, 94, 0.26);
+    border-left: 4px solid var(--ink-blue);
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin: 14px 0 22px;
+  }
+  .falsify-box h3 {
+    margin: 0 0 8px;
+    font-size: 14.5px;
+    color: var(--ink-blue);
+  }
+  .falsify-box ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .falsify-box li {
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin-bottom: 7px;
+  }
+  .falsify-box li:last-child {
+    margin-bottom: 0;
+  }
+  .src-drawer {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+  .src-drawer summary {
+    cursor: pointer;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    color: var(--ink);
+  }
+  .src-drawer summary:hover {
+    color: var(--accent);
+  }
+  .src-list {
+    margin: 10px 0 0;
+    padding-left: 18px;
+    font-size: 12.5px;
+    line-height: 1.7;
+  }
+  a.inline-ref {
+    color: var(--ink-blue);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(35, 75, 94, 0.30);
+  }
+  a.inline-ref:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  @media (max-width: 720px) {
+    .notebook-sheet { padding: 22px 18px 44px; }
+    .hero-title { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<main class="notebook-sheet">
+  <header class="page-header">
+    <div>NUTRITION FIRST-PRINCIPLES TEARSHEET · Longevity · 2026-11-30</div>
+    <div class="page-header-links">
+      <a href="../../index.html">返回 Longevity 总览</a>
+      <a href="../../../index.html">返回工作台首页</a>
+    </div>
+  </header>
+
+  <h1 class="hero-title">高营养密度饮食：第一性原理四层框架、六类活性成分图谱与实操拼盘</h1>
+  <p class="hero-sub">单位热量约束下的营养优化 · 萝卜硫素 / 类胡萝卜素 / 多酚 / EPA+DHA / β-葡聚糖 / K2 · 对照 @ichardrv (飞鱼Fly) 50 元清单文献纠偏</p>
+
+  <section class="thesis-box">
+    <h2>核心判断</h2>
+    <p>1. 营养密度本质上是带热量约束的优化问题：<code>营养密度 = 有效营养素与活性成分 / 热量（kcal）</code>。普通成年人日均能耗天花板约 1,800–2,400 kcal，硬优先级依次为：1 宏量蛋白达标与剔除游离糖/超加工噪音 → 2 补齐高频微营养素缺口（镁、钾、维 D、K2、叶酸、胆碱、铁、锌、硒、B12、钙）→ 3 足量多元粘稠纤维与发酵食品 → 4 多来源植物次生代谢物轮换。底层未稳时，单靠蓝莓或番茄酱收益极小。</p>
+    <p>2. 飞鱼Fly 的 50 元/天清单在操作层避开了液态游离糖与超加工主轴，且无添加纯番茄酱配油脂（番茄红素乳糜微粒峰值 2.5 倍、AUC 3.8 倍）、沙丁鱼低汞高 EPA/DHA（0.013 ppm 汞）、菠菜高镁（约 79 mg/100g）与钢切燕麦 β-葡聚糖均获临床或官方成分数据支持；但将花生油/大豆油一律定性为「炎症油」与涵盖 15 项人体 RCT 的系统综述（PMID 22889633）相悖，且限制红肉和牛奶后存在总蛋白及铁/锌/B12/钙缺口风险。</p>
+    <p>3. 脱离网红食材清单的长期可行解是「6 槽位模组化轮换（2–3 天周期覆盖全谱）+ 3–6 个月血液指标校准（ApoB/LDL-C、TG/HDL、空腹胰岛素、HbA1c、hs-CRP、25(OH)D、铁蛋白、维生素 B12、同型半胱氨酸）」。</p>
+  </section>
+
+  <div class="sec-head">
+    <h2>01 · 第一性原理四层系统（单位热量下的优先级层级）</h2>
+    <span class="sec-code">FIG 1 · FOUR-LAYER STACK</span>
+  </div>
+
+  <div class="chart-frame">
+    <svg viewBox="0 0 920 356" role="img" aria-label="高营养密度饮食第一性原理四层优先级架构">
+      <rect x="0" y="0" width="920" height="356" rx="6" fill="#faf7ef" stroke="#dcd3c0" />
+
+      <rect x="40" y="24" width="840" height="68" rx="4" fill="#efe9d8" stroke="#8b3a2b" stroke-width="1.8" />
+      <text x="60" y="51" font-size="13.5" fill="#8b3a2b">L1 底盘层 · 结构与能量底盘（优先级最高）</text>
+      <text x="60" y="74" font-size="12" fill="#26231e">蛋白达标（1.2–1.6 g/kg/天）+ 必需脂肪酸 + 剔除游离糖、精制淀粉与反复高温油炸过氧化物</text>
+
+      <rect x="40" y="106" width="840" height="68" rx="4" fill="#faf7ef" stroke="#234b5e" stroke-width="1.6" />
+      <text x="60" y="133" font-size="13.5" fill="#234b5e">L2 辅因子层 · 必需维生素与矿物质</text>
+      <text x="60" y="156" font-size="12" fill="#26231e">补齐高频现代短板：镁、钾、维 D、维 K2、叶酸、胆碱，以及少红肉/海产人群易缺的铁、锌、硒、B12、钙</text>
+
+      <rect x="40" y="188" width="840" height="68" rx="4" fill="#faf7ef" stroke="#26231e" stroke-width="1.4" />
+      <text x="60" y="215" font-size="13.5" fill="#26231e">L3 微生态层 · 肠道菌群燃料与发酵产物</text>
+      <text x="60" y="238" font-size="12" fill="#26231e">粘稠可溶性纤维（β-葡聚糖、豆类）+ 抗性淀粉 + 发酵食品 → 结肠产丁酸稳固肠屏障并加速胆汁酸排泄降 LDL</text>
+
+      <rect x="40" y="270" width="840" height="68" rx="4" fill="#faf7ef" stroke="#8c5312" stroke-width="1.4" />
+      <text x="60" y="297" font-size="13.5" fill="#8c5312">L4 活性物层 · 植物次生代谢物与生物活性物质</text>
+      <text x="60" y="320" font-size="12" fill="#26231e">十字花科硫化物、类胡萝卜素、多酚等 → 轻度刺激 Nrf2 内源性抗氧化酶上调（Hormesis）及菌群代谢转化</text>
+    </svg>
+  </div>
+
+  <div class="layer-list">
+    <div class="card">
+      <h3>L1 结构与能量底盘 <span class="tag tag-red">必需优先级 1</span></h3>
+      <p>包含必需氨基酸（亮氨酸驱动肌肉合成）、必需脂肪酸（Omega-3 与 Omega-6）以及碳水化合物。核心任务是在 1,800–2,400 kcal 预算内先锁住蛋白质与必需脂质，把含糖饮料、精制点心和反复油炸食物这些纯热量噪音从盘子里清出去。</p>
+    </div>
+    <div class="card">
+      <h3>L2 代谢辅因子 <span class="tag tag-blue">防隐性短板</span></h3>
+      <p>人体无法自造矿物质与大部分维生素。现代膳食很少全面缺乏所有维生营养素，缺口高度集中在镁（ATP 供能）、钾（对冲高钠血压张力）、维 D、维 K2（钙代谢导向）、叶酸、胆碱及少红肉海产者的铁/锌/硒/B12/钙。</p>
+    </div>
+    <div class="card">
+      <h3>L3 菌群燃料与发酵产物 <span class="tag tag-ink">肠屏障与胆固醇</span></h3>
+      <p>膳食纤维经结肠菌群发酵为短链脂肪酸（丁酸）滋养肠上皮并降低低度炎症。粘稠可溶性纤维（燕麦 β-葡聚糖、奇亚籽、豆类）同时结合胆汁酸排出，促使肝脏消耗血液 LDL 胆固醇重新合成胆汁酸并平抑餐后血糖峰。</p>
+    </div>
+    <div class="card">
+      <h3>L4 植物次生代谢物 <span class="tag tag-warn">小剂量多来源</span></h3>
+      <p>原为植物抵御紫外线与病虫的防御分子，非传统缺乏症意义的必需营养素。人体低剂量摄入后主要通过激活 Nrf2 通路上调谷胱甘肽等内源性抗氧化系统，或作为类益生元被菌群改造成抗炎小分子。</p>
+    </div>
+  </div>
+
+  <div class="sec-head">
+    <h2>02 · 六大高证据活性成分与「XX素」系统图谱</h2>
+    <span class="sec-code">TABLE 1 · BIOACTIVE MATRIX</span>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>成分家族</th>
+          <th>代表「XX素」</th>
+          <th>核心生理机制</th>
+          <th>高密度代表食材</th>
+          <th>吸收与烹调关键（常见踩坑点）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>十字花科硫化物<br><span class="tag tag-red">Nrf2 激活主力</span></td>
+          <td>萝卜硫素（Sulforaphane）</td>
+          <td>强效激活 Nrf2 转录通路，上调谷胱甘肽合成与 II 相解毒酶系统</td>
+          <td>西兰花嫩芽（浓度显著高于成熟植株）、西兰花、羽衣甘蓝、芥蓝、芝麻菜</td>
+          <td>前体需黑芥子酶催化生成，高温久煮会灭活酶 → 切碎静置 30 分钟后轻蒸或快炒，或搭配生白萝卜泥/少许芥末补酶</td>
+        </tr>
+        <tr>
+          <td>类胡萝卜素<br><span class="tag tag-warn">脂溶性抗氧化</span></td>
+          <td>番茄红素（Lycopene）、叶黄素（Lutein）、玉米黄质、β-胡萝卜素</td>
+          <td>嵌入细胞膜抑制脂质过氧化；叶黄素与玉米黄质富集于视网膜黄斑；番茄红素关联血管内皮保护</td>
+          <td>无添加纯番茄酱（番茄红素）、菠菜/羽衣甘蓝/蛋黄（叶黄素）、胡萝卜/南瓜（β-胡萝卜素）</td>
+          <td>锁在植物细胞壁内且高度脂溶性 → 须热加工破坏细胞壁 + 同餐摄入油脂（临床测得纯番茄酱配玉米油/橄榄油吸收率达鲜番茄 2.5–3.8 倍）</td>
+        </tr>
+        <tr>
+          <td>多酚类（Polyphenols）<br><span class="tag tag-blue">血管内皮与菌群</span></td>
+          <td>花青素、儿茶素（EGCG）、橄榄多酚（羟基酪醇）、可可黄烷醇、绿原酸</td>
+          <td>促进血管内皮一氧化氮（NO）舒张、减轻餐后氧化应激并调节结肠菌群结构</td>
+          <td>蓝莓/黑莓/桑葚/紫甘蓝、绿茶/抹茶、特级初榨橄榄油、非碱化纯可可粉、浅中烘黑咖啡</td>
+          <td>直接入血比例低，主要靠菌群代谢转化 → 多种原型食材小剂量日常轮换优于高剂量浓缩补剂（高剂量绿茶 EGCG 提取物存在肝损伤风险）</td>
+        </tr>
+        <tr>
+          <td>海洋型 Omega-3<br><span class="tag tag-red">炎症消退介质</span></td>
+          <td>EPA、DHA</td>
+          <td>重塑细胞膜磷脂流动性、合成促炎症消退介质（Resolvins）并降低血浆甘油三酯</td>
+          <td>沙丁鱼、鲭鱼、凤尾鱼、鲱鱼、野生三文鱼/虹鳟（素食路径使用微藻油）</td>
+          <td>核桃与亚麻籽提供的植物 ALA 在人体向 EPA/DHA 转化率通常低于 10%，无法完全替代海洋来源</td>
+        </tr>
+        <tr>
+          <td>功能性纤维与真菌活性物<br><span class="tag tag-ink">代谢稳态与线粒体</span></td>
+          <td>β-葡聚糖、抗性淀粉（RS）、麦角硫因（Ergothioneine）</td>
+          <td>粘稠纤维结合胆汁酸降 ApoB/LDL-C；抗性淀粉结肠产丁酸；麦角硫因经人体专属转运蛋白 OCTN1 进入线粒体抗氧化</td>
+          <td>钢切燕麦/燕麦麸、青稞/大麦、鹰嘴豆/黑豆/扁豆、香菇/舞茸/平菇等菌菇、冷藏复热杂粮</td>
+          <td>燕麦选钢切或完整压片以保物理粘度，避开过度粉碎的速溶糊化燕麦粉；菌菇加少许油熟食风味与吸收更佳</td>
+        </tr>
+        <tr>
+          <td>发酵活性物与特定微营养素<br><span class="tag tag-blue">微生态与膜磷脂</span></td>
+          <td>维生素 K2（MK-7）、后生元、胆碱（Choline）</td>
+          <td>K2 激活骨钙素与 MGP 调控钙沉积去向；发酵食品提升菌群多样性并下调炎症因子；胆碱支撑极低密度脂蛋白输出与乙酰胆碱合成</td>
+          <td>纳豆（K2 密度极高）、无糖酸奶/开菲尔、低盐泡菜、全蛋蛋黄（胆碱主力）</td>
+          <td>选购酸奶优先核对配料表仅含生牛乳与发酵菌种，避开「风味发酵乳」中的额外添加糖</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec-head">
+    <h2>03 · 对照库内文献复核 @ichardrv (飞鱼Fly) 50 元清单</h2>
+    <span class="sec-code">FIG 2 · EVIDENCE AUDIT</span>
+  </div>
+
+  <div class="clash-grid">
+    <div class="card">
+      <h3>实证成立 · 建议保留的选品骨架 <span class="tag tag-blue">核查通过</span></h3>
+      <ul>
+        <li>去游离糖与超加工主轴成立：以原型食材替代含糖饮料与精制米面，与 <a class="inline-ref" href="../../index.html#blog=How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md">Robert Lustig 导读</a> 引用的 6 个月 RCT（PMID 22205311，每日 1 L 蔗糖饮料抬高肝脂 132%–143%）方向一致。</li>
+        <li>纯番茄酱 + 油脂组合成立：<a class="inline-ref" href="../../index.html#blog=%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md">原导读核查</a> 确认 Gärtner 1997（PMID 9209178）与 Fielding 2005（PMID 15927929）实测，无油鲜番茄几乎不抬高血浆番茄红素，熟制番茄酱配油效率成倍放大。</li>
+        <li>高密度蔬菜与低汞小鱼排序成立：菠菜镁含量约 79 mg/100g（大白菜约 8–10 mg/100g）；沙丁鱼平均汞仅约 0.013 ppm 且 EPA+DHA 约 1.2–1.5 g/100g；干钢切燕麦提供约 3–4 g/100g β-葡聚糖。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>必须纠偏的四处认知与实操盲区 <span class="tag tag-warn">边界修正</span></h3>
+      <ul>
+        <li>种子油「炎症油」二分法缺乏人体实证：Johnson &amp; Fritsche 2012 汇总 15 项人体 RCT（PMID 22889633）证明，在健康人中增加膳食亚油酸并不升高 CRP、IL-6 或 TNF-α。风险真因在于外卖反复高温煎炸产生的脂质过氧化物；且特级初榨橄榄油烟点约 190–210°C 并含橄榄多酚护氧化，完全胜任中温快炒，不必局限凉拌。</li>
+        <li>蛋白总量与铁/锌/B12/钙隐性缺口：同时压低红肉与牛奶又强套 50 元预算时，容易导致每日总蛋白跌破训练人群需求并丢失血红素铁与锌。→ 每周加 1–2 次贝类（青口/蛤蜊/生蚝的锌、B12、铁、硒密度远超鸡胸肉）或少量瘦牛肉，乳糖耐受者保留无糖希腊酸奶或低脂奶。</li>
+        <li>遗漏四类极高性价比拼图：豆类（黑豆/鹰嘴豆/扁豆/豆腐补钾镁叶酸与可溶性纤维）、菌菇类（补麦角硫因与真菌多糖）、葱蒜姜香辛料（大蒜素/姜黄+黑胡椒提升多酚硫化物密度而不占热量）、以及每月 1–2 次每次约 50 g 动物肝脏（高密度维 A/B12/铁/铜）。</li>
+        <li>菠菜草酸与 50 元生鲜价格现实：长期大量生吃或未焯水菠菜易干扰钙铁吸收并抬高肾结石风险 → 务必沸水焯 30–60 秒倒掉汤水，并与油菜、羽衣甘蓝、西兰花轮换；一线城市每天鲜蓝莓+夏威夷果+纳豆通常需 70–110 元/天，压入 50 元预算需靠冷冻浆果 + 罐装沙丁鱼 + 干燕麦/干豆 + 时令深绿菜实现。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec-head">
+    <h2>04 · 6 槽位模组化拼盘与 3–6 个月血检校准</h2>
+    <span class="sec-code">FIG 3 · MODULAR PROTOCOL</span>
+  </div>
+
+  <div class="baseline-strip">
+    <p>步骤 1 · 先锁蛋白基线与减法约束：按目标体重配置 <code>1.2–1.6 g/kg/天</code> 蛋白质（例：70 kg 成人每日约 85–110 g，平摊到 2–3 餐，每餐 30–40 g 蛋白，约合 150 g 熟肉鱼或 3 枚鸡蛋 + 200 g 豆腐/无糖希腊酸奶）；同步清空含糖饮料、精制烘焙与配料表冗长的超加工零食。</p>
+    <p>步骤 2 · 按 2–3 天周期填满下述 6 个槽位，无需单顿强求全齐。</p>
+  </div>
+
+  <div class="slot-grid">
+    <div class="card">
+      <h3>槽位 A · 蛋白与海洋脂质 <span class="tag tag-red">每餐必选</span></h3>
+      <p>鸡蛋、禽胸/去皮腿肉、虾仁、豆腐与毛豆日常轮换；每周 2–3 次小型多脂海鱼（沙丁鱼、鲭鱼、三文鱼）；每周 1 次贝类（蛤蜊、青口或生蚝）封堵锌、B12、铁、硒短板。</p>
+    </div>
+    <div class="card">
+      <h3>槽位 B · 深色蔬菜双拼 <span class="tag tag-blue">400–500 g/天</span></h3>
+      <p>每天至少同时配置 1 份十字花科（西兰花、羽衣甘蓝、芥蓝或紫甘蓝，切后静置再轻蒸保黑芥子酶）+ 1 份深绿/橙红蔬果（焯水菠菜、油菜、胡萝卜或熟番茄/纯番茄酱）。</p>
+    </div>
+    <div class="card">
+      <h3>槽位 C · 慢碳水与粘稠纤维 <span class="tag tag-ink">按活动量调节</span></h3>
+      <p>钢切燕麦、藜麦、大麦/青稞、黑米糙米、鹰嘴豆/扁豆/黑豆及冷藏复热杂粮。久坐工作日减量防热量溢出，大重量力量或长时耐力训练前后按需上调碳水。</p>
+    </div>
+    <div class="card">
+      <h3>槽位 D · 低糖浆果与坚果种子 <span class="tag tag-warn">每日 1 小份</span></h3>
+      <p>冷冻或鲜浆果（蓝莓、黑莓、草莓 50–100 g）搭配原味混合坚果种子（核桃、杏仁、南瓜子、奇亚籽或研磨亚麻籽），坚果总量控在 20–30 g/天防止脂肪热量挤占蛋白预算。</p>
+    </div>
+    <div class="card">
+      <h3>槽位 E · 发酵食品与香辛饮品 <span class="tag tag-blue">每日小份</span></h3>
+      <p>无糖酸奶/开菲尔、纳豆或低盐发酵泡菜；搭配现磨黑咖啡或绿茶、非碱化纯可可粉，烹调常态化加入蒜泥、姜、黑胡椒与迷迭香等干燥香草。</p>
+    </div>
+    <div class="card">
+      <h3>槽位 F · 烹调油脂温度分层 <span class="tag tag-ink">防脂质过氧化</span></h3>
+      <p>凉拌与出锅淋油用特级初榨橄榄油（保留橄榄多酚，微辣感通常对应更高多酚）；中高温快炒用初榨橄榄油、山茶油或高油酸菜籽油，避免冒烟久煎与反复回锅油。</p>
+    </div>
+  </div>
+
+  <div class="baseline-strip">
+    <p>步骤 3 · 3–6 个月血液客观校准（不以主观体感替代化验）：血脂核心盯 <code>ApoB</code>（或非 HDL-C/LDL-C）与 <code>甘油三酯/HDL</code> 比值；糖代谢看 <code>空腹胰岛素</code> 与 <code>HbA1c</code>；炎症与微营养素高频缺口看 <code>hs-CRP</code>、<code>血清 25(OH)D</code>、<code>铁蛋白</code>、<code>维生素 B12</code> 与 <code>同型半胱氨酸</code>。室内办公人群即便规律吃鱼蛋，血清 25(OH)D 仍常偏低，明确缺口宜用单一低成本补剂兜底而非靠超量进食。</p>
+  </div>
+
+  <section class="falsify-box">
+    <h3>边界与可反驳条件</h3>
+    <ul>
+      <li>反驳条件 1（亚油酸植物油致炎假说回归）：若后续多中心、>= 12 周等热量人体 RCT（N >= 200）在非反复高温油炸条件下证实，未氧化大豆油或花生油较特级初榨橄榄油显著推升健康成人血清 hs-CRP、IL-6 或 TNF-α（>= 20%，P &lt; 0.05），则本框架对「拉黑种子油」的纠偏须回调。</li>
+      <li>反驳条件 2（运动耗竭下的碳水与钠机制反转）：在大重量抗阻与 > 60–75 分钟高汗量耐力场景下，快吸收游离糖与钠电解质从久坐代谢噪音反转为肌糖原回填（AIS Group A / ISSN 2017，PMID 28919842）与维持血浆容量的必需工具；本页 L1「严格剔除游离糖」约束仅面向常规久坐与减脂人群（对照 <a class="inline-ref" href="../../index.html#blog=%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md">Bruce Qin 条件边界导读</a>）。</li>
+      <li>反驳条件 3（50 元全配齐预算界限）：若基于中国一二线城市公开商超零售价、严格配齐鲜浆果 >= 100 g/天、夏威夷果等坚果 >= 20 g/天、冷榨橄榄油、纳豆与 >= 1.2 g/kg 蛋白且满足 2,000 kcal 日能耗，连续 30 天实测小票均价稳定 <= 50 元/天，则本页对原清单存在预算挤压缩量或蛋白不足的判断将被推翻。</li>
+    </ul>
+  </section>
+
+  <details class="src-drawer">
+    <summary>附录 · 库内已核验导读与 PubMed 一手文献索引</summary>
+    <ul class="src-list">
+      <li><a class="inline-ref" href="../../index.html#blog=%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md">@ichardrv (飞鱼Fly) 50 元营养密度清单复核导读</a> · 对应番茄红素人体吸收试验 <a class="inline-ref" href="https://pubmed.ncbi.nlm.nih.gov/9209178/" target="_blank" rel="noopener">Gärtner et al. AJCN 1997 (PMID 9209178)</a>、<a class="inline-ref" href="https://pubmed.ncbi.nlm.nih.gov/15927929/" target="_blank" rel="noopener">Fielding et al. 2005 (PMID 15927929)</a> 与亚油酸炎症 RCT 系统综述 <a class="inline-ref" href="https://pubmed.ncbi.nlm.nih.gov/22889633/" target="_blank" rel="noopener">Johnson &amp; Fritsche 2012 (PMID 22889633)</a></li>
+      <li><a class="inline-ref" href="../../index.html#blog=How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md">Dr. Robert Lustig 糖与超加工食品代谢影响导读</a> · 6 个月液态蔗糖异位脂质 RCT <a class="inline-ref" href="https://pubmed.ncbi.nlm.nih.gov/22205311/" target="_blank" rel="noopener">Maersk et al. AJCN 2012 (PMID 22205311)</a></li>
+      <li><a class="inline-ref" href="../../index.html#blog=%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md">@qzhxjhj (Bruce Qin) 运动碳水与钠电解质条件边界导读</a> · <a class="inline-ref" href="https://pubmed.ncbi.nlm.nih.gov/28919842/" target="_blank" rel="noopener">ISSN 2017 营养时机声明 (PMID 28919842)</a></li>
+      <li><a class="inline-ref" href="../../index.html#blog=Mushrooms%20for%20the%20Mind%20%26%20Immune%20System%20_%20Paul%20Stamets.md">Paul Stamets 真菌多糖与菌丝体免疫证据边界导读</a></li>
+      <li><a class="inline-ref" href="../../index.html#blog=%E4%B8%B4%E5%BA%8A%E7%A0%94%E7%A9%B6_%E6%AF%8F%E6%97%A51000mg%E7%BB%B4%E7%94%9F%E7%B4%A0C%EF%BC%8C%E8%BF%9E%E7%BB%AD4%E6%9C%88%EF%BC%8C%E7%B3%96%E5%B0%BF%E7%97%85%E6%82%A3%E8%80%85%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%95%8F%E6%84%9F%E6%80%A7%E6%8F%90%E5%8D%8720%25%EF%BC%8C%E8%AE%A9%E8%91%A1%E8%90%84%E7%B3%96%E6%B6%88%E8%80%97%E8%83%BD%E5%8A%9B%E6%8F%90%E5%8D%8756%25%EF%BC%81%E5%B9%B6%E6%94%B9%E5%96%84%E8%82%8C%E8%82%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97.md">维生素 C 与肌肉胰岛素抵抗（Deakin University 2014–2026）导读</a></li>
+    </ul>
+  </details>
+</main>
+</body>
+</html>

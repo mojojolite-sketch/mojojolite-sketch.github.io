@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则 | Philipp Schmid (philschmid.de / @\_philschmid) | 3 | 有来源缺口 | [查看导读](%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md) |
 | 2026-11-28 | 英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus | NVIDIA LPR Lab (arXiv:2611.09891) | 2 | 有来源缺口 | [查看导读](%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md) |
 | 2026-11-28 | Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO | EO (@eoglobal) · Circleback 官方文档 & YC W24 | 6 | 有来源缺口 | [查看导读](Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md) |
 | 2026-11-28 | AI coding CEO isn't sure "engineering" will exist … | Sources (Alex Heath) · Factory | 12 | 有来源缺口 | [查看导读](AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md) |
