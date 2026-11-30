@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Helvetica Neue', sans-serif">
+  <rect x="0" y="0" width="960" height="520" rx="8" fill="#FAF7F0"/>
+  <text x="34" y="34" fill="#1E563A" font-size="11" font-weight="600">WHOOP ALGORITHM TRANSPARENCY &amp; INDEPENDENT GOLD-STANDARD BENCHMARK (PSG / ECG)</text>
+  <text x="34" y="60" fill="#1F2421" font-size="18" font-weight="700">WHOOP 睡眠分期、心率/HRV 金标准对照及透明度边界（2020–2025）</text>
+  <text x="34" y="82" fill="#5A554C" font-size="12">来源：Miller et al. Sensors 2022 (PMC9412437, n=53) · Schyvens et al. Sleep Adv 2025 (PMC12038347, n=62) · Dial et al. Physiol Rep 2025 (PMC12367097, 536晚)</text>
+
+  <!-- Card 1: PSG Sleep Staging -->
+  <rect x="34" y="102" width="440" height="360" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34" y="102" width="440" height="5" rx="2" fill="#8B3A2B"/>
+  <text x="52" y="132" fill="#1F2421" font-size="14" font-weight="700">1. PSG 多导睡眠图对照：4 阶段分期 κ 与清醒识别短板</text>
+  <text x="52" y="152" fill="#5A554C" font-size="11.5">两阶段(睡/醒)敏感度高，但清醒期(Wake)特异度与深/浅睡阶段偏差显著</text>
+
+  <!-- Bar chart inside Card 1: Sleep Cohen's kappa -->
+  <text x="52" y="182" fill="#1F2421" font-size="12" font-weight="600">Schyvens 2025 (独立高校 PSG, n=20–41) · 4阶段 Cohen's κ</text>
+
+  <text x="52" y="210" fill="#2E322F" font-size="11.5">Apple Watch S8 (n=20)</text>
+  <rect x="210" y="198" width="160" height="16" rx="3" fill="#2B5B84"/>
+  <text x="378" y="210" fill="#1F2421" font-size="11.5" font-weight="600">κ = 0.53 (Wake 52.2%)</text>
+
+  <text x="52" y="236" fill="#2E322F" font-size="11.5">Fitbit Sense (n=37)</text>
+  <rect x="210" y="224" width="127" height="16" rx="3" fill="#5A7D6C"/>
+  <text x="345" y="236" fill="#1F2421" font-size="11.5">κ = 0.42 (Wake 48.8%)</text>
+
+  <text x="52" y="262" fill="#2E322F" font-size="11.5">WHOOP 4.0 (n=40)</text>
+  <rect x="210" y="250" width="112" height="16" rx="3" fill="#8B3A2B"/>
+  <text x="330" y="262" fill="#8B3A2B" font-size="11.5" font-weight="700">κ = 0.37 (Wake 40.1%)</text>
+
+  <text x="52" y="288" fill="#2E322F" font-size="11.5">Garmin Vivosmart 4</text>
+  <rect x="210" y="276" width="63" height="16" rx="3" fill="#9E978B"/>
+  <text x="281" y="288" fill="#5A554C" font-size="11.5">κ = 0.21 (Wake 29.4%)</text>
+
+  <line x1="52" y1="308" x2="456" y2="308" stroke="#E6E0D4" stroke-width="1"/>
+  <text x="52" y="330" fill="#1F2421" font-size="12" font-weight="600">WHOOP 4.0 相对 PSG 单晚结构偏差 (Schyvens 2025)</text>
+  <text x="52" y="352" fill="#2E322F" font-size="11.5">总睡眠时长 TST: +24.5 min (p=0.010, LoA -101 至 +150 min)</text>
+  <text x="52" y="372" fill="#8B3A2B" font-size="11.5">深睡 Deep (N3): +31.5 min (PSG 60.6 vs WHOOP 92.1 min, p&lt;0.001)</text>
+  <text x="52" y="392" fill="#2E322F" font-size="11.5">REM 睡眠: +15.3 min (p=0.017) · 浅睡 Light: -28.5 min (p=0.008)</text>
+  <text x="52" y="412" fill="#5A554C" font-size="11.5">对比 Miller 2022 (赞助实验室, WHOOP 3.0): κ=0.44, Deep -19.6 min</text>
+  <rect x="52" y="424" width="404" height="26" rx="4" fill="#FBF3F1" stroke="#DFC4BE" stroke-width="1"/>
+  <text x="62" y="441" fill="#8B3A2B" font-size="11">结论：可追踪长期趋势，但单晚 4 阶段分期不可替代临床 PSG</text>
+
+  <!-- Card 2: Nocturnal RHR & HRV vs ECG + Proprietary Box -->
+  <rect x="490" y="102" width="436" height="360" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="490" y="102" width="436" height="5" rx="2" fill="#1E563A"/>
+  <text x="508" y="132" fill="#1F2421" font-size="14" font-weight="700">2. 夜间 RHR / HRV 心电对照与算法黑盒边界</text>
+  <text x="508" y="152" fill="#5A554C" font-size="11.5">底层脉搏波 HRV 精度接近心电，但上层 Recovery / Strain 公式未开源</text>
+
+  <text x="508" y="182" fill="#1F2421" font-size="12" font-weight="600">Dial 2025 (独立 OSU/AFRL ECG 对照, 536 晚) · HRV MAPE</text>
+
+  <text x="508" y="210" fill="#2E322F" font-size="11.5">Oura Ring Gen 4</text>
+  <rect x="646" y="198" width="90" height="16" rx="3" fill="#1E563A"/>
+  <text x="744" y="210" fill="#1E563A" font-size="11.5" font-weight="600">5.96% (CCC=0.99)</text>
+
+  <text x="508" y="236" fill="#2E322F" font-size="11.5">Oura Ring Gen 3</text>
+  <rect x="646" y="224" width="108" height="16" rx="3" fill="#5A7D6C"/>
+  <text x="762" y="236" fill="#1F2421" font-size="11.5">7.15% (CCC=0.97)</text>
+
+  <text x="508" y="262" fill="#2E322F" font-size="11.5">WHOOP 4.0</text>
+  <rect x="646" y="250" width="123" height="16" rx="3" fill="#2B5B84"/>
+  <text x="777" y="262" fill="#2B5B84" font-size="11.5" font-weight="600">8.17% (CCC=0.94)</text>
+
+  <text x="508" y="288" fill="#2E322F" font-size="11.5">Garmin Fenix 6</text>
+  <rect x="646" y="276" width="158" height="16" rx="3" fill="#9E978B"/>
+  <text x="812" y="288" fill="#5A554C" font-size="11.5">10.52% (CCC=0.87)</text>
+
+  <line x1="508" y1="308" x2="908" y2="308" stroke="#E6E0D4" stroke-width="1"/>
+  <text x="508" y="330" fill="#1F2421" font-size="12" font-weight="600">算法透明度分层（已披露机制 vs 闭源商业黑盒）</text>
+  <text x="508" y="352" fill="#1E563A" font-size="11.5">已披露建模：COVID 呼吸率 GBDT 5 特征 (PLOS ONE 2020) 与 Healthspan</text>
+  <text x="508" y="370" fill="#1E563A" font-size="11.5">全因死亡率 Gompertz 公式 t=10*ln(HR) + SEM 去共线 (2025 白皮书)</text>
+  <text x="508" y="392" fill="#8B3A2B" font-size="11.5">未开源黑盒：PPG 滤波权重、4 阶段睡眠分类器、Recovery(0-100%)</text>
+  <text x="508" y="410" fill="#8B3A2B" font-size="11.5">与 Strain(0-21) 精确加权公式；BPI 无袖带血压曾收 FDA 警告信</text>
+  <rect x="508" y="424" width="400" height="26" rx="4" fill="#F2F7F4" stroke="#98BFA8" stroke-width="1"/>
+  <text x="518" y="441" fill="#1E563A" font-size="11">WHOOP 2025 回应：Dial 对照未对齐「末段 SWS 窗口」采样口径</text>
+
+  <text x="34" y="492" fill="#5A554C" font-size="11">注：PSG = 多导睡眠图；CCC = Lin 一致性相关系数；MAPE = 平均绝对百分比误差；LoA = 95% 一致性界限；BPI = Blood Pressure Insights。</text>
+</svg>

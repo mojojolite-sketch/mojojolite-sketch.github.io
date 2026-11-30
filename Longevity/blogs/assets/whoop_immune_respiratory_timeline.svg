@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Helvetica Neue', sans-serif">
+  <rect x="0" y="0" width="960" height="500" rx="8" fill="#FAF7F0"/>
+  <text x="34" y="34" fill="#1E563A" font-size="11" font-weight="600">WHOOP IMMUNE, INFECTION &amp; AUTONOMIC STRESS BIOMARKER EVIDENCE</text>
+  <text x="34" y="60" fill="#1F2421" font-size="18" font-weight="700">WHOOP 团队健康与免疫/感染预警实证：呼吸率变异性、新冠预测与疫苗免疫反应</text>
+  <text x="34" y="82" fill="#5A554C" font-size="12">来源：Miller &amp; Capodilupo PLOS ONE 2020 (PMC7728254) · Presby &amp; Capodilupo J Appl Physiol 2022 (PMC8816631) · Rentería Sports Health 2024 (PMC10333556)</text>
+
+  <!-- Panel 1: 30-day variability CV comparison -->
+  <rect x="34" y="102" width="286" height="340" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34" y="102" width="286" height="5" rx="2" fill="#2B5B84"/>
+  <text x="50" y="130" fill="#1F2421" font-size="13.5" font-weight="700">1. 为什么用呼吸率预警感染</text>
+  <text x="50" y="149" fill="#5A554C" font-size="11">25,000 名健康用户 × 30 晚 (75万晚基线)</text>
+
+  <text x="50" y="182" fill="#2E322F" font-size="11.5">夜间呼吸率 RR (15.53±1.42 rpm)</text>
+  <rect x="50" y="190" width="32" height="16" rx="3" fill="#1E563A"/>
+  <text x="90" y="202" fill="#1E563A" font-size="11.5" font-weight="700">CV 3.28% (SD 0.51 rpm)</text>
+
+  <text x="50" y="232" fill="#2E322F" font-size="11.5">静息心率 RHR (55.89±7.37 bpm)</text>
+  <rect x="50" y="240" width="84" height="16" rx="3" fill="#2B5B84"/>
+  <text x="142" y="252" fill="#1F2421" font-size="11.5">CV 8.60% (SD 4.83 bpm)</text>
+
+  <text x="50" y="282" fill="#2E322F" font-size="11.5">心率变异性 HRV (65.22±30.86 ms)</text>
+  <rect x="50" y="290" width="210" height="16" rx="3" fill="#8B3A2B"/>
+  <text x="50" y="324" fill="#8B3A2B" font-size="11.5" font-weight="600">CV 27.20% (日常波动极大，信噪比低)</text>
+
+  <line x1="50" y1="342" x2="304" y2="342" stroke="#E6E0D4" stroke-width="1"/>
+  <text x="50" y="364" fill="#2E322F" font-size="11.3">机制：HRV 受运动/饮酒/情绪干扰大；</text>
+  <text x="50" y="382" fill="#2E322F" font-size="11.3">夜间 RR 个体内变异仅 3.28%，一旦</text>
+  <text x="50" y="400" fill="#2E322F" font-size="11.3">发生下呼吸道/系统炎症即打破稳态。</text>
+  <text x="50" y="424" fill="#5A554C" font-size="10.8">Rentería 2024: 女运动员感染前 3 天 RR 显著升</text>
+
+  <!-- Panel 2: COVID-19 GBDT Detection & False Alert Boundary -->
+  <rect x="336" y="102" width="290" height="340" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="336" y="102" width="290" height="5" rx="2" fill="#8B3A2B"/>
+  <text x="352" y="130" fill="#1F2421" font-size="13.5" font-weight="700">2. COVID-19 预警能力与非特异误报</text>
+  <text x="352" y="149" fill="#5A554C" font-size="11">PLOS ONE 2020 (N=271 有症状受试者)</text>
+
+  <text x="352" y="182" fill="#1F2421" font-size="11.5" font-weight="600">验证集 1 (COVID-19 阳性, 6天全勤 n=10)</text>
+  <text x="352" y="204" fill="#2E322F" font-size="11.5">症状前 2 天识别率</text>
+  <rect x="478" y="192" width="44" height="15" rx="3" fill="#2B5B84"/>
+  <text x="528" y="204" fill="#1F2421" font-size="11.5" font-weight="600">20.0%</text>
+
+  <text x="352" y="228" fill="#2E322F" font-size="11.5">症状第 3 天累计识别</text>
+  <rect x="478" y="216" width="108" height="15" rx="3" fill="#1E563A"/>
+  <text x="592" y="228" fill="#1E563A" font-size="11.5" font-weight="700">80.0%</text>
+
+  <text x="352" y="256" fill="#1F2421" font-size="11.5" font-weight="600">验证集 2 (有症状但 COVID 阴性, n=79)</text>
+  <text x="352" y="278" fill="#8B3A2B" font-size="11.5">阴性症状组仍触发警报</text>
+  <rect x="498" y="266" width="54" height="15" rx="3" fill="#8B3A2B"/>
+  <text x="558" y="278" fill="#8B3A2B" font-size="11.5" font-weight="700">34.2%</text>
+
+  <line x1="352" y1="298" x2="610" y2="298" stroke="#E6E0D4" stroke-width="1"/>
+  <text x="352" y="320" fill="#2E322F" font-size="11.3">逐日分类指标 (阈值 0.3, 验证集1 vs 验证集2)：</text>
+  <text x="352" y="338" fill="#2E322F" font-size="11.3">• 阳性组灵敏度 36.5% · 特异度 95.3%</text>
+  <text x="352" y="356" fill="#2E322F" font-size="11.3">• 阴性组灵敏度 17.1% · 特异度 95.0%</text>
+  <rect x="352" y="372" width="258" height="54" rx="4" fill="#FBF3F1" stroke="#DFC4BE" stroke-width="1"/>
+  <text x="362" y="391" fill="#8B3A2B" font-size="11">方法学边界：模型捕获的是「一般急性炎症/呼吸</text>
+  <text x="362" y="407" fill="#8B3A2B" font-size="11">道应激」，无法替代病原学 PCR 鉴别具体病毒，</text>
+  <text x="362" y="421" fill="#8B3A2B" font-size="11">且全勤验证样本仅 n=10、未含无症状感染者。</text>
+
+  <!-- Panel 3: COVID Vaccine Immune Stress (N=69,619) -->
+  <rect x="642" y="102" width="284" height="340" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="642" y="102" width="284" height="5" rx="2" fill="#1E563A"/>
+  <text x="658" y="130" fill="#1F2421" font-size="13.5" font-weight="700">3. 疫苗免疫应激生理代价 (N=69,619)</text>
+  <text x="658" y="149" fill="#5A554C" font-size="11">J Appl Physiol 2022 · 接种后第 1 晚偏移</text>
+
+  <text x="658" y="182" fill="#1F2421" font-size="11.5" font-weight="600">Moderna 第 2 针 (免疫反应最强)</text>
+  <text x="658" y="204" fill="#2E322F" font-size="11.3">RHR +15.1±0.8% · HRV -15.1±1.0% · RR +5.7%</text>
+
+  <text x="658" y="232" fill="#1F2421" font-size="11.5" font-weight="600">AstraZeneca 第 1 针</text>
+  <text x="658" y="254" fill="#2E322F" font-size="11.3">RHR +14.2±0.3% · 恢复性睡眠 -8.2% · RR +5.3%</text>
+
+  <text x="658" y="282" fill="#1F2421" font-size="11.5" font-weight="600">Pfizer-BioNTech 第 2 针</text>
+  <text x="658" y="304" fill="#2E322F" font-size="11.3">RHR +7.2±0.3% · HRV -4.2±0.9% · RR +3.0%</text>
+
+  <line x1="658" y1="324" x2="910" y2="324" stroke="#E6E0D4" stroke-width="1"/>
+  <text x="658" y="346" fill="#2E322F" font-size="11.3">关键免疫发现：</text>
+  <text x="658" y="364" fill="#2E322F" font-size="11.3">• 浅睡比例第1晚升 +8.5%，4 晚内回落基线</text>
+  <text x="658" y="382" fill="#2E322F" font-size="11.3">• 女性与年轻群体自主神经偏移幅度更大</text>
+  <text x="658" y="400" fill="#1E563A" font-size="11.3" font-weight="600">• 主观自报「无症状」者依然测出显著 RHR</text>
+  <text x="658" y="418" fill="#1E563A" font-size="11.3" font-weight="600">  升高 (β=+0.8, p&lt;0.001) —— 亚临床免疫激活</text>
+
+  <text x="34" y="476" fill="#5A554C" font-size="11">注：WHOOP 2025/2026 研究亦证明高睡眠+运动达标分位可关联更低医疗理赔支出 (JMIR Form Res 2026, n=80) 及减重期自主神经改善 (n=31,126)。</text>
+</svg>
