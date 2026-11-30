@@ -35,3 +35,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - ← Tobi Lütke · 任职 / 隶属 · CEO（decision1_verified/verified）
+- ← [David Heinemeier Hansson (DHH)](../people/David%20Heinemeier%20Hansson%20%28DHH%29.md) · 任职 / 隶属 · Board Member（rule_verified/verified）

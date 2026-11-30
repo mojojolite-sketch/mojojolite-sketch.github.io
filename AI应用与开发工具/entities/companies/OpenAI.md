@@ -66,11 +66,14 @@
 ## 4. 关联实体网络（Verified Entity Ontology）
 
 - ← Amazon.com, Inc. · 投资 / 领投（human_certified/verified）
+- → Chai Discovery · 投资 / 领投 · C 轮参投 · Series C（rule_verified/verified）
 - ← Mark Chen · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
 - ← Hemanth Asirvatham (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
 - ← [Mercor](../companies/Mercor.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
+- → Orchestra Bio · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
 - → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 - ← John Schulman · 创立 · Co-founder（decision1_verified/verified）
 - ← Baseten · 合作 / 联合研发（rule_verified/verified）
+- ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
 - ← [NBER (National Bureau of Economic Research)](../labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
 - ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）

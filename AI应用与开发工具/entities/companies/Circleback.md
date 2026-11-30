@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：2023 年创立、总部位于美国加州旧金山，由前 Stripe/Twitter 工程师 Ali Haghani（CEO）与前 Tableau 工程师 Kevin Jacyna（CPO）联合创立，曾入选 Y Combinator Winter 2024 批次（[YC 档案](https://www.ycombinator.com/companies/circleback)），官网为 [circleback.ai](https://circleback.ai/)。
-- 核心产品与业务：AI 会议纪要与组织记忆平台，采用原生 Swift 桌面端（ScreenCaptureKit / OBSKit）实现无 Bot 会议录制、屏幕画面解析、时间戳溯源纪要与行动项提取，并开放统一远程 [MCP 服务器](https://circleback.ai/blog/how-to-connect-circleback-mcp) 与 CLI 对接 Claude、ChatGPT 与 Cursor。截至 2026 年 11 月团队约 8 人，自述服务超 11,000 名付费客户及 350 家 YC 公司。
-- 融资与财务：2024 年 11 月公开完成 \$2.5M 种子轮融资（[官方公告](https://circleback.ai/blog/seed-funding)，YC、Rebel Fund、Pioneer Fund 等参与）；团队在访谈中称人均 ARR 超 \$1M（未经第三方审计），官方订阅定价从 Free 至 Enterprise \$35/人/月。
+- 基本信息：2023 年创立于美国旧金山，由前 Stripe 工程师 Ali Haghani（CEO）与前 Tableau 工程师 Kevin Jacyna（CPO）联合创立，曾入选 YC W24（[YC 档案](https://www.ycombinator.com/companies/circleback)），官网 [circleback.ai](https://circleback.ai/)。
+- 核心产品：AI 会议纪要与组织记忆平台，以原生 Swift 引擎实现无 Bot 录屏、屏幕解析与时间戳溯源纪要，并提供远程 [MCP 服务器](https://circleback.ai/blog/how-to-connect-circleback-mcp) 与 CLI。团队约 8 人，自述服务超 11,000 名付费客户。
+- 融资与财务：2024 年 11 月完成 \$2.5M 种子轮融资（[官方公告](https://circleback.ai/blog/seed-funding)，YC、Rebel Fund 等参与）；团队自述人均 ARR 超 \$1M（未经审计），订阅定价 Free 至 \$35/人/月。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -48,3 +48,11 @@
   > How Circleback Writes Meeting Notes and How to Check Them Desktop Mobile Pricing Log in Sign up Blog Meetings How Circleback Writes Meeting Notes and How to Check Them October 20, 2026 A feature list says little about the notes you read after every meeting. — 原文提取
 - Pricing - Circleback（Circleback）· [原站](https://circleback.ai/pricing) · [本地原件](../../../../raw/152ddbf314a7bca70b4870a0cb3e9640b6368af19b1cdd48f0203038d2fe51b1) · 版本 `digest-material-152ddbf314a7bca70b4870a0cb3e9640b6368af19b1cdd48f0203038d2fe51b1@1`
   > Pricing - Circleback Desktop Mobile Pricing Log in Sign up Pricing Monthly Yearly MOST POPULAR Free \$0 \$0 /user/month Get started AI meeting notes and action items Ask Circleback View and draft emails Online and in-person — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Y Combinator](../funds/Y%20Combinator.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- ← Ali Haghani · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← Rebel Fund · 投资 / 领投 · \$2.5M · Seed [2024-11-26..至今]（rule_verified/verified）
+- ← Kevin Jacyna · 创立 · Co-founder & CPO（rule_verified/verified）

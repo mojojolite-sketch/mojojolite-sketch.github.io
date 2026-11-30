@@ -9,8 +9,8 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 教育与职业轨迹：AI 研究者与创业者，毕业于斯坦福大学（Stanford University）计算机科学硕士项目（AI 方向）。创业前先后在编程智能体初创公司 Codeium（Windsurf）负责智能体系统研发并参与训练 SWE-1 等编程模型，随后进入 Google DeepMind 担任研究员并参与 Gemini 等相关工作。
-- 创业角色与代表产品：2025 年与斯坦福校友 Michael Elabd、Arjun Karanam 共同创立持续后训练基础设施公司 [Trajectory](https://trajectory.ai/) 并出任 CEO，主导推出 Continual Grading 专家反馈工作台与 GS1 持续后训练算法；公司于 2026-10-15 披露完成由 Sequoia Capital 领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投的 \$4,500 万 Series A 融资（投后估值 \$3 亿，见 [Sequoia 投资页](https://www.sequoiacap.com/companies/trajectory/)）。个人独立官网与社交账号公开资料未披露。
+- 教育与职业轨迹：AI 研究者与创业者，获斯坦福大学（Stanford University）计算机科学硕士学位（AI 方向）。创业前在 Codeium（Windsurf）研发编程智能体并参与训练 SWE-1 模型，随后加入 Google DeepMind 任研究员参与 Gemini 等项目。
+- 创业角色与成果：2025 年与斯坦福校友 Michael Elabd、Arjun Karanam 联合创立持续后训练初创公司 [Trajectory](https://trajectory.ai/) 并任 CEO，主导推出 Continual Grading 工作台与 GS1 算法；公司 2026-10-15 披露获 Sequoia Capital 领投，NVIDIA 与 Bessemer 参投的 \$4,500 万 A 轮融资（估值 \$3 亿，[Sequoia 档案](https://www.sequoiacap.com/companies/trajectory/)）。个人官网与社交账号公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -35,3 +35,11 @@
 
 - Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bessemer 参投 \$4,500 万 Series A（投后估值 \$3 亿）：切入领域专家反馈驱动的持续后训练闭环（Sequoia Capital / Trajectory）· [原站](https://www.sequoiacap.com/companies/trajectory/) · [本地原件](../../../../raw/6a4f639d9b71a513f543f1d17a2073f1754e73341b0092a252c7c3240e11554d) · 版本 `digest-material-6a4f639d9b71a513f543f1d17a2073f1754e73341b0092a252c7c3240e11554d@1`
   > 【信源巡检核心摘要】 前 Google DeepMind、Apple 与斯坦福研究人员创立的 AI 后训练初创公司 Trajectory 完成 4,500 万美元 Series A 融资，投后估值达 3 亿美元，由红杉资本（Sequoia Capital）领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Stanford University · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Trajectory](../companies/Trajectory.md) · 创立 · co-founder & CEO（rule_verified/verified）
+- → [Google Research](../labs/Google%20DeepMind.md) · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Trajectory](../companies/Trajectory.md) · 任职 / 隶属 · CEO（rule_verified/verified）

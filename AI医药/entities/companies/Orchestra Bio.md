@@ -40,3 +40,10 @@
 
 - Orchestra Bio is joining OpenAI (Official Homepage Notice)（Orchestra Bio）· [原站](https://orchestra.bio/) · [本地原件](../../../../raw/2fef8f2df0f5e5c7406dd3e47f03396c37d602a61c88b26e7c508e3544b2b27d) · 版本 `digest-material-2fef8f2df0f5e5c7406dd3e47f03396c37d602a61c88b26e7c508e3544b2b27d@1`
   > Four years ago, we started Orchestra Bio to help biotech and pharma teams advance their drug development programs. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [OpenAI](../companies/OpenAI.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
+- ← Ashoka Rajendra · 创立 · founder & CEO（曾任） [已离任/曾任 · 截止 2026-10-20]（rule_verified/verified）
+- ← Andy Xu · 创立 · co-founder & CTO（曾任） [已离任/曾任 · 截止 2026-10-20]（rule_verified/verified）

@@ -35,3 +35,8 @@
 
 - OpenAI’s Mark Chen: The Future Is Models Aligning Models（a16z (YouTube Short & Working Theory Ep 1 RSS)）· [原站](https://www.youtube.com/shorts/5OszlMNUZD0) · [本地原件](../../../../raw/0df3b45736b2a5f85edc7589b2000d086b21a2c64a9d1fe461e0ea490cc3e2ab) · 版本 `digest-material-0df3b45736b2a5f85edc7589b2000d086b21a2c64a9d1fe461e0ea490cc3e2ab@1`
   > In July 2025, Chen co-authored Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety, a position paper signed by researchers from OpenAI, Google DeepMind, Anthropic and a group of other companies and nonprofits. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → a16z · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）

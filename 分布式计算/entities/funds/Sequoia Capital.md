@@ -37,3 +37,4 @@
 - ← Sonya Huang · 任职 / 隶属 · Partner（decision1_verified/verified）
 - → Factory · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
 - → [SpaceX](../companies/SpaceX.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
+- → Trajectory · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）

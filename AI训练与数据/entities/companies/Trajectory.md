@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 创立背景与团队：位于旧金山的企业级 AI 持续后训练（Continual Post-Training）基础设施初创公司，于 2025 年由斯坦福大学校友 Ronak Malde（CEO，前 Windsurf/Codeium 核心成员及 Google DeepMind 研究员）、Michael Elabd 与 Arjun Karanam（团队具有 Google DeepMind、Apple 及斯坦福研究背景）共同创立，官网位于 [trajectory.ai](https://trajectory.ai/)。
-- 核心产品与技术路线：针对基础模型上线后权重冻结导致的「经验断层」，打造 Continual Grading 自服务工作台与 GS1 持续后训练算法，将医生、律师、金融分析师等非技术领域专家在生产流中的日常修改与退回批注实时转化为强化学习奖励信号，实现智能体权重持续进化。
-- 融资进展与信息边界：2026-10-15 披露完成 \$4,500 万 Series A 融资（累计融资 \$6,000 万，投后估值 \$3 亿），由 Sequoia Capital 领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投（见 [Sequoia 投资档案](https://www.sequoiacap.com/companies/trajectory/)）。员工规模、付费客户数与 GS1 算力细节公开资料未披露。
+- 创立与团队：位于旧金山的 AI 持续后训练初创公司，2025 年由斯坦福校友 Ronak Malde（CEO，前 Windsurf/Codeium 及 Google DeepMind 研究员）、Michael Elabd 与 Arjun Karanam（具 DeepMind、Apple 与斯坦福背景）创立，官网 [trajectory.ai](https://trajectory.ai/)。
+- 核心产品：推出 Continual Grading 工作台与 GS1 持续后训练算法，将领域专家在生产流中的修改与批注实时转化为强化学习奖励信号，推动权重持续进化。
+- 融资进展：2026-10-15 完成 \$4,500 万 Series A（累计 \$6,000 万，估值 \$3 亿），Sequoia Capital 领投，NVIDIA、Bessemer 与 Bain Capital Ventures 参投（[Sequoia 档案](https://www.sequoiacap.com/companies/trajectory/)）。员工数、客户数与 GS1 论文公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -36,3 +36,12 @@
 
 - Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bessemer 参投 \$4,500 万 Series A（投后估值 \$3 亿）：切入领域专家反馈驱动的持续后训练闭环（Sequoia Capital / Trajectory）· [原站](https://www.sequoiacap.com/companies/trajectory/) · [本地原件](../../../../raw/6a4f639d9b71a513f543f1d17a2073f1754e73341b0092a252c7c3240e11554d) · 版本 `digest-material-6a4f639d9b71a513f543f1d17a2073f1754e73341b0092a252c7c3240e11554d@1`
   > 【信源巡检核心摘要】 前 Google DeepMind、Apple 与斯坦福研究人员创立的 AI 后训练初创公司 Trajectory 完成 4,500 万美元 Series A 融资，投后估值达 3 亿美元，由红杉资本（Sequoia Capital）领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投。 — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← NVIDIA · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+- ← [Ronak Malde](../people/Ronak%20Malde.md) · 创立 · co-founder & CEO（rule_verified/verified）
+- ← [Sequoia Capital](../funds/Sequoia%20Capital.md) · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）
+- ← [Ronak Malde](../people/Ronak%20Malde.md) · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Bessemer Venture Partners · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）

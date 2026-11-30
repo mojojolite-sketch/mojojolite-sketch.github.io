@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 机构归属与创立背景：AI 专家数据与模型评测平台 Mercor（2023 年由 Brendan Foody、Adarsh Hiremath 与 Surya Midha 创立）旗下的专职研究部门，官方主页位于 [mercor.com/research](https://www.mercor.com/research/)。
-- 核心研究与基准产品：围绕经济价值职业任务覆盖度与长程智能体能力验证开展研究，核心产出包括基于 O\*NET 923 种职业与 18,797 项任务测绘的 [Benchmark Map of the US economy](https://www.mercor.com/research/labor-index/benchmark-map/)（2026-10-16 发布，显示 90% 美国工作小时缺少现有 AI 基准覆盖）、APEX 评测体系及长程工程基准 [OWE-Bench](https://www.mercor.com/blog/introducing-owe-bench/)（2026-11-12 发布，对应论文 arXiv:2611.30017v1）。
-- 母体融资与独立披露边界：母公司 Mercor 于 2026-11-10 宣布完成 \$7.5 亿 D 轮融资（投后估值 \$200 亿，参投方包括 NVIDIA、Salesforce、Benchmark 等，见 [融资公告](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy)）；Mercor Research 作为内部研发机构，单独团队人数与经费预算公开资料未披露。
+- 机构归属：AI 专家数据与评测平台 Mercor（2023 年由 Brendan Foody、Adarsh Hiremath 与 Surya Midha 创立）旗下研究部门，官方主页见 [mercor.com/research](https://www.mercor.com/research/)。
+- 核心产出：聚焦经济任务覆盖度测绘与长程智能体评测，代表作包括基于 O\*NET 923 种职业与 18,797 项任务构建的 [Benchmark Map of the US economy](https://www.mercor.com/research/labor-index/benchmark-map/)（2026-10-16 发布，揭示 90% 美国工作小时缺少基准覆盖）、APEX 体系及长程工程基准 [OWE-Bench](https://www.mercor.com/blog/introducing-owe-bench/)（2026-11-12，对应 arXiv:2611.30017v1）。
+- 母体融资：母公司 Mercor 于 2026-11-10 完成 \$7.5 亿 D 轮融资，投后估值 \$200 亿（参投方含 NVIDIA、Salesforce、Benchmark 等，见 [公告](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy)）；研究部门单独团队规模与预算公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -65,3 +65,9 @@
 
 - A benchmark map of the US economy | Mercor（Mercor）· [原站](https://www.mercor.com/research/labor-index/benchmark-map/) · [NotebookLM](https://notebook.google.com/notebook/d14c426f-cce0-46a7-aa8e-efbe2ba1f98f) · [Drive](https://drive.google.com/file/d/1a8tpfSIjZ0sd-AekdPWT3qL7gSBcHmpm/view?usp=drivesdk) · 版本 `digest-material-e2d9ba581d4cef5be81827b79a0f70434ea3ad1a61d606959a89ba3ae67fb0ec@6`
   > AI benchmarks have multiplied in recent years, but coverage of economically valuable work remains limited. To measure this, we compiled relevant benchmarks to measure their coverage of American jobs. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Mercor](../companies/Mercor.md) · 任职 / 隶属 · research\_division（rule_verified/verified）
+- ← [Bertie Vidgen](../people/Bertie%20Vidgen.md) · 任职 / 隶属 · Evaluation research lead（rule_verified/verified）

@@ -33,3 +33,9 @@
 
 - \[2609.33848\] QwenGyre: An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents（QwenGyre authors）· [原站](https://arxiv.org/abs/2609.33848) · [NotebookLM](https://notebook.google.com/notebook/d14c426f-cce0-46a7-aa8e-efbe2ba1f98f) · [Drive](https://drive.google.com/file/d/1pyudhmV2xUAkUmyEFwjOEXRODbc_1p9Y/view?usp=drivesdk) · 版本 `digest-material-7e6e7f9d86729bf8b3f82b7c1b27225f0bd04ce9ab5c7c2eee0834262c8f5d9b@3`
   > Large language model (LLM) agents increasingly undertake eXtreme-long (XLong) horizon tasks, where a single execution can span hours, hundreds of model–environment interactions, and nearly 1M tokens per rollout. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Hong Kong University of Science and Technology (HKUST) · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
+- → Alibaba Group · 任职 / 隶属 · Researcher (Qwen Team / Alibaba Token Hub)（rule_verified/verified）

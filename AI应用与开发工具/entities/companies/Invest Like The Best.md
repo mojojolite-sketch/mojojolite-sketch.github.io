@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：本词条实为播客媒体节目与对应频道账号，其背后运营主体为美国商业与投资媒体平台 Colossus（[colossus.com](https://colossus.com/)），由投资人 Patrick O'Shaughnessy 于 2016 年创立并长期担任主持人（其同时创立早期风投机构 Positive Sum 并担任 CEO，曾任被 Franklin Templeton 收购的 O'Shaughnessy Asset Management 主席）。
-- 核心内容与代表作品：《Invest Like The Best》是 Colossus 旗下旗舰商业与投资长谈播客，累计制作逾 500 期节目（例如 2026 年 11 月第 502 期《[The Race to Patch the World](https://colossus.com/episode/the-race-to-patch-the-world)》深度专访 Cognition CEO Scott Wu），深度访谈全球一级二级市场投资者、科技公司创始人与产业专家；Colossus 同步出品 Founders、Business Breakdowns 等垂直商业节目及季度纸质期刊。
-- 商业模式与融资：通过企业赞助、会员订阅（Colossus Review）及联动早期风投网络运转，独立营收与具体外部融资情况公开资料未披露。
+- 基本信息：本词条为播客媒体节目与对应频道账号，运营主体为美国商业媒体平台 Colossus（[colossus.com](https://colossus.com/)），由投资人 Patrick O'Shaughnessy 于 2016 年创立并主持（其同时创立风投机构 Positive Sum 任 CEO）。
+- 核心内容与代表作品：《Invest Like The Best》是 Colossus 旗下旗舰商业投资长谈播客，已制作逾 500 期（如第 502 期《[The Race to Patch the World](https://colossus.com/episode/the-race-to-patch-the-world)》专访 Cognition CEO Scott Wu）；Colossus 同步出品 Founders、Business Breakdowns 等节目与期刊。
+- 商业模式与融资：通过企业赞助、会员订阅及联动早期风投网络运转，独立营收与外部融资情况公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

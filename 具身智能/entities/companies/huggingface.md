@@ -31,3 +31,8 @@
 
 - SmolVLA: A vision-language-action model for affordable and efficient robotics（Mustafa Shukor et al.）· [原站](https://arxiv.org/abs/2506.01844) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1db5cj0-W33lJbSc05_TdUmdy_rpjliLi/view?usp=drivesdk) · 版本 `digest-material-cb1bb9a8f824187fcdc32af8c290214487c524f139a3c2def1c6d97adb1fa40c@1`
   > Vision-language models (VLMs) pretrained on large-scale multimodal datasets encode rich visual and linguistic knowledge, making them a strong foundation for robotics. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Philipp Schmid · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）

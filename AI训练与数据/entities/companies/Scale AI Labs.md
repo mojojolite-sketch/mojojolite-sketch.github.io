@@ -40,6 +40,7 @@
 - → Universal Robots · 联合发布 UR AI Trainer（依托 100,000+ 存量协作臂主从遥操数采） [2026-03-16..至今]（decision1_verified/verified）
 - ← Sahil Bhaiwala · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
+- ← [Xingang Guo](../people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
 - ← [Elorian](../companies/Elorian.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
 - → Emory University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
 - → Stanford University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）

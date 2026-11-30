@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：2025 年创立、总部位于美国加州旧金山，2026 年 10 月解除隐身（stealth）并发布产品，官网为 [arda.ai](https://arda.ai/)。创始人兼 CEO 为前 OpenAI 首席研究官及前 Palantir 早期工程负责人 Bob McGrew，联合创始团队包括 CAIO Augustus Odena（前 Google Brain 研究员、Adept 联合创始人）与 CTO Alex Mark（前 Palantir Project Maven 工程负责人）。
-- 核心产品与客户：定位「制造工程（ME/IE）的 AI IDE」，通过 Translate、Plan、Optimize、Adapt 四步流程将异构 CAD、PDF 图纸与 PLM 清单编译为实时工艺路线（Bill of Process）与作业指导书，并原型研发工业机器人动作执行模型。国防硬件商 Anduril 为早期设计伙伴，已在 ArsenalOS 产线部署。
-- 融资与估值：据 [Tectonic Defense](https://www.tectonicdefense.com/arda-emerges-from-stealth-with-232m-for-automated-manufacturing/) 披露，累计融资 \$232M，含 \$72M 种子轮（Accel、Founders Fund 领投）与 \$160M A 轮（Altimeter Capital、Accel、Khosla Ventures 联合领投，投后估值 \$1.5B），独立商业 ARR 公开资料未披露。
+- 基本信息：2025 年创立于美国旧金山，2026 年 10 月解除隐身，官网 [arda.ai](https://arda.ai/)。由前 OpenAI CRO、Palantir 早期负责人 Bob McGrew 任 CEO，联合前 Google Brain 研究员 Augustus Odena（CAIO）与 Alex Mark（CTO）创办。
+- 核心产品：定位制造工程 AI IDE，通过 Translate–Plan–Optimize–Adapt 将 CAD/PLM 编译为工艺路线与作业指导书，并研发机器人动作执行模型；Anduril 为早期设计伙伴并部署于 ArsenalOS。
+- 融资与估值：据 [Tectonic Defense](https://www.tectonicdefense.com/arda-emerges-from-stealth-with-232m-for-automated-manufacturing/) 披露，累计融资 \$232M，含 \$72M 种子轮（Accel、Founders Fund 领投）与 \$160M A 轮（Altimeter、Accel、Khosla 领投，估值 \$1.5B），商业 ARR 公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -40,3 +40,15 @@
 
 - Arda Industries – AI for Manufacturing（Arda Industries）· [原站](https://arda.ai/) · [NotebookLM](https://notebook.google.com/notebook/d14c426f-cce0-46a7-aa8e-efbe2ba1f98f) · [Drive](https://drive.google.com/file/d/1XJmbxUqU_S6RKVUS8nlh0J2ebIGjVTPr/view?usp=drivesdk) · 版本 `digest-material-de3d10ae661ff76a8001fa9277d9ebfcaeaa94eef953b659980a9f8f7f1df49a@2`
   > Arda’s AI creates a single source of truth for manufacturing, enabling a new level of production agility. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Anduril · 供应 / 服务 · 智能装配代理接入ArsenalOS（rule_verified/verified）
+- ← Accel · 投资 / 领投 · 种子轮与A轮领投 · Seed & Series A（rule_verified/verified）
+- ← Khosla Ventures · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
+- ← Altimeter Capital · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
+- ← Alex Mark · 创立 · Co-founder & CTO（rule_verified/verified）
+- ← Founders Fund · 投资 / 领投 · 种子轮领投 · Seed（rule_verified/verified）
+- ← Augustus Odena · 创立 · Co-founder & CAIO（rule_verified/verified）
+- ← Bob McGrew · 创立 · Founder & CEO（rule_verified/verified）

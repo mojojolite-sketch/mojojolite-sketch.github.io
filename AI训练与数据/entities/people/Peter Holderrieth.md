@@ -47,3 +47,9 @@
   > - Section 7.1 Continuous-Time Markov Chain (CTMC) Models: Defines discrete state space S = V^d (vocabulary V, sequence length d, used for text or DNA). — 原文提取
 - Generator Matching: Generative modeling with arbitrary Markov processes（Peter Holderrieth et al.）· [原站](https://arxiv.org/abs/2410.20587) · [本地原件](../../../../raw/5030e8979daf465261e212e9d7757f372a8166e1a93f87576fb2e8d9ee2550ee) · 版本 `digest-material-5030e8979daf465261e212e9d7757f372a8166e1a93f87576fb2e8d9ee2550ee@1`
   > Authors: Peter Holderrieth, Marton Havasi, Jason Yim, et al. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → MIT CSAIL · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [Ezra Erives](../people/Ezra%20Erives.md) · 合作 / 联合研发 · co-author [2025-06-02..至今]（rule_verified/verified）

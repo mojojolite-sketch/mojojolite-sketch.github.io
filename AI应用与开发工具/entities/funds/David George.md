@@ -30,3 +30,9 @@
 
 - There are only two paths left for software（Andreessen Horowitz (David George)）· [原站](https://a16z.com/there-are-only-two-paths-left-for-software/) · [本地原件](../../../../raw/e6f58a1c07fc7db2c13e0c6e94b8bbf69d02cc3fb8c9d88274a12e4104a70a08) · 版本 `digest-material-e6f58a1c07fc7db2c13e0c6e94b8bbf69d02cc3fb8c9d88274a12e4104a70a08@1`
   > Public markets have already repriced the sector, and for good reason. They are telling us software terminal value is not what it used to be. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → General Atlantic · 任职 / 隶属 · General Partner（曾任） [已离任/曾任]（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner, Growth Fund（rule_verified/verified）

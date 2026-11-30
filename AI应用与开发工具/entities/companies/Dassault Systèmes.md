@@ -10,9 +10,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：创立于 1981 年，总部位于法国韦利济-维拉库布莱（Vélizy-Villacoublay），泛欧交易所上市（Euronext Paris: DSY.PA），现任 CEO 为 Pascal Daloz、CFO 为 Rouven Bergmann，官网为 [3ds.com](https://www.3ds.com/)。
-- 核心产品与业务：全球工业软件、CAD/PLM 与虚拟孪生龙头，截至 2026 年服务超 39 万家企业客户。旗下拥有航空汽车级 CAD 套件 CATIA、通用三维机械 CAD 平台 SOLIDWORKS（1997 年以约 \$310M 收购，社区超 800 万用户）及 3DEXPERIENCE 云平台；2026 年推出三大 AI 虚拟伙伴 AURA、LEO 与 MARIE 及跨平台按量计费货币 [Blue Tokens](https://www.3ds.com/store/blue-tokens)（\$1,250/年含 25,000 枚）。
-- 财务规模：据 [2026 Q3 财报新闻稿](https://www.3ds.com/newsroom/press-releases/dassault-systemes-strong-q3-performance-improved-fy26-objectives-and-step-change-life-sciences)，2026 年前三季度 IFRS 营收 €4.62B，全年营收指引 €6.399B–€6.459B，并在 2026 资本市场日提出 2029 年营收超 €8B 目标。
+- 基本信息：创立于 1981 年，总部位于法国韦利济-维拉库布莱，泛欧交易所上市（Euronext Paris: DSY.PA），现任 CEO 为 Pascal Daloz、CFO 为 Rouven Bergmann，官网 [3ds.com](https://www.3ds.com/)。
+- 核心产品：全球工业软件与虚拟孪生龙头，服务超 39 万家企业客户。旗下拥有 CATIA、SOLIDWORKS（1997 年以约 \$310M 收购，社区超 800 万用户）及 3DEXPERIENCE 平台；2026 年推出 AI 虚拟伙伴 AURA、LEO、MARIE 与 [Blue Tokens](https://www.3ds.com/store/blue-tokens)（\$1,250/年/25,000 枚）。
+- 财务规模：据 [2026 Q3 财报通稿](https://www.3ds.com/newsroom/press-releases/dassault-systemes-strong-q3-performance-improved-fy26-objectives-and-step-change-life-sciences)，2026 年前三季度 IFRS 营收 €4.62B，全年指引 €6.399B–€6.459B，2029 年营收目标超 €8B。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -72,3 +72,11 @@
 
 - Virtual Companion Units (Blue Tokens) Pricing & FAQ（Dassault Systèmes）· [原站](https://www.3ds.com/store/blue-tokens) · [本地原件](../../../../raw/fbd5b01395994c3acd6f32cd80015c81562ac894f2ceba1bb8bdfadac5e53449) · 版本 `digest-material-fbd5b01395994c3acd6f32cd80015c81562ac894f2ceba1bb8bdfadac5e53449@1`
   > AURA, LEO and MARIE run on one principle: Blue tokens consumption reflects value delivered. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Siemens AG](../companies/Siemens.md) · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
+- ← Pascal Daloz · 任职 / 隶属 · CEO（rule_verified/verified）
+- → PTC · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
+- ← [GoEngineer](../companies/GoEngineer.md) · 合作 / 联合研发 · Authorized SOLIDWORKS Value-Added Reseller · authorized\_reseller\_and\_blue\_tokens\_delivery（rule_verified/verified）

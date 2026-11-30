@@ -81,9 +81,12 @@
 - ← Zhiqi Li · 任职 / 隶属（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
 - ← NVIDIA Seattle Robotics Lab · 任职 / 隶属 · Research Lab（rule_verified/verified）
+- ← [Neil Ashton](../people/Neil%20Ashton.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- ← The Prompting Company · 供应 / 服务（rule_verified/verified）
 - → Disney Research · 合作 / 联合研发 · Newton联合发起（decision1_verified/verified）
 - ← Yuke Zhu · 任职 / 隶属 · 共同导师（rule_verified/verified）
 - ← NVentures · 任职 / 隶属 · Corporate Venture Arm（rule_verified/verified）
+- → Trajectory · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
 - → [Mercor](../companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Jensen Huang · 任职 / 隶属 · CEO（rule_verified/verified）
 - ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）

@@ -39,3 +39,12 @@
 
 - Why AI Has DHH Working 16-Hour Days（The a16z Show (a16z Podcast)）· [原站](https://www.youtube.com/watch?v=TtOoLanFzGw) · [本地原件](../../../../raw/ec09de70f42407e3d247277a84cb29cab1dfa79f9fe0d04e3e41ac29ef8a7d88) · 版本 `digest-material-ec09de70f42407e3d247277a84cb29cab1dfa79f9fe0d04e3e41ac29ef8a7d88@1`
   > David Heinemeier Hansson thinks the agent era is reopening a window in computing that has been closed for decades: the chance to build a new operating system people actually want to use. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Product Hunt · 任职 / 隶属 · Founding Team / First Employee（曾任） [已离任/曾任]（rule_verified/verified）
+- → Turpentine · 创立 · Founder（rule_verified/verified）
+- → Village Global · 创立 · Co-Founder & General Partner（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner（rule_verified/verified）
+- → On Deck · 创立 · Co-Founder & Former Chairman（rule_verified/verified）

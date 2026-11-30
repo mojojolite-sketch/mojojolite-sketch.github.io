@@ -32,3 +32,12 @@
 
 - Replay: On Food as Medicine (2020)（The a16z Show (a16z Podcast)）· [原站](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) · [本地原件](../../../../raw/e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46) · 版本 `digest-material-e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46@1`
   > What if one of healthcare’s most powerful interventions isn’t a drug, but food? Originally recorded in 2020, this conversation looks at how nutrition could help prevent and manage chronic disease while lowering healthcare costs. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Product Hunt · 任职 / 隶属 · Founding Team / First Employee（曾任） [已离任/曾任]（rule_verified/verified）
+- → Turpentine · 创立 · Founder（rule_verified/verified）
+- → Village Global · 创立 · Co-Founder & General Partner（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner（rule_verified/verified）
+- → On Deck · 创立 · Co-Founder & Former Chairman（rule_verified/verified）

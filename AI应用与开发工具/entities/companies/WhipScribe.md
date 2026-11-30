@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：本词条对应 AI 音视频转录平台与公开播客逐字稿档案站 WhipScribe（[whipscribe.com](https://whipscribe.com/) 及 [podcasts.whipscribe.com](https://podcasts.whipscribe.com/)），其背后运营母公司为注册于印度哈里亚纳邦巴哈杜尔加尔（Bahadurgarh, Haryana）的 Neugence Technology Private Limited，由 B. Kumar 创立并领导，成立精确年份公开资料未披露。
-- 核心产品与业务：面向创作者、记者与研究人员提供 99+ 语种的 AI 音视频转文字、带时间戳逐字稿、SRT/VTT 字幕、摘要与问答服务，支持单文件长达 10 小时或 5 GB 媒体处理，并宣称采用自有服务器隐私处理（不转传第三方公有大模型 API），同时提供 API、MCP 接口与 Apify 集成，其公开播客转录库（如《[Invest Like the Best 第 502 期完整逐字稿](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the)》）常被作为音视频内容检索入口。
-- 融资与商业化：通过工具订阅与 API 计费运营，外部融资与营收规模公开资料未披露。
+- 基本信息：本词条对应 AI 音视频转录与公开播客逐字稿档案站 WhipScribe（[whipscribe.com](https://whipscribe.com/)、[podcasts.whipscribe.com](https://podcasts.whipscribe.com/)），运营母公司为注册于印度哈里亚纳邦巴哈杜尔加尔的 Neugence Technology Private Limited，由 B. Kumar 创立领导，成立精确年份公开资料未披露。
+- 核心产品：提供 99+ 语种 AI 音视频转文字、时间戳逐字稿、字幕及摘要（单文件支持 10 小时/5 GB），主打自有服务器隐私处理并提供 API、MCP 与 Apify 集成；其公开转录库（如 [Invest Like the Best 第 502 期](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the)）常作检索入口。
+- 融资与商业化：通过订阅与 API 计费运营，外部融资与营收公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

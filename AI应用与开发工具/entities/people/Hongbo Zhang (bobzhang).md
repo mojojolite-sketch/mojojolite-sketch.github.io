@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 核心身份与学术产业履历：张宏波（Hongbo Zhang，GitHub 账号 bobzhang），编程语言架构师，曾于宾夕法尼亚大学（University of Pennsylvania）攻读计算机博士学位，后赴彭博（Bloomberg）担任软件工程师并主导创建 OCaml 至 JavaScript 编译器 BuckleScript（随后与 Meta/Facebook 生态协同演进为 ReScript），并参与 OCaml 编译器与 Flow 类型系统相关工作。
-- 现任职务与代表成果：现任深圳粤港澳大湾区数字经济研究院（IDEA 研究院）基础软件中心首席科学家及 MoonBit 编程语言项目负责人（2022 年立项，兼任孵化公司月比特负责人）。主导设计面向 AI 编程代理与云计算的 Wasm 优先语言及工具链（含 SeekMoon ADE、office.mbt、moon prove 形式化验证与 minisql 基准实验）。
-- 研究关注：AI 原生编程语言语义密度、KV-Cache 局部性、亚秒级静态类型检查与语言级 Wasm 沙箱（[GitHub 主页](https://github.com/bobzhang) · [MoonBit 官方博客](https://www.moonbitlang.com/blog/) · [minisql 基准仓库](https://github.com/bobzhang/minisql-moonbit-vs-rust)）。
+- 履历与早期成果：张宏波（Hongbo Zhang，GitHub 账号 bobzhang），编程语言架构师，曾在宾夕法尼亚大学攻读计算机博士，后赴彭博（Bloomberg）任软件工程师并主导创建 OCaml 至 JS 编译器 BuckleScript（后演进为 ReScript），并参与 OCaml 与 Flow 相关开发。
+- 现任职务与项目：现任深圳 IDEA 研究院基础软件中心首席科学家、MoonBit 编程语言项目负责人（2022 年立项，兼任月比特负责人），主导面向 AI 编程代理的 Wasm 优先语言与工具链（含 SeekMoon ADE、office.mbt、moon prove 与 minisql 基准实验）。
+- 研究关注：AI 原生语言语义密度、KV-Cache 局部性、亚秒级类型检查与 Wasm 沙箱（[GitHub 主页](https://github.com/bobzhang) · [MoonBit 博客](https://www.moonbitlang.com/blog/) · [minisql 仓库](https://github.com/bobzhang/minisql-moonbit-vs-rust)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -51,3 +51,9 @@
   > AI coding agents now write substantial amounts of production code, which makes the choice of implementation language an engineering variable with a measurable cost: every token the agent reads or writes is paid for, and every compiler round trip adds latency. — 原文提取
 - Where MoonBit Cost the Agent Extra: Findings from the minisql Benchmark（MoonBit (Hongbo Zhang / IDEA 研究院)）· [原站](https://github.com/bobzhang/minisql-moonbit-vs-rust/blob/main/analysis/moonbit_findings.md) · [本地原件](../../../../raw/2c2069ea35ddb99a6acd6e311360b7afcbb885823b9af6acc837befa4afe1df6) · 版本 `digest-material-2c2069ea35ddb99a6acd6e311360b7afcbb885823b9af6acc837befa4afe1df6@1`
   > This covers 6 trials: rust-t\{1,2,3\} and moonbit-t\{1,2,3\}. Each trial ran 9 milestones with Claude Opus 5.5 (effort high), using moon 0.1.20260920 (native target) and cargo 1.89 on an Apple M2 Ultra. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [IDEA研究院 (International Digital Economy Academy)](../people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) · 任职 / 隶属 · Chief Scientist, Fundamental Software Center（rule_verified/verified）
+- → Bloomberg · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）

@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：1999 年创立于美国伊利诺伊州芝加哥（早期为网页设计咨询公司，2004 年推出 Basecamp 转型软件产品，2014 年曾更名为 Basecamp，2022 年 5 月恢复 [37signals](https://37signals.com/) 名称），由联合创始人兼 CEO Jason Fried 与联合创始人兼 CTO David Heinemeier Hansson（DHH，Ruby on Rails 创建者）私人控股运营。
-- 核心产品与业务：主营项目管理协同平台 Basecamp、邮箱服务 HEY、一次性买断软件套件 ONCE 与零配置部署工具 Kamal；2025–2026 年孵化基于 Arch Linux 与 Hyprland 的代理原生桌面发行版 [Omarchy](https://omarchy.org/)，并将 [Basecamp API](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) 封装为 CLI 与 Agent Skill。
-- 财务与融资：长期保持私人独立盈利，未进行常规 VC 公开募资（仅早期接受过 Jeff Bezos 个人少数股权投资）；此前通过云下迁（Cloud Exit）将年云基础设施支出从约 \$3.2M 降至约 \$1.3M，详细营收与员工总数公开资料未披露。
+- 基本信息：1999 年创立于美国芝加哥（2014 年曾更名 Basecamp，2022 年恢复 [37signals](https://37signals.com/)），由 CEO Jason Fried 与 CTO David Heinemeier Hansson（DHH）私人控股运营。
+- 核心产品：主营 Basecamp、邮箱 HEY、ONCE 与 Kamal；2025–2026 年孵化 agent 原生桌面系统 [Omarchy](https://omarchy.org/)，并将 [Basecamp API](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) 封装为 CLI 与 Agent Skill。
+- 融资与财务：长期独立盈利，未进行常规 VC 募资（仅早期获 Jeff Bezos 个人少数投资）；云下迁后年云支出从约 \$3.2M 降至 \$1.3M，具体营收与员工数公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -41,3 +41,9 @@
   > . We're not going to write the vast majority of code by hand any longer. Coding agents have gotten so good that it's simply not an economically viable enterprise going forward to have humans typing out lines of Ruby, Rust, or C++. — 原文提取
 - Basecamp becomes agent accessible（DHH (HEY World)）· [原站](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) · [本地原件](../../../../raw/cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266) · 版本 `digest-material-cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266@1`
   > In the past 18 months, we've experimented with a ton of AI-infused features at 37signals. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [David Heinemeier Hansson (DHH)](../people/David%20Heinemeier%20Hansson%20%28DHH%29.md) · 任职 / 隶属 · co-owner & CTO（rule_verified/verified）
+- ← Jason Fried · 创立 · Co-founder & CEO（rule_verified/verified）

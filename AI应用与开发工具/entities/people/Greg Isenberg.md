@@ -39,3 +39,11 @@
 
 - \$100M ARR Founder: The Next Big AI Opportunity（Jon Noronha / Greg Isenberg）· [原站](https://www.youtube.com/watch?v=st61aKW8P5A) · [NotebookLM](https://notebook.google.com/notebook/d14c426f-cce0-46a7-aa8e-efbe2ba1f98f) · [Drive](https://drive.google.com/file/d/1fmtBQCjmkWXcU0d4kOd4bvWRP0JeAfaG/view?usp=drivesdk) · 版本 `digest-material-8b73be63a02ec61bebca0f0cfec62bc1dd59d5707c228f85f25d6c4067ac2637@1`
   > today we're talking with John Nurona co-founder and chief product officer of Gamma and we're going to talk about agent harnesses all the opportunities around it vertical agent harnesses uh I can't wait to dive in and I want to — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → WeWork · 任职 / 隶属 · Head of Product Strategy（曾任） [已离任/曾任]（rule_verified/verified）
+- → Late Checkout · 创立 · CEO（rule_verified/verified）
+- → 5by · 创立 · founder（曾任） [已离任/曾任]（rule_verified/verified）
+- → Islands · 创立 · founder（曾任） [已离任/曾任]（rule_verified/verified）

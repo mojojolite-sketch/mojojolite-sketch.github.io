@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：本词条为 B2B 软件行业社区、会议及基准研究平台，位于美国旧金山湾区，由 Jason Lemkin（电子签名公司 EchoSign 联合创始人兼前 CEO，该公司于 2011 年被 Adobe 以约 \$400M 收购）于 2012 年从个人博客与 Quora 专栏起步创立，官网为 [saastr.com](https://www.saastr.com/)。
-- 核心业务与代表作：运营全球规模领先的 B2B SaaS 创始人社区与年度大会 SaaStr Annual，同步运作专注于 B2B 与 AI 创业公司种子及 A 轮的附属风投基金 SaaStr Fund（曾投 Talkdesk、Pipedrive、Salesloft、Algolia 等）。2026 年团队精简至 3 名全职员工配合约 20 个生产级 AI 智能体（如基于 Replit 构建的 GTM 代理 10K 与 Muse）运营，核心研究输出包括对 [KeyBanc 2026 软件调研](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) 及 ICONIQ 人均 ARR 基准的深度拆解。
-- 财务与规模：2026 年自述整体营收逼近 \$20M（未经第三方审计），未接受外部 VC 股权融资。
+- 基本信息：本词条为 B2B 软件行业社区、会议及基准研究平台，位于美国旧金山湾区，由 Jason Lemkin（EchoSign 联合创始人兼前 CEO，2011 年被 Adobe 以约 \$400M 收购）于 2012 年从博客与 Quora 专栏创立，官网 [saastr.com](https://www.saastr.com/)。
+- 核心业务：运营全球大型 B2B 创始人社区、SaaStr Annual 大会及早期风投基金 SaaStr Fund。2026 年团队仅保留 3 名全职员工配合约 20 个 AI 智能体（如基于 Replit 构建的 10K 与 Muse）运营，并输出 [KeyBanc 软件调研](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) 拆解。
+- 财务与融资：2026 年自述营收逼近 \$20M（未经审计），未接受外部 VC 股权融资。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -48,3 +48,8 @@
   > On November 12, HubSpot’s co-founder came back to run a \$3.7B revenue public company. The board appointed Brian Halligan President and CEO effective November 12, 2026. — 原文提取
 - How SaaStr Uses Muse for GTM: 5 Jobs We Didn't Want to Build Into Our Own Agents（SaaStr (Jason Lemkin)）· [原站](https://www.saastr.com/how-saastr-uses-muse-for-gtm-5-jobs-we-didnt-want-to-build-into-our-own-agents/) · [本地原件](../../../../raw/a6be4faababe1d044265b62d6e8a250779d246e4c92786401b2960d829023371) · 版本 `digest-material-a6be4faababe1d044265b62d6e8a250779d246e4c92786401b2960d829023371@1`
   > We have a rule at SaaStr: if we add an agent, we remove one. We haven’t enforced it well, and Muse is the most recent agent that got past it. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Jason Lemkin](../people/Jason%20Lemkin.md) · 创立 · Founder & CEO（rule_verified/verified）

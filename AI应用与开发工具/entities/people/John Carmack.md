@@ -37,3 +37,11 @@
 
 - John Carmack (@ID\_AA\_Carmack)：愿为 Team Beef VR 商业化移植提供 100 万美元担保（John Carmack）· [原站](https://x.com/ID_AA_Carmack/status/2075319665564234012) · [本地原件](../../../../raw/2685f56689b452885428ba1f717843dc611c9fdf767d0af59926795d5feac5e9) · 版本 `digest-material-2685f56689b452885428ba1f717843dc611c9fdf767d0af59926795d5feac5e9@1`
   > I have been trying to find something meaningful to say about the Id Software layoffs. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Meta](../companies/Meta.md) · 任职 / 隶属 · Consulting CTO（曾任） [已离任/曾任]（rule_verified/verified）
+- → Oculus VR · 任职 / 隶属 · CTO（曾任） [已离任/曾任]（rule_verified/verified）
+- → id Software · 创立 · co-founder & lead programmer（曾任） [已离任/曾任]（rule_verified/verified）
+- → Keen Technologies · 创立 · founder（rule_verified/verified）

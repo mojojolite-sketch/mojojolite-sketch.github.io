@@ -54,3 +54,8 @@
 
 - The avalanche that hit math is coming for AI development（Dwarkesh Patel）· [原站](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development) · [本地原件](../../../../raw/7890088de1a7548fa8fd2f8afd094f738e49e99662c9021ea81c7e9d0f62a746) · 版本 `digest-material-7890088de1a7548fa8fd2f8afd094f738e49e99662c9021ea81c7e9d0f62a746@1`
   > Primary Source Verification Snapshot (d0061) Title: The avalanche that hit math is coming for AI development (Why I now expect superintelligence by 2030) Author / Publisher: Dwarkesh Patel (Dwarkesh Podcast / dwarkesh.com) URL: — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → UT Austin · 任职 / 隶属 · Alumnus (CS 2021)（曾任） [已离任/曾任]（rule_verified/verified）

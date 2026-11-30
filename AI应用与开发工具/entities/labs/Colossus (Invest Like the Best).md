@@ -32,3 +32,8 @@
 
 - The Race to Patch the World — Invest Like the Best Ep. 502 (Scott Wu)（Colossus (Invest Like the Best)）· [原站](https://colossus.com/episode/the-race-to-patch-the-world) · [本地原件](../../../../raw/45a61352d2fb6420e9f20b27f7569c2c246204c6a355c7c73dc36aa81ca2cae1) · 版本 `digest-material-45a61352d2fb6420e9f20b27f7569c2c246204c6a355c7c73dc36aa81ca2cae1@1`
   > Receive our quarterly print magazine and private audio experience. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Patrick O'Shaughnessy · 创立（rule_verified/verified）

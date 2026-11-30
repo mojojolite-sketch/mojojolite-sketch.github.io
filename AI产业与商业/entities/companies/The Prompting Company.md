@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 公司定位与团队：[The Prompting Company](https://promptingcompany.com/) 创立于 2025 年，定位为生成式引擎优化（GEO）与 Agent 可见性平台，由 Kevin Chandra（CEO）、Michelle Marcelline（COO）与 Albert Purnama（CTO）联合创立（核心成员此前创办并出售了 Typedream 与 Cotter）。
-- 融资背景与边界：公司入选 Y Combinator S25 批次，并完成由 Peak XV Partners 领投的 \$6.5M 种子轮融资（Base10 Partners 等跟投）；具体投后估值与 ARR 规模公开资料未披露。
-- 业务与产业合作：协助软件与消费品牌优化在 ChatGPT、Claude、Grok、Muse 等个人 Agent 中的检索引用与结账转化，客户包括 NVIDIA、Google、Databricks、Cloudflare 与 Vercel，并与 a16z 联合完成 [11,307 次个人 Agent 购物实测研究](https://promptingcompany.com/research/how-personal-agents-choose)。
+- 公司定位与团队：[The Prompting Company](https://promptingcompany.com/) 创立于 2025 年，主营生成式引擎优化（GEO）与 Agent 可见性软件，由 Kevin Chandra（CEO）、Michelle Marcelline（COO）与 Albert Purnama（CTO）创立（团队曾创办并出售 Typedream 与 Cotter）。
+- 融资背景与边界：入选 Y Combinator S25 批次，完成 Peak XV Partners 领投的 \$6.5M 种子轮融资（Base10 Partners 等跟投）；投后估值与 ARR 公开资料未披露。
+- 业务与客户：协助品牌提升在 ChatGPT、Claude、Grok、Muse 等 Agent 中的检索引用与结账转化，客户含 NVIDIA、Google、Databricks、Cloudflare 与 Vercel，并与 a16z 联合发布 [11,307 次个人 Agent 购物实测](https://promptingcompany.com/research/how-personal-agents-choose)。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -39,3 +39,17 @@
 
 - How personal agents choose（The Prompting Company）· [原站](https://promptingcompany.com/research/how-personal-agents-choose) · [本地原件](../../../../raw/98dadb56e40892426e9bea3475b828a4adf6bd6a18878f17d565987cf32dd348) · 版本 `digest-material-98dadb56e40892426e9bea3475b828a4adf6bd6a18878f17d565987cf32dd348@1`
   > Where Grok Bot, Muse, Instinct and Dots send shoppers, which products they pick, and what changes the pick. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Databricks · 供应 / 服务（rule_verified/verified）
+- ← Peak XV Partners · 投资 / 领投 · \$6.5M · Seed Lead（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 合作 / 联合研发 · Joint B2A personal agent shopping study (11,307 runs) [2026-11-10..至今]（rule_verified/verified）
+- → Google · 供应 / 服务（rule_verified/verified）
+- → NVIDIA · 供应 / 服务（rule_verified/verified）
+- → Vercel · 供应 / 服务（rule_verified/verified）
+- ← Albert Purnama · 创立 · Co-Founder & CTO（rule_verified/verified）
+- ← Michelle Marcelline · 创立 · Co-Founder & COO（rule_verified/verified）
+- ← Kevin Chandra · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← [Y Combinator](../funds/Y%20Combinator.md) · 投资 / 领投（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（Import AI (Jack Clark)）：[机构／作者主页](https://jack-clark.net/) · 登记对象 `digest-publisher-f2acda99123c4a093aeedea4` — Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实主体与机构任职：[Import AI](https://jack-clark.net/) 为人工智能行业周报主站，实控主体与撰稿人为 [Anthropic](https://www.anthropic.com/) 联合创始人兼公益负责人（Head of Public Benefit）Jack Clark。
+- 职业与学术履历：早年曾任 The Register 与 Bloomberg News 科技及 AI 专项记者；2016 年创办追踪 AI 科研与政策的 Import AI 周报，同年加入 OpenAI 历任战略、传播与政策总监至 2020 年底；2021 年与 Dario Amodei、Daniela Amodei 等共同创立 Anthropic，同时担任斯坦福大学 AI Index 创始成员及联合主席。
+- 研究与治理定位：持续跟踪国产/开源算力基准、测试时训练、军民两用风险及「机器诠释学」等前沿 AI 治理与验证壁垒议题。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

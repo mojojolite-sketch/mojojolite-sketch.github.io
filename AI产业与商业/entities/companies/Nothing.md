@@ -36,3 +36,10 @@
 
 - Taking On Apple & Building a Cult Following | Carl Pei, Nothing（David Senra (Founders Podcast)）· [原站](https://www.davidsenra.com/episode/carl-pei) · [本地原件](../../../../raw/94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f) · 版本 `digest-material-94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f@1`
   > . At 17, he moved to South China and sold MP3 players on eBay, paying \$3,000 a month in listing fees. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Tiger Global Management · 投资 / 领投 · \$200M · Series C Lead（rule_verified/verified）
+- → Optiemus Infracom · 合作 / 联合研发 · CMF India joint venture (51.1% Optiemus)（rule_verified/verified）
+- ← Carl Pei · 创立 · Co-Founder & CEO（rule_verified/verified）

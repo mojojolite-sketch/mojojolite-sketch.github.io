@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：本词条为开源编程智能体 IDE「Orca」的官方 X 账号（[@orca\_build](https://x.com/orca_build)），其背后开发与运营主体为总部位于美国加州旧金山的初创公司 Stably AI（2022 年创立，入选 [Y Combinator Winter 2022 批次](https://www.ycombinator.com/companies/stably-ai-orca)），由前 Google Chrome 高级工程师梁津晶（Jinjing Liang，CEO）与前 Uber 技术负责人 Neil Parker（CTO）联合创办。团队最初聚焦 AI 自动化测试（stably.ai），2026 年 3 月转型开源多代理开发环境 Orca。
-- 核心产品与代表作：[stablyai/orca](https://github.com/stablyai/orca)（MIT 协议）为每个并行任务分配独立 Git worktree、GPU 终端、Monaco 编辑器及专属 Chromium 浏览器与移动模拟器，支持在不转售 Token 前提下原生调度 30 余款 CLI 代理与 Chat UI 双向切换；2026 年 11 月上线 [Orca Bots](https://orca.dev/bots) 经 Orca Cloud 转发 Slack/GitHub/Linear 触发器至本机，截至 11 月底 GitHub Stars 突破 14.5 万，同时提供商业版 Orca Enterprise。
-- 融资与财务：曾获 Y Combinator 及 Vercel Ventures 等种子轮投资，具体融资总额、估值及 Orca Enterprise 营收公开资料未披露。
+- 基本信息：本词条为开源代理 IDE「Orca」的官方 X 账号（[@orca\_build](https://x.com/orca_build)），开发运营主体为美国旧金山初创公司 Stably AI（2022 年创立，[YC W22](https://www.ycombinator.com/companies/stably-ai-orca)），由前 Google 工程师梁津晶（CEO）与前 Uber 技术负责人 Neil Parker（CTO）创办，2026 年 3 月从 AI 测试转向 Orca。
+- 核心产品：[stablyai/orca](https://github.com/stablyai/orca)（MIT 协议）为并行任务分配 Git worktree、终端、Monaco 编辑器与独立 Chromium 浏览器，支持 30+ CLI 代理与 Chat UI 切换；2026 年 11 月上线 [Orca Bots](https://orca.dev/bots)，GitHub 星标破 14.5 万，另推 Orca Enterprise。
+- 融资与财务：曾获 YC 及 Vercel Ventures 等种子轮投资，融资金额、估值及营收公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

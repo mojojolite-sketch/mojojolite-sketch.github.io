@@ -12,6 +12,13 @@
   - spotify（David Senra）：[账号主页](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) · 登记对象 `digest-publisher-03e8e8f09f080bfc6dfa92ad` — Spotify David Senra 主页
   - x（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — David Senra 个人官方 X 账号
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 个人身份与入口：David Senra 为美国商业传记播客 [Founders](https://www.founderspodcast.com/) 及深度人物访谈节目 David Senra 的创始人与唯一全职主理人，官方主站为 [davidsenra.com](https://www.davidsenra.com/)，官方 X 账号为 [@davidsenra](https://x.com/davidsenra)。
+- 早年履历：出生于迈阿密古巴移民家庭，家族首位大学毕业生，在中佛罗里达大学（UCF）夜间就读并全职工作；转型播客前曾经营汽车与船只美容服务及追踪骚扰电话的初创公司。
+- 媒体与变现矩阵：2016 年 9 月在厨房以 \$100 麦克风创办 Founders，十年精读 415 本传记（465 期）；2025 年 9 月联合 Scicomm Media 推出同名重资产访谈节目（对谈 Tobi Lütke、Brian Armstrong、Marc Andreessen 等），并推出 \$1,500 买断的 Ask Sage AI 知识库，曾拒绝超 \$50M 收购要约（详见 [Fortune 人物特写](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

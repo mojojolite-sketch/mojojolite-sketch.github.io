@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Sean Rad (@seanrad)）：[账号主页](https://x.com/seanrad) · 登记对象 `digest-publisher-f813765324b074051267577d` — Sean Rad 官方 X 账号
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 真实主体与身份：[@seanrad](https://x.com/seanrad) 为美国连续创业者、天使投资人及社交应用 Tinder 联合创始人兼前 CEO / 董事长 Sean Rad 的官方 X 账号。
+- 创业履历与 Tinder 历程：曾就读南加州大学（USC），早年创办通讯平台 Orgoo 与社交营销平台 Ad.ly（2009 年）；2012 年在 IAC 旗下孵化器 Hatch Labs 与团队推出 Matchbox 并更名为 Tinder，设计双盲互选（double opt-in）与移动端 Swipe 滑动交互，凭大学校园局部密度冷启动扩张；2017 年离任，并于 2022 年就估值争议与 IAC / Match Group 达成 \$441M 和解。
+- 近期投资与定位：离任后设立 Rad Fund 投资超 100 家早期初创，并联合创办 Good Today 与 AllVoices（近期复盘见 [a16z 访谈实录](https://a16z.com/podcast/how-tinder-became-1/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -31,3 +38,10 @@
 
 - From Swipe to Scale: How Tinder Became #1（Andreessen Horowitz (a16z)）· [原站](https://a16z.com/podcast/how-tinder-became-1/) · [本地原件](../../../../raw/322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3) · 版本 `digest-material-322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3@1`
   > In 1995, just 2% of couples met online. Today, that number has surged to over 50%, making online dating the top way couples connect. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Hatch Labs · 任职 / 隶属 · Entrepreneur / Tinder Incubator（曾任） [已离任/曾任]（rule_verified/verified）
+- → Ad.ly · 创立 · Founder（rule_verified/verified）
+- → Tinder · 任职 / 隶属 · Former CEO & Chairman（曾任） [已离任/曾任]（rule_verified/verified）

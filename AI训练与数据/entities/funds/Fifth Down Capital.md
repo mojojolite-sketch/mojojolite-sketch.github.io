@@ -33,3 +33,8 @@
 
 - Databento raises \$100M Series C at a \$1.1B valuation（Databento 官方博客 (Series C)）· [原站](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) · [本地原件](../../../../raw/9e79ddc37f5777c043e6f559d6e686522a305aefc7a4e405798f9443af5735a3) · 版本 `digest-material-9e79ddc37f5777c043e6f559d6e686522a305aefc7a4e405798f9443af5735a3@1`
   > - Databento announced a \$100 million Series C financing round on November 12, 2026, reaching unicorn status at a \$1.1 billion post-money valuation. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Databento](../companies/Databento.md) · 投资 / 领投 · lead · Series C [2026-11-12..至今]（rule_verified/verified）

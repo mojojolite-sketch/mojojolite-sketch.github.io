@@ -40,3 +40,10 @@
 
 - KeyBanc's 2026 AI x Software Survey: 24% Median ARR Growth, Only 6% at the Rule of 40, and 43% of Vendors Watching Customers Vibe Code Their Product（SaaStr (Jason Lemkin)）· [原站](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) · [本地原件](../../../../raw/bce5a55e7bded2816c60f4d9c3be4094913b828134db5b0e759b6f2345efcf02) · 版本 `digest-material-bce5a55e7bded2816c60f4d9c3be4094913b828134db5b0e759b6f2345efcf02@1`
   > KeyBanc Capital Markets just published the 17th edition of its private software benchmark. For years it has been one of the better sources of private B2B data. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Adobe · 任职 / 隶属 · VP of Web Business Services（曾任） [已离任/曾任]（rule_verified/verified）
+- → [SaaStr](../companies/SaaStr.md) · 创立 · Founder & CEO（rule_verified/verified）
+- → EchoSign · 创立 · Co-founder & CEO（曾任） [已离任/曾任]（rule_verified/verified）

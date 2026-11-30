@@ -34,4 +34,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Feng Luo](../people/Feng%20Luo.md) · 合作 / 联合研发 · research\_collaboration [2026-11-18..至今]（rule_verified/verified）
 - → UIUC · 任职 / 隶属（rule_verified/verified）

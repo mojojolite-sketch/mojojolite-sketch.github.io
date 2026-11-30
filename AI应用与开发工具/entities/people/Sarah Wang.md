@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 现任职务与机构：Sarah Wang，风险投资机构 Andreessen Horowitz（a16z）General Partner，专注增长基金（Growth Fund）后期与成长期投资。2019 年加入 a16z Growth 团队，2022 年 1 月晋升为普通合伙人。
-- 教育与职业履历：本科毕业于哈佛大学（Harvard University），获斯坦福大学商学院（Stanford GSB）MBA 学位；加入 a16z 前曾任私募股权机构 TA Associates 副总裁（参与 ZoomInfo/DiscoverOrg 等董事会），早期先后任职于 DCM Ventures、Radicle Impact、波士顿咨询（BCG）及摩根士丹利（Morgan Stanley）。
-- 投资方向与公开输出：重点覆盖企业软件、AI 基础设施与应用层（代表投资及董事席位包括 Wiz、Hex、Sourcegraph、Crossbeam 与 Character.AI 等），并作为主讲人参与 State of Markets（Sep 2026）深度复盘软件商业化分化与 AI 渗透率（[a16z 主页](https://a16z.com/author/sarah-wang/) · [State of Markets 播客](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)）。
+- 现任职务：Sarah Wang，风险投资机构 Andreessen Horowitz（a16z）General Partner，专注增长基金（Growth Fund）后期与成长期投资。2019 年加入 a16z Growth 团队，2022 年 1 月晋升为普通合伙人。
+- 教育与履历：本科毕业于哈佛大学，获斯坦福大学商学院（Stanford GSB）MBA；加入 a16z 前任私募股权机构 TA Associates 副总裁（曾任 ZoomInfo/DiscoverOrg 董事），早期任职于 DCM Ventures、Radicle Impact、BCG 与摩根士丹利。
+- 投资与研究方向：覆盖企业软件、AI 基础设施与应用层（代表投资与董事席位含 Wiz、Hex、Sourcegraph、Crossbeam 与 Character.AI），并参与主讲 State of Markets（Sep 2026）（[a16z 主页](https://a16z.com/author/sarah-wang/) · [State of Markets](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -37,3 +37,9 @@
 
 - The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure（The a16z Show）· [原站](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) · [本地原件](../../../../raw/5dbb686ebe140944572019bae8538695f919af7965132897419832c31ccefdd0) · 版本 `digest-material-5dbb686ebe140944572019bae8538695f919af7965132897419832c31ccefdd0@1`
   > Important Disclosures This presentation is provided for informational purposes only. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner, Growth Fund（rule_verified/verified）
+- → TA Associates · 任职 / 隶属 · Vice President（曾任） [已离任/曾任]（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Substack（David Senra Newsletter）：[账号主页](https://davidsenra.substack.com/) · 登记对象 `digest-publisher-82c921c7eab35568823402cf` — davidsenra.substack.com
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 渠道身份与归属：[davidsenra.substack.com](https://davidsenra.substack.com/) 为商业传记播客主理人 David Senra 在 Substack 平台运营的官方电子通讯入口，经 [Founders 官网](https://www.founderspodcast.com/) 顶部导航栏作为 Newsletter 官方通道挂接。
+- 内容与定位：依托 David Senra 十年精读 400+ 本商业与工业家传记的积累，承担 Founders 播客与同名访谈节目的文字补充、传记书摘推送与订阅者直达触达功能，与播客音频、YouTube 视频及 [Ask Sage](https://www.founderspodcast.com/sage) 共同构成创作者自有分发体系。
+- 访问与披露边界：该 Substack 页面对自动化抓取返回 HTTP 403 拦截，独立订阅规模、更新频率及付费转化数据公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

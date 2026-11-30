@@ -48,3 +48,8 @@
 
 - Former Intel CEO: Why This is the Best Time to Build Hardware (Pat Gelsinger, EP1223)（The a16z Show）· [原站](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) · [本地原件](../../../../raw/ef9cbcd4604209133a0a22a3b219d8b875dba5881bb6b0666da0acce1718a953) · 版本 `digest-material-ef9cbcd4604209133a0a22a3b219d8b875dba5881bb6b0666da0acce1718a953@1`
   > a16z’s Raghu Raghuram and Guido Appenzeller sit down with Playground Global General Partner and former Intel CEO Pat Gelsinger to discuss the next wave of semiconductor innovation and the physical constraints shaping the AI buildout. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）

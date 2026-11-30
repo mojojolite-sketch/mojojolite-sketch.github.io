@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：Ping Labs（实体名称包括 T3 Tools, Inc.，GitHub 组织为 [pingdotgg](https://github.com/pingdotgg)）于 2021 年左右创立、总部位于美国加州旧金山，曾入选 Y Combinator Winter 2022 批次（YC W22），由前 Twitch 工程师兼技术创作者 Theo Browne（t3dotgg）与 Mark Florkowski 联合创立，核心工程团队包括 Julius Marminge。
-- 核心产品与代表作品：早期以创作者视频协同工具 Ping.gg 起步，后全面拓展至全栈 TypeScript 与 AI 开发者工具生态，代表产品包括开源全栈脚手架 Create T3 App（T3 Stack）、全栈文件上传工具 UploadThing、多模型聚合对话应用 [T3 Chat](https://t3.chat/)，以及 2026 年 2 月开源的跨代理统一控制平面 [T3 Code](https://t3.codes/)（截至 2026 年 11 月 GitHub 星标超 8.3 万）。
-- 融资与商业化：获 Y Combinator 早期孵化与种子轮支持，通过 T3 Chat 订阅与 UploadThing 开发者服务变现；具体后期融资额、估值与营收公开资料未披露。
+- 基本信息：Ping Labs（实体包括 T3 Tools, Inc.，GitHub 组织 [pingdotgg](https://github.com/pingdotgg)）约于 2021 年创立、总部位于美国旧金山，曾入选 YC W22，由前 Twitch 工程师 Theo Browne（t3dotgg）与 Mark Florkowski 联合创立，核心成员包括 Julius Marminge。
+- 核心产品：从视频工具 Ping.gg 起步后转向全栈 TypeScript 与 AI 工具链，代表作包括开源脚手架 Create T3 App、文件上传工具 UploadThing、多模型聚合应用 [T3 Chat](https://t3.chat/)，及 2026 年 2 月开源的多代理控制平面 [T3 Code](https://t3.codes/)（GitHub 星标超 8.3 万）。
+- 融资与财务：获 YC 早期孵化支持，靠 T3 Chat 订阅与 UploadThing 收费；后续融资额与营收公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -49,3 +49,11 @@
   > T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. — 原文提取
 - T3 Code Architecture & Ownership Boundaries (01\_architecture.md)（T3 Tools (Ping Labs)）· [原站](https://github.com/pingdotgg/t3code/blob/main/docs/internals/01_architecture.md) · [本地原件](../../../../raw/fa56b16fe9e5edee73896277de0ab7c603c9678cac147fc13c0ffa5dd6360846) · 版本 `digest-material-fa56b16fe9e5edee73896277de0ab7c603c9678cac147fc13c0ffa5dd6360846@1`
   > T3 Code keeps execution in the environment that owns the workspace. Web, desktop, and mobile clients control it over authenticated RPC. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Mark Florkowski · 创立 · Co-founder（rule_verified/verified）
+- ← Julius Marminge · 任职 / 隶属 · Core team（rule_verified/verified）
+- ← [Y Combinator](../funds/Y%20Combinator.md) · 投资 / 领投（rule_verified/verified）
+- ← Theo Browne · 创立 · Co-founder（rule_verified/verified）

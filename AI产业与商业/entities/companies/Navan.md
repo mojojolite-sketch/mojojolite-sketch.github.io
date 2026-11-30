@@ -36,3 +36,10 @@
 
 - Charts of the Week: There is No Gen Z（a16z News (Moses Sternstein)）· [原站](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) · [本地原件](../../../../raw/dcf93f94a10966eb91e864cd7c985f58f254072ebcbfac429673e9008160299d) · 版本 `digest-material-dcf93f94a10966eb91e864cd7c985f58f254072ebcbfac429673e9008160299d@1`
   > Midterm elections have come and gone, but ‘twas the season for surveys, and this little report “The Great Unbundling” from Electric Twin on Gen Z caught my attention. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [a16z](../funds/a16z.md) · 投资 / 领投（rule_verified/verified）
+- ← Ariel Cohen · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← Ilan Twig · 创立 · Co-Founder & CTO（rule_verified/verified）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 作者独立网站（Will Manidis）：[机构／作者主页](https://willmanidis.com/) · 登记对象 `digest-publisher-31ef55f4cd9000236a84cd3f` — • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力节点。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 个人身份与学术起点：Will Manidis 为美国创业者、天使投资人与写作者，个人主页为 [willmanidis.com](https://willmanidis.com/)，2019 年入选 Thiel Fellowship 并曾任 Dorm Room Fund 管理合伙人，此前在 Foundation Medicine 任研究员。
+- 创业与并购履历：2019 年联合创立医疗大模型与自然语言处理平台 ScienceIO，将非结构化病历转为可计算临床数据；2024 年初 Veradigm 以 \$140M 现金收购 ScienceIO，Manidis 随后出任 Veradigm AI 高级副总裁（SVP of AI）。
+- 投资与研究定位：作为早期天使投资人参与向量数据库 Chroma 与医疗支付基建 Thatch；2026-10-29 与 Joe Roberts 合著 145 页长文 [The Commanding Heights](https://commanding-heights.com/)，剖析 AI 价值分配向稀缺控制点转移趋势。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,12 @@
 
 - The Commanding Heights（Will Manidis and Joe Roberts）· [原站](https://commanding-heights.com/) · [NotebookLM](https://notebook.google.com/notebook/d14c426f-cce0-46a7-aa8e-efbe2ba1f98f) · [Drive](https://drive.google.com/file/d/1eV0ubed137M29KqhCoOf-M5gYZWy0cpV/view?usp=drivesdk) · 版本 `digest-material-518157d95a193631e60319d1e15d7f0a2abc09c1f0f51b9be486bd65735422e2@2`
   > Abundant machine intelligence diffuses into Bangalore. — PDF p.2
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Veradigm · 任职 / 隶属 · SVP of AI（rule_verified/verified）
+- → ScienceIO · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← [Joe Roberts](../people/Joe%20Roberts.md) · 合作 / 联合研发 · Co-authored The Commanding Heights [2026-10-29..至今]（rule_verified/verified）
+- → Chroma · 投资 / 领投 · Angel Investor（rule_verified/verified）
+- → Thatch · 投资 / 领投 · Angel Investor（rule_verified/verified）

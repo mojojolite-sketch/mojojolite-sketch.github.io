@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Tomasz Tunguz）：[机构／作者主页](https://tomtunguz.com/) · 登记对象 `digest-publisher-da01d3afe3dcb128402c35c7`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与当前任职：Tomasz Tunguz 为风险投资机构 [Theory Ventures](https://theoryvc.com/) 创始人兼普通合伙人（General Partner），个人定量研究博客主页为 [tomtunguz.com](https://tomtunguz.com/)。
+- 职业履历与代表项目：早年任 Google 产品经理（负责 AdSense 国际扩张与社交网络合作）；2008 年加入 Redpoint Ventures 担任董事总经理长达 14 年，主导投资 Looker（被 Google 收购）、Monte Carlo、Dremio、Expensify 与 Dune Analytics 等数据及企业软件公司。
+- 基金与研究定位：2023 年创立 Theory Ventures（首期基金 \$230M、二期基金 \$450M），聚焦数据基础设施、AI 原生软件与去中心化技术早期投资；博客长期以定量口径分析 SaaS 指标、AI 资本开支与二级市场估值倍数（如 [The 10x Wall](https://tomtunguz.com/the-10x-wall/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -31,3 +38,10 @@
 
 - The 10x Wall（Tomasz Tunguz）· [原站](https://tomtunguz.com/the-10x-wall/) · [本地原件](../../../../raw/d617a0d61d503c9b1e0567969bd6ebd22efdd9beed29c72df3acabbf9329df78) · 版本 `digest-material-d617a0d61d503c9b1e0567969bd6ebd22efdd9beed29c72df3acabbf9329df78@1`
   > In short : Anthropic & SpaceX trade at an identical 9.5x 2027 est. revenue despite 288% & 466% projected growth. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Theory Ventures · 创立 · Founder & General Partner（rule_verified/verified）
+- → Google · 任职 / 隶属 · Product Manager, AdSense（曾任） [已离任/曾任]（rule_verified/verified）
+- → Redpoint · 任职 / 隶属 · Managing Director（曾任） [已离任/曾任]（rule_verified/verified）

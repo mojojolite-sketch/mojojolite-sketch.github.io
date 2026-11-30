@@ -9,8 +9,8 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 学术隶属与研究方向：加州大学圣塔芭芭拉分校（UC Santa Barbara, UCSB）计算机科学系在读博士生，研究方向集中于视觉智能体、多模态大模型与交互式强化学习环境构建，论文索引见 [arXiv](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng)。
-- 代表成果与合作网络：2026-11-18 作为共同第一作者（与 UIUC 研究者 Xirui Jiang、Yuxi Chen、项目负责人 Rui Yang，UCSB 学者 Shiyu Chang 及 UIUC 教授 Tong Zhang、Huan Zhang 等合作）发布论文《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》（[arXiv:2611.24154v1](https://arxiv.org/abs/2611.24154v1)，项目主页 [game2player.github.io](https://game2player.github.io/)），联合提出 Builder 与双玩家协同除错并建成 568 款网页游戏环境与 PlayerBench。其本科毕业院校及产业界实习/任职记录公开资料未披露。
+- 学术隶属与方向：加州大学圣塔芭芭拉分校（UCSB）计算机科学系在读博士生，研究聚焦视觉智能体、多模态大模型与交互式强化学习环境，论文索引见 [arXiv](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng)。
+- 代表成果与合作：2026-11-18 作为共同第一作者（与 UIUC Xirui Jiang、Yuxi Chen、Rui Yang，UCSB Shiyu Chang 及 UIUC 教授 Tong Zhang、Huan Zhang 合作）发布论文《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》（[arXiv:2611.24154v1](https://arxiv.org/abs/2611.24154v1)，主页 [game2player.github.io](https://game2player.github.io/)），提出协同除错建库与 PlayerBench。其本科院校及产业任职经历公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -36,3 +36,9 @@
 
 - Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development（Tong Zhang）· [原站](https://arxiv.org/abs/2611.24154v1) · [本地原件](../../../../raw/872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10) · 版本 `digest-material-872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10@1`
   > Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Xirui Jiang](../people/Xirui%20Jiang.md) · 合作 / 联合研发 · research\_collaboration [2026-11-18..至今]（rule_verified/verified）
+- → UC Santa Barbara · 任职 / 隶属 · PhD Student (Computer Science)（rule_verified/verified）

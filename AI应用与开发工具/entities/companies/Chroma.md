@@ -39,3 +39,11 @@
 
 - Context Rot: How Increasing Input Tokens Impacts LLM Performance（Chroma）· [原站](https://www.trychroma.com/research/context-rot) · [本地原件](../../../../raw/3850154fc226d9a7aa0067b842af75776d72e2652f0f041850ab14b327072d7a) · 版本 `digest-material-3850154fc226d9a7aa0067b842af75776d72e2652f0f041850ab14b327072d7a@1`
   > Recent developments in LLMs show a trend toward longer context windows, with the input token count of the latest models reaching the millions. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Jeff Huber · 创立 · Co-founder（rule_verified/verified）
+- ← Anton Troynikov · 创立 · Co-founder（rule_verified/verified）
+- ← Quiet Capital · 投资 / 领投 · Seed（rule_verified/verified）
+- ← Will Manidis · 投资 / 领投 · Angel Investor（rule_verified/verified）

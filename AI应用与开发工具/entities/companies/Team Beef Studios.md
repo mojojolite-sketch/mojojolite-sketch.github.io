@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：Team Beef 最初于 2019 年作为独立 VR 模组开发集体成立，2025 年正式注册成立商业游戏移植公司 Team Beef Studios（官网 [teambeefvr.com](https://www.teambeefvr.com/)），核心创始人包括 Simon Brown（DrBeef，技术总监）、Grant Bagwell（BaggyG，工作室负责人）与 Mark Diekneite（设计总监），团队以远程分布式协作（核心成员主要位于英国等欧洲地区）方式运营。
-- 核心产品与代表作品：长期专注于经典第一人称射击游戏 6DoF VR 移植。开源免费侧载模组涵盖 Doom3Quest、QuestZDoom、QuakeQuest、Quake2Quest、Quake3Quest 与 RTCWQuest；2025 年起转向商业官方移植发行，2026 年 4 月在 Steam、PSVR2 与 Meta Quest 上线商业版《WRATH: Aeon of Ruin VR》，并正开发《Postal 2 VR》与《Postal 2 Redux》。2025–2026 年获前 id Software 联合创始人 [John Carmack](https://x.com/ID_AA_Carmack/status/2075319665564234012) 公开提出 \$1M 销售担保以推动微软授权经典 VR 移植上架 Quest 商店。
-- 融资与财务：依托社区 Patreon 捐赠及商业发行合作分成运营，外部股权融资与营收数据公开资料未披露。
+- 基本信息：Team Beef 于 2019 年作为 VR 模组集体成立，2025 年正式注册为商业移植公司 Team Beef Studios（官网 [teambeefvr.com](https://www.teambeefvr.com/)），创始人包括 Simon Brown（DrBeef）、Grant Bagwell 与 Mark Diekneite，团队以远程分布式方式运营（核心成员多在英国等欧洲地区）。
+- 核心产品：专注经典 FPS 游戏 6DoF VR 移植。开源免费侧载模组含 Doom3Quest、QuestZDoom、QuakeQuest 与 RTCWQuest；2026 年 4 月商业发行《WRATH: Aeon of Ruin VR》，并正开发《Postal 2 VR》。2025–2026 年获 [John Carmack](https://x.com/ID_AA_Carmack/status/2075319665564234012) 公开提出 \$1M 销售担保以推动微软授权经典 VR 上架 Quest 商店。
+- 融资与财务：靠社区捐赠与商业发行分成运营，外部融资与营收公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -37,3 +37,10 @@
 
 - Team Beef - VR Game Ports & Mods（Team Beef Studios）· [原站](https://www.teambeefvr.com/) · [本地原件](../../../../raw/5257ec63f27bbdd9748db748cb8c3a744b326773c20ffdfd7be8aa5ccdb641d4) · 版本 `digest-material-5257ec63f27bbdd9748db748cb8c3a744b326773c20ffdfd7be8aa5ccdb641d4@1`
   > WRATH: Aeon of Ruin VR - Brutal Edition Out Now! — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Simon Brown · 创立 · Co-founder & Technical Director（rule_verified/verified）
+- ← Grant Bagwell · 创立 · Co-founder & Studio Head（rule_verified/verified）
+- ← Mark Diekneite · 创立 · Co-founder & Design Director（rule_verified/verified）

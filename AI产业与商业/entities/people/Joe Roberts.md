@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 作者独立网站（Joe Roberts）：[机构／作者主页](https://josephjcroberts.com/) · 登记对象 `digest-publisher-c8bf26bf33668aac40453f35` — • 美国特殊情境投资者，长文合著者。 • 文章提出AI时代Commanding Heights框架。 • 聚焦稀缺节点如何捕获智能扩散收益。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 个人身份与入口：Joe Roberts 为美国特殊情境投资人（Special Situations Investor）与独立研究作者，个人主页为 [josephjcroberts.com](https://josephjcroberts.com/)。
+- 核心研究产出：2026-10-29 与 Will Manidis 联合发布 145 页、4 万词 AI 宏观与商业价值链研究长文 [The Commanding Heights](https://commanding-heights.com/)，并在致谢中交流了 Sequoia Capital、Palantir 等产业与资本人士。
+- 投资框架与披露边界：聚焦大模型商品化通缩后，算力债务相关性风险、中美主权算力分化、美元稳定币结算通道，以及人口级分发入口与金融清算轨道等「制高点」控制点捕获机制；其当前所在机构名称、管理规模与过往任职履历公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
@@ -32,3 +39,8 @@
 
 - The Commanding Heights（Will Manidis and Joe Roberts）· [原站](https://commanding-heights.com/) · [NotebookLM](https://notebook.google.com/notebook/d14c426f-cce0-46a7-aa8e-efbe2ba1f98f) · [Drive](https://drive.google.com/file/d/1eV0ubed137M29KqhCoOf-M5gYZWy0cpV/view?usp=drivesdk) · 版本 `digest-material-518157d95a193631e60319d1e15d7f0a2abc09c1f0f51b9be486bd65735422e2@2`
   > Abundant machine intelligence diffuses into Bangalore. — PDF p.2
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Will Manidis](../people/Will%20Manidis.md) · 合作 / 联合研发 · Co-authored The Commanding Heights [2026-10-29..至今]（rule_verified/verified）

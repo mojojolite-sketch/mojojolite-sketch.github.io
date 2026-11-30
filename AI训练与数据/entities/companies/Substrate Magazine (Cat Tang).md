@@ -38,3 +38,9 @@
 
 - Open Source AI with Baseten's Co-Head of Research Charlie O'Neill（Substrate Magazine (Cat Tang)）· [原站](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) · [本地原件](../../../../raw/bcf456f1d2f3920cb6b85f3f997fb6f2868fdd2d9214276a36c81dd4bcd29aa2) · 版本 `digest-material-bcf456f1d2f3920cb6b85f3f997fb6f2868fdd2d9214276a36c81dd4bcd29aa2@1`
   > Last week on OpenRouter, open source token share crossed 75% of total volume, up from 21% last year. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Substrate Magazine (Cat Tang) YouTube](../companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
+- ← Cat Tang · 创立 · founder & writer（rule_verified/verified）

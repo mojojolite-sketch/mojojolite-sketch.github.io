@@ -50,4 +50,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Jiarui Yao](../people/Jiarui%20Yao.md) · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）
 - → UIUC · 任职 / 隶属（rule_verified/verified）

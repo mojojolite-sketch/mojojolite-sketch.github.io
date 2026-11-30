@@ -47,3 +47,11 @@
 
 - SOLIDWORKS AI Blue Tokens - FAQ (GoEngineer)（GoEngineer）· [原站](https://www.goengineer.com/blog/solidworks-ai-blue-tokens-faq) · [本地原件](../../../../raw/009eacb7b2e1da054332b93a7bb8d1a99d4154f18fe7a2764daffe337930ede7) · 版本 `digest-material-009eacb7b2e1da054332b93a7bb8d1a99d4154f18fe7a2764daffe337930ede7@1`
   > Our translation team is diligently working to provide a fully localized experience. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Computer Aided Technology (CATI) · 并购 / 接盘（rule_verified/verified）
+- ← Ken Coburn · 创立 · Founder & CEO（rule_verified/verified）
+- ← Court Square Capital Partners · 投资 / 领投（rule_verified/verified）
+- → [Dassault Systèmes](../companies/Dassault%20Syst%C3%A8mes.md) · 合作 / 联合研发 · Authorized SOLIDWORKS Value-Added Reseller · authorized\_reseller\_and\_blue\_tokens\_delivery（rule_verified/verified）

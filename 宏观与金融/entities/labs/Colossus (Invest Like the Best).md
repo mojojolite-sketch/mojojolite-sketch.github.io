@@ -32,3 +32,8 @@
 
 - Business Breakdowns Episode 151: Vulcan Materials: Rock On (Rob Hansen)（Colossus (Invest Like the Best)）· [原站](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) · [本地原件](../../../../raw/f077dd3f471340def3db2b16804ff607a1fea3fbe8f7c50a483d45739270fc50) · 版本 `digest-material-f077dd3f471340def3db2b16804ff607a1fea3fbe8f7c50a483d45739270fc50@1`
   > Vulcan Materials: Rock On - Colossus Loading Search Podcasts Invest Like the Best Business Breakdowns Founder’s Field Guide Joys of Compounding Founders 50X Magazine Newsletter About Us Sponsors Subscribe Log in Copyright © 2026 Colossus. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← Patrick O'Shaughnessy · 创立（rule_verified/verified）

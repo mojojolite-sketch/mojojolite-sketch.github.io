@@ -9,8 +9,8 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 主体性质与研发团队：面向视觉智能体的交互环境生成与轨迹采集研究框架，由 UIUC（Xirui Jiang、Yuxi Chen、Rui Yang、Tong Zhang、Huan Zhang）、UCSB（Feng Luo、Shiyu Chang）、Georgia Tech、Northwestern University 与 IBM 联合研发，官网位于 [game2player.github.io](https://game2player.github.io/)，论文发布于 [arXiv:2611.24154v1](https://arxiv.org/abs/2611.24154v1)（2026-11-18）。
-- 核心产品与数据规模：通过 Builder 适配 7 类游戏引擎并暴露状态探针与玩家观测，联合 VLM Player 与 Python Coding Player 执行「环境—玩家协同开发」，累计建成 568 个网页游戏环境与 3,436 项任务、录制 15.7K 条轨迹（306.58 小时、1.56M 样本），并留出 50 款游戏组成 PlayerBench。微调模型 Game2Player-9B 在 PlayerBench 进度由 14.3% 升至 31.2%，代码策略边际录制成本压低至 \$0.13/小时。项目属学术联合开源研究，公开资料未披露独立商业主体或融资信息。
+- 主体性质与团队：面向视觉智能体的交互环境与轨迹采集研究框架，由 UIUC（Xirui Jiang、Yuxi Chen、Rui Yang、Tong Zhang、Huan Zhang）、UCSB（Feng Luo、Shiyu Chang）、Georgia Tech、Northwestern University 与 IBM 联合研发，主页位于 [game2player.github.io](https://game2player.github.io/)，论文发布于 [arXiv:2611.24154v1](https://arxiv.org/abs/2611.24154v1)（2026-11-18）。
+- 核心机制与规模：Builder 适配 7 类引擎并联合 VLM Player 与 Coding Player 协同除错录轨，建成 568 款网页游戏、3,436 项任务及 15.7K 条轨迹（306.58 小时），留出 50 款组成 PlayerBench；Game2Player-9B 在 PlayerBench 进度升至 31.2%，代码录制成本 \$0.13/小时。属学术开源研究，公开资料未披露商业实体或融资。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

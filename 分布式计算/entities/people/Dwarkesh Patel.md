@@ -68,3 +68,8 @@
 
 - SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiator Heat Rejection (~1,300–1,400 W/m²), 370 K GPU Operating Envelope & \<100 kW/ton Dossier（Elon Musk (@elonmusk) / Shaun Maguire (@shaunmmaguire) / Mach33 (Aaron Burnett) / SpaceX StarMind AI1 Technical Disclosures）· [原站](https://x.com/elonmusk/status/2013676764099199156) · [本地原件](../../../../raw/23bb2e8d6f32b85de0ebde11ffad89908cfb2e1f863c3080c17fabe9a4a353bb) · 版本 `digest-material-23bb2e8d6f32b85de0ebde11ffad89908cfb2e1f863c3080c17fabe9a4a353bb@1`
   > 2. SpaceX StarMind / AI1 Satellite Engineering Specifications (June 2026 Concept vs. — 原文提取
+
+
+## 4. 关联实体网络（Verified Entity Ontology）
+
+- → UT Austin · 任职 / 隶属 · Alumnus (CS 2021)（曾任） [已离任/曾任]（rule_verified/verified）

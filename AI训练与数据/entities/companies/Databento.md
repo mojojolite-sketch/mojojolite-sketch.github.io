@@ -10,9 +10,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 创立背景与架构：金融与 AI 基础设施市场数据平台，2019 年由前高频量化基金 Domeyard LP 联合创始人 Christina Qi（CEO）与 Luca Lin（CTO）共同创立，团队分布于波士顿、盐湖城及全球主要金融数据中心节点（见 [Databento 官网](https://databento.com/) 与 [GitHub 组织](https://github.com/databento)）。全员 39 人且工程师不足 30 人，86% 具科学技术背景、46% 具买方机构经验。
-- 产品与商业模式：在 Equinix NY4/FR2 与 CyrusOne Aurora 自建裸金属及 Napatech 100G FPGA 抓包节点，接入超 70 家交易所，以 C++23 解析器与 Rust 分发网关搭配开源协议 [DBN](https://github.com/databento/dbn)，实行交易所牌照零加价透传及历史数据按未压缩二进制 \$0.50/GB 计费。
-- 融资与商业进展：2026-07-09 完成 NEA 领投 \$97M Series B（[公告](https://databento.com/blog/databento-raises-97-million-series-b)），2026-11-12 完成 Fifth Down Capital 领投、Fitch Ventures 参投 \$100M Series C，投后估值 \$1.1B（[公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)）。已签约全球前六大前沿 AI 实验室中的 5 家并保持盈利；具体营收绝对额及完整客户名单公开资料未披露。
+- 创立与团队：金融与 AI 基础设施市场数据平台，2019 年由前量化基金 Domeyard LP 联创 Christina Qi（CEO）与 Luca Lin（CTO）创立，分布于波士顿、盐湖城及全球节点（见 [官网](https://databento.com/) 与 [GitHub](https://github.com/databento)）。全员 39 人，86% 具科技背景、46% 具买方经验。
+- 产品与商业模式：在 Equinix NY4/FR2 等节点自建 100G FPGA 抓包，接入超 70 家交易所，以 C++23 解析器与 Rust 网关搭配开源格式 [DBN](https://github.com/databento/dbn)，实行牌照零加价透传及历史数据 \$0.50/GB 计费。
+- 融资与进展：2026-07 完成 NEA 领投 \$97M B 轮（[公告](https://databento.com/blog/databento-raises-97-million-series-b)），2026-11 完成 Fifth Down Capital 领投 \$100M C 轮，投后估值 \$1.1B（[公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)）。已签约前六大前沿 AI 实验室中的 5 家并盈利，具体营收绝对额公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -51,3 +51,12 @@
   > - Options Price Reporting Authority (OPRA.PILLAR) consolidates US equity options across \>1.4 million active contracts and generates over 200 billion regional quotes and NBBO updates per day. — 原文提取
 - Databento Binary Encoding (DBN) Specification（Databento 官方技术文档）· [原站](https://databento.com/docs/standards-and-conventions/databento-binary-encoding) · [本地原件](../../../../raw/fadf7f43f60c038a0841f7bc391635fad48e899e5e5fbe93c2b6142825074743) · 版本 `digest-material-fadf7f43f60c038a0841f7bc391635fad48e899e5e5fbe93c2b6142825074743@1`
   > - DBN is Databento's normalized binary encoding and storage format across live streaming, historical streaming, and batch flat files. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [Christina Qi](../people/Christina%20Qi.md) · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Fitch Ventures · 投资 / 领投 · participant · Series C [2026-11-12..至今]（rule_verified/verified）
+- ← NEA · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
+- ← [Fifth Down Capital](../funds/Fifth%20Down%20Capital.md) · 投资 / 领投 · lead · Series C [2026-11-12..至今]（rule_verified/verified）
+- ← [Christina Qi](../people/Christina%20Qi.md) · 创立 · co-founder & CEO（rule_verified/verified）

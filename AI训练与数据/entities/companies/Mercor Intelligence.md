@@ -35,3 +35,8 @@
 
 - Introducing OWE-Bench for Long-Horizon Engineering Projects（Mercor）· [原站](https://www.mercor.com/blog/introducing-owe-bench/) · [本地原件](../../../../raw/e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc) · 版本 `digest-material-e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc@1`
   > , a frontier coding benchmark of 26 long-horizon engineering and research tasks across software engineering, physical engineering, machine learning, and scientific computing. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Mercor](../companies/Mercor.md) · 任职 / 隶属 · engineering\_and\_benchmark\_division（rule_verified/verified）

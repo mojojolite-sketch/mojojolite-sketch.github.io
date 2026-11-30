@@ -43,3 +43,9 @@
   > November 25, 20268 minute read When you use a coding agent every day, your prompt is only a small part of what the model sees. — 原文提取
 - 5 Habits i changed when working with Gemini 4 Neon (X Article)（Philipp Schmid (@\_philschmid)）· [原站](https://x.com/_philschmid/status/2125579472594223340) · [本地原件](../../../../raw/3f663a1974bdd243cb3e3e60a3dac184ab662dbaf69f4e7808fde14a8cf79ac5) · 版本 `digest-material-3f663a1974bdd243cb3e3e60a3dac184ab662dbaf69f4e7808fde14a8cf79ac5@1`
   > When you use a coding agent every day, your prompt is only a small part of what the model sees. System instructions, tool definitions, skills, and past turns fill the rest of the context window. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Hugging Face · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Google Research](../labs/Google%20Research.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）

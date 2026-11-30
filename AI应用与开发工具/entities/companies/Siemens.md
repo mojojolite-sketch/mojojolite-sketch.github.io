@@ -35,5 +35,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← [Dassault Systèmes](../companies/Dassault%20Syst%C3%A8mes.md) · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-01..至今]（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）

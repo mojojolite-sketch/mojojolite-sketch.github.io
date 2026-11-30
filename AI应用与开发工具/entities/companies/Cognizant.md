@@ -39,3 +39,10 @@
 
 - Cognizant and Cognition put autonomous AI engineering into production at Odyssey Logistics, with a 37 percent net cost saving（Cognizant）· [原站](https://news.cognizant.com/2026-09-23-Cognizant-and-Cognition-put-autonomous-AI-engineering-into-production-at-Odyssey-Logistics,-with-a-37-percent-net-cost-saving) · [本地原件](../../../../raw/300af8e4ebe04ed57a6d68024132d866eddee29dbf1d519dd9649f7407aca5a2) · 版本 `digest-material-300af8e4ebe04ed57a6d68024132d866eddee29dbf1d519dd9649f7407aca5a2@1`
   > Rebuilding Odyssey's transportation management platform from legacy forms into cloud-native software, with Odyssey reporting a 37 percent net cost saving inside a fixed budget and accelerated timeline. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Odyssey Logistics · 供应 / 服务 [2026-09-23..至今]（rule_verified/verified）
+- ← Ravi Kumar S. · 任职 / 隶属 · CEO（rule_verified/verified）
+- → [Cognition](../companies/Cognition.md) · 合作 / 联合研发 · Odyssey Logistics联合交付 [2026-09-23..至今]（rule_verified/verified）

@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 别名归属与真实身份：本条目为 David Heinemeier Hansson（DHH）在自家邮件与写作平台 HEY World 上运营的一手博客发布别名，实际主体即 37signals 联合所有人兼 CTO、Ruby on Rails 及 Omarchy 创建者 David Heinemeier Hansson（同时担任 Shopify 董事与 Omacom Foundation 主席）。
-- 平台定位与内容脉络：world.hey.com/dhh 作为 DHH 的核心一手观点阵地，长期直接发布关于 AI 编码代理、软件工程组织形态与基础软件架构的长文，代表作包括 Over my dead pencil（2026-10）、Promoting AI agents（2026-01）、Basecamp becomes agent accessible（2026-03）与 Let the agents democratize open source（2026-06）。
-- 核心关注方向：聚焦代理时代的开源生态协作、多模型 CLI 工具链中立性及传统 SaaS 向 API/Skill 化演进（[HEY World 主页](https://world.hey.com/dhh) · [DHH 个人主页](https://dhh.dk/) · [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647)）。
+- 别名归属与真实身份：本条目为 David Heinemeier Hansson（DHH）在自家平台 HEY World 上发布长文的一手博客别名，真实主体即 37signals 联合所有人兼 CTO、Ruby on Rails 与 Omarchy 创建者 David Heinemeier Hansson（兼任 Shopify 董事与 Omacom Foundation 主席）。
+- 平台定位与内容脉络：world.hey.com/dhh 是其发布 AI 编码代理、软件工程组织与基础架构观点的一手信源，代表博文包括 Over my dead pencil（2026-10）、Promoting AI agents（2026-01）、Basecamp becomes agent accessible（2026-03）与 Let the agents democratize open source（2026-06）。
+- 核心关注：代理时代开源协作、多模型 CLI 中立性及传统 SaaS 的 Agent 接口化演进（[HEY World 主页](https://world.hey.com/dhh) · [DHH 官网](https://dhh.dk/) · [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

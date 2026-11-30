@@ -55,5 +55,7 @@
 - → Stanford University · 合作 / 联合研发（rule_verified/verified）
 - ← Manzil Zaheer · 任职 / 隶属 · researcher（rule_verified/verified）
 - ← Danijar Hafner · 任职 / 隶属 · Staff Research Scientist (10 years)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Ronak Malde · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
 - ← Andy Zeng · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
+- ← [Philipp Schmid](../people/Philipp%20Schmid.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）

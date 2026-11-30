@@ -65,6 +65,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← Jinjing Liang · 创立（rule_verified/verified）
+- ← Jinjing Liang · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← Vercel Ventures · 投资 / 领投 · Seed（rule_verified/verified）
 - ← [Y Combinator](../funds/Y%20Combinator.md) · 投资 / 领投（rule_verified/verified）
-- ← Neil Parker · 创立（rule_verified/verified）
+- ← Neil Parker · 创立 · Co-founder & CTO（rule_verified/verified）

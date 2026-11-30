@@ -36,3 +36,9 @@
 
 - AutoPILOT: A Visual Agent Harness for Real-Time Gameplay（Tong Zhang）· [原站](https://arxiv.org/abs/2611.28202v2) · [本地原件](../../../../raw/001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca) · 版本 `digest-material-001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca@1`
   > Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → UIUC · 任职 / 隶属 · PhD Student (Computer Science)（rule_verified/verified）
+- → [Tong Zhang](../people/Tong%20Zhang.md) · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）

@@ -32,3 +32,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [Mercor](../companies/Mercor.md) · 任职 / 隶属 · Researcher / APEX-Agents First Author（rule_verified/verified）
+- → [Mercor Research](../companies/Mercor%20Research.md) · 任职 / 隶属 · Evaluation research lead（rule_verified/verified）

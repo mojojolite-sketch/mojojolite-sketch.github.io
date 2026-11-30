@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 核心身份与任职：David Heinemeier Hansson（DHH），丹麦程序员与软件架构师，Ruby on Rails 开源 Web 框架创建者（2004 年发布），软件公司 37signals 联合所有人兼 CTO（主导 Basecamp 与 HEY 产品及 Kamal 云下迁），同时担任 Shopify 董事会成员（2024 年 11 月加入）及非营利组织 Omacom Foundation 主席。
-- 近期 AI 与系统工程实践：发起基于 Arch Linux 与 Hyprland 的代理原生桌面发行版 Omarchy（Quattro 版本在 18 天内录得 200,000 次 ISO 下载），获 Omacom Foundation 约 \$24M 现金与算力 Token 承诺资助；推动 37signals 全员从 MacBook 迁往 Omarchy，并将 Basecamp 全量 API 重构为 CLI 与 Agent Skill。
-- 关注领域：本地可塑操作系统（Agent Harness）、开源权重模型制衡闭源巨头、去云化基础设施与软件工程品味把关（[个人主页](https://dhh.dk/) · [Omarchy 官网](https://omarchy.org/) · [Omacom 基金公告](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)）。
+- 核心身份与任职：David Heinemeier Hansson（DHH），丹麦程序员，Ruby on Rails 创建者（2004 年），37signals 联合所有人兼 CTO（主导 Basecamp 与 HEY 及 Kamal 云下迁），兼任 Shopify 董事（2024 年 11 月加入）及 Omacom Foundation 主席。
+- 近期实践：发起基于 Arch Linux 与 Hyprland 的代理原生桌面发行版 Omarchy（Quattro 版 18 天 200,000 次 ISO 下载），获 Omacom Foundation 约 \$24M 现金与 Token 承诺资助；推动 37signals 全员从 MacBook 迁往 Omarchy，并将 Basecamp API 改造为 CLI 与 Agent Skill。
+- 关注领域：本地可塑操作系统、开源权重模型、去云化架构与软件品味把关（[个人主页](https://dhh.dk/) · [Omarchy 官网](https://omarchy.org/) · [基金公告](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -39,3 +39,11 @@
 
 - Omacom Foundation launches with \$24 million（Omarchy (Omacom Foundation)）· [原站](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) · [本地原件](../../../../raw/9edb2ceee6a669d99f5a9e9186f24da24341d5e5c8af4c293a983a1ecb1e3cfe) · 版本 `digest-material-9edb2ceee6a669d99f5a9e9186f24da24341d5e5c8af4c293a983a1ecb1e3cfe@1`
   > It’s time to dream big. Omarchy Quattro has given people a chance to experience what the malleable computer of the future looks like, and they like it (a lot!). — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [37signals](../companies/37signals.md) · 任职 / 隶属 · co-owner & CTO（rule_verified/verified）
+- → Omacom Foundation · 任职 / 隶属 · Chairman（rule_verified/verified）
+- → Omacom Foundation · 创立 · Founder & Chairman（rule_verified/verified）
+- → [Shopify](../companies/Shopify.md) · 任职 / 隶属 · Board Member（rule_verified/verified）

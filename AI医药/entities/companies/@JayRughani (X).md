@@ -40,3 +40,9 @@
 
 - Why OpenAI Acquired a Biotech Startup（The a16z Show (a16z Podcast)）· [原站](https://www.youtube.com/watch?v=RwYz8XhZiu0) · [本地原件](../../../../raw/bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70) · 版本 `digest-material-bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70@1`
   > What happens when scientists are no longer limited by human attention? — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · Partner, Bio + Health（rule_verified/verified）
+- → Flatiron Health · 任职 / 隶属 · early team member（曾任） [已离任/曾任]（rule_verified/verified）

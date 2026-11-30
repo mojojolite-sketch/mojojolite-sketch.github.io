@@ -40,3 +40,12 @@
 
 - Why OpenAI Acquired a Biotech Startup（The a16z Show (a16z Podcast)）· [原站](https://www.youtube.com/watch?v=RwYz8XhZiu0) · [本地原件](../../../../raw/bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70) · 版本 `digest-material-bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70@1`
   > What happens when scientists are no longer limited by human attention? — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Product Hunt · 任职 / 隶属 · Founding Team / First Employee（曾任） [已离任/曾任]（rule_verified/verified）
+- → Turpentine · 创立 · Founder（rule_verified/verified）
+- → Village Global · 创立 · Co-Founder & General Partner（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner（rule_verified/verified）
+- → On Deck · 创立 · Co-Founder & Former Chairman（rule_verified/verified）

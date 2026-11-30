@@ -37,3 +37,12 @@
 
 - Investing in fal: the generative media company（Bessemer Venture Partners）· [原站](https://www.bvp.com/atlas/investing-in-fal-the-generative-media-company) · [本地原件](../../../../raw/20ff8baf13588c6851033f9f5b9ce7277eab083267ac9aa21588c2281e74ff58) · 版本 `digest-material-20ff8baf13588c6851033f9f5b9ce7277eab083267ac9aa21588c2281e74ff58@1`
   > - Bessemer Venture Partners led Fal's \$1.3 billion Series F round at a \$16 billion valuation, with partner Talia Goldberg joining Fal's board. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Discord · 投资 / 领投 · Investor（rule_verified/verified）
+- → ServiceTitan · 投资 / 领投 · Early & Growth Investor（rule_verified/verified）
+- ← Talia Goldberg · 任职 / 隶属 · Partner（rule_verified/verified）
+- → Perplexity · 投资 / 领投 · Investor（rule_verified/verified）
+- → Trajectory · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）

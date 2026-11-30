@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - rss（Founders Podcast）：[账号主页](https://feeds.megaphone.fm/DSLLC6297708582) · 登记对象 `digest-publisher-208664517444e126c745b17e` — Founders 播客可自动采集 RSS 源
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 通道身份与本体：本档案为 [Megaphone 官方 RSS 源](https://feeds.megaphone.fm/DSLLC6297708582) 对应的播客通道实体，实际本体为 David Senra 主理的商业传记播客 [Founders Podcast](https://www.founderspodcast.com/)（与公司类别同名档案指向同一节目）。
+- 节目定位与规模：自 2016-09-19 首播以来累计发布 465 条单集（拆解 Elon Musk、Jeff Bezos、黄仁勋、巴菲特与郑周永等 400+ 位商业创始人传记），由 David Senra 1 名全职配 2 名外包运营，月均下载超 20 万次。
+- 变现结构与边界：拒绝按 CPM 插播大众广告，采用单期独家年费赞助（Ramp、AppLovin、Vanta）与 \$1,500 终身买断的 [Ask Sage / Founders Notes](https://www.founderspodcast.com/sage) 双轨变现；节目精确年营收与利润数字公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

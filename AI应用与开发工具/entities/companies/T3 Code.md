@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
-- 基本信息：本词条为开源编程智能体控制平面项目 [T3 Code](https://t3.codes/)（GitHub 仓库为 [pingdotgg/t3code](https://github.com/pingdotgg/t3code)，2026 年 2 月 8 日创建，MIT 开源协议，保留 T3 Tools 商标权），其背后开发与运营主体为总部位于美国旧金山的初创公司 Ping Labs / T3 Tools, Inc.（YC W22），由 Theo Browne 与 Julius Marminge 团队主导研发。
-- 核心产品与架构：定位「Coding Agents 的统一开源控制平面」，不自带或转售大模型额度，而是通过 apps/server 独占本地工作区、Git worktree 与终端进程，并借助统一适配器将 Claude Code、Codex、Cursor、Pi 及 ACP 代理输出投影为一致的事件流与审批卡片；支持桌面端、Web 与 iOS/Android 经 T3 Connect 或 Tailscale 远程一键审批与跨模型接力。截至 2026 年 11 月 GitHub 星标达 83,899。
-- 融资与财务：依托母公司 Ping Labs 运营，T3 Code 开源免费分发，其独立商业收入及 T3 Connect 中继成本公开资料未披露。
+- 基本信息：本词条为开源编程智能体控制平面项目 [T3 Code](https://t3.codes/)（仓库 [pingdotgg/t3code](https://github.com/pingdotgg/t3code)，2026 年 2 月 8 日创建，MIT 协议并保留 T3 Tools 商标），其背后开发运营主体为美国旧金山初创公司 Ping Labs / T3 Tools, Inc.（YC W22），由 Theo Browne 与 Julius Marminge 团队主导研发。
+- 核心产品：定位 Coding Agents 的统一控制平面，由本地 apps/server 独占工作区与 Git worktree，通过适配器将 Claude Code、Codex、Cursor、Pi 等输出投影为统一事件流，支持桌面/Web/移动端经 T3 Connect 远程审批与跨模型接力，GitHub 星标达 83,899。
+- 融资与财务：依托母公司 Ping Labs 运营并免费开源，独立商业营收与中继运维成本公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

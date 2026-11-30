@@ -36,4 +36,8 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- → Circleback · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- → Ping Labs (T3 Tools) · 投资 / 领投（rule_verified/verified）
 - → Stably AI · 投资 / 领投（rule_verified/verified）
+- → [The Prompting Company](../companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
+- → Broccoli · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）

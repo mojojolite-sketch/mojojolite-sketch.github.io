@@ -44,10 +44,4 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← 郑立中 · 任职 / 隶属 · 院长兼首席科学家 (Dean & Chief Scientist)（rule_verified/verified）
-- ← 沈向洋 · 创立 · 创院理事长 (Founding Council Chair)（rule_verified/verified）
-- ← 张磊 · 任职 / 隶属 · 讲席科学家（rule_verified/verified）
-- ← [视启未来 (Visincept)](../companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) · 分拆 / 衍生自（rule_verified/verified）
-- ← 王嘉平 · 任职 / 隶属 · 副院长兼多模态智能与安全技术中心负责人（rule_verified/verified）
-- ← 月比特 · 分拆 / 衍生自（rule_verified/verified）
-- ← 张宏波 · 任职 / 隶属 · 基础软件中心首席科学家（rule_verified/verified）
+- ← [Hongbo Zhang (bobzhang)](../people/Hongbo%20Zhang%20%28bobzhang%29.md) · 任职 / 隶属 · Chief Scientist, Fundamental Software Center（rule_verified/verified）
