@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Website（ORC (Orchestrator)）：[机构／作者主页](https://orc.ai/) · 登记对象 `digest-publisher-82f36c33ba5228bee40b4353` — G2i 孵化的企业级 Rust 多 Agent 编排平台
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+
+- 主体归属与定位：ORC（Orchestrator，[orc.ai](https://orc.ai/)）由技术人才与强化学习训练数据公司 [G2i](G2i.md)（创始人 Gabe Greenberg）孵化研发，定位为面向企业级生产代码的多智能体（Multi-Agent）编排与对抗治理平台。
+- 技术架构与场景双轮复用：平台采用 Rust 编写并附带 SDK，支持任意环境私有化托管，主打多智能体协作、对抗治理（Adversarial Governance）与上下文自动蒸馏。在 G2i 内部训练数据交付业务中，ORC 承担约 70% RL 环境脚手架自动生成（人类 Staff 级工程师负责剩余 30% 精调）；对外则面向政企与开发团队商业化输出。
+- 公开自测对比与透明边界：据 [ORC 官网](https://orc.ai/)披露，其在 SWE-bench Pro 上相对 GPT 5.4 High 取得 +8.6% 增益（对比 Symphony +2%、Intent +0.4%、Conductor 0%、Amp Code -12.5%），复杂任务对比 Claude Code 规格匹配率 92% vs 22%、端到端耗时 31 分钟 vs 66 分钟；但评测样本量、运行方差及独立 ARR 与客户数在公开资料未披露（母体 G2i 自称无 VC 自举盈利，2025 年营收 \$15M、2026 年预计约 \$100M，均属未审计口径）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
