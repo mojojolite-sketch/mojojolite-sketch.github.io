@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 1 | 1 | 1 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 21 | 22 | 16 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 22 | 23 | 17 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 6 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 5 | 5 | 4 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 6 | 6 | 5 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -22,6 +22,7 @@
 | HSBC | [Official Site](https://www.hsbc.com/) | [查看档案](companies/HSBC.md) |
 | iConnections | [website](https://www.iconnections.io/) | [查看档案](companies/iConnections.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
+| Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
@@ -57,6 +58,7 @@
 | Hyperliquid | [Official Site](https://hyperliquid.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Hyperliquid Layer-1 protocol official site | [查看档案](companies/Hyperliquid.md) |
 | iConnections | [website](https://www.iconnections.io/)、[youtube](https://www.youtube.com/@iconnections) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | LP-GP 资本对接平台与 TomorrowX Summit 主办方 TomorrowX Summit 官方频道 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
+| Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) | 1 | 1 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [Financial Crash Expert: Biggest Money Mistake…](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) | 1 | 1 | 1 | 官方音频播客主页 | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
@@ -94,6 +96,7 @@
 | Bisnow | [Official Site](https://www.bisnow.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Bisnow National Data Center Capital Markets | [查看档案](labs/Bisnow.md) |
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [Business Breakdowns Episode 151: Vulcan Mater…](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Financial Times | [Official Site](https://www.ft.com/) | [The Reclusive Quant Billionaire Coming into t…](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) | 1 | 1 | 2 | — | [查看档案](labs/Financial%20Times.md) |
+| Founders Podcast | [web\_search\_only](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | — | [查看档案](labs/Founders%20Podcast.md) |
 | The Diary Of A CEO | [YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Financial Crash Expert: Biggest Money Mistake…](https://www.youtube.com/watch?v=GegpGb8a6Pw) | 1 | 1 | 1 | 一手播客官方 YouTube 主页 | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](labs/The%20Guardian.md) |
 

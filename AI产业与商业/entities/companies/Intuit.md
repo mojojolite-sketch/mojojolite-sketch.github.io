@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Intuit官方业绩与并购剥离新闻稿站
+- 核心定位与说明：SEC EDGAR 为采集渠道，不登记为公司实体
 - 关联账号与官方入口：
-  - Official IR（Intuit）：[机构／作者主页](https://investors.intuit.com/) · 登记对象 `digest-publisher-af682910e87dce0dd8d4d05a` — Intuit官方业绩与并购剥离新闻稿站
+  - Official IR（Intuit）：[机构／作者主页](https://investors.intuit.com/) · 登记对象 `digest-publisher-af682910e87dce0dd8d4d05a` — SEC EDGAR 为采集渠道，不登记为公司实体
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 

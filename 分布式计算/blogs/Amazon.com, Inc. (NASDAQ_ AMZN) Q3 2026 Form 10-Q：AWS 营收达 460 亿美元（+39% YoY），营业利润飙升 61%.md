@@ -8,7 +8,7 @@ raw_sha256: "796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431"
 material_version: "digest-material-796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431@1"
 origin_url: "https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results"
 trigger_source: "Amazon.com, Inc. (NASDAQ: AMZN)"
-trigger_url: "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC8xjCQ9ZOZGxOsqwp3mDzind0kIjjgUVh2Z4E_sHNaQzytKrVr3KVhDwBOclxA1DR4spd7RWTYT3D6FqiTwST9Dx2vvVUQoh4azvMN9c4h9Hhaf7n6oXJitbHJW-rPAAZN9pT6BjCjG0zd4pynYAawkPnN-3CJf4-FaKQr443HKTUzogDyEEafBeX8trrmc4="
+trigger_url: "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "云厂扩张、CapEx与信贷"
@@ -21,7 +21,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 2026-10-30 · Amazon.com, Inc. · 有来源缺口
 
-[本地原件归档](../../../raw/796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431) · 固定材料版本 `digest-material-796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431@1` · [一手原站](https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results) · [触发线索（Amazon.com, Inc. (NASDAQ: AMZN)）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC8xjCQ9ZOZGxOsqwp3mDzind0kIjjgUVh2Z4E_sHNaQzytKrVr3KVhDwBOclxA1DR4spd7RWTYT3D6FqiTwST9Dx2vvVUQoh4azvMN9c4h9Hhaf7n6oXJitbHJW-rPAAZN9pT6BjCjG0zd4pynYAawkPnN-3CJf4-FaKQr443HKTUzogDyEEafBeX8trrmc4=)
+[本地原件归档](../../../raw/796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431) · 固定材料版本 `digest-material-796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431@1` · [一手原站](https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results) · [触发线索（Amazon.com, Inc. (NASDAQ: AMZN)）](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)
 
 ## 深度拆解与复核
 

@@ -1,0 +1,866 @@
+{
+  "date": "2026-11-30",
+  "weekday": "周一",
+  "generated_at": "2026-11-30T02:23:06+00:00",
+  "headline": "宏观与金融 · AI产业与商业 · AI训练与数据 · 具身智能 · AI应用与开发工具（10 篇一手研究更新：David Senra (Founders Podcast)、UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154、UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2、Intuit Inc. (SEC Form 8-K)）",
+  "counts": {
+    "discovered_total": 10,
+    "approved_updates": 10,
+    "pending_tg": 0,
+    "skipped_tg": 0,
+    "approved_sources": 127,
+    "probation_sources": 64,
+    "recommended_sources": 6,
+    "open_questions": 203
+  },
+  "top_signals": [
+    {
+      "id": "d0166",
+      "sector": "宏观与金融",
+      "title": "What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics",
+      "source": "David Senra (Founders Podcast)",
+      "origin_url": "https://www.davidsenra.com/episode/michael-rubin",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=What%20It%20Means%20to%20Be%20a%20%E2%80%9CReal%E2%80%9D%20Entrepreneur%20_%20Michael%20Rubin%2C%20Fanatics.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "Michael Rubin is the founder and CEO of Fanatics . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. At 16, after a winte…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.97
+    },
+    {
+      "id": "d0167",
+      "sector": "AI产业与商业",
+      "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+      "source": "David Senra (Founders Podcast)",
+      "origin_url": "https://www.davidsenra.com/episode/carl-pei",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their …",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.96
+    },
+    {
+      "id": "d0172",
+      "sector": "AI训练与数据",
+      "title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
+      "source": "UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154",
+      "origin_url": "https://arxiv.org/abs/2611.24154v1",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Exis…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.96
+    },
+    {
+      "id": "d0173",
+      "sector": "AI训练与数据",
+      "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+      "source": "UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2",
+      "origin_url": "https://arxiv.org/abs/2611.28202v2",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, an…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.96
+    },
+    {
+      "id": "d0174",
+      "sector": "宏观与金融",
+      "title": "INTUIT INC. · SEC Form 8-K (2026-11-19)",
+      "source": "Intuit Inc. (SEC Form 8-K)",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-11-19。 8-K 事项代码：8.01",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.88
+    },
+    {
+      "id": "d0168",
+      "sector": "具身智能",
+      "title": "Compose your robotics data platform",
+      "source": "Foxglove",
+      "origin_url": "https://www.youtube.com/watch?v=2JYFxf7A36I",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Compose%20your%20robotics%20data%20platform.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "Most robotics teams still review field data by hand: SSH into the robot, pull the files, copy them to a shared drive, then tell a colleague which minute to scrub to. In this livestream, Lev Lazinskiy and host Raphael Levy automate…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.72
+    },
+    {
+      "id": "d0169",
+      "sector": "具身智能",
+      "title": "Curate training data from your robot logs",
+      "source": "Foxglove",
+      "origin_url": "https://www.youtube.com/watch?v=BGw0Kud1kNs",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Curate%20training%20data%20from%20your%20robot%20logs.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "Turn hours of robot logs into training data you can trust. Lev and Raphael demo Foxglove Datasets and Automations on a laundry robot, then engineer Mike explains how Datasets was built and takes questions from the chat. Chapters 3…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.71
+    },
+    {
+      "id": "d0175",
+      "sector": "AI应用与开发工具",
+      "title": "theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）",
+      "source": "GitHub / Sam Padilla (@theSamPadilla)",
+      "origin_url": "https://github.com/theSamPadilla/montaj",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "Sam Padilla（@theSamPadilla）于 2026-11-27 在开源 AI 视频编辑器 Montaj 仓库推送多次提交，重点完善 3D 分段滤镜继承逻辑与图像/视频关键帧推拉摇移平滑插值；其近期同步在 By Crux 推进应用 AI 与机器人数据业务",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.7
+    },
+    {
+      "id": "d0170",
+      "sector": "AI产业与商业",
+      "title": "TIME magazine owner Marc Benioff says more AI agents are reading it than humans",
+      "source": "Sources (Alex Heath)",
+      "origin_url": "https://sources.news/p/marc-benioff-ai-boom-saaspocalypse",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.6
+    },
+    {
+      "id": "d0171",
+      "sector": "AI应用与开发工具",
+      "title": "AI coding CEO isn't sure \"engineering\" will exist in the future",
+      "source": "Sources (Alex Heath)",
+      "origin_url": "https://sources.news/p/factory-ceo-agi-is-already",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.59
+    }
+  ],
+  "pending_cards": [],
+  "quant_observations": [
+    {
+      "sector": "AI产业与商业",
+      "source": "Founders Podcast",
+      "metric_text": "At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees.",
+      "url": "https://www.davidsenra.com/episode/carl-pei"
+    }
+  ],
+  "sector_increments": {
+    "具身智能": [
+      {
+        "id": "d0168",
+        "sector": "具身智能",
+        "title": "Compose your robotics data platform",
+        "source": "Foxglove",
+        "origin_url": "https://www.youtube.com/watch?v=2JYFxf7A36I",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Compose%20your%20robotics%20data%20platform.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "Most robotics teams still review field data by hand: SSH into the robot, pull the files, copy them to a shared drive, then tell a colleague which minute to scrub to. In this livestream, Lev Lazinskiy and host Raphael Levy automate…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.72
+      },
+      {
+        "id": "d0169",
+        "sector": "具身智能",
+        "title": "Curate training data from your robot logs",
+        "source": "Foxglove",
+        "origin_url": "https://www.youtube.com/watch?v=BGw0Kud1kNs",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Curate%20training%20data%20from%20your%20robot%20logs.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "Turn hours of robot logs into training data you can trust. Lev and Raphael demo Foxglove Datasets and Automations on a laundry robot, then engineer Mike explains how Datasets was built and takes questions from the chat. Chapters 3…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.71
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "d0175",
+        "sector": "AI应用与开发工具",
+        "title": "theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）",
+        "source": "GitHub / Sam Padilla (@theSamPadilla)",
+        "origin_url": "https://github.com/theSamPadilla/montaj",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "Sam Padilla（@theSamPadilla）于 2026-11-27 在开源 AI 视频编辑器 Montaj 仓库推送多次提交，重点完善 3D 分段滤镜继承逻辑与图像/视频关键帧推拉摇移平滑插值；其近期同步在 By Crux 推进应用 AI 与机器人数据业务",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.7
+      },
+      {
+        "id": "d0171",
+        "sector": "AI应用与开发工具",
+        "title": "AI coding CEO isn't sure \"engineering\" will exist in the future",
+        "source": "Sources (Alex Heath)",
+        "origin_url": "https://sources.news/p/factory-ceo-agi-is-already",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.59
+      }
+    ],
+    "AI训练与数据": [
+      {
+        "id": "d0172",
+        "sector": "AI训练与数据",
+        "title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
+        "source": "UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154",
+        "origin_url": "https://arxiv.org/abs/2611.24154v1",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Exis…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.96
+      },
+      {
+        "id": "d0173",
+        "sector": "AI训练与数据",
+        "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+        "source": "UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2",
+        "origin_url": "https://arxiv.org/abs/2611.28202v2",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, an…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.96
+      }
+    ],
+    "AI产业与商业": [
+      {
+        "id": "d0167",
+        "sector": "AI产业与商业",
+        "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+        "source": "David Senra (Founders Podcast)",
+        "origin_url": "https://www.davidsenra.com/episode/carl-pei",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their …",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.96
+      },
+      {
+        "id": "d0170",
+        "sector": "AI产业与商业",
+        "title": "TIME magazine owner Marc Benioff says more AI agents are reading it than humans",
+        "source": "Sources (Alex Heath)",
+        "origin_url": "https://sources.news/p/marc-benioff-ai-boom-saaspocalypse",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.6
+      }
+    ],
+    "宏观与金融": [
+      {
+        "id": "d0166",
+        "sector": "宏观与金融",
+        "title": "What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics",
+        "source": "David Senra (Founders Podcast)",
+        "origin_url": "https://www.davidsenra.com/episode/michael-rubin",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=What%20It%20Means%20to%20Be%20a%20%E2%80%9CReal%E2%80%9D%20Entrepreneur%20_%20Michael%20Rubin%2C%20Fanatics.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "Michael Rubin is the founder and CEO of Fanatics . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. At 16, after a winte…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.97
+      },
+      {
+        "id": "d0174",
+        "sector": "宏观与金融",
+        "title": "INTUIT INC. · SEC Form 8-K (2026-11-19)",
+        "source": "Intuit Inc. (SEC Form 8-K)",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-11-19。 8-K 事项代码：8.01",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.88
+      }
+    ]
+  },
+  "source_recommendations": [
+    {
+      "entity_ref": "digest-publisher-3ad87811a4d86a2ab0357f32",
+      "source_id": "src-digest-publisher-3ad87811a4d86a2ab0357f32",
+      "name": "Linxi Fan",
+      "entity_kind": "个人",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "X @DrJimFan",
+          "url": "https://x.com/DrJimFan",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/DrJimFan",
+      "provenance_path": "Linxi Fan ─引用→ NVIDIA GEAR Lab",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+        "url": "https://research.nvidia.com/labs/lpr/vflash/",
+        "principles_str": "1.2/1.4/1.3"
+      },
+      "rec_score": 0.7864,
+      "graph_prior": 0.85,
+      "best_posterior": 0.67,
+      "n_items": 8,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.67",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-691ec8cd04cf53a08a13eb2c",
+      "source_id": "src-digest-publisher-691ec8cd04cf53a08a13eb2c",
+      "name": "Jim Fan",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "X @DrJimFan",
+          "url": "https://x.com/DrJimFan",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/DrJimFan",
+      "provenance_path": "Jim Fan ─引用→ NVIDIA GEAR Lab",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+        "url": "https://research.nvidia.com/labs/lpr/vflash/",
+        "principles_str": "1.2/1.4/1.3"
+      },
+      "rec_score": 0.7849,
+      "graph_prior": 0.85,
+      "best_posterior": 0.67,
+      "n_items": 8,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.67",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-89ae4c0d23a1fadf3df98750",
+      "source_id": "src-digest-publisher-89ae4c0d23a1fadf3df98750",
+      "name": "Y Combinator",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI应用与开发工具",
+      "channels": [
+        {
+          "label": "YouTube @ycombinator",
+          "url": "https://www.youtube.com/@ycombinator",
+          "type": "youtube_rss"
+        },
+        {
+          "label": "YouTube RSS",
+          "url": "https://www.youtube.com/watch?v=Zyw-YA0k3xo",
+          "type": "youtube_rss"
+        },
+        {
+          "label": "官网 (ycombinator.com)",
+          "url": "https://www.ycombinator.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.youtube.com/@ycombinator",
+      "provenance_path": "Y Combinator ─引用→ a16z ─同一主体/引用→ a16z · YouTube频道",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Circleback: AI-powered meeting notes and automations | Y Combinator",
+        "url": "https://www.ycombinator.com/companies/circleback",
+        "principles_str": "1.3/1.0/0.0"
+      },
+      "rec_score": 0.6695,
+      "graph_prior": 0.85,
+      "best_posterior": 0.45,
+      "n_items": 6,
+      "incentive_flags": [
+        "投资方叙事"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "pn",
+      "why_reason": "收缩品味 0.45 偏低",
+      "entity_edge_count": 4,
+      "entity_edge_neighbors": 4,
+      "entity_edge_predicates": [
+        "invested_in"
+      ]
+    },
+    {
+      "entity_ref": "aws",
+      "source_id": "src-aws",
+      "name": "Amazon Web Services (AWS)",
+      "entity_kind": "专栏/账号",
+      "role": "data",
+      "role_label": "原料型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "SEC CIK:0001018724",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (aws.amazon.com)",
+          "url": "https://aws.amazon.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (ir.aboutamazon.com)",
+          "url": "https://ir.aboutamazon.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+      "provenance_path": "Amazon Web Services (AWS) ─被投→ OpenAI ─合著/同一主体→ OpenAI",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "principles_str": "1.7/1.2/0.0"
+      },
+      "rec_score": 0.5789,
+      "graph_prior": 0.52,
+      "best_posterior": 0.53,
+      "n_items": 4,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "有利益标注，默认试用期由结果说话",
+      "entity_edge_count": 30,
+      "entity_edge_neighbors": 25,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "competes_with",
+        "invested_in",
+        "partners_with",
+        "produces",
+        "regulatory_or_legal",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "amazon",
+      "source_id": "src-amazon",
+      "name": "Amazon.com, Inc. (NASDAQ: AMZN)",
+      "entity_kind": "公司",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "SEC CIK:0001018724",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (ir.aboutamazon.com)",
+          "url": "https://ir.aboutamazon.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (aboutamazon.com)",
+          "url": "https://www.aboutamazon.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+      "provenance_path": "Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─合著/同一主体→ OpenAI",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "principles_str": "1.7/1.2/0.0"
+      },
+      "rec_score": 0.5722,
+      "graph_prior": 0.5,
+      "best_posterior": 0.53,
+      "n_items": 4,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议继续验证/转正",
+      "suggested_code": "try",
+      "why_reason": "有利益标注，默认试用期由结果说话",
+      "entity_edge_count": 30,
+      "entity_edge_neighbors": 25,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "competes_with",
+        "invested_in",
+        "partners_with",
+        "produces",
+        "regulatory_or_legal",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-3ce7852b2587aa30bdb99bcf",
+      "source_id": "src-digest-publisher-3ce7852b2587aa30bdb99bcf",
+      "name": "Mihail Eric",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI应用与开发工具",
+      "channels": [
+        {
+          "label": "GitHub @mihail911",
+          "url": "https://github.com/mihail911",
+          "type": "github_release"
+        },
+        {
+          "label": "X @mihail_eric",
+          "url": "https://x.com/mihail_eric",
+          "type": "x_account"
+        },
+        {
+          "label": "官网 (mihaileric.com)",
+          "url": "https://www.mihaileric.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/mihail911",
+      "provenance_path": "Mihail Eric ─同一主体→ Mihail Eric ─任职→ Stanford University ─任职→ Andrew Huberman",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici",
+        "url": "https://github.com/mihail911/modern-software-dev-assignments",
+        "principles_str": "1.0/1.2/0.0"
+      },
+      "rec_score": 0.5131,
+      "graph_prior": 0.44,
+      "best_posterior": 0.47,
+      "n_items": 1,
+      "incentive_flags": [],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "收缩品味 0.47，样本少",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with"
+      ]
+    }
+  ],
+  "source_rec_formula": "0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge >= 3 · 同主体去重 + 赛道均衡）",
+  "low_snr_alerts": [
+    {
+      "entity_ref": "account-youtube-hailunzihellen",
+      "source_id": "src-account-youtube-hailunzihellen",
+      "name": "海伦子Hellen · YouTube频道",
+      "status": "approved",
+      "hits_30d": 0,
+      "skips_30d": 54,
+      "empirical_snr": 0.018
+    }
+  ],
+  "health": {
+    "active_sources": 191,
+    "healthy": 148,
+    "failing": 10,
+    "unchecked": 33,
+    "failing_list": [
+      {
+        "source_id": "src-digest-publisher-350bf020b3671ac159d15bdb",
+        "name": "Siemens",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 18,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-aba2c75e62a36172439675b6",
+        "name": "Danfei Xu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-17T05:25:10+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-f1179d2ba56d960557974221",
+        "name": "Lawrence Berkeley National Laboratory",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4157a09baf5cc55ea9a8684",
+        "name": "Yoko Li",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 3,
+        "hits_30d": 1
+      },
+      {
+        "source_id": "src-veolia",
+        "name": "Veolia Environnement S.A. (EPA: VIE)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-17T05:28:42+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-source-58a2ce1b50d12822cd129c5a",
+        "name": "SEC 10-Q Filings (Vertiv / Modine / nVent)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7aa1e856b7cbdffff912f205",
+        "name": "Deepu Talla",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 1,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-ankur-handa",
+        "name": "Ankur Handa",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 1,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-dieter-fox",
+        "name": "Dieter Fox",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 1,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 1,
+        "hits_30d": null
+      }
+    ],
+    "healthy_sample": [
+      {
+        "source_id": "src-account-youtube-a16z",
+        "name": "a16z · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:43:54+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-account-youtube-hailunzihellen",
+        "name": "海伦子Hellen · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:43:54+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-airship-ai",
+        "name": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-11-30T01:44:00+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 6
+      },
+      {
+        "source_id": "src-akamai",
+        "name": "Akamai Technologies, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-11-30T01:44:04+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-anthropic",
+        "name": "Anthropic, PBC",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-11-30T01:44:21+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 16
+      },
+      {
+        "source_id": "src-digest-publisher-0119e3c0582045cad3b4a0e1",
+        "name": "Maxinsights",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:44:25+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-digest-publisher-04d39e8bd5d50dd5367f9de9",
+        "name": "OpenAI",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:44:39+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 11
+      },
+      {
+        "source_id": "src-digest-publisher-0e331aeed9369ce29fe2c231",
+        "name": "Yuefan Wang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:44:42+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-11ab626d68d50461e40c8045",
+        "name": "Scale AI Labs",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:44:48+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-2117f23fb1458a432298746f",
+        "name": "Railway",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:45:03+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2adea3662600b0664f737c5f",
+        "name": "General Intuition",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:45:15+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2b3bfddb6ab82a83142c031d",
+        "name": "Zhiding Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:45:15+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-3cf11b73405ca65371f6f47c",
+        "name": "中科星图",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-11-30T01:45:39+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-3ebb2f29af869bcb006daec0",
+        "name": "Modular",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:45:46+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 23
+      },
+      {
+        "source_id": "src-digest-publisher-41a4277f72420d8601ffbc0b",
+        "name": "Spark Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-30T01:45:48+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      }
+    ]
+  }
+}

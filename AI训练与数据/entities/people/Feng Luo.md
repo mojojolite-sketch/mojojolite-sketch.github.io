@@ -1,0 +1,32 @@
+# Feng Luo
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：👤 个人与学者 (People)
+- 核心定位与说明：—
+- 关联账号与官方入口：
+  - arXiv Author Index（Feng Luo）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng) · 登记对象 `digest-publisher-52e17ddbafc3e47b3971762b`
+
+## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：环境构建与数据录制依赖闭源前沿模型（GPT-6.1 Terra / GPT-6.1 Sol 作为 Builder 与主要 Player，Claude Haiku 5.5 贡献 72.53 小时 VLM 轨迹），开源仅发布 4B/9B SFT 策略权重，未验证开源模型独立承担 Builder 的可用率与稳定复现率。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
+- `pending_verification`：VLM Player 采集与 PlayerBench / GameWorld 评测均在「每次决策暂停游戏时钟」设定下进行（100 步预算），未衡量实时无暂停下的时延退化；且微调仅在冻结视觉编码器的 Qwen3.5-4B/9B 上验证 Progress-weighted SFT，未包含基于自建 568 个环境的在线 RL 对照。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
+
+- [《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)：UIUC 与 UCSB 等机构在 arXiv:2611.24154v1 提出 Game2Player 框架：由 Builder 封装网页游戏并暴露状态探针（state probe）与玩家观测（player observation），联合 VLM Player 与实时运行 Python 策略的 Coding Player 进行「环境—玩家协同开发（Environment-Player Co-Development）」，把玩的过程同时转化为环境除错与轨迹采集。流水线共构建 568 个经验证网页游戏环境、3,436 个任务，录制 15.7K 条轨迹（306.58 小时、经分段过滤重采样得 1.56M 训练样本，其中 Coding Player 占 87.7%、VLM Player 占 12.3%），并留出 50 款游戏（287 任务）组成 PlayerBench。通过 Progress-weighted SFT（进度加权监督微调）训练 Qwen3.5-9B，Game2Player-9B 在 PlayerBench 的进度由 14.3% 提升至 31.2%（成功率 5.2% 升至 15.0%），在外部独立基准 GameWorld 上由 30.0% 提升至 53.1%（成功率 13.5% 升至 29.4%）。
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)
+
+2026-11-18 · 来源：UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md) · [微信原件](../../../../raw/872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10) · 固定版本 `digest-material-872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10@1`
+
+> Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions.
+
+关联一手材料：
+
+- Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development（Tong Zhang）· [原站](https://arxiv.org/abs/2611.24154v1) · [本地原件](../../../../raw/872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10) · 版本 `digest-material-872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10@1`
+  > Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. — 原文提取

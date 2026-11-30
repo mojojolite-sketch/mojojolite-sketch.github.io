@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Sam Padilla 联合创立的应用级 AI 与具身数据研究机构
+- 核心定位与说明：Montaj 独立官网为 https://montaj.ag/
 - 关联账号与官方入口：
-  - Official Website（By Crux）：[机构／作者主页](https://bycrux.com/) · 登记对象 `digest-publisher-40e48a14a436f190ceee32b9` — Sam Padilla 联合创立的应用级 AI 与具身数据研究机构
+  - Official Website（By Crux）：[机构／作者主页](https://bycrux.com/) · 登记对象 `digest-publisher-40e48a14a436f190ceee32b9` — Montaj 独立官网为 https://montaj.ag/
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 

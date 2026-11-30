@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：文章署名作者官方 X 账号 Eidon AI 联创开源代码入口
+- 核心定位与说明：同属 X @theSamPadilla 与 By Crux 联合创始人
 - 关联账号与官方入口：
-  - GitHub（Sam Padilla (theSamPadilla)）：[账号主页](https://github.com/theSamPadilla) · 登记对象 `digest-publisher-6c30b2986611120580c12f7c` — Eidon AI 联创开源代码入口
-  - X（Sam Padilla (@theSamPadilla)）：[账号主页](https://x.com/theSamPadilla) · 登记对象 `digest-publisher-ed79a36e94b6ea3e6138804c` — 文章署名作者官方 X 账号
+  - GitHub（Sam Padilla (@theSamPadilla)）：[账号主页](https://github.com/theSamPadilla) · 登记对象 `digest-publisher-6c30b2986611120580c12f7c` — 同属 X @theSamPadilla 与 By Crux 联合创始人
+  - X（Sam Padilla (@theSamPadilla) · X账号）：[账号主页](https://x.com/theSamPadilla) · 登记对象 `digest-publisher-ed79a36e94b6ea3e6138804c`
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 

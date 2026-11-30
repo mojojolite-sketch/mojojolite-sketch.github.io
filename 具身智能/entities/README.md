@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 120 | 83 | 62 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 95 | 173 | 86 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 95 | 180 | 88 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 58 | 73 | 52 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -27,6 +27,7 @@
 | Eidon AI | [X](https://x.com/eidon_ai) | [查看档案](companies/Eidon%20AI.md) |
 | Embo | [X](https://x.com/EmboAI) | [查看档案](companies/Embo.md) |
 | Embo | [YouTube](https://youtube.com/@Embo_AI) | [查看档案](companies/Embo.md) |
+| Foxglove | [Official Site](https://foxglove.dev/) | [查看档案](companies/Foxglove.md) |
 | Govind Velamoor | [arXiv](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) | [查看档案](people/Govind%20Velamoor.md) |
 | Haixu Wu（吴海旭） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) | [查看档案](people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) |
 | Haoyi Duan | [arXiv](https://arxiv.org/search/?searchtype=author&query=Duan%2C+Haoyi) | [查看档案](people/Haoyi%20Duan.md) |
@@ -157,7 +158,7 @@
 | Ruohao Guo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Guo%2C+Ruohao) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Ruohao%20Guo.md) |
 | Ruoqu Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Ruoqu) | [Weave: Learning Whole-Body Dexterous Loco-Man…](https://arxiv.org/abs/2609.16683) | 1 | 1 | 1 | — | [查看档案](people/Ruoqu%20Chen.md) |
 | Ruslan Salakhutdinov | [arXiv](https://arxiv.org/search/?searchtype=author&query=Salakhutdinov%2C+Ruslan) | [Pixel-UMI: Learning Environment-Aware Whole-B…](https://arxiv.org/abs/2611.03647) | 1 | 1 | 2 | CMU 机器学习系教授，Pixel-UMI 共同作者。 | [查看档案](people/Ruslan%20Salakhutdinov.md) |
-| Sam Padilla (@theSamPadilla) | [X](https://x.com/theSamPadilla)、[GitHub](https://github.com/theSamPadilla) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | 文章署名作者官方 X 账号 Eidon AI 联创开源代码入口 | [查看档案](people/Sam%20Padilla%20%28%40theSamPadilla%29.md) |
+| Sam Padilla (@theSamPadilla) | [X](https://x.com/theSamPadilla)、[GitHub](https://github.com/theSamPadilla) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | 同属 X @theSamPadilla 与 By Crux 联合创始人 | [查看档案](people/Sam%20Padilla%20%28%40theSamPadilla%29.md) |
 | Sanjil Jain | [LinkedIn](https://www.linkedin.com/in/sanjiljain) | [Myth - robots fail because they cannot walk p…](https://www.linkedin.com/posts/sanjiljain_myth-robots-fail-because-they-cant-walk-activity-7480662482315833346-I8IV) | 1 | 1 | 2 | Drift 联合创始人兼 CEO，前创立电商 AI 搜索公司 benny 并退出。 | [查看档案](people/Sanjil%20Jain.md) |
 | Seonghyeon Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Seonghyeon) | [GR00T 2 Official Technical Release: Scaling W…](https://research.nvidia.com/labs/gear/gr00t-2/) | 2 | 1 | 3 | — | [查看档案](people/Seonghyeon%20Ye.md) |
 | Sergey Levine | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Levine%2C+Sergey) | [π0.5 (pi0.5): A Vision-Language-Action Model …](https://arxiv.org/abs/2504.16054) | 1 | 1 | 0 | — | [查看档案](people/Sergey%20Levine.md) |
@@ -167,7 +168,7 @@
 | Siyuan Huang | [Official](https://siyuanhuang.com/) | [Unified Visual-Tactile-Action Modeling from H…](https://arxiv.org/abs/2609.34182) | 1 | 1 | 2 | 北京通用人工智能研究院研究员，UVTA 通讯作者。 | [查看档案](people/Siyuan%20Huang.md) |
 | Ted Xiao | [Personal Website](https://tedxiao.me/)、[X](https://x.com/xiao_ted) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | Project Prometheus 创始技术成员；前 Google DeepMind Staff Research Scientist &… | [查看档案](people/Ted%20Xiao.md) |
 | Thomas Fel | [学者个人主页](https://thomasfel.fr/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | Goodfire AI研究科学家、哈佛大学Kempner Institute研究员，视觉与多模态大模型机械可解释性、稀疏字典学习与神经几何领… | [查看档案](people/Thomas%20Fel.md) |
-| Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [HuB: Learning Extreme Humanoid Balance](https://arxiv.org/abs/2505.07294) | 1 | 1 | 2 | • 论文共同一作，清华叉院博士生。 • 师从高阳，聚焦人形机器人极致平衡运控。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Tong%20Zhang.md) |
+| Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [HuB: Learning Extreme Humanoid Balance](https://arxiv.org/abs/2505.07294) | 1 | 1 | 2 | UIUC 教授，论文资深作者 | [查看档案](people/Tong%20Zhang.md) |
 | Tony Tao | [个人学术主页](https://tony-tao.com/) | [Pixel-UMI: Learning Environment-Aware Whole-B…](https://arxiv.org/abs/2611.03647) | 1 | 1 | 2 | CMU 具身机器人研究员，共同发布 Pixel 与 Pixel-UMI 系统。 | [查看档案](people/Tony%20Tao.md) |
 | tonyzhaozh (Tony Z. Zhao) | [GitHub](https://github.com/tonyzhaozh) | [Learning Fine-Grained Bimanual Manipulation w…](https://arxiv.org/abs/2304.13705) | 1 | 1 | 2 | Action Chunking with Transformers 开源实现 | [查看档案](people/tonyzhaozh%20%28Tony%20Z.%20Zhao%29.md) |
 | Trevor Darrell | [个人学术主页](https://people.eecs.berkeley.edu/~trevor/) | [Visual Imitation Enables Contextual Humanoid …](https://arxiv.org/abs/2505.03729) +1 | 2 | 2 | 2 | — | [查看档案](people/Trevor%20Darrell.md) |
@@ -210,7 +211,7 @@
 | AMD | [Official Site · 机构官网](https://www.amd.com/)、[官方网站](https://ir.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +1 | 2 | 2 | 7 | 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据… | [查看档案](companies/AMD.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | arXiv (cs.CV) | [arXiv](https://arxiv.org/) | [InSpatio-WorldFM: An Open-Source Real-Time Ge…](https://arxiv.org/abs/2603.11911) +1 | 1 | 2 | 2 | 开放预印本归档。 | [查看档案](companies/arXiv%20%28cs.CV%29.md) |
-| By Crux | [Official Website](https://bycrux.com/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | Sam Padilla 联合创立的应用级 AI 与具身数据研究机构 | [查看档案](companies/By%20Crux.md) |
+| By Crux | [Official Website](https://bycrux.com/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | Montaj 独立官网为 https://montaj.ag/ | [查看档案](companies/By%20Crux.md) |
 | Cadence Design Systems | [Official Website](https://www.cadence.com/) | [Data Movement Enabling Physical AI](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) | 1 | 1 | 2 | 全球 EDA 与半导体接口 IP（MIPI/PCIe/CXL/UCIe/TSN/1.6T Ethernet/UALink 200G）核心供应… | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Cylingo (心言集团) | [Hugging Face](https://huggingface.co/Cylingo) | [Cylingo/Xinyuan-LLM-14B-0428 模型卡](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428) +1 | 1 | 2 | 2 | — | [查看档案](companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) |
 | Dream Labs | [GitHub](https://github.com/dreamlabs-co) | [dreamlabs-co/dreamlabs: Python client for Dre…](https://github.com/dreamlabs-co/dreamlabs) | 1 | 1 | 2 | — | [查看档案](companies/Dream%20Labs.md) |
@@ -222,7 +223,7 @@
 | EMAG Group | [公司官网](https://www.emag.com/) | [Precision components for humanoid robots – Ge…](https://www.emag.com/industries-solutions/workpieces/robotics/) +1 | 1 | 2 | 2 | 与技术规格页同属 EMAG Group 官网母体 | [查看档案](companies/EMAG%20Group.md) |
 | Embo | [Official Website](https://embo.com/)、[X](https://x.com/EmboAI)、[YouTube](https://youtube.com/@Embo_AI) | [Introducing Embo](https://embo.com/introducing-embo) +1 | 1 | 2 | 4 | 美国旧金山具身世界模型公司 Embo 官网 Embo 官方 X 账号（2025-06-30 注册，Location: San Francis… | [查看档案](companies/Embo.md) |
 | FANUC | [official\_website](https://www.fanuc.co.jp/) | [FANUC History](https://www.fanuc.co.jp/en/profile/history) | 1 | 1 | 3 | 确认企业分拆沿革与全球工业机器人产线演进 | [查看档案](companies/FANUC.md) |
-| Foxglove | [YouTube](https://www.youtube.com/@foxglovedev) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) | 1 | 1 | 2 | 机器人可观测与数据基础设施平台 Foxglove 官方 YouTube 频道。 | [查看档案](companies/Foxglove.md) |
+| Foxglove | [YouTube](https://www.youtube.com/@foxglovedev)、[Official Site](https://foxglove.dev/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) +7 | 3 | 8 | 6 | 官方直播与技术演示频道 Foxglove 产品官网与文档体系母体入口 | [查看档案](companies/Foxglove.md) |
 | Geek+ (极智嘉) | [Official Website](https://www.geekplus.com/) | [Geek+ Unveils 24/7 Warehouse Autonomy Plan to…](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation) +5 | 1 | 6 | 2 | HKEX: 2590.HK，具身智能与物流 AMR 上市公司。 | [查看档案](companies/Geek%2B%20%28%E6%9E%81%E6%99%BA%E5%98%89%29.md) |
 | General Intuition | [机构官网](https://generalintuition.com/) | [Where Physical AI Is Heading (SF Field Report…](https://x.com/i/article/2116833690626248704) | 1 | 1 | 3 | • 深度时空推理与世界模型前沿实验室，Pim de Witte创办。 • 利用大规模空间交互数据训练动作与世界模型。 | [查看档案](companies/General%20Intuition.md) |
 | Generalist AI | [Official Website](https://generalistai.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | — | [查看档案](companies/Generalist%20AI.md) |

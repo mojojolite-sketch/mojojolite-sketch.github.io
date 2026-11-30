@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 论文共同一作，清华叉院博士生。 • 师从高阳，聚焦人形机器人极致平衡运控。 • arXiv仅证明同名署名，不合并社交账号。
+- 核心定位与说明：UIUC 教授，论文资深作者
 - 关联账号与官方入口：
-  - arXiv（Tong Zhang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) · 登记对象 `digest-publisher-d8194bae8af2e06e777d4230` — • 论文共同一作，清华叉院博士生。 • 师从高阳，聚焦人形机器人极致平衡运控。 • arXiv仅证明同名署名，不合并社交账号。
+  - arXiv（Tong Zhang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) · 登记对象 `digest-publisher-d8194bae8af2e06e777d4230` — UIUC 教授，论文资深作者
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -32,3 +32,8 @@
 
 - HuB: Learning Extreme Humanoid Balance（Tong Zhang et al. / arXiv）· [原站](https://arxiv.org/abs/2505.07294) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1lQ1T3fZEhukU-5ePWuaaVLsKZB96hkw0/view?usp=drivesdk) · 版本 `digest-material-1215f3047c36c850c33d8e4da1bf28225a0799a1a494cfa0237f9f2285611486@1`
   > Figure 1: Extreme Balance Tasks. HuB enables humanoids to perform extreme quasi-static balance tasks with high stability. — PDF p.1
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → UIUC · 任职 / 隶属（rule_verified/verified）
