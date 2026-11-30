@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Official Site（Stably AI (Orca)）：[机构／作者主页](https://orca.dev/) · 登记对象 `digest-publisher-dc7b8c854ebe1e89794fe385` — Stably AI 旗下 Orca 官网
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与转型历程：2022 年入选 Y Combinator 冬季营（YC W22），由前 Google Chrome 高级工程师梁津晶（Jinjing Liang，CEO）与前 Uber 技术负责人 Neil Parker（CTO，同为康奈尔大学校友）联合创立，获 YC 与 Vercel Ventures 投资；早期主攻 AI 自动化测试（stably.ai），后将浏览器测试与会话管理积累转向多 Agent 编程编排平台 Orca（orca.dev）。
+- 核心产品与架构：2026 年 3 月开源 Orca（MIT 协议，至 2026 年 11 月底 GitHub 仓库 stablyai/orca 已达 14.2 万 Stars），同年 11 月趁 Conductor Cloud 关停窗口推出 Orca Bots。产品采用「本机 Git worktree 隔离 + 出站云中继（Orca Cloud）」混合架构，内置 per-worktree 浏览器，直接复用用户本机 Claude Code、Codex、Gemini CLI 等订阅，支持从 Slack、GitHub、Linear 与移动端远程派活并在桌面 IDE 无缝接管。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》

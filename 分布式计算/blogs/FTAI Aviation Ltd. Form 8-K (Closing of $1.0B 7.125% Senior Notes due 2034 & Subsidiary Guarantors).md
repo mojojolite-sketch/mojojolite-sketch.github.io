@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
   > Primary Source Verification Snapshot (d0057) Title: FTAI Aviation Ltd. — 原文提取
   > 1. Transaction & Indenture Structure - On November 2, 2026, FTAI Aviation Ltd. — 原文提取
 
-归属与范围：已核对 SEC Form 8-K（Accession 0001140361-26-042548，事件日 2026-11-06、公告日 2026-11-09）及 11 月 2 日定价、10 月 27 日 \\\$500M ASR 回购公告，并与同赛道 Solaris & FTAI 2026Q3 10-Q 审计及 Anthropic 买发电机导读交叉对账。
+归属与范围：已核对 SEC Form 8-K（Accession 0001140361-26-042548，事件日 2026-11-06、公告日 2026-11-09）及 11 月 2 日定价、10 月 27 日 \$500M ASR 回购公告，并与同赛道 Solaris & FTAI 2026Q3 10-Q 审计及 Anthropic 买发电机导读交叉对账。
 
 来源缺口：
 

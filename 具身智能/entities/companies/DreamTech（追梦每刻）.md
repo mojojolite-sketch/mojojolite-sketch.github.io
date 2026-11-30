@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（DreamTech（追梦每刻））：[账号主页](https://github.com/DreamTechAI) · 登记对象 `digest-publisher-65d3aaffc9934e37521fb232` — 发布 Direct3D-V3 推理代码与 MIT 开源协议实现
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：DreamTech（追梦每刻，境内主体含追梦每刻科技（苏州）与追梦每刻智能（深圳）有限公司）创立于 2023 年下半年，研发与运营重心位于深圳和苏州。
+- 创始团队与技术：创始人兼 CEO 张飞虎为牛津大学计算机博士（师从 Philip Torr）；公司主攻原生 3D 生成大模型，推出基于 3D-DiT 架构的 Direct3D 系列、引入空间稀疏注意力的 Direct3D-S2（arXiv:2505.17412）及 Direct3D-V3（ACM TOG 2026，MIT 开源推理代码）。
+- 关联动向：2026 年作为股东参与格秩科技（Envision AI）天使轮出资，二者在体素稀疏 3D 技术谱系上高度衔接。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

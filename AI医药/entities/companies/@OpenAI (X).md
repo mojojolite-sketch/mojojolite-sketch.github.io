@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（@OpenAI (X)）：[账号主页](https://x.com/OpenAI) · 登记对象 `digest-publisher-fb71d2d8625344e5fe2ec2e3` — OpenAI 官方 X 账号
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号归属与主体概况：[@OpenAI](https://x.com/OpenAI) 为 OpenAI 官方 X 账号；OpenAI 创立于 2015 年，总部位于美国旧金山，CEO 为 Sam Altman。
+- AI 医药与生命科学布局：在生命科学板块，OpenAI 于 2026 年 4 月推出垂类推理模型 GPT-Rosalind 与 Rosalind Workbench 插件层（连接 50+ 生信与多组学数据库），并于 2026 年 10 月收购药研项目编排平台 Orchestra Bio。
+- 合作与实证：已与波士顿儿童医院、Amgen、Moderna、Novo Nordisk、Sanofi 等机构开展科研与诊断辅助合作。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

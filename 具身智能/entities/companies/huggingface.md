@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（huggingface）：[账号主页](https://github.com/huggingface) · 登记对象 `digest-publisher-e95f6f1bdddb9f6e7b8a9e4f` — 发布 SmolVLA 与 LeRobot 社区数据集生态
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Hugging Face, Inc. 创立于 2016 年，由 Clément Delangue（CEO）、Julien Chaumond 与 Thomas Wolf 联合创办，总部位于美国纽约，在巴黎设有核心工程与机器人团队。
+- 核心生态地位：全球领先的开源 AI 模型、数据集与工具链托管社区，覆盖 Transformers、Diffusers 等基础设施。
+- 具身智能布局：旗下 LeRobot 开源库面向低成本机器人学习提供标准化数据集格式、硬件支持与训练管线，并于 2025 年 6 月联合发布 450M 轻量流匹配视觉语言动作模型 SmolVLA，在 481 个社区数据集上验证消费级部署效率。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

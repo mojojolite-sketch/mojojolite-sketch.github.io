@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（InSpatio (影溯)）：[机构／作者主页](https://www.inspatio.com/) · 登记对象 `digest-publisher-44ce915c0f16a6a79b181ec5` — 创始人章国锋（浙大 CAD&CG）、联创刘浩敏（前商汤 StarGen 负责人）。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：全称上海影溯智能科技有限公司，创立于 2025 年，总部位于中国上海徐汇区，核心团队由浙江大学 CAD&CG 国家重点实验室与前商汤科技 3D 研发班底构成。
+- 核心团队：创始人兼 CEO 章国锋（浙大求是特聘教授、前商汤首席科学家），联合创始人兼 CTO 刘浩敏（浙大博士、前商汤研究总监及 StarGen 负责人）。
+- 核心技术：主攻 3D 空间智能与原生世界模型，已推出实时单帧空间生成模型 InSpatio-WorldFM（arXiv:2603.11911）、无位姿前馈 3DGS 重建框架 QuerySplat（arXiv:2608.01186）及对象级场景拆解工具 Topos（[官网](https://www.inspatio.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

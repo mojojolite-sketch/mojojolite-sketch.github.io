@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人学术主页（Randall Balestriero）：[机构／作者主页](https://randallbalestriero.github.io/) · 登记对象 `digest-publisher-7242f56761224bd815a1e858` — • 布朗大学计算机科学系助理教授，GalilAI实验室负责人。 • 前Meta FAIR博士后，AMI Labs核心合作学者。 • 主攻自监督学习数学理论、LeJEPA、SIGReg与stable-pretraining开源框架。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与履历：Randall Balestriero 为布朗大学（Brown University）计算机科学系助理教授、GalilAI 实验室负责人，兼任 AMI Labs 核心合作学者；2021 年博士毕业于莱斯大学（师从 Richard Baraniuk），随后任 Meta FAIR 博士后研究员并与 Yann LeCun 长期合作。
+- 研究方向与代表作：专攻深度学习几何理论、自监督学习（SSL）数学基础与信号处理，参与 VICReg 与《自监督学习手册》，开源 stable-pretraining 框架。
+- 近期工作：主导提出 LeJEPA 与各向同性高斯草图正则（SIGReg），并于 2026 年 10 月联合 Yann LeCun 发表 arXiv:2610.39302 验证 109M 文本 JEPA 的跨模态旋转对齐。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》

@@ -8,6 +8,13 @@
   - arXiv Author Index（Zuxuan Wu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Zuxuan) · 登记对象 `digest-publisher-913103314c0416d45a3785d7`
   - arXiv作者检索（Zuxuan Wu）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan) · 登记对象 `digest-publisher-fbb2cf5346a228e471e4be03` — • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论文通讯作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与学术职务：马里兰大学（University of Maryland）博士，现任复旦大学计算机科学技术学院教授、博士生导师，复旦视觉与学习实验室（Fudan Vision and Learning Lab）核心学者。
+- 研究方向：视频理解、多模态生成、高效视觉建模与具身智能世界模型。
+- 代表成果：担任复旦大学与地平线机器人实验室合作论文《Ego4WAM》（arXiv:2609.40341）通讯作者，系统拆解世界—动作模型下人类第一视角视频数据的任务对齐与缩放维度。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》

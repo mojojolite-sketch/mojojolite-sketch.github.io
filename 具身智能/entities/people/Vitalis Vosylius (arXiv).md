@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Vitalis Vosylius (arXiv)）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Vosylius%2C+V) · 登记对象 `digest-publisher-89a180cd2b8c322368f66351` — Machenta Co-Founder & CTO
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与创业背景：英国机器人即时学习初创公司 Machenta（帝国理工学院分拆企业，完成 Creandum 与 USV 领投的 \$40M 种子轮融资）联合创始人兼首席技术官（CTO）。
+- 学术研究履历：前英国帝国理工学院机器人学习实验室（Imperial Robot Learning Lab，师从 Machenta CEO Edward Johns）研究员，曾作为第一作者发表基于局部点云异构图对齐的少样本模仿学习论文《Implicit Graph Alignment》（CoRL 2023）及《Instant Policy》（arXiv:2411.12633，ICLR 2025 Oral）。
+- 核心技术路线：将学术界图扩散元学习工作转化为 Machenta 商业版 VDA（Vision-Demo-Action）模型——宣称在预训练期 100% 依赖仿真器生成（零真实像素），部署时仅凭单次真实示范作为上下文 Prompt 实现跨 6 种本体的免微调动作生成，并在刚体自复位压测中取得 98%–100% 成功率。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

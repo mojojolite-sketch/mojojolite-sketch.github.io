@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Robotics Summit（Andy Lonsberry）：[账号主页](https://www.roboticssummit.com/speaker/andy-lonsberry/) · 登记对象 `digest-publisher-946c02c1f235fb8b8087eb08` — Path Robotics联合创始人兼CEO（Andrew Lonsberry），Case Western Reserve University机械工程博士（2021）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与学历背景：Andy Lonsberry（Andrew Lonsberry）为工业物理 AI 公司 Path Robotics 联合创始人兼 CEO，于 2021 年在凯斯西储大学（Case Western Reserve University）取得机械工程博士学位。
+- 创业与公司发展：成长于制造业家庭工坊，2018 年与其兄 Alex Lonsberry 在俄亥俄州哥伦布市共同创立 Path Robotics，主打用计算机视觉与强化学习消除重工焊接人工示教。
+- 商业化里程碑：带领公司推出 AW-3、AF-1 及四足移动焊接平台 Rove，拿下 HII 最高 \$600M 造船绩效框架协议，2026 年 11 月完成 \$300M E 轮融资（估值 \$2.45B）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

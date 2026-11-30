@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 公司官网（Recursion Pharmaceuticals）：[机构／作者主页](https://www.recursion.com/) · 登记对象 `digest-publisher-e376e977b3acc2329ceb6b8c`
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2013 年自犹他大学分拆创立（Chris Gibson 等发起），总部位于美国犹他州盐湖城，纳斯达克上市（NASDAQ: RXRX），现任总裁兼 CEO 为 Najat Khan 博士。
+- 主营业务：临床阶段 AI 制药与自动化湿实验平台公司，结合高通量表型筛选图像数据集与计算管线推进肿瘤与罕见病药物研发，并与 Sanofi、Tempus AI 开展战略合作。
+- 关键进展：2026Q3 营收 \$18.55M（含 Sanofi \$10M 里程碑款）；2026 年 10 月增发募资约 \$187.2M，将现金跑道延续至 2029 年以推进 REC-4881 与 REC-1245 临床。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

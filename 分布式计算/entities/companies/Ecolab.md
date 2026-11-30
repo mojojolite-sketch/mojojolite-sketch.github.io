@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official IR / SEC Filings（Ecolab (NYSE: ECL)）：[机构／作者主页](https://www.ecolab.com/investors) · 登记对象 `digest-publisher-dfa93c1360d40fc948260530` — 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electronics (\$1.8B) 与 CoolIT Systems (\$4.75B)，2026Q3 Global High Tech 有机增长 +63%
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Ecolab Inc.（NYSE: ECL）创立于 1923 年，总部位于美国明尼苏达州圣保罗，是全球水处理、清洁卫生与工业热管理解决方案龙头。
+- 算力与半导体布局：旗下 Nalco Water 为北美 AI 数据中心冷却塔提供 3D TRASAR 药剂；公司于 2025 年 12 月以约 \$1.8B 收购超纯水系统商 Ovivo 电子部门，2026 年 7 月以 \$4.75B 收购数据中心直接液冷龙头 CoolIT Systems。
+- 业绩表现：2026Q3 Global High Tech 板块实现 63% 有机增长，面向芯片晶圆厂与高密液冷数据中心构建端到端水务与热管理能力。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》

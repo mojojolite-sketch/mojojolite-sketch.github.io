@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Akamai）：[机构／作者主页](https://www.akamai.com/) · 登记对象 `digest-publisher-0982f80bff901e6c53bbeda9` — 全球分布式边缘安全与云计算公司（NASDAQ: AKAM），2026Q3 营收 \$1.122B（CIS Compute \$108.8M, +34% YoY），年内累计签署 \>\$14B 多年期云承诺（含 Anthropic 7 年 \$11.6B 专用 CPU 协议）。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 1998 年（Tom Leighton 与 Daniel Lewin 联合创立），总部位于美国马萨诸塞州剑桥，现任 CEO 为 Tom Leighton，纳斯达克上市（NASDAQ: AKAM）。
+- 核心业务：全球分布式边缘安全、CDN 与云计算基础设施服务商（CIS）；2026-10-27 推出 Akamai Inference 与基于 Spin WebAssembly 的 Agent Sandbox（Beta），切入纯 CPU 代理沙盒执行。
+- 财务规模：2026Q3 营收 \$1.122B（CIS Compute \$108.8M，+34% YoY），年内累计签署超 \$14B 多年期云承诺（含 Anthropic 7 年 \$11.6B 专用 CPU 协议），RPO 达 \$19.9B（[官网](https://www.akamai.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

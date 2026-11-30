@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Harish Ravichandar）：[机构／作者主页](https://harishravichandar.com/) · 登记对象 `digest-publisher-93caec948020becdcb97b1d5` — Georgia Tech STAR Lab 主任，IRIM 与 ML@GT 核心教员，NSF CAREER Award 得主。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与任职：美国佐治亚理工学院（Georgia Tech）交互计算学院助理教授（2021 年起）、IRIM 与 ML@GT 核心教员，STAR Lab（Structured Techniques for Algorithmic Robotics）创立者与主任；本科毕业于安娜大学，获佛罗里达大学硕士、康涅狄格大学博士并在 GT 完成博士后研究。
+- 荣誉与研究方向：NSF CAREER Award 得主，主张将几何、动力学与本体约束融入多机器人协同及灵巧操作策略学习。
+- 库内关联产出：担任 OmniTacTune（arXiv:2607）项目资深作者，探讨人机接触动力学差异下的真机在线残差强化学习后训练。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Shopify）：[机构／作者主页](https://www.shopify.com/) · 登记对象 `digest-publisher-d83d5c546dae59a02e0c4308` — 独立商户电商与 Agentic Commerce 目录/结账基础设施平台
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2006 年（源起 2004 年 Snowdevil 网店），总部位于加拿大渥太华，联合创始人兼 CEO 为 Tobi Lütke，在纽交所与多伦多交易所上市（NYSE/TSX: SHOP）。
+- 核心业务：全球领先的独立商户电商 SaaS 与结账基础设施平台（涵盖在线建站、库存履约及 Shop Pay 支付网络），服务数百万中小商户与大型品牌。
+- AI 战略：重点布局 Agentic Commerce（智能体商务）目录与结账协议（如联合 OpenAI 与 Stripe 推进 ACP），让外部购物代理可安全检索商品并完成原生结账（[官网](https://www.shopify.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

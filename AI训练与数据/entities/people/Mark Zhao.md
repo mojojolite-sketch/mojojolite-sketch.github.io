@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Mark Zhao）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhao%2C+Mark) · 登记对象 `digest-publisher-db4b5c41b4c5995203856117`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与归属：Mark Zhao，美国伊利诺伊大学厄巴纳-香槟分校（UIUC）研究者，与 Huan Zhang、Tong Zhang 团队合作开展多模态视觉智能体研究。
+- 库内代表成果：并列第一作者身份发表《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》（arXiv:2611.28202v2，联合 Georgia Tech 与西北大学），提出支持原语动作、开环宏与无网沙盒闭环 Python 屏幕控制器的无训练执行脚手架及 6 类唤醒事件，并构建包含 120 款网页游戏的实时与暂停双时钟对照基准 AFK-Bench。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

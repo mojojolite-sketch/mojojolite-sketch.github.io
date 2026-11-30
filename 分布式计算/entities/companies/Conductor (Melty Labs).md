@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Conductor (Melty Labs)）：[机构／作者主页](https://conductor.build/) · 登记对象 `digest-publisher-0a4a3a9a8844bbdf92c34704` — AI 编程多 Agent 并行编排客户端开发商（YC S24），2026年3月完成 Spark 与 Matrix 领投的 2,200 万美元 A 轮融资，2026年11月4日被 Meta 收购并入 Meta Superintelligence Labs。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Conductor 母公司为 Melty Labs, Inc.，由 Charlie Holtz（CEO）与 Jackson de Campos（CTO）于 2024 年在旧金山创立，曾入选 YC S24 孵化营。
+- 核心产品与机制：桌面端多 AI 编码智能体并行编排客户端，依托本地 git worktree 目录隔离并行调度 Claude Code、Codex 等编码代理，并曾试水云端环境 Conductor Cloud。
+- 融资与并购：2026 年 3 月完成 Spark Capital 与 Matrix Partners 领投的 \$2,200 万 A 轮融资；2026 年 11 月 4 日被 Meta 收购并入 Meta Superintelligence Labs，原产品停服迁移。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

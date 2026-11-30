@@ -8,6 +8,13 @@
   - GitHub（Dantong88 (GitHub)）：[账号主页](https://github.com/Dantong88) · 登记对象 `digest-publisher-3049766550f807b62cb13d12`
   - arXiv Author Index（Dantong Niu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Niu%2C+Dantong) · 登记对象 `digest-publisher-5b56bd4a1fb2eb8311cbf607`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术背景与所在机构：加州大学伯克利分校（UC Berkeley）伯克利人工智能实验室（BAIR）研究员，隶属 Trevor Darrell 教授研究团队，主要从事多模态具身智能、机器人自回归预训练表征及视听协同交互研究。
+- 代表性研究成果一（ARM4R）：发表论文《ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations》（arXiv:2502.13142，配套视觉动作指令微调代码库 github.com/Dantong88/LLARVA），提出从海量第一视角人类视频中经单目深度估计提取 4D 时空点云轨迹表征，利用人手与机械臂末端共享的 4D 几何同构性预训练自回归机器人策略。
+- 代表性研究成果二（AVR）：与 Ruohao Guo、Jinxing Zhou 等来自中国农业大学、MBZUAI 及 UC Berkeley 的研究者合作发表《Audio-Visual Rearrangement》（arXiv:2611.30171v1），探索融合空间音频定位与视觉导航的具身物体重排任务。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

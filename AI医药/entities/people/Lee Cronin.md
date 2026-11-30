@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 格拉斯哥大学课题组主页（Lee Cronin）：[机构／作者主页](https://www.chem.gla.ac.uk/cronin/) · 登记对象 `digest-publisher-1298f0755a58c9438f17afff` — 英国格拉斯哥大学化学系Regius教授，提出「Chemputation」概念与通用化学编程语言χDL，创立自动化化学合成独角兽Chemify。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：英国格拉斯哥大学（University of Glasgow）化学系 Regius 讲席教授，化学计算自动化公司 Chemify 创始人（2025 年 10 月完成 \$5,000 万 B 轮融资，2026 年 9 月获苏格兰政府 2,200 万英镑资助扩建研发基地）。
+- 学术与产业方向：提出「数字化学计算」（Chemputation）概念与通用化学编程语言 χDL，致力于通过 Chemifarm 自动化工厂将有机分子合成转化为可编程的标准化硬件执行流程。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

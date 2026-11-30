@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Meta）：[机构／作者主页](https://ai.meta.com/) · 登记对象 `digest-publisher-278254c1e0630e9d39c63c30` — Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat Friedman 领衔），2026年8月推出 Muse Code 与 Muse Agent（超千万用户），11月收购 Conductor。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Meta Platforms, Inc.（NASDAQ: META）创立于 2004 年，由 Mark Zuckerberg 联合创办并任 CEO，总部位于美国加州门洛帕克。
+- AI 组织与产品：旗下 Meta AI 与 Superintelligence Labs 由首席 AI 官 Alexandr Wang 及产品负责人 Nat Friedman 领衔，2026 年 8 月推出 Muse Code 与 Muse Agent（超千万用户），并联合 Stripe Link 落地代理钱包结账。
+- 技术与并购动态：2026 年 11 月收购多 Agent 编程编排工具 Conductor（Melty Labs）并入 Muse Code，同时在 ICLR 2026 联合 UT Austin 发表大模型强化学习计算缩放规律研究。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》

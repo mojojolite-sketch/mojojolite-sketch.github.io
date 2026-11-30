@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Nutanix）：[机构／作者主页](https://www.nutanix.com/) · 登记对象 `digest-publisher-5b8db3b92e90af722ee8da05` — 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Broadcom/VMware 涨价的企业客户；FY26 营收 28.54 亿美元、ARR 25.5 亿美元（+16%）、自由现金流 8.41 亿美元。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2009 年（Dheeraj Pandey、Mohit Aron 与 Ajeet Singh 联合创立），总部位于美国加州圣何塞，现任总裁兼 CEO 为 Rajiv Ramaswami，纳斯达克上市（NASDAQ: NTNX）。
+- 核心产品：企业级超融合基础架构（HCI）与混合云软件平台，核心为基于开源 KVM 自研的虚拟化管理程序 AHV（核心采用率达 92%），承接因 Broadcom 收购 VMware 涨价而迁移的企业级虚拟机与私有云工作负载。
+- 财务规模：FY2026 营收 \$2.854B，ARR 达 \$2.55B（+16% YoY），自由现金流 \$841M（[官网](https://www.nutanix.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

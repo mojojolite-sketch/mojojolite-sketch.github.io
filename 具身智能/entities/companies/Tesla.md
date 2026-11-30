@@ -8,6 +8,14 @@
   - X（Tesla）：[账号主页](https://x.com/Tesla) · 登记对象 `digest-publisher-fe320388a2ff2310b363ae08` — 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1（2026.38.6.11），以共享 Universal Vision Encoder（UVE）统一驾驶与视觉呈现主干。
   - 公司官网（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1（2026.38.6.11），以共享 Universal Vision Encoder（UVE）统一驾驶与视觉呈现主干。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：创立于 2003 年，总部位于美国得克萨斯州奥斯汀，纳斯达克上市（NASDAQ: TSLA），由 Elon Musk 任 CEO。
+- 主营业务：全球电动汽车、储能系统、完全自动驾驶（FSD / Robotaxi）及 Optimus 人形机器人研发制造商，依托全球车队回流视频与自研 AI4 车端芯片推进端到端自动驾驶。
+- 关键进展：2026 年 11 月灰度推送 FSD v15.0.1，以百万级视频预训练的共享 Universal Vision Encoder（UVE）同时驱动 3B 驾驶策略与 1B Reality View 车端扩散世界模型。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

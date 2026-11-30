@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（蚂蚁灵波（Robbyant））：[机构／作者主页](https://www.robbyant.com/) · 登记对象 `digest-publisher-7c0397d2f1a95baee99189a4` — 发布 LingBot-Map 与 LingBot-World 系列
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与集团定位：上海蚂蚁灵波科技有限公司（Robbyant）成立于 2024 年 12 月，为蚂蚁集团（Ant Group）全资持股的具身智能战略子公司，由朱兴担任 CEO，定位「Building One Brain for All Robots」，专注跨本体机器人通用大脑与空间智能底层基建。
+- 核心模型与科研谱系：密集构建 LingBot 具身原生基模矩阵，包括空间建图模型 LingBot-Map（arXiv:2604.14141）、世界模型 LingBot-World 2.0（arXiv:2607.07534，姚遥等担任核心通讯作者），以及视觉-语言-动作模型 LingBot-VLA、LingBot-VA 与触觉基础模型 LingBot-Touch。
+- 软硬协同与商业探索：在输出具身基础模型与开源社区工具链的同时，自研推出 R1/R2 等人形机器人本体，并与外部硬件本体厂商合作探索药房抓取、物流分拣、工业上下料等实际生产场景落地。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（By Crux）：[机构／作者主页](https://bycrux.com/) · 登记对象 `digest-publisher-40e48a14a436f190ceee32b9` — Montaj 独立官网为 https://montaj.ag/
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立背景与核心团队：由前 Google Cloud Web3 创始团队成员、前 Eidon AI 联合创始人兼产品负责人 Sam Padilla（@theSamPadilla）与 Varun Nair 联合创立；在 Sam Padilla 于 2026 年 9 月关停去中心化具身数采公司 Eidon AI 并开源 1,270 余小时数据后转型组建。
+- 核心产品与工具矩阵：聚焦应用级 AI 工具与物理世界数据基础设施，旗下包括开源 AI 视频编辑器 Montaj（montaj.ag，MIT 协议，提供 Mac 桌面端与 CLI 及亚像素关键帧渲染引擎）、面向第一视角采集视频脱敏的 Anon By Crux，以及行业知识图谱 The Robotics Map（roboticsmap.org / data.bycrux.com）。
+- 行业定位与研究视角：基于其跨 47 家数据供应商与 180 场访谈的一线产业调研（如《The State of Robotics Data In 2027》），重点揭示具身单目数据商品化过剩、双目现货稀缺与触觉传感器的供需错配，并切入数据撮合与实用 AI 工作流软件。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Shuran Song）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Song%2C+Shuran) · 登记对象 `digest-publisher-054c08904fdd3094f295f331` — 斯坦福大学副教授（REAL Lab），机器人策略学习与具身表征共同导师。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与学历：Shuran Song（宋舒然）现任斯坦福大学电气工程系（及计算机科学系兼聘）副教授，Robotics and Embodied AI Lab（REALab）主任；本科毕业于香港科技大学，2018 年获普林斯顿大学计算机科学博士学位，此前曾任哥伦比亚大学教员。
+- 核心科研成果：主攻机器人灵巧操作、三维视觉感知与跨本体人类示范学习，代表作包括 Diffusion Policy 与便携手持采集接口 Universal Manipulation Interface（UMI）。
+- 近期进展：2026 年 11 月联合 CMU 团队发表 arXiv:2611.01565，提出基于动作误差分布覆盖率（closed-loop pass@k）与 JointAug 增强的机器人预训练模型评估新指标。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

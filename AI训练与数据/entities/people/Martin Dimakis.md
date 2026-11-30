@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Martin Dimakis）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Dimakis%2C+Martin) · 登记对象 `digest-publisher-4d3959aaae7de1c3117eab63`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与任职：2018–2025 年在麻省理工学院（MIT）攻读博士及从事科研工作，研究领域涵盖强化学习、视觉模型与计算生物学；2026 年担任 Scale AI 项目交付经理（Engagement Manager），并与 Mercor 合作开展前沿评测研究。
+- 代表研究：共同署名 Mercor 长程工程基准 OWE-Bench（arXiv:2611.30017v1），同时参与发表 NeurIPS 2026 工具调用基准 MCP-Atlas 及语言模型表征监控论文。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

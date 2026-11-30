@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Victor Huang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Victor) · 登记对象 `digest-publisher-eb6f7c60018957f4d2eb27e4`
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：AI 边缘视频与数据管理平台公司 Airship AI Holdings, Inc.（NASDAQ: AISP）联合创始人、董事长兼 CEO。
+- 经历与动向：2004 年 10 月作为首位员工加入公司，自 2007 年 4 月起担任 CEO，主导面向美国国土安全部（DHS）、边防及国防客户的边缘智能视频平台研发与政府订单拓展，带领公司在 2026 年 Q3 实现 \$30.6M 创纪录已验证合同积压。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

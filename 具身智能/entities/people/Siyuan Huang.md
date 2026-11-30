@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official（Siyuan Huang）：[机构／作者主页](https://siyuanhuang.com/) · 登记对象 `digest-publisher-9aeb4285662ee82c7980cb57` — 北京通用人工智能研究院研究员，UVTA 通讯作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与任职：本科毕业于清华大学，获加州大学洛杉矶分校（UCLA）统计学博士学位（师从朱松纯教授，VCLA 实验室），博士期间曾在 DeepMind 与 Facebook Reality Lab 实习；现任北京通用人工智能研究院（BIGAI）研究员，领导具身智能与机器人研究中心。
+- 研究方向：具身智能、三维场景理解、认知推理与视触觉灵巧操作。
+- 代表成果：担任《Unified Visual-Tactile-Action Modeling》（UVTA，arXiv:2609.34182）通讯作者，推动穿戴式外骨骼触觉数据与灵巧手策略共训。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Personal / arXiv Author（Qian Wang (王潜)）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) · 登记对象 `digest-publisher-c8d9bf14f2954b53e1215480` — 清华大学本硕、USC 博士，自变量机器人创始人兼 CEO。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：清华大学本科及硕士毕业，美国南加州大学（USC）博士；2023 年 12 月在深圳创立通用具身智能公司自变量机器人（X Square Robot）并任创始人兼 CEO。
+- 研究与产业动向：主导自变量具身基础模型 WALL-OSS-1.0 与通用具身操作基准 ManipArena（arXiv:2603.28545）、X2Real（arXiv:2609.27449）研发，推进大小脑分层控制与端侧 VLA 工业及服务场景落地。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》

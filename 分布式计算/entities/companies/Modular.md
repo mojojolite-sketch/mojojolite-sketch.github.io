@@ -8,6 +8,13 @@
   - GitHub（modular (GitHub)）：[账号主页](https://github.com/modular) · 登记对象 `digest-publisher-12e68b9578e34a1501aed958`
   - 机构官网（Modular）：[机构／作者主页](https://www.modular.com/) · 登记对象 `digest-publisher-3ebb2f29af869bcb006daec0`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Modular Inc. 由 LLVM/Swift/MLIR 创始人 Chris Lattner 与前 Google TensorFlow/XLA/MLIR 产品负责人 Tim Davis 于 2022 年联合创立，总部位于美国加州帕洛阿尔托/洛斯阿托斯。
+- 核心技术栈：开发面向异构计算的系统级编程语言 Mojo 及跨硬件推理引擎与编译器 MAX；其开源 MAX Kernels 在 NVIDIA Blackwell B200 上借助 TMEM 与 2xSM MMA 取得超越 cuBLAS 的实测吞吐。
+- 并购整合：2026 年 7 月 29 日被高通（Qualcomm）完成收购（头条全股票对价约 \$39 亿，高通披露会计入账价 \$26 亿），Chris Lattner 出任高通高级 AI 软件与平台 EVP，支撑 AI250 近存推理芯片编译器栈。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《高通争夺数据中心推理订单，近存计算能帮客户省钱吗？》

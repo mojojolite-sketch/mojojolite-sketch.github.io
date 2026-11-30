@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Ashok Elluswamy）：[账号主页](https://x.com/aelluswamy) · 登记对象 `digest-publisher-e8460fe52f0743ad952f6dac` — Tesla AI 负责人（VP of AI & Autopilot Software），主导端到端 FSD、Generative Gaussian Splatting 与 Neural World Simulator 研发与 ICCV 2025 主题披露。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与核心职权：Tesla 人工智能软件副总裁（VP of AI & Autopilot Software），全面负责 Tesla Autopilot、端到端完全自动驾驶（FSD）、车载视觉感知及生成式世界模型等核心软件与 AI 基础设施研发。
+- 职业晋升轨迹：2014 年响应 Elon Musk 公开招募加入 Tesla，成为 Autopilot 项目组首位入职的软件工程师；历经高级/资深软件工程师阶段后，于 2019 年起出任 Autopilot 软件总监，并在 2024 年 10 月正式晋升为 AI 软件副总裁。
+- 核心技术披露：主导推进 Tesla FSD 向纯视觉端到端神经网络及世界模型演进，在 ICCV 2025 等学术与技术场合公开披露 Generative Gaussian Splatting（生成式 3D 高斯泼溅，约 220 ms 重建）与 Neural World Simulator（神经世界模拟器），支撑仿真闭环训练、长尾场景合成及 FSD v15 系列迭代。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

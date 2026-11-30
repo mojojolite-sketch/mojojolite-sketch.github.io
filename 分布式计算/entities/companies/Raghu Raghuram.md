@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Raghu Raghuram）：[账号主页](https://x.com/RaghuRaghuram) · 登记对象 `digest-publisher-2ffe06f77da046098e1b3de8` — Simplecast Show Notes 显式列明的本期主持之一。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份说明：Raghu Raghuram 为自然人高管及投资人（工作表暂按公司类别登记），现任 Andreessen Horowitz（a16z）管理合伙人兼普通合伙人，重点覆盖 AI 基础设施与成长期投资。
+- 职业履历：拥有 IIT Madras、IIT Bombay 学位及宾大沃顿商学院 MBA，早年曾任职 Netscape、AOL 与 Bang Networks；2003 至 2023 年在 VMware 任职二十年，2021 至 2023 年担任 VMware CEO，主导其从 Dell 分拆及 Broadcom \$690 亿收购案。近期在 The a16z Show 深度探讨智算基建周期与信贷重定价（[X 主页](https://x.com/RaghuRaghuram)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

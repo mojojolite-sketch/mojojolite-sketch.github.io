@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Yu-Cheng Chou）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Chou%2C+Y) · 登记对象 `digest-publisher-c6c29db02bfae93628d2d6ec` — • 约翰斯·霍普金斯大学博士生，NVIDIA实习研究员。 • 师从Alan Yuille，VFlash论文共同第一作者。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与履历：Yu-Cheng Chou，美国约翰斯·霍普金斯大学（Johns Hopkins University）计算机科学在读博士生，师从 Alan Yuille 教授；期间在 NVIDIA 担任实习研究员（受 Zhiding Yu 指导），专注具身智能、多模态大模型与视觉规划。
+- 库内代表成果：共同第一作者身份联合 NVIDIA LPR Lab（含 Jim Fan、Jan Kautz 等）与 JHU 团队发表 VFlash，通过轻量 537M 双向草稿器执行闪存基元并行解码（Flash Primitive Decoding），在 Jetson Thor 上将视觉规划解码阶段提速约 12 倍。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达 VFlash：Jim Fan宣告“System-1视觉新时代”｜模型…》

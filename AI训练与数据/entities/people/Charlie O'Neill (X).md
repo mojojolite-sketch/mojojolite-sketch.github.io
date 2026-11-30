@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Charlie O'Neill (X)）：[账号主页](https://x.com/oneill_c) · 登记对象 `digest-publisher-87d391bcee4be9bd7ad75ba4` — 公开发表开源模型经济性、RL 与持续学习观点。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：曾联合创立专注模型后训练与强化学习的初创公司 Parsed 并任联合创始人兼 CTO；2025 年底 Parsed 被推理基础设施公司 Baseten 收购后，出任 Baseten 联合研发负责人（Head of Model Training）暨旗下开放研究实验室 Base Labs 主理人。
+- 研究方向：主攻开源模型领域精调、企业私域 RL 环境、持续学习与 GPU 权重增量同步（Delta Weight Sync），推动 80B 以下开源权重在垂直企业工作流替代闭源 API。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

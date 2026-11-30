@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（Sam Padilla (@theSamPadilla)）：[账号主页](https://github.com/theSamPadilla) · 登记对象 `digest-publisher-6c30b2986611120580c12f7c` — 同属 X @theSamPadilla 与 By Crux 联合创始人
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与创业履历：Sam Padilla（@theSamPadilla）为 By Crux 联合创始人，此前曾联合创立去中心化具身数据采集公司 Eidon AI（获 Framework Ventures 领投 \$3.5M）并任产品负责人，早期曾任 Google Cloud Web3 创始团队成员。
+- 开源与工具项目：主导开发面向编程 Agent 的开源视频工程工具链 Montaj（github.com/theSamPadilla/montaj，v5.44.0），以确定性 JSON 状态契约与 Puppeteer/ffmpeg 引擎服务 AI 视频剪辑。
+- 行业研究输出：Eidon AI 停摆后开源 1,270+ 小时第一视角 IMU 数据集，并发布《The State of Robotics Data In 2027》，拆解具身数据供需分层与商业化瓶颈。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

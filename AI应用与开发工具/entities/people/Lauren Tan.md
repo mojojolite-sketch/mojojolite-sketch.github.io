@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X (Twitter)（Lauren Tan）：[账号主页](https://x.com/poteto) · 登记对象 `digest-publisher-097ed41d64fc794303cfd5ad` — SpaceXSI Grok Bot 核心工程师，前 Cursor、Netflix、Meta 及 React 核心团队成员，pstack 作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与经历：软件工程师（X 账号 @poteto），曾在 Netflix 担任工程经理与资深工程师、在 Meta 担任 React 核心团队及 React Compiler 成员、并在 Cursor 参与 AI 编程工具研发；现任 SpaceXSI（xAI）Grok Bot 核心工程师。
+- 开源与工程方法论：开源多 Agent 工程规范插件集 pstack 作者，主张用外环上下文隔离、静态类型与 CI 确定性护栏及多模型交叉审查替代低质代码堆砌，实现单工程师并行编排高吞吐 PR 交付。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

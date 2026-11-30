@@ -9,9 +9,8 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 机构履历与现任职务：Jeff Pu（中文名蒲得宇，X 账号 @sssjeffpu）是专注全球消费电子硬件、半导体与亚洲科技供应链的知名卖方股票研究分析师。2025 年 1 月起加入广发证券（GF Securities，香港）担任海外科技与通信研究主管（Head of Overseas Technology and Communication Research）；此前曾任海通国际证券（Haitong International Securities）科技分析师，并早年任职于广发证券。
-- 研究覆盖与信源性质：其研究核心跟踪 Apple 供应链（iPhone 光学模组、CMOS 传感器、A 系列芯片制程与基带演进）、AI 硬件及亚洲存储价格周期，机构研报常被 MacRumors、9to5Mac 等科技媒体援引。因其研究多面向机构客户发布、未公开完整报告 PDF，引用时需严格区隔官方量产规格与未证实供应链传闻。
-- 一手入口：[X 账号主页](https://x.com/sssjeffpu)。
+- 履历与任职机构：卖方科技硬件与半导体分析师，中文名蒲得宇，2025 年 1 月加入广发证券（香港）（GF Securities Hong Kong）担任海外科技与通信研究主管，统筹港股、美股及台股科技硬件供应链研究。此前曾任海通国际证券（Haitong International）科技研究分析师，长期以亚洲消费电子与半导体供应链草根调研见长。
+- 覆盖领域与代表观点：专注苹果硬件路线图、AI 加速卡、存储价格周期（DRAM/NAND/HBM）及太空算力产业链。2026 年 11 月在黄仁勋辞任 CEO 后将英伟达评级下调至持有（目标价由 \$235 调降至 \$188），测算 SpaceX 至 2028 年可部署约 1 万台 Vera Rubin Kessel 机柜，并在 11 月 26 日专题报告中下调 2027 年 DRAM 涨幅预测并提出 2028 年常规 DRAM 均价 \$8/GB 基准情景（[X 账号](https://x.com/sssjeffpu) · [Longbridge 研报纪要](https://longbridge.com/en/news/306912924)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（John Carmack）：[账号主页](https://x.com/ID_AA_Carmack) · 登记对象 `digest-publisher-98f6f9ff2c3af0eca83cb297`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 核心身份与履历：John Carmack，美国计算机图形学与系统软件工程师、通用人工智能（AGI）创业者。1991 年联合创立游戏工作室 id Software 并任首席程序员，主导开发 Wolfenstein 3D、Doom 与 Quake 等作品并推动早期游戏引擎源码开源；2000 年曾创办商业航天公司 Armadillo Aerospace。
+- VR 产业与近期 AI 创业：2013 年离开 id Software 加入 Oculus VR 出任 CTO，在 Facebook（现 Meta）2014 年收购 Oculus 后继任虚拟现实业务顾问 CTO，至 2022 年底离职。随后创立研发通用人工智能的初创公司 Keen Technologies 并出任负责人，同时持续倡导 XR 开源生态与经典游戏 VR 商业化移植（2025 至 2026 年公开提出愿为 Team Beef VR 移植提供 \$1M 个人销售担保）。
+- 关注领域：AGI 基础架构、底层图形渲染优化、虚拟现实硬件效率与开源软件商业化分发（[X 主页](https://x.com/ID_AA_Carmack)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》

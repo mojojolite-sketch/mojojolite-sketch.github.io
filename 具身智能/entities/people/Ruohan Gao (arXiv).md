@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Ruohan Gao (arXiv)）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Gao%2C+R) · 登记对象 `digest-publisher-bab0b742f6204ec52ebebcf4` — Ruohan Gao arXiv 论文索引。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与学历：Ruohan Gao（高若寒）现任马里兰大学帕克分校（UMD）计算机科学系助理教授及 Multisensory Machine Intelligence Lab 主任；2021 年于得克萨斯大学奥斯汀分校（UT Austin）获博士学位（师从 Kristen Grauman，获全校最佳博论奖），2021–2023 年于斯坦福大学视觉与学习实验室（SVL）任博士后（合作导师李飞飞、吴佳俊）。
+- 荣誉与研究方向：获 2025 年 Sony 教员创新奖与 2026 年 Amazon Research Award；深耕多感官具身学习、视听触觉仿真（ObjectFolder）与物体中心运动流（Im2Flow）。
+- 近期代表作：作为通讯作者指导 Kelin Yu 等人发布视触觉在线残差强化学习框架 OmniTacTune（arXiv:2607.03723）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

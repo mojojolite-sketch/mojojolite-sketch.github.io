@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - MIT课题组主页（Connor W. Coley）：[机构／作者主页](https://coley.mit.edu/) · 登记对象 `digest-publisher-ffa17f061fa3f3a5ef58673e` — 麻省理工学院化学工程系与电气工程及计算机科学系副教授，开源逆合成路线规划与反应条件预测系统ASKCOS核心开发者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与履历：Connor W. Coley，麻省理工学院（MIT）化学工程系及电气工程与计算机科学系（EECS，Schwarzman 计算学院）Warren K. Lewis 副教授，同时担任 MIT Jameel Clinic 首席研究员（PI）。
+- 研究聚焦：致力于人工智能、机器学习、化学信息学与实验室自动化的交叉研究，核心方向包括小分子药物发现、分子性质预测、计算机辅助合成规划及流化学反应条件优化。
+- 代表成果：开源数据驱动逆合成规划与反应预测软件套件 ASKCOS 核心开发者（[课题组主页](https://coley.mit.edu/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site · 机构官网（AMD）：[机构／作者主页](https://www.amd.com/) · 登记对象 `digest-publisher-402b3c74b76212235bffcd36` — 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据中心 GPU、Ryzen AI 嵌入式处理器与赛灵思（Xilinx）Versal 自适应 FPGA；2026-09-28 宣布以约 82 亿美元全股票收购空间智能公司 World Labs。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 1969 年，总部位于美国加州圣克拉拉，现任董事长兼 CEO 为苏姿丰（Lisa Su），纳斯达克上市（NASDAQ: AMD）。
+- 核心产品：高密服务器 CPU（EPYC Turin）、数据中心 GPU（Instinct）、Ryzen AI 嵌入式处理器及赛灵思（Xilinx）Versal 自适应 FPGA，覆盖云边异构 AI 算力栈。
+- 关键进展：2026-09-28 宣布以约 \$82 亿全股票收购李飞飞联合创立的空间智能公司 World Labs（李飞飞随后出任 AMD 执行副总裁兼首席科学家），将 3D 世界模型与具身仿真纳入算力生态（[官网](https://www.amd.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》

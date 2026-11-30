@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Hongyang Li）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Li%2C+Hongyang) · 登记对象 `digest-publisher-7f9582f3ffcf451c2ff7db15` — 源策未来联合创始人及项目负责人（前 UniAD 主导者）。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：香港大学（HKU）计算与数据科学学院助理教授兼助理院长、OpenDriveLab 创始人及上海 AI Lab 青年学术领军背景学者；同时担任具身控制初创公司源策未来（Archon Robotics）联合创始人及项目负责人。
+- 研究贡献：曾主导规划导向端到端自动驾驶框架 UniAD（获 CVPR 2023 最佳论文）与 BEVFormer；2026 年 11 月带领源策未来发布人形机器人全身控制框架 Anchor 1（arXiv:2611.00193）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

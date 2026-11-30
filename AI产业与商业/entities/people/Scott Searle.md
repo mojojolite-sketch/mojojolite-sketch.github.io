@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Scott Searle）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) · 登记对象 `digest-publisher-853a1e4e03b4ba9ef918fb10`
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与机构：美国投行 ROTH Capital Partners（Roth MKM）高级股票研究分析师（Senior Research Analyst）。
+- 研究覆盖：长期覆盖边缘 AI、物联网通信及安防科技等中小盘科技股，其中包括 Airship AI Holdings, Inc.（NASDAQ: AISP）；在工作台语料中主要对应参与 Airship AI 2026 年 Q3 财报及 DHS \$29M 合同电话会与盈利预测追踪。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

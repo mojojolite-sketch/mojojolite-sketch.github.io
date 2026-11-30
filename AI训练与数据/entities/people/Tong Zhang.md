@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Tong Zhang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) · 登记对象 `digest-publisher-d8194bae8af2e06e777d4230` — UIUC 教授，论文资深作者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与研究方向：Tong Zhang，美国伊利诺伊大学厄巴纳-香槟分校（UIUC）教授，主研机器学习理论、多模态大模型与交互式智能体评测，近期与 Huan Zhang 团队合作探索视觉智能体在实时环境中的执行脚手架与轨迹数据合成。
+- 库内代表论文：共同资深作者身份发表 AutoPILOT（arXiv:2611.28202v2，提出三模时序执行脚手架及 120 款网页游戏双时钟基准 AFK-Bench）与 Game2Player（arXiv:2611.24154，构建 568 个协同开发网页游戏环境与进度加权 SFT）。
+- 同名区分：库内另收录一篇清华大学交叉信息研究院（IIIS）高阳课题组 CoRL 2025 论文 HuB（arXiv:2505.07294），其第一作者为同名学者张彤（Tong Zhang）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

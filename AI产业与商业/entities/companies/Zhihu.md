@@ -8,6 +8,13 @@
   - Investor Relations（Zhihu Investor Relations）：[机构／作者主页](https://ir.zhihu.com/) · 登记对象 `digest-publisher-141025faab0a3ea83e55d77c`
   - Official Site（Zhihu）：[机构／作者主页](https://www.zhihu.com/) · 登记对象 `digest-publisher-c98e39a37a27ce32efbcc061`
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2010 年底（2011 年 1 月正式上线），总部位于中国北京海淀区，联合创始人兼 CEO 为周源，纽交所与港交所双重上市（NYSE: ZH / HKEX: 02390）。
+- 核心业务：中国头部在线问答社区与高质量内容平台，围绕会员订阅、营销服务、职业教育及 AI 搜索问答商业化运营。
+- 市场焦点：因公告向曹曦旗下砺思资本管理的「天津砺思星深（SEX397）」基金实缴出资 15 亿元人民币担任 LP，引发二级市场对其潜在间接持有 DeepSeek 股权的关注，但底层持仓明细未公开且受 5 年锁定期约束（[官网](https://www.zhihu.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

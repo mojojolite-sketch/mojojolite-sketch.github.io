@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 机构官网（Oracle）：[机构／作者主页](https://www.oracle.com/) · 登记对象 `digest-publisher-3bdd3eb53277825b1e794d32` — • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天然气管道与许可延误向开发商发出不可抗力通知。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：1977 年由 Larry Ellison（现任执行董事长兼 CTO）、Bob Miner 与 Ed Oates 创立，总部位于美国得克萨斯州奥斯汀，纽交所上市（NYSE: ORCL）；2025 年 9 月起由 Clay Magouyrk 与 Mike Sicilia 任联席 CEO。
+- 主营业务：企业级关系数据库、ERP 云应用及云基础设施（OCI）巨头，承担大规模 AI 训练与推理算力租约。
+- 关键进展：作为 Stargate 及新墨西哥州 Project Jupiter（规划最高 2.45 GW Bloom Energy SOFC 微电网）主承租人，2026 年因供气管道延误发出不可抗力通知引发相关基建银团债重定价。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Kelin Yu）：[机构／作者主页](https://colinyu1.github.io/) · 登记对象 `digest-publisher-9a0a721876e3f612e3085df6` — UMD Multisensory Machine Intelligence Lab 博士生主页。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术背景与所在实验室：於柯霖，美国马里兰大学帕克分校（University of Maryland, College Park）多感官机器智能实验室（Multisensory Machine Intelligence Lab）博士生，师从 Ruohan Gao 教授；此前曾受教于佐治亚理工学院（Georgia Tech）Danfei Xu 与 Haode Zhang 等研究者，曾获 Amazon Research Award 资助并在 Amazon Robotics / Industrial Robotics 实习。
+- 代表性研究成果：作为第一作者发表 CoRL 2026 论文《OmniTacTune》（arXiv:2607.03723v1，联合 UMD 与 Georgia Tech 合作完成，合作者含 NVIDIA Seattle Robotics Lab 实习研究员 Yunhai Han 等）。
+- 核心技术主张：针对人类软体手指与机器人刚性夹爪之间的接触动力学差异，提出策略无关的真机触觉残差强化学习后训练框架，通过 12 分钟自主采集与力扰动增强冷启动触觉评估器，在 40–80 分钟内提升毫米级插拔与撬动任务成功率。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

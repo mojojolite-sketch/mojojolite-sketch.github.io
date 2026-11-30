@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Mercor）：[机构／作者主页](https://www.mercor.com/) · 登记对象 `digest-publisher-609327d9d71d40be6d1d35d2` — Mercor 主站入口
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：2023 年 4 月创立于旧金山，由三位 2003 年出生的 Thiel Fellows（前高中辩论队搭档）Brendan Foody（CEO）、Adarsh Hiremath（CTO）与 Surya Midha（COO）联合创办；研究与评测团队由 Chief Scientist Jason Wei 及前 Meta / Alan Turing Institute 专家 Bertie Vidgen 领衔。
+- 核心业务与开源基准：向 OpenAI 等前沿 AI 实验室提供专家级后训练数据、强化学习环境与专家人才匹配服务，并开源企业多应用仿真基准 APEX-Agents（arXiv:2601.14242）、消费网页基准 ACE（arXiv:2512.04921）及长程工程基准 OWE-Bench（arXiv:2611.30017）。
+- 融资与并购扩张：2026 年 11 月完成由 General Catalyst、Felicis、Benchmark 与 NVIDIA 等参投的 \$750M D 轮融资，投后估值达 \$20B；同年先后收购 Sepal AI（2026 年 2 月）与 RL 沙盒公司 Deeptune（2026 年 7 月），并参投 Daytona \$60M B 轮融资强化 RL 执行基础设施。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

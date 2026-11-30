@@ -12,9 +12,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 核心身份与履历：David Senra，美国科技与商业播客创作者，毕业于中佛罗里达大学（University of Central Florida），早期曾经营小型服务企业与反骚扰电话软件创业公司，2016 年在迈阿密创立 Founders 播客并常驻迈阿密独立制作，同期运营同名长篇访谈节目 David Senra（davidsenra.com）。
-- 内容与研究模式：以系统性精读历史企业家与工业家传记（Founders 已累计数百期）为基础，延伸至与当代一线科技公司创始人的数小时深度对话，代表访谈包括 Shopify CEO Tobi Lütke 与 Coinbase CEO Brian Armstrong 等双期长篇实录。
-- 关注方向：聚焦创始人模式（Founder Mode）、组织规则代码化治理（如 Shopify OS 与 Coinbase Brain）、企业级 AI 研发工作流及资本配置决策（[官网与文字实录](https://www.davidsenra.com/) · [Founders 播客](https://www.founderspodcast.com/) · [X 主页](https://x.com/davidsenra)）。
+- 个人身份与入口：David Senra 为美国商业传记播客 [Founders](https://www.founderspodcast.com/) 及深度人物访谈节目 David Senra 的创始人与唯一全职主理人，官方主站为 [davidsenra.com](https://www.davidsenra.com/)，官方 X 账号为 [@davidsenra](https://x.com/davidsenra)。
+- 早年履历：出生于迈阿密古巴移民家庭，家族首位大学毕业生，在中佛罗里达大学（UCF）夜间就读并全职工作；转型播客前曾经营汽车与船只美容服务及追踪骚扰电话的初创公司。
+- 媒体与变现矩阵：2016 年 9 月在厨房以 \$100 麦克风创办 Founders，十年精读 415 本传记（465 期）；2025 年 9 月联合 Scicomm Media 推出同名重资产访谈节目（对谈 Tobi Lütke、Brian Armstrong、Marc Andreessen 等），并推出 \$1,500 买断的 Ask Sage AI 知识库，曾拒绝超 \$50M 收购要约（详见 [Fortune 人物特写](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

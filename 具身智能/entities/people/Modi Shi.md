@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Modi Shi）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Shi%2C+M) · 登记对象 `digest-publisher-646a63784071a23c59d7bfbf` — • 论文作者，聚焦免机器人示教与野外移动操作。 • arXiv仅证明同名署名，不合并社交账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 所属机构：北京航空航天大学计算机科学与技术博士生（导师黄迪教授），并参与上海创智学院（Shanghai Innovation Institute）联合培养博士项目（导师李弘扬教授）。
+- 研究方向：聚焦免机器人示教（robot-free）与野外第一视角人类演示驱动的人形机器人全身移动操作。
+- 代表工作：作为第一作者发表 EgoHumanoid（arXiv:2602.10106）；按库内主体核验规范，本条目仅依 arXiv 同名署名关联学术产出，不合并未证实社交账号。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

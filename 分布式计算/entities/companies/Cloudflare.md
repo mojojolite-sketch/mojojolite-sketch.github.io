@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Cloudflare）：[机构／作者主页](https://www.cloudflare.com/) · 登记对象 `digest-publisher-a6ad87b96b6f44b6b903d3db` — 全球边缘网络与 Serverless 执行云平台，旗下 Cloudflare R2 主打 \$0.015/GB/月零出口费对象存储。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2009 年（Matthew Prince、Lee Holloway 与 Michelle Zatlyn 联合创立），总部位于美国加州旧金山，现任 CEO 为 Matthew Prince，纽交所上市（NYSE: NET）。
+- 核心产品：全球边缘网络、网络安全与 Serverless 执行云平台，旗下 Cloudflare Workers、Containers、Durable Objects 支撑轻量级多租户代理隔离执行，S3 兼容对象存储 R2 主打 \$0.015/GB/月零出口费以消解跨云迁移税。
+- 财务与研究焦点：2026Q3 营收 \$782.5M，库内重点追踪其边缘沙盒与零出网费存储在大规模编码代理与多云推理栈中的定位（[官网](https://www.cloudflare.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

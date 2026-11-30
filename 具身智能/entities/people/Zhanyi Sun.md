@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Zhanyi Sun）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhanyi) · 登记对象 `digest-publisher-ee7181e87f40f96bb3e5b107` — 论文第一作者（Stanford University），负责模型训练与真机实验。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术归属与身份：斯坦福大学（Stanford University）计算机科学系博士生，隶属于宋舒然（Shuran Song）教授领导的 REALab（Robotics and Embodied AI Lab），专注机器人策略预训练动力学、生成式动作策略评估与真机灵巧操作。
+- 代表性研究成果：作为第一作者联合导师 Shuran Song 及 CMU 助理教授 Max Simchowitz 发表论文《arXiv:2611.01565》（项目主页 zhanyisun.github.io/robot-policy-learning-dynamics/，开源代码 real-stanford/policy-learning-dynamics），负责核心模型训练设计与真机 Push-T 实验验证。
+- 核心方法贡献：实证剖析了扩散策略与 VLA 模型验证损失与下游微调表现脱节的根因，提出以闭环 pass@k 与覆盖率-可靠性权衡（coverage–reliability tradeoff）作为预训练选模指标，并验证了 JointAug 增强与 OGPO/DICE-RL 后训练的有效性。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

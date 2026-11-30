@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Universal Robots）：[机构／作者主页](https://www.universal-robots.com/) · 登记对象 `digest-publisher-ca9a451aca1bbb42d75d9a9a` — 全球累计部署超100,000台工业协作臂，通过PolyScope X与Scale AI共建UR AI Trainer数采与训练入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Universal Robots（优傲机器人）于 2005 年由 Esben Østergaard、Kasper Støy 与 Kristian Kassow 在丹麦欧登塞创立，2015 年被 Teradyne 以 \$2.85 亿收购，现任总裁为 Jean-Pierre Hathout（2025 年 5 月就任）。
+- 核心产品与规模：全球工业协作机械臂（Cobot）开创者，累计部署量超 100,000 台，软件平台迭代至 PolyScope X。
+- AI 生态合作：2026 年 3 月（GTC 2026）联合 Scale AI 推出基于 PolyScope X 与 NVIDIA Jetson Orin AGX 的 UR AI Trainer，切入工业物理 AI 数采与策略训练入口。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

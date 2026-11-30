@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official Site（Dropbox）：[机构／作者主页](https://www.dropbox.com/) · 登记对象 `digest-publisher-8f9fb3599c13b77ecb9483d3` — 全球云存储与内容协作平台（NASDAQ: DBX），自建 Exabyte 级 Magic Pocket 裸金属存储基础设施。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2007 年由 Drew Houston（CEO）与 Arash Ferdowsi 在 Y Combinator 孵化创立，总部位于美国旧金山，2018 年上市（NASDAQ: DBX）。
+- 主营业务：全球云存储与内容协作平台，自建 EB 级裸金属存储基础设施 Magic Pocket 支撑企业文件同步、安全协作与工作流。
+- 关键进展：2026 年 11 月以 \$3.5 亿全资收购全球对象存储初创公司 Tigris Data（零出口费、O(1) 零拷贝 Bucket Forking），借自有存储硬件与跨云架构搭建 DBX Agent Cloud。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元…》

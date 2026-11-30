@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Caterpillar）：[机构／作者主页](https://www.caterpillar.com/) · 登记对象 `digest-publisher-4b4b3bc431b4d7e97dbb5da5` — • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Caterpillar Inc.（NYSE: CAT）创立于 1925 年，总部位于美国得克萨斯州欧文，是全球工程机械、矿用装备及工业动力系统核心制造商。
+- 能源与算力供电：旗下 Solar Turbines 工业燃气轮机与 Cat 燃气往复式内燃机成为北美数据中心表后供电关键设备；2026Q3 Power Generation 销售额同比增 30% 至 \$3.42B，在手积压订单达 \$78B。
+- 近期大单与融资：2026 年与 OnePWR Solutions、Vero3 达成 500 MW 合作（Anthropic 以 \$3.4B 承接 1.7 GW 排产槽位），并与 Joule Capital Partners 签约多吉瓦数据中心供电；子公司于 2026-11 发行 \$1B 中期票据。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

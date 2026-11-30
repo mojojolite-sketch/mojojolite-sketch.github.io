@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Galaxea AI Official Website（星海图（Galaxea AI））：[机构／作者主页](https://www.galaxea-ai.com/) · 登记对象 `digest-publisher-f017f34072a51682c934e7f3` — 清华/前Waymo及Momenta团队（高继扬等）于2023-09在苏州创立的具身智能独角兽（2026-04 B+ 轮估值达 ¥200亿）。自研 R1/LEMO/NEXO/KENGO 本体、G0/G0.5 VLA 模型与 EDP 具身开发平台；2026-11 战略参投柏川数据 ¥5,000万 Pre-A 轮。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：星海图（Galaxea AI）成立于 2023 年 9 月，采取北京研发总部与苏州硬件制造双中心布局；创始人兼 CEO 高继扬为清华电子本科、USC 博士（前 Waymo、Momenta），联合清华教授赵行、许华哲及前 Momenta 骨干李天威共同创立。
+- 软硬产品矩阵：围绕「一脑多形」路线自研 R1、LEMO、NEXO、KENGO 等机器人本体、G0/G0.5 VLA 模型及 EDP 具身开发平台。
+- 融资与生态动作：获高瓴、IDG、蚂蚁、美团等支持，2026 年 4 月完成近 20 亿元 B+ 轮融资后估值突破 200 亿元人民币，并于 2026 年 11 月战略参投柏川数据 5,000 万元 Pre-A 轮。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

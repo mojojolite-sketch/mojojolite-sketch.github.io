@@ -8,6 +8,13 @@
   - Personal Website（Danijar Hafner (danijar.com)）：[机构／作者主页](https://danijar.com/) · 登记对象 `digest-publisher-8ff388f4c383d48db39b03a5` — Danijar Hafner 个人主页与论文代码汇总
   - X（Danijar Hafner）：[账号主页](https://x.com/danijar) · 登记对象 `digest-publisher-b02122f2f517903915298da6` — Embo CEO、Dreamer 系列世界模型创始人
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：具身智能世界模型初创公司 Embo 联合创始人兼 CEO（2026 年 11 月披露完成 \$1.1 亿种子轮融资，a16z、Khosla 与 NVentures 参投）；此前在 Google DeepMind 任职 10 年，离职前任 Staff Research Scientist。
+- 学术贡献：强化学习世界模型代表性系列 Dreamer 的创始人，以第一作者在 Nature 发表 DreamerV3，并与 Embo 联创 Wilson Yan 共同一作发表 Dreamer 4（arXiv:2509.24527）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Daytona）：[机构／作者主页](https://www.daytona.io/) · 登记对象 `digest-publisher-1ebe7c0a1f68df16690565ed` — 专注亚百毫秒级（\<100ms）AI Agent 专用代码执行沙盒基础设施，2026年10月完成 FirstMark 领投的 6,000 万美元 B 轮融资，估值达 10 亿美元跻身独角兽。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：2023 年创立，由 Ivan Burazin（CEO）、Vedran Jukić（CTO）与 Goran Draganić（Chief Architect）联合创办，早期从开源开发环境切入，后全面转向 AI Agent 云端执行基础设施。
+- 核心产品与技术定位：专注面向自主 AI Agent 的亚百毫秒级（\<100ms）代码执行沙盒基础设施，提供高并发、强隔离的云端微虚拟机/容器工作区，解决多 Agent 并行运行下的内核隔离、文件系统持久化、并发调度与凭据安全边界问题。
+- 融资与生态地位：2026 年 10 月完成由 FirstMark Growth 领投、Mercor（及 CEO Brendan Foody）等参投的 \$60M B 轮融资，累计融资达 \$91M，投后估值达 \$1B 跻身独角兽，成为后训练 RL 环境与云端多 Agent 编排的核心底层沙盒之一。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

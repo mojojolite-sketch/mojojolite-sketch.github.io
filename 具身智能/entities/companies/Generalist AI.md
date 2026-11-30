@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Generalist AI 创立于 2024 年，总部位于美国加州圣马特奥，联合创始人包括 Pete Florence（CEO，前 Google DeepMind）、Andy Zeng（首席科学家，PaLM-E/RT-2 共同作者）及 Andrew J. Barry（CTO，前 Boston Dynamics）。
+- 核心技术与路线：研发通用物理基础模型 GEN-0、GEN-1 与 GEN-1.5，主打基于上下文窗口内 3–12 秒单次演示的零梯度 One-Shot Physical Prompting，配套注塑无源 UMI 夹爪与近百万小时规模化数据基建。
+- 融资进展：2026 年 6 月获 Radical Ventures 领投 \$4 亿 B 轮，8 月获 8VC 领投 \$2 亿 B 轮追加，估值升至 \$30 亿，累计披露融资超 \$6.5 亿。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

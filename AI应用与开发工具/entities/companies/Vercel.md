@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official Site（Vercel）：[机构／作者主页](https://vercel.com/) · 登记对象 `digest-publisher-843a793e92e9847ea8924cfa` — Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2015 年由 Guillermo Rauch（现任 CEO）创立（前身 ZEIT），总部位于美国旧金山。
+- 主营业务：前端云基础设施与 AI 应用开发平台，是 React 全栈框架 Next.js 的创造者，旗下产品涵盖 AI 生成界面工具 v0、AI SDK、Fluid Compute、Vercel Sandbox 与 AI Gateway。
+- 关键进展：2026 年围绕「Self-Driving Cloud」重构 Agent Stack，为高频并发的编码代理与企业级自主智能体提供按需隔离沙盒与边缘计算运行时。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

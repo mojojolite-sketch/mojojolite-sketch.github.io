@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - SemiAnalysis Author（Myron Xie）：[账号主页](https://semianalysis.com/myron-xie/) · 登记对象 `digest-publisher-85f81d27f33f427d87078e7f` — SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt》第一作者（合著 Ivan Chiam）。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：独立半导体与 AI 算力研究机构 SemiAnalysis 行业研究员 / 分析师。
+- 研究方向：长期跟踪 AI 加速芯片（NVIDIA、云厂自研 ASIC 与国产算力卡）架构与 TCO 模型、高带宽内存（HBM3e/HBM4）供应链、先进封装及数据中心电力约束。
+- 代表研究：2026 年 11 月作为第一作者（合著 Ivan Chiam）发布 SemiAnalysis 机构报告，结合电网并网与融资约束下修 2027–2030 年加速卡资本开支与功耗预测。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 渠道穿透与母体公司：本条目为 Ouster, Inc.（NYSE: OUST，CIK 0001816581）的官方投资者关系门户。Ouster 由 Angus Pacala（CEO）于 2015 年创立、总部位于旧金山，2023 年 2 月与 Velodyne Lidar 合并，2026 年 2 月以 \$55.2M 收购法国 3D 视觉公司 Stereolabs SAS。
-- 业务与财务口径：主营基于 CMOS SPAD 的非车规数字激光雷达（REV7 / REV8 / OS / DF）、Stereolabs ZED 相机与边缘软件栈（Gemini / BlueCity / ZED SDK），服务工业、交通与国防场景。2026Q3 营收 \$59.33M（+50.1% YoY），Non-GAAP 毛利率 47%，现金及短投 \$421M 且零负债。
-- 一手入口：[Ouster IR 官网](https://investors.ouster.com/) · [Ouster 官网](https://ouster.com/) · [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001816581)。
+- 渠道穿透与母体背景：该条目为美国数字激光雷达上市公司 Ouster, Inc.（Nasdaq: OUST）的官方投资者关系入口（[IR 主页](https://investors.ouster.com/)）。Ouster 由 Angus Pacala（CEO）与 Mark Frichtl（CTO）于 2015 年创立，总部位于美国加州旧金山，2023 年 2 月与 Velodyne Lidar 完成对等合并。
+- 产品与并购整合：主营数字激光雷达（OS0/OS1/OS2/REV7/REV8）与空间感知软件（Gemini、BlueCity）；2026 年 2 月 4 日以约 \$35M 现金加 180 万股普通股收购法国 3D 视觉公司 Stereolabs SAS，并在 2026 年 10 月联合推出支持 8 路 GMSL2 同步与 Jetson 算力的 ZED Box 2 系列（[新闻稿](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision)）。
+- 财务表现：2026 年 Q3 单季营收达 \$59.33M（同比增长 50%），Non-GAAP 毛利率 47%，单季出货超 27,000 台套。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - 个人学术主页（Junyi Zhang）：[机构／作者主页](https://www.junyi42.com/) · 登记对象 `digest-publisher-b4c215cf1bebc950ea280a87` — • UC Berkeley在读博士，师从Trevor Darrell。 • 本科毕业于上海交通大学，主研视觉运控。 • VideoMimic共同一作，提出单目视频重建与RL。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与履历：Junyi Zhang（章俊一），本科毕业于上海交通大学，现为加州大学伯克利分校（UC Berkeley）BAIR 实验室在读博士生，师从 Trevor Darrell 教授。
+- 研究与代表成果：主攻三维/四维动态重建与视觉驱动的人形机器人全身运控。作为共同第一作者发表 CoRL 2025 Best Student Paper 获奖论文 VideoMimic（arXiv:2505.03729），构建从单目手机视频重建 4D 人体与场景点云并经四阶段 RL/DAgger 蒸馏至 Unitree G1 实机的 50 Hz 全身运控框架（[个人主页](https://www.junyi42.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Ari Spiesberger）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) · 登记对象 `digest-publisher-ebed69a6b6fe0cb79db8e8ca` — arXiv 作者检索入口（Ari Spiesberger）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 所属机构：独立研究与咨询机构 Arb Research 研究员。
+- 研究方向：聚焦大语言模型预训练语料污染审计与评测基准泛化性边界。
+- 代表工作：作为并列第一作者（与 Juan J. Vazquez，导师为 Gavin Leech 与牛津大学 Nandi Schoots）发表 NeurIPS 2026 论文《Soft Contamination Means Benchmarks Test Shallow Generalization》（arXiv:2602.12413），系统审计 OLMo 3 语料中的语义近似软污染并揭示传统 n-gram 去污的失效边界。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

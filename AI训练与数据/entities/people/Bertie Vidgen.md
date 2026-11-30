@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Bertie Vidgen）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) · 登记对象 `digest-publisher-585d192b75f0ee95ccf4b7f2`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与履历：Bertie Vidgen，AI 安全与模型评测研究员，现任职于 AI 专家数据与评测机构 Mercor（Mercor Research）；此前长期在牛津大学（Oxford Internet Institute）及艾伦图灵研究所（The Alan Turing Institute）从事访问与博士后研究，并参与 TrustLLM 等大模型可信安全项目。
+- 研究聚焦：主攻多智能体基准评测、长程真实任务验证与模型对齐安全。
+- 代表成果：在 Mercor 主导或共同署名发布企业多应用模拟环境基准 APEX-Agents（arXiv:2601.14242）、消费级网页检索基准 ACE（arXiv:2512.04921）及 4–18 小时专家级长程工程基准 OWE-Bench（arXiv:2611.30017）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 机构官网（Elorian）：[机构／作者主页](https://elorian.ai/) · 登记对象 `digest-publisher-05d9ea1894cf6d8f33041858` — Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI 后训练负责人 Dustin Tran 与 Andrew Dai 创立，2026 年 4 月获 \$55M 种子轮（投后估值 \$300M）。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2025 年创立于美国加州 Palo Alto，核心创始团队包括联合创始人兼 CEO Andrew Dai（前 DeepMind）、Yinfei Yang（前 Apple/Google MM1 负责人）与 Dustin Tran（前 xAI 后训练负责人）。
+- 主营业务：原生视觉与时空推理基础模型实验室，专注构建直接基于连续时空潜空间而非纯文本转译的多模态推理系统。
+- 关键进展：2026 年 4 月完成 \$55M 种子轮融资（投后估值 \$300M，Menlo Ventures 与 Striker 领投，NVIDIA 与 Jeff Dean 参投），并联合 Scale AI SEAL 与 UCSC 发布 HSS 基准（arXiv:2610.08966）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

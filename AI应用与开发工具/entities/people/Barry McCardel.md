@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Barry McCardel）：[账号主页](https://x.com/barrald) · 登记对象 `digest-publisher-c6f06d3066a4f0649d778d37` — • Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传统BI聊天外挂失效本质。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：Barry McCardel 为协同数据分析平台 Hex Technologies（Hex）联合创始人兼 CEO；创立 Hex 前曾任 Palantir 前线部署工程师（Forward Deployed Engineer），长期深耕企业数据工程与分析工作流。
+- 创业历程与产品判断：2019 年与 Caitlin Colgrove、Glen Takahashi 在旧金山创立 Hex，服务超 2,500 家企业客户；在 2026 年主张传统 BI 聊天外挂在散乱数据下必然失效，主导推翻 6 年既有架构重写发布 Hex 4.0（主打「一切皆代码」与 Agent 原生可信数据血缘）。
+- 融资里程碑：2026 年 10 月带领 Hex 完成由 Peak XV 与 137 Ventures 领投的 \$100M D 轮融资，估值达 \$1.2B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

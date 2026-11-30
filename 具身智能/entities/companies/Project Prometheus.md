@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Website（Project Prometheus）：[机构入口](https://prometheus.co/) · 登记对象 `digest-publisher-4c12db0525eaaff668f13606` — Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，2026-06 B 轮报道 \$12B/\$41B 估值），目前处于隐身运营状态、无对外公开营销官网，prometheus.co 为公开金融数据库记录域名。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立背景与联席领导层：由 Amazon 创始人 Jeff Bezos 与 Verily 前高管/投资人 Vik Bajaj 于 2025 年 11 月联合创立并出任联席 CEO（Co-CEOs）的物理经济与工业 AI 公司；创始技术成员包括前 Google DeepMind 资深研究科学家 Ted Xiao 等。
+- 业务定位与技术路线：目前处于隐身运营状态（未设对外公开产品门户，公开数据库登记域名为 prometheus.co），主攻面向物理制造、工程设计与重工业领域的 AI 基础模型（涉及 CAD/CFD 仿真、金属切削加工与机器人自动化）；技术路径高度强调「验证闭环（Verification）」，即通过自动化的物理与工程验证器筛选与强化工业级生成方案。
+- 融资体量：据主流财经媒体报道，公司首轮即获约 \$6.2B 融资支持，2026 年 6 月再被报道完成约 \$12B B 轮融资、投后估值达 \$41B 级（属隐身期媒体报道口径，官方未公开详细交割文件）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

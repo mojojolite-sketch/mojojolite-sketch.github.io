@@ -9,6 +9,13 @@
   - Investor Relations（Rocket Lab Investor Relations）：[机构／作者主页](https://investors.rocketlabcorp.com/) · 登记对象 `digest-publisher-9b0742af523b6cfe045d2588` — 承载 Q3 2026 业绩通稿、Electron 第 100 次发射公告及并购信息。
   - Official Website（Rocket Lab）：[机构／作者主页](https://www.rocketlabcorp.com/) · 登记对象 `digest-publisher-59a6250a0ed5a5c9c13642c3` — 资金指向 Neutron 复材、发动机产能与海上回收基础设施。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与总部沿革：2006 年 6 月由 Sir Peter Beck（CEO）在新西兰奥克兰创立，现全球总部位于美国加州长滩（Long Beach），2021 年经 SPAC 登陆纳斯达克（NASDAQ: RKLB），CFO 为 Adam Spice。
+- 发射与航天系统双轮业务：小型液体火箭 Electron 已突破 100 次发射并衍生高超音速亚轨道测试平台 HASTE；中大型可回收火箭 Neutron（搭载液氧甲烷全流量分级燃烧 Archimedes 发动机，首飞窗口推至 2027 年）主打星座组网与高载荷发射；航天系统部门提供卫星平台、太阳电池阵与反应轮等垂直整合组件，并并购 Motiv Space Systems 组建 Rocket Lab Robotics。
+- 资本与政策进展：在获得美国五角大楼战略资本办公室（OSC）\$150M 有条件贷款承诺（支持 Neutron 复材、发动机产能与海上回收基础设施）的同时，依托 Electron 与航天器制造现金流对冲重型火箭研发投入。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

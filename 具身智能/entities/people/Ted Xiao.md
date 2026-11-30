@@ -8,6 +8,13 @@
   - Personal Website（Ted Xiao）：[机构／作者主页](https://tedxiao.me/) · 登记对象 `digest-publisher-5cc80247832358dbc2e76482` — Project Prometheus 创始技术成员；前 Google DeepMind Staff Research Scientist & Tech Lead（SayCan、RT-1、RT-2、Open X-Embodiment 核心共建者）；UC Berkeley 本硕。
   - X（Ted Xiao）：[账号主页](https://x.com/xiao_ted) · 登记对象 `digest-publisher-b3b25b717a25cadc7ee22270` — Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与创业角色：物理经济 AI 独角兽 Project Prometheus（由 Jeff Bezos 与 Vik Bajaj 联席执掌）创始技术成员，负责工业与物理世界 AI 系统研发及验证闭环落地。
+- 过往职业履历：本、硕毕业于加州大学伯克利分校（UC Berkeley）；加入 Project Prometheus 前在 Google DeepMind（含 Google Robotics）任职 8 年，担任 Staff Research Scientist 与 Tech Lead，是 SayCan、RT-1、RT-2 以及跨机构开源数据联盟 Open X-Embodiment 的核心共建者与关键作者。
+- 行业观点与技术主张：2026 年 10 月在旧金山 Humanoid Hub Conference 发表主题演讲《What Does a Post-AGI Physical World Look Like》，主张 AI 加速物理工程与制造业的核心卡点在于构建自动化的「验证闭环（Verification）」，以此解决仿真器（CAD/CFD）与工业切削等物理任务的分布外泛化。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

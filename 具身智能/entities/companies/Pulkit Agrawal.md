@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official（Pulkit Agrawal）：[机构／作者主页](https://people.csail.mit.edu/pulkitag/) · 登记对象 `digest-publisher-99de8f7225e0e6bd78831fc7` — MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与履历：Pulkit Agrawal 为麻省理工学院（MIT）EECS 及 CSAIL 副教授、Improbable AI Lab 负责人，博士毕业于 UC Berkeley；早年曾联合创立老人防跌倒 AI 公司 SafelyYou。
+- 创业与产品转化：2025 年联合创立并担任 Eka Robotics CEO（2026 年获 a16z 领投 A 轮），研发自研力感知机械手与高频力控大脑。
+- 核心研究主张：专注计算感官运动与力感知操作，提出 Vision-Force-Action（VFA）路线，主张以接触力作为物理控制核心模态并依托大规模物理仿真强化学习跨越灵巧操作 sim-to-real 鸿沟。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - arxiv（Percy Liang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Liang%2C+Percy) · 登记对象 `digest-publisher-6c3395edb2f2775365b23692` — Stanford University / CRFM（arXiv 作者索引）
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：美国斯坦福大学（Stanford University）计算机科学系教授、基础模型研究中心（CRFM）主任。
+- 研究方向：长期从事机器学习基础理论、自然语言处理及基础模型评测体系（如 HELM）研究。
+- 近期成果：2026 年 10 月与 Princeton、Stanford 及 Jane Street 团队合著《Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints》（arXiv:2610.31867），将合成改写推理算力正式纳入预训练缩放律总预算。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Weirui Ye（叶葳蕤））：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Weirui) · 登记对象 `digest-publisher-69668c7777899b07ae0ee696` — 清华交叉信息研究院博士（导师高阳，2026 年 MIT TR China & 红杉 25 Under 25），MIT CSAIL LIS Group 博士后（合作导师 Leslie Pack Kaelbling / Tomás Lozano-Pérez / Yilun Du）；代表作 EfficientZero / EfficientZero V2 / DriftWorld。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术履历与荣誉：叶葳蕤（Weirui Ye）博士毕业于清华大学交叉信息研究院（导师高阳），2026 年入选 MIT TR35 China 及红杉中国 25 Under 25，随后于 MIT CSAIL LIS Group 开展博士后研究（合作导师 Leslie Pack Kaelbling、Tomás Lozano-Pérez 与 Yilun Du）。
+- 代表学术成果：为 NeurIPS 2021 高样本效率基于模型强化学习代表作 EfficientZero 及 EfficientZero V2 一作，近期合著世界模型规划研究 DriftWorld。
+- 产业转化动向：2026 年作为核心研究成员参与北京物原科技（TensorWorld，2026-07 注册、累计获 \$105M 种子轮融资）神经物理世界模型研发。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》

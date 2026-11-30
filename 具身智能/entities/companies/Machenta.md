@@ -8,6 +8,13 @@
   - Official Website（Machenta）：[机构／作者主页](https://machenta.com/) · 登记对象 `digest-publisher-2e5fbc5eebbb62645c3e507e` — Vision-Demo-Action (VDA) 模型发布方
   - X（Machenta (@Machenta\_)）：[账号主页](https://x.com/Machenta_) · 登记对象 `digest-publisher-03ba3e07635afddfa4d90068` — Machenta 官方发布账号
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Machenta 脱胎于英国伦敦帝国理工学院（Imperial College London）Robot Learning Lab，由教授 Edward Johns（CEO，前 Dyson 机器人学习负责人）与博士生 Vitalis Vosylius（CTO，Instant Policy 一作）联合创立，驻伦敦 King's Cross。
+- 融资动态：2026 年 10 月宣布完成 \$40M 种子轮融资，由 Creandum 与 Union Square Ventures (USV) 联合领投。
+- 核心技术路径：主打 Vision-Demo-Action（VDA）即时机器人学习基础模型，通过大规模随机化纯仿真元学习，使机器人在部署新任务时无需微调权重，仅凭单次真实示范即可完成泛化操作。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

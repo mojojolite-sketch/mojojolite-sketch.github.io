@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Sirui Han）：[机构／作者主页](https://siruihan2024.github.io/) · 登记对象 `digest-publisher-eac0e36e5aa2211635a1cd65` — 香港科技大学助理教授，主研大模型对齐、多模态智能与具身操作。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与履历：Sirui Han（韩斯睿），香港科技大学（HKUST）助理教授（跨新兴跨学科领域学部 EMIA、经济系及艺术与机器创造力学部联合聘任），香港中文大学法学博士及金融学硕士，曾任香港理工大学研究助理教授。
+- 研究聚焦：大模型可信对齐（如 PKU-SafeRLHF）、AI+法律与金融，以及具身灵巧操作数据对齐。
+- 库内代表成果：以通讯作者身份联合北京智源研究院（BAAI）发表 CoRL 2026 论文 DexRoam（arXiv:2609.35761），利用无追踪器 Quest 3 人类示范与三段时空对齐提升移动双臂灵巧手策略成功率（[主页](https://siruihan2024.github.io/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Andrew Chen (@andrewchen)）：[账号主页](https://x.com/andrewchen) · 登记对象 `digest-publisher-3b7d5acd04436ebd9c384487` — Andrew Chen 官方 X 账号
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：Andreessen Horowitz（a16z）普通合伙人（General Partner），主导早期科技与 AI 加速器项目 a16z Speedrun；此前曾任 Uber 乘客端增长负责人（Head of Rider Growth）。
+- 研究与专长：著有畅销商业书籍《冷启动问题》（The Cold Start Problem），长期研究双边市场冷启动、局部网络密度与消费者产品增长飞轮，并担任 The a16z Show 播客常驻访谈人。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

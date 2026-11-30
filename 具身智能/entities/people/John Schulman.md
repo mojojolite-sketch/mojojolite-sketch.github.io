@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（John Schulman）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Schulman%2C+John) · 登记对象 `digest-publisher-77f3aa79073f75a2a7aca14f` — arXiv 作者索引
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业轨迹：John Schulman 博士毕业于 UC Berkeley（师从 Pieter Abbeel），2015 年 12 月联合创立 OpenAI；2024 年 8 月离职加入 Anthropic 对齐科学团队；2025 年初联合前 OpenAI CTO Mira Murati 创立 Thinking Machines Lab 并出任首席科学家。
+- 核心科研贡献：在 OpenAI 期间主导提出信赖域策略优化（TRPO）与近端策略优化（PPO，arXiv:1707.06347）算法，奠定现代大语言模型基于人类反馈强化学习（RLHF）后训练与具身运控优化的基础。
+- 最新动向：在 Thinking Machines Lab 推进前沿推理与开放权重模型研发。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

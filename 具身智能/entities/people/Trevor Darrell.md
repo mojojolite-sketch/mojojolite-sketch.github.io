@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人学术主页（Trevor Darrell）：[机构／作者主页](https://people.eecs.berkeley.edu/~trevor/) · 登记对象 `digest-publisher-6f009a48d55a695619729ae7`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与履历：Trevor Darrell，加州大学伯克利分校（UC Berkeley）EECS 教授、BAIR 实验室创始联合主任及 Berkeley DeepDrive（BDD）主任；1996 年获 MIT 博士学位，1999 至 2008 年任教于 MIT EECS，2008 年起任教于 UC Berkeley。
+- 研究聚焦：计算机视觉（R-CNN、FCN、Caffe 等基础框架重要推动者）、多模态感知与具身机器人学习。
+- 库内代表成果：指导团队发表利用人类第一视角视频 4D 点轨迹预训练机器人的 ARM4R（arXiv:2502.13142）及基于单目视频重建的全身运控框架 VideoMimic（arXiv:2505.03729）（[主页](https://people.eecs.berkeley.edu/~trevor/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

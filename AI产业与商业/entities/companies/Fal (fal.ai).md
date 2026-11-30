@@ -8,6 +8,13 @@
   - Company Official Site（Fal (fal.ai)）：[机构／作者主页](https://fal.ai/) · 登记对象 `digest-publisher-d3ae446d670315f3d2013097` — AI 生成式媒体推理基础设施与 Serverless 云平台
   - GitHub（Fal GitHub (fal-ai)）：[账号主页](https://github.com/fal-ai) · 登记对象 `digest-publisher-6b89f994660113cefbb50761` — 开源 FlashPack 等推理基础设施代码库
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2021 年（Burkay Gür 与 Görkem Yurtseven 联合创立），总部位于美国加州旧金山，定位 AI 生成式媒体推理基础设施与 Serverless GPU 云平台。
+- 核心技术：针对图像、视频、音频及 3D Diffusion/DiT 模型深度定制 CUDA/Triton 算子融合，开源快速权重加载器 FlashPack，并基于自建 GB200 集群提供步数蒸馏与 Serverless LoRA 后训练，结合多云缓存降低冷启动开销。
+- 融资与规模：2026 年 11 月联合披露 E 轮（\$350M，Sequoia 领投）与 F 轮（\$1.3B，Bessemer 领投）累计 \$1.65B 融资，估值由 \$8B 升至 \$16B；管理层口径年化收入（ARR）超 \$800M（[官网](https://fal.ai/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

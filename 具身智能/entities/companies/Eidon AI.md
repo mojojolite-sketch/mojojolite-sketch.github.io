@@ -8,15 +8,22 @@
   - Hugging Face（Eidon AI (Solidic Labs Inc.)）：[账号主页](https://huggingface.co/eidon-ai) · 登记对象 `digest-publisher-283603380c819cf15251def0` — CC-BY-4.0 开源硬件与采集数据仓库
   - X（Eidon AI）：[账号主页](https://x.com/eidon_ai) · 登记对象 `digest-publisher-ea3fe659462484c7c99892da` — Solidic Labs Inc. 旗下具身数采项目官方社交主页
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：运营法人为 Solidic Labs Inc.，由前 DeepMind 研究员 Peter Toth（CEO）与前 Google Cloud Web3 团队成员 Sam Padilla（联合创始人兼产品负责人）创立，曾获 Framework Ventures 领投、cyber·Fund 参投 \$3.5M 种子轮。
+- 业务演进：2024 年起步多模态数据，2025 年初切入具身数采，向全球家庭寄送头戴第一视角相机、追踪手套及 7 点上肢 IMU 套件。
+- 停摆与开源：因高净值实验室买方池仅约 20 家、客户 URDF 格式割裂及重硬件履约成本，2026-09-22 宣布停摆并在 Hugging Face 以 CC-BY-4.0 开源 1,270+ 小时配对数据集（[主页](https://huggingface.co/eidon-ai)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：文中引用的 \\\$5/h（单目）、中层硬件组合及 \\\$100–\\\$120/h（触觉）单小时报价为作者基于 180 场访谈的主观区间估算，未附具体买卖双方合约样本或各区域分项毛利率审计明细。（关联：[《The State of Robotics Data In 2027》](../../blogs/The%20State%20of%20Robotics%20Data%20In%202027.md)）
-- `unavailable`：文章内嵌链接 https://arxiv.org/html/2608.08285v1（用于佐证 \\\$200 BOM-only 双目相机成本）与 https://data.bycrux.com/ 及 https://roboticsmap.org/ 在采集期受 Cloudflare/403 拦截，未取回对应原始页面快照，后续按需补抓。（关联：[《The State of Robotics Data In 2027》](../../blogs/The%20State%20of%20Robotics%20Data%20In%202027.md)）
+- `not_disclosed`：文中引用的 \$5/h（单目）、中层硬件组合及 \$100–\$120/h（触觉）单小时报价为作者基于 180 场访谈的主观区间估算，未附具体买卖双方合约样本或各区域分项毛利率审计明细。（关联：[《The State of Robotics Data In 2027》](../../blogs/The%20State%20of%20Robotics%20Data%20In%202027.md)）
+- `unavailable`：文章内嵌链接 https://arxiv.org/html/2608.08285v1（用于佐证 \$200 BOM-only 双目相机成本）与 https://data.bycrux.com/ 及 https://roboticsmap.org/ 在采集期受 Cloudflare/403 拦截，未取回对应原始页面快照，后续按需补抓。（关联：[《The State of Robotics Data In 2027》](../../blogs/The%20State%20of%20Robotics%20Data%20In%202027.md)）
 - `not_disclosed`：Eidon AI 在两年运营期内的单小时有效清洗后配对数据（tracker-pov-imu）综合硬件+人工摊销成本（\$/hour）具体明细未在公开复盘中披露精确财务表。（关联：[《Robotics Data is a Broken Business & Robot Training Data Guide: Eidon AI Post-Mortem and 1,270+ Hours Open Egocentric-IMU Corpus》](../../blogs/Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md)）
 
-- [《The State of Robotics Data In 2027》](../../blogs/The%20State%20of%20Robotics%20Data%20In%202027.md)：完整归档 Sam Padilla (@theSamPadilla) 2026-11-09 X Article《The State of Robotics Data In 2027》全文，修正主体职务口径（CEO 为 Peter Toth，Sam Padilla 为前联合创始人兼产品负责人、现 By Crux 联合创始人），交叉核验内嵌引用推文（micro1 \\\$100M+ run rate / Malibu 真机评测实验室、NVIDIA × Berkeley T-Rex \`arXiv:2606.17055\`、Lightwheel 100K 小时开源 Ego、Polyshares × Amelia Robotics \\\$10/h+\\\$1/h 经纪模式），并系统回答模型迭代对中小数采商的挤压机制（映射至 Maxinsights 双基座）与结合 Generalist 百万小时自建 Infra 后大厂无法替代的三类行业真瓶颈。
+- [《The State of Robotics Data In 2027》](../../blogs/The%20State%20of%20Robotics%20Data%20In%202027.md)：完整归档 Sam Padilla (@theSamPadilla) 2026-11-09 X Article《The State of Robotics Data In 2027》全文，修正主体职务口径（CEO 为 Peter Toth，Sam Padilla 为前联合创始人兼产品负责人、现 By Crux 联合创始人），交叉核验内嵌引用推文（micro1 \$100M+ run rate / Malibu 真机评测实验室、NVIDIA × Berkeley T-Rex \`arXiv:2606.17055\`、Lightwheel 100K 小时开源 Ego、Polyshares × Amelia Robotics \$10/h+\$1/h 经纪模式），并系统回答模型迭代对中小数采商的挤压机制（映射至 Maxinsights 双基座）与结合 Generalist 百万小时自建 Infra 后大厂无法替代的三类行业真瓶颈。
 - [《Robotics Data is a Broken Business & Robot Training Data Guide: Eidon AI Post-Mortem and 1,270+ Hours Open Egocentric-IMU Corpus》](../../blogs/Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md)：合并归档 @eidon\_ai 官方关停公告（2026-09-22，https://x.com/eidon\_ai/status/2102153839616926175）至 Sam Padilla (@theSamPadilla) Eidon AI 停摆复盘与 \>1,270 小时 Hugging Face 开源具身数采规范导读，修正来源简称截断（By Cr → By Crux）并交叉关联续篇《The State of Robotics Data In 2027》。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

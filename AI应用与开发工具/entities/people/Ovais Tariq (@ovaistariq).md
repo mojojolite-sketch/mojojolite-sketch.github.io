@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Ovais Tariq (@ovaistariq)）：[账号主页](https://x.com/ovaistariq) · 登记对象 `digest-publisher-9fcd5f0ef28b7db316fd7459` — • Tigris Data联合创始人兼CEO，前Uber存储平台工程负责人。 • 主导研发基于FoundationDB与不可变日志的全球分布式S3存储与Bucket Forking。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：Ovais Tariq 为全球分布式对象存储公司 Tigris Data 联合创始人兼 CEO；创业前曾在 Uber 担任存储平台工程负责人近六年，主导构建与运维 Docstore、Herb、DBEvents 等全局分布式存储与数据库平台。
+- 创业与技术架构：2022 年与前 Uber 存储核心成员 Himank Chaudhary 等联合创立 Tigris Data，基于 FoundationDB 元数据与不可变日志架构打造支持零出网费、跨云调度与 Bucket Forking 的 S3 兼容对象存储。
+- 并购里程碑：2026 年 11 月带领 Tigris Data 以 \$350M 对价被 Dropbox 收购，并入 DBX Agent Cloud 体系。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元…》

@@ -9,6 +9,13 @@
   - YouTube（Sources (Alex Heath)）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — 发布完整视频 wOkZQD\_2wTY 与切片 yxndxNh5Rek
   - substack（Alex Heath）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与媒体矩阵：硅谷资深科技记者、独立科技通讯与播客《Sources》（sources.news）创始人兼主理人，同时自 2026 年 9 月起出任 Guy Oseary 旗下风险投资机构 Sound Ventures 合伙人（继续独立持有并运营《Sources》）。
+- 过往职业履历：此前长期任职于《The Verge》担任副主编（Deputy Editor）及核心报道记者（2025 年底离职创办《Sources》），长期深耕人工智能、大型科技平台战略与一级市场创投报道。
+- 核心研究与访谈产出：以深度创始人与高管专访见长，涵盖 AWS CEO Matt Garman、Salesforce CEO Marc Benioff、Shopify CEO Tobi Lütke、Factory CEO Matan Grinberg 与 Airtable 创始人 Howie Liu 等；在资本视角上重点追踪大模型算力建设、企业级 AI 代理采纳分化与消费端 Agent 商业化早期现实。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

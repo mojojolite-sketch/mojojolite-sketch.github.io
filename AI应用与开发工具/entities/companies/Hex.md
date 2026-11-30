@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 机构官网（Hex）：[机构／作者主页](https://hex.tech/) · 登记对象 `digest-publisher-8bef66db9a8b6adc2404a72f` — • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，主打全代码底座、MCP接入与血缘审查。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2019 年由前 Palantir 成员 Barry McCardel（CEO）、Caitlin Colgrove 与 Glen Takahashi 创立，总部位于美国旧金山。
+- 主营业务：协作式数据分析与 AI 数据应用平台，统一 SQL、Python、Notebook 与企业级语义层，支持代码优先的数据探索与可视化应用发布。
+- 关键进展：获 Peak XV 与 137 Ventures 领投 \$1 亿 D 轮（估值 \$12 亿）；2026 年 10 月推倒重写发布 Hex 4.0，主打全代码底座、DAG 指标血缘审查与开放 MCP 协议接入。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

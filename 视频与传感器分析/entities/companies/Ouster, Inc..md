@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Ouster, Inc.）：[机构／作者主页](https://ouster.com/) · 登记对象 `digest-publisher-20d998e3de3500a650b8ef52` — Ouster 官网主体入口
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 公司概况与领导层：2015 年创立于旧金山的美国数字激光雷达（Digital Lidar）企业，由 Angus Pacala（CEO）与 Mark Frichtl（CTO）联合创办，现于美国公开市场交易（代码 OUST），产品覆盖智慧基础设施、工业自动化、机器人与车载辅助驾驶。
+- 技术路线与平台产品：基于自研数字激光雷达芯片（最新迭代至 REV8 L4 Silicon）构建 OS 系列高分辨率 3D 传感器，并向下游延伸边缘 AI 感知软件平台 BlueCity（用于智慧交通路口实时监测与隐私脱敏分析），同时满足美国 BABA 联邦基建合规采购要求。
+- 并购扩张与标杆交付：2023 年完成与 Velodyne Lidar 合并；2026 年 2 月以约 \$35M 现金加 180 万股股票收购法国 3D 双目视觉公司 Stereolabs SAS（ZED 相机）；2026 年 11 月携 BlueCity 与 REV8 赢得纳什维尔交通局（NDOT）二期数百万美元扩容合同，将当地激光雷达联网路口扩至 200 余个。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

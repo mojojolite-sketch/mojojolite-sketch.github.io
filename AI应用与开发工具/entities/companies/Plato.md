@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Plato）：[机构／作者主页](https://plato.so/) · 登记对象 `digest-publisher-7f7c34b6c9878442b58a26e6` — • 浏览器/计算机工作agent仿真环境公司。 • Computer Work Val含300个真实工作任务环境。 • 2026-10 A轮\$16m，总融资\$19m；估值未披露。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Plato（plato.so）由前 Yutori 工程师 Robert Farlow（CEO）与前 MultiOn 研发人员 Pranav Putta（CTO）于 2025 年在美国旧金山创立。
+- 核心产品与基准：面向计算机操作（Computer-Use）与企业工作流 Agent 的强化学习仿真沙盒与评测平台，构建了 210 个可毫秒级重置的高保真企业应用环境及防 Reward Hacking 状态验证器，并发布 Computer Work Val（300 题）与 Web Clone Bench。
+- 融资进展：2026 年 10 月完成 Nava Ventures 领投的 \$1,600 万 A 轮融资（累计 \$1,900 万），Gradient Ventures、Transpose Platform 及微软 AI CEO Mustafa Suleyman 个人参投。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

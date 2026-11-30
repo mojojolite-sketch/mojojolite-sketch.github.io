@@ -9,8 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 主体归属与创立背景：美国风险投资机构 Andreessen Horowitz（a16z，2009 年由 Marc Andreessen 与 Ben Horowitz 创立，总部位于加州门洛帕克）的官方 YouTube 视频与播客分发频道，主页位于 [youtube.com/@a16z](https://www.youtube.com/@a16z)（机构主站见 [a16z.com](https://a16z.com/)）。
-- 内容定位与核心栏目：作为 a16z 投研观点、产业生态与创始人访谈的对外视频主入口，频道长期发布旗舰播客 *The a16z Show* 及硬核技术访谈子系列 *Working Theory*（由普通合伙人 Sarah Wang 等主持，2026-11 首期邀请 OpenAI CRO Mark Chen 与 Thinking Machines Lab 首席科学家 John Schulman 探讨「模型对齐模型」与递归自我改进，见 [视频切片](https://www.youtube.com/shorts/5OszlMNUZD0)），覆盖 AI 基础设施、企业软件、加密网络与生物科技领域。
+- 渠道身份与机构母体：[@a16z](https://www.youtube.com/@a16z) 为风险投资机构 Andreessen Horowitz（[a16z](https://a16z.com/)）运营的官方 YouTube 视频主频道。a16z 由 Marc Andreessen 与 Ben Horowitz 于 2009 年创立，总部位于加州门洛帕克。
+- 内容与媒体定位：作为该机构「媒体驱动投资分发」战略的核心视频窗口，持续发布 The a16z Show、a16z Speedrun、In the Vault 及投资人与创始人对谈视频，覆盖支付基础设施、双边网络冷启动、企业级 AI 与技术周期研究。
+- 使用与核验边界：部分历史重播（Replay）及短视频条目在 YouTube 端未开放可自动提取的完整逐字稿，关键事实现已回溯至 a16z 官网首播节目页或上游原片交叉印证。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

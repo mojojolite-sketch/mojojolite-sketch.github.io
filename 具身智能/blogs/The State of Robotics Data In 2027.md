@@ -111,11 +111,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
   > I had 180 meetings in the last 46 days. Since posting my @Eidon\_AI post-mortem, I have spoken with dozens of investors, researchers, and founders across robotics. And since posting @ByCrux's intro form, we vetted 47 data producers and collected their detailed data specs. — 原文提取
   > The value of one hour of robotics data varies based on five primary factors: Modality, Geos, Environment, Exclusivity, and Annotations. — 原文提取
 
-归属与范围：完整归档 Sam Padilla (@theSamPadilla) 2026-11-09 X Article《The State of Robotics Data In 2027》全文，修正主体职务口径（CEO 为 Peter Toth，Sam Padilla 为前联合创始人兼产品负责人、现 By Crux 联合创始人），交叉核验内嵌引用推文（micro1 \\\$100M+ run rate / Malibu 真机评测实验室、NVIDIA × Berkeley T-Rex \`arXiv:2606.17055\`、Lightwheel 100K 小时开源 Ego、Polyshares × Amelia Robotics \\\$10/h+\\\$1/h 经纪模式），并系统回答模型迭代对中小数采商的挤压机制（映射至 Maxinsights 双基座）与结合 Generalist 百万小时自建 Infra 后大厂无法替代的三类行业真瓶颈。
+归属与范围：完整归档 Sam Padilla (@theSamPadilla) 2026-11-09 X Article《The State of Robotics Data In 2027》全文，修正主体职务口径（CEO 为 Peter Toth，Sam Padilla 为前联合创始人兼产品负责人、现 By Crux 联合创始人），交叉核验内嵌引用推文（micro1 \$100M+ run rate / Malibu 真机评测实验室、NVIDIA × Berkeley T-Rex \`arXiv:2606.17055\`、Lightwheel 100K 小时开源 Ego、Polyshares × Amelia Robotics \$10/h+\$1/h 经纪模式），并系统回答模型迭代对中小数采商的挤压机制（映射至 Maxinsights 双基座）与结合 Generalist 百万小时自建 Infra 后大厂无法替代的三类行业真瓶颈。
 
 来源缺口：
 
-- `not_disclosed`：文中引用的 \\\$5/h（单目）、中层硬件组合及 \\\$100–\\\$120/h（触觉）单小时报价为作者基于 180 场访谈的主观区间估算，未附具体买卖双方合约样本或各区域分项毛利率审计明细。
-- `unavailable`：文章内嵌链接 https://arxiv.org/html/2608.08285v1（用于佐证 \\\$200 BOM-only 双目相机成本）与 https://data.bycrux.com/ 及 https://roboticsmap.org/ 在采集期受 Cloudflare/403 拦截，未取回对应原始页面快照，后续按需补抓。
+- `not_disclosed`：文中引用的 \$5/h（单目）、中层硬件组合及 \$100–\$120/h（触觉）单小时报价为作者基于 180 场访谈的主观区间估算，未附具体买卖双方合约样本或各区域分项毛利率审计明细。
+- `unavailable`：文章内嵌链接 https://arxiv.org/html/2608.08285v1（用于佐证 \$200 BOM-only 双目相机成本）与 https://data.bycrux.com/ 及 https://roboticsmap.org/ 在采集期受 Cloudflare/403 拦截，未取回对应原始页面快照，后续按需补抓。
 
 [返回赛道总览](../赛道总览.md#digest-c1a1f9ee91308120) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

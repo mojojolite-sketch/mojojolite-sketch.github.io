@@ -9,8 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 账号归属与职业背景：GitHub 账号 `ImChong`（[GitHub 主页](https://github.com/ImChong)、个人主页 [imchong.github.io](https://imchong.github.io/)）背后真实主体为刘冲（Chong Liu），现常驻中国深圳，担任机器人类公司 BridgeDP Robotics 机器人控制工程师 / 产品经理，主攻定制化人形机器人运动控制方案；此前毕业于美国迈阿密大学（本科）及哥伦比亚大学机械工程硕士项目（机器人与控制方向）。
-- 开源贡献与研究主业：长期围绕人形机器人强化学习、模仿学习、Sim2Real 与世界模型建设系列开源工程项目与知识库，代表仓库包括 [Robotics\_Notebooks](https://github.com/ImChong/Robotics_Notebooks)（含 Machenta VDA 工程基准审计）、Robot\_Learning\_Paper\_Notebooks 及在线 URDF/MJCF/USD 可视化与 Sim2Sim 仿真工具链。
+- 真实身份与履历：GitHub 账号 ImChong 的实名主体为常驻深圳的机器人控制工程师刘冲（Chong Liu），本科毕业于迈阿密大学，硕士毕业于哥伦比亚大学机械工程系（机器人与控制方向），现任职于人形机器人企业 BridgeDP Robotics，专注全身运动控制（WBC）、强化学习（RL）、模仿学习（IL）与 Sim2Real。
+- 开源贡献：维护开源仓库 Robotics_Notebooks（含机器人工程知识图谱及 Stanford CS146S 等课程一手笔记），以及 Robot_Learning_Paper_Notebooks、Robot_Description_Gallery_Online 与 Robot_Retarget_Online 等工具。
+- 关注方向：具身智能控制管线与 AI 原生软件工程规范（[个人主页](https://imchong.github.io/) · [GitHub 主页](https://github.com/ImChong) · [Robotics_Notebooks](https://github.com/ImChong/Robotics_Notebooks)）。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

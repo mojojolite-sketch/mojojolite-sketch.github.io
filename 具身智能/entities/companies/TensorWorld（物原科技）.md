@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（TensorWorld（物原科技））：[机构／作者主页](https://tensorworld.com/) · 登记对象 `digest-publisher-d6c3d6586d568fb2cff79f7d` — 北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Native Foundation Models），尚未发布公司级模型权重、基准评测或真机演示。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：TensorWorld 对应实体为北京物原科技有限公司，2026 年 7 月 1 日注册于北京海淀；董事长兼 CEO 吴海旭为清华软件学院本博及 MIT CSAIL 博士后（Transolver/GeoPT 主导者），核心成员包括周俊昇（Uni3D）、叶葳蕤（EfficientZero）与前快手高管郑文。
+- 技术路线：主攻神经物理世界模型（Physics-Native World-Action Foundation Models），试图融合 3D/4D 观测表征与神经 PDE 代理求解器，将物理定律内化为模型先验。
+- 融资与进展：媒体披露成立数月内完成约 7 亿元人民币（\$1.05 亿）天使级融资，投资方含蚂蚁集团、美团、红杉中国及蔚来资本；截至 2026 年 11 月尚未公开公司级模型权重或真机评测。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》

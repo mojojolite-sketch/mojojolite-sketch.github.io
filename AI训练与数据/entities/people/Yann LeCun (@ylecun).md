@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Yann LeCun (@ylecun)）：[账号主页](https://x.com/ylecun) · 登记对象 `digest-publisher-255b21ab621baed09539282c` — • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资10.3亿美元）。 • 长期倡导JEPA（联合嵌入预测架构）与世界模型路线，反对纯自回归LLM规模崇拜。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术地位与职务：2018 年图灵奖（Turing Award）得主（卷积神经网络先驱），纽约大学（NYU）Courant 数学科学研究所银牌教授，曾任 Meta 副总裁兼首席 AI 科学家（创立并长期领导 FAIR 实验室）。
+- 创业动态：联合创立位于法国巴黎的世界模型独角兽公司 AMI Labs，并担任执行董事长（种子轮融资达 \$1.03B）。
+- 核心技术主张与近期成果：长期批判纯自回归大语言模型规模崇拜，主张以联合嵌入预测架构（JEPA）与世界模型路线突破物理推理与表征局限；2026 年 10 月与布朗大学 Randall Balestriero 联合发布《Proving and Improving the Platonic Representation Hypothesis with JEPAs》（arXiv:2610.39302，开源仓库 galilai-group/prh-proof），以 1.09 亿参数文本 LeJEPA 验证跨模态表征收敛能力。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》

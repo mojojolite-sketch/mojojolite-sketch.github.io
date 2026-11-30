@@ -9,6 +9,13 @@
   - Official（Physical Intelligence）：[机构／作者主页](https://www.physicalintelligence.company/) · 登记对象 `digest-publisher-8a07d7056b42fd8a7627f831` — 通用机器人基础模型机构
   - Official Website（Physical Intelligence）：[机构／作者主页](https://www.pi.website/) · 登记对象 `digest-publisher-0b2ebfbead8a2a87098acbea` — 通用机器人基础模型机构（π 系列）
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2024 年，总部位于美国加州旧金山，创始团队汇聚 CEO Karol Hausman（前 Google DeepMind）、Sergey Levine（UC Berkeley）、Chelsea Finn（Stanford）、Lachy Groom 与 Brian Ichter。
+- 核心技术：专注纯软件通用具身基础模型（π0、π0-FAST、π0.5、π0.7，arXiv:2604.15483），以 VLM 底座结合 Flow Matching 动作专家及多尺度具身记忆（MEM）实现跨本体控制，2026 年 10 月上线 Pi API Beta。
+- 融资进展：获红杉、Thrive、CapitalG、Lux 及 Bezos 等投资；2025 年 11 月估值 \$5.6B，2026 年 10 月彭博报道正洽谈 \$1B+ 新一轮融资，投后估值约 \$20B（[官网](https://www.pi.website/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Where Physical AI Is Heading》

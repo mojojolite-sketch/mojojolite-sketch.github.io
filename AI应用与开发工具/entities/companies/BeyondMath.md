@@ -11,6 +11,13 @@
   - Physics Factory Platform（BeyondMath）：[机构／作者主页](https://physicsfactory.beyondmath.com/) · 登记对象 `digest-publisher-91667aa1875217273a1575c7` — 面向工程团队的物理代理模型自动构建、生成式 CAD 与推理平台入口。
   - X (Twitter)（BeyondMath）：[账号主页](https://x.com/BeyondMathLtd) · 登记对象 `digest-publisher-949d14200696feb89ca58c47` — BeyondMath 官方社交媒体账号。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：BeyondMath 创立于 2022 年，总部位于英国伦敦与剑桥，由 Alan Patterson（CEO）与 Darren Garvey（CTO）联合创办，聚焦生成式物理与 AI CAE 工程仿真软件。
+- 核心产品矩阵：研发 Physics Factory 平台，涵盖 5-Agent 自动化物理代理建模工厂（Forge）、仿真就绪生成式 CAD 前处理器（Cadgen2）及推理终端（Studio），2026 年 10 月全面开放。
+- 技术实证与融资：累计完成 \$18.5M 种子轮融资（Cambridge Innovation Capital 领投 \$10M 追加轮），DrivAerML 汽车气动基准多项指标领先，并与 Honeywell 开展航空增材制造合作。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

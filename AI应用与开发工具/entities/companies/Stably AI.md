@@ -8,6 +8,14 @@
   - GitHub（Stably AI (GitHub)）：[账号主页](https://github.com/stablyai) · 登记对象 `digest-publisher-8af5783dc7adeaaa697ed083` — Stably AI GitHub 官方组织
   - Official Site（Stably AI）：[机构／作者主页](https://stably.ai/) · 登记对象 `digest-publisher-5a5db9cea4792126dff544cc` — Stably AI 母公司官网（YC W22）
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2022 年创立于美国旧金山（Y Combinator W22 孵化），由前 Google 工程师 Jinjing Liang（CEO）与 Neil Parker（CTO）联合创立，获 YC 与 Vercel Ventures 投资。
+- 主营业务：早期主攻 AI 自动化软件测试，随后将积累的代理会话管理能力转向研发多智能体编排环境 Orca（GitHub: stablyai/orca）。
+- 关键进展：截至 2026 年 11 月 Orca 开源仓库收获超 14.2 万 GitHub Stars，支持通过独立 Git worktree 与 Orca Cloud 出站隧道统一调度 Claude Code、Codex 与 Gemini CLI 等异构编程 Bot。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Charlie Holtz）：[账号主页](https://x.com/charlieholtz) · 登记对象 `digest-publisher-63dacc704fd7f8b4bf6c30ec` — Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence Labs，与 Alexandr Wang 和 Nat Friedman 合作研发下一代多 Agent 开发者界面。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术与早期履历：本科毕业于布朗大学认知神经科学专业，早期曾在对冲基金 Point72 担任量化开发工程师，此后在 AI 基础设施公司 Replicate 担任 Hacker in Residence 并负责增长工程。
+- 创业经历：2024 年与 Jackson de Campos 在旧金山联合创立 Melty Labs（YC S24）并出任 CEO，推出基于 git worktree 的多 Agent 编程编排客户端 Conductor，2026 年 3 月获 \$2,200 万 A 轮融资。
+- 近期去向：2026 年 11 月随 Conductor 被 Meta 收购加入 Meta Superintelligence Labs，与 Alexandr Wang 及 Nat Friedman 合作研发下一代多 Agent 开发者界面。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

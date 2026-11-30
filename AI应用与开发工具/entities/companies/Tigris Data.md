@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Tigris Data）：[机构／作者主页](https://www.tigrisdata.com/) · 登记对象 `digest-publisher-91f87b653ae63af53c94bd3b` — 前 Uber 存储基础设施核心团队创立的全球分布式、零出口费、S3 兼容 AI 对象存储平台。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：由前 Uber 存储基础设施核心架构师 Ovais Tariq（CEO）、Himank Chaudhary（CTO）与 Yevgeniy Firsov 等联合创立，早期获得 Andreessen Horowitz（a16z）领投，并购前累计融资约 \$25M。
+- 产品架构与单位经济：定位面向 AI 工作负载的全球分布式、零出口费（Zero Egress Fee）、S3 兼容对象存储平台（标准存储定价 \$0.02/GB/月），原生支持轻量级写时复制「Bucket Forking」与小文件高并发访问，有效解决多云 GPU 跨区调取模型权重与 Agent 沙盒状态持久化的昂贵流量税问题，核心标杆客户包括 Fal（fal.ai）与 Railway。
+- 并购归属：2026 年 11 月 5 日获 Dropbox（NASDAQ: DBX）宣布以约 \$350M 全现金收购（Dropbox 史上最大并购），并于 11 月 17 日正式完成交割，作为底层存储引擎全面整合进 Dropbox 推出的 DBX Agent Cloud。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元…》

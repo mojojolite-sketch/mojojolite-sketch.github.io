@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（SemiAnalysis）：[机构／作者主页](https://semianalysis.com/) · 登记对象 `digest-publisher-8432a51e141ff588d48349c7` — 半导体与 AI 基础设施研究机构 SemiAnalysis 主站
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：SemiAnalysis 由 Dylan Patel 于 2020 年创立并担任 CEO 兼首席分析师，主运营立足美国硅谷湾区，并在纽约、新加坡、韩国等地拥有约百余人的分布式研究团队。
+- 核心产品与商业模式：独立半导体、AI 基础设施与数据中心经济学研究机构，通过机构订阅通讯（Substack）、量化产业数据库与评测工具（Accelerator/HBM 模型、ClusterMAX、InferenceX、GDPx）及战略咨询变现。
+- 生态延伸：已拓展至硬件、光互连与机器人领域的专项风险投资及并购业务。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

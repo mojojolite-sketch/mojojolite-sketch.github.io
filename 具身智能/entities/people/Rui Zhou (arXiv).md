@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Rui Zhou (arXiv)）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Zhou%2C+R) · 登记对象 `digest-publisher-a95b1dcd5332fcbc3fd3b819` — Rui Zhou arXiv 论文署名索引。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：周睿，2022–2026 年就读于武汉大学电子信息工程专业，2026 年 9 月入学香港科技大学（HKUST）攻读 AI 博士学位（师从韩斯睿与郭毅可），此前曾任北京智源研究院（BAAI）、北京大学及清华 IIIS 科研实习生。
+- 研究成果：CoRL 2026 录用论文 DexRoam（arXiv:2609.35761）共同第一作者，探索基于消费级头显的无追踪器人类示范向双臂灵巧手动作迁移；另参与 MotionTrans（ICRA 2026）与 TwinRL。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

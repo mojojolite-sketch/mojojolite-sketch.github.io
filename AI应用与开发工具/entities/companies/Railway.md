@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Railway）：[机构／作者主页](https://railway.com/) · 登记对象 `digest-publisher-2117f23fb1458a432298746f` — • 新一代开发者优先的云应用即时部署与基础设施平台。 • Tigris Data核心平台客户，代表AI与现代应用开发者的分发网络。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Railway（railway.com）由前 Wolfram、Bloomberg 及 Uber 软件工程师 Jake Cooper 于 2020 年在美国旧金山创立并担任 CEO。
+- 核心产品定位：面向开发者与 AI 原生应用的云端即时部署与基础设施平台，聚焦亚秒级构建部署、数据库托管与简化运维流程，定位为替代传统复杂公有云的现代化开发分发层。
+- 融资与生态：累计融资约 \$1.24 亿，投资方包括 Unusual Ventures、Redpoint Ventures（2022 年 \$2,000 万 A 轮领投）与 TQ Ventures（\$1 亿 B 轮领投）；系分布式对象存储 Tigris Data（后被 Dropbox 以 \$3.5 亿收购）的核心平台客户。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元…》

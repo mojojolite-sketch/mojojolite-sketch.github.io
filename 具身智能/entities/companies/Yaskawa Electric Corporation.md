@@ -8,6 +8,13 @@
   - Motoman战略合作官网（Yaskawa Electric Corporation）：[机构／作者主页](https://www.motoman.com/) · 登记对象 `digest-publisher-0a8abd9149801ec06d31f945` — Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。
   - official\_website（Yaskawa Electric Corporation）：[机构／作者主页](https://www.yaskawa-global.com/) · 登记对象 `digest-publisher-2479de5e929162fab89d73b2` — 提供官方工业机器人出货规模证明
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Yaskawa Electric Corporation（株式会社安川电机，TYO: 6506）创立于 1915 年 7 月，总部位于日本福冈县北九州市，是全球工业自动化、伺服驱动与工业机器人四大龙头之一，也是「机电一体化（Mechatronics）」概念的提出者。
+- 机器人品牌与规模：1977 年推出全电动工业机器人品牌 Motoman，累计工业机器人出货规模已突破 50 万台，广泛服务汽车焊接、涂装与电子装配。
+- 物理 AI 生态协同：作为 Path Robotics 的战略合作伙伴，提供成熟工业六轴机械臂运动学底座以承载自主焊接 AI 系统。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

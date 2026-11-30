@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Harvey）：[机构／作者主页](https://www.harvey.ai/) · 登记对象 `digest-publisher-40fe2a97d5aa0f3d62d55857` — • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Harvey（harvey.ai）由前诉讼律师 Winston Weinberg 与前 DeepMind/Meta 研究员 Gabe Pereyra 于 2022 年 1 月联合创立，总部位于美国旧金山。
+- 核心产品与客户：面向大型律所与企业法务部门的法律及专业服务 AI 平台，覆盖合同审查、尽职调查、合规检索、法律研究及跨文档自动化工作流。
+- 融资与估值：2026 年 3 月获 GIC 与 Sequoia Capital 领投 \$2 亿（估值 \$110 亿），2026 年 9 月完成 Lightspeed 与 Diffusion 领投的 \$5.5 亿融资，估值达 \$155 亿且 ARR 突破 \$4 亿；公司内部亦将评审规范代码化并运行多车道 MCP Agent 管线。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

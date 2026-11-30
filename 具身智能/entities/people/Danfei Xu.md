@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人学术主页（Danfei Xu）：[机构／作者主页](https://faculty.cc.gatech.edu/~danfei/) · 登记对象 `digest-publisher-aba2c75e62a36172439675b6` — • 佐治亚理工助理教授、NVIDIA研究员。 • 斯坦福博士，师从李飞飞与Savarese。 • 主研模仿学习、世界模型与机器人人类数据规模化。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与任职：美国佐治亚理工学院（Georgia Tech）助理教授、NVIDIA Research（GEAR Lab）研究员；斯坦福大学计算机博士，师从李飞飞与 Silvio Savarese。
+- 研究方向：聚焦机器人模仿学习、世界模型与第一视角人类操作数据的规模化迁移。
+- 代表工作：参与发表 EgoScale（arXiv:2602.16710），基于 20,854 小时人类手部第一视角视频与灵巧操作数据探索人类示范向机器人策略的缩放规律。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

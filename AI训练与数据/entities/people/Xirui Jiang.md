@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Xirui Jiang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Xirui) · 登记对象 `digest-publisher-2b6329e8b3e33b213f6a9d82`
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：美国伊利诺伊大学厄巴纳-香槟分校（UIUC）在读学生研究员，与 Huan Zhang、Tong Zhang 研究组长期合作。
+- 研究方向：聚焦视觉智能体（Visual Agents）、游戏交互环境构建与强化学习；2026 年 11 月作为共同第一作者发表《Game2Player》（arXiv:2611.24154v1），提出网页游戏环境与玩家智能体协同开发及进度加权轨迹训练框架，另参与实时游戏控制框架 AutoPILOT。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

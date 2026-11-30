@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 7 | 4 | 3 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 24 | 17 | 12 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 8 | 4 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 27 | 24 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 4 | 2 | 2 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 4 | 2 | 2 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -20,6 +20,11 @@
 | @JayRughani (X) | [X](https://x.com/JayRughani) | [查看档案](companies/%40JayRughani%20%28X%29.md) |
 | @JorgeCondeBio (X) | [X](https://x.com/JorgeCondeBio) | [查看档案](companies/%40JorgeCondeBio%20%28X%29.md) |
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [查看档案](companies/%40OpenAI%20%28X%29.md) |
+| Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [查看档案](companies/Daphne%20Koller.md) |
+| insitro | [Substack](https://deepphenotype.substack.com/) | [查看档案](companies/insitro.md) |
+| insitro | [Official Website](https://www.insitro.com/) | [查看档案](companies/insitro.md) |
+| insitro | [Official Website](https://www.insitro.com/publications-press/) | [查看档案](companies/insitro.md) |
+| Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -31,6 +36,7 @@
 | @ashokaraj\_ (X) | [X](https://x.com/ashokaraj_) | [Orchestra Bio is joining OpenAI (Official Hom…](https://orchestra.bio/) +1 | 1 | 2 | 3 | — | [查看档案](people/%40ashokaraj_%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) | 1 | 1 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Connor W. Coley | [MIT课题组主页](https://coley.mit.edu/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学工程系与电气工程及计算机科学系副教授，开源逆合成路线规划与反应条件预测系统ASKCOS核心开发者。 | [查看档案](people/Connor%20W.%20Coley.md) |
+| Daphne Koller | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Daphne%20Koller.md) |
 | David Baker | [Baker Lab 实验室主页](https://www.bakerlab.org/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 2024年诺贝尔化学奖得主、华盛顿大学蛋白质设计研究所（UW IPD）所长、HHMI研究员，开创Rosetta、RFdiffusion、Pr… | [查看档案](people/David%20Baker.md) |
 | Klavs F. Jensen | [MIT教授主页](https://cheme.mit.edu/profile/klavs-f-jensen/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学工程系Warren K. Lewis教授，微反应工程、连续流化学与模块化自动化药物合成系统权威学者，与Connor Cole… | [查看档案](people/Klavs%20F.%20Jensen.md) |
 | Lee Cronin | [格拉斯哥大学课题组主页](https://www.chem.gla.ac.uk/cronin/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 英国格拉斯哥大学化学系Regius教授，提出「Chemputation」概念与通用化学编程语言χDL，创立自动化化学合成独角兽Chemify… | [查看档案](people/Lee%20Cronin.md) |
@@ -49,13 +55,16 @@
 | Chai Discovery | [公司官网](https://www.chaidiscovery.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融… | [查看档案](companies/Chai%20Discovery.md) |
 | Chemify | [公司官网](https://www.chemify.io/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 英国格拉斯哥自动化化学合成公司，通过χDL化学编程语言驱动工业级Chemifarm无人反应堆，2025-2026年完成超5,000万美元B轮… | [查看档案](companies/Chemify.md) |
 | Cradle | [公司官网](https://www.cradle.bio/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 欧洲生成式AI蛋白质优化SaaS龙头，累计融资超1亿美元（IVP领投7,300万美元B轮），向诺和诺德（Novo Nordisk）、强生（J… | [查看档案](companies/Cradle.md) |
+| Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) | 1 | 1 | 3 | insitro 创始人兼 CEO | [查看档案](companies/Daphne%20Koller.md) |
 | Emerald Cloud Lab | [公司官网](https://www.emeraldcloudlab.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 远程云实验室先驱，开发SLL符号实验室语言接入200+台仪器；因重资产自建实验室高折旧与低满载率于2024年关闭南旧金山实验室，转向为药企输… | [查看档案](companies/Emerald%20Cloud%20Lab.md) |
 | Exact Sciences | [公司官网](https://www.exactsciences.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) | 1 | 1 | 2 | 全球结直肠癌无创早筛龙头（核心产品Cologuard及二代Cologuard Plus，2026年3月被雅培Abbott并购）；BLUE-C… | [查看档案](companies/Exact%20Sciences.md) |
 | Generate Biomedicines | [公司官网](https://generatebiomedicines.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司… | [查看档案](companies/Generate%20Biomedicines.md) |
 | GRAIL | [公司官网](https://grail.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +1 | 2 | 2 | 2 | — | [查看档案](companies/GRAIL.md) |
 | Guardant Health | [公司官网](https://guardanthealth.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +1 | 2 | 2 | 3 | 美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1… | [查看档案](companies/Guardant%20Health.md) |
+| insitro | [Substack](https://deepphenotype.substack.com/)、[Official Website](https://www.insitro.com/)、[Official Website](https://www.insitro.com/publications-press/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) +5 | 1 | 6 | 3 | insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单 | [查看档案](companies/insitro.md) |
 | Lila Sciences | [公司官网](https://www.lila.ai/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | Flagship Pioneering于2025年推出的科学超级智能与自主实验室公司，累计完成2亿美元种子轮及3.5亿美元A轮融资（估值超1… | [查看档案](companies/Lila%20Sciences.md) |
 | Natera | [公司官网](https://www.natera.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +3 | 4 | 4 | 5 | — | [查看档案](companies/Natera.md) |
+| Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [Artificial intelligence in drug discovery — w…](https://www.nature.com/articles/s41573-026-01496-2) | 1 | 1 | 3 | 药学综述同行评审期刊 | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
 | Novo Nordisk | [公司官网](https://www.novonordisk.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 全球GLP-1与多肽药物巨头诺和诺德，与MIT Pentelute实验室及Broad研究所在口服多肽、自动化大分子合成及靶向递送领域开展长期… | [查看档案](companies/Novo%20Nordisk.md) |
 | OpenAI | [Official Website](https://openai.com/) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) +3 | 1 | 4 | 3 | 与波士顿儿童医院及哈佛大学联合开展罕见病研究 | [查看档案](companies/OpenAI.md) |
 | Orchestra Bio | [Official Website](https://orchestra.bio/) | [Orchestra Bio is joining OpenAI (Official Hom…](https://orchestra.bio/) | 1 | 1 | 3 | 药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI | [查看档案](companies/Orchestra%20Bio.md) |

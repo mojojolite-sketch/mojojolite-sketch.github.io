@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official Site（GC AI）：[机构／作者主页](https://gc.ai/) · 登记对象 `digest-publisher-3e789bde7edb82df40b8b1c6` — 聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11 创立，2026-11 披露 ARR 突破 \$40M、服务 2,200+ 家企业客户。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2023 年 11 月由前 Amazon Alexa / Cruise 法务总顾问 Cecilia Ziniti（CEO）与 AI 工程师 Bardia Pourvakil 创立，总部位于美国加州 San Mateo。
+- 主营业务：面向企业内部法务团队的 Legal AI 工作台，以多层 Graph Engineering 并行审约引擎、字符级引文核验节点与 Contract Intelligence 文档库为核心。
+- 关键进展：2025 年 11 月完成 \$60M B 轮融资（投后估值 \$555M，Scale VP 与 Northzone 领投）；2026 年 11 月披露 ARR 突破 \$40M，服务超 2,200 家企业客户。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

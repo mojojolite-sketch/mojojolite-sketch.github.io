@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（WHOOP Inc.）：[机构／作者主页](https://www.whoop.com/) · 登记对象 `digest-publisher-208af606069f130189efa0d5` — 可穿戴设备与 Performance Science / Data Science 研究团队母体
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2012 年，总部位于美国马萨诸塞州波士顿（Kenmore Square），联合创始人兼 CEO 为 Will Ahmed（与 John Capodilupo、Aurelian Nicolae 联合创立）。
+- 核心业务：专注无屏幕可穿戴腕带硬件与订阅制生理数据分析平台，围绕心率变异性（HRV）、睡眠分期、Recovery 恢复度、Strain 负荷及与 Buck 研究所合作的 Healthspan（WHOOP Age）指标提供健康监测。
+- 科研产出：旗下研究团队在 PLOS ONE、J Appl Physiol、Sensors 等期刊发表多篇大样本同行评审研究，验证夜间呼吸率感染预警及疫苗接种生理应激反应（[官网](https://www.whoop.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

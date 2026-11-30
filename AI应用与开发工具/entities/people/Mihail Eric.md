@@ -9,6 +9,13 @@
   - website（Mihail Eric）：[机构／作者主页](https://www.mihaileric.com/) · 登记对象 `digest-publisher-76879b6c9d325361be070b96` — Stanford CS146S 主讲人、Monaco Head of AI、前 Storia AI 联合创始人及 Amazon Alexa AI 科学家，发布 coding agent 与 B2B Agent 架构思考
   - x（Mihail Eric）：[账号主页](https://x.com/mihail_eric) · 登记对象 `digest-publisher-40efc679f7f0992c85821634` — 同步发布 Stanford CS146S 课程更新、AI 编程工具链观察与行业嘉宾交流一线动态
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：Mihail Eric 为人工智能工程师、创业者与斯坦福大学讲师；早年曾任 Amazon Alexa AI 早期科学家参与初代大模型研发，2024 年联合创立 YC S24 孵化项目 Storia AI（开源代码库助手 Sage），现任企业 GTM AI 平台 Monaco Head of AI。
+- 教学与行业影响：创办并主讲斯坦福大学 AI 原生软件工程课程 CS146S《The Modern Software Developer》，联合 Anthropic、Vercel、Factory 等一线嘉宾讲授 Agent Harness、FastMCP 工具契约、Hooks 护栏与分层代码审查。
+- 开源维护：在 GitHub（mihail911/modern-software-dev-assignments）维护 CS146S 官方课程作业模板。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

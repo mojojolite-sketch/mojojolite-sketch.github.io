@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Jinxing Zhou）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Jinxing) · 登记对象 `digest-publisher-98c63327ebad884369167d6c`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构归属与身份：穆罕默德·本·扎耶德人工智能大学（Mohamed bin Zayed University of Artificial Intelligence, MBZUAI）研究员，研究方向聚焦多模态视听感知（Audio-Visual Learning）与具身智能体环境交互。
+- 近期代表性研究工作：作为核心合作者，联合中国农业大学（Ruohao Guo、Jiatong Ye、Chenwei Dong、Guangyao Li、Zhenbo Li）及 UC Berkeley（Dantong Niu）团队发表预印本论文《Audio-Visual Rearrangement》（arXiv:2611.30171v1）。
+- 论文技术细节：工作定义了视听重排（AVR）任务，要求智能体依据说话人空间声源与口语指令检索并递送目标物体；团队在 Habitat 3.0 + HSSD + SoundSpaces 2.0 构建 2,000 条训练与 400 条评测轨迹，基于 Qwen2.5-Omni-7B 接入 32 层 MAS Audio Encoder 与 Motion Adapter，在未见场景取得 17.0% OSR，较带真值场景图的 LLM 规划器提升 5.5 个百分点。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

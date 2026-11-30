@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Charlie O'Neill (arXiv)）：[作者索引](https://arxiv.org/search/?query=Charles+O%27Neill&searchtype=author) · 登记对象 `digest-publisher-d6fb420b6e8e611812b008ee` — Base Labs / Parsed KV Cache 压缩核心预印本。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与创业履历：澳大利亚国立大学（ANU）数学与计算机科学荣誉学士（Tuckwell 学者），获 Monash 奖学金赴牛津大学攻读机器学习博士（师从 Jakob Foerster）后休学创业，联合创立模型后训练公司 Parsed 并任 CTO（2025 年底被 Baseten 收购）。
+- 现任职务：推理云 Baseten 联合研发负责人及旗下开放研究实验室 Base Labs 主理人。
+- 研究方向：专注开源模型后训练经济学、持续学习权重写入遗忘实证（arXiv:2607.11020）及潜空间神经 KV Cache 压缩（arXiv:2606.07878）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

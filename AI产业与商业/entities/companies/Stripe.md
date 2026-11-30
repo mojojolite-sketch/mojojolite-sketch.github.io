@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Stripe）：[机构／作者主页](https://stripe.com/) · 登记对象 `digest-publisher-e559114825bc6226b0e526b3` — 官方新闻室承载与 Meta Muse 的集成披露。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Stripe, Inc. 由 Patrick Collison 与 John Collison 于 2010 年创立，实行美国南旧金山与爱尔兰都柏林双总部运营，为全球核心互联网支付与金融基础设施提供商。
+- 核心业务产品：提供在线收单、订阅计费、风控反欺诈与一键支付钱包 Link 等开发者优先金融接口，服务全球数百万商户。
+- B2A 代理商业布局：2026 年推进 AI 代理自主支付基础设施建设，官方披露 Stripe Link 与 Meta Muse 集成，使个人 AI 代理可在超 100 万家支持 Link 的商户完成即时结账。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

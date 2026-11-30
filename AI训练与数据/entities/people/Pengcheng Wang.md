@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Pengcheng Wang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Pengcheng) · 登记对象 `digest-publisher-0b108026deba0d025970e51d`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 所属机构：美国伊利诺伊大学厄巴纳-香槟分校（UIUC）研究人员/学生，隶属 Huan Zhang 与 Tong Zhang 课题组相关研究团队。
+- 研究方向：多模态视觉智能体脚手架（Agent Harness）、实时时序控制与交互式游戏环境评测。
+- 代表成果：作为并列第一作者发表《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》（arXiv:2611.28202v2），提出 AFK-Bench 双时钟基准及事件唤醒式沙盒闭环 Python 控制器调度机制。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

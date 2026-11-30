@@ -8,6 +8,13 @@
   - GitHub（Ropedia）：[账号主页](https://github.com/Ropedia) · 登记对象 `digest-publisher-dda14b943cb48690ae23f555` — 托管 Ropedia-Xperience-2 开源配准代码。
   - Hugging Face（Ropedia）：[账号主页](https://huggingface.co/ropedia-ai) · 登记对象 `digest-publisher-843cff20e48c3d3853f2c329` — 托管 Xperience 2 数据集。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2025 年下半年，总部位于新加坡（并在加州山景城设有办公室），由 CEO Zhaoxi Chen、CTO Fangzhou Hong 与首席科学家 Ziwei Liu 联合创立。
+- 核心业务：具身智能与物理 AI 多模态数据基础设施公司，依托头戴式采集系统（HOMIE）与空间扫描设备（KOSMO）捕获人类交互轨迹并构建可复位 Real-to-Sim 仿真场景。
+- 开源进展：2026 年 11 月发布 Ropedia Xperience 2（arXiv:2611.17060），在 GitHub 开源 Apache-2.0 配准工具 xperience-register，并在 Hugging Face 释出首期 126 个场景（约 1.07 TB，CC BY-NC 4.0 非商用协议）（[GitHub](https://github.com/Ropedia)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

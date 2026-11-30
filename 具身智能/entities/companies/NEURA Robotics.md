@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（NEURA Robotics）：[机构／作者主页](https://neura-robotics.com/) · 登记对象 `digest-publisher-acaca78c5bb27630a147d4a1` — 总部位于德国 Metzingen，创始人兼 CEO David Reger。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：2019 年创立于德国斯图加特南部的梅青根（Metzingen，前身为 Han's Robot Germany GmbH），由创始人兼 CEO David Reger 创办，前博世汽车电子执行副总裁 Jens-Knut Fabrowsky 于 2023 年底出任 COO/CTO。
+- 产品矩阵与产学研布局：聚焦认知机器人与具身物理 AI 平台 Neuraverse，硬件涵盖工业协作臂 MAiRA/LARA、家用服务机器人 MiPA 及人形机器人 4NE1（2026 年推出 Gen 4，减重至 80 kg、织物包覆外壳），软件侧研发多模态物理基础模型 Neuron AI（PLA 架构）；2026 年 10 月联合慕尼黑工业大学（TUM）在慕尼黑机场落地逾 2,300 平米真机训练场 TUM RoboGym。
+- 融资与商业进展：官方披露已完成总额上限达 \$1.4B（up to \$1.4B，含里程碑分期条件）的 C 轮融资（媒体另传估值约 \$7B，待公开名册核实），战略投资与合作方涵盖 NVIDIA、Qualcomm、Bosch、Amazon、Schaeffler 与 Tether，官网披露确认订单额超 \$1B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

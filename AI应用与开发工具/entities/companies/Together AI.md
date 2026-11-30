@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Together AI）：[机构／作者主页](https://www.together.ai/) · 登记对象 `digest-publisher-e512e355fe7a020bceb61811` — 头部开源大模型推理与训练云平台，2024年12月全资收购 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照克隆（Instant VM Forking）原生内嵌至推理云。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Together AI 创立于 2022 年，由 Vipul Ved Prakash（CEO）、Ce Zhang、Tri Dao、Chris Ré 与 Percy Liang 联合创办，总部位于美国旧金山。
+- 核心业务定位：主打面向开源大模型的分布式训练与高性能推理云平台，提供低延迟模型托管与定制微调基础设施。
+- 沙盒生态布局：2024 年 12 月全资收购欧洲云端开发沙盒先驱 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照克隆（Instant VM Forking）原生内嵌至 Together Code Interpreter 推理云。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》

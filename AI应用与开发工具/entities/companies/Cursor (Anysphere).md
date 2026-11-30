@@ -9,6 +9,14 @@
   - Official Site（Cursor (Anysphere)）：[机构／作者主页](https://www.cursor.com/) · 登记对象 `digest-publisher-abf0e5309a4f0e36db690de1` — 头部 AI 原生代码编辑器与云端后台 Agent 平台（Background Agents 基于独立远程虚拟机沙盒并行执行分支任务），2026年Q3被 SpaceX / xAI 以 600 亿美元全股票收购。
   - Official Site（Cursor (Anysphere)）：[机构／作者主页](https://cursor.com/) · 登记对象 `digest-publisher-bbba856f6f33851163b0e4b3` — Cursor 官网主入口
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：母公司 Anysphere 于 2022 年由 MIT 校友 Michael Truell（CEO）、Sualeh Asif、Aman Sanger 与 Arvid Lunnemark 创立，总部位于美国旧金山。
+- 主营业务：AI 原生代码编辑器与云端并发编程代理平台，通过 Background Agents 为异步分支任务拉起独立一次性云端虚拟机沙盒并自动提交 PR，GitHub 托管 `pstack` 工具链。
+- 关键进展：2026 年 Q3 由 SpaceX / xAI 以 \$600 亿全股票完成收购，深度融入 Grok Bot 与云端并行研发工作流。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》

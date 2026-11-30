@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Sergey Levine）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Levine%2C+Sergey) · 登记对象 `digest-publisher-cfc6f0de62a38e7255f1c21a`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与研究履历：加州大学伯克利分校（UC Berkeley）电子工程与计算机科学系（EECS）及 BAIR 实验室教授，Robot Learning 领域核心领军学者；本、硕、博均毕业于斯坦福大学计算机科学系，并曾长期兼任 Google Research / Google Brain 机器人研究科学家。
+- 产业创业身份：2024 年联合 Chelsea Finn、Karol Hausman 等共同创立具身智能基础模型公司 Physical Intelligence（Pi），推动通用物理智能基础软件化落地。
+- 核心研究与代表作：长期主导深度强化学习、离线 RL、最优控制与跨本体机器人基础模型研究，直接推动构建 Open X-Embodiment 数据生态及 Physical Intelligence 的 π0 / π0.5（arXiv:2504.16054，开源仓库 Physical-Intelligence/openpi）等视觉-语言-动作（VLA）旗舰模型。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

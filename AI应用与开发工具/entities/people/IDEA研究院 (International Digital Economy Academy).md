@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（IDEA研究院 (International Digital Economy Academy)）：[作者索引](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) · 登记对象 `digest-publisher-9c4df73dcfa89e26ec90a857` — 粤港澳大湾区数字经济研究院（IDEA），由沈向洋任创院理事长、郑立中任院长兼首席科学家。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况：粤港澳大湾区数字经济研究院（IDEA 研究院）于 2020 年在深圳河套深港科技创新合作区正式成立，由美国国家工程院外籍院士、前微软全球执行副总裁沈向洋任创院理事长，信息论学者、前 MIT 教授郑立中任院长兼首席科学家。
+- 研究布局与生态：定位「学研产投」一体化新型研发机构，下设基础软件中心（由张宏波领衔研发 MoonBit 编程语言）、低空经济研究中心、AI 安全硬件及 AI 制药等方向。
+- 近期成果动态：2026 年 11 月第六届 IDEA 大会集中展示 MoonBit 1.0 生态、SWE-AGI（arXiv:2602.09447）Agent 编程基准、视启未来 EgoTwin 及低空经济白皮书等进展。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》

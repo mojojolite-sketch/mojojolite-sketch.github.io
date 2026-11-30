@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official Website（商汤科技 (SenseTime)）：[机构／作者主页](https://www.sensetime.com/) · 登记对象 `digest-publisher-11cdc7eb0ecac365c2aa0c30` — 大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2014 年 10 月由香港中文大学汤晓鸥教授与徐立（现任董事长兼 CEO）等学者创立，总部位于香港科学园，港交所主板上市（0020.HK）。
+- 主营业务：计算机视觉与多模态大模型软件企业，围绕「日日新」（SenseNova）大模型体系布局生成式 AI、智能汽车与具身智能生态。
+- 关键进展：2025 年分拆设立具身智能子公司大晓机器人（ACE Robotics）；2026 年 10 月开源具身模型 SenseNova-RoboRSI 并发布针对 GPT-6-Astra 的富接触真机实测评估。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

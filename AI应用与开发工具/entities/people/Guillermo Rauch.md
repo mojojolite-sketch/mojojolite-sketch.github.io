@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人主页（Guillermo Rauch）：[机构／作者主页](https://rauchg.com/) · 登记对象 `digest-publisher-0b609d75f35df363ce19d771` — • Vercel创始人兼CEO，阿根廷籍工程师。 • 创办Next.js、Socket.io与Mongoose。 • 主张自驱动基础设施与后AGI信任护城河。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与开源履历：Guillermo Rauch 为阿根廷籍软件工程师、前端云基础设施公司 Vercel 创始人兼 CEO；早年曾开发广泛应用的实时通信库 Socket.io 与 MongoDB 对象建模库 Mongoose。
+- 创业与产品演进：2015 年在旧金山创立云计算公司 ZEIT（2020 年 4 月更名为 Vercel），并联合创建主流 React 全栈框架 Next.js。
+- 近期技术主张：2026 年在 AI Agent 浪潮中推动 Vercel 转型「自驱动基础设施（Self-Driving Cloud）」与 Fluid Compute/Sandbox 体系，提出后 AGI 时代技术壁垒向信任与资本资源分配迁移的观点。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

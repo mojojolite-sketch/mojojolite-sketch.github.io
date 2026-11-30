@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Kelin Yu (arXiv)）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+K) · 登记对象 `digest-publisher-744584465fee42cb3e2b10be` — Kelin Yu arXiv 论文索引。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与学历：Kelin Yu（於柯霖）为马里兰大学帕克分校（UMD）计算机科学系博士生（2024 年 8 月入学，隶属 Multisensory Machine Intelligence Lab，导师高若寒）；此前于佐治亚理工学院（Georgia Tech）获电子工程与数学双学士及计算机科学硕士（师从 Danfei Xu、Ye Zhao 与 Yunhai Han）。
+- 产业实习与荣誉：曾任或将任 Amazon Robotics AI 及 Amazon Industrial Robotics 研究实习生，获 UMD Dean's Fellowship 与 Qualcomm Innovation Fellowship 决选荣誉。
+- 研究方向与代表作：主攻视触觉灵巧操作与真机残差强化学习，主导一作成果包括 MimicTouch（CoRL 2024）及 OmniTacTune（arXiv:2607.03723，CoRL/RSS 2026 获奖工作）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

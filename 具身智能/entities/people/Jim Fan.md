@@ -11,9 +11,9 @@
 <!-- curated-profile:begin -->
 ## 0. 组织层级定位与关联入口
 
-- **所属板块**：[NVIDIA](../companies/NVIDIA.md) → Research · 具身基础模型；[NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) 联合负责人（Director & Distinguished Scientist，2025–2026）。
-- **科研搭档与代表项目**：与 [Yuke Zhu (朱玉可)](./Yuke%20Zhu.md) 共同主持 GEAR Lab，主导 Project GR00T（GR00T N1 / 1.7 / GR00T 2 WAM）、SONIC 全身控制与 RoboTTT；主攻通用人形/跨本体基础模型与人类视频预训练，不负责商业端侧芯片 P&L（由 [Deepu Talla](./Deepu%20Talla.md) 统筹）。
-- **关联跟踪入口**：X `@DrJimFan`（`probation`）、arXiv `Linxi Fan`（`probation`）、个人主页 [jimfan.me](https://jimfan.me) 与 [NVIDIA Research Profile](https://research.nvidia.com/person/linxi-jim-fan)。
+- 所属板块：[NVIDIA](../companies/NVIDIA.md) → Research · 具身基础模型；[NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) 联合负责人（Director & Distinguished Scientist，2025–2026）。
+- 科研搭档与代表项目：与 [Yuke Zhu (朱玉可)](./Yuke%20Zhu.md) 共同主持 GEAR Lab，主导 Project GR00T（GR00T N1 / 1.7 / GR00T 2 WAM）、SONIC 全身控制与 RoboTTT；主攻通用人形/跨本体基础模型与人类视频预训练，不负责商业端侧芯片 P&L（由 [Deepu Talla](./Deepu%20Talla.md) 统筹）。
+- 关联跟踪入口：X `@DrJimFan`（`probation`）、arXiv `Linxi Fan`（`probation`）、个人主页 [jimfan.me](https://jimfan.me) 与 [NVIDIA Research Profile](https://research.nvidia.com/person/linxi-jim-fan)。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

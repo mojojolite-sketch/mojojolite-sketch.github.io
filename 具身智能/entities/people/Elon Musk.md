@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Elon Musk）：[账号主页](https://x.com/elonmusk) · 登记对象 `digest-publisher-68fb56627384188aa08eb5b2` — SpaceX、Tesla、xAI 创始人及 CEO；2026-11-22 公开披露 Tesla FSD v15 Reality View 条件均值流 1B 扩散模型与 1/2 TRIP 引擎算力参数。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：SpaceX、Tesla 与 xAI 创始人兼 CEO，同时创立并主导 Neuralink 与 The Boring Company，横跨电动车、商业航天、储能、具身机器人与前沿大模型领域。
+- 关键动向：在 Tesla 推动 FSD 端到端视觉世界模型与 Optimus 人形机器人协同训练，2026 年 11 月披露 FSD v15.0.1 车端 Reality View 1B 扩散世界模型与共享视觉编码器（UVE）架构；在 SpaceX/xAI 推动算力集群扩展与并购整合 Cursor。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

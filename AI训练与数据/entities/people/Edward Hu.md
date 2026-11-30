@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Edward Hu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Hu%2C+Edward) · 登记对象 `digest-publisher-f764474980ca1155bc396432`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与科研履历：蒙特利尔大学/Mila 计算机科学博士（师从 Yoshua Bengio，2026 年完成博士答辩）；此前在微软研究院担任研究员期间以第一作者提出参数高效微调方法 LoRA（ICLR 2022），并共同提出跨尺度超参迁移方法 μP 与 μTransfer；后在 OpenAI 担任研究科学家参与 o1 推理系统研发。
+- 现任职务：2026 年 9 月起出任 AI 专家数据与评测公司 Mercor 的 AI 建模负责人（Head of AI Modeling）。
+- 近期产出：共同署名 Mercor 长程真实工程评测基准 OWE-Bench（arXiv:2611.30017v1），量化前沿模型在 4–18 小时专家级任务中的部署落差。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

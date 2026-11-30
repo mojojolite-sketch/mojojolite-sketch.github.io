@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Govind Velamoor）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) · 登记对象 `digest-publisher-fab45010f8686503709018fd` — AfterQuery-Research联合开源UMI-Live论文共一作者
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：美国耶鲁大学（Yale University）数学与计算机科学本科在读研究者，曾参与 MIT PRIMES 等科研项目并活跃于 Yale 校内科研团队。
+- 研究方向：聚焦机器人学习与低成本硬件数据采集基础设施；2026 年 10 月作为共同第一作者与 CMU、宾大、哈佛及 AfterQuery Research 团队联合发布全栈开源双臂手持数采系统 UMI-Live（arXiv:2610.39385），集成端侧 LiDAR-惯性 SLAM 与异步 VLA 微调管线。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

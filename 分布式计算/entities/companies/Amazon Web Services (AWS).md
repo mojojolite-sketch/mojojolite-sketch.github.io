@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 企业官网（Amazon Web Services (AWS)）：[机构／作者主页](https://aws.amazon.com/) · 登记对象 `digest-publisher-7c2e05eaeb44aeecdc2277c0` — Amazon 旗下云计算与 AI 算力部门；2026Q3 单季净销售额 459.84 亿美元（+39.3% YoY），营业利润 177.73 亿美元（利润率 38.65%），在手 RPO 达 5,780 亿美元
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 组织定位与管理层：Amazon（NASDAQ: AMZN）旗下云计算与 AI 算力核心业务板块，2006 年正式推出，总部位于华盛顿州西雅图；现任 CEO 为 Matt Garman（2024 年 6 月履新）。
+- 财务规模与增长指标：据 Amazon 2026 年 Q3 Form 10-Q 披露，AWS 单季净销售额达 \$45.984B（同比增长 39.3%），营业利润 \$17.773B（营业利润率 38.65%），在手剩余履约义务（RPO）达 \$578B。
+- AI 算力基建与生态绑定：正以约每 14 秒新增 1 颗 GPU 的速度扩张地面数据中心算力，推进自研 AI 芯片 Trainium 与 NVIDIA 异构算力并行部署；核心生态客户包括 Anthropic（至少 \$110B 算力承诺）与 Cognition 等，并持续在电力并网与区域合规约束下布局地面超算园区。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

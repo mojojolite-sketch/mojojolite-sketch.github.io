@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Victor Barres）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Barres%2C+Victor) · 登记对象 `digest-publisher-f5901ec3a27573e0edd096b5`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与职业履历：美国南加州大学（USC）计算认知神经科学博士；曾任 Elemental Cognition 资深研究员（探索 LLM 与符号推理融合）及 Uniphore 首席 NLP 科学家，现于对话式 AI 公司 Sierra 担任研究科学家（参与 τ²-bench 等代理基准研发）。
+- 研究方向与产出：专注对话系统、多步智能体评测与推理验证，在 Mercor 发布的长期真实工程基准 OWE-Bench（arXiv:2611.30017v1）中担任共同作者并提供研究指导。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

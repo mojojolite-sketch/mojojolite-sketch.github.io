@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Hugging Face（Jonas Mueller (Hugging Face)）：[账号主页](https://huggingface.co/jonasmueller) · 登记对象 `digest-publisher-ff97588d970a4ecadf5040bf` — Handshake AI 前沿评测负责人，AutoML 与数据策展研究者。
 
+<!-- curated-profile:begin -->
+## 0. 人物与机构关联画像
+
+- 学术与履历：MIT CSAIL 博士，曾任 AWS 高级科学家及开源 AutoML 框架 AutoGluon 核心创始人，后联合创立数据质量初创公司 Cleanlab 并任首席科学家。
+- 现任角色：随着 Handshake 收购 Cleanlab，加入 Handshake AI 任 AI 研究总监兼前沿评测负责人。
+- 研究方向：聚焦以数据为中心的 AI、标签纠错与前沿专业领域评测；2026 年合著生命科学湿实验多模态基准 VIALS（arXiv:2608.21357）及金融分析基准 ATLAS-Finance。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

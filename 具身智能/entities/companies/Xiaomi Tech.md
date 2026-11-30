@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Xiaomi Tech）：[账号主页](https://x.com/XiaomiTech_) · 登记对象 `digest-publisher-f9850c1a65d463047d3c033c` — • 小米技术@XiaomiTech\_官方账号，非集团主页。 • 文章称人形机器人在汽车工厂连做8小时。 • 用于跟踪小米机器人试点，不代表集团全部业务。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 账号与组织界定：本条目对应小米技术官方 X 账号（@XiaomiTech\_），代表小米集团旗下机器人研发与技术试点对外发布窗口（非小米集团整体消费电子/汽车业务主页），其机器人业务部由向迪昀担任总经理，联合 Xiaomi Robotics Team 推进具身模型与产线落地。
+- 开源模型与算法底座：已发布并开源两代具身视觉-语言-动作模型——Xiaomi-Robotics-0（arXiv:2602.12684，在消费级 RTX 4090 上实测推理延迟达 80 毫秒）与 Xiaomi-Robotics-1（arXiv:2607.15330，基于超 10 万小时 UMI 人类示教预训练及 7,200 小时移动双臂真机数据，在 RoboCasa365 取得 57.4% 成功率、RoboDojo 达 20.07 分）。
+- 产线落地进展：2026 年 11 月披露全尺寸人形机器人在小米汽车工厂中控台侧盖板分拣工站（Center Console Side Cover）完成连续 8 小时整班作业，并在青年公寓开展多房间长程任务试点。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

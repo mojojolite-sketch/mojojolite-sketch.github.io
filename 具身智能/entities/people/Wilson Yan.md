@@ -8,6 +8,13 @@
   - Personal Website（Wilson Yan (wilsonyan.com)）：[机构／作者主页](https://wilsonyan.com/) · 登记对象 `digest-publisher-aa3d0c21a88b8e6f2d6c4f82` — Wilson Yan 个人主页与论文汇总
   - X（Wilson Yan）：[账号主页](https://x.com/wilson1yan) · 登记对象 `digest-publisher-1defe0812e1b802346878763` — Embo CTO、VideoGPT 与百万上下文 LWM 作者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与履历：加州大学伯克利分校（UC Berkeley）计算机博士，师从 Pieter Abbeel；曾在 Meta 及 Google DeepMind 担任资深研究科学家，专注大规模视频生成与世界模型。
+- 创业动向：2026 年 11 月与前 DeepMind 研究科学家 Danijar Hafner（CEO）在旧金山联合创立具身智能公司 Embo 并任 CTO，走出隐身期即获 a16z 领投、NVIDIA 跟投的 \$1.1 亿种子轮融资。
+- 代表论文：一作发表 VideoGPT（arXiv:2104.10157）与百万上下文 Large World Model（LWM，arXiv:2402.08268），并与 Hafner 共同一作发表 Dreamer 4（arXiv:2509.24527）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Yevgen Chebotar）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Chebotar%2C+Yevgen) · 登记对象 `digest-publisher-232bee873fb62da3c9f335a9`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：Yevgen Chebotar 博士毕业于南加州大学（USC），现任 NVIDIA GEAR / NVIDIA Research 研究科学家；此前长期任职于 Google / Google DeepMind 机器人团队（并曾短暂任职于 Figure AI），曾参与 RT-2 与 Open X-Embodiment（OXE）跨本体数据集等核心项目。
+- 研究方向：专注于机器人强化学习、大规模视觉语言动作（VLA）模型、长程操作与测试时自适应策略。
+- 近期成果：2026 年联合 NVIDIA GEAR Lab、斯坦福与 UT Austin 团队发表 RoboTTT（arXiv:2607.15275，入选 CoRL 2026 最佳论文决选），通过测试时训练快权重将策略上下文扩展至 8,000 步。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

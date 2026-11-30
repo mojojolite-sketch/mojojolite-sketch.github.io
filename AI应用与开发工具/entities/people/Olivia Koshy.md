@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人主页（Olivia Koshy）：[机构／作者主页](https://oliviakoshy.com/) · 登记对象 `digest-publisher-9523086a67993d7f461327b4` — • Hex产品主管，主导Hex AI与核心分析产品。 • 毕业于UC Berkeley，曾创办ML@Berkeley。 • 主笔Hex 4.0发布稿，负责MCP与执行引擎。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与核心工作：人工智能数据分析平台 Hex（hex.tech）产品主管（Head of Product），全面主导 Hex AI 与核心交互式分析产品线的演进，并在公司于 2026 年 10 月完成 \$100M D 轮融资（估值 \$1.2B）之际主笔发布旗舰重构版本《Introducing Hex 4.0》。
+- 教育与早期经历：毕业于加州大学伯克利分校（UC Berkeley），在校期间曾联合创办校内知名机器学习社团与咨询组织 ML@Berkeley，长期活跃于数据科学工具与开发生态建设。
+- 产品架构贡献：在 Hex 4.0 重构中主导废除传统 AI 外挂对话模式、解散孤立 AI 专职团队，推动产品向「全代码底座（Everything-as-Code）+ 原生 MCP（Model Context Protocol）协议集成 + 可信依赖血缘审查图」全面迁移，以解决企业级 AI 数据分析中的语义散乱（Data Sprawl）与指标口径漂移问题。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

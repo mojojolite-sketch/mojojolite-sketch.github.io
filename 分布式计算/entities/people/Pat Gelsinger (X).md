@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Pat Gelsinger (X)）：[账号主页](https://x.com/PGelsinger) · 登记对象 `digest-publisher-7ce4c133e86fd6390fa5b204` — 现任 Playground Global 普通合伙人，前 Intel CEO（2021–2024）与前 VMware CEO。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务：Pat Gelsinger，深科技风投机构 Playground Global 普通合伙人（2025 年 3 月加入，重点关注下一代计算、能源与半导体），并兼任光子光刻初创公司 xLight 执行董事长。
+- 高管履历：硅谷资深芯片与系统架构师，早年主导 Intel i486 微处理器架构设计并任 Intel 首任 CTO（2000–2005）；2012 至 2021 年任 VMware CEO；2021 年 2 月至 2024 年 12 月重返 Intel 担任 CEO。近期在 The a16z Show EP1223 系统剖析晶圆封装周期、电网增速约束与 CPO 光互连拐点（[X 主页](https://x.com/PGelsinger)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

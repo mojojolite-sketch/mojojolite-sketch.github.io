@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Investor Relations（Vertiv Holdings (NYSE: VRT)）：[机构／作者主页](https://investors.vertiv.com/) · 登记对象 `digest-publisher-093028509695a57969a97182`
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 历史沿革与资本定位：总部位于美国俄亥俄州 Westerville，前身为 1965 年创立的 Liebert 及艾默生网络能源（Emerson Network Power）；2016 年由 Platinum Equity 逾 \$4B 收购并更名为 Vertiv，2020 年通过 SPAC 登陆纽交所（NYSE: VRT）。
+- 主营业务与业绩爆发：全球数据中心关键供电、热管理与高密液冷基础设施龙头，与 Modine（MOD）、nVent（NVT）及 Ecolab/CoolIT 构成行业核心梯队；2026 年 Q3 合并营收同比大增 +61% 至 \$4.30B，有机订单同比增长 +100%，订单覆盖 2027 全年交付。
+- 液冷全栈并购策略：针对 Blackwell/Rubin 级单柜功率跃升带来的微通道堵塞与流体运维痛点，Vertiv 继收购 CDU 厂商 CoolTera 与北美流体冲洗服务商 PurgeRite 后，于 2026 年 9–10 月完成收购英国 King Environmental Services（KES），将「CDU 硬件+管网化学冲洗+调试运维」一体方案扩张至欧洲 EMEA 市场。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

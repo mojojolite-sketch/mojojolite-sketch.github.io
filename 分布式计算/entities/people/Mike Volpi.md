@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Mike Volpi）：[账号主页](https://x.com/mavolpi) · 登记对象 `digest-publisher-18085a0aba487cb08a7b64c4` — Simplecast Show Notes 显式列明的本期唯一受访嘉宾。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务：Mike Volpi（Michelangelo Volpi），早期风投基金 Hanabi Capital 联合创始人，专注 AI 与软件基础设施投资，并留任 Index Ventures 管理遗留投资组合。
+- 职业履历：1994 年加入思科（Cisco Systems），历任路由业务总经理及首席战略官（CSO），主导思科逾 70 宗并购；2009 年联合创立 Index Ventures 美国旧金山办公室并主导了 Scale AI、Confluent、Cockroach Labs、Cohere、ClickHouse 等基础软件投资。近期受邀 The a16z Show EP1256 解析 AI 基建周期与信贷重定价（[X 主页](https://x.com/mavolpi)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Rui Yang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Rui) · 登记对象 `digest-publisher-c3ca7888d3d4125c3f24e7a5`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与履历：Rui Yang，美国伊利诺伊大学厄巴纳-香槟分校（UIUC）计算机科学博士候选人，师从 Tong Zhang 与 Huan Zhang 教授。
+- 研究聚焦：交互式智能体、多模态机器学习与强化学习。
+- 库内代表成果：担任项目负责人联合 UCSB 等提出 Game2Player（arXiv:2611.24154，构建 568 个协同开发网页游戏环境及进度加权 SFT 训练 4B/9B 视觉策略），并作为并列第一作者发表 AutoPILOT（arXiv:2611.28202v2），提出实时视觉代理三模时序委派脚手架与 AFK-Bench 基准。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

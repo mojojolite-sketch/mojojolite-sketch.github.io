@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 公司官网（Sarepta Therapeutics）：[机构／作者主页](https://www.sarepta.com/) · 登记对象 `digest-publisher-3fa89f00a26b6ebf6d7be9cc` — 美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在Nature Communications（2021）发表PMO全自动快流合成平台。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：前身创立于 1980 年，2012 年更名为 Sarepta Therapeutics，总部位于美国马萨诸塞州剑桥，纳斯达克上市（NASDAQ: SRPT），2017 年起由 Doug Ingram 任总裁兼 CEO。
+- 主营业务：专注罕见神经肌肉疾病精准基因治疗与反义寡核苷酸（PMO）药物的商业化生物制药龙头，代表产品覆盖杜氏肌营养不良症（DMD）药物 Eteplirsen（Exondys 51）与基因疗法 Elevidys。
+- 产业协同：曾联合 MIT Bradley Pentelute 实验室及李承喜在 Nature Communications（2021）发表全自动 PMO 快流合成平台研究。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

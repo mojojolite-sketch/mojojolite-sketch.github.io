@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（King Environmental Services (KES)）：[机构／作者主页](https://www.kingenvironmental.co.uk/) · 登记对象 `digest-publisher-13a7059d78b90655f86dc6b7`
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 业务定位与区域布局：英国专业流体管理、水处理及高密度液冷基础设施调试验收服务商（King Environmental Services Ltd.），总部位于英国并在爱尔兰都柏林与德国法兰克福附近设有欧洲核心运营枢纽，长期服务 EMEA 区域数据中心与关键暖通流体系统。
+- 核心技术服务能力：专精液冷管网投运前的化学冲洗（Flushing）、过滤除杂与水质闭环处理，以及热负荷测试（Thermal Load Testing）与关键供电电气负载测试，用以防范高密 GPU 冷板微通道（数十至数百微米）在投运初期因焊渣颗粒、腐蚀或微生物膜引发堵塞烧毁。
+- 并购整合归属：2026 年 9 月获美股数据中心基础设施龙头 Vertiv Holdings（NYSE: VRT）宣布收购、并于 2026 年 10 月正式完成交割（交易对价未披露），与 Vertiv 先前在北美收购的 PurgeRite 共同组成覆盖欧美的一体化液冷硬件+流体运维服务体系。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

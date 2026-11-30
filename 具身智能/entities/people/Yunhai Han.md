@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Yunhai Han）：[机构／作者主页](https://y8han.github.io/) · 登记对象 `digest-publisher-ee6367e644431c43f335c2be` — Georgia Tech STAR Lab 博士生、NVIDIA Seattle Robotics Lab 研究实习生，Kelin Yu 硕士阶段科研导师。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与科研经历：燕山大学机械学士，加州大学圣地亚哥分校（UCSD）机械工程硕士，现为美国佐治亚理工学院（Georgia Tech）STAR Lab 机器人学博士生（导师 Harish Ravichandar，2026 年 4 月通过博士开题）；2026 年 5 月起任 NVIDIA 西雅图机器人实验室研究实习生。
+- 研究与合作产出：专注接触富集操作与真机强化学习，担任 Kelin Yu 硕士阶段科研导师并合作发表 OmniTacTune（arXiv:2607），探讨人机接触动力学差异下的真机在线残差强化学习路径。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

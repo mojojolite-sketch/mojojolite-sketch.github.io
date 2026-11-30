@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Pieter Abbeel）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Abbeel%2C+Pieter) · 登记对象 `digest-publisher-98efb7a56c5dad073e9a7da9` — UC Berkeley EECS 教授（BAIR 联合主任）、Covariant 联合创始人、Amazon FAR 核心领军研究者；深度强化学习与机器人控制奠基人之一，CoRL 联合发起人。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与履历：Pieter Abbeel，加州大学伯克利分校（UC Berkeley）EECS 教授兼伯克利人工智能实验室（BAIR）联合主任、机器人软件公司 Covariant 联合创始人、Amazon FAR 核心领军研究者及 CoRL 联合发起人。
+- 研究聚焦：深度强化学习、模仿学习与机器人控制领域奠基人之一；库内收录其联合 Amazon FAR 与 UC Berkeley 等发表的 CoRL 2026 Oral 论文 FPO++（arXiv:2602.02481），以流匹配 ELBO 代理实现免似然在线 RL，显著提升人形全身追踪与灵巧操作策略稳定性。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

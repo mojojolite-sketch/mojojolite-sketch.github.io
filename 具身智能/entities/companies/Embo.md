@@ -9,6 +9,13 @@
   - X（Embo (@EmboAI)）：[账号主页](https://x.com/EmboAI) · 登记对象 `digest-publisher-a738ba8bc9c347903cb802ed` — Embo 官方 X 账号（2025-06-30 注册，Location: San Francisco, CA）
   - YouTube（Embo (YouTube)）：[账号主页](https://youtube.com/@Embo_AI) · 登记对象 `digest-publisher-3e9ed208706b4af4e8c5bf8c` — Embo 官方 YouTube 频道
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Embo 总部位于美国旧金山（官方 X 账号 @EmboAI 注册于 2025 年 6 月），由前 Google DeepMind 首席研究科学家 Danijar Hafner（CEO，Dreamer 系列一作）与前 Meta/DeepMind 资深研究员 Wilson Yan（CTO，VideoGPT 一作、LWM 共一）联合创立。
+- 融资动态：2026 年 11 月结束隐身期并宣布完成 \$110M 种子轮融资，由 a16z 领投，Khosla Ventures、DST Global 与 NVentures（NVIDIA）参投。
+- 技术路线：主张跳过纯遥操模仿学习局限，以互联网视频预训练、自有人形集群接地与世界模型想象强化学习构建通用具身大脑。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

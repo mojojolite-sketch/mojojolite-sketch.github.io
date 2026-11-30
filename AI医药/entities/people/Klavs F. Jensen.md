@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - MIT教授主页（Klavs F. Jensen）：[机构／作者主页](https://cheme.mit.edu/profile/klavs-f-jensen/) · 登记对象 `digest-publisher-57871aee0f4785001fedfc97` — 麻省理工学院化学工程系Warren K. Lewis教授，微反应工程、连续流化学与模块化自动化药物合成系统权威学者，与Connor Coley等共同推进AI逆合成规划与流化学硬件闭环。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与荣誉：Klavs F. Jensen，麻省理工学院（MIT）化学工程系 Warren K. Lewis 教授兼材料科学与工程系教授（2007–2015 年曾任 MIT 化工系主任），美国国家科学院（NAS）及工程院（NAE）两院院士，现任 MIT 制药发现与合成机器学习联盟联合主任。
+- 研究聚焦：微反应工程、连续流化学与模块化自动化药物合成系统权威先驱，曾获首届 IUPAC-ThalesNano 流化学奖，长期与 Connor W. Coley 等共同推进 AI 逆合成规划与流化学硬件自动化合成闭环（[MIT 主页](https://cheme.mit.edu/profile/klavs-f-jensen/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

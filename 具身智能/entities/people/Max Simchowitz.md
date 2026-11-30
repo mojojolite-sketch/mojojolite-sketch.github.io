@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Max Simchowitz）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) · 登记对象 `digest-publisher-40a97c4f933a9a84637fff96` — 卡内基梅隆大学助理教授，控制理论与决策学习共同导师。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术职务与研究方向：美国卡内基梅隆大学（Carnegie Mellon University, CMU）助理教授（机器学习与机器人学方向），长期担任控制理论与决策学习领域共同导师，研究涵盖统计学习理论、系统辨识、鲁棒控制及生成式机器人策略的理论与实证评估。
+- 近期合作研究成果：与斯坦福大学 REALab（Zhanyi Sun、Shuran Song 团队）合作发表论文《arXiv:2611.01565》（项目页 zhanyisun.github.io/robot-policy-learning-dynamics/），系统揭示扩散策略（Diffusion Policies）与 VLA 模型在监督预训练阶段验证损失下降但微调泛化表现滞后的机理。
+- 核心方法贡献：提出基于动作误差分布与闭环 pass@k（coverage–reliability tradeoff）的预训练评估新指标，并结合 JointAug 联合生成增强与 OGPO/DICE-RL 后训练在真机 Push-T 任务上显著提升微调成功率。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

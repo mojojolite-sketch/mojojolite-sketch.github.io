@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 公司官网（Cradle）：[机构／作者主页](https://www.cradle.bio/) · 登记对象 `digest-publisher-23a3c07d02ca46461693deb7` — 欧洲生成式AI蛋白质优化SaaS龙头，累计融资超1亿美元（IVP领投7,300万美元B轮），向诺和诺德（Novo Nordisk）、强生（J&J）等药企输出多属性蛋白质工程软件。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2021 年由 Stef van Grieken（CEO）、Elise de Reus、Jelle Prins、Eli Bixby 与 Harmen van Rossum 创立，总部位于荷兰阿姆斯特丹并在瑞士苏黎世设办公室。
+- 主营业务：基于生成式序列模型的蛋白质多属性（稳定性、亲和力、表达量）AI 优化云端 SaaS 平台，采用纯软件 B2B 订阅模式。
+- 关键进展：累计融资超 \$1 亿（2024 年 11 月完成 IVP 领投 \$7,300 万 B 轮），已向诺和诺德（Novo Nordisk）、强生（J&J）与 Grifols 等药企商业交付。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

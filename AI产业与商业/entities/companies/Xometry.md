@@ -8,6 +8,14 @@
   - Company IR（Xometry）：[机构／作者主页](https://investors.xometry.com/) · 登记对象 `digest-publisher-162f20845c74d315eca063c9` — Xometry 官方 IR 门户（SEC EDGAR 仅作采集管道不单独建实体）
   - Official Website（Xometry）：[机构／作者主页](https://www.xometry.com/) · 登记对象 `digest-publisher-b34fbe06d90435359162fc25` — Xometry 官网主体入口
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2013 年由 Randy Altschuler（现任执行董事长）与 Laurence Zuriff 创立，总部位于美国马里兰州 North Bethesda，2021 年纳斯达克上市（NASDAQ: XMTR），2025 年起由 Sanjeev Singh Sahni 任 CEO。
+- 主营业务：AI 驱动按需定制制造双边交易平台，覆盖 CNC 加工、注塑、钣金与 3D 打印；2021 年以 \$300M 收购工业采购名录 Thomasnet。
+- 关键进展：2026Q3 营收 \$252.4M（同比 +40%，年化突破 \$10 亿）；2026 年 11 月获 Siemens \$50M 战略入股并嵌入 NX 原生实时报价。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

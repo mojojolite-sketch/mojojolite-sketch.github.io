@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（EMAG Group）：[机构／作者主页](https://www.emag.com/) · 登记对象 `digest-publisher-43f27d73f34abe885e77e5a0` — 与技术规格页同属 EMAG Group 官网母体
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 历史沿革与总部：德国老牌精密机床制造商，始创于 1867 年（萨克森州 Bautzen），1952 年于 Eislingen 重建，1969 年迁至现总部巴登-符腾堡州萨拉赫（Salach），在倒立式车床、磨削、滚齿、电化学加工（ECM/PECM）与激光焊接母机领域拥有深厚工艺积累。
+- 核心机器人工艺能力：面向人形机器人旋转执行器提供核心零件加工母机，包括采用液压膨胀芯轴（跳动 3–5 微米）配合 K 160/K 300 滚齿机加工壁厚 \<1 mm 谐波柔轮（达成 ISO 1328 4 级精度）、VLC 350 GT 一次装夹车铣磨波发生器（同轴度 \<=3 微米）及 G 系列硬齿面行星齿轮精磨。
+- 经营现状与 Tesla 资产交易：受欧洲燃油车变速箱需求萎缩影响，2024 年合并营收 4.96 亿欧元、净亏损 4,200 万欧元，2025 年底在德国本土启动裁员重整；2026 年 11 月德国联邦卡特尔局公示合并控制案 B5-132/26（Tesla / EMAG-Gruppe 资产收购），Tesla 拟通过预注册实体 Tesla Machining Technologies Management SE 剥离吸纳其部分精密加工设备技术与约 220 名 Salach 工程师。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

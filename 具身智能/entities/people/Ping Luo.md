@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Ping Luo）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Ping) · 登记对象 `digest-publisher-93e55f41a5c5471309671433`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 所属机构与职务：香港大学（HKU）计算机科学系及计算与数据科学学院副教授、香港大学数据科学研究院（HKU IDS）副主任，香港大学多媒体实验室（MMLab@HKU）主任。
+- 产业关联：具身智能与人形机器人初创公司 Kinetix AI 联合创始人及核心学术合作者。
+- 代表研究：联合 MMLab@HKU 与 Kinetix AI 团队发布 EgoWild2Dex（arXiv:2609.23755），构建 538.9 小时高杂乱度野外人类视频语料 EgoWild 及轻量几何视角对齐模块 GeoFormer，用于双臂灵巧手长程操作迁移。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

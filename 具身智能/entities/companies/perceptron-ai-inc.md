@@ -9,9 +9,9 @@
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 账号归属与主体：GitHub 组织账号 perceptron-ai-inc（[GitHub 主页](https://github.com/perceptron-ai-inc)）是物理智能公司 Perceptron Inc.（官网 [perceptron.inc](https://perceptron.inc/)）的官方开源代码与 SDK 发布入口。
-- 公司概况与团队：Perceptron Inc. 于 2024 年 11 月成立，总部位于美国华盛顿州贝尔维尤，由前 Meta FAIR 研究员 Armen Aghajanyan（联合创始人兼 CEO）与 Akshat Shrivastava（联合创始人兼 CTO）创立，获 Bessemer Venture Partners 领投的约 \$2,100 万早期融资。
-- 主营产品与技术：面向工业制造与机器人操作研发物理 AI 视觉基础模型（含 Isaac 开源模型及 Python SDK），2026 年 11 月推出自助式批处理标注 API [Perceptron Egocentric 1.0](https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0)，依托 Mk1.5 模型以每小时 \$9 至 \$29 定价输出第一视角子任务时间线与 3D 手部重建数据。
+- 成立与总部：2024 年 11 月创立的美国物理 AI 与视觉基础模型初创公司（官方 X 为 `@perceptroninc`，与同名 Web3 项目 Perceptron Network 无关），由前 Meta FAIR 研究科学家 Armen Aghajanyan 与 Akshat Shrivastava 联合创立，总部位于美国，具体所在城市公开资料未披露（[官网](https://perceptron.inc/)）。
+- 核心产品与技术：专注面向空间计算与机器人训练的第一视角视觉模型与 API，早期推出基础模型 Isaac 0.5；2026 年 11 月 4 日发布自助式异步批处理 API [Egocentric 1.0](https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0) 及 3D 手部重建模型 Mk1.5，将无标定单目视频转为亚秒级子任务时间线（\$9/小时）、单手标签与 3D 手部网格（全套 \$29/小时）。
+- 融资情况：2026 年 8 月披露完成 Bessemer Venture Partners 领投的 \$21M 风险融资。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - arXiv（Arjun Guha）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Guha%2C+A) · 登记对象 `digest-publisher-8a2baa401a950bbdbef41c98` — Arjun Guha, Northeastern University
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：美国东北大学（Northeastern University）Khoury 计算机科学学院副教授（2012 年获布朗大学博士学位，曾于康奈尔大学从事博士后研究并任教于麻省大学阿默斯特分校）。
+- 研究方向：聚焦编程语言理论、软件工程与代码大模型（AI for Code），曾共同主导开源代码模型 StarCoder / StarCoder 2 与多语言代码评测基准 MultiPL-E。
+- 近期成果：2026 年合著 arXiv:2607.22807，实证量化编码智能体在 Python、Java、Rust 与 OCaml 间的 Token 消耗差异。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

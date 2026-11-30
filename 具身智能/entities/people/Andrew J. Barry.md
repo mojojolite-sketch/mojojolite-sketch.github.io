@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - web（Andrew J. Barry）：[机构／作者主页](https://abarry.org/) · 登记对象 `digest-publisher-d37aa8c4f11a33b0dc554bae` — MIT CSAIL 博士（师从 Russ Tedrake），前 Boston Dynamics Spot 机械臂核心研发工程师
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与创业背景：具身智能基础模型公司 Generalist AI（generalistai.com）联合创始人兼首席技术官（CTO），与 Pete Florence、Andy Zeng 共同创立该公司，主导实时控制架构与大规模真机数据基础设施研发。
+- 学术与工程履历：毕业于麻省理工学院计算机科学与人工智能实验室（MIT CSAIL），师从 Russ Tedrake 获博士学位，博士期间专攻高速无人机自主避障与动态控制；加入创业前曾在波士顿动力（Boston Dynamics）担任 Spot 四足机器人机械臂核心研发工程师。
+- 核心工程贡献：率领团队搭建 Generalist 支撑近百万小时（约 100 PB 原片）真实操作采集的五层数据基础设施——包含无源注塑 UMI 夹爪、基于 SD 卡快递与单机 300+ 读卡器集群（Mega Uploader）的物理入湖链路、魔改 Airflow 4 控制面与 AV1 帧偏移高效读取，并推动 GEN-0 / GEN-1 / GEN-1.5 具身基础模型落地。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

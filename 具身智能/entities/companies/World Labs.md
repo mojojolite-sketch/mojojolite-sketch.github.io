@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - World Labs 官网（World Labs）：[机构／作者主页](https://www.worldlabs.ai/) · 登记对象 `digest-publisher-5dfa745dbb897ab763f77b57` — 聚焦从单图/稀疏多视图生成持久化三维几何场景与可导出 GLB/OpenUSD 碰撞网格，不做柔性体接触动力学求解器。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：World Labs 由李飞飞（CEO）、Justin Johnson、Christoph Lassner 与 Ben Mildenhall 于 2024 年在美国旧金山联合创立。
+- 技术路线与产品：聚焦空间智能与显式三维世界模型（Atlas、Marble 及交互版 Frameboy），基于多模态自回归扩散架构从单图或稀疏视角生成持久化 3DGS、点云与可导出 GLB/OpenUSD 碰撞网格（不做柔性体接触动力学求解器）。
+- 并购里程碑：2026 年 9 月宣布、11 月完成被 AMD 以约 \$82 亿全股票收购的交易，李飞飞出任 AMD 执行副总裁兼首席科学家并继续推进空间模型研究。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》

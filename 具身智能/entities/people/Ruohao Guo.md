@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Ruohao Guo）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Guo%2C+Ruohao) · 登记对象 `digest-publisher-8f8b598fedc4b1426168d642`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与归属：Ruohao Guo，中国农业大学（China Agricultural University）研究者。
+- 库内代表成果：第一作者身份联合 MBZUAI 与 UC Berkeley 研究者发表具身视听交互论文《Audio-Visual Rearrangement》（arXiv:2611.30171v1），定义智能体仅凭单轮空间语音指令在室内搜寻并交付物体的 AVR 任务，在 Habitat 3.0 与 SoundSpaces 2.0 搭建 2,400 条轨迹基准，并提出基于 Qwen2.5-Omni-7B 旁路接入 32 层 MAS 空间音频编码器与相对位姿 Motion Adapter 的多阶段微调框架。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

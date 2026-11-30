@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Chelsea Finn）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Finn%2C+Chelsea) · 登记对象 `digest-publisher-7529dc0d95d403ca7ad95e03`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与师承：斯坦福大学（Stanford University）计算机科学与电子工程系教授（兼任 IRIS Lab 主任），本科毕业于 MIT EECS，博士毕业于 UC Berkeley（师从 Sergey Levine 与 Pieter Abbeel），曾于 Google Brain / DeepMind 担任研究科学家；早期以元学习（MAML）及基于视觉的机器人操作学习奠定学术声誉。
+- 产业创业与核心角色：2024 年联合创立具身智能基础模型独角兽 Physical Intelligence（Pi，与 Karol Hausman、Sergey Levine 等共同发起），致力于构建跨本体通用机器人基础软件层。
+- 代表性研究产出：核心参与 Physical Intelligence 旗舰视觉-语言-动作（VLA）基础模型 π0 与开放世界泛化模型 π0.5（arXiv:2504.16054，开源权重库 Physical-Intelligence/openpi）研发，通过超 10,000 小时跨本体真机数据与互联网多模态协同训练，叠加知识绝缘（Knowledge Insulation）机制提升家庭与开放环境未见任务泛化能力。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

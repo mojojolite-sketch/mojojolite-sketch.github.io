@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（Kaushil Kundalia）：[账号主页](https://github.com/kaushil24) · 登记对象 `digest-publisher-ed66d256975b81cfd1b72c61` — • 前NVIDIA GR00T成员、Dream Labs API负责人。 • 主研机器人基础模型数据管线与评估基础设施。 • 提出物理闭环下实验变量控制与隐性技术债防范。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：具身基础模型公司 Dream Labs（2026 年 10 月披露 \$9,000 万种子轮）创始研究员兼 Dream API 负责人；此前为 NVIDIA 通用人形机器人基础模型团队 GR00T 早期核心成员。
+- 研究贡献：参与发表 GR00T N1、DreamGen 与 FLARE 等机器人基础模型与隐式世界模型论文；在 Dream Labs 主导云端共享末端执行器策略接口 Dream-1 API、Lance 列式视频数据血缘与真机服务化评测基建。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

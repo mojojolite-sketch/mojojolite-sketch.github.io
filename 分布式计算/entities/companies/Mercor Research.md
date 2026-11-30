@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Mercor Research）：[机构／作者主页](https://www.mercor.com/research/) · 登记对象 `digest-publisher-cd4f09e023de226cec280b69` — Mercor 研究主页
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：本词条为 AI 数据与 RL 环境平台 Mercor 旗下研究部门（[mercor.com/research](https://www.mercor.com/research/)）。母公司 2023 年 4 月创立于旧金山，由 Brendan Foody（CEO）、Adarsh Hiremath（CTO）与 Surya Midha（COO）创办；研究团队由 Jason Wei 及 Bertie Vidgen 等领衔。
+- 核心业务：母公司连接超 500 万领域专家，2026 年收购 Sepal AI、仿真沙盒 Deeptune 并参投 Daytona；Mercor Research 开源 [APEX-Agents（arXiv:2601.14242）](https://arxiv.org/abs/2601.14242)、Archipelago 及 [ACE（arXiv:2512.04921）](https://arxiv.org/abs/2512.04921)。
+- 融资与估值：母公司 2026 年 11 月完成 \$750M D 轮融资（估值 \$20B，Benchmark、NVIDIA 等参投）；毛流水达 \$2B–\$3B，经审计净收入公开资料未披露。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

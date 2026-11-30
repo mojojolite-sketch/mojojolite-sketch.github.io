@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Tutor Intelligence）：[机构／作者主页](https://www.tutorintelligence.com/) · 登记对象 `digest-publisher-03f94c30f6b892aa0ef13320` — Tutor Intelligence 官方网站入口（对齐主体档案 entity-company-tutorintelligence-c99509）。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2021 年 2 月，总部位于美国马萨诸塞州沃特敦（Watertown），由 MIT CSAIL 毕业生 Josh Gruenstein（CEO）与 Alon Kosowsky-Sachs（CTO）联合创立。
+- 商业模式：以机器人即服务（RaaS）向北美制造与 CPG 仓储客户出租单臂移动装箱/码垛机器人 Cassie 与双臂半人形机器人 Sonny（\$14–\$18/小时，8 小时上线），遇长尾异常由远程人类导师联网接管并将真实工况回流训练自有基础模型。
+- 融资与规模：2026 年 11 月完成 a16z 领投的 \$75M B 轮融资，累计融资达 \$117M，目标 2027 年底前实现 1,000+ 台签约规模（[官网](https://www.tutorintelligence.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

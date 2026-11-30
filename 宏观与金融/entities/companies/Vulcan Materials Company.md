@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website / Investor Relations（Vulcan Materials Company）：[机构／作者主页](https://www.vulcanmaterials.com/) · 登记对象 `digest-publisher-ad12c8406d4142ee7a9d55f3` — 美国最大建筑骨料生产商 (NYSE: VMC)
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Vulcan Materials Company（NYSE: VMC）前身为 1909 年成立的 Birmingham Slag Company，1956 年合并改制并于 1957 年上市，总部位于美国阿拉巴马州伯明翰，是美国最大的建筑骨料生产商。
+- 资产与市场壁垒：截至 2025 年底运营 425 座骨料设施（覆盖全美约 60% 人口半径），拥有 166 亿吨已探明及概略储量；受益于采石场审批壁垒与每吨英里 \$0.25 陆运半径约束，在 90% 以上所在地方市场居前二位。
+- 财务与资本配置：2025 年总营收 \$7.94B，骨料以 62.8% 运费调整后营收贡献 90.4% 合并毛利，2026Q3 每吨现金毛利升至 \$11.95；2021 年以 \$1.294B 收购 U.S. Concrete。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

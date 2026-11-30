@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Modal）：[机构／作者主页](https://modal.com/) · 登记对象 `digest-publisher-a464761d5c69211d439b0c9b` — 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；2026年10月完成 Accel 领投 7.5 亿美元 D 轮融资，估值 157.5 亿美元，ARR 突破 10 亿美元。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Modal Labs（Modal）由 Erik Bernhardsson（CEO）与 Akshat Bubna（CTO）于 2021 年 1 月创立，总部位于美国纽约，在旧金山和斯德哥尔摩设有团队。
+- 核心产品与技术：面向 AI 与数据工程的无服务器云算力平台，以自研 Rust 容器运行时与极速分布式文件系统实现秒级冷启动及万级并发 Modal Sandboxes 与按需 GPU 调度。
+- 商业与融资里程碑：2026 年 10 月完成 Accel 领投的 \$7.5 亿 D 轮融资，估值达 \$157.5 亿，ARR 突破 \$10 亿；服务 Generalist AI、Mercor OWE-Bench 等前沿工作负载。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 机构官网（Solaris Energy Infrastructure）：[机构／作者主页](https://www.solaris-energy.com/) · 登记对象 `digest-publisher-c0e827302cccd371770a4a4b`
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2014 年由 William A. Zartler（现任董事长兼联席 CEO）创立，总部位于美国得克萨斯州休斯敦，纽交所上市公司（NYSE: SEI）。
+- 主营业务：原名 Solaris Oilfield Infrastructure，2024 年 9 月以 \$200M 收购 Mobile Energy Rentals 后转型 AI 数据中心表后（BTM）车载移动燃机发电租赁。
+- 关键进展：通过 Stateline Power 合资公司为 xAI 部署逾 400–600 MW 移动燃机；2026Q3 营收 \$341.1M（同比 +104.5%），在运约 1 GW，远期在手订单超 \$16B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》

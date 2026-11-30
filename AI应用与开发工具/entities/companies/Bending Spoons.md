@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official IR（Bending Spoons）：[机构／作者主页](https://investors.bendingspoons.com/) · 登记对象 `digest-publisher-84ac2e98544314c3a0f7814b` — SEC CIK 0002004711 / NASDAQ: BSP
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2013 年由 Luca Ferrari（主席兼 CEO）、Matteo Danieli、Francesco Patarnello、Luca Querella 与 Tomasz Greber 创立，总部位于意大利米兰，已于纳斯达克上市（NASDAQ: BSP）。
+- 主营业务：以自研工程底座与内部 AI 运营中台接管成熟数字软件的并购复利平台，4 位核心创始人通过 Class A 股掌握 82.71% 投票权。
+- 关键进展：先后并购 Evernote、Vimeo、WeTransfer、AOL、Airtable 与 Miro；2026 年 11 月协议以 \$3.68B 企业价值从 Intuit 收购 Mailchimp。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

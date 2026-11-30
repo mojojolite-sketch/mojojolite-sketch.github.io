@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - web（Pete Florence）：[机构／作者主页](https://www.peteflorence.com/) · 登记对象 `digest-publisher-5a5f3270a663df1a6e931d2a` — MIT CSAIL 博士，前 Google DeepMind 高级研究科学家（IBC、RT-2、PaLM-E 核心作者）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与创业历程：具身智能基础模型公司 Generalist AI（generalistai.com）联合创始人兼首席执行官（CEO），与同出 MIT 的 Andrew J. Barry 及 Andy Zeng 共同创办该公司，主导研发面向通用物理交互的 GEN 系列具身基础模型（GEN-0 / GEN-1 / GEN-1.5）。
+- 学术与大厂履历：麻省理工学院（MIT CSAIL）计算机科学博士，师从 Russ Tedrake，博士期间在机器人视觉操控（Dense Object Nets 等）领域发表多项奠基性工作；毕业后加入 Google Brain / Google DeepMind 担任高级研究科学家，是隐式行为克隆（IBC）、多模态具身大模型 PaLM-E 与视觉-语言-动作模型 RT-2 的核心作者。
+- 技术路线特色：带领 Generalist AI 建成近百万小时真实操作数据采集与端侧无源 UMI 硬件飞轮，并推出支持 3–12 秒单次物理示范零梯度适应（One-Shot Physical Prompting）的 GEN-1.5 模型。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

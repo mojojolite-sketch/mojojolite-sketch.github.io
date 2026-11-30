@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Subham Sekhar Sahoo）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) · 登记对象 `digest-publisher-c5d5347f7f77b8d26aa62b26` — Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：穆罕默德·本·扎耶德人工智能大学（MBZUAI）基础模型研究所高级研究科学家及团队负责人；本科毕业于印度理工学院卡拉格普尔分校，曾任 Google Research 研究员，于康奈尔大学 Cornell Tech 获博士学位（导师 John Thickstun）。
+- 研究方向：专注离散扩散语言模型（d-LLM）与非自回归生成建模，为 NeurIPS 2024 论文 MDLM（arXiv:2406.07524）第一作者，另著有 Eso-LMs 与 Duo 等系列工作。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Discrete Diffusion Models》

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Zhiding Yu）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+Z) · 登记对象 `digest-publisher-2b3bfddb6ab82a83142c031d` — • 英伟达LPR实验室首席研究科学家，CMU博士。 • 主攻多模态视觉语言模型、自动驾驶与物理AI规划。 • VFlash通讯作者与项目负责人。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与学历背景：余知鼎（Zhiding Yu）2008 年本科毕业于华南理工大学，2012 年获香港科技大学哲学硕士，2017 年获卡内基梅隆大学（CMU）电子与计算机工程博士学位；2018 年加入 NVIDIA Research，现任 Learning and Perception Research（LPR）实验室首席研究科学家与研究主管。
+- 核心学术成果：在视觉表征、语义分割与 3D 感知领域颇具建树，合著 SegFormer、VoxFormer、FB-BEV/FB-OCC，并多次斩获 CVPR 端到端自动驾驶与 3D 占用预测挑战赛冠军。
+- 近期工作：主导 Eagle VLM 多模态大模型及物理 AI 项目 VFlash（并行空间几何解码提速 12–49 倍）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达 VFlash：Jim Fan宣告“System-1视觉新时代”｜模型…》

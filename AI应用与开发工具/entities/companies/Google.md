@@ -15,6 +15,13 @@
   - Official Site（Google）：[机构／作者主页](https://developers.googleblog.com/) · 登记对象 `digest-publisher-feb3b72c7f4e77ba9d76d384` — Google Developers Blog 官方博客
   - Official Site（Google）：[机构／作者主页](https://blog.google/) · 登记对象 `digest-publisher-c22d547dd76a13ae5be5da4e` — Google 官方发布博客
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Google LLC（Alphabet Inc. 旗下核心子公司，NASDAQ: GOOGL）由 Larry Page 与 Sergey Brin 创立于 1998 年，总部位于美国加州山景城，CEO 为 Sundar Pichai。
+- 模型与开发者生态：持续迭代 Gemini 系列基础模型（如 Gemini 4 Neon），提供 Google AI Studio、Google Colab、Google Workspace CLI 与 Google Antigravity Agent 开发平台。
+- 算力基建与产业合作：自研 TPU 算力与全球数据中心基础设施由 Amin Vahdat 领衔推进，同时向 Anthropic 提供大规模算力服务并战略投资 \$10B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

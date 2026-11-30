@@ -8,10 +8,10 @@
   - Official Site（Mercor Research）：[机构／作者主页](https://www.mercor.com/research/) · 登记对象 `digest-publisher-cd4f09e023de226cec280b69` — Mercor 研究主页
 
 <!-- curated-profile:begin -->
-## 背景与核心定位
-- 机构归属：AI 专家数据与评测平台 Mercor（2023 年由 Brendan Foody、Adarsh Hiremath 与 Surya Midha 创立）旗下研究部门，官方主页见 [mercor.com/research](https://www.mercor.com/research/)。
-- 核心产出：聚焦经济任务覆盖度测绘与长程智能体评测，代表作包括基于 O\*NET 923 种职业与 18,797 项任务构建的 [Benchmark Map of the US economy](https://www.mercor.com/research/labor-index/benchmark-map/)（2026-10-16 发布，揭示 90% 美国工作小时缺少基准覆盖）、APEX 体系及长程工程基准 [OWE-Bench](https://www.mercor.com/blog/introducing-owe-bench/)（2026-11-12，对应 arXiv:2611.30017v1）。
-- 母体融资：母公司 Mercor 于 2026-11-10 完成 \$7.5 亿 D 轮融资，投后估值 \$200 亿（参投方含 NVIDIA、Salesforce、Benchmark 等，见 [公告](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy)）；研究部门单独团队规模与预算公开资料未披露。
+## 公司/主体概况
+- 基本信息：本词条为 AI 数据与 RL 环境平台 Mercor 旗下研究部门（[mercor.com/research](https://www.mercor.com/research/)）。母公司 2023 年 4 月创立于旧金山，由 Brendan Foody（CEO）、Adarsh Hiremath（CTO）与 Surya Midha（COO）创办；研究团队由 Jason Wei 及 Bertie Vidgen 等领衔。
+- 核心业务：母公司连接超 500 万领域专家，2026 年收购 Sepal AI、仿真沙盒 Deeptune 并参投 Daytona；Mercor Research 开源 [APEX-Agents（arXiv:2601.14242）](https://arxiv.org/abs/2601.14242)、Archipelago 及 [ACE（arXiv:2512.04921）](https://arxiv.org/abs/2512.04921)。
+- 融资与估值：母公司 2026 年 11 月完成 \$750M D 轮融资（估值 \$20B，Benchmark、NVIDIA 等参投）；毛流水达 \$2B–\$3B，经审计净收入公开资料未披露。
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

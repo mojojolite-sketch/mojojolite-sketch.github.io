@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Guido Appenzeller）：[账号主页](https://x.com/appenz) · 登记对象 `digest-publisher-f44b957675ad781cd607078e` — Simplecast Show Notes 显式列明的本期主持之一。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与播客角色：风险投资机构 Andreessen Horowitz（a16z）合伙人，聚焦 AI 基础设施、云计算、开源软件、芯片及物理算力体系投资，并与 Raghu Raghuram 联合主持 a16z 官方播客《The a16z Show》（如探讨 1990 年代互联网光缆周期与 AI 基建资本规律的 EP1256）。
+- 产业高管履历：加入 a16z 前曾任 Intel 数据平台事业部（Data Platforms Group）首席技术官（CTO），主导数据中心与芯片技术路径规划；此前任 VMware 云与网络 CTO，参与推动多云战略与 NSX 业务增长至十亿美元级；亦曾任硬件安全密钥公司 Yubico 首席产品官（CPO）。
+- 创业记录：曾联合创立软件定义网络（SDN）先驱企业 Big Switch Networks 并任 CEO（后被 Arista Networks 收购），以及数据加密安全公司 Voltage Security（后被 HP 收购）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

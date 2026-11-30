@@ -8,6 +8,13 @@
   - GitHub（Baseten）：[账号主页](https://github.com/basetenlabs) · 登记对象 `digest-publisher-84e1485eeeb8323d5673a68b` — 开源 Truss 等部署工具链
   - Official Website（Baseten）：[机构／作者主页](https://www.baseten.co/) · 登记对象 `digest-publisher-5719d4db2a20d72181db2c24` — 开源模型推理、后训练与智能体执行基础设施平台
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：2019 年创立于旧金山，由 Tuhin Srivastava（CEO）、Amir Haghighat、Philip Howes 与 Pankaj Gupta 创办；2025 年底收购后训练公司 Parsed（引入联创 Charlie O'Neill 任联合研发负责人并主持 Base Labs），后续亦收购沙盒平台 Blaxel。
+- 产品与生态布局：主营开源模型推理、后训练与智能体执行基建，开源部署工具链 Truss 并推出 Grid、Sandboxes 与 Serverless 方案，覆盖 90 余集群与 200 余算力商，服务 Cursor、Notion 等客户，并与 OpenAI 达成 B2B Marketplace 与 Codex 推理合作。
+- 融资与研究动态：2025 年 9 月获 \$150M D 轮（估值 \$2.15B），2026 年 1 月获 \$300M E 轮（估值 \$5B），2026 年 6 月再融 \$1.5B（分档估值 \$11B / \$13B）；Base Labs 重点攻关 KV Cache 压缩（Still，arXiv:2606.07878）与连续学习边界（arXiv:2607.11020）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

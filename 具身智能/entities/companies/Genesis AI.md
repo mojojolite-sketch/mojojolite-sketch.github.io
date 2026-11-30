@@ -33,7 +33,6 @@
 | 数据采集与触觉映射 | 三源混合引擎（已扩展至百万小时级）：第三视角 + 第一视角 + 1:1:1 EMF/触觉手套 | 1:1:1 映射打通人手—EMF 与高密度触觉数据手套—20 DoF 机械灵巧手；实测期同步向 Maxinsights 外采 20 万h 第一视角人类视频并共测 MaxGlove，非封闭纯自产 | [Maxinsights \$30M 导读 →](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md) |
 | 仿真与评估底座 | Genesis World（Nyx 光追渲染 + Quadrants 编译器 + 统一多物理引擎） | Quadrants 源于 Taichi，支持 CUDA、AMD ROCm、Apple Metal 与 Vulkan；官方对照实验中将 >200 小时真机评估压缩至 <30 分钟，Sim-to-Real Pearson r = 0.8996 | [genesis-world (GitHub)](https://github.com/Genesis-Embodied-AI/genesis-world)<br/>[Genesis World](https://genesis.ai/genesis-world) |
 | 机器人本体硬件 | Eno（非人形轮式底座 + 可升降折叠躯干 + 双臂 20 DoF 柔性表皮灵巧手） | 舍弃双足人形外观换取移动效率、续航、成本与工位高度适配；计划 2026 年底前率先投产并部署工业、物流与实验室，再拓展至服务与家庭场景 | [Eno 发布通稿](https://www.prnewswire.com/news-releases/introducing-eno-genesis-ais-first-general-purpose-robot-is-challenging-traditional-humanoid-design-302826725.html) |
-
 <!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）

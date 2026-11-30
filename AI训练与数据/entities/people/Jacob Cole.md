@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Jacob Cole）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Cole%2C+Jacob) · 登记对象 `digest-publisher-6ed1a989f795d3507a4e86e7`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与归属：Jacob Cole，AI 专家网络与后训练数据公司 Mercor 研究员，参与构建面向真实工程能力的长程智能体评测基准体系。
+- 库内代表成果：第一作者身份联合 Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu 与 Jason Wei 发表 OWE-Bench（OpenWorldEngineer-Bench，arXiv:2611.30017v1），基于 Harbor 与 Modal 沙盒严选 26 项跨软件工程、物理工程、机器学习系统与科学计算的 4–18 小时专家级长程任务，揭示前沿模型在隐藏测试上的显著部署落差与自估高估现象。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

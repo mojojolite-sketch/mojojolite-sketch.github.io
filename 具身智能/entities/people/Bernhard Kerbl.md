@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Bernhard Kerbl）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) · 登记对象 `digest-publisher-2c6436a518099801685dc1cc` — 3D Gaussian Splatting for Real-Time Radiance Field Rendering（arXiv:2308.04079，SIGGRAPH 2023）第一作者（Inria GraphDeco / 现 TU Wien 助理教授）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与履历：Bernhard Kerbl，奥地利维也纳工业大学（TU Wien）计算机图形学研究团队骨干研究员/助理教授（PI）；此前在法国国家信息与自动化研究所（Inria）Université Côte d'Azur 的 GraphDeco 课题组担任博士后研究员，学术轨迹亦涵盖 TU Graz 与哥本哈根大学。
+- 研究聚焦：专注于实时计算机图形学、可微渲染与三维神经场景重建。
+- 代表成果：为 SIGGRAPH 2023 最佳论文《3D Gaussian Splatting for Real-Time Radiance Field Rendering》（arXiv:2308.04079）第一作者，开创的 3DGS 技术被广泛用于自动驾驶世界模型与具身仿真重建。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - LinkedIn（Matt Garman）：[账号主页](https://www.linkedin.com/in/matt-garman) · 登记对象 `digest-publisher-a8fcea51fa39ad3c1188fc16` — 2024 年 6 月出任 AWS CEO；2005 年加入 Amazon，曾任 EC2 首位产品经理、计算业务副总裁及全球销售与营销高级副总裁
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：自 2024 年 6 月起出任 Amazon Web Services（AWS）CEO；拥有西北大学 Kellogg 商学院 MBA 学位，2005 年以暑期实习生身份加入 Amazon，2006 年担任 EC2 首位产品经理，后历任计算服务副总裁及全球销售与营销高级副总裁。
+- 战略动向：统筹 AWS 每年约 225 万颗 GPU 级别的数据中心算力投放、Trainium 自研芯片外销生态，以及与前沿模型实验室的长期算力承购协议。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

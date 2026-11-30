@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Ruohan Gao）：[机构／作者主页](https://ruohangao.github.io/) · 登记对象 `digest-publisher-e59c6e80be27094ac9dc93b4` — UMD Multisensory Machine Intelligence Lab 主任；UT Austin 博士，Stanford SVL 博后，ObjectFolder 与 See, Hear, and Feel 核心作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与学术履历：美国马里兰大学帕克分校（University of Maryland, College Park）助理教授，担任多感官机器智能实验室（Multisensory Machine Intelligence Lab）主任；此前于得克萨斯大学奥斯汀分校（UT Austin）获博士学位，并在斯坦福大学视觉与学习实验室（SVL）从事博士后研究。
+- 核心学术贡献：长期深耕多模态具身感知与视听触觉融合学习，是跨模态物体数据集 ObjectFolder 以及机器人多感官学习代表作《See, Hear, and Feel》的核心作者。
+- 近期指导成果：指导博士生 Kelin Yu（於柯霖）联合佐治亚理工学院团队发表 CoRL 2026 论文《OmniTacTune》（arXiv:2607.03723v1），探索利用策略无关的真机触觉残差强化学习弥补人类示教与机器人接触动力学之间的鸿沟。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

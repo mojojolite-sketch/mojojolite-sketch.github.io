@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Eka Robotics）：[机构／作者主页](https://www.ekarobotics.com/) · 登记对象 `digest-publisher-08c0c9f255e1b1d777669848` — 总部位于美国麻省剑桥的物理 AI 与灵巧操作初创公司。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Eka Robotics 创立于 2025 年，总部位于美国麻省剑桥，由 MIT CSAIL 副教授 Pulkit Agrawal（Improbable AI Lab 主任）与前 Google DeepMind 研究员 Tuomas Haarnoja（SAC 算法共同提出者）联合创立。
+- 核心技术路线：研发 Vision-Force-Action（VFA）物理 AI 基础模型，协同自研低成本（媒体口径低于 \$1,000）定制力感知夹爪，通过物理仿真强化学习自博弈应对工业装配与抓取中的接触滑移及力控难题。
+- 融资与进展：2025 年 5 月获约 \$1,100 万种子轮，2026 年 10 月完成 a16z 与 F-Prime 联合领投的 \$1.5 亿 A 轮融资（媒体披露投后估值 \$14.5 亿）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

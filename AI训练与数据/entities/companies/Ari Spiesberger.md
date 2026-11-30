@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - GitHub（Ari Spiesberger (GitHub)）：[账号主页](https://github.com/AriSpiesberger) · 登记对象 `digest-publisher-45d0894233a6721a6eb778da` — arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 账号属性与主体关联：本条目对应 GitHub 开源代码账号 AriSpiesberger，由独立研究与咨询机构 Arb Research 研究员 Ari Spiesberger 维护，在库内归属于代码仓库与研究工具发布主体。
+- 核心开源产出：托管 MIT 开源仓库 Soft-Contamination-Prevelance，系 NeurIPS 2026 论文《Soft Contamination Means Benchmarks Test Shallow Generalization》（arXiv:2602.12413）官方配套实现。
+- 工具内容：提供基于语义近似去重（SDTD）的 OLMo 3 语料污染扫描脚本及 LoRA 微调复现管线。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

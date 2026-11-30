@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Zixuan Wu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) · 登记对象 `digest-publisher-6376700d4f2958fd0e362171` — Zixuan Wu, Northeastern University
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与归属：Zixuan Wu，美国东北大学（Northeastern University）计算机科学在读博士生，师从 Arjun Guha 教授，研究方向涵盖神经网络可解释性、代码生成、大语言模型与多模态系统。
+- 库内代表成果：第一作者身份联合 Carolyn Jane Anderson（Wellesley College）与 Arjun Guha 发表实证论文《The Best Programming Language for Tokenmaxxing》（arXiv:2607.22807），在 MiniLCB 基准上跨 Python、Java、Rust 与 OCaml 评测 5 个推理模型的 2,000 条编码代理轨迹，量化静态类型与编译重试对输出 Token 消耗的影响。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

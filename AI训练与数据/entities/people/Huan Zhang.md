@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Huan Zhang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Huan) · 登记对象 `digest-publisher-e30233a3999f194ce47d6376` — UIUC 教授，论文资深作者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与学术履历：美国伊利诺伊大学厄巴纳-香槟分校（UIUC）电子与计算机工程系（ECE）助理教授，兼任计算与数据科学学院（Siebel School）及协调科学实验室（CSL）联聘教员；2020 年获 UCLA 计算机科学博士学位（师从 Cho-Jui Hsieh），后赴 CMU 师从 Zico Kolter 从事博士后研究，2023 年 8 月加入 UIUC，获 NSF CAREER 奖与 Schmidt Sciences AI2050 青年学者。
+- 核心研究方向：主攻可信机器学习、神经网络形式化验证（α,β-CROWN 验证器核心主导者，多次蝉联 VNN-COMP 国际竞赛冠军）、AI 安全性与多模态智能体交互。
+- 近期与实验室成果：与 Tong Zhang（张潼）团队联合指导发表《AutoPILOT》（arXiv:2611.28202v2，无训练实时视觉游戏智能体脚手架）与《Game2Player》（arXiv:2611.24154v1，环境-玩家协同开发大规模采集 568 个验证环境与 1.56M 样本）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

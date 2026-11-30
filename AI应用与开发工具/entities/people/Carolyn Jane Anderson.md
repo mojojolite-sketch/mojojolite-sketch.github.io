@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Carolyn Jane Anderson）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Anderson%2C+C+J) · 登记对象 `digest-publisher-924c245effd2bd576c27d8d6` — Carolyn Jane Anderson, Wellesley College
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与背景：Carolyn Jane Anderson 现任韦尔斯利学院（Wellesley College）计算机科学系助理教授，2021 年于马萨诸塞大学阿默斯特分校（UMass Amherst）取得语言学博士学位。
+- 核心研究方向：研究跨越自然语言处理（NLP）、形式语义学、语用学与认知科学，聚焦语境敏感语义建模、视角转换计算模型及 AI 辅助编程人机交互（曾获 NSF 资助研究科研人员对 AI 编程工具的使用）。
+- 代表实证研究：2026 年 7 月联合东北大学 Zixuan Wu 与 Arjun Guha 发表论文 arXiv:2607.22807，基于 MiniLCB 2,000 条轨迹实证分析不同编程语言下 Coding Agent 的过程轨迹 Token 耗散规律。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

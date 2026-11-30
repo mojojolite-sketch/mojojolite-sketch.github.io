@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - X（Rocket Lab (X)）：[账号主页](https://x.com/RocketLab) · 登记对象 `digest-publisher-b54c713cdcb1bd5bcf4f1da1` — 发布发射任务实时动态与硬件测试进展。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Rocket Lab Corporation（NASDAQ: RKLB）由 Peter Beck 于 2006 年在新西兰创立，总部位于美国加州长滩，是端到端商业航天发射与空间系统制造商。
+- 核心产品与业务：运营 Electron 小型运载火箭并研发 Neutron 中型可重复使用火箭（配 Archimedes 液氧甲烷发动机），同时通过 Photon 卫星平台提供在轨航天器系统。
+- 近期运营里程碑：2026Q3 营收同比增长 73% 至 \$267.8M，在手积压订单达 \$3.57B；并获美国国防部战略资本办公室（OSC）\$150M 有条件贷款承诺以推进 Neutron 研制。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

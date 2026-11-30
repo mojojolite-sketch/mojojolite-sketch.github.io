@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（视启未来 (Visincept)）：[机构／作者主页](https://visincept.com/) · 登记对象 `digest-publisher-918b40b7ac4c98f2fddd1a65` — IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：全称视启未来（深圳）科技有限公司，创立于 2025 年 8 月，孵化自粤港澳大湾区数字经济研究院（IDEA 研究院）计算机视觉与机器人研究中心（IDEA CVR）。
+- 创始人与融资：创始人兼 CEO 为张磊博士（IEEE Fellow、IDEA 讲席科学家、前微软总部研究院首席研究员），领导研发了 DINO、Grounding DINO 及 DINO-X 通用视觉模型；成立数月获安凯微领投近亿元天使轮融资。
+- 核心产品：布局视觉原生空间智能与以物体为中心的世界模型，推出第一视角手部 3D 对齐引擎 EgoTwin 及空间模型 SpatialPoint（[官网](https://visincept.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》

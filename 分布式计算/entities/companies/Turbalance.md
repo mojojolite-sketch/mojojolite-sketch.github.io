@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Turbalance）：[机构／作者主页](https://www.turbalabs.com/) · 登记对象 `digest-publisher-d2e4093fb58f5f6bff74bf1a` — • AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合作在 HotI 2026 发表 petabit 级单跳交换对 MoE 训练影响的仿真研究；公司定位来自官网检索摘要，待直连核对。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Turbalance（商号 Turba Labs，初创注册主体为德国海德堡 turbalance GmbH）由前 Meta AI 基础设施高管 Hans-Juergen Schmidtke（Co-CEO）与前 SAP 系统专家 Patrick Jahnke 创立，总部位于美国加州帕洛阿尔托并在德国海德堡设研发点。
+- 产品与融资定位：定位为 AI 基础设施性能仿真与数字孪生优化软件公司（非交换芯片硬件商），2026 年 10 月结束隐身期并宣布完成 \$52M 种子与 A 轮融资（Creandum 与 Cusp Capital 领投）。
+- 科研成果：2026 年 8 月与劳伦斯伯克利国家实验室（LBNL）在 HotI 2026 联合发表研究，仿真论证 1 Pbps 单跳大基数交换机对大规模 MoE 训练利用率的提升。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Turbalance：通过大基数交换机突破"网络墙"》

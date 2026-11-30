@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Amazon.com, Inc. (NASDAQ: AMZN)）：[机构／作者主页](https://ir.aboutamazon.com/) · 登记对象 `digest-publisher-e9e9e57ba2d73ff8d5ab5e77` — 上市公司法定披露主体，统一聚合至 Amazon.com, Inc. 主体档案
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Amazon.com, Inc.（NASDAQ: AMZN）由 Jeff Bezos 创立于 1994 年，总部位于美国西雅图，现任集团 CEO 为 Andy Jassy，AWS CEO 为 Matt Garman。
+- 核心云与 AI 基建：旗下 AWS 为全球云计算龙头，2026Q3 实现营收 \$46.0B（同比增 39%），自研 Trainium 训练芯片、部署自动化运维与形式化验证 Agent，并推动 10 万卡级算力集群建设。
+- 生态投资与算力绑定：公司战略投资 Anthropic 与 OpenAI，并与 OpenAI（\$138B）及 Anthropic（>=\$110B）签署长期云算力与自研芯片采购合同。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

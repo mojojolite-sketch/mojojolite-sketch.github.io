@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（Rosie）：[机构／作者主页](https://www.rosiematch.com/) · 登记对象 `digest-publisher-84e1abe78099f7e2525a1f62` — 面向护理与家政人员（Pros）的入驻与职业阶梯规则页。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Rosie（rosiematch.com）于 2026 年 1 月在美国西雅图上线，由前 Amazon 成员 Mitra Raman（CEO）与 Karthika Shankar（COO）联合创立，全职团队精简至 4 人。
+- 核心业务与机制：面向双职工家庭的会员制育儿看护与轻家务订阅平台（月费 \$280/\$525/\$750 对应 8/16/24 小时），借助内部 AI 引擎 Jetson 记录家庭偏好并全自动完成 100+ 兼职服务者（Pros）的匹配、排期与履约调度。
+- 融资进展：2026 年 10 月宣布完成 Bling Capital 与 Reach Capital 领投的 \$700 万融资，用于加密西雅图路线密度并向奥斯汀与旧金山扩张。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Brent Yi）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yi%2C+Brent) · 登记对象 `digest-publisher-d33c4739b160863674bbb615` — UC Berkeley 研究员、Amazon FAR 研究科学家（师从 Angjoo Kanazawa 与 Pieter Abbeel）；FPO / FPO++（arXiv:2602.02481，CoRL 2026 Oral）第一作者，开源代码 github.com/BrentYi/fpo。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术与产业任职：加州大学伯克利分校（UC Berkeley）BAIR 实验室研究员（师从 Angjoo Kanazawa 与 Pieter Abbeel），同时担任亚马逊前沿人工智能与机器人实验室（Amazon FAR）研究科学家，长期研究机器人在复杂物理环境中的三维感知、全身运动控制与在线策略优化。
+- 代表性研究成果：作为第一作者发表 CoRL 2026 Oral 论文《Flow Policy Gradients for Robot Control (FPO++)》（arXiv:2602.02481，UC Berkeley × Amazon FAR × Stanford × CMU × HKU 联合完成），并开源核心代码库（github.com/BrentYi/fpo）。
+- 核心算法贡献：针对流匹配（Flow Matching）生成式动作策略在线强化学习时连续归一化流（CNF）ODE 散度积分代价过高的问题，提出基于条件流匹配（CFM）损失差值的无似然（Likelihood-Free）ELBO 代理比率与非对称信赖域 ASPO，在欠条件人形全身追踪及 Unitree G1 / Booster T1 真机零样本迁移中显著超越高斯 PPO 与 DPPO。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

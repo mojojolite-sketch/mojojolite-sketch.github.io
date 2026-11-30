@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Dyna Robotics）：[机构／作者主页](https://www.dyna.co/) · 登记对象 `digest-publisher-7f2d5cad838890b0689b78d0` — 创始人 Lindon Gao、York Yang 与 Jason Ma，主攻商用物理代理部署。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：2024 年创立于加州红木城，由前 Caper AI（\$350M 出售予 Instacart）联创 Lindon Gao（CEO）与 York Yang（CTO），以及 UPenn GRASP 博士、前 DeepMind/NVIDIA/Meta 研究科学家 Jason Ma（Chief Scientist）创办。
+- 技术路线与落地：主打面向部署做预训练的商用物理智能体，推出 DYNA-1、百万小时第一视角 Dyna-2（Maxinsights 供数）及半人形 Taku / Dyna-2.1（100 Hz 过阻尼 RL + VLM 记忆），强调本地 GPU 推理与全周期质检；鼎泰丰叠布巾由 35 条/时（75% 良品）升至 95 条/时（93% 良品）。
+- 融资历程：2025 年 3 月获 CRV 与 First Round 领投 \$23.5M 种子轮；2025 年 9 月完成 \$120M A 轮（估值超 \$600M），RoboStrategy、CRV 与 First Round 领投，NVentures、Amazon 与三星、LG 参投。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了》

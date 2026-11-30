@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Handshake AI）：[机构／作者主页](https://joinhandshake.com/) · 登记对象 `digest-publisher-371a806c440c15fd3d7fa98d` — 涵盖 9 个行业与 20 余种金融分析方法。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：美国早期职业招聘网络 Handshake（创立于 2014 年，总部位于旧金山，联合创始人兼 CEO 为 Garrett Lord）旗下的 AI 数据与评测核心业务部门，服务前沿 AI 实验室。
+- 核心模式：依托约 800 名内部全职专家及学科人才网络，在 Docker 仿真环境中复现 Excel、PPT、彭博终端及虚拟数据室，结合自动化上下文评分器 Gandalf 生产长程强化学习环境、专家轨迹与偏好排序数据。
+- 成果与规模：发布 VIALS（arXiv:2608.21357）、CAREBench（arXiv:2606.29685）与 ATLAS-Finance 基准；访谈披露约一年达 \$1B 年化总收入流水口径（[官网](https://joinhandshake.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

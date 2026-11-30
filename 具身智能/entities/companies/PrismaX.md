@@ -9,6 +9,14 @@
   - Official（PrismaX）：[机构／作者主页](https://www.prismax.ai/) · 登记对象 `digest-publisher-0be3dc07c09102a7770fe299` — 由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。
   - X（PrismaX）：[账号主页](https://x.com/PrismaXai) · 登记对象 `digest-publisher-8c6d62ea945ceb8a773befcb` — PrismaX 官方技术动态发布账号。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2024 年创立于美国旧金山（2025 年年中正式亮相），由 Bayley Wang（CEO）与 Chyna Qu 联合创立，获 a16z CSX 领投 \$11M 种子轮融资。
+- 主营业务：具身智能遥操作数据采集与视觉语言动作（VLA）模型边缘部署平台，自研基于 YAM 双臂的外场数采管线。
+- 关键进展：2026 年 10 月开源 `prism-pi`（PrismaXAI/prism-pi），通过 Host RAM 转换与 TensorRT 引擎优化使 π0.5 模型推理峰值显存压至 16GB 消费级显卡可运行区间。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

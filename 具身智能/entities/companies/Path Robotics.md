@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Path Robotics）：[机构／作者主页](https://www.path-robotics.com/) · 登记对象 `digest-publisher-a4aa90c8e43da802c2e1c0c8` — 总部位于俄亥俄州哥伦布市的工业物理AI与自主焊接系统公司（2018年创立，300+名员工，累计融资超\$610M）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Path Robotics 创立于 2018 年，总部位于美国俄亥俄州哥伦布市，由 Andy Lonsberry（CEO）与 Alex Lonsberry（CTO）兄弟联合创办，员工超 300 人，定位工业物理 AI 自主焊接系统商。
+- 产品与技术栈：外采 Yaskawa Motoman 等成熟六轴工业臂，叠加自研抗强弧光 Sensor Stack v5 焊头、Weld World Model 仿真引擎及 Obsidian 实时控制策略，交付 AF-1、AW-3 固定工作站与 Rove 四足移动焊接平台。
+- 商业与融资：采用零 Capex RaaS 订阅交付，获 HII 最高 \$600M 造船机器人框架协议；2026 年 11 月完成 Georgian 领投 \$300M E 轮融资，投后估值 \$2.45B。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Jiatong Ye）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Jiatong) · 登记对象 `digest-publisher-2bdb1dfd1393bed8caaf4db0`
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：中国农业大学（China Agricultural University）在研学者。
+- 研究方向：聚焦多模态具身智能、空间声学感知与室内导航操作；2026 年 11 月与中国农业大学、MBZUAI 及 UC Berkeley 研究团队联合发表《Audio-Visual Rearrangement》（arXiv:2611.30171v1），探索智能体基于双耳空间语音指令定位说话人并完成物体取送任务的仿真基准与运动感知音频编码架构。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

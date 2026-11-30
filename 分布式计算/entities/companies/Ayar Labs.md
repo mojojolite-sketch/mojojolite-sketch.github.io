@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 机构官网（Ayar Labs）：[机构／作者主页](https://ayarlabs.com/) · 登记对象 `digest-publisher-22165a7b1343f2304c533a09` — • 硅光子与光学I/O芯片企业，主研TeraPHY与SuperNova。 • 专注AI算力集群Scale-up域超低功耗高密度光互连。 • 获NVIDIA、AMD、Intel等投资，未披露最新估值。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2015 年基于 MIT、UC Berkeley 与 CU Boulder 研究成果分拆创立，总部位于美国加州圣何塞，联合创始人 Mark Wade 博士自 2023 年 12 月起任 CEO。
+- 主营业务：硅光子与共封装光学（CPO）I/O 芯片企业，核心产品包括 TeraPHY 光互连芯粒与 SuperNova 外部光源，主攻 AI 集群 Scale-up 域高密度低功耗光互连。
+- 关键进展：获 NVIDIA、AMD、Intel 等产业资本投资；2026 年 OCP 峰会联合纬颖科技（Wiwynn）与 GUC 现场演示 1024 ASIC 单级 Scale-up CPO 液冷计算系统。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

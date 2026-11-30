@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Yuxi Chen）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) · 登记对象 `digest-publisher-0cc42e159bf9000015475044`
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：美国伊利诺伊大学厄巴纳-香槟分校（UIUC）在读学生研究员，与 Huan Zhang、Tong Zhang 研究组合作开展多模态智能体研究。
+- 研究方向：聚焦视觉智能体交互环境扩展与策略训练；2026 年 11 月作为共同第一作者发表《Game2Player》（arXiv:2611.24154v1），结合编码玩家与 VLM 玩家协同录制 307 小时游戏轨迹以微调策略模型，另参与实时游戏控制框架 AutoPILOT。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Brendan Foody）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Foody%2C+Brendan) · 登记对象 `digest-publisher-f634486a2e6cadc48bebc363` — Mercor 联合创始人兼 CEO（Thiel Fellow），主导收购 Deeptune 与 Sepal AI，并个人参投 Agent 代码沙盒独角兽 Daytona \$60M Series B。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与背景：2003 年出生，Thiel Fellow 获得者；2023 年 4 月与高中辩论搭档 Adarsh Hiremath、Surya Midha 联合创立专家人才与 AI 后训练数据平台 Mercor 并任 CEO。
+- 关键动向：带领 Mercor 向 OpenAI、Anthropic 等前沿实验室交付专家评分量表（APEX-Agents、ACE）与 Archipelago 多应用强化学习仿真环境；主导收购 Deeptune 与 Sepal AI，并以个人身份参投代码沙盒平台 Daytona B 轮融资。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -8,6 +8,13 @@
   - GitHub（Sharpa）：[账号主页](https://github.com/sharpa-robotics) · 登记对象 `digest-publisher-ceadfe4677e1c3b98bff8a94` — 维护 Sharpa Wave 灵巧手 SDK 与 SharpaDex 等开源生态。
   - Official（Sharpa）：[机构／作者主页](https://www.sharpa.com/) · 登记对象 `digest-publisher-882c6efbbab0a500c1cb2f4b` — 灵巧操作与具身智能机器人公司，研发 Wave 触觉灵巧手。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Sharpa（Sharpa Robotics）创立于 2024 年底，由禾赛科技联合创始人李一帆、向少卿、孙恺发起创立，全球总部设于新加坡，并在上海设有研发制造中心、在加州山景城设有商业团队。
+- 核心产品生态：聚焦灵巧操作与具身智能硬件软件栈，研发 22 自由度仿生视触觉灵巧手 Sharpa Wave 及 Sharpa North 平台，开源 SDK 与 300 小时触觉操作数据集 SharpaDex v1.0。
+- 前沿科研合作：联合北京通用人工智能研究院（BIGAI）与上海交通大学发布 UVTA 统一视触觉动作模型（arXiv:2609.34182），推动穿戴式人类触觉数据向机械手迁移。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

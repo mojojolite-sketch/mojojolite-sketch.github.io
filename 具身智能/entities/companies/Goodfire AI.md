@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Goodfire AI）：[机构／作者主页](https://www.goodfire.ai/) · 登记对象 `digest-publisher-844f3749fd9635988c760722` — 旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.5亿美元），开发Ember模型内部编程与神经几何调试平台，2026年10月连发三篇机器人基础模型神经几何与因果干预论文（arXiv:2610.20840 / 2610.20767 / 2610.20750）。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立与核心团队：2024 年 6 月创立于旧金山，定位 AI 机械可解释性（Mechanistic Interpretability）研究实验室与公益公司，由 Eric Ho（Co-Founder & CEO）、Daniel Balsam（Co-Founder & CTO）与前 Google DeepMind 可解释性负责人 Thomas McGrath（Co-Founder & Chief Scientist）联合创办。
+- 核心产品与科研突破：商业化开发模型内部编程与神经几何调试平台 Ember，用于解析和干预神经网络内部激活表征；2026 年 10 月联合哈佛大学、斯坦福大学与 UCSB 研究人员连发三篇机器人 VLA 基础模型神经几何与因果干预论文（arXiv:2610.20840 / 2610.20767 / 2610.20750），系统测绘 MolmoBot、MolmoAct2 与 π0.5 内部的 3D 位置子空间与阶段速度依赖特征。
+- 融资与估值里程碑：2025 年 4 月完成 Menlo Ventures 领投、Anthropic 参投的 \$50M A 轮融资；2026 年 2 月完成 B Capital 领投的 \$150M B 轮融资，估值达 \$1.25B 跻身独角兽行列。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》

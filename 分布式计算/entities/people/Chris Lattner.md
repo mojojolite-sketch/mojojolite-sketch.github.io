@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Chris Lattner）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Lattner%2C+Chris) · 登记对象 `digest-publisher-6f4d705fb5b2caf7d6edf705`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与职业履历：Chris Lattner 为 AI 基础设施公司 Modular 联合创始人兼 CEO；早年先后在伊利诺伊大学发起 LLVM 编译器项目、在苹果公司创建 Clang 与 Swift 编程语言、并在 Google 主导发起 MLIR 多级中间表示编译器架构，亦曾任职于 Tesla Autopilot 与 SiFive。
+- 创业定位：2022 年 1 月与 Tim Davis 在加州联合创立 Modular，研发兼顾 Python 易用性与底层硬件性能的系统级语言 Mojo 及异构推理引擎 MAX。
+- 近期技术进展：2026 年带领团队开源 MAX 内核套件，并在 NVIDIA Blackwell B200 GPU 上利用 TMA、TMEM 与 2xSM MMA 指令实现超越 cuBLAS 的 Mojo 矩阵乘法内核。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界

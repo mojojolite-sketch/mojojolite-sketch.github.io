@@ -8,6 +8,13 @@
   - 公司IR（Tempus AI Investor Relations）：[机构／作者主页](https://investors.tempus.com/) · 登记对象 `digest-publisher-369a157ee6596d23bc9c72fc`
   - 公司官网（Tempus AI）：[机构／作者主页](https://www.tempus.com/) · 登记对象 `digest-publisher-a6625643cb6c0bce844602cc`
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2015 年，总部位于美国伊利诺伊州芝加哥，创始人兼 CEO 为 Eric Lefkofsky，纳斯达克上市（NASDAQ: TEM）。
+- 核心业务：AI 精准医疗与临床数据平台，将肿瘤基因测序等诊断业务与脱敏多模态临床数据授权（面向药企研发）结合，形成双飞轮模式。
+- 财务与并购：2026Q3 营收 \$411.5M（+23% YoY，毛利率 64.8%，Data & Applications 板块增 33% 至 \$108.1M，RPO \$514M），全年指引 \$1.60B–\$1.605B；2026 年 7 月签署约 \$15 亿收购 MRD 分子诊断公司 Personalis 的协议（[官网](https://www.tempus.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

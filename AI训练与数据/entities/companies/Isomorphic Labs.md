@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - website（Isomorphic Labs）：[机构／作者主页](https://www.isomorphiclabs.com/) · 登记对象 `digest-publisher-315c1a6070c33d8770e9fedd` — 受访者 Max Jaderberg 担任总裁的药物设计引擎主体
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Isomorphic Labs 于 2021 年从 Alphabet 及 Google DeepMind 分拆成立，总部位于英国伦敦，创始人兼 CEO 为 Demis Hassabis，总裁为 Max Jaderberg。
+- 核心技术与管线：在 AlphaFold 3 基础上构建闭源统一药物设计引擎 IsoDDE，用于预测蛋白与小分子相互作用、结合亲和力、成药性及 ADME/PK 性质，并与 Eli Lilly、Novartis 达成战略研发合作。
+- 资本支持：获 Thrive Capital 领投外部融资（2025 年 \$6 亿外部融资及后续 \$21 亿 B 轮融资）以扩展计算药物发现引擎。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

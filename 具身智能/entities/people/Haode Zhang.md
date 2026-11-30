@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Haode Zhang）：[机构／作者主页](https://haodezhang.github.io/) · 登记对象 `digest-publisher-be6b96b05c4276ca2678ac50` — 上海交通大学本科，2025 年 UMD 暑期实习受 Ruohan Gao 与 Kelin Yu 指导，现为 CMU 机器人硕士生。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与履历：Haode Zhang，本科毕业于上海交通大学，2025 年暑期赴马里兰大学（UMD）实习，受 Ruohan Gao 与 Kelin Yu 指导开展机器人学习研究，现为卡内基梅隆大学（CMU）机器人专业硕士研究生。
+- 库内代表成果：参与发表 CoRL 2026 录用论文暨 RSS 2026 Tac-for-FM Workshop 最佳论文 OmniTacTune（arXiv:2607.03723），提出冻结视觉策略底座并外挂在线 SAC 残差策略的策略无关接口，在 GelSight Mini 视触觉闭环下通过 40–80 分钟真机强化学习显著提升富接触操作成功率（[学术主页](https://haodezhang.github.io/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

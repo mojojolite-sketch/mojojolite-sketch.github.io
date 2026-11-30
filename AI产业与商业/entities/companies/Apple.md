@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Web（Apple）：[机构／作者主页](https://www.apple.com/) · 登记对象 `digest-publisher-9e49cf4943550ed15085ca1e`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Apple Inc.（NASDAQ: AAPL）创立于 1976 年，总部位于美国加州库比蒂诺，现任 CEO 为 Tim Cook。
+- 核心业务与生态：围绕 iPhone、Mac、iPad 与穿戴设备构建软硬一体终端底座，叠加自研 Apple Silicon（A 系列、M 系列及 C1X/N1 基带与无线芯片）、操作系统及服务生态。
+- 产业与研究动态：截至 2024 年 10 月，Apple Pay 十周年已覆盖 78 个市场及 11,000+ 银行与卡网伙伴；2026 年硬件供应链传闻聚焦 iPhone Air 2 与 iPhone 18 相机模组及 2nm A20 Pro 演进。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

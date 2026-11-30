@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official（Archon Robotics）：[机构／作者主页](https://www.archon.tech/) · 登记对象 `digest-publisher-0e7da4baf8422a0a05f23d52` — 源策未来官网。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：源策未来（Archon Robotics），创立于 2026 年 4 月，研发总部位于中国上海徐汇区漕河泾开发区。
+- 核心团队：由香港大学助理教授李弘扬（UniAD CVPR 2023 最佳论文主导者）创立，联合创始人包括 AI 负责人陈立（UniAD 一作）与 CEO 李天羽，核心成员具备自动驾驶端到端与大模型工程背景。
+- 核心技术：专注通用全身具身大脑（Whole-Body Intelligence）；2026-10-30 发布全身控制基座 Anchor 1（arXiv:2611.00193），以 50 Hz 骨盆/双腕/双踝五部位稀疏参考绕过在线重定向，并在 Unitree G1 实机解耦 FSQ 意图与 FK 误差（[官网](https://www.archon.tech/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

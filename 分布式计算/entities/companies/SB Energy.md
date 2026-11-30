@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（SB Energy）：[机构／作者主页](https://sbenergy.com/) · 登记对象 `digest-publisher-62905ed607cd08e08f056ad8` — • 软银集团旗下能源与AI数据中心基础设施开发平台。 • 主导俄亥俄州10GW PORTS-Pike园区（OpenAI包销8GW-IT）。 • 规划配套9.2GW天然气发电，涉Musk点名燃机订单争议。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 机构定位与管理层：软银集团（SoftBank Group）旗下能源与超大规模 AI 数据中心基础设施开发平台（SB Energy Global），总部位于加州红木城（Redwood City），由联席 CEO Rich Hossfeld 领衔，已向美国 SEC 递交 S-1 招股书推进 Nasdaq 上市。
+- 核心园区与客户绑定：战略重心从早期可再生能源开发全面转向「自带电源（Power-First）超算园区」，深度绑定 OpenAI 与 Stargate 生态——主导规划俄亥俄州 10 GW PORTS-Pike 园区（其中 OpenAI 包销 8 GW-IT），并在德州等地推进 GW 级设施布局。
+- 供电规划与落地瓶颈：据 FERC 文件及公开披露，PORTS-Pike 配套规划 77 台 GE Vernova 燃气轮机（合计 9.91 GW），旨在绕开传统电网排队；但当前园区仍面临空气环保许可、天然气供气管线与项目融资审批制约，其 16 台高价过渡移动燃机（TM2500）槽位调整亦引发市场对 Stargate 并网延期及建设贷折价的关注。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official IR（Intuit）：[机构／作者主页](https://investors.intuit.com/) · 登记对象 `digest-publisher-af682910e87dce0dd8d4d05a` — SEC EDGAR 为采集渠道，不登记为公司实体
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：1983 年由 Scott Cook 与 Tom Proulx 创立，总部位于美国加州 Mountain View，纳斯达克上市公司（NASDAQ: INTU），现任 CEO 为 Sasan Goodarzi。
+- 主营业务：面向个人与中小企业的财税金融软件平台，核心产品包括报税工具 TurboTax、财务软件 QuickBooks 及信用平台 Credit Karma。
+- 关键进展：2026 年 11 月（Q1 FY27）签署协议以 \$3.68B 企业价值向 Bending Spoons 出售 Mailchimp（回笼约 \$3.31B 净现金并换取约 \$3.68 亿锁仓股权），聚焦核心金融 AI。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

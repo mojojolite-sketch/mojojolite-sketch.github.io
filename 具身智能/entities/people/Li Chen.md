@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Li Chen）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Li) · 登记对象 `digest-publisher-a4c0d58cc88704e37df6a76e` — 源策未来联合创始人及项目负责人。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 创业身份与职务：陈立，具身智能创业公司源策未来（Archon Robotics）联合创始人兼项目负责人（Project Lead），所在核心团队成员（包括李弘扬 Hongyang Li、李天羽 Tianyu Li、乔宇 Yu Qiao 及 VLA 集成成员 Modi Shi 等）具备端到端自动驾驶框架 UniAD 与华为 ADS 4.0 研发背景。
+- 核心研发工作：作为项目负责人与第一联络作者主导发表源策未来全身控制（WBI）基础模型论文《Anchor 1》（arXiv:2611.00193，32 页技术报告与官网研究页于 2026 年 10 月底发布）。
+- 技术贡献：针对人形机器人在弯腰取物、半跪与移动搬运中在线全关节重定向易漂移失稳的问题，提出「T-pose 尺度校准 5 部位稀疏人体参考 + 离线筛选轨迹分布 + 编解码器显式误差反馈解耦」架构，基于 1,081.37 小时混合动捕与遥操语料在 Unitree G1 实机以 50 Hz 频率实现 0.06 秒低前瞻精准控制。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

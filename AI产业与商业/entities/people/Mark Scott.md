@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv Author Index（Mark Scott）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Scott%2C+Mark) · 登记对象 `digest-publisher-2d516766c7f9766188c4ffc3`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份与现任职务：Mark E. Scott 为边缘物理 AI 与情报视频分析公司 Airship AI Holdings, Inc.（NASDAQ: AISP）首席财务官（CFO）、董事会秘书兼财务主管，自 2021 年 11 月起任临时 CFO 并于 2024 年 3 月转正，与董事长兼 CEO Victor Huang 共同组成核心高管团队。
+- 财务治理与业绩节点：主导 Airship AI SPAC 上市后的合规披露与资本结构管理；截至 2026Q3 末，公司以 64 名全职员工实现单季营收 \$6.23M（同比增 429%）、在手已验证积压订单达 \$30.6M（含美国国土安全部 DHS \$29.0M 固定总价合同）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

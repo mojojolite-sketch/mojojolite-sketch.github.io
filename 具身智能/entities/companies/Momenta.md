@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 机构官网（Momenta）：[机构／作者主页](https://www.momenta.ai/) · 登记对象 `digest-publisher-e8dea3bd3072a75a6e563c84` — • 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 2026年7月港股IPO市值超700亿港元。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2016 年 9 月由前微软亚研院与商汤研发高管曹旭东创立，采取苏州与北京双总部运营，2026 年 7 月于香港联交所主板上市（6880.HK）。
+- 主营业务：量产智能驾驶与 Robotaxi 全栈软件方案商，依托 Three Pillars（Adaptor / Framework / Box）标准化工具链向主机厂提供技术开发与按台量产许可服务。
+- 关键进展：招股书显示量产许可收入占比升至 2025 年的 40.1%（9.68 亿元），带动整体毛利率从 2023 年 17.5% 跃升至 71.6%。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - 公司官网（肽为生物 (Peptway)）：[机构／作者主页](https://www.peptway.com/) · 登记对象 `digest-publisher-d7c03df3d6967b08e4c4cd7d` — 杭州肽为生物科技有限公司（Hangzhou Peptway Biotechnology Co., Ltd.），2024年11月25日成立于杭州余杭区，由MIT归国学者李承喜与联合创始人吕淼（法定代表人）创立，聚焦AI驱动的高通量环肽/多肽自动化合成仪（CycloBot）、原创固载连接子化学（DAN/PMDA）与环化预测平台（CycloPepper）。
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：杭州肽为生物科技有限公司，2024 年 11 月 25 日成立于杭州市余杭区，由 MIT 归国学者李承喜（首席科学家）与吕淼（CEO 兼法定代表人）联合创立。
+- 主营业务：AI 驱动的高通量环肽及多肽自动化合成平台，核心技术包括自动化快流合成仪 CycloBot、原创 DAN/PMDA 固载连接子化学与环化预测平台 CycloPepper。
+- 关键进展：已获道生资本数百万种子轮及风物资本领投、上海天使会与添宥投资跟投的数千万元天使轮融资，并发表 JACS 核心化学论文。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司管理层主页（Alex Lonsberry）：[机构／作者主页](https://www.path-robotics.com/about) · 登记对象 `digest-publisher-a09433e37a9a6d6c2407d627` — Path Robotics联合创始人兼CTO，Case Western Reserve University机械工程本博校友（CWR '09, GRS '12）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与任职：Path Robotics 联合创始人兼 CTO，拥有凯斯西储大学（Case Western Reserve University）机械工程学士（2009）与博士（2012）学位。
+- 创业与核心产品：2018 年与兄长 Andrew Lonsberry 在美国俄亥俄州哥伦布市共同创立工业物理 AI 公司 Path Robotics，主导将三维视觉、物理建模与自主决策嵌入工业焊接机器人系统（AF-1、AW-3 及移动平台 Rove）。
+- 商业里程碑：推动公司在制造与造船重工场景落地（包括与 HII 签订长期绩效协议），E 轮融资 \$3 亿后公司估值达 \$24.5 亿。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

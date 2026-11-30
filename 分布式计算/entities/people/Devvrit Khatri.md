@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arxiv（Devvrit Khatri）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Khatri%2C+Devvrit) · 登记对象 `digest-publisher-89a3bfe6c1575cb4e6400824` — UT Austin / Meta；ScaleRL (arXiv:2510.13786) 第一作者
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与履历：Devvrit Khatri，得克萨斯大学奥斯汀分校（UT Austin）计算机科学博士，师从 Inderjit Dhillon 教授；研究期间曾任 Meta 学生研究员（与 Rishabh Agarwal 合作）及 Google/DeepMind 学生研究员，并为 Mirendil 创始成员。
+- 代表学术成果：涵盖大规模向量检索系统 DiskANN、弹性推理架构 MatFormer，以及作为第一作者发表的 ICLR 2026 Oral 论文 ScaleRL（《The Art of Scaling Reinforcement Learning Compute for LLMs》，arXiv:2510.13786），通过超 40 万 GPU 小时消融确立大模型 RL 算力 Sigmoid 缩放定律与异步流水线规范。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

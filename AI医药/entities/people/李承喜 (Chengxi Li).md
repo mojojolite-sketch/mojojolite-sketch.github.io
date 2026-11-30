@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 浙江大学个人主页（李承喜 (Chengxi Li)）：[机构／作者主页](https://person.zju.edu.cn/chengxili) · 登记对象 `digest-publisher-35cf5015b6715a976b2f62eb` — 浙江大学化学工程与生物工程学院「百人计划」研究员、博导，2018-2022年于MIT Bradley L. Pentelute与Stephen L. Buchwald实验室从事博士后研究，杭州肽为生物（Peptway）创始人兼首席科学家。
 
+<!-- curated-profile:begin -->
+## 0. 人物核心画像
+
+- 职务与履历：浙江大学化学工程与生物工程学院「百人计划」研究员、博士生导师、药学工程研究所副所长；2018–2022 年于 MIT Bradley L. Pentelute 与 Stephen L. Buchwald 实验室从事博士后研究，曾与 Sarepta Therapeutics 合作在 Nature Communications（2021）发表 PMO 快流合成论文。
+- 产业创业：2024 年 11 月在杭州联合创立肽为生物（Peptway）并任首席科学家，推动 DAN/PMDA 连接子化学与环肽自动化快流合成仪 CycloBot 商业化。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

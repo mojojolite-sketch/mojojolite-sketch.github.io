@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（OnePWR Solutions）：[机构／作者主页](https://www.onepwrsolutions.com/) · 登记对象 `digest-publisher-9ca56c021fb1350fa8a9898f` — • 总部位于德克萨斯州圣安东尼奥的交钥匙（Turnkey）分布式微电网与表后主力电源开发商；联合创始人兼首席商务官 Antti Ekqvist 曾任卡特彼勒全球海事与离岸业务总监及内部“资产金融解决方案（AFS）”大型机组预定计划核心架构师。 • 凭借核心高层资源于 2024 年锁定卡特彼勒 1.7 GW 机组排产位，并于 2026 年 3 月联合卡特彼勒与 Vero3 宣布 500 MW 低碳数据中心电源项目；2026 年 9 月因开发商融资环境收紧，将 1.7 GW 卡特彼勒设备订单及安装工程能力以 34 亿美元直接转让给原定买电客户 Anthropic。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：OnePWR Solutions 总部位于美国德克萨斯州圣安东尼奥，CEO 为 David Coker，联合创始人兼首席商务官（CCO）Antti Ekqvist 曾任卡特彼勒（Caterpillar）全球海事与离岸业务总监及资产金融解决方案核心架构师。
+- 核心业务：交钥匙（Turnkey）分布式微电网与表后（Behind-the-Meter）主力电源开发商，服务工业及超大规模数据中心绕开公共电网排队约束。
+- 关键交易：2024 年锁定卡特彼勒 1.7 GW 机组排产槽位，2026 年 3 月联手卡特彼勒与 Vero3 宣布 500 MW 数据中心电源项目，2026 年 9 月将 1.7 GW 设备订单及安装工程能力以 \$34 亿转让予 Anthropic。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》

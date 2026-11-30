@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Website（Noitom Robotics）：[机构／作者主页](https://noitomrobotics.com/) · 登记对象 `digest-publisher-a942e79c5fe0a344bf39cab2` — Noitom Robotics官网主域入口。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：Noitom Robotics（诺亦腾机器人）由诺亦腾联合创始人兼 CTO 戴若犁（中国科大本科、香港中文大学博士；诺亦腾创立于 2012 年，总部北京）带队独立孵化，专注具身智能高质量训练数据与基础设施。
+- 数据基建矩阵：在深圳龙华建成万平米级光学—惯性—电磁混合动捕基地（HiPHI-MOV）与高密度近身交互舱（HiPHI-OM），并自研荒野双鱼眼头显（ITW+）。
+- 开源与技术路径：发布 ModalityNet 计划与 World Compiler 时空补全编译器，并于 2026 年 8 月在 Hugging Face 开源 617.5 小时 HiPHI 基准数据集（arXiv:2608.16222）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

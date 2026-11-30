@@ -8,6 +8,12 @@
   - Official Site（Foxglove）：[机构／作者主页](https://foxglove.dev/) · 登记对象 `digest-publisher-c8925a82ccf8b124f655db7e` — Foxglove 产品官网与文档体系母体入口
   - YouTube（Foxglove）：[账号主页](https://www.youtube.com/@foxglovedev) · 登记对象 `digest-publisher-b04e0dcc19c5e21b925203df` — 官方直播与技术演示频道
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2021 年，总部位于美国加州旧金山，由前 Cruise 基础设施总监 Adrian Macneil（CEO）与前 Cruise 工程师 Roman Shtylman（CTO）联合创立。
+- 核心产品：面向机器人与具身智能团队的可视化及数据基础设施平台，围绕 MCAP 日志格式构建 Foxglove Studio、机端断点上传代理 Foxlet、事件驱动自动化管线 Automations 及零拷贝版本化数据集 Datasets（提供直连 PyTorch/Ray 的 Python SDK），解决多传感器日志检索与模型数据血缘追踪痛点（[官网](https://foxglove.dev/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

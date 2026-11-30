@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Substack（Raghu Raghuram）：[账号主页](https://substack.com/@raghuraghuram1) · 登记对象 `digest-publisher-16080bb0e46cae49dd5673dd` — 前 VMware CEO，现 a16z 普通合伙人。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与投资方向：2025 年 10 月加入风险投资机构 Andreessen Horowitz（a16z），担任管理合伙人兼普通合伙人（Managing Partner & General Partner），横跨 AI 基础设施与成长期（Growth）投资团队，重点布局企业级 AI、云基础设施与物理世界机器人（曾领投 Tutor Intelligence、Eka Robotics），并联合主持《The a16z Show》。
+- 过往高管履历：2003 年加入 VMware 并任职二十年，历任产品副总裁、软件定义数据中心（SDDC）总经理及首席运营官（COO），主导 Nicira 并购与多云架构转型；2021 年至 2023 年出任 VMware CEO，领导公司从戴尔分拆独立运营，直至 2023 年底完成与博通（Broadcom）的 \$69B 并购。
+- 早年经历：研究生毕业后由 Ben Horowitz 招募进入 Netscape 担任产品经理，长期深耕虚拟化、数据中心基础架构与企业软件规模化运营。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,14 @@
 - 关联账号与官方入口：
   - Official Website（Skild AI）：[机构／作者主页](https://www.skild.ai/) · 登记对象 `digest-publisher-9a718759ea04e911036385b8` — 官方公司与模型发布入口
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 创立团队：2023 年创立于匹兹堡，由 CMU 教授 Deepak Pathak（CEO）与 Abhinav Gupta（President）创办，专注跨本体通用机器人大脑。
+- 核心模型：Skild Brain 与 S1（2026 年 9 月）直接从传感器输出 100 Hz 关节指令，结合 10 万小时精选数据的视频上下文学习（单条演示驱动 10 分钟未见长程操作）与 Physical Self-Play RL 后训练，工业交付采用纯视觉+夹爪加小样本微调。
+- 商业部署：深度集成 NVIDIA Physical AI 全栈（Cosmos/Isaac Lab/共研 Newton 求解器/TensorRT），与 Foxconn 在休斯敦工厂开展 Blackwell 装配（3 小时微调达 100% 准确率），覆盖 LG CNS、三井食品包装、仓库抓取与西海岸配送，累计 60 余项合作。
+- 里程碑与融资：首个商用部署 10 个月后自报年化营收突破 \$100M，2026 年 4 月收购 Zebra Technologies 机器人自动化业务（原 Fetch Robotics）补充安全认证与部署团队；估值达 \$14B 级，投资方含 SoftBank、Lightspeed、Coatue、Sequoia、NVIDIA 与 Bezos Expeditions。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

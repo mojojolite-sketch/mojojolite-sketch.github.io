@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Bloom Energy）：[机构／作者主页](https://www.bloomenergy.com/) · 登记对象 `digest-publisher-ca645655acba1615e2925131` — • 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW）。 • 受园区天然气管道延误影响面临交付与并网节奏顺延。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 2001 年（前身为 Ion America），总部位于美国加州圣何塞，创始人兼 CEO 为 KR Sridhar，纽交所上市（NYSE: BE）。
+- 核心产品：固体氧化物燃料电池（SOFC）现场发电系统（Bloom Energy Servers），可在无需传统燃烧或漫长电网并网排队的前提下，利用天然气、沼气或氢气为算力中心提供表前/表后微电网电力。
+- 产业动态：签约参与 Stargate 关联项目 Project Jupiter 微电网供电（最高规划 2.45 GW、已签约 1.2 GW），但园区供气支线路权受阻使项目交付与并网节奏面临延期风险（[官网](https://www.bloomenergy.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》

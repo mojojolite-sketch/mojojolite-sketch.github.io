@@ -8,6 +8,13 @@
   - arXiv Author Index（Li Fei-Fei）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) · 登记对象 `digest-publisher-c2215bdb9449a5c0b4dcf6ce`
   - 个人学术主页（李飞飞 (Fei-Fei Li)）：[账号主页](https://profiles.stanford.edu/fei-fei-li) · 登记对象 `digest-publisher-edada1473326ad77b5d21e93` — 斯坦福大学红杉讲席教授、HAI 联席院长、ImageNet 与 BEHAVIOR 基准发起人，World Labs 联合创始人兼 CEO（2026-09-28 AMD 宣布以 \$8.2B 收购 World Labs 后拟任 AMD 执行副总裁兼首席科学家）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术地位与奠基工作：斯坦福大学红杉讲席教授（Sequoia Capital Professor）、斯坦福以人为本人工智能研究院（HAI）联席院长，计算机视觉大规模基准 ImageNet 及具身智能基准 BEHAVIOR 发起人，长期领导斯坦福视觉与学习实验室（SVL）。
+- 创业历程与并购动态：2024 年联合 Justin Johnson、Christoph Lassner 与 Ben Mildenhall 创立空间智能公司 World Labs 并任 CEO（推出 3D 空间生成模型 Marble 与 1440p 长程交互世界模型 Atlas）；2026 年 9 月 28 日 AMD 宣布以约 \$8.2B 全股票收购 World Labs，交割后其拟出任 AMD 执行副总裁兼首席科学家。
+- 近期前沿科研：2026 年与 Yuke Zhu、Linxi "Jim" Fan 等合作发表 NVIDIA GEAR Lab 论文《RoboTTT》（arXiv:2607.15275，入围 CoRL 2026 最佳论文决赛），将测试时训练快权重植入流匹配机器人骨干以扩展 8,000 步视觉上下文。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》

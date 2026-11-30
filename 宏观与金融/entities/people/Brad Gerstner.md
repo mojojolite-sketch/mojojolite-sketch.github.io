@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - x（Brad Gerstner）：[账号主页](https://x.com/altcap) · 登记对象 `digest-publisher-de725e3637e03df88980f905` — Brad Gerstner (@altcap)
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 所属机构与职务：科技投资机构 Altimeter Capital 创始人、董事长兼 CEO，同时与 Bill Gurley 联合主持科技与资本市场播客 BG2 Pod。
+- 机构沿革：2008 年在波士顿创立 Altimeter Capital，目前在波士顿与加州门洛帕克/旧金山设有双核心办公室，横跨一级风投与二级市场科技股投资。
+- 近期动态：在 2026 年 11 月 TomorrowX Summit 上披露 Altimeter 拟向 Anthropic IPO 认购 \$50 亿，并就 AI 基础设施资本开支与二级市场估值对冲发表市场观点。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

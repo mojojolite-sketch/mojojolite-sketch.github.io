@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - linkedin（Kathleen Brandes）：[账号主页](https://www.linkedin.com/in/kathleenbrandes) · 登记对象 `digest-publisher-2fbb5c57a0a12f7a71251982` — MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，Adagy Robotics 联创
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与早期履历：毕业于麻省理工学院（MIT），曾入选 Forbes 30 Under 30 并联合创立 Adagy Robotics。
+- 产业工程背景：曾任波士顿动力（Boston Dynamics）与 Optimus Ride 机器人规划工程师，以及特斯拉（Tesla）Autopilot 自动变道与 Tesla Bot 端到端操作工程师。
+- 现任角色与动态：现任具身基础模型公司 Generalist AI 核心技术成员，2026 年 10 月在 Modal Runtime 2026 峰会系统披露公司面向百万小时（100 PB 原片）真实操作数据的五层端云采集训练基建。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

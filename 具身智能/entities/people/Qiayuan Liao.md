@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - arXiv（Qiayuan Liao）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) · 登记对象 `digest-publisher-c9eed9779fc7753a996b9f9f` — UC Berkeley BAIR 核心博士研究员（SuperMimic / BeyondMimic 一作）。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术归属与研究身份：加州大学伯克利分校（UC Berkeley）伯克利人工智能实验室（BAIR）博士研究员，长期专注于高动态人形机器人全身运动控制（Whole-Body Control）、模仿学习与可微物理世界模型方向，此前亦曾作为第一作者发表人形全身动作追踪工作 BeyondMimic。
+- 代表性研究成果：作为第一作者联合 Yiyang Shao、Junfeng Long、Kevin Zakka、Roberto Horowitz、Pieter Abbeel 与 Koushil Sreenath 发表论文《SuperMimic》（arXiv:2610.28480v3，2026 年 10 月提交），并斩获 CoRL 2026 最佳论文奖（Best Paper Award, Oral O7）。
+- 核心技术突破：在 SuperMimic 中提出以单个在线同步更新的可微物理世界模型替代传统无模型 PPO 大规模采样器，在 1 张 H100 上训练 3 小时即可超越 0.90 归一化回报，并在 2 张 H100 上以 9.8 小时覆盖 264.56 小时动作库且将全身控制算力消耗较无模型基线降低超 1,000 倍。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

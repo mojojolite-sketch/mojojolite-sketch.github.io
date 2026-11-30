@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - web（Andy Zeng）：[机构／作者主页](https://andyzeng.github.io/) · 登记对象 `digest-publisher-479c150a3b26c3506ab24937` — Princeton 博士，前 Google DeepMind 研究科学家（Transporter Nets、SayCan、Code as Policies、RT-2 核心作者）
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与早期履历：Andy Zeng，UC Berkeley 本科毕业，2019 年获普林斯顿大学计算机科学博士学位（研究视觉可抓握性与机器人操作）；此后加入 Google DeepMind 担任资深研究科学家（Staff Research Scientist）与机器人技术负责人。
+- 学术贡献：长期领衔大模型与机器人融合研究，为 Transporter Nets、SayCan、Code as Policies、PaLM-E 及 RT-2 等具身经典工作的核心作者。
+- 现任职务：离开 Google DeepMind 后联合 Pete Florence 等人创立 Generalist AI 并出任联合创始人兼首席科学家，主导 GEN-0/GEN-1/GEN-1.5 通用具身基础模型研发（[主页](https://andyzeng.github.io/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

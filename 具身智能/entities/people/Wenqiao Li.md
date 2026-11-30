@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - arXiv（Wenqiao Li）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Li%2C+Wenqiao) · 登记对象 `digest-publisher-6515bf2b269e77be0f1c3483` — 上海交通大学研究员/博士生，UVTA 共同第一作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 任职与归属：Wenqiao Li，上海交通大学（SJTU）博士生/研究员。
+- 库内代表成果：共同第一作者身份联合北京通用人工智能研究院（BIGAI）、Sharpa Robotics 与北京理工大学发表灵巧操作论文 UVTA（arXiv:2609.34182），自研 30 Hz 同步的 22-DoF 被动外骨骼与指尖 20 维 FSR 压阻手套采集 5,000 条人类触觉交互轨迹，并通过 VTPM 跨传感映射与未来触觉预测头显著提升 5 项高接触真机任务的阶段成功率。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

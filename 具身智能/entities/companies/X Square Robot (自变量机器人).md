@@ -9,6 +9,14 @@
   - Hugging Face（x-square-robot）：[账号主页](https://huggingface.co/x-square-robot) · 登记对象 `digest-publisher-23c96e4a42f4cfe8c19c1bcc` — 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重
   - Official Website（X Square Robot (自变量机器人)）：[机构／作者主页](https://x2robot.com/) · 登记对象 `digest-publisher-e706f6307c27883187aa8201` — 提供量子一号 Pro SDK、仿真与 WALL-API-1.0 接入规范
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：2023 年 12 月由王潜（CEO）与王昊（CTO）创立，总部位于中国深圳，获阿里云、字节跳动、美团、红杉中国与小米等机构投资。
+- 主营业务：专注通用具身智能大模型与轮式双臂机器人本体（量子一号 Pro / Quanta X1 Pro）研发。
+- 关键进展：2026 年 11 月发布基于 Qwen3.5 联合预训练的具身基础模型 WALL-OSS-1.0、WALL-API-1.0 接口与高性能并发推理引擎 XInfer，并提出 System 2/1/0 三层 XR Harness 监督架构。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》

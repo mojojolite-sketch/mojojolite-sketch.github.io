@@ -8,6 +8,13 @@
   - GitHub（Charlie O'Neill (GitHub)）：[账号主页](https://github.com/charlieoneill11) · 登记对象 `digest-publisher-40f4a172ec362b370d35f8de` — 公开研究代码与实验仓库。
   - Official Website（Charlie O'Neill）：[机构／作者主页](https://charlesponeill.com/) · 登记对象 `digest-publisher-9d81355d24831a3a7d492d60` — Baseten 联合研发负责人、Base Labs 主理人、Parsed 联合创始人
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务：Charlie O'Neill，推理与训练基础设施平台 Baseten 联合研发负责人，兼任 Baseten 旗下开源研究实验室 Base Labs 主理人。
+- 创业与并购履历：曾联合创立专注大模型强化学习、后训练与持续学习的初创公司 Parsed 并任首席科学家；2025 年 12 月 Baseten 收购 Parsed 后，其团队并入 Baseten 负责模型后训练、沙盒评估与 Serverless RL 平台建设。
+- 近期研究：主攻领域专精开源小模型（sub-80B）后训练经济学、RL 异步权重增量同步（Delta Weight Sync）及 Transformer+RL 弱递归自改进边界分析（[个人主页](https://charlesponeill.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

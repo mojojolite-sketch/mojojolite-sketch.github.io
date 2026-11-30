@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 官方网站（SpaceX）：[机构／作者主页](https://www.spacex.com/) · 登记对象 `digest-publisher-726772aa9e99f18f3d418d29` — 全球商业航天与超级智能（SpaceXSI，整合 xAI 与 Cursor）母体公司。
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 公司概况与主营业务：Space Exploration Technologies Corp. 由 Elon Musk 于 2002 年创立，总部位于加州 Hawthorne，主营可回收商业航天发射（Falcon 9 / Falcon Heavy / Starship）与低轨卫星互联网 Starlink；2026 年 6 月 11 日以每股 \$135.00 完成 IPO（代码 SPCX）。
+- AI 与超级智能整合：2026 年 2 月合并吸收 xAI 组建 SpaceXSI（x.ai），并于 2026 年 8 月以 \$60B 收购 AI 编程工具 Cursor（Anysphere），内部大规模推进 Grok Bot 与开源工具链 pstack。
+- 算力集群与能源基建：在田纳西州孟菲斯与密西西比州 Southaven 推进 Colossus 超算集群，通过自采移动/航改/重型燃机（含 APR Energy、Solaris、Doosan 380MW 与 FTAI 1GW 订单）及向 Google Cloud 长租 GPU 支撑地面算力；同时以表外算力供应商身份与 Anthropic 签下最高 \$120.5B 协议，并推进 StarMind AI1 轨道算力规划。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》

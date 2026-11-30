@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Personal Academic Homepage（Rui Zhou）：[机构／作者主页](https://zhourui9813.github.io/) · 登记对象 `digest-publisher-cf349070749aac88f960d935` — 香港科技大学博士生，师从 Sirui Han 与 Yike Guo；武汉大学 2026 届工学学士（GPA 3.95/4.00），曾任清华 IIIS EVAR Lab 及 PKU/BAAI 实习生。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 教育与师承：香港科技大学（HKUST）2026 级人工智能博士生（导师为韩斯睿 Sirui Han 与郭毅可 Yike Guo）；2026 届武汉大学电子信息工程学士（GPA 3.95/4.00），本科期间曾任清华大学 IIIS EVAR Lab（高阳）及北京大学/BAAI（张尚杭）研究实习生。
+- 研究方向与成果：聚焦第一视角人类示范向双臂灵巧移动操作的跨本体迁移，系 CoRL 2026 论文 DexRoam（arXiv:2609.35761）共同第一作者，并参与发表 MotionTrans（ICRA 2026）与 STAG-VIO（IROS 2026）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

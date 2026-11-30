@@ -82,6 +82,6 @@ Dwarkesh Patel 将前沿模型近年在数学领域的快速突破作为前瞻�
 来源缺口：
 
 - `unavailable`：沙盒内无法直接拉取 dwarkesh.com 全页 HTML 原文，长文完整逐字行文与全部脚注待补充核验 [线索](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development)
-- `not_disclosed`：Anthropic“26% 研发由 Claude 主导”与 OpenAI 日均 \\\$7,000+ 智能体消耗的严格分母定义及任务难度分级未对外公开全部原始日志 [线索](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development)
+- `not_disclosed`：Anthropic“26% 研发由 Claude 主导”与 OpenAI 日均 \$7,000+ 智能体消耗的严格分母定义及任务难度分级未对外公开全部原始日志 [线索](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development)
 
 [返回赛道总览](../赛道总览.md#digest-5f23e2ff9fbcde4c) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

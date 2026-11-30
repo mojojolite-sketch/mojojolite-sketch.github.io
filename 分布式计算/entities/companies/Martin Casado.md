@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - X（Martin Casado）：[账号主页](https://x.com/martin_casado) · 登记对象 `digest-publisher-a79e733c868fdabc5ce19f71` — 主导 a16z 基础设施投资。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 身份说明：Martin Casado 为自然人投资人及软件工程师（工作表暂按公司类别登记），现任风险投资机构 Andreessen Horowitz（a16z）普通合伙人（General Partner），主导企业软件与 AI 基础设施投资。
+- 创业与高管履历：斯坦福大学博士毕业期间联合开创软件定义网络（SDN / OpenFlow），2007 年联合创立 Nicira Networks 并任 CTO；2012 年 VMware 以 \$12.6 亿收购 Nicira 后出任 VMware 高级副总裁兼网络与安全事业部总经理（将 NSX 业务推至 \$6 亿年化收入），2016 年回归 a16z 担任 GP（[X 主页](https://x.com/martin_casado)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

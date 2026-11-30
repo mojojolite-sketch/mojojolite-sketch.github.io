@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 个人学术主页（Phillip Isola）：[机构／作者主页](https://web.mit.edu/phillipi/) · 登记对象 `digest-publisher-65bad6dc84b406f9646743a2` — • MIT EECS副教授，计算机视觉与表征学习知名学者。 • 2024年提出柏拉图表征假说（PRH），引发跨模态表征收敛广泛讨论。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 学术任职与背景：Phillip Isola 为麻省理工学院（MIT）电气工程与计算机科学系（EECS）及 CSAIL 副教授，博士毕业于 MIT。
+- 核心研究贡献：在计算机视觉、图像生成与自监督表征学习领域影响深远，代表作包括 pix2pix、CycleGAN 及对比表征学习对齐度与均匀性理论（Alignment and Uniformity）。
+- 近期理论工作：2024 年联合提出「柏拉图表征假说（Platonic Representation Hypothesis, PRH）」，主张不同模态与架构的大模型在规模扩展下正收敛至共享的底层现实统计表征；该假说于 2026 年 10 月在 Randall Balestriero 与 Yann LeCun 的 LeJEPA 研究中被进一步实证延展。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》

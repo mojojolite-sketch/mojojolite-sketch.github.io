@@ -8,6 +8,13 @@
   - GitHub（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1`
   - 机构官网（Horizon Robotics）：[机构／作者主页](https://www.horizon.auto/) · 登记对象 `digest-publisher-e83ce7bc5a68294c63f220d5`
 
+<!-- curated-profile:begin -->
+## 公司概况与核心档案
+- 公司概况与资本市场地位：地平线机器人（Horizon Robotics）由前百度深度学习研究院副院长余凯博士于 2015 年创立，总部位于北京，专注于乘用车高级辅助驾驶（ADAS）与高阶自动驾驶（AD）软硬一体计算方案（征程 Journey 系列芯片），并于 2024 年 10 月 24 日在香港联交所主板挂牌上市（HKEX: 09660）。
+- 具身智能与世界模型布局：除车载智驾主业外，研发团队（苏志忠、王新疆、刘流等）积极拓展人形机器人全身运动控制与具身数据缩放定律研究。
+- 代表性开源与学术成果：2026 年 5 月发布人形全身运动追踪基础模型 HoloMotion-1 技术报告（arXiv:2605.15336），并开源训练仿真套件 HoloMotion 及生成式 3D 物理引擎 EmbodiedGen；2026 年 10 月联合复旦大学（吴祖煊、孙志浩团队）发表 Ego4WAM（arXiv:2609.40341），系统量化第一视角人类视频与仿真数据在世界-动作模型中的对齐边界。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》

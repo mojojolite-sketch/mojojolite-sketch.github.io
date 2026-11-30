@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 公司官网（Novo Nordisk）：[机构／作者主页](https://www.novonordisk.com/) · 登记对象 `digest-publisher-764fe6bd4ab0ac1022f62d9a` — 全球GLP-1与多肽药物巨头诺和诺德，与MIT Pentelute实验室及Broad研究所在口服多肽、自动化大分子合成及靶向递送领域开展长期联合研发。
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于 1923 年（1989 年合并组建现 Novo Nordisk A/S），总部位于丹麦鲍斯韦（Bagsværd），现任总裁兼 CEO 为 Maziar Mike Doustdar（2025 年 8 月接任），在哥本哈根及纽交所上市（NYSE: NVO）。
+- 核心业务：全球糖尿病、减重及代谢疾病治疗龙头，凭借 GLP-1 受体激动剂与多肽药物管线占据全球领先份额。
+- 科研合作：长期联合 MIT Brad Pentelute 实验室与 Broad 研究所开展口服多肽递送、自动化大分子流合成与靶向化学改造合作（[官网](https://www.novonordisk.com/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》

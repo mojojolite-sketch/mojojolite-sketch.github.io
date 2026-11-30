@@ -69,11 +69,11 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
   > Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar Publishers: Heron Power Electronics & Intersect (Intersect Power) Published: 2026-11-12 Primary URL: — 原文提取
   > One in Morgan Hill, California (a 286,000-square-foot automated facility targeting initial mass production in late 2027 and ramping toward 40 GW annual capacity, or ~10,000 units per year). Deliveries for Intersect projects are — 原文提取
 
-归属与范围：Heron Power Electronics（前 Tesla 高管 Drew Baglino 创立，2025-05 融 \\\$38M A 轮、2026-02 融 \\\$140M B 轮）于 2026-11-12 宣布，Alphabet 旗下开发商 Intersect（CEO Sheldon Kimber）在历时 18 个月共研后正式预订 1.5 GW Heron Link 产能，2028 年起由加州 Morgan Hill 占地 286,000 sq ft 的 Heron Factory One（目标年产 40 GW）交付；Heron Link 为 5 MW（5.5 MVA）模块化 SiC 固态中压转换平台，以 98.6% DC-to-MV 效率直出 34.5 kV 中压交流电，旨在替代面临 18–36+ 个月交期瓶颈的传统 60 Hz 油浸式升压变压器。
+归属与范围：Heron Power Electronics（前 Tesla 高管 Drew Baglino 创立，2025-05 融 \$38M A 轮、2026-02 融 \$140M B 轮）于 2026-11-12 宣布，Alphabet 旗下开发商 Intersect（CEO Sheldon Kimber）在历时 18 个月共研后正式预订 1.5 GW Heron Link 产能，2028 年起由加州 Morgan Hill 占地 286,000 sq ft 的 Heron Factory One（目标年产 40 GW）交付；Heron Link 为 5 MW（5.5 MVA）模块化 SiC 固态中压转换平台，以 98.6% DC-to-MV 效率直出 34.5 kV 中压交流电，旨在替代面临 18–36+ 个月交期瓶颈的传统 60 Hz 油浸式升压变压器。
 
 来源缺口：
 
 - `unavailable`：heronpower.com 官方新闻稿完整 HTML 原文未在沙箱中直接下载，公告引语全文及附件参数系通过 search\_web 对 heronpower.com、globenewswire.com、canarymedia.com 及 latitudemedia.com 多源检索核实。 [线索](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
-- `not_disclosed`：双方未披露 1.5 GW 产能预订协议的合同总金额、每瓦/每千瓦单价（\\\$/W）、预付款定金比例、光储配比明细，以及 2028 年交付期的分季度爬坡节奏与未履约赔付条款。 [线索](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
+- `not_disclosed`：双方未披露 1.5 GW 产能预订协议的合同总金额、每瓦/每千瓦单价（\$/W）、预付款定金比例、光储配比明细，以及 2028 年交付期的分季度爬坡节奏与未履约赔付条款。 [线索](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
 
 [返回赛道总览](../赛道总览.md#digest-524903d36f995ee4) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

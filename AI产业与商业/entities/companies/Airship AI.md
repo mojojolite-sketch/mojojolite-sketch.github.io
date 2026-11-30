@@ -8,6 +8,14 @@
   - Official IR（Airship AI）：[机构／作者主页](https://ir.airship.ai/) · 登记对象 `digest-publisher-f5506994f3b82fcaebcd598e` — NASDAQ: AISP官方IR新闻稿发布源
   - Official Site（Airship AI）：[机构／作者主页](https://airship.ai/) · 登记对象 `digest-publisher-af504fef746e646bee41e9b0` — 公司主体官网
 
+<!-- curated-profile:begin -->
+## 0. 公司核心画像
+
+- 基本信息：Airship AI Holdings, Inc. 创立于 2003 年，总部位于美国华盛顿州 Redmond，纳斯达克上市公司（NASDAQ: AISP），联合创始人 Victor Huang 任董事长兼 CEO。
+- 主营业务：面向联邦执法、国防与公共安全机构的边缘 AI 视频、传感器融合及数据管理平台（Acropolis / Outpost），客户高度集中于美国国土安全部（DHS）、CBP 与司法部。
+- 关键进展：2026 年 10 月斩获 DHS \$29.0M 固定总价大单，Q3 末已验证合同积压订单创下 \$30.6M 新高。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - 机构官网（Siemens）：[机构／作者主页](https://www.siemens.com/) · 登记对象 `digest-publisher-350bf020b3671ac159d15bdb` — • 全球工业自动化、数字孪生与工业软件巨头（Siemens AG）。 • 2026年向Xometry战略投资5000万美元，在Designcenter与Xcelerator中内嵌AI制造报价引擎。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 基本信息：Siemens AG（西门子）创立于 1847 年，总部位于德国慕尼黑，现任总裁兼 CEO 为 Roland Busch，为全球工业自动化、电网电气化及工业软件龙头。
+- 工业软件与数字孪生：旗下核心平台包括 Siemens Xcelerator、Designcenter（CAD/CAM/CAE）及电子元器件供应链情报平台 Supplyframe。
+- AI 制造生态动作：2026 年 5 月向非标制造交易平台 Xometry 战略投资 \$5,000 万，将 Xometry 的 AI 可制造性分析、即时报价及 Thomas 采购网络原生嵌入 Designcenter 与 Xcelerator。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

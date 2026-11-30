@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（E2B）：[机构／作者主页](https://e2b.dev/) · 登记对象 `digest-publisher-7623d5417d4df89663df20a5` — 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux MicroVM），2025年7月完成 Insight Partners 领投 2,100 万美元 A 轮，服务 Perplexity、Hugging Face 与 Manus。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：E2B 创立于 2023 年，由 Vasek Mlejnsky 与 Tomas Valenta 联合创办，总部位于美国旧金山，定位为开源 AI Agent 云端代码执行沙盒基础设施服务商。
+- 核心技术路径：基于 AWS Firecracker 轻量级硬件微虚拟机（MicroVM），实现约 150 ms 启动完整隔离 Linux 环境，隔离多租户 AI Agent 执行不可信代码时的系统调用与内存边界。
+- 融资与客户生态：2025 年 7 月完成由 Insight Partners 领投的 \$21M A 轮融资，技术服务 Perplexity、Hugging Face 与 Manus 等头部 AI 应用。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
