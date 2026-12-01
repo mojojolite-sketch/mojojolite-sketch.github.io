@@ -118,6 +118,20 @@
 
 综合判断：自然意志的数十 PB 清洗湖仓（周 35 万小时）与 3D 重建算子在国内初创中形成了显著的短期工程身位，但其长期壁垒同时面对三重挤压——上游硬同步数采方案成熟带来的清洗环节商品化（Maxinsights / 光轮）、竞对算法侧绕开百万小时 20-DoF 伪动作重建（GR00T 2 掩码动作损失 / Dyna URR），以及纯视觉重建始终无法获取接触力的物理上限（对应 12 维基准手内操作仅 16.7%）。
 
+### 3.3 语言承重（Load-Bearing Language）与 Agentic 标注一手原文核对
+
+1. 预训练核心问题与一手原文（`NW-TR-2026-001` 第 4.3 节 `Prediction Is Not Understanding`，本地归档 `work/raw/ae36973d32cfb1597e40b73b6713c69ba81ec00c7f7b11aa3a026538858b7400` L652–653）：
+   - > "A model can fit the joint distribution of video and action and still ignore the instruction: in most clips the scene alone predicts what happens next, so language is the easiest signal to discard. Natura-1's pretraining makes language load-bearing. Using the fine-grained captions from our data pipeline, it is shaped so that a difference in stated intent yields a different predicted future, in video and action alike. In parallel, the model draws more fully on visual priors to read the scene an instruction refers to."
+
+2. 数据管线支撑这一机制的三项原文事实（第 4.1 节 L589、L597、L600；内部提示词工程与事件切分规则未披露，`not_disclosed`）：
+   - 共享上下文的 Agentic 标注（L597）：标注工作流采用每条 episode 内共享上下文的 agentic 架构，保证 `task goals`（任务目标）、`intermediate steps`（中间步骤）与 `individual actions`（单步动作）三层描述一致，并捕捉人-物-环境随时间的演化交互。
+   - 语义聚类与采集反馈调度（L600 + L589）：从 `semantic embeddings` 出发，结合聚类算法与 VLM 语义分析构建 `task and scene trees`（任务树与场景树），识别经验分布中的 `overrepresented` 与 `underrepresented` 区域，动态调整采样策略、供应商提案映射与采集优先级。
+   - 细粒度描述驱动未来分叉（L653）：预训练调用数据管线产出的 `fine-grained captions`，令陈述意图的差异导出不同的未来视频与动作预测分布，对抗视频/动作联合训练中的视觉惯性捷径。
+
+3. 实证生效区与能力边界（对照 12 维基准 `Base` vs `Agentic`）：
+   - 显式短指令与物体/组合绑定已见效（`Base` 工具与物体泛化 100.0%、空间与场景泛化 90.9%、组合泛化 73.7%）；
+   - 跨步规划与抽象目标推理仍存断层（`Base` 新动作泛化 29.4% vs `Agentic` 64.3%、规划 38.5% vs `Agentic` 55.6%，目标导向推理即便加 `Agentic` 也仅 35.4% 且均摊耗时从 63.16 s 翻倍至 139.31 s），表明细粒度预训练治住了显式短指令被视觉惯性忽略的问题，但尚未取代慢思考规划层。
+
 ---
 
 ## 4. 硬软解耦的真实供应链与物理约束（纯软件大脑的隐性成本）
