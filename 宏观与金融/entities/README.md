@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 1 | 1 | 1 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 21 | 22 | 16 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 5 | 2 | 2 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 25 | 23 | 17 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 6 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 7 | 7 | 6 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 8 | 9 | 7 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -23,9 +23,11 @@
 | iConnections | [website](https://www.iconnections.io/) | [查看档案](companies/iConnections.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
+| Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
+| U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | Vulcan Materials Company | [Official Website / Investor Relations](https://www.vulcanmaterials.com/) | [查看档案](companies/Vulcan%20Materials%20Company.md) |
 | 全国保証株式会社 | [Company Official Site](https://www.zenkoku.co.jp/) | [查看档案](companies/%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE.md) |
 | 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [查看档案](companies/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
@@ -39,7 +41,11 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
+| David Senra | [Official Site](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[x](https://x.com/davidsenra) | [Building Robinhood, Surviving GameStop & A \$5…](https://www.davidsenra.com/episode/vlad-tenev) | 1 | 1 | 3 | David Senra 播客官网 David Senra YouTube 频道 David Senra X 账号 | [查看档案](people/David%20Senra.md) |
+| Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
+| Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -51,13 +57,16 @@
 | Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | 1 | 1 | 3 | Anthropic 官方网站（对齐库内 Anthropic 主体） | [查看档案](companies/Anthropic.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [UK Companies House: G-RESEARCH LIMITED (09649…](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control) | 1 | 1 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
+| Citadel Securities | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Citadel%20Securities.md) |
 | CyrusOne | [Official Site](https://www.cyrusone.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | CyrusOne | [查看档案](companies/CyrusOne.md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [G-Research: Terms of Use & Legal Information …](https://www.gresearch.com/terms/) | 1 | 1 | 2 | — | [查看档案](companies/G-Research.md) |
+| GameStop | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GameStop.md) |
 | HSBC | [Official Site](https://www.hsbc.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | HSBC Holdings plc | [查看档案](companies/HSBC.md) |
 | Hyperliquid | [Official Site](https://hyperliquid.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Hyperliquid Layer-1 protocol official site | [查看档案](companies/Hyperliquid.md) |
 | iConnections | [website](https://www.iconnections.io/)、[youtube](https://www.youtube.com/@iconnections) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | LP-GP 资本对接平台与 TomorrowX Summit 主办方 TomorrowX Summit 官方频道 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) | 1 | 1 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
+| Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [Robinhood Markets, Inc. Form 10-Q (Q3 2026, P…](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) | 1 | 1 | 3 | Robinhood 官方 IR 入口 | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [Financial Crash Expert: Biggest Money Mistake…](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) | 1 | 1 | 1 | 官方音频播客主页 | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
@@ -65,6 +74,7 @@
 | Trade\[XYZ\] | [Official Site](https://trade.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Trade\[XYZ\] perpetuals platform | [查看档案](companies/Trade%5BXYZ%5D.md) |
 | Vulcan Materials Company | [Official Website / Investor Relations](https://www.vulcanmaterials.com/) | [Vulcan Materials Company FY2025 Form 10-K (Pe…](https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm) +1 | 1 | 2 | 2 | 美国最大建筑骨料生产商 (NYSE: VMC) | [查看档案](companies/Vulcan%20Materials%20Company.md) |
 | Xometry | [Official Website](https://www.xometry.com/)、[Company IR](https://investors.xometry.com/) | [Xometry, Inc. Form 10-Q for Q3 2026 (Period E…](https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm) +1 | 2 | 2 | 4 | Xometry 官网主体入口 Xometry 官方 IR 门户（SEC EDGAR 仅作采集管道不单独建实体） | [查看档案](companies/Xometry.md) |
+| Yahoo | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Yahoo.md) |
 | 全国保証株式会社 | [Company Official Site](https://www.zenkoku.co.jp/) | [全国保証株式会社 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）](https://www.zenkoku.co.jp/ir/library/tanshin.html) | 1 | 1 | 2 | 日本独立系住房贷款信用担保龙头，截至 2026-09 担保债务余额约 21.5 万亿–21.6 万亿日元 | [查看档案](companies/%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE.md) |
 | 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](companies/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
 | 株式会社高知銀行 (8416.T) | [Company IR Website](https://www.kochi-bank.co.jp/) | [高知銀行 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）及決算概要（I…](https://www.kochi-bank.co.jp/ir/kessan.html) | 1 | 1 | 2 | 日本高知县地方银行（第二地方银行协会成员），证券代码 8416。 | [查看档案](companies/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AB%98%E7%9F%A5%E9%8A%80%E8%A1%8C%20%288416.T%29.md) |
@@ -94,10 +104,11 @@
 | Bisnow | [Official Site](https://www.bisnow.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Bisnow National Data Center Capital Markets | [查看档案](labs/Bisnow.md) |
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [Business Breakdowns Episode 151: Vulcan Mater…](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Financial Times | [Official Site](https://www.ft.com/) | [The Reclusive Quant Billionaire Coming into t…](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) | 1 | 1 | 2 | — | [查看档案](labs/Financial%20Times.md) |
-| Founders Podcast | [web\_search\_only](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | — | [查看档案](labs/Founders%20Podcast.md) |
-| The Diary Of A CEO | [YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Financial Crash Expert: Biggest Money Mistake…](https://www.youtube.com/watch?v=GegpGb8a6Pw) | 1 | 1 | 1 | 一手播客官方 YouTube 主页 | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
+| Founders Podcast | [Official Site](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +1 | 2 | 2 | 4 | Founders Podcast 主站 | [查看档案](labs/Founders%20Podcast.md) |
+| The Diary Of A CEO | [YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Financial Crash Expert: Biggest Money Mistake…](https://www.youtube.com/watch?v=GegpGb8a6Pw) | 1 | 1 | 1 | The Diary Of A CEO 官方 YouTube 频道 | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](labs/The%20Guardian.md) |
+| U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | 日本銀行 (Bank of Japan) | [Central Bank Official Site](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Full…](https://www.boj.or.jp/en/research/brp/fsr/data/fsr261023a.pdf) | 1 | 1 | 2 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 
-待补账号入口：Bisnow (Dan Rabb)、Bisnow (Jon Banister)、Duquesne Family Office、SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.、全国保証株式会社 (7164.T)、日本銀行 (Bank of Japan)。
+待补账号入口：Bisnow (Dan Rabb)、Bisnow (Jon Banister)、Duquesne Family Office、Robinhood Markets, Inc.、SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.、全国保証株式会社 (7164.T)、日本銀行 (Bank of Japan)。

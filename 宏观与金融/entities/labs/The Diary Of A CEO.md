@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：一手播客官方 YouTube 主页
+- 核心定位与说明：The Diary Of A CEO 官方 YouTube 频道
 - 关联账号与官方入口：
-  - YouTube（The Diary Of A CEO）：[账号主页](https://www.youtube.com/@TheDiaryOfACEO) · 登记对象 `digest-publisher-d2a4fa2131d1b378c6cd1b0b` — 一手播客官方 YouTube 主页
+  - YouTube（The Diary Of A CEO）：[账号主页](https://www.youtube.com/@TheDiaryOfACEO) · 登记对象 `digest-publisher-d2a4fa2131d1b378c6cd1b0b` — The Diary Of A CEO 官方 YouTube 频道
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 

@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 36 | 40 | 27 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 66 | 155 | 42 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 7 | 9 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 25 | 32 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [👤 个人与学者 (People)](#people) | 39 | 41 | 28 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 67 | 159 | 43 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 7 | 11 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 33 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -18,6 +18,7 @@
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
 | 37signals | [Official Site](https://37signals.com/) | [查看档案](companies/37signals.md) |
+| AI + a16z | [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) | [查看档案](labs/AI%20%2B%20a16z.md) |
 | Anthropic | [Official Site](https://claude.com/) | [查看档案](companies/Anthropic.md) |
 | BeyondMath | [LinkedIn](https://www.linkedin.com/company/beyondmath/) | [查看档案](companies/BeyondMath.md) |
 | BeyondMath | [X (Twitter)](https://x.com/BeyondMathLtd) | [查看档案](companies/BeyondMath.md) |
@@ -38,8 +39,10 @@
 | Herdr | [GitHub](https://github.com/herdrdev) | [查看档案](companies/Herdr.md) |
 | Herdr | [Official Site](https://herdr.dev/) | [查看档案](companies/Herdr.md) |
 | IDEA研究院 (International Digital Economy Academy) | [arXiv](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) | [查看档案](people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) |
+| Ideogram | [Hugging Face](https://huggingface.co/ideogram-ai) | [查看档案](companies/Ideogram.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
+| Mohammad Norouzi | [X](https://x.com/mo_norouzi) | [查看档案](people/Mohammad%20Norouzi.md) |
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [查看档案](companies/moonbitlang.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [查看档案](companies/Omarchy.md) |
@@ -52,6 +55,7 @@
 | Surrogate Models | [Official Website](https://surrogatemodels.com/) | [查看档案](companies/Surrogate%20Models.md) |
 | Team Beef Studios | [Official Site](https://www.teambeefvr.com/) | [查看档案](companies/Team%20Beef%20Studios.md) |
 | WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [查看档案](companies/WhipScribe.md) |
+| Yoko Li | [X](https://x.com/stuffyokodraws) | [查看档案](people/Yoko%20Li.md) |
 | Zixuan Wu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) | [查看档案](people/Zixuan%20Wu.md) |
 | 视启未来 (Visincept) | [Official Site](https://visincept.com/) | [查看档案](companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) |
 
@@ -63,7 +67,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| Alex Heath | [substack](https://sources.news/) | [We are so early](https://sources.news/p/we-are-so-early) +3 | 4 | 4 | 7 | — | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/) | [We are so early](https://sources.news/p/we-are-so-early) +3 | 4 | 4 | 7 | Alex Heath 创办并主理的科技播客与通讯主站 | [查看档案](people/Alex%20Heath.md) |
 | Arjun Guha | [arXiv](https://arxiv.org/search/?searchtype=author&query=Guha%2C+A) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Arjun Guha, Northeastern University | [查看档案](people/Arjun%20Guha.md) |
 | Barry McCardel | [X](https://x.com/barrald) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) | 1 | 1 | 2 | • Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传… | [查看档案](people/Barry%20McCardel.md) |
 | Bertie Vidgen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) | [APEX-Agents: AI Productivity Index for Agents…](https://arxiv.org/abs/2601.14242) +1 | 1 | 2 | 6 | — | [查看档案](people/Bertie%20Vidgen.md) |
@@ -74,7 +78,7 @@
 | David George | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=George%2C+David) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) | 1 | 1 | 2 | — | [查看档案](people/David%20George.md) |
 | David Heinemeier Hansson (DHH) | [Official Site](https://dhh.dk/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) | 1 | 1 | 2 | DHH 官方主页 | [查看档案](people/David%20Heinemeier%20Hansson%20%28DHH%29.md) |
 | David Heinemeier Hansson (HEY World) | [Official Site](https://world.hey.com/dhh) | [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) +1 | 1 | 2 | 2 | DHH 一手博文 | [查看档案](people/David%20Heinemeier%20Hansson%20%28HEY%20World%29.md) |
-| David Senra | [Official Site](https://www.davidsenra.com/)、[rss](https://feeds.megaphone.fm/david-senra)、[YouTube](https://www.youtube.com/@davidsenra)、[x](https://x.com/davidsenra) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +3 | 2 | 4 | 4 | 托管全集音频、章节与逐字稿 David Senra 节目可自动采集 RSS 源 发布本集访谈视频原片 David Senra 个人官方 X … | [查看档案](people/David%20Senra.md) |
+| David Senra | [Official Site](https://www.davidsenra.com/)、[rss](https://feeds.megaphone.fm/david-senra)、[YouTube](https://www.youtube.com/@davidsenra)、[x](https://x.com/davidsenra) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +3 | 2 | 4 | 4 | David Senra 播客官网 David Senra 节目可自动采集 RSS 源 David Senra YouTube 频道 Davi… | [查看档案](people/David%20Senra.md) |
 | Deepak Dhanak | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Deepak%20Dhanak.md) |
 | ffroliva | [GitHub](https://github.com/ffroliva) | [ffroliva/gflow-cli README](https://raw.githubusercontent.com/ffroliva/gflow-cli/main/README.md) | 1 | 1 | 2 | MIT 协议独立第三方作者 | [查看档案](people/ffroliva.md) |
 | Greg Isenberg | [YouTube](https://www.youtube.com/@GregIsenberg) | [\$100M ARR Founder: The Next Big AI Opportunit…](https://www.youtube.com/watch?v=st61aKW8P5A) | 1 | 1 | 2 | • Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork… | [查看档案](people/Greg%20Isenberg.md) |
@@ -84,8 +88,10 @@
 | ImChong | [GitHub](https://github.com/ImChong) | [Stanford CS146S Fall 2026 公开讲义逐页阅读记录（8 套 127 …](https://github.com/ImChong/Robotics_Notebooks/blob/main/sources/courses/cs146s-2026-lecture-slides-reading.md) +1 | 1 | 2 | 3 | 独立具身智能与机器人工程笔记开源维护者 | [查看档案](people/ImChong.md) |
 | Jason Lemkin | [x](https://x.com/jasonlk) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) | 1 | 1 | 3 | SaaStr 创始人兼主理人，长期披露内部 3 人 + 20 Agent 实战运营数据。 | [查看档案](people/Jason%20Lemkin.md) |
 | John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack (@ID\_AA\_Carmack)：愿为 Team Beef VR…](https://x.com/ID_AA_Carmack/status/2075319665564234012) | 1 | 1 | 2 | — | [查看档案](people/John%20Carmack.md) |
+| Justine Moore | [X](https://x.com/venturetwins) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | a16z AI Partner | [查看档案](people/Justine%20Moore.md) |
 | Lauren Tan | [X (Twitter)](https://x.com/poteto) | [pstack: Agent Skills & /poteto-mode Playbook …](https://raw.githubusercontent.com/cursor/plugins/main/pstack/README.md) | 1 | 1 | 2 | SpaceXSI Grok Bot 核心工程师，前 Cursor、Netflix、Meta 及 React 核心团队成员，pstack 作者… | [查看档案](people/Lauren%20Tan.md) |
 | Mihail Eric | [website](https://www.mihaileric.com/)、[x](https://x.com/mihail_eric)、[github](https://github.com/mihail911) | [mihail911/modern-software-dev-assignments (Fa…](https://github.com/mihail911/modern-software-dev-assignments) | 1 | 1 | 3 | Stanford CS146S 主讲人、Monaco Head of AI、前 Storia AI 联合创始人及 Amazon Alexa … | [查看档案](people/Mihail%20Eric.md) |
+| Mohammad Norouzi | [X](https://x.com/mo_norouzi) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | Ideogram 联合创始人兼 CEO | [查看档案](people/Mohammad%20Norouzi.md) |
 | Neil Ashton | [arXiv Author Index](https://arxiv.org/search/physics?searchtype=author&query=Ashton%2C+N) | [DrivAerML: High-Fidelity Computational Fluid …](https://arxiv.org/abs/2408.11969) | 1 | 1 | 3 | 汽车外流场高保真公开数据集 DrivAerML（arXiv:2408.11969）第一作者。 | [查看档案](people/Neil%20Ashton.md) |
 | Oliver Newth | [GitHub](https://github.com/n3wth) | [google/elephant-goldfish-model Repository & R…](https://github.com/google/elephant-goldfish-model) | 1 | 1 | 2 | EGM 开源仓库核心维护者 | [查看档案](people/Oliver%20Newth.md) |
 | Olivia Koshy | [个人主页](https://oliviakoshy.com/) | [Introducing Hex 4.0](https://hex.tech/blog/introducing-hex-4-0/) | 1 | 1 | 2 | • Hex产品主管，主导Hex AI与核心分析产品。 • 毕业于UC Berkeley，曾创办ML@Berkeley。 • 主笔Hex 4.… | [查看档案](people/Olivia%20Koshy.md) |
@@ -97,6 +103,7 @@
 | Sarah Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Sarah) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) | 1 | 1 | 2 | — | [查看档案](people/Sarah%20Wang.md) |
 | SolidBoris | [Official Site](https://solidboris.com/) | [Dassault Systèmes Will Charge for AI by Usage…](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing) | 1 | 1 | 2 | • CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXP… | [查看档案](people/SolidBoris.md) |
 | Vishal Virani | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vishal%20Virani.md) |
+| Yoko Li | [X](https://x.com/stuffyokodraws) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | a16z Partner，聚焦开发者与创意工具 | [查看档案](people/Yoko%20Li.md) |
 | Zixuan Wu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Zixuan Wu, Northeastern University | [查看档案](people/Zixuan%20Wu.md) |
 
 <a id="companies"></a>
@@ -135,6 +142,7 @@
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
 | Herdr | [Official Site](https://herdr.dev/)、[GitHub](https://github.com/herdrdev) | [Herdr Official Site: Terminal Runtime & Self-…](https://herdr.dev/) | 1 | 1 | 3 | herdrdev/herdr 官网 Herdr 开源组织 | [查看档案](companies/Herdr.md) |
 | Hex | [机构官网](https://hex.tech/) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) +1 | 1 | 2 | 2 | • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，… | [查看档案](companies/Hex.md) |
+| Ideogram | [Website](https://ideogram.ai/)、[GitHub](https://github.com/ideogram-oss)、[Hugging Face](https://huggingface.co/ideogram-ai) | [Ideogram 4.0 Technical Details: Open model at…](https://ideogram.ai/blog/ideogram-4.0/) +3 | 1 | 4 | 3 | 含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-… | [查看档案](companies/Ideogram.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | 发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breakin… | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [AI-Native Software Companies Lead on Growth, …](https://www.prnewswire.com/news-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-followed-302939303.html) | 1 | 1 | 3 | KeyCorp 旗下企业及投资银行部门，连续 17 年发布年度软件基准调研。 | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | Mercor | [Hugging Face](https://huggingface.co/mercor) | [APEX-Agents: AI Productivity Index for Agents…](https://arxiv.org/abs/2601.14242) +1 | 1 | 2 | 6 | Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
@@ -180,7 +188,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) +4 | 2 | 5 | 4 | Andreessen Horowitz 官网主体入口 | [查看档案](funds/a16z.md) |
+| a16z | [Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) +6 | 3 | 7 | 7 | Andreessen Horowitz 官网主体入口 | [查看档案](funds/a16z.md) |
 | a16z Newsletter | [Substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | a16z Newsletter 官方分发站 | [查看档案](funds/a16z%20Newsletter.md) |
 | Basis Set Ventures | [机构官网](https://www.basisset.ventures/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 专注于AI、自动化与开发者基础设施的早期风投基金。 • 早期投资Tigris Data并参与其2500万美元Series A轮融资。 | [查看档案](funds/Basis%20Set%20Ventures.md) |
 | David George | [Official Site](https://a16z.com/author/david-george/) | [There are only two paths left for software](https://a16z.com/there-are-only-two-paths-left-for-software/) | 1 | 1 | 2 | State of Markets 系列及 Software Two Paths 原文作者。 | [查看档案](funds/David%20George.md) |
@@ -195,6 +203,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI + a16z | [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | Andreessen Horowitz 旗下 AI 主题播客 | [查看档案](labs/AI%20%2B%20a16z.md) |
 | AIPressRoom | [News Media](https://aipressroom.com/) | [Arda Industries Lands \$232M to Automate US Ma…](https://aipressroom.com/arda-industries-232m-manufacturing-ai/) | 1 | 1 | 3 | 跟踪 AI 工业自动化与大额融资交易的新闻站点。 | [查看档案](labs/AIPressRoom.md) |
 | Business Insider | [News Media](https://www.businessinsider.com/) | [Shopify CEO Says Jensen Huang's Ouster Looked…](https://www.businessinsider.com/shopify-ceo-says-jensen-huangs-ouster-looked-choreographed-2026-11) | 1 | 1 | 2 | 美国商业科技媒体，提供 David Senra Ep. 57 逐字原话新闻报道 | [查看档案](labs/Business%20Insider.md) |
 | CNBC | [CNBC Press Room](https://pressroom.versantmedia.com/cnbc/press-releases) | [CNBC Exclusive: Transcript: Prometheus Co-Fou…](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik) | 1 | 1 | 3 | • CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。 | [查看档案](labs/CNBC.md) |

@@ -3,12 +3,12 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：托管全集音频、章节与逐字稿 David Senra 节目可自动采集 RSS 源 发布本集访谈视频原片 David Senra 个人官方 X 账号
+- 核心定位与说明：David Senra 播客官网 David Senra 节目可自动采集 RSS 源 David Senra YouTube 频道 David Senra X 账号
 - 关联账号与官方入口：
-  - Official Site（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — 托管全集音频、章节与逐字稿
-  - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布本集访谈视频原片
+  - Official Site（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra 播客官网
+  - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — David Senra YouTube 频道
   - rss（David Senra）：[账号主页](https://feeds.megaphone.fm/david-senra) · 登记对象 `digest-publisher-171d6162f8d2ca52cb958850` — David Senra 节目可自动采集 RSS 源
-  - x（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — David Senra 个人官方 X 账号
+  - x（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — David Senra X 账号
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -64,3 +64,8 @@
   > Brian Armstrong is the co-founder and CEO of Coinbase and NewLimit. — 原文提取
 - Why the Game of Life Should Be Difficult | Brian Armstrong, Coinbase (Nov 18, 2026) - David Senra（David Senra）· [原站](https://www.davidsenra.com/episode/brian-armstrong-2) · [本地原件](../../../../raw/46d7c36b672e4dfa62b687fe4677be99dc9755c210eae41dfec42e26285003ab) · 版本 `digest-material-46d7c36b672e4dfa62b687fe4677be99dc9755c210eae41dfec42e26285003ab@1`
   > Brian Armstrong is the co-founder and CEO of Coinbase and co-founder of NewLimit. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Founders Podcast · 任职 / 隶属 · Host & Creator（rule_verified/verified）

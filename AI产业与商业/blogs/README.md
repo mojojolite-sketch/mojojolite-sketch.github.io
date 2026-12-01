@@ -6,7 +6,9 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | AI investor: “I don’t want an AI culture” | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md) |
 | 2026-11-29 | Taking On Apple & Building a Cult Following \| Carl… | David Senra (Founders Podcast) | 1 | 有来源缺口 | [查看导读](Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md) |
+| 2026-11-29 | Robinhood CEO was surprised by how good the DMV is | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md) |
 | 2026-11-28 | 刚刚，Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」 | Import AI #482 (Jack Clark · Anthropic Co-Founder) | 1 | 已整理 | [查看导读](%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md) |
 | 2026-11-28 | Leopold三季度投资者信 | Situational Awareness LP · Letter 5 Q3 2026 | 4 | 有来源缺口 | [查看导读](Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md) |
 | 2026-11-27 | Replay: From Swipe to Scale: How Tinder Became #1 … | The a16z Show (a16z Podcast) | 2 | 有来源缺口 | [查看导读](Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md) |
@@ -24,8 +26,10 @@
 | 2026-11-17 | Anthropic, PBC · SEC Form S-1/A (2026-11-17) | Anthropic, PBC · SEC Form S-1/A (2026-11-17) | 1 | 有来源缺口 | [查看导读](Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md) |
 | 2026-11-17 | #440 The Most Inspiring Autobiography I've Ever Re… | Founders Podcast (David Senra) | 3 | 有来源缺口 | [查看导读](%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md) |
 | 2026-11-13 | 靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司 | Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G) | 1 | 有来源缺口 | [查看导读](%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md) |
+| 2026-11-12 | Shaun Maguire X Commentary Defending Nvidia CEO Je… | The Washington Post · The Midas Project · NVIDIA SEC 8-K | 5 | 有来源缺口 | [查看导读](Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md) |
 | 2026-11-11 | Anthropic 路演纪要全文+PPT | Anthropic, PBC (IPO 路演 · S-1/A) | 1 | 有来源缺口 | [查看导读](Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md) |
 | 2026-11-09 | Coatue：用 AI 做投资，把一个对冲基金写成一个函数 | Coatue Management · AI Engineer NYC 2026 | 1 | 有来源缺口 | [查看导读](Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md) |
+| 2026-11-08 | How to Win Deals & Grow a \$250B Business \| Nikesh … | David Senra (Founders Podcast) · Palo Alto Networks SEC Filings | 6 | 有来源缺口 | [查看导读](How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md) |
 | 2026-11-04 | Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fix… | Airship AI Holdings, Inc. (NASDAQ: AISP · Q3 10-Q & DHS Award) | 4 | 有来源缺口 | [查看导读](Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md) |
 | 2026-11-03 | Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2026 F… | Xometry, Inc. (SEC Form 8-K Ex. 99.1) | 1 | 有来源缺口 | [查看导读](Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md) |
 | 2026-11-03 | AI Inference Startup Fal Raises \$1.3B Series F (\$1… | Fal (fal.ai) · Bessemer Venture Partners | 3 | 有来源缺口 | [查看导读](AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md) |

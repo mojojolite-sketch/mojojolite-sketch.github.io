@@ -139,6 +139,7 @@
 - ← [Dave Rensin](../people/Dave%20Rensin.md) · 任职 / 隶属（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - ← The Prompting Company · 供应 / 服务（rule_verified/verified）
+- ← Nikesh Arora · 任职 / 隶属 · Head of Google Europe / Chief Business Officer（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Jinjing Liang · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
 - → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）

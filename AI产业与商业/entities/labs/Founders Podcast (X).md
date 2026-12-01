@@ -50,3 +50,8 @@
 
 - Founders Podcast Official Hub & Episode Catalog (David Senra)（Founders Podcast (David Senra)）· [原站](https://www.founderspodcast.com/) · [本地原件](../../../../raw/88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd) · 版本 `digest-material-88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd@1`
   > Tagline: Learn from history's greatest entrepreneurs. Studying history's greatest entrepreneurs for 10 years. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [David Senra](../people/David%20Senra.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：UIUC 教授，论文资深作者
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - arXiv（Tong Zhang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) · 登记对象 `digest-publisher-d8194bae8af2e06e777d4230` — UIUC 教授，论文资深作者
+  - arXiv（Tong Zhang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) · 登记对象 `digest-publisher-d8194bae8af2e06e777d4230`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -43,5 +43,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
+- ← Chenlu Ye · 师承 · PhD Advisor（rule_verified/verified）
 - ← Jiarui Yao · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）
+- ← Hao Bai · 师承 · PhD Advisor（rule_verified/verified）
 - → UIUC · 任职 / 隶属（rule_verified/verified）

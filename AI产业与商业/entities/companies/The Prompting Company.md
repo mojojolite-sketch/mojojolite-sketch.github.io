@@ -47,7 +47,7 @@
 - ← Peak XV Partners · 投资 / 领投 · \$6.5M · Seed Lead（rule_verified/verified）
 - → [a16z](../funds/a16z.md) · 合作 / 联合研发 · Joint B2A personal agent shopping study (11,307 runs) [2026-11-10..至今]（rule_verified/verified）
 - → Google · 供应 / 服务（rule_verified/verified）
-- → NVIDIA · 供应 / 服务（rule_verified/verified）
+- → [NVIDIA](../companies/NVIDIA.md) · 供应 / 服务（rule_verified/verified）
 - → Vercel · 供应 / 服务（rule_verified/verified）
 - ← Albert Purnama · 创立 · Co-Founder & CTO（rule_verified/verified）
 - ← Michelle Marcelline · 创立 · Co-Founder & COO（rule_verified/verified）

@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：同源播客主品牌账号
+- 核心定位与说明：Founders Podcast 主站 同源播客主品牌账号
 - 关联账号与官方入口：
+  - Official Site（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — Founders Podcast 主站
   - YouTube（Founders Podcast）：[账号主页](https://www.youtube.com/@FoundersPodcast) · 登记对象 `digest-publisher-8e7deffbddb5876cc2b323c8` — 同源播客主品牌账号
-  - web\_search\_only（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0`
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -85,3 +85,8 @@
   > What I learned from reading Born of This Land: My Life Story by Chung Ju-yung. — 原文提取
 - The Most Inspiring Autobiography I've Read: Chung Ju-yung Founder of Hyundai（Founders Podcast）· [原站](https://www.founderspodcast.com/episodes/the-most-inspiring-autobiography-ive-read-chung-ju-yung-founder-of-hyundai) · [本地原件](../../../../raw/c656bfa8488424fefbd769e19ffdb83c792d9f68c743da5555004078b3d271f0) · 版本 `digest-material-c656bfa8488424fefbd769e19ffdb83c792d9f68c743da5555004078b3d271f0@1`
   > Chung Ju-yung grew up so poor he had to eat tree bark to survive. He founded Hyundai and became the richest person in Korea. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [David Senra](../people/David%20Senra.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）

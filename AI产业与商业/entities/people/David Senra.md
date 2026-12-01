@@ -3,14 +3,14 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：托管全集音频、章节与逐字稿 David Senra 节目可自动采集 RSS 源 发布本集访谈视频原片 David Senra 个人官方 X 账号 Apple Podcasts David Senra 主页 Spotify David Senra 主页
+- 核心定位与说明：David Senra 播客官网 David Senra 节目可自动采集 RSS 源 David Senra YouTube 频道 David Senra X 账号 Apple Podcasts David Senra 主页 Spotify David Senra 主页
 - 关联账号与官方入口：
-  - Official Site（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — 托管全集音频、章节与逐字稿
-  - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布本集访谈视频原片
+  - Official Site（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra 播客官网
+  - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — David Senra YouTube 频道
   - apple\_podcasts（David Senra）：[账号主页](https://podcasts.apple.com/us/podcast/david-senra/id1836497887) · 登记对象 `digest-publisher-2184b9de732716159615cb71` — Apple Podcasts David Senra 主页
   - rss（David Senra）：[账号主页](https://feeds.megaphone.fm/david-senra) · 登记对象 `digest-publisher-171d6162f8d2ca52cb958850` — David Senra 节目可自动采集 RSS 源
   - spotify（David Senra）：[账号主页](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) · 登记对象 `digest-publisher-03e8e8f09f080bfc6dfa92ad` — Spotify David Senra 主页
-  - x（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — David Senra 个人官方 X 账号
+  - x（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — David Senra X 账号
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -28,10 +28,14 @@
 - `not_disclosed`：2026 年 4 月初 OpenAI 收购 TBPN 交易的公开报道仅笼统提及“数亿美元”，双方未披露具体交割对价与支付结构。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
 - `unavailable`：David Senra 官方 Substack 通讯（https://davidsenra.substack.com/）返回 HTTP 403 抓取拦截；Ask Sage AI 后端问答输出与全部 Founders Notes 书摘/单集逐字稿需 \$1,500 终身会员登录后访问，本次仅核验公开页面结构与定价条款。 [线索](https://www.founderspodcast.com/sage)（关联：[《\[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md)）
 - `not_disclosed`：Founders Notes / Ask Sage 付费买断用户数、年收入规模及其与播客年度独家赞助收入的利润构成比未公开披露。 [线索](https://www.founderspodcast.com/sage)（关联：[《\[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md)）
+- `not_disclosed`：Nikesh Arora 在播客中提及自 2018 年以来完成约 35 起并购、拓展至 70 余款产品并提出压缩销售支持至 20% 实现 40% 营业利润率模型，但未逐笔披露 35 起并购各自的历史 ARR 贡献与单产品毛利拆分；2026-11-18 宣布的 \$4.5B Applied Compute 交易亦未披露其独立历史营收与 ARR。 [线索](https://www.davidsenra.com/episode/nikesh-arora)（关联：[《How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks》](../../blogs/How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md)）
+- `not_disclosed`：节目提及的个人天使投资组合及与 Egon Durban 联手通过 29 轮竞价收购的伦敦板球俱乐部 London Spirit 的具体交易金额、估值倍数与股东回报未公开披露；Applied Compute 交易尚待监管批准并预计于 FY27 Q3 交割。 [线索](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex992pressrelease_november.htm)（关联：[《How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks》](../../blogs/How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md)）
+- `unavailable`：davidsenra.com 单集页提供由语音识别（ASR）自动生成的逐字稿（存在如将 Aporeto 误拼为 Operetta、TBPN 误拼为 TPPN 等少量同音转写误差），且 David Senra 关联的 Founders Notes / Ask Sage 知识库受 \$1,500 会员门禁限制。 [线索](https://www.davidsenra.com/episode/nikesh-arora)（关联：[《How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks》](../../blogs/How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md)）
 
 - [《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)：已从 davidsenra.com 补抓并核验 82,729 字符完整播客逐字稿（含 14 个章节时间戳），系统拆解 Carl Pei 从 17 岁赴华南华强北在 eBay 倒卖 MP3（月付 3,000 美元刊登费）、OnePlus 砸手机邀请制实现 10 亿美元零营销启动，到 Nothing 在内存成本暴涨 8 倍失误损失 1 亿美元后转向 CMF 印度本土化与 AI 代理终端卡位的完整商业机制。
 - [《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)：已穿透上游一手源：Fortune 英文原版深度特写《How David Senra built the podcast the world’s most powerful CEOs can’t stop listening to》（Lily Mae Lazarus，2026-07-05，14,311 字符）及 David Senra 官方播客主站（davidsenra.com，2026-11-22 最新集），财富中文网 2026-11-22 删改编译版退居 trigger\_source。已逐一核验 Founders（465 集）与 David Senra（58 集）双档播客官网、Megaphone RSS Feed、YouTube、X、Apple Podcasts 与 Spotify 全部稳定入口并归档 publisher\_accounts，直答用户加入日常信源的核查关注点。
 - [《\[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md)：完成未决问题核验与全库去重定位：经与库内已入库导读对齐，Fortune（2026-07-05）英文人物特写与财富中文网（2026-11-22）编译稿已由《这档“一人播客”，让贝佐斯等亿万富翁争相追更》（raw\_sha256: 9b83de42...）穿透入库，Founders #440 与 David Senra 对谈 Tobi Lütke / Brian Armstrong（含 Edison 等历史创始人引证）亦已独立成篇。本次增量抓取此前尚未归档的 Founders 官网主站（founderspodcast.com，Next.js 结构化目录与 465 条 live Megaphone RSS 校验）及 Founders Notes / Ask Sage 页面（founderspodcast.com/sage），补齐其除播客年费赞助外的第二现金流引擎——覆盖 400+ 传记笔记与全部单集逐字稿的 Ask Sage AI 检索助手（\$1,500 一次性买断），同时核查官网链出的 YouTube @founderspodcast1 与 Substack（davidsenra.substack.com，403 拦截）通道差异。
+- [《How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks》](../../blogs/How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md)：已提取 davidsenra.com 85,725 字符完整单集逐字稿（2026-11-08），并直接调取 Palo Alto Networks 官网、Q1 FY2027 Form 10-Q（2026-11-19）、Form 8-K Ex. 99.1/99.2（2026-11-18）及 FY2026 Form 10-K（2026-09-10）一手财务与并购数据完成交叉核查。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -77,3 +81,23 @@
 
 - Founders Podcast Official Hub & Episode Catalog (David Senra)（Founders Podcast (David Senra)）· [原站](https://www.founderspodcast.com/) · [本地原件](../../../../raw/88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd) · 版本 `digest-material-88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd@1`
   > Tagline: Learn from history's greatest entrepreneurs. Studying history's greatest entrepreneurs for 10 years. — 原文提取
+
+### [How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks](../../blogs/How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md)
+
+2026-11-08 · 来源：David Senra (Founders Podcast) · Palo Alto Networks SEC Filings · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md) · [微信原件](../../../../raw/8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3) · 固定版本 `digest-material-8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3@1`
+
+> If you can find a way of taking 60% of your costs, which typically live in sales, marketing, and customer support, take them down to 20, you could be a 40% operating margin business. That was my insight.
+
+> I don't sign the definitive term sheet until I get the founder to sign on a joint product roadmap.
+
+关联一手材料：
+
+- How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks（Founders Podcast）· [原站](https://www.davidsenra.com/episode/nikesh-arora) · [本地原件](../../../../raw/8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3) · 版本 `digest-material-8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3@1`
+  > If you can find a way of taking 60% of your costs, which typically live in sales, marketing, and customer support, take them down to 20, you could be a 40% operating margin business. That was my insight. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → [Founders Podcast](../labs/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）

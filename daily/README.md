@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-01 | AI产业与商业 · 宏观与金融 · AI训练与数据 · AI应用与开发工具（8 篇一手研究更新：Founders Podcast、arXiv:2611.21791 · Regularized Score Centering、arXiv:2611.35912 · Did You Get the Reasoning You、Sources (Alex Heath)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-01.html) · [Markdown](2026-12-01.md) |
 | 2026-11-30 | 宏观与金融 · AI产业与商业 · AI训练与数据 · 具身智能 · AI应用与开发工具（10 篇一手研究更新：David Senra (Founders Podcast)、UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154、UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2、Intuit Inc. (SEC Form 8-K)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-11-30.html) · [Markdown](2026-11-30.md) |
 | 2026-11-28 | AI产业与商业 · 宏观与金融 · 具身智能 · AI训练与数据 · 视频与传感器分析 · Longevity · 分布式计算（10 篇一手研究更新：Xometry, Inc. (SEC Form 8-K Ex. 99.1)、Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q、Tutor Intelligence、Mercor (OpenWorldEngineer / OWE-Bench)、Ouster, Inc.） | [HTML](https://mojojolite-sketch.github.io/daily/2026-11-28.html) · [Markdown](2026-11-28.md) |
 | 2026-11-27 | AI应用与开发工具 · 宏观与金融 · AI产业与商业 · Longevity · 视频与传感器分析（10 篇一手研究更新：arXiv:2607.22807 · Northeastern University & Wellesley College (Wu, Anderson, Guha)、Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)、Founders Podcast (David Senra) · founderspodcast.com & Ask Sage、Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q、Dassault Systèmes · 2026 Capital Markets Day & Blue Tokens） | [HTML](https://mojojolite-sketch.github.io/daily/2026-11-27.html) · [Markdown](2026-11-27.md) |

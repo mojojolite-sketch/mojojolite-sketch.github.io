@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：a16z 投资人及技术通讯作者。
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - Substack（Yoko Li）：[账号主页](https://substack.com/@stuffyokodraws) · 登记对象 `digest-publisher-f4157a09baf5cc55ea9a8684` — a16z 投资人及技术通讯作者。
+  - Substack（Yoko Li）：[账号主页](https://substack.com/@stuffyokodraws) · 登记对象 `digest-publisher-f4157a09baf5cc55ea9a8684`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

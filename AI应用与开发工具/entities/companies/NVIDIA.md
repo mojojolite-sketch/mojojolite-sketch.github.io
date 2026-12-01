@@ -114,6 +114,8 @@
 - → 星动纪元 · 合作 / 联合研发 · Dexterous hand / humanoid demo hardware（decision1_verified/verified）
 - ← Zhiqi Li · 任职 / 隶属（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← Jensen Huang · 创立 · Co-founder [1993-04-05..至今]（rule_verified/verified）
+- ← Harvey C. Jones · 任职 / 隶属 · Chair of the Board (since 2026-11-11); Director since 1993 [1993-01-01..至今]（rule_verified/verified）
 - ← NVIDIA Seattle Robotics Lab · 任职 / 隶属 · Research Lab（rule_verified/verified）
 - ← [Neil Ashton](../people/Neil%20Ashton.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 - ← The Prompting Company · 供应 / 服务（rule_verified/verified）
@@ -124,8 +126,9 @@
 - ← NVentures · 任职 / 隶属 · Corporate Venture Arm（rule_verified/verified）
 - → Trajectory · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
 - → [Mercor](../companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
-- ← Jensen Huang · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Jensen Huang · 任职 / 隶属 · President, CEO & Board Director [1993-04-05..至今]（rule_verified/verified）
 - ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）
+- ← Colette M. Kress · 任职 / 隶属 · EVP & CFO (Interim CEO 2026-11-11..2026-11-22) [2013-09-01..至今]（rule_verified/verified）
 - ← Kaushil Kundalia · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
 - → UCSD · 合作 / 联合研发 · Vesta（rule_verified/verified）
 - → UIUC · 合作 / 联合研发 · Vesta（rule_verified/verified）

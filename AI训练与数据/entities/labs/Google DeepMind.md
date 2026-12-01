@@ -45,7 +45,7 @@
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← Pete Florence · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← Peter Toth · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
-- ← Aviral Kumar · 任职 / 隶属 · Research Scientist（rule_verified/verified）
+- ← [Aviral Kumar](../people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - ← Sergey Levine · 任职 / 隶属 · Researcher (Paper Affiliation)（rule_verified/verified）
 - ← Pablo Samuel Castro · 任职 / 隶属 · Researcher（rule_verified/verified）
 - → Stanford University · 合作 / 联合研发（rule_verified/verified）

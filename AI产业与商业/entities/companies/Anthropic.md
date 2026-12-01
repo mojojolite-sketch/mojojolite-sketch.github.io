@@ -123,7 +123,7 @@
 - ← Amazon.com, Inc. · 投资 / 领投（human_certified/verified）
 - ← SpaceX.AI LLC · 供应 / 服务 · Up to \$120.5B NVIDIA GPU compute agreement（rule_verified/verified）
 - ← AMD · 投资 / 领投 · \$2.5B（rule_verified/verified）
-- ← NVIDIA · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - ← Micron Technology · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← Microsoft · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← TSMC Partners · 投资 / 领投 · \$500M（rule_verified/verified）
@@ -132,7 +132,7 @@
 - ← [Situational Awareness LP](../funds/Situational%20Awareness%20LP.md) · 投资 / 领投（rule_verified/verified）
 - → Accenture · 合作 / 联合研发 · enterprise\_distribution\_and\_cyber\_ai（rule_verified/verified）
 - ← Akamai Technologies, Inc. · 供应 / 服务 · 7-year \$11.6B dedicated CPU commitment（rule_verified/verified）
-- ← NVIDIA · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
 - ← Microsoft · 供应 / 服务 · 至少 449 亿美元 Azure 算力（rule_verified/verified）
 - → Cognition · 供应 / 服务（rule_verified/verified）
 - ← Fluidstack · 供应 / 服务（rule_verified/verified）
