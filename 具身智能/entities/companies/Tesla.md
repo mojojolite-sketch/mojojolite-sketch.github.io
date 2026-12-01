@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1（2026.38.6.11），以共享 Universal Vision Encoder（UVE）统一驾驶与视觉呈现主干。
+- 核心定位与说明：电动汽车、储能、FSD 自动驾驶与 Optimus 人形机器人公司（NASDAQ: TSLA）；单层普通股结构（每股 1 票），2026 年 10 月成立独立特别委员会评估与 SpaceX 潜在业务合并。 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1（2026.38.6.11），以共享 Universal Vision Encoder（UVE）统一驾驶与视觉呈现主干。
 - 关联账号与官方入口：
   - X（Tesla）：[账号主页](https://x.com/Tesla) · 登记对象 `digest-publisher-fe320388a2ff2310b363ae08` — 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1（2026.38.6.11），以共享 Universal Vision Encoder（UVE）统一驾驶与视觉呈现主干。
-  - 公司官网（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1（2026.38.6.11），以共享 Universal Vision Encoder（UVE）统一驾驶与视觉呈现主干。
+  - 官方网站（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — 电动汽车、储能、FSD 自动驾驶与 Optimus 人形机器人公司（NASDAQ: TSLA）；单层普通股结构（每股 1 票），2026 年 10 月成立独立特别委员会评估与 SpaceX 潜在业务合并。
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像
@@ -76,5 +76,6 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
+- → [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 投资 / 领投 · \$2.00B [2026-03-01..至今]（rule_verified/verified）
 - ← [Ashok Elluswamy](../people/Ashok%20Elluswamy.md) · 任职 / 隶属 · VP of AI & Autopilot Software（rule_verified/verified）
 - ← [Elon Musk](../people/Elon%20Musk.md) · 任职 / 隶属 · CEO（rule_verified/verified）

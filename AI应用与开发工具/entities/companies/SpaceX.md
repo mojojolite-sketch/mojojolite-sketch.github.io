@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：全球商业航天与超级智能（SpaceXSI，整合 xAI 与 Cursor）母体公司。 Grok Bot 与 xAI 产品体系官方域名入口。
+- 核心定位与说明：商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。 Grok Bot 与 xAI 产品体系官方域名入口。
 - 关联账号与官方入口：
   - SpaceXSI / xAI 官方域（SpaceX）：[机构／作者主页](https://x.ai/) · 登记对象 `digest-publisher-2c762da6c4432ac1c1c07dd5` — Grok Bot 与 xAI 产品体系官方域名入口。
-  - 官方网站（SpaceX）：[机构／作者主页](https://www.spacex.com/) · 登记对象 `digest-publisher-726772aa9e99f18f3d418d29` — 全球商业航天与超级智能（SpaceXSI，整合 xAI 与 Cursor）母体公司。
+  - 官方网站（SpaceX）：[机构／作者主页](https://www.spacex.com/) · 登记对象 `digest-publisher-726772aa9e99f18f3d418d29` — 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案
@@ -45,6 +45,7 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [Google](../companies/Google.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
+- ← [Tesla](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Tesla.md) · 投资 / 领投 · \$2.00B [2026-03-01..至今]（rule_verified/verified）
 - ← [Baron Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Baron%20Capital.md) · 旗舰基金 32.6% 第一重仓股（human_certified/verified）
 - → xAI · 合并吸收 xAI (SpaceXSI) [2026-02..至今]（human_certified/verified）
 - ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投（rule_verified/verified）
