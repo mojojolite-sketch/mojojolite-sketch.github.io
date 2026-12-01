@@ -54,4 +54,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [Cognition](../companies/Cognition.md) · 合作 / 联合研发（rule_verified/verified）
-- → Generalist AI · 提供 Serverless 按需 GPU 支撑 Generalist AI 百万小时数据管线与微调（decision1_verified/verified）
+- → [Generalist AI](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Generalist%20AI.md) · 提供 Serverless 按需 GPU 支撑 Generalist AI 百万小时数据管线与微调（decision1_verified/verified）

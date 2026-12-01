@@ -165,10 +165,10 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
-- → Google · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
+- → [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
 - ← [Baron Capital](../funds/Baron%20Capital.md) · 旗舰基金 32.6% 第一重仓股（human_certified/verified）
 - → xAI · 合并吸收 xAI (SpaceXSI) [2026-02..至今]（human_certified/verified）
-- ← Duquesne Family Office · 投资 / 领投（rule_verified/verified）
+- ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投（rule_verified/verified）
 - ← [Sequoia Capital](../funds/Sequoia%20Capital.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← [Elon Musk](../people/Elon%20Musk.md) · 创立并主导 StarMind AI1 轨道算力（human_certified/verified）

@@ -39,7 +39,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Stanford University · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Stanford University](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Stanford%20University.md) · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Trajectory](../companies/Trajectory.md) · 创立 · co-founder & CEO（rule_verified/verified）
 - → [Google Research](../labs/Google%20DeepMind.md) · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Trajectory](../companies/Trajectory.md) · 任职 / 隶属 · CEO（rule_verified/verified）

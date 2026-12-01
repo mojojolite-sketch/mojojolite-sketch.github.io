@@ -36,7 +36,7 @@
 - → xAI · 投资 / 领投 · Major shareholder（rule_verified/verified）
 - → Evernote · 投资 / 领投 · \$50M Series D Lead（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Sonya Huang · 任职 / 隶属 · Partner（decision1_verified/verified）
-- → Factory · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
-- → SpaceX · Shaun Maguire 领投多轮融资（human_certified/verified）
-- ← Shaun Maguire · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
+- → [Factory](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Factory.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
+- → [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
+- ← [Shaun Maguire](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Shaun%20Maguire.md) · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
 - → [Trajectory](../companies/Trajectory.md) · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）

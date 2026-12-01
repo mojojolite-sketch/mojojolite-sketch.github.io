@@ -59,10 +59,10 @@
 
 - ← [John Carmack](../people/John%20Carmack.md) · 任职 / 隶属 · Consulting CTO（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Conductor (Melty Labs)](../companies/Conductor%20%28Melty%20Labs%29.md) · 2026-11-05 被并入 MSL / Muse Code (11.20 关停独立云) [2026-11-05..至今]（human_certified/verified）
-- ← Wilson Yan · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Stripe · 合作 / 联合研发 · Muse\_Link\_agent\_wallet\_checkout [2026-11-01..至今]（decision1_verified/verified）
+- ← [Wilson Yan](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Wilson%20Yan.md) · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Stripe](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Stripe.md) · 合作 / 联合研发 · Muse\_Link\_agent\_wallet\_checkout [2026-11-01..至今]（decision1_verified/verified）
 - → UT Austin · 合作 / 联合研发 · The Art of Scaling Reinforcement Learning Compute for LLMs（rule_verified/verified）
-- ← Lauren Tan · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Lauren Tan](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Lauren%20Tan.md) · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
 - → Oculus VR · 并购 / 接盘（rule_verified/verified）
 - ← [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
 - ← David Brandfonbrener · 任职 / 隶属 · researcher（rule_verified/verified）

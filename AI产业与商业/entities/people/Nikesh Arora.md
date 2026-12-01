@@ -44,4 +44,4 @@
 
 - → [SoftBank](../companies/SoftBank.md) · 任职 / 隶属 · President（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Palo Alto Networks](../companies/Palo%20Alto%20Networks.md) · 任职 / 隶属 · Chairman and CEO（rule_verified/verified）
-- → Google · 任职 / 隶属 · Head of Google Europe / Chief Business Officer（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 任职 / 隶属 · Head of Google Europe / Chief Business Officer（曾任） [已离任/曾任]（rule_verified/verified）

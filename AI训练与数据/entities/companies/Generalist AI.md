@@ -40,8 +40,8 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← Andy Zeng · 联合创立 (GEN-0 具身基座)（human_certified/verified）
-- ← Kathleen Brandes · 大规模预训练数据基建（human_certified/verified）
-- ← Pete Florence · 联合创立 (GEN-0 具身基座)（human_certified/verified）
-- ← Modal · 提供 Serverless 按需 GPU 支撑 Generalist AI 百万小时数据管线与微调（decision1_verified/verified）
-- ← Andrew J. Barry · 联创与实时系统架构（human_certified/verified）
+- ← [Andy Zeng](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Andy%20Zeng.md) · 联合创立 (GEN-0 具身基座)（human_certified/verified）
+- ← [Kathleen Brandes](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kathleen%20Brandes.md) · 大规模预训练数据基建（human_certified/verified）
+- ← [Pete Florence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pete%20Florence.md) · 联合创立 (GEN-0 具身基座)（human_certified/verified）
+- ← [Modal](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Modal.md) · 提供 Serverless 按需 GPU 支撑 Generalist AI 百万小时数据管线与微调（decision1_verified/verified）
+- ← [Andrew J. Barry](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Andrew%20J.%20Barry.md) · 联创与实时系统架构（human_certified/verified）

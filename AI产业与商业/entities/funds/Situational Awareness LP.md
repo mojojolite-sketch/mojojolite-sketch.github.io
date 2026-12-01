@@ -54,8 +54,8 @@
 - → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
 - → SK Hynix · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
 - → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
-- → Physical Intelligence · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
-- → Bloom Energy · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
+- → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
+- → [Bloom Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Bloom%20Energy.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
 - → Sharon AI · 投资 / 领投 [2026-06-01..至今]（rule_verified/verified）
 - ← Carl Shulman · 任职 / 隶属 · Research Partner（rule_verified/verified）
 - → Lumentum · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-03-31]（rule_verified/verified）

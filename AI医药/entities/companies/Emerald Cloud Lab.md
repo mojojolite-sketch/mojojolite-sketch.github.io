@@ -50,6 +50,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Carnegie Mellon University · 合作 / 联合研发 · university cloud lab（rule_verified/verified）
+- → [Carnegie Mellon University](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 合作 / 联合研发 · university cloud lab（rule_verified/verified）
 - ← Brian Frezza · 创立 · co-founder（rule_verified/verified）
 - ← D.J. Kleinbaum · 创立 · co-founder（rule_verified/verified）

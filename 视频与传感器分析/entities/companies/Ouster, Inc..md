@@ -50,7 +50,7 @@
 - → Velodyne Lidar · 并购 / 接盘（rule_verified/verified）
 - ← Mark Frichtl · 创立 · Co-founder & CTO（rule_verified/verified）
 - → Indra · 合作 / 联合研发 · electronic tolling / BlueCity（rule_verified/verified）
-- → Stereolabs · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
+- → [Stereolabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Stereolabs.md) · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
 - → Nashville Department of Transportation (NDOT) · 供应 / 服务 · Ouster BlueCity with REV8 · Ouster BlueCity with REV8 OS1 Max digital lidar (100 additional intersections, \>200 contracted total)（decision1_verified/verified）
 - → Benchmark · 合作 / 联合研发 · LiDAR manufacturing capacity（rule_verified/verified）
 - ← Angus Pacala · 创立 · Co-founder & CEO（rule_verified/verified）

@@ -47,5 +47,5 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
-- ← Nicolas Dufour · 任职 / 隶属 · Research Collaborator（rule_verified/verified）
+- ← [Nicolas Dufour](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Nicolas%20Dufour.md) · 任职 / 隶属 · Research Collaborator（rule_verified/verified）
 - ← [Bernhard Kerbl](../people/Bernhard%20Kerbl.md) · 任职 / 隶属（rule_verified/verified）

@@ -50,21 +50,21 @@
 - → Deeptune · 并购 / 接盘 [2026-07-01..至今]（human_certified/verified）
 - → Sepal AI · 并购 / 接盘 [2026-02-01..至今]（human_certified/verified）
 - → [Plato](../companies/Plato.md) · 竞争 / 对标 [2026-01-20..至今]（human_certified/verified）
-- ← Victor Barres · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← [Victor Barres](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Victor%20Barres.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Mercor Research](../companies/Mercor%20Research.md) · 任职 / 隶属 · research\_division（rule_verified/verified）
 - → [OpenAI](../companies/OpenAI.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
 - ← Jason Wei · 任职 / 隶属 · Chief Scientist（rule_verified/verified）
-- ← Jacob Cole · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← [Jacob Cole](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jacob%20Cole.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← General Catalyst · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Osvald Nitski · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Brendan Foody](../people/Brendan%20Foody.md) · 创立 · Co-founder & CEO [2023-04-01..至今]（rule_verified/verified）
 - ← Felicis · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Benchmark · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
-- ← Edward Hu · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← [Edward Hu](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Edward%20Hu.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Surya Midha · 创立 · Co-founder & COO [2023-04-01..至今]（rule_verified/verified）
 - → [Daytona](../companies/Daytona.md) · 收购 RL 沙盒 Deeptune 并参投 Daytona \$60M B 轮（human_certified/verified）
 - ← [Bertie Vidgen](../people/Bertie%20Vidgen.md) · 任职 / 隶属 · Researcher / APEX-Agents First Author（rule_verified/verified）
 - ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Adarsh Hiremath · 创立 · Co-founder & CTO [2023-04-01..至今]（rule_verified/verified）
-- ← Mercor Intelligence · 任职 / 隶属 · engineering\_and\_benchmark\_division（rule_verified/verified）
-- ← Martin Dimakis · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← [Mercor Intelligence](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Mercor%20Intelligence.md) · 任职 / 隶属 · engineering\_and\_benchmark\_division（rule_verified/verified）
+- ← [Martin Dimakis](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Martin%20Dimakis.md) · 任职 / 隶属 · Researcher（rule_verified/verified）

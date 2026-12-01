@@ -44,4 +44,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → LatchBio · 合作 / 联合研发 · Biology data & RL partner（decision1_verified/verified）
-- ← Myron Xie · 任职 / 隶属 · Analyst（decision1_verified/verified）
+- ← [Myron Xie](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Myron%20Xie.md) · 任职 / 隶属 · Analyst（decision1_verified/verified）

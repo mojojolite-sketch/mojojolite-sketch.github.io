@@ -47,6 +47,6 @@
 
 - ← Edwin Azzam · 创立 · Co-founder & CTO（rule_verified/verified）
 - ← Cécile Schmollgruber · 创立 · Co-founder（rule_verified/verified）
-- ← Ouster, Inc. (NYSE: OUST) · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
+- ← [Ouster, Inc. (NYSE: OUST)](../../../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/entities/companies/Ouster%2C%20Inc..md) · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
 - ← Olivier Braun · 创立 · Co-founder（rule_verified/verified）
 - → [Unidata](../companies/Unidata.md) · 供应 / 服务（rule_verified/verified）

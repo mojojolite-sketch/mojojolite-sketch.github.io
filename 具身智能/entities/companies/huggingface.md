@@ -42,5 +42,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← Philipp Schmid · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Philipp Schmid](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Philipp%20Schmid.md) · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Jade Choghari](../people/Jade%20Choghari.md) · 任职 / 隶属 · LeRobot Founding Team（曾任） [已离任/曾任]（rule_verified/verified）

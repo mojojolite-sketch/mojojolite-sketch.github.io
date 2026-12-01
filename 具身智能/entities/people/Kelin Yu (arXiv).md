@@ -56,7 +56,7 @@
 
 - ← [Haode Zhang](../people/Haode%20Zhang.md) · 师承（曾任） [已离任/曾任]（rule_verified/verified）
 - → University of Maryland · 任职 / 隶属 · PhD Student（rule_verified/verified）
-- → Amazon.com, Inc. · 任职 / 隶属（rule_verified/verified）
+- → [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 任职 / 隶属（rule_verified/verified）
 - → [Ruohan Gao](../people/Ruohan%20Gao.md) · 师承（rule_verified/verified）
 - → [Danfei Xu](../people/Danfei%20Xu.md) · 师承（曾任） [已离任/曾任]（rule_verified/verified）
 - → University of Maryland, College Park · 任职 / 隶属（rule_verified/verified）

@@ -34,5 +34,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Robinhood Markets, Inc. · 创立 · Co-founder, Chair & CEO（rule_verified/verified）
+- → [Robinhood Markets, Inc.](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Robinhood%20Markets%2C%20Inc..md) · 创立 · Co-founder, Chair & CEO（rule_verified/verified）
 - → Terence Tao · 师承 · UCLA Mathematics PhD Advisor（曾任） [已离任/曾任]（rule_verified/verified）

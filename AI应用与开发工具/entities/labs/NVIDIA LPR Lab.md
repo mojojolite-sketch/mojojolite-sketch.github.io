@@ -48,10 +48,10 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [NVIDIA](../companies/NVIDIA.md) · 任职 / 隶属 · Research（rule_verified/verified）
-- ← Zhiding Yu · VFlash 视觉并行解码领衔（human_certified/verified）
+- ← [Zhiding Yu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Zhiding%20Yu.md) · VFlash 视觉并行解码领衔（human_certified/verified）
 - ← Xianzhe Fan · 任职 / 隶属（rule_verified/verified）
-- → The University of Hong Kong · 合作 / 联合研发（rule_verified/verified）
+- → [The University of Hong Kong](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/The%20University%20of%20Hong%20Kong.md) · 合作 / 联合研发（rule_verified/verified）
 - ← Pavlo Molchanov · 任职 / 隶属（rule_verified/verified）
 - → MIT · 合作 / 联合研发（rule_verified/verified）
 - ← Peter Belcak · 任职 / 隶属（rule_verified/verified）
-- → NVIDIA GEAR Lab · 合作 / 联合研发（rule_verified/verified）
+- → [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) · 合作 / 联合研发（rule_verified/verified）

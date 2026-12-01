@@ -47,7 +47,7 @@
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
-- ← Weiqi Wang · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Weiqi Wang](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Weiqi%20Wang.md) · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Sirui Han](../people/Sirui%20Han.md) · 任职 / 隶属（rule_verified/verified）
 - ← 权龙（Long Quan） · 任职 / 隶属 · Professor, CSE & VisGraph Founder [2001-01-01..至今]（rule_verified/verified）
 - ← [Rui Zhou](../people/Rui%20Zhou.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）

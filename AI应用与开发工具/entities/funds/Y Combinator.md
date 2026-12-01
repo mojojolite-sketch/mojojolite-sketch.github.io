@@ -38,8 +38,8 @@
 
 - → [Circleback](../companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
 - → [Ping Labs (T3 Tools)](../companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
-- → Nua AI, Inc. · 投资 / 领投（rule_verified/verified）
+- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
 - → [Stably AI](../companies/Stably%20AI%20%28Orca%29.md) · 投资 / 领投（rule_verified/verified）
-- → The Prompting Company · 投资 / 领投（rule_verified/verified）
+- → [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
 - → [Broccoli](../companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
-- → Robocurve · 投资 / 领投 · Seed（rule_verified/verified）
+- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）

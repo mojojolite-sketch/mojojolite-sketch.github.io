@@ -101,7 +101,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← Duquesne Family Office · 投资 / 领投（rule_verified/verified）
+- ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投（rule_verified/verified）
 - → Foresight Diagnostics · 以 \$424.5M 收购 Foresight Diagnostics 获取 PhasED-Seq MRD 技术 [2025-12-04..至今]（rule_verified/verified）
 - ← [Guardant Health](../companies/Guardant%20Health.md) · 术后 MRD 复发监测交锋 (Reveal Ultra \<1ppm WGS vs Signatera)（human_certified/verified）
 - ← [Guardant Health](../companies/Guardant%20Health.md) · 监管 / 诉讼 · 专利交叉诉讼（rule_verified/verified）

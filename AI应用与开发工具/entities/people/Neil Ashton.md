@@ -46,5 +46,5 @@
 
 - → [NVIDIA](../companies/NVIDIA.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 - → University of Oxford · 任职 / 隶属 · Senior Researcher, Osney Thermofluids Institute（曾任） [已离任/曾任]（rule_verified/verified）
-- → Amazon Web Services (AWS) · 任职 / 隶属 · Worldwide Technical Lead for CAE（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 任职 / 隶属 · Worldwide Technical Lead for CAE（曾任） [已离任/曾任]（rule_verified/verified）
 - → Mistral AI · 任职 / 隶属 · VP of Computational Engineering（rule_verified/verified）

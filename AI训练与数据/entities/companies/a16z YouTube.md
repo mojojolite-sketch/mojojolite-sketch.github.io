@@ -40,4 +40,4 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → a16z · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
+- → [a16z](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）

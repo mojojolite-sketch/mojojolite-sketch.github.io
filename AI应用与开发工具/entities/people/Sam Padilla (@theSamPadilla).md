@@ -41,4 +41,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [By Crux](../companies/By%20Crux.md) · 联合创立 (具身数据图谱与 AI 工具链)（human_certified/verified）
-- → Eidon AI · 联合创立 & 产品负责人 (开源 1,270h+ 数据)（human_certified/verified）
+- → [Eidon AI](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Eidon%20AI.md) · 联合创立 & 产品负责人 (开源 1,270h+ 数据)（human_certified/verified）

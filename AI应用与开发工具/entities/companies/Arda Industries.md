@@ -47,7 +47,7 @@
 - → Anduril · 供应 / 服务 · 智能装配代理接入ArsenalOS（rule_verified/verified）
 - ← Accel · 投资 / 领投 · 种子轮与A轮领投 · Seed & Series A（rule_verified/verified）
 - ← Khosla Ventures · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
-- ← Altimeter Capital · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
+- ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
 - ← Alex Mark · 创立 · Co-founder & CTO（rule_verified/verified）
 - ← Founders Fund · 投资 / 领投 · 种子轮领投 · Seed（rule_verified/verified）
 - ← Augustus Odena · 创立 · Co-founder & CAIO（rule_verified/verified）

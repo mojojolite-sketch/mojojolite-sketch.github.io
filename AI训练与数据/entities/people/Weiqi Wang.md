@@ -37,5 +37,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Hong Kong University of Science and Technology (HKUST) · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Hong Kong University of Science and Technology (HKUST)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
 - → Alibaba Group · 任职 / 隶属 · Researcher (Qwen Team / Alibaba Token Hub)（rule_verified/verified）

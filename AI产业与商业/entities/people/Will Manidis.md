@@ -46,5 +46,5 @@
 - → Veradigm · 任职 / 隶属 · SVP of AI（rule_verified/verified）
 - → ScienceIO · 创立 · Co-Founder & CEO（rule_verified/verified）
 - ← [Joe Roberts](../people/Joe%20Roberts.md) · 合作 / 联合研发 · Co-authored The Commanding Heights [2026-10-29..至今]（rule_verified/verified）
-- → Chroma · 投资 / 领投 · Angel Investor（rule_verified/verified）
+- → [Chroma](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Chroma.md) · 投资 / 领投 · Angel Investor（rule_verified/verified）
 - → Thatch · 投资 / 领投 · Angel Investor（rule_verified/verified）

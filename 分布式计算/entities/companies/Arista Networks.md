@@ -45,4 +45,4 @@
 
 - ← Jayshree Ullal · 任职 / 隶属 · President & CEO [2008-10-01..至今]（rule_verified/verified）
 - ← Andy Bechtolsheim · 创立 · co-founder & Chief Architect [2004-01-01..至今]（rule_verified/verified）
-- → NVIDIA · 竞争 / 对标 · NVLink / Spectrum-X Scale-Up 与后端互联 · AI backend Scale-Up and Scale-Out networking（rule_verified/verified）
+- → [NVIDIA](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/NVIDIA.md) · 竞争 / 对标 · NVLink / Spectrum-X Scale-Up 与后端互联 · AI backend Scale-Up and Scale-Out networking（rule_verified/verified）

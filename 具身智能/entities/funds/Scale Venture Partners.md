@@ -36,4 +36,4 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → GC AI · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）
+- → [GC AI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/GC%20AI.md) · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）

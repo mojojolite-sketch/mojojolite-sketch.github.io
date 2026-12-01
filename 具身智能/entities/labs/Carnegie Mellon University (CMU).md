@@ -72,7 +72,7 @@
 - ← [Deepak Pathak](../people/Deepak%20Pathak.md) · 任职 / 隶属 · 教授/作者（rule_verified/verified）
 - ← [Haode Zhang](../people/Haode%20Zhang.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Guanya Shi](../people/Guanya%20Shi.md) · 任职 / 隶属 · Assistant Professor（rule_verified/verified）
-- ← Aviral Kumar · 任职 / 隶属 · Assistant Professor (CSD & MLD)（rule_verified/verified）
+- ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Assistant Professor (CSD & MLD)（rule_verified/verified）
 - ← [Max Simchowitz](../people/Max%20Simchowitz.md) · 任职 / 隶属 · Assistant Professor（rule_verified/verified）
 - → Amazon FAR · 合作 / 联合研发 · FPO++（rule_verified/verified）
 - ← [Jason Jingzhou Liu](../people/Jason%20Jingzhou%20Liu.md) · 任职 / 隶属 · 论文作者（rule_verified/verified）

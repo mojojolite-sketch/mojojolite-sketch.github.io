@@ -79,9 +79,9 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Anthropic · 投资 / 领投 · \$2.5B（rule_verified/verified）
-- → Anthropic · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
-- → Cloudflare, Inc. · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
+- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
+- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
+- → [Cloudflare, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cloudflare.md) · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
 - → [World Labs](../companies/World%20Labs.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）
 - ← [苏姿丰 (Lisa Su)](../people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) · 任职 / 隶属 · Chair, President & CEO（rule_verified/verified）
 - ← Lisa Su · 任职 / 隶属 · Chair and CEO（decision1_verified/verified）

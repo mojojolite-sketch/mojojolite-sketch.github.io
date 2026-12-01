@@ -50,5 +50,5 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → D.E. Shaw Research · 任职 / 隶属 · Machine Learning Engineer / Scientist（曾任） [已离任/曾任]（rule_verified/verified）
-- → MIT CSAIL · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）
+- → [MIT CSAIL](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/MIT%20CSAIL.md) · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Peter Holderrieth](../people/Peter%20Holderrieth.md) · 合作 / 联合研发 · co-author [2025-06-02..至今]（rule_verified/verified）

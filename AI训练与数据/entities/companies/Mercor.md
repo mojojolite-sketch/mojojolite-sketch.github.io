@@ -42,7 +42,7 @@
 
 - → Deeptune · 并购 / 接盘 [2026-07-01..至今]（human_certified/verified）
 - → Sepal AI · 并购 / 接盘 [2026-02-01..至今]（human_certified/verified）
-- → Plato · 竞争 / 对标 [2026-01-20..至今]（human_certified/verified）
+- → [Plato](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Plato.md) · 竞争 / 对标 [2026-01-20..至今]（human_certified/verified）
 - ← [Victor Barres](../people/Victor%20Barres.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Mercor Research](../companies/Mercor%20Research.md) · 任职 / 隶属 · research\_division（rule_verified/verified）
 - → [OpenAI](../companies/OpenAI.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
@@ -50,14 +50,14 @@
 - ← [Jacob Cole](../people/Jacob%20Cole.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← General Catalyst · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Osvald Nitski · 任职 / 隶属 · Researcher（rule_verified/verified）
-- ← Brendan Foody · 创立 · Co-founder & CEO [2023-04-01..至今]（rule_verified/verified）
+- ← [Brendan Foody](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Brendan%20Foody.md) · 创立 · Co-founder & CEO [2023-04-01..至今]（rule_verified/verified）
 - ← Felicis · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Benchmark · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← [Edward Hu](../people/Edward%20Hu.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Surya Midha · 创立 · Co-founder & COO [2023-04-01..至今]（rule_verified/verified）
-- → Daytona · 收购 RL 沙盒 Deeptune 并参投 Daytona \$60M B 轮（human_certified/verified）
+- → [Daytona](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Daytona.md) · 收购 RL 沙盒 Deeptune 并参投 Daytona \$60M B 轮（human_certified/verified）
 - ← [Bertie Vidgen](../people/Bertie%20Vidgen.md) · 任职 / 隶属 · Researcher / APEX-Agents First Author（rule_verified/verified）
-- ← NVIDIA · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- ← [NVIDIA](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/NVIDIA.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Adarsh Hiremath · 创立 · Co-founder & CTO [2023-04-01..至今]（rule_verified/verified）
 - ← [Mercor Intelligence](../companies/Mercor%20Intelligence.md) · 任职 / 隶属 · engineering\_and\_benchmark\_division（rule_verified/verified）
 - ← [Martin Dimakis](../people/Martin%20Dimakis.md) · 任职 / 隶属 · Researcher（rule_verified/verified）

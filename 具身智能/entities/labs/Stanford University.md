@@ -75,7 +75,7 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← Stanford CS146S · 任职 / 隶属（decision1_verified/verified）
+- ← [Stanford CS146S](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/Stanford%20CS146S.md) · 任职 / 隶属（decision1_verified/verified）
 - ← [Yunfan Jiang](../people/Yunfan%20Jiang.md) · 任职 / 隶属 · Ph.D. student (SVL)（rule_verified/verified）
 - ← [Goodfire AI](../companies/Goodfire%20AI.md) · 联合发表 VLA 神经几何与因果干预研究 [2026-10-16..至今]（rule_verified/verified）
 - → Amazon FAR · 合作 / 联合研发 · FPO++（rule_verified/verified）
@@ -83,18 +83,18 @@
 - ← [Karen Liu](../people/Karen%20Liu.md) · 任职 / 隶属 · Professor of Computer Science, Director of The Movement Lab（rule_verified/verified）
 - ← [Yanjie Ze](../people/Yanjie%20Ze.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
 - ← [Mengdi Xu](../people/Mengdi%20Xu.md) · 任职 / 隶属 · Postdoctoral Researcher (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Ronak Malde · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Ronak Malde](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ronak%20Malde.md) · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suhas Kotha · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← Princeton University · 合作 / 联合研发 · Rewriting Scaling Laws (arXiv:2610.31867)（rule_verified/verified）
 - ← [Fei-Fei Li（李飞飞）](../people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) · 任职 / 隶属 · Faculty / Co-author（rule_verified/verified）
 - ← Ahmed Ahmed · 任职 / 隶属 · Co-first author（rule_verified/verified）
-- ← Percy Liang · 任职 / 隶属 · Professor（rule_verified/verified）
+- ← [Percy Liang](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Percy%20Liang.md) · 任职 / 隶属 · Professor（rule_verified/verified）
 - ← Jack Clark · 任职 / 隶属 · AI Index Co-Chair（rule_verified/verified）
 - ← [Zhanyi Sun](../people/Zhanyi%20Sun.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
 - ← [Ruoqu Chen](../people/Ruoqu%20Chen.md) · 任职 / 隶属 · Research Intern (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Tony Z. Zhao · 任职 / 隶属 · Ph.D. student (IRIS Lab)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Andrew Huberman · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）
+- ← [Andrew Huberman](../../../Longevity/entities/people/Andrew%20Huberman.md) · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）
 - → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 合作 / 联合研发 · Beyond Validation Loss (arXiv:2611.01565) · joint\_research（rule_verified/verified）
 - ← [Ruohan Gao](../people/Ruohan%20Gao.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发（rule_verified/verified）

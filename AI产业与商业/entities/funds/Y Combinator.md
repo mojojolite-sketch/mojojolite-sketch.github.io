@@ -36,10 +36,10 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Circleback · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
-- → Ping Labs (T3 Tools) · 投资 / 领投（rule_verified/verified）
-- → Nua AI, Inc. · 投资 / 领投（rule_verified/verified）
-- → Stably AI · 投资 / 领投（rule_verified/verified）
+- → [Circleback](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- → [Ping Labs (T3 Tools)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
+- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
+- → [Stably AI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Stably%20AI.md) · 投资 / 领投（rule_verified/verified）
 - → [The Prompting Company](../companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
-- → Broccoli · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
-- → Robocurve · 投资 / 领投 · Seed（rule_verified/verified）
+- → [Broccoli](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
+- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）

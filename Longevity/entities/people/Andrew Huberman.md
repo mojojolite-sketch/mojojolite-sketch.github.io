@@ -60,4 +60,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → Scicomm Media · 创立 · Co-founder（rule_verified/verified）
-- → Stanford University · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）
+- → [Stanford University](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Stanford%20University.md) · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）

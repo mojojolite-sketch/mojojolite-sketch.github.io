@@ -37,6 +37,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Arda Industries · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
+- → [Arda Industries](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Arda%20Industries.md) · 投资 / 领投 · A轮联合领投 · Series A [2026-10-20..至今]（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Brad Gerstner](../people/Brad%20Gerstner.md) · 创立 · Founder & CEO（rule_verified/verified）

@@ -38,6 +38,6 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Guardant Health · 监管 / 诉讼 · 双链测序专利诉讼（rule_verified/verified）
+- → [Guardant Health](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Guardant%20Health.md) · 监管 / 诉讼 · 双链测序专利诉讼（rule_verified/verified）
 - ← [Bingzhang Wang](../people/Bingzhang%20Wang.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [XPENG Robotics](../companies/XPENG%20Robotics.md) · 合作 / 联合研发 · DASH (arXiv:2611.11854) · joint\_research（rule_verified/verified）

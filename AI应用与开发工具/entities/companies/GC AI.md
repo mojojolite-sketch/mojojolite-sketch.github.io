@@ -62,4 +62,4 @@
 - ← [Guillermo Rauch](../people/Guillermo%20Rauch.md) · 投资 / 领投 · Series B Strategic Angel [2025-11-12..至今]（decision1_verified/verified）
 - → Sophos · 供应 / 服务（decision1_verified/verified）
 - → [Vercel](../companies/Vercel.md) · 供应 / 服务（decision1_verified/verified）
-- ← Scale Venture Partners · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）
+- ← [Scale Venture Partners](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/funds/Scale%20Venture%20Partners.md) · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）

@@ -46,4 +46,4 @@
 - ← Jeff Huber · 创立 · Co-founder（rule_verified/verified）
 - ← Anton Troynikov · 创立 · Co-founder（rule_verified/verified）
 - ← Quiet Capital · 投资 / 领投 · Seed（rule_verified/verified）
-- ← Will Manidis · 投资 / 领投 · Angel Investor（rule_verified/verified）
+- ← [Will Manidis](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Will%20Manidis.md) · 投资 / 领投 · Angel Investor（rule_verified/verified）

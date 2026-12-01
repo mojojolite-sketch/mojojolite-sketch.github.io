@@ -51,5 +51,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → MIT CSAIL · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- → [MIT CSAIL](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/MIT%20CSAIL.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
 - ← [Ezra Erives](../people/Ezra%20Erives.md) · 合作 / 联合研发 · co-author [2025-06-02..至今]（rule_verified/verified）

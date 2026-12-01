@@ -43,5 +43,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Databento · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
+- → [Databento](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Databento.md) · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
 - → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）

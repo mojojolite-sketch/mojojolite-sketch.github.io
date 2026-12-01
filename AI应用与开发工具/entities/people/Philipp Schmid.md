@@ -47,5 +47,5 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- → Hugging Face · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Hugging Face](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/huggingface.md) · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Google Research](../labs/Google%20Research.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）

@@ -40,8 +40,8 @@
 
 ## 3. 关联实体网络（Verified Entity Ontology）
 
-- ← NVIDIA · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+- ← [NVIDIA](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/NVIDIA.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
 - ← [Ronak Malde](../people/Ronak%20Malde.md) · 创立 · co-founder & CEO（rule_verified/verified）
 - ← [Sequoia Capital](../funds/Sequoia%20Capital.md) · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）
 - ← [Ronak Malde](../people/Ronak%20Malde.md) · 任职 / 隶属 · CEO（rule_verified/verified）
-- ← Bessemer Venture Partners · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+- ← [Bessemer Venture Partners](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Bessemer%20Venture%20Partners.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
