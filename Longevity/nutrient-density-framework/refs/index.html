@@ -257,16 +257,146 @@
     color: var(--accent);
     border-bottom-color: var(--accent);
   }
+  .tier-legend-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    align-items: center;
+    margin: 0 0 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .tier-legend-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 9px;
+    border-radius: 4px;
+    background: var(--paper-alt);
+    border: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  .tier-legend-chip.is-rec {
+    border: 1.5px dashed #2d6a4f;
+  }
+  .tier-board {
+    background: rgba(250, 247, 239, 0.88);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 18px;
+  }
+  .tier-board-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 16px;
+    background: var(--paper-alt);
+    border-bottom: 1px solid var(--rule);
+  }
+  .tier-board-title {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .tier-board-title h3 {
+    margin: 0;
+    font-size: 16px;
+    color: var(--ink);
+  }
+  .tier-board-kicker {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .tier-row {
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid var(--rule);
+  }
+  .tier-row:last-child {
+    border-bottom: none;
+  }
+  .tier-rank {
+    width: 82px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 6px;
+    border-right: 1px solid var(--rule);
+    color: #18181b;
+    text-align: center;
+  }
+  .tier-rank-letter {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.05;
+  }
+  .tier-rank-sub {
+    font-size: 12px;
+    margin-top: 3px;
+    line-height: 1.2;
+  }
+  .tier-cells {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 8px;
+    padding: 10px 12px;
+    background: var(--paper-alt);
+  }
+  .tier-tile {
+    min-width: 136px;
+    padding: 8px 10px;
+    border-radius: 5px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+  }
+  .tier-tile.is-rec {
+    border: 1.5px dashed #2d6a4f;
+  }
+  .tier-tile-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .tier-tile-name {
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.35;
+  }
+  .rec-pill {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    color: #2d6a4f;
+    flex-shrink: 0;
+  }
+  .tier-tile-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 3px;
+    line-height: 1.35;
+  }
   @media (max-width: 720px) {
     .notebook-sheet { padding: 22px 18px 44px; }
     .hero-title { font-size: 21px; }
+    .tier-rank { width: 58px; padding: 6px 4px; }
+    .tier-rank-letter { font-size: 20px; }
+    .tier-tile { min-width: 120px; flex: 1 1 44%; }
   }
 </style>
 </head>
 <body>
 <main class="notebook-sheet">
   <header class="page-header">
-    <div>NUTRITION FIRST-PRINCIPLES TEARSHEET · Longevity · 2026-11-30</div>
+    <div>NUTRITION FIRST-PRINCIPLES TEARSHEET · Longevity · 2026-12-01</div>
     <div class="page-header-links">
       <a href="../../index.html">返回 Longevity 总览</a>
       <a href="../../../index.html">返回工作台首页</a>
@@ -458,6 +588,390 @@
   <div class="baseline-strip">
     <p>步骤 3 · 3–6 个月血液客观校准（不以主观体感替代化验）：血脂核心盯 <code>ApoB</code>（或非 HDL-C/LDL-C）与 <code>甘油三酯/HDL</code> 比值；糖代谢看 <code>空腹胰岛素</code> 与 <code>HbA1c</code>；炎症与微营养素高频缺口看 <code>hs-CRP</code>、<code>血清 25(OH)D</code>、<code>铁蛋白</code>、<code>维生素 B12</code> 与 <code>同型半胱氨酸</code>。室内办公人群即便规律吃鱼蛋，血清 25(OH)D 仍常偏低，明确缺口宜用单一低成本补剂兜底而非靠超量进食。</p>
   </div>
+
+  <div class="sec-head">
+    <h2>05 · 常见食材 S–A–B–C–D Tier List（主食 / 蔬菜与菌菇 / 蛋白与肉类）</h2>
+    <span class="sec-code">FIG 4 · STATIC TIER LISTS</span>
+  </div>
+
+  <div class="tier-legend-row">
+    <span>标尺：单位热量「蛋白 + 微营养素 + 活性物」净收益 vs「快碳 / 饱和脂肪 / 吸油与草酸代价」</span>
+    <span class="tier-legend-chip">实线卡 = 原清单讨论食材</span>
+    <span class="tier-legend-chip is-rec">虚线卡 +推荐 = 补充 S / A 补丁</span>
+    <span>* 标注 = 附带焯水、熟吃或运动条件</span>
+  </div>
+
+  <!-- 海报 01 · 主食 Tier List (13 项) -->
+  <section class="tier-board" aria-label="主食 Tier List">
+    <div class="tier-board-head">
+      <div class="tier-board-title">
+        <span class="tier-board-kicker">01 / STAPLES</span>
+        <h3>主食 Tier List</h3>
+      </div>
+      <span class="tier-board-kicker">共 13 项 · 粘稠纤维 / 镁 / 多酚 vs 精制快碳水</span>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ff7f7f;">
+        <span class="tier-rank-letter">S</span>
+        <span class="tier-rank-sub">核心骨架</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">钢切燕麦</span></div>
+          <div class="tier-tile-note">β-葡聚糖降 ApoB</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">藜麦</span></div>
+          <div class="tier-tile-note">完全蛋白 · 高镁</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">杂豆类</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">鹰嘴豆·黑豆·扁豆</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">青稞 / 大麦</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">高 β-葡聚糖</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">原粒苦荞</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">芦丁多酚 · 高镁</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ffbf7f;">
+        <span class="tier-rank-letter">A</span>
+        <span class="tier-rank-sub">日常主力</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">黑米</span></div>
+          <div class="tier-tile-note">花青素全谷</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">红米</span></div>
+          <div class="tier-tile-note">原花青素全谷</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">蒸 / 煮红薯</span></div>
+          <div class="tier-tile-note">低 GI · 紫薯更优</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ffdf7f;">
+        <span class="tier-rank-letter">B</span>
+        <span class="tier-rank-sub">条件轮换</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">糙米</span></div>
+          <div class="tier-tile-note">防砷须多谷轮换</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">玉米</span></div>
+          <div class="tier-tile-note">实为主食 · 勿配饭</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#bfff7f;">
+        <span class="tier-rank-letter">C</span>
+        <span class="tier-rank-sub">低频控量</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">热烤红薯</span></div>
+          <div class="tier-tile-note">生麦芽糖 · 冷藏回 A</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">小米</span></div>
+          <div class="tier-tile-note">脱皮稀粥 GI 高</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#7fbfff;">
+        <span class="tier-rank-letter">D</span>
+        <span class="tier-rank-sub">运动例外</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">白米</span></div>
+          <div class="tier-tile-note">久坐 D · 强训后例外</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 海报 02 · 蔬菜与菌菇 Tier List (21 项) -->
+  <section class="tier-board" aria-label="蔬菜与菌菇 Tier List">
+    <div class="tier-board-head">
+      <div class="tier-board-title">
+        <span class="tier-board-kicker">02 / VEGETABLES &amp; FUNGI</span>
+        <h3>蔬菜与菌菇 Tier List</h3>
+      </div>
+      <span class="tier-board-kicker">共 21 项 · 硫化物 / 麦角硫因 / 矿物质 vs 吸油与草酸</span>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ff7f7f;">
+        <span class="tier-rank-letter">S</span>
+        <span class="tier-rank-sub">核心骨架</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">西蓝花</span></div>
+          <div class="tier-tile-note">萝卜硫素 · 静置轻蒸</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">芥兰</span></div>
+          <div class="tier-tile-note">低草酸十字花科</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">菠菜*</span></div>
+          <div class="tier-tile-note">高镁 · 须焯水去草酸</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">羊肚菌</span></div>
+          <div class="tier-tile-note">高钾铁铜 · 须煮熟</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">西兰花嫩芽</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">萝卜硫素浓度标杆</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">羽衣甘蓝</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">低草酸高钙高 K1</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">紫甘蓝 / 芝麻菜</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">花青素 · NO 前体</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">无添加纯番茄酱</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">配油吸收率 2.5–3.8×</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ffbf7f;">
+        <span class="tier-rank-letter">A</span>
+        <span class="tier-rank-sub">日常主力</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">青江菜</span></div>
+          <div class="tier-tile-note">低草酸高钙</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">菜心</span></div>
+          <div class="tier-tile-note">高钾维 C 稳底盘</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">西红柿*</span></div>
+          <div class="tier-tile-note">熟吃配油达 A</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">口蘑</span></div>
+          <div class="tier-tile-note">高硒 · 光照维 D</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">金针菇</span></div>
+          <div class="tier-tile-note">高麦角硫因 · 低卡</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">鸡腿菇</span></div>
+          <div class="tier-tile-note">低卡真菌多糖</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">松茸</span></div>
+          <div class="tier-tile-note">同档 A · 贵在风味</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ffdf7f;">
+        <span class="tier-rank-letter">B</span>
+        <span class="tier-rank-sub">条件轮换</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">苦麦</span></div>
+          <div class="tier-tile-note">爽口 · 密度中等</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">豆角</span></div>
+          <div class="tier-tile-note">须彻底煮熟</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">茄子*</span></div>
+          <div class="tier-tile-note">仅蒸烤凉拌</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">虫草花</span></div>
+          <div class="tier-tile-note">普通菌 · 野生不推</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#bfff7f;">
+        <span class="tier-rank-letter">C</span>
+        <span class="tier-rank-sub">品类错配</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">玉米*</span></div>
+          <div class="tier-tile-note">品类错配 · 归主食</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#7fbfff;">
+        <span class="tier-rank-letter">D</span>
+        <span class="tier-rank-sub">吸油陷阱</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">过油红烧茄子</span></div>
+          <div class="tier-tile-note">海绵吸油 30–50g</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 海报 03 · 蛋白与肉类 Tier List (17 项) -->
+  <section class="tier-board" aria-label="蛋白与肉类 Tier List">
+    <div class="tier-board-head">
+      <div class="tier-board-title">
+        <span class="tier-board-kicker">03 / PROTEIN &amp; MEAT</span>
+        <h3>蛋白与肉类 Tier List</h3>
+      </div>
+      <span class="tier-board-kicker">共 17 项 · 蛋白/热量比 + n-3 / 铁锌 B12 vs 饱和脂肪负担</span>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ff7f7f;">
+        <span class="tier-rank-letter">S</span>
+        <span class="tier-rank-sub">核心骨架</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">三文鱼菲力</span></div>
+          <div class="tier-tile-note">EPA/DHA + 维 D</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">沙丁鱼 / 鲭鱼</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">低汞高 n-3 · 带骨补钙</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">贝类</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">生蚝·青口·蛤蜊</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">全蛋（带蛋黄）</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">胆碱 + 叶黄素</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">草饲瘦牛肉</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">牛腱·牛霖低脂补铁</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">鸡肝 / 牛肝*</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">每月 1–2 次防维 A 过量</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ffbf7f;">
+        <span class="tier-rank-letter">A</span>
+        <span class="tier-rank-sub">日常主力</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">鸡胸 / 去皮鸡腿</span></div>
+          <div class="tier-tile-note">极致蛋白热量比</div>
+        </div>
+        <div class="tier-tile is-rec">
+          <div class="tier-tile-top"><span class="tier-tile-name">嫩肉 / 匙柄 / 五花趾</span><span class="rec-pill">+推荐</span></div>
+          <div class="tier-tile-note">清汤瘦牛 · 铁锌足</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#ffdf7f;">
+        <span class="tier-rank-letter">B</span>
+        <span class="tier-rank-sub">风味平衡</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">黄牛吊龙</span></div>
+          <div class="tier-tile-note">清汤涮近 A-</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">牛坑爪</span></div>
+          <div class="tier-tile-note">清汤涮 B+ / A-</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">Wagyu 菲力 / Tenderloin</span></div>
+          <div class="tier-tile-note">澳和近 A- / A5 降 B</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">梅头肉（瘦）</span></div>
+          <div class="tier-tile-note">维 B1 高 · 控频</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">Wagyu 板腱 / 横膈膜</span></div>
+          <div class="tier-tile-note">高铁锌 · 脂偏高</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#bfff7f;">
+        <span class="tier-rank-letter">C</span>
+        <span class="tier-rank-sub">低频控量</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">排骨</span></div>
+          <div class="tier-tile-note">清炖撇油 C · 糖醋 D</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">带皮鸡翅 / 肥牛卷</span></div>
+          <div class="tier-tile-note">脂肪挤占蛋白</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tier-row">
+      <div class="tier-rank" style="background:#7fbfff;">
+        <span class="tier-rank-letter">D</span>
+        <span class="tier-rank-sub">纯享风味</span>
+      </div>
+      <div class="tier-cells">
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">Wagyu 西冷 Striploin</span></div>
+          <div class="tier-tile-note">澳和 C / A5 极高脂 D</div>
+        </div>
+        <div class="tier-tile">
+          <div class="tier-tile-top"><span class="tier-tile-name">胸口朥</span></div>
+          <div class="tier-tile-note">几乎纯饱和脂肪</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section class="falsify-box">
     <h3>边界与可反驳条件</h3>
