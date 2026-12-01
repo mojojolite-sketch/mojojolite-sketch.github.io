@@ -14,15 +14,18 @@
 - 技术与并购动态：2026 年 11 月收购多 Agent 编程编排工具 Conductor（Melty Labs）并入 Muse Code，同时在 ICLR 2026 联合 UT Austin 发表大模型强化学习计算缩放规律研究。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [John Carmack](../people/John%20Carmack.md) · 任职 / 隶属 · Consulting CTO（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Conductor (Melty Labs)](../companies/Conductor%20%28Melty%20Labs%29.md) · 2026-11-05 被并入 MSL / Muse Code (11.20 关停独立云) [2026-11-05..至今]（human_certified/verified）
+- ← [Wilson Yan](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Wilson%20Yan.md) · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Stripe](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Stripe.md) · 合作 / 联合研发 · Muse\_Link\_agent\_wallet\_checkout [2026-11-01..至今]（decision1_verified/verified）
+- → UT Austin · 合作 / 联合研发 · The Art of Scaling Reinforcement Learning Compute for LLMs（rule_verified/verified）
+- ← [Lauren Tan](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Lauren%20Tan.md) · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
+- → Oculus VR · 并购 / 接盘（rule_verified/verified）
+- ← [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
+- ← David Brandfonbrener · 任职 / 隶属 · researcher（rule_verified/verified）
 
-- `unavailable`：受工作区沙箱出站限制，未能直拉 https://arxiv.org/pdf/2510.13786 原文 PDF；已通过检索交叉核验 Sigmoid 公式、40 万/10 万/5 万 GPU 小时实验规模、CISPO/FP32/PipelineRL 消融分工及全部作者机构，但各基准（如 AIME 24/25、LiveCodeBench）逐曲线准确率表格待离线补抓 PDF 复核。 [线索](https://arxiv.org/abs/2510.13786)（关联：[《The Art of Scaling Reinforcement Learning Compute for LLMs》](../../blogs/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md)）
-- `not_disclosed`：已检索到的一手摘要未披露 10 万 GPU 小时运行中采样推理集群与梯度训练集群的物理 GPU 配比、PipelineRL 在 17Bx16 MoE Expert Parallelism All-to-All 权重热更新下的网络带宽占用上限，以及千卡/万卡节点故障重算对有效 Goodput 的扣减细节。（关联：[《The Art of Scaling Reinforcement Learning Compute for LLMs》](../../blogs/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md)）
-
-- [《Google AI 基础设施负责深度访谈：10 万卡集群故障不断，Agent推高 CPU、存储和网络需求，2036年机架，TPU 8i/8t，轨道数据中心》](../../blogs/Google%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%B4%9F%E8%B4%A3%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%9A10%20%E4%B8%87%E5%8D%A1%E9%9B%86%E7%BE%A4%E6%95%85%E9%9A%9C%E4%B8%8D%E6%96%AD%EF%BC%8CAgent%E6%8E%A8%E9%AB%98%20CPU%E3%80%81%E5%AD%98%E5%82%A8%E5%92%8C%E7%BD%91%E7%BB%9C%E9%9C%80%E6%B1%82%EF%BC%8C2036%E5%B9%B4%E6%9C%BA%E6%9E%B6%EF%BC%8CTPU%208i_8t%EF%BC%8C%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：本轮完成引用与归属分诊、可访问原件获取及摘录索引；来源未得与事实待核验分别保留，不视为完整行业研究结论。
-- [《The Art of Scaling Reinforcement Learning Compute for LLMs》](../../blogs/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md)：已穿透核验 arXiv:2510.13786（2025-10-15，ICLR 2026 Oral；Devvrit Khatri、Lovish Madaan、Rishabh Tiwari、Rachit Bansal、Sai Surya Duvvuri、Manzil Zaheer、Inderjit S. Dhillon、David Brandfonbrener、Rishabh Agarwal；UT Austin & Meta 等）。论文累计消耗超 40 万 GPU 小时建立 Sigmoid RL 计算缩放定律，并外推至 10 万 GPU 小时 8B 稠密模型与 5 万 GPU 小时 17Bx16 Llama-4-Scout MoE 单次运行。消融严格区分「决定渐近上限」与「调节算力效率」两类机制：CISPO 损失与 FP32 输出头精度、长生成上下文共同抬高上限，而 PipelineRL 异步流式更新、Prompt 级损失聚合、批级优势归一化、零方差 Prompt 过滤与 No-Positive-Resampling 课程主要压缩达成曲线所需算力成本。受沙箱限制未能直拉 PDF 全文（已登记 unavailable 与集群拓扑细节 not\_disclosed 缺口）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -55,14 +58,12 @@
   > ## Verified Abstract & Core Findings (via search\_web against arxiv.org/abs/2510.13786 & iclr.cc/openreview) 1. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [John Carmack](../people/John%20Carmack.md) · 任职 / 隶属 · Consulting CTO（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Conductor (Melty Labs)](../companies/Conductor%20%28Melty%20Labs%29.md) · 2026-11-05 被并入 MSL / Muse Code (11.20 关停独立云) [2026-11-05..至今]（human_certified/verified）
-- ← [Wilson Yan](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Wilson%20Yan.md) · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [Stripe](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Stripe.md) · 合作 / 联合研发 · Muse\_Link\_agent\_wallet\_checkout [2026-11-01..至今]（decision1_verified/verified）
-- → UT Austin · 合作 / 联合研发 · The Art of Scaling Reinforcement Learning Compute for LLMs（rule_verified/verified）
-- ← [Lauren Tan](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Lauren%20Tan.md) · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
-- → Oculus VR · 并购 / 接盘（rule_verified/verified）
-- ← [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
-- ← David Brandfonbrener · 任职 / 隶属 · researcher（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：受工作区沙箱出站限制，未能直拉 https://arxiv.org/pdf/2510.13786 原文 PDF；已通过检索交叉核验 Sigmoid 公式、40 万/10 万/5 万 GPU 小时实验规模、CISPO/FP32/PipelineRL 消融分工及全部作者机构，但各基准（如 AIME 24/25、LiveCodeBench）逐曲线准确率表格待离线补抓 PDF 复核。 [线索](https://arxiv.org/abs/2510.13786)（关联：[《The Art of Scaling Reinforcement Learning Compute for LLMs》](../../blogs/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md)）
+- `not_disclosed`：已检索到的一手摘要未披露 10 万 GPU 小时运行中采样推理集群与梯度训练集群的物理 GPU 配比、PipelineRL 在 17Bx16 MoE Expert Parallelism All-to-All 权重热更新下的网络带宽占用上限，以及千卡/万卡节点故障重算对有效 Goodput 的扣减细节。（关联：[《The Art of Scaling Reinforcement Learning Compute for LLMs》](../../blogs/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md)）
+
+- [《Google AI 基础设施负责深度访谈：10 万卡集群故障不断，Agent推高 CPU、存储和网络需求，2036年机架，TPU 8i/8t，轨道数据中心》](../../blogs/Google%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%B4%9F%E8%B4%A3%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%9A10%20%E4%B8%87%E5%8D%A1%E9%9B%86%E7%BE%A4%E6%95%85%E9%9A%9C%E4%B8%8D%E6%96%AD%EF%BC%8CAgent%E6%8E%A8%E9%AB%98%20CPU%E3%80%81%E5%AD%98%E5%82%A8%E5%92%8C%E7%BD%91%E7%BB%9C%E9%9C%80%E6%B1%82%EF%BC%8C2036%E5%B9%B4%E6%9C%BA%E6%9E%B6%EF%BC%8CTPU%208i_8t%EF%BC%8C%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：本轮完成引用与归属分诊、可访问原件获取及摘录索引；来源未得与事实待核验分别保留，不视为完整行业研究结论。
+- [《The Art of Scaling Reinforcement Learning Compute for LLMs》](../../blogs/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md)：已穿透核验 arXiv:2510.13786（2025-10-15，ICLR 2026 Oral；Devvrit Khatri、Lovish Madaan、Rishabh Tiwari、Rachit Bansal、Sai Surya Duvvuri、Manzil Zaheer、Inderjit S. Dhillon、David Brandfonbrener、Rishabh Agarwal；UT Austin & Meta 等）。论文累计消耗超 40 万 GPU 小时建立 Sigmoid RL 计算缩放定律，并外推至 10 万 GPU 小时 8B 稠密模型与 5 万 GPU 小时 17Bx16 Llama-4-Scout MoE 单次运行。消融严格区分「决定渐近上限」与「调节算力效率」两类机制：CISPO 损失与 FP32 输出头精度、长生成上下文共同抬高上限，而 PipelineRL 异步流式更新、Prompt 级损失聚合、批级优势归一化、零方差 Prompt 过滤与 No-Positive-Resampling 课程主要压缩达成曲线所需算力成本。受沙箱限制未能直拉 PDF 全文（已登记 unavailable 与集群拓扑细节 not\_disclosed 缺口）。

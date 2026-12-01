@@ -14,15 +14,10 @@
 - 代表成果与入口：在 GAE 中整合超 10,000 小时 MoCap 与视频动作库、目标连杆比例 SMPL 重定向与 852M MoE 两阶段 Generator-Executor 架构，并借 RoPE 随机延迟偏置（最高 100 ms 前瞻）在 Unitree G1、Westlake O1 与 ENGINEAI PM01 上实现 1,300 km 跨城远程遥操作及灵巧手协同，论文详见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Yuefan)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [西湖大学](../labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) · 任职 / 隶属 · Ph.D. student (MiLAB)（rule_verified/verified）
 
-- `not_disclosed`：GAE虽在论文公开852M MoE参数体量与100帧历史窗，但全文未披露机载Jetson端到端推理延迟（ms）、总GPU训练消耗及10,000+小时混合库中商业动捕与视频估算的具体比例拆账。（关联：[《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)）
-- `pending_verification`：访谈中“上机调试从头到尾没摔过”“百万级轨迹绝对规模”及MoE对比稠密模型仅差1%–2%的说法属于团队工程口述，论文未附无MoE对照组表格及独立外部百次故障统计。（关联：[《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)）
-- `pending_verification`：GAE在Hard集（93.9% vs SONIC 77.7%）对比采用了50 cm宽松关键点判据且未在对齐数据下重训基线，在真机无外置视觉（Sec V.A）下的开放环境长期抗摔率待第三方实测。（关联：[《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)）
-
-- [《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)：完成EP06访谈（2025-11-07）与后续正式技术论文（arXiv:2609.34233v1，2026-09-28公开，项目页确认时间跨度）的跨期对齐核对：确认GAE在超万小时异构重配（Humanoid-Proportioned SMPL）与RoPE 0–100 ms延迟预测上具备工程新意，Fig 3数据扩增与G-E两阶段消融扎实（93.9% vs 85.3%）；但同时核出852M参数比SONIC大20倍却隐去机载推理耗时、测试成功率采用50 cm较宽判据以及完全缺失外置地形视觉（Sec V.A）等关键约束；口述不摔口径按受控演示边界处理。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -42,6 +37,12 @@
   > Fig. 1: Real-time whole-body humanoid teleoperation with GAE. GAE enables humanoid robots to act as responsive physical avatars of human users across diverse motions, tasks, and hardware. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [西湖大学](../labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) · 任职 / 隶属 · Ph.D. student (MiLAB)（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：GAE虽在论文公开852M MoE参数体量与100帧历史窗，但全文未披露机载Jetson端到端推理延迟（ms）、总GPU训练消耗及10,000+小时混合库中商业动捕与视频估算的具体比例拆账。（关联：[《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)）
+- `pending_verification`：访谈中“上机调试从头到尾没摔过”“百万级轨迹绝对规模”及MoE对比稠密模型仅差1%–2%的说法属于团队工程口述，论文未附无MoE对照组表格及独立外部百次故障统计。（关联：[《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)）
+- `pending_verification`：GAE在Hard集（93.9% vs SONIC 77.7%）对比采用了50 cm宽松关键点判据且未在对齐数据下重训基线，在真机无外置视觉（Sec V.A）下的开放环境长期抗摔率待第三方实测。（关联：[《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)）
+
+- [《Human Data EP06—Mocap+Video：GAE》](../../blogs/Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md)：完成EP06访谈（2025-11-07）与后续正式技术论文（arXiv:2609.34233v1，2026-09-28公开，项目页确认时间跨度）的跨期对齐核对：确认GAE在超万小时异构重配（Humanoid-Proportioned SMPL）与RoPE 0–100 ms延迟预测上具备工程新意，Fig 3数据扩增与G-E两阶段消融扎实（93.9% vs 85.3%）；但同时核出852M参数比SONIC大20倍却隐去机载推理耗时、测试成功率采用50 cm较宽判据以及完全缺失外置地形视觉（Sec V.A）等关键约束；口述不摔口径按受控演示边界处理。

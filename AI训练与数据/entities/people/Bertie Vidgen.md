@@ -14,11 +14,11 @@
 - 代表成果：在 Mercor 主导或共同署名发布企业多应用模拟环境基准 APEX-Agents（arXiv:2601.14242）、消费级网页检索基准 ACE（arXiv:2512.04921）及 4–18 小时专家级长程工程基准 OWE-Bench（arXiv:2611.30017）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 📌 归属范围与核验边界
+- → [Mercor](../companies/Mercor.md) · 任职 / 隶属 · Researcher / APEX-Agents First Author（rule_verified/verified）
+- → [Mercor Research](../companies/Mercor%20Research.md) · 任职 / 隶属 · Evaluation research lead（rule_verified/verified）
 
-- [《OWE-Bench: A long-horizon benchmark for measuring real-world engineering》](../../blogs/OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md)：Mercor（Jacob Cole、Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu、Jason Wei）发布 OpenWorldEngineer-Bench（OWE-Bench），包含 4 大工程领域 26 项 4–18 小时专家级长程任务（Modal + Harbor 沙盒，7 项配 H100/B300 GPU），覆盖 14 个前沿模型共 2,912 次独立试验。Claude Fable 5.2 以 54.6% 均分领先（GPT-6 Astra 44.2%、Claude Opus 5.5 41.6%、GPT-6.1 Sol 41.2%），揭示 17.6–18 分隐藏测试「部署落差」、21 分自估高估、截止时间配速效应及单次长跑完胜拆半并行试错。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -36,7 +36,8 @@
   > We present OWE-Bench (OpenWorldEngineer-Bench), a benchmark of 26 long-horizon engineering tasks written by domain experts in software engineering, physical engineering, machine learning, and scientific computing. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Mercor](../companies/Mercor.md) · 任职 / 隶属 · Researcher / APEX-Agents First Author（rule_verified/verified）
-- → [Mercor Research](../companies/Mercor%20Research.md) · 任职 / 隶属 · Evaluation research lead（rule_verified/verified）
+### 📌 归属范围与核验边界
+
+- [《OWE-Bench: A long-horizon benchmark for measuring real-world engineering》](../../blogs/OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md)：Mercor（Jacob Cole、Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu、Jason Wei）发布 OpenWorldEngineer-Bench（OWE-Bench），包含 4 大工程领域 26 项 4–18 小时专家级长程任务（Modal + Harbor 沙盒，7 项配 H100/B300 GPU），覆盖 14 个前沿模型共 2,912 次独立试验。Claude Fable 5.2 以 54.6% 均分领先（GPT-6 Astra 44.2%、Claude Opus 5.5 41.6%、GPT-6.1 Sol 41.2%），揭示 17.6–18 分隐藏测试「部署落差」、21 分自估高估、截止时间配速效应及单次长跑完胜拆半并行试错。

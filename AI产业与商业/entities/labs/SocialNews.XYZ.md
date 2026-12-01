@@ -7,17 +7,7 @@
 - 关联账号与官方入口：
   - Official Website（SocialNews.XYZ）：[机构／作者主页](https://www.socialnews.xyz/) · 登记对象 `digest-publisher-9e8a6baa29c390562ce3fed6` — 刊载 IANS 2026-11-08 关于 Musk、Ackman 与 Maguire 声援黄仁勋的完整电讯
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：华盛顿邮报原文《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》（2026-11-12）抓取触发 Read timed out，未取得该媒体的全文副本；已通过其援引的 The Midas Project 调查全文、IANS 电讯及 NVIDIA SEC Form 8-K 完成一手交叉核验 [线索](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
-- `unavailable`：Shaun Maguire（@shaunmmaguire）、Bill Ackman（@BillAckman）与 Elon Musk（@elonmusk）于 2026-11-08 至 2026-11-23 在 X 平台发布的原生帖子因 X 平台强登录/反爬门控未能直接抓取原始推文 HTML，原话依据 IANS/SocialNews.XYZ 2026-11-08 电讯与主流媒体引述核实 [线索](https://x.com/shaunmmaguire)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
-- `not_disclosed`：The Midas Project 披露的 400+ 伪装账号（sockpuppets）及以色列公关机构 Koios / IntellACT 的实际出资委托方尚未公开披露，NVIDIA 公开声明否认与其存在任何合作或委托关系，亦无公开执法或审计文件认定出资归属 [线索](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
-
-- [《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)：华盛顿邮报 2026-11-12 报道《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》多次抓取触发 Read timed out；本轮穿透补齐其核心援引的 The Midas Project 调查全文（400+ 伪装账号与 Koios/IntellACT 关联）、IANS/SocialNews.XYZ 2026-11-08 电讯（完整保留 Shaun Maguire、Bill Ackman、Elon Musk 的 X 原贴原话与黄仁勋致员工信）及 NVIDIA 2026-11-12 与 2026-11-23 两份 SEC Form 8-K 法定披露，核清 Cyabra 并非本案信源且补齐 Jensen Huang 与 Bill Ackman 主体档案。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)
 
@@ -31,3 +21,14 @@
 
 - Elon Musk, Bill Ackman back NVIDIA chief Huang amid controversy (IANS Wire)（SocialNews.XYZ）· [原站](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) · [本地原件](../../../../raw/146fb6da8b8142ed5ab3e68f3cb880aa91ef43f7079c5addfb7e5032ba714f4a) · 版本 `digest-material-146fb6da8b8142ed5ab3e68f3cb880aa91ef43f7079c5addfb7e5032ba714f4a@1`
   > New Delhi, Nov 9 (SocialNews.XYZ) Tesla CEO Elon Musk and billionaire investor Bill Ackman on Monday backed NVIDIA CEO Jensen Huang amid a controversy, urging people to support the technology leader and his family and endorsing a defence of Huang’s importance to US artificial intelligence leadership. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：华盛顿邮报原文《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》（2026-11-12）抓取触发 Read timed out，未取得该媒体的全文副本；已通过其援引的 The Midas Project 调查全文、IANS 电讯及 NVIDIA SEC Form 8-K 完成一手交叉核验 [线索](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
+- `unavailable`：Shaun Maguire（@shaunmmaguire）、Bill Ackman（@BillAckman）与 Elon Musk（@elonmusk）于 2026-11-08 至 2026-11-23 在 X 平台发布的原生帖子因 X 平台强登录/反爬门控未能直接抓取原始推文 HTML，原话依据 IANS/SocialNews.XYZ 2026-11-08 电讯与主流媒体引述核实 [线索](https://x.com/shaunmmaguire)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
+- `not_disclosed`：The Midas Project 披露的 400+ 伪装账号（sockpuppets）及以色列公关机构 Koios / IntellACT 的实际出资委托方尚未公开披露，NVIDIA 公开声明否认与其存在任何合作或委托关系，亦无公开执法或审计文件认定出资归属 [线索](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
+
+- [《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)：华盛顿邮报 2026-11-12 报道《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》多次抓取触发 Read timed out；本轮穿透补齐其核心援引的 The Midas Project 调查全文（400+ 伪装账号与 Koios/IntellACT 关联）、IANS/SocialNews.XYZ 2026-11-08 电讯（完整保留 Shaun Maguire、Bill Ackman、Elon Musk 的 X 原贴原话与黄仁勋致员工信）及 NVIDIA 2026-11-12 与 2026-11-23 两份 SEC Form 8-K 法定披露，核清 Cyabra 并非本案信源且补齐 Jensen Huang 与 Bill Ackman 主体档案。

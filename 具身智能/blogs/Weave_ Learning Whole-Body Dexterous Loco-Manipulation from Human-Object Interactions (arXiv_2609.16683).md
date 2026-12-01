@@ -25,15 +25,13 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 深度拆解与复核
 
-### 导读与核心拆解
-
-![原论文 p.1 · Figure 1. Policy rollout examples with WEAVE. We learn a unified policy for whole-bod…](assets/auto_pdf_6d8e3213_fig1.png)
-
-- ==核心结论==：清华大学交叉信息研究院（IIIS）、清华学院人工智能班、大连理工大学与香港中文大学（Liu Cao、Xingze Wu、Jingzhi Cui、Botian Xu、Mingzhi Pei、Ruoqu Chen、Mengdi Xu 等，部分工作完成于 CocoMatrix）联合发布的 Weave（arXiv:2609.16683），打通了从人类-物体交互（HOI）动捕演示到人形机器人“全身双足行走+双臂+双五指灵巧手”端到端协同跟踪的物理闭环；==它证明了在 29 个全身关节与 12 个主动灵巧手手指关节构成的 41 自由度空间里，单一统一策略（SimBaV2 + Muon 优化器）可在仿真中跨 9 种日常物体达到 92.5% 已见序列成功率与 65.0% 未见序列零样本成功率，但该版本策略仍强依赖仿真真值里程计与物体位姿（odometry & object pose），尚未部署到真实 Unitree G1 实体机测试 sim2real 鸿沟==。
+- ==Weave是什么（核心定义）==：Weave（arXiv:2609.16683）是面向人形机器人全身灵巧移动操作（Loco-Manipulation）的统一强化学习跟踪策略框架，基于 SimBaV2 网络与 Muon 优化器在 41 自由度空间（29 个全身关节 + 12 个主动灵巧手手指关节）联合控制双足行走、双臂与双手抓握，打通人类—物体交互（HOI）动捕演示向动力学可执行轨迹的物理映射。
+- 背景与归属：由清华大学交叉信息研究院（IIIS）、清华学院人工智能班、大连理工大学与香港中文大学（Liu Cao、Xingze Wu、Jingzhi Cui、Botian Xu、Mingzhi Pei、Ruoqu Chen、Mengdi Xu 等）联合发布，脚注注明部分工作完成于商业团队 CocoMatrix，围绕 Unitree G1 人形本体与 Inspire 五指灵巧手在仿真环境中实现并配套释放物理执行轨迹语料。
+- Empirical 核心结果与实证边界：在覆盖 9 种日常物体的仿真评测中，单一统一策略取得 92.5% 的已见序列成功率与 65.0% 的未见序列零样本成功率。关键实验边界在于当前推理阶段直接输入仿真器提供的真值里程计与物体六自由度位姿（odometry & object pose），尚未蒸馏至纯机载视觉感知模型，也未部署到真实 Unitree G1 实体机进行 sim2real 验证（碰撞摩擦、传动背隙与真机抗跌落鲁棒性仍属未测项）。
 
 ### 一、技术管线与实验指标全景（arXiv:2609.16683 一手实证）
 
-![原论文 p.3 · Figure 2. Overview of WEAVE. (a) Captured human–object interactions provide paired SM…](assets/auto_pdf_6d8e3213_fig2.png)
+![原论文 p.1 · Figure 1. Policy rollout examples with WEAVE. We learn a unified policy for whole-bod…](assets/auto_pdf_6d8e3213_fig1.png)
 
 | 模块 / 评价维度 | Weave 工程与数据规格 | 实测绩效（9 类日常物体） | 在分层架构（VLA / WAM vs 全身控制器）中的定位 |
 | :--- | :--- | :--- | :--- |
@@ -42,6 +40,8 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | 网络结构与优化器 | 接触与几何感知状态特征输入 SimBaV2 网络；关键设计是将 2D 权重矩阵交由 Muon 优化器更新，偏置及其他参数沿用 AdamW | D_train 交互成功率达 92.5%（进度率 PR 超 95%）；无额外微调直接泛化至未见序列 D_test 成功率达 65.0%（进度率 84.5%） | 在多物体统一策略下维持低跟踪误差，验证了 Muon 优化器在高频连续全身 RL 中的收敛稳定性 |
 
 ### 二、对比工作台现有具身智能分层脉络的增量
+
+![原论文 p.3 · Figure 2. Overview of WEAVE. (a) Captured human–object interactions provide paired SM…](assets/auto_pdf_6d8e3213_fig2.png)
 
 在工作台先前归档的 VLA（视觉-语言-动作模型）与 WAM（世界动作模型）路线对比中，核心痛点一直在于“高层语义规划懂意图、不懂全身动力学重心转移与手指接触反作用力”，而传统人形全身控制器（WBC）往往只顾双足抗扰而不含双五指多物体交互。Weave 的突破在于把全自由度 HOI 动作跟踪扩展至单策略跨物体统一控制，使其输出的 23 小时、约 9,000 条物理一致执行轨迹，正好填补了“人类纯运动学 HOI 视频”与“机器人动力学可执行轨迹”之间的中间断裂带。
 

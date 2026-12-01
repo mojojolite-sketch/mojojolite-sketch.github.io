@@ -14,15 +14,13 @@
 - 融资与财务：2024 年 11 月完成 \$2.5M 种子轮融资（[官方公告](https://circleback.ai/blog/seed-funding)，YC、Rebel Fund 等参与）；团队自述人均 ARR 超 \$1M（未经审计），订阅定价 Free 至 \$35/人/月。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Y Combinator](../funds/Y%20Combinator.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- ← Ali Haghani · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← Rebel Fund · 投资 / 领投 · \$2.5M · Seed [2024-11-26..至今]（rule_verified/verified）
+- ← Kevin Jacyna · 创立 · Co-founder & CPO（rule_verified/verified）
 
-- `unavailable`：EO 原片 YouTube 字幕逐字稿（https://www.youtube.com/watch?v=W0hCs45h6QY）因 YouTube 反爬风控阻断（yt-dlp 与 youtube-transcript-api 均返回 RequestBlocked），已通过 YouTube oEmbed 核验标题《A Small Team is Winning with AI. Here's How They're Making It | Circleback》与频道 EO (@eoglobal)，访谈口述细节依赖 Capihom 编译全文并已交叉核对 Circleback 官方博客。 [线索](https://www.youtube.com/watch?v=W0hCs45h6QY)（关联：[《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)）
-- `pending_verification`：11,000+ 名付费客户、350 家 YC 公司、8 人团队人均超 100 万美元 ARR 及「99% 代码非手写」为创始人与团队在 EO 纪录片中的单方口述，未经第三方审计财报或仓库代码提交统计复核；其中总 ARR 超 800 万美元属按人均指标与团队人数推算结果。 [线索](https://www.youtube.com/watch?v=W0hCs45h6QY)（关联：[《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)）
-- `not_disclosed`：Circleback 未公开披露免费转付费转化率、Pro/Business/Enterprise 席位分布、净美元留存率（NDR）、语音转录与大模型推理毛利率，以及 AI 代码审查后的线上回滚率。 [线索](https://circleback.ai/pricing)（关联：[《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)）
-
-- [《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)：已穿透核查 Circleback 官方工程博客（Swift 重构 Electron 录音引擎）、种子轮融资公告（2024-11-26）、MCP 服务器官方指南、会议纪要生成与溯源规范、官网定价页、安全合规页及 Y Combinator W24 官方档案；触发稿来自微信公众号 Capihom（晚点再听LaterCast）。EO 原片 W0hCs45h6QY 字幕因 YouTube 反爬校验在本地环境受阻，已通过 oEmbed 核验标题与频道身份并显式登记 unavailable 缺口；未审计 ARR 与客户留存指标标为 pending\_verification / not\_disclosed。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -50,9 +48,12 @@
   > Pricing - Circleback Desktop Mobile Pricing Log in Sign up Pricing Monthly Yearly MOST POPULAR Free \$0 \$0 /user/month Get started AI meeting notes and action items Ask Circleback View and draft emails Online and in-person — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Y Combinator](../funds/Y%20Combinator.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
-- ← Ali Haghani · 创立 · Co-founder & CEO（rule_verified/verified）
-- ← Rebel Fund · 投资 / 领投 · \$2.5M · Seed [2024-11-26..至今]（rule_verified/verified）
-- ← Kevin Jacyna · 创立 · Co-founder & CPO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：EO 原片 YouTube 字幕逐字稿（https://www.youtube.com/watch?v=W0hCs45h6QY）因 YouTube 反爬风控阻断（yt-dlp 与 youtube-transcript-api 均返回 RequestBlocked），已通过 YouTube oEmbed 核验标题《A Small Team is Winning with AI. Here's How They're Making It | Circleback》与频道 EO (@eoglobal)，访谈口述细节依赖 Capihom 编译全文并已交叉核对 Circleback 官方博客。 [线索](https://www.youtube.com/watch?v=W0hCs45h6QY)（关联：[《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)）
+- `pending_verification`：11,000+ 名付费客户、350 家 YC 公司、8 人团队人均超 100 万美元 ARR 及「99% 代码非手写」为创始人与团队在 EO 纪录片中的单方口述，未经第三方审计财报或仓库代码提交统计复核；其中总 ARR 超 800 万美元属按人均指标与团队人数推算结果。 [线索](https://www.youtube.com/watch?v=W0hCs45h6QY)（关联：[《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)）
+- `not_disclosed`：Circleback 未公开披露免费转付费转化率、Pro/Business/Enterprise 席位分布、净美元留存率（NDR）、语音转录与大模型推理毛利率，以及 AI 代码审查后的线上回滚率。 [线索](https://circleback.ai/pricing)（关联：[《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)）
+
+- [《Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO》](../../blogs/Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)：已穿透核查 Circleback 官方工程博客（Swift 重构 Electron 录音引擎）、种子轮融资公告（2024-11-26）、MCP 服务器官方指南、会议纪要生成与溯源规范、官网定价页、安全合规页及 Y Combinator W24 官方档案；触发稿来自微信公众号 Capihom（晚点再听LaterCast）。EO 原片 W0hCs45h6QY 字幕因 YouTube 反爬校验在本地环境受阻，已通过 oEmbed 核验标题与频道身份并显式登记 unavailable 缺口；未审计 ARR 与客户留存指标标为 pending\_verification / not\_disclosed。

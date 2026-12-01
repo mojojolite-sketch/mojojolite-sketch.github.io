@@ -14,14 +14,11 @@
 - 融资体量：据主流财经媒体报道，公司首轮即获约 \$6.2B 融资支持，2026 年 6 月再被报道完成约 \$12B B 轮融资、投后估值达 \$41B 级（属隐身期媒体报道口径，官方未公开详细交割文件）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Jeff Bezos · 创立 · Co-Founder & Co-CEO（decision1_verified/verified）
+- ← Vik Bajaj · 创立 · Co-Founder & Co-CEO（decision1_verified/verified）
 
-- `unavailable`：公开搜索返回的重定向链路未直接露出规范 11 位字符 YouTube 视频 ID（watch?v=），且未取得大会官方完整英文逐字稿与原始演讲幻灯片 PDF；已绑定大会官网 humanoidhubconference.com 与 thehumanoidhub.com 及演讲者主页 tedxiao.me。 [线索](https://humanoidhubconference.com/)（关联：[《Close the Loop：Verification是AI加速物理世界的关键》](../../blogs/Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md)）
-- `not_disclosed`：Project Prometheus 处于隐身运营阶段且未设公开产品门户，未披露其在 CAD/CFD、金属切削等工业客户现场的模型准确率、产线吞吐提速及内部 Verifier 基准指标。 [线索](https://prometheus.co/)（关联：[《Close the Loop：Verification是AI加速物理世界的关键》](../../blogs/Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md)）
-
-- [《Close the Loop：Verification是AI加速物理世界的关键》](../../blogs/Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md)：已穿透至 Ted Xiao 在 Humanoid Hub Conference（San Francisco, 2026-10-16）的一手演讲档案（thehumanoidhub.com / humanoidhubconference.com / tedxiao.me）与 Project Prometheus 背景，中文编译公号「海外独角兽」（编译：Haozhen）降级为 trigger\_source。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,7 +38,11 @@
   > (a) Post-AGI Physical Bottleneck & Amdahl's Law: - Even if digital AGI ("Bits", data-center "country of geniuses") and general-purpose embodied robotics ("Atoms", dexterous manipulation) both achieve full success, physical-world prosperity and technology commercialization will not automatically accelerate proportionally. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Jeff Bezos · 创立 · Co-Founder & Co-CEO（decision1_verified/verified）
-- ← Vik Bajaj · 创立 · Co-Founder & Co-CEO（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：公开搜索返回的重定向链路未直接露出规范 11 位字符 YouTube 视频 ID（watch?v=），且未取得大会官方完整英文逐字稿与原始演讲幻灯片 PDF；已绑定大会官网 humanoidhubconference.com 与 thehumanoidhub.com 及演讲者主页 tedxiao.me。 [线索](https://humanoidhubconference.com/)（关联：[《Close the Loop：Verification是AI加速物理世界的关键》](../../blogs/Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md)）
+- `not_disclosed`：Project Prometheus 处于隐身运营阶段且未设公开产品门户，未披露其在 CAD/CFD、金属切削等工业客户现场的模型准确率、产线吞吐提速及内部 Verifier 基准指标。 [线索](https://prometheus.co/)（关联：[《Close the Loop：Verification是AI加速物理世界的关键》](../../blogs/Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md)）
+
+- [《Close the Loop：Verification是AI加速物理世界的关键》](../../blogs/Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md)：已穿透至 Ted Xiao 在 Humanoid Hub Conference（San Francisco, 2026-10-16）的一手演讲档案（thehumanoidhub.com / humanoidhubconference.com / tedxiao.me）与 Project Prometheus 背景，中文编译公号「海外独角兽」（编译：Haozhen）降级为 trigger\_source。

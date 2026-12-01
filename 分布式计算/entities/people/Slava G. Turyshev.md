@@ -13,14 +13,11 @@
 - 轨道算力研究代表成果：2026 年 4 月发表独立系统工程论文 arXiv:2604.27197，将光伏发电、地影储能电池、300 K 辐射排热、空地带宽与硬件寿命纳入全闭合质量模型，测算 1 MW 节点整星部署质量达 34–59 kg/kW，指出在当前发射成本下轨道通用算力难以与地面竞争，近期商业切口在于太空原生数据预处理（[arXiv:2604.27197](https://arxiv.org/abs/2604.27197) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → NASA Jet Propulsion Laboratory · 任职 / 隶属 · Research Scientist（rule_verified/verified）
+- → Caltech · 任职 / 隶属 · Research Scientist (JPL/Caltech)（rule_verified/verified）
 
-- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.27197 完整 PDF 全文尚未在本地沙箱归档；当前拆解严格基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据，未核对正文中对通信带宽上限 Γ\_max、辐射板精确发射率与星舰远期发射假设的逐式参数表。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
-- `not_disclosed`：已核验摘要给出了 10–40 k\$/kW 地面基准与 \$250–\$1,000/kg 发射+制造总成本上限，但未在摘要层直接展开通信下行费率、在轨备件更换频次（replacement cadence）的单独美元拆账及不同轨道倾角日蚀电池循环折旧曲线。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
-
-- [《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.27197（Slava G. Turyshev，JPL/Caltech，2026-04-29 公开/手稿日期 2026-05-01）；系统拆解 1 MW 高日照节点闭合质量预算（光伏 5,640 m² + 辐射板 2,500 m²，核心子系统 29.4 kg/kW，整星 34–59 kg/kW）、40 kg/kW 基准下对标地面 \$10k–\$40k/kW 推导出的 \$250–\$1,000/kg 发射+建造成本红线（较 Falcon 9 基准低 3.4–13.5 倍），以及与 SpaceX 刀锋派、ISCR 低温派的边界对比。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,7 +35,11 @@
   > Title: Orbital Data Centers: Spacecraft Constraints and Economic Viability Identifier: arXiv:2604.27197 \[physics.gen-ph\] URL: https://arxiv.org/abs/2604.27197 Submitted / Announced: 2026-04-29 (manuscript dated 2026-05-01) Author: Slava G. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → NASA Jet Propulsion Laboratory · 任职 / 隶属 · Research Scientist（rule_verified/verified）
-- → Caltech · 任职 / 隶属 · Research Scientist (JPL/Caltech)（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.27197 完整 PDF 全文尚未在本地沙箱归档；当前拆解严格基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据，未核对正文中对通信带宽上限 Γ\_max、辐射板精确发射率与星舰远期发射假设的逐式参数表。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
+- `not_disclosed`：已核验摘要给出了 10–40 k\$/kW 地面基准与 \$250–\$1,000/kg 发射+制造总成本上限，但未在摘要层直接展开通信下行费率、在轨备件更换频次（replacement cadence）的单独美元拆账及不同轨道倾角日蚀电池循环折旧曲线。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
+
+- [《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.27197（Slava G. Turyshev，JPL/Caltech，2026-04-29 公开/手稿日期 2026-05-01）；系统拆解 1 MW 高日照节点闭合质量预算（光伏 5,640 m² + 辐射板 2,500 m²，核心子系统 29.4 kg/kW，整星 34–59 kg/kW）、40 kg/kW 基准下对标地面 \$10k–\$40k/kW 推导出的 \$250–\$1,000/kg 发射+建造成本红线（较 Falcon 9 基准低 3.4–13.5 倍），以及与 SpaceX 刀锋派、ISCR 低温派的边界对比。

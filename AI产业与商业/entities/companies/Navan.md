@@ -14,13 +14,12 @@
 - 资本与上市状态：公司于 2025-10-30 在纳斯达克上市（NASDAQ: NAVN），发行价 \$25.00/股、募资约 \$923M、IPO 初始估值约 \$6.2B（低于 2022 年 G 轮 \$9.2B 峰值），早期及上市后股东包括 Andreessen Horowitz（a16z）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投（rule_verified/verified）
+- ← Ariel Cohen · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← Ilan Twig · 创立 · Co-Founder & CTO（rule_verified/verified）
 
-- `unavailable`：a16z 原文中引用的 BofA 基金经理调查图表、Ramp 与 Databricks 对比曲线、OpenRouter 份额图以及 Electric Twin《Gen Z is Unbound》完整 PDF 附录未随静态网页 HTML 快照暴露底层 CSV 原始明细表。 [线索](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen)（关联：[《Charts of the Week: There is No Gen Z》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)）
-
-- [《Charts of the Week: There is No Gen Z》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)：a16z Moses Sternstein（2026-11-20）《Charts of the Week: There is No Gen Z》汇总三组一手信号：1) Electric Twin 四国 51,929 份样本实证 Gen Z 政治—国籍分类仅 29%（Boomers ~42%）、100 人同温房精确匹配仅 6.7–9.6%（Boomers 19.8%/~15–20%），伴随 Pew 显示 TikTok 新闻来源从 2020 年 ~20% 升至 2026 年 \>50%；2) Navan 在 FAA 地面停飞期间酒店租车预订翻倍、AI 客服 Ava 对话激增近 5 倍仍守住 ~80% 解决率；3) Gavin Baker TomorrowX 大会上 Stanley Druckenmiller 直言 12 个月可见度史上最低且不参与多空博弈，BofA 调查 38% 基金经理认为企业过度投资、Databricks（~70% 闭源）与 OpenRouter/Ramp 企业 AI 口径剧烈背离。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,8 +37,10 @@
   > Midterm elections have come and gone, but ‘twas the season for surveys, and this little report “The Great Unbundling” from Electric Twin on Gen Z caught my attention. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [a16z](../funds/a16z.md) · 投资 / 领投（rule_verified/verified）
-- ← Ariel Cohen · 创立 · Co-Founder & CEO（rule_verified/verified）
-- ← Ilan Twig · 创立 · Co-Founder & CTO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：a16z 原文中引用的 BofA 基金经理调查图表、Ramp 与 Databricks 对比曲线、OpenRouter 份额图以及 Electric Twin《Gen Z is Unbound》完整 PDF 附录未随静态网页 HTML 快照暴露底层 CSV 原始明细表。 [线索](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen)（关联：[《Charts of the Week: There is No Gen Z》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)）
+
+- [《Charts of the Week: There is No Gen Z》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)：a16z Moses Sternstein（2026-11-20）《Charts of the Week: There is No Gen Z》汇总三组一手信号：1) Electric Twin 四国 51,929 份样本实证 Gen Z 政治—国籍分类仅 29%（Boomers ~42%）、100 人同温房精确匹配仅 6.7–9.6%（Boomers 19.8%/~15–20%），伴随 Pew 显示 TikTok 新闻来源从 2020 年 ~20% 升至 2026 年 \>50%；2) Navan 在 FAA 地面停飞期间酒店租车预订翻倍、AI 客服 Ava 对话激增近 5 倍仍守住 ~80% 解决率；3) Gavin Baker TomorrowX 大会上 Stanley Druckenmiller 直言 12 个月可见度史上最低且不参与多空博弈，BofA 调查 38% 基金经理认为企业过度投资、Databricks（~70% 闭源）与 OpenRouter/Ramp 企业 AI 口径剧烈背离。

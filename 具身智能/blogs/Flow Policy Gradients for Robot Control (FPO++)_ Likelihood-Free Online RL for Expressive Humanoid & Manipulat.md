@@ -25,8 +25,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 深度拆解与复核
 
-- ==核心结论==：FPO++（*Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid & Manipulation Policies*，arXiv:2602.02481，CoRL 2026 Oral，代码仓 github.com/BrentYi/fpo）打通了流匹配（Flow Matching）生成式动作策略的直接在线强化学习（Likelihood-Free Online RL）闭环。其核心不在引入更重型的世界模型，而是在数学层用条件流匹配（CFM）训练损失差值构造 ELBO 代理密度比，彻底绕开连续归一化流（CNF）求解 ODE 雅可比散度积分（Hutchinson 迹估计噪声与跨步反向传播爆炸）的工程死结；再借分样本比率裁剪（Per-Sample Ratio Clipping）与非对称信赖域 ASPO（正优势沿用 PPO 裁剪，负优势切换 SPO 二次恢复惩罚），把原本在复杂机器人任务中极易出现梯度方差爆炸与模式坍缩（Mode Collapse）的 Vanilla FPO 推向稳定收敛，实现四足/人形全身运控（Unitree Go2、Spot、Unitree H1、Unitree G1、Booster T1）从零训练与双臂灵巧操作（Robomimic / DexMimicGen）在线微调。
-- 场景与利益标注：本文作者团队覆盖 Amazon FAR（Brent Yi、Hongsuk Choi、Himanshu Gaurav Singh、Xiaoyu Huang、Carmelo Sferrazza、Rocky Duan、Pieter Abbeel、Guanya Shi）、UC Berkeley（Angjoo Kanazawa、Yi Ma）、Stanford（Karen Liu、Takara E. Truong）、CMU 与 HKU，发布于同行评议顶会 CoRL 2026（Oral 口头报告）并开源代码 BrentYi/fpo。研究动机源自高校与产业界研究院共性痛点——VLA 与 Diffusion Policy 已证明流匹配/扩散头在多峰行为克隆上的优势，但业界在真机/仿真后训练环节长期被迫退回单峰对角高斯 PPO 或离线筛选；需注意论文验证集中于仿真（Isaac Lab / Robosuite / DexMimicGen）与运动控制真机零样本迁移（Unitree G1 / Booster T1），多指灵巧手高接触装配任务的真机闭环在线 RL 收敛耗时尚未在公开指标中披露。
+- ==FPO++ 是什么（核心定义）==：FPO++（arXiv:2602.02481）是面向流匹配（Flow Matching）生成式机器人动作策略的无似然在线强化学习算法（Likelihood-Free Online RL），旨在解决传统高斯 PPO 的单峰表达局限与连续归一化流（CNF）求解 ODE 雅可比散度积分（Hutchinson 迹估计噪声及跨步反向传播爆炸）的工程死结。该算法利用条件流匹配（CFM）训练损失差值构造 ELBO 代理密度比，并结合分样本比率裁剪（Per-Sample Ratio Clipping）与非对称信赖域 ASPO（正优势沿用 PPO 裁剪、负优势切换 SPO 二次恢复惩罚），避免 Vanilla FPO 在复杂任务中的梯度方差爆炸与模式坍缩（Mode Collapse）。
+- 背景与归属：场景与利益标注——论文由 Amazon FAR（Brent Yi、Hongsuk Choi、Himanshu Gaurav Singh、Xiaoyu Huang、Carmelo Sferrazza、Rocky Duan、Pieter Abbeel、Guanya Shi）、UC Berkeley（Angjoo Kanazawa、Yi Ma）、Stanford（Karen Liu、Takara E. Truong）、CMU 与 HKU 联合发表于同行评议顶会 CoRL 2026（Oral 口头报告），并开源代码仓 `github.com/BrentYi/fpo`。研究切入产学界共性痛点，即 VLA 与 Diffusion Policy 在后训练阶段长期被迫退回单峰对角高斯 PPO 或离线筛选。
+- Empirical 核心结果与实证边界：算法实现了四足与人形全身运控（Unitree Go2、Spot、Unitree H1、Unitree G1、Booster T1）的从零在线训练，以及双臂灵巧操作（Robomimic / DexMimicGen）的在线微调（操作任务固定抽取 N=8 对噪声—时间对以稳定抑制多步流策略方差）。实证边界在于当前主要验证于 Isaac Lab / Robosuite / DexMimicGen 仿真与运动控制真机零样本迁移（Unitree G1 / Booster T1），多指灵巧手高接触装配任务的真机闭环在线 RL 收敛耗时尚未在公开指标中披露。
 
 ### 一、第一性数学瓶颈：为什么 Flow Matching 策略不能直接跑标准 PPO？
 

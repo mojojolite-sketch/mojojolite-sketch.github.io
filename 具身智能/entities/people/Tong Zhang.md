@@ -14,14 +14,13 @@
 - 同名区分：库内另收录一篇清华大学交叉信息研究院（IIIS）高阳课题组 CoRL 2025 论文 HuB（arXiv:2505.07294），其第一作者为同名学者张彤（Tong Zhang）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Chenlu Ye](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Chenlu%20Ye.md) · 师承 · PhD Advisor（rule_verified/verified）
+- ← [Jiarui Yao](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jiarui%20Yao.md) · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）
+- ← [Hao Bai](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Hao%20Bai.md) · 师承 · PhD Advisor（rule_verified/verified）
+- → UIUC · 任职 / 隶属（rule_verified/verified）
 
-- `pending_verification`：访谈中“单腿平衡能力超过99%人类”的口头表述属于研究者主观类比修辞，论文未设置人类受试者生理对比基准。（关联：[《Human Data EP05—Video：HUB》](../../blogs/Human%20Data%20EP05%E2%80%94Video%EF%BC%9AHUB.md)）
-- `pending_verification`：HuB真机评估每项动作仅汇报5次实验（Table 2）且5个展示技能分别对应独立训练的单任务策略，同一套权重统合几十种日常移动平衡动作以及高动态遮挡动作（如叶问蹲）的能力尚未得到验证。（关联：[《Human Data EP05—Video：HUB》](../../blogs/Human%20Data%20EP05%E2%80%94Video%EF%BC%9AHUB.md)）
-
-- [《Human Data EP05—Video：HUB》](../../blogs/Human%20Data%20EP05%E2%80%94Video%EF%BC%9AHUB.md)：完成论文一手核对（arXiv:2505.07294v2，项目页 hub-robot.github.io 确认CoRL 2025 Oral）：仿真与Unitree G1真机Table 1/2实证支持HuB在燕式平衡（80%，4/5）、李小龙侧踢（100%，5/5）等准静态高质心任务上对H2O/OmniH2O的显著突破，耦合OU噪声与高频推扰消融扎实；同时核出单动作单策略分化、固定机位偏置及高遮挡动作WHAM提取失败等硬限制，“超越99%人类”按未验证修辞处理。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,9 +40,11 @@
   > Figure 1: Extreme Balance Tasks. HuB enables humanoids to perform extreme quasi-static balance tasks with high stability. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Chenlu Ye](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Chenlu%20Ye.md) · 师承 · PhD Advisor（rule_verified/verified）
-- ← [Jiarui Yao](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jiarui%20Yao.md) · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）
-- ← [Hao Bai](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Hao%20Bai.md) · 师承 · PhD Advisor（rule_verified/verified）
-- → UIUC · 任职 / 隶属（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：访谈中“单腿平衡能力超过99%人类”的口头表述属于研究者主观类比修辞，论文未设置人类受试者生理对比基准。（关联：[《Human Data EP05—Video：HUB》](../../blogs/Human%20Data%20EP05%E2%80%94Video%EF%BC%9AHUB.md)）
+- `pending_verification`：HuB真机评估每项动作仅汇报5次实验（Table 2）且5个展示技能分别对应独立训练的单任务策略，同一套权重统合几十种日常移动平衡动作以及高动态遮挡动作（如叶问蹲）的能力尚未得到验证。（关联：[《Human Data EP05—Video：HUB》](../../blogs/Human%20Data%20EP05%E2%80%94Video%EF%BC%9AHUB.md)）
+
+- [《Human Data EP05—Video：HUB》](../../blogs/Human%20Data%20EP05%E2%80%94Video%EF%BC%9AHUB.md)：完成论文一手核对（arXiv:2505.07294v2，项目页 hub-robot.github.io 确认CoRL 2025 Oral）：仿真与Unitree G1真机Table 1/2实证支持HuB在燕式平衡（80%，4/5）、李小龙侧踢（100%，5/5）等准静态高质心任务上对H2O/OmniH2O的显著突破，耦合OU噪声与高频推扰消融扎实；同时核出单动作单策略分化、固定机位偏置及高遮挡动作WHAM提取失败等硬限制，“超越99%人类”按未验证修辞处理。

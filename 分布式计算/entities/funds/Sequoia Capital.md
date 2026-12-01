@@ -11,11 +11,16 @@
 Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，长期投资基础软件、人工智能模型与开发者基础设施领域。在本工作台现有本体记录中，Sequoia Capital 为 SpaceX 与 xAI 的重要股东，同时也在 2026-10-09 参与了 TypeSafe AI 估值 75 亿美元、总额 8.7 亿美元的 A 轮融资（由 Andreessen Horowitz 领投），并持续围绕 Agent Harness 与 AI 原生公司组织一线创始人技术对谈。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 📌 归属范围与核验边界
+- → xAI · 投资 / 领投 · Major shareholder（rule_verified/verified）
+- → Evernote · 投资 / 领投 · \$50M Series D Lead（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Sonya Huang · 任职 / 隶属 · Partner（decision1_verified/verified）
+- → [Factory](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Factory.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
+- → [SpaceX](../companies/SpaceX.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
+- ← [Shaun Maguire](../people/Shaun%20Maguire.md) · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
+- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）
 
-- [《Google AI 基础设施负责深度访谈：10 万卡集群故障不断，Agent推高 CPU、存储和网络需求，2036年机架，TPU 8i/8t，轨道数据中心》](../../blogs/Google%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%B4%9F%E8%B4%A3%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%9A10%20%E4%B8%87%E5%8D%A1%E9%9B%86%E7%BE%A4%E6%95%85%E9%9A%9C%E4%B8%8D%E6%96%AD%EF%BC%8CAgent%E6%8E%A8%E9%AB%98%20CPU%E3%80%81%E5%AD%98%E5%82%A8%E5%92%8C%E7%BD%91%E7%BB%9C%E9%9C%80%E6%B1%82%EF%BC%8C2036%E5%B9%B4%E6%9C%BA%E6%9E%B6%EF%BC%8CTPU%208i_8t%EF%BC%8C%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：本轮完成引用与归属分诊、可访问原件获取及摘录索引；来源未得与事实待核验分别保留，不视为完整行业研究结论。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -35,12 +40,8 @@ Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，�
   > At 100,000-accelerator scale, something fails multiple times an hour, which is why Google's Chief Technologist for AI Infrastructure Amin Vahdat thinks FLOPS is a vanity metric. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → xAI · 投资 / 领投 · Major shareholder（rule_verified/verified）
-- → Evernote · 投资 / 领投 · \$50M Series D Lead（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Sonya Huang · 任职 / 隶属 · Partner（decision1_verified/verified）
-- → [Factory](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Factory.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
-- → [SpaceX](../companies/SpaceX.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
-- ← [Shaun Maguire](../people/Shaun%20Maguire.md) · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
-- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）
+### 📌 归属范围与核验边界
+
+- [《Google AI 基础设施负责深度访谈：10 万卡集群故障不断，Agent推高 CPU、存储和网络需求，2036年机架，TPU 8i/8t，轨道数据中心》](../../blogs/Google%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%B4%9F%E8%B4%A3%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%9A10%20%E4%B8%87%E5%8D%A1%E9%9B%86%E7%BE%A4%E6%95%85%E9%9A%9C%E4%B8%8D%E6%96%AD%EF%BC%8CAgent%E6%8E%A8%E9%AB%98%20CPU%E3%80%81%E5%AD%98%E5%82%A8%E5%92%8C%E7%BD%91%E7%BB%9C%E9%9C%80%E6%B1%82%EF%BC%8C2036%E5%B9%B4%E6%9C%BA%E6%9E%B6%EF%BC%8CTPU%208i_8t%EF%BC%8C%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：本轮完成引用与归属分诊、可访问原件获取及摘录索引；来源未得与事实待核验分别保留，不视为完整行业研究结论。

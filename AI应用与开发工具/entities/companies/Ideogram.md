@@ -16,15 +16,13 @@
 - 模型矩阵与开源策略：2026-06-03 发布首个开源权重图像基础模型 Ideogram 4.0（9.3B 参数单流 DiT + 冻结的 `Qwen3-VL-8B-Instruct` 文本编码器），采用「Apache 2.0 推理代码 + Gated 非商用量化权重 + 自托管商业许可（\$300/月起）+ 托管 API/订阅制」分层变现，并持续迭代闭源托管旗舰模型 Ideogram 4.5 与 Ideogram 4.6（[Ideogram 4.0 技术博客](https://ideogram.ai/blog/ideogram-4.0/)，[授权页](https://ideogram.ai/licensing)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Mohammad Norouzi](../people/Mohammad%20Norouzi.md) · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A Lead (\$80M, 2024-02) [2023-08-01..至今]（rule_verified/verified）
+- ← [Mohammad Norouzi](../people/Mohammad%20Norouzi.md) · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Index Ventures · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A [2023-08-01..至今]（rule_verified/verified）
 
-- `unavailable`：AI + a16z 第 101 期（42:56）完整音频逐字稿未在 Simplecast RSS 或 a16z 官网发布，且 YouTube 视频（MnCBp01Bci8）触发未登录人机校验，播客现场逐句问答原话未取回。 [线索](https://www.youtube.com/watch?v=MnCBp01Bci8)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
-- `unavailable`：Hugging Face 模型权重仓（ideogram-ai/ideogram-4-fp8 与 ideogram-4-nf4）启用 Gated 许可门禁并返回 HTTP 401，未直接拉取 HF Model Card 完整量化评测对比表。 [线索](https://huggingface.co/ideogram-ai/ideogram-4-nf4)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
-- `not_disclosed`：Ideogram 官方未披露 Ideogram 4.0 训练集群卡数、训练语料规模、自托管商业授权付费客户数及最新 ARR 与毛利率；亦未公开 4.5/4.6 迭代型号的具体参数规模。 [线索](https://ideogram.ai/blog/ideogram-4.0/)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
-
-- [《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)：AI + a16z 第 101 期播客（2026-06-15）由 Yoko Li 与 Justine Moore 对话 Ideogram 创始人兼 CEO Mohammad Norouzi；已穿透核验 Ideogram 4.0 官方技术博客（2026-06-03）、GitHub 推理仓（ideogram-oss/ideogram4）、非商用与自托管商业授权条款及托管 API 定价页。播客 42:56 音频全文逐字稿因官方未公布且 YouTube 受人机校验阻断保留 unavailable 缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -50,9 +48,12 @@
   > Each generation uses credits by model and settings. When priority credits run out, you keep generating in the slow queue, except for features that need priority credits. MCP usage draws from the same subscription. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Mohammad Norouzi](../people/Mohammad%20Norouzi.md) · 创立 · Co-founder & CEO（rule_verified/verified）
-- ← [a16z](../funds/a16z.md) · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A Lead (\$80M, 2024-02) [2023-08-01..至今]（rule_verified/verified）
-- ← [Mohammad Norouzi](../people/Mohammad%20Norouzi.md) · 任职 / 隶属 · CEO（rule_verified/verified）
-- ← Index Ventures · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A [2023-08-01..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：AI + a16z 第 101 期（42:56）完整音频逐字稿未在 Simplecast RSS 或 a16z 官网发布，且 YouTube 视频（MnCBp01Bci8）触发未登录人机校验，播客现场逐句问答原话未取回。 [线索](https://www.youtube.com/watch?v=MnCBp01Bci8)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
+- `unavailable`：Hugging Face 模型权重仓（ideogram-ai/ideogram-4-fp8 与 ideogram-4-nf4）启用 Gated 许可门禁并返回 HTTP 401，未直接拉取 HF Model Card 完整量化评测对比表。 [线索](https://huggingface.co/ideogram-ai/ideogram-4-nf4)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
+- `not_disclosed`：Ideogram 官方未披露 Ideogram 4.0 训练集群卡数、训练语料规模、自托管商业授权付费客户数及最新 ARR 与毛利率；亦未公开 4.5/4.6 迭代型号的具体参数规模。 [线索](https://ideogram.ai/blog/ideogram-4.0/)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
+
+- [《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)：AI + a16z 第 101 期播客（2026-06-15）由 Yoko Li 与 Justine Moore 对话 Ideogram 创始人兼 CEO Mohammad Norouzi；已穿透核验 Ideogram 4.0 官方技术博客（2026-06-03）、GitHub 推理仓（ideogram-oss/ideogram4）、非商用与自托管商业授权条款及托管 API 定价页。播客 42:56 音频全文逐字稿因官方未公布且 YouTube 受人机校验阻断保留 unavailable 缺口。

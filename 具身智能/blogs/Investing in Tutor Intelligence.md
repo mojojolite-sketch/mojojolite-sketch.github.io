@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 ## 深度拆解与复核
 
-==场景与利益披露==：本文《Investing in Tutor Intelligence》（2026-11-02）由 a16z 合伙人 Raghu Raghuram（前 VMware CEO）与 Martin Casado、Jamie Sullivan 联名发布。作为 Tutor Intelligence 7,500 万美元（\$75M）B 轮领投方及股东，a16z 有明显动机将「先商业部署、后泛化基模」塑造成具身智能最优范式，阅读时需将投资叙事与运营经济性拆开核验。
+- ==Tutor Intelligence 是什么（核心定义）==：Tutor Intelligence 是一家工业部署与机器人基础模型一体化公司（2021 年由 MIT CSAIL 毕业生 Josh Gruenstein 与 Alon Kosowsky-Sachs 创立），通过将自研单臂移动机器人 Cassie 与双臂半人形机器人 Sonny 以「按小时或按抓取件数」模式租入制造、物流及快消产线，并在长尾异常时由远程人工导师接管作业以同步回流真实工况交互数据。
+- 背景与归属：场景与利益披露——原文《Investing in Tutor Intelligence》（2026-11-02）由 a16z 合伙人 Raghu Raghuram（前 VMware CEO）、Martin Casado 与 Jamie Sullivan 联名发布；作为 Tutor Intelligence 7,500 万美元（\$75M）B 轮领投方及股东（USV 与 Neo 跟投，公司累计融资升至 1.17 亿美元），a16z 具有将「先商业部署、后泛化基模」塑造为赛道最优范式的激励立场，阅读时需将投资叙事与单工位运营经济性分开核验。
+- 核心实证与边界：多源通稿交叉证实其上线部署耗时低至 8 小时、小时费率约 14–18 美元、服务厂区数量同比增近 4 倍且近三分之一近期客户已复购增配。商业边界集中于两项未披露口径：2027 年底 1,000+ 台属于签约合同目标（尚不代表当前在网收费机队规模）；同时公开材料未披露远程导师对机队的 1:N 托管比例及硬件 BOM 折旧，单工位真实毛利仍受制于人力接管比例与基模自主率爬坡节奏。
 
 ### 一、 融资账本与「部署前置」飞轮事实拆解
 

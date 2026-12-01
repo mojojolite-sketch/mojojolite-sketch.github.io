@@ -7,16 +7,7 @@
 - 关联账号与官方入口：
   - Media Site（Fortune）：[机构入口](https://fortune.com/) · 登记对象 `digest-publisher-30a439890460fa1a8c672497` — 刊载 Scott Wu 独家专访并引述花旗 CEO 2026-10-13 财报电话会原文
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：David Senra 拒绝向 Fortune 披露 Founders 与 David Senra 两档播客的具体年度营收、利润精确数字、5,000 万美元以上收购要约的出价机构名单，以及 Ramp 年度包干赞助的具体合约金额。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
-- `not_disclosed`：2026 年 4 月初 OpenAI 收购 TBPN 交易的公开报道仅笼统提及“数亿美元”，双方未披露具体交割对价与支付结构。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
-
-- [《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)：已穿透上游一手源：Fortune 英文原版深度特写《How David Senra built the podcast the world’s most powerful CEOs can’t stop listening to》（Lily Mae Lazarus，2026-07-05，14,311 字符）及 David Senra 官方播客主站（davidsenra.com，2026-11-22 最新集），财富中文网 2026-11-22 删改编译版退居 trigger\_source。已逐一核验 Founders（465 集）与 David Senra（58 集）双档播客官网、Megaphone RSS Feed、YouTube、X、Apple Podcasts 与 Spotify 全部稳定入口并归档 publisher\_accounts，直答用户加入日常信源的核查关注点。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [这档“一人播客”，让贝佐斯等亿万富翁争相追更](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)
 
@@ -32,3 +23,13 @@
 
 - How David Senra built the podcast the world’s most powerful CEOs can’t stop listening to（Fortune · Lily Mae Lazarus）· [原站](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/) · [本地原件](../../../../raw/3dedaa747caec30acc3a04a725f9fb2d7cbb788f65e2aac2995112c0ac465d7e) · 版本 `digest-material-3dedaa747caec30acc3a04a725f9fb2d7cbb788f65e2aac2995112c0ac465d7e@1`
   > David Senra’s podcast generates millions annually in profit, he says, and he is the sole employee. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：David Senra 拒绝向 Fortune 披露 Founders 与 David Senra 两档播客的具体年度营收、利润精确数字、5,000 万美元以上收购要约的出价机构名单，以及 Ramp 年度包干赞助的具体合约金额。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
+- `not_disclosed`：2026 年 4 月初 OpenAI 收购 TBPN 交易的公开报道仅笼统提及“数亿美元”，双方未披露具体交割对价与支付结构。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
+
+- [《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)：已穿透上游一手源：Fortune 英文原版深度特写《How David Senra built the podcast the world’s most powerful CEOs can’t stop listening to》（Lily Mae Lazarus，2026-07-05，14,311 字符）及 David Senra 官方播客主站（davidsenra.com，2026-11-22 最新集），财富中文网 2026-11-22 删改编译版退居 trigger\_source。已逐一核验 Founders（465 集）与 David Senra（58 集）双档播客官网、Megaphone RSS Feed、YouTube、X、Apple Podcasts 与 Spotify 全部稳定入口并归档 publisher\_accounts，直答用户加入日常信源的核查关注点。

@@ -15,14 +15,17 @@
 - 算力集群与能源基建：在田纳西州孟菲斯与密西西比州 Southaven 推进 Colossus 超算集群，通过自采移动/航改/重型燃机（含 APR Energy、Solaris、Doosan 380MW 与 FTAI 1GW 订单）及向 Google Cloud 长租 GPU 支撑地面算力；同时以表外算力供应商身份与 Anthropic 签下最高 \$120.5B 协议，并推进 StarMind AI1 轨道算力规划。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Google](../companies/Google.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
+- ← [Tesla](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Tesla.md) · 投资 / 领投 · \$2.00B [2026-03-01..至今]（rule_verified/verified）
+- ← [Baron Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Baron%20Capital.md) · 旗舰基金 32.6% 第一重仓股（human_certified/verified）
+- → xAI · 合并吸收 xAI (SpaceXSI) [2026-02..至今]（human_certified/verified）
+- ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投（rule_verified/verified）
+- ← [Sequoia Capital](../companies/Sequoia%20Capital.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
+- ← [Elon Musk](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Elon%20Musk.md) · 创立并主导 StarMind AI1 轨道算力（human_certified/verified）
 
-- `unavailable`：推文引用的 X Article 及 Y Combinator Lightcone / Startup Podcast 原视频 1 小时完整逐字稿受限于前端登录墙与视频转录限制未能直接取回原始文本（4,000 PRs/月、7 周上线与三步信任阶梯细节系据第三方播客纪要与财经转述线索交叉标定，待原视频逐字稿或官方博客补全）。 [线索](https://x.com/i/article/2089655442657910784)（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
-- `not_disclosed`：Grok Bot 与高并发 Agent 循环的日均 Token 账单、Agent 自合并后的真实生产回滚率（revert rate）及人工验收最终产物耗时未在已核查官方技术文档（Grok Bot 101 / pstack README）中披露定量明细。（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
-
-- [《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)：由 @0xCodez 推文线索穿透定位两份已获取一手官方材料：SpaceXSI 官方 Grok Bot 101 指南（x.ai，Matt Palmer 撰写，2026-09-11）与 Lauren Tan (@poteto) 开源于 Cursor 仓库的 pstack README（github.com/cursor/plugins，含 22 个 playbook 与默认多模型验证面板）；补充 Lauren Tan、Matt Palmer、SpaceX、Cursor (Anysphere)、Meta、Netflix、Grok Bot 与 pstack 的本体关系边；Y Combinator 播客完整视频逐字稿与 X Article 保留不可获取缺口，次级播客转述口径已按非一手线索单列核对。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -42,13 +45,11 @@
   > Grok Bot is an agent with a computer. Learn how to stand one up, chain specialists, and run the workflows I actually use. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Google](../companies/Google.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
-- ← [Tesla](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Tesla.md) · 投资 / 领投 · \$2.00B [2026-03-01..至今]（rule_verified/verified）
-- ← [Baron Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Baron%20Capital.md) · 旗舰基金 32.6% 第一重仓股（human_certified/verified）
-- → xAI · 合并吸收 xAI (SpaceXSI) [2026-02..至今]（human_certified/verified）
-- ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投（rule_verified/verified）
-- ← [Sequoia Capital](../companies/Sequoia%20Capital.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
-- → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
-- ← [Elon Musk](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Elon%20Musk.md) · 创立并主导 StarMind AI1 轨道算力（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：推文引用的 X Article 及 Y Combinator Lightcone / Startup Podcast 原视频 1 小时完整逐字稿受限于前端登录墙与视频转录限制未能直接取回原始文本（4,000 PRs/月、7 周上线与三步信任阶梯细节系据第三方播客纪要与财经转述线索交叉标定，待原视频逐字稿或官方博客补全）。 [线索](https://x.com/i/article/2089655442657910784)（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
+- `not_disclosed`：Grok Bot 与高并发 Agent 循环的日均 Token 账单、Agent 自合并后的真实生产回滚率（revert rate）及人工验收最终产物耗时未在已核查官方技术文档（Grok Bot 101 / pstack README）中披露定量明细。（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
+
+- [《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)：由 @0xCodez 推文线索穿透定位两份已获取一手官方材料：SpaceXSI 官方 Grok Bot 101 指南（x.ai，Matt Palmer 撰写，2026-09-11）与 Lauren Tan (@poteto) 开源于 Cursor 仓库的 pstack README（github.com/cursor/plugins，含 22 个 playbook 与默认多模型验证面板）；补充 Lauren Tan、Matt Palmer、SpaceX、Cursor (Anysphere)、Meta、Netflix、Grok Bot 与 pstack 的本体关系边；Y Combinator 播客完整视频逐字稿与 X Article 保留不可获取缺口，次级播客转述口径已按非一手线索单列核对。

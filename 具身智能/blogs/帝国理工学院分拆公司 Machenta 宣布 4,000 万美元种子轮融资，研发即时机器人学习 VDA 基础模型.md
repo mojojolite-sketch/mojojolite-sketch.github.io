@@ -26,7 +26,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 深度拆解与复核
 
-- ==核心结论==：帝国理工学院于 2026-10-27 官方背书分拆公司 Machenta 完成 $40M（4,000 万美元）种子轮融资，刷新英国机器人初创公司种子轮融资纪录；公司以伦敦 King's Cross 为基地、11 人研发团队为核心，将帝国理工 Robot Learning Lab 六年研究转化为 Vision-Demo-Action（VDA）全仿真即时学习底座，但高校科研分拆到工业生产之间仍存在「无真实物理接触数据、团队尚偏早期研究、未披露知识产权许可与估值条款」三项落地约束。
+- ==Machenta（帝国理工分拆项目）是什么（核心定义）==：由帝国理工学院计算系 Robot Learning Lab 教授 Edward Johns（CEO）与博士研究员 Vitalis Vosylius（CTO）联合分拆创办的机器人基础模型公司，将实验室六年单次示范学习研究转化为 Vision-Demo-Action（VDA）全仿真预训练底座，使终端用户无需采集海量真实人类视频或等待数天微调，现场示范一次即可驱动机械臂与人形机器人执行新任务。
+- 背景与归属：主源为 Imperial College London 新闻部（记者 David Silverman，2026-10-27）发布的校方新闻稿，引用副教务长 Mary Ryan、创始人及联合领投方 Creandum（与 Union Square Ventures 联合领投）发言；校方通稿具有强烈的高校成果转化宣传与英国科技生态背书立场，本工作台核查已修复巡检旧链接 404 问题并对齐帝国理工官网有效全文。
+- 核心实证与边界：帝国理工官稿、Creandum 与 USV 三方确认，驻扎伦敦 King's Cross 的 Machenta 现维持 11 人研发团队（含实验室 5 篇核心论文全数作者及来自 DeepMind、Dyson 等机构的研究员），本轮完成 \$40M（4,000 万美元）种子轮融资，刷新英国机器人初创公司种子轮纪录；但从实验室分拆走向工业级交付仍受三项边界约束——预训练期缺少真实物理接触数据、团队偏早期学术研究班底，以及各方均未披露知识产权许可授权条款与本轮具体估值。
 
 #### 一、业务切口与核心机制
 

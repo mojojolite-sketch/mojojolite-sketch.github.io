@@ -28,16 +28,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
-### 一句话核心结论（先给底牌）
-
-![原论文 p.8 · Figure 1: Results for curating the RT-X training mix. We test policies trained on dif…](assets/auto_pdf_37c78e5b_fig1.png)
-
-- 前半句（「在既有机器人数据集内，仅调整不同数据域的训练权重，就能明显影响下游任务表现」）——100% 是真的！ 斯坦福 Dorsa Sadigh 团队的 Re-Mix (arXiv:2408.14037)、UC Berkeley 的 Octo (arXiv:2405.12213) 与 OpenVLA (arXiv:2406.09246) 均有硬核真机实证：在不增加一条新轨迹的前提下，仅靠重调不同子数据集的采样权重，真机操作成功率就能拉开 +23% 至 +40% 的巨大差距。
-- 后半句（「围绕能力做正向设计 $\rightarrow$ 依靠评测发现短板 $\rightarrow$ 闭环迭代优化数据」）——你的直觉极其毒辣！ 这套闭环在「离线看图做题（Embodied VQA，即本文 Lion-ER-35B-A3B 所在的视觉语言感知推理层）」里确实跑得通（本质是面向评测集的数据配比与错题本工程）；但一旦跨入「真机物理控制层（Motor Policy / VLA 动作控制）」，就会立刻撞上「离线评测失真、零支撑集死穴（$0 \times w = 0$）、小参数能力跷跷板」三堵铁墙，绝不像宣传稿写得那样丝滑理想！
+- ==驭物 Lion-ER-35B-A3B 与能力闭环数据引擎是什么（核心定义）==：招商局狮子山人工智能实验室（CMRIAT / LionRock AI Lab）开源的具身推理视觉语言模型（基于 Qwen3.6-35B-A3B MoE 架构，总参数 35B、激活 3B），服务于具身感知推理大脑（System 2）与空间可供性理解。该模型依托覆盖 8 大领域 39 项二级能力的“能力蓝图 + 能力编译 + Eval-Driven Data Harness”闭环引擎，从 31 个数据源 430 万条记录中精选 312,380 条监督样本，以数据配比迭代补齐推理短板。
+- 背景与归属：发布机构为招商局先进技术研究院下属狮子山人工智能实验室，属于针对开源具身推理基座（System 2）的第一方模型发布；本条目同时引入斯坦福 Dorsa Sadigh 团队（Re-Mix `arXiv:2408.14037`）、UC Berkeley（Octo `arXiv:2405.12213`、OpenVLA `arXiv:2406.09246`）与 NYU VisionX（Cambrian-1）四项独立同行评审实验作为外部对照。
+- Empirical 核心结果与实证边界：针对追问“调权重与能力闭环迭代是否过于理想”——前半句在学术界有硬核实证（在不新增轨迹前提下，Re-Mix、Octo 与 OpenVLA 仅靠重调子数据集采样权重，真机操作成功率即可拉开 +23% 至 +40% 的差距），但后半句的“能力正向设计 → 评测找短板 → 闭环优化数据”仅在离线看图做题层（Embodied VQA，即 `Lion-ER-35B-A3B` 在 Where2Place 64.28、ERQA 64.38、SAT 89.33 及 10 项基准均分 65.29 所在的静态感知推理域）跑通，本质是面向评测集的数据配比与错题工程。一旦跨入真机物理控制层（Motor Policy / VLA 动作控制），该闭环会撞上三堵硬墙：离线评测失真、零支撑集死穴（`0×w = 0`，底层数据缺失的高难度物理接触无法靠加权凭空生成），以及小参数模型的容量跷跷板效应。
 
 ---
 
 ### 一、前半句核查：为什么「不加新数据、只调数据域权重」真能大幅改变机器人表现？（附四大一手论文实证）
+
+![原论文 p.8 · Figure 1: Results for curating the RT-X training mix. We test policies trained on dif…](assets/auto_pdf_37c78e5b_fig1.png)
 
 文中写到：“已有研究表明，在既有机器人数据集内，仅调整不同数据域的训练权重，就能明显影响下游任务表现。” 这句话在学术界有扎实的一手文献支撑：
 

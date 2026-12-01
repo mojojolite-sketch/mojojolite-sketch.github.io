@@ -7,14 +7,10 @@
 - 关联账号与官方入口：
   - arXiv（arXiv (cs.CV)）：[机构入口](https://arxiv.org/) · 登记对象 `digest-publisher-28bacb8b68411b9d16906af5` — 开放预印本归档。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Cornell University · 任职 / 隶属 · operating host（rule_verified/verified）
 
-- `not_disclosed`：InSpatio 官网及公开 arXiv 论文均未披露 10 月 30 日杭州具身仿真数采中心的建设实况、“单月产 100 万小时、综合成本 1/10”、“15 分钟完成扫描/数小时建模”及 L1/L2/L3 分级验收细则，亦无下游本体厂商采购与真机迁移成功率对比实验。（关联：[《成本压至1/10！告别人海采数，具身数据Token工厂要如何跑通？》](../../blogs/%E6%88%90%E6%9C%AC%E5%8E%8B%E8%87%B31_10%EF%BC%81%E5%91%8A%E5%88%AB%E4%BA%BA%E6%B5%B7%E9%87%87%E6%95%B0%EF%BC%8C%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AEToken%E5%B7%A5%E5%8E%82%E8%A6%81%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%EF%BC%9F.md)）
-- `pending_verification`：Topos 官网目前仅停留在对象分割与基本碰撞属性规划阶段，缺乏物体材质摩擦系数、可变形阻尼与关节惯量校准的公开物理验证报告，且 WorldFM §4.1 明确承认存在动态弱、运动边界与帧抖动限制，与“高保真可交互具身 Token 工厂”叙事尚有明显代差。（关联：[《成本压至1/10！告别人海采数，具身数据Token工厂要如何跑通？》](../../blogs/%E6%88%90%E6%9C%AC%E5%8E%8B%E8%87%B31_10%EF%BC%81%E5%91%8A%E5%88%AB%E4%BA%BA%E6%B5%B7%E9%87%87%E6%95%B0%EF%BC%8C%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AEToken%E5%B7%A5%E5%8E%82%E8%A6%81%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%EF%BC%9F.md)）
-
-- [《成本压至1/10！告别人海采数，具身数据Token工厂要如何跑通？》](../../blogs/%E6%88%90%E6%9C%AC%E5%8E%8B%E8%87%B31_10%EF%BC%81%E5%91%8A%E5%88%AB%E4%BA%BA%E6%B5%B7%E9%87%87%E6%95%B0%EF%BC%8C%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AEToken%E5%B7%A5%E5%8E%82%E8%A6%81%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%EF%BC%9F.md)：保留原有官网主页，并补充抓取 6 份 InSpatio 官方与 arXiv 一手全文：《Topos 公告》（2026-06-18）、《关于团队》（核实章国锋及刘浩敏履历）、《InSpatio-WorldFM》（官网及 arXiv:2603.11911v3 全文，提取 25 FPS / 10 FPS 及 §4.1 三项自认局限）、《QuerySplat》（官网及 arXiv:2608.01186v1 全文，提取 +2.30 dB PSNR 与 0.949 s→255.725 s 算力扩张曲线）、《InSpatio-World 1.5》与《Topos 开源页》。明确标记未核验/未披露项：10 月 30 日杭州数采中心月产 100 万小时仿真数据、成本压至 1/10、15 分钟扫描建模与 L1/L2/L3 交付分级在 InSpatio 官网及学术论文中均无一手技术文档与下游真机成功率对比。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -36,6 +32,11 @@
   > In-the-wild comparison with a pose-required query model. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Cornell University · 任职 / 隶属 · operating host（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：InSpatio 官网及公开 arXiv 论文均未披露 10 月 30 日杭州具身仿真数采中心的建设实况、“单月产 100 万小时、综合成本 1/10”、“15 分钟完成扫描/数小时建模”及 L1/L2/L3 分级验收细则，亦无下游本体厂商采购与真机迁移成功率对比实验。（关联：[《成本压至1/10！告别人海采数，具身数据Token工厂要如何跑通？》](../../blogs/%E6%88%90%E6%9C%AC%E5%8E%8B%E8%87%B31_10%EF%BC%81%E5%91%8A%E5%88%AB%E4%BA%BA%E6%B5%B7%E9%87%87%E6%95%B0%EF%BC%8C%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AEToken%E5%B7%A5%E5%8E%82%E8%A6%81%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%EF%BC%9F.md)）
+- `pending_verification`：Topos 官网目前仅停留在对象分割与基本碰撞属性规划阶段，缺乏物体材质摩擦系数、可变形阻尼与关节惯量校准的公开物理验证报告，且 WorldFM §4.1 明确承认存在动态弱、运动边界与帧抖动限制，与“高保真可交互具身 Token 工厂”叙事尚有明显代差。（关联：[《成本压至1/10！告别人海采数，具身数据Token工厂要如何跑通？》](../../blogs/%E6%88%90%E6%9C%AC%E5%8E%8B%E8%87%B31_10%EF%BC%81%E5%91%8A%E5%88%AB%E4%BA%BA%E6%B5%B7%E9%87%87%E6%95%B0%EF%BC%8C%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AEToken%E5%B7%A5%E5%8E%82%E8%A6%81%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%EF%BC%9F.md)）
+
+- [《成本压至1/10！告别人海采数，具身数据Token工厂要如何跑通？》](../../blogs/%E6%88%90%E6%9C%AC%E5%8E%8B%E8%87%B31_10%EF%BC%81%E5%91%8A%E5%88%AB%E4%BA%BA%E6%B5%B7%E9%87%87%E6%95%B0%EF%BC%8C%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AEToken%E5%B7%A5%E5%8E%82%E8%A6%81%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%EF%BC%9F.md)：保留原有官网主页，并补充抓取 6 份 InSpatio 官方与 arXiv 一手全文：《Topos 公告》（2026-06-18）、《关于团队》（核实章国锋及刘浩敏履历）、《InSpatio-WorldFM》（官网及 arXiv:2603.11911v3 全文，提取 25 FPS / 10 FPS 及 §4.1 三项自认局限）、《QuerySplat》（官网及 arXiv:2608.01186v1 全文，提取 +2.30 dB PSNR 与 0.949 s→255.725 s 算力扩张曲线）、《InSpatio-World 1.5》与《Topos 开源页》。明确标记未核验/未披露项：10 月 30 日杭州数采中心月产 100 万小时仿真数据、成本压至 1/10、15 分钟扫描建模与 L1/L2/L3 交付分级在 InSpatio 官网及学术论文中均无一手技术文档与下游真机成功率对比。

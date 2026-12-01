@@ -7,14 +7,16 @@
 - 关联账号与官方入口：
   - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — Y Combinator 官方 YouTube 频道，Lightcone 与 Startup Podcast 原视频发布入口。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Circleback](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- → [Ping Labs (T3 Tools)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
+- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
+- → [Stably AI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Stably%20AI.md) · 投资 / 领投（rule_verified/verified）
+- → [The Prompting Company](../companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
+- → [Broccoli](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
+- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）
 
-- `unavailable`：YouTube Shorts (\_EFi5y\_ULE4) 直接播放器与字幕接口触发 YouTube 人机校验（RequestBlocked），未能抓取该 2026-11-20 剪辑版短视频的逐帧音画剪辑起止点与原始字幕轨，但已穿透官方 YouTube RSS 简介并从其注明的上游 Y Combinator 2025-03-26 原片页面取回 29,878 字符完整逐字稿 [线索](https://www.youtube.com/shorts/_EFi5y_ULE4)（关联：[《How one college football game nearly bankrupted DoorDash.》](../../blogs/How%20one%20college%20football%20game%20nearly%20bankrupted%20DoorDash..md)）
-- `not_disclosed`：YC 专访未披露 2013 年 9 月斯坦福赛后退款后的精确银行账户余额明细（仅 a16z Short 简介补充为不足 \$30,000）、YC 期间 20 vs 20 司机 \$20→\$25/小时切换实验的原始样本统计表（Xu 本人亦声明非严格科学实验）、2016–2018 年各城市单均贡献毛利与 CAC 拆分，以及美国外卖 mid-60% 份额的具体统计口径（GMV vs 订单量） [线索](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market)（关联：[《How one college football game nearly bankrupted DoorDash.》](../../blogs/How%20one%20college%20football%20game%20nearly%20bankrupted%20DoorDash..md)）
-
-- [《How one college football game nearly bankrupted DoorDash.》](../../blogs/How%20one%20college%20football%20game%20nearly%20bankrupted%20DoorDash..md)：已穿透 a16z YouTube Short (\_EFi5y\_ULE4, 2026-11-20) 官方 RSS 元数据与简介，确认其上游原片为 Y Combinator《How to Build the Future》2025-03-26 专访（Garry Tan 对话 DoorDash CEO Tony Xu，YouTube 3N3TnaViyjk，31 分 33 秒），并从 YC Library 取回完整 29,878 字符逐字稿与 14 个章节时间戳核验 2013 年 Stanford 赛后退还 40% 现金、paloaltodelivery.com 冷启动、20 vs 20 司机实验（1/40）、2016–2018 融资低谷与郊区单位经济策略，以及 COVID 期间削半佣金与物理世界数据壁垒论断；因 YouTube Shorts 字幕接口受反爬限制未取得逐帧时间轴，且原访谈未附未经审计的财务明细与实验样本表，均已如实登记来源缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,12 +36,11 @@
   > Description: Twelve years after starting DoorDash, co-founder & CEO Tony Xu and the entire team still personally make deliveries each year, staying true to their core value: customer obsession. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Circleback](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
-- → [Ping Labs (T3 Tools)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
-- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
-- → [Stably AI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Stably%20AI.md) · 投资 / 领投（rule_verified/verified）
-- → [The Prompting Company](../companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
-- → [Broccoli](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
-- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube Shorts (\_EFi5y\_ULE4) 直接播放器与字幕接口触发 YouTube 人机校验（RequestBlocked），未能抓取该 2026-11-20 剪辑版短视频的逐帧音画剪辑起止点与原始字幕轨，但已穿透官方 YouTube RSS 简介并从其注明的上游 Y Combinator 2025-03-26 原片页面取回 29,878 字符完整逐字稿 [线索](https://www.youtube.com/shorts/_EFi5y_ULE4)（关联：[《How one college football game nearly bankrupted DoorDash.》](../../blogs/How%20one%20college%20football%20game%20nearly%20bankrupted%20DoorDash..md)）
+- `not_disclosed`：YC 专访未披露 2013 年 9 月斯坦福赛后退款后的精确银行账户余额明细（仅 a16z Short 简介补充为不足 \$30,000）、YC 期间 20 vs 20 司机 \$20→\$25/小时切换实验的原始样本统计表（Xu 本人亦声明非严格科学实验）、2016–2018 年各城市单均贡献毛利与 CAC 拆分，以及美国外卖 mid-60% 份额的具体统计口径（GMV vs 订单量） [线索](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market)（关联：[《How one college football game nearly bankrupted DoorDash.》](../../blogs/How%20one%20college%20football%20game%20nearly%20bankrupted%20DoorDash..md)）
+
+- [《How one college football game nearly bankrupted DoorDash.》](../../blogs/How%20one%20college%20football%20game%20nearly%20bankrupted%20DoorDash..md)：已穿透 a16z YouTube Short (\_EFi5y\_ULE4, 2026-11-20) 官方 RSS 元数据与简介，确认其上游原片为 Y Combinator《How to Build the Future》2025-03-26 专访（Garry Tan 对话 DoorDash CEO Tony Xu，YouTube 3N3TnaViyjk，31 分 33 秒），并从 YC Library 取回完整 29,878 字符逐字稿与 14 个章节时间戳核验 2013 年 Stanford 赛后退还 40% 现金、paloaltodelivery.com 冷启动、20 vs 20 司机实验（1/40）、2016–2018 融资低谷与郊区单位经济策略，以及 COVID 期间削半佣金与物理世界数据壁垒论断；因 YouTube Shorts 字幕接口受反爬限制未取得逐帧时间轴，且原访谈未附未经审计的财务明细与实验样本表，均已如实登记来源缺口。

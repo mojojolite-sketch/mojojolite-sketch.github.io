@@ -14,17 +14,11 @@
 - 算力基建业务与风险焦点：受数据中心表后供电需求驱动，公司在手订单达 \$80 亿并排产至 2031 年（含单一数据中心客户 1.72 GW 订单及与 Aggreko 合作）；但上市后股价破发，资本市场高度关注其远期订单履约质量与客户违约敞口（[INNIO 官网](https://www.innio.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》
+- ← Olaf Berlien · 任职 / 隶属 · President & CEO（rule_verified/verified）
+- ← Advent International · 并购 / 接盘 [2018-01-01..至今]（rule_verified/verified）
 
-- 这个牛逼，虽然stargate相关债务出售只有25M，但俗话说当你看到一个蟑螂的时候，整个厨房都是蟑螂了；ING是谁，这个债务拍卖信源是什么，如果stargate推迟1年上线，对各方的债务压力怎么计算
-
-关联文章：[《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据中心债的价格》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)
-
-> 追查结论摘要：机构全称：荷兰国际集团（ING Groep N.V.，NYSE: ING / Euronext: INGA），总部位于阿姆斯特丹，总资产超 1 万亿欧元，是欧洲系统重要性银行（G-SIB）之一。
-
-- [《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据中心债的价格》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)：核实 ING \$500M 数据中心贷款 BWIC 拍卖（含 \$25M Project Jupiter 切片，报价 89–91 美分）、Oracle 不可抗力通知与四方延期利息传导模型；穿透 FERC ER27-126-000（77 台 GE Vernova 燃机共 9.91 GW MFO）、SB Energy S-1 招股书、FTC 马斯克收购 APR Energy（\>1.1 GW TM2500 车队）与 GEV 26Q3 SRA 槽位结构，论证「软银燃机违约」实指砍掉 16 台 TM2500 高价过渡电源或 SRA 槽位展期，而真正风险在于空气许可、气源管线与项目融资三无导致的 12–24 个月并网延期。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -44,7 +38,14 @@
   > 1. Transaction Structure & BWIC Parameters: Dutch banking group ING Groep N.V. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Olaf Berlien · 任职 / 隶属 · President & CEO（rule_verified/verified）
-- ← Advent International · 并购 / 接盘 [2018-01-01..至今]（rule_verified/verified）
+### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》
+
+- 这个牛逼，虽然stargate相关债务出售只有25M，但俗话说当你看到一个蟑螂的时候，整个厨房都是蟑螂了；ING是谁，这个债务拍卖信源是什么，如果stargate推迟1年上线，对各方的债务压力怎么计算
+
+关联文章：[《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据中心债的价格》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)
+
+> 追查结论摘要：机构全称：荷兰国际集团（ING Groep N.V.，NYSE: ING / Euronext: INGA），总部位于阿姆斯特丹，总资产超 1 万亿欧元，是欧洲系统重要性银行（G-SIB）之一。
+
+- [《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据中心债的价格》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)：核实 ING \$500M 数据中心贷款 BWIC 拍卖（含 \$25M Project Jupiter 切片，报价 89–91 美分）、Oracle 不可抗力通知与四方延期利息传导模型；穿透 FERC ER27-126-000（77 台 GE Vernova 燃机共 9.91 GW MFO）、SB Energy S-1 招股书、FTC 马斯克收购 APR Energy（\>1.1 GW TM2500 车队）与 GEV 26Q3 SRA 槽位结构，论证「软银燃机违约」实指砍掉 16 台 TM2500 高价过渡电源或 SRA 槽位展期，而真正风险在于空气许可、气源管线与项目融资三无导致的 12–24 个月并网延期。

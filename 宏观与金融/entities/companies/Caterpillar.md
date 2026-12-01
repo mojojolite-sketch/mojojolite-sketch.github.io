@@ -14,13 +14,13 @@
 - 近期大单与融资：2026 年与 OnePWR Solutions、Vero3 达成 500 MW 合作（Anthropic 以 \$3.4B 承接 1.7 GW 排产槽位），并与 Joule Capital Partners 签约多吉瓦数据中心供电；子公司于 2026-11 发行 \$1B 中期票据。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Vulcan Materials Company](../companies/Vulcan%20Materials%20Company.md) · 供应 / 服务（rule_verified/verified）
+- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 2024 锁定 1.7GW 燃机排产槽位（human_certified/verified）
+- ← Antti Ekqvist · 任职 / 隶属 · AFS Architect（曾任） [已离任/曾任]（rule_verified/verified）
+- → Joule Capital Partners · 供应 / 服务 · multi-GW data center power generation（rule_verified/verified）
 
-- `not_disclosed`：Form 8-K 及 Pricing Supplements No. 8/9 未披露本次 Series L 票据 \$998.374M 净募资在偿还商业票据（Q3 末 \$4,717M）与新增零售/批发设备融资贷款之间的精确分配比例，亦未披露一二级认购机构分配名单及是否配套利率互换（IRS）对冲操作。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm)（关联：[《Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)）
-
-- [《Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)：完成 Caterpillar Financial Services Corporation Series L \$1.0B 中期票据 Form 8-K、Pricing Supplements No. 8/9（Rule 424B3）及 Q3 2026 Form 10-Q 取证并与母公司 Caterpillar Inc. 26Q3 10-Q 交叉核查；核实 2 年期浮息（SOFR+51.0bps）与固息（4.950% 票息 / 4.961% YTM）定价及 \$998.374M 净募资，识别出在母公司 Power Generation +30% YoY 与 CFSC 批发贷款 +76.9% YTD 扩张背后，CFSC Q3 信用损失拨备同比翻倍至 \$68M 的信用分化信号。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,9 +40,10 @@
   > --- Consolidated Statements of Profit --- not applicable. 2 PART I. FINANCIAL INFORMATION ITEM 1. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Vulcan Materials Company](../companies/Vulcan%20Materials%20Company.md) · 供应 / 服务（rule_verified/verified）
-- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 2024 锁定 1.7GW 燃机排产槽位（human_certified/verified）
-- ← Antti Ekqvist · 任职 / 隶属 · AFS Architect（曾任） [已离任/曾任]（rule_verified/verified）
-- → Joule Capital Partners · 供应 / 服务 · multi-GW data center power generation（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Form 8-K 及 Pricing Supplements No. 8/9 未披露本次 Series L 票据 \$998.374M 净募资在偿还商业票据（Q3 末 \$4,717M）与新增零售/批发设备融资贷款之间的精确分配比例，亦未披露一二级认购机构分配名单及是否配套利率互换（IRS）对冲操作。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm)（关联：[《Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)）
+
+- [《Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)：完成 Caterpillar Financial Services Corporation Series L \$1.0B 中期票据 Form 8-K、Pricing Supplements No. 8/9（Rule 424B3）及 Q3 2026 Form 10-Q 取证并与母公司 Caterpillar Inc. 26Q3 10-Q 交叉核查；核实 2 年期浮息（SOFR+51.0bps）与固息（4.950% 票息 / 4.961% YTM）定价及 \$998.374M 净募资，识别出在母公司 Power Generation +30% YoY 与 CFSC 批发贷款 +76.9% YTD 扩张背后，CFSC Q3 信用损失拨备同比翻倍至 \$68M 的信用分化信号。

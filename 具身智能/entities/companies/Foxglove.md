@@ -14,20 +14,10 @@
 - 核心产品：面向机器人与具身智能团队的可视化及数据基础设施平台，围绕 MCAP 日志格式构建 Foxglove Studio、机端断点上传代理 Foxlet、事件驱动自动化管线 Automations 及零拷贝版本化数据集 Datasets（提供直连 PyTorch/Ray 的 Python SDK），解决多传感器日志检索与模型数据血缘追踪痛点（[官网](https://foxglove.dev/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [a16z](../funds/a16z.md) · 领投机器人可观测性与数据工具链（human_certified/pending）
 
-- `unavailable`：YouTube 直播录像 (BGw0Kud1kNs) 字幕接口遭反爬拦截 (RequestBlocked) 未取回口播 Q&A 逐字稿，已通过直播简介直链的三篇 2026-11-17 官方工程博客全本补全全部架构与实验数字 [线索](https://www.youtube.com/watch?v=BGw0Kud1kNs)（关联：[《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)）
-- `not_disclosed`：官方未公布 Datasets 按月新增 Episode 的阶梯计量单价、BYOS 模式下百万级 Episode 检索延迟及 Trossen Mobile AI 政策重训至 v4 后的最终绝对成功率数字（关联：[《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)）
-- `unavailable`：YouTube 直播录像 (2JYFxf7A36I) 字幕接口遭反爬拦截 (RequestBlocked) 未取回口播逐字稿，当前基于官方 17 章节提要 (2,442 字符) 及 Foxglove 官方 Foxlet / Events 文档完成机制核验 [线索](https://www.youtube.com/watch?v=2JYFxf7A36I)（关联：[《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)）
-- `not_disclosed`：官方演示采用塞纳河 AUV 合成数据 (268 MB zip)，未披露真实工业/水下车队在断点续传下的端到端吞吐分位数、Webhook/AWS Lambda 触发延迟及自托管商业定价（关联：[《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)）
-- `pending_verification`：演讲文本源自 YouTube 官方录像自动转录，存在专名与口语识别误差；1,500 次/小时抓取速度、玻璃灯泡旋入与混杂线缆抓取等画面表现属讲者峰会现场展示口径，未提供完整测试分母、逐帧基准及连续工业班次复核。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
-- `not_disclosed`：演讲未披露 Eka Robotics 自研力感知机械手的具体传感器物理架构、力控环路频率、硬件 BOM 成本及 VFA 仿真强化学习对抗 sim-to-real 摩擦/柔性体建模误差的具体算法消融。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
-
-- [《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)：已基于 Foxglove 官方直播分章提要 (12 章节 1,380 字符) 并完整抓取核验直播直接引用的三篇 Foxglove 2026-11-17 官方工程长文（Datasets 发布文、Trossen 双臂水果抓取实战文与 DROID Automations 评测文）；YouTube 口播逐字稿因反爬受阻保留 unavailable 缺口。
-- [《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)：已基于 Foxglove 官方直播完整分章提要 (17 章节 2,442 字符) 并穿透核验 Foxglove 官方 Foxlet 安装部署文档与 Data Platform Events 文档；YouTube 视频逐字稿接口受阻保留 unavailable 缺口，已补充具身智能 stack\_claims。
-- [《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)：已核对 Actuate 26 官方 YouTube 录像自动逐字稿（15,854 字符）与微信整理稿：校准 ASR 误拼（Echar/Ekka/ECA 为 Eka Robotics、Safelyu 为 SafelyYou、VAS 为 VLAs、ax 为 8x、1500 pics 为 1,500 picks、whiles 为 wires），并与站内 2026-10-20 归档的 a16z A 轮投资备忘录《Investing in Eka Robotics》完成跨时间线交叉印证；演讲性能数字保留讲者展示口径。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -83,6 +73,17 @@
   > good afternoon everyone i'm Pulkit i'm the co-founder and CEO of Echar Robotics MIT professor and previously co-founder of Safelyu and today I'm going to talk to you about robotics and manipulation you know trillions of dollars — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [a16z](../funds/a16z.md) · 领投机器人可观测性与数据工具链（human_certified/pending）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube 直播录像 (BGw0Kud1kNs) 字幕接口遭反爬拦截 (RequestBlocked) 未取回口播 Q&A 逐字稿，已通过直播简介直链的三篇 2026-11-17 官方工程博客全本补全全部架构与实验数字 [线索](https://www.youtube.com/watch?v=BGw0Kud1kNs)（关联：[《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)）
+- `not_disclosed`：官方未公布 Datasets 按月新增 Episode 的阶梯计量单价、BYOS 模式下百万级 Episode 检索延迟及 Trossen Mobile AI 政策重训至 v4 后的最终绝对成功率数字（关联：[《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)）
+- `unavailable`：YouTube 直播录像 (2JYFxf7A36I) 字幕接口遭反爬拦截 (RequestBlocked) 未取回口播逐字稿，当前基于官方 17 章节提要 (2,442 字符) 及 Foxglove 官方 Foxlet / Events 文档完成机制核验 [线索](https://www.youtube.com/watch?v=2JYFxf7A36I)（关联：[《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)）
+- `not_disclosed`：官方演示采用塞纳河 AUV 合成数据 (268 MB zip)，未披露真实工业/水下车队在断点续传下的端到端吞吐分位数、Webhook/AWS Lambda 触发延迟及自托管商业定价（关联：[《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)）
+- `pending_verification`：演讲文本源自 YouTube 官方录像自动转录，存在专名与口语识别误差；1,500 次/小时抓取速度、玻璃灯泡旋入与混杂线缆抓取等画面表现属讲者峰会现场展示口径，未提供完整测试分母、逐帧基准及连续工业班次复核。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
+- `not_disclosed`：演讲未披露 Eka Robotics 自研力感知机械手的具体传感器物理架构、力控环路频率、硬件 BOM 成本及 VFA 仿真强化学习对抗 sim-to-real 摩擦/柔性体建模误差的具体算法消融。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
+
+- [《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)：已基于 Foxglove 官方直播分章提要 (12 章节 1,380 字符) 并完整抓取核验直播直接引用的三篇 Foxglove 2026-11-17 官方工程长文（Datasets 发布文、Trossen 双臂水果抓取实战文与 DROID Automations 评测文）；YouTube 口播逐字稿因反爬受阻保留 unavailable 缺口。
+- [《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)：已基于 Foxglove 官方直播完整分章提要 (17 章节 2,442 字符) 并穿透核验 Foxglove 官方 Foxlet 安装部署文档与 Data Platform Events 文档；YouTube 视频逐字稿接口受阻保留 unavailable 缺口，已补充具身智能 stack\_claims。
+- [《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)：已核对 Actuate 26 官方 YouTube 录像自动逐字稿（15,854 字符）与微信整理稿：校准 ASR 误拼（Echar/Ekka/ECA 为 Eka Robotics、Safelyu 为 SafelyYou、VAS 为 VLAs、ax 为 8x、1500 pics 为 1,500 picks、whiles 为 wires），并与站内 2026-10-20 归档的 a16z A 轮投资备忘录《Investing in Eka Robotics》完成跨时间线交叉印证；演讲性能数字保留讲者展示口径。

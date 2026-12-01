@@ -14,11 +14,12 @@
 - 代表成果与入口：核心参与视觉动作指令微调框架 LLARVA（CoRL 2024）、4D 时空点云轨迹预训练模型 ARM4R（[arXiv:2502.13142](https://arxiv.org/abs/2502.13142)，ICML 2025，Kinova Gen3 真机成功率 83.1%）及 T-Rex 触觉灵巧操作研究，论文索引见 [arXiv 作者检索](https://arxiv.org/search/?searchtype=author&query=Sharma%2C+Yuvan)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 📌 归属范围与核验边界
+- → California Institute of Technology (Caltech) · 任职 / 隶属 · Ph.D. student (CMS)（rule_verified/verified）
+- → [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
+- → [BAIR (Berkeley AI Research)](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 任职 / 隶属 · Research Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
-- [《ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv:2502.13142)》](../../blogs/ARM4R_%20Pre-training%20Auto-regressive%20Robotic%20Models%20with%204D%20Representations%20%28arXiv_2502.13142%29.md)：UC Berkeley BAIR 实验室 Trevor Darrell 团队发表 ARM4R 论文（https://arxiv.org/abs/2502.13142，配套视觉动作指令微调代码库 https://github.com/Dantong88/LLARVA ）。针对机器人真机标注数据稀缺瓶颈，提出利用单目深度估计从海量人类第一视角（egocentric）视频中提取底层 4D 时空点云轨迹表征（3D point tracks across time），利用人类手部与机械臂末端共享的 4D 几何同构性预训练自回…
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -36,8 +37,8 @@
   > 【信源巡检核心摘要】 UC Berkeley BAIR 实验室 Trevor Darrell 团队发表 ARM4R 论文（https://arxiv.org/abs/2502.13142，配套视觉动作指令微调代码库 https://github.com/Dantong88/LLARVA ）。 — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → California Institute of Technology (Caltech) · 任职 / 隶属 · Ph.D. student (CMS)（rule_verified/verified）
-- → [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
-- → [BAIR (Berkeley AI Research)](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 任职 / 隶属 · Research Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+### 📌 归属范围与核验边界
+
+- [《ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv:2502.13142)》](../../blogs/ARM4R_%20Pre-training%20Auto-regressive%20Robotic%20Models%20with%204D%20Representations%20%28arXiv_2502.13142%29.md)：UC Berkeley BAIR 实验室 Trevor Darrell 团队发表 ARM4R 论文（https://arxiv.org/abs/2502.13142，配套视觉动作指令微调代码库 https://github.com/Dantong88/LLARVA ）。针对机器人真机标注数据稀缺瓶颈，提出利用单目深度估计从海量人类第一视角（egocentric）视频中提取底层 4D 时空点云轨迹表征（3D point tracks across time），利用人类手部与机械臂末端共享的 4D 几何同构性预训练自回…

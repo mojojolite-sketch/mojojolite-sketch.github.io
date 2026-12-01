@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 深度拆解与复核
 
-- ==核心结论==：源策未来（[Archon Robotics](../entities/companies/Archon%20Robotics.md)）发布的全身控制器 Anchor 1（[官网研究页](https://www.archon.tech/research/anchor1) 同步发表 32 页技术论文 [arXiv:2611.00193](https://arxiv.org/abs/2611.00193)），针对人形机器人在低矮取物、半跪与移动搬运时因在线重定向失真和误差耦合导致的漂移失稳，采用「T-pose 尺度校准 5 部位稀疏人体参考 + 离线精选机器人轨迹分布 + 解码器显式误差解耦」架构；在 Unitree G1 实机上将前瞻需求压缩至 0.06 秒且免在线重定向，72 段全身操作手腕全局误差降至 75.69 mm（对比 MimicLite 105.74 mm 与 SONIC-G1 234.37 mm），踢纸箱遥操采集效率从 SONIC 的 9 条/小时（成功率 37.50%）跃升至 43 条/小时（98.03%），但自主 VLA 取拖鞋成功率仅 0.45 且尚未开源权重，单本体外推与无接触力建模局限明显。
+- ==Anchor 1 是什么（核心定义）==：源策未来（[Archon Robotics](../entities/companies/Archon%20Robotics.md)）研发的人形机器人全身控制底座模型，采用“T-pose 尺度校准 5 部位稀疏人体参考 + 离线精选机器人轨迹分布 + 解码器显式误差解耦”架构，绕过传统 GMR/UMR 在线关节空间重定向模块。该设计使编码器仅基于稀疏参考生成纯粹意图 token，将实时手腕与脚踝跟踪误差直接注入解码器，从而解决低矮取物、半跪及移动搬运时的姿态奇异与漂移失稳问题。
+- 背景与归属：发布方为 [Archon Robotics](../entities/companies/Archon%20Robotics.md)（核心班底由李弘扬、陈立、李天羽、乔宇等领衔），一手信源为第一方[官网研究页](https://www.archon.tech/research/anchor1)及同期发表的 32 页技术论文 [arXiv:2611.00193](https://arxiv.org/abs/2611.00193)；团队尚未开源模型权重与部署代码，亦未披露公司融资估值。
+- Empirical 核心结果与实证边界：在 Unitree G1 实机上，Anchor 1 将前瞻需求压缩至 0.06 秒并免除在线重定向，72 段全身操作测试的手腕全局误差降至 75.69 mm（对比 MimicLite 105.74 mm 与 SONIC-G1 234.37 mm），踢纸箱遥操数采效率从 SONIC 的 9 条/小时（成功率 37.50%）提升至 43 条/小时（98.03%）。实证边界在于上层自主 VLA 执行取拖鞋任务成功率仅 0.45，所有硬件实验均局限于单一本体（Unitree G1）且缺乏接触力建模，尚未开源的权重亦限制第三方复现验证。
 
 #### 一、业务切口与核心机制
 

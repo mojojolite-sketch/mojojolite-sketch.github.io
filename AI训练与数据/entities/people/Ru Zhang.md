@@ -13,13 +13,10 @@
 - 研究方向与代表成果：在 IEEE Transactions on Information Forensics and Security（IEEE TIFS）与 Digital Signal Processing 等期刊及安全顶会发表多项空域卷积隐写分析、鲁棒生成式隐写与大模型推理/语义安全研究成果，担任《Did You Get the Reasoning You Paid For?》（arXiv:2611.35912v1）通讯作者，指导团队推进 LLM 黑盒推理服务审计方法。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Beijing University of Posts and Telecommunications (BUPT) · 任职 / 隶属 · Faculty / Corresponding Author (School of Cyberspace Security)（rule_verified/verified）
 
-- `not_disclosed`：论文将 7 家实地审计的商业 API 中转站匿名化为 A–G 且未公开开源代码库地址；27 个评测模型中有 7 个未能以低成本完成审计（GPT-6 Astra 等 6 模型高低 effort 在自动评分探针上无显著分离，Claude Fable 5.2 单次审计成本超 10 USD）。 [线索](https://arxiv.org/pdf/2611.35912v1)（关联：[《Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability》](../../blogs/Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md)）
-
-- [《Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability》](../../blogs/Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md)：北京邮电大学（BUPT）网络空间安全学院 Tong Zhang、Ru Zhang 与 Jianyi Liu 提出 SWAP，首次针对第三方 LLM API 中转站静默篡改 reasoning effort 参数进行黑盒无参考审计。SWAP 将「作弊（相同对待高/低 effort）」设为零假设 H0，通过随机顺序成对发送高付费 effort 与低控制 effort 的新生成确定性探针，利用基于赌博鞅的序贯 e-process 检验响应可交换性（误认证率上界 α = 5%，阈值 1/α = 20），不依赖官方 API 参考或中转站返回的 token/延迟字段。在 11 家厂商 27 个模型中可低成本审计 20 个（最少 14 次请求、最低 0.001 USD）；受控盲测诚实服务认证率 100%、降级误认证率仅 3.7%、延时伪造 0% 通过；商业中转站实地审计 7 家有 6 家未通过（共 89 次审计中 9 次降级、11 次违背低 effort 请求暗中升级以扩大 token 计费）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,6 +36,10 @@
   > Reasoning effort is a metered service term in modern LLM APIs. Higher effort increases reasoning token counts and user charges. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Beijing University of Posts and Telecommunications (BUPT) · 任职 / 隶属 · Faculty / Corresponding Author (School of Cyberspace Security)（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：论文将 7 家实地审计的商业 API 中转站匿名化为 A–G 且未公开开源代码库地址；27 个评测模型中有 7 个未能以低成本完成审计（GPT-6 Astra 等 6 模型高低 effort 在自动评分探针上无显著分离，Claude Fable 5.2 单次审计成本超 10 USD）。 [线索](https://arxiv.org/pdf/2611.35912v1)（关联：[《Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability》](../../blogs/Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md)）
+
+- [《Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability》](../../blogs/Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md)：北京邮电大学（BUPT）网络空间安全学院 Tong Zhang、Ru Zhang 与 Jianyi Liu 提出 SWAP，首次针对第三方 LLM API 中转站静默篡改 reasoning effort 参数进行黑盒无参考审计。SWAP 将「作弊（相同对待高/低 effort）」设为零假设 H0，通过随机顺序成对发送高付费 effort 与低控制 effort 的新生成确定性探针，利用基于赌博鞅的序贯 e-process 检验响应可交换性（误认证率上界 α = 5%，阈值 1/α = 20），不依赖官方 API 参考或中转站返回的 token/延迟字段。在 11 家厂商 27 个模型中可低成本审计 20 个（最少 14 次请求、最低 0.001 USD）；受控盲测诚实服务认证率 100%、降级误认证率仅 3.7%、延时伪造 0% 通过；商业中转站实地审计 7 家有 6 家未通过（共 89 次审计中 9 次降级、11 次违背低 effort 请求暗中升级以扩大 token 计费）。

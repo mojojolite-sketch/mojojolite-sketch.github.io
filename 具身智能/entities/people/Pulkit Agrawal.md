@@ -14,14 +14,11 @@
 - 核心研究主张：专注计算感官运动与力感知操作，提出 Vision-Force-Action（VFA）路线，主张以接触力作为物理控制核心模态并依托大规模物理仿真强化学习跨越灵巧操作 sim-to-real 鸿沟。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Eka Robotics](../companies/Eka%20Robotics.md) · 创立 · Co-Founder · VFA [2025-01-01..至今]（decision1_verified/verified）
+- → [MIT CSAIL](../labs/MIT%20CSAIL.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
 
-- `pending_verification`：演讲文本源自 YouTube 官方录像自动转录，存在专名与口语识别误差；1,500 次/小时抓取速度、玻璃灯泡旋入与混杂线缆抓取等画面表现属讲者峰会现场展示口径，未提供完整测试分母、逐帧基准及连续工业班次复核。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
-- `not_disclosed`：演讲未披露 Eka Robotics 自研力感知机械手的具体传感器物理架构、力控环路频率、硬件 BOM 成本及 VFA 仿真强化学习对抗 sim-to-real 摩擦/柔性体建模误差的具体算法消融。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
-
-- [《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)：已核对 Actuate 26 官方 YouTube 录像自动逐字稿（15,854 字符）与微信整理稿：校准 ASR 误拼（Echar/Ekka/ECA 为 Eka Robotics、Safelyu 为 SafelyYou、VAS 为 VLAs、ax 为 8x、1500 pics 为 1,500 picks、whiles 为 wires），并与站内 2026-10-20 归档的 a16z A 轮投资备忘录《Investing in Eka Robotics》完成跨时间线交叉印证；演讲性能数字保留讲者展示口径。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,7 +38,11 @@
   > good afternoon everyone i'm Pulkit i'm the co-founder and CEO of Echar Robotics MIT professor and previously co-founder of Safelyu and today I'm going to talk to you about robotics and manipulation you know trillions of dollars — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Eka Robotics](../companies/Eka%20Robotics.md) · 创立 · Co-Founder · VFA [2025-01-01..至今]（decision1_verified/verified）
-- → [MIT CSAIL](../labs/MIT%20CSAIL.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：演讲文本源自 YouTube 官方录像自动转录，存在专名与口语识别误差；1,500 次/小时抓取速度、玻璃灯泡旋入与混杂线缆抓取等画面表现属讲者峰会现场展示口径，未提供完整测试分母、逐帧基准及连续工业班次复核。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
+- `not_disclosed`：演讲未披露 Eka Robotics 自研力感知机械手的具体传感器物理架构、力控环路频率、硬件 BOM 成本及 VFA 仿真强化学习对抗 sim-to-real 摩擦/柔性体建模误差的具体算法消融。（关联：[《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)）
+
+- [《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)：已核对 Actuate 26 官方 YouTube 录像自动逐字稿（15,854 字符）与微信整理稿：校准 ASR 误拼（Echar/Ekka/ECA 为 Eka Robotics、Safelyu 为 SafelyYou、VAS 为 VLAs、ax 为 8x、1500 pics 为 1,500 picks、whiles 为 wires），并与站内 2026-10-20 归档的 a16z A 轮投资备忘录《Investing in Eka Robotics》完成跨时间线交叉印证；演讲性能数字保留讲者展示口径。

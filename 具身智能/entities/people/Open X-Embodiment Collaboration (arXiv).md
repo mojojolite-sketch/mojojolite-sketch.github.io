@@ -14,13 +14,10 @@
 - 代表产出与实证：联合发布 Open X-Embodiment（OXE）数据集与 RT-X 系列模型（[arXiv:2310.08864](https://arxiv.org/abs/2310.08864)），汇总超 100 万条真机轨迹、22 种机器人本体、527 项技能与 160,266 项任务并统一 7 维动作空间，使 RT-2-X 他机技能成功率从 RT-2 的 27.3% 升至 75.8%，成为 Octo 与 OpenVLA 等开源 VLA 的核心预训练语料基座（[arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=O%27Neill%2C+A)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 
-- `not_disclosed`：human five 个人博文提及的自测 843 条 LIBERO 轨迹离散化脚本、各 Bin 下多步漂移定量曲线及 SmolVLA Checkpoint 语言扰动测试细节尚未随本文公开，留待作者后续博文释放。（关联：[《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)）
-
-- [《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)：逐项核验 RT-1 至 MolmoAct2 八篇 arXiv 原始论文 PDF（64K–178K 字符），精准校准参数规模、LIBERO / SO100 / 跨本体指标及 MolmoAct2 55.79 Hz 开环均摊吞吐限制；保留博主 843 条 LIBERO 离散化实验（5.5 倍 RMSE 差异）并补足离线/真机边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,6 +37,10 @@
   > Fig. 1: We propose an open, large-scale dataset for robot learning curated from 21 institutions across the globe. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：human five 个人博文提及的自测 843 条 LIBERO 轨迹离散化脚本、各 Bin 下多步漂移定量曲线及 SmolVLA Checkpoint 语言扰动测试细节尚未随本文公开，留待作者后续博文释放。（关联：[《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)）
+
+- [《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)：逐项核验 RT-1 至 MolmoAct2 八篇 arXiv 原始论文 PDF（64K–178K 字符），精准校准参数规模、LIBERO / SO100 / 跨本体指标及 MolmoAct2 55.79 Hz 开环均摊吞吐限制；保留博主 843 条 LIBERO 离散化实验（5.5 倍 RMSE 差异）并补足离线/真机边界。

@@ -14,14 +14,11 @@
 - 部署规模：2026 年上半年英文官方披露累计部署超 66,000 台（服务 950+ 客户），同年 11 月中文报道口径已超 81,000 台。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Schneider Electric · 供应 / 服务（rule_verified/verified）
+- ← 郑勇 (Yong Zheng) · 创立 · Founder, Chairman & CEO（rule_verified/verified）
 
-- `not_disclosed`：Geek+ 官方 24/7 自主智能仓新闻与 2026 RBR50 公告均未披露施耐德上海仓试点的 SKU 品类总数、异形包破损拦截率、连续运行时长及夜间物理清障人工介入频率，也未公布 IOP AI 运营服务的商业订阅定价与毛利结构。（关联：[《机器人干活，AI当厂长！这家巨头要造下一代自主智能仓》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B9%B2%E6%B4%BB%EF%BC%8CAI%E5%BD%93%E5%8E%82%E9%95%BF%EF%BC%81%E8%BF%99%E5%AE%B6%E5%B7%A8%E5%A4%B4%E8%A6%81%E9%80%A0%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E4%B8%BB%E6%99%BA%E8%83%BD%E4%BB%93.md)）
-- `pending_verification`：2026 年 11 月中文媒体口径中的“累计部署超 8.1 万台机器人、超 1,000 家客户”与 2026 年 3–4 月 Geek+ 英文官方披露的“66,000+ 台、950+ 客户”存在半年新增 1.5 万台差额，尚无港交所（2590.HK）定期报告交叉核实；另 LIBERO-Plus 73.73%→78.62%/79.25% 仅见官方自测公告，评测脚本与权重未开源验证。（关联：[《机器人干活，AI当厂长！这家巨头要造下一代自主智能仓》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B9%B2%E6%B4%BB%EF%BC%8CAI%E5%BD%93%E5%8E%82%E9%95%BF%EF%BC%81%E8%BF%99%E5%AE%B6%E5%B7%A8%E5%A4%B4%E8%A6%81%E9%80%A0%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E4%B8%BB%E6%99%BA%E8%83%BD%E4%BB%93.md)）
-
-- [《机器人干活，AI当厂长！这家巨头要造下一代自主智能仓》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B9%B2%E6%B4%BB%EF%BC%8CAI%E5%BD%93%E5%8E%82%E9%95%BF%EF%BC%81%E8%BF%99%E5%AE%B6%E5%B7%A8%E5%A4%B4%E8%A6%81%E9%80%A0%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E4%B8%BB%E6%99%BA%E8%83%BD%E4%BB%93.md)：在已有 4 篇 Geek+ 官网一手文献（Gravity WAIC 2026、IOP 博客、LogiMAT 2026 Geekplus Brain、Robot Arm Picking Station）基础上，本轮补充定位并抓回此前缺失的《24/7 Warehouse Autonomy Plan》官方原文（2026-11-06，11,298 字符）及《2026 RBR50 获奖公告》（2026-05-19，4,001 字符），核实了施耐德上海物流中心 2 倍人工基线（对照 150-300 pieces/hour）、\>=99.99% 准确率与 48 小时上线等宣称口径。保留未解缺口：施耐德试点具体 SKU 覆盖数与连续运行时长、24/7 夜间人工介入率/MTBF、IOP 订阅商业条款、以及 8.1 万台（中文稿）与 6.6 万+ 台（2026-03/04 英文 PR）之间的增量统计口径差异。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -51,7 +48,11 @@
   > Geekplus (Stock Code: 2590.HK), the global leader in warehouse robotics, today unveiled its new Robot Arm Picking Station, marking the industry's first end-to-end unmanned picking solution, and a major leap from "partial automation" to "full-process intelligence". — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Schneider Electric · 供应 / 服务（rule_verified/verified）
-- ← 郑勇 (Yong Zheng) · 创立 · Founder, Chairman & CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Geek+ 官方 24/7 自主智能仓新闻与 2026 RBR50 公告均未披露施耐德上海仓试点的 SKU 品类总数、异形包破损拦截率、连续运行时长及夜间物理清障人工介入频率，也未公布 IOP AI 运营服务的商业订阅定价与毛利结构。（关联：[《机器人干活，AI当厂长！这家巨头要造下一代自主智能仓》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B9%B2%E6%B4%BB%EF%BC%8CAI%E5%BD%93%E5%8E%82%E9%95%BF%EF%BC%81%E8%BF%99%E5%AE%B6%E5%B7%A8%E5%A4%B4%E8%A6%81%E9%80%A0%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E4%B8%BB%E6%99%BA%E8%83%BD%E4%BB%93.md)）
+- `pending_verification`：2026 年 11 月中文媒体口径中的“累计部署超 8.1 万台机器人、超 1,000 家客户”与 2026 年 3–4 月 Geek+ 英文官方披露的“66,000+ 台、950+ 客户”存在半年新增 1.5 万台差额，尚无港交所（2590.HK）定期报告交叉核实；另 LIBERO-Plus 73.73%→78.62%/79.25% 仅见官方自测公告，评测脚本与权重未开源验证。（关联：[《机器人干活，AI当厂长！这家巨头要造下一代自主智能仓》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B9%B2%E6%B4%BB%EF%BC%8CAI%E5%BD%93%E5%8E%82%E9%95%BF%EF%BC%81%E8%BF%99%E5%AE%B6%E5%B7%A8%E5%A4%B4%E8%A6%81%E9%80%A0%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E4%B8%BB%E6%99%BA%E8%83%BD%E4%BB%93.md)）
+
+- [《机器人干活，AI当厂长！这家巨头要造下一代自主智能仓》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B9%B2%E6%B4%BB%EF%BC%8CAI%E5%BD%93%E5%8E%82%E9%95%BF%EF%BC%81%E8%BF%99%E5%AE%B6%E5%B7%A8%E5%A4%B4%E8%A6%81%E9%80%A0%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E4%B8%BB%E6%99%BA%E8%83%BD%E4%BB%93.md)：在已有 4 篇 Geek+ 官网一手文献（Gravity WAIC 2026、IOP 博客、LogiMAT 2026 Geekplus Brain、Robot Arm Picking Station）基础上，本轮补充定位并抓回此前缺失的《24/7 Warehouse Autonomy Plan》官方原文（2026-11-06，11,298 字符）及《2026 RBR50 获奖公告》（2026-05-19，4,001 字符），核实了施耐德上海物流中心 2 倍人工基线（对照 150-300 pieces/hour）、\>=99.99% 准确率与 48 小时上线等宣称口径。保留未解缺口：施耐德试点具体 SKU 覆盖数与连续运行时长、24/7 夜间人工介入率/MTBF、IOP 订阅商业条款、以及 8.1 万台（中文稿）与 6.6 万+ 台（2026-03/04 英文 PR）之间的增量统计口径差异。

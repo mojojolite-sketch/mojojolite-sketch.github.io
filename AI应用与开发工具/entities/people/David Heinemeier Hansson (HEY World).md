@@ -14,16 +14,7 @@
 - 核心关注：代理时代开源协作、多模型 CLI 中立性及传统 SaaS 的 Agent 接口化演进（[HEY World 主页](https://world.hey.com/dhh) · [DHH 官网](https://dhh.dk/) · [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：YouTube 视频（TtOoLanFzGw）字幕接口受反机器人登录校验拦截，且 a16z.news/s/podcast 与 Simplecast（Why the Agent Era Needs a New Operating System | DHH，MP3 约 51.3 MB）未公开发布完整逐字稿文本，故节目中部分口语细节与社区复刻 Lightroom 等段落未能核对逐字句级时间戳，已通过 Omarchy 官方新闻、AI 手册与 DHH HEY World 一手博文交叉核验。 [线索](https://a16z.simplecast.com/episodes/why-the-agent-era-needs-a-new-operating-system-dhh-aj7iuAnL)（关联：[《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)）
-- `not_disclosed`：37signals 未公开披露内部员工总数、工程人员规模及技术团队从 MacBook 迁往 Framework/Beelink 与 Omarchy 后的 Rails 测试耗时对比、人均产出或 AI 生成代码占比统计；Omacom Foundation 披露的约 \$24M 资助含多年期现金与 Token 承诺，Omarchy 实际留存日活（DAU）亦未从 ISO 下载量（200,000+）中拆分公布。 [线索](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)（关联：[《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)）
-
-- [《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)：已完成对 The a16z Show《Why AI Has DHH Working 16-Hour Days》（Simplecast 标题《Why the Agent Era Needs a New Operating System | DHH》）的一手信息交叉穿透，补齐并归档 Omacom Foundation 资助清单（~\$24M 承诺、12 名 \$1M 个人赞助人与 Meta/Alibaba Cloud/SpaceXSI/DigitalOcean/OpenAI/Fireworks 等企业及 Token 赞助方）、Omarchy 4.5 与 Quattro 分发数据（单周 100,000 下载/~1 PB 流量、18 天 200,000 ISO、740+ PR）及 DHH 在 HEY World 的三篇一手长文（Over my dead pencil、Promoting AI agents、Basecamp becomes agent accessible）；保留 YouTube/Simplecast 完整逐字稿未公开及 37signals 内部迁移前后端效率对比未披露两项明确来源缺口，并建立 DHH、37signals、Omacom Foundation、Omarchy 与合作/竞争主体图谱边。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Why AI Has DHH Working 16-Hour Days](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)
 
@@ -41,3 +32,13 @@
   > . We're not going to write the vast majority of code by hand any longer. Coding agents have gotten so good that it's simply not an economically viable enterprise going forward to have humans typing out lines of Ruby, Rust, or C++. — 原文提取
 - Promoting AI agents（DHH (HEY World)）· [原站](https://world.hey.com/dhh/promoting-ai-agents-3ee04945) · [本地原件](../../../../raw/14fa1bf36ff8e04d45ef3d0e618bfd57d5c24745cb1592e890ddcbc9eb17a185) · 版本 `digest-material-14fa1bf36ff8e04d45ef3d0e618bfd57d5c24745cb1592e890ddcbc9eb17a185@1`
   > At the end of last year, AI agents really came alive for me. Partly because the models got better, but more so because we gave them the tools to take their capacity beyond pure reasoning. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube 视频（TtOoLanFzGw）字幕接口受反机器人登录校验拦截，且 a16z.news/s/podcast 与 Simplecast（Why the Agent Era Needs a New Operating System | DHH，MP3 约 51.3 MB）未公开发布完整逐字稿文本，故节目中部分口语细节与社区复刻 Lightroom 等段落未能核对逐字句级时间戳，已通过 Omarchy 官方新闻、AI 手册与 DHH HEY World 一手博文交叉核验。 [线索](https://a16z.simplecast.com/episodes/why-the-agent-era-needs-a-new-operating-system-dhh-aj7iuAnL)（关联：[《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)）
+- `not_disclosed`：37signals 未公开披露内部员工总数、工程人员规模及技术团队从 MacBook 迁往 Framework/Beelink 与 Omarchy 后的 Rails 测试耗时对比、人均产出或 AI 生成代码占比统计；Omacom Foundation 披露的约 \$24M 资助含多年期现金与 Token 承诺，Omarchy 实际留存日活（DAU）亦未从 ISO 下载量（200,000+）中拆分公布。 [线索](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)（关联：[《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)）
+
+- [《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)：已完成对 The a16z Show《Why AI Has DHH Working 16-Hour Days》（Simplecast 标题《Why the Agent Era Needs a New Operating System | DHH》）的一手信息交叉穿透，补齐并归档 Omacom Foundation 资助清单（~\$24M 承诺、12 名 \$1M 个人赞助人与 Meta/Alibaba Cloud/SpaceXSI/DigitalOcean/OpenAI/Fireworks 等企业及 Token 赞助方）、Omarchy 4.5 与 Quattro 分发数据（单周 100,000 下载/~1 PB 流量、18 天 200,000 ISO、740+ PR）及 DHH 在 HEY World 的三篇一手长文（Over my dead pencil、Promoting AI agents、Basecamp becomes agent accessible）；保留 YouTube/Simplecast 完整逐字稿未公开及 37signals 内部迁移前后端效率对比未披露两项明确来源缺口，并建立 DHH、37signals、Omacom Foundation、Omarchy 与合作/竞争主体图谱边。

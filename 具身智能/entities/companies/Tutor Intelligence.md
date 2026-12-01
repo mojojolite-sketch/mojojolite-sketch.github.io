@@ -14,16 +14,12 @@
 - 融资与规模：2026 年 11 月完成 a16z 领投的 \$75M B 轮融资，累计融资达 \$117M，目标 2027 年底前实现 1,000+ 台签约规模（[官网](https://www.tutorintelligence.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Alon Kosowsky-Sachs · 创立 · Co-Founder & CTO [2021-01-01..至今]（decision1_verified/verified）
+- ← Josh Gruenstein · 创立 · Co-Founder & CEO [2021-01-01..至今]（decision1_verified/verified）
+- ← [a16z](../funds/a16z.md) · 领投 \$75M B 轮（RaaS 装箱与远程导师闭环） [2026-11-02..至今]（decision1_verified/verified）
 
-- `unavailable`：受沙箱无外网直连限制，未抓回 https://www.a16z.news/p/investing-in-tutor-intelligence 页面完整 HTML 文本；正文还原基于经 search\_web 多源核验的原话引述及同期官方新闻稿。 [线索](https://www.a16z.news/p/investing-in-tutor-intelligence)（关联：[《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)）
-- `not_disclosed`：Tutor Intelligence 尚未公开 Cassie 与 Sonny 的单台硬件 BOM 成本、远程人工导师（tutors）的人机配比（1:N）与人工接管率、单小时交付毛利率，以及 1,000+ 台 2027 年签约目标中已实际部署收费台数。 [线索](https://www.a16z.news/p/investing-in-tutor-intelligence)（关联：[《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)）
-- `not_disclosed`：创始人长文未披露 Cassie 与 Sonny 的单台硬件 BOM 成本、远程人工导师（tutors）与机器人的平均托管比例（1:N）与人工接管时长占比，亦未给出 0.02 bps 美国经济劳动占比推算分母与 2026 年在网通电收费台数。 [线索](https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines)（关联：[《Tutor Intelligence and the Next Age of Machines》](../../blogs/Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md)）
-
-- [《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)：已通过 search\_web 穿透核验 a16z 官方发布《Investing in Tutor Intelligence》（Raghu Raghuram、Martin Casado、Jamie Sullivan）及 Business Wire、Forbes、The Robot Report 融资披露（B 轮 \$75M、累计 \$117M、8 小时部署、2027 年底前 1,000+ 台合同目标、Sonny/Cassie 按小时或按件收费），并与库内 Path Robotics、Scale VP 部署层分析及 Eidon AI 停摆复盘完成对照。
-- [《Tutor Intelligence and the Next Age of Machines》](../../blogs/Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md)：已从 tutorintelligence.com 拉取《Tutor Intelligence and the Next Age of Machines》完整一手正文（9,536 字符），并与库内 a16z 投资专文（Investing in Tutor Intelligence）、Path Robotics 与 Eidon AI 复盘完成交叉核对。拆解澄清了创始人 Josh Gruenstein 与 Alon Kosowsky-Sachs 将「远程人类导师先于完全自主上线」设计为数据飞轮起点的方法论，并标明算量分母与人机比未披露边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -56,8 +52,13 @@
   > Co-Founder and CEO Josh Gruenstein on the origin of Tutor, breaking the robot intelligence bottleneck, and building a more abundant future in the next age of machines. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Alon Kosowsky-Sachs · 创立 · Co-Founder & CTO [2021-01-01..至今]（decision1_verified/verified）
-- ← Josh Gruenstein · 创立 · Co-Founder & CEO [2021-01-01..至今]（decision1_verified/verified）
-- ← [a16z](../funds/a16z.md) · 领投 \$75M B 轮（RaaS 装箱与远程导师闭环） [2026-11-02..至今]（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：受沙箱无外网直连限制，未抓回 https://www.a16z.news/p/investing-in-tutor-intelligence 页面完整 HTML 文本；正文还原基于经 search\_web 多源核验的原话引述及同期官方新闻稿。 [线索](https://www.a16z.news/p/investing-in-tutor-intelligence)（关联：[《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)）
+- `not_disclosed`：Tutor Intelligence 尚未公开 Cassie 与 Sonny 的单台硬件 BOM 成本、远程人工导师（tutors）的人机配比（1:N）与人工接管率、单小时交付毛利率，以及 1,000+ 台 2027 年签约目标中已实际部署收费台数。 [线索](https://www.a16z.news/p/investing-in-tutor-intelligence)（关联：[《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)）
+- `not_disclosed`：创始人长文未披露 Cassie 与 Sonny 的单台硬件 BOM 成本、远程人工导师（tutors）与机器人的平均托管比例（1:N）与人工接管时长占比，亦未给出 0.02 bps 美国经济劳动占比推算分母与 2026 年在网通电收费台数。 [线索](https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines)（关联：[《Tutor Intelligence and the Next Age of Machines》](../../blogs/Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md)）
+
+- [《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)：已通过 search\_web 穿透核验 a16z 官方发布《Investing in Tutor Intelligence》（Raghu Raghuram、Martin Casado、Jamie Sullivan）及 Business Wire、Forbes、The Robot Report 融资披露（B 轮 \$75M、累计 \$117M、8 小时部署、2027 年底前 1,000+ 台合同目标、Sonny/Cassie 按小时或按件收费），并与库内 Path Robotics、Scale VP 部署层分析及 Eidon AI 停摆复盘完成对照。
+- [《Tutor Intelligence and the Next Age of Machines》](../../blogs/Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md)：已从 tutorintelligence.com 拉取《Tutor Intelligence and the Next Age of Machines》完整一手正文（9,536 字符），并与库内 a16z 投资专文（Investing in Tutor Intelligence）、Path Robotics 与 Eidon AI 复盘完成交叉核对。拆解澄清了创始人 Josh Gruenstein 与 Alon Kosowsky-Sachs 将「远程人类导师先于完全自主上线」设计为数据飞轮起点的方法论，并标明算量分母与人机比未披露边界。

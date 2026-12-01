@@ -14,14 +14,13 @@
 - 官方入口：[ICE 官网](https://www.ice.com/)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 投资 / 领投 · Strategic minority equity investment · Strategic minority equity investment [2026-10-29..至今]（rule_verified/verified）
+- → New York Stock Exchange (NYSE) · 并购 / 接盘（rule_verified/verified）
+- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 合作 / 联合研发 · Exclusive U.S. regulated market operator for ICE\[XYZ\] pending CFTC approval [2026-10-29..至今]（rule_verified/verified）
+- ← Jeffrey Sprecher · 创立 · Founder & CEO（rule_verified/verified）
 
-- `not_disclosed`：SEC Form 13F-HR 法定豁免不披露空头仓位、美债及主权利率衍生品、外汇头寸、大宗商品现货与期货、非美交易所直持股票，亦不披露期权具体行权价、到期日与权利金成本 [线索](https://www.sec.gov/edgar/browse/?CIK=0001536411)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
-- `not_disclosed`：2026-10-29 ICE 与 Stanley Druckenmiller（@standuquesne）对 Trade\[XYZ\] 私募股权投资的具体出资金额及持股比例未公开披露，且 2026-09-30 之后 Q4 二级市场调仓须待下期 13F 披露 [线索](https://www.ice.com/)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
-
-- [《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)：已穿透 SEC EDGAR CIK 0001536411（2026-11-16 13F-HR）及 @standuquesne / ICE × Trade\[XYZ\] 一手披露，ZeroHedge 退居 trigger\_source。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -52,9 +51,11 @@
   > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered: (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 投资 / 领投 · Strategic minority equity investment · Strategic minority equity investment [2026-10-29..至今]（rule_verified/verified）
-- → New York Stock Exchange (NYSE) · 并购 / 接盘（rule_verified/verified）
-- → [Trade\[XYZ\]](../companies/Trade%5BXYZ%5D.md) · 合作 / 联合研发 · Exclusive U.S. regulated market operator for ICE\[XYZ\] pending CFTC approval [2026-10-29..至今]（rule_verified/verified）
-- ← Jeffrey Sprecher · 创立 · Founder & CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：SEC Form 13F-HR 法定豁免不披露空头仓位、美债及主权利率衍生品、外汇头寸、大宗商品现货与期货、非美交易所直持股票，亦不披露期权具体行权价、到期日与权利金成本 [线索](https://www.sec.gov/edgar/browse/?CIK=0001536411)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
+- `not_disclosed`：2026-10-29 ICE 与 Stanley Druckenmiller（@standuquesne）对 Trade\[XYZ\] 私募股权投资的具体出资金额及持股比例未公开披露，且 2026-09-30 之后 Q4 二级市场调仓须待下期 13F 披露 [线索](https://www.ice.com/)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
+
+- [《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)：已穿透 SEC EDGAR CIK 0001536411（2026-11-16 13F-HR）及 @standuquesne / ICE × Trade\[XYZ\] 一手披露，ZeroHedge 退居 trigger\_source。

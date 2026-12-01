@@ -7,22 +7,18 @@
 - 关联账号与官方入口：
   - x（Duquesne Family Office）：[账号主页](https://x.com/standuquesne) · 登记对象 `digest-publisher-cd535258436a9f5615f44abe` — Duquesne Family Office 官方账号
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Natera](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Natera.md) · 投资 / 领投（rule_verified/verified）
+- → Barrick Mining · 投资 / 领投 · \$42.89M equity stake（rule_verified/verified）
+- → Hyperliquid Strategies Inc. · 投资 / 领投 · 2,941,500 shares (NASDAQ: PURR) [2026-06-30..至今]（rule_verified/verified）
+- → Newmont · 投资 / 领投 · 380,400 shares (\$43.88M)（rule_verified/verified）
+- → Agnico Eagle · 投资 / 领投 · \$42.35M equity stake（rule_verified/verified）
+- → [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 投资 / 领投（rule_verified/verified）
+- → [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
+- → Unity Software · 投资 / 领投 · \$161.94M equity stake（rule_verified/verified）
+- → Alphabet · 投资 / 领投 · Exited 336,300 shares (\$120.18M)（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `unavailable`：ICE BofA US High Yield Index OAS（BAMLH0A0HYM2）FRED CSV 接口超时未返回序列，无法独立核验原文所引 HY OAS 352bp 的精确收盘日与单周变动幅 [线索](https://fred.stlouisfed.org/series/bamlh0a0hym2)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
-- `unavailable`：S&P / Visible Alpha 付费终端原表未获取，无法逐项复核 Hyperscaler 2026–30 年 \$5.3T 资本开支、2027 年资本开支增 50% 至 \$1T、NVIDIA FY28 \$741B 共识预测及 SOX 27.7x/13.7x 远期 PE 与 SOX -42.5%、创业板 -48% 的起止日期口径 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
-- `not_disclosed`：触发微信文章未披露文中 E1/E2 共识坍塌触发线及 Stage 2/Stage 3 流动性阶段矩阵所对应卖方或买方原始研报出处与发布时间 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
-- `not_disclosed`：SEC Form 13F-HR 法定豁免不披露空头仓位、美债及主权利率衍生品、外汇头寸、大宗商品现货与期货、非美交易所直持股票，亦不披露期权具体行权价、到期日与权利金成本 [线索](https://www.sec.gov/edgar/browse/?CIK=0001536411)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
-- `not_disclosed`：2026-10-29 ICE 与 Stanley Druckenmiller（@standuquesne）对 Trade\[XYZ\] 私募股权投资的具体出资金额及持股比例未公开披露，且 2026-09-30 之后 Q4 二级市场调仓须待下期 13F 披露 [线索](https://www.ice.com/)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
-- `unavailable`：触发微信链接（公众号“贝拿拿”）在抓取时仅返回 165 字符微信验证壳文本，无法核验中文编译稿是否附加了第三方图表或额外按语；实质观点与数据已依据上游 TomorrowX Summit 一手视频及 24 分钟完整逐字稿还原 [线索](https://mp.weixin.qq.com/s/Y0eIkdhlnaeZGLrLJIoo6g)（关联：[《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)）
-- `not_disclosed`：对谈开场与主体反复对照 2026 年 1 月（约 9 个月前）Iliana Bouzali 与 Stanley Druckenmiller 的小范围私密对话，该 1 月对话完整实录未公开发布 [线索](https://www.youtube.com/watch?v=6r3D-CMJkuI)（关联：[《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)）
-- `not_disclosed`：受访者未披露 2026 年 11 月当下铜空头、美元小额多头以及美股多空对冲腿的具体名义敞口规模、行权结构与到期期限 [线索](https://www.youtube.com/watch?v=6r3D-CMJkuI)（关联：[《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)）
-
-- [《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)：已穿透 Saxo 2026-11-23 期权简报、Anthropic SEC Form S-1/A-3、TomorrowX Summit Brad Gerstner 与 Stanley Druckenmiller 一手来源；触发微信公号「多德村民丙的复利笔记」退居 trigger\_source，FRED HY OAS 与 Visible Alpha/S&P 付费终端原表登记为来源缺口。
-- [《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)：已穿透 SEC EDGAR CIK 0001536411（2026-11-16 13F-HR）及 @standuquesne / ICE × Trade\[XYZ\] 一手披露，ZeroHedge 退居 trigger\_source。
-- [《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)：已穿透上游一手源：iConnections 官方 YouTube 视频《Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit》（2026-11-17）及基于原片英文字幕提取的 24 分钟完整逐字稿（BidClub，19,521 字符）。触发微信链接（公众号“贝拿拿”）仅抓回 165 字符微信验证壳文本，已退居 trigger\_source 并登记 unavailable 缺口；人物与机构已对齐库内 Duquesne Family Office（@standuquesne）及 2026Q3 13F 档案。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -79,14 +75,19 @@
   > I can’t remember a period when I had less clarity on where we’re going to be in 12 months. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Natera](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Natera.md) · 投资 / 领投（rule_verified/verified）
-- → Barrick Mining · 投资 / 领投 · \$42.89M equity stake（rule_verified/verified）
-- → Hyperliquid Strategies Inc. · 投资 / 领投 · 2,941,500 shares (NASDAQ: PURR) [2026-06-30..至今]（rule_verified/verified）
-- → Newmont · 投资 / 领投 · 380,400 shares (\$43.88M)（rule_verified/verified）
-- → Agnico Eagle · 投资 / 领投 · \$42.35M equity stake（rule_verified/verified）
-- → [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 投资 / 领投（rule_verified/verified）
-- → [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
-- → Unity Software · 投资 / 领投 · \$161.94M equity stake（rule_verified/verified）
-- → Alphabet · 投资 / 领投 · Exited 336,300 shares (\$120.18M)（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：ICE BofA US High Yield Index OAS（BAMLH0A0HYM2）FRED CSV 接口超时未返回序列，无法独立核验原文所引 HY OAS 352bp 的精确收盘日与单周变动幅 [线索](https://fred.stlouisfed.org/series/bamlh0a0hym2)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
+- `unavailable`：S&P / Visible Alpha 付费终端原表未获取，无法逐项复核 Hyperscaler 2026–30 年 \$5.3T 资本开支、2027 年资本开支增 50% 至 \$1T、NVIDIA FY28 \$741B 共识预测及 SOX 27.7x/13.7x 远期 PE 与 SOX -42.5%、创业板 -48% 的起止日期口径 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
+- `not_disclosed`：触发微信文章未披露文中 E1/E2 共识坍塌触发线及 Stage 2/Stage 3 流动性阶段矩阵所对应卖方或买方原始研报出处与发布时间 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
+- `not_disclosed`：SEC Form 13F-HR 法定豁免不披露空头仓位、美债及主权利率衍生品、外汇头寸、大宗商品现货与期货、非美交易所直持股票，亦不披露期权具体行权价、到期日与权利金成本 [线索](https://www.sec.gov/edgar/browse/?CIK=0001536411)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
+- `not_disclosed`：2026-10-29 ICE 与 Stanley Druckenmiller（@standuquesne）对 Trade\[XYZ\] 私募股权投资的具体出资金额及持股比例未公开披露，且 2026-09-30 之后 Q4 二级市场调仓须待下期 13F 披露 [线索](https://www.ice.com/)（关联：[《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)）
+- `unavailable`：触发微信链接（公众号“贝拿拿”）在抓取时仅返回 165 字符微信验证壳文本，无法核验中文编译稿是否附加了第三方图表或额外按语；实质观点与数据已依据上游 TomorrowX Summit 一手视频及 24 分钟完整逐字稿还原 [线索](https://mp.weixin.qq.com/s/Y0eIkdhlnaeZGLrLJIoo6g)（关联：[《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)）
+- `not_disclosed`：对谈开场与主体反复对照 2026 年 1 月（约 9 个月前）Iliana Bouzali 与 Stanley Druckenmiller 的小范围私密对话，该 1 月对话完整实录未公开发布 [线索](https://www.youtube.com/watch?v=6r3D-CMJkuI)（关联：[《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)）
+- `not_disclosed`：受访者未披露 2026 年 11 月当下铜空头、美元小额多头以及美股多空对冲腿的具体名义敞口规模、行权结构与到期期限 [线索](https://www.youtube.com/watch?v=6r3D-CMJkuI)（关联：[《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)）
+
+- [《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)：已穿透 Saxo 2026-11-23 期权简报、Anthropic SEC Form S-1/A-3、TomorrowX Summit Brad Gerstner 与 Stanley Druckenmiller 一手来源；触发微信公号「多德村民丙的复利笔记」退居 trigger\_source，FRED HY OAS 与 Visible Alpha/S&P 付费终端原表登记为来源缺口。
+- [《Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)》](../../blogs/Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md)：已穿透 SEC EDGAR CIK 0001536411（2026-11-16 13F-HR）及 @standuquesne / ICE × Trade\[XYZ\] 一手披露，ZeroHedge 退居 trigger\_source。
+- [《德鲁肯米勒（Druckenmiller）2026.11深度访》](../../blogs/%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)：已穿透上游一手源：iConnections 官方 YouTube 视频《Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit》（2026-11-17）及基于原片英文字幕提取的 24 分钟完整逐字稿（BidClub，19,521 字符）。触发微信链接（公众号“贝拿拿”）仅抓回 165 字符微信验证壳文本，已退居 trigger\_source 并登记 unavailable 缺口；人物与机构已对齐库内 Duquesne Family Office（@standuquesne）及 2026Q3 13F 档案。

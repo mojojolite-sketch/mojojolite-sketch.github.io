@@ -13,9 +13,11 @@
 - 代表科研产出：2026-10 作为核心作者联合阿里巴巴 Qwen 团队及中国科学技术大学、清华大学研究人员发布论文《QwenGyre: An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents》（[arXiv:2609.33848](https://arxiv.org/abs/2609.33848)），提出 Elastic Scheduler 动态回收空闲 rollout 算力用于训练，以解决单次运行数小时、百万 Token 级仓库编码智能体的异步 RL 调度难题。其在阿里巴巴内部具体职级与个人社交主页公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-- 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。
+- → [Hong Kong University of Science and Technology (HKUST)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
+- → Alibaba Group · 任职 / 隶属 · Researcher (Qwen Team / Alibaba Token Hub)（rule_verified/verified）
+
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -35,7 +37,6 @@
   > Large language model (LLM) agents increasingly undertake eXtreme-long (XLong) horizon tasks, where a single execution can span hours, hundreds of model–environment interactions, and nearly 1M tokens per rollout. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Hong Kong University of Science and Technology (HKUST)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属 · PhD Alumnus（曾任） [已离任/曾任]（rule_verified/verified）
-- → Alibaba Group · 任职 / 隶属 · Researcher (Qwen Team / Alibaba Token Hub)（rule_verified/verified）
+- 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。

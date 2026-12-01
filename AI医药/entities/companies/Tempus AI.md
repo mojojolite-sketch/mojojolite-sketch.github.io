@@ -15,14 +15,18 @@
 - 财务与并购：2026Q3 营收 \$411.5M（+23% YoY，毛利率 64.8%，Data & Applications 板块增 33% 至 \$108.1M，RPO \$514M），全年指引 \$1.60B–\$1.605B；2026 年 7 月签署约 \$15 亿收购 MRD 分子诊断公司 Personalis 的协议（[官网](https://www.tempus.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Eric Lefkofsky · 创立 · 创始人兼 CEO（rule_verified/verified）
+- → Moderna · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
+- → Personalis · 并购 / 接盘（rule_verified/verified）
+- → Merck · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
+- ← Eric Lefkofsky · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← [Recursion Pharmaceuticals](../companies/Recursion%20Pharmaceuticals.md) · 合作 / 联合研发（rule_verified/verified）
+- → Personalis · 投资 / 领投（rule_verified/verified）
+- → BMS · 供应 / 服务 · 五年期肿瘤数据授权（rule_verified/verified）
+- → Pathos AI · 供应 / 服务 · 数据授权（rule_verified/verified）
 
-- `pending_verification`：拟收购 Personalis (NASDAQ: PSNL) 的股东表决大会定于 2026 年 11 月 30 日举行，并表后商誉摊销与利润拖累影响尚未反映在 Q3 财报中 [线索](https://www.sec.gov/edgar/browse/?CIK=0001717115)（关联：[《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)）
-- `not_disclosed`：Note 15 明确披露收到 Recursion (RXRX) 股票充抵应收账款、Note 16 披露 Pathos AI 1,750 万美元 D 轮优先股对价，但未按单季分列历史上各自确认为 Data 营收的具体美元数额 [线索](https://www.sec.gov/edgar/browse/?CIK=0001717115)（关联：[《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)）
-
-- [《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)：已用 TEM Q3 2026 Form 10-Q 与 Ex-99.1 原文替换占位文本：完整还原 4.115 亿美元营收（肿瘤量 +32%、数据 +33%）、5.14 亿美元 RPO、13.5 亿美元可转债与现金流改善，并穿透揭露 4,280 万美元未实现浮盈掩护及 RXRX 抵账 / Pathos AI 关联方股权对价链路。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,14 +44,11 @@
   > Exhibit 99.1 Tempus Reports Third Quarter 2026 Results CHICAGO, November 2, 2026 — Tempus AI, Inc. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Eric Lefkofsky · 创立 · 创始人兼 CEO（rule_verified/verified）
-- → Moderna · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
-- → Personalis · 并购 / 接盘（rule_verified/verified）
-- → Merck · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
-- ← Eric Lefkofsky · 任职 / 隶属 · CEO（rule_verified/verified）
-- ← [Recursion Pharmaceuticals](../companies/Recursion%20Pharmaceuticals.md) · 合作 / 联合研发（rule_verified/verified）
-- → Personalis · 投资 / 领投（rule_verified/verified）
-- → BMS · 供应 / 服务 · 五年期肿瘤数据授权（rule_verified/verified）
-- → Pathos AI · 供应 / 服务 · 数据授权（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：拟收购 Personalis (NASDAQ: PSNL) 的股东表决大会定于 2026 年 11 月 30 日举行，并表后商誉摊销与利润拖累影响尚未反映在 Q3 财报中 [线索](https://www.sec.gov/edgar/browse/?CIK=0001717115)（关联：[《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)）
+- `not_disclosed`：Note 15 明确披露收到 Recursion (RXRX) 股票充抵应收账款、Note 16 披露 Pathos AI 1,750 万美元 D 轮优先股对价，但未按单季分列历史上各自确认为 Data 营收的具体美元数额 [线索](https://www.sec.gov/edgar/browse/?CIK=0001717115)（关联：[《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)）
+
+- [《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)：已用 TEM Q3 2026 Form 10-Q 与 Ex-99.1 原文替换占位文本：完整还原 4.115 亿美元营收（肿瘤量 +32%、数据 +33%）、5.14 亿美元 RPO、13.5 亿美元可转债与现金流改善，并穿透揭露 4,280 万美元未实现浮盈掩护及 RXRX 抵账 / Pathos AI 关联方股权对价链路。

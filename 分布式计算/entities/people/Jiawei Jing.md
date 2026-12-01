@@ -13,14 +13,10 @@
 - 代表成果与研究焦点：长期聚焦千米级轨道 AI 数据中心的热力学耦合、超高速太空碎片碰撞风险评估（DOI 10.21203/rs.3.rs-11500348/v1）与发射生命周期评价。2026 年 10 月发表《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》（DOI 10.21203/rs.3.rs-11473415），指出硅晶体管静态漏电在 85 °C 附近每 22 K 翻倍将吞噬 90% 的高温辐射器减重收益（[ResearchGate 论文页](https://www.researchgate.net/publication/406874564)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Makuhari Development Corporation · 任职 / 隶属 · Researcher（rule_verified/verified）
 
-- `unavailable`：受沙箱无外网直连及 ResearchGate / Research Square 全文抓取限制，未能下载 DOI 10.21203/rs.3.rs-11473415 完整 PDF；模型中太阳翼比功率（W/kg）、辐射器面密度（kg/m^2）及具体半导体工艺节点（FinFET/GAA 漏电拟合系数）逐式参数尚未核对。 [线索](https://www.researchgate.net/publication/406874564)（关联：[《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》](../../blogs/Running%20orbital%20AI%20data%20centers%20hot_%20chip%20leakage%20matters%20as%20much%20as%20temperature%20tolerance.md)）
-- `not_disclosed`：公开摘要未拆分逻辑芯片与 HBM 各自独立的静态漏电功率占比，亦未给出极端高漏电工艺下高温运行反转为「在轨总质量净增重」的临界拐点温度。 [线索](https://www.researchgate.net/publication/406874564)（关联：[《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》](../../blogs/Running%20orbital%20AI%20data%20centers%20hot_%20chip%20leakage%20matters%20as%20much%20as%20temperature%20tolerance.md)）
-
-- [《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》](../../blogs/Running%20orbital%20AI%20data%20centers%20hot_%20chip%20leakage%20matters%20as%20much%20as%20temperature%20tolerance.md)：已通过 search\_web 核验 ResearchGate 406874564 / Research Square DOI 10.21203/rs.3.rs-11473415 论文主体归属（Jiawei Jing，Makuhari Development Corporation，日本千叶）与全套核心定量指标（350–385 K 辐射面对应 117–174 °C 结温需求、85 °C 附近每 22 K 漏电翻倍、150 °C 理想零漏电减重 23.5% vs 现实漏电抵消 90% 后仅剩 2.6%、冷却温差 40 K 压缩至 25 K 净减重 8.0%），并与本库三篇太空算力档案交叉对账。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,6 +34,11 @@
   > 2. Transistor Leakage Penalty vs. Thermal Tolerance: - Static transistor leakage power grows exponentially with rising silicon junction temperature: near 85 °C (median baseline), leakage power doubles roughly every 22 K. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Makuhari Development Corporation · 任职 / 隶属 · Researcher（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：受沙箱无外网直连及 ResearchGate / Research Square 全文抓取限制，未能下载 DOI 10.21203/rs.3.rs-11473415 完整 PDF；模型中太阳翼比功率（W/kg）、辐射器面密度（kg/m^2）及具体半导体工艺节点（FinFET/GAA 漏电拟合系数）逐式参数尚未核对。 [线索](https://www.researchgate.net/publication/406874564)（关联：[《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》](../../blogs/Running%20orbital%20AI%20data%20centers%20hot_%20chip%20leakage%20matters%20as%20much%20as%20temperature%20tolerance.md)）
+- `not_disclosed`：公开摘要未拆分逻辑芯片与 HBM 各自独立的静态漏电功率占比，亦未给出极端高漏电工艺下高温运行反转为「在轨总质量净增重」的临界拐点温度。 [线索](https://www.researchgate.net/publication/406874564)（关联：[《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》](../../blogs/Running%20orbital%20AI%20data%20centers%20hot_%20chip%20leakage%20matters%20as%20much%20as%20temperature%20tolerance.md)）
+
+- [《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》](../../blogs/Running%20orbital%20AI%20data%20centers%20hot_%20chip%20leakage%20matters%20as%20much%20as%20temperature%20tolerance.md)：已通过 search\_web 核验 ResearchGate 406874564 / Research Square DOI 10.21203/rs.3.rs-11473415 论文主体归属（Jiawei Jing，Makuhari Development Corporation，日本千叶）与全套核心定量指标（350–385 K 辐射面对应 117–174 °C 结温需求、85 °C 附近每 22 K 漏电翻倍、150 °C 理想零漏电减重 23.5% vs 现实漏电抵消 90% 后仅剩 2.6%、冷却温差 40 K 压缩至 25 K 净减重 8.0%），并与本库三篇太空算力档案交叉对账。

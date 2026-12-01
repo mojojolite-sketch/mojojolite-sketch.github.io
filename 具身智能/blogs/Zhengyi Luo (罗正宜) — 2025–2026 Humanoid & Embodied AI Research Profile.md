@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 深度拆解与复核
 
-> 口径与利益披露（信源归属）：本档案上游源自罗正宜（Zhengyi "Zen" Luo）个人学术主页（[zhengyiluo.com](https://www.zhengyiluo.com/)）及其在 CMU Robotics Institute（导师 Kris Kitani）与 NVIDIA GEAR Lab（2025 年 5 月加入）主导或共著的 2025–2026 年学术论文序列。作者主页天然筛选已接收顶会与正面 Benchmark 指标（如 Science Robotics、CVPR、ICLR、ICCV、RSS、ICRA），对未泛化失败案例、商业动捕闭源数据成本与集群算力投入存在正样本展示偏差。
+- ==罗正宜人形全身控制研究主线（核心定义）==：罗正宜（Zhengyi "Zen" Luo，CMU Robotics Institute 与 NVIDIA GEAR Lab 研究员）在 2025–2026 年主导或共著了一套贯通底层仿真动力学对齐（HOVER、ASAP、UniPhys、PDC）、规模化离散潜空间全身运动先验（SONIC、BFM-Zero）与纯视觉 Pixel-to-Action 真机操控（VIRAL、Doorman、PLD）的人形机器人研究序列，目标解决多任务统一控制、Sim-to-Real 摩擦/响应落差与跨形态通用策略迁移难题。
+- 背景与归属：口径与利益披露（信源归属）——本档案上游源自罗正宜个人学术主页（[zhengyiluo.com](https://www.zhengyiluo.com/)）及其在 CMU Robotics Institute（导师 Kris Kitani）与 NVIDIA GEAR Lab（2025 年 5 月加入）的 2025–2026 年顶会论文序列（覆盖 Science Robotics、CVPR、ICLR、ICCV、RSS、ICRA），对应库内罗正宜与 NVIDIA GEAR Lab 主体档案。作者主页天然筛选已接收顶会与正面 Benchmark 指标，对未泛化失败案例、商业动捕闭源数据成本与集群算力投入存在正样本展示偏差。
+- Empirical 核心结果与实证边界：该研究序列在 Unitree H1/G1 与 Franka 平台完成多阶段验证——底层控制阶段，HOVER 实现 100 Hz 机载多模式统一执行，ASAP 在 G1 敏捷动作上将运动追踪误差最多降 52.7%；规模化先验阶段，SONIC（Science Robotics 2026）扩增至 1.2M–42M 参数并接入 700 小时（超 100M 帧）人类动捕数据与 9,000–21,000 GPU-hours 训练，BFM-Zero 结合 InterEvolve 将 G1 目标任务成功率由 8% 提至 86.5%；纯视觉操控阶段，Doorman（CVPR 2026）推进推拉门任务较人类遥操作提速最高 31.7%（均快 7.15 秒），PLD（ICLR 2026）在 LIBERO 录得 99% 与 Franka 真机 100% 成功率。实证边界在于高指标高度依赖 Unitree G1/H1 特定构型、大规模商业动捕资产与千卡级算力供给，跨本体泛化与长尾失效成本仍待公开检验。
 
 ### 一、技术演进主线：从真机动力学对齐到百万级规模化全身运动先验
 

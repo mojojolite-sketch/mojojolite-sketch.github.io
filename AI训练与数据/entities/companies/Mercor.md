@@ -14,31 +14,7 @@
 - 融资与并购扩张：2026 年 11 月完成由 General Catalyst、Felicis、Benchmark 与 NVIDIA 等参投的 \$750M D 轮融资，投后估值达 \$20B；同年先后收购 Sepal AI（2026 年 2 月）与 RL 沙盒公司 Deeptune（2026 年 7 月），并参投 Daytona \$60M B 轮融资强化 RL 执行基础设施。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：2026-11-12 博客原文未逐题公开全部 26 项任务的单题得分方差与 624 条失败轨迹的逐类错误统计表，且 26 项任务系从候选集中过滤高分简单题后的困难子集，绝对百分比不能直接外推为通用工业工程及格率。 [线索](https://www.mercor.com/blog/introducing-owe-bench/)（关联：[《Introducing OWE-Bench for Long-Horizon Engineering Projects》](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md)）
-
-- [《Introducing OWE-Bench for Long-Horizon Engineering Projects》](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md)：Mercor 于 2026-11-12 发布面向长程真实工程与科研任务的开源基准 OpenWorldEngineer（OWE-Bench），包含软件工程（8 项）、物理工程（5 项）、机器学习（7 项）与科学计算（6 项）共 26 项连续评分任务，单任务限时 4 至 18 小时（中位 8 小时，全套单轮 257 个智能体工时）。Claude Fable 5.2 以 54.6% 均分领跑全部四大领域（单次平均 2.11 亿 tokens、\$105.08），GPT-6 Astra 为 44.2%（8,900 万 tokens、\$234.63），Claude Opus 5.5 为 41.6%（2.53 亿 tokens）。基准揭示出可见测试与隐藏真实负载之间平均 18 个百分点的部署落差（Deployment Gap），以及推理时算力与成本之间的非线性分化。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
-
-### [Introducing OWE-Bench for Long-Horizon Engineering Projects](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md)
-
-2026-11-12 · 来源：Mercor (OpenWorldEngineer / OWE-Bench) · 状态：有来源缺口
-
-[单篇导读（blogs/）](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md) · [微信原件](../../../../raw/f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56) · 固定版本 `digest-material-f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56@1`
-
-> 【信源巡检核心摘要】 Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展。
-
-关联一手材料：
-
-- Introducing OWE-Bench for Long-Horizon Engineering Projects（Mercor）· [原站](https://www.mercor.com/blog/introducing-owe-bench/) · [本地原件](../../../../raw/e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc) · 版本 `digest-material-e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc@1`
-  > , a frontier coding benchmark of 26 long-horizon engineering and research tasks across software engineering, physical engineering, machine learning, and scientific computing. — 原文提取
-
-
-## 3. 关联实体网络（Verified Entity Ontology）
+## 1. 关联实体网络（Verified Entity Ontology）
 
 - → Deeptune · 并购 / 接盘 [2026-07-01..至今]（human_certified/verified）
 - → Sepal AI · 并购 / 接盘 [2026-02-01..至今]（human_certified/verified）
@@ -61,3 +37,28 @@
 - ← Adarsh Hiremath · 创立 · Co-founder & CTO [2023-04-01..至今]（rule_verified/verified）
 - ← [Mercor Intelligence](../companies/Mercor%20Intelligence.md) · 任职 / 隶属 · engineering\_and\_benchmark\_division（rule_verified/verified）
 - ← [Martin Dimakis](../people/Martin%20Dimakis.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Introducing OWE-Bench for Long-Horizon Engineering Projects](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md)
+
+2026-11-12 · 来源：Mercor (OpenWorldEngineer / OWE-Bench) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md) · [微信原件](../../../../raw/f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56) · 固定版本 `digest-material-f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56@1`
+
+> 【信源巡检核心摘要】 Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展。
+
+关联一手材料：
+
+- Introducing OWE-Bench for Long-Horizon Engineering Projects（Mercor）· [原站](https://www.mercor.com/blog/introducing-owe-bench/) · [本地原件](../../../../raw/e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc) · 版本 `digest-material-e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc@1`
+  > , a frontier coding benchmark of 26 long-horizon engineering and research tasks across software engineering, physical engineering, machine learning, and scientific computing. — 原文提取
+
+
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：2026-11-12 博客原文未逐题公开全部 26 项任务的单题得分方差与 624 条失败轨迹的逐类错误统计表，且 26 项任务系从候选集中过滤高分简单题后的困难子集，绝对百分比不能直接外推为通用工业工程及格率。 [线索](https://www.mercor.com/blog/introducing-owe-bench/)（关联：[《Introducing OWE-Bench for Long-Horizon Engineering Projects》](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md)）
+
+- [《Introducing OWE-Bench for Long-Horizon Engineering Projects》](../../blogs/Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md)：Mercor 于 2026-11-12 发布面向长程真实工程与科研任务的开源基准 OpenWorldEngineer（OWE-Bench），包含软件工程（8 项）、物理工程（5 项）、机器学习（7 项）与科学计算（6 项）共 26 项连续评分任务，单任务限时 4 至 18 小时（中位 8 小时，全套单轮 257 个智能体工时）。Claude Fable 5.2 以 54.6% 均分领跑全部四大领域（单次平均 2.11 亿 tokens、\$105.08），GPT-6 Astra 为 44.2%（8,900 万 tokens、\$234.63），Claude Opus 5.5 为 41.6%（2.53 亿 tokens）。基准揭示出可见测试与隐藏真实负载之间平均 18 个百分点的部署落差（Deployment Gap），以及推理时算力与成本之间的非线性分化。

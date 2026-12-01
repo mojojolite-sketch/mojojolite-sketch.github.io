@@ -28,7 +28,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
-> 场景与利益相关性（信源归属）：本文为 NVIDIA GEAR Lab 负责人 Jim Fan（范麟熙） 在 CoRL（机器人学习会议） 上的主题演讲实录（由公众号「具身纪元」Marilyn Liu 现场编译，内嵌 NVIDIA 官方技术白皮书图 6、图 9 与项目页静态图）。作为英伟达机器人全栈生态的官方发布演讲，其核心商业激励是通过开源模型权重（GR00T 2）、数据引擎（Flora）、数据集（Human-1M）与仿真器（SimFoundry），将全球具身开发者绑定至英伟达机载推理芯片（Jetson Thor + Jetson Orin）与云端训练算力底座。阅读时需区分「经白皮书验证的系统架构」与「舞台精选高光 Demo 的泛化边界」。
+- ==GR00T 2「统一认知」CoRL 演讲是什么（核心定义）==：该实录汇总了 NVIDIA GEAR Lab 在 CoRL 2026 发布的通用机器人世界—动作模型 GR00T 2 / Turbo、跨本体适配 X-Adapt 及全栈开源工具链，核心提出用「统一认知（Unified Cognition）」三层接口（WAM API / WAM Edit / ASPIRE）连接云端大模型（System 2）与 20 亿参数机载控制模型（System 1），解决传统纯文本子指令丢失空间几何信息及超大 VLA 无法端侧高频闭环的矛盾。
+- 背景与归属：场景与利益相关性（信源归属）——本文为 NVIDIA GEAR Lab 负责人 Jim Fan（范麟熙）在 CoRL 上的主题演讲实录（由公众号「具身纪元」Marilyn Liu 现场编译，内嵌 NVIDIA 官方技术白皮书图 6、图 9 与项目页静态图）。作为英伟达具身生态官方发布，其核心商业激励是通过开源模型权重（GR00T 2）、数据引擎（Flora）、数据集（Human-1M）与仿真器（SimFoundry），将全球具身开发者锁定至云端训练算力与英伟达机载芯片（Jetson Thor + Jetson Orin），阅读时须区分白皮书验证系统架构与舞台精选 Demo 的泛化边界。
+- 核心实证与边界：回应你对 WAM API 的关注，让 Astra 直接在相机画面上绘制引导标记之所以成为 System 2 与 System 1 解耦的关键，是因为 GR00T 2 本身是在 2D 多视角像素空间联合预测未来画面与动作的世界—动作模型，像素涂鸦引导与 GR00T 2 的视觉 Token 空间 100% 同构对齐，既避开了纯文本指令指代模糊的缺陷，也绕开了相机外参标定误差。现场实机展示了 1 倍速无剪辑换内存条、UPS 门店 1 小时微调贴标与 3–5 分钟 20+ 步化学粗盐过滤等长程任务，但舞台演示的跨场景长尾成功率与第三方独立复现仍有待开源后验证。
 
 ### 一、回应你的核心关注点：为什么「WAM API（视觉画图引导）」是连接 System 2（Astra）与 System 1（GR00T 2）关键的工程解耦？
 

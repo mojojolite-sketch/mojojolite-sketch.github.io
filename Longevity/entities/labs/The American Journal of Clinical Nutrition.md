@@ -14,14 +14,10 @@
 - 官方入口：[AJCN 期刊主页](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) · [Maersk et al. 2012 文献](https://pubmed.ncbi.nlm.nih.gov/22205311/)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → American Society for Nutrition · 任职 / 隶属 · Official monthly publication（rule_verified/verified）
 
-- `not_disclosed`：作者提出每天约 50 元人民币实现该全套高营养密度食谱，但未披露所在城市菜价、单日克重分配（如蓝莓、夏威夷果与橄榄油日用量）及总热量与蛋白质克数核定表。 [线索](https://x.com/ichardrv/status/2118586426883514443)（关联：[《@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。》](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)）
-- `pending_verification`：推文将「牛奶营养一般」及「高糖水果榴莲算垃圾食物」「99.99% 人群对比」作经验概括，未给出乳制品发酵前后胰岛素响应差异及完整水果膳食纤维缓冲对血糖曲线影响的对照数据。 [线索](https://x.com/ichardrv/status/2118586426883514443)（关联：[《@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。》](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)）
-
-- [《@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。》](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)：已通过 fxtwitter 核验原始 X 长推文全文（2026-11-06 发布，14,247 粉丝），并穿透检索 PubMed 同行评审人体试验与系统综述（PMID 9209178、15927929、22889633）以及 USDA/FDA 营养与汞监测公开基准，逐项拆分推文清单中获临床实证支持与存在夸大外推的条目。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,6 +37,11 @@
   > Title: Lycopene is more bioavailable from tomato paste than from fresh tomatoes. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → American Society for Nutrition · 任职 / 隶属 · Official monthly publication（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：作者提出每天约 50 元人民币实现该全套高营养密度食谱，但未披露所在城市菜价、单日克重分配（如蓝莓、夏威夷果与橄榄油日用量）及总热量与蛋白质克数核定表。 [线索](https://x.com/ichardrv/status/2118586426883514443)（关联：[《@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。》](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)）
+- `pending_verification`：推文将「牛奶营养一般」及「高糖水果榴莲算垃圾食物」「99.99% 人群对比」作经验概括，未给出乳制品发酵前后胰岛素响应差异及完整水果膳食纤维缓冲对血糖曲线影响的对照数据。 [线索](https://x.com/ichardrv/status/2118586426883514443)（关联：[《@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。》](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)）
+
+- [《@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。》](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)：已通过 fxtwitter 核验原始 X 长推文全文（2026-11-06 发布，14,247 粉丝），并穿透检索 PubMed 同行评审人体试验与系统综述（PMID 9209178、15927929、22889633）以及 USDA/FDA 营养与汞监测公开基准，逐项拆分推文清单中获临床实证支持与存在夸大外推的条目。

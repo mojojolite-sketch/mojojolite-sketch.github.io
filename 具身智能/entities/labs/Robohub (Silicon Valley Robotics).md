@@ -7,17 +7,7 @@
 - 关联账号与官方入口：
   - media（Robohub (Silicon Valley Robotics)）：[机构／作者主页](https://robohub.org/) · 登记对象 `digest-publisher-f053075a81c4e05a2d218138` — Victor Scheinman生平与Vicarm/PUMA研发脉络记录
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：原文参考列表所引川崎重工历史博客(kawasakirobotics.com/blog/the-story-of-the-kawasaki-unimate...)返回HTTP 403受阻，导致Kawasaki-Unimate 2000关于1.6吨体重、12公斤载荷与约9万/59.5万美元现值折算虽在外部搜索获得佐证，却未取得官方网页本机全文快照。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
-- `pending_verification`：经核查，Unimation于1983年被Westinghouse Electric（西屋电气）以1.07亿美元收购，EP01文章及所引IEEE Spectrum原文错拼为Western Electric；此外文章中MIT博士生Heinrich Ernst被拼成Ernstt，均已在分析中做显式纠偏。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
-- `not_disclosed`：CHM关于MH-1的展品页未附1961年博士论文原始PDF正文，且早期Čapek 1921剧本与Asimov 1942/1950小说原典及Devol 1954专利全文未单独抓取归档。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
-
-- [《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)：已完成机器人百年史EP01史料深度对账：保留CHM馆藏、IEEE Spectrum专稿与MIT Working Paper 69全文，并新抓取快照Robohub Victor Scheinman悼文及Stanford Infolab工程档案（补齐Stanford Arm五旋转+一移动副及六维腕力传感器明细）。同时发现并纠正两处重要史实失真：其一是文章直接承接IEEE Spectrum(2022)原文的著名笔误，把1983年1.07亿美元收购Unimation的买方错写成Western Electric（实为Westinghouse Electric西屋电气）；其二是MH-1作者Heinrich Ernst多写了一个t成Ernstt。此外kawasaki链接返回403保留为不可得缺口。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [机器人百年史EP01：1920s-1960s 从科幻照进现实](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)
 
@@ -33,3 +23,14 @@
 
 - Farewell to Vic Scheinman, inventor of the modern robot arm（Silicon Valley Robotics / Robohub (引述 Stanford Infolab)）· [原站](https://robohub.org/farewell-to-vic-scheinman-inventor-of-the-modern-robot-arm/) · [本地原件](../../../../raw/873134fa4df3cc2a1f1d93fab8d4bcfc2149560109556b7286220ef2bea33c0a) · 版本 `digest-material-873134fa4df3cc2a1f1d93fab8d4bcfc2149560109556b7286220ef2bea33c0a@1`
   > Victor Scheinman with an early robot arm at Stanford 1968. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：原文参考列表所引川崎重工历史博客(kawasakirobotics.com/blog/the-story-of-the-kawasaki-unimate...)返回HTTP 403受阻，导致Kawasaki-Unimate 2000关于1.6吨体重、12公斤载荷与约9万/59.5万美元现值折算虽在外部搜索获得佐证，却未取得官方网页本机全文快照。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
+- `pending_verification`：经核查，Unimation于1983年被Westinghouse Electric（西屋电气）以1.07亿美元收购，EP01文章及所引IEEE Spectrum原文错拼为Western Electric；此外文章中MIT博士生Heinrich Ernst被拼成Ernstt，均已在分析中做显式纠偏。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
+- `not_disclosed`：CHM关于MH-1的展品页未附1961年博士论文原始PDF正文，且早期Čapek 1921剧本与Asimov 1942/1950小说原典及Devol 1954专利全文未单独抓取归档。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
+
+- [《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)：已完成机器人百年史EP01史料深度对账：保留CHM馆藏、IEEE Spectrum专稿与MIT Working Paper 69全文，并新抓取快照Robohub Victor Scheinman悼文及Stanford Infolab工程档案（补齐Stanford Arm五旋转+一移动副及六维腕力传感器明细）。同时发现并纠正两处重要史实失真：其一是文章直接承接IEEE Spectrum(2022)原文的著名笔误，把1983年1.07亿美元收购Unimation的买方错写成Western Electric（实为Westinghouse Electric西屋电气）；其二是MH-1作者Heinrich Ernst多写了一个t成Ernstt。此外kawasaki链接返回403保留为不可得缺口。

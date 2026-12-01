@@ -14,11 +14,15 @@
 - 关键进展：2026-09-28 宣布以约 \$82 亿全股票收购李飞飞联合创立的空间智能公司 World Labs（李飞飞随后出任 AMD 执行副总裁兼首席科学家），将 3D 世界模型与具身仿真纳入算力生态（[官网](https://www.amd.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 📌 归属范围与核验边界
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
+- → [Cloudflare, Inc.](../companies/Cloudflare.md) · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
+- → [World Labs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/World%20Labs.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）
+- ← [苏姿丰 (Lisa Su)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) · 任职 / 隶属 · Chair, President & CEO（rule_verified/verified）
+- ← Lisa Su · 任职 / 隶属 · Chair and CEO（decision1_verified/verified）
 
-- [《Google AI 基础设施负责深度访谈：10 万卡集群故障不断，Agent推高 CPU、存储和网络需求，2036年机架，TPU 8i/8t，轨道数据中心》](../../blogs/Google%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%B4%9F%E8%B4%A3%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%9A10%20%E4%B8%87%E5%8D%A1%E9%9B%86%E7%BE%A4%E6%95%85%E9%9A%9C%E4%B8%8D%E6%96%AD%EF%BC%8CAgent%E6%8E%A8%E9%AB%98%20CPU%E3%80%81%E5%AD%98%E5%82%A8%E5%92%8C%E7%BD%91%E7%BB%9C%E9%9C%80%E6%B1%82%EF%BC%8C2036%E5%B9%B4%E6%9C%BA%E6%9E%B6%EF%BC%8CTPU%208i_8t%EF%BC%8C%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：本轮完成引用与归属分诊、可访问原件获取及摘录索引；来源未得与事实待核验分别保留，不视为完整行业研究结论。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,11 +42,8 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
-- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
-- → [Cloudflare, Inc.](../companies/Cloudflare.md) · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
-- → [World Labs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/World%20Labs.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）
-- ← [苏姿丰 (Lisa Su)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) · 任职 / 隶属 · Chair, President & CEO（rule_verified/verified）
-- ← Lisa Su · 任职 / 隶属 · Chair and CEO（decision1_verified/verified）
+### 📌 归属范围与核验边界
+
+- [《Google AI 基础设施负责深度访谈：10 万卡集群故障不断，Agent推高 CPU、存储和网络需求，2036年机架，TPU 8i/8t，轨道数据中心》](../../blogs/Google%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E8%B4%9F%E8%B4%A3%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%9A10%20%E4%B8%87%E5%8D%A1%E9%9B%86%E7%BE%A4%E6%95%85%E9%9A%9C%E4%B8%8D%E6%96%AD%EF%BC%8CAgent%E6%8E%A8%E9%AB%98%20CPU%E3%80%81%E5%AD%98%E5%82%A8%E5%92%8C%E7%BD%91%E7%BB%9C%E9%9C%80%E6%B1%82%EF%BC%8C2036%E5%B9%B4%E6%9C%BA%E6%9E%B6%EF%BC%8CTPU%208i_8t%EF%BC%8C%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：本轮完成引用与归属分诊、可访问原件获取及摘录索引；来源未得与事实待核验分别保留，不视为完整行业研究结论。

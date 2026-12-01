@@ -14,17 +14,11 @@
 - 算力与半导体订单：已斩获美国中西部半导体基地 16 年 \$5.5 亿 DBO 合同及新加坡/美国晶圆厂 2.43 亿欧元 UPW+ZLD 订单，设定 2030 年微电子与数据中心水务营收达 10 亿欧元目标（[Veolia 投资者关系](https://www.veolia.com/en/veolia-group/finance) · [Veolia 官网](https://www.veolia.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
+- ← Estelle Brachlianoff · 任职 / 隶属 · CEO（rule_verified/verified）
+- → Veolia Water Technologies & Solutions (WTS) · 并购 / 接盘 [2025-05-01..至今]（rule_verified/verified）
 
-- really？感觉德州的数据中心无序扩张在其他地方重演，而新加坡类似于孟菲斯，居民和政府是确切受益的前提是制定好标准；孟菲斯/新加坡的标准中，有什么硬性要求值得效仿？对应的AIDC solution有什么更改
-
-关联文章：[《2026年11月，东南亚数据中心为何集体踩刹车？》](../../blogs/2026%E5%B9%B411%E6%9C%88%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9F.md)
-
-> 追查结论摘要：来源：Singapore IMDA《Green Data Centre Roadmap》& BCA-IMDA《Green Mark for Data Centres (GMDC: 2024)》/ SS 564 / SS 715 官方技术规范 · Cushman & Wakefield《Asia Pacific Data Centre H1 2026 Update》 · 马来西亚柔佛州数据中心协调委员会 (JPPPDNJ) / 国家能源 (TNB CRESS & UHV) / …
-
-- [《2026年11月，东南亚数据中心为何集体踩刹车？》](../../blogs/2026%E5%B9%B411%E6%9C%88%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9F.md)：本轮已完成东南亚三国（泰国BOI与能源部第9类电价草案、印尼BDx CGK4西爪哇640MW停工令与巴淡岛海水淡化强制令、马来西亚柔佛C&W 2026H1管线与18个月水冷冻结令）、WEF水资源报告、Bain/渣打东南亚电网报告、Data Center Watch美国受阻项目及UBS/Morgan Stanley资本开支与铜需求的一手溯源核查；并系统对比德州无序扩张与新加坡（GMDC:2024 / SS 564 / SS 715）+孟菲斯（CBO 25%房产税社区锁死+中水厂+表后储能电价隔离）的六大硬性标准，给出AIDC散热水务与供配电微网的六项工程架构演进。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -44,7 +38,14 @@
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Estelle Brachlianoff · 任职 / 隶属 · CEO（rule_verified/verified）
-- → Veolia Water Technologies & Solutions (WTS) · 并购 / 接盘 [2025-05-01..至今]（rule_verified/verified）
+### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
+
+- really？感觉德州的数据中心无序扩张在其他地方重演，而新加坡类似于孟菲斯，居民和政府是确切受益的前提是制定好标准；孟菲斯/新加坡的标准中，有什么硬性要求值得效仿？对应的AIDC solution有什么更改
+
+关联文章：[《2026年11月，东南亚数据中心为何集体踩刹车？》](../../blogs/2026%E5%B9%B411%E6%9C%88%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9F.md)
+
+> 追查结论摘要：来源：Singapore IMDA《Green Data Centre Roadmap》& BCA-IMDA《Green Mark for Data Centres (GMDC: 2024)》/ SS 564 / SS 715 官方技术规范 · Cushman & Wakefield《Asia Pacific Data Centre H1 2026 Update》 · 马来西亚柔佛州数据中心协调委员会 (JPPPDNJ) / 国家能源 (TNB CRESS & UHV) / …
+
+- [《2026年11月，东南亚数据中心为何集体踩刹车？》](../../blogs/2026%E5%B9%B411%E6%9C%88%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9F.md)：本轮已完成东南亚三国（泰国BOI与能源部第9类电价草案、印尼BDx CGK4西爪哇640MW停工令与巴淡岛海水淡化强制令、马来西亚柔佛C&W 2026H1管线与18个月水冷冻结令）、WEF水资源报告、Bain/渣打东南亚电网报告、Data Center Watch美国受阻项目及UBS/Morgan Stanley资本开支与铜需求的一手溯源核查；并系统对比德州无序扩张与新加坡（GMDC:2024 / SS 564 / SS 715）+孟菲斯（CBO 25%房产税社区锁死+中水厂+表后储能电价隔离）的六大硬性标准，给出AIDC散热水务与供配电微网的六项工程架构演进。

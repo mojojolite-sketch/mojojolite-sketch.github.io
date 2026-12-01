@@ -41,35 +41,7 @@
 - 研究分支与高管视角簇（`approved` / `probation` / `lens`）：[NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) 已达 `approved`；[NVIDIA LPR Lab](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NVIDIA%20LPR%20Lab.md)、[NVlabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVlabs.md)、DIR、SRL、ASPIRE 及上述 11 条组织板块核心负责人、离任分拆主体均已通过组织血统进入 [信源库](../../../研究工具与信源/信源库.md) `probation` 观测池，按每日巡检积累实证后晋升。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：华盛顿邮报原文《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》（2026-11-12）抓取触发 Read timed out，未取得该媒体的全文副本；已通过其援引的 The Midas Project 调查全文、IANS 电讯及 NVIDIA SEC Form 8-K 完成一手交叉核验 [线索](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
-- `unavailable`：Shaun Maguire（@shaunmmaguire）、Bill Ackman（@BillAckman）与 Elon Musk（@elonmusk）于 2026-11-08 至 2026-11-23 在 X 平台发布的原生帖子因 X 平台强登录/反爬门控未能直接抓取原始推文 HTML，原话依据 IANS/SocialNews.XYZ 2026-11-08 电讯与主流媒体引述核实 [线索](https://x.com/shaunmmaguire)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
-- `not_disclosed`：The Midas Project 披露的 400+ 伪装账号（sockpuppets）及以色列公关机构 Koios / IntellACT 的实际出资委托方尚未公开披露，NVIDIA 公开声明否认与其存在任何合作或委托关系，亦无公开执法或审计文件认定出资归属 [线索](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
-
-- [《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)：华盛顿邮报 2026-11-12 报道《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》多次抓取触发 Read timed out；本轮穿透补齐其核心援引的 The Midas Project 调查全文（400+ 伪装账号与 Koios/IntellACT 关联）、IANS/SocialNews.XYZ 2026-11-08 电讯（完整保留 Shaun Maguire、Bill Ackman、Elon Musk 的 X 原贴原话与黄仁勋致员工信）及 NVIDIA 2026-11-12 与 2026-11-23 两份 SEC Form 8-K 法定披露，核清 Cyabra 并非本案信源且补齐 Jensen Huang 与 Bill Ackman 主体档案。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
-
-### [Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)
-
-2026-11-12 · 来源：The Washington Post · The Midas Project · NVIDIA SEC 8-K · 状态：有来源缺口
-
-[单篇导读（blogs/）](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md) · [微信原件](../../../../raw/16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db) · 固定版本 `digest-material-16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db@1`
-
-> Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang 一手发布主体：Shaun Maguire 原始链接：https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/ 发布日期：2026-11-12 归属赛道：AI产业与商业 【信源巡检核心摘要】 Washington Post report covering mid-November 2026 X activity including Shaun Maguire's post defending Nvidia CEO Jensen Huang amid executive leadership turmoil, amplified by Elon Musk. 【分诊与中枢定位】 【AI产业与商业】Shaun Maguire：涉及 Jensen Huang, Elon Musk；含指标 2026 X
-
-关联一手材料：
-
-- NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): NVIDIA Announces CEO Transition（NVIDIA）· [原站](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) · [本地原件](../../../../raw/8a308adf802351b887600a84e4f4b2829bd7f8d2f3d6553f5bdd941aad2cec05) · 版本 `digest-material-8a308adf802351b887600a84e4f4b2829bd7f8d2f3d6553f5bdd941aad2cec05@1`
-  > EX-99.1 2 nvidiaannouncesceotransiti.htm EX-99.1 Document NVIDIA Announces CEO Transition • Jensen Huang Resigns • Colette Kress, Executive Vice President and Chief Financial Officer, Appointed Interim CEO • Harvey C. — 原文提取
-- NVIDIA Form 8-K & Exhibit 99.1 (2026-11-23): NVIDIA Board Reinstates Jensen Huang（NVIDIA）· [原站](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm) · [本地原件](../../../../raw/9fae0152cf00b583d1ab7da2bc5e63f70cf45f9774ac4fdec6f6398513a3e9cb) · 版本 `digest-material-9fae0152cf00b583d1ab7da2bc5e63f70cf45f9774ac4fdec6f6398513a3e9cb@1`
-  > EX-99.1 2 nov23pressrelease.htm EX-99.1 Document NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director SANTA CLARA, Calif.—November 23, 2026— NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer, and as a member of the Board. — 原文提取
-
-
-## 3. 关联实体网络（Verified Entity Ontology）
+## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← Cerebras Systems Inc. · 竞争 / 对标（rule_verified/verified）
 - ← [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research（decision1_verified/verified）
@@ -101,3 +73,32 @@
 - → UIUC · 合作 / 联合研发 · Vesta（rule_verified/verified）
 - → [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)
+
+2026-11-12 · 来源：The Washington Post · The Midas Project · NVIDIA SEC 8-K · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md) · [微信原件](../../../../raw/16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db) · 固定版本 `digest-material-16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db@1`
+
+> Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang 一手发布主体：Shaun Maguire 原始链接：https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/ 发布日期：2026-11-12 归属赛道：AI产业与商业 【信源巡检核心摘要】 Washington Post report covering mid-November 2026 X activity including Shaun Maguire's post defending Nvidia CEO Jensen Huang amid executive leadership turmoil, amplified by Elon Musk. 【分诊与中枢定位】 【AI产业与商业】Shaun Maguire：涉及 Jensen Huang, Elon Musk；含指标 2026 X
+
+关联一手材料：
+
+- NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): NVIDIA Announces CEO Transition（NVIDIA）· [原站](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) · [本地原件](../../../../raw/8a308adf802351b887600a84e4f4b2829bd7f8d2f3d6553f5bdd941aad2cec05) · 版本 `digest-material-8a308adf802351b887600a84e4f4b2829bd7f8d2f3d6553f5bdd941aad2cec05@1`
+  > EX-99.1 2 nvidiaannouncesceotransiti.htm EX-99.1 Document NVIDIA Announces CEO Transition • Jensen Huang Resigns • Colette Kress, Executive Vice President and Chief Financial Officer, Appointed Interim CEO • Harvey C. — 原文提取
+- NVIDIA Form 8-K & Exhibit 99.1 (2026-11-23): NVIDIA Board Reinstates Jensen Huang（NVIDIA）· [原站](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm) · [本地原件](../../../../raw/9fae0152cf00b583d1ab7da2bc5e63f70cf45f9774ac4fdec6f6398513a3e9cb) · 版本 `digest-material-9fae0152cf00b583d1ab7da2bc5e63f70cf45f9774ac4fdec6f6398513a3e9cb@1`
+  > EX-99.1 2 nov23pressrelease.htm EX-99.1 Document NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director SANTA CLARA, Calif.—November 23, 2026— NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer, and as a member of the Board. — 原文提取
+
+
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：华盛顿邮报原文《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》（2026-11-12）抓取触发 Read timed out，未取得该媒体的全文副本；已通过其援引的 The Midas Project 调查全文、IANS 电讯及 NVIDIA SEC Form 8-K 完成一手交叉核验 [线索](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
+- `unavailable`：Shaun Maguire（@shaunmmaguire）、Bill Ackman（@BillAckman）与 Elon Musk（@elonmusk）于 2026-11-08 至 2026-11-23 在 X 平台发布的原生帖子因 X 平台强登录/反爬门控未能直接抓取原始推文 HTML，原话依据 IANS/SocialNews.XYZ 2026-11-08 电讯与主流媒体引述核实 [线索](https://x.com/shaunmmaguire)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
+- `not_disclosed`：The Midas Project 披露的 400+ 伪装账号（sockpuppets）及以色列公关机构 Koios / IntellACT 的实际出资委托方尚未公开披露，NVIDIA 公开声明否认与其存在任何合作或委托关系，亦无公开执法或审计文件认定出资归属 [线索](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html)（关联：[《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)）
+
+- [《Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang》](../../blogs/Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md)：华盛顿邮报 2026-11-12 报道《Key voices rushed to defend Jensen Huang online. But many commenters were fake.》多次抓取触发 Read timed out；本轮穿透补齐其核心援引的 The Midas Project 调查全文（400+ 伪装账号与 Koios/IntellACT 关联）、IANS/SocialNews.XYZ 2026-11-08 电讯（完整保留 Shaun Maguire、Bill Ackman、Elon Musk 的 X 原贴原话与黄仁勋致员工信）及 NVIDIA 2026-11-12 与 2026-11-23 两份 SEC Form 8-K 法定披露，核清 Cyabra 并非本案信源且补齐 Jensen Huang 与 Bill Ackman 主体档案。

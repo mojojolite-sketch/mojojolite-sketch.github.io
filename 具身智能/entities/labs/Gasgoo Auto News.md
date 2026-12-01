@@ -7,16 +7,7 @@
 - 关联账号与官方入口：
   - Official Website（Gasgoo Auto News）：[机构／作者主页](https://autonews.gasgoo.com/) · 登记对象 `digest-publisher-66a467f817ca2b7fdd973ed5` — 刊载 PHYMI 种子轮融资与技术栈披露
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：尚未取得费莫一科技（PHYMI）独立官方新闻稿原链、投资协议或经审计财务文件；高工人形机器人稿件含创始人刘念邱直接专访原话，界面新闻与 Gasgoo 仅核实融资阵营，近亿美元精确金额与 Sagi 硬件 BOM 成本未获官方单独披露。（关联：[《拿了近亿美元融资，他造了台能打工的“半人马”》](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)）
-- `not_disclosed`：Sagi（萨其玛）在真实社区与园区中的端到端任务成功率、PHYMI LINK 人工接管频次及折算人工坐席成本、360° 头环已采小时数、单机定价及付费客户合同均未公开。（关联：[《拿了近亿美元融资，他造了台能打工的“半人马”》](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)）
-
-- [《拿了近亿美元融资，他造了台能打工的“半人马”》](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)：基于高工人形机器人（Levi.）对费莫一科技 CEO 刘念邱的独家专访 PDF，交叉核对界面新闻、Gasgoo（2026-09-09 近亿美元种子轮投资阵营）与搜狐科技（2026-10-28 Sagi 发布详情），梳理半人马构型取舍、PHYMI BRAIN 1.0 三空间架构与社区跑腿经济账漏洞。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [拿了近亿美元融资，他造了台能打工的“半人马”](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)
 
@@ -32,3 +23,13 @@
 
 - Seeds | PHYMI Closes Nearly \$100 Million Seed Round（Gasgoo (citing PHYMI)）· [原站](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) · [本地原件](../../../../raw/2bb1184b2bbe77be21c3f7565946d1d55130437446549e41d4b1387ec3c060ea) · 版本 `digest-material-2bb1184b2bbe77be21c3f7565946d1d55130437446549e41d4b1387ec3c060ea@1`
   > PHYMI announced on September 9 that it has closed a seed round totaling nearly \$100 million. The round was led by IDG Capital, with participation from Yunqi Capital, Didi, Fosun RZ, Joy Capital, and Hesai Technology. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：尚未取得费莫一科技（PHYMI）独立官方新闻稿原链、投资协议或经审计财务文件；高工人形机器人稿件含创始人刘念邱直接专访原话，界面新闻与 Gasgoo 仅核实融资阵营，近亿美元精确金额与 Sagi 硬件 BOM 成本未获官方单独披露。（关联：[《拿了近亿美元融资，他造了台能打工的“半人马”》](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)）
+- `not_disclosed`：Sagi（萨其玛）在真实社区与园区中的端到端任务成功率、PHYMI LINK 人工接管频次及折算人工坐席成本、360° 头环已采小时数、单机定价及付费客户合同均未公开。（关联：[《拿了近亿美元融资，他造了台能打工的“半人马”》](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)）
+
+- [《拿了近亿美元融资，他造了台能打工的“半人马”》](../../blogs/%E6%8B%BF%E4%BA%86%E8%BF%91%E4%BA%BF%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BB%96%E9%80%A0%E4%BA%86%E5%8F%B0%E8%83%BD%E6%89%93%E5%B7%A5%E7%9A%84%E2%80%9C%E5%8D%8A%E4%BA%BA%E9%A9%AC%E2%80%9D.md)：基于高工人形机器人（Levi.）对费莫一科技 CEO 刘念邱的独家专访 PDF，交叉核对界面新闻、Gasgoo（2026-09-09 近亿美元种子轮投资阵营）与搜狐科技（2026-10-28 Sagi 发布详情），梳理半人马构型取舍、PHYMI BRAIN 1.0 三空间架构与社区跑腿经济账漏洞。

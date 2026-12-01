@@ -13,21 +13,11 @@
 - 核心研究与代表成果：研究聚焦生成式建模（Flow Matching 与扩散模型）、多模态生成及大模型后训练强化学习。作为第一作者提出用无穷小生成元统一连续流与离散扩散的框架论文 *Generator Matching*（[arXiv:2410.20587](https://arxiv.org/abs/2410.20587)），并与 Ezra Erives 共同编写及讲授 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（[arXiv:2506.02070](https://arxiv.org/abs/2506.02070)，2025-06-02），另合著 *Continuously Tempered Diffusion Samplers* 等分子采样方法研究。其本科毕业院校及全职产业界任职记录公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Discrete Diffusion Models》
+- → [MIT CSAIL](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/MIT%20CSAIL.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [Ezra Erives](../people/Ezra%20Erives.md) · 合作 / 联合研发 · co-author [2025-06-02..至今]（rule_verified/verified）
 
-- 这个我看不懂，蛮适合用我们的认知演进框架去解释一遍的
-
-关联文章：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)
-
-> 追查结论摘要：这篇中文文章之所以读起来晦涩，是因为微信转发过程把所有行内 LaTeX 公式全吞掉了，只留下干瘪的“方程 (85)–(87)”“定理 33”“例 34”等骨架。本文真正来源是 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》。下面用本工作台的「概念历程…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：arXiv PDF 全文未本地下载归档：arXiv:2506.02070（84 页 MIT 6.S184 讲义）、arXiv:2410.20587 与 arXiv:2406.07524 仅留存基于 search\_web 检索核实的元数据、章节摘要与核心定理公式，待联网后补抓完整 PDF 原件（含公式符号与附录 C 证明细节）。 [线索](https://arxiv.org/abs/2506.02070)（关联：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)）
-
-- [《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)：本文（微信公众号 human five 于 2026-11-16 09:53 转载）系 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，Peter Holderrieth & Ezra Erives，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》的逐节中文译文，因微信 HTML 转换丢失行内 LaTeX 公式；已穿透核验 MIT CSAIL 讲义主源及 Generator Matching（arXiv:2410.20587）、MDLM（arXiv:2406.07524）等一手文献，并通过概念历程五步框架重构原理拆解。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -49,7 +39,18 @@
   > Authors: Peter Holderrieth, Marton Havasi, Jason Yim, et al. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [MIT CSAIL](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/MIT%20CSAIL.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
-- ← [Ezra Erives](../people/Ezra%20Erives.md) · 合作 / 联合研发 · co-author [2025-06-02..至今]（rule_verified/verified）
+### 💬 追问与核查：《Discrete Diffusion Models》
+
+- 这个我看不懂，蛮适合用我们的认知演进框架去解释一遍的
+
+关联文章：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)
+
+> 追查结论摘要：这篇中文文章之所以读起来晦涩，是因为微信转发过程把所有行内 LaTeX 公式全吞掉了，只留下干瘪的“方程 (85)–(87)”“定理 33”“例 34”等骨架。本文真正来源是 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》。下面用本工作台的「概念历程…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：arXiv PDF 全文未本地下载归档：arXiv:2506.02070（84 页 MIT 6.S184 讲义）、arXiv:2410.20587 与 arXiv:2406.07524 仅留存基于 search\_web 检索核实的元数据、章节摘要与核心定理公式，待联网后补抓完整 PDF 原件（含公式符号与附录 C 证明细节）。 [线索](https://arxiv.org/abs/2506.02070)（关联：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)）
+
+- [《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)：本文（微信公众号 human five 于 2026-11-16 09:53 转载）系 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，Peter Holderrieth & Ezra Erives，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》的逐节中文译文，因微信 HTML 转换丢失行内 LaTeX 公式；已穿透核验 MIT CSAIL 讲义主源及 Generator Matching（arXiv:2410.20587）、MDLM（arXiv:2406.07524）等一手文献，并通过概念历程五步框架重构原理拆解。

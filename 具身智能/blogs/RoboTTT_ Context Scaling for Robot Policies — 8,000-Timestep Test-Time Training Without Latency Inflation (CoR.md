@@ -25,15 +25,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 深度拆解与复核
 
-### 导读与核心拆解
-
-![原论文 p.1 · Figure 1: RoboTTT, a long-context visuomotor policy that integrates Test-Time Trainin…](assets/auto_pdf_2ddf7493_fig1.png)
-
-- ==核心结论==：NVIDIA GEAR Lab（Yunfan Jiang、Yevgen Chebotar、Ruijie Zheng、Scott Reed、Li Fei-Fei、Yuke Zhu、Linxi "Jim" Fan 等）入选 CoRL 2026（Austin）Best Paper Finalist 的 RoboTTT（arXiv:2607.15275），解决了现有 VLA 具身大模型“上下文短视（仅看单步或数帧）与 KV-Cache 延迟随历史线性爆炸”的结构性死穴；==通过向流匹配骨干 GR00T-N1.7 的全部 16 层 DiT 中植入测试时训练（Test-Time Training, TTT）两层 MLP 快权重（Fast Weights），在固定推理状态大小下将视觉运动上下文一口气扩展 3 个数量级至 8,000 时间步（约 5 分钟 @ 30 Hz）且维持 RTX 5090 端侧 30 Hz 恒定低延迟，在首次验证“预训练上下文长度越长、真机闭环成功率越高（1K 的 43.9% 跃升至 8K 的 71.5%，提升 62%–63%）”的同时，解锁了跨片段人类视频一次性模仿与单幕内自主纠错恢复==。
+- ==RoboTTT 是什么（核心定义）==：RoboTTT（arXiv:2607.15275）是面向视觉-语言-动作（VLA）具身策略的测试时训练长上下文架构，针对传统 VLA 仅依赖单步或数帧短历史、以及引入长历史后 KV-Cache 延迟随序列线性膨胀的瓶颈，在流匹配骨干模型 GR00T-N1.7 的全部 16 层 DiT 中植入测试时训练（Test-Time Training, TTT）两层 MLP 快权重（Fast Weights），以固定推理状态大小将视觉运动上下文扩展 3 个数量级至 8,000 时间步（约 5 分钟 @ 30 Hz）且保持推理耗时恒定。
+- 背景与归属：由 NVIDIA GEAR Lab（Yunfan Jiang、Yevgen Chebotar、Ruijie Zheng、Scott Reed、Linxi "Jim" Fan 等）联合 Stanford（Li Fei-Fei）与 UT Austin（Yuke Zhu）发布，入选 CoRL 2026（Austin）Best Paper Finalist；论文基于 16 张 NVIDIA GB200 训练栈与 RTX 5090 端侧推理栈完成验证，服务于 NVIDIA 端云一体具身全栈生态。
+- Empirical 核心结果与实证边界：真机闭环测试显示预训练上下文长度与成功率呈正相关（1K 的 43.9% 跃升至 8K 的 71.5%，相对提升 62%–63%），RTX 5090 端侧维持 30 Hz 实时闭环，并解锁跨片段人类视频一次性模仿与单幕内自主纠错恢复；三项 YAM 双臂长程装配主评测综合完成分达 79%，在 5 分钟十阶段 Gear Bot 任务上成为唯一获得 2/10 完全成功的模型（其余基线 0/10），但桌面双臂预训练即耗用 16 张 GB200 且超长程绝对成功率仍低。
 
 ### 一、架构机制与真机量化基准全览（Table 1 / 2 / 3 一手实证）
 
-![原论文 p.4 · Figure 2: RoboTTT model architecture, training, and inference. TTT layers are added a…](assets/auto_pdf_2ddf7493_fig2.png)
+![原论文 p.1 · Figure 1: RoboTTT, a long-context visuomotor policy that integrates Test-Time Trainin…](assets/auto_pdf_2ddf7493_fig1.png)
 
 | 评估任务 / 指标 | RoboTTT（8K TTT 快权重） | GDN（线性递归 Gated DeltaNet） | GR00T-N1.7 Hist.（短历史帧） | GR00T-N1.7（单步上下文） |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,6 +45,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 工程实现与算力门槛方面，实验搭建在 YAM 双臂系统与 4 路 RealSense D405 RGB 相机上，在 16 张 NVIDIA GB200 GPU 上使用交错块并行与截断 BPTT（truncated BPTT）从 128 步逐步扩展至 8K 步预训练 30,000 步，随后于单任务 1K 上下文后训练 20,000 步，端侧直接运行于单卡 RTX 5090 维持 30 Hz 实时闭环控制。
 
 ### 二、为什么 TTT 快权重击败线性 RNN（GDN）且改写 DAgger 范式？
+
+![原论文 p.4 · Figure 2: RoboTTT model architecture, training, and inference. TTT layers are added a…](assets/auto_pdf_2ddf7493_fig2.png)
 
 1. 非线性梯度压缩 vs 线性关联记忆：RoboTTT 与 Gated DeltaNet（GDN）都维持固定大小隐状态且不随上下文变长而导致延迟膨胀（Latency Inflation），但图 8 上下文长度消融（128 到 8K）显示，RoboTTT 随长度稳步攀升并在 8K 达到 71.5%（比 1K 的 43.9% 高出 63%，未见饱和），而 GDN 在长程稠密重复机器人视频流中并无正收益。作者归因于测试时梯度下降更新的两层 MLP 快权重由外循环 meta-learning 共同塑形初始化权重，能够按当前任务结构非线性检索并覆写状态（如 Circuit 一次性人类视频模仿拿取正确零件）。
 2. DAgger Distillation 的范式翻转（图 10）：使用相同 100 条 DAgger 纠错轨迹池微调时，传统仅在人类纠错段上计算损失的 DAgger 平均仅提升 9%（序列模型提升 13%）；而 RoboTTT 引入的 DAgger Distillation 保留机器人犯错全过程作为历史上下文输入、仅对纠错动作计算损失，从而把“失误→重对准”轨迹直接蒸馏进快权重适应律，平均暴增 33%（RoboTTT 单项提升 36%）。
@@ -63,11 +63,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 1. ① “无延迟膨胀的长历史快权重”正与“多尺度显式外置记忆”争夺未来 5–15 分钟长程具身架构的主导权
 - ==观点==：RoboTTT 用测试时训练快权重将上下文推至 8K 步（5 分钟），与工作台同期追踪的 Physical Intelligence π0.7 多尺度具身记忆（MEM）构成两条对称路径——前者通过在线梯度把历史压缩进局部权重且恒定 30 Hz 延迟，更有利于单卡端侧低延迟部署与上下文人类视频一次性模仿。
-- ==推翻条件==：当任务跨度延长至 30 分钟以上、涉及跨房间多物理状态跳转或频繁多任务切换时，固定尺寸的 2 层 MLP 快权重遭遇灾难性覆盖遗忘，准确率在真机长航程基准上系统性落后于基于关键帧检索+外部状态摘要的显式记忆架构（如 MEM）。
+- ==推翻条件==：若截至 2027 年 Q4，第三方公开真机基准在 30 分钟以上、含 >=5 次跨房间物理状态跳转的长程任务上测得 2 层 MLP 快权重（RoboTTT 类架构）完整成功率较基于关键帧检索+外部状态摘要的显式记忆架构（如 MEM）低 >=15 个百分点，且在无额外外部缓存时出现不可逆任务遗忘，则「快权重路径可主导长程具身记忆」的判断被推翻。
 
 2. ② 失败上下文蒸馏（DAgger Distillation）显著提高了真实部署中“犯错轨迹”的训练价值
 - ==观点==：把机器人自身试错片段保留在 TTT 上下文窗内而非直接丢弃，使得策略能在测试期发现螺丝打偏后自动抬臂二次对齐，这意味今后真机采数与后训练中“不完美自主尝试 + 局部人类托底纠偏”的组合效率可能反超纯完美遥操作收集。
-- ==推翻条件==：若该机制在多臂跨场景多任务联合微调时引发模型“故意先微幅偏离再纠偏”的冗余试探习惯（动作颤振、节拍变慢），导致实际工业节拍（throughput）大幅落后于直接一步到位的短窗口精准力控基线。
+- ==推翻条件==：若截至 2027 年 6 月，在多臂跨场景多任务联合微调的工业基准（>=100 次连续试次）中，保留失败轨迹上下文的 DAgger Distillation 策略因冗余微调试探导致单件平均节拍耗时较短窗口直接力控基线增加 >20% 且一次通过率落后 >5 个百分点，则「失败轨迹上下文蒸馏在真实产线部署中整体优于纯高质量示范」的判断被推翻。
 
 ---
 

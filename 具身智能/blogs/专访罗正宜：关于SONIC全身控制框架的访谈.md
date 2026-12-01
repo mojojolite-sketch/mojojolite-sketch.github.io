@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 深度拆解与复核
 
-- ==核心结论==：工作台已在 [Zhengyi Luo (罗正宜) — 2025–2026 研究人物档案](Zhengyi%20Luo%20%28%E7%BD%97%E6%AD%A3%E5%AE%9C%29%20%E2%80%94%202025%E2%80%932026%20Humanoid%20%26%20Embodied%20AI%20Research%20Profile.md) 收录了 [罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) 的多论文完整谱系；本篇 2026 年 4 月 16 日一手专访（围绕 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) 发表在 Science Robotics 的 SONIC：arXiv:2511.07820）的核心增量在于揭开了三个论文正文未明言的工程决策：700 小时核心动捕底座直接复用了英伟达早期数字人与游戏资产（后开源部分子集 288 小时 BONES-SEED）；SONIC 放弃在线神经网络 Retargeting、改为“离线高精度数据重定向 + 潜空间端到端 RL 映射”，根因是线上跨系统延迟冲突与滑窗抖动无法消除；以及通用基础模型（SONIC）与特化极限跑酷（Perceptive Humanoid Parkour）在多模态接入接口上正面临根本性的架构互斥。
+- ==SONIC 全身控制框架是什么（核心定义）==：[NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) 发表在 Science Robotics 的 SONIC（`arXiv:2511.07820`）是一套面向人形机器人的通用全身控制基础模型。本次对 [罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) 的专访披露了三项论文正文未展开的工程决策：团队淘汰在线神经网络 Retargeting（因跨系统延迟冲突与滑窗高频抖动难以消除），改为“700 小时动捕库离线高精度重定向 + 三路编码器经 FSQ 离散量化器映射到统一控制解码器”的潜空间端到端强化学习架构。
+- 背景与归属：本篇为 2026-04-16 对 [罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md)（工作台已建档 [Zhengyi Luo (罗正宜) — 2025–2026 研究人物档案](Zhengyi%20Luo%20%28%E7%BD%97%E6%AD%A3%E5%AE%9C%29%20%E2%80%94%202025%E2%80%932026%20Humanoid%20%26%20Embodied%20AI%20Research%20Profile.md)）的一手深度专访，时间点卡在 4 月推理/部署代码包开源前后。立场上，受访人为论文第一作者及 NVIDIA GEAR Lab 核心成员，开源边界切分（释放部署推理与 PICO VR 栈，保留核心训练脚本与内部全量 700 小时资产）带有清晰的商业与科研护城河考量。
+- 核心实证与边界：专访与论文对账确认：700 小时核心动捕底座直接复用了英伟达早期数字人与游戏资产（后通过合作方 Bones Studio 开源 288 小时 BONES-SEED 子集，经离线重定向与清洗至 Unitree G1 留存 611 小时）；基于 42M 参数量及最高 128 GPU × 7 天（约 21k GPU 小时）训练，FSQ 潜空间将跨编码器 L2 误差由 4.23 压降至 0.57，VLA+Controller 解耦使 5 任务平均成功率从直接预测 SMPL 的 27% 跃升至 68%（整合多视角达 75%）。工程边界在于：通用基础模型（SONIC）与特化极限跑酷（Perceptive Humanoid Parkour）在多模态接入接口上面临根本性架构互斥，且强行跨本体训练单一策略会因网络容量稀释导致性能劣于单本体专训模型。
 
 #### 一、业务切口与核心机制
 

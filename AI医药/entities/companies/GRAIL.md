@@ -19,22 +19,13 @@
   2. 监管与支付时间表：模块化 FDA PMA 已于 2026 年 1 月 29 日完成最终模块递交，2026 年 9 月 23 日获专家委员会 7:2 支持获益大于风险，预计 Early 2027Q1 迎来 FDA 最终决定；美国 MCED Act（H.R. 842 / S. 339） 已于 2026-02-03 签署成法，但法定 Medicare 报销通道要到 2029 年方才启动。渠道端已整合 Quest Diagnostics（Quanum / 900+ EHR / ~7,400 采血点）、athenaOne 及 2026Q3 末上线的 Epic Aura 原生集成。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+- ← [Guardant Health](../companies/Guardant%20Health.md) · 液体活检 cfDNA 甲基化早筛路线竞合 (单癌种 Shield vs 泛癌种 Galleri)（human_certified/verified）
+- → NHS · 合作 / 联合研发 · NHS-Galleri 临床试验（rule_verified/verified）
+- ← FDA · 监管 / 诉讼 · Galleri FDA PMA（rule_verified/verified）
+- ← Quest Diagnostics · 合作 / 联合研发 · Quanum 与 ~7,400 采血点渠道（rule_verified/verified）
 
-- 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
-
-关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
-
-> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
-
-- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
-- [《GRAIL Q3 2026 Form 10-Q & NHS-Galleri Readout: Galleri Volume +24% YoY (\>56,000 Tests, \$37.3M Revenue), \$788.7M Cash & Early 2027Q1 FDA PMA Target》](../../blogs/GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md)：一手核查锚定 GRAIL, Inc.（NASDAQ: GRAL, SEC CIK 0001699031）2026Q3 Form 10-Q 与官方业绩公告（2026-11-04）及 NHS-Galleri/ASCO 2026 临床读数：单季总营收 \$37.535M（+3.7% YoY），Galleri 筛查收入 \$37.269M（+13.6% YoY，检测量 \>56,000 例 +24% YoY），9M 累计筛查 \$119.743M / \>174,000 例（合并总营收 \$123.007M）；9 月促销使 ASP 同比回落约 9% 至 ~\$660–\$666/例，GAAP 净亏损 \$103.6M（含 \$33.5M 无形资产摊销），Adjusted EBITDA 亏损 \$(92.6)M，期末现金及有价证券 \$788.7M（零长债，跑道延至 2028/2029 年）；NHS-Galleri 未达全体癌种合并 III–IV 期降发生率主要终点，但预设 12 高致死癌种末轮 IV 期降 26% 且总检出率升 4 倍，FDA PMA 已于 2026 年 1 月递交、9 月专家组 7:2 支持，预期 2027Q1 初迎来最终裁决。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -69,9 +60,19 @@
   > GRAIL Q3 2026 Form 10-Q & NHS-Galleri Readout: Galleri Volume +24% YoY (\>56,000 Tests, \$37.3M Revenue), \$788.7M Cash & Early 2027Q1 FDA PMA Target 一手发布主体：GRAIL, Inc. (SEC 10-Q & — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Guardant Health](../companies/Guardant%20Health.md) · 液体活检 cfDNA 甲基化早筛路线竞合 (单癌种 Shield vs 泛癌种 Galleri)（human_certified/verified）
-- → NHS · 合作 / 联合研发 · NHS-Galleri 临床试验（rule_verified/verified）
-- ← FDA · 监管 / 诉讼 · Galleri FDA PMA（rule_verified/verified）
-- ← Quest Diagnostics · 合作 / 联合研发 · Quanum 与 ~7,400 采血点渠道（rule_verified/verified）
+### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+
+- 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
+
+关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+
+> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
+
+- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
+- [《GRAIL Q3 2026 Form 10-Q & NHS-Galleri Readout: Galleri Volume +24% YoY (\>56,000 Tests, \$37.3M Revenue), \$788.7M Cash & Early 2027Q1 FDA PMA Target》](../../blogs/GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md)：一手核查锚定 GRAIL, Inc.（NASDAQ: GRAL, SEC CIK 0001699031）2026Q3 Form 10-Q 与官方业绩公告（2026-11-04）及 NHS-Galleri/ASCO 2026 临床读数：单季总营收 \$37.535M（+3.7% YoY），Galleri 筛查收入 \$37.269M（+13.6% YoY，检测量 \>56,000 例 +24% YoY），9M 累计筛查 \$119.743M / \>174,000 例（合并总营收 \$123.007M）；9 月促销使 ASP 同比回落约 9% 至 ~\$660–\$666/例，GAAP 净亏损 \$103.6M（含 \$33.5M 无形资产摊销），Adjusted EBITDA 亏损 \$(92.6)M，期末现金及有价证券 \$788.7M（零长债，跑道延至 2028/2029 年）；NHS-Galleri 未达全体癌种合并 III–IV 期降发生率主要终点，但预设 12 高致死癌种末轮 IV 期降 26% 且总检出率升 4 倍，FDA PMA 已于 2026 年 1 月递交、9 月专家组 7:2 支持，预期 2027Q1 初迎来最终裁决。

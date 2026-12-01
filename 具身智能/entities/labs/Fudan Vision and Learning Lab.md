@@ -7,17 +7,11 @@
 - 关联账号与官方入口：
   - 机构官网（Fudan Vision and Learning Lab）：[机构／作者主页](https://fudan-vl.github.io/) · 登记对象 `digest-publisher-0e57bd6acb128d563fd76b3b` — • 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 • 联合地平线提出 Ego4WAM，建立第一视角人类操作数据三层金字塔与多维度闭环评测体系。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
+- ← [Zhihao Sun](../people/Zhihao%20Sun.md) · 任职 / 隶属 · Ph.D. candidate（rule_verified/verified）
+- ← [Zuxuan Wu](../people/Zuxuan%20Wu.md) · 实验室负责人 (Ego4WAM)（human_certified/verified）
 
-- 是不是意味着在minimal的真机数据下，砸海量人咧数据，甚至砸海量人类仿真数据，泛化能力依旧可以有足够的提高
-
-关联文章：[《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)
-
-> 追查结论摘要：来源：arXiv:2609.40341 · Fudan University & Horizon Robotics (Ego4WAM) · Ego4WAM Project Page · HuggingFace: HorizonRobotics/Ego4WAM
-
-- [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -46,7 +40,14 @@
   > PRIMARY SOURCE ARCHIVAL DOSSIER Paper Title: Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning? — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Zhihao Sun](../people/Zhihao%20Sun.md) · 任职 / 隶属 · Ph.D. candidate（rule_verified/verified）
-- ← [Zuxuan Wu](../people/Zuxuan%20Wu.md) · 实验室负责人 (Ego4WAM)（human_certified/verified）
+### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
+
+- 是不是意味着在minimal的真机数据下，砸海量人咧数据，甚至砸海量人类仿真数据，泛化能力依旧可以有足够的提高
+
+关联文章：[《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)
+
+> 追查结论摘要：Ego4WAM是什么（核心定义）：Ego4WAM 是基于统一世界—动作模型（WAM，依托 OpenWAM / Wan-DiT 潜空间流匹配双分支架构）的系统性数据缩放实证研究，将第一视角人类操作数据拆解为任务对齐演示（~4 小时）、多任务视频—动作数据（~12,000 小时）与纯视频数据（~120,000 小时）三层金字塔，旨在回答超越单纯堆叠时长之外、真正决定真机操作泛化效率的数据维度。
+
+- [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。

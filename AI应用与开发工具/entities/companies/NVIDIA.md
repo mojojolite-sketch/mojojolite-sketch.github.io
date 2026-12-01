@@ -42,30 +42,39 @@
 - 研究分支与高管视角簇（`approved` / `probation` / `lens`）：[NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) 已达 `approved`；[NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md)、[NVlabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVlabs.md)、DIR、SRL、ASPIRE 及上述 11 条组织板块核心负责人、离任分拆主体均已通过组织血统进入 [信源库](../../../研究工具与信源/信源库.md) `probation` 观测池，按每日巡检积累实证后晋升。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》
+- ← Cerebras Systems Inc. · 竞争 / 对标（rule_verified/verified）
+- ← [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research（decision1_verified/verified）
+- ← [NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md) · 任职 / 隶属 · Research（rule_verified/verified）
+- ← Johan Bjorck · 任职 / 隶属 · 核心研究员（rule_verified/verified）
+- → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
+- ← [光轮智能（Lightwheel）](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- → [星动纪元](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83.md) · 合作 / 联合研发 · Dexterous hand / humanoid demo hardware（decision1_verified/verified）
+- ← Zhiqi Li · 任职 / 隶属（rule_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 创立 · Co-founder [1993-04-05..至今]（rule_verified/verified）
+- ← Harvey C. Jones · 任职 / 隶属 · Chair of the Board (since 2026-11-11); Director since 1993 [1993-01-01..至今]（rule_verified/verified）
+- ← [NVIDIA Seattle Robotics Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · 任职 / 隶属 · Research Lab（rule_verified/verified）
+- ← [Neil Ashton](../people/Neil%20Ashton.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 供应 / 服务（rule_verified/verified）
+- → Disney Research · 合作 / 联合研发 · Newton联合发起（decision1_verified/verified）
+- ← [Yuke Zhu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yuke%20Zhu.md) · 任职 / 隶属 · 共同导师（rule_verified/verified）
+- ← [Arista Networks](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Arista%20Networks.md) · 竞争 / 对标 · NVLink / Spectrum-X Scale-Up 与后端互联 · AI backend Scale-Up and Scale-Out networking（rule_verified/verified）
+- ← [Nikita Rudin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Nikita%20Rudin.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- ← NVentures · 任职 / 隶属 · Corporate Venture Arm（rule_verified/verified）
+- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+- → [Mercor](../companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 任职 / 隶属 · President, CEO & Board Director [1993-04-05..至今]（rule_verified/verified）
+- ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）
+- ← Colette M. Kress · 任职 / 隶属 · EVP & CFO (Interim CEO 2026-11-11..2026-11-22) [2013-09-01..至今]（rule_verified/verified）
+- ← [Kaushil Kundalia](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kaushil%20Kundalia.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
+- → UCSD · 合作 / 联合研发 · Vesta（rule_verified/verified）
+- → UIUC · 合作 / 联合研发 · Vesta（rule_verified/verified）
+- → [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
+- → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 
-- 真？有什么前提限制呢
-
-关联文章：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)
-
-> 追查结论摘要：口径与利益：本核查穿透至上游一手论文 arXiv:2611.09891v1（作者 Peter Belcak、Pavlo Molchanov 等 5 人均隶属 NVIDIA 旗下 NVIDIA LPR Lab）与 Project Moonshot: LFI 主页，将微信公号报道降格为触发线索。作者所属机构的商业利益与研究动机在于探索「云端大模型做离线编译工厂 + 端侧低功耗 CPU 与 1B 小模型做高频执行」的混合分工，借此缓解高频 Agent 推理的边际成本瓶颈并提前卡位 …
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：arXiv:2611.09891v1 与 Project Moonshot: LFI 主页均未开源 CPU-ARC 运行时框架、Builder 提示词模板、微调后的 Llama 3.2 1B 权重或合成微调数据集，外部暂无法一键复现 Table 2 指标。 [线索](https://arxiv.org/abs/2611.09891)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
-- `not_disclosed`：论文全文未披露实际端到端推理延迟（如复杂科学题在本地 CPU 运行 EmbeddingGemma 300M 与 Llama 3.2 1B 消耗 1.8 万输入 Token 的实测耗时），亦未在低于 1,000 美元、40 瓦端侧硬件上实测能耗与吞吐，Table 2 成本按 2026 年 3 月云端 API 零售价估算。 [线索](https://arxiv.org/html/2611.09891v1)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
-- `pending_verification`：论文鲁棒性测试仅覆盖 8 项数学与科学问答基准中缓存已答对的样本子集，且扰动生成与结果裁判全部由 Claude Opus 4.5 担任，尚未在真实多轮企业 Agent 工具调用生产负载上做跨模型或人工盲测验证。 [线索](https://arxiv.org/html/2611.09891v1)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
-- `not_disclosed`：NVIDIA/auto-ontology 官方 README 展示 BEAVER #1 与 BIRD-Interact #2 榜单徽章，但 README 与 auto-ontology-eval 说明均未直接披露对照 schema\_only\_sql 与 auto\_ontology\_sql 的具体绝对得分差值。 [线索](https://github.com/NVIDIA/auto-ontology-eval)（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
-- `unavailable`：触发文章拆解的 LangGraph 常量（MAX\_RECONSTRUCTION\_ATTEMPTS = 7、软检查 5 次放行）未在本次拉取的 v1.3.0 主 README 与 react/agent.py 首屏复现，且外部榜单实时页与 docs/architecture.md 完整图谱细节未完整抓回，保留演进版本对照缺口。 [线索](https://github.com/NVIDIA/auto-ontology/blob/main/docs/architecture.md)（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
-- `unverified_claim`：实体关系入库跳过 (Auto Ontology --uses\_artifact--\> BEAVER)：谓词 'uses\_artifact' 不允许 to 实体类型 'concept'（仅允许 \['product'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
-- `unverified_claim`：实体关系入库跳过 (Auto Ontology --uses\_artifact--\> BIRD-Interact)：谓词 'uses\_artifact' 不允许 to 实体类型 'concept'（仅允许 \['product'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
-- `unverified_claim`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Snowflake)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
-- `unverified_claim`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Databricks)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
-
-- [《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)：已穿透核查上游一手论文 arXiv:2611.09891v1（HTML 全文）及 NVIDIA LPR Lab Project Moonshot: Local Frontier Intelligence 官方项目页，逐表对照 Table 2、Appendix C 逐角色 Token 账单与 Appendix D 1B 模型微调配方，微信公号稿降格为 trigger\_source；未开源代码、未披露端到端延迟与端侧功耗实测登记为规范缺口。
-- [《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)：已完成一手信源穿透：将触发线索 warmwater.dev（2026-11-13 技术博客拆解）降级为 trigger\_source，穿透定位至上游官方仓库 NVIDIA/auto-ontology（Apache-2.0，v1.3.0）及配套评测库 NVIDIA/auto-ontology-eval（NeMo Gym 对照基准）。实体统一归口至母体 NVIDIA（GitHub 与官网入口），不拆分子项目壳。核查发现上游主干已由早期 LangGraph 状态机演进为 ReAct 工具循环（retrieve / run\_sql / submit / predict），并与本工作台 Entity–Edge–Entity 本体设计完成可迁移边界对照；BEAVER/BIRD-Interact 具体得分差值及历史分支常量保留来源缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -102,35 +111,27 @@
   > the ones it broke, so you can see where the difference comes from. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Cerebras Systems Inc. · 竞争 / 对标（rule_verified/verified）
-- ← [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research（decision1_verified/verified）
-- ← [NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md) · 任职 / 隶属 · Research（rule_verified/verified）
-- ← Johan Bjorck · 任职 / 隶属 · 核心研究员（rule_verified/verified）
-- → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
-- ← [光轮智能（Lightwheel）](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
-- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
-- → [星动纪元](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83.md) · 合作 / 联合研发 · Dexterous hand / humanoid demo hardware（decision1_verified/verified）
-- ← Zhiqi Li · 任职 / 隶属（rule_verified/verified）
-- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
-- ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 创立 · Co-founder [1993-04-05..至今]（rule_verified/verified）
-- ← Harvey C. Jones · 任职 / 隶属 · Chair of the Board (since 2026-11-11); Director since 1993 [1993-01-01..至今]（rule_verified/verified）
-- ← [NVIDIA Seattle Robotics Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · 任职 / 隶属 · Research Lab（rule_verified/verified）
-- ← [Neil Ashton](../people/Neil%20Ashton.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 供应 / 服务（rule_verified/verified）
-- → Disney Research · 合作 / 联合研发 · Newton联合发起（decision1_verified/verified）
-- ← [Yuke Zhu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yuke%20Zhu.md) · 任职 / 隶属 · 共同导师（rule_verified/verified）
-- ← [Arista Networks](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Arista%20Networks.md) · 竞争 / 对标 · NVLink / Spectrum-X Scale-Up 与后端互联 · AI backend Scale-Up and Scale-Out networking（rule_verified/verified）
-- ← [Nikita Rudin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Nikita%20Rudin.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
-- ← NVentures · 任职 / 隶属 · Corporate Venture Arm（rule_verified/verified）
-- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
-- → [Mercor](../companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
-- ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 任职 / 隶属 · President, CEO & Board Director [1993-04-05..至今]（rule_verified/verified）
-- ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）
-- ← Colette M. Kress · 任职 / 隶属 · EVP & CFO (Interim CEO 2026-11-11..2026-11-22) [2013-09-01..至今]（rule_verified/verified）
-- ← [Kaushil Kundalia](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kaushil%20Kundalia.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
-- → UCSD · 合作 / 联合研发 · Vesta（rule_verified/verified）
-- → UIUC · 合作 / 联合研发 · Vesta（rule_verified/verified）
-- → [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
-- → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+### 💬 追问与核查：《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》
+
+- 真？有什么前提限制呢
+
+关联文章：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)
+
+> 追查结论摘要：口径与利益：本核查穿透至上游一手论文 arXiv:2611.09891v1（作者 Peter Belcak、Pavlo Molchanov 等 5 人均隶属 NVIDIA 旗下 NVIDIA LPR Lab）与 Project Moonshot: LFI 主页，将微信公号报道降格为触发线索。作者所属机构的商业利益与研究动机在于探索「云端大模型做离线编译工厂 + 端侧低功耗 CPU 与 1B 小模型做高频执行」的混合分工，借此缓解高频 Agent 推理的边际成本瓶颈并提前卡位 …
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：arXiv:2611.09891v1 与 Project Moonshot: LFI 主页均未开源 CPU-ARC 运行时框架、Builder 提示词模板、微调后的 Llama 3.2 1B 权重或合成微调数据集，外部暂无法一键复现 Table 2 指标。 [线索](https://arxiv.org/abs/2611.09891)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
+- `not_disclosed`：论文全文未披露实际端到端推理延迟（如复杂科学题在本地 CPU 运行 EmbeddingGemma 300M 与 Llama 3.2 1B 消耗 1.8 万输入 Token 的实测耗时），亦未在低于 1,000 美元、40 瓦端侧硬件上实测能耗与吞吐，Table 2 成本按 2026 年 3 月云端 API 零售价估算。 [线索](https://arxiv.org/html/2611.09891v1)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
+- `pending_verification`：论文鲁棒性测试仅覆盖 8 项数学与科学问答基准中缓存已答对的样本子集，且扰动生成与结果裁判全部由 Claude Opus 4.5 担任，尚未在真实多轮企业 Agent 工具调用生产负载上做跨模型或人工盲测验证。 [线索](https://arxiv.org/html/2611.09891v1)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
+- `not_disclosed`：NVIDIA/auto-ontology 官方 README 展示 BEAVER #1 与 BIRD-Interact #2 榜单徽章，但 README 与 auto-ontology-eval 说明均未直接披露对照 schema\_only\_sql 与 auto\_ontology\_sql 的具体绝对得分差值。 [线索](https://github.com/NVIDIA/auto-ontology-eval)（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
+- `unavailable`：触发文章拆解的 LangGraph 常量（MAX\_RECONSTRUCTION\_ATTEMPTS = 7、软检查 5 次放行）未在本次拉取的 v1.3.0 主 README 与 react/agent.py 首屏复现，且外部榜单实时页与 docs/architecture.md 完整图谱细节未完整抓回，保留演进版本对照缺口。 [线索](https://github.com/NVIDIA/auto-ontology/blob/main/docs/architecture.md)（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
+- `unverified_claim`：实体关系入库跳过 (Auto Ontology --uses\_artifact--\> BEAVER)：谓词 'uses\_artifact' 不允许 to 实体类型 'concept'（仅允许 \['product'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
+- `unverified_claim`：实体关系入库跳过 (Auto Ontology --uses\_artifact--\> BIRD-Interact)：谓词 'uses\_artifact' 不允许 to 实体类型 'concept'（仅允许 \['product'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
+- `unverified_claim`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Snowflake)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
+- `unverified_claim`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Databricks)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
+
+- [《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)：已穿透核查上游一手论文 arXiv:2611.09891v1（HTML 全文）及 NVIDIA LPR Lab Project Moonshot: Local Frontier Intelligence 官方项目页，逐表对照 Table 2、Appendix C 逐角色 Token 账单与 Appendix D 1B 模型微调配方，微信公号稿降格为 trigger\_source；未开源代码、未披露端到端延迟与端侧功耗实测登记为规范缺口。
+- [《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)：已完成一手信源穿透：将触发线索 warmwater.dev（2026-11-13 技术博客拆解）降级为 trigger\_source，穿透定位至上游官方仓库 NVIDIA/auto-ontology（Apache-2.0，v1.3.0）及配套评测库 NVIDIA/auto-ontology-eval（NeMo Gym 对照基准）。实体统一归口至母体 NVIDIA（GitHub 与官网入口），不拆分子项目壳。核查发现上游主干已由早期 LangGraph 状态机演进为 ReAct 工具循环（retrieve / run\_sql / submit / predict），并与本工作台 Entity–Edge–Entity 本体设计完成可迁移边界对照；BEAVER/BIRD-Interact 具体得分差值及历史分支常量保留来源缺口。

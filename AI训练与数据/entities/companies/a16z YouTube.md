@@ -14,13 +14,10 @@
 - 使用与核验边界：部分历史重播（Replay）及短视频条目在 YouTube 端未开放可自动提取的完整逐字稿，关键事实现已回溯至 a16z 官网首播节目页或上游原片交叉印证。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [a16z](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
 
-- `unavailable`：YouTube Short (https://www.youtube.com/shorts/5OszlMNUZD0, 68s) 的 timedtext 字幕接口返回 HTTP 404，Simplecast 节目页亦无完整逐字稿；视频内口述原话未取回。 [线索](https://www.youtube.com/shorts/5OszlMNUZD0)（关联：[《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)）
-
-- [《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)：已核查 YouTube Short 5OszlMNUZD0 页面元数据与官方简介、a16z RSS 第 1262 期 Working Theory 首期（Sarah Wang / Mark Chen / John Schulman）节目说明，以及官方简介明确引用的 arXiv:2507.11473v2（Chain of Thought Monitorability）40+ 作者完整论文；剔除了本地缓存中日期/嘉宾错位的另一期 a16z 播客文本，并对 HTTP 404 的 68 秒短视频字幕显式登记 unavailable 缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,6 +35,10 @@
   > In July 2025, Chen co-authored Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety, a position paper signed by researchers from OpenAI, Google DeepMind, Anthropic and a group of other companies and nonprofits. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [a16z](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube Short (https://www.youtube.com/shorts/5OszlMNUZD0, 68s) 的 timedtext 字幕接口返回 HTTP 404，Simplecast 节目页亦无完整逐字稿；视频内口述原话未取回。 [线索](https://www.youtube.com/shorts/5OszlMNUZD0)（关联：[《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)）
+
+- [《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)：已核查 YouTube Short 5OszlMNUZD0 页面元数据与官方简介、a16z RSS 第 1262 期 Working Theory 首期（Sarah Wang / Mark Chen / John Schulman）节目说明，以及官方简介明确引用的 arXiv:2507.11473v2（Chain of Thought Monitorability）40+ 作者完整论文；剔除了本地缓存中日期/嘉宾错位的另一期 a16z 播客文本，并对 HTTP 404 的 68 秒短视频字幕显式登记 unavailable 缺口。

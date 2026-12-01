@@ -26,7 +26,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 深度拆解与复核
 
-- ==核心结论==：佐治亚理工学院助理教授、NVIDIA Research 研究员 [Danfei Xu](../entities/people/Danfei%20Xu.md) 围绕 EgoScale（arXiv:2602.16710）提出的命题直指物理世界模型底层：当前机器人遥操作本质上只是一种“被低通滤波阉割过的人类数据”（丢失了毫秒级 System 1 力触微操反射与社交协同），因此真正能承接互联网时代预训练红利的是第一视角日常人类数据。在 20,854 小时人类手部视频与仅为 4 小时的配对机器人遥操下，团队测出拟合度达 R^2=0.9983 的对数线性 Scaling Law，把 22 自由度 [Sharpa](../entities/companies/Sharpa.md) 灵巧手 5 项高难度任务成功率从 2% 拉到 56%；但该路径面临严峻的“最后一英寸（1–2 牛顿触觉与逆动力学）”缺口，且工业界刚起量的 50–60 家人类数采初创公司正迅速滑向“低质量供给过剩、但高频高精清洗工具缺失”的结构性红海。
+- ==EgoScale 人类数据范式是什么（核心定义）==：佐治亚理工学院助理教授、NVIDIA Research 研究员 [Danfei Xu](../entities/people/Danfei%20Xu.md) 围绕 EgoScale（arXiv:2602.16710）提出，第一视角日常人类视频可直接作为物理世界模型与灵巧操作策略的预训练底座；当前机器人遥操作因丢失毫秒级 System 1 力触微操反射与社交协同，相当于受低通滤波截断后的人类运动信号。
+- 背景与归属：信源为 [Danfei Xu](../entities/people/Danfei%20Xu.md) 的人物专访，对应 Georgia Tech 与 NVIDIA Research 联合团队发布的 EgoScale（arXiv:2602.16710），立场代表高算力大模型研究院的技术路线。
+- 核心实证与边界：在 20,854 小时人类手部视频与仅 4 小时配对机器人遥操数据下，团队测得拟合度达 R^2=0.9983 的对数线性 Scaling Law，将 22 自由度 [Sharpa](../entities/companies/Sharpa.md) 灵巧手 5 项高难度任务成功率由 2% 拉升至 56%；该路径仍卡在接触前最后 1–2 牛顿触觉反馈与逆动力学缺口，且目前行业内 50–60 家人类数采初创公司正面临低质量供给过剩与高频高精度清洗工具短缺的结构性竞争。
 
 #### 一、业务切口与核心机制
 

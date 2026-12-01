@@ -26,8 +26,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 深度拆解与复核
 
-- ==核心结论==：NVIDIA 官方博客于 2026-09-10 披露 Skild AI 与 NVIDIA Physical AI 的全栈工程绑定细节——继 2026 年 9 月初发布支持单条视频零微调执行长达 10 分钟未见任务的 Skild AI S1 基础模型后，Skild AI 披露其首个商业部署 10 个月后年化营收运行率（ARR）已达 \$100M（1 亿美元）并积累超 60 项部署合作，且正与 NVIDIA、Foxconn 联合将 Skild Brain 部署于双臂机械臂产线，用于高难度接触感知的 NVIDIA Blackwell 系统组装（安装汇流排、限位块及拧紧 16 颗螺钉）。该文真正的新增含金量不在“单视频上下文学习”概念本身，而在于首次完整摊开 Skild AI 从合成数据（NVIDIA Cosmos / Cosmos Curator）、物理仿真与强化学习（Omniverse / Isaac Sim / Isaac Lab / Newton 物理引擎）到联合开发 GPU 加速接触求解器及边缘推理（Nsight / TensorRT）的 NVIDIA 全栈工具链依赖。
-- 本工作台交叉档案：[主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [主体档案：Deepak Pathak](../entities/people/Deepak%20Pathak.md) · [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) · [Generalist AI GEN-1.5 与 Skild AI S1 视频上下文学习横向复核](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/Generalist%20AI%20GEN-1.5%20One-Shot%20Physical%20Prompting%20%283%E2%80%9312s%20Demo%29%20%26%20Skild%20AI%20S1%20Video%20In-Context%20Learning%20%2B%20Physi.md)
+- ==Skild AI × NVIDIA全栈合作是什么（核心定义）==：本篇披露了 Skild AI 将其单视频上下文学习基础模型（S1 / Skild Brain）深度绑定至 NVIDIA Physical AI 全栈工具链的工程落地架构，涵盖 Cosmos / Cosmos Curator 合成数据与清洗、Omniverse / Isaac Sim / Isaac Lab / Newton 物理引擎仿真强化学习、联合开发 GPU 加速接触求解器，以及 Nsight / TensorRT 边缘端低延迟推理，用于打通工业精密装配场景。
+- 背景与归属：素材为 NVIDIA 官方博客（2026-09-10，Sasa Docca 撰写），属于 NVIDIA 生态伙伴背书宣传稿（引用 Skild AI CEO Deepak Pathak 证言论证 Physical AI 基建价值）；关联档案包括 [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [主体档案：Deepak Pathak](../entities/people/Deepak%20Pathak.md) · [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) · [Generalist AI GEN-1.5 与 Skild AI S1 视频上下文学习横向复核](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/Generalist%20AI%20GEN-1.5%20One-Shot%20Physical%20Prompting%20%283%E2%80%9312s%20Demo%29%20%26%20Skild%20AI%20S1%20Video%20In-Context%20Learning%20%2B%20Physi.md)。
+- 核心实证与边界：官方披露 S1 支持单条视频零微调执行长达 10 分钟的未见任务，首个商业部署 10 个月后自报年化营收运行率（ARR）达 1 亿美元（100M 美元）并积累 60 余项部署合作，且正与 NVIDIA、Foxconn 联合将 Skild Brain 部署于双臂机械臂产线，承担 NVIDIA Blackwell 算力系统组装（汇流排安装、限位块放置与拧紧 16 颗螺钉）。实证边界方面，运行率与合作规模均为初创公司单方披露（未拆解硬件集成与工程交付占比，亦未涉足股权估值条款），关键任务基准缺乏独立第三方复测与端到端长程串联成功率说明。
 
 #### 1. 口径与利益披露（NVIDIA 生态伙伴公关口径与指标核查边界）
 

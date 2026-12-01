@@ -29,11 +29,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ![原论文 p.1 · Figure 1. Mesh generation results from our method on different input images. Our meth…](assets/auto_pdf_77d4ca33_fig1.png)
 
-- 溯源说明：触发线索为微信公众号「新质动能」（2026-11-26）二级整合稿；本文已穿透核对 2026-11-25 格秩科技（Envision AI）成立日首发创始人受访记录（[投资界官宣专访](https://news.pedaily.cn/202611/572356.shtml) 与 [QbitAI 权龙独家访谈](https://www.qbitai.com/2026/11/512498.html)）以及团队一手开源学术原件（[Direct3D-S2 arXiv:2505.17412](https://arxiv.org/abs/2505.17412)、[Direct3D-V3 ACM TOG 2026](https://dreamtechai.github.io/Direct3D-V3/)、[MVSNet arXiv:1804.02505](https://arxiv.org/abs/1804.02505)、[LingBot-Map arXiv:2604.14141](https://arxiv.org/abs/2604.14141) 与 [NVIDIA SRL Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/)）。由于格秩科技目前尚无独立官网与公开论文仓库，下文严格隔离受访单方披露与独立可复现论文数据，未审计商采与成本基准单列缺口。
-
-格秩科技（Envision AI）于 2026 年 6 月在深圳注册（工商主体为格秩科技（深圳）有限公司，注册资本约 126.70 万元人民币），2026 年 11 月宣布完成数亿元天使轮股权融资并正式对外公开。投资方名单涵盖元禾原点、君联资本、南山战新投、初心资本、云天使基金、和利资本、慧科科创投资以及由 CEO 张飞虎此前创办的 DreamTech 追梦每刻。业务切口上，公司不从单一任务机器人控制或孤立静态 3D 网格生成器切入，而是定位下一代原生空间与物理基础模型（Spatial & Physical AI），先发商业变现落在合成数据与模型蒸馏、高精度可编辑 3D 内容与 Unreal Engine 场景构造、刚体机械与厂房物理模拟，远期再向可控视频生成与端侧实时交互延伸。
-
-本工作台推断，格秩科技宣称“上线即跑通稀疏表征与空间稀疏注意力、令训练效率提升一个数量级并将城市级三维建模推理压至 10 美元以内”，并非半年内凭空从零训练出的黑盒，而是直接继承了联合创始人张飞虎、Philip Torr 与姚遥在 DreamTech 时期已开源验证的体素稀疏架构演进链路：
+- ==格秩科技（Envision AI）是什么（核心定义）==：格秩科技（Envision AI）是聚焦下一代原生空间与物理基础模型（Spatial & Physical AI）的初创企业，于 2026 年 6 月在深圳注册（格秩科技（深圳）有限公司，注册资本约 126.70 万元人民币）并于 2026 年 11 月宣布数亿元天使轮融资；其先发商业落地切向合成数据与模型蒸馏、高精度可编辑 3D 内容与 Unreal Engine 场景构造及刚体/厂房物理模拟，远期再向可控视频生成与端侧实时交互延伸。
+- 背景与归属：触发线索为微信公众号「新质动能」（2026-11-26）二级整合稿；本文已穿透核对 2026-11-25 格秩科技（Envision AI）成立日首发创始人受访记录（[投资界官宣专访](https://news.pedaily.cn/202611/572356.shtml) 与 [QbitAI 权龙独家访谈](https://www.qbitai.com/2026/11/512498.html)）以及团队一手开源学术原件（[Direct3D-S2 arXiv:2505.17412](https://arxiv.org/abs/2505.17412)、[Direct3D-V3 ACM TOG 2026](https://dreamtechai.github.io/Direct3D-V3/)、[MVSNet arXiv:1804.02505](https://arxiv.org/abs/1804.02505)、[LingBot-Map arXiv:2604.14141](https://arxiv.org/abs/2604.14141) 与 [NVIDIA SRL Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/)）。天使轮投资方涵盖元禾原点、君联资本、南山战新投、初心资本、云天使基金、和利资本、慧科科创投资以及 CEO 张飞虎此前创办的 DreamTech 追梦每刻。由于格秩科技目前尚无独立官网与公开论文仓库，下文严格隔离受访单方披露与独立可复现论文数据。
+- 核心实证与边界：受访披露公司已跑通稀疏表征与空间稀疏注意力，宣称训练效率提升一个数量级且城市级三维建模推理成本压至 10 美元以内；本工作台推断，该性能基线直接继承自联合创始人张飞虎、Philip Torr 与姚遥在 DreamTech 时期已开源验证的体素稀疏架构演进链路（基于既有学术工作延续迭代，属于已有技术栈的工程升级）。边界在于格秩科技自身未审计商采账目与独立成本基准仍属信息缺口。
 
 1. 多视图重建工业起点（2015–2020）：董事长权龙（HKUST VisGraph 创始人、1995 年非标定三视图“六点算法”提出者）于 2015 年携博士生方天、姚遥创办三维重建云平台 Altizure，并于 ECCV 2018 发表深度学习多视图立体视觉奠基作 [MVSNet (arXiv:1804.02505)](https://arxiv.org/abs/1804.02505)。Altizure 于 2020 年被苹果收购后，权龙出任苹果空间智能首席科学家、姚遥任高级研究员，团队算法支撑了 ARKit、Vision Pro 与 Object Capture。
 

@@ -7,14 +7,10 @@
 - 关联账号与官方入口：
   - 机构官网（NBER (National Bureau of Economic Research)）：[机构／作者主页](https://www.nber.org/) · 登记对象 `digest-publisher-a2d75e2b482c4904bb1827c7` — • 美国国家经济研究局（National Bureau of Economic Research），全球顶级经济学工作论文发布机构。 • 2026年2月发布Asirvatham、Mokski与Andrei Shleifer合著的NBER WP 34834《GPT as a Measurement Tool》。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [OpenAI](../companies/OpenAI.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
 
-- `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
-- `unverified_claim`：实体关系入库跳过 (NBER (National Bureau of Economic Research) --partners\_with--\> OpenAI)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
-
-- [《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)：完成 OpenAI《The Future of the Firm》（Hemanth Asirvatham & Elliott Mokski, 2026-10-28）英文一手全文逐段还原、同系列第一篇《The Eternal Complement》（2026-10-01）及作者与哈佛大学 Andrei Shleifer 合著 NBER Working Paper No. 34834《GPT as a Measurement Tool》（2026-02）交叉取证，针对用户批注开展一手英文原件 vs 微信二手译评的制度经济学深度复核（一手英文全文与制度经济学复核），纠正二手评析对「上千道交接缝隙（a thousand seams and handoffs）」与「科斯企业边界比较静态分析」的误读，并揭示原文在隐性知识、语义监控古德哈特定律 2.0、学徒制断代与供应商敲竹杠（Vendor Hold-Up）上的五大深层盲区。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -45,6 +41,11 @@
   > Document 1: The future of the firm (Full Verbatim Original English Text) Subtitle: How AI might enter the org chart—beneath, beside, and between us. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [OpenAI](../companies/OpenAI.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
+- `unverified_claim`：实体关系入库跳过 (NBER (National Bureau of Economic Research) --partners\_with--\> OpenAI)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
+
+- [《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)：完成 OpenAI《The Future of the Firm》（Hemanth Asirvatham & Elliott Mokski, 2026-10-28）英文一手全文逐段还原、同系列第一篇《The Eternal Complement》（2026-10-01）及作者与哈佛大学 Andrei Shleifer 合著 NBER Working Paper No. 34834《GPT as a Measurement Tool》（2026-02）交叉取证，针对用户批注开展一手英文原件 vs 微信二手译评的制度经济学深度复核（一手英文全文与制度经济学复核），纠正二手评析对「上千道交接缝隙（a thousand seams and handoffs）」与「科斯企业边界比较静态分析」的误读，并揭示原文在隐性知识、语义监控古德哈特定律 2.0、学徒制断代与供应商敲竹杠（Vendor Hold-Up）上的五大深层盲区。

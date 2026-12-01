@@ -14,13 +14,10 @@
 - 使用与核验边界：部分历史重播（Replay）及短视频条目在 YouTube 端未开放可自动提取的完整逐字稿，关键事实现已回溯至 a16z 官网首播节目页或上游原片交叉印证。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
 
-- `unavailable`：Simplecast RSS（27m02s MP3 音频流）与 a16z.com 原版首播页（2024-10-03）均未公开文字逐字稿，且官方 YouTube 视频页（watch?v=h8oKT7o6vC4）受反机器人登录校验拦截，当前仅可核验官方节目摘要、元数据及首播背景统计，音频内未见于文字的口述案例不可验证。 [线索](https://a16z.com/podcast/how-tinder-became-1/)（关联：[《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)）
-
-- [《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)：已从 Andreessen Horowitz (a16z) 官网首播节目页（2024-10-03，Speedrun 栏目，Andrew Chen 对谈 Tinder 创始人 Sean Rad）与 Simplecast 重播 RSS 渠道完成一手核验。两处官方文本均仅包含节目介绍与历史渗透背景（线上婚恋占比自 1995 年 2% 升至 \>50%），未附带 27m02s 音频逐字稿，且 YouTube 同源视频（watch?v=h8oKT7o6vC4）受登录验证拦截；相关文字逐字稿缺口已登记为 unavailable，未做音频之外的细节脑补。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,6 +37,10 @@
   > In 1995, just 2% of couples met online. Today, that number has surged to over 50%, making online dating the top way couples connect. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [a16z](../funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Simplecast RSS（27m02s MP3 音频流）与 a16z.com 原版首播页（2024-10-03）均未公开文字逐字稿，且官方 YouTube 视频页（watch?v=h8oKT7o6vC4）受反机器人登录校验拦截，当前仅可核验官方节目摘要、元数据及首播背景统计，音频内未见于文字的口述案例不可验证。 [线索](https://a16z.com/podcast/how-tinder-became-1/)（关联：[《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)）
+
+- [《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)：已从 Andreessen Horowitz (a16z) 官网首播节目页（2024-10-03，Speedrun 栏目，Andrew Chen 对谈 Tinder 创始人 Sean Rad）与 Simplecast 重播 RSS 渠道完成一手核验。两处官方文本均仅包含节目介绍与历史渗透背景（线上婚恋占比自 1995 年 2% 升至 \>50%），未附带 27m02s 音频逐字稿，且 YouTube 同源视频（watch?v=h8oKT7o6vC4）受登录验证拦截；相关文字逐字稿缺口已登记为 unavailable，未做音频之外的细节脑补。

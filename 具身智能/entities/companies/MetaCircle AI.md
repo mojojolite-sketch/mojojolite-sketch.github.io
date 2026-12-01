@@ -11,14 +11,11 @@
 MetaCircle AI（中文名：元环智能）是一家聚焦神经网络计算结构自动化发现（以任务驱动的元模型生成新计算图）的 AI 研究机构与团队。2026 年 11 月，核心研究者 Bangzhe Huang（复旦大学物理系）与 Ziming Liu（清华大学人工智能学院）发布基准研究，在不改变训练数据、目标函数与放大参数规模的前提下，分别对控制（SuperMimic）、视频物理表征（V-JEPA）与生成（DIAMOND）三类世界模型实施架构重构并开源 SuperMimic Speedrun 代码仓库。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Ziming Liu](../people/Ziming%20Liu.md) · 任职 / 隶属 [2026-11-30..至今]（rule_verified/verified）
+- ← [Bangzhe Huang](../people/Bangzhe%20Huang.md) · 任职 / 隶属 [2026-11-30..至今]（rule_verified/verified）
 
-- `not_disclosed`：生成三组新网络结构的元模型（meta-model）本身架构、搜索空间定义、试错轮次与探索阶段 GPU 算力成本尚未开源或公开论文细节，GitHub 仓库仅覆盖 SuperMimic Speedrun 策略训练与评测。 [线索](https://metacircleai.github.io/better-world-models/)（关联：[《当数据不再是唯一答案：AI 如何开始探索自己的计算架构？》](../../blogs/%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md)）
-- `unavailable`：公众号文末所附链接 https://metacircleai.github.io/just-change-the-architecture/ 返回 HTTP 404，已穿透至实际生效的一手英文研究博客 https://metacircleai.github.io/better-world-models/。 [线索](https://metacircleai.github.io/just-change-the-architecture/)（关联：[《当数据不再是唯一答案：AI 如何开始探索自己的计算架构？》](../../blogs/%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md)）
-
-- [《当数据不再是唯一答案：AI 如何开始探索自己的计算架构？》](../../blogs/%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md)：已沿公众号 candidate\_links 穿透至 MetaCircle AI 官方英文研究博客（Bangzhe Huang, Ziming Liu, 2026-11）及 GitHub 开源仓库 supermimic-speedrun；原附带链接 just-change-the-architecture 返回 404 已记录为 unavailable 缺口，元模型生成器实现与探索算力开销记录为 not\_disclosed。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,7 +37,11 @@ MetaCircle AI（中文名：元环智能）是一家聚焦神经网络计算结�
   > How fast can one H100 train a humanoid to track 129,487 human motions? — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Ziming Liu](../people/Ziming%20Liu.md) · 任职 / 隶属 [2026-11-30..至今]（rule_verified/verified）
-- ← [Bangzhe Huang](../people/Bangzhe%20Huang.md) · 任职 / 隶属 [2026-11-30..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：生成三组新网络结构的元模型（meta-model）本身架构、搜索空间定义、试错轮次与探索阶段 GPU 算力成本尚未开源或公开论文细节，GitHub 仓库仅覆盖 SuperMimic Speedrun 策略训练与评测。 [线索](https://metacircleai.github.io/better-world-models/)（关联：[《当数据不再是唯一答案：AI 如何开始探索自己的计算架构？》](../../blogs/%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md)）
+- `unavailable`：公众号文末所附链接 https://metacircleai.github.io/just-change-the-architecture/ 返回 HTTP 404，已穿透至实际生效的一手英文研究博客 https://metacircleai.github.io/better-world-models/。 [线索](https://metacircleai.github.io/just-change-the-architecture/)（关联：[《当数据不再是唯一答案：AI 如何开始探索自己的计算架构？》](../../blogs/%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md)）
+
+- [《当数据不再是唯一答案：AI 如何开始探索自己的计算架构？》](../../blogs/%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md)：已沿公众号 candidate\_links 穿透至 MetaCircle AI 官方英文研究博客（Bangzhe Huang, Ziming Liu, 2026-11）及 GitHub 开源仓库 supermimic-speedrun；原附带链接 just-change-the-architecture 返回 404 已记录为 unavailable 缺口，元模型生成器实现与探索算力开销记录为 not\_disclosed。

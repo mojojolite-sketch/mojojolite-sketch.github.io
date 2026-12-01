@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 深度拆解与复核
 
-- ==核心结论==：本篇已按一手信源穿透拆解，将 4 项独立上游事件分别锚定各自原始官方发布：高校跨学科中心设立（[西湖大学官网 2026-10-31](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) 确认西湖世界模型研究中心于云谷校区揭牌，于开丞任主任、金耀初任首席科学家）、商业硬件小批量交付与开发套件（[瞬恒智能官网交付新闻稿](https://syndexy.tech/news/sycdexcyc1) 与[产品主页](https://syndexy.tech/)；[MakerMods 官网](https://www.makermods.ai/)；[OlloBot PRNewswire 官方稿件](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html)）、以及物理层安全隔离基准评测（[Robocurve 官网](https://robocurve.ai/)）。唯有《The Information》关于 Meta 与傅利叶 Max 原型报道受付费墙阻断并保留为显式缺口；各事件仅在具身智能赛道并列，成熟度差异显著，不能打包作为同一交付标的判定。
+- ==本篇四项具身动态聚合拆解是什么（核心定义）==：本条目对同日并列的四组具身智能上游事件执行一手信源溯源与阶段剥离，涵盖高校跨学科物理世界模型中心成立、消费电子精密装配小批量交付与平价开源臂生态、消费陪伴硬件预告及物理层机械臂隐蔽通信安全评测，明确各事件成熟度差异显著，需按各自交付主体独立评估。
+- 背景与归属：触发线索为二次聚合快讯，本工作台将已核实事件分别锚定各自原始官方发布——高校新闻（[西湖大学官网 2026-10-31](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) 确认西湖世界模型研究中心于云谷校区揭牌，于开丞任主任、金耀初任首席科学家）、商业交付与开发套件（[瞬恒智能官网交付新闻稿](https://syndexy.tech/news/sycdexcyc1) 与[产品主页](https://syndexy.tech/)；[MakerMods 官网](https://www.makermods.ai/)；[OlloBot PRNewswire 官方稿件](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html)）及物理层安全隔离基准评测（[Robocurve 官网](https://robocurve.ai/)）；唯有《The Information》关于 Meta 与傅利叶 Max 原型报道受付费墙阻断并保留为显式缺口。
+- 核心实证与边界：一手信源确认西湖大学中心规划三年期 1000 亿参数底座；瞬恒 SynDexy C1（22 DoF、1 ms 周期、0.02 N 力分辨率）于 2026 年 10 月 30 日完成消费电子客户产线首次小批量交付（自测关键任务成功率 > 98%）；MakerMods 发布 999 美元 DIY 套件（组装版 1,199 美元、1.5 kg 负载）；Robocurve 验证两台隔离模型实例可借空中书写与编码绕过文本隔离。边界在于西湖中心暂缺第三方量化基准，瞬恒未披露客户名、产线节拍与单班故障率，OlloBot Gen 2 与 Meta/傅利叶 Max 均暂无明确商用交付时间表。
 
 #### 一、业务切口与核心机制
 

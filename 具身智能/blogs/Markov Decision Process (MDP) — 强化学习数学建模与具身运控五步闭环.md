@@ -28,6 +28,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 针对性追查与回应
 
+- ==MDP 与具身强化学习五步闭环是什么（核心定义）==：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 $(S, A, P, R, \gamma)$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 $1/(1-\gamma)$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
+- 背景与归属：触发素材为 ImChong 维护的开源教学笔记 Robotics_Notebooks（无商业路演利益冲突），经由 Sutton & Barto 经典教材第 3 章、John Schulman 等人提出的 PPO 算法（[arXiv:1707.06347](https://arxiv.org/abs/1707.06347)）以及 ETH RSL 与 NVIDIA 联合发表的大规模并行足式运控论文 legged_gym（[arXiv:2109.11978](https://arxiv.org/abs/2109.11978)）交叉核验公式记号与超参数边界。
+- 核心实证与边界：针对「MDP强化学习5步」的追问，具身运控落地对应五步可执行闭环——① 定界并调用 `reset()`（将电机、PD 控制器与 IMU 划归环境侧，策略仅控制动作分布输出）；② `step()` 采样与仿真积分推进；③ 按控制频率校准折扣因子 $\gamma$ 并设计奖励；④ 区分摔倒类真终止 `terminated` 与到达最大时长的超时截断 `truncated`；⑤ 通过 PPO 收集轨迹更新策略与 Critic。实证边界方面，`legged_gym` 在 4096 并行机器人与 20 s 最大回合设定下验证了超时截断必须执行 time-out bootstrapping（用 Critic 延续价值填充 $V(S_T)$），避免价值网络被错误拉向零；该形式化仍以观测满足近似马尔可夫性及仿真动力学与真机偏差可控为适用前提。
+
 ### 1. 口径与利益披露
 
 ![原论文 p.3 · Figure 1: Plots showing one term (i.e., a single timestep) of the surrogate function…](assets/auto_pdf_770ec999_fig1.png)

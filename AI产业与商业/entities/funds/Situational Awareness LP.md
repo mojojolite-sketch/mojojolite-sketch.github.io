@@ -7,14 +7,19 @@
 - 关联账号与官方入口：
   - 机构官网（Situational Awareness LP）：[机构／作者主页](https://situational-awareness.ai/) · 登记对象 `digest-publisher-1befe71d79c4d102040b2757` — Letter 5 Q3 2026 原信发布主体
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Leopold Aschenbrenner · 创立 · founder（human_certified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
+- → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
+- → SK Hynix · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
+- → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
+- → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
+- → [Bloom Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Bloom%20Energy.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
+- → Sharon AI · 投资 / 领投 [2026-06-01..至今]（rule_verified/verified）
+- ← Carl Shulman · 任职 / 隶属 · Research Partner（rule_verified/verified）
+- → Lumentum · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-03-31]（rule_verified/verified）
 
-- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
-- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
-
-- [《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -47,15 +52,11 @@
   > 2. QUARTERLY SEC FORM 13F-HR TRAJECTORY (Q4 2024 – Q3 2026) - Q4 2024: ~\$225M reported 13F public portfolio value. - Q4 2025 (reported Feb 2026): ~\$5.5B reported 13F public portfolio value. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Leopold Aschenbrenner · 创立 · founder（human_certified/verified）
-- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
-- → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
-- → SK Hynix · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
-- → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
-- → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
-- → [Bloom Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Bloom%20Energy.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
-- → Sharon AI · 投资 / 领投 [2026-06-01..至今]（rule_verified/verified）
-- ← Carl Shulman · 任职 / 隶属 · Research Partner（rule_verified/verified）
-- → Lumentum · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-03-31]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+
+- [《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。

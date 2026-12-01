@@ -8,16 +8,11 @@
   - Official Website（Creandum）：[机构／作者主页](https://creandum.com/) · 登记对象 `digest-publisher-c91357310c1bdaeb382e2d06` — 联合领投 Machenta \$40M 种子轮的欧洲风险投资机构
   - X（Creandum (@creandum)）：[账号主页](https://x.com/creandum) · 登记对象 `digest-publisher-b1611b5a132937ee1c37bae5` — 欧洲早期风险投资机构 Creandum 官方社交媒体
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Kathi Wilhelm](../people/Kathi%20Wilhelm.md) · 任职 / 隶属 · Partner（rule_verified/verified）
+- → [Machenta](../companies/Machenta.md) · 投资 / 领投 · Co-lead · \$40M · Seed [2026-10-27..至今]（rule_verified/verified）
 
-- `pending_verification`：公司未披露本轮 \$40M 种子轮投后估值，保持未公开；Creandum 自带道具（帽子、纸卷、招财猫）现场盲测属于小样本定性验证，不等同于第三方独立定量基准测评；公司仍处纯研发期，尚无商业交付时间表。（关联：[《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)）
-- `not_disclosed`：商业版 VDA 未公开网络主干架构、参数规模、控制频率（Hz）、动作空间定义，以及是否仍像前作 Instant Policy（arXiv:2411.12633）一样存在接触动力学与高精度公差限制。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
-- `pending_verification`：28 段未剪辑演示及 1 小时自复位压力测试均由团队自测发布，尚无第三方独立基准对比（与 Rhoda AI、Generalist GEN-1.5、Skild AI S1 同台评测数据缺失）。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
-
-- [《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)：Robot Frontline（Chiris，2026-10-28）转述 Machenta 融资与技术路线；已穿透核验 Creandum（Kathi Wilhelm）、USV（Rebecca Kaden）及 Machenta 官博三份一手原文，补齐投资人现场盲测边界、纯仿真算力杠杆与商业化缺口。
-- [《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)：SourceMind（https://mp.weixin.qq.com/s/CPkD7U0MBilKkL6lkKIWpg）完整编译自 Machenta 首发博客 Introducing Instant Robot Learning（Machenta Blog）。已穿透核验 Machenta 团队页（machenta.com/team）、USV 投资备忘录、Creandum 投资笔记（creandum.com/stories/backing-machenta/），以及直系学术前作 Instant Policy（arXiv:2411.12633v2, ICLR 2025 Oral）与 Learning a Thousand Tasks in a Day（MT3, Science Robotics）原文，纠正转述稿中的地理错误并补全底层技术机制与工程边界核查。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -27,7 +22,7 @@
 
 - 这篇mechenta的工程文不错哦
 
-> 导读核心结论：本工作台核查一手来源（Machenta Blog 原文 Introducing Instant Robot Learning、Team 页面、Creandum 投资笔记及 USV 投资备忘录）：这篇由 SourceMind 转述的发布文属于 Machenta 结束隐身期配合 \$40M 种子轮官宣的技术公关稿，立场核心是为「全仿真元学习」路线确立差异化并吸引算力/人才与客户关注（Creandum 与 USV 为本轮联合领投方，存在直接利益绑定）。
+> 导读核心结论：Machenta VDA（Vision-Demo-Action）是什么（核心定义）：英国机器人基础模型公司 Machenta 发布的纯仿真元学习架构，以单次真实任务示范取代语言指令作为条件 Prompt，在仿真器中跨任务与任务内大范围随机化预训练出「从示范中学会学习」的策略函数，推理期直接接收单次示范与连续图像流端到端预测动作，在 6 种本体与 4 类示教输入上实现新任务免重训迁移。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -63,7 +58,13 @@
   > We never expected Creandum caps to become a diligence tool. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Kathi Wilhelm](../people/Kathi%20Wilhelm.md) · 任职 / 隶属 · Partner（rule_verified/verified）
-- → [Machenta](../companies/Machenta.md) · 投资 / 领投 · Co-lead · \$40M · Seed [2026-10-27..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：公司未披露本轮 \$40M 种子轮投后估值，保持未公开；Creandum 自带道具（帽子、纸卷、招财猫）现场盲测属于小样本定性验证，不等同于第三方独立定量基准测评；公司仍处纯研发期，尚无商业交付时间表。（关联：[《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)）
+- `not_disclosed`：商业版 VDA 未公开网络主干架构、参数规模、控制频率（Hz）、动作空间定义，以及是否仍像前作 Instant Policy（arXiv:2411.12633）一样存在接触动力学与高精度公差限制。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
+- `pending_verification`：28 段未剪辑演示及 1 小时自复位压力测试均由团队自测发布，尚无第三方独立基准对比（与 Rhoda AI、Generalist GEN-1.5、Skild AI S1 同台评测数据缺失）。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
+
+- [《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)：Robot Frontline（Chiris，2026-10-28）转述 Machenta 融资与技术路线；已穿透核验 Creandum（Kathi Wilhelm）、USV（Rebecca Kaden）及 Machenta 官博三份一手原文，补齐投资人现场盲测边界、纯仿真算力杠杆与商业化缺口。
+- [《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)：SourceMind（https://mp.weixin.qq.com/s/CPkD7U0MBilKkL6lkKIWpg）完整编译自 Machenta 首发博客 Introducing Instant Robot Learning（Machenta Blog）。已穿透核验 Machenta 团队页（machenta.com/team）、USV 投资备忘录、Creandum 投资笔记（creandum.com/stories/backing-machenta/），以及直系学术前作 Instant Policy（arXiv:2411.12633v2, ICLR 2025 Oral）与 Learning a Thousand Tasks in a Day（MT3, Science Robotics）原文，纠正转述稿中的地理错误并补全底层技术机制与工程边界核查。

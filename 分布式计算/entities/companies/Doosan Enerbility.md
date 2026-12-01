@@ -14,23 +14,10 @@
 - 核电与氢能布局：2026 年 10 月与 NuScale Power 签署商用小型模块化反应堆（SMR）首套上部压力容器制造合同，并在昌原投资 8,068 亿韩元建设年产约 20 套 SMR 专用基地。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
+- → xAI · 供应 12 台 380MW H级重型燃机 (4.56GW)（human_certified/verified）
 
-- 这些新闻我都没了解过，去补充细节+梳理一下其他店里相关收购/大额订单
-
-关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
-
-> 追查结论摘要：来源：Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT） · Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08） · Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03） · Doos…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
-- `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
-
-- [《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。
-- [《Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center & Signs NuScale SMR URPV Contract》](../../blogs/Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md)：韩国斗山能源（Doosan Enerbility）2026-10-06 昌原工厂发运首台韩国自主 380MW H 级燃气轮机（DGT6-300H S2）至美国，按 SpaceXAI 数据中心技术规范定制交付（累计获 xAI 2+3+7 = 12 台 / 4.56 GW 订单，尽管 S2 签约时全球 0 商运业绩、仅 270MW S1 在金浦有 1.5 万小时记录），同时推出 2028 年可燃 100% 氢气的 90MW 中型燃机线；核电侧于 2026-10-29 与 NuScale Power 签署商用 SMR 首套上部反应堆压力容器（URPV/URCS）制造合同，并投建 8,068 亿韩元（约年产 20 套 SMR）昌原专用核电基地。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -72,6 +59,20 @@
   > 【信源巡检核心摘要】 韩国斗山能源（Doosan Enerbility）昌原总装厂官方公告：正式向美国发运首台韩国自主研发超大型 380MW H 级燃气轮机（型号 DGT6-300H S2），按 SpaceXAI 技术规范定制交付北美 AI 数据中心自备电基础设施，同时针对超大规模云厂缺电痛点推出 90MW 中型燃机产品线；核电侧同步与美国 NuScale Power 签署商用小型模块化反应堆（SMR）首套上部反应堆压力容器（URPV）模块制造合同，并在昌原扩建专用 SMR 制造基地。 — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → xAI · 供应 12 台 380MW H级重型燃机 (4.56GW)（human_certified/verified）
+### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
+
+- 这些新闻我都没了解过，去补充细节+梳理一下其他店里相关收购/大额订单
+
+关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
+
+> 追查结论摘要：来源：Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT） · Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08） · Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03） · Doos…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
+- `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
+
+- [《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。
+- [《Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center & Signs NuScale SMR URPV Contract》](../../blogs/Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md)：韩国斗山能源（Doosan Enerbility）2026-10-06 昌原工厂发运首台韩国自主 380MW H 级燃气轮机（DGT6-300H S2）至美国，按 SpaceXAI 数据中心技术规范定制交付（累计获 xAI 2+3+7 = 12 台 / 4.56 GW 订单，尽管 S2 签约时全球 0 商运业绩、仅 270MW S1 在金浦有 1.5 万小时记录），同时推出 2028 年可燃 100% 氢气的 90MW 中型燃机线；核电侧于 2026-10-29 与 NuScale Power 签署商用 SMR 首套上部反应堆压力容器（URPV/URCS）制造合同，并投建 8,068 亿韩元（约年产 20 套 SMR）昌原专用核电基地。

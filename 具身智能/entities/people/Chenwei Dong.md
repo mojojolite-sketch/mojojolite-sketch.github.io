@@ -13,11 +13,10 @@
 - 核心研究与成果：研究聚焦具身人工智能中的多模态视听感知与移动操作规划；作为署名作者参与中国农业大学、MBZUAI 与 UC Berkeley 联合完成的论文 [Audio-Visual Rearrangement (arXiv:2611.30171v1)](https://arxiv.org/abs/2611.30171v1)，构建基于 Habitat 3.0 与 SoundSpaces 2.0 的视听物体重排基准（2,000 条开发轨迹与 400 条评测轨迹），并将 32 层运动感知空间音频编码器与位姿适配器接入 Qwen2.5-Omni-7B。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 📌 归属范围与核验边界
+- → China Agricultural University · 任职 / 隶属 · Researcher（rule_verified/verified）
 
-- [《Audio-Visual Rearrangement》](../../blogs/Audio-Visual%20Rearrangement.md)：基于 arXiv:2611.30171v1 HTML 全文核验 Audio-Visual Rearrangement (AVR)：在 Habitat 3.0 + HSSD + SoundSpaces 2.0 仿真环境中结合 Qwen3-TTS 生成 2,000 条训练验证轨迹与 400 条评测轨迹（200 seen / 200 unseen，三类八子类 4:3:3 分布）。框架基于 Qwen2.5-Omni-7B 接入 32 层 MAS Audio Encoder 与 bottleneck=128 的 Motion Adapter，经三阶段课程训练与 6 张 A100 LoRA 微调后，seen OSR 达 20.5%、unseen OSR 达 17.0%（较带真值场景图的 LLM Planner 高 8.0 / 5.5 个百分点）；但并发干扰声源下 unseen OSR 降至 6.5%，说话人相对放置子类仅 3.3%，且底层仍依赖仿真器深度图、精确位姿与 navmesh，代码尚未开源。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -35,6 +34,8 @@
   > We introduce Audio-Visual Rearrangement (AVR), a novel task in which an agent hears a spoken request, retrieves a suitable object, and delivers it to the requesting user or an instruction-specified destination. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → China Agricultural University · 任职 / 隶属 · Researcher（rule_verified/verified）
+### 📌 归属范围与核验边界
+
+- [《Audio-Visual Rearrangement》](../../blogs/Audio-Visual%20Rearrangement.md)：基于 arXiv:2611.30171v1 HTML 全文核验 Audio-Visual Rearrangement (AVR)：在 Habitat 3.0 + HSSD + SoundSpaces 2.0 仿真环境中结合 Qwen3-TTS 生成 2,000 条训练验证轨迹与 400 条评测轨迹（200 seen / 200 unseen，三类八子类 4:3:3 分布）。框架基于 Qwen2.5-Omni-7B 接入 32 层 MAS Audio Encoder 与 bottleneck=128 的 Motion Adapter，经三阶段课程训练与 6 张 A100 LoRA 微调后，seen OSR 达 20.5%、unseen OSR 达 17.0%（较带真值场景图的 LLM Planner 高 8.0 / 5.5 个百分点）；但并发干扰声源下 unseen OSR 降至 6.5%，说话人相对放置子类仅 3.3%，且底层仍依赖仿真器深度图、精确位姿与 navmesh，代码尚未开源。

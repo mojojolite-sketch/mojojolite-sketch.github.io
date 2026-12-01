@@ -15,14 +15,16 @@
 - 关键进展：2025 年 11 月完成 \$60M B 轮融资（投后估值 \$555M，Scale VP 与 Northzone 领投）；2026 年 11 月披露 ARR 突破 \$40M，服务超 2,200 家企业客户。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Zscaler · 供应 / 服务（decision1_verified/verified）
+- → Lockheed Martin · 供应 / 服务（decision1_verified/verified）
+- ← Northzone · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）
+- ← [Guillermo Rauch](../people/Guillermo%20Rauch.md) · 投资 / 领投 · Series B Strategic Angel [2025-11-12..至今]（decision1_verified/verified）
+- → Sophos · 供应 / 服务（decision1_verified/verified）
+- → [Vercel](../companies/Vercel.md) · 供应 / 服务（decision1_verified/verified）
+- ← [Scale Venture Partners](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/funds/Scale%20Venture%20Partners.md) · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）
 
-- `not_disclosed`：触发微信稿件标题宣称拿下 10% 财富百强（Fortune 100）法务部，但在 GC AI 2026-11-18 Business Wire 官方公告、Fortune 500 专题博客及 Crunchbase 专访中仅披露服务 2,200+ 家企业、55+ 家 Forbes Global 2000、300+ 家上市公司及多家 Fortune 500 客户（CDW、Expedia、Lockheed Martin、SiriusXM、Wayfair 等），未披露 Fortune 100 渗透率原文出处。 [线索](https://gc.ai/blog/legal-ai-for-fortune-500-and-global-1000-legal-teams)（关联：[《融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？》](../../blogs/%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md)）
-- `not_disclosed`：GC AI 未公开披露 Team 与 Enterprise 席位具体定价、Contract Intelligence 按文档量计费梯度，以及当前毛利率与多智能体并行循环带来的底层 LLM Token 推理成本结构。 [线索](https://gc.ai/pricing)（关联：[《融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？》](../../blogs/%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md)）
-
-- [《融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？》](../../blogs/%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md)：已穿透 GC AI 官方博客（Series B 融资公告、Agentic Loops & Graph Engineering 技术架构、In-House Legal Bench 基准、US v. Heppner 保密特权研究、GC AI vs Harvey 对比、Marvell 案例）、Business Wire / Yahoo Finance 2026-11-18 \$40M ARR 新闻稿及 Crunchbase News 创始人专访；微信公众号深思SenseAI仅作触发线索（trigger\_source）。核查纠正二手编译标题两处口径偏差：累计融资为 \$73M（Crunchbase 称近 \$72M）而非标题所写 8000 万美元；10% Fortune 100 未见于官方一手披露。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -54,12 +56,11 @@
   > More than 2,200 companies, including more than 55 of the Forbes Global 2000, now use GC AI. Customers rate it an NPS of 80. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Zscaler · 供应 / 服务（decision1_verified/verified）
-- → Lockheed Martin · 供应 / 服务（decision1_verified/verified）
-- ← Northzone · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）
-- ← [Guillermo Rauch](../people/Guillermo%20Rauch.md) · 投资 / 领投 · Series B Strategic Angel [2025-11-12..至今]（decision1_verified/verified）
-- → Sophos · 供应 / 服务（decision1_verified/verified）
-- → [Vercel](../companies/Vercel.md) · 供应 / 服务（decision1_verified/verified）
-- ← [Scale Venture Partners](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/funds/Scale%20Venture%20Partners.md) · 投资 / 领投 · \$60M · Series B Co-Lead [2025-11-12..至今]（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：触发微信稿件标题宣称拿下 10% 财富百强（Fortune 100）法务部，但在 GC AI 2026-11-18 Business Wire 官方公告、Fortune 500 专题博客及 Crunchbase 专访中仅披露服务 2,200+ 家企业、55+ 家 Forbes Global 2000、300+ 家上市公司及多家 Fortune 500 客户（CDW、Expedia、Lockheed Martin、SiriusXM、Wayfair 等），未披露 Fortune 100 渗透率原文出处。 [线索](https://gc.ai/blog/legal-ai-for-fortune-500-and-global-1000-legal-teams)（关联：[《融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？》](../../blogs/%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md)）
+- `not_disclosed`：GC AI 未公开披露 Team 与 Enterprise 席位具体定价、Contract Intelligence 按文档量计费梯度，以及当前毛利率与多智能体并行循环带来的底层 LLM Token 推理成本结构。 [线索](https://gc.ai/pricing)（关联：[《融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？》](../../blogs/%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md)）
+
+- [《融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？》](../../blogs/%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md)：已穿透 GC AI 官方博客（Series B 融资公告、Agentic Loops & Graph Engineering 技术架构、In-House Legal Bench 基准、US v. Heppner 保密特权研究、GC AI vs Harvey 对比、Marvell 案例）、Business Wire / Yahoo Finance 2026-11-18 \$40M ARR 新闻稿及 Crunchbase News 创始人专访；微信公众号深思SenseAI仅作触发线索（trigger\_source）。核查纠正二手编译标题两处口径偏差：累计融资为 \$73M（Crunchbase 称近 \$72M）而非标题所写 8000 万美元；10% Fortune 100 未见于官方一手披露。

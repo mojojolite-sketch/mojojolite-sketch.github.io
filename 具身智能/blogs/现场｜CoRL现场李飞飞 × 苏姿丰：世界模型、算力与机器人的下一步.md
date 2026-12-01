@@ -28,13 +28,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 针对性追查与回应
 
-三句话直答核心追问：① CoRL（Conference on Robot Learning，机器人学习国际会议） 是 2017 年创刊的机器学习 × 机器人学单轨制顶级会议（OpenReview 双盲公开审稿、PMLR 出版）；② 论文审稿含金量极高（与 RSS 并列具身智能算法/VLA 首发第一梯队，区别于 ICRA/IROS 万人工程硬件展），但本篇李飞飞 × 苏姿丰属于无同行评议的大会炉边谈话，本质是 AMD 宣布 \$8.2B 收购 World Labs（2026-09-28）后 在奥斯汀主场对垒英伟达 Isaac + GR00T 2 + Jetson 的生态联合路演；③ 本工作台此前已在导读层收录 32 篇 顶会相关文章（其中 CoRL 9 篇），本次已将 CoRL Proceedings、RSS、IEEE ICRA、IEEE IROS、IEEE Hot Chips、CVF Open Access 六大同行评议论文集以官方一手原料源（`role=data`）正式补齐至信源库。
-
-![CoRL 2026 顶会坐标与 Atlas × AMD 全栈拆解](assets/corl2026_atlas_amd_conference_matrix.svg)
-
-> [!NOTE]
-> 场景与利益披露（一手溯源）：本文源自微信公众号「具身纪元」记者 Marilyn Liu 在美国得州奥斯汀（Austin, TX）CoRL 2026（第 10 届机器人学习国际会议，2026-11-09 至 11-12） Day 3 主会场的现场旁听速记，上游一手事件为 World Labs 创始人兼 CEO 李飞飞（Fei-Fei Li）主题演讲（Keynote） 与 AMD 董事长兼 CEO 苏姿丰（Lisa Su）炉边对谈（Fireside Chat，主持人为 UT Austin 教授 Peter Stone，开场介绍人为 UT Austin 副教授、李飞飞首位机器人方向博士生 Yuke Zhu）。
-> 关键商业利益背景（本工作台核查）：原文速记未提但决定全场站位的一手事实是——对谈前 44 天（2026-09-28），AMD（Advanced Micro Devices）刚宣布以约 82 亿美元（\$8.2B）全股票交易收购 World Labs（预计 2026 年底交割，交易完成后李飞飞将出任 AMD 执行副总裁兼首席科学家，直接向苏姿丰汇报），且奥斯汀正是 AMD 全球核心工程总部所在地。因此，这场炉边谈话本质上是 AMD × World Labs 准合并体 在英伟达（前一日 Jim Fan 刚在同场发布 GR00T 2 + SimFoundry + Jetson Thor 闭环）腹地争夺具身智能开发者的联合路演，阅读时须严格区分 CoRL 同行评议论文 与 赞助商/高管无审稿炉边谈话 的证据权重。
+- ==CoRL 2026 李飞飞 × 苏姿丰对谈（核心定义）==：本事件为第 10 届机器人学习国际会议（CoRL 2026）Day 3 主会场特邀演讲与炉边对话，围绕 World Labs 空间智能三维世界模型（Atlas）、具身跨形态演化瓶颈及 AMD 云边异构算力基础设施展开生态协同发布。
+- 背景与归属：场景与利益披露（一手溯源）——本文源自微信公众号「具身纪元」记者 Marilyn Liu 在美国得州奥斯汀（Austin, TX）CoRL 2026（2026-11-09 至 11-12）现场的旁听速记，上游一手事件为 World Labs 创始人兼 CEO 李飞飞（Fei-Fei Li）主题演讲（Keynote）与 AMD 董事长兼 CEO 苏姿丰（Lisa Su）炉边对谈（Fireside Chat，主持人为 UT Austin 教授 Peter Stone，开场介绍人为 UT Austin 副教授、李飞飞首位机器人方向博士生 Yuke Zhu）。关键商业利益背景（本工作台核查）：对谈前 44 天（2026-09-28），AMD（Advanced Micro Devices）刚宣布以约 82 亿美元（\$8.2B）全股票交易收购 World Labs（预计 2026 年底交割，交易完成后李飞飞将出任 AMD 执行副总裁兼首席科学家并直接向苏姿丰汇报），且奥斯汀为 AMD 核心工程总部所在地；该场对谈本质上是 AMD × World Labs 准合并体在英伟达（前一日 Jim Fan 刚同场发布 GR00T 2 + SimFoundry + Jetson Thor 闭环）主场腹地争夺具身开发者的联合路演，须严格区分 CoRL 同行评议论文与高管无审稿炉边谈话的证据权重。
+- 核心实证与边界：三句话直答核心追问——① CoRL（Conference on Robot Learning）是 2017 年创刊的机器学习 × 机器人学单轨制顶级学术会议（OpenReview 全公开双盲审稿、PMLR 开放出版）；② 其同行评议论文含金量极高（与 RSS 并列具身算法/VLA 首发第一梯队，区别于 ICRA/IROS 万人工程硬件展），但本篇李飞飞 × 苏姿丰属无同行评议的特邀路演对话；③ 本工作台此前已在导读层收录 32 篇顶会相关文章（含 CoRL 9 篇），本次已将 CoRL Proceedings、RSS、IEEE ICRA、IEEE IROS、IEEE Hot Chips、CVF Open Access 六大同行评议论文集以官方一手原料源（`role=data`）补齐至信源库。阅读边界在于该对谈侧重产业结盟站位与开放异构算力资源信号，不构成经过双盲同行评议的学术实证。
 
 ---
 
@@ -112,6 +108,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ---
 
 ### 四、同场横向对账：CoRL 2026 Day 2（英伟达 Jim Fan）vs Day 3（李飞飞 × 苏姿丰）
+
+![机制横向对比：英伟达阵营 vs AMD × World Labs 阵营](assets/auto_fcb359fd_matrix.svg)
 
 结合本工作台前一日刚完成核查的 [Jim Fan CoRL 2026 演讲导读](./%E7%8E%B0%E5%9C%BA%EF%BD%9CJim%20Fan%20CoRL%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E5%AF%92%E5%86%AC%EF%BC%8C%E8%BF%99%E6%98%AF%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%A4%8F%E5%A4%A9.md)，今年奥斯汀 CoRL 主舞台实际上演了 具身智能底层基础设施的两大阵营正面对垒（本工作台推断）：
 

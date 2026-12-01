@@ -7,14 +7,10 @@
 - 关联账号与官方入口：
   - Podcast Site（Colossus (Invest Like the Best)）：[机构／作者主页](https://colossus.com/) · 登记对象 `digest-publisher-b0f65163fe29bd344b71079c` — Colossus 音频研究矩阵
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Patrick O'Shaughnessy · 创立（rule_verified/verified）
 
-- `unavailable`：Colossus 官方页面完整逐字稿受登录墙限制且 YouTube 页面为动态渲染壳，本次通过 WhipScribe 基于官方 Megaphone 音频的 14,229 词转录稿完成全文取证（少数语音识别拼写误差如 Devon 已按官方名词纠偏）；花旗 2026 年节省 15 亿美元的财报电话会原文及 10 月预计合 25 万 PR 的 8 万人大银行实名台账未公开取得。 [线索](https://colossus.com/episode/the-race-to-patch-the-world)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
-- `not_disclosed`：Cognition 未披露内部「工程人数翻倍、合并 PR 涨 20 倍、人均 10 倍」与「90% 用量来自自动触发」的精确起止基数与 PR 粒度加权口径，亦未公开单美元 8–15x ROI 的第三方审计明细及算力长期合同金额。 [线索](https://cognition.com/blog/swe-2-1)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
-
-- [《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)：已沿微信公众号「Max的AI深聊」（2026-11-26）穿透至 Invest Like the Best 第 502 期官方节目页（colossus.com，2026-11-24）、基于官方 Megaphone 音频的 14,229 词 WhipScribe 完整逐字稿，并交叉核验 Cognition 官方博客（SWE-2.1、Devin Security、FrontierCode 2.0、Corridor 并购）；核实并无同期重复导读（与 2026-11-27《快速冲击 750 亿美元估值，Cognition凭什么？》分属不同一手事件源），补全高管团队（Alex Stamos / Paul Grewal / Chris Degnan）、客户（Citigroup / Mercedes-Benz）与算力融资逻辑；Colossus 登录墙后原站逐字稿及花旗电话会原件按未获取/未披露登记缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,6 +30,11 @@
   > Receive our quarterly print magazine and private audio experience. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Patrick O'Shaughnessy · 创立（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Colossus 官方页面完整逐字稿受登录墙限制且 YouTube 页面为动态渲染壳，本次通过 WhipScribe 基于官方 Megaphone 音频的 14,229 词转录稿完成全文取证（少数语音识别拼写误差如 Devon 已按官方名词纠偏）；花旗 2026 年节省 15 亿美元的财报电话会原文及 10 月预计合 25 万 PR 的 8 万人大银行实名台账未公开取得。 [线索](https://colossus.com/episode/the-race-to-patch-the-world)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
+- `not_disclosed`：Cognition 未披露内部「工程人数翻倍、合并 PR 涨 20 倍、人均 10 倍」与「90% 用量来自自动触发」的精确起止基数与 PR 粒度加权口径，亦未公开单美元 8–15x ROI 的第三方审计明细及算力长期合同金额。 [线索](https://cognition.com/blog/swe-2-1)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
+
+- [《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)：已沿微信公众号「Max的AI深聊」（2026-11-26）穿透至 Invest Like the Best 第 502 期官方节目页（colossus.com，2026-11-24）、基于官方 Megaphone 音频的 14,229 词 WhipScribe 完整逐字稿，并交叉核验 Cognition 官方博客（SWE-2.1、Devin Security、FrontierCode 2.0、Corridor 并购）；核实并无同期重复导读（与 2026-11-27《快速冲击 750 亿美元估值，Cognition凭什么？》分属不同一手事件源），补全高管团队（Alex Stamos / Paul Grewal / Chris Degnan）、客户（Citigroup / Mercedes-Benz）与算力融资逻辑；Colossus 登录墙后原站逐字稿及花旗电话会原件按未获取/未披露登记缺口。

@@ -7,16 +7,7 @@
 - 关联账号与官方入口：
   - Official Site（Australian Institute of Sport (AIS)）：[机构／作者主页](https://www.ausport.gov.au/) · 登记对象 `digest-publisher-087dfdfee7bbb50a524510fb` — 澳大利亚体育学院官方运动营养与补剂分级框架发布主体
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：PepsiCo 官方产品成分数据库（pepsicoproductfacts.com / gatorade.com）返回 HTTP 403 反爬拦截，未完成自动化页面归档；标准版佳得乐（12 fl oz 含 0 mg 咖啡因、160 mg 钠、22 g 碳水）数值经公开检索核实后暂缺本地 HTML 原件快照。 [线索](https://www.pepsicoproductfacts.com/Home/Product?formula=33877*03*01-01&form=RTD&size=12)（关联：[《@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立》](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)）
-- `not_disclosed`：作者未提供支持“周期性高油饮食促进碳水与蛋白足量摄入并提升长期减脂/训练依从性”的人体随机对照试验或定量营养追踪记录，该主张目前仅属个人训练经验观察。 [线索](https://x.com/qzhxjhj/status/2124441238908878981)（关联：[《@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立》](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)）
-
-- [《@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立》](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)：已穿透核查原文引用的运动生理学一级共识与商业饮料配方数据（AIS Group A 运动饮料官方指南 PDF、ISSN 2017 营养时机立场声明 PMID 28919842、ACSM 2007 补液立场声明 PMID 17277604 及标准版佳得乐公开成分），纠正原文对佳得乐含咖啡因及慢性肾上腺疲劳的事实/概念混淆，并界定减脂与增肌高消耗场景的适用边界。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)
 
@@ -32,3 +23,13 @@
 
 - AIS Sports Supplement Framework: Sports Drinks (Group A Carbohydrate-Electrolyte Drinks)（Australian Institute of Sport (AIS)）· [原站](https://www.ausport.gov.au/ais/nutrition/supplements/group_a) · [本地原件](../../../../raw/11240f2a97ea42b4746d742d3b9dfcbf3d3ec589ea758cab63494beaff60b7ee) · 版本 `digest-material-11240f2a97ea42b4746d742d3b9dfcbf3d3ec589ea758cab63494beaff60b7ee@1`
   > AIS SPORTS SUPPLEMENT FRAMEWORK SPORTS DRINKS | GROUP A (CARBOHYDRATE-ELECTROLYTE DRINKS) What is it? — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：PepsiCo 官方产品成分数据库（pepsicoproductfacts.com / gatorade.com）返回 HTTP 403 反爬拦截，未完成自动化页面归档；标准版佳得乐（12 fl oz 含 0 mg 咖啡因、160 mg 钠、22 g 碳水）数值经公开检索核实后暂缺本地 HTML 原件快照。 [线索](https://www.pepsicoproductfacts.com/Home/Product?formula=33877*03*01-01&form=RTD&size=12)（关联：[《@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立》](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)）
+- `not_disclosed`：作者未提供支持“周期性高油饮食促进碳水与蛋白足量摄入并提升长期减脂/训练依从性”的人体随机对照试验或定量营养追踪记录，该主张目前仅属个人训练经验观察。 [线索](https://x.com/qzhxjhj/status/2124441238908878981)（关联：[《@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立》](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)）
+
+- [《@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立》](../../blogs/%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)：已穿透核查原文引用的运动生理学一级共识与商业饮料配方数据（AIS Group A 运动饮料官方指南 PDF、ISSN 2017 营养时机立场声明 PMID 28919842、ACSM 2007 补液立场声明 PMID 17277604 及标准版佳得乐公开成分），纠正原文对佳得乐含咖啡因及慢性肾上腺疲劳的事实/概念混淆，并界定减脂与增肌高消耗场景的适用边界。

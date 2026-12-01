@@ -26,7 +26,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-- ==核心结论==：该期 8 条行业日报（2026-10-30，来源汇编号 SourceMind）经上游论文与官方产品页逐条穿透，产业主线体现为三股架构分化同步推进：数据标注细粒度化（Scale AI FineART 53.4 万条子任务、1,718 小时）、轻量评估器替代高价前沿模型（Nua Artificer 4B）与异构世界模型结合（PRIME W0 真机 78.1% vs 69.1%）；与此同时，AcrossDEX 1.0 仅停留在 Genesis 物理仿真（未做真机实测）、Bleu Robotics 缺乏第三方测试验证、OpenAI（Sam Altman / John Collison Cheeky Pint 访谈）与 Logan Olson 的原帖均未能穿透获取完整原件，八条资讯必须按证据分层对待。
+- ==2026-10-30 具身智能行业日报是什么（核心定义）==：本篇对 SourceMind 汇编的 8 条行业日报（2026-10-30）执行上游论文与官方产品页逐条穿透，覆盖 Scale AI FineART 密集子任务数据集、PRIME W0 异步世界模型、AcrossDEX 1.0 灵巧手跨构型迁移、Nua Artificer 4B 轻量评估器、破壳机器人 RoboAPI、Bleu Robotics 融资以及 OpenAI 与 Logan Olson 动态，揭示当前具身基模正沿数据标注细粒度化、低成本奖励评估与异构世界模型前瞻三条路径并行演进。
+- 背景与归属：汇总信息源自二手信源 SourceMind（2026-10-30），各条目原发主体涵盖商业数据与标注平台（Scale AI & Hugging Face）、科研机构与创企（PRIME W0、AcrossDEX 1.0、破壳机器人、Nua、Bleu Robotics）及播客/社媒披露（Sam Altman 在 John Collison 主持的 Cheeky Pint 访谈、Logan Olson），分别承载生态标准卡位、开发者获客、融资公关或科研成果发表等不同利益诉求。
+- 核心实证与边界：上游核查显示关键进展集中于三组实证结果——FineART 提供 53.4 万条子任务标注与 1,718 小时双臂示范、Nua Artificer 以 4B 参数承担机器人视频进度评估替代高价前沿模型、PRIME W0 真机评测录得 78.1% 对比基线 69.1%；边界方面，8 条资讯需按证据等级分层采信，AcrossDEX 1.0 仅完成 Genesis 物理仿真（未做真机实测），Bleu Robotics 的少样本部署宣称缺乏第三方独立测试，而 OpenAI 建厂构想与 Logan Olson 演示的原件均未能穿透获取完整一手出处。
 
 #### 一、业务切口与核心机制
 

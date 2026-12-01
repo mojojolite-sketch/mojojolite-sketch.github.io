@@ -7,14 +7,10 @@
 - 关联账号与官方入口：
   - Official Website（Technical University of Munich (TUM)）：[机构／作者主页](https://www.tum.de/) · 登记对象 `digest-publisher-4b32731410bb950f08b71fb5` — 通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [NEURA Robotics](../companies/NEURA%20Robotics.md) · 在慕尼黑共建 TUM RoboGym 机器人研究训练中心 [2026-10-22..至今]（decision1_verified/verified）
 
-- `not_disclosed`：NEURA 官网及 Neuron AI / 4NE1 Gen 4 产品页均未公布任何量化任务成功率、推理延迟（ms）或 Time-to-Skill 基准评分，亦未披露 4NE1 Gen 4 售价、批量交付日期与工业 MTBF 实测；目前仅上代 Gen 3.5 在预订页挂出税前 €98,000 估价。（关联：[《特斯拉对手来了！估值近500亿的德国机器人，高通、英伟达都投了》](../../blogs/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E6%9D%A5%E4%BA%86%EF%BC%81%E4%BC%B0%E5%80%BC%E8%BF%91500%E4%BA%BF%E7%9A%84%E5%BE%B7%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E9%AB%98%E9%80%9A%E3%80%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%BD%E6%8A%95%E4%BA%86.md)）
-- `unavailable`：媒体提及 NEURA Robotics 约 \$7B 估值与 David Reger 个人财富报道据传引自 Bloomberg 付费墙原文，无法直接抓回一手文本验证；另 NEURA 官网（2026-10-22）与慕尼黑工业大学官网（2026-10-23）发布 TUM RoboGym 新闻日期相差 1 天。（关联：[《特斯拉对手来了！估值近500亿的德国机器人，高通、英伟达都投了》](../../blogs/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E6%9D%A5%E4%BA%86%EF%BC%81%E4%BC%B0%E5%80%BC%E8%BF%91500%E4%BA%BF%E7%9A%84%E5%BE%B7%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E9%AB%98%E9%80%9A%E3%80%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%BD%E6%8A%95%E4%BA%86.md)）
-
-- [《特斯拉对手来了！估值近500亿的德国机器人，高通、英伟达都投了》](../../blogs/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E6%9D%A5%E4%BA%86%EF%BC%81%E4%BC%B0%E5%80%BC%E8%BF%91500%E4%BA%BF%E7%9A%84%E5%BE%B7%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E9%AB%98%E9%80%9A%E3%80%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%BD%E6%8A%95%E4%BA%86.md)：保留原有 4 份 NEURA/TUM 官方文献（Neuron AI 2026-10-14、TUM RoboGym 2026-10-22、TUM 官方新闻 2026-10-23、Series C 2026-06-10），并新抓取《4NE1 Gen 4 产品规格页》（180 cm / 80 kg 减重 20% / 5 km/h / 10-20 kg 负载）、《4NE1 Gen 3.5 预订页》（明确官网唯一公开报价为上一代 €98,000）与《RWTH Aachen NEURA Gym 公告》（2026-07-22，10 座在建/5 座 2026 年底投运）。严格保留未解缺口：Neuron AI 零量化评测与延迟数据、Gen 4 未公开定价与交付日期、Bloomberg \$7B 估值因付费墙无法独立查证，以及 NEURA 与 TUM 对慕尼黑开园相差 1 天的时间戳差异。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,6 +30,11 @@
   > TUM opens its Convergence Center and TUM RoboGym powered by NEURA at Munich Airport. Students, researchers and industry partners come together to develop tomorrow’s technologies. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [NEURA Robotics](../companies/NEURA%20Robotics.md) · 在慕尼黑共建 TUM RoboGym 机器人研究训练中心 [2026-10-22..至今]（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：NEURA 官网及 Neuron AI / 4NE1 Gen 4 产品页均未公布任何量化任务成功率、推理延迟（ms）或 Time-to-Skill 基准评分，亦未披露 4NE1 Gen 4 售价、批量交付日期与工业 MTBF 实测；目前仅上代 Gen 3.5 在预订页挂出税前 €98,000 估价。（关联：[《特斯拉对手来了！估值近500亿的德国机器人，高通、英伟达都投了》](../../blogs/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E6%9D%A5%E4%BA%86%EF%BC%81%E4%BC%B0%E5%80%BC%E8%BF%91500%E4%BA%BF%E7%9A%84%E5%BE%B7%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E9%AB%98%E9%80%9A%E3%80%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%BD%E6%8A%95%E4%BA%86.md)）
+- `unavailable`：媒体提及 NEURA Robotics 约 \$7B 估值与 David Reger 个人财富报道据传引自 Bloomberg 付费墙原文，无法直接抓回一手文本验证；另 NEURA 官网（2026-10-22）与慕尼黑工业大学官网（2026-10-23）发布 TUM RoboGym 新闻日期相差 1 天。（关联：[《特斯拉对手来了！估值近500亿的德国机器人，高通、英伟达都投了》](../../blogs/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E6%9D%A5%E4%BA%86%EF%BC%81%E4%BC%B0%E5%80%BC%E8%BF%91500%E4%BA%BF%E7%9A%84%E5%BE%B7%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E9%AB%98%E9%80%9A%E3%80%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%BD%E6%8A%95%E4%BA%86.md)）
+
+- [《特斯拉对手来了！估值近500亿的德国机器人，高通、英伟达都投了》](../../blogs/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E6%9D%A5%E4%BA%86%EF%BC%81%E4%BC%B0%E5%80%BC%E8%BF%91500%E4%BA%BF%E7%9A%84%E5%BE%B7%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E9%AB%98%E9%80%9A%E3%80%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%83%BD%E6%8A%95%E4%BA%86.md)：保留原有 4 份 NEURA/TUM 官方文献（Neuron AI 2026-10-14、TUM RoboGym 2026-10-22、TUM 官方新闻 2026-10-23、Series C 2026-06-10），并新抓取《4NE1 Gen 4 产品规格页》（180 cm / 80 kg 减重 20% / 5 km/h / 10-20 kg 负载）、《4NE1 Gen 3.5 预订页》（明确官网唯一公开报价为上一代 €98,000）与《RWTH Aachen NEURA Gym 公告》（2026-07-22，10 座在建/5 座 2026 年底投运）。严格保留未解缺口：Neuron AI 零量化评测与延迟数据、Gen 4 未公开定价与交付日期、Bloomberg \$7B 估值因付费墙无法独立查证，以及 NEURA 与 TUM 对慕尼黑开园相差 1 天的时间戳差异。

@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 深度拆解与复核
 
-- ==核心结论==：加州理工学院（Caltech：Lizhi Yang、Fengze Xie、Yuyang Wang、Yisong Yue、Aaron D. Ames）与佐治亚理工学院（Georgia Tech：Lu Gan）在 SuperMimic 公开两天后推出 MorphMimic（v0.1 2026-10-29），基于对 SuperMimic 的独立复现，首次让 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) Unitree G1（33.3 kg）、智元 AgiBot X2 Ultra（43.5 kg）与加速进化 Booster T2（42.0 kg）三种异构人形机器人共用同一个可微世界模型、同一套策略编码/解码器权重及五点稀疏接口。在 BONES-SEED 与 NVIDIA SOMA Retargeter（提交 cbdb2b4）构建的 128,786 段共同动作集上，统一策略在全部 6 组「机型 × 指令接口」的均值归一化回报与单机专用策略之差均严格收敛在预设 0.02 容差内（最大差距 0.0181），三机型全动作存活率均超 99.7%（99.747%–99.891%），并在真实 Unitree G1 上完成舞蹈、行走与 PICO 遥操作零样本部署；但跨三机联合训练消耗 16.3 GPU-h，反高于三套独立专用模型的合计 13.9 GPU-h（多约 17%），且尚未对未参与联合训练的第四种人形本体验证零样本泛化。
+- ==MorphMimic 是什么（核心定义）==：加州理工学院（Caltech）与佐治亚理工学院（Georgia Tech）在 SuperMimic 公开两天后独立复现并推出的跨形态人形全身控制框架（v0.1，2026-10-29），通过规范化身体表征、125 维形态条件向量与 FiLM 调制，首次使 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) Unitree G1（33.3 kg）、智元 AgiBot X2 Ultra（43.5 kg）与加速进化 Booster T2（42.0 kg）三种异构人形共享同一个可微世界模型、同一套策略编解码权重及五点稀疏接口。
+- 背景与归属：由 Caltech（Lizhi Yang、Fengze Xie、Yuyang Wang、Yisong Yue、Aaron D. Ames）与 Georgia Tech（Lu Gan）团队发布技术报告与项目页（获陶氏化学项目 #227027AW 资助）；中文触发线索为 SourceMind 2026-10-25 编译稿，本条目全部数据经原论文图表与附录直接核验。
+- Empirical 核心结果与实证边界：在由 BONES-SEED 与 NVIDIA SOMA Retargeter（提交 cbdb2b4）构建的 128,786 段共同动作集上，统一策略在全部 6 组「机型 × 指令接口」的均值归一化回报与单机专用模型之差均严格收敛在预设 0.02 容差内（最大差距 0.0181），三机型全动作存活率均超 99.7%（99.747%–99.891%），并在真实 Unitree G1 上实现舞蹈、行走与 PICO 遥操作零样本部署；主要约束在于三机联合训练消耗 16.3 GPU-h，反高于三套独立专用模型合计的 13.9 GPU-h（高出约 17%），且尚未对未参与联合训练的第四种人形本体验证零样本泛化。
 
 #### 一、业务切口与核心机制
 

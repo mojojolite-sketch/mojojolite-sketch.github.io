@@ -13,14 +13,11 @@
 - 覆盖领域与代表观点：专注苹果硬件路线图、AI 加速卡、存储价格周期（DRAM/NAND/HBM）及太空算力产业链。2026 年 11 月在黄仁勋辞任 CEO 后将英伟达评级下调至持有（目标价由 \$235 调降至 \$188），测算 SpaceX 至 2028 年可部署约 1 万台 Vera Rubin Kessel 机柜，并在 11 月 26 日专题报告中下调 2027 年 DRAM 涨幅预测并提出 2028 年常规 DRAM 均价 \$8/GB 基准情景（[X 账号](https://x.com/sssjeffpu) · [Longbridge 研报纪要](https://longbridge.com/en/news/306912924)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [广发证券（GF Securities）](../companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) · 任职 / 隶属 · Head of Overseas Technology and Communication Research (GF Securities Hong Kong)（rule_verified/verified）
+- → Haitong International Securities · 任职 / 隶属 · Former Tech Analyst（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `unavailable`：广发证券（GF Securities）香港 2026-11-26 机构版原始 PDF 研报属付费客户闭源分发，@sssjeffpu X 账号未公开原件；TrendForce 2026-11-25 官方新闻稿已取回完整正文（\$1.15T DRAM / \$419.3B NAND），但完整分品类价格表属付费会员数据，与各原厂 LTA 锁价地板条款均待后续季报交叉核验。 [线索](https://www.trendforce.com/presscenter/news/20261125-13321.html)（关联：[《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)）
-
-- [《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)：广发证券（香港）海外科技研究主管 Jeff Pu 蒲得宇在 2026-11-26 内存专题报告中采纳 TrendForce 2026-11-25 行业判断，将 2027 年四个季度传统 DRAM 合约价环比涨幅预测从 10%/7%/5%/3% 下调至 6%/3%/0%/0%（全年累计约 +9%，下半年持平），主因中国云厂受 GPU 供应受限削减非 LTA 服务器 DRAM 订单（约影响全球需求 1%，被北美 CSP 增量吸收）及消费电子（PC/手机）降配。报告估算 2026/2027/2028 年 DRAM 供需缺口仍维持 -5%/-5%/-4%，并首次给出 2028 年三情景定价：悲观/基准/乐观分别对应常规 DRAM \$4.0/\$8.0/\$12.0 per GB（较 2027 年基准 \$16/GB 分别下跌 75%/50%/25%，对应行业毛利率 60%/80%/87%），HBM 则为 \$20.7/\$23.7/\$29.6 per GB（较 2027 年 \$29.6/GB 变化 -30%/-20%/0%，毛利率 67%/73%/78%），对应 Micron 2028 年 EPS \$54/\$124/\$194、SK Hynix EPS \$15/\$30/\$42。尽管预期 2028 年价格均值回归，广发证券仍对 Micron、SK Hynix 与 Samsung Electronics 维持建设性看法（依托潜在减产托底 LTA 地板价）。
-- [《Nvidia attempts to rebound after Huang's resignation; GF joins the downgrade parade》](../../blogs/Nvidia%20attempts%20to%20rebound%20after%20Huang%27s%20resignation%3B%20GF%20joins%20the%20downgrade%20parade.md)：广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性。同期蒲得宇在 2026-11-11 发布的太空算力产业链研报中还预测 SpaceX 到 2028 年有望部署约 10,000 台基于 Nvidia Vera Rubin 架构的 9U 紧凑型 Kessel 机柜（单机柜 72 颗 R…
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -51,7 +48,11 @@
   > 【信源巡检核心摘要】 广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性。 — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [广发证券（GF Securities）](../companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) · 任职 / 隶属 · Head of Overseas Technology and Communication Research (GF Securities Hong Kong)（rule_verified/verified）
-- → Haitong International Securities · 任职 / 隶属 · Former Tech Analyst（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：广发证券（GF Securities）香港 2026-11-26 机构版原始 PDF 研报属付费客户闭源分发，@sssjeffpu X 账号未公开原件；TrendForce 2026-11-25 官方新闻稿已取回完整正文（\$1.15T DRAM / \$419.3B NAND），但完整分品类价格表属付费会员数据，与各原厂 LTA 锁价地板条款均待后续季报交叉核验。 [线索](https://www.trendforce.com/presscenter/news/20261125-13321.html)（关联：[《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)）
+
+- [《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)：广发证券（香港）海外科技研究主管 Jeff Pu 蒲得宇在 2026-11-26 内存专题报告中采纳 TrendForce 2026-11-25 行业判断，将 2027 年四个季度传统 DRAM 合约价环比涨幅预测从 10%/7%/5%/3% 下调至 6%/3%/0%/0%（全年累计约 +9%，下半年持平），主因中国云厂受 GPU 供应受限削减非 LTA 服务器 DRAM 订单（约影响全球需求 1%，被北美 CSP 增量吸收）及消费电子（PC/手机）降配。报告估算 2026/2027/2028 年 DRAM 供需缺口仍维持 -5%/-5%/-4%，并首次给出 2028 年三情景定价：悲观/基准/乐观分别对应常规 DRAM \$4.0/\$8.0/\$12.0 per GB（较 2027 年基准 \$16/GB 分别下跌 75%/50%/25%，对应行业毛利率 60%/80%/87%），HBM 则为 \$20.7/\$23.7/\$29.6 per GB（较 2027 年 \$29.6/GB 变化 -30%/-20%/0%，毛利率 67%/73%/78%），对应 Micron 2028 年 EPS \$54/\$124/\$194、SK Hynix EPS \$15/\$30/\$42。尽管预期 2028 年价格均值回归，广发证券仍对 Micron、SK Hynix 与 Samsung Electronics 维持建设性看法（依托潜在减产托底 LTA 地板价）。
+- [《Nvidia attempts to rebound after Huang's resignation; GF joins the downgrade parade》](../../blogs/Nvidia%20attempts%20to%20rebound%20after%20Huang%27s%20resignation%3B%20GF%20joins%20the%20downgrade%20parade.md)：广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性。同期蒲得宇在 2026-11-11 发布的太空算力产业链研报中还预测 SpaceX 到 2028 年有望部署约 10,000 台基于 Nvidia Vera Rubin 架构的 9U 紧凑型 Kessel 机柜（单机柜 72 颗 R…

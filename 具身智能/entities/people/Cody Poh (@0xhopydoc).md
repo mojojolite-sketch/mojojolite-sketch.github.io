@@ -13,14 +13,11 @@
 - 投研主业与产出：聚焦 Web3 基础设施、物理 AI 与去中心化机器人数据基建投资（Pantera 曾领投 OpenMind \$2,000 万融资）；与合伙人 Cosmo Jiang 合著 Pantera 机器人行业调研报告《Machines Have Entered The Loop》，并在 [X 长文](https://x.com/0xhopydoc/status/2126359696009241078) 中系统拆解具身数据采集行业规模、数据上游化机制与寡头收敛逻辑。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → McKinsey & Company · 任职 / 隶属 · Consultant（曾任） [已离任/曾任]（rule_verified/verified）
+- → Pantera Capital · 任职 / 隶属 · Investment Analyst（rule_verified/verified）
 
-- `not_disclosed`：原帖未披露「市场龙头年化收入对应当前投入约 4 亿美元」的具体供应商拆分、ARR 与一次性现货交付占比，亦未区分多模态外包商（如 micro1 / Scale）中 LLM 后训练与纯具身采集的收入口径。 [线索](https://x.com/0xhopydoc/status/2126359696009241078)（关联：[《@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。》](../../blogs/%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md)）
-- `pending_verification`：「数据上游化（部署期后训练数据回送预训练）可长期维持第三方外包需求」假设尚未核验商业部署车队回流（Fleet Flywheel）与实验室自建管线（如 Generalist AI）对第三方外包的实际替代斜率。 [线索](https://x.com/0xhopydoc/status/2126359696009241078)（关联：[《@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。》](../../blogs/%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md)）
-
-- [《@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。》](../../blogs/%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md)：已完成 @0xhopydoc (Cody Poh) X 长文《机器人数据采集行业格局思考》一手全文入库、主体现网关系建档（Cody Poh -\> Pantera Capital / 前 McKinsey）与库内数采专题（Maxinsights、Eidon AI、Generalist AI、micro1）定量交叉核查；受篇幅所限原文未公开 4 亿美元收入口径拆分，已列为 not\_disclosed 缺口，并将『数据上游化抵御车队回流替代』标为 pending\_verification。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,7 +37,11 @@
   > 【作者简介 @0xhopydoc (Cody Poh)】：investing @panteracapital | prev @mckinsey（粉丝数：3610） — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → McKinsey & Company · 任职 / 隶属 · Consultant（曾任） [已离任/曾任]（rule_verified/verified）
-- → Pantera Capital · 任职 / 隶属 · Investment Analyst（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：原帖未披露「市场龙头年化收入对应当前投入约 4 亿美元」的具体供应商拆分、ARR 与一次性现货交付占比，亦未区分多模态外包商（如 micro1 / Scale）中 LLM 后训练与纯具身采集的收入口径。 [线索](https://x.com/0xhopydoc/status/2126359696009241078)（关联：[《@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。》](../../blogs/%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md)）
+- `pending_verification`：「数据上游化（部署期后训练数据回送预训练）可长期维持第三方外包需求」假设尚未核验商业部署车队回流（Fleet Flywheel）与实验室自建管线（如 Generalist AI）对第三方外包的实际替代斜率。 [线索](https://x.com/0xhopydoc/status/2126359696009241078)（关联：[《@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。》](../../blogs/%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md)）
+
+- [《@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。》](../../blogs/%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md)：已完成 @0xhopydoc (Cody Poh) X 长文《机器人数据采集行业格局思考》一手全文入库、主体现网关系建档（Cody Poh -\> Pantera Capital / 前 McKinsey）与库内数采专题（Maxinsights、Eidon AI、Generalist AI、micro1）定量交叉核查；受篇幅所限原文未公开 4 亿美元收入口径拆分，已列为 not\_disclosed 缺口，并将『数据上游化抵御车队回流替代』标为 pending\_verification。

@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-> 口径与利益披露：本导读由触发线索 [SourceMind 微信公众号编译稿](https://mp.weixin.qq.com/s/5MNBdycw_d3VkBheGfKmPw) 穿透至上游一手信源完成核查——南洋理工大学 MMLab@NTU（S-Lab）于 2026-11-26 提交的 [arXiv:2611.36564v1 论文](https://arxiv.org/abs/2611.36564)、[LEAP 官方项目主页](https://lean-as-policy.github.io/) 与 [GitHub 仓库 WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)。论文通信作者为刘子纬（Ziwei Liu），第一作者为在读博士生 Weichen Fan，全部 7 位作者（Weichen Fan、Kairui Hu、Haiwen Diao、Siyuan Hu、Ziyi Wang、Ziqi Huang、Ziwei Liu）均署名同一实验室；需注意公号原稿撰写时标注论文“即将上线”，而当前 arXiv 与 Hugging Face 已正式发布。公开仓库源码目前尚未放出（Code coming soon），仿真基线对比直接引用榜单历史成绩而未同机重跑。
+- ==LEAP（Lean-as-Policy）是什么（核心定义）==：LEAP 是一种在机械臂运动前先做形式化验证的控制范式，语言模型仅基于共享物理定律库（LeapLib，Lean 4）编写包含允许动作族的形式化约束程序，经编译器类型检查、区间可行性认证与目标函数择优后再下发指令，从而替代「先预测单条轨迹再执行试错」带来的分布外失控隐患。
+- 背景与归属：口径与利益披露：本导读由触发线索 [SourceMind 微信公众号编译稿](https://mp.weixin.qq.com/s/5MNBdycw_d3VkBheGfKmPw) 穿透至上游一手信源完成核查——南洋理工大学 MMLab@NTU（S-Lab）于 2026-11-26 提交的 [arXiv:2611.36564v1 论文](https://arxiv.org/abs/2611.36564)、[LEAP 官方项目主页](https://lean-as-policy.github.io/) 与 [GitHub 仓库 WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)。论文通信作者为刘子纬（Ziwei Liu），第一作者为在读博士生 Weichen Fan，全部 7 位作者（Weichen Fan、Kairui Hu、Haiwen Diao、Siyuan Hu、Ziyi Wang、Ziqi Huang、Ziwei Liu）均署名同一实验室；需注意公号原稿撰写时标注论文“即将上线”，而当前 arXiv 与 Hugging Face 已正式发布。
+- Empirical 核心结果与实证边界：PiPER 机械臂三类多步容器转移真机测试合计成功 13/15 次（直接输出末端目标的 GPT-6 Astra 为 5/15），30 条已录制人类遥操作轨迹的执行前成败判别准确率为 30/30（GPT-6 Astra 仅 2/30）；基于 Claude Opus 5.5 的 200 例 LIBERO-PRO 扰动评测集上，单次开环成功率为 61.5%，加入一轮冲突归因重规划后达 95.0%（直出末端目标为 48.0%）。实证边界包括公开仓库源码尚未放出（Code coming soon）、仿真基线直接引用榜单历史成绩未同机重跑，以及当感知信念区间过宽无法完成全称鲁棒验证时需降级为 256 次抽样概率准入。
 
 ### 一、业务切口与核心机制
 

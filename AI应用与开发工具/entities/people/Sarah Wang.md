@@ -14,14 +14,11 @@
 - 投资与研究方向：覆盖企业软件、AI 基础设施与应用层（代表投资与董事席位含 Wiz、Hex、Sourcegraph、Crossbeam 与 Character.AI），并参与主讲 State of Markets（Sep 2026）（[a16z 主页](https://a16z.com/author/sarah-wang/) · [State of Markets](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner, Growth Fund（rule_verified/verified）
+- → TA Associates · 任职 / 隶属 · Vice President（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `not_disclosed`：企业级多人协同（Multiplayer）Agent 工作流从单席位按量计费转向按结果（Outcome-based）计费后的净金额留存率（NDR）跨行业分布尚未在报告中披露。 [线索](https://a16z.com/state-of-markets-report-2)（关联：[《The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure》](../../blogs/The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md)）
-- `unavailable`：YouTube 视频（lr3hNhA0IfQ 与 krnwd0UONP8）自动字幕接口受限于 IP 频控未拉取原始逐字句级时间戳，部分口语引述通过 State of Markets Sep 2026 88 页官方 PDF 与公开播客结构化纪要交叉核对。 [线索](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)（关联：[《The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure》](../../blogs/The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md)）
-
-- [《The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure》](../../blogs/The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md)：已抓取并升级原 stub（e78fd425）为完整官方文本快照，同时补齐并归档 a16z 官网四份一手信源：《The \$1 Trillion AI Buildout | State of Markets》（2026-09-30，David George / Sarah Wang / Alex Immerman / Santiago Rodriguez）、《State of Markets Report Sep 2026》88 页完整 PDF 文本、Raghu Raghuram《AI, Robotics, and the Rebirth of Infrastructure》（2025-10-27）及 David George《There are only two paths left for software》（2026-03-23）。核查纠偏两处口径：其一，原站将两期不同年份播客并标题呈现，本文严格还原两期独立嘉宾与发布日；其二，将 2% 渗透率精准拆解为「S&P 500 企业 69% 已上线 vs 仅 2% 实现持续指标追踪」及「仅 ~2% 美国家庭付费订阅 AI」，并建立 a16z、Raghu Raghuram、David George、Sarah Wang、Martin Casado、VMware、Broadcom、Nicira、Anduril、NVIDIA 实体关系边。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,7 +36,11 @@
   > Important Disclosures This presentation is provided for informational purposes only. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner, Growth Fund（rule_verified/verified）
-- → TA Associates · 任职 / 隶属 · Vice President（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：企业级多人协同（Multiplayer）Agent 工作流从单席位按量计费转向按结果（Outcome-based）计费后的净金额留存率（NDR）跨行业分布尚未在报告中披露。 [线索](https://a16z.com/state-of-markets-report-2)（关联：[《The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure》](../../blogs/The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md)）
+- `unavailable`：YouTube 视频（lr3hNhA0IfQ 与 krnwd0UONP8）自动字幕接口受限于 IP 频控未拉取原始逐字句级时间戳，部分口语引述通过 State of Markets Sep 2026 88 页官方 PDF 与公开播客结构化纪要交叉核对。 [线索](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)（关联：[《The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure》](../../blogs/The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md)）
+
+- [《The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure》](../../blogs/The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md)：已抓取并升级原 stub（e78fd425）为完整官方文本快照，同时补齐并归档 a16z 官网四份一手信源：《The \$1 Trillion AI Buildout | State of Markets》（2026-09-30，David George / Sarah Wang / Alex Immerman / Santiago Rodriguez）、《State of Markets Report Sep 2026》88 页完整 PDF 文本、Raghu Raghuram《AI, Robotics, and the Rebirth of Infrastructure》（2025-10-27）及 David George《There are only two paths left for software》（2026-03-23）。核查纠偏两处口径：其一，原站将两期不同年份播客并标题呈现，本文严格还原两期独立嘉宾与发布日；其二，将 2% 渗透率精准拆解为「S&P 500 企业 69% 已上线 vs 仅 2% 实现持续指标追踪」及「仅 ~2% 美国家庭付费订阅 AI」，并建立 a16z、Raghu Raghuram、David George、Sarah Wang、Martin Casado、VMware、Broadcom、Nicira、Anduril、NVIDIA 实体关系边。

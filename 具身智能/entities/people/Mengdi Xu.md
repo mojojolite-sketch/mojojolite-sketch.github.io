@@ -14,13 +14,12 @@
 - 代表成果与入口：指导 [Liu Cao](Liu%20Cao.md) 与 [Ruoqu Chen](Ruoqu%20Chen.md) 发表 Weave（[arXiv:2609.16683](https://arxiv.org/abs/2609.16683)），打通人—物交互动捕到 Unitree G1 29+12 自由度协同追踪并开源约 9,000 条接触轨迹，详见 [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Mengdi)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · Postdoctoral Researcher (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
+- → Tsinghua University IIIS · 任职 / 隶属 · Assistant Professor（rule_verified/verified）
+- → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 任职 / 隶属 · Ph.D. graduate（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `pending_verification`：策略仅在物理仿真器中验证，且直接依赖真值里程计（ground-truth odometry）与真值物体位姿（object pose），尚未蒸馏为纯视觉感知学生策略在实体 Unitree G1 上开展 sim2real 真机评测 [线索](https://arxiv.org/abs/2609.16683)（关联：[《Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions (arXiv:2609.16683)》](../../blogs/Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md)）
-
-- [《Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions (arXiv:2609.16683)》](../../blogs/Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md)：已用 arXiv:2609.16683v1 完整 PDF 替换占位摘要：核实 Weave 在 Unitree G1 (29+12 DoF) 仿真环境中以 SimBaV2+Muon 取得 92.5%/65.0% 成功率及约 9,000 条开源接触轨迹，同时明确标注该版本尚未脱离真值位姿进入实体真机测试。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,8 +37,10 @@
   > Abstract—Learning humanoid–object interaction requires co- ordinating whole-body balance, locomotion, and dexterous hand contact to control both robot and object motion. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · Postdoctoral Researcher (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
-- → Tsinghua University IIIS · 任职 / 隶属 · Assistant Professor（rule_verified/verified）
-- → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 任职 / 隶属 · Ph.D. graduate（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：策略仅在物理仿真器中验证，且直接依赖真值里程计（ground-truth odometry）与真值物体位姿（object pose），尚未蒸馏为纯视觉感知学生策略在实体 Unitree G1 上开展 sim2real 真机评测 [线索](https://arxiv.org/abs/2609.16683)（关联：[《Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions (arXiv:2609.16683)》](../../blogs/Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md)）
+
+- [《Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions (arXiv:2609.16683)》](../../blogs/Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md)：已用 arXiv:2609.16683v1 完整 PDF 替换占位摘要：核实 Weave 在 Unitree G1 (29+12 DoF) 仿真环境中以 SimBaV2+Muon 取得 92.5%/65.0% 成功率及约 9,000 条开源接触轨迹，同时明确标注该版本尚未脱离真值位姿进入实体真机测试。

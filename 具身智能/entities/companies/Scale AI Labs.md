@@ -18,18 +18,21 @@
   - 16 个智能体评测核心发现：四分类原始准确率仅 65.3%–76.1%（远低于静态 MedQA / USMLE 的 >90%）；按病例级加权过程量表扣除违规捷径后，无缺陷准确率（Defect-Free Accuracy）进一步暴跌 4.8–14.8 个百分点（最高约 ~20% 表面正确裁决系因错误理由蒙对）；且全部 16 个受测系统均存在系统性拒答不足（Under-Abstention），揭示了当前结果导向 RL 推理模型在证据残缺临床病历中强行臆断的系统安全隐患。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 合作 / 联合研发 · HSS · research\_collaboration [2026-10-14..至今]（human_certified/verified）
+- → [UC Santa Cruz](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/labs/UC%20Santa%20Cruz.md) · 合作 / 联合研发 · HSS · research\_collaboration [2026-10-14..至今]（human_certified/verified）
+- ← [Jade Choghari](../people/Jade%20Choghari.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
+- → [Universal Robots](../companies/Universal%20Robots.md) · 联合发布 UR AI Trainer（依托 100,000+ 存量协作臂主从遥操数采） [2026-03-16..至今]（decision1_verified/verified）
+- ← Sahil Bhaiwala · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
+- → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
+- ← [Xingang Guo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
+- ← [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
+- → Emory University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
+- → [Stanford University](../labs/Stanford%20University.md) · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
+- → Center for AI Safety (CAIS) · 合作 / 联合研发 · benchmark [2025-01-24..至今]（human_certified/verified）
+- ← Yunzhong He · 任职 / 隶属 · Research [2026-10-14..至今]（human_certified/verified）
 
-- `not_disclosed`：Path Robotics未公开E轮融资对应的当年绝对营收或ARR基准数字、97%+首次合格率的大样本第三方无损探伤（NDT）工件分布明细，以及HII \$600M绩效协议中阶段性技术与交付验收的定量门槛。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
-- `not_disclosed`：Scale AI与Universal Robots联合发布的UR AI Trainer尚未披露在UR 100,000+存量协作臂中的实际付费装机转化率、软件/数据分成比例及工业预训练数据集的具体发布规模。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
-- `unavailable`：Cheeky Pint访谈页面(cheekypint.substack.com/p/why-sam-altman-is-against-a-single)触发Cloudflare 403阻断，未取得Altman原话全文记录，仅能依据外部公开新闻转述确认大意。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
-- `unavailable`：开发者Logan Olson第5版抓糖果演示(x.com/jloganolson/status/2115920901791449142)因X页面抓取受限，未取得一手原帖正文与演示视频。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
-- `pending_verification`：Bleu Robotics声称的10次示范少样本、\<=1小时部署与99%+准确率仅源自创始人在EU-Startups采访口述；破壳机器人RoboAPI与Nua Artificer亦缺乏独立第三方的跨场景复现评测报告。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
-
-- [《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)：二手公众号《具身之家Robots》文章退居触发线索（trigger\_source）；已穿透并归档Path Robotics官方2026-11-10 E轮融资通稿、领投方Georgian投资备忘录、Path Robotics官方技术文档（llms-full.txt与Sales Overview PDF）、Rove发布通稿（2026-04-16）、AF-1发布通稿（2023-09-11）、HII HYPR协议官方新闻稿（2026-08-06）、Case Western Reserve大学创始人履历报道、Yaskawa Motoman战略合作页面，以及Scale AI与Universal Robots联合发布的UR AI Trainer官方原文；保留财务营收绝对值及HII阶段考核细则等未披露缺口。
-- [《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)：SourceMind八条行业动态全面穿透：除保留Scale AI FineART博客、破壳机器人RoboAPI、Nua博客、PRIME W0与AcrossDEX 1.0论文外，新抓取并快照arXiv:2609.36416v1论文正文（含Tables 1-4与局限声明）、EU-Startups关于Bleu Robotics 500万欧元融资全文以及Nua官网完整SVG实测榜单(ArmNet268 92.84%、RoboReward 0.4308)；Cheeky Pint Altman播客页面返回403且Logan Olson X原帖无法直采，相关未得原件与缺少第三方基准的宣称保留在gaps中。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -40,7 +43,7 @@
 > “物理模型足够强的部署第一环，应该是改造现有的工业机械臂，比如ScaleAI的转型，终于找到案例了”
 > — 批注：研究一下这家公司，我之前的思路也是
 
-> 导读核心结论：核心结论：本轮对 Path Robotics 2026-11-10 官方 Series E 通稿、领投方 Georgian 尽调备忘录、Path 官方技术文档（llms-full.txt 与 AW3/AF-1/Rove 规格）及 HII 官方军工造船协议的交叉穿透，整体印证了用户直觉的前半句（Physical AI 工业商业化第一环是复用成熟工业运动学底座而非另造人形），但必须精细纠偏后半句的商业交付边界：Path Robotics 并非如 Scale AI 那样向存量工厂老…
+> 导读核心结论：Path Robotics 是什么（核心定义）：Path Robotics 是工业重工与军工造船自主焊接垂直集成商，通过离线神经网络焊接物理仿真器 Weld World Model、端侧强化学习物理 AI 闭环智能体 Obsidian、抗强弧光 3D 视觉传感栈 Sensor Stack v5，搭载外采成熟六轴工业臂（固定工作站 AW-3 / AF-1）与四足移动焊接系统 Rove，攻克高混杂、非标装夹工况下的自动编程与焊中实时补偿难题。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -78,17 +81,15 @@
   > Robots operating in real-world environments must execute complex, multi-step bimanual tasks over long horizons rather than single, isolated actions. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 合作 / 联合研发 · HSS · research\_collaboration [2026-10-14..至今]（human_certified/verified）
-- → [UC Santa Cruz](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/labs/UC%20Santa%20Cruz.md) · 合作 / 联合研发 · HSS · research\_collaboration [2026-10-14..至今]（human_certified/verified）
-- ← [Jade Choghari](../people/Jade%20Choghari.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
-- → [Universal Robots](../companies/Universal%20Robots.md) · 联合发布 UR AI Trainer（依托 100,000+ 存量协作臂主从遥操数采） [2026-03-16..至今]（decision1_verified/verified）
-- ← Sahil Bhaiwala · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
-- → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
-- ← [Xingang Guo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
-- ← [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
-- → Emory University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
-- → [Stanford University](../labs/Stanford%20University.md) · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
-- → Center for AI Safety (CAIS) · 合作 / 联合研发 · benchmark [2025-01-24..至今]（human_certified/verified）
-- ← Yunzhong He · 任职 / 隶属 · Research [2026-10-14..至今]（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Path Robotics未公开E轮融资对应的当年绝对营收或ARR基准数字、97%+首次合格率的大样本第三方无损探伤（NDT）工件分布明细，以及HII \$600M绩效协议中阶段性技术与交付验收的定量门槛。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
+- `not_disclosed`：Scale AI与Universal Robots联合发布的UR AI Trainer尚未披露在UR 100,000+存量协作臂中的实际付费装机转化率、软件/数据分成比例及工业预训练数据集的具体发布规模。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
+- `unavailable`：Cheeky Pint访谈页面(cheekypint.substack.com/p/why-sam-altman-is-against-a-single)触发Cloudflare 403阻断，未取得Altman原话全文记录，仅能依据外部公开新闻转述确认大意。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
+- `unavailable`：开发者Logan Olson第5版抓糖果演示(x.com/jloganolson/status/2115920901791449142)因X页面抓取受限，未取得一手原帖正文与演示视频。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
+- `pending_verification`：Bleu Robotics声称的10次示范少样本、\<=1小时部署与99%+准确率仅源自创始人在EU-Startups采访口述；破壳机器人RoboAPI与Nua Artificer亦缺乏独立第三方的跨场景复现评测报告。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
+
+- [《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)：二手公众号《具身之家Robots》文章退居触发线索（trigger\_source）；已穿透并归档Path Robotics官方2026-11-10 E轮融资通稿、领投方Georgian投资备忘录、Path Robotics官方技术文档（llms-full.txt与Sales Overview PDF）、Rove发布通稿（2026-04-16）、AF-1发布通稿（2023-09-11）、HII HYPR协议官方新闻稿（2026-08-06）、Case Western Reserve大学创始人履历报道、Yaskawa Motoman战略合作页面，以及Scale AI与Universal Robots联合发布的UR AI Trainer官方原文；保留财务营收绝对值及HII阶段考核细则等未披露缺口。
+- [《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)：SourceMind八条行业动态全面穿透：除保留Scale AI FineART博客、破壳机器人RoboAPI、Nua博客、PRIME W0与AcrossDEX 1.0论文外，新抓取并快照arXiv:2609.36416v1论文正文（含Tables 1-4与局限声明）、EU-Startups关于Bleu Robotics 500万欧元融资全文以及Nua官网完整SVG实测榜单(ArmNet268 92.84%、RoboReward 0.4308)；Cheeky Pint Altman播客页面返回403且Logan Olson X原帖无法直采，相关未得原件与缺少第三方基准的宣称保留在gaps中。

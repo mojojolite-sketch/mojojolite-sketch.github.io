@@ -15,23 +15,16 @@
 - 关键进展：通过 Stateline Power 合资公司为 xAI 部署逾 400–600 MW 移动燃机；2026Q3 营收 \$341.1M（同比 +104.5%），在运约 1 GW，远期在手订单超 \$16B。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
+- → xAI · 合资 Stateline Power (\>900MW 移动燃机)（human_certified/verified）
+- → Global Energy Services Alliance (GESA) · 以 \$263.1M 收购全周期发电运维商 GESA (\>1 GW) [2026-07-01..至今]（rule_verified/verified）
+- → Omega Foundation Services · 以 \$275.2M 收购重型土建与变电站 EPC 商 Omega [2026-09-01..至今]（rule_verified/verified）
+- → Stateline · 合作 / 联合研发 · Joint venture VIE（rule_verified/verified）
+- ← SELC · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
+- → xAI · 供应 / 服务 · 车载移动燃机直供电力（rule_verified/verified）
+- ← NAACP · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
 
-- 这些新闻我都没了解过，去补充细节+梳理一下其他店里相关收购/大额订单
-
-关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
-
-> 追查结论摘要：来源：Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT） · Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08） · Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03） · Doos…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
-- `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
-
-- [《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。
-- [《Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits)》](../../blogs/Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md)：北美 AI 表后移动/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季营收 \$341.09M（+104.5% YoY），Solaris Power Solutions 占 \$284.2M（83%），Adjusted EBITDA \$136.1M，Q3 CapEx \$547.2M，在运约 1 GW、签约 3.2 GW（含 15 年 900 MW 合约）、Backlog \>\$16B，背负 \$2.40B 债务并于 10 月增发 \$1.25B 7.000% 优先票据，且 Stateline/Southaven 园区面临清洁空气法环评博弈；（2）FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）单季营收 \$977.7M（+46.6% YoY），Q3 生产 311 个 CFM56 模块，通过 J&F Power Systems 将退役波音/空客 CFM56 核心机改造为 25MW Mod-1 航改燃机，在手锁单超 100 台（\>2.5 GW，含 xAI 1 GW 份额），当季实收 \$234.0M 客户预付款以轻资本对冲备货爬坡。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -75,12 +68,20 @@
   > Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits) 一手发布主体：Solaris Energy Infrastructure & FTAI — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → xAI · 合资 Stateline Power (\>900MW 移动燃机)（human_certified/verified）
-- → Global Energy Services Alliance (GESA) · 以 \$263.1M 收购全周期发电运维商 GESA (\>1 GW) [2026-07-01..至今]（rule_verified/verified）
-- → Omega Foundation Services · 以 \$275.2M 收购重型土建与变电站 EPC 商 Omega [2026-09-01..至今]（rule_verified/verified）
-- → Stateline · 合作 / 联合研发 · Joint venture VIE（rule_verified/verified）
-- ← SELC · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
-- → xAI · 供应 / 服务 · 车载移动燃机直供电力（rule_verified/verified）
-- ← NAACP · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
+### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
+
+- 这些新闻我都没了解过，去补充细节+梳理一下其他店里相关收购/大额订单
+
+关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
+
+> 追查结论摘要：来源：Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT） · Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08） · Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03） · Doos…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
+- `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
+
+- [《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。
+- [《Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits)》](../../blogs/Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md)：北美 AI 表后移动/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季营收 \$341.09M（+104.5% YoY），Solaris Power Solutions 占 \$284.2M（83%），Adjusted EBITDA \$136.1M，Q3 CapEx \$547.2M，在运约 1 GW、签约 3.2 GW（含 15 年 900 MW 合约）、Backlog \>\$16B，背负 \$2.40B 债务并于 10 月增发 \$1.25B 7.000% 优先票据，且 Stateline/Southaven 园区面临清洁空气法环评博弈；（2）FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）单季营收 \$977.7M（+46.6% YoY），Q3 生产 311 个 CFM56 模块，通过 J&F Power Systems 将退役波音/空客 CFM56 核心机改造为 25MW Mod-1 航改燃机，在手锁单超 100 台（\>2.5 GW，含 xAI 1 GW 份额），当季实收 \$234.0M 客户预付款以轻资本对冲备货爬坡。

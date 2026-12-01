@@ -14,17 +14,17 @@
 - 科研产出：旗下研究团队在 PLOS ONE、J Appl Physiol、Sensors 等期刊发表多篇大样本同行评审研究，验证夜间呼吸率感染预警及疫苗接种生理应激反应（[官网](https://www.whoop.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Emily R. Capodilupo · 任职 / 隶属 · SVP of Research, Algorithms, and Data（decision1_verified/verified）
+- ← U.S. Food and Drug Administration · 监管 / 诉讼（decision1_verified/verified）
+- ← Will Ahmed · 创立 · Founder & CEO（rule_verified/verified）
+- → [Central Queensland University](../labs/Central%20Queensland%20University.md) · 合作 / 联合研发（decision1_verified/verified）
+- → [Yale School of Medicine](../labs/Yale%20School%20of%20Medicine.md) · 合作 / 联合研发（decision1_verified/verified）
+- ← Gregory J. Grosicki · 任职 / 隶属 · Department of Performance Science and Health Outcomes（decision1_verified/verified）
+- ← David M. Presby · 任职 / 隶属 · Department of Data Science and Research（decision1_verified/verified）
+- → [Buck Institute for Research on Aging](../labs/Buck%20Institute%20for%20Research%20on%20Aging.md) · 合作 / 联合研发 · Healthspan white paper collaboration [2025-09-04..至今]（rule_verified/verified）
 
-- `not_disclosed`：WHOOP 未在任何同行评审论文或白皮书中公开 PPG 脉搏波抗运动伪影滤波器系数、四阶段睡眠神经网络分类权重、Recovery (0-100%) 加权公式及 Day Strain (0-21) 心血管负荷换算公式。 [线索](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
-- `unavailable`：Miller et al. (J Sports Sci 2020, PMID 32713257) 与 Støve et al. (J Sports Sci 2022, PMID 36803578) 期刊全文受 Taylor & Francis 付费墙限制，当前以 PubMed 官方摘要与统计点估计为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/32713257/)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
-- `not_disclosed`：WHOOP 免疫与健康队列普遍缺乏同步血液炎性因子（hs-CRP、IL-6、SAA1）或中和抗体滴度测定，自主神经与呼吸率偏移尚属外部生理代理信号，未直连细胞免疫通路。 [线索](https://pmc.ncbi.nlm.nih.gov/articles/PMC8816631/)（关联：[《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)）
-- `unavailable`：Grosicki et al. (AJP Heart Circ Physiol 2026, PMID 41309064) 期刊全文受 APS 付费墙限制，当前以 PubMed 摘要及 21,000+ 人次统计指标为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/41309064/)（关联：[《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)）
-
-- [《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)：已系统检索并核验 WHOOP Healthspan 42 页官方白皮书（2025-09-04 修订版）、CQUniversity 赞助验证系列（2020–2022）、独立第三方 PSG/ECG 验证（Schyvens 2025, Dial 2025）、WHOOP 回应（Grosicki 2025）、WARN 房颤协议（BMJ Open 2024）及 FDA 警告信复盘（JMIR 2026）。明确区分开源公式与闭源商业黑盒边界。
-- [《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)：已提取并核验 WHOOP 团队 COVID-19 呼吸率预测（PLOS ONE 2020）、新冠疫苗免疫生理反应（J Appl Physiol 2022, N=69,619）、NCAA 女运动员早期检测（Sports Health 2024）、自由生活压力响应（PLOS ONE 2023）、母体早产 HRV（PLOS ONE 2024）、18.1 万人心理健康队列（JMIR 2025）、3.1 万人减重（Front Digit Health 2026）与雇主理赔/HRV-CV 研究全文或官方摘要。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -77,13 +77,14 @@
   > Title: Heart rate variability coefficient of variation during sleep as a digital biomarker that reflects behavior and varies by age and sex. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Emily R. Capodilupo · 任职 / 隶属 · SVP of Research, Algorithms, and Data（decision1_verified/verified）
-- ← U.S. Food and Drug Administration · 监管 / 诉讼（decision1_verified/verified）
-- ← Will Ahmed · 创立 · Founder & CEO（rule_verified/verified）
-- → [Central Queensland University](../labs/Central%20Queensland%20University.md) · 合作 / 联合研发（decision1_verified/verified）
-- → [Yale School of Medicine](../labs/Yale%20School%20of%20Medicine.md) · 合作 / 联合研发（decision1_verified/verified）
-- ← Gregory J. Grosicki · 任职 / 隶属 · Department of Performance Science and Health Outcomes（decision1_verified/verified）
-- ← David M. Presby · 任职 / 隶属 · Department of Data Science and Research（decision1_verified/verified）
-- → [Buck Institute for Research on Aging](../labs/Buck%20Institute%20for%20Research%20on%20Aging.md) · 合作 / 联合研发 · Healthspan white paper collaboration [2025-09-04..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：WHOOP 未在任何同行评审论文或白皮书中公开 PPG 脉搏波抗运动伪影滤波器系数、四阶段睡眠神经网络分类权重、Recovery (0-100%) 加权公式及 Day Strain (0-21) 心血管负荷换算公式。 [线索](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
+- `unavailable`：Miller et al. (J Sports Sci 2020, PMID 32713257) 与 Støve et al. (J Sports Sci 2022, PMID 36803578) 期刊全文受 Taylor & Francis 付费墙限制，当前以 PubMed 官方摘要与统计点估计为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/32713257/)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
+- `not_disclosed`：WHOOP 免疫与健康队列普遍缺乏同步血液炎性因子（hs-CRP、IL-6、SAA1）或中和抗体滴度测定，自主神经与呼吸率偏移尚属外部生理代理信号，未直连细胞免疫通路。 [线索](https://pmc.ncbi.nlm.nih.gov/articles/PMC8816631/)（关联：[《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)）
+- `unavailable`：Grosicki et al. (AJP Heart Circ Physiol 2026, PMID 41309064) 期刊全文受 APS 付费墙限制，当前以 PubMed 摘要及 21,000+ 人次统计指标为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/41309064/)（关联：[《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)）
+
+- [《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)：已系统检索并核验 WHOOP Healthspan 42 页官方白皮书（2025-09-04 修订版）、CQUniversity 赞助验证系列（2020–2022）、独立第三方 PSG/ECG 验证（Schyvens 2025, Dial 2025）、WHOOP 回应（Grosicki 2025）、WARN 房颤协议（BMJ Open 2024）及 FDA 警告信复盘（JMIR 2026）。明确区分开源公式与闭源商业黑盒边界。
+- [《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)：已提取并核验 WHOOP 团队 COVID-19 呼吸率预测（PLOS ONE 2020）、新冠疫苗免疫生理反应（J Appl Physiol 2022, N=69,619）、NCAA 女运动员早期检测（Sports Health 2024）、自由生活压力响应（PLOS ONE 2023）、母体早产 HRV（PLOS ONE 2024）、18.1 万人心理健康队列（JMIR 2025）、3.1 万人减重（Front Digit Health 2026）与雇主理赔/HRV-CV 研究全文或官方摘要。

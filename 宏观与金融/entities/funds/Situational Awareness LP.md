@@ -7,13 +7,19 @@
 - 关联账号与官方入口：
   - 机构官网（Situational Awareness LP）：[机构／作者主页](https://situational-awareness.ai/) · 登记对象 `digest-publisher-1befe71d79c4d102040b2757` — Letter 5 Q3 2026 原信发布主体
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Leopold Aschenbrenner · 创立 · founder（human_certified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
+- → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
+- → SK Hynix · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
+- → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
+- → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
+- → [Bloom Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Bloom%20Energy.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
+- → Sharon AI · 投资 / 领投 [2026-06-01..至今]（rule_verified/verified）
+- ← Carl Shulman · 任职 / 隶属 · Research Partner（rule_verified/verified）
+- → Lumentum · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-03-31]（rule_verified/verified）
 
-- `not_disclosed`：SEC Form 13F-HR 不披露主经纪商（Goldman Sachs / JPMorgan / BofA）实际 Margin Debt 余额与融资利率、Q3 四项看涨期权（\$1.045B 名义值）的具体行权价/到期日与实际投入权利金成本、非美本土直持股票（如 SK Hynix）、表外 Anthropic 与 CoreWeave 等私募股权最新份额估值，以及 2026-09-30 之后 Q4 二级市场实时调仓与盈亏。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《被杠杆干趴后，「AI股神」换了个赌法》](../../blogs/%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md)）
-
-- [《被杠杆干趴后，「AI股神」换了个赌法》](../../blogs/%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md)：已穿透 SEC EDGAR CIK 0002045724 Q1–Q3 13F-HR 与 13D 披露及外媒对 7 月 Citadel 大宗折价接盘纪要，Odaily 退居触发线索（trigger\_source）。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -44,15 +50,10 @@
   > 2. QUARTERLY SEC FORM 13F-HR TRAJECTORY (Q4 2024 – Q3 2026) - Q4 2024: ~\$225M reported 13F public portfolio value. - Q4 2025 (reported Feb 2026): ~\$5.5B reported 13F public portfolio value. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Leopold Aschenbrenner · 创立 · founder（human_certified/verified）
-- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
-- → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
-- → SK Hynix · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
-- → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
-- → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
-- → [Bloom Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Bloom%20Energy.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
-- → Sharon AI · 投资 / 领投 [2026-06-01..至今]（rule_verified/verified）
-- ← Carl Shulman · 任职 / 隶属 · Research Partner（rule_verified/verified）
-- → Lumentum · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-03-31]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：SEC Form 13F-HR 不披露主经纪商（Goldman Sachs / JPMorgan / BofA）实际 Margin Debt 余额与融资利率、Q3 四项看涨期权（\$1.045B 名义值）的具体行权价/到期日与实际投入权利金成本、非美本土直持股票（如 SK Hynix）、表外 Anthropic 与 CoreWeave 等私募股权最新份额估值，以及 2026-09-30 之后 Q4 二级市场实时调仓与盈亏。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《被杠杆干趴后，「AI股神」换了个赌法》](../../blogs/%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md)）
+
+- [《被杠杆干趴后，「AI股神」换了个赌法》](../../blogs/%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md)：已穿透 SEC EDGAR CIK 0002045724 Q1–Q3 13F-HR 与 13D 披露及外媒对 7 月 Citadel 大宗折价接盘纪要，Odaily 退居触发线索（trigger\_source）。

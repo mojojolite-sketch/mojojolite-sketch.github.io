@@ -16,18 +16,12 @@
 - 核心研究与访谈产出：以深度创始人与高管专访见长，涵盖 AWS CEO Matt Garman、Salesforce CEO Marc Benioff、Shopify CEO Tobi Lütke、Factory CEO Matan Grinberg 与 Airtable 创始人 Howie Liu 等；在资本视角上重点追踪大模型算力建设、企业级 AI 代理采纳分化与消费端 Agent 商业化早期现实。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Sources (Alex Heath)](../people/Alex%20Heath.md) · 创立 · founder（human_certified/verified）
+- ← [Alex Heath](../people/Alex%20Heath.md) · 创立 · founder（human_certified/verified）
+- → Sound Ventures · 任职 / 隶属 · Partner（rule_verified/verified）
 
-- `unavailable`：YouTube Short（https://www.youtube.com/shorts/WJc4B5VD88Q）触发 YouTube 机器人验证拦截无法直接提取字幕，且 Sources 原站（https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（4,148 字符）并核对公开 13 章节索引（00:00–01:03:14） [线索](https://www.youtube.com/shorts/WJc4B5VD88Q)（关联：[《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
-- `unavailable`：YouTube Short（https://www.youtube.com/shorts/2fjGSFJ60xo）触发 YouTube 机器人验证拦截无法提取 DMV 片段逐字稿，且 Sources 原站（https://sources.news/p/robinhood-ceo-ai-trading）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（3,020 字符）并核对公开 12 章节索引（00:00–55:40），DMV 片段未获一手逐字原文 [线索](https://www.youtube.com/shorts/2fjGSFJ60xo)（关联：[《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
-- `unavailable`：YouTube Short（https://www.youtube.com/shorts/yxndxNh5Rek）与完整访谈视频（https://www.youtube.com/watch?v=wOkZQD\_2wTY）受 YouTube 反爬/IP 限制无法直接提取字幕逐字稿，且 Sources 原站（https://sources.news/p/marc-benioff-ai-boom-saaspocalypse）全文逐字稿位于 Substack 付费订阅墙后；当前已抓取原站免费亮点全文并结合公开播客章节索引（含 00:41:28 TIME 段落）交叉核验 [线索](https://www.youtube.com/shorts/yxndxNh5Rek)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
-- `not_disclosed`：Marc Benioff 未披露 TIME 杂志每日 AI 代理读取次数与人类独立访客的精确绝对值、代理读取广告的 CPM 计费标准或广告主 ROI 归因，亦未披露 Salesforce 所持 Anthropic 股权在最新一轮下的账面公允价值 [线索](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
-
-- [《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《A quiet investor’s \$10 billion bet on AI, chips, and defense》（2026-11-03 首发），确认受访 AI 投资人为 Disruptive 创始人兼 Groq 执行主席 Alex Davis；原 YouTube Short (WJc4B5VD88Q) 触发机器人验证且原站长文逐字稿位于付费墙后，已在 gaps 显式留痕。
-- [《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《Robinhood’s CEO on letting AI trade your money》（2026-10-13 首发），确认受访者为 Robinhood 联合创始人兼 CEO Vlad Tenev；因 YouTube Short (2fjGSFJ60xo) 触发机器人验证且原站长文逐字稿位于付费墙后，DMV 片段仅能通过标题与外部二手索引确认背景，已在正文与 gaps 显式标明实证边界。
-- [《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)：原条目为 Sources 播客 YouTube Short 切片（yxndxNh5Rek），因 YouTube 反爬/IP 封锁无法直提字幕，已上溯穿透 Sources 原站对应完整单集主文章（sources.news/p/marc-benioff-ai-boom-saaspocalypse）并结合公开播客结构化索引（48m49s 全集 17 章节，含 00:41:28 TIME 段落）核验 Marc Benioff 关于 TIME 杂志 AI 代理读取量反超人类、代理广告重构、Salesforce 250 亿美元回购、Anthropic 3 亿美元投资及六维定价的完整论断；原站付费墙后逐字稿缺口已在 gaps 显式登记 unavailable。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -77,8 +71,15 @@
   > Salesforce’s CEO says Slack is “up into the right in a way that we haven’t really seen.” — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Sources (Alex Heath)](../people/Alex%20Heath.md) · 创立 · founder（human_certified/verified）
-- ← [Alex Heath](../people/Alex%20Heath.md) · 创立 · founder（human_certified/verified）
-- → Sound Ventures · 任职 / 隶属 · Partner（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube Short（https://www.youtube.com/shorts/WJc4B5VD88Q）触发 YouTube 机器人验证拦截无法直接提取字幕，且 Sources 原站（https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（4,148 字符）并核对公开 13 章节索引（00:00–01:03:14） [线索](https://www.youtube.com/shorts/WJc4B5VD88Q)（关联：[《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
+- `unavailable`：YouTube Short（https://www.youtube.com/shorts/2fjGSFJ60xo）触发 YouTube 机器人验证拦截无法提取 DMV 片段逐字稿，且 Sources 原站（https://sources.news/p/robinhood-ceo-ai-trading）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（3,020 字符）并核对公开 12 章节索引（00:00–55:40），DMV 片段未获一手逐字原文 [线索](https://www.youtube.com/shorts/2fjGSFJ60xo)（关联：[《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
+- `unavailable`：YouTube Short（https://www.youtube.com/shorts/yxndxNh5Rek）与完整访谈视频（https://www.youtube.com/watch?v=wOkZQD\_2wTY）受 YouTube 反爬/IP 限制无法直接提取字幕逐字稿，且 Sources 原站（https://sources.news/p/marc-benioff-ai-boom-saaspocalypse）全文逐字稿位于 Substack 付费订阅墙后；当前已抓取原站免费亮点全文并结合公开播客章节索引（含 00:41:28 TIME 段落）交叉核验 [线索](https://www.youtube.com/shorts/yxndxNh5Rek)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
+- `not_disclosed`：Marc Benioff 未披露 TIME 杂志每日 AI 代理读取次数与人类独立访客的精确绝对值、代理读取广告的 CPM 计费标准或广告主 ROI 归因，亦未披露 Salesforce 所持 Anthropic 股权在最新一轮下的账面公允价值 [线索](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
+
+- [《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《A quiet investor’s \$10 billion bet on AI, chips, and defense》（2026-11-03 首发），确认受访 AI 投资人为 Disruptive 创始人兼 Groq 执行主席 Alex Davis；原 YouTube Short (WJc4B5VD88Q) 触发机器人验证且原站长文逐字稿位于付费墙后，已在 gaps 显式留痕。
+- [《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《Robinhood’s CEO on letting AI trade your money》（2026-10-13 首发），确认受访者为 Robinhood 联合创始人兼 CEO Vlad Tenev；因 YouTube Short (2fjGSFJ60xo) 触发机器人验证且原站长文逐字稿位于付费墙后，DMV 片段仅能通过标题与外部二手索引确认背景，已在正文与 gaps 显式标明实证边界。
+- [《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)：原条目为 Sources 播客 YouTube Short 切片（yxndxNh5Rek），因 YouTube 反爬/IP 封锁无法直提字幕，已上溯穿透 Sources 原站对应完整单集主文章（sources.news/p/marc-benioff-ai-boom-saaspocalypse）并结合公开播客结构化索引（48m49s 全集 17 章节，含 00:41:28 TIME 段落）核验 Marc Benioff 关于 TIME 杂志 AI 代理读取量反超人类、代理广告重构、Salesforce 250 亿美元回购、Anthropic 3 亿美元投资及六维定价的完整论断；原站付费墙后逐字稿缺口已在 gaps 显式登记 unavailable。

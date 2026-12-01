@@ -7,14 +7,10 @@
 - 关联账号与官方入口：
   - University Portal（Yale School of Medicine）：[机构／作者主页](https://medicine.yale.edu/) · 登记对象 `digest-publisher-392dea0fa0b2f7a26faa114e` — WHOOP 房颤通知 WARN 研究合作医疗中心
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [WHOOP](../companies/WHOOP%20Inc..md) · 合作 / 联合研发（decision1_verified/verified）
 
-- `not_disclosed`：WHOOP 未在任何同行评审论文或白皮书中公开 PPG 脉搏波抗运动伪影滤波器系数、四阶段睡眠神经网络分类权重、Recovery (0-100%) 加权公式及 Day Strain (0-21) 心血管负荷换算公式。 [线索](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
-- `unavailable`：Miller et al. (J Sports Sci 2020, PMID 32713257) 与 Støve et al. (J Sports Sci 2022, PMID 36803578) 期刊全文受 Taylor & Francis 付费墙限制，当前以 PubMed 官方摘要与统计点估计为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/32713257/)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
-
-- [《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)：已系统检索并核验 WHOOP Healthspan 42 页官方白皮书（2025-09-04 修订版）、CQUniversity 赞助验证系列（2020–2022）、独立第三方 PSG/ECG 验证（Schyvens 2025, Dial 2025）、WHOOP 回应（Grosicki 2025）、WARN 房颤协议（BMJ Open 2024）及 FDA 警告信复盘（JMIR 2026）。明确区分开源公式与闭源商业黑盒边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,6 +30,11 @@
   > ## Abstract Screening for atrial fibrillation (AF) in the general population may help identify individuals at risk, enabling further assessment of risk factors and institution of appropriate treatment. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [WHOOP](../companies/WHOOP%20Inc..md) · 合作 / 联合研发（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：WHOOP 未在任何同行评审论文或白皮书中公开 PPG 脉搏波抗运动伪影滤波器系数、四阶段睡眠神经网络分类权重、Recovery (0-100%) 加权公式及 Day Strain (0-21) 心血管负荷换算公式。 [线索](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
+- `unavailable`：Miller et al. (J Sports Sci 2020, PMID 32713257) 与 Støve et al. (J Sports Sci 2022, PMID 36803578) 期刊全文受 Taylor & Francis 付费墙限制，当前以 PubMed 官方摘要与统计点估计为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/32713257/)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
+
+- [《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)：已系统检索并核验 WHOOP Healthspan 42 页官方白皮书（2025-09-04 修订版）、CQUniversity 赞助验证系列（2020–2022）、独立第三方 PSG/ECG 验证（Schyvens 2025, Dial 2025）、WHOOP 回应（Grosicki 2025）、WARN 房颤协议（BMJ Open 2024）及 FDA 警告信复盘（JMIR 2026）。明确区分开源公式与闭源商业黑盒边界。

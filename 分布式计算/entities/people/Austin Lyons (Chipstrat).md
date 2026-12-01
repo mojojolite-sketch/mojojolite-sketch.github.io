@@ -13,9 +13,10 @@
 - 研究专栏与代表产出：全职运营 Substack 半导体研究专栏 Chipstrat（订阅超 1.3 万名科技高管与投资人）并联合主持 Semi Doped 播客，内容定位介于底层器件工程分析与半导体商业战略之间，覆盖先进封装、光互连、存储、Chiplet 及 GPU 与自研 XPU 竞争。2026 年 10 月在 CASPA CEO Summit 主持 SemiAnalysis 创始人 Dylan Patel 与伯恩斯坦分析师 Stacy Rasgon 深度对话（[Chipstrat 专栏主页](https://newsletter.chipstrat.com/) · [CASPA 对话原文](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-- 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。
+- → Intel · 任职 / 隶属 · Former hardware engineer（曾任） [已离任/曾任]（rule_verified/verified）
+
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -35,6 +36,6 @@
   > Financing, bottlenecks, pricing power, Nvidia, GPUs vs XPUs, enterprise AI. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Intel · 任职 / 隶属 · Former hardware engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。

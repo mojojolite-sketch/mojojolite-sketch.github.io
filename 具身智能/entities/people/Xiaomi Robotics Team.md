@@ -14,14 +14,11 @@
 - 产线落地与入口：推动全尺寸人形机器人在小米汽车工厂中控台侧盖板分拣工位开展 8 小时作业验证；代码与模型见 [Xiaomi-Robotics-1 官方仓库](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) 及 [arXiv 团队检索](https://arxiv.org/search/cs?query=Xiaomi+Robotics&searchtype=all)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Xiaomi Tech](../companies/Xiaomi%20Tech.md) · 任职 / 隶属 · robotics R&D division（rule_verified/verified）
+- → [Xiaomi Robotics](../companies/Xiaomi%20Robotics.md) · 任职 / 隶属 · Research & Engineering Team（rule_verified/verified）
 
-- `unavailable`：robotics.xiaomi.com官网模型页直接HTTPS访问仍存在证书域名不匹配，本轮遵循安全规范未禁用证书校验，继续保留该域名直连缺口（已通过arXiv正式论文与XiaomiRobotics GitHub官方仓库补齐模型全量细节）。（关联：[《小米新一代人形机器人进厂打螺丝，已实现汽车工厂8小时整班作业》](../../blogs/%E5%B0%8F%E7%B1%B3%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E5%8E%82%E6%89%93%E8%9E%BA%E4%B8%9D%EF%BC%8C%E5%B7%B2%E5%AE%9E%E7%8E%B0%E6%B1%BD%E8%BD%A6%E5%B7%A5%E5%8E%828%E5%B0%8F%E6%97%B6%E6%95%B4%E7%8F%AD%E4%BD%9C%E4%B8%9A.md)）
-- `pending_verification`：微信报道中关于小米青年公寓试运营“连续超30分钟、横跨3个房间、包含50余项动作”长程任务链及向迪昀在2026世界互联网大会发言的具体现场实录尚未取得官方独立全文；同时X平台展示视频为359秒剪辑版，汽车工厂8小时整班作业的真实节拍（JPH）、中途换电停机时长及人工干预次数未公布连续日志。（关联：[《小米新一代人形机器人进厂打螺丝，已实现汽车工厂8小时整班作业》](../../blogs/%E5%B0%8F%E7%B1%B3%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E5%8E%82%E6%89%93%E8%9E%BA%E4%B8%9D%EF%BC%8C%E5%B7%B2%E5%AE%9E%E7%8E%B0%E6%B1%BD%E8%BD%A6%E5%B7%A5%E5%8E%828%E5%B0%8F%E6%97%B6%E6%95%B4%E7%8F%AD%E4%BD%9C%E4%B8%9A.md)）
-
-- [《小米新一代人形机器人进厂打螺丝，已实现汽车工厂8小时整班作业》](../../blogs/%E5%B0%8F%E7%B1%B3%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E5%8E%82%E6%89%93%E8%9E%BA%E4%B8%9D%EF%BC%8C%E5%B7%B2%E5%AE%9E%E7%8E%B0%E6%B1%BD%E8%BD%A6%E5%B7%A5%E5%8E%828%E5%B0%8F%E6%97%B6%E6%95%B4%E7%8F%AD%E4%BD%9C%E4%B8%9A.md)：保留Xiaomi Tech官方X完整帖文与视频元数据；本轮成功穿透抓取并保存Xiaomi-Robotics-0（arXiv:2602.12684v2）与Xiaomi-Robotics-1（arXiv:2607.15330v2）论文HTML全文及官方GitHub README快照，核实消费级RTX 4090上80毫秒推理延迟、10万小时UMI预训练、7,200小时移动双臂真机数据、RoboCasa365 57.4%与RoboDojo 20.07分/13.93%成功率；纠偏“进厂打螺丝”标题误读（实为中控台侧盖分拣）并标出RoboDojo榜首时效衰减；robotics.xiaomi.com官网SSL证书不匹配及青年公寓30分钟/50余项动作细节仍保留缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -43,7 +40,11 @@
   > , a foundational vision-language-action (VLA) model capable of (1) following diverse language instructions to perform a wide range of mobile manipulation tasks in unseen environments out-of-the-box, and (2) efficiently adapting to novel downstream tasks with minimal fine-tuning data. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Xiaomi Tech](../companies/Xiaomi%20Tech.md) · 任职 / 隶属 · robotics R&D division（rule_verified/verified）
-- → [Xiaomi Robotics](../companies/Xiaomi%20Robotics.md) · 任职 / 隶属 · Research & Engineering Team（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：robotics.xiaomi.com官网模型页直接HTTPS访问仍存在证书域名不匹配，本轮遵循安全规范未禁用证书校验，继续保留该域名直连缺口（已通过arXiv正式论文与XiaomiRobotics GitHub官方仓库补齐模型全量细节）。（关联：[《小米新一代人形机器人进厂打螺丝，已实现汽车工厂8小时整班作业》](../../blogs/%E5%B0%8F%E7%B1%B3%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E5%8E%82%E6%89%93%E8%9E%BA%E4%B8%9D%EF%BC%8C%E5%B7%B2%E5%AE%9E%E7%8E%B0%E6%B1%BD%E8%BD%A6%E5%B7%A5%E5%8E%828%E5%B0%8F%E6%97%B6%E6%95%B4%E7%8F%AD%E4%BD%9C%E4%B8%9A.md)）
+- `pending_verification`：微信报道中关于小米青年公寓试运营“连续超30分钟、横跨3个房间、包含50余项动作”长程任务链及向迪昀在2026世界互联网大会发言的具体现场实录尚未取得官方独立全文；同时X平台展示视频为359秒剪辑版，汽车工厂8小时整班作业的真实节拍（JPH）、中途换电停机时长及人工干预次数未公布连续日志。（关联：[《小米新一代人形机器人进厂打螺丝，已实现汽车工厂8小时整班作业》](../../blogs/%E5%B0%8F%E7%B1%B3%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E5%8E%82%E6%89%93%E8%9E%BA%E4%B8%9D%EF%BC%8C%E5%B7%B2%E5%AE%9E%E7%8E%B0%E6%B1%BD%E8%BD%A6%E5%B7%A5%E5%8E%828%E5%B0%8F%E6%97%B6%E6%95%B4%E7%8F%AD%E4%BD%9C%E4%B8%9A.md)）
+
+- [《小米新一代人形机器人进厂打螺丝，已实现汽车工厂8小时整班作业》](../../blogs/%E5%B0%8F%E7%B1%B3%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E5%8E%82%E6%89%93%E8%9E%BA%E4%B8%9D%EF%BC%8C%E5%B7%B2%E5%AE%9E%E7%8E%B0%E6%B1%BD%E8%BD%A6%E5%B7%A5%E5%8E%828%E5%B0%8F%E6%97%B6%E6%95%B4%E7%8F%AD%E4%BD%9C%E4%B8%9A.md)：保留Xiaomi Tech官方X完整帖文与视频元数据；本轮成功穿透抓取并保存Xiaomi-Robotics-0（arXiv:2602.12684v2）与Xiaomi-Robotics-1（arXiv:2607.15330v2）论文HTML全文及官方GitHub README快照，核实消费级RTX 4090上80毫秒推理延迟、10万小时UMI预训练、7,200小时移动双臂真机数据、RoboCasa365 57.4%与RoboDojo 20.07分/13.93%成功率；纠偏“进厂打螺丝”标题误读（实为中控台侧盖分拣）并标出RoboDojo榜首时效衰减；robotics.xiaomi.com官网SSL证书不匹配及青年公寓30分钟/50余项动作细节仍保留缺口。

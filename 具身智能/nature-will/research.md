@@ -1,17 +1,17 @@
 # Nature Will (自然意志) · 深度公司研究：纯软件 50B 具身大脑、硬软解耦约束与商业化检验
 
 - 研究时点：2026 年 12 月 1 日
-- 法定与商业主体：北京自然意志科技有限公司（2026 年 1 月 8 日北京海淀成立，网站备案号 `京ICP备2026055952号-2`，双官网 `naturewill.com` / `naturewill.ai`；创始人兼 CEO 丁宁、法定代表人王旭佩、Head of Strategy Ande Zheng；核心产品 Natura-1）
-- 阅读入口：[交互式 Tearsheet (refs/index.html)](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/nature-will/refs/index.html)｜[2026-09/10 专访与高管穿透 (refs/interviews-2026-10.md)](refs/interviews-2026-10.md)｜[Pele 逻辑图 (ontology.svg)](ontology.svg)｜[主体档案 (Nature Will (自然意志).md)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md)｜[赛道总览](../赛道总览.md)｜[Natura-1 单篇导读](../blogs/%E8%A1%8C%E5%8A%A8%E7%9A%84%E6%84%8F%E5%BF%97%EF%BD%9CNatura-1%20%E7%89%A9%E7%90%86%E9%80%9A%E7%94%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md)
-- Registry 权威锚点：主体 `entity-company-naturewill-af3014@4`、产品 `entity-product-natura1-4617cf@1`、创始人 `entity-person-ningding-164159@4`、策略负责人 `entity-person-andezheng-4b19d2@2`；核心证据 `evidence-nw-prnewswire-natura1@1`、`evidence-nw-ti50-gnw@1`、`evidence-nw-dingning-bio@1`、`evidence-nw-simplevla-team@1`、`evidence-nw-ic-july@1`、`evidence-nw-bund-dingning@1`、`evidence-nw-latepost-infra@1`、`evidence-nw-lightwheel-supply@1`、`evidence-nw-rokae-ar5@1`、`evidence-nw-wuji-hand2@1`、`evidence-nw-natura1-bench@1`；归属原话 `stmt-nw-bund-gpt3@1`、`stmt-nw-latepost-action@1`、`stmt-nw-42how-emergence@1`、`stmt-nw-42how-lowcost-hw@1`（全量新增 14 条量化 observation 当前核验状态均为 `verification=pending`）
+- 法定与商业主体：北京自然意志科技有限公司（2026 年 1 月 8 日北京海淀成立，网站备案号 `京ICP备2026055952号-2`，双官网 `naturewill.com` / `naturewill.ai`；创始人兼 CEO [丁宁](../entities/people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md)、法定代表人[王旭佩](../entities/people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md)、Head of Strategy Ande Zheng；核心产品 Natura-1）
+- 阅读入口：[交互式 Tearsheet (refs/index.html)](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/nature-will/refs/index.html)｜[2026-09/10 专访与高管穿透 (refs/interviews-2026-10.md)](refs/interviews-2026-10.md)｜[Pele 逻辑图 (ontology.svg)](ontology.svg)｜[主体档案 (Nature Will (自然意志).md)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md)｜[王旭佩档案](../entities/people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md)｜[赛道总览](../赛道总览.md)｜[Natura-1 单篇导读](../blogs/%E8%A1%8C%E5%8A%A8%E7%9A%84%E6%84%8F%E5%BF%97%EF%BD%9CNatura-1%20%E7%89%A9%E7%90%86%E9%80%9A%E7%94%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md)
+- Registry 权威锚点：主体 `entity-company-naturewill-af3014@4`、产品 `entity-product-natura1-4617cf@1`、创始人 `entity-person-ningding-164159@4`、法定代表人 `entity-person-wangxupei-8a42c1@3`、策略负责人 `entity-person-andezheng-4b19d2@2`；核心证据 `evidence-nw-prnewswire-natura1@1`、`evidence-nw-ti50-gnw@1`、`evidence-nw-dingning-bio@1`、`evidence-nw-simplevla-team@1`、`evidence-nw-ic-july@1`、`evidence-nw-bund-dingning@1`、`evidence-nw-latepost-infra@1`、`evidence-nw-lightwheel-supply@1`、`evidence-nw-rokae-ar5@1`、`evidence-nw-wuji-hand2@1`、`evidence-nw-natura1-bench@1`；归属原话 `stmt-nw-bund-gpt3@1`、`stmt-nw-latepost-action@1`、`stmt-nw-42how-emergence@1`、`stmt-nw-42how-lowcost-hw@1`（全量新增 14 条量化 observation 当前核验状态均为 `verification=pending`）
 
 ---
 
 ## 0. 核心研究立场与可反驳条件（Thesis & Falsification）
 
-自然意志的快速估值跃升（2026-01 创立 → 2026-04 天使轮媒体报 40 亿元人民币 → 2026-07 蚂蚁/宁德时代/红杉入局 → 2026-11 入选 *The Information* 2026 最具潜力 50 家初创企业亚洲第 2 名、报道估值近 10 亿美元）并非源于已验证的商业订单，而是基于两条稀缺工程判断：① 将清华 NLP / OpenBMB / PRIME-RL 班底在文本合成数据对齐与强化学习基础设施（`UltraChat` / `PRIME` / `SimpleVLA-RL`）积累的算子与流水线工程能力，平移至物理世界第一视角视频；② 在成立 9 个月内搭建自研分布式湖仓（周吞吐 35 万小时、20+ 过滤与 3D 重建算子）、1,200 TFLOP/s 融合 CUDA Attention 算子与 Rust 推理控制面，练出 500 亿参数 MoE 单序列模型 Natura-1，成为国内公开可查用时最短迈过 100 万小时人类视频预训练门槛的纯软件具身大脑团队（[NW-TR-2026-001](https://www.naturewill.com/blog/natura-1) · [PR Newswire](https://www.prnewswire.com/news-releases/physical-ai-lab-nature-will-unveils-natura-1-as-first-general-foundational-model-for-the-physical-world-302906608.html) · [晚点 LatePost](https://www.163.com/dy/article/L959HHLI0531M1CO.html)）。
+自然意志的快速估值跃升（2026-01 创立 → 2026-04 天使轮媒体报 40 亿元人民币 → 2026-07 蚂蚁/宁德时代/红杉入局 → 2026-11 入选 *The Information* 2026 最具潜力 50 家初创企业亚洲第 2 名、报道估值近 10 亿美元）当前尚无已验证的商业订单支撑，资本定价主要围绕两条主线：① 卡位灵巧手终局（商业意义 What）——刻意避开已高度重运营化的二指夹爪与系统集成红海，以「不造本体 + 20-DoF 高拟人灵巧手」直切免改人类工装的通用操作终局，换取一级市场稀缺叙事与长期看涨期权；② 强工程执行能力（实现可能性 How）——将清华 NLP / OpenBMB / PRIME-RL 班底在文本合成数据对齐与强化学习基建（`UltraChat` / `PRIME` / `SimpleVLA-RL`）积累的算子与流水线能力平移至物理第一视角视频，成立 9 个月内自研分布式湖仓（周吞吐 35 万小时、20+ 过滤与 3D 重建算子）、1,200 TFLOP/s 融合 CUDA Attention 算子与 Rust 推理控制面，练出 500 亿参数 MoE 单序列模型 Natura-1，成为国内公开可查用时最短迈过 100 万小时人类视频预训练门槛的纯软件具身大脑团队（[NW-TR-2026-001](https://www.naturewill.com/blog/natura-1) · [PR Newswire](https://www.prnewswire.com/news-releases/physical-ai-lab-nature-will-unveils-natura-1-as-first-general-foundational-model-for-the-physical-world-302906608.html) · [晚点 LatePost](https://www.163.com/dy/article/L959HHLI0531M1CO.html)）。
 
-与多数只做平行夹爪或绑定自研重资产整机的团队不同，自然意志选择「不造硬件 + 押注 20 自由度高拟人灵巧手」，使模型能够直接吃下围绕人手设计的百万小时日常操作经验。然而，截至 2026 年 12 月 1 日，这一架构在商业化前夜同时面对四重实质性物理与商业约束：① 模型权重、评测细则与训练集群拓扑全闭源，自建 12 维基准中对照基线 `π0.5` 与 `GPT-6-Astra` 是在跨本体 ARX AC One 夹爪上重测而非同构灵巧手；② 即便在自建基准上，手内操作（In-hand）仅 16.7%、目标导向推理仅 35.4%，6 项数分钟灵巧演示均经过 `task-specific tuning` 任务专属微调；③ 其测试端所采用的外部 20-DoF 全直驱 Wuji Hand 处于 2.2 Beta 非触觉阶段，且同类掌内微减速器灵巧手在产线高频抓取下面临 ~30 万次疲劳寿命与散热瓶颈；④ 公开渠道尚无任何商业营收或付费工位案例（对比同赛道 Skild AI 已披露 1 亿美元营收与并购 Zebra 部署团队、Dyna-2.1 切入鼎泰丰与酒店洗衣），且战略股东蚂蚁集团全资控股具身子公司蚂蚁灵波（Robbyant），形成资源协同与路线竞争的内部张力。
+截至 2026 年 12 月 1 日，这一「纯软件 + 20-DoF 灵巧手」定位在商业化前夜同时面对四重实质性物理与商业约束：① 模型权重、评测细则与训练集群拓扑全闭源，自建 12 维基准中对照基线 `π0.5` 与 `GPT-6-Astra` 是在跨本体 ARX AC One 夹爪上重测（未在同构灵巧手上评测）；② 即便在自建基准上，手内操作（In-hand）仅 16.7%、目标导向推理仅 35.4%，6 项数分钟灵巧演示均经过 `task-specific tuning` 任务专属微调；③ 其测试端所采用的外部 20-DoF 全直驱 Wuji Hand 处于 2.2 Beta 非触觉阶段，且同类掌内微减速器灵巧手在产线高频抓取下面临 ~30 万次疲劳寿命与散热瓶颈；④ 公开渠道尚无任何商业营收或付费工位案例（对比同赛道 Skild AI 已披露 1 亿美元营收与并购 Zebra 部署团队、Dyna-2.1 切入鼎泰丰与酒店洗衣），且战略股东蚂蚁集团全资控股具身子公司蚂蚁灵波（Robbyant），形成资源协同与路线竞争的内部张力。
 
 可反驳条件（Falsification Criteria）：
 1. 同构盲测与手内控制突破推翻：截至 2027 年 6 月 30 日，若 Nature Will 公开释放 Natura-1 权重或第三方独立实验室在相同 `ROKAE AR5 + Wuji 20-DoF`（或同级五指灵巧手）硬件平台盲测复现零样本任务平均成功率超过 60%、且手内操作（In-hand）维度从 16.7% 跃升至 45% 以上，则「早期工程原型尚未跨过灵巧微操可靠性拐点」的审慎判断将被推翻。
@@ -47,10 +47,10 @@
    - 产业关系边界注记：公开社区信息多将 OpenBMB 与面壁智能（ModelBest）并列关联，但丁宁本人全职教职一直留在清华大学，创业实体唯一确定主体为北京自然意志科技有限公司，未见其在面壁智能担任高管职务的法定文件记录。
 
 2. 公开核心管理层与组织文化线索：
-   - 法定代表人与商业操盘：王旭佩担任北京自然意志科技有限公司法定代表人、董事、经理及持股平台（北京自然意志企业管理中心）核心代表，VCA/新浪报道指向其主导公司日常运营、资本对接与产业落地。
-   - 战略管理层与 `Ande Zheng` 背景核查：2026-11-18 GlobeNewswire 英文通稿首次具名引述 Ande Zheng（Head of Strategy at Nature Will），明确提出「必须构建不依赖特定任务微调、能在真实变化环境中交互的真正通用模型」（`stmt-nw-gnw-andezheng@1`），显示团队 Q4 已建立面向美元资本与英文媒体的商业传播线。交叉检索公开会议记录显示，同名 `Ande Zheng`（中文译名亦偶作郑安德）2024–2025 年间任去中心化预言机网络 Pyth Network Head of APAC 及 Pyth Data Association Core Contributor（[New Economy Japan](https://www.neweconomy.jp/features/wbh/409024) · [Solana SuperTokyo 2025](https://cryptoevents.global/solana-supertokyo-2025/) · [Luma TOKEN2049](https://luma.com/multichaindaytoken2049)）；学术库 IET/MDPI 另有同英文名视觉研究者。因截至 2026-12-01 尚缺 LinkedIn 原页或官方简历直接确认 Pyth 亚太负责人与 Nature Will 策略负责人为同一自然人，两段履历在本地档案中分层留证并登记 `q-nw-andezheng-identity-bridge@1`（`pending_verification`），完整背景详核见 [refs/interviews-2026-10.md](refs/interviews-2026-10.md#62-head-of-strategy-ande-zheng-人物资料补充与同人核验边界)。
+   - 法定代表人与商业操盘：[王旭佩](../entities/people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md)（`entity-person-wangxupei-8a42c1@3`）担任北京自然意志科技有限公司法定代表人、董事、经理兼财务负责人，同时担任关联持股平台「北京自然意志企业管理中心（有限合伙）」执行事务合伙人。公开工商检索摘要（企查查/天眼查及媒体转述）将其列为公司第一大自然人股东（公开口径持股约 35.23%–38.98%，随 2026 年增资扩股存在稀释变动，缺官方企业信用报告 PDF 原件）；新浪/VCA 等媒体指向其统筹日常运营、资本对接与产业落地，与全职留任清华大学电子工程系助理教授的创始人兼 CEO 丁宁形成「高校学术研发 × 境内工商运营与资本对接」分工。过往教育/任职履历及自然人高比例持股是否涉及一致行动或代持安排未公开（`q-nw-wangxupei-background-and-equity`）。
+   - 战略管理层与 `Ande Zheng` 背景核查：2026-11-18 GlobeNewswire 英文通稿首次具名引述 Ande Zheng（Head of Strategy at Nature Will），明确提出「必须构建不依赖特定任务微调、能在真实变化环境中交互的真正通用模型」（`stmt-nw-gnw-andezheng@1`），显示团队 2026 年底已建立面向美元资本与英文媒体的商业传播线。公开会议记录中同英文名 Pyth Network APAC 负责人（[2024–2025](https://www.neweconomy.jp/features/wbh/409024) · [Solana SuperTokyo 2025](https://cryptoevents.global/solana-supertokyo-2025/) · [Luma TOKEN2049](https://luma.com/multichaindaytoken2049)）是否同一自然人待官方简历或 LinkedIn 原页确认（`q-nw-andezheng-identity-bridge`；细项见 [refs/interviews-2026-10.md](refs/interviews-2026-10.md#62-head-of-strategy-ande-zheng-人物资料补充与同人核验边界)）。
    - 公开论坛与研发底色（[外滩大会实录](https://news.ifeng.com/c/8wPWVGbCg3T) · [晚点访谈](https://www.163.com/dy/article/L959HHLI0531M1CO.html) · [42号电波](https://www.sohu.com/a/1090358191_122178203) · [官网 Career](https://www.naturewill.com/career)）：发模前 1 个月的 2026-09-11 Inclusion·外滩大会圆桌上，丁宁判断「具身智能领域的 GPT-3 时刻已经到来，只是还没被大家看到」，直言面对海外巨量算力「非常焦虑」，并点明「高精度的数据需要更好的硬件传感器，更好的传感器需要更智能的融合技术，这个东西现在全球只能在深圳生产」（`stmt-nw-bund-gpt3@1` · `stmt-nw-bund-shenzhen@1`；注：同场「边缘情况不是长尾，而是常态」一句系逆矩阵科技创始人陈博远发言，非丁宁原话）。研发侧团队扁平、low ego，自述像「不发论文的 LLM Lab」，招聘看重数学、代码与「脏活累活」，甚至在晚点采访中直言发过什么论文或过往具身经验「在某些情况下甚至是负分」（`stmt-nw-latepost-hiring@1`）。
-   - 组织透明与人才验证缺口：官网 `/career` 页面挂接的两个飞书招聘入口（`jobs.feishu.cn/970937` 与 `692771`）于 2026-12-01 探测均返回 404（可能已更换系统或收口批招），且官网与中文报道均未公开大模型架构、数据工程与 Infra 负责人的具名履历（晚点与 42 号电波均仅匿名引述）。相比已收购 Zebra 现场工程团队的 Skild AI，自然意志目前公开信号仍明显偏重算法与基础设施，缺乏现场安全认证、工业集成与 FDE 交付团队的可见证据。
+   - 组织透明与人才验证缺口：官网 `/career` 页面挂接的两个飞书招聘入口（`jobs.feishu.cn/970937` 与 `692771`）于 2026-12-01 探测均返回 404（可能已更换系统或暂停批量社招），且官网与中文报道均未公开大模型架构、数据工程与 Infra 负责人的具名履历（晚点与 42 号电波均仅匿名引述）。相比已收购 Zebra 现场工程团队的 Skild AI，自然意志目前公开信号仍明显偏重算法与基础设施，缺乏现场安全认证、工业集成与 FDE 交付团队的可见证据。
 
 ---
 
@@ -61,9 +61,58 @@
 | 核心系统模块 | 官方披露与访谈增量事实 | 本工作台工程与口径复核（含边界/缺口） |
 | :--- | :--- | :--- |
 | 模型主干与表征 | 50B MoE Transformer；放弃「VLM 为主或视频为主」的主从架构，将语言、图像、过去帧（记忆）、未来帧（世界建模）与 20-DoF 动作平等编入单一自回归全轨迹序列（内部一度想命名为 "Model"），采用流匹配与联合去噪，同一时刻画面与手部动作视为统一物理状态的两个投影；细粒度意图描述防止退化为忽略指令的视觉惯性预测（[晚点](https://www.163.com/dy/article/L959HHLI0531M1CO.html) · [42号电波](https://www.sohu.com/a/1090358191_122178203)）。 | 架构动机自洽，但晚点专访暴露关键约束：研究员坦言「action 只要一改，是毁灭性的——基本相当于白训」（`stmt-nw-latepost-action@1`），意味着不设小脑或任务空间抽象层（对比 Dyna-2.1 URR）会使权重隐式死绑特定手部构型与相机几何；此外 50B MoE 每次前向激活参数量、专家数及 Tokenizer 细节仍为 `not_disclosed`。 |
-| 1M 小时人类数据栈 | 100 万小时第一视角人类经验（61,702,471 片段 / 317,842 任务 / 14,286 场景）；实际后台吞吐达数百万小时；20+ 过滤与打标算子（GPU 提单双目 3D 手部与全身姿态使动捕基准 MPJPE 降 41%，CPU 解码转码，Agentic 层级语义标注）；K8s 数十 PB 湖仓周吞吐 35 万小时。外部数据商方面，光轮智能（Lightwheel）于 2026-10-16 公开披露经 EgoSuite 向自然意志交付数十万小时人类数据。 | 一手与供应商互证：光轮供数说明自然意志并非 100% 纯自采，而晚点访谈中「外部数据供应商裸数据往往达不到要求、必须过内部 20+ 算子重写处理且行业供给跟不上吞吐」正解释了为何仍需自建重型洗涤湖仓。然而自采与外采精确比例及真实真机后训练小时数均未披露。 |
-| 训推一体与控制面 | Day 1 调研 StarVLA 等开源框架认为无法支撑 50B + 百万小时规模，花 1 个月从头自研训练框架与融合 Attention CUDA Kernel（前反向均值 1,200 TFLOP/s，超调优 FlexAttention 6×，端到端训练提速 1.7×，百卡以上 MFU >50%、GPU 利用率 98%）；Rust 重写推理控制面叠加状态缓存与执行图复用，端到端推理提速 2×、控制回路 <=100 ms。 | Rust 控制面 + CUDA Kernel 是与同类学术派拉开工程身位的核心资产；但技术报告未披露训练 GPU 具体型号与规模，亦未标明「100 ms 控制回路」跑在桌面大卡/局域网集群还是机载边缘算力上，且未注明是否计入腕部相机采集编码与网络往返耗时（对比 NVIDIA GR00T 2 明确给出 Jetson Thor 124 ms / RTX 5090 38 ms）。 |
+| 1M 小时人类数据栈 | 100 万小时第一视角人类经验（61,702,471 片段 / 317,842 任务 / 14,286 场景）；实际后台吞吐达数百万小时；20+ 过滤与打标算子（GPU 提单双目 3D 手部与全身姿态使动捕基准 MPJPE 降 41%，CPU 解码转码，Agentic 层级语义标注）；K8s 数十 PB 湖仓周吞吐 35 万小时。外部数据商方面，光轮智能（Lightwheel）于 2026-10-16 公开披露经 EgoSuite 向自然意志交付数十万小时人类数据。 | 一手与供应商互证：光轮供数说明自然意志并非 100% 纯自采，而晚点访谈中「外部数据供应商裸数据往往达不到要求、必须过内部 20+ 算子重写处理且行业供给跟不上吞吐」正解释了为何仍需自建重型洗涤湖仓。然而自采与外采精确比例及真实真机后训练小时数均未披露（传感器前端、MPJPE 口径复核与行业数据基建横评详见 3.2 节）。 |
+| 训推一体与控制面 | Day 1 调研 StarVLA 等开源框架认为无法支撑 50B + 百万小时规模，花 1 个月从头自研训练框架与融合 Attention CUDA Kernel（前反向均值 1,200 TFLOP/s，超调优 FlexAttention 6×，端到端训练提速 1.7×，百卡以上 MFU >50%、GPU 利用率 98%）；Rust 重写推理控制面叠加状态缓存与执行图复用，端到端推理提速 2×、控制回路 <=100 ms。 | Rust 控制面 + CUDA Kernel 是与同类学术派拉开工程身位的核心资产；技术报告第 4.2 节原文已证实推理部署在 Rust 控制面调度的远端多卡 GPU Worker 集群（并发服务多台实体机器人，非机载芯片），但具体 GPU 型号、单机并发卡数配比、50B MoE 激活参数量，以及 100 ms 是否计入腕部相机采集编码与局域网往返时延均未披露（详见下方 3.1 节；对比 NVIDIA GR00T 2 明确给出 Jetson Thor 124 ms / RTX 5090 38 ms）。 |
 | 缩放与自建 12 维基准 | 44K → 1M 小时在未见人类/真机验证集上，Action MSE 分别下降 47.7%（0.032041→0.016766）与 67.7%（0.027169→0.008764）；12 维灵巧真机基准（`ROKAE AR5 + Wuji 20-DoF`）：Natura-1 Agentic 综合 59.1%（均耗 139.31 s）、Base 53.4%（63.16 s）；`π0.5` 与 `GPT-6-Astra` 在灵巧手无结果，改用 `ARX AC One` 夹爪分别得 13.5% 与 16.7%。42 号电波另披露 5 个内部涌现案例（误用贴膜微调模型倒燕麦；移除开关/按钮按压后训练数据后仍能按笔记本空格键；胶带-瓶子-夹子组合；逗柠檬绕手避障；推牌/拉篮/手势提示橘子）。 | 五项核心边界（详见 [专访穿透研究](refs/interviews-2026-10.md#4-议题穿透三42-号电波披露的-5-个涌现幕后案例信号分级)）：① 缩放曲线是在 Teacher Forcing 单步预测条件下测量；② 跨本体基准对比非同构（20-DoF 五指手 vs 平行夹爪），`π0.7` / `GEN-1.5` / `Dyna-2` / `WALL-OSS-1.0` 未在列；③ 手内操作（In-hand）仅 16.7%、目标导向推理仅 35.4%，Agentic 相比 Base 平均任务耗时翻倍以上（63.16 s → 139.31 s）；④ 6 项长程演示均经过 `task-specific tuning`；⑤ 42 号电波中「移除开关/按钮后训练数据后仍可按空格」构成强预训练迁移消融信号，其余手势/绕避案例属缺分母统计的偶发轶事。 |
+
+### 3.1 推理部署拓扑与 50B 模型 100 ms 运行机制拆解
+
+1. 推理芯片与部署拓扑（一手原文证据 + 物理带宽核对）：
+   - 披露边界：具体 GPU 型号、单机卡数及 50B MoE 激活参数量均未公开（`not_disclosed`）。
+   - 原文拓扑证据（[NW-TR-2026-001](https://www.naturewill.com/blog/natura-1) 第 4.2 节，本地归档 `work/raw/ae36973d32cfb1597e40b73b6713c69ba81ec00c7f7b11aa3a026538858b7400` L625–627）：
+     - `"Our inference framework serves multiple physical robots concurrently, with observations arriving asynchronously at any time."`（同一套推理服务并发服务多台实体机器人，观测通过网络异步到达）
+     - `"A dedicated Rust control plane manages connections, request validation, preprocessing, and orchestration, while GPU workers execute coordinated inference steps."`（独立 Rust 控制面管理连接、预处理与编排，后端多卡 GPU workers 协同执行推理）
+     - `"Unified execution plans coordinate workers across GPUs"`（跨多张 GPU 协同执行）
+   - 物理带宽与算力核对：50B MoE 仅权重在 BF16/FP16 下约 100 GB（FP8 约 50 GB），叠加长上下文视频 KV Cache 与多路视觉特征，机载边缘芯片（如 Jetson AGX Thor，128 GB 统一内存、带宽 273 GB/s，实测 2B 模型 GR00T 2 Turbo 中位延迟已达 124 ms）难以在 100 ms 内承载；同时技术报告 L635–636 披露训推共用的融合 Attention 算子平均吞吐约 1,200 TFLOP/s，超过单卡 H100 FP16 稠密峰值（约 989 TFLOP/s），硬件量级指向数据中心级 H100 FP8 或 Blackwell / B200 服务器集群。
+
+2. 50B 模型压入 100 ms 的五层运行机制（严格区分报告披露项、硬件固件实情与未披露优化项）：
+   - MoE 稀疏激活（报告明确披露，激活规模 `not_disclosed`）：50B 为总参数量，单次前向仅路由激活一部分专家，单步计算量与显存读取量远小于 50B 稠密模型。
+   - GPU 常驻上下文 + 历史缓存复用 + 执行图捕获（L627 明确披露 `"GPU-resident state, reusable caches, and captured execution graphs"`）：历史轨迹上下文常驻高带宽显存（HBM），每 100 ms 仅增量计算最新观测帧与动作 token，避免整段重算；CUDA Graph 固化内核调用序列以消去 Python 与 CPU 逐算子发射开销。
+   - 全链路 Rust 重写 + 控制面与视频载荷解耦（L616、L626–627 明确披露）：编排控制面与张量运行时均用 Rust 重写，轻量控制报文与大体积相机图像流走独立数据通道，异步重叠网络收发、预处理、GPU 推理与动作下发。
+   - 训推同源融合 CUDA 算子（L633–642 明确披露）：将 Attention、矩阵乘、归一化与编码等热点路径融合，减少中间张量在 HBM 上的往返读写（1,200 TFLOP/s，超调优 FlexAttention 基线 6×），报告称在评测配置下带来 2× 端到端推理提速。
+   - 100 ms 为 10 Hz 外层动作目标刷新，千赫兹底层电机伺服由硬件本地固件承担（硬件官方文档核实，见[专访与硬件文档穿透](refs/interviews-2026-10.md#5-议题穿透四硬件官方文档交叉对账与先用低成本硬件落地的重大伏笔)）：`ROKAE AR5` 自带 EtherCAT `1+0.1 ms` 周期与 `5 kHz` 关节力控采样，`WUJI Hand 2` 自带 `1,000 Hz × 20 轴` FOC / MIT 力位混合电机回路；50B 模型只需每 100 ms 下发目标姿态/动作块（action chunk），不直接承担 1 kHz 电机电流伺服回路。另注：Flow Matching 类模型在推理时压缩去噪步数及跳过完整 RGB 未来视频像素解码属行业常见做法，技术报告未披露 Natura-1 是否采用（`not_disclosed`）。
+
+3. 三项商业与工程遗留问号（锚定 `q-nw-active-params-cluster-topology`）：
+   - 单台机器人的 GPU 卡数配比与推理算力成本账未披露；
+   - 100 ms 是否计入相机曝光压缩与局域网往返耗时、以及多机满载并发 P99 长尾抖动未披露；
+   - 在工业现场断网隔离、确定性时延与机柜部署成本约束下，集中式机房 GPU 集群与未来机载边缘蒸馏方案之间存在显著部署 tradeoff。
+
+### 3.2 传感器前端、3D 手姿重建（MPJPE 降 41%）与数据基建横评
+
+1. 传感器前端黑箱与后端训练强耦合：
+   - 前端硬件真实边界：`晚点` 专访仅一句提及自研「硬件手套」，`NW-TR-2026-001` 第 4.1 节披露 100 万小时数据涵盖单目、双目、多机位与腕部视角并外采光轮 `EgoSuite`，但自研手套的传感体制（光学/IMU/柔性触觉）、硬触发时间同步及深圳供应链具体落地进度均未披露（`not_disclosed`）；同时评测端 `WUJI Hand 2.2` 明确为非触觉样机且技术报告未接入 `ROKAE AR5` 关节扭矩输入，外滩大会提及的「深圳传感器融合」更偏向下一代技术指向。
+   - 后端与训练强耦合：Natura-1 将 `Language + Image + Video + 20-DoF Action` 打包入单一自回归序列并用 Flow Matching 联合去噪，中间不设任务空间接口（URR）或独立小脑，且既未忽略语言（第 4.3 节 `"Prediction Is Not Understanding"` 与 `Language Annotation` 专门通过上下文一致的细粒度指令防止模型退化成忽略语言的视觉惯性续写），也未取消动作标注——`Motion Reconstruction`（L595）充当无编码器人类视频的自动动作打标器，`Cleaning`（L593）校验的连续性与时序一致性则决定同一时刻画面与手部动作两个投影是否对齐。
+
+2. 「内部动捕真值 MPJPE 降 41%」上下文与三项口径盲区（`NW-TR-2026-001` 第 4.1 节，本地归档 `work/raw/ae36973d32cfb1597e40b73b6713c69ba81ec00c7f7b11aa3a026538858b7400` L594–595）：
+   - 指标含义：`MPJPE`（Mean Per Joint Position Error，平均每关节位置误差，单位 mm）以实验室高精度光学动捕测得的 3D 关节坐标为标准答案（ground truth），检验视觉重建算子仅凭普通单/双目第一视角视频反推手部与全身 3D 关节的误差。开源单目手部追踪 3D 绝对误差常在 25–31 mm，指尖极易悬空或穿模，压低毫米级误差直接决定百万小时 20-DoF 伪动作标签可用性。
+   - 三项口径盲区：① 仅公布相对降幅（-41%）而未报绝对毫米数（对照 Maxinsights `MaxSLAM` 直接公开动捕基准 `ATE RMSE = 4.24 mm` 及具体基线 ORB-SLAM3 14.89 mm / Basalt 80.12 mm）；② 未注明测量的是全局相机坐标系绝对 MPJPE，还是扣除手腕平移的相对形态误差（root-relative / PA-MPJPE）；③ 基准为内部自录数据集，未点名对比的具体开源基线（如 HaMeR / WiLoR）且未拆分单目与双目各自的降幅贡献。
+
+3. 行业清洗湖仓与动作标签路线横向坐标：
+
+| 团队 / 系统 | 数据规模与处理吞吐 | 姿态重建 / 动作标签策略 | 核心差异与对比结论 |
+| :--- | :--- | :--- | :--- |
+| Nature Will · Natura-1 | 后台吞吐数百万h → 筛出 100 万h；数十 PB 湖仓，周吞吐 35 万h | 后端单/双目 3D 手+身重建（内部动捕真值 MPJPE 降 41%）+ Agentic 语言标注 | 国内初创中罕见的高吞吐异构算子湖仓，用后端算力弥补前端采集差异；缺绝对 mm 基准与前端硬同步细节 |
+| Maxinsights（[Beyond 1M Hours](../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)） | 实采 200 万h → 交付 150 万h；月吞吐 45 万h（约 11 万h/周） | 自研双目+IMU 硬同步 `MaxSLAM`（动捕基准 ATE RMSE 4.24 mm、完整率 99.90%）+ `MaxLoop` + `MaxGlove` | 从采集源头锁死标定同步，4 门连乘良率达 96.06%，人工质检降本 80%，会把纯软件清洗环节商品化 |
+| Generalist AI（[百万小时数据 infra](../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)） | 逼近 100 万h（100 PB 原片 AV1 对齐压缩 10:1 至 10 PB） | 无源注塑 1-DoF UMI 夹爪，仅离线解算刚体 6-DoF 位姿 + 夹爪开合 | 300+ 槽 Mega Uploader 物理快递 + 魔改 Airflow 4（万级并发）+ 字节直读，消除人手重定向误差但牺牲五指灵巧度 |
+| NVIDIA GR00T 2（[GR00T 2 拆解](../blogs/GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)） | 40.27 万h 无标签人手视频 + 2.35 万h 遥操 + 1.02 万h UMI | 人手视频屏蔽动作损失、不做离线手姿伪标签；自研 27B `FLORA` 本地打标（成本压至 Astra 1/125） | 主动绕开海量人手重建误差与算力开销，靠真机与 UMI 锚定动作；跨新本体仍需真机遥操对齐 |
+| Dyna-2.1 / Genesis AI（[Dyna-2.1 拆解](../blogs/Dyna-2.1_%20A%20Physical%20Agent%20for%20End-to-End%20Workflows.md)） | Dyna：100 万h（外采 Maxinsights）+ <=10h/任务真机；Genesis：三源混合含 20 万h 第一视角 + 触觉手套 | Dyna 仅提腕/肘/胸 `URR` 任务空间；Genesis AI `GENE-26.5` 用电子皮肤手套实测指尖力+手姿 | Dyna 规避手指重建漂移加速商用（1h 洗衣）；Genesis AI 证明高密度前端触觉可把复杂灵巧真机微调压至 <1h |
+
+4. 护城河标尺重估：Maxinsights 五元物理状态框架下的壁垒排序：
+   - 核心机制（据 Maxinsights《Beyond 1M Hours》[拆解](../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)）：Dyna-2 消融证明单堆 3D 手部伪动作（action-only）无法实现跨本体缩放，必须结合未来视频预测；而纯像素黑箱易退化为死记硬背纹理外观。物理 AI 的最小数据单元应是五元状态转移 `(S_t, a_t) -> S_{t+1}`，其中 `S_t = (H_t, B_t, O_t, C_t, E_t)`（手部位姿、身体构型、物体 6D 位姿与几何、接触力与接触面状态、三维环境几何）。真正跨本体存活的物理不变量是接触点位、物体受触响应、稳定抓握构型与铰链约束，而非人手关节角本身。
+   - 五项状态的成本与壁垒排序：① `H_t`（手部位姿）已被 Maxinsights 定性为已解决且趋近廉价（Dyna-2 3D 手部追踪、第三方 Perceptron 每小时 \$29 接口即可达 5.21 mm 级）；② `B_t, E_t`（身体与三维环境几何）成本适中，靠硬件同步双目与 SLAM 规模化拿下（工程第一顺位）；③ `O_t`（物体精确 6D 位姿）成本高昂，仅在特定任务族按需投入（第二顺位）；④ `C_t`（接触力与接触面状态）最难测量但每比特信息价值最高（压轴顺位——同一「拉开抽屉」任务在全关、卡阻、偏轴斜握、沉重等子状态下控制律截然不同，纯视觉位姿无法分辨）。
+   - 对自然意志的壁垒重估：按此坐标排序，自然意志重注的后端纯视觉 `H_t` 重建（MPJPE 降 41%）正面临快速商品化，而高价值 `C_t` 接触力模态在 Natura-1 这一代仍为空白。
+
+综合判断：自然意志的数十 PB 清洗湖仓（周 35 万小时）与 3D 重建算子在国内初创中形成了显著的短期工程身位，但其长期壁垒同时面对三重挤压——上游硬同步数采方案成熟带来的清洗环节商品化（Maxinsights / 光轮）、竞对算法侧绕开百万小时 20-DoF 伪动作重建（GR00T 2 掩码动作损失 / Dyna URR），以及纯视觉重建始终无法获取接触力的物理上限（对应 12 维基准手内操作仅 16.7%）。
 
 ---
 
@@ -81,22 +130,28 @@
 
 ---
 
-## 5. 全球与国内具身基模横向坐标（2026 Q4 最新口径对照）
+## 5. 全球与国内具身基模横向坐标（按 System 2 / 1 / 0 耦合梯度排序）
 
-按研究规范以全球合表并保留国别列，拉齐 Nature Will 与美中主要竞对在数据载体、模型规模、硬件战略、推理控制频率与商业落地进度上的真实位置：
+按 Notion 频率分层框架「System 2 全局规划编排（0.1–2 Hz）/ System 1 任务执行与世界建模（5–15 Hz）/ System 0 运控小脑与底层伺服（50–1,000 Hz）」从极致合一到彻底解耦排序，合并拉齐全球 7 家一线方案及战略股东内部对照（保留独立国别列）：
 
-| 公司 / 机构 | 国别 | 核心模型与参数架构 | 预训练数据配方与规模 | 末端硬件策略 | 推理延迟 / 控制架构 | 开源可复现与商业化实证（截至 2026-12） |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Nature Will (自然意志) | 中国 | Natura-1：50B MoE 单序列视频+语言+动作流匹配 | 100 万h 第一视角人类经验（自研 + 光轮 EgoSuite）+ 未披露少量真机 | 纯软件不造硬件；测试用 ROKAE AR5 + Wuji 20-DoF 灵巧手 | 融合 Attention (1200 TFLOP/s) + Rust 100 ms 闭环 | 全闭源；自建基准 59.1%（手内 16.7%）；0 公开营收/交付；传估值近 \$1B。 |
-| NVIDIA GEAR Lab | 美国 | GR00T 2 / Turbo：Cosmos-2B 序列 WAM + 冻结 Reason1 + Wan2.2 VAE | 40.27 万h 无标签人类视频 + 2.35 万h 遥操 + 1.02 万h UMI | 不售整机；参考绑定 Thor/Orin + Sharpa / G1 / 夹爪 | 机载 Jetson Thor 124 ms 中位延迟（RTX 5090 为 38 ms） | 承诺 2026-12 开源权重，已开源 10 万h Human-1M 与 FLORA；渗透 Foxconn/Siemens 等生态。 |
-| Physical Intelligence | 美国 | π0.7 + MEM（短期高频视频 + 长期文本记忆） | 1 万h+ 跨本体真机遥操 + Web VQA（极少依赖裸人手视频） | 纯软件定位「具身算力与 API 底座」，覆盖移动双臂/灵巧手 | 边缘 50 Hz 动作块（Pi API Beta 托管云微调+推理） | 开源 π0/π0.5，π0.7 有 Penn PAL 独立 300+ 次野测（均值 42.3%）；上线 Pi API Beta。 |
-| Generalist AI | 美国 | GEN-0 (7B+) → GEN-1.5 物理上下文提示 | 逼近 100 万h（100 PB→10 PB AV1）自采注塑 1-DoF UMI 夹爪 | 主攻单自由度刚性平行夹爪（极简无源硬件+SD 卡快递） | 3–12s 单次视频 One-Shot + ~1h 快速微调 | 全闭源；累计融资超 \$6.5 亿（估值 \$3B），未公开披露规模化工业营收流水。 |
-| Skild AI | 美国 | Skild Brain / S1（100 Hz 关节指令直出） | 百万小时中精选 10 万h（仿真力/接触 + 人类视频 + UMI/在线 RL） | 显式回避 30-40h 寿命灵巧手，主力用纯视觉 + 夹爪（\$50k 硬件） | 100 Hz 端到端闭环 + PD 2 kHz；现场蒸馏小模型降本 | 公开披露营收破 1 亿美元、收购 Zebra 机器人集成团队、进入 NVIDIA 休斯敦工厂与三井等产线（单视频 70%→3h 微调达 100%）。 |
-| Dyna Robotics | 美国 | Dyna-2.1：VLM 记忆 + Dyna-2 WAM + URR 任务空间 | 100 万h 人类第一视角视频（含 Maxinsights）+ ≤10h/任务真机 | 自研 Taku 轮式可折叠半人形 + 7-DoF 行星臂（砍双足） | 仿真过阻尼 100 Hz RL 底层控制器 + 慢时钟文本编排 | 宣布鼎泰丰全美部署（指引 2027H1 数百台）与 1h 酒店洗衣录像，缺独立百轮通过率分母。 |
-| 自变量机器人 (X Square) | 中国 | WALL-OSS-1.0（Qwen3.5 原生联合；Lite 4B / Nano 2B） | XRZero-G0 UMI + 遥操 + 智能体回退接管（总小时数未披露） | 软硬协同（量子一号 Pro 等）+ 多本体 WebSocket API | XInfer 2B RTX5090 P50 20.1 ms + XR Harness 三层兜底 | 仅开源 RoboDojo 仿真 4B Lite，旗舰闭源；ManipArena 50.67%；物流包裹微调从千小时降至 10h。 |
-| 蚂蚁灵波 (Robbyant) | 中国 | LingBot-World 2.0 / LingBot-Map / VLA / Touch | 空间建图、世界模型仿真与多模态触觉真机数据矩阵 | 软硬结合，自研推出 R1/R2 人形机器人与外部本体协同 | 涵盖空间流式重建、世界预测与触觉策略闭环 | 蚂蚁全资子公司；2026 密集发表 ECCV Oral 等论文并探索药房/物流/工业上下料。 |
+| 耦合梯度 · 玩家 | 国别 | System 2 / 1 / 0 分工与模型架构 | 数据配方与末端硬件策略 | 推理延迟与控制栈 | 开源与商业实证（截至 2026-12） |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. S2+S1+手部S0 合一 · Nature Will (自然意志) | 中国 | S2 规划记忆 + S1 世界建模 + 20-DoF 灵巧手动作直出全压入 50B MoE 单序列（仅留机械臂 5 kHz / 灵巧手 1 kHz 硬件固件作底层 S0） | 100 万h 第一视角人类经验（自研 + 光轮 EgoSuite）+ 未披露少量真机；不造硬件，测 ROKAE AR5 + Wuji 20-DoF 手 | 融合 Attention (1,200 TFLOP/s) + 远端多卡集群 Rust 100 ms（10 Hz）控制回路 | 全闭源；自建基准 59.1%（手内 16.7%）；0 公开营收/交付；传估值近 \$1B。 |
+| 2. S1+S0 高频合一 · [Skild AI](../blogs/Skild%20AI%E8%90%A5%E6%94%B6%E7%A0%B41%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E6%94%B6%E8%B4%AD%E8%87%AA%E5%8A%A8%E5%8C%96%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E5%95%86%EF%BD%9CCEO%E6%9C%80%E6%96%B0%E6%8B%86%E8%A7%A3%E6%95%B0%E6%8D%AE%E9%A3%9E%E8%BD%AE%E4%B8%8E%E7%9C%9F%E5%AE%9E%E9%83%A8%E7%BD%B2%E8%B4%A6.md) | 美国 | 共享大脑 S1 直接 100 Hz 输出关节指令（S0 仅留 2 kHz PD 底层伺服），含单视频上下文规划，新本体走 mid-training 适配 | 百万小时中精选 10 万h（仿真接触力 + 人类视频 + UMI/在线 RL）；弃用 30-40h 寿命灵巧手，主力用纯视觉 + 夹爪（\$50k 硬件） | 100 Hz 端到端关节直控 + PD 2 kHz；现场蒸馏专用小模型降算力成本 | 公开营收破 1 亿美元、收购 Zebra 集成团队、进 NVIDIA 休斯敦工厂与三井产线（单视频 70% → 3h 微调 100%）。 |
+| 3. S1 硬件同构简化 S0 · [Generalist AI](../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md) | 美国 | GEN-0 (7B+) → GEN-1.5 物理上下文提示，以采集-真机同构（1-DoF UMI）直接消除 S1→S0 映射误差 | 逼近 100 万h（100 PB → 10 PB AV1）自采注塑 1-DoF 无源 UMI 夹爪（6-DoF 位姿 + 夹爪开合），放弃多指 | 3–12s 单次视频 One-Shot + ~1h 快速微调 | 全闭源；累计融资超 \$6.5 亿（估值 \$3B），未公开披露规模化工业营收流水。 |
+| 4. S2/S1 记忆分层(云端 S1 路径 α 变体) · [Physical Intelligence](../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md) | 美国 | π0.7 + MEM 将 S2 长程记忆压为百 Token 文本日志 + 短期高频视频编码，S1 经 RTC（扛 >300 ms 延迟）输出 50 Hz 动作块 | 1 万h+ 跨本体真机遥操 + Web VQA（极少依赖裸人手视频）；纯软件覆盖移动双臂/灵巧手 | 边缘 50 Hz 动作块（Pi API Beta 托管云微调+高层推理） | 开源 π0/π0.5，π0.7 有 Penn PAL 独立 300+ 次野测（均值 42.3%）；上线 Pi API Beta。 |
+| 5. 经典 S2 / S1 / S0 解耦(路径 β 标杆) · [NVIDIA GEAR Lab](../blogs/GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) | 美国 | S2 外包云端 Astra + 冻结 Reason1（事件触发 + WAM API）；S1 为 2B Cosmos WAM；S0 为可插拔本体 MLP + Orin `SONIC` | 40.27 万h 无标签人类视频（屏蔽动作损失）+ 2.35 万h 遥操 + 1.02 万h UMI/DexUMI；绑定 Thor/Orin + Sharpa / G1 | 机载 Jetson Thor 124 ms 吐 80 步块（RTX 5090 为 38 ms）+ Orin 50 Hz SONIC + 1 kHz PD | 承诺 2026-12 开源权重，已开源 10 万h Human-1M 与 FLORA；渗透 Foxconn/Siemens 等生态。 |
+| 6. 显式 S2 / S1 / S0(工业 Harness 派) · [自变量机器人 (X Square)](../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md) | 中国 | S2 外挂 XR Brain + Watcher/Monitor 校验；S1 Qwen3.5 原生底座 + MoT 动作专家（Gen 仅训练期用 WAM）；S0 RAP Runtime 对接硬件执行 | XRZero-G0 UMI + 遥操 + 智能体回退接管（总小时数未披露）；软硬协同（量子一号 Pro 等）+ 多本体 WebSocket API | XInfer 2B Nano 在 RTX 5090 跑 20.1 ms（25 台并发）+ S0 RAP | 仅开源 RoboDojo 仿真 4B Lite，旗舰闭源；ManipArena 50.67%；物流包裹微调从千小时降至 10h。 |
+| 7. 彻底 S2 / S1 / URR / S0 解耦(路径 β 商用标杆) · [Dyna Robotics](../blogs/Dyna-2.1_%20A%20Physical%20Agent%20for%20End-to-End%20Workflows.md) | 美国 | S2 独立慢时钟 VLM 编排器 + 纯文本账本；S1 Dyna-2 WAM 仅输出硬件无关 `URR`；S0 为 Isaac Lab 仿真 `100 Hz 过阻尼 RL` + MCU 伺服 | 100 万h 人类视频（含 Maxinsights）+ ≤10h/任务真机；自研 Taku 轮式折叠半人形 + 双 7-DoF 行星臂（砍双足） | 本地桌服 ~110 ms（S1）+ 仿真过阻尼 100 Hz RL 全身小脑 + MCU 500–1,000 Hz 伺服 | 宣布鼎泰丰全美部署（指引 2027H1 数百台）与 1h 酒店洗衣录像，缺独立百轮通过率分母。 |
+| 8. 战略股东内部对照 · 蚂蚁灵波 (Robbyant) | 中国 | LingBot-World 2.0 / Map / VLA / Touch 模块化协同，覆盖 S2 空间建图规划、S1 世界预测与触觉控制 | 空间建图、世界模型仿真与多模态触觉真机数据矩阵；软硬结合推出自研 R1/R2 人形及外部本体协同 | 涵盖空间流式重建、世界预测与触觉策略控制 | 蚂蚁全资子公司；2026 密集发表 ECCV Oral 等论文并探索药房/物流/工业上下料。 |
 
-横向对账呈现出一个锐利结论：同样喊出「100 万小时人类数据 + 通用具身大脑」，海内外头部玩家的工程路径正在剧烈分化。Generalist AI 和 Dyna Robotics 为了规避人手-夹爪域差和硬件寿命坑，分别用「注塑 1-DoF UMI」和「URR 任务空间 + 轮式半人形 + 仿真过阻尼控制器」消解物理不确定性；Skild AI 干脆用并购系统集成商和 3 小时产线微调兑现了 1 亿美元商业营收；而自然意志把参数推到全桌最大的 50B MoE、直攻最难的 20-DoF 灵巧手，技术上限张力极大，但工程验证深度与商业落地闭环仍处于早期起步期。
+谱系分布结论：截至 2026-12，将 S2 规划记忆 + S1 世界建模 + 20-DoF 五指手部 S0 动作直出全压进同一颗 50B 单序列模型的团队仅见自然意志一家；已形成规模化交付的多家玩家（Dyna-2.1、GR00T 2、WALL-OSS-1.0、π0.7+MEM）均已在 System 2（文本记忆/外挂慢思考）或 System 0（URR / 仿真小脑 / 夹爪同构）做了显式解耦（Skild AI 则以 mid-training 适配层与弃用高损灵巧手换取商业化）。此前单工位期的 `Dyna-2` 仅把物理预测与任务空间动作放入同一个 S1 WAM，但演进至完整工作流 `Dyna-2.1` 时已将慢时钟 VLM（System 2）与 100 Hz 仿真控制器（System 0）彻底拆开，实质属于彻底解耦。
+
+### 5.1 核心分歧：S2+S1+手部S0 合一的「action 锁死」vs 三层解耦的爆炸半径隔离
+
+1. 解耦派隔离硬件改动（以 `GR00T 2` 与 `Dyna-2.1` 为锚）：`GR00T 2`（[拆解](../blogs/GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)）把 System 2 交由冻结 `Reason1` 与上层 `Astra`（WAM API 画面引导），System 1（2B Cosmos）用 40.27 万h 纯人类视频屏蔽动作损失零噪声训物理因果，System 0 拆为可插拔本体 MLP + `SONIC` 小脑 + 遥操/`DexUMI`/物理仿真 RL（Sharpa 灵巧手折滤纸倒盐水 65%，新任务 0 遥操）；`Dyna-2.1` 将 System 0 隔离在 `URR` 之下并用仿真重训 100 Hz 过阻尼 RL 控制器，Taku 硬件改款零消耗真机重采。
+2. Natura-1 三层合一的收益与 `action 一改几乎等于白训` 的四重工程含义：S2+S1+手部S0 同序联训实现跨层零接口损耗、面向 20-DoF 拟人手的零样本迁移上限高；代价是将整颗 50B 权重与动作 token 表征深度锁死。晚点专访（`stmt-nw-latepost-action@1`）所指「action 一改」对应四类高代价改动——① 改变末端形态与自由度（如从 20-DoF 灵巧手换为 2-DoF 夹爪或异构五指手）；② 改变坐标系（腕部/头部/基座参考系）、绝对或增量控制量纲及 10 Hz / 50 Hz 步长；③ 升级后端 3D 手姿重建骨架与旋转协议（破坏百万小时历史序列同分布）；④ 更换机械臂几何连杆或相机外参（无小脑隔离层时，几何偏差直接破坏 Flow Matching 联合对齐）。
+3. 商业化折返张力：对照《42号电波》文末团队自己给出的「可能首先采用成本更低的硬件落地」预判（`stmt-nw-42how-lowcost-hw@1`），一旦商业首站切向平行夹爪或外部客户自有构型，缺少 `URR` 中间层或可插拔 System 0 适配器将直接抬高迁移重训成本。
 
 ---
 
@@ -114,6 +169,11 @@
    - 宁德时代（宁波问鼎入股）：作为全球动力电池制造龙头，具备海量的异形极耳/蓝膜/线束插接/模组检测柔性半结构化工位痛点，且传统刚性自动化难以完全替代人工；但电池工厂极度严苛的节拍（秒级节拍）、粉尘环境与 24/7 可靠性，与当前无触觉 20-DoF 灵巧手及 59.1% 测试基准之间存在巨大的工程转化距离，尚需观察双方是否公布实质产线联合 POC。
    - 蚂蚁集团（上海云玚入股）的双线布局张力：蚂蚁集团一方面 100% 全资持股自研具身子公司蚂蚁灵波（Robbyant）（由朱兴掌舵，构建 LingBot-World/Map/VLA/Touch 与自研 R1/R2 人形，探索药房、医疗、物流落地）；另一方面在 2026 年密集参投外部初创（包括自然意志、TensorWorld 等）。对自然意志而言，蚂蚁既是顶级算力/医疗零售场景潜在助力，也是底层大脑技术路线的直接内部对照面——一旦未来双方进入医疗/商超服务或通用数据基础设施招标重叠区，协同与界限分配将成为核心考题。
 
+3. 战略博弈定位：押注 20-DoF 灵巧手的期权逻辑与双时钟判别：
+   - 刻意避开「夹爪 + 系统集成」红海：二指夹爪赛道已迅速重运营化——美国已有 100 PB 物流网的 Generalist AI、并购 Zebra 部署团队的 Skild AI 与养 30–50 人现场运维队的 Dyna；中国已有聚焦物流微调的自变量与工业本体厂。成立仅 9 个月、纯 LLM/RL 算子基因的自然意志若从平行夹爪切入工业上下料，既难敌成熟集成商的现场交付与安全认证，也无法支撑近 \$1B 一级市场估值。将靶心定在 20-DoF 五指手，核心是把竞争拉回自身最擅长的「大模型 Infra + 百万小时人手视频 Scaling」战场，换取差异化定价权。
+   - 终局上限与股东时间期权：人类日常工具与工位均围绕五指人手设计；若未来 2–3 年珠三角供应链将带触觉五指手成本压至人民币 2–3 万元、寿命跨过千小时，今天围绕拟人手沉淀的千万小时经验将直接切中免改工装的最大通用市场，而宁德时代/蚂蚁/红杉/IDG 的股东结构赋予其 1–2 年不必靠卖夹爪工位换现金流的时间窗口。
+   - 跑赢 vs 跑输两条时钟的判别边界：跑赢时钟需在估值溢价与融资耐心耗尽前（2027–2028 年）同时见到上游灵巧手跨过千小时寿命与触觉标配门槛、Natura-1 下一代把接触密集型手内操作从 16.7% 推过产线可用线，并证明同一基座可低损耗迁移至多家 20–22 DoF 灵巧手品牌；反之若灵巧手耐用性与成本继续卡顿或资本市场提前严查 ARR 与单工位毛利，逼迫自然意志在缺乏 URR/分层解耦底座上硬着陆低成本夹爪，50B 强耦合投入将转为沉重的架构重构包袱。
+
 ---
 
 ## 7. 审计详表与显式缺口登记
@@ -123,7 +183,8 @@
 | 记录类型 | Registry VERSION_ID | 核心数值 / 结论归属摘要 | 核验与口径来源 |
 | :--- | :--- | :--- | :--- |
 | 实体 | `entity-company-naturewill-af3014@3` | 自然意志（2026-01-08 成立，海淀区，CEO 丁宁，法人王旭佩，Head of Strategy Ande Zheng） | 工商摘要 + 官网 + PR/GlobeNewswire |
-| 实体 | `entity-person-ningding-164159@3` | 丁宁（2025-04-29 入职清华电子系助理教授/博导，10k+ 引用，30k+ GitHub Stars） | [清华电子系官网](https://web.ee.tsinghua.edu.cn/dingning/zh_CN/index.htm) |
+| 实体 | `entity-person-ningding-164159@4` | 丁宁（2025-04-29 入职清华电子系助理教授/博导，10k+ 引用，30k+ GitHub Stars） | [清华电子系官网](https://web.ee.tsinghua.edu.cn/dingning/zh_CN/index.htm) |
+| 实体 | `entity-person-wangxupei-8a42c1@3` | [王旭佩](../entities/people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md)（法定代表人/董事/经理/财务负责人，持股平台执行事务合伙人，工商口径约 35.23%–38.98%） | 工商摘要 + 新浪/VCA（履历未公开） |
 | 观测 | `obs-nw-reg-cap-202607@1` | 2026-07 工商变更注册资本 177.72 万元人民币（后续另有 196.64 万元摘要未直采信用报告） | [新浪财经/VCA](https://finance.sina.com.cn/wm/2026-07-19/doc-iniiiwic0208054.shtml)（`pending`） |
 | 观测 | `obs-nw-angel-val-rmb@1` | 2026-04 天使轮媒体报道投后估值 40 亿元人民币 | [新浪 7x24/雷峰网](https://finance.sina.com.cn/7x24/2026-04-27/doc-inhvxtrc2342876.shtml)（`assumption` / `pending`） |
 | 观测 | `obs-nw-ti50-val-usd@1` | 2026-11 *The Information* 亚洲第 2 报道估值「just under \$1B」 | [GlobeNewswire](https://markets.businessinsider.com/news/stocks/nature-will-named-to-the-information-s-50-most-promising-startups-of-2026-1036779002)（`assumption` / `pending`） |
@@ -136,10 +197,11 @@
 ### 显式登记缺口清单（对应 Registry `question` 记录）
 
 - `q-nw-commercial-revenue-deployments` (`not_disclosed`)：截至 2026-12-01 无任何商业营业收入、付费客户名单或产线交付工位数据披露。
-- `q-nw-active-params-cluster-topology` (`not_disclosed`)：50B MoE 激活参数量、训练集群 GPU 型号/卡时、真机后训练小时数，以及 100 ms 控制回路部署在机载还是远端 GPU 拓扑均未披露。
+- `q-nw-active-params-cluster-topology` (`not_disclosed`)：50B MoE 激活参数量、训练集群 GPU 型号/卡时、真机后训练小时数未披露；NW-TR-2026-001 第 4.2 节已证实 100 ms 推理运行于 Rust 控制面调度的远端多卡 GPU Worker 集群（非机载芯片），但具体 GPU 型号、单机并发卡数配比及 100 ms 是否含采图编码/网络往返仍未披露。
 - `q-nw-third-party-blind-eval` (`not_disclosed`)：模型权重与评测脚本未开源，缺少第三方同 20-DoF 灵巧手平台的独立盲测。
 - `q-nw-longhorizon-tuning-reliability` (`not_disclosed`)：6 项 `†` 微调长程演示（包馄饨、贴膜等）未公开微调样本小时数及连续 100 次试验成功率分布与失败接管率。
 - `q-nw-cap-table-and-valuation-discrepancy` (`unavailable`)：缺少官方工商信用报告持股比例原件（检索见 177.72 万与 196.64 万两版注册资本节点，且不同媒体所列顺为、腾讯、凯辉、五源、华控电科名单存在差异）。
 - `q-nw-ant-catl-strategic-synergy-vs-robbyant` (`not_disclosed`)：战略股东蚂蚁集团（全资控股蚂蚁灵波）与宁德时代产线合作范围及内部边界尚无官方公开披露。
 - `q-nw-theinfo-paywall-primary` (`unavailable`)：*The Information* 2026 50 强原榜单全文处于付费墙后（当前经 2026-11-18 GlobeNewswire 通稿交叉核对）。
 - `q-nw-andezheng-identity-bridge` (`pending_verification`)：Nature Will Head of Strategy `Ande Zheng` 与 2024–2025 年公开活动记录中的 Pyth Network Head of APAC / Core Contributor `Ande Zheng` 是否同一自然人尚缺 LinkedIn 原页或官方简历直接桥接。
+- `q-nw-wangxupei-background-and-equity` (`not_disclosed`)：截至 2026-12-01，法定代表人[王旭佩](../entities/people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md)加入自然意志前的毕业院校与历史任职履历均未公开披露；工商摘要所列约 35.23%–38.98% 自然人持股缺官方企业信用报告原件及是否存在一致行动/代持安排说明。

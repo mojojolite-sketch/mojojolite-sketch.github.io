@@ -14,14 +14,11 @@
 - 融资与估值：2026 年 3 月获 GIC 与 Sequoia Capital 领投 \$2 亿（估值 \$110 亿），2026 年 9 月完成 Lightspeed 与 Diffusion 领投的 \$5.5 亿融资，估值达 \$155 亿且 ARR 突破 \$4 亿；公司内部亦将评审规范代码化并运行多车道 MCP Agent 管线。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Fireworks AI · 供应 / 服务（decision1_verified/verified）
+- ← Shawn Farsai · 任职 / 隶属 · 市场负责人（decision1_verified/verified）
 
-- `not_disclosed`：Harvey 官方博客披露 Shawn Farsai 过去 14 天跨 Figma、ElevenLabs 与 Figma Weave 消耗 15.6B tokens，但未披露各工具独立 token 占比、Figma 调用配额上限及对应的美元 API 账单成本。 [线索](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)（关联：[《Harvey两周烧156亿token，营销部门变成代码库》](../../blogs/Harvey%E4%B8%A4%E5%91%A8%E7%83%A7156%E4%BA%BFtoken%EF%BC%8C%E8%90%A5%E9%94%80%E9%83%A8%E9%97%A8%E5%8F%98%E6%88%90%E4%BB%A3%E7%A0%81%E5%BA%93.md)）
-- `not_disclosed`：Harvey 未公开数百条账户定制视频的销售打开率、PoC 转化增量及客户反馈归因数据，亦未披露内部协作代理平台 Spectre 在跨部门场景的调用规模与人工审批通过率。 [线索](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)（关联：[《Harvey两周烧156亿token，营销部门变成代码库》](../../blogs/Harvey%E4%B8%A4%E5%91%A8%E7%83%A7156%E4%BA%BFtoken%EF%BC%8C%E8%90%A5%E9%94%80%E9%83%A8%E9%97%A8%E5%8F%98%E6%88%90%E4%BB%A3%E7%A0%81%E5%BA%93.md)）
-
-- [《Harvey两周烧156亿token，营销部门变成代码库》](../../blogs/Harvey%E4%B8%A4%E5%91%A8%E7%83%A7156%E4%BA%BFtoken%EF%BC%8C%E8%90%A5%E9%94%80%E9%83%A8%E9%97%A8%E5%8F%98%E6%88%90%E4%BB%A3%E7%A0%81%E5%BA%93.md)：已穿透至 Harvey 2026-10-21 官方工程博客原文《How Harvey is Building a Frontier Marketing Org》（市场负责人 Shawn Farsai 与联合创始人 Gabe Pereyra 署名），微信公众号「无尽前沿 Endless Frontier」退居触发线索（trigger\_source）。核查纠偏触发稿三处细节：(1) 客户反馈聚合 MCP 原文为 Enterpret 而非触发稿所误拼的 Enterprit；(2) 原文未披露 15.6B tokens 的分工具消耗拆分、API 美元账单及账户定制视频的成单转化率；(3) 结合库内 Harvey.md、GC AI.md 与 GC AI 官方对比页对照两家法律 AI 企业的容错边界与扩展逻辑。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,7 +38,11 @@
   > Harvey’s marketing team built an agent-powered creative system combining brand guidelines, reusable Figma libraries, and parallel workflows to turn ambitious ideas into repeatable work at scale. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Fireworks AI · 供应 / 服务（decision1_verified/verified）
-- ← Shawn Farsai · 任职 / 隶属 · 市场负责人（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Harvey 官方博客披露 Shawn Farsai 过去 14 天跨 Figma、ElevenLabs 与 Figma Weave 消耗 15.6B tokens，但未披露各工具独立 token 占比、Figma 调用配额上限及对应的美元 API 账单成本。 [线索](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)（关联：[《Harvey两周烧156亿token，营销部门变成代码库》](../../blogs/Harvey%E4%B8%A4%E5%91%A8%E7%83%A7156%E4%BA%BFtoken%EF%BC%8C%E8%90%A5%E9%94%80%E9%83%A8%E9%97%A8%E5%8F%98%E6%88%90%E4%BB%A3%E7%A0%81%E5%BA%93.md)）
+- `not_disclosed`：Harvey 未公开数百条账户定制视频的销售打开率、PoC 转化增量及客户反馈归因数据，亦未披露内部协作代理平台 Spectre 在跨部门场景的调用规模与人工审批通过率。 [线索](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)（关联：[《Harvey两周烧156亿token，营销部门变成代码库》](../../blogs/Harvey%E4%B8%A4%E5%91%A8%E7%83%A7156%E4%BA%BFtoken%EF%BC%8C%E8%90%A5%E9%94%80%E9%83%A8%E9%97%A8%E5%8F%98%E6%88%90%E4%BB%A3%E7%A0%81%E5%BA%93.md)）
+
+- [《Harvey两周烧156亿token，营销部门变成代码库》](../../blogs/Harvey%E4%B8%A4%E5%91%A8%E7%83%A7156%E4%BA%BFtoken%EF%BC%8C%E8%90%A5%E9%94%80%E9%83%A8%E9%97%A8%E5%8F%98%E6%88%90%E4%BB%A3%E7%A0%81%E5%BA%93.md)：已穿透至 Harvey 2026-10-21 官方工程博客原文《How Harvey is Building a Frontier Marketing Org》（市场负责人 Shawn Farsai 与联合创始人 Gabe Pereyra 署名），微信公众号「无尽前沿 Endless Frontier」退居触发线索（trigger\_source）。核查纠偏触发稿三处细节：(1) 客户反馈聚合 MCP 原文为 Enterpret 而非触发稿所误拼的 Enterprit；(2) 原文未披露 15.6B tokens 的分工具消耗拆分、API 美元账单及账户定制视频的成单转化率；(3) 结合库内 Harvey.md、GC AI.md 与 GC AI 官方对比页对照两家法律 AI 企业的容错边界与扩展逻辑。

@@ -13,14 +13,11 @@
 - 轨道算力架构研究：2026 年 4 月作为第一作者联合 Samuel Indyk 与 UATX 教授 Clinton Staley 发表预印本 arXiv:2604.07760，提出将光伏电池、计算芯片与均温板散热面共定位的 ISCR 模块化集成面板设计（面板比功率 500 W/kg、整星超 100 kW/吨），以 40 °C 低温运行规避芯片高温降频（[arXiv:2604.07760](https://arxiv.org/abs/2604.07760) · [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Black Forest Engineering · 创立 · Founder & President（rule_verified/verified）
+- → [Clinton Staley](../people/Clinton%20Staley.md) · 合作 / 联合研发 · Co-authored arXiv:2604.07760 ISCR orbital AI architecture [2026-04-09..至今]（rule_verified/verified）
 
-- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.07760 完整 PDF 全文尚未在本地沙箱归档；当前结构化拆解基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
-- `not_disclosed`：已检索摘要未公开 40°C 低结温假设下太阳电池光电转换效率、面板背向与向阳面吸热/发射涂层光学参数（α/ε）、均温板工质与铝/铜基板面密度（kg/m²）以及星间光通信（ISL）与地面下行链路功耗占比。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
-
-- [《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.07760（2026-04-09 提交），并纠正上游巡检摘要将作者误归为 Bargatin/UPenn 的归属错误（实为 Stephen Gaalema、Samuel Indyk 与 Clinton Staley 联合提出；Igor Bargatin 团队作品为系留绳架构 arXiv:2512.09044）；完整拆解 ISCR 面板 500 W/kg 面板比功率、\>100 kW/吨整星比功率、40°C 低结温散热权衡与 16 MW / 150 吨星舰单发规模。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,7 +35,11 @@
   > Abstract & Verified Technical Specifications (arXiv:2604.07760): We describe and analyze a distributed compute architecture for sun-synchronous orbit (SSO) computational satellites that can potentially provide \>100 kW compute power per launched metric ton (including deployment and station keeping mass). — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Black Forest Engineering · 创立 · Founder & President（rule_verified/verified）
-- → [Clinton Staley](../people/Clinton%20Staley.md) · 合作 / 联合研发 · Co-authored arXiv:2604.07760 ISCR orbital AI architecture [2026-04-09..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.07760 完整 PDF 全文尚未在本地沙箱归档；当前结构化拆解基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
+- `not_disclosed`：已检索摘要未公开 40°C 低结温假设下太阳电池光电转换效率、面板背向与向阳面吸热/发射涂层光学参数（α/ε）、均温板工质与铝/铜基板面密度（kg/m²）以及星间光通信（ISL）与地面下行链路功耗占比。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
+
+- [《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.07760（2026-04-09 提交），并纠正上游巡检摘要将作者误归为 Bargatin/UPenn 的归属错误（实为 Stephen Gaalema、Samuel Indyk 与 Clinton Staley 联合提出；Igor Bargatin 团队作品为系留绳架构 arXiv:2512.09044）；完整拆解 ISCR 面板 500 W/kg 面板比功率、\>100 kW/吨整星比功率、40°C 低结温散热权衡与 16 MW / 150 吨星舰单发规模。

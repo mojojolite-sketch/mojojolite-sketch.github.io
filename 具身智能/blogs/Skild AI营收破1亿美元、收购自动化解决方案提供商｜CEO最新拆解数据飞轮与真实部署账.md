@@ -26,11 +26,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
-
-- ==核心结论==：区别于站内已收录的 [2026-09-10 NVIDIA 官方生态稿](./Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md) 与 [GEN-1.5 / S1 发布横评](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/Generalist%20AI%20GEN-1.5%20One-Shot%20Physical%20Prompting%20%283%E2%80%9312s%20Demo%29%20%26%20Skild%20AI%20S1%20Video%20In-Context%20Learning%20%2B%20Physi.md)，这份 Deepak Pathak 专场演讲及问答实录首次正面摊开了 Skild AI 在 1 亿美元营收里程碑背后的商业化工程账：一是通过收购 Zebra Technologies 机器人自动化业务直接买下安全认证与现场部署团队；二是在 NVIDIA 休斯敦 Blackwell 工厂与仓库中，揭露 S1 单条视频上下文学习的实际可用度只有约 70%，必须叠加约 3 小时微调、纯视觉+夹爪（回避寿命仅三四十小时的灵巧手）以及“云端周更 vs 现场蒸馏小模型”双轨才能算平单位经济效益。
-- 口径与利益披露：触发文本为公众号 SourceMind 整理的 Deepak Pathak 演讲中文纪要，演讲者为 Skild AI 联合创始人兼 CEO（兼 CMU 副教授），内容天然带有为其“跨本体单一共享大脑”路线及 1 亿美元营收背书的立场。其中 S1 官方基准已通过 [Skild AI S1 官网博客](https://www.skild.ai/blogs/s1) 一手核验，但原始英文演讲录像与 Zebra 并购对价未在文中披露，已列为信息缺口。
-- 本工作台交叉档案：[主体档案：Skild AI](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Skild%20AI.md) · [主体档案：Deepak Pathak](../entities/people/Deepak%20Pathak.md) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [2026-09-10 NVIDIA × Skild AI 合作全栈拆解](./Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md)
+- ==Skild AI商业化工程账是什么（核心定义）==：本篇梳理 Skild AI CEO Deepak Pathak 公开披露的商业化落地工程账，呈现这家通用机器人大脑公司如何通过收购集成交付团队、以小样本微调补足单视频上下文学习精度，并以纯视觉加普通夹爪方案平衡工业现场的单位经济效益。
+- 背景与归属：区别于站内已收录的 [2026-09-10 NVIDIA 官方生态稿](./Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md) 与 [GEN-1.5 / S1 发布横评](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/Generalist%20AI%20GEN-1.5%20One-Shot%20Physical%20Prompting%20%283%E2%80%9312s%20Demo%29%20%26%20Skild%20AI%20S1%20Video%20In-Context%20Learning%20%2B%20Physi.md)，本篇触发文本为公众号 SourceMind 整理的演讲中文纪要。口径与利益披露：演讲者 Deepak Pathak 为 Skild AI 联合创始人兼 CEO（兼 CMU 副教授），内容天然带有为其「跨本体单一共享大脑」路线及 1 亿美元营收里程碑背书的商业立场；其中 S1 官方基准已通过 [Skild AI S1 官网博客](https://www.skild.ai/blogs/s1) 一手核验，但原始英文演讲录像与 Zebra 并购对价未在文中披露，已列为信息缺口。本工作台交叉档案：[主体档案：Skild AI](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Skild%20AI.md) · [主体档案：Deepak Pathak](../entities/people/Deepak%20Pathak.md) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [2026-09-10 NVIDIA × Skild AI 合作全栈拆解](./Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md)。
+- 核心实证与边界：Pathak 明确披露了两条商业化现实约束：一是收购 Zebra Technologies 机器人自动化业务直接补齐现场安全认证与交付团队；二是 S1 单条视频上下文学习真实可用度仅约 70%，在 NVIDIA 休斯敦 Blackwell 工厂芯片组装仍需额外约 3 小时微调才将策略准确率拉升至 100%，同时硬件坚持纯视觉加夹爪（规避寿命仅三四十小时的灵巧手）并采取「云端周更 + 现场蒸馏小模型」双轨部署。边界在于 1 亿美元营收的软件授权与硬件集成占比及并购作价均未公开。
 
 #### 一、业务切口与核心机制
 

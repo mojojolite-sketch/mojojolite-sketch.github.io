@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 深度拆解与复核
 
-- ==核心结论==：本篇收录 [MIT](../entities/labs/MIT%20CSAIL.md) 教授兼 [Eka Robotics](../entities/companies/Eka%20Robotics.md) CEO Pulkit Agrawal 于 2026-09-20 在 [Foxglove](../entities/companies/Foxglove.md) Actuate 26 峰会发表的一手技术演讲（[YouTube 原片](https://www.youtube.com/watch?v=42TLt69ajes)），时间早于库内已归档的 10 月 [a16z](../entities/funds/a16z.md) 领投备忘录 [《Investing in Eka Robotics》](Investing%20in%20Eka%20Robotics.md) 整整一个月，独有价值在于剥离了 \$150M A 轮与 \$1.45B 估值叙事，用三组反直觉物理思想实验和现场盲测视频倍率对比，正面回答了「为何仅堆人类视频与遥操数据无法让纯视觉 VLA 跨过 B2B 付费门槛」；演讲提出以 Vision-Force-Action（VFA）加仿真强化学习打通「性能（1,500 次/小时，2.5 倍人工）× 通用性 × 人机安全」，但力控机械手硬件 BOM、控制带宽与连续 8 小时产线稼动率均未在演讲中公开。
+- ==VFA路线（Eka Robotics）是什么（核心定义）==：Vision-Force-Action（VFA）是 Eka Robotics 针对工业与服务灵巧操作提出的软硬协同技术路线，以视觉提供高层任务规划并由接触力反馈主导底层物理控制，同时结合 GPU 物理仿真强化学习（替代纯人类遥操线性扩表）与自研力感知机械手，旨在兼顾通用性、超人类作业节拍与人机交互安全。
+- 背景与归属：素材为 [MIT](../entities/labs/MIT%20CSAIL.md) 教授兼 [Eka Robotics](../entities/companies/Eka%20Robotics.md) CEO Pulkit Agrawal 于 2026-09-20 在 [Foxglove](../entities/companies/Foxglove.md) Actuate 26 峰会发表的一手公开演讲（[YouTube 原片](https://www.youtube.com/watch?v=42TLt69ajes)），发布时间早于库内 10 月 [a16z](../entities/funds/a16z.md) 领投备忘录 [《Investing in Eka Robotics》](Investing%20in%20Eka%20Robotics.md) 一个月；演讲者兼具学术身份与商业 CEO 立场，存在突出自家 VFA 路线的商业传播动机。
+- 核心实证与边界：演讲剥离了 1.5 亿美元 A 轮与 14.5 亿美元估值叙事，通过三组反直觉物理思想实验及现场视频倍率对比论证纯视觉 VLA 的商业节拍瓶颈，并披露 Eka 在可变形物料（如覆盆子分拣）上实现 1,500 次/小时的节拍表现（约为人工 2.5 倍）。实证边界方面，演讲未披露自研力控机械手的硬件 BOM 成本、系统控制带宽及连续 8 小时工厂产线稼动率，商业化量产耐久度仍待产线长期检验。
 
 #### 一、业务切口与核心机制
 

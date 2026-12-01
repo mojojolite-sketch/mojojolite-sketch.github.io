@@ -7,18 +7,15 @@
 - 关联账号与官方入口：
   - academic\_archive（MIT CSAIL）：[机构／作者主页](https://www.csail.mit.edu/) · 登记对象 `digest-publisher-e9e9fc88176f4432298c39ea` — 确认Victor Scheinman 1969 Stanford Arm运动学论文机构归属
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Haixu Wu（吴海旭）](../people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) · 任职 / 隶属 · Postdoctoral Researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Peter Holderrieth](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Peter%20Holderrieth.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [Andrew J. Barry](../people/Andrew%20J.%20Barry.md) · 无人机高速避障博士师承（曾任） [已离任/曾任]（human_certified/pending）
+- ← [Ezra Erives](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ezra%20Erives.md) · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Pulkit Agrawal](../people/Pulkit%20Agrawal.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
+- ← Josh Gruenstein · 任职 / 隶属 · Graduate（曾任） [已离任/曾任]（decision1_verified/verified）
 
-- `not_disclosed`：NVIDIA LPR Lab 项目页与 arXiv:2611.25105v2 均未开放 MAWAM 的训练/推理代码仓、2.76B 团队微调权重及 Galaxea R1 Pro 双机同步遥操作数据集，且其底座 GR00T 2 权重在官方页亦标示预计 2026 年 12 月开源，外部团队暂无法独立复现真机 67.8% 与仿真 90.3% 指标。 [线索](https://research.nvidia.com/labs/lpr/mawam/)（关联：[《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)）
-- `pending_verification`：MAWAM 真机实验仅在两台锁死底盘与躯干的同构 Galaxea R1 Pro 上各测 30 次、无指尖触觉或腕部力矩传感，且依赖单卡 H100 集中式推理（0.32 s 模型耗时未含网络往返）与固定 \<= 4 台智能体的正则单形池；端侧 Jetson Thor 部署、异构多机及动态编队尚未经真机验证。 [线索](https://arxiv.org/html/2611.25105v2)（关联：[《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)）
-- `unavailable`：原文参考列表所引川崎重工历史博客(kawasakirobotics.com/blog/the-story-of-the-kawasaki-unimate...)返回HTTP 403受阻，导致Kawasaki-Unimate 2000关于1.6吨体重、12公斤载荷与约9万/59.5万美元现值折算虽在外部搜索获得佐证，却未取得官方网页本机全文快照。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
-- `pending_verification`：经核查，Unimation于1983年被Westinghouse Electric（西屋电气）以1.07亿美元收购，EP01文章及所引IEEE Spectrum原文错拼为Western Electric；此外文章中MIT博士生Heinrich Ernst被拼成Ernstt，均已在分析中做显式纠偏。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
-- `not_disclosed`：CHM关于MH-1的展品页未附1961年博士论文原始PDF正文，且早期Čapek 1921剧本与Asimov 1942/1950小说原典及Devol 1954专利全文未单独抓取归档。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
-
-- [《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)：已通过 ingest.fetch 抓回 arXiv:2611.25105v2 HTML 全文（83,418 字符）及 PDF 首页（23 页）、NVIDIA LPR Lab 官方项目页（research.nvidia.com/labs/lpr/mawam/，10,340 字符）完成全量穿透核查：13 位作者中 11 位署名 NVIDIA（横跨 Jan Kautz / Zhiding Yu 的 LPR Lab 与 Jim Fan / Johan Bjorck 的 GEAR Lab），仅 Xianzhe Fan / Hengshuang Zhao 兼署或署名香港大学（HKU）、Yecheng Wu 兼署 MIT，确认为 NVIDIA 主导的工业实验室联合成果而非纯高校学术论文；拆解了 4D RoPE 正单形身份编码、Action-to-Video Bias、两阶段训练、Table 1/2/3/7/8/9/11 全量定量消融，并定位出「推理期冻结未来帧几乎不损性能但删去未来 token 即归零」的共享工作区机理与 0.32 s H100 集中式推理边界；训练/部署代码与团队权重尚未开源及异构/触觉局限保留规范缺口。
-- [《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)：已完成机器人百年史EP01史料深度对账：保留CHM馆藏、IEEE Spectrum专稿与MIT Working Paper 69全文，并新抓取快照Robohub Victor Scheinman悼文及Stanford Infolab工程档案（补齐Stanford Arm五旋转+一移动副及六维腕力传感器明细）。同时发现并纠正两处重要史实失真：其一是文章直接承接IEEE Spectrum(2022)原文的著名笔误，把1983年1.07亿美元收购Unimation的买方错写成Western Electric（实为Westinghouse Electric西屋电气）；其二是MH-1作者Heinrich Ernst多写了一个t成Ernstt。此外kawasaki链接返回403保留为不可得缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -53,11 +50,15 @@
   > This paper describes the basic geometry of the electric manipulator designed for the Artificial Intelligence Laboratory by Victor Scheinman while on leave froin Stanford University. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Haixu Wu（吴海旭）](../people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) · 任职 / 隶属 · Postdoctoral Researcher（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [Peter Holderrieth](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Peter%20Holderrieth.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
-- ← [Andrew J. Barry](../people/Andrew%20J.%20Barry.md) · 无人机高速避障博士师承（曾任） [已离任/曾任]（human_certified/pending）
-- ← [Ezra Erives](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ezra%20Erives.md) · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [Pulkit Agrawal](../people/Pulkit%20Agrawal.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
-- ← Josh Gruenstein · 任职 / 隶属 · Graduate（曾任） [已离任/曾任]（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：NVIDIA LPR Lab 项目页与 arXiv:2611.25105v2 均未开放 MAWAM 的训练/推理代码仓、2.76B 团队微调权重及 Galaxea R1 Pro 双机同步遥操作数据集，且其底座 GR00T 2 权重在官方页亦标示预计 2026 年 12 月开源，外部团队暂无法独立复现真机 67.8% 与仿真 90.3% 指标。 [线索](https://research.nvidia.com/labs/lpr/mawam/)（关联：[《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)）
+- `pending_verification`：MAWAM 真机实验仅在两台锁死底盘与躯干的同构 Galaxea R1 Pro 上各测 30 次、无指尖触觉或腕部力矩传感，且依赖单卡 H100 集中式推理（0.32 s 模型耗时未含网络往返）与固定 \<= 4 台智能体的正则单形池；端侧 Jetson Thor 部署、异构多机及动态编队尚未经真机验证。 [线索](https://arxiv.org/html/2611.25105v2)（关联：[《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)）
+- `unavailable`：原文参考列表所引川崎重工历史博客(kawasakirobotics.com/blog/the-story-of-the-kawasaki-unimate...)返回HTTP 403受阻，导致Kawasaki-Unimate 2000关于1.6吨体重、12公斤载荷与约9万/59.5万美元现值折算虽在外部搜索获得佐证，却未取得官方网页本机全文快照。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
+- `pending_verification`：经核查，Unimation于1983年被Westinghouse Electric（西屋电气）以1.07亿美元收购，EP01文章及所引IEEE Spectrum原文错拼为Western Electric；此外文章中MIT博士生Heinrich Ernst被拼成Ernstt，均已在分析中做显式纠偏。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
+- `not_disclosed`：CHM关于MH-1的展品页未附1961年博士论文原始PDF正文，且早期Čapek 1921剧本与Asimov 1942/1950小说原典及Devol 1954专利全文未单独抓取归档。（关联：[《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)）
+
+- [《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)：已通过 ingest.fetch 抓回 arXiv:2611.25105v2 HTML 全文（83,418 字符）及 PDF 首页（23 页）、NVIDIA LPR Lab 官方项目页（research.nvidia.com/labs/lpr/mawam/，10,340 字符）完成全量穿透核查：13 位作者中 11 位署名 NVIDIA（横跨 Jan Kautz / Zhiding Yu 的 LPR Lab 与 Jim Fan / Johan Bjorck 的 GEAR Lab），仅 Xianzhe Fan / Hengshuang Zhao 兼署或署名香港大学（HKU）、Yecheng Wu 兼署 MIT，确认为 NVIDIA 主导的工业实验室联合成果而非纯高校学术论文；拆解了 4D RoPE 正单形身份编码、Action-to-Video Bias、两阶段训练、Table 1/2/3/7/8/9/11 全量定量消融，并定位出「推理期冻结未来帧几乎不损性能但删去未来 token 即归零」的共享工作区机理与 0.32 s H100 集中式推理边界；训练/部署代码与团队权重尚未开源及异构/触觉局限保留规范缺口。
+- [《机器人百年史EP01：1920s-1960s 从科幻照进现实》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP01%EF%BC%9A1920s-1960s%20%E4%BB%8E%E7%A7%91%E5%B9%BB%E7%85%A7%E8%BF%9B%E7%8E%B0%E5%AE%9E.md)：已完成机器人百年史EP01史料深度对账：保留CHM馆藏、IEEE Spectrum专稿与MIT Working Paper 69全文，并新抓取快照Robohub Victor Scheinman悼文及Stanford Infolab工程档案（补齐Stanford Arm五旋转+一移动副及六维腕力传感器明细）。同时发现并纠正两处重要史实失真：其一是文章直接承接IEEE Spectrum(2022)原文的著名笔误，把1983年1.07亿美元收购Unimation的买方错写成Western Electric（实为Westinghouse Electric西屋电气）；其二是MH-1作者Heinrich Ernst多写了一个t成Ernstt。此外kawasaki链接返回403保留为不可得缺口。

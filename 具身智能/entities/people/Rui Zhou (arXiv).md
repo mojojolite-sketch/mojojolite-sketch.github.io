@@ -14,14 +14,13 @@
 - 研究成果：CoRL 2026 录用论文 DexRoam（arXiv:2609.35761）共同第一作者，探索基于消费级头显的无追踪器人类示范向双臂灵巧手动作迁移；另参与 MotionTrans（ICRA 2026）与 TwinRL。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Shanghang Zhang · 师承（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Beijing Academy of Artificial Intelligence (BAAI)](../labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Hong Kong University of Science and Technology (HKUST)](../labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
+- → [Sirui Han](../people/Sirui%20Han.md) · 师承（rule_verified/verified）
 
-- `not_disclosed`：Hugging Face 仓 zhourui9813/DexRoam\_Realworld\_Data 当前仅作为格式样例公开「推椅子合电脑」单任务 50 条真机 HDF5（约 20.7 分钟 / 227.3 GiB），其余 4 项真机任务及全部人类无追踪器示范原始库尚未开放下载。 [线索](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data)（关联：[《对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据》](../../blogs/%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md)）
-- `not_disclosed`：论文附录 C 定性指出「因缺少力觉/触觉反馈导致未抓紧掉落」为首要真机失败原因，但未定量统计各失败模式在全部测试失败样本中的占比，亦未验证跨任务人类示范正迁移或人形机器人本体迁移。 [线索](https://arxiv.org/abs/2609.35761)（关联：[《对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据》](../../blogs/%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md)）
-
-- [《对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据》](../../blogs/%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md)：已穿透至 CoRL 2026 录用论文全文（arXiv:2609.35761v1 HTML 全文，2026-09-28 提交）、官方项目主页（dexroam.github.io）、双开源代码仓（zhourui9813/DexRoam 与 DexRoam-Policy-Training）、HuggingFace 数据集（DexRoam\_Realworld\_Data）及一作周睿（Rui Zhou）与通讯作者韩斯睿（Sirui Han）个人学术主页；同时结合库内 Ego4WAM、OmniTacTune/MimicTouch 与 Pixel-UMI 完成边界横比。42 号电波访谈文章退居触发线索，未公开的其余 4 项任务完整训练集与触觉故障比例留作规范缺口。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -31,7 +30,7 @@
 
 - 这个也有趣
 
-> 导读核心结论：来源：arXiv:2609.35761 · DexRoam (CoRL 2026) · 官方项目主页 · GitHub: DexRoam · GitHub: Policy-Training
+> 导读核心结论：DexRoam 是什么（核心定义）：DexRoam 是一套面向全身移动灵巧操作的人类示范采集与跨本体动作转换框架，采用低成本无追踪器消费级穿戴方案（Meta Quest 3 搭配头戴 ZED Mini 30 Hz 机内双目实时回传），无需外部动捕系统即可采集人类移动示范。通过「本体对齐（以骨盆地面投影建立局部坐标系）—DeltaEF 语义对齐（相邻帧局部相对位姿增量）—归一化进度重采样」三段式链路，系统将人类动作映射至移动底盘 + 躯干 + 双臂 + 头部 + 五指灵巧手（5…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -52,9 +51,11 @@
   > Mobile bimanual dexterous manipulation requires continuous coordination of locomotion, whole-body motion, and finger-level dexterity within a single trajectory, creating a severe robot demonstration bottleneck. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Shanghang Zhang · 师承（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Beijing Academy of Artificial Intelligence (BAAI)](../labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Hong Kong University of Science and Technology (HKUST)](../labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
-- → [Sirui Han](../people/Sirui%20Han.md) · 师承（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Hugging Face 仓 zhourui9813/DexRoam\_Realworld\_Data 当前仅作为格式样例公开「推椅子合电脑」单任务 50 条真机 HDF5（约 20.7 分钟 / 227.3 GiB），其余 4 项真机任务及全部人类无追踪器示范原始库尚未开放下载。 [线索](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data)（关联：[《对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据》](../../blogs/%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md)）
+- `not_disclosed`：论文附录 C 定性指出「因缺少力觉/触觉反馈导致未抓紧掉落」为首要真机失败原因，但未定量统计各失败模式在全部测试失败样本中的占比，亦未验证跨任务人类示范正迁移或人形机器人本体迁移。 [线索](https://arxiv.org/abs/2609.35761)（关联：[《对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据》](../../blogs/%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md)）
+
+- [《对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据》](../../blogs/%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md)：已穿透至 CoRL 2026 录用论文全文（arXiv:2609.35761v1 HTML 全文，2026-09-28 提交）、官方项目主页（dexroam.github.io）、双开源代码仓（zhourui9813/DexRoam 与 DexRoam-Policy-Training）、HuggingFace 数据集（DexRoam\_Realworld\_Data）及一作周睿（Rui Zhou）与通讯作者韩斯睿（Sirui Han）个人学术主页；同时结合库内 Ego4WAM、OmniTacTune/MimicTouch 与 Pixel-UMI 完成边界横比。42 号电波访谈文章退居触发线索，未公开的其余 4 项任务完整训练集与触觉故障比例留作规范缺口。

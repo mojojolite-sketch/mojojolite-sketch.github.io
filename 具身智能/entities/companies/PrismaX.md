@@ -17,14 +17,11 @@
 - 关键进展：2026 年 10 月开源 `prism-pi`（PrismaXAI/prism-pi），通过 Host RAM 转换与 TensorRT 引擎优化使 π0.5 模型推理峰值显存压至 16GB 消费级显卡可运行区间。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Bayley Wang · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投 · \$11M · Seed Lead（rule_verified/verified）
 
-- `pending_verification`：PrismaX 官方博客对 RTX 5080 Mobile（约 100 ms/步、端到端总延迟约 10% 变化）、桌面版 RTX 5080 速度快于 RTX 5090 Mobile 以及适配 RTX 5070 的说法均为作者在尚未运行目标硬件实测基准前的工程估算（博客原文明确标注 we haven't benchmarked this configuration yet）。（关联：[《a16z支持的机器人公司，让一张16GB显卡也能跑π0.5｜代码已公开》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)）
-- `not_disclosed`：prism-pi 仅面向 π0.5 部署端推理（rollout）显存与延迟压缩，未披露在真实客户或跨任务长程序列上相较原版 LeRobot 250+ ms 代码的定量任务成功率对比基准表。（关联：[《a16z支持的机器人公司，让一张16GB显卡也能跑π0.5｜代码已公开》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)）
-
-- [《a16z支持的机器人公司，让一张16GB显卡也能跑π0.5｜代码已公开》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)：已定位并抓取微信稿对应的 PrismaX 官方博客原文（https://www.prismax.ai/blog/pi05-inference-in-16gb，2026-10-28 发布）及前序延迟优化原文（https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance，2026-10-21），并核查 GitHub 仓库 PrismaXAI/prism-pi 提交记录 b26e70b（作者 bayleyw，确认 15.5 GiB 受限显存实测 21.3 -\> 11.2 GiB 峰值、稳态 14.2 -\> 6.8 GiB 与 82 ms 延迟等价性）；RTX 5080 推理时长（~100 ms）明确保留为作者未跑基准的估算口径。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -46,7 +43,11 @@
   > This is the rollout code for our IROS pi-0.5 demo. Its claim to fame is achieving real-time (80 ms for 3x 224x224 images with 10 denoising steps) performance on a mobile RTX 5090. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Bayley Wang · 创立 · Co-Founder & CEO（rule_verified/verified）
-- ← [a16z](../funds/a16z.md) · 投资 / 领投 · \$11M · Seed Lead（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：PrismaX 官方博客对 RTX 5080 Mobile（约 100 ms/步、端到端总延迟约 10% 变化）、桌面版 RTX 5080 速度快于 RTX 5090 Mobile 以及适配 RTX 5070 的说法均为作者在尚未运行目标硬件实测基准前的工程估算（博客原文明确标注 we haven't benchmarked this configuration yet）。（关联：[《a16z支持的机器人公司，让一张16GB显卡也能跑π0.5｜代码已公开》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)）
+- `not_disclosed`：prism-pi 仅面向 π0.5 部署端推理（rollout）显存与延迟压缩，未披露在真实客户或跨任务长程序列上相较原版 LeRobot 250+ ms 代码的定量任务成功率对比基准表。（关联：[《a16z支持的机器人公司，让一张16GB显卡也能跑π0.5｜代码已公开》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)）
+
+- [《a16z支持的机器人公司，让一张16GB显卡也能跑π0.5｜代码已公开》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)：已定位并抓取微信稿对应的 PrismaX 官方博客原文（https://www.prismax.ai/blog/pi05-inference-in-16gb，2026-10-28 发布）及前序延迟优化原文（https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance，2026-10-21），并核查 GitHub 仓库 PrismaXAI/prism-pi 提交记录 b26e70b（作者 bayleyw，确认 15.5 GiB 受限显存实测 21.3 -\> 11.2 GiB 峰值、稳态 14.2 -\> 6.8 GiB 与 82 ms 延迟等价性）；RTX 5080 推理时长（~100 ms）明确保留为作者未跑基准的估算口径。

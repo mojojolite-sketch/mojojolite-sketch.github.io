@@ -15,14 +15,10 @@
 - 代表研究：2026 年 11 月作为第一作者（合著 Ivan Chiam）发布 SemiAnalysis 机构报告，结合电网并网与融资约束下修 2027–2030 年加速卡资本开支与功耗预测。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [SemiAnalysis](../companies/SemiAnalysis.md) · 任职 / 隶属 · Analyst（decision1_verified/verified）
 
-- `not_disclosed`：正文第 1 与第 14 页标注的交互式 Excel 模型（Download Model）未随 PDF 附带，导致各芯片平台逐季 BOM 成本拆分、HBM 供需平衡参数以及配套 Datacenter Model / ODM Model 的具体机房级排期明细暂未公开。 [线索](https://semianalysis.com/accelerator-hbm-model/)（关联：[《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt (SemiAnalysis Accelerator Model Update)》](../../blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md)）
-- `unavailable`：正文引用并超链接指向的姊妹付费研报与配套模型——《ARR Is Not Enough to Sustain the Full Buildout》（2026-11-10）、《Trouble in Paradise: Framing the AI Debt Market》、《Elections Post-Mortem: SpaceX in Pain, 5.8GW Delayed》（含《US Midterm Impact: How the Blue Wave Hits the Datacenter Buildout》）及配套《Memory Model Update》（Accelerator & HBM / AI Cloud & TCO Model）——受机构付费墙及沙箱网络隔离限制尚未抓取归档。 [线索](https://semianalysis.com/institutional/arr-is-not-enough-to-sustain-the-full-buildout/)（关联：[《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt (SemiAnalysis Accelerator Model Update)》](../../blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md)）
-
-- [《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt (SemiAnalysis Accelerator Model Update)》](../../blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md)：一手来源已锚定用户通过 Telegram 转发的 SemiAnalysis Institutional（2026-11-13）《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt》19 页完整付费墙原件 PDF（含正文与 14 张 Accelerator & HBM Model 预测表图），同步关联原站链接并登记作者 Myron Xie 与机构 SemiAnalysis 入口；因交互式 Excel 模型文件（Download Model）及正文超链接引用的多份姊妹付费研报未附于本次 PDF 且受付费墙与离线沙箱隔离限制，显式登记 not\_disclosed 与 unavailable 缺口。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -53,6 +49,11 @@
   > We revise down our forecast of AI chip/server shipments, spend, and power demand across our forecast horizon, with forecasts more significantly impacted from 2028 to 2030. This is via a combination of lower volumes, pricing reductions, and moderating power-per chip assumptions for future accelerator programs in 2029 and 2030. — PDF p.2
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [SemiAnalysis](../companies/SemiAnalysis.md) · 任职 / 隶属 · Analyst（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：正文第 1 与第 14 页标注的交互式 Excel 模型（Download Model）未随 PDF 附带，导致各芯片平台逐季 BOM 成本拆分、HBM 供需平衡参数以及配套 Datacenter Model / ODM Model 的具体机房级排期明细暂未公开。 [线索](https://semianalysis.com/accelerator-hbm-model/)（关联：[《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt (SemiAnalysis Accelerator Model Update)》](../../blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md)）
+- `unavailable`：正文引用并超链接指向的姊妹付费研报与配套模型——《ARR Is Not Enough to Sustain the Full Buildout》（2026-11-10）、《Trouble in Paradise: Framing the AI Debt Market》、《Elections Post-Mortem: SpaceX in Pain, 5.8GW Delayed》（含《US Midterm Impact: How the Blue Wave Hits the Datacenter Buildout》）及配套《Memory Model Update》（Accelerator & HBM / AI Cloud & TCO Model）——受机构付费墙及沙箱网络隔离限制尚未抓取归档。 [线索](https://semianalysis.com/institutional/arr-is-not-enough-to-sustain-the-full-buildout/)（关联：[《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt (SemiAnalysis Accelerator Model Update)》](../../blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md)）
+
+- [《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt (SemiAnalysis Accelerator Model Update)》](../../blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md)：一手来源已锚定用户通过 Telegram 转发的 SemiAnalysis Institutional（2026-11-13）《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt》19 页完整付费墙原件 PDF（含正文与 14 张 Accelerator & HBM Model 预测表图），同步关联原站链接并登记作者 Myron Xie 与机构 SemiAnalysis 入口；因交互式 Excel 模型文件（Download Model）及正文超链接引用的多份姊妹付费研报未附于本次 PDF 且受付费墙与离线沙箱隔离限制，显式登记 not\_disclosed 与 unavailable 缺口。

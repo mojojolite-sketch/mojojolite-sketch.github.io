@@ -37,21 +37,17 @@
 | 三件套与战略延伸 | ① MaxSLAM（4.24 mm ATE / 0.57° / 99.90% 完整率）；② MaxLoop（当日反馈，审校人力 -90% / 质检成本 -80%）；③ MaxGlove（Genesis AI 共测，目标 2027 采 100 万h 力数据）；向 Train → Evaluate → Deploy 延伸（Ashby 在招 17 岗含仿真评测与 FDE） | `maxslam.html` / maxinsights.ai / Ashby |
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Kun Wang（汪堃） · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
+- → [Eidon AI](../companies/Eidon%20AI.md) · 竞争 / 对标 [2026-04-02..至今]（human_certified/verified）
+- → [Dyna Robotics](../companies/Dyna%20Robotics.md) · 供应百万小时级第一视角数据 (Dyna-2 WAM)（human_certified/verified）
+- → [Genesis AI](../companies/Genesis%20AI.md) · 供应 200,000h 数据 & 共测 MaxGlove (GENE-26.5)（human_certified/verified）
+- ← Yuguang (YG) Yuan（袁宇光） · 任职 / 隶属 · CEO（decision1_verified/verified）
+- ← [柏川数据（ByteTree.AI）](../companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) · S1 对照：国内实训场外协 vs 全球硬件同步真值（decision1_verified/verified）
+- ← [Peak XV Partners](../funds/Peak%20XV%20Partners.md) · 领投 \$30M 种子轮 (具身良率数采管线)（human_certified/verified）
+- ← Yuguang (YG) Yuan（袁宇光） · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
 
-- `pending_verification`：\$250M 为管理层披露的 2026 预计年化营收运行率（Projected Annualized Revenue Run Rate），包含大额现货库集中交付脉冲（如 1.5 周交付 30 万+ 小时），目前明确签署长期经常性合同（recurring contracts）的客户为 8 家，2027 年经常性续约留存率与经审计净收入待跟踪核实。（关联：[《华人物理AI公司完成3000万美元种子轮》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)）
-- `pending_verification`：MaxGlove 触觉力传感手套目前处于与 Genesis AI 联合实测阶段，其跨手型免标定精度、柔性力敏元件在数千名合同工高频佩戴下的耐用寿命及 2027 年 100 万小时力数据交付进度尚待独立硬件评测验证。（关联：[《华人物理AI公司完成3000万美元种子轮》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)）
-- `not_disclosed`：虽已结合 2026-11-09 PitchBook 专访补齐 2026 预计年化运行率（\$250M ARR）与前三大客户收入占比（30%），但 Maxinsights 向 Dyna Robotics 与 Genesis AI 交付可用训练工时的具体阶梯单价（\$/hour）与经审计毛利率明细仍未公开。（关联：[《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)）
-- `pending_verification`：主体消歧与一线交叉线索边界：公开一手材料已 100% 证实美国/法国 Genesis AI（GENE-26.5）采购 Maxinsights 20 万小时数据并共测 MaxGlove；而同名谐音的国内智元机器人 AgiBot（Genie-1 / AgiBot World）公开主打上海自建百台真机遥操作数采厂，其是否另行外采第三方第一视角人手视频仍属待独立核实的行业非公开线索。（关联：[《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)）
-- `not_disclosed`：MaxSLAM 官方博客未公开自研双目头戴相机的具体基线间距（mm）、全局快门 CMOS 型号、帧率（Hz）、IMU 型号及单台硬件 BOM 成本，亦未开源该 20 段动捕评测序列供外部独立复现。（关联：[《MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data》](../../blogs/MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)）
-- `not_disclosed`：文中称其数据已支撑硅谷湾区大多数基模开发团队（majority of foundation model developers in the Bay Area），除已公开具名的 Dyna Robotics 与 Genesis AI 外，其余北美头部客户名单受保密协议约束未予公开。（关联：[《Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models》](../../blogs/Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md)）
-
-- [《华人物理AI公司完成3000万美元种子轮》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)：穿透整合 Business Wire 官方更正版 \$30M 融资暨 MaxLoop/MaxGlove 发布通稿、2026-11-09 PitchBook 专访（\$250M 预计 ARR、1.5 周交付 30 万+ 小时、前三大客户占 30%）及 Ashby 17 个在招研发岗位；勘误二手微信稿『头/腕/胸三路相机、6国』失真，完成单位经济学与 Eidon AI 停摆判词的正反对账。
-- [《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)：完整归档 Maxinsights《Beyond 1M Hours》（MI-RSCH-001）与《MaxSLAM》两篇官方工程原文，关联其 \$30M 种子轮更正版官方通稿与 Dyna-2.1 官方技术页；实锤核验 Dyna Robotics（Dyna-2 最大第一视角数据供应商）与 Genesis AI（GENE-26.5 20万小时第一视角数据供应 + MaxGlove 触觉手套联合测试），严格消歧同音主体智元机器人 AgiBot Genie，并与本库 Eidon AI 停摆复盘、NVIDIA GR00T 2 Human-1M、通研院/Sharpa UVTA 及狮子山 Lion-ER / Re-Mix 完成全维度对账。
-- [《MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data》](../../blogs/MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)：完整归档 MaxSLAM 官方英文全文与两张原始基准配图（maxslam-training-trends.png、maxslam-accuracy-comparison.png），严格区分官方图 1 的概念示意曲线（Illustrative trends）与第 2–4 节的 58.37 分钟光学动捕实测数据，并补充头显至指尖 0.5m 杠杆臂误差传播预算与 ORB-SLAM3/OKVIS2 丢帧幸存者偏差校核。
-- [《Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models》](../../blogs/Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md)：完整归档 Maxinsights 2026-05-18 LinkedIn Pulse 首发原文及 HTML 快照（官网 research.html 第三篇），纵向拉通 2026-05 至 2026-10 与 Genesis AI (GENE-26.5) 合作的定量演进（200,000 小时交付 + MaxGlove 共测），并全量拆解官网 09 大物理模态与传感器真值/伪标签边界。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -76,7 +72,7 @@
 > “Three numbers make that measurable: end-to-end pipeline yield, marginal information gain per delivered hour, and coverage against a declared state taxonomy. Only the first is well-defined today. The second and third are open problems, and whoever defines them first will set the standard the market prices against.”
 > — 摘录（TG#250）
 
-> 导读核心结论：核心结论与六脉络总纲：硅谷/中国具身数据基础设施商 Maxinsights（海宇数维）发布的官方工程研究《Beyond 1M Hours: The Data Scaling Laws of Physical AI》（文档编号 MI-RSCH-001，2026-09-09），不仅从官方一手披露层面实锤了用户给出的一线供应链情报——Maxinsights 同时充当 Dyna Robotics 百万小时世界—动作模型 Dyna-2 的最大第一视角人类数据供应商，以及 Genesis…
+> 导读核心结论：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -152,13 +148,18 @@
   > ## 2. Nine Structured Physical Modalities (09 Modalities) 01. Video Understanding: Dense multi-level temporal captions from environment and task down to atomic instructions. 02. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Kun Wang（汪堃） · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
-- → [Eidon AI](../companies/Eidon%20AI.md) · 竞争 / 对标 [2026-04-02..至今]（human_certified/verified）
-- → [Dyna Robotics](../companies/Dyna%20Robotics.md) · 供应百万小时级第一视角数据 (Dyna-2 WAM)（human_certified/verified）
-- → [Genesis AI](../companies/Genesis%20AI.md) · 供应 200,000h 数据 & 共测 MaxGlove (GENE-26.5)（human_certified/verified）
-- ← Yuguang (YG) Yuan（袁宇光） · 任职 / 隶属 · CEO（decision1_verified/verified）
-- ← [柏川数据（ByteTree.AI）](../companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) · S1 对照：国内实训场外协 vs 全球硬件同步真值（decision1_verified/verified）
-- ← [Peak XV Partners](../funds/Peak%20XV%20Partners.md) · 领投 \$30M 种子轮 (具身良率数采管线)（human_certified/verified）
-- ← Yuguang (YG) Yuan（袁宇光） · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：\$250M 为管理层披露的 2026 预计年化营收运行率（Projected Annualized Revenue Run Rate），包含大额现货库集中交付脉冲（如 1.5 周交付 30 万+ 小时），目前明确签署长期经常性合同（recurring contracts）的客户为 8 家，2027 年经常性续约留存率与经审计净收入待跟踪核实。（关联：[《华人物理AI公司完成3000万美元种子轮》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)）
+- `pending_verification`：MaxGlove 触觉力传感手套目前处于与 Genesis AI 联合实测阶段，其跨手型免标定精度、柔性力敏元件在数千名合同工高频佩戴下的耐用寿命及 2027 年 100 万小时力数据交付进度尚待独立硬件评测验证。（关联：[《华人物理AI公司完成3000万美元种子轮》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)）
+- `not_disclosed`：虽已结合 2026-11-09 PitchBook 专访补齐 2026 预计年化运行率（\$250M ARR）与前三大客户收入占比（30%），但 Maxinsights 向 Dyna Robotics 与 Genesis AI 交付可用训练工时的具体阶梯单价（\$/hour）与经审计毛利率明细仍未公开。（关联：[《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)）
+- `pending_verification`：主体消歧与一线交叉线索边界：公开一手材料已 100% 证实美国/法国 Genesis AI（GENE-26.5）采购 Maxinsights 20 万小时数据并共测 MaxGlove；而同名谐音的国内智元机器人 AgiBot（Genie-1 / AgiBot World）公开主打上海自建百台真机遥操作数采厂，其是否另行外采第三方第一视角人手视频仍属待独立核实的行业非公开线索。（关联：[《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)）
+- `not_disclosed`：MaxSLAM 官方博客未公开自研双目头戴相机的具体基线间距（mm）、全局快门 CMOS 型号、帧率（Hz）、IMU 型号及单台硬件 BOM 成本，亦未开源该 20 段动捕评测序列供外部独立复现。（关联：[《MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data》](../../blogs/MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)）
+- `not_disclosed`：文中称其数据已支撑硅谷湾区大多数基模开发团队（majority of foundation model developers in the Bay Area），除已公开具名的 Dyna Robotics 与 Genesis AI 外，其余北美头部客户名单受保密协议约束未予公开。（关联：[《Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models》](../../blogs/Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md)）
+
+- [《华人物理AI公司完成3000万美元种子轮》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)：穿透整合 Business Wire 官方更正版 \$30M 融资暨 MaxLoop/MaxGlove 发布通稿、2026-11-09 PitchBook 专访（\$250M 预计 ARR、1.5 周交付 30 万+ 小时、前三大客户占 30%）及 Ashby 17 个在招研发岗位；勘误二手微信稿『头/腕/胸三路相机、6国』失真，完成单位经济学与 Eidon AI 停摆判词的正反对账。
+- [《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)：完整归档 Maxinsights《Beyond 1M Hours》（MI-RSCH-001）与《MaxSLAM》两篇官方工程原文，关联其 \$30M 种子轮更正版官方通稿与 Dyna-2.1 官方技术页；实锤核验 Dyna Robotics（Dyna-2 最大第一视角数据供应商）与 Genesis AI（GENE-26.5 20万小时第一视角数据供应 + MaxGlove 触觉手套联合测试），严格消歧同音主体智元机器人 AgiBot Genie，并与本库 Eidon AI 停摆复盘、NVIDIA GR00T 2 Human-1M、通研院/Sharpa UVTA 及狮子山 Lion-ER / Re-Mix 完成全维度对账。
+- [《MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data》](../../blogs/MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)：完整归档 MaxSLAM 官方英文全文与两张原始基准配图（maxslam-training-trends.png、maxslam-accuracy-comparison.png），严格区分官方图 1 的概念示意曲线（Illustrative trends）与第 2–4 节的 58.37 分钟光学动捕实测数据，并补充头显至指尖 0.5m 杠杆臂误差传播预算与 ORB-SLAM3/OKVIS2 丢帧幸存者偏差校核。
+- [《Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models》](../../blogs/Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md)：完整归档 Maxinsights 2026-05-18 LinkedIn Pulse 首发原文及 HTML 快照（官网 research.html 第三篇），纵向拉通 2026-05 至 2026-10 与 Genesis AI (GENE-26.5) 合作的定量演进（200,000 小时交付 + MaxGlove 共测），并全量拆解官网 09 大物理模态与传感器真值/伪标签边界。

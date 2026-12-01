@@ -7,21 +7,12 @@
 - 关联账号与官方入口：
   - 实验室官网（MIT Pentelute Lab）：[机构／作者主页](https://pentelutelabmit.com/) · 登记对象 `digest-publisher-31b4af015e42a5b055ecffed` — 麻省理工学院化学系Bradley L. Pentelute教授实验室，开创自动快流多肽/蛋白合成（AFPS）与反义PMO寡核苷酸高温流化学合成（Tiny Tides），与Sarepta Therapeutics及Novo Nordisk开展深度产业转化合作。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
+- ← [李承喜 (Chengxi Li)](../people/%E6%9D%8E%E6%89%BF%E5%96%9C%20%28Chengxi%20Li%29.md) · 2018-2022 MIT 博士后联合培养 (AFPS 快速流合成)（曾任） [已离任/曾任 · 截止 2022]（human_certified/verified）
+- → [Novo Nordisk](../companies/Novo%20Nordisk.md) · 多肽与代谢病大分子自动化合成联合研发（human_certified/verified）
+- → [Sarepta Therapeutics](../companies/Sarepta%20Therapeutics.md) · Nat. Commun. 2021 反义 PMO 快流合成 (1周缩至3小时)（human_certified/verified）
 
-- 我们也开一个AI医药的专题，还蛮有趣的：穿透核查这家MIT归国科学家创立的AI医药/自动化合成公司（肽为生物/李承喜）的MIT导师与实验室背景、JACS/Nat. Commun.核心论文DOI与专利、工商股权与融资真实口径、多肽序列流合成与通用小分子逆合成（ASKCOS/Chemify）的技术边界，以及晶泰科技、英硅智能、Recursion、Lila Sciences、Emerald Cloud Lab等全球同赛道竞对的商业化进展与技术瓶颈。
-
-关联文章：[《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》](../../blogs/%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md)
-
-> 追查结论摘要：场景与利益标注：本文为 36氪Pro 旗下「暗涌Waves」发布的初创公司天使轮融资公关专访（作者：刘旌）。受访主讲人李承喜系刚完成数千万元天使轮融资的杭州肽为生物科技有限公司（Peptway）创始人，领投方风物资本与跟投方上海天使会、添宥投资及种子轮投资方道生资本具有吸引后续产业客户（药企研发部门/CRO）与下一轮 VC 机构跟进的商业诉求。文中关于「传统 7 天缩短至 20 分钟」「粗品纯度从 65% 提升至 95%」等表述属于融资路演口径，需穿透至其发表于 JACS 与…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：肽为生物（Peptway）数千万元天使轮与数百万元种子轮的精确到万元融资金额、投后估值，以及已签约药企/高校客户名单与70通道CycloBot商业化单台售价尚未公开披露。（关联：[《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》](../../blogs/%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md)）
-
-- [《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》](../../blogs/%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md)：触发线索为36氪Pro旗下「暗涌Waves」融资专访（作者：刘旌），一手核查锚定浙江大学李承喜教授主页、JACS（10.1021/jacs.5c16902、10.1021/jacs.6c12217、10.1021/jacs.6c09909）与Nature Communications（10.1038/s41467-026-69441-w、10.1038/s41467-021-24598-4）同行评审论文、中国发明专利CN202410573195.2及国家企业信用信息公示系统工商登记。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,8 +32,18 @@
   > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [李承喜 (Chengxi Li)](../people/%E6%9D%8E%E6%89%BF%E5%96%9C%20%28Chengxi%20Li%29.md) · 2018-2022 MIT 博士后联合培养 (AFPS 快速流合成)（曾任） [已离任/曾任 · 截止 2022]（human_certified/verified）
-- → [Novo Nordisk](../companies/Novo%20Nordisk.md) · 多肽与代谢病大分子自动化合成联合研发（human_certified/verified）
-- → [Sarepta Therapeutics](../companies/Sarepta%20Therapeutics.md) · Nat. Commun. 2021 反义 PMO 快流合成 (1周缩至3小时)（human_certified/verified）
+### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
+
+- 我们也开一个AI医药的专题，还蛮有趣的：穿透核查这家MIT归国科学家创立的AI医药/自动化合成公司（肽为生物/李承喜）的MIT导师与实验室背景、JACS/Nat. Commun.核心论文DOI与专利、工商股权与融资真实口径、多肽序列流合成与通用小分子逆合成（ASKCOS/Chemify）的技术边界，以及晶泰科技、英硅智能、Recursion、Lila Sciences、Emerald Cloud Lab等全球同赛道竞对的商业化进展与技术瓶颈。
+
+关联文章：[《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》](../../blogs/%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md)
+
+> 追查结论摘要：场景与利益标注：本文为 36氪Pro 旗下「暗涌Waves」发布的初创公司天使轮融资公关专访（作者：刘旌）。受访主讲人李承喜系刚完成数千万元天使轮融资的杭州肽为生物科技有限公司（Peptway）创始人，领投方风物资本与跟投方上海天使会、添宥投资及种子轮投资方道生资本具有吸引后续产业客户（药企研发部门/CRO）与下一轮 VC 机构跟进的商业诉求。文中关于「传统 7 天缩短至 20 分钟」「粗品纯度从 65% 提升至 95%」等表述属于融资路演口径，需穿透至其发表于 JACS 与…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：肽为生物（Peptway）数千万元天使轮与数百万元种子轮的精确到万元融资金额、投后估值，以及已签约药企/高校客户名单与70通道CycloBot商业化单台售价尚未公开披露。（关联：[《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》](../../blogs/%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md)）
+
+- [《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》](../../blogs/%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md)：触发线索为36氪Pro旗下「暗涌Waves」融资专访（作者：刘旌），一手核查锚定浙江大学李承喜教授主页、JACS（10.1021/jacs.5c16902、10.1021/jacs.6c12217、10.1021/jacs.6c09909）与Nature Communications（10.1038/s41467-026-69441-w、10.1038/s41467-021-24598-4）同行评审论文、中国发明专利CN202410573195.2及国家企业信用信息公示系统工商登记。

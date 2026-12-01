@@ -21,13 +21,11 @@
   - Outpace Bio（智能逻辑门 CAR-T 开关 Co-LOCKR，已进 I 期临床）、Monod Bio（从头设计荧光素酶 LuxSit 生物传感器）、Cyrus Biotechnology、Vilya（跨膜大环多肽）、Arzeda（工业计算酶）等。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Xaira Therapeutics](../companies/Xaira%20Therapeutics.md) · 联合创立 AI 蛋白质与虚拟细胞旗舰 (\>\$1B 种子轮)（human_certified/pending）
+- → [UW Institute for Protein Design (IPD)](../labs/UW%20Institute%20for%20Protein%20Design%20%28IPD%29.md) · 2024 诺奖得主 / 研究所所长 (Rosetta → RFD4-Proteina)（human_certified/verified）
 
-- `not_disclosed`：Lenacapavir从头设计酰胺连接酶（Max Gantz、Anthony Green与David Baker团队合作）的完整同行评审正刊论文、动力学常数（kcat/KM）及工业级底物浓度放大数据尚未正式发表。（关联：[《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)）
-
-- [《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)：触发线索为微信公众号AlphaDrug对David Baker于2026年11月3日英国皇家学会Croonian Prize Lecture演讲的编译整理；一手核查锚定英国皇家学会官方演讲记录、UW IPD与NVIDIA联合发布的RFD4-Proteina预印本（2026.10）、Nature 2025促进解离可开关IL-2论文（10.1038/s41586-025-09549-z）、bioRxiv 2026肿瘤蛋白酶激活IL-21前药论文（10.64898/2026.09.19.752834）及阿尔茨海默病磷酸化Tau pT231结合蛋白论文（10.64898/2026.10.20.760520）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -47,7 +45,10 @@
   > - Primary Source Title: Advances in computational protein design (Royal Society Croonian Prize Lecture, Nov 3–4, 2026) & Biomolecular design through latent reasoning with RFD4-Proteina (UW IPD / NVIDIA Preprint, Oct 2026) - Principal Investigator: Prof. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Xaira Therapeutics](../companies/Xaira%20Therapeutics.md) · 联合创立 AI 蛋白质与虚拟细胞旗舰 (\>\$1B 种子轮)（human_certified/pending）
-- → [UW Institute for Protein Design (IPD)](../labs/UW%20Institute%20for%20Protein%20Design%20%28IPD%29.md) · 2024 诺奖得主 / 研究所所长 (Rosetta → RFD4-Proteina)（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Lenacapavir从头设计酰胺连接酶（Max Gantz、Anthony Green与David Baker团队合作）的完整同行评审正刊论文、动力学常数（kcat/KM）及工业级底物浓度放大数据尚未正式发表。（关联：[《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)）
+
+- [《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)：触发线索为微信公众号AlphaDrug对David Baker于2026年11月3日英国皇家学会Croonian Prize Lecture演讲的编译整理；一手核查锚定英国皇家学会官方演讲记录、UW IPD与NVIDIA联合发布的RFD4-Proteina预印本（2026.10）、Nature 2025促进解离可开关IL-2论文（10.1038/s41586-025-09549-z）、bioRxiv 2026肿瘤蛋白酶激活IL-21前药论文（10.64898/2026.09.19.752834）及阿尔茨海默病磷酸化Tau pT231结合蛋白论文（10.64898/2026.10.20.760520）。

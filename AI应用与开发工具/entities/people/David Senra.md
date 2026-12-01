@@ -17,17 +17,10 @@
 - 媒体与变现矩阵：2016 年 9 月在厨房以 \$100 麦克风创办 Founders，十年精读 415 本传记（465 期）；2025 年 9 月联合 Scicomm Media 推出同名重资产访谈节目（对谈 Tobi Lütke、Brian Armstrong、Marc Andreessen 等），并推出 \$1,500 买断的 Ask Sage AI 知识库，曾拒绝超 \$50M 收购要约（详见 [Fortune 人物特写](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Founders Podcast](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/labs/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
 
-- `unavailable`：2026-11-22 发布的 Episode 57（episode/tobi-lutke-2）官网单集页当前仅发布 2,290 字符 Summary 尚未挂出音频逐字稿全本，本次以 2026-01-18 第一期 159,258 字符完整实录、Episode 57 官网 Summary 与 Business Insider 原话报道交叉互证，未获取 Episode 57 完整逐字稿。 [线索](https://www.davidsenra.com/episode/tobi-lutke-2)（关联：[《Tobi Lütke, Shopify - David Senra》](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)）
-- `not_disclosed`：Tobi Lütke 在 Episode 57 提及的“周末完成过去需数年的代码库重写（weekend rewrite）”及“软件趋近零缺陷”未在公开 Summary 中披露具体仓库规模、编程语言占比、自动化测试门禁覆盖率与 Shopify OS 内部 AI 算力账单明细。 [线索](https://www.davidsenra.com/episode/tobi-lutke-2)（关联：[《Tobi Lütke, Shopify - David Senra》](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)）
-- `not_disclosed`：Brian Armstrong 未在访谈中披露 7–8 个 Lead Agents 与 Coinbase Brain 的底层前沿模型分配比例、微调开放权重模型的具体基座架构与参数规模，以及 AI 逐行代码安全审计的漏洞检出率/误报率量化数据；7 家接入 Coinbase Developer Platform 的全球头部银行名单及合同金额亦未公开。 [线索](https://www.davidsenra.com/episode/brian-armstrong-2)（关联：[《Brian Armstrong, Coinbase - David Senra》](../../blogs/Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md)）
-- `unavailable`：2026-11-18 单集官方文字实录页声明由语音识别生成且 YouTube 视频（NuoEkfIkKX4）触发反机器人验证未提取时间轴字幕；同时初始抓站原件（raw\_sha256）指向 2026-03-01 第一期（episode/brian-armstrong），2026-11-18 第二期（episode/brian-armstrong-2）已通过追加一手材料条目补齐映射。 [线索](https://www.davidsenra.com/episode/brian-armstrong-2)（关联：[《Brian Armstrong, Coinbase - David Senra》](../../blogs/Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md)）
-
-- [《Tobi Lütke, Shopify - David Senra》](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)：Shopify 联合创始人兼 CEO Tobi Lütke 做客 David Senra 播客两期深度对谈（2026-01-18 第一期 159,258 字符完整文字实录与 2026-11-22 Episode 57 官方页面 Summary，辅以 Business Insider 对 Episode 57 关于 Nvidia 董事会发言的一手媒体引述），聚焦 AI 时代软件工程向校验/乐器式驾驭转型、Shopify OS 代码化治理与创始人不可替代性。
-- [《Brian Armstrong, Coinbase - David Senra》](../../blogs/Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md)：Coinbase 联合创始人兼 CEO Brian Armstrong 做客 David Senra 播客两期深度对谈（2026-03-01 第一期 138,527 字符实录与 2026-11-18 第二期 episode/brian-armstrong-2 76,843 字符实录），核心覆盖 CEO 亲管 7–8 个 AI 主管智能体与 Chief of Staff Agent、优先队列交互界面、Coinbase Brain 夜间蒸馏库、微调开放权重模型合规报告超越前沿模型、AI 逐行生产代码安全审计、99% 离线冷存储与削减第三方供应商、以及 99.999% Agent-to-Agent 经济与 Coinbase Developer Platform（7 家全球大行接入）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -66,6 +59,14 @@
   > Brian Armstrong is the co-founder and CEO of Coinbase and co-founder of NewLimit. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Founders Podcast](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/labs/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：2026-11-22 发布的 Episode 57（episode/tobi-lutke-2）官网单集页当前仅发布 2,290 字符 Summary 尚未挂出音频逐字稿全本，本次以 2026-01-18 第一期 159,258 字符完整实录、Episode 57 官网 Summary 与 Business Insider 原话报道交叉互证，未获取 Episode 57 完整逐字稿。 [线索](https://www.davidsenra.com/episode/tobi-lutke-2)（关联：[《Tobi Lütke, Shopify - David Senra》](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)）
+- `not_disclosed`：Tobi Lütke 在 Episode 57 提及的“周末完成过去需数年的代码库重写（weekend rewrite）”及“软件趋近零缺陷”未在公开 Summary 中披露具体仓库规模、编程语言占比、自动化测试门禁覆盖率与 Shopify OS 内部 AI 算力账单明细。 [线索](https://www.davidsenra.com/episode/tobi-lutke-2)（关联：[《Tobi Lütke, Shopify - David Senra》](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)）
+- `not_disclosed`：Brian Armstrong 未在访谈中披露 7–8 个 Lead Agents 与 Coinbase Brain 的底层前沿模型分配比例、微调开放权重模型的具体基座架构与参数规模，以及 AI 逐行代码安全审计的漏洞检出率/误报率量化数据；7 家接入 Coinbase Developer Platform 的全球头部银行名单及合同金额亦未公开。 [线索](https://www.davidsenra.com/episode/brian-armstrong-2)（关联：[《Brian Armstrong, Coinbase - David Senra》](../../blogs/Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md)）
+- `unavailable`：2026-11-18 单集官方文字实录页声明由语音识别生成且 YouTube 视频（NuoEkfIkKX4）触发反机器人验证未提取时间轴字幕；同时初始抓站原件（raw\_sha256）指向 2026-03-01 第一期（episode/brian-armstrong），2026-11-18 第二期（episode/brian-armstrong-2）已通过追加一手材料条目补齐映射。 [线索](https://www.davidsenra.com/episode/brian-armstrong-2)（关联：[《Brian Armstrong, Coinbase - David Senra》](../../blogs/Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md)）
+
+- [《Tobi Lütke, Shopify - David Senra》](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)：Shopify 联合创始人兼 CEO Tobi Lütke 做客 David Senra 播客两期深度对谈（2026-01-18 第一期 159,258 字符完整文字实录与 2026-11-22 Episode 57 官方页面 Summary，辅以 Business Insider 对 Episode 57 关于 Nvidia 董事会发言的一手媒体引述），聚焦 AI 时代软件工程向校验/乐器式驾驭转型、Shopify OS 代码化治理与创始人不可替代性。
+- [《Brian Armstrong, Coinbase - David Senra》](../../blogs/Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md)：Coinbase 联合创始人兼 CEO Brian Armstrong 做客 David Senra 播客两期深度对谈（2026-03-01 第一期 138,527 字符实录与 2026-11-18 第二期 episode/brian-armstrong-2 76,843 字符实录），核心覆盖 CEO 亲管 7–8 个 AI 主管智能体与 Chief of Staff Agent、优先队列交互界面、Coinbase Brain 夜间蒸馏库、微调开放权重模型合规报告超越前沿模型、AI 逐行生产代码安全审计、99% 离线冷存储与削减第三方供应商、以及 99.999% Agent-to-Agent 经济与 Coinbase Developer Platform（7 家全球大行接入）。

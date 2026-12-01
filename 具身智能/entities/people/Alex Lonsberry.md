@@ -14,14 +14,10 @@
 - 商业里程碑：推动公司在制造与造船重工场景落地（包括与 HII 签订长期绩效协议），E 轮融资 \$3 亿后公司估值达 \$24.5 亿。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Path Robotics](../companies/Path%20Robotics.md) · 创立 · Co-Founder & CTO [2018-01-01..至今]（decision1_verified/verified）
 
-- `not_disclosed`：Path Robotics未公开E轮融资对应的当年绝对营收或ARR基准数字、97%+首次合格率的大样本第三方无损探伤（NDT）工件分布明细，以及HII \$600M绩效协议中阶段性技术与交付验收的定量门槛。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
-- `not_disclosed`：Scale AI与Universal Robots联合发布的UR AI Trainer尚未披露在UR 100,000+存量协作臂中的实际付费装机转化率、软件/数据分成比例及工业预训练数据集的具体发布规模。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
-
-- [《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)：二手公众号《具身之家Robots》文章退居触发线索（trigger\_source）；已穿透并归档Path Robotics官方2026-11-10 E轮融资通稿、领投方Georgian投资备忘录、Path Robotics官方技术文档（llms-full.txt与Sales Overview PDF）、Rove发布通稿（2026-04-16）、AF-1发布通稿（2023-09-11）、HII HYPR协议官方新闻稿（2026-08-06）、Case Western Reserve大学创始人履历报道、Yaskawa Motoman战略合作页面，以及Scale AI与Universal Robots联合发布的UR AI Trainer官方原文；保留财务营收绝对值及HII阶段考核细则等未披露缺口。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -32,7 +28,7 @@
 > “物理模型足够强的部署第一环，应该是改造现有的工业机械臂，比如ScaleAI的转型，终于找到案例了”
 > — 批注：研究一下这家公司，我之前的思路也是
 
-> 导读核心结论：核心结论：本轮对 Path Robotics 2026-11-10 官方 Series E 通稿、领投方 Georgian 尽调备忘录、Path 官方技术文档（llms-full.txt 与 AW3/AF-1/Rove 规格）及 HII 官方军工造船协议的交叉穿透，整体印证了用户直觉的前半句（Physical AI 工业商业化第一环是复用成熟工业运动学底座而非另造人形），但必须精细纠偏后半句的商业交付边界：Path Robotics 并非如 Scale AI 那样向存量工厂老…
+> 导读核心结论：Path Robotics 是什么（核心定义）：Path Robotics 是工业重工与军工造船自主焊接垂直集成商，通过离线神经网络焊接物理仿真器 Weld World Model、端侧强化学习物理 AI 闭环智能体 Obsidian、抗强弧光 3D 视觉传感栈 Sensor Stack v5，搭载外采成熟六轴工业臂（固定工作站 AW-3 / AF-1）与四足移动焊接系统 Rove，攻克高混杂、非标装夹工况下的自动编程与焊中实时补偿难题。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -53,6 +49,11 @@
   > COLUMBUS, Ohio – November 10, 2026 – Path Robotics, the global leader in physical AI for manufacturing, today announced \$300 million in Series E financing at a post-money valuation of \$2.45 billion, led by Georgian, an AI-focused growth equity firm. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Path Robotics](../companies/Path%20Robotics.md) · 创立 · Co-Founder & CTO [2018-01-01..至今]（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Path Robotics未公开E轮融资对应的当年绝对营收或ARR基准数字、97%+首次合格率的大样本第三方无损探伤（NDT）工件分布明细，以及HII \$600M绩效协议中阶段性技术与交付验收的定量门槛。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
+- `not_disclosed`：Scale AI与Universal Robots联合发布的UR AI Trainer尚未披露在UR 100,000+存量协作臂中的实际付费装机转化率、软件/数据分成比例及工业预训练数据集的具体发布规模。（关联：[《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)）
+
+- [《估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍》](../../blogs/%E4%BC%B0%E5%80%BC%E8%B6%85170%E4%BA%BF%EF%BC%81%E5%85%84%E5%BC%9F%E4%BF%A9%E6%8A%8A%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E2%80%9D%E5%A1%9E%E8%BF%9B%E7%84%8A%E6%9E%AA%EF%BC%8C%E5%B9%B4%E8%90%A5%E6%94%B6%E6%9A%B4%E6%B6%A817%E5%80%8D.md)：二手公众号《具身之家Robots》文章退居触发线索（trigger\_source）；已穿透并归档Path Robotics官方2026-11-10 E轮融资通稿、领投方Georgian投资备忘录、Path Robotics官方技术文档（llms-full.txt与Sales Overview PDF）、Rove发布通稿（2026-04-16）、AF-1发布通稿（2023-09-11）、HII HYPR协议官方新闻稿（2026-08-06）、Case Western Reserve大学创始人履历报道、Yaskawa Motoman战略合作页面，以及Scale AI与Universal Robots联合发布的UR AI Trainer官方原文；保留财务营收绝对值及HII阶段考核细则等未披露缺口。

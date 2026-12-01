@@ -28,6 +28,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 针对性追查与回应
 
+- ==Tesla FSD V15 世界模型技术拆解是什么（核心定义）==：该长文针对 Tesla FSD V15（软件版本 2026.38.6.11，2026-11-21 起向早期 HW4 / AI4 车队推送）推出的车机端实景渲染界面 Reality View 进行工程解构，把外界常混为一谈的视觉模块明确拆分为四套目标各自独立的系统：负责三维重建的 Generative 3DGS、负责未来推演的 Neural World Simulator、直接输出驾驶决策的 End-to-End Driving Model，以及负责实时可视化交互的 Reality View。作者重点论证了 Tesla 转向神经网络前馈预测（Generative Reconstruction）的原因——传统逐场景迭代优化 3DGS 耗时数十分钟，无法应对车辆高速直行导致的视差基线不足与动态遮挡。
+- 背景与归属：原帖出自个人技术博主 David Chang（X 平台 `@David_yc607`，粉丝约 1.07 万，2026-11-23）的独立中文分析（`https://x.com/David_yc607/status/2124806306762563629`），作者自称具备自动驾驶与机器人工程经验并展示自建手机端 3DGS 测试片段，无官方或研究机构背书。核对工作交叉比对了三份源头文献：Elon Musk 2026-11-22 贴文、Ashok Elluswamy 的 ICCV 2025 演讲文稿（兼含 `tesla.com/AI` 招揽意向）以及 Kerbl 等人的 SIGGRAPH 2023 初代 3DGS 论文；前两者带有 Tesla 产品宣传与人才招募立场，后者为 Inria 学术发表。
+- 核心实证与边界：直接回应「这篇文章好好」：作者在公众最易混淆的视觉呈现与重建原理之间完成了三项清晰界定，即把终端交互画面与底层 3DGS 脱钩、指出逐帧实时渲染（1080p 可达 30–100 fps 以上）不等于逐场景实时重建（传统迭代耗时数十分钟，故转向神经网络前馈），并强调生成画面统计合理不能保证遮挡盲区物理真实（如货车后方潜在行人）。信息局限在于原帖未纳入 Musk 公开的车端 3B 驾驶与 1B 条件均值流世界模型参数及算力账本，且对早期车机渲染架构的演进描述存在疏漏。
+
 ### 1. 口径与利益披露、以及为什么用户评价「这篇文章好好」
 
 ![原论文 p.1 · Fig. 1. Our method achieves real-time rendering of radiance fields with quality that…](assets/auto_pdf_a6b129b0_fig1.png)

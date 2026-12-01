@@ -17,23 +17,33 @@
 - 云部署、合规与企业替换案例：以 Devin Fusion（Lead Claude/GPT + Sidekick SWE-2 双持久上下文）控本降返工；依托 AWS SCA / Single-Tenant VPC / PrivateLink、Devin Outposts（K8s/Modal/OpenShell/Daytona/E2B/Cloudflare）、AWS GovCloud + Palantir FedStart（FedRAMP High / IL4-6）及 Cognizant、LTM、Infosys、Ahead 等 SI 渠道交付花旗（1.4 万工程师降外部供应商支出 30%）、Itaú（75% 团队、.NET→Java 6x、漏洞自动修复 ~70%）、Nubank（600 万行 ETL 省成本 >20x）、Comarch（1,000 万行 Clarion ERP 5 年→18 个月）、Wayfair（1,600+ 工程师合 4 万+ PR）、Ramp（周合 80 PR、月省 1 万+ 小时）、Odyssey Logistics（净降本 37%）、Rohlik（90% 产码）、Tavrn（HIPAA 下 8 人顶 50 人）与 Eight Sleep（DANA）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Cerebras Systems Inc. · 供应 / 服务（rule_verified/verified）
+- → Itaú Unibanco · 供应 / 服务（rule_verified/verified）
+- ← LTM · 合作 / 联合研发（rule_verified/verified）
+- ← Chris Degnan · 任职 / 隶属 · CRO [2026-09-30..至今]（rule_verified/verified）
+- → Linktree · 供应 / 服务（rule_verified/verified）
+- ← [Anthropic](../companies/Anthropic.md) · 供应 / 服务（rule_verified/verified）
+- ← [OpenAI](../companies/OpenAI.md) · 供应 / 服务（rule_verified/verified）
+- ← [Factory](../companies/Factory.md) · 竞争 / 对标（rule_verified/verified）
+- ← [Applied Compute](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Applied%20Compute.md) · 合作 / 联合研发（rule_verified/verified）
+- ← [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 合作 / 联合研发（rule_verified/verified）
+- ← Moonshot AI · 供应 / 服务（rule_verified/verified）
+- ← [Modal](../companies/Modal.md) · 合作 / 联合研发（rule_verified/verified）
+- ← Scott Wu · 任职 / 隶属（decision1_verified/verified）
+- ← CoreWeave · 供应 / 服务（rule_verified/verified）
+- ← Walden Yan · 任职 / 隶属（rule_verified/verified）
+- ← Thinking Machines Lab · 供应 / 服务（rule_verified/verified）
+- → Ramp · 供应 / 服务（rule_verified/verified）
+- ← Fireworks AI · 供应 / 服务（rule_verified/verified）
+- ← Palantir · 合作 / 联合研发（rule_verified/verified）
+- ← Nebius · 供应 / 服务（rule_verified/verified）
+- ← [Cognizant](../companies/Cognizant.md) · 合作 / 联合研发 · Odyssey Logistics联合交付 [2026-09-23..至今]（rule_verified/verified）
+- ← [Google](../companies/Google.md) · 供应 / 服务（rule_verified/verified）
+- → Comarch · 供应 / 服务（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 供应 / 服务（rule_verified/verified）
 
-- `unavailable`：2026-11-20 Bloomberg 关于 Cognition 正洽谈以约 750 亿美元估值融资至少 20 亿美元的原始报道，以及 The Information 关于企业毛利率近 50%（剔除模型训练成本）、数亿美元 NVIDIA 集群租赁与约 8 亿美元年现金消耗、单一客户占约 10% 收入的原文受付费墙限制未能直采，当前以 Reuters/TradingView 通讯社标题与 MLQ.ai 摘要交叉核对。 [线索](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/)（关联：[《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
-- `not_disclosed`：Cognition 未公开经审计 GAAP 收入、完整损益表、DANA 数据分析与非工程用例的独立 ARR 拆分，亦未官方披露 2026 年底超越 20 亿美元 ARR 的书面指引（The Information 对年底运行率的市场估算口径差异极大）。 [线索](https://cognition.com/blog/series-e)（关联：[《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
-- `pending_verification`：触发微信稿提及的「2026 年初披露 ARR 1 亿美元」「Rohlik 于 2026-04-24 披露前一个月 371 名员工发起 1,500 次数据分析会话」「2025 年 12 月开放 DANA」「美国劳工统计局 2025 年 5 月编程岗位约 3,000 亿美元 vs 管理商业金融岗位约 2.6 万亿美元年工资总额」未在本次抓取的 Cognition 客户页直接列示，待对照 2026-04 原始发布及 BLS OES 统计表补核。 [线索](https://devin.ai/customers/rohlikgroup)（关联：[《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
-- `unavailable`：Colossus 官方页面完整逐字稿受登录墙限制且 YouTube 页面为动态渲染壳，本次通过 WhipScribe 基于官方 Megaphone 音频的 14,229 词转录稿完成全文取证（少数语音识别拼写误差如 Devon 已按官方名词纠偏）；花旗 2026 年节省 15 亿美元的财报电话会原文及 10 月预计合 25 万 PR 的 8 万人大银行实名台账未公开取得。 [线索](https://colossus.com/episode/the-race-to-patch-the-world)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
-- `not_disclosed`：Cognition 未披露内部「工程人数翻倍、合并 PR 涨 20 倍、人均 10 倍」与「90% 用量来自自动触发」的精确起止基数与 PR 粒度加权口径，亦未公开单美元 8–15x ROI 的第三方审计明细及算力长期合同金额。 [线索](https://cognition.com/blog/swe-2-1)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
-- `not_disclosed`：Cognition 未披露 Devin Review「平均每个 PR 检出 2 个缺陷且约 58% 为严重缺陷」背后的 PR 抽样总量（分母）、仓库覆盖分布及多轮生成器-验证器对抗循环增加的单任务耗时与推理成本；亦未披露 SWE-1.5 / SWE-1.6 与 Sonnet 4.5 / Opus-4.5 搭配 Smart Friend 时的具体基准得分差值。 [线索](https://cognition.com/blog/multi-agents-working)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
-- `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
-- `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
-
-- [《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)：已沿微信公众号「具身alpha」（2026-11-27）触发线索穿透抓取 Cognition 官方博客（Series E \$48B、\$1B ARR、Windsurf 收购、Devin Desktop、Devin Fusion、Devin 嵌套管理 / Bots、Devin Review、DeepWiki、Eight Sleep）、Devin 官方客户案例（Nubank、Wayfair、GE Aerospace、Rohlik Group、Tavrn、Linktree）、Cognizant 联合 Odyssey Logistics 新闻稿（2026-09-23）、Fortune 对 Scott Wu 专访及花旗 CEO 电话会披露（2026-11-17）、以及 MLQ.ai 对彭博 11-20 报道与 The Information 口径核查摘要。核查纠正了微信稿在年初 ARR 基数、企业毛利率（不含模型训练成本）与 Devin Fusion 单位成本口径上的压缩或混淆，并新建/补全 Cognition、Devin 系列产品、Windsurf 并购及客户/竞争本体边；Bloomberg 与 The Information 付费墙原文及 Rohlik 4 月单月会话细节按未获取/待核验保留缺口。
-- [《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)：已沿微信公众号「Max的AI深聊」（2026-11-26）穿透至 Invest Like the Best 第 502 期官方节目页（colossus.com，2026-11-24）、基于官方 Megaphone 音频的 14,229 词 WhipScribe 完整逐字稿，并交叉核验 Cognition 官方博客（SWE-2.1、Devin Security、FrontierCode 2.0、Corridor 并购）；核实并无同期重复导读（与 2026-11-27《快速冲击 750 亿美元估值，Cognition凭什么？》分属不同一手事件源），补全高管团队（Alex Stamos / Paul Grewal / Chris Degnan）、客户（Citigroup / Mercedes-Benz）与算力融资逻辑；Colossus 登录墙后原站逐字稿及花旗电话会原件按未获取/未披露登记缺口。
-- [《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。
-- [《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)：已采集 Cognition 官方工程博客原件（2025-06-12，Walden Yan），并交叉核验 Anthropic《Building effective AI agents》（2024-12-19）、OpenAI Swarm、Microsoft AutoGen 与 MetaGPT 等引用框架背景（2/6 条重点架构文献完成正文核验）；原文未披露内部历史压缩模型的参数规模及单线程对比多代理的定量任务成功率，已登记 not\_disclosed 缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -130,29 +140,20 @@
   > When agents have to actually be reliable while running for long periods of time and maintain coherent conversations, there are certain things you must do to contain the potential for compounding errors. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Cerebras Systems Inc. · 供应 / 服务（rule_verified/verified）
-- → Itaú Unibanco · 供应 / 服务（rule_verified/verified）
-- ← LTM · 合作 / 联合研发（rule_verified/verified）
-- ← Chris Degnan · 任职 / 隶属 · CRO [2026-09-30..至今]（rule_verified/verified）
-- → Linktree · 供应 / 服务（rule_verified/verified）
-- ← [Anthropic](../companies/Anthropic.md) · 供应 / 服务（rule_verified/verified）
-- ← [OpenAI](../companies/OpenAI.md) · 供应 / 服务（rule_verified/verified）
-- ← [Factory](../companies/Factory.md) · 竞争 / 对标（rule_verified/verified）
-- ← [Applied Compute](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Applied%20Compute.md) · 合作 / 联合研发（rule_verified/verified）
-- ← [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 合作 / 联合研发（rule_verified/verified）
-- ← Moonshot AI · 供应 / 服务（rule_verified/verified）
-- ← [Modal](../companies/Modal.md) · 合作 / 联合研发（rule_verified/verified）
-- ← Scott Wu · 任职 / 隶属（decision1_verified/verified）
-- ← CoreWeave · 供应 / 服务（rule_verified/verified）
-- ← Walden Yan · 任职 / 隶属（rule_verified/verified）
-- ← Thinking Machines Lab · 供应 / 服务（rule_verified/verified）
-- → Ramp · 供应 / 服务（rule_verified/verified）
-- ← Fireworks AI · 供应 / 服务（rule_verified/verified）
-- ← Palantir · 合作 / 联合研发（rule_verified/verified）
-- ← Nebius · 供应 / 服务（rule_verified/verified）
-- ← [Cognizant](../companies/Cognizant.md) · 合作 / 联合研发 · Odyssey Logistics联合交付 [2026-09-23..至今]（rule_verified/verified）
-- ← [Google](../companies/Google.md) · 供应 / 服务（rule_verified/verified）
-- → Comarch · 供应 / 服务（rule_verified/verified）
-- ← [NVIDIA](../companies/NVIDIA.md) · 供应 / 服务（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：2026-11-20 Bloomberg 关于 Cognition 正洽谈以约 750 亿美元估值融资至少 20 亿美元的原始报道，以及 The Information 关于企业毛利率近 50%（剔除模型训练成本）、数亿美元 NVIDIA 集群租赁与约 8 亿美元年现金消耗、单一客户占约 10% 收入的原文受付费墙限制未能直采，当前以 Reuters/TradingView 通讯社标题与 MLQ.ai 摘要交叉核对。 [线索](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/)（关联：[《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
+- `not_disclosed`：Cognition 未公开经审计 GAAP 收入、完整损益表、DANA 数据分析与非工程用例的独立 ARR 拆分，亦未官方披露 2026 年底超越 20 亿美元 ARR 的书面指引（The Information 对年底运行率的市场估算口径差异极大）。 [线索](https://cognition.com/blog/series-e)（关联：[《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
+- `pending_verification`：触发微信稿提及的「2026 年初披露 ARR 1 亿美元」「Rohlik 于 2026-04-24 披露前一个月 371 名员工发起 1,500 次数据分析会话」「2025 年 12 月开放 DANA」「美国劳工统计局 2025 年 5 月编程岗位约 3,000 亿美元 vs 管理商业金融岗位约 2.6 万亿美元年工资总额」未在本次抓取的 Cognition 客户页直接列示，待对照 2026-04 原始发布及 BLS OES 统计表补核。 [线索](https://devin.ai/customers/rohlikgroup)（关联：[《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
+- `unavailable`：Colossus 官方页面完整逐字稿受登录墙限制且 YouTube 页面为动态渲染壳，本次通过 WhipScribe 基于官方 Megaphone 音频的 14,229 词转录稿完成全文取证（少数语音识别拼写误差如 Devon 已按官方名词纠偏）；花旗 2026 年节省 15 亿美元的财报电话会原文及 10 月预计合 25 万 PR 的 8 万人大银行实名台账未公开取得。 [线索](https://colossus.com/episode/the-race-to-patch-the-world)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
+- `not_disclosed`：Cognition 未披露内部「工程人数翻倍、合并 PR 涨 20 倍、人均 10 倍」与「90% 用量来自自动触发」的精确起止基数与 PR 粒度加权口径，亦未公开单美元 8–15x ROI 的第三方审计明细及算力长期合同金额。 [线索](https://cognition.com/blog/swe-2-1)（关联：[《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)）
+- `not_disclosed`：Cognition 未披露 Devin Review「平均每个 PR 检出 2 个缺陷且约 58% 为严重缺陷」背后的 PR 抽样总量（分母）、仓库覆盖分布及多轮生成器-验证器对抗循环增加的单任务耗时与推理成本；亦未披露 SWE-1.5 / SWE-1.6 与 Sonnet 4.5 / Opus-4.5 搭配 Smart Friend 时的具体基准得分差值。 [线索](https://cognition.com/blog/multi-agents-working)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
+- `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
+- `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
+
+- [《快速冲击 750 亿美元估值，Cognition凭什么？》](../../blogs/%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md)：已沿微信公众号「具身alpha」（2026-11-27）触发线索穿透抓取 Cognition 官方博客（Series E \$48B、\$1B ARR、Windsurf 收购、Devin Desktop、Devin Fusion、Devin 嵌套管理 / Bots、Devin Review、DeepWiki、Eight Sleep）、Devin 官方客户案例（Nubank、Wayfair、GE Aerospace、Rohlik Group、Tavrn、Linktree）、Cognizant 联合 Odyssey Logistics 新闻稿（2026-09-23）、Fortune 对 Scott Wu 专访及花旗 CEO 电话会披露（2026-11-17）、以及 MLQ.ai 对彭博 11-20 报道与 The Information 口径核查摘要。核查纠正了微信稿在年初 ARR 基数、企业毛利率（不含模型训练成本）与 Devin Fusion 单位成本口径上的压缩或混淆，并新建/补全 Cognition、Devin 系列产品、Windsurf 并购及客户/竞争本体边；Bloomberg 与 The Information 付费墙原文及 Rohlik 4 月单月会话细节按未获取/待核验保留缺口。
+- [《Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍》](../../blogs/Cognition%20CEO%20Scott%20Wu%EF%BC%9A%E6%88%91%E4%BB%AC%E6%96%B0%E6%8B%9B%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%B2%E7%BB%8F%E4%B8%8D%E4%B8%8B%E8%BD%BD%E4%BB%A3%E7%A0%81%E3%80%81%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%8C%E6%87%82%E5%8F%96%E8%88%8D%E7%9A%84%E4%BA%BA%E5%8F%8D%E8%80%8C%E8%B4%B5%E4%BA%86%2010%20%E5%80%8D.md)：已沿微信公众号「Max的AI深聊」（2026-11-26）穿透至 Invest Like the Best 第 502 期官方节目页（colossus.com，2026-11-24）、基于官方 Megaphone 音频的 14,229 词 WhipScribe 完整逐字稿，并交叉核验 Cognition 官方博客（SWE-2.1、Devin Security、FrontierCode 2.0、Corridor 并购）；核实并无同期重复导读（与 2026-11-27《快速冲击 750 亿美元估值，Cognition凭什么？》分属不同一手事件源），补全高管团队（Alex Stamos / Paul Grewal / Chris Degnan）、客户（Citigroup / Mercedes-Benz）与算力融资逻辑；Colossus 登录墙后原站逐字稿及花旗电话会原件按未获取/未披露登记缺口。
+- [《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。
+- [《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)：已采集 Cognition 官方工程博客原件（2025-06-12，Walden Yan），并交叉核验 Anthropic《Building effective AI agents》（2024-12-19）、OpenAI Swarm、Microsoft AutoGen 与 MetaGPT 等引用框架背景（2/6 条重点架构文献完成正文核验）；原文未披露内部历史压缩模型的参数规模及单线程对比多代理的定量任务成功率，已登记 not\_disclosed 缺口。

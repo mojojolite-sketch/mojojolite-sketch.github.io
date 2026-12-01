@@ -11,15 +11,11 @@
 南洋理工大学（NTU）计算机与数据科学学院副教授（Provost's Chair in AI）、MMLab@NTU（S-Lab）核心负责人。香港中文大学多媒体实验室博士毕业（师从汤晓鸥、王晓刚），曾任 CUHK 研究员（合作林达华）及 UC Berkeley 博士后（合作 Stella Yu）。研究覆盖三维视觉生成、长尾学习、多模态与具身智能，同时担任 Ropedia 学术顾问，并在 S-Lab 团队近期牵头了 COAP（arXiv:2610.12369）与 LEAP（arXiv:2611.36564）等具身智能体代码/形式化策略研究。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Ropedia](../labs/Ropedia.md) · 任职 / 隶属 · Advisor（rule_verified/verified）
+- → [MMLab@NTU（S-Lab）](../labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) · 任职 / 隶属 · Associate Professor / Principal Investigator（rule_verified/verified）
 
-- `unavailable`：GitHub 官方仓库 WeichenFan/LEAP 当前（2026-11-30）仅包含 README 与 docs/assets，核心 Lean 4 物理定律库 LeapLib、LeapRuntime、区间求解器与 LEAP-Harness 框架源码尚标注为 Code coming soon，暂无法离线复现或审计全部 26 条执行定律与 112 条定理细节。 [线索](https://github.com/WeichenFan/LEAP)（关联：[《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
-- `not_disclosed`：论文 5.1 节空杯与装水玻璃杯对照明确标注为定性示意而非端到端认证执行（空杯抓法由操作者设定，满杯 6 cm 抬升与 3 cm Lean 检查后的夹爪开合度未经完整认证）；5.2 节 TianJi Marvin 双臂人形演示亦仅作定性展示，未披露成功率与试验次数。 [线索](https://arxiv.org/abs/2611.36564)（关联：[《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
-- `not_disclosed`：RoboDojo-Sim（73.8%）仅采用单一随机种子每任务 10 回合（共 420 回合）评测，而基线 COAP 为三随机种子均值；论文未系统披露三个公开仿真基准上的单回合平均求解墙钟耗时、LLM Formalizer Token 消耗与失败重规划次数分布。 [线索](https://arxiv.org/abs/2611.36564)（关联：[《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
-
-- [《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)：已由触发线索 SourceMind 公众号编译稿穿透至一手 arXiv 论文（2611.36564v1，2026-11-26 提交）、官方项目页 lean-as-policy.github.io 及 GitHub 仓库 WeichenFan/LEAP；核实核心源码目前处于 Code coming soon 尚未开源状态，并记录各评测集协议差异与定性演示边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,7 +35,12 @@
   > 1LEAP defines all valid actions, picks one, and verifies it before execution. (a) VLA models, Code-as-Policies (CaP) and human teleoperators each output a single trajectory q ( t ) , whose validity is found only by running it. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Ropedia](../labs/Ropedia.md) · 任职 / 隶属 · Advisor（rule_verified/verified）
-- → [MMLab@NTU（S-Lab）](../labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) · 任职 / 隶属 · Associate Professor / Principal Investigator（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：GitHub 官方仓库 WeichenFan/LEAP 当前（2026-11-30）仅包含 README 与 docs/assets，核心 Lean 4 物理定律库 LeapLib、LeapRuntime、区间求解器与 LEAP-Harness 框架源码尚标注为 Code coming soon，暂无法离线复现或审计全部 26 条执行定律与 112 条定理细节。 [线索](https://github.com/WeichenFan/LEAP)（关联：[《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
+- `not_disclosed`：论文 5.1 节空杯与装水玻璃杯对照明确标注为定性示意而非端到端认证执行（空杯抓法由操作者设定，满杯 6 cm 抬升与 3 cm Lean 检查后的夹爪开合度未经完整认证）；5.2 节 TianJi Marvin 双臂人形演示亦仅作定性展示，未披露成功率与试验次数。 [线索](https://arxiv.org/abs/2611.36564)（关联：[《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
+- `not_disclosed`：RoboDojo-Sim（73.8%）仅采用单一随机种子每任务 10 回合（共 420 回合）评测，而基线 COAP 为三随机种子均值；论文未系统披露三个公开仿真基准上的单回合平均求解墙钟耗时、LLM Formalizer Token 消耗与失败重规划次数分布。 [线索](https://arxiv.org/abs/2611.36564)（关联：[《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
+
+- [《Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能》](../../blogs/Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md)：已由触发线索 SourceMind 公众号编译稿穿透至一手 arXiv 论文（2611.36564v1，2026-11-26 提交）、官方项目页 lean-as-policy.github.io 及 GitHub 仓库 WeichenFan/LEAP；核实核心源码目前处于 Code coming soon 尚未开源状态，并记录各评测集协议差异与定性演示边界。

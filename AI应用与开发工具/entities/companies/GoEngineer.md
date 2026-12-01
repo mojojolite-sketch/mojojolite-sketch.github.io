@@ -14,22 +14,13 @@
 - 资本与并购：2021 年底至 2022 年初获私募股权机构 Court Square Capital Partners 控股型资本重组投资，2022 年 8 月收购同业大型代理商 Computer Aided Technology（CATI）大幅扩展美中及美东业务版图；具体营收与估值公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费…》
+- → Computer Aided Technology (CATI) · 并购 / 接盘（rule_verified/verified）
+- ← Ken Coburn · 创立 · Founder & CEO（rule_verified/verified）
+- ← Court Square Capital Partners · 投资 / 领投（rule_verified/verified）
+- → [Dassault Systèmes](../companies/Dassault%20Syst%C3%A8mes.md) · 合作 / 联合研发 · Authorized SOLIDWORKS Value-Added Reseller · authorized\_reseller\_and\_blue\_tokens\_delivery（rule_verified/verified）
 
-- solidwok是啥
-
-关联文章：[《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)
-
-> 追查结论摘要：来源：Dassault Systèmes Blue Tokens 官方商店与条款 · SOLIDWORKS AI 101 博客 (2026-08-13) · 达索 3DEXPERIENCE 虚拟伙伴上线公告 (2026-07-23) · 达索 2026 Q3 财报通稿 (2026-10-28) · SOLIDWORKS 2027 CEO Manish Kumar 专访 (2026-10-07) · GoEngineer 代理商 FAQ (2026-10-15) · Dassa…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：达索系统官方商店与 SOLIDWORKS 文档未公开单次 AI Skill 调用的具体 Blue Token 扣除价目表（如 STEP 转参数化模型、自动生成工程图或大型装配体优化分别扣除多少枚 Token），亦未在 Q3 2026 业绩通稿中单独披露 Blue Tokens 收入或 Mainstream Innovation 板块内 SOLIDWORKS 独立营收金额。 [线索](https://www.3ds.com/store/blue-tokens)（关联：[《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)）
-- `unavailable`：investor.3ds.com 完整 Q3 2026 财报附表及 FY2025 全年详表在直连 HTTP 请求下返回 403 Forbidden，help.solidworks.com 帮助文档为纯前端 JS 渲染壳（仅 125 字符），solidworks.com/solution/ai-tokens 在并发复抓时触发 ReadTimeout，且触发线索引用之国产渠道（智诚科技 ICT）及“R2027 版本 11 项 AI 功能”前文列表未找到官方独立英文对应清单以供逐条拉取验证。 [线索](https://investor.3ds.com/)（关联：[《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)）
-
-- [《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)：已穿透至达索系统与 SOLIDWORKS 官方一手披露完成交叉取证，包括：(1) 达索官方商店页 3ds.com/store/blue-tokens（确认 \$1,250/年/25,000 Blue Tokens 不含税、12 个月到期清零、默认自动续费、不可退订、租户共享池及 25 个公有云直购国名单不含中国）；(2) SOLIDWORKS 官方博客 AI 101（2026-08-13，确认 2,100 一次性免费额度拆分为 Design 2,000 + 3DSwymer 100，门槛为 2026 SP3.0+ / R2026x FD03）；(3) 达索 2026-07-23 官方新闻稿（AURA、LEO、MARIE 随 19 项能力上线 3DEXPERIENCE 与 OUTSCALE 主权云）；(4) 达索 2026-10-28 Q3 财报新闻稿（单季 IFRS 营收 €1.55B、3DEXPERIENCE 软件 +25%、Cloud +14%）；(5) SOLIDWORKS CEO Manish Kumar 2026-10-07 版 2027 访谈（披露 800 万+用户与 30 年知识沉淀、ReAct 代理循环、训练数据溯源及供给瓶颈）；(6) 头部代理商 GoEngineer FAQ（2026-10-15，确认截至 2026-09-04 仍为 Early Access 且纯桌面传统 AI 功能不耗 Token）。二手公众号《AIE风向标》退居触发线索，并纠正其将“Apply a steel appearance”错译为“对零件进行外观优化”、漏提 MARIE 等偏差。各 Skill 精确扣费价目表、solidworks.com/solution/ai-tokens 超时页及 Q3 单季独立营收未披露部分保留规范缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -49,9 +40,19 @@
   > Our translation team is diligently working to provide a fully localized experience. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Computer Aided Technology (CATI) · 并购 / 接盘（rule_verified/verified）
-- ← Ken Coburn · 创立 · Founder & CEO（rule_verified/verified）
-- ← Court Square Capital Partners · 投资 / 领投（rule_verified/verified）
-- → [Dassault Systèmes](../companies/Dassault%20Syst%C3%A8mes.md) · 合作 / 联合研发 · Authorized SOLIDWORKS Value-Added Reseller · authorized\_reseller\_and\_blue\_tokens\_delivery（rule_verified/verified）
+### 💬 追问与核查：《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费…》
+
+- solidwok是啥
+
+关联文章：[《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)
+
+> 追查结论摘要：来源：Dassault Systèmes Blue Tokens 官方商店与条款 · SOLIDWORKS AI 101 博客 (2026-08-13) · 达索 3DEXPERIENCE 虚拟伙伴上线公告 (2026-07-23) · 达索 2026 Q3 财报通稿 (2026-10-28) · SOLIDWORKS 2027 CEO Manish Kumar 专访 (2026-10-07) · GoEngineer 代理商 FAQ (2026-10-15) · Dassa…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：达索系统官方商店与 SOLIDWORKS 文档未公开单次 AI Skill 调用的具体 Blue Token 扣除价目表（如 STEP 转参数化模型、自动生成工程图或大型装配体优化分别扣除多少枚 Token），亦未在 Q3 2026 业绩通稿中单独披露 Blue Tokens 收入或 Mainstream Innovation 板块内 SOLIDWORKS 独立营收金额。 [线索](https://www.3ds.com/store/blue-tokens)（关联：[《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)）
+- `unavailable`：investor.3ds.com 完整 Q3 2026 财报附表及 FY2025 全年详表在直连 HTTP 请求下返回 403 Forbidden，help.solidworks.com 帮助文档为纯前端 JS 渲染壳（仅 125 字符），solidworks.com/solution/ai-tokens 在并发复抓时触发 ReadTimeout，且触发线索引用之国产渠道（智诚科技 ICT）及“R2027 版本 11 项 AI 功能”前文列表未找到官方独立英文对应清单以供逐条拉取验证。 [线索](https://investor.3ds.com/)（关联：[《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)）
+
+- [《Solidworks AI助手Token价格公布，工业软件难道以后按用量收费？》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)：已穿透至达索系统与 SOLIDWORKS 官方一手披露完成交叉取证，包括：(1) 达索官方商店页 3ds.com/store/blue-tokens（确认 \$1,250/年/25,000 Blue Tokens 不含税、12 个月到期清零、默认自动续费、不可退订、租户共享池及 25 个公有云直购国名单不含中国）；(2) SOLIDWORKS 官方博客 AI 101（2026-08-13，确认 2,100 一次性免费额度拆分为 Design 2,000 + 3DSwymer 100，门槛为 2026 SP3.0+ / R2026x FD03）；(3) 达索 2026-07-23 官方新闻稿（AURA、LEO、MARIE 随 19 项能力上线 3DEXPERIENCE 与 OUTSCALE 主权云）；(4) 达索 2026-10-28 Q3 财报新闻稿（单季 IFRS 营收 €1.55B、3DEXPERIENCE 软件 +25%、Cloud +14%）；(5) SOLIDWORKS CEO Manish Kumar 2026-10-07 版 2027 访谈（披露 800 万+用户与 30 年知识沉淀、ReAct 代理循环、训练数据溯源及供给瓶颈）；(6) 头部代理商 GoEngineer FAQ（2026-10-15，确认截至 2026-09-04 仍为 Early Access 且纯桌面传统 AI 功能不耗 Token）。二手公众号《AIE风向标》退居触发线索，并纠正其将“Apply a steel appearance”错译为“对零件进行外观优化”、漏提 MARIE 等偏差。各 Skill 精确扣费价目表、solidworks.com/solution/ai-tokens 超时页及 Q3 单季独立营收未披露部分保留规范缺口。

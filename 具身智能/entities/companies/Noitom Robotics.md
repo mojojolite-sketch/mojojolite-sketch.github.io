@@ -14,14 +14,10 @@
 - 开源与技术路径：发布 ModalityNet 计划与 World Compiler 时空补全编译器，并于 2026 年 8 月在 Hugging Face 开源 617.5 小时 HiPHI 基准数据集（arXiv:2608.16222）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Tristan Ruoli Dai · 创立 · Founder & CEO（decision1_verified/verified）
 
-- `not_disclosed`：World Compiler目前虽在Episode 2给出遮蔽真值校验思路，但尚无公开发表的开源代码、荒野ITW+编译后真实机器手/全身任务对比动捕真值的端到端定量误差报告（HiPHI-OM近身触觉库亦未同步开源）。（关联：[《ModalityNet：将人类数据编译为可学习的机器人数据》](../../blogs/ModalityNet%EF%BC%9A%E5%B0%86%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E7%BC%96%E8%AF%91%E4%B8%BA%E5%8F%AF%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md)）
-- `pending_verification`：访谈披露的8,000+小时内部存量、30万至100万小时（乃至海外1,000万小时）客户问询量、200 RMB/h行业外包成本线与百万小时明年产能计划均属于创始人商业口述，未见第三方审计采购合同及交付履约记录。（关联：[《ModalityNet：将人类数据编译为可学习的机器人数据》](../../blogs/ModalityNet%EF%BC%9A%E5%B0%86%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E7%BC%96%E8%AF%91%E4%B8%BA%E5%8F%AF%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md)）
-
-- [《ModalityNet：将人类数据编译为可学习的机器人数据》](../../blogs/ModalityNet%EF%BC%9A%E5%B0%86%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E7%BC%96%E8%AF%91%E4%B8%BA%E5%8F%AF%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md)：完成专访（2026-07-20）与Noitom官网ModalityNet Episode 1/2及新增补抓Episode 3（2026-08-18，HiPHI arXiv:2608.16222）的交叉实证核查：证实团队已在Hugging Face兑现617.5小时/215 GB HiPHI开源（含245.7h 39.8% HOI、98.1%非穿模与95.7%贴合度领先HIMO 79.0%/OMOMO 50.4%），强有力背书其光学基地物理清洁度；同时对百万小时商业询问、ITW+荒野设备编译精度与HiPHI-OM实际开源留白设置严格核查缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -47,6 +43,11 @@
   > Humanoid intelligence requires learning over an enormous space of whole-body motions: walking, running, crawling, kneeling, carrying, pushing, pulling, kicking, and coordinating the whole body under diverse contact conditions. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Tristan Ruoli Dai · 创立 · Founder & CEO（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：World Compiler目前虽在Episode 2给出遮蔽真值校验思路，但尚无公开发表的开源代码、荒野ITW+编译后真实机器手/全身任务对比动捕真值的端到端定量误差报告（HiPHI-OM近身触觉库亦未同步开源）。（关联：[《ModalityNet：将人类数据编译为可学习的机器人数据》](../../blogs/ModalityNet%EF%BC%9A%E5%B0%86%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E7%BC%96%E8%AF%91%E4%B8%BA%E5%8F%AF%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md)）
+- `pending_verification`：访谈披露的8,000+小时内部存量、30万至100万小时（乃至海外1,000万小时）客户问询量、200 RMB/h行业外包成本线与百万小时明年产能计划均属于创始人商业口述，未见第三方审计采购合同及交付履约记录。（关联：[《ModalityNet：将人类数据编译为可学习的机器人数据》](../../blogs/ModalityNet%EF%BC%9A%E5%B0%86%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E7%BC%96%E8%AF%91%E4%B8%BA%E5%8F%AF%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md)）
+
+- [《ModalityNet：将人类数据编译为可学习的机器人数据》](../../blogs/ModalityNet%EF%BC%9A%E5%B0%86%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E7%BC%96%E8%AF%91%E4%B8%BA%E5%8F%AF%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md)：完成专访（2026-07-20）与Noitom官网ModalityNet Episode 1/2及新增补抓Episode 3（2026-08-18，HiPHI arXiv:2608.16222）的交叉实证核查：证实团队已在Hugging Face兑现617.5小时/215 GB HiPHI开源（含245.7h 39.8% HOI、98.1%非穿模与95.7%贴合度领先HIMO 79.0%/OMOMO 50.4%），强有力背书其光学基地物理清洁度；同时对百万小时商业询问、ITW+荒野设备编译精度与HiPHI-OM实际开源留白设置严格核查缺口。

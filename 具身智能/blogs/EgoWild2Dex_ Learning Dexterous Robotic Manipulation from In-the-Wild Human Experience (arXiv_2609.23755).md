@@ -26,15 +26,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 深度拆解与复核
 
-### 导读与核心拆解
-
-![原论文 p.1 · Fig. 1. We introduce EGOWILD2DEX, a framework for learning dexterous robot manipulati…](assets/auto_pdf_1a08b7db_fig1.png)
-
-- ==核心结论==：香港大学 MMLab 与 Kinetix AI（Kunyang Lin、Ping Luo 团队）发布的 EgoWild2Dex（arXiv:2609.23755）并非单纯堆砌第一视角人类视频规模，而是针对“无约束野外第一视角视频与真实机器人固定视角之间的巨大视觉-几何鸿沟”，提出了由 538.9 小时（179,049 个片段、5,820 万帧 @ 30 Hz）构成的高杂乱度开源语料 EgoWild，并设计可微几何变换器 GeoFormer 将视觉视角对齐延迟从 162.58 ms 压缩至 7.43 ms（GPU 算力开销暴降 95.4%），在双臂灵巧手长程任务上以每任务仅 100 条机器人专家演示取得 96.7% 平均成功率，大幅甩开直接微调的 π0（3.3%）与 π0.5（6.7%）。
+- ==EgoWild2Dex是什么（核心定义）==：EgoWild2Dex（arXiv:2609.23755）是面向双臂灵巧手长程操作的跨本体数据与视角对齐框架，包含 538.9 小时（179,049 个片段、5,820 万帧 @ 30 Hz）高杂乱度第一视角人类开源语料 EgoWild，以及可微几何变换器 GeoFormer，用于弥合无约束野外第一视角视频与机器人固定视角之间的视觉—几何鸿沟。
+- 背景与归属：由香港大学 MMLab（Ping Luo 课题组）与商业化具身团队 Kinetix AI（Kunyang Lin 等）联合发布，项目数据、代码与权重承诺开源，实验平台基于双臂 AgileX Piper 机械臂与 6 自由度 BrainCo Revo2 灵巧手（属于学界与具身初创联合发布的开源研究）。
+- Empirical 核心结果与实证边界：GeoFormer 将视觉视角对齐推理延迟从传统重投影补全的 162.58 ms 降至 7.43 ms（GPU 训练算力开销降低 95.4%）；在双臂灵巧手长程任务中，以每任务 100 条机器人专家演示配合三阶段训练取得 96.7% 平均成功率，显著高于同等 100 条数据直接微调的 π0（3.3%）与 π0.5（6.7%）。实证边界方面，其能力高度依赖腕部与顶部双相机视野覆盖（无法仅靠记忆推理完全处于视野盲区 out-of-FOV 之外的物体），且硬件仅采用 6-DoF 灵巧手验证（未覆盖 22-DoF 全拟人高自由度手内精细操作）。
 
 ### 一、野外人类数据规模边界与 GeoFormer 视觉对齐效率（arXiv:2609.23755 一手实证）
 
-![原论文 p.3 · Fig. 2. Overview of EGOWILD2DEX. (a-1) Human-to-Robot learning builds broad manipulat…](assets/auto_pdf_1a08b7db_fig2.png)
+![原论文 p.1 · Fig. 1. We introduce EGOWILD2DEX, a framework for learning dexterous robot manipulati…](assets/auto_pdf_1a08b7db_fig1.png)
 
 | 核心模块 / 指标 | EgoWild / EgoWild2Dex 实测值 | 对比基准与量化提升 | 工程含义 |
 | :--- | :--- | :--- | :--- |
@@ -44,6 +42,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | 未见物体零样本与泛化（Table IV） | 未见同类包装内容平均得分 8.1 / 70.0%（Bread 60%、Pouch 80%、Plush 70%）；未见新物体类别零样本平均成功率 33.3%（Cable 30%、Tissues 30%、Coke 40%） | Open-Box 基础策略直接泛化至新包装物，无需针对特定新物体重新采集微调 | 人类野外体验赋予了工具使用与开箱接触的跨物体可迁移先验 |
 
 ### 二、消融实验、硬件栈与真实数据成本结构（Table II 穿透分析）
+
+![原论文 p.3 · Fig. 2. Overview of EGOWILD2DEX. (a-1) Human-to-Robot learning builds broad manipulat…](assets/auto_pdf_1a08b7db_fig2.png)
 
 文章在难度最高的 Open-Box 任务上对三阶段课程进行了严格消融（Table II），清晰揭示了各数据层的边际贡献：
 

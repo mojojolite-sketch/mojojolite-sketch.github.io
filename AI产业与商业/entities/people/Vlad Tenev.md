@@ -13,13 +13,11 @@
 - 内部运营与监管路线：要求 Robinhood 员工配置夜间自主工作的 AI 代理以提升组织杠杆，同时积极布局代币化股票、预测市场及未来探索向零售用户开放交易所机房托管（co-location）低延迟执行能力。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Robinhood Markets, Inc.](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Robinhood%20Markets%2C%20Inc..md) · 创立 · Co-founder, Chair & CEO（rule_verified/verified）
+- → Terence Tao · 师承 · UCLA Mathematics PhD Advisor（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `unavailable`：YouTube Short（https://www.youtube.com/shorts/2fjGSFJ60xo）触发 YouTube 机器人验证拦截无法提取 DMV 片段逐字稿，且 Sources 原站（https://sources.news/p/robinhood-ceo-ai-trading）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（3,020 字符）并核对公开 12 章节索引（00:00–55:40），DMV 片段未获一手逐字原文 [线索](https://www.youtube.com/shorts/2fjGSFJ60xo)（关联：[《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
-
-- [《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《Robinhood’s CEO on letting AI trade your money》（2026-10-13 首发），确认受访者为 Robinhood 联合创始人兼 CEO Vlad Tenev；因 YouTube Short (2fjGSFJ60xo) 触发机器人验证且原站长文逐字稿位于付费墙后，DMV 片段仅能通过标题与外部二手索引确认背景，已在正文与 gaps 显式标明实证边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -32,7 +30,10 @@
 > 【信源巡检核心摘要】 Thanks to the show’s sponsors: Atlassian, Granola, Mercury, and Framer.
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Robinhood Markets, Inc.](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Robinhood%20Markets%2C%20Inc..md) · 创立 · Co-founder, Chair & CEO（rule_verified/verified）
-- → Terence Tao · 师承 · UCLA Mathematics PhD Advisor（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube Short（https://www.youtube.com/shorts/2fjGSFJ60xo）触发 YouTube 机器人验证拦截无法提取 DMV 片段逐字稿，且 Sources 原站（https://sources.news/p/robinhood-ceo-ai-trading）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（3,020 字符）并核对公开 12 章节索引（00:00–55:40），DMV 片段未获一手逐字原文 [线索](https://www.youtube.com/shorts/2fjGSFJ60xo)（关联：[《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
+
+- [《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《Robinhood’s CEO on letting AI trade your money》（2026-10-13 首发），确认受访者为 Robinhood 联合创始人兼 CEO Vlad Tenev；因 YouTube Short (2fjGSFJ60xo) 触发机器人验证且原站长文逐字稿位于付费墙后，DMV 片段仅能通过标题与外部二手索引确认背景，已在正文与 gaps 显式标明实证边界。

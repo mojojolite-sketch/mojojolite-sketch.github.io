@@ -14,17 +14,7 @@
 - 代表成果与边界：在 AcrossDEX 1.0 中基于 99 条 HOT3D 人类手眼轨迹预训练共享腕部与时序编码器，结合 Genesis 仿真环境下的 DexMachina PPO 专家实现 6 通道 Inspire 手与 16 关节 Allegro 手双臂迁移控制（目前评测限于纯仿真环境），论文索引见 [arXiv 作者检索](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Xiaoyu)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：Cheeky Pint访谈页面(cheekypint.substack.com/p/why-sam-altman-is-against-a-single)触发Cloudflare 403阻断，未取得Altman原话全文记录，仅能依据外部公开新闻转述确认大意。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
-- `unavailable`：开发者Logan Olson第5版抓糖果演示(x.com/jloganolson/status/2115920901791449142)因X页面抓取受限，未取得一手原帖正文与演示视频。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
-- `pending_verification`：Bleu Robotics声称的10次示范少样本、\<=1小时部署与99%+准确率仅源自创始人在EU-Startups采访口述；破壳机器人RoboAPI与Nua Artificer亦缺乏独立第三方的跨场景复现评测报告。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
-
-- [《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)：SourceMind八条行业动态全面穿透：除保留Scale AI FineART博客、破壳机器人RoboAPI、Nua博客、PRIME W0与AcrossDEX 1.0论文外，新抓取并快照arXiv:2609.36416v1论文正文（含Tables 1-4与局限声明）、EU-Startups关于Bleu Robotics 500万欧元融资全文以及Nua官网完整SVG实测榜单(ArmNet268 92.84%、RoboReward 0.4308)；Cheeky Pint Altman播客页面返回403且Logan Olson X原帖无法直采，相关未得原件与缺少第三方基准的宣称保留在gaps中。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)
 
@@ -40,3 +30,14 @@
 
 - AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments（AcrossDEX论文作者）· [原站](https://arxiv.org/abs/2610.40210) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1u5KBRJvz0Yt74FcvvdES3FKO9LdF0wOU/view?usp=drivesdk) · 版本 `digest-material-0461d6972d69b28ce383033adf529cfc374eb66a1db203b3dfd113c71d133942@1`
   > Abstract—Bimanual dexterous manipulation requires contin- uous coordination of wrist motion, finger contact, and object motion. Human videos provide rich manipulation experience. — PDF p.1
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Cheeky Pint访谈页面(cheekypint.substack.com/p/why-sam-altman-is-against-a-single)触发Cloudflare 403阻断，未取得Altman原话全文记录，仅能依据外部公开新闻转述确认大意。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
+- `unavailable`：开发者Logan Olson第5版抓糖果演示(x.com/jloganolson/status/2115920901791449142)因X页面抓取受限，未取得一手原帖正文与演示视频。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
+- `pending_verification`：Bleu Robotics声称的10次示范少样本、\<=1小时部署与99%+准确率仅源自创始人在EU-Startups采访口述；破壳机器人RoboAPI与Nua Artificer亦缺乏独立第三方的跨场景复现评测报告。（关联：[《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)）
+
+- [《OpenAI计划用机器人建设数据中心 / 破壳机器人开放RoboAPI / Scale AI发布53万条子任务标注数据集》](../../blogs/OpenAI%E8%AE%A1%E5%88%92%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BB%BA%E8%AE%BE%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%20_%20%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E6%94%BERoboAPI%20_%20Scale%20AI%E5%8F%91%E5%B8%8353%E4%B8%87%E6%9D%A1%E5%AD%90%E4%BB%BB%E5%8A%A1%E6%A0%87%E6%B3%A8%E6%95%B0%E6%8D%AE%E9%9B%86.md)：SourceMind八条行业动态全面穿透：除保留Scale AI FineART博客、破壳机器人RoboAPI、Nua博客、PRIME W0与AcrossDEX 1.0论文外，新抓取并快照arXiv:2609.36416v1论文正文（含Tables 1-4与局限声明）、EU-Startups关于Bleu Robotics 500万欧元融资全文以及Nua官网完整SVG实测榜单(ArmNet268 92.84%、RoboReward 0.4308)；Cheeky Pint Altman播客页面返回403且Logan Olson X原帖无法直采，相关未得原件与缺少第三方基准的宣称保留在gaps中。

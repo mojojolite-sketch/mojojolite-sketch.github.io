@@ -15,14 +15,12 @@
 - 开源进展：2026 年 11 月发布 Ropedia Xperience 2（arXiv:2611.17060），在 GitHub 开源 Apache-2.0 配准工具 xperience-register，并在 Hugging Face 释出首期 126 个场景（约 1.07 TB，CC BY-NC 4.0 非商用协议）（[GitHub](https://github.com/Ropedia)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Ziwei Liu](../people/Ziwei%20Liu.md) · 任职 / 隶属 · Advisor（rule_verified/verified）
+- ← Hao Li · 任职 / 隶属 · Project Lead（rule_verified/verified）
+- ← Zhaoxi Chen · 任职 / 隶属 · Project Lead（rule_verified/verified）
 
-- `not_disclosed`：Hugging Face 首期（Batch 1）仅上线 126 / 1,589 场景（约 1.07 TB）且扫描与录制文件坐标系尚未预合并，余下约 1,463 个场景上线排期、商业授权报价及基于 Xperience 2 训练真机策略的成功率增益消融均未公开。 [线索](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)（关联：[《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)）
-- `conflict`：中文官微稿件将 500 题空间推理榜首 74.2% 写作 Gemini 3.8 Flash，与英文研究主页 ropedia.com/xperience/2-research/ 明确标注的 Gemini-2.5-Pro 存在型号不一致；且已有同题英文主稿（504378c6）在库，需避免重复建档。 [线索](https://ropedia.com/xperience/2-research/)（关联：[《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)）
-
-- [《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)：已穿透并实际抓回此前 arXiv 单篇入库时缺失的三大官方一手入口：ropedia.com/xperience/2-research/ 交互研究页、github.com/Ropedia/Ropedia-Xperience-2（Apache-2.0 配准 CLI）与 huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2（Batch 1 仅上线 126 场景 / 1.07 TB、CC BY-NC 4.0 协议且扫描与录制坐标系尚未在文件层合并），同时交叉核验 arXiv:2611.17060 与库内 Maxinsights / 2027 具身数据调研，暴露中文官微把 Gemini-2.5-Pro 改写为 Gemini 3.8 Flash 等口径偏差。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -44,8 +42,11 @@
   > A Gold Standard for Scaling Physical AI Environments and Behaviors. 1,500+ scanned scenes and 4,000+ egocentric recordings, registered in one metric frame. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Ziwei Liu](../people/Ziwei%20Liu.md) · 任职 / 隶属 · Advisor（rule_verified/verified）
-- ← Hao Li · 任职 / 隶属 · Project Lead（rule_verified/verified）
-- ← Zhaoxi Chen · 任职 / 隶属 · Project Lead（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Hugging Face 首期（Batch 1）仅上线 126 / 1,589 场景（约 1.07 TB）且扫描与录制文件坐标系尚未预合并，余下约 1,463 个场景上线排期、商业授权报价及基于 Xperience 2 训练真机策略的成功率增益消融均未公开。 [线索](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)（关联：[《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)）
+- `conflict`：中文官微稿件将 500 题空间推理榜首 74.2% 写作 Gemini 3.8 Flash，与英文研究主页 ropedia.com/xperience/2-research/ 明确标注的 Gemini-2.5-Pro 存在型号不一致；且已有同题英文主稿（504378c6）在库，需避免重复建档。 [线索](https://ropedia.com/xperience/2-research/)（关联：[《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)）
+
+- [《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)：已穿透并实际抓回此前 arXiv 单篇入库时缺失的三大官方一手入口：ropedia.com/xperience/2-research/ 交互研究页、github.com/Ropedia/Ropedia-Xperience-2（Apache-2.0 配准 CLI）与 huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2（Batch 1 仅上线 126 场景 / 1.07 TB、CC BY-NC 4.0 协议且扫描与录制坐标系尚未在文件层合并），同时交叉核验 arXiv:2611.17060 与库内 Maxinsights / 2027 具身数据调研，暴露中文官微把 Gemini-2.5-Pro 改写为 Gemini 3.8 Flash 等口径偏差。

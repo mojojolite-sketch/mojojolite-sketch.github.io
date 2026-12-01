@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-- 口径与利益披露：本论文为一手科研预印本 `arXiv:2606.20905v1`（2026-06-18 提交，版权归 NVIDIA 所有），核心团队由 NVIDIA（Johan Bjorck、Zhiqi Li、Jing Wang、Sifei Liu、Zhiding Yu 及共同导师 Yuke Zhu、Linxi "Jim" Fan、Jan Kautz）联合 UIUC、UCSD、香港理工、JHU（Yu-Cheng Chou）、密歇根大学、NTU 与图宾根大学组成。真机分层架构中底层执行器直接搭配 NVIDIA 自家的 `GR00T-N1.6`，与同系 [GR00T 2](GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md) 构成清晰的技术协同线；本文表 1 对部分未发布评测脚本的竞品（marked †）为作者按统一评估代码复测口径。
+- ==Vesta 是什么（核心定义）==：Vesta 是 NVIDIA 联合多所高校基于 `Qwen3-VL-8B` 打造的通用具身推理规划基础模型（Embodied Reasoning Model）。该模型以单一通用规划器替代传统的“导航 + 定位 + 推理”多专精模型拼装管线，通过空间感知强偏置的混合微调配方与极简历史帧记忆机制，缓解多模块串联引发的高延迟、显存膨胀与误差级联问题。
+- 背景与归属：口径与利益披露：本论文为一手科研预印本 `arXiv:2606.20905v1`（2026-06-18 提交，版权归 NVIDIA 所有），核心团队由 NVIDIA（Johan Bjorck、Zhiqi Li、Jing Wang、Sifei Liu、Zhiding Yu 及共同导师 Yuke Zhu、Linxi "Jim" Fan、Jan Kautz）联合 UIUC、UCSD、香港理工、JHU（Yu-Cheng Chou）、密歇根大学、NTU 与图宾根大学组成。真机分层架构底层执行器直接搭配 NVIDIA 自家 `GR00T-N1.6`，与同系 [GR00T 2](GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md) 构成清晰的技术协同线；论文表 1 中部分未发布评测脚本的竞品（marked †）系作者按统一评估代码复测口径。
+- Empirical 核心结果与实证边界：在公开及作者自建评测上，Vesta (8B) 于 10 项具身认知基准取得 68.7 均分、5 项空间定位基准取得 69.9 均分，并在 160 段零样本长程动作规划测试上取得 75.4 时间区间 IoU 均分；在 Habitat `val_unseen` 连续导航切片（1,839 个未见场景）中录得 `SR 55.5 / SPL 50.8 / OS 61.4`，越过通用 VLM 在该项上的零成功率失效点并追平导航专精模型。真机端在 I2RT 双臂桌面平台结合 `GR00T-N1.6` 执行器开展 3 项记忆任务测试（每项 20 次采样），成功率较纯执行器高出 38.3%（>4 sigma，σ < 9.2%），较原版 `Qwen3-VL-8B` 规划器高出 25%。实证边界在于：论文摘要声称超基线“>20% / >10%”在图 1 实际对应百分点数（>20 分与 >10 分，存在百分点数与相对百分比混用）；真机验证仅覆盖桌面平行夹爪操作，尚未验证双足移动操作、多指灵巧手或力触觉耦合，且作者于 Appendix E 明确指出动作粒度细分后当前固定频控抽象假定将失效。
 
 ### 一、技术路线：单一通用规划器（Embodied Reasoning Model）如何吃掉多专精模型拼装
 

@@ -12,17 +12,7 @@
 TypeSafe AI 成立于旧金山，由前 OpenAI 研究员 Diogo Almeida（CEO）、前 Meta/FAIR 研究工程师 Sasha Sheng（COO）与 Erik Gafni（CTO）联合创立，专注研发面向软件自动化而非人类对话的 System One 决策模型。公司于 2026-09-15 结束隐身状态并发布旗舰模型 Jev，通过并行采样器与 RLCD（Reinforcement Learning for Calibrated Decisions）训练范式直接输出 Choice、Score、Noul、Box 四类带校准概率与置信度的强类型决策结果，输入定价为每十亿 token 42 美元且输出免费。公司先获得 DCVC 领投的 4,000 万美元种子轮，随后于 2026-10-09 宣布完成由 Andreessen Horowitz（a16z）领投、Sequoia Capital 与 DCVC 跟投的 8.7 亿美元 A 轮融资（估值 75 亿美元，Martin Casado 加入董事会），并落地 LangSmith Evals 与招聘代理平台 Jack & Jill 等生产场景。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：YouTube 视频完整字幕逐字稿与精确发布日期因平台触发反机器人验证（Sign in to confirm you're not a bot）无法自动抓回；访谈技术机制与定量主张已用视频 14 个章节索引及 TypeSafe AI、LangChain 同期官方一手博文交叉补齐，部分口述工程细节（如 Self-consistency 与未来路线图口述片段）仍待人工复听补录。 [线索](https://www.youtube.com/watch?v=0vz5slHWAp8)（关联：[《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)）
-- `not_disclosed`：TypeSafe AI 未公开 Jev 模型参数量、并行采样器硬件架构与 RLCD 具体奖励函数，且官方博客声明目前无法证明 42 美元/十亿 输入 token 定价是否包含前期补贴。 [线索](https://typesafe.ai/blog/introducing-system-one-models-and-jev)（关联：[《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)）
-- `pending_verification`：LangChain 发布的 Jev-as-a-judge 独立对比实验仅基于单个 Deep Agents 天气查询代理的 5 个回放样例（每样 100 次），且未固定对照模型（GPT-5.6 Luna/Terra、Claude Sonnet 4.6）的 temperature 与 seed 参数，跨行业复杂多跳长轨迹上的外部泛化能力仍待独立复现。 [线索](https://www.langchain.com/blog/jev-agent-evals-langsmith)（关联：[《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)）
-
-- [《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)：已注册 YouTube 原访谈页面元数据与 14 个章节索引，并穿透抓取 TypeSafe AI 与 LangChain 官方技术博客、产品文档、融资公告及生产案例共 8 份一手快照完成核验。因 YouTube 视频完整字幕逐字稿触发反机器人登录验证（Sign in to confirm you're not a bot），未执行绕过，已显式记入 unavailable 缺口。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)
 
@@ -46,3 +36,14 @@ TypeSafe AI 成立于旧金山，由前 OpenAI 研究员 Diogo Almeida（CEO）�
   > , with participation from Sequoia Capital, existing investor DCVC, and the tech illuminati (aka a bunch of the best angel investors). — 原文提取
 - Introduction - TypeSafe Documentation（TypeSafe AI）· [原站](https://docs.typesafe.ai/) · [本地原件](../../../../raw/62c8290a24b5b029ced1f5c2c5c1da0ede27d99826830cdd7ba1bfd7118b3734) · 版本 `digest-material-62c8290a24b5b029ced1f5c2c5c1da0ede27d99826830cdd7ba1bfd7118b3734@1`
   > Use this file to discover all available pages before exploring further. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube 视频完整字幕逐字稿与精确发布日期因平台触发反机器人验证（Sign in to confirm you're not a bot）无法自动抓回；访谈技术机制与定量主张已用视频 14 个章节索引及 TypeSafe AI、LangChain 同期官方一手博文交叉补齐，部分口述工程细节（如 Self-consistency 与未来路线图口述片段）仍待人工复听补录。 [线索](https://www.youtube.com/watch?v=0vz5slHWAp8)（关联：[《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)）
+- `not_disclosed`：TypeSafe AI 未公开 Jev 模型参数量、并行采样器硬件架构与 RLCD 具体奖励函数，且官方博客声明目前无法证明 42 美元/十亿 输入 token 定价是否包含前期补贴。 [线索](https://typesafe.ai/blog/introducing-system-one-models-and-jev)（关联：[《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)）
+- `pending_verification`：LangChain 发布的 Jev-as-a-judge 独立对比实验仅基于单个 Deep Agents 天气查询代理的 5 个回放样例（每样 100 次），且未固定对照模型（GPT-5.6 Luna/Terra、Claude Sonnet 4.6）的 temperature 与 seed 参数，跨行业复杂多跳长轨迹上的外部泛化能力仍待独立复现。 [线索](https://www.langchain.com/blog/jev-agent-evals-langsmith)（关联：[《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)）
+
+- [《Jev Explained: How TypeSafe's System One Model Fits into Your Agents - YouTube》](../../blogs/Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)：已注册 YouTube 原访谈页面元数据与 14 个章节索引，并穿透抓取 TypeSafe AI 与 LangChain 官方技术博客、产品文档、融资公告及生产案例共 8 份一手快照完成核验。因 YouTube 视频完整字幕逐字稿触发反机器人登录验证（Sign in to confirm you're not a bot），未执行绕过，已显式记入 unavailable 缺口。

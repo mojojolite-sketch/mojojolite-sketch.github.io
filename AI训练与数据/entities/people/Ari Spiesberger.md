@@ -15,14 +15,12 @@
 - 代表工作：作为并列第一作者（与 Juan J. Vazquez，导师为 Gavin Leech 与牛津大学 Nandi Schoots）发表 NeurIPS 2026 论文《Soft Contamination Means Benchmarks Test Shallow Generalization》（arXiv:2602.12413），系统审计 OLMo 3 语料中的语义近似软污染并揭示传统 n-gram 去污的失效边界。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Arb Research](../labs/Arb%20Research.md) · 任职 / 隶属（rule_verified/verified）
+- → Gavin Leech · 师承 · Co-advisor（rule_verified/verified）
+- → Nandi Schoots · 师承 · Co-advisor（rule_verified/verified）
 
-- `not_disclosed`：闭源基准对比模型 Qwen3-8B-base 与 Qwen3.5-9B-base 的预训练与后训练语料未公开，无法直接审计其既有软污染基线；对 OLMo 3 预训练库（Dolma3\_6T-mix 6.0 TB 与 Dolmino-mix 250 GB）仅按 1% 分层采样嵌入且未覆盖 RL 环境生成的合成轨迹数据，所测 75.9%–100% 重复率为下界估计。 [线索](https://arxiv.org/abs/2602.12413)（关联：[《Soft Contamination Means Benchmarks Test Shallow Generalization》](../../blogs/Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md)）
-- `pending_verification`：受控微调实验仅使用 LoRA（Rank 16）且控制基准存在量程与域偏差（TrueDetective 基准仅 28.3% 接近 24% 随机猜率；ARC-Challenge 属科学问答而非逻辑谜题），GitHub 仓库公开全套脚本但未附带 260 GB 语料向量与微调权重。 [线索](https://github.com/AriSpiesberger/Soft-Contamination-Prevelance)（关联：[《Soft Contamination Means Benchmarks Test Shallow Generalization》](../../blogs/Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md)）
-
-- [《Soft Contamination Means Benchmarks Test Shallow Generalization》](../../blogs/Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md)：Arb Research（并列一作 Ari Spiesberger、Juan J. Vazquez；联合导师 Gavin Leech、Nandi Schoots \[University of Oxford\]，合作者 Nicky Pochinkov、Peli Grietzer、Tomáš Gavenčiak \[Charles University\]）发表 NeurIPS 2026 论文（arXiv:2602.12413，v1 2026-02-12，v2 2026-11-07；代码 MIT 开源于 AriSpiesberger/Soft-Contamination-Prevelance）。研究嵌入审计 OLMo 3 约 260 GB 语料（1% Dolma3/Dolmino + 100% Dolci3 SFT/DPO/RL），发现 CodeForces 75.9% 与 MBPP 100% 题目存在语义重复、ZebraLogic 存在 \>=49.5% 精确重复（OLMo 团队后续已修复）；常见 10–20-gram、MinHash 与 CodeBLEU 仅滤除 0.57%–10.87%。在 OLMo-3-7B、Qwen3-8B 与 Qwen3.5-9B 按万分之四自然密度混入语义重复可令 MuSR 保留分虚增 9.9–11.4 pp（受控组最高 +22 pp）且不迁移至弱对照基准（MBPP 向 HumanEval 除外，+11.7 pp）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,8 +38,11 @@
   > Authors: Ari Spiesberger\* (Arb Research), Juan J. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Arb Research](../labs/Arb%20Research.md) · 任职 / 隶属（rule_verified/verified）
-- → Gavin Leech · 师承 · Co-advisor（rule_verified/verified）
-- → Nandi Schoots · 师承 · Co-advisor（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：闭源基准对比模型 Qwen3-8B-base 与 Qwen3.5-9B-base 的预训练与后训练语料未公开，无法直接审计其既有软污染基线；对 OLMo 3 预训练库（Dolma3\_6T-mix 6.0 TB 与 Dolmino-mix 250 GB）仅按 1% 分层采样嵌入且未覆盖 RL 环境生成的合成轨迹数据，所测 75.9%–100% 重复率为下界估计。 [线索](https://arxiv.org/abs/2602.12413)（关联：[《Soft Contamination Means Benchmarks Test Shallow Generalization》](../../blogs/Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md)）
+- `pending_verification`：受控微调实验仅使用 LoRA（Rank 16）且控制基准存在量程与域偏差（TrueDetective 基准仅 28.3% 接近 24% 随机猜率；ARC-Challenge 属科学问答而非逻辑谜题），GitHub 仓库公开全套脚本但未附带 260 GB 语料向量与微调权重。 [线索](https://github.com/AriSpiesberger/Soft-Contamination-Prevelance)（关联：[《Soft Contamination Means Benchmarks Test Shallow Generalization》](../../blogs/Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md)）
+
+- [《Soft Contamination Means Benchmarks Test Shallow Generalization》](../../blogs/Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md)：Arb Research（并列一作 Ari Spiesberger、Juan J. Vazquez；联合导师 Gavin Leech、Nandi Schoots \[University of Oxford\]，合作者 Nicky Pochinkov、Peli Grietzer、Tomáš Gavenčiak \[Charles University\]）发表 NeurIPS 2026 论文（arXiv:2602.12413，v1 2026-02-12，v2 2026-11-07；代码 MIT 开源于 AriSpiesberger/Soft-Contamination-Prevelance）。研究嵌入审计 OLMo 3 约 260 GB 语料（1% Dolma3/Dolmino + 100% Dolci3 SFT/DPO/RL），发现 CodeForces 75.9% 与 MBPP 100% 题目存在语义重复、ZebraLogic 存在 \>=49.5% 精确重复（OLMo 团队后续已修复）；常见 10–20-gram、MinHash 与 CodeBLEU 仅滤除 0.57%–10.87%。在 OLMo-3-7B、Qwen3-8B 与 Qwen3.5-9B 按万分之四自然密度混入语义重复可令 MuSR 保留分虚增 9.9–11.4 pp（受控组最高 +22 pp）且不迁移至弱对照基准（MBPP 向 HumanEval 除外，+11.7 pp）。

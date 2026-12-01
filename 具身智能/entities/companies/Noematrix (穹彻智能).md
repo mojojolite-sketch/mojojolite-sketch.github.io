@@ -14,18 +14,17 @@
 - 融资与落地：2023—2026 年完成 7 轮融资，获红杉中国、阿里巴巴、Prosperity7、C 资本、Sea Limited 与无锡数据集团等注资；落地连锁药房 3,000+ SKU 拣选与酒店洗烘试点。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← C资本 · 投资 / 领投 · Series A lead（rule_verified/verified）
+- ← 阿里巴巴集团 · 投资 / 领投（rule_verified/verified）
+- ← Sea Limited · 投资 / 领投 · Series A · Series A（rule_verified/verified）
+- → SJTU MVIG · 合作 / 联合研发 · UniFlowWAM joint research [2026-10-22..至今]（rule_verified/verified）
+- ← Prosperity7 Ventures · 投资 / 领投 · Series A follow-on（rule_verified/verified）
+- ← 卢策吾 · 创立 · Co-founder & Chief Scientist（rule_verified/verified）
+- ← 王世全 · 创立 · Co-founder, Legal Rep & Chairman（rule_verified/verified）
+- ← Sequoia China · 投资 / 领投 · Pre-A+ lead（rule_verified/verified）
 
-- `not_disclosed`：Noematrix 官网及 WAIC 2026 / Noe-0 公告均未披露 RoboPocket 首月订单量、CoMiner 百台交付实绩、漱玉平民大药房商业营收及单台售价，且 Noe-0 未提供真机绝对任务成功率，仅展示数据量比例对训练损失的影响。（关联：[《穹彻智能再获资本关注：机器人行业的下一场竞争，开始争夺真实世界数据》](../../blogs/%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E5%85%B3%E6%B3%A8%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A1%8C%E4%B8%9A%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%95%B0%E6%8D%AE.md)）
-- `pending_verification`：域名 noetixrobotics.com 与 noematrix.ai 之间无官方隶属或关联声明，保持分立不合并；另无本体手持器 RoboPocket 缺乏高密度触觉/六维力通道，如何无损支撑公司“以力为中心”模型泛化尚缺乏消融实证。（关联：[《穹彻智能再获资本关注：机器人行业的下一场竞争，开始争夺真实世界数据》](../../blogs/%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E5%85%B3%E6%B3%A8%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A1%8C%E4%B8%9A%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%95%B0%E6%8D%AE.md)）
-- `pending_verification`：UniFlowWAM 当前 3D 流中训规模约 1,200 小时（远低于底座 LDA 的 30,000 小时 EI-30k），依赖 Track4World 离线单目伪标签（存在时序方向反转与 SAM 丢失背景噪声），且 ALOHA 真机评测采用每任务独立采集 50 条演示与固定初始条件带测试，多任务统一权重表现及力控紧配合场景尚未验证。 [线索](https://arxiv.org/abs/2610.30991)（关联：[《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)）
-- `unverified_claim`：实体关系入库跳过 (Jialin Tian --produces--\> UniFlowWAM)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)）
-- `unverified_claim`：实体关系入库跳过 (Noematrix --produces--\> UniFlowWAM)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)）
-
-- [《穹彻智能再获资本关注：机器人行业的下一场竞争，开始争夺真实世界数据》](../../blogs/%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E5%85%B3%E6%B3%A8%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A1%8C%E4%B8%9A%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%95%B0%E6%8D%AE.md)：保留原有 A 轮、A++ 轮、Noe-0、Toolchain 4 份官网文献，并补充抓取官网《WAIC 2026 亮相公告》（2026-07-18）、《CoMiner 伴随式数采套件规格》（含 100 Hz 帧率、RK3588、8 GB、512 GB/1 TB SSD、日产超千条轨迹）、《关于公司》（核实 2023-11 至 2026-06 七轮完整融资沿革）及《Noematrix Brain》《AnySkill》官方产品页。核查指出 Noe-0 仅公开 Loss 下降指标（10%/20%/100% 配比）却缺失真机任务成功率；RoboPocket 首月数百订单、CoMiner 2026 年 3 月百台交付、漱玉平民大药房具体合作及 noetixrobotics.com 主体关系均维持严格未披露或待核验。
-- [《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)：已复用归档的 arXiv:2610.30991v1 完整 14 页论文 PDF（47,979 字符），逐表核查三专家 MM-DiT、10 目标角色网格（含 4 项基模型任务与 6 项流任务）、约 1,200 小时 / 214,443 回合（RoboCOIN 47,050 + RoboMIND 2.0 140,231 + MolmoAct2-BimanualYAM 27,162）在 48 张 NVIDIA H200 的中训细节，以及 RoboCasa-GR1（56.38% 均值 / 58.9% 峰值 vs LDA 52.11%）、LIBERO（98.1%）、LIBERO-Plus（87.7% 均值 / 相机扰动 96.9% 但机器人初态仅 66.0%）和 AgileX Cobot Magic ALOHA 真机（87.0% 成功率 / 92.3 过程分 vs π0.5 68.5% / DreamZero 30.0% / LDA 15.5%）实测表现。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -74,13 +73,15 @@
   > Robot demonstrations record what the robot saw and what it did. They do not specify how the 3D world changed in between. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← C资本 · 投资 / 领投 · Series A lead（rule_verified/verified）
-- ← 阿里巴巴集团 · 投资 / 领投（rule_verified/verified）
-- ← Sea Limited · 投资 / 领投 · Series A · Series A（rule_verified/verified）
-- → SJTU MVIG · 合作 / 联合研发 · UniFlowWAM joint research [2026-10-22..至今]（rule_verified/verified）
-- ← Prosperity7 Ventures · 投资 / 领投 · Series A follow-on（rule_verified/verified）
-- ← 卢策吾 · 创立 · Co-founder & Chief Scientist（rule_verified/verified）
-- ← 王世全 · 创立 · Co-founder, Legal Rep & Chairman（rule_verified/verified）
-- ← Sequoia China · 投资 / 领投 · Pre-A+ lead（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Noematrix 官网及 WAIC 2026 / Noe-0 公告均未披露 RoboPocket 首月订单量、CoMiner 百台交付实绩、漱玉平民大药房商业营收及单台售价，且 Noe-0 未提供真机绝对任务成功率，仅展示数据量比例对训练损失的影响。（关联：[《穹彻智能再获资本关注：机器人行业的下一场竞争，开始争夺真实世界数据》](../../blogs/%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E5%85%B3%E6%B3%A8%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A1%8C%E4%B8%9A%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%95%B0%E6%8D%AE.md)）
+- `pending_verification`：域名 noetixrobotics.com 与 noematrix.ai 之间无官方隶属或关联声明，保持分立不合并；另无本体手持器 RoboPocket 缺乏高密度触觉/六维力通道，如何无损支撑公司“以力为中心”模型泛化尚缺乏消融实证。（关联：[《穹彻智能再获资本关注：机器人行业的下一场竞争，开始争夺真实世界数据》](../../blogs/%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E5%85%B3%E6%B3%A8%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A1%8C%E4%B8%9A%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%95%B0%E6%8D%AE.md)）
+- `pending_verification`：UniFlowWAM 当前 3D 流中训规模约 1,200 小时（远低于底座 LDA 的 30,000 小时 EI-30k），依赖 Track4World 离线单目伪标签（存在时序方向反转与 SAM 丢失背景噪声），且 ALOHA 真机评测采用每任务独立采集 50 条演示与固定初始条件带测试，多任务统一权重表现及力控紧配合场景尚未验证。 [线索](https://arxiv.org/abs/2610.30991)（关联：[《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)）
+- `unverified_claim`：实体关系入库跳过 (Jialin Tian --produces--\> UniFlowWAM)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)）
+- `unverified_claim`：实体关系入库跳过 (Noematrix --produces--\> UniFlowWAM)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)）
+
+- [《穹彻智能再获资本关注：机器人行业的下一场竞争，开始争夺真实世界数据》](../../blogs/%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E5%85%B3%E6%B3%A8%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A1%8C%E4%B8%9A%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%95%B0%E6%8D%AE.md)：保留原有 A 轮、A++ 轮、Noe-0、Toolchain 4 份官网文献，并补充抓取官网《WAIC 2026 亮相公告》（2026-07-18）、《CoMiner 伴随式数采套件规格》（含 100 Hz 帧率、RK3588、8 GB、512 GB/1 TB SSD、日产超千条轨迹）、《关于公司》（核实 2023-11 至 2026-06 七轮完整融资沿革）及《Noematrix Brain》《AnySkill》官方产品页。核查指出 Noe-0 仅公开 Loss 下降指标（10%/20%/100% 配比）却缺失真机任务成功率；RoboPocket 首月数百订单、CoMiner 2026 年 3 月百台交付、漱玉平民大药房具体合作及 noetixrobotics.com 主体关系均维持严格未披露或待核验。
+- [《上海交大、创智学院、穹彻智能联合发布 UniFlowWAM： 当「流」成为模态》](../../blogs/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md)：已复用归档的 arXiv:2610.30991v1 完整 14 页论文 PDF（47,979 字符），逐表核查三专家 MM-DiT、10 目标角色网格（含 4 项基模型任务与 6 项流任务）、约 1,200 小时 / 214,443 回合（RoboCOIN 47,050 + RoboMIND 2.0 140,231 + MolmoAct2-BimanualYAM 27,162）在 48 张 NVIDIA H200 的中训细节，以及 RoboCasa-GR1（56.38% 均值 / 58.9% 峰值 vs LDA 52.11%）、LIBERO（98.1%）、LIBERO-Plus（87.7% 均值 / 相机扰动 96.9% 但机器人初态仅 66.0%）和 AgileX Cobot Magic ALOHA 真机（87.0% 成功率 / 92.3 过程分 vs π0.5 68.5% / DreamZero 30.0% / LDA 15.5%）实测表现。

@@ -14,17 +14,10 @@
 - 代表成果：作为并列第一作者发表《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》（arXiv:2611.28202v2），提出 AFK-Bench 双时钟基准及事件唤醒式沙盒闭环 Python 控制器调度机制。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → UIUC · 任职 / 隶属（rule_verified/verified）
 
-- `not_disclosed`：论文项目主页已上线但正文未提供可直接拉取的开源代码库地址，且主表除 GPT-6.1 Sol 跑满 3 个随机种子（360 局）外，Claude Opus 5.5、Qwen4-Max、DeepSeek-V4.1-Flash、GLM-5.3-Flash 与 Hy4-flash 均为节省成本仅评测 1 个种子（1 episode/task）。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
-- `pending_verification`：闭环控制器依赖模型编写基于像素颜色/连通域等启发式 Python 代码，在 2D 浏览器游戏表现突出但面对纹理杂乱的 3D 场景尚待验证；此外在敌对实时环境中零重开首局即胜率仅 11.7%（多数胜利依靠失败重开后的控制器迭代），在不可重开的现实高风险控制中适用性受限。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
-- `not_disclosed`：环境构建与数据录制依赖闭源前沿模型（GPT-6.1 Terra / GPT-6.1 Sol 作为 Builder 与主要 Player，Claude Haiku 5.5 贡献 72.53 小时 VLM 轨迹），开源仅发布 4B/9B SFT 策略权重，未验证开源模型独立承担 Builder 的可用率与稳定复现率。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
-- `pending_verification`：VLM Player 采集与 PlayerBench / GameWorld 评测均在「每次决策暂停游戏时钟」设定下进行（100 步预算），未衡量实时无暂停下的时延退化；且微调仅在冻结视觉编码器的 Qwen3.5-4B/9B 上验证 Progress-weighted SFT，未包含基于自建 568 个环境的在线 RL 对照。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
-
-- [《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)：UIUC 与 Georgia Tech 团队在 arXiv:2611.28202v2 指出多模态大模型在「等待模型思考的暂停环境」与「时钟持续推进的实时环境」之间存在巨大落差，症结在于现有视觉脚手架（如 VISTA）每次模型调用至多输出一个动作，既造成动作按模型延迟（GPT-6.1 Sol 中位 6.1 秒）陈旧失效，又耗尽调用预算。团队提出无训练脚手架 AutoPILOT，在保留 VISTA 视觉检查与记忆工具之上新增两类时序委派工具——开环宏（run\_macro）与沙箱闭环 Python 屏幕控制器（python run(api)，约 0.4 秒/步直接读屏决策），并配合 6 类唤醒事件安全交还控制权；同时构建含 120 款网页游戏、按 60 秒无操作探针三分为「敌对实时 / 良性实时 / 回合制」且支持实时与暂停双时钟对照的 AFK-Bench。实验表明，在相同预算（100 次调用 / 2,000 秒 / 2,000 步）下，GPT-6.1 Sol 配合 AutoPILOT 在 AFK-Bench 实时成功率达 68.6%（VISTA 仅 38.3%），在 GameWorld 实时保持 80.0%（VISTA 从暂停 84.1% 骤降至 42.9%），增益跨闭源与开源模型（DeepSeek-V4.1-Flash、GLM-5.3-Flash、Hy4-flash）成立，并以 VISTA 五分之一的 API 成本达成相同最终胜率。
-- [《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)：UIUC 与 UCSB 等机构在 arXiv:2611.24154v1 提出 Game2Player 框架：由 Builder 封装网页游戏并暴露状态探针（state probe）与玩家观测（player observation），联合 VLM Player 与实时运行 Python 策略的 Coding Player 进行「环境—玩家协同开发（Environment-Player Co-Development）」，把玩的过程同时转化为环境除错与轨迹采集。流水线共构建 568 个经验证网页游戏环境、3,436 个任务，录制 15.7K 条轨迹（306.58 小时、经分段过滤重采样得 1.56M 训练样本，其中 Coding Player 占 87.7%、VLM Player 占 12.3%），并留出 50 款游戏（287 任务）组成 PlayerBench。通过 Progress-weighted SFT（进度加权监督微调）训练 Qwen3.5-9B，Game2Player-9B 在 PlayerBench 的进度由 14.3% 提升至 31.2%（成功率 5.2% 升至 15.0%），在外部独立基准 GameWorld 上由 30.0% 提升至 53.1%（成功率 13.5% 升至 29.4%）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -55,6 +48,14 @@
   > Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → UIUC · 任职 / 隶属（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：论文项目主页已上线但正文未提供可直接拉取的开源代码库地址，且主表除 GPT-6.1 Sol 跑满 3 个随机种子（360 局）外，Claude Opus 5.5、Qwen4-Max、DeepSeek-V4.1-Flash、GLM-5.3-Flash 与 Hy4-flash 均为节省成本仅评测 1 个种子（1 episode/task）。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
+- `pending_verification`：闭环控制器依赖模型编写基于像素颜色/连通域等启发式 Python 代码，在 2D 浏览器游戏表现突出但面对纹理杂乱的 3D 场景尚待验证；此外在敌对实时环境中零重开首局即胜率仅 11.7%（多数胜利依靠失败重开后的控制器迭代），在不可重开的现实高风险控制中适用性受限。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
+- `not_disclosed`：环境构建与数据录制依赖闭源前沿模型（GPT-6.1 Terra / GPT-6.1 Sol 作为 Builder 与主要 Player，Claude Haiku 5.5 贡献 72.53 小时 VLM 轨迹），开源仅发布 4B/9B SFT 策略权重，未验证开源模型独立承担 Builder 的可用率与稳定复现率。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
+- `pending_verification`：VLM Player 采集与 PlayerBench / GameWorld 评测均在「每次决策暂停游戏时钟」设定下进行（100 步预算），未衡量实时无暂停下的时延退化；且微调仅在冻结视觉编码器的 Qwen3.5-4B/9B 上验证 Progress-weighted SFT，未包含基于自建 568 个环境的在线 RL 对照。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
+
+- [《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)：UIUC 与 Georgia Tech 团队在 arXiv:2611.28202v2 指出多模态大模型在「等待模型思考的暂停环境」与「时钟持续推进的实时环境」之间存在巨大落差，症结在于现有视觉脚手架（如 VISTA）每次模型调用至多输出一个动作，既造成动作按模型延迟（GPT-6.1 Sol 中位 6.1 秒）陈旧失效，又耗尽调用预算。团队提出无训练脚手架 AutoPILOT，在保留 VISTA 视觉检查与记忆工具之上新增两类时序委派工具——开环宏（run\_macro）与沙箱闭环 Python 屏幕控制器（python run(api)，约 0.4 秒/步直接读屏决策），并配合 6 类唤醒事件安全交还控制权；同时构建含 120 款网页游戏、按 60 秒无操作探针三分为「敌对实时 / 良性实时 / 回合制」且支持实时与暂停双时钟对照的 AFK-Bench。实验表明，在相同预算（100 次调用 / 2,000 秒 / 2,000 步）下，GPT-6.1 Sol 配合 AutoPILOT 在 AFK-Bench 实时成功率达 68.6%（VISTA 仅 38.3%），在 GameWorld 实时保持 80.0%（VISTA 从暂停 84.1% 骤降至 42.9%），增益跨闭源与开源模型（DeepSeek-V4.1-Flash、GLM-5.3-Flash、Hy4-flash）成立，并以 VISTA 五分之一的 API 成本达成相同最终胜率。
+- [《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)：UIUC 与 UCSB 等机构在 arXiv:2611.24154v1 提出 Game2Player 框架：由 Builder 封装网页游戏并暴露状态探针（state probe）与玩家观测（player observation），联合 VLM Player 与实时运行 Python 策略的 Coding Player 进行「环境—玩家协同开发（Environment-Player Co-Development）」，把玩的过程同时转化为环境除错与轨迹采集。流水线共构建 568 个经验证网页游戏环境、3,436 个任务，录制 15.7K 条轨迹（306.58 小时、经分段过滤重采样得 1.56M 训练样本，其中 Coding Player 占 87.7%、VLM Player 占 12.3%），并留出 50 款游戏（287 任务）组成 PlayerBench。通过 Progress-weighted SFT（进度加权监督微调）训练 Qwen3.5-9B，Game2Player-9B 在 PlayerBench 的进度由 14.3% 提升至 31.2%（成功率 5.2% 升至 15.0%），在外部独立基准 GameWorld 上由 30.0% 提升至 53.1%（成功率 13.5% 升至 29.4%）。

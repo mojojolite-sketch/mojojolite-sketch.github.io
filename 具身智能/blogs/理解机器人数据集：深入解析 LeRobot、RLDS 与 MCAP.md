@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 ## 深度拆解与复核
 
-- ==核心结论==：[VideoDB](../entities/companies/VideoDB.md) 工程师 Om Gate 拆解了具身智能最主流的三类数据容器——Hugging Face `LeRobot 3`、`RLDS`（TFRecord/TFDS）与 [Foxglove](../entities/companies/Foxglove.md) `MCAP`——并用三份固定快照的实操代码揭示了从“能读出文件”到“成为合法训练样本”之间最隐蔽的三处工程陷阱：`LeRobot 3` 用共享 Parquet + MP4 取代了 LeRobot 2.0 的单集独立文件，使 `chunk-000` 彻底退化为存储分块而非 Episode 边界，任意裁剪 MP4 都会静默破坏行与图像偏移；`RLDS` 末步即使设了 `is_last=True` 与 `is_terminal=True` 仍可能残存伪数值，按状态转移约定其 Action/Reward/Discount 必须被忽略且终止标志不代表任务成功；`MCAP` 只是纳秒级多时钟消息总线容器，将缺失动作填零会把“未记录”污染成“执行了零控制指令”。本工作台核查认为，三大格式之所以在工业实践中并存且互相转换（如 Voxel51 将 GR00T LeRobot 数据转成 MCAP），根源在于「实时采集录制（Append-only 异构流）」与「百万小时随机抽帧预训练（定步长高并发随机访问）」在存储物理规律上的天然撕裂。
+- ==机器人三大数据容器是什么（核心定义）==：本条目拆解具身智能主流的三类数据容器——Hugging Face `LeRobot 3`（列式 Parquet 表 + 外置共享 MP4 视频流）、`RLDS`（嵌套序列化 TFRecord 分片）与 [Foxglove](../entities/companies/Foxglove.md) `MCAP`（纳秒级多时钟通道时序消息容器）；本工作台核查认为，三大格式并存且频繁互转（如 Voxel51 将 GR00T LeRobot 数据转为 MCAP）的根源在于「实时采集录制（Append-only 异构流）」与「百万小时随机抽帧预训练（定步长高并发随机访问）」在存储物理规律上的天然撕裂。
+- 背景与归属：作者 Om Gate 为视频基础设施初创公司 [VideoDB](../entities/companies/VideoDB.md) 工程师，全文深度嵌入并导流至其浏览器端数据集检视器 `RoboPeek`；全部分析基于三份固定开源快照的可复现脚本与实测字节大小，工程中立度较高。
+- 核心实证与边界：三份固定快照实操揭示了从“能读出文件”到“成为合法训练样本”的三处工程陷阱：① `LeRobot 3` 用共享 Parquet + MP4 取代 2.0 单集独立文件，`chunk-000` 退化为存储分块（不再对应 Episode 边界），任意裁剪 MP4 会静默破坏行与图像偏移；② `RLDS` 末步即使设了 `is_last=True` 与 `is_terminal=True` 仍可能残存伪数值，按状态转移约定其 Action/Reward/Discount 必须忽略，且终止标志与任务成功无必然对应；③ `MCAP` 属于多时钟消息总线容器，将缺失动作盲目填零会把“未记录”污染为“执行了零控制指令”。
 
 #### 一、业务切口与三大格式物理存储机制
 

@@ -7,14 +7,12 @@
 - 关联账号与官方入口：
   - Official Website（RoboStrategy / Andrew Kang）：[机构／作者主页](https://robostrategy.co/) · 登记对象 `digest-publisher-dca0a4f2abc6152c01ed977d` — Andrew Kang 联合创立并任 CEO 的纳斯达克上市封闭式机器人投资基金（FP Strategies LLC 任管理人）。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Dyna Robotics](../companies/Dyna%20Robotics.md) · 投资 / 领投（decision1_verified/verified）
+- → [Path Robotics](../companies/Path%20Robotics.md) · 投资 / 领投（decision1_verified/verified）
+- ← Andrew Kang · 创立 · 创始人兼 CEO（decision1_verified/verified）
 
-- `not_disclosed`：RoboStrategy 原文及官网未公开组合内单家未上市公司（Figure AI、Dyna Robotics、Path Robotics、Apptronik 等）的具体持股比例、公允价值重估方法论细节，亦未列出图 4「路测自动驾驶车辆 0.5M→16M」曲线的具体行业统计口径（L2+ ADAS vs L4）与第三方数据出处。 [线索](https://robostrategy.co/news/the-chatgpt-moment-for-robotics)（关联：[《纳斯达克上市机器人基金创始人：可规模化的机器人商业化场景将从洗衣、搬货开始》](../../blogs/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E4%B8%8A%E5%B8%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E9%87%91%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E5%8F%AF%E8%A7%84%E6%A8%A1%E5%8C%96%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96%E5%9C%BA%E6%99%AF%E5%B0%86%E4%BB%8E%E6%B4%97%E8%A1%A3%E3%80%81%E6%90%AC%E8%B4%A7%E5%BC%80%E5%A7%8B.md)）
-- `not_disclosed`：能力评分表对前沿机器人模型（Dyna 2.1 / Rhoda DVA）各项 1–5 分制评分系作者主观框架归纳，未附带统一基准测试集任务成功率、跨班次人工接管率或 99.9% 工业门槛的第三方审计样本。 [线索](https://robostrategy.co/news/the-chatgpt-moment-for-robotics)（关联：[《纳斯达克上市机器人基金创始人：可规模化的机器人商业化场景将从洗衣、搬货开始》](../../blogs/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E4%B8%8A%E5%B8%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E9%87%91%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E5%8F%AF%E8%A7%84%E6%A8%A1%E5%8C%96%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96%E5%9C%BA%E6%99%AF%E5%B0%86%E4%BB%8E%E6%B4%97%E8%A1%A3%E3%80%81%E6%90%AC%E8%B4%A7%E5%BC%80%E5%A7%8B.md)）
-
-- [《纳斯达克上市机器人基金创始人：可规模化的机器人商业化场景将从洗衣、搬货开始》](../../blogs/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E4%B8%8A%E5%B8%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E9%87%91%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E5%8F%AF%E8%A7%84%E6%A8%A1%E5%8C%96%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96%E5%9C%BA%E6%99%AF%E5%B0%86%E4%BB%8E%E6%B4%97%E8%A1%A3%E3%80%81%E6%90%AC%E8%B4%A7%E5%BC%80%E5%A7%8B.md)：已穿透核验 Andrew Kang 于 2026-10-23 在 RoboStrategy 官网发布的 25,494 字符英文原文（robostrategy.co/news/the-chatgpt-moment-for-robotics）及内嵌能力对比表与自动驾驶规模图；核实 RoboStrategy（Nasdaq: BOT，2026-05-11 上市，截至 2026-10-31 净资产 \$288.97M、每股 NAV \$11.80）官网在册持仓（Figure AI、Dyna Robotics、Path Robotics、Apptronik 等）与正文重点案例高度重叠，核验 Figure 200+ 小时分拣直播与 Rhoda AI \$450M A 轮（DVA 架构），并纠偏正文 Path Robotics \$600M 合同口径（实为 HII 与 Path/GrayMatter 7 年最高 \$900M 联合绩效框架）与图 4 自动驾驶 1,600 万辆混用 L2/L2+ ADAS 与 L4 无人车队的分母错位。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,8 +32,11 @@
   > Rewind to November 30, 2022. OpenAI releases ChatGPT. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Dyna Robotics](../companies/Dyna%20Robotics.md) · 投资 / 领投（decision1_verified/verified）
-- → [Path Robotics](../companies/Path%20Robotics.md) · 投资 / 领投（decision1_verified/verified）
-- ← Andrew Kang · 创立 · 创始人兼 CEO（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：RoboStrategy 原文及官网未公开组合内单家未上市公司（Figure AI、Dyna Robotics、Path Robotics、Apptronik 等）的具体持股比例、公允价值重估方法论细节，亦未列出图 4「路测自动驾驶车辆 0.5M→16M」曲线的具体行业统计口径（L2+ ADAS vs L4）与第三方数据出处。 [线索](https://robostrategy.co/news/the-chatgpt-moment-for-robotics)（关联：[《纳斯达克上市机器人基金创始人：可规模化的机器人商业化场景将从洗衣、搬货开始》](../../blogs/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E4%B8%8A%E5%B8%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E9%87%91%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E5%8F%AF%E8%A7%84%E6%A8%A1%E5%8C%96%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96%E5%9C%BA%E6%99%AF%E5%B0%86%E4%BB%8E%E6%B4%97%E8%A1%A3%E3%80%81%E6%90%AC%E8%B4%A7%E5%BC%80%E5%A7%8B.md)）
+- `not_disclosed`：能力评分表对前沿机器人模型（Dyna 2.1 / Rhoda DVA）各项 1–5 分制评分系作者主观框架归纳，未附带统一基准测试集任务成功率、跨班次人工接管率或 99.9% 工业门槛的第三方审计样本。 [线索](https://robostrategy.co/news/the-chatgpt-moment-for-robotics)（关联：[《纳斯达克上市机器人基金创始人：可规模化的机器人商业化场景将从洗衣、搬货开始》](../../blogs/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E4%B8%8A%E5%B8%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E9%87%91%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E5%8F%AF%E8%A7%84%E6%A8%A1%E5%8C%96%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96%E5%9C%BA%E6%99%AF%E5%B0%86%E4%BB%8E%E6%B4%97%E8%A1%A3%E3%80%81%E6%90%AC%E8%B4%A7%E5%BC%80%E5%A7%8B.md)）
+
+- [《纳斯达克上市机器人基金创始人：可规模化的机器人商业化场景将从洗衣、搬货开始》](../../blogs/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E4%B8%8A%E5%B8%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E9%87%91%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E5%8F%AF%E8%A7%84%E6%A8%A1%E5%8C%96%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A%E5%8C%96%E5%9C%BA%E6%99%AF%E5%B0%86%E4%BB%8E%E6%B4%97%E8%A1%A3%E3%80%81%E6%90%AC%E8%B4%A7%E5%BC%80%E5%A7%8B.md)：已穿透核验 Andrew Kang 于 2026-10-23 在 RoboStrategy 官网发布的 25,494 字符英文原文（robostrategy.co/news/the-chatgpt-moment-for-robotics）及内嵌能力对比表与自动驾驶规模图；核实 RoboStrategy（Nasdaq: BOT，2026-05-11 上市，截至 2026-10-31 净资产 \$288.97M、每股 NAV \$11.80）官网在册持仓（Figure AI、Dyna Robotics、Path Robotics、Apptronik 等）与正文重点案例高度重叠，核验 Figure 200+ 小时分拣直播与 Rhoda AI \$450M A 轮（DVA 架构），并纠偏正文 Path Robotics \$600M 合同口径（实为 HII 与 Path/GrayMatter 7 年最高 \$900M 联合绩效框架）与图 4 自动驾驶 1,600 万辆混用 L2/L2+ ADAS 与 L4 无人车队的分母错位。

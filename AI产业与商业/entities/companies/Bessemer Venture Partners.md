@@ -14,14 +14,15 @@
 - 近期核心动态：合伙人 Talia Goldberg（2019 年以 28 岁成为该机构史上最年轻合伙人）于 2026-11-03 代表机构领投生成式媒体推理云 [Fal \$1.3B F 轮融资](https://www.bvp.com/atlas/investing-in-fal-the-generative-media-company)（投后估值 \$16B）并加入董事会。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Discord · 投资 / 领投 · Investor（rule_verified/verified）
+- → ServiceTitan · 投资 / 领投 · Early & Growth Investor（rule_verified/verified）
+- ← Talia Goldberg · 任职 / 隶属 · Partner（rule_verified/verified）
+- → Perplexity · 投资 / 领投 · Investor（rule_verified/verified）
+- → [Perceptron](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Perceptron.md) · 投资 / 领投 · Lead · Early（rule_verified/verified）
+- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
 
-- `unavailable`：Fal 官方博客、Bessemer Atlas 备忘录与 TechCrunch 报道全文 HTML 未在本地沙箱直接抓回，当前一手归档以联网检索核验事实文本存证；两轮融资具体优先股条款及 Nvidia 算力采购关联交易条款未公开。 [线索](https://fal.ai/blog/the-work-and-the-people-behind-the-build)（关联：[《AI Inference Startup Fal Raises \$1.3B Series F (\$1.65B Combined) at \$16B Valuation》](../../blogs/AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md)）
-- `not_disclosed`：Fal 超 \$800M 年化收入（ARR）未披露完整财年经审计 GAAP 营收、分业务综合毛利率精确值、净收入留存率（NDR）及 Adobe、Canva、Shopify、Perplexity 单客户营收集中度。（关联：[《AI Inference Startup Fal Raises \$1.3B Series F (\$1.65B Combined) at \$16B Valuation》](../../blogs/AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md)）
-
-- [《AI Inference Startup Fal Raises \$1.3B Series F (\$1.65B Combined) at \$16B Valuation》](../../blogs/AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md)：完成 Fal \$1.3B Series F（E+F 累计 \$1.65B、估值半年由 \$8B 翻倍至 \$16B）一手溯源，登记 Fal 官方博客、领投方 Bessemer Venture Partners 投资备忘录及 TechCrunch 原文直链；读取 Fal 与 Bessemer 主体档案补充同业横向对比（Fireworks AI / Baseten / Modal）及与 Tigris Data/Dropbox 的多云存储协同，并写入完整本体关系边。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,11 +40,11 @@
   > - Bessemer Venture Partners led Fal's \$1.3 billion Series F round at a \$16 billion valuation, with partner Talia Goldberg joining Fal's board. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Discord · 投资 / 领投 · Investor（rule_verified/verified）
-- → ServiceTitan · 投资 / 领投 · Early & Growth Investor（rule_verified/verified）
-- ← Talia Goldberg · 任职 / 隶属 · Partner（rule_verified/verified）
-- → Perplexity · 投资 / 领投 · Investor（rule_verified/verified）
-- → [Perceptron](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Perceptron.md) · 投资 / 领投 · Lead · Early（rule_verified/verified）
-- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Fal 官方博客、Bessemer Atlas 备忘录与 TechCrunch 报道全文 HTML 未在本地沙箱直接抓回，当前一手归档以联网检索核验事实文本存证；两轮融资具体优先股条款及 Nvidia 算力采购关联交易条款未公开。 [线索](https://fal.ai/blog/the-work-and-the-people-behind-the-build)（关联：[《AI Inference Startup Fal Raises \$1.3B Series F (\$1.65B Combined) at \$16B Valuation》](../../blogs/AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md)）
+- `not_disclosed`：Fal 超 \$800M 年化收入（ARR）未披露完整财年经审计 GAAP 营收、分业务综合毛利率精确值、净收入留存率（NDR）及 Adobe、Canva、Shopify、Perplexity 单客户营收集中度。（关联：[《AI Inference Startup Fal Raises \$1.3B Series F (\$1.65B Combined) at \$16B Valuation》](../../blogs/AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md)）
+
+- [《AI Inference Startup Fal Raises \$1.3B Series F (\$1.65B Combined) at \$16B Valuation》](../../blogs/AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md)：完成 Fal \$1.3B Series F（E+F 累计 \$1.65B、估值半年由 \$8B 翻倍至 \$16B）一手溯源，登记 Fal 官方博客、领投方 Bessemer Venture Partners 投资备忘录及 TechCrunch 原文直链；读取 Fal 与 Bessemer 主体档案补充同业横向对比（Fireworks AI / Baseten / Modal）及与 Tigris Data/Dropbox 的多云存储协同，并写入完整本体关系边。

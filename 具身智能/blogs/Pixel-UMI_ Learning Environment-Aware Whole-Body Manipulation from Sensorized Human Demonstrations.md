@@ -26,7 +26,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 深度拆解与复核
 
-==场景与利益披露==：本文《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》（arXiv:2611.03647，2026-11 发布，本库索引日期 2026-11-06）由卡内基梅隆大学（CMU）Jason Jingzhou Liu、Tony Tao、Deepak Pathak 与 Ruslan Salakhutdinov 联合发表，与另一篇硬件系统论文 Pixel（arXiv:2611.03648）同期开源配套。作为学术团队验证「自研硬件 + 传感人类示范」耦合闭环的代表作，其结论天然锚定在硬件外貌与视角同构的前提之下。
+- ==Pixel-UMI 是什么（核心定义）==：CMU 团队提出的传感人类示范驱动全身移动操作策略管线，通过环境感知重定向（EAR，基于离线 3D 重建几何约束求解无碰撞全身关节与底盘目标）、延迟校准动作分配、重定向误差感知掩码（REAM）及在线 DAgger 纠偏，将传统桌面 UMI 的末端轨迹映射扩展至具备运动学冗余的轮式双臂全身操作。
+- 背景与归属：场景与利益披露：论文《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》（arXiv:2611.03647，2026-11 发布，本库索引日期 2026-11-06）由卡内基梅隆大学（CMU）Jason Jingzhou Liu、Tony Tao、Deepak Pathak 与 Ruslan Salakhutdinov 联合发表，与硬件系统论文 Pixel（arXiv:2611.03648）同期开源配套；作为验证「自研硬件 + 传感人类示范」耦合闭环的学术工作，其结论天然锚定在硬件外貌与视角同构的前提之下。
+- Empirical 核心结果与实证边界：在铰接物体、柔性物体、受限空间伸展、全身避障与富接触双臂协同共 5 类任务上，Pixel-UMI 在整机造价低于 \$15,000 的共设计 Pixel 轮式机器人上取得 87.0% 平均任务进度（按子阶段部分得分加权）。实证边界包括三点：其一，EAR 避障依赖离线静态三维重建，现场障碍物发生位移即丧失避障保证；其二，管线仍保留在线 DAgger 人类真机纠偏，说明开环穿戴示范尚不足以独立跨越富接触力学与摩擦边界；其三，策略架构与 Pixel 硬件外貌及传感形态强绑定。
 
 ### 一、 三大核心机制与实机实验拆解
 

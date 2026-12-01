@@ -16,14 +16,11 @@
 - AI 与开发者基础设施投资脉络：围绕「代理原生软件开发（Agent-Native Development）」、代码库现代化抽象层与数据/算力基础设施布局——领投 [Factory](../companies/Factory.md) \$50M B 轮（2025-09-25，投后估值 \$300M，由 Madison Faulkner 与 Aaron Jacobson 主笔[投资备忘](https://www.nea.com/blog/factory-the-platform-for-agent-native-development)并跟投后续 C 轮与 \$5B 轮），领投金融行情数据基础设施 Databento B 轮（2026-07-09），并于 2026-09-16 官方博客披露投资 AI 推理芯片公司 Positron AI（[nea.com](https://www.nea.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Databento](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Databento.md) · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
+- → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
 
-- `not_disclosed`：Factory 官方及 \$5B 融资新闻稿未披露经审计 ARR（第三方 Dealroom 估测区间为 \$50M–\$100M）、企业业务净毛利率（创始人访谈仅定性自称 margin-positive 且无需自研模型补贴，未给出具体毛利率与多模型抽佣留存），以及金融/大型企业私有仓库上的真实 PR 端到端合并通过率（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
-- `not_disclosed`：Matan Grinberg 在完整逐字稿中披露 token 用量年增超 10 倍、团队在 2026 年由年初 30 人（含 2 名销售）扩至年底 300 人并开展多起并购式招聘，但未公开伦敦/悉尼/东京三地编制分配、已并购初创公司清单及企业客户净留存率（NDR）（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
-
-- [《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)：已完成 Canonical 导读就地二次升级：经 Substack /api/v1/posts 接口取回 50:15（9,869 词 / 55,901 字符）完整公开逐字稿并推翻此前『付费订阅墙后』误判，补充 Matan Grinberg 关于 10x token 增速、团队一年内由 30 人（2 名销售）扩至 300 人与伦敦/悉尼/东京扩张、早期全额退款归零、并购式工程招聘、正毛利与不自研基模论据、OpenAI 切断 Cursor 合同及与 Cognition FDE 路线对比的完整原话，并保留 5 轮融资、Code Review 13 模型基准、Terminal-Bench 4、Sound Ventures 录音前 14 天参投关联及次日 Chris Degnan 倒戈风波核查。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,7 +38,11 @@
   > Factory: The Platform for Agent-Native Development Blog Factory: The Platform for Agent-Native Development by Madison Faulkner and Aaron Jacobson | Sep 25, 2025 “The great opportunity is not beating the latest benchmark – it is in building the enterprise abstraction which enables modernization of codebases. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Databento](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Databento.md) · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
-- → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Factory 官方及 \$5B 融资新闻稿未披露经审计 ARR（第三方 Dealroom 估测区间为 \$50M–\$100M）、企业业务净毛利率（创始人访谈仅定性自称 margin-positive 且无需自研模型补贴，未给出具体毛利率与多模型抽佣留存），以及金融/大型企业私有仓库上的真实 PR 端到端合并通过率（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
+- `not_disclosed`：Matan Grinberg 在完整逐字稿中披露 token 用量年增超 10 倍、团队在 2026 年由年初 30 人（含 2 名销售）扩至年底 300 人并开展多起并购式招聘，但未公开伦敦/悉尼/东京三地编制分配、已并购初创公司清单及企业客户净留存率（NDR）（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
+
+- [《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)：已完成 Canonical 导读就地二次升级：经 Substack /api/v1/posts 接口取回 50:15（9,869 词 / 55,901 字符）完整公开逐字稿并推翻此前『付费订阅墙后』误判，补充 Matan Grinberg 关于 10x token 增速、团队一年内由 30 人（2 名销售）扩至 300 人与伦敦/悉尼/东京扩张、早期全额退款归零、并购式工程招聘、正毛利与不自研基模论据、OpenAI 切断 Cursor 合同及与 Cognition FDE 路线对比的完整原话，并保留 5 轮融资、Code Review 13 模型基准、Terminal-Bench 4、Sound Ventures 录音前 14 天参投关联及次日 Chris Degnan 倒戈风波核查。

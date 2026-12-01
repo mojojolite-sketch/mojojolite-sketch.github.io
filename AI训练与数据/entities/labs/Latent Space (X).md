@@ -7,14 +7,11 @@
 - 关联账号与官方入口：
   - X（Latent Space (X)）：[账号主页](https://x.com/latentspacepod) · 登记对象 `digest-publisher-4332341164ec0a6d209542f3` — 播客更新、Newsletter 与 AI Engineer 大会官方社媒入口。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Shawn Wang · 创立（rule_verified/verified）
+- ← Alessio Fanelli · 创立（rule_verified/verified）
 
-- `not_disclosed`：节目引述 Handshake AI 约一年达成 10 亿美元年化总收入（Gross Annualized Revenue）属总流水口径，其向专家支付的成本结构、净收入（Net Revenue / 毛利率）与约 800 名内部全职团队的薪酬利润率未在本次访谈或官网基准页披露。 [线索](https://latent.space/p/handshake/)（关联：[《深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md)）
-- `not_disclosed`：专访演示的 Project Falcon 投行真实轨迹样本与企业私有保留测试集（Held-out sets）未随 VIALS / ATLAS-Finance 公开集一并开源，且“甘道夫”（Gandalf）自动评分器仅在口头访谈提及 NeurIPS 投稿与 \>90% 人类一致率，尚缺独立公开论文复现实验详情。 [线索](https://joinhandshake.com/research/benchmarks/atlas-finance/)（关联：[《深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md)）
-
-- [《深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md)：已穿透定位至英文原版播客全套一手信源：Latent Space（The AI Engineer Podcast）2026-11-09 发布的 164 分钟深度专访《What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team》（latent.space/p/handshake/，主持人 swyx / Shawn Wang、Vibhu Sapra、RJ Honicky；嘉宾 Garrett Lord、Sahil Bhaiwala、Nishant Ranka、Nick Magazine、Jonas Mueller、Collin Schweiker、Steve Kelling），同时取回 YouTube 原视频（v5IJwVnTxzg）、Spotify 单集（4gWSfgc8tqzh56F51F7D3y）、官方 VTT 逐字稿、全部 RSS Feeds 及 VIALS（arXiv:2608.21357）、CAREBench（arXiv:2606.29685）与 ATLAS-Finance 官方基准主页（含 v1.1 最新榜单）。经核查，Latent Space 尚未列入工作台正式信源库（仅在 podcast-source-discovery 候选表中记录），且库内「AI训练与数据」已有文章为 Punit Arani 个人短评，不构成重复。二手微信公众号《Z Finance》退居触发线索。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,7 +31,11 @@
   > This is our first Latent Space deep dive with an AI data company. In roughly a year, Handshake’s AI training business went from launch to \$1 billion in gross annualized revenue. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Shawn Wang · 创立（rule_verified/verified）
-- ← Alessio Fanelli · 创立（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：节目引述 Handshake AI 约一年达成 10 亿美元年化总收入（Gross Annualized Revenue）属总流水口径，其向专家支付的成本结构、净收入（Net Revenue / 毛利率）与约 800 名内部全职团队的薪酬利润率未在本次访谈或官网基准页披露。 [线索](https://latent.space/p/handshake/)（关联：[《深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md)）
+- `not_disclosed`：专访演示的 Project Falcon 投行真实轨迹样本与企业私有保留测试集（Held-out sets）未随 VIALS / ATLAS-Finance 公开集一并开源，且“甘道夫”（Gandalf）自动评分器仅在口头访谈提及 NeurIPS 投稿与 \>90% 人类一致率，尚缺独立公开论文复现实验详情。 [线索](https://joinhandshake.com/research/benchmarks/atlas-finance/)（关联：[《深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md)）
+
+- [《深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md)：已穿透定位至英文原版播客全套一手信源：Latent Space（The AI Engineer Podcast）2026-11-09 发布的 164 分钟深度专访《What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team》（latent.space/p/handshake/，主持人 swyx / Shawn Wang、Vibhu Sapra、RJ Honicky；嘉宾 Garrett Lord、Sahil Bhaiwala、Nishant Ranka、Nick Magazine、Jonas Mueller、Collin Schweiker、Steve Kelling），同时取回 YouTube 原视频（v5IJwVnTxzg）、Spotify 单集（4gWSfgc8tqzh56F51F7D3y）、官方 VTT 逐字稿、全部 RSS Feeds 及 VIALS（arXiv:2608.21357）、CAREBench（arXiv:2606.29685）与 ATLAS-Finance 官方基准主页（含 v1.1 最新榜单）。经核查，Latent Space 尚未列入工作台正式信源库（仅在 podcast-source-discovery 候选表中记录），且库内「AI训练与数据」已有文章为 Punit Arani 个人短评，不构成重复。二手微信公众号《Z Finance》退居触发线索。

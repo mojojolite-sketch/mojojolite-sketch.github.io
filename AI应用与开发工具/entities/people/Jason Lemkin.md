@@ -14,15 +14,12 @@
 - 研究关注：B2B 软件净收入留存率（NRR）、AI 预算对毛利率的挤压、客户 Vibe Coding 自建替代及人均 ARR 基准变迁（[SaaStr 官网](https://www.saastr.com/) · [X 主页](https://x.com/jasonlk)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Adobe · 任职 / 隶属 · VP of Web Business Services（曾任） [已离任/曾任]（rule_verified/verified）
+- → [SaaStr](../companies/SaaStr.md) · 创立 · Founder & CEO（rule_verified/verified）
+- → EchoSign · 创立 · Co-founder & CEO（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `unavailable`：Danny Postma（HeadshotPro 创始人）2026-11-20 X 原帖（关于退订 HubSpot/Pipedrive、批判 MCP 类似隔柜台递纸条及 41 万浏览/2,000+ 收藏量）因 X 匿名抓站限制未能直接拉取单帖原始文本与互动计数，仅通过多篇行业转引文本交叉互证。 [线索](https://x.com/dannypostmaa)（关联：[《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)）
-- `unavailable`：KeyBanc Capital Markets 第 17 届 AI x Software Benchmark 官网完整 PDF 幻灯片下载页（key.com）在本机连接超时，未能获取 81 家样本的各行业与规模精确分母分布（SaaStr 亦提示部分细分切片仅基于 4–15 份样本，且 KeyBanc PRNewswire 公告与 SaaStr 拆解存在 57% vs 43% 表述差异）。 [线索](https://www.key.com/businesses-institutions/industry-expertise/ai-saas-benchmark-results-download.html)（关联：[《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)）
-- `not_disclosed`：触发稿提及的 Optimizely 2026 年安全事件技术细节与 Jason Lemkin 所投 3 家 \$500–\$1,000/月中小企业前后台智能体公司的具体营收及留存数据未在已取回的一手文本中披露。（关联：[《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)）
-
-- [《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)：已完成对 KeyBanc Capital Markets 第 17 届 AI x Software Benchmark 官方新闻稿（2026-11-13）及 SaaStr（Jason Lemkin）4 篇直接关联一手全文的穿透抓取与口径互证，核实 81 家样本（中位 ARR \$22M）、43% vs PRNewswire 57% 统计口径差异、30/68 家 AI 预算超支与 66% vs 78% 毛利率对比、ICONIQ \$237K vs \$655K 人均基准、Replit 20 分钟替代 Calendly 及 HubSpot 10-Q 净新增腰斩数据；保留 Danny Postma X 单帖原文未匿名拉取、KeyBanc 完整 PDF 幻灯片超时及 Optimizely 安全事件/SMB 前后台智能体标的公司明细未披露三项明确来源缺口，并补齐 Jason Lemkin、Danny Postma、Brian Halligan、Dharmesh Shah、Yamini Rangan 与 HubSpot/Salesforce/SaaStr/HeadshotPro 实体关系边。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -42,8 +39,12 @@
   > KeyBanc Capital Markets just published the 17th edition of its private software benchmark. For years it has been one of the better sources of private B2B data. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Adobe · 任职 / 隶属 · VP of Web Business Services（曾任） [已离任/曾任]（rule_verified/verified）
-- → [SaaStr](../companies/SaaStr.md) · 创立 · Founder & CEO（rule_verified/verified）
-- → EchoSign · 创立 · Co-founder & CEO（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Danny Postma（HeadshotPro 创始人）2026-11-20 X 原帖（关于退订 HubSpot/Pipedrive、批判 MCP 类似隔柜台递纸条及 41 万浏览/2,000+ 收藏量）因 X 匿名抓站限制未能直接拉取单帖原始文本与互动计数，仅通过多篇行业转引文本交叉互证。 [线索](https://x.com/dannypostmaa)（关联：[《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)）
+- `unavailable`：KeyBanc Capital Markets 第 17 届 AI x Software Benchmark 官网完整 PDF 幻灯片下载页（key.com）在本机连接超时，未能获取 81 家样本的各行业与规模精确分母分布（SaaStr 亦提示部分细分切片仅基于 4–15 份样本，且 KeyBanc PRNewswire 公告与 SaaStr 拆解存在 57% vs 43% 表述差异）。 [线索](https://www.key.com/businesses-institutions/industry-expertise/ai-saas-benchmark-results-download.html)（关联：[《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)）
+- `not_disclosed`：触发稿提及的 Optimizely 2026 年安全事件技术细节与 Jason Lemkin 所投 3 家 \$500–\$1,000/月中小企业前后台智能体公司的具体营收及留存数据未在已取回的一手文本中披露。（关联：[《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)）
+
+- [《调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品》](../../blogs/%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md)：已完成对 KeyBanc Capital Markets 第 17 届 AI x Software Benchmark 官方新闻稿（2026-11-13）及 SaaStr（Jason Lemkin）4 篇直接关联一手全文的穿透抓取与口径互证，核实 81 家样本（中位 ARR \$22M）、43% vs PRNewswire 57% 统计口径差异、30/68 家 AI 预算超支与 66% vs 78% 毛利率对比、ICONIQ \$237K vs \$655K 人均基准、Replit 20 分钟替代 Calendly 及 HubSpot 10-Q 净新增腰斩数据；保留 Danny Postma X 单帖原文未匿名拉取、KeyBanc 完整 PDF 幻灯片超时及 Optimizely 安全事件/SMB 前后台智能体标的公司明细未披露三项明确来源缺口，并补齐 Jason Lemkin、Danny Postma、Brian Halligan、Dharmesh Shah、Yamini Rangan 与 HubSpot/Salesforce/SaaStr/HeadshotPro 实体关系边。

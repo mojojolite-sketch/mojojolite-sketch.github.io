@@ -15,14 +15,12 @@
 - 融资情况：已获 Mango Capital、Strange Ventures、Village Global 与 OVO Fund 等机构早期风险投资，具体融资金额公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Ashutosh Trivedi · 创立 · Founder & CEO（rule_verified/verified）
+- ← Mango Capital · 投资 / 领投（rule_verified/verified）
+- ← Village Global · 投资 / 领投（rule_verified/verified）
 
-- `not_disclosed`：VideoDB 原文聚焦单 Episode 检查与底层数据结构解剖，未给出三种格式在千万小时级（10–100 PB）集群顺序/随机读取吞吐量、GPU Dataloader 解码延迟或存储压缩比（对比 AV1 与 Lance/WebDataset）的规模化基准压测数据。（关联：[《理解机器人数据集：深入解析 LeRobot、RLDS 与 MCAP》](../../blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)）
-- `pending_verification`：文中附带的浏览器可视化工具 RoboPeek 对超大规模多视角高码率视频集（如百万小时远程流式加载）的实际前端解析性能与商业开放权限未附独立压测。（关联：[《理解机器人数据集：深入解析 LeRobot、RLDS 与 MCAP》](../../blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)）
-
-- [《理解机器人数据集：深入解析 LeRobot、RLDS 与 MCAP》](../../blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)：完成一手信源核验与分诊：复用 VideoDB 官方工程长文《Understanding robotics datasets: inside LeRobot, RLDS and MCAP》(2026-10-26) 全文及三份可复现 Python 实测脚本与固定版本号，核实 LeRobot v3 共享 MP4 偏移公式、RLDS 末步边界标志语义及 MCAP 原始通道与转换边界；补充对接万卡/PB 级训练 I/O 与随机解码放大分析。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -42,8 +40,11 @@
   > connects rows in Parquet files to camera frames in videos. Episode metadata tells us which rows and video segments belong together. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Ashutosh Trivedi · 创立 · Founder & CEO（rule_verified/verified）
-- ← Mango Capital · 投资 / 领投（rule_verified/verified）
-- ← Village Global · 投资 / 领投（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：VideoDB 原文聚焦单 Episode 检查与底层数据结构解剖，未给出三种格式在千万小时级（10–100 PB）集群顺序/随机读取吞吐量、GPU Dataloader 解码延迟或存储压缩比（对比 AV1 与 Lance/WebDataset）的规模化基准压测数据。（关联：[《理解机器人数据集：深入解析 LeRobot、RLDS 与 MCAP》](../../blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)）
+- `pending_verification`：文中附带的浏览器可视化工具 RoboPeek 对超大规模多视角高码率视频集（如百万小时远程流式加载）的实际前端解析性能与商业开放权限未附独立压测。（关联：[《理解机器人数据集：深入解析 LeRobot、RLDS 与 MCAP》](../../blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)）
+
+- [《理解机器人数据集：深入解析 LeRobot、RLDS 与 MCAP》](../../blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)：完成一手信源核验与分诊：复用 VideoDB 官方工程长文《Understanding robotics datasets: inside LeRobot, RLDS and MCAP》(2026-10-26) 全文及三份可复现 Python 实测脚本与固定版本号，核实 LeRobot v3 共享 MP4 偏移公式、RLDS 末步边界标志语义及 MCAP 原始通道与转换边界；补充对接万卡/PB 级训练 I/O 与随机解码放大分析。

@@ -15,15 +15,11 @@
 - 近期研究与文章聚焦：个人站点 philschmid.de 为 Context Engineering 一手实践首发渠道，近期围绕 Gemini 4 Neon 总结长程编码代理的五层上下文重构策略（简化全局指令、强类型工具 Schema、按需加载 Skills、多模态自检及阶段交接以保全 Prompt Cache）（[个人博客](https://www.philschmid.de/) · [Gemini 4 Neon 长文](https://www.philschmid.de/gemini-4-neon-context-engineering) · [X 主页](https://x.com/_philschmid)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Hugging Face](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/huggingface.md) · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Google Research](../labs/Google%20Research.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）
 
-- `not_disclosed`：Philipp Schmid 原文关于删除冲突规则后思考 Token 下降、准确率提升以及 500k Token 自动压缩阈值均属经验总结，未附带消融评测数据集、Prompt 样本或 Token 账单对比明细。 [线索](https://www.philschmid.de/gemini-4-neon-context-engineering)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
-- `not_disclosed`：Google 官方发布公告与作者长文均未披露 Gemini API 服务端与 Google Antigravity 客户端各自 Context Compaction 的内部摘要策略或缓存命中率衰减曲线。 [线索](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
-- `unavailable`：X 原生网页端依赖客户端动态渲染无法直接抓取完整 HTML，X 原文区块系经 fxtwitter 接口与作者个人站点 philschmid.de 全文交叉核验补全。 [线索](https://x.com/_philschmid/status/2125579472594223340)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
-
-- [《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)：已穿透量子位（QbitAI）二次编译稿（2026-11-28），取回作者 Philipp Schmid 于 2026-11-25 在个人站点 philschmid.de 发布的一手英文全文、X 原帖（status/2125579472594223340 及关联 X Article 2125577971788386305）与 Google 2026-11-18 官方 Gemini 4 Neon 发布公告；补齐作者履历与模型发布关系边，同时显式保留基准消融明细与内部压缩触发阈值未披露缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -45,7 +41,12 @@
   > When you use a coding agent every day, your prompt is only a small part of what the model sees. System instructions, tool definitions, skills, and past turns fill the rest of the context window. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Hugging Face](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/huggingface.md) · 任职 / 隶属 · Technical Lead & Director of Developer Relations（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Google Research](../labs/Google%20Research.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Philipp Schmid 原文关于删除冲突规则后思考 Token 下降、准确率提升以及 500k Token 自动压缩阈值均属经验总结，未附带消融评测数据集、Prompt 样本或 Token 账单对比明细。 [线索](https://www.philschmid.de/gemini-4-neon-context-engineering)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
+- `not_disclosed`：Google 官方发布公告与作者长文均未披露 Gemini API 服务端与 Google Antigravity 客户端各自 Context Compaction 的内部摘要策略或缓存命中率衰减曲线。 [线索](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
+- `unavailable`：X 原生网页端依赖客户端动态渲染无法直接抓取完整 HTML，X 原文区块系经 fxtwitter 接口与作者个人站点 philschmid.de 全文交叉核验补全。 [线索](https://x.com/_philschmid/status/2125579472594223340)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
+
+- [《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)：已穿透量子位（QbitAI）二次编译稿（2026-11-28），取回作者 Philipp Schmid 于 2026-11-25 在个人站点 philschmid.de 发布的一手英文全文、X 原帖（status/2125579472594223340 及关联 X Article 2125577971788386305）与 Google 2026-11-18 官方 Gemini 4 Neon 发布公告；补齐作者履历与模型发布关系边，同时显式保留基准消融明细与内部压缩触发阈值未披露缺口。

@@ -20,29 +20,50 @@
   - 流动性与表外承诺：截至 2026-09-30 现金及有价证券 \$1,316.5 亿（总流动性 \$1,466 亿）；延续至 2045 年的算力与基础设施租赁/采购承诺总额 \$8,954 亿（未来 12 个月到期约 \$700 亿，\$2,138 亿 附融资或电力先决条件）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Anthropic 路演纪要全文+PPT》
+- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
+- ← SpaceX.AI LLC · 供应 / 服务 · Up to \$120.5B NVIDIA GPU compute agreement（rule_verified/verified）
+- ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- ← Micron Technology · 投资 / 领投 · \$1.0B（rule_verified/verified）
+- ← Microsoft · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
+- ← TSMC Partners · 投资 / 领投 · \$500M（rule_verified/verified）
+- → AIG · 供应 / 服务 · insurance\_underwriting（rule_verified/verified）
+- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
+- ← [Situational Awareness LP](../funds/Situational%20Awareness%20LP.md) · 投资 / 领投（rule_verified/verified）
+- → Accenture · 合作 / 联合研发 · enterprise\_distribution\_and\_cyber\_ai（rule_verified/verified）
+- ← [Akamai Technologies, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Akamai.md) · 供应 / 服务 · 7-year \$11.6B dedicated CPU commitment（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← Microsoft · 供应 / 服务 · 至少 449 亿美元 Azure 算力（rule_verified/verified）
+- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+- ← Fluidstack · 供应 / 服务（rule_verified/verified）
+- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- ← [METR](../labs/METR.md) · 合作 / 联合研发 · independent\_rd\_acceleration\_audit（rule_verified/verified）
+- ← Alphabet · 投资 / 领投 · 100 亿美元 Class N 战略私募（rule_verified/verified）
+- ← Micron Technology · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
+- ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
+- ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
+- ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
+- ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
+- ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
+- ← Microsoft · 投资 / 领投 · \$1.0B（rule_verified/verified）
+- ← [Akamai Technologies, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Akamai.md) · 7 年 \$11.6B 专用 CPU 集群 + Agent 沙盒（human_certified/verified）
+- ← [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 供应 / 服务 · \$110.0B（rule_verified/verified）
+- ← Google Cloud · 供应 / 服务 · \>=\$121.3B cloud/TPU commitment（rule_verified/verified）
+- ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
+- ← Dario Amodei · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
+- ← Micron · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
+- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
+- ← [SpaceX](../companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
+- ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
+- ← Tom Brown · 创立 · Chief Compute Officer & Co-Founder（rule_verified/verified）
+- ← Fluidstack · 供应 / 服务 · Colocation & data center development services（rule_verified/verified）
+- ← Daniela Amodei · 创立 · President & Co-Founder（rule_verified/verified）
+- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← Jared Kaplan · 创立 · Chief Science Officer & Co-Founder（rule_verified/verified）
+- → Bristol Myers Squibb · 供应 / 服务 · enterprise\_ai\_deployment（rule_verified/verified）
 
-- Anthropic要上市了，AI era的阶段性高潮还是周期性顶部？ 基本沿用原文就行了，他们转载得很忠实
-
-关联文章：[《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
-
-> 追查结论摘要：一手信源穿透：Anthropic, PBC 拟议 IPO 投资者路演视频实录与 57 页演示文稿（2026-11-10 正式启动，全长 42 分 43 秒、11 个章节）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2，CIK 0002130357） 与后续 2026-11-17 Amendment No. 3（见 Anthropic CIK 0002130357 档案，拟挂牌代码 NASDAQ: ANT）。转载号 PodsAI 仅作为触发线…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
-- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
-- `not_disclosed`：Form S-1/A Amendment No. 3 公开正文未逐家点名部分保密电力/基础设施合同对手方（如站内已交叉核验的 Akamai 7 年 \$116 亿 CPU 合约与 OnePWR 1.7 GW 燃机排产协议在合并承诺总额中汇总列示），且最终 IPO 定价结果与绿鞋行使规模待上市定价后最终招股书（424B4）披露。 [线索](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)（关联：[《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》](../../blogs/Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)）
-- `unavailable`：触发转载稿已包含第 1–53 页路演 PPT 高清原图（1285×722，已全部本地化归档并原位嵌入导读），但文末在『幻灯片 53/5』处截断、未包含最后第 54–57 页幻灯片，且官方 57 页原始矢量 PDF 演示文稿尚未作为独立可直链附件公开下载（核心财务报表、利润率调节与算力承诺分期已结合第 45–53 页 PPT 原图与同日提交的 SEC Form S-1/A 完整核实）。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002130357)（关联：[《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)）
-- `unavailable`：触发文章引用Bloomberg Law报道称OpenAI 2026年9月年化收入达700亿美元；公开财经报道后续澄清OpenAI标准净会计年化运行率约500亿美元，700亿美元对应年末预测或总计费标准化口径。因Bloomberg Law付费报道原文未完整抓回，OpenAI精确季度净/总计费拆解待补。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
-- `not_disclosed`：InvestRockRoll原文假设2026年全球A/B/C/D四象限底座成本池合计13.3万亿美元，并自行设定2035年渗透率与20%-30%模型层留存率以推导1.479万亿美元闭源模型收入，原文未披露该13.3万亿分项的底层劳工统计与外包口径校准表。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
-
-- [《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。
-- [《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》](../../blogs/Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)：Anthropic, PBC (CIK 0002130357, File No. 333-299633) 于 2026-11-17 提交 SEC Form S-1/A Amendment No. 3 (anthropicpbc-sx1ax3.htm)，维持 \$70.00–\$78.00/股定价与 825,000,000 股 Class A 发行规模及 \$260 亿 Class N 同步私募（合并净募资 \$846 亿），披露截至 2026-09-30 账面现金及短投 \$1,318.45 亿、表外采购与租赁承诺总额约 \$9,009 亿、FY2023–9M26 损益表及五重治理权架构，并补齐 Anthropic 官网与 SEC EDGAR 主体归档及本体关系边。
-- [《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)：主信源穿透至 Anthropic, PBC 于 2026-11-10 启动的官方 IPO 投资者路演视频实录（42分43秒，11个章节，57页幻灯片）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2, CIK 0002130357）与 11-17 Amendment No. 3；路演中管理层与站台客户（BMS、埃森哲、AIG）表述具有明确公开发行募资激励，全部经营与财务主张均对照法定报表附注交叉核对并关联 OpenAI/Akamai/云厂商本体关系。
-- [《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)：完成触发博客 InvestRockRoll（《前沿闭源模型的市场能有多大、渗透能有多快》）全文拆解：以Gartner 2026-07-27全球IT支出报告与Anthropic 2026-11-17 Form S-1/A-3为基准，核查13.3万亿美元四象限替代池与2035年1.479万亿美元闭源模型收入模型的宏观分母边界、OpenAI净/总口径差及算力毛利约束。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -118,46 +139,26 @@
   > - Issuer & Corporate Form: Anthropic, PBC (a Delaware Public Benefit Corporation). - Proposed Exchange & Ticker: Nasdaq Global Select Market — Symbol: ANT. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
-- ← SpaceX.AI LLC · 供应 / 服务 · Up to \$120.5B NVIDIA GPU compute agreement（rule_verified/verified）
-- ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
-- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
-- ← Micron Technology · 投资 / 领投 · \$1.0B（rule_verified/verified）
-- ← Microsoft · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
-- ← TSMC Partners · 投资 / 领投 · \$500M（rule_verified/verified）
-- → AIG · 供应 / 服务 · insurance\_underwriting（rule_verified/verified）
-- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
-- ← [Situational Awareness LP](../funds/Situational%20Awareness%20LP.md) · 投资 / 领投（rule_verified/verified）
-- → Accenture · 合作 / 联合研发 · enterprise\_distribution\_and\_cyber\_ai（rule_verified/verified）
-- ← [Akamai Technologies, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Akamai.md) · 供应 / 服务 · 7-year \$11.6B dedicated CPU commitment（rule_verified/verified）
-- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
-- ← Microsoft · 供应 / 服务 · 至少 449 亿美元 Azure 算力（rule_verified/verified）
-- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
-- ← Fluidstack · 供应 / 服务（rule_verified/verified）
-- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
-- ← [METR](../labs/METR.md) · 合作 / 联合研发 · independent\_rd\_acceleration\_audit（rule_verified/verified）
-- ← Alphabet · 投资 / 领投 · 100 亿美元 Class N 战略私募（rule_verified/verified）
-- ← Micron Technology · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
-- ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
-- ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
-- ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
-- ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
-- ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
-- ← Microsoft · 投资 / 领投 · \$1.0B（rule_verified/verified）
-- ← [Akamai Technologies, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Akamai.md) · 7 年 \$11.6B 专用 CPU 集群 + Agent 沙盒（human_certified/verified）
-- ← [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 供应 / 服务 · \$110.0B（rule_verified/verified）
-- ← Google Cloud · 供应 / 服务 · \>=\$121.3B cloud/TPU commitment（rule_verified/verified）
-- ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
-- ← Dario Amodei · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
-- ← Micron · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
-- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
-- ← [SpaceX](../companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
-- ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
-- ← Tom Brown · 创立 · Chief Compute Officer & Co-Founder（rule_verified/verified）
-- ← Fluidstack · 供应 / 服务 · Colocation & data center development services（rule_verified/verified）
-- ← Daniela Amodei · 创立 · President & Co-Founder（rule_verified/verified）
-- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
-- ← Jared Kaplan · 创立 · Chief Science Officer & Co-Founder（rule_verified/verified）
-- → Bristol Myers Squibb · 供应 / 服务 · enterprise\_ai\_deployment（rule_verified/verified）
+### 💬 追问与核查：《Anthropic 路演纪要全文+PPT》
+
+- Anthropic要上市了，AI era的阶段性高潮还是周期性顶部？ 基本沿用原文就行了，他们转载得很忠实
+
+关联文章：[《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
+
+> 追查结论摘要：一手信源穿透：Anthropic, PBC 拟议 IPO 投资者路演视频实录与 57 页演示文稿（2026-11-10 正式启动，全长 42 分 43 秒、11 个章节）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2，CIK 0002130357） 与后续 2026-11-17 Amendment No. 3（见 Anthropic CIK 0002130357 档案，拟挂牌代码 NASDAQ: ANT）。转载号 PodsAI 仅作为触发线…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `not_disclosed`：Form S-1/A Amendment No. 3 公开正文未逐家点名部分保密电力/基础设施合同对手方（如站内已交叉核验的 Akamai 7 年 \$116 亿 CPU 合约与 OnePWR 1.7 GW 燃机排产协议在合并承诺总额中汇总列示），且最终 IPO 定价结果与绿鞋行使规模待上市定价后最终招股书（424B4）披露。 [线索](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)（关联：[《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》](../../blogs/Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)）
+- `unavailable`：触发转载稿已包含第 1–53 页路演 PPT 高清原图（1285×722，已全部本地化归档并原位嵌入导读），但文末在『幻灯片 53/5』处截断、未包含最后第 54–57 页幻灯片，且官方 57 页原始矢量 PDF 演示文稿尚未作为独立可直链附件公开下载（核心财务报表、利润率调节与算力承诺分期已结合第 45–53 页 PPT 原图与同日提交的 SEC Form S-1/A 完整核实）。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002130357)（关联：[《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)）
+- `unavailable`：触发文章引用Bloomberg Law报道称OpenAI 2026年9月年化收入达700亿美元；公开财经报道后续澄清OpenAI标准净会计年化运行率约500亿美元，700亿美元对应年末预测或总计费标准化口径。因Bloomberg Law付费报道原文未完整抓回，OpenAI精确季度净/总计费拆解待补。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
+- `not_disclosed`：InvestRockRoll原文假设2026年全球A/B/C/D四象限底座成本池合计13.3万亿美元，并自行设定2035年渗透率与20%-30%模型层留存率以推导1.479万亿美元闭源模型收入，原文未披露该13.3万亿分项的底层劳工统计与外包口径校准表。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
+
+- [《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。
+- [《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》](../../blogs/Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)：Anthropic, PBC (CIK 0002130357, File No. 333-299633) 于 2026-11-17 提交 SEC Form S-1/A Amendment No. 3 (anthropicpbc-sx1ax3.htm)，维持 \$70.00–\$78.00/股定价与 825,000,000 股 Class A 发行规模及 \$260 亿 Class N 同步私募（合并净募资 \$846 亿），披露截至 2026-09-30 账面现金及短投 \$1,318.45 亿、表外采购与租赁承诺总额约 \$9,009 亿、FY2023–9M26 损益表及五重治理权架构，并补齐 Anthropic 官网与 SEC EDGAR 主体归档及本体关系边。
+- [《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)：主信源穿透至 Anthropic, PBC 于 2026-11-10 启动的官方 IPO 投资者路演视频实录（42分43秒，11个章节，57页幻灯片）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2, CIK 0002130357）与 11-17 Amendment No. 3；路演中管理层与站台客户（BMS、埃森哲、AIG）表述具有明确公开发行募资激励，全部经营与财务主张均对照法定报表附注交叉核对并关联 OpenAI/Akamai/云厂商本体关系。
+- [《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)：完成触发博客 InvestRockRoll（《前沿闭源模型的市场能有多大、渗透能有多快》）全文拆解：以Gartner 2026-07-27全球IT支出报告与Anthropic 2026-11-17 Form S-1/A-3为基准，核查13.3万亿美元四象限替代池与2035年1.479万亿美元闭源模型收入模型的宏观分母边界、OpenAI净/总口径差及算力毛利约束。

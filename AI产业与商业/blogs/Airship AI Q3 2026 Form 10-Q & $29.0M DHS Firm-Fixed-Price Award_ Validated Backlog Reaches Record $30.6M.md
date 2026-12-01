@@ -25,11 +25,11 @@ topic_confidence: 0.5044
 
 ## 深度拆解与复核
 
-- 口径与利益：本分析由本工作台直接穿透 Airship AI Holdings, Inc.（NASDAQ: AISP）向 [SEC EDGAR 提交的 Q3 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm)、[2026-11-05 Q3 财报新闻稿](https://ir.airship.ai/news-events/press-releases/detail/54/airship-ai-reports-third-quarter-2026-financial-results)、[2026-10-08 积压订单公告](https://ir.airship.ai/news-events/press-releases/detail/53/airship-ai-secures-1-7-million-in-incremental-software-platform-awards-validated-contract-backlog-expands-to-record-30-6-million) 及 [2026-10-01 DHS 2900万美元中标公告](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) 原文完成核查，属于公司第一方 IR 与法定审计披露口径，不牵涉卖方券商或做多研究机构商业背书。
-
 ### 一、核心机制：联邦边缘物理 AI 的软硬一体化与联邦拨款交付飞轮
 
-Airship AI 的本质不是云端多租户纯 SaaS 订阅商，而是典型的「小团队轻研发 + 联邦执法/国土安全强绑定 + 软硬捆绑一次性项目制交付」公司。==截至 2026 年 Q3 末公司仅 64 名全职员工（含台湾分公司 9 名研发工程师），却凭借 Acropolis 数据管理平台与 Outpost AI / Fortress AI 边缘节点撬动美国国土安全部（DHS）及海关与边境保护局（CBP）的唯一品牌（Brand-Name-Only）固定总价合同，将 2026 Q3 营收同比推升 429% 至 \$6.23M，并囤积出 \$28.3M-\$30.6M 创纪录积压订单==。
+- 主体定位与本次披露内容：Airship AI Holdings, Inc.（NASDAQ: AISP）是一家面向美国联邦执法、国防与国土安全机构的边缘视频与传感器 AI 软硬一体化供应商，核心产品包括 Outpost AI 与 Fortress AI 边缘计算节点、Acropolis 企业级数据管理平台及 Ask Airship 自然语言检索模块。本次分析覆盖公司 2026 年 Q3 季度财报（Form 10-Q）与 2026 年 10 月新获的美国国土安全部（DHS）及海关与边境保护局（CBP）唯一品牌固定总价合同。
+- 来源归属、口径与利益边界：本分析由工作台直接核查 Airship AI 向 [SEC EDGAR 提交的 Q3 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm)、[2026-11-05 Q3 财报新闻稿](https://ir.airship.ai/news-events/press-releases/detail/54/airship-ai-reports-third-quarter-2026-financial-results)、[2026-10-08 积压订单公告](https://ir.airship.ai/news-events/press-releases/detail/53/airship-ai-secures-1-7-million-in-incremental-software-platform-awards-validated-contract-backlog-expands-to-record-30-6-million) 与 [2026-10-01 DHS 2900万美元中标公告](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results)，属于公司第一方 IR 与法定审计披露口径（存在管理层积极展示合同增长的场景动机），不牵涉卖方券商或做多研究机构利益背书。
+- 核心实证结果与商业结构边界：==截至 2026 年 Q3 末，公司以 64 名全职员工（含台湾分公司 9 名研发工程师）实现 Q3 单季营收同比增长 429% 至 \$6.23M，10 月初新增 3 笔合计 \$29.0M 的 DHS 固定总价（FFP）订单后已验证积压订单升至 \$28.3M–\$30.6M；但其收入底座约 75% 为「Product 软硬一体交付 + 首年维保（PCS）」的项目制合同，高度受美国联邦财政年度（9 月 30 日结转）拨款脉冲影响（有别于可平滑复利的云端多租户纯 SaaS ARR 模型）==。
 
 ![Airship AI 26Q3 营收质量与积压转化桥接](assets/airship_ai_26q3_backlog_bridge.svg)
 

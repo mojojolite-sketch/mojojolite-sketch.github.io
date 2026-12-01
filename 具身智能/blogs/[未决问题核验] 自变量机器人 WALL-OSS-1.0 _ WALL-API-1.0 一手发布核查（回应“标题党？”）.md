@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-- 口径与利益披露：本卡片核查对应自变量机器人（X Square Robot，Shenzhen-based，创始人兼 CEO 王潜 Qian Wang † Project Lead、CTO 王昊 Hao Wang * Corresponding Author）于 2026-11-23 通过 GlobeNewswire 发布的英文官方通稿及同步上线的官方博客《WALL-OSS-1.0: Understand More, Act Better — A Native Foundation for the Physical World》（x2robot.com/en/blog/wall-oss-1 与中文版 /blog/wall-oss-1；StreetInsider 与 GlobeNewswire 原页面返回 Cloudflare 403 质询，通过官方博客原文、开发者文档及第三方转述交叉核验）。需重点提示两层利益口径：一是自变量自身在 ManipArena 与 X2Real 两项核心基准论文中均为联合署名机构，存在自建跑道自测激励；二是官网通稿将多款尚未开源的旗舰/轻量模型指标与未来路线图并列呈现，容易被二级媒体（如量子位）跨口径混剪。
+- ==WALL-OSS-1.0 / WALL-API-1.0 一手发布核查是什么（核心定义）==：本条目是对自变量机器人（X Square Robot）2026-11-23 发布的 WALL-OSS-1.0 模型家族（含 Lite 4B、Nano 2B、Gen 与 AR）及 WALL-API-1.0 开展的一手代码仓、模型卡与官网文档验真，逐项核查其基于 Qwen3.5 联合预训练（Stage 1 冻结 X-Tokenizer 保持跨本体离散动作建模、Stage 2 衔接 MoT 流匹配 Action Expert 与 RTC）的参数透明度、真实开源范围及真机/仿真榜单口径。
+- 背景与归属：口径与利益披露方面，核查对应自变量机器人（深圳，创始人兼 CEO 王潜 Qian Wang † Project Lead、CTO 王昊 Hao Wang * Corresponding Author）通过 GlobeNewswire 发布的英文通稿及同步上线的官网博客《WALL-OSS-1.0: Understand More, Act Better — A Native Foundation for the Physical World》（x2robot.com/en/blog/wall-oss-1 与中文版 /blog/wall-oss-1；StreetInsider 与 GlobeNewswire 原页因触发 Cloudflare 403 质询，通过官网全文、开发者文档及第三方转述完成交叉核验）。需重点提示两层利益口径：自变量本人同时为 ManipArena 与 X2Real 基准论文的联合署名机构，存在自建跑道自测激励；且官网通稿将尚未释放权重的旗舰模型、轻量版与未来规划路线并置披露，客观上助推了二级媒体（如量子位）的跨口径混剪。
+- Empirical 核心结果与实证边界：截至 2026-11-26 一手复核表明，`WALL-OSS-1.0-Lite`（4B）与 `Nano`（2B）配置及 Stage 1 通用能力保留率（8 项 VLM 基准保持 79.2% 对比 Qwen3.5 基座 79.4%，10M–1B 规模验证动作交叉熵随 FLOPs 幂律缩放）有配置文件及开源工具仓（`xr-harness`、`xinfer`、`x2real` v0.9.0 sim-to-real 相关性 0.84、`policy-space` v0.3.0）实证支撑。实证边界集中在两处硬性缺口：旗舰版 `WALL-OSS-1.0` 的参数量与总预训练小时数官网全程未公开；同时「开源旗舰已释放」与代码仓现状严重背离——`github.com/X-Square-Robot/wall-x` 仍停留在 Wall-X 1.1.0 / `WALL-OSS-0.5`（含 1.0 支持的 PR #128 尚处于 open 未合入状态），Hugging Face 仅挂出 RoboDojo 仿真专用 4B Lite（模型卡写明限 `arx_x5` 双臂 32 步末端位姿且「not validated on real robots」），旗舰、2B Nano、Gen 与 AR 权重截至取证均未向社区开放。
 
 ### 一、直接回应「标题党？」：四大核心维度的实时一手验真（截至 2026-11-26）
 

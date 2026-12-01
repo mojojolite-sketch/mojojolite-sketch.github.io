@@ -14,16 +14,7 @@
 - 关注领域：长期追踪达索系统（Dassault Systèmes）SOLIDWORKS 许可体系、3DEXPERIENCE 云端迁移、AI 虚拟伙伴按量计费规则（Blue Tokens）及云端 CAD 设计数据隐私合规（[SolidBoris 官网](https://solidboris.com/) · [CADChain 官网](https://cadchain.com/) · [Blue Tokens 分析原文](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `unavailable`：达索系统 2026-11-17 Capital Markets Day 完整新闻稿（GlobeNewswire 返回 403 Forbidden、3ds.com 对应新闻路径返回 404）及 11 月 18 日回放逐字稿未取回全文；solidworks.com/solution/ai-tokens 直连超时。CMD 财务指标已通过 SolidBoris 现场引述及外部检索交叉印证，Blue Tokens 条款已直连 3ds.com/store/blue-tokens 验证。 [线索](https://www.globenewswire.com/news-release/2026/11/17/3404259/0/en/dassault-syst%C3%A8mes-2026-capital-markets-day-a-new-industrial-era-a-new-growth-cycle-targeting-double-digit-revenue-and-eps-growth-in-2029.html)（关联：[《Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data》](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)）
-- `not_disclosed`：达索系统 2026 CMD 尚未公布新用量计价模型将覆盖的具体产品线、计费单位、费率标准及正式启动日期，亦未披露 SOLIDWORKS 各 AI Skill 的精确 Blue Token 消耗价目表。 [线索](https://www.3ds.com/store/blue-tokens)（关联：[《Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data》](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)）
-
-- [《Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data》](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)：完成 SolidBoris 全文抓取并穿透对比 Dassault Systèmes 官网 Blue Tokens 商店条款（3ds.com/store/blue-tokens）与 2026 Capital Markets Day 核心目标（\>€8B 营收、€1.80 EPS）；识别出 SolidBoris 作为 CADChain/BORIS 区块链存证插件厂商的导流激励，纠正其 2026 SP3.2 版本门槛差异与遗漏 MARIE 伙伴的盲区，并以固定汇率算术验证 2026→2029 年隐含 CAGR（\>=7.56%）对后置年份高增长的依赖。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)
 
@@ -37,3 +28,13 @@
 
 - Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data（SolidBoris）· [原站](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing) · [本地原件](../../../../raw/954d9de408e223aa158a9b85a5a4b455e69ea032b7a80d0cfc27641ea9185e2f) · 版本 `digest-material-954d9de408e223aa158a9b85a5a4b455e69ea032b7a80d0cfc27641ea9185e2f@1`
   > Dassault Systèmes, the company behind SOLIDWORKS, told investors on 17 November 2026 that it will complement seat-based licences with usage-based models that charge for the work its AI Virtual Companions perform. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：达索系统 2026-11-17 Capital Markets Day 完整新闻稿（GlobeNewswire 返回 403 Forbidden、3ds.com 对应新闻路径返回 404）及 11 月 18 日回放逐字稿未取回全文；solidworks.com/solution/ai-tokens 直连超时。CMD 财务指标已通过 SolidBoris 现场引述及外部检索交叉印证，Blue Tokens 条款已直连 3ds.com/store/blue-tokens 验证。 [线索](https://www.globenewswire.com/news-release/2026/11/17/3404259/0/en/dassault-syst%C3%A8mes-2026-capital-markets-day-a-new-industrial-era-a-new-growth-cycle-targeting-double-digit-revenue-and-eps-growth-in-2029.html)（关联：[《Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data》](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)）
+- `not_disclosed`：达索系统 2026 CMD 尚未公布新用量计价模型将覆盖的具体产品线、计费单位、费率标准及正式启动日期，亦未披露 SOLIDWORKS 各 AI Skill 的精确 Blue Token 消耗价目表。 [线索](https://www.3ds.com/store/blue-tokens)（关联：[《Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data》](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)）
+
+- [《Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data》](../../blogs/Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md)：完成 SolidBoris 全文抓取并穿透对比 Dassault Systèmes 官网 Blue Tokens 商店条款（3ds.com/store/blue-tokens）与 2026 Capital Markets Day 核心目标（\>€8B 营收、€1.80 EPS）；识别出 SolidBoris 作为 CADChain/BORIS 区块链存证插件厂商的导流激励，纠正其 2026 SP3.2 版本门槛差异与遗漏 MARIE 伙伴的盲区，并以固定汇率算术验证 2026→2029 年隐含 CAGR（\>=7.56%）对后置年份高增长的依赖。

@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 针对性追查与回应
 
-- 来源：[arXiv:2609.35761 · DexRoam (CoRL 2026)](https://arxiv.org/abs/2609.35761) · [官方项目主页](https://dexroam.github.io/) · [GitHub: DexRoam](https://github.com/zhourui9813/DexRoam) · [GitHub: Policy-Training](https://github.com/zhourui9813/DexRoam-Policy-Training)
-- 口径与利益披露：论文系香港科技大学（HKUST）、北京智源人工智能研究院（BAAI）、北京大学（PKU HMI Lab）、北京航空航天大学（Beihang）与中国科学院自动化研究所（CASIA）联合发表于 CoRL 2026（Conference on Robot Learning）的研究成果（2026-09-28 提交 arXiv），一作周睿（Rui Zhou）为香港科技大学 2026 级 AI 博士生（师从韩斯睿 Sirui Han 与郭毅可 Yike Guo），此前任智源与北大施柏鑫/张尚杭（Shanghang Zhang）组科研实习生，曾主导或参与 MotionTrans（ICRA 2026）、TwinRL（ACM MM 2026）、STAG-VIO（IROS 2026）与 DexTeleGym；触发线索系《42号电波》对周睿的独家深度访谈，下文所有实验细节、误差分布与代码口径均已回溯 arXiv:2609.35761v1 HTML 全文及双代码仓核实。
-- ==核心结论==：对「这个也有趣」的第一性原理回应——DexRoam 的真正工程价值不在于提出新 VLA 架构，而在于用低成本无追踪器消费级穿戴方案（Meta Quest 3 + ZED Mini 30 Hz 机内双目实时回传），把以往「静态桌面 UMI」难以覆盖的==移动底盘 + 躯干 + 双臂 + 头部 + 五指灵巧手（56 维全身连续动作空间）==耦合示范打通了「本体对齐—DeltaEF 语义对齐—归一化进度重采样」三段式转换链路，在 5 项真机移动灵巧任务上把 GR00T N1.7 成功率从 29% 拉至 56%、π0.5 从 32% 拉至 57%，并将所需真机遥操示范压缩 50%（25 条人机联训打平 50 条纯真机）。但该路线存在两条硬物理红线：一是零真机示范时成功率为 0%，人类示范只提供动作先验而不能取代真机本体落地；二是灵巧手纯位置控制缺少力触觉反馈，与本库已归档 OmniTacTune/MimicTouch、Pixel-UMI 及 Ego4WAM 形成鲜明边界对照。
+- ==DexRoam 是什么（核心定义）==：DexRoam 是一套面向全身移动灵巧操作的人类示范采集与跨本体动作转换框架，采用低成本无追踪器消费级穿戴方案（Meta Quest 3 搭配头戴 ZED Mini 30 Hz 机内双目实时回传），无需外部动捕系统即可采集人类移动示范。通过「本体对齐（以骨盆地面投影建立局部坐标系）—DeltaEF 语义对齐（相邻帧局部相对位姿增量）—归一化进度重采样」三段式链路，系统将人类动作映射至移动底盘 + 躯干 + 双臂 + 头部 + 五指灵巧手（56 维全身连续动作空间），克服了传统静态桌面 UMI 难以覆盖全身移动耦合操作的短板。
+- 背景与归属：口径与利益披露方面，学术原件与双代码仓对应 [arXiv:2609.35761 · DexRoam (CoRL 2026)](https://arxiv.org/abs/2609.35761)、[官方项目主页](https://dexroam.github.io/)、[GitHub: DexRoam](https://github.com/zhourui9813/DexRoam) 与 [GitHub: Policy-Training](https://github.com/zhourui9813/DexRoam-Policy-Training)（2026-09-28 提交）。论文由香港科技大学（HKUST）、北京智源人工智能研究院（BAAI）、北京大学（PKU HMI Lab）、北京航空航天大学（Beihang）与中国科学院自动化研究所（CASIA）联合发表于 CoRL 2026；一作周睿（Rui Zhou）为 HKUST 2026 级博士生（师从韩斯睿 Sirui Han 与郭毅可 Yike Guo，此前在 BAAI 与北大施柏鑫/张尚杭 Shanghang Zhang 组实习并参与 MotionTrans（ICRA 2026）、TwinRL（ACM MM 2026）、STAG-VIO（IROS 2026）与 DexTeleGym），通讯作者为张尚杭与韩斯睿。触发线索源于《42号电波》对周睿的专访，实验数值与对齐实现均已回溯 arXiv:2609.35761v1 HTML 全文及双代码仓核实。
+- Empirical 核心结果与实证边界：针对「这个也有趣」的回应在于，DexRoam 的工程突破集中于消费级全身动作采集与三段对齐转换链路（未提出新的 VLA 模型结构）。在星尘智能 Astribot 移动平台配双 XHand 灵巧手的 5 项真机移动灵巧任务上，混合人类示范使 GR00T N1.7 平均成功率从 29% 升至 56%、π0.5 从 32% 升至 57%，并将所需真机遥操示范压缩 50%（25 条人机联训打平 50 条纯真机）。物理边界体现为两条硬约束——零真机示范时成功率为 0%（人类示范仅提供动作先验，仍须真机本体落地），且灵巧手采用纯位置控制、缺少力触觉反馈（与站内归档的 OmniTacTune/MimicTouch、Pixel-UMI 及 Ego4WAM 形成边界对照）。
 
 ---
 

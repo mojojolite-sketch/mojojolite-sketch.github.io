@@ -14,14 +14,11 @@
 - 研究贡献：参与发表 GR00T N1、DreamGen 与 FLARE 等机器人基础模型与隐式世界模型论文；在 Dream Labs 主导云端共享末端执行器策略接口 Dream-1 API、Lance 列式视频数据血缘与真机服务化评测基建。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [NVIDIA](../companies/NVIDIA.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Dream Labs](../labs/Dream%20Labs.md) · 任职 / 隶属 · Founding Researcher / Dream API Lead（rule_verified/verified）
 
-- `unavailable`：Kaushil Kundalia关于Dream API与机器人研发笔记的原始英文个人博客手记（kaushil.dev）经实测存在TLS握手异常（SSLError）无法直连抓回，SourceMind中文完整译文已归档入库，保留英文原始手记一手链接缺口。（关联：[《离开英伟达到Dream Labs当API负责人后，他发现决定机器人能力的诸多因素中，模型只占很小一部分》](../../blogs/%E7%A6%BB%E5%BC%80%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%B0Dream%20Labs%E5%BD%93API%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%90%8E%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E5%86%B3%E5%AE%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%83%BD%E5%8A%9B%E7%9A%84%E8%AF%B8%E5%A4%9A%E5%9B%A0%E7%B4%A0%E4%B8%AD%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%8F%AA%E5%8D%A0%E5%BE%88%E5%B0%8F%E4%B8%80%E9%83%A8%E5%88%86.md)）
-- `pending_verification`：Kundalia文中关于Dream API为首个面向公众开放的机器人基础模型API的主张（同期存在Pi API及WALL-API-1.0），以及数据管道静默错误对机器人消融实验定量影响比例，保留为研究者手记经验判断，尚未经第三方横向基准复核。（关联：[《离开英伟达到Dream Labs当API负责人后，他发现决定机器人能力的诸多因素中，模型只占很小一部分》](../../blogs/%E7%A6%BB%E5%BC%80%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%B0Dream%20Labs%E5%BD%93API%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%90%8E%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E5%86%B3%E5%AE%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%83%BD%E5%8A%9B%E7%9A%84%E8%AF%B8%E5%A4%9A%E5%9B%A0%E7%B4%A0%E4%B8%AD%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%8F%AA%E5%8D%A0%E5%BE%88%E5%B0%8F%E4%B8%80%E9%83%A8%E5%88%86.md)）
-
-- [《离开英伟达到Dream Labs当API负责人后，他发现决定机器人能力的诸多因素中，模型只占很小一部分》](../../blogs/%E7%A6%BB%E5%BC%80%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%B0Dream%20Labs%E5%BD%93API%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%90%8E%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E5%86%B3%E5%AE%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%83%BD%E5%8A%9B%E7%9A%84%E8%AF%B8%E5%A4%9A%E5%9B%A0%E7%B4%A0%E4%B8%AD%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%8F%AA%E5%8D%A0%E5%BE%88%E5%B0%8F%E4%B8%80%E9%83%A8%E5%88%86.md)：完成来源分诊并保留归档NeurIPS 2015经典论文PDF全文（Hidden Technical Debt in Machine Learning Systems）；新增抓取Dream Labs官方Dream-1技术发布页与dreamlabs-co/dreamlabs SDK开源仓快照；核实kaushil.dev因TLS握手异常无法直接抓回，保留英文原始个人手记链接与Dream API首创性声明缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,7 +38,11 @@
   > D. Sculley, Gary Holt, Daniel Golovin, Eugene Davydov, Todd Phillips \{dsculley,gholt,dgg,edavydov,toddphillips\}@google.com Google, Inc. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [NVIDIA](../companies/NVIDIA.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Dream Labs](../labs/Dream%20Labs.md) · 任职 / 隶属 · Founding Researcher / Dream API Lead（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Kaushil Kundalia关于Dream API与机器人研发笔记的原始英文个人博客手记（kaushil.dev）经实测存在TLS握手异常（SSLError）无法直连抓回，SourceMind中文完整译文已归档入库，保留英文原始手记一手链接缺口。（关联：[《离开英伟达到Dream Labs当API负责人后，他发现决定机器人能力的诸多因素中，模型只占很小一部分》](../../blogs/%E7%A6%BB%E5%BC%80%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%B0Dream%20Labs%E5%BD%93API%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%90%8E%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E5%86%B3%E5%AE%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%83%BD%E5%8A%9B%E7%9A%84%E8%AF%B8%E5%A4%9A%E5%9B%A0%E7%B4%A0%E4%B8%AD%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%8F%AA%E5%8D%A0%E5%BE%88%E5%B0%8F%E4%B8%80%E9%83%A8%E5%88%86.md)）
+- `pending_verification`：Kundalia文中关于Dream API为首个面向公众开放的机器人基础模型API的主张（同期存在Pi API及WALL-API-1.0），以及数据管道静默错误对机器人消融实验定量影响比例，保留为研究者手记经验判断，尚未经第三方横向基准复核。（关联：[《离开英伟达到Dream Labs当API负责人后，他发现决定机器人能力的诸多因素中，模型只占很小一部分》](../../blogs/%E7%A6%BB%E5%BC%80%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%B0Dream%20Labs%E5%BD%93API%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%90%8E%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E5%86%B3%E5%AE%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%83%BD%E5%8A%9B%E7%9A%84%E8%AF%B8%E5%A4%9A%E5%9B%A0%E7%B4%A0%E4%B8%AD%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%8F%AA%E5%8D%A0%E5%BE%88%E5%B0%8F%E4%B8%80%E9%83%A8%E5%88%86.md)）
+
+- [《离开英伟达到Dream Labs当API负责人后，他发现决定机器人能力的诸多因素中，模型只占很小一部分》](../../blogs/%E7%A6%BB%E5%BC%80%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%B0Dream%20Labs%E5%BD%93API%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%90%8E%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E5%86%B3%E5%AE%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%83%BD%E5%8A%9B%E7%9A%84%E8%AF%B8%E5%A4%9A%E5%9B%A0%E7%B4%A0%E4%B8%AD%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%8F%AA%E5%8D%A0%E5%BE%88%E5%B0%8F%E4%B8%80%E9%83%A8%E5%88%86.md)：完成来源分诊并保留归档NeurIPS 2015经典论文PDF全文（Hidden Technical Debt in Machine Learning Systems）；新增抓取Dream Labs官方Dream-1技术发布页与dreamlabs-co/dreamlabs SDK开源仓快照；核实kaushil.dev因TLS握手异常无法直接抓回，保留英文原始个人手记链接与Dream API首创性声明缺口。

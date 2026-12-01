@@ -15,15 +15,10 @@
 - 关键进展：2026 年 11 月（Q1 FY27）签署协议以 \$3.68B 企业价值向 Bending Spoons 出售 Mailchimp（回笼约 \$3.31B 净现金并换取约 \$3.68 亿锁仓股权），聚焦核心金融 AI。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Bending Spoons](../companies/Bending%20Spoons.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
 
-- `not_disclosed`：Intuit Q1 FY27 Form 10-Q Note 14 载明截至 2026-10-31 Mailchimp 尚未重分类为持有待售，未披露具体商誉/无形资产处置减值金额及分拆剔除企业级 SBC 与摊销后的独立 GAAP 净利润 [线索](https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
-- `not_disclosed`：Bending Spoons Form 6-K 未披露 Mailchimp 交割后的具体裁员比例目标、预期重组降本额以及 33.1 亿美元净现金对价在账面现金、13 亿美元定增、新发债与信贷额度之间的精确拆借比例 [线索](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
-- `pending_verification`：Intuit FY27 指引调整幅度是否全因剔除 Mailchimp 收入及盘后股价下跌超 10% 的具体电话会归因尚待核实 Q1 FY27 业绩电话会实录及 2021 年收购 Mailchimp 原始 8-K/10-K 商誉分摊明细 [线索](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
-
-- [《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)：结合用户追问「bendingspoon的新收购」，穿透核查 Bending Spoons Form 6-K、Intuit Form 8-K（d182669d8k.htm）、Intuit Q1 FY27 Form 10-Q（Note 2/5/12/14）及双方官方新闻稿，补全 10-Q 与两份官方 PR 的 publisher\_accounts，精确校准 36.8 亿美元企业价值（33.1 亿净现金 + 3.68 亿固定股数且锁仓 6 个月的 BSP 普通股）与 Mailchimp 64.5% 分部利润率的未分摊费用边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -47,6 +42,12 @@
   > , announced financial results for the first quarter of fiscal 2027, which ended October 31, announced guidance for the second-quarter of fiscal 2027 and updated guidance for the full-year. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Bending Spoons](../companies/Bending%20Spoons.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Intuit Q1 FY27 Form 10-Q Note 14 载明截至 2026-10-31 Mailchimp 尚未重分类为持有待售，未披露具体商誉/无形资产处置减值金额及分拆剔除企业级 SBC 与摊销后的独立 GAAP 净利润 [线索](https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
+- `not_disclosed`：Bending Spoons Form 6-K 未披露 Mailchimp 交割后的具体裁员比例目标、预期重组降本额以及 33.1 亿美元净现金对价在账面现金、13 亿美元定增、新发债与信贷额度之间的精确拆借比例 [线索](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
+- `pending_verification`：Intuit FY27 指引调整幅度是否全因剔除 Mailchimp 收入及盘后股价下跌超 10% 的具体电话会归因尚待核实 Q1 FY27 业绩电话会实录及 2021 年收购 Mailchimp 原始 8-K/10-K 商誉分摊明细 [线索](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
+
+- [《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)：结合用户追问「bendingspoon的新收购」，穿透核查 Bending Spoons Form 6-K、Intuit Form 8-K（d182669d8k.htm）、Intuit Q1 FY27 Form 10-Q（Note 2/5/12/14）及双方官方新闻稿，补全 10-Q 与两份官方 PR 的 publisher\_accounts，精确校准 36.8 亿美元企业价值（33.1 亿净现金 + 3.68 亿固定股数且锁仓 6 个月的 BSP 普通股）与 Mailchimp 64.5% 分部利润率的未分摊费用边界。

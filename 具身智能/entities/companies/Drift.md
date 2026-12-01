@@ -14,14 +14,13 @@
 - 融资与行业发声：早期获 Antler 孵化投资（Pre-seed 轮约 \$400K）；CEO Sanjil Jain 曾就灵巧手与机械臂商业化优先级撰文引发行业关注（[LinkedIn 原帖](https://www.linkedin.com/posts/sanjiljain_myth-robots-fail-because-they-cant-walk-activity-7480662482315833346-I8IV)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Sanjil Jain](../people/Sanjil%20Jain.md) · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← Nikhil Kumar · 创立 · Co-founder & CTO（rule_verified/verified）
+- ← [Sanjil Jain](../people/Sanjil%20Jain.md) · 任职 / 隶属 · Co-Founder & CEO（rule_verified/verified）
+- ← Antler · 投资 / 领投 · Pre-seed（rule_verified/verified）
 
-- `unavailable`：已取得 Sanjil Jain 本人 LinkedIn 公开短帖（Myth - robots fail because they cannot walk properly，1,037 字符）与 Drift 官方团队页（godrift.ai/team）；但微信全文转述的 9 段五维长篇论述（含 17 家灵巧手厂商、LinkerBot 80% 份额、Digit 5 \$8,500/月及 3-4 亿台预测等细节）对应的英文完整原帖未检索到，不能以短帖替代完整原稿。（关联：[《灵巧手和机械臂比人形更重要？从技能复用、市场范围、经济性、部署环境和触觉感知论述》](../../blogs/%E7%81%B5%E5%B7%A7%E6%89%8B%E5%92%8C%E6%9C%BA%E6%A2%B0%E8%87%82%E6%AF%94%E4%BA%BA%E5%BD%A2%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%9F%E4%BB%8E%E6%8A%80%E8%83%BD%E5%A4%8D%E7%94%A8%E3%80%81%E5%B8%82%E5%9C%BA%E8%8C%83%E5%9B%B4%E3%80%81%E7%BB%8F%E6%B5%8E%E6%80%A7%E3%80%81%E9%83%A8%E7%BD%B2%E7%8E%AF%E5%A2%83%E5%92%8C%E8%A7%A6%E8%A7%89%E6%84%9F%E7%9F%A5%E8%AE%BA%E8%BF%B0.md)）
-- `pending_verification`：SourceMind 编译稿中引用的行业转述数据（全球安装约 20,000 台人形机器人的口径、LinkerBot 在高关节灵巧手市场超 80% 份额、Digit 5 租赁价 \$8,500/月与 \$200,000 售价、以及 Noetix Bumi \$1,400 与 Unitree R1 低于 \$6,000）均为二手转述，除宇树 22-DoF 灵巧手 \$6,500 已在站内规格书核实外，其余待对应厂商财报或一手公告复核。（关联：[《灵巧手和机械臂比人形更重要？从技能复用、市场范围、经济性、部署环境和触觉感知论述》](../../blogs/%E7%81%B5%E5%B7%A7%E6%89%8B%E5%92%8C%E6%9C%BA%E6%A2%B0%E8%87%82%E6%AF%94%E4%BA%BA%E5%BD%A2%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%9F%E4%BB%8E%E6%8A%80%E8%83%BD%E5%A4%8D%E7%94%A8%E3%80%81%E5%B8%82%E5%9C%BA%E8%8C%83%E5%9B%B4%E3%80%81%E7%BB%8F%E6%B5%8E%E6%80%A7%E3%80%81%E9%83%A8%E7%BD%B2%E7%8E%AF%E5%A2%83%E5%92%8C%E8%A7%A6%E8%A7%89%E6%84%9F%E7%9F%A5%E8%AE%BA%E8%BF%B0.md)）
-
-- [《灵巧手和机械臂比人形更重要？从技能复用、市场范围、经济性、部署环境和触觉感知论述》](../../blogs/%E7%81%B5%E5%B7%A7%E6%89%8B%E5%92%8C%E6%9C%BA%E6%A2%B0%E8%87%82%E6%AF%94%E4%BA%BA%E5%BD%A2%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%9F%E4%BB%8E%E6%8A%80%E8%83%BD%E5%A4%8D%E7%94%A8%E3%80%81%E5%B8%82%E5%9C%BA%E8%8C%83%E5%9B%B4%E3%80%81%E7%BB%8F%E6%B5%8E%E6%80%A7%E3%80%81%E9%83%A8%E7%BD%B2%E7%8E%AF%E5%A2%83%E5%92%8C%E8%A7%A6%E8%A7%89%E6%84%9F%E7%9F%A5%E8%AE%BA%E8%BF%B0.md)：已复用 Sanjil Jain 本人 LinkedIn 一手短帖（Myth - robots fail because they cannot walk properly，1,037 字符）并新抓取 Drift 官网（https://www.godrift.ai/team 与首页）及浏览其官方博客 RSS 目录核实 CEO 身份、Antler 背景与仿真评测平台定位；但 SourceMind 转述的 9 段完整英文长帖原链（含 17 家手部展商、LinkerBot 80% 份额、Digit 5 \$8,500/月与 Tye Brady 99% 等具体例证）尚未检索到原始完整文本，已保留 unavailable 缺口并用工作台现有数据交叉验证宇树 Dex5-S 与 Boston Dynamics 等分项事实。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -43,9 +42,11 @@
   > Our mission is to see a billion robots in homes and industries by 2035. We're building the intelligence that lets engineers and researchers build reliable robots at that scale. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Sanjil Jain](../people/Sanjil%20Jain.md) · 创立 · Co-Founder & CEO（rule_verified/verified）
-- ← Nikhil Kumar · 创立 · Co-founder & CTO（rule_verified/verified）
-- ← [Sanjil Jain](../people/Sanjil%20Jain.md) · 任职 / 隶属 · Co-Founder & CEO（rule_verified/verified）
-- ← Antler · 投资 / 领投 · Pre-seed（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：已取得 Sanjil Jain 本人 LinkedIn 公开短帖（Myth - robots fail because they cannot walk properly，1,037 字符）与 Drift 官方团队页（godrift.ai/team）；但微信全文转述的 9 段五维长篇论述（含 17 家灵巧手厂商、LinkerBot 80% 份额、Digit 5 \$8,500/月及 3-4 亿台预测等细节）对应的英文完整原帖未检索到，不能以短帖替代完整原稿。（关联：[《灵巧手和机械臂比人形更重要？从技能复用、市场范围、经济性、部署环境和触觉感知论述》](../../blogs/%E7%81%B5%E5%B7%A7%E6%89%8B%E5%92%8C%E6%9C%BA%E6%A2%B0%E8%87%82%E6%AF%94%E4%BA%BA%E5%BD%A2%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%9F%E4%BB%8E%E6%8A%80%E8%83%BD%E5%A4%8D%E7%94%A8%E3%80%81%E5%B8%82%E5%9C%BA%E8%8C%83%E5%9B%B4%E3%80%81%E7%BB%8F%E6%B5%8E%E6%80%A7%E3%80%81%E9%83%A8%E7%BD%B2%E7%8E%AF%E5%A2%83%E5%92%8C%E8%A7%A6%E8%A7%89%E6%84%9F%E7%9F%A5%E8%AE%BA%E8%BF%B0.md)）
+- `pending_verification`：SourceMind 编译稿中引用的行业转述数据（全球安装约 20,000 台人形机器人的口径、LinkerBot 在高关节灵巧手市场超 80% 份额、Digit 5 租赁价 \$8,500/月与 \$200,000 售价、以及 Noetix Bumi \$1,400 与 Unitree R1 低于 \$6,000）均为二手转述，除宇树 22-DoF 灵巧手 \$6,500 已在站内规格书核实外，其余待对应厂商财报或一手公告复核。（关联：[《灵巧手和机械臂比人形更重要？从技能复用、市场范围、经济性、部署环境和触觉感知论述》](../../blogs/%E7%81%B5%E5%B7%A7%E6%89%8B%E5%92%8C%E6%9C%BA%E6%A2%B0%E8%87%82%E6%AF%94%E4%BA%BA%E5%BD%A2%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%9F%E4%BB%8E%E6%8A%80%E8%83%BD%E5%A4%8D%E7%94%A8%E3%80%81%E5%B8%82%E5%9C%BA%E8%8C%83%E5%9B%B4%E3%80%81%E7%BB%8F%E6%B5%8E%E6%80%A7%E3%80%81%E9%83%A8%E7%BD%B2%E7%8E%AF%E5%A2%83%E5%92%8C%E8%A7%A6%E8%A7%89%E6%84%9F%E7%9F%A5%E8%AE%BA%E8%BF%B0.md)）
+
+- [《灵巧手和机械臂比人形更重要？从技能复用、市场范围、经济性、部署环境和触觉感知论述》](../../blogs/%E7%81%B5%E5%B7%A7%E6%89%8B%E5%92%8C%E6%9C%BA%E6%A2%B0%E8%87%82%E6%AF%94%E4%BA%BA%E5%BD%A2%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%9F%E4%BB%8E%E6%8A%80%E8%83%BD%E5%A4%8D%E7%94%A8%E3%80%81%E5%B8%82%E5%9C%BA%E8%8C%83%E5%9B%B4%E3%80%81%E7%BB%8F%E6%B5%8E%E6%80%A7%E3%80%81%E9%83%A8%E7%BD%B2%E7%8E%AF%E5%A2%83%E5%92%8C%E8%A7%A6%E8%A7%89%E6%84%9F%E7%9F%A5%E8%AE%BA%E8%BF%B0.md)：已复用 Sanjil Jain 本人 LinkedIn 一手短帖（Myth - robots fail because they cannot walk properly，1,037 字符）并新抓取 Drift 官网（https://www.godrift.ai/team 与首页）及浏览其官方博客 RSS 目录核实 CEO 身份、Antler 背景与仿真评测平台定位；但 SourceMind 转述的 9 段完整英文长帖原链（含 17 家手部展商、LinkerBot 80% 份额、Digit 5 \$8,500/月与 Tye Brady 99% 等具体例证）尚未检索到原始完整文本，已保留 unavailable 缺口并用工作台现有数据交叉验证宇树 Dex5-S 与 Boston Dynamics 等分项事实。

@@ -14,13 +14,12 @@
 - 融资与供应链策略：已完成 Tiger Global 领投的 \$200M C 轮融资（估值约 \$1.3B）；面对 AI 算力虹吸致手机内存成本暴涨 8 倍的压力，公司与印度 Optiemus 设持股 51.1% 合资公司推进平价品牌 CMF 本土化，并卡位美系 AI 实验室中立终端（见 [David Senra 专访](https://www.davidsenra.com/episode/carl-pei)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Tiger Global Management · 投资 / 领投 · \$200M · Series C Lead（rule_verified/verified）
+- → Optiemus Infracom · 合作 / 联合研发 · CMF India joint venture (51.1% Optiemus)（rule_verified/verified）
+- ← Carl Pei · 创立 · Co-Founder & CEO（rule_verified/verified）
 
-- `not_disclosed`：Carl Pei 在访谈中未披露 Nothing 最新单年度精确营收、毛利率、在手现金月数以及 CMF 分拆印度主体后的具体持股比例与本地研发预算（外部报道披露 Nothing C 轮估值约 13 亿美元且与 Optiemus 设合资公司，本集原声未核对财务报表细节） [线索](https://www.davidsenra.com/episode/carl-pei)（关联：[《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)）
-
-- [《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)：已从 davidsenra.com 补抓并核验 82,729 字符完整播客逐字稿（含 14 个章节时间戳），系统拆解 Carl Pei 从 17 岁赴华南华强北在 eBay 倒卖 MP3（月付 3,000 美元刊登费）、OnePlus 砸手机邀请制实现 10 亿美元零营销启动，到 Nothing 在内存成本暴涨 8 倍失误损失 1 亿美元后转向 CMF 印度本土化与 AI 代理终端卡位的完整商业机制。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,8 +37,10 @@
   > . At 17, he moved to South China and sold MP3 players on eBay, paying \$3,000 a month in listing fees. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Tiger Global Management · 投资 / 领投 · \$200M · Series C Lead（rule_verified/verified）
-- → Optiemus Infracom · 合作 / 联合研发 · CMF India joint venture (51.1% Optiemus)（rule_verified/verified）
-- ← Carl Pei · 创立 · Co-Founder & CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Carl Pei 在访谈中未披露 Nothing 最新单年度精确营收、毛利率、在手现金月数以及 CMF 分拆印度主体后的具体持股比例与本地研发预算（外部报道披露 Nothing C 轮估值约 13 亿美元且与 Optiemus 设合资公司，本集原声未核对财务报表细节） [线索](https://www.davidsenra.com/episode/carl-pei)（关联：[《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)）
+
+- [《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)：已从 davidsenra.com 补抓并核验 82,729 字符完整播客逐字稿（含 14 个章节时间戳），系统拆解 Carl Pei 从 17 岁赴华南华强北在 eBay 倒卖 MP3（月付 3,000 美元刊登费）、OnePlus 砸手机邀请制实现 10 亿美元零营销启动，到 Nothing 在内存成本暴涨 8 倍失误损失 1 亿美元后转向 CMF 印度本土化与 AI 代理终端卡位的完整商业机制。

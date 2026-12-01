@@ -14,17 +14,21 @@
 - 合作与实证：已与波士顿儿童医院、Amgen、Moderna、Novo Nordisk、Sanofi 等机构开展科研与诊断辅助合作。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
+- → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · C 轮参投 · Series C（rule_verified/verified）
+- ← Mark Chen · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
+- ← Hemanth Asirvatham (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
+- ← [Mercor](../companies/Mercor.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
+- → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
+- → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+- ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
+- ← [Baseten](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
+- ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
+- ← [NBER (National Bureau of Economic Research)](../labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
+- ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
 
-- `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
-- `unverified_claim`：实体关系入库跳过 (NBER (National Bureau of Economic Research) --partners\_with--\> OpenAI)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
-- `pending_verification`：OpenAI 自述硬件团队自 2 月起 token 用量增长 23 倍（10 月 1–22 日中位数达 212M tokens/人/日）、BenchCAD 2.0 得分（0.875 vs 0.594）、「newer internal model」具体代号与对数纵轴相对成本比例，以及与 Chip Ganassi Racing、Mazda 的研发效率提升量化指标均未公开基准测试集或第三方审计报告。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
-- `pending_verification`：触发 PDF 中包含硬件团队 Codex 日均用量柱状图与 Mazda 车头气流仿真可视化图像，本次文本核查已核对正文、引语及图注标签，未取得原始仿真 CFD 网格参数与历史月份逐日原始数据表。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
-
-- [《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)：完成 OpenAI《The Future of the Firm》（Hemanth Asirvatham & Elliott Mokski, 2026-10-28）英文一手全文逐段还原、同系列第一篇《The Eternal Complement》（2026-10-01）及作者与哈佛大学 Andrei Shleifer 合著 NBER Working Paper No. 34834《GPT as a Measurement Tool》（2026-02）交叉取证，针对用户批注开展一手英文原件 vs 微信二手译评的制度经济学深度复核（一手英文全文与制度经济学复核），纠正二手评析对「上千道交接缝隙（a thousand seams and handoffs）」与「科斯企业边界比较静态分析」的误读，并揭示原文在隐性知识、语义监控古德哈特定律 2.0、学徒制断代与供应商敲竹杠（Vendor Hold-Up）上的五大深层盲区。
-- [《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)：已穿透核对 OpenAI 2026-11-03 官方文章《Accelerating engineering for the physical world》全文（6,150 字符）及双语原件 PDF（10,716 字符，补充收录工程师引语及图表标签：Grace Lam、Qiong Wang、Jackie Lee、Matthew Ortman、Akihiro Nakata 及硬件团队 212M tokens/人/日均值）。官方自述 23 倍 token 增长、BenchCAD 2.0 得分（0.875 vs 0.594）与未点名内部模型身份保持待核验；结合库内 OpenAI.md、Dassault Systèmes.md、Xometry.md 与 Arda Industries.md 拆解基础模型智能体与工业软件/制造平台的生态边界。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -70,17 +74,14 @@
   > Today, we’re sharing advances in how OpenAI models help engineers design, simulate, and build physical products. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
-- → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · C 轮参投 · Series C（rule_verified/verified）
-- ← Mark Chen · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
-- ← Hemanth Asirvatham (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
-- ← [Mercor](../companies/Mercor.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
-- → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
-- → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
-- ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
-- ← [Baseten](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
-- ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
-- ← [NBER (National Bureau of Economic Research)](../labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
-- ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
+- `unverified_claim`：实体关系入库跳过 (NBER (National Bureau of Economic Research) --partners\_with--\> OpenAI)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
+- `pending_verification`：OpenAI 自述硬件团队自 2 月起 token 用量增长 23 倍（10 月 1–22 日中位数达 212M tokens/人/日）、BenchCAD 2.0 得分（0.875 vs 0.594）、「newer internal model」具体代号与对数纵轴相对成本比例，以及与 Chip Ganassi Racing、Mazda 的研发效率提升量化指标均未公开基准测试集或第三方审计报告。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
+- `pending_verification`：触发 PDF 中包含硬件团队 Codex 日均用量柱状图与 Mazda 车头气流仿真可视化图像，本次文本核查已核对正文、引语及图注标签，未取得原始仿真 CFD 网格参数与历史月份逐日原始数据表。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
+
+- [《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)：完成 OpenAI《The Future of the Firm》（Hemanth Asirvatham & Elliott Mokski, 2026-10-28）英文一手全文逐段还原、同系列第一篇《The Eternal Complement》（2026-10-01）及作者与哈佛大学 Andrei Shleifer 合著 NBER Working Paper No. 34834《GPT as a Measurement Tool》（2026-02）交叉取证，针对用户批注开展一手英文原件 vs 微信二手译评的制度经济学深度复核（一手英文全文与制度经济学复核），纠正二手评析对「上千道交接缝隙（a thousand seams and handoffs）」与「科斯企业边界比较静态分析」的误读，并揭示原文在隐性知识、语义监控古德哈特定律 2.0、学徒制断代与供应商敲竹杠（Vendor Hold-Up）上的五大深层盲区。
+- [《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)：已穿透核对 OpenAI 2026-11-03 官方文章《Accelerating engineering for the physical world》全文（6,150 字符）及双语原件 PDF（10,716 字符，补充收录工程师引语及图表标签：Grace Lam、Qiong Wang、Jackie Lee、Matthew Ortman、Akihiro Nakata 及硬件团队 212M tokens/人/日均值）。官方自述 23 倍 token 增长、BenchCAD 2.0 得分（0.875 vs 0.594）与未点名内部模型身份保持待核验；结合库内 OpenAI.md、Dassault Systèmes.md、Xometry.md 与 Arda Industries.md 拆解基础模型智能体与工业软件/制造平台的生态边界。

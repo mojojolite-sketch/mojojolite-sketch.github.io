@@ -15,34 +15,15 @@
 - 关键进展：2026-09-28 宣布以约 \$82 亿全股票收购李飞飞联合创立的空间智能公司 World Labs（李飞飞随后出任 AMD 执行副总裁兼首席科学家），将 3D 世界模型与具身仿真纳入算力生态（[官网](https://www.amd.com/)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》
+- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
+- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
+- → [Cloudflare, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cloudflare.md) · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
+- → [World Labs](../companies/World%20Labs.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）
+- ← [苏姿丰 (Lisa Su)](../people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) · 任职 / 隶属 · Chair, President & CEO（rule_verified/verified）
+- ← Lisa Su · 任职 / 隶属 · Chair and CEO（decision1_verified/verified）
 
-- 这个世界模型和worldlab是同一个赛道吗
-
-关联文章：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
-
-> 追查结论摘要：直接结论：二者仅在「实时交互式多维空间仿真」上存在局部交集，并非同一个单一赛道。 World Labs 走的是显式三维几何重建与原生 3D 资产导出的空间智能窄深路线（先输出持久化 3DGS / GLB 网格，再接入 Unity、Unreal 或机器人仿真器，并已并入 AMD 算力栈）；而本篇专访呈现的字节世界模型实际上是一套三条线并跑的平台型矩阵，当前优先变现与即将交付的突破口落在自然语言驱动的实时视频流交互（面向 PICO、短剧、游戏与文旅），与具身 VLA / 物理 A…
-
-### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
-
-- corl是啥，含金量高吗，我们有没有收录类似的大会？
-
-关联文章：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)
-
-> 追查结论摘要：三句话直答核心追问：① CoRL（Conference on Robot Learning，机器人学习国际会议） 是 2017 年创刊的机器学习 × 机器人学单轨制顶级会议（OpenReview 双盲公开审稿、PMLR 出版）；② 论文审稿含金量极高（与 RSS 并列具身智能算法/VLA 首发第一梯队，区别于 ICRA/IROS 万人工程硬件展），但本篇李飞飞 × 苏姿丰属于无同行评议的大会炉边谈话，本质是 AMD 宣布 \$8.2B 收购 World Labs（2026-09…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `pending_verification`：原文为《商业分析家》匿名行业专家独家专访，关于字节内部『2026年12月初实时交互实验模型』『300B 物理 AI 大脑研发超两年且 12 月底原动力大会更新可能延后』『年底 2.xT（接近 3T）通用模型与 10T 底座筹备』以及『PICO 新品协同搭载』均无字节跳动或火山引擎官方公开披露证实。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
-- `pending_verification`：专访提及『近期完成对荣耀部分股份的收购，此前买入努比亚部分股份，还在与国资委洽谈』及『博通大芯片待流片、芯原合作三星 6nm/4nm 设计、高通/联发科台积电单卡参数偏弱』属单方匿名陈述；公开可查事实仅见字节豆包与中兴努比亚 M153 手机合作，入股荣耀与芯片流片节点均待工商登记或官方公告核验。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
-- `not_disclosed`：专访未披露『2000多家数据供应商』的筛选留存率与客单价、影视游戏实时仿真业务（米哈游、网易等客户）的真实营收规模与毛利率数值，以及 SpacePro 实时加速芯片的具体算力 TOPS、功耗包络与量产时间表。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
-- `not_disclosed`：CoRL 2026 官方尚未公开李飞飞 × 苏姿丰炉边对谈的完整官方视频录像与逐字英文速记稿；World Labs Atlas 官方技术博客虽给出 Rapidata 1469 Elo 与 15 FPS 指标，但尚未放出完整 arXiv 论文权重及 7 个深度数据集 / 6 个 3DGS 数据集的逐表数值明细。 [线索](https://www.corl.org/program)（关联：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)）
-- `not_disclosed`：AMD 82 亿美元收购 World Labs 预计 2026 年底交割，双方尚未披露 Atlas 世界模型与 AMD ROCm / Ryzen AI / Versal FPGA 在机器人实时控制中间件上的具体软件栈整合时间表与端侧实测功耗延迟参数。 [线索](https://ir.amd.com/news-events/press-releases)（关联：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)）
-
-- [《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)：已定位站内 World Labs（Marble/Atlas、AMD 收购档案）及 PICO/GR00T 2 等既有研究，并穿透检索 World Labs 官网 Atlas/Frameboy 技术博客、AMD 投资者关系完成收购公告、ByteDance Seed 公开模型线（GR-3、Seed3D、Seedance 2.0/2.5）以及原文明确引述对标的蚂蚁集团凌波团队论文（LingBot-World arXiv:2601.20540 与 LingBot-World 2.0 arXiv:2607.07534）。将匿名专访中的未披露内部时间表（12 月实时交互版、300B 物理大脑延后风险、10T 底座）、股权与芯片传闻（荣耀入股、博通与三星 6nm/4nm 流片）显式隔离为 pending\_verification / not\_disclosed 缺口。
-- [《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)：微信原文为公众号「具身纪元」作者 Marilyn Liu 在奥斯汀 CoRL 2026 Day 3 现场的一手旁听速记；本工作台已穿透核实上游 CoRL 2026 官方议程（Yuke Zhu 介绍、李飞飞 Keynote、苏姿丰炉边对谈、Peter Stone 主持）、World Labs 官方 Atlas 技术报告（2026-09-01）及 AMD 约 82 亿美元全股票收购 World Labs 官方交易公告（2026-09-28），并将 CoRL、RSS、ICRA、IROS、Hot Chips、CVF 六大同行评议顶会论文集（role=data）结构化补齐至工作台信源库。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -77,11 +58,31 @@
   > \* Transaction Structure: Definitive agreement for an all-stock acquisition valued at approximately \$8.2 billion. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
-- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
-- → [Cloudflare, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cloudflare.md) · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
-- → [World Labs](../companies/World%20Labs.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）
-- ← [苏姿丰 (Lisa Su)](../people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) · 任职 / 隶属 · Chair, President & CEO（rule_verified/verified）
-- ← Lisa Su · 任职 / 隶属 · Chair and CEO（decision1_verified/verified）
+### 💬 追问与核查：《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》
+
+- 这个世界模型和worldlab是同一个赛道吗
+
+关联文章：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
+
+> 追查结论摘要：字节世界模型矩阵是什么（核心定义）：本篇专访呈现的字节跳动世界模型布局是一套三条线并跑的平台型研发矩阵，将具身 VLA（公开对应 GR-3）、加入空间结构与多模态 3D 数据的多维世界模拟（公开对应 Seed3D），以及自然语言驱动的实时视频流仿真交互拆分为独立节奏。其中当前优先推进的商业突破口落在结合 PICO 头显及短剧、游戏、文旅等场景的实时交互视频流，在研发进度与商业账本上与长周期物理 AI 大脑及 10T 通用底座刻意解耦。
+
+### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
+
+- corl是啥，含金量高吗，我们有没有收录类似的大会？
+
+关联文章：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)
+
+> 追查结论摘要：CoRL 2026 李飞飞 × 苏姿丰对谈（核心定义）：本事件为第 10 届机器人学习国际会议（CoRL 2026）Day 3 主会场特邀演讲与炉边对话，围绕 World Labs 空间智能三维世界模型（Atlas）、具身跨形态演化瓶颈及 AMD 云边异构算力基础设施展开生态协同发布。
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：原文为《商业分析家》匿名行业专家独家专访，关于字节内部『2026年12月初实时交互实验模型』『300B 物理 AI 大脑研发超两年且 12 月底原动力大会更新可能延后』『年底 2.xT（接近 3T）通用模型与 10T 底座筹备』以及『PICO 新品协同搭载』均无字节跳动或火山引擎官方公开披露证实。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
+- `pending_verification`：专访提及『近期完成对荣耀部分股份的收购，此前买入努比亚部分股份，还在与国资委洽谈』及『博通大芯片待流片、芯原合作三星 6nm/4nm 设计、高通/联发科台积电单卡参数偏弱』属单方匿名陈述；公开可查事实仅见字节豆包与中兴努比亚 M153 手机合作，入股荣耀与芯片流片节点均待工商登记或官方公告核验。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
+- `not_disclosed`：专访未披露『2000多家数据供应商』的筛选留存率与客单价、影视游戏实时仿真业务（米哈游、网易等客户）的真实营收规模与毛利率数值，以及 SpacePro 实时加速芯片的具体算力 TOPS、功耗包络与量产时间表。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
+- `not_disclosed`：CoRL 2026 官方尚未公开李飞飞 × 苏姿丰炉边对谈的完整官方视频录像与逐字英文速记稿；World Labs Atlas 官方技术博客虽给出 Rapidata 1469 Elo 与 15 FPS 指标，但尚未放出完整 arXiv 论文权重及 7 个深度数据集 / 6 个 3DGS 数据集的逐表数值明细。 [线索](https://www.corl.org/program)（关联：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)）
+- `not_disclosed`：AMD 82 亿美元收购 World Labs 预计 2026 年底交割，双方尚未披露 Atlas 世界模型与 AMD ROCm / Ryzen AI / Versal FPGA 在机器人实时控制中间件上的具体软件栈整合时间表与端侧实测功耗延迟参数。 [线索](https://ir.amd.com/news-events/press-releases)（关联：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)）
+
+- [《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)：已定位站内 World Labs（Marble/Atlas、AMD 收购档案）及 PICO/GR00T 2 等既有研究，并穿透检索 World Labs 官网 Atlas/Frameboy 技术博客、AMD 投资者关系完成收购公告、ByteDance Seed 公开模型线（GR-3、Seed3D、Seedance 2.0/2.5）以及原文明确引述对标的蚂蚁集团凌波团队论文（LingBot-World arXiv:2601.20540 与 LingBot-World 2.0 arXiv:2607.07534）。将匿名专访中的未披露内部时间表（12 月实时交互版、300B 物理大脑延后风险、10T 底座）、股权与芯片传闻（荣耀入股、博通与三星 6nm/4nm 流片）显式隔离为 pending\_verification / not\_disclosed 缺口。
+- [《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)：微信原文为公众号「具身纪元」作者 Marilyn Liu 在奥斯汀 CoRL 2026 Day 3 现场的一手旁听速记；本工作台已穿透核实上游 CoRL 2026 官方议程（Yuke Zhu 介绍、李飞飞 Keynote、苏姿丰炉边对谈、Peter Stone 主持）、World Labs 官方 Atlas 技术报告（2026-09-01）及 AMD 约 82 亿美元全股票收购 World Labs 官方交易公告（2026-09-28），并将 CoRL、RSS、ICRA、IROS、Hot Chips、CVF 六大同行评议顶会论文集（role=data）结构化补齐至工作台信源库。

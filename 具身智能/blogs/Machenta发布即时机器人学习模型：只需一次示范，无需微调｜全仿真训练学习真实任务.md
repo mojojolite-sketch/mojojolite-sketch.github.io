@@ -28,11 +28,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 针对性追查与回应
 
-### 口径与利益披露（主体纠正）
+### 一、业务切口与核心机制
 
-本工作台核查一手来源（Machenta Blog 原文 Introducing Instant Robot Learning、Team 页面、Creandum 投资笔记及 USV 投资备忘录）：这篇由 SourceMind 转述的发布文属于 Machenta 结束隐身期配合 \$40M 种子轮官宣的技术公关稿，立场核心是为「全仿真元学习」路线确立差异化并吸引算力/人才与客户关注（Creandum 与 USV 为本轮联合领投方，存在直接利益绑定）。
-
-❌ 主体国籍核查纠正：SourceMind 首段将其误写为「美国机器人公司」，经核查 Machenta Team 页与 Creandum 文本（Kathi_Wilhelm 明确提及团队驻扎在伦敦 King's Cross），Machenta 实为总部位于英国伦敦的机器人基础模型公司，由帝国理工学院 Robot Learning Lab 教授 Edward Johns（CEO，前 Dyson 机器人学习负责人）与博士生 Vitalis Vosylius（CTO，已加入 Machenta 的还有原实验室全部五篇核心论文作者及来自 DeepMind、Dyson、Huawei、Stability AI 的研究者）联合创立。
+- ==Machenta VDA（Vision-Demo-Action）是什么（核心定义）==：英国机器人基础模型公司 Machenta 发布的纯仿真元学习架构，以单次真实任务示范取代语言指令作为条件 Prompt，在仿真器中跨任务与任务内大范围随机化预训练出「从示范中学会学习」的策略函数，推理期直接接收单次示范与连续图像流端到端预测动作，在 6 种本体与 4 类示教输入上实现新任务免重训迁移。
+- 背景与归属：口径与利益披露（主体纠正）：本工作台核查 Machenta Blog 原文（Introducing Instant Robot Learning）、Team 页面、Creandum 投资笔记及 USV 备忘录，该转述稿源自 Machenta 配合 \$40M 种子轮官宣的技术公关文，由联合领投方 Creandum 与 USV 利益绑定背书以确立「纯仿真元学习」路线差异化；❌ 主体国籍核查纠正：转述机构 SourceMind 首段将其误写为「美国机器人公司」，经核实 Team 页与 Creandum 文本（Kathi_Wilhelm 明确指出团队驻伦敦 King's Cross），Machenta 实为总部位于英国伦敦的公司，由帝国理工学院教授 Edward Johns（CEO，前 Dyson 机器人学习负责人）与博士生 Vitalis Vosylius（CTO）领衔，原实验室五篇核心论文作者及 DeepMind、Dyson、Huawei、Stability AI 研究者悉数加入。
+- Empirical 核心结果与实证边界：回应你对这篇工程文的肯定，本工作台核查其 6 年学术谱系发现工程根基确实扎实，但商业版 VDA 存在关键实证黑盒——前作 Instant Policy（ICLR 2025 Oral）在 RLBench 24 项任务纯伪示范达 71% 成功率、Sawyer 实机 16 项任务达 88.75%，且 2025 年 11 月 MT3 在 17 小时内单人示教 1000 项任务完成 5650 次真机验证；但 Instant Policy 实机当时仍需用 5 任务各 5 条真机示范微调 100K 步压制分割噪声，而商业版 VDA 宣称「零真实像素」端到端图像直出动作却未披露网络参数、控制频率（Hz）、动作空间及是否调用开源视觉骨干预训练权重（本工作台推断其可能以全仿真多视角表征替代了外部分割管线）。
 
 ### 工程机制深度拆解：VDA 如何绕开 VLA 后训练并跨越 Sim-to-Real
 

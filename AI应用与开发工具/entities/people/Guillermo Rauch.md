@@ -14,16 +14,12 @@
 - 近期技术主张：2026 年在 AI Agent 浪潮中推动 Vercel 转型「自驱动基础设施（Self-Driving Cloud）」与 Fluid Compute/Sandbox 体系，提出后 AGI 时代技术壁垒向信任与资本资源分配迁移的观点。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Vercel](../companies/Vercel.md) · 创立并转型 Self-Driving Cloud（human_certified/verified）
+- → [GC AI](../companies/GC%20AI.md) · 投资 / 领投 · Series B Strategic Angel [2025-11-12..至今]（decision1_verified/verified）
+- → [Vercel](../companies/Vercel.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
 
-- `pending_verification`：访谈中提及的 Delphi 团队在主持人休假期间自 AWS 全量迁移至 Vercel 的真实费用节省百分比、延迟对比与 SLA 稳定性表现，均属主机双方口头叙述，尚未经第三方独立架构审计披露明细。 [线索](https://www.youtube.com/watch?v=W9YfKZaK7KI)（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
-- `pending_verification`：关于“单人支撑万亿美元公司”的终局设想及由 AI 代理自主掌管种子资金的探索案例，被 Guillermo Rauch 明确表述为早期愿景与小规模实验，尚无经审计的规模化财务样本验证。 [线索](https://www.youtube.com/watch?v=W9YfKZaK7KI)（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
-- `not_disclosed`：Vercel 尚未公开披露公司最新季度 ARR 体量、Fluid Compute / Agent Stack / Sandbox 在总收入中的拆分占比及推理代理零加价（0% markup）模式下的整体平台毛利率结构。 [线索](https://vercel.com/blog/agent-stack)（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
-- `unverified_claim`：实体关系入库跳过 (Guillermo Rauch --founded--\> Vercel)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
-
-- [《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)：已穿透提取 Delphi 56 分钟原视频完整英文自动转录（50,889 字符，2026-10-29），并核验 Vercel 官方发布的 Agent Stack、Fluid Compute、Vercel Sandbox（Firecracker microVM）、AI Gateway、AI SDK v7 与 eve 1.0 GA（2026-11-17）一手工程文档及性能基准；核查补充 Vercel 与 Delphi、Shopify、GC AI、Cloudflare、AWS 的本体关系边；Delphi 自 AWS 迁移的节省幅度与“一人万亿美元公司”长期预言仍保留为 pending\_verification 证据缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -43,8 +39,13 @@
   > you're not confronting as much pain as you could be about the things that are broken or shitty what's the most challenging moment of your career in the middle of the night the freaking house caught fire not everyone made it out — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Vercel](../companies/Vercel.md) · 创立并转型 Self-Driving Cloud（human_certified/verified）
-- → [GC AI](../companies/GC%20AI.md) · 投资 / 领投 · Series B Strategic Angel [2025-11-12..至今]（decision1_verified/verified）
-- → [Vercel](../companies/Vercel.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：访谈中提及的 Delphi 团队在主持人休假期间自 AWS 全量迁移至 Vercel 的真实费用节省百分比、延迟对比与 SLA 稳定性表现，均属主机双方口头叙述，尚未经第三方独立架构审计披露明细。 [线索](https://www.youtube.com/watch?v=W9YfKZaK7KI)（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
+- `pending_verification`：关于“单人支撑万亿美元公司”的终局设想及由 AI 代理自主掌管种子资金的探索案例，被 Guillermo Rauch 明确表述为早期愿景与小规模实验，尚无经审计的规模化财务样本验证。 [线索](https://www.youtube.com/watch?v=W9YfKZaK7KI)（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
+- `not_disclosed`：Vercel 尚未公开披露公司最新季度 ARR 体量、Fluid Compute / Agent Stack / Sandbox 在总收入中的拆分占比及推理代理零加价（0% markup）模式下的整体平台毛利率结构。 [线索](https://vercel.com/blog/agent-stack)（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
+- `unverified_claim`：实体关系入库跳过 (Guillermo Rauch --founded--\> Vercel)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)）
+
+- [《Vercel 创始人：一人支撑万亿美元公司的时代或将到来，人类未来的核心工作是资本分配》](../../blogs/Vercel%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%80%E4%BA%BA%E6%94%AF%E6%92%91%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%AC%E5%8F%B8%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E5%88%B0%E6%9D%A5%EF%BC%8C%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B8%E5%BF%83%E5%B7%A5%E4%BD%9C%E6%98%AF%E8%B5%84%E6%9C%AC%E5%88%86%E9%85%8D.md)：已穿透提取 Delphi 56 分钟原视频完整英文自动转录（50,889 字符，2026-10-29），并核验 Vercel 官方发布的 Agent Stack、Fluid Compute、Vercel Sandbox（Firecracker microVM）、AI Gateway、AI SDK v7 与 eve 1.0 GA（2026-11-17）一手工程文档及性能基准；核查补充 Vercel 与 Delphi、Shopify、GC AI、Cloudflare、AWS 的本体关系边；Delphi 自 AWS 迁移的节省幅度与“一人万亿美元公司”长期预言仍保留为 pending\_verification 证据缺口。

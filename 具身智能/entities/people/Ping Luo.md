@@ -14,13 +14,10 @@
 - 代表研究：联合 MMLab@HKU 与 Kinetix AI 团队发布 EgoWild2Dex（arXiv:2609.23755），构建 538.9 小时高杂乱度野外人类视频语料 EgoWild 及轻量几何视角对齐模块 GeoFormer，用于双臂灵巧手长程操作迁移。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [HKU MMLab](../labs/HKU%20MMLab.md) · 任职 / 隶属 · 课题组负责人（rule_verified/verified）
 
-- `pending_verification`：实机验证仅使用 6-DoF BrainCo Revo2 灵巧手与 AgileX Piper，向 20+ DoF 商业全驱五指手及闭环力控高频任务迁移的效果尚未验证 [线索](https://arxiv.org/abs/2609.23755)（关联：[《EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)》](../../blogs/EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md)）
-
-- [《EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)》](../../blogs/EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md)：已用 arXiv:2609.23755v1 完整 PDF 替换原摘要占位存档，核实 EgoWild (538.9 小时 / 34.78 实例每帧)、GeoFormer (7.43ms / 降本 95.4%) 及 96.7% 双臂灵巧成功率背后包含每任务 1,000 条头戴与 1,000 条手套协同数据的真实成本构成。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,6 +35,10 @@
   > Grip glue gun, glue shelf center, place figure on spot. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [HKU MMLab](../labs/HKU%20MMLab.md) · 任职 / 隶属 · 课题组负责人（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：实机验证仅使用 6-DoF BrainCo Revo2 灵巧手与 AgileX Piper，向 20+ DoF 商业全驱五指手及闭环力控高频任务迁移的效果尚未验证 [线索](https://arxiv.org/abs/2609.23755)（关联：[《EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)》](../../blogs/EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md)）
+
+- [《EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)》](../../blogs/EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md)：已用 arXiv:2609.23755v1 完整 PDF 替换原摘要占位存档，核实 EgoWild (538.9 小时 / 34.78 实例每帧)、GeoFormer (7.43ms / 降本 95.4%) 及 96.7% 双臂灵巧成功率背后包含每任务 1,000 条头戴与 1,000 条手套协同数据的真实成本构成。

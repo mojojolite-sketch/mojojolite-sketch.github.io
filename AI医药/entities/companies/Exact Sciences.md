@@ -18,21 +18,11 @@
 - 监管、医保定价与护城河对比：2024 年 10 月获 FDA PMA 批准，获 CMS Medicare 定价 \$592 / 例（初代 \$509），且早已纳入 USPSTF A 级推荐指南与全美商业保险 100% 零自付覆盖体系，季度检测量稳定超过 120 万例（约为 Guardant Shield 26Q3 8.3 万例的 15 倍）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+- ← [Guardant Health](../companies/Guardant%20Health.md) · 结直肠癌早筛正面交锋 (血液 Shield 83.1% vs 粪便 Cologuard Plus 95%)（human_certified/verified）
+- ← Abbott · 并购 / 接盘 · Exact Sciences（rule_verified/verified）
 
-- 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
-
-关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
-
-> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
-
-- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -52,7 +42,18 @@
   > - Primary Source Title: \*Guardant Health, Inc. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Guardant Health](../companies/Guardant%20Health.md) · 结直肠癌早筛正面交锋 (血液 Shield 83.1% vs 粪便 Cologuard Plus 95%)（human_certified/verified）
-- ← Abbott · 并购 / 接盘 · Exact Sciences（rule_verified/verified）
+### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+
+- 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
+
+关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+
+> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
+
+- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。

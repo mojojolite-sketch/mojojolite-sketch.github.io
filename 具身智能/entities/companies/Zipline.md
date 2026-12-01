@@ -21,17 +21,18 @@
 | 监管合规进展 | 2022 年获 FAA Part 135 空运承运人资质，当前凭个案豁免扩张 | FAA Part 108（RIN 2120-AL82）2026-07-10 送白宫 OIRA 审查至今未落地，直接制约 300+ 站点铺设节奏 |
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← J.P. Morgan · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+- ← Uber · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-08-17..至今]（decision1_verified/verified）
+- ← Paradigm · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+- → Walmart · 合作 / 联合研发 · multi-year national agreement, +300 additional drone delivery sites [2026-11-05..至今]（decision1_verified/verified）
+- ← Fidelity Management & Research Company · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+- ← Tiger Global · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+- ← ARK Invest · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+- ← WCM Investment Management · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+- ← Layer Global · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
 
-- `not_disclosed`：Zipline 官方未披露集团经审计全口径营收（第三方估算约 1.9 亿美元及 ~113x 市销率缺乏官方审计核对）、Platform 2 单次履约成本、单站点 Capex 及美国商业化网络盈亏平衡时间表。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
-- `not_disclosed`：Walmart 新增 300+ 站点多年期全国协议的建站资本开支分摊、保底单量条款及按单抽佣费率未对外披露。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
-- `pending_verification`：合作餐厅配送收入占比从 10.8% 升至 34.9%、GMV 增 26% 且 80% 增量为 Zipline 订单的数据仅取自早期精选合作商户队列（selected cohort），是否含履约补贴或幸存者偏差待进一步验证。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
-- `pending_verification`：FAA Part 108 规则（RIN 2120-AL82）于 2026-07-10 送交白宫 OIRA 审查，截至 2026-11 仍未正式发布生效，终稿对空域与通行权的约束直接影响 Walmart 300+ 站点的落地进度。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
-- `pending_verification`：全球同行对比中的 180 万（顺丰丰翼）、170 万（Wing）、120 万（美团无人机，官方口径实为订单数而非架次）及 50 万（Prime Air）缺乏 2026-10 同月同口径官方统计核对。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
-
-- [《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)：已完成 Zipline 官网新闻室（2026-11-05 融资、2026-10-27 声学动态飞行、2026-11-17 Uber Eats 休斯敦上线、Fact Sheet）、DRONELIFE、BigGo Finance、TechCrunch、FlyUSI/UAV Coach（Part 108 RIN 2120-AL82 OIRA 审查追踪）及丰翼/美团官方口径交叉穿透。集团经审计营收、P2 单单成本与 Walmart 建站 Capex 分摊仍属未披露缺口。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -41,7 +42,7 @@
 
 - 这家也有趣
 
-> 导读核心结论：正面回应「这家也有趣」：Zipline 真正有趣的地方，不在于造出了一架无人机，而在于它用十年非洲医疗刚需（2016 年卢旺达血浆配送起家）被迫避开早期美国空域禁令，磨出覆盖全城的自主空运调度系统与近 1.5 亿英里安全里程，再通过 Platform 2 悬停缆绳将这套系统横向复用到 Walmart 百货与 Chipotle、Wendy's、Crumbl 等高频餐饮场景，把「物理机器人硬件」做成按单计费的低空履约网络。
+> 导读核心结论：Zipline 是什么（核心定义）：Zipline 是以自主空运调度系统为核心的物理 AI 空中履约网络运营商（Physical AI / Embodied Delivery），先借 2016 年卢旺达血浆医疗配送避开早期美国空域限制并积累近 1.5 亿英里安全里程，再通过 Platform 1 长航程固定翼（往返约 120 英里即约 190 公里）与 Platform 2 家庭即配悬停缆绳机型（载荷 8 磅、半径 10 英里即约 16 公里、约 330 英尺高空悬停收放）切…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -62,14 +63,14 @@
   > Zipline announces a \$1.5 billion raise to build a nationwide U.S. drone delivery network, expand manufacturing and ramp hiring. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← J.P. Morgan · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- ← Uber · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-08-17..至今]（decision1_verified/verified）
-- ← Paradigm · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- → Walmart · 合作 / 联合研发 · multi-year national agreement, +300 additional drone delivery sites [2026-11-05..至今]（decision1_verified/verified）
-- ← Fidelity Management & Research Company · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- ← Tiger Global · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- ← ARK Invest · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- ← WCM Investment Management · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- ← Layer Global · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Zipline 官方未披露集团经审计全口径营收（第三方估算约 1.9 亿美元及 ~113x 市销率缺乏官方审计核对）、Platform 2 单次履约成本、单站点 Capex 及美国商业化网络盈亏平衡时间表。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
+- `not_disclosed`：Walmart 新增 300+ 站点多年期全国协议的建站资本开支分摊、保底单量条款及按单抽佣费率未对外披露。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
+- `pending_verification`：合作餐厅配送收入占比从 10.8% 升至 34.9%、GMV 增 26% 且 80% 增量为 Zipline 订单的数据仅取自早期精选合作商户队列（selected cohort），是否含履约补贴或幸存者偏差待进一步验证。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
+- `pending_verification`：FAA Part 108 规则（RIN 2120-AL82）于 2026-07-10 送交白宫 OIRA 审查，截至 2026-11 仍未正式发布生效，终稿对空域与通行权的约束直接影响 Walmart 300+ 站点的落地进度。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
+- `pending_verification`：全球同行对比中的 180 万（顺丰丰翼）、170 万（Wing）、120 万（美团无人机，官方口径实为订单数而非架次）及 50 万（Prime Air）缺乏 2026-10 同月同口径官方统计核对。（关联：[《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)）
+
+- [《硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统》](../../blogs/%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md)：已完成 Zipline 官网新闻室（2026-11-05 融资、2026-10-27 声学动态飞行、2026-11-17 Uber Eats 休斯敦上线、Fact Sheet）、DRONELIFE、BigGo Finance、TechCrunch、FlyUSI/UAV Coach（Part 108 RIN 2120-AL82 OIRA 审查追踪）及丰翼/美团官方口径交叉穿透。集团经审计营收、P2 单单成本与 Walmart 建站 Capex 分摊仍属未披露缺口。

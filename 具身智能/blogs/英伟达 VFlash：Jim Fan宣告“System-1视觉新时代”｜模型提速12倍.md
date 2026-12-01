@@ -28,6 +28,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
+- ==VFlash（Flash Primitive Decoding）是什么（核心定义）==：面向高层具身视觉语言模型（VLM）的通用视觉规划并行解码框架，通过单步结构化几何图元块并行草拟替代逐 token 自回归坐标生成，并以交叉注意力特征条件化下游世界动作模型（Cosmos-Predict2.5 WAM）与流匹配动作头（PIv3），打通感知—规划—动作闭环中最耗时的 VLM 推理瓶颈并抑制空间累积漂移。
+- 背景与归属：出自 NVIDIA 相关团队技术论文（文中提及 Jim Fan 对其“System-1 视觉新时代”的定位），覆盖机器人灵巧操作（MolmoSpaces、LIBERO-PRO、AgiBot、InternA1、MolmoBot）与自动驾驶（NAVSIM、Waymo）场景；从生态归属看，测试主要在机载 Jetson Thor 与 Cosmos-Predict2.5 WAM 底座上展开。
+- Empirical 核心结果与实证边界：针对「是否比 VLA/VLM 更快以及为何提速 12 倍」的追问，VFlash 加速的是高层 VLM 视觉规划环节（不替代底层高频 VLA 或 WAM 执行器）：在 Jetson Thor 上，基于 Qwen3-4B 的 VFlash 将规划解码耗时从自回归 VLM 的 3,107.6 ms 压至 258.2 ms（12.0× 加速），全流水线耗时从 3,552.7 ms 降至 703.3 ms（5.1×，1.42 Hz），且快于逐 token 强校验投机解码 DFlash（1,383.3 ms）；端到端 VLA（如 π0、π0.5）省去了高层规划故底层执行频率更高，但在 MolmoSpaces 平均成功率仅 23.2%–34.5%，而 VFlash + WAM 达到 70.2%（Pick & Place 67.3%、关门 77.0%，反超自回归 VLM + WAM 的 61.0% 与纯 WAM 基线的 62.6%）。提速机制源于放弃逐 token 顺序生成与 token 级强校验，把 2D/3D 轨迹、边界框与稠密运动一次性并行输出；边界在于 1.42 Hz 仍属高层规划重算频率（依赖底层动作模型按 20 步动作块、每 60 步重规划一次补足高频控制），且主表对照中纯 VLA 并未接入同类高层规划引导。
+
 ### 1. 定位与横向对比：它快在哪？跟 VLM / VLA / WAM 是什么关系？
 
 ![原论文 p.1 · Figure 1: VFlash is a generalist decoding framework for fast, accurate visual plannin…](assets/auto_pdf_eb02a247_fig1.png)

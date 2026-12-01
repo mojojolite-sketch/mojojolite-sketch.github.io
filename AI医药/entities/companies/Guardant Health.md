@@ -26,23 +26,15 @@
   2. TwinStrand 专利上诉与 MRD 对决 Natera：特拉华州联邦法院终审判赔 \$245.2M+ 及至 2033 年 11 款产品 6% 持续提成（目前已凭保函获准暂缓执行，上诉至联邦巡回上诉法院 No. 26-2377）；MRD 端以 Reveal Ultra（基线肿瘤 WGS 2,000+ 位点，<1 ppm） 正面追击 Natera Signatera（26Q3 临床 MRD 316,000 例、ASP ~\$1,290、净现金 +\$1,016.9M）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+- → [Natera](../companies/Natera.md) · 术后 MRD 复发监测交锋 (Reveal Ultra \<1ppm WGS vs Signatera)（human_certified/verified）
+- ← [University of Washington](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/University%20of%20Washington.md) · 监管 / 诉讼 · 双链测序专利诉讼（rule_verified/verified）
+- → [GRAIL](../companies/GRAIL.md) · 液体活检 cfDNA 甲基化早筛路线竞合 (单癌种 Shield vs 泛癌种 Galleri)（human_certified/verified）
+- → [Natera](../companies/Natera.md) · 监管 / 诉讼 · 专利交叉诉讼（rule_verified/verified）
+- → [Exact Sciences](../companies/Exact%20Sciences.md) · 结直肠癌早筛正面交锋 (血液 Shield 83.1% vs 粪便 Cologuard Plus 95%)（human_certified/verified）
+- ← TwinStrand Biosciences · 监管 / 诉讼 · 双链测序专利诉讼 (\$245.2M+ 及 6% 提成)（rule_verified/verified）
 
-- 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
-
-关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
-
-> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
-- `not_disclosed`：联邦巡回上诉法院（Case No. 26-2377）对 TwinStrand 双链测序专利 \$245.2M 赔偿及 6% 持续提成终审判决的二审裁定结果，以及现行改版 Guardant360 / Reveal / Shield 能否在法律执行层面豁免 6% 提成尚未最终落定。（关联：[《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)）
-
-- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
-- [《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)：一手核查锚定 Guardant Health, Inc. (NASDAQ: GH, SEC CIK 0001576280) 2026Q3 Form 10-Q 法定报表（Note 2 收入分部、Note 7 可转债、Note 8/9 诉讼或有负债）及 2026-11-04/05 官方财报与电话会实录；全量法定财务指标已登记入 work/registry.sqlite3（verification=pending）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -75,11 +67,20 @@
   > 【信源巡检核心摘要】 液体活检与肿瘤早筛公司 Guardant Health 披露 2026Q3 财报及 Form 10-Q：单季总营收 \$361.0M（+36% YoY）。 — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Natera](../companies/Natera.md) · 术后 MRD 复发监测交锋 (Reveal Ultra \<1ppm WGS vs Signatera)（human_certified/verified）
-- ← [University of Washington](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/University%20of%20Washington.md) · 监管 / 诉讼 · 双链测序专利诉讼（rule_verified/verified）
-- → [GRAIL](../companies/GRAIL.md) · 液体活检 cfDNA 甲基化早筛路线竞合 (单癌种 Shield vs 泛癌种 Galleri)（human_certified/verified）
-- → [Natera](../companies/Natera.md) · 监管 / 诉讼 · 专利交叉诉讼（rule_verified/verified）
-- → [Exact Sciences](../companies/Exact%20Sciences.md) · 结直肠癌早筛正面交锋 (血液 Shield 83.1% vs 粪便 Cologuard Plus 95%)（human_certified/verified）
-- ← TwinStrand Biosciences · 监管 / 诉讼 · 双链测序专利诉讼 (\$245.2M+ 及 6% 提成)（rule_verified/verified）
+### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+
+- 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
+
+关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+
+> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
+- `not_disclosed`：联邦巡回上诉法院（Case No. 26-2377）对 TwinStrand 双链测序专利 \$245.2M 赔偿及 6% 持续提成终审判决的二审裁定结果，以及现行改版 Guardant360 / Reveal / Shield 能否在法律执行层面豁免 6% 提成尚未最终落定。（关联：[《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)）
+
+- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
+- [《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)：一手核查锚定 Guardant Health, Inc. (NASDAQ: GH, SEC CIK 0001576280) 2026Q3 Form 10-Q 法定报表（Note 2 收入分部、Note 7 可转债、Note 8/9 诉讼或有负债）及 2026-11-04/05 官方财报与电话会实录；全量法定财务指标已登记入 work/registry.sqlite3（verification=pending）。

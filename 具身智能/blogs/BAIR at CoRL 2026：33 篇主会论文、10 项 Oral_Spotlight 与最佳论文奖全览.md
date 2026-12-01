@@ -24,7 +24,9 @@ topic_confidence: 0.7456
 
 ## 深度拆解与复核
 
-- ==核心结论==：伯克利人工智能研究院（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)）于 2026 年 11 月 9 日发布 CoRL 2026（2026 年 11 月 9–12 日，奥斯汀）研究议程全览，共入选 33 篇主会论文（含 3 篇 Oral 与 7 篇 Spotlight 共 10 项高光报告）、4 篇 Late-Breaking Results（LBR）海报及多场周四 Workshop，并包含 Negar Mehr 教授的 Early Career Keynote 与斩获大会最佳论文奖（Best Conference Paper Award）的 SuperMimic（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 口头报告 O7）。经逐篇清点一手议程，BAIR 在本届 CoRL 呈现显著的「产学双栖协同」与「三大技术收敛」特征：可微世界模型/无似然流策略推动人形全身运控降本、大规模第一视角人类视频与视触觉补齐灵巧操作数据底座，以及多尺度记忆与图程序将推理智能体接入真机自改进。
+- ==BAIR at CoRL 2026 研究议程是什么（核心定义）==：本导读对伯克利人工智能研究院（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)）在 CoRL 2026 的全部入选学术成果做系统清点与结构聚类，归纳出其「产学双栖协同」与三大技术收敛脉络：可微世界模型与无似然流策略压低人形全身运控门槛、大规模第一视角人类视频与视触觉补齐灵巧操作数据底座，以及多尺度记忆与图程序将推理智能体接入真机自改进。
+- 背景与归属：发布方为 UC Berkeley 旗下 [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)，官方议程于 2026 年 11 月 9 日刊出（对应 2026 年 11 月 9–12 日奥斯汀会议，截止 2026-11-08 更新），涵盖获大会最佳论文奖（Best Conference Paper Award）的 SuperMimic（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 口头报告 O7）、Negar Mehr 教授的 Early Career Keynote，以及 BAIR 与 NVIDIA、Amazon FAR 等机构联合推进的跨界研究生态。
+- 核心实证与边界：本届 BAIR 共入选 33 篇主会论文（含 3 篇 Oral 与 7 篇 Spotlight 共 10 项高光报告）、4 篇 Late-Breaking Results（LBR）海报及多场周四 Workshop，集中分布于人形运控、流策略在线 RL、人类视频与触觉、长程记忆智能体四条主线。实证边界在于官方博客议程统计不含主会 Demo 赛道表现，且各条主线的算力代价、真机泛化上限与工程可用性须回溯单篇论文的独立基准数据逐项核验。
 
 #### 一、业务切口与核心机制
 

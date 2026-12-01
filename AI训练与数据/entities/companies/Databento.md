@@ -15,15 +15,14 @@
 - 融资与进展：2026-07 完成 NEA 领投 \$97M B 轮（[公告](https://databento.com/blog/databento-raises-97-million-series-b)），2026-11 完成 Fifth Down Capital 领投 \$100M C 轮，投后估值 \$1.1B（[公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)）。已签约前六大前沿 AI 实验室中的 5 家并盈利，具体营收绝对额公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Christina Qi](../people/Christina%20Qi.md) · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Fitch Ventures · 投资 / 领投 · participant · Series C [2026-11-12..至今]（rule_verified/verified）
+- ← [NEA](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/funds/NEA.md) · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
+- ← [Fifth Down Capital](../funds/Fifth%20Down%20Capital.md) · 投资 / 领投 · lead · Series C [2026-11-12..至今]（rule_verified/verified）
+- ← [Christina Qi](../people/Christina%20Qi.md) · 创立 · co-founder & CEO（rule_verified/verified）
 
-- `unavailable`：沙盒出口策略限制直接拉取 databento.com 全页 HTML（HTTP 403 policy），已通过 search\_web 核验官方 Series C/B 公告、C++23/Rust 与 OPRA 工程博客及 DBN 文档摘要快照；完整页面逐字原稿待出沙盒补抓 [线索](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)（关联：[《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
-- `not_disclosed`：Databento 未对外披露具体年度/季度营收绝对额、毛利率、EBITDA 利润率、\$1.1B 估值对应 ARR 倍数，以及“大型金融机构与 AI 实验室占 90% 营收”的经审计财务明细 [线索](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)（关联：[《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
-- `not_disclosed`：官方公告仅说明签约前六大前沿 AI 实验室中的 5 家，未完整披露全部 5 家实验室名单及 Snowflake/Google 具体合同金额；早期 A 轮签字后违约投资方名称与 CTO Luca Lin 独立公开社交主页亦未核实到官方索引 [线索](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)（关联：[《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
-
-- [《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)：已通过 search\_web 穿透核验 Databento 官方 Series C 公告（2026-11-12）、Series B 公告（2026-07-09）、C++23/Rust 与 OPRA 工程博客、DBN 技术文档及直采 HTTP 200 的 GitHub 官方仓库 databento/dbn，将 QuantML 二手编译微信文降格为 trigger\_source，并显式标出跨期口径混用与未披露财务缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -53,10 +52,12 @@
   > - DBN is Databento's normalized binary encoding and storage format across live streaming, historical streaming, and batch flat files. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Christina Qi](../people/Christina%20Qi.md) · 任职 / 隶属 · CEO（rule_verified/verified）
-- ← Fitch Ventures · 投资 / 领投 · participant · Series C [2026-11-12..至今]（rule_verified/verified）
-- ← [NEA](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/funds/NEA.md) · 投资 / 领投 · lead · Series B [2026-07-09..至今]（rule_verified/verified）
-- ← [Fifth Down Capital](../funds/Fifth%20Down%20Capital.md) · 投资 / 领投 · lead · Series C [2026-11-12..至今]（rule_verified/verified）
-- ← [Christina Qi](../people/Christina%20Qi.md) · 创立 · co-founder & CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：沙盒出口策略限制直接拉取 databento.com 全页 HTML（HTTP 403 policy），已通过 search\_web 核验官方 Series C/B 公告、C++23/Rust 与 OPRA 工程博客及 DBN 文档摘要快照；完整页面逐字原稿待出沙盒补抓 [线索](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)（关联：[《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
+- `not_disclosed`：Databento 未对外披露具体年度/季度营收绝对额、毛利率、EBITDA 利润率、\$1.1B 估值对应 ARR 倍数，以及“大型金融机构与 AI 实验室占 90% 营收”的经审计财务明细 [线索](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)（关联：[《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
+- `not_disclosed`：官方公告仅说明签约前六大前沿 AI 实验室中的 5 家，未完整披露全部 5 家实验室名单及 Snowflake/Google 具体合同金额；早期 A 轮签字后违约投资方名称与 CTO Luca Lin 独立公开社交主页亦未核实到官方索引 [线索](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)（关联：[《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
+
+- [《OpenAI和Google都在买单：39 人撑起数据独角兽》](../../blogs/OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md)：已通过 search\_web 穿透核验 Databento 官方 Series C 公告（2026-11-12）、Series B 公告（2026-07-09）、C++23/Rust 与 OPRA 工程博客、DBN 技术文档及直采 HTTP 200 的 GitHub 官方仓库 databento/dbn，将 QuantML 二手编译微信文降格为 trigger\_source，并显式标出跨期口径混用与未披露财务缺口。

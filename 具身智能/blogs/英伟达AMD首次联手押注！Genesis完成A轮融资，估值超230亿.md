@@ -27,7 +27,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ### 一、场景与利益披露（口径与激励标注）
 
-触发本文的微信稿（量子位 QbitAI）系基于 Genesis AI 2026-11-17 官宣融资与早期官网技术文档撰写的二手编译评述，行文带有显著的融资 PR 顺周期放大倾向（如强调“全栈自建”“首次联手”）。本工作台以下分析已穿透至 [PR Newswire 官方通稿](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html)、[Genesis AI 官网 Series A 博客](https://genesis.ai/blog/genesis-raises-500m-series-a-to-fund-its-next-chapter) 与 [GitHub 开源仓](https://github.com/Genesis-Embodied-AI)，并与本库既有上游供应链实证档案交叉对账。
+- ==Genesis AI 是什么（核心定义）==：Genesis AI 是美法双总部通用具身智能平台公司（由 CMU 博士周宪与前 Mistral AI 研究员、CMU 博士 Théophile Gervet 联合创立），围绕具身基础模型 GENE-26.5、物理仿真与评估引擎 Genesis World（含路径追踪渲染器 Nyx 与基于 Taichi 分叉演进的跨平台编译器 Quadrants）、1:1:1 触觉与电磁场（EMF）数据手套以及轮式双臂通用机器人 Eno，构建跨仿真与物理硬件的通用操作底座。
+- 背景与归属：场景与利益披露（口径与激励标注）——触发本文的微信稿（量子位 QbitAI）系基于 Genesis AI 2026-11-17 官宣融资与早期官网技术文档撰写的二手编译评述，行文带有显著的融资 PR 顺周期放大倾向（如强调“全栈自建”“首次联手”）。本工作台已穿透至 [PR Newswire 官方通稿](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html)、[Genesis AI 官网 Series A 博客](https://genesis.ai/blog/genesis-raises-500m-series-a-to-fund-its-next-chapter) 与 [GitHub 开源仓](https://github.com/Genesis-Embodied-AI)，并与本库既有上游供应链实证档案交叉对账。
+- 核心实证与边界：一手通稿确认公司完成 \$500M A 轮融资（投后估值 \$3.5B，折合超 230 亿元人民币），由 Premji Invest、Khosla Ventures 与 Eclipse 联合领投，NVIDIA 与 AMD Ventures 等机构参投，成立 20 个月累计公开融资达 \$605M；但交叉对账显示两处传播口径边界——第一，NVIDIA 与 AMD 此前已在 2026 年 2 月同轮入股空间智能公司 World Labs（后由 AMD 收购），因此本轮仅属双方在具身机器人本体与操作基模细分赛道的首次同台合投，超出该范围的「首次联手」表述失准；第二，GENE-26.5 使用的 200,000 小时第一视角人类视频实为向 Maxinsights（海宇数维）外采（且 MaxGlove 轻标定手套由双方联合实测），实际采取「第三视角视频 + 外采第一视角人类视频 + 1:1:1 仪器化手套」三源混合数据路线，与中文编译稿所称的封闭全自建采标叙事存在明显偏差。
 
 ### 二、核心事实核查与三处关键勘误
 

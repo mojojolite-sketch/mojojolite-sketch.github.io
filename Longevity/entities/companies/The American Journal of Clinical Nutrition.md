@@ -14,14 +14,10 @@
 - 官方入口：[AJCN 期刊主页](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) · [Maersk et al. 2012 文献](https://pubmed.ncbi.nlm.nih.gov/22205311/)。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → American Society for Nutrition · 任职 / 隶属 · Official monthly publication（rule_verified/verified）
 
-- `unavailable`：YouTube 原视频页返回人机验证门禁（LOGIN\_REQUIRED），未能自动提取 3 小时 27 分逐字稿全文；Show Notes 所列其余 5 篇期刊引文（JAMA Intern Med 2548255、Obesity 10.1002/oby.21465、Psychopharmacology 10.1007/s00213-013-2971-6、Cell Metab S1550-4131(20)30057-7、Gastroenterology S0016-5085(21)03728-8）待后续单篇补抓全文。 [线索](https://www.youtube.com/watch?v=n28W4AmvMDE)（关联：[《How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig》](../../blogs/How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md)）
-- `not_disclosed`：Frontiers in Nutrition 2023（PMID 37063330）与 KDD 合作的 180 款配方重构食品尚未披露独立、无厂商赞助的长期人体随机对照代谢终点数据；Tey 2016（PMID 27956737）餐后逐点血糖曲线与自由午餐精确热量差值待补抓期刊正文。 [线索](https://pubmed.ncbi.nlm.nih.gov/37063330/)（关联：[《How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig》](../../blogs/How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md)）
-
-- [《How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig》](../../blogs/How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md)：已穿透 YouTube 原视频链接至 Huberman Lab 官方单集页、Megaphone 官方播客 RSS（2023-12-18）及 Show Notes 引用的 PubMed 同行评审文献（PMID 22205311、27956737、37063330），明确区分人源 6 个月 RCT 实证与食品配方重构工程方法边界，并将 Huberman Lab（channel\_id UC2D2CMWXMOVWx7giW1n3LIg）建档为 Longevity 视角型索引信源。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,6 +37,11 @@
   > BACKGROUND: The consumption of sucrose-sweetened soft drinks (SSSDs) has been associated with obesity, the metabolic syndrome, and cardiovascular disorders in observational and short-term intervention studies. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → American Society for Nutrition · 任职 / 隶属 · Official monthly publication（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube 原视频页返回人机验证门禁（LOGIN\_REQUIRED），未能自动提取 3 小时 27 分逐字稿全文；Show Notes 所列其余 5 篇期刊引文（JAMA Intern Med 2548255、Obesity 10.1002/oby.21465、Psychopharmacology 10.1007/s00213-013-2971-6、Cell Metab S1550-4131(20)30057-7、Gastroenterology S0016-5085(21)03728-8）待后续单篇补抓全文。 [线索](https://www.youtube.com/watch?v=n28W4AmvMDE)（关联：[《How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig》](../../blogs/How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md)）
+- `not_disclosed`：Frontiers in Nutrition 2023（PMID 37063330）与 KDD 合作的 180 款配方重构食品尚未披露独立、无厂商赞助的长期人体随机对照代谢终点数据；Tey 2016（PMID 27956737）餐后逐点血糖曲线与自由午餐精确热量差值待补抓期刊正文。 [线索](https://pubmed.ncbi.nlm.nih.gov/37063330/)（关联：[《How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig》](../../blogs/How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md)）
+
+- [《How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig》](../../blogs/How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md)：已穿透 YouTube 原视频链接至 Huberman Lab 官方单集页、Megaphone 官方播客 RSS（2023-12-18）及 Show Notes 引用的 PubMed 同行评审文献（PMID 22205311、27956737、37063330），明确区分人源 6 个月 RCT 实证与食品配方重构工程方法边界，并将 Huberman Lab（channel\_id UC2D2CMWXMOVWx7giW1n3LIg）建档为 Longevity 视角型索引信源。

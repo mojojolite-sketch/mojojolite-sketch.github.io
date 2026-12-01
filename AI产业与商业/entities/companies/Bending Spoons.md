@@ -17,26 +17,30 @@
 - 关键进展：先后并购 Evernote、Vimeo、WeTransfer、AOL、Airtable 与 Miro；2026 年 11 月协议以 \$3.68B 企业价值从 Intuit 收购 Mailchimp。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI…》
+- → Vimeo · 并购 / 接盘（rule_verified/verified）
+- ← Matteo Danieli · 创立 · Co-Founder, Director & Head of Product [2013-01-01..至今]（rule_verified/verified）
+- → Evernote · 并购 / 接盘（rule_verified/verified）
+- ← Baillie Gifford · 投资 / 领投 [2026-08-03..至今]（rule_verified/verified）
+- ← Berkshire Hathaway · 投资 / 领投 · \$930M [2026-07-01..至今]（rule_verified/verified）
+- ← Joshua Motta · 任职 / 隶属 · Independent Director [2025-09-01..至今]（rule_verified/verified）
+- ← Luca Ferrari · 创立 · Co-Founder & CEO [2013-01-01..至今]（rule_verified/verified）
+- → Airtable · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）
+- → WeTransfer · 并购 / 接盘（rule_verified/verified）
+- → AOL · 并购 / 接盘 [2026-01-01..至今]（rule_verified/verified）
+- → Miro · 并购 / 接盘 [2026-10-26..至今]（rule_verified/verified）
+- → Meetup · 并购 / 接盘（rule_verified/verified）
+- → Eventbrite · 并购 / 接盘 [2026-03-01..至今]（rule_verified/verified）
+- ← [Intuit](../companies/Intuit.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
+- ← T. Rowe Price · 投资 / 领投 · Pre-IPO \$710M Lead（rule_verified/verified）
+- ← Luca Querella · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
+- ← Francesco Patarnello · 创立 · Co-Founder, Vice Chair & Head of M&A [2013-01-01..至今]（rule_verified/verified）
+- ← Tomasz Greber · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
+- → Brightcove · 并购 / 接盘（rule_verified/verified）
+- ← Durable Capital Partners · 投资 / 领投 [2026-07-09..至今]（rule_verified/verified）
+- → Mailchimp · 并购 / 接盘 [2026-11-19..至今]（rule_verified/verified）
 
-- bending spoon很有趣，公司ceo背景是啥？和我们的network有什么联系
-
-关联文章：[《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)
-
-> 追查结论摘要：核心结论：Bending Spoons（NASDAQ: BSP，SEC CIK 0002004711）为由四位意大利与欧洲理工背景创始人通过 Class A 超级投票权（82.71% 总投票权）掌控、以 65% 杠杆 IRR 为收购标尺的高杠杆并购复利平台；真正决定其规模上限的在于自研平台技术（含通过 Slack 调用的 Alt-Spooner 与统一工程底座）能否把每笔成熟并购后的稳态团队压缩至数十人规模，从而推迟资本配置回报率因管理带宽耗尽而出现的递减拐点。
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：Intuit Q1 FY27 Form 10-Q Note 14 载明截至 2026-10-31 Mailchimp 尚未重分类为持有待售，未披露具体商誉/无形资产处置减值金额及分拆剔除企业级 SBC 与摊销后的独立 GAAP 净利润 [线索](https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
-- `not_disclosed`：Bending Spoons Form 6-K 未披露 Mailchimp 交割后的具体裁员比例目标、预期重组降本额以及 33.1 亿美元净现金对价在账面现金、13 亿美元定增、新发债与信贷额度之间的精确拆借比例 [线索](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
-- `pending_verification`：Intuit FY27 指引调整幅度是否全因剔除 Mailchimp 收入及盘后股价下跌超 10% 的具体电话会归因尚待核实 Q1 FY27 业绩电话会实录及 2021 年收购 Mailchimp 原始 8-K/10-K 商誉分摊明细 [线索](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
-- `pending_verification`：Joys of Compounding 原期 YouTube 访谈 (P03kXPJz350) 完整音频转写尚未独立抓取归档，访谈口头提及的 Evernote 当前 20 人精细编制及 5 年 10x 收入 / 3x 人数推演未见于 SEC 法定文件 [线索](https://www.youtube.com/watch?v=P03kXPJz350)（关联：[《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)）
-- `not_disclosed`：SEC 424B4 与 Form 6-K 未披露内部设计工具 Diagram 的使用率及 Airtable / Miro 交割后的独立分部利润表与净现金流 [线索](https://www.sec.gov/edgar/browse/?CIK=0002004711)（关联：[《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)）
-
-- [《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)：结合用户追问「bendingspoon的新收购」，穿透核查 Bending Spoons Form 6-K、Intuit Form 8-K（d182669d8k.htm）、Intuit Q1 FY27 Form 10-Q（Note 2/5/12/14）及双方官方新闻稿，补全 10-Q 与两份官方 PR 的 publisher\_accounts，精确校准 36.8 亿美元企业价值（33.1 亿净现金 + 3.68 亿固定股数且锁仓 6 个月的 BSP 普通股）与 Mailchimp 64.5% 分部利润率的未分摊费用边界。
-- [《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)：基于 SEC Form 424B4、2026 Q2–Q3 Form 6-K 与 Schedule 13G 完成 Bending Spoons 全穿透核查：还原 CEO Luca Ferrari 帕多瓦/DTU/麦肯锡/Evertale 履历与 82.71% 表决权，修正深思SenseAI关于 Miro 交割状态、Alt-Spooner 命名及 621 FTE Spooners（仅占总人数 27%）分母漂移口径，实证锁定 Joshua Motta (Cloudflare)、T. Rowe Price/Durable Capital (Fal) 与 Sequoia/Colossus/伯克希尔等五大工作台网络交集，并补齐完整本体关系边。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -73,26 +77,23 @@
   > Sources: SEC Form 424B4 Prospectus (2026-07-01, \$29.00/sh IPO), Form 6-K Filings (2026-07-28 through 2026-10-29), Schedule 13G Filings (2026-07-09 through 2026-11-12). — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Vimeo · 并购 / 接盘（rule_verified/verified）
-- ← Matteo Danieli · 创立 · Co-Founder, Director & Head of Product [2013-01-01..至今]（rule_verified/verified）
-- → Evernote · 并购 / 接盘（rule_verified/verified）
-- ← Baillie Gifford · 投资 / 领投 [2026-08-03..至今]（rule_verified/verified）
-- ← Berkshire Hathaway · 投资 / 领投 · \$930M [2026-07-01..至今]（rule_verified/verified）
-- ← Joshua Motta · 任职 / 隶属 · Independent Director [2025-09-01..至今]（rule_verified/verified）
-- ← Luca Ferrari · 创立 · Co-Founder & CEO [2013-01-01..至今]（rule_verified/verified）
-- → Airtable · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）
-- → WeTransfer · 并购 / 接盘（rule_verified/verified）
-- → AOL · 并购 / 接盘 [2026-01-01..至今]（rule_verified/verified）
-- → Miro · 并购 / 接盘 [2026-10-26..至今]（rule_verified/verified）
-- → Meetup · 并购 / 接盘（rule_verified/verified）
-- → Eventbrite · 并购 / 接盘 [2026-03-01..至今]（rule_verified/verified）
-- ← [Intuit](../companies/Intuit.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
-- ← T. Rowe Price · 投资 / 领投 · Pre-IPO \$710M Lead（rule_verified/verified）
-- ← Luca Querella · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
-- ← Francesco Patarnello · 创立 · Co-Founder, Vice Chair & Head of M&A [2013-01-01..至今]（rule_verified/verified）
-- ← Tomasz Greber · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
-- → Brightcove · 并购 / 接盘（rule_verified/verified）
-- ← Durable Capital Partners · 投资 / 领投 [2026-07-09..至今]（rule_verified/verified）
-- → Mailchimp · 并购 / 接盘 [2026-11-19..至今]（rule_verified/verified）
+### 💬 追问与核查：《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI…》
+
+- bending spoon很有趣，公司ceo背景是啥？和我们的network有什么联系
+
+关联文章：[《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)
+
+> 追查结论摘要：核心结论：Bending Spoons（NASDAQ: BSP，SEC CIK 0002004711）为由四位意大利与欧洲理工背景创始人通过 Class A 超级投票权（82.71% 总投票权）掌控、以 65% 杠杆 IRR 为收购标尺的高杠杆并购复利平台；真正决定其规模上限的在于自研平台技术（含通过 Slack 调用的 Alt-Spooner 与统一工程底座）能否把每笔成熟并购后的稳态团队压缩至数十人规模，从而推迟资本配置回报率因管理带宽耗尽而出现的递减拐点。
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Intuit Q1 FY27 Form 10-Q Note 14 载明截至 2026-10-31 Mailchimp 尚未重分类为持有待售，未披露具体商誉/无形资产处置减值金额及分拆剔除企业级 SBC 与摊销后的独立 GAAP 净利润 [线索](https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
+- `not_disclosed`：Bending Spoons Form 6-K 未披露 Mailchimp 交割后的具体裁员比例目标、预期重组降本额以及 33.1 亿美元净现金对价在账面现金、13 亿美元定增、新发债与信贷额度之间的精确拆借比例 [线索](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
+- `pending_verification`：Intuit FY27 指引调整幅度是否全因剔除 Mailchimp 收入及盘后股价下跌超 10% 的具体电话会归因尚待核实 Q1 FY27 业绩电话会实录及 2021 年收购 Mailchimp 原始 8-K/10-K 商誉分摊明细 [线索](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)（关联：[《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)）
+- `pending_verification`：Joys of Compounding 原期 YouTube 访谈 (P03kXPJz350) 完整音频转写尚未独立抓取归档，访谈口头提及的 Evernote 当前 20 人精细编制及 5 年 10x 收入 / 3x 人数推演未见于 SEC 法定文件 [线索](https://www.youtube.com/watch?v=P03kXPJz350)（关联：[《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)）
+- `not_disclosed`：SEC 424B4 与 Form 6-K 未披露内部设计工具 Diagram 的使用率及 Airtable / Miro 交割后的独立分部利润表与净现金流 [线索](https://www.sec.gov/edgar/browse/?CIK=0002004711)（关联：[《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)）
+
+- [《120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp》](../../blogs/120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md)：结合用户追问「bendingspoon的新收购」，穿透核查 Bending Spoons Form 6-K、Intuit Form 8-K（d182669d8k.htm）、Intuit Q1 FY27 Form 10-Q（Note 2/5/12/14）及双方官方新闻稿，补全 10-Q 与两份官方 PR 的 publisher\_accounts，精确校准 36.8 亿美元企业价值（33.1 亿净现金 + 3.68 亿固定股数且锁仓 6 个月的 BSP 普通股）与 Mailchimp 64.5% 分部利润率的未分摊费用边界。
+- [《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)：基于 SEC Form 424B4、2026 Q2–Q3 Form 6-K 与 Schedule 13G 完成 Bending Spoons 全穿透核查：还原 CEO Luca Ferrari 帕多瓦/DTU/麦肯锡/Evertale 履历与 82.71% 表决权，修正深思SenseAI关于 Miro 交割状态、Alt-Spooner 命名及 621 FTE Spooners（仅占总人数 27%）分母漂移口径，实证锁定 Joshua Motta (Cloudflare)、T. Rowe Price/Durable Capital (Fal) 与 Sequoia/Colossus/伯克希尔等五大工作台网络交集，并补齐完整本体关系边。

@@ -14,13 +14,15 @@
 - 产业与研究动态：截至 2024 年 10 月，Apple Pay 十周年已覆盖 78 个市场及 11,000+ 银行与卡网伙伴；2026 年硬件供应链传闻聚焦 iPhone Air 2 与 iPhone 18 相机模组及 2nm A20 Pro 演进。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Mastercard · 合作 / 联合研发 · Apple Pay（decision1_verified/verified）
+- ← 姚遥（Yao Yao） · 任职 / 隶属 · Senior Researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Jennifer Bailey · 任职 / 隶属 · VP of Apple Pay and Apple Wallet（decision1_verified/verified）
+- → Altizure · 并购 / 接盘 [2020-01-01..至今]（rule_verified/verified）
+- → Goldman Sachs · 合作 / 联合研发 · Apple Card（decision1_verified/verified）
+- → Visa · 合作 / 联合研发 · Apple Pay（decision1_verified/verified）
 
-- `unavailable`：Simplecast 2026-11-24 REPLAY 页面仅提供 RSS 摘要与 31m21s 音频流（Hosted by Simplecast / AdsWizz），未附完整未删节逐字稿；本工作台已穿透至 a16z.com 2024-10-22 首播页获取官方精编实录（注明 condensed and edited for readability and clarity），未公开的删节口语片段仍属不可得。 [线索](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)（关联：[《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)）
-
-- [《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)：已从 a16z 官网原版节目页穿透取回 2024-10-22 首播精编全文实录（In the Vault: The Story of Apple Pay with Jennifer Bailey，41,672 字符），并对照 Apple Newsroom 十周年官方数据（78 个市场、11,000+ 银行与卡网合作伙伴）完成多维口径核验及补全两份上游信源的 publisher\_accounts；Simplecast 重播页仅含 RSS 摘要与 31m21s 音频，未公开逐字未删节版本已在 gaps 如实登记。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,11 +42,10 @@
   > When we started our journey with Apple Pay 10 years ago, we saw a unique opportunity to leverage Apple’s hardware and software to make a meaningful impact on the financial health and lives of our customers. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Mastercard · 合作 / 联合研发 · Apple Pay（decision1_verified/verified）
-- ← 姚遥（Yao Yao） · 任职 / 隶属 · Senior Researcher（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Jennifer Bailey · 任职 / 隶属 · VP of Apple Pay and Apple Wallet（decision1_verified/verified）
-- → Altizure · 并购 / 接盘 [2020-01-01..至今]（rule_verified/verified）
-- → Goldman Sachs · 合作 / 联合研发 · Apple Card（decision1_verified/verified）
-- → Visa · 合作 / 联合研发 · Apple Pay（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Simplecast 2026-11-24 REPLAY 页面仅提供 RSS 摘要与 31m21s 音频流（Hosted by Simplecast / AdsWizz），未附完整未删节逐字稿；本工作台已穿透至 a16z.com 2024-10-22 首播页获取官方精编实录（注明 condensed and edited for readability and clarity），未公开的删节口语片段仍属不可得。 [线索](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)（关联：[《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)）
+
+- [《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)：已从 a16z 官网原版节目页穿透取回 2024-10-22 首播精编全文实录（In the Vault: The Story of Apple Pay with Jennifer Bailey，41,672 字符），并对照 Apple Newsroom 十周年官方数据（78 个市场、11,000+ 银行与卡网合作伙伴）完成多维口径核验及补全两份上游信源的 publisher\_accounts；Simplecast 重播页仅含 RSS 摘要与 31m21s 音频，未公开逐字未删节版本已在 gaps 如实登记。

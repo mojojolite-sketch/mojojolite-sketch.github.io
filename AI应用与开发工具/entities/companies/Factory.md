@@ -26,14 +26,20 @@
   - 2026-09-30 Chris Degnan 倒戈风波：前 Snowflake 首任销售及十年 CRO Chris Degnan 于 [2025-11-06](https://factory.com/news/degnan) 出任 Factory 顾问及董事会观察员；在《Sources》专访上线次日（2026-09-30），Factory CEO Matan Grinberg 公开指控其与 [Cognition](Cognition.md) 密谈并发出解雇声明，约 1 小时后 Cognition 宣布任命 Chris Degnan 为 CRO（Degnan 与 Scott Wu 否认不当行为并称已于周一主动辞任）。事件引爆共同股东 Khosla Ventures 内部分歧——Vinod Khosla 公开称 Factory 为「挣扎中的二线竞品（struggling second tier competitor）」，而 Keith Rabois 公开力挺 Factory（[TechCrunch 2026-09-30](https://techcrunch.com/2026/09/30/factory-ceo-just-accused-his-vc-board-advisor-of-spying-for-cognition/)）。相比估值 \$48B（传以 \$75B 洽谈）、自建 SWE 模型并重资本绑定 CoreWeave/Cerebras 的 [Cognition](Cognition.md)，Factory（\$5B）以模型中立控制面+气隙合规切入大客，直接面对基础模型原厂 CLI 内嵌持久沙盒与企业直客争夺双重挤压。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
+- ← Eno Reyes · 创立 · Co-founder & CTO（rule_verified/verified）
+- ← Khosla Ventures · 投资 / 领投 [2026-04-16..至今]（rule_verified/verified）
+- ← Matan Grinberg · 任职 / 隶属（decision1_verified/verified）
+- → [Cognition](../companies/Cognition.md) · 竞争 / 对标（rule_verified/verified）
+- ← [Sequoia Capital](../companies/Sequoia%20Capital.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
+- ← [NEA](../funds/NEA.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
+- ← Blackstone · 投资 / 领投 [2026-04-16..至今]（rule_verified/verified）
+- ← Chris Degnan · 任职 / 隶属 · Advisor & Board Observer（曾任） [已离任/曾任 · 截止 2026-09-30]（rule_verified/verified）
+- ← Matan Grinberg · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← Sound Ventures · 投资 / 领投 [2026-09-15..至今]（rule_verified/verified）
 
-- `not_disclosed`：Factory 官方及 \$5B 融资新闻稿未披露经审计 ARR（第三方 Dealroom 估测区间为 \$50M–\$100M）、企业业务净毛利率（创始人访谈仅定性自称 margin-positive 且无需自研模型补贴，未给出具体毛利率与多模型抽佣留存），以及金融/大型企业私有仓库上的真实 PR 端到端合并通过率（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
-- `not_disclosed`：Matan Grinberg 在完整逐字稿中披露 token 用量年增超 10 倍、团队在 2026 年由年初 30 人（含 2 名销售）扩至年底 300 人并开展多起并购式招聘，但未公开伦敦/悉尼/东京三地编制分配、已并购初创公司清单及企业客户净留存率（NDR）（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
-
-- [《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)：已完成 Canonical 导读就地二次升级：经 Substack /api/v1/posts 接口取回 50:15（9,869 词 / 55,901 字符）完整公开逐字稿并推翻此前『付费订阅墙后』误判，补充 Matan Grinberg 关于 10x token 增速、团队一年内由 30 人（2 名销售）扩至 300 人与伦敦/悉尼/东京扩张、早期全额退款归零、并购式工程招聘、正毛利与不自研基模论据、OpenAI 切断 Cursor 合同及与 Cognition FDE 路线对比的完整原话，并保留 5 轮融资、Code Review 13 模型基准、Terminal-Bench 4、Sound Ventures 录音前 14 天参投关联及次日 Chris Degnan 倒戈风波核查。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -67,16 +73,11 @@
   > Go back Welcome Chris Degnan November 6, 2025 - 1 minute read Company Share Welcome Chris Degnan We are excited to share that Chris Degnan is joining Factory as an advisor. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
-- ← Eno Reyes · 创立 · Co-founder & CTO（rule_verified/verified）
-- ← Khosla Ventures · 投资 / 领投 [2026-04-16..至今]（rule_verified/verified）
-- ← Matan Grinberg · 任职 / 隶属（decision1_verified/verified）
-- → [Cognition](../companies/Cognition.md) · 竞争 / 对标（rule_verified/verified）
-- ← [Sequoia Capital](../companies/Sequoia%20Capital.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
-- ← [NEA](../funds/NEA.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
-- ← Blackstone · 投资 / 领投 [2026-04-16..至今]（rule_verified/verified）
-- ← Chris Degnan · 任职 / 隶属 · Advisor & Board Observer（曾任） [已离任/曾任 · 截止 2026-09-30]（rule_verified/verified）
-- ← Matan Grinberg · 创立 · Co-founder & CEO（rule_verified/verified）
-- ← Sound Ventures · 投资 / 领投 [2026-09-15..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Factory 官方及 \$5B 融资新闻稿未披露经审计 ARR（第三方 Dealroom 估测区间为 \$50M–\$100M）、企业业务净毛利率（创始人访谈仅定性自称 margin-positive 且无需自研模型补贴，未给出具体毛利率与多模型抽佣留存），以及金融/大型企业私有仓库上的真实 PR 端到端合并通过率（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
+- `not_disclosed`：Matan Grinberg 在完整逐字稿中披露 token 用量年增超 10 倍、团队在 2026 年由年初 30 人（含 2 名销售）扩至年底 300 人并开展多起并购式招聘，但未公开伦敦/悉尼/东京三地编制分配、已并购初创公司清单及企业客户净留存率（NDR）（关联：[《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)）
+
+- [《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)：已完成 Canonical 导读就地二次升级：经 Substack /api/v1/posts 接口取回 50:15（9,869 词 / 55,901 字符）完整公开逐字稿并推翻此前『付费订阅墙后』误判，补充 Matan Grinberg 关于 10x token 增速、团队一年内由 30 人（2 名销售）扩至 300 人与伦敦/悉尼/东京扩张、早期全额退款归零、并购式工程招聘、正毛利与不自研基模论据、OpenAI 切断 Cursor 合同及与 Cognition FDE 路线对比的完整原话，并保留 5 轮融资、Code Review 13 模型基准、Terminal-Bench 4、Sound Ventures 录音前 14 天参投关联及次日 Chris Degnan 倒戈风波核查。

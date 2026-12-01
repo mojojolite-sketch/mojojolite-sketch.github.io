@@ -15,13 +15,16 @@
 - 关键进展：通过 Stateline Power 合资公司为 xAI 部署逾 400–600 MW 移动燃机；2026Q3 营收 \$341.1M（同比 +104.5%），在运约 1 GW，远期在手订单超 \$16B。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → xAI · 合资 Stateline Power (\>900MW 移动燃机)（human_certified/verified）
+- → Global Energy Services Alliance (GESA) · 以 \$263.1M 收购全周期发电运维商 GESA (\>1 GW) [2026-07-01..至今]（rule_verified/verified）
+- → Omega Foundation Services · 以 \$275.2M 收购重型土建与变电站 EPC 商 Omega [2026-09-01..至今]（rule_verified/verified）
+- → Stateline · 合作 / 联合研发 · Joint venture VIE（rule_verified/verified）
+- ← SELC · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
+- → xAI · 供应 / 服务 · 车载移动燃机直供电力（rule_verified/verified）
+- ← NAACP · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
 
-- `unavailable`：本次提取重点覆盖三张法定财务报表、GESA/Omega 并购与 MD&A 披露的 10 月 1 日 \$1.25B 7.000% Senior Notes due 2032、MUFG \$850M 循环授信及 Stateline +\$25M 提款；Note 11/12 存量 2031 票据及可转债精确票息/转股价与 Note 16 单一大客户占比百分比未在本次摘要窗口完整展开。（关联：[《Solaris Energy Infrastructure, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)》](../../blogs/Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)）
-
-- [《Solaris Energy Infrastructure, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)》](../../blogs/Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)：Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q（Period Ended September 30, 2026，2026-11-06 提交 SEC EDGAR）资本结构与信用审计：穿透 \$2.60B 账面债务与 10-01 \$1.25B 7.000% Senior Notes due 2032/MUFG \$850M 授信扩额/Stateline +\$25M 期后融资、利息资本化失真、59.6% 占比的预收款 CFO 及 -\$904.4M 9M 自由现金流缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,12 +42,10 @@
   > Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its \$1.25B 7.000% Senior Notes due 2032 offering. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → xAI · 合资 Stateline Power (\>900MW 移动燃机)（human_certified/verified）
-- → Global Energy Services Alliance (GESA) · 以 \$263.1M 收购全周期发电运维商 GESA (\>1 GW) [2026-07-01..至今]（rule_verified/verified）
-- → Omega Foundation Services · 以 \$275.2M 收购重型土建与变电站 EPC 商 Omega [2026-09-01..至今]（rule_verified/verified）
-- → Stateline · 合作 / 联合研发 · Joint venture VIE（rule_verified/verified）
-- ← SELC · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
-- → xAI · 供应 / 服务 · 车载移动燃机直供电力（rule_verified/verified）
-- ← NAACP · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：本次提取重点覆盖三张法定财务报表、GESA/Omega 并购与 MD&A 披露的 10 月 1 日 \$1.25B 7.000% Senior Notes due 2032、MUFG \$850M 循环授信及 Stateline +\$25M 提款；Note 11/12 存量 2031 票据及可转债精确票息/转股价与 Note 16 单一大客户占比百分比未在本次摘要窗口完整展开。（关联：[《Solaris Energy Infrastructure, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)》](../../blogs/Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)）
+
+- [《Solaris Energy Infrastructure, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)》](../../blogs/Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)：Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q（Period Ended September 30, 2026，2026-11-06 提交 SEC EDGAR）资本结构与信用审计：穿透 \$2.60B 账面债务与 10-01 \$1.25B 7.000% Senior Notes due 2032/MUFG \$850M 授信扩额/Stateline +\$25M 期后融资、利息资本化失真、59.6% 占比的预收款 CFO 及 -\$904.4M 9M 自由现金流缺口。

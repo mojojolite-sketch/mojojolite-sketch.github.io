@@ -31,25 +31,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 一、直接回答：为什么 NVIDIA 有这么多机器人团队与负责人？
 
-之所以外界常觉得英伟达“机器人负责人满天飞”，核心原因在于两点：==第一，NVIDIA 的“三台计算机”架构天然把机器人业务切成了三个完全不同 P&L 与考核口径的部门；第二，NVIDIA Research 由首席科学家 Bill Dally 统筹 400–500 名研究员，按实验室与高校合聘制并行赛马，而中文媒体常把所有实验室主任、产品总监和事业部 VP 笼统译作“英伟达机器人负责人”。==
-
-以下为经本工作台联网核查的 2025–2026 年英伟达机器人与物理 AI 最新组织版图与核心人物清单：
-
-| 层级与板块 | 核心负责人 | 核实头衔（2025–2026） | 核心职责与代表项目 | 与他组边界 |
-| --- | --- | --- | --- | --- |
-| 商业产品与端侧生态（P&L） | Deepu Talla | VP of Robotics and Edge AI | 统筹 Jetson（Orin/Thor）、Isaac 商业软件平台与 Metropolis，主抓开发者生态与边缘芯片出货 | 管商业战略与第三台计算机生态，不直接带基础算法实验室 |
-| 商业产品与端侧生态（P&L） | Murali Gopalakrishna | GM of Robotics & Autonomous Machines | 主导工业制造生态落地（如联合 FANUC 推进产线物理 AI） | 偏工业客户与系统集成交付 |
-| 商业产品与端侧生态（P&L） | Spencer Huang | Director of Product Management, Robotics | 统筹机器人软件栈产品化，打通 Isaac 仿真、合成数据与 GR00T 产品路线 | 负责科研成果向商用 SDK 转化 |
-| 商业产品与端侧生态（P&L） | Amit Goel | Head of Robotics Ecosystem & Edge AI Product | 负责 Jetson 产品线管理、Isaac 全球开发者社区与物理 AI 安全架构 | 聚焦硬件产品定义与开发者运营 |
-| 仿真与数字孪生平台底座 | Rev Lebaredian | VP of Omniverse and Simulation Technology | 统筹 Omniverse、OpenUSD 与 Mega 蓝图，掌管第二台计算机仿真底座与 Isaac Sim 协同 | 管通用 3D 物理仿真与工业数字孪生，服务机器人也服务工厂 |
-| 软件与开源大模型底座 | Kari Briski | VP of Generative AI Software & Enterprise | 统筹企业级 AI 软件栈与 Nemotron 等开源模型工具链 | 支撑上层智能体与工厂推理软件接口 |
-| Research · 具身基础模型 | Jim Fan (范麟熙) / Yuke Zhu (朱玉可) | GEAR Lab 联合负责人（Director & Distinguished Scientist） | 主导 Project GR00T（GR00T N1 / 1.7 / GR00T 2 WAM）、SONIC 全身控制与 RoboTTT | 主攻通用人形/跨本体基础模型与人类视频预训练 |
-| Research · 世界基础模型 | Ming-Yu Liu (刘明宇) | VP of Research | 领衔 Deep Imagination 组与 Cosmos 世界基础模型（视频预测与物理因果仿真） | 为机器人和自动驾驶提供通用世界预测底座 |
-| Research · 视觉感知与加速 | Jan Kautz | VP of Learning and Perception Research (LPR) | 领衔 LPR Lab，主攻多模态 VLM（Eagle/NVILA）、感知解码加速（VFlash）与视觉规划 | 偏视觉感知、VLM 与系统 1 推理加速 |
-| Research · 西雅图机器人实验室 | Yashraj Narang / Ankur Handa / Fabio Ramos / Stan Birchfield | SRL 管理与核心首席科学家团队 | 主导 Isaac Lab、Newton 神经动力学、接触丰富灵巧操作与 Sim-to-Real | 聚焦底层物理仿真器、力控装配与控制算法 |
-| Research · 自主系统规划 | Marco Pavone | ASPIRE 研究组负责人 | 统筹自动驾驶、四足与人形机器人的长视野闭环推理与规划 | 偏运动规划、导航与决策安全边界 |
-
-==2025–2026 关键人事进出核实（防按旧名单误判）==：
+- ==NVIDIA 物理 AI 与机器人体系是什么（核心定义）==：NVIDIA 的机器人体系围绕“三台计算机”架构（DGX 云端训练 + Omniverse / Isaac / Cosmos / Newton 物理仿真 + Jetson 运行时）与 OpenAI Astra / 外部 VLA API 协同搭建，意图将算力芯片、仿真底座与端侧运行环境确立为制造业 AMR、cobot 与灵巧手商业化跨越“四个 9”可靠性门槛的通用基础设施。
+- 背景与归属：本件对应 2026-10-21 GTC Berlin 后 The Information 对 NVIDIA 机器人与边缘 AI 副总裁 Deepu Talla 的深度访谈及中文转述线索，同时经本工作台联网核查补齐 2025–2026 年英伟达物理 AI 组织版图与人事进出清单；由于 Deepu Talla 负责商业产品与端侧生态 P&L，其叙事天然倾向把外部上层智能体（如 Astra、Physical Intelligence）纳入自家“三台计算机”工具链与芯片生态内。
+- 核心实证与边界：直接回答「为什么 NVIDIA 这么多机器人团队与负责人、还有哪些核心负责人」——一方面“三台计算机”天然把业务拆成不同 P&L 与考核口径的部门，另一方面首席科学家 Bill Dally 统筹 NVIDIA Research 约 400–500 名研究员采用多实验室赛马与高校合聘制，中文媒体常将实验室主任、产品总监与事业部 VP 混译为统一头衔。经本工作台核查的最新版图分为三线：① 商业产品与端侧生态（P&L）由 Deepu Talla（VP of Robotics and Edge AI，管 Jetson Orin/Thor、Isaac、Metropolis）统筹，协同 Murali Gopalakrishna（GM，联合 FANUC 工业落地）、Spencer Huang（Director，Isaac 仿真与 GR00T 产品化）与 Amit Goel（Head of Ecosystem，Jetson 与安全架构）；② 仿真与软件底座由 Rev Lebaredian（VP of Omniverse，管 OpenUSD、Mega 蓝图与 Isaac Sim）及 Kari Briski（VP of Generative AI Software，管 Nemotron 工具链）掌舵；③ Research 研发线涵盖 GEAR Lab 联合负责人 Jim Fan（范麟熙）与 Yuke Zhu（朱玉可）（主导 Project GR00T N1/1.7/GR00T 2 WAM、SONIC、RoboTTT）、Deep Imagination 负责人 Ming-Yu Liu（刘明宇，VP，Cosmos 世界基础模型）、LPR Lab 负责人 Jan Kautz（VP，Eagle/NVILA 与 VFlash）、西雅图 SRL 核心团队 Yashraj Narang / Ankur Handa / Fabio Ramos / Stan Birchfield（Isaac Lab、Newton 神经动力学、Sim-to-Real）及 ASPIRE 负责人 Marco Pavone（长视野规划）。2025–2026 关键人事进出与排错核实如下：
 
 1. Dieter Fox（已离任）：原 NVIDIA Seattle Robotics Lab（SRL）创始主任于 2025 年 7 月离开服务近 8 年的英伟达，转任 Allen Institute for AI (Ai2) Senior Research Director 统筹开源机器人基础模型（保留 UW 教职）；SRL 实验室目前由 Yashraj Narang 等资深管理与首席团队承接。
 2. Sanja Fidler 与 Zan Gojcic（已离任）：原 NVIDIA 多伦多 Spatial Intelligence Lab 负责人 Sanja Fidler（VP of AI Research，主导 3D 空间智能）与苏黎世研究总监 Zan Gojcic（主导 NuRec 神经重建）已于 2026 年 8 月离职，联合创办物理 AI 世界模型初创公司 Veeda AI（种子轮融资 \$90M）。

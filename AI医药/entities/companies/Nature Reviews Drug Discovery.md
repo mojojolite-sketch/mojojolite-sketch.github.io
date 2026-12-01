@@ -14,17 +14,7 @@
 - 本库关切重点：长期跟踪计算化学、表型筛选、AI 辅助药物发现临床转化瓶颈与行业基准评测，在本库《insitro 造数据工厂》分析中引用其 2026 年 8 月《Artificial intelligence in drug discovery》十年综述对 AI 制药临床落地边界的独立审视。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：A549 细胞系达 71% 条码效率后剩余约 29% 未读出条码细胞的损耗归因（随机损耗 vs 特定病理或脆弱细胞态的系统性采样偏差），以及复杂原代/iPSC 分化细胞下的最新条码效率均值与方差未在原文披露。 [线索](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish)（关联：[《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)）
-- `not_disclosed`：iALDE 主动学习 0.79 / 0.72 / 0.58 精度数值仅出自 Substack 静态配图标签，未公开对应细胞系测试集规模与混淆矩阵；约 \$26 亿估值系 2021 年历史融资市场报道口径，2026 年最新内部估值未披露。 [线索](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish)（关联：[《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)）
-- `unavailable`：Nature Reviews Drug Discovery（2026-08-07，DOI: 10.1038/s41573-026-01496-2）正文受期刊付费墙限制，本次仅抓回开放摘要与图注。 [线索](https://www.nature.com/articles/s41573-026-01496-2)（关联：[《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)）
-
-- [《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)：已完成上游一手信源穿透与交叉核查：定位 Daphne Koller 与 Max Salick 于 2026-11-05 发表的 Substack 一手原文《Getting Data to Grow in a Dish》，并核对 Nature Communications POSH 论文（DOI: 10.1038/s41467-025-66778-6）、insitro 官网多份新闻稿（BMS 里程碑、CTRO-1013 ADA 数据、CMO Hideo Makimura 任命及 AstraZeneca 合作）与 Nature Reviews Drug Discovery（2026-08-07）十年综述，纠偏 CTRO-1013 入临床时间口径并补齐 insitro 与 Daphne Koller 实体档案。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)
 
@@ -40,3 +30,14 @@
 
 - Artificial intelligence in drug discovery — what it is, where we stand and the path forward（Nature Reviews Drug Discovery）· [原站](https://www.nature.com/articles/s41573-026-01496-2) · [本地原件](../../../../raw/75a3347da9bf307b36ab5aadeeb75b6db506052a0b60a9bfc6f7a91f5bb660ee) · 版本 `digest-material-75a3347da9bf307b36ab5aadeeb75b6db506052a0b60a9bfc6f7a91f5bb660ee@1`
   > Artificial intelligence (AI) in drug discovery has attracted increasing interest over the past decade. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：A549 细胞系达 71% 条码效率后剩余约 29% 未读出条码细胞的损耗归因（随机损耗 vs 特定病理或脆弱细胞态的系统性采样偏差），以及复杂原代/iPSC 分化细胞下的最新条码效率均值与方差未在原文披露。 [线索](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish)（关联：[《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)）
+- `not_disclosed`：iALDE 主动学习 0.79 / 0.72 / 0.58 精度数值仅出自 Substack 静态配图标签，未公开对应细胞系测试集规模与混淆矩阵；约 \$26 亿估值系 2021 年历史融资市场报道口径，2026 年最新内部估值未披露。 [线索](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish)（关联：[《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)）
+- `unavailable`：Nature Reviews Drug Discovery（2026-08-07，DOI: 10.1038/s41573-026-01496-2）正文受期刊付费墙限制，本次仅抓回开放摘要与图注。 [线索](https://www.nature.com/articles/s41573-026-01496-2)（关联：[《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)）
+
+- [《「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元》](../../blogs/%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md)：已完成上游一手信源穿透与交叉核查：定位 Daphne Koller 与 Max Salick 于 2026-11-05 发表的 Substack 一手原文《Getting Data to Grow in a Dish》，并核对 Nature Communications POSH 论文（DOI: 10.1038/s41467-025-66778-6）、insitro 官网多份新闻稿（BMS 里程碑、CTRO-1013 ADA 数据、CMO Hideo Makimura 任命及 AstraZeneca 合作）与 Nature Reviews Drug Discovery（2026-08-07）十年综述，纠偏 CTRO-1013 入临床时间口径并补齐 insitro 与 Daphne Koller 实体档案。

@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 ## 深度拆解与复核
 
-- ==核心结论==：[Ouster (Stereolabs)](../entities/companies/Ouster%20IR.md)（Nasdaq: OUST，2026-02-04 以约 3,500 万美元现金加 180 万股完成收购）旗下 Stereolabs 于 2026-10-27 发布工业级边缘计算盒 ZED Box 2 系列，当日推动 OUST 股价实盘收涨 10.37%（32.79 美元）。==本工作台补齐官方商城定价与完整规格发现，标准款（Orin NX 8GB/16GB，117/157 TOPS）售价 1,799/2,149 美元（被动散热、80W 上限），而跑 VLA 的 Max T4000/T5000（Jetson AGX Thor 64 GB/128 GB，1,200/2,070 FP4 TFLOPS）售价跃升至 5,999/7,999 美元（250W 功耗上限且改为工业主动散热）==；产品真正差异化壁垒并非算力芯片本身，而是双四联 Fakra-Z 8 路 GMSL2 接入、SYNC+IO 硬件级帧同步及与 Ouster 激光雷达共时间轴的一站式数采/AMR 交付套件。
+- ==ZED Box 2 系列是什么（核心定义）==：[Ouster (Stereolabs)](../entities/companies/Ouster%20IR.md) 旗下全资子公司 Stereolabs 于 2026-10-27 推出的工业级机器人边缘计算盒系列，通过双四联 Fakra-Z 原生接入 8 路 GMSL2 摄像头、DB9 专用 SYNC+IO 硬件级帧同步及 ZED SDK 工具链，将多目视觉、Ouster 激光雷达、GNSS/IMU 与端侧推理压入统一硬件，缩短多传感器时间轴联合调试周期。
+- 背景与归属：触发来稿为自媒体《激光雷达老炮儿》（2026-10-28）编译报道，底稿源自美股上市公司 Ouster（Nasdaq: OUST，2026-02-04 以约 3,500 万美元现金加 180 万股收购 Stereolabs）子公司官方新闻稿；内容围绕全栈 Physical AI 叙事放大算力与股价涨幅，服务上市公司资本沟通及「雷达 + 视觉 + 计算盒」套件捆绑放量。
+- 核心实证与边界：新品发布当日推动 OUST 收涨 10.37%（32.79 美元）；本工作台核查官方商城定价与规格，标准款（Jetson Orin NX 8GB/16GB，117/157 TOPS，被动散热、80W 上限）售价 1,799/2,149 美元，面向端侧 VLA 推理的 Max T4000/T5000（Jetson AGX Thor 64 GB/128 GB，1,200/2,070 FP4 TFLOPS，250W 上限、工业主动散热）跃升至 5,999/7,999 美元；产品核心护城河落在 8 路 GMSL2 接口、硬件帧同步与共时间轴数采/AMR 交付套件（算力芯片本身属 NVIDIA 通用方案），而高配版 250W 功耗与近 8,000 美元售价也抬高了中小本体导入门槛。
 
 #### 一、业务切口与核心机制
 

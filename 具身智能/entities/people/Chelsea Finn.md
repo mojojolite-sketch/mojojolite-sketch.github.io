@@ -14,11 +14,11 @@
 - 代表性研究产出：核心参与 Physical Intelligence 旗舰视觉-语言-动作（VLA）基础模型 π0 与开放世界泛化模型 π0.5（arXiv:2504.16054，开源权重库 Physical-Intelligence/openpi）研发，通过超 10,000 小时跨本体真机数据与互联网多模态协同训练，叠加知识绝缘（Knowledge Insulation）机制提升家庭与开放环境未见任务泛化能力。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 📌 归属范围与核验边界
+- → [Physical Intelligence](../companies/Physical%20Intelligence.md) · 联合创立 (π0 / π0.5 VLA)（human_certified/verified）
+- → [Stanford ILIAD Lab (Dorsa Sadigh)](../labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) · Stanford 具身操控学派（曾任） [已离任/曾任]（human_certified/verified）
 
-- [《π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)》](../../blogs/%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md)：Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。模型基于超 10,000 小时跨本体真机灵巧操作数据、互联网多模态数据与高层语义子任务预测进行异构协同训练（Co-training），引入知识绝缘（Knowledge Insulation）机制阻断离散 …
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -36,7 +36,8 @@
   > 【信源巡检核心摘要】 Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。 — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Physical Intelligence](../companies/Physical%20Intelligence.md) · 联合创立 (π0 / π0.5 VLA)（human_certified/verified）
-- → [Stanford ILIAD Lab (Dorsa Sadigh)](../labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) · Stanford 具身操控学派（曾任） [已离任/曾任]（human_certified/verified）
+### 📌 归属范围与核验边界
+
+- [《π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)》](../../blogs/%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md)：Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。模型基于超 10,000 小时跨本体真机灵巧操作数据、互联网多模态数据与高层语义子任务预测进行异构协同训练（Co-training），引入知识绝缘（Knowledge Insulation）机制阻断离散 …

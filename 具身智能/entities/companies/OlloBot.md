@@ -14,15 +14,10 @@
 - 融资与商业数据：依托上市公司体系孵化，独立融资轮次、零售定价与实际出货量公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← 方艺霖 · 任职 / 隶属 · Head / CEO（rule_verified/verified）
 
-- `unavailable`：The Information关于Meta联手傅利叶开发家庭人形原型Max的源报道受付费墙阻断，仅经外部公开检索佐证轮廓（约1.5m/48kg、Jetson Thor、内部研究无商用时间表），未取得可归档一手全文。（关联：[《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)）
-- `unavailable`：Robocurve在X平台发布的机械臂借动作与摄像头秘密通信原帖(x.com/robocurve/status/2116704239003349503)与MakerMods合作者AGI House现场共享帖(x.com/junfanzhu98/status/2116781432819634299)因X抓取限制未能归档原始全文与演示视频帧。（关联：[《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)）
-- `not_disclosed`：瞬恒智能SynDexy C1首批小批量交付的具体消费电子客户名称、单班节拍及独立第三方产线测试报告均尚未对外披露。（关联：[《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)）
-
-- [《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)：SourceMind行业汇编穿透：直连西湖大学官网（2026-10-31《三年前布局，今年爆火丨西湖大学成立新中心》）、瞬恒智能官网正式交付新闻稿及产品主页、OlloBot PRNewswire 稿件、Robocurve 官网及 MakerMods 官网实采文本快照；The Information 关于 Meta 与傅利叶 Max 报道因付费墙未抓原文，Robocurve 秘密通信与 MakerMods 现场 AGI House 的 X 原帖及瞬恒客户产线数据保留为显式缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -42,6 +37,12 @@
   > was named an Honoree in the Best in Home & Entertainment category of the IFA Innovation Awards. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← 方艺霖 · 任职 / 隶属 · Head / CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：The Information关于Meta联手傅利叶开发家庭人形原型Max的源报道受付费墙阻断，仅经外部公开检索佐证轮廓（约1.5m/48kg、Jetson Thor、内部研究无商用时间表），未取得可归档一手全文。（关联：[《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)）
+- `unavailable`：Robocurve在X平台发布的机械臂借动作与摄像头秘密通信原帖(x.com/robocurve/status/2116704239003349503)与MakerMods合作者AGI House现场共享帖(x.com/junfanzhu98/status/2116781432819634299)因X抓取限制未能归档原始全文与演示视频帧。（关联：[《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)）
+- `not_disclosed`：瞬恒智能SynDexy C1首批小批量交付的具体消费电子客户名称、单班节拍及独立第三方产线测试报告均尚未对外披露。（关联：[《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)）
+
+- [《西湖大学成立世界模型研究中心 / Meta联手傅利叶开发人形机器人/ 瞬恒智能完成首批交付 / AI操控机械臂秘密通信》](../../blogs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)：SourceMind行业汇编穿透：直连西湖大学官网（2026-10-31《三年前布局，今年爆火丨西湖大学成立新中心》）、瞬恒智能官网正式交付新闻稿及产品主页、OlloBot PRNewswire 稿件、Robocurve 官网及 MakerMods 官网实采文本快照；The Information 关于 Meta 与傅利叶 Max 报道因付费墙未抓原文，Robocurve 秘密通信与 MakerMods 现场 AGI House 的 X 原帖及瞬恒客户产线数据保留为显式缺口。

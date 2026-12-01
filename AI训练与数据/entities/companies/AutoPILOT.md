@@ -13,16 +13,7 @@
 - 核心机制与实测定位：在单步动作外引入开环宏与无网沙箱闭环 Python 控制器，配合 6 类唤醒事件交还控制权；配套 120 款网页游戏组成 AFK-Bench。GPT-6.1 Sol 实时胜率达 68.6%（VISTA 为 38.3%），API 成本降至五分之一。项目属学术研究框架，公开资料未披露独立商业化公司实体或融资。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：论文项目主页已上线但正文未提供可直接拉取的开源代码库地址，且主表除 GPT-6.1 Sol 跑满 3 个随机种子（360 局）外，Claude Opus 5.5、Qwen4-Max、DeepSeek-V4.1-Flash、GLM-5.3-Flash 与 Hy4-flash 均为节省成本仅评测 1 个种子（1 episode/task）。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
-- `pending_verification`：闭环控制器依赖模型编写基于像素颜色/连通域等启发式 Python 代码，在 2D 浏览器游戏表现突出但面对纹理杂乱的 3D 场景尚待验证；此外在敌对实时环境中零重开首局即胜率仅 11.7%（多数胜利依靠失败重开后的控制器迭代），在不可重开的现实高风险控制中适用性受限。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
-
-- [《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)：UIUC 与 Georgia Tech 团队在 arXiv:2611.28202v2 指出多模态大模型在「等待模型思考的暂停环境」与「时钟持续推进的实时环境」之间存在巨大落差，症结在于现有视觉脚手架（如 VISTA）每次模型调用至多输出一个动作，既造成动作按模型延迟（GPT-6.1 Sol 中位 6.1 秒）陈旧失效，又耗尽调用预算。团队提出无训练脚手架 AutoPILOT，在保留 VISTA 视觉检查与记忆工具之上新增两类时序委派工具——开环宏（run\_macro）与沙箱闭环 Python 屏幕控制器（python run(api)，约 0.4 秒/步直接读屏决策），并配合 6 类唤醒事件安全交还控制权；同时构建含 120 款网页游戏、按 60 秒无操作探针三分为「敌对实时 / 良性实时 / 回合制」且支持实时与暂停双时钟对照的 AFK-Bench。实验表明，在相同预算（100 次调用 / 2,000 秒 / 2,000 步）下，GPT-6.1 Sol 配合 AutoPILOT 在 AFK-Bench 实时成功率达 68.6%（VISTA 仅 38.3%），在 GameWorld 实时保持 80.0%（VISTA 从暂停 84.1% 骤降至 42.9%），增益跨闭源与开源模型（DeepSeek-V4.1-Flash、GLM-5.3-Flash、Hy4-flash）成立，并以 VISTA 五分之一的 API 成本达成相同最终胜率。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [AutoPILOT: A Visual Agent Harness for Real-Time Gameplay](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)
 
@@ -36,3 +27,13 @@
 
 - AutoPILOT: A Visual Agent Harness for Real-Time Gameplay（Tong Zhang）· [原站](https://arxiv.org/abs/2611.28202v2) · [本地原件](../../../../raw/001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca) · 版本 `digest-material-001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca@1`
   > Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：论文项目主页已上线但正文未提供可直接拉取的开源代码库地址，且主表除 GPT-6.1 Sol 跑满 3 个随机种子（360 局）外，Claude Opus 5.5、Qwen4-Max、DeepSeek-V4.1-Flash、GLM-5.3-Flash 与 Hy4-flash 均为节省成本仅评测 1 个种子（1 episode/task）。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
+- `pending_verification`：闭环控制器依赖模型编写基于像素颜色/连通域等启发式 Python 代码，在 2D 浏览器游戏表现突出但面对纹理杂乱的 3D 场景尚待验证；此外在敌对实时环境中零重开首局即胜率仅 11.7%（多数胜利依靠失败重开后的控制器迭代），在不可重开的现实高风险控制中适用性受限。 [线索](https://arxiv.org/abs/2611.28202v2)（关联：[《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)）
+
+- [《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)：UIUC 与 Georgia Tech 团队在 arXiv:2611.28202v2 指出多模态大模型在「等待模型思考的暂停环境」与「时钟持续推进的实时环境」之间存在巨大落差，症结在于现有视觉脚手架（如 VISTA）每次模型调用至多输出一个动作，既造成动作按模型延迟（GPT-6.1 Sol 中位 6.1 秒）陈旧失效，又耗尽调用预算。团队提出无训练脚手架 AutoPILOT，在保留 VISTA 视觉检查与记忆工具之上新增两类时序委派工具——开环宏（run\_macro）与沙箱闭环 Python 屏幕控制器（python run(api)，约 0.4 秒/步直接读屏决策），并配合 6 类唤醒事件安全交还控制权；同时构建含 120 款网页游戏、按 60 秒无操作探针三分为「敌对实时 / 良性实时 / 回合制」且支持实时与暂停双时钟对照的 AFK-Bench。实验表明，在相同预算（100 次调用 / 2,000 秒 / 2,000 步）下，GPT-6.1 Sol 配合 AutoPILOT 在 AFK-Bench 实时成功率达 68.6%（VISTA 仅 38.3%），在 GameWorld 实时保持 80.0%（VISTA 从暂停 84.1% 骤降至 42.9%），增益跨闭源与开源模型（DeepSeek-V4.1-Flash、GLM-5.3-Flash、Hy4-flash）成立，并以 VISTA 五分之一的 API 成本达成相同最终胜率。

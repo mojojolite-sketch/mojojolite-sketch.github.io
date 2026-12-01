@@ -13,14 +13,10 @@
 - 财务治理与业绩节点：主导 Airship AI SPAC 上市后的合规披露与资本结构管理；截至 2026Q3 末，公司以 64 名全职员工实现单季营收 \$6.23M（同比增 429%）、在手已验证积压订单达 \$30.6M（含美国国土安全部 DHS \$29.0M 固定总价合同）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Victor Huang — CEO兼董事长](../people/Victor%20Huang.md) · Airship AI 联合创始与高管团队（human_certified/verified）
 
-- `not_disclosed`：2026年Q3 Form 10-Q披露2900万美元DHS大单与2830万美元待交付积压主要集中在2026年Q4至2027年Q1交付（约75%订单为一次性交付而非长期SaaS年费），但未在公开报表中拆解单笔硬件与软件毛利及2027年Q2之后的续订管线。 [线索](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm)（关联：[《Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M》](../../blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md)）
-- `not_disclosed`：10-Q合并披露9M26前4大客户占总营收80.7%（应收账款前3大客户占84.8%），因联邦安全合同限制未逐一公开各细分部局（如CBP各边防站或DOJ具体机构）的单体金额占比。 [线索](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm)（关联：[《Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M》](../../blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md)）
-
-- [《Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M》](../../blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md)：完成Airship AI 2026年Q3财报与DHS大单的一手穿透核查：抓回detail/52、detail/53、detail/54三份官方IR新闻稿与SEC Q3 2026 Form 10-Q全文快照；核实detail/52实为10月1日DHS 2900万美元Brand-Name-Only固定总价订单，真正的Q3业绩新闻稿位于detail/54，并基于10-Q拆分961.5万美元净利润中的1006万美元权证/或有对价公允价值非现金收益与80.7%的客户集中度。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,6 +36,11 @@
   > Awards Include Tailored Software Integrations, Edge and Server-Side AI Offerings, and Turnkey Integrated Hardware Solutions Expects to Release New Agentic AI Functionality within Ask Airship Before the End of 2026 REDMOND, Wash., Oct. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Victor Huang — CEO兼董事长](../people/Victor%20Huang.md) · Airship AI 联合创始与高管团队（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：2026年Q3 Form 10-Q披露2900万美元DHS大单与2830万美元待交付积压主要集中在2026年Q4至2027年Q1交付（约75%订单为一次性交付而非长期SaaS年费），但未在公开报表中拆解单笔硬件与软件毛利及2027年Q2之后的续订管线。 [线索](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm)（关联：[《Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M》](../../blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md)）
+- `not_disclosed`：10-Q合并披露9M26前4大客户占总营收80.7%（应收账款前3大客户占84.8%），因联邦安全合同限制未逐一公开各细分部局（如CBP各边防站或DOJ具体机构）的单体金额占比。 [线索](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm)（关联：[《Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M》](../../blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md)）
+
+- [《Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M》](../../blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md)：完成Airship AI 2026年Q3财报与DHS大单的一手穿透核查：抓回detail/52、detail/53、detail/54三份官方IR新闻稿与SEC Q3 2026 Form 10-Q全文快照；核实detail/52实为10月1日DHS 2900万美元Brand-Name-Only固定总价订单，真正的Q3业绩新闻稿位于detail/54，并基于10-Q拆分961.5万美元净利润中的1006万美元权证/或有对价公允价值非现金收益与80.7%的客户集中度。

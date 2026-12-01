@@ -16,16 +16,17 @@
 - 技术路线：主张跳过纯遥操模仿学习局限，以互联网视频预训练、自有人形集群接地与世界模型想象强化学习构建通用具身大脑。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [a16z](../funds/a16z.md) · 领投 \$110M 种子轮 [2026-11-23..至今]（rule_verified/verified）
+- ← DST Global · 投资 / 领投 · Seed [2026-11-23..至今]（rule_verified/verified）
+- ← [Danijar Hafner](../people/Danijar%20Hafner.md) · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← [Wilson Yan](../people/Wilson%20Yan.md) · 任职 / 隶属 · CTO（rule_verified/verified）
+- ← Khosla Ventures · 投资 / 领投 · Seed [2026-11-23..至今]（rule_verified/verified）
+- ← [Danijar Hafner](../people/Danijar%20Hafner.md) · 创立 · Co-founder & CEO（rule_verified/verified）
+- ← [Wilson Yan](../people/Wilson%20Yan.md) · 创立 · Co-founder & CTO（rule_verified/verified）
+- ← NVentures · 投资 / 领投 · Seed [2026-11-23..至今]（rule_verified/verified）
 
-- `unavailable`：X 平台上的原发官宣帖文单帖全文与互动评论区（含 @EmboAI / @danijar 首发帖、NVIDIA Robotics 恭喜回复及 Yann LeCun 原帖「Robot world models, awesome!」）受 X 登录墙限制未抓回原始 status 页面，仅通过 fxtwitter 档案认证与第三方媒体转述核验。 [线索](https://x.com/EmboAI)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
-- `not_disclosed`：Embo 与 a16z 官方公告均未披露 \$110M 种子轮的投后估值、各机构出资占比（a16z、Khosla Ventures、DST Global、NVentures 等）及具体股权结构，亦未独立证实中文报道所称「今年 4 月成立」的工商注册日期（其 X 账号 @EmboAI 注册于 2025-06-30）。 [线索](https://embo.com/introducing-embo)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
-- `not_disclosed`：「70,000 GPUs」为团队成员此前在大厂构建多模态模型训练基础设施的过往履历，而非 Embo 现有自有或租用算力集群规模；Embo 尚未披露当前实际集群卡数/卡型、互联网视频预训练总小时数、人形机器人集群硬件型号/合作 OEM、触觉/力控传感器配置及端侧推理控制频率（Hz）。 [线索](https://embo.com/introducing-embo)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
-- `not_disclosed`：官方未公布除 CEO Danijar Hafner 与 CTO Wilson Yan 之外、来自 Meta Superintelligence Labs、NVIDIA Cosmos 及 Diffusion Forcing（MIT）的具体核心成员姓名，亦未发布任何真机实验视频、基准测试成功率分母或客户试点信息。 [线索](https://embo.com/company)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
-
-- [《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)：已穿透至 Embo 官方公告（embo.com/introducing-embo 与 embo.com/company）、领投方 Andreessen Horowitz (a16z) 官方备忘录（a16z.com/announcement/investing-in-embo/），以及核心创始人代表作 Dreamer 4（arXiv:2509.24527）、Blockwise RingAttention 百万上下文模型 LWM（arXiv:2402.08268）与 VideoGPT（arXiv:2104.10157）原始摘要；核验 X 认证主体账号与团队履历，将中文触发稿「机器人前瞻」降级为 trigger\_source。本轮融资估值、自有 GPU 集群规模、人形硬件合作方、真机控制频率与未点名成员名单保留规范来源缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -47,13 +48,13 @@
   > Our mission is to build the general brain for robots to make goods and services abundant and affordable for everyone. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [a16z](../funds/a16z.md) · 领投 \$110M 种子轮 [2026-11-23..至今]（rule_verified/verified）
-- ← DST Global · 投资 / 领投 · Seed [2026-11-23..至今]（rule_verified/verified）
-- ← [Danijar Hafner](../people/Danijar%20Hafner.md) · 任职 / 隶属 · CEO（rule_verified/verified）
-- ← [Wilson Yan](../people/Wilson%20Yan.md) · 任职 / 隶属 · CTO（rule_verified/verified）
-- ← Khosla Ventures · 投资 / 领投 · Seed [2026-11-23..至今]（rule_verified/verified）
-- ← [Danijar Hafner](../people/Danijar%20Hafner.md) · 创立 · Co-founder & CEO（rule_verified/verified）
-- ← [Wilson Yan](../people/Wilson%20Yan.md) · 创立 · Co-founder & CTO（rule_verified/verified）
-- ← NVentures · 投资 / 领投 · Seed [2026-11-23..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：X 平台上的原发官宣帖文单帖全文与互动评论区（含 @EmboAI / @danijar 首发帖、NVIDIA Robotics 恭喜回复及 Yann LeCun 原帖「Robot world models, awesome!」）受 X 登录墙限制未抓回原始 status 页面，仅通过 fxtwitter 档案认证与第三方媒体转述核验。 [线索](https://x.com/EmboAI)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
+- `not_disclosed`：Embo 与 a16z 官方公告均未披露 \$110M 种子轮的投后估值、各机构出资占比（a16z、Khosla Ventures、DST Global、NVentures 等）及具体股权结构，亦未独立证实中文报道所称「今年 4 月成立」的工商注册日期（其 X 账号 @EmboAI 注册于 2025-06-30）。 [线索](https://embo.com/introducing-embo)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
+- `not_disclosed`：「70,000 GPUs」为团队成员此前在大厂构建多模态模型训练基础设施的过往履历，而非 Embo 现有自有或租用算力集群规模；Embo 尚未披露当前实际集群卡数/卡型、互联网视频预训练总小时数、人形机器人集群硬件型号/合作 OEM、触觉/力控传感器配置及端侧推理控制频率（Hz）。 [线索](https://embo.com/introducing-embo)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
+- `not_disclosed`：官方未公布除 CEO Danijar Hafner 与 CTO Wilson Yan 之外、来自 Meta Superintelligence Labs、NVIDIA Cosmos 及 Diffusion Forcing（MIT）的具体核心成员姓名，亦未发布任何真机实验视频、基准测试成功率分母或客户试点信息。 [线索](https://embo.com/company)（关联：[《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)）
+
+- [《英伟达投了！华人科学家造具身大脑，融资8亿元》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md)：已穿透至 Embo 官方公告（embo.com/introducing-embo 与 embo.com/company）、领投方 Andreessen Horowitz (a16z) 官方备忘录（a16z.com/announcement/investing-in-embo/），以及核心创始人代表作 Dreamer 4（arXiv:2509.24527）、Blockwise RingAttention 百万上下文模型 LWM（arXiv:2402.08268）与 VideoGPT（arXiv:2104.10157）原始摘要；核验 X 认证主体账号与团队履历，将中文触发稿「机器人前瞻」降级为 trigger\_source。本轮融资估值、自有 GPU 集群规模、人形硬件合作方、真机控制频率与未点名成员名单保留规范来源缺口。

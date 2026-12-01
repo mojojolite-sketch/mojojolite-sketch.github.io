@@ -25,9 +25,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
-
-==场景与利益披露==：本文《Tutor Intelligence and the Next Age of Machines》（2026-11-01）由 Tutor Intelligence Co-Founder & CEO Josh Gruenstein 署名发布于公司官方博客，写于 a16z 领投 7,500 万美元（\$75M）B 轮融资节点（与 2026-11-02 库内已拆解的 [Investing in Tutor Intelligence](Investing%20in%20Tutor%20Intelligence.md) 互为创始人宣言与领投方叙事对照）。作为自研硬件与模型的一体化创业公司，作者天然有动机突出全栈平台复利（full-stack compounding）与「先部署后自主」的必然性，评估时须把物理商业闭环与远期宏观愿景拆开校验。
+- ==Tutor Intelligence「部署前置」飞轮是什么（核心定义）==：Tutor Intelligence 主张越过实验室等待通用智能成熟的阶段，直接将单臂码垛机器人 Cassie 与双臂半人形机器人 Sonny 租入北美制造与物流产线，借助远程人类导师（Tutors）实时接管长尾异常以保证首日正净经济价值，同时利用付费机队回流同构型真实操作数据训练基础模型。
+- 背景与归属：场景与利益披露——《Tutor Intelligence and the Next Age of Machines》（2026-11-01）由 Co-Founder & CEO Josh Gruenstein 署名发于公司官方博客，写于 a16z 领投 7,500 万美元（\$75M）B 轮节点（与库内 [Investing in Tutor Intelligence](Investing%20in%20Tutor%20Intelligence.md) 互为创始人宣言与领投方叙事对照）；作为全栈软硬一体创业公司，作者倾向强调平台复利（full-stack compounding），评估时须把当下物理商业回路与远期宏观愿景拆开校验。
+- 核心实证与边界：公司累计融资 1.17 亿美元，以 14–18 美元/小时或按件收费交付 Cassie 与 Sonny（上线耗时低至 8 小时），将远程纠偏成本转化为付费工位现金流并规避了纯数采商被下游替代的风险；但创始人两项宏观主张存在口径边界——「未来一年制造美国工业机器人产量多数（plurality）」系基于美国本土制造整机狭义口径（未计日欧巨头主导的进口组装盘），且「已完成美国有效劳动 0.02 bps」缺乏在网机队台数与稼动工时披露。
 
 ### 一、 起源逻辑与「部署前置」技术经济机制
 

@@ -14,17 +14,11 @@
 - 信源角色：在具身研究流中作为融资传闻与行业动态聚合参考（如转述 Bloomberg 关于 Physical Intelligence 洽谈 \$20B 估值融资报道），关键财务条款仍须追溯当事方一手公告复核。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← John Koetsier · 创立 · Founder & Editor-in-Chief（rule_verified/verified）
+- ← Tony Robinson · 任职 / 隶属 · CEO（rule_verified/verified）
 
-- `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Chelsea Finn --founded--\> Physical Intelligence)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Sergey Levine --founded--\> Physical Intelligence)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Physical Intelligence --produces--\> π0.7)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-
-- [《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)：在无原始交割公告条件下保留 \$1B/\$20B 洽谈期缺口，同步抓取 π0.7 官方 arXiv:2604.15483 论文、Penn PAL Lab 300+ 次独立实测（平均进度 42.3%）与 HumanoidMegaHub 历次估值对照完成交叉复核。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -44,7 +38,14 @@
   > Physical Intelligence wants a \$20 billion valuation. Here's the bull and bear case. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← John Koetsier · 创立 · Founder & Editor-in-Chief（rule_verified/verified）
-- ← Tony Robinson · 任职 / 隶属 · CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `unverified_claim`：实体关系入库跳过 (Chelsea Finn --founded--\> Physical Intelligence)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `unverified_claim`：实体关系入库跳过 (Sergey Levine --founded--\> Physical Intelligence)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `unverified_claim`：实体关系入库跳过 (Physical Intelligence --produces--\> π0.7)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+
+- [《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)：在无原始交割公告条件下保留 \$1B/\$20B 洽谈期缺口，同步抓取 π0.7 官方 arXiv:2604.15483 论文、Penn PAL Lab 300+ 次独立实测（平均进度 42.3%）与 HumanoidMegaHub 历次估值对照完成交叉复核。

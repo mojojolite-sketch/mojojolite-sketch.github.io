@@ -7,14 +7,16 @@
 - 关联账号与官方入口：
   - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — Y Combinator 官方 YouTube 频道，Lightcone 与 Startup Podcast 原视频发布入口。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Circleback](../companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- → [Ping Labs (T3 Tools)](../companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
+- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
+- → [Stably AI](../companies/Stably%20AI%20%28Orca%29.md) · 投资 / 领投（rule_verified/verified）
+- → [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
+- → [Broccoli](../companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
+- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）
 
-- `pending_verification`：YouTube 自动转录文本存在明显的语音识别专名误差（将 FDE 识别为 FTE/FDLE/FDU、Palantir 识别为 Palanteer/Palinger/Palunteer、Shyam Sankar 识别为 Sham Sankar、Detachment 201 识别为 Detachment 2011），未逐帧核对视频画面字幕；同时访谈中提及的 Palantir 早期项目毛利转正周期与 YC 案例 Castle / HappyRobot 合同爬坡曲线属口述归属，缺少经审计财务合同验证。 [线索](https://www.youtube.com/watch?v=Zyw-YA0k3xo)（关联：[《Palantir早期高管解释如何正确的践行FDE》](../../blogs/Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md)）
-- `pending_verification`：触发微信稿文末「个人看法」提出 Palantir 成功高度依赖美国军方预算上行周期，且国内工业互联网供应商因 KPI 导向难学 FDE；该归因系微信稿作者独立观点，原 YC 访谈并未就中美政府/企业 IT 采购预算结构做对照实证。 [线索](https://www.youtube.com/watch?v=Zyw-YA0k3xo)（关联：[《Palantir早期高管解释如何正确的践行FDE》](../../blogs/Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md)）
-
-- [《Palantir早期高管解释如何正确的践行FDE》](../../blogs/Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md)：已完整核对 Y Combinator / Lightcone 原视频《The FDE Playbook for AI Startups with Bob McGrew》55,430 字符自动转录稿，微信公众号「AIE共进社」退居触发线索（trigger\_source）。核查识别并纠偏 YouTube 自动字幕中多处 ASR 专名误识（如将 FDE 识别为 FTE/FDLE/FDU、Palantir 识别为 Palanteer/Palinger/Palunteer、Shyam Sankar 识别为 Sham/Sean Sankar、Stephen Cohen 识别为 Stefan Cohen、Detachment 201 识别为 Detachment 2011、GPT-4o/o1/o3 识别为 GBD40/01/03），严格区分讲者一手经验、YC 孵化案例（Castle / HappyRobot）与微信作者末尾关于美国军费预算及国内工业互联网 KPI 的个人评述，并结合库内 Mercor.md、Plato.md 与 OpenAI.md 展开企业交付范式对比。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -34,12 +36,11 @@
   > with AI agents there is no incumbent product and so that I think is why you're seeing the FTE model taking off because there's so much product discovery to do you want to drive the contract size up so you're doing more and more — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Circleback](../companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
-- → [Ping Labs (T3 Tools)](../companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
-- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
-- → [Stably AI](../companies/Stably%20AI%20%28Orca%29.md) · 投资 / 领投（rule_verified/verified）
-- → [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
-- → [Broccoli](../companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
-- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：YouTube 自动转录文本存在明显的语音识别专名误差（将 FDE 识别为 FTE/FDLE/FDU、Palantir 识别为 Palanteer/Palinger/Palunteer、Shyam Sankar 识别为 Sham Sankar、Detachment 201 识别为 Detachment 2011），未逐帧核对视频画面字幕；同时访谈中提及的 Palantir 早期项目毛利转正周期与 YC 案例 Castle / HappyRobot 合同爬坡曲线属口述归属，缺少经审计财务合同验证。 [线索](https://www.youtube.com/watch?v=Zyw-YA0k3xo)（关联：[《Palantir早期高管解释如何正确的践行FDE》](../../blogs/Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md)）
+- `pending_verification`：触发微信稿文末「个人看法」提出 Palantir 成功高度依赖美国军方预算上行周期，且国内工业互联网供应商因 KPI 导向难学 FDE；该归因系微信稿作者独立观点，原 YC 访谈并未就中美政府/企业 IT 采购预算结构做对照实证。 [线索](https://www.youtube.com/watch?v=Zyw-YA0k3xo)（关联：[《Palantir早期高管解释如何正确的践行FDE》](../../blogs/Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md)）
+
+- [《Palantir早期高管解释如何正确的践行FDE》](../../blogs/Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md)：已完整核对 Y Combinator / Lightcone 原视频《The FDE Playbook for AI Startups with Bob McGrew》55,430 字符自动转录稿，微信公众号「AIE共进社」退居触发线索（trigger\_source）。核查识别并纠偏 YouTube 自动字幕中多处 ASR 专名误识（如将 FDE 识别为 FTE/FDLE/FDU、Palantir 识别为 Palanteer/Palinger/Palunteer、Shyam Sankar 识别为 Sham/Sean Sankar、Stephen Cohen 识别为 Stefan Cohen、Detachment 201 识别为 Detachment 2011、GPT-4o/o1/o3 识别为 GBD40/01/03），严格区分讲者一手经验、YC 孵化案例（Castle / HappyRobot）与微信作者末尾关于美国军费预算及国内工业互联网 KPI 的个人评述，并结合库内 Mercor.md、Plato.md 与 OpenAI.md 展开企业交付范式对比。

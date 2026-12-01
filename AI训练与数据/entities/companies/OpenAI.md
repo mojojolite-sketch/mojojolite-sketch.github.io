@@ -14,13 +14,21 @@
 - 合作与实证：已与波士顿儿童医院、Amgen、Moderna、Novo Nordisk、Sanofi 等机构开展科研与诊断辅助合作。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
+- → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · C 轮参投 · Series C（rule_verified/verified）
+- ← Mark Chen · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
+- ← Hemanth Asirvatham (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
+- ← [Mercor](../companies/Mercor.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
+- → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
+- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+- ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
+- ← [Baseten](../companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
+- ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
+- ← [NBER (National Bureau of Economic Research)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
+- ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
 
-- `unavailable`：YouTube Short (https://www.youtube.com/shorts/5OszlMNUZD0, 68s) 的 timedtext 字幕接口返回 HTTP 404，Simplecast 节目页亦无完整逐字稿；视频内口述原话未取回。 [线索](https://www.youtube.com/shorts/5OszlMNUZD0)（关联：[《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)）
-
-- [《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)：已核查 YouTube Short 5OszlMNUZD0 页面元数据与官方简介、a16z RSS 第 1262 期 Working Theory 首期（Sarah Wang / Mark Chen / John Schulman）节目说明，以及官方简介明确引用的 arXiv:2507.11473v2（Chain of Thought Monitorability）40+ 作者完整论文；剔除了本地缓存中日期/嘉宾错位的另一期 a16z 播客文本，并对 HTTP 404 的 68 秒短视频字幕显式登记 unavailable 缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,17 +46,10 @@
   > Drift from legible CoT due to further scaling up RL. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
-- → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · C 轮参投 · Series C（rule_verified/verified）
-- ← Mark Chen · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
-- ← Hemanth Asirvatham (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
-- ← [Mercor](../companies/Mercor.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
-- → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
-- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
-- ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
-- ← [Baseten](../companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
-- ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
-- ← [NBER (National Bureau of Economic Research)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
-- ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：YouTube Short (https://www.youtube.com/shorts/5OszlMNUZD0, 68s) 的 timedtext 字幕接口返回 HTTP 404，Simplecast 节目页亦无完整逐字稿；视频内口述原话未取回。 [线索](https://www.youtube.com/shorts/5OszlMNUZD0)（关联：[《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)）
+
+- [《OpenAI’s Mark Chen: The Future Is Models Aligning Models》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)：已核查 YouTube Short 5OszlMNUZD0 页面元数据与官方简介、a16z RSS 第 1262 期 Working Theory 首期（Sarah Wang / Mark Chen / John Schulman）节目说明，以及官方简介明确引用的 arXiv:2507.11473v2（Chain of Thought Monitorability）40+ 作者完整论文；剔除了本地缓存中日期/嘉宾错位的另一期 a16z 播客文本，并对 HTTP 404 的 68 秒短视频字幕显式登记 unavailable 缺口。

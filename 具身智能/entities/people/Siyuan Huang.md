@@ -14,14 +14,11 @@
 - 代表成果：担任《Unified Visual-Tactile-Action Modeling》（UVTA，arXiv:2609.34182）通讯作者，推动穿戴式外骨骼触觉数据与灵巧手策略共训。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Sharpa](../companies/Sharpa.md) · UVTA 穿戴式视触觉外骨骼合作（human_certified/verified）
+- → [北京通用人工智能研究院](../labs/%E5%8C%97%E4%BA%AC%E9%80%9A%E7%94%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%A0%94%E7%A9%B6%E9%99%A2.md) · 人类视触觉采集研究主任（human_certified/verified）
 
-- `unavailable`：UVTA 的可穿戴触觉外骨骼动捕手套的具体硬件 BOM 成本、标定公差以及工程加工图纸未在论文中完全公开，目前主要依赖自研定制套件；同时 SharpaDex 虽开源但真机长期部署中的传感器磨损与触觉漂移衰减率未披露。（关联：[《触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？》](../../blogs/%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%9D%80%E5%87%BA%E4%B8%80%E5%8C%B9%E9%BB%91%E9%A9%AC%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%BB%88%E4%BA%8E%E8%A2%AB%E8%A7%84%E6%A8%A1%E5%8C%96%E5%9C%B0%E7%94%A8%E8%B5%B7%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
-- `pending_verification`：UVTA 当前评测为 5 项单任务独立训练（single-task policies，各 10 次真机回滚且采用阶段部分计分），在未见物体类别、跨空间光照/纹理剧烈变化或多任务连续复合场景下的泛化能力，尚未经多任务统一大模型与跨实验室独立真机部署复核。（关联：[《触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？》](../../blogs/%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%9D%80%E5%87%BA%E4%B8%80%E5%8C%B9%E9%BB%91%E9%A9%AC%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%BB%88%E4%BA%8E%E8%A2%AB%E8%A7%84%E6%A8%A1%E5%8C%96%E5%9C%B0%E7%94%A8%E8%B5%B7%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
-
-- [《触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？》](../../blogs/%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%9D%80%E5%87%BA%E4%B8%80%E5%8C%B9%E9%BB%91%E9%A9%AC%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%BB%88%E4%BA%8E%E8%A2%AB%E8%A7%84%E6%A8%A1%E5%8C%96%E5%9C%B0%E7%94%A8%E8%B5%B7%E6%9D%A5%E4%BA%86%EF%BC%9F.md)：已完整通读 47,563 字符的一手论文全文（arXiv:2609.34182v2，2026-09-29 发布）并核对项目主页 uni-vta.github.io 与仓库 github.com/uni-vta/UVTA；精准区分 5 项单任务全量加权均分 70%（Table 1）与 3 项缩放实验任务均值 84%（Fig. 5），并揭示其评测采用阶段打分制（Table 3）而非严格二元完成率；微信稿提及的 DexEMG、MoDE-VLA、GALATEA、TacBPM、FTP-1 与 SharpaDex v1.0 均在各自对应位置做了来源隔离。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,7 +38,11 @@
   > Fig. 1. We propose Unified Visual Tactile Action (UVTA) modeling, a framework that enables contact-aware dexterity learning from human tactile data. — PDF p.1
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Sharpa](../companies/Sharpa.md) · UVTA 穿戴式视触觉外骨骼合作（human_certified/verified）
-- → [北京通用人工智能研究院](../labs/%E5%8C%97%E4%BA%AC%E9%80%9A%E7%94%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%A0%94%E7%A9%B6%E9%99%A2.md) · 人类视触觉采集研究主任（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：UVTA 的可穿戴触觉外骨骼动捕手套的具体硬件 BOM 成本、标定公差以及工程加工图纸未在论文中完全公开，目前主要依赖自研定制套件；同时 SharpaDex 虽开源但真机长期部署中的传感器磨损与触觉漂移衰减率未披露。（关联：[《触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？》](../../blogs/%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%9D%80%E5%87%BA%E4%B8%80%E5%8C%B9%E9%BB%91%E9%A9%AC%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%BB%88%E4%BA%8E%E8%A2%AB%E8%A7%84%E6%A8%A1%E5%8C%96%E5%9C%B0%E7%94%A8%E8%B5%B7%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
+- `pending_verification`：UVTA 当前评测为 5 项单任务独立训练（single-task policies，各 10 次真机回滚且采用阶段部分计分），在未见物体类别、跨空间光照/纹理剧烈变化或多任务连续复合场景下的泛化能力，尚未经多任务统一大模型与跨实验室独立真机部署复核。（关联：[《触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？》](../../blogs/%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%9D%80%E5%87%BA%E4%B8%80%E5%8C%B9%E9%BB%91%E9%A9%AC%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%BB%88%E4%BA%8E%E8%A2%AB%E8%A7%84%E6%A8%A1%E5%8C%96%E5%9C%B0%E7%94%A8%E8%B5%B7%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
+
+- [《触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？》](../../blogs/%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%9D%80%E5%87%BA%E4%B8%80%E5%8C%B9%E9%BB%91%E9%A9%AC%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%BB%88%E4%BA%8E%E8%A2%AB%E8%A7%84%E6%A8%A1%E5%8C%96%E5%9C%B0%E7%94%A8%E8%B5%B7%E6%9D%A5%E4%BA%86%EF%BC%9F.md)：已完整通读 47,563 字符的一手论文全文（arXiv:2609.34182v2，2026-09-29 发布）并核对项目主页 uni-vta.github.io 与仓库 github.com/uni-vta/UVTA；精准区分 5 项单任务全量加权均分 70%（Table 1）与 3 项缩放实验任务均值 84%（Fig. 5），并揭示其评测采用阶段打分制（Table 3）而非严格二元完成率；微信稿提及的 DexEMG、MoDE-VLA、GALATEA、TacBPM、FTP-1 与 SharpaDex v1.0 均在各自对应位置做了来源隔离。

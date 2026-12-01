@@ -24,9 +24,9 @@ topic_confidence: 0.8508
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
-
-==场景与利益披露==：本文件为 IEEE Robotics and Automation Society（IEEE RAS / IEEE-RAS）官方发布的《IEEE Transactions on Robot Learning (T-RL) - Information for Authors》（2026-03-05 收录版），属于学会出版管理委员会（Publication Activities Board）的一手制度规则（Role=Data），非商业公司路演。作为 IEEE 旗下专门承接「机器人学习」交叉方向的旗舰期刊（Transactions），T-RL 的规则设计直接反映学术共同体如何在 AI 论文量产背景下守住物理真实性、期刊独立性与顶会联动秩序。
+- ==IEEE T-RL 投稿规范是什么（核心定义）==：《IEEE Transactions on Robot Learning (T-RL) - Information for Authors》是 IEEE 旗下聚焦机器人与自动化系统物理约束及 AI 驱动方法交叉方向的旗舰期刊（Transactions）官方投稿与审稿规则，旨在规范 AI 论文量产背景下的真机物理验证标准、双盲评审纪律及顶会联动秩序。
+- 背景与归属：场景与利益披露：本文件为 IEEE Robotics and Automation Society（IEEE RAS / IEEE-RAS）出版管理委员会（Publication Activities Board）发布的一手制度规则文本（2026-03-05 收录版，Role=Data，非商业公司路演）。
+- 核心实证与边界：规则将真实硬件实验验证列为仿真评测之外的常态硬性预期，录用常规论文可在 270 天内择一申请在 ICRA、IROS、CASE 或 CoRL 专属环节宣讲；同时自 2025 年 1 月起全面执行双盲匿名评审并取消演化论文（evolved papers）类别，绑定作者审稿互惠义务且限制正文篇幅为 12 页双栏，但具体录用率与各年度特刊执行尺度仍受编委会三方会签及独立审稿意见约束。
 
 ### 一、 期刊定位、真机门槛与「期刊→四大顶会」转投机制
 

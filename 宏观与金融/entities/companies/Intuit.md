@@ -15,13 +15,10 @@
 - 关键进展：2026 年 11 月（Q1 FY27）签署协议以 \$3.68B 企业价值向 Bending Spoons 出售 Mailchimp（回笼约 \$3.31B 净现金并换取约 \$3.68 亿锁仓股权），聚焦核心金融 AI。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [Bending Spoons](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Bending%20Spoons.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
 
-- `not_disclosed`：Form 8-K (Item 8.01 / Exhibit 99.01) 仅重溯截止 2026-07-31 的 FY24–FY26 历史分部数据并披露相对公允价值分摊至 Mailchimp 的 6.41 亿美元商誉，未披露按 2026-11-19 签署的 36.8 亿美元出售协议预计计提的 Q2 FY27 资产处置减值或税后损益明细；且未披露分部口径之外 Mailchimp 独立企业级 SBC（集团 20.56 亿美元）与无形资产摊销分摊。 [线索](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm)（关联：[《INTUIT INC. · SEC Form 8-K (2026-11-19)》](../../blogs/INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md)）
-
-- [《INTUIT INC. · SEC Form 8-K (2026-11-19)》](../../blogs/INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md)：法定披露主体 Intuit Inc. (CIK 0000896878) 于 2026-11-19 提交 Form 8-K (Item 8.01 & Exhibit 99.01)，重溯 FY24–FY26 历史分部报表以反映自 2026-08-01 起将 Mailchimp 从 Global Business Solutions 拆分为独立可报告分部：FY26 Mailchimp 营收 12.72 亿美元（-1% YoY）、含研发与客服分摊后分部营业利润 6.04 亿美元（47% 利润率，区别于 Q1 FY27 10-Q 未分摊口径的 64.5%）、按相对公允价值分摊商誉 6.41 亿美元；核心 GBS 分部 FY26 营收 115.92 亿美元（+18% YoY）、营业利润率 77%。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,6 +36,10 @@
   > UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [Bending Spoons](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Bending%20Spoons.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Form 8-K (Item 8.01 / Exhibit 99.01) 仅重溯截止 2026-07-31 的 FY24–FY26 历史分部数据并披露相对公允价值分摊至 Mailchimp 的 6.41 亿美元商誉，未披露按 2026-11-19 签署的 36.8 亿美元出售协议预计计提的 Q2 FY27 资产处置减值或税后损益明细；且未披露分部口径之外 Mailchimp 独立企业级 SBC（集团 20.56 亿美元）与无形资产摊销分摊。 [线索](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm)（关联：[《INTUIT INC. · SEC Form 8-K (2026-11-19)》](../../blogs/INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md)）
+
+- [《INTUIT INC. · SEC Form 8-K (2026-11-19)》](../../blogs/INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md)：法定披露主体 Intuit Inc. (CIK 0000896878) 于 2026-11-19 提交 Form 8-K (Item 8.01 & Exhibit 99.01)，重溯 FY24–FY26 历史分部报表以反映自 2026-08-01 起将 Mailchimp 从 Global Business Solutions 拆分为独立可报告分部：FY26 Mailchimp 营收 12.72 亿美元（-1% YoY）、含研发与客服分摊后分部营业利润 6.04 亿美元（47% 利润率，区别于 Q1 FY27 10-Q 未分摊口径的 64.5%）、按相对公允价值分摊商誉 6.41 亿美元；核心 GBS 分部 FY26 营收 115.92 亿美元（+18% YoY）、营业利润率 77%。

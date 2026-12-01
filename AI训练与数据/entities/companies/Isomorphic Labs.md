@@ -14,14 +14,11 @@
 - 资本支持：获 Thrive Capital 领投外部融资（2025 年 \$6 亿外部融资及后续 \$21 亿 B 轮融资）以扩展计算药物发现引擎。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Alphabet · 分拆 / 衍生自（decision1_verified/verified）
+- ← Max Jaderberg · 任职 / 隶属 · President（decision1_verified/verified）
 
-- `unavailable`：沙盒内未直接下载 YouTube 视频 IiKf3BgBezE 完整逐字字幕，访谈引述基于节目公开摘要与一手播客索引 [线索](https://www.youtube.com/watch?v=IiKf3BgBezE)（关联：[《Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg》](../../blogs/Powering%20AI-Driven%20Drug%20Discovery%20with%20President%20of%20Isomorphic%20Labs%20Max%20Jaderberg.md)）
-- `not_disclosed`：Isomorphic Labs 内部管线临床试验 IND 申报确切时间表及 Eli Lilly / Novartis 合作保密靶点名称未公开披露 [线索](https://www.isomorphiclabs.com/)（关联：[《Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg》](../../blogs/Powering%20AI-Driven%20Drug%20Discovery%20with%20President%20of%20Isomorphic%20Labs%20Max%20Jaderberg.md)）
-
-- [《Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg》](../../blogs/Powering%20AI-Driven%20Drug%20Discovery%20with%20President%20of%20Isomorphic%20Labs%20Max%20Jaderberg.md)：已通过 web\_search 核实《No Priors》2026-11-12 期对 Isomorphic Labs 总裁 Max Jaderberg 访谈核心论据，并与 AI医药 赛道既有 Recursion Q3 2026 10-Q 与 David Baker 克鲁尼安讲座完成交叉对比。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -39,7 +36,11 @@
   > Primary Source Verification Snapshot (d0058) Title: Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg Source / Show: No Priors Podcast (hosted by Sarah Guo and Elad Gil) Guest: Max Jaderberg, — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Alphabet · 分拆 / 衍生自（decision1_verified/verified）
-- ← Max Jaderberg · 任职 / 隶属 · President（decision1_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：沙盒内未直接下载 YouTube 视频 IiKf3BgBezE 完整逐字字幕，访谈引述基于节目公开摘要与一手播客索引 [线索](https://www.youtube.com/watch?v=IiKf3BgBezE)（关联：[《Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg》](../../blogs/Powering%20AI-Driven%20Drug%20Discovery%20with%20President%20of%20Isomorphic%20Labs%20Max%20Jaderberg.md)）
+- `not_disclosed`：Isomorphic Labs 内部管线临床试验 IND 申报确切时间表及 Eli Lilly / Novartis 合作保密靶点名称未公开披露 [线索](https://www.isomorphiclabs.com/)（关联：[《Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg》](../../blogs/Powering%20AI-Driven%20Drug%20Discovery%20with%20President%20of%20Isomorphic%20Labs%20Max%20Jaderberg.md)）
+
+- [《Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg》](../../blogs/Powering%20AI-Driven%20Drug%20Discovery%20with%20President%20of%20Isomorphic%20Labs%20Max%20Jaderberg.md)：已通过 web\_search 核实《No Priors》2026-11-12 期对 Isomorphic Labs 总裁 Max Jaderberg 访谈核心论据，并与 AI医药 赛道既有 Recursion Q3 2026 10-Q 与 David Baker 克鲁尼安讲座完成交叉对比。

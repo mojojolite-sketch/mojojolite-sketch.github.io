@@ -25,12 +25,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 深度拆解与复核
 
+- ==Robot Policies 课程脉络是什么（核心定义）==：这份课堂实录梳理了具身策略从传统模仿学习演化到 Token VLA 的建模与控制体系，将部分可观测马尔可夫决策过程、DAgger/HG-DAgger 在线纠偏、动作分块（ACT）与连续/离散动作头纳入统一框架。其核心设计准则在于按执行频率划分子系统职责——高频底层环路保障物理接触安全，中频模块依托动作分块与连续解码抑制自回归漂移及量化误差，顶层 VLM/VLA 仅在 0.1–4 Hz 慢频域负责任务拆解与空间推理。
+- 背景与归属：素材来自公众号 `human five` 刊登的中文听课笔记（2026-11-24，`https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ`），记录了 2026 秋季一门 Physical AI 高校课程讲座（提及 MolmoAct 与 Gemini Robotics 2 Planner 课堂演示），属教学学习整理（非厂商商业宣传）。原文未交代授课教师、课程代号及英文课件原始出处，站内已另行检索并调阅课上串联的八篇代表性论文（涵盖 ACT、DAgger、HG-DAgger、AMP、RT-2、FAST、OpenVLA-OFT 与 MolmoAct）以补全数学推导和实验基线。
+- 核心实证与边界：整理稿结合强化学习形式化建模（轨迹联合概率、折扣因子与期望回报）对照上述八篇代表工作，明确界定了拿语义推理频段的离散 Token VLA 或通用 API 模型直接操控高频机械臂所引发的频率错配问题。资料边界在于，原微信图文转写丢失了全部行内 LaTeX 公式与定量实验表（须回溯上游原论文补全），且讲师身份及完整课程大纲无法通过公网独立核验。
+
 ### 1. 场景与利益标注、原稿缺陷修复
 
 ![原论文 p.6 · Figure 1: Image from Super Tux Kart’s Star Track.](assets/auto_pdf_67f2fa93_fig1.png)
 
 - 口径与利益披露：本文唯一公开可读原件为微信公众号 `human five` 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（`https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ`），系对 2026 年秋季高校或研究机构 Physical AI 课程讲座（结合现场演示录音与 PPT「43. MolmoAct」「Gemini Robotics 2 Planner」及课程衔接语）的中文听课实录，非单一产品商业路演。因原讲师姓名、课程编号与英文原版 PPT/录音链接未公开披露（公网亦未检出同序列原始课纲页），按规范如实以 `human five` 作为触发并唯一可核实课程实录主入口；同时针对微信 HTML 转写吞掉全部行内 LaTeX 公式与定量基准的缺陷，本工作台已独立拉取讲授脉络涉及的 8 篇上游原始论文全文（ACT `arXiv:2304.13705`、DAgger `arXiv:1011.0686`、HG-DAgger `arXiv:1810.02890`、AMP `arXiv:2104.02180`、RT-2 `arXiv:2307.15818`、FAST `arXiv:2501.09747`、OpenVLA-OFT `arXiv:2502.19645`、MolmoAct `arXiv:2508.07917`）完成公式补全与基准核对，并与站内多篇 VLA 导读及关联科研主体逐一互链。
-- ==核心结论==：把课堂讲授、原始论文与站内控制频谱研究对照后可见，==机器人策略演进的主线不是「用更大的语言模型硬输出关节角」，而是按频率分层解耦：底层靠高频硬件闭环保安全、中层靠 Action Chunking 与连续动作头消除自回归误差与精度塌缩、高层仅让 VLM / VLA 在 0.1–4 Hz 承担空间与任务规划==。直接拿离散 Token VLA 或通用 API 模型直控高频机械臂，本质上是拿语义推理频段去强行覆盖物理接触控制频段。
 
 ### 2. Physical AI 数学框架还原与底层控制链（第一、二部分）
 

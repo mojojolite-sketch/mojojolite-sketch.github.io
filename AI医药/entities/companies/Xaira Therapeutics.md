@@ -18,13 +18,11 @@
   3. 内部临床前管线矩阵（2026 年中首次披露）：聚焦自身免疫性疾病（炎症性肠病、重度免疫炎症）与肿瘤免疫治疗，推进多条从头设计阻断型/激动型单抗与条件激活细胞因子进入 IND 申报准备阶段。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [UW Institute for Protein Design (IPD)](../labs/UW%20Institute%20for%20Protein%20Design%20%28IPD%29.md) · 输出 RFdiffusion All-Atom 与抗体从头设计核心团队（human_certified/pending）
+- ← [David Baker](../people/David%20Baker.md) · 联合创立 AI 蛋白质与虚拟细胞旗舰 (\>\$1B 种子轮)（human_certified/pending）
 
-- `not_disclosed`：Lenacapavir从头设计酰胺连接酶（Max Gantz、Anthony Green与David Baker团队合作）的完整同行评审正刊论文、动力学常数（kcat/KM）及工业级底物浓度放大数据尚未正式发表。（关联：[《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)）
-
-- [《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)：触发线索为微信公众号AlphaDrug对David Baker于2026年11月3日英国皇家学会Croonian Prize Lecture演讲的编译整理；一手核查锚定英国皇家学会官方演讲记录、UW IPD与NVIDIA联合发布的RFD4-Proteina预印本（2026.10）、Nature 2025促进解离可开关IL-2论文（10.1038/s41586-025-09549-z）、bioRxiv 2026肿瘤蛋白酶激活IL-21前药论文（10.64898/2026.09.19.752834）及阿尔茨海默病磷酸化Tau pT231结合蛋白论文（10.64898/2026.10.20.760520）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -44,7 +42,10 @@
   > - Primary Source Title: Advances in computational protein design (Royal Society Croonian Prize Lecture, Nov 3–4, 2026) & Biomolecular design through latent reasoning with RFD4-Proteina (UW IPD / NVIDIA Preprint, Oct 2026) - Principal Investigator: Prof. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [UW Institute for Protein Design (IPD)](../labs/UW%20Institute%20for%20Protein%20Design%20%28IPD%29.md) · 输出 RFdiffusion All-Atom 与抗体从头设计核心团队（human_certified/pending）
-- ← [David Baker](../people/David%20Baker.md) · 联合创立 AI 蛋白质与虚拟细胞旗舰 (\>\$1B 种子轮)（human_certified/pending）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：Lenacapavir从头设计酰胺连接酶（Max Gantz、Anthony Green与David Baker团队合作）的完整同行评审正刊论文、动力学常数（kcat/KM）及工业级底物浓度放大数据尚未正式发表。（关联：[《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)）
+
+- [《诺奖得主Baker最新演讲：AI正在颠覆生命科学！》](../../blogs/%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md)：触发线索为微信公众号AlphaDrug对David Baker于2026年11月3日英国皇家学会Croonian Prize Lecture演讲的编译整理；一手核查锚定英国皇家学会官方演讲记录、UW IPD与NVIDIA联合发布的RFD4-Proteina预印本（2026.10）、Nature 2025促进解离可开关IL-2论文（10.1038/s41586-025-09549-z）、bioRxiv 2026肿瘤蛋白酶激活IL-21前药论文（10.64898/2026.09.19.752834）及阿尔茨海默病磷酸化Tau pT231结合蛋白论文（10.64898/2026.10.20.760520）。

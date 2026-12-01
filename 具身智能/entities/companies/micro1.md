@@ -14,14 +14,10 @@
 - 营收与融资：公开媒体报道其转型后 ARR 已突破数亿美元规模，并完成超 \$100M 融资、投后估值达 \$4B。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Ali Ansari · 创立 · Founder & CEO（rule_verified/verified）
 
-- `pending_verification`：Dual-Arm Sim 本轮公开结果仅覆盖 10 款通过供应商 API 接入的通用大模型（仿真思考时暂停、单步 120 次决策、执行 40% 位移缩放），面向机器人高频控制的 VLA 模型评测（计划 240 步适配器）仍标注为即将加入，尚未披露实测成绩。（关联：[《micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报》](../../blogs/micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)）
-- `not_disclosed`：micro1 未开源手术室 Isaac Sim 场景资产与完整评测判定脚本，亦未披露 800 次试验中除 Gemini 4 Argon（\$119）、Claude Fable 5.1（\$839）与 GPT-6.1 Sol（\$103）外其余 7 款模型的具体 API 调用总费用及真机迁移对照数据。（关联：[《micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报》](../../blogs/micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)）
-
-- [《micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报》](../../blogs/micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)：完成一手信源核验与分诊：复用 micro1 官方 Dual-Arm Sim Benchmark 完整长文与定量试验数据，核实 800 次试验中仅 11 次完成、213 次完成声明 100% 误报（含 94 次未接触物体）、793 次初始位置估计中位误差 33 cm 及 200 次双臂样本转移零成功等全部分析维度；识别本轮仅评测低频 API 通用模型（VLA 适配尚在规划）的实验边界。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,6 +37,11 @@
   > Picking up a vial is easy. Picking up the right vial, without touching its neighbour, carrying it without letting go and placing it exactly where it belongs is not. Knowing for certain that it worked is harder still. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Ali Ansari · 创立 · Founder & CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：Dual-Arm Sim 本轮公开结果仅覆盖 10 款通过供应商 API 接入的通用大模型（仿真思考时暂停、单步 120 次决策、执行 40% 位移缩放），面向机器人高频控制的 VLA 模型评测（计划 240 步适配器）仍标注为即将加入，尚未披露实测成绩。（关联：[《micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报》](../../blogs/micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)）
+- `not_disclosed`：micro1 未开源手术室 Isaac Sim 场景资产与完整评测判定脚本，亦未披露 800 次试验中除 Gemini 4 Argon（\$119）、Claude Fable 5.1（\$839）与 GPT-6.1 Sol（\$103）外其余 7 款模型的具体 API 调用总费用及真机迁移对照数据。（关联：[《micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报》](../../blogs/micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)）
+
+- [《micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报》](../../blogs/micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)：完成一手信源核验与分诊：复用 micro1 官方 Dual-Arm Sim Benchmark 完整长文与定量试验数据，核实 800 次试验中仅 11 次完成、213 次完成声明 100% 误报（含 94 次未接触物体）、793 次初始位置估计中位误差 33 cm 及 200 次双臂样本转移零成功等全部分析维度；识别本轮仅评测低频 API 通用模型（VLA 适配尚在规划）的实验边界。

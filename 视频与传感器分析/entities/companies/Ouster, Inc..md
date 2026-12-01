@@ -14,14 +14,18 @@
 - 并购扩张与标杆交付：2023 年完成与 Velodyne Lidar 合并；2026 年 2 月以约 \$35M 现金加 180 万股股票收购法国 3D 双目视觉公司 Stereolabs SAS（ZED 相机）；2026 年 11 月携 BlueCity 与 REV8 赢得纳什维尔交通局（NDOT）二期数百万美元扩容合同，将当地激光雷达联网路口扩至 200 余个。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Velodyne Lidar · 并购 / 接盘（rule_verified/verified）
+- ← Mark Frichtl · 创立 · Co-founder & CTO（rule_verified/verified）
+- → Indra · 合作 / 联合研发 · electronic tolling / BlueCity（rule_verified/verified）
+- → [Stereolabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Stereolabs.md) · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
+- → Nashville Department of Transportation (NDOT) · 供应 / 服务 · Ouster BlueCity with REV8 · Ouster BlueCity with REV8 OS1 Max digital lidar (100 additional intersections, \>200 contracted total)（decision1_verified/verified）
+- → Benchmark · 合作 / 联合研发 · LiDAR manufacturing capacity（rule_verified/verified）
+- ← Angus Pacala · 创立 · Co-founder & CEO（rule_verified/verified）
+- → Stereolabs SAS · 并购 / 接盘 · 3D vision / ZED（rule_verified/verified）
+- → Stereolabs SAS (Ouster Subsidiary) · 并购 / 接盘 [2026-02-04..至今]（human_certified/verified）
 
-- `unavailable`：Ouster IR 子站（investors.ouster.com）2026-11-17 新闻稿原页受 Akamai EdgeSuite 403 拦截未能直接抓回原始 HTML，已通过 Ouster 官网 4 篇一手技术/合规/项目公告及 Traffic Technology Today 2026-11-18 原文报道完成事实交叉还原。 [线索](https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic)（关联：[《Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville》](../../blogs/Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md)）
-- `not_disclosed`：公告仅披露纳什维尔二期为「数百万美元（multimillion-dollar）」合同且依托美国交通部 1,000 万美元 SMART 二期联邦拨款（LADDMS 项目），未公布 Ouster 实际分得的精确合同额、硬件与 BlueCity SaaS 授权拆分比例及 100 个新路口的季度收入确认节奏。 [线索](https://www.traffictechnologytoday.com/news/traffic-management/nashville-adds-100-lidar-intersections-to-bluecity-traffic-network.html)（关联：[《Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville》](../../blogs/Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md)）
-
-- [《Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville》](../../blogs/Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md)：由于 Ouster IR 子站（investors.ouster.com）新闻稿原链接触发 Akamai EdgeSuite 403 访问限制，本工作台已穿透拉取 Ouster 官网一手产品/技术/合规发布稿（BABA 系统合规公告、Privacy by Design 边缘 AI 架构稿、REV8 L4 Silicon 芯片发布稿及纳什维尔一期项目稿）与专业 ITS 媒体 Traffic Technology Today 2026-11-18 原文报道完成多源交叉核验，补全高管、NDOT 与范德比尔特大学原话及工程参数；IR 子站 HTML 原页与精准分拆合同额已分别在 gaps 登记为 unavailable 与 not\_disclosed。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -45,14 +49,11 @@
   > A new generation of Ouster digital lidar, powered by custom L4 Ouster Silicon. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Velodyne Lidar · 并购 / 接盘（rule_verified/verified）
-- ← Mark Frichtl · 创立 · Co-founder & CTO（rule_verified/verified）
-- → Indra · 合作 / 联合研发 · electronic tolling / BlueCity（rule_verified/verified）
-- → [Stereolabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Stereolabs.md) · 并购 / 接盘 · 约3500万美元现金+180万股 [2026-02-04..至今]（rule_verified/verified）
-- → Nashville Department of Transportation (NDOT) · 供应 / 服务 · Ouster BlueCity with REV8 · Ouster BlueCity with REV8 OS1 Max digital lidar (100 additional intersections, \>200 contracted total)（decision1_verified/verified）
-- → Benchmark · 合作 / 联合研发 · LiDAR manufacturing capacity（rule_verified/verified）
-- ← Angus Pacala · 创立 · Co-founder & CEO（rule_verified/verified）
-- → Stereolabs SAS · 并购 / 接盘 · 3D vision / ZED（rule_verified/verified）
-- → Stereolabs SAS (Ouster Subsidiary) · 并购 / 接盘 [2026-02-04..至今]（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Ouster IR 子站（investors.ouster.com）2026-11-17 新闻稿原页受 Akamai EdgeSuite 403 拦截未能直接抓回原始 HTML，已通过 Ouster 官网 4 篇一手技术/合规/项目公告及 Traffic Technology Today 2026-11-18 原文报道完成事实交叉还原。 [线索](https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic)（关联：[《Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville》](../../blogs/Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md)）
+- `not_disclosed`：公告仅披露纳什维尔二期为「数百万美元（multimillion-dollar）」合同且依托美国交通部 1,000 万美元 SMART 二期联邦拨款（LADDMS 项目），未公布 Ouster 实际分得的精确合同额、硬件与 BlueCity SaaS 授权拆分比例及 100 个新路口的季度收入确认节奏。 [线索](https://www.traffictechnologytoday.com/news/traffic-management/nashville-adds-100-lidar-intersections-to-bluecity-traffic-network.html)（关联：[《Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville》](../../blogs/Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md)）
+
+- [《Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville》](../../blogs/Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md)：由于 Ouster IR 子站（investors.ouster.com）新闻稿原链接触发 Akamai EdgeSuite 403 访问限制，本工作台已穿透拉取 Ouster 官网一手产品/技术/合规发布稿（BABA 系统合规公告、Privacy by Design 边缘 AI 架构稿、REV8 L4 Silicon 芯片发布稿及纳什维尔一期项目稿）与专业 ITS 媒体 Traffic Technology Today 2026-11-18 原文报道完成多源交叉核验，补全高管、NDOT 与范德比尔特大学原话及工程参数；IR 子站 HTML 原页与精准分拆合同额已分别在 gaps 登记为 unavailable 与 not\_disclosed。

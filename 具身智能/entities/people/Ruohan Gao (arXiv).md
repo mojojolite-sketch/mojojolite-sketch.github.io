@@ -14,14 +14,12 @@
 - 近期代表作：作为通讯作者指导 Kelin Yu 等人发布视触觉在线残差强化学习框架 OmniTacTune（arXiv:2607.03723）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Kelin Yu](../people/Kelin%20Yu.md) · 师承（rule_verified/verified）
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
+- → University of Maryland, College Park · 任职 / 隶属（rule_verified/verified）
 
-- `not_disclosed`：OmniTacTune 项目主页（colinyu1.github.io/omnitactune-site）与 arXiv:2607.03723v1 截至 2026-11 仅开放 Paper/arXiv/Video/X 链接，尚未公布官方训练与真机控制开源代码仓及模型权重，核心超参数与模块细节均依论文正文与附录核验。 [线索](https://colinyu1.github.io/omnitactune-site/)（关联：[《洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路》](../../blogs/%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md)）
-- `unavailable`：触发线索中提及的《灵光一现Eaiaha!》第五期完整版文字对谈《触觉如何让机器人学会接触：对谈 OmniTacTune 作者於柯霖》微信长文未在本次同步拉回，受访观点仅以触发线索快剪精华及论文正文为凭。 [线索](https://mp.weixin.qq.com/s?__biz=MzY5NjM5OTIzMA%3D%3D&mid=2247483740&idx=1&sn=43c1479d5eeab63da18eabd06126a1fa)（关联：[《洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路》](../../blogs/%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md)）
-
-- [《洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路》](../../blogs/%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md)：已穿透至一手论文全文（arXiv:2607.03723v1 HTML 全文，2026-07-04 提交，CoRL 2026 录用暨 RSS 2026 Tac-for-FM Workshop 最佳论文）、官方项目主页（colinyu1.github.io/omnitactune-site）以及五位署名作者（Kelin Yu、Haode Zhang、Harish Ravichandar、Yunhai Han、Ruohan Gao）全部官方学术主页；同时结合本工作台已入库的 Ego4WAM（arXiv:2609.40341）、NVIDIA GR00T 2 / X-Adapt 与 PLD（arXiv:2511.00091）完成横向边界比对。微信推文《具身纪元》与访谈节目《灵光一现Eaiaha!》退居触发线索。未公开开源代码仓链接及 Eaiaha! 第五期完整文字逐字稿仍保留规范缺口。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -31,7 +29,7 @@
 
 - 这种鲜明的观点好好，研究一下这篇论文，还有作者的学术背景
 
-> 导读核心结论：来源：arXiv:2607.03723 · OmniTacTune (CoRL 2026 / RSS 2026 Tac-for-FM Best Paper) · 官方项目主页
+> 导读核心结论：OmniTacTune 是什么（核心定义）：由马里兰大学（UMD）与佐治亚理工学院（Georgia Tech）联合提出的真机在线触觉残差强化学习框架，针对人类 27 自由度软体手与机器人平行夹爪+硅胶视触觉弹性体之间的接触动力学鸿沟，先以「12 分钟自主采集 + ControlTac 力扰动轨迹增强」冷启动缺失离线触觉示范的 Flow-Tactile Critic 与编码器，再通过策略无关的残差接口在毫米级插拔等接触后（Post-Contact）阶段修正弱视觉基座动作。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -52,8 +50,11 @@
   > Visual policies learned from human videos, teleoperation, and robot demonstrations offer scalable motion priors, but often fail in contact-rich manipulation, where success significantly depends on local force and contact geometry. — 原文提取
 
 
-## 4. 关联实体网络（Verified Entity Ontology）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Kelin Yu](../people/Kelin%20Yu.md) · 师承（rule_verified/verified）
-- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
-- → University of Maryland, College Park · 任职 / 隶属（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：OmniTacTune 项目主页（colinyu1.github.io/omnitactune-site）与 arXiv:2607.03723v1 截至 2026-11 仅开放 Paper/arXiv/Video/X 链接，尚未公布官方训练与真机控制开源代码仓及模型权重，核心超参数与模块细节均依论文正文与附录核验。 [线索](https://colinyu1.github.io/omnitactune-site/)（关联：[《洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路》](../../blogs/%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md)）
+- `unavailable`：触发线索中提及的《灵光一现Eaiaha!》第五期完整版文字对谈《触觉如何让机器人学会接触：对谈 OmniTacTune 作者於柯霖》微信长文未在本次同步拉回，受访观点仅以触发线索快剪精华及论文正文为凭。 [线索](https://mp.weixin.qq.com/s?__biz=MzY5NjM5OTIzMA%3D%3D&mid=2247483740&idx=1&sn=43c1479d5eeab63da18eabd06126a1fa)（关联：[《洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路》](../../blogs/%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md)）
+
+- [《洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路》](../../blogs/%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md)：已穿透至一手论文全文（arXiv:2607.03723v1 HTML 全文，2026-07-04 提交，CoRL 2026 录用暨 RSS 2026 Tac-for-FM Workshop 最佳论文）、官方项目主页（colinyu1.github.io/omnitactune-site）以及五位署名作者（Kelin Yu、Haode Zhang、Harish Ravichandar、Yunhai Han、Ruohan Gao）全部官方学术主页；同时结合本工作台已入库的 Ego4WAM（arXiv:2609.40341）、NVIDIA GR00T 2 / X-Adapt 与 PLD（arXiv:2511.00091）完成横向边界比对。微信推文《具身纪元》与访谈节目《灵光一现Eaiaha!》退居触发线索。未公开开源代码仓链接及 Eaiaha! 第五期完整文字逐字稿仍保留规范缺口。

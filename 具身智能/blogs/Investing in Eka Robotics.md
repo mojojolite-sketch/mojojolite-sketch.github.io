@@ -26,7 +26,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 深度拆解与复核
 
-==口径与利益披露==：本文《Investing in Eka Robotics》（2026-10-20，Andreessen Horowitz (a16z) 官网与 Substack 同步发布）由 Raghu Raghuram 与 Yoko Li 联合署名。作为 Eka Robotics 本轮 A 轮领投方与股东，a16z 具有明确激励将「触力协同设计 + 仿真强化学习」塑造为超越纯视觉 VLA 的下一代物理 AI 主流范式；本工作台将原文技术论证、第三方媒体融资口径与实验室节拍指标拆开核查。
+- ==Eka Robotics 投资备忘录是什么（核心定义）==：本文《Investing in Eka Robotics》（2026-10-20）是 Andreessen Horowitz（a16z）对具身智能初创公司 Eka Robotics（MIT CSAIL 副教授 Pulkit Agrawal 与前 DeepMind 研究员、SAC 算法共同提出者 Tuomas Haarnoja 联合创立）的投资逻辑拆解，核心主旨是以 Vision-Force-Action（VFA）软硬协同与物理仿真强化学习（算力生成失败恢复经验），补足纯视觉 VLA 在接触富集工业场景下缺少滑移与阻力实时反馈的缺口。
+- 背景与归属：口径与利益披露——原文于 2026-10-20 在 a16z 官网与 Substack 同步刊发，由 Raghu Raghuram 与 Yoko Li 联合署名。作为 Eka Robotics 本轮 A 轮领投方与股东，a16z 具有明确激励将「触力协同设计 + 仿真强化学习」塑造为超越纯视觉 VLA 的下一代物理 AI 主流范式；本工作台核查时将原文技术论证、第三方媒体融资口径与实验室节拍指标拆开界定。
+- 核心实证与边界：通读 9,518 字符英文备忘录原文，一手文件直接证实的内容为 a16z 领投 Eka Robotics A 轮，以及实验室上料与料箱拣选（induction and bin-picking）最高达 1,500 次/小时（相当于人类速度的 2.5 倍）的易碎物与插接演示；而 1.5 亿美元 A 轮金额、F-Prime 联投、14.5 亿美元投后估值、此前约 1,100 万美元种子轮及 >95% 成功率（1 kg 以内物体）均源自 TechCrunch、PitchBook 等二手媒体数据库，未写入 a16z 备忘录正文。
 
 ### 一、 9,518 字英文备忘录一级深度拆解：VFA 软硬协同与仿真 RL 路线
 

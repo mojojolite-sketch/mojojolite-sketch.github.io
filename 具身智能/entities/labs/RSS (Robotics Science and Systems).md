@@ -7,13 +7,7 @@
 - 关联账号与官方入口：
   - 机构官网 · 同行评议论文集（RSS (Robotics Science and Systems)）：[机构／作者主页](https://roboticsconference.org/) · 登记对象 `digest-publisher-106bfcc9117b8115c9565a8f` — Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文件名一致）。
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 📌 归属范围与核验边界
-
-- [《Call for Papers · Robotics: Science and Systems (RSS 2027)》](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)：已抓取 roboticsconference.org/information/cfp/ 完整一手征稿正文（11,845 字符），完整还原 RSS 2027（雅典，2027-07-06 至 07-11）两阶段导师制审稿（Stage 1 扩展摘要 2026-12-04 截稿 → Extension Charter 2027-02-26 签发 → Stage 2 终稿 2027-04-16 截稿）、Signed Reviews、阴性结果容忍、作者匿名与幻觉引用自动化桌拒等细则，并与聚焦可复现基准与独立验证（T3/T4）的研究框架完成对齐。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Call for Papers · Robotics: Science and Systems (RSS 2027)](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)
 
@@ -27,3 +21,10 @@
 
 - Call for Papers · Robotics: Science and Systems (RSS 2027)（RSS (Robotics Science and Systems)）· [原站](https://roboticsconference.org/information/cfp/) · [本地原件](../../../../raw/f8aea12a9ede49287e36c3b73474e122b18521b4fc83ebe0daec78811446325e) · 版本 `digest-material-f8aea12a9ede49287e36c3b73474e122b18521b4fc83ebe0daec78811446325e@1`
   > welcomes Science and Systems papers that report on novel scientific and systems contributions. As always, we solicit your best work. This year, we are introducing new elements to the review and publication process. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 📌 归属范围与核验边界
+
+- [《Call for Papers · Robotics: Science and Systems (RSS 2027)》](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)：已抓取 roboticsconference.org/information/cfp/ 完整一手征稿正文（11,845 字符），完整还原 RSS 2027（雅典，2027-07-06 至 07-11）两阶段导师制审稿（Stage 1 扩展摘要 2026-12-04 截稿 → Extension Charter 2027-02-26 签发 → Stage 2 终稿 2027-04-16 截稿）、Signed Reviews、阴性结果容忍、作者匿名与幻觉引用自动化桌拒等细则，并与聚焦可复现基准与独立验证（T3/T4）的研究框架完成对齐。

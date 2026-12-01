@@ -25,9 +25,9 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 ## 深度拆解与复核
 
-## 场景与利益标注
-
-本演讲为 Ted Xiao 于 2026-10-16 在旧金山 Humanoid Hub Conference 发表的公开主题演讲（原题 What Does a Post-AGI Physical World Look Like）。==口径与利益披露==：Ted Xiao 曾在 Google DeepMind 任职 8 年（参与构建 SayCan、RT-1、RT-2 与 Open X-Embodiment），约 1 年半前参与创立由 Jeff Bezos 与 Vik Bajaj 联合担任联席 CEO 的工业物理 AI 公司 Prometheus（Project Prometheus，媒体报道首轮融资 \$6.2B、2026 年 6 月 B 轮融资 \$12B 且估值约 \$41B）。因此，其关于“即使 AGI 与通用机器人大功告成，物理世界仍因未加速验证环节而最多提速 2 倍，必须深入工业工程流建构闭环 Verifier”的核心论断，与 Prometheus 主攻航空航天、汽车、算力硬件及重工制造工程软件的商业站位高度一致；但该物理时序约束本身基于计算与实验的第一性原理，具有独立参考价值。中文公众号「海外独角兽」（编译：Haozhen）属二次编译，已降级为触发线索。
+- ==Close the Loop（物理世界 Verification 论断）是什么（核心定义）==：该演讲是工业物理 AI 从业者对 Post-AGI 时代物理世界加速上限的第一性原理拆解，指出即便 AGI 与通用机器人实现突破，受 Amdahl 定律约束，只要制造与工程测试中的物理验证（Verification）环节未被加速，全链条总效率最多仅能提升 2 倍，因此必须深入工业工程流建构可微、可靠的闭环 Verifier。
+- 背景与归属：场景与利益及口径与利益披露——内容为 Ted Xiao 于 2026-10-16 在旧金山 Humanoid Hub Conference 发表的主题演讲《What Does a Post-AGI Physical World Look Like》（中文公众号「海外独角兽」编译属二次线索）。Ted Xiao 曾在 Google DeepMind 任职 8 年（参与构建 SayCan、RT-1、RT-2 与 Open X-Embodiment），约 1 年半前参与创立由 Jeff Bezos 与 Vik Bajaj 任联席 CEO 的工业物理 AI 公司 Project Prometheus（媒体报道首轮融资 \$6.2B、2026 年 6 月 B 轮融资 \$12B、估值约 \$41B），其核心论断与 Prometheus 主攻航空航天、汽车、算力硬件及重工制造工程软件的商业站位高度一致，但其基于计算与实验时序的物理约束分析具备独立参考价值。
+- 核心实证与边界：演讲结合跨行业实测约束论证瓶颈：快充电池循环测试逾 1 年半、新药至三期临床常超十年、Amgen 对 53 项临床前癌症研究仅成功复现 6 项（约 11%），且 Periodic Labs 的 LLM 衍射判读与专家一致率达 77%；机器人领域中，Unitree G1 运控可在单卡 GPU 上训练 15 分钟零样本迁移真机，而灵巧操作仍受限于真机示范与人工 A/B 评测的耗时成本。边界在于本文属理念与行业架构演讲（非单一实证论文），且基于历史实验拟合的代理 Verifier 在分布外（OOD）新设计上准确度显著下滑，同时面临强化学习 Reward Hacking 风险。
 
 ### 一、Amdahl 定律下的物理工程瓶颈与 Verification 上限
 

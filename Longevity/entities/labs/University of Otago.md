@@ -7,24 +7,7 @@
 - 关联账号与官方入口：
   - otago.ac.nz（University of Otago）：[机构／作者主页](https://www.otago.ac.nz/) · 登记对象 `digest-publisher-d2d1b0ac0f280cf36b839f48` — Lancet 2019 碳水化合物质量与膳食纤维研究主导机构
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
-
-### 💬 追问与核查：《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》
-
-- 标题党还是符合逻辑的好框架？
-
-关联文章：[《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)
-
-> 追查结论摘要：核心判断：针对「标题党还是符合逻辑的好框架」，结论是「标题借用了40岁抗衰的流量钩子，但正文是一套罕见经得起一手医学文献交叉验证的负向筛选框架」。作者 Michael Infinite（BasicDynamics）没有卖货或神化长寿分子，而是先用「40岁后抵抗力断崖」把读者拉进来，再用四层循证尺子和「查—缺—补」机制，把 NMN、白藜芦醇、维生素 C 泡腾片等热门补剂逐一拆掉，把睡眠、流感疫苗、膳食纤维与腰围管理放在胶囊之前。
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：原文为中文科普系列第七篇，未公开同系列前六篇全部原始外链清单与潜在商业关联披露；正文在引用睡眠、维生素D、镁与益生菌数据时省略了置信区间、亚组限定前提（如维D 0.30/0.75仅限每日/每周亚组，镁24周HbA1c改善仅针对T2D患者）及2024–2025年最新Cochrane/Lancet更新。（关联：[《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)）
-- `unavailable`：部分被引原刊全文（Lancet 2019、Lancet Diabetes Endocrinol 2025、Science 2021、NEJM 2019、Br J Nutr 2022、Immunobiology 1985）受出版商付费墙限制，当前基于NCBI PubMed一手结构化摘要、Cochrane公开摘要及WHO/NIH ODS/中国营养学会公开标准完成核查。（关联：[《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)）
-
-- [《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)：已穿透原文引用的13篇核心PubMed一手文献（涵盖Lancet 2019、Lancet Diabetes Endocrinol 2025、BMJ 2017/2020、Cochrane 2013/2022/2024、Science 2021、NEJM 2019、Sleep 2015、Br J Nutr 2022及J Gerontol A 2014），并交叉关联站内Longevity既有迪肯大学IPAN维生素C临床/蛋白组学档案（T1）。结论确认其证据分层与查缺补漏框架严谨，但纠正了维生素D 2025年新汇总不再显著(OR 0.94, p=0.057)、锌2024 Cochrane降级为低确定性、睡眠\<5h vs 5-6h比值比口径及维生素C在代谢性炎症窗口的非泡沫属性。
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)
 
@@ -40,3 +23,21 @@
 
 - Carbohydrate quality and human health: a series of systematic reviews and meta-analyses (Lancet 2019)（University of Otago / World Health Organization）· [原站](https://pubmed.ncbi.nlm.nih.gov/30638909/) · [本地原件](../../../../raw/c03ea16ee53f14c197d0212012c25b5e3b75469ddea2d3a4fe4da4faa0181b69) · 版本 `digest-material-c03ea16ee53f14c197d0212012c25b5e3b75469ddea2d3a4fe4da4faa0181b69@1`
   > Title: Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 💬 追问与核查：《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》
+
+- 标题党还是符合逻辑的好框架？
+
+关联文章：[《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)
+
+> 追查结论摘要：核心判断：针对「标题党还是符合逻辑的好框架」，结论是「标题借用了40岁抗衰的流量钩子，但正文是一套罕见经得起一手医学文献交叉验证的负向筛选框架」。作者 Michael Infinite（BasicDynamics）没有卖货或神化长寿分子，而是先用「40岁后抵抗力断崖」把读者拉进来，再用四层循证尺子和「查—缺—补」机制，把 NMN、白藜芦醇、维生素 C 泡腾片等热门补剂逐一拆掉，把睡眠、流感疫苗、膳食纤维与腰围管理放在胶囊之前。
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：原文为中文科普系列第七篇，未公开同系列前六篇全部原始外链清单与潜在商业关联披露；正文在引用睡眠、维生素D、镁与益生菌数据时省略了置信区间、亚组限定前提（如维D 0.30/0.75仅限每日/每周亚组，镁24周HbA1c改善仅针对T2D患者）及2024–2025年最新Cochrane/Lancet更新。（关联：[《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)）
+- `unavailable`：部分被引原刊全文（Lancet 2019、Lancet Diabetes Endocrinol 2025、Science 2021、NEJM 2019、Br J Nutr 2022、Immunobiology 1985）受出版商付费墙限制，当前基于NCBI PubMed一手结构化摘要、Cochrane公开摘要及WHO/NIH ODS/中国营养学会公开标准完成核查。（关联：[《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)）
+
+- [《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》](../../blogs/40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md)：已穿透原文引用的13篇核心PubMed一手文献（涵盖Lancet 2019、Lancet Diabetes Endocrinol 2025、BMJ 2017/2020、Cochrane 2013/2022/2024、Science 2021、NEJM 2019、Sleep 2015、Br J Nutr 2022及J Gerontol A 2014），并交叉关联站内Longevity既有迪肯大学IPAN维生素C临床/蛋白组学档案（T1）。结论确认其证据分层与查缺补漏框架严谨，但纠正了维生素D 2025年新汇总不再显著(OR 0.94, p=0.057)、锌2024 Cochrane降级为低确定性、睡眠\<5h vs 5-6h比值比口径及维生素C在代谢性炎症窗口的非泡沫属性。

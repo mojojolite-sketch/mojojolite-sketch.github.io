@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-- ==核心结论==：小鹏机器人（XPENG Robotics，Santa Clara 团队与核心负责人 Jian Yao）联合华盛顿大学（第一兼通讯作者 Bingzhang Wang、Kehua Chen 等）于 2026 年 11 月 9 日提交、11 月 12 日修订的 DASH 论文（[arXiv:2611.11854](https://arxiv.org/abs/2611.11854) · [HTML 全文](https://arxiv.org/html/2611.11854v1)），通过将冻结的 Qwen3.5/Qwen3-VL 主干（System 2）移出控制关键路径、以 LCM 无阻塞三进程总线配合 ResNet-152 + 12 层 4 步流匹配 DiT 动作头（System 1）与失步训练（Desynchronized Training），在 RTX 4090 上把 0.8B 至 8B 全尺度模型的动作路径延迟锁定在 50 ms（20 Hz 控制频率，较同步架构 9.7 Hz 至 4.1 Hz 提速 2.1 倍至 4.9 倍），250 回合异步 RoboTwin 成功率较同步基线高出 +1.0 至 +5.9 个百分点。但核查原文数据表可见，==DASH 仅解耦了「模型参数规模与控制频率」的绑定，并未解除「模型参数规模与语义陈旧度」的精度上限（8B 成功率 65.9% 反低于 4B 峰值 69.5%），且当前全部仿真与真机 23/24 次桌面抓放均局限于准静态操作任务==。
+- ==DASH是什么（核心定义）==：DASH 是一种快慢解耦的异步视觉—语言—动作（VLA）控制框架，通过将冻结的 Qwen3.5/Qwen3-VL 主干（System 2）移出控制关键路径，配合 LCM 无阻塞三进程总线、ResNet-152 与 12 层 4 步流匹配 DiT 动作头（System 1）及失步训练（Desynchronized Training），解决大模型参数扩容导致机器人闭环控制频率下降的工程延迟瓶颈。
+- 背景与归属：论文由小鹏机器人（XPENG Robotics，Santa Clara 团队与核心负责人 Jian Yao）联合华盛顿大学（第一兼通讯作者 Bingzhang Wang、Kehua Chen 等）于 2026 年 11 月 9 日提交、11 月 12 日修订并发布于 [arXiv:2611.11854](https://arxiv.org/abs/2611.11854)（[HTML 全文](https://arxiv.org/html/2611.11854v1)）。该研究在产业侧与 XPENG 自研人形平台落地推进高度关联，目前尚未公开完整源码与真机本体型号。
+- Empirical 核心结果与实证边界：在 RTX 4090 上实测，DASH 将 0.8B 至 8B 全尺度模型的动作路径延迟锁定在 50 ms（对应 20 Hz 控制频率，较同步架构 9.7 Hz 至 4.1 Hz 提速 2.1 倍至 4.9 倍），250 回合异步 RoboTwin 成功率较同步基线提升 +1.0 至 +5.9 个百分点，真机桌面抓放实现 23/24 次成功。实证边界在于 DASH 仅解耦了模型参数规模与控制频率的绑定，尚未解除参数扩容与语义陈旧度之间的精度约束（8B 成功率 65.9% 低于 4B 峰值 69.5%），且现有仿真与真机评测全部局限于准静态桌面操作。
 
 #### 一、业务切口与核心机制
 

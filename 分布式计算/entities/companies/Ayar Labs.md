@@ -15,14 +15,11 @@
 - 关键进展：获 NVIDIA、AMD、Intel 等产业资本投资；2026 年 OCP 峰会联合纬颖科技（Wiwynn）与 GUC 现场演示 1024 ASIC 单级 Scale-up CPO 液冷计算系统。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Global Unichip Corp. · 合作 / 联合研发 · Integrated Optical Compute System（decision1_verified/verified）
+- → [纬颖科技](../companies/%E7%BA%AC%E9%A2%96%E7%A7%91%E6%8A%80.md) · 8 颗 TeraPHY CPO 共封装 1024 ASIC 机架（human_certified/verified）
 
-- `unavailable`：Kinny Chen与Vishal Chandrasekar在OCP Global Summit 2026短距离光互连研讨会现场完整演讲幻灯片（slides）未公开发布下载全文，保留技术幻灯片原件缺口。（关联：[《Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod》](../../blogs/Wiwynn%20%26%20Ayar%20Labs%20_%20%E4%BB%8E%E8%8A%AF%E7%89%87%E5%88%B0%E6%9C%BA%E6%9E%B6%EF%BC%9ACPO%E5%A6%82%E4%BD%95%E8%90%BD%E5%88%B0%201024%20ASIC%E7%9A%84%20Scale-up%20Pod.md)）
-- `pending_verification`：仿真显示的25°C环境、4.5 LPM流量下对流式冷板可忽略光引擎热串扰结论，以及1024 ASIC相比32 ASIC实现10倍系统性能提升，保留为研制单位披露指标，尚未独立工程复核。（关联：[《Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod》](../../blogs/Wiwynn%20%26%20Ayar%20Labs%20_%20%E4%BB%8E%E8%8A%AF%E7%89%87%E5%88%B0%E6%9C%BA%E6%9E%B6%EF%BC%9ACPO%E5%A6%82%E4%BD%95%E8%90%BD%E5%88%B0%201024%20ASIC%E7%9A%84%20Scale-up%20Pod.md)）
-
-- [《Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod》](../../blogs/Wiwynn%20%26%20Ayar%20Labs%20_%20%E4%BB%8E%E8%8A%AF%E7%89%87%E5%88%B0%E6%9C%BA%E6%9E%B6%EF%BC%9ACPO%E5%A6%82%E4%BD%95%E8%90%BD%E5%88%B0%201024%20ASIC%E7%9A%84%20Scale-up%20Pod.md)：完成来源分诊并归档Wiwynn官方发布的OCP 2026 CPO计算系统实物展示与实时遥测联合新闻通稿；核对单级Scale-up拓扑、机架内shuffle box布线与托盘液冷集成；现场完整演讲幻灯片与仿真散热指标保留缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -42,7 +39,11 @@
   > San Jose, CA — October 13, 2026— Wiwynn, an innovative cloud IT infrastructure provider for data centers, Ayar Labs, the leader in co-packaged optics (CPO) solutions for AI scale-up, and Global Unichip Corp. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Global Unichip Corp. · 合作 / 联合研发 · Integrated Optical Compute System（decision1_verified/verified）
-- → [纬颖科技](../companies/%E7%BA%AC%E9%A2%96%E7%A7%91%E6%8A%80.md) · 8 颗 TeraPHY CPO 共封装 1024 ASIC 机架（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Kinny Chen与Vishal Chandrasekar在OCP Global Summit 2026短距离光互连研讨会现场完整演讲幻灯片（slides）未公开发布下载全文，保留技术幻灯片原件缺口。（关联：[《Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod》](../../blogs/Wiwynn%20%26%20Ayar%20Labs%20_%20%E4%BB%8E%E8%8A%AF%E7%89%87%E5%88%B0%E6%9C%BA%E6%9E%B6%EF%BC%9ACPO%E5%A6%82%E4%BD%95%E8%90%BD%E5%88%B0%201024%20ASIC%E7%9A%84%20Scale-up%20Pod.md)）
+- `pending_verification`：仿真显示的25°C环境、4.5 LPM流量下对流式冷板可忽略光引擎热串扰结论，以及1024 ASIC相比32 ASIC实现10倍系统性能提升，保留为研制单位披露指标，尚未独立工程复核。（关联：[《Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod》](../../blogs/Wiwynn%20%26%20Ayar%20Labs%20_%20%E4%BB%8E%E8%8A%AF%E7%89%87%E5%88%B0%E6%9C%BA%E6%9E%B6%EF%BC%9ACPO%E5%A6%82%E4%BD%95%E8%90%BD%E5%88%B0%201024%20ASIC%E7%9A%84%20Scale-up%20Pod.md)）
+
+- [《Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod》](../../blogs/Wiwynn%20%26%20Ayar%20Labs%20_%20%E4%BB%8E%E8%8A%AF%E7%89%87%E5%88%B0%E6%9C%BA%E6%9E%B6%EF%BC%9ACPO%E5%A6%82%E4%BD%95%E8%90%BD%E5%88%B0%201024%20ASIC%E7%9A%84%20Scale-up%20Pod.md)：完成来源分诊并归档Wiwynn官方发布的OCP 2026 CPO计算系统实物展示与实时遥测联合新闻通稿；核对单级Scale-up拓扑、机架内shuffle box布线与托盘液冷集成；现场完整演讲幻灯片与仿真散热指标保留缺口。

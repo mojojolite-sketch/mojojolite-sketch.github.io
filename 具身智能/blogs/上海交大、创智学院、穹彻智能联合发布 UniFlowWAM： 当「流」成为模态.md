@@ -25,7 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 深度拆解与复核
 
-- ==核心结论==：上海交通大学 MVIG 实验室、上海创智学院与 [穹彻智能 Noematrix](../entities/companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md)（共同一作 [Jialin Tian](../entities/people/Jialin%20Tian.md)、Zhuofan Li，卢策吾教授与杨理欣教授团队）在 arXiv:2610.30991（2026-10-22）推出 UniFlowWAM。不同于以往把光流/3D 轨迹当作前序中间接口（Im2Flow2Act、PointAction）或推理条件输入（TraceVLA、MolmoAct、LaMP）的做法，UniFlowWAM 在预训练视觉—动作底座 LDA-1B 上新增专属 3D 流专家，构成 16 层三专家 MM-DiT（视觉 DINOv3、3D 场景流 MotionCrafter 4D VAE、动作三模态仅在联合自注意力层借 MM-RoPE 交互），并通过不对称「十目标角色网格」联合训练——部署时直接将流通道置为学到的占位符，无需传感器深度或在线抽流。在 RoboCasa-GR1 上，经过 1,200 小时中训的 UniFlowWAM 11 个随机种子均分达 56.38%（最高 58.9%），较原版 LDA（52.11%）提升 4.27 个百分点；在 LIBERO-Plus 零样本扰动集取得 87.7% 总分（相机视角扰动 96.9%），在 ALOHA 真机四项双臂任务取得 87.0% 平均成功率与 92.3 过程分，大幅领先 π0.5（68.5%）、DreamZero（30.0%）与 LDA（15.5%）；但流表征本身不含力、摩擦与质量物理量，且机器人初始状态扰动仅得 66.0%（落后 π0.5 的 76.8%）。
+- ==UniFlowWAM 是什么（核心定义）==：UniFlowWAM 是将 3D 场景流提升为原生独立模态的三专家世界—动作模型（区别于把光流或 3D 轨迹作前序接口的 Im2Flow2Act、PointAction 及作推理条件输入的 TraceVLA、MolmoAct、LaMP）。模型在预训练 LDA-1B 上新增 MotionCrafter 4D VAE 编码的 3D 流专家，组成 16 层 MM-DiT（视觉 DINOv3、3D 流与动作借 MM-RoPE 交互）并采用「十目标角色网格」联合训练，部署时以学到的占位符旁路流与未来视觉通道，在无深度相机且零在线抽流开销下注入 4D 几何动力学先验。
+- 背景与归属：论文（arXiv:2610.30991，2026-10-22）由上海交通大学 MVIG 实验室、上海创智学院与 [穹彻智能 Noematrix](../entities/companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) 联合发布，共同一作为 [Jialin Tian](../entities/people/Jialin%20Tian.md) 与 Zhuofan Li，由卢策吾、杨理欣教授团队指导，中训使用约 1,200 小时跨 10 种本体开源数据；由于穹彻智能处于商业落地推进期，评估时需对照原论文表格逐项核查长短板。
+- Empirical 核心结果与实证边界：在 RoboCasa-GR1 上经 1,200 小时中训的 11 个随机种子均分达 56.38%（最高 58.9%），较原版 LDA（52.11%）提升 4.27 个百分点；LIBERO-Plus 零样本扰动集总分 87.7%（相机视角扰动 96.9%）；ALOHA 真机四项双臂任务取得 87.0% 平均成功率与 92.3 过程分，大幅领先 π0.5（68.5%）、DreamZero（30.0%）与 LDA（15.5%）。边界在于流表征本身不含接触力、摩擦与质量物理量，且机器人初始状态扰动子项仅得 66.0%（落后 π0.5 的 76.8%）。
 
 #### 一、业务切口与核心机制
 

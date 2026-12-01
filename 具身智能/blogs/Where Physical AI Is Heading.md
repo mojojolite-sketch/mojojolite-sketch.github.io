@@ -28,6 +28,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 针对性追查与回应
 
+- ==《Where Physical AI Is Heading》是什么（核心定义）==：由欧洲具身智能研究者 Alex Zheng 基于旧金山三周一线面对面访谈撰写的产业观察报告，系统拆解物理 AI 在数据合成（仿真与 FLORA 稠密奖励替代人工遥操作）、灵巧手硬件寿命瓶颈、算力规模定律（美系云寡头与中系开源权重分化）及商业化 RaaS 部署护城河四条主线的工程瓶颈与终局判断。
+- 背景与归属：作者为荷兰代尔夫特理工大学（TU Delft）AI 研究者、前德国人工智能研究中心（DFKI）研究员 Alex Zheng（X 账号 [@AIex_3](https://x.com/AIex_3)、GitHub [alexzh3](https://github.com/alexzh3)），主攻持续学习、强化学习与具身智能，曾主导 `lerobot_piper` 等开源采集管线；报告素材源于其 2026 年 10 月中旬至 11 月初受资助赴旧金山驻留期间对一线创始人与高管的闭门交流，属于 Builder/一线研究者视角下的主观产业综合（非同行评审实验论文）。
+- 核心实证与边界：针对「账号是谁及为何贴近核心圈」的追问，该账号主理人正是上述 TU Delft 研究者 Alex Zheng，他之所以能直访旧金山头部圈层，源于三项硬背书——凭 `CafeTwin` 在 Unicorn Mafia 黑客松 47 支队伍中获第 4 名并拿下 Render Bounty 资助赴美驻留 3 周、此前率队在 ETH HACK2026 以 Unitree G1 低延迟全身运控项目 `OpenHumanoid` 获亚军，以及凭开源贡献融入欧系赴美创业网络，由此在驻留期面对面访谈了 Physical Intelligence（Pi）联创 Quan Vuong、General Intuition CEO Pim de Witte 及 Eka Robotics、RobCo、Mimic Robotics 等十余家一线团队。报告核心实证线索涵盖类人灵巧手约 30 万次抓握寿命限制、Pi 向算力与 API 底座转型趋势及 RaaS 落地门槛；主要边界在于其结论高度依赖单人三周访谈样本，部分前瞻判断（如生态终局与未公开商业路径）缺少独立量化验证。
+
 ### 1. 账号真实身份与学术背景：他到底是谁？
 
 经交叉比对 X（Twitter）、GitHub 与学术发表记录，该账号真实身份已完整核实：

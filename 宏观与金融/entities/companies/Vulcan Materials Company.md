@@ -14,14 +14,11 @@
 - 财务与资本配置：2025 年总营收 \$7.94B，骨料以 62.8% 运费调整后营收贡献 90.4% 合并毛利，2026Q3 每吨现金毛利升至 \$11.95；2021 年以 \$1.294B 收购 U.S. Concrete。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← [Caterpillar Inc.](../companies/Caterpillar.md) · 供应 / 服务（rule_verified/verified）
+- → U.S. Concrete · 并购 / 接盘 [2021-08-26..至今]（rule_verified/verified）
 
-- `unavailable`：Colossus 官方节目页完整英文逐字稿受免费注册登录墙拦截，公开页面仅含简介与 13 段章节时间戳，本次以微信公众号「长发蒲公英」完整中译问答稿与公开元数据交叉锚定。 [线索](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/)（关联：[《读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》》](../../blogs/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md)）
-- `not_disclosed`：Vulcan Materials 2025 Form 10-K 披露 425 个骨料运营地点与 16.6B 吨储量，但未按单个城市/MSA 细分披露地方市场 CR4 市占率及卡车/驳船/铁路精确运距占比（仅见于 Rob Hansen 访谈估算的 ~80% 卡车、~25% 驳船/铁路转运及 \$0.25/0.01/0.08-0.10 每吨英里成本口径）。 [线索](https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm)（关联：[《读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》》](../../blogs/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md)）
-
-- [《读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》》](../../blogs/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md)：穿透微信公众号「长发蒲公英」读书笔记至一手节目页 Colossus Business Breakdowns Ep. 151《Vulcan Materials: Rock On》（2024-02-28，Matt Reustle 主持、Vontobel Asset Management 高级分析师 Rob Hansen 主讲），并交叉核验 Vulcan Materials Company（NYSE: VMC, CIK 0001396009）2025 财年 Form 10-K（2026-02-19）及 2026Q3 Form 10-Q（2026-10-29），补全 2024–2026 年单位吨现金毛利（\$11.33 → \$11.95/吨）、16.6B 吨储量与 425 座设施、2024 年 Wake Stone/Superior 并购与 2025 年剥离、及 Calica NAFTA 仲裁 2026 年最新裁决；Colossus 原站登录墙后英文全文逐字稿按 unavailable 登记缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -43,7 +40,11 @@
   > vmc-20260930 --12-31 false 0001396009 Q3 2026 http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNet — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← [Caterpillar Inc.](../companies/Caterpillar.md) · 供应 / 服务（rule_verified/verified）
-- → U.S. Concrete · 并购 / 接盘 [2021-08-26..至今]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Colossus 官方节目页完整英文逐字稿受免费注册登录墙拦截，公开页面仅含简介与 13 段章节时间戳，本次以微信公众号「长发蒲公英」完整中译问答稿与公开元数据交叉锚定。 [线索](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/)（关联：[《读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》》](../../blogs/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md)）
+- `not_disclosed`：Vulcan Materials 2025 Form 10-K 披露 425 个骨料运营地点与 16.6B 吨储量，但未按单个城市/MSA 细分披露地方市场 CR4 市占率及卡车/驳船/铁路精确运距占比（仅见于 Rob Hansen 访谈估算的 ~80% 卡车、~25% 驳船/铁路转运及 \$0.25/0.01/0.08-0.10 每吨英里成本口径）。 [线索](https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm)（关联：[《读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》》](../../blogs/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md)）
+
+- [《读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》》](../../blogs/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md)：穿透微信公众号「长发蒲公英」读书笔记至一手节目页 Colossus Business Breakdowns Ep. 151《Vulcan Materials: Rock On》（2024-02-28，Matt Reustle 主持、Vontobel Asset Management 高级分析师 Rob Hansen 主讲），并交叉核验 Vulcan Materials Company（NYSE: VMC, CIK 0001396009）2025 财年 Form 10-K（2026-02-19）及 2026Q3 Form 10-Q（2026-10-29），补全 2024–2026 年单位吨现金毛利（\$11.33 → \$11.95/吨）、16.6B 吨储量与 425 座设施、2024 年 Wake Stone/Superior 并购与 2025 年剥离、及 Calica NAFTA 仲裁 2026 年最新裁决；Colossus 原站登录墙后英文全文逐字稿按 unavailable 登记缺口。

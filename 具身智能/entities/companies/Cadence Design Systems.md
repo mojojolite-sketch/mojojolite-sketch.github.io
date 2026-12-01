@@ -14,14 +14,10 @@
 - 商业定位：以软件工具链、接口 IP 授权与 Chiplet 预验证平台服务车规 SoC、具身主控芯片及云端 AI 加速卡厂商。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- ← Anirudh Devgan · 任职 / 隶属 · President & CEO（rule_verified/verified）
 
-- `unavailable`：Cadence 官网同源主站链接（cadence.com/en\_US/home/blogs/soc-ip/data-movement-enabling-physical-ai.html）与文末引用的两本白皮书（Designing Physical AI Systems Under Real-World Constraints、Building AI Factories With IP Solutions）对非交互式抓取返回 403 拦截，已通过 Semi IP Hub（semiiphub.com）留存同日 22,596 字符完全一致正文并通过检索核验。 [线索](https://www.cadence.com/en_US/home/blogs/soc-ip/data-movement-enabling-physical-ai.html)（关联：[《数据移动赋能物理AI》](../../blogs/%E6%95%B0%E6%8D%AE%E7%A7%BB%E5%8A%A8%E8%B5%8B%E8%83%BD%E7%89%A9%E7%90%86AI.md)）
-- `not_disclosed`：本文未公开 Ray Davtyan 在 Cadence Design Systems 的具体行政职衔、Cadence 3nm UALink 200G 与 ESUN IP 的流片量产客户名单及授权收入占比，亦未给出机内片间延迟纳秒级实测基准表。 [线索](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai)（关联：[《数据移动赋能物理AI》](../../blogs/%E6%95%B0%E6%8D%AE%E7%A7%BB%E5%8A%A8%E8%B5%8B%E8%83%BD%E7%89%A9%E7%90%86AI.md)）
-
-- [《数据移动赋能物理AI》](../../blogs/%E6%95%B0%E6%8D%AE%E7%A7%BB%E5%8A%A8%E8%B5%8B%E8%83%BD%E7%89%A9%E7%90%86AI.md)：已穿透核查 AISilicon（2026-10-28）全译文的真正上游源头：Ray Davtyan 于 2026-10-22 在 Cadence 官方 SoC & IP 博客（cadence.com，原始站点返回 403）与半导体 IP 门户 Semi IP Hub（semiiphub.com，完整保留 22,596 字符全文）同步发表的第一方专家文章，补齐原为空白的 Cadence Design Systems 与 Semi IP Hub 主体入口建档；逐项核对 MIPI CSI-2、SerDes、LPDDR、UCIe、PCIe/CXL、TSN/EtherCAT/CAN、ISO 26262 ASIL / IEC 61508 SIL、UN R156 / ISO 24089 及 UALink 200G (3nm) / Ultra Ethernet / ESUN 1.6T 互连架构，并对比机器人现场数据吞吐（约 16 GB/h）与自动驾驶 4–5 TB/h 原始流及控制回路 NVLink 生态竞争摩擦；Ray Davtyan 确切内部职衔及 Cadence 物理 AI IP 分部收入保留未披露缺口。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,6 +37,11 @@
   > Most discussions around physical AI center on the models and compute that enable robots, vehicles, drones, and other autonomous machines to see, reason, and act in the physical world. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- ← Anirudh Devgan · 任职 / 隶属 · President & CEO（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Cadence 官网同源主站链接（cadence.com/en\_US/home/blogs/soc-ip/data-movement-enabling-physical-ai.html）与文末引用的两本白皮书（Designing Physical AI Systems Under Real-World Constraints、Building AI Factories With IP Solutions）对非交互式抓取返回 403 拦截，已通过 Semi IP Hub（semiiphub.com）留存同日 22,596 字符完全一致正文并通过检索核验。 [线索](https://www.cadence.com/en_US/home/blogs/soc-ip/data-movement-enabling-physical-ai.html)（关联：[《数据移动赋能物理AI》](../../blogs/%E6%95%B0%E6%8D%AE%E7%A7%BB%E5%8A%A8%E8%B5%8B%E8%83%BD%E7%89%A9%E7%90%86AI.md)）
+- `not_disclosed`：本文未公开 Ray Davtyan 在 Cadence Design Systems 的具体行政职衔、Cadence 3nm UALink 200G 与 ESUN IP 的流片量产客户名单及授权收入占比，亦未给出机内片间延迟纳秒级实测基准表。 [线索](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai)（关联：[《数据移动赋能物理AI》](../../blogs/%E6%95%B0%E6%8D%AE%E7%A7%BB%E5%8A%A8%E8%B5%8B%E8%83%BD%E7%89%A9%E7%90%86AI.md)）
+
+- [《数据移动赋能物理AI》](../../blogs/%E6%95%B0%E6%8D%AE%E7%A7%BB%E5%8A%A8%E8%B5%8B%E8%83%BD%E7%89%A9%E7%90%86AI.md)：已穿透核查 AISilicon（2026-10-28）全译文的真正上游源头：Ray Davtyan 于 2026-10-22 在 Cadence 官方 SoC & IP 博客（cadence.com，原始站点返回 403）与半导体 IP 门户 Semi IP Hub（semiiphub.com，完整保留 22,596 字符全文）同步发表的第一方专家文章，补齐原为空白的 Cadence Design Systems 与 Semi IP Hub 主体入口建档；逐项核对 MIPI CSI-2、SerDes、LPDDR、UCIe、PCIe/CXL、TSN/EtherCAT/CAN、ISO 26262 ASIL / IEC 61508 SIL、UN R156 / ISO 24089 及 UALink 200G (3nm) / Ultra Ethernet / ESUN 1.6T 互连架构，并对比机器人现场数据吞吐（约 16 GB/h）与自动驾驶 4–5 TB/h 原始流及控制回路 NVLink 生态竞争摩擦；Ray Davtyan 确切内部职衔及 Cadence 物理 AI IP 分部收入保留未披露缺口。

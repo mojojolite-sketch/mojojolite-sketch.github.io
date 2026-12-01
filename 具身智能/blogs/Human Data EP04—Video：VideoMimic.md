@@ -26,7 +26,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 深度拆解与复核
 
-- ==核心结论==：UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 提出的 VideoMimic 证明了日常 2D 单目 RGB 视频可以通过几何联合重建驱动人形机器人的环境感知全身运控（Visual Imitation / Contextual Humanoid Control），但它并未绕开动作捕捉数据——消融实验显示去掉阶段一基于少量 LaFAN MoCap 的预训练（MPT）后，策略成功率会从约 0.7–0.8 跌向约 0.1。制约该路线商业落地的核心在于多视角一致性几何重建的算力成本与真机泛化精度（当前仅依靠 123 段手机自拍与 10 段 LaFAN 平衡采样训练，尚未公布真机百次级跨地形成功率的统计审计）。
+- ==VideoMimic 是什么（核心定义）==：VideoMimic（arXiv:2505.03729）是 UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 提出的环境感知人形机器人全身运控（Visual Imitation / Contextual Humanoid Control）框架，通过从日常 2D 单目 RGB 视频中联合重建人体 4D 动作与三维可碰撞地形网格，并结合四阶段强化学习与蒸馏将动作迁移至真机。
+- 背景与归属：信源为 Human Data EP04 栏目对核心作者 [Junyi Zhang](../entities/people/Junyi%20Zhang.md)（章俊一）的专访，对应 UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 团队（Trevor Darrell、Pieter Abbeel、Angjoo Kanazawa、Jitendra Malik 等）的研究成果，属于学术前沿探索视角的路径拆解。
+- 核心实证与边界：该工作证明日常 2D 单目 RGB 视频经几何联合重建后可驱动人形机器人执行地形交互运控，但该路径仍依赖动作捕捉基底——消融实验表明去掉阶段一基于 LaFAN MoCap 的预训练（MPT）后，策略成功率会从约 0.7–0.8 跌至约 0.1；当前模型仅基于 123 段手机自拍与 10 段 LaFAN 平衡采样训练，多视角一致性几何重建的算力开销与真机泛化精度制约其商业落地，且尚未公布真机百次级跨地形成功率的统计审计。
 
 #### 一、业务切口与核心机制
 

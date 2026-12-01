@@ -14,13 +14,11 @@
 - 行业研究输出：Eidon AI 停摆后开源 1,270+ 小时第一视角 IMU 数据集，并发布《The State of Robotics Data In 2027》，拆解具身数据供需分层与商业化瓶颈。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → [By Crux](../companies/By%20Crux.md) · 联合创立 (具身数据图谱与 AI 工具链)（human_certified/verified）
+- → [Eidon AI](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Eidon%20AI.md) · 联合创立 & 产品负责人 (开源 1,270h+ 数据)（human_certified/verified）
 
-- `not_disclosed`：GitHub 仓库与 montaj.ag 官网未披露 Mac 桌面端与云端连接器（Kling/Gemini/OpenAI）的商业化定价、活跃用户留存数据或调用毛利；亚像素渲染仅披露 1080p 4 秒单样本实测（推拉 0.21–0.29 px/帧、编码耗时约 2.4x），缺少 4K/HDR 与多轨复杂 3D 场景基准测试。 [线索](https://github.com/theSamPadilla/montaj)（关联：[《theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）》](../../blogs/theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md)）
-
-- [《theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）》](../../blogs/theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md)：Sam Padilla (@theSamPadilla，By Crux 联合创始人) 于 2026-11-27 在开源 AI 视频编辑器 Montaj（v5.44.0，MIT 协议）推送四项渲染与服务端核心提交：叠加层请求体上限升至 2.5 MB（b73f1c6）、基于 ffmpeg perspective 的亚像素关键帧插值消抖（4b68948，1080p 推拉 0.21–0.29 px/帧、编码耗时 2.4x）、3D/叠加层 fail-open 静默降级告警拦截并阻断采样缓存（09c2e2b），以及 120 帧分块缓存后置按镜头时域降噪滤波（812da84）。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -38,7 +36,10 @@
   > The scene3d host may export segmentFilter(job), an ffmpeg video filter or null. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → [By Crux](../companies/By%20Crux.md) · 联合创立 (具身数据图谱与 AI 工具链)（human_certified/verified）
-- → [Eidon AI](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Eidon%20AI.md) · 联合创立 & 产品负责人 (开源 1,270h+ 数据)（human_certified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：GitHub 仓库与 montaj.ag 官网未披露 Mac 桌面端与云端连接器（Kling/Gemini/OpenAI）的商业化定价、活跃用户留存数据或调用毛利；亚像素渲染仅披露 1080p 4 秒单样本实测（推拉 0.21–0.29 px/帧、编码耗时约 2.4x），缺少 4K/HDR 与多轨复杂 3D 场景基准测试。 [线索](https://github.com/theSamPadilla/montaj)（关联：[《theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）》](../../blogs/theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md)）
+
+- [《theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）》](../../blogs/theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md)：Sam Padilla (@theSamPadilla，By Crux 联合创始人) 于 2026-11-27 在开源 AI 视频编辑器 Montaj（v5.44.0，MIT 协议）推送四项渲染与服务端核心提交：叠加层请求体上限升至 2.5 MB（b73f1c6）、基于 ffmpeg perspective 的亚像素关键帧插值消抖（4b68948，1080p 推拉 0.21–0.29 px/帧、编码耗时 2.4x）、3D/叠加层 fail-open 静默降级告警拦截并阻断采样缓存（09c2e2b），以及 120 帧分块缓存后置按镜头时域降噪滤波（812da84）。

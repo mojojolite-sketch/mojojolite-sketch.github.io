@@ -13,23 +13,10 @@
 - 研究方向与代表作：专注计算机视觉、具身智能机器人及多模态世界模型评测；2026 年 10 月作为第一作者联合普林斯顿大学（Dhruv Shah 等）、UT Austin、多伦多大学、NVIDIA（Yuke Zhu 等）及智元机器人（AgiBot）发表动作条件世界模型评测基准 [WorldOracle (arXiv:2610.18826)](https://arxiv.org/abs/2610.18826)，基于 335 条配对真机轨迹定量检验世界模型在物体物理状态一致性上的短板。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
+- → Princeton University · 任职 / 隶属 · PhD Student（rule_verified/verified）
 
-- 原文不用管，但是研究一下这家公司，是不是等于世界建模+3D资产，or 世界建模 + 物理引擎
-
-关联文章：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)
-
-> 追查结论摘要：穿透 TensorWorld（北京物原科技有限公司）唯一官方主站与团队核心论文后，结论很明确：这家公司既不等于「世界建模 + 3D资产」，也不等于「世界建模 + 传统外挂物理引擎」；在你的二分坐标里，它显著偏向「世界建模 + 物理引擎」的神经化内生替代路线，准确定义是「神经物理世界模型（Physics-Native World-Action Foundation Model）」。
-
-### 🔍 待核查缺口与证据边界（Open Gaps）
-
-- `not_disclosed`：TensorWorld（北京物原科技）官网尚未发布任何公司级模型权重、技术白皮书、开源代码库或真机测试视频（页首机械臂为前端交互图层）；\$105M（约 7.05 亿元）融资额、\$600M 投后估值与投资方明细目前仅见于媒体及工商变更报道，官网未发布正式融资通稿或官方 X 账号。 [线索](https://tensorworld.com/)（关联：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)）
-- `not_disclosed`：核心团队四项学术代表作（Transolver/GeoPT、Autoformer/TimesNet、Uni3D、EfficientZero）均为成立前在高校实验室独立完成，目前无任何公开评测证明其已整合为单一物理世界模型并跑通机器人多体接触、摩擦或真机 Sim2Real 闭环。 [线索](https://arxiv.org/abs/2602.20399)（关联：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)）
-- `not_disclosed`：官网 Our Team 板块仅以集体匿名方式提及「1 亿+ 用户产品与 10 万卡算力经验」，未公开具名展示核心成员履历、股权架构与商业化产品时间表；核心工程负责人 Wen Zheng（郑文，北京物原科技法定代表人）的公开技术分工仍待公司官方披露。 [线索](https://tensorworld.com/)（关联：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)）
-
-- [《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)：触发线索为微信公众号「深观启元」二手融资评述（退居 trigger\_source）。已穿透核验公司唯一公开官方主站 tensorworld.com（中/英文及 ICP 备案 京ICP备2026051217号）、核心团队代表作一手论文 GeoPT (arXiv:2602.20399)、Transolver-3 (arXiv:2602.04940)、Uni3D (arXiv:2310.06773)、EfficientZero (arXiv:2111.00210) 及文中所引评测基准 WorldOracle (arXiv:2610.18826)。截至 2026-11-16 官网尚未公布任何公司级模型权重、开源代码、真机视频或官方融资通稿。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -49,6 +36,20 @@
   > Recent advances in video generation \[1, 22, 13, 30, 35\] have opened a new path toward learned world simulation for robotic manipulation. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Princeton University · 任职 / 隶属 · PhD Student（rule_verified/verified）
+### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
+
+- 原文不用管，但是研究一下这家公司，是不是等于世界建模+3D资产，or 世界建模 + 物理引擎
+
+关联文章：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)
+
+> 追查结论摘要：TensorWorld（北京物原科技）是什么（核心定义）：TensorWorld（北京物原科技有限公司）是一家定位为「神经物理世界模型（Physics-Native World-Action Foundation Model）」的初创公司，面向具身智能、工程仿真与物理交互决策。其技术路线试图将神经网络 PDE 代理求解器（Transolver / GeoPT）、3D/4D 观测表征（Uni3D / 4C4D）与低样本内部世界模型规划（EfficientZero / Drift…
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：TensorWorld（北京物原科技）官网尚未发布任何公司级模型权重、技术白皮书、开源代码库或真机测试视频（页首机械臂为前端交互图层）；\$105M（约 7.05 亿元）融资额、\$600M 投后估值与投资方明细目前仅见于媒体及工商变更报道，官网未发布正式融资通稿或官方 X 账号。 [线索](https://tensorworld.com/)（关联：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)）
+- `not_disclosed`：核心团队四项学术代表作（Transolver/GeoPT、Autoformer/TimesNet、Uni3D、EfficientZero）均为成立前在高校实验室独立完成，目前无任何公开评测证明其已整合为单一物理世界模型并跑通机器人多体接触、摩擦或真机 Sim2Real 闭环。 [线索](https://arxiv.org/abs/2602.20399)（关联：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)）
+- `not_disclosed`：官网 Our Team 板块仅以集体匿名方式提及「1 亿+ 用户产品与 10 万卡算力经验」，未公开具名展示核心成员履历、股权架构与商业化产品时间表；核心工程负责人 Wen Zheng（郑文，北京物原科技法定代表人）的公开技术分工仍待公司官方披露。 [线索](https://tensorworld.com/)（关联：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)）
+
+- [《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)：触发线索为微信公众号「深观启元」二手融资评述（退居 trigger\_source）。已穿透核验公司唯一公开官方主站 tensorworld.com（中/英文及 ICP 备案 京ICP备2026051217号）、核心团队代表作一手论文 GeoPT (arXiv:2602.20399)、Transolver-3 (arXiv:2602.04940)、Uni3D (arXiv:2310.06773)、EfficientZero (arXiv:2111.00210) 及文中所引评测基准 WorldOracle (arXiv:2610.18826)。截至 2026-11-16 官网尚未公布任何公司级模型权重、开源代码、真机视频或官方融资通稿。

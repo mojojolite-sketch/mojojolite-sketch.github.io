@@ -14,14 +14,13 @@
 - 核心关注方向：社区驱动分销、AI 原生工作流创业机会及轻资产高人效 SaaS 产品（[个人官网](https://www.gregisenberg.com/) · [YouTube 频道](https://www.youtube.com/@GregIsenberg)）。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → WeWork · 任职 / 隶属 · Head of Product Strategy（曾任） [已离任/曾任]（rule_verified/verified）
+- → Late Checkout · 创立 · CEO（rule_verified/verified）
+- → 5by · 创立 · founder（曾任） [已离任/曾任]（rule_verified/verified）
+- → Islands · 创立 · founder（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `pending_verification`：YouTube 逐字稿为自动语音转写，包含多处专名错拼（如 Jon Noronha 误作 John Nurona、a16z 误作 A16C、n8n/Zapier 误作 NAN/Zappia、Claude Code 误作 cloud code）；且「约 20 个模型 / 200 次调用」「98% 价值来自提示词」「每天 10–20 项 A/B 实验」「美国本土收入占比较低（\<25%）」均为 CPO 节目自述，未核对 Gamma 经审计财务报表或 API 成本细目。 [线索](https://www.youtube.com/watch?v=st61aKW8P5A)（关联：[《1亿美元ARR的创始人：下一个AI重大机遇丨Greg Isenberg》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AAAI%E9%87%8D%E5%A4%A7%E6%9C%BA%E9%81%87%E4%B8%A8Greg%20Isenberg.md)）
-- `not_disclosed`：Gamma 未公开披露各底层模型厂商（Anthropic / OpenAI / Google）的推理采购金额占比、免费转化付费精确转化率，以及自研幻灯片视觉质检模型的参数规模与训练数据集口径。 [线索](https://gamma.app/insights/how-we-built-a-usd100m-business-differently)（关联：[《1亿美元ARR的创始人：下一个AI重大机遇丨Greg Isenberg》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AAAI%E9%87%8D%E5%A4%A7%E6%9C%BA%E9%81%87%E4%B8%A8Greg%20Isenberg.md)）
-
-- [《1亿美元ARR的创始人：下一个AI重大机遇丨Greg Isenberg》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AAAI%E9%87%8D%E5%A4%A7%E6%9C%BA%E9%81%87%E4%B8%A8Greg%20Isenberg.md)：已完整通读 54,610 字符 YouTube 访谈逐字稿（st61aKW8P5A）并对照晚点再听 LaterCast 触发编译稿，同时外部交叉核验 Gamma 官方 2025-11-10 里程碑公告（gamma.app/insights/how-we-built-a-usd100m-business-differently）：确认 Gamma 由 Grant Lee（CEO）、Jon Noronha（CPO）与 James Fox 于 2020 年创立、2023 年转型生成式 AI，在约 50 名员工规模下实现盈利并突破 \$100M ARR，完成 a16z 领投的 \$68M B 轮融资（估值 \$2.1B）。文中已逐项勘误 YouTube 自动转录错词（如 John Nurona、A16C、NAN、Zappia、cloud code），并严格隔离 Jon Noronha 已上线工程机制与未产品化设想及未审计内部财务细节。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -41,9 +40,11 @@
   > today we're talking with John Nurona co-founder and chief product officer of Gamma and we're going to talk about agent harnesses all the opportunities around it vertical agent harnesses uh I can't wait to dive in and I want to — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → WeWork · 任职 / 隶属 · Head of Product Strategy（曾任） [已离任/曾任]（rule_verified/verified）
-- → Late Checkout · 创立 · CEO（rule_verified/verified）
-- → 5by · 创立 · founder（曾任） [已离任/曾任]（rule_verified/verified）
-- → Islands · 创立 · founder（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `pending_verification`：YouTube 逐字稿为自动语音转写，包含多处专名错拼（如 Jon Noronha 误作 John Nurona、a16z 误作 A16C、n8n/Zapier 误作 NAN/Zappia、Claude Code 误作 cloud code）；且「约 20 个模型 / 200 次调用」「98% 价值来自提示词」「每天 10–20 项 A/B 实验」「美国本土收入占比较低（\<25%）」均为 CPO 节目自述，未核对 Gamma 经审计财务报表或 API 成本细目。 [线索](https://www.youtube.com/watch?v=st61aKW8P5A)（关联：[《1亿美元ARR的创始人：下一个AI重大机遇丨Greg Isenberg》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AAAI%E9%87%8D%E5%A4%A7%E6%9C%BA%E9%81%87%E4%B8%A8Greg%20Isenberg.md)）
+- `not_disclosed`：Gamma 未公开披露各底层模型厂商（Anthropic / OpenAI / Google）的推理采购金额占比、免费转化付费精确转化率，以及自研幻灯片视觉质检模型的参数规模与训练数据集口径。 [线索](https://gamma.app/insights/how-we-built-a-usd100m-business-differently)（关联：[《1亿美元ARR的创始人：下一个AI重大机遇丨Greg Isenberg》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AAAI%E9%87%8D%E5%A4%A7%E6%9C%BA%E9%81%87%E4%B8%A8Greg%20Isenberg.md)）
+
+- [《1亿美元ARR的创始人：下一个AI重大机遇丨Greg Isenberg》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AAAI%E9%87%8D%E5%A4%A7%E6%9C%BA%E9%81%87%E4%B8%A8Greg%20Isenberg.md)：已完整通读 54,610 字符 YouTube 访谈逐字稿（st61aKW8P5A）并对照晚点再听 LaterCast 触发编译稿，同时外部交叉核验 Gamma 官方 2025-11-10 里程碑公告（gamma.app/insights/how-we-built-a-usd100m-business-differently）：确认 Gamma 由 Grant Lee（CEO）、Jon Noronha（CPO）与 James Fox 于 2020 年创立、2023 年转型生成式 AI，在约 50 名员工规模下实现盈利并突破 \$100M ARR，完成 a16z 领投的 \$68M B 轮融资（估值 \$2.1B）。文中已逐项勘误 YouTube 自动转录错词（如 John Nurona、A16C、NAN、Zappia、cloud code），并严格隔离 Jon Noronha 已上线工程机制与未产品化设想及未审计内部财务细节。

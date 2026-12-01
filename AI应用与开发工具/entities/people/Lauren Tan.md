@@ -13,14 +13,12 @@
 - 开源与工程方法论：开源多 Agent 工程规范插件集 pstack 作者，主张用外环上下文隔离、静态类型与 CI 确定性护栏及多模型交叉审查替代低质代码堆砌，实现单工程师并行编排高吞吐 PR 交付。
 <!-- curated-profile:end -->
 
-## 1. 核心研究问题与待核查争议（Questions & Open Debates）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### 🔍 待核查缺口与证据边界（Open Gaps）
+- → Netflix · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Cursor (Anysphere)](../companies/Cursor%20%28Anysphere%29.md) · 任职 / 隶属 · Staff Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Meta](../companies/Meta.md) · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
 
-- `unavailable`：推文引用的 X Article 及 Y Combinator Lightcone / Startup Podcast 原视频 1 小时完整逐字稿受限于前端登录墙与视频转录限制未能直接取回原始文本（4,000 PRs/月、7 周上线与三步信任阶梯细节系据第三方播客纪要与财经转述线索交叉标定，待原视频逐字稿或官方博客补全）。 [线索](https://x.com/i/article/2089655442657910784)（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
-- `not_disclosed`：Grok Bot 与高并发 Agent 循环的日均 Token 账单、Agent 自合并后的真实生产回滚率（revert rate）及人工验收最终产物耗时未在已核查官方技术文档（Grok Bot 101 / pstack README）中披露定量明细。（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
-
-- [《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)：由 @0xCodez 推文线索穿透定位两份已获取一手官方材料：SpaceXSI 官方 Grok Bot 101 指南（x.ai，Matt Palmer 撰写，2026-09-11）与 Lauren Tan (@poteto) 开源于 Cursor 仓库的 pstack README（github.com/cursor/plugins，含 22 个 playbook 与默认多模型验证面板）；补充 Lauren Tan、Matt Palmer、SpaceX、Cursor (Anysphere)、Meta、Netflix、Grok Bot 与 pstack 的本体关系边；Y Combinator 播客完整视频逐字稿与 X Article 保留不可获取缺口，次级播客转述口径已按非一手线索单列核对。
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -40,8 +38,11 @@
   > i'm poteto. i'm not a president or ceo, but i've worked with millions of lines of code at Meta, Netflix, and Cursor. i'm also on the react core team where i help build and maintain react compiler. — 原文提取
 
 
-## 3. 关联实体网络（Verified Entity Ontology）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
-- → Netflix · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Cursor (Anysphere)](../companies/Cursor%20%28Anysphere%29.md) · 任职 / 隶属 · Staff Engineer（曾任） [已离任/曾任]（rule_verified/verified）
-- → [Meta](../companies/Meta.md) · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：推文引用的 X Article 及 Y Combinator Lightcone / Startup Podcast 原视频 1 小时完整逐字稿受限于前端登录墙与视频转录限制未能直接取回原始文本（4,000 PRs/月、7 周上线与三步信任阶梯细节系据第三方播客纪要与财经转述线索交叉标定，待原视频逐字稿或官方博客补全）。 [线索](https://x.com/i/article/2089655442657910784)（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
+- `not_disclosed`：Grok Bot 与高并发 Agent 循环的日均 Token 账单、Agent 自合并后的真实生产回滚率（revert rate）及人工验收最终产物耗时未在已核查官方技术文档（Grok Bot 101 / pstack README）中披露定量明细。（关联：[《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)）
+
+- [《@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass》](../../blogs/%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md)：由 @0xCodez 推文线索穿透定位两份已获取一手官方材料：SpaceXSI 官方 Grok Bot 101 指南（x.ai，Matt Palmer 撰写，2026-09-11）与 Lauren Tan (@poteto) 开源于 Cursor 仓库的 pstack README（github.com/cursor/plugins，含 22 个 playbook 与默认多模型验证面板）；补充 Lauren Tan、Matt Palmer、SpaceX、Cursor (Anysphere)、Meta、Netflix、Grok Bot 与 pstack 的本体关系边；Y Combinator 播客完整视频逐字稿与 X Article 保留不可获取缺口，次级播客转述口径已按非一手线索单列核对。
