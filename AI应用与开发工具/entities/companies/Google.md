@@ -3,10 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发者文档 Google AI Studio 开发平台 Google Antigravity Agent 开发平台 Google Developers Blog 官方博客 Google Colab 官方开源组织 (googlecolab) googleworkspace GitHub 组织（gws 社区非官方支持项目） Google 官方发布博客
+- 核心定位与说明：Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发者文档 Google AI Studio 开发平台 Google Antigravity Agent 开发平台 Google Developers Blog 官方博客 Google Colab 官方开源组织 (googlecolab) googleworkspace GitHub 组织（gws 社区非官方支持项目） Google 官方发布博客 Google 官方开源组织账号 EGM 官网
 - 关联账号与官方入口：
   - GitHub（Google）：[账号主页](https://github.com/googlecolab) · 登记对象 `digest-publisher-c5ef125b7f4fc4cfb80a3d87` — Google Colab 官方开源组织 (googlecolab)
   - GitHub（Google）：[账号主页](https://github.com/googleworkspace) · 登记对象 `digest-publisher-f26f40ab7f18632eb973e66c` — googleworkspace GitHub 组织（gws 社区非官方支持项目）
+  - GitHub（Google）：[账号主页](https://github.com/google) · 登记对象 `digest-publisher-4e5784bed573de92163fbf51` — Google 官方开源组织账号
   - Official Site（Google）：[机构／作者主页](https://one.google.com/) · 登记对象 `digest-publisher-0d05d24a240b733648217897` — Google One 订阅服务入口
   - Official Site（Google）：[机构／作者主页](https://support.google.com/) · 登记对象 `digest-publisher-e4e11d9eabfcd8bab3799eaa` — Google Help Center 官方帮助支持站
   - Official Site（Google）：[机构／作者主页](https://developers.google.com/) · 登记对象 `digest-publisher-af7aa76e9c155f2a183de5dc` — Google Workspace CLI 官方开发者文档
@@ -14,6 +15,7 @@
   - Official Site（Google）：[机构／作者主页](https://antigravity.google/) · 登记对象 `digest-publisher-c34584c32a12aaceabbc1e9e` — Google Antigravity Agent 开发平台
   - Official Site（Google）：[机构／作者主页](https://developers.googleblog.com/) · 登记对象 `digest-publisher-feb3b72c7f4e77ba9d76d384` — Google Developers Blog 官方博客
   - Official Site（Google）：[机构／作者主页](https://blog.google/) · 登记对象 `digest-publisher-c22d547dd76a13ae5be5da4e` — Google 官方发布博客
+  - Official Site（Google）：[机构／作者主页](https://egm.dev/) · 登记对象 `digest-publisher-558393f159d1b8bf4d4a2def` — EGM 官网
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -31,9 +33,12 @@
 - `unavailable`：X 原生网页端依赖客户端动态渲染无法直接抓取完整 HTML，X 原文区块系经 fxtwitter 接口与作者个人站点 philschmid.de 全文交叉核验补全。 [线索](https://x.com/_philschmid/status/2125579472594223340)（关联：[《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
 - `not_disclosed`：one.google.com/about/google-ai-plans/ 静态网页源码未内嵌分地区月费标价（由地区结账接口动态加载），官方页面仅在 Google Developer Program 明确 Google AI Pro 为 19.99 美元/月，在 Google Flow 帮助文档标出 Google AI Ultra 100 美元与 200 美元两档，Ultra 5x 99.99 美元/月与 Ultra 20x 199.99 美元/月（早先首发 249.99 美元/月）的零头定价来自第三方追踪摘要交叉印证。 [线索](https://one.google.com/about/google-ai-plans/)（关联：[《别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利》](../../blogs/%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md)）
 - `not_disclosed`：Google Colab 官方 FAQ 与公告未公布 T4、L4、A100 等 GPU 的固定每小时 CU 扣费标准（按实例内存配置与动态负载实时计费），也未单列 Google AI 计划附赠 CU 是否严格按 90 天（3 个月）滚动失效的公开条款页，公众号引用的 T4 1.15 CU/h、L4 1.94 CU/h 及 5 CU 跑 20 秒视频均属于外部单次实测采样。 [线索](https://research.google.com/colaboratory/faq.html)（关联：[《别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利》](../../blogs/%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md)）
+- `unavailable`：Dave Rensin 发表于 Medium 的概念原型文章《Elephants, Goldfish, and the New Golden Age of Software Engineering》返回 HTTP 403 Forbidden，未能取回该文完整原文，仅通过仓库 README.md、docs/designs/architecture.md 引用及公开检索摘要间接印证核心理念。 [线索](https://medium.com/@drensin/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874)（关联：[《google/elephant-goldfish-model：Google 开源的设计先行技能包》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)）
+- `not_disclosed`：google/elephant-goldfish-model 全仓与 TESTING.md 仅提供 frontmatter 校验、链接完整性检查与少量 Claude/Codex 隔离探针，未披露对比同上下文自审在返工率、缺陷密度或 Token 成本上的受控消融评测数据。 [线索](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md)（关联：[《google/elephant-goldfish-model：Google 开源的设计先行技能包》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)）
 
 - [《谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)：已穿透量子位（QbitAI）二次编译稿（2026-11-28），取回作者 Philipp Schmid 于 2026-11-25 在个人站点 philschmid.de 发布的一手英文全文、X 原帖（status/2125579472594223340 及关联 X Article 2125577971788386305）与 Google 2026-11-18 官方 Gemini 4 Neon 发布公告；补齐作者履历与模型发布关系边，同时显式保留基准消融明细与内部压缩触发阈值未披露缺口。
 - [《别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利》](../../blogs/%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md)：已完成对公众号《大林的AI透视镜》所述 Google AI Pro/Ultra 权益及 4 个命令行/MCP 工具的跨一手核查，穿透至 Google One 方案页、Google AI Ultra/Pro 官方帮助中心、Google Developer Program 定价与 FAQ、Google AI Studio 计费文档、Google Flow 积分规则、Google Antigravity 定价、Google Developers 官方博客与各开源仓库 README，厘清 5x/20x 双档差异、存储与赠金口径偏差、Flow 不滚存限制、账号/家庭组/地域门槛以及社区 gws 与官方 gwscli 主体归属差异。
+- [《google/elephant-goldfish-model：Google 开源的设计先行技能包》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)：已穿透二次编译公众号（段燚的学习笔记，2026-11-15），直接拉取并核验 GitHub 仓库 google/elephant-goldfish-model 主分支（2026-11-30 更新，24,225 stars，Apache-2.0）之 README.md、docs/designs/architecture.md、skills/egm-review/SKILL.md、resources/execution\_instructions.md、docs/harnesses.md、TESTING.md 与项目官网 egm.dev 全文快照；补全核心维护者 Oliver Newth 与概念提出者 Dave Rensin 档案及与 Google 的隶属关系，同时显式保留 Dave Rensin Medium 原文 HTTP 403 未取回及仓库缺乏定量消融评测的证据缺口。
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -98,13 +103,40 @@
 - Google Workspace CLI (gwscli) Documentation（Google）· [原站](https://developers.google.com/workspace/guides/workspace-cli) · [本地原件](../../../../raw/82760e4e0fa1be84bbc35771948e80fabcf9d624176fbf80f698487fa64ddcc0) · 版本 `digest-material-82760e4e0fa1be84bbc35771948e80fabcf9d624176fbf80f698487fa64ddcc0@1`
   > Some Google Workspace MCP tools are currently rolling out and might be temporarily unavailable. — 原文提取
 
+### [google/elephant-goldfish-model：Google 开源的设计先行技能包](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)
+
+2026-11-15 · 来源：Google (GitHub: google/elephant-goldfish-model · egm.dev) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md) · [微信原件](../../../../raw/214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b) · 固定版本 `digest-material-214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b@1`
+
+> 如果你用 AI 写代码时反复遇到同一类问题——它写得很顺，却总在"我以为你之前说过"的地方出错——那多半不是模型不够聪明，而是它太清楚你们此前聊过什么。Google 开源的一套技能包 google/elephant-goldfish-model 专门处理这件事：写代码之前先把规格写清楚，并且让一个拿不到此前对话的审阅者去找毛病。
+
+> 值得一看的理由很具体：Google 内部工程师在用，而且它把"做不到就停下来"写成了硬规则——这是大多数 AI 协作工具不会做的一步。
+
+关联一手材料：
+
+- google/elephant-goldfish-model Repository & README（Google）· [原站](https://github.com/google/elephant-goldfish-model) · [本地原件](../../../../raw/3b3dc8388e0d4a78462995b9aed11a7ee66134a551c57512a924509bc73e8135) · 版本 `digest-material-3b3dc8388e0d4a78462995b9aed11a7ee66134a551c57512a924509bc73e8135@1`
+  > Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants. — 原文提取
+- EGM Architecture & System Lifecycle (docs/designs/architecture.md)（Google）· [原站](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) · [本地原件](../../../../raw/b244b91d4588db4ef1c9409f4de57a8999b262525b38afc5ea92c6e55e49b3e3) · 版本 `digest-material-b244b91d4588db4ef1c9409f4de57a8999b262525b38afc5ea92c6e55e49b3e3@1`
+  > The Elephant-Goldfish Model (EGM) is an implementation of Spec-Driven Development (SDD) based on Elephants, Goldfish, and the New Golden Age of Software Engineering. — 原文提取
+- egm-review SKILL.md & Shared Execution Instructions（Google）· [原站](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/skills/egm-review/SKILL.md) · [本地原件](../../../../raw/0eb421b06a5a4a3f2440e07c2d977d98a39c699790936a92d2e2f9e5922b59db) · 版本 `digest-material-0eb421b06a5a4a3f2440e07c2d977d98a39c699790936a92d2e2f9e5922b59db@1`
+  > --- name: egm-review license: Apache-2.0 disable-model-invocation: true description: \>- Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. — 原文提取
+- EGM Shared Execution Instructions (resources/execution\_instructions.md)（Google）· [原站](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/resources/execution_instructions.md) · [本地原件](../../../../raw/1a776e74d18445ce340316c5bfb99f89532b08bf68d9c0a7384cf6076ee78cf1) · 版本 `digest-material-1a776e74d18445ce340316c5bfb99f89532b08bf68d9c0a7384cf6076ee78cf1@1`
+  > This file holds bundled execution rules shared across multiple Elephant-Goldfish Model (EGM) skills, plus drafting-only rules used strictly by egm-draft. Only apply the sections referenced by the active skill. — 原文提取
+- EGM Supported Harnesses & Isolation Limits (docs/harnesses.md)（Google）· [原站](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md) · [本地原件](../../../../raw/318c7d9a285d7abd90f1639cb1ffebabae710977a5facc945303e5fd89734b7f) · 版本 `digest-material-318c7d9a285d7abd90f1639cb1ffebabae710977a5facc945303e5fd89734b7f@1`
+  > EGM is one set of skills and personas. This repository serves as the plugin source for each supported harness. No harness gets a fork of the skill text. — 原文提取
+- Elephant-Goldfish Model Official Project Site (egm.dev)（Google）· [原站](https://egm.dev/) · [本地原件](../../../../raw/067a01914077e94e6a7a8934e2be170a49b43ecc4b3fedc84843a3264416d0a3) · 版本 `digest-material-067a01914077e94e6a7a8934e2be170a49b43ecc4b3fedc84843a3264416d0a3@2`
+  > EGM is an open-source plugin for AI assistants. You develop a plan with an assistant that knows the background. Reviewers that do not see the conversation then read the plan and report what is missing or unclear. — 原文提取
+
 
 ## 4. 关联实体网络（Verified Entity Ontology）
 
+- ← [Oliver Newth](../people/Oliver%20Newth.md) · 任职 / 隶属（rule_verified/verified）
 - ← [SpaceX](../companies/SpaceX.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
 - ← D. Sculley · 任职 / 隶属 · Author of Hidden Technical Debt in Machine Learning Systems（decision1_verified/verified）
 - ← Tomasz Tunguz · 任职 / 隶属 · Product Manager, AdSense（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Dave Rensin](../people/Dave%20Rensin.md) · 任职 / 隶属（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - ← The Prompting Company · 供应 / 服务（rule_verified/verified）
 - ← Jinjing Liang · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
