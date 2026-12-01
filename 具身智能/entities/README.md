@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 128 | 90 | 66 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 96 | 184 | 90 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 129 | 90 | 67 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 97 | 186 | 91 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 60 | 79 | 55 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -42,6 +42,9 @@
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
+| Nature Will (自然意志) | [Official Website](https://www.naturewill.com/) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
+| Nature Will (自然意志) | [YouTube](https://www.youtube.com/channel/UC862ODFOVARM3ezMXHFDDfw) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
+| Nature Will (自然意志) | [X](https://x.com/naturewill) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/en-us/research/) | [查看档案](companies/NVIDIA.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [查看档案](companies/octo-models.md) |
 | openvla | [GitHub](https://github.com/openvla) | [查看档案](companies/openvla.md) |
@@ -202,6 +205,7 @@
 | Ziming Liu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ziming%20Liu.md) |
 | Ziwei Liu | [personal\_site](https://liuziwei7.github.io/) | [LEAP: Lean as Policy for Verifiable Robot Con…](https://arxiv.org/abs/2611.36564) | 1 | 1 | 3 | Ziwei Liu（刘子纬），NTU Associate Professor (Provost's Chair in AI) | [查看档案](people/Ziwei%20Liu.md) |
 | Zuxuan Wu | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Zuxuan) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论… | [查看档案](people/Zuxuan%20Wu.md) |
+| 丁宁 (Ning Ding) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) |
 | 李飞飞 (Fei-Fei Li) | [个人学术主页](https://profiles.stanford.edu/fei-fei-li)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) +1 | 2 | 2 | 4 | 斯坦福大学红杉讲席教授、HAI 联席院长、ImageNet 与 BEHAVIOR 基准发起人，World Labs 联合创始人兼 CEO（2… | [查看档案](people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) |
 | 罗正宜 | [Personal Academic Site](https://www.zhengyiluo.com/) | [SONIC: Supersizing Motion Tracking for Natura…](https://arxiv.org/abs/2511.07820) +1 | 2 | 2 | 4 | NVIDIA GEAR Lab 研究科学家，CMU Robotics Institute 博士（导师 Kris Kitani） | [查看档案](people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) |
 | 苏姿丰 (Lisa Su) | [X](https://x.com/LisaSu) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收… | [查看档案](people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) |
@@ -251,6 +255,7 @@
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
 | Modal | [Official Site](https://modal.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
 | Momenta | [机构官网](https://www.momenta.ai/) | [MOMENTA GLOBAL LIMITED 全球发售招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf) | 1 | 1 | 2 | • 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 202… | [查看档案](companies/Momenta.md) |
+| Nature Will (自然意志) | [Official Website](https://www.naturewill.com/)、[X](https://x.com/naturewill)、[YouTube](https://www.youtube.com/channel/UC862ODFOVARM3ezMXHFDDfw) | [Natura-1: The Will to Act (Technical Report N…](https://www.naturewill.com/blog/natura-1) +1 | 1 | 2 | 3 | 官方门户入口 官方 X 发布账号 (@naturewill) 官方真机实验视频频道 | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | NEURA Robotics | [Official Website](https://neura-robotics.com/) | [NEURA Robotics Announces Record Series C of u…](https://neura-robotics.com/record-series-c/) +10 | 2 | 11 | 4 | 总部位于德国 Metzingen，创始人兼 CEO David Reger。 | [查看档案](companies/NEURA%20Robotics.md) |
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [ModalityNet Motion Dataset Browser](https://modalitynet.com/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
