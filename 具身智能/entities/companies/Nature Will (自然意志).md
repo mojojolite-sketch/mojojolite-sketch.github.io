@@ -4,6 +4,7 @@
 
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 核心定位与说明：官方门户入口 官方 X 发布账号 (@naturewill) 官方真机实验视频频道
+- 📊 深度研究报告（Tearsheet）：[Nature Will (自然意志) · 50B 具身大脑、硬软解耦约束与商业化检验](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/nature-will/refs/index.html)
 - 关联账号与官方入口：
   - Official Website（Nature Will (自然意志)）：[机构／作者主页](https://www.naturewill.com/) · 登记对象 `digest-publisher-9a68ec978a7a2f8df52d2037` — 官方门户入口
   - X（Nature Will (自然意志)）：[账号主页](https://x.com/naturewill) · 登记对象 `digest-publisher-d2e889d323114e9d9eac7c54` — 官方 X 发布账号 (@naturewill)
@@ -44,3 +45,21 @@
   > We introduce Natura-1, our first general foundation model for the physical world. Natura-1 is a 50-billion-parameter mixture-of-experts (MoE) model pretrained on more than one million hours of egocentric human experience. — 原文提取
 - About Us — Nature Will（Nature Will (自然意志)）· [原站](https://www.naturewill.com/about) · [本地原件](../../../../raw/5cbd5e7753f7b163d4533b842e3ba2809d8a71bc3c1a30df61e023fda9e1ff89) · 版本 `digest-material-5cbd5e7753f7b163d4533b842e3ba2809d8a71bc3c1a30df61e023fda9e1ff89@1`
   > Nature Will is a research-driven organization dedicated to building the physical artificial general intelligence. — 原文提取
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- ← [光轮智能（Lightwheel）](../companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 供应 / 服务 [2026-10-16..至今]（rule_verified/verified）
+- ← 王旭佩 · 任职 / 隶属 [2026-01-08..至今]（rule_verified/verified）
+- ← 真格基金 (ZhenFund) · 投资 / 领投 [2026-04-27..至今]（rule_verified/verified）
+- ← 五源资本 (5Y Capital) · 投资 / 领投 [2026-07-19..至今]（rule_verified/verified）
+- ← 红杉中国 (HongShan) · 投资 / 领投 [2026-07-19..至今]（rule_verified/verified）
+- ← 无际科技 (Wuji Tech) · 供应 / 服务 [2026-10-13..至今]（rule_verified/verified）
+- ← 峰瑞资本 (FreeS Fund) · 投资 / 领投 [2026-04-27..至今]（rule_verified/verified）
+- ← IDG资本 · 投资 / 领投 [2026-04-27..至今]（rule_verified/verified）
+- ← 李昊展 (Haozhan Li) · 任职 / 隶属 [2025-09-11..至今]（rule_verified/verified）
+- ← Ande Zheng · 任职 / 隶属 [2026-11-18..至今]（rule_verified/verified）
+- ← 宁德时代 · 投资 / 领投 [2026-07-19..至今]（rule_verified/verified）
+- ← ROKAE (珞石机器人) · 供应 / 服务 [2026-10-13..至今]（rule_verified/verified）
+- ← [蚂蚁集团 (Ant Group)](../companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) · 投资 / 领投 [2026-07-19..至今]（rule_verified/verified）
+- ← [丁宁 (Ning Ding)](../people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) · 创立 [2026-01-08..至今]（rule_verified/verified）

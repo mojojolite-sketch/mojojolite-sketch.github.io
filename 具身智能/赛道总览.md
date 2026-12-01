@@ -4,7 +4,7 @@
 以机器人完成真实物理任务为中心，围绕全身运控、端侧操作与触觉、千万小时数据采集与 I/O 基建、仿真评测及结构化商业落地持续追踪事实与观点演进。
 
 - 核心判断与演进树单真源：[lineage-tree.json](lineage-tree.json) · [网页交互版](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html)
-- 专题深挖：[AutoStore (OSE: AUTO) 深度研究](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/autostore/refs/index.html)
+- 专题深挖：[AutoStore (OSE: AUTO) 深度研究](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/autostore/refs/index.html) · [Nature Will (自然意志) 深度研究](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/nature-will/refs/index.html)
 
 <!-- theses-summary:begin -->
 - T1 · 全身运控趋于收敛，胜负手移至端侧操作与真机触觉：1,000 Hz 伺服频率墙锁死底层蒸馏，核心转向端侧 WAM/快权重（RoboTTT）、场端机柜与 1 ms 视触力反馈；可推翻边界：若纯仿真或无触觉方案 12–18 个月内令多指手零样本过产线验收

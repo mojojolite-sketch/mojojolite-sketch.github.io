@@ -34,3 +34,11 @@
 > Natura-1 是自然意志发布的首个物理世界的通用基础模型。它可以零样本遵循语言指令，并执行灵巧操作，在开放场景泛化。
 
 > 自然意志的目标是通用物理智能，我们致力于构建直接从人类经验中学习、掌握通用灵巧操作，并能在物理世界中泛化的基础模型。物理世界由人手塑造，供人手取用。
+
+
+## 3. 关联实体网络（Verified Entity Ontology）
+
+- → Tsinghua University · 任职 / 隶属 [2025-04-29..至今]（rule_verified/verified）
+- → 周伯文 (Bowen Zhou) · 师承（曾任） [已离任/曾任 · 截止 2025-04-01]（rule_verified/verified）
+- → 刘知远 (Zhiyuan Liu) · 师承（曾任） [已离任/曾任 · 截止 2023-06-01]（rule_verified/verified）
+- → [Nature Will (自然意志)](../companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) · 创立 [2026-01-08..至今]（rule_verified/verified）

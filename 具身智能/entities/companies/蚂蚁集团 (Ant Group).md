@@ -53,3 +53,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - ← [蚂蚁灵波（Robbyant）](../companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) · 任职 / 隶属（rule_verified/verified）
+- → [Nature Will (自然意志)](../companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) · 投资 / 领投 [2026-07-19..至今]（rule_verified/verified）

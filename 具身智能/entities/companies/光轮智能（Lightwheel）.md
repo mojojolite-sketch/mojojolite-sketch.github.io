@@ -52,3 +52,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [NVIDIA](../companies/NVIDIA.md) · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
+- → [Nature Will (自然意志)](../companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) · 供应 / 服务 [2026-10-16..至今]（rule_verified/verified）
