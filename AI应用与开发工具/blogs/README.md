@@ -59,3 +59,4 @@
 | 2025-12-25 | Palantir早期高管解释如何正确的践行FDE | Y Combinator / Lightcone (Bob McGrew 访谈) | 1 | 有来源缺口 | [查看导读](Palantir%E6%97%A9%E6%9C%9F%E9%AB%98%E7%AE%A1%E8%A7%A3%E9%87%8A%E5%A6%82%E4%BD%95%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%B7%B5%E8%A1%8CFDE.md) |
 | 2025-06-12 | Don’t Build Multi-Agents | Cognition | 2 | 有来源缺口 | [查看导读](Don%E2%80%99t%20Build%20Multi-Agents.md) |
 | 未知 | 加速推动物理世界工程发展(1) | OpenAI 官方博客 (Physical World Engineering) | 1 | 有来源缺口 | [查看导读](%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md) |
+| 未知 | Jev Explained: How TypeSafe's System One Model Fit… | LangChain × TypeSafe AI | 9 | 有来源缺口 | [查看导读](Jev%20Explained_%20How%20TypeSafe%27s%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md) |

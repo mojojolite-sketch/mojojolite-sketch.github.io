@@ -74,7 +74,7 @@
 - ← Khosla Ventures · 投资 / 领投 [2026-04-16..至今]（rule_verified/verified）
 - ← Matan Grinberg · 任职 / 隶属（decision1_verified/verified）
 - → [Cognition](../companies/Cognition.md) · 竞争 / 对标（rule_verified/verified）
-- ← [Sequoia Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Sequoia%20Capital.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
+- ← [Sequoia Capital](../companies/Sequoia%20Capital.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
 - ← [NEA](../funds/NEA.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
 - ← Blackstone · 投资 / 领投 [2026-04-16..至今]（rule_verified/verified）
 - ← Chris Degnan · 任职 / 隶属 · Advisor & Board Observer（曾任） [已离任/曾任 · 截止 2026-09-30]（rule_verified/verified）

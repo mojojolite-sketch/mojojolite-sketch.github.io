@@ -44,4 +44,4 @@
 ## 3. 关联实体网络（Verified Entity Ontology）
 
 - → [The Diary Of A CEO](../labs/The%20Diary%20Of%20A%20CEO.md) · 创立 · Founder & Host（rule_verified/verified）
-- → [FlightStory Studio](../labs/FlightStory%20Studio.md) · 创立 · Co-founder（rule_verified/verified）
+- → [FlightStory Studio](../companies/FlightStory%20Studio.md) · 创立 · Co-founder（rule_verified/verified）

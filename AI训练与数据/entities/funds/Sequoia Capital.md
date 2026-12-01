@@ -7,6 +7,10 @@
 - 关联账号与官方入口：
   - Official Website（Sequoia Capital）：[机构／作者主页](https://www.sequoiacap.com/) · 登记对象 `digest-publisher-a25cb9d20bad2050ae70ce34`
 
+<!-- curated-profile:begin -->
+Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，长期投资基础软件、人工智能模型与开发者基础设施领域。在本工作台现有本体记录中，Sequoia Capital 为 SpaceX 与 xAI 的重要股东，同时也在 2026-10-09 参与了 TypeSafe AI 估值 75 亿美元、总额 8.7 亿美元的 A 轮融资（由 Andreessen Horowitz 领投），并持续围绕 Agent Harness 与 AI 原生公司组织一线创始人技术对谈。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

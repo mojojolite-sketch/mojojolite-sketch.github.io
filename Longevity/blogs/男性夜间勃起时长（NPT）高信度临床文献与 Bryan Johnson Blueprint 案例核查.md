@@ -77,7 +77,7 @@ topic_confidence: 0.9038
 
 一手材料：
 
-- How I’m de-aging my penis (Blueprint Protocol) · Bryan Johnson (Blueprint) · [原站](https://blueprint.bryanjohnson.com/blogs/news/how-i-m-de-aging-my-penis) · [主体档案：Blueprint](../entities/people/Blueprint.md) · [本地原件](../../../raw/94ca959d404f5da2b8ae6979f861c4132033cfa41ff35ab1ec52871ed51d6bdc)
+- How I’m de-aging my penis (Blueprint Protocol) · Bryan Johnson (Blueprint) · [原站](https://blueprint.bryanjohnson.com/blogs/news/how-i-m-de-aging-my-penis) · [主体档案：Blueprint](../entities/companies/Blueprint.md) · [本地原件](../../../raw/94ca959d404f5da2b8ae6979f861c4132033cfa41ff35ab1ec52871ed51d6bdc)
   材料版本 `digest-material-94ca959d404f5da2b8ae6979f861c4132033cfa41ff35ab1ec52871ed51d6bdc@1`；获取方式 `http_full_text`。
   > Immortals Membership is linked to your Blueprint account. Sign in or create an account and we’ll bring you right back to finish signing up. — 原文提取
   > Hi Friend, Men - if you're not having robust boners at night, you're 70% more likely to die prematurely. If you're grinding at the expense of your health, you're flaccid. Women - the same is true for you too. — 原文提取

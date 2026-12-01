@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 11 | 9 | 6 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 15 | 26 | 7 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 10 | 8 | 6 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 15 | 28 | 7 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 51 | 66 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 50 | 66 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -20,6 +20,7 @@
 | @julesyoo (X) | [X](https://x.com/julesyoo) | [查看档案](companies/%40julesyoo%20%28X%29.md) |
 | American Journal of Psychiatry | [web](https://psychiatryonline.org/journal/ajp) | [查看档案](labs/American%20Journal%20of%20Psychiatry.md) |
 | Asian Journal of Andrology | [web](https://journals.lww.com/ajandrology/) | [查看档案](labs/Asian%20Journal%20of%20Andrology.md) |
+| Blueprint | [official\_site](https://blueprint.bryanjohnson.com/) | [查看档案](companies/Blueprint.md) |
 | Cell | [期刊官网](https://www.cell.com/) | [查看档案](labs/Cell.md) |
 | Community Servings | [Official Site](https://www.servings.org/) | [查看档案](companies/Community%20Servings.md) |
 | Geisinger Health | [Official Site](https://www.geisinger.org/) | [查看档案](companies/Geisinger%20Health.md) |
@@ -48,7 +49,6 @@
 | @joshhix (X) | [X](https://x.com/joshhix) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40joshhix%20%28X%29.md) |
 | Andrew Huberman | [机构官网](https://www.hubermanlab.com/) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | Scicomm Media LLC 运营，Andrew Huberman 官方播客与 Show Notes 归档平台 | [查看档案](people/Andrew%20Huberman.md) |
 | Benjamin Bikman | [个人官网](https://benbikman.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 杨百翰大学细胞生物学与生理学教授、代谢科学家 | [查看档案](people/Benjamin%20Bikman.md) |
-| Blueprint | [official\_site](https://blueprint.bryanjohnson.com/) | [How I’m de-aging my penis (Blueprint Protocol…](https://blueprint.bryanjohnson.com/blogs/news/how-i-m-de-aging-my-penis) | 1 | 1 | 3 | Bryan Johnson 旗下长寿协议与补充剂品牌 | [查看档案](people/Blueprint.md) |
 | Bruce Qin (@qzhxjhj) | [X](https://x.com/qzhxjhj) | [@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立](https://x.com/qzhxjhj/status/2124441238908878981) | 1 | 1 | 2 | AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308） | [查看档案](people/Bruce%20Qin%20%28%40qzhxjhj%29.md) |
 | Bryan Johnson | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Bryan%20Johnson.md) |
 | Huberman Lab Podcast RSS | [播客 RSS](https://feeds.megaphone.fm/hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 播客音频与单集元数据官方分发源 | [查看档案](people/Huberman%20Lab%20Podcast%20RSS.md) |
@@ -64,9 +64,9 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @julesyoo (X) | [X](https://x.com/julesyoo) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](companies/%40julesyoo%20%28X%29.md) |
-| Blueprint | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Blueprint.md) |
+| Blueprint | [official\_site](https://blueprint.bryanjohnson.com/) | [How I’m de-aging my penis (Blueprint Protocol…](https://blueprint.bryanjohnson.com/blogs/news/how-i-m-de-aging-my-penis) | 1 | 1 | 3 | Bryan Johnson 旗下长寿协议与补充剂品牌 | [查看档案](companies/Blueprint.md) |
 | Community Servings | [Official Site](https://www.servings.org/) | [Association Between Receipt of a Medically Ta…](https://pubmed.ncbi.nlm.nih.gov/31009050/) | 1 | 1 | 2 | Community Servings 官网 | [查看档案](companies/Community%20Servings.md) |
-| FlightStory Studio | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/FlightStory%20Studio.md) |
+| FlightStory Studio | [机构官网](https://flightstory.com/) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) | 1 | 1 | 3 | Steven Bartlett 联合创立的媒体制作工作室 | [查看档案](companies/FlightStory%20Studio.md) |
 | Geisinger Health | [Official Site](https://www.geisinger.org/) | [Effect of an Intensive Food-as-Medicine Progr…](https://pubmed.ncbi.nlm.nih.gov/38147326/) | 1 | 1 | 2 | Geisinger 医疗系统官网 | [查看档案](companies/Geisinger%20Health.md) |
 | Huberman Lab YouTube Channel | [YouTube](https://www.youtube.com/@hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 单集视频发布渠道（本集视频 ID: 7mEK5wZHpto） | [查看档案](companies/Huberman%20Lab%20YouTube%20Channel.md) |
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 基于 Benjamin Bikman 研究建立的商业课程与教练社区 | [查看档案](companies/Insulin%20IQ.md) |
@@ -111,7 +111,6 @@
 | Cochrane Library | [学术数据库官网](https://www.cochranelibrary.com/) | [Zinc for prevention and treatment of the comm…](https://pubmed.ncbi.nlm.nih.gov/38719213/) +3 | 2 | 4 | 6 | Cochrane 循证医学系统综述平台 | [查看档案](labs/Cochrane%20Library.md) |
 | Deakin University IPAN | [deakin.edu.au](https://www.deakin.edu.au/ipan) | [Ascorbic acid supplementation improves skelet…](https://pubmed.ncbi.nlm.nih.gov/26774673/) +3 | 1 | 4 | 3 | — | [查看档案](labs/Deakin%20University%20IPAN.md) |
 | Endocrine Society | [学会期刊官网](https://academic.oup.com/jcem) | [A single night of partial sleep deprivation i…](https://pubmed.ncbi.nlm.nih.gov/20371664/) | 1 | 1 | 3 | The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口 | [查看档案](labs/Endocrine%20Society.md) |
-| FlightStory Studio | [机构官网](https://flightstory.com/) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) | 1 | 1 | 3 | Steven Bartlett 联合创立的媒体制作工作室 | [查看档案](labs/FlightStory%20Studio.md) |
 | Florida State University | [University Portal](https://www.fsu.edu/) | [Early Detection of COVID-19 in Female Athlete…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333556/) | 1 | 1 | 2 | Renteria et al. 2024 独立女运动员 COVID 研究机构 | [查看档案](labs/Florida%20State%20University.md) |
 | Frontiers | [Journal Publisher](https://www.frontiersin.org/) | [Cardiac autonomic and behavioral signatures o…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793530/) | 1 | 1 | 2 | Frontiers in Digital Health 出版商 | [查看档案](labs/Frontiers.md) |
 | Frontiers in Immunology | [学术期刊](https://www.frontiersin.org/journals/immunology) | [Adaptive resilience: agarikon mycelium modula…](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1946950/full) | 1 | 1 | 2 | 发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究 | [查看档案](labs/Frontiers%20in%20Immunology.md) |

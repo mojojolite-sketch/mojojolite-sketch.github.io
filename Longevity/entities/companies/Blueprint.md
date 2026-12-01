@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
-- 关联账号与官方入口：—
+- 核心定位与说明：Bryan Johnson 旗下长寿协议与补充剂品牌
+- 关联账号与官方入口：
+  - official\_site（Blueprint）：[机构／作者主页](https://blueprint.bryanjohnson.com/) · 登记对象 `digest-publisher-8f5b65acf8146a43a74978b9` — Bryan Johnson 旗下长寿协议与补充剂品牌
 
 <!-- curated-profile:begin -->
 ## 主体概况与核心商业形态
@@ -45,3 +46,8 @@
 > Hi Friend, Men - if you're not having robust boners at night, you're 70% more likely to die prematurely. If you're grinding at the expense of your health, you're flaccid. Women - the same is true for you too.
 
 > Erections keep the tissue healthy by bringing in oxygen-rich blood - the more they last, the better.
+
+关联一手材料：
+
+- How I’m de-aging my penis (Blueprint Protocol)（Bryan Johnson (Blueprint)）· [原站](https://blueprint.bryanjohnson.com/blogs/news/how-i-m-de-aging-my-penis) · [本地原件](../../../../raw/94ca959d404f5da2b8ae6979f861c4132033cfa41ff35ab1ec52871ed51d6bdc) · 版本 `digest-material-94ca959d404f5da2b8ae6979f861c4132033cfa41ff35ab1ec52871ed51d6bdc@1`
+  > Immortals Membership is linked to your Blueprint account. Sign in or create an account and we’ll bring you right back to finish signing up. — 原文提取

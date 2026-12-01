@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
-- 关联账号与官方入口：—
+- 核心定位与说明：Steven Bartlett 联合创立的媒体制作工作室
+- 关联账号与官方入口：
+  - 机构官网（FlightStory Studio）：[机构／作者主页](https://flightstory.com/) · 登记对象 `digest-publisher-8247e1f56efb452b639d830e` — Steven Bartlett 联合创立的媒体制作工作室
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -33,6 +34,11 @@
 > 88% of adults have metabolic disease, but what’s really making us sick? Dr Benjamin Bikman reveals the hidden dangers of insulin and how to take control of your health
 
 > Dr Benjamin Bikman is a metabolic scientist and Professor of Cell Biology and Physiology. He is the host of ‘The Metabolic Classroom’ podcast and author of books such as, ‘Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease―and How to Fight It’.
+
+关联一手材料：
+
+- Independent Research & Further Reading: Dr. Benjamin Bikman (DOAC Official Fact-Check Dossier, 202 References)（The Diary Of A CEO）· [原站](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) · [本地原件](../../../../raw/f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29) · 版本 `digest-material-f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29@1`
+  > Disclaimer 1: The literature presented here, directly (or as closely as possible), looks at statements made by the guest. — 原文提取
 
 
 ## 3. 关联实体网络（Verified Entity Ontology）

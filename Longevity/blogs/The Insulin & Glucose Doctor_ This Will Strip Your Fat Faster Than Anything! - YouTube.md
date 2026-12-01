@@ -102,7 +102,7 @@ topic_confidence: 0.4483
 
 一手材料：
 
-- Independent Research & Further Reading: Dr. Benjamin Bikman (DOAC Official Fact-Check Dossier, 202 References) · The Diary Of A CEO · [原站](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) · [主体档案：The Diary Of A CEO](../entities/labs/The%20Diary%20Of%20A%20CEO.md) / [主体档案：Steven Bartlett](../entities/people/Steven%20Bartlett.md) / [主体档案：FlightStory Studio](../entities/labs/FlightStory%20Studio.md) · [本地原件](../../../raw/f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29)
+- Independent Research & Further Reading: Dr. Benjamin Bikman (DOAC Official Fact-Check Dossier, 202 References) · The Diary Of A CEO · [原站](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) · [主体档案：The Diary Of A CEO](../entities/labs/The%20Diary%20Of%20A%20CEO.md) / [主体档案：Steven Bartlett](../entities/people/Steven%20Bartlett.md) / [主体档案：FlightStory Studio](../entities/companies/FlightStory%20Studio.md) · [本地原件](../../../raw/f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29)
   材料版本 `digest-material-f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29@1`；获取方式 `http_full_text`。
   > Disclaimer 1: The literature presented here, directly (or as closely as possible), looks at statements made by the guest. — 原文提取
   > Insulin resistance and health problems “from things like Alzheimer's disease to heart disease to type two diabetes to liver failure, fatty liver disease, all of them are. Share a common metabolic core. — 原文提取

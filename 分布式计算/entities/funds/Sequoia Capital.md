@@ -7,6 +7,10 @@
 - 关联账号与官方入口：
   - 机构官网（Sequoia Capital / Training Data）：[机构／作者主页](https://sequoiacap.com/) · 登记对象 `digest-publisher-57fa9925748e682159f94d6c` — • 美国VC，Training Data讨论AI基础设施。 • 本期受访者Google AI基础设施负责人。 • 投资覆盖创意到IPO阶段公司。
 
+<!-- curated-profile:begin -->
+Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，长期投资基础软件、人工智能模型与开发者基础设施领域。在本工作台现有本体记录中，Sequoia Capital 为 SpaceX 与 xAI 的重要股东，同时也在 2026-10-09 参与了 TypeSafe AI 估值 75 亿美元、总额 8.7 亿美元的 A 轮融资（由 Andreessen Horowitz 领投），并持续围绕 Agent Harness 与 AI 原生公司组织一线创始人技术对谈。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
