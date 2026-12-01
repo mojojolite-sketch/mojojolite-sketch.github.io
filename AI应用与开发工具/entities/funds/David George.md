@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Official Site（David George）：[账号主页](https://a16z.com/author/david-george/) · 登记对象 `digest-publisher-f648508eed900246c3eab07c` — State of Markets 系列及 Software Two Paths 原文作者。
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 现任职务与机构：Andreessen Horowitz（a16z）General Partner，负责领导 a16z 增长基金（Growth Fund）。2019 年 3 月加入 a16z，担任该机构首位专职负责成长期与后期股权投资的普通合伙人。
+- 过往履历与投资组合：加入 a16z 前在 General Atlantic 担任 General Partner 达 7 年，专注消费互联网与企业软件成长期投资，曾主导或参与 Airbnb、Uber、Slack、CrowdStrike 与 Opendoor；在 a16z 负责管理对 OpenAI、SpaceX、Stripe、Databricks、Figma、Roblox、Anduril 与 Coinbase 等后期标的投资。
+- 研究与观点聚焦：主导发布 a16z State of Markets 宏观与科技周期报告，长期拆解企业级软件盈利分化与 AI 定价转型路径（[a16z 作者页](https://a16z.com/author/david-george/) · [State of Markets](https://a16z.com/state-of-markets-report-2) · [Two Paths 长文](https://a16z.com/there-are-only-two-paths-left-for-software/)）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

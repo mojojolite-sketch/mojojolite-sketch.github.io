@@ -2,37 +2,37 @@
   "version": "1.0",
   "mode": "sector_lineage",
   "title": "机器人基模训练演化 · 因果演进脉络树",
-  "subtitle": "基于 Notion 原稿（2026-11-23）· 4 Core Theses ← 20 Notion Anchors ← 5 Revised Priors",
+  "subtitle": "同步 Notion 2026-11-26 新 Main Takes · 4 Core Theses ← 19 Notion Anchors ← 5 Revised Priors",
   "theses": [
     {
       "id": "T1",
-      "code": "01 · 系统架构",
-      "title": "频率墙锁死三层分工，实时闭环终局沉端侧",
-      "sub": "S0 50–1,000 Hz / S1 端侧 5–15 Hz + Chunking / S2 0.1–2 Hz；机载 + 场端局域网算力盒收口实时控制",
+      "code": "MT 01 · 数采战略卡位",
+      "title": "Tier2 追赶最快路径是并购 Tier1 数据商，数采终局分化",
+      "sub": "数据商深度参与模型迭代并掌握短板（如 Meta 收购 Scale AI 后速推 Muse）；买方极窄（约 20 家）下分化为窗口期并购退出（中立性归零）与重传感硬件/评测持续复购（TSMC 模式）",
       "primary": true,
       "verdict": null
     },
     {
       "id": "T2",
-      "code": "02 · 数据与仿真",
-      "title": "S0 运控已过蒸馏门槛，S1 手部仍强依赖真机",
-      "sub": "百万→千万小时 Ego 扩张，但对齐与密度胜过时长；S1 收敛 80% Ego + 20% 真机，LLM 标注是良率杠杆",
+      "code": "MT 02 · 定价权与模态",
+      "title": "定价权 = 管线良率 × 边际信息增益，瓶颈迁向品控与 Evals",
+      "sub": "有效经验 ≈ 时长 × 信息密度；单目第一视角 $5/h 过剩，双目成新基线但现货几近售罄，触觉 $100–$120/h 仍卡硬件寿命；核心瓶颈迁至管线控制（硬件品控与信息结构）× 模型 Evals（benchmark rubrics）",
       "primary": true,
       "verdict": null
     },
     {
       "id": "T3",
-      "code": "03 & SQ · 数采与基建",
-      "title": "千万小时数据与 I/O 重于 B300，数采唯二终局",
-      "sub": "定价沿可用时长 × 边际物理信息收敛；TSMC 深度绑定 vs Scale AI 短板情报，采买与 I/O 远超 GPU",
+      "code": "MT 03 · 标注与仿真变量",
+      "title": "LLM 标注降本与刚体仿真放大头部壁垒，柔体仿真未破前实采仍是刚需",
+      "sub": "LLM 将打标降本 100×，迫使预算集中流向硬件良率与稀缺模态并加速低良率作坊出清；Tesla FSD v15 基本打穿刚性世界建模（挤压 World Labs），但 L3 柔体/触觉仿真慢 30×+ 且卡 SysID，10M h 仍以采买/内存/I/O 为主瓶颈",
       "primary": false,
       "verdict": null
     },
     {
       "id": "T4",
-      "code": "04 · 部署与工业",
-      "title": "50% 视界验收，工业走 S2 代码 × S1 原语",
-      "sub": "验收切向 50% 时间视界与 Post-train Error Coverage；工业裂解三象限，S2 代码护航 S1 神经原语",
+      "code": "MT 04 · 分层架构与 OOD",
+      "title": "按频率分层解耦，工业以 CaP + 垂类 S1 先落地换真实 OOD 回流",
+      "sub": "拒绝大 LLM 硬输出关节角：底层高频硬控 + 中层 Action Chunking/帧回传 + 高层 0.1–4 Hz 规划（《网球内心游戏》S1/S2 直觉结构化，anti-bitter-lesson）；工业零容错走 Code as Policy ≈ Code as Memory × 垂类 S1，率先落地收割产线与交易流真实 OOD Diff",
       "primary": false,
       "verdict": null
     }
@@ -41,42 +41,42 @@
     {
       "id": "stage-01",
       "pill": "系统架构",
-      "label": "01 · 系统架构：频率墙、三层分工与端云收敛",
+      "label": "01 · 系统架构：频率墙、三层分工与端云分叉",
       "meta": "5 NOTION ANCHORS",
       "style": "default",
       "nodes": [
         {
           "id": "ev-freq-wall",
-          "title": "Deepu Talla 四层 & 全频谱实测",
-          "sub": "0.1 Hz → 1,000 Hz · 延时分层第一性原理",
+          "title": "Deepu Talla 四层 & 0.1–1,000 Hz 全频谱",
+          "sub": "S0/S1/S2 延迟墙 · 《网球内心游戏》anti-bitter-lesson",
           "kind": "evidence",
           "route": "url:https://www.youtube.com/watch?v=rarKwkLN-Bg"
         },
         {
           "id": "ev-pi07",
           "title": "Pi API Beta & π0.7 (RTC + MEM)",
-          "sub": "公网 >300 ms 动作块 · 50 Hz 异步拼接",
+          "sub": "Action Chunking T→T/k · 公网 >300 ms · 低刚度边界",
           "kind": "evidence",
           "route": "blog:Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Hori.md"
         },
         {
           "id": "ev-groot2-vflash",
-          "title": "GR00T 2 Turbo & VFlash / Motubrain",
-          "sub": "Thor 124 ms · VFlash 0.70 s · 端侧 11 Hz",
+          "title": "GR00T 2 Harness/MCP & VFlash / Motubrain",
+          "sub": "Astra 事件触发 · Thor 124 ms · VFlash 0.70 s · 端侧 11 Hz",
           "kind": "evidence",
-          "route": "blog:GR00T 2 Official Technical Release_ Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt &.md"
+          "route": "blog:GR00T 2_ World-Action Model for Physical AI and Agentic Robotics.md"
         },
         {
           "id": "ev-force-taku",
-          "title": "Dyna Taku 过阻尼 & ForceVLA2 / SynDexy",
-          "sub": "500–1,000 Hz 力控盲操 vs 软体行星电机",
+          "title": "毫秒级视触力闭环 vs Dyna Taku 过阻尼",
+          "sub": "500–1,000 Hz 力控盲操 vs 低减速比行星反驱软体",
           "kind": "evidence",
           "route": "blog:把工业精密工序交给机器人：瞬恒智能SynDexy C1 完成首次小批量交付.md"
         },
         {
           "id": "ev-path-edge",
-          "title": "Path Robotics 固定焊房 Obsidian 端侧",
-          "sub": "落地控制柜 Edge 闭环 · 2026–2027 过渡分叉",
+          "title": "Path Robotics 固定焊房 & 端云商业分叉",
+          "sub": "Obsidian 落地机柜 · 300 ms 公有云 vs 断网工业端侧",
           "kind": "evidence",
           "route": "blog:估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍.md"
         }
@@ -85,254 +85,257 @@
     {
       "id": "stage-02",
       "pill": "数据与仿真",
-      "label": "02 · 百万小时底座、五层金字塔与仿真边界",
-      "meta": "5 NOTION ANCHORS",
+      "label": "02 · 数据瓶颈、定价权终局与仿真三层变量",
+      "meta": "7 NOTION ANCHORS",
       "style": "default",
       "nodes": [
         {
-          "id": "ev-liuchong",
-          "title": "桥介数物刘冲访谈：S0/S1 分轨纠偏",
-          "sub": "2026-11-18 · 80% Ego + 20% 真机 · SysID 难对齐",
-          "kind": "evidence",
-          "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5"
-        },
-        {
-          "id": "ev-sonic-supermimic",
-          "title": "SONIC & SuperMimic / NEXUS 运控底座",
-          "sub": "700 h / 100M 帧 FSQ · BPTT 降算力 1,000×",
-          "kind": "evidence",
-          "route": "blog:专访罗正宜：关于SONIC全身控制框架的访谈.md"
-        },
-        {
-          "id": "ev-rynn-ego4wam",
-          "title": "RynnBrain 1.1 & Ego4WAM 五层金字塔",
-          "sub": "缺物理监督越大越错 · 500 类 7.8% > 6,000 类 7.0%",
+          "id": "ev-ego-pyramid",
+          "title": "百万→千万小时底座、Ego4WAM & S0/S1 分轨",
+          "sub": "S0 冻结 (SONIC/SuperMimic/NEXUS) vs S1 80% Ego + 20% 真机",
           "kind": "evidence",
           "route": "blog:Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度.md"
         },
         {
+          "id": "ev-padilla-2027",
+          "title": "2027 数采 47 家实盘 & 模态定价分层",
+          "sub": "单目 $5/h 过剩 · 双目售罄 · 触觉 $100–$120/h · Eidon 停摆",
+          "kind": "evidence",
+          "route": "blog:The State of Robotics Data In 2027.md"
+        },
+        {
+          "id": "ev-maxinsights",
+          "title": "Maxinsights 99%⁴ 良率 & TSMC vs Scale AI",
+          "sub": "五维定价 S_t · MaxSLAM 4.24mm · Meta 购 Scale AI 速推 Muse",
+          "kind": "evidence",
+          "route": "entity:companies/Maxinsights.md"
+        },
+        {
+          "id": "ev-noitom-channels",
+          "title": "Noitom 数据编译器 & Polyshares / Amelia 渠道",
+          "sub": "Learnability Scarcity · Ego-OSCAR 热漂 · 现场买断/分账壁垒",
+          "kind": "evidence",
+          "route": "blog:Generalist：百万小时数据的infra.md"
+        },
+        {
           "id": "ev-flora-perceptron",
-          "title": "GR00T 2 FLORA & Perceptron $29/h",
-          "sub": "500 GPU 日标 20 万 h · 成本降 125×",
+          "title": "GR00T 2 FLORA (1/125) & Perceptron ($29/h)",
+          "sub": "500 卡日标 20 万 h · 打标降本 100× 倒逼硬件品控集中",
           "kind": "evidence",
           "route": "blog:每小时29美元，egocentric video转为机器人训练数据.md"
         },
         {
-          "id": "ev-eka-machenta",
-          "title": "Eka 仿真 RL / MolmoBot / Machenta VDA",
-          "sub": "主动学失败恢复 · 仿真动作 + 真实多模态底座",
+          "id": "ev-sim-l1-l2",
+          "title": "L1/L2 仿真内卷：FSD v15 / Isaac Lab 3.0 / Genesis",
+          "sub": "FSD v15 36fps 挤压 World Labs ($8.2B 售 AMD) · Newton 13×",
           "kind": "evidence",
-          "route": "url:https://x.com/pulkitology/status/2112564529905221861"
+          "route": "href:物理仿真器横评/refs/index.html"
+        },
+        {
+          "id": "ev-sim-l3-wall",
+          "title": "L3 柔体/触觉硬墙：Taccel / WorldOracle / micro1",
+          "sub": "Taccel 慢 30×+ · micro1 213/800 误报 · 光轮 ~20% 仿真",
+          "kind": "evidence",
+          "route": "blog:micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报.md"
         }
       ]
     },
     {
       "id": "stage-03",
-      "pill": "数采与基建",
-      "label": "03 & Side Quest · 数采护城河、终局与 B300 账本",
-      "meta": "5 NOTION ANCHORS",
-      "style": "default",
-      "nodes": [
-        {
-          "id": "ev-maxinsights",
-          "title": "Maxinsights 99%⁴ 良率 & TSMC 绑定",
-          "sub": "MaxSLAM 4.24mm · MaxGlove · 预期 $250M ARR",
-          "kind": "evidence",
-          "route": "entity:companies/Maxinsights.md"
-        },
-        {
-          "id": "ev-noitom-oscar",
-          "title": "Noitom 数据编译器 & Ego-OSCAR 热漂",
-          "sub": "Learnability Scarcity · 硬件硬同步胜过后期补救",
-          "kind": "evidence",
-          "route": "url:https://arxiv.org/html/2608.08285v1"
-        },
-        {
-          "id": "ev-generalist-infra",
-          "title": "Generalist 100 PB Infra & 商业现场渠道",
-          "sub": "1-DoF UMI / AV1 10 PB · Polyshares & Amelia",
-          "kind": "evidence",
-          "route": "blog:Generalist：百万小时数据的infra.md"
-        },
-        {
-          "id": "ev-eidon-lightwheel",
-          "title": "Eidon AI 停摆 1,270h & 光轮 ~20% 仿真",
-          "sub": "20 买家/车队回流消亡 · 光轮 80% Ego + SysID 墙",
-          "kind": "evidence",
-          "route": "blog:Robotics Data is a Broken Business & Robot Training Data Guide_ Eidon AI Post-Mortem and 1,270+ Hours Open Ego.md"
-        },
-        {
-          "id": "ev-b300-ledger",
-          "title": "Dyna-2 & B300 千万小时六大瓶颈倒挂",
-          "sub": "数据/Manifest 2.18TB/I/O > GPU · Motubrain vs MiMo",
-          "kind": "evidence",
-          "route": "url:https://www.dyna.co/dyna-2"
-        }
-      ]
-    },
-    {
-      "id": "stage-04",
-      "pill": "部署与工业",
-      "label": "04 · 50% 时间视界、硬件红线与工业三象限",
+      "pill": "部署与回流",
+      "label": "03 · 50% 视界、工业 CaP × 垂类 S1 与产线 OOD 回流",
       "meta": "5 NOTION ANCHORS",
       "style": "default",
       "nodes": [
         {
           "id": "ev-dyna-york",
-          "title": "Dyna-2.1 79 步悬崖 & York 访谈",
-          "sub": "0.95^79=1.74% · Post-train 核心是 Error Coverage",
+          "title": "Dyna-2.1 79 步悬崖 & York OOD Error Coverage",
+          "sub": "0.95^79=1.74% · 50% 时间视界 · Post-train 重在 OOD",
           "kind": "evidence",
-          "route": "blog:Dyna-2.1_ A Physical Agent for End-to-End Workflows.md"
+          "route": "blog:对谈｜Dyna 联合创始人 York：为什么一定要面向部署做预训练.md"
         },
         {
-          "id": "ev-daxiao",
-          "title": "大晓洗衣 57h / 80 版脚本仍 32% 残留",
-          "sub": "柔体布料反证 · 离散脚本写不穿连续接触",
+          "id": "ev-daxiao-dex5s",
+          "title": "大晓 32% 柔体反证 & Dex5-S 30 万次寿命红线",
+          "sub": "57h/80 版脚本仍 32% · 322.6 W/kg 散热 · 短期走降维本体",
           "kind": "evidence",
           "route": "blog:机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了.md"
         },
         {
-          "id": "ev-dex5s",
-          "title": "Unitree Dex5-S 30 万次抓握寿命红线",
-          "sub": "¥39,900 · 322.6 W/kg 散热 · 日抓 9,600 次月抛",
-          "kind": "evidence",
-          "route": "blog:Unitree Dex5-S 1_1 Human-Scale Five-Finger Dexterous Hand Release_ 22 Active DoF, 620g Weight & RMB 39,900 ($6.md"
-        },
-        {
-          "id": "ev-tutor-autostore",
-          "title": "工业三象限：Tutor RaaS & AutoStore",
-          "sub": "Tutor $14–$18/h + 导师 · AutoStore 71–73% 毛利",
-          "kind": "evidence",
-          "route": "blog:Investing in Tutor Intelligence.md"
-        },
-        {
           "id": "ev-cap-memory",
-          "title": "Code-as-Policy × Code-as-Memory 解耦",
-          "sub": "刘冲 × Lauren Tan · S2 确定性护栏 × S1 神经原语",
+          "title": "工业三象限 & Code-as-Policy ≈ Code-as-Memory",
+          "sub": "Ⅰ/Ⅱ/Ⅲ 象限 · Tutor $14–$18/h · 代码锁 80% × S1 攻 20%",
           "kind": "evidence",
-          "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5"
+          "route": "blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md"
+        },
+        {
+          "id": "ev-industry-loop",
+          "title": "§3.3 产线/交易流回流：Siemens / Path / Skild / Zipline",
+          "sub": "Siemens×Xometry $50M · HII $900M · Foxconn 16 螺钉 · Walmart",
+          "kind": "evidence",
+          "route": "blog:Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video.md"
+        },
+        {
+          "id": "ev-process-diff",
+          "title": "过程纠偏 Diff & 国内车厂样本（Trajectory / 柏川 / 清研）",
+          "sub": "Trajectory $300M · CliniCARE · 柏川 5,000 万+ · 清研 RIL",
+          "kind": "evidence",
+          "route": "blog:把具身数采带进真实工厂！清研精准发布车规级Tsing-Ego PRO.md"
+        }
+      ]
+    },
+    {
+      "id": "stage-sq",
+      "pill": "SQ 基建账本",
+      "label": "Side Quest · 千万小时 B300 账本与工程实证",
+      "meta": "2 NOTION ANCHORS",
+      "style": "default",
+      "nodes": [
+        {
+          "id": "ev-b300-ledger",
+          "title": "10M h × B300 六大瓶颈倒挂（648–4,167 卡）",
+          "sub": "采买 $50–200M > Manifest 2.18TB > 出网 $5–9M > GPU 第 5",
+          "kind": "evidence",
+          "route": "blog:2026-11-20-B300千万小时具身预训练算力与Manifest账本.md"
+        },
+        {
+          "id": "ev-infra-live",
+          "title": "百万小时实证（Dyna-2 / Generalist）& 双直播对照",
+          "sub": "Airflow 4 / AV1 直读 · Motubrain ~120 B300 vs MiMo $350 万",
+          "kind": "evidence",
+          "route": "blog:Generalist：百万小时数据的infra.md"
         }
       ]
     },
     {
       "id": "stage-falsified",
       "pill": "已修正旧错",
-      "label": "FALSIFIED · Notion 原文明确证伪/纠偏的早期观点",
+      "label": "FALSIFIED · Notion 原文证伪/纠偏的早期观点",
       "meta": "5 REVISED PRIORS",
       "style": "falsified",
       "nodes": [
         {
           "id": "err-cloud-alpha",
-          "title": "路径 α：云端 LLM 提速 10× 全云端控机",
-          "sub": "已证伪 · 公网 P99 80–300+ ms 与 1–10 ms 力控墙",
+          "title": "路径 α：大 LLM 提速 10× 全云端硬吐关节角",
+          "sub": "已证伪 · 公网 P99 80–300+ ms 与 1–10 ms 力控过载墙",
           "kind": "falsified",
-          "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5"
+          "route": "url:https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5"
         },
         {
           "id": "err-teleop-crossed",
-          "title": "“行业已全面跨过遥操数据门槛”",
-          "sub": "已纠偏 · 仅对 S0 运控与低质 Happy Path 成立",
+          "title": "“行业已全面跨过遥操数据门槛 / 时长越长越好”",
+          "sub": "已纠偏 · 仅 S0 成立，S1 仍缺 20% 真机与密度对齐",
           "kind": "falsified",
-          "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5"
+          "route": "blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md"
         },
         {
           "id": "err-llm-label",
-          "title": "“VLM 自动打标将消灭数采商利润”",
-          "sub": "已反转 · 实为放大头部良率×多样性的杠杆",
+          "title": "“LLM 自动标注与仿真 RL 将迅速消灭数采商”",
+          "sub": "已反转 · 打标降本 100× 反将预算推向硬件品控与稀缺模态",
           "kind": "falsified",
-          "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5"
+          "route": "blog:The State of Robotics Data In 2027.md"
         },
         {
           "id": "err-lightwheel-monopoly",
-          "title": "“光轮凭 RoboFinals 标准垄断数采渠道”",
-          "sub": "已证伪 · 仿真仅 ~20% · SysID 墙 · 大客直购 Raw",
+          "title": "“光轮凭 RoboFinals 标准垄断上游数采渠道”",
+          "sub": "已证伪 · 纯仿真仅 ~20% · 大客直购 Raw · SysID 墙",
           "kind": "falsified",
           "route": "entity:companies/光轮智能（Lightwheel）.md"
         },
         {
           "id": "err-binary-code",
-          "title": "“黑盒端到端 VLA vs 写死代码二元对立”",
-          "sub": "已修正 · 收敛为 S2 代码护栏 × S1 神经原语",
+          "title": "“黑盒端到端 VLA vs 写死工业代码二元对立”",
+          "sub": "已修正 · 收敛为 CaP/Memory 管 80% 护栏 × S1 攻 20% 接触",
           "kind": "falsified",
-          "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5"
+          "route": "blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md"
         }
       ]
     }
   ],
   "edges": [
-    { "thesis": "T1", "target": "ev-freq-wall", "rel": "support" },
-    { "thesis": "T1", "target": "ev-groot2-vflash", "rel": "support" },
-    { "thesis": "T1", "target": "ev-force-taku", "rel": "support" },
-    { "thesis": "T1", "target": "ev-path-edge", "rel": "support" },
-    { "thesis": "T1", "target": "ev-pi07", "rel": "refute" },
-    { "thesis": "T1", "target": "err-cloud-alpha", "rel": "revised" },
+    { "thesis": "T1", "target": "ev-maxinsights", "rel": "support" },
+    { "thesis": "T1", "target": "ev-padilla-2027", "rel": "support" },
+    { "thesis": "T1", "target": "ev-noitom-channels", "rel": "support" },
+    { "thesis": "T1", "target": "ev-industry-loop", "rel": "support" },
+    { "thesis": "T1", "target": "ev-process-diff", "rel": "support" },
+    { "thesis": "T1", "target": "ev-sim-l1-l2", "rel": "refute" },
+    { "thesis": "T1", "target": "ev-infra-live", "rel": "refute" },
+    { "thesis": "T1", "target": "err-lightwheel-monopoly", "rel": "revised" },
+    { "thesis": "T1", "target": "err-llm-label", "rel": "revised" },
 
-    { "thesis": "T2", "target": "ev-liuchong", "rel": "support" },
-    { "thesis": "T2", "target": "ev-sonic-supermimic", "rel": "support" },
-    { "thesis": "T2", "target": "ev-rynn-ego4wam", "rel": "support" },
-    { "thesis": "T2", "target": "ev-flora-perceptron", "rel": "support" },
-    { "thesis": "T2", "target": "ev-daxiao", "rel": "support" },
-    { "thesis": "T2", "target": "ev-eka-machenta", "rel": "refute" },
+    { "thesis": "T2", "target": "ev-ego-pyramid", "rel": "support" },
+    { "thesis": "T2", "target": "ev-padilla-2027", "rel": "support" },
+    { "thesis": "T2", "target": "ev-maxinsights", "rel": "support" },
+    { "thesis": "T2", "target": "ev-noitom-channels", "rel": "support" },
+    { "thesis": "T2", "target": "ev-dyna-york", "rel": "support" },
+    { "thesis": "T2", "target": "ev-process-diff", "rel": "support" },
+    { "thesis": "T2", "target": "ev-sim-l3-wall", "rel": "refute" },
+    { "thesis": "T2", "target": "ev-daxiao-dex5s", "rel": "refute" },
     { "thesis": "T2", "target": "err-teleop-crossed", "rel": "revised" },
     { "thesis": "T2", "target": "err-llm-label", "rel": "revised" },
 
-    { "thesis": "T3", "target": "ev-maxinsights", "rel": "support" },
-    { "thesis": "T3", "target": "ev-noitom-oscar", "rel": "support" },
-    { "thesis": "T3", "target": "ev-generalist-infra", "rel": "support" },
-    { "thesis": "T3", "target": "ev-eidon-lightwheel", "rel": "support" },
-    { "thesis": "T3", "target": "ev-b300-ledger", "rel": "support" },
     { "thesis": "T3", "target": "ev-flora-perceptron", "rel": "support" },
-    { "thesis": "T3", "target": "ev-eka-machenta", "rel": "refute" },
+    { "thesis": "T3", "target": "ev-sim-l3-wall", "rel": "support" },
+    { "thesis": "T3", "target": "ev-b300-ledger", "rel": "support" },
+    { "thesis": "T3", "target": "ev-infra-live", "rel": "support" },
+    { "thesis": "T3", "target": "ev-daxiao-dex5s", "rel": "support" },
+    { "thesis": "T3", "target": "ev-maxinsights", "rel": "support" },
+    { "thesis": "T3", "target": "ev-sim-l1-l2", "rel": "refute" },
     { "thesis": "T3", "target": "err-llm-label", "rel": "revised" },
     { "thesis": "T3", "target": "err-lightwheel-monopoly", "rel": "revised" },
 
-    { "thesis": "T4", "target": "ev-dyna-york", "rel": "support" },
-    { "thesis": "T4", "target": "ev-path-edge", "rel": "support" },
-    { "thesis": "T4", "target": "ev-tutor-autostore", "rel": "support" },
-    { "thesis": "T4", "target": "ev-cap-memory", "rel": "support" },
+    { "thesis": "T4", "target": "ev-freq-wall", "rel": "support" },
+    { "thesis": "T4", "target": "ev-groot2-vflash", "rel": "support" },
     { "thesis": "T4", "target": "ev-force-taku", "rel": "support" },
-    { "thesis": "T4", "target": "ev-daxiao", "rel": "refute" },
-    { "thesis": "T4", "target": "ev-dex5s", "rel": "refute" },
+    { "thesis": "T4", "target": "ev-path-edge", "rel": "support" },
+    { "thesis": "T4", "target": "ev-dyna-york", "rel": "support" },
+    { "thesis": "T4", "target": "ev-cap-memory", "rel": "support" },
+    { "thesis": "T4", "target": "ev-industry-loop", "rel": "support" },
+    { "thesis": "T4", "target": "ev-process-diff", "rel": "support" },
+    { "thesis": "T4", "target": "ev-pi07", "rel": "refute" },
+    { "thesis": "T4", "target": "ev-daxiao-dex5s", "rel": "refute" },
+    { "thesis": "T4", "target": "ev-sim-l3-wall", "rel": "refute" },
+    { "thesis": "T4", "target": "err-cloud-alpha", "rel": "revised" },
     { "thesis": "T4", "target": "err-binary-code", "rel": "revised" }
   ],
   "docs": {
     "ev-freq-wall": {
-      "stage": "01 · 系统架构 · §1.1",
-      "title": "物理频率墙、Deepu Talla 四层切分与 0.1–1,000 Hz 全频谱实测",
-      "sourceLabel": "Notion §1.1 · NVIDIA Deepu Talla TITV 访谈 / Gemini Robotics / Figure Helix",
+      "stage": "01 · 系统架构 · §1.1 & Main Takes",
+      "title": "频率墙三层分工、Deepu Talla 四层切分与《网球内心游戏》anti-bitter-lesson",
+      "sourceLabel": "Notion Main Takes & §1.1 · NVIDIA Deepu Talla TITV / Figure Helix / TeleAI×伽马 NEXUS",
       "sourceUrl": "https://www.youtube.com/watch?v=rarKwkLN-Bg",
-      "caliber": "S0 PD 1,000 Hz（1 ms）/ 策略 50–100 Hz；S1 端侧 5–15 Hz + Action Chunking；S2 云端 0.1–2 Hz（本地并行 VFlash ~0.7 s）；对比 Deepu Talla 四层切分（S0 1,000 Hz → S1 30–100 Hz → 本地 S2 → 云端求助 S3）。",
-      "delta": "机载 Jetson AGX Thor 内存带宽 273 GB/s 较云端 H100（3,350 GB/s）/ B200（8,000 GB/s）低 12×–30×，读一遍 2B–3B FP8 权重约 10–15 ms，叠加多步去噪端到端正好落在 70–130 ms。",
+      "caliber": "S0 底层 PD 1,000 Hz（1 ms）、策略 50–100 Hz（10–20 ms）；S1 端侧 5–15 Hz（70–125 ms）+ Action Chunking；S2 云端 0.1–2 Hz（本地并行 VFlash 约 0.7 s）；Deepu Talla 另分 S0/S1（30–100 Hz）/本地 S2/云端求助 S3 四层。",
+      "delta": "《The Inner Game of Tennis》揭示「思考太多反而让动作变形」：具身大脑更可能走向直觉式、频率分层结构化架构，而不是用更大 LLM 硬输出关节角（anti-bitter-lesson）。",
       "route": "url:https://www.youtube.com/watch?v=rarKwkLN-Bg",
       "bullets": [
-        "全频谱实测对照：Google Gemini Robotics 云端骨干 + 本地解码约 250 ms（~4 Hz）配 50 Hz Chunking；Figure Helix 全机载放弃云端，S2 7–9 Hz → S1 200 Hz → S0 1,000 Hz。",
-        "架构推论：S2 智能够用但太慢，S0 已可冻结复用，真正决定上限的卡点在于 S1 速度与智能的 tradeoff。"
+        "S0 已过蒸馏门槛并正向上吸收轻量视觉适应台阶与地形（中国电信 TeleAI × 伽马智能 NEXUS，SONIC/SuperMimic BPTT 单卡 3h 降算力超 1,000×）；S2 智能够用但太慢，S1 才是速度与智能 tradeoff 的核心卡点。",
+        "全频谱实测对照：Google Gemini Robotics 云端骨干 + 本地解码 ~250 ms（~4 Hz）配 50 Hz Chunking；Figure Helix 全机载放弃云端（S2 7–9 Hz → S1 200 Hz → S0 1,000 Hz）；大晓 + GPT-6 Astra 首探单步 30 分 15 秒（固化本地技能后 18.6 s）。"
       ]
     },
     "ev-pi07": {
-      "stage": "01 · 系统架构 · §1.1 过渡对照",
-      "title": "Physical Intelligence Pi API Beta & π0.7（RTC + MEM）",
-      "sourceLabel": "Notion §1.1 · Pi API Beta / RTC (arXiv:2506.07339) / MEM (arXiv:2603.03596)",
+      "stage": "01 · 系统架构 · §1.1–1.2 过渡对照",
+      "title": "Physical Intelligence Pi API Beta & π0.7（Action Chunking / RTC + MEM）",
+      "sourceLabel": "Notion §1.1–1.2 · Pi API Beta / RTC (arXiv:2506.07339) / MEM (arXiv:2603.03596)",
       "sourceUrl": "https://www.pi.website/blog/pi-api-beta",
       "caliber": "公网托管 π0.7 每隔 240–300 ms（3–4 Hz）返回未来约 1 s（50 Hz 对应 50 步）Action Chunk；官方演示涵盖咖啡冲煮、15 分钟厨房、跨本体叠衣、>300 ms 划火柴及 ZEALS D1 / Almond Axol。",
-      "delta": "RTC 训练随机注入 0–12 步（0–240 ms）模拟延迟并在 >300 ms 实测保持高成功率，较同步阻塞快约 20%；MEM 将分钟级历史压为百 Token 级文本日志（Mental Journals）。",
+      "delta": "Action Chunking 将开环决策步数由 T 压至 T/k 降低误差累积并配合「预测 16 步仅执行前 4 步再重观测」；RTC 注入 0–240 ms 延迟并在 >300 ms 扛住高成功率（比同步阻塞快约 20%）；MEM 将分钟级历史压为百 Token 级 Mental Journals。",
       "route": "blog:Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Hori.md",
       "bullets": [
-        "构成端侧收敛的关键时间窗反证边界：2026–2027 商业过渡期，公网 API 托管确可在低刚度容错任务上替客户省去自建 GPU 集群与 MLOps。",
-        "局限边界：已公开演示均为低刚度容错任务，且官方未披露托管端 P99 延迟与计费标准，无法替代断网工厂或 1–10 ms 刚性盲操的端侧力控闭环。"
+        "构成端侧收敛的 2026–2027 商业过渡边界：公有云 API 托管可为低刚度容错任务（叠衣、餐饮、保洁、轻仓储）省去自建 GPU 集群与 MLOps。",
+        "明确边界：已公开演示均为低刚度容错任务，官方未披露托管端 P99 延迟与计费标准，无法替代断网工业或 1–10 ms 刚性盲操的端侧力控闭环。"
       ]
     },
     "ev-groot2-vflash": {
       "stage": "01 · 系统架构 · §1.1–1.2",
-      "title": "GR00T 2 Turbo、VFlash 与 Motubrain 2.0 端侧算力实时化",
-      "sourceLabel": "Notion §1.1 · NVIDIA VFlash / GR00T 2 Turbo / 生数 Motubrain 2.0 (arXiv:2604.27792)",
+      "title": "GR00T 2 Harness/MCP 四层解耦、VFlash 0.70 s 与 Motubrain 2.0 11 Hz",
+      "sourceLabel": "Notion §1.1–1.2 · NVIDIA GR00T 2 / VFlash / 生数 Motubrain 2.0 (arXiv:2604.27792)",
       "sourceUrl": "https://research.nvidia.com/labs/gear/gr00t-2/",
-      "caliber": "NVIDIA VFlash 跑在机载 Jetson Thor，GR00T 2 Turbo（2B）机载 Thor 124 ms / RTX 5090 38 ms 配合 Orin 50 Hz SONIC；生数 Motubrain 2.0 为端侧三流 MoT + UniDiffuser + V2A/FP8。",
-      "delta": "VFlash 将高层视觉规划从原版 VLM 3.55 s 提速 12× 至 0.70 s（1.42 Hz），使下游 WAM 3D 误差降 42.6%；Motubrain 2.0 借 V2A 将端侧推理推升至 11 Hz（~91 ms）。",
-      "route": "blog:GR00T 2 Official Technical Release_ Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt &.md",
+      "caliber": "GR00T 2 四层：S2（GPT-6 Astra/规则/人工按事件低频触发，45 s 超时才问）→ 中间编排层（Harness + 本地 MCP Server 暴露 wam_act/stop_wam/get_image/CaP 恢复）→ 机载 Thor S1（2B WAM 124 ms / RTX 5090 38 ms，吐 1.6 s 80 SONIC latent token 块）→ Orin NX S0（50 Hz SONIC → 1,000 Hz PD）。",
+      "delta": "Jetson AGX Thor（273 GB/s）带宽比 H100（3,350 GB/s）/ B200（8,000 GB/s）低 12×–30×，读一遍 2B–3B FP8 权重约 10–15 ms，叠加去噪端到端正好 70–130 ms；VFlash 将视觉规划从 3.55 s 提速 12× 至 0.70 s（降 42.6% 3D 误差）；Motubrain 2.0 借 V2A 推至 11 Hz（~91 ms）。",
+      "route": "blog:GR00T 2_ World-Action Model for Physical AI and Agentic Robotics.md",
       "bullets": [
-        "对照大型世界模型：DreamZero 14B 跑在地面多卡服务器约 7 Hz（~143 ms），而 2B 量级压缩 WAM（GR00T 2 Turbo）已能以 124 ms 在机载 Thor 上实跑。",
-        "实证路径 β（端侧闭环独立）：端侧 S1/S2 正在压缩到单机可承载延迟窗口内。"
+        "Jim Fan 指出「让 20 亿参数模型自己写汉诺塔递归代码毫无必要」：小模型负责快速响应与肌肉记忆，S2 负责理解与异常接管（出错时调用 stop_wam 切确定性 CaP 拆解复位，再交还 wam_act）。",
+        "对照大型地面 WAM：DreamZero (14B) 跑在地面多卡约 7 Hz（~143 ms），2B 量级压缩 WAM 已在机载 Thor 上实跑 124 ms 闭环。"
       ]
     },
     "ev-force-taku": {
@@ -340,264 +343,254 @@
       "title": "毫秒级视触力闭环（ForceVLA2 / SynDexy C1）vs Dyna Taku 软体过阻尼",
       "sourceLabel": "Notion §1.1–1.2 · ForceVLA2 (arXiv:2603.15169) / 瞬恒 SynDexy C1 / Dyna-2.1 Taku",
       "sourceUrl": "https://arxiv.org/abs/2603.15169",
-      "caliber": "ForceVLA2 与瞬恒 SynDexy C1 在本体端侧通过腕部 6 轴 F/T + 指尖视触觉实现 500–1,000 Hz（1–2 ms）闭环；Dyna Taku 采用低减速比可反驱行星电机 + 100 Hz S0 过阻尼策略。",
-      "delta": "在软排线插接、轴孔紧配合等高刚度作业中，接触误差在 1–10 ms 内即引发力矩过载且手指遮挡视觉，使公网低频控制彻底失效。",
+      "caliber": "ForceVLA2 与瞬恒 SynDexy C1 在本体端侧通过腕部 6 轴 F/T + 指尖视触觉实现 500–1,000 Hz（1–2 ms）闭环；Dyna Taku 采用低减速比可反驱行星电机 + 100 Hz S0 过阻尼软阻抗策略。",
+      "delta": "在软排线插接与轴孔紧配合等高刚度作业中，指尖接触误差 1–10 ms 即引发力矩过载且手指遮挡视觉，使公网低频大脑失效。",
       "route": "blog:把工业精密工序交给机器人：瞬恒智能SynDexy C1 完成首次小批量交付.md",
       "bullets": [
-        "硬物理约束（C1 & C4 交叉）：云端低频大脑哪怕做到 3–4 Hz RTC，也只有两条出路——要么把本体做“软”（如 Dyna Taku 过阻尼 + 柔顺物体），要么在端侧配 500–1,000 Hz 局部阻抗/力控环。"
+        "云端控制对本体的刚性约束：要么像 Dyna Taku 从机械/伺服把身体做“软”并局限在慢速柔顺物体，要么在端侧配 500–1,000 Hz 局部阻抗/力控环。"
       ]
     },
     "ev-path-edge": {
-      "stage": "01 & 04 · §1.2 / §4.2",
-      "title": "Path Robotics 固定焊房 Obsidian 边缘机柜与终局收敛形态",
-      "sourceLabel": "Notion §1.2 & §4.2 · Path Robotics ($2.45B) / 2026–2027 端云分化",
-      "caliber": "Path Robotics E 轮 $300M、估值 $2.45B，瞄准 HII 造船 $600M 潜力；外采 Yaskawa Motoman 成熟六轴臂，拒绝纯软件直管客户旧臂，Obsidian RL 代理部署在焊房旁落地边缘控制柜。",
-      "delta": "专属重工场景直接绕开移动 SWaP 功耗墙：插市电固定工位 + 落地 Edge 控制柜 + 抗弧光传感栈 + 垂直 Weld World Model 按结果交付。",
+      "stage": "01 · 系统架构 · §1.2 商业分叉",
+      "title": "Path Robotics 固定焊房 Obsidian 机柜 & 云端 vs 端侧两种买单逻辑",
+      "sourceLabel": "Notion §1.2 · Path Robotics ($2.45B) / 端云商业分化",
+      "sourceUrl": "https://www.path-robotics.com/",
+      "caliber": "Path Robotics E 轮 $300M、估值 $2.45B，外采 Yaskawa Motoman 工业六轴臂，Obsidian RL 代理部署在焊房旁落地边缘控制柜。",
+      "delta": "形成两种截然不同的商业买单逻辑与数据归属场景：Pi 跑 300 ms 公有云 RTC 切长尾低刚度市场；Path（焊接）与瞬恒（3C 装配）切低容错、断网/涉密产线，走向端侧/场端闭环。",
       "route": "blog:估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍.md",
       "bullets": [
-        "2026–2027 过渡期格局：专用工业走固定 Edge（Path），通用分化为公有云 API（Pi/Gemini）与全栈软硬一体自部署车队（Dyna Taku 本地闭环）。",
-        "终局判断：实时控制全沉至端侧（机载 ~150 W + 场端局域网算力盒，靠 Wi-Fi 6/6E/7 3–15 ms 或专网 2–6 ms），云端只留离线训练与超低频长尾调度。"
+        "本质是「部署/算力成本」与「频率容忍度 × 数据出厂红线」的商业 tradeoff。"
       ]
     },
-    "ev-liuchong": {
-      "stage": "02 · 数据与仿真 · §2.1 & §2.2",
-      "title": "桥介数物刘冲访谈（2026-11-18）：S0/S1 分轨纠偏与硬件 SysID 墙",
-      "sourceLabel": "Notion §2.1–2.2 · 2026-11-18 桥介数物刘冲一线访谈",
-      "sourceUrl": "https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "caliber": "对 Notion 早期批注“行业已全面跨过遥操数据门槛”进行分层拆解：S0 全身运控 vs S1 双臂/手部精细操作。",
-      "delta": "S0 全身运控已跨过预训练蒸馏门槛，但 S1 全身小脑几乎不管手（SuperMimic 无指、SONIC 仅三指），S1 手部配方收敛至「80% 人类 Ego + 20% 真机」。",
-      "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "bullets": [
-        "80% 人类 Ego 负责低成本注入视觉与场景 OOD 多样性；20% 真机数据不可替代地承担手部物理接触力与失败恢复动力学对齐。",
-        "一线证伪纯仿真替代：哪怕同一条产线出来的同批次电机与谐波减速器，经不同磨损周期后阻尼、背隙与零偏均异，SysID 极难在仿真中全量还原。"
-      ]
-    },
-    "ev-sonic-supermimic": {
-      "stage": "02 · 数据与仿真 · §1.1 & §2.1",
-      "title": "SONIC / SuperMimic / NEXUS：已跨过蒸馏门槛的 S0 运控底座",
-      "sourceLabel": "Notion §1.1 & §2.1 · 罗正宜 SONIC (arXiv:2511.07820) / BAIR SuperMimic (arXiv:2610.28480)",
-      "sourceUrl": "https://arxiv.org/abs/2511.07820",
-      "caliber": "SONIC 以 700 h 动捕、超 100M 帧与 FSQ 潜空间验证冻结底层全身控制，并接 VIRAL / Doorman / PLD 视觉强化微调；SuperMimic 用可微世界模型 BPTT 仅需单卡 3 h。",
-      "delta": "SuperMimic 将运控训练算力压低超 1,000×；中国电信 TeleAI × 伽马智能 NEXUS 将轻量视觉地形感知下沉融入 S0 步态调节。",
-      "route": "blog:专访罗正宜：关于SONIC全身控制框架的访谈.md",
-      "bullets": [
-        "证实全身运控一旦跨越约 100M 帧与千万级参数门槛即可冻结复用，真正拉卡商业落地速度的瓶颈转向 Pixel-to-Action 的上层长程接触稳定性。"
-      ]
-    },
-    "ev-rynn-ego4wam": {
-      "stage": "02 · 数据与仿真 · §2.1",
-      "title": "百万小时缩放律、RynnBrain 1.1、Ego4WAM 与五层数据金字塔",
-      "sourceLabel": "Notion §2.1 · Generalist / Dyna-2.1 / RynnBrain 1.1 / Ego4WAM (arXiv:2609.40341)",
+    "ev-ego-pyramid": {
+      "stage": "02 · 数据瓶颈 · §2.1",
+      "title": "百万→千万小时底座、RynnBrain 1.1、Ego4WAM 与 S0/S1 数据分轨",
+      "sourceLabel": "Notion §2.1 · Generalist / Dyna-2.1 / RynnBrain 1.1 / Ego4WAM / 罗正宜 SONIC",
       "sourceUrl": "https://arxiv.org/html/2607.17977v1",
-      "caliber": "Generalist Gen-0 (270k h) → Gen-1 (500k h) → ~1M h；Dyna-2.1 ≥1M h 纯人类 Ego 测出人→机零样本幂律缩放；EgoScale ~20k h → Isaac 0.5 210× 等高线（5.9k h → 28 h）。",
-      "delta": "Ego4WAM 验证 1.5 万 h + 1.2 万 h 将叠衣真机需求降 15× 至 20 条，但盲目扩至 6,000 类（12,000 h）泛化 7.0% 反输集中 500 类 4,000 h（7.8%）；12 万 h 野外视频打不过 4 h 同视角对齐演示。",
+      "caliber": "Generalist Gen-0 (270k h) → Gen-1 (500k h) → ~1M h；Dyna-2.1 ≥1M h 纯人类 Ego 测出人→机零样本幂律缩放；Isaac 0.5 210× 等高线把 teleop 从 5.9k h 压至 28 h（但在仅 1 h teleop 时 10× 视频几乎不降损失）。",
+      "delta": "RynnBrain 1.1 证实缺物理监督时更大 VLM 只会更自信犯错；Ego4WAM 验证 1.5 万 h + 1.2 万 h 将叠衣真机降至 20 条（15×），但 6,000 类（12,000 h）泛化 7.0% 反输 500 类 4,000 h（7.8%），12 万 h 野外视频打不过 4 h 同视角对齐。",
       "route": "blog:Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度.md",
       "bullets": [
-        "阿里 RynnBrain 1.1：缺失空间、坐标、时序、接触监督时，更大的 VLM 只会更自信地按语义捷径输出空间错误答案。",
-        "五层金字塔（①真机 / ②UMI / ③Ego-Exo / ④仿真 / ⑤通用）：π0→π0.5→π0.7 逐层叠加，LingbotVA 2.0 覆盖全部五层，但纯真机/少量配方仍强，“越多越好”并非绝对真理。"
+        "五层金字塔（①真机 / ②UMI / ③Ego-Exo / ④仿真 / ⑤通用）：π0→π0.5→π0.7 逐层加层，LingbotVA 2.0 覆盖全五层，但纯机器人数据的 LingbotVLA / DreamZero 仍强，“越多越好”非绝对。",
+        "S0/S1 分轨：S0（SONIC/SuperMimic/NEXUS）已跨过蒸馏底座门槛；S1 手部（SuperMimic 无指、SONIC 仅三指）收敛至 80% 人类 Ego + 20% 真机，瓶颈从 Pre-train 总时长切向 Mid/Post-train 有效信息密度与 Error Coverage。"
       ]
     },
-    "ev-flora-perceptron": {
-      "stage": "02 · 数据与仿真 · §2.2",
-      "title": "NVIDIA GR00T 2 FLORA & Perceptron $29/h：百倍降本的打标杠杆",
-      "sourceLabel": "Notion §2.2 · NVIDIA GR00T 2 + FLORA / Perceptron Egocentric 1.0",
-      "sourceUrl": "https://research.nvidia.com/labs/gear/gr00t-2/",
-      "caliber": "NVIDIA 本地开放引擎 FLORA（TempSeg + Captioner + Rewarder-27B）用 500 GPU 日标 20 万 h 视频；Perceptron 为自助商业 API，HOT3D 3D 手部重建精度 5.21 mm。",
-      "delta": "FLORA 将 402,730 h 人类视频清洗成本压至云端商用 API（如 Astra）的 1/125（0.8%）；Perceptron 定价 $29/h，不足 Astra 约 $76/h 的一半。",
-      "route": "blog:每小时29美元，egocentric video转为机器人训练数据.md",
+    "ev-padilla-2027": {
+      "stage": "02 · 数采实盘 · §2.2",
+      "title": "Sam Padilla 47 家实盘、单/双目/触觉定价分层 & Eidon AI 停摆三死结",
+      "sourceLabel": "Notion Main Takes & §2.2 · @theSamPadilla 2026-11-09 (180 场访谈 / 47 家规格)",
+      "sourceUrl": "https://x.com/theSamPadilla/status/2119497107446878510",
+      "caliber": "Eidon AI 联创 Sam Padilla 关停后历时 46 天访谈 180 场并审查 47 家数采供应商，开源 1,270+ h 后总结纯外包数采三重死结。",
+      "delta": "单目第一视角视频已商品化（$5/h 过剩）；双目（stereo）成为新基线但现货几近售罄（47 家仅约 1/4 提供、仅 2 家有共计约 1,750 h 现货）；触觉报价 $100–$120/h 却仍未解决硬件耐久与跨传感器迁移。",
+      "route": "blog:The State of Robotics Data In 2027.md",
       "bullets": [
-        "对数采行业的真实影响：LLM 自动标注砍掉“切分 + 语义打标”人工成本后，预算反而集中流向决定生死的上游硬件标定良率、硬同步与稀缺物理环境，加速低良率小作坊出清。"
-      ]
-    },
-    "ev-eka-machenta": {
-      "stage": "02 · 数据与仿真 · §2.2 仿真替代前沿",
-      "title": "Eka 仿真 RL、Ai2 MolmoBot 与 Machenta VDA（及三道仿真软肋）",
-      "sourceLabel": "Notion §2.2 · Pulkit Agrawal (Eka) / Ai2 MolmoBot / Machenta VDA",
-      "sourceUrl": "https://x.com/pulkitology/status/2112564529905221861",
-      "caliber": "Eka Robotics 主张物理可控仿真 RL 主动经历失败与恢复（反纯 happy-path 遥操）；Ai2 MolmoBot 用全仿真动作 + Molmo2 真实多模态底座；Machenta VDA 全仿真预训练 + 单次真实人类示教上下文推理。",
-      "delta": "持续挤压纯视觉示范的增量空间，对“S1 必须大量真机/遥操”与“数采壁垒”构成最直接的远期技术反证压力。",
-      "route": "url:https://x.com/pulkitology/status/2112564529905221861",
-      "bullets": [
-        "仿真 RL 至今跨不过的三道物理软肋：① 同批次电机与减速器磨损 SysID 难对齐；② 软体布料/紧配合 Sim2Real 鸿沟（大晓 Mundo 退回真机）；③ 连标杆光轮纯仿真业务亦仅占 ~20%。"
+        "纯外包小作坊三重结构性死结：① 全球年框买家仅约 20 家；② 穿戴多目/7 点 IMU 与 URDF 规格碎片化吞噬毛利，无法一份数据卖百家；③ 客户万台车队上量回流触发内置消亡倒计时（Built-in Expiration Date）。"
       ]
     },
     "ev-maxinsights": {
-      "stage": "03 · 数采护城河 · §3.1–3.2",
-      "title": "Maxinsights（海宇数维）：99%⁴ 串联良率定律、MaxGlove 与 TSMC 绑定终局",
-      "sourceLabel": "Notion §3.1–3.2 · @theSamPadilla 5 维定价 / Maxinsights Beyond 1M Hours",
+      "stage": "02 · 数采终局 · §2.2",
+      "title": "Maxinsights 99%⁴ 良率定律、五维定价 S_t & TSMC vs Scale AI 终局分化",
+      "sourceLabel": "Notion Main Takes & §2.2 · Maxinsights Beyond 1M Hours / Scale AI × Meta Muse",
       "sourceUrl": "https://www.maxinsights.ai/beyond-1m-hours.html",
-      "caliber": "五维一阶定价（Modality / Geos / Environment / Exclusivity / Annotations，同构 S_t=(H_t,B_t,O_t,C_t,E_t)）；Maxinsights 披露 2026 预计 ARR Run Rate $250M、Peak XV $30M 种子轮，前 3 大客户占 30%。",
-      "delta": "四道质检单步良率 95%→99% 使总可用良率由 81% 跳至 96%（MaxLoop 降质检成本 80%）；MaxSLAM ATE 4.24 mm / 99.90% 完整率（vs ORB-SLAM3 丢帧 >25%）；1.5 周交付 30 万 h。",
+      "caliber": "一阶五维定价（Modality / Geos / Environment / Exclusivity / Annotations，同构 S_t=(H_t,B_t,O_t,C_t,E_t)）；四道串联质检门 95%→99% 使总可用良率由 81% 跳至 96%（Effective experience ≈ hours × info/h）；MaxSLAM ATE 4.24 mm / 99.90%（vs ORB-SLAM3 >25% 丢帧）。",
+      "delta": "买方高度集中（~20 家）下终局裂为两条路径：Scale AI 模式凭跨客户分布/短板情报窗口期高价卖给 Tier2 巨头（如 Meta 收购 Scale AI 后速推 Muse，但交易瞬间中立性归零）；TSMC 模式迁向重传感硬件产线（MaxGlove $4,500–$8,000/副）+ 持续标定评测换永续复购。",
       "route": "entity:companies/Maxinsights.md",
       "bullets": [
-        "路径 1（TSMC×NVIDIA 模式）：深度绑定 Dyna 与 Genesis（GENE-26.5 20 万 h），靠 MaxGlove 柔性触觉手套（$4,500–$8,000/副）与 8 国 4,000–5,000+ 自管人效防去中间商化；长远仍须防客户万台车队回流。",
-        "路径 2（Scale AI 短板情报模式）：中立服务多家基模厂掌握 State Taxonomy Coverage 全局盲区，但面临“被单一巨头高价并购即遭竞品断供”的并购悖论。"
+        "定价权沿 Cost per Recorded Hour → Cost per Usable Training Hour → Cost per Unit of New Physical Information 演进。",
+        "核心瓶颈已从“录了多少小时”迁移至「管线控制（硬件品控 & 信息结构）× 模型 Evals（benchmark rubrics）」。"
       ]
     },
-    "ev-noitom-oscar": {
-      "stage": "03 · 数采护城河 · §3.1",
-      "title": "诺亦腾 Noitom「数据编译器」与 Ego-OSCAR 多目热漂物理债",
-      "sourceLabel": "Notion §3.1 · Noitom Robotics Learnability Scarcity / Ego-OSCAR (arXiv:2608.08285)",
+    "ev-noitom-channels": {
+      "stage": "02 · 管线与渠道 · §2.2",
+      "title": "Noitom 数据编译器、Ego-OSCAR 热漂 8 债 & Polyshares / Amelia 现场渠道",
+      "sourceLabel": "Notion §2.2 · Noitom Robotics / Ego-OSCAR (arXiv:2608.08285) / Polyshares / Amelia",
       "sourceUrl": "https://arxiv.org/html/2608.08285v1",
-      "caliber": "覆盖采集前 8 项隐性技术债核查：外参热漂、整机惯量、硬件硬触发同步、6D 接触力矩、控制带宽、执行器限制、人机重定向与失败标注。",
-      "delta": "raw data 泛滥后真正的稀缺是「可学习性稀缺（Learnability Scarcity）」；头戴多目设备发热膨胀会导致双目外参微米/毫米级偏移，后期软件编译无法救回前端未硬同步的错配帧。",
-      "route": "url:https://arxiv.org/html/2608.08285v1",
-      "bullets": [
-        "Noitom 工程哲学：优先牺牲实验室绝对精度，死磕量程、分辨率、鲁棒性与连续写入稳定性（watchdog + 逐 session 标定 + 热设计），先“编译压缩”再进训练，才能守住算力 ROI。"
-      ]
-    },
-    "ev-generalist-infra": {
-      "stage": "03 & SQ · §3.1 / SQ.1",
-      "title": "Generalist 100 PB Infra 与 Polyshares / Amelia 长尾商业现场渠道",
-      "sourceLabel": "Notion §3.1 & SQ.1 · Kathleen Brandes @ Modal 2026 / Polyshares / Amelia Robotics",
-      "sourceUrl": "https://polyshares.com/",
-      "caliber": "Generalist 实跑近 1M h（100 PB 原片 → 10 PB AV1），Polyshares 买断单价 $100K–$2M+（30–60 天结算），Amelia 切入一线水电/木匠/汽修工人作业现场。",
-      "delta": "Generalist 用注塑 1-DoF 无源 UMI + 20 GB SD 卡快递 + 300 槽 Mega Uploader + 魔改 Airflow 4 突破 10,000 任务锁，AV1 单帧字节偏移直读配俄亥俄→悉尼专线绕开天价跨区出口税。",
+      "caliber": "Noitom 放弃实验室绝对精度而死磕量程/分辨率/鲁棒性/连续写入，提出 Learnability Scarcity；Ego-OSCAR 揭示头戴多目发热膨胀导致双目外参偏移与 8 项采集前控技术债。",
+      "delta": "Generalist 用极简注塑 1-DoF 无源 UMI 刷视觉大盘，而向多指装配延伸时仍可能外采 MaxGlove 触觉（除非 1-DoF + 腕力 + 部署回流即吃掉 80% 仓储工单）；Polyshares（$100K–$2M+ 买断企业非公开 CAD/.dwg/Slack）与 Amelia Robotics（一线水电/木匠/汽修工人作业合规分账）构成非技术劳务渠道壁垒。",
       "route": "blog:Generalist：百万小时数据的infra.md",
       "bullets": [
-        "二次推演：Generalist 用极简 UMI 采够视觉底座后，若向多指精密装配延伸仍可能外采 MaxGlove 触觉数据；若“1-DoF + 6 轴腕力 + 部署回流”即吃掉 80% 仓储工单则不必外采。",
-        "Polyshares（B2B 买断非公开 CAD/.dwg/Slack）与 Amelia（一线合规分账）证明非技术劳务/商业渠道壁垒极难被纯算法实验室自建复制。"
+        "后期软件编译无法救回前端未硬件硬触发同步、热漂移失准与缺 6D 接触力矩的错配帧（Garbage In, Garbage Out）。"
       ]
     },
-    "ev-eidon-lightwheel": {
-      "stage": "03 · 数采护城河 · §3.1–3.2",
-      "title": "Eidon AI 停摆 1,270h 三重死结 & 光轮智能 ~20% 仿真业务解剖",
-      "sourceLabel": "Notion §3.1–3.2 · Eidon AI Post-Mortem (@theSamPadilla) / 2026-11 光轮专家纪要",
-      "sourceUrl": "https://lightwheel.ai/robofinals",
-      "caliber": "Eidon 开源 1,270+ h 后停摆复盘；光轮智能 2026 年 5 月估值超 $2B，联手 NVIDIA 推出 RoboFinals 评测平台。",
-      "delta": "纯外包小作坊三重死结：① 全球大买家仅 ~20 家；② 硬件与 URDF 规格碎片化；③ 客户万台车队上量回流的内置消亡倒计时（Built-in Expiration）；光轮实盘仿真仅 ~20%、~80% 仍为 Ego 视频（海外 >50%）。",
-      "route": "blog:Robotics Data is a Broken Business & Robot Training Data Guide_ Eidon AI Post-Mortem and 1,270+ Hours Open Ego.md",
+    "ev-flora-perceptron": {
+      "stage": "02 · 自动标注 · §2.3",
+      "title": "NVIDIA GR00T 2 FLORA（降本 125×）& Perceptron（$29/h）放大头部壁垒",
+      "sourceLabel": "Notion Main Takes & §2.3 · NVIDIA GR00T 2 FLORA / Perceptron Egocentric 1.0",
+      "sourceUrl": "https://research.nvidia.com/labs/gear/gr00t-2/",
+      "caliber": "本地开放引擎 FLORA（TempSeg + Captioner + Rewarder-27B）500 GPU 日标 20 万 h 视频，将 402,730 h 清洗成本压至云 API 的 1/125（0.8%）；Perceptron 自助 API 定价 $29/h（HOT3D 重建 5.21 mm）。",
+      "delta": "LLM 下游打标降本 100× 并未消灭数采，反而迫使大客户将预算集中到源头硬件品控、管线良率与稀缺模态，加速低良率作坊出清。",
+      "route": "blog:每小时29美元，egocentric video转为机器人训练数据.md",
       "bullets": [
-        "为什么光轮拿不到上游渠道垄断权：① 仿真占比仅 ~20% 且曾验证纯合成难直接训基模；② 硬件 SysID 磨损差异使单家仿真无法做唯一裁判；③ 业界靠开源模型 + RoboDojo/智源轮换真机斗兽场防刷榜；④ 买 >10 万 h 大客直购 Raw Video 自建标注。"
+        "标注工具只解决下游切分与语义打标，无法修复源头外参热漂与时间异步。"
       ]
     },
-    "ev-b300-ledger": {
-      "stage": "Side Quest · 千万小时基建账本 · SQ.1–SQ.2",
-      "title": "Dyna-2 披露 & 10M h × B300/GB300 六大瓶颈倒挂（Motubrain / MiMo 纠偏）",
-      "sourceLabel": "Notion SQ.1–SQ.2 · Dyna-2 官方基建 / NVIDIA GB300 NVL72 / Motubrain 2.0 & MiMo-V2.6",
-      "sourceUrl": "https://www.dyna.co/dyna-2",
-      "caliber": "10M h = 3.6×10^10 s ≈ 4.3 亿 episodes（单视角 Ego ~25 PB / UMI ~100 PB AV1）；B300 FP8 按 40% MFU 折算 1.80 PFLOPS、288 GB HBM3e；GB300 NVL72 整柜 72 GPU + 17 TB CPU RAM（4-GPU 托盘 ~944 GB）。",
-      "delta": "六大瓶颈倒挂：#1 数据采买 $50M–$200M（Dyna 440k h/wk 也要 5.2 月）> #2 Manifest 索引 2.18 TB 击穿托盘 ~944 GB 内存 > #3 随机解码 5–10× 放大与 $5M–$9M 跨洲税 > #4 $4.5M–$25.2M/yr 热存储 > #5 B300 GPU 算力仅排第 5（S2–S3 单 Epoch $2.3M–$6.5M）> #6 FLORA 标注 $1.5M–$3M。",
-      "route": "url:https://www.dyna.co/dyna-2",
+    "ev-sim-l1-l2": {
+      "stage": "02 · 仿真 L1 & L2 · §2.3",
+      "title": "L1/L2 仿真内卷：Tesla FSD v15 挤压 World Labs & Isaac Lab 3.0 / Genesis",
+      "sourceLabel": "Notion Main Takes & §2.3 · Tesla FSD v15 / World Labs / Isaac Lab 3.0 / Newton / Genesis",
+      "sourceUrl": "https://research.nvidia.com/labs/gear/newton/",
+      "caliber": "L1：Tesla FSD v15 Reality View（2026-11-21，半颗 AI4 1B 参数实时 36 fps / 离线 GGS 220 ms）vs World Labs Frameboy（云端 15 FPS）；L2：Isaac Lab 3.0（2026-10-20）Kit-less 三轴解耦 + Newton v1.8（MuJoCo-Warp + Skild SolverSteel 混批 13.0×、显存 -62%）。",
+      "delta": "L1 挤压已兑现：World Labs 官宣 2027-01-08 停服 Marble、2026-07-21 购 SceniX、2026-09-28 以 ~$8.2B 卖身 AMD；L2 把并行 RL 锁在 CUDA（反将瓶颈拉回云算力），而 Genesis AI（$500M A 轮 / $3.5B，Quadrants + Nyx >400× 评测加速 r=0.8996）与 SimFoundry（r=0.92）试图对冲纯 CUDA 绑定。",
+      "route": "href:物理仿真器横评/refs/index.html",
       "bullets": [
-        "四档 30 天跑完 10M h：S1 7B 97 卡（$0.3M–$0.4M）；S2 14B 702 卡（$2.3M–$3.0M）；S3 30B 1,505 卡（$4.9M–$6.5M）；S4 稠密 30B 4,861 卡（$15.8M–$21.0M）；叠 3–5× 消融常备 2,000–5,000 卡（$10M–$30M）。",
-        "直播双参照防混淆：生数 Motubrain 2.0（8B Motus 量纲反推 1M h 约 ~120 B300 / $16–$26 万）远低于小米 MiMo-V2.6 直播 6 天 $350 万（后者系 1.02T 通用文本 LLM RL，非具身模型 Xiaomi-Robotics-1）。"
+        "传感器锚定（FSD 8 路摄像头实采重渲染）vs 开放 3D 生成（Atlas 1469 Elo），以及「不碰即赢」车端避碰 vs 桌面抓握富接触构成两道必须划清的物理边界。"
+      ]
+    },
+    "ev-sim-l3-wall": {
+      "stage": "02 · 仿真 L3 硬墙 · §2.3",
+      "title": "L3 柔体/触觉硬墙：WorldOracle / Taccel / TensorWorld / micro1 & 光轮 ~20%",
+      "sourceLabel": "Notion §2.3 · WorldOracle (arXiv:2610.18826) / Taccel / TensorWorld / micro1 / 光轮",
+      "sourceUrl": "https://www.micro1.ai/benchmark/dual-arm-sim",
+      "caliber": "WorldOracle 测 Cosmos 3 臂对齐 89.4 但物体物理因果仅 45.4（IRASim 29.1，解释 Musk AI4 留车端 / AI5 留 Optimus）；Taccel（H100 跑 4,096 环境仅 915 FPS）比 ManiSkill3 刚体慢 30×+；micro1 手术室 10 模型 800 次仅成 11 次却有 213 次误报「已完成」。",
+      "delta": "TensorWorld（Transolver-3/GeoPT）停留在汽车连续介质 PDE 尚无公司级真机评测；光轮智能（>$2B 估值 / RoboFinals）纯仿真仅占 ~20%，约 80% 营收仍靠实采 Ego，且大客直购 Raw 自建评测，证伪「以评测垄断数采渠道」。",
+      "route": "blog:micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报.md",
+      "bullets": [
+        "在 IPC/VBD 触觉提速一个量级且非结构化布料/线束零样本迁移 ≥90% 之前，行业分工仍停留在「高良率实采供物理种子 × 仿真充当 400× 评测筛子与 Error Coverage 放大器」。"
       ]
     },
     "ev-dyna-york": {
-      "stage": "04 · 部署与落地 · §4.1",
-      "title": "Dyna-2.1 79 步复利悬崖、50% 时间视界与 York Error Coverage 访谈",
-      "sourceLabel": "Notion §4.1 · DYNA-1 / Dyna-2.1 端到端拆解 / CEO York 访谈",
-      "caliber": "DYNA-1 固定工位 24h 叠 850+ 餐巾 99.4%（约人工 60% 速）；Dyna-2.1 1 小时 79 步一镜到底洗烘折叠（3 天驻场达产），大样本 50% 视界与 MTBF 仍未公开。",
-      "delta": "79 步无恢复串联良率：单步 95% 仅 1.74% 通关（0.95^79），单步 99% 也仅 45.2%——迫使工业验收切向 METR 50% 任务完成时间视界（Whole Employee 连续值守 30–60+ min）。",
-      "route": "blog:Dyna-2.1_ A Physical Agent for End-to-End Workflows.md",
+      "stage": "03 · 部署与落地 · §3.1",
+      "title": "Dyna-2.1 79 步悬崖、50% 时间视界与 York OOD Error Coverage 飞轮",
+      "sourceLabel": "Notion §3.1 · DYNA-1 / Dyna-2.1 / CEO York 访谈",
+      "sourceUrl": "https://www.dyna.co/",
+      "caliber": "DYNA-1 固定工位 24h 叠 850+ 餐巾 99.4%（人工 60% 速）；Dyna-2.1 1 小时 79 步一镜到底（3 天驻场达产），大样本 50% 视界与 MTBF 仍未公开。",
+      "delta": "79 步串联单步 95% 仅 1.74% 通关（单步 99% 也仅 45.2%），迫使工业验收切换至 METR 50% 任务完成时间视界（Whole Employee）；York 指出模型 zero-shot 已达 80%–90%，happy path 回流价值递减，post-train 最稀缺的是 OOD Error Coverage。",
+      "route": "blog:对谈｜Dyna 联合创始人 York：为什么一定要面向部署做预训练.md",
       "bullets": [
-        "Dyna CEO York 核心判断：当前模型 zero-shot 已可达 80%–90%，happy path 定期回流对 pre-train 边际价值递减；post-train 最值钱的是挖出 OOD 的 Error Coverage，只有 OOD 回流才真正拓宽基模能力圈。"
+        "in-distribution 加再多仍是 in-distribution，只有通过部署找出 OOD 错误并加回训练集，基模能力圈才真正拓宽。"
       ]
     },
-    "ev-daxiao": {
-      "stage": "04 · 部署与落地 · §1.1 / §2.2 / §4.1–4.2",
-      "title": "大晓机器人 × Mundo 酒店洗衣：57 小时 / 80 版脚本后烘干机残留仍 32%",
-      "sourceLabel": "Notion §1.1, §2.2, §4.1, §4.2 · 大晓 + GPT-6 Astra 洗衣真机复核",
-      "caliber": "已绕开叠衣与湿重床单简化为提硬塑料筐代投代取；首次探索单步耗 30 分 15 秒（固化本地技能库后 18.6 秒）；“掏干牛仔裤”单环试错 57 小时、165 轮、迭代 80 版技能。",
-      "delta": "烘干机平均残留率仍卡在 32%（单次最好 19%，约每洗 3 条丢 1 条），距商用无人值守 SLA（<0.1%）相差逾两个数量级。",
+    "ev-daxiao-dex5s": {
+      "stage": "03 · 部署与硬件红线 · §3.1",
+      "title": "大晓洗衣 57h/80 版脚本 32% 残留 & Unitree Dex5-S 30 万次抓握红线",
+      "sourceLabel": "Notion §2.3 & §3.1 · 大晓 × GPT-6 Astra / 宇树科技 Unitree Dex5-S",
+      "sourceUrl": "https://www.unitree.com/",
+      "caliber": "大晓绕开叠衣改提硬塑料筐，“掏干牛仔裤”退回真机试错 57 h / 165 轮 / 80 版技能，烘干机残留仍 32%（最好 19%，距 <0.1% SLA 差逾两个数量级）；Dex5-S ¥39,900（$6,500），22 主动自由度、620 g、持续负载 1 kg。",
+      "delta": "Dex5-S 掌内直驱撞上 322.6 W/kg 被动散热上限（满载 5–8 分钟降额）与微模数齿轮约 30 万次疲劳红线（日均 9,600 次月抛，双手年折旧 ¥56 万–¥96 万）；短期商业化先跑通降维成熟本体（Path 六轴臂 / Tutor 轮式 / Dyna 软臂）+ 垂类 S1。",
       "route": "blog:机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了.md",
       "bullets": [
-        "跨章核心反证：同时坐实“Mundo 刚体脚本无法仿真布料缠绕被迫退回真机试错（§2.2）”，以及“离散启发式代码写不穿高维连续柔体摩擦层（§4.2）”。"
-      ]
-    },
-    "ev-dex5s": {
-      "stage": "04 · 部署与落地 · §4.1",
-      "title": "Unitree Dex5-S 硬件寿终红线：322.6 W/kg 散热墙与 30 万次抓握月抛",
-      "sourceLabel": "Notion §4.1 · 宇树科技 Unitree Dex5-S 参数复核",
-      "caliber": "22 主动自由度、620 g 自重、公开价压穿至 ¥39,900（$6,500）；持续额定负载 1 kg。",
-      "delta": "掌内直驱方案满载 5–8 分钟易触及 322.6 W/kg 被动散热降额，且微模数齿轮疲劳寿命约 30 万次——按仓储日均 9,600 次抓握约 1 个月报废，双手年折旧达 ¥56 万–¥96 万（远超普工年薪）。",
-      "route": "blog:Unitree Dex5-S 1_1 Human-Scale Five-Finger Dexterous Hand Release_ 22 Active DoF, 620g Weight & RMB 39,900 ($6.md",
-      "bullets": [
-        "落地顺序约束：未来数年 24/7 重载工位仍由工业臂、标准二指夹爪与外置前臂肌腱方案主导，掌内直驱五指手首先作为研发与数采耗材。"
-      ]
-    },
-    "ev-tutor-autostore": {
-      "stage": "04 · 部署与落地 · §4.2",
-      "title": "工业三象限商业样本：Tutor Intelligence RaaS ($14–$18/h) 与 AutoStore",
-      "sourceLabel": "Notion §4.2 · 工业二维矩阵 × Tutor Intelligence × AutoStore",
-      "caliber": "按「非标度 × 停线/单错代价」拆解三象限：Ⅰ 低非标×零容错（Code-as-Policy / SynDexy C1）；Ⅱ 高非标×低容错（Path Robotics $2.45B）；Ⅲ 中高非标×可重试（Tutor / Dyna / AutoStore）。",
-      "delta": "Tutor 凭轮式低 BOM + 远程导师兜底回流 OOD 跑出 $14–$18/h RaaS（8h 部署、~4× 服务厂区、1/3 客户复购，2027 目标 1,000+ 台）；AutoStore 靠 99% 集成商轻资产分销 + Pay-Per-Pick 维持 71.3%–73.4% 毛利率（2026 指引 ~$750M）。",
-      "route": "blog:Investing in Tutor Intelligence.md",
-      "bullets": [
-        "证实工业象限不存在单一最优解，商业成败取决于错误成本是否容许 RaaS 试错回流，或靠固定工位重器/高毛利标准立方体隔绝外部 OOD。"
+        "五指掌内直驱手短期主要充当算法研发与遥操数采耗材，24/7 重载产线仍由工业臂、标准二指夹爪与外置肌腱方案主导。"
       ]
     },
     "ev-cap-memory": {
-      "stage": "04 · 部署与落地 · §4.2",
-      "title": "刘冲 Code-as-Policy × Lauren Tan Code-as-Memory：S2 代码护栏与 S1 原语解耦",
-      "sourceLabel": "Notion §4.2 · 桥介数物刘冲 × SpaceXSI (xAI) Lauren Tan 理念同构",
-      "sourceUrl": "https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "caliber": "刘冲指出工业零容错须靠 AI 生成确定性代码+仿真校验（Code as Policy）；Lauren Tan 提出 Code as Memory，以确定性规范与回归测试锁住长程行为边界（播客转述 PR 返工率压至 0.42%，待原片直核）。",
-      "delta": "答案取决于“代码管哪一层”：代码直接硬写连续接触轨迹会在布料/柔性体撞墙（见大晓 32%），而用 S2 代码管流程/护栏/异常回退 + 调用 S1/S0 神经物理原语则兼顾零幻觉与柔顺泛化。",
-      "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
+      "stage": "03 · 工业策略 · §3.2",
+      "title": "工业三象限矩阵 & Code as Policy ≈ Code as Memory × 垂类 S1",
+      "sourceLabel": "Notion Main Takes & §3.2 · 刘冲访谈 × Lauren Tan / Path / Tutor / AutoStore",
+      "sourceUrl": "https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5",
+      "caliber": "三象限：Ⅰ 低非标×零容错（CaP + 仿真固化 / SynDexy C1）；Ⅱ 高非标×低容错（Path $300M E 轮 / $2.45B 估值，外采 Yaskawa）；Ⅲ 中高非标×可重试（Tutor $14–$18/h RaaS、8h 部署、~4× 厂区、1/3 复购，2027 目标 1,000+ 台；AutoStore 71.3%–73.4% 毛利，2026 指引 ~$750M）。",
+      "delta": "刘冲 CaP × SpaceXSI (xAI) Lauren Tan「Code as Memory」（播客转述 PR 返工率压至 0.42%，待原片直核）：外层确定性状态机管住 80% 流程与边界（0 幻觉），垂类 S1 只需把 20% 连续接触原子工步卷到 99%+，即可砍平 79 步悬崖率先落地收钱并拿回真机 OOD。",
+      "route": "blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md",
       "bullets": [
-        "打破工业落地二元对立：不是退回“人类手写死代码”，而是让 AI 用可审计、可版本化的状态机把住 1% 语义幻觉闸门，把物理接触交还真机/WAM 锤炼的神经原语。"
+        "先发优势飞轮：更快落地 = 更多真机 OOD 数据回流 = 更强的垂类与基模能力闭环。"
+      ]
+    },
+    "ev-industry-loop": {
+      "stage": "03 · 产线/交易流回流 · §3.3",
+      "title": "§3.3 传统制造、造船与零售物流数据回流（Siemens / Path / Skild / Zipline）",
+      "sourceLabel": "Notion Main Takes & §3.3 · Siemens×Xometry / Path×HII / Skild×Foxconn / Zipline",
+      "sourceUrl": "https://www.path-robotics.com/",
+      "caliber": "Siemens $50M 入股 Xometry（9.38 万买家 + 4,200+ 机加工厂）2027Q1 嵌入 Designcenter；Path × HII 7 年最高 $900M（Path 上限 $600M）+ Saronic Rove；Skild × NVIDIA × Foxconn 双臂装配 Blackwell 16 颗螺钉并回哺通用大模型；Zipline（$21.5B、~1.5 亿英里）扩至 Walmart 300+ 站与 Uber Eats。",
+      "delta": "商业部署现场与 CAD/工单交易流正在沉淀纯科技实验室无法自建的高价值真实分布数据与工业接口。",
+      "route": "blog:Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video.md",
+      "bullets": [
+        "NVIDIA 同步联合 Siemens 与 UC Berkeley 共建工业基准 VABAR 并在制造产线验证仿真排练。"
+      ]
+    },
+    "ev-process-diff": {
+      "stage": "03 · 过程纠偏信号 · §3.3",
+      "title": "稀缺资产转向过程纠偏 Diff（Trajectory / CliniCARE）& 国内车厂外协样本",
+      "sourceLabel": "Notion §3.3 · Trajectory $45M / Scale AI CliniCARE-Bench / 柏川数据 / 清研精准",
+      "sourceUrl": "https://www.scalearc.ai/",
+      "caliber": "Trajectory（红杉/NVIDIA $45M A 轮、$300M 估值）切入领域专家修改痕迹（Diff）作为持续后训练信号；Scale AI 联合 Stanford/Emory/Vanderbilt 推 CliniCARE-Bench；国内柏川数据 ByteTree.AI（5,000 万+ 现金流、星海图战略入股）与清研精准（车规级 Tsing-Ego PRO + 工厂 RIL 中试）。",
+      "delta": "行业稀缺资产正从静态文档/视频堆叠转向记录专家或部署现场纠偏过程的 Diff 信号。",
+      "route": "blog:把具身数采带进真实工厂！清研精准发布车规级Tsing-Ego PRO.md",
+      "bullets": [
+        "国内智驾 4D 标注现金流（服务上汽/广汽/吉利/Momenta/地平线）正横向外溢为具身工厂实采基础设施。"
+      ]
+    },
+    "ev-b300-ledger": {
+      "stage": "Side Quest · SQ.1",
+      "title": "10M h × B300/GB300 六大瓶颈倒挂（S2 648 卡 / S3 1,389 卡，GPU 仅排第 5）",
+      "sourceLabel": "Notion SQ.1 · Dyna-2 口径 × 10 / NVIDIA GB300 NVL72 (40% MFU)",
+      "sourceUrl": "https://www.dyna.co/dyna-2",
+      "caliber": "10M h = 3.60×10^10 s ≈ 4.3 亿 episodes（单视角 ~25 PB / UMI ~100 PB AV1）；B300 FP8 按 40% MFU 折算 1.80 PFLOPS、288 GB HBM3e（$4.5–$6.0/卡·h）；GB300 NVL72 整柜 72 卡 / 17 TB CPU RAM（4-GPU 托盘 ~944 GB）。",
+      "delta": "30 天跑完 10M h 1 Epoch（6NT 基线）：S1 7B 97 卡 ($0.32M–$0.42M)、S2 14B 648 卡 / 9.0 柜 ($2.10M–$2.80M)、S3 30B 1,389 卡 / 19.3 柜 ($4.50M–$6.00M)、S4 稠密 30B 4,167 卡 / 57.9 柜 ($13.50M–$18.00M)；叠 3–5× 消融常备 2,000–5,000 卡（$10M–$30M）。",
+      "route": "blog:2026-11-20-B300千万小时具身预训练算力与Manifest账本.md",
+      "bullets": [
+        "六大瓶颈排序：#1 采买与入湖 $50M–$200M（按 440k h/周需 5.2 月）> #2 Manifest 2.18 TB 击穿托盘 944 GB 触发 OOM > #3 随机解码 5–10× 放大与 $5M–$9M 跨洲出网费 > #4 $4.5M–$25.2M/yr 热存储 > #5 B300 GPU 算力 > #6 FLORA 标注 $1.5M–$3.0M。",
+        "直接解释 §2.3：实采路径下支出流向采集、物流与存储；NVIDIA 开源 Isaac Lab 3.0 与 Newton 旨在将未来具身瓶颈拉回云端 GPU 算力。"
+      ]
+    },
+    "ev-infra-live": {
+      "stage": "Side Quest · SQ.2 & SQ.3",
+      "title": "Dyna-2 vs Generalist 百万小时工程实证 & Motubrain / MiMo 双直播核对",
+      "sourceLabel": "Notion SQ.2–SQ.3 · Dyna-2 Infra / Generalist Modal 2026 / Motubrain 2.0 & MiMo-V2.6",
+      "sourceUrl": "https://www.dyna.co/dyna-2",
+      "caliber": "Dyna-2（>1M h / 4,300 万 episodes，440k h/周入湖、2.15 TB→218 GB mmap、GPU 利用率 98%）；Generalist（~1M h、100 PB→10 PB AV1 关键帧字节偏移直读、20 GB SD 卡快递 + 300 槽 Mega Uploader + 魔改 Airflow 4 + 俄亥俄→悉尼专线省 $50–$90 万出网费）。",
+      "delta": "公开训练直播口径纠偏：生数 Motubrain 2.0（15 天直播，按 8B Motus 反推 10 天 1M h 约 275–490 H100 / ~120 B300 / $16–$26 万）远低于小米 MiMo-V2.6 直播 6 天 $350 万（后者为 1.02T 通用文本 LLM RL，非 Xiaomi-Robotics-1）。",
+      "route": "blog:Generalist：百万小时数据的infra.md",
+      "bullets": [
+        "实证百万小时预训练的工程深水区在于 SD 物流、分布式列式 Manifest（Parquet/Lance）与关键帧直读。"
       ]
     },
     "err-cloud-alpha": {
-      "stage": "FALSIFIED · Notion §1.2 证伪路径",
-      "title": "路径 α 幻想：通用 LLM 提速 10× 即可全云端接管实时控机",
-      "sourceLabel": "Notion §1.2 · 广域网抖动 + 1–10 ms 力学过载物理限制",
-      "sourceUrl": "https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "caliber": "广域网常态时延 20–100 ms（P99 80–300+ ms）且存断网风险；精密装配指尖触碰 1–10 ms 即产生力矩过载并被手指遮挡视觉。",
-      "delta": "没有显式力学监督时，云端 LLM 算得越快只会更自信更快抓碎工件；除非本体从机械/伺服层面做“软”（Dyna Taku 过阻尼），否则必须沉入端侧或局部 500–1,000 Hz 力控。",
-      "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
+      "stage": "FALSIFIED · Notion §1.2 & Main Takes",
+      "title": "路径 α 幻想：大 LLM 提速 10× 即可全云端直接输出关节角控机",
+      "sourceLabel": "Notion Main Takes & §1.2 · 广域网 P99 延迟 + 1–10 ms 力学过载墙",
+      "sourceUrl": "https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5",
+      "caliber": "广域网常态时延 20–100 ms（P99 80–300+ ms）且存断网风险；精密装配 1–10 ms 即产生力矩过载并被手指遮挡视觉。",
+      "delta": "《网球内心游戏》S1/S2 分工与频率墙证明：不能靠更大语言模型硬吐关节角，必须按频率分层解耦（底层硬控 + 中层 Action Chunking + 高层 0.1–4 Hz 规划），云端 API 仅适合低刚度容错过渡。",
+      "route": "url:https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5",
       "bullets": [
-        "架构判断收口：公网 API 只是 2026–2027 低刚度场景的商业过渡，长期实时控制必沉端侧（机载 150 W + 场端局域网算力盒）。"
+        "缺失显式力学监督时，云端 LLM 算得越快只会更快抓碎工件，除非本体从机械层面做软（Dyna Taku）。"
       ]
     },
     "err-teleop-crossed": {
       "stage": "FALSIFIED · Notion §2.1 分轨纠偏",
-      "title": "早期批注：笼统断言“机器人行业已跨过遥操数据门槛”",
-      "sourceLabel": "Notion §2.1 · 2026-11-18 桥介数物刘冲访谈 S0/S1 分轨核验",
-      "sourceUrl": "https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "caliber": "原 Notion §2.1 绿标讨论“行业大概率已跨过遥操数据门槛”，刘冲访谈后拆分为 S0 与 S1 双轨独立核算。",
-      "delta": "“跨过门槛”仅对低质通用遥操堆 Happy Path 时长与 S0 全身运控（SONIC/SuperMimic）成立；S0 几乎不管手，S1 精细操作远未跨过真机与触觉门槛，收敛 80% Ego + 20% 真机。",
-      "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
+      "title": "早期批注：笼统断言“行业已全面跨过遥操数据门槛 / 时长越多越好”",
+      "sourceLabel": "Notion §2.1 · 2026-11-18 刘冲访谈 + Ego4WAM + RynnBrain 1.1",
+      "sourceUrl": "https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5",
+      "caliber": "原 Notion §2.1 讨论“行业大概率已跨过遥操数据门槛”，经 2026-11-18 批注与访谈拆分为 S0 与 S1。",
+      "delta": "“跨过门槛”仅对 S0 全身运控（SONIC/SuperMimic）成立；S1 手部精细操作收敛至 80% 人类 Ego + 20% 真机（遥操员难控叠衣且缺触觉与失败恢复），且 Ego4WAM 证实盲扩 6,000 类泛化反降（7.0% < 7.8%）。",
+      "route": "blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md",
       "bullets": [
-        "附带纠正“数据时长越长越好”：Ego4WAM 与 RynnBrain 1.1 证实视角对齐、密度与物理监督远重于纯扩杂乱野外小时数。"
+        "瓶颈已从单纯录小时数切向同视角对齐、有效信息密度与 OOD Error Coverage。"
       ]
     },
     "err-llm-label": {
-      "stage": "FALSIFIED · Notion §2.2 访谈后重估",
-      "title": "早期焦虑：认为 VLM 自动打标会消灭第三方数采公司利润",
-      "sourceLabel": "Notion §2.2 · FLORA 1/125 成本 & Perceptron $29/h 重估",
-      "sourceUrl": "https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "caliber": "NVIDIA FLORA 将清洗成本砍至云端 API 1/125、Perceptron 压至 $29/h，曾担忧下游“切分+打标”工具降价吞噬数采商护城河。",
-      "delta": "逻辑完全反转：若源头多目热漂、硬同步失准或场景单一，廉价 LLM 只会百倍速制造垃圾；打标降本百倍后，客户预算集中涌向“硬件良率 × 环境多样性”，加速头部集中与小作坊出清。",
-      "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
+      "stage": "FALSIFIED · Notion Main Takes & §2.2–2.3",
+      "title": "早期焦虑：LLM 自动标注（FLORA）与仿真 RL 将迅速消灭数采商",
+      "sourceLabel": "Notion Main Takes & §2.3 · FLORA 1/125 / Perceptron $29/h / L3 柔体墙",
+      "sourceUrl": "https://www.maxinsights.ai/beyond-1m-hours.html",
+      "caliber": "FLORA 将清洗降本 125×、Perceptron $29/h、Isaac Lab 3.0 / Newton 打穿刚体并行。",
+      "delta": "逻辑反转：下游打标降本 100× 后，预算集中流向源头硬件品控、双目/触觉等稀缺模态与状态空间覆盖度，加速低良率作坊出清而放大头部合规管线壁垒；L3 柔体触觉仿真在突破前无法替代实采。",
+      "route": "blog:The State of Robotics Data In 2027.md",
       "bullets": [
-        "定价权同步沿 Cost per Recorded Hour → Cost per Usable Hour → Cost per Unit of New Physical Information 跃迁。"
+        "定价权随之收口为「端到端管线良率 × 每交付小时边际信息增益」，瓶颈在管线控制 × 模型 Evals。"
       ]
     },
     "err-lightwheel-monopoly": {
-      "stage": "FALSIFIED · Notion §3.1 四点证伪",
-      "title": "早期推演：光轮智能（Lightwheel）凭 RoboFinals 评测标准垄断数采渠道",
-      "sourceLabel": "Notion §3.1 · 2026-11 光轮专家纪要 × 刘冲访谈 SysID 对账",
+      "stage": "FALSIFIED · Notion §2.3 实盘证伪",
+      "title": "早期推演：光轮智能（Lightwheel）凭 RoboFinals 评测标准垄断上游数采渠道",
+      "sourceLabel": "Notion §2.3 · 光轮 ~20% 仿真实盘 × 刘冲 SysID 对账",
       "sourceUrl": "https://lightwheel.ai/robofinals",
-      "caliber": "原假设光轮联手 NVIDIA 推出 RoboFinals 后将成为数采中间网关，迫使其他数采厂经光轮出货。",
-      "delta": "四点证伪：① 光轮自身纯仿真仅占 ~20%，~80% 仍为主动采 Ego 视频（海外 >50%）；② 同批次电机磨损 SysID 难对齐；③ 业界靠开源基座 + 轮换真机斗兽场（RoboDojo/智源）防刷榜；④ 采购 >10 万 h 大客直购 Raw Video 自建标注。",
+      "caliber": "光轮联手 NVIDIA 推出 RoboFinals，原推演预期其卡位上游数采分销网关。",
+      "delta": "交叉核验证伪：光轮纯仿真业务仅占 ~20%，约 80% 营收仍靠实采 Ego；头部大模型厂直接向上游采购高良率原始视频并自建评测（SimFoundry/Genesis World），加上同批次磨损 SysID 墙，无法形成渠道抽水垄断。",
       "route": "entity:companies/光轮智能（Lightwheel）.md",
       "bullets": [
-        "定性修正：绑定 NVIDIA 拿到的是顶级背书、软件评测入口与海外大客敲门砖，而非上游数采抽水卡位垄断权。"
+        "同时进一步印证数采终局分化为 TSMC 重传感/评测复购 vs Scale AI 窗口期被 Tier2 巨头并购兑现。"
       ]
     },
     "err-binary-code": {
-      "stage": "FALSIFIED · Notion §4.2 关键思辨",
-      "title": "早期误判：“工业必须写死确定性代码 vs 黑盒 VLA 端到端闭环”二元对立",
-      "sourceLabel": "Notion §4.2 · 工业三象限矩阵 × Code-as-Policy / Memory 解耦",
-      "sourceUrl": "https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
-      "caliber": "表面矛盾的两极：刘冲“工业零容错必须写确定性代码” vs 必须靠 WAM/VLA 处理高非标与柔性体接触。",
-      "delta": "一旦放入二维象限 + 分层架构边界即清澈：Ⅰ/Ⅱ/Ⅲ 象限商业解不同，且内部收敛为「S2 用 Code-as-Policy/Memory 管流程与电子围栏，调用 S1/S0 神经物理原语处理连续接触」。",
-      "route": "url:https://app.notion.com/p/tfifund/41a575b1702280fc9a29dcb421e262a5",
+      "stage": "FALSIFIED · Notion Main Takes & §3.2",
+      "title": "早期误判：“黑盒端到端 VLA vs 写死工业代码”二元对立",
+      "sourceLabel": "Notion Main Takes & §3.2 · 工业三象限 × Code as Policy ≈ Code as Memory",
+      "sourceUrl": "https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5",
+      "caliber": "对比刘冲「工业零容错须靠确定性代码」与大晓「纯启发式脚本 80 版在柔体布料卡死 32% 残留」。",
+      "delta": "分层后二元对立消解：用 Code as Policy ≈ Code as Memory 锁住 80% 确定性流程护栏与异常回退（0 幻觉），用垂类 S1 攻克 20% 连续接触与柔顺泛化，率先落地拿回真实产线 OOD Diff。",
+      "route": "blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md",
       "bullets": [
-        "单层走极端均撞墙：大晓用纯启发式脚本试错 80 版在烘干机卡在 32% 残留，纯 S2 无护栏自由发挥则会撞上工业 0 幻觉红线。"
+        "单层走极端均撞墙，分层组合可在通用基模成熟前直接砍平 79 步串联悬崖签约交付。"
       ]
     }
   }

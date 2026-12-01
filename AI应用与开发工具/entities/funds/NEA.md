@@ -3,9 +3,18 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：—
+- 核心定位与说明：New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站）
 - 关联账号与官方入口：
-  - official\_site（NEA）：[机构／作者主页](https://www.nea.com/) · 登记对象 `digest-publisher-1e01d0598705d9371bc0a6a1`
+  - official\_site（NEA）：[机构／作者主页](https://www.nea.com/) · 登记对象 `digest-publisher-1e01d0598705d9371bc0a6a1` — New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站）
+
+<!-- curated-profile:begin -->
+### 机构简介（New Enterprise Associates）
+
+- 定位与历史：全称 New Enterprise Associates（NEA），1977 年创立，美国老牌多阶段风险投资机构（SEC 注册投资顾问主体 NEA Management Company, LLC，见 [nea.com/disclosures](https://www.nea.com/disclosures)），覆盖科技（Technology）与医疗健康（Healthcare）两大主线，从构想与种子轮（Idea / Seed）贯穿至成长期及 IPO 全周期（[nea.com/about](https://www.nea.com/about)）。
+- 历史退出规模：据官网截至 2025 年 12 月披露（[nea.com/about](https://www.nea.com/about)），成立以来累计推动 285+ 家被投企业 IPO、509+ 起并购退出，并孵化 100+ 家十亿美元级企业。
+- 核心管理层与区域布局：据官方团队页（[nea.com/team](https://www.nea.com/team)），执行董事长兼首席投资官（Executive Chairman & CIO）为 Scott Sandell，联席 CEO 为 Tony Florence 与 Mohamad Makhzoumi，科技投资主管为 Rick Yang（Partner, Head of Technology），AI 战略主管为 Lila Tretikov（Partner, Head of AI Strategy）；业务覆盖美国、英国与中国三地。
+- AI 与开发者基础设施投资脉络：围绕「代理原生软件开发（Agent-Native Development）」、代码库现代化抽象层与数据/算力基础设施布局——领投 [Factory](../companies/Factory.md) \$50M B 轮（2025-09-25，投后估值 \$300M，由 Madison Faulkner 与 Aaron Jacobson 主笔[投资备忘](https://www.nea.com/blog/factory-the-platform-for-agent-native-development)并跟投后续 C 轮与 \$5B 轮），领投金融行情数据基础设施 Databento B 轮（2026-07-09），并于 2026-09-16 官方博客披露投资 AI 推理芯片公司 Positron AI（[nea.com](https://www.nea.com/)）。
+<!-- curated-profile:end -->
 
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 

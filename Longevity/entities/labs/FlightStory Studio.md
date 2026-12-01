@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - 机构官网（FlightStory Studio）：[机构／作者主页](https://flightstory.com/) · 登记对象 `digest-publisher-8247e1f56efb452b639d830e` — Steven Bartlett 联合创立的媒体制作工作室
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 业务架构与分发体系：FlightStory Studio（前身为 Flight Studio，隶属 Flight Story 生态）由 Steven Bartlett 联合创立，负责《The Diary Of A CEO》长对话音视频内容制作、商业赞助整合（如本集披露的 Fiverr、PerfectTed 与 WHOOP 合作）及跨平台分发（YouTube `@TheDiaryOfACEO`、Apple Podcasts 与 `rss2.flightcast.com` RSS 源）。
+- 渠道与内容边界：其节目在视频封面与标题包装上高度强调传播张力，实际科学核查需以配套发布的独立研究 PDF 及原始医学文献为准。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

@@ -7,6 +7,13 @@
 - 关联账号与官方入口：
   - Academic Journal（The American Journal of Clinical Nutrition）：[机构／作者主页](https://ajcn.nutrition.org/) · 登记对象 `digest-publisher-19d48127b81d859a7d5ccb33`
 
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 期刊定位与出版归属：《The American Journal of Clinical Nutrition》（AJCN）创刊于 1952 年（1954 年更为现名），是美国营养学会（ASN）官方月刊，现由 Elsevier 代表 ASN 出版发行，为人类临床营养学核心同行评审期刊之一。
+- 核心范围与入库实证：该刊重点发表人体营养代谢、慢性病饮食干预 RCT 与流行病学证据。本工作台收录其发表的 Maersk et al. 2012 六个月随机对照试验（PMID 22205311），以 1H-MRS 与 MRI 证实每日 1 L 蔗糖软饮显著推高肝脏、骨骼肌与内脏脂肪沉积。
+- 官方入口：[AJCN 期刊主页](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) · [Maersk et al. 2012 文献](https://pubmed.ncbi.nlm.nih.gov/22205311/)。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）

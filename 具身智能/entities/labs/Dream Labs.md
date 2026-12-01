@@ -7,6 +7,12 @@
 - 关联账号与官方入口：
   - Official Website（Dream Labs）：[机构／作者主页](https://dreamlabs.ai/) · 登记对象 `digest-publisher-5b5462edbd0aa561b6c39091`
 
+<!-- curated-profile:begin -->
+## 公司/主体概况
+- 基本信息：创立于美国加州旧金山，创始班底来自前 NVIDIA GR00T 与 GEAR 实验室核心研发成员，联合创始人兼 CEO 为 Joel Jang，前 NVIDIA GR00T 成员 Kaushil Kundalia 担任创始研究员兼 API 负责人。
+- 融资与产品：隐身期结束即宣布完成 \$90M 种子轮融资（B Capital 与 Kindred Ventures 联合领投）；研发基于人类日常视频预训练的通用机器人基础模型 Dream-1，通过共享末端位姿（EEF）块配合本地 IK 求解器实现跨 27 种仿真与 21 种真机的零样本控制，并上线按小时计费的公开 Dream API（\$2–\$3/小时）。
+<!-- curated-profile:end -->
+
 ## 1. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
