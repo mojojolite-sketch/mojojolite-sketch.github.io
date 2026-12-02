@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Intel · 任职 / 隶属 · Former hardware engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Intel](../companies/Intel.md) · 任职 / 隶属 · Former hardware engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

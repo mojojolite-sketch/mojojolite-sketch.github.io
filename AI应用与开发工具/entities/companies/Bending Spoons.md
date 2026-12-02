@@ -24,12 +24,12 @@
 - ← Berkshire Hathaway · 投资 / 领投 · \$930M [2026-07-01..至今]（rule_verified/verified）
 - ← Joshua Motta · 任职 / 隶属 · Independent Director [2025-09-01..至今]（rule_verified/verified）
 - ← Luca Ferrari · 创立 · Co-Founder & CEO [2013-01-01..至今]（rule_verified/verified）
-- → Airtable · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）
+- → [Airtable](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Airtable.md) · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）
 - → WeTransfer · 并购 / 接盘（rule_verified/verified）
 - → AOL · 并购 / 接盘 [2026-01-01..至今]（rule_verified/verified）
-- → Miro · 并购 / 接盘 [2026-10-26..至今]（rule_verified/verified）
+- → [Miro](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Miro.md) · 并购 / 接盘 [2026-10-26..至今]（rule_verified/verified）
 - → Meetup · 并购 / 接盘（rule_verified/verified）
-- → Eventbrite · 并购 / 接盘 [2026-03-01..至今]（rule_verified/verified）
+- → [Eventbrite](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Eventbrite.md) · 并购 / 接盘 [2026-03-01..至今]（rule_verified/verified）
 - ← [Intuit](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Intuit.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
 - ← T. Rowe Price · 投资 / 领投 · Pre-IPO \$710M Lead（rule_verified/verified）
 - ← Luca Querella · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）

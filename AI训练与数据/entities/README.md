@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 40 | 23 | 20 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 21 | 30 | 16 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 41 | 23 | 22 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 25 | 32 | 18 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 2 | 2 | 2 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 12 | 11 | 9 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -32,6 +32,7 @@
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
+| UniPat AI | [GitHub](https://github.com/UniPat-AI) | [查看档案](companies/UniPat%20AI.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -80,6 +81,7 @@
 | Xuanchang Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Xuanchang) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Xuanchang%20Zhang.md) |
 | Yann LeCun (@ylecun) | [X](https://x.com/ylecun) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资1… | [查看档案](people/Yann%20LeCun%20%28%40ylecun%29.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
+| 吴睿睿 | — | 待补 | 2 | 0 | 4 | — | [查看档案](people/%E5%90%B4%E7%9D%BF%E7%9D%BF.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -96,6 +98,7 @@
 | G2i | [Website](https://www.g2i.ai/) | [G2i.ai — The engineering layer powering AI tr…](https://www.g2i.ai/) +1 | 1 | 2 | 4 | G2i 官方研究与样本数据发布入口 | [查看档案](companies/G2i.md) |
 | Game2Player | [GitHub Pages](https://game2player.github.io/) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | 项目官网（关联 GitHub 代码仓库与 Hugging Face 模型集合） | [查看档案](companies/Game2Player.md) |
 | Generalist AI | [Official Website](https://generalistai.com/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | — | [查看档案](companies/Generalist%20AI.md) |
+| Google Cloud | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Google%20Cloud.md) |
 | Handshake AI | [Official Website](https://joinhandshake.com/) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +2 | 1 | 3 | 2 | 涵盖 9 个行业与 20 余种金融分析方法。 | [查看档案](companies/Handshake%20AI.md) |
 | Isomorphic Labs | [website](https://www.isomorphiclabs.com/) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 2 | 受访者 Max Jaderberg 担任总裁的药物设计引擎主体 | [查看档案](companies/Isomorphic%20Labs.md) |
 | Mercor | [Official Site](https://www.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | Mercor 主站入口 | [查看档案](companies/Mercor.md) |
@@ -108,7 +111,10 @@
 | Skild AI | [Official Website](https://www.skild.ai/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | 官方公司与模型发布入口 | [查看档案](companies/Skild%20AI.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 承载一手长篇文字实录与音频节目。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 对应库内既有主体档案 Substrate Magazine（Cat Tang）登记之 YouTube 入口。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
+| Surge AI | [Official Website](https://surgehq.ai/) | [Surge AI Official Website — Human Intelligenc…](https://surgehq.ai/) | 2 | 1 | 4 | 美国头部 RLHF 与专家数据服务商 | [查看档案](companies/Surge%20AI.md) |
 | Trajectory | [Official Website](https://trajectory.ai/) | [Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bess…](https://www.sequoiacap.com/companies/trajectory/) | 1 | 1 | 1 | — | [查看档案](companies/Trajectory.md) |
+| UniPat AI | [Official Website](https://unipat.ai/)、[GitHub](https://github.com/UniPat-AI) | [Blog · UniPat AI — Benchmarks, Research & Uni…](https://unipat.ai/blog) | 1 | 1 | 2 | AI 训练数据合成、RL 环境与评测基准公司 UniPat AI 托管 BabyVision、SWE-Vision、UniScientist… | [查看档案](companies/UniPat%20AI.md) |
+| 腾讯 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 
 <a id="funds"></a>
 ## 💰 基金与投资机构 (Funds)
@@ -137,7 +143,7 @@
 | MTS | [YouTube](https://www.youtube.com/@mtsituation) | [Why AI Research Won't Hit Fast Takeoff \| Char…](https://www.youtube.com/watch?v=xE3ZtaomcxI) | 1 | 1 | 2 | Monitoring the Situation (MTS) 科技与商业直播访谈频道 | [查看档案](labs/MTS.md) |
 | No Priors | [youtube](https://www.youtube.com/@NoPriorsPodcast) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 2 | Sarah Guo 与 Elad Gil 联合主持的 AI 播客主发布频道 | [查看档案](labs/No%20Priors.md) |
 | NYU Courant Institute | [机构官网](https://cims.nyu.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann Le… | [查看档案](labs/NYU%20Courant%20Institute.md) |
-| TechCrunch | [web](https://techcrunch.com/) | [Trajectory raises \$45M to make AI model train…](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts) | 1 | 1 | 3 | 披露 Rocket.new 2025-09 \$15M 种子轮详细运营指标与投资人邮件置评 | [查看档案](labs/TechCrunch.md) |
+| TechCrunch | [Official Site](https://techcrunch.com/) | [Trajectory raises \$45M to make AI model train…](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts) | 1 | 1 | 3 | NuvaCore CEO 专访与行业融资估值对照出处 | [查看档案](labs/TechCrunch.md) |
 | UC Santa Cruz | [高校官网](https://www.ucsc.edu/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | 加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。 | [查看档案](labs/UC%20Santa%20Cruz.md) |
 
 

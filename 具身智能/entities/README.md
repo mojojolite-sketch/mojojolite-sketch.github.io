@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 150 | 101 | 73 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 109 | 201 | 97 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 152 | 101 | 74 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 110 | 204 | 98 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 66 | 88 | 60 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 68 | 89 | 61 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -244,8 +244,10 @@
 | Zuxuan Wu | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Zuxuan) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论… | [查看档案](people/Zuxuan%20Wu.md) |
 | 丁宁 (Ning Ding) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) |
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
+| 弋力 (Li Yi) | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 李飞飞 (Fei-Fei Li) | [个人学术主页](https://profiles.stanford.edu/fei-fei-li)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) +2 | 3 | 3 | 12 | 复用库内已有李飞飞主体 | [查看档案](people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) |
 | 王旭佩 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md) |
+| 王鹤 (He Wang) | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/%E7%8E%8B%E9%B9%A4%20%28He%20Wang%29.md) |
 | 罗正宜 | [Personal Academic Site](https://www.zhengyiluo.com/) | [SONIC: Supersizing Motion Tracking for Natura…](https://arxiv.org/abs/2511.07820) +2 | 3 | 3 | 6 | 复用库内已有罗正宜主体 | [查看档案](people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) |
 | 苏姿丰 (Lisa Su) | [X](https://x.com/LisaSu) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收… | [查看档案](people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) |
 
@@ -278,6 +280,7 @@
 | FANUC | [official\_website](https://www.fanuc.co.jp/) | [FANUC History](https://www.fanuc.co.jp/en/profile/history) | 1 | 1 | 3 | 确认企业分拆沿革与全球工业机器人产线演进 | [查看档案](companies/FANUC.md) |
 | Firefly (T-Chip Technology) | [官网](https://www.t-firefly.com/) | [ICORE-3572Q38 RK3572 AI System on Module \| Fi…](https://www.t-firefly.com/products/icore-3572q38) | 1 | 1 | 3 | RK3572 下游核心板竞品参照主体 | [查看档案](companies/Firefly%20%28T-Chip%20Technology%29.md) |
 | Foxglove | [YouTube](https://www.youtube.com/@foxglovedev)、[Official Site](https://foxglove.dev/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) +7 | 3 | 8 | 6 | 官方直播与技术演示频道 Foxglove 产品官网与文档体系母体入口 | [查看档案](companies/Foxglove.md) |
+| Galbot (银河通用) | [Official Website](https://www.galbot.com/)、[GitHub](https://github.com/GalaxyGeneralRobotics) | [ALV: Advancing Whole-Body Intelligence in Rev…](https://arxiv.org/html/2611.37854v1) +2 | 1 | 3 | 5 | Galaxy General Robotics 官方网站。 GalaxyGeneralRobotics GitHub 组织。 | [查看档案](companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) |
 | Geek+ (极智嘉) | [Official Website](https://www.geekplus.com/) | [Geek+ Unveils 24/7 Warehouse Autonomy Plan to…](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation) +5 | 1 | 6 | 2 | HKEX: 2590.HK，具身智能与物流 AMR 上市公司。 | [查看档案](companies/Geek%2B%20%28%E6%9E%81%E6%99%BA%E5%98%89%29.md) |
 | General Intuition | [机构官网](https://generalintuition.com/) | [Where Physical AI Is Heading (SF Field Report…](https://x.com/i/article/2116833690626248704) | 1 | 1 | 3 | • 深度时空推理与世界模型前沿实验室，Pim de Witte创办。 • 利用大规模空间交互数据训练动作与世界模型。 | [查看档案](companies/General%20Intuition.md) |
 | Generalist AI | [Official Website](https://generalistai.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | — | [查看档案](companies/Generalist%20AI.md) |
@@ -431,6 +434,7 @@
 | NVIDIA Seattle Robotics Lab | [Official Website](https://research.nvidia.com/labs/srl/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 3 | 1 | 9 | — | [查看档案](labs/NVIDIA%20Seattle%20Robotics%20Lab.md) |
 | NVlabs | [GitHub](https://github.com/NVlabs) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) | 1 | 1 | 3 | • 英伟达研究院（NVIDIA Research）官方GitHub开源组织。 • 托管Eagle具身VLM、LocateAnything及视… | [查看档案](labs/NVlabs.md) |
 | NYU Agentic Learning AI Lab | [Research Lab](https://agenticlearning.ai/) | [AdaJEPA: An Adaptive Latent World Model (arXi…](https://arxiv.org/abs/2606.32026) | 1 | 1 | 4 | AdaJEPA 第一/通讯作者所属实验室 | [查看档案](labs/NYU%20Agentic%20Learning%20AI%20Lab.md) |
+| Peking University | [Official Website](https://www.pku.edu.cn/) | [ALV: Advancing Whole-Body Intelligence in Rev…](https://arxiv.org/html/2611.37854v1) | 1 | 1 | 5 | 北京大学官方主页。 | [查看档案](labs/Peking%20University.md) |
 | Penn PAL Lab | [Official Website](https://penn-pal-lab.github.io/) | [Evaluating π0 in the Wild: Strengths, Problem…](https://penn-pal-lab.github.io/Pi0-Experiment-in-the-Wild/) | 1 | 1 | 5 | 独立机器人策略真实环境测评研究组 | [查看档案](labs/Penn%20PAL%20Lab.md) |
 | PitchBook | [PitchBook News & Analysis](https://pitchbook.com/) | [Physical AI's data boom is a race to get out …](https://pitchbook.com/news/articles/physical-ais-data-boom-is-a-race-to-get-out-of-the-data-business) | 1 | 1 | 2 | 一级市场权威投研与交易数据平台 | [查看档案](labs/PitchBook.md) |
 | QbitAI Research | [Official Site](https://www.qbitai.com/) | [华人计算机视觉泰斗二次创业！离开苹果下场，专注下一代空间与物理AI（量子位 2026-11…](https://www.qbitai.com/2026/11/512498.html) | 1 | 1 | 4 | 权龙 2026-11-25 受访原文出处 | [查看档案](labs/QbitAI%20Research.md) |
@@ -445,6 +449,7 @@
 | The Information | [YouTube](https://www.youtube.com/@theinformation) | [The Information AI Deep Dive: Deepu Talla (NV…](https://www.youtube.com/watch?v=rarKwkLN-Bg) | 1 | 1 | 3 | The Information 官方视频频道，制作 AI Deep Dive 深度技术访谈栏目 | [查看档案](labs/The%20Information.md) |
 | The University of Hong Kong | [Official Website](https://mmlab.hk/) | [MAWAM: A Multi-Agent World-Action Model for C…](https://arxiv.org/abs/2611.25105v2) | 1 | 1 | 2 | MAWAM 高校联合研发单位。 | [查看档案](labs/The%20University%20of%20Hong%20Kong.md) |
 | Tsinghua C3I Lab | [GitHub](https://github.com/TsinghuaC3I) | [HandsOn: A Large-Scale Simulation Benchmark f…](https://arxiv.org/abs/2610.26765) +2 | 1 | 3 | 7 | 清华大学 C3I 实验室开源组织主页 | [查看档案](labs/Tsinghua%20C3I%20Lab.md) |
+| Tsinghua University | [Official Website](https://www.tsinghua.edu.cn/) | [ALV: Advancing Whole-Body Intelligence in Rev…](https://arxiv.org/html/2611.37854v1) | 1 | 1 | 5 | 清华大学官方主页。 | [查看档案](labs/Tsinghua%20University.md) |
 | UCSB Geometric Intelligence Lab | [实验室官网](https://geometric-intelligence.github.io/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 加州大学圣塔芭芭拉分校（UCSB）Nina Miolane副教授领导的几何智能实验室，专注微分几何、流形学习与神经网络表征形状分析。 | [查看档案](labs/UCSB%20Geometric%20Intelligence%20Lab.md) |
 | University of Southern California | [Official University Site](https://www.usc.edu/) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | 南加州大学官网 | [查看档案](labs/University%20of%20Southern%20California.md) |
 | University of Toronto | [Official University Site](https://www.utoronto.ca/) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | 多伦多大学官网 | [查看档案](labs/University%20of%20Toronto.md) |

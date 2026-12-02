@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← 腾讯 · 投资 / 领投 · \>RMB 10B [2026-05-20..至今]（rule_verified/verified）
+- ← [腾讯](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/%E8%85%BE%E8%AE%AF.md) · 投资 / 领投 · \>RMB 10B [2026-05-20..至今]（rule_verified/verified）
 - ← 严文韬 · 任职 / 隶属 · CFO（rule_verified/verified）
 
 

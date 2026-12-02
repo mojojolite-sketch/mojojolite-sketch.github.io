@@ -32,7 +32,7 @@
 - ← Moonshot AI · 供应 / 服务（rule_verified/verified）
 - ← [Modal](../companies/Modal.md) · 合作 / 联合研发（rule_verified/verified）
 - ← Scott Wu · 任职 / 隶属（decision1_verified/verified）
-- ← CoreWeave · 供应 / 服务（rule_verified/verified）
+- ← [CoreWeave](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/CoreWeave.md) · 供应 / 服务（rule_verified/verified）
 - ← Walden Yan · 任职 / 隶属（rule_verified/verified）
 - ← Thinking Machines Lab · 供应 / 服务（rule_verified/verified）
 - → Ramp · 供应 / 服务（rule_verified/verified）

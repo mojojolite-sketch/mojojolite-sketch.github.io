@@ -20,7 +20,7 @@
 - → Novartis · 合作 / 联合研发 · commercial licensing（rule_verified/verified）
 - ← Jack Dent · 创立 · co-founder & President（rule_verified/verified）
 - → Eli Lilly · 合作 / 联合研发 · commercial licensing（rule_verified/verified）
-- ← General Catalyst · 投资 / 领投 · Series C (\$400M, \$3.8B valuation)（rule_verified/verified）
+- ← [General Catalyst](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/General%20Catalyst.md) · 投资 / 领投 · Series C (\$400M, \$3.8B valuation)（rule_verified/verified）
 - ← Joshua Meier · 创立 · co-founder & CEO（rule_verified/verified）
 - → Pfizer · 合作 / 联合研发 · commercial licensing（rule_verified/verified）
 

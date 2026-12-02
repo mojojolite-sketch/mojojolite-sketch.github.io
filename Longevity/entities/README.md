@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 10 | 8 | 6 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 15 | 28 | 7 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 11 | 8 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 16 | 28 | 8 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 50 | 66 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 52 | 68 | 15 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -55,6 +55,7 @@
 | Paul Stamets | [个人官网](https://paulstamets.com/) | [Polypore mushroom mycelia as an adjunct to CO…](https://bmcimmunol.biomedcentral.com/articles/10.1186/s12865-026-00809-9) | 1 | 1 | 2 | 关联 Fungi Perfecti, LLC（https://fungi.com/）与 Host Defense 商业线 | [查看档案](people/Paul%20Stamets.md) |
 | Peter Attia | [official\_site](https://peterattiamd.com/) | [Erectile dysfunction as an indicator of cardi…](https://peterattiamd.com/erectile-dysfunction-and-cardiovascular-health/) | 1 | 1 | 3 | Medicine 3.0 预防医学与心血管风险管理代表人物 | [查看档案](people/Peter%20Attia.md) |
 | Steven Bartlett | [个人官网](https://stevenbartlett.com/) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) | 1 | 1 | 3 | 节目创始人、主持人及 FlightStory Studio 联合创始人 | [查看档案](people/Steven%20Bartlett.md) |
+| 陈海阳 (Haiyang Chen) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E9%99%88%E6%B5%B7%E9%98%B3%20%28Haiyang%20Chen%29.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -74,6 +75,7 @@
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | 发表 FDA 警告信剖析与大规模心理健康穿戴队列 | [查看档案](companies/JMIR%20Publications.md) |
 | MDPI | [期刊出版商官网](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +4 | 2 | 5 | 5 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
+| SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD. | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/SICHUAN%20RUZHEN%20EDIBLE%20MUSHROOM%20CO.%20LTD..md) |
 | The American Journal of Clinical Nutrition | [journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) | 1 | 1 | 2 | Peer-reviewed nutrition journal | [查看档案](companies/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | WHOOP Inc. | [Official Website](https://www.whoop.com/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) +10 | 2 | 11 | 4 | 可穿戴设备与 Performance Science / Data Science 研究团队母体 | [查看档案](companies/WHOOP%20Inc..md) |
 | WHOOP Support | [Official Documentation](https://support.whoop.com/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) +10 | 2 | 11 | 4 | Healthspan 与算法指标官方口径入口 | [查看档案](companies/WHOOP%20Support.md) |
@@ -95,6 +97,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aging Cell (Wiley) | [Journal](https://onlinelibrary.wiley.com/journal/14749726) | [Dietary Hercynine Protects Intestinal Stem Ce…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) | 1 | 1 | 2 | Aging Cell 官方期刊主页。 | [查看档案](labs/Aging%20Cell%20%28Wiley%29.md) |
 | American College of Sports Medicine (ACSM) | [Official Site](https://www.acsm.org/) | [American College of Sports Medicine position …](https://pubmed.ncbi.nlm.nih.gov/17277604/) | 1 | 1 | 2 | ACSM 官方运动补液与电解质指南发布机构（PMID 17277604） | [查看档案](labs/American%20College%20of%20Sports%20Medicine%20%28ACSM%29.md) |
 | American Journal of Psychiatry | [web](https://psychiatryonline.org/journal/ajp) | [Sleep-related penile tumescence as a function…](https://pubmed.ncbi.nlm.nih.gov/168790/) | 1 | 1 | 3 | 发表 Karacan 1975 跨全年龄段 NPT 奠基研究 | [查看档案](labs/American%20Journal%20of%20Psychiatry.md) |
 | American Physiological Society | [Society Publisher](https://journals.physiology.org/) | [Accurate comparison of wearables requires con…](https://pmc.ncbi.nlm.nih.gov/articles/PMC12701519/) +2 | 2 | 3 | 4 | Journal of Applied Physiology 与 AJP Heart 出版商 | [查看档案](labs/American%20Physiological%20Society.md) |
@@ -124,7 +127,7 @@
 | Lund University | [Research Portal](https://portal.research.lu.se/) | [Sedentary behavior, physical activity, and ca…](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) | 1 | 1 | 2 | Scania Targeted Health Dialogues 研究主力机构仓储 | [查看档案](labs/Lund%20University.md) |
 | Maastricht University CRIS | [maastrichtuniversity.nl](https://cris.maastrichtuniversity.nl/) | [Sedentary behaviour and cardiometabolic healt…](https://pubmed.ncbi.nlm.nih.gov/40483777/) +1 | 1 | 2 | 3 | — | [查看档案](labs/Maastricht%20University%20CRIS.md) |
 | Metabolic Syndrome and Related Disorders | [期刊官网](https://home.liebertpub.com/publications/metabolic-syndrome-and-related-disorders/167) | [Prevalence of Optimal Metabolic Health in Ame…](https://pubmed.ncbi.nlm.nih.gov/30484738/) | 1 | 1 | 3 | Mary Ann Liebert 旗下代谢综合征研究期刊 | [查看档案](labs/Metabolic%20Syndrome%20and%20Related%20Disorders.md) |
-| Peking University | [Peking University](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | 北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构 | [查看档案](labs/Peking%20University.md) |
+| Peking University | [Official Website](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | 北京大学官方主页。 | [查看档案](labs/Peking%20University.md) |
 | PLOS Medicine | [PLOS Medicine](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | PLOS 医学旗舰开放获取期刊，发表 Luo et al. (2026) UK Biobank 腕部加速度计睡眠分期研究 | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Analyzing changes in respiratory rate to pred…](https://pmc.ncbi.nlm.nih.gov/articles/PMC7728254/) +2 | 1 | 3 | 2 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
 | Queen Mary University of London | [qmul.ac.uk](https://www.qmul.ac.uk/) | [Vitamin D supplementation to prevent acute re…](https://pubmed.ncbi.nlm.nih.gov/39993397/) +1 | 1 | 2 | 3 | BMJ 2017 个体数据汇总主导机构 | [查看档案](labs/Queen%20Mary%20University%20of%20London.md) |
@@ -145,3 +148,4 @@
 | Washington University School of Medicine | [medicine.wustl.edu](https://medicine.wustl.edu/) | [Nicotinamide mononucleotide increases muscle …](https://pubmed.ncbi.nlm.nih.gov/33888596/) | 1 | 1 | 3 | Science 2021 NMN 人体临床试验主导机构 | [查看档案](labs/Washington%20University%20School%20of%20Medicine.md) |
 | World Health Organization | [who.int](https://www.who.int/) | [Physical activity & sedentary behaviour recom…](https://www.who.int/news-room/fact-sheets/detail/physical-activity) +1 | 2 | 2 | 6 | Lancet 2019 资助与指南制定机构 | [查看档案](labs/World%20Health%20Organization.md) |
 | Yale School of Medicine | [University Portal](https://medicine.yale.edu/) | [Observational study protocol for an arrhythmi…](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149124/) | 1 | 1 | 2 | WHOOP 房颤通知 WARN 研究合作医疗中心 | [查看档案](labs/Yale%20School%20of%20Medicine.md) |
+| 四川大学华西医院 (West China Hospital, Sichuan University) | [Official Website](https://www.wchscu.cn/) | [Dietary Hercynine Protects Intestinal Stem Ce…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) +1 | 1 | 2 | 2 | 四川大学华西医院。 | [查看档案](labs/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%8E%E8%A5%BF%E5%8C%BB%E9%99%A2%20%28West%20China%20Hospital%2C%20Sichuan%20University%29.md) |

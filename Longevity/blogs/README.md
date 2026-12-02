@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | 蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸 | Aging Cell (West China Hospital, Sichuan University) | 2 | 有来源缺口 | [查看导读](%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md) |
 | 2026-11-26 | Replay: On Food as Medicine (2020) | The a16z Show (a16z Podcast) | 6 | 有来源缺口 | [查看导读](Replay_%20On%20Food%20as%20Medicine%20%282020%29.md) |
 | 2026-11-26 | Physical Activity May Mitigate Midlife Cardiovascu… | BMC Primary Care (Lahti et al., 2026) | 1 | 有来源缺口 | [查看导读](Physical%20Activity%20May%20Mitigate%20Midlife%20Cardiovascular%20Risks%20Linked%20to%20Sedentary%20Behavior%20%28BMC%20DOI_%2010.1186_s12.md) |
 | 2026-11-22 | @qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立 | AIS Sports Supplement Framework · ISSN (2017) · ACSM (2007) | 4 | 有来源缺口 | [查看导读](%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md) |

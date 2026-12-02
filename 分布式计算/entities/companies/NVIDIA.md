@@ -1,0 +1,98 @@
+# NVIDIA
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：🏢 公司与产业主体 (Companies)
+- 核心定位与说明：—
+- 关联账号与官方入口：—
+
+<!-- curated-profile:begin -->
+## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）
+
+> [!IMPORTANT]
+> 核心分权格局（三台计算机架构 × Research 并行实验室）：NVIDIA 的物理 AI 版图按三台计算机切分为三条独立商业 P&L 线与五大研究分支——训练与开源模型软件底座（[Kari Briski](https://blogs.nvidia.com/blog/author/kbriski/) 主抓企业软件与 Nemotron 工具链）、Omniverse / Cosmos 仿真与世界模型底座（[Rev Lebaredian](https://x.com/RevLebaredian) 管第二台计算机物理仿真、[Ming-Yu Liu](https://mingyuliu.net/) 管 Cosmos 世界基础模型）、Jetson (Orin/Thor) 端侧商业生态（[Deepu Talla](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Deepu%20Talla.md) 统筹 P&L，[Murali Gopalakrishna](#0-机器人与物理-ai-组织架构与信源矩阵20252026-核实层级)、[Spencer Huang](https://developer-blogs.nvidia.com/author/shuang/)、[Amit Goel](https://blogs.nvidia.com/blog/author/agoel/) 分工推进工业客户、SDK 产品化与安全生态）；研发侧则由 NVIDIA Research 下设 [GEAR](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md)、DIR（Cosmos）、[LPR](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NVIDIA%20LPR%20Lab.md)、SRL 与 ASPIRE 五大实验室并行突破。
+
+| 层级与板块 | 核心负责人 | 核实头衔（2025–2026） | 核心职责与代表项目 | 与他组边界及对应信源 |
+| --- | --- | --- | --- | --- |
+| 商业产品与端侧生态（P&L） | [Deepu Talla](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Deepu%20Talla.md) | VP of Robotics and Edge AI | 统筹 Jetson（Orin/Thor）、Isaac 商业软件平台与 Metropolis，主抓开发者生态与边缘芯片出货 | 管商业战略与第三台计算机生态，不直接带基础算法实验室；主源 [X @deeputalla](https://x.com/deeputalla) / [UT Austin](https://ece.utexas.edu/people/alumni/deepu-talla)（probation），协同 [Robotics Blog RSS](https://blogs.nvidia.com/blog/category/robotics/feed/) |
+| 商业产品与端侧生态（P&L） | Murali Gopalakrishna | GM of Robotics & Autonomous Machines | 主导工业制造生态落地（如联合 FANUC 推进产线物理 AI） | 偏工业客户与系统集成交付；已在信源库登记（probation），经 NVIDIA 官方公告与开发者博客巡检跟踪 |
+| 商业产品与端侧生态（P&L） | [Spencer Huang](https://developer-blogs.nvidia.com/author/shuang/) | Director of Product Management, Robotics | 统筹机器人软件栈产品化，打通 Isaac 仿真、合成数据与 GR00T 产品路线 | 负责科研成果向商用 SDK 转化；主源 [Developer Blog 作者页](https://developer-blogs.nvidia.com/author/shuang/)（probation）与 [Dev Blog RSS](https://devblogs.nvidia.com/feed/) |
+| 商业产品与端侧生态（P&L） | [Amit Goel](https://blogs.nvidia.com/blog/author/agoel/) | Head of Robotics Ecosystem & Edge AI Product | 负责 Jetson 产品线管理、Isaac 全球开发者社区与物理 AI 安全架构 | 聚焦硬件产品定义与开发者运营；主源 [NVIDIA Blog 作者页](https://blogs.nvidia.com/blog/author/agoel/)（probation） |
+| 仿真与数字孪生平台底座 | [Rev Lebaredian](https://x.com/RevLebaredian) | VP of Omniverse and Simulation Technology | 统筹 Omniverse、OpenUSD 与 Mega 蓝图，掌管第二台计算机仿真底座与 Isaac Sim 协同 | 管通用 3D 物理仿真与工业数字孪生，服务机器人也服务工厂；主源 [X @RevLebaredian](https://x.com/RevLebaredian) / [Blog 作者页](https://blogs.nvidia.com/blog/author/rlebaredian/)（probation） |
+| 软件与开源大模型底座 | [Kari Briski](https://blogs.nvidia.com/blog/author/kbriski/) | VP of Generative AI Software & Enterprise | 统筹企业级 AI 软件栈与 Nemotron 等开源模型工具链 | 支撑上层智能体与工厂推理软件接口；主源 [NVIDIA Blog 作者页](https://blogs.nvidia.com/blog/author/kbriski/)（probation） |
+| Research · 具身基础模型 | [Jim Fan (范麟熙)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Jim%20Fan.md) / [Yuke Zhu (朱玉可)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yuke%20Zhu.md) | GEAR Lab 联合负责人（Director & Distinguished Scientist） | 主导 Project GR00T（GR00T N1 / 1.7 / GR00T 2 WAM）、SONIC 全身控制与 RoboTTT | 主攻通用人形/跨本体基础模型与人类视频预训练；主源 [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md)（approved）、[X @DrJimFan](https://x.com/DrJimFan)、[yukezhu.me](https://yukezhu.me/)、[NVlabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVlabs.md) |
+| Research · 世界基础模型 | [Ming-Yu Liu (刘明宇)](https://mingyuliu.net/) | VP of Research | 领衔 Deep Imagination 组与 Cosmos 世界基础模型（视频预测与物理因果仿真） | 为机器人和自动驾驶提供通用世界预测底座；主源 [DIR Lab](https://research.nvidia.com/labs/dir/) / [mingyuliu.net](https://mingyuliu.net/) / [GitHub @mingyuliutw](https://github.com/mingyuliutw)（probation） |
+| Research · 视觉感知与加速 | [Jan Kautz](https://research.nvidia.com/person/jan-kautz) | VP of Learning and Perception Research (LPR) | 领衔 LPR Lab，主攻多模态 VLM（Eagle/NVILA）、感知解码加速（VFlash）与视觉规划 | 偏视觉感知、VLM 与系统 1 推理加速；主源 [NVIDIA LPR Lab](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NVIDIA%20LPR%20Lab.md) / [Jan Kautz](https://research.nvidia.com/person/jan-kautz)（probation） |
+| Research · 西雅图机器人实验室 | [Yashraj Narang](https://research.nvidia.com/person/yashraj-narang) / [Ankur Handa](https://research.nvidia.com/person/ankur-handa) / [Fabio Ramos](https://research.nvidia.com/person/fabio-ramos) / [Stan Birchfield](https://research.nvidia.com/person/stan-birchfield) | SRL 管理与核心首席科学家团队 | 主导 Isaac Lab、Newton 神经动力学、接触丰富灵巧操作与 Sim-to-Real | 聚焦底层物理仿真器、力控装配与控制算法；主源 [SRL Lab](https://research.nvidia.com/labs/srl/) 与四位核心成员官网入口（probation） |
+| Research · 自主系统规划 | [Marco Pavone](https://research.nvidia.com/person/marco-pavone) | ASPIRE 研究组负责人 | 统筹自动驾驶、四足与人形机器人的长视野闭环推理与规划 | 偏运动规划、导航与决策安全边界；主源 [ASPIRE Group](https://research.nvidia.com/labs/aspire/) / [Marco Pavone](https://research.nvidia.com/person/marco-pavone)（probation） |
+
+### 2025–2026 关键人事进出与排错核实
+
+| 主体 / 人员 | 变动节点与现状核实 | 原 NVIDIA 关联与承接方 | 信源登记状态 |
+| --- | --- | --- | --- |
+| [Dieter Fox](https://allenai.org/team/dieter-fox) | 已离任：2025 年 7 月离开服务近 8 年的 NVIDIA，转任 Allen Institute for AI (Ai2) Senior Research Director 统筹开源机器人基础模型（保留 UW 教职） | 原 NVIDIA Seattle Robotics Lab（SRL）创始主任；SRL 现由 Yashraj Narang、Ankur Handa、Fabio Ramos、Stan Birchfield 团队承接 | 个人主页 `allenai.org/team/dieter-fox` 纳入 `probation` 视角跟踪 |
+| [Sanja Fidler](https://www.cs.utoronto.ca/~fidler/) 与 Zan Gojcic | 已离任：2026 年 8 月离职联合创办物理 AI 世界模型初创公司 [Veeda AI](https://www.veeda.ai)（种子轮融资 \$90M） | Sanja Fidler 原任 NVIDIA VP of AI Research / 多伦多 Spatial Intelligence Lab 负责人；Zan Gojcic 原任苏黎世研究总监 | `Veeda AI`（`veeda.ai`）与 `Sanja Fidler` 均已纳入 `probation` 视角跟踪并绑定分拆关系 |
+| Gerard Medioni | 排错核查：外部对话偶被误传为英伟达高管，经核实任职于 Amazon AI 与 USC，并非 NVIDIA 机器人线负责人 | 无 NVIDIA 机器人业务隶属 | 不纳入 NVIDIA 信源簇 |
+
+### 信源分层与持续跟踪口径
+
+- 母体公司法定与官方发布簇（`approved` / `data`）：`NVIDIA`（CIK `0001045810`）聚合法定 SEC 披露、官方官网、`blogs.nvidia.com/blog/category/robotics/feed/`、Developer Blog RSS（`devblogs.nvidia.com/feed/`）与 GitHub `@NVIDIA`。
+- 研究分支与高管视角簇（`approved` / `probation` / `lens`）：[NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) 已达 `approved`；[NVIDIA LPR Lab](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NVIDIA%20LPR%20Lab.md)、[NVlabs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVlabs.md)、DIR、SRL、ASPIRE 及上述 11 条组织板块核心负责人、离任分拆主体均已通过组织血统进入 [信源库](../../../研究工具与信源/信源库.md) `probation` 观测池，按每日巡检积累实证后晋升。
+<!-- curated-profile:end -->
+
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- ← Cerebras Systems Inc. · 竞争 / 对标（rule_verified/verified）
+- ← [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research（decision1_verified/verified）
+- ← [NVIDIA LPR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20LPR%20Lab.md) · 任职 / 隶属 · Research（rule_verified/verified）
+- ← Johan Bjorck · 任职 / 隶属 · 核心研究员（rule_verified/verified）
+- → [Factory](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
+- ← [光轮智能（Lightwheel）](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- → [星动纪元](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83.md) · 合作 / 联合研发 · Dexterous hand / humanoid demo hardware（decision1_verified/verified）
+- ← Zhiqi Li · 任职 / 隶属（rule_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 创立 · Co-founder [1993-04-05..至今]（rule_verified/verified）
+- ← Harvey C. Jones · 任职 / 隶属 · Chair of the Board (since 2026-11-11); Director since 1993 [1993-01-01..至今]（rule_verified/verified）
+- ← [NVIDIA Seattle Robotics Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · 任职 / 隶属 · Research Lab（rule_verified/verified）
+- ← [Neil Ashton](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Neil%20Ashton.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 供应 / 服务（rule_verified/verified）
+- → Disney Research · 合作 / 联合研发 · Newton联合发起（decision1_verified/verified）
+- ← [Yuke Zhu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yuke%20Zhu.md) · 任职 / 隶属 · 共同导师（rule_verified/verified）
+- ← [Arista Networks](../companies/Arista%20Networks.md) · 竞争 / 对标 · NVLink / Spectrum-X Scale-Up 与后端互联 · AI backend Scale-Up and Scale-Out networking（rule_verified/verified）
+- ← [Nikita Rudin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Nikita%20Rudin.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- ← NVentures · 任职 / 隶属 · Corporate Venture Arm（rule_verified/verified）
+- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+- → [Mercor](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 任职 / 隶属 · President, CEO & Board Director [1993-04-05..至今]（rule_verified/verified）
+- ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）
+- ← Colette M. Kress · 任职 / 隶属 · EVP & CFO (Interim CEO 2026-11-11..2026-11-22) [2013-09-01..至今]（rule_verified/verified）
+- ← [Kaushil Kundalia](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kaushil%20Kundalia.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
+- → UCSD · 合作 / 联合研发 · Vesta（rule_verified/verified）
+- → UIUC · 合作 / 联合研发 · Vesta（rule_verified/verified）
+- → [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
+- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)
+
+2026-12-01 · 来源：NuvaCore · Sequoia Capital · TechCrunch · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md) · [微信原件](../../../../raw/bd0a09c1130e8bc159470931a8c31be9672408addf4fe19a71a23f835f643ed8) · 固定版本 `digest-material-bd0a09c1130e8bc159470931a8c31be9672408addf4fe19a71a23f835f643ed8@1`
+
+> 今年 11 月，Bloomberg 的 Mark Gurman 问 Gerard Williams III，离开苹果后第一次做芯片公司，有哪些事是他过去做工程师时没做过的。Williams 当时列举了几件：找钱、签芯片设计软件协议、招人，再让这些人围绕同一个产品目标工作。
+
+> 11 月，Gerard Williams III 在 Bloomberg 的访谈里回忆，离开苹果后第一次做芯片公司，他发现工程图纸之外还有一长串事要做：融资、签芯片设计软件协议、招人，再让不同专业的工程师围绕同一款产品工作。2019 年，他离开苹果创办 Nuvia；不到两年后，高通宣布以约 14 亿美元收购这家公司。如今，Williams 又在搭一支芯片团队，这次的目标是为 AI 数据中心做通用 CPU。
+
+
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Bloomberg Tech / Power On 2026-11-14 专访（40 分钟音频）及 Bloomberg 付费原文尚未提供可抓取的完整逐字稿，Gerard Williams III 关于首次离开苹果后筹资、签 EDA 协议等细节仅核对到节目摘要及触发稿转述。 [线索](https://podcasts.apple.com/gb/podcast/weekend-listen-apples-former-chief-chip-architect-on/id1611767434?i=1000801895131)（关联：[《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)）
+- `not_disclosed`：NuvaCore 首款芯片目前处于早期设计阶段（very early in chip design phase），官方未披露具体晶圆代工厂（Foundry）、制程节点、WarpCore 微架构实物/仿真基准测试（SPEC CPU / Geekbench）、最终指令集授权细节、计算芯粒与整颗处理器 SKU 的交付取舍及流片（tape-out）时间表。（关联：[《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)）
+- `not_disclosed`：本次逾 2 亿美元 A 轮融资（Coatue 领投、Arm 拟战略参投、目标估值超 22 亿美元）尚处于敲定交割阶段，Arm 的具体出资额、与 NuvaCore 的技术合作条款以及是否存在任何具名云厂商采购承诺均未公开披露。（关联：[《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)）
+
+- [《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)：已穿透 NuvaCore 官方系列公告与管理层页面、Sequoia Capital 合伙人 Konstantine Buhler 投资专栏、TechCrunch 专访及 Apple Podcasts 平台上的 Bloomberg Tech / Power On 节目元数据（Mark Gurman 专访 Gerard Williams III），并交叉比对本工作台既有 Qualcomm / Nuvia（\$1.4B 收购及 Oryon CPU）实体档案。Bloomberg 音频完整逐字稿与付费全文暂无法直读，NuvaCore 芯片制程、代工方、指令集细节、跑分实测及流片时间表等未披露字段已按 unavailable / not\_disclosed 诚实记录。

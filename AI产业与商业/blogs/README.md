@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件 | Aries Global & TechCrunch (via General Catalyst CVF) | 7 | 有来源缺口 | [查看导读](AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md) |
 | 2026-12-01 | Why Great Founders Obsess Over Every Dollar | David Senra (Founders Podcast) · Carl Pei 母访谈完整逐字稿 | 2 | 有来源缺口 | [查看导读](Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md) |
 | 2026-11-30 | AI investor: “I don’t want an AI culture” | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md) |
 | 2026-11-29 | Taking On Apple & Building a Cult Following \| Carl… | David Senra (Founders Podcast) | 1 | 有来源缺口 | [查看导读](Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md) |

@@ -3,11 +3,22 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构
+- 核心定位与说明：北京大学官方主页。
 - 关联账号与官方入口：
-  - Peking University（Peking University）：[机构／作者主页](https://www.pku.edu.cn/) · 登记对象 `digest-publisher-b26f74c5b62bab05aa1d448f` — 北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构
+  - Official Website（Peking University）：[机构／作者主页](https://www.pku.edu.cn/) · 登记对象 `digest-publisher-b26f74c5b62bab05aa1d448f` — 北京大学官方主页。
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+<!-- curated-profile:begin -->
+## 机构概况
+- 主体定位：北京大学（Peking University，官网 [pku.edu.cn](https://www.pku.edu.cn/)），依托前沿计算研究中心（CFCS）等机构长期布局具身智能、三维感知与灵巧操作研究。
+- 产学研关联：前沿计算研究中心助理教授、具身感知与交互实验室（EPIC Lab）负责人王鹤创办银河通用（Galbot），并与清华大学弋力团队合作提出 Humanoid-GPT 与 ALV 等人形全身控制框架。
+<!-- curated-profile:end -->
+
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- ← [Galbot (银河通用)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [@BowTiedPhys (BowTiedPhys)："You need 8 hrs" was reductionist sleep advice](../../blogs/%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md)
 
@@ -21,7 +32,7 @@
   > ## 1. Introduction Sleep is a fundamental human behavior that plays a critical role in overall health and wellbeing. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

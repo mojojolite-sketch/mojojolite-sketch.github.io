@@ -13,7 +13,7 @@ Ziming Liu（刘子鸣）为清华大学人工智能学院（College of AI, Tsin
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [MetaCircle AI](../companies/MetaCircle%20AI.md) · 任职 / 隶属 [2026-11-30..至今]（rule_verified/verified）
-- → Tsinghua University · 任职 / 隶属（rule_verified/verified）
+- → [Tsinghua University](../labs/Tsinghua%20University.md) · 任职 / 隶属（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

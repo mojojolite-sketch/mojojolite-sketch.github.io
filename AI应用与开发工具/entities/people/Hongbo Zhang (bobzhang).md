@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [IDEA研究院 (International Digital Economy Academy)](../people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) · 任职 / 隶属 · Chief Scientist, Fundamental Software Center（rule_verified/verified）
-- → Bloomberg · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Bloomberg](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/labs/Bloomberg.md) · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

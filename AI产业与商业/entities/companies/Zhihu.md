@@ -19,7 +19,7 @@
 
 - ← 快手 · 投资 / 领投（rule_verified/verified）
 - ← 李大海 · 任职 / 隶属 · Non-Executive Director (Former CTO)（rule_verified/verified）
-- ← 腾讯 · 投资 / 领投（rule_verified/verified）
+- ← [腾讯](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/%E8%85%BE%E8%AE%AF.md) · 投资 / 领投（rule_verified/verified）
 - → 天津砺思星深 · 投资 / 领投 · RMB 1.5B [2026-10-21..至今]（rule_verified/verified）
 - ← 李朝晖 · 任职 / 隶属 · Non-Executive Director [2015-09-01..至今]（rule_verified/verified）
 - → 面壁智能 · 投资 / 领投 · Angel Lead（rule_verified/verified）

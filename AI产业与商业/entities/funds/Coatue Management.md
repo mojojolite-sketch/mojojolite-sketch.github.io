@@ -3,9 +3,14 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：Philippe Laffont 于 1999 年创立的一二级市场科技投资机构（公开覆盖估测管理资产约 700 亿至 900 亿美元以上量级），积累逾十年数据科学工程底座与全量历史交易/未投决策笔记。
+- 核心定位与说明：本轮逾 2 亿美元 A 轮融资领投机构
 - 关联账号与官方入口：
-  - Official Site（Coatue Management）：[机构／作者主页](https://www.coatue.com/) · 登记对象 `digest-publisher-60c7b0404251c9f3527e4139` — Philippe Laffont 于 1999 年创立的一二级市场科技投资机构（公开覆盖估测管理资产约 700 亿至 900 亿美元以上量级），积累逾十年数据科学工程底座与全量历史交易/未投决策笔记。
+  - Official Site（Coatue Management）：[机构／作者主页](https://www.coatue.com/) · 登记对象 `digest-publisher-60c7b0404251c9f3527e4139` — 本轮逾 2 亿美元 A 轮融资领投机构
+
+<!-- curated-profile:begin -->
+- 基本信息：总部位于美国纽约的科技产业对冲基金与成长型私募投资机构，由 Philippe Laffont 与 Thomas Laffont 联合管理，在公私市场重仓人工智能算力、半导体与云基础设施。
+- 产业投资特征：近年来极少出手早期轮次，但在 2026 年 11 月 30 日罕见领投成立仅八个月的 CPU 初创公司 NuvaCore 逾 2 亿美元 A 轮融资（目标估值超 22 亿美元），联合创始人 Thomas Laffont 并将于交割后亲自进入 NuvaCore 董事会，押注 Agentic AI 时代数据中心 CPU 的结构性需求回升。
+<!-- curated-profile:end -->
 
 ## 1. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 

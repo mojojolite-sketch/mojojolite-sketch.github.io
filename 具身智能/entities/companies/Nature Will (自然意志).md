@@ -20,7 +20,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [光轮智能（Lightwheel）](../companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 供应 / 服务 [2026-10-16..至今]（rule_verified/verified）
-- → Tsinghua University · 合作 / 联合研发 · HandsOn (arXiv:2610.26765) · joint\_research [2026-10-19..至今]（rule_verified/verified）
+- → [Tsinghua University](../labs/Tsinghua%20University.md) · 合作 / 联合研发 · HandsOn (arXiv:2610.26765) · joint\_research [2026-10-19..至今]（rule_verified/verified）
 - ← [王旭佩](../people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md) · 任职 / 隶属 [2026-01-08..至今]（rule_verified/verified）
 - ← 真格基金 (ZhenFund) · 投资 / 领投 [2026-04-27..至今]（rule_verified/verified）
 - ← 五源资本 (5Y Capital) · 投资 / 领投 [2026-07-19..至今]（rule_verified/verified）

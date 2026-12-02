@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Tsinghua University · 任职 / 隶属 · laboratory（rule_verified/verified）
+- → [Tsinghua University](../labs/Tsinghua%20University.md) · 任职 / 隶属 · laboratory（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -24,7 +24,7 @@
 - → [OpenAI](../companies/OpenAI.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
 - ← Jason Wei · 任职 / 隶属 · Chief Scientist（rule_verified/verified）
 - ← [Jacob Cole](../people/Jacob%20Cole.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
-- ← General Catalyst · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- ← [General Catalyst](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/General%20Catalyst.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Osvald Nitski · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Brendan Foody](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Brendan%20Foody.md) · 创立 · Co-founder & CEO [2023-04-01..至今]（rule_verified/verified）
 - ← Felicis · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
