@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | 2026具身智能年度复盘：数据与部署走向融合 | Core Matter (Michelle Sun) | 3 | 有来源缺口 | [查看导读](2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%B9%B4%E5%BA%A6%E5%A4%8D%E7%9B%98%EF%BC%9A%E6%95%B0%E6%8D%AE%E4%B8%8E%E9%83%A8%E7%BD%B2%E8%B5%B0%E5%90%91%E8%9E%8D%E5%90%88.md) |
 | 2026-12-01 | 瑞芯微没怎么推，但我赌RK3572会爆 | 瑞芯微电子（Rockchip）官网 · 上交所投资者关系 · Firefly | 7 | 有来源缺口 | [查看导读](%E7%91%9E%E8%8A%AF%E5%BE%AE%E6%B2%A1%E6%80%8E%E4%B9%88%E6%8E%A8%EF%BC%8C%E4%BD%86%E6%88%91%E8%B5%8CRK3572%E4%BC%9A%E7%88%86.md) |
 | 2026-12-01 | Real2Sim2Real圆桌：大模型能接管仿真与规划，但灵巧操作仍卡在数据、物理直觉与硬件惯量 | Origami Robotics (Dexterity Night in SF) | 8 | 有来源缺口 | [查看导读](Real2Sim2Real%E5%9C%86%E6%A1%8C%EF%BC%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%BD%E6%8E%A5%E7%AE%A1%E4%BB%BF%E7%9C%9F%E4%B8%8E%E8%A7%84%E5%88%92%EF%BC%8C%E4%BD%86%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E4%BB%8D%E5%8D%A1%E5%9C%A8%E6%95%B0%E6%8D%AE%E3%80%81%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E4%B8%8E%E7%A1%AC%E4%BB%B6%E6%83%AF%E9%87%8F.md) |
 | 2026-12-01 | DASH：快慢解耦击穿 VLA 延迟瓶颈，人形机器人 “分层扩容” 的路径跑通了？ | XPENG Robotics · University of Washington (arXiv:2611.11854) | 2 | 有来源缺口 | [查看导读](DASH%EF%BC%9A%E5%BF%AB%E6%85%A2%E8%A7%A3%E8%80%A6%E5%87%BB%E7%A9%BF%20VLA%20%E5%BB%B6%E8%BF%9F%E7%93%B6%E9%A2%88%EF%BC%8C%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E2%80%9C%E5%88%86%E5%B1%82%E6%89%A9%E5%AE%B9%E2%80%9D%20%E7%9A%84%E8%B7%AF%E5%BE%84%E8%B7%91%E9%80%9A%E4%BA%86%EF%BC%9F.md) |
