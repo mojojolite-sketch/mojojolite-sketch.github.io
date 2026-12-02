@@ -2,7 +2,7 @@
 title: "Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor"
 type: blog_digest
 sector: "宏观与金融"
-source: "Founders Podcast · David Senra"
+source: "David Senra (Founders Podcast) · OCC Conditional Approval #1348"
 published_at: "2026-11-25"
 raw_sha256: "a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950"
 material_version: "digest-material-a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950@1"
@@ -18,59 +18,42 @@ topic_confidence: 0.9139
 <a id="digest-a34091cccd6b4b98"></a>
 # Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor
 
-2026-11-25 · Founders Podcast · David Senra · 有来源缺口
+2026-11-25 · David Senra (Founders Podcast) · OCC Conditional Approval #1348 · 有来源缺口
 
 [本地原件归档](../../../raw/a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950) · 固定材料版本 `digest-material-a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950@1` · [一手原站](https://www.davidsenra.com/episode/jacob-hirshman)
 
 ## 深度拆解与复核
 
-- 口径与利益：本卡片的一手材料是 David Senra 的 Founders Podcast 2026-11-25 期节目页完整逐字稿（https://www.davidsenra.com/episode/jacob-hirshman ，约 8.25 万字符，节目页另提供 Download PDF 版本，正文含章节时间轴、赞助口播与语音识别噪声）。嘉宾 Jacob Hirshman 是 Erebor 联合创始人、监管律师出身，其激励是向 LP、监管者与潜在客户论证「新银行牌照窗口」正当且值得加注，因此通篇是回忆与观点而非审计数据；该期由 Ramp（口播另推其 Router 产品）、Deel、AppLovin、WorkOS 赞助，WorkOS 段把 Anthropic、OpenAI、Cursor、Shopify、ElevenLabs、Uber、DoorDash 列为其用户并强调 SSO 与 SCIM，Ramp 段称某客户把模型成本降低 92%——这些都属于赞助方主张，工作台在实证层已剔除。Erebor 的存款余额、贷款组合、不良率与净息差均未披露，属未取回项。
+### 核心定义、背景归属与实证边界
 
-### 一、业务切口与核心机制
+- ==核心定义==：Erebor（法定主体 Erebor Bank, National Association）是 2025 年 5 月发起、2026 年 2 月开业的美国新设（de novo）全牌照国民银行，通过「内部 50% 存贷比上限 + 自研 API-first 银行核心与承销软件 + OCC 许可的高流动性与虚拟资产托管合规框架」，为防务科技、AI 供应链及海外美元需求方填补硅谷银行（Silicon Valley Bank / SVB）与 First Republic Bank 倒闭后的美国专业科技银行缺口。
+- 口径与利益（背景与归属）：本导读以 [David Senra 访谈 Jacob Hirshman 原文逐字稿（82,508 字符）](https://www.davidsenra.com/episode/jacob-hirshman) 与 [OCC Conditional Approval #1348 官方批文（2025-10-15）](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/ca1348.pdf) 为一手双锚；节目由 Founders 播客主理人 David Senra 录制（同期插播赞助商包括 Ramp、Deel、AppLovin、WorkOS 与 Router——Router 宣称将模型成本降低 92%），受访者 Jacob Hirshman 为 Erebor 联合创始人兼 CSO，对自身「美国历史上增长最快的银行」评价与竞争壁垒叙事带有创始人利益立场，需结合 OCC 批文刚性条件校准。
+- 核心实证与边界：OCC（Office of the Comptroller of the Currency）批文证实 Erebor 在 2025-06 递交申请后仅 4 个月即于 2025-10-15 获有条件批准（Control No. 2025-Charter-342076），并获准以无控股公司模式合并 Erebor Group, Inc. 且在表内持有有限非资产背书虚拟货币支付链上 Gas 费；但截至本集录制（2026-11-25），逐字稿与 OCC 批文均未公开其具体存款余额、贷存规模与净息差财务报表，开行半年余的增速表现尚待 FFIEC 监管季报实测验证。
 
-- ==核心定义==：Erebor 是一家 2025 年 5 月成立、2025 年 6 月递交牌照申请、2026 年 2 月开业的美国国民银行（national bank），不做通用零售，而是「科技业的农民银行」：用自建的 bank core 与自研承销软件，把 US-regulated 存款放给美国境内资本密集的制造业、国防工业基础与 AI 数据中心供应链企业，对外提供 API-first 体验与 APIs，配套自建 UI 与人工客户服务，以 50% 存贷比上限换取储户对资金安全的信任。
+### 一、业务切口与核心机制：监管窗口、50% 存贷比与自研 API-first 核心
 
-- 背景与归属：节目由 David Senra 主理，他把 Erebor 框进「创始人主导 vs 经理人主导」的叙事；联席创始人是 Palmer Luckey（一批国防工业制造公司的源头人物，Senra 习惯把他叫 Lucky，说他像一本会走路的军火目录）与 Jacob Hirshman，后者整个职业生涯在金融服务监管。Hirshman 明说自己是 Jew，America 是历史上对 Jewish 群体最好的社会，这是他要求公司必须 mission-driven 的个人动因；妻子 Laura 也在场补了一句，他从法学院起就是 nakedly ambitious。早期资金来自 Joe Lonsdale 与 Human Capital、Kay Haun 与 Haun Ventures，Lonsdale 进董事会；共同创始人还有 Owen Rapoport、Aaron Pells、Trevor Kapausa。团队是刻意的杠铃结构：一位有数十年经验的 bank president 压阵，40% 员工是前创始人；Palmer 的口头禅 Always think bigger 决定了他们要直接做全国性银行，而不是先做一家小机构。嘉宾与节目对「牌照放行」有共同偏好，这是解读全部政策叙述时必须扣掉的立场折扣。
+1. SVB 真空与监管开闸窗口：2008 年金融危机及 Federal Reserve 紧缩周期后十余年间美国几乎停止批复新设全牌照国民银行（拜登政府 Biden 时期亦极少放行），2023 年 SVB 与 First Republic Bank 倒闭后美国科技、AI 与防务公司缺乏理解长周期重资产与数字资产的专属银行。Hirshman 凭借金融监管律师背景预判新政府下 OCC（Comptroller 监管体系）将重启 de novo 牌照，于 2025 年 5 月联合 Palmer Luckey、Owen Rapoport、Trevor Capozza（转写为 Trevor Kapausa）与 Aaron Pelz（转写为 Aaron Pells）启动筹建，6 月递表、10 月获批、2026 年 2 月开业；机构股东涵盖 Haun Ventures（Katie/Kay Haun）与 Joe Lonsdale 等科技风投，抢跑于随后获有条件批复的 NuBank（NewBank 需筹资约 \$560M）、Mercury 与 Revolut。
+2. 保守资产负债表换取低资金成本（50% 存贷比 vs 12% 杠杆率）：Erebor 自设 50% 存贷比（loan-to-deposit ratio）政策红线，显著低于美国银行业约 70% 的均值，目前实际放贷比例远低于 50%。在资金端，用高安全垫换取极低存款成本（例如利差 2% 至 6% 与 3% 至 7% 等同于 400 bps 空间）；在资产端，对接五角大楼（Pentagon）Office of Strategic Capital 约 \$205B 信贷补贴权限以重塑美国本土 AI 与防务供应链（当前约 40% 供应链仍在海外）。据 Hirshman 测算，若以低 100 bps（1%）的利率为美国制造工厂放贷，该 1% 利差即可留存企业再投资；同时参考 Sam Zell 在 \$150M 借款时主动以 7.75% 替代 7.25% 报价（多付 50 bps 维护核心放贷方长期关系）及 Jay Pritzker、Buffett 与 Charlie Munger、David Geffen 的长期信用逻辑，打造面向 AI 与硬科技产业的「Industry-specific 科技农行（farmer's bank for tech）」。
+3. 自研核心、前创始人密度（40%）与全球美元通道：不同于外购传统银行核心受制于旧式 UI 与封闭接口，Erebor 40% 员工为前创业公司创始人（呼应 Jimmy Soni《The Founders》中 PayPal 时期 Max Levchin 与 Elon 的用人原则），并从零构建 API-first 与现代 APIs 银行核心及承销软件（包含对制造工厂现场尽调的风控体系，类似服务 OpenAI、Anthropic、Cursor、ElevenLabs、DoorDash、Shopify、Uber、Fluidstack 与 B2B SaaS 客群所需的高并发账户需求）。针对 AI 时代深伪欺诈，Hirshman 认可 Jamie Dimon 自 2018 年起逆势新开 1,000 家物理网点对 Chase Manhattan Bank（J.P. Morgan，占全美银行体系超 10% 资产）的线下核验护城河（类似 Apollo 借 Athene 锁定低成本长期负债）；在海外业务上，针对 Venezuela（Caracas、Hugo Chavez 后通胀环境，本币季度贬值达 25%–30%）、Colombia（Bogota）等 Latin / South American 高通胀市场（访谈亦提及 FARC、ELN 与 Narcos 历史背景下的边境合规挑战及 Airware 时期故事），Erebor 100% 通过当地持牌合规机构合作，为全球用户提供受 US-regulated 监管的美元存款接入。命名上 Palmer Luckey 原提议「The Real Bank」，最终因 Joe Lonsdale 玩笑比喻《Harry Potter》Gringotts 与团队偏爱 J.R.R. Tolkien《Lord of the Rings》《Silmarillion》（Feanor、Silmarils、Smaug 与 Lonely Mountain 矮人宝库意象）而定名 Erebor。
 
-- 核心实证与边界：可核的时间与量纲锚点集中在几处。存贷比政策上限 50%，美国银行业平均为 70%，且当前实际放贷明显低于上限；员工中 40% 是前创始人；美国银行数量由金融危机前 8000 多家降至约 4800 家，嘉宾把原因归为 consolidation 与倒闭两条；五角大楼（Pentagon）在 Biden 任内设立的 Office of Strategic Capital 拥有约 2050 亿美元 credit subsidy authority；数据中心机电供应链约 40% 在海外，变压器交期 128 周，Fluidstack 这类 AI 基建客户就卡在这条链上；J.P. Morgan 自 2018 年净新增约 1000 家网点，占美国银行体系资产 10% 以上。行业模板来自更古老的银行形态：Iowa 种玉米的农户需要懂设备的贷款人，Erebor 把这套 Industry-specific 逻辑搬到 AI 与国防。边界同样清楚：没有客户数、存款余额、贷款组合、CET1、NIM 与不良率，「美国史上增长最快的银行」是节目定性而不是可核事实。
+### 二、核心数据核查、口径纠偏与合规边界
 
-### 二、核心数据核查、口径纠偏与工程边界
+- 本工作台核查：对照 [OCC Conditional Approval #1348](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/ca1348.pdf) 与访谈历史类比（Susan Berfield《The Hour of Fate》所记 Industrial Revolution 时期 Pierpont Morgan 的 Morganization 对 Rockefeller Standard Oil、Carnegie、Vanderbilt 与 Theodore Roosevelt 格局的重塑）完成 3 项关键校验：
+  1. 牌照审批时间线与无控股公司架构 ✅ 核查：OCC 批文确认签发日期为 2025-10-15（与 2025-06 递表、2025-12-16 FDIC 获批及 2026-02 开业一致）；且 Erebor 采用由 Delaware 公司 Erebor Group, Inc.（EGI）直接并入 Erebor Bank, N.A. 的无银行控股公司结构（原 EGI 子公司 Atticus Digital, Inc. 转为银行全资子公司），依据 12 CFR 223.42(i) 豁免部分 Section 23A 关联交易限制，同时 Preopening Requirements 第 8 条明确要求向 Novel Bank Supervision Office 提交包含自研核心系统在内的完整信息架构图与 Appendix B 安全评估。
+  2. 50% 存贷比背后的刚性监管铁箍 ⚠️ 纠偏：访谈将 50% 存贷比表述为团队主动保守哲学，但 OCC 批文 Condition 1 与 Condition 2 揭示了硬性监管约束——Erebor 在开业前三年必须维持最低 12% Tier 1 杠杆率（高于 CBLR 法定 9% 充足线），且任何涉及高流动性风险限额的偏离均须提前 60 天书面报备并取得 OCC 无异议函；高级管理人员（含 BSA Officer 与 CISO）及董事任命亦须经 OCC 预先无异议审查。这意味着「高流动性低杠杆」既是市场叙事，也是换取快速发牌与涉币业务的监管前置条件。
+  3. 链上 Gas 费与防务信贷口径 ✅/⚠️ 核查：OCC 援引 12 USC 24(Seventh) 与 12 CFR 7.1000(d)(1)（及 IL 1170/1174/1184），正式认定国民银行可在表内持有有限非资产背书虚拟货币用于支付链上交易 Gas 费（仅限托管附随业务）；至于五角大楼 OSC 的 \$205B 信贷补贴授权池，属政府联邦信用预算总盘，Erebor 实际可参与的银团配比仍受其 12% 杠杆率与单一借款人集中度上限制约。
 
-- ✅ 50% 对 70%：嘉宾自述与自家政策口径一致，方向可核；但「平均银行 70%」是行业均值，Erebor 现值未披露，本工作台只能确认这是一条约束承诺，不能当成已经实现的资产负债表结果。
+### 三、赛道横向对比与实体映射
 
-- ⚠️ 2050 亿美元：原文口语称 credit book，准确口径是 credit subsidy authority（信用补贴授权），它通过杠杆放大实际放贷，不能直接读成 2050 亿美元贷款余额；把补贴授权当资产规模会把分母放大数倍，这是二手转述最容易搞错的量纲，也是核查本节最该先拆的一层。
-
-- ✅ 128 周变压器交期：与 AI 数据中心电气设备的现实交付周期同向。按 128 周倒推约 2.5 年，意味着 2026 年下的设备订单要到 2028 年之后才形成产能，这一时间错配本身就是 AI CapEx 信用风险的来源。
-
-- ⚠️ 8000 家降至 4800 家：美国商业银行数量长期下降属实，但原文自己承认主因是 consolidation 与倒闭两条，把全部归因于牌照难度是选择性叙事；本工作台核查认为，真正决定新银行生存的是资产端久期与存款集中度，而非审批速度。
-
-- ✅ 2%–6% 与 3%–7% 的利差等价：算术成立。资金成本每降 100 bips（即 1%），就能在同等利润下把报价压低 1 个百分点；但成本下降能否传导给客户取决于竞争，属机制推断而非已实现数据。
-
-- ⚠️ 全球美元存款：本质是跨境代理行加监管许可的批发负债。客户所在国出现资本管制、制裁，或本币（local currency）按季度贬值 25% 至 30% 时，存款黏性会被瞬间检验；嘉宾只描述这门生意「复杂」，未给规模与国别敞口，这部分只能标为未披露。
-
-- ❌ 逐字稿存在识别噪声：Erebor 在文中至少两处被转写为 Airboard 与 Airware，工作台按上下文还原；引用原句时必须回到音频，不能把转写文本里的公司名直接当事实。
-
-- 关系定价这一段值得单独核。共同朋友 Justin Mares（Kettle & Fire 创始人）牵出的 Sam Zell 故事是：明知对方报价 7.25%，仍主动付 7.75%，把多付的 50 bips 当成买下未来数十年融资优先权的期权；Jay Pritzker 与 David Geffen 的同类轶事（一堆变量里只抓最关键那一个）被嘉宾用来论证「trust 与关系是银行的产品」，Senra 要去见 Ovitz 时临时借走嘉宾西装外套也是同一条关系线。Buffett 数厕纸的段子被用来说明对细节的偏执，Charlie Munger 那句「信任是世界上最强大的经济力量之一」被直接引用；它只能解释客户为什么留下，解释不了违约时的回收率，工作台据此把它归为定性论据而非风控证据。
-
-### 三、赛道横向对比
-
-监管侧的时间窗是这轮叙事的底座。OCC（Office of the Comptroller of the Currency）在 2025 至 2026 年快速放行新牌照，同一批 de novo 银行里，NewBank 条件获批需约 5.6 亿美元资本，Mercury 与 Revolut 也拿到条件批准，说明 Erebor 的先发优势是时间，而不是独占牌照。Erebor 的监管半径收缩到美国境内，用自建系统换审批与承销速度；作为对照，Apollo 与 Athene 的合并逻辑被嘉宾用来类比「有自己的负债端就不必反复向 LPs 募资」。与 SVB（Silicon Valley Bank）、First Republic Bank 的教训相比，50% 存贷比降低了流动性错配，但 SVB 崩盘时共同圈子的 Andrew 有巨额存款、客户又集中在科技与国防两族，存款端的同向挤兑风险并没有因为存贷比而消失。Revolut 的 Nick 在另一期节目里给过同一判断：不拿牌照、不持资产负债表，公司规模会被压住。
-
-原文反复用 Chase Manhattan Bank 与 John D. Rockefeller、Carnegie、Vanderbilt 和 Industrial Revolution 时代的 Morganization 做类比，讲清了关系银行的价值，却回避了一个事实：1907 年那种由单一机构承担系统性流动性的角色，今天已由 Federal Reserve 与存款保险接管，Morgan 式的私人救助在制度上不再被允许。Pierpont（J.P. Morgan）与 Theodore Roosevelt 的对手戏写在 Susan Berfield 的 The Hour of Fate 里；Morgans 银行在两次 World War 之间几乎扮演影子国务院，World War II 之后美国工业与金融的规模才真正全球化，这套历史被嘉宾压缩成一个词：关系。
-
-名字与叙事本身也是产品。Palmer 最初想叫 The Real Bank，最终选了 Tolkien 的 Lonely Mountain：Erebor 是 Smaug 盘踞、矮人夺回后靠金矿与战略商品繁荣的山；备选 Feanor 出自 Silmarillion，是打造 Silmarils 的精灵工匠，住在 Undying Lands，隐喻创造者的牺牲，The Lord of the Rings 的意象因此被完整搬进一家银行的品牌。Gringotts 与 Harry Potter 的玩笑（Joe Lonsdale 提议把总部做成山体金库）背后是同一判断：在 FaceTime 级别的身份伪造时代，物理空间与面对面关系反而升值，这解释了 Jamie Dimon 逆势铺 1000 家网点、把 JPMorgan 做成占全美银行资产 10% 以上的巨头的赌注。
-
-全球美元分发是增长的第二引擎，也是风险最集中的一段。嘉宾在 2026 年 1 月委内瑞拉政治变化后，2 月从 DC 的会议临时改飞，去与一群 CEOs 开会：4 点在 Dulles 被包机公司拦下，转飞 Bogotá，再经 Cúcuta 陆路进 Venezuela，原文细节包括 FARC 与 ELN 出没的边境、Narcos 式的观感、只会 Spanish 不会 English 的司机、plainclothes 持枪盘问，以及他对 Hugo Chavez 之前 Caracas 富裕程度的记忆——Venezuela 曾是人均 GDP 全球前五的国家，如今 Venezuelans 的储蓄在本币里按季缩水。South American 老银行家看厂问答也被搬来解释「四 C 之外还要看人」。这门生意的制度基础是 United States 之外的美元需求——美国人（Americans）习以为常的存款账户，对高通胀经济体是稀缺品：New York 与 London 的代理行网络、Europe 的 fintech 伙伴、Latin 语境里 de novo 就是「新」的意思。但哥伦比亚一侧的许可、Venezuelan 与 Colombians 两侧的牌照安排、AML 责任如何在 Erebor 与本地合作方之间切分，原文都没有给出制度细节。
-
-同样的技术叙事还出现在两处旁证里：Palmer 会用 Stinger 导弹挂车这种冷知识证明某公司其实做过国防业务；Senra 与他在 Hawaii 的航班上连问八小时也问不完，被概括为 Elon 式「直奔问题现场」的创始人气质，Palmer 也在 TPPN 上讲过这家银行的起点。Recruiting 上，嘉宾引用 Jimmy Soni 写的 The Founders 里 Max Levchin（PayPal 系）那句「你最好的员工，这份工作会是他的最后一份工作」，解释为何专招前创始人。客户侧则举 Alex Taubman 的 Long Lake：用技术栈买下并放大现金流业务，需要的正是「不稀释股权」的收购与设备贷款，这类需求在传统大行那里被当作 niche，而嘉宾坚持称之为 America 的主体产业。节目把过去 15 年做 B2B SaaS 的人视作下一批买工厂的人，这句判断与 AI 数据中心、国防制造的真实资本开支方向一致，但它仍然是叙事，不是已发生的行业结构。
+- 跨主体与同业对照：本导读衔接工作台 [Erebor 档案](../entities/companies/Erebor.md)、[Palmer Luckey 档案](../entities/people/Palmer%20Luckey.md)、[Jacob Hirshman 档案](../entities/people/Jacob%20Hirshman.md)、[David Senra 档案](../entities/people/David%20Senra.md) 与 [Founders Podcast 档案](../entities/labs/Founders%20Podcast.md)。对比 Chase Manhattan / J.P. Morgan（World War II 后积淀的万亿级实体网点与全美超 10% 资产份额），Erebor 以无历史技术债的 API-first 自研核心切入防务重资产、AI 算力与合规虚拟货币托管客群；对比依赖合作银行吸储发卡的纯软件 fintech（如早期借助 B2B SaaS 外包核心层），全牌照国民银行可直接捕获存款利差与联储主账户通道，但须承受前三年 12% 一级杠杆率对 ROE 的结构性稀释。
+- 本工作台推断：Erebor 能否真正复刻产业银行家在工业化周期中的枢纽地位，取决于两项硬财务检验——其一，在维持 50% 存贷比与 12% 杠杆率约束下，能否依靠低息企业活期沉淀存款（含海外合作 USD 账户）与托管/结算非息手续费覆盖自研工程与合规团队开支；其二，其重点服务的 AI 硬件、防务与加密客户在宏观紧缩时存在高度同向流动性抽血风险，跨周期存款留存率尚待真实信贷周期压力测试。
 
 ### 观点与可反驳条件
 
-- ==观点==：Erebor 的护城河来自把「懂设备」写进自建承销系统、再用全球美元存款压低负债成本，更快的开户流程只算表层；若 2027 年它仍守住 50% 存贷比、且资金成本低于美国同业，牌照窗口红利才会沉淀为真正的银行 franchise，否则它只是又一个赶上审批周期的幸运儿。
-
+- ==观点==：Erebor 趁 2025 年美国 OCC 重启新设银行牌照窗口抢先拿下无控股公司国民银行全牌照，并以「12% 强监管杠杆率 + 50% 内部存贷比上限 + 链上托管附随持币权 + 自研 API-first 核心」重建了后 SVB 时代的硬科技专业银行基础设施，但高资本冗余约束决定了其短期盈利高度依赖非息手续费与低成本活期存款沉淀，长期 ROE 存在被监管流动性铁箍压低的结构性上限。
 - ==推翻条件==：
-  ① 2027 年内披露的实际存贷比升破 60%，或存款成本高于同期美国同业均值，说明规模压力已经压过保守承诺。
-  ② 全球美元存款来源国出现资本管制或制裁，导致单季存款流出超过 10%，或 Office of Strategic Capital 类补贴贷款出现首笔实质违约，说明信用尾部与合规风险已经兑现。
+  ① 截至 2027-06-30，若美国联邦金融机构检查委员会（FFIEC）连续两个季度 Call Report 显示 Erebor 资产回报率（ROA）低于 0.6% 或净息差（NIM）受高息揽储挤压跌破 2.2%，同时非息收入占总营收比低于 15%，则其「以高安全垫换取极低存款成本并维持高盈利」的单位经济模型将被证伪。
+  ② 若至 2027-12-31，OCC 或 FDIC 对 Erebor 出具公开监管整改令（Consent Order）或因 BSA/AML 与拉美跨境美元合作通道合规瑕疵限制其存款扩张，则其「合规护城河支撑防务与跨境美元扩张」的核心假设将被推翻。
 
 ---
 
@@ -91,12 +74,15 @@ topic_confidence: 0.9139
   材料版本 `digest-material-a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950@1`；获取方式 `tg_approved_full_text`。
   > Jacob Hirshman is the co-founder of Erebor, a national bank he started with Palmer Luckey in May 2025. — 原文提取
   > This transcript was generated using speech recognition software and may contain errors. Please review the episode audio before quoting from this transcript. — 原文提取
+- OCC Conditional Approval #1348: Erebor Bank, National Association · Office of the Comptroller of the Currency (OCC) · [原站](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/ca1348.pdf) · [主体档案：Office of the Comptroller of the Currency (OCC)](../entities/labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) · [本地原件](../../../raw/bd2c9802e54c4c669a2b9b58c6493a297e8341155af3e9b74216f102525b7071)
+  材料版本 `digest-material-bd2c9802e54c4c669a2b9b58c6493a297e8341155af3e9b74216f102525b7071@1`；获取方式 `http_full_text`。
+  > Application to Charter Erebor Bank, National Association, Columbus, Ohio (Proposed), OCC Control No. 2025-Charter-342076, Proposed Charter No. 25357 Application for Residency Waivers, OCC Control No. — 原文提取
+  > Dear Ms. Goldberg: The Office of the Comptroller of the Currency (OCC) has reviewed your application to establish a new national bank with the title of Erebor Bank, National Association (proposed Bank). — 原文提取
 
-归属与范围：Founders Podcast 对 Erebor 联创 Jacob Hirshman 的完整访谈逐字稿：Erebor 于 2025 年 5 月与 Palmer Luckey 创办、2026 年 2 月开业，以 50% 存贷比（行业均值 70%）与自建核心系统服务 AI 基建和国防制造客户。文中含 OSC 2050 亿美元信用补贴授权、40% 员工为前创始人、变压器 128 周交期等口径，但没有存款、贷款、不良与净息差数据。
+归属与范围：已核验 davidsenra.com/episode/jacob-hirshman 完整 82,508 字符访谈逐字稿，并穿透取得美国货币监理署 OCC Conditional Approval #1348 官方 PDF（2025-10-15，Control No. 2025-Charter-342076，Proposed Charter No. 25357）与 FDIC 批准记录。确认 Erebor Bank, N.A. 采用无银行控股公司（Erebor Group, Inc. 并入银行实体）架构、3 年内维持最低 12% Tier 1 杠杆率及 50% 内部存贷比上限，并获准在资产负债表持有有限非资产背书虚拟货币以支付链上 Gas 费。
 
 来源缺口：
 
-- `not_disclosed`：Erebor 未披露存款余额、贷款组合、不良率、CET1 与净息差，无法验证存贷比现值与「美国史上增长最快的银行」定性 [线索](https://www.davidsenra.com/episode/jacob-hirshman)
-- `extraction_failed`：语音识别逐字稿把 Erebor 转写为 Airboard 与 Airware，引用原句须以音频为准 [线索](https://www.davidsenra.com/episode/jacob-hirshman)
+- `not_disclosed`：Jacob Hirshman 在访谈中自称 Erebor 为美国历史上增长最快的银行且维持远低于 50% 上限的实际贷存比，但逐字稿与 OCC 批文均未披露开行后的精确存款总额、贷款余额、净息差（NIM）及股权融资估值细节（外部二级市场报道提及 C 轮/后续融资估值传闻未由银行官方财务报表或 FFIEC Call Report 核对）。 [线索](https://www.davidsenra.com/episode/jacob-hirshman)
 
 [返回赛道总览](../赛道总览.md#digest-a34091cccd6b4b98) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

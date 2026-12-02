@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：斯坦福大学红杉讲席教授、HAI 联席院长、ImageNet 与 BEHAVIOR 基准发起人，World Labs 联合创始人兼 CEO（2026-09-28 AMD 宣布以 \$8.2B 收购 World Labs 后拟任 AMD 执行副总裁兼首席科学家）。
+- 核心定位与说明：复用库内已有李飞飞主体
 - 关联账号与官方入口：
   - arXiv Author Index（Li Fei-Fei）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) · 登记对象 `digest-publisher-c2215bdb9449a5c0b4dcf6ce`
-  - 个人学术主页（李飞飞 (Fei-Fei Li)）：[账号主页](https://profiles.stanford.edu/fei-fei-li) · 登记对象 `digest-publisher-edada1473326ad77b5d21e93` — 斯坦福大学红杉讲席教授、HAI 联席院长、ImageNet 与 BEHAVIOR 基准发起人，World Labs 联合创始人兼 CEO（2026-09-28 AMD 宣布以 \$8.2B 收购 World Labs 后拟任 AMD 执行副总裁兼首席科学家）。
+  - 个人学术主页（李飞飞 (Fei-Fei Li)）：[机构／作者主页](https://profiles.stanford.edu/fei-fei-li) · 登记对象 `digest-publisher-edada1473326ad77b5d21e93` — 复用库内已有李飞飞主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -52,6 +52,21 @@
 - RoboTTT: Context Scaling for Robot Policies — 8,000-Timestep Test-Time Training Without Latency Inflation (arXiv:2607.15275)（NVIDIA GEAR Lab / Stanford / UT Austin）· [原站](https://arxiv.org/abs/2607.15275) · [本地原件](../../../../raw/6e3cbcbc0ab4db0c20e693c905c9ff4e7f7afe726b15f8fb6dc3a6d7415e4ca0) · 版本 `digest-material-6e3cbcbc0ab4db0c20e693c905c9ff4e7f7afe726b15f8fb6dc3a6d7415e4ca0@1`
   > Figure 1: RoboTTT, a long-context visuomotor policy that integrates Test-Time Training (TTT) into robot foundation models, with context scaled to 8K timesteps. — PDF p.1
 
+### [I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)
+
+2026-10-13 · 来源：Stanford University · Northwestern · Lambda (arXiv:2610.17748v2) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md) · [微信原件](../../../../raw/d80e314b6a6e8d423b190d345983dad5b8842ec7aab5ec1246a423986a9ba9c6) · 固定版本 `digest-material-d80e314b6a6e8d423b190d345983dad5b8842ec7aab5ec1246a423986a9ba9c6@1`
+
+> Abstract:Policies trained offline from teleoperated demonstrations can degrade outside their training distribution.
+
+> arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+
+关联一手材料：
+
+- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text)（Stanford University · Northwestern · Lambda）· [原站](https://arxiv.org/pdf/2610.17748v2) · [本地原件](../../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046) · 版本 `digest-material-8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046@1`
+  > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
+
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -68,6 +83,15 @@
 - `not_disclosed`：CoRL 2026 官方尚未公开李飞飞 × 苏姿丰炉边对谈的完整官方视频录像与逐字英文速记稿；World Labs Atlas 官方技术博客虽给出 Rapidata 1469 Elo 与 15 FPS 指标，但尚未放出完整 arXiv 论文权重及 7 个深度数据集 / 6 个 3DGS 数据集的逐表数值明细。 [线索](https://www.corl.org/program)（关联：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)）
 - `not_disclosed`：AMD 82 亿美元收购 World Labs 预计 2026 年底交割，双方尚未披露 Atlas 世界模型与 AMD ROCm / Ryzen AI / Versal FPGA 在机器人实时控制中间件上的具体软件栈整合时间表与端侧实测功耗延迟参数。 [线索](https://ir.amd.com/news-events/press-releases)（关联：[《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)）
 - `pending_verification`：在最复杂的 5 分钟十阶段装配 Gear Bot 上完整成功率仍仅 2/10，且 8K（~4–5 分钟）之后若继续扩展至半小时级跨任务长视野，快权重遗忘边界尚待评估 [线索](https://arxiv.org/abs/2607.15275)（关联：[《RoboTTT: Context Scaling for Robot Policies — 8,000-Timestep Test-Time Training Without Latency Inflation (CoRL 2026 Best Paper Finalist · arXiv:2607.15275)》](../../blogs/RoboTTT_%20Context%20Scaling%20for%20Robot%20Policies%20%E2%80%94%208%2C000-Timestep%20Test-Time%20Training%20Without%20Latency%20Inflation%20%28CoR.md)）
+- `not_disclosed`：论文明确说明仅统计主动接管（active takeover）帧数与耗时，未统计操作员全程监控部署过程的总人工监管时间；且每轮重训均从同一初始权重/预训练检查点重启，尚未评估增量热更新微调的遗忘边界。 [线索](https://arxiv.org/pdf/2610.17748v2)（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Christopher Luey --affiliated\_with--\> Stanford University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Karthik Dharmarajan --affiliated\_with--\> Stanford University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Evans Han --affiliated\_with--\> Stanford University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Stef Ren --affiliated\_with--\> Stanford University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Jiajun Wu --affiliated\_with--\> Stanford University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Ruohan Zhang --affiliated\_with--\> Stanford University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Ruohan Zhang --affiliated\_with--\> Northwestern University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)）
 
 - [《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)：微信原文为公众号「具身纪元」作者 Marilyn Liu 在奥斯汀 CoRL 2026 Day 3 现场的一手旁听速记；本工作台已穿透核实上游 CoRL 2026 官方议程（Yuke Zhu 介绍、李飞飞 Keynote、苏姿丰炉边对谈、Peter Stone 主持）、World Labs 官方 Atlas 技术报告（2026-09-01）及 AMD 约 82 亿美元全股票收购 World Labs 官方交易公告（2026-09-28），并将 CoRL、RSS、ICRA、IROS、Hot Chips、CVF 六大同行评议顶会论文集（role=data）结构化补齐至工作台信源库。
 - [《RoboTTT: Context Scaling for Robot Policies — 8,000-Timestep Test-Time Training Without Latency Inflation (CoRL 2026 Best Paper Finalist · arXiv:2607.15275)》](../../blogs/RoboTTT_%20Context%20Scaling%20for%20Robot%20Policies%20%E2%80%94%208%2C000-Timestep%20Test-Time%20Training%20Without%20Latency%20Inflation%20%28CoR.md)：已用 arXiv:2607.15275v1 完整 PDF 替换原占位摘要：完整还原 RoboTTT 在 GR00T-N1.7 上引入 16 层 TTT 快权重至 8K 时间步（79% 总完成分、Gear Bot 唯一成功 2/10、One-Shot 65%），并澄清 8K 相对 1K 的 62%/63% 为相对增长率（71.5% vs 43.9%）。
+- [《I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation》](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)：已抓全 arXiv:2610.17748v2 HTML 全文（104,850 字符），完整核验 JoyLo+ 硬件参数与 BOM（单臂 \$1,087.49、双臂 \$2,515）、23 维 R1 Pro 全身指令空间、8 项仿真/真机任务与 Table II/III 消融数据，并补齐全部 10 位作者及机构实体档案与隶属关系。

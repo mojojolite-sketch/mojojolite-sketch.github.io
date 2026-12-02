@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：独立商户电商与 Agentic Commerce 目录/结账基础设施平台
+- 核心定位与说明：独立商户电商基础设施平台
 - 关联账号与官方入口：
-  - Official Website（Shopify）：[机构／作者主页](https://www.shopify.com/) · 登记对象 `digest-publisher-d83d5c546dae59a02e0c4308` — 独立商户电商与 Agentic Commerce 目录/结账基础设施平台
+  - Official Website（Shopify）：[机构／作者主页](https://www.shopify.com/) · 登记对象 `digest-publisher-d83d5c546dae59a02e0c4308` — 独立商户电商基础设施平台
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
@@ -16,7 +16,6 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Tobi Lütke · 任职 / 隶属 · CEO（decision1_verified/verified）
 - ← [David Heinemeier Hansson (DHH)](../people/David%20Heinemeier%20Hansson%20%28DHH%29.md) · 任职 / 隶属 · Board Member（rule_verified/verified）
 
 

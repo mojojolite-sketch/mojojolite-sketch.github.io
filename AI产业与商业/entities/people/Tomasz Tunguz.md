@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → Theory Ventures · 创立 · Founder & General Partner（rule_verified/verified）
-- → [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 任职 / 隶属 · Product Manager, AdSense（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Google](../companies/Google.md) · 任职 / 隶属 · Product Manager, AdSense（曾任） [已离任/曾任]（rule_verified/verified）
 - → Redpoint · 任职 / 隶属 · Managing Director（曾任） [已离任/曾任]（rule_verified/verified）
 
 

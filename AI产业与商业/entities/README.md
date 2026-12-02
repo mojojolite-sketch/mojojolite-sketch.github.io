@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 23 | 24 | 20 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 36 | 42 | 25 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 25 | 26 | 20 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 38 | 45 | 27 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 14 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 17 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 16 | 11 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -28,10 +28,11 @@
 | Founders Podcast | [Spotify](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast | [Apple Podcasts](https://podcasts.apple.com/us/podcast/founders/id1141877104) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast YouTube | [YouTube](https://www.youtube.com/@founderspodcast1) | [查看档案](companies/Founders%20Podcast%20YouTube.md) |
+| Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
-| Nothing | [Official Site](https://nothing.tech/) | [查看档案](companies/Nothing.md) |
 | Palo Alto Networks | [Investor Relations](https://investors.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
+| Shopify | [Official Website](https://www.shopify.com/) | [查看档案](companies/Shopify.md) |
 | Stripe | [Official Website](https://stripe.com/) | [查看档案](companies/Stripe.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [查看档案](labs/The%20Midas%20Project.md) |
 
@@ -45,18 +46,20 @@
 | @brianmcc (X) | [X](https://x.com/brianmcc) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) | 1 | 1 | 1 | Brian McCullough（《How the Internet Happened》作者） | [查看档案](people/%40brianmcc%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +1 | 2 | 2 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Alex Davis | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alex%20Davis.md) |
-| Alex Heath | [官网](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +7 | 5 | 8 | 7 | 与本文发布主体同一 切片与正片同源 主持人本人 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +9 | 5 | 10 | 8 | Sources 官方节目专页与 VTT 逐字稿一手母源 Sources Podcast 官方 YouTube 频道 科技记者、Sources… | [查看档案](people/Alex%20Heath.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [From Swipe to Scale: How Tinder Became #1](https://a16z.com/podcast/how-tinder-became-1/) | 1 | 1 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
-| David Senra | [Official Site](https://www.davidsenra.com/)、[rss](https://feeds.megaphone.fm/david-senra)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A)、[YouTube](https://www.youtube.com/@DavidSenra) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +4 | 5 | 5 | 9 | David Senra 播客官网 David Senra 节目可自动采集 RSS 源 David Senra YouTube 频道 主持人兼… | [查看档案](people/David%20Senra.md) |
+| Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
+| David Senra | [Official Website](https://www.davidsenra.com/)、[rss](https://feeds.megaphone.fm/david-senra)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +4 | 5 | 5 | 9 | 提供 Carl Pei 完整单集逐字稿 David Senra 节目可自动采集 RSS 源 发布 Why Great Founders Ob… | [查看档案](people/David%20Senra.md) |
 | David Senra Newsletter | [Substack](https://davidsenra.substack.com/) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | davidsenra.substack.com | [查看档案](people/David%20Senra%20Newsletter.md) |
 | Egon Durban | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Egon%20Durban.md) |
 | Import AI (Jack Clark) | [website](https://jack-clark.net/) | [Import AI 482: Huawei kernel benchmarks; airb…](https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/) | 1 | 1 | 0 | Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站 | [查看档案](people/Import%20AI%20%28Jack%20Clark%29.md) |
 | Jensen Huang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Jensen%20Huang.md) |
 | Joe Roberts | [作者独立网站](https://josephjcroberts.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • 美国特殊情境投资者，长文合著者。 • 文章提出AI时代Commanding Heights框架。 • 聚焦稀缺节点如何捕获智能扩散收益。 | [查看档案](people/Joe%20Roberts.md) |
 | Mark Scott | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Scott%2C+Mark) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Mark%20Scott.md) |
+| MrBeast | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/MrBeast.md) |
 | Nikesh Arora | [x](https://x.com/nikesharora) | [How to Win Deals & Grow a \$250B Business \| Ni…](https://www.davidsenra.com/episode/nikesh-arora) | 1 | 1 | 3 | Palo Alto Networks 董事长兼 CEO 本人公开言论入口 | [查看档案](people/Nikesh%20Arora.md) |
-| Sam Altman | [X](https://x.com/sama) | [OpenAI begins testing Private Inference for b…](https://x.com/sama/status/2125638790593274259) | 1 | 1 | 3 | OpenAI CEO | [查看档案](people/Sam%20Altman.md) |
+| Sam Altman | [X](https://x.com/sama) | [OpenAI begins testing Private Inference for b…](https://x.com/sama/status/2125638790593274259) | 1 | 1 | 1 | 发布 Private Inference 测试公告的一手账号 | [查看档案](people/Sam%20Altman.md) |
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
 | Sean Rad (@seanrad) | [X](https://x.com/seanrad) | [From Swipe to Scale: How Tinder Became #1](https://a16z.com/podcast/how-tinder-became-1/) | 1 | 1 | 1 | Sean Rad 官方 X 账号 | [查看档案](people/Sean%20Rad%20%28%40seanrad%29.md) |
 | Shaun Maguire | [X](https://x.com/shaunmmaguire) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) +1 | 1 | 2 | 3 | 2026-11-08 公开为 Jensen Huang 辩护的核心投资人 | [查看档案](people/Shaun%20Maguire.md) |
@@ -91,16 +94,18 @@
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/)、[GitHub](https://github.com/fal-ai) | [The work and the people behind the build](https://fal.ai/blog/the-work-and-the-people-behind-the-build) | 1 | 1 | 2 | AI 生成式媒体推理基础设施与 Serverless 云平台 开源 FlashPack 等推理基础设施代码库 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
 | Founders Podcast | [rss](https://feeds.megaphone.fm/DSLLC6297708582)、[Apple Podcasts](https://podcasts.apple.com/us/podcast/founders/id1141877104)、[Spotify](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +3 | 3 | 4 | 6 | David Senra 关联商业传记播客品牌入口 Apple Podcasts 频道 ID 1141877104。 Spotify 频道 I… | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast YouTube | [YouTube](https://www.youtube.com/@founderspodcast1) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | @founderspodcast1 | [查看档案](companies/Founders%20Podcast%20YouTube.md) |
+| Google | [Official Site](https://blog.google/) | [Sundar Pichai on what's next for Google Gemin…](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) | 1 | 1 | 2 | Google 官方发布与产品进展信源 | [查看档案](companies/Google.md) |
 | Granola | — | 待补 | 2 | 0 | 2 | — | [查看档案](companies/Granola.md) |
 | Groq | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Groq.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 1.01): Agreement t…](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) +2 | 1 | 3 | 3 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 1 | — | [查看档案](companies/Navan.md) |
-| Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 1 | 1 | 1 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
-| NVIDIA | [Company Official Site](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | 统一归口 NVIDIA 母体公司入口 | [查看档案](companies/NVIDIA.md) |
+| Nothing | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Nothing.md) |
+| NVIDIA | [Company Official Site](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | 复用库内已有 NVIDIA 公司主体 | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
-| OpenAI | [官网](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +1 | 2 | 2 | 5 | 发布主体 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Official Website](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +3 | 2 | 4 | 3 | API 官方文档发布主体 | [查看档案](companies/OpenAI.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Form 10-Q (Q1 FY2027, Ende…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Robinhood | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Robinhood.md) |
+| Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 1 | 1 | 2 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
 | Silver Lake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Silver%20Lake.md) |
 | SoftBank | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/SoftBank.md) |
 | SpaceX | [官方网站](https://www.spacex.com/)、[X](https://x.com/SpaceX) | [Space Exploration Technologies Corp. Form 10-…](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) | 1 | 1 | 4 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
@@ -135,7 +140,7 @@
 | AI Engineer | [YouTube](https://www.youtube.com/@aiDotEngineer) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | AI Engineer 峰会官方 YouTube 频道，首发本场 14 分 04 秒主题演讲录像。 | [查看档案](labs/AI%20Engineer.md) |
 | Electric Twin | [Official Site](https://www.electrictwin.com/) | [What we get wrong about Gen Z (Gen Z is Unbou…](https://www.electrictwin.com/research/gen-z-unbound) | 1 | 1 | 1 | — | [查看档案](labs/Electric%20Twin.md) |
 | Fortune | [Media Site](https://fortune.com/) | [How David Senra built the podcast the world’s…](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/) | 1 | 1 | 2 | 刊载 Scott Wu 独家专访并引述花旗 CEO 2026-10-13 财报电话会原文 | [查看档案](labs/Fortune.md) |
-| Founders Podcast | [官网](https://www.founderspodcast.com/)、[YouTube](https://www.youtube.com/@FoundersPodcast) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +6 | 5 | 7 | 7 | 与本文发布主体同一 同源播客主品牌账号 | [查看档案](labs/Founders%20Podcast.md) |
+| Founders Podcast | [Official Website](https://www.founderspodcast.com/)、[YouTube](https://www.youtube.com/@FoundersPodcast) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +5 | 4 | 6 | 6 | David Senra 访谈母节目主站 同源播客主品牌账号 | [查看档案](labs/Founders%20Podcast.md) |
 | Founders Podcast (X) | [X](https://x.com/FoundersPodcast) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +1 | 2 | 2 | 4 | @FoundersPodcast | [查看档案](labs/Founders%20Podcast%20%28X%29.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
 | METR | [机构官网](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | 独立非营利前沿 AI 能力与失控风险评估机构，发布 AECI/时间视野基准及实验室内部 R&D 加速审计。 | [查看档案](labs/METR.md) |

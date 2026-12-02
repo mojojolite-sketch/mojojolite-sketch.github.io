@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：发布主体
+- 核心定位与说明：API 官方文档发布主体
 - 关联账号与官方入口：
-  - 官网（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — 发布主体
+  - Official Website（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — API 官方文档发布主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

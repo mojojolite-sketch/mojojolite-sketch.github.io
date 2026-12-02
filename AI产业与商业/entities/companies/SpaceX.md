@@ -17,7 +17,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
+- → [Google](../companies/Google.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
 - ← [Tesla](../companies/Tesla.md) · 投资 / 领投 · \$2.00B [2026-03-01..至今]（rule_verified/verified）
 - ← [Baron Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Baron%20Capital.md) · 旗舰基金 32.6% 第一重仓股（human_certified/verified）
 - → xAI · 合并吸收 xAI (SpaceXSI) [2026-02..至今]（human_certified/verified）

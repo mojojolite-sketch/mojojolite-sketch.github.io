@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：与本文发布主体同一 切片与正片同源 主持人本人
+- 核心定位与说明：Sources 官方节目专页与 VTT 逐字稿一手母源 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人
 - 关联账号与官方入口：
-  - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — 主持人本人
-  - YouTube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — 切片与正片同源
-  - 官网（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — 与本文发布主体同一
+  - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — 科技记者、Sources 主理人兼 Sound Ventures 合伙人
+  - YouTube（Sources (Alex Heath)）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — Sources Podcast 官方 YouTube 频道
+  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Sources 官方节目专页与 VTT 逐字稿一手母源
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

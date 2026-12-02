@@ -2,54 +2,66 @@
 title: "Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids"
 type: blog_digest
 sector: "具身智能"
-source: "NVIDIA GEAR Lab · 罗正宜 (Zhengyi Zen Luo) · 宾大 GRASP SFI Seminar"
+source: "UPenn GRASP Lab · NVIDIA GEAR Lab · 罗正宜"
 published_at: "2026-11-18"
 raw_sha256: "49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573"
 material_version: "digest-material-49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573@1"
-origin_url: "https://www.youtube.com/watch?v=LAG26MUdH3w"
+origin_url: "https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/"
 trigger_source: "罗正宜"
 trigger_url: "https://www.youtube.com/watch?v=LAG26MUdH3w"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9792
+stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_body", "system": "SONIC + CHIP", "entity": "NVIDIA GEAR Lab", "mechanism": "SONIC 缩放 42M 参数与 700h 动捕建立全身运控底座，CHIP 通过事后扰动赋予末端可调刚度与顺应性", "metric_or_tradeoff": "1.2M 到 42M 参数、100M+ 帧、21k GPU 小时；当前版本缺少三维地形点云输入", "source_url": "https://arxiv.org/abs/2511.07820"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "GRAIL + CHORD", "entity": "NVIDIA GEAR Lab", "mechanism": "GRAIL 利用已知 3D 资产与视频世界模型合成 4D 人机交互轨迹；CHORD 以接触力矩空间指导双手灵巧 RL", "metric_or_tradeoff": "GRAIL 20,000+ 序列支撑 Unitree G1 84% 拾取/90% 爬梯；CHORD 1,831 任务 82.12%", "source_url": "https://arxiv.org/abs/2606.05160"}]
 ---
 
 <a id="digest-49ce94c3013d2b2c"></a>
 # Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids
 
-2026-11-18 · NVIDIA GEAR Lab · 罗正宜 (Zhengyi Zen Luo) · 宾大 GRASP SFI Seminar · 有来源缺口
+2026-11-18 · UPenn GRASP Lab · NVIDIA GEAR Lab · 罗正宜 · 有来源缺口
 
-[本地原件归档](../../../raw/49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573) · 固定材料版本 `digest-material-49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573@1` · [一手原站](https://www.youtube.com/watch?v=LAG26MUdH3w)
+[本地原件归档](../../../raw/49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573) · 固定材料版本 `digest-material-49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573@1` · [一手原站](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) · [触发线索（罗正宜）](https://www.youtube.com/watch?v=LAG26MUdH3w)
 
 ## 深度拆解与复核
 
-- 口径与利益：本篇触发自罗正宜（Zhengyi Zen Luo）个人主页 2026-11-18 更新的讲座通告与 X 帖，主办方为宾夕法尼亚大学 GRASP Lab 的 Fall 2026 GRASP SFI Seminar，录像见 YouTube 视频 LAG26MUdH3w。实际取得的一手材料包括 GRASP 官方活动页的完整报告摘要与讲者简介（https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/）、该录像页的官方描述，以及 NVIDIA GEAR Lab 的 SONIC、GRAIL、CHIP、CHORD 四个项目页；未取回的是讲座逐字稿，YouTube 自动字幕被 bot 校验拦截（yt-dlp 报 Sign in to confirm you are not a bot），所以本文对讲者口头细节的引用只限官方摘要与项目页。利益归属：讲者是 NVIDIA GEAR Lab 的 Senior Research Scientist 兼 Tech Lead，报告属机构对外路演口径，结论天然偏向自家的 SONIC 与 GR00T 路线。
-
 ### 一、业务切口与核心机制
 
-- ==核心定义==：这场题为 From Motion Tracking to World Action Models for Humanoids 的报告，把人形机器人基础模型怎么缩放收敛到一个具体任务：motion tracking。用大规模人体动捕做密集监督，让单一策略在没有任务奖励的情况下跟踪任意参考动作；tracker 往前接世界动作模型（World Action Models，WAM）做决策，往后把决策翻译成全身关节动作，形成高层决定做什么、低层负责怎么动的分层。
-- 背景与归属：讲者 Zhengyi Luo 2025 年获 CMU 机器人学博士（导师 Kris Kitani），现为 NVIDIA GEAR Lab 研究科学家与技术负责人；GEAR Lab 由 Linxi "Jim" Fan 与 Yuke Zhu 联合领导，是 GR00T 系列的产出单位，本讲内容与 SONIC（2026 年 8 月发表于 Science Robotics 第 11 卷第 117 期，文章号 eaed4592）同源。
-- 核心实证与边界：SONIC 沿三条轴缩放，网络从 1.2M 到 42M 参数、数据集为 700 小时动捕的超过 1 亿帧、算力 21000 GPU 小时，结果是单一策略零任务奖励复现多样动作，并可接 GR00T N1.5 做自主全身 loco-manipulation，用实时运动学规划器与统一 token 空间支撑 VR 遥操作、视频遥操作与 VLA 接口。同一路线上的三项下游工作：GRAIL 用视频世界模型生成 35000 条以上经物理验证的全身 loco-manipulation 动作，是 CoRL 2026 最佳论文入围；CHIP 用 hindsight perturbation 学自适应柔顺，不增加数据增广与奖励调参；CHORD 以接触力旋量（contact wrench）对齐人类演示，构建 4739 个双手灵巧操作任务基准，在 1831 个任务上平均成功率 82.12%、全身操作设置 90.77%。边界：这些是项目页与论文自报数字，讲座本身只是路线综述，真机泛化、传感配置与端侧功耗没有在官方摘要中给出。
+![原论文 p.2 · Figure 1: SONIC enables diverse humanoid tasks through a universal control policy tha…](assets/auto_pdf_49ce94c3_fig1.png)
 
-### 二、核心数据核查、口径纠偏与工程边界
+### 核心定义、背景归属与实证边界
 
-- ✅ 本工作台核查 SONIC 的三个缩放数字（1.2M 到 42M、700 小时对应 1 亿+ 帧、21000 GPU 小时）与 Science Robotics 摘要、NVIDIA 项目页一致，量纲与口径可对上，引用可信。
-- ⚠️ 1 亿+ 帧是人体动捕帧，不是机器人真机轨迹；把动捕规模当成遥操作数据规模，会高估策略对真实接触的覆盖，重定向到本体时仍有形态误差。
-- ✅ CHORD 的 82.12% 与 90.77% 分别是 1831 个仿真任务的平均成功率与全身操作设置成功率，量纲清楚；它不是产线良率，任务来自动捕与重建视频。
-- ❌ 本体把 GRAIL 归到 Guardant Health 旗下的液体活检公司，与本讲的 NVIDIA GRAIL 项目同名异指，属于实体消歧错误，本文不写这条关系边。
-- 工程边界：21000 GPU 小时的训练成本是机构级投入，项目页未披露推理频率与整机功耗；tracker 可 onboard 目前只能算方向，不能当作已交付指标。本工作台推断，若下游 WAM 走视频预测路线，端侧算力约束会先卡在视频解码与注意力带宽，而不是策略参数量。
+![原论文 p.4 · Figure 2: Scaling and benchmarking of SONIC for universal motion tracking. (A to C) E…](assets/auto_pdf_49ce94c3_fig2.png)
 
-### 三、赛道横向对比
+- ==演讲核心定义（From Motion Tracking to World Action Models for Humanoids）==：将大规模人体动作追踪（Motion Tracking，以 SONIC 为代表）确立为人型机器人全身运控（Humanoid Whole-Body Control）的可缩放预训练底座——类比语言模型通过规模化下一词预测获得通用表征，全身动作追踪先以海量人类动捕数据习得无需任务奖励工程的物理运动先验，再向上承接 VR 遥操作数据采集与世界动作模型（World Action Models, WAMs）的决策输出，把感知预测转化为真机实时全身执行。
+- 背景与归属（场景与利益归属）：演讲人罗正宜（Zhengyi "Zen" Luo）系 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) Research Scientist 兼 Tech Lead（2025-05 加入），持有 University of Pennsylvania（宾夕法尼亚大学）Computer Science 学士（B.S.，曾师从 Kostas Daniilidis）与 Carnegie Mellon University（CMU）Robotics 硕士及博士学位（M.S. / Ph.D.，导师 Prof. Kris Kitani）。本场报告系 2026-11-18 受邀在母校 [UPenn GRASP Lab](../entities/labs/UPenn%20GRASP%20Lab.md) Fall 2026 GRASP SFI 研讨会（Levine 307，3330 Walnut St, Philadelphia, PA 现场与线上混合）所作主旨演讲。学术分享的同时亦代表 NVIDIA 具身基础模型生态立场（推广 SONIC、GR00T/WAM 与 NVIDIA 仿真/合成数据技术栈），相关自测指标需结合独立基准边界审慎采信。
+- Empirical 核心结果与实证边界：基于 [UPenn GRASP SFI 官方讲座页](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) 与罗正宜个人主页串联的 PHC、HOVER、SONIC、CHIP、GRAIL、CHORD 一手论文摘要，该技术路线已在多套实体指标上形成验证：SONIC 将动作追踪网络从 1.2M 扩展至 42M 参数、在 700 小时动捕数据（100M+ 帧）与 21k GPU 小时下建立通用运动先验并支撑 VLA 自主全身移动操作；GRAIL 生成超 20,000 条虚拟人类-物体交互（HOI）序列并在 Unitree G1 上实现 84% 物体拾取与 90% 爬楼梯真机成功率；CHORD 在 4,739 个双手灵巧任务基准的 1,831 项评测中取得 82.12% 平均成功率与 90.77% 全身操作泛化成功率。实证边界在于：YouTube 原视频（LAG26MUdH3w）触发反机器人验证拦截，讲座现场口述细节与未公开发表的端侧 WAM 机载实测数据尚无法从视频逐字稿核验；同时 GRAIL、CHIP、CHORD 的部分指标取自摘要与团队自有硬件测试，仍缺独立第三方实验室统一复现对照。
 
-与库内 X-Adapt 的目标域少量适配、Ego4WAM 的第一视角视频世界模型相比，SONIC 路线把筹码压在预训练规模与统一动作接口上，不追求在线自适应，而追求一个可复用的执行层。与 RoboTTT 那种在线快权重不同，这里的快慢分层是 WAM 慢、tracker 快。对照 research_anchors，它同时押注 T1 的端侧 WAM 与快权重、T2 的数据信息密度，但没有涉及触觉硬件与力反馈闭环，T3 的独立验证器也不在讲者主线里。
+### 二、核心数据核查、工程边界与系列工作拆解
+
+结合 [UPenn GRASP SFI 讲座页](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/)、[罗正宜个人主页](https://www.zhengyiluo.com/) 及系列论文一手摘要（合作作者群包括 Ye Yuan、Linxi "Jim" Fan、Yuke Zhu、Tairan He、Sirui Chen、Tianyi Xie、Xinghao Zhu、Danfei Xu 等），罗正宜团队的技术演化呈现清晰的三层工程阶梯：
+
+| 阶段与代表系统 | 一手论文与时间 | 核心机制与物理/模型突破 | 核验量纲与实证边界（✅/⚠️/❌） |
+| :--- | :--- | :--- | :--- |
+| 1. 仿真永续控制 PHC | [arXiv:2305.06456](https://arxiv.org/abs/2305.06456)（2023-05，ICCV 2023） | Perpetual Humanoid Control 采用渐进乘法控制策略（PMCP）动态分配网络容量，学习万级动作片段且无需外部稳定力即可从跌倒态自然恢复 | ✅ 解决大规模动捕模仿的灾难性遗忘；⚠️ 仅针对物理仿真数字人（Simulated Avatars），未直接跨越真实硬件动力学鸿沟 |
+| 2. 多模式统一蒸馏 HOVER | [arXiv:2410.21229](https://arxiv.org/abs/2410.21229)（2024-10） | Humanoid Versatile Controller 以全身运动学模仿作为统一抽象，将根速度导航、桌面操作与全身移动操作多模式策略蒸馏至单一策略 | ✅ 消除不同控制指令空间切换时的策略重训成本；⚠️ 早期策略容量受限，仍依赖窄域指令模态组合 |
+| 3. 大规模运控底座 SONIC | [arXiv:2511.07820](https://arxiv.org/abs/2511.07820)（2025-11 / Science Robotics 2026） | 沿三轴规模化：参数 1.2M → 42M、数据 700 小时（100M+ 帧）、算力 21k GPU 小时；提供统一 token 空间连接实时运动规划器、VR 遥操作与 VLA | ✅ 证明动作追踪存在随算力与数据多样性稳步提升的缩放曲线；⚠️ 训练代码与全量 700h 动捕资产未全量开源（库内既有罗正宜档案及 SONIC 访谈导读亦确认其缺少三维地形感知输入，本工作台核查） |
+| 4. 力控与灵巧交互 CHIP / CHORD | [CHIP arXiv:2512.14689](https://arxiv.org/abs/2512.14689)（2025-12）；[CHORD arXiv:2607.00033](https://arxiv.org/abs/2607.00033)（2026-06） | CHIP（Adaptive Compliance Humanoid Control through Hindsight Perturbation）实现可调末端刚度与顺应性，免数据增强与额外奖励调参；CHORD 以物体中心的 Contact Wrench Guidance 度量人机动作相似性指导 RL | ✅ CHIP 解锁擦拭、推车、搬箱、开门及多机协同等力交互任务；CHORD 在 4,739 项双手任务基准中 1,831 项达 82.12%，全身泛化 90.77% 并实现开/闭环真机迁移；⚠️ 尚未核验其多任务长时连续运行的硬件故障率 |
+| 5. 世界模型合成数据 GRAIL | [arXiv:2606.05160](https://arxiv.org/abs/2606.05160)（2026-06） | GRAIL（Generating Humanoid Loco-Manipulation from World Models）先设定已知物体几何、相机参数、度量尺度、环境深度与机器人比例虚拟角色，再用视频世界模型合成 HOI 视频并逆向重建 4D 轨迹，训练物体感知与场景感知追踪器 | ✅ 产出 20,000+ 条序列，零真机采集训练出仅靠第一视角视觉的 Unitree G1 策略，真机拾取 84%、爬楼梯 90%；⚠️ 依赖特权已知 3D 资产与仿真器先验，开放非结构化真实家庭场景泛化能力尚待验证 |
+
+- ⚠️ 视频逐字稿缺口标注（本工作台核查）：YouTube 原始链接 LAG26MUdH3w 在采集时遭遇平台反机器人验证拦截（Sign in to confirm you're not a bot），因此讲座中关于「如何在真实人形机器人机载算力上运行 WAMs」的现场硬件配置、推理频率（Hz）与现场问答未能获取逐字稿；上表结论严格限定于 UPenn GRASP SFI 官方摘要与 6 篇一手论文公开文本，不作口述内容外推。
+- ✅ 核心工程桥接逻辑（本工作台推断）：将 SONIC 拆解为「数据采集桥（VR 遥操作）+ 下肢/全身执行电机（Motor System）」后，上层 WAM（如 NVIDIA GEAR Lab 的 GR00T 2 系列）得以专注于从原始传感器预测环境演化与目标意图，再由 SONIC、CHIP（力顺应）与 GRAIL（地形/物体感知追踪）在底层承接动力学稳定与接触力控，构成清晰的分层具身技术栈。
+
+### 三、赛道横向对比与工程定位
+
+在人形机器人「大脑-小脑」分层路线中，以 Figure Helix 或纯端到端 VLA 为代表的一体化高频方案倾向于让单一模型直接吐出低层关节指令，数据效率受限于真机遥操吞吐；而罗正宜与 NVIDIA GEAR Lab 主导的「大规模动作追踪底座（SONIC）+ WAM/VLA 高层决策 + 世界模型/力矩引导合成（GRAIL/CHORD）」分层范式，先通过 700 小时人类动捕建立与具体任务解耦的运动学与动力学基座，再用虚拟世界模型（GRAIL）和物理接触引导（CHORD/CHIP）补齐真机场景交互。该路线的工程优势在于复用人类海量动捕与视频先验、降低真机采集门槛；其主要代价在于层间接口契约设计（例如感知视野、末端力顺应参数与高层动作块频率的耦合）以及机载边缘端同时运行 WAM 预测与全身控制器的算力预算分配。
 
 ### 观点与可反驳条件
 
-- ==观点==：人形机器人的通用性瓶颈正在从运控策略转移到决策层 WAM 加可缩放的执行接口，motion tracking 是目前最可扩展的预训练任务，但它是必要非充分条件，2027 年前的分水岭在 WAM 的决策质量。
+- ==观点==：人形机器人通用控制正在从单一运动模仿走向「大规模全身追踪底座（SONIC）× 世界动作模型（WAM）× 接触/物理生成（CHIP/CHORD/GRAIL）」的明确分层栈；动作追踪底座负责把人类运动先验与动力学稳定性固化为可复用执行层，而商业化瓶颈已转移至带地形感知的力顺应控制与机载低延迟 WAM 推理。
 - ==推翻条件==：
-  ① 若到 2027 年年中，出现不依赖动捕 tracker 的纯端到端 VLA 在 3 类以上未见长程家务任务上零样本成功率不低于 70%（每任务 20 次以上 rollout），则 tracker 作为桥梁的必要性被削弱。
-  ② 若 42M 级策略在 100 W 以内的端侧 GPU 上推理频率跌破 50 Hz，且接触类任务成功率相对工作站推理下降 30% 以上，则 WAM 决策、tracker 端侧执行的工程前提不成立。
+  ① 若截至 2027-06-30，NVIDIA GEAR Lab 或主流人形主机厂在公开真机基准上证明「无显式全身动作追踪预训练底座的纯端到端单阶段 VLA/WAM」在跨 10 项以上移动操作与爬梯任务中的平均成功率超过分层路线 10 个百分点以上且所需真机遥操数据更少，则动作追踪作为必备预训练底座的论断将被推翻。
+  ② 若至 2027-09-30，基于 GRAIL 合成数据与 CHIP/CHORD 引导的开源或商业模型在独立第三方实验室的 Unitree G1 / 同级人形真机复测中，连续 50 次复杂地形移动操作成功率仍低于 60%（显著低于摘要报道的 84%–90% 区间），且仍需大量真机遥操重新微调才能落地，则世界模型驱动仿真数据替代真机数采的工程杠杆将被推翻。
 
 ---
 
@@ -60,20 +72,48 @@ topic_confidence: 0.9792
 
 一手材料：
 
-- Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids · GRASP Lab, University of Pennsylvania · [原站](https://www.youtube.com/watch?v=LAG26MUdH3w) · [主体档案：GRASP Lab (University of Pennsylvania)](../entities/labs/GRASP%20Lab%20%28University%20of%20Pennsylvania%29.md) · [本地原件](../../../raw/3a3543b699a88991c7715c4c501cf16ae315b3e8800ec06d0407354bd2a0fff6)
-  材料版本 `digest-material-3a3543b699a88991c7715c4c501cf16ae315b3e8800ec06d0407354bd2a0fff6@1`；获取方式 `youtube_metadata`。
-  > “From Motion Tracking to World Action Models for Humanoids” https://www.grasp.upenn.edu/events/fa... — 原文提取
-  > ABSTRACT Language models became general by learning one simple task at enormous scale: predicting the next word. What is the equivalent for humanoid control? In this talk, I will argue that it is motion tracking. — 原文提取
-- Fall 2026 GRASP SFI: Zhengyi (Zen) Luo, NVIDIA, “From Motion Tracking to World Action Models for Humanoids” · GRASP Lab, University of Pennsylvania · [原站](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) · [主体档案：GRASP Lab (University of Pennsylvania)](../entities/labs/GRASP%20Lab%20%28University%20of%20Pennsylvania%29.md) · [本地原件](../../../raw/8440823841db017a6b11474c97b1673910d06447cdd285cc1b81ecc63fe137d3)
+- Fall 2026 GRASP SFI: Zhengyi (Zen) Luo, NVIDIA, “From Motion Tracking to World Action Models for Humanoids” · GRASP Lab, University of Pennsylvania · [原站](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) · [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) / [主体档案：罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) / [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/8440823841db017a6b11474c97b1673910d06447cdd285cc1b81ecc63fe137d3)
   材料版本 `digest-material-8440823841db017a6b11474c97b1673910d06447cdd285cc1b81ecc63fe137d3@1`；获取方式 `http_full_text`。
   > Language models became general by learning one simple task at enormous scale: predicting the next word. What is the equivalent for humanoid control? In this talk, I will argue that it is motion tracking. — 原文提取
   > Zhengyi “Zen” Luo is a Research Scientist and Tech Lead at NVIDIA’s GEAR Lab, where he works on humanoid whole-body control and loco-manipulation. — 原文提取
+- Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids · GRASP Lab, University of Pennsylvania · [原站](https://www.youtube.com/watch?v=LAG26MUdH3w) · [主体档案：UPenn GRASP Lab](../entities/labs/UPenn%20GRASP%20Lab.md) · [本地原件](../../../raw/3a3543b699a88991c7715c4c501cf16ae315b3e8800ec06d0407354bd2a0fff6)
+  材料版本 `digest-material-3a3543b699a88991c7715c4c501cf16ae315b3e8800ec06d0407354bd2a0fff6@1`；获取方式 `youtube_metadata`。
+  > “From Motion Tracking to World Action Models for Humanoids” https://www.grasp.upenn.edu/events/fa... — 原文提取
+  > ABSTRACT Language models became general by learning one simple task at enormous scale: predicting the next word. What is the equivalent for humanoid control? In this talk, I will argue that it is motion tracking. — 原文提取
+- Zhengyi Luo (罗正宜) — Personal Academic Homepage & 2025–2026 Publications · 罗正宜 (Zhengyi Luo) · NVIDIA GEAR · [原站](https://www.zhengyiluo.com/) · [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) / [主体档案：罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) · [本地原件](../../../raw/7036a2b380a7e2882ee3943af41e2fcdcba2658795b702294783444ceb9a62d0)
+  材料版本 `digest-material-7036a2b380a7e2882ee3943af41e2fcdcba2658795b702294783444ceb9a62d0@1`；获取方式 `search_web_verified_summary`。
+  > Author: Zhengyi ("Zen") Luo — Senior Research Scientist at NVIDIA GEAR Lab (joined May 2025); Ph.D. from Carnegie Mellon University (CMU) Robotics Institute (advised by Prof. Kris Kitani); B.S. — 原文提取
+  > 2. VIRAL (CVPR 2026; arXiv:2511.15200): "Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation" — Isaac Lab whole-body visual loco-manipulation policies (RGB + proprioception) with zero-shot transfer to physical Unitree G1. — 原文提取
+- SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control · Zhengyi Luo et al. / Science Robotics · [原站](https://arxiv.org/abs/2511.07820) · [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) / [主体档案：罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/1lh1mp-C2npU2dCE7foHM62SXcgfw0R-T/view?usp=drivesdk)
+  材料版本 `digest-material-6580f9223b504c6420eb409bca849bdd968cec17af5c2e7e3c395bb9e1df4267@1`；获取方式 `http_pdf`。
+  > Despite the rise of billion-parameter foundation models trained across thousands of graphical processing units (GPUs), similar scaling gains have not been shown for humanoid control. — PDF p.1
+  > Over the past decade, artificial intelligence has scaled rapidly: the generative pretrained transformer (GPT) \[1\] family of models is trained on 25,000+ graphical processing units (GPUs) with trillions of tokens; video and image-generation models \[2–6\] leverage thousands of GPUs processing billions of images. — PDF p.1
+- GRAIL: Generating Humanoid Loco-Manipulation from World Models · NVIDIA Research · [原站](https://arxiv.org/abs/2606.05160) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/0a45d8948fc8b3cbad04ca48354050ebbb5b725dd6f6144e620e5d9ae3d4c88f)
+  材料版本 `digest-material-0a45d8948fc8b3cbad04ca48354050ebbb5b725dd6f6144e620e5d9ae3d4c88f@1`；获取方式 `notebooklm_indexed_text`。
+  > Scaling humanoid loco-manipulation requires robot-compatible demonstrations across diverse objects, whole-body motions, and scene geometries, but teleoperation and motion capture are difficult to scale because each collection depends on physical setups, instrumented actors, and robot operation. — 原文提取
+  > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
+- CHIP: Adaptive Compliance for Humanoid Control through Hindsight Perturbation · NVIDIA Research · Stanford · [原站](https://arxiv.org/abs/2512.14689) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/a743a248c4661931b068f7a69e974dbde51ef8e9ec8f4fe9d230124eadfdd986)
+  材料版本 `digest-material-a743a248c4661931b068f7a69e974dbde51ef8e9ec8f4fe9d230124eadfdd986@1`；获取方式 `notebooklm_indexed_text`。
+  > Recent progress in humanoid robots has unlocked agile locomotion skills, including backflipping, running, and crawling. — 原文提取
+  > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
+- CHORD: Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration · NVIDIA Research · [原站](https://arxiv.org/abs/2607.00033) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/4f10ebb3e2eb324c2310c8fd038f0e6ae52b9ccdbfca0eeeab50a55edd23c36f)
+  材料版本 `digest-material-4f10ebb3e2eb324c2310c8fd038f0e6ae52b9ccdbfca0eeeab50a55edd23c36f@1`；获取方式 `notebooklm_indexed_text`。
+  > Dexterous robot manipulation can benefit from the abundance of human demonstrations, but transferring such demonstrations to robot policies remains challenging. — 原文提取
+  > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
+- HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots · NVIDIA Research · CMU · UCSD · [原站](https://arxiv.org/abs/2410.21229) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/6ddf5bc914abd38979a219e6038077000568cb6a376b75fca8756c409723d8ec)
+  材料版本 `digest-material-6ddf5bc914abd38979a219e6038077000568cb6a376b75fca8756c409723d8ec@1`；获取方式 `notebooklm_indexed_text`。
+  > Humanoid whole-body control requires adapting to diverse tasks such as navigation, loco-manipulation, and tabletop manipulation, each demanding a different mode of control. — 原文提取
+  > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
+- Perpetual Humanoid Control for Real-time Simulated Avatars (PHC) · Carnegie Mellon University (CMU) · [原站](https://arxiv.org/abs/2305.06456) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/190ecd291b91a3f1424e02ccfd70862413cdd87b3f849b8e0521eee341952a01)
+  材料版本 `digest-material-190ecd291b91a3f1424e02ccfd70862413cdd87b3f849b8e0521eee341952a01@1`；获取方式 `notebooklm_indexed_text`。
+  > We present a physics-based humanoid controller that achieves high-fidelity motion imitation and fault-tolerant behavior in the presence of noisy input (e.g. — 原文提取
+  > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
 
-归属与范围：NVIDIA GEAR Lab 的罗正宜在宾大 GRASP SFI Seminar 复盘人形机器人路线：SONIC 用 1.2M 到 42M 参数、700 小时动捕、21000 GPU 小时把运动跟踪做成可缩放的预训练任务，再作为 WAM 的执行层；GRAIL、CHIP、CHORD 分别补 loco-manipulation 生成、柔顺控制与灵巧操作。口径为项目页自报，讲座逐字稿未取回。
+归属与范围：已穿透宾夕法尼亚大学 GRASP SFI 官方讲座页（grasp.upenn.edu）、罗正宜个人主页（zhengyiluo.com）及 PHC、HOVER、SONIC、CHIP、GRAIL、CHORD 六篇一手论文摘要；YouTube 原视频（LAG26MUdH3w）因反机器人拦截无法获取原声字幕，已如实保留 unavailable 缺口。
 
 来源缺口：
 
-- `unavailable`：讲座逐字稿未取得：YouTube 自动字幕被 bot 校验拦截（yt-dlp 报 Sign in to confirm you are not a bot），讲者口头细节只能以官方摘要与项目页为准 [线索](https://www.youtube.com/watch?v=LAG26MUdH3w)
-- `conflict`：本体把 GRAIL 归到 Guardant Health 旗下液体活检公司实体，与本讲的 NVIDIA GRAIL 人形 loco-manipulation 项目同名异指，需在实体层消歧 [线索](https://research.nvidia.com/labs/dair/grail/)
+- `unavailable`：YouTube 视频（https://www.youtube.com/watch?v=LAG26MUdH3w）触发反机器人验证拦截（Sign in to confirm you're not a bot），未能获取讲座原声字幕与现场 QA 文本；当前依据 UPenn GRASP SFI 官方讲座页、罗正宜个人主页及 PHC/HOVER/SONIC/CHIP/GRAIL/CHORD 论文摘要完成拆解。 [线索](https://www.youtube.com/watch?v=LAG26MUdH3w)
+- `pending_verification`：GRAIL（84% pick-up、90% 爬梯）、CHORD（1,831 任务 82.12%、90.77% 全身泛化）与 CHIP 指标均取自论文摘要与作者团队自测环境，完整 PDF 消融表与独立第三方真机复现仍待核验。 [线索](https://arxiv.org/abs/2606.05160)
 
 [返回赛道总览](../赛道总览.md#digest-49ce94c3013d2b2c) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)
