@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 137 | 98 | 70 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 108 | 199 | 95 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 62 | 84 | 57 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 63 | 90 | 60 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -20,7 +20,7 @@
 | a16z (@a16z) | [X](https://x.com/a16z) | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | AfterQuery-Research | [GitHub](https://github.com/AfterQuery-Research) | [查看档案](companies/AfterQuery-Research.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [查看档案](labs/Amazon%20FAR.md) |
-| arXiv (cs.CV) | [arXiv](https://arxiv.org/) | [查看档案](labs/arXiv%20%28cs.CV%29.md) |
+| arXiv | [arXiv](https://arxiv.org/) | [查看档案](labs/arXiv.md) |
 | Bernhard Kerbl | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) | [查看档案](people/Bernhard%20Kerbl.md) |
 | Core Matter | [Official Site](https://corematter.com/) | [查看档案](companies/Core%20Matter.md) |
 | Core Matter | [Substack](https://read.corematter.com/) | [查看档案](companies/Core%20Matter.md) |
@@ -219,7 +219,7 @@
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 李飞飞 (Fei-Fei Li) | [个人学术主页](https://profiles.stanford.edu/fei-fei-li)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) +1 | 2 | 2 | 4 | 斯坦福大学红杉讲席教授、HAI 联席院长、ImageNet 与 BEHAVIOR 基准发起人，World Labs 联合创始人兼 CEO（2… | [查看档案](people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) |
 | 王旭佩 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md) |
-| 罗正宜 | [Personal Academic Site](https://www.zhengyiluo.com/) | [SONIC: Supersizing Motion Tracking for Natura…](https://arxiv.org/abs/2511.07820) +1 | 2 | 2 | 4 | NVIDIA GEAR Lab 研究科学家，CMU Robotics Institute 博士（导师 Kris Kitani） | [查看档案](people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) |
+| 罗正宜 | [Personal Academic Site](https://www.zhengyiluo.com/) | [SONIC: Supersizing Motion Tracking for Natura…](https://arxiv.org/abs/2511.07820) +1 | 2 | 2 | 4 | — | [查看档案](people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) |
 | 苏姿丰 (Lisa Su) | [X](https://x.com/LisaSu) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收… | [查看档案](people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) |
 
 <a id="companies"></a>
@@ -368,7 +368,7 @@
 | allenai | [GitHub](https://github.com/allenai) | [MolmoAct2](https://arxiv.org/abs/2605.02881) +1 | 2 | 2 | 3 | 开源 MolmoAct2 权重、训练代码与三大机器人数据集 | [查看档案](labs/allenai.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [Haozhi Qi's Homepage](https://haozhi.io/) | 1 | 1 | 11 | Amazon FAR 科研归属 | [查看档案](labs/Amazon%20FAR.md) |
 | AR Insider | [Official Site](https://arinsider.co/) | [Niantic Acquires 6d.ai (AR Insider, 2020-03-3…](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/) | 1 | 1 | 4 | 2020 年 3 月 Niantic 收购 6D.ai 原始行业记录 | [查看档案](labs/AR%20Insider.md) |
-| arXiv (cs.CV) | [arXiv](https://arxiv.org/) | [InSpatio-WorldFM: An Open-Source Real-Time Ge…](https://arxiv.org/abs/2603.11911) +1 | 1 | 2 | 2 | 开放预印本归档。 | [查看档案](labs/arXiv%20%28cs.CV%29.md) |
+| arXiv | [arXiv](https://arxiv.org/) | [InSpatio-WorldFM: An Open-Source Real-Time Ge…](https://arxiv.org/abs/2603.11911) +5 | 3 | 6 | 4 | 与本文发布主体同一 | [查看档案](labs/arXiv.md) |
 | BAIR (Berkeley AI Research) | [Official Website](https://bair.berkeley.edu/) | [Visual Imitation Enables Contextual Humanoid …](https://arxiv.org/abs/2505.03729) +5 | 5 | 6 | 20 | UC Berkeley AI Research | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
 | Beijing Academy of Artificial Intelligence (BAAI) | [Official Website](https://www.baai.ac.cn/) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) | 1 | 1 | 2 | 支撑 DexRoam 真机移动操作平台与联合研究。 | [查看档案](labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) |
 | Business Insider Deutschland | [新闻媒体官网](https://www.businessinsider.de/) | [Tesla-Einstieg bei deutschem Maschinenbauer? …](https://www.businessinsider.de/wirtschaft/tesla-einstieg-bei-deutschem-maschinenbauer-diese-indizien-sprechen-dafuer/dcm5mew/) | 1 | 1 | 2 | Axel Springer 旗下德国商业财经媒体 | [查看档案](labs/Business%20Insider%20Deutschland.md) |
@@ -384,6 +384,7 @@
 | Gasgoo Auto News | [Official Website](https://autonews.gasgoo.com/) | [Seeds \| PHYMI Closes Nearly \$100 Million Seed…](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) | 1 | 1 | 2 | 刊载 PHYMI 种子轮融资与技术栈披露 | [查看档案](labs/Gasgoo%20Auto%20News.md) |
 | Google DeepMind | [GitHub](https://github.com/google-deepmind)、[Official Site](https://deepmind.google/) | [RT-1: Robotics Transformer for Real-World Con…](https://arxiv.org/abs/2212.06817) +3 | 3 | 4 | 5 | RT-2 发布主体 Google DeepMind 官方站点 | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [Official Website](https://research.google/) | [Hidden Technical Debt in Machine Learning Sys…](https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf) +1 | 2 | 2 | 4 | Google 科研与机器人学派总览入口。 | [查看档案](labs/Google%20Research.md) |
+| GRASP Lab (University of Pennsylvania) | [官网](https://www.grasp.upenn.edu/) | [Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA…](https://www.youtube.com/watch?v=LAG26MUdH3w) +1 | 1 | 2 | 2 | 与本文发布主体同一 | [查看档案](labs/GRASP%20Lab%20%28University%20of%20Pennsylvania%29.md) |
 | Harvard Kempner Institute | [研究机构官网](https://kempnerinstitute.harvard.edu/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Art… | [查看档案](labs/Harvard%20Kempner%20Institute.md) |
 | HKU MMLab | [Project Website](https://mmlab.hk/egowild2dex) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](labs/HKU%20MMLab.md) |
 | HKUST VisGraph (Long Quan Group) | [Academic Homepage](https://cse.hkust.edu.hk/) | [MVSNet: Depth Inference for Unstructured Mult…](https://arxiv.org/abs/1804.02505) | 1 | 1 | 4 | 权龙 VisGraph 实验室与 MVSNet 学术源头所在机构 | [查看档案](labs/HKUST%20VisGraph%20%28Long%20Quan%20Group%29.md) |
@@ -409,7 +410,7 @@
 | Ropedia | [Official Website](https://ropedia.com/) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +1 | 2 | 2 | 5 | Ropedia Research Team 主体。 | [查看档案](labs/Ropedia.md) |
 | RSS (Robotics Science and Systems) | [机构官网 · 同行评议论文集](https://roboticsconference.org/) | [Call for Papers · Robotics: Science and Syste…](https://roboticsconference.org/information/cfp/) | 1 | 1 | 0 | Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文… | [查看档案](labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) |
 | Stanford ILIAD Lab (Dorsa Sadigh) | [Official Website](https://iliad.stanford.edu/) | [Re-Mix: Optimizing Data Mixtures for Large Sc…](https://arxiv.org/abs/2408.14037) +1 | 2 | 2 | 5 | Stanford 具身操控与人机纠偏核心学术小组。 | [查看档案](labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) |
-| Stanford University | [Official](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +4 | 3 | 5 | 5 | 论文署名所属第一研究机构（Stanford University）。 | [查看档案](labs/Stanford%20University.md) |
+| Stanford University | [官网](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +6 | 4 | 7 | 6 | I3L 的主作者机构 | [查看档案](labs/Stanford%20University.md) |
 | Stuttgarter Zeitung | [新闻媒体官网](https://www.stuttgarter-zeitung.de/) | [Übernahme beim Kartellamt beantragt: Nun ist …](https://www.stuttgarter-zeitung.de/lokales/goeppingen/uebernahme-beim-kartellamt-beantragt-nun-ist-es-offiziell-tesla-uebernimmt-salacher-emag-79790858.html) | 1 | 1 | 2 | 覆盖 Göppingen 与 Salach 工业带本地报道 | [查看档案](labs/Stuttgarter%20Zeitung.md) |
 | Technical University of Munich (TUM) | [Official Website](https://www.tum.de/) | [TUM opens Convergence Center and TUM RoboGym …](https://www.tum.de/en/news-and-events/all-news/press-releases/details/tum-eroeffnet-convergence-center-und-tum-robogym-powered-by-neura) | 1 | 1 | 2 | 通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。 | [查看档案](labs/Technical%20University%20of%20Munich%20%28TUM%29.md) |
 | The Humanoid Hub | [Website](https://www.thehumanoidhub.com/)、[Conference](https://humanoidhubconference.com/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | 专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。 Humanoid Hub Co… | [查看档案](labs/The%20Humanoid%20Hub.md) |

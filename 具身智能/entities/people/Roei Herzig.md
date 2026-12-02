@@ -18,6 +18,7 @@
 
 - → [BAIR (Berkeley AI Research)](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 任职 / 隶属 · Postdoctoral Scholar（rule_verified/verified）
 - → MIT-IBM Watson AI Lab · 任职 / 隶属 · Research Scientist（rule_verified/verified）
+- → University of California, Berkeley · 任职 / 隶属 · postdoctoral scholar（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

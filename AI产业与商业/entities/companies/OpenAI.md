@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：与波士顿儿童医院及哈佛大学联合开展罕见病研究
+- 核心定位与说明：发布主体
 - 关联账号与官方入口：
-  - Official Website（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — 与波士顿儿童医院及哈佛大学联合开展罕见病研究
+  - 官网（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — 发布主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -32,6 +32,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [OpenAI begins testing Private Inference for business customers](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)
+
+2026-11-25 · 来源：OpenAI · X @sama · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md) · [微信原件](../../../../raw/8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b) · 固定版本 `digest-material-8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b@1`
+
+> Sam Altman on X: "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.
+
+> Stronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out to @shekar4x if interested!
+
+关联一手材料：
+
+- OpenAI begins testing Private Inference for business customers（OpenAI）· [原站](https://x.com/sama/status/2125638790593274259) · [本地原件](../../../../raw/8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b) · 版本 `digest-material-8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b@1`
+  > Sam Altman on X: "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. — 原文提取
+
 ### [How to Win Bots and Influence Purchases](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)
 
 2026-11-23 · 来源：a16z (Olivia Moore & Justine Moore) · The Prompting Company · 状态：有来源缺口
@@ -52,7 +67,11 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：Private Inference 的定价、支持的模型与 API 端点未公布 [线索](https://openai.com/business/private-intelligence/)（关联：[《OpenAI begins testing Private Inference for business customers》](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)）
+- `not_disclosed`：机密计算所用 TEE 硬件供应商与延迟、吞吐开销未披露 [线索](https://openai.com/business/private-intelligence/)（关联：[《OpenAI begins testing Private Inference for business customers》](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)）
+- `pending_verification`：OpenAI 未提供第三方审计结论或可独立复现的 attestation 验证方法 [线索](https://openai.com/form/private-intelligence-interest/)（关联：[《OpenAI begins testing Private Inference for business customers》](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)）
 - `not_disclosed`：YipitData 银行卡消费面板（截至 2026-11-11）的样本总金额、Top 50 商家完整 50 席明细（原网页以图表图片嵌入）、Muse 与 Instinct 各自独立交易份额，以及剔除 Amazon 后造成的渠道集中度高估幅度均未披露。 [线索](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 - `not_disclosed`：Meta Commerce Manager、Walmart A2A 通道、Shopify Catalog 与 OpenAI Businesses in ChatGPT 等商业目录合作对各家 Agent 推荐排序的具体加权权重，以及测试中到达结账表单（81%）之后的真实支付成功转化率未公开量化。 [线索](https://promptingcompany.com/research/how-personal-agents-choose)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 
+- [《OpenAI begins testing Private Inference for business customers》](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)：Sam Altman 2026-11-25 在 X 宣布 OpenAI 以少量企业客户测试 Private Inference（属 OpenAI Private Intelligence），机制上是机密计算加可验证控制，并在推理期间隔离提示与响应；配套 ZDR 与 Private Safety Processing 让自动安全审查不向员工暴露明文。官方页面同期标注 Alpha/preview，定价、支持模型、TEE 供应商与独立验证方式均未公布。
 - [《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)：已完整核验 a16z《How to Win Bots and Influence Purchases》（2026-11-23，Olivia Moore & Justine Moore）原文 16,242 字符，并穿透抓取联合实验方 The Prompting Company 原始实测报告《How personal agents choose》（2026-11-10，16,320 字符）以及 Stripe Link × Meta Muse 与 OpenAI ChatGPT Wallet 官方一手发布稿。同时厘清两套核心口径：The Prompting Company 测试 1,270 条提示、11,307 次完成运行（2026-10-22 至 2026-11-08），YipitData 信用卡/借记卡面板（截至 2026-11-11）统计「由个人 Agent 促成（facilitated by）」的交易且剔除 Amazon、未拆分 Muse 与 Instinct。文章正文所称按 Agent 消费额排名的 Top 50 商家榜单在原网页以嵌入式图片图表展示，未附可检索纯文本全表，故 Top 50 完整明细与各家最终成交转化漏斗保留为规范缺口。

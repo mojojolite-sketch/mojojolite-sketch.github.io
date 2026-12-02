@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Alex Heath 创办并主理的科技播客与通讯主站
+- 核心定位与说明：与本文发布主体同一
 - 关联账号与官方入口：
-  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Alex Heath 创办并主理的科技播客与通讯主站
+  - 官网（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — 与本文发布主体同一
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

@@ -18,7 +18,6 @@
 
 - ← Tiger Global Management · 投资 / 领投 · \$200M · Series C Lead（rule_verified/verified）
 - → Optiemus Infracom · 合作 / 联合研发 · CMF India joint venture (51.1% Optiemus)（rule_verified/verified）
-- ← Carl Pei · 创立 · Co-Founder & CEO（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

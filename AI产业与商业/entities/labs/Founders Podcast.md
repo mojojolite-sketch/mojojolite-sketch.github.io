@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Founders Podcast 主站 同源播客主品牌账号
+- 核心定位与说明：与本文发布主体同一 同源播客主品牌账号
 - 关联账号与官方入口：
-  - Official Site（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — Founders Podcast 主站
   - YouTube（Founders Podcast）：[账号主页](https://www.youtube.com/@FoundersPodcast) · 登记对象 `digest-publisher-8e7deffbddb5876cc2b323c8` — 同源播客主品牌账号
+  - 官网（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — 与本文发布主体同一
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -21,6 +21,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Why Great Founders Obsess Over Every Dollar](../../blogs/Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md)
+
+2026-12-01 · 来源：Founders Podcast (David Senra) · Carl Pei (Nothing) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md) · [微信原件](../../../../raw/fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4) · 固定版本 `digest-material-fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4@1`
+
+> Why Great Founders Obsess Over Every Dollar 一手发布主体：Founders Podcast 原始链接：https://www.youtube.com/shorts/QhjdQypqnRg 发布日期：2026-12-01 归属赛道：AI产业与商业 【信源巡检核心摘要】 Nothing CEO Carl Pei on why he personally reviews every expense in his
+
+> CEO Carl Pei on why he personally reviews every expense in his company, even a \$40 employee gym charge: "I get an email every time there's an expense even if it's like a \$40 gym expense from one of our employees I get copied on
+
+关联一手材料：
+
+- Taking On Apple & Building a Cult Following | Carl Pei, Nothing（Founders Podcast (David Senra)）· [原站](https://www.youtube.com/watch?v=pm3fH88zpMQ) · [本地原件](../../../../raw/1c7a438db4f0e90ca4ff8e83cf66bab10fb25bb5d9354fb68144ebe994368f81) · 版本 `digest-material-1c7a438db4f0e90ca4ff8e83cf66bab10fb25bb5d9354fb68144ebe994368f81@1`
+  > Tell me about this decision to move to China to learn how to make hardware. — 原文提取
 
 ### [Taking On Apple & Building a Cult Following | Carl Pei, Nothing](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)
 
@@ -87,6 +102,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `extraction_failed`：YouTube 官方自动字幕未能直接抓取（yt-dlp 报 Sign in to confirm you're not a bot，youtube-transcript-api 报 RequestBlocked）；一手逐字内容改由 BidClub 对同一视频的 ElevenLabs Scribe 转写快照承载，Shorts 切片对应时间码未标注 [线索](https://www.youtube.com/watch?v=pm3fH88zpMQ)（关联：[《Why Great Founders Obsess Over Every Dollar》](../../blogs/Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md)）
 - `not_disclosed`：Carl Pei 在访谈中未披露 Nothing 最新单年度精确营收、毛利率、在手现金月数以及 CMF 分拆印度主体后的具体持股比例与本地研发预算（外部报道披露 Nothing C 轮估值约 13 亿美元且与 Optiemus 设合资公司，本集原声未核对财务报表细节） [线索](https://www.davidsenra.com/episode/carl-pei)（关联：[《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)）
 - `not_disclosed`：David Senra 拒绝向 Fortune 披露 Founders 与 David Senra 两档播客的具体年度营收、利润精确数字、5,000 万美元以上收购要约的出价机构名单，以及 Ramp 年度包干赞助的具体合约金额。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
 - `not_disclosed`：2026 年 4 月初 OpenAI 收购 TBPN 交易的公开报道仅笼统提及“数亿美元”，双方未披露具体交割对价与支付结构。 [线索](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)（关联：[《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)）
@@ -94,6 +110,7 @@
 - `not_disclosed`：Founders Notes / Ask Sage 付费买断用户数、年收入规模及其与播客年度独家赞助收入的利润构成比未公开披露。 [线索](https://www.founderspodcast.com/sage)（关联：[《\[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md)）
 - `unavailable`：Founders Podcast #440（2026-11-17 发布，音频时长 49m32s）官网单集页与 Megaphone RSS 仅公开简短节目简介及赞助商列表（Ramp / AppLovin / Vanta），未提供免费公开文字逐字稿，深度笔记与 Ask Sage AI 检索受 Founders Notes 付费门禁阻断；正文仅严格采信 #440 公开元数据、同源 #117 与 2024-12-27 公开节目单及《Born of This Land》可交叉核验史实。 [线索](https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung)（关联：[《#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung》](../../blogs/%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md)）
 
+- [《Why Great Founders Obsess Over Every Dollar》](../../blogs/Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md)：Founders 播客 68 分钟访谈切片：Nothing CEO Carl Pei 自述每笔支出邮件都抄送自己并每日手工清空，包括员工 \$40 健身房报销，目的是保持付钱的痛感；他把这套纪律接到资金成本论上——对手效率是我的两倍、但我的资金成本只有他的四分之一，赢的仍是我。口径为受访者自述，费用率与分部门损益未披露；YouTube 官方字幕被反爬拦截，逐字稿来自 BidClub 对同一视频的公开转录。
 - [《Taking On Apple & Building a Cult Following | Carl Pei, Nothing》](../../blogs/Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)：已从 davidsenra.com 补抓并核验 82,729 字符完整播客逐字稿（含 14 个章节时间戳），系统拆解 Carl Pei 从 17 岁赴华南华强北在 eBay 倒卖 MP3（月付 3,000 美元刊登费）、OnePlus 砸手机邀请制实现 10 亿美元零营销启动，到 Nothing 在内存成本暴涨 8 倍失误损失 1 亿美元后转向 CMF 印度本土化与 AI 代理终端卡位的完整商业机制。
 - [《这档“一人播客”，让贝佐斯等亿万富翁争相追更》](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)：已穿透上游一手源：Fortune 英文原版深度特写《How David Senra built the podcast the world’s most powerful CEOs can’t stop listening to》（Lily Mae Lazarus，2026-07-05，14,311 字符）及 David Senra 官方播客主站（davidsenra.com，2026-11-22 最新集），财富中文网 2026-11-22 删改编译版退居 trigger\_source。已逐一核验 Founders（465 集）与 David Senra（58 集）双档播客官网、Megaphone RSS Feed、YouTube、X、Apple Podcasts 与 Spotify 全部稳定入口并归档 publisher\_accounts，直答用户加入日常信源的核查关注点。
 - [《\[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md)：完成未决问题核验与全库去重定位：经与库内已入库导读对齐，Fortune（2026-07-05）英文人物特写与财富中文网（2026-11-22）编译稿已由《这档“一人播客”，让贝佐斯等亿万富翁争相追更》（raw\_sha256: 9b83de42...）穿透入库，Founders #440 与 David Senra 对谈 Tobi Lütke / Brian Armstrong（含 Edison 等历史创始人引证）亦已独立成篇。本次增量抓取此前尚未归档的 Founders 官网主站（founderspodcast.com，Next.js 结构化目录与 465 条 live Megaphone RSS 校验）及 Founders Notes / Ask Sage 页面（founderspodcast.com/sage），补齐其除播客年费赞助外的第二现金流引擎——覆盖 400+ 传记笔记与全部单集逐字稿的 Ask Sage AI 检索助手（\$1,500 一次性买断），同时核查官网链出的 YouTube @founderspodcast1 与 Substack（davidsenra.substack.com，403 拦截）通道差异。

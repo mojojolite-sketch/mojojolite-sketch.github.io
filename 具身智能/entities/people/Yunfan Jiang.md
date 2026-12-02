@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · Ph.D. student (SVL)（rule_verified/verified）
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · PhD student (SVL)（rule_verified/verified）
 - → [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research Intern（rule_verified/verified）
 
 
