@@ -25,9 +25,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-- ==Jim Fan CoRL 2026 原速真机澄清是什么（核心定义）==：NVIDIA GEAR Lab 在 2026-11-09 至 11-12 德州奥斯汀 CoRL 2026 期间披露的具身智能端侧实时闭环实践与技术演进脉络，通过「System 2 慢思考规划（Astra 等前沿推理模型 + WAM API 图像引导）× System 1 高频实时执行（2B 参数 World-Action Model 机载推理）」架构，将原本依赖云端或倍速剪辑展示的复杂操作收敛至机载算力预算内，实现 1.0X 原速、无剪辑、非遥操作的真机自主闭环。
+- ==核心定义==：本条目拆解 NVIDIA GEAR Lab 联合负责人 Jim Fan（@DrJimFan）在 2026-11-09 至 11-12 CoRL 2026 期间发布的「System 2 慢思考规划（Astra + WAM API 视觉引导）× System 1 机载 2B World-Action Model 高频实时执行（GR00T 2 Turbo）」端侧闭环架构及其 1.0X 原速无剪辑真机演示口径。
+- 核心实证与边界：对照上游官方发布页与 arXiv 论文，该技术栈由 DreamDojo（44k 小时人类视频）与 DreamZero（14B 模型 7 Hz 闭环）演进至 GR00T 2 / Turbo（基于 Cosmos-Predict2.5-2B 与 436,414 小时混合数据），在单颗机载 Jetson Thor 上报告 124 ms 中位延迟（输出 80 步动作块驱动 Orin 50 Hz SONIC）及 50 项任务 0-Shot 40% / 1-Shot 71% / 5-Shot 95%；实证边界在于 X 平台 1.0X 原速演示属精选官方展示，50 项任务评测经过 >=80% 可学性预筛选，且端到端长程 MTBF 与第三方独立复现数据尚未披露。
 - 背景与归属：口径与利益披露（信源归属）：本导读追踪 NVIDIA Director of Robotics 兼 GEAR Lab 联合负责人 Jim Fan（X 账号 [@DrJimFan](https://x.com/DrJimFan)，公开主页标注 605.3K 粉丝、4,286 帖）在 CoRL 2026 期间的社交媒体传播与官方发布，上游一手依据包括 [NVIDIA GEAR Lab GR00T 2 官方发布页](https://research.nvidia.com/labs/gear/gr00t-2/)、[DreamDojo (arXiv:2602.06949)](https://arxiv.org/abs/2602.06949) 与 [DreamZero (arXiv:2602.15922)](https://arxiv.org/abs/2602.15922)，关联库内 [GR00T 2 Official Technical Release](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 与 [现场｜Jim Fan CoRL演讲全文：这不是寒冬，这是机器人的夏天](%E7%8E%B0%E5%9C%BA%EF%BD%9CJim%20Fan%20CoRL%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E5%AF%92%E5%86%AC%EF%BC%8C%E8%BF%99%E6%98%AF%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%A4%8F%E5%A4%A9.md)。作为英伟达具身生态与芯片算力底座的核心布道者，Jim Fan 强调「1.0X 原速、无剪辑、非遥操作」具有明确生态心智占位激励，旨在推动开发者采用其 Human-1M、GR00T 2 权重及机载 Jetson Thor / Orin 参考栈。
-- 核心实证与边界：技术演进从 2026-02 的 DreamDojo（44k 小时人类视频验证连续潜动作，自蒸馏 10.81 FPS 像素模拟）与 DreamZero（14B 模型达到 7 Hz 闭环，跨任务泛化较 VLA 提升 >2×、跨本体提升 >42%），收敛至 2026-11 发布的 GR00T 2 / Turbo——基于 Cosmos-Predict2.5-2B 与 436,414h 混合数据（含 402,730h 人类视频、23,500h 遥操作与 10,184h UMI），在单颗机载 Jetson Thor 上取得 124 ms 中位推理延迟（输出 80 步动作块驱动 Jetson Orin 50 Hz SONIC 全身控制），50 项任务取得 0-Shot 40%、1-Shot 71%、5-Shot 95%，并支撑内存条插拔、剪刀裁切贴标（UPS 1 小时数据训练）及粗盐过滤等真机原速演示。传播边界在于，X 平台预热演示属于精选场景的官方展示，端到端真实长程成功率与未剪辑泛化极限仍须以 GR00T 2 白皮书和独立复现数据为准。
 
 ### 一、1.0X 原速无剪辑澄清的行业信号：从「倍速 Demo 竞赛」转向「实时闭环可信度」
 
@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 一手材料：
 
-- GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo · NVIDIA GEAR Lab · [原站](https://research.nvidia.com/labs/gear/gr00t-2/) · [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) / [主体档案：Jim Fan](../entities/people/Jim%20Fan.md) / [主体档案：Yuke Zhu](../entities/people/Yuke%20Zhu.md) · [本地原件](../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654)
+- GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo · NVIDIA GEAR Lab · [原站](https://research.nvidia.com/labs/gear/gr00t-2/) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) / [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) / [主体档案：Jim Fan](../entities/people/Jim%20Fan.md) · [本地原件](../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654)
   材料版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 NVIDIA GEAR Lab 在 CoRL 2026 正式上线下一代机器人基础模型 GR00T 2 官方技术页与白皮书（https://research.nvidia.com/labs/gear/gr00t-2/ ，代码栈关联 https://github.com/NVIDIA/Isaac-GR00T ）。 — 原文提取
 - DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos · Shenyuan Gao, Linxi "Jim" Fan et al. (NVIDIA / UC Berkeley / Stanford / UT Austin) · [原站](https://arxiv.org/abs/2602.06949) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/82e87917dded6713d37e02c55899cf0349b3c8e90843f670b45edc4a5da60bb2)
