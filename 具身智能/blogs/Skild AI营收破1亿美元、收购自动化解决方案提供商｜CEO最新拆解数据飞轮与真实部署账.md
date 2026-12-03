@@ -60,6 +60,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | 自我进化与数据管线 | 泛称客户协议允许下部署回流 + Cosmos 合成 | 10 万小时训练自数百万小时精选；仓库抓取在线 RL 从 4 月 83% 自主升至 6 月底 100%；仿真足球自博弈 + 电脑操作迁移 | ✅ 给出真机在线 RL 2 个月提效 17 个百分点的具体实证曲线 |
 
 ### 核心观点
+
+![原站图表 · Fig. 2The task demonstration enters the context window and the policy translates it to i…](assets/auto_web_5777e8d9_fig1.png)
+
 - ==观点==：Deepak Pathak 这场演讲的价值在于撕开了“具身大模型只需买算力堆视频、开放 API 就能自动赚钱”的泡沫：Skild AI 在物理世界真正跑通商业化，靠的不是 100% 零微调的科幻大脑（单视频示范实际仅 70%），而是“10 万小时精选预训练打底 + 纯视觉/夹爪规避硬件折旧 + 并购 Zebra 老兵打通安全认证与微调/蒸馏交付”。真正决定其千亿估值上限的，是这套重部署体系能否让不同仓库/工厂的回流数据实质性加速下一位新客户的冷启动，而不是退化成靠并购团队堆人力的传统系统集成商。
 
 ---

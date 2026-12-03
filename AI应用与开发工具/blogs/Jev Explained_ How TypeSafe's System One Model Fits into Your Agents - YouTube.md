@@ -28,6 +28,8 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 ### 一、业务切口与核心机制
 
+![原站图表 · How an autoregressive LLM and a System One Model (Jev) answer the same question.](assets/auto_web_fc7e6b30_fig1.png)
+
 立场与利益相关标注：本访谈发布于 @LangChain 官方频道，主持人 Sydney Runkle（LangChain 开源产品经理）代表 Agent 框架与 LangSmith Evals 平台方，有推动多模型集成与 LangSmith 在线评测流量的生态激励；受访人 Sasha Sheng（TypeSafe AI 联合创始人兼 COO）代表模型与数据研发方，在刚完成 A 轮融资阶段具备展示 Jev 速度、成本与零类型错误优势的商业诉求。双方存在联合推广 langchain-typesafe 与 LangSmith 商业生态的共同利益。
 
 本工作台判断：TypeSafe AI 推出的 Jev（System One Model Fits 体系代表模型）将 Agent 控制流中占高频比重的是非判断、路由分发、评分打标与危险操作门控从昂贵的自回归文本生成中剥离，重塑为直接返回校准概率与置信度的软件原生函数调用。
@@ -38,6 +40,8 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 - 嵌入 Agent Harness 的三层位置：结合 LangChain 同期「Building Agent Harnesses / How We Tested Jev / Inside LangChain」系列及 [Building a Harness with Jev](https://www.langchain.com/blog/building-a-harness-with-jev)，Jev 作为 Agent Eval Judge 与运行期门控嵌入执行主干外围：① 前置模型路由（ModelRouterMiddleware），在廉价快模型与强推理模型间动态分流；② 运行时 Guardrails 工具门控（AutoModeMiddleware），在执行高危工具前百毫秒级拦截越权或注入动作；③ LangSmith Evals 在线轨迹评分，对生产追踪做 PII 泄漏与质量评估 ✅。
 
 ### 二、核心数据核查、口径纠偏与合规/工程边界
+
+![原站图表 · How an LLM Judge generates structured results for an eval.](assets/auto_web_fc7e6b30_fig2.png)
 
 1. 价格与端到端延迟口径（TypeSafe AI 官方披露 vs 生产案例）：
 - 定价机制：TypeSafe AI 官方公布 Jev 输入价格为每十亿 token 42 美元（合 \$0.042/MTok），输出完全免费，对比 Claude Fable 5.1 输入价格低 238 倍；官方博客主动承认目前无法证明该价格不含前期补贴，长期单位经济性有待规模验证 ⚠️（来源：[Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)）。

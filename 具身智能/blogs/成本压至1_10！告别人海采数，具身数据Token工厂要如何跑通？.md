@@ -57,6 +57,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 从本质看，光轮智能走「先把每个物体的力学属性与 Newton 物理引擎校准好再缩放资产数量」的重工业路径，Machenta 走「抛开逼真视觉像素直接用程序化刚/柔体接触碰撞做真机闭路泛化」，而 InSpatio 试图以视觉重建算法（3DGS/帧扩散）逆向攻入机器人仿真数采赛道. 如果仅提供房间级静态几何漫游背景，它对移动导航（VLN）确实大幅降低了布景成本；但若用来支撑灵巧手操作策略预训练，未经物理测定的视觉网格数量级扩张只会形成系统性动力学失真放大器.
 
 ### 核心观点
+
+![原论文 p.1 · Figure 1: Examples of generated worlds across diverse styles, including photorealisti…](assets/auto_pdf_a8da6d72_fig1.png)
+
+![原论文 p.3 · Figure 2: Overview. In the offline stage, a multi-view-consistent model generates pla…](assets/auto_pdf_a8da6d72_fig2.png)
+
 - ==观点==：==InSpatio（影溯）凭借浙大 CAD&CG 与商汤 StarGen 背景在无位姿 3DGS（QuerySplat）与实时生成帧（WorldFM）领域交付了扎实的可复现学术基准，但将「视觉 3D 重建」等同于「真机等效具身 Token 工厂」存在根本物理维度跨越==；在论文已公开承认动态内容弱、帧间闪烁与缺乏接触力/惯量真实校准的当下，「月产 100 万小时仿真、1/10 成本」尚停留在未见白皮书与下游真机消融验证的商业口号阶段，仅靠放视觉环境规模无法替代物理交互训练的真实含金量.
 
 ---

@@ -65,6 +65,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | FPO++（CoRL 2026 Oral，Amazon FAR / BAIR） | 无似然 CFM 损失差 ELBO 代理 + 分样本裁剪 + ASPO 在线 RL | 支持从零训四足/人形运控（G1 / Booster T1）与操作微调 | 在仅给骨盆欠条件控制下相对高斯 PPO 提升至 54.3%（vs 29.8%），擅长表达多峰动作分布 |
 
 ### 核心观点
+
+![原论文 p.1 · Figure 1: A learned differentiable world model trains a humanoid whole-body controlle…](assets/auto_pdf_86303046_fig1.png)
+
+![原论文 p.4 · Figure 2: SuperMimic training loop. (1) The current policy πθ collects transitions in…](assets/auto_pdf_86303046_fig2.png)
+
 - ==观点==：==SuperMimic 的本质是将人形全身控制从「百卡集群暴力无模型 PPO 采样」拉回到「单卡 H100 数小时可微世界模型一阶梯度优化」，使高校与中小团队首次具备独立测算运动模仿 Scaling Law 的算力门槛==；但确定性世界模型对“非连续碰撞/推搡跳变”与“复杂地形接触”的拟合局限，使其短期内更适合作为平地高动态技能与高频运控小脑底座，而非直接替代带外力感知的全身作业策略。
 
 ---

@@ -59,6 +59,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | DIAMOND（Atari Krull） | 扩散逐帧生成；干净历史帧与带噪当前帧全程混卷 | 干净历史+Δt 走 W 形多尺度主干；带噪当前帧全分辨率直通末端融合 | FVD 13.62 → 11.11（降 18.4%）；LPIPS 0.0383 → 0.0355（降 7.4%）；参数 441 万 → 419 万 | ✅ 双流分工清晰，跨任务复现了 Δt 算子 |
 
 ### 核心观点
+
+![原站图表 · Figure 2 The two policy architectures. Left: the original SuperMimic architecture. An ML…](assets/auto_web_da057e99_fig1.png)
+
+![原站图表 · Figure 3 Return versus training time on a single H100. The gray line is taken from the S…](assets/auto_web_da057e99_fig2.png)
+
 - ==观点==：这篇研究对具身与世界模型研发的实质意义，不是证明“AI 已经能全自动替代架构工程师”，而是用三组严格受控的消融实证指出：主流架构里大量性能损耗源自“异质信息过早混合或过早压扁”（参考动作与本体状态混压、静态像素与瞬时运动混算、干净历史与带噪目标混卷）；在数据集固定时，把任务中的对称性与物理时间差分（Δt）显式编进计算图，往往比盲目加宽网络更划算——但因为元模型自身的搜索失败率与算力账尚未摊开，目前只可确认“新架构本身有效”，尚不能对“元模型自动发现的工业化 ROI”下结论。
 
 ---

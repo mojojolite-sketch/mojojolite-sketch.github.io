@@ -31,6 +31,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ### 一、业务切口与核心机制
 
+![原论文 p.1 · Figure 1. LEAP defines all valid actions, picks one, and verifies it before execution…](assets/auto_pdf_6a9f0c98_fig1.png)
+
 传统视觉—语言—动作模型（VLA，如 π0.5）、Code-as-Policies（CaP）及遥操作均遵循“先生成一条具体轨迹，再在真机或仿真器里试错”的范式，导致策略只在训练分布内流畅，一旦场景、物体或机器人本体发生变化，就只能在执行失败后暴露问题。==LEAP（Lean-as-Policy）将控制顺序反转：语言模型不输出任何关节目标或单条路径，而是基于共享物理定律库写出任务允许的全部有效动作集合（Lean 4 动作族），再由独立目标函数 J 选出最优候选，并在机械臂运动前完成精确区间与内核检查==。
 
 在抽象层级上，LEAP 把可行集置于语义指令与单条轨迹之上（可行集 ⊇ 语义指令 ⊇ 轨迹），并将“哪些动作可接受（可验证约束）”与“选哪一个可接受动作（用户偏好目标函数，如最快、最短路径或最大安全裕量）”彻底分离。实际落地系统 LEAP-Harness 包含五个模块：
@@ -42,6 +44,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 5. 执行与归因重规划（Executor）：无工具允许 LLM 直接下发关节目标，执行器仅单次运行已绑定编译计划的关节指令；若被拒或未达门限，验证器会精确指明冲突约束行与信念，驱动智能体重新观测或修订计划（图 2 虚线闭环）。
 
 ### 二、核心数据核查、口径纠偏与工程边界
+
+![原论文 p.4 · Figure 2. LEAP-Harness. Five modules carry out the steps of Sec. 3; tabs name the age…](assets/auto_pdf_6a9f0c98_fig2.png)
 
 - ✅ 真机桌面任务与先验判别能力（本工作台核查自 [arXiv:2611.36564 §5.2](https://arxiv.org/abs/2611.36564)）：在 AgileX PiPER 机械臂的三项多步容器转移任务（网球、棒球、高尔夫球先入碗，再将碗放到盘子上）上，每项各测 5 次共 15 次试验，LEAP-Harness 成功 13/15（网球 5/5、棒球 4/5、高尔夫球 4/5），而同等传感器输入下直接输出末端执行器（EEF）目标的 GPT-6 Astra 仅成功 5/15（3/5、0/5、2/5）。在另一组“执行前判别”对照中，面对 30 条已记录的人类遥操作轨迹（每任务 10 条、成功失败各半），LEAP 在不动机械臂的情况下全部判断正确（30/30），GPT-6 Astra 仅判对 2/30。
 - ✅ 仿真基准成绩与抗记忆扰动增益（本工作台核查自 [arXiv:2611.36564 §5.3 & §5.5](https://arxiv.org/abs/2611.36564)）：在 LIBERO-PRO 扰动测试集（200 实例，均使用 Claude Opus 5.5）中，Opus 5.5 直出 EEF 总体仅 48.0%（LIBERO-10 为 0.0%），LEAP 开环单次执行为 61.5%，加入一次重规划（修正 77 次开环失败中的 67 次）后跃升至 95.0%，超越依赖微调 π0.5 策略的 PyRUA-Lean（87.0%）。在 RoboDojo-Sim 42 项双手 ARX X5 任务上，LEAP 零样本取得 73.8% 总体成功率（Gen. 72.5%、Prec. 78.8%、Long-Hor. 61.3%、Memory 91.7%、Open 70.0%），领先零样本智能体 Q0-Preview（68.87%）与代码智能体 COAP（70.24%），而纯 VLA 基线 π0.5 仅 6.93%、VPP2 为 32.26%、WALL-OSS-1.0-lite 为 34.97%、GPT-6 Astra 为 22.48%、PhysicalRSI 为 31.38%、HexaShell-Preview 为 46.85%、PyRUA-Lean 榜单为 50.35%、GO-3 Nano Preview 为 56.42%。在 RoboCasa365 的 50 项厨房任务上，LEAP 取得 90.1%（原子任务 95.1%、已见复合 90.5%、未见复合 84.0%），高于 HexaShell（85.6%）、Awomo-0.5I（64.4%）、Xiaomi-Robotics-1（57.4%）、RLDX-1（36.0%）与 π0.5（16.9%）。

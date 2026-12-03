@@ -61,6 +61,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | MolmoAct2（Ai2，2026-05） | 3.3M 具身推理 + 720h 双臂 YAM + 过滤版 DROID/SO100 | 全开源（权重、代码、数据集与 FAST 分词器全公开） | LIBERO 平均 97.2%（Think 版 98.1%），CUDA Graph 均摊 55.79 Hz；局限为仅 3 类训练本体零样本可用 |
 
 ### 核心观点
+
+![原论文 p.1 · Figure 1: Instant Policy acquires skills instantly after providing demos at test time…](assets/auto_pdf_db6f49d0_fig1.png)
+
+![原论文 p.3 · Figure 2: (Left) A local graph, Gl, representing the robot’s state (blue nodes) and l…](assets/auto_pdf_db6f49d0_fig2.png)
+
 - ==观点==：ImChong/Robotics_Notebooks 对 Machenta VDA 的核心价值判断精准成立——VDA 证明了「纯仿真元学习 + 真实单次示范对齐环境」可以在跨本体简单刚体操作上跑出高稳定性（98%–100% 自复位短程压测），大幅压低换线示范门槛；但在官方开源可复现评估管线或公布控制频率、力反馈接口及第三方长程精密装配测评之前，所有「零微调通用化」宣称均只能划定在「刚体抓取与中低公差整理」实验室原型区，不构成工业产线免适配替代依据。
 
 ---

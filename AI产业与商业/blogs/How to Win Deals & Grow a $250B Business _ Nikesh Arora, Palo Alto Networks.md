@@ -24,7 +24,9 @@ topic_confidence: 0.841
 
 ## 深度拆解与复核
 
-- 口径与利益：本集为 David Senra（Founders Podcast 主理人）于 2026-11-08 发布的同名深度访谈，一手原始页面为 [davidsenra.com 单集页与 8.57 万字语音识别逐字稿](https://www.davidsenra.com/episode/nikesh-arora)，同期播客商业赞助商包括 Ramp（Router，宣传称可降模型推理成本 92%）、Deel（服务 Ramp、Shopify、ElevenLabs、Uber、DoorDash 等 40,000+ 企业）、WorkOS（提供 SSO 与 SCIM，覆盖 Anthropic、OpenAI、Cursor 等 3,000+ 企业）及 AppLovin（创始人 Adam Furui）。受访者 Nikesh Arora 身为 Palo Alto Networks（NASDAQ: PANW）董事长兼 CEO，叙述重心偏向并购整合纪律、平台化交叉销售与 AI 安全红利；语音识别（ASR）文本存在同音误差（如将 Aporeto 误拼为 Operetta、TBPN 误拼为 TPPN、Tobi Lütke 误拼为 Toby Lukey），核心财务与并购数据均须对照 SEC EDGAR 官方申报文件核验。
+- ==核心定义==：本条目拆解 Palo Alto Networks（NASDAQ: PANW）董事长兼 CEO Nikesh Arora 在 Founders Podcast 访谈中阐述的「企业级软件销售费率摊薄模型、35 起并购执行五条纪律与 AI 时代网络安全平台化经济学」，并对照 SEC EDGAR 一手申报文件核验其财务与并购口径。
+- 背景与归属（口径与利益）：本集为 David Senra（Founders Podcast 主理人）于 2026-11-08 发布的同名深度访谈，一手原始页面为 [davidsenra.com 单集页与 8.57 万字语音识别逐字稿](https://www.davidsenra.com/episode/nikesh-arora)，同期播客商业赞助商包括 Ramp（Router，宣传称可降模型推理成本 92%）、Deel（服务 Ramp、Shopify、ElevenLabs、Uber、DoorDash 等 40,000+ 企业）、WorkOS（提供 SSO 与 SCIM，覆盖 Anthropic、OpenAI、Cursor 等 3,000+ 企业）及 AppLovin（创始人 Adam Furui）。受访者 Nikesh Arora 身为 Palo Alto Networks（NASDAQ: PANW）董事长兼 CEO，叙述重心偏向并购整合纪律、平台化交叉销售与 AI 安全红利；语音识别（ASR）文本存在同音误差（如将 Aporeto 误拼为 Operetta、TBPN 误拼为 TPPN、Tobi Lütke 误拼为 Toby Lukey），核心财务与并购数据均须对照 SEC EDGAR 官方申报文件核验。
+- 核心实证与边界：对照 SEC EDGAR 官方文件（[Q1 FY2027 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm)、[FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm) 与 [Form 8-K Ex. 99.1](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm)），Q1 FY27 总营收 \$3,445M（同比 +39%）、Next-Generation Security ARR \$9.73B（同比 +66%），连续并购后商誉与净无形资产升至 \$29,428M（占总资产 59.9%）；关键边界在于，访谈提出的「40% 营业利润率模型」仅接近 Non-GAAP 营业利润率（30.7%）与调整后 FCF 利润率（FY27 指引 38.0%），计入股权激励（18.1%）与并购摊销（8.2%）后 Q1 FY27 GAAP 营业利润率实为 2.8%。
 
 ### 一、业务切口与核心机制：企业销售摊薄模型、并购执行纪律与 AI 攻击面扩张
 

@@ -31,6 +31,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ### 一、业务切口与核心机制
 
+![原站图表 · A monochrome Nature Will poster against a textured wall.](assets/auto_web_83023a87_fig1.png)
+
 1. 架构与表征机制（World + Action 单序列联合训练）：
    - 同构标准 MoE 骨架：NW-TR-2026-001 披露 Natura-1 拥有 500 亿总参数（MoE Transformer），刻意将模态归纳偏置限制在序列组织方式与因果注意力掩码上，以便直接复用大语言模型与视频生成模型的分布式扩展效率。
    - 视频即状态、语言必承重：模型把同一时刻的相机画面与手部动作视为同一物理状态的两种投影，用海量无动作标签视频的未来帧预测补充稀疏动作标签监督；同时通过数据管线生成的细粒度意图描述，强制不同语言目标对应不同的预测未来视频与动作分布，避免模型退化为忽略指令的纯视觉惯性预测。

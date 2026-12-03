@@ -30,11 +30,15 @@ topic_confidence: 0.7142
 
 ### 一、业务切口与核心机制：为什么 Ideogram 选择 9.3B 参数与强制 JSON 中间表示
 
+![原站图表 · Six text bounding boxes anchor the title, subtitle, date, tagline, credit, and RSVP.](assets/auto_web_4a936f69_fig1.png)
+
 - 架构取舍（全单流 DiT + VLM 13 层编码）：据 [Ideogram 4.0 技术博客](https://ideogram.ai/blog/ideogram-4.0/) 与 `docs/model_architecture.md`，Ideogram 4.0 是从零训练的 9.3B 参数单流扩散变换器（34 层 Transformer，`emb_dim=4608`，18 个注意力头，`intermediate=12288` 的 SwiGLU MLP，`adaln_dim=512`，`rope_theta=5000000`，`mrope_section=(24, 20, 20)`，128 潜空间通道 `32 x 2^2`，最大文本 token 长度 2048），仅训练 DiT 主干并冻结前端文本编码器与后端 KL VAE。关键差异在于放弃 CLIP 或 T5，改用纯文本模式下的 `Qwen3-VL-8B-Instruct`，并抽取其中 13 个中间层隐状态拼接（layers 0, 3, ..., 33, 35），同时保留表层字形信息与深层空间组合语义。
 - 流匹配与非对称 CFG（Asymmetric CFG）：采用 Flow Matching 速度场预测与 Euler 采样器，按分辨率自动调节 logit-normal 噪声调度均值（原生支持 256–2048 px 任意 16 倍数边长，宽高比最高 6:1）。推理期无条件分支直接丢弃文本 token 而非填充空词，仅在图像潜空间上运行，从而可独立调节遵循度与画质节奏（如 `V4_QUALITY_48` 为 45 步 `gw=7` 加尾部 3 步 `gw=3` 精修，`V4_DEFAULT_20` 为 18+2 步，`V4_TURBO_12` 为 11+1 步）。
 - 强制 JSON Caption 与 Magic Prompt 桥梁：模型在训练期 100% 使用结构化 JSON 描述（包含 `high_level_description`、`style_description` 与 `compositional_deconstruction`），推理校验管线会直接拒绝非合法 JSON 的纯文本输入（甚至触发安全告警）。结构化字段带来三项可编程控制面：① `color_palette` 支持单图最多 16 个、单元素最多 5 个十六进制色值直控；② `bbox` 采用 `[y_min, x_min, y_max, x_max]` 0–1000 归一化坐标，经共享 3D MRoPE 精确锚定主体、背景与文字块；③ `text` 元素将字面文本与视觉字体描述解耦，支撑多行多字体排版。为降低自然语言用户门槛，CLI 默认调用免费的托管 `ideogram-4-v1` Magic Prompt 接口（亦开源 `ClaudeOpusMagicPromptV1` / `ClaudeSonnetMagicPromptV1` 系统提示词供 OpenRouter 自配）。
 
 ### 二、核心数据核查、商业授权拆解与工程边界
+
+![原站图表 · Six text bounding boxes set each word at its own scale, position, and rotation.](assets/auto_web_4a936f69_fig2.png)
 
 - ✅ 模型参数效率与客观基准核查（[Ideogram 4.0 技术博客](https://ideogram.ai/blog/ideogram-4.0/) 与 [GitHub README](https://raw.githubusercontent.com/ideogram-oss/ideogram4/main/README.md)）：在 9.3B 参数量级下，Ideogram 4.0 在 7Bench 布局控制 mIoU 达 0.69、X-Omni 英文图内 OCR 准确率达 0.97（官方散点图对比显示优于 Qwen-Image 20B、FLUX.2 [dev] 32B 与 HunyuanImage 3.0 80B MoE）、SpatialGenEval 空间推理综合准确率 0.76、Prism-bench 提示词遵循度 0.89。在 ContraLabs 邀请 10 位专业设计师进行的盲测中，Ideogram 4.0 夺得 47.9% 的第一顺位胜率，高于 Gemini 3.1 Flash Image Preview（Nano Banana 2）的 30.0%、FLUX.2 [max] 的 15.5% 与 Grok Imagine 1.0 的 15.0%；「是否愿意用于真实客户交付」均分 3.55 / 5（Nano Banana 2 为 2.84，Grok Imagine 1.0 为 2.61，FLUX.2 [max] 为 2.49）。
 - ⚠️ 评测口径与复现边界核查（口径提示）：① 7Bench 与 X-Omni 评测均开启了 Magic Prompt 扩写；② SpatialGenEval 原榜单裁判模型为 `Qwen2.5-VL-72B`，Ideogram 官方博客注记其统一替换为 `gemini-2.5-flash` 裁判，与外部榜单绝对值不可跨表硬比；③ `docs/prompting.md` 明确披露，开源仓随附的 Magic Prompt 系统提示词与 `ideogram.ai` 线上生产环境所用 Magic Prompt 并非同一套，本地自托管推理效果与官网线上实测存在系统性口径差。

@@ -32,6 +32,8 @@ topic_confidence: 0.5017
 
 ### 一、业务切口、核心机制与日报「泡沫消散追踪」台账设计回应
 
+![原站图表 · Rocket’s website shows its shutdown dateImage Credits:Jagmeet Singh / TechCrunch](assets/auto_web_055e1c2a_fig1.png)
+
 针对用户建议在日报（daily_report.py）中增加「倒闭的高估值 AI 公司」栏目以体感泡沫消散速度，本工作台给出如下可执行台账设计与机制落地方案：
 
 1. 入库准入门槛与口径分级：建议在日报巡检与归档台账中设立「AI 高估值倒闭/清算追踪（Bubble Deflation Tracker）」，准入硬门槛设定为「峰值估值达到 \$1 亿以上，或累计/单轮股权融资达到 \$1,500 万以上（含 Accel、Salesforce Ventures、Khosla Ventures 等头部机构背书）」，且发生明确终局事件——区分「有序关服清算（如 Rocket 于 2026-12-31 永久下线并聘请外部机构清算）」「破产重整」与「折价人才并购后关停独立云服务（如 Meta 并购 Conductor 后关停独立云）」，严禁把正常溢价并购退出混入泡沫破灭计数。

@@ -31,6 +31,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ### 一、架构正交拆解：为什么 BEV 与 Occupancy 没有被 UVE 消灭
 
+![原论文 p.1 · Figure 1: We propose BEVFormer, a paradigm for autonomous driving that applies both T…](assets/auto_pdf_c655ee48_fig1.png)
+
 1. 五个概念分属不同抽象层级，不存在单向取代关系
    - 空间与占用表征层：BEV（Bird's-Eye-View）解决多目图像向统一地平面网格投影；Occupancy 及 Occupancy Flow 解决「Object-centric 检测框无法描述异形障碍物（散落货物、建筑垃圾、特种工程车）」的缺陷，转向 Space-centric 的三维占用与运动预测。
    - 训练范式与表征主干层：End-to-End 解决感知、跟踪、预测、规划之间人工接口割裂造成的误差累积（如 2023 年 CVPR 最佳论文 UniAD，由 [Hongyang Li](../entities/people/Hongyang%20Li.md) 等主导）；UVE（Universal Vision Encoder）是面向多任务的 Foundation Encoder；World Model 则回答环境在动作条件下的状态演化规律。
@@ -42,6 +44,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
    - 互联网视频预训练（Tesla 官方披露 FSD V15 使用数百万互联网视频升级编码器）可补充物体遮挡与自然交互先验，但缺少传感器标定、精确深度与控制反馈，未来仍须与车队精确时空动作数据互补。
 
 ### 二、车端工程边界：Reality View 证明了什么，没证明什么
+
+![原论文 p.4 · Figure 2: Overall architecture of BEVFormer. (a) The encoder layer of BEVFormer conta…](assets/auto_pdf_c655ee48_fig2.png)
 
 1. Shared Representation 不等于 Shared Interpretation
    - 对照 Elon Musk 公开账本：UVE 以 18 Hz 输出特征，供 3B 参数驾驶模型与 1B 参数独立生成模型（Conditional MeanFlow / Diffusion）复用；生成分支结合历史画面加入噪声去噪，每次输出 8 帧 @ 36 fps，占用约 1/2 颗 AI4 SoC TRIP 加速器。

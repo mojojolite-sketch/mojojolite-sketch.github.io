@@ -31,6 +31,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ### 一、隐空间帧注入机制与三项核心工程改造
 
+![原论文 p.1 · Figure 1: We present Cosmos Policy, a state-of-the-art robot policy fine-tuned from t…](assets/auto_pdf_88ec9eec_fig1.png)
+
 对照 [arXiv:2601.16163v1 HTML 全文](https://arxiv.org/html/2601.16163v1)第 3–4 节与附录 A.1–A.2，Cosmos Policy 能够零架构改动跑通连续高精度控制的关键落在以下四步：
 
 1. ✅ 隐空间帧注入（Latent Frame Injection）与多视角适配：原版 `Cosmos-Predict2-2B-Video2World` 使用 Wan2.1 时空 VAE（将 `(1+T)×H×W×3` 压缩为 `(1+T/4)×H'×W'×16`，其中首帧不做时间压缩），文本条件通过 T5-XXL 嵌入交叉注意力注入、噪声步 `σ` 通过自适应层归一化 AdaLN 注入，原生仅支持单目首帧 + 文本输入。作者在图像序列前端保留 1 帧全零占位（适配首帧不压缩对齐），将多视角相机图（如 ALOHA 顶视 + 左右腕视 224×224 RGB）各自复制 4 份填入序列以换取独立隐帧，再为本体状态 `s`、动作块 `a`、未来状态与以有限长 MDP 下 Monte Carlo 回报估计的未来价值 `V(s')` 插入全零占位图；VAE 编码后直接用归一化至 `[-1, +1]` 并空间平铺复制的张量覆写对应隐帧，构成 11 帧隐空间序列 `(s, a, s', V(s'))`。推理提取动作或价值时直接对生成隐体积内的重复副本求均值并反归一化，完全绕开 VAE 解码器，且仅预测 `t+K` 步结果状态，不生成中间视频帧以控制序列长度。
@@ -38,6 +40,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 3. ✅ 50/25/25 联合批训练与双模型规划（4.2–4.3 节）：不同于传统 VLAs（如 RT-2、OpenVLA、π0.5）依赖静态图文预训练或过往世界模型（Dyna、MBPO、TD-MPC、Dreamer 系列以及外挂 MPPI / 独立奖励模型的 SAILOR 与 Latent Policy Steering、以及 Unitree Unifolm-WMA-0）拆分为独立模块的路线，Cosmos Policy 基础训练阶段在同一扩散架构内将每批次 50% 样本从成功示范采样以训练带辅助目标的策略 `p(a, s', V(s') | s)`，25% 从含失败轨迹的全量回放集采样训练世界模型 `p(s', V(s') | s, a)`，25% 训练价值函数 `p(V(s') | s, a, s')`。进入规划阶段时，将收集到的 648 条实机回放数据（505 条基线评测旧轨迹 + 143 条夹链袋补采轨迹）按 90% 世界模型与价值函数（各 45%）+ 10% 策略的配比微调出独立「规划模型」，并遮蔽 `(s, a)` 让价值函数只依赖想象出的 `s'`（对照实验亦测试遮蔽 `s'` 直接预测 Q-value 的无模型 Q-function 变体 `Q(s,a)`）；推理时采用「双模型部署（Dual Deployment）」——原策略模型并行采样 8 个候选动作块（10 步去噪），规划模型对每个候选自回归想象 3 个未来状态（5 步去噪）× 5 个价值估计（5 步去噪），用「多数派均值（majority mean）」抗双峰离群点选优执行。
 
 ### 二、全量基准表现、消融拆解与工程/商业边界核查
+
+![原论文 p.4 · Figure 2: The latent diffusion sequence of Cosmos Policy. We illustrate latent frame…](assets/auto_pdf_88ec9eec_fig2.png)
 
 1. ✅ 三大基准实测成绩与 OOD 细项反差（表 1–表 3）：
    - LIBERO 仿真（6,000 次试验，chunk `K=16`）：LIBERO-Spatial 98.1%、LIBERO-Object 100.0%、LIBERO-Goal 98.2%、LIBERO-Long 97.6%（总均分 98.5%），高于 CogVLA 97.4%、OpenVLA-OFT 97.1%、[π0.5](%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md) 96.9%、UniVLA 95.2%、π0 94.2%、Video Policy 94.0%（Long）、Dita 92.3%、UVA 90.0%（Long）与 Diffusion Policy 72.4%。

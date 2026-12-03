@@ -32,6 +32,8 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ### 一、业务切口与核心机制
 
+![原论文 p.1 · Figure 1: We introduce DO AS I DO, an algorithm that takes in-the-wild monocular RGB…](assets/auto_pdf_8630ed8d_fig1.png)
+
 本次圆桌由 Origami Robotics 联合创始人 Quanting (Daniel) Xie 主持，同台嘉宾横跨当前具身智能四条代表性路线：Amazon FAR 成员及芝加哥大学候任助理教授 [Haozhi Qi](https://haozhi.io/)、World Labs 机器人负责人及哥伦比亚大学助理教授 [Yunzhu Li](https://yunzhuli.github.io/)、Physical Intelligence（PI）仿真研究者 [Stone Tao](https://stonet2000.github.io/)，以及 UC Berkeley BAIR 博士后兼 Amazon FAR 成员 [Mahi Shafiullah](https://mahis.life/)。全篇围绕一个工程核心展开：==通用大模型（如 GPT-6 Astra、Argon）已经能像操作电脑软件一样接管仿真搭建、URDF/PhysX/MuJoCo 调参与高层规划，但在真实物理世界仍动作迟缓、缺少带力的动态交互与底层物理直觉，灵巧操作距离规模化部署仍卡在高质量交互数据、接触建模与硬件等效惯量三道物理门槛==。
 
 机制拆解上，嘉宾将 Real2Sim2Real 拆成三条并进但存在明显路线分歧的工程链条：
@@ -41,6 +43,8 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 3. 软硬件物理边界：人类食指触碰物体时的等效惯量仅约 6 克，而现有多数多指灵巧手因高减速比齿轮箱传动导致等效惯量高达 90—870 克；同时，可反向驱动性（柔顺性）虽有助于吸收 Sim-to-Real 误差，却会在重物持续抓取场景引发电机过热与自锁结构缺失问题。
 
 ### 二、核心数据核查、口径纠偏与合规/工程边界
+
+![原论文 p.4 · Figure 2: Method Overview. Our method leverages vision foundation models to reconstru…](assets/auto_pdf_8630ed8d_fig2.png)
 
 - ✅ 嘉宾机构与代表工作核验一致（本工作台核查）：经核对三位学者个人主页及 YC Launch 公开档案，[Haozhi Qi](https://haozhi.io/) 确任 Amazon FAR 研究员及芝加哥大学候任助理教授；[Yunzhu Li](https://yunzhuli.github.io/) 确为 World Labs 机器人负责人兼哥伦比亚大学助理教授（此前创立 SceniX 并并入 World Labs）；[Stone Tao](https://arxiv.org/abs/2410.00425) 为 GPU 并行仿真平台 ManiSkill3（arXiv:2410.00425）第一作者并在 PI 负责仿真基建；[Mahi Shafiullah](https://arxiv.org/html/2606.19333v1) 为 BAIR 博士后、Amazon FAR 成员及 Do as I Do（arXiv:2606.19333）核心作者，其与团队确实围绕单目 RGB 人类视频重定向开展了专门的数据筛选实证（圆桌口述 100 Days of Hands 仅约 4% 片段可用）。
 - ✅ 主办方硬件叙事与一手产品披露互相印证（本工作台核查）：主持人 Daniel 即 [Origami Robotics](https://www.ycombinator.com/launches/Pcl-origami-robotics-make-ai-to-learn-physical-skills-easier-than-ever) 联合创始人 Quanting Xie（CMU Robotics Institute 博士）。其官方博客 [A Million Hours Of What?](https://www.origami-robotics.com/blog/a-million-hours-of-what) 与 [Flow 产品页](https://www.origami-robotics.com/flow) 证实：Origami S1 手套通过编码器直接记录 20 个手指关节角度、指尖与掌心压力及手腕全局快门相机画面，并实测了蝴蝶刀技巧、魔方还原与工厂环境穿戴尺寸迭代（早期硬壳仅适配少数工人，后改为软壳）；Flow 机械手则明确采用液冷散热、低减速比直驱、可反向驱动及通过电机电流读取接触力反馈的设计，与圆桌中主持人预告的新机械手特性完全对应。

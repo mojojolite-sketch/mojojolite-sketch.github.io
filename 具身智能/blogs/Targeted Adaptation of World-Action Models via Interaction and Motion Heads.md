@@ -27,7 +27,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ### 一、业务切口与核心机制
 
+![原论文 p.1 · Figure 1. HeadLight: Targeted adaptation of WAMs via specialized attention heads. (a)…](assets/auto_pdf_ff7d622f_fig1.png)
+
 ### 核心定义、背景归属与实证边界
+
+![原论文 p.3 · Figure 2. Overview of HeadLight. (1) We identify Next-Interaction Heads by their sele…](assets/auto_pdf_ff7d622f_fig2.png)
 
 - ==HeadLight 方法核心定义==：HeadLight 是针对世界动作模型（World-Action Models, WAMs）泛化微调的功能导向稀疏参数选择方法。作者在冻结预训练 WAM 的 720 个视频注意力头（30 层×24 头）中因果识别出两类互不重叠的功能头——定位即将抓取或释放目标的 Next-Interaction Heads（Top K_N = 24，按掩码目标相对四类对照块 Random、Equidistant、Previous、After-next 的最小对数损失比边际 S_N 筛选）与追踪跨帧物体及机械臂位移的 Motion Heads（Top K_M = 48，按跨帧注意力诱导电位移场与参考光流余弦相似度 S_M 筛选）；随后在适配期冻结其余全部层与权重，仅用视频预测损失微调 24 个视频 Next-Interaction Heads、冻结 48 个视频 Motion Heads 并将动作预测梯度定向更新其配对的 48 个动作注意力头，合计仅更新 1.1% 模型参数（113.3M / 10.0B）即可同步校准交互落点与动作跟随。
 - 背景与归属（场景与利益归属）：论文（arXiv:2611.33963v1，2026-11-25 发布）由 UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 团队主导（Yuze Zhu 一作、Ken Jiankun Zheng，以及 [Trevor Darrell](../entities/people/Trevor%20Darrell.md) 与 [Roei Herzig](../entities/people/Roei%20Herzig.md)），联合多伦多大学（University of Toronto：Jacky Li）、南加州大学（University of Southern California, USC：Yusen Luo）及麻省理工学院（Massachusetts Institute of Technology, MIT：Chancharik Mitra）共同完成，全部作者均属高校学术机构、无企业实验室直接署名；实验底座复用了 Zero-WAM（10.0B 参数、分离双流联合注意力）与 LingBot-VA（共享权重统一 Transformer）。

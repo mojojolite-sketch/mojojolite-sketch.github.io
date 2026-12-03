@@ -32,6 +32,8 @@ topic_confidence: 0.9331
 
 ### 一、 业务切口、公司底座与核心机制
 
+![原论文 p.4 · Figure 1: Ford OCDA DrivAer model with closed cooling inserts \[33\].](assets/auto_pdf_acdbc955_fig1.png)
+
 #### 1. 公司主体穿透：4 年技术积累切入「算力与算法人才双缺」的中腰部工程团队
 - 创始团队与资本底座：BeyondMath 于 2022 年在英国伦敦与剑桥创立，创始人 Alan Patterson（CEO，30 年 ML 与软件工程履历，曾参与被 Amazon 收购的 Evi Technologies 与被 Google 收购的 Spider.io）与 Darren Garvey（CTO，前 Evi Technologies、HomeX、eBay 工程高管），商业化团队吸收了 Palantir 前商业拓展负责人 Wasil Rezk（CCO）及 Google Ads SRE 负责人 David Sharp。截至 2026-02-25，公司累计完成 \$18.5M 种子轮融资（\$10M 追加轮由 Cambridge Innovation Capital 领投，UP.Partners、Insight Partners 与车企 JLR 旗下 InMotion Ventures 跟投）。
 - 商业定位切换：传统车企与航空巨头拥有自研或高价咨询定制代理模型的预算，而中腰部制造业工程团队缺乏能调参的物理 AI 博士，又难以承受外部咨询按项目计费的长期驻场服务。BeyondMath 在 2026-10-21 将 Physics Factory 全面开放，采用「注册购买 Credits + 企业私有云/本地隔离部署」双轨制，试图用标准化 Agent 工程平台下沉承接这批算力与算法人才双缺的客户。

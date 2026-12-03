@@ -72,9 +72,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ### 核心观点
 
-![原论文 p.5 · Figure 1: PRIME W0 architecture.](assets/auto_pdf_2b182ce9_fig1.png)
+![原论文 p.1 · Figure 1. Representative demonstrations from FineART dataset. FineART is the largest…](assets/auto_pdf_2b182ce9_fig1.png)
 
-![原论文 p.6 · Figure 2: Four-stage training pipeline. (1) VLM Pretrain: the vision–language backbon…](assets/auto_pdf_2b182ce9_fig2.png)
+![原论文 p.4 · Figure 2. FineART dataset overview. (a) Distinct object classes represented in FineAR…](assets/auto_pdf_2b182ce9_fig2.png)
 
 - ==观点==：本轮集中发布的成果清晰勾勒出 2026 年底具身软件栈的“分工加速”——动作策略训练正在向“密集子任务切分 + 异步视觉世界模型预测 + 4B 级轻量进度评估器”三层拆解演进，取代单一端到端 VLA 硬抗长程误差的旧思路；同时，诸如 Bleu Robotics 和 破壳机器人 试图通过工程封装绕开海量数据墙，但其真实分水岭仍取决于未经筛选的工厂真机 OOD 验证，不能用仿真（AcrossDEX）或自测套件（PRIME W0 / Artificer）直接外推商用成熟度。
 

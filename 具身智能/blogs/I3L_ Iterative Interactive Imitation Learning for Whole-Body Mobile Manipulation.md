@@ -27,7 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ### 一、业务切口与核心机制
 
+![原论文 p.1 · Fig. 1. I3L combines interactive correction with iterative policy refinement. Left: 1…](assets/auto_pdf_d80e314b_fig1.png)
+
 ### 核心定义、背景归属与实证边界
+
+![原论文 p.3 · Fig. 2. JoyLo+ correction interface. Motorized arm leaders track policy targets durin…](assets/auto_pdf_d80e314b_fig2.png)
 
 - ==I3L 与 JoyLo+ 核心定义==：I3L（Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation）是面向长程全身移动操作「最后一公里可靠性缺口」的一体化硬件与交互式模仿学习（IIL）系统。硬件端开源低成本可反驱遥操作主手 JoyLo+（自主执行时由电机实时跟随策略关节目标，操作员轻触铜箔电容电极即触发接管并切换至重力补偿顺应模式，配合 JoyCon 同步控制躯干、移动底盘与夹爪）；学习端采用多轮部署—局部纠偏—聚合重训循环（4 轮 HG-DAgger 过滤），仅将主动纠偏帧与初始示教聚合重训，消除复合误差分布偏移。
 - 背景与归属（场景与利益归属）：论文（arXiv:2610.17748v2，2026-10-29 更新）由 Stanford University 团队主导，共一作者包括 Wensi Ai、Christopher Luey，核心作者涵盖 Karthik Dharmarajan、Evans Han、Yunfan Jiang、Stef Ren，并由 Jiajun Wu、李飞飞（Fei-Fei Li）与 Ruohan Zhang（兼署 Northwestern University）联合指导，Jianwen Xie 隶属 Lambda Inc.。真机主力移动操作平台采用星海图（Galaxea AI）R1 Pro 轮式双臂人形（23 维全身指令空间，运行 π0.5 VLA 底座），定点精操作采用 7-DoF Franka Panda（Diffusion Policy, DP），仿真基于 OmniGibson 运行 BEHAVIOR 场景。本文属高校主导的开源系统与算法实证研究，不涉及商业硬件销售绑定，但硬件 BOM 与 83 秒长程任务表现高度依赖特定机械结构与人工盯屏监管条件。

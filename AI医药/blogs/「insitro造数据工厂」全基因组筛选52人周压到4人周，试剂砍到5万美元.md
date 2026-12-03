@@ -28,6 +28,8 @@ topic_confidence: 0.9062
 
 ### 一、业务切口与核心机制：POSH 产线与「测量—稳定—优化」工程栈
 
+![原站图表 · Fig. 1: Overview and development of POSH platform.](assets/auto_web_41350278_fig1.png)
+
 1. 自建湿实验的底层动因与 ALS 靶点产出
 insitro 成立于 2018 年（公司名取自 in silico 与 in vitro 的结合）。Daphne Koller 判断 AI 制药卡点不在分子生成能力，而在缺少因果扰动数据——全球已获批疗法仅覆盖约 25%（四分之一）的人类疾病且多为症状缓解，公开文献偏倚阳性结果，患者活体样本也无法规模化施加基因敲除。在 ALS（肌萎缩侧索硬化）项目中，团队制备了 60 亿（six billion）个覆盖多元患者遗传背景的 iPSC 衍生运动神经元，结合高内涵成像与转录组学筛出一条新病理轴并锁定 3 个新靶点，其中包括管线 CTRO-2018 对应的靶点 ALS-1（并在此后获 BMS 进一步扩选 ALS-2 与 ALS-3）。
 
@@ -60,6 +62,8 @@ Koller 用名厨 Joël Robuchon 在 1996 年因依赖人工「边尝边调」难
 - 质控审查（Agentic QC）：2 名工程师用 6 周将多模态视觉语言模型从原型推进到生产，自动判别 7 类成像失效（欠曝噪声、高背景、过曝、失焦、杂质碎片、细胞重叠等）并输出文字归因供科学家裁决；其与人类专家审稿一致率达 82%，质控覆盖面扩大 80 倍以上，并在上线当晚即抓出相机驱动错帧一帧的隐性缺陷。
 
 ### 二、核心数据核查、口径纠偏与工程边界
+
+![原站图表 · Fig. 2: Computational pipeline and QC of POSH platform.](assets/auto_web_41350278_fig2.png)
 
 - ✅ 本工作台核查「工程效率与 POSH 指标还原度」：逐项对照 [Substack 一手原文](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) 与 [Nature Communications 论文](https://www.nature.com/articles/s41467-025-66778-6)，52 人周降至 4 人周（92%）、27.5 板降至 10 板（64%）、试剂 \$200,000 降至 \$50,000（75%）、条码效率 34%→47%→71%、CNN 碱基识别 66.6%→78.8%、Pyxscope 80 MB/s 与 95% 占比、agentic QC 一致率 82% 全部来自官方一手披露，编译稿转述准确。
 - ⚠️ 本工作台核查「CTRO-1013 临床时间表口径漂移」：触发稿称「一条 2026 年才准备进首次人体试验的自有分子 CTRO-1013」，该表述滞后于最新官方日程。对照 [2026-06-08 ADA 年会官方新闻稿](https://www.insitro.com/news/insitro-presents-new-data-demonstrating-its-ai-discovered-mash-candidate-shows-anti-fibrotic-signal-beyond-liver-fat-reduction-at-the-american-diabetes-association-86th-scientific-sessions/)，insitro 当时确实预期靶向 IRS1 的肝脏靶向 siRNA 候选分子 CTRO-1013（临床前降肝脏 IRS1 85%、新生脂质合成 59%、纤维化标志物 TIMP-1 37% 与 CK-18 68%）于「2026 年内（this year）」推进首次人体试验；但到 [2026-09-08 任命前 Affinia Therapeutics CMO Hideo Makimura 公告](https://www.insitro.com/news/insitro-appoints-hideo-makimura-as-chief-medical-officer-to-lead-its-transition-to-a-clinical-stage-company/)，公司已将肝脂肪与纤维化核心管线进入临床的时间口径更新为 2027 年初（early 2027）。

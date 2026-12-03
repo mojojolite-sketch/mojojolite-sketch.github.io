@@ -32,6 +32,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ### 一、机制拆解：从静态视觉编码到可调用 `ZOOM-IN` 的交错推理
 
+![原论文 p.2 · Figure 1. Comparison between text-based CoT Reasoning (left) and Thinking-with-Image…](assets/auto_pdf_9e4ce445_fig1.png)
+
 | 模块维度 | 论文技术方案与超参配置 | 本工作台工程核查 |
 | :--- | :--- | :--- |
 | 状态—工具—动作轨迹 | 定义迭代轨迹 $\tau = \{T_1, C_1, V_1, \dots, T_k, A_k\}$：$T_k$ 为文本推理假设，$C_k$ 触发视觉工具调用并返回局部图像 $V_k$，$A_k$ 为最终环境执行动作；目前仅启用 `ZOOM-IN` 单个工具 | ⚠️ 本工作台核查：单目第三视角画面在遮挡或小物体抓取时可通过局部放大补盲，但静态裁切无法替代腕部相机的视角视差（parallax）与深度接触信息 |
@@ -40,6 +42,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | GRPO 轨迹级强化学习 | 采样一组 $M$ 条轨迹，以稀疏结果奖励 $R(\tau)=\alpha_s I_{\text{success}}+\alpha_f I_{\text{format}}$ 计算组内相对优势（无独立 Critic 价值网络，参考 DeepSeek R1）；mini-batch 128、lr 2e-6、低/高 clip 比率 0.2 / 0.28 并施加对 SFT 参考模型的 KL 惩罚；在 8 张 NVIDIA H100 上全程训练约 3 天，推理采用 greedy decoding | ✅ 本工作台核查：Fig. 3 显示 RL 阶段任务成功率奖励从约 0.82 稳步升至约 0.96，同时平均响应长度下降——说明 GRPO 的核心作用不在增加推理步数，而在裁剪 SFT 阶段学到的冗余工具调用 |
 
 ### 二、核心基准数据与消融结果核查
+
+![原论文 p.4 · Figure 2. The upper panel illustrates the main process of our proposed Thinking-with…](assets/auto_pdf_9e4ce445_fig2.png)
 
 1. `LIBERO` 四套件成功率（Table 2，每项任务 50 个随机初始条件）：
    - `VLA-Thinker`：Spatial 98.7%（+7.1）、Object 99.0%（+3.7）、Goal 95.2%（+4.6）、Long 96.9%（+10.4）、总均分 97.5%（+6.5 vs `OpenVLA-OFT` 91.0%）。

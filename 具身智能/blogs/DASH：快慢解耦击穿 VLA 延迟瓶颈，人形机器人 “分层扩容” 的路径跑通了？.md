@@ -65,6 +65,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | NVIDIA GR00T N1.5（arXiv:2503.14734） | Eagle-2.5 VLM（截取中间层）+ 流匹配 DiT 动作专家，同步为主 | adaLN 适配器 + FLARE 未来潜表征对齐，底层插值 50–100 Hz | 单卡 L40 全链路 63.9 ms；下肢步态另由 GR00T-WholeBodyControl 独立承担 |
 
 ### 核心观点
+
+![原论文 p.1 · Fig. 2. (a) Uncertainty grows along the prediction horizon: the early portion of an a…](assets/auto_pdf_3887ceb2_fig2.png)
+
 - ==观点==：==DASH 的实质产业贡献不在于“消除 VLA 延迟诅咒”，而在于将双系统（System 2/1）工程接口从“硬拆双线程 + 经验手调固定延迟”推进到可复制的训练-部署一致性闭环（冻结 VLM + 实时 ResNet 补偿 + 随机失步采样 + 分数插值聚合）==。这一范式把推理延迟成本从“每增加十亿参数就必须升级端侧芯片”的同步困局中剥离出来，使 4B 级 VLM 配合轻量动作头即可在消费级单卡上稳态跑出 20 Hz 桌面灵巧操作；但在 8B 成功率倒挂与准静态测试边界未突破前，将异步快慢解耦泛化为“人形机器人大模型分层扩容已跑通”仍属过度外推。
 
 ![DASH：快慢解耦击穿 VLA 延迟瓶颈，人形机器人 “分层扩…：VLM 单体延迟对比](assets/auto_3887ceb2_bar.svg)

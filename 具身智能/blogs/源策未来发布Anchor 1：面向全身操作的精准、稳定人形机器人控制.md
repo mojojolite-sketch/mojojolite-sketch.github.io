@@ -65,6 +65,11 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | Weave（清华 IIIS / CUHK） | HOI 接触感知全身+双手 41 DoF 统一策略 | 显式追踪 29 DoF 全身 + 12 主动 DoF Inspire 灵巧手与接触 | 仅仿真（D_train 92.5% / D_test 65.0%），依赖真值里程计 | 补齐手—物接触动力学，但尚未完成纯机载传感的真机迁移 |
 
 ### 核心观点
+
+![原论文 p.3 · Figure 1. Anchor 1– Precise, responsive, and stable whole-body manipulation. (A) Prec…](assets/auto_pdf_cb3892fb_fig1.png)
+
+![原论文 p.5 · Figure 2. Benchmark construction and motion coverage. (A) Construction of the In-hous…](assets/auto_pdf_cb3892fb_fig2.png)
+
 - ==观点==：==Anchor 1 证明了把人形全身控制从「在线 IK 全关节重定向」切回「稀疏关键部位引导 + 误差反馈旁路直连解码器」能大幅抑制全身漂移与遥操废片率==，但它本质上仍是纯运动学位置跟踪器而非力控操作手，其长期价值取决于能否在 2026 年底按期开源权重并成为 VLA 生态的高精度通用下盘（System 0）。
 
 ---

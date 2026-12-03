@@ -29,6 +29,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 ### 一、核心机制与上下文五层重构
 
+![原站图表 · a benchmark table](assets/auto_web_77581dff_fig1.png)
+
 ==当推理型前沿模型接管长程编码工作流时，沿用老模型时代累加出来的防御性规则库与 Few-shot 示例，反而会在指令冲突与格式机械照搬中吞噬思考 Token 并拉低准确率==。Philipp Schmid 围绕 Gemini 4 Neon（1M Token 上下文窗口）的日常编码与评测实践，按上下文层次拆出五项减法与契约化改造：
 
 1. 清理冲突规则与一屏化用户配置：删除全局禁写注释等刚性代码风格禁令，改为要求模型参照当前仓库风格与注释密度自主判断；用户级 GEMINI.md 压缩至一屏之内，仅保留跨会话通用底线，原文示例包含：Draft locally 后先展示 diff 与命令再执行推送或改共享文档，Verify 所有主张、数字与 URLs 时必须核对一手来源，对长时评测 Set 进度监控定时器，Front-load 结论并采用 Simplified Technical English 短句主动语态，Avoid 正文内联反引号、粗体、破折号与括号堆砌。
@@ -38,6 +40,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 5. 阶段交接与会话分叉替代中途 Compaction：中途压缩不仅丢失行级代码细节迫使后续轮次重读文件，还会直接打断 Prompt Cache 命中；作者改用阶段末落盘短交接文件（记录目标、已定决策与精确文件路径）再开新会话，遇并行支线直接从当前节点分叉（fork），若自研 Agent 保留自动 Compaction 作兜底则建议延后至约 500k Token 触发。
 
 ### 二、一手原文对照、官方发布核查与工程边界
+
+![原站图表 · a chart showing AA Index v5.01 cost per task](assets/auto_web_77581dff_fig2.png)
 
 本工作台核查对照量子位编译稿、philschmid.de 一手长文及 Google 官方 [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) 公告，核验结果如下：
 

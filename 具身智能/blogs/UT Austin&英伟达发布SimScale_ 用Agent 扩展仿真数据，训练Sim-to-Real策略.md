@@ -34,6 +34,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ### 一、系统架构拆解：AssetEngine 与 DemoEngine 的闭环分工
 
+![原论文 p.1 · Fig. 1. SimScale Overview. SimScale scales up simulation data from one human demonstr…](assets/auto_pdf_59bb63ca_fig1.png)
+
 SimScale 将“仿真物体从哪里来”与“动作怎样随物体几何自适应”拆分为两个串联的智能体引擎，并在策略训练端接入视觉与动力学对齐。
 
 1. AssetEngine（类别级程序化资产生成器）：接收物体类别名称（如杯子 Mug）与可选任务约束，由三个子智能体协作迭代代码化的结构参数空间（不逐个单独生成静态网格），涵盖杯子、杯架、双耳锅、炉面、充电器、双抽屉柜等 6 类任务物体及床、椅子、水壶、冰箱、沙发、行李箱等共计 20 类家居物体。
@@ -55,6 +57,8 @@ SimScale 将“仿真物体从哪里来”与“动作怎样随物体几何自�
 4. 可控数字近亲（Controllable Digital Cousins，附录 A.5 & B.5）：针对从单张实拍图片或视频用 Real-to-Sim 重建出的真实物体数字孪生，通过最近邻搜索将其投影到 AssetEngine 生成器参数空间找到最接近实例，再对锅径、锅高、柄长、柄倾角或杯柄高度施加 10%、50%、100% 等可控扰动，兼顾局部几何保真与结构连贯性，延续了 Tianyuan Dai 团队此前的 Digital Cousins 研究脉络。
 
 ### 二、核心实证对比、口径核查与行业对照
+
+![原论文 p.2 · Fig. 2. SimScale Method. SimScale scales one human demonstration into demonstrations…](assets/auto_pdf_59bb63ca_fig2.png)
 
 每项真实任务在 5 组未见真实物体（仅 Real-Demos 见过其中 3 组，SimFoundry 从其中 1 组重建视频，SimScale 对所有测试物体完全零样本）上各测 20 次，计分标准：PutPot 直立放置并松手计 1 分；HangMug 完成交接得 0.5 分、挂稳松手得 1 分；PutCharger 拿起充电器得 0.3 分、拉开抽屉得 0.7 分、放入关门得 1 分。
 
