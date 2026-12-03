@@ -24,18 +24,23 @@ topic_confidence: 0.8891
 
 ## 深度拆解与复核
 
-### 一、业务切口与核心机制
 
-![原站图表 · Hercynine remodels the aged gut microbiota during intestinal aging. (a) Alpha diversity…](assets/auto_web_d84ac2a3_fig1.png)
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Ab‐Pe extract restores ISC homeostasis and accelerates intestinal functional recovery af…](assets/auto_web_d84ac2a3_fig1.webp)
+![原站图表 · Ab‐Pe extract mitigates age‐associated ISC dysfunction and preserves intestinal function…](assets/auto_web_d84ac2a3_fig2.webp)
+![原站图表 · Hercynine attenuates ISC aging and preserves intestinal function in aged flies. (a) Repr…](assets/auto_web_d84ac2a3_fig3.webp)
+![原站图表 · Hercynine remodels the aged gut microbiota during intestinal aging. (a) Alpha diversity…](assets/auto_web_d84ac2a3_fig4.webp)
+![原站图表 · Insulin signaling attenuation contributes to HER‐mediated ISC protection during aging. (…](assets/auto_web_d84ac2a3_fig5.webp)
+![原站图表 · Hercynine selectively improves aged human intestinal organoid growth and attenuates insu…](assets/auto_web_d84ac2a3_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
+### 一、业务切口与核心机制
 
 - ==组氨酸甜菜碱（HER）与《Aging Cell》机制论文是什么（核心定义）==：组氨酸甜菜碱（Hercynine，HER）是食用菌高丰度天然代谢物及麦角硫因生物合成前体；该《Aging Cell》机制论文（DOI: 10.1111/acel.70861，PMC13798140）研究了外源 HER 经抑制胰岛素/AKT 通路调控衰老肠道干细胞（ISC）稳态的作用机制，以评估「每日食用蘑菇替代商业抗衰补剂」说法的临床依据边界。
 - 背景与归属：论文由四川大学华西医院代谢与衰老实验室 Zhang Qian、Fu Fang 完成，[陈海阳 (Haiyang Chen)](../entities/people/陈海阳%20%28Haiyang%20Chen%29.md) 与陈易（Yi Chen）任共同通讯作者（受国自然基金 32470879 资助）；口径与利益披露——实验核心标准化提取物 PA1702 由商业食用菌企业 [SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD.](../entities/companies/SICHUAN%20RUZHEN%20EDIBLE%20MUSHROOM%20CO.%20LTD..md) 供应并获其研究支持，触发线索为公众号 `王药师健康说` 科普文。
 - Empirical 核心结果与实证边界：果蝇体内实验（1% 40 °Brix 提取物或 100 μM HER）下调胰岛素/AKT 信号（GSEA NES = -1.89, padj = 0.02）、抑制衰老 ISC 异常增殖并延长寿命，4 名胃癌术后供体体外小肠类器官亦见通路保守性；实证边界在于全文零哺乳动物（小鼠/大鼠）在体实验、零人体药代动力学（PK）或人体随机对照试验（RCT），且 Wiley 补充附表（Table S3）因 403 拦截暂未取回，当前证据层级不足以反证已有小型人体 RCT 积累的麦角硫因或 NMN 补剂。
 
 ### 1. 机制与实验证据分层拆解
-
-![原站图表 · Insulin signaling attenuation contributes to HER‐mediated ISC protection during aging. (…](assets/auto_web_d84ac2a3_fig2.png)
-
 1. 衰老肠道上皮失稳与 HER 的靶向阶段：果蝇与哺乳动物老年肠道均表现为 ISC 异常增殖却分化受阻（成熟肠内分泌细胞 EE 减少、未成熟前体堆积），进而引发屏障渗漏（Smurf+ 升高）与慢性炎症。研究显示 1% Ab-Pe 或 100 μM HER 在年轻稳态或 BLM 急性损伤第 1 天并不干扰正常 ISC 激活，而在恢复期第 3 天（Rec-3d）加速 Dl+ 干细胞与 pH3+ 有丝分裂细胞回落至静息基线，避免修复失控。
 2. 微生物组重塑是伴随现象，功能非必需：针对衰老与损伤果蝇中肠的 16S rRNA（5 组平行 × 30 条中肠）与宏基因组测序（ANOSIM R = 0.752, p = 0.001）表明，HER 会部分回调菌群结构（升高共生菌 Commensalibacter，压低随衰老扩增的 Acetobacter 与 Gluconobacter）。但关键的反向验证显示：用三联抗生素（500 μg/mL 氨苄西林 + 50 μg/mL 四环素 + 200 μg/mL 利福平）清除肠道菌群后，HER 对老年 ISC 与屏障功能的保护作用依然保留；反之，将 HER 处理供体的粪便菌群移植（FMT）给无菌受体并未能显著复现直接口服 HER 的保护效应，从而以正反实验把菌群变化降格为伴随结果。
 3. 胰岛素/AKT 信号的因果遗传学与体外保守性：对 FACS 分选的 esg+ 干/祖细胞 RNA-seq 显示，HER 组较老年对照组有 18 个基因显著上调、95 个基因显著下调（|log2FC| > 1.5, padj < 0.05），下调通路显著富集胰岛素受体信号（p-AKT 与 p-4E-BP1 免疫荧光下降）。功能上，在果蝇 ISC 中特异性敲低胰岛素受体（InR RNAi）或联用 PI3K 抑制剂 LY294002（50 μM）可模拟 HER 效果且叠加 HER 无额外增益；而持续激活型 InR（InR^CA）则完全阻断 HER 的保护效应。但论文 Discussion 严谨指出，非叠加效应只说明收敛于同一通路，尚不能证明 HER 直接结合胰岛素受体或 AKT 蛋白本身。

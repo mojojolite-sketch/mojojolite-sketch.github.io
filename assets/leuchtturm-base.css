@@ -2029,3 +2029,126 @@ details.fiveq-drawer summary {
   font-size: 12.5px;
   color: var(--muted);
 }
+/* Primary Visual Gallery Deck */
+.visual-deck {
+  margin: 16px 0 22px;
+  border: 1px solid var(--rule);
+  background: var(--paper-alt, #f6f2e8);
+  padding: 12px 14px;
+}
+.vd-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--rule);
+}
+.vd-kicker {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.05em;
+  color: var(--accent, #1e563a);
+  font-weight: 600;
+}
+.vd-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.vd-btn,
+.vd-zoom-hint {
+  appearance: none;
+  border: 1px solid var(--rule-dark, #c4bba8);
+  background: var(--paper, #faf7f0);
+  color: var(--ink, #1f2421);
+  padding: 3px 9px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  cursor: pointer;
+}
+.vd-btn:hover:not(:disabled),
+.vd-zoom-hint:hover {
+  border-color: var(--accent, #1e563a);
+  color: var(--accent, #1e563a);
+}
+.vd-btn:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+.vd-counter {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  min-width: 44px;
+  text-align: center;
+}
+.vd-stage {
+  position: relative;
+  margin-top: 10px;
+  text-align: center;
+}
+.vd-slide {
+  display: none;
+  margin: 0;
+}
+.vd-slide.is-active {
+  display: block;
+}
+.vd-slide img {
+  max-width: 100%;
+  max-height: 520px;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  cursor: zoom-in;
+}
+.vd-caption {
+  margin-top: 9px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  text-align: center;
+}
+.vd-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+.vd-dot {
+  appearance: none;
+  min-width: 24px;
+  height: 22px;
+  padding: 0 6px;
+  border: 1px solid var(--rule-dark, #c4bba8);
+  background: var(--paper, #faf7f0);
+  color: var(--muted);
+  font-size: 11.5px;
+  font-family: var(--font-mono);
+  cursor: pointer;
+}
+.vd-dot.is-active {
+  background: var(--accent, #1e563a);
+  border-color: var(--accent, #1e563a);
+  color: #ffffff;
+}
+dialog.visual-lightbox .lb-stage {
+  padding: 12px;
+  text-align: center;
+}
+dialog.visual-lightbox #vlb-img {
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}

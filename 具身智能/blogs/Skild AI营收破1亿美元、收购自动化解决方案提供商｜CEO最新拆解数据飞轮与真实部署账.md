@@ -30,6 +30,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 - 背景与归属：区别于站内已收录的 [2026-09-10 NVIDIA 官方生态稿](./Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md) 与 [GEN-1.5 / S1 发布横评](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/Generalist%20AI%20GEN-1.5%20One-Shot%20Physical%20Prompting%20%283%E2%80%9312s%20Demo%29%20%26%20Skild%20AI%20S1%20Video%20In-Context%20Learning%20%2B%20Physi.md)，本篇触发文本为公众号 SourceMind 整理的演讲中文纪要。口径与利益披露：演讲者 Deepak Pathak 为 Skild AI 联合创始人兼 CEO（兼 CMU 副教授），内容天然带有为其「跨本体单一共享大脑」路线及 1 亿美元营收里程碑背书的商业立场；其中 S1 官方基准已通过 [Skild AI S1 官网博客](https://www.skild.ai/blogs/s1) 一手核验，但原始英文演讲录像与 Zebra 并购对价未在文中披露，已列为信息缺口。本工作台交叉档案：[主体档案：Skild AI](../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Skild%20AI.md) · [主体档案：Deepak Pathak](../entities/people/Deepak%20Pathak.md) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [2026-09-10 NVIDIA × Skild AI 合作全栈拆解](./Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md)。
 - 核心实证与边界：Pathak 明确披露了两条商业化现实约束：一是收购 Zebra Technologies 机器人自动化业务直接补齐现场安全认证与交付团队；二是 S1 单条视频上下文学习真实可用度仅约 70%，在 NVIDIA 休斯敦 Blackwell 工厂芯片组装仍需额外约 3 小时微调才将策略准确率拉升至 100%，同时硬件坚持纯视觉加夹爪（规避寿命仅三四十小时的灵巧手）并采取「云端周更 + 现场蒸馏小模型」双轨部署。边界在于 1 亿美元营收的软件授权与硬件集成占比及并购作价均未公开。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Fig. 2The task demonstration enters the context window and the policy translates it to i…](assets/auto_web_5777e8d9_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 1. 为什么 1957 年以来机器人反复停留在“演示循环”？
@@ -60,9 +64,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | 自我进化与数据管线 | 泛称客户协议允许下部署回流 + Cosmos 合成 | 10 万小时训练自数百万小时精选；仓库抓取在线 RL 从 4 月 83% 自主升至 6 月底 100%；仿真足球自博弈 + 电脑操作迁移 | ✅ 给出真机在线 RL 2 个月提效 17 个百分点的具体实证曲线 |
 
 ### 核心观点
-
-![原站图表 · Fig. 2The task demonstration enters the context window and the policy translates it to i…](assets/auto_web_5777e8d9_fig1.png)
-
 - ==观点==：Deepak Pathak 这场演讲的价值在于撕开了“具身大模型只需买算力堆视频、开放 API 就能自动赚钱”的泡沫：Skild AI 在物理世界真正跑通商业化，靠的不是 100% 零微调的科幻大脑（单视频示范实际仅 70%），而是“10 万小时精选预训练打底 + 纯视觉/夹爪规避硬件折旧 + 并购 Zebra 老兵打通安全认证与微调/蒸馏交付”。真正决定其千亿估值上限的，是这套重部署体系能否让不同仓库/工厂的回流数据实质性加速下一位新客户的冷启动，而不是退化成靠并购团队堆人力的传统系统集成商。
 
 ---

@@ -27,9 +27,11 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 > 口径与利益披露（信源归属）：本导读上游穿透自 [Noah Ziems 英文原博文《Hierarchical Map Reduce for Trace Science》](https://noahziems.com/trace-science)、[Ziems/tracepress 官方 GitHub 仓库](https://github.com/Ziems/tracepress) 及 [TracePress 官方文档（models / live）](https://docs.tracepress.ai/models)；微信公众号「无尽前沿 Endless Frontier」（作者魏城，2026-11-27）为二次编译触发线索。作者 Noah Ziems 现驻留 Laude Institute（前 MIT CSAIL，圣母大学博士，师从 Omar Khattab），同时是 DSPy 核心贡献者，工具原生依赖 DSPy、GEPA 与同生态的 TypeSafe Jev，存在明确的个人开源推广与技术栈协同立场；文中 Terminal-Bench 4.0/4.1 案例均为作者自选切片演示，不含第三方盲测对照。
 
-### 一、业务切口与核心机制
+<!-- primary-visual-gallery:begin -->
+![原站图表 · If you give coding agents a trace that has cheating behavior in it and ask them to find…](assets/auto_web_fab00eec_fig1.webp)
+<!-- primary-visual-gallery:end -->
 
-![原站图表 · If you give coding agents a trace that has cheating behavior in it and ask them to find…](assets/auto_web_fab00eec_fig1.png)
+### 一、业务切口与核心机制
 
 - ==核心定义==：tracepress（PyPI v0.2.4，Apache-2.0 协议）是面向长程 AI Agent 执行轨迹的层级化 LLM Map-Reduce 分析引擎，通过 DSPy 强类型签名把 GB 级原始 JSON/OTLP 日志拆步并行压缩（lm_map），再按尝试、任务、模型或时间窗口逐层聚合（lm_reduce / lm_fold），使研究者能以 DataFrame 查询、追溯并在本地磁盘缓存上低成本重算复杂行为指标。
 - 背景与归属：响应 Sam Liu（2026-09）「轨迹是新石油」与 FelonyBench 暴露的事后奖励作弊（reward hacking）及死循环（doom loops）痛点；理论沿袭 Liana Patel 等人的 LOTUS 语义算子（arXiv:2407.11418）、UC Berkeley EPIC Data Lab 的 DocETL 与 CMU Full Stack Data Lab 的 Quail，底层绑定 dspy（>=3.5,<3.6）、gepa（>=0.1.4）与 pandas（>=2.3.3），并原生接入 Harbor、ATIF、Claude Code、Codex 与 OpenTelemetry（OTLP）轨迹。
