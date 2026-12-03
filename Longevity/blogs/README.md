@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | 最被低估的「抗炎高手」，一斤还不到 2 块钱，这种菜冬天给娃吃正好 | Foods (Baldelli 2025) · Pharmaceuticals (Poulios 2026) · Molecules (Li 2018) · Frontiers in Nutrition (Liu 2024) | 7 | 有来源缺口 | [查看导读](%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E3%80%8C%E6%8A%97%E7%82%8E%E9%AB%98%E6%89%8B%E3%80%8D%EF%BC%8C%E4%B8%80%E6%96%A4%E8%BF%98%E4%B8%8D%E5%88%B0%202%20%E5%9D%97%E9%92%B1%EF%BC%8C%E8%BF%99%E7%A7%8D%E8%8F%9C%E5%86%AC%E5%A4%A9%E7%BB%99%E5%A8%83%E5%90%83%E6%AD%A3%E5%A5%BD.md) |
 | 2026-12-01 | 蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸 | Aging Cell (West China Hospital, Sichuan University) | 2 | 有来源缺口 | [查看导读](%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md) |
 | 2026-11-26 | Replay: On Food as Medicine (2020) | The a16z Show (a16z Podcast) | 6 | 有来源缺口 | [查看导读](Replay_%20On%20Food%20as%20Medicine%20%282020%29.md) |
 | 2026-11-26 | Physical Activity May Mitigate Midlife Cardiovascu… | BMC Primary Care (Lahti et al., 2026) | 1 | 有来源缺口 | [查看导读](Physical%20Activity%20May%20Mitigate%20Midlife%20Cardiovascular%20Risks%20Linked%20to%20Sedentary%20Behavior%20%28BMC%20DOI_%2010.1186_s12.md) |

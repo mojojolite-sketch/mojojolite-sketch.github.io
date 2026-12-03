@@ -85,7 +85,7 @@
 | Amazon Web Services (AWS) | [企业官网](https://aws.amazon.com/) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 2 | 1 | 4 | Amazon 旗下云计算与 AI 算力部门；2026Q3 单季净销售额 459.84 亿美元（+39.3% YoY），营业利润 177.73… | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | Amazon.com, Inc. | [Official Site](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 10-Q for the Quarterly …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +1 | 2 | 2 | 4 | 上市公司法定披露主体，统一聚合至 Amazon.com, Inc. 主体档案 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | AMD | [Official Site · 机构官网](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据… | [查看档案](companies/AMD.md) |
-| Anthropic | [website](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | Anthropic 官方网站（对齐库内 Anthropic 主体） | [查看档案](companies/Anthropic.md) |
+| Anthropic | [website](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | Anthropic 官方网站 | [查看档案](companies/Anthropic.md) |
 | Apple | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Apple.md) |
 | Arista Networks | [公司官网](https://www.arista.com/)、[公司IR](https://investors.arista.com/) | [Arista Networks, Inc. (NYSE: ANET) Q3 2026 Fo…](https://www.sec.gov/edgar/browse/?CIK=0001596532) | 1 | 1 | 1 | — | [查看档案](companies/Arista%20Networks.md) |
 | Arm | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Arm.md) |

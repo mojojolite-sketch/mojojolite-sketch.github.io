@@ -18,7 +18,7 @@
 
 - ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
 - → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · C 轮参投 · Series C（rule_verified/verified）
-- ← Mark Chen · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
+- ← [Mark Chen](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Mark%20Chen.md) · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
 - ← Hemanth Asirvatham (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
 - ← [Mercor](../companies/Mercor.md) · 供应 / 服务 · 专家后训练数据与 RL 环境（rule_verified/verified）
 - → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）

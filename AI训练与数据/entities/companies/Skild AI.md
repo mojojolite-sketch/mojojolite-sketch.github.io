@@ -18,6 +18,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Deepak Pathak](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Deepak%20Pathak.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
+- → [NVIDIA](../companies/NVIDIA.md) · 合作 / 联合研发 · GPU-accelerated simulation solvers / Newton · Physical AI / Cosmos / Isaac Lab / Newton GPU solvers / Foxconn Blackwell assembly（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

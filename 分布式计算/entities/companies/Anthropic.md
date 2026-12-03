@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Anthropic 官方网站（对齐库内 Anthropic 主体）
+- 核心定位与说明：Anthropic 官方网站
 - 关联账号与官方入口：
-  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic 官方网站（对齐库内 Anthropic 主体）
+  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic 官方网站
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -63,6 +63,7 @@
 - ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
 - ← Jared Kaplan · 创立 · Chief Science Officer & Co-Founder（rule_verified/verified）
 - → Bristol Myers Squibb · 供应 / 服务 · enterprise\_ai\_deployment（rule_verified/verified）
+- → Vercept · 并购 / 接盘 [2026-02-01..至今]（rule_verified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

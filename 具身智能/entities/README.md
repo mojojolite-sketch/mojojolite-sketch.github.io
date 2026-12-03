@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 173 | 108 | 79 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 123 | 223 | 105 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 175 | 110 | 81 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 127 | 229 | 108 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 72 | 101 | 64 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 74 | 103 | 65 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -73,6 +73,7 @@
 | Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [查看档案](people/Pulkit%20Agrawal.md) |
 | Qian Wang (王潜) | [Personal / arXiv Author](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) | [查看档案](people/Qian%20Wang%20%28%E7%8E%8B%E6%BD%9C%29.md) |
 | Qiayuan Liao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) | [查看档案](people/Qiayuan%20Liao.md) |
+| RLinf | [website](https://rlinf.org/en/) | [查看档案](companies/RLinf.md) |
 | RoboDojo Benchmark | [GitHub](https://github.com/robodojo-benchmark) | [查看档案](companies/RoboDojo%20Benchmark.md) |
 | Ropedia | [GitHub](https://github.com/Ropedia) | [查看档案](companies/Ropedia.md) |
 | Ruohan Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Ruohan) | [查看档案](people/Ruohan%20Zhang.md) |
@@ -81,6 +82,7 @@
 | Sicheng Gao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Sicheng) | [查看档案](people/Sicheng%20Gao.md) |
 | SimScale | [Hugging Face](https://huggingface.co/simscale-agentic) | [查看档案](companies/SimScale.md) |
 | Stef Ren | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ren%2C+Stef) | [查看档案](people/Stef%20Ren.md) |
+| Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan) | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | UMI-Live Project | [official\_website](https://umi-live.github.io/) | [查看档案](companies/UMI-Live%20Project.md) |
 | UT Austin & MIT | [arXiv](https://arxiv.org/search/?searchtype=author&query=Dass%2C+Shivin) | [查看档案](people/UT%20Austin%20%26%20MIT.md) |
@@ -104,6 +106,7 @@
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 柏川数据（ByteTree.AI） | [ByteTree.AI Official Website](https://www.bytetree-ai.com/) | [查看档案](companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) |
+| 腾讯 | [huggingface](https://huggingface.co/tencent) | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 
 <a id="people"></a>
@@ -145,7 +148,7 @@
 | Fanqi Lin | [arXiv](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Fanqi) | [Data Scaling Laws in Imitation Learning for R…](https://arxiv.org/abs/2410.18647) | 2 | 1 | 10 | 清华大学交叉信息研究院高阳团队研究者 | [查看档案](people/Fanqi%20Lin.md) |
 | Govind Velamoor | [arXiv](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) | [UMI-Live for In-The-Wild Bimanual Robotics Da…](https://arxiv.org/abs/2610.39385) | 1 | 1 | 2 | AfterQuery-Research联合开源UMI-Live论文共一作者 | [查看档案](people/Govind%20Velamoor.md) |
 | Grace Lam | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Grace%20Lam.md) |
-| Guanya Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Guanya) | [Flow Policy Gradients for Robot Control (FPO+…](https://arxiv.org/abs/2602.02481) | 1 | 1 | 0 | CMU 机器人研究所（RI）助理教授、Amazon FAR 研究者；面向极端动态与非线性系统的安全强化学习、敏捷控制与全身运控专家。 | [查看档案](people/Guanya%20Shi.md) |
+| Guanya Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Guanya)、[x](https://x.com/GuanyaShi) | [Flow Policy Gradients for Robot Control (FPO+…](https://arxiv.org/abs/2602.02481) +1 | 2 | 2 | 4 | CMU 机器人研究所（RI）助理教授、Amazon FAR 研究者；面向极端动态与非线性系统的安全强化学习、敏捷控制与全身运控专家。 CMU… | [查看档案](people/Guanya%20Shi.md) |
 | Haixu Wu（吴海旭） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) | [GeoPT: Scaling Physics Simulation via Lifted …](https://arxiv.org/abs/2602.20399) +1 | 1 | 2 | 4 | TensorWorld（北京物原科技）创始人兼 CEO（1998年生，清华软件学院本博、导师龙明盛、2022年清华特奖；MIT CSAIL … | [查看档案](people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) |
 | Haode Zhang | [Personal Academic Homepage](https://haodezhang.github.io/) | [OmniTacTune: Policy-Agnostic Real-World RL fo…](https://arxiv.org/abs/2607.03723) | 1 | 1 | 2 | 上海交通大学本科，2025 年 UMD 暑期实习受 Ruohan Gao 与 Kelin Yu 指导，现为 CMU 机器人硕士生。 | [查看档案](people/Haode%20Zhang.md) |
 | Haoyi Duan | [arXiv](https://arxiv.org/search/?searchtype=author&query=Duan%2C+Haoyi) | [WorldOracle: Benchmarking Action-Conditioned …](https://arxiv.org/abs/2610.18826) | 1 | 1 | 4 | WorldOracle 动作条件世界模型评测基准（Princeton / UT Austin / NVIDIA / AgiBot 联合发布，… | [查看档案](people/Haoyi%20Duan.md) |
@@ -184,12 +187,14 @@
 | Ken Goldberg | — | 待补 | 1 | 0 | 6 | — | [查看档案](people/Ken%20Goldberg.md) |
 | Ken Jiankun Zheng | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zheng%2C+Ken+Jiankun) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | Ken Jiankun Zheng arXiv 作者索引 | [查看档案](people/Ken%20Jiankun%20Zheng.md) |
 | Kunyang Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Kunyang) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](people/Kunyang%20Lin.md) |
+| Kyle Vedder | [website](https://vedder.io/) | [The End of Robot Learning and The Last Resear…](https://vedder.io/misc/end_of_robot_learning.html) | 1 | 1 | 4 | 机器人学习研究者 Kyle Vedder 个人研究主页 | [查看档案](people/Kyle%20Vedder.md) |
 | Li Chen | [arXiv](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Li) | [Anchor 1: Precise and Stable Humanoid Control…](https://arxiv.org/abs/2611.00193) | 1 | 1 | 2 | 源策未来联合创始人及项目负责人。 | [查看档案](people/Li%20Chen.md) |
 | Liu Cao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Cao%2C+Liu) | [Weave: Learning Whole-Body Dexterous Loco-Man…](https://arxiv.org/abs/2609.16683) | 1 | 1 | 1 | — | [查看档案](people/Liu%20Cao.md) |
 | Liuchuan Yu | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+L) | [EgoKit: Towards Unified Low-Cost Egocentric D…](https://arxiv.org/abs/2605.16797) | 1 | 1 | 4 | • 论文作者，聚焦异构设备低成本第一视角采集。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Liuchuan%20Yu.md) |
 | Lizhi Yang | [GitHub](https://github.com/lzyang2000) | [MorphMimic: One World, One Policy](https://lzyang2000.github.io/morphmimic/) | 1 | 1 | 1 | Caltech 研究员，复用已有主体建档记录。 | [查看档案](people/Lizhi%20Yang.md) |
 | Lizhi Yang (arXiv) | [arXiv](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Lizhi) | [MorphMimic: One World, One Policy](https://lzyang2000.github.io/morphmimic/) | 1 | 1 | 1 | 学术署名索引入口。 | [查看档案](people/Lizhi%20Yang%20%28arXiv%29.md) |
 | Mahi Shafiullah | [Personal Homepage](https://mahis.life/) | [Do as I Do: Dexterous Manipulation Data from …](https://arxiv.org/html/2606.19333v1) | 1 | 1 | 11 | Mahi Shafiullah 个人学术主页 | [查看档案](people/Mahi%20Shafiullah.md) |
+| Mark Chen | — | 待补 | 1 | 0 | 8 | — | [查看档案](people/Mark%20Chen.md) |
 | Mathilde Papillon | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Papillon%2C+Mathilde) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 加州大学圣塔芭芭拉分校（UCSB）Geometric Intelligence Lab（导师Nina Miolane）与Goodfire A… | [查看档案](people/Mathilde%20Papillon.md) |
 | Matthew Kowal | [学者个人主页](https://mkowal2.github.io/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | Goodfire AI研究科学家，专注视频理解、具身VLA策略内部表征几何与概念干预，arXiv:2610.20840共同资深作者。 | [查看档案](people/Matthew%20Kowal.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) | 1 | 1 | 1 | 卡内基梅隆大学助理教授，控制理论与决策学习共同导师。 | [查看档案](people/Max%20Simchowitz.md) |
@@ -300,6 +305,7 @@
 | Agility Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Agility%20Robotics.md) |
 | Ambi Robotics | — | 待补 | 1 | 0 | 6 | — | [查看档案](companies/Ambi%20Robotics.md) |
 | AMD | [Official Site · 机构官网](https://www.amd.com/)、[官方网站](https://ir.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +1 | 2 | 2 | 7 | 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据… | [查看档案](companies/AMD.md) |
+| Anthropic | [website](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) | 1 | 1 | 8 | Anthropic 官方网站 | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
 | By Crux | [Official Website](https://bycrux.com/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | Montaj 独立官网为 https://montaj.ag/ | [查看档案](companies/By%20Crux.md) |
@@ -365,6 +371,7 @@
 | Physical Intelligence | [Official Website](https://www.pi.website/)、[GitHub](https://github.com/Physical-Intelligence)、[Official](https://www.physicalintelligence.company/) | [π0.7: a Steerable Generalist Robotic Foundati…](https://arxiv.org/abs/2604.15483) +7 | 8 | 8 | 20 | 通用机器人基础模型公司 openpi 代码与权重发布仓 通用机器人基础模型机构 | [查看档案](companies/Physical%20Intelligence.md) |
 | PrismaX | [Official](https://www.prismax.ai/)、[GitHub](https://github.com/PrismaXAI)、[X](https://x.com/PrismaXai) | [Quick Note: π0.5 Inference in 16 GB](https://www.prismax.ai/blog/pi05-inference-in-16gb) +1 | 1 | 2 | 2 | 由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。 机器人数据采集… | [查看档案](companies/PrismaX.md) |
 | Project Prometheus | [Website](https://prometheus.co/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，… | [查看档案](companies/Project%20Prometheus.md) |
+| RLinf | [website](https://rlinf.org/en/) | [GS-Playground: A High-Throughput Photorealist…](https://arxiv.org/abs/2604.25459) +1 | 1 | 2 | 4 | RLinf 具身强化学习训练基建官方主页 | [查看档案](companies/RLinf.md) |
 | RLWRLD | — | 待补 | 1 | 0 | 11 | — | [查看档案](companies/RLWRLD.md) |
 | Robocurve | [official\_website](https://robocurve.ai/) | [Robocurve — Real-world evaluations of physica…](https://robocurve.ai/) | 1 | 1 | 3 | 页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表 | [查看档案](companies/Robocurve.md) |
 | RoboDojo Benchmark | [GitHub](https://github.com/robodojo-benchmark) | [RoboDojo: A Unified Sim-and-Real Benchmark fo…](https://arxiv.org/abs/2607.04434) | 1 | 1 | 3 | 维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。 | [查看档案](companies/RoboDojo%20Benchmark.md) |
@@ -376,6 +383,7 @@
 | SimScale | [Hugging Face](https://huggingface.co/simscale-agentic) | [simscale-agentic/simscale-datasets (Hugging F…](https://huggingface.co/datasets/simscale-agentic/simscale-datasets) | 1 | 1 | 6 | 托管 simscale-datasets | [查看档案](companies/SimScale.md) |
 | Skild AI | [Official Website](https://www.skild.ai/) | [Introducing S1: In-Context Learning for Robot…](https://www.skild.ai/blogs/s1) | 1 | 1 | 2 | 官方公司与模型发布入口 | [查看档案](companies/Skild%20AI.md) |
 | Stereolabs | [Official Website](https://www.stereolabs.com/) | [Stereolabs Launches ZED Box 2 Series for Phys…](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) +1 | 1 | 2 | 2 | 同主体官网入口。 | [查看档案](companies/Stereolabs.md) |
+| Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan)、[official\_site](https://tairos.tencent.com/) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯混元与 Robotics X 联合开源主入口 腾讯具身智能开放平台主入口 | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [TensorWorld — Building physical reality in th…](https://tensorworld.com/) | 1 | 1 | 4 | 北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Nativ… | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | Tesla | [Official Site](https://www.tesla.com/)、[X](https://x.com/Tesla) | [Elon Musk on FSD v15 Reality View, Universal …](https://x.com/elonmusk/status/2124458557525397780) +2 | 3 | 3 | 12 | Tesla 集团官方主站 发布 FSD (Supervised) v15 推送说明 | [查看档案](companies/Tesla.md) |
 | Tutor Intelligence | [公司官网](https://www.tutorintelligence.com/) | [Investing in Tutor Intelligence](https://www.a16z.news/p/investing-in-tutor-intelligence) +1 | 2 | 2 | 3 | Tutor Intelligence 官方网站入口（对齐主体档案 entity-company-tutorintelligence-c995… | [查看档案](companies/Tutor%20Intelligence.md) |
@@ -415,6 +423,7 @@
 | 清研精准 | [机构官网](https://www.tsingstandard.com/) | [产品服务｜清研精准 Physical AI 数据采集与工业数据平台](https://www.tsingstandard.com/products.html) +2 | 1 | 3 | 2 | 苏州市清研精准汽车科技有限公司官网。 | [查看档案](companies/%E6%B8%85%E7%A0%94%E7%B2%BE%E5%87%86.md) |
 | 瞬恒智能 (SynDexy) | [official\_website](https://syndexy.tech/) | [首批交付｜瞬恒智能自研灵巧操作人形机器人SynDexy C1小批量交付](https://syndexy.tech/news/sycdexcyc1) +3 | 2 | 4 | 5 | 官方页面确认10月30日交付通稿与0.02N等核心规格 | [查看档案](companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md) |
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
+| 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) | 1 | 1 | 4 | 发布 LingBot-Map 与 LingBot-World 系列 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [Advancing Open-source World Models (LingBot-W…](https://arxiv.org/abs/2601.20540) | 1 | 1 | 4 | 蚂蚁集团旗下具身智能与世界模型研发团队蚂蚁灵波（Robbyant）的母公司入口 | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 
@@ -461,6 +470,7 @@
 | Electrek | [科技媒体官网](https://electrek.co/) | [Tesla quietly sets up a company at German mac…](https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/) | 1 | 1 | 2 | 新能源车与自动驾驶/机器人垂直科技媒体 | [查看档案](labs/Electrek.md) |
 | ETH Robotic Systems Lab (RSL) | [Official Site](https://rsl.ethz.ch/) | [Learning to Walk in Minutes Using Massively P…](https://arxiv.org/abs/2109.11978) | 1 | 1 | 2 | 高校机器人系统实验室 | [查看档案](labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md) |
 | EU-Startups | [web](https://www.eu-startups.com/) | [French startup Bleu Robotics secures €5 milli…](https://www.eu-startups.com/2026/10/french-startup-bleu-robotics-secures-e5-million-to-teach-humanoid-robots-new-tasks-with-fewer-demonstrations/) | 1 | 1 | 3 | 同时汇总2026欧洲机器人融资背景数据 | [查看档案](labs/EU-Startups.md) |
+| Fortune | [website](https://fortune.com/) | [OpenAI disbands robotics team as its general …](https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/) | 1 | 1 | 8 | Fortune 商业财经媒体官网 | [查看档案](labs/Fortune.md) |
 | Fudan Vision and Learning Lab | [机构官网](https://fudan-vl.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) | 1 | 1 | 1 | • 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 •… | [查看档案](labs/Fudan%20Vision%20and%20Learning%20Lab.md) |
 | Gasgoo Auto News | [Official Website](https://autonews.gasgoo.com/) | [Seeds \| PHYMI Closes Nearly \$100 Million Seed…](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) | 1 | 1 | 2 | 刊载 PHYMI 种子轮融资与技术栈披露 | [查看档案](labs/Gasgoo%20Auto%20News.md) |
 | Google DeepMind | [GitHub](https://github.com/google-deepmind)、[Official Site](https://deepmind.google/) | [RT-1: Robotics Transformer for Real-World Con…](https://arxiv.org/abs/2212.06817) +3 | 3 | 4 | 5 | RT-2 发布主体 Google DeepMind 官方站点，对齐库内已有实体 | [查看档案](labs/Google%20DeepMind.md) |
@@ -469,6 +479,7 @@
 | HKU MMLab | [Project Website](https://mmlab.hk/egowild2dex) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](labs/HKU%20MMLab.md) |
 | HKUST VisGraph (Long Quan Group) | [Academic Homepage](https://cse.hkust.edu.hk/) | [MVSNet: Depth Inference for Unstructured Mult…](https://arxiv.org/abs/1804.02505) | 1 | 1 | 4 | 权龙 VisGraph 实验室与 MVSNet 学术源头所在机构 | [查看档案](labs/HKUST%20VisGraph%20%28Long%20Quan%20Group%29.md) |
 | Hong Kong University of Science and Technology (HKUST) | [Official Website](https://hkust.edu.hk/) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) | 1 | 1 | 2 | 周睿博士及通讯作者韩斯睿所在高校机构。 | [查看档案](labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) |
+| Humanoids Daily | [website](https://www.humanoidsdaily.com/) | [Anthropic Says Claude Fable 5.2 More Than Dou…](https://www.humanoidsdaily.com/news/anthropic-claude-fable-5-2-robotics-robodojo) | 1 | 1 | 8 | 聚焦人形机器人与具身 AI 的行业媒体官网 | [查看档案](labs/Humanoids%20Daily.md) |
 | HUST | [Official Site](https://www.hust.edu.cn/) | [DriveLaW: Unifying Planning and Video Generat…](https://arxiv.org/abs/2512.23421) | 1 | 1 | 8 | 华中科技大学电信学院联合小米汽车发表 DriveLaW | [查看档案](labs/HUST.md) |
 | IEEE ICRA (International Conference on Robotics and Automation) | [机构官网 · 同行评议论文集](https://www.ieee-ras.org/) | [IEEE Transactions on Robot Learning (T-RL) - …](https://www.ieee-ras.org/publications/t-rl/information-for-authors/) | 1 | 1 | 0 | IEEE-RAS 官方主站入口（复用既有登记对象 digest-publisher-1ddb4126535dae22b2a84620 与主体… | [查看档案](labs/IEEE%20ICRA%20%28International%20Conference%20on%20Robotics%20and%20Automation%29.md) |
 | IEEE Spectrum | [engineering\_media](https://spectrum.ieee.org/) | [In 1961, the First Robot Arm Punched In](https://spectrum.ieee.org/unimation-robot) | 1 | 1 | 3 | 收录Unimation发展史实查证 | [查看档案](labs/IEEE%20Spectrum.md) |

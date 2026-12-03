@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 13 | 12 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 18 | 28 | 10 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 18 | 32 | 11 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 52 | 68 | 15 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 53 | 71 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -29,7 +29,7 @@
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [查看档案](companies/Insulin%20IQ.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [查看档案](companies/JMIR%20Publications.md) |
-| MDPI | [期刊出版商官网](https://www.mdpi.com/) | [查看档案](companies/MDPI.md) |
+| MDPI | [MDPI](https://www.mdpi.com/) | [查看档案](companies/MDPI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
 | The American Journal of Clinical Nutrition | [journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [查看档案](companies/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Journal of Urology | [web](https://www.auajournals.org/journal/juro) | [查看档案](labs/The%20Journal%20of%20Urology.md) |
@@ -75,7 +75,7 @@
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 基于 Benjamin Bikman 研究建立的商业课程与教练社区 | [查看档案](companies/Insulin%20IQ.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [Effects of aspartame-, monk fruit-, stevia- a…](https://pubmed.ncbi.nlm.nih.gov/27956737/) | 1 | 1 | 2 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | 发表 FDA 警告信剖析与大规模心理健康穿戴队列 | [查看档案](companies/JMIR%20Publications.md) |
-| MDPI | [期刊出版商官网](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +4 | 2 | 5 | 5 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
+| MDPI | [MDPI](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +8 | 3 | 9 | 9 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
 | PubMed / NCBI | — | 待补 | 2 | 0 | 4 | — | [查看档案](companies/PubMed%20_%20NCBI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
 | SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD. | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/SICHUAN%20RUZHEN%20EDIBLE%20MUSHROOM%20CO.%20LTD..md) |
@@ -111,7 +111,7 @@
 | BMC Immunology | [学术期刊](https://bmcimmunol.biomedcentral.com/) | [Polypore mushroom mycelia as an adjunct to CO…](https://bmcimmunol.biomedcentral.com/articles/10.1186/s12865-026-00809-9) | 1 | 1 | 2 | 发表 Saxe et al. 2026 FoTv 新冠疫苗佐剂 RCT（27:24） | [查看档案](labs/BMC%20Immunology.md) |
 | BMC Primary Care | [BioMed Central](https://bmcprimcare.biomedcentral.com/) | [Sedentary behavior, physical activity, and ca…](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) | 1 | 1 | 2 | Springer Nature 旗下 BioMed Central 开放获取全科医学期刊 | [查看档案](labs/BMC%20Primary%20Care.md) |
 | Brigham Young University | [高校官网](https://www.byu.edu/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 杨百翰大学（细胞生物学与生理学系） | [查看档案](labs/Brigham%20Young%20University.md) |
-| Buck Institute for Research on Aging | [Research Institute](https://www.buckinstitute.org/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) | 1 | 1 | 2 | WHOOP Healthspan 白皮书合作科研顾问机构 | [查看档案](labs/Buck%20Institute%20for%20Research%20on%20Aging.md) |
+| Buck Institute for Research on Aging | [Official Research Institute](https://www.buckinstitute.org/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) +1 | 2 | 2 | 6 | Independent biomedical research institute focused on aging and chronic… | [查看档案](labs/Buck%20Institute%20for%20Research%20on%20Aging.md) |
 | Capital Medical University | [Capital Medical University](https://www.ccmu.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | 首都医科大学公共卫生学院及环境与衰老北京市重点实验室，Rui Chen 团队主导本项 UK Biobank 研究 | [查看档案](labs/Capital%20Medical%20University.md) |
 | Cell | [期刊官网](https://www.cell.com/) | [Ketogenic Diets Alter the Gut Microbiome Resu…](https://pubmed.ncbi.nlm.nih.gov/32437658/) +1 | 1 | 2 | 3 | Cell Press 生命科学期刊集群 | [查看档案](labs/Cell.md) |
 | Central Queensland University | [University Portal](https://www.cqu.edu.au/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +4 | 2 | 5 | 4 | Dean J. Miller 所在睡眠实验室母体机构 | [查看档案](labs/Central%20Queensland%20University.md) |
@@ -121,7 +121,7 @@
 | Florida State University | [University Portal](https://www.fsu.edu/) | [Early Detection of COVID-19 in Female Athlete…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333556/) | 1 | 1 | 2 | Renteria et al. 2024 独立女运动员 COVID 研究机构 | [查看档案](labs/Florida%20State%20University.md) |
 | Frontiers | [Journal Publisher](https://www.frontiersin.org/) | [Cardiac autonomic and behavioral signatures o…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793530/) | 1 | 1 | 2 | Frontiers in Digital Health 出版商 | [查看档案](labs/Frontiers.md) |
 | Frontiers in Immunology | [学术期刊](https://www.frontiersin.org/journals/immunology) | [Adaptive resilience: agarikon mycelium modula…](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1946950/full) | 1 | 1 | 2 | 发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究 | [查看档案](labs/Frontiers%20in%20Immunology.md) |
-| Frontiers in Nutrition | [journal](https://www.frontiersin.org/journals/nutrition) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | Open-access peer-reviewed nutrition journal | [查看档案](labs/Frontiers%20in%20Nutrition.md) |
+| Frontiers in Nutrition | [Frontiers](https://www.frontiersin.org/journals/nutrition) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) +1 | 2 | 2 | 6 | Open-access peer-reviewed nutrition journal | [查看档案](labs/Frontiers%20in%20Nutrition.md) |
 | Gastroenterology | [期刊官网](https://www.gastrojournal.org/) | [Obesity Energetics: Body Weight Regulation an…](https://pubmed.ncbi.nlm.nih.gov/28193517/) | 1 | 1 | 3 | American Gastroenterological Association 旗舰期刊 | [查看档案](labs/Gastroenterology.md) |
 | Harvard Medical School | [hms.harvard.edu](https://hms.harvard.edu/) | [Marine n-3 Fatty Acids and Prevention of Card…](https://pubmed.ncbi.nlm.nih.gov/30415637/) | 1 | 1 | 3 | VITAL 大型随机对照试验主导机构 | [查看档案](labs/Harvard%20Medical%20School.md) |
 | International Society of Sports Nutrition (ISSN) | [Official Site](https://www.sportsnutritionsociety.org/) | [International society of sports nutrition pos…](https://pubmed.ncbi.nlm.nih.gov/28919842/) | 1 | 1 | 2 | JISSN 官方立场声明发布机构（PMID 28919842） | [查看档案](labs/International%20Society%20of%20Sports%20Nutrition%20%28ISSN%29.md) |
@@ -131,6 +131,7 @@
 | Lund University | [Research Portal](https://portal.research.lu.se/) | [Sedentary behavior, physical activity, and ca…](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) | 1 | 1 | 2 | Scania Targeted Health Dialogues 研究主力机构仓储 | [查看档案](labs/Lund%20University.md) |
 | Maastricht University CRIS | [maastrichtuniversity.nl](https://cris.maastrichtuniversity.nl/) | [Sedentary behaviour and cardiometabolic healt…](https://pubmed.ncbi.nlm.nih.gov/40483777/) +1 | 1 | 2 | 3 | — | [查看档案](labs/Maastricht%20University%20CRIS.md) |
 | Metabolic Syndrome and Related Disorders | [期刊官网](https://home.liebertpub.com/publications/metabolic-syndrome-and-related-disorders/167) | [Prevalence of Optimal Metabolic Health in Ame…](https://pubmed.ncbi.nlm.nih.gov/30484738/) | 1 | 1 | 3 | Mary Ann Liebert 旗下代谢综合征研究期刊 | [查看档案](labs/Metabolic%20Syndrome%20and%20Related%20Disorders.md) |
+| Nutrition Reviews | [Oxford Academic](https://academic.oup.com/nutritionreviews) | [Dietary Patterns Associated With Anti-inflamm…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13161761/) | 1 | 1 | 4 | Peer-reviewed nutrition review journal published by Oxford University … | [查看档案](labs/Nutrition%20Reviews.md) |
 | Peking University | [Official Website](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | 北京大学官方主页。 | [查看档案](labs/Peking%20University.md) |
 | PLOS Medicine | [PLOS Medicine](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | PLOS 医学旗舰开放获取期刊，发表 Luo et al. (2026) UK Biobank 腕部加速度计睡眠分期研究 | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Analyzing changes in respiratory rate to pred…](https://pmc.ncbi.nlm.nih.gov/articles/PMC7728254/) +2 | 1 | 3 | 2 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
