@@ -34,6 +34,9 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 ![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig3.webp)
 ![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig4.webp)
 ![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig5.webp)
+![原站图表 · The augmented LLM](assets/auto_web_a9d50029_fig6.webp)
+![原站图表 · The prompt chaining workflow](assets/auto_web_a9d50029_fig7.webp)
+![原站图表 · The routing workflow](assets/auto_web_a9d50029_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制（Context Engineering 两条铁律）

@@ -1396,80 +1396,41 @@ svg {
   border-color: #b85d19;
   color: #8f4310;
 }
-.blog-latent-compare {
-  margin-top: 22px;
-  padding: 14px 16px;
-  border: 1px solid var(--rule);
-  border-left: 3px solid var(--ink-blue);
-  background: var(--paper-alt);
-}
-.blog-latent-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-.blog-latent-head h3 {
-  font-family: var(--font-serif);
-  font-size: 15.5px;
-  font-weight: 400;
-  color: var(--ink);
-  margin: 0;
-}
-.blog-latent-sub {
-  font-size: 12px;
-  color: var(--muted);
-}
-.blog-latent-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 10px;
-}
-.blog-latent-card {
-  border: 1px solid var(--rule);
-  background: var(--paper);
-  padding: 10px 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-.blog-latent-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  flex-wrap: wrap;
-}
 .blog-latent-badge {
-  font-size: 11.5px;
-  padding: 1px 6px;
+  font-size: 11px;
+  padding: 0 5px;
   border-radius: 2px;
   border: 1px solid currentColor;
+  white-space: nowrap;
 }
 .blog-latent-badge.is-converge { color: var(--ink-blue); }
 .blog-latent-badge.is-contrast { color: #8f4310; }
 .blog-latent-layer {
-  font-size: 11.5px;
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.blog-crossref-latent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 2px;
+}
+.blog-crossref-latent-item {
+  font-size: 12px;
+  line-height: 1.48;
+  color: var(--ink-body);
+  padding-left: 8px;
+  border-left: 2px solid var(--rule);
+}
+.blog-crossref-sys {
+  color: var(--ink);
+  font-weight: 500;
+  margin-right: 6px;
+}
+.blog-crossref-mech {
   color: var(--muted);
 }
-.blog-latent-sys {
-  font-size: 13.5px;
-  color: var(--ink);
-}
-.blog-latent-mech {
-  font-size: 12.5px;
-  line-height: 1.5;
-  color: var(--ink-body);
-}
-.blog-latent-link {
-  font-size: 12px;
-  color: var(--accent);
-  text-decoration: none;
-  margin-top: auto;
-}
-.blog-latent-link:hover { text-decoration: underline; }
 .blog-upgrade-banner {
   margin: 0 0 14px;
   padding: 12px 14px;
@@ -1538,9 +1499,6 @@ svg {
   border: 1px solid var(--rule);
   border-left: 3px solid var(--ink-blue);
   background: var(--paper-alt);
-}
-.blog-lineage-block + .blog-latent-compare {
-  margin-top: 14px;
 }
 .blog-lineage-head {
   display: flex;
@@ -3897,14 +3855,76 @@ function findOverlapLineageBlogs(b) {
 
 const findSameEntityOverlapBlogs = findOverlapLineageBlogs;
 
-function renderBlogEntityLineageBlock(b, precomputedPeers) {
+function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
   const peers = Array.isArray(precomputedPeers) ? precomputedPeers : findOverlapLineageBlogs(b);
-  if (!peers.length) return '';
+  const latentEdges = Array.isArray(precomputedLatent)
+    ? precomputedLatent
+    : ((DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || []);
+  const byFile = new Map();
+  for (const p of peers) {
+    const rf = (p && p.peer && p.peer.rawFile) || '';
+    if (!rf) continue;
+    byFile.set(rf, {
+      peer: p.peer,
+      dir: p.dir || null,
+      entities: Array.isArray(p.entities) ? p.entities : [],
+      sharedTopic: p.sharedTopic || '',
+      topicScore: Number(p.topicScore) || 0,
+      latentEdges: [],
+      lineageOrder: byFile.size,
+    });
+  }
+  for (const e of latentEdges) {
+    const rf = (e && e.peerFile) || '';
+    if (!rf) continue;
+    let rec = byFile.get(rf);
+    if (!rec) {
+      const matched = typeof findBlog === 'function' ? findBlog(rf) : null;
+      rec = {
+        peer: matched || {
+          rawFile: rf,
+          title: e.peerTitle || rf,
+          deepHash: e.peerDeepHash || ('#blog=' + encodeURIComponent(rf)),
+          date: '',
+          summary: '',
+        },
+        dir: null,
+        entities: [],
+        sharedTopic: '',
+        topicScore: 0,
+        latentEdges: [],
+        lineageOrder: 999,
+      };
+      byFile.set(rf, rec);
+    }
+    rec.latentEdges.push(e);
+  }
+  const rows = [...byFile.values()];
+  if (!rows.length) return '';
+
+  rows.sort((a, c) => {
+    const aHasLat = a.latentEdges.length > 0 ? 1 : 0;
+    const cHasLat = c.latentEdges.length > 0 ? 1 : 0;
+    if (cHasLat !== aHasLat) return cHasLat - aHasLat;
+    if (aHasLat) {
+      const aHasLin = (a.dir || a.entities.length || a.topicScore > 0) ? 1 : 0;
+      const cHasLin = (c.dir || c.entities.length || c.topicScore > 0) ? 1 : 0;
+      if (cHasLin !== aHasLin) return cHasLin - aHasLin;
+      const aCon = a.latentEdges.filter(x => x.kind === 'contrasts_with').length;
+      const cCon = c.latentEdges.filter(x => x.kind === 'contrasts_with').length;
+      if (cCon !== aCon) return cCon - aCon;
+      if (c.latentEdges.length !== a.latentEdges.length) return c.latentEdges.length - a.latentEdges.length;
+      const dCmp = String((c.peer && c.peer.date) || '').localeCompare(String((a.peer && a.peer.date) || ''));
+      if (dCmp !== 0) return dCmp;
+    }
+    return a.lineageOrder - c.lineageOrder;
+  });
+
   const sharedNames = new Set();
   let topicOnlyCount = 0;
-  for (const p of peers) {
-    for (const e of p.entities) sharedNames.add(e.name);
-    if (p.topicScore > 0) topicOnlyCount += 1;
+  for (const r of rows) {
+    for (const e of r.entities) sharedNames.add(e.name);
+    if (r.topicScore > 0) topicOnlyCount += 1;
   }
   const dirMeta = {
     after: { cls: 'is-after', label: '后续进展' },
@@ -3912,67 +3932,62 @@ function renderBlogEntityLineageBlock(b, precomputedPeers) {
     before: { cls: 'is-before', label: '前置脉络' },
   };
   const renderRow = item => {
-    const p = item.peer;
-    const dm = dirMeta[item.dir] || dirMeta.same;
+    const p = item.peer || {};
+    const dm = item.dir ? (dirMeta[item.dir] || dirMeta.same) : null;
+    const dirSpan = dm ? `<span class="blog-lineage-dir ${dm.cls}">${dm.label}</span>` : '';
+    const dateSpan = p.date ? `<span class="blog-lineage-date">${escHtml(p.date)}</span>` : '';
+    const latBadges = [];
+    if (item.latentEdges.length > 0) {
+      const kinds = new Set(item.latentEdges.map(x => x.kind));
+      if (kinds.has('contrasts_with')) latBadges.push('<span class="blog-latent-badge is-contrast">路线分歧</span>');
+      if (kinds.has('converges_on')) latBadges.push('<span class="blog-latent-badge is-converge">同向收敛</span>');
+      const firstLayer = item.latentEdges.find(x => x.layerLabel)?.layerLabel || '';
+      if (firstLayer) latBadges.push(`<span class="blog-latent-layer">${escHtml(firstLayer)}</span>`);
+    }
     const entTags = item.entities.slice(0, 3).map(e =>
       `<a class="blog-lineage-ent" href="${escHtml(e.deepHash)}" data-open-entity="${escHtml(e.id)}">${escHtml(e.name)}</a>`
     ).join('');
     const topicTag = (item.topicScore > 0 && item.sharedTopic)
       ? `<span class="blog-lineage-topic">同话题 · ${escHtml(item.sharedTopic)}</span>`
       : '';
-    return `<div class="blog-lineage-row">
+    let detailHtml = '';
+    if (item.latentEdges.length > 0) {
+      const latItems = item.latentEdges.slice(0, 2).map(e => {
+        const metricBit = e.peerMetric ? ' · ' + escHtml(e.peerMetric) : '';
+        return `<div class="blog-crossref-latent-item"><span class="blog-crossref-sys">${escHtml(e.peerSystem || '')}${e.peerPattern ? ' · ' + escHtml(e.peerPattern) : ''}</span><span class="blog-crossref-mech">${escHtml(e.peerMechanism || '')}${metricBit}</span></div>`;
+      }).join('');
+      detailHtml = `<div class="blog-crossref-latent-list">${latItems}</div>`;
+    } else if (p.summary) {
+      detailHtml = `<div class="blog-lineage-sum">${escHtml(p.summary)}</div>`;
+    }
+    const href = p.deepHash || ('#blog=' + encodeURIComponent(p.rawFile || ''));
+    return `<div class="blog-lineage-row${item.latentEdges.length ? ' has-latent' : ''}">
       <div class="blog-lineage-top">
-        <span class="blog-lineage-dir ${dm.cls}">${dm.label}</span>
-        <span class="blog-lineage-date">${escHtml(p.date || '')}</span>
-        <a class="blog-lineage-title" href="${escHtml(p.deepHash)}" data-open-blog="${escHtml(p.rawFile)}">${escHtml(p.title)}</a>
+        ${latBadges.join('')}
+        ${dirSpan}
+        ${dateSpan}
+        <a class="blog-lineage-title" href="${escHtml(href)}" data-open-blog="${escHtml(p.rawFile || '')}">${escHtml(p.title || p.rawFile || '')}</a>
         <span class="blog-lineage-entities">${entTags}${topicTag}</span>
       </div>
-      ${p.summary ? `<div class="blog-lineage-sum">${escHtml(p.summary)}</div>` : ''}
+      ${detailHtml}
     </div>`;
   };
-  const visible = peers.slice(0, 5).map(renderRow).join('');
-  const extra = peers.length > 5
-    ? `<details class="blog-lineage-more"><summary>展开其余 ${peers.length - 5} 篇同主体 / 同话题脉络</summary><div class="blog-lineage-list" style="margin-top:7px;">${peers.slice(5).map(renderRow).join('')}</div></details>`
+  const visible = rows.slice(0, 6).map(renderRow).join('');
+  const extra = rows.length > 6
+    ? `<details class="blog-lineage-more"><summary>展开其余 ${rows.length - 6} 篇关联导读</summary><div class="blog-lineage-list" style="margin-top:7px;">${rows.slice(6).map(renderRow).join('')}</div></details>`
     : '';
   const subParts = [];
+  if (latentEdges.length > 0) subParts.push(`工程对照 ${latentEdges.length} 条`);
   if (sharedNames.size > 0) subParts.push(`重合主体 ${sharedNames.size} 个`);
-  if (topicOnlyCount > 0) subParts.push(`同话题聚合 ${topicOnlyCount} 篇`);
-  const subText = (subParts.length ? subParts.join(' · ') : '关联脉络') + '，旧篇正文保持事件快照不篡改';
-  return `<section class="blog-lineage-block" aria-label="同主体 / 同话题脉络">
+  if (topicOnlyCount > 0) subParts.push(`同话题 ${topicOnlyCount} 篇`);
+  const subText = (subParts.length ? subParts.join(' · ') : '关联脉络') + ' · 旧篇正文保持事件快照不篡改';
+  return `<section class="blog-lineage-block blog-crossref-block" aria-label="同主体脉络与工程对照">
     <div class="blog-lineage-head">
-      <h3>同主体 / 同话题脉络（${peers.length} 篇关联导读）</h3>
+      <h3>同主体脉络与工程对照（${rows.length} 篇关联导读）</h3>
       <span class="blog-lineage-sub">${escHtml(subText)}</span>
     </div>
     <div class="blog-lineage-list">${visible}</div>
     ${extra}
-  </section>`;
-}
-
-function renderBlogLatentStrip(b) {
-  const edges = (DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || [];
-  if (!edges.length) return '';
-  const shown = edges.slice(0, 4);
-  const cards = shown.map(e => {
-    const isConv = e.kind === 'converges_on';
-    const badgeCls = isConv ? 'is-converge' : 'is-contrast';
-    const badgeTxt = isConv ? '同向收敛' : '路线分歧';
-    const metricBit = e.peerMetric ? ' · ' + escHtml(e.peerMetric) : '';
-    return `<div class="blog-latent-card">
-      <div class="blog-latent-card-top">
-        <span class="blog-latent-badge ${badgeCls}">${badgeTxt}</span>
-        <span class="blog-latent-layer">${escHtml(e.layerLabel)}</span>
-      </div>
-      <div class="blog-latent-sys">${escHtml(e.peerSystem)} · ${escHtml(e.peerPattern)}</div>
-      <div class="blog-latent-mech">${escHtml(e.peerMechanism)}${metricBit}</div>
-      <a class="blog-latent-link" href="${escHtml(e.peerDeepHash)}" data-open-blog="${escHtml(e.peerFile)}">对照阅读《${escHtml(e.peerTitle)}》 →</a>
-    </div>`;
-  }).join('');
-  return `<section class="blog-latent-compare" aria-label="同层工程对照">
-    <div class="blog-latent-head">
-      <h3>同层工程潜边对照（${edges.length}）</h3>
-      <span class="blog-latent-sub">基于结构化 stack_claims 自动派生的跨文工程收敛与路线分歧</span>
-    </div>
-    <div class="blog-latent-grid">${cards}</div>
   </section>`;
 }
 
@@ -4033,9 +4048,7 @@ function openBlogModal(blogRef, updateHash = true) {
     renderedHtml = upgradeHtml + renderedHtml;
   }
   const lineagePeers = findOverlapLineageBlogs(b);
-  const lineageHtml = renderBlogEntityLineageBlock(b, lineagePeers);
-  const latentHtml = renderBlogLatentStrip(b);
-  const crossRefHtml = lineageHtml + latentHtml;
+  const crossRefHtml = renderBlogCrossRefBlock(b, lineagePeers);
   if (crossRefHtml) {
     if (renderedHtml.includes('<details class="fiveq-drawer audit-drawer')) {
       renderedHtml = renderedHtml.replace('<details class="fiveq-drawer audit-drawer', crossRefHtml + '<details class="fiveq-drawer audit-drawer');

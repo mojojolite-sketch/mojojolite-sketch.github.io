@@ -33,6 +33,9 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig2.webp)
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig3.webp)
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig4.webp)
+![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig5.webp)
+![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig6.webp)
+![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制（从单代理到单线程写入多智囊）

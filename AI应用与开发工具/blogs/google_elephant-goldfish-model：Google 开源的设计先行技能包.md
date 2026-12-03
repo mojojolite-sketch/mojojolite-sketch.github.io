@@ -25,6 +25,11 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 ## 深度拆解与复核
 
+
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_214ae8fa_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 场景与利益披露
 
 原文系微信公众号「段燚的学习笔记」（2026-11-15）对开源项目 [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)（简称 EGM）的二次编译与使用导读，未发现商业推广绑定，但存在若干版本演化后的数量口径偏差与隔离边界过度简化。本工作台穿透至 GitHub 主仓库（创建于 2026-09-13、最新提交于 2026-11-30、Apache-2.0 协议、24,225 stars）及官网 [egm.dev](https://egm.dev/)，核心源码表明 EGM 由 Google 工程师团队（架构文档 [architecture.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) 署名 Jim Quinn、Elise Ewing 与 Dave Rensin，仓库头号贡献者为 Google AI Product Lead Oliver Newth，累计 132 commits）基于 Dave Rensin 论文《Elephants, Goldfish, and the New Golden Age of Software Engineering》构建，且仓库明确声明并非 Google 官方支持产品。

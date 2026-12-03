@@ -22,6 +22,16 @@ status: "processed_with_gaps"
 
 ## 深度拆解与复核
 
+### 核心定义、背景归属与实证边界
+
+- 事件与核心系统是什么（核心定义）：Ouster, Inc.（NYSE: OUST）面向城市智慧交通的 3D 数字激光雷达与边缘 AI 交通感知方案（BlueCity 边缘计算盒搭载 NVIDIA Orin AGX + 新一代 REV8 OS1 Max 传感器），在纳什维尔二期扩建中新增 100 个路口部署。
+- 背景归属与披露边界：本消息源自 Ouster 2026-11-17 官方中标新闻稿（获纳什维尔交通局 NDOT、集成商 SLTS 与范德比尔特大学联合背书），项目获美国交通部 USDOT SMART Phase II 1,000 万美元联邦拨款支持（LADDMS 项目），Ouster 自身披露订单规模为数百万美元。
+- 核心实证与验证边界：按每路口 1–2 颗 LiDAR 测算，新增 100 个路口约拉动 100–200 台 REV8 OS1 Max（对应库内 2026Q3 10-Q 单季出货 >7,000 台的约 1.5%–3%）；REV8 已于 2026 年 10 月官宣满足美国 FHWA BABA 55% 本土含量合规；联邦 1,000 万美元拨款涵盖信号机改造、集成施工与科研验证，未披露 Ouster 独享合同精确金额与分期确认节奏。
+
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_aacfab87_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、 场景与利益标注及项目级驱动与联邦拨款口径核查
 
 - 场景与利益标注：本事件源自 Ouster, Inc.（NYSE: OUST）2026-11-17 发布的商业中标新闻稿，并由纳什维尔交通局（NDOT）交通助理主任 Aaron Cushman、区域合作伙伴 Southern Lighting & Traffic Systems（SLTS）及范德比尔特大学（Vanderbilt University）高级研究科学家 Dr. William Barbour 联合背书。Ouster 管理层（包括全球 ITS 副总裁 Dr. Asad Lesani）在新闻稿中着重放大「数百万美元二期扩建」与「1,000 万美元美国交通部 SMART 二期拨款（LADDMS 项目）」，需警惕将联邦拨款总额直接等同于 Ouster 自身合同收入的口径误读。

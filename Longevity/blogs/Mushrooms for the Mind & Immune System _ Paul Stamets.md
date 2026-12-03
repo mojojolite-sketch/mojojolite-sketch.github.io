@@ -37,6 +37,11 @@ topic_confidence: 0.5044
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Fig. 2](assets/auto_web_4b3f65eb_fig1.webp)
 ![原站图表 · Fig. 3](assets/auto_web_4b3f65eb_fig2.webp)
+![原站图表 · Percent cell viability of human peripheral blood mononuclear cells (PBMCs) treated with…](assets/auto_web_4b3f65eb_fig3.webp)
+![原站图表 · Panel A shows a PCA plot comparing agarikon and vehicle groups, with clear separation by…](assets/auto_web_4b3f65eb_fig4.webp)
+![原站图表 · (A) Antioxidant capacity of agarikon over time in water and (B) ethanol as evaluated by…](assets/auto_web_4b3f65eb_fig5.webp)
+![原站图表 · Figure with three bar charts showing experimental results. Panel A: IL-1RA concentration…](assets/auto_web_4b3f65eb_fig6.webp)
+![原站图表 · Bar chart titled “Influenza A Selectivity Index for Agarikon” compares selectivity index…](assets/auto_web_4b3f65eb_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制

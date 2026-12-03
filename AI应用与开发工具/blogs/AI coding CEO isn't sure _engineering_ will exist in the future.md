@@ -25,6 +25,11 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 ## 深度拆解与复核
 
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Shows a really complex flow of software development, with a lot of manual work and a lot…](assets/auto_web_14c56442_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、Factory 公司基础档案与演进脉络（补齐背景）
 
 - 创始团队与早期立意：Factory 于 2023 年 4 月 17 日（逐字稿 [01:56] 确认具体日期）在旧金山创立，联创兼 CEO Matan Grinberg 此前在 UC Berkeley 攻读理论物理 PhD（据 [TechCrunch 2026-09-30 报道](https://techcrunch.com/2026/09/30/factory-ceo-just-accused-his-vc-board-advisor-of-spying-for-cognition/)，因冷邮件结识同方向物理背景的 Sequoia 合伙人 Shaun Maguire 后退学创业），联创兼 CTO Eno Reyes 曾任 Hugging Face 与 Microsoft 机器学习/数据科学家（[TechCrunch 2023-11-02](https://techcrunch.com/2023/11/02/factory-wants-to-use-ai-to-automate-the-software-dev-lifecycle/)）。自 2023 年 4 月以「把问题切分并喂足上下文，不手写一行代码让 ChatGPT 跑通完整功能」的内部实验起步，Factory 在首版官网挂出「The future is IDE-free」，当时直接吓退大量初创工程师候选人（[02:18]–[04:38]），却奠定了用 Droid 接管端到端研发周期而非单行补全的路线。
