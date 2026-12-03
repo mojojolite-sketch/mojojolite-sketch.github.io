@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 43 | 41 | 29 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 72 | 168 | 44 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 44 | 41 | 30 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 73 | 169 | 45 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 11 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 33 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -38,6 +38,7 @@
 | Google | [Official Site](https://support.google.com/) | [查看档案](companies/Google.md) |
 | Herdr | [GitHub](https://github.com/herdrdev) | [查看档案](companies/Herdr.md) |
 | Herdr | [Official Site](https://herdr.dev/) | [查看档案](companies/Herdr.md) |
+| Hyperagent | [机构官网](https://hyperagent.com/) | [查看档案](companies/Hyperagent.md) |
 | IDEA研究院 (International Digital Economy Academy) | [arXiv](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) | [查看档案](people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) |
 | Ideogram | [Hugging Face](https://huggingface.co/ideogram-ai) | [查看档案](companies/Ideogram.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
@@ -68,7 +69,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| Alex Heath | [podcast](https://sources.news/) | [We are so early](https://sources.news/p/we-are-so-early) +3 | 4 | 4 | 7 | Sources 官方节目专页与 VTT 逐字稿一手母源 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [Substack](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +3 | 5 | 4 | 9 | Sources (Alex Heath) 官方原站 Sources Podcast 官方 YouTube 频道 | [查看档案](people/Alex%20Heath.md) |
 | Arjun Guha | [arXiv](https://arxiv.org/search/?searchtype=author&query=Guha%2C+A) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Arjun Guha, Northeastern University | [查看档案](people/Arjun%20Guha.md) |
 | Barry McCardel | [X](https://x.com/barrald) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) | 1 | 1 | 2 | • Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传… | [查看档案](people/Barry%20McCardel.md) |
 | Bertie Vidgen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) | [APEX-Agents: AI Productivity Index for Agents…](https://arxiv.org/abs/2601.14242) +1 | 1 | 2 | 6 | — | [查看档案](people/Bertie%20Vidgen.md) |
@@ -87,6 +88,7 @@
 | Guillermo Rauch | [个人主页](https://rauchg.com/) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) | 1 | 1 | 4 | • Vercel创始人兼CEO，阿根廷籍工程师。 • 创办Next.js、Socket.io与Mongoose。 • 主张自驱动基础设施与后… | [查看档案](people/Guillermo%20Rauch.md) |
 | Harrison Chase | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Harrison%20Chase.md) |
 | Hongbo Zhang (bobzhang) | [GitHub](https://github.com/bobzhang) | [MoonBit vs Rust: AI Agent Token Efficiency on…](https://github.com/bobzhang/minisql-moonbit-vs-rust) +2 | 1 | 3 | 3 | IDEA 研究院基础软件中心首席科学家、MoonBit 项目负责人。 | [查看档案](people/Hongbo%20Zhang%20%28bobzhang%29.md) |
+| Howie Liu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Howie%20Liu.md) |
 | IDEA研究院 (International Digital Economy Academy) | [arXiv](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) | [SWE-AGI: Benchmarking Specification-Driven So…](https://arxiv.org/abs/2602.09447) | 1 | 1 | 3 | 粤港澳大湾区数字经济研究院（IDEA），由沈向洋任创院理事长、郑立中任院长兼首席科学家。 | [查看档案](people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) |
 | ImChong | [GitHub](https://github.com/ImChong) | [Stanford CS146S Fall 2026 公开讲义逐页阅读记录（8 套 127 …](https://github.com/ImChong/Robotics_Notebooks/blob/main/sources/courses/cs146s-2026-lecture-slides-reading.md) +1 | 1 | 2 | 3 | 独立具身智能与机器人工程笔记开源维护者 | [查看档案](people/ImChong.md) |
 | Jason Lemkin | [x](https://x.com/jasonlk) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) | 1 | 1 | 3 | SaaStr 创始人兼主理人，长期披露内部 3 人 + 20 Agent 实战运营数据。 | [查看档案](people/Jason%20Lemkin.md) |
@@ -148,6 +150,7 @@
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
 | Herdr | [Official Site](https://herdr.dev/)、[GitHub](https://github.com/herdrdev) | [Herdr Official Site: Terminal Runtime & Self-…](https://herdr.dev/) | 1 | 1 | 3 | herdrdev/herdr 官网 Herdr 开源组织 | [查看档案](companies/Herdr.md) |
 | Hex | [机构官网](https://hex.tech/) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) +1 | 1 | 2 | 2 | • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，… | [查看档案](companies/Hex.md) |
+| Hyperagent | [机构官网](https://hyperagent.com/) | [Hyperagent Official Site: Agents that ship re…](https://hyperagent.com/) | 1 | 1 | 2 | Hyperagent 官方产品与平台主页 | [查看档案](companies/Hyperagent.md) |
 | Ideogram | [Website](https://ideogram.ai/)、[GitHub](https://github.com/ideogram-oss)、[Hugging Face](https://huggingface.co/ideogram-ai) | [Ideogram 4.0 Technical Details: Open model at…](https://ideogram.ai/blog/ideogram-4.0/) +3 | 1 | 4 | 3 | 含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-… | [查看档案](companies/Ideogram.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | 发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breakin… | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | Jack & Jill | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Jack%20%26%20Jill.md) |
@@ -160,7 +163,7 @@
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [MoonBit vs Rust: AI Agent Token Efficiency on…](https://github.com/bobzhang/minisql-moonbit-vs-rust) +4 | 1 | 5 | 3 | 由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。 | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
-| NVIDIA | [GitHub](https://github.com/NVIDIA)、[Company Official Site](https://www.nvidia.com/) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +2 | 2 | 3 | 10 | NVIDIA 开源评测工具链统一机构入口 复用库内已有 NVIDIA 公司主体 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [GitHub](https://github.com/NVIDIA)、[Official Website](https://www.nvidia.com/) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +2 | 2 | 3 | 10 | NVIDIA 开源评测工具链统一机构入口 NVIDIA 官网入口 | [查看档案](companies/NVIDIA.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
 | OpenAI | [Official Website](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +1 | 2 | 2 | 4 | API 官方文档发布主体 | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
@@ -221,7 +224,7 @@
 | Crunchbase News | [News Media](https://news.crunchbase.com/) | [A Startup General Counsel Knew What Corporate…](https://news.crunchbase.com/venture/nontech-startup-general-counsel-built-legal-tech-gc-ai-ziniti/) | 1 | 1 | 2 | 美国创投媒体 Crunchbase News 官方报道入口。 | [查看档案](labs/Crunchbase%20News.md) |
 | Delphi | [YouTube](https://www.youtube.com/@withdelphi) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) | 1 | 1 | 4 | • 海外AI访谈平台，推出数字分身与对话播客。 • 深度对谈全球顶尖科技创始人与工程师。 • 原视频发布频道，非受访者个人账号。 | [查看档案](labs/Delphi.md) |
 | Fortune | [Media Site](https://fortune.com/) | [Exclusive: Cognition launches Devin Bots to c…](https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/) | 1 | 1 | 3 | 刊载 Scott Wu 独家专访并引述花旗 CEO 2026-10-13 财报电话会原文 | [查看档案](labs/Fortune.md) |
-| Google DeepMind | [Official Site](https://deepmind.google/) | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | 1 | 1 | 3 | Google DeepMind 官方站点 | [查看档案](labs/Google%20DeepMind.md) |
+| Google DeepMind | [Official Site](https://deepmind.google/) | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | 1 | 1 | 3 | Google DeepMind 官方站点，对齐库内已有实体 | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [Official Website](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) | 1 | 1 | 2 | Google 科研与机器人学派总览入口。 | [查看档案](labs/Google%20Research.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |
@@ -234,7 +237,7 @@
 | Stanford CS146S | [website](https://themodernsoftware.dev/) | [Stanford Bulletin: CS 146S The Modern Softwar…](https://bulletin.stanford.edu/courses/2274401) | 1 | 1 | 3 | Stanford University AI 原生软件工程课（CS146S: The Modern Software Developer）总… | [查看档案](labs/Stanford%20CS146S.md) |
 | Superpower Daily | [News Media](https://superpowerdaily.com/) | [Broccoli AI raises \$30 million to automate ca…](https://superpowerdaily.com/posts/broccoli-ai-raises-30-million-to-automate-calls-and-office-work-for-contractors) | 1 | 1 | 3 | 完整转述 Fortune 2026-10-28 对 AJ Jain 与 Marcelle Flowers 的专访细节。 | [查看档案](labs/Superpower%20Daily.md) |
 | Tech Bytes | [News Media](https://techbytes.app/) | [From dishes to diapers: Seattle home-help sta…](https://techbytes.app/posts/from-dishes-to-diapers-seattle-home-help-startup-rosie-raises/) | 1 | 1 | 3 | 转载 GeekWire 2026-10-21 对 Rosie CEO Mitra Raman 深度专访的科技资讯站。 | [查看档案](labs/Tech%20Bytes.md) |
-| TechCrunch | [Official Site](https://techcrunch.com/) | [Jeff Bezos’s Prometheus raises \$12B to build …](https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/) +4 | 3 | 5 | 8 | NuvaCore CEO 专访与行业融资估值对照出处 | [查看档案](labs/TechCrunch.md) |
+| TechCrunch | [Official Website](https://techcrunch.com/) | [Jeff Bezos’s Prometheus raises \$12B to build …](https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/) +4 | 3 | 5 | 8 | TechCrunch 官方入口，对齐库内已有 TechCrunch 实体 | [查看档案](labs/TechCrunch.md) |
 | Tectonic Defense | [News Media](https://www.tectonicdefense.com/) | [Arda Emerges from Stealth with \$232M for Auto…](https://www.tectonicdefense.com/arda-emerges-from-stealth-with-232m-for-automated-manufacturing/) | 1 | 1 | 3 | 报道美国防务工业软件、ArsenalOS 与制造自动化融资的一手行业媒体。 | [查看档案](labs/Tectonic%20Defense.md) |
 | The Economic Times | [web](https://economictimes.indiatimes.com/) | [AI startup Rocket in talks to raise \$40-50 mi…](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms) | 1 | 1 | 3 | 首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道 | [查看档案](labs/The%20Economic%20Times.md) |
 | The Market Reporter | [News Media](https://www.themarketreporter.co.uk/) | [Bezos explores \$100 billion AI-driven manufac…](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html) | 1 | 1 | 3 | 留存《华尔街日报》关于 Jeff Bezos 探索设立 \$100B 制造业转型收购基金的公开报道摘要。 | [查看档案](labs/The%20Market%20Reporter.md) |

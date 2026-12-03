@@ -3,9 +3,8 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：小鹏机器人研发主体
-- 关联账号与官方入口：
-  - Official Site（XPENG Robotics）：[机构／作者主页](https://www.xpeng.com/) · 登记对象 `digest-publisher-8c47a3080650305ac9075b4c` — 小鹏机器人研发主体
+- 核心定位与说明：—
+- 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
 XPENG Robotics 为小鹏汽车体系下聚焦人形机器人本体与具身智能基础模型的研发主体，在北美加州 Santa Clara 设有具身策略与运动控制研发团队（核心工程负责人包括 Director & Principal Engineer Jian Yao 等）。其旗舰人形平台为 XPENG IRON，围绕自研视觉-语言-动作（VLA）模型、高自由度仿生结构与灵巧操作推进工程落地，并在 2026 年 11 月与华盛顿大学联合发表快慢异步 VLA 架构 DASH（arXiv:2611.11854）。
@@ -29,13 +28,6 @@ XPENG Robotics 为小鹏汽车体系下聚焦人形机器人本体与具身智�
 > 人形机器人大模型化的产业进程中，「延迟诅咒」始终是端到端视觉语言动作（VLA）路线绕不开的底层矛盾。基座模型的参数规模越大，语义理解、任务规划的上限就越高，但推理延迟会随参数规模扩大显著增长，直接拉低整条控制链路的响应频率，最终让 “更强的模型” 反而难以适配真实场景的实时性要求。
 
 > 11 月 9 日，小鹏机器人与华盛顿大学团队联合提交的 DASH 论文（arXiv:2611.11854），为这一矛盾给出了新的工程解法：通过将慢速语义模块与快速动作头解耦并发，在 0.8B 到 8B 的全参数规模下，系统动作路径均可维持约 50 毫秒延迟与 20Hz 的动作输出频率，相较传统同步架构提升 2.1 至 4.9 倍。
-
-关联一手材料：
-
-- Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation (HTML Full Text)（XPENG Robotics · University of Washington）· [原站](https://arxiv.org/html/2611.11854v1) · [本地原件](../../../../raw/32c3bac1549761569dd0c746829d334e9775bc376ae308c2102b4f6478b471e8) · 版本 `digest-material-32c3bac1549761569dd0c746829d334e9775bc376ae308c2102b4f6478b471e8@1`
-  > Affiliation: XPENG Robotics, Santa Clara, CA, USA. — 原文提取
-- arXiv:2611.11854 Abstract & Metadata (v1 2026-11-09, v2 2026-11-12)（XPENG Robotics · University of Washington）· [原站](https://arxiv.org/abs/2611.11854) · [本地原件](../../../../raw/22216cfa867d9a15a47c1b541e655e38a02812dfc194f98da4ed59093dbf25e5) · 版本 `digest-material-22216cfa867d9a15a47c1b541e655e38a02812dfc194f98da4ed59093dbf25e5@1`
-  > Abstract: Vision-language-action (VLA) models pair a vision-language backbone with an action head, but in closed-loop control the backbone sits on the control-critical path: while it computes, the robot keeps moving, so each executed action is conditioned on an increasingly stale observation. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

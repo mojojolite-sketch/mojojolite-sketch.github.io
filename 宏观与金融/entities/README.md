@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 7 | 3 | 3 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 8 | 3 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 26 | 23 | 18 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 6 | 6 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 6 | 7 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 9 | 11 | 8 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -48,6 +48,7 @@
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
+| Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
 
 <a id="companies"></a>
@@ -94,7 +95,7 @@
 | Altimeter Capital | [website](https://www.altimeter.com/) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Altimeter Capital 官方网站 | [查看档案](funds/Altimeter%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Dorilton Capital | [Official Site](https://www.doriltoncapital.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](funds/Dorilton%20Capital.md) |
-| Duquesne Family Office | [x](https://x.com/standuquesne) | [Duquesne Family Office LLC — SEC Form 13F-HR …](https://www.sec.gov/edgar/browse/?CIK=0001536411) +1 | 3 | 2 | 8 | Duquesne Family Office 官方账号 | [查看档案](funds/Duquesne%20Family%20Office.md) |
+| Duquesne Family Office | [X](https://x.com/standuquesne) | [Duquesne Family Office LLC — SEC Form 13F-HR …](https://www.sec.gov/edgar/browse/?CIK=0001536411) +2 | 4 | 3 | 9 | 与 SEC CIK 0001536411 申报主体关联 | [查看档案](funds/Duquesne%20Family%20Office.md) |
 | ING Groep N.V. | [Official Site](https://www.ing.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | ING Groep N.V. (NYSE: ING) | [查看档案](funds/ING%20Groep%20N.V..md) |
 | Situational Awareness LP | [机构官网](https://situational-awareness.ai/) | [Situational Awareness LP — SEC Form 13F-HR & …](https://www.sec.gov/edgar/browse/?CIK=0002045724) | 1 | 1 | 1 | Letter 5 Q3 2026 原信发布主体 | [查看档案](funds/Situational%20Awareness%20LP.md) |
 

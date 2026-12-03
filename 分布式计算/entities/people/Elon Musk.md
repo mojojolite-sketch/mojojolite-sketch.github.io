@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：SpaceX、Tesla、xAI 创始人及 CEO；2026-11-22 公开披露 Tesla FSD v15 Reality View 条件均值流 1B 扩散模型与 1/2 TRIP 引擎算力参数。
+- 核心定位与说明：发布 FSD v15 Reality View 与 UVE 架构细节
 - 关联账号与官方入口：
-  - X（Elon Musk）：[账号主页](https://x.com/elonmusk) · 登记对象 `digest-publisher-68fb56627384188aa08eb5b2` — SpaceX、Tesla、xAI 创始人及 CEO；2026-11-22 公开披露 Tesla FSD v15 Reality View 条件均值流 1B 扩散模型与 1/2 TRIP 引擎算力参数。
+  - X（Elon Musk）：[账号主页](https://x.com/elonmusk) · 登记对象 `digest-publisher-68fb56627384188aa08eb5b2` — 发布 FSD v15 Reality View 与 UVE 架构细节
 
 <!-- curated-profile:begin -->
 ## 0. 人物核心画像

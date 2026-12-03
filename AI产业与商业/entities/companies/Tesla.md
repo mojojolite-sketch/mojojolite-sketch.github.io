@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：电动汽车、储能、FSD 自动驾驶与 Optimus 人形机器人公司（NASDAQ: TSLA）；单层普通股结构（每股 1 票），2026 年 10 月成立独立特别委员会评估与 SpaceX 潜在业务合并。 Tesla 季度更新、SEC 申报文件与股东大会公告官方入口。
+- 核心定位与说明：Tesla 集团官方主站 Tesla 季度更新、SEC 申报文件与股东大会公告官方入口。
 - 关联账号与官方入口：
   - Investor Relations（Tesla）：[机构／作者主页](https://ir.tesla.com/) · 登记对象 `digest-publisher-a2b36df5710a0f16260b00d9` — Tesla 季度更新、SEC 申报文件与股东大会公告官方入口。
-  - 官方网站（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — 电动汽车、储能、FSD 自动驾驶与 Optimus 人形机器人公司（NASDAQ: TSLA）；单层普通股结构（每股 1 票），2026 年 10 月成立独立特别委员会评估与 SpaceX 潜在业务合并。
+  - Official Site（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — Tesla 集团官方主站
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像

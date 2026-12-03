@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Sources 官方节目专页与 VTT 逐字稿一手母源 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人
+- 核心定位与说明：Sources (Alex Heath) 官方原站 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人
 - 关联账号与官方入口：
+  - Substack（Alex Heath）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Sources (Alex Heath) 官方原站
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — 科技记者、Sources 主理人兼 Sound Ventures 合伙人
-  - YouTube（Sources (Alex Heath)）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — Sources Podcast 官方 YouTube 频道
-  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Sources 官方节目专页与 VTT 逐字稿一手母源
+  - YouTube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — Sources Podcast 官方 YouTube 频道
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -24,6 +24,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Qualcomm CEO on what 6G will unlock](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)
+
+2026-12-02 · 来源：Sources (Alex Heath) · Cristiano Amon 完整专访 + Qualcomm 6G / X105 / 3GPP Rel-21 官方发布 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md) · [微信原件](../../../../raw/44d624effec10f9b8a9e1863077ced5b3eefe10cc9cd5ff24adf60be0e8c0751) · 固定版本 `digest-material-44d624effec10f9b8a9e1863077ced5b3eefe10cc9cd5ff24adf60be0e8c0751@1`
+
+> Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.
+
+关联一手材料：
+
+- Qualcomm’s CEO on the coming AI phone supercycle (Full Sources Episode & Transcript with Cristiano Amon)（Sources (Alex Heath)）· [原站](https://sources.news/p/qualcomm-ceo-ai-phone) · [本地原件](../../../../raw/03d7a887fc01383015cf3be8b4c559b308ec847d2662a2f440a19cd934287f43) · 版本 `digest-material-03d7a887fc01383015cf3be8b4c559b308ec847d2662a2f440a19cd934287f43@1`
+  > = Article & Highlights = Qualcomm’s CEO on the coming AI phone supercycle AI could give people a reason to buy a new phone again. — 原文提取
 
 ### [AI investor: “I don’t want an AI culture”](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)
 
@@ -105,6 +118,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：YouTube Short 原页面（https://www.youtube.com/shorts/sOUWv2y38yQ）因 YouTube 反爬限制（yt-dlp 抓取报错）未能单独提取独立字幕逐字稿，RSS 仅含赞助商提要；已通过穿透 2026-10-08 完整母访谈 43,132 字符 Substack 逐字稿（sources.news/p/qualcomm-ceo-ai-phone）及高通官网 2026 年 6G 官方发布完成全量核查。 [线索](https://www.youtube.com/shorts/sOUWv2y38yQ)（关联：[《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)）
+- `pending_verification`：6G 原型与首颗硅片预计 2028 年洛杉矶奥运会演示、2029–2030 年早期商用，目前尚无全覆盖高清视频上行并发、射频雷达式感知精度、基站改造成本或智能眼镜终端功耗续航的外场商用实测；访谈中关于存储涨价 5x–6x 致当年手机市场下滑 20% 与 2028 年端侧 100B 模型需求亦缺乏第三方出货明细佐证。 [线索](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa)（关联：[《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)）
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/WJc4B5VD88Q）触发 YouTube 机器人验证拦截无法直接提取字幕，且 Sources 原站（https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（4,148 字符）并核对公开 13 章节索引（00:00–01:03:14） [线索](https://www.youtube.com/shorts/WJc4B5VD88Q)（关联：[《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/0Qli9nyVVpQ）受 YouTube 反爬与 IP 封锁限制，无法直接拉取切片视频逐字稿边界；核心问答原话已通过母节目官方 Substack VTT 逐字稿（sources.news/p/tobi-lutke-shopify-ai-agents）完整核验 [线索](https://www.youtube.com/shorts/0Qli9nyVVpQ)（关联：[《Shopify CEO on what MrBeast teaches kids about business》](../../blogs/Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md)）
 - `not_disclosed`：Tobi Lütke 在访谈中定性指出 Shopify 新开店创业者更年轻、美国新增商业注册领先欧洲，但未披露 Shopify 新开店绝对数量、创业者年龄分布、Z 世代商户留存率或美欧商户转化率对比数据 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Shopify CEO on what MrBeast teaches kids about business》](../../blogs/Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md)）
@@ -114,6 +129,7 @@
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/yxndxNh5Rek）与完整访谈视频（https://www.youtube.com/watch?v=wOkZQD\_2wTY）受 YouTube 反爬/IP 限制无法直接提取字幕逐字稿，且 Sources 原站（https://sources.news/p/marc-benioff-ai-boom-saaspocalypse）全文逐字稿位于 Substack 付费订阅墙后；当前已抓取原站免费亮点全文并结合公开播客章节索引（含 00:41:28 TIME 段落）交叉核验 [线索](https://www.youtube.com/shorts/yxndxNh5Rek)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 - `not_disclosed`：Marc Benioff 未披露 TIME 杂志每日 AI 代理读取次数与人类独立访客的精确绝对值、代理读取广告的 CPM 计费标准或广告主 ROI 归因，亦未披露 Salesforce 所持 Anthropic 股权在最新一轮下的账面公允价值 [线索](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 
+- [《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)：已针对 YouTube Short 切片 sOUWv2y38yQ 完成上游穿透：定位并抓取 Sources (Alex Heath) 2026-10-08 完整专访页面与 43,132 字符 Substack 英文逐字稿（Qualcomm's CEO on the coming AI phone supercycle，于夏威夷 Snapdragon Summit 现场录制），并交叉核对高通官网 2026-03 MWC 6G 商业化路线图、2026-06 3GPP Release 21 里程碑及 Qualcomm X105 5G Modem-RF 官方发布。YouTube Short 原页反爬限制已显式保留 unavailable 缺口，6G 现网感知吞吐与能耗实测留待 2028–2029 验证。
 - [《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《A quiet investor’s \$10 billion bet on AI, chips, and defense》（2026-11-03 首发），确认受访 AI 投资人为 Disruptive 创始人兼 Groq 执行主席 Alex Davis；原 YouTube Short (WJc4B5VD88Q) 触发机器人验证且原站长文逐字稿位于付费墙后，已在 gaps 显式留痕。
 - [《Shopify CEO on what MrBeast teaches kids about business》](../../blogs/Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md)：已穿透 YouTube Short (0Qli9nyVVpQ) 对应的真实母节目《Tobi Lütke on the AI agent revolution and future of Shopify》（sources.news，2026-10-28），并在官方 Substack VTT 全文逐字稿中核实 Tobi Lütke 关于 Shopify 独立站年轻化开店潮、MrBeast 内容中的资本复投教育效应及美国与欧洲早期 AI 采纳率分化的完整表述。
 - [《Robinhood CEO was surprised by how good the DMV is》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《Robinhood’s CEO on letting AI trade your money》（2026-10-13 首发），确认受访者为 Robinhood 联合创始人兼 CEO Vlad Tenev；因 YouTube Short (2fjGSFJ60xo) 触发机器人验证且原站长文逐字稿位于付费墙后，DMV 片段仅能通过标题与外部二手索引确认背景，已在正文与 gaps 显式标明实证边界。

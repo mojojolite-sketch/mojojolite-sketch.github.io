@@ -33,7 +33,7 @@
 - ← Surya Midha · 创立 · Co-founder & COO [2023-04-01..至今]（rule_verified/verified）
 - → [Daytona](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Daytona.md) · 收购 RL 沙盒 Deeptune 并参投 Daytona \$60M B 轮（human_certified/verified）
 - ← [Bertie Vidgen](../people/Bertie%20Vidgen.md) · 任职 / 隶属 · Researcher / APEX-Agents First Author（rule_verified/verified）
-- ← [NVIDIA](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/NVIDIA.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Adarsh Hiremath · 创立 · Co-founder & CTO [2023-04-01..至今]（rule_verified/verified）
 - ← [Mercor Intelligence](../companies/Mercor%20Intelligence.md) · 任职 / 隶属 · engineering\_and\_benchmark\_division（rule_verified/verified）
 - ← [Martin Dimakis](../people/Martin%20Dimakis.md) · 任职 / 隶属 · Researcher（rule_verified/verified）

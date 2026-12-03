@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 11 | 8 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 16 | 28 | 8 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 13 | 12 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 18 | 28 | 10 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 52 | 68 | 15 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -48,11 +48,13 @@
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshhix (X) | [X](https://x.com/joshhix) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40joshhix%20%28X%29.md) |
 | Andrew Huberman | [机构官网](https://www.hubermanlab.com/) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | Scicomm Media LLC 运营，Andrew Huberman 官方播客与 Show Notes 归档平台 | [查看档案](people/Andrew%20Huberman.md) |
+| Bear Liu (@bearliu) | [X](https://x.com/bearliu) | [@bearliu：体检微弱缺钙与生物电检查原帖](https://x.com/bearliu/status/2015571895362433348) | 1 | 1 | 2 | X 账号 @bearliu | [查看档案](people/Bear%20Liu%20%28%40bearliu%29.md) |
 | Benjamin Bikman | [个人官网](https://benbikman.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 杨百翰大学细胞生物学与生理学教授、代谢科学家 | [查看档案](people/Benjamin%20Bikman.md) |
 | Bruce Qin (@qzhxjhj) | [X](https://x.com/qzhxjhj) | [@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立](https://x.com/qzhxjhj/status/2124441238908878981) | 1 | 1 | 2 | AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308） | [查看档案](people/Bruce%20Qin%20%28%40qzhxjhj%29.md) |
 | Bryan Johnson | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Bryan%20Johnson.md) |
 | Huberman Lab Podcast RSS | [播客 RSS](https://feeds.megaphone.fm/hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 播客音频与单集元数据官方分发源 | [查看档案](people/Huberman%20Lab%20Podcast%20RSS.md) |
 | Paul Stamets | [个人官网](https://paulstamets.com/) | [Polypore mushroom mycelia as an adjunct to CO…](https://bmcimmunol.biomedcentral.com/articles/10.1186/s12865-026-00809-9) | 1 | 1 | 2 | 关联 Fungi Perfecti, LLC（https://fungi.com/）与 Host Defense 商业线 | [查看档案](people/Paul%20Stamets.md) |
+| paulwei (@coolish) | [X](https://x.com/coolish) | [@coolish (paulwei)：我练肌肉到第19年（2024）](https://x.com/coolish/status/2109113369131180386) +2 | 2 | 3 | 4 | X 创作者 paulwei（粉丝数 69,541） | [查看档案](people/paulwei%20%28%40coolish%29.md) |
 | Peter Attia | [official\_site](https://peterattiamd.com/) | [Erectile dysfunction as an indicator of cardi…](https://peterattiamd.com/erectile-dysfunction-and-cardiovascular-health/) | 1 | 1 | 3 | Medicine 3.0 预防医学与心血管风险管理代表人物 | [查看档案](people/Peter%20Attia.md) |
 | Steven Bartlett | [个人官网](https://stevenbartlett.com/) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) | 1 | 1 | 3 | 节目创始人、主持人及 FlightStory Studio 联合创始人 | [查看档案](people/Steven%20Bartlett.md) |
 | 陈海阳 (Haiyang Chen) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E9%99%88%E6%B5%B7%E9%98%B3%20%28Haiyang%20Chen%29.md) |
@@ -74,9 +76,11 @@
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [Effects of aspartame-, monk fruit-, stevia- a…](https://pubmed.ncbi.nlm.nih.gov/27956737/) | 1 | 1 | 2 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | 发表 FDA 警告信剖析与大规模心理健康穿戴队列 | [查看档案](companies/JMIR%20Publications.md) |
 | MDPI | [期刊出版商官网](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +4 | 2 | 5 | 5 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
+| PubMed / NCBI | — | 待补 | 2 | 0 | 4 | — | [查看档案](companies/PubMed%20_%20NCBI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
 | SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD. | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/SICHUAN%20RUZHEN%20EDIBLE%20MUSHROOM%20CO.%20LTD..md) |
 | The American Journal of Clinical Nutrition | [journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) | 1 | 1 | 2 | Peer-reviewed nutrition journal | [查看档案](companies/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
+| Twitter | — | 待补 | 2 | 0 | 4 | — | [查看档案](companies/Twitter.md) |
 | WHOOP Inc. | [Official Website](https://www.whoop.com/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) +10 | 2 | 11 | 4 | 可穿戴设备与 Performance Science / Data Science 研究团队母体 | [查看档案](companies/WHOOP%20Inc..md) |
 | WHOOP Support | [Official Documentation](https://support.whoop.com/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) +10 | 2 | 11 | 4 | Healthspan 与算法指标官方口径入口 | [查看档案](companies/WHOOP%20Support.md) |
 | YouTube | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/YouTube.md) |

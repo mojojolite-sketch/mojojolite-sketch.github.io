@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-03 | 具身智能 · 宏观与金融 · AI应用与开发工具 · AI产业与商业（6 篇一手研究更新：GitHub (TsinghuaC3I/HandsOn)、arXiv:2601.16163 · Cosmos Policy、arXiv:2603.14523 · VLA-Thinker、SOPHIE Daddy Quant Blog、Sources (Alex Heath)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-03.html) · [Markdown](2026-12-03.md) |
 | 2026-12-02 | 宏观与金融 · AI产业与商业 · 具身智能（8 篇一手研究更新：Founders Podcast、罗正宜、arXiv:2610.17748 · I3L、arXiv:2611.33963 · Targeted Adaptation） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-02.html) · [Markdown](2026-12-02.md) |
 | 2026-12-01 | AI产业与商业 · 宏观与金融 · AI训练与数据 · AI应用与开发工具（8 篇一手研究更新：Founders Podcast、arXiv:2611.21791 · Regularized Score Centering、arXiv:2611.35912 · Did You Get the Reasoning You、Sources (Alex Heath)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-01.html) · [Markdown](2026-12-01.md) |
 | 2026-11-30 | 宏观与金融 · AI产业与商业 · AI训练与数据 · 具身智能 · AI应用与开发工具（10 篇一手研究更新：David Senra (Founders Podcast)、UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154、UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2、Intuit Inc. (SEC Form 8-K)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-11-30.html) · [Markdown](2026-11-30.md) |

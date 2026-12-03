@@ -118,15 +118,15 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 一手材料：
 
-- HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation (arXiv:2610.26765v1) · Tsinghua University · Nature Will (自然意志) · [原站](https://arxiv.org/abs/2610.26765) · [主体档案：Nature Will (自然意志)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) / [主体档案：Tsinghua C3I Lab](../entities/labs/Tsinghua%20C3I%20Lab.md) · [本地原件](../../../raw/226097bd9f5c5370fc86b4275289dffb2656648cfc84ea7f2859c869fbb3cf92)
+- HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation (arXiv:2610.26765v1) · Tsinghua University · Nature Will (自然意志) · [原站](https://arxiv.org/abs/2610.26765) · [主体档案：Nature Will (自然意志)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) / [主体档案：TsinghuaC3I](../entities/labs/TsinghuaC3I.md) · [本地原件](../../../raw/226097bd9f5c5370fc86b4275289dffb2656648cfc84ea7f2859c869fbb3cf92)
   材料版本 `digest-material-226097bd9f5c5370fc86b4275289dffb2656648cfc84ea7f2859c869fbb3cf92@1`；获取方式 `http_full_text`。
   > General-purpose manipulation requires reliable behavior across embodiments, objects, and task demands. — 原文提取
   > We introduce HandsOn, a composable simulation platform and benchmark for cross-embodiment dexterous manipulation. — 原文提取
-- TsinghuaC3I/HandsOn Official Repository README · Tsinghua C3I Lab · Nature Will (自然意志) · [原站](https://github.com/TsinghuaC3I/HandsOn) · [主体档案：Nature Will (自然意志)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) / [主体档案：Tsinghua C3I Lab](../entities/labs/Tsinghua%20C3I%20Lab.md) · [本地原件](../../../raw/6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda)
-  材料版本 `digest-material-6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda@1`；获取方式 `http_full_text`。
+- TsinghuaC3I/HandsOn Official Repository README · Tsinghua C3I Lab · Nature Will (自然意志) · [原站](https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/main/README.md) · [主体档案：Nature Will (自然意志)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) / [主体档案：TsinghuaC3I](../entities/labs/TsinghuaC3I.md) / [主体档案：Tsinghua University](../entities/labs/Tsinghua%20University.md) · [本地原件](../../../raw/6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda)
+  材料版本 `digest-material-6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda@2`；获取方式 `http_full_text`。
   > HandsOn is a simulation data platform and benchmark for dexterous manipulation, built on NVIDIA Isaac Sim 5.1 with a ROKAE–Wuji bimanual platform. — 原文提取
   > \> \*\*Dataset releases:\*\* The paper corpus contains \*\*18,000 PhysX/Wuji1 demonstrations\*\*. — 原文提取
-- HandsOn Robot Assets and Attribution (docs/robot-assets.md) · Tsinghua C3I Lab · Nature Will (自然意志) · [原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md) · [主体档案：Tsinghua C3I Lab](../entities/labs/Tsinghua%20C3I%20Lab.md) · [本地原件](../../../raw/a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07)
+- HandsOn Robot Assets and Attribution (docs/robot-assets.md) · Tsinghua C3I Lab · Nature Will (自然意志) · [原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md) · [主体档案：TsinghuaC3I](../entities/labs/TsinghuaC3I.md) · [本地原件](../../../raw/a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07)
   材料版本 `digest-material-a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07@1`；获取方式 `http_full_text`。
   > The catalog identifies the arm models used in the paper's overview figure and three paper hand families, plus the existing Panda and Allegro descriptions. Ten models are bundled. — 原文提取
   > \*\*Asset availability and benchmark execution are separate.\*\* The released 66-task evaluator, EEF52 action interface and reported experiments use \*\*ROKAE AR5-5\_08 + Wuji Hand 1 + PhysX\*\*. — 原文提取

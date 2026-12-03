@@ -24,7 +24,7 @@
 - ← Dustin Tran · 创立 · Co-founder & Chief Reasoning Architect（rule_verified/verified）
 - ← Striker Venture Partners · 投资 / 领投 · Seed Lead（rule_verified/verified）
 - → [Scale AI Labs](../companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
-- ← [NVIDIA](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/NVIDIA.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
 - ← Yinfei Yang · 创立 · co-founder & executive [2026-04-15..至今]（human_certified/verified）
 
 

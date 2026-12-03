@@ -1,24 +1,34 @@
-# Tsinghua C3I Lab
+# TsinghuaC3I
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：清华大学 C3I 实验室开源组织主页
+- 核心定位与说明：托管清华大学 C3I 实验室开源项目
 - 关联账号与官方入口：
-  - GitHub（Tsinghua C3I Lab）：[账号主页](https://github.com/TsinghuaC3I) · 登记对象 `digest-publisher-4ab7e58adcadc234bba8dbd1` — 清华大学 C3I 实验室开源组织主页
+  - GitHub（TsinghuaC3I）：[账号主页](https://github.com/TsinghuaC3I) · 登记对象 `digest-publisher-4ab7e58adcadc234bba8dbd1` — 托管清华大学 C3I 实验室开源项目
 
-<!-- curated-profile:begin -->
-## 机构概况
-- 基本定位：清华大学 C3I 实验室（TsinghuaC3I）依托清华大学电子工程系开展具身智能、灵巧操作仿真基准与大模型物理智能相关开源研究，并在 GitHub 组织账号 `TsinghuaC3I` 维护公开代码与基准评测协议。
-- 核心项目与合作：2026 年 10 月联合北京邮电大学、北京自然意志科技有限公司（Nature Will）及北京大学发布大规模灵巧操作仿真平台与基准 HandsOn（arXiv:2610.26765），通讯作者为清华大学电子工程系助理教授、Nature Will 创始人丁宁，开源 66 项任务环境、18,000 条遥操轨迹及 `handson-eval-v1` 公开排行榜，并同步对接 Nature Will 所使用的 ROKAE AR5-08 与 Wuji 20-DoF 灵巧手硬件生态。
-<!-- curated-profile:end -->
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-## 1. 关联实体网络（Verified Entity Ontology）
+### [HandsOn: Newton + Wuji Hand 2 Trajectories Dataset Release](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)
 
-- → [Tsinghua University](../labs/Tsinghua%20University.md) · 任职 / 隶属 · laboratory（rule_verified/verified）
+2026-11-08 · 来源：Tsinghua C3I Lab · Nature Will (GitHub) · 状态：有来源缺口
 
+[单篇导读（blogs/）](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md) · [微信原件](../../../../raw/7efd15b6d3d0c65845a41126aaa43647b3276a36821f6b2cd7a19b01ec49ac9e) · 固定版本 `digest-material-7efd15b6d3d0c65845a41126aaa43647b3276a36821f6b2cd7a19b01ec49ac9e@1`
 
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+> layout. This release does not claim 30,000 completed training videos.
+
+> then lexicographically by the original episode ID, and retain the first 200.
+
+关联一手材料：
+
+- HandsOn: Newton + Wuji Hand 2 Trajectories Documentation（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/main/docs/newton-wuji2-dataset.md) · [本地原件](../../../../raw/3d27978475c4ffb34d24758e5730460bf42d610c7f121708f77c0bc6590ddfff) · 版本 `digest-material-3d27978475c4ffb34d24758e5730460bf42d610c7f121708f77c0bc6590ddfff@1`
+  > This release contains 10,000 complete raw trajectories: 200 from each of the 50 Core tasks, selected from 11,678 recordings. — 原文提取
+- TsinghuaC3I/HandsOn Official Repository README（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/main/README.md) · [本地原件](../../../../raw/6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda) · 版本 `digest-material-6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda@2`
+  > HandsOn is a simulation data platform and benchmark for dexterous manipulation, built on NVIDIA Isaac Sim 5.1 with a ROKAE–Wuji bimanual platform. — 原文提取
+- HandsOn-Datasets newton\_wuji2/ Dataset Card（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://huggingface.co/datasets/Cyan666/HandsOn-Datasets/raw/main/newton_wuji2/README.md) · [本地原件](../../../../raw/3c3e50a561935c25bb85423dd6305485fa1ac7e0267000dc95d987b56fecf53b) · 版本 `digest-material-3c3e50a561935c25bb85423dd6305485fa1ac7e0267000dc95d987b56fecf53b@1`
+  > 10,000 complete raw trajectories across 50 Core tasks, 200 per task. Within each task, recordings are sorted by duration ascending, with original episode ID as the deterministic tie-breaker; the shortest 200 are retained. — 原文提取
+- HandsOn Newton Physics Backend Evaluation Documentation（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/main/docs/newton-evaluation.md) · [本地原件](../../../../raw/292297209c7d44ee8a459ae21d235c56bb12cdfe49f79afa76612b3d76e35d8a) · 版本 `digest-material-292297209c7d44ee8a459ae21d235c56bb12cdfe49f79afa76612b3d76e35d8a@1`
+  > The unified evaluator accepts --physics-backend newton for t09\_insert\_peg and t26\_place\_fruit\_in\_bucket. — 原文提取
 
 ### [HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)
 
@@ -34,13 +44,13 @@
 
 - HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation (arXiv:2610.26765v1)（Tsinghua University · Nature Will (自然意志)）· [原站](https://arxiv.org/abs/2610.26765) · [本地原件](../../../../raw/226097bd9f5c5370fc86b4275289dffb2656648cfc84ea7f2859c869fbb3cf92) · 版本 `digest-material-226097bd9f5c5370fc86b4275289dffb2656648cfc84ea7f2859c869fbb3cf92@1`
   > General-purpose manipulation requires reliable behavior across embodiments, objects, and task demands. — 原文提取
-- TsinghuaC3I/HandsOn Official Repository README（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://github.com/TsinghuaC3I/HandsOn) · [本地原件](../../../../raw/6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda) · 版本 `digest-material-6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda@1`
+- TsinghuaC3I/HandsOn Official Repository README（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/main/README.md) · [本地原件](../../../../raw/6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda) · 版本 `digest-material-6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda@2`
   > HandsOn is a simulation data platform and benchmark for dexterous manipulation, built on NVIDIA Isaac Sim 5.1 with a ROKAE–Wuji bimanual platform. — 原文提取
 - HandsOn Robot Assets and Attribution (docs/robot-assets.md)（Tsinghua C3I Lab · Nature Will (自然意志)）· [原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md) · [本地原件](../../../../raw/a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07) · 版本 `digest-material-a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07@1`
   > The catalog identifies the arm models used in the paper's overview figure and three paper hand families, plus the existing Panda and Allegro descriptions. Ten models are bundled. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《HandsOn: A Large-Scale Simulation Benc…》
 
@@ -52,6 +62,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：本次释放的 10,000 条 Newton + Wuji Hand 2 原始轨迹未附带 train/validation 划分、未预先渲染 30,000 段 RGB 训练视频，也未在 10 种基线策略上跑出 Newton/Wuji2 的闭环基准成功率对比分数。 [线索](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/newton-wuji2-dataset.md)（关联：[《HandsOn: Newton + Wuji Hand 2 Trajectories Dataset Release》](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)）
+- `not_disclosed`：HandsOn 评测器当前的 Newton 集成分支（docs/newton-evaluation.md）仅支持 t09\_insert\_peg 与 t26\_place\_fruit\_in\_bucket 两项任务且仍使用 Wuji1 外观，2026-10-15 在 RTX 5090 上的 90 步 DP 集成测试两项均未达成原生成功，Wuji Hand 2 + Newton 在 Core-50 全量任务上的控制器适配与闭环成功率尚待补齐。 [线索](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/newton-evaluation.md)（关联：[《HandsOn: Newton + Wuji Hand 2 Trajectories Dataset Release》](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)）
 - `not_disclosed`：论文摘要宣称支持 6 款灵巧手，但正文 4.6 节仅点名第一代 Wuji Hand、第二代 Wuji Hand 与 Sharpa Hand（共 3 款），仓库 docs/robot-assets.md 仅列出 Wuji Hand 1、Wuji Hand 2 beta1、Sharpa Wave、Wonik Allegro V3（4 款灵巧手）及 Franka Panda 夹爪，其余手型尚未在公开文档中完整列明或启用评测适配。 [线索](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md)（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
 - `not_disclosed`：多机械臂与多灵巧手（含 Wuji Hand 2 与 Sharpa Wave）尚未在已发布的 handson.evaluation 评测器中跑通完整碰撞、控制器与成功率打分；论文全量 18,000 条语料与 10 基线评测均锁死 ROKAE AR5-08 + Wuji Hand 1 + PhysX，2026-11-08 追加的 10,000 条 Newton + Wuji Hand 2 原始轨迹亦未附带策略对比分数。 [线索](https://arxiv.org/html/2610.26765v1)（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
 - `not_disclosed`：真机迁移部分（Appendix F）仅公开单物理平台的少数定性录像，缺少真机成功率量化表格及论文 Appendix B.5 所建议的同数据预算（sim-plus-real vs real-only）受控对照实验结果。 [线索](https://arxiv.org/html/2610.26765v1)（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
@@ -59,4 +71,5 @@
 - `unverified_claim`：实体关系入库跳过 (丁宁 (Ning Ding) --produces--\> HandsOn)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
 - `unverified_claim`：实体关系入库跳过 (HandsOn --uses\_artifact--\> Wuji Hand 1)：谓词 'uses\_artifact' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
 
+- [《HandsOn: Newton + Wuji Hand 2 Trajectories Dataset Release》](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)：2026-11-08 HandsOn 团队（清华大学 C3I × 自然意志）在 Hugging Face Cyan666/HandsOn-Datasets 的 newton\_wuji2/ 子目录释放 10,000 条基于 NVIDIA Newton 后端与 Wuji Hand 2（20-DoF）的原始轨迹（50 项 Core 任务各取最短时长 200 条，共 7,077,577 个 30 Hz 时间步、65.53 小时、191.07 GB / 200 个 tar 分片）。结合 HandsOn 主论文导读与 docs/newton-evaluation.md 交叉核查，本次释放将 Wuji Hand 2 与 Newton 推进到了真实遥操轨迹采集层，但存在四重硬边界：其一为未渲染原始 Zarr 回放归档（需用户在 Isaac Sim 5.1 / Lab v2.3.2 上离线重渲染三视角视频），其二为渲染仅恢复位姿而未重跑 Newton 动力学（collection\_meta 的 success 标签不代表新仿真或策略认证），其三为状态/动作维度与 PhysX 52 维 EEF52 不通用且按最短时长筛选会改变时长分布，其四为当前 Newton 闭环评测分支（Isaac Sim 6.0.1.0 / Newton 1.4.0）仅覆盖 2 项任务且仍绑定 Wuji1 外观。
 - [《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)：已完整抓取并核查 arXiv:2610.26765v1 HTML 全文（142,850 字符）及开源仓库 github.com/TsinghuaC3I/HandsOn（README.md 与 docs/robot-assets.md、docs/newton-wuji2-dataset.md）；精准核实 10 种基线在 Core-50（最佳 OpenWAM 29.1%，GPT-6 move\_eef 5.2%）与 Transfer-16（最高 0.9%，GPT-6 1.9%）的全量成绩，并依据论文 4.6 节、Appendix F 与 robot-assets.md 界定多机械臂/多灵巧手「资产收录 vs 单一配置评测」及真机定性无计分边界，关联 Nature Will (自然意志)、丁宁 (Ning Ding)、Sharpa 与清华大学实体网络。

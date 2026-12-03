@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Intercontinental Exchange (ICE)](../companies/Intercontinental%20Exchange%20%28ICE%29.md) · 投资 / 领投 · Strategic minority equity investment · Strategic minority equity investment [2026-10-29..至今]（rule_verified/verified）
-- ← Stanley Druckenmiller · 投资 / 领投 · Private equity stake [2026-10-29..至今]（rule_verified/verified）
+- ← [Stanley Druckenmiller](../people/Stanley%20Druckenmiller.md) · 投资 / 领投 · Private equity stake [2026-10-29..至今]（rule_verified/verified）
 - ← Shoku · 创立 · Founder (pseudonymous)（rule_verified/verified）
 - ← [Intercontinental Exchange (ICE)](../companies/Intercontinental%20Exchange%20%28ICE%29.md) · 合作 / 联合研发 · Exclusive U.S. regulated market operator for ICE\[XYZ\] pending CFTC approval [2026-10-29..至今]（rule_verified/verified）
 - ← [Hyperliquid](../companies/Hyperliquid.md) · 合作 / 联合研发 · HIP-3 permissionless perpetuals market deployment（rule_verified/verified）

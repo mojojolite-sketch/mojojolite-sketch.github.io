@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 全球移动SoC与无线通信芯片龙头（NASDAQ: QCOM）。 • 借自研Hexagon NPU与HBC近存计算，叠加并购Nuvia（\$1.4B）、Alphawave（\$2.4B）与Modular（\$2.6B会计价），全面进军数据中心AI推理与服务器CPU市场。
+- 核心定位与说明：Qualcomm 官方网站与新闻中心
 - 关联账号与官方入口：
-  - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d` — • 全球移动SoC与无线通信芯片龙头（NASDAQ: QCOM）。 • 借自研Hexagon NPU与HBC近存计算，叠加并购Nuvia（\$1.4B）、Alphawave（\$2.4B）与Modular（\$2.6B会计价），全面进军数据中心AI推理与服务器CPU市场。
+  - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d` — Qualcomm 官方网站与新闻中心
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -20,10 +20,9 @@
 - ← TSMC · 供应 / 服务 · 3nm 逻辑代工与 W2W 晶圆级键合 · 3nm base logic die foundry and W2W bonding for HBC（rule_verified/verified）
 - ← Samsung Electronics · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
 - ← Irwin Jacobs · 创立 · Co-founder [1985-07-01..至今]（rule_verified/verified）
-- ← Cristiano Amon · 任职 / 隶属 · President & CEO [2021-06-30..至今]（rule_verified/verified）
+- ← [Cristiano Amon](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Cristiano%20Amon.md) · 任职 / 隶属 · President & CEO [2021-06-30..至今]（decision1_verified/verified）
 - → [Meta](../companies/Meta.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
 - → Alphawave Semi · 并购 / 接盘 · SerDes / UCIe 高速互连 IP，约24亿美元 EV [2025-12-18..至今]（rule_verified/verified）
-- → [Modular](../companies/Modular.md) · 并购 / 接盘 · Mojo / MAX 推理编译器，26亿美元会计价 [2026-07-28..至今]（rule_verified/verified）
 - ← SK Hynix · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
 - → [HUMAIN](../companies/HUMAIN.md) · 供应 / 服务 · 200 MW AI200/AI250 推理方案 · AI200/AI250 rack-scale inference [2025-10-01..至今]（rule_verified/verified）
 

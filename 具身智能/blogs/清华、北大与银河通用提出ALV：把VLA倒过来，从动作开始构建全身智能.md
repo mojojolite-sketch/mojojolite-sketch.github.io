@@ -62,7 +62,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 一手材料：
 
-- ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision (arXiv:2611.37854) · Tsinghua University · Peking University · Galbot · [原站](https://arxiv.org/html/2611.37854v1) · [主体档案：Galbot (银河通用)](../entities/companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) / [主体档案：Tsinghua University](../entities/labs/Tsinghua%20University.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) · [本地原件](../../../raw/26824771b76648e4fd9d976d7b6f3602e004be7929f1ba2ed0fb37f9c89b7462)
+- ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision (arXiv:2611.37854) · Tsinghua University · Peking University · Galbot · [原站](https://arxiv.org/html/2611.37854v1) · [主体档案：Tsinghua University](../entities/labs/Tsinghua%20University.md) / [主体档案：Galbot (银河通用)](../entities/companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) · [本地原件](../../../raw/26824771b76648e4fd9d976d7b6f3602e004be7929f1ba2ed0fb37f9c89b7462)
   材料版本 `digest-material-26824771b76648e4fd9d976d7b6f3602e004be7929f1ba2ed0fb37f9c89b7462@2`；获取方式 `http_full_text`。
   > Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. — 原文提取
   > ALV progressively learns Action, Language, and Vision: how to move, what to do, and where to act. — 原文提取

@@ -1,0 +1,41 @@
+# Moo Jin Kim
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：👤 个人与学者 (People)
+- 核心定位与说明：Stanford University / NVIDIA
+- 关联账号与官方入口：
+  - arXiv（Moo Jin Kim）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) · 登记对象 `digest-publisher-58938ce3a0430e419405c871` — Stanford University / NVIDIA
+
+<!-- curated-profile:begin -->
+## 个人与学术概况
+- 身份与所属机构：斯坦福大学（Stanford University）计算机科学系博士生，师从 Chelsea Finn 与 Percy Liang，曾在 NVIDIA 实习期间与 NVIDIA Research 团队联合主导机器人基础模型研究（通讯邮箱 moojink@cs.stanford.edu）。
+- 代表研究工作：OpenVLA（arXiv:2406.09246）第一作者、OpenVLA-OFT（arXiv:2502.19645）第一作者，以及 Cosmos Policy（arXiv:2601.16163）第一作者；研究脉络横跨基于静态图像—文本 VLM 的视觉—语言—动作模型（VLA）与基于视频生成基础模型（Cosmos-Predict2）的联合控制及世界模型规划。
+<!-- curated-profile:end -->
+
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)
+
+2026-01-22 · 来源：NVIDIA · Stanford University (arXiv:2601.16163) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md) · [微信原件](../../../../raw/88ec9eecf87c6fe35d1c951d82fda0d2c4f4dd5ad0f43a724a6fab40dc217150) · 固定版本 `digest-material-88ec9eecf87c6fe35d1c951d82fda0d2c4f4dd5ad0f43a724a6fab40dc217150@1`
+
+> Abstract:Recent video generation models demonstrate remarkable ability to capture complex physical interactions and scene evolution over time.
+
+> arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+
+关联一手材料：
+
+- Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning (arXiv:2601.16163v1)（NVIDIA · Stanford University）· [原站](https://arxiv.org/html/2601.16163v1) · [本地原件](../../../../raw/5cd4e6ef84f6b100c7ab0ac33be0d0fb4dedbb88abc6a125114ef15da7019752) · 版本 `digest-material-5cd4e6ef84f6b100c7ab0ac33be0d0fb4dedbb88abc6a125114ef15da7019752@1`
+  > Recent video generation models demonstrate remarkable ability to capture complex physical interactions and scene evolution over time. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：模型权重虽已公开于 Hugging Face，但受 NVIDIA One-Way Noncommercial License (NSCLv1) 约束严禁用于商业场景，商用需另行向 cosmos-license@nvidia.com 申请定制授权。 [线索](https://huggingface.co/nvidia/Cosmos-Policy-ALOHA-Predict2-2B)（关联：[《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)）
+- `pending_verification`：ALOHA 真机 101 次评估全部在静态桌面双臂 25 Hz 节拍下执行（每次动作块 2 秒对应 0.95 秒停顿推理，规划模式需 8 张 H100 并行 4.9 秒搜索），且论文中 Cosmos Policy 未跨入多指灵巧手（如 20-DoF）或高速动态接抛/移动全身控制测试；端侧 Jetson 量化延迟与真实 OOD 分布下对 π0.5 的泛化短板（89.3 vs 92.5）有待后续 2.5 代骨干与端侧版本检验。 [线索](https://arxiv.org/html/2601.16163v1)（关联：[《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)）
+
+- [《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)：NVIDIA × Stanford University 于 2026-01-22 发布 Cosmos Policy（arXiv:2601.16163v1），验证了无需魔改视频扩散模型结构、仅凭隐空间帧注入（Latent Frame Injection）即可把 2B 预训练视频模型 Cosmos-Predict2-2B-Video2World 单阶段微调为兼具「动作策略 + 世界模型 + 价值函数」的统一具身策略。实证层面，在 LIBERO（6,000 次试验）达 98.5%、RoboCasa 仅用 50 条人类示范/任务达 67.1%（超越 300 条示范的 GR00T-N1.5 与 FLARE）、ALOHA 双臂真机 101 次试验全集平均 93.6 分（领先 π0.5 的 88.6 分），并在 648 条回放微调后靠 Best-of-8 模型规划再涨 12.5 分；关键局限在于全参数微调高算力门槛（LIBERO 需 64× H100 跑 48 小时）、串行 chunk 间推理停顿（单 H100 0.95 秒/规划 8× H100 4.9 秒）、ALOHA OOD 分布下略逊 π0.5（89.3 vs 92.5），以及权重受限于 NSCLv1 非商用协议。

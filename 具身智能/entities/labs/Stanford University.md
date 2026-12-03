@@ -26,6 +26,7 @@
 - ← [Ronak Malde](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ronak%20Malde.md) · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suhas Kotha · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
+- ← [NVIDIA](../companies/NVIDIA.md) · 合作 / 联合研发 · Cosmos Policy · joint\_research [2026-01-22..至今]（rule_verified/verified）
 - ← Princeton University · 合作 / 联合研发 · Rewriting Scaling Laws (arXiv:2610.31867)（rule_verified/verified）
 - ← [Fei-Fei Li（李飞飞）](../people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) · 任职 / 隶属 · Faculty / Co-author（rule_verified/verified）
 - ← Ahmed Ahmed · 任职 / 隶属 · Co-first author（rule_verified/verified）
