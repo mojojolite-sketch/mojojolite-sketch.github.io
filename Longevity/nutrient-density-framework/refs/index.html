@@ -384,6 +384,28 @@
     margin-top: 3px;
     line-height: 1.35;
   }
+  .tag-green {
+    color: #215a3f;
+    background: rgba(33, 90, 63, 0.10);
+    border: 1px solid rgba(33, 90, 63, 0.28);
+  }
+  .ng-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.02em;
+  }
+  .ng-a { background: #1f7a4c; }
+  .ng-b { background: #79a82b; }
+  .ng-c { background: #d97706; }
+  .ng-d { background: #b91c1c; }
   @media (max-width: 720px) {
     .notebook-sheet { padding: 22px 18px 44px; }
     .hero-title { font-size: 21px; }
@@ -396,7 +418,7 @@
 <body>
 <main class="notebook-sheet">
   <header class="page-header">
-    <div>NUTRITION FIRST-PRINCIPLES TEARSHEET · Longevity · 2026-12-01</div>
+    <div>NUTRITION FIRST-PRINCIPLES TEARSHEET · Longevity · 2026-12-03</div>
     <div class="page-header-links">
       <a href="../../index.html">返回 Longevity 总览</a>
       <a href="../../../index.html">返回工作台首页</a>
@@ -973,6 +995,115 @@
     </div>
   </section>
 
+  <div class="sec-head">
+    <h2>06 · 商超营养标签评级标尺（糖 / 脂肪 / 饱和脂肪 / 钠 / 纤维）</h2>
+    <span class="sec-code">FIG 5 · LABEL THRESHOLDS</span>
+  </div>
+
+  <div class="baseline-strip">
+    <p>实操读标采用两套互补法定标尺：固体包装食品以新加坡食品局 SFA（Food Regulations, Fourteenth Schedule）法定声称线与英国 NHS / FSA 红绿灯阈值对照每 100 g 含量；预包装与现制饮品直接采用新加坡卫生部 MOH / 保健促进局 HPB 的 Nutri-Grade（A–D）分级。每日控钠总上限按 WHO / 新加坡 MOH / 香港 CFS 统一口径设为 &lt;= 2,000 mg 钠/天（约 5 g 食盐）。</p>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>营养素（固体每 100 g）</th>
+          <th>绿灯 / 低值线（UK NHS 与新加坡 SFA）</th>
+          <th>黄灯 / 中等区间（UK NHS）</th>
+          <th>红灯 / 高值线（UK NHS）</th>
+          <th>商超读标与代谢注意</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>总糖（Total Sugars）</td>
+          <td><span class="tag tag-green">绿灯 &lt;= 5 g</span><br>SFA 固体低糖线 &lt;= 5 g（饮品 &lt;= 2.5 g/100 mL）</td>
+          <td><span class="tag tag-warn">黄灯 &gt; 5 至 &lt;= 22.5 g</span></td>
+          <td><span class="tag tag-red">红灯 &gt; 22.5 g</span></td>
+          <td>优先看配料表排除游离添加糖（蔗糖、果葡糖浆、浓缩果汁）；原味水果干与纯乳制品的天然糖需结合纤维与份量判断。</td>
+        </tr>
+        <tr>
+          <td>总脂肪（Total Fat）</td>
+          <td><span class="tag tag-green">绿灯 &lt;= 3 g</span><br>SFA 低脂固体 &lt;= 3 g（液体 &lt;= 1.5 g/100 mL；无脂 &lt;= 0.15 g）</td>
+          <td><span class="tag tag-warn">黄灯 &gt; 3 至 &lt;= 17.5 g</span></td>
+          <td><span class="tag tag-red">红灯 &gt; 17.5 g</span></td>
+          <td>高不饱和脂肪原型食物（坚果、特级初榨橄榄油、三文鱼、牛油果）总脂必然亮红灯，需拆分看饱和脂肪与加工度，仅对超加工零食与油炸品严控总脂。</td>
+        </tr>
+        <tr>
+          <td>饱和脂肪（Saturated Fat）</td>
+          <td><span class="tag tag-green">绿灯 &lt;= 1.5 g</span><br>SFA 低饱和脂肪 &lt;= 1.5 g 且占总热量 &lt;= 10%</td>
+          <td><span class="tag tag-warn">黄灯 &gt; 1.5 至 &lt;= 5 g</span></td>
+          <td><span class="tag tag-red">红灯 &gt; 5 g</span></td>
+          <td>与 LDL-C / ApoB 负荷直接相关；优先避开椰子油/棕榈油基底零食、酥皮烘焙、肥牛卷与奶油调味酱。</td>
+        </tr>
+        <tr>
+          <td>钠 / 食盐（Sodium / Salt）</td>
+          <td><span class="tag tag-green">绿灯 &lt;= 120 mg 钠</span><br>SFA 与香港 CFS 低钠线 &lt;= 120 mg（极低钠 &lt;= 40 mg；无钠 &lt;= 5 mg；UK NHS &lt;= 0.3 g 盐约 100–120 mg 钠）</td>
+          <td><span class="tag tag-warn">黄灯 &gt; 120 至 &lt;= 600 mg 钠</span><br>UK NHS &gt; 0.3 至 &lt;= 1.5 g 盐</td>
+          <td><span class="tag tag-red">红灯 &gt; 600 mg 钠</span><br>UK NHS &gt; 1.5 g 盐</td>
+          <td>发酵小菜与酱料须乘实际食用克重：例如韩式泡菜约 680 mg/100 g 单看 100 g 落红灯高钠，但单餐配菜 30–45 g 实得 204–306 mg，贴近 SFA 减钠单份参考上限（&lt;= 300 mg/份，即 2,000 mg 日限 15%）；冷藏/冷冻净菜可认准新加坡 HPB 较健康选择标志（HCS，无添加钠或较同类降钠 &gt;= 25%）。</td>
+        </tr>
+        <tr>
+          <td>膳食纤维（Dietary Fibre，反向越高越优）</td>
+          <td><span class="tag tag-green">高纤 &gt;= 6 g</span><br>SFA 高膳食纤维法定线 &gt;= 6 g/100 g（或 &gt;= 3 g/100 kcal / &gt;= 4 g/份）</td>
+          <td><span class="tag tag-blue">含纤维基准 &gt;= 3 g</span><br>香港 CFS / 国际法典纤维来源基准线</td>
+          <td><span class="tag tag-ink">偏低 &lt; 3 g</span><br>白米、白面包、精制面条与多数超加工零食</td>
+          <td>主食选购看「碳水 / 纤维比」越低越优，优先全谷、杂豆、魔芋、菌菇与根茎类。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>新加坡 Nutri-Grade 等级</th>
+          <th>总糖（每 100 mL）</th>
+          <th>饱和脂肪（每 100 mL）</th>
+          <th>代糖与监管要求（糖脂双轴就低定级）</th>
+          <th>常见饮品对照与建议</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="ng-pill ng-a">A</span></td>
+          <td>&lt;= 1 g</td>
+          <td>&lt;= 0.7 g</td>
+          <td>禁止添加任何非糖代糖（甜味剂）；免强制贴标</td>
+          <td>无糖纯茶、黑咖啡、矿泉水、无糖无添加豆浆（日常主选）。</td>
+        </tr>
+        <tr>
+          <td><span class="ng-pill ng-b">B</span></td>
+          <td>&gt; 1 至 &lt;= 5 g</td>
+          <td>&gt; 0.7 至 &lt;= 1.2 g</td>
+          <td>允许使用非糖代糖；免强制贴标</td>
+          <td>脱脂/低脂纯牛奶、无糖零度代糖汽水、微糖茶饮（次选，留意代糖与乳糖反应）。</td>
+        </tr>
+        <tr>
+          <td><span class="ng-pill ng-c">C</span></td>
+          <td>&gt; 5 至 &lt;= 10 g</td>
+          <td>&gt; 1.2 至 &lt;= 2.8 g</td>
+          <td>强制包装正面印制 Nutri-Grade 标</td>
+          <td>全脂鲜奶（因饱和脂肪触发 C 级，按蛋白/钙密度另评）、半糖手摇饮、部分乳酸菌饮料。</td>
+        </tr>
+        <tr>
+          <td><span class="ng-pill ng-d">D</span></td>
+          <td>&gt; 10 g</td>
+          <td>&gt; 2.8 g</td>
+          <td>强制正面贴标 + 全媒体广告禁令</td>
+          <td>常规含糖汽水、100% 包装果汁、全糖奶茶、三合一速溶咖啡（久坐减脂场景规避）。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="baseline-strip">
+    <p>1. 2028 监管扩展（SSSIO）：新加坡 MOH / HPB 已公布 Nutri-Grade 将于 2028 年扩展覆盖预包装食盐、酱料、调味品、方便面与食用油（纳入钠与饱和脂肪维度）。</p>
+    <p>2. 原型食材交叉校验：全脂纯牛奶、特级初榨橄榄油、原味坚果等单轴营养素会触发红灯或 C 级，但本身属于低加工原型食材 → 读标时先区分「原型食材」与「超加工预包装食品」，再用实际单份克重与当日总预算（如 &lt;= 2,000 mg 钠、饱和脂肪供能比与游离糖归零）做最终取舍。</p>
+  </div>
+
   <section class="falsify-box">
     <h3>边界与可反驳条件</h3>
     <ul>
@@ -990,6 +1121,7 @@
       <li><a class="inline-ref" href="../../index.html#blog=%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md">@qzhxjhj (Bruce Qin) 运动碳水与钠电解质条件边界导读</a> · <a class="inline-ref" href="https://pubmed.ncbi.nlm.nih.gov/28919842/" target="_blank" rel="noopener">ISSN 2017 营养时机声明 (PMID 28919842)</a></li>
       <li><a class="inline-ref" href="../../index.html#blog=Mushrooms%20for%20the%20Mind%20%26%20Immune%20System%20_%20Paul%20Stamets.md">Paul Stamets 真菌多糖与菌丝体免疫证据边界导读</a></li>
       <li><a class="inline-ref" href="../../index.html#blog=%E4%B8%B4%E5%BA%8A%E7%A0%94%E7%A9%B6_%E6%AF%8F%E6%97%A51000mg%E7%BB%B4%E7%94%9F%E7%B4%A0C%EF%BC%8C%E8%BF%9E%E7%BB%AD4%E6%9C%88%EF%BC%8C%E7%B3%96%E5%B0%BF%E7%97%85%E6%82%A3%E8%80%85%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%95%8F%E6%84%9F%E6%80%A7%E6%8F%90%E5%8D%8720%25%EF%BC%8C%E8%AE%A9%E8%91%A1%E8%90%84%E7%B3%96%E6%B6%88%E8%80%97%E8%83%BD%E5%8A%9B%E6%8F%90%E5%8D%8756%25%EF%BC%81%E5%B9%B6%E6%94%B9%E5%96%84%E8%82%8C%E8%82%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97.md">维生素 C 与肌肉胰岛素抵抗（Deakin University 2014–2026）导读</a></li>
+      <li>食品营养标签法定与分级来源：<a class="inline-ref" href="https://www.sfa.gov.sg/" target="_blank" rel="noopener">新加坡食品局 SFA（Food Regulations, Fourteenth Schedule）</a> · <a class="inline-ref" href="https://www.hpb.gov.sg/healthy-living/food-beverage/measures-for-nutri-grade" target="_blank" rel="noopener">新加坡 HPB Nutri-Grade（A–D 与 2028 SSSIO 扩展）</a> · <a class="inline-ref" href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/" target="_blank" rel="noopener">英国 NHS 食品标签红绿灯阈值</a></li>
     </ul>
   </details>
 </main>
