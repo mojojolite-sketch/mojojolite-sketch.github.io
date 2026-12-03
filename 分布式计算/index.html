@@ -3454,11 +3454,23 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
     const sec2Re = /(?:^|\n)(###\s+二、[^\n]*\n[\s\S]*?)(?=\n###\s+(?:三|四|横向对比|核心观点)|(?:\n---\s*\n+###\s+(?:三|四|横向对比|核心观点))|$)/;
     const mSec2 = mainMd.match(sec2Re);
     if (mSec2) {
-      sec2Md = mSec2[1].trim();
+      sec2Md = mSec2[1].trim().replace(/^(###\s+)二、\s*/, '$1');
       mainMd = (mainMd.slice(0, mSec2.index) + '\n' + mainMd.slice(mSec2.index + mSec2[0].length))
         .replace(/\n-{3,}\s*\n+-{3,}/g, '\n---')
         .replace(/\n{3,}/g, '\n\n');
     }
+  }
+  const cnOrdinals = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+  const numberedH3Matches = [...mainMd.matchAll(/(^|\n)(###\s+)([一二三四五六七八九十])、\s*/g)];
+  if (numberedH3Matches.length === 1) {
+    mainMd = mainMd.replace(/(^|\n)(###\s+)[一二三四五六七八九十]、\s*/, '$1$2');
+  } else if (numberedH3Matches.length >= 2) {
+    let seqIdx = 0;
+    mainMd = mainMd.replace(/(^|\n)(###\s+)[一二三四五六七八九十]、(\s*)/g, (_, nl, hashes, sp) => {
+      const label = cnOrdinals[seqIdx] || String(seqIdx + 1);
+      seqIdx += 1;
+      return nl + hashes + label + '、' + sp;
+    });
   }
 
   let navFooterMd = '';
