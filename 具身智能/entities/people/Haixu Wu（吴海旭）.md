@@ -48,7 +48,7 @@
 
 关联文章：[《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》](../../blogs/%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%9A%847%E4%BA%BF%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E8%9A%82%E8%9A%81%E3%80%81%E7%BE%8E%E5%9B%A2%E3%80%81%E7%BA%A2%E6%9D%89%E3%80%81%E8%94%9A%E6%9D%A5%EF%BC%8C%E4%B8%80%E8%B5%B7%E8%B5%8C%E4%B8%80%E4%B8%AA%E2%80%9C%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E2%80%9D.md)
 
-> 追查结论摘要：TensorWorld（北京物原科技）是什么（核心定义）：TensorWorld（北京物原科技有限公司）是一家定位为「神经物理世界模型（Physics-Native World-Action Foundation Model）」的初创公司，面向具身智能、工程仿真与物理交互决策。其技术路线试图将神经网络 PDE 代理求解器（Transolver / GeoPT）、3D/4D 观测表征（Uni3D / 4C4D）与低样本内部世界模型规划（EfficientZero / Drift…
+> 追查结论摘要：TensorWorld（北京物原科技）是什么（核心定义）：定位为面向物理现实（Physical AI）的基础模型公司，主张将物理规律内化为模型本身的固有属性，其公开学术底座以神经偏微分方程求解（Transolver / Transolver-3）与动力学抬升几何预训练（GeoPT）为核心，叠加 3D 统一表征（Uni3D）与基于内部世界模型的强化学习规划（EfficientZero）；按现有公开组件判定，其路线接近「神经物理求解器 + 动力学感知几何预训练驱动的世界模型」，有…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

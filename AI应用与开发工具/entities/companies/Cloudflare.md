@@ -72,7 +72,7 @@
 
 关联文章：[《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元买走？Tigris 到底值什么？》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)
 
-> 追查结论摘要：口径与利益：触发线索为自媒体「Vibehood」（2026-11-06）编译稿；本篇在完整保留用户追问（存储基础背景、AWS/GCP/Azure/Cloudflare 对比、单位经济让利vs盈利及跨云流量账单归属）的全部技术科普与实答基础上，已穿透核对 Dropbox 下一步战略公告（2026-11-05）、Dropbox 正式完成收购 Tigris 公告（2026-11-17）、Tigris 官方并购声明、Bucket Forking 架构深拆、10M 小文件 YCSB 基…
+> 追查结论摘要：Tigris Data 与 DBX Agent Cloud 是什么（核心定义）：Tigris Data（t3.storage.dev）是面向多云 AI-native 负载的全球分布式 S3 兼容对象存储平台（S3-compatible Object Storage），通过 FoundationDB 有序键值元数据引擎、极小对象内联/键合并（key coalescing）与 LSM-backed 磁盘缓存，以及基于不可变写前日志（Write-Ahead Log）的 O(1) G…
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》
 
@@ -80,7 +80,7 @@
 
 关联文章：[《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活》](../../blogs/Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md)
 
-> 追查结论摘要：口径与利益：本拆解汇总 Conductor 官方停服与并购公告（2026-11-04）、TechCrunch/Axios 并购报道、Mercor Deeptune 公告、Together AI CodeSandbox 公告、Nutanix FY2026 10-K、Cloudflare 财报、Akamai 披露、AMD EPYC、E2B、Modal 与 Daytona 一手材料，交叉关联 Conductor 档案、Meta 档案、Cursor 档案、Nutanix 档案、Clo…
+> 追查结论摘要：Conductor (Melty Labs) 与多 Agent 沙盒基建是什么（核心定义）：Conductor 是由 Melty Labs 开发的本地 macOS 多 Agent 编排客户端，通过为并发编码实例分配独立 git worktree 与 APFS 写时复制目录来避免本地文件覆盖冲突；当多 Agent 协同从本地桌面延伸至多租户云端后台执行时，运行底座从目录级调度切换为硬件隔离 MicroVM（KVM / AWS Firecracker）或轻量化 WebAssemb…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

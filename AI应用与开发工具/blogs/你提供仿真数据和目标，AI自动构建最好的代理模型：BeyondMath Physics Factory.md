@@ -24,68 +24,64 @@ topic_confidence: 0.9331
 
 ## 深度拆解与复核
 
-- 来源：[BeyondMath 开发者博客 DrivAerML 基准实证 (2026-08-03)](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/) · [Cadgen2 平板电脑 50 变体结构研究 (2026-09-19)](https://blog.beyondmath.com/posts/20260919-cadgen2-tablet-variant-study/) · [Cadgen2 F1 气动实时形变研究 (2026-09-19)](https://blog.beyondmath.com/posts/20260919-cadgen2-f1-aero-doe/) · [BeyondMath \$18.5M 种子轮公告 (2026-02-25)](https://beyondmath.com/news/seed-round-announcement) · [Physics Factory 全面开放编目 (2026-10-21)](https://surrogatemodels.com/news/beyondmath-physics-factory) · [DrivAerML 数据集原始论文 (arXiv:2408.11969)](https://arxiv.org/abs/2408.11969)
-- 口径与利益披露：BeyondMath 作为售卖 AI CAE 平台与 Credits 算力消耗的商业初创公司，其开发者博客将 Physics Factory 定位为替代「百万美元级招聘 AI 博士」与「高价外部咨询」的工业标品，存在显著的基准测试叙事与获客导向；第三方索引站 Surrogate Models 属非商业学术/行业信息聚合站点；微信公众号《AIE风向标》系基于 BeyondMath 官网技术文章整理的中文二手编译线索，存在参数缩水与产品机理简化。
-- ==核心结论==：Physics Factory 的实质定位是==面向垂直工业工程团队的「多 Agent 物理代理模型自动化工厂（Forge）+ 仿真就绪生成式 CAD 前处理器（Cadgen2）+ 在线推理端（Studio）」一体化软件栈==。在一手 DrivAerML 基准上，其 5 组 Agent 以不足 30 分钟人工介入自动拼装出点运算网格无关模型，确实在表面压力（3.53%）、体积压力（3.83%）与阻力系数 Cd（R²=0.985）刷新公开榜单；但同表显示它在体积速度场（4.98% vs 4.14%）和升力系数 Cl（0.975 vs 0.985）仍落后于清华大学人工设计的 Transolver-3，且 Cadgen2 目前仍依赖 OpenRadioss 等传统显式求解器输出结构应力数据而非免求解器世界模型。商业成败取决于能否把「30 分钟跑出高分模型」转化为高安全门槛制造业的复购 Credits，而这正撞上工业界与通用 AI 阵营争夺私有仿真数据与 CAD 入口的正面竞争。
+### 核心定义、背景归属与实证边界
 
----
+- ==BeyondMath Physics Factory 是什么（核心定义）==：英国工业物理 AI 公司 BeyondMath 推出的多 Agent 物理代理模型（Physics AI）构建与仿真平台，整合了自动生成及参数化修改工程 CAD 的 AI-based CAD / AI-driven CAD 模块 Cadgen2、以五组自主 Agent（Organise / Analyse / Train / Optimise / Predict）从基础 Physics AI 组件库自动组合训练模型的 Forge，以及秒级交互推理界面 Generative Physics Studio，旨在降低企业从高保真 CFD/FEA 仿真数据到可部署代理模型的研发门槛与周期成本。
+- 背景与归属：BeyondMath 于 2022 年在伦敦由 Alan Patterson（co-founder & CEO）与 Darren Garvey（co-founder & CTO）创立。据 2026 年 2 月 25 日[官方融资新闻稿](https://beyondmath.com/news/seed-round-announcement)，公司完成由 Cambridge Innovation Capital（CIC）领投的 \$10M 种子轮扩展融资，既存投资方 UP.Partners、Insight Partners 与 InMotion Ventures 参投，种子轮累计融资 \$18.5M。商业与生态合作方面，公司与 Honeywell 合作推进总额 \$19M、为期 3 年的 STRATA 航空航天热流体优化项目，服务未具名 Formula 1（F1）车队进行气动与热管理探索，并与 NVIDIA、AWS 建立合作。2026 年 10 月 21 日，[Surrogate Models 编目摘要（BeyondMath opens Physics Factory to everyone）](https://surrogatemodels.com/news/beyondmath-physics-factory)确认 BeyondMath 面向公众开放 Physics Factory（含 Cadgen2、Forge、Studio 三模块，采用注册购买 Credits 模式）。
+- 核心实证与边界：
+  - DrivAerML 汽车外气动基准（[Built Autonomously, Achieves 1st Place on DrivAerML](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/)）：在 [DrivAerML: High-Fidelity Computational Fluid Dynamics Dataset for Road-Car External Aerodynamics（arXiv:2408.11969）](https://arxiv.org/abs/2408.11969)（500 个 DrivAer notchback 参数化变体、约 1.6 亿网格单元混合 RANS-LES 仿真）数据集上，工程师人工介入低于 30 分钟、零外聘 AI 研究员或顾问（0 AI PhDs or consultants），Forge 五组 Agent 自动搜索构建的组合模型在 5 次随机划分（400 训练 / 50 测试）中位数上取得表面压力相对 L2 误差 3.53%、体积压力相对 L2 误差 3.83%（较次优公开模型 Transolver-3 的 5.72% 低约三分之一）以及阻力系数 Cd R² 0.985（50 个未见几何上 MAE 为 0.0032，约 3 个 drag counts）。边界在于：该模型在速度场相对 L2 误差（4.98% vs Transolver-3 的 4.14%）与升力系数 Cl R²（0.975 vs Transolver-3 的 0.985）上仍落后于 Transolver-3；表内基线直接引用原论文各自数据划分的公开数值（未在相同划分下重跑），且 5 次划分标准差、训练 GPU 耗时与 Forge 基础组件库具体网络结构未披露。
+  - Cadgen2 消费电子跌落与 F1 气动实证（[Cadgen2: Generating and Solving a 50-Variant Tablet Study](https://blog.beyondmath.com/posts/20260919-cadgen2-tablet-variant-study/)、[Cadgen2: Real-Time Modification of F1 Aerodynamic Surfaces](https://blog.beyondmath.com/posts/20260919-cadgen2-f1-aero-doe/)）：在 1 小时内从纯文本生成 20 实体平板基线装配体（124.6 × 174.2 × 8.10 mm，257.0 g）并派生 50 个变体（含每件规范、GD&T 记录、BOM 与 STEP 文件），在 OpenRadioss 中完成 1.0 m 角跌落求解（4.9 万节点粗网格、三路并发总计 11 小时 07 分钟，显示模组峰值 von Mises 应力跨越 130 至 1,781 MPa）；在无特征树 Formula 1（F1）赛车表面提取 28 个 DOE 手柄，90,497 三角面片单手柄形变耗时 465–547 ms。边界在于：平板跌落仅采用线性弹性材料本构（不含屈服与载荷重分布），峰值受角部网格应力集中影响，适用于一致网格下的相对排序（不适用于绝对失效强度判定）；F1 形变不增减原始拓扑（B-rep 输入通过拟合 NURBS 极点近似实现）。
+  - 商业化与资料缺口：公司未披露商业付费客户数、ARR 收入、Credits 单价表及自助平台独立第三方工程验收 ROI 数据；此外，CEO Alan Patterson 个人 Substack 长文与 2026-10-21 LinkedIn 原贴因访问拦截未能取回全文，开放模式经 Surrogate Models 编目交叉核实。
 
-### 一、 业务切口、公司底座与核心机制
+> 口径与利益披露：核心架构、基准成绩与工程案例均源自 BeyondMath 官方开发者博客及融资新闻稿（存在厂商商业推广与聚焦优势指标的激励）；DrivAerML 数据集由 Neil Ashton 等人以 CC-BY-SA 协议开源发布于 arXiv，Physics Factory 全面开放与三模块机制经独立索引站 Surrogate Models 编目核实。
 
-![原论文 p.4 · Figure 1: Ford OCDA DrivAer model with closed cooling inserts \[33\].](assets/auto_pdf_acdbc955_fig1.png)
+<!-- primary-visual-gallery:begin -->
+![原论文 p.4 · Figure 1: Ford OCDA DrivAer model with closed cooling inserts \[33\].](assets/auto_pdf_acdbc955_fig1.webp)
+![原论文 p.5 · Figure 2: Generation of geometry variants based on the baseline DrivAer model. Visual…](assets/auto_pdf_acdbc955_fig2.webp)
+![原论文 p.6 · Figure 3: Mesh visualisations for the DrivAer baseline geometry.](assets/auto_pdf_acdbc955_fig3.webp)
+![原论文 p.7 · Figure 4: Overview of automated simulation workflow.](assets/auto_pdf_acdbc955_fig4.webp)
+![原论文 p.8 · Figure 5: Comparison of local flow quantities for cases 2a and 2b with Ford experimen…](assets/auto_pdf_acdbc955_fig5.webp)
+![原论文 p.9 · Figure 6: Variation of total pressure coefficient and force coefficients across the d…](assets/auto_pdf_acdbc955_fig6.webp)
+<!-- primary-visual-gallery:end -->
 
-#### 1. 公司主体穿透：4 年技术积累切入「算力与算法人才双缺」的中腰部工程团队
-- 创始团队与资本底座：BeyondMath 于 2022 年在英国伦敦与剑桥创立，创始人 Alan Patterson（CEO，30 年 ML 与软件工程履历，曾参与被 Amazon 收购的 Evi Technologies 与被 Google 收购的 Spider.io）与 Darren Garvey（CTO，前 Evi Technologies、HomeX、eBay 工程高管），商业化团队吸收了 Palantir 前商业拓展负责人 Wasil Rezk（CCO）及 Google Ads SRE 负责人 David Sharp。截至 2026-02-25，公司累计完成 \$18.5M 种子轮融资（\$10M 追加轮由 Cambridge Innovation Capital 领投，UP.Partners、Insight Partners 与车企 JLR 旗下 InMotion Ventures 跟投）。
-- 商业定位切换：传统车企与航空巨头拥有自研或高价咨询定制代理模型的预算，而中腰部制造业工程团队缺乏能调参的物理 AI 博士，又难以承受外部咨询按项目计费的长期驻场服务。BeyondMath 在 2026-10-21 将 Physics Factory 全面开放，采用「注册购买 Credits + 企业私有云/本地隔离部署」双轨制，试图用标准化 Agent 工程平台下沉承接这批算力与算法人才双缺的客户。
+### 一、核心机制与关键数据
 
-#### 2. Physics Factory 三段式产品结构与 5 个 Agent 协作链
-- Forge（多 Agent 代理模型工厂）：用户输入原始仿真数据集、自然语言目标与预算上限，平台内 5 组自主 Agent 团队按流水线接力——Organise（数据盘点与版本化）→ Analyse（尺度诊断，例如自动识别压力场与速度场量级差异并配置分场归一化）→ Train（从基础物理 AI 组件库抽取专用编码器、注意力机制、解码器及空气动力学/热力学/结构/电磁学物理约束条件组装网络）→ Optimise（执行可控对照实验，如自动尝试 lower-lr-nodropout-deeper-decoder 等变体，在验证集平台期追加解码块，基于测试损失下降约三分之二的实证证据保留胜出分支并舍弃红叉失败分支，全程以平实英文记录决策日志）→ Predict（封装模型并交付推理）。
-- Cadgen2（2026-09 推出的生成式 CAD 与 DOE 前处理模块）：解决工程仿真耗时的几何清理与参数化瓶颈，分两条路径打通仿真输入——其一从文本规格或草图直接生成带物料清单 BOM、几何公差 GD&T 与 STEP/BREP 文件的装配体，并在生成瞬间完成「仿真消特征（defeaturing）」（保留承力筋板、凸台与密封边，剔除增加单元数却不影响结构响应的螺纹、Logo、焊脚与 BGA 焊球）；其二针对无特征树的外部导入几何（如 F1 气动曲面），自动逆向提取 DOE 参数手柄与空间位移场，让无历史树模型也能直接批量扫描变形。
-- Studio（Generative Physics Studio 推理终端）：承载已发布的定制代理模型或 BeyondMath 预置基础物理模型（如 2026-10-21 披露的发动机进气道内流模型，免网格在笔记本 CPU 上约 15 秒完成单工况速度场预测），供工程师在数秒内对照基线检索新变体的阻力变化与尾流结构。
+#### 1. 平台三模块与 Forge 五组 Agent 自动化构建
 
----
+- 模块分工：据 [Surrogate Models 编目摘要](https://surrogatemodels.com/news/beyondmath-physics-factory)与 [BeyondMath 博客](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/)，Physics Factory 由 Cadgen2（按需求生成并校验工程 CAD，输出 STEP 与 BREP）、Forge（多 Agent 团队在用户仿真数据上训练、测试并交付物理代理模型）与 Generative Physics Studio（对未见几何在数秒内返回流场与力系数预测）三部分构成。
+- 五组 Agent 协同流水线：领域工程师用纯英文（plain English）定义工程目标（如优先保证表面压力与阻力预测精度）并设置预算上限后，五组 Agent 按序推进：Organise 团队盘点并版本化仿真算例；Analyse 团队分析数据分布并识别压力场与速度场量级差异，在训练前实施逐场归一化；Train 与 Optimise 团队依托 BeyondMath 基础 Physics AI 组件库（涵盖专用编码器、注意力机制、解码器及气动、热、结构、电磁物理约束），连续执行 Architecture Composition 与 Automated Experimentation。
+- 透明日志与胜出架构（Complete Transparency）：每次实验以参数调整内容命名（如「lower-lr-nodropout-deeper-decoder」、「more-latents-deeper-decoder」、「higher-lr-2e4-longer-warmup」），所有决策以英文日志记录（例如 Optimise Agent 在 04:19 自动判定冠军模型收敛停滞后增加一层解码器块以锐化表面场重构）。整个实验周期内测试损失较起点下降三分之二，最终胜出方案采用「逐点无网格编码器-解码器（直接读取原始 STL 几何、任意点查询并流式推理超过 1.5 亿节点网格）」与「独立轻量化标量模型（直接预测力系数，避免从预测场积分引入累积误差）」的双模型组合。
 
-### 二、 一手数据核查与工程边界（DrivAerML 与 Cadgen2 实证）
+#### 2. DrivAerML 汽车外气动基准实测
 
-![你提供仿真数据和目标，AI自动构建最好的代理模型：Beyond…：表面压力 L2 误差 (%) ↓对比](assets/auto_acdbc955_bar.svg)
+- 基准背景：据 [DrivAerML 原始论文（arXiv:2408.11969，2025 年 4 月修订版 v2）](https://arxiv.org/abs/2408.11969)，该数据集基于 DrivAer notchback 通用汽车几何生成 500 个参数化变形样本，通过 OpenFOAM 工业级尺度解析混合 RANS-LES 工作流生成高精度气动数据；BeyondMath 指出单个算例约 1.6 亿网格单元，全套数据累计耗费约 100 万美元 CFD 算力。
+- 实测与可视化探索：在 5 组 400 训练 / 50 测试随机划分的中位数评估中，Physics Factory 模型表面压力相对 L2 误差 3.53%、体积压力 3.83%、速度场 4.98%，阻力系数 Cd R² 达 0.985、升力系数 Cl R² 达 0.975。在 50 个未见测试几何上阻力预测 MAE 为 0.0032（约 3 个 drag counts），排序与改型方向与真值高度一致；导入 Generative Physics Studio 后可在数秒内重建总压（CpT）尾流场，并直观定位某变体预测阻力较基线降低 11.6 % 的气动成因。
 
-对照 BeyondMath 官方技术博客、Surrogate Models 编目与 DrivAerML 原始论文（arXiv:2408.11969），触发线索《AIE风向标》在基本框架之外存在 4 处关键工程口径遗漏与误读：
+#### 3. Cadgen2 消费电子跌落 50 变体研究
 
-| 核查维度 | 触发线索（AIE风向标）表述 | 一手信源核验实情 | 核查结论与工程边界 |
-| :--- | :--- | :--- | :--- |
-| DrivAerML 榜单排名与精度表现 | 仅笼统称表面压力、体积压力与阻力显著提升，力系数优于现有其他模型，推理超 1 亿点 | 一手博文公开全指标表：DrivAerML（500 车型 / 16 个形状参数 / OpenFOAM v2212 混合 RANS-LES ~1.6 亿单元 / 400 训练 50 测试 5 折中位数）上，Physics Factory 在表面压力 L2 误差 3.53%、体积压力 3.83%、阻力 Cd R² 0.985（MAE 0.0032 约 3 drag counts）排第一，支持 1.5 亿+ 点（150M+）流式推理；但体积速度场 L2 误差 4.98% 劣于清华 Transolver-3 的 4.14%，升力 Cl R² 0.975 亦劣于 Transolver-3 的 0.985 | ⚠️ 胜负分项披露与口径校准（本工作台核查）：公号遗漏 1.5 亿+ 点推理量级且隐去了速度场与升力落后项；此外 BeyondMath 承认基线分数直接引自各论文自身数据划分，尚未在统一测试划分下同台重跑 |
-| Cadgen2 仿真机制与「世界模型」作用 | 称对 Cadgen2 生成变体快速仿真似乎无需自建代理模型，靠预置世界物理模型即可快速出结果 | 2026-09-19 平板 50 变体研究原文披露：基线 124.6×174.2×8.10 mm（257.0 g、20 实体）扩展为 50 装配体（1,000 实体、1,050 份 STEP、950 处 0.050 mm 绑定间隙），全部使用四面体网格（参考模型 136,905 节点 / 407,692 单元，筛选网格约 49,000 节点）送入开源显式求解器 OpenRadioss 执行 1.0 m 跌落仿真，单工作站 3 并发共耗时 11 h 07 min 才跑完 50 组；峰值得出显示模组应力 130–1,781 MPa，且作者明示采用线性弹性材料假设、不可作绝对破坏预测 | ❌ 机制误读纠正（本工作台核查）：Cadgen2 在结构强度寻优中依赖 OpenRadioss 显式数值求解出数，充当「合规 CAD 生成 + 网格消特征 + 导出求解器卡片」的数据生成管道；其生成的高成本仿真张量（单次 1.5 ms 碰撞达 3.8 GB）反过来才是喂给 Physics Factory 训练代理模型的燃料 |
-| F1 气动变形能力与几何拓扑边界 | 称 Cadgen2 可从导入 CAD 提取参数化数据并生成特定几何 | 2026-09-19 F1 案例实测：无特征树 46 零件模型自动提取 28 个 DOE 手柄（前翼 8、轮拱 8、后扩散器 7、导流片 5），90,497 三角面片单手柄形变耗时 465–547 ms，零自交折叠且翻转面积 <=0.0009%、顶点序保真 <=0.009 mm；但局限性章明确写明「位移场不能增减拓扑，B-rep 需拟合 NURBS 控制点，超容差则拒收」 | ✅ 量纲实证与 ⚠️ 拓扑边界（本工作台核查）：F1 实时变形速度已进入交互级（<1 秒），但无法在既有装配体上凭空增加新翼片或开孔，仍受拓扑冻结约束 |
-| 商业化进度与客户验证状态 | 称公司成立不久、工具刚推出，尚未看到公开客户侧实际验证 | BeyondMath 创立于 2022 年（已运行 4 年），2026-08-03 发 DrivAerML、2026-09-19 发 Cadgen2、2026-10-21 全面开放注册买 Credits；且 2026 年初已公布 Honeywell 主导的三年期 STRATA 航空增材制造项目（英国 ATI 联合项目 £14.1M / 官方稿称 \$19M）及 F1 车队使用记录 | ⚠️ 时间线校准（本工作台核查）：企业级物理模型早期商业验证已存在，但 2026-10-21 开放的 Physics Factory 自助多 Agent 平台本身确仍缺乏公开第三方客户量化验收案例 |
+- 自然语言装配生成与硬约束校验（[平板 50 变体博客](https://blog.beyondmath.com/posts/20260919-cadgen2-tablet-variant-study/)）：从单段文本提示在 1 小时内建成包含 20 个实体（各自绑定材料卡）、BOM、零件规范及 STEP 文件的平板基线装配体（124.6 × 174.2 × 8.10 mm，257.0 g）。单一布局模型自动维持装配耦合：整机总厚缩减 1 mm 时自动从内部叠层扣除；电芯容量按 550 Wh/L 体积能量密度与 3.7 V 标称电压计算；盖板玻璃嵌入带 0.15 mm 侧隙、1.20 mm 台阶与 0.60 mm 外框的凹槽；USB-C 接口包络锁定为 8.94 × 7.25 × 3.16 mm（内部净高不足即触发干涉报错）；PCB 板载 7 颗封装器件满足最小 1.0 mm 两两间距。
+- 50 变体参数矩阵与去共线采样：按 5 种机身尺寸（108.6 × 157.8 至 196 × 230 mm）× 5 档厚度（6.40 至 9.20 mm）× 2 种外壳材料生成 50 套装配体（1,000 个实体、1,050 个 STEP 文件），参数覆盖外壳壁厚 0.70–1.50 mm、底板厚 0.72–1.15 mm、中框板厚 0.35–1.20 mm、盖板玻璃厚 0.50–0.70 mm、电池容量 749–4,736 mAh、整机质量 96–540 g。次级参数通过独立 Latin-square 偏移分布，使非物理绑定特征间最大绝对相关系数不超过 0.46，全部 50 个变体通过实体有效性、无干涉与接口间隙校验。
+- 去特征化、接触设置与 OpenRadioss 求解：自动剔除螺纹、纹理、焊盘圆角、BGA 焊球与连接器内部等非承载特征，保留 6 处螺柱、加强筋与防跌落结构。为避免共面接触歧义，每套变体设置 19 处 0.05 mm 绑定间隙（950 处导出 STEP 间隙均精确至 0.050 mm），并以 0.02 mm 最小自接触间隙覆盖电芯与中框 0.25 mm 及盖板凹槽 0.15 mm 自由间隙。四面体网格尺寸 0.80 mm（屏蔽罩）至 3.00 mm（电芯）。基线精密网格（136,905 节点 / 407,692 单元）1.0 m 角跌落求解 80,000 步至 1.491 ms 正常终止，能量平衡误差 0.1 %（零质量缩放），0.806 ms 时峰值应变能达 1.45 J（总跌落能量 2.52 J），单次 1.5 ms 事件张量输出 3.8 GB。50 变体采用约 4.9 万节点粗网格三路并发求解耗时 11 小时 07 分钟（能量误差中位数 0.3 %、最大值 1.9 %），显示模组峰值 von Mises 应力分布 130 至 1,781 MPa（相差 13.7 倍）；最优四分位内仅整机厚度区间收敛至采样范围的 57 %，电芯容量跨度 79 %、中框板厚 82 %、其余参数均跨全区间，说明显示模组应力由多参数交互决定。
 
-- 原位架构核查（误差积累拆分发现的真实工程意义）：在 DrivAerML 实验中，Agent 发现直接对预测压力/速度场做面积分求取整车阻力系数（Cd）与升力系数（Cl）会放大局部离散误差，因此自主拆分出「点运算编码器-解码器预测场量 + 轻量专用标量网络直接预测力系数」双头架构。✅ 这一工程拆解（本工作台核查）与工业 CFD 代理模型实践中「场重建误差不等于积分气动力保真」的核心痛点一致：针对整车 50 个未见测试几何，Physics Factory 将阻力 MAE 压至 0.0032（约 3 个阻力计数），使设计变更排序方向保持可用。
+#### 4. Cadgen2 无特征树 F1 气动曲面实时 DOE 形变
 
-#### DrivAerML 同台精度明细（2026-08-03 官方披露，5 次随机 400/50 划分中位数）
+- 无参曲面自动提取 DOE 手柄（[F1 气动博客](https://blog.beyondmath.com/posts/20260919-cadgen2-f1-aero-doe/)）：针对不含构建历史与特征树的 2022 世代 F1 赛车导入模型（46 个零件），Cadgen2 自动提取 28 个控制手柄：前翼 8 个、轮拱 8 个、后扩散器 7 个、扩散器导流片 5 个。位移场定义在三维空间坐标上（抬升扩散器顶壁时同步带动导流片），前翼安装带（|y| ≤ 170 mm）权重归零以锁定安装界面，右半车身自动镜像左半车身。
+- 网格有效性实测与交互延迟：极限 DOE 扫描实测表明，E3+E4 襟翼角（-4° 至 4°）位移 20.45 mm 时第 99 百分位折痕角为 2.6°、折叠 0 处、法向翻转 0 %；轮拱上缝隙（-4 至 8 mm）位移 8 mm 时折痕角 15.2°、折痕面积 4.02 %、折叠 0 处、翻转面积 0.0009 %；扩散器喉部顶高（-15 至 15 mm）位移 15 mm 时折痕角 6.2°、折痕面积 0.62 %、折叠 0 处、翻转 0 %，顶点顺序保留在 0.009 mm 以内，无需修面即可直接划分网格。在 90,497 三角面片表面上，单手柄形变耗时 465–547 ms，且每个 DOE 变体仅以数百字节参数状态存储即可精确复现。
 
-| 模型 / 团队 | 表面压力 L2 误差 (%) ↓ | 体积压力 L2 误差 (%) ↓ | 体积速度 L2 误差 (%) ↓ | 阻力系数 Cd R² ↑ | 升力系数 Cl R² ↑ |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Physics Factory（5-Agent 自动构建） | 3.53 | 3.83 | 4.98 | 0.985 | 0.975 |
-| Transolver-3（清华大学 THUML） | 3.71 | 5.72 | 4.14 | 0.972 | 0.985 |
-| AB-UPT（Emmi AI） | 3.82 | 6.08 | 5.93 | 0.963 | 0.975 |
-| Transolver（清华大学 THUML） | 4.81 | 7.74 | 6.78 | 未在同表列示 | 未在同表列示 |
+### 横向对比
 
----
+![你提供仿真数据和目标，AI自动构建最好的代理模型：Beyond…：表面压力 Relative L2 (%) ↓对比](assets/auto_acdbc955_bar.svg)
 
-### 三、 赛道横向对比：Agent 代理建模工厂 vs 神经物理基模 vs 传统 CAD/CAE 巨头
-
-- ==本工作台推断==：当前 AI 工业仿真与设计赛道正分化为三条路线——「通用物理基础模型（如 NVIDIA PhysicsNeMo、物原科技 TensorWorld/Transolver）」、「传统 CAD/CAE 巨头平台内生智能体（如达索 SOLIDWORKS Blue Tokens、西门子 Simcenter/Designcenter）」以及 BeyondMath/Luminary Cloud 代表的「云原生多 Agent 自助建模工厂」。BeyondMath 的差异化在于用多 Agent 工程流水线把过去需要高校顶会团队手工调优数月的模型选型压进 30 分钟人工设定，再借 Cadgen2 从几何生成端解决高保真训练样本稀缺问题。然而这一模式面临双面夹击：向上，传统汽车主机厂与航空巨头手握几十年私有仿真库与 Parasolid/CATIA 原生特征树，极难把核心 STEP/B-rep 资产迁出至第三方平台；向下，NVIDIA PhysicsNeMo 2.3 已在 2026-11 免费开源打包 AB-UPT、DoMINO 与 SMART 等汽车气动配方，持续压低开源自建基线门槛。
-
-| 对标阵营与代表厂商 | 核心交付物与技术路径 | 商业变现与部署形态 | 面对 BeyondMath 的核心竞争优势与短板 |
-| :--- | :--- | :--- | :--- |
-| BeyondMath (Physics Factory) | 5-Agent 自动编排 Forge + 生成式 CAD 前处理 Cadgen2 + Studio 推理终端，直接摄取原始 STL | 注册买 Credits 按量计费 + 企业私有云/本地部署 | 优势在降低 AI 算法人才门槛与打通无特征树 DOE 前处理；短板在无自有原生主 CAD 席位生态，需说服企业外迁敏感仿真资产 |
-| 达索系统 / 西门子 (SOLIDWORKS LEO / Simcenter) | 基于 Parasolid/CATIA 存量设计底座内嵌设计智能体，西门子同步 \$50M 战略绑定 Xometry 打通制造报价 | 高粘性软件订阅席位（\$2,820–\$4,716/年）+ 3DEXPERIENCE 迁云 + Blue Tokens（\$1,250/25,000 枚/年） | 优势在控制 800 万+ 机械工程师桌面入口与完整特征树工作流；短板在传统求解器算力昂贵且旧架构迁移缓慢 |
-| 神经物理基模与开源底座 (NVIDIA PhysicsNeMo / 清华 THUML / TensorWorld) | 开源或底层预训练神经 PDE 求解器（AB-UPT、Transolver-3、GeoPT 1M+ 样本动力学抬升） | NVIDIA 靠 GPU 算力与工具链免费开源生态锁定；初创团队依赖工业定制/基模授权 | 优势在速度场（4.14%）与升力精度（0.985）及开源生态免费复制能力，直接压缩 BeyondMath 在标准 PDE 配方上的壁垒 |
-| 同级工业 AI 物理平台 (Luminary Cloud / PhysicsX) | Luminary 2026-11 新增 Agent-led engineering 与持续物理大模型；PhysicsX 依托 3.32 万次 RANS 预训练汽车气动模型 | 云端 GPU 托管仿真 + 垂直行业定制项目交付（PhysicsX 深度切入欧洲防务与 F1/汽车） | 同处无网格/代理模型赛道正面竞争，Luminary 与 PhysicsX 均在补齐 Agent 自动化能力与行业预训练权重壁垒 |
-
----
+| 模型与研发机构 | 表面压力 Relative L2 (%) ↓ | 体积压力 Relative L2 (%) ↓ | 速度场 Relative L2 (%) ↓ | 阻力 Cd R² ↑ | 升力 Cl R² ↑ | 构建方式与对比口径 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Physics Factory 模型（BeyondMath） | 3.53 | 3.83 | 4.98 | 0.985 | 0.975 | 五组 Agent 自动搜索组合；5 次 400/50 随机划分中位数 |
+| Transolver-3（清华大学 / Tsinghua University） | 3.71 | 5.72 | 4.14 | 0.972 | 0.985 | 人工设计神经算子；原论文自有划分公开数值 |
+| AB-UPT（Emmi AI） | 3.82 | 6.08 | 5.93 | 0.963 | 0.975 | 人工设计架构；原论文自有划分公开数值 |
+| Transolver（清华大学 / Tsinghua University） | 4.81 | 7.74 | 6.78 | 未披露 | 未披露 | 人工设计神经算子；原论文自有划分公开数值 |
 
 ### 核心观点
-- ==观点==：BeyondMath Physics Factory 的核心价值在于用多 Agent 自动化选型加 Cadgen2 自动消特征数据工厂，把 AI 代理建模从高薪 AI 博士手工定制转化为领域工程师 30 分钟发起、按 Credits 结算的可复制软件流，其意义主要体现于降低建模门槛而非单靠某一项公开榜单宣称第一；但在汽车与航空高安全制造现场，主机厂严守三维几何与风洞实验产权、且开源配方（NVIDIA PhysicsNeMo 2.3 与 Transolver-3）已能逼近或局部反超其公开精度，Physics Factory 短期内很难靠公有云自助 Credits 撬动大型 OEM 替换 Ansys/Star-CCM+/CATIA 核心工作流，更现实的增量来自联合体工程交付（如 Honeywell STRATA 式共研）与中小非标研发团队的私有云加速套件。
+
+- ==观点==：本工作台推断，BeyondMath Physics Factory 的差异化价值在于把工程物理代理模型的瓶颈从单纯拟合求解器结果前移到「约束驱动的参数化/无特征树几何批量生成（Cadgen2）+ 自动化架构搜索与超参调优（Forge）+ 秒级流场推理（Studio）」整条管线，并在 DrivAerML 基准上将精度预算优先分配给直接决定整车气动排序的表面压力与阻力系数（MAE 达 3 个 drag counts）；但鉴于基准对比沿用基线各自划分且商业付费客户数、Credits 定价标准与非线性多物理场真机验证尚属空白，该平台在实际工程研发流程中对传统 CAE 专家审核的替代深度仍有待后续独立第三方验收。
 
 ---
 

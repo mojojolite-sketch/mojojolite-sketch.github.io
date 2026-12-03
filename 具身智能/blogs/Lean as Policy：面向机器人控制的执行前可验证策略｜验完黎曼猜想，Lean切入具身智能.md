@@ -25,44 +25,84 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 深度拆解与复核
 
-- ==LEAP（Lean-as-Policy）是什么（核心定义）==：LEAP 是一种在机械臂运动前先做形式化验证的控制范式，语言模型仅基于共享物理定律库（LeapLib，Lean 4）编写包含允许动作族的形式化约束程序，经编译器类型检查、区间可行性认证与目标函数择优后再下发指令，从而替代「先预测单条轨迹再执行试错」带来的分布外失控隐患。
-- 背景与归属：口径与利益披露：本导读由触发线索 [SourceMind 微信公众号编译稿](https://mp.weixin.qq.com/s/5MNBdycw_d3VkBheGfKmPw) 穿透至上游一手信源完成核查——南洋理工大学 MMLab@NTU（S-Lab）于 2026-11-26 提交的 [arXiv:2611.36564v1 论文](https://arxiv.org/abs/2611.36564)、[LEAP 官方项目主页](https://lean-as-policy.github.io/) 与 [GitHub 仓库 WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)。论文通信作者为刘子纬（Ziwei Liu），第一作者为在读博士生 Weichen Fan，全部 7 位作者（Weichen Fan、Kairui Hu、Haiwen Diao、Siyuan Hu、Ziyi Wang、Ziqi Huang、Ziwei Liu）均署名同一实验室；需注意公号原稿撰写时标注论文“即将上线”，而当前 arXiv 与 Hugging Face 已正式发布。
-- Empirical 核心结果与实证边界：PiPER 机械臂三类多步容器转移真机测试合计成功 13/15 次（直接输出末端目标的 GPT-6 Astra 为 5/15），30 条已录制人类遥操作轨迹的执行前成败判别准确率为 30/30（GPT-6 Astra 仅 2/30）；基于 Claude Opus 5.5 的 200 例 LIBERO-PRO 扰动评测集上，单次开环成功率为 61.5%，加入一轮冲突归因重规划后达 95.0%（直出末端目标为 48.0%）。实证边界包括公开仓库源码尚未放出（Code coming soon）、仿真基线直接引用榜单历史成绩未同机重跑，以及当感知信念区间过宽无法完成全称鲁棒验证时需降级为 256 次抽样概率准入。
+### 核心定义、背景归属与实证边界
 
-### 一、业务切口与核心机制
+- ==LEAP（Lean-as-Policy）是什么（核心定义）==：面向机器人操作任务的执行前可验证控制策略框架（[arXiv:2611.36564v1](https://arxiv.org/abs/2611.36564)），其核心机制是将语言模型从直接生成单一轨迹切换为用 Lean 4 编写受物理定律、任务目标与本体限制约束的可行动作集（action family），再由无模型求解器与精确区间算术验证器在机器人运动前对候选动作执行统一校验，借此填补 VLA、Agent 与 Code-as-Policies（CaP）只能通过实机试错验证动作有效性的缺口。
+- 背景与归属：论文《LEAP: Lean as Policy for Verifiable Robot Control》于 2026-11-26 提交至 arXiv（CC BY 4.0），由新加坡南洋理工大学 S-Lab（MMLab@NTU）团队发布，作者包括 Weichen Fan、Kairui Hu、Haiwen Diao、Siyuan Hu、Ziyi Wang、Ziqi Huang 与通讯作者 Ziwei Liu，配套站点为 [LEAP Project Page](https://lean-as-policy.github.io/) 与 [WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)。论文与仓库署名仅列 S-Lab, Nanyang Technological University，未披露外部商业资助或合作机构署名。
+- 核心实证与边界：在不依赖任何学习策略（zero learned policy）的条件下，LEAP-Harness 在 LIBERO-PRO 四个置换子集（共 200 个实例）上将同一底层模型 Claude Opus 5.5 的成功率从直接输出末端位姿的 48.0% 提升至单次重规划后的 95.0%（开环 61.5%，高于结合微调 π0.5 的 PyRUA-Lean 87.0%）；在 RoboDojo-Sim（42 项双臂任务）零样本评测中取得 73.8% 成功率，高于最佳零样本基线 Q0-Preview（68.87%）与非零样本基线 COAP（70.24%）；在 RoboCasa365（50 项任务）取得 90.1% 总体成功率；在 AgileX PiPER 真机三项桌面任务上完成 13/15 次执行（直出目标的 GPT-6 Astra 为 5/15），并在 30 条遥操作录屏轨迹的执行前判别任务中达到 30/30 准确率（GPT-6 Astra 为 2/30）。实验边界与信息缺口集中在三方面：其一，[WeichenFan/LEAP](https://github.com/WeichenFan/LEAP) 仓库截至 2026-11-30 仅含 README 与示意素材，LeapLib、LeapRuntime、区间求解器与 LEAP-Harness 源码均标注 Code coming soon，暂无法离线审计全部 26 条定律与 112 条定理；其二，RoboDojo-Sim 73.8% 为单随机种子每任务 10 回合（共 420 回合，弃权计为失败）结果，而基线 COAP 为三随机种子均值，且各排行榜基线均引用公开榜单历史数据未在同一环境重跑，论文亦未系统汇总三套基准上的单回合平均求解耗时、Formalizer Token 消耗与重规划次数分布；其三，第 5.1 节空杯与装水玻璃杯对比（部分抓法与检查后阶段未经端到端认证）及第 5.2 节 TianJi Marvin 双臂人形演示均标注为定性展示，未提供成功率统计，且 Lean 证书仅覆盖已声明定律与已检查离散点，不担保感知信念必然包含真实场景或检查点之间的连续物理接触。
 
-![原论文 p.1 · Figure 1. LEAP defines all valid actions, picks one, and verifies it before execution…](assets/auto_pdf_6a9f0c98_fig1.png)
+> 口径与利益披露：本导读完全依据论文原文（[arXiv:2611.36564v1](https://arxiv.org/abs/2611.36564)）、官方项目主页（[lean-as-policy.github.io](https://lean-as-policy.github.io/)）及官方代码仓库说明（[WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)）整理；成果归属高校研究实验室 S-Lab（MMLab@NTU），相关基准基线分数取自 2026 年 11 月公开榜单记录且核心源码尚未开源。
 
-传统视觉—语言—动作模型（VLA，如 π0.5）、Code-as-Policies（CaP）及遥操作均遵循“先生成一条具体轨迹，再在真机或仿真器里试错”的范式，导致策略只在训练分布内流畅，一旦场景、物体或机器人本体发生变化，就只能在执行失败后暴露问题。==LEAP（Lean-as-Policy）将控制顺序反转：语言模型不输出任何关节目标或单条路径，而是基于共享物理定律库写出任务允许的全部有效动作集合（Lean 4 动作族），再由独立目标函数 J 选出最优候选，并在机械臂运动前完成精确区间与内核检查==。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1. LEAP defines all valid actions, picks one, and verifies it before execution…](assets/auto_pdf_6a9f0c98_fig1.webp)
+![原论文 p.4 · Figure 2. LEAP-Harness. Five modules carry out the steps of Sec. 3; tabs name the age…](assets/auto_pdf_6a9f0c98_fig2.webp)
+![原论文 p.4 · Figure 3. The robust feasible set. (a) Perception leaves a set Θ of scenes consistent…](assets/auto_pdf_6a9f0c98_fig3.webp)
+![原论文 p.5 · Figure 4. Picking up a glass cup, empty and with water. (a) On the robot: three opera…](assets/auto_pdf_6a9f0c98_fig4.webp)
+![原论文 p.6 · Figure 5. Trajectories to judge before execution. Columns show the end of each step.…](assets/auto_pdf_6a9f0c98_fig5.webp)
+![原论文 p.7 · Figure 6. From recorded episodes to Lean targets. (a) An AgiBot episode of task 709…](assets/auto_pdf_6a9f0c98_fig6.webp)
+![原论文 p.8 · Figure 7. TianJi Marvin humanoid arms. (a) One hand lifts the lid and holds it while…](assets/auto_pdf_6a9f0c98_fig7.webp)
+<!-- primary-visual-gallery:end -->
 
-在抽象层级上，LEAP 把可行集置于语义指令与单条轨迹之上（可行集 ⊇ 语义指令 ⊇ 轨迹），并将“哪些动作可接受（可验证约束）”与“选哪一个可接受动作（用户偏好目标函数，如最快、最短路径或最大安全裕量）”彻底分离。实际落地系统 LEAP-Harness 包含五个模块：
+### 一、核心机制与关键数据
 
-1. 感知模块（Perception）：默认结合 SAM 3 语义分割与 Depth Anything 3（或双目立体深度）恢复三维几何，将物体位姿、质量或摩擦系数等不确定量封装为显式区间信念集合 Θ，而非强行猜测单点估计；未观测到的量保留为 unknown。
-2. Lean 形式化模块（Lean Formalizer）：全系统唯一调用语言模型（仿真基准主要使用 Claude Opus 5.5，实机玻璃杯示例接入 GPT-6 Astra）的环节。智能体通过 observe、instance、compose 等工具陈述信念并编写 `Feasible.ActionRegion` 动作族，约束分为目标行 G（引用任务指令）、物理定律行 P（来自共享库）与机器人本体行 E（关节限位、运动速率、静态力矩）。
-3. 共享物理定律库与编译检查器：执行框架内含 26 条定律，底层共享 LeapLib 由 19 个 Lean 4.19.0 文件、112 条定理构成且无外部数学库依赖（0 声明公理，如 Kinematics.lean 的 `reaches` 与 Laws.lean 的 `widthFits` 及其可靠性定理 `widthFits_sound`）。Lean 类型系统在编译期即可拦截量纲混用（如用力减去质量），并将动作族编译为基于精确整数算术的同一份约束程序，使求解器、验证器与执行器严格绑定。
-4. 求解与验证（Solver & Verifier）：考虑执行器容差球 B_r(q)，只有对所有信念场景 θ ∈ Θ 与执行集合均满足约束下界 g_i >= 0 的计划才获鲁棒认证（Robust）；若信念区间过宽（如 LIBERO-PRO 诊断回合中 9 行未通过鲁棒验证），则退化为基于 256 个信念样本的概率估计并给出 Wilson 95% 置信区间（例如该回合 176/256 满足、估计值 0.69、置信区间 0.63–0.74，超过 0.50 准入下限后获准执行）。
-5. 执行与归因重规划（Executor）：无工具允许 LLM 直接下发关节目标，执行器仅单次运行已绑定编译计划的关节指令；若被拒或未达门限，验证器会精确指明冲突约束行与信念，驱动智能体重新观测或修订计划（图 2 虚线闭环）。
+#### 1. 问题重定义：可行动作集置顶与三重约束分离
 
-### 二、核心数据核查、口径纠偏与工程边界
+LEAP 将机器人控制原语层级重构为 `可行集 ℱ ⊇ 语义指令 c ⊇ 单条轨迹 q(t)`。传统 VLA（RT-1、RT-2、Octo、OpenVLA、π0、π0.5）、LM 智能体框架（SayCan、Inner Monologue、AMP1、GPT-6 Astra）及代码策略（CaP、ProgPrompt、VoxPoser、CaP-X、RHO、HarnessPAI、PyRUA-Lean、COAP）均直接输出单条轨迹或固定过程程序，导致合法性检验只能延后至真机执行阶段。
 
-![原论文 p.4 · Figure 2. LEAP-Harness. Five modules carry out the steps of Sec. 3; tabs name the age…](assets/auto_pdf_6a9f0c98_fig2.png)
+- 显式不确定性信念 Θ：感知观测不直接以原始像素进入策略规范，而是转为带证据来源的物理量区间信念（例如杯体质量先验 `[0.32, 0.40] kg`），未观测物理量保留为 unknown；任一满足所有信念区间的场景 θ ∈ Θ 构成感知允许的场景集合。
+- 鲁棒可行集 ℱ_rob：针对任务中的硬约束行 g_i(q, θ) ≥ 0（分为目标行 𝒢、物理行 𝒫、本体行 ℰ）及执行器容差球 B_r(q) ⊆ 𝒬，单场景可行集定义为 `ℱ(θ) = {q ∈ 𝒬 : g_i(q', θ) ≥ 0, ∀i ∈ 𝒢∪𝒫∪ℰ, ∀q' ∈ B_r(q)}`，所有允许场景的交集 `ℱ_rob = ⋂_{θ∈Θ} ℱ(θ)`（对应 Lean 中的 `Robust` 谓词）构成鲁棒可行集。
+- 偏好与约束解耦：硬约束只保留任务目标、物理定律方程与机器人极限，速度、路径长度或安全裕度等人类偏好仅作为目标函数 J 在 ℱ 内排序候选解（默认为候选动作在信念抽样下满足所有约束的估计概率），避免过早收窄可行空间。
+- 统一编译约束：Lean 4 对动作家族 `Feasible.ActionRegion` 做静态类型与量纲检查（量纲混用行直接编译报错），随后将其编译为无舍入误差的精确整数算术约束程序；求解器、验证器与执行器共用同一份编译约束，保证被求解、被验证与下发执行的关节指令完全一致。
 
-- ✅ 真机桌面任务与先验判别能力（本工作台核查自 [arXiv:2611.36564 §5.2](https://arxiv.org/abs/2611.36564)）：在 AgileX PiPER 机械臂的三项多步容器转移任务（网球、棒球、高尔夫球先入碗，再将碗放到盘子上）上，每项各测 5 次共 15 次试验，LEAP-Harness 成功 13/15（网球 5/5、棒球 4/5、高尔夫球 4/5），而同等传感器输入下直接输出末端执行器（EEF）目标的 GPT-6 Astra 仅成功 5/15（3/5、0/5、2/5）。在另一组“执行前判别”对照中，面对 30 条已记录的人类遥操作轨迹（每任务 10 条、成功失败各半），LEAP 在不动机械臂的情况下全部判断正确（30/30），GPT-6 Astra 仅判对 2/30。
-- ✅ 仿真基准成绩与抗记忆扰动增益（本工作台核查自 [arXiv:2611.36564 §5.3 & §5.5](https://arxiv.org/abs/2611.36564)）：在 LIBERO-PRO 扰动测试集（200 实例，均使用 Claude Opus 5.5）中，Opus 5.5 直出 EEF 总体仅 48.0%（LIBERO-10 为 0.0%），LEAP 开环单次执行为 61.5%，加入一次重规划（修正 77 次开环失败中的 67 次）后跃升至 95.0%，超越依赖微调 π0.5 策略的 PyRUA-Lean（87.0%）。在 RoboDojo-Sim 42 项双手 ARX X5 任务上，LEAP 零样本取得 73.8% 总体成功率（Gen. 72.5%、Prec. 78.8%、Long-Hor. 61.3%、Memory 91.7%、Open 70.0%），领先零样本智能体 Q0-Preview（68.87%）与代码智能体 COAP（70.24%），而纯 VLA 基线 π0.5 仅 6.93%、VPP2 为 32.26%、WALL-OSS-1.0-lite 为 34.97%、GPT-6 Astra 为 22.48%、PhysicalRSI 为 31.38%、HexaShell-Preview 为 46.85%、PyRUA-Lean 榜单为 50.35%、GO-3 Nano Preview 为 56.42%。在 RoboCasa365 的 50 项厨房任务上，LEAP 取得 90.1%（原子任务 95.1%、已见复合 90.5%、未见复合 84.0%），高于 HexaShell（85.6%）、Awomo-0.5I（64.4%）、Xiaomi-Robotics-1（57.4%）、RLDX-1（36.0%）与 π0.5（16.9%）。
-- ✅ 机器人数据自动转 Lean 目标与异常清洗（本工作台核查自 [arXiv:2611.36564 §5.4](https://arxiv.org/abs/2611.36564)）：无需学习模型，按规则将 AgiBot 录制回合转为 Lean 目标后，在 6 项任务上无需容器拟合的 3 项（532/543/597）接受 99.5%–100% 未见正确回合；需拟合容器半尺寸 ?h 的任务 709 与 503 在校准样本 N=3 时接受率为 87.3% 与 66.7%，N=100 时升至 97.9% 与 98.0%。被拒的 58 条记录中包含 15 条传感器损坏日志（如任务 709 第 541 回合在画面静止时记录左手腕单帧突跳 20.4 cm），证明形式化可行集具备清洗真实数采脏数据的工程价值。
-- ⚠️ 核心口径纠偏与定性演示边界（本工作台核查自 [arXiv:2611.36564 §5.1, §5.2 & §5.5](https://arxiv.org/abs/2611.36564)）：第一，最直观的空杯与装水玻璃杯对照（空杯抓法灵活，加水使质量翻倍后杯沿夹持深度需从 13 mm 增至 26 mm 从而仅剩侧面抓取）在原文 5.1 节明确声明“只是定性示意，并非端到端认证执行”，空杯抓法由人工设定且满杯 6 cm 抬升未经端到端验证；第二，TianJi Marvin 双臂人形开盖放盒与双物分类仅为定性演示，未披露成功率；第三，RoboDojo-Sim 为单随机种子（每任务 10 回合，弃权计失败），而领跑基线 COAP 报告三随机种子均值，且各基准基线均取自 2026-11-03 / 2026-11-16 公开榜单未重跑；第四，[WeichenFan/LEAP](https://github.com/WeichenFan/LEAP) 源码尚处于 Code coming soon 状态，且在计算开销上，虽然 RoboDojo 单次 Lean 检查仅需 41–95 毫秒，但 LIBERO-PRO 诊断回合中 16 个决策变量、97 行硬约束、41,993 次约束求值对应单次搜索耗时 50.8 秒（总求解 64.5 秒，全回合共请求 11 次计划），距离高频动态闭环控制仍有数量级差距。
-- ⚠️ 形式化证伪边界（本工作台推断）：Lean 内核证明与区间证书严格依赖于“动作族已写明的物理定律”与“检查点采样”——若真实世界出现动作族未建模的软体形变、液体晃动、检查点之间的碰撞或感知信念盒未包含真实物理参数（例如未测量的未知摩擦系数与质量先验偏差），即使通过了 Lean 检查依然会在真机上失败。此外，AgiBot 任务 709 拟合的容器半尺寸在换用其他物体时接受率从 97.9% 跌至 88.2%，说明规则拟合参数仍面临跨物体几何泛化瓶颈。
+#### 2. LEAP-Harness 五模块流水线与 LeapLib 定律库
 
-### 三、赛道横向对比
+[LEAP-Harness](https://lean-as-policy.github.io/) 通过五个模块落实上述决策循环（仅 Formalizer 调用语言模型，其余步骤无模型参与），代理通过 `observe`、`instance`、`compose`、`solve`、`execute`、`read`、`finish` 工具交互，且任何工具均不接受直接传入关节目标：
 
-==在具身智能推理与控制分层（System 2 + System 1）路线上，LEAP 与同实验室前作 COAP（Code-Only-as-Policy）及 PyRUA-Lean、HexaShell 等代码智能体形成了清晰分化：代码策略仍是在写“单一执行过程”，而 LEAP 写的是“带物理量纲与区间不确定性的可验证集合规范”==。
+- 感知（Perception）：默认结合 Depth Anything 3 与 SAM 3 处理各视角图像，将掩码、深度及尺度属性（外参对齐、模型度量或相对深度）写入不可变传感器数据包；代理通过 `observe` 查询平面拟合、跨视角一致性或杯口圆周等几何量并决定信念区间宽度。
+- 形式化器（Lean Formalizer）：由语言模型驱动（公开基准使用 Claude Opus 5.5，真机实验使用 GPT-6 Astra），通过 `instance` 声明信念 θ ∈ Θ，通过 `compose` 编写引用共享库 `LeapLib` 的 Lean 4 动作家族，并由宿主程序将信念与机器人运动学/关节限位/工具几何渲染为 `LeapRuntime.facts`；每个家族分别以快（fast）与慢（slow，含更细粒度定律如力矩项）两种保真度编译。
+- 共享定律库 `LeapLib`（Lean 4.19.0）：不依赖外部数学库，零自定义公理（`0 declared axioms`），包含 26 条物理定律、19 个 Lean 源文件与 112 条定理，覆盖 6 大类：几何（6 条，含 `geom.point_in_box`、`geom.box_in_box`、`geom.above_plane` 等）、运动学与时间（2 条：`kin.chain`、`time.episode_budget`）、接触（7 条，含 `contact.parallel_jaw`、`contact.rigid_carry`、`contact.non_penetration` 等）、摩擦（4 条，含 `friction.coulomb_pinch`、`friction.pinch_torque` 等）、动力学（5 条，含 `dyn.newton_point`、`dyn.static_moment` 等）与铰接机构（2 条：`task.revolute_handle`、`task.prismatic_handle`）。新增机器人仅需替换运动学与夹爪配置档案，无需重写物理定律。
+- 求解器与验证器（Solver & Verifier）：求解器先对 𝒬 与 Θ 做全局区间边界估计，若任一行恒负则直接证明可行集为空并回传冲突行与信念；否则从初始位形 q_0、扰动点与随机点出发执行局部搜索（内部用阻尼最小二乘逆运动学提出路标关节角，再以精确正运动学回检）。验证器对候选解在 B_r(q) 与 Θ 上计算保守下界：所有行下界 ≥ 0 即为鲁棒认证（robustly certified）；信念过宽时统计 N 次信念样本全通过比例并附带 Wilson 置信区间，达到门槛则归为概率估计准入（chance-estimated），并可按需由 Lean 内核验证仅依赖标准公理的可靠性定理。
+- 执行器与回退（Executor）：将准入方案以关节指令一次性下发执行并回填新观测；若无方案准入，验证器返回失效行与对应信念，由代理继续观测或修正信念与家族（但禁止修改目标行）。项目主页披露的诊断日志显示：在 LIBERO-PRO 单个诊断回合（`cream_cheese_to_basket`，seed 4）中，家族含 16 个决策变量（14 个关节坐标与 2 个时间步数）与 97 条硬约束（64 条物理、4 条目标、29 条回合预算），单次求解触发 33 次起点、59 个候选、41,993 次行评估与 256 次信念抽样，搜索耗时 50.8 s（整轮 `solve` 64.5 s），准入方案以 176/256（Wilson 95% 区间 `[0.63, 0.74]`，高于门槛 0.50）概率通过且 Lean 求值与整数校验 97/97 一致，在两次因超出 40 μrad 控制容差触发重规划后于第 234 步（总上限 280 步）完成任务；在 RoboDojo-Sim 分类任务诊断回合中，感知点集容差 ε = 10 mm（指垫 4.8 mm），初次越过篮筐请求被 `over:reaches` 拒收耗时 1,043 ms，经垂直方向 72 候选（0 通过）切换至倾斜接近 24 候选（16 认证）后，单次 Lean 验证耗时 41–95 ms（该步 88.0 ms），关节跟踪误差 0.2–1.8 mm。
 
-1. 对比 VLA 与世界动作模型（π0.5 / VPP2 / WALL-OSS-1.0-lite / Awomo-0.5I）：端到端策略将有效动作隐式编码在权重中，在分布内（如熟悉厨房）具备高频推理优势，但面对 LIBERO-PRO 物体/目标替换或 RoboDojo 长时序精确任务时零样本崩溃（π0.5 在 RoboDojo 仅 6.93%、RoboCasa365 仅 16.9%）。LEAP 零依赖训练好的运动策略即实现大幅领先，但其上限受制于人类预置的 26 条物理定律覆盖面，目前主要聚焦刚体几何、平面/抓持接触与准静态动力学。
-2. 对比代码智能体与直接 EEF 智能体（GPT-6 Astra / PyRUA-Lean / COAP）：GPT-6 Astra 直接输出 EEF 坐标缺乏几何与接触约束（RoboDojo Prec. 仅 4.00%、Long-Hor. 仅 8.25%）；PyRUA-Lean 与 COAP 虽用大模型编写 Python 控制代码（COAP 同出自 NTU S-Lab 团队），但 Python 缺乏强制量纲类型检查与最坏情形区间定理证明。LEAP 用 Lean 4 将求解器、验证器与执行器编译锁定为同一份规范，在 RoboDojo 精确度（78.8% vs COAP 75.1%）和泛化（72.5% vs COAP 65.7%）上更胜一筹，代价是每条新定律需预先编译进检查器且单次多变量优化耗时达数十秒。
-3. 互补生态位而非替代关系：LEAP 论文明确指出，VLA、CaP 与遥操作产生的轨迹均可作为候选输入送入 Lean 动作族做“执行前安全与目标闸门”（如 5.2 节 30/30 遥操作判别与 5.4 节 AgiBot 数据清洗）。未来更具工程价值的落点并非用高耗时 Lean 搜索替代高速控制策略，而是用 LEAP 作为高层任务规划/数据清洗的可信裁判与安全护栏。
+#### 3. 公开基准测试、真机实测与离线数据转译数据
+
+论文在第 5 节披露了三套仿真基准、两组真机实验及一组离线数据集转译测试：
+
+- LIBERO-PRO（表 2，200 个置换扰动实例，全部基于 Claude Opus 5.5）：
+  - 直接输出末端目标（Opus 5.5 EEF）：Object 56.5%、Spatial 90.0%、Goal 45.5%、LIBERO-10 0.0%、总计 48.0%。
+  - PyRUA-Lean（生成 Python 代码 + 微调 π0.5）：Object 100.0%、Spatial 80.0%、Goal 100.0%、LIBERO-10 68.0%、总计 87.0%。
+  - LEAP（开环单次执行，无学习策略）：Object 60.0%、Spatial 82.0%、Goal 70.0%、LIBERO-10 34.0%、总计 61.5%。
+  - LEAP（允许 1 次重规划）：Object 100.0%、Spatial 96.0%、Goal 100.0%、LIBERO-10 84.0%、总计 95.0%，单次重规划修正了 77 个开环失败案例中的 67 个。
+- RoboDojo-Sim（表 3，双臂 ARX X5 共 42 项任务，5 个维度，LEAP 仅执行内核认证方案且单种子每任务 10 回合）：
+  - LEAP-Harness（零样本）：总体 73.8%，分维度为泛化 Gen.(12) 72.5%、精度 Prec.(8) 78.8%、长程 Long-Hor.(8) 61.3%、记忆 Memory(6) 91.7%、开放词汇 Open(8) 70.0%。
+  - 同表公开榜单基线（2026-11-03 截取）：COAP（非零样本，作者报告三随机种子均值）70.24%；Q0-Preview（零样本，在记忆 93.67% 与开放词汇 75.00% 领先）68.87%；GO-3 Nano Preview 56.42%；PyRUA-Lean（零样本，榜单 50.35%，其原论文报告 58.2 / 51.6）；HexaShell-Preview 46.85%；WALL-OSS-1.0-lite 34.97%；VPP2 32.26%；PhysicalRSI 31.38%；GPT-6 Astra（Agent + EEF 零样本）22.48%；π0.5 6.93%。
+- RoboCasa365（表 4，50 项目标厨房操作任务，每任务 50 回合，基线取自 2026-11-16 公开榜单）：
+  - LEAP-Harness：总体 90.1%（Atomic 95.1%、Seen 90.5%、Unseen 84.0%），全维度高于 HexaShell（总体 85.6%，分项 91.1% / 85.0% / 80.0%）、Awomo-0.5I（64.4%）、Xiaomi-Robotics-1（57.4%）、RLDX-1（36.0%）与 π0.5（16.9%）。
+- 真机桌面实测与轨迹事前判别（第 5.1–5.2 节，AgileX PiPER 机械臂）：
+  - 空杯/满水杯定性对照（μ = 0.5、法向力 N ≤ 15 N、杯身倾斜 ≤ 2°）：空杯时杯沿、杯柄与杯侧抓法均落在可行集 ℱ 内；加水使质量先验翻倍后，杯沿捏持所需深度从 13 mm 增至 26 mm，杯柄捏持需求从 23 mm 横杆几何扩至 43 mm 均因摩擦与牛顿-欧拉下界为负被验证器拒收，仅余侧抓认证通过（直出模型将夹爪伸入水中）。
+  - 球入碗再移碗至盘（3 项任务 × 5 回合）：LEAP 完成 13/15（网球 5/5、棒球 4/5、高尔夫球 4/5），同期对比 GPT-6 Astra 仅完成 5/15（网球 3/5、棒球 0/5、高尔夫球 2/5）。
+  - 30 条人工遥操作录屏轨迹执行前判别（每任务 5 成 5 败共 10 条）：LEAP 借助同一 Lean 家族实现 30/30（各 10/10）全对，而共享相同传感输入的 GPT-6 Astra 仅判对 2/30（1/10、0/10、1/10）。
+  - 天机 Marvin（TianJi Marvin）双臂灵巧手人形演示：完成掀盖放盒合盖（双臂协同）与双臂各自放物两项任务，全程复用同一定律库并仅接入新机器人档案（5× 速播放定性演示，未测成功率）。
+- 机器人录屏数据规则转译为 Lean 目标（第 5.4 节，AgiBot 数据集 6 项任务）：
+  - 无需学习模型，按规则将观测字段转为 Lean 绑定、未完成子任务转为目标，仅拟合最大单步位移 `?s = 10 cm`（每 1/3 秒）与多物体容器半宽 `?h`（基于 N 条校准回合首释放中心点外扩均值 + 2.58 倍标准差即 99% 上界），并设 0.5 s 抓放时间偏移容差。
+  - 无需容器的任务 532、543、597 在未见回合上的通过率分别达 100%、99.5% 与 100%；需容器的任务 709 与 503 在校准样本 N = 3 时通过率为 87.3% 与 66.7%，N = 100 时升至 97.9% 与 98.0%（任务 709 跨物体迁移 400 回合降至 88.2%）。
+  - 被拒收的 58 条记录中，15 条属数据损坏（如任务 709 第 541 回合 732–733 帧画面静止但左腕读数突跳 20.4 cm，共检出 39 次此类异常尖峰），40 条为数值越界，3 条为标注偏移；其中保留视频的 28 条在物理世界实际全部成功，说明拒收可定位数据集记录瑕疵。
+
+### 横向对比
+
+| 维度 | VLA 模型 | Agent Harness | Code-as-Policies (CaP) | LEAP (Lean-as-Policy) |
+|---|---|---|---|---|
+| 策略输出形态 | 隐式权重解码单条轨迹 | 逐次工具调用或末端位姿 | 单一过程控制程序 | Lean 4 可行动作集家族 |
+| 显式声明全部合法动作 | 否 | 否 | 否 | 是 |
+| 执行前基于规范校验 | 否（运行后发现成败） | 否（运行后发现成败） | 部分（仅离线固定夹具测试） | 是（区间算术或内核证明） |
+| 物理量纲与单位类型检查 | 否 | 否 | 否 | 是（编译期拦截量纲混用） |
+| 感知不确定性表达 | 隐含于单次观测特征 | 点估计数值参数 | 点估计数值参数 | 显式区间信念集合 Θ |
+| 用户偏好与硬约束分离 | 否 | 否 | 否 | 是（硬约束 ℱ 与目标 J 解耦） |
+| 语言/大模型调用频次 | 每控制步 | 每次工具调用 | 0 至每代码单元 | 每个动作家族一次（局部重规划才再调） |
 
 ### 核心观点
-- ==观点==：==在具身智能向开放场景泛化的阶段，用形式化规范（Lean 4 动作族 + 区间信念检查）替代大模型直接输出动作或 Python 过程脚本，能显著消除末端盲猜与不可追溯失败，但其更适合作为“执行前安全验证闸门、低频长程规划器与数据清洗过滤器”，短期内受制于 50 秒级求解延迟与刚体定律覆盖边界，尚无法取代端到端高频闭环控制策略==。
+
+- ==观点==：本工作台推断，LEAP 将操作策略从「大模型直猜单条轨迹」改写为「大模型编写带物理单位的可行域规范 + 确定性整数区间求解与认证」，在不引入微调策略权重的前提下有效消除了跨配置记忆失效（LIBERO-PRO 由 48.0% 跃升至 95.0%）并可直接充当异构策略与数据集的离线质检器；但该路线在长程复杂场景中的实际边界受制于三项硬约束——当前 `LeapLib`（26 条定律）对非刚体接触与连续轨迹节点间动态的覆盖有限、诊断回合显示单次 `solve` 需数十秒级搜索（64.5 s / 41,993 次行评估）尚难支撑高频实时伺服，以及 [WeichenFan/LEAP](https://github.com/WeichenFan/LEAP) 源码尚未开放且 RoboDojo-Sim 仅报告单种子成绩，后续代码落地后的三随机种子复现与 Token/延迟成本分布将是验证其工程泛化上限的关键门槛。
 
 ---
 

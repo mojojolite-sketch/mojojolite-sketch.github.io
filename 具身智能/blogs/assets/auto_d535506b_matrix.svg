@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 475" width="960" height="475" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="475" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">传统固定工位工业机器人 vs 主流人类示范模仿学习 / 纯视觉路线 vs Eka Robo…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="317" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">传统固定工位工业机器人</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">感知与软硬架构</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">预编程轨迹 + 刚性夹具约束</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">经验扩展方式</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">人工工程编程与现场示教</text>
+  <line x1="50.0" y1="237" x2="303.3" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">速度与泛化表现</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">高速高稼动率，但跨 SKU 通用性极低</text>
+  <line x1="50.0" y1="289" x2="303.3" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">主要工程卡点</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">长尾与多品种工序无法摊销集成成本</text>
+  <rect x="337.3" y="96" width="285.3" height="317" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">主流人类示范模仿学习 / 纯视觉路线</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">感知与软硬架构</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">视觉感知主驱动 + 独立控制器</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">经验扩展方式</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">人类遥操作示范，工时成本高且缺失败恢复样本</text>
+  <line x1="353.3" y1="237" x2="606.7" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">速度与泛化表现</text>
+  <text x="353.3" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">具备一定跨物体泛化，但商用节拍与精度不足</text>
+  <line x1="353.3" y1="289" x2="606.7" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">主要工程卡点</text>
+  <text x="353.3" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">接触后卡滞/打滑仅靠视觉难实时纠偏</text>
+  <rect x="640.7" y="96" width="285.3" height="317" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Eka Robotics VFA + 物理仿真 RL</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">感知与软硬架构</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Vision-Force-Action 一体协同，接触力直驱轨</text>
+  <text x="656.7" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">迹修正</text>
+  <line x1="656.7" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">经验扩展方式</text>
+  <text x="656.7" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">物理仿真 RL 分钟级生成数千小时经验，随算力</text>
+  <text x="656.7" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">扩展</text>
+  <line x1="656.7" y1="269" x2="910.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">速度与泛化表现</text>
+  <text x="656.7" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">实验室分布外分拣达 1,500 次/小时（2.5 倍人</text>
+  <text x="656.7" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">工），产线班次待验</text>
+  <line x1="656.7" y1="337" x2="910.0" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">主要工程卡点</text>
+  <text x="656.7" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">接触动力学 sim-to-real 误差与连续生产班次</text>
+  <text x="656.7" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">稼动率</text>
+  <text x="34.0" y="439.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Eka Robotics 估值 14.5 亿美元：机器人苦练‘手感’，a16z 押注下一代 Physical AI 原文表格自动编译</text>
+</svg>

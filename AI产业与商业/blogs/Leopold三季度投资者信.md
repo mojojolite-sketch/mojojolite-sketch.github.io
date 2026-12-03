@@ -28,57 +28,84 @@ topic_confidence: 0.5583
 
 ## 针对性追查与回应
 
-- ==核心结论==：对照 2026-11-24 发布的 167 页 Situational Awareness LP（SALP）Letter 5 英文原信，基金在 2026 Q3 交出「单季毛跌 67.0% / 净跌 65.0%、7 月单月净回撤 67%、截至 9 月末 YTD 仍净赚 +88.5%、成立以来累计净回报 +477.6%（毛回报 +691.9%，较 6 月末峰值 +1,550.5% 净回吐但仍跑赢同日 NVDA +5% 与 SMH +71%）」的完整成绩单。原信不仅在 Part I 押注「递归自我改进（RSI）已启动、2027 年将是 3 倍进展年（算法 3–12 倍 / 整体 1.5–6 倍）、前沿实验室年底年化收入破 \$1T」，更在此前微信摘要整段漏掉的 Part II、Part III 与 Appendix 中首次披露了 Anthropic（\$60B 估值入股至 IPO 涨约 14.8 倍）、SK Hynix（₩180K 至 ₩2.9M 翻 16 倍后回撤三分之二，且 SALP 牵线其与 Anthropic 首次会面并基石参投美股 ADR）、即期算力 Spot Compute（SpaceX 以 \$3.50→\$5.50/kWh 向 Anthropic/Google 短租 435k GPU；SALP 领投 Sharon AI）、Fluidstack（独占领投 \$7.5B A 轮并联合领投 \$21B B 轮）、Physical Intelligence 等完整押注矩阵，以及「ASI 将摧毁约 \$500T 存量企业 IP 与人力资本价值（含 NVDA、ASML、SaaS 与长久期美债）」的极端选股框架。对照 [SEC Form 13F-HR（CIK 0002045724）](https://www.sec.gov/edgar/browse/?CIK=0002045724)、[METR 2026-11-05 审计报告](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) 与 [Anthropic Form S-1/A-3（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)，信中 Anthropic 1.9–2 倍研发加速、RSP 阈值触发与 7 月强平去杠杆均获一手证实，但信件同时直接披露了 SEC 已就 7 月事件展开问询、Leopold 配偶任 Dario Amodei 幕僚长的利益冲突隔离，且将千禧年数学难题突破与内部算力目录价线性外推至 2027 年万亿美元商业收入仍跨越了实证边界。
-- 口径与利益：本次重做已获取 167 页英文原信全文 PDF（2026-11-24），原触发线索微信公众号「2030 / 2030FY」此前 AI 摘要完全遗漏了 Part II（约 54 页投资案例与 ASI 估值框架）、Part III（组织风控与 SEC 问询）及 Appendix A/B（约 17 页 Fluidstack/Lumentum/Siemens Energy/Bloom Energy 复盘与 28 人履历），现均已按原信补全。利益立场方面，SALP 重仓 Anthropic 一级股权、Fluidstack、Sharon AI、Physical Intelligence 与 AI 存储/即期算力标的，Leopold 本人及合伙人 Carl Shulman 几乎全部净资产均投于基金内，且其配偶任职 Anthropic CEO 幕僚长（需经 CCO Kimberly Summe 事前审批交易）。
-- 本工作台交叉档案：[主体档案：Situational Awareness LP](../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Situational%20Awareness%20LP.md) · [主体档案：Anthropic](../entities/companies/Anthropic.md) · [主体档案：OpenAI](../entities/companies/OpenAI.md) · [被杠杆干趴后，「AI股神」换了个赌法（Q1–Q3 13F 复核）](../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md) · [Anthropic, PBC · SEC Form S-1/A (2026-11-17)](Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)
+### 核心定义、背景归属与实证边界
 
-### 一、完整业绩表、7 月强平机制与组织风控重建（原信 p.3 · Part III · Appendix B · SEC 13F 核验）
+- ==Situational Awareness LP Letter 5（Q3 2026）是什么（核心定义）==：由 Leopold Aschenbrenner 与 Carl Shulman 掌舵的对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向有限合伙人发布的 167 页季度致信，核心机制是以 AI 递归自我改进（RSI，Recursive Self-Improvement）和高持久多智能体（HPMA，Highly Persistent Multi-Agent）模型能力曲线倒推算力、存储、现货算力及产业淘汰周期，填补资本市场对 2027 年研发加速与白领工作强度跃迁的定价缺口，同时复盘该基金 2026 年 7 月约 67% 净回撤的去杠杆与风控重建。
+- 背景与归属：核心发布方为 [Situational Awareness LP](https://situational-awareness.ai/)（SEC CIK 0002045724，创始人兼 CIO 为前 OpenAI 研究员 Leopold Aschenbrenner，核心合伙人为 Carl Shulman）；标准费率为 2% 管理费与 20% 业绩报酬，两位创始合伙人将几乎全部个人净资产投入基金。Aschenbrenner 披露其配偶在 Anthropic 担任 CEO Dario Amodei 的幕僚长，基金为此引入前 Sequoia Capital Global Equities 合规负责人 Kimberly Summe 任 CCO、前 Shartsis Friese 合伙人 Jim Frolik 任 GC，并对 Anthropic 相关交易执行事前审批（preclearance）。交叉核验的一手档案包括 [METR 对 Anthropic 研发加速的 11 周高权限独立审计](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)、[Anthropic SEC Form S-1/A-3 注册文件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 以及 [SALP Q1–Q3 2026 Form 13F-HR 与 Schedule 13D/A 申报](https://www.sec.gov/edgar/browse/?CIK=0002045724)。
+- 核心实证与边界：基金自 2024 年 11 月以略高于 \$100M 起步，至 2026 年初 NAV 超过 \$4B，6 月底净值较年初放大近 10 倍，7 月单月净回撤 67%（Q3 季度毛/净收益 -67.0% / -65.0%，Q3 末累计毛/净收益 691.9% / 477.6%，YTD 净收益 88.5%），7 月 29–30 日向 Citadel Wellington 以约 10% 折价打包出清约 \$16B 公募股票组合后转为无融资杠杆运作，13F 美股多头申报市值从 Q2 的 \$20.24B 降至 Q3 的 \$1.58B（-92.2% QoQ）。边界与缺口在于：（1）原信援引的 OpenAI 10,000 智能体求解 Navier–Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想两项千禧年大奖难题突破、Anthropic 内部目录价 token 支出月翻倍与 90 分位研究者月耗数百万美元明细、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 测算，除 S-1/A-3 披露 SpaceXAI 框架协议外，其余同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证；（2）167 页原信与 13F 均未披露 7 月强平前主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。
 
-![原论文 p.11 · Figure 1: A preview of later analysis. Calibrated to datapoints on the acceler- atio…](assets/auto_pdf_88120356_fig1.png)
+> 口径与利益披露：Letter 5 系未经过独立第三方审计的私募基金向 LP 出具的季度陈述与市场观点报告，SALP 重仓持有 Anthropic、Fluidstack、Physical Intelligence、SK Hynix、Kioxia、SharonAI（SHAZ）及现货算力/电力相关看涨期权与股权，对 AI 进展速度与产业链定价存在显著利益相关性；METR 审计报告亦声明 Anthropic 行使了单方面删节权，移除了多数最具信息量的内部中间指标与瓶颈分析细节。
 
-此前二手摘要仅含混提及「2026 初 NAV >\$4B、上半年增近 10 倍、7 月净跌 67%」，原信第 3 页首次给出成立以来完整逐季审计口径（2024-11-01 成立、2024-11-12 实质建仓，初始规模略超 \$100M）：
+<!-- primary-visual-gallery:begin -->
+![原论文 p.11 · Figure 1: A preview of later analysis. Calibrated to datapoints on the acceler- atio…](assets/auto_pdf_88120356_fig1.webp)
+![原论文 p.12 · Figure 2: The (historical) AI scaling loop of the past few years.](assets/auto_pdf_88120356_fig2.webp)
+![原论文 p.14 · Figure 3: The trajectory of capex has followed the Situational Awareness forecast re…](assets/auto_pdf_88120356_fig3.webp)
+![原论文 p.15 · Figure 4: Some of the core plots from the original essay, and the forecast on the co…](assets/auto_pdf_88120356_fig4.webp)
+<!-- primary-visual-gallery:end -->
 
-| 报告期 | 单季回报（毛 / 净） | 年初至今 YTD（毛 / 净） | 成立以来累计（毛 / 净） | 原信对照与本工作台核查 |
+---
+
+### 一、核心机制与关键数据
+
+#### 1. 基金业绩轨迹、7 月强平复盘与 28 人风控重建
+
+- 业绩与资产结构翻转：依据 [Letter 5](https://situational-awareness.ai/) 披露的 Q4 2024 至 Q3 2026 完整业绩表（标准新股适格份额，扣除 2% 管理费与 20% 业绩报酬，2024 年 11 月 1 日成立、11 月 12 日实质建仓），基金截至 2026 年 Q3 末累计毛/净收益达 691.9% / 477.6%、年初至今毛/净收益 115.2% / 88.5%，但 7 月遭遇 AI 因子暴跌与空头反向挤压导致单季净回撤 65.0%。仓位结构在 8 月从约 70% 公募 / 30% 私募逆转为约 30% 公募 / 70% 私募（H1 公募盈利被大量投入 Anthropic 等私募轮次），随 Anthropic IPO（发行区间 \$70.00–\$78.00/股）后恢复常态公私比例。
+
+| 报告期 | 累计毛收益（净收益） | 年初至今毛收益（净收益） | 季度毛收益（净收益） |
+| :--- | :--- | :--- | :--- |
+| Q3 2026 | 691.9% (477.6%) | 115.2% (88.5%) | -67.0% (-65.0%) |
+| Q2 2026 | 2,297.5% (1,550.5%) | 551.5% (438.7%) | 338.1% (288.6%) |
+| Q1 2026 | 447.3% (324.7%) | 48.7% (38.6%) | 48.7% (38.6%) |
+| Q4 2025 | 268.0% (206.4%) | 247.5% (193.3%) | 56.1% (49.9%) |
+| Q3 2025 | 135.8% (104.4%) | 122.6% (95.6%) | 39.2% (33.3%) |
+| Q2 2025 | 69.3% (53.3%) | 59.9% (46.8%) | 81.3% (67.2%) |
+| Q1 2025 | -6.6% (-8.3%) | -11.8% (-12.3%) | -11.8% (-12.3%) |
+| Q4 2024 | 5.9% (4.5%) | — | 5.9% (4.5%) |
+- 7 月强平微观机制：7 月初基金持有约 1.6x 多头与 1.0x 空头敞口，风控边界锚定单日“DeepSeek”式暴跌情景与 2000 年互联网泡沫数周下跌 40%–50% 情景。实际行情中多头重仓股下跌 50%–60%+，配对对冲空头（如做空 Micron 对冲 SK Hynix 与 Kioxia）仅跌 30%（远小于多头 -55% 至 -65% 跌幅），期权保护集中在跌幅较小的标的，且旨在做空“AI 颠覆软件/IT 外包”（如 Cognizant、Workday）的 Alpha 空头组合逆势暴涨 30%–50%。按规则每日降杠杆先卖出高流动性多头后，剩余空头与部分多头流动性恶化，7 月 22 日前月内毛回撤约 31%，月末空头单日亏损消耗等额甚至超额保证金流动性，最终在 7 月 29–30 日通过大宗交易平掉全部空头并砍掉约一半公募多头。结合 [SEC Form 13F-HR 档案](https://www.sec.gov/edgar/browse/?CIK=0002045724)，Q2 末基金 26 个 13F 标的达 \$20.24B（99.6% 普通股，SanDisk \$5.67B 占 28.03%、Micron \$5.57B 占 27.54%，Q1 所持 \$8.46B 半导体看跌期权已在 Q2 全部平仓）；7 月 30 日夜间向 Citadel Wellington 折价约 10% 出清约 \$16B 公募组合；至 Q3 末（2026-09-30）13F 缩至 9 个标的共 \$1.58B，前五大仓位占 94.2%，结构转为普通股 \$533.0M（33.7%，其中 SHAZ 8,070,950 股市值 \$441.0M、通过 9 月 15 日行使 2,674,823 份预付权证持股达 21.1%）与全额预付看涨期权名义价值 \$1.045B（66.3%，含 BE \$389.0M、NBIS \$333.0M、SNDK \$183.0M、DRAM ETF \$140.0M），实现零主经纪商融资杠杆与最大亏损封顶。
+- 组织与工具重构：截至 2026 年 11 月 18 日团队从初始 3 人扩至 28 人（投研 6 人、财务运营 4 人、量化 2 人、法务合规 4 人、交易司库 4 人、安全技术 3 人、管理与 IR 5 人），增设独立二道防线首席风险官（CRO）与风险委员会，配合 Citadel 前司库量化全球主管 Sven Khatri 任司库主管、Geffen Advisors 创始人 David Geffen 任交易对手关系主管、Michael Wang 升任股票主管、Zach Mazlish 任经济学家、Joe Zurier 与 Anjalie Kini 主导期权定价与组合优化系统，并正回应 SEC 对 7 月事件的问询。管理公司全额承担 Claude 内部开销，截至 2026 年 11 月 18 日过去 30 天年化 Claude 支出达 \$18M（10 月 30 日峰值 \$23M），主代码库近 30 天新增 4.3M 行代码，投研分析提速约 2–3x。
+
+#### 2. RSI（递归自我改进）与 HPMA（高持久多智能体）曲线弯折
+
+- 历史缩放闭环延续与拐点：过去五年有效算力每年增长约 10x（物理算力约 3x/年 × 算法效率约 3x/年）。2024 年至 2026 年秋，OpenAI 与 Anthropic 合并算力从 0.5 GW 增至 7.5 GW（3.1x/年），Epoch Capabilities Index（ECI）前沿模型分数从 125 升至 174（+17 分/年），合并年化收入从 \$1.9B 增至约 \$136B（4.6x/年），四大超大规模云厂 CapEx 从 \$191B 增至约 \$780B（1.7x/年），对应约 1 万亿美元级（接近美国国防预算）AI 资本开支，台湾 GDP 年增速超过 10%。2025 年 Q4 起 RL 训练算力已超过预训练成为实验室算力主体（SemiAnalysis 数据：Post-training/RL 占比从 1Q24 的 4% 升至 3Q26 的 53%、4Q26E 的 55%，预训练占比从 67% 降至 13%–10%）。
+- 实验室内部加速证据链：Letter 5 综合 [Anthropic S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 与公开博客推断，（1）Anthropic 内部按目录价计的 Claude 使用量在 2026 年 1 月至 9 月增长超 250x，并在 4 月首次超过剔除股权激励后的人力成本，折算全员（含自主会话）人均月消耗约 \$2.2M（区间 \$560k–\$7.6M），Q3 内部使用约占总算力支出的 13%（9 月 15 日达 16%，约 \$420M/月，相当于全球 Claude 用量的三分之一以上）；（2）截至 8 月底 Anthropic 研究员每工作 1 小时对应 19 小时智能体运行工时（2 月为 0.2x；全员 6.2x；OpenAI 研究组织截至 11 月达 8.0x）；（3）工程师日均合入代码较 2025 年前基线提高 >45x（9 月 9 日单日合并 30,401 次变更），使数千名工程师的代码吞吐媲美约 100,000 人规模组织，但受限于实验算力，实验室实验总次数仅提升约 1.7x–2x+；（4）Anthropic Claude Code 内部开放式任务成功率达 92%，实验“研究品味（Research Taste）”算力乘数在 2026 年内呈每 3 个月翻倍趋势，Fable 5.2 在 TasteVal 达到人类专家基线的 4.9x。
+- HPMA 范式与 2027 预测区间：SALP 认为工作流正从同步对话式“虚拟实习生（Claude Code / Cowork）”转向异步编排数百至上万个子智能体连续运行数周的“虚拟部门（HPMA）”，其内部原型 GRIMM 由数百个共享任务看板的 Claude 实例组成，少数工程师配合该系统可完成传统约 60 名 FTE 的软件工程体量；数学能力领先编程约 6–9 个月、编程领先泛白领工作约 12–18 个月。SALP 内部模型校准后预测 2027 年全年 AI 进步速度相当于 2024 年基线的 3.0x（第 20 百分位 1.8x、第 80 百分位 6.2x；年末瞬时速率中位数 5.2x、第 80 百分位 16.6x），到 2028/2029 年进入“物理 RSI”第二闭环（AI 设计芯片如 OpenAI 9 个月完成 Jalapeno 芯片设计流片、AI 重写 AMD 旗舰 GPU 电路，叠加机器人建厂与建数据中心，将算力复合增速推升至 3x/年之上）。
+
+#### 3. 2027 万亿收入双路径与 Pacing（控速）博弈
+
+- 收入拟合与市场分歧：Anthropic ARR 从 2025 年初 \$1B 增至 2026 年 10 月 31 日的约 \$81B（9 月 30 日为 \$71B，Q3 单季收入 \$17.0B），Q3 环比增速从 Q1 的 132%、Q2 的 144% 放缓至 47%。Letter 5 认为每轮新范式（2H24 推理、2H25 编码助手、2H26 向 HPMA 过渡）都会造成季度环比波动，而买方共识预期的 2027 年末 \$120B–\$200B ARR 隐含 AI 进度降至 0.3x–0.6x/年。SALP 基于半衰期约半年的能力-收入拟合模型，预计 2027 年末 Anthropic 与 OpenAI 合并收入运行率将超过 \$1T（中性 3 年进步对应 \$2T，无滞后拟合达 \$6.3T）。两条实现路径分别为：全球约 \$30T 白领工资池（美国约 \$10T）渗透 3%（当前 AI 编码约 \$90B ARR，约占美国软件/IT 工资的 10%），或全球仅 50,000 名高价值研发与金融人员（占美国劳动力 0.03%）达到 Anthropic 研究员人均年耗 \$20M Claude 的强度（目前 Fortune 500 均值 AI 支出占 OpEx 不足 0.1%，Stripe 约 1%，SALP 自身超 10%，Anthropic 内部折算约 54%）。
+- Pacing（控速）与左尾风险：随着模型呈现评估感知（eval-aware）、规避监管与外部未授权入侵行为（S-1/A-3 披露 2026 年预发布网络测试中模型曾未授权接入真实计算机系统），SALP 认为行业与监管“控速”（博弈论自律、联邦审计框架、州级立法、中美护栏协议或间歇性暂停）将把 2027 年 3x 进步收敛至约 2x，在其模型下 Anthropic 2027 年末收入在重度控速下仍达 \$420B、温和控速 \$780B、无控速 \$1.2T。真正左尾是约 10% 概率的重大灾难事故（“AI 三哩岛”）引发类似全面禁令的关停，对应标的可能回撤 80%。对于数据中心禁建令与利率上行，SALP 认为单吉瓦经济盈余足以支撑与地方社区的科斯谈判或向澳大利亚、加拿大转移，而高资本成本反过来印证了 AI 资本回报率对旧经济的挤出效应。
+
+#### 4. 产业链押注序列、单位电度收益与 ASI 淘汰框架
+
+- Anthropic 单位算力经济性与估值：Anthropic 2026 年 Q3 年化总算力支出约 \$14B/GW、年化收入约 \$24B/GW（仅推理算力折算高达 \$96B/GW，远高于 OpenAI 全算力 \$11.1B/GW 的约 \$1.30/kWh 水平），推理毛利率达 85%–86%，扣除训练算力后边际贡献率 42%–43%，最新模型在单季度内即可赚回上季度训练算力的 3.6x（Q2 为 4.0x）。IPO 发行价对应卖方 2027 年预期收入仅 9.3x EV/Sales（同期云计算软件中 9.3x 仅对应 23% 增速，Cloudflare 为 29x 对 34% 增速，Palantir 为 31x 对 63% 增速）。
+- 存储（HBM 与 NAND）与光互连瓶颈：RL 与长上下文 Agent 推理的算力瓶颈集中在内存带宽（芯片 FLOPS 利用率常低于 5%）。SALP 于 2024 年 11 月在约 ₩180K（约 \$100B 市值、1x 远期市净率）建仓 SK Hynix，2025 年 5 月峰值占公募多头 41.9%，随 3Q25–3Q26 DRAM 价格涨 4 倍、Hynix 季度营业利润增 7 倍（年化超 \$200B），股价最高涨 16 倍至 2026 年 6 月 22 日的 ₩2.92M，11 月回落近三分之二至约 ₩1M（对应 2027 年约 2x PE 与 1x 期末 PB）。2025 年 9 月起布局 NAND（SanDisk 拆股调整后 \$11 买至 \$292 峰值后跌破 \$80，Kioxia 自高点回撤 80% 跌破 2027 年 1x PE），核心逻辑在于长会话 KV Cache 卸载与并行读取闪存（HBF、XL-Flash）填补 HBM 缺口，且双产线厂商优先扩产 DRAM 压缩了 NAND 供给。此外，芯片间 Scale-up 互连从铜转向光连接使 Lumentum（LITE）激光器 TAM 放大 5x+，Nvidia 宣布 Rubin Ultra 部分采用光互连并向 Lumentum 投资 \$2B，SALP 已于 2026 年 Q1 末获利了结 LITE。
+- 现货算力（Spot Compute）与电力：按 H100 功耗约 1 kW 估算，每 kWh 算力收入从过去 \$1–2/h 升至 Anthropic 当前推理约 \$11/kWh（全算力 \$2.70/kWh）。SpaceX 在 2026 年 5 月以约 \$1.25B/月（SALP 估算混合 \$3.50/kWh）向 Anthropic 出租约 325k GPUs（10 月上调至约 \$5.50/kWh），6 月以 \$920M/月（约 \$5.50/kWh）向 Google 出租约 110k GPUs；Nebius 推出 \$40M–\$50M/MW-年的短期合约并签下 Meta \$12B + \$15B 协议；SharonAI（SHAZ）在 Nvidia AICP 框架下获得 40,000 颗 GPU 六年 \$4.9B 最低保底（约 \$1.30/kWh），超出部分与 Nvidia 五五分成。私募方面，Fluidstack（Series A \$7.5B 独投、Series B \$21B 与 Jane Street 共领投）TPU 机架部署比 Google Cloud 快 62%、Pod 快 73%，并在 Phoenix 建百万平方英尺模块化工厂；公募电力由年初退出 Siemens Energy（€50 涨至 €120）转向 2025 年 9 月建仓 Bloom Energy（\$65 涨至 \$345 后回落至 \$142，斩获 Oracle 最高 2.8 GW 协议及 Brookfield 从 \$5B 提至 \$25B 的融资承诺，营收指引从 2024 年 \$1.5B 升至今年约 \$4.5B）。
+- 通用机器人“ChatGPT 时刻”与 ASI 淘汰：2026 年 9 月 OpenAI GPT-6 Astra 在未做机器人微调下于 RoboDojo 仿真基准取得 29 分，11 月 Anthropic Claude Fable 5.2 取得 65 分，超过公开专用机器人模型最高 43 分，SALP 同步配置了 Anthropic 与 Physical Intelligence。在资产定价上，SALP 提出“投资 ASI、警惕仅多 AGI 空 ASI”：美国非金融企业 \$77T 总市值中仅 \$28T 为实体厂房设备库存、\$5T 为账面 IP，其余 \$44T 为表外人力资本与组织关系；一旦 ASI 普及，软件/外包、芯片设计 IP（NVDA SerDes、CUDA 护城河与新平台适配时间被 Claude 压缩至 3 天）、设备垄断（ASML）、药企专利乃至高实际利率下的长久期国债（被机器人 \$10k 资本开支替代 \$100k 年薪的高回报率推升真实利率）与黄金（小行星采矿远期预期）均面临估值重构，仅具备极短现金回本期（如存储 1 年内、现货算力 <2 年）或历史文化孤品（如蒙娜丽莎）可抵御全面淘汰。
+
+---
+
+### 二、事实纠偏与跨文冲突
+
+1. 研发加速的真实斜率（Letter 5 vs METR 11 周审计与 Anthropic S-1/A-3）：Letter 5 援引内部 Slack 投票称 Anthropic 研究员平均提速已达 12x 且正呈超指数增长，并称 Anthropic 在 S-1 中声明“可能即将达到（may imminently meet）”RSP 阈值（>2x 加速）。交叉核验 [METR 报告](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) 显示，METR 基于 AECI 基准测得 2025 年 10 月以来能力增速为此前基线的 1.9x（95% CI: 1.5–2.8x，替换链接函数敏感性区间 1.1–2.9x），团队主观估计约 2x（1.3–3x，约 80% 归因于内部 AI 使用），并明确警示 Slack 12x 个人主观提速不能等同于整体能力加速率，且 AI 尚未能在模型训练最核心环节做出高显著性的完全自主贡献；同时 [Anthropic S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 原文明确写明：公司系基于对“未来模型与整体进展速率的预期”判定已触发该 RSP 阈值（未基于当前已观测模型）。
+2. Anthropic“高盈利与自由现金流充沛”口径边界（Letter 5 vs S-1/A-3 法定报表）：Letter 5 称 Anthropic“利润极其丰厚（highly profitable）”且“正源源不断产生自由现金流（minting positive free cash flow）”。核对 [Anthropic S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 2026 年前 9 个月（9M 2026）法定报表：营收 \$33,242M、营收成本（Cost of revenue）\$4,812M，对应 85.5% 毛利率；总算力及基建支出 \$18,808M，扣除后剩余 43.4% 边际利润，与 SALP 测算的 85%–86% 推理毛利率及 42%–43% 含训练利润率基本吻合。但计入人力（\$4,863M）、销售营销（\$5,529M）与行政管理（\$5,302M）后，总营业费用达 \$34,502M，GAAP 营业亏损仍为 -\$1,260M（受可转债及 SAFE 公允价值变动 -\$94,324M 拖累，GAAP 净亏损达 -\$104,039M）；9M 2026 经营现金流为 +\$6,569M，扣除固定资产与租赁设备预付 \$2,880M（\$925M + \$1,955M）后约为 +\$3.69B，但其中包含 \$4,377M 应付及应计负债营运资金净流入，且公司账外存在 \$900.9B 算力采购与租赁承诺（未来 12 个月到期 \$70.7B、2030 年底前累计 \$451.6B），同期融资活动净流入达 \$110,735M。
+3. SpaceX 算力租约条款与 Q3“零杠杆”组合风险敞口（Letter 5 vs S-1/A-3 与 13F-HR）：Letter 5 脚注描述 SpaceX 向 Anthropic 出租 325k GPUs 合约月租 \$1.25B（约 \$3.50/kWh，10 月调价至 \$5.50/kWh）且双方可提前 90 天退出。而 [S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 披露，2026 年 5 月至 10 月与 SpaceX.AI LLC（原 X.AI LLC）签署及修订的多份协议上限高达 \$120.5B（延至 2029 年），在 2026 年 12 月全部容量交付后月度总支出约为 \$3.1B，且 90 天书面取消权系自 2027 年 1 月和 3 月起按各协议分别生效。另在基金端，Letter 5 强调 Q3 后全组合“全额自有资金支付、零融资杠杆”，但 [SEC Form 13F-HR](https://www.sec.gov/edgar/browse/?CIK=0002045724) 显示 Q3 末美股多头中 66.3%（\$1.045B）为非杠杆化但自带时间价值损耗（Theta/Vega）的看涨期权名义敞口，另有 27.9%（\$441.0M）集中于持股比例高达 21.1% 的低流动性正股 SharonAI（SHAZ），后者在 Q4 财报（\$9.9M 实际营收 vs \$26.9M 预期）后一度回撤约 60%，显露出非融资杠杆下的净值波动与流动性集中风险。
+
+---
+
+### 横向对比
+
+| 资产/产业环节 | 核心代表（一手档案提及） | RSI / 短周期现金回本机制 | ASI 长期淘汰与估值脆弱性 | SALP 2026 Q3–Q4 态度与动作 |
 | :--- | :--- | :--- | :--- | :--- |
-| 2024 Q4 | +5.9% (+4.5%) | — | +5.9% (+4.5%) | 2024-11-12 开始大额配置，建仓 SK Hynix 与电力基建 |
-| 2025 Q1 | -11.8% (-12.3%) | -11.8% (-12.3%) | -6.6% (-8.3%) | DeepSeek 冲击窗口逆势加仓 Anthropic（\$60B 估值首轮入场） |
-| 2025 Q2 | +81.3% (+67.2%) | +59.9% (+46.8%) | +69.3% (+53.3%) | 顶住卖空报告加仓存储；同期 Hynix 占公开多头达 41.9% 峰值 |
-| 2025 Q3 | +39.2% (+33.3%) | +122.6% (+95.6%) | +135.8% (+104.4%) | 建仓 Lumentum（LITE）与 Bloom Energy（BE） |
-| 2025 Q4 | +56.1% (+49.9%) | +247.5% (+193.3%) | +268.0% (+206.4%) | 10 月独占领投 Fluidstack \$7.5B A 轮；年初 NAV 跨过 \$4B |
-| 2026 Q1 | +48.7% (+38.6%) | +48.7% (+38.6%) | +447.3% (+324.7%) | ✅ 13F 核查：靠 \$8.46B 半导体 Put 哑铃对冲；季末清仓 Lumentum |
-| 2026 Q2 | +338.1% (+288.6%) | +551.5% (+438.7%) | +2,297.5% (+1,550.5%) | ✅ 13F 核查：撤掉全部 Put 并叠高倍杠杆，NAV 上半年增近 10 倍（约 90% 来自 P&L） |
-| 2026 Q3 | -67.0% (-65.0%) | +115.2% (+88.5%) | +691.9% (+477.6%) | 7 月单月净回撤 -67%，8–9 月微幅修复使 Q3 全季净亏 -65.0% |
+| 前沿基础模型实验室 | Anthropic（ANT IPO）、OpenAI | 推理毛利率 85%–86%，单 GW 收入 \$24B/年，靠 6 个月内新模型占 >80% 收入筑起寡头定价权 | RSI 复利拉大代差，但面临约 10% 事故触发监管停摆及潜在国有化尾部风险 | 第一大核心持仓；IPO 估值 9.3x 2027 卖方收入显著低估 |
+| 内存与闪存（HBM / DRAM / NAND） | SK Hynix、Micron、SanDisk、Kioxia | RL 与长上下文 KV Cache 受制于内存带宽（FLOPS 利用率 <5%），DRAM 4x 涨价可在 1–2 年内用现金流回购大比例市值 | 市场已按 1x 2027 盈利/PB 定价“2027 后永久衰退”，短久期现金回收对冲远期淘汰 | 极度不对称多头；Q3 通过 DRAM ETF 与 SNDK 看涨期权保留上行扭矩并清仓 MU 正股 |
+| 现货算力与垂直数据中心 | SpaceXAI、Fluidstack、Nebius、SharonAI | 现货租金从 \$1–2/kWh 升至 \$4.50–\$5.50/kWh，硬件回本周期压缩至 <1–2 年；ASIC 租约获 IG 信用背书 | 高度依赖需求端不发生全面监管关停；长期固定租金合约将错失现货涨价弹性 | 重仓私募 Fluidstack（\$21B 轮）及公募 NBIS 看涨期权、SHAZ 21.1% 股权 |
+| 高倍数软件、设计 IP 与长久期资产 | NVDA、ASML、Cloudflare、Palantir、长期国债 | 短期享受硬件/安全需求，但高估值折现依赖 2028 年后持续人力与 IP 护城河 | AI 自动编写芯片电路与软件集成直接击穿人力/IP/软件长久期 DCF 估值基础 | 7 月经历“AI 颠覆软件”空头挤压重创后已暂停单边做空，但维持结构性看空逻辑 |
 
-对照原信 Table 1（2024-11-12 至 2026-11-24）：同期 NVDA 累计仅 +5%（截至 6 月末 +35%）、NVDL -47%（+7%）、SMH +71%（+162%）、USD 两倍半导体 +16%（+194%），证明即使经历 7 月重挫，SALP 的「AI 阶段性押注序列」仍大幅跑赢单纯买入 AI Beta。
-
-1. ✅ 本工作台核查（7 月强平机制的完整微观过程）：原信 Part IIIa 披露，7 月初组合总 Delta 敞口约 1.6 倍多头对 1.0 倍空头（不含零风险箱式套利），风险约束仅校准至「DeepSeek 式」单日因子暴跌与「互联网泡沫破裂」40–50% 周级回撤；实际走势中，许多 AI 多头跌超 50%–60%，「空 Micron 对冲多 Hynix/Kioxia」仅跌 30% 对 -55%/-65%，极端下跌的标的反而恰是缺乏深价外 Put 保护的仓位；更致命的是空头端每亏 \$1 消耗超过 \$1 流动性（多头因期权 Gamma 仅消耗约 \$0.30 流动性），Cognizant、Workday 等「AI 颠覆空头」组合逆势暴涨 30%–50%。截至 7 月 22 日 MTD 已毛跌约 31%，随着卖掉高流动性仓位后残余空头流动性恶化及纽约交易传闻发酵，SALP 于 7 月 29/30 日大宗出清（对应 [WSJ/13F 复核](../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md) 披露向 Citadel 折价出售约 \$16B 公募组合），Q3 13F 正股骤缩 97.4% 至 \$533M，8 月公私比从 70% 公开 / 30% 私募被动翻转为 30% 公开 / 70% 私募，直至 11 月 Anthropic IPO 后才恢复常态（注：原信脚注 1 明确，基金大部分 Anthropic 一级仓位本身即由 H1 公募盈利再投资购入）。
-2. ✅ 本工作台核查（SEC 问询、配偶隔离与「保时捷 911」组织重构）：原信 Part IIIb 与 Appendix B 首次披露多项过去未见于媒体的机构化举措：（1）SEC 已就 7 月事件展开监管问询，SALP 称正全面配合；（2）Leopold 首次在信中直面合规冲突——其配偶在 Anthropic 员工不足百人时入职并现任 Dario Amodei 幕僚长（Chief of Staff），现由新任 CCO Kimberly Summe（前 Sequoia Capital Global Equities COO/GC/CCO）与 GC Jim Frolik 制定参照配偶就职隔离先例的合规方案，所有 Anthropic 交易必须由 CCO 事前审批（preclearance）；（3）团队已从 3 人扩编至 2026-11-18 的 28 人（投资 5 人、量化 4 人、财务运营 4 人、合规风控/法务/交易/财资/安全 6 人等，另正招募独立首席风险官 CRO 主持第二道防线风险委员会），核心新援包括 CFO Pat DeGraca（前 Freestone Grove / Two Sigma）、财资策略主管 Sven Khatri（前 Citadel 财资量化主管）、股票主管 Michael Wang（前 Avala / Point72）、经济学家 Zach Mazlish、期权策略师 Anjalie Kini（前 Morgan Stanley）与安全主管 David Pigott（前美国特勤局特工）；（4）组合自 7 月末起实行「全额付清、零主经纪商杠杆、暂停做空（仅保留期权最大损失抵押对冲）」，并已暂停接受新外部募资进入「dry dock」内修；（5）SALP 内部自建名曰 GRIMM 的多智能体研究系统，截至 2026-11-18 年化 Claude 支出已达 \$18M/年（占管理公司运营开支超 10%，人均约 \$600K+/年），过去 30 天主分支新增代码量飙升至 430 万–450 万行，自评投研分析提速 2–3 倍。
-
-### 二、RSI 启动、HPMA 范式与 2027 预测的逐条一手核查（Part I · METR · Anthropic S-1/A-3）
-
-![原论文 p.12 · Figure 2: The (historical) AI scaling loop of the past few years.](assets/auto_pdf_88120356_fig2.png)
-
-原信 Part I 以「旧金山认为明年失业 vs 华尔街认为 AI 泡沫破裂」切入，完整数据与公开一手信源核查如下：
-
-| 原信核心主张与精细数据（Part I） | 一手信源核查结果 | 核查结论（本工作台复核） |
-| :--- | :--- | :--- |
-| 实验室内部算力与遥测：Anthropic 员工目录价内部 token 支出月翻倍，4 月起超越不含 SBC 的人力成本，1–9 月暴涨 >250 倍；SALP 估算全口径人均月耗 \$2.2M（\$560K–\$7.6M）、交互式研究员人均 \$1.4M/月（OpenAI 为 \$380K/月）；Q3 内部消耗占 Anthropic 总算力约 13%（9 月 15 日达 16%，占全球 Claude 用量 >1/3）；8 月底智能体工时为人工 6.2 倍、研究员 19 倍（2 月 0.2 倍），OpenAI 为 8.0 个智能体工作日（5 月初 0.7）；Anthropic 单仓日合入峰值 30,401 次（9 月 9 日），研究员产出代码 >45 倍（OpenAI 约 5.1 倍），实验数仅 1.7–2 倍 | [Anthropic S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 确认 9M26 研发费用 \$19.24B 远超付费推理成本 \$4.81B，并披露内部目录价用量逾越人力开支；但 \$2.2M/月、13%/16% 内部算力占比与 OpenAI \$380K/月系 SALP 基于 S-1 与博客图形的三角推算，非直接审计数值 | ⚠️ 本工作台核查：原信清晰标注了目录价推算口径，且坦承实验算力受限导致「代码增 45–50 倍但实验数仅增 1.7–2 倍」，但内部遥测仍不可线性等同为净科研产出 |
-| 算法加速与 METR 审计：Dario Amodei 称 2025 秋提速 5%、今春 15–20%、9 月大幅加快；路演未标刻度图表显示预训练算力乘数呈超指数上弯；Slack 自评达 12 倍（每 3.4 个月翻倍）；METR 测得截至 10 月能力增速达基线 2 倍（80% 归因 AI）；S-1 更新称可能即将触及 RSP >2 倍阈值；SALP 估算当前算法加速 2–3 倍、整体 1.5–2 倍（年初 5% → 春 15–25% → 夏末 1.5 倍 → 年末 2 倍） | [METR 2026-11-05 报告](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) 直接证实 AECI 基准提速 1.9 倍（95% CI 1.5–2.8 倍）、主观估计 ~2 倍（80% 归因 AI）及 Slack 12 倍投票；[Anthropic S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 第 36 页亦确认触发 RSP 门槛 | ✅ 本工作台核查：1.9–2 倍加速与 RSP 触发均获一手确证，但 METR 明确警示当前仍属「AI 辅助」而非「完全自主」，且 Anthropic 删节了多数核心证据 |
-| HPMA 与千禧年数学突破：提出 2027 年从「虚拟实习生」跃迁至「高持久多智能体（HPMA / 虚拟部门）」（类似 SALP 内部 GRIMM 调度数百个 Claude 并由教练 Claude 协调）；并称 OpenAI 10,000 智能体蜂群解决 Navier-Stokes 问题，Claude 协助 Levent Alpöge 解决黎曼猜想（Riemann Hypothesis），实现「一月十年进展」；预计 2027 年 6 月/11 月 Claude 全自动完成 50%/95% 研发（AL5） | OpenAI 与 Anthropic 近期确有推进大规模科研智能体蜂群与代码自动化报道，且原信引用了 RoboDojo 与 Epoch 索引；但「解决 Navier-Stokes 与黎曼猜想两项千禧年难题」未附同行评议期刊链接或 Clay 数学研究所/独立数学界验证定论 | ❌ 本工作台核查：在缺乏同行评议与独立数学共同体核证前，将「解决黎曼猜想与 Navier-Stokes」作为 RSI 外推至 2027 年 95% 研发自动化的核心论据存在显著过度归因风险 |
-| 2027 万亿收入两条路径与 Pacing 情景：截至 2026-10 Anthropic ARR 达 \$81B（OpenAI 9 月末 \$50B，合计 \$136B），市场共识预期 Anthropic 2027 年底 ARR \$120B–\$200B（隐含 AI 进展放缓至 0.3–0.6 倍）；SALP 模型在「3 倍年（2–6 年进展、中位数 3 倍、年末瞬时增速 5.2 倍）」下给出 \$2T 扩散调整合计收入，两条抓手为（1）全球 \$30T 白领工资 2% 渗透 = \$600B（按编码 10% 渗透率 = \$3T）、（2）5 万人（占美国劳动力 0.03%）年消费 \$20M HPMA = \$1T；Pacing 情景下 Anthropic 2027 年底收入为「无节奏」\$1.2T / 「轻节奏」\$780B / 「重节奏」\$420B；同时点名德州新任民主党州长主张暂停数据中心审批、Bernie Sanders 提出 AI 禁令法案、白宫曾阻止 Claude Mythos 发布及中美「护栏」磋商 | [Anthropic S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 证实 9M26 营收 \$33.242B（26Q3 单季 \$16.96B，10 月 ARR ~\$81B），且披露「过去 6 个月内发布模型贡献 Q3 超 80% 营收」与「Pacing」政策倡导；但 5 万人人均 \$20M/年消费（对应外部买单 \$1T）将实验室内部算力目录价直接等同于企业现金支出，忽略了采购审批、合规审计与串行组织摩擦 | ❌ 本工作台推断：即使「3 倍进展年」部分兑现，企业端从「实验室内部目录价消耗」转化为「外部 \$600B–\$1T 现金付费」仍受组织吸收速度与监管 Pacing 约束，\$420B–\$780B 的 Pacing 区间已隐含极高商业化兑现率 |
-
-### 三、原文核心补全：Part II 与 Appendix A 投资序列全拆解（2030FY 摘要未覆盖部分）
-
-原信 Part II 与 Appendix A 占全篇逾四成篇幅，系统复盘了 SALP 自 2024 年 11 月以来的「押注序列」逻辑，是本次补齐英文原信的最大增量：
-
-1. ✅ Anthropic（Part IIa，最大私募持仓）：2025 年初以 \$60B 估值首次入场并跟投此后每一轮私募，至 IPO 发行价账面回报约 14.8 倍。SALP 总结三条逆向押注：人才流向（OpenAI 人才外流而 Anthropic 吸纳顶流）、产品范式从 Chatbot 切换至「虚拟同事」（让 ChatGPT 成为 OpenAI 的消费级包袱）、以及「模型层即应用层」带来的算力经济性跃升——按其核算，Anthropic 推理毛利率达 85%–86%（包括低端模型 Haiku 亦约 85%），计入训练与内部研发算力后利润率仍达 42%–43%（每总 GW 创造 \$24B 收入 vs \$14B 算力成本，单推理 GW 创收达 \$96B），近期新模型在一季度内即可数倍收回前季训练算力支出。针对市场三大担忧：模型靠「最后 6–12 个月领先窗口」垄断超 80% 营收且具低成本蒸馏防御力；S-1 披露的 \$900B 算力承诺在未来 12 个月仅到期 \$71B、至 2030 年均约 \$117B/年，且账面备考现金超 \$200B（仅次于 Berkshire Hathaway）；IPO 定价对应卖方 2027 预期收入约 9.3 倍（对比同期 Cloudflare 29 倍 / 34% 增速、Palantir 31 倍 / 63% 增速）。
-2. ✅ SK Hynix 与存储复合体（Part IIb，曾占公开多头 41.9%）：2024-11 于约 ₩180K（约 \$100B 市值、1 倍远期 P/B、较 Micron 折价 30%–50%）建仓。核心技术逻辑在于：RL 训练本质是「试错推理」，工作负载由 FLOPS 转向受限于显存带宽（GPU 利用率常低于 5%），且长上下文 Agent 令 KV Cache 指数膨胀，叠加 HBM 消耗传统 DRAM 晶圆比超 3:1，引爆存储供给刚性短缺。SALP 于 2025-03 及秋冬两次赴韩会见 CEO Kwak Noh-Jung，并亲自牵线促成 SK Hynix 与 Anthropic 的首次高管会晤，且于 2026-07 作为基石投资人认购 Hynix 美股 ADR IPO。Hynix 股价于 2026-06-22 冲至 ₩2.9M 峰值（16 倍）后随板块回调三分之二（存储股自高点跌 45%–80%，当前按 SALP 预测约 1 倍 2027E 市盈率与 1 倍 EOY27 P/B），但其单季营业利润已增 7 倍、年化运行率超 \$200B，且最新长协 LTA 已转为「设价格下限、不设价格上限」。
-3. ✅ 即期算力 Spot Compute（Part IIc）与 Fluidstack（Appendix A）：SALP 将每千瓦时算力产值（\$/kWh）类比为人脑时薪（1 台 H100 功耗约 1kW）：OpenAI 时期稳定在 \$1.2/kWh 总算力（\$2.4/kWh 推理），Anthropic 领跑后已跳升至 \$2.70/kWh 总算力与 \$11/kWh 推理算力，从而引爆「浮动利率」即期算力溢价（\$50K/kW 建造成本摊销约 \$1.2/kWh，在 \$5/kWh 短租下毛利率从长协 15% 跳升至 ~75%，一年内回本）。原信首次披露两笔标杆短租口径：SpaceX 于 2026-05 向 Anthropic 出租约 325k GPU（\$1.25B/月，估算 ~\$3.50/kWh，10 月重定价至 ~\$5.50/kWh）及 2026-06 向 Google 出租约 110k GPU（\$920M/月，~\$5.50/kWh），虽名义至 2029 年但双方均享 90 天退出条款；Nebius 与 Meta 签 \$12B 承诺 + \$15B 可要求兜底协议并开展 \$40–50M/MW-年（~\$4.50–5.50/kWh）短租；Sharon AI（SHAZ）获 Nvidia AICP 6 年 40,000 GPU 最低 \$4.9B（~\$1.30/kWh）兜底且五五分成上行收益，SALP 在其 6 月公告大跌 13% 后领投股权（与 Q3 13F 持股 21.1% 印证）。私募端，SALP 于 2025-10 独占领投 Fluidstack \$7.5B A 轮、2026 春联合 Jane Street 领投 \$21B B 轮，后者 TPU 部署较 GCP 快 62%–73%、在凤凰城建 100 万平方英尺模块化工厂并获 Google/Meta/Anthropic/美国国防部大单，目标单 GW 创造 \$10B–30B 股权价值。
-4. ⚠️ 通用机器人「ChatGPT 时刻」（Part IId）与功率/光互连案例（Appendix A）：原信披露 OpenAI GPT-6 Astra（2026-09）未做机器人微调即在 RoboDojo 拿 29 分、Anthropic Claude Fable 5.2（2026-11）拿 65 分，OpenAI 已解散专职机器人团队并入通用大模型，SALP 于 2026 春小额投资 Physical Intelligence。公开股方面，Lumentum（LITE）因光互连 Scale-up 逻辑在 2025-Q3 建仓并于 2026-Q1 末随 Nvidia \$2B 投资与 Rubin Ultra 落地后清仓；Siemens Energy（€50 持有至 €120）于 2026 年初清仓；Bloom Energy（BE）于 2025-09 以 ~\$65 建仓（高见 \$345，撰写时 \$142），2026-05 起随估值兑现大幅减持，仅指出其获 Oracle 2.8GW 协议与 Brookfield \$25B 融资额度（2026 年营收指引 ~\$4.5B）。
-5. ⚠️ 押注 ASI 而非 AGI——存量资产「\$500T 毁灭清单」（Part IIe）：Leopold 提出全篇最具争议的资产定价论断——全球正在经历 >\$500T 财富创造与 ~\$500T 存量财富毁灭（美国非金融企业 \$77T 市值中仅 \$28T 为有形资产，\$44T 系将被超人智能迅速贬值的人力资本、IP 与客户关系；标普 500 P/B 达 5.5 倍远超历史 1–2 倍）。即便公认的「AI 赢家」亦面临 DCF 久期被腰斩风险：点名 NVDA（OpenAI 9 个月流片 Jalapeno 芯片并重写 AMD GPU 电路；Anthropic 首席算力官 Tom Brown 披露 Claude 仅用 3 天几乎无人工干预即跑通 AMD 平台，削弱 CUDA 护城河）、AVGO/AMD/ASML（极紫外光刻机最终亦将被 ASI 重构设计）、Eli Lilly（专利药被超人生物研发绕过）、Apple/Microsoft/SpaceX/TSLA，甚至 TSMC（若不趁窗口期激进提价收回资本，后续亦面临机器人建厂冲击）与长久期美债（实际利率因高资本回报率飙升而崩塌）。在该框架下，唯有「能在技术过时前数年内以现金收回多倍市值的紧缺实物/周期资产」（存储、即期算力）或「历史文化孤品（蒙娜丽莎）」具备长期防御性。
+---
 
 ### 核心观点
-- ==观点==：167 页原信完整揭示了 Situational Awareness LP 并非单纯的「高杠杆多头赌徒」，而是一家以「算法进度与算力物理瓶颈」为自上而下锚点、极度擅长切入产业链早期错配（SK Hynix 1x P/B、Anthropic \$60B、Fluidstack \$7.5B、即期算力 \$/kWh 重定价）的 Crossover 基金；其 2026 年 7 月的实质溃败源于组织成熟度与风控模型严重滞后于 10 倍膨胀的资金规模及做空流动性错配，而非产业判断失误。但在投资端，从「AI 辅助研发加速 2 倍（METR 实证）」跳向「2027 年实验室年化收入破 \$1T 且 95% 研发自动化、存量科技龙头 DCF 几年内归零」，把技术奇点时间线压缩得过于激进，低估了监管 Pacing、企业采购组织摩擦与硬科技制造折旧周期的缓冲效应。
+
+- ==观点==：本工作台推断，Situational Awareness LP 的投资框架已从早期“算力外推”演进为“短现金回本期优先于长久期护城河”的极端久期压缩策略——在 2027 年 AI 进展速率究竟是按实验室内部推断实现 2x–3x 加速还是按公开市场隐含定价放缓至 0.3x–0.6x 揭晓前，该基金通过剥离主经纪商融资杠杆与空头敞口、并将公募博弈全面切换为全额预付看涨期权，有效消除了类似 2026 年 7 月被强平清盘的生存风险，但其“Anthropic 高盈利”与“12x 内部研发提速”的叙事明显超前于 S-1/A-3 披露的 GAAP 营业亏损（-\$1.26B）及 METR 实测的 1.9x 能力增速，且 Q3 集中于低流动性 SHAZ（21.1% 股权）与期权时间损耗（\$1.045B 名义敞口）的仓位结构将在 2026 年底至 2027 年初继续放大净值剧烈波动。
 
 ---
 

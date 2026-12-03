@@ -25,44 +25,54 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 深度拆解与复核
 
-- ==InSpatio 具身数据 Token 工厂是什么（核心定义）==：空间智能公司 [InSpatio](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md)（影溯）提出的实景转仿真数据管线，组合前馈式 3D 高斯泼溅框架 `QuerySplat`、实时生成式单帧世界模型 `InSpatio-WorldFM` 与对象级场景拆分器 `Topos`，旨在将视频、多图或 LiDAR 快速重建为可编辑具身场景。该方案试图缓解纯 3D 美术人工建模高耗时及互联网缺乏 3D 物理交互数据存量的行业瓶颈。
-- 背景与归属：研发主体为 [InSpatio](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md)（创始人章国锋为浙大 CAD&CG 教授、前商汤首席科学家，联合创始人刘浩敏为前商汤研究总监）；触发稿为 2026-11-02 公众号“智东西”的杭州数采中心商业落地报道（服务于订单与政企标杆形象建设），本条目对照 InSpatio 中英文官网与 `arXiv:2603.11911v3`、`arXiv:2608.01186v1` 两篇论文原文做核查。
-- 核心实证与边界：公开论文证实了团队在 3D 视觉渲染与几何重建上的工程能力（`QuerySplat` 在 DL3DV 基准超越最优无位姿基线 +2.30 dB PSNR、4 视角重建耗时 0.949 秒；`WorldFM` 在 H 系列 GPU 达 25 FPS），但真实科研产出不含刚体/柔体弹性、摩擦阻尼系数与惯量等物理接触力学实测标定，论文第 4.1 节亦直白列出 `WorldFM` 存在动态内容弱、运动边界受限与帧间交互闪烁（jitter）三项缺陷。商业宣称方面，媒体报道的“单月产 100 万小时仿真数据、成本压至传统真机遥操作 1/10”、L1/L2/L3 交付基准与 15 分钟重建指标，截至本轮核查在 InSpatio 官方文档及公开论文中均无实测验收数据背书。
+### 核心定义、背景归属与实证边界
 
-#### 一、口径与利益披露及「Topos + WorldFM + QuerySplat」全栈架构
+- ==InSpatio（影溯）3D 世界模型与空间仿真技术栈是什么（核心定义）==：InSpatio 是一套面向空间智能（Spatial Intelligence）与具身 AI 仿真的三维基础设施（Infrastructure），通过逐帧条件扩散模型（Diffusion Models）与蒸馏框架（InSpatio-WorldFM）、几何与外观双分支解耦的无位姿前馈 3D Gaussian Splatting 框架（QuerySplat）以及可交互与可仿真（Interactive & Simulatable）的对象级世界模拟器（Topos），将单目/多目图像、视频、LiDAR 与无人机航拍数据转化为低延迟、可编辑的三维空间环境，旨在缓解 3D 训练数据稀缺及视频扩散世界模型交互延迟高、长程几何漂移的瓶颈。
+- 背景与归属：主体为 InSpatio（影溯），官网强调研发融合 Generative AI、Diffusion Models、Computer Graphics 与 3D 视觉跨学科人才（Interdisciplinary Talent）；创始人章国锋（Guofeng Zhang）为浙江大学（ZJU）CAD&CG 国家重点实验室（State Key Laboratory）教授（Professor）、国家杰青（National Outstanding Youth Scholar）、ISMAR 最佳论文奖（ISMAR Best Paper Award）及全国百篇优博（National Excellent Doctoral Dissertation）获得者，并曾任商汤科技（SenseTime）首席科学家（Chief Scientist），主导 SenseMARS Mixed Reality Platform 研发与百余商业场景部署；联合创始人刘浩敏（Haomin Liu）获 ZJU 博士学位，曾任 SenseTime 研究总监（Research Director），在 Apple ARKit 与 Google ARCore 推出前数年研发出全球首个商用移动 SLAM 方案，并主导商汤 3D 生成基座模型 StarGen。核心研发团队汇集 ZJU CAD&CG、SenseTime 3D 视觉与混合现实团队及来自清华大学（Tsinghua University）、北京大学（Peking University）、牛津大学（Oxford）与剑桥大学（Cambridge）等海内外高校成员，其中 QuerySplat 论文由 InSpatio Research 与北京航空航天大学虚拟现实技术与系统全国重点实验室、ZJU CAD&CG 联合署名。
+- 核心实证与边界：现有实证集中在渲染帧率与新视角合成指标——[InSpatio-WorldFM](https://arxiv.org/abs/2603.11911) 在 512×512 分辨率下经 2 步 DMD 蒸馏后在单张 H 系列 GPU 达约 25 FPS、在消费级 RTX 4090 达 10 FPS；[InSpatio-World 1.0](https://www.inspatio.com/models/world)（1.3B 参数）在 2026 年 7 月 9 日口径的 WorldScore-Dynamic 实时向榜单居首并在单 GPU 达 24 FPS（官网明确说明该分数仅属 1.0，不代表 1.5）；[QuerySplat](https://arxiv.org/abs/2608.01186) 在 DL3DV-Evaluation 基准上无需相机位姿即实现较最优无位姿基线平均 +2.30 dB PSNR 提升，在单张 NVIDIA H200 上 4 视角推理耗时 0.949 秒（峰值显存 9.436 GiB）。技术与商业边界同样明确：InSpatio-WorldFM §4.1 自述存在动态内容薄弱、依赖离线多视角/全景模型导致的在线运动边界、以及无帧间时序约束造成的交互帧抖动；QuerySplat 扩至 300 视角时单次前向推理增至 255.725 秒（40.773 GiB）且受固定查询数量预算限制；[Topos](https://www.inspatio.com/blog/introducing-topos) 仍处 Beta / Early Access 阶段，官网仅展示对象分割与基础碰撞属性规划，公开资料均未披露摩擦系数、可变形阻尼与关节惯量校准验证报告，亦未披露具身数采工厂产能、单位小时成本核算、分级验收标准及真机策略迁移（Sim-to-Real）成功率对比实验。
 
-- 口径与利益披露：触发来稿为公众号「智东西」2026-11-02 发布的杭州具身仿真数采中心落地报道，背景依托大语言模型吃光互联网文本与特斯拉依靠车端影子模式（Shadow Mode）采集百万车真实数据、对比行业过去两年真机加第一视角（EGO）累计仅数百万小时数据及调用如 GPT-6 Astra 驱动 Blender 反复渲染建模成本过高的痛点. 影溯此举商业意图明确：以「1/10 成本月产百万小时物理 Token 工厂」建立商业订单与政企数采中心标杆形象.
-- 官方一手技术栈真实版图：
-  - 创始团队血统（about 页面核实）：创始人章国锋（Guofeng Zhang，浙江大学 CAD&CG 国家重点实验室教授、前商汤科技首席科学家、SenseMARS 混合现实平台负责人）与联合创始人刘浩敏（Haomin Liu，浙大博士、前商汤科技研究总监、移动端 SLAM 先驱及商汤 3D 基础模型 StarGen 负责人），核心工程师集聚浙大 CAD&CG 与商汤 3D 团队，决定其底层基因长于空间计算与 3D 视觉渲染，而非机器人动力学控制.
-  - 三项已开源/可验证核心引擎：
-    - InSpatio-WorldFM（2026-03-04 发布 / arXiv:2603.11911v3）：抛弃自回归视频窗慢生成范式，采用实时生成式单帧模型加两步 DMD 蒸馏（t_mid = 200），在 512x512 分辨率下于 H 系列 GPU 跑出 25 FPS、RTX 4090 跑出 10 FPS 实时空间推理.
-    - QuerySplat（2026-08-02 发布 / arXiv:2608.01186v1，联合北航与浙大 CAD&CG）：前馈式无位姿（pose-free）非像素对齐 3D 高斯泼溅框架，构建于 VGGT-Omega 基座之上并将几何先验与外观解耦，在 DL3DV 基准上较最优无位姿方法提高 +2.30 dB PSNR（较有位姿方法提高 +1.04 dB）；H200 上 4 视角前向重建仅耗时 0.949 秒、显存峰值 9.436 GiB（增至 300 视角时耗时 255.725 秒、显存 40.773 GiB）.
-    - InSpatio-World 1.5 与 Topos（2026-06-18 宣布 Beta）：World 1.0 基座参数规模 1.3B（24 FPS 实时探索，曾列 2026-07-09 WorldScore-Dynamic 实时向榜单第一）；Topos 瞄准把单图、多图、视频、LiDAR、无人机航拍自动转成对象级分割、几何对齐并可挂载基础物理碰撞属性的可编辑世界.
+> 口径与利益披露：本导读全部事实与数据均核自 [InSpatio 官网](https://www.inspatio.com/)（含 [关于页](https://www.inspatio.com/about)、[Topos 博客](https://www.inspatio.com/blog/introducing-topos)、[InSpatio-World 1.5 说明页](https://www.inspatio.com/models/world)、[Topos-Lite 开源研究页](https://topos-lite.inspatio.com/opensource.html)）及机构团队署名的 arXiv 预印本（[arXiv:2603.11911v3](https://arxiv.org/abs/2603.11911)、[arXiv:2608.01186v1](https://arxiv.org/abs/2608.01186)），属研发主体自披露的技术白皮书、开源代码说明与自测基准结果，尚缺乏独立第三方物理仿真审计与下游机器人本体真机评测对照。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: Examples of generated worlds across diverse styles, including photorealisti…](assets/auto_pdf_a8da6d72_fig1.webp)
+![原论文 p.3 · Figure 2: Overview. In the offline stage, a multi-view-consistent model generates pla…](assets/auto_pdf_a8da6d72_fig2.webp)
+![原论文 p.5 · Figure 3: The pipeline of InSpatio-WorldFM. The left part illustrates the conditional…](assets/auto_pdf_a8da6d72_fig3.webp)
+![原论文 p.8 · Figure 4: Qualitative results of teacher model.](assets/auto_pdf_a8da6d72_fig4.webp)
+![原论文 p.9 · Figure 5: Qualitative results of InSpatio-WorldFM.](assets/auto_pdf_a8da6d72_fig5.webp)
+![原论文 p.10 · Figure 6: Qualitative results of InSpatio-WorldFM.](assets/auto_pdf_a8da6d72_fig6.webp)
+![原论文 p.11 · Figure 7: Qualitative results of InSpatio-WorldFM.](assets/auto_pdf_a8da6d72_fig7.webp)
+![原论文 p.12 · Figure 8: Qualitative results of InSpatio-WorldFM. Across observations at varying vi…](assets/auto_pdf_a8da6d72_fig8.webp)
+<!-- primary-visual-gallery:end -->
 
-- ❌ 「100 万小时/月、1/10 成本、15 分钟重建」商业宣传无一手白皮书或客户验证（本工作台核查）：本轮通检 InSpatio 中英文官网主站、Research & Insights、Topos 博客及开源页（topos-lite），==完全未见「10 月 30 日杭州数采中心」「单月 100 万小时仿真产量」「真机 1/10 单条综合成本」「15 分钟完成扫描、数小时生成 L1/L2/L3 级别场景」等核心商业宣称的公开文档或客户测算口径==. 当把物理动作空间里的单一视频轨迹在未校验材质属性的 3DGS 空间里批处理随机化扩展上百万倍时，其产物在数量上虽为「百万小时视频/仿真」，但究竟属于真实力学有效 Token 还是视觉背景增强样本，缺少可比基准验证.
-- ✅ 论文原文 §4.1 亲承三大局限揭开视觉世界模型的 Real2Sim Gap 真相（本工作台核查）：抓取 arXiv:2603.11911v3 全文第 4.1 节 Limitations，作者团队主动列出了 InSpatio-WorldFM 目前无法掩盖的三大瓶颈——（1）受限于框架与多视角一致性训练样本匮乏，动态物体内容生成质量与稳定性偏弱（weak dynamic content）；（2）历史空间记忆强依赖离线高算力全景或多视角先验，在线交互推理必然产生狭窄运动边界（limited motion boundary）；（3）单帧逐生成架构因缺少跨连续帧的时序强约束，交互过程出现肉眼可见帧间抖动（noticeable frame jitter）. 更关键的是，QuerySplat（0.949 s 建出视觉与静态高斯几何）解决的是「房间和桌椅长什么样」，并不能直接给出桌面静摩擦系数、瓶中液体晃动刚度或铰链阻尼矩阵——在无真实力触测验闭合情况下强行缩小视觉 Real2Sim Gap，反而可能放大动力学接触偏差.
-- ⚠️ 学术计算资源扩张曲线暴露大规模复杂现场的算力吞吐上限（本工作台推算）：QuerySplat 表 14 实测数据显示，随着输入稀疏相机视角从 4 张增至 300 张（对应大仓或复杂公寓完整扫描级别），H200 单 GPU 推理耗时从 0.949 秒非线性暴增至 255.725 秒（约 4.3 分钟），峰值显存逼近 40.773 GiB，若进一步叠加 TTO20 / TTO50 测试时优化还将成倍延长耗时；若还需给每个分离出的实体挂载刚体/柔体碰撞网格与动力学解算并行跑满百万小时月产，后端 GPU 算力消耗绝非微信稿轻描淡写的纯低成本流水线.
+### 一、核心机制与关键数据
 
-#### 三、赛道横向对比与定位
+1. 逐帧生成世界模型架构：[InSpatio-WorldFM](https://arxiv.org/abs/2603.11911)（2026-03-04 发布、2026-05-06 更新 v3）采用逐帧独立推理的 Frame Model 范式替代依赖时间窗口双向注意力的视频扩散模型，以降低交互延迟并抑制长程结构漂移。
+   - 三阶段训练管线：Stage I 选用兼顾生成质量与吞吐效率的 PixArt-Sigma（Diffusion Transformer）作图像先验基座；Stage II 中间训练在宽度维度将目标噪声潜变量、目标视角点云投影渲染（显式 3D 锚点）与最近参考帧（隐式神经记忆）直接拼接，全部通过自注意力层交互，并采用 Projected Relative Positional Encoding（PRoPE）将相机投影矩阵直接注入注意力 Query 与 Key/Value 的线性变换（结合 2D 旋转位置编码），论文比较表明其收敛速度与视角控制稳定性优于加性 Plücker 射线嵌入与纯 MLP 参数注入；Stage III 后训练采用 Distribution Matching Distillation（DMD）压缩采样步数。
+   - 合成数据（Synthetic Data）与 2 步蒸馏关键参数：真实视频训练样本（DL3DV、RealEstate10K 与自采视频）按 16 帧片段抽样，由 MapAnything 估计相机位姿与深度，以 4 帧构建全局点云锚点、12 帧作目标监督，并叠加噪声调度偏置（提升高噪步采样权重）、渐进式条件注入与随机锚点遮蔽以防模型退化为纯点云依赖；针对前馈深度与位姿估计误差，团队通过 Unreal Engine（UE）生成带碰撞回避与精确真值轨迹的 Synthetic Data 进行受限步数微调（控制暴露步数以避免损伤自然图像纹理先验）。DMD 蒸馏实测 2 步去噪锐度与纹理显著优于 1 步，在 1000 步调度下取中间时间步 t_mid = 200 平衡粗几何恢复与细节精修。
+   - 实测吞吐与论文自述缺陷：结合 KV-cache 管理与 VAE latent 缓存，512×512 分辨率下在单张 H 系列 GPU 达约 25 FPS，在 RTX 4090 上以低显存占用运行达 10 FPS。论文 §4.1 明确列举三项当前约束：（a）训练数据与帧模型动态内容有限，动态场景生成稳定性不足；（b）历史记忆依赖计算开销较大的离线多视角或全景图模型，限制在线推理扩展范围并形成运动边界；（c）逐帧独立推理缺乏相邻帧时序约束，交互漫游时存在可见帧抖动。
 
-| 对照公司 | 核心路线与主攻环节 | 一手公开技术与物理仿真可信度 | 商业抓地力与最大技术瓶颈 |
-| :--- | :--- | :--- | :--- |
-| [InSpatio](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md)（影溯） | 无位姿前馈 3DGS（QuerySplat）+ 实时帧渲染（WorldFM）+ Topos 对象拆分 | 两篇公开 arXiv（+2.30 dB PSNR / 25 FPS），但 3DGS 与帧生成均缺物理接触动力学标定数据 | 强 3D 视觉出身，杭州数采百万小时及 1/10 成本尚未经公开数据/审计验证，具帧间 jitter 与弱动态短板 |
-| [光轮智能（Lightwheel）](../entities/companies/光轮智能（Lightwheel）.md) | 物理优先 SimReady 资产库 + 物理实验室实测校准 + Newton 柔体引擎对接 | 自建实验室真实测算材质密度、刚度与可微摩擦，将真机校准耦合回仿真资产树 | 已被头部机器人厂作为真机合规仿真供给源采纳；相对纯视觉重建资产生产人工精修更重、单资产周期更长 |
-| [World Labs](../entities/companies/World%20Labs.md) | 空间生成大模型与交互 3D 环境（Marble） | 聚焦消费内容、设计工具与大尺度一致空间生成，谨慎克制向工业精密力学做单步跨界声明 | 高估值空间生成龙头，商业转化侧重空间内容引擎而非直接兜售百万小时机器人操作合规仿真 |
-| [Machenta](./Machenta%20即时机器人学习%20VDA%20架构与实测基准复核：0%20真实像素预训练，单次示范成功率%2098%25–100%25.md) | 0 真实像素纯程序化域随机化合成仿真训练，单次示范微调部署 | 直接公开了 VDA 在真机灵巧操作基准下的 98%–100% 单次示范执行表现，跳过「伪真景 3DGS」 | 无需实景扫描，直接用物理引擎保证接触几何与域泛化；挑战在于复杂长程开放世界泛化仍需真实语义 |
+2. 多模态时空演进：[InSpatio-World 1.0 至 1.5](https://www.inspatio.com/models/world) 围绕「下一视角预测（Next-View Prediction）」扩展输入形态与探索空间。
+   - 版本差异与基准口径：1.0 版本（1.3B 参数）通过 State-Anchored World Modeling 从参考视频生成可探索的动态 4D 世界，在 2026 年 7 月 9 日更新的 WorldScore-Dynamic 排行榜中位列实时方法第一、单 GPU 24 FPS（官网专门注明该指标仅适用于 1.0，不作 1.5 的性能声明）。
+   - 1.5 版本扩展：支持单图、图像集、全景图与视频四种输入，面向更大幅度视角变化下的场景漫游与同步图像子弹时间（bullet-time）轨迹生成，代码权重已发布于 HuggingFace（inspatio/world-1.5）。
 
-从本质看，光轮智能走「先把每个物体的力学属性与 Newton 物理引擎校准好再缩放资产数量」的重工业路径，Machenta 走「抛开逼真视觉像素直接用程序化刚/柔体接触碰撞做真机闭路泛化」，而 InSpatio 试图以视觉重建算法（3DGS/帧扩散）逆向攻入机器人仿真数采赛道. 如果仅提供房间级静态几何漫游背景，它对移动导航（VLN）确实大幅降低了布景成本；但若用来支撑灵巧手操作策略预训练，未经物理测定的视觉网格数量级扩张只会形成系统性动力学失真放大器.
+3. 无位姿前馈 3DGS 重建：[QuerySplat](https://arxiv.org/abs/2608.01186)（2026-08-02 发布，原创实现以 Apache 2.0 协议开源于 [Topos-Lite 开源研究页](https://topos-lite.inspatio.com/opensource.html)）针对像素对齐范式绑定相机射线导致的重影冗余，以及早期查询方案（如 TokenGS）将几何与外观纠缠在同一查询中造成的模糊与依赖精确位姿问题，提出属性解耦的双分支解码器。
+   - 双分支解耦与早阶段正则：输入裁剪至 512×512 的无标定图像后，采用冻结的预训练视觉几何模型 VGGT-Omega（融合第 4、11、17、23 层特征）构建自校准统一坐标系；几何分支（12 层 Transformer、2048 维、16 注意力头）专注聚合全局跨视角结构并预测空间属性，外观分支（6 层 Transformer）独立读取 RGB 与 Plücker 射线记忆以恢复高频纹理，各查询预测 64 个一阶球谐函数高斯原语（尺度上限 0.075）。训练仅在 DL3DV 数据集上进行（64 张 NVIDIA A800、BF16 混合精度、全局 batch 64），前 20K 步启用退火的 Chamfer 距离与不透明度下限正则，100K 步后引入 LPIPS 感知损失，并在 300K 步基础训练（1,024 查询、4 视角）后按每次 30K 步渐进倍增至 8,192 查询（2–12 视角）。
+   - 量化基准与视角扩展开销：在独立于 DL3DV-10K 的 DL3DV-Evaluation 基准上（2、4、12 视角各有大/中/小三个采样间距子集、每子集 300 例，无测试时优化 TTO），QuerySplat 插值平均 PSNR 在 2/4/12 视角分别为 21.3888 dB、24.5765 dB 与 23.7005 dB，较最优无位姿基线 YoNoSplat（19.1675 / 21.9644 / 21.6323 dB）平均高出 2.30 dB，较各视角最优有位姿基线平均高出 1.04 dB；消融显示改为单分支查询融合时 4 视角基础阶段 PSNR 由 22.8963 dB 降至 20.9161 dB。在单张 NVIDIA H200（8,192 查询、5 次前向平均）基准中，4 视角总推理耗时 0.949 秒、峰值显存 9.436 GiB；12 视角耗时 1.890 秒、显存 10.064 GiB；当输入扩至 100 视角与 300 视角时，总耗时分别增至 33.645 秒（22.588 GiB）与 255.725 秒（40.773 GiB），其中 VGGT-Omega 特征聚合耗时由 0.242 秒跃升至 246.115 秒，成为大视角重建的主要计算瓶颈；同时论文附录 A 指出固定查询预算会限制超大或高度复杂场景的表征充分度，需后续探索分块融合方案。
+
+4. 对象级交互仿真产品形态：[Topos](https://www.inspatio.com/blog/introducing-topos)（2026-06-18 发布博客）定位为面向 3D 世界生成、实景重建与具身仿真的世界模拟器。模型接收单图、多图、视频、LiDAR 与无人机航拍数据，生成室内、仓库、园区及户外街区等三维环境，并自动执行对象级单体化分割与空间对齐，使桌椅、墙面、地面、设备与障碍物可独立编辑、替换，并规划赋予碰撞、可移动与可接触属性以服务导航、避障、VR 沉浸体验与操作训练，支持浏览器端轻量化运行。当前产品处于 Early Access / BETA 测试申请阶段，尚未公布物理引擎底层参数精度与硬件接口细节。
+
+### 横向对比
+
+| 系统/模型 | 定位与输入形态 | 核心技术路径 | 已公开实测指标 | 已披露限制与边界 |
+| :--- | :--- | :--- | :--- | :--- |
+| [InSpatio-WorldFM](https://arxiv.org/abs/2603.11911) | 开源实时生成帧模型；参考图与目标相机位姿 | PixArt-Sigma + PRoPE + 显隐混合空间记忆 + UE 合成微调 + 2 步 DMD（t_mid=200） | 512×512 下单张 H 卡约 25 FPS，RTX 4090 达 10 FPS | 动态生成弱、依赖离线记忆存在运动边界、缺时序约束有帧抖动 |
+| [InSpatio-World 1.0 / 1.5](https://www.inspatio.com/models/world) | 空间智能下一视角世界模型；1.5 支持单图/图集/全景/视频 | 1.0 采用 State-Anchored World Modeling 构建动态 4D 世界；1.5 扩展输入与视角跨度 | 1.0（1.3B 参数）单 GPU 24 FPS，WorldScore-Dynamic 实时向第一（2026-07-09） | 24 FPS 与榜单第一仅归属 1.0，1.5 尚未披露独立量化评测表 |
+| [QuerySplat](https://arxiv.org/abs/2608.01186) | 无位姿前馈 3DGS 重建；任意视角未标定图像 | 冻结 VGGT-Omega 先验 + 几何/外观双分支查询解码 + 渐进扩至 8,192 查询 | DL3DV 均值超最优无位姿基线 +2.30 dB；H200 上 4 视角 0.949 秒 / 9.436 GiB | 300 视角聚合耗时 246.115 秒（总 255.725 秒），固定查询数受限超大场景 |
+| [Topos](https://www.inspatio.com/blog/introducing-topos) | 对象级交互 3D 世界模拟器；单/多图、视频、LiDAR、无人机 | 场景重建生成 + 对象单体化分割对齐 + 碰撞/可移动/可接触属性 | 官网提供 Wood/Garden/Plantroom/Cyberpunk 等浏览器端交互演示 | 处 Beta 阶段，缺摩擦系数、柔性形变与关节惯量校准及 Sim-to-Real 实验 |
 
 ### 核心观点
 
-![原论文 p.1 · Figure 1: Examples of generated worlds across diverse styles, including photorealisti…](assets/auto_pdf_a8da6d72_fig1.png)
-
-![原论文 p.3 · Figure 2: Overview. In the offline stage, a multi-view-consistent model generates pla…](assets/auto_pdf_a8da6d72_fig2.png)
-
-- ==观点==：==InSpatio（影溯）凭借浙大 CAD&CG 与商汤 StarGen 背景在无位姿 3DGS（QuerySplat）与实时生成帧（WorldFM）领域交付了扎实的可复现学术基准，但将「视觉 3D 重建」等同于「真机等效具身 Token 工厂」存在根本物理维度跨越==；在论文已公开承认动态内容弱、帧间闪烁与缺乏接触力/惯量真实校准的当下，「月产 100 万小时仿真、1/10 成本」尚停留在未见白皮书与下游真机消融验证的商业口号阶段，仅靠放视觉环境规模无法替代物理交互训练的真实含金量.
+- ==观点==：本工作台推断，InSpatio 在「低延迟实时帧渲染（WorldFM 10–25 FPS）」与「无位姿稀疏视角快速 3DGS 重建（QuerySplat 4 视角 0.949 秒）」两项底层视觉能力上已给出清晰且可复现的学术验证，但其当前技术栈的直接产出重心仍是高保真三维场景资产与视觉漫游底座；从视觉级 3D 重建跨越到可替代真机遥操作数采的具身仿真基础设施，中间仍横亘着物理动力学参数校准（接触摩擦、柔性形变与关节惯量）、长程动态交互稳定性（克服 WorldFM 帧抖动与离线记忆边界）以及大场景扩展开销（QuerySplat 百视角聚合瓶颈）三道尚未公开实证的工程关卡，后续判断应锚定 Topos Beta 测试中的物理引擎校验数据与第三方本体厂商的真机迁移对比实验。
 
 ---
 

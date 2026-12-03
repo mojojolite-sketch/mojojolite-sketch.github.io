@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 459" width="960" height="459" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="459" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">阵营一：模型与数采方 vs 阵营二：全栈垂直部署方 vs 阵营三：古典自动化升级方</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="301" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">阵营一：模型与数采方</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">代表主体</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Physical Intelligence、Skild、Generalist；</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">Mecka、XDOF、Micro1、Mercor、Scale AI</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">核心切入假设</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">27 万至 50 万+ 小时数据与算力缩放驱动泛化</text>
+  <line x1="50.0" y1="253" x2="303.3" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">关键量化实证</text>
+  <text x="50.0" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">累计融资超 $60B；GEN-1.5 零样本 60%、5 分钟</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">数据超 80%</text>
+  <line x1="50.0" y1="321" x2="303.3" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">主要商业边界</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">缺乏单一站点 WMS 联调、合规保险与夜间维保</text>
+  <text x="50.0" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">能力</text>
+  <rect x="337.3" y="96" width="285.3" height="301" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">阵营二：全栈垂直部署方</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">代表主体</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Watney、Bedrock、Ultra、Foundry</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">核心切入假设</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">现场接管 95% 至 99.999% 的长尾异常与安全认</text>
+  <text x="353.3" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">证</text>
+  <line x1="353.3" y1="253" x2="606.7" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">关键量化实证</text>
+  <text x="353.3" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">Ultra 现场自主率 70% 升至 90%+；Bedrock 随</text>
+  <text x="353.3" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">车 1 年后无人化</text>
+  <line x1="353.3" y1="321" x2="606.7" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">主要商业边界</text>
+  <text x="353.3" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">早期单位经济账未平，需承担重运营与人工兜底</text>
+  <text x="353.3" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">成本</text>
+  <rect x="640.7" y="96" width="285.3" height="301" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">阵营三：古典自动化升级方</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">代表主体</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Locus Robotics（Scale VP 组合）</text>
+  <line x1="656.7" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">核心切入假设</text>
+  <text x="656.7" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">先按既有预算交付正 ROI 环节，再渐进加载模型</text>
+  <line x1="656.7" y1="237" x2="910.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">关键量化实证</text>
+  <text x="656.7" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">DHL 单小时 78 件升至约 150 件，累计 10 亿次</text>
+  <text x="656.7" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">拣选</text>
+  <line x1="656.7" y1="305" x2="910.0" y2="305" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="319.0" fill="#5A554C" font-size="11.2" font-weight="400">主要商业边界</text>
+  <text x="656.7" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">初期依赖半自动人机协同，受限于既有工艺重构</text>
+  <text x="656.7" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">边界</text>
+  <text x="34.0" y="423.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 具身基模之上，还有应用层｜Scale VP合伙人：部署公司将分走模型公司的蛋糕 原文表格自动编译</text>
+</svg>

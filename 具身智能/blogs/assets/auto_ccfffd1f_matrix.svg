@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="478" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">视频生成动作条件世界模型 vs 静态 3D 资产辅助 / 原生几何预训练 vs Tenso…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="320" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">视频生成动作条件世界模型（如 Cosmos 3 /</text>
+  <text x="50.0" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">IRASim）</text>
+  <text x="50.0" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">核心表征</text>
+  <text x="50.0" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">2D 视频潜空间扩散或自回归预测</text>
+  <line x1="50.0" y1="204" x2="303.3" y2="204" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="218.0" fill="#5A554C" font-size="11.2" font-weight="400">物理规律来源</text>
+  <text x="50.0" y="234.0" fill="#2E322F" font-size="11.8" font-weight="400">从大规模视频/遥操作数据隐式统计拟合</text>
+  <line x1="50.0" y1="256" x2="303.3" y2="256" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="270.0" fill="#5A554C" font-size="11.2" font-weight="400">已验证最强场景</text>
+  <text x="50.0" y="286.0" fill="#2E322F" font-size="11.8" font-weight="400">短时机械臂视觉生成（Cosmos 3 手臂对齐 89.4</text>
+  <text x="50.0" y="302.0" fill="#2E322F" font-size="11.8" font-weight="400">）</text>
+  <line x1="50.0" y1="324" x2="303.3" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="338.0" fill="#5A554C" font-size="11.2" font-weight="400">关键短板与未验证边界</text>
+  <text x="50.0" y="354.0" fill="#2E322F" font-size="11.8" font-weight="400">物体物理状态失真（29.1–45.4）、长程退化、跨</text>
+  <text x="50.0" y="370.0" fill="#2E322F" font-size="11.8" font-weight="400">本体衰减</text>
+  <rect x="337.3" y="96" width="285.3" height="320" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">静态 3D 资产辅助 / 原生几何预训练（如</text>
+  <text x="353.3" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">Hunyuan3D…</text>
+  <text x="353.3" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">核心表征</text>
+  <text x="353.3" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">静态网格 / 点云 / SDF 与图文对齐特征</text>
+  <line x1="353.3" y1="204" x2="606.7" y2="204" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="218.0" fill="#5A554C" font-size="11.2" font-weight="400">物理规律来源</text>
+  <text x="353.3" y="234.0" fill="#2E322F" font-size="11.8" font-weight="400">仅编码静态空间占据或局部几何边界</text>
+  <line x1="353.3" y1="256" x2="606.7" y2="256" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="270.0" fill="#5A554C" font-size="11.2" font-weight="400">已验证最强场景</text>
+  <text x="353.3" y="286.0" fill="#2E322F" font-size="11.8" font-weight="400">静态 3D 重建与开放世界语义理解（Uni3D 10 亿</text>
+  <text x="353.3" y="302.0" fill="#2E322F" font-size="11.8" font-weight="400">参数）</text>
+  <line x1="353.3" y1="324" x2="606.7" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="338.0" fill="#5A554C" font-size="11.2" font-weight="400">关键短板与未验证边界</text>
+  <text x="353.3" y="354.0" fill="#2E322F" font-size="11.8" font-weight="400">缺乏动力学耦合，用于物理场预测会触发负迁移</text>
+  <rect x="640.7" y="96" width="285.3" height="320" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">TensorWorld 公开学术底座（GeoPT +</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">Transo…</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">核心表征</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">几何-动力学耦合场 + 物理状态 token + 内部世</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">界模型规划</text>
+  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">物理规律来源</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">合成速度场抬升轨迹自监督 + 数值仿真标签微调</text>
+  <line x1="656.7" y1="272" x2="910.0" y2="272" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="286.0" fill="#5A554C" font-size="11.2" font-weight="400">已验证最强场景</text>
+  <text x="656.7" y="302.0" fill="#2E322F" font-size="11.8" font-weight="400">1.6 亿网格工业稳态流体/碰撞 PDE 代理（样本</text>
+  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">省 20%–60%）</text>
+  <line x1="656.7" y1="340" x2="910.0" y2="340" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="354.0" fill="#5A554C" font-size="11.2" font-weight="400">关键短板与未验证边界</text>
+  <text x="656.7" y="370.0" fill="#2E322F" font-size="11.8" font-weight="400">四模块尚未见一体化集成，无机器人多体接触或</text>
+  <text x="656.7" y="386.0" fill="#2E322F" font-size="11.8" font-weight="400">真机闭环评测</text>
+  <text x="34.0" y="442.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉” 原文表格自动编译</text>
+</svg>

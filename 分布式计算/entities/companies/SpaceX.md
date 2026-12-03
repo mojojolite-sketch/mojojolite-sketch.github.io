@@ -131,7 +131,7 @@
 
 关联文章：[《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》](../../blogs/%E7%AE%97%E5%8A%9B%E6%9A%B4%E7%A0%8D90%25%EF%BC%81%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%94%A8200%E7%B1%B3%E5%85%89%E7%BA%A4%E8%B7%91%E9%80%9A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%EF%BC%8C%E7%A1%AC%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AB%9F%E8%AE%A9AI%E6%9B%B4%E8%81%AA%E6%98%8E.md)
 
-> 追查结论摘要：核心结论：东京大学与 NTT 论文（Nature Computational Science, 10.1038/s43588-026-01075-w）是用 200 m 光纤延迟环做模拟非线性特征映射计算（靠器件正弦失真与制造公差升维，仅在小规模基准省去最高 90% 数字矩阵乘加 FLOPs，墙插电费仍受 60 Gbaud 光电转换与 4-bit 有效精度锁死）；而用户记忆中 John Carmack 与 Elon Musk（2026-02-07） 讨论并由乌普萨拉大学（arX…
+> 追查结论摘要：光纤光电物理深度学习与在途延迟线存储是什么（核心定义）：两条以光学传播物理替代传统电子计算与存储的路径，其一是东京大学与 NTT 提出的 SS-DFA（State-Skipping Direct Feedback Alignment）加 Single-Map 光电延迟环物理神经网络框架（在 200 米单模光纤内利用光脉冲非线性动力学直接执行前向与反向替代训练，免除步进状态测量与 O(N^2) 矩阵乘加），其二是乌普萨拉大学与 John Carmack / Elon Musk …
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
 
@@ -139,7 +139,7 @@
 
 关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
-> 追查结论摘要：来源：Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT） · Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08） · Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03） · Doos…
+> 追查结论摘要：Anthropic 1.7 GW 燃机排产槽位承接与 AI 算力自建电力架构（核心定义）：Anthropic 通过直接受让开发商 OnePWR Solutions 在卡特彼勒（Caterpillar）预锁定的 1.7 GW 重型燃气发电设备排产槽位与 EPC 安装权，在不并购开发商实体的前提下绕过 2029–2030 年的设备交付排队与中间商融资瓶颈，与 xAI 分级采购移动/H 级/航改燃机、Alphabet 整平台收购 Intersect Power 共同构成 AI 算力…
 
 ### 💬 追问与核查：《对话SpaceX投资人张璐：马斯克的5000亿美元增长目标，靠什么支撑？》
 
@@ -147,7 +147,7 @@
 
 关联文章：[《对话SpaceX投资人张璐：马斯克的5000亿美元增长目标，靠什么支撑？》](../../blogs/%E5%AF%B9%E8%AF%9DSpaceX%E6%8A%95%E8%B5%84%E4%BA%BA%E5%BC%A0%E7%92%90%EF%BC%9A%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9A%845000%E4%BA%BF%E7%BE%8E%E5%85%83%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87%EF%BC%8C%E9%9D%A0%E4%BB%80%E4%B9%88%E6%94%AF%E6%92%91%EF%BC%9F.md)
 
-> 追查结论摘要：已按 /w（机构与公司方法论深挖）与 /r（一手事实复核）完成 Fusion Fund（张璐 Lu Zhang）完整投资方法论、决策框架、公开文章/行研报告精读清单 以及 SpaceX 2026Q3 财报与专访事实核查：
+> 追查结论摘要：Fusion Fund 方法论与 SpaceX 算力扩表逻辑是什么（核心定义）：Fusion Fund 是以硅谷企业级 CTO 需求验证网络为核心、串联高校前沿实验室与行业工程专家的早期深科技风投架构，而 SpaceX（NASDAQ: SPCX）上市后的增长叙事依托合并 xAI 与 Cursor 形成的地面 AI 算力出租及星链现金流支撑；两者分别对应下游工程痛点反推技术定价与地面 GPU 重资产先行、轨道算力远期外推的两类底层机制，核心缺口在于完整版研究报告与 SPV 持仓…
 
 ### 💬 追问与核查：《@Greg01000111 (Greg)：He has. Multiple …》
 

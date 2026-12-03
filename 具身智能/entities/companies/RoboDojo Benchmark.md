@@ -40,7 +40,7 @@
 
 关联文章：[《具身行业，终于等来了自己的通用智能时刻》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)
 
-> 追查结论摘要：WALL-OSS-1.0 / WALL-API-1.0 是什么（核心定义）：WALL-OSS-1.0 与 WALL-API-1.0 是自变量机器人（X Square Robot）于 2026-11-23 发布的原生视觉-语言-动作（VLA）模型家族及配套推理 API，基于 Qwen3.5 联合预训练，试图在保留通用多模态认知能力的前提下打通跨本体轨迹离散化、低样本真机微调与高并发产线推理（配套开放 XInfer 推理引擎与 XR Harness 等工具仓）。
+> 追查结论摘要：WALL-OSS-1.0 与 XR Harness 全栈体系是什么（核心定义）：X Square Robot（自变量机器人）围绕视觉-语言-动作策略 WALL-OSS-1.0、云端 MaaS 接口 WALL-API-1.0、三层具身智能体框架 XR Harness 与高并发推理引擎 XInfer 构建的软硬协同交付栈，工程机制上通过 System 2 任务规划、System 1 VLA 动作块（Action Chunk）协调与 System 0 硬件协议解耦，试图弥合实验室单…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

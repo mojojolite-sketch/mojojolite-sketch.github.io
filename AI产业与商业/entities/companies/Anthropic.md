@@ -73,7 +73,7 @@
 
 - 哇 leopold的信来了
 
-> 导读核心结论：核心结论：对照 2026-11-24 发布的 167 页 Situational Awareness LP（SALP）Letter 5 英文原信，基金在 2026 Q3 交出「单季毛跌 67.0% / 净跌 65.0%、7 月单月净回撤 67%、截至 9 月末 YTD 仍净赚 +88.5%、成立以来累计净回报 +477.6%（毛回报 +691.9%，较 6 月末峰值 +1,550.5% 净回吐但仍跑赢同日 NVDA +5% 与 SMH +71%）」的完整成绩单。原信不仅在 P…
+> 导读核心结论：Situational Awareness LP Letter 5（Q3 2026）是什么（核心定义）：由 Leopold Aschenbrenner 与 Carl Shulman 掌舵的对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向有限合伙人发布的 167 页季度致信，核心机制是以 AI 递归自我改进（RSI，Recursive Self-Improvement）和高持久多智能体（HPMA，Highly Pers…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

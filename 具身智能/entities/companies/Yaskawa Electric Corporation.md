@@ -32,7 +32,7 @@
 > “物理模型足够强的部署第一环，应该是改造现有的工业机械臂，比如ScaleAI的转型，终于找到案例了”
 > — 批注：研究一下这家公司，我之前的思路也是
 
-> 导读核心结论：Path Robotics 是什么（核心定义）：Path Robotics 是工业重工与军工造船自主焊接垂直集成商，通过离线神经网络焊接物理仿真器 Weld World Model、端侧强化学习物理 AI 闭环智能体 Obsidian、抗强弧光 3D 视觉传感栈 Sensor Stack v5，搭载外采成熟六轴工业臂（固定工作站 AW-3 / AF-1）与四足移动焊接系统 Rove，攻克高混杂、非标装夹工况下的自动编程与焊中实时补偿难题。
+> 导读核心结论：Path Robotics 是什么（核心定义）：将自研多模态感知栈（Sensor Stack v5）、焊接物理世界模型（Weld World Model）与边缘强化学习智能体（Obsidian）封装进交钥匙自主焊接单元（Intelligent Welding Cells）及移动焊接机器人（Welding Robot Rove），直接在现有成熟工业机械臂底座上实现高混合、低批量、装夹存在公差波动场景下的免编程自主焊接（RaaS / WaaS 交付），解决重工制造结构件非标化与熟…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

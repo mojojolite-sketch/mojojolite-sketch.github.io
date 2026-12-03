@@ -49,7 +49,7 @@
 
 关联文章：[《3.5x May Be Today's 4x》](../../blogs/3.5x%20May%20Be%20Today%27s%204x.md)
 
-> 追查结论摘要：口径与利益：本文触发源为 X 个人股东倡导账号 @TeslaBoomerMama（AleXandra Merz，个人简介标注 Fierce Tesla retail shareholder advocate，引用 @TeslaBoomerPapa）于 2026-11-28 发布的长文《3.5x May Be Today's 4x》（原 X 长文）。作者在文首明确声明“尚无任何交易达成（There is no deal yet）”，文中 3.5x 换股比例与“今日”股价（Tes…
+> 追查结论摘要：Tesla—SpaceX 潜在合并及换股估值锚定是什么（核心定义）：指 SpaceX 与 Tesla 董事会各自成立特别委员会评估潜在业务合并后，围绕全股票换股机制下的法律表决程序、无消息基准价（unaffected price）与现价的溢价口径差异，以及双层股权结构下经济权益与控制权再分配的治理与定价框架。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

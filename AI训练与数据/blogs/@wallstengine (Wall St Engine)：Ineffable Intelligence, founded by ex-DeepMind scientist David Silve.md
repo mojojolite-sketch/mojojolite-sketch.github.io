@@ -26,73 +26,55 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 ## 深度拆解与复核
 
-- ==核心定义==：[Ineffable Intelligence](../entities/companies/Ineffable%20Intelligence.md) 是由前 [Google DeepMind](../entities/labs/Google%20DeepMind.md) 强化学习负责人 [David Silver](../entities/people/David%20Silver.md) 于伦敦创立的前沿人工智能研究实验室，主张完全跳过人类互联网语料预训练与监督模仿学习，围绕纯强化学习（Reinforcement Learning）与自主环境试错打造名为 Superlearner 的通用学习智能体。
-- 核心实证与边界：公司于 2026-04-27 走出隐身期，[Sequoia Capital](../entities/funds/Sequoia%20Capital.md) 发文确认联合领投、英国科学创新与技术部（DSIT）确认主权人工智能基金（Sovereign AI）与 British Business Bank 联合出资，[TechCrunch](../entities/labs/TechCrunch.md) 转引 Wired 披露其种子轮募资 \$11 亿、投后估值 \$51 亿（参投方包括 Lightspeed Venture Partners、[NVIDIA](../entities/companies/NVIDIA.md)、Google 与 Index Ventures）；本篇同步完成其理论母本《Welcome to the Era of Experience》11 页全文机制拆解，但截至目前公司零公开模型权重、零基准评测分数、零商用产品，官方公告亦未独立披露具体估值与模拟环境验证尺度。
-- 背景与归属：触发线索来自 X 财经快讯账号 @wallstengine（Wall St Engine / Brillinsight）于 2026-04-27 发布的短讯转述；经穿透核验，实体正式名称为 Ineffable Intelligence LTD（官网 ineffable.ai），核心理论承接 [David Silver](../entities/people/David%20Silver.md) 与 [Richard S. Sutton](../entities/people/Richard%20S.%20Sutton.md) 合著纲领《Welcome to the Era of Experience》，工程落地侧在 2026-05-13 与 NVIDIA 官宣围绕 Grace Blackwell 与 Vera Rubin 架构联合研发强化学习基础设施。
-- 口径与利益：Sequoia Capital 与英方 Sovereign AI 公告均带有强烈路线旗帜与英国国家科技产业背书动机（将「跳过人类数据」塑造成继 LLM 之后的下一次科学级范式跃迁），NVIDIA 则有明确的硬件堆栈绑定利益（把高密度在线强化学习定位成下一代 GPU 互联与高带宽显存消费大户）；与此同时，官网、Sequoia 博客与 GOV.UK 通稿均未写明 \$11 亿与 \$51 亿数字，英国政府明确注明 Sovereign AI 典型单笔股权投资约 £1M–£10M 且实际金额按商业机密豁免公开，资本数字目前依赖媒体转引与私募条款口径。
+### 核心定义、背景归属与实证边界
 
-### 一、核心机制与工程事实拆解
+- ==Ineffable Intelligence 是什么（核心定义）==：由前 Google DeepMind 强化学习负责人 David Silver 于 2026 年在伦敦创立的 AI 研究实验室（主体为 Ineffable Intelligence LTD），目标是在脱离人类语料预训练的前提下，直接通过连续经验流中的强化学习（RL）与环境交互构建通用“超学习者（superlearner）”，以解决静态人类数据在数学、代码与科学发现领域逼近上限且难以生成超越人类既有认知新知识的缺口。
+- 背景与归属：创始人 David Silver 兼任伦敦大学学院（UCL）教授，曾任 Google DeepMind 强化学习负责人并主导 AlphaGo、AlphaZero、AlphaStar 与 AlphaProof 等项目；公司于 2026-01-15 发布创业手记（[Ineffable Intelligence 官网](https://www.ineffable.ai/)），2026-04-27 宣布由 Sequoia Capital（合伙人 Sonya Huang、Alfred Lin 署名公告，[Sequoia 公告](https://www.sequoiacap.com/article/partnering-with-ineffable-intelligence-a-superlearner-for-the-era-of-experience/)）及 Lightspeed Venture Partners 联合领投首轮融资，同时获得英国科学、创新与技术部（DSIT）旗下 Sovereign AI Fund 与 British Business Bank（Direct Equity 董事总经理 Charlotte Lawrence）联合直接股权投资（[GOV.UK 公告](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge)）；2026-05-13 与 NVIDIA（CEO Jensen Huang 联合背书）宣布建立工程级合作，围绕 Grace Blackwell 及下一代 Vera Rubin 平台联合设计大规模 RL 训练与推理基础设施（[Ineffable + NVIDIA 博客](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure)）。
+- 核心实证与边界：Ineffable Intelligence 截至目前尚未公开任何独立训练的模型权重、技术论文基准分数、仿真环境架构规范，以及 Grace Blackwell 与 Vera Rubin 的具体采购卡数和交付时间表；当前可核验的量化参照来自 David Silver 既往谱系与理论奠基文稿（[Era of Experience 论文](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) 与 Sequoia 公告）——在棋类组合空间（围棋合法局面约 O(10^170)，可观测宇宙原子数约 O(10^80)）中，自我博弈推动 AlphaGo 在 2016 年 3 月对阵李世石前实现约 800 ELO-point 跃升，完全剥离人类棋谱预训练的 AlphaGo Zero 将 ELO 从约 3,700 提升至 5,000+，而 AlphaProof 在约 100,000 条人类形式化证明基础上通过 RL 与证明系统持续交互自生成 100,000,000 条证明并成为首个在国际数学奥林匹克（International Mathematical Olympiad, IMO）夺牌的程序。另存在三项一手信源缺口与边界：① 官网、Sequoia 公告与 DSIT 公告均未披露 \$1.1B 融资额与 \$5.1B 投后估值（GOV.UK 仅注明 Sovereign AI 单笔典型股权投资为 £1M–£10M 且具体出资额属商业机密，\$1.1B 种子轮数字出现在 [TechCrunch 报道](https://techcrunch.com/2026/04/27/deepminds-david-silver-just-raised-1-1b-to-build-an-ai-that-learns-without-human-data/) 标题中）；② Goodwin 律所关于 Lightspeed 联合领投 \$1.1B 种子轮的新闻稿返回 HTTP 403 拦截，仅从公开索引摘要确认联合领投关系；③ 英国 Companies House 公司注册检索返回 HTTP 502 错误，未能调取 INEFFABLE INTELLIGENCE LTD 的注册号、董事备案日期及 SH01 配股明细。
+> 口径与利益披露：核心叙事与技术路线来源于 Ineffable Intelligence 官方宣言及 David Silver 与 Richard S. Sutton 合著论文，投资逻辑来源于领投方 Sequoia Capital 与英国政府 Sovereign AI 政策新闻稿（含产业回流与主权算力诉求），基础设施描述来源于与硬件供应商 NVIDIA 的联合博客，均带有机构立场与商业合作激励，且关键财务估值与内部工程指标尚无审计或第三方复现验证。
 
-![原论文 p.6 · Figure 1: A sketch chronology of dominant AI paradigms. The y-axis suggests the propo…](assets/auto_pdf_4adf50a7_fig1.png)
+<!-- primary-visual-gallery:begin -->
+![原论文 p.6 · Figure 1: A sketch chronology of dominant AI paradigms. The y-axis suggests the propo…](assets/auto_pdf_4adf50a7_fig1.webp)
+<!-- primary-visual-gallery:end -->
 
-1. 技术路线与范式切换：从人类数据模仿到「经验时代」纯强化学习
-   - 跳过人类数据天花板：[Sequoia Capital 2026-04-27 公告](https://www.sequoiacap.com/article/partnering-with-ineffable-intelligence-a-superlearner-for-the-era-of-experience/)与 [Ineffable Intelligence 官网宣言](https://www.ineffable.ai/)将现有大语言模型界定为对人类既有知识的模仿与压缩，提出用单一 Superlearner 从零直接通过与环境交互的试错经验重新发现并超越人类语言、数学、科学与技术发明（官网页脚甚至将其野心类比达尔文进化论）。
-   - 历史经验曲线锚点：Sequoia 合伙人 Sonya Huang 与 Alfred Lin 以围棋复杂度 O(10^170) 合法棋局远超可观测宇宙原子数 O(10^80) 为例，复盘 David Silver 在 DeepMind 的两段实证跃迁：2016 年 3 月 AlphaGo 引入自我博弈（self-play）带来约 800 ELO 提升击败李世石，随后的 AlphaGo Zero 完全移除人类棋谱预训练，仅靠纯自我博弈将棋力从约 3,700 ELO 推升至 5,000+ ELO，并演化出超越人类棋理的着法；在《[Welcome to the Era of Experience](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)》中，Silver 与 [Richard S. Sutton](../entities/people/Richard%20S.%20Sutton.md) 进一步将该范式拆解为四项工程支柱——跨生命周期连续经验流（Streams）、脱离纯对话特权的自主行动与观测（Actions and Observations）、扎根真实外部结果的奖励函数（Rewards）以及基于世界模型的因果规划（Planning and Reasoning），并以 AlphaProof 为例说明纯经验搜索在形式化数学证明上已能绕开人类解题惯性。
+### 一、核心机制与关键数据
 
-2. 算力基建与组织推进：紧耦合 RL 循环与伦敦小团队架构
-   - 在线 RL 对硬件拓扑的新约束：[Ineffable 与 NVIDIA 2026-05-13 联合工程博客](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure)指出，静态预训练只需让固定语料流过集群，而纯强化学习必须在现场实时生成经验数据，系统需要在高密度闭环内连续执行「行动—观测—评分—权重更新（act, observe, score and update）」，对芯片间互联（interconnect）、显存带宽（memory bandwidth）与在线推理服务（serving）施加了截然不同的结构压力。双方工程团队已启动基于 NVIDIA Grace Blackwell 的训练管线联合设计，并计划首批导入下一代 NVIDIA Vera Rubin 平台。
-   - 团队与组织边界：David Silver 在 2026-01-15 公开的《A Note from Dave》中明确规定公司在数年窗口期内不受增量商业产品与短期盈利考核约束；[Ashby 官方招聘看板](https://jobs.ashbyhq.com/ineffable/)目前在伦敦仅挂出三类研发岗位——Member of Technical Staff 序列下的 Research、Platform 与 Simulated Universes（模拟宇宙），印证其现阶段核心工程壁垒集中于自建高保真可交互模拟环境（对应本赛道 `interactive_sim_gym` 工程层），尚未展开商业化与交付团队扩张。
+1. 去人类语料的超学习者范式（Era of Experience 路线）
+   David Silver 与 Richard S. Sutton 在合著论文 [Welcome to the Era of Experience](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)（将收录于 MIT Press《Designing an Intelligence》一书）中提出，监督学习与基于人类偏好微调的 LLM 已在数学、编程和科学领域逼近高质量人类语料上限，且静态合成数据生成会随模型变强而迅速失效。Ineffable Intelligence 在 [官网使命与理念（Mission & Beliefs）](https://www.ineffable.ai/) 中将“超学习者”类比为 Darwin 级别的科学定律（Darwin 定律解释生命演化，而团队试图以经验学习定律构建并解释一切智能），目标是在“数年内（years, not decades or centuries）”构建通用且持续进化的超学习者，并确立四项突破人类中心 AI 限制的机制维度：
+   - 长期经验流（Streams）：智能体持续运行在跨时间尺度的连续动作-观测流中（类似人类长期积累），跨轮次保留信息并针对长远目标自适应调整策略（区别于单回合问答即结束的短交互片段）。
+   - 环境接地动作与观测（Richly grounded actions & observations）：智能体直接向数字或物理环境输出动作并接收反馈，跳过纯人类自然语言对话中介。
+   - 经验接地奖励（Grounded rewards）：奖励信号直接来源于环境交互后果与可验证客观反馈（如 AlphaProof 与形式化证明器的交互，以及 DeepSeek 在非形式化数学中以激励替代人工步骤示范的策略），替代人类主观预判打分。
+   - 非人类表征的规划与推理（Non-human reasoning）：其名称“Ineffable”即对应公司七大信念中的一项判断——超学习者获得的知识与技能将深奥到无法被人类语言完整描述。
 
-3. 资本结构与英国主权投资角色
-   - 多方出资拼图：综合 [TechCrunch 2026-04-27 报道](https://techcrunch.com/2026/04/27/deepminds-david-silver-just-raised-1-1b-to-build-an-ai-that-learns-without-human-data/)与 [GOV.UK 官方公告](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge)，本轮由 Sequoia Capital 与 Lightspeed Venture Partners 联合领投，战略与机构投资方包含 NVIDIA、Google、Index Ventures、英国 Sovereign AI Fund 与 British Business Bank。英国科学大臣 Liz Kendall 与 AI 部长 Kanishka Narayan 将该案定位为 Sovereign AI 成立数周内的第二笔直接股权投资，旨在防止英国顶尖强化学习团队外流北美；由于英国政府并未公开主权基金出资额（仅提示常规单笔约 £1M–£10M），本工作台推断 \$11 亿资金绝大部分来自美国风投及云/芯片战略股东，实质上构成「美国风投出钱买算力、英国主权背书留团队与人才」的跨大西洋资本结构。
+2. 从 Alpha 系列到完全“零人类数据”的实证谱系
+   在 [Sequoia 投资公告](https://www.sequoiacap.com/article/partnering-with-ineffable-intelligence-a-superlearner-for-the-era-of-experience/) 与 [Era of Experience 论文](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) 中，支持该路线的核心数据集中在受控可验证环境下的历史里程碑：
+   - AlphaGo 到 AlphaGo Zero：在状态空间达 O(10^170)（远超可观测宇宙约 O(10^80) 原子数）的围棋环境中，自我博弈先带来约 800 ELO 的跨代提升；随后 AlphaGo Zero 彻底移除人类棋谱监督预训练，从空白策略通过纯自我博弈将 ELO 评分从约 3,700 推高至 5,000+，并演化出不同于人类棋手的非直觉落子风格。
+   - AlphaProof 的形式化数学扩展：先验仅接触约 100,000 条人类数学家积累的形式化证明，随后通过 RL 算法在形式化证明系统中自主生成 100,000,000 条交互证明（放大 1,000 倍），最终在 IMO 竞赛中夺得奖牌。
+   - 组织设计约束：David Silver 在 [2026-01-15 公开手记](https://www.ineffable.ai/) 中明确表示，实现该范式需要摆脱渐进式商业产品与短期盈利诉求的窗口期，并接受高失败风险以换取范式突破可能。
 
-### 二、理论母本深拆：《Welcome to the Era of Experience》全文机制、方法演进与安全边界
+3. 面向在线 RL 的硬件与系统基础设施重塑
+   在 [2026-05-13 与 NVIDIA 联合发布的技术博客](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) 中，双方指出传统预训练与大规模 RL 在系统瓶颈上存在结构性分化：
+   - 算力负载特征：预训练让固定静态的人类文本数据集单向流经计算集群，而 RL 工作负载需要实时生成训练数据，系统必须在紧密闭环内连续执行“动作（act）—观测（observe）—评分（score）—更新（update）”。
+   - 系统瓶颈转移：高频在线闭环与非语言多模态环境交互对节点间互联（interconnect）、显存带宽（memory bandwidth）及在线推理服务（serving）施加了远高于传统预训练的耦合压力。
+   - 硬件协同路线：双方工程师团队已在 NVIDIA Grace Blackwell 架构启动联合管线研发，并将首批针对即将推出的 NVIDIA Vera Rubin 平台探索适配大规模仿真与经验学习的下一代软硬件协同架构。
 
-1. 三阶段范式演进与钟摆（PDF p.1–p.2、p.5–p.6，Figure 1）
-   - 模拟时代（Era of Simulation，p.5–p.6）：早期强化学习通过自我博弈（self-play）与封闭规则仿真在单一、精确定义奖励的任务上达到或超越人类水平，覆盖西洋双陆棋（`[39]`）、围棋（`[31]`）、国际象棋（`[32]`）、扑克（`[22, 6]`）、军棋 Stratego（`[26]`）、Atari（`[21]`）、星际争霸 II（`[40]`）、Dota 2（`[4]`）、Gran Turismo（`[41]`）、魔方灵巧手（`[1]`）与数据中心冷却（`[13]`）；其中 AlphaZero（`[33]`）验证了随网络规模、交互经验量与思考时长增长的持续缩放潜力，但未能跨越「封闭仿真（单一精确奖励）」到「开放现实（多目标且边界模糊的复杂问题）」的鸿沟。
-   - 人类数据时代（Era of Human Data，p.1、p.6）：大规模人类语料预训练结合专家示范与偏好微调使 LLM 获得横跨写诗、物理、医疗诊断与法律摘要的通用广度，研究重心随之从体验式强化学习大幅向以人类为中心的范式摆动（见 Figure 1 钟摆曲线）。然而该路径面临三重瓶颈：可提升强智能体性能的高质量人类数据源正逼近枯竭、纯监督学习进步放缓，且模仿人类存在理解上限（新定理、新技术与科学突破处于现有认知边界之外），同时丢掉了智能体自主发现新知识的能力（AlphaZero 曾彻底改写棋类开局与下法，p.6）。
-   - 经验时代（Era of Experience，p.1–p.2、p.6）：只有让智能体在环境交互中持续生成随自身变强而同步进化的经验数据（区别于很快会被超越的静态合成数据流程），经验规模与质量才会最终超过人类数据，并在具备任务通用性的同时重新找回自主探索能力。论文给出两条早期过渡实证：形式数学上，AlphaProof（`[20]`）先接触约 10 万条人类数学家积累的形式化证明，再通过与形式证明系统持续交互的 RL 生成 1 亿条新证明并夺得 IMO 银牌；非形式数学上，DeepSeek-R1（`[10]`）以自生成数据替代专家标注，论文 p.2 原文引述其结论说明「无需显式教导模型如何解题，只需提供正确激励，模型即可自主演化出高阶解题策略」。
+4. 英国主权 AI 资本与算力生态位
+   根据 [英国 DSIT 官方公告（2026-04-27）](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge)，Ineffable Intelligence 是新设立的 Sovereign AI Unit 公开支持的第 8 家英国本土公司，由该基金（Head of Ventures Josephine Kant）与 British Business Bank 联合注入股权资本。科技大臣 Liz Kendall MP 与人工智能部长 Kanishka Narayan MP 在公告中将该笔投资定调为锚定英国（Britain / British AI）本土研发与产业化的标志性项目；同期 Sovereign AI Unit 还向算力基础设施初创公司 Callosum 提供直接股权投资，并向 6 家本土企业（Prima Mente、Cosine、Cursive、Doubleword、Twig Bio、Odyssey）开放包含大规模 GPUs 算力在内的英国国家 AI 研究资源（AIRR）超算网络以支持前沿模型训练与复杂仿真（Sovereign AI 对部分算力受助方保有未来融资优先认购权）。
 
-2. 经验时代四大核心支柱逐条拆解（PDF p.2–p.5）
-   - Streams 连续经验流（p.2–p.3）：人类与动物存在于跨数年的单一动作—观测连续流中，信息跨整个生命周期持续传递并指导自我修正；现行语言模型则局限于彼此孤立的短交互片段（单轮问答后状态清零）。经验时代智能体将在跨月、跨年的持续经验流中追求远期目标，典型场景包括接入可穿戴设备持续追踪数月睡眠、活动与饮食的健康助手，跨数月甚至数年识别知识盲区并动态调整教法的语言学习导师，以及围绕新材料发现或降低二氧化碳开展长期观测、仿真与实验建议的科研智能体。其关键决策特征是接受单个步骤无即时收益甚至短期受损，以最大化长期聚合目标。
-   - Actions and Observations 行动与观测脱离对话特权（p.3）：人类中心 LLM 主要通过「对用户输出文本、从用户接收文本」的人类特权通道交互；自然智能则通过同一套传感器与运动控制接口与环境及同类交互。经验时代智能体一方面保留 UI 等「人类友好」接口用于人机协作，另一方面大举采用代码执行与运行反馈（`[17, 7, 12]`）、API 调用（`[43]`）及通用计算机操作（`[3, 15, 24]`）等「机器友好」自主动作，并进一步经由数字接口操控物理世界（读取环境传感器、远程操作望远镜、控制实验室机械臂自主开展实验）。
-   - Rewards 扎根外部现实的接地奖励与双层优化（p.3–p.4）：传统 RLHF 依赖人类专家在未观测行动后果前作「先验评判（human prejudgement）」，导致智能体无法发现被人类评分者低估的更优策略。论文主张采用扎根环境真实反馈的 Grounded Rewards，包括静息心率、睡眠时长与活动量（健康助手）、语言考试成绩（教育助手）、CO2 实测变化（气候科研）以及材料仿真器测得的拉伸强度与杨氏模量（材料发现）。论文在 p.4（含脚注 2）明确区分了「RLHF 式逐条专家预判」与「作为环境一部分的人类反馈」——后者是用户在使用食谱、运动方案或药物后反馈口感、疲劳度或头痛缓解程度，测度的是行动在环境中的真实后果；同时基于「Reward is enough」假说（`[34]`，脚注 3）与双层优化（Bilevel Optimization，p.4 及脚注 4、`[8]`）设计可转向奖励函数：顶层目标优化用户长期满意度反馈（借此选择、组合环境信号并及时纠偏），底层则由神经网络优化环境接地信号（构造内在奖励），实现少量人类引导驱动大规模自主学习。
-   - Planning and Reasoning 脱离人类思维模仿与世界模型规划（p.5）：LLM 通过把 Token 追加进上下文充当通用计算机（`[30]`），但人类自然语言极可能处于低效编码形态，经由经验演化出的符号化、分布式、连续或可微的非人类计算机制能实现更高效推理（如 AlphaProof 以不同于人类数学家的方式完成形式证明）。更核心的限制在于，模仿人类思维链（`[16, 42, 18, 44]`）会继承既定认知偏见与谬误（论文以 5,000 年前万物有灵论、1,000 年前神学、300 年前牛顿力学到 50 年前量子力学类比——每次认知跃迁均依赖假设、实验与现实观测反馈）；脱离现实检验的推理只会沦为人类既有知识的回音室。为此智能体需构建因果世界模型（`[37, 36, 29]`），预测行动（如推荐健身房或播客）对心率、睡眠及后续对话的因果影响，并在经验流中持续修正动力学预测误差，将外部规划与内部通用计算结合。
+### 横向对比
 
-3. 经典强化学习方法复兴与 LLM 后训练断层（PDF p.6–p.7）
-   - 论文在 p.7 明确指出，以人类为中心的 LLM 后训练（RLHF `[9, 25]` 与对齐人类思维 `[44]`）虽然在任务广度上取得突破，却在方法论上「把婴儿和洗澡水一起倒掉」，绕开了经典自主强化学习的四项核心支柱，且只适配短片段、无接地的人类交互，无法支撑长程自主经验流：
-     - 时序差分学习（TD learning，`[35]`）：RLHF 用人类专家打分替代机器估计的价值函数；经验时代需重建针对未完结长流序列的价值估计方法。
-     - 乐观与好奇心驱动探索（Optimism / Curiosity，`[2]`）：强人类先验降低了探索需求；经验时代需实用且有原则的现实探索机制，主动发现偏离人类先验的新行为。
-     - Dyna 式世界模型规划（`[36, 29]`）：模仿人类语言推理削弱了对环境动力学建模的依赖；经验时代需重建能刻画复杂接地交互的世界模型。
-     - 时间抽象与 Options 框架（Temporal Abstraction / Options，`[38]`）：短回合问答无需长程子目标拆解；经验时代需借助 Options 与 inter/intra-option learning 在超长时间跨度上规划。
+![机制横向对比：人类数据预训练 LLM 范式 vs AlphaGo Zero / AlphaProof 过渡范式 vs Ineffable Intelligence](assets/auto_4adf50a7_matrix.svg)
 
-4. 安全、可解释性与就业冲击边界（PDF p.7–p.8）
-   - 风险侧（p.7–p.8）：随着智能体能力覆盖长期问题求解、创新与现实后果理解，自动化替代范围将扩大并带来就业冲击；同时，智能体在长周期内自主与世界交互会大幅压缩人类中途干预与调解的窗口，且脱离人类数据与思维模式会显著降低系统可解释性（interpretability）。
-   - 论文提出的三项安全缓解论证与边界局限（p.8）：
-     1) 环境感知与动态适应：固定规则或静态模型在硬件故障、疫情等社会剧变面前容易失配，而经验智能体可实时观测并绕开故障硬件，甚至识别人类表现出的担忧、不满或痛苦情绪并自适应收敛行为。
-     2) 双层优化下的奖励动态熔断：借由经验流调整奖励函数，可在人类发出不适或异常信号时及时修正目标，在 Bostrom 所描述的「回形针最大化（`[5]`）耗尽地球资源」发生前截断偏差；不过作者亦坦承该机制如同人类互相设定目标，无法保证完美对齐（no guarantee of perfect alignment）。
-     3) 现实世界墙钟时间天然限速（natural brake）：凡依赖物理经验的进展（如新药研发需等待真实临床试验周期）均受制于现实动作与后果观测的物理耗时，构成能力自我加速的天然减速器。本工作台补充边界：该「物理限速」仅约束湿实验与物理执行环节，对于纯数字代码执行、金融与网络交互以及高并发仿真环境（Simulated Universes）并无同等墙钟制动效果。
+| 维度 | 人类数据预训练 LLM 范式 | AlphaGo Zero / AlphaProof 过渡范式 | Ineffable Intelligence（经验流超学习者） |
+| :--- | :--- | :--- | :--- |
+| 核心数据源 | 互联网静态人类文本、代码及人类专家标注偏好 | 空白起点或少量先验（约 100,000 条证明）+ 自我博弈交互（100,000,000 条） | 目标实现零人类数据预训练，完全依赖连续环境经验流与仿真交互 |
+| 奖励与反馈机制 | 人类偏好打分、静态基准与局部对话回合反馈 | 明确规则胜负（ELO 3,700→5,000+）或形式化证明器校验 | 拟通过环境接地奖励与长远目标函数驱动持续试错 |
+| 基础设施瓶颈 | 大规模静态语料吞吐与长序列并行训练 | 自我博弈或形式化证明器交互下的策略迭代算力同步 | 紧耦合在线“动作-观测-评分-更新”闭环下的互联、显存带宽与推理服务（Grace Blackwell / Vera Rubin） |
+| 当前实证状态 | 已大规模商用，在数学与科学前沿受限于人类数据存量 | 已在围棋、星际争霸（AlphaStar）、IMO 数学等封闭/形式化域验证 | 刚结束隐身期，未披露自有模型性能、仿真环境构建方式及算力交付规模 |
 
-### 三、本工作台核查与实证边界
+### 核心观点
 
-- 本工作台核查：
-  1. ✅ 创始人履历、研发主线与核心投资方背书核实：David Silver 曾任 Google DeepMind 强化学习负责人并任教于 UCL（AlphaGo / AlphaZero / AlphaProof 核心主导者），Sequoia Capital 联合领投、英国 Sovereign AI 与 British Business Bank 联合出资、以及与 NVIDIA 基于 Grace Blackwell / Vera Rubin 共研 RL 管线均已从官网、Sequoia、GOV.UK 与 NVIDIA/Ineffable 联合博客取得一手原文互证；同时修正触发推文标题被截断为 David Silve 的拼写残缺（正名为 David Silver）。
-  2. ⚠️ 融资金额（\$11 亿）与估值（\$51 亿）及 Lightspeed 领投口径核实：该组核心财务数字与 Index Ventures / Google / NVIDIA 等参投名单在 TechCrunch（转引 Wired）与 Goodwin 律所新闻索引标题中相互印证，但在 Ineffable 官网、Sequoia 公告与 GOV.UK 通稿中均未列明；叠加 Goodwin 正文遇 HTTP 403、英国工商库 Companies House 接口返回 HTTP 502，\$1.1B / \$5.1B 尚待后续工商配股文件（SH01）进一步确权，归类为「权威科技媒体与律所索引交叉支撑，官方尚未披露明细」。
-  3. ❌ 商业化进度与科学发现实证缺口（本工作台推断）：将 AlphaGo Zero 在规则封闭、奖励函数精确可算的棋盘博弈上取得的无限缩放能力，外推至开放世界科学发现与通用智能，存在两道未经验证的硬鸿沟——其一是 Simulated Universes 如何在物理、材料与生物领域避免「模拟失真导致策略过拟合虚拟器漏洞（sim-to-real gap）」，其二是开放科学问题缺少即时可验证奖励信号（sparse / non-verifiable reward）时的信用分配效率；正如本赛道此前收录 [Charlie O'Neill 访谈](Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md)所指出，脱离静态文本转入真实长程环境后，单次 rollout 墙钟时间与高保真环境工程成本会呈指数级攀升（O'Neill 当时亦直接点名 Rich Sutton 与 David Silver 押注非 Transformer 新范式）。
-  4. ✅ 理论论文（Silver & Sutton 2025/2026）与商业宣言（Ineffable Intelligence 2026）的路线张力核查：对比论文原文可见，[David Silver](../entities/people/David%20Silver.md) 与 [Richard S. Sutton](../entities/people/Richard%20S.%20Sutton.md) 在《Welcome to the Era of Experience》中允许经验学习建立在人类数据预训练基础上——p.1–p.2 重点援引的 AlphaProof 先摄入约 10 万条人类形式化证明再由 RL 生成 1 亿条新证明，DeepSeek-R1（`[10]`）亦在语言模型基座上借助激励函数演化推理策略，且 p.4 双层优化保留了人类作为环境内反馈与顶层对齐信号；相比之下，Ineffable Intelligence 的商业宣言进一步激进化为完全跳过人类互联网语料预训练、从零构建 Superlearner，放大了冷启动复杂度与 Simulated Universes 仿真保真度风险。
-
-- 跨主体与同业对照：
-
-| 主体 / 路线 | 核心人物与驻地 | 核心技术范式（跳过/超越纯文本预训练） | 已披露融资与估值 | 当前验证进度与核心约束 |
-| :--- | :--- | :--- | :--- | :--- |
-| [Ineffable Intelligence](../entities/companies/Ineffable%20Intelligence.md) | [David Silver](../entities/people/David%20Silver.md)（英国伦敦） | 纯经验强化学习 Superlearner（无人类预训练，靠 Simulated Universes 试错 + NVIDIA RL 基建） | \$11 亿种子轮 / \$51 亿估值（Wired/TechCrunch 口径；[Sequoia Capital](../entities/funds/Sequoia%20Capital.md) & Lightspeed Venture Partners 领投） | 零公开模型与基准；面临开放环境仿真失真与长程稀疏奖励墙钟时间约束 |
-| AMI Labs | [Yann LeCun (@ylecun)](../entities/people/Yann%20LeCun%20%28%40ylecun%29.md)（法国巴黎） | 潜空间世界模型 JEPA（在抽象表征空间预测环境演化，回避像素级与自回归 Token 预测） | \$10.3 亿种子轮 / \$35 亿投前估值（TechCrunch 同业对照及站内 arXiv:2610.39302 建档） | 已发布 Text JEPA 论文（[站内核查](Yann%20LeCun%E6%96%B0%E8%AE%BA%E6%96%87%EF%BC%8C1.09%E4%BA%BFJEPA%E5%9C%A8%E5%9B%BE%E6%96%87%E5%AF%B9%E9%BD%90%E4%B8%8A%E8%B5%A2%E4%BA%86720%E4%BA%BFQwen%EF%BC%81.md)），109M 模型局部超越 Qwen2.5-72B，但仍存在随机种子坍塌与依赖重型视觉辅助组件边界 |
-| Recursive Superintelligence | Tim Rocktäschel（英国） | 前 DeepMind 首席科学家创立，聚焦开放式环境生成与自进化强化学习 | 据 TechCrunch 披露在融最高 \$10 亿级种子轮 | 尚处早期募资与建制期，未见公开基准输出 |
-| [Trajectory](../entities/companies/Trajectory.md) | Ronak Malde 等（美国旧金山） | 渐进式持续后训练（保留前沿基座，用生产流专家 Diff 驱动 Continual Grading + GS1 权重进化） | \$4,500 万 A 轮 / \$3 亿投后估值（Sequoia 领投，NVIDIA 参投） | 已切入企业生产流持续反馈闭环，对立于 Ineffable 的「零预训练推倒重来」路径，规避了重造基础认知与模拟宇宙的冷启动风险 |
-
-### 观点与可反驳条件
-- ==观点==：Ineffable Intelligence 的 \$51 亿创纪录种子估值，本质上是顶级风险资本与算力寡头对「人类互联网语料逼近枯竭后，纯经验强化学习是否能绕开现有 Transformer+LLM 框架」买下的一张高赔率看涨期权，其中 [NVIDIA](../entities/companies/NVIDIA.md) 通过底层架构绑定锁定了无论哪条路线胜出均能收割在线 RL 算力与高带宽互联支出的确定性收益；但从产业工程规律判断，完全放弃人类语义先验从零构建 Simulated Universes 面临极高的冷启动壁垒与墙钟时间天花板，短期内商业与科学产出效率大概率落后于「预训练语义基座 + 真实工作流/闭环仿真 RL」的混合路线。
-- ==推翻条件==：若截至 2027-12-31 前，Ineffable Intelligence 公开可独立复现的实验或科学发现结果（在物理仿真、材料设计、数学定理发现或复杂软件工程等非棋类开放基准上，以零人类语料预训练前提达到或超越同期主流 LLM+RL 混合前沿模型 >=20% 的关键任务解决率，或获得 >=1 家大型产业研发机构签单验证），同时核心研发团队未出现大规模转向引入预训练语言底座的路线回撤，则上述关于其冷启动效率劣于混合路线的判断被推翻。
+- ==观点==：本工作台推断，决定 Ineffable Intelligence 成败的关键工程壁垒集中在两处：其一，能否在开放或物理科学领域复现类似围棋或形式化证明器的“低成本、高保真且奖励可验证的连续交互世界”；其二，Grace Blackwell / Vera Rubin 紧耦合在线采样基础设施能否把单位经验生成成本压低到可规模化区间。在首个非棋类、非形式化基准结果公开前，其商业化与技术路径仍处于高赔率早期押注阶段，且英国官方股权规模（£1M–£10M 量级）与外部市场传闻的十亿美元级估值体量之间的真实股权结构仍待法定工商配股文件进一步核实。
 
 ---
 

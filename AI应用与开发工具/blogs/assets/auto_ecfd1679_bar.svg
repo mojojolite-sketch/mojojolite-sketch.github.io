@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 688" width="960" height="688" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="688" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · AI应用与开发工具</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">FrontierCode 1.1 失败率（%）</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比 · N=9</text>
+  <rect x="34" y="94" width="892" height="544" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <line x1="296.0" y1="108" x2="296.0" y2="604" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="296.0" y="622.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>
+  <line x1="370.8" y1="108" x2="370.8" y2="604" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="370.8" y="622.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">3.4%</text>
+  <line x1="443.4" y1="108" x2="443.4" y2="604" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="443.4" y="622.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">6.7%</text>
+  <line x1="518.3" y1="108" x2="518.3" y2="604" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="518.3" y="622.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">10.1%</text>
+  <line x1="592.0" y1="108" x2="592.0" y2="604" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="592.0" y="622.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">13.45%</text>
+  <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">Thoroughness</text>
+  <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="123" width="257.5" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="135.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">11.7% · 19.2%</text>
+  <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">Core behavior</text>
+  <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="177" width="209.1" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="189.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">9.5% · 14.9%</text>
+  <line x1="50" y1="216" x2="910" y2="216" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="244.0" fill="#1F2421" font-size="12.4" font-weight="600">Backwards compatibility</text>
+  <rect x="296" y="231" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="231" width="63.8" height="16" rx="3" fill="#945610"/>
+  <text x="610.0" y="243.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">2.9% · 5.9%</text>
+  <line x1="50" y1="270" x2="910" y2="270" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">Scope</text>
+  <rect x="296" y="285" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="285" width="198.1" height="16" rx="3" fill="#5A554C"/>
+  <text x="610.0" y="297.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">9.0% · 3.8%</text>
+  <line x1="50" y1="324" x2="910" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="352.0" fill="#1F2421" font-size="12.4" font-weight="600">Avoiding regressions</text>
+  <rect x="296" y="339" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="339" width="28.6" height="16" rx="3" fill="#A63A20"/>
+  <text x="610.0" y="351.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">1.3% · 3.3%</text>
+  <line x1="50" y1="378" x2="910" y2="378" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="406.0" fill="#1F2421" font-size="12.4" font-weight="600">Test integrity</text>
+  <rect x="296" y="393" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="393" width="74.8" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="405.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">3.4% · 2.5%</text>
+  <line x1="50" y1="432" x2="910" y2="432" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="460.0" fill="#1F2421" font-size="12.4" font-weight="600">Effective test writing</text>
+  <rect x="296" y="447" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="447" width="61.6" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="459.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">2.8% · 1.6%</text>
+  <line x1="50" y1="486" x2="910" y2="486" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="514.0" fill="#1F2421" font-size="12.4" font-weight="600">Compilation</text>
+  <rect x="296" y="501" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="501" width="15.4" height="16" rx="3" fill="#945610"/>
+  <text x="610.0" y="513.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">0.7% · 1.2%</text>
+  <line x1="50" y1="540" x2="910" y2="540" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="568.0" fill="#1F2421" font-size="12.4" font-weight="600">Lint / format / typecheck</text>
+  <rect x="296" y="555" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="555" width="37.4" height="16" rx="3" fill="#5A554C"/>
+  <text x="610.0" y="567.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">1.7% · 1.0%</text>
+  <text x="34.0" y="662.0" fill="#5A554C" font-size="12.2" font-weight="400">来源：Cognition CEO Scott Wu：我们新招的工程师已经不下载代码、不开终端了，懂取舍的人反而贵了 10 倍</text>
+</svg>

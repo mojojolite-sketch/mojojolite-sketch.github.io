@@ -48,7 +48,7 @@
 
 - 哇，好好整理一下gemini ultra附送的权益才行
 
-> 导读核心结论：场景与利益标注：原微信文章出自《大林的AI透视镜》，属于消费级 AI 工具效率与羊毛整合教程，其核心目的是证明用 4 个 CLI/MCP 工具把网页权益收进 Google Antigravity 对话框可以避免配额过期。但该文对 Google AI Ultra 的拆解存在两类结构性偏差：一是以「每月 A100 + 10 到 100 美元 + Flow + 30TB 云盘」四件套概括全部权益，漏掉了 YouTube Premium Family、Google Home Prem…
+> 导读核心结论：Google AI 订阅生态与 Antigravity 工具编排是什么（核心定义）：Google One 将消费级 Gemini 4 模型配额、Google Colab GPU/TPU 算力单元、Google Flow 音视频生成积分与 Google Developer Program（亦称 Google Developer Programme）月度 Cloud 赠金合并打包进统一订阅体系，并借助原生 Antigravity 代理平台及 Colab、Flow、Google W…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -20,7 +20,7 @@
 
 - 有趣的，重点要看原文，二手信息还是差了点味道
 
-> 导读核心结论：口径与利益：本拆解针对批注「重点看原文」对 OpenAI Intelligence Age Essay II 原文（2026-10-28）、同系列 Essay I《The Eternal Complement》（2026-10-01）、NBER Working Paper No. 34834（2026-02） 与 GABRIEL 测量工具 进行英文逐字全文核验，完整双语复核档案与英文原件并存于 Drive 双语复核报告 及 Drive 一手原件档案，交叉关联 OpenAI 档…
+> 导读核心结论：《The future of the firm》是什么（核心定义）：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

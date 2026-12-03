@@ -28,74 +28,66 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "discrete_
 
 ## 针对性追查与回应
 
-这篇中文文章之所以读起来晦涩，是因为微信转发过程把所有行内 LaTeX 公式全吞掉了，只留下干瘪的“方程 (85)–(87)”“定理 33”“例 34”等骨架。本文真正来源是 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》。下面用本工作台的「概念历程五步（认知演进框架）」剥掉繁琐记号，从物理直觉重走一遍离散扩散与文本生成的原理。
+### 核心定义、背景归属与实证边界
+
+- ==Discrete Diffusion Models（离散扩散模型）是什么（核心定义）==：在离散序列空间 S = V^d（词表 V、序列长度 d，适用于自然语言文本与 DNA 等符号序列）上直接构建迭代生成式马尔可夫过程的概率生成模型；由于离散空间缺乏欧氏导数与高斯布朗运动，无法直接套用连续 SDE/ODE 扩散或 Flow Matching，模型转而通过连续时间马尔可夫链（Continuous-Time Markov Chain, CTMC）转移率矩阵 Q_t(y|x) 或基于吸收态掩码 [MASK] 的去噪分布，把先验噪声或全掩码序列逐步演化为数据分布。
+- 背景与归属：本条目核心一手信源由三篇公开学术文献构成——其一为 MIT CSAIL 博士生 Peter Holderrieth 与前 MIT CSAIL 硕士研究员（2024–2025 年，曾任 D.E. Shaw Research 机器学习工程师/科学家）Ezra Erives 合著的 MIT 6.S184 课程讲义《[An Introduction to Flow Matching and Diffusion Models](https://arxiv.org/abs/2506.02070)》第 7 章（2025-06-02 提交 arXiv，v1 共 84 页，课程主页 [diffusion.csail.mit.edu](https://diffusion.csail.mit.edu/)）；其二为 Peter Holderrieth（在 FAIR, Meta 实习期间完成）与 Marton Havasi、Jason Yim、Neta Shaul、Itai Gat、Tommi Jaakkola、Brian Karrer、Ricky T. Q. Chen、Yaron Lipman 合著发表于 ICLR 2025 的统一理论论文《[Generator Matching: Generative modeling with arbitrary Markov processes](https://arxiv.org/abs/2410.20587)》（2025-02-27 v3，作者横跨 MIT CSAIL、FAIR Meta 与 Weizmann Institute of Science）；其三为 Cornell Tech 团队 Subham Sekhar Sahoo、Marianne Arriola、Yair Schiff、Aaron Gokaslan、Edgar Marroquin、Justin T. Chiu、Alexander Rush、Volodymyr Kuleshov 发表在 NeurIPS 2024 的代表性方法与工程论文《[Simple and Effective Masked Diffusion Language Models](https://arxiv.org/abs/2406.07524)》（2024-11-10 v2，项目页 [s-sahoo.com/mdlm](https://s-sahoo.com/mdlm)）。
+- 核心实证与边界：在离散语言建模（MDLM，arXiv:2406.07524）上，110M 参数 MDLM 在 LM1B（上下文长度 128，训练 33B tokens）测得测试困惑度（PPL）上界 ≤ 27.04，较同训练量 SEDD（≤ 32.79）改善 17%，训练至 327B tokens 降至 ≤ 23.00，将此前离散扩散相对自回归 Transformer（33B 时 22.32、327B 时 20.86）的差距收敛至 14% 以内（各基准综合缩小至 15–25%）；在 OpenWebText（OWT，上下文长度 1024，训练 262B tokens）取得 ≤ 23.21（SEDD 为 ≤ 24.10，自回归为 17.54）；半自回归（SAR）生成 2048 tokens 长序列时在单张 3090 GPU 上耗时 89.3 秒/序列、生成 PPL 27.18，速度较 SSD-LM（2473.9 秒/序列、生成 PPL 35.43）提升约 25–30x。在通用生成元框架（Generator Matching，arXiv:2410.20587）上，Jump + Flow 马尔可夫叠加（混合采样）在无条件 CIFAR10 与 ImageNet32（模糊人脸）分别取得 FID 2.36 与 3.33，优于单一 Flow 2nd order（2.48 / 3.59）、VP-SDE（3.01 / 6.84）与 DDPM（3.17 / 6.99）；在多模态蛋白质结构与 20 种氨基酸序列联合生成中，为预训练 MultiFlow 引入 SO(3) 跳跃过程后无需重训即可将设计性多样性（Div.）从 0.38 提升至 0.48。实证边界与归档缺口在于：扩散语言模型的 PPL 均属于变分下界（ELBO）推导的上界（≤），标准同分布似然上仍落后自回归基线；欧氏空间 Jump 模型尚无等价的 classifier-free guidance 机制且仅采用一阶 Euler 采样；此外，本地仅完整归档 arXiv:2410.20587 与 arXiv:2406.07524 全文，MIT 6.S184 讲义（arXiv:2506.02070，84 页）目前仅留存元数据、第 7 章结构化摘要与定理方程索引（方程 (85)–(87)、Theorem 33、Example 34–39、Proposition 2、Algorithm 7–8、Remark 40），完整 PDF 原件（含附录 C 证明与原始插图细节）尚待补抓归档。
+
+> 口径与利益披露：三份文献均为公开学术讲义或同行评审顶会论文（ICLR 2025 与 NeurIPS 2024），无商业产品推销口径。arXiv:2410.20587 明确披露第一作者该项研究完成于 FAIR, Meta 实习期间并由 FAIR 研究员联合署名；arXiv:2406.07524 披露研究受美国国家科学基金会（NSF DGE-1922551、CAREER 2046760 与 2145577、DGE-2139899）、美国国立卫生研究院（NIH MIRA R35GM151243）及 Hopper-Dean/Bowers CIS Deans 奖学金资助。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.8 · Figure 1: A flow ψt : Rd →Rd (red square grid) is defined by a velocity field ut : Rd…](assets/auto_pdf_810d5287_fig1.webp)
 ![原论文 p.10 · Figure 2: Sample trajectories of a Brownian motion Wt in dimension d = 1 simulated u…](assets/auto_pdf_810d5287_fig2.webp)
 ![原论文 p.11 · Figure 3: Illustration of Ornstein-Uhlenbeck processes (Equation (8)) in dimension d…](assets/auto_pdf_810d5287_fig3.webp)
+![原论文 p.14 · Figure 4: Gradual interpolation from noise to data via a Gaussian conditional probab…](assets/auto_pdf_810d5287_fig4.webp)
+![原论文 p.15 · Figure 5: Illustration of a conditional (top) and marginal (bottom) probability path…](assets/auto_pdf_810d5287_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-### 口径与利益披露
+### 一、核心机制与关键数据
 
-上游主信源为 Peter Holderrieth 与 Ezra Erives 编写的 MIT 教学讲义（偏重教学统一视角），且 Peter Holderrieth 同时是 Generator Matching（arXiv:2410.20587）一作，因此第 7 章天然将 Discrete Diffusion Models 收束进“马尔可夫生成元统一框架”；而公众号 human five（2026-11-16）仅为未附出处的中文搬运稿，公式渲染缺失严重。下文涉及的量纲测算、架构比较与商用指标均冠以「本工作台核查」或「本工作台推断」。
+#### 1. 问题演进第一阶：从连续扩散到离散 CTMC 与线性化分解（MIT 6.S184 第 7 章）
 
-### 01 · 未解决的问题
+在连续空间 S = R^d 中，DDPM 与 Flow Matching 依靠梯度算子 ∇f、速度场 u_t(x) 与 CondOT 等几何平均路径（p_t(·|z) = N(tz, (1−t)^2)）推进采样；一旦状态空间变为离散序列 S = V^d，空间微积分与高斯扩散便不再成立。在保留「未来状态仅依赖当前状态」的马尔可夫假设（Markov assumption）前提下，离散化路径将演化机制切换为连续时间马尔可夫链（CTMC，[arXiv:2506.02070](https://arxiv.org/abs/2506.02070) 第 7.1 节）：
 
-生成图像的 Flow Matching 与扩散模型依赖欧几里得空间 $\mathbb{R}^d$ 上的连续微分方程（ODE/SDE），核心工具是空间梯度 $\nabla_x \log p_t(x)$：把一张噪声像素微调 $\Delta x$，图像就会连续滑向清晰猫狗。但自然语言和 DNA 序列生活在完全不同的离散空间 $\mathcal{S} = \mathcal{V}^d$（$\mathcal{V}$ 为词表，$d$ 为序列长度，DNA 仅 4 个碱基）。
+- 转移率矩阵 Q_t(y|x) 与质量守恒（方程 (85)–(87)、Theorem 33）：非对角元 Q_t(y|x) ≥ 0（y ≠ x）刻画状态 x 向 y 的瞬时跳转速率，对角元强制取负的流出总和 Q_t(x|x) = −∑_{y≠x} Q_t(y|x)（即 1^T Q_t = 0）以维持总概率和为 1；无穷小转移满足 d/dh p_{t+h|t}(y|x)|_{h=0} = Q_t(y|x)。Theorem 33 保证任意有界时间连续率矩阵 Q_t 均对应唯一马尔可夫链 X_t。在 Example 34 的二态等率链（S = {a, b}，Q = [[-λ, λ], [λ, -λ]]）中，转移概率为 1/2 ± (1/2)e^{-2λh}，其中 e^{-2λh} 直观体现系统向均匀分布 (1/2, 1/2) 的指数记忆衰减。
+- 因式分解突破 |V|^d 维度爆炸（第 7.2 节）：若允许单步同时翻转多个位置，矩阵规模将随序列长度 d 呈指数级膨胀（|V|^d）。Factorized CTMC 限定非零跳转速率仅存在于单位置邻域内，使神经网络输出维度从 |V|^d 降为线性 d · |V|。借助 Kolmogorov Forward Equation（KFE，Proposition 2）与离散边缘化定理（Theorem 36 与 Theorem 38），针对混合概率路径（Example 35 & 37）可导出解析条件率矩阵公式 Q_t(v_{i,j}|x) = (κ'_t / (1−κ_t)) · (p_{1|t}(z_j=v_i|x) − δ_{x_j}(v_i))，从而将高维马尔可夫链的训练直接归约为逐位置后验分类与交叉熵优化（Algorithm 8）。
 
-在这里，“把 token ID 从 1024 微调到 1024.01”没有任何语义，空间求导与连续位移彻底失效；而主流自回归（AR）大语言模型虽然能稳定生成文本，却被单向因果掩码锁死在从左到右逐 token 串行吐字，既无法并行批量起草，也很难像写文章一样先搭框架再回头修改局部。
+#### 2. 问题演进第二阶：Generator Matching 对跨模态马尔可夫过程的统一（ICLR 2025）
 
-- ⚠️ 原文公式丢失核查：human five 译文在微信 HTML 转换中丢掉了全文几十处行内与独立公式，导致“转移概率满足”“指数项捕捉记忆衰减”等关键句语义断层；本工作台核查通过比对 MIT 6.S184（arXiv:2506.02070 与 diffusion.csail.mit.edu）恢复了核心方程定义。
+MIT 6.S184 第 7 章 Remark 40 指出的统一底座，在《[Generator Matching](https://arxiv.org/abs/2410.20587)》中被形式化为跨越连续、离散与混合空间的通用框架（第 4–7 节）：
 
-### 02 · 当前解决设想
+- 无穷小生成元抽象与空间完备刻画（Theorem 1）：通过测试函数族 T（如 S = R^d 上的光滑紧支集函数 C_c^∞），将转移核 k_{t+h|t} 的一阶变化定义为其生成元 (L_t f)(x) = lim_{h→0} (E[f(X_{t+h})|X_t=x] − f(x))/h，于是 k_{t+h|t} = I + h L_t + o(h)。Theorem 1 证明了两类关键空间上马尔可夫生成元的穷尽形式：在有限离散空间 |S| < ∞，L_t 完全等价于 CTMC 率矩阵 Q_t（L_t f = f^T Q_t^T）；在欧氏空间 S = R^d，任意正则生成元必然拆解为三项线性之和——流项 ∇f(x)^T u_t(x)、扩散项 (1/2)∇^2 f(x) · σ_t^2(x)（Hessian 矩阵与半正定扩散系数 σ_t^2(x) 的 Frobenius 内积），以及跳跃测度积分项 ∫[f(y) − f(x)] Q_t(dy; x)。其伴随 KFE 分别对应连续性方程（Continuity Equation，∂_t p_t = −∇·[u_t p_t]）、Fokker-Planck 方程（∂_t p_t = (1/2)∇^2·[p_t σ_t^2]）、以 Lebesgue 或参考测度 ν 表示的 Jump 连续性方程，以及离散质量守恒方程（∂_t p_t = Q_t p_t）。
+- 边缘生成元与 Bregman Divergence 梯度等价（Proposition 1 & 2）：因 KFE 对 L_t 呈线性，边缘分布路径 p_t 对应的边缘生成元就是条件生成元的后验期望 L_t f(x) = E_{z∼p_{1|t}(·|x)}[L_t^z f(x)]。在任意线性参数化 F_t^θ 与凸空间距离度量下，Proposition 2 证明了当且仅当损失 D(a, b) = φ(a) − [φ(b) + ⟨a−b, ∇φ(b)⟩] 为 Bregman Divergence（涵盖欧氏 MSE 与离散交叉熵/KL-divergence）时，可采样学习的条件目标 L_cgm(θ) 与不可观测的边缘目标 L_gm(θ) 拥有完全一致的梯度 ∇_θ L_gm(θ) = ∇_θ L_cgm(θ)。
+- 新模型发现、马尔可夫叠加与多模态实验（Proposition 3 & 4，第 9 节）：
+  - 同一概率路径存在多种 KFE 解：论文为 CondOT 路径导出了欧氏空间纯跳跃模型（Example 1，公式 (13)），并为混合路径导出了无漂移项、学习状态依赖扩散系数 σ_t^2(x|z) 的「纯扩散」生成解（Example 2，公式 (14)，与固定加噪的传统去噪扩散形成对照）。
+  - 马尔可夫叠加（Proposition 3）：同一路径的任意两个生成元凸组合 α_t^1 L_t + α_t^2 L'_t（α_t^1 + α_t^2 = 1）或叠加散度自由（divergence-free）Langevin 修正项仍保持边缘分布不变。在无条件图像生成基准（Table 2）上，欧氏 Jump 模型（Euler 采样）在 CIFAR10 与 ImageNet32（模糊人脸）分别取得 FID 4.23 与 7.66；与 Flow 叠加组成 Jump + Flow MS 后，Euler 采样从单纯 Flow 的 2.94 / 4.58 改善至 2.49 / 3.47；采用 Flow 2nd order 搭配 Jump Euler 的混合采样进一步降至 2.36 / 3.33，优于单一 Flow 2nd order（2.48 / 3.59）、VP-SDE（3.01 / 6.84）与 DDPM（3.17 / 6.99），仅 CIFAR10 仍高于 EDM（1.98）。
+  - 多模态乘积空间（Proposition 4，Table 3）：在蛋白质骨架坐标与 20 种氨基酸序列联合空间 S = R^d × SO(3)^d × {1,...,20}^d 上，将新推导的 SO(3) 跳跃生成元直接耦合进已预训练的 MultiFlow（通过预测终点 x_1 ∈ SE(3) 做伪边缘化、无需重新训练），多模态联合生成的设计性多样性（Div.）从 MultiFlow 的 0.38 跃升至 0.48，新颖度（Nov.）从 0.39 升至 0.41（单模态结构生成 Div. 由 0.52 升至 0.63，对比 RFdiffusion 0.40、FrameFlow 0.39、FoldFlow 0.24、Protpardelle 多模态 0.10、ProteinGenerator 0.09）。
 
-既然状态不能在空间上连续滑动，MIT 讲义第 7.1 节给出的核心设想是：让状态保持离散跳变，时间 $t$ 连续，即用连续时间马尔可夫链（CTMC）替代欧几里得空间里的 ODE/SDE。
+#### 3. 问题演进第三阶：MDLM 的吸收态收缩与工程现代化（NeurIPS 2024）
 
-具体对应关系非常工整：
+通用 CTMC（如 D3PM 与基于得分比率的 SEDD）虽具备任意离散转移表达力，但实证中吸收态掩码过程始终占优。Cornell Tech 的《[Simple and Effective Masked Diffusion Language Models](https://arxiv.org/abs/2406.07524)》（对应讲义 Example 39）通过聚焦单向吸收态 [MASK] 完成了一次变分与工程简化：
 
-1. 连续空间的“速度向量场 $u_t(x)$”被替换为瞬时跳变率矩阵 $Q_t(y \mid x)$，描述粒子此刻在词序列 $x$ 处，单位时间内跳往另一个词序列 $y$ 的倾向强度。
-2. 连续空间的“概率流体连续性方程”被替换为 Kolmogorov 前向方程（KFE，命题 2），用线性 ODE $\frac{d}{dt} p_t = p_t Q_t$ 刻画词序列分布随时间流动的规律。
+- 吸收态前向插值与 SUBS 参数化（第 3.1–3.2.3 节）：前向过程直接在干净 one-hot 词元 x 与掩码向量 m 之间插值，q(z_t|x) = Cat(z_t; α_t x + (1−α_t)m)，一旦词元落入 m 便保持吸收直至 t = 1 全部掩码。MDLM 在反向去噪网络 x_θ(z_t, t) 上施加两条硬替换约束（SUBS）：其一为 Zero Masking Probabilities（将 [MASK] 对应 logit 设为 −∞ 使 ⟨x_θ(z_t, t), m⟩ = 0）；其二为 Carry-Over Unmasking（对未掩码词元直接复制输入 x_θ(z_t, t) = z_t）。
+- Rao-Blackwellized 连续时间目标与调度不变性（第 3.3–3.5 节）：把 SUBS 代入 D3PM 离散 KL 目标（公式 (9)）后，冗余掩码项解析归零，得到方差更低的离散公式 (8)；令步数 T → ∞，收敛为连续时间负变分下界 L^∞_NELBO = E_q ∫_0^1 (α'_t / (1−α_t)) ∑_ℓ log⟨x_θ^ℓ(z_t^{1:L}, t), x^ℓ⟩ dt（公式 (10)–(11)）。经过变量代换 γ = log(1−α_t)，积分退化为 −E_q ∫_{-∞}^0 log⟨x_θ(z_γ, γ), x⟩ dγ，证明目标值在理论上与噪声调度 α_t 的具体形式无关；且其结构等价于随机掩码率下的加权 BERT 掩码语言模型（MLM）交叉熵之和。
+- 消融拆解与三项工程重构（第 3.5.1 与 5.3 节）：Table 8（LM1B，T=1000，5 组随机种子）显示，MDLM 完整版取得 PPL ≤ 27.04 ± 0.01；移除连续时间（改用 T=1000）仅小幅升至 27.19 ± 0.07；移除 Carry-Over 恶化 1.5 点至 28.56 ± 0.15；继续移除 Zero Masking 为 28.51 ± 0.15——最后一行在数学形式上完全等价于 D3PM，却远优于 D3PM 原论文的 ≤ 76.90（Table 1）。作者据此确认，性能跃迁的主力来自三项现代工程实践：弃用 D3PM 的 8k 小词表而改用标准大词表（bert-base-uncased 与 GPT2 tokenizer）、以结合 RoPE 旋转位置编码的 Diffusion Transformer（DiT）取代 T5 骨干、以及仅在掩码下标上数值稳定地计算损失并采用低差异采样器（low-discrepancy sampler）抑制 ELBO 采样方差。
+- 推理缓存提速、半自回归与 DNA 迁移（第 4–5 节）：
+  - 省略显式时间条件 t 后，祖先采样早期若某步未解掩新词元，可直接复用缓存的 x_θ(z_t) 跳过模型前向调用，实现 2x 推理提速（SEDD 因需预测时间相关转移率而无法缓存）。同时将已生成序列尾部作为前缀滑窗输入（L'=512），可无限续写任意长度文本（SAR 模式，Table 5：生成 2048 tokens 时 MDLM 仅需 89.3 秒/序列、GPT-2 评测生成 PPL 27.18，相比 SSD-LM 的 2473.9 秒/序列与 35.43 提速约 25–30x）。
+  - 零样本与表征下游测试：在 OWT 训练 524B tokens 的零样本评测（Table 3）中，MDLM 在 Lambada（47.52 vs AR 51.28）、PubMed（41.89 vs 49.01）与 ArXiv（37.37 vs 41.73）上录得比自回归更低的困惑度上界（PTB 为 95.26 vs 82.05，Wikitext 为 32.83 vs 25.75，LM1B 为 67.01 vs 51.25，AG News 为 61.15 vs 52.09）。在 C4（37B tokens）预训练的双向 MosaicBERT 上仅以不足 1% 预训练数据量（327M tokens）做 MDLM 微调，即可将 C4 验证集生成 PPL 上界从原 BERT 的 78 降至 35（AR 为 22），同时 GLUE 8 项任务平均分维持并微升至 82.06（BERT 为 81.62，AR 为 74.88，Table 4）。在 HG38 人类参考基因组（上下文 1024，Caduceus Mamba 骨干 467K 参数，5 种子）上，MDLM 微调测试 PPL 达 ≤ 3.199 ± 0.010（优于 SEDD ≤ 3.216 与嵌入空间连续扩散 Plaid ≤ 3.240，略高于自回归 Mamba 3.067 与 HyenaDNA 3.153，Table 6），并在 Genomic Benchmarks 八项调控序列分类任务上整体保持或超越原生 MLM 预训练精度（Table 7）。
 
-这意味着只要时间 $t$ 是连续实数，概率分布关于时间的导数依然可微，整个 Flow Matching 家族的无模拟（simulation-free）训练法就能无缝迁移过来。
+### 横向对比
 
-### 03 · 主导概念的实质与演变
-
-把文中晦涩的定理和方程翻译成人话，其实只讲清了四件事：
-
-1. 率矩阵的两条物理底线（方程 (85)–(87) 与定理 33）：
-   - 方程 (85) 规定 $Q_t(y \mid x) \ge 0\ (y \ne x)$，因为跳往别的词只有“不跳（0）”或“以正速率跳”，不可能有负的跳变速率。
-   - 方程 (86) 规定对角元 $Q_t(x \mid x) = -\sum_{y \ne x} Q_t(y \mid x)$，意思是“留在原地概率的减少速率，必须精确等于跳向所有其他状态的总流出速率”，保证所有状态概率之和恒等于 1。
-   - 方程 (87) $\left.\frac{d}{dh}p_{t+h\mid t}(y\mid x)\right|_{h=0} = Q_t(y\mid x)$ 与定理 33（存在唯一性）给工程吃下定心丸：只要神经网络输出满足这两条底线的合法 $Q_t$，数学上就唯一对应一条真实存在的 CTMC 生成轨迹，推理时只需按离散概率 $p_{t+h\mid t}(y\mid x) \approx \delta_x(y) + h Q_t(y\mid x)$ 迈小步采样即可（算法 7）。
-2. 两状态开关的记忆衰减（例 34）：设只有两个状态 $\{a,b\}$，以恒定速率 $\lambda > 0$ 来回翻转，率矩阵为 $Q = \begin{pmatrix}-\lambda & \lambda \\ \lambda & -\lambda\end{pmatrix}$。解出时间步长 $h$ 的转移概率为留在原态 $\frac{1 + e^{-2\lambda h}}{2}$、翻到对侧 $\frac{1 - e^{-2\lambda h}}{2}$。其中的指数衰减项 $e^{-2\lambda h}$ 直观表明：跳变速率 $\lambda$ 越大，系统忘掉初始状态的速度越快，很快收敛到各占 1/2 的平稳均匀分布。
-3. 稀疏因子化降维（7.1 节末，图 18）：直接预测全句率矩阵完全不可行。==因子化 CTMC 强制一步只允许最多修改 1 个位置的 token，把神经网络输出从指数爆炸直接压回序列长度线性阶==。
-   - ✅ 量纲与复杂度核查：若词表大小 $|\mathcal{V}| = 50{,}000$、序列长度 $d = 1024$，完整全状态列向量维度高达 $50{,}000^{1024}$，任何硬件都无法表示；限制为单 token 邻居跳变后，神经网络仅需输出 $d \times |\mathcal{V}| \approx 5.12 \times 10^7$ 维（每位置给出 $|\mathcal{V}|$ 维 logits），与标准 Transformer 输出头量纲完全同阶（本工作台核查）。
-4. 边缘化技巧与交叉熵本质（7.2 节，定理 36 与定理 38）：真实世界所有句子的边缘率矩阵 $Q_t^{\text{marg}}$ 涉及对海量未知数据积分，根本写不出解析式。Generator Matching 与离散 Flow Matching 的核心妙招在于“倒推”——假设终点干净句子 $x_1$ 已经给定，那么沿因子化混合路径（例 35：每个位置以概率 $\kappa_t$ 保留干净词、$1-\kappa_t$ 变成噪声）的条件率矩阵（例 37）极度简单：要么不动，要么直接跳向目标词 $x_1$。定理 38 进一步证明，把条件率矩阵按后验加权平均后，边缘率矩阵化简为：
-
-  $$Q_t(v_{i,j} \mid x) = \frac{\dot{\kappa}_t}{1 - \kappa_t}\bigl(p_{1|t}(z_j = v_i \mid x) - \delta_{x_j}(v_i)\bigr)$$
-
-  这意味着==训练离散扩散模型无需拟合抽象矩阵，只需让 Transformer 看一眼带噪句子 $x$，在每个位置 $i$ 用标准交叉熵损失（算法 8）预测干净词的概率分布 $p_{1|t}$ 即可==。正如连续 Flow Matching 简化为回归预测速度场，离散扩散也简化为纯粹的逐位置多分类。
-
-### 04 · 被修正与新概念产生的原因
-
-把离散扩散拉向实用语言模型（LLM）的路上，工程与理论经历了三次关键修正：
-
-1. 从离散时间步连乘（D3PM）到连续时间评分（SEDD）：早期 D3PM（Austin et al., arXiv:2107.03006）按固定离散步数 $T$ 推导转移矩阵，步数和调度路径在训练时就被写死；随后 SEDD（Lou et al., arXiv:2310.16834）引入连续时间比率估计与 Score Entropy 损失，相比早期离散扩散将困惑度（Perplexity）降低 25%–75%，追平同规模 GPT-2。
-2. 从“随机错别字替换”收敛到吸收态 Masked Diffusion（MDLM，例 39）：把好句子里的词随机替换成词表里的无关乱码，去噪网络得耗费大量容量去识别“哪个词被替换成了哪个错字”。Sahoo 等人提出的 MDLM（arXiv:2406.07524）发现，只要给词表多加一个特殊的吸收态 [mask]，所有干净词在加噪时只允许“变成 [mask]”而不会互相乱变（一旦遮盖就停在 [mask] 直到去噪解锁），配合 Rao-Blackwellized 混合掩码语言建模目标，不仅大幅简化训练与采样轨迹（图 20），还逼近自回归模型困惑度。
-3. 向统一生成元与大规模并行推理外扩（Generator Matching、LLaDA 与 Mercury）：备注 40 指出，无论是连续空间的向量场 $u_t$，还是离散空间的率矩阵 $Q_t$，本质上都是马尔可夫过程的无穷小生成元（Generator）。这一统一视角（Holderrieth et al., arXiv:2410.20587）把图像扩散、文本扩散和跨模态混合状态空间融为一炉；工程侧则出现 LLaDA 8B（arXiv:2502.09992，首次从零训练 80 亿参数纯扩散语言模型）与 Inception Labs 的 Mercury 系列（arXiv:2506.17298），验证并行多 token 解码的商业潜力。
-
-- ⚠️ 吞吐与落地口径核查：Inception Labs 披露 Mercury Coder Mini 在 H100 上通过并行解码达 1,109 tokens/sec（Small 达 737 tokens/sec）；但学术界标准双向注意力扩散模型（如 LLaDA 8B）无法原生复用传统自回归的 KV Cache，社区 INT4/INT8 量化版在单张 A100 上的实测速度仅约 3.4–9.6 tok/s（随采样步数与上下文长度浮动）。本工作台推断，当前扩散语言模型的极速表现强依赖半自回归块级调度或专用缓存近似工程，而非纯全局双向 CTMC 采样自带的免费红利。
-
-### 05 · 逐项否定或限定边界的早期错误
-
-对照本文与演进史，非数学背景读者最容易踩中两类认知误区，同时必须看清当前架构的两条硬边界：
-
-1. ❌ 误区否定 1（不能把词表 ID 当浮点数强行加高斯噪声再四舍五入）：词表编号（如 token 1024 与 1025）之间没有连续几何与语义距离，高维连续嵌入加噪后投影回最近词会产生大量语义跳变与量化失真；离散空间必须老实留在 $\mathcal{V}^d$ 上用 CTMC 概率跳变。
-2. ❌ 误区否定 2（“不能对空间求导”不等于“不能做 Flow Matching”）：连续扩散依赖的是空间梯度 $\nabla_x \log p_t$，而 CTMC 的 KFE（命题 2）依赖的是转移概率关于时间 $t$ 的导数 $\frac{d}{dt}p_t$。只要时间连续、路径可微，依然可以推导出无模拟条件训练目标（定理 38）。
-3. 限定现实边界（双向注意力 KV Cache 缺失与并行分解误差）：一方面，标准 MDLM 与因子化 CTMC 每步去噪都需要全序列双向可见，打破了 AR 单向因果掩码，导致历史前缀 KV Cache 不能无损增量复用；另一方面，算法 7 每步按各位置独立分布同时翻转多个 token 时，隐含假设这一小步内各位置条件独立（因子化近似）。当步长 $h$ 选得过大、一次同时揭晓过多 [mask] 时，比如同时选出互相冲突的动宾搭配，就会暴露出忽略联合依赖的分解误差（Factorization Error），限制了采样步数无限制压缩的上限。
+| 模型 / 演进路线 | 状态空间与转移参数化 | 训练目标与核心性质 | 关键一手实证数据 | 结构边界与代价 |
+| --- | --- | --- | --- | --- |
+| 连续 Flow / 扩散 (Flow / DDPM / EDM) | 欧氏 R^d；速度场 u_t(x) 或固定 σ_t^2 | Continuity / Fokker-Planck 方程 + MSE | CIFAR10 FID: DDPM 3.17、Flow(2nd) 2.48、EDM 1.98 | 依赖连续梯度，无法直接定义在离散符号空间 |
+| 欧氏跳跃与叠加 (Jump / Jump+Flow MS) | 欧氏 R^d；跳跃测度 Q_t(dy;x) 与 Flow 凸叠加 | Generator Matching + Bregman Divergence | ImageNet32 FID: Jump 7.66、MS(mixed) 3.33；蛋白 Div. 0.48 | 欧氏 Jump 尚无 CFG，采样暂限于 Euler 步进 |
+| 通用离散扩散 (D3PM / SEDD) | 离散 V^d；一般率矩阵 Q_t 或 CTMC 得分 | 完整转移矩阵 NELBO / 时间依赖 Concrete Score | LM1B PPL: D3PM ≤ 76.90、SEDD ≤ 32.79；OWT ≤ 24.10 | SEDD 时间依赖无法缓存跳步；早期 8k 词表与矩阵实现拖累收敛 |
+| 掩码离散扩散 (MDLM) | V^d ∪ {[MASK]}；SUBS 零掩码 + 保留未掩码 | Rao-Blackwellized L^∞_NELBO（等价加权 MLM；调度无关） | LM1B ≤ 23.00 (327B)；SAR 89.3 s/seq；HG38 DNA ≤ 3.199 | 同算力标准 PPL 上界仍距自回归约 10–14%（综合 14–25%） |
+| 自回归模型 (AR Transformer / Mamba) | 离散 V^d；从左到右自回归条件分解 | 精确下一词元交叉熵（精确似然） | LM1B 20.86 (327B)；OWT 17.54；HG38 Mamba 3.067 | 单向因果掩码导致双向表征下游（GLUE 74.88）显著弱于双向编码器 |
 
 ### 核心观点
-- ==观点==：离散扩散的真正工程价值不在于“把连续扩散硬套给文本”，而在于 Generator Matching 用 CTMC 率矩阵与交叉熵边缘化技巧打通了“任意离散结构（文本、DNA、代码）的非自回归并行精修范式”；但在纯长文本无块级缓存的场景下，双向注意力缺失原生 KV Cache 复用与多 token 并行采样分解误差，决定了它短期更适合代码补全、结构化编辑与固定长度填空，而非全面取代 AR 长文本对话。
+
+- ==观点==：本工作台推断，离散扩散模型近年来能够迅速逼近自回归语言模型，核心驱动力来自理论统一与工程收敛的双向解耦——理论上，Generator Matching 通过无穷小生成元 L_t 和 Bregman Divergence 证明了流模型、扩散模型、跳跃过程与离散 CTMC 只是同一马尔可夫线性演化方程（KFE）在不同状态空间上的特化实例，使得不同过程可以线性叠加（Markov Superposition）并直接按乘积空间拼接进蛋白等多模态生成；工程上，MDLM 主动收缩到单向吸收态 [MASK] 与 SUBS 硬约束，把原本需要近似矩阵乘积或得分比率的复杂目标坍缩为 DiT + RoPE 架构下的加权 MLM 交叉熵，才将离散扩散的困惑度差距从 D3PM 时代的 ≤ 76.90 压缩至距离自回归 14%–25% 以内并保留双向编码优势。但在同分布自回归似然与常规左向生成吞吐上，MDLM 目前仍落后于成熟的自回归 Transformer；该路线能否从「双向表征增强与蛋白/DNA 联合生成」迈向通用长文本主力架构，取决于无时间条件缓存采样与半自回归（SAR）块解码在真实长上下文吞吐与全局可控编辑任务中能否兑现超越自回归 KV-cache 的净收益。
 
 ---
 

@@ -28,114 +28,69 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ## 针对性追查与回应
 
-- 来源：[Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT）](https://www.sec.gov/) · [Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08）](https://www.ft.com/) · [Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03）](https://www.caterpillar.com/) · [Doosan Enerbility 380MW DGT6-300H S2 出口美国 12 台公告与昌原首台发运仪式（2025.10–2026.10）](https://www.doosanenerbility.com/) · [FTAI Aviation (NASDAQ: FTAI) 2026Q3 财报与 J&F Power Systems 14.65 亿美元主供货协议（2026.07–2026.10）](https://www.ftaiaviation.com/) · [Alphabet \$4.75B 收购 Intersect Power 交割公告（2025.12–2026.03）](https://abc.xyz/)
-- ==核心结论==：北美 AI 算力的第一硬约束已从 GPU 晶圆产能彻底转向发电设备排产槽位（Manufacturing Slots）与表后（BTM）通气并网时间（Time-to-Power）。当传统重型燃机三巨头（GE Vernova、西门子能源、三菱动力）的北美排产排至 2029–2030 年、且中期选举后中小数据中心开发商遭遇信贷冻结（CoreWeave、Nebius、Applied Digital 等单日暴跌 10%–15%，ING 挂牌折价甩卖 \$500M 数据中心建设债）时，手握巨额现金的头部 AI 巨头正通过四条路径绕开公用事业电网与中间商：① xAI「现货扫货+跨界代工」（斥资 20 亿美元直采移动燃机 + 超 10 亿美元秘密买断 APR Energy 1.1 GW 车队 + 联手 Solaris 部署卡特彼勒 Solar 移动燃机；在韩国斗山 380MW DGT6-300H S2 机型尚无 1 小时商运记录时连下 12 台 / 4.56 GW 订单；10 月再向波音/空客 CFM56 航空发动机售后霸主 FTAI 下达 1GW / 约 40 台 25MW Mod-1 航改燃机订单）；② Alphabet「买断开发商平台」（继 2024 年底参股并启动 200 亿美元合作后，于 2025 年 12 月官宣、2026 年 3 月以 47.5 亿美元全现金+承债收购 Intersect Power 核心开发平台与德州 Haskell 同址园区管线）；③ Anthropic「接盘排产槽位（Slot Takeover）」（不买公司也不雇人，在 IPO 前夕直接掏 34 亿美元现金承接德州开发商 OnePWR Solutions 两年前借卡特彼勒前高管 Antti Ekqvist 渠道锁定的 1.7 GW 卡特彼勒燃气机组排产位与安装工程，以占其 8,954 亿美元总承诺仅 0.4% 的资金为 2,138 亿美元附终止权算力合同上锁）；④ Microsoft / Amazon / Oracle「核电重启并购与燃料电池微网」。
-- 关联主体档案：[Anthropic](../entities/companies/Anthropic.md) · [Caterpillar](../entities/companies/Caterpillar.md) · [OnePWR Solutions](../entities/companies/OnePWR%20Solutions.md) · [Doosan Enerbility](../entities/companies/Doosan%20Enerbility.md) · [FTAI Aviation](../entities/companies/FTAI%20Aviation.md) · [Intersect Power](../entities/companies/Intersect%20Power.md) · [Solaris Energy Infrastructure](../entities/companies/Solaris%20Energy%20Infrastructure.md) · [SpaceX](../entities/companies/SpaceX.md)
+### 核心定义、背景归属与实证边界
 
----
+- ==Anthropic 1.7 GW 燃机排产槽位承接与 AI 算力自建电力架构（核心定义）==：Anthropic 通过直接受让开发商 OnePWR Solutions 在卡特彼勒（Caterpillar）预锁定的 1.7 GW 重型燃气发电设备排产槽位与 EPC 安装权，在不并购开发商实体的前提下绕过 2029–2030 年的设备交付排队与中间商融资瓶颈，与 xAI 分级采购移动/H 级/航改燃机、Alphabet 整平台收购 Intersect Power 共同构成 AI 算力跨越电网并网阻塞的三类表后供电（BTM）资本化路径。
+- 背景与归属：核心一手信源包括 Anthropic, PBC（拟纳斯达克代码 ANT）于 2026-11-02 向美国 SEC 提交的 Form S-1/A 招股说明书（数据截至 2026-09-30）、英国《金融时报》（FT，2026-11-08）关于 34 亿美元交易的披露、Caterpillar Inc.（NYSE: CAT）/ OnePWR Solutions / Vero3 联合新闻稿（2026-03）、SpaceX Form S-1 招股书及 Q3 2026 Form 10-Q、美国联邦贸易委员会（FTC）2026-05 并购早结通知与 Solaris Energy Infrastructure（NYSE: SEI）披露、韩国斗山能源（Doosan Enerbility）2025-10 至 2026-10 官方公告、FTAI Aviation Ltd.（NASDAQ: FTAI）2026-07-22 供货公告与 Q3 2026 财报，以及 Alphabet Inc.（NASDAQ: GOOGL）与 Intersect Power 并购公告（Cleary Gottlieb 任法律顾问）。以上文件分别服务于 IPO 发行、上市公司披露及商业化背书，各披露方均具备凸显产能锁定与订单规模的商业动机。
+- 核心实证与边界：量化层面，Anthropic 斥资 \$3.4B（\$2,000/kW）承接 1.7 GW 卡特彼勒机组，规模约等于 Caterpillar 2026 年 Q3 Power Generation 分部营收的 99%，但仅占 Anthropic 总承诺 \$895.4B 的 0.38%、未来 12 个月现金义务 \$69.8B 的 4.87% 与流动资金池 \$146.6B 的 2.32%；xAI/SpaceX 同步落地 \$2.8B 直接燃机承诺、逾 \$1.008B 收购 New APR Energy LLC（>1.0–1.1 GW）、12 台 380 MW 斗山 DGT6-300H S2（4.56 GW 单循环 / >6.8 GW 联合循环）与 1 GW FTAI Mod-1（约 40 台 × 25 MW）；Alphabet 则以 \$4.75B 现金加承债收购 Intersect Power。实证边界方面：（1）Anthropic 1.7 GW 订单中往复式内燃机（Cat G3520 / CG260）与工业燃气轮机（Solar Turbines Titan 130 / 250 / 350）的精确台数配比、最终州/郡选址及天然气支线供气协议尚未公开；（2）FTAI Aviation 合资公司 J&F Power Systems 的 \$1.465B 主供货协议及超 100 台订单在官方公告中隐去客户实名，xAI 1 GW 份额的批次交付排期与单台租买价格未在 SEC 10-Q 中单列；（3）380 MW 斗山 DGT6-300H S2 在 xAI 下单时尚无商运小时数，且 Oracle Project Jupiter 已出现 17 英里天然气管道审批延期至 2027-02 并引发不可抗力与银行贷款 BWIC 折价抛售。
 
-### 一、一手出处与 Anthropic 34 亿美元「接盘卡特彼勒排产槽位」全量事实复核
+> 口径与利益披露：本梳理严格基于 SEC 法定申报文件（Anthropic Form S-1/A、SpaceX Form S-1/10-Q）、FTC 审查通知、FT 商业披露及 Caterpillar、Doosan Enerbility、FTAI Aviation、Alphabet 官方公告；招股书及供应商新闻稿对在手订单与产能爬坡通常采取乐观口径，部分设备明细、交易对手实名及管道许可进度因商业保密未予披露。
 
-#### 1. 场景与利益标注（Editorial Attribution & Incentives）
-- 触发稿与上游信源分层：微信稿《Anthropic 为什么要亲自下场买发电机？》（加村Energy这些事 / 作者 Tony 老师傅，文末注 Prepared by Claude Code, Anthropic）系对英国 《金融时报》（Financial Times，2026-11-08 首发报道） 与 Anthropic, PBC Form S-1/A 招股书（2026-11-02 提交 SEC，财务数据截至 2026-09-30） 的交叉编译与延伸挖掘（Deep Research）。
-- 利益相关与路演激励标注：Anthropic 在 2026 年 11 月 IPO 路演前夕及美国中期选举“蓝潮”（Blue Tsunami Wipes out \$2.5 Trillion From Nasdaq，Reuters / GV Wire / Kuwait Times 报道）引发数据中心板块暴跌的窗口期，通过招股书与英媒披露 34 亿美元（\$3.4B）/ 1.7 GW 自备电源交易，核心诉求是向二级市场机构投资者证明其高达 8,954 亿美元 的远期算力采购承诺不会因“缺电”而沦为废纸；而韩国斗山（Doosan Enerbility）与 FTAI Aviation 的产能与订单披露，则带有设备商向北美超大规模云厂商展示交付能力、抬升在手订单（Backlog）估值的商业激励。
+### 一、核心机制与关键数据
 
-#### 2. Anthropic 招股书（Form S-1/A）四级算力阶梯与 34 亿美元交易机制核查
+#### 1. Anthropic \$3.4B 槽位承接结构与 Form S-1/A 四层算力承诺
 
-| 核算维度 | 原文与招股书（Form S-1/A）披露数据 | 一手交叉复核与物理/财务量纲拆解（本工作台核查） | 核查结论 |
-| :--- | :--- | :--- | :--- |
-| ① 四级算力采购阶梯与总承诺（\$895.4B） | • 总承诺：已签署采购承诺和租约合计约 8,954 亿美元（近 9,000 亿美元），未来 12 个月内需支付约 698 亿美元<br/>• 第一层（超大规模云保底）：Google 至少 1,213 亿美元、Amazon 至少 1,100 亿美元、Microsoft 至少 449 亿美元（合计 ≥ 2,762 亿美元照付不议）<br/>• 第二层（第三方算力与 Neocloud）：2026 年 5–10 月与马斯克旗下 SpaceXAI（原 xAI） 签一系列协议租用英伟达 GPU 算力，总额最高 1,205 亿美元（满配每月约 31 亿美元），另签 Nscale、Lambda 等 Neocloud（未单押 CoreWeave）<br/>• 第三层（Anthropic Direct）：通过 Fluidstack 获取机房开发运营，一项 2026 年五年期设备租赁安排约 1,252 亿美元；2026 年另签开发商长交期设备担保与补偿协议，最大潜在敞口 47 亿美元<br/>• 第四层（直采发电设备）：2026 年 9 月下旬以 34 亿美元 从德州圣安东尼奥 OnePWR Solutions 承接 1.7 GW 卡特彼勒（Caterpillar）重型燃气发电机组订单及安装工程能力 | • 比例校验：\$3.4B ÷ \$895.4B = 0.38%（即文中 0.4% 决定其余 99.6% 能否兑现）；\$3.4B ÷ \$69.8B = 4.87%（约占未来 12 个月付款 5%）；\$3.4B ÷ \$146.6B = 2.32%（约占期末流动性 2.3%）<br/>• 为什么签了 2,138 亿美元 合同可能拿不到算力？ S-1/A 披露在 8,954 亿美元 合同义务中，约 2,138 亿美元（占比 23.9%） 附带可行使的终止权或生效前提条件（对方能否拿到项目融资、电力并网审批或机房竣工）。当瑞银（UBS）预计 2028 年约 30% 的美国预期数据中心容量可能受施工暂停影响、且黑石提醒相关评级可能落入垃圾级时，中小开发商融资断链直接威胁 Anthropic 的算力交付 | ✅ 完全吻合<br/>S-1/A 财务勾稽严密 |
-| ② 经营业绩与中期选举市场冲击（2026.11） | • 财务底牌：2026 年前 9 个月营收 332 亿美元（其中 Q3 单季 \$16.96B）；净亏损 1,040 亿美元（含约 943 亿美元 可转债等公允价值变动非现金亏损，实际经营现金流净流出约 \$9.7B）；截至 9 月 30 日手握 1,466 亿美元 流动性<br/>• 选后暴跌（11月3日选举，11月5日崩盘）：纳指跌 5.5%、纳斯达克 100 跌 6.4%（蒸发 2.5 万亿美元）、费城半导体指数跌 12%；中间层运营商 CoreWeave 跌 10%、Nebius 跌 15%、Applied Digital / Cipher Digital / IREN 各跌逾 14%，而 Amazon / Alphabet / Microsoft 仅跌 2%–4% | • 信用套利本质（本工作台推断）：中间层运营商与小型能源开发商依靠高息银团建设贷（SOFR + 300 bps）加杠杆买设备，选后股权暴跌与信贷收紧使其无法完成里程碑尾款支付；Anthropic 账上趴着 1,466 亿美元 低成本流动性，直接抹掉 OnePWR 这一融资中间层，既省去开发商转嫁的 8%–12% 融资溢价，又消除了开发商违约弃单风险 | ✅ 成立<br/>资产向最强资产负债表集中 |
-| ③ OnePWR × 卡特彼勒 × Vero3 交易底层与单位造价 | • 三方前序合作（2026.03）：Caterpillar Inc.、OnePWR Solutions 与碳管理公司 Vero3 宣布战略合作（卡特彼勒供燃气/柴油机组与燃机并主导碳捕集 FEED，OnePWR 建营电厂，Vero3 负责碳封存），首期 2026 年启动一个 500 MW 主力电源站点<br/>• 关键人物（Antti Ekqvist）：OnePWR 联创兼首席商务官 Antti Ekqvist 曾任卡特彼勒全球海事与离岸业务总监（Global Offshore Manager）、油气与电力系统 BD 负责人，以及卡特彼勒内部“资产金融解决方案（Asset Financial Solution）”跨国大型机组融资与预定计划核心架构师，直通伊利诺伊州皮奥里亚（Peoria）总部及圣地亚哥 Solar Turbines<br/>• 交易性质：Anthropic 未收购 OnePWR 股权、无员工转移，直接承接两年前锁定的卡特彼勒排产位与工程安装权 | • 单位造价与设备选型物理复核（本工作台推断）：<br/>  1. \$3.4B ÷ 1.7 GW = \$2,000 / kW（且 \$3.4B 相当于卡特彼勒 2026Q3 整个 Power Generation 部门单季营收的 ~99%）；<br/>  2. 卡特彼勒面向数据中心表后（BTM）主电源的两大主力硬件为：Peoria / 拉斐特产线的 Cat G3520（2.5–4.5 MW）/ CG260（4.3 MW）大型燃气往复式内燃机，以及圣地亚哥 Solar Turbines 产线的 Titan 130（16.5 MW）/ Titan 250（23 MW）/ Titan 350（38 MW）工业燃气轮机；<br/>  3. 2024 年预订时的裸机单价约 \$850–\$1,150/kW，加上变电站、SCR 脱硝、余热管理及 EPC 安装工程后，\$2,000/kW 交钥匙总包价较 2026 年现货溢价（\$2,500–\$3,000/kW 且排期至 2029 年）节约 20%–33% 成本并提前 2–3 年 通电 | ✅ 工程量纲闭环<br/>\$2,000/kW 含设备+EPC 安装 |
+- 交易机制（单买排产槽位、零实体并购）：2026 年 9 月下旬签署（[FT 2026-11-08 披露](https://www.sec.gov/)），Anthropic, PBC 以 \$3.4B 绑定协议受让总部位于德州 San Antonio 的微电网及主电源开发商 OnePWR Solutions 原定采购的 1.7 GW Caterpillar Inc. 重型天然气发电设备订单及 EPC 安装工程权，折合单位 CapEx 约 \$2,000/kW。该批设备涵盖大缸径往复式燃气内燃机（Cat G3520 / CG260 系列）及圣地亚哥子公司 Solar Turbines 工业燃气轮机（Solar Titan 130 / 250 / 350）。OnePWR 早于 2024 年即向 Caterpillar 下单锁定 2026–2027 年交付槽位，规避了后续欧美燃机 2029–2030 年的排产拥堵；其联合创始人兼首席商务官 Antti Ekqvist 曾任 Caterpillar 全球海工经理及油气/电力业务开发主管，并主导设计了 Caterpillar 内部跨国大机组融资与槽位预留项目 Asset Financial Solutions (AFS)。2026 年 3 月，Caterpillar、OnePWR Solutions 与碳管理开发商 Vero3 曾联合发布 500 MW 初始站点合作，计划集成燃气主电源、前端工程设计（FEED）碳捕集、电池储能（BESS）与地质 CO2 封存。至 2026 年 Q3，因非投资级开发商项目融资收紧，OnePWR 无力承担数十亿美元尾款节点付款，原计划作为购电方（PPA）的 Anthropic 直接接手设备订单与 EPC 权，但未收购 OnePWR 公司实体，亦无 OnePWR 员工转入 Anthropic。
+- Form S-1/A 财务底盘与 \$895.4B 承诺金字塔（[SEC 2026-11-02 申报](https://www.sec.gov/)）：截至 2026-09-30 的 9M 2026，Anthropic 营收达 \$33.2B（Q3 2026 单季 \$16.96B，依赖 >11,900 家年消费超 \$100,000 的企业客户），GAAP 净亏损 \$104.0B，总流动性 \$146.6B（含现金、现金等价物、有价证券及未提取信贷额度）。公司累计采购义务与租赁承诺达 \$895.4B，其中 \$69.8B 需在 2026-10 至 2027-09 的 12 个月内支付，另有 \$213.8B（23.9%）附带可执行的终止权或先决条件（取决于开发商能否完成项目融资、机房竣工及并网审批）：
+  1. Tier 1 超大规模云厂最低承购（Take-or-Pay ≥ \$276.2B）：Google Cloud 至少 \$121.3B、Amazon Web Services (AWS) 至少 \$110.0B、Microsoft Azure 至少 \$44.9B。
+  2. Tier 2 第三方 GPU 云与 SpaceXAI 租约：2026 年 5–10 月与 SpaceXAI（原 xAI，2026 年 6 月并入 SpaceX）签订最高 \$120.5B NVIDIA GPU 算力租约（全额交付后约 \$3.1B/月），另有 Nscale 与 Lambda 合同。
+  3. Tier 3 Anthropic Direct（第三方机壳自租芯片）：与 Fluidstack 等开发商合作建设数据中心机壳并置入 Anthropic 自租芯片，包含 2026 年 5 年期约 \$125.2B 设备租赁安排，以及上限 \$4.7B 的开发商长交期电气/电力设备担保与成本补偿协议。
+  4. Tier 4 直接上游电力设备槽位承接：\$3.4B / 1.7 GW 仅占 \$895.4B 总承诺的 0.38%（约 0.4%）、\$69.8B 一年现金义务的 4.87%（约 5%）与 \$146.6B 流动性池的 2.32%（约 2.3%）。
+- 2026 年 11 月初资本市场压力背景：2026-11-03 美国中期选举后，11-05 Nasdaq Composite 下跌 5.5%、Nasdaq-100 下跌 6.4%（蒸发约 \$2.5 trillion 市值）、PHLX 半导体指数（SOX）大跌 12%。大型云厂（Amazon、Alphabet、Microsoft）仅跌 2% 至 4%，而高杠杆中间层 Neocloud 与机房开发商重挫：CoreWeave 跌 10%、Nebius 跌 15%，Applied Digital、Cipher Digital、IREN 跌幅均超 14%；UBS 测算约 30% 的 2028 年预期美国数据中心产能面临延期或暂停，Blackstone 警示部分数据中心债券档位可能被评为非投资级（垃圾级）。
 
----
+#### 2. xAI / SpaceX（SpaceXAI）三级燃气轮机与航改机扩张
 
-### 二、用户关注焦点深挖：xAI 三大燃机动作 + Alphabet 收购 Intersect + Anthropic 槽位接盘全细节还原
+- 第一级：\$2.0B 移动燃机采购 + 逾 \$1.0B 收购 APR Energy + Solaris (SEI) 舰队：SpaceX Form S-1 披露 \$2.8B 直接燃机采购承诺，服务于孟菲斯 Boxtown 的 Colossus 1 与密西西比 Southaven 的 Colossus 2 集群，其中包含 2026 年 4 月下旬约 \$2.0B 移动式燃气轮机协议及 2026 年 3 月 \$805M–\$925M 固定燃机订单。在合作运营端，Solaris Oilfield Infrastructure 于 2024 年 9 月以 \$200M（\$60M 现金 + \$140M 股票）收购 Mobile Energy Rentals LLC (MER) 并更名为 Solaris Energy Infrastructure（NYSE: SEI），通过与 xAI 设立合资公司 Stateline Power, LLC 部署数十台 Solar Taurus 60 / SMT60（5.7 MW）、Solar Titan 130 / SMT130（16.5 MW）及 Solar Titan 250 / Titan 350（23–38 MW）车载燃机，支撑 SEI 签约舰队向 2029 年 3.2–3.5 GW 扩张。2026 年 5 月 FTC HSR 早结通知进一步确认，Elon Musk / SpaceXAI 收购位于佛州 Jacksonville 的 New APR Energy LLC（少数股东出售 5% 股权作价约 \$50.4M，对应隐含企业价值逾 \$1.008B），直接囊括逾 1.0–1.1 GW、以 30 余台 GE Vernova TM2500（LM2500+G4 航改机，单台约 30–35 MW）为核心的全球移动发电舰队。
+- 第二级：斗山能源 12 台（12-Unit）× 380 MW DGT6-300H S2 重型 H 级燃机（4.56 GW）：韩国 Doosan Enerbility Co., Ltd. 分三批获得 xAI / SpaceXAI 订单——2025-10 首批 2 台、2025-12 追加 3 台含发电机（2025 年累计 5 台 / 1.90 GW，排期 2026–2028 年交付）、2026-03 单笔超级大单 7 台配发电机（2029 年 5 月起按每月 1 台燃机配发电机节奏顺次交付），合计 12 台 × 380 MW = 4,560 MW（4.56 GW）单循环出力（按 2 拖 1 联合循环配置可超 6.8 GW，每套超 1,140 MW）。2026-10-06 斗山在昌原（Changwon）总部举行首台发运仪式。xAI 承担首台套（FOAK）风险的核心动因在于 GE Vernova 7HA.03、Siemens Energy SGT6-9000HL 与 Mitsubishi Power M501JAC 北美槽位已排至 2029–2030 年，而斗山作为全球第 5 家掌握高温合金热端铸造与重型锻造的整机厂可在 2026–2028 年交付首批 5 台。
+- 第三级：FTAI Aviation / J&F Power Systems 1 GW CFM56 航改燃机订单：FTAI Aviation Ltd.（NASDAQ: FTAI）依托全球最大的独立 CFM International CFM56 航空发动机池（持有逾 400 台套并在 Montreal、Miami、Rome 运营 MRO 工厂），于 2025 年 12 月末创立 FTAI Power，将退役 Boeing 737 / Airbus A320 喷气发动机（A320 Jet Engines）的 CFM56-5B / CFM56-7B 高压核心机拆除前端风扇、加装工业动力涡轮并耦合 60Hz 发电机，改造为 Mod-1 型 25 MW 航改燃气轮机发电机组（Aeroderivative Gas Turbine Generator）。FTAI 与杰瑞股份（Jereh Group，002353.SZ，具备北美 Siemens SGT-A35/RB211 与 Baker Hughes LM2500 成撬经验）组建合资公司 J&F Power Systems LLC，于 2026-07-22 签署 5 年主供货协议（MSA）及 \$1.465B 初始采购订单（约 60–75 台 / 1.5–1.8 GW，交付至 2027-11）。2026 年 10 月 Q3 财报显示，Mod-1 已完成 25.0 MW 峰值 / 23.1 MW 连续基荷多燃料测试，累计锁单超 100 台（>2.5 GW，2027–2028 年交付，月产能爬坡至 10–15 台），其中 xAI 的 1 GW 份额（约 40 台 Mod-1，隐含设备价值约 \$800M–\$975M）为其核心超大规模客户部署。
 
-用户提到的这五笔交易（xAI 三笔 + Alphabet 一笔 + Anthropic 一笔），恰好构成了 2025–2026 年北美 AI 巨头绕开公用事业电网、争夺物理发电权的教科书级样本。以下按一手披露逐笔还原交易细节：
+#### 3. Alphabet \$4.75B 整平台收购 Intersect Power（2025-12 至 2026-03）
 
-#### 1. SpaceX 旗下 xAI 的三笔燃气轮机豪赌（累计锁定超 7.8 GW 移动+重型+航改燃机）
+- 两阶段架构：2024 年 12 月 Google、Intersect Power 与 TPG Rise Climate 启动“Power-First”共址园区分阶段合作（先建多吉瓦清洁发电与储能园区，再将 Google 数据中心园区共址接入同一高压并网点），由 Google 与 TPG 领投超 \$800M 少数股权，瞄准 2030 年前开发 \$20B 能源基建。2025-12-22 Alphabet Inc. 宣布以 \$4.75B 现金加承接项目债务整体收购（Acquisition）Intersect Power，并于 2026-03-10 正式交割（Cleary Gottlieb 任法律顾问）。
+- 资产边界：Alphabet 完整吸收由创始人兼 CEO Sheldon Kimber 领衔的开发与并网工程团队及在建/待建多吉瓦共址能源与数据中心管线（核心资产为德州 ERCOT West 的 Haskell County 多吉瓦共址园区）；德州与加州部分已投运光伏/储能及独立开发资产被剥离为独立 yieldco，继续由 TPG Rise Climate、Climate Adaptive Infrastructure 与 Greenbelt Capital Partners 持有。
 
-##### （1）今年早些时候 20 亿美元 移动式燃气轮机采购（外加 >10 亿美元 秘密买断 APR Energy 与 Solaris 合资车队）
-- 一手法定披露源：SpaceX Form S-1 招股说明书（2026 年 5/6 月合并 xAI 上市前提交 SEC）。招股书披露，为解决田纳西州孟菲斯（Colossus 1）与密西西比州 Southaven（Colossus 2）超算集群的燃眉之急，公司签下了总额高达 28 亿美元（\$2.8B） 的燃气轮机直接采购承诺：
-  1. 20 亿美元（\$2.0B）移动式燃气轮机协议（2026 年 4 月下旬签署）：专门采购车载撬装移动式燃气轮机（Trailer-mounted Mobile Gas Turbines）及配套辅助设备，用于在变电站并网获批前直接拉到机房围墙内（Inside-the-Fence）孤网发电；
-  2. 8.05 亿–9.25 亿美元 固定式重型燃机订单（2026 年 3 月签署）：交付期排至 2029 年（对应下文韩国斗山订单）。
-- xAI 移动燃机的三大物理来源（为什么马斯克能在 122 天–9 个月内点亮 20 万卡集群？）：
-  - 渠道 A —— 与 Solaris Energy Infrastructure（NYSE: SEI）成立合资公司 Stateline Power, LLC：原油田砂石物流商 Solaris 于 2024 年 9 月以 2 亿美元 收购移动发电租赁商 Mobile Energy Rentals（MER） 并更名为 SEI，大量采购卡特彼勒旗下 Solar Turbines 的 SMT60（5.7 MW）、SMT130 / Titan 130（16.5 MW）与 Titan 350（38 MW）车载燃机，在孟菲斯与 Southaven 跨州边界为 xAI 部署了逾 400–600 MW 移动燃机阵列（推动 SEI 远期签约车队冲上 3.2–3.5 GW）；
-  - 渠道 B —— 2026 年 5 月超 10 亿美元 秘密全资收购全球移动燃机巨头 APR Energy：根据 美国联邦贸易委员会（FTC）2026 年 5 月发布的反垄断早结通知（Early Termination Notice），马斯克通过 New APR Energy LLC 在未发任何新闻稿的情况下秘密买断了总部位于佛罗里达州杰克逊维尔的移动发电运营商 APR Energy（少数股东披露 5% 股权作价 5,040 万美元，隐含整体收购估值 >10.08 亿美元）。此举让 xAI 一次性拿到了 APR Energy 遍布全球的 >1.0–1.1 GW 现货移动燃机车队（核心为 30 余台套 GE Vernova TM2500 车载航改燃气轮机，单台 30–35 MW，数周内即可拖车进场发电）；
-  - 渠道 C —— 2026 年 4 月下旬直接向主机厂/成套商签下的 20 亿美元 移动燃机买断大单。
-- ⚠️ 代价与合规反噬（本工作台核查）：xAI 利用美国《清洁空气法》对“非固定移动热源（停驻不满 364 天）”的环评豁免漏洞在孟菲斯和 Southaven 强跑数十台无 SCR 深度脱硝的车载燃机，引发 NAACP 与南方环境法中心（SELC）发起联邦诉讼，最终在 2026 年秋遭遇 Southaven 临时移动燃机联邦法院败诉 及 10 月 20 日孟菲斯市议会 135 天新数据中心暂停冻结令——这也是为何 xAI 必须加速转向高效率、低排放的固定式 H 级重型燃机（斗山）与新型园区电源。
+#### 4. 北美云厂与 AI 实验室电力并购及长单全览（2024–2026）
 
-##### （2）在韩国斗山（Doosan Enerbility）380MW H 级燃机“零商运业绩”下连砸 12 台（4.56 GW）重型燃机订单
-- 一手披露与三批次订单时间线：韩国重工巨头 斗山能源（Doosan Enerbility，原斗山重工业） 官方公告显示，xAI（SpaceXAI）在短短 5 个月内分三批包揽了斗山累计 12 台 380MW 超大型 H 级燃气轮机（型号 DGT6-300H S2）及配套发电机，单循环总装机高达 4,560 MW（4.56 GW；若组合成 2 拖 1 燃气-蒸汽联合循环则超过 6.8 GW）：
-  1. 第一批（2025 年 10 月）：签约出口美国 2 台 380MW 燃气轮机（韩国历史上首次向美国本土出口重型燃机）；
-  2. 第二批（2025 年 12 月）：追加 3 台 380MW 燃气轮机及发电机（前两批合计 5 台 / 1.90 GW，锁死 2026–2028 年交付期；2026 年 10 月 6 日，首台出口美国的 380MW DGT6-300H S2 燃机已在韩国庆尚南道昌原总部举行官方出厂装船仪式）；
-  3. 第三批（2026 年 3 月）：单笔追加 7 台 380MW 燃气轮机及配套发电机（对应 SpaceX S-1 披露的 3 月份 \$805M–\$925M 燃机采购合同），定于 2029 年 5 月起按“每月连续交付 1 台套燃机+发电机”的节奏发运。
-- ✅ 对“没有一个商运业绩”的硬核工程拆解（DGT6-300H S1 vs S2 的关键区分，本工作台核查）：
-  - 斗山有什么业绩？ 2019 年斗山成功研制韩国首台国产重型燃机 DGT6-300H S1（270 MW 级，单循环效率 >40%，联合循环 >60%），使韩国成为继美、德、日、意之后全球第 5 个掌握重型燃机独立设计与高温部件制造的国家。该台 270 MW S1 原型机 安装在韩国西部发电（KOWEPO）金浦热电联产电厂（Gimpo CHP），于 2023 年 7 月正式投入商业运行，截至 2025 年初已累计安全商运 超 15,000 小时。
-  - 为什么说 xAI 买的 380MW 机型确实是“0 商运业绩”？ xAI 订购的并非金浦电厂那款 270MW 的 S1，而是斗山全新跨代放大的 DGT6-300H S2（单台 380 MW 超大型 H+ 级燃机，透平入口温度提至 ~1,600°C 级，单循环热效率 >43%、2 拖 1 联合循环出力 >1,140 MW 且效率 >63%，压气机流量与高温涡轮叶片气动外形全面重构）。虽然韩国本土电厂（保宁新复合、安东 2 号机、盆唐、丽水）也采购了 S2，但本土首台 S2 计划到 2026 年底才并网商运——也就是说，在 xAI 于 2025 年 10 月至 2026 年 3 月豪掷近 15 亿美元连下 12 台订单时，全球范围内确实没有任何一台 380MW DGT6-300H S2 拥有哪怕 1 小时的商业运行记录（0 Commercial Operating Hours）。
-  - xAI 敢冒“首台套（FOAK）转子热障涂层与叶片颤振风险”的底层算账（本工作台推断）：
-    1. 时间差就是算力生命线：GE Vernova（7HA.03）、西门子能源（SGT6-9000HL）、三菱动力（M501JAC）北美排产已排到 2029–2030 年；斗山昌原工厂拥有自有大型万吨锻压机与高温超合金精密铸造线，能把首台 380MW 燃机在 2026 年 10 月 就装船发往美国，比三巨头整整快了 3 年；
-    2. 极致的性价比：按 SpaceX 招股书 3 月份 7 台合同约 \$805M–\$925M 折算，斗山 380MW 燃机+发电机成套单价仅约 \$115M–\$132M / 台（折合裸机仅 \$303–\$347 / kW），不足欧美三巨头当前溢价水平的一半。
+- Amazon / AWS：2024 年 3 月以 \$650M 收购 Talen Energy 旗下紧邻宾州 2.5 GW Susquehanna 核电站的 Cumulus Data Center Campus（规划最高 960 MW 表后核电直供，但 2024 年 11 月 FERC 因电网成本转嫁争议否决其 ISA 负荷从 300 MW 扩至 480 MW）；2024 年 10 月向 X-energy 战略投资逾 \$500M 并建立 5 GW SMR 合作（含华盛顿州 Energy Northwest 300 MW Cascade 项目及维吉尼亚 Dominion Energy 合作）。
+- Microsoft：2024 年 9 月与 Constellation Energy 签署 20 年期（20-Year）\$1.6B PPA 重启三里岛 1 号机组（Crane Clean Energy Center），锁定 835 MW 专用核电基荷（目标 2028 年重启）；2024 年 5 月与 Brookfield Asset Management 达成 10.5 GW 全球可再生能源框架（2026–2030 年交付，对应 CapEx 逾 \$10B）；2025 年 1 月联合 Chevron、Engine No. 1 与 GE Vernova 推出 4 GW Power Foundries，基于 7 台 GE Vernova 7HA 燃机于 2027 年起向西德州 Permian 与美国东南部提供 BTM 供电。
+- Alphabet 其他电源补充：2026 年末从 Crusoe 接手怀俄明州 \$17B 混合园区前期开发（集成电网供电、天然气发电与 Bloom Energy 燃料电池）；另签有 Kairos Power 500 MW 熔盐 SMR 主购电协议（首堆 2030 年投运、2035 年满额 500 MW）及内华达 Fervo Energy 115 MW 增强地热项目。
+- Meta：2024–2026 年通过 Entergy Louisiana 监管备案建设逾 2.2 GW 专用 CCGT 联合循环燃气电厂，配套路易斯安那州 Richland Parish 逾 \$10B AI 园区；2024 年 12 月发布 1 GW 至 4 GW 核电 RFP（瞄准 2030 年代），并于 2024 年 8 月与 Sage Geosystems 签署 150 MW 地压地热 PPA。
+- OpenAI / SoftBank / Oracle（Stargate 生态）：SB Energy（SoftBank）俄亥俄 PORTS-Pike 10 GW 园区由 OpenAI 承租 8 GW-IT（20 年期，获 NVIDIA \$150M 投资与 4.25 GW-IT 信用兜底），配套 9.2 GW 规划天然气燃机及 AEP \$4.2B–\$5.1B 的 765-kV 输电升级（2026-11-06 Elon Musk 指控软银存在燃机订单违约）。Oracle 与 Bloom Energy（NYSE: BE）签署最高 2.8 GW SOFC 固体氧化物燃料电池框架，其中新墨西哥州 Project Jupiter（Blue Owl / STACK Infrastructure 与 BorderPlex Digital 开发）规划部署最高 2.45 GW（1.2 GW 固约），但因 Energy Transfer 17 英里 Green Chile 天然气管道审批延至 2027 年 2 月，触发 Oracle 2026 年 9 月不可抗力通知及 ING 于 2026-11-19 挂牌 \$500M BWIC 贷款折价抛售。
+- Crusoe & Neoclouds：2026 年 4 月 Crusoe 向 ProEnergy 订购 650 MW（13 台 × 50 MW PE6000 航改燃机，由 GE CF6-80C2 宽体客机核心机翻新），计划 2027 年交付德州 Abilene 的 Lancium / Stargate 园区；INNIO N.V.（Nasdaq: INIO，旗下 Jenbacher / Waukesha）积累 \$8.0B 在手订单，含联合 Aggreko 交付至 2031 年的单客户 1.72 GW 往复式燃气内燃机订单。
 
-##### （3）2026 年 10 月给 FTAI Aviation 下达 1GW 航改燃机（Mod-1 CFM56 航空发动机改制）订单
-- FTAI 是谁？一家飞机发动机租赁公司为什么能卖 1GW 发电设备？
-  - FTAI Aviation Ltd.（NASDAQ: FTAI） 是全球最大的 CFM56 民航客机发动机 独立售后资产持有商与维修（MRO）巨头。CFM56（由 GE 与法国赛峰合资研制）是人类航空史上产量最大（超 22,000 台）、可靠性验证最充分的喷气发动机，广泛装载于 波音 737NG 与 空客 A320ceo 客机；FTAI 自持超过 400 台航空发动机及海量核心机模块，并在蒙特利尔、迈阿密和罗马拥有大型航空发动机大修厂。
-  - 技术跨界机制（“把退役波音 737 发动机变成数据中心发电机”）：传统航改燃机霸主 GE Vernova（LM2500 / LM6000，衍生自 CF6/GE90 航空发动机）因军用舰船与波音/空客新机航发涡轮叶片产能挤兑，交期同样拉长至 2028 年。FTAI 于 2025 年 12 月成立 FTAI Power，并联合在中国及北美拥有丰富燃机成套经验的 杰瑞股份（Jereh Group，002353.SZ） 组建合资公司 J&F Power Systems LLC，将剩余飞行寿命不适合继续装机飞行的 CFM56-5B / CFM56-7B 航空发动机高压核心机（Gas Generator） 拆去前端风扇，后接新增的工业动力透平（Power Turbine）与 60Hz 发电机，集成进集装箱式撬装模块，推出单台 25 MW 的 Mod-1 航改燃气轮机发电机组（峰值出力 25.0 MW、连续基荷出力 23.1 MW，热效率 ~38%–40%，10 分钟内冷启动满载）。
-- 2026 年 7–10 月订单爆发与 xAI 1GW 锁单细节：
-  - 2026 年 7 月 22 日：J&F Power Systems 官宣与一家头部超大规模算力商签署 5 年主供货协议（MSA）及首笔 14.65 亿美元（\$1.465B）初始采购订单，定于 2027 年 11 月前分批交付完毕；
-  - 2026 年 10 月下旬（FTAI 2026Q3 财报确认）：FTAI 宣布 Mod-1 已圆满完成 25 MW 峰值满负荷多燃料实测，2027–2028 年已签约在手订单突破 100 台套（总装机超 2.5 GW），月产能正冲刺 10–15 台/月；其中 xAI 在 10 月份敲定的 1GW 订单（对应约 40 台 × 25 MW Mod-1 航改机组，按单台全包撬装价 \$20M–\$24.4M 计，合同规模约 8.0 亿–9.75 亿美元，折合 \$800–\$975/kW），成为利用民航存量供应链降维破解数据中心缺电的标志性手笔。
+### 二、事实纠偏与跨文冲突
 
----
+- FTAI Aviation 订单金额与客户范围错配（对照工作台本体边）：工作台本体边记录 FTAI Aviation Ltd. 向 xAI 供应 1 GW CFM56 航改燃机的金额为 \$1.46B。经一手公告核验，\$1.465B（2026-07-22）系 FTAI 与杰瑞股份合资公司 J&F Power Systems 签署的 5 年 MSA 首批 60–75 台（约 1.5–1.8 GW）打包采购订单，而 FTAI Q3 2026 财报显示的超 100 台（>2.5 GW）总在手订单在官方文本中均以“头部国际云服务商/超大规模算力方”匿名披露，其中归属于 xAI 的 1 GW（约 40 台 Mod-1）对应隐含设备价值约 \$800M–\$975M，且具体分批交付排期与单台租买细则未在 SEC 10-Q 单列。
+- 斗山能源“零商运业绩”的型号边界区分：斗山初代自研 H 级燃机为 270 MW 级 DGT6-300H S1（单循环效率 >40%、联合循环 >60%），已于 2023 年 7 月在韩国西部发电（KOWEPO）金浦热电厂（Gimpo CHP）投入商运并在 2025 年初累计运行逾 15,000 小时；但 xAI 采购的 380 MW DGT6-300H S2 属于大幅放大的 H+ 级改型（单循环效率 >43%、联合循环 >63%、燃烧初温约 1,600°C、全新压气机与透平叶片气动设计），在 2025-10 至 2026-03 下单时，尽管韩国本土电厂（KOMIPO Boryeong New CCGT、KOSPO Andong Unit 2、Bundang、KOWEPO Yeosu）已订购该机型待 2026–2029 年投运，全球范围内 DGT6-300H S2 的实际商运小时数仍为 0。
+- Anthropic Form S-1/A 表观亏损与承诺分母边界：9M 2026 GAAP 净亏损 \$104.0B 中约 \$94.3B（90.7%）源自可转债与优先股负债的公允价值重估非现金项，不可直接等同于经营现金消耗；\$895.4B 总承诺中有 \$213.8B（23.9%）附带可执行终止权或先决条件，而 \$3.4B 槽位承接仅占流动性池 \$146.6B 的 2.32%。
+- SpaceX 合并 xAI 时间口径差异：工作台本体边将 SpaceX 合并吸收 xAI 标注为 2026-02 至今，而本组一手招股书文本记载合并完成节点为 2026 年 6 月（随后 SpaceXAI 于 5 月至 10 月与 Anthropic 签署最高 \$120.5B GPU 算力租约）。
 
-#### 2. Alphabet（Google）收购清洁能源与数据中心开发商 Intersect Power（2025.12 签约 → 2026.03 交割）
-- 交易背景与对手方画像：Intersect Power（由前 Recurrent Energy 高管 Sheldon Kimber 创立，TPG Rise Climate 等控股）是北美顶级的公用事业级光伏、储能与绿氢/清洁能源园区开发商，手握德州（ERCOT）与加州（CAISO）大量已走完漫长并网排队（Interconnection Queue）的高压变电站接入权。
-- 从“战略参股”到“47.5 亿美元全资买断平台”的两步走还原：
-  1. 第一步（2024 年 12 月战略领投 + 200 亿美元 同址园区合作）：Google 联合 TPG Rise Climate 领投 Intersect Power 逾 8 亿美元 少数股权融资，双方建立名为 *“Power-First（电力先行）”* 的同址开发模式——由 Intersect 在紧邻新建多吉瓦清洁能源+储能电站的同一高压变电站围墙内，同步为 Google 规划超大规模数据中心园区，目标是到 2030 年落地 200 亿美元（\$20B） 清洁电力基建；
-  2. 第二步（2025 年 12 月 22 日签署最终并购协议 → 2026 年 3 月 10 日正式完成交割）：眼看外部购电协议（PPA）的审批与协调速度仍跟不上 TPU 集群扩张，Alphabet 于 2025 年 12 月 22 日 宣布以 47.5 亿美元（\$4.75B）全现金 + 承接项目债务（Assumption of Debt） 的代价直接收购 Intersect Power，并于 2026 年 3 月 10 日 正式交割（Cleary Gottlieb 担任法律顾问）。
-- 极其精巧的资产剥离（Carve-out）结构：
-  - Alphabet 买走了什么？ 买走了 Intersect Power 的 整个开发平台、Sheldon Kimber 带领的工程与电网并网团队，以及数吉瓦（Multi-GW）正在建设和开发中的“清洁能源+数据中心同址（Co-located）园区”项目管线（其中最核心的旗舰资产是位于德克萨斯州 Haskell County 的超大型风光储+燃气调峰+数据中心一体化基地）；
-  - Alphabet 剥离了什么？ Intersect 旗下一批已在德州和加州投运的传统纯公用事业发电存量资产（对 Google 新增算力无增量意义且拉低 ROIC）被剥离在交易之外，由 TPG Rise Climate、Climate Adaptive Infrastructure 和 Greenbelt Capital Partners 继续作为独立发电公司持有。
+### 横向对比
 
----
-
-### 三、横向全景矩阵：北美九大算力巨头「电力并购与大额发电设备订单」总览（2024–2026）
-
-为了把上述案例放入全行业坐标系，本工作台将 2024–2026 年北美云大厂与 AI 算力方的全部重磅电力并购与 GW 级设备订单 梳理为以下全景矩阵，并对比四种主流资本模式的硬约束：
-
-#### 1. 北美 AI 算力巨头电力收购与大额设备订单全景表
-
-| 算力巨头 | 代表交易 / 订单项目 | 交易对手 / 设备原厂 (OEM) | 获电模式与技术路线 | 装机容量 | 合同金额 / 估值 | 交付与通电窗口 | 核心工程机制与现实卡点（本工作台核查） |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Anthropic | 德州卡特彼勒排产槽位接盘（2026.09 签约，11.08 FT 披露） | OnePWR Solutions（卖方）<br/>Caterpillar / Solar Turbines（原厂） | 排产槽位接盘（Slot Takeover）<br/>重型燃气内燃机/燃机 + EPC 安装 | 1.7 GW | \$3.4B<br/>（\$2,000/kW） | 2026年末–2028年 | 借 OnePWR 联创 Antti Ekqvist（前卡特彼勒 AFS 架构师）2024 年锁定的低价槽位，跳过开发商融资困局；另在 S-1/A 披露 \$4.7B 开发商长交期设备担保 |
-| xAI / SpaceX | ① 移动式燃机直采 + Solaris 合资（2024.09–2026.04） | Solaris Energy Infra (SEI)<br/>Solar Turbines（Titan 130/350） | 移动燃机直采 + 租赁 JV<br/>车载撬装工业燃气轮机 | 直采 ~1.5 GW<br/>SEI 车队 3.2–3.5 GW | \$2.0B 直采承诺<br/>（SEI 收购 MER \$200M） | 已投运 / 2026–2027 | 支撑孟菲斯 Colossus 1/2 极速通电；但因无证移动热源 NOx 排放遭 NAACP 起诉，Southaven 临时燃机联邦败诉 |
-| xAI / SpaceX | ② 秘密全资收购 APR Energy（2026.05 FTC 早结公告） | New APR Energy LLC（标的）<br/>GE Vernova（TM2500 原厂） | 整家买断移动发电运营商<br/>30+ 台 TM2500 车载航改燃机 | >1.0–1.1 GW | >\$1.008B<br/>（5%股权作价 \$50.4M） | 2026.05 即刻并表 | 一次性吞下全球最大现货航改移动燃机车队之一，单台 30–35 MW 数周即可拖车进场，省去新机排产等待 |
-| xAI / SpaceX | ③ 韩国斗山 H 级重型燃机三连单（2025.10 / 2025.12 / 2026.03） | Doosan Enerbility（韩国斗山能源，昌原工厂） | 跨国首台套（FOAK）重型燃机直采<br/>DGT6-300H S2（单台 380MW） | 4.56 GW 单循环<br/>（12台；联合循环 >6.8 GW） | 估 \$1.4B–\$1.6B<br/>（其中7台批次 \$805M–\$925M） | 前5台 2026.10–2028（首台10.06已发运）；后7台 2029.05起每月1台 | 380MW S2 签约时全球 0 商运业绩（仅 270MW S1 在金浦有 1.5 万小时记录），以承担首台套转子风险换取比 GEV/西门子快 3 年的交期与 ~\$320/kW 裸机低价 |
-| xAI / SpaceX | ④ FTAI 航改燃机 1GW 大单（2026.07 MSA / 2026.10 确认） | FTAI Aviation (FTAI Power)<br/>J&F Power Systems（与杰瑞合资） | 退役民航客机引擎改制燃机<br/>波音737/A320 CFM56 改 Mod-1（25MW） | 1.0 GW（约40台）<br/>（FTAI 总锁单 >100台 / >2.5GW） | xAI 份额估 \$800M–\$975M<br/>（J&F 首单 PO \$1.465B） | 2026Q4–2027.11 | 完美绕开重型燃机高温叶片瓶颈，直接盘活 FTAI 手中 400+ 台存量 CFM56 航发核心机，25MW 峰值/23.1MW 基荷，10 分钟冷启动 |
-| Alphabet (Google) | ① 全资收购 Intersect Power（2025.12.22 官宣，2026.03.10 交割） | Intersect Power（Sheldon Kimber 团队，原股东 TPG Rise Climate） | 全资买断清洁能源+园区开发商<br/>德州 Haskell 等风光储气+机房同址 | Multi-GW 管线<br/>（前序合作框架 \$20B） | \$4.75B 现金 + 承债 | 2026–2030 分批并网 | 剥离存量纯发电项目，仅买走开发团队、并网路权与在建同址园区（Power-First），把变电站排队权收归 Google 基建部内部化 |
-| Alphabet (Google) | ② 怀俄明州 170 亿美元混合能源园区 + Kairos 核电（2024.10–2026.10） | Crusoe（前期开发权转让）<br/>Kairos Power（熔盐堆 SMR） | 收编开发权 + 第四代 SMR 长协<br/>电网 + 燃气 + Bloom 燃料电池 / SMR | 怀俄明 GW 级<br/>Kairos 500 MW | 怀俄明总投资 \$17B | 怀俄明 2027–2029<br/>Kairos 2030–2035 | 2026 年底从 Crusoe 手中买下怀俄明州混合电力园区前期成果；Kairos 首座示范堆需至 2030 年，远水难救近火 |
-| Oracle / OpenAI / SoftBank | ① 新墨西哥州 Project Jupiter 燃料电池微网（2026.04–2026.09） | Bloom Energy (NYSE: BE)<br/>Blue Owl / STACK / BorderPlex | 表后固体氧化物燃料电池（SOFC）<br/>天然气直供非燃烧发电微网 | 园区最高 2.45 GW<br/>（实质签约 1.2 GW，总框架 2.8 GW） | BE 合同估 \$3.0B+<br/>（园区 IRB 框架号称 \$165B） | 原定 2026，现因管道卡壳推迟至 2027.02+ | 虽避开燃机排产与 NOx 环评，但 Energy Transfer 17 英里天然气支线管道路权被卡，触发 Oracle 2026.09 发出不可抗力通知及 ING 11.19 抛售 \$500M 数据中心债 |
-| SoftBank / OpenAI | ② 俄亥俄州 PORTS-Pike 10GW 超算基地（2026.03 动工 / 2026.08 官宣） | SB Energy（软银全资）<br/>AEP Ohio（765-kV 高压网） | 自建超大燃机群 + 特高压并网<br/>规划新建 9.2 GW 燃气轮机 | 总负荷 10 GW（OpenAI 租 8 GW-IT）<br/>配套 9.2 GW 燃机 | AEP 输电升级 \$4.2B–\$5.1B<br/>（NVIDIA 投 \$150M 背书 4.25GW） | 规划 2027–2030 | 2026-11-06 马斯克公开点名“软银燃气轮机订单正在违约（defaulting on their turbine orders）”，暴露巨型规划在项目融资与气源落地上的脆弱性 |
-| Microsoft | ① 三哩岛核电重启 + Brookfield 绿电 + 雪佛龙 4GW 燃机（2024.05–2025.01） | Constellation Energy（三哩岛）<br/>Chevron / Engine No.1 / GEV | 存量核电包销 + 表后重型燃机代建<br/>压水堆重启 + 7 台 GEV 7HA 燃机 | 三哩岛 835 MW<br/>Brookfield 10.5 GW<br/>雪佛龙 4.0 GW | 三哩岛重启投资 \$1.6B<br/>Brookfield 估 >\$10B | 雪佛龙燃机 2027年底<br/>三哩岛 2028年 | 雪佛龙与 Engine No.1 锁定 7 台美国本土造 GE Vernova 7HA 槽位建德州/东南部“Power Foundries”孤网电站，帮微软补齐 2027–2028 核电上线前的空窗 |
-| Amazon (AWS) | 宾州 Susquehanna 核电同址园区并购 + X-energy SMR（2024.03–2024.10） | Talen Energy（Cumulus 园区）<br/>X-energy（高温气冷堆 SMR） | 表后核电园区直接并购 + SMR 领投<br/>核电站围墙内直连供电 | Talen 960 MW<br/>X-energy 5.0 GW（至2039） | 收购 Cumulus \$650M<br/>领投 X-energy \$500M+ | Talen 首期 300 MW 已通；SMR 2030年代 | ⚠️ 监管硬卡点：2024 年 11 月 美国联邦能源管理委员会（FERC）驳回 Talen 将表后核电直供从 300 MW 扩至 480 MW 的修改版并网协议（ISA），认定大厂“掐尖吃走存量基荷核电”会把电网备用费转嫁给普通居民 |
-| Meta | 路易斯安那州 2.2GW 专属燃气电厂 + 1–4GW 核电招标（2024.12–2026） | Entergy Louisiana（公用事业代建）<br/>Sage Geosystems（地热 150MW） | 公用事业定制专属 CCGT 燃气电厂<br/>3 座新建联合循环燃机厂 | Entergy >2.26 GW CCGT<br/>核电招标 1–4 GW | 支撑 Richland Parish \$10B+ 园区 | Entergy 燃机 2028–2029<br/>核电 2030年代初 | 走传统公用事业州监管审批（LPSC）代建燃气电厂，虽无需自己买燃机，但受制于州公用事业听证会与 3–4 年建设周期 |
-| Crusoe | 德州 Abilene Stargate 园区航改燃机抢装（2025–2026.04） | ProEnergy（PE6000 成套商）<br/>基于 GE CF6-80C2 宽体客机引擎 | 宽体客机引擎翻新航改燃机直采<br/>13 台 × 50 MW PE6000 航改燃机 | 650 MW（13台） | 估 \$550M–\$700M | 2026–2027年 | 与 FTAI 逻辑高度同源：用波音 747/767 退役 CF6-80C2 宽体航发核心机改制 50MW 地面燃机，为 Abilene 园区提供过渡主力电源 |
-
----
-
-#### 2. 四种「把电掌握在自己手里」的商业模式硬核对比（本工作台推断）
-
-| 维度 | 模式一：现货/跨界设备扫货<br/>（代表：xAI 买移动燃机 / 斗山 FOAK / FTAI 航改机） | 模式二：全资收购能源开发商平台<br/>（代表：Alphabet \$4.75B 收购 Intersect Power） | 模式三：接盘已排产设备槽位（Slot Takeover）<br/>（代表：Anthropic \$3.4B 承接 OnePWR 卡特彼勒 1.7GW） | 模式四：存量核电园区并购 / 重启 PPA<br/>（代表：Amazon 买 Talen 园区 / 微软三哩岛重启） |
+| 买方主体 | 核心路径与标的 | 装机规模与金额 | 核心交付窗口与部署模式 | 关键约束与工程/金融风险 |
 | :--- | :--- | :--- | :--- | :--- |
-| 通电周期（Time-to-Power） | ⚡ 极快（3–18 个月）<br/>APR/Solaris 移动燃机数周进场，FTAI 航改与斗山首台 6–18 个月交付 | ⏳ 中等（18–36 个月）<br/>利用开发商已有高压变电站排队号（Queue Position），省去 3–5 年排队 | ⚡ 快（6–24 个月）<br/>直接吃下两年前已排产的卡特彼勒槽位，近期至未来两年内陆续到货 | 🐢 慢（3–8 年，除存量 300MW 外）<br/>三哩岛重启需至 2028 年，SMR 需至 2030–2035 年 |
-| 单位 CapEx 强度 | \$800–\$1,500 / kW（斗山裸机 ~\$320/kW，含 EPC 安装后约 \$1,200–\$1,600/kW） | \$2,000–\$2,800 / kW（含平台溢价、风光储+燃气调峰及高压升压站） | \$2,000 / kW（\$3.4B / 1.7 GW，含卡特彼勒重型机组与 EPC 安装工程） | 存量园区收购 ~\$677/kW（不含电费 PPA）；新建 SMR 高达 \$6,000–\$10,000 / kW |
-| 对资产负债表的侵蚀 | 重资产自持（直接计入 PP&E 与资本开支，需自建能源工程团队） | 最重（全资并表开发团队与在建工程债务，仅适合年自由现金流 >\$60B 的巨头） | 中等偏轻（精巧）：不买公司、不接员工，仅锁定长交期设备产权与安装包，盘活下游代建机房 | 轻资产长协为主（20 年照付不议 PPA，但锁死远期固定电价义务） |
-| 最大致命软肋 / 风险边界 | ① 环保诉讼与空气许可（Clean Air Act）：孟菲斯/Southaven 无证移动燃机败诉；<br/>② 斗山 380MW 首台套（FOAK）转子热机械疲劳停机风险 | 州级电网政策反噬：如德州选后新州长暂停数据中心审批、农村选民反抗高压输电线与县级免税 | 「有机器无气/无证」风险：拿到卡特彼勒发电机后，仍需由机房合作方搞定具体州选址、天然气支线管道容量（如 Project Jupiter 之痛）与州环评空气许可 | 联邦监管拦截（FERC 铁拳）：FERC 已否决 Amazon/Talen 扩大表后核电直供，严防科技巨头“不交过网费白嫖存量基荷电源” |
+| Anthropic | 受让 OnePWR 预留的 Caterpillar 燃机槽位与 EPC 权 | 1.7 GW / \$3.4B（\$2,000/kW） | 2026-09 承接既定槽位，表后主电源（未并购开发商实体） | 往复机/燃机精确配比、选址州郡及天然气支线协议未披露 |
+| xAI / SpaceX | 分级自采：Solaris 移动舰队 + 收购 APR Energy + 斗山 S2 + FTAI Mod-1 | 约 1.1 GW APR（>\$1.0B）+ 4.56 GW 斗山（\$805M–\$925M+）+ 1 GW FTAI（约 \$800M–\$975M） | 移动燃机数周投运；斗山首批 2026–2028 年交付，7 台自 2029-05 月产；FTAI 2027–2028 年 | 380 MW DGT6-300H S2 下单时 0 商运小时数（FOAK 转子与高温验证风险） |
+| Alphabet / Google | 整平台并购 Intersect Power + 怀俄明混合园区 + SMR/地热 PPA | \$4.75B 现金加承债收购（Intersect）+ \$17B 怀俄明园区 + 500 MW Kairos SMR | 2026-03-10 交割，德州 Haskell County 共址园区；SMR 2030–2035 年 | 重资本自持开发团队与并网排队周期管理，剥离成熟资产至 yieldco |
+| Microsoft | 核电重启（TMI-1）+ Brookfield 绿电 + Chevron/GE 7HA 联合体 | 835 MW 核电（\$1.6B PPA）+ 10.5 GW 绿电 + 4 GW Power Foundries | 7 台 GE 7HA 2027 年交付；TMI-1 目标 2028 年重启 | 核电机组重启审批及 2026–2030 年跨区输配电协调 |
+| Amazon / AWS | 收购 Talen Cumulus 园区 + X-energy SMR 投资合作 | 最高 960 MW BTM 核电（\$650M）+ 5 GW SMR 框架（\$500M+） | 既有机组 co-located 接入，SMR 面向 2030 年代 | FERC 于 2024-11 否决 300 MW 扩至 480 MW ISA，表后核电电网成本分摊受阻 |
+| Meta | Entergy Louisiana 专用 CCGT + 核电 RFP + 地热 PPA | >2.2 GW 专用 CCGT + 1–4 GW 核电 RFP + 150 MW 地热 | 配合路易斯安那 Richland Parish >\$10B 园区分期投运 | 受监管公用事业电厂批复节奏与大型火电环评约束 |
+| OpenAI / Oracle / SoftBank | SB Energy 俄亥俄 10 GW 园区 + Oracle × Bloom Energy SOFC | 8 GW-IT 租约配 9.2 GW 规划燃机；Project Jupiter 2.45 GW（1.2 GW 固约）SOFC | 2027–2030 年分阶段并网/离网交付 | Green Chile 17 英里供气管道延至 2027-02 触发不可抗力与 \$500M BWIC 折价抛售 |
+| Crusoe | 采购 ProEnergy 航空发动机翻新燃机（PE6000） | 650 MW（13 台 × 50 MW GE CF6-80C2 核心） | 2027 年交付德州 Abilene Lancium / Stargate 园区 | Neocloud 高杠杆资产负债表对信贷利差收缩敏感 |
 
----
+### 核心观点
 
-### 四、核心观点
-- ==观点==：2026–2028 年北美 AI 算力扩张的胜负手已从“谁能签到更多云合同或拿到更多 NVIDIA 配额”切换为*“谁手里握有已排产的燃气涡轮机/内燃机硬件 + 已获批的天然气支线管道与空气排放许可（Air Permit）”*。Anthropic 斥资 34 亿美元接盘 OnePWR 的 1.7 GW 卡特彼勒槽位、以及 xAI 跨界包揽韩国斗山 4.56 GW 首台套 H 级燃机与 FTAI 1 GW 波音/空客退役 CFM56 航改燃机，标志着算力产业链发生了一场深刻的*“信用与供应链倒流”*——随着高利率与中期选举后的监管紧缩击穿中小数据中心开发商（Neocloud 与二线能源开发商）的融资能力，上游发电设备的排产槽位正被资产负债表拥有千亿美元现金的终端大模型巨头直接收编；而在电源路线上，“民航退役发动机改制航改燃机（FTAI CFM56 / ProEnergy CF6）”与“二线重型燃机原厂扩产（韩国斗山）”将在 2026–2028 年吃下原本属于欧美重型燃机三巨头的最高溢价增量份额。
+- ==观点==：本工作台推断，AI 实验室直接向下游设备商锁定乃至抢购上游燃气机组排产槽位，本质上是利用自身强流动性资产负债表替代高杠杆开发商承担尾款信用风险，从而把 2029–2030 年的外部供应链排期重新拉回 2026–2028 年交付窗口。当 \$213.8B 的第三方机房承诺因开发商融资受阻而带有高度不确定性、且高杠杆 Neocloud 在 2026 年 11 月市场冲击中融资成本骤升时，Anthropic 以流动性池的 2.32%（\$3.4B）买断 1.7 GW 卡特彼勒既定槽位、xAI 容忍 380 MW 斗山 S2 零商运小时数并采用航空发动机改燃机、Alphabet 全资收编 Intersect Power 并网团队，分别对应“槽位信用替代”“容忍 FOAK 换交付时间”与“重资产团队内化”三种分工选择，但三条路径的最终瓶颈已从设备制造转向天然气支线管道审批（如 Project Jupiter 案例）与跨区电网成本分摊监管（如 AWS Talen 案）。
 
 ---
 

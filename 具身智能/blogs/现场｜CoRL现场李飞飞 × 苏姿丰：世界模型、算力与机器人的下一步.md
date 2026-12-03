@@ -28,101 +28,52 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 针对性追查与回应
 
-- ==CoRL 2026 李飞飞 × 苏姿丰对谈（核心定义）==：本事件为第 10 届机器人学习国际会议（CoRL 2026）Day 3 主会场特邀演讲与炉边对话，围绕 World Labs 空间智能三维世界模型（Atlas）、具身跨形态演化瓶颈及 AMD 云边异构算力基础设施展开生态协同发布。
-- 背景与归属：场景与利益披露（一手溯源）——本文源自微信公众号「具身纪元」记者 Marilyn Liu 在美国得州奥斯汀（Austin, TX）CoRL 2026（2026-11-09 至 11-12）现场的旁听速记，上游一手事件为 World Labs 创始人兼 CEO 李飞飞（Fei-Fei Li）主题演讲（Keynote）与 AMD 董事长兼 CEO 苏姿丰（Lisa Su）炉边对谈（Fireside Chat，主持人为 UT Austin 教授 Peter Stone，开场介绍人为 UT Austin 副教授、李飞飞首位机器人方向博士生 Yuke Zhu）。关键商业利益背景（本工作台核查）：对谈前 44 天（2026-09-28），AMD（Advanced Micro Devices）刚宣布以约 82 亿美元（\$8.2B）全股票交易收购 World Labs（预计 2026 年底交割，交易完成后李飞飞将出任 AMD 执行副总裁兼首席科学家并直接向苏姿丰汇报），且奥斯汀为 AMD 核心工程总部所在地；该场对谈本质上是 AMD × World Labs 准合并体在英伟达（前一日 Jim Fan 刚同场发布 GR00T 2 + SimFoundry + Jetson Thor 闭环）主场腹地争夺具身开发者的联合路演，须严格区分 CoRL 同行评议论文与高管无审稿炉边谈话的证据权重。
-- 核心实证与边界：三句话直答核心追问——① CoRL（Conference on Robot Learning）是 2017 年创刊的机器学习 × 机器人学单轨制顶级学术会议（OpenReview 全公开双盲审稿、PMLR 开放出版）；② 其同行评议论文含金量极高（与 RSS 并列具身算法/VLA 首发第一梯队，区别于 ICRA/IROS 万人工程硬件展），但本篇李飞飞 × 苏姿丰属无同行评议的特邀路演对话；③ 本工作台此前已在导读层收录 32 篇顶会相关文章（含 CoRL 9 篇），本次已将 CoRL Proceedings、RSS、IEEE ICRA、IEEE IROS、IEEE Hot Chips、CVF Open Access 六大同行评议论文集以官方一手原料源（`role=data`）补齐至信源库。阅读边界在于该对谈侧重产业结盟站位与开放异构算力资源信号，不构成经过双盲同行评议的学术实证。
+### 核心定义、背景归属与实证边界
 
----
+- ==CoRL 2026 李飞飞 × 苏姿丰专场与 Atlas 世界模型是什么（核心定义）==：在 2026 年第 10 届机器人学习大会（CoRL 2026）奥斯汀全体大会上，World Labs 联合创始人兼 CEO 李飞飞与 AMD 董事长兼 CEO 苏姿丰联合阐释了统一三维空间智能世界模型 Atlas 与"云端多 GW 集群预训练—端侧低功耗异构芯片推理"协同算力栈，旨在系统解决机器人环境状态表征、动作后果推演与长尾真实交互数据稀缺三大工程缺口。
+- 背景与归属：会议主办与发布主体为 [CoRL 2026](https://www.corl.org/program)（10th Annual Conference on Robot Learning，2026-11-09 至 2026-11-12 于美国德克萨斯州奥斯汀举办，双盲同行评审依托 [OpenReview](https://openreview.net/group?id=robot-learning.org/CoRL/2026/Conference) 并归档于 [PMLR](https://proceedings.mlr.press/)）；2026-11-11 第三日全体大会由 UT Austin 教授、CoRL 2026 组织者兼李飞飞在斯坦福大学培养的首位机器人与具身智能博士生 Yuke Zhu 开场介绍，李飞飞（World Labs 联合创始人兼 CEO、斯坦福大学计算机科学红杉讲席教授及 Stanford HAI 联合主任）发表主题演讲，随后与苏姿丰（Advanced Micro Devices / AMD 董事长、总裁兼 CEO）在 UT Austin 与 Sony AI 教授 Peter Stone 主持下展开炉边对谈（Fireside Chat）。资本与商业归属上，AMD（NASDAQ: AMD，SEC CIK 0000002488）此前已通过 AMD Ventures 投资 World Labs（由李飞飞、Justin Johnson、Christoph Lassner、Ben Mildenhall 联合创立）并推进世界模型在 AMD Instinct GPUs 上的训练与推理优化；2026-09-28 双方宣布签署约 \$8.2B 全股票收购最终协议，预计 2026 年底完成监管交割，届时李飞飞将出任 AMD 执行副总裁（Executive Vice President / EVP）兼首席科学家（Chief Scientist）直接向苏姿丰汇报。
+- 核心实证与边界：学术规模与门槛方面，CoRL 2026 共收到 2,094 篇 Active Submissions（接近历史均值 3 倍），录用 687 篇，总体录用率 32.8%（单轨 Oral Spotlights 仍保持高选拔标准），斯坦福学生共有 6 篇论文入选。模型基准方面，[World Labs Atlas](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds)（2026-09-01 发布）可生成 1440p 分辨率、连贯时长超 60 秒的 RGB 视频帧与三维高斯溅射（3DGS）/碰撞网格；在 Rapidata 独立相机控制基准评测（涵盖 19 个前沿视频/世界模型、600 个固定提示词及约 500,000 次人工偏好判断）中，Atlas 获 1469 Elo 排名第一（高于 Google Gemini Omni Flash v1.2 的 1342 Elo 与 v1.1 的 1246 Elo）；实时交互蒸馏版本 Frameboy（Atlas in Real-time）实现 15 FPS（单帧 66.7 ms）。实证与披露边界方面：CoRL 2026 官方尚未公开本次炉边对谈的完整视频录像与逐字英文速记稿；Atlas 技术博客尚未放出完整 arXiv 论文权重及 7 个深度预测数据集 / 6 个 3DGS 重建数据集的逐表数值明细；World Labs 专注空间几何生成与可导出碰撞网格，将摩擦锥、布料自碰撞与执行器阻抗等接触动力学求解交给 Newton、Isaac Lab 与 MuJoCo 等专用物理引擎；AMD 收购案在会期尚待监管交割，Atlas 与 ROCm、Ryzen AI 及 Versal FPGA 在机器人实时控制中间件上的具体软件栈整合时间表与端侧实测功耗延迟参数均未披露。
 
-### 一、直答三问：CoRL 是什么、含金量如何、本工作台收录情况
+> 口径与利益披露：依据 [CoRL 2026 官方议程](https://www.corl.org/program)、[World Labs 技术发布](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds) 与 [AMD 官方收购公告](https://ir.amd.com/news-events/press-releases)，本次同台发生于 AMD 宣布约 \$8.2B 收购 World Labs 至交割前的窗口期，双方均具有将前沿三维/四维空间世界模型工作负载绑定 AMD 云边算力体系的商业动机，直接对标 NVIDIA 在 Isaac Sim/Lab、SimFoundry、Cosmos、GR00T 2 与 Jetson Thor/Orin 上的全栈机器人布局。
 
-#### 1. CoRL 是什么？
-- 定位与机制：CoRL（Conference on Robot Learning，机器人学习国际会议） 创刊于 2017 年（由 Sergey Levine、Pieter Abbeel、Anca Dragan 等学者发起），是全球首个专门聚焦 机器学习（RL / 模仿学习 / VLA 大模型）× 机器人学 × 控制理论交叉 的 单轨制（Single-track） 国际学术会议。
-- 审稿与出版：论文经 OpenReview 全公开双盲同行评议（审稿意见、作者 Rebuttal 与打分永久公开可查），正式论文集收录于 PMLR（Proceedings of Machine Learning Research） 免付费墙开放获取。2026 年第 10 届奥斯汀大会由 UT Austin 团队（Yuke Zhu、Peter Stone 等）核心承办，投稿量跃升至 2,094 篇（约为往年的 3 倍），录用 687 篇（录用率 32.8%；2017–2024 年历史录用率约 20%–28%）。
+### 一、核心机制与关键数据
 
-#### 2. 含金量高吗？（四档顶会横比 + 关键祛魅）
-不能笼统答“高”，必须按 「赛道锐度 vs 会议体量」 与 「双盲审稿论文 vs 高管炉边谈话」 两层切开看：
+#### 1. CoRL 2026 会议定位、评审机制与规模指标
 
-| 顶会梯队 | 代表会议 | 审稿与规模量级 | 核心长板（看什么） | 结构短板（不看什么） | 对具身智能研究的含金量定位 |
-| --- | --- | --- | --- | --- | --- |
-| T0 具身单轨风向标 | CoRL、RSS（Robotics: Science and Systems） | 单轨制；RSS 年录 ~160–210 篇（录用率 28%–32%），CoRL 2026 录 687/2,094 篇（32.8%），OpenReview 公开审稿 | VLA 架构、Diffusion Policy、ACT/ALOHA、灵巧手 RL、Sim-to-Real 范式首发阵地；要求真机闭环实验 | 机械本体结构、电机减速器等纯硬件论文极少 | 算法与范式含金量最高；具身大模型核心团队必争首发地 |
-| T1 机器人综合万人展 | IEEE ICRA、IEEE IROS | 多轨制；ICRA 2026 投 ~5,088 篇 / 录 1,882 篇（录用率 ~35%–38%，历史约 38%–48%） | 全球最大真机硬件展台、灵巧手/本体供应链、传统运动控制与 SLAM 工程集成 | 论文体量极大、审稿方差大，纯水文与顶流工作并存 | 产业硬件与本体供应链风向标；看展价值高于平均论文价值 |
-| T1 通用 AI / 视觉顶会 | CVPR / ICCV、NeurIPS / ICLR | 万篇级投稿（录用率 22%–28%），纯算法双盲审稿 | 3DGS/NeRF 三维重建、视频生成世界模型、VLM 预训练骨干底座 | 缺乏真机硬件复现门槛，大量“仿真刷榜但上真机即崩”的工作 | 上游视觉/世界模型底座源头（如 Atlas 评测对标的 3D 重建基线） |
-| T0 算力实硅顶会 | IEEE Hot Chips、ISSCC | 工业界实硅架构披露（芯片流片/实测能效硬门槛） | 训练/推理 GPU、边缘 SoC、FPGA 与光互连真实面积、带宽与功耗 | 不涉及机器人策略算法 | 算力底座硬核验真场（核查苏姿丰端侧算力主张的标尺） |
+- 会议归属与场地：CoRL 2026 为第 10 届机器人学习年度会议，主会于 2026-11-09 至 2026-11-11 在奥斯汀 Hilton Austin、UT Austin Bass Concert Hall 及 JW Marriott Austin 举行，2026-11-12 举办专题 Workshops（包含第 2 届 BEHAVIOR Challenge）。
+- 评审与论文规模：大会在 [OpenReview](https://openreview.net/group?id=robot-learning.org/CoRL/2026/Conference) 采用双盲同行评审，正式论文集归档于 [PMLR](https://proceedings.mlr.press/)；本届共提交 2,094 篇有效稿件（约为历史均值的 3 倍），录用 687 篇，总体录用率为 32.8%，单轨 Oral Spotlights 延续高选择性。
+- 工作区本体关联：本次开场人 Yuke Zhu 在工作区关系图谱中同时关联 UT Austin 教员与 NVIDIA GEAR Lab 联合负责人（涉及 GR00T 2 与 GR00T N1.5）；斯坦福大学亦已有 ACT、RT-H 及联合 NVIDIA 发布的 Cosmos Policy 等记录，本届 CoRL 2026 全体大会进一步凸显空间世界模型与具身策略学习在产学两界的交汇。
 
-- 关键祛魅（本工作台核查）：CoRL 的 Oral / Best Paper 论文含金量极高，但本篇李飞飞 × 苏姿丰属于 Keynote + Fireside Chat（特邀主旨与赞助商高管炉边谈话），不经过同行评议。前一日英伟达 Jim Fan 刚在同场推销 SimFoundry + GR00T 2，次日李飞飞与苏姿丰同台则是为 AMD \$8.2B 收购 World Labs 后的「空间世界模型 + 开放异构算力」联盟 定调。听高管对谈看的是 产业结盟信号与资源投向，不能把路演修辞当成已跑通的学术实证。
+#### 2. Atlas 与 Marble 的空间智能架构及实证边界
 
-#### 3. 我们工作台有没有收录类似的大会？（全库盘点 + 已完成结构化补齐）
-- 盘点现状（文章层已高频覆盖，信源库层此前存在建档缺口）：
-  - 单篇导读与一手材料层（已有 32 篇顶会相关归档）：其中 CoRL 已有 9 篇（含前一日 [Jim Fan CoRL 2026 演讲全文](./%E7%8E%B0%E5%9C%BA%EF%BD%9CJim%20Fan%20CoRL%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E5%AF%92%E5%86%AC%EF%BC%8C%E8%BF%99%E6%98%AF%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%A4%8F%E5%A4%A9.md)、CoRL 2025 Oral 人形平衡 HuB、CoRL 2025 VideoMimic、Pi MEM CoRL Spotlight、Stanford ILIAD Re-Mix CoRL 2024、Danfei Xu CoRL 演讲等）、ICLR 5 篇、RSS 3 篇（含 RSS 2024 满分论文 ATM 与 OpenVLA）、NeurIPS 3 篇、ICRA / IROS 3 篇（含 ICRA 2026 灵巧手 SynDexy C1、IROS 17 家灵巧手横评）、CVPR / ECCV / ICML 4 篇，以及产业与系统算力大会 OCP（2 篇）、IEEE Hot Interconnects / HotI 2026（1 篇）、Modal Runtime 2026（1 篇）、Foxglove Actuate（1 篇）、NVIDIA GTC（1 篇）。
-  - 信源库（`kind=source`）缺口诊断：此前上述论文均挂靠在 arXiv 作者索引或高校实验室名下，信源库中 尚未将同行评议顶会论文集本身作为独立一手原料源（`role=data`）建档。
-  - 本次已主动补齐：本工作台已按 `AGENTS.md` 信源库铁律（同行评议论文集属官方一手原料 `role=data`，与高管个人路演 `role=lens` 严格隔离），将 CoRL（corl.org + OpenReview + PMLR）、RSS（roboticsconference.org + roboticsproceedings.org）、IEEE ICRA、IEEE IROS、IEEE Hot Chips、CVF Open Access（CVPR/ICCV） 共 6 个核心顶会论文集 正式写入 `work/registry.sqlite3` 并同步至 [信源库](../../%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7%E4%B8%8E%E4%BF%A1%E6%BA%90/%E4%BF%A1%E6%BA%90%E5%BA%93.md) 的「已接入 · 原料型」序列。
+- 三类机器人核心问题映射：李飞飞在题为《Atlas: A Unified World Model for Generation and Reconstruction》的演讲中，将世界模型映射到机器人落地的三项基础需求——环境状态理解与表征（Rendering）、动作后果预测（Planning）以及缓解真实交互长尾数据稀缺（Simulation）。
+- Marble 与 Atlas 架构演进（"Viewpoint is All You Need"）：World Labs 于 2025 年底发布的 [Marble](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds) 可从单张图像、多视角照片或文本提示生成持久、可导航的三维环境，支持同时导出 3D Gaussian Splatting（3DGS）视觉表征与可转入 OpenUSD 的低模 GLB 三角碰撞网格，对接 NVIDIA Isaac Sim 与 MuJoCo 仿真器。2026-09-01 发布的下一代基础模型 Atlas 从零预训练为原生全模态自回归矫正流扩散 Transformer（Multimodal Autoregressive Rectified-Flow Diffusion Transformer），以显式三维相机位姿（3D camera pose）作为条件，接收文本、单图/稀疏/稠密多图、视频、深度图、灰盒布局（greybox layouts）及三维结构信号输入，联合建模空间与时间一致性，输出 1440p RGB 视频帧（连贯时长超 60 秒）并重建 3DGS、点云与碰撞网格。
+- 重建—生成连续谱（Reconstruction-Generation Continuum）实测：演讲以 Stanford Main Quad 地面照片展示模型随输入密度变化的特性——输入 2 张照片时柱廊主要依靠模型生成补全；输入 8 张照片可还原大致庭院布局，但未覆盖视角的 Memorial Church 缺失；输入 33 张涵盖教堂视角的地面照片可完成完整三维重建，并合成航拍俯视视角。现场还演示了 8 张照片公寓重建、单图 3DGS 生成、双场景无缝拼接、灰盒转 RGB 场景合成及 3 部 iPhone 拍摄的动态 4D"子弹时间"重建。
+- 独立相机控制与三维视觉基准：在 Rapidata 独立相机控制基准（19 个视频/世界模型、600 个固定提示词、约 500,000 次人工偏好投票）中，Atlas 取得 1469 Elo 居首，高于 Google Gemini Omni Flash v1.2（1342 Elo）与 v1.1（1246 Elo）。在 7 个深度预测数据集与 6 个 3DGS 重建误差数据集上，Atlas 与 Pi3X、VGGT、Depth Anything、MapAnything 等专用三维视觉基线进行了对比（各数据集逐表分数尚未在公开博客释出）。
+- 实时蒸馏与物理仿真边界：Atlas 的实时交互蒸馏版本 Frameboy（Atlas in Real-time）运行速率达 15 FPS（单帧 66.7 ms），早期机器人测试聚焦室内导航仿真及与外部 real-to-sim-to-real 操作流水线耦合。在具身 AI 栈分工上，World Labs 专注持久三维空间几何、照片级视图合成与可导出碰撞网格，主动将接触丰富的刚体与柔性体动力学求解（摩擦锥、布料自碰撞、执行器阻抗）留给 Newton、Isaac Lab 与 MuJoCo 等专用物理引擎，避免以 VLM 启发式参数猜测替代经校准的物理仿真。
 
----
+#### 3. 硬件-模型-系统协同设计与多尺度算力栈
 
-### 二、李飞飞 Keynote 逐层拆解：空间智能与 Atlas 世界模型的真实边界
+- 并购驱动的全栈协同：根据 [AMD 2026-09-28 官方披露](https://ir.amd.com/news-events/press-releases)，约 \$8.2B 全股票交易将把 World Labs 研发与工程团队整体纳入 AMD，双方在 CoRL 2026 对谈中明确以硬件-模型-系统协同设计（Hardware-Model-System Co-Design）为主线，用世界模型负载牵引 AMD 算力软硬件迭代。
+- 具身智能架构多元化：对谈双方判断 VLM/LLM 驱动机器人正处于拐点，但 System 2 推理与物理 AI 难题仍未解决；垂直行业应用将组合使用前沿基础模型与低功耗、低延迟的专用模型，在单一整体式模型之外构建分层协同系统。
+- 云端集群到端侧芯片的多尺度算力：云端由多 GW 级 AMD Instinct GPUs 与 EPYC CPUs 集群支撑三维/四维世界模型预训练；端侧则依靠已在工业机器人与自动化场景部署的 Xilinx/AMD Versal FPGAs、自适应 SoC、嵌入式处理器及 Ryzen AI 引擎满足严格功耗与实时延迟约束。
+- 公共研究算力倡议与能耗类比纠偏：围绕 2019 年 NAIRR（National AI Research Resource）倡议以来学术界公共算力投入不足的瓶颈，AMD 承诺向高校机器人研究者开放算力配额与开放生态支持。李飞飞同时指出，将人类大脑约 20W 的运行时推理功耗直接等同于数据中心预训练能耗属于认知误区，生物智能已将数十亿年的演化能量支出分摊在前序过程中。
 
-#### 1. 进化论锚点与「空间智能（Spatial Intelligence）」定义
-- 原文论据还原：李飞飞从 5 亿年前寒武纪生命大爆发 切入——早期动物演化出感光视网膜后，感知与运动首次形成闭环，触发神经系统与智能演化；类比人类个体发育，婴儿在掌握语言（LLM 对应的符号系统）之前，整日通过眼睛观察、双手抓取、嘴部触碰与空间移动建立物理直觉。她回顾斯坦福团队在 BEHAVIOR 家庭长程家务基准及早期「LLM + 机械臂规划」实验中的受挫结论：大语言模型是一维序列生成的产物，本质上缺乏三维几何、遮挡一致性与物理交互表征，具身智能必须补齐与语言并列的基石能力——空间智能（在真实或想象的三维时空中进行感知、推理、生成与交互的能力）。
-- 原位机制核查：✅ 问题诊断成立（本工作台核查）。纯 VLM/LLM 骨干直接输出末端轨迹时，普遍存在深度尺度漂移与遮挡物穿模问题；这也是 2026 年行业从「VLM 直出动作（VLA）」集体转向「世界动作模型（WAM / 视频与三维先验预训练）」的共识起点。
+### 横向对比
 
-#### 2. World Labs 旗舰模型 Atlas：架构、评测与四类能力展示
-李飞飞在现场完整演示了 World Labs 于 2026-09-01 发布的通用生成式三维世界模型 Atlas（注：微信原文配图为会场远拍 PPT，受微信图床代理策略限制未直接拉取，本工作台已穿透回 [World Labs 官方一手技术报告](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds) 核实全部底层参数）：
-- 底层架构与训练口径：从零预训练（pretrained from scratch）的 多模态自回归扩散 Transformer（Multimodal Autoregressive Diffusion Transformer，基于 Rectified Flow），原生分辨率最高 1440p，支持 >60 秒 时空一致生成；核心控制条件是显式三维相机位姿序列，团队提出口号 "Viewpoint is all you need"（视角即一切）——把自由探索、局部编辑、物理光影模拟与三维几何提取统一转化为相机轨迹条件下的多模态视频流生成。
-- 现场展示的四项能力与定量成绩：
-  1. 开放世界生成与自由漫游：支持文本、单张图片、多图、全景图及视频输入，用户在生成世界中任意平移旋转相机，被遮挡区域再入画时保持三维几何一致；在第三方盲测平台 Rapidata 相机控制榜单（覆盖 19 个主流视频模型、600 条固定提示词、约 50 万次 人类盲评对比）中，Atlas 以 1469 Elo 位列第一（领先 Google Gemini Omni Flash v1.2 的 1342 Elo 与 v1.1 的 1246 Elo）。
-  2. 多模态三维理解与零样本重建：不仅输出 RGB 像素流，还能直接解码 深度图（Depth）、表面法线（Normals）、语义分割与三维高斯泼溅（3DGS）/ 碰撞网格（GLB）；官方宣称在 7 个深度估计数据集 与 6 个 3DGS 重建数据集 上以零样本生成模型身份追平或超越 Pi3X、VGGT、Depth Anything、MapAnything 等专用三维重建模型。
-  3. 手机端采集的「子弹时间（Bullet Time）」动态冻结：现场演示用 3 台普通 iPhone 拍摄斯坦福校园 Main Quad 喷泉周围骑独轮车杂耍与滑板场景，Atlas 将稀疏三视角视频融合为完整动态三维场景，可在冻结时间帧的同时自由绕飞相机视角。
-  4. 实时交互蒸馏版（15 FPS）：通过模型蒸馏（官方命名为 Frameboy: Atlas in Real-time），将自回归扩散推理压缩至 15 FPS（单帧延迟约 66.7 ms），支持用户实时按键交互漫游。
+![机制横向对比：World Labs + AMD 协同路线 vs NVIDIA 机器人全栈生态](assets/auto_fcb359fd_matrix.svg)
 
-- 原位物理与工程量纲复核：
-  - ✅ 三维几何一致性与视角控制属实（本工作台核查）：穿透 World Labs 一手档案可确认 Rapidata 1469 Elo 与 Frameboy 15 FPS 实测存在，其在静态/准静态场景的相机外参控制与 3DGS 几何导出精度处于当前第一梯队。
-  - ⚠️ 「世界模型」能力边界警示——几何渲染 ≠ 接触动力学求解（本工作台核查 + 本工作台推断）：李飞飞在演讲中展示了「敲击琴键发声、拨动吉他琴弦、水流与蒸汽运动」，但核查 World Labs 工程路线可知，Atlas 本质是 三维几何一致的视觉/声学条件自回归扩散模型，并不内置刚柔体接触力、摩擦锥或关节力矩物理求解器。此外，机器人全身平衡与灵巧手力控闭环通常需要 50 Hz–1000 Hz（1–20 ms） 实时响应，而 Frameboy 当前 15 FPS（66.7 ms） 且运行于云端数据中心 GPU，仅能满足高层导航规划（System 2 视觉想象）或离线合成视觉预训练数据，尚无法直接充当真机高频接触控制回路的物理仿真器（对比 NVIDIA Isaac Lab / SimFoundry 的显式接触物理引擎）。
-
----
-
-### 三、李飞飞 × 苏姿丰炉边对谈（Peter Stone 主持）六大焦点拆解与复核
-
-#### 焦点 1：两人渊源与国家算力基础设施（NAIRR）
-- 原文还原：李飞飞回忆疫情早期自己牵头推动美国 国家人工智能研究资源计划（NAIRR，National AI Research Resource） 时，高校实验室面临严重算力饥渴；当时刚接任美国总统科技顾问委员会（PCAST）相关职务的苏姿丰（MIT 半导体博士、前 IBM Fellow，曾在 IBM 主导铜互连与异构芯片研发）主动提供算力与政策支持。两人随后联合斯坦福与 UT Austin 建设学术算力集群，并在对谈前约 44 天达成了 AMD 82 亿美元并购 World Labs 的深度绑定（现场对谈刻意淡化并购交易条款，聚焦技术互补叙事）。
-
-#### 焦点 2：空间世界模型对算力架构的倒逼——从「离线训练」走向「全天候分布式边缘推理」
-- 原文还原：苏姿丰提出，过去十年 LLM 的算力重心在集中式云端预训练与离散 Token 批处理推理；而物理 AI（Physical AI）与实时世界模型要求 连续高维视频/三维流输入输出 + 毫秒级闭环响应 + 严苛端侧功耗预算，单一芯片架构无法通吃，必须走 「云端超大集群（Instinct GPU + EPYC CPU）训练世界模型 + 边缘异构芯片（CPU + NPU + Xilinx FPGA）实时推理」 的分布式协同路线。李飞飞补充：生物大脑仅靠约 20W 功耗即可完成全天候三维感知与运动控制，说明当前算力栈与算法架构仍有数量级效率鸿沟。
-- 原位系统与能效复核：
-  - ⚠️ 「人脑 20W 类比」的工程口径辨析（本工作台核查）：20W 是神经科学对成人大脑静息/认知代谢功率的标准估算（约占人体基础代谢 ~80–100W 的 20%），但人脑采用高度稀疏的脉冲事件驱动与存算一体突触模拟计算；而在现有 CMOS 同步时钟冯·诺依曼架构下，跑动 1440p 扩散 Transformer（哪怕蒸馏至 15 FPS）在数据中心单卡功耗仍达 300W–700W，上机端侧 SoC 功耗预算通常卡在 15W–100W。苏姿丰搬出 AMD 收购赛灵思（Xilinx）获得的 FPGA（Versal 自适应 SoC）+ 嵌入式 Ryzen AI 组合，在传感器确定性低延迟预处理与工业关节控制上确有存量优势，但 在具身大模型端侧推理软件栈上，AMD ROCm 目前缺乏对标英伟达 Isaac ROS + TensorRT + Jetson Thor 的开箱即用工具链（本工作台推断）。
-
-#### 焦点 3：具身智能的「北极星」争议——不存在单一通用形态，必须押注多形态生态
-- 原文还原：主持人 Peter Stone 追问两人心中的机器人终极“北极星”形态。李飞飞与苏姿丰一致否定“单一形态通吃论（暗指唯人形机器人论）”：从演化生物学看，自然界演化出鱼、鸟、四足兽与灵长类以适应不同生态位；未来物理 AI 必然是 自动驾驶汽车、手术医疗机器人、仓储物流 AMR、工业机械臂与家用双足/轮式机器人并存。苏姿丰透露 AMD 内部已在芯片制造产线与晶圆厂自动化环节部署机器人系统。
-
-#### 焦点 4：人形机器人与通用灵巧手到底卡在哪里？（Slido 现场最高赞提问）
-- 原文还原：在 Slido 现场观众投票环节（李飞飞调侃不要像 Twitter 信息流那样刷屏），高赞问题直指“家用人形机器人何时普及、最大瓶颈是硬件还是大脑”。
-  - 李飞飞拆解三重硬门槛：① 跨学科耦合复杂度——人形本体涉及高自由度全身动力学、欠驱动平衡、多指触觉材料、机电热管理与能源密度的强耦合；② 三维真实交互数据极度稀缺——互联网充斥文本与二维被动观看视频，却没有“手接触杯柄时的力觉反馈与微滑移”数据；③ 安全性与评测基准缺失——工业机器人可关进安全笼，而进入家庭与老人儿童共处的机器人容错率极低，这也是斯坦福持续迭代 BEHAVIOR 家庭长程评测基准的原因。
-  - 苏姿丰补充工程现实：造出一台能在展台上翻跟头或叠一件衣服的 单机 Demo 很容易，但在真实非结构化环境中做到 99.99% 可靠性、可承受 BOM 成本与低功耗量产 是完全不同量级的系统工程。
-
-#### 焦点 5：大模型会取代机器人博士的物理与控制直觉吗？（System 2 与慢思考）
-- 原文还原：针对年轻学者担忧“端到端大模型规模化后，传统机器人学专业知识（运动学、控制论、状态估计）是否贬值”，李飞飞给出明确反驳：当前 AI 仍处于早期探索期，大模型连真正的 System 2（慢思考、因果反事实推理与长程分层规划） 都远未解决；端到端黑盒无法替代对三维几何约束、接触力学与系统稳定性的第一性原理理解。苏姿丰从半导体设计视角印证：AI 辅助芯片设计（EDA）大幅提速了布局布线，但顶层微架构权衡仍高度依赖资深架构师的物理直觉。
-
-#### 焦点 6：给下一代研究者的跨界建议（Summary 收束）
-- 原文还原：两位女性科技领袖一致强调，物理 AI 的突破不会来自单一学科闭门造车，鼓励学生主动跨出舒适区——做算法的去摸真机硬件与传感器标定，做控制与硬件的去理解生成式世界模型与底层算力体系结构。
-
----
-
-### 四、同场横向对账：CoRL 2026 Day 2（英伟达 Jim Fan）vs Day 3（李飞飞 × 苏姿丰）
-
-![机制横向对比：英伟达阵营 vs AMD × World Labs 阵营](assets/auto_fcb359fd_matrix.svg)
-
-结合本工作台前一日刚完成核查的 [Jim Fan CoRL 2026 演讲导读](./%E7%8E%B0%E5%9C%BA%EF%BD%9CJim%20Fan%20CoRL%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E5%AF%92%E5%86%AC%EF%BC%8C%E8%BF%99%E6%98%AF%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%A4%8F%E5%A4%A9.md)，今年奥斯汀 CoRL 主舞台实际上演了 具身智能底层基础设施的两大阵营正面对垒（本工作台推断）：
-
-| 对比维度 | 英伟达阵营（Jim Fan Day 2 演讲） | AMD × World Labs 阵营（李飞飞 × 苏姿丰 Day 3 对谈） | 本工作台穿透判断 |
-| --- | --- | --- | --- |
-| 世界模型技术锚点 | DreamZero / GR00T 2（视频生成骨干 + 逆动力学动作解码 WAM）+ SimFoundry 刚柔体物理仿真 | [World Labs](../entities/companies/World%20Labs.md) Atlas（1440p 多模态自回归扩散，Rapidata 1469 Elo，15 FPS 实时蒸馏） | Atlas 胜在开放场景三维几何一致性与多模态重建；英伟达胜在已打通动作解码与接触力学闭环 |
-| 云端与端侧算力绑定 | 云端 Blackwell/Rubin + 端侧 Jetson Thor + Isaac Lab 闭源/半闭源软件护城河 | 云端 Instinct GPU + EPYC CPU + 端侧 Ryzen AI + Xilinx FPGA（借 \$8.2B 并购补齐顶层模型牵引） | 英伟达具身开发者生态处于绝对垄断位；AMD 买下 World Labs 是用顶流空间模型反哺 ROCm 生态的关键破局手 |
-| 核心短板与待验缺口 | 视频生成幻觉与柔性体/流体 Sim-to-Real 物理摩擦失真 | Atlas 无原生接触物理求解器；AMD 尚缺统一机器人仿真与端侧部署中间件 | 谁先打通「高保真几何世界模型 × 可微/刚柔接触物理 × 端侧 <20ms 推理」，谁才能拿走下一代具身税 |
-
----
+| 维度 | World Labs + AMD 协同路线 | NVIDIA 机器人全栈生态（对标参考） |
+| --- | --- | --- |
+| 世界模型与策略层 | Marble（3DGS/GLB/OpenUSD 导出）+ Atlas（1440p 自回归矫正流扩散）+ Frameboy（15 FPS / 66.7 ms） | Cosmos 世界基础模型 + GR00T 2 / GR00T N1.5 |
+| 物理仿真职责切分 | 仅输出三维空间几何与碰撞网格，接触动力学交由 Newton / Isaac Lab / MuJoCo 求解 | Isaac Sim / Isaac Lab / SimFoundry 一体化仿真与合成训练 |
+| 云端训练算力 | 多 GW 级 AMD Instinct GPUs 集群 + EPYC CPUs（\$8.2B 收购协同优化） | NVIDIA 数据中心 GPU 集群 |
+| 端侧部署芯片 | Xilinx/AMD Versal FPGAs、自适应 SoC、嵌入式处理器、Ryzen AI | Jetson Thor / Jetson Orin |
+| 学术与生态立场 | 承诺向高校机器人研究者配额算力（回应 NAIRR 缺口）、强调开放生态与异构分层 | 垂直整合软硬件闭环栈 |
 
 ### 核心观点
-- ==观点==：CoRL 是具身智能算法含金量最高的单轨风向标顶会之一（与 RSS 并列第一梯队），但本场李飞飞 × 苏姿丰炉边谈话的本质是 AMD \$8.2B 收购 World Labs 后的生态联合路演；World Labs Atlas 在三维几何一致视角合成（1469 Elo）与实时蒸馏（15 FPS）上确立了空间视觉底座优势，但因缺乏接触动力学求解器与成熟的 ROCm 机器人端侧软件栈，短期（12–18 个月）内仍只能充当具身智能的高层空间规划/视觉预训练层，尚不足以撼动英伟达 Isaac + GR00T + Jetson 在真机控制闭环上的生态锁定。
+
+- ==观点==：本工作台推断，AMD 以约 \$8.2B 全股票收购 World Labs 并在 CoRL 2026 主会共同定位"云端多 GW 训练—端侧 FPGA/Ryzen AI 推理"路线，核心工程意义在于以显式三维几何生成解耦物理动力学引擎、并借助工业自动化存量嵌入式芯片切入 NVIDIA 全栈闭环之外的异构替代路径；后续该路线能否转化为真机部署优势，将取决于 2026 年底交割后 Atlas 与 ROCm 及端侧实时控制中间件的软件栈落地进度，以及 15 FPS（66.7 ms）交互蒸馏模型与高频力控策略之间的接口实测表现。
 
 ---
 

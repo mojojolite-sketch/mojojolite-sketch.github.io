@@ -46,7 +46,7 @@
 
 关联文章：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)
 
-> 追查结论摘要：这篇中文文章之所以读起来晦涩，是因为微信转发过程把所有行内 LaTeX 公式全吞掉了，只留下干瘪的“方程 (85)–(87)”“定理 33”“例 34”等骨架。本文真正来源是 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》。下面用本工作台的「概念历程…
+> 追查结论摘要：Discrete Diffusion Models（离散扩散模型）是什么（核心定义）：在离散序列空间 S = V^d（词表 V、序列长度 d，适用于自然语言文本与 DNA 等符号序列）上直接构建迭代生成式马尔可夫过程的概率生成模型；由于离散空间缺乏欧氏导数与高斯布朗运动，无法直接套用连续 SDE/ODE 扩散或 Flow Matching，模型转而通过连续时间马尔可夫链（Continuous-Time Markov Chain, CTMC）转移率矩阵 Q\_t(y|x) 或基于…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

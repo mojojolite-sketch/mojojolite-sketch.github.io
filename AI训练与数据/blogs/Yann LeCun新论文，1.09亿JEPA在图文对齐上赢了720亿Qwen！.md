@@ -28,148 +28,57 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 ## 针对性追查与回应
 
-### 第一部分：这篇论文到底在说啥？（基于一手论文 arXiv:2610.39302 与官方代码库 [galilai-group/prh-proof](https://github.com/galilai-group/prh-proof) 拆解）
+### 核心定义、背景归属与实证边界
 
-- 论文信息：*Proving and Improving the Platonic Representation Hypothesis with JEPAs*（[arXiv:2610.39302](https://arxiv.org/abs/2610.39302)，2026 年 10 月 29 日发布）
-- 作者与机构：Randall Balestriero（布朗大学助理教授、前 Meta FAIR 博士后、AMI Labs）与 Yann LeCun（纽约大学教授、前 Meta 首席 AI 科学家、巴黎世界模型独角兽 AMI Labs 联合创始人兼执行董事长）
-- 开源代码与全量实验表：[github.com/galilai-group/prh-proof](https://github.com/galilai-group/prh-proof)（含 345 次训练运行注册表 `paper/runs.csv`、全部图表底层 CSV 数据及可运行定理验证 `prh/theory.py`）
+- ==柏拉图表征定理与好视角 LeJEPA（Proving and Improving the Platonic Representation Hypothesis with JEPAs）是什么（核心定义）==：Randall Balestriero 与 Yann LeCun 将柏拉图表征假说（Platonic Representation Hypothesis, PRH）证明为有限世界状态下的数学定理（Platonic Representation Theorem），即多个独立模态的联合嵌入预测架构（JEPA）只要在同一世界状态的两次独立观测（Good Views）上构造正样本对并用各向同性高斯正则（SIGReg）防坍塌，其白化表征必收敛至仅差一个正交旋转（Orthogonal Procrustes Rotation）的同一马尔可夫算子谱特征空间；同时证明自回归 Next-Token Prediction 等价于单文档局部切片（Bad Views）的 JEPA，因特征维度被单模态措辞与句法干扰项（Nuisance）占据而只能靠万亿级 Token 规模缓慢向视觉表征对齐。
+- 背景与归属：一手材料为布朗大学（Brown University）计算机科学助理教授 Randall Balestriero（前 Meta FAIR 博士后）与纽约大学（New York University, NYU）教授、AMI Labs 联合创始人兼执行董事长 Yann LeCun 于 2026 年 10 月 29 日联合发布的预印本论文（[arXiv:2610.39302](https://arxiv.org/abs/2610.39302)）及开源复现仓（[galilai-group/prh-proof](https://github.com/galilai-group/prh-proof)）。全部 345 次训练登记于 `paper/runs.csv`（含抢占重排累计约 5,500 GPU-hours），训练生命周期基于 `stable-pretraining`（revision `ab836bf699a2be712dfcf980a5eb70d36391e876`）。两位作者均隶属于聚焦 JEPA 世界模型路线的商业创企 AMI Labs。
+- 核心实证与边界：在 `UCSC-VLAA/Recap-DataComp-1B`（940M 张网页图像的文本描述，共 4,627 个分片文件、492 GB 文本）上训练的 109M 参数好视角文本 LeJEPA（BERT-B + SIGReg，上下文窗口 64 tokens），在 WIT-1024 上与冻结 DINOv2 ViT-B（CLS）的 10-NN 互近邻（Mutual 10-NN）对齐 3 种子均值达 0.184（seed 0/1/2 分别为 0.191 / 0.181 / 0.179），高于 Qwen2.5-72B（0.154）、Llama-3-70B（0.151）及 CLIP text 编码器；在相同语料上达到同水准对齐仅需 21.6M 样本（2.77B tokens），样本效率为 Next-Token Prediction（900M 样本、38.52B tokens，WIT 0.111）的 42 倍（Token 效率约 14 倍）。仅通过单个正交旋转即可将独立训练的图像与文本编码器组合为图像描述器（COCO CIDEr 达 0.838）；在无配对样本（Pair-Free，采用 Schnaus 等人基于 `pylibmgm 1.1.2` 的方法）ImageNet-100 上零样本 Top-5 准确率达 64 %（对比 8B 参数以内语言模型最高 56 %）。边界与未解缺口包括：（1）940M 规模文本训练的 Good Views 依赖 LLaVA-LLaMA-3 视觉重述（recaption）与 alt-text 配对，在 2.24M 图像文本源消融中，无视觉锚点的纯文本改写（alt-text + Qwen2.5-7B-Instruct 同义改写）WIT 对齐仅得 0.058–0.061（单句遮盖 bad views 为 0.054–0.056），大幅落后于含 LLaVA 视觉描述的三文本混合组（0.095–0.115）；（2）长程文本训练存在显著超参脆弱性，Flickr30k 消融中提高 SIGReg 权重（`lamb` = 0.05 或 0.1）或撤除梯度裁剪（`--clip 1.0`）会引发多组完整坍塌（R@1 跌至 0.000–0.001），且 940M 第 4 组种子因每卡 batch 缩放导致有效 SIGReg 权重翻倍至 0.02，WIT 得分骤降至 0.121（对应 `clip-b` 对齐亦由 0.215 降至 0.145）；（3）模型最大输入长度限于 64 tokens，论文与仓库均未提供通用推理、长上下文或指令遵循评测。
 
----
+> 口径与利益披露：本导读事实与数据全部取自 Randall Balestriero 与 Yann LeCun 公开的一手预印本（arXiv:2610.39302）及官方实验代码仓（galilai-group/prh-proof）；Yann LeCun 兼任 AMI Labs 执行董事长，Randall Balestriero 兼任 AMI Labs 研究员，该团队长期主张以 JEPA 非生成式世界表征替代自回归大语言模型路径，读数时需纳入技术路线竞争利益背景。
 
-#### 1. 核心问题（Problem Statement）：为什么大模型非要靠“暴力堆规模”才能跟视觉对齐？
+### 一、核心机制与关键数据
 
-2024 年 MIT Phillip Isola 团队提出著名的 柏拉图表征假说（Platonic Representation Hypothesis, PRH）：分别在图像和纯文本上独立训练的神经网络，随着参数与数据规模扩大，其内部表征空间的几何结构（用互 $k$ 近邻重合率 Mutual $k$-NN 度量）会自发趋同，似乎都在收敛向同一个客观物理世界的底层统计模型。
+#### 1. 数学证明链条：从经验假说到 Platonic Representation Theorem
 
-但 PRH 此前只是一个经验观察：
-1. 缺乏数学保证：不知道什么条件下跨模态表征一定收敛、什么条件下永远无法收敛；
-2. 缺乏工程配方（Recipe）：为什么自回归大语言模型（LLM）必须烧掉十几个万亿（15T–18T）Token、堆到 70B 参数，才能勉强涌现出跟视觉模型对齐的几何结构？能不能不靠暴力堆规模，直接从训练目标与正样本配对方式入手学到世界表征？
+论文在 [prh/theory.py](https://github.com/galilai-group/prh-proof/blob/main/prh/theory.py) 与 [tests/test_theory.py](https://github.com/galilai-group/prh-proof/blob/main/tests/test_theory.py) 中用 NumPy（float64）对有限世界状态 `z`（边缘分布 `p`，对称正样本联合分布 `pi`）下的 Theorem 1–4 与 Proposition 1–3 给出形式化陈述及 3,000 个随机世界的数值验证：
 
-Balestriero 和 LeCun 的核心回答是：将“假说”变成可严格证明的“定理”——跨模态表征能否对齐，根本杠杆不在参数规模，而在训练时把哪两个样本配成一对：配对同一物理场景的两次独立观测（“好视角 Good Views”）就能直接对齐；而把同一篇文档切成前后片段预测下一个 Token（“坏视角 Bad Views”），则把大半表征容量浪费在了死记硬背单模态句法与措辞干扰项上。
+- Proposition 1（谱解唯一性）：在白化约束（均值零、协方差为单位阵）下，最小化平方预测损失的 k 维 JEPA 编码器唯一收敛至马尔可夫转移算子（`S = D^-1/2 pi D^-1/2`）在正交补空间上对应最大 k 个特征值 `mu_1 >= ... >= mu_k` 的特征函数张成子空间，且允许任意正交旋转。
+- Theorem 1（好视角旋转等价性）：当各模态通过单射渲染函数观测同一世界状态 `z`，且各自采用同一世界关系核 `pi` 生成的好视角（Good Views）正样本对独立训练 JEPA 时，其最优解 `f_m(g_m(z))` 在观测支撑集上必定仅差一个正交 Procrustes 旋转（数值误差小于 1e-8）。
+- Theorem 2（核失配的 Davis-Kahan 上界）：当两模态正样本核 `pi_1` 与 `pi_2` 存在偏差（误差算子 `E = T_pi1 - T_pi2`，用算子范数与 Hilbert-Schmidt 范数衡量）时，最佳正交旋转后的跨模态表征距离受限于 `2 * sqrt(2) / delta * min(sqrt(k) * ||E||_op, ||E||_HS)`，其中 `delta = mu_k - mu_{k+1}` 为谱隙（spectral gap）。
+- Proposition 2 & 3（旋转可辨识性与自回归损失分解）：仅靠二阶矩白化无法确定旋转矩阵 `Q`，精确恢复 k 维旋转至少需要 k 个处于一般位置的跨模态配对（k-1 个配对仍留有反射自由度）；自回归 Next-Token Prediction 交叉熵可拆解为负内积预测项与 `logsumexp` 配分函数反坍塌项，存在 `GL(k)` 线性可逆对称性，零温度极限下退化为间隔损失。
+- Theorem 3（干扰项下界与好/坏视角分化）：将观测拆分为世界状态 `z` 与模态私有干扰项 `nu ~ q`（如英文用词习惯或局部视角），好视角 `pi (x) q q^T` 的正样本对在两次采样间独立抽取干扰项，使状态解释协方差特征值全部等于 1、干扰维数 `r = 0`；坏视角（如同一句子的遮盖局部切片或自回归上文预测下文）沿同一观测的干扰核 `B` 保持相关性（`C = A (x) B`），只要 `B` 的次大特征值保留较强相关性，前 k 个主方向就会被 `r` 个纯干扰维（`C_f` 特征值为 0）占据，跨模态旋转误差下界被锁死在 `2 * (k - tr C^{1/2}) >= 2r`。
+- Theorem 4（任意正样本对的覆盖度定理）：针对混合视角构建一般观测分布 `W` 与诱导世界核 `pi_W`，通过 Sinkhorn 迭代（`with_marginal`）构造对称联合分布并分解状态子空间与干扰子空间的正交基 `Qs`、`Qn`，当谱隙 `delta = mu_k - max(mu_{k+1}, eta) > 0` 且覆盖跨块误差 `eps_op`、`eps_hs` 受控时，表征与理想世界谱解的距离受 `coverage_bound` 约束（在 `line_alignment` 合成世界中，坏视角在 `reach = 0.005` 下每状态仅 1 个样本时对齐低于 0.5，需增至 64 个样本才能越过 0.9，而好视角在单样本下即大于 0.999999999）。
 
----
+#### 2. 主体实验与效率对比：样本效率 42 倍与跨模态迁移
 
-#### 2. 核心数学机制与模型架构（Method & Mechanism）
+- 同源小规模可控验证（Flickr30k 与 MSR-VTT）：在 Flickr30k（29k 训练 / 1,014 验证 / 1,000 测试图像，每图 5 条人类标注，8 GB）上从零训练 ViT-S/16 图像 JEPA（约 2 GPU-hours）与文本模型（约 1 GPU-hour），用 1,014 个验证对拟合单正交旋转并在 1,000 条测试文本上检索（随机基准 0.001）：好视角文本 JEPA（同一图像不同标注作视角）与冻结 DINOv2 ViT-B/14 对齐 R@1 约 0.25（3 种子均值对照：bad-view 遮盖片段 0.133，Next-Token 0.118）；与从零训练的图像 JEPA 双向对齐 R@1 达 0.044（bad-view 0.027，Next-Token 0.021），Mutual 10-NN 达 0.062（bad-view 0.047，Next-Token 0.042）。在 `nuisance_fraction.csv`（`k=128`）实测中，好视角场景方差解释率（`scene_explained`）为 0.648–0.658，而 bad-view 降至 0.505–0.510，Next-Token 仅 0.438–0.442（超过 55 % 方差被单文档干扰项占用）。在 MSR-VTT 视频多视角对照（6.3 GB 视频 + 1.9 GB 抽帧，每片段抽 8 帧与 20 条标注）中，图像与文本双端同时采用好视角（`msrvtt-image-good` × `msrvtt-text-good`）比单边或双边坏视角取得最高跨模态对齐与检索（seed 2 Mutual 10-NN 0.0671 / R@1 0.039，对比双边坏视角 0.0426 / 0.018）。
+- 规模化对比（Recap-DataComp-1B 到 WIT-1024 与 COCO-5k）：将文本端扩展至 Recap-DataComp-1B 全量 940M 网页图像文本（4,627 个 parquet 文件，每文件约 203k 图像、占内存约 0.3 GB），109M 参数好视角 BERT-B（`rtall-b64` / `l01-s1` / `l01-s2`，训练 900M 样本 / 115.56B tokens）在 WIT-1024 上与 DINOv2-B Mutual 10-NN 达 0.184（3 种子 0.191 / 0.181 / 0.179），unbiased-CKA 达 0.518；在 COCO-5k（1.6 GB，跨数据集旋转拟合于 Flickr）上与 DINOv2-B Mutual 10-NN 达 0.169、CKA 达 0.620（超越 Qwen2.5-72B 的 0.108 / 0.534 与 Llama-3-70B 的 0.113 / 0.587）。在 CLIP 视觉族（`clip-b`/`clip-l`/`clip-h`）上，109M 好视角文本 JEPA seed 0 WIT 得分分别达 0.221 / 0.224 / 0.233，超越 Qwen2.5-72B（0.193 / 0.203 / 0.210）、Llama-3-70B（0.188 / 0.201 / 0.206）与 CLIP 原生文本编码器（0.151 / 0.154 / 0.159）。此外在冻结视觉编码器横向对比（`image_encoders.csv`）中，文本 JEPA（BERT-B, 50M）对不同视觉族的兼容度排序为 `DINOv2-g + DINOv3-7B`（CLS + mean patch RMS 归一化拼接，R@1 0.535 / R@5 0.824 / m-kNN 0.256）> `DINOv3 ViT-7B/16`（0.531）> `DINOv2 ViT-g/14`（0.460）> `I-JEPA ViT-g/16`（IN-22k，0.246）> `MAE-L`（WIT 0.126）。
+- 标度律预测、单旋转描述与无配对对齐：在 10.2M 图像、混合好视角比例 `q`（0.001 至 1）与样本数（5M 至 320M）的相图网格上拟合对齐标度律，并在训练前预注册 85 组随机 `(q, M)` 实验（`phase_law_predictions.csv`），实测预测均方根误差为 0.0093（95 % 区间评估支持 `--subsample 200`）。在下游应用上，冻结文本 JEPA 后接轻量解码器（`CaptionDecoder` / `LMDecoder`）并在训练时匹配线性映射残差注入高斯噪声（`sigma` = 0.5–4.0），单凭一个正交旋转即可将视觉特征译为描述文本（COCO CIDEr 达 0.838）。在无配对（Pair-Free）设定下（加载 Schnaus 等人 37 GB `rosetta` 嵌入缓存或 1.7 GB `no-qwen` 子集，2–3 CPU-hours 单线程求解），无需任何跨模态配对样本拟合分布对齐，在 ImageNet-100 上零样本 Top-5 达 64 %（超越 8B 以内 LLM 的 56 % 上限），但负对照实验（`--shuffle` 打乱或部分随机种子）也表明无配对优化存在局部最优失败风险。
 
-```text
-【底层物理世界状态 z ~ p(z)】（例如：草地上的一只黑白猫）
-        │
-        ├──► 视觉模态渲染 g_1(z, ν_1)（机位/光照干扰 ν_1）
-        │      • 好视角 (Good Views)：同一场景的两张不同照片 / 视频不同帧
-        │      • 坏视角 (Bad Views) ：同一张照片裁出两块（共享同一机位/光照 ν_1）
-        │
-        └──► 文本模态渲染 g_2(z, ν_2)（作者措辞/句式干扰 ν_2）
-               • 好视角 (Good Views)：同一场景的两段独立描述（措辞 ν_2, ν'_2 彼此独立）
-               • 坏视角 (Bad Views) ：同一句话遮盖不同词，或自回归预测下一 Token（共享同一作者措辞 ν_2）
+#### 3. 工程实现与超参/数据边界（`prh-proof` 架构与消融细节）
 
-                     ▼ 各自在单模态内独立求解 LeJEPA (拉近多视图表征 + SIGReg 防坍塌) ▼
+- 代码复用与定制边界：训练框架直接调用 `stable_pretraining.methods.lejepa.LeJEPA`（全局视角均值不变性损失 + SIGReg）、`spt.Module` / `spt.Manager`（DDP 与 SLURM 抢占恢复）、`MultiViewTransform`、`RankMe` 与 `OnlineWriter`。因上游视觉库缺乏分词与文本采样能力，作者在 `prh` 中补充了 `TextView`（默认 2+6 视角、span 裁剪与 15 % 掩码）、`EpochSampler`（解决 Lightning DDP 强制将 Torch `RandomSampler` 替换为全量 `DistributedSampler` 的问题）、`RecapText` / `RecapImages` / `CocoCaptions` / `MSRVTTClips`（对比 `LanceVideoSegments` 全帧存储需 45 GB，抽 8 帧方案仅需 1.9 GB）、`prh.views.Photometric`（规避 Kornia 在 CPU 采参导致的每视角约 130 ms 延迟，把 8 视角 ViT-S 单步耗时从 0.76 s 压至 0.29 s）以及 `prh.views._rgb`（修正 CMYK ImageNet JPEGs 4 通道残留）。另外，Recap-DataComp-1B 全量图像拉取达 28 TB、ImageNet-1k 为 150 GB，而纯文本训练可跳过图像下载。
+- 文本源依赖与纯文本瓶颈（`text_sources.csv`）：在 2.24M 图像（11 个分片）消融中，`all three`（alt-text + 两条 LLaVA-LLaMA-3 重述）好视角 WIT 均值 0.107（0.095–0.115），`LLaVA recaptions` 两组均值 0.080（R@1 0.348），而用 Qwen2.5-7B-Instruct 对 alt-text 做纯文本同义改写（`alt-text + text-only paraphrase`）WIT 仅得 0.060（0.058–0.061），相比单句遮盖 bad views 的 alt-text（0.055）提升极微，证明目前方案仍高度依赖由视觉描述器注入跨模态语义的文本视角，尚未解决从无配对纯文本语料中自动构造 Good Views 的难题。
+- 稳定性消融（`ablations.csv`）：在 Flickr30k（默认 2+6 视角、15 % 掩码，R@1 0.230–0.260）上，不做片段裁剪（whole captions）会导致 R@1 下滑 25 %（跌至 0.180–0.193），温和裁剪下滑 18 %（0.191–0.211）；将掩码增至 30 %（seed 1）或减少视角为 2+2（seed 1、2）时出现坍塌（R@1 0.000）；启用非融合 AdamW 梯度裁剪（`--clip 1.0`，避开 `fused=False` 与 `cudnn_sdp` 规划报错）可将 2+2 视角 R@1 恢复至 0.258–0.267；但即使开启裁剪，将 `lamb` 设为 0.05 仍坍塌（0.001），`lr = 1e-3` 亦完全坍塌（无可用检查点），同时 BERT-T/S/B/L 中更大宽度（Post-LN BERT）必须将学习率降至 `1e-4` 并配合梯度裁剪才能避免后期崩溃。
 
-  [视觉表征空间 f_1] ◄══════ 仅需一次正交旋转 Q ∈ O(k) 即可严格对齐 (定理 1) ══════► [文本表征空间 f_2]
-```
+### 横向对比
 
-论文在 §2–§3 建立了由 4 个核心定理 + 3 个命题 组成的完整谱图理论体系（代码实现见 [`prh/theory.py`](https://github.com/galilai-group/prh-proof/blob/main/prh/theory.py) 与 [`tests/test_theory.py`](https://github.com/galilai-group/prh-proof/blob/main/tests/test_theory.py)）：
-
-1. 命题 1（JEPA 的谱分解最优解）：
-   在零均值与白化约束（$\mathbb{E}_p[h]=0, \mathbb{E}_p[hh^\top]=I_k$）下，最小化平方预测损失 $\mathbb{E}_\pi[\|h(z)-h(z')\|^2]$ 的 JEPA 编码器，其全局最优解唯一（相差正交旋转 $Q \in O(k)$），恰好等于正样本对分布 $\pi(z,z')$ 诱导的马尔可夫转移算子 $T_\pi$（对称核 $S = D^{-1/2}\pi D^{-1/2}$）的前 $k$ 个非平凡特征函数 $\Phi_k = (\phi_1,\dots,\phi_k)$。
-2. 定理 1（柏拉图表征定理，Platonic Representation Theorem）：
-   任意 $M \ge 2$ 个模态各自独立训练 JEPA，只要它们的正样本对均采自同一个世界状态转移分布 $\pi(z,z')$ 的两次独立观测（好视角 Good Views），则无论各模态的渲染函数 $g_m$ 如何不同，学到的表征必然严格等距同构：$f_1(g_1(z)) = Q f_2(g_2(z))$，仅相差一个正交旋转矩阵 $Q \in O(k)$。
-3. 定理 2（核失配的 Davis–Kahan 误差上界）：
-   若两模态的正样本转移算子存在偏差 $E = T_{\pi_1} - T_{\pi_2}$，则旋转对齐后的距离上界为 $\frac{2\sqrt{2}}{\delta}\min(\sqrt{k}\|E\|_{\text{op}}, \|E\|_{\text{HS}})$，其中 $\delta = \mu_k - \mu_{k+1}$ 为谱间隙。
-4. 命题 3 & 定理 3（为什么 Next-Token Prediction 是“坏视角”并浪费表征容量？）：
-   - 命题 3：标准 LLM 的交叉熵 Next-Token Prediction（NTP）损失 $-\langle h_t, e_{y_{t+1}}\rangle + \log\sum_v e^{\langle h_t, e_v\rangle}$，在数学上严格分解为一个以同一文档相邻片段为正样本对的 JEPA 预测项 + 一个 Log-Partition 防坍塌正则项。
-   - 定理 3（干扰项下界定理，Nuisance Bound）：每次真实观测 $(z, \nu)$ 都混杂了世界状态 $z$ 和模态特有的干扰项 $\nu$（如文本的句式/用词习惯）。
-     - 好视角抽取同一场景 $z$ 的两段不同描述，两者的措辞干扰 $\nu_1, \nu_2$ 相互独立（算子乘积 $\pi \otimes q q^\top$ 在干扰维度的秩为 1），编码器自动滤除措辞干扰，100% 维度用于编码物理场景 $z$；
-     - 坏视角（同句掩码或 Next-Token 预测）从同一段话 $(z, \nu)$ 中切出前后两半，两者共享同一个 $\nu$（句风保留率极高）。只要前 $k$ 个主特征值中有 $r$ 个来自干扰项，编码器就会把 $r$ 个维度拿去记忆句法和措辞，导致跨模态对齐误差存在不可消除的下界 $\ge 2(k - \operatorname{tr} C_f^{1/2}) \ge 2r$。
-5. 定理 4（覆盖度上界与为什么暴力扩大数据能缓慢救回坏视角）：
-   当语料库规模极大、每个世界状态 $z$ 被成千上万篇不同措辞的文档密集覆盖（Coverage）时，局部坏视角邻域在跨文档间发生微弱重叠，使干扰项最大特征值 $\eta$ 缓慢衰减——这从数学上解释了为什么传统 LLM 必须靠万亿级 Token 才能“硬熬”出跨模态对齐。
-6. 文本 JEPA 的工程架构（LeJEPA + SIGReg）：
-   - 底座：并非微调现成预训练模型，而是从零随机初始化的双向 BERT 编码器（bert-base-uncased 分词器，最大长度截断为 64 tokens，取 [CLS] 向量），测试了 BERT-T (11M)、BERT-S (33M, 12层/384维)、BERT-B (109M, 12层/768维)、BERT-L (335M)。
-   - 多裁剪视图与损失：每次对同一张图的描述列表采样 2 个全局视图（截取 50%–100% 连续跨度 + 15% 掩码）+ 6 个局部视图（截取 15%–50% 连续跨度 + 15% 掩码），使用 stable-pretraining 的 LeJEPA 损失（所有视图向全局视图均值对齐 + SIGReg 谱各向同性高斯正则化）。
-
----
-
-#### 3. 实验设置与核心定量结果汇总（源自官方 `paper/data/*.csv`）
-
-评测核心指标为 PRH 原论文定义的 WIT-1024 互 10 近邻重合率（Mutual 10-NN，无需任何配对数据，直接比较文本编码器与冻结视觉编码器在 1,024 个图文样本上的局部邻域重合度） 及 Flickr30k 旋转对齐检索 R@1：
-
-| 实验维度 | 模型 / 训练方式 | 参数量 | 训练数据规模（样本数 / Token 数） | WIT-1024 对齐 DINOv2-B | WIT-1024 对齐 CLIP ViT-H | COCO-5k 对齐 DINOv2-B | Flickr30k 旋转检索 R@1 |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 主实验：文本好视角 JEPA | Text JEPA (BERT-B, Good Views) | 109M | 9.4亿图文本 (900M 样本 / 115.6B tokens) | 0.184 (3种子: .191/.181/.179) | 0.230 (.227–.233) | 0.161 (种子0: .169) | 0.478 (.464/.484/.485) |
-| 同底座对照 1：下一词预测 | BERT-B (Next-Token Prediction) | 109M | 同上 9.4亿图 (900M 样本 / 38.5B tokens) | 0.111 (.109/.111/.112) | 0.146 (.145/.146/.147) | — | 0.335 (.346/.332/.328) |
-| 同底座对照 2：同句掩码 | BERT-B (Bad-View JEPA, Masked) | 109M | 同上 9.4亿图 (900M 样本 / 38.5B tokens) | 0.087 (.088/.085/.088) | 0.114 (.116/.111/.114) | — | 0.325 (.318/.309/.348) |
-| 小样本效率对照（1/42 样本） | Text JEPA (BERT-B, Good Views) | 109M | 216万图文本 (21.6M 样本 / 2.77B tokens) | 0.109 (.107/.108/.112) | — | — | 0.388 (.393/.399/.372) |
-| 中型规模小模型 | Text JEPA (BERT-S, Good Views) | 33M | 5000万图文本 (40M 样本 / 5.14B tokens) | 0.125 (.129/.118/.127) | 0.151 (.156/.143/.155) | — | 0.376 (.370/.378/.381) |
-| 开源自回归大模型基线 | Qwen2.5-72B | 72,000M | 预训练语料 (18,000B tokens) | 0.154 (DINOv2-g: .169) | 0.210 | 0.108 | — |
-| 开源自回归大模型基线 | Llama-3-70B | 70,000M | 预训练语料 (15,000B tokens) | 0.151 (DINOv2-g: .166) | 0.206 | 0.113 | — |
-| 开源自回归大模型基线 | Qwen2.5-3B / 7B / 32B | 3B–32B | 预训练语料 (18,000B tokens) | 0.125 / 0.118 / 0.128 | 0.178 / 0.169 / 0.186 | 0.099 / 0.101 / 0.104 | — |
-| 原生图文对比学习基线 | CLIP Text Encoder | ~63M–123M | 4亿图文对 (400M image-text pairs) | 0.124 | 0.159 | 0.132 | 0.489 |
-
----
-
-#### 4. 论文自身的核心局限性与隐含前提（Limitations）
-
-1. “纯文本 JEPA”背后的视觉拐杖（LLaVA 重标注依赖）：
-   大规模实验使用的 Recap-DataComp-1B 数据集中，每张图对应的 3 段文本里，只有 1 段是原始网页 alt-text，另外 2 段是由视觉语言大模型 LLaVA（基于 LLaMA-3-8B）看图生成的描述。当把 LLaVA 描述换成纯文本模型对 alt-text 的改写时，对齐得分从 0.107 断崖式跌至 0.060（几乎退回单句遮盖的 0.055，91% 的对齐增益消失）。
-2. 几何对齐 $\neq$ 通用语言智能：
-   109M 文本 JEPA 是一个最大长度仅 64 tokens 的双向编码器，它赢下的是“单句级视觉场景表征的几何同构度”，完全不具备 Qwen2.5-72B 的长文本生成、逻辑推理、代码编写与海量世界事实问答能力。
-3. 训练稳定性与超参坍塌风险：
-   Post-LN BERT 配合 SIGReg 正则项对超参数极为敏感，若缺少梯度裁剪或微调 SIGReg 权重 $\lambda$，模型极易发生表征坍塌（详见下文 `/r` 核查发现）。
-
----
-
-### 第二部分：`/r` 事实复核 —— 微信公众号（智猩猩AI）的总结对不对？
-
-#### 总体复核结论
-
-- 数字准确度（高）：公众号文章（智猩猩AI，编辑：林夕）引述的 10 组核心实验数字 与论文正文及官方仓库 [`galilai-group/prh-proof/paper/data/*.csv`](https://github.com/galilai-group/prh-proof/tree/main/paper/data) 100% 吻合，没有出现抄错数字或张冠李戴；尤其值得肯定的是，公众号在第 03 节如实呈现了 Nicolas Dufour 的质疑及 0.107 → 0.060 → 0.055 的 LLaVA 消融对照。
-- 口径偏差与遗漏（4 处关键隐瞒/简化 + 5 项重要一手增量）：公众号为了叙事流畅，隐去了第 4 个随机种子因正则权重翻倍而跌至 0.121（输给 Qwen）的稳定性缺陷、把依赖双巨型视觉底座 + 1.5B/3B 大模型解码器的 Captioner 包装成了轻量旋转映射，并遗漏了 AMI Labs 创企背景、定理 3 干扰项方差占比、预注册标度律公式以及真正的“零配对（Zero-Pair）”对齐实验。
-
----
-
-#### 1. 公众号核心主张逐条核查表
-
-| # | 微信公众号文章主张 / 引述 | 核查状态 | 一手论文与官方代码库（arXiv:2610.39302 / galilai-group/prh-proof）核查证据 |
-| :--- | :--- | :--- | :--- |
-| 1 | “10月29日，Randall Balestriero 和 Yann LeCun 在 arXiv 发布论文《Proving and Improving the Platonic Representation Hypothesis with JEPAs》” | ✅ 准确<br/>（🔍 漏机构背景） | 论文编号 arXiv:2610.39302，代码于 2026-10-30 开源（commit a2b9949fa9）。增量背景：两人署名除布朗大学与 NYU 外，均挂靠 LeCun 离职 Meta 后联合创立的巴黎世界模型独角兽 AMI Labs（Advanced Machine Intelligence Labs，种子轮融资 10.3 亿美元）。 |
-| 2 | “图像模型和文本模型各自从同一场景的不同观察中学习，即使分开训练，表征也可通过一次旋转对齐” | ✅ 准确 | 对应论文 Theorem 1（Platonic Representation Theorem） 与 [`prh/theory.py`](https://github.com/galilai-group/prh-proof/blob/main/prh/theory.py) 中的 `best_rotation`（加权正交 Procrustes 变换 $Q \in O(k)$）。 |
-| 3 | “1.09 亿参数的文本 JEPA，在图文表征对齐测试中超过了 720 亿参数的 Qwen2.5-72B，参数量相差约 660 倍” | ⚠️ 数字真，但隐去关键条件与失败种子 | 见 [`llm_scale.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/llm_scale.csv) 与 [`README.md`](https://github.com/galilai-group/prh-proof/blob/main/README.md#L39)：在 WIT-1024 对齐 DINOv2-B 测试中，109M BERT-B（3 种子均值 0.184，最高 0.191）确实超过 Qwen2.5-72B（0.154，$720/1.09 \approx 660.6$ 倍）。但公众号未提：① 第 4 个种子（rtall-b64-s1，有效 SIGReg 权重翻倍至 0.02）得分暴跌至 0.121，反而低于 Qwen2.5-3B（0.125）和 72B（0.154）；② 这里的“图文对齐”仅指 64-token 截断向量的互 10 近邻几何重合率，不代表多模态问答能力。 |
-| 4 | “图像编码器处理照片，再用拟合好的旋转映射转到文本空间，最后由解码器写出描述。Isola 拿自家猫 Moxie 试了一次，写得完全准确” | ⚠️ 严重简化底层重型组件 | 见 [`docs/reproduce.md` §7](https://github.com/galilai-group/prh-proof/blob/main/docs/reproduce.md#L244-L255) 与 [`prh/models.py`](https://github.com/galilai-group/prh-proof/blob/main/prh/models.py#L208)：论文最强 Captioner（COCO CIDEr 0.838）及在线 Demo 并非只靠小模型：它串联了 两个冻结巨型视觉底座（DINOv2 ViT-g/14 + DINOv3 ViT-L） + 用 30,014 至 230,014 对图文样本拟合的旋转矩阵 + 训练时注入匹配旋转残差的高斯噪声（$\sigma \approx 1.9$） + 预训练大模型 Qwen2.5-1.5B / 3B 作为软提示解码器（LMDecoder） + 32 次核采样共识重排（Consensus Reranking）。 |
-| 5 | “先在 Flickr 上比较三种做法：同一张图不同描述配对、同一句话遮掉不同部分、预测下一个 token；第一种逐渐拉开差距” | ✅ 准确<br/>（🔍 补充定量值） | 见 [`docs/reproduce.md` §3](https://github.com/galilai-group/prh-proof/blob/main/docs/reproduce.md#L78-L108) 与 [`ablations.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/ablations.csv)：在 Flickr30k（200 epochs, BERT-S 33M）上，对齐冻结 DINOv2 的检索 R@1（3 种子均值）分别为：好视角 JEPA 0.246（.248/.260/.230） vs 坏视角同句掩码 0.133 vs 下一 token 预测 0.118；若双端从零训（ViT-S + BERT-S），R@1 为 .044 vs .027 vs .021。 |
-| 6 | “固定编码器大小、训练文本和样本量比较三种方式：同图不同描述配对得分 0.184，下一 token 预测 0.111，遮盖同一句话配对 0.088” | ✅ 精确匹配 | 见 [`scaling.csv` 第 39–51 行](https://github.com/galilai-group/prh-proof/blob/main/paper/data/scaling.csv#L39-L51) 与 [`phase_real.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/phase_real.csv)：固定 BERT-B (109M)、9.4 亿张图文本、9 亿训练样本，WIT-1024 对齐 DINOv2-B 的 3 种子均值为：好视角 0.1837（四舍五入 0.184）、下一 token 预测 0.1107（0.111）、坏视角同句遮盖 0.0870（种子 0 和 2 为 0.088）。 |
-| 7 | “JEPA 读过 2160 万样本拿到 0.109，接近下一 token 预测读过 9 亿样本时的 0.111；样本量相差约 42 倍，按实际读入 token 计相差约 14 倍” | ⚠️ 数字真，但未解释 3 倍 Token 差从哪来 | 见 [`phase_real.csv` 第 7、15 行](https://github.com/galilai-group/prh-proof/blob/main/paper/data/phase_real.csv#L7) 与 [`tables.py` 第 46 行](https://github.com/galilai-group/prh-proof/blob/main/tables.py#L46)：BERT-B 在 216 万张图上训 10 轮（21.6M 样本，2.77B tokens）得 0.109，对比 NTP 在 9.4 亿图上训 900M 样本（38.52B tokens）得 0.111。样本比 $900/21.6 = 41.67 \approx \mathbf{42}$ 倍，Token 比 $38.52/2.773 = 13.89 \approx \mathbf{14}$ 倍。口径细节：为什么 1 个好视角样本消耗 3 倍 Token（128.4 vs 42.8 tokens/sample） 且每次迭代要做 8 次编码器前向（2 全局 + 6 局部视图）？因为好视角每次跨该图的 3 条描述抽 8 个裁剪视图，单样本计算量本身就是单句 NTP 的数倍。 |
-| 8 | “训练文本来自 5000 万张网络图片时，3300 万参数的文本 JEPA 在 WIT 上拿到 0.125，与 30 亿参数的 Qwen2.5-3B 持平” | ✅ 精确匹配 | 见 [`phase_real.csv` 第 10、20 行](https://github.com/galilai-group/prh-proof/blob/main/paper/data/phase_real.csv#L10)：BERT-S（33M 参数）在 5,000 万张图文本（40M 样本，5.14B tokens）上 3 种子得分为 .129/.118/.127，均值 0.1247（0.125），持平 Qwen2.5-3B（0.125） 并反超 Qwen2.5-7B（0.118）。 |
-| 9 | “在同一批 224 万张图上，用原始说明加 LLaVA 看图写的描述，得分是 0.107；换成原始说明加纯文本模型写出的改写，得分降到 0.060，仍略高于直接遮盖原文得到的 0.055” | ✅ 精确匹配<br/>（🔍 漏了第 4 组纯 LLaVA 对照） | 见 [`text_sources.csv` 第 2–13 行](https://github.com/galilai-group/prh-proof/blob/main/paper/data/text_sources.csv#L2-L13)：在 224 万张图（recaptext:11，BERT-S，3 种子均值）上：<br/>• all three（原始 alt-text + 2 条 LLaVA 描述，好视角）：.095/.112/.115 → 均值 0.1073（0.107），Flickr R@1 0.339；<br/>• alt-text + text-only paraphrase（原始说明 + 纯文本改写，好视角）：.058/.060/.061 → 均值 0.0597（0.060），Flickr R@1 0.233；<br/>• alt-text（仅原始说明，坏视角遮盖）：.056/.054/.055 → 均值 0.0550（0.055），Flickr R@1 0.180。<br/>• 公众号漏提的第 4 组：若只用 2 条 LLaVA 描述配对（去掉原始 alt-text），WIT 均值为 0.080（.082/.081/.076），但 Flickr R@1 高达 0.348（甚至超过三者混用的 0.339），证明 LLaVA 视觉重标注才是提供场景几何结构的主力！ |
-| 10 | “Balestriero 回应：同一批文本换一种配对方式仍能带来收益；但也承认纯文本场景还需要更好的方法来构造样本对” | ✅ 准确客观 | 在 [`text_sources.csv` 第 14–25 行](https://github.com/galilai-group/prh-proof/blob/main/paper/data/text_sources.csv#L14-L25) 的 5,000 万图控制实验中，即便固定同样包含 LLaVA 的文本池，按好视角跨句配对（WIT 0.125 / R@1 0.376）也显著高于按坏视角单句掩码（WIT 0.063 / R@1 0.290）；但若没有图片作为跨句锚点，纯文本改写几乎无法注入新场景信息（定理 3）。 |
-
----
-
-#### 2. 公众号遗漏的 5 项高价值一手增量发现（原文深挖）
-
-1. 增量发现一：定理 3 的真实网络定量测量 —— 传统 LLM 有超过一半的表征方差被“措辞/句式干扰项”绑架（[`nuisance_fraction.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/nuisance_fraction.csv)）
-   作者直接测量了真实编码器表征中“可由底层物理场景解释的方差占比（`scene_explained`，即 $\frac{1}{k}\operatorname{tr} C_f$）”：
-   - 在前 $k=32$ 个主方向上：109M 好视角 JEPA 的场景解释率高达 83.0%（理论干扰下界仅 10.9），而 Next-Token Prediction 仅为 60.9%–61.8%（理论干扰下界恶化至 24.4–25.2）；
-   - 在前 $k=128$ 个主方向上：109M 好视角 JEPA 场景解释率保持 72.2%，而 Next-Token Prediction 暴跌至 43.8%–48.3%——也就是说，自回归语言模型超过一半（52%–56%）的主特征方向都在编码与物理世界无关的句法、词汇习惯等单模态干扰项！
-2. 增量发现二：训练稳定性与“不裁剪跨度（No Trimming）”消融 —— 好视角 JEPA 并非拿来就能训稳（[`ablations.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/ablations.csv)）
-   查阅官方消融表可以发现两个公众号未提的工程真相：
-   - 坍塌敏感性：在 Flickr 上，若不开启梯度裁剪（--clip 1.0），把视图数从 2+6 改为 2+2 会在 3 个种子中坍塌 2 个（last-epoch R@1 = 0.000）；把掩码率从 15% 提到 30% 会坍塌 1 个种子；把 SIGReg 权重 $\lambda$ 从默认 0.02 改为 0.005、0.05 或 0.1，模型全部坍塌至随机水平（R@1 = 0.001）。
-   - 句内多粒度裁剪的隐藏贡献：哪怕用了同图不同描述配对，如果不做 2全局(50%-100%) + 6局部(15%-50%) 的连续跨度随机裁剪而直接喂整句（no trimming (whole captions)），Flickr R@1 会从 0.246 大幅跌至 0.185——说明“跨描述配对 + 多粒度子句裁剪”两者缺一不可。
-3. 增量发现三：预注册的对齐标度律（Pre-registered Scaling Law，[`phase_law_fit.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/phase_law_fit.csv) & [`tables.py`](https://github.com/galilai-group/prh-proof/blob/main/tables.py#L82-L90)）
-   作者在 0.41M–50.9M 独立图片、好视角混入比例 $q \in \{0, 0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1\}$、样本量 $M \in [5\text{M}, 320\text{M}]$ 的网格上拟合出显式标度律：
-   $$\text{R@1}(q, M, N) = 0.171 + 0.029 \log M + 0.031 \log\!\left(1 + \frac{q^{1.07} M^{0.32} N^{0.19}}{0.244}\right)$$
-   并在跑 85 组新实验前将预测值提前锁入 Git，实测盲测误差 RMSE 仅为 0.0093（与跑不同随机种子的固有波动 0.0096 完全一致）。更重要的是，该公式揭示：不需要 100% 的数据都是好视角，哪怕只在海量普通语料里混入 $q = 10\%\text{–}30\%$ 的好视角样本对，就能收获绝大部分跨模态对齐增益！
-4. 增量发现四：真正的“零配对（Zero-Pair / Pair-Free）”对齐实验（[`pairfree_tests.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/pairfree_tests.csv)）
-   公众号只提了用图文对拟合旋转矩阵，但论文 §4.8 进一步验证了：如果连 1 对图文配对都不给（0 pairs），直接调用 Schnaus et al. (arXiv:2610.09411) 的无监督二次指派算法去对齐 DINOv2-B 与文本 JEPA 的点云拓扑：
-   - 109M 文本 JEPA 在零样本分类上拿到 CIFAR-10 86.0%、CIFAR-100 67.2%、ImageNet-100 64.4%，全面击败原论文测试的 21 组大模型（如 Qwen3-8B 生成式池化在 ImageNet-100 上仅 47.6%，$p = 0.00013$）；
-   - 但客观边界在于：若对比本身用 4 亿图文对训练过的 CLIP ViT-B/32 文本塔，CLIP 在零配对 ImageNet-100 上为 68.7%（高于 109M 文本 JEPA 的 64.4%，$p = 0.0077$）。
-5. 增量发现五：并非所有视觉模型都在“柏拉图空间”里 —— 视觉端自身也受定理 1–3 支配（[`vision_families.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/vision_families.csv) & [`image_encoders.csv`](https://github.com/galilai-group/prh-proof/blob/main/paper/data/image_encoders.csv)）
-   109M 文本 JEPA 与不同视觉编码器家族的 WIT-1024 对齐度差异极大：
-   - DINOv2（ViT-B 0.191 / ViT-L 0.199 / ViT-g 0.203） 与 CLIP 视觉塔（ViT-B 0.221 / ViT-L 0.224 / ViT-H 0.233）：对齐度极高；
-   - MAE（掩码像素自编码器，ViT-B 0.100 / ViT-L 0.126 / ViT-H 0.125） 与 单张图内裁剪的 I-JEPA（ViT-H 0.109 / ViT-g 0.140）：对齐度低得多！
-   - 原因：单图内做 patch 掩码重建（MAE）或单图内局部裁剪预测（I-JEPA）在视觉端同样属于“共享单张图光照/机位干扰项的弱视角”；而在视频不同帧间采样（MSR-VTT good image views）或融合全局+局部语义不变性的 DINOv2/v3，才真正消除了视觉端干扰项。
-
----
+| 模型 / 训练目标 | 参数量 | 训练语料 / Token 量 | WIT-1024 (vs DINOv2-B m-kNN) | WIT-1024 CKA (vs DINOv2-B) | WIT-1024 (vs CLIP-B m-kNN) | COCO-5k (vs DINOv2-B m-kNN) | Flickr30k 30k-pair R@1 |
+|---|---|---|---|---|---|---|---|
+| Good-view Text LeJEPA (BERT-B, 940M) | 109M | Recap 940M 图像文本 / 115.56B tokens | 0.184 (3 种子均值; seed 0: 0.191) | 0.518 (seed 0) | 0.221 (seed 0) | 0.169 (seed 0) | 0.464–0.485 |
+| Good-view Text LeJEPA (BERT-B, 2.16M) | 109M | Recap 2.16M 图像文本 / 2.77B tokens (21.6M 样本) | 0.109 (3 种子均值) | — | — | — | 0.372–0.399 |
+| Next-Token Prediction (BERT-B, 940M) | 109M | Recap 940M 图像文本 / 38.52B tokens (900M 样本) | 0.111 (3 种子均值) | — | 0.136–0.137 | — | 0.328–0.346 |
+| Bad-view Text LeJEPA (BERT-B, 940M) | 109M | Recap 940M 图像文本 / 38.52B tokens (900M 样本) | 0.087 (3 种子均值) | — | 0.103–0.108 | — | 0.309–0.348 |
+| Qwen2.5-72B (NTP) | 72B | 18T tokens | 0.154 | 0.418 | 0.193 | 0.108 | — |
+| Llama-3-70B (NTP) | 70B | 15T tokens | 0.151 | 0.380 | 0.188 | 0.113 | — |
+| Llama-3-8B (NTP) | 8B | 15T tokens | 0.145 | 0.377 | 0.187 | 0.109 | — |
+| Mistral-7B (NTP) | 7B | 未披露 | 0.140 | 0.349 | 0.180 | 0.112 | — |
+| Qwen2.5-0.5B (NTP) | 0.5B | 18T tokens | 0.102 | 0.318 | 0.135 | 0.100 | 0.240 |
+| CLIP Text Encoder | — | 400M 图文对 (对比学习) | — | — | 0.151 | — | 0.489 |
 
 ### 核心观点
-- ==观点==：柏拉图表征假说下，文本与视觉表征对齐效率的关键瓶颈不是单纯参数或 token 暴力堆叠，而是训练目标能否在正样本视角对齐（如 JEPA 对潜空间预测或视频帧间对比）中剥离表面 token/像素高频干扰项。
+
+- ==观点==：本工作台推断，这篇论文的真正贡献在于用马尔可夫算子谱理论精确拆解了自回归 Next-Token Prediction 在跨模态世界建模中的结构性低效（单文档局部切片将超过半数表示维度浪费在句法与措辞干扰项上，被迫以 42 倍样本量和百倍参数量硬换表征对齐），同时以公开实验代码验证了正样本视角质量决定多模态几何收敛上限；但该方案目前仍未跨过两道工程门槛——其 940M 规模的好视角实质上依赖 LLaVA 视觉重述模型注入的跨模态先验（纯文本改写消融效果接近失效），且受限于 64 tokens 短上下文与对 SIGReg 权重/梯度裁剪的极高坍塌敏感度，短期内尚无法直接取代具备长程推理与指令遵循能力的自回归大模型底座。
 
 ---
 

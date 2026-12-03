@@ -1,75 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 559" width="960" height="559" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
-  <rect x="0" y="0" width="960" height="559" rx="8" fill="#FAF7F0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 542" width="960" height="542" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="542" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
-  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Path Robotics (AF-1 / AW-3 / Rove) vs Scale A…</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">三、 深度回应用户关注点：为什么是 Path Robotics 而不是 Scale AI 跑通了「改造工业臂」闭环？</text>
-  <rect x="34.0" y="96" width="285.3" height="401" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Path Robotics vs Scale AI + Universal Robots…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="384" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
-  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Path Robotics (AF-1 / AW-3 / Rove)</text>
-  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">硬件底座与改造方式</text>
-  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">外采标准 6 轴工业臂（如 Yaskawa Motoman）</text>
-  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">+ 商用四足，叠加自研抗弧光双目四激光焊头与</text>
-  <text x="50.0" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">变位机</text>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Path Robotics（Obsidian + Weld Wor…</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">硬件底座与生态位</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">复用安川 Motoman 等成熟工业臂，自研</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">Sensor Stack v5、ALM 变位机及四足移动底盘</text>
+  <text x="50.0" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">Rove（Turnkey Engineered Systems）</text>
   <line x1="50.0" y1="217" x2="303.3" y2="217" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="50.0" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">软件与控制耦合度</text>
-  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">垂直闭环：Weld World Model 仿真强化学习 +</text>
-  <text x="50.0" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">Obsidian 边缘实时纠偏，全栈自主</text>
-  <line x1="50.0" y1="285" x2="303.3" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="50.0" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">商业交付与验收口径</text>
-  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">垂直交钥匙工作站与 $0 Capex RaaS，直接对客</text>
-  <text x="50.0" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">户焊缝首次合格率与 UPH 结果兜底</text>
-  <line x1="50.0" y1="353" x2="303.3" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="50.0" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">数据飞轮壁垒</text>
-  <text x="50.0" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">独家掌握焊前/焊中/焊后数千万英寸真实工况回</text>
-  <text x="50.0" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">流，形成垂直工艺护城河</text>
-  <line x1="50.0" y1="421" x2="303.3" y2="421" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="50.0" y="435.0" fill="#5A554C" font-size="11.2" font-weight="400">资本结构与规模化制约</text>
-  <text x="50.0" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">累计融资 $610M+，需自建 180,000 sq ft 厂房</text>
-  <text x="50.0" y="467.0" fill="#2E322F" font-size="11.8" font-weight="400">与垫付硬件 Capex，但单客年化 ARR 黏性极强</text>
-  <rect x="337.3" y="96" width="285.3" height="401" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <text x="50.0" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">模型与数据路径</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">8 年累积数千万英寸真实焊缝多模态数据训练</text>
+  <text x="50.0" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">Weld World Model，内部 RL 训练 Obsidian 边</text>
+  <text x="50.0" y="279.0" fill="#2E322F" font-size="11.8" font-weight="400">缘推理并持续回流</text>
+  <line x1="50.0" y1="301" x2="303.3" y2="301" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="315.0" fill="#5A554C" font-size="11.2" font-weight="400">切入工序与量化口径</text>
+  <text x="50.0" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">高混合弧焊、多道焊及自主组对（AF-1）；内部</text>
+  <text x="50.0" y="347.0" fill="#2E322F" font-size="11.8" font-weight="400">测试 97%+ 首次合格率、4x 生产率、最高 17x</text>
+  <text x="50.0" y="363.0" fill="#2E322F" font-size="11.8" font-weight="400">速度、30%+ 降本</text>
+  <line x1="50.0" y1="385" x2="303.3" y2="385" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="399.0" fill="#5A554C" font-size="11.2" font-weight="400">商业模式与大单锚点</text>
+  <text x="50.0" y="415.0" fill="#2E322F" font-size="11.8" font-weight="400">$0 CapEx RaaS 订阅交付；18 个月 ARR 增 17</text>
+  <text x="50.0" y="431.0" fill="#2E322F" font-size="11.8" font-weight="400">倍，获 HII 7 年最高 $600M 绩效协议（E 轮估</text>
+  <text x="50.0" y="447.0" fill="#2E322F" font-size="11.8" font-weight="400">值 $2.45B）</text>
+  <rect x="337.3" y="96" width="285.3" height="384" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
-  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Scale AI × Universal Robots (UR A…</text>
-  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">硬件底座与改造方式</text>
-  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">依托 UR 全球 100,000+ 存量协作臂平台，嵌入</text>
-  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">PolyScope X + Jetson Orin + 相机，主从遥操</text>
-  <text x="353.3" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">作数采</text>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Scale AI + Universal Robots（UR AI…</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">硬件底座与生态位</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">依托 UR 全球 100,000+ 存量协作臂（UR3e 领航</text>
+  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">+ UR7e 跟随）与 Direct Torque Control 力控</text>
+  <text x="353.3" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">，打造产线级数采基础设施</text>
   <line x1="353.3" y1="217" x2="606.7" y2="217" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="353.3" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">软件与控制耦合度</text>
-  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">水平插件：Scale Physical AI Data Engine 采</text>
-  <text x="353.3" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">集视/力矩数据并服务各家第三方 VLA 模型方</text>
-  <line x1="353.3" y1="285" x2="606.7" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="353.3" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">商业交付与验收口径</text>
-  <text x="353.3" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">水平数据基础设施与开发工具套件，卖给模型团</text>
-  <text x="353.3" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">队及集成商，不兜底终端产线良品率</text>
-  <line x1="353.3" y1="353" x2="606.7" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="353.3" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">数据飞轮壁垒</text>
-  <text x="353.3" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">依赖 UR 装机基数分发，面临客户自建数据管线</text>
-  <text x="353.3" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">与部署商截留利润风险</text>
-  <line x1="353.3" y1="421" x2="606.7" y2="421" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="353.3" y="435.0" fill="#5A554C" font-size="11.2" font-weight="400">资本结构与规模化制约</text>
-  <text x="353.3" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">轻资产软件/数据分账，但下游真正付得起高价</text>
-  <text x="353.3" y="467.0" fill="#2E322F" font-size="11.8" font-weight="400">的企业客户池仍偏窄</text>
-  <rect x="640.7" y="96" width="285.3" height="401" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <text x="353.3" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">模型与数据路径</text>
+  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">Scale Physical AI Data Engine 嵌入 UR AI</text>
+  <text x="353.3" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">Accelerator 采集力觉+视觉轨迹，联合拟发工</text>
+  <text x="353.3" y="279.0" fill="#2E322F" font-size="11.8" font-weight="400">业预训练数据集并支持 VLA 微调</text>
+  <line x1="353.3" y1="301" x2="606.7" y2="301" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="315.0" fill="#5A554C" font-size="11.2" font-weight="400">切入工序与量化口径</text>
+  <text x="353.3" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">工业与商业高接触精细操作（GTC 联合</text>
+  <text x="353.3" y="347.0" fill="#2E322F" font-size="11.8" font-weight="400">Generalist AI 演示手机精密包装）；打通“实验</text>
+  <text x="353.3" y="363.0" fill="#2E322F" font-size="11.8" font-weight="400">室向产线（lab-to-factory）”数采迁移</text>
+  <line x1="353.3" y1="385" x2="606.7" y2="385" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="399.0" fill="#5A554C" font-size="11.2" font-weight="400">商业模式与大单锚点</text>
+  <text x="353.3" y="415.0" fill="#2E322F" font-size="11.8" font-weight="400">软硬件融合数采平台与模型生态分发（对接</text>
+  <text x="353.3" y="431.0" fill="#2E322F" font-size="11.8" font-weight="400">Generalist AI、NVIDIA Isaac Sim）；商业分成</text>
+  <text x="353.3" y="447.0" fill="#2E322F" font-size="11.8" font-weight="400">与装机转化尚未披露</text>
+  <rect x="640.7" y="96" width="285.3" height="384" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
-  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">通用具身基模自研闭环（参考 Dyna-2.1 / Pi</text>
-  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">）</text>
-  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">硬件底座与改造方式</text>
-  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">自研轮式半人形或跨本体通用 API 接入标准化工</text>
-  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">作站</text>
-  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">软件与控制耦合度</text>
-  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">基模与策略统一，逐步向 WAM + 高频小脑分层</text>
-  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">收敛</text>
-  <line x1="656.7" y1="288" x2="910.0" y2="288" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="656.7" y="302.0" fill="#5A554C" font-size="11.2" font-weight="400">商业交付与验收口径</text>
-  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">RaaS 整岗位替代或模型 API 按算力/调用收费</text>
-  <line x1="656.7" y1="340" x2="910.0" y2="340" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="656.7" y="354.0" fill="#5A554C" font-size="11.2" font-weight="400">数据飞轮壁垒</text>
-  <text x="656.7" y="370.0" fill="#2E322F" font-size="11.8" font-weight="400">依托自有部署车队回流或百万小时 UMI/人类视</text>
-  <text x="656.7" y="386.0" fill="#2E322F" font-size="11.8" font-weight="400">频预训练</text>
-  <line x1="656.7" y1="408" x2="910.0" y2="408" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="656.7" y="422.0" fill="#5A554C" font-size="11.2" font-weight="400">资本结构与规模化制约</text>
-  <text x="656.7" y="438.0" fill="#2E322F" font-size="11.8" font-weight="400">算力与研发烧钱极高，正加速向垂直高毛利场景</text>
-  <text x="656.7" y="454.0" fill="#2E322F" font-size="11.8" font-weight="400">或开放 API 分化</text>
-  <text x="34.0" y="523.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍 原文表格自动编译</text>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">GrayMatter Robotics（HII HYPR 联合中标</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">…</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">硬件底座与生态位</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">总部位于 California Carson（CEO Ariyan</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">Kabir），基于成熟机械臂构建面向复杂表面的</text>
+  <text x="656.7" y="214.0" fill="#2E322F" font-size="11.8" font-weight="400">边缘物理 AI 自主工站</text>
+  <line x1="656.7" y1="236" x2="910.0" y2="236" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="250.0" fill="#5A554C" font-size="11.2" font-weight="400">模型与数据路径</text>
+  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">自研 Factory SuperIntelligence，累计处理超</text>
+  <text x="656.7" y="282.0" fill="#2E322F" font-size="11.8" font-weight="400">3,000 万平方英尺表面作业面积，支持国防高密</text>
+  <text x="656.7" y="298.0" fill="#2E322F" font-size="11.8" font-weight="400">隔离部署</text>
+  <line x1="656.7" y1="320" x2="910.0" y2="320" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="334.0" fill="#5A554C" font-size="11.2" font-weight="400">切入工序与量化口径</text>
+  <text x="656.7" y="350.0" fill="#2E322F" font-size="11.8" font-weight="400">打磨、喷砂、涂装与检测；公开口径最高 12x 吞</text>
+  <text x="656.7" y="366.0" fill="#2E322F" font-size="11.8" font-weight="400">吐效率、返工率降低 95%</text>
+  <line x1="656.7" y1="388" x2="910.0" y2="388" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="402.0" fill="#5A554C" font-size="11.2" font-weight="400">商业模式与大单锚点</text>
+  <text x="656.7" y="418.0" fill="#2E322F" font-size="11.8" font-weight="400">与 Path 共同纳入 HII HYPR 计划（双方合计 7</text>
+  <text x="656.7" y="434.0" fill="#2E322F" font-size="11.8" font-weight="400">年绩效上限 $900M），重点服务海军船舶与国防</text>
+  <text x="656.7" y="450.0" fill="#2E322F" font-size="11.8" font-weight="400">制造</text>
+  <text x="34.0" y="506.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍 原文表格自动编译</text>
 </svg>

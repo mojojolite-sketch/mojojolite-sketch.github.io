@@ -28,41 +28,60 @@ topic_confidence: 0.5017
 
 ## 针对性追查与回应
 
-- ==核心定义==：本条目核查印度 Vibe Coding 创业公司 Rocket（前身 DhiWise / Rocket.new）宣布于 2026-12-31 永久关服清算事件，并回应用户在日报中增设「高估值 AI 倒闭/清算追踪台账」以观测泡沫出清速率的机制需求。
-- 背景与归属（口径与利益）：本篇研判优先核验被研究主体官方主站 [Rocket (Rocket.new)](https://www.rocket.new/)（因其未发公开关服博客，仅通过用户私信邮件与付款页弹窗通知下线）及原始一手调查报道——TechCrunch（2025-09-22、2026-04-06、2026-11-29 独家专访与关服邮件/声明核实）、Moneycontrol（2026-03-30、2026-11-18 采访 7 位知情人士的安永尽调调查）与 The Economic Times（2026-06-29 融资条款报道）原文；触发线索微信公众号 Sense AI（深思SenseAI，2026-11-30）二手编译已按规范退居 trigger_source。本工作台与文中任何机构及公司无利益关联。
-- 核心实证与边界：一手报道（TechCrunch、Moneycontrol 与 The Economic Times）核实 Rocket 累计融资约 \$2,500 万、从 2025-09 种子轮至 2026-11 宣布清算仅历时 14 个月，产品历经 DhiWise → Rocket.new（Vibe Solutioning）→ Rocket 1.0（\$250–\$350/月战略报告订阅）三次转向后仍因安永尽调争议与留存承压进入外部清算；边界在于 Rocket 未发公开博客，部分内部财务与尽调细节来源于知情人士转述，已标明缺口并配套提出可量化准入门槛（峰值估值 >= \$1 亿或融资 >= \$1,500 万）的泡沫出清台账设计。
+### 核心定义、背景归属与实证边界
 
-### 一、业务切口、核心机制与日报「泡沫消散追踪」台账设计回应
+- ==Rocket (Rocket.new) 是什么（核心定义）==：Rocket.new（运营主体 Rocket USA Inc.，前身为 2021 年创立的开发者工作流工具 DhiWise）是面向创业者、产品团队与工程团队的 AI 应用构建与「Vibe Solutioning」平台；其底层组合 Anthropic、OpenAI 与 Google Gemini 大模型以及基于 DhiWise 数据集训练的专有深度学习系统，将市场研究与决策（Solve）、自然语言生成并部署全栈及原生移动应用（Build，支持接管既有 Next.js 代码库）与竞品动态监控（Intelligence）串联在同一共享上下文中，旨在解决代码生成商品化后「先判断做什么、再一次生成生产级应用并持续追踪竞争信号」的端到端衔接缺口。
+- 背景与归属：本导读综合 [Rocket 官方网站](https://www.rocket.new/)、[TechCrunch 三篇追踪报道](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)（记者 Jagmeet Singh 分别于 [2025 年 9 月 22 日](https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/)、[2026 年 4 月 6 日](https://techcrunch.com/2026/04/06/indian-startup-rocket-wants-its-ai-to-do-mckinsey-style-consulting-at-a-fraction-of-the-cost/) 及 2026 年 11 月 29 日发布）、[The Economic Times 融资报道](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms) 与 [Moneycontrol 尽调及行业收入口径调查](https://www.moneycontrol.com/news/business/startup/due-diligence-red-flags-why-vibe-coding-startup-rocket-s-funding-talks-fell-through-14083368.html)。Rocket 总部位于印度古吉拉特邦苏拉特（Surat, Gujarat）并在美国 Palo Alto 设运营点，由联合创始人兼 CEO Vishal Virani、Deepak Dhanak 与 Rahul Shingala（亦见拼写 Singhala）联合创立；早期机构股东包括 Salesforce Ventures（\$15M 种子轮领投方，投资人 Kartik Gupta）、Accel、Together Fund、India Quotient 与 Dholakia Ventures，2026 年年中拟投方为 360 ONE Asset（360 One）与 Avataar。
+- 核心实证与边界：据 Tracxn 与 TechCrunch 统计，Rocket 累计股权融资 \$25.2M（含 2025 年 9 月 \$15M 全股权种子轮）；官网宣称累计 150 万用户（覆盖 180 个国家），2025 年 9 月披露 40 万用户、10,000+ 付费订阅用户与 \$4.5M ARR（毛利率 50%–55%），2026 年 4 月披露毛利率 >50% 及约 \$4,000 年化 ARPU；2026 年 11 月 29 日，公司在无公开关服博客的情况下通过用户邮件及官网付费页 12 月 31 日倒计时通知停止新增购买并启动外部机构托管清算。实证边界在于：安永（EY）受聘执行的财务尽调底稿未公开，7 位匿名融资知情人士指其真实 ARR 仅个位数百万美元且营销支出与供应商发票/付款不符，Rocket 发言人虽否认并称因 CEO 突发心脏重病致尽调中止，但拒绝披露任何具体实收流水、2026 年付费用户总数、净留存率（NDR）及外部清算机构名称；此外，DhiWise 2022 年两轮早期融资的原始官方公告未附于本批一手链接，累计 \$25.2M 融资额系转引 Tracxn 与 Moneycontrol 口径。
 
-![原站图表 · Rocket’s website shows its shutdown dateImage Credits:Jagmeet Singh / TechCrunch](assets/auto_web_055e1c2a_fig1.png)
+> 口径与利益披露：Rocket 产品指标、150 万用户、毛利率与融资愿景均出自公司 CEO Vishal Virani 及早期股东（Accel、Salesforce Ventures）的对外披露；EY 尽调异常细节来自 Moneycontrol 采访的 7 位匿名融资知情人士，存在交易终止后的匿名信源立场；Rocket 发言人回应承担维护治理声誉与控制清算秩序的公关立场；TechCrunch 页面底部附有常规电商联盟返佣声明（与本文标的无直接利益关联）。
 
-针对用户建议在日报（daily_report.py）中增加「倒闭的高估值 AI 公司」栏目以体感泡沫消散速度，本工作台给出如下可执行台账设计与机制落地方案：
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Rocket’s website shows its shutdown dateImage Credits:Jagmeet Singh / TechCrunch](assets/auto_web_055e1c2a_fig1.webp)
+![原站图表 · Rocket’s platform generates consulting-style reports Based on text prompts given by user…](assets/auto_web_055e1c2a_fig2.webp)
+<!-- primary-visual-gallery:end -->
 
-1. 入库准入门槛与口径分级：建议在日报巡检与归档台账中设立「AI 高估值倒闭/清算追踪（Bubble Deflation Tracker）」，准入硬门槛设定为「峰值估值达到 \$1 亿以上，或累计/单轮股权融资达到 \$1,500 万以上（含 Accel、Salesforce Ventures、Khosla Ventures 等头部机构背书）」，且发生明确终局事件——区分「有序关服清算（如 Rocket 于 2026-12-31 永久下线并聘请外部机构清算）」「破产重整」与「折价人才并购后关停独立云服务（如 Meta 并购 Conductor 后关停独立云）」，严禁把正常溢价并购退出混入泡沫破灭计数。
-2. 台账核心字段：每条记录固定包含 8 个字段——公司名与核心产品、赛道标签、峰值/拟定估值与累计融资额、代表投资方、巅峰对外口径 ARR 与核查/尽调口径、终局类型与关键日期（断流日/下线日）、上一轮融资至宣布关停的「生存半衰期月数」（Rocket 从 2025-09 种子轮至 2026-11 宣布清算仅 14 个月）、以及一手公告或权威调查报道直链。
-3. 泡沫消散速率仪表盘指标：在日报头部汇总区增设三项滚动速率指标——过去 30 天与 90 天新增倒闭/清算公司家数、对应一级市场已蒸发股权融资总额（百万美元）、以及「融资至清算中位月数」，用来观测 AI 应用层从盲目给 10 倍以上 ARR 溢价到尽调挤水分的出清加速度。
+### 一、核心机制与关键数据
 
-回到 Rocket（前身 DhiWise / Rocket.new）本身，其业务演化分为三段：2021 年 4 月由 Vishal Virani、Rahul Shingala 与 Deepak Dhanak 在印度古吉拉特邦苏拉特创立 DhiWise，最初做面向开发者的工作流自动化与 Figma 设计稿转前后端代码工具；2025 年 6 月受大模型直出代码冲击，团队重做工程底座上线 Vibe Coding 平台 Rocket.new，主打「Vibe Solutioning」（解决上线第二天 Day-Two 的生产问题，生成首个全栈应用耗时约 25 分钟而非同行 3 分钟原型，并支持直接对接用户现有 Supabase 后端生成网页与原生移动应用）；2026 年 4 月 6 日推出 Rocket 1.0，在代码生成之外接入 Meta 广告库、Similarweb API 与自建爬虫等 1,000 余个数据源，转型生成麦肯锡式（McKinsey-style）商业战略与竞品 PDF 咨询报告，月订阅阶梯拉高至 \$250 至 \$350。
+1. Vibe Solutioning 三模块与企业合规设计
+- Rocket 于 2025 年 6 月由低代码设计转代码工具 DhiWise 转型上线，2026 年 4 月发布 Rocket 1.0，试图在 Cursor、Claude Code、Codex、Lovable、Bolt、V0 与 Replit 等聚焦「第 1 天生成代码」的工具之外切入「先思考做什么（Day Two 运营与迭代）」的空白环节（[TechCrunch 2026-04-06](https://techcrunch.com/2026/04/06/indian-startup-rocket-wants-its-ai-to-do-mckinsey-style-consulting-at-a-fraction-of-the-cost/)）。
+- 据 [Rocket 官网](https://www.rocket.new/) 架构说明，平台由单一共享上下文串联三个模块：
+  - Solve（战略前置研究）：基于自然语言市场问题与上传的文档/演示稿，生成 PDF 格式产品需求文档（PRD）、定价与单位经济性测算、GTM 策略及合规研究报告；公司宣称接入超 1,000 个数据源，涵盖 Meta 广告库、Similarweb API 与自研网络爬虫。
+  - Build（生产级应用生成）：直接读取 Solve 决策上下文生成 Web 应用、原生移动应用、Landing Page、SaaS 后台、内部工具与 Dashboard，支持 Staging 与 Production 环境一键部署、25,000+ 模板及导入既有 Next.js 代码库续写。
+  - Intelligence（公开竞争情报）：持续监测竞品官网改版、定价调整、产品上线、招聘信号与广告动态并给出应对建议（仅限公开可获信息）。
+- 合规与权属条款：官网标明默认内置 SOC 2、ISO 27001、GDPR、CCPA、SSO/SAML、基于角色的权限控制（Admins、Creators、Viewers）及审计日志；生成的代码、策略简报与研究报告知识产权（IP）全部归用户所有。
 
-### 二、核心数据核查、口径纠偏与财务/产品边界
+2. 模型编排、生成时延与单位经济性参数
+- 在 [TechCrunch 2025 年 9 月专访](https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/) 中，Virani 披露系统组合调用 Anthropic、OpenAI 与 Google Gemini 模型，并结合基于 DhiWise 历史数据训练的深度学习模块。
+- 与典型 Vibe Coding 工具约 3 分钟输出原型不同，Rocket 生成首个应用耗时约 25 分钟，意在一次交付完整业务模块；同时针对重度使用者提供 100 万 tokens 免费试用额度（官网 Build 免费档无需信用卡），2025 年 9 月起付费门槛为 \$25/月（含 500 万 tokens）以过滤纯体验用户，2026 年 4 月升级为 \$25/月（应用构建）、\$250/月（含 2–3 份「麦肯锡级」策略研究报告）与 \$350/月（全平台含竞品情报）。
+- 业务分布与团队规模（2025 年 9 月 v0.3 阶段，累计构建 50 万个应用）：80% 用户用于构建「严肃应用」（其中 12% 为生鲜/服饰等电商、10% 为金融科技、5%–6% 为 B2B 工具、4%–5% 为心理健康应用），45% 构建移动应用、55% 构建网站（部分用户先在 Lovable 或 Replit 生成网页后，转入 Rocket 集成现有 Supabase 后端以生成原生移动应用）。收入按地域分布为美国 26%、欧洲 15%–20%、印度 10%；2026 年 4 月披露 SMB 客户占比 20%–30%，毛利率维持 >50%（早期口径为 50%–55%，目标 60%–70%）。
 
-![原站图表 · Rocket’s platform generates consulting-style reports Based on text prompts given by user…](assets/auto_web_055e1c2a_fig2.png)
+3. 估值跃迁、融资流产与 12 月 31 日有序清算时间线
+- 2025 年 9 月：转型仅 3 个月（16 周），获 Salesforce Ventures 领投、Accel 与 Together Fund 参投的 \$15M 种子轮（投后估值约 \$60M）；创始人亦活跃于印度 AI 创业社区 AIBoomi（前 SaaSBoomi）并在 Bengaluru 活动上与 Anthropic 区域负责人同台。当时公司宣称年底目标 \$20M–\$25M ARR、2026 年 6 月冲刺 \$60M–\$70M ARR，并计划 12 个月内将 58 人工程与产品团队规模翻倍。
+- 2026 年 4 月–6 月：推出 Rocket 1.0 并宣称用户增至 150 万，但员工人数停留在 57 人。[The Economic Times](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms) 披露公司正与 360 ONE Asset（拟出资 \$20M–\$25M）及 Avataar 洽谈 \$40M–\$50M 新一轮融资，目标估值跃升至约 \$500M（同期印度创投向少数高增长标的集中，2026 年 H1 早期与种子轮共计 608 笔融资 \$3.34B，高于 2025 年 H1 的 1,055 笔 \$2.96B；同期 Sarvam AI 获 HCLTech 领投 \$234M 成为独角兽）。
+- 2026 年 9 月–11 月：据 [TechCrunch 2026 年 11 月 29 日报道](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)，Virani 于 9 月下旬突发危及生命的严重心脏疾病并退居休养，投资方取消融资计划，公司当时仅剩数月现金跑道且无力推进下一代平台研发。至 11 月底，Rocket 停止官网新增付费购买，邮件通知用户于 2026 年 12 月 31 日正式关服并要求提前导出代码与数据，同时与投资方协商委任外部清算机构核验债务、保全档案并执行退出清算（清偿后剩余资金分配给员工）。
 
-✅ 本工作台核查（融资历程、区域分布与关停时间线，来源：[TechCrunch 2025-09-22](https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/)、[TechCrunch 2026-11-29](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)）：据 Tracxn 与 Moneycontrol 统计，Rocket 自 DhiWise 至今累计股权融资 \$2,520 万，其中早期包含 2022 年 India Quotient 与 Dholakia Ventures 参与的 \$250 万种子轮及 Accel、Together Fund 领投的 \$700 万 A 轮；2025 年 9 月（公测 3 个月后）完成 Salesforce Ventures（投资人 Kartik Gupta）领投、Accel 与 Together Fund 跟投的 \$1,500 万种子轮（估值约 \$6,000 万）。彼时 CEO Vishal Virani 披露用户突破 40 万（覆盖 180 个国家和地区）、付费订阅超 1 万人、ARR 达 \$450 万、毛利率 50% 至 55%（目标数月内升至 60%–70%），美国收入占比 26%，欧洲占 15% 至 20%，印度本土占 10%，并喊出 2025 年底 ARR \$2,000 万–\$2,500 万、2026 年 6 月冲刺 \$6,000 万–\$7,000 万的目标。2026 年 11 月 29 日，TechCrunch 记者 Jagmeet Singh 核实 Rocket 已邮件通知用户并关闭新购与续费入口：12 月 5 日切断 AI 构建消耗功能（12 月后订阅按天退款），12 月 31 日永久关服下线，公司已委任外部机构接管债务核验、投资人退出与余款遣散。
+4. 同赛道 AI 收入口径对照（Emergent 案例）
+- 同批由 EY 执行过尽调的印度 Vibe Coding 平台 Emergent（Bengaluru 与 San Francisco 双总部，2025 年 9 月获 Prosus、Lightspeed、Together Fund 投资 \$23M 及 Google 战略投资，随后获 Khosla Ventures 领投、SoftBank 参投 \$70M，估值约 \$300M），上线 8 个月内在 2026 年 1 月宣布 \$25M ARR、数日后 \$50M、2 月宣布 \$100M ARR 及超 10 万付费用户（[Moneycontrol 专题分析](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html)）。
+- Emergent CEO Mukund Jha 明确解释其 \$100M ARR 实为最近单月银行实收现金 \$8.3M–\$8.4M 乘以 12 的年化运行率（\$99.6M），采取「\$10/月基础订阅 + 按 token/credit 用量计费」模式，其中 65%–70% 月实收来自月消费超 \$300 的高频个人与 SMB 用户。Together Fund 合伙人 Girish Mathrubootham（Freshworks 联合创始人）与 Manav Garg 指出，AI 按用量计费的实时运行率缺乏传统 SaaS 固定年度合同的刚性；Upekkha 合伙人 Prasanna Krishnamoorthy 进一步对比 GitHub Copilot 缩减免费额度引发用户迁移以及电商 GMV 与 NMV 之争，认为只有剥离补贴折扣后的真实留存与增量 token 毛利率（传统高质 SaaS 往往具备 >100% NDR 与 70%+ 毛利率）才能检验收入质量，Vinod Khosla 亦强调「银行实际回款无可争议」。
 
-⚠️ 本工作台核查（\$5 亿估值谈判破裂与 EY 尽调红旗罗生门，来源：[The Economic Times 2026-06-29](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms)、[Moneycontrol 2026-11-18](https://www.moneycontrol.com/news/business/startup/due-diligence-red-flags-why-vibe-coding-startup-rocket-s-funding-talks-fell-through-14083368.html)）：2026 年 6 月底 The Economic Times 披露 Rocket 正与 360 ONE Asset（拟出资 \$2,000 万–\$2,500 万）及 Avataar 等机构洽谈 \$4,000 万–\$5,000 万（5000 万美元上限）融资，估值跃升至约 \$5 亿。11 月 18 日 Moneycontrol 独家援引 7 位知情人士称，360 ONE 聘请曾审计 Emergent 的安永（EY）进场做财务尽调时发现三项红旗：Rocket 路演申报约 \$6,000 万 ARR，但安永核查真实 ARR 仅个位数百万美元（虚增近 10 倍）；营销支出存在前后不一致；部分发票与供应商付款记录对不上账。Rocket 发言人向 Moneycontrol 与 TechCrunch 坚决否认收入造假，辩称 9 月底 CEO Vishal Virani 突发「几乎致命的医疗事件」并确诊严重心脏疾病、回归时间未定导致融资暂停、EY 财务尽调未完结，律所法律尽调已过且无负面发现，所有银行实收款与 MRR 口径完全一致——但公司两轮长声明均拒绝公布任何经审计或脱敏后的具体收入数字，核心财务争议处于无法证伪的不透明状态。
+### 二、事实纠偏与跨文冲突
 
-❌ 本工作台核查（团队扩编失约与现金跑道数学矛盾，来源：[TechCrunch 2025-09-22](https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/)、[TechCrunch 2026-04-06](https://techcrunch.com/2026/04/06/indian-startup-rocket-wants-its-ai-to-do-mckinsey-style-consulting-at-a-fraction-of-the-cost/)）：2025 年 9 月融资时 Rocket 团队共 58 人（主力位于低成本的苏拉特，拟在 Palo Alto 设美国总部），曾承诺未来 12 个月将印度工程与产品团队翻倍；但 2026 年 4 月团队不增反降至 57 人。更为关键的是，若真存在 \$6,000 万 ARR 与超 50% 毛利率，年毛利约 \$3,000 万，在不到 60 人的印度二线城市团队架构下理应高度造血；然而公司发言人承认 2026 年 9 月融资取消时账上「只剩一两个月现金跑道」，且离开 Virani 即无法推进下一版研发。==在缺乏单一关键人不可替代性、且仅剩数月现金的双重约束下，即便剔除匿名尽调爆料，公开运营数据本身已证伪其「高毛利千万级稳态现金奶牛」叙事。==
+- 呈报 \$60M ARR 与 EY 尽调个位数百万美元的十倍冲突：Moneycontrol 引述 7 位接近融资的匿名知情人士称，Rocket 在 2026 年中向 360 One 等潜在投资人报称约 \$60M ARR（按月销售额乘以 12 推算），但 EY 财务尽调核查后发现真实 ARR 仅个位数百万美元（相差近 10 倍），且在营销支出、供应商发票与实际付款凭证之间存在不匹配，这些治理与财务红旗与印度创企过往在 Byju's、GoMechanic、BluSmart、BharatPe、Trell 等案例中暴露的审计风险形成对照（[Moneycontrol](https://www.moneycontrol.com/news/business/startup/due-diligence-red-flags-why-vibe-coding-startup-rocket-s-funding-talks-fell-through-14083368.html)）。Rocket 发言人反驳称按行业标准口径汇报 MRR 且银行实收与账面完全一致，法律尽调亦无异常，但全程拒绝公开任何具体实收金额或审计佐证，令核心财务真伪处于公开对峙状态。
+- \$4,000 年化 ARPU 分母缺失与人效扩张落空：2026 年 4 月 Rocket 对外给出 150 万累计用户与约 \$4,000 年化 ARPU（几乎贴合最高档 \$350/月全年满额 \$4,200），却拒绝公布当时的付费用户总数（2025 年 9 月其 10,000+ 付费用户对应 \$4.5M ARR，隐含年化付费 ARPU 仅约 \$450、付费率约 2.5%）。若以 \$4,000 年化 ARPU 倒算，个位数百万美元 ARR 仅对应约 1,000–2,500 名顶格付费用户，而 \$60M ARR 则要求多达 15,000 名全员满额 \$350/月用户——这与公司 \$25/月起步定价及 20%–30% 为 SMB 客户的客群结构存在明显算术张力；同时，2025 年 9 月承诺 12 个月内将 58 人团队翻倍，至 2026 年 4 月员工数反而微降至 57 人，组织扩张并未兑现。
+- 关服主因的「CEO 病休」与「尽调爆雷」叙事分歧及产品实测边界：Rocket 官方将融资取消与年底清算归因于 Virani 9 月下旬突发危重心脏病且归期未定、团队无他无法推进下一版本；7 位交易知情人士则指出，尽调期间暴露的收入夸大与票据不一致才是 \$40M–\$50M（\$500M 估值）轮次实质流产的触发点（且 Virani 在谈判中途已以健康为由减少参与）。此外，TechCrunch 记者在 Rocket 1.0 上线前实测发现，其生成的「麦肯锡级」战略 PDF 文档主要汇总已知定价模型、用户行为与竞品信息，缺少独立可验证的原始实证支撑，决策前仍需人工核查与客服介入。
 
-⚠️ 本工作台推断（产品转型散焦与实测质量边界，来源：[TechCrunch 2026-04-06](https://techcrunch.com/2026/04/06/indian-startup-rocket-wants-its-ai-to-do-mckinsey-style-consulting-at-a-fraction-of-the-cost/)）：2026 年 4 月 Rocket 1.0 宣称用户升至 150 万、年化 ARPU 约 \$4,000，却拒绝透露付费客户总数。Virani 当时坦言「现在每个人都能生成代码，代码已成为大宗商品」，试图上切 \$250–\$350/月的麦肯锡式战略咨询报告以摆脱同质化价格战；但 TechCrunch 上线前实测发现其 PDF 报告主要拼凑已有公开定价模式与竞品信息，缺少可独立核验的一手洞察。该转型未能建立高客单价企业复购壁垒，反而稀释了全栈应用生成的原始产品定位。
+### 横向对比
 
-### 三、赛道横向对比：Vibe Coding 脉冲式 ARR 与中游挤压
-
-1. AI 时代 ARR 口径失真与同业对照：Moneycontrol（2026-03-30）[关于 Emergent 的深度调查](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html)揭示了印度乃至全球 Vibe Coding 赛道的共性估值陷阱。Emergent（2025-09 获 Prosus、Lightspeed、Together Fund \$2,300 万，后获 Google 战略投资及 Khosla Ventures、SoftBank 领投 \$7,000 万，估值 \$3 亿）在 2026 年 1 月宣布 \$2,500 万 ARR，数日内翻倍至 5000 万美元，2 月触及 \$1 亿，CEO Mukund Jha 坦言这是按单月实收 \$830 万–\$840 万乘以 12 外推的「年化实收运行率（Run Rate）」。传统企业 SaaS 的 ARR 依托 1–2 年期契约与高迁移成本（今年收 1000 万美元，明年大概率稳健续收 1100 万美元）；而以按 Token/Credit 额度消费为主的 Vibe Coding 工具，极易把社交媒体爆款演示带来的单月尝鲜脉冲直接乘以 12 当作稳态 ARR。印度创投圈因此将 Rocket 事件与早年 Byju's、GoMechanic、BharatPe 等治理风波并提，预计后续 B/C 轮尽调将把核心锚点从名义 Run Rate 强制切换为净留存率（NDR）与银行净现金流。
-2. 产业生态位上下夹击：在 Vibe Coding 赛道，上游模型原厂 Anthropic（Claude Code）与 OpenAI（Codex）持续将全栈代码生成与执行环境内化为底座能力，下游头部平台 Cursor、Replit 与 Lovable 已占据开发者与产品经理心智及社区生态。Rocket 这类依赖 Anthropic、OpenAI 与 Google Gemini 多模型路由封装、又未建立私有执行闭环或深厚企业级合约留存的中间层应用，在模型能力拉平后用户迁移成本趋近于零，一旦一级市场停止输血即迅速触发清算。
+| 标的 | 核心机制与交付形态 | 融资与估值轨迹 | 收入与用户公开口径 | 单位经济性与主要风险点 |
+| --- | --- | --- | --- | --- |
+| Rocket (Rocket.new / 原 DhiWise) | Vibe Solutioning（Solve 战略报告 + Build 25 分钟全栈/原生移动应用 + Intelligence 监控，接管 Next.js/Supabase） | 2025-09 种子轮 \$15M（估值 ~\$60M），累计 \$25.2M；2026-06 拟 \$500M 估值融 \$40M–\$50M 失败；2026-12-31 清算 | 官网称 150 万用户（180 国）；2025-09 称 1 万+付费用户、\$4.5M ARR；2026 年中路演称 ~\$60M ARR，尽调被指仅个位数百万美元 | 免费 1M tokens，付费 \$25–\$350/月；毛利率 >50%；营销支出与发票/付款不符，未公开 2026 付费用户数与 NDR |
+| Emergent | Vibe Coding（自然语言生成、部署、迭代应用；\$10/月基础订阅 + 按用量 credit 计费） | 2025-09 获 \$23M（Prosus/Lightspeed/Together/Google），后续获 Khosla/SoftBank \$70M（估值 ~\$300M） | 披露 10 万+付费用户；2026-02 称 \$100M ARR（实为单月银行实收 \$8.3M–\$8.4M × 12 = \$99.6M 运行率） | 65%–70% 月实收来自月消费 >\$300 高频用户；按用量运行率易受折扣与 token 成本波动影响，不同于契约型 SaaS ARR |
+| Lovable / Replit / Bolt / Cursor | Vibe Coding 与 AI 代码生成工具（约 3 分钟快速原型或 IDE 协同） | 行业高估值头部标的（Rocket 官网用户证言与专访的直接对比对象） | TechCrunch 报道部分用户在 Lovable/Replit 建站后转向 Rocket 构建原生移动应用 | 面临 Claude Code、Codex 等基础模型原生能力下沉，代码生成商品化倒逼留存与工作流壁垒验证 |
 
 ### 核心观点
-- ==观点==：Rocket 的关服清算并非孤立的创始人生病偶发事件，而是 Vibe Coding 中游封装应用在「脉冲式用量流水误作企业 SaaS ARR」与「上下游双向挤压」下的首次估值出清；缺乏私有执行闭环与真实净留存验证的高估值 AI 应用工具，将在 B 轮前后财务尽调中集中面临估值折价或停摆。
+
+- ==观点==：本工作台推断，Rocket.new 从 2025 年 9 月 \$60M 估值种子轮到 2026 年 12 月 31 日关服清算的 15 个月剧烈反转，显示 Vibe Coding 赛道早期以「流量扩张 + 高客单叙事 + 单月流水年化」换取十倍估值跃迁（\$60M 至 \$500M）的融资模式在机构级财务尽调下难以维持：一旦大模型底座将代码生成压低至商品化、而产品又缺乏不依赖核心创始人且经银行实收与票据交叉核验的真实高毛利留存曲线，外部融资窗口关闭后仅靠数月现金跑道便会直接触发清算出清。
 
 ---
 

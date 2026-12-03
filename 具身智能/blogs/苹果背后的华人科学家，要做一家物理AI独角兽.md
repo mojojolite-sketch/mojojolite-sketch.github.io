@@ -25,55 +25,85 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 深度拆解与复核
 
-### 一、业务切口、技术谱系与稀疏原生架构
+### 核心定义、背景归属与实证边界
 
-![原论文 p.1 · Figure 1. Mesh generation results from our method on different input images. Our meth…](assets/auto_pdf_77d4ca33_fig1.png)
+- ==格秩科技（Envision AI）是什么（核心定义）==：由原香港科技大学计算机视觉学者、前苹果（Apple）空间智能首席科学家权龙（Long Quan）二次创业成立的空间与物理基础模型（Spatial & Physical AI）公司（工商主体格秩科技（深圳）有限公司，2026 年 6 月注册，品牌取意量子力学狄拉克符号 `<n|vision>`），通过「空间—物理—泛化」三层递进路线与形式化（Formalization）原生物理表征，叠加逻辑编码、稀疏表征（Sparse Representation）及空间稀疏注意力机制（Spatial Sparse Attention, SSA），面向通用人工智能（AGI）补齐物理世界底座，解决离散 Token 通用大模型依赖外部工具试错导致三维重建与物理推理算力高企、以及传统 3D DiT 模型仅生成静态外观而缺乏力学交互逻辑的行业缺口。
+- 背景与归属：依据 [量子位（QbitAI）2026-11-25 首发报道](https://www.qbitai.com/2026/11/512498.html) 与 [投资界 2026-11-25 报道](https://news.pedaily.cn/202611/572356.shtml)，创始人兼董事长权龙早年于法国 INRIA 师从 Roger Mohr，1988 年发表华人学者首篇 ICCV 论文，1995 年提出三视图重建「六点算法」，2001 年创办 Hong Kong University of Science and Technology（HKUST）VisGraph 实验室（Google Scholar 被引超 2.3 万次、IEEE Fellow、曾任 ICCV 与 CVPR 主席，门下走出 AutoX 等多家视觉与 XR 企业及大厂负责人），2015 年联合学生方天（Tian Fang）、姚遥创立三维重建云平台 Altizure，2020 年被苹果收购后出任空间智能首席科学家，主导或参与 ARKit、Apple Vision Pro、Object Capture API 及 Apple Intelligence 研发（成果于 2021 年与 2023 年两度登上 WWDC）。核心联合创始人包括：CEO 张飞虎（Feihu Zhang，Oxford 计算机博士、谷歌学术被引超 4000 次、曾参与创立 [6D.ai](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/)，2023 年创办 DreamTech 并推出原生 3D 大模型 Direct3D）；前沿探索负责人姚遥（Yao Yao，HKUST 博士、Altizure 创始成员、前苹果高级研究员、现任南京大学副教授，谷歌学术被引破万，主导 [MVSNet](https://arxiv.org/abs/1804.02505) 并任蚂蚁灵波 [LingBot-Map](https://arxiv.org/abs/2604.14141) 共同通讯作者）；工程负责人许景禧（Jingxi Xu，香港中文大学博士，师从华云生教授，原腾讯会议初创成员及视频传输算法负责人，负责 AI Infra 与工程部署）；首席科学家 Philip Torr（牛津大学工程科学终身教授、英国皇家学会及皇家工程院两院院士、1998 年马尔奖得主、张飞虎博士导师）。研发团队以 90 后骨干及数十位海内外高校 00 后博士生为主，目标定位成为物理 AI 领域的 Anthropic 并谋求独立 IPO。
+- 核心实证与边界：
+  - 企业受访自述进展（[量子位](https://www.qbitai.com/2026/11/512498.html)、[投资界](https://news.pedaily.cn/202611/572356.shtml)）：逻辑编码配合稀疏表征与空间稀疏注意力将基座训练效率提升 1 个数量级（10 倍）；沉淀 3000 万+ 空间物理数据资产、4000 万+ 空间物理视频数据与 500 万+ 复杂三维场景；在重工制造厂房漫游及 CAD 级机械传动内部 Demo 中，复杂场景建模成本由对照所述的 \$100 至 \$600 压低至 \$10 以内，推理耗时从数小时缩至分钟级，并已与海内外多家头部科技企业达成商业合作并创收。
+  - 关联学术底座实证（[Direct3D-S2](https://arxiv.org/abs/2505.17412)、[Direct3D-V3](https://dreamtechai.github.io/Direct3D-V3/)、[LingBot-Map](https://arxiv.org/abs/2604.14141)）：Spatial Sparse Attention（SSA）在稀疏体素 Diffusion Transformers（DiT）上实现前向 3.9 倍（3.9x）与反向 9.6 倍（9.6x）加速，仅用 8 张 GPU 完成 1024 分辨率训练（传统 256 分辨率体素表示通常需至少 32 张 GPU）；2026-11-19 开源的 Direct3D-V3（ACM Transactions on Graphics / SIGGRAPH Asia 2026, DOI 10.1145/3842524）去除 VAE 瓶颈，直接在原生 SDF 体素域训练最高 1536 分辨率模型；流式三维重建基础模型 LingBot-Map 在 518 x 378 分辨率下以约 20 FPS 稳定推理超过 10,000 帧。
+  - 未披露与待核查边界：格秩科技截至 2026-11-26 尚未上线独立官网、技术白皮书或以公司实体名义开源的代码仓库与模型权重；前述「\$10 以内」「分钟级」「10 倍训练效率」「3000 万+ 数据资产 / 500 万+ 场景」及大厂创收规模均属创始团队受访自述口径，缺乏独立第三方评测、审计或合同明细；厂房与刚体传动演示未公开单卡 FPS、碰撞穿模率定量指标及柔性体/流体仿真能力边界；2026 年 11 月报道的数亿元天使轮融资（据称投资方包括元禾原点、君联资本、南山战新投、初心资本、云天使基金、和利资本与 DreamTech 等）具体股权比例与分期交割条款，以及格秩科技与张飞虎此前创办的 DreamTech 之间的知识产权切分或并表关系尚未披露。
 
-- ==格秩科技（Envision AI）是什么（核心定义）==：格秩科技（Envision AI）是聚焦下一代原生空间与物理基础模型（Spatial & Physical AI）的初创企业，于 2026 年 6 月在深圳注册（格秩科技（深圳）有限公司，注册资本约 126.70 万元人民币）并于 2026 年 11 月宣布数亿元天使轮融资；其先发商业落地切向合成数据与模型蒸馏、高精度可编辑 3D 内容与 Unreal Engine 场景构造及刚体/厂房物理模拟，远期再向可控视频生成与端侧实时交互延伸。
-- 背景与归属：触发线索为微信公众号「新质动能」（2026-11-26）二级整合稿；本文已穿透核对 2026-11-25 格秩科技（Envision AI）成立日首发创始人受访记录（[投资界官宣专访](https://news.pedaily.cn/202611/572356.shtml) 与 [QbitAI 权龙独家访谈](https://www.qbitai.com/2026/11/512498.html)）以及团队一手开源学术原件（[Direct3D-S2 arXiv:2505.17412](https://arxiv.org/abs/2505.17412)、[Direct3D-V3 ACM TOG 2026](https://dreamtechai.github.io/Direct3D-V3/)、[MVSNet arXiv:1804.02505](https://arxiv.org/abs/1804.02505)、[LingBot-Map arXiv:2604.14141](https://arxiv.org/abs/2604.14141) 与 [NVIDIA SRL Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/)）。天使轮投资方涵盖元禾原点、君联资本、南山战新投、初心资本、云天使基金、和利资本、慧科科创投资以及 CEO 张飞虎此前创办的 DreamTech 追梦每刻。由于格秩科技目前尚无独立官网与公开论文仓库，下文严格隔离受访单方披露与独立可复现论文数据。
-- 核心实证与边界：受访披露公司已跑通稀疏表征与空间稀疏注意力，宣称训练效率提升一个数量级且城市级三维建模推理成本压至 10 美元以内；本工作台推断，该性能基线直接继承自联合创始人张飞虎、Philip Torr 与姚遥在 DreamTech 时期已开源验证的体素稀疏架构演进链路（基于既有学术工作延续迭代，属于已有技术栈的工程升级）。边界在于格秩科技自身未审计商采账目与独立成本基准仍属信息缺口。
+> 口径与利益披露：量子位与投资界两篇报道均为格秩科技（Envision AI）2026-11-25 对外官宣创业阶段的创始团队受访口径（投资界注明经授权发布），其中成本、数据体量与商业创收属于企业首发 PR 披露；Direct3D-S2、Direct3D-V3、MVSNet、LingBot-Map、NVIDIA Seattle Robotics Lab（SRL）Astranomy 及 NYU AdaJEPA 为公开发表的学术论文或技术报告；AR Insider（2020-03-31）为独立行业报道并声明未持有相关公司股份。
 
-1. 多视图重建工业起点（2015–2020）：董事长权龙（HKUST VisGraph 创始人、1995 年非标定三视图“六点算法”提出者）于 2015 年携博士生方天、姚遥创办三维重建云平台 Altizure，并于 ECCV 2018 发表深度学习多视图立体视觉奠基作 [MVSNet (arXiv:1804.02505)](https://arxiv.org/abs/1804.02505)。Altizure 于 2020 年被苹果收购后，权龙出任苹果空间智能首席科学家、姚遥任高级研究员，团队算法支撑了 ARKit、Vision Pro 与 Object Capture。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1. Mesh generation results from our method on different input images. Our meth…](assets/auto_pdf_77d4ca33_fig1.webp)
+![原论文 p.4 · Figure 2. The framework of our Direct3D-S2. We propose a fully end-to-end sparse SDF…](assets/auto_pdf_77d4ca33_fig2.webp)
+![原论文 p.5 · Figure 3. The framework of our Spatial Sparse Attention (SSA). We partition the input…](assets/auto_pdf_77d4ca33_fig3.webp)
+![原论文 p.8 · Figure 4. Qualitative comparisons between other image-to-3D methods and our approach.](assets/auto_pdf_77d4ca33_fig4.webp)
+![原论文 p.9 · Figure 5. User Study for Image-to-3D Generation.](assets/auto_pdf_77d4ca33_fig5.webp)
+![原论文 p.10 · Figure 6. Qualitative comparisons of VAE reconstruction results. Note that we used a…](assets/auto_pdf_77d4ca33_fig6.webp)
+![原论文 p.11 · Figure 7. Comparison of the forward and backward time of our SSA and FlashAttention…](assets/auto_pdf_77d4ca33_fig7.webp)
+![原论文 p.11 · Figure 8. The visualization results of our Direct3D-S2 for image-to-3D generation ac…](assets/auto_pdf_77d4ca33_fig8.webp)
+![原论文 p.12 · Figure 9. Ablation studies for the three modules of SSA at resolution 5123, where wi…](assets/auto_pdf_77d4ca33_fig9.webp)
+<!-- primary-visual-gallery:end -->
 
-2. 空间稀疏注意力与原生体素 DiT（2024–2026）：张飞虎（牛津大学 Philip Torr 博士生）2023 年创办 DreamTech（追梦每刻）并推出原生 3D 大模型 [Direct3D (arXiv:2405.14832)](https://arxiv.org/abs/2405.14832)；2025 年 5 月发布的 [Direct3D-S2 (arXiv:2505.17412)](https://arxiv.org/abs/2505.17412) 首次将 Spatial Sparse Attention（SSA）与输入/隐空间/输出结构一致的稀疏 SDF VAE 结合，仅用 8 张 GPU 即跑通 1024^3 分辨率训练（此前 256^3 稠密体素需至少 32 张 GPU），v1.1 版本相对 FlashAttention-2 实现前向 12.2 倍、反向 19.7 倍加速；2026 年 11 月 19 日开源的 SIGGRAPH Asia 2026 / ACM TOG 论文 [Direct3D-V3 (项目主页)](https://dreamtechai.github.io/Direct3D-V3/) 更进一步取消 VAE 隐空间瓶颈，直接在原生体素 SDF 域用 Diffusion Transformer 生成高达 1536^3 分辨率的精细几何。
+### 一、核心机制与关键数据
 
-3. 流式空间建图与大厂工程拼图：前沿探索负责人姚遥（现任南京大学副教授）同时是蚂蚁灵波开源流式三维重建基础模型 [LingBot-Map (arXiv:2604.14141)](https://arxiv.org/abs/2604.14141) 的共同通讯作者（以 Geometric Context Transformer 实现约 20 FPS 处理逾 10,000 帧，入选 ECCV 2026 Oral 及最佳论文提名），并参与了 [LingBot-World 2.0 (arXiv:2607.07534)](https://arxiv.org/abs/2607.07534) 世界模型研发；工程负责人许景禧（香港中文大学博士、腾讯会议初创成员及视频传输算法负责人）则早自 2024 年即深度参与 Direct3D 论文研发。格秩科技当前提出的“可编程、可计算、可采样、可微分”形式化表征与逻辑编码，本质是把 Direct3D-S2/V3 的静态体素生成升级为嵌入物理约束与可执行代码逻辑的可微世界底座。
+1. 形式化空间物理表征与「空间—物理—泛化」三层架构
 
-### 二、核心数据核查、口径纠偏与工程边界
+依据 [量子位专访](https://www.qbitai.com/2026/11/512498.html) 与 [投资界报道](https://news.pedaily.cn/202611/572356.shtml)，Envision AI 将空间物理基础模型的能力拆解为三层：第一层「理解空间」，显式处理三维位置、形状、尺度与几何拓扑关系，弥补传统大语言模型一维序列位置编码（Positional Encoding）的表达短板；第二层「理解物理」，编码物体材质属性、运动学、受力、光照反射及随时间演化的物理因果关系，实现「施加动作后接下来会发生什么」的动态推演；第三层「实现泛化」，经由大规模混合训练把空间物理知识迁移到未见任务与场景中。
 
-![原论文 p.4 · Figure 2. The framework of our Direct3D-S2. We propose a fully end-to-end sparse SDF…](assets/auto_pdf_77d4ca33_fig2.png)
+为弥合离散语言与连续高维物理空间之间的模态差异，团队采用空间与物理的形式化（Formalization）架构，将自然语言（Natural Language）、数学语言与编程语言（Programming Language）整合为统一表征，核心原生物理表征需满足四项属性：
+- 可编程：智能体能够通过代码构造物体与场景，精确修改局部结构与行为。
+- 可计算：直接求解几何与空间关系，并将避碰、支撑等物理要求转化为机器可检验约束。
+- 可采样：相同条件下可生成多种可能的结构、布局与运动轨迹。
+- 可微分：根据预测结果与实际观测的偏差，反向优化几何、材质与物理参数。
 
-对照上游原始论文、基准评测报告与行业历史档案，本工作台核查出原文及同期通稿在传播口径上的四项关键事实：
+这四项属性共同构成面向真实世界的形式化验证闭环。在算力效率层面，团队用带物理含义的逻辑编码取代常规位置编码，结合自研稀疏表征（Sparse Representation）与空间稀疏注意力机制剔除冗余空间计算，据称将训练效率提升 1 个数量级（10 倍）。
 
-- ✅ 核查（GPT-6 Astra 在 RoboLab-120 的 74.8% 成功率与 18.56 秒延迟陷阱）：NVIDIA 西雅图机器人实验室于 2026 年 10 月发表的 [Astranomy 实证研究](https://research.nvidia.com/labs/srl/projects/astranomy/) 确认，OpenAI 于 2026 年 9 月发布的 GPT-6 Astra 在 RoboLab-120 仿真套件上确实取得 74.8% 任务成功率（远高于同期微调世界动作模型 Cosmos3-Nano-Policy 的 36.8% 与 VLA 模型 pi0.5 的 28.0%）。但原文未披露两条致命工程约束：其一，74.8% 并非模型直出动作，而是把 Astra 包装进持久化 Codex 会话并挂载工具链的 Agentic Policy 成绩（Direct Policy 裸调成功率为 66.3%），单次成功回合平均消耗 3,090 万 token、花费 36.40 美元，且单次调用平均耗时 13.37 秒（Direct Policy 为 18.56 秒，而 pi0.5 为 46.96 毫秒）；其二，RoboLab-120 测试中明确标注“推理期间仿真暂停（Simulation pauses during inference）”。一旦回到重力与摩擦不会暂停的真实物理环境（星海图赵行所指的 20 毫秒防滑落响应），以及银河通用团队实测指出的搭塔、麻将杠牌等精细接触任务（得分跌至 12 分甚至 0 分），外挂语言推理模型在控制频率与接触动力学上的结构性瓶颈立刻暴露。
+2. 团队三代三维重建与原生体素生成开源技术栈
 
-- ✅ 核查（团队学术成就与跨界路线的原始出处准确）：文章提及的权龙 1988 年 ICCV 论文、1995 年六点算法、2001 年创办 HKUST VisGraph 均与 [HKUST 权龙官方主页](https://cse.hkust.edu.hk/~quan/) 吻合；2026 年 11 月 Anthropic 数学家 Levent Alpoge 借助 Claude 完成 Lean 形式化黎曼猜想证明、以及 Yann LeCun 与 NYU 团队于 2026 年 6 月发布的测试时闭环自适应潜在世界模型 [AdaJEPA (arXiv:2606.32026)](https://arxiv.org/abs/2606.32026) 均有明确公开出处；姚遥参与的蚂蚁灵波 ECCV 最佳论文提名项目经查确指 LingBot-Map（ECCV 2026 Oral & Best Paper Candidate）。
+格秩科技核心技术源流覆盖多视图几何重建、流式 SLAM 与高分辨率稀疏体素生成四代代表作：
 
-- ❌ 纠偏（张飞虎过往公司 6D.ai 收购方并非谷歌）：原文称“他之前参与创立的 6d.ai 被谷歌收购”。检索 2020 年 3 月原始行业收购档案（[AR Insider 原始报道](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/)）证实，牛津大学衍生空间建图初创公司 6D.ai 实为已于 2015 年从谷歌分拆独立的 Niantic 收购（用于构建 Pokemon Go 背后的 Real World Platform），而非谷歌直接收购；且 6D.ai 公开报道的联合创始人为 Matt Miesnieks 与 Victor Prisacariu，张飞虎在 6D.ai 的具体创始持股比例或研发分工未见官方原始新闻稿背书。
+- 多视图深度推理起点（[MVSNet: Depth Inference for Unstructured Multi-view Stereo, arXiv:1804.02505, ECCV 2018](https://arxiv.org/abs/1804.02505)）：Yao Yao、Zixin Luo、Shiwei Li、Tian Fang 与 Long Quan 在 HKUST VisGraph 及 Altizure 时期提出端到端深度学习网络 MVSNet，提取视觉图像特征后通过可微单应性变换（differentiable homography warping）在参考相机视锥构建基于方差的 3D 代价体（cost volume），灵活适配任意 N-view 输入并用 3D 卷积回归与精化深度图。该模型在室内 DTU 数据集显著优于此前方法且运行速度快数倍，并在复杂室外 Tanks and Temples 基准上未经微调即排名第一（截至 2018-04-18）。
+- 流式三维重建与上下文记忆（[LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction, arXiv:2604.14141, ECCV 2026 Oral / Best Paper Candidate](https://arxiv.org/abs/2604.14141)）：Lin-Zhuo Chen、Jian Gao、Shangzhan Zhang、Yihang Chen、Ka Leong Cheng、Yipengjing Sun、Liangxiao Hu、Nan Xue、Xing Zhu、Yujun Shen、Yao Yao 与 Yinghao Xu 来自蚂蚁灵波（Robbyant）与南京大学，围绕 Simultaneous Localization and Mapping（SLAM）机理设计前馈 3D 基础模型 Geometric Context Transformer（GCT）。其注意力机制联合 anchor context（坐标锚定）、pose-reference window（稠密几何线索）与 trajectory memory（长程漂移修正），保持紧凑流式状态并在 518 x 378 分辨率下以约 20 FPS 稳定处理逾 10,000 帧视频流，GitHub 获星 19.1k。
+- 空间稀疏注意力与统一稀疏体素（[Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention, arXiv:2505.17412, NeurIPS 2025](https://arxiv.org/abs/2505.17412)）：Shuang Wu、Youtian Lin、Feihu Zhang、Yifei Zeng、Yikang Yang、Yajie Bao、Jiachen Qian、Siyu Zhu、Xun Cao、Philip Torr 与 Yao Yao 来自 DreamTech、南京大学与 Oxford。针对 Signed Distance Functions（SDFs）体素表征的显存与算力开销，提出 Spatial Sparse Attention（SSA），在稀疏体素 Diffusion Transformer（DiT）上取得前向 3.9 倍（3.9x）与反向 9.6 倍（9.6x）加速；配合输入、潜空间与输出保持一致稀疏体素格式的 VAE，消除异构 3D VAE 的训练不稳定，使 1024 分辨率训练仅需 8 张 GPUs 即可完成（对比 256 分辨率常规体素至少需 32 张 GPUs）。
+- 原生体素无潜空间扩散架构（[Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain, ACM TOG / SIGGRAPH Asia 2026](https://dreamtechai.github.io/Direct3D-V3/)）：Shuang Wu、Jiachen Qian、Youtian Lin、Feihu Zhang、Philip Torr、Yao Yao 与 Xun Cao（Nanjing University、DreamTech、The University of Hong Kong、University of Oxford）于 2026-11-19 开源代码与推理权重（MIT License，运行环境为 Linux、Python 3.12、PyTorch 2.14.1、CUDA 13.0 与 FlashAttention 2）。模型去除 VAE 瓶颈直接在原生 SDF 体素域运行 512 / 1024 / 1536 三级扩散去噪器，支持通过 `Direct3DV3Pipeline` 与 Gradio 交互界面（或 CLI）导出 GLB 网格；开源权重将图像条件改为融合 4 层 DINOv3 ViT-H+ 特征、前景分割采用 BiRefNet、优化器切换为 Muon；推理默认设置 `max_tokens` 为 150,000（超限时按 0.99 比例缩放对齐粗网格 OBJ/GLB/PLY）、`target_faces` 为 2,000,000（支持 100,000 至 5,000,000 面简化），输入参考图（RGB 或 RGBA）推荐经 ChatGPT（GPT Image 2.5）、EnVision-Research 的 Lotus-2 或 Qwen 的 Qwen-Image-2.1 预处理为法线图或白模，粗网格阶段目前需外接 Tencent Hunyuan 的 Hunyuan3D-2.1 或 PKU-YuanGroup/UltraShape-1.0（需注意 Qwen 与 Hunyuan/UltraShape 各自的非商或社区许可协议限制，而 Direct3D-V3 自身粗糙网格与无潜空间纹理生成模型及训练代码尚未发布）。
+- 潜空间测试时自适应参照（[AdaJEPA: An Adaptive Latent World Model, arXiv:2606.32026](https://arxiv.org/abs/2606.32026)）：NYU Agentic Learning AI Lab（Ying Wang、Oumayma Bounou、Yann LeCun、Mengye Ren）针对冻结的潜空间世界模型在测试时分布偏移下易失败的问题，在模型预测控制（MPC）闭环中执行首个动作块后以真实观测转移作自监督更新，每次 MPC 重规划仅需 1 个梯度步即可在线重校准世界模型，无需额外专家示范。
 
-- ⚠️ 核查存疑（商业创收、10 美元建模成本与 3,000 万数据家底尚无独立核验）：截至 2026-11-26，格秩科技（Envision AI）未公开独立官网、技术报告或以公司名义发布的权重仓库，其 [量子位首发报道](https://www.qbitai.com/2026/11/512498.html) 展示的重工制造厂房长镜头与凸轮/槽轮/液压机械传动 Demo 属于官方单向展示材料。原文所称“单场景成本由 GPT-6 Astra 与 Claude Fable 5 的 100–600 美元压降至 10 美元以内”“3,000 万份空间物理数据、4,000 万条视频、500 万复杂场景”及“已与海内外大厂商业创收”，既未公布对照测试的提示词与网格/纹理/动力学评测基准，也未明确其与同一 CEO 名下 DreamTech（刚刚于一周前开源 Direct3D-V3）在资产权属和商业合同上的切分边界。
+3. 工程演示场景与商业路径
 
-### 三、赛道横向对比（空间与物理基座模型的五条技术流派）
+基于 3000 万+ 空间物理数据资产、4000 万+ 空间物理视频数据与 500 万+ 复杂场景（融合历史积累、物理交互采集与高保真仿真合成），Envision AI 展示两类工业级 Demo：其一为重工制造厂房长镜头漫游（涵盖大型激光切割机床、空中橙色桁架天车、模块化钢结构车间与地面黄色安全标线），直接输出 3D 渲染且远近尺度透视稳定；其二为 CAD 级机械传动机构动态仿真（槽轮间歇机构、滑块旋转盘、凸轮顶杆、万向节联轴器及重型液压冲压设备），零件高速运转与液压推杆/连杆联动遵守刚体碰撞、轴心约束与齿轮啮合规则。商业化方向规划覆盖合成数据与模型蒸馏、高精度可编辑 3D 内容生成平台、可控视频生成、物理模拟、UE 游戏构造以及实时交互与端侧模型。
 
-将格秩科技放入工作台具身智能已有竞争坐标中（关联 [World Labs](../entities/companies/World%20Labs.md)、[TensorWorld（物原科技）](../entities/companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md)、[光轮智能（Lightwheel）](../entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) 与 [蚂蚁集团（蚂蚁灵波）](../entities/companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md)），五条路线的工程分工与商业切口如下：
+### 二、事实纠偏与跨文冲突
 
-| 代表主体 | 核心表征与技术路线 | 已验证公开交付物 | 当前短板与工程边界 |
-| --- | --- | --- | --- | 
-| 格秩科技（Envision AI） | 稀疏体素表征 + 空间稀疏注意力 + 逻辑编码（可编程/可微形式化物理表征） | 继承团队 Direct3D-S2/V3 开源体素管线与重工/机械刚体 Demo | 未发布独立官网与第三方评测权重；柔性体接触与 1,000 Hz 端侧实时真机控制尚无公开实测 |
-| World Labs（已并入 AMD） | 显式 3DGS / GLB / OpenUSD 持久化空间生成（Marble / Atlas） | Rapidata 盲测 1469 Elo、Frameboy 15 FPS 实时交互 | 定位空间几何资产导出，不做柔性体接触动力学求解器 |
-| TensorWorld（物原科技） | 物理规律内化先验（GeoPT / Transolver-3 神经 PDE + 世界动作模型） | 成立 4 个月获 1.05 亿美元种子轮、核心成员学术论文 | 公司级权重与真机多体接触 Sim2Real 评测尚未发布 |
-| 光轮智能（Lightwheel） | 高保真物理资产 + GPU 物理引擎（Newton）合成数据管线 | 已大规模向具身智能客户交付合成数据与仿真评测 | 偏数据与仿真工程服务（受限于真机与合成数据边际收敛效率） |
-| 蚂蚁灵波（Robbyant） | 流式前馈重建（LingBot-Map）+ 视频生成式世界模型（LingBot-World 2.0） | 开源 14B/1.3B 权重、720p/60fps 实时交互与 20 FPS 建图 | 以像素世界预测与建图为主，精密 CAD 级刚体力学约束弱于显式/体素形式化路线 |
+1. 6D.ai 收购方归属冲突（核查结论：系 Niantic 收购，非 Google）
+   - 冲突事实：[量子位](https://www.qbitai.com/2026/11/512498.html) 与 [投资界](https://news.pedaily.cn/202611/572356.shtml) 均称联合创始人张飞虎曾参与创立「被谷歌收购的 6d.ai」。
+   - 本工作台核查：依据 [AR Insider 2020-03-31 报道](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/) 及工作区已验证本体锚点（`Niantic --[acquired 2020-03-31]--> 6D.ai`），牛津衍生企业 6D.ai 实际于 2020 年 3 月 31 日被已独立运营的 Niantic 收购并整合至支撑 Pokémon Go 的 Real World Platform，不能归为 Google 收购；张飞虎在 6D.ai 官网或并购新闻稿中的确切联合创始人头衔仍待进一步核查。
 
-本工作台推断，在工作台核心判断框架下（对应赛道 T2 合成数据边界与 T3 流程代码护栏 × 神经物理原语），格秩科技短期最现实的造血点并非直接取代机器人端侧 1,000 Hz 伺服控制，而是依托其稀疏体素原生几何 + 代码逻辑输出能力，在“合成数据生成、高精度可编辑 3D 工业/游戏资产及仿真环境搭建”中替代昂贵的通用大模型试错（把百美元级工具链调用压低至可用商业成本）。
+2. GPT-6 Astra 在 RoboLab-120 的 74.8% 成功率实验条件、消融归因与成本边界纠偏
+   - 原文口径差异：[量子位](https://www.qbitai.com/2026/11/512498.html) 将 OpenAI 模型 GPT-6 Astra 在英伟达 RoboLab-120 的 74.8% 成功率概括为 Agent 工作流成效，并与单场景数小时、\$100 至 \$600 建模成本并置对比。
+   - 本工作台核查：依据 NVIDIA SRL（Jenai Xuning Yang、Ashna Khetan、Shun Zhang）发布的 [Astranomy (CoRL 2026 LBR)](https://research.nvidia.com/labs/srl/projects/astranomy/)，RoboLab-120 全量 120 项任务（每任务 5 个 episode，含 95% Clopper-Pearson 置信区间参照）揭示如下实测边界：
+     - 脚手架依赖与算力开销：74.8% 成功率（完成度得分 83.6%，超出榜单最佳参考政策 Lakeside 的 51.0% / 65.3% 达 23.8 个百分点）仅在 Agentic Policy（将 GPT-6 Astra 置于持久 Codex 会话脚手架内）取得，单次推理平均 13.37 s、推理占总估计墙钟时间的 97.8%，每成功集平均消耗 30.9M tokens（API 成本 \$36.40）；脱离持久会话的原生 Direct Policy（EEF）成功率为 66.3%（得分 76.7%，单次推理 18.56 s，占墙钟 97.0%，每集 160k tokens / \$1.96），其中 Joint positions 为 50.2%（得分 63.7%，20.19 s/call，占墙钟 97.4%），B-spline 为 38.8%（得分 53.7%，21.68 s/call，占墙钟 97.0%）；使用 Astra 监控并视情况接管 Cosmos3-Nano-Policy 的 Orchestrated Policy 成功率为 66.5%（得分 79.1%，Astra 决策 11.50 s + Cosmos Action 推理 2.74 s，合占墙钟 94.9%，每集 11.0M tokens / \$17.72），在 14.5% 仿真步介入纠偏（4,254 个连续介入块中抓取失败占 64.4%、目标或规划错误占 20.2%、放置与操作失败占 11.4%、搬运失败占 3.7%、不明确占 0.3%）。
+     - 30 任务消融揭示的真实驱动因素：动作表征上，Direct Policy 在 EEF 达 72.7%，降至 Joint positions 为 48.7%、B-spline 为 37.3%，而 Agentic Policy 下 EEF（86.0%）与 Joint positions（84.0%）仅差 2.0 个百分点；动态动作跨度从 3–15 扩至 16–32 使推理调用减少 62% 但成功率下降 6pp 至 66.7%。几何提示上，Direct Policy 从 Base（19.3% / 34.5%）依次增补 gripper（35.3% / 50.9%）、camera（62.7% / 72.1%）至完整 Base+gripper+camera（72.7% / 82.2%），Agentic Policy 移除几何提示则由 86.0%（90.9%）小幅降至 83.3%（87.9%）但多消耗 14.7% 控制步。上下文历史是核心杠杆：Direct Policy 单帧观测仅 49.3%（60.7%），3 帧采样升至 72.7%（82.2%）；Agentic Policy 完整历史可达 100.0%（100.0%），全文本+近期视觉为 95.7%（95.7%），纯文本历史为 87.0%（94.9%），近期文本+近期视觉为 73.9%（78.3%），仅视觉历史骤降至 56.5%（61.6%）；150 组配对测试显示扩展接口较原版将成功率从 80.0% 提至 86.0%（得分 86.2% 升至 90.9%）。模型与推理强度方面，GPT-6 Astra 达 72.7%（82.2%，\$2.26/集），显著高于 GPT-6 Sol 的 33.3%（49.2%，\$0.77/集）、GPT-6 Luna 的 2.0%（8.6%，\$0.03/集）及 Claude Opus 5.5 的 25.3%（36.0%）；将 Astra 推理强度从 medium 调至 xhigh 仅使成功率从 72.7% 微升至 74.5%，但单次延迟由 17.06 s 飙升至 44.91 s、成本由 \$2.26 翻倍至 \$4.93。相反，Agentic 模式下移除显式规划指令反而达到 90.0%（对比默认 86.0% 与抑制规划 81.0%）；移除运动误差反馈仅从 85.9%（90.8%）微调至 85.2%（89.8%，文本审计显示仅 51% 回合提及且 1.14% 进入下一步动作解释）；加入 in-context 示范反而增加 8.8% 控制步数。
+     - 实验边界：Astranomy 在模型推理期间暂停仿真，未验证动态变化环境中的实时反应；RoboLab-120 仅评测 pick-and-place 任务，未覆盖强接触插装、长程移动操作或高动态任务，且受制于成本每任务仅跑 5 次，未建立配置间差异的统计显著性。在具体多步任务耗时分布上，推理延时普遍占总估计时长的 95.7%–98.3%（例如 AnimalsInBin 占 96.2%、CannedFoodInBin 在 Direct 与 Agentic 下分别占 97.6% 与 96.6%、ClampInRightBin 占 97.5% 与 96.5%、CleanUpToys 占 96.5% 与 95.7%、ClutterPumpkin 占 97.5% 与 95.9%、FruitsMovingOrangeOrLime 占 97.3%、ClutterPlastic 占 98.1%，长程任务 FruitsOnPlate3 推理耗时达 87.03 min 占比 98.3%）。对比专用机器人模型在 H200 BF16 下的延迟：FLUX 3 Action 为 397.74 ms（推理占比 16.1%，SR 42.9%）、Cosmos3-Nano-Policy 为 713.76 ms（推理占比 25.6%，SR 36.8% / 得分 51.9%）、π0.5 为 46.96 ms（推理占比 4.6%，SR 28.0% / 得分 43.4%）。
+
+3. 蚂蚁灵波项目分支边界澄清
+   - 本工作台核查：[LingBot-Map (arXiv:2604.14141)](https://arxiv.org/abs/2604.14141) 系姚遥任共同通讯作者、入选 ECCV 2026 Oral 及最佳论文候选的流式三维重建基础模型，与交互世界模型分支 LingBot-World 2.0 各自独立，分属几何重建与世界模拟两条管线。
+
+### 横向对比
+
+| 路线 / 系统 | 主导机构 | 核心表征与架构机制 | 一手实测或披露指标 | 主要约束与工程代价 |
+| :--- | :--- | :--- | :--- | :--- |
+| Envision AI 原生基座 | 格秩科技（权龙团队） | 形式化原生物理表征（可编程/可计算/可采样/可微分）+ 逻辑编码 + 稀疏表征/SSA | 受访披露：训练效率 10 倍、单场景建模成本 <\$10（vs \$100–\$600）、耗时分钟级；3000 万+ 物理数据、4000 万+ 视频、500 万+ 场景 | 尚无官网、白皮书、开源权重或第三方基准复测；Demo 未披露 FPS 与穿模率 |
+| Direct3D-S2 / Direct3D-V3 | DreamTech / 南大 / 港大 / 牛津 | S2 采用 SSA + 统一稀疏体素 VAE；V3 取消 VAE，原生 SDF 体素 512/1024/1536 扩散 DiT + DINOv3 + Muon | S2 前向 3.9x / 反向 9.6x 加速，8 卡训 1024 分辨率；V3 默认 max_tokens 150,000、target_faces 2,000,000 | V3 尚未开源粗网格与无潜空间纹理生成模型；输出为静态网格，缺乏动力学属性 |
+| GPT-6 Astra (Agentic / Direct) | NVIDIA SRL 实测 OpenAI 模型 | 通用多模态基模直接输出动作（Direct）或挂载持久 Codex 会话（Agentic） | RoboLab-120 成功率：Agentic 74.8%（得分 83.6%）、Direct 66.3%（得分 76.7%）、Orchestrated 66.5%（得分 79.1%） | Direct 18.56 s/call（\$1.96/集），Agentic 13.37 s/call、30.9M tokens / \$36.40/集，推理占墙钟 94.9%–97.8% 且仿真暂停 |
+| 专用 RFM / 潜空间自适应 | NVIDIA / PI / NYU | WAM（Cosmos3-Nano / FLUX 3 Action）、VLA（π0.5）、MPC 闭环自监督测试时适应（AdaJEPA） | Cosmos3-Nano 36.8% SR / 713.76 ms；π0.5 28.0% SR / 46.96 ms；FLUX 3 Action 397.74 ms；AdaJEPA 1 梯度步/重规划 | 专用模型泛化成功率显著低于通用推理模型，冻结潜空间模型遇分布偏移需在线梯度校准 |
 
 ### 核心观点
-- ==观点==：格秩科技的核心优势不在于“6 个月凭空造出新架构”，而在于将权龙一脉的几何重建/工程积累、张飞虎与姚遥在 DreamTech 验证过的稀疏体素生成（Direct3D-S2/V3）、以及许景禧的高并发工程基建装入同一实体；但其“物理 AI 赛道 Anthropic”叙事仍停留在概念阶段——形式化可微物理表征目前仅在刚体机械与静态大场景透视一致性的官方 Demo 中展示，尚未证明能解决柔性物体接触、摩擦非线性及真实机器人高频率闭环控制问题。
 
-### 利益披露与口径核查
-
-- 本文（微信公众号“新质动能”，作者沈潇，2026-11-26）系基于 2026-11-25 格秩科技官宣日多家媒体同题报道的二次整合稿，文末自列参考文章涵盖智东西、机器之心、量子位、IPO 早知道、AI 科技评论、Z Potentials 与甲子光年；上述媒体稿件整体属于新公司融资官宣与创始人背书的正面传播窗口。
-- 经对照上游一手源核查：MVSNet、Direct3D-S2、Direct3D-V3、LingBot-Map、AdaJEPA 及 RoboLab-120 上 GPT-6 Astra 的 74.8% 成绩均属真实学术/基准数据，但原文章隐去了 74.8% 依赖 Agentic 脚手架与“推理期间暂停仿真”的实验前提，将 6D.ai 的买方 Niantic 误写为谷歌，且格秩科技单场景低于 10 美元、千万级数据量与商业创收规模均源于公司单方口述，尚未经过独立第三方机构审计核验。
+- ==观点==：本工作台推断，格秩科技能否真正兑现「物理 AI 领域的 Anthropic」路线，取决于能否在 2027 年内完成两项工程自证：其一，把团队已经经顶会检验的原生体素生成（Direct3D-S2/V3 的 SSA 与无 VAE 架构）和流式三维重建（MVSNet 与 LingBot-Map 的 GCT）进一步扩展为支持可微动力学、刚柔接触与形式化约束校验的统一基座，并发布可复现的公开基准对比数据，填补当前「训练提效 10 倍」与「单场景低于 \$10」仅停留在内部 Demo 自述的证据缺口；其二，在大模型外挂路线（如 GPT-6 Astra 在 RoboLab-120 以 30.9M tokens、\$36.40/集和 >13 s 推理延迟换取 74.8% 成功率，且移除文本历史即跌至 56.5%）受限于实时闭环成本、而专用 VLA/WAM 模型仍停留在 28.0%–42.9% 成功率的窗口期内，尽快厘清格秩科技与 DreamTech 之间的知识产权归属与商业交付边界，将物理推理帧率推进至端侧实时交互门槛。
 
 ---
 

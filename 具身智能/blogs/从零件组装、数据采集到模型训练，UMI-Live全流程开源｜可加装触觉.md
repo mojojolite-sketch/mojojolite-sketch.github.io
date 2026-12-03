@@ -25,49 +25,75 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 深度拆解与复核
 
-- ==UMI-Live 是什么（核心定义）==：UMI-Live 是一套端侧 LiDAR-惯性 SLAM 与异步并行入库全流程开源手持数采工具链（单只 1.42 kg、续航 1.5 小时、双臂硬件 BOM 约 1,930 美元），通过端侧感知取代离线手工配准与外置基站标定，并将双腕采集流自动打包推流至 Hugging Face。
-- 背景与归属：项目由 Yale、CMU、UPenn、Harvard 研究者联合推出，获 AfterQuery Research 赞助并于 CoRL 2026 UMI Arena Workshop 发布，定位为全流程开源数采与微调基础设施（代码与硬件清单开源于 GitHub，数据集采用 Apache-2.0 协议托管于 Hugging Face）。
-- Empirical 核心结果与实证边界：开源数据集包含 3,255 段示范（合计 39.705 小时），真机策略微调（π0.5 与 MolmoAct2）在「6 颗橙子入碗」单任务 10 次试验中获得公开验证；实证边界方面，经核查论文（arXiv:2610.39385）、GitHub 源码与 Hugging Face 数据卡，数据集逾 90% 样本集中于两类日常基准任务，已公布的策略消融缺乏纯 UMI 对照基线，且传播摘要重点提及的 FlexiTac V2 触觉加装方案未纳入 v1 论文与定版硬件工程，仍处于后续探索阶段。
+### 核心定义、背景归属与实证边界
 
-#### 一、业务切口与核心机制
+- ==UMI-Live 是什么（核心定义）==：面向野外双臂操作数据采集与策略学习的全栈开源手持系统，通过在双持夹爪上集成全局快门超广角相机、RoboSense Airy 激光雷达-惯性单元（LiDAR-IMU）、Raspberry Pi 5 与可拆卸电池，配合服务端异步 SLAM 重建与 LeRobot 数据集入库流水线，解决实体机器人遥操作难以跨场景扩展、以及传统手持采集方案依赖外部动捕或缺乏自动化后处理的数据制备瓶颈。
+- 背景与归属：由 Yale University（Govind Velamoor，共同一作）、Carnegie Mellon University（Adrian Lin，共同一作）、AfterQuery（Sam Jung、Spencer Mateega）、University of Pennsylvania（Brandon Y. Yang，共同指导与数据集维护者）及 Harvard University（Amish Sethi，共同指导与通讯作者）联合发布；论文（[arXiv:2610.39385](https://arxiv.org/abs/2610.39385)）于 2026 年 10 月 29 日提交并标注入选 CoRL 2026 UMI Arena Workshop，代码托管于 [AfterQuery-Research/umi-live](https://github.com/AfterQuery-Research/umi-live)，数据集托管于 [brandonyang/umi-live-dataset](https://huggingface.co/datasets/brandonyang/umi-live-dataset)，硬件与搭建指南发布于 [umi-live.github.io](https://umi-live.github.io/)。
+- 核心实证与边界：双 i2RT YAM 机械臂「把 6 个橙子放入碗中」真机评测（每次成功要求将全部 6 个橙子放入碗中）显示，以 90% UMI-Live 数据混合 10% 遥操作数据全量微调 π0.5 取得 10/10 成功率，95% / 5% 混合配比取得 9/10；以 75% / 25% 混合配比对 MolmoAct2（MolmoAct2-BimanualYAM 检查点）微调 LoRA 适配器与动作专家取得 8/10 成功率（未微调原版基线为 0/10）。实验与归档边界如下：真机评测仅覆盖单一任务（放橙子）、每条件仅 10 次试验与 1 个训练随机种子；所有成功组均混合 5%–25% 目标机器人的遥操作数据，未报告 100% 纯 UMI 数据或纯遥操作数据的对照消融；单手整机含电池重 1.42 kg、单次续航 1.5 h，且首次部署前仍需一次性相机内参与夹爪行程标定；已归档的四份一手资料（arXiv 论文、项目官网及硬件指南、GitHub 主仓库、Hugging Face 数据卡）均未包含触觉传感器加装方案或视触觉策略融合消融。
 
-由共同第一作者 Govind Velamoor（Yale）、Adrian Lin（CMU）联合 Sam Jung、Spencer Mateega（AfterQuery 团队赞助）与 Brandon Yifan Yang（Brandon Y. Yang，UPenn）、Amish Sethi（Harvard）推出的 UMI-Live，核心瞄准 UMI 范式长期存在的“采得出但用得慢”与“依赖 GoPro/VIVE 外置追踪易漂移或受限室内”两大痛点：
-1. 由内向外（Inside-Out）无基站硬件栈：每只手持夹爪独立搭载 SVPRO AR0234 全局快门腕部相机（800×600 @ 30 Hz）、RoboSense Airy 激光雷达（10 Hz）、200 Hz IMU、树莓派 5（Raspberry Pi 5，Ubuntu 24.04）、MicroSD 缓存与可更换电池，无需任何外置基站或场景标定。双手间通过主臂（Leader，umi1，USB Wi-Fi 建私钥热区 10.42.0.1）与从臂（Follower，umi2，10.42.0.2）在按下录制键前校验 5 帧内均可见 ArUco 夹爪标定码（左 02/03，右 00/01）后才启动同步采集，跨设备同步阈值卡在 5 ms 以内。
-2. 采传分离的异步入库管线：录制完成一段后，采集端即可继续下一轮录制，后台服务器通过 SSH 隧道并发执行最多 5 路任务（pair -> decode -> GLIM 激光惯性 SLAM -> ArUco 宽度解码 -> dataset），自动将 6-DoF 位姿（[x, y, z, rx, ry, rz]）与归一化 [0, 1] 夹爪开合组成 14 维 observation.state，打包为 LeRobot v3 格式直接推流 Hugging Face。
-3. UMI-Teleop 与 VLA 微调接口：把手持外壳的 LiDAR 换为 VIVE 追踪器即变成低延迟遥操作控制器 UMI-Teleop（用于采少样本机上示范甚至演示划燃火柴），并依托 220 mm 固定法兰至 TCP 外参偏移将手持人类示范映射至双 YAM 机械臂（6-DoF + 夹爪）。微调 π0.5（全参数，12,000 updates）与 MolmoAct2（LoRA + 动作专家）时仅输入双腕相机影像与指令（故意屏蔽当前位姿以防过拟合），预测未来 24 步（H=24 @ 30 Hz）绝对或查询相对位姿。
+> 口径与利益披露：[项目官网](https://umi-live.github.io/)明确标注本研究由 AfterQuery 赞助（Sponsored by AfterQuery），两名来自 AfterQuery 的作者参与研发且开源代码由 AfterQuery-Research 托管；[arXiv 论文](https://arxiv.org/abs/2610.39385)致谢部分另声明工作受美国国家科学基金会研究生研究奖学金（NSF GRFP Grant No. DGE-2630152）资助、未接受其他第三方资金且作者声明无利益冲突。两处资助口径存在差异，且论文尚未对轨迹重建绝对误差、服务端批处理延迟吞吐量及长时采集人机工效进行量化测试。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: UMI-Live connects in-the-wild bimanual collection and automated processing…](assets/auto_pdf_9862a1bd_fig1.webp)
+![原论文 p.2 · Figure 2: Assembled UMI-Live hardware. (a) Front view showing the wrist camera and Ar…](assets/auto_pdf_9862a1bd_fig2.webp)
+![原论文 p.5 · Figure 4: Redesigned gripper fingers and their installation on a YAM arm.](assets/auto_pdf_9862a1bd_fig4.webp)
+![原论文 p.6 · Figure 6: Data collection and processing in UMI-Live. (a) Each gripper i ∈\{L, R\} reco…](assets/auto_pdf_9862a1bd_fig6.webp)
+![原论文 p.8 · Figure 7: Handheld collection and physical robot evaluation. (a) Wrist-camera views a…](assets/auto_pdf_9862a1bd_fig7.webp)
+<!-- primary-visual-gallery:end -->
 
-场景与利益披露：项目获创业/研究机构 AfterQuery（AfterQuery-Research）赞助并在 CoRL 2026 UMI Arena Workshop 发布，定位为全流程开源基础设施（Apache-2.0 数据集、公开 STL/STEP、BOM 清单与 GitHub 仓库 `AfterQuery-Research/umi-live`），核心诉求是通过简化数据端摩擦扩大开源社区采用与工具链影响力。
+### 一、核心机制与关键数据
 
-本工作台将微信推文（SourceMind 编译自 Amish Sethi 发布帖）与 arXiv 论文（2610.39385v1）、GitHub README 及 Hugging Face 数据卡逐行交叉核对，暴露出多处决定落地判断的边界：
+#### 1. 硬件架构与安全规范
 
-| 维度 | 传播摘要常见印象 | 一手论文/仓库/HF 数据卡核查实情 | 性质判定 |
-| --- | --- | --- | --- |
-| 开源数据体量与结构 | “约 40 小时、3,255 段示范涵盖放橙子、倒水与叠毛巾” | [✅] HF 数据卡证实共 3,255 段、4,288,182 成对帧、39.705 小时 @ 30 Hz、66.5 GB；[⚠️] 其中 `artem-fold-towel`（1,513 段）与 `artem-pour-water`（1,444 段）占 90.8%，实际橙子任务仅 298 段（183+115），旧版 33 段叠毛巾与 9 段叠衬衫已被替换/移除；原始 LiDAR 包未随合并版 HF 数据发布 | 比例偏斜+版本演化 |
-| 策略微调成功率 | “π0.5 达到 10/10，MolmoAct2 达到 8/10（基线 0/10）” | [⚠️] 论文第 6 节明确承认三项局限：① 真机评测仅覆盖单任务（6 颗橙子放碗里）；② 每组条件仅测 10 次 rollout 且只跑 1 个随机种子；③ 采用混训比例（π0.5 为 90% UMI-Live + 10% UMI-Teleop = 10/10、95%/5% = 9/10；MolmoAct2 为 75%/25% = 8/10），且完全缺乏纯 UMI-Live（100%/0%）与纯遥操作对照消融 | [⚠️] 缺乏单因素消融 |
-| 硬件便携性与成本 | “单只 1.42 kg、1.5 小时续航、一对约 1,930 美元” | [✅] 论文、官网与硬件清单一致，较外置 VIVE/动捕房大幅降本；[⚠️] 1.42 kg 含电池、Pi 5、LiDAR 全套集成重量单手长时悬停握持仍有腕部负荷；硬件指南特意警告充电期间禁止开机/接线共用电池 | [✅] 实测权衡明确 |
-| 数据格式 Schema 差异 | “直接整理好 14 维位姿动作用于训练” | [⚠️] GitHub README 写动作表示为 12-D 位姿增量，但 HF 数据卡特地注记：`action[t]` 在入库文件里是与 `observation.state[t]` 完全相同的同帧位姿副本（均先做片段起点零化归一化，且旧版两批双 LiDAR 橙子标定区间不同：UMI1 56–125 mm，UMI2 68–119 mm），训练加载器必须自行切片取未来帧并算增量 | [⚠️] 下游接管陷阱 |
-| 触觉反馈加装 (FlexiTac) | “第 10 节重点突出可方便用胶带加装 FlexiTac V2 触觉” | [❌] 经全文检视 `arXiv:2610.39385` v1 PDF 与 `AfterQuery-Research/umi-live` 主页 README，均未收录 `FlexiTac` 模块接线、校准代码与力-视融合模型消融；原作者在 X 补充帖亦明示“仍在探索视觉、夹爪与触觉联合训练方案” | [⚠️] 后续预览非正文 |
+- 机械结构与指尖改造：基于原版 Universal Manipulation Interface（UMI）改进夹爪传动，采用轴承支撑的扳机与双扇形齿轮-齿条机构驱动直线导轨平行开合，夹爪宽度为 80 mm（通过粘接胶带降低传动背隙）；指尖由刚性 PLA+ 基底与柔性 TPU 接触层复合 3D 打印（推荐 Bambu Studio P1S/P2S 0.20 mm 标准预设），刚性基底支撑螺丝批头等小物体精准施力，TPU 表层提供接触顺应性。在人类手持示范中完成了小物体抓取插入、划火柴点亮及叠衬衫测试。
+- 自包含传感与端侧算力：每套双持装置（一对硬件 BOM 成本 \$1,930，单手含电池重 1.42 kg，单次充电续航 1.5 h）集成了 RoboSense Airy LiDAR（10 Hz 点云与内置 200 Hz IMU）、全局快门广角 USB 鱼眼相机（800×600 分辨率、30 fps / 30 Hz；论文脚注为 SVPRO AR0234，[GitHub README](https://github.com/AfterQuery-Research/umi-live) 标注型号为 Arducam B0495 AR0234）与运行 Ubuntu Server 24.04 arm64 的 Raspberry Pi 5（配备 64 GB 及以上 microSD 卡）。系统不依赖顶置第三视角相机，依靠腕部超广角鱼眼捕捉全局工作区上下文。
+- 供电模块与安全红线：手柄底部卡扣式可拆卸电源盒内置电池、物理开关与 DC-DC 转换器，分别向 Raspberry Pi 5 提供 5 V USB-C 供电与向 Airy 雷达提供 12 V 圆口供电。[硬件安装指南](https://umi-live.github.io/)明确警示禁止边充边用（充电前须关闭电源或拔下 5 V USB-C 与 12 V 供电插头，拔除充电器后再重新上电）。
+- 视觉标识与出厂标定：动指滑块上粘贴以 100% 原比例打印并核对 50 mm 刻度线的 ArUco 标签（默认配置 `config/gripper_tags.yaml` 规定左手 Leader / umi1 使用 ID 02、03，右手 Follower / umi2 使用 ID 00、01）。部署前需运行 `./bin/calibrate-pair` 基于 ChArUco 标定板完成鱼眼相机内参标定，并执行 `calibrate_gripper_range.py` 记录闭合与全开物理端点。
 
-本工作台推断，UMI-Live 真正的工程贡献在于把困扰学术实验室多时的“多设备时钟漂移、同步录制防呆（缺 5 帧 ArUco 拒录）与 SLAM 后台非阻塞流水线”工程化固化为一条可复制脚本，直接省去从零组装基础设施的数周时间；但它并未改变纯视觉手持示范向真机迁移的两条根本规律：其一，少量真机遥操混训（5%–25% UMI-Teleop）在消除人手与 YAM 末端动力学偏移中不可或缺；其二，不经统一长度标定与未来窗口切片直接吞下 HF 数据包必然报错或学偏。
+#### 2. 双机协同、时间同步与异步入库状态机
 
-#### 三、赛道横向对比与定位
+- Leader/Follower 热区协同与防漏检门控：如 [GitHub 仓库文档](https://github.com/AfterQuery-Research/umi-live)所述，左手 umi1 作为 Leader（配备单键启停按钮与后置 LCD 状态屏），右手 umi2 作为 Follower。在默认 `LEADER_HOTSPOT_ENABLED=true` 模式下，Leader 通过外接 USB Wi-Fi 适配器建立私网（IP 10.42.0.1），Follower 以自带 `wlan0` 接入（IP 10.42.0.2）并通过 SSH 隧道经 Leader 上传至服务端，无需现场路由基础设施。每次按键启停录制前，双端相机须在连续 5 帧窗口内各自检测到配置的全部 ArUco 标签，任一标签缺失即拒绝录制并在 LCD 屏幕报警提示具体缺失 ID。
+- 亚 5 ms 跨设备时间对齐：采集期间双 Raspberry Pi 5 之间采用 Chrony 同步时钟，各 Pi 与其直连的 Airy LiDAR 之间采用 gPTP 对时；相机曝光时间戳映射至 Pi 单调时钟后，服务端进一步对雷达内嵌时间戳与 Pi 侧包到达时间戳拟合仿射映射。入库校验阶段自动剔除同步证据缺失或跨设备时间偏移超过 5 ms 的录制片段。
+- 并发异步处理管线：操作员按单键结束一段录制并立即开始下一段的同时，Ubuntu 24.04 x86_64 服务端（支持最多 5 个并发作业）按 `pair -> decode -> GLIM -> gripper -> dataset` 状态机推进：
+  - 6-DOF / 6-DoF 位姿重建：解码 LiDAR 与 IMU 数据包后，对左右手分别运行 GPU/CPU 版 GLIM SLAM 重建传感器运动轨迹，并经固定传感器-TCP 偏置转换至夹爪指尖中心（TCP）的 SE(3) 位姿序列（可选 `ALIGNMENT_ENABLED=true` 将双臂轨迹配准至 umi1 度量坐标系）。
+  - 爪宽解算与时间轴对齐：基于标定鱼眼模型对两枚 ArUco 标签中心做反投影并结合角距几何解算物理爪宽，缺失帧线性插值并归一化至 [0, 1]。全轨迹以 Leader 相机帧率为基准时间轴，对位置做线性插值、对旋转做四元数球面插值，Follower 视频取不晚于当前时刻的最新帧。
+  - 断点续传与云端镜像：已完成阶段写入状态标记以支持中断恢复，通过流完整性与帧数校验后追加写入本地 LeRobot 数据集；若配置了 `HF_REPO_ID` 与 `HF_TOKEN`，自动将数据集与 `raw_episodes/` 原始包镜像至 Hugging Face Hub（推送失败不影响本地数据落盘，且服务端在 1 小时后自动清理冗余配对副本与解码中间包）。
 
-| 采集体系 | 位姿追踪原理 | 单套估算成本/重量 | 核心优势 | 核心不足 |
-| --- | --- | --- | --- | --- |
-| UMI-Live (本文) | 端侧 RoboSense Airy LiDAR + IMU GLIM SLAM | 一对约 1,930 美元 / 单只 1.42 kg（续航 1.5 小时） | 无基站、采传异步并发推流 LeRobot、内置防漏标校验 | 1.42 kg 握持偏重；触觉仍未入主干代码；高动态甩动受限于 LiDAR 10 Hz 扫描率 |
-| 原代 UMI (Stanford) | GoPro + 视觉 SLAM (ORB-SLAM3) + 固定背景/校准 | 低硬件门槛 | 轻量易持，早期验证生态广 | 单目视觉在纯白墙面/强遮挡/跨场地易跟丢且后期离线配准耗时长 |
-| Pixel-UMI (前序档案对比) | 传感器化人体演示直接对齐环境感知 | 偏轻量传感器 | 环境感知更强 | 缺乏与 UMI-Live 等同体量的开箱异步入库工具链 |
-| 真机遥操作 (ALOHA / UMI-Teleop) | VIVE 外部追踪 / 主从臂编码器直读 | 需部署成对实体臂或基站 | 无人类与机器人本体动力学差异 | 无法带出户外，数据采集场景与空间受限 |
+#### 3. 公开数据集结构、遥操作补充与策略微调
+
+- 39.705 小时开源数据集构成：根据 [Hugging Face 数据卡](https://huggingface.co/datasets/brandonyang/umi-live-dataset)，合并后的 LeRobot v3 数据集共包含 3,255 段双臂轨迹、4,288,182 帧双目配对样本（按 30 FPS 双手配对计算，总时长 39.705 小时，只计一次配对时间）。数据集汇总自 4 个上游源且保留原始视频字节流：
+  - `brandonyang/dual-lidar-umi-relative`：183 段（168,314 帧），任务标签 `places oranges in the bowl`。
+  - `brandonyang/dual-lidar-umi`：115 段（110,269 帧），任务标签 `places oranges in the bowl`（上述两套历史数据源采用各自独立的爪宽校准范围：UMI1 56–125 mm，UMI2 68–119 mm）。
+  - `brandonyang/artem-pour-water`：1,444 段（1,975,465 帧），任务标签 `pour water`。
+  - `brandonyang/artem-fold-towel`：1,513 段（2,034,134 帧），任务标签 `fold towel`（当前版本已用该 1,513 段源替换早期 33 段 `brandonyang/fold-towel`，并移除 9 段 `artem-fold-shirt`）。
+- 状态与动作接口约定：数据集中 `observation.state` 为 14 维浮点向量（左臂 umi1 7 维接右臂 umi2 7 维：相对各自片段起始零位化坐标系的位置 m、SO(3) 旋转矢量 rad 及归一化夹爪开度）。数据卡同时说明存储字段 `action[t]` 是同帧 `observation.state[t]` 的精确拷贝（代码仓 README 另有 12 维位姿增量概念说明）；在论文附录 F 的实际策略训练加载器中，代码按未来动作视野 H=24 构造相对当前查询帧的动作块 `At ∈ R^{H×20}`，单臂每步 10 维由 3 维相对平移、6 维旋转矩阵前两行编码与 1 维绝对夹爪开度组成。
+- 靶机遥操作（UMI-Teleop）与 VLA 训练/推理部署：为获取目标本体场景的补充数据，团队将手持夹爪上的 LiDAR 替换为 VIVE tracker 并搭配 Lighthouse 基站实时追踪（低延迟遥操作用于放橙子与划火柴等精细任务），经 I2RT 正运动学与固定法兰-TCP 变换（沿法兰负 z 轴偏置 220 mm）转换至与 UMI-Live 完全统一的相对观测-动作表征。橙子入碗任务训练池共含 296 段 UMI 示范（对应 HF 公开集 183+115=298 段同任务原始源）与 75 段遥操作示范。两款策略均在 Lambda Cloud 远程微调 12,000 步（全局 batch size 32，流匹配 Flow Matching 目标，仅输入双腕鱼眼图像、当前夹爪开度与文本指令，不输入绝对 TCP 位姿或关节角）：π0.5 采用 FP32 全参数微调（峰值学习率 2.5e-5）；MolmoAct2 采用 BF16 下 VLM 骨干 LoRA（rank=64, alpha=16, dropout=0.05）与全量动作专家微调（结合离散动作 token 监督）。推理时远端服务器下发动作块，本地双进程 YAM 客户端经 I2RT 逆运动学校验位姿容差、关节限位与单步位移约束后同步执行。
+
+### 横向对比
+
+真机评测结果汇总（双 i2RT YAM 机械臂，放 6 个橙子入碗，全放进记为成功，10 次试验 / 1 个种子）：
+
+| 策略模型 | 训练条件 | UMI / 遥操作配比 | 更新参数范围 | 成功次数 |
+| :--- | :--- | :--- | :--- | :--- |
+| MolmoAct2 | 原版发布检查点 | — | 无额外微调 | 0/10 |
+| π0.5 | 混合数据微调 | 95% / 5% | 全模型参数（FP32） | 9/10 |
+| π0.5 | 混合数据微调 | 90% / 10% | 全模型参数（FP32） | 10/10 |
+| MolmoAct2 | 混合数据微调 | 75% / 25% | VLM LoRA + 全量动作专家（BF16） | 8/10 |
+
+论文第 2 节讨论的同类数采与 UMI 路线定位对比（依据论文原始综述口径）：
+
+| 系统 / 数据集 | 采集载体与硬件形态 | 追踪与定位方案 | 论文指出的核心边界或与 UMI-Live 差异 |
+| :--- | :--- | :--- | :--- |
+| DROID / ABC-130K / BridgeData V2 / ALOHA Unleashed | 实体机器人遥操作站 | 机器人本体运动学与多视角相机 | 每新增采集点须部署或搬运实体机器人、控制及安全设施 |
+| 原始 Handheld UMI | 便携式单/双手持夹爪 | 腕部视觉-惯性轨迹重建 | 复现需自行搭建并标定硬件，且需手动执行重建与数据集转换 |
+| FastUMI | 便携式硬件与采集工具链 | 硬件无关追踪方案 | 论文列为面向广域部署的早期探索，未集成双臂板载 LiDAR-IMU 与自动化异步入库 |
+| UMI-3D | 单臂 LiDAR 中心化手持夹爪 | LiDAR 空间感知与重建 | 论文指出其公开配置为单臂形态，UMI-Live 扩展为双臂协同架构 |
+| ActiveUMI / YUBI / HiFi-UMI | 头显+背包算力 / 手指对齐装置 / 头戴双目 | VR 头显、固定/便携架台或头戴双目惯性追踪 | 依赖背包计算机、固定外部支架或头戴设备；UMI-Live 将算力、供电与传感全部集成至双持手柄 |
+| RoboPocket | 手机辅助便携采集 | 手机端便携反馈与远程异步微调 | 侧重手机端即时策略反馈，UMI-Live 侧重双臂自包含采集、亚 5 ms 同步与双 YAM 实机推理部署 |
 
 ### 核心观点
 
-![原论文 p.1 · Figure 1: UMI-Live connects in-the-wild bimanual collection and automated processing…](assets/auto_pdf_9862a1bd_fig1.png)
-
-![原论文 p.2 · Figure 2: Assembled UMI-Live hardware. (a) Front view showing the wrist camera and Ar…](assets/auto_pdf_9862a1bd_fig2.png)
-
-- ==观点==：UMI-Live 是 2026 年极少数把“手持端侧采集 + 异步 SLAM 清洗 + LeRobot 标准入库”做成完整可复现全流程开源工具链的优质工程，对实验室与中小团队起步极具参考价值；但若因此把“90% 人类手持示范微调达成 10/10”直接理解为纯野生 UMI 无需机上遥操及多任务泛化已彻底打通，则属过度外推——现有论文数据只验证了窄分布高复现单任务（6 颗橙子），且缺乏 UMI-only 与 FlexiTac V2 触觉的定量实证。
+- ==观点==：本工作台推断，UMI-Live 的工程贡献集中在「单套 \$1,930 可复现自包含 LiDAR-IMU 双持硬件 + 5 ms 门控并发异步入库流水线 + 统一的腕部鱼眼相对动作空间」，通过消除采集现场的机器人与外部动捕依赖，打通了从野外数采到 LeRobot 发布及双 YAM 部署的工程链条；但从实证边界看，当前所有真机高成功率（9/10 至 10/10）均建立在混合 5%–25% 靶机遥操作数据的前提下，且缺少 100% 纯 UMI 数据与纯遥操作基线的独立消融，因此 UMI-Live 现阶段可验证的角色是显著放大少量靶机遥操作数据杠杆（4x–19x）的低成本数据扩增层，其零遥操作跨本体直接迁移能力仍有待多任务、多种子评测验证。
 
 ---
 

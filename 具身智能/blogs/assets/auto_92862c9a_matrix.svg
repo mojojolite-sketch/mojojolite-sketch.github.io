@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 494" width="960" height="494" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="494" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Machenta VDA vs 传统 VLA vs 真实数据路线上下文学习同行</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="336" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Machenta VDA</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">训练数据来源</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">100% 物理仿真（零真实像素预训练）</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">新任务部署方式</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">单次示范即时学习（零微调）</text>
+  <line x1="50.0" y1="237" x2="303.3" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">核心扩展瓶颈</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">仿真与模型训练算力（Compute-bound）</text>
+  <line x1="50.0" y1="289" x2="303.3" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">已披露边界与验证缺口</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">未披露架构/参数/控制频率/公差能力；缺第三</text>
+  <text x="50.0" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">方对比基准</text>
+  <rect x="337.3" y="96" width="285.3" height="336" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">传统 VLA（后训练范式）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">训练数据来源</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">大规模真实遥操作与多模态预训练数据</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">新任务部署方式</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">采集大量单任务示范 + 数天至数周微调</text>
+  <line x1="353.3" y1="237" x2="606.7" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">核心扩展瓶颈</text>
+  <text x="353.3" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">真实遥操作与标注人力规模、单任务集成周期</text>
+  <line x1="353.3" y1="289" x2="606.7" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">已披露边界与验证缺口</text>
+  <text x="353.3" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">跨未知物体与构型零样本泛化弱，高度依赖任务</text>
+  <text x="353.3" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">内稠密数据</text>
+  <rect x="640.7" y="96" width="285.3" height="336" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">真实数据路线上下文学习同行（Rhoda AI /</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">Generali…</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">训练数据来源</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">大规模真实世界数据采集（见 Machenta 博客及</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">工作区 GEN-0/Modal 数据管线锚点）</text>
+  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">新任务部署方式</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">上下文学习（in-context learning），同样追</text>
+  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">求快速适应新任务</text>
+  <line x1="656.7" y1="288" x2="910.0" y2="288" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="302.0" fill="#5A554C" font-size="11.2" font-weight="400">核心扩展瓶颈</text>
+  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">真实世界数据采集与存储管线规模（</text>
+  <text x="656.7" y="334.0" fill="#2E322F" font-size="11.8" font-weight="400">Data-bound）</text>
+  <line x1="656.7" y1="356" x2="910.0" y2="356" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="370.0" fill="#5A554C" font-size="11.2" font-weight="400">已披露边界与验证缺口</text>
+  <text x="656.7" y="386.0" fill="#2E322F" font-size="11.8" font-weight="400">尚无与 VDA 在相同真实任务集上的第三方独立对</text>
+  <text x="656.7" y="402.0" fill="#2E322F" font-size="11.8" font-weight="400">比实验</text>
+  <text x="34.0" y="458.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务 原文表格自动编译</text>
+</svg>

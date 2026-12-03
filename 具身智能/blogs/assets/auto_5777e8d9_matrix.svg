@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 494" width="960" height="494" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="494" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Skild AI S1 vs 传统语言提示 VLA vs 同期操作/移动 ICL 工作</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="336" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Skild AI S1（ICL 范式）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">任务指定方式</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">单条视频演示入上下文，推理期权重冻结</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">100k 小时未见长程成功率</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">66%（4–8 分钟任务，单视频提示）</text>
+  <line x1="50.0" y1="237" x2="303.3" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">100k 小时已见任务表现</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">约 96%（1k 小时时为 43%）</text>
+  <line x1="50.0" y1="289" x2="303.3" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">L5 分布偏移抗性</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">L1–L4 保持稳定，仅跨臂换手（L5）明显下降</text>
+  <rect x="337.3" y="96" width="285.3" height="336" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">传统语言提示 VLA（+ SFT 微调）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">任务指定方式</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">文本指令提示；新任务需遥操作采数与 SFT 微调</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">100k 小时未见长程成功率</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">9%（需人工干预恢复以防归零）；单条 ICL 约等</text>
+  <text x="353.3" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">价 380 条 SFT（2,000 条 SFT 可达 86%）</text>
+  <line x1="353.3" y1="253" x2="606.7" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">100k 小时已见任务表现</text>
+  <text x="353.3" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">1k 小时时 53% 领先，随后被规模化 ICL 反超</text>
+  <line x1="353.3" y1="305" x2="606.7" y2="305" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="319.0" fill="#5A554C" font-size="11.2" font-weight="400">L5 分布偏移抗性</text>
+  <text x="353.3" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">偏离训练集至 L5 时性能衰减最高达 ICL 的 3 倍</text>
+  <rect x="640.7" y="96" width="285.3" height="336" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">同期操作/移动 ICL 工作（LocoFormer /</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">Gener…</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">任务指定方式</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">上下文适应/单样本提示（如 LocoFormer 用于</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">移动，RoboTTT 与 Generalist AI 用于操作）</text>
+  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">100k 小时未见长程成功率</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">同期操作研究（Generalist AI, 2026；Jiang</text>
+  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">et al., 2026）主要受限于短程（5–25 秒）或分</text>
+  <text x="656.7" y="282.0" fill="#2E322F" font-size="11.8" font-weight="400">布内任务</text>
+  <line x1="656.7" y1="304" x2="910.0" y2="304" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="318.0" fill="#5A554C" font-size="11.2" font-weight="400">100k 小时已见任务表现</text>
+  <text x="656.7" y="334.0" fill="#2E322F" font-size="11.8" font-weight="400">LocoFormer（2025）主要验证未知本体与环境</text>
+  <text x="656.7" y="350.0" fill="#2E322F" font-size="11.8" font-weight="400">下的移动控制（Locomotion）自适应</text>
+  <line x1="656.7" y1="372" x2="910.0" y2="372" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="386.0" fill="#5A554C" font-size="11.2" font-weight="400">L5 分布偏移抗性</text>
+  <text x="656.7" y="402.0" fill="#2E322F" font-size="11.8" font-weight="400">未在 S1 博客 的统一 L1–L5 套件下披露对齐指标</text>
+  <text x="34.0" y="458.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Skild AI营收破1亿美元、收购自动化解决方案提供商｜CEO最新拆解数据飞轮与真实部署账 原文表格自动编译</text>
+</svg>

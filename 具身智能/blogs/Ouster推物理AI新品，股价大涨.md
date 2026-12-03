@@ -25,46 +25,51 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 ## 深度拆解与复核
 
-- ==ZED Box 2 系列是什么（核心定义）==：[Ouster (Stereolabs)](../entities/companies/Ouster%20IR.md) 旗下全资子公司 Stereolabs 于 2026-10-27 推出的工业级机器人边缘计算盒系列，通过双四联 Fakra-Z 原生接入 8 路 GMSL2 摄像头、DB9 专用 SYNC+IO 硬件级帧同步及 ZED SDK 工具链，将多目视觉、Ouster 激光雷达、GNSS/IMU 与端侧推理压入统一硬件，缩短多传感器时间轴联合调试周期。
-- 背景与归属：触发来稿为自媒体《激光雷达老炮儿》（2026-10-28）编译报道，底稿源自美股上市公司 Ouster（Nasdaq: OUST，2026-02-04 以约 3,500 万美元现金加 180 万股收购 Stereolabs）子公司官方新闻稿；内容围绕全栈 Physical AI 叙事放大算力与股价涨幅，服务上市公司资本沟通及「雷达 + 视觉 + 计算盒」套件捆绑放量。
-- 核心实证与边界：新品发布当日推动 OUST 收涨 10.37%（32.79 美元）；本工作台核查官方商城定价与规格，标准款（Jetson Orin NX 8GB/16GB，117/157 TOPS，被动散热、80W 上限）售价 1,799/2,149 美元，面向端侧 VLA 推理的 Max T4000/T5000（Jetson AGX Thor 64 GB/128 GB，1,200/2,070 FP4 TFLOPS，250W 上限、工业主动散热）跃升至 5,999/7,999 美元；产品核心护城河落在 8 路 GMSL2 接口、硬件帧同步与共时间轴数采/AMR 交付套件（算力芯片本身属 NVIDIA 通用方案），而高配版 250W 功耗与近 8,000 美元售价也抬高了中小本体导入门槛。
+### 核心定义、背景归属与实证边界
 
-#### 一、业务切口与核心机制
+- ==ZED Box 2 系列是什么（核心定义）==：由 [Ouster, Inc.](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) 旗下全资子公司 [Stereolabs](https://www.stereolabs.com/store/products/zed-box-2) 推出的工业级嵌入式边缘 AI 计算平台（含 ZED Box 2 与 ZED Box 2 Max 两个子系列），通过定制 NVIDIA Jetson 载板（Orin NX / AGX Thor）、双 Quad Fakra-Z 八路 GMSL2 相机接口、硬件级 SYNC + IO 帧同步总线及预装 ZED SDK，将多目 3D 视觉采集、激光雷达融合与端侧模型推理整合为单机系统，用于消除 AMR、机械臂与人形机器人集成多供应商传感器和算力板卡时的时间失步与驱动碎片化缺口。
+- 背景与归属：产品于 2026 年 10 月 27 日由法国巴黎 Stereolabs（Ouster, Inc., Nasdaq: OUST 全资子公司；工作台本体记录显示 Ouster 于 2026-02-04 以约 3,500 万美元现金加 180 万股完成对 Stereolabs SAS 的收购）发布，联合创始人兼 CTO Edwin Azzam 署名发言；定价与工程规格以 Stereolabs 官方商城产品页为准，底层计算模块（Jetson Orin NX / Jetson AGX Thor）由 NVIDIA 供应，整机原产地标注为法国（COO: FRANCE，HS 编码 8471.50.01）。
+- 核心实证与边界：硬件与商业规格显示，ZED Box 2（Orin NX 8 GB / 16 GB，117 / 157 TOPS）起售价 US\$1,799（选配 16 GB 模组加价 US\$350 即 US\$2,149）并于 2026 年 10 月起发货，ZED Box 2 Max（AGX Thor T4000 64 GB / T5000 128 GB，1,200 / 2,070 FP4 TFLOPS）起售价分别为 US\$5,999 与 US\$7,999 并于 2026 年 11 月底起发货，全系支持 -20°C 至 +50°C 工业温宽与最多 8 路 GMSL2 同步输入。实证边界方面：① 一手新闻稿与商城页面属于产品发布与目录定价材料，未给出端侧运行 VLA 模型的实测帧率（Hz）、FP4 量化精度损失评估或高负载（如 250W 级满载）热稳态降频与噪音实测报告，且官方商城对比表在当前归档快照中截断于载板规格处，Max T4000 / T5000 整机实测重量尚未公开；② 公告未披露采购 NVIDIA Jetson 模块后的单机硬件毛利率、2026Q4 首批预售出货量及任何股价波动或营收指引；③ 一手文本内部存在局部规格口径差异（新闻稿参数表将 ZED Box 2 电源输入标为 10-32V 而商城页面统一标为 9-36 V DC，新闻稿正文泛称 QSFP 提供 4 路 10 GbE 而分机型规格表与商城页面明确 T4000 为 3x 10 GbE / 30 GbE、T5000 为 4x 10 GbE / 40 GbE）。
 
-1. 「五家供应商合一」的系统集成痛点：Stereolabs 联合创始人兼 CTO Edwin Azzam 在官方通稿中指出，随着机器人从试点转向车队规模部署，单机需同时挂接多目视觉与激光雷达；传统方案需要开发团队分别采购相机、工业载板、同步盒、线缆与多套驱动并耗费数周调试时间轴。ZED Box 2 试图在出厂前把 GMSL2 多摄、激光雷达、GNSS/IMU 与车载端侧计算压进同一硬件与 ZED SDK 工具链，实现「插上相机几分钟跑通 360° 感知」。
-2. 硬件同步接口与分级产品矩阵（官方 15,926 字符新闻稿完整参数）：
-   - 多摄与传感器同步总线：全系标配双路四通道 Fakra-Z 接口原生支持 8 路 GMSL2 摄像头（如 4 台 ZED X 双目 + 4 台 ZED X One S 实现 360° 全向感知或工作单元多角度去遮挡），配备 DB9 专用 SYNC+IO 硬件帧同步接口（支持内同步与外触发对齐激光雷达与多设备），另配 2 个 GbE Ethernet 千兆网口、GPIO 数字接口、2 个 HDMI 现场调试口及 USB 3 外接 GNSS 与 IMUs 传感器接口，服务多台 AMRs 与工业工作站协同。
-   - 双档算力与 I/O 分化：标准款 ZED Box 2（尺寸 234.4 × 176.3 × 54.0 mm，微信稿圆整为 55 mm）可选 Jetson Orin NX 8 GB（117 TOPS）或 16 GB（157 TOPS），配 2 个 USB 3.1 Type-A、2 个 CAN（DB9）与 10–32V 供电，主打嵌入式 AMR 与工位常规深度/追踪算法（2026 年 10 月发货）；高端款 ZED Box 2 Max（尺寸扩至 261.5 × 206.5 × 84.8 mm）搭载 NVIDIA Jetson AGX Thor T4000（64 GB 内存、1,200 FP4 TFLOPS、QSFP+ 30 GbE 三路万兆）或 T5000（128 GB 内存、2,070 FP4 TFLOPS、QSFP+ 40 GbE 四路万兆、4 路 CAN FD），扩展 4 个 USB 3.2 Type-A、1 个 Type-C、双 SIM 卡槽（4G/5G）、2 个 3.5 mm 音频口、I2C、UART、4 路 PWM 执行器直控与 9–36V 供电，可选 4 路 GbE PoE+（4× 25W）与双天线 RTK GNSS，瞄准端侧本地运行生成式 VLA 大模型与人形机器人（2026 年 11 月底发货）。
-   - 四类开箱即用行业套件：配合 256 GB / 1 TB / 2 TB NVMe SSD、ZED SDK、ROS 2 与 NVIDIA Isaac ROS，预打包面向 AMR 环绕安全感知、越野重工加固型 GMSL2 + 激光雷达、物理 AI 多传感器同步数采（Physical AI Data Collection），以及人形机器人头躯 360° 感知与遥操作四大套件。
+> 口径与利益披露：本导读依据 Ouster 投资者关系网站发布的商业新闻稿（受 1995 年《私人证券诉讼改革法案》、1933 年《证券法》第 27A 条及 1934 年《证券交易法》第 21E 条安全港条款约束，并援引截至 2025 年 12 月 31 日的 Form 10-K 年报与 Form 10-Q 季报风险提示）及 Stereolabs 官方商城实时页面，存在厂商产品推广、硬件套件捆绑（ZED 相机、Ouster 数字激光雷达与 Jetson 载板）及前瞻性陈述的商业激励偏差。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+### 一、核心机制与关键数据
 
-场景与利益披露：触发来稿为传感器行业自媒体《激光雷达老炮儿》（2026-10-28），内容编译自美股上市公司 Ouster 全资子公司 Stereolabs 2026-10-27 官方新闻稿；文中突出「股价大涨 10%」与高算力规格，服务于上市公司向资本市场强化「激光雷达 + 3D 视觉 + 端侧计算盒」全栈 Physical AI 叙事并带动高毛利传感器/配件捆绑放量。
+#### 1. 算力平台与存储分层：Orin NX 与 AGX Thor 双线覆盖
 
-- ✅ 核查一（股价单日 +10.37%、并购对价与 2026Q3 财报交叉验证，本工作台核查）：经核对公开市场交易与公司披露，2026-10-27 美股交易日 OUST（挂牌交易所确认为 Nasdaq: OUST，此前局部主体文档曾误写 NYSE: OUST）开盘 \$30.72、最高 \$33.06、收报 \$32.79，单日上涨 +10.37%（成交量 308 万股），10-28 收于 \$33.61（+2.50%），直接印证「大涨 10%」并非夸大。同时核实 Ouster 于 2026-02-04 以约 \$35M 现金 + 180 万股普通股（其中 70 万股分 4 年归属）完成收购 Stereolabs SAS（2025 年未经审计营收约 \$1,600 万且 EBITDA 为正）；一周后 2026-11-03 发布的 2026Q3 财报显示 Ouster 单季营收创新高至 \$5,933 万（同比 +50%）、Non-GAAP 毛利率 47%、传感器总出货超 27,000 台套、GAAP 净亏损收窄至 \$1,416 万，表明并购协同已兑现在收入扩张中。
-- ⚠️ 核查二（官方商城实价 1,799–7,999 美元补齐与「157 TOPS vs 2,070 FP4 TFLOPS」跨精度算力陷阱，本工作台核查）：新闻稿与中文微信稿均隐去了单价、功耗上限与散热机制变化。本工作台直采 Stereolabs 官方商城实时规格（[Store Snapshot](https://www.stereolabs.com/store/products/zed-box-2)）查明：ZED Box 2 8GB 起售价 US\$1,799，16GB 升级加价 US\$350 至 US\$2,149（最大功耗 80W / 典型 55W，整机重 2,278 g 含可选风扇，主打被动散热）；而 ZED Box 2 Max 基础配置直接跳涨至 US\$5,999（T4000）与 US\$7,999（T5000），若叠加 2 TB SSD（+\$960）、PoE+（+\$300）与双 RTK GNSS（+\$500），顶配单盒逼近 9,759 美元，且最大直流功耗暴增至 250W（9–36V，含 40–130W USB PD），外壳必须从无风扇被动散热转为工业主动风冷（actively cooled）（官方商城同时标明 Max 工作温度下限扩展至 -25°C，略宽于新闻稿统一的 -20°C 至 +50°C）。更核心的工程纠偏在于：Orin NX 157 TOPS 为 INT8 稀疏算力，而 Thor T5000 的 2,070 TFLOPS 为稀疏 FP4 浮点算力（稠密 FP4 减半，FP8/FP16 更低）——两者分属不同数值精度量纲，直接做 13.2 倍算力除法会高估原生 BF16/FP16 VLA 模型不经量化蒸馏时的真实端侧加速比。
-- ⚠️ 核查三（载体板卡同质化竞争 vs 数采/多传感器硬件同步真壁垒，本工作台推断）：在 [NVIDIA](../entities/companies/NVIDIA.md) Jetson 生态中，研华、Connect Tech 等工业载板商同样提供 Orin/Thor 工控机，核心芯片与基础毛利主要流向 NVIDIA；Ouster/Stereolabs 的差异化切口在「数采级硬件帧同步 + ZED X/Ouster 数字雷达统一时钟线」。对照本库 [Maxinsights](../entities/companies/Maxinsights.md) 自研 MaxSLAM 硬同步（ATE 4.24 mm）与 [Eidon AI](../entities/companies/Eidon%20AI.md) 因外部采集器规格碎裂而停摆的教训，ZED Box 2 直接把「多路 GMSL2 + LiDAR 同步采集套件」产品化卖给数采厂与机器狗/人形本体原型团队，是一笔比纯算力盒子更扎实的硬件生态生意；但大批量商业化人形或 AMR 客户起量后仍倾向定制精简 PCB 域控以砍掉 5,999–7,999 美元成品箱的封装与渠道溢价。
+据 [Ouster 官方新闻稿](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) 与 [ZED Box 2 产品页](https://www.stereolabs.com/store/products/zed-box-2)、[ZED Box 2 Max - T4000 页面](https://www.stereolabs.com/store/products/zed-box-2-max-t4000) 及 [ZED Box 2 Max - T5000 页面](https://www.stereolabs.com/store/products/zed-box-2-max-t5000)，全系分为面向常规感知的被动散热款 ZED Box 2 与面向端侧 VLA（Vision-Language-Action）和生成式 AI 的 ZED Box 2 Max：
 
-| 机型版本与模块 | 官方商城基础售价（美元） | 算力与精度口径（官方标称） | 功耗 / 散热 / 尺寸规格 | 核心接口差异与适用场景 |
-| :--- | :--- | :--- | :--- | :--- |
-| ZED Box 2 8GB (Jetson Orin NX 8GB) | US\$1,799（256 GB SSD 起） | 117 TOPS（INT8 稀疏） | 80W Max / 55W 典型；被动散热（可选风扇）；234.4×176.3×54.0 mm | 8x GMSL2、2x USB 3.1、2x GbE、2x CAN（DB9）、1x SYNC+IO；轻量化 AMR 与工位常规深度视觉 |
-| ZED Box 2 16GB (Jetson Orin NX 16GB) | US\$2,149（+US\$350） | 157 TOPS（INT8 稀疏） | 80W Max / 55W 典型；2,278 g；-20°C 至 +50°C | 同标准款配置（SSD 升 1TB/2TB 需加 \$580/\$880）；多摄融合、目标追踪与神经深度估计 |
-| ZED Box 2 Max T4000 (AGX Thor 64 GB) | US\$5,999 | 1,200 FP4 TFLOPS（稀疏） | 250W Max（9–36V）；主动风冷；261.5×206.5×84.8 mm；-25°C 至 +50°C | 1x QSFP+ 30 GbE（3x 10GbE）、4x USB 3.2 A + Type-C、双 SIM、4x PWM；中等端侧 VLA 与激光雷达融合 |
-| ZED Box 2 Max T5000 (AGX Thor 128 GB) | US\$7,999（顶配选装近 \$9,759） | 2,070 FP4 TFLOPS（稀疏） | 250W Max（主动风冷）；SSD 1TB/2TB 加 \$600/\$960；PoE+ 加 \$300；RTK 加 \$500 | 1x QSFP+ 40 GbE（4x 10GbE）、4x CAN FD；端侧本地生成式基础模型、人形遥操与多传感器数采中心 |
+- ZED Box 2 8GB（SKU `ZBX-810110` / `ZBX-810120` / `ZBX-810130`）：搭载 NVIDIA Jetson Orin NX 8 GB（Super Mode 支持），标称 AI 算力 117 TOPS，配备 6 核 Arm Cortex-A78AE v8.2 64 位 CPU（2 GHz，2x Clusters：4x 256 KB L2 + 2 MB L3 + 4 MB LLC）、1,024 核 NVIDIA Ampere GPU（32 个 Tensor Cores，商城对比表显示 ZED Box 2 运行在 1173 MHz，前代对比栏为 918 MHz）、1x NVDLA v2 深度学习加速器（1230 MHz，对比栏为 614 MHz）及 8 GB 128-bit LPDDR5 内存（带宽 102.4 GB/s）。基础版（256 GB NVMe SSD）定价 US\$1,799。
+- ZED Box 2 16GB（SKU `ZBX-820110` / `ZBX-820120` / `ZBX-820130`）：搭载 NVIDIA Jetson Orin NX 16 GB（Super Mode 支持），标称 AI 算力 157 TOPS（选配加价 US\$350，基础版合 US\$2,149），升级为 8 核 Arm Cortex-A78AE v8.2 64 位 CPU（2 GHz，2x Clusters：4x 256 KB L2 + 2 MB L3 + 4 MB LLC）、1,024 核 NVIDIA Ampere GPU（32 Tensor Cores @ 1173 MHz）、2x NVDLA v2（1230 MHz）及 16 GB 128-bit LPDDR5（102.4 GB/s）。
+- ZED Box 2 Max T4000（SKU `ZBX-710110` 至 `ZBX-711131`）：搭载 NVIDIA Jetson AGX Thor T4000 模组与 64 GB 内存，标称 1,200 FP4 TFLOPS，基础版（256 GB SSD、无 PoE+、无 GNSS）定价 US\$5,999。
+- ZED Box 2 Max T5000（SKU `ZBX-720110` 至 `ZBX-721131`）：搭载 NVIDIA Jetson AGX Thor T5000 模组与 128 GB 内存，标称 2,070 FP4 TFLOPS，基础版定价 US\$7,999。
+- 存储与选配阶梯：全系标配 256 GB NVMe SSD，支持扩展至 1 TB（ZED Box 2 加价 US\$580，Max 系列加价 US\$600）或 2 TB（ZED Box 2 加价 US\$880，Max 系列加价 US\$960）；Max 系列额外提供 4x GbE PoE+（4x 25 W，加价 US\$300）与 GNSS Dual RTK（加价 US\$500，配 2 根 Multiband L1/L2/L5 GNSS 天线）。注意 Orin NX 标称的 117 / 157 TOPS 对应 INT8 算力口径，与 Thor 系列的 1,200 / 2,070 FP4 TFLOPS 精度不同，两者不可直接作同口径倍数换算。
 
-#### 三、赛道横向对比与定位
+#### 2. 8 路 GMSL2 硬件级时间同步与多传感器总线
 
-在具身智能端侧感知与算力集成层，Ouster（Stereolabs）与其他三类产业玩家形成清晰分工与替代张力：
+针对移动机器人与具身采集在多视角场景下的遮挡与时钟漂移问题，ZED Box 2 系列在定制低轮廓载板（Custom Low-Profile Optimized NVIDIA Jetson Carrier Board）上集成以下物理接口机制：
 
-| 玩家类型与代表 | 典型产品定位与核心指标 | 生态与商业变现模式 | 结构优势与长期挤压风险 |
-| :--- | :--- | :--- | :--- |
-| Ouster + Stereolabs（传感+算力一体盒） | ZED Box 2（\$1,799–\$7,999）；REV8 数字激光雷达 + 8 路 GMSL2 双目同步 | 卖多传感硬件套件 + ZED SDK 绑定，2026Q3 营收 \$5,933 万、47% 毛利率 | 解决「多摄+LiDAR」硬件同步与开箱调试痛点，直接承接数采套件与中小 AMR 车队 |
-| NVIDIA 原厂方案与传统工控载板商（Advantech / Connect Tech） | Jetson AGX Thor 原厂开发套件 / 工业载板 | 芯片+SDK（Isaac ROS）生态分发或工控机硬件差价 | 芯片定价与底层驱动权在 NVIDIA 手中，纯载板易同质化、缺乏自有相机与 LiDAR 协同 |
-| 专用数采硬件引擎（[Maxinsights](../entities/companies/Maxinsights.md) MaxSLAM / [Eidon AI](../entities/companies/Eidon%20AI.md) 开源套件） | MaxSLAM 双目+IMU（4.24 mm ATE）或 \$200 BOM 级穿戴套件 | Maxinsights 卖清洗后可用训练工时；Eidon AI 已因商业模式断裂停摆 | ZED Box 2 Max 定位高于轻量化人手采集帽，更适合车载、工位及全身机器人数采台架 |
-| 头部自研域控本体厂（Tesla / Figure） | 自研车载或人形主控域板（集成视觉输入与伺服总线） | 整机量产 BOM 内部消化，跳过第三方工业外盒溢价 | 车队达万台级后必定自研精简定制 PCB，压缩通用 Box 类产品在头部整机厂的渗透空间 |
+- 8 路 GMSL2 相机接入：通过双 Quad Fakra-Z 连接器与随机附带的 2 根 1 分 4 GMSL2 Fakra M-F 线缆，原生接入最多 8 台 GMSL2 相机（或最多 6 台 ZED X One 4K 相机）。用户可混搭 ZED X Stereo Camera（US\$599 起）、ZED X Mini Stereo Camera（US\$549 起）与单目 ZED X One S（US\$380 起），在关键作业区配置双目深度而在辅助视角配置单目相机以实现 360° 无盲区感知。
+- SYNC + IO 硬件帧同步：通过专用 DB9 SYNC + IO 接口提供硬件级时间对齐，支持内部同步信号发生与多设备间外部触发（external trigger），使相机图像、数字激光雷达点云、IMU 与 GNSS 处于同一硬件时钟域。
+- 面向激光雷达与执行器的 I/O 扩展：ZED Box 2 提供 2x GbE Ethernet、2x USB 3.1 Type-A、2x HDMI、2x CAN（DB9）、1x 可配置数字 GPIO、1x USB Type-A 转 Micro-USB Type-B 1.2m 调试线与 2 根 2.4/5 GHz Wi-Fi 天线；ZED Box 2 Max 扩展至 1x QSFP+ 端口（T4000 为 30 GbE 即 3x 10 GbE，T5000 为 40 GbE 即 4x 10 GbE）用于激光雷达与 NVIDIA Holoscan 高带宽接入，并配备 4x CAN FD 总线、4x PWM 输出（直接驱动执行器）、4x USB 3.2 Type-A、1x USB 3.2 Type-C、2x HDMI、1x I2C、1x UART、2x 3.5 mm 音频输入/输出接口以及 2 个用于 4G/5G 模组的 SIM 卡槽（4G/5G 模组、SMA 接口与天线需自行开盖选配安装）。
+
+#### 3. 工业加固散热、供电与统一软件栈
+
+- 结构与热设计：ZED Box 2 机身尺寸 234.4 × 176.3 × 54.0 mm（9.23 × 6.94 × 2.13 in，宣传口径称 55 mm 高度），采用带集成散热片的全黑铝制外壳与无风扇被动散热设计（减少运动部件故障点，另提供 US\$20 选配外置风扇套件）；ZED Box 2 Max 尺寸为 261.5 × 206.5 × 84.8 mm（10.30 × 8.11 × 3.31 in）。全系支持 -20°C 至 +50°C 工作环境及瞬态脉冲、反接与 ESD 静电防护（Max 电源输入为 9-36V DC，ZED Box 2 新闻稿表列 10-32V 而商城页列 9-36 V DC）。
+- 软硬件协同交付：全系预装 ZED SDK（支持神经网络深度估计、空间建图、追踪与目标检测）并跨受支持 JetPack 版本维持驱动维护，原生兼容 ROS 2 与 NVIDIA Isaac ROS；官网同时提供 `.STL` 与 `.STEP` 格式 CAD 模型、Datasheet、Drivers 与分场景整套视觉套件（AMR 与机器人工作单元、越野及重型工业机械、具身基础模型多传感器数据采集、人形机器人头部与躯干 360° 遥操作感知）。
+
+### 横向对比
+
+| 型号 | 核心计算模组 | 标称 AI 算力 | 内存与架构亮点 | 基础存储与选配价差 | 高速网络与关键 I/O | 机身尺寸 | 基础定价与发货 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ZED Box 2 8GB | Jetson Orin NX 8 GB (Super Mode) | 117 TOPS (INT8) | 8 GB LPDDR5 (102.4 GB/s)；6 核 Cortex-A78AE + 1,024 核 Ampere GPU + 1x NVDLA v2 | 256 GB NVMe SSD；1 TB (+US\$580) / 2 TB (+US\$880) | 8x GMSL2、2x GbE、2x CAN、2x USB 3.1、SYNC+IO、GPIO | 234.4 × 176.3 × 54.0 mm | US\$1,799 起（2026-10 起发货，1 周内发出） |
+| ZED Box 2 16GB | Jetson Orin NX 16 GB (Super Mode) | 157 TOPS (INT8) | 16 GB LPDDR5 (102.4 GB/s)；8 核 Cortex-A78AE + 1,024 核 Ampere GPU + 2x NVDLA v2 | 256 GB NVMe SSD；1 TB (+US\$580) / 2 TB (+US\$880) | 同 8GB 版；支持 8 路立体/单目相机混搭与数字激光雷达 | 234.4 × 176.3 × 54.0 mm | US\$2,149 起（基础款 +US\$350，2026-10 起发货） |
+| ZED Box 2 Max T4000 | Jetson AGX Thor T4000 | 1,200 FP4 TFLOPS | 64 GB 内存；面向端侧 VLA 模型与生成式 AI 推理 | 256 GB SSD；1 TB (+US\$600) / 2 TB (+US\$960)；PoE+ (+US\$300)；GNSS RTK (+US\$500) | 8x GMSL2、1x QSFP+ 30 GbE (3x 10 GbE)、2x GbE、4x CAN FD、4x PWM、USB-C | 261.5 × 206.5 × 84.8 mm | US\$5,999 起（2026-11 月底起发货） |
+| ZED Box 2 Max T5000 | Jetson AGX Thor T5000 | 2,070 FP4 TFLOPS | 128 GB 内存；全系最高端侧大模型与多传感器融合规格 | 256 GB SSD；1 TB (+US\$600) / 2 TB (+US\$960)；PoE+ (+US\$300)；GNSS RTK (+US\$500) | 8x GMSL2、1x QSFP+ 40 GbE (4x 10 GbE)、2x GbE、4x CAN FD、4x PWM、USB-C | 261.5 × 206.5 × 84.8 mm | US\$7,999 起（2026-11 月底起发货） |
 
 ### 核心观点
-- ==观点==：==Ouster 借 Stereolabs 推出 ZED Box 2 系列并获股价单日 +10.37% 反馈，本质是把激光雷达单机硬件升级为「多路 GMSL2 立体视觉 + 数字雷达硬件同步 + Jetson Orin/Thor 载板」的标准化边缘感知底座；其在 2026–2027 年最稳健的商业落点并非替已经重度自研域控的头部人形厂供货，而是向工业 AMR、特种越野设备及具身数采实验室出售 1,799–7,999 美元的「五合一开箱同步套件」==。但从 80W 被动散热跳涨至 250W 主动散热与近万美元总配价来看，Thor Max 版在功耗、体积与成本上仍偏重研发原型与大型移动平台，且核心算力毛利与 FP4 生态适配节奏仍受制于 NVIDIA 上游模组。
+
+- ==观点==：本工作台推断，Ouster 在收购 Stereolabs 后推出 ZED Box 2 系列的商业逻辑，是把原本分散在相机厂、激光雷达厂与第三方 Jetson 载板商之间的接入与同步成本收编进自有硬件体系，利用 Thor T4000 / T5000 端侧 VLA 算力阶梯把单台硬件入口价格从 US\$1,799–US\$2,149 拉升至 US\$5,999–US\$7,999，并藉 8 路 GMSL2 与 QSFP+ 40 GbE 同步总线捆绑自家 ZED X 相机及 Ouster 数字激光雷达出货；但由于核心计算模组、JetPack 驱动框架与 Isaac ROS 软件栈均高度依赖 NVIDIA 上游供应与生态演进，Ouster 能否借此沉淀可观的独立计算硬件毛利，还是主要扮演多传感器出货的配套载具，仍取决于 2026 年 11 月底 Max 机型交付后的真实起量规模、高功耗满载下的热稳态实测表现及客户对高单价集成方案的付费接受度。
 
 ---
 

@@ -26,54 +26,60 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 深度拆解与复核
 
-- ==EgoScale 人类数据范式是什么（核心定义）==：佐治亚理工学院助理教授、NVIDIA Research 研究员 [Danfei Xu](../entities/people/Danfei%20Xu.md) 围绕 EgoScale（arXiv:2602.16710）提出，第一视角日常人类视频可直接作为物理世界模型与灵巧操作策略的预训练底座；当前机器人遥操作因丢失毫秒级 System 1 力触微操反射与社交协同，相当于受低通滤波截断后的人类运动信号。
-- 背景与归属：信源为 [Danfei Xu](../entities/people/Danfei%20Xu.md) 的人物专访，对应 Georgia Tech 与 NVIDIA Research 联合团队发布的 EgoScale（arXiv:2602.16710），立场代表高算力大模型研究院的技术路线。
-- 核心实证与边界：在 20,854 小时人类手部视频与仅 4 小时配对机器人遥操数据下，团队测得拟合度达 R^2=0.9983 的对数线性 Scaling Law，将 22 自由度 [Sharpa](../entities/companies/Sharpa.md) 灵巧手 5 项高难度任务成功率由 2% 拉升至 56%；该路径仍卡在接触前最后 1–2 牛顿触觉反馈与逆动力学缺口，且目前行业内 50–60 家人类数采初创公司正面临低质量供给过剩与高频高精度清洗工具短缺的结构性竞争。
+### 核心定义、背景归属与实证边界
 
-#### 一、业务切口与核心机制
+- ==EgoScale 是什么（核心定义）==：由 NVIDIA GEAR 团队联合 University of California, Berkeley 与 University of Maryland 提出的跨具身灵巧操作（Dexterous Manipulation）迁移框架，将 20,854 小时第一视角人类操作视频（Diverse Egocentric Human Data）统一映射至相对腕部 SE(3) 运动与 22-DoF Sharpa 灵巧手关节动作空间，通过「大规模人类视频预训练 + 轻量人机对齐中训（Human-Robot Mid-Training Data）」把人类日常行为转化为可预测缩放的机器人运动先验，以此突破高自由度灵巧手遥操作样本匮乏的瓶颈。
+- 背景与归属：已归档一手原文为研究论文 [EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data](https://arxiv.org/abs/2602.16710)（[NVIDIA 项目主页](https://research.nvidia.com/labs/gear/egoscale/)，2026 年 2 月 18 日提交 arXiv）；共同第一作者为 Ruijie Zheng、Dantong Niu（NVIDIA、UC Berkeley）与 Yuqi Xie（NVIDIA），项目负责人（Project Lead）为 Yuke Zhu、Danfei Xu 与 Linxi Fan（均隶属 NVIDIA），合作作者包含 Trevor Darrell、Letian Fu（UC Berkeley）、Jing Wang、Mengda Xu、Yunfan Jiang、Fernando Castañeda、Fengyuan Hu、You Liang Tan 及 Furong Huang（University of Maryland）。
+- 核心实证与边界：在 Galaxea R1Pro 双 7-DoF 机械臂配 22-DoF Sharpa Wave 灵巧手的五项高灵巧任务（Highly Dexterous Tasks）上，Human Pretrain + Midtrain 取得 0.83 平均任务完成分（Task Completion Score）与 56% 平均绝对成功率，较无预训练基线（0.24 / 2%）分别绝对提升 59 个百分点（论文正文中表述为超 55%）与 54 个百分点；在仅 1 条真机示教（辅以每物体 100 条对齐人类示教）的 1-shot 泛化（One-Shot Generalization）设定下，折衬衫（Fold Shirt）与拧瓶盖分别实现 88% 与 55% 成功率；跨构型迁移至配备 7-DoF 三指手的 Unitree G1 两项任务时，绝对成功率均比无人类预训练基线高出超 30%。实证边界包括：① Scaling 曲线仅观测至 20k 小时且依赖 256 块 GB200 GPUs 预训练与 50 小时对齐人机中训（单独人类预训练在五项任务上的平均成功率为 38%，低于叠加中训后的 56%）；② 1-shot 适应仍额外使用每物体 100 条对齐人类轨迹，尚非纯无额外示教的零样本迁移；③ R1Pro 真机评测固定了底盘与躯干并采用图像叠加（image-overlay）辅助初始摆位，每个方法训练 2 个随机种子、多数任务每检查点测 10 次（拧瓶盖按 4 种瓶型测试，第 3.1 节记为每瓶 4 次共 16 次、附录 B 记为 12 次），暂未验证移动全身长程及强接触工业装配场景；④ Danfei Xu 于 2026 年 2 月 26 日在 X 平台发布的长文受登录墙阻断未归档开放全文，工作区亦未收录独立专访逐字原件，本拆解严格依据已归档论文原文展开。
 
-这篇访谈录对应 [Danfei Xu](../entities/people/Danfei%20Xu.md) 于 2026-02-26 在 X 发表长文《To Summon a Sensorimotor Ghost》并联合 [Ruijie Zheng](../entities/people/Ruijie%20Zheng.md)、[Yuke Zhu](../entities/people/Yuke%20Zhu.md)、Linxi Fan（[Jim Fan](../entities/people/Jim%20Fan.md)）、[Trevor Darrell](../entities/people/Trevor%20Darrell.md) 等发布 EgoScale 论文后的深度系统梳理，将人类第一视角多模态数据（结合过往 EgoMimic、EgoBridge、InMimic 与行业 UMI 实践）拆成四个核心齿轮：
+> 口径与利益披露：该研究署名与版权归属 NVIDIA，架构沿用团队自研的 GR00T N1 路线并在 NVIDIA GB200 集群完成大规模训练，发布方具有验证自家硬件算力需求与基础模型技术路线的第一方激励；文中全部量化结果均出自作者自建真机评测集，尚未经第三方独立实验室在低算力条件下的复现审计。
 
-1. 人类大脑行为克隆（Sensorimotor Ghost）与两阶段人类—机器人迁移：针对当前大语言模型（LLM）与视觉语言模型（VLM）充当机械臂高层“权宜性 System 2（makeshift System 2）”却普遍欠缺非语言物理常识的困境，EgoScale 在 Stage I 直接使用 20,854 小时 @ 30 FPS 第一视角人类视频（涵盖 9,869 个场景、6,015 项任务与 43,237 类物体）外加 829 小时 Apple Vision Pro EgoDex 桌面视频做无标定行为预测预训练（256 张 GB200，100K 步，batch=8,192）。核心迁移通过 CasADi/IPOPT 逆运动学将 21 个三维人手关键点精确重映射到 22 自由度 Sharpa Wave 灵巧手关节角空间，并结合相对 SE(3) 腕部增量 ΔW_t 构建可跨本体对齐的动作语义空间（对比单指尖 SE(3) 或纯腕部 6-DoF 在卡纸分拣、夹持与拧盖中的明显优势）。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.2 · Figure 1: EgoScale: Two-stage human-to-robot learning framework. A flow-based Vision…](assets/auto_pdf_6b994c42_fig1.webp)
+![原论文 p.4 · Figure 2: Human Data Collection and Model Architecture. (Left) Aligned human-robot mi…](assets/auto_pdf_6b994c42_fig2.webp)
+![原论文 p.6 · Figure 3: Post-Training Evaluation Tasks. Five dexterous manipulation tasks used to e…](assets/auto_pdf_6b994c42_fig3.webp)
+![原论文 p.7 · Figure 4: Main Experimental Results. Comparison of Human Pre-train + Mid-Training, Hu…](assets/auto_pdf_6b994c42_fig4.webp)
+![原论文 p.8 · Figure 5: Scaling behavior of human pretraining. Left: Human validation loss versus t…](assets/auto_pdf_6b994c42_fig5.webp)
+![原论文 p.9 · Figure 6: Aligned mid-training enables emergent one-shot transfer. During post-traini…](assets/auto_pdf_6b994c42_fig6.webp)
+![原论文 p.10 · Figure 7: Mid-training enables cross-embodiment generalization to G1 Tasks. Integrat…](assets/auto_pdf_6b994c42_fig7.webp)
+![原论文 p.10 · Figure 8: Task completion score across tasks for different human pretraining action…](assets/auto_pdf_6b994c42_fig8.webp)
+![原论文 p.13 · Figure 9: Visualization of the robot system setups on the Galaxea R1 Pro and Unitree…](assets/auto_pdf_6b994c42_fig9.webp)
+<!-- primary-visual-gallery:end -->
 
-2. Stage II 极窄高配对齐（Aligned Mid-training）与单次适配（One-shot Adaptation）：为弥合日常人类视角与机器人机载视角的构型裂痕，Stage II 在 344 个桌面任务上收集 50 小时 HTC Vive + Manus 25 关节手套 + 头部与双腕相机的高同步对齐人类操作数据，并仅配比 4 小时 [星海图（Galaxea AI）](../entities/companies/%E6%98%9F%E6%B5%B7%E5%9B%BE%EF%BC%88Galaxea%20AI%EF%BC%89.md) R1 Pro + Sharpa 双灵巧手遥操作数据进行 50K 步混合中训（冻结 VLM），最后在 Stage III 微调 10K 步。借助这一锚点，“100 条对齐人类示教 + 仅 1 条真机示教”即可直接解锁新技能（One-shot 叠衬衫成功率达 88%，未知矿泉水瓶拧盖达 55%）。
+### 一、核心机制与关键数据
 
-3. 硬件采集形态与世界模型边界：访谈把视角对齐指向正在成型的硬件标配（如 Meta Reality Labs 推出的 Project Aria Gen 2，配备 170°–190° 广角 5 相机、热膨胀在线标定与 Visual-Inertial Odometry 96% SLAM 精度），同时对比 [NVIDIA](../entities/companies/NVIDIA.md) 内部同期的 DreamDojo、DreamZero 与机器人大模型（EMMA、Vision-Language-Action Models）。[Danfei Xu](../entities/people/Danfei%20Xu.md) 直言当前视频生成式世界模型在“抽象层级多尺度调度”上仍卡壳——可以渲染逼真的宏观场景演进，却在接触前的最后几厘米与 1–2 牛顿捏合力边界产生幻觉，仍需高频感知动作回路与力控补偿。
+#### 1. 两阶段数据解耦：20,854 小时在野覆盖与 54 小时物理对齐
 
-#### 二、核心数据核查、口径纠偏与工程边界
+- Stage I 大规模第一视角人类预训练数据（Egocentric Human Pretraining Data）：汇总 20,854 小时（20,854 Hours Human Videos）30 FPS 第一视角 RGB 人类操作视频（规模超此前人机迁移研究 20 倍以上），主体为覆盖家庭、工业、零售与教育等场景的在野（in-the-wild）录像，累计涵盖 9,869 个场景、6,015 项任务与 43,237 类物体。附录 C.2 对超 50 小时类别的分布统计显示，零售与消费品（Retail and Consumer Goods）占比 20.1%、时尚（Fashion）11.8%、维修服务（Repair Services）11.5%、食品与饮料（Food and Beverage）11.5%、家居（Home）9.5%、建筑与五金（Construction and Hardware）7.7%、食品加工 6.7%、印刷与设计 4.4%，高频动作包括叠衣、擦鞋、种植物、熨烫、装盒与插花。视频经现成 SLAM 与手部姿态估计流水线提取相机位姿与手部轨迹；为对冲在野感知噪声，额外混入 829 小时使用 Apple Vision Pro 采集的高精度 [EgoDex](https://arxiv.org/abs/2505.11709) 数据（含 194 项桌面日常操作任务）。
+- Stage II 轻量人机对齐中训数据（Aligned Play Data）：针对预训练数据与机器人传感器/运动学失配问题，构建包含 344 项桌面操作任务的对齐数据集——每项任务约 30 条人类轨迹与 5 条遥操作机器人轨迹，合计仅约 50 小时人类数据与 4 小时机器人数据。人类示教与 Galaxea R1Pro 机器人采用同构数据采集栈（Egocentric Human Data Collection）：1 颗头戴 OAK-D-Wide 相机提供第一视角、2 颗安装于双腕内侧面向掌心的 OAK-1-Wide 相机捕捉近距手物交互，并同步使用遥操作同款 Vive 腕部追踪器与 Manus 手套（记录 25 个手部关节变换）以实现感知与动作空间直接对齐。
 
-场景与利益披露：本访谈系学术与大厂研究院联合负责人（Georgia Tech / NVIDIA GEAR）在论文高光发布期的个人反思总结；其中 EgoScale 的算力投入高达 256 张 GB200、Stage I 100K 步，属于极重算力栈路线，与初创公司轻资产数采叙事存在根本预算维度差异。
+#### 2. 动作空间设计、GR00T N1 架构与三阶段训练配方
 
-| 核查项目 | 访谈或博客主张 | EgoScale 论文原文细节（arXiv:2602.16710v1） | 本工作台核查判定 |
-| --- | --- | --- | --- |
-| 万小时人类视频 Scaling Law 表现 | 数据量跨越几个数量级后，损失与成功率呈现清晰可预期的缩放律 | Fig 5：在 1k 到 20k 小时区间损失符合 L = 0.024 - 0.003 * ln(D)（R^2=0.9983）；任务完成分从 0.30（1k）、0.45（2k）、0.48（4k）、0.57（10k）单调升至 0.71（20k） | ✅ 论文定标扎实（但需注意“单调上升”是在搭配 Stage II 高同构对齐中训后测得） |
-| 灵巧手 5 项高难度真机提升 | 无遥操先验几乎无法胜任复杂操作，接入万小时人类先验后提升显著 | Table 1（R1 Pro + 22-DoF Sharpa 手，每项 100 条机器示教、叠衣 20 条）：无预训练仅 2% 成功率 / 0.24 完成分；Pretrain+Midtrain 达 56%（+54 个百分点）/ 0.83（全任务完成分提升超 55%，单项叠衣 50%、插卡 65%、钳夹 65%、旋瓶 59%、注射器 42%） | ✅ 真机实测数据严谨（并成功迁移至 Unitree G1 三指手取得 >30% 绝对成功率增幅） |
-| 20,854 小时原始语料构成 | 多样化真实世界第一视角人类生活与工作视频 | 附录 C.2 披露商业工作流主导的分布：零售消费品 20.1%、时尚服饰 11.8%、维修服务 11.5%、餐饮食品 11.5%、居家 9.5%、建筑五金 7.7%、食品加工 6.7%、印刷设计 4.4% | ⚠️ 商业任务分布与工业标准精密装配存在显著场景偏差（缺乏重型线束/微小电子接插件高精标定） |
-| X 长文独立全文与复现 | 对“To Summon a Sensorimotor Ghost”理论延展完整转述 | 该 X 平台长文（2026-02-26）因登录墙限制，未获开放 HTTP 完整正文快照 | ⚠️ 部分引用依赖访谈内译文转述，非独立原站归档 |
+- 统一相对腕部运动（Wrist-level Arm Motion）与 22-DoF 关节重定向（Hand Articulation / Action Representation）：为消除头戴相机全局位移的影响，团队将相机至世界坐标系变换 T^t_{w←c} ∈ SE(3) 与腕部关键点变换 H^t_{c,1} 合成世界系腕部轨迹 W^t_w，并定义为动作块内的相对末端执行器（EEF）增量 ΔW_t = (W^0_w)^(-1) W^t_w。手指控制层面，通过基于 URDF 正向运动学与关节限位的非线性规划（CasADi + IPOPT 求解，前一帧热启动并辅以一阶指数滤波降抖）将 21 个人手关键点（表示成 25 个带三维位置与四元数姿态的关键点）重定向至 Sharpa 22-DoF 灵巧手关节空间。
+- 手部动作空间设计消融（Hand Action Space Design，第 3.6 节图 8）：对比 Wrist Only（仅腕部运动）、Fingertip（预测腕部与指尖 SE(3) 轨迹后经 MLP 映射至机器人关节）与 Full（Retargeted Joints，22-DoF 重定向关节空间），在 Card Sorting、Tong Fruit Transfer 与 Bottle Cap Unscrewing 三项任务的 Completion Score 上，Full 分别达到 0.74、0.79、0.76，全面领先 Wrist Only（0.24、0.56、0.26）与 Fingertip（0.17、0.55、0.61）。论文指出，丢失手指动作会导致过早闭合或抓取力不足，而指尖 SE(3) 的微小位姿误差经映射后会放大为非物理关节构型，导致高接触敏感任务丢手。
+- Flow-based VLA 架构与三阶段训练配方（EgoScale Model Architecture / Effective Human-to-Robot Transfer Recipe）：模型遵循 [GR00T N1](https://arxiv.org/abs/2503.14734) 架构，以预训练 VLM 编码图文观测，由 DiT Action Expert 通过 Flow Matching 目标预测未来动作块；人类数据缺失本体状态 q_t 时以可学习占位符 Token 填充，跨构型手部动作适配（Hand Action Adaptation）则在输入/输出接口挂载轻量 MLP 适配器。训练全程分三步：Stage I 在 20K 小时数据上用 256 块 GB200 GPUs 训练 100K 步（全局 Batch Size 8,192、学习率 5×10^-5，全参数解冻）；Stage II 在对齐数据集训练 50K 步（Batch Size 2,048、学习率 3×10^-5，冻结 VLM 骨干、仅更新视觉编码器与 DiT 动作专家）；Stage III 针对下游任务微调 10K 步（Batch Size 512、学习率 3×10^-5，若前置已执行中训则继续冻结视觉编码器）。
 
-本工作台核查还发现了两处决定 Egocentric Human Data 赛道估值的关键张力：
+#### 3. 实验结果（Experimental Results）：对数线性 Scaling Law、One-Shot 适应与 Unitree G1 迁移
 
-1. ❌ 对数线性增长与后期工作 [Ego4WAM](Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md) 的负迁移反证存在口径边界：工作台同期追踪的 [Ego4WAM](Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md) 指出强扩长尾杂项任务可能拉低精准度，而 EgoScale 之所以在 2 万小时保持单调收益，关键在于它并非“裸跑人类视频”——一旦在 5 项评测上剥离 Stage II 高同步对齐中训，纯预训练的成功率立马从 56% 跌回 38%；且 One-shot 88% 折叠表现仍附带了 100 条同任务对齐人类视频作为上下文诱导。
-2. ⚠️ “数采产能过剩但需求并未真实爆发”的产业预警：访谈中 Danfei Xu 敏锐指出 2026 年已有 50–60 家人类数采初创公司入场，如同早期自动驾驶的原始路采——仅有粗颗粒 RGB 视频在缺乏稳定手部 3D 真值、SLAM 与高精度可微逆动力学（效果驱动重定向）的前提下，并不能直接转化成 VLA/WAM 买家的可购买资产。
+- 人类数据规模对数线性律（Data Pretraining Scaling Laws）：隔离 Stage II 中训、将 Data Amount 为 1k、2k、4k、10k、20k 小时的预训练检查点直接微调后，2,000 条留出人类视频验证集的动作 MSE 损失（Human Validation Loss）与数据小时数 D 呈近乎完美的对数线性关系：L = 0.024 - 0.003 · ln(D)（R² = 0.9983）；1k–2k 小时在训练后期出现早期过拟合，而 10k–20k 小时单调收敛。该离线损失直接映射真机表现——五项灵巧任务平均 Completion Score 从 1k 小时的 0.30 单调升至 2k 的 0.45、4k 的 0.48、10k 的 0.57 与 20k 的 0.71，在已测区间内未见饱和。
+- One-Shot 泛化与跨构型（Cross-Embodiment）迁移：在未出现于中训数据的 Fold Shirt 与 Unscrewing Water Bottles（3 种不同几何规格水瓶）任务上，仅提供 1 条真机示教及每物体 100 条对齐人类示教，Pretrain + Midtrain 分别取得 88% 与 55% 成功率，而省略预训练或中训的对照模型均无法完成该 1-shot 迁移。在运动学差异巨大的 Unitree G1（臂展更短、配 7-DoF 三指手，下肢由 [Homie](https://arxiv.org/abs/2502.13013) 策略控制平衡）上评估 Pen in Bin 与 Dish Handover in Rack 两项任务，混入少量 G1 对齐玩耍数据中训后，人类预训练模型在两项任务上均比仅使用同批 G1 数据从头训练的模型取得超 30% 的绝对成功率提升。
 
-#### 三、赛道横向对比与定位
+### 横向对比
 
-在工作台收录的千万小时人类第一视角数据与世界动作模型（WAM）演进图谱中，EgoScale 处于由轻量化 UMI 过渡到超大规模 [GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 与商业 SLAM 数据商竞争的枢纽位置：
+下表汇总 Galaxea R1Pro（7-DoF 双臂 + 22-DoF Sharpa Wave 灵巧手）在五项高精度操作任务上的对比数据（数据源自论文 Figure 4；其中 Shirt Rolling 用 20 条真机示教，其余四项各用 100 条真机示教；括号外为 Task Completion Score，括号内为任务绝对成功率）：
 
-| 方案或机构 | 人类数据规模与采集载体 | 人机对齐与重映射核心 | 已验证效果或商业交付边界 | 行业启发与核心瓶颈 |
-| --- | --- | --- | --- | --- |
-| [专访Danfei Xu：人类数据是伪装成另一种形式的机器人数据](%E4%B8%93%E8%AE%BFDanfei%20Xu%EF%BC%9A%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E6%98%AF%E4%BC%AA%E8%A3%85%E6%88%90%E5%8F%A6%E4%B8%80%E7%A7%8D%E5%BD%A2%E5%BC%8F%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md) (EgoScale) | 20,854h 商业第一视角 + 829h EgoDex + 50h Vive/Manus 对齐 | 21 关键点转 22-DoF Sharpa 关节角 + ΔSE(3) + 4h 遥操中训 | 5 项桌面灵巧手任务均值 56% 成功率（vs 零预训练 2%） | 验证规模 Scaling Law，但依赖 256 GB200 算力且缺力觉反射 |
-| [GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) | 402,000h 人类视频（含 10 万小时开源示范） | X-Adapt 跨形态潜空间世界—动作模型 | 把万小时预训练直接推高至几十万小时级商业标准 | 对齐复杂度剧增，普通高校及中小数采商无力承接同体量算力 |
-| [EgoWild2Dex](EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md) | 开放非受控野外人类手部互动视频 | 无专用手套/昂贵头显条件下的泛化指尖与语义对齐 | 面向纯荒野低成本人类视频向灵巧手的直接抽取 | 解决低成本输入噪声，但在精密捏合阈值上尚不及高精度标定数据 |
-| [Maxinsights Egocentric Data](Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md) / [Eidon AI Post-Mortem](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md) | 头戴双目/多目设备与毫米级 MaxSLAM 商业产线 | 商业标准化 3D 手部标注与 SLAM 轨迹 | 验证数采商业模式极度依赖下游大厂采购预算与复购认证 | 纯卖原始小时数毛利压缩，必须向“效果可验真”端到端管线转型 |
+| 评估任务 / 指标 | No Pretrain（从头训练） | Midtrain Only（仅 50h 人+4h 机中训） | Human Pretrain（20,854h 裸人类预训练） | Human Pretrain + Midtrain（完整 EgoScale） |
+| :--- | :--- | :--- | :--- | :--- |
+| Task I: Shirt Rolling（折叠卷衣入篮） | 0.40（5%） | 0.55（20%） | 0.83（40%） | 0.90（50%） |
+| Task II: Card Sorting（单张搓牌分色插槽） | 0.14（0%） | 0.54（50%） | 0.74（70%） | 0.87（65%） |
+| Task III: Tong Fruit Transfer（取夹子夹水果入篮） | 0.35（5%） | 0.85（60%） | 0.79（45%） | 0.87（65%） |
+| Task IV: Bottle Cap Unscrewing（多尺寸瓶盖连续拧开） | 0.18（0%） | 0.51（10%） | 0.63（21%） | 0.82（59%） |
+| Task V: Syringe Liquid Transfer（注射器抽液注入丢弃） | 0.16（0%） | 0.23（0%） | 0.53（17%） | 0.70（42%） |
+| 五项任务平均值（Average） | 0.24（2%） | 0.53（28%） | 0.71（38%） | 0.83（56%） |
 
 ### 核心观点
 
-![原论文 p.2 · Figure 1: EgoScale: Two-stage human-to-robot learning framework. A flow-based Vision…](assets/auto_pdf_6b994c42_fig1.png)
-
-![原论文 p.4 · Figure 2: Human Data Collection and Model Architecture. (Left) Aligned human-robot mi…](assets/auto_pdf_6b994c42_fig2.png)
-
-- ==观点==：第一视角人类数据的护城河正在从“雇佣人力拍摄更多单目小时数”转向“能够同时交付高精度 3D 手姿 / SLAM 空间标定、低成本对齐中训（Aligned Mid-training）以及力觉或触觉伪标签的数据编译基础设施”；缺乏稳定下游大厂算力验证能力的纯初创“人类拍摄外包商”将在 2026–2027 年快速出清。
+- ==观点==：本工作台推断，EgoScale 用实测曲线确立了「大规模第一视角人类视频 + 轻量对齐中训」在灵巧操作上的工程可行性——人类数据作为可扩展的运动先验（20,854 小时确立手物交互结构）与 54 小时对齐数据（完成传感与执行器锚定）形成强互补，使 7-DoF 三指手等异构平台也能共享同源表征；但当前 56% 的平均真机成功率、256 块 GB200 GPUs 的预训练门槛以及 1-shot 任务对百条对齐人类视频的依赖，说明该范式距离无需特定任务数据即可稳定交付高节拍工业产线仍有明显间隙，后续突破点在于降低对齐数据依赖并将触觉/力控信号纳入统一表征。
 
 ---
 

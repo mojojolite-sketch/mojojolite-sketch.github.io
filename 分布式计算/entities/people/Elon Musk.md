@@ -105,7 +105,7 @@
 
 关联文章：[《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》](../../blogs/%E7%AE%97%E5%8A%9B%E6%9A%B4%E7%A0%8D90%25%EF%BC%81%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%94%A8200%E7%B1%B3%E5%85%89%E7%BA%A4%E8%B7%91%E9%80%9A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%EF%BC%8C%E7%A1%AC%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AB%9F%E8%AE%A9AI%E6%9B%B4%E8%81%AA%E6%98%8E.md)
 
-> 追查结论摘要：核心结论：东京大学与 NTT 论文（Nature Computational Science, 10.1038/s43588-026-01075-w）是用 200 m 光纤延迟环做模拟非线性特征映射计算（靠器件正弦失真与制造公差升维，仅在小规模基准省去最高 90% 数字矩阵乘加 FLOPs，墙插电费仍受 60 Gbaud 光电转换与 4-bit 有效精度锁死）；而用户记忆中 John Carmack 与 Elon Musk（2026-02-07） 讨论并由乌普萨拉大学（arX…
+> 追查结论摘要：光纤光电物理深度学习与在途延迟线存储是什么（核心定义）：两条以光学传播物理替代传统电子计算与存储的路径，其一是东京大学与 NTT 提出的 SS-DFA（State-Skipping Direct Feedback Alignment）加 Single-Map 光电延迟环物理神经网络框架（在 200 米单模光纤内利用光脉冲非线性动力学直接执行前向与反向替代训练，免除步进状态测量与 O(N^2) 矩阵乘加），其二是乌普萨拉大学与 John Carmack / Elon Musk …
 
 ### 💬 追问与核查：《@Greg01000111 (Greg)：He has. Multiple …》
 
@@ -121,7 +121,7 @@
 
 关联文章：[《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据中心债的价格》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)
 
-> 追查结论摘要：机构全称：荷兰国际集团（ING Groep N.V.，NYSE: ING / Euronext: INGA），总部位于阿姆斯特丹，总资产超 1 万亿欧元，是欧洲系统重要性银行（G-SIB）之一。
+> 追查结论摘要：ING 数据中心贷款 BWIC 拍卖与 Stargate 能源基建信用重定价是什么（核心定义）：指欧洲项目融资银行 ING Groep N.V. 通过竞争性报价拍卖（BWIC）机制在二级市场公开剥离约 \$500M 纯数据中心银团及项目贷款（含 Stargate 旗舰园区 Project Jupiter 的 \$25M 信贷切片），在天然气支线审批滞后触发租户 Oracle 不可抗力（Force Majeure）通知及软银燃气轮机订单违约争议的背景下，成为华尔街银行与私募信贷机构…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

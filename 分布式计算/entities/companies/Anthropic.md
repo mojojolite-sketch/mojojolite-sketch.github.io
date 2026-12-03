@@ -126,7 +126,7 @@
 
 关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
-> 追查结论摘要：来源：Anthropic, PBC Form S-1/A 招股说明书（2026-11-02 提交 SEC，拟定代码 ANT） · Financial Times：《Anthropic strikes \$3.4bn deal to generate gas-fired power for data centres》（2026-11-08） · Caterpillar / OnePWR Solutions / Vero3 500 MW 战略合作公告（2026-03） · Doos…
+> 追查结论摘要：Anthropic 1.7 GW 燃机排产槽位承接与 AI 算力自建电力架构（核心定义）：Anthropic 通过直接受让开发商 OnePWR Solutions 在卡特彼勒（Caterpillar）预锁定的 1.7 GW 重型燃气发电设备排产槽位与 EPC 安装权，在不并购开发商实体的前提下绕过 2029–2030 年的设备交付排队与中间商融资瓶颈，与 xAI 分级采购移动/H 级/航改燃机、Alphabet 整平台收购 Intersect Power 共同构成 AI 算力…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

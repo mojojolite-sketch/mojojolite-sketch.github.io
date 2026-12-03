@@ -24,113 +24,70 @@ topic_confidence: 0.9577
 
 ## 深度拆解与复核
 
-- ==核心定义==：SEC Form 13F-HR 是美国证券交易委员会要求资产管理规模达 1 亿美元以上的机构投资管理人按季披露其季末美股多头普通股、ADR、ETF 及交易所挂牌看涨/看跌期权名义头寸的法定持仓申报表；本条目对应 [Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) LLC（CIK 0001536411）于 2026-11-16 披露的 2026 年第三季度（截至 2026-09-30）持仓报告，触发来源 `SOPHIE Daddy Quant Blog` 为外部二级量化分析博客，已降格为 `trigger_source`。
-- 背景与归属：申报主体为 Stanley Druckenmiller 创立并掌舵的家族办公室 Duquesne Family Office LLC（总法律顾问 Sue Meng 于 2026-11-16 签署，Accession No. `0001536411-26-000011`）。触发稿发布于 `SOPHIE Daddy Quant Blog`（2026-11-18），在转述 13F 数据的同时混入了估算成本价、11 月市场回顾、以及归因于 Stanley Druckenmiller 与前美联储/财政部人脉的宏观叙事；本工作台以 SEC EDGAR 原始 XML 申报文件为准绳进行逐行穿透核验，并与库内此前已归档的 [Duquesne Q3 2026 13F & Hyperliquid 复核](Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md) 及 [德鲁肯米勒 2026.11 深度访谈导读](%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md) 交叉对账。
-- 核心实证与边界：直接解析 SEC EDGAR 2026 Q3 `form13f_20260930.xml` 与 Q2 `form13f_20260630.xml`（2026-08-14 提交）证实：Q3 13F 申报共 65 行（61 个 CUSIP、60 家独立发行人），封面 `tableValueTotal` 为 \$4,470,866k（明细逐行求和 \$4,470,867k，即 \$4.471B），较 Q2 的 95 行 / \$5,210,860k（明细求和 \$5,210,856k）环比下降 -14.20%（-\$739,989k）；降仓几乎全部来自看涨期权名义市值削减 -62.41%（\$856,636k 降至 \$321,994k），普通股持仓仅微降 -4.72%（\$4,354,220k 至 \$4,148,873k），Put 期权在两季均为 \$0；发行人口径 HHI 集中度由 0.0493 跳升至 0.1110，前十大发行人占比达 70.66%（\$3,159,045k）。法定边界在于：Form 13F-HR 存在 47 天滞后（09-30 截点至 11-16 披露），且完全不包含空头仓位、美债及利率期货、外汇/铜等大宗期货、非美本土交易所直持股票、私募股权（如 10-29 披露的 [Trade[XYZ]](../entities/companies/Trade%5BXYZ%5D.md) 入股）以及期权具体行权价、到期日与实际权利金成本；对照 Druckenmiller 于 2026-11-17 公开访谈所述「当下权益净敞口几乎归平（not playing）、做空铜并持有小额美元多头」，绝不可将 09-30 的多头快照等价为 11 月中下旬实时仓位。
-- 口径与利益：触发源 `SOPHIE Daddy Quant Blog` 属于公开财经量化博客，无托管或承销利益披露，但其正文将可核实的 SEC 13F 变动与第三方网站估算的「平均买入成本（如 TSM ~\$229.14、NTRA ~\$123.30）、3 年累计 +223% / 年化 47.8% 13F 模拟回报、72% LTM 换手率」及 11 月宏观行情拼接呈现；此外，Duquesne 在 10-29 公开站台 [Trade[XYZ]](../entities/companies/Trade%5BXYZ%5D.md)（与 [Intercontinental Exchange (ICE)](../entities/companies/Intercontinental%20Exchange%20%28ICE%29.md) 合作）时同时持有上市公司 `PURR`（2,941,500 股）与私募股权，存在直接持仓利益关联。
+### 核心定义、背景归属与实证边界
 
-### 一、SEC EDGAR Q2 vs Q3 2026 13F-HR 全盘结构核查
+- ==Duquesne Family Office LLC 2026 年 Q3 Form 13F-HR 是什么（核心定义）==：美国证监会（SEC EDGAR）体系下的季度法定持仓披露原件（[Form 13F-HR 原件索引](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html)），用于逐行记录 Duquesne Family Office LLC 截至 2026-09-30 在美股公开市场持有的普通股、ADR、ETF 及交易所挂牌看涨/看跌期权名义市值，并作为与 Q2 2026 季末截面（Period Ended 2026-06-30）进行结构对比的直接定量依据。
+- 背景与归属：申报主体为 Duquesne Family Office LLC（CIK 0001536411，Form 13F File Number 028-14660，注册地址 40 West 57th Street, 25th Floor, New York, NY 10019），工作台实体锚点显示其由 Stanley Druckenmiller 创立并担任 Founder & Chairman；本次 Q3 2026 申报文件由 General Counsel Sue Meng 于 2026-11-16 签署并提交（Accession No. 0001536411-26-000011），对比基准 Q2 2026 申报由同主体于 2026-08-14 提交（Accession No. 0001536411-26-000006）。
+- 核心实证与边界：本工作台核查显示，Q3 2026 组合总条目（tableEntryTotal）由 Q2 的 95 笔缩减至 65 笔（覆盖 60 家发行人），Summary Page 总披露市值（tableValueTotal）由 \$5,210,860 thousand（逐行合计 \$5,210,856k）降至 \$4,470,866 thousand（逐行合计 \$4,470,867k，环比下降 \$739,994k 或 14.20%）；其中正股/ADR/ETF（SHARES）市值由 \$4,354,220k 小幅回落至 \$4,148,873k（-4.72%），看涨期权名义市值（Call Notional Value）由 \$856,636k 压缩至 \$321,994k（-62.41%），Put Value 两期均为 \$0k。披露边界方面，SEC Form 13F-HR 法定仅覆盖季末美股多头股票、ADR/ETF 及上市期权名义市值，不披露空头头寸、美债及利率期货、外汇/商品期货、非美本土直持股票、私募股权（如工作台锚点记录的 Stanley Druckenmiller 于 2026-10-29 参与的 Trade[XYZ] 私募股权投资），亦不包含期权行权价、到期日、权利金成本及季内建仓或清仓均价。
 
-| 报告维度（SEC XML 法定口径） | 2026 Q2 (`0001536411-26-000006`) | 2026 Q3 (`0001536411-26-000011`) | 环比变动与本工作台核查 |
+> 口径与利益披露：本解读唯一依据 SEC EDGAR 公开法定申报原件 Duquesne Family Office LLC Form 13F-HR 及工作台已验证实体关系档案；13F 申报存在季末后最多 45 天滞后（本件截至 2026-09-30、提交于 2026-11-16），仅反映申报机构管理人视角下的美国受监管多头截面，不构成实时净敞口或投资建议。
+
+### 一、核心机制与关键数据
+
+#### 1. Q2→Q3 组合收口与看涨期权去杠杆
+
+从 [Q3 2026 与 Q2 2026 Form 13F-HR 对比原件](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html) 来看，Q3 组合名义规模收缩主要由衍生品杠杆与长尾条目同步压降驱动：
+- 持股条目精简：tableEntryTotal 从 Q2 2026 的 95 笔降至 Q3 2026 的 65 笔，净减少 30 笔（降幅 31.58%）；结合工作台历史状态锚点，此前持有的 Alphabet（336,300 股，\$120.18M）已清仓退出（status=former）。
+- 期权名义敞口大幅回撤：Call Notional Value 从 \$856,636k 降至 \$321,994k，净收缩 \$534,642k（降幅 62.41%），单独贡献了全组合 \$739,989k 逐行市值降幅的 72.25%；Call 在组合总市值中的占比由 Q2 的 16.44% 降至 Q3 的 7.20%，SHARES 占比相应由 83.56% 升至 92.80%。
+- 无公开看跌保护：Q2 与 Q3 连续两期 Put Value 均为 \$0k，组合的尾部对冲未通过美股上市 Put 期权体现。
+
+#### 2. 头部集中度与 5 笔 Call 合约分布
+
+Q3 2026 全量 65-LINE INFOTABLE（覆盖 60 家发行人，按发行人合并正股与 Call 敞口）呈现高度集中的杠铃结构：
+- 单一绝对第一重仓：Natera Inc（COM，CUSIP 632307104）单笔持有 SHARES 3,160,666 SH、市值 \$1,306,335k，占全组合 29.22%。工作台实体档案显示，Natera 旗下核心肿瘤知情 MRD 检测旗舰 Signatera 在 Q326 临床检测量达 316K 例（另有 Horizon、Prospera、Constellation、Latitude 管线，且于 2025-12-04 以 \$424.5M 收购 Foresight Diagnostics 获取 PhasED-Seq MRD 技术，并与 Guardant Health 在 Reveal Ultra <1ppm WGS 领域存在专利交叉诉讼与商业交锋，同时获得 UBS 提供的 \$100.0M 循环信贷额度）。
+- 前五大发行人合并占比过半：按发行人归并后，前五大持仓分别为 Natera Inc \$1,306,335k（29.22%）、Seagate Technology Hldngs Pl \$405,636k（9.07%，含 341,790 SH 正股 \$315,247k 与 98,000 SH Call \$90,389k）、Amazon Com Inc \$306,928k（6.87%，含 772,600 SH 正股 \$192,493k 与 459,300 SH Call \$114,435k；工作台锚点显示 Amazon.com, Inc. 对 Anthropic 与 OpenAI 均有投资关联）、Fox Corp \$226,450k（5.07%，含 CL A COM 3,046,050 SH \$190,835k 与 CL B COM 632,600 SH \$35,615k）以及 Insmed Inc \$187,492k（4.19%，含 1,092,650 SH 正股 \$124,715k 与 550,000 SH Call \$62,777k）。前 5 大发行人合计 \$2,432,841k，占总组合 54.42%（按原始 INFOTABLE 单行计算，前 5 行合计 \$2,182,465k 占 48.82%，前 10 行合计 \$2,864,436k 占 64.07%）。
+- 全部 5 笔 Call 合约明细（合计 \$321,994k）：Amazon Com Inc Call 459,300 SH（\$114,435k，CUSIP 023135106）、Seagate Technology Hldngs Pl Call 98,000 SH（\$90,389k，CUSIP G7997R103）、Insmed Inc Call 550,000 SH（\$62,777k，CUSIP 457669307）、Cdw Corp Call 250,000 SH（\$32,040k，CUSIP 12514G108，另有正股 575,750 SH \$73,788k，合并 \$105,828k 占 2.37%）以及纯期权持仓 Tesla Inc Call 63,000 SH（\$22,353k，CUSIP 88160R101）。
+
+#### 3. 65 行 INFOTABLE 六大行业集群全量明细
+
+按行业与资产属性划分，Q3 2026 全部 65 行持仓（逐行合计 \$4,470,867k）分布如下：
+- 生物医药与医疗健康（20 笔，合计 \$1,853,281k，占 41.45%）：由核心持仓 Natera Inc（\$1,306,335k / 3,160,666 SH）与 Insmed Inc（COM PAR \$.01，正股 \$124,715k / 1,092,650 SH 及 Call \$62,777k / 550,000 SH）领衔；其余包括 Revolution Medicines Inc（\$89,552k / 436,287 SH，CUSIP 76155X100）、Newamsterdam Pharma Company（ORDINARY SHARES，\$81,646k / 3,357,146 SH，CUSIP N62509109）、Rhythm Pharmaceuticals Inc（\$25,699k / 269,900 SH，CUSIP 76243J105）、Humana Inc（\$24,886k / 65,220 SH，CUSIP 444859102）、Adma Biologics Inc（\$22,194k / 2,212,810 SH，CUSIP 000899104）、Belite Bio Inc Sponsored（ADS，\$18,018k / 106,100 SH，CUSIP 07782B104）、Beam Therapeutics Inc（\$17,108k / 699,700 SH，CUSIP 07373V105）、Relay Therapeutics Inc（\$15,389k / 852,600 SH，CUSIP 75943R102）、Repligen Corp（\$14,879k / 77,400 SH，CUSIP 759916109）、Nuvation Bio Inc（COM CL A，\$12,711k / 2,269,900 SH，CUSIP 67080N101）、Korsana Biosciences Inc（\$8,914k / 278,561 SH，CUSIP 23255M303）、Olema Pharmaceuticals Inc（\$8,526k / 986,827 SH，CUSIP 68062P106）、Cogent Biosciences Inc（\$7,080k / 221,112 SH，CUSIP 19240Q201）、Moonlake Immunotherapeutics（CLASS A ORD，\$5,780k / 494,000 SH，CUSIP 61559X104）、Eli Lilly & Co（\$4,397k / 3,800 SH，CUSIP 532457108）、Dbv Technologies S A（SPONSORED ADS，\$2,035k / 173,028 SH，CUSIP 23306J309）以及 Wave Life Sciences Inc（SHS，\$640k / 173,000 SH，CUSIP 94352A104）。
+- 科技、存储半导体、软件与自动驾驶/EV（19 笔，合计 \$1,263,471k，占 28.26%）：以存储与云基础设施为核心，包括 Seagate Technology Hldngs Pl（ORD SHS 正股 \$315,247k 与 Call \$90,389k）、Amazon Com Inc（正股 \$192,493k 与 Call \$114,435k）、Unity Software Inc（\$161,935k / 3,956,385 SH，CUSIP 91332U101）、Stmicroelectronics N V（NY REGISTRY，\$86,197k / 1,615,380 SH，CUSIP 861012102）、Cdw Corp（正股 \$73,788k 与 Call \$32,040k）、Western Digital Corp（\$36,793k / 80,960 SH，CUSIP 958102105）、Applovin Corp（COM CL A，\$31,790k / 109,460 SH，CUSIP 03831W108）、Ttm Technologies Inc（\$27,210k / 221,505 SH，CUSIP 87305R109）、Tesla Inc（Call \$22,353k / 63,000 SH）、Palantir Technologies Inc（CL A，\$14,983k / 80,100 SH，CUSIP 69608A108）、Taiwan Semiconductor Manufac（SPONSORED ADS，\$14,917k / 32,700 SH，CUSIP 874039100）、Td Synnex Corporation（\$14,512k / 56,500 SH，CUSIP 87162W100）、Palo Alto Networks Inc（\$11,919k / 30,000 SH，CUSIP 697435105）、Insight Enterprises Inc（\$10,489k / 67,100 SH，CUSIP 45765U103）、Mks Inc.（\$8,470k / 31,920 SH，CUSIP 55306N104）与 Aurora Innovation Inc（CLASS A COM，\$3,511k / 633,700 SH，CUSIP 051774107）。
+- 新兴市场与跨境/拉美亚洲敞口（6 笔，合计 \$598,035k，占 13.38%）：包括阿根廷能源 Ypf Sociedad Anonima（SPONSORED ADS，\$177,555k / 3,541,897 SH，CUSIP 984245100）、东南亚互联网 Sea Ltd（SPONSORD ADS，\$155,072k / 1,592,765 SH，CUSIP 81141R100）、巴西市场工具 Ishares Inc MSCI BRAZIL ETF（\$125,814k / 3,377,570 SH，CUSIP 464286400）、墨西哥零售 Bbb Foods Inc（CL A COM，\$86,720k / 1,647,408 SH，CUSIP G0896C103）、韩国电商 Coupang Inc（CL A，\$36,998k / 2,667,485 SH，CUSIP 22266T109）以及全球肉类食品 Jbs N.V.（CL A SHS，\$15,876k / 1,406,200 SH，CUSIP N4732M103）。
+- 媒体流媒体与大盘等权指数（4 笔，合计 \$269,955k，占 6.04%）：包含 Fox Corp CL A COM（\$190,835k / 3,046,050 SH，CUSIP 35137L105）与 CL B COM（\$35,615k / 632,600 SH，CUSIP 35137L204）、Roku Inc（COM CL A，\$28,028k / 184,055 SH，CUSIP 77543R102）以及宽基指数工具 Invesco Exchange Traded Fd T S&P500 EQL WGT（\$15,477k / 74,400 SH，CUSIP 46137V357）。
+- 地产住宅供应链、工业基建与航天/环保（9 笔，合计 \$254,081k，占 5.68%）：覆盖家居与模块化住宅 Somnigroup International Inc（\$61,712k / 993,600 SH，CUSIP 88023U101）、Champion Homes Inc（\$31,812k / 371,200 SH，CUSIP 830830105）、Cavco Inds Inc Del（\$31,722k / 56,620 SH，CUSIP 149568107）及抵押贷款 Rocket Cos Inc（COM CL A，\$7,507k / 652,220 SH，CUSIP 77311W101），工程建材显示设备 Fluor Corp（\$34,617k / 723,000 SH，CUSIP 343412102）、Daktronics Inc（\$31,198k / 1,794,035 SH，CUSIP 234264109）、Crh Plc（ORD，\$13,195k / 159,355 SH，CUSIP G25508105），再生塑料 Purecycle Technologies Inc（\$11,825k / 2,681,415 SH，CUSIP 74623V103）以及 Space Exploration Techn Corp（CLASS A COM STK，\$30,493k / 202,125 SH，CUSIP 84615Q103）。
+- 黄金矿业、加密算力与数字资产关联（7 笔，合计 \$232,044k，占 5.19%）：黄金与贵金属矿企含 Newmont Corp（\$43,875k / 380,400 SH，CUSIP 651639106）、Barrick Mng Corp（\$42,891k / 1,054,600 SH，CUSIP 06849F108）、Agnico Eagle Mines Ltd（\$42,345k / 231,050 SH，CUSIP 008474108）与 Skeena Res Ltd New（\$8,925k / 300,200 SH，CUSIP 83056P715）；数字资产与矿企算力含 Bitdeer Technologies Group（CL A ORD SHS，\$39,668k / 3,781,493 SH，CUSIP G11448100）、Hyperliquid Strategies Inc（\$36,092k / 2,941,500 SH，CUSIP 44916Y106；工作台锚点对应 NASDAQ: PURR）及 Riot Platforms Inc（\$18,248k / 905,600 SH，CUSIP 767292105）。
+
+### 横向对比
+
+![Institutional Analysis of Stanl…：占组合比例对比](assets/auto_e96f51a2_bar.svg)
+
+#### Q2 2026 vs Q3 2026 Form 13F-HR 截面总览对比
+
+| 指标维度 | Q2 2026 (Ended 2026-06-30) | Q3 2026 (Ended 2026-09-30) | 环比变动（绝对值 / 比例） |
 | :--- | :--- | :--- | :--- |
-| 申报明细行数 / 独立发行人数 | 95 行 / 89 家发行人 | 65 行 / 60 家发行人 | ✅ 核查一致：新进 18 笔、清仓 48 笔、增减 33 笔、股数未变 14 笔 |
-| 13F 总申报市值（千美元） | \$5,210,860k（明细和 \$5,210,856k） | \$4,470,866k（明细和 \$4,470,867k） | ✅ 核查一致：单季减少 -\$739,989k（-14.20%） |
-| 正股 Equity 市值及占比 | \$4,354,220k（83.56%） | \$4,148,873k（92.80%） | ✅ 核查一致：正股仅降 -4.72%，底仓并未系统性抛售 |
-| Call 期权名义市值及占比 | \$856,636k（16.44%） | \$321,994k（7.20%） | ✅ 核查一致：削减 -62.41%（-\$534,642k）；Put 为 \$0 |
-| 集中度（发行人 HHI / Top 10） | HHI 0.0493 | HHI 0.1110 / Top 10 占 70.66% | ✅ 核查一致：集中度显著抬升，主要受 `NTRA` 权重被动放大及尾仓清扫驱动 |
+| SEC Accession No. | 0001536411-26-000006 | 0001536411-26-000011 | 2026-08-14 → 2026-11-16 披露 |
+| 披露条目数 (tableEntryTotal) | 95 笔 | 65 笔（60 家发行人） | -30 笔 / -31.58% |
+| Summary 总市值 (tableValueTotal) | \$5,210,860k | \$4,470,866k | -\$739,994k / -14.20% |
+| 逐行加总市值 | \$5,210,856k | \$4,470,867k | -\$739,989k / -14.20% |
+| 正股/ADR/ETF 市值 (SHARES) | \$4,354,220k (83.56%) | \$4,148,873k (92.80%) | -\$205,347k / -4.72% |
+| 看涨期权名义市值 (Call Notional Value) | \$856,636k (16.44%) | \$321,994k (7.20%) | -\$534,642k / -62.41% |
+| 看跌期权名义市值 (Put Value) | \$0k | \$0k | \$0k / 无变化 |
 
-### 二、核心换仓方向与 SOPHIE 原文逐项核验
+#### Q3 2026 六大主题集群持仓分布
 
-1. 期权杠杆去化与残余结构（✅ SEC XML 完全核实）：
-   - Q3 全额清仓 5 笔 Call 期权：`RSP` Call（\$174,684k / 821,000 股）、`EWZ` Call（\$145,866k / 4,228,000 股）、`IWM` Call（\$99,149k / 330,000 股）、`SPY` Call（\$67,209k / 90,000 股）与 `META` Call（\$28,165k / 50,000 股），合计剥离 \$515,073k 名义期权敞口。
-   - Q3 仍保留 5 笔 Call（合计 \$321,994k）：`AMZN` Call（\$114,435k / 459,300 股未变）、新建仓 `STX` Call（\$90,389k / 98,000 股）、减仓 `INSM` Call（\$62,777k / 550,000 股，-59.26%）、`CDW` Call（\$32,040k / 250,000 股）与减仓 `TSLA` Call（\$22,353k / 63,000 股，-50.00%）。
-   - ⚠️ 口径警示：13F 按行权对应标的市价计入期权名义值，\$321.99M Call 实际占用的权利金现金远低于账面占比 7.20%。
+| 主题集群 | INFOTABLE 行数 | 合计市值（\$k） | 占组合比例 | 核心代表标的（合并或单行主要敞口） |
+| :--- | :--- | :--- | :--- | :--- |
+| 生物医药与医疗健康 | 20 | 1,853,281 | 41.45% | Natera Inc (\$1,306,335k)、Insmed Inc (\$187,492k)、Revolution Medicines Inc (\$89,552k) |
+| 科技、存储半导体、软件与自动驾驶/EV | 19 | 1,263,471 | 28.26% | Seagate (\$405,636k)、Amazon (\$306,928k)、Unity (\$161,935k)、CDW (\$105,828k) |
+| 新兴市场与跨境/拉美亚洲敞口 | 6 | 598,035 | 13.38% | YPF (\$177,555k)、Sea Ltd (\$155,072k)、MSCI BRAZIL ETF (\$125,814k)、BBB Foods (\$86,720k) |
+| 媒体流媒体与大盘等权指数 | 4 | 269,955 | 6.04% | Fox Corp CL A+B (\$226,450k)、Roku (\$28,028k)、S&P500 EQL WGT (\$15,477k) |
+| 地产住宅供应链、工业基建与航天/环保 | 9 | 254,081 | 5.68% | Somnigroup (\$61,712k)、Fluor (\$34,617k)、Champion Homes (\$31,812k)、Cavco (\$31,722k) |
+| 黄金矿业、加密算力与数字资产关联 | 7 | 232,044 | 5.19% | Newmont (\$43,875k)、Barrick (\$42,891k)、Agnico Eagle (\$42,345k)、Bitdeer (\$39,668k) |
 
-2. 十大发行人重仓与算力供应链切换（✅ SEC XML 完全核实）：
-   - 前十大发行人（合计 \$3,159,045k / 70.66%）：`Natera (NTRA)` \$1,306,335k（29.22%，股数 -0.80% 至 3,160,666 股）、`Seagate (STX)` \$405,636k（9.07%，正股 +180.16% 至 341,790 股 / \$315,247k + Call \$90,389k）、`Amazon (AMZN)` \$306,928k（6.87%，正股 +42.65% 至 772,600 股 / \$192,493k + Call \$114,435k）、`Fox Corp (FOXA+FOX)` \$226,450k（5.07%，其中 FOXA +38.17% 至 \$190,835k）、`Insmed (INSM)` \$187,492k（4.19%）、`YPF` \$177,555k（3.97%）、`Unity Software (U)` \$161,935k（3.62%，+435.53%）、`Sea Ltd (SE)` \$155,072k（3.47%，+44.81%）、`EWZ` 正股 \$125,814k（2.81%）与 `CDW` \$105,828k（2.37%）。
-   - 算力内部轮动：大幅削减晶圆代工与芯片股——`TSM` 砍仓 -94.45%（589,680 → 32,700 股，\$281,613k → \$14,917k）、`STM` 减持 -47.94%（\$232,375k → \$86,197k），全额清仓 `GOOGL`（\$120,184k）、`SNDK`（\$79,353k）、`AMD`（\$42,348k）、`RMBS`（\$22,964k）、`LRCX`（\$18,893k）与 `ARM`（\$9,960k）；同步转进企业级近线 HDD 存储（`STX` + 新建仓 `WDC` \$36,793k 合计 \$442,429k / 9.90%）、应用软件与 PCB（`U`、`APP` \$31,790k、`TTMI` \$27,210k、`PLTR` \$14,983k）及新上市 `SpaceX (SPCX)`（202,125 股 / \$30,493k / 0.68%）。
-   - 金矿与数字资产组合：新建仓 4 只金矿股合计 \$138,036k（3.09%：`NEM` \$43,875k、`B` \$42,891k、`AEM` \$42,345k、`SKE` \$8,925k）；继续全额持有 [Hyperliquid](../entities/companies/Hyperliquid.md) 金库股 `Hyperliquid Strategies Inc. (PURR)` 2,941,500 股（\$36,092k，股数零变动）。
+### 核心观点
 
-3. 对 SOPHIE 衍生推论与跨源归属的纠偏（⚠️ 本工作台核查）：
-   - 不可直接从 13F 证伪或证实的估算：SOPHIE 文中给出的个股平均建仓成本（如 TSM ~\$229.14、NTRA ~\$123.30、GOOGL ~\$357.37）、72% LTM 换手率、3 年 +223% 13F 模拟回报，均基于季度收盘价近似倒推且未披露逐季加权算法，SEC 原件完全不披露真实成交均价与现金流成本。
-   - Q4 回撤与「零能见度」表态的时间差：SOPHIE 依据 11 月行情测算 NTRA 自 09-30 的 \$413.31 跌至 11-16 的 \$298.77（账面浮亏 -\$362.03M），但该推算隐含假设 Duquesne 在 10 月至 11 月中旬未曾减持 NTRA；而在 2026-11-17 TomorrowX Summit 一手访谈中，Druckenmiller 明确表明自己在 10 月大盘见顶后已转向「资本保全、权益整体多空接近归平」，并指出 2026 年 8 月 14 日市场广度见顶后已开始压缩组合，因此 11 月真实净值未必承受了与静态 09-30 持仓等比例的回撤。
-
-### 三、SEC Q3 2026 Form 13F-HR 全量 65 行法定持仓明细
-
-| # | SEC 申报发行人名称 | CUSIP | 工具 | 市值（千美元） | 股数/份额 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Natera Inc (COM) | 632307104 | SHARES | \$1,306,335k | 3,160,666 SH |
-| 2 | Seagate Technology Hldngs Pl (ORD SHS) | G7997R103 | SHARES | \$315,247k | 341,790 SH |
-| 3 | Amazon Com Inc (COM) | 023135106 | SHARES | \$192,493k | 772,600 SH |
-| 4 | Fox Corp (CL A COM) | 35137L105 | SHARES | \$190,835k | 3,046,050 SH |
-| 5 | Ypf Sociedad Anonima (SPONSORED ADS) | 984245100 | SHARES | \$177,555k | 3,541,897 SH |
-| 6 | Unity Software Inc (COM) | 91332U101 | SHARES | \$161,935k | 3,956,385 SH |
-| 7 | Sea Ltd (SPONSORD ADS) | 81141R100 | SHARES | \$155,072k | 1,592,765 SH |
-| 8 | Ishares Inc (MSCI BRAZIL ETF) | 464286400 | SHARES | \$125,814k | 3,377,570 SH |
-| 9 | Insmed Inc (COM PAR $.01) | 457669307 | SHARES | \$124,715k | 1,092,650 SH |
-| 10 | Amazon Com Inc (COM) | 023135106 | Call | \$114,435k | 459,300 SH |
-| 11 | Seagate Technology Hldngs Pl (ORD SHS) | G7997R103 | Call | \$90,389k | 98,000 SH |
-| 12 | Revolution Medicines Inc (COM) | 76155X100 | SHARES | \$89,552k | 436,287 SH |
-| 13 | Bbb Foods Inc (CL A COM) | G0896C103 | SHARES | \$86,720k | 1,647,408 SH |
-| 14 | Stmicroelectronics N V (NY REGISTRY) | 861012102 | SHARES | \$86,197k | 1,615,380 SH |
-| 15 | Newamsterdam Pharma Company (ORDINARY SHARES) | N62509109 | SHARES | \$81,646k | 3,357,146 SH |
-| 16 | Cdw Corp (COM) | 12514G108 | SHARES | \$73,788k | 575,750 SH |
-| 17 | Insmed Inc (COM PAR $.01) | 457669307 | Call | \$62,777k | 550,000 SH |
-| 18 | Somnigroup International Inc (COM) | 88023U101 | SHARES | \$61,712k | 993,600 SH |
-| 19 | Newmont Corp (COM) | 651639106 | SHARES | \$43,875k | 380,400 SH |
-| 20 | Barrick Mng Corp (COM SHS) | 06849F108 | SHARES | \$42,891k | 1,054,600 SH |
-| 21 | Agnico Eagle Mines Ltd (COM) | 008474108 | SHARES | \$42,345k | 231,050 SH |
-| 22 | Bitdeer Technologies Group (CL A ORD SHS) | G11448100 | SHARES | \$39,668k | 3,781,493 SH |
-| 23 | Coupang Inc (CL A) | 22266T109 | SHARES | \$36,998k | 2,667,485 SH |
-| 24 | Western Digital Corp (COM) | 958102105 | SHARES | \$36,793k | 80,960 SH |
-| 25 | Hyperliquid Strategies Inc (COM) | 44916Y106 | SHARES | \$36,092k | 2,941,500 SH |
-| 26 | Fox Corp (CL B COM) | 35137L204 | SHARES | \$35,615k | 632,600 SH |
-| 27 | Fluor Corp (COM) | 343412102 | SHARES | \$34,617k | 723,000 SH |
-| 28 | Cdw Corp (COM) | 12514G108 | Call | \$32,040k | 250,000 SH |
-| 29 | Champion Homes Inc (COM) | 830830105 | SHARES | \$31,812k | 371,200 SH |
-| 30 | Applovin Corp (COM CL A) | 03831W108 | SHARES | \$31,790k | 109,460 SH |
-| 31 | Cavco Inds Inc Del (COM) | 149568107 | SHARES | \$31,722k | 56,620 SH |
-| 32 | Daktronics Inc (COM) | 234264109 | SHARES | \$31,198k | 1,794,035 SH |
-| 33 | Space Exploration Techn Corp (CLASS A COM STK) | 84615Q103 | SHARES | \$30,493k | 202,125 SH |
-| 34 | Roku Inc (COM CL A) | 77543R102 | SHARES | \$28,028k | 184,055 SH |
-| 35 | Ttm Technologies Inc (COM) | 87305R109 | SHARES | \$27,210k | 221,505 SH |
-| 36 | Rhythm Pharmaceuticals Inc (COM) | 76243J105 | SHARES | \$25,699k | 269,900 SH |
-| 37 | Humana Inc (COM) | 444859102 | SHARES | \$24,886k | 65,220 SH |
-| 38 | Tesla Inc (COM) | 88160R101 | Call | \$22,353k | 63,000 SH |
-| 39 | Adma Biologics Inc (COM) | 000899104 | SHARES | \$22,194k | 2,212,810 SH |
-| 40 | Riot Platforms Inc (COM) | 767292105 | SHARES | \$18,248k | 905,600 SH |
-| 41 | Belite Bio Inc Sponsored (ADS) | 07782B104 | SHARES | \$18,018k | 106,100 SH |
-| 42 | Beam Therapeutics Inc (COM) | 07373V105 | SHARES | \$17,108k | 699,700 SH |
-| 43 | Jbs N.V. (CL A SHS) | N4732M103 | SHARES | \$15,876k | 1,406,200 SH |
-| 44 | Invesco Exchange Traded Fd T (S&P500 EQL WGT) | 46137V357 | SHARES | \$15,477k | 74,400 SH |
-| 45 | Relay Therapeutics Inc (COM) | 75943R102 | SHARES | \$15,389k | 852,600 SH |
-| 46 | Palantir Technologies Inc (CL A) | 69608A108 | SHARES | \$14,983k | 80,100 SH |
-| 47 | Taiwan Semiconductor Manufac (SPONSORED ADS) | 874039100 | SHARES | \$14,917k | 32,700 SH |
-| 48 | Repligen Corp (COM) | 759916109 | SHARES | \$14,879k | 77,400 SH |
-| 49 | Td Synnex Corporation (COM) | 87162W100 | SHARES | \$14,512k | 56,500 SH |
-| 50 | Crh Plc (ORD) | G25508105 | SHARES | \$13,195k | 159,355 SH |
-| 51 | Nuvation Bio Inc (COM CL A) | 67080N101 | SHARES | \$12,711k | 2,269,900 SH |
-| 52 | Palo Alto Networks Inc (COM) | 697435105 | SHARES | \$11,919k | 30,000 SH |
-| 53 | Purecycle Technologies Inc (COM) | 74623V103 | SHARES | \$11,825k | 2,681,415 SH |
-| 54 | Insight Enterprises Inc (COM) | 45765U103 | SHARES | \$10,489k | 67,100 SH |
-| 55 | Skeena Res Ltd New (COM) | 83056P715 | SHARES | \$8,925k | 300,200 SH |
-| 56 | Korsana Biosciences Inc (COM) | 23255M303 | SHARES | \$8,914k | 278,561 SH |
-| 57 | Olema Pharmaceuticals Inc (COM) | 68062P106 | SHARES | \$8,526k | 986,827 SH |
-| 58 | Mks Inc. (COM) | 55306N104 | SHARES | \$8,470k | 31,920 SH |
-| 59 | Rocket Cos Inc (COM CL A) | 77311W101 | SHARES | \$7,507k | 652,220 SH |
-| 60 | Cogent Biosciences Inc (COM) | 19240Q201 | SHARES | \$7,080k | 221,112 SH |
-| 61 | Moonlake Immunotherapeutics (CLASS A ORD) | 61559X104 | SHARES | \$5,780k | 494,000 SH |
-| 62 | Eli Lilly & Co (COM) | 532457108 | SHARES | \$4,397k | 3,800 SH |
-| 63 | Aurora Innovation Inc (CLASS A COM) | 051774107 | SHARES | \$3,511k | 633,700 SH |
-| 64 | Dbv Technologies S A (SPONSORED ADS) | 23306J309 | SHARES | \$2,035k | 173,028 SH |
-| 65 | Wave Life Sciences Inc (SHS) | 94352A104 | SHARES | \$640k | 173,000 SH |
-
-- 本工作台核查：本工作台直接通过 SEC EDGAR submissions API 与档案目录拉取 `0001536411-26-000011`（Q3 2026）与 `0001536411-26-000006`（Q2 2026）两份原始 `primary_doc.xml` 与 `form13f_*.xml` 并编程复算全量 65 行 / 95 行指标，确认所有持仓金额、股数、Call 期权削减 -62.41% 与发行人 HHI 0.1110 均与 SEC 法定底稿完全一致；同时核对库内已有的 [2026.11 TomorrowX Summit 一手访谈逐字稿导读](%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md)，划清 09-30 法定持仓快照与博客作者 Q4 外推叙事之间的边界。
-- 跨主体与同业对照：对照同在 2026-11-16 提交的 [Situational Awareness LP](../entities/funds/Situational%20Awareness%20LP.md)（Leopold Aschenbrenner）Q3 13F 复核（详见 [AI股神换了个赌法导读](%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md)）：Leopold 在 7 月经历强平后于 Q3 彻底清仓 `SNDK` 正股并将 66.3% 13F 仓位转为 `BE`/`NBIS`/`SNDK`/`DRAM` 高 Beta Call 期权赌反弹；而 Duquesne 在同期将 Call 名义占比从 16.44% 砍半至 7.20%，清仓 `SNDK`（\$79.4M）与高电耗算力矿企 `HUT`/`IREN`，转而通过正股重仓（`STX` + `WDC` \$442.4M）捕捉近线冷温存储产能瓶颈并用 \$138.0M 金矿股与 `NTRA` 生科单品对冲利率上行，体现出成熟宏观对冲基金与高杠杆主题基金在风险预算工具上的根本差异。
-
-### 观点与可反驳条件
-- ==观点==：Duquesne Family Office 2026 Q3 13F 展现的策略重心是用「削减宽基及科技 Call 期权（-\$534.6M）+ 从晶圆代工/设备/烧钱超大规模云向近线 HDD 双寡头（9.90%）与金矿股（3.09%）迁移」完成组合去 Beta 与抗滞胀再平衡（未全面退出 AI 基础设施）；但 09-30 静态快照无法外推其 10 月市场见顶后的 Q4 实时防御仓位。
-- ==推翻条件==：若截至 2027-02-16 提交的 2026 Q4 Form 13F-HR 显示 Duquesne 重新将美股指数与大型科技 Call 期权名义敞口加回至 \$800M 以上、或清仓 `STX` / `WDC` 与黄金矿商并大举买回 `TSM` / `AMD` / `GOOGL`，同时 2026-11-17 所称「权益净敞口归平」被证实仅为极短期战术切换，则本工作台关于其进入中期低 Beta 防御周期的判断将被推翻。
+- ==观点==：本工作台推断，Duquesne Family Office LLC 2026 年 Q3 Form 13F-HR 体现为一次显著的衍生品降杠杆与高确定性标的聚焦（总条目从 95 笔降至 65 笔、Call 名义市值压缩 62.41% 并贡献了 72.25% 的总规模降幅，而核心正股底仓仅微调 4.72%，Natera Inc 与生物医药集群合计占公开多头组合 41.45%）；鉴于 13F 法定口径缺失空头、利率、外汇商品期货与私募股权敞口，该文件应作为观察其美股结构重心（医疗检测、存储与电商、拉美/亚洲及硬资产对冲）的季度截面锚点，而不宜直接外推其整体宏观净多空方向。
 
 ---
 

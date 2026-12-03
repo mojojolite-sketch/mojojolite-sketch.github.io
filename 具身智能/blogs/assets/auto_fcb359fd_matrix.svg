@@ -1,33 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="960" height="418" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
-  <rect x="0" y="0" width="960" height="418" rx="8" fill="#FAF7F0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 511" width="960" height="511" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="511" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
-  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">英伟达阵营 vs AMD × World Labs 阵营</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">四、同场横向对账：CoRL 2026 Day 2（英伟达 Jim Fan）vs Day 3（李飞飞 × 苏姿丰）</text>
-  <rect x="34.0" y="96" width="437.0" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">World Labs + AMD 协同路线 vs NVIDIA 机器人全栈生态</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="437.0" height="353" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <rect x="34.0" y="96" width="437.0" height="5" rx="2" fill="#2B4C6F"/>
-  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">英伟达阵营（Jim Fan Day 2 演讲）</text>
-  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">世界模型技术锚点</text>
-  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">DreamZero / GR00T 2（视频生成骨干 + 逆动力学动作解码 WAM）+</text>
-  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">SimFoundry 刚柔体物理仿真</text>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">World Labs + AMD 协同路线</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">世界模型与策略层</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Marble（3DGS/GLB/OpenUSD 导出）+ Atlas（1440p 自回归矫正流扩散）+</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">Frameboy（15 FPS / 66.7 ms）</text>
   <line x1="50.0" y1="201" x2="455.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">云端与端侧算力绑定</text>
-  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">云端 Blackwell/Rubin + 端侧 Jetson Thor + Isaac Lab 闭源/半闭源软件</text>
-  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">护城河</text>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">物理仿真职责切分</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">仅输出三维空间几何与碰撞网格，接触动力学交由 Newton / Isaac Lab /</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">MuJoCo 求解</text>
   <line x1="50.0" y1="269" x2="455.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">核心短板与待验缺口</text>
-  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">视频生成幻觉与柔性体/流体 Sim-to-Real 物理摩擦失真</text>
-  <rect x="489.0" y="96" width="437.0" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">云端训练算力</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">多 GW 级 AMD Instinct GPUs 集群 + EPYC CPUs（$8.2B 收购协同优化）</text>
+  <line x1="50.0" y1="321" x2="455.0" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">端侧部署芯片</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">Xilinx/AMD Versal FPGAs、自适应 SoC、嵌入式处理器、Ryzen AI</text>
+  <line x1="50.0" y1="373" x2="455.0" y2="373" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="387.0" fill="#5A554C" font-size="11.2" font-weight="400">学术与生态立场</text>
+  <text x="50.0" y="403.0" fill="#2E322F" font-size="11.8" font-weight="400">承诺向高校机器人研究者配额算力（回应 NAIRR 缺口）、强调开放生态与异构</text>
+  <text x="50.0" y="419.0" fill="#2E322F" font-size="11.8" font-weight="400">分层</text>
+  <rect x="489.0" y="96" width="437.0" height="353" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <rect x="489.0" y="96" width="437.0" height="5" rx="2" fill="#1E563A"/>
-  <text x="505.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">AMD × World Labs 阵营（李飞飞 × 苏姿丰 Day…</text>
-  <text x="505.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">世界模型技术锚点</text>
-  <text x="505.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">World Labs Atlas（1440p 多模态自回归扩散，Rapidata 1469 Elo，15 FPS</text>
-  <text x="505.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">实时蒸馏）</text>
-  <line x1="505.0" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="505.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">云端与端侧算力绑定</text>
-  <text x="505.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">云端 Instinct GPU + EPYC CPU + 端侧 Ryzen AI + Xilinx FPGA（借 $8.2B</text>
-  <text x="505.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">并购补齐顶层模型牵引）</text>
-  <line x1="505.0" y1="269" x2="910.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
-  <text x="505.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">核心短板与待验缺口</text>
-  <text x="505.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">Atlas 无原生接触物理求解器；AMD 尚缺统一机器人仿真与端侧部署中间件</text>
-  <text x="34.0" y="382.0" fill="#5A554C" font-size="12.2" font-weight="400">注：本工作台穿透判断详见正文表格</text>
+  <text x="505.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">NVIDIA 机器人全栈生态（对标参考）</text>
+  <text x="505.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">世界模型与策略层</text>
+  <text x="505.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Cosmos 世界基础模型 + GR00T 2 / GR00T N1.5</text>
+  <line x1="505.0" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">物理仿真职责切分</text>
+  <text x="505.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">Isaac Sim / Isaac Lab / SimFoundry 一体化仿真与合成训练</text>
+  <line x1="505.0" y1="237" x2="910.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">云端训练算力</text>
+  <text x="505.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">NVIDIA 数据中心 GPU 集群</text>
+  <line x1="505.0" y1="289" x2="910.0" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">端侧部署芯片</text>
+  <text x="505.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">Jetson Thor / Jetson Orin</text>
+  <line x1="505.0" y1="341" x2="910.0" y2="341" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="355.0" fill="#5A554C" font-size="11.2" font-weight="400">学术与生态立场</text>
+  <text x="505.0" y="371.0" fill="#2E322F" font-size="11.8" font-weight="400">垂直整合软硬件闭环栈</text>
+  <text x="34.0" y="475.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步 原文表格自动编译</text>
 </svg>

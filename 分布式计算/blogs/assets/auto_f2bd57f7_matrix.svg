@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 595" width="960" height="595" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="595" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 分布式计算</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">朱雀三号遥二 (ZQ-3 Y2) vs 长征十号乙 (CZ-10B) vs 天龙三号遥一…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="437" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">朱雀三号遥二 (ZQ-3 Y2)</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">研制主体</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">蓝箭航天 (LandSpace)</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">首飞/任务日期</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">2026-08-19 07:35 CST</text>
+  <line x1="50.0" y1="237" x2="303.3" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">发射场址</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">酒泉东风商业航天创新试验区</text>
+  <line x1="50.0" y1="289" x2="303.3" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">箭体与构型</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">4.5 m 芯级两级单芯不锈钢，66.1 m 全长，5.2</text>
+  <text x="50.0" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">m 整流罩，9x TQ-12A 液氧甲烷，起飞质量约</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">570 t，推力 7,542 kN</text>
+  <line x1="50.0" y1="373" x2="303.3" y2="373" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="387.0" fill="#5A554C" font-size="11.2" font-weight="400">回收技术路线</text>
+  <text x="50.0" y="403.0" fill="#2E322F" font-size="11.8" font-weight="400">民勤戈壁陆上着陆腿垂直软着陆（中国首次轨道</text>
+  <text x="50.0" y="419.0" fill="#2E322F" font-size="11.8" font-weight="400">级陆上垂直回收）</text>
+  <line x1="50.0" y1="441" x2="303.3" y2="441" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="455.0" fill="#5A554C" font-size="11.2" font-weight="400">关键实证与状态</text>
+  <text x="50.0" y="471.0" fill="#2E322F" font-size="11.8" font-weight="400">鸿鹄03星入轨，约 6 分钟着陆（07:41 CST），</text>
+  <text x="50.0" y="487.0" fill="#2E322F" font-size="11.8" font-weight="400">11 月 9 台回收发动机通过拆解复装试车；LEO 运</text>
+  <text x="50.0" y="503.0" fill="#2E322F" font-size="11.8" font-weight="400">力 21.3 t / 18.3 t / 12.5 t</text>
+  <rect x="337.3" y="96" width="285.3" height="437" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">长征十号乙 (CZ-10B)</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">研制主体</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">航天科技集团一院 (CASC CALT)</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">首飞/任务日期</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">2026-07-10</text>
+  <line x1="353.3" y1="237" x2="606.7" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">发射场址</text>
+  <text x="353.3" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">海南商业航天发射场</text>
+  <line x1="353.3" y1="289" x2="606.7" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">箭体与构型</text>
+  <text x="353.3" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">5 m 直径两级火箭</text>
+  <line x1="353.3" y1="341" x2="606.7" y2="341" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="355.0" fill="#5A554C" font-size="11.2" font-weight="400">回收技术路线</text>
+  <text x="353.3" y="371.0" fill="#2E322F" font-size="11.8" font-weight="400">领航者号 DP2 船（144 m x 50 m，约 25,000 t</text>
+  <text x="353.3" y="387.0" fill="#2E322F" font-size="11.8" font-weight="400">）海上网系捕获（全球首次）</text>
+  <line x1="353.3" y1="409" x2="606.7" y2="409" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="423.0" fill="#5A554C" font-size="11.2" font-weight="400">关键实证与状态</text>
+  <text x="353.3" y="439.0" fill="#2E322F" font-size="11.8" font-weight="400">首飞完成海上网系捕获回收验证</text>
+  <rect x="640.7" y="96" width="285.3" height="437" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">天龙三号遥一 (Tianlong-3 Y1)</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">研制主体</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">天兵科技 (Space Pioneer)</text>
+  <line x1="656.7" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">首飞/任务日期</text>
+  <text x="656.7" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">2026-04-03 12:17:19 CST</text>
+  <line x1="656.7" y1="237" x2="910.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">发射场址</text>
+  <text x="656.7" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">2026 年公开任务档案未单列发射工位明细</text>
+  <line x1="656.7" y1="289" x2="910.0" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">箭体与构型</text>
+  <text x="656.7" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">液体可复用构型（调查聚焦尾裙排氧与热防护）</text>
+  <line x1="656.7" y1="341" x2="910.0" y2="341" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="355.0" fill="#5A554C" font-size="11.2" font-weight="400">回收技术路线</text>
+  <text x="656.7" y="371.0" fill="#2E322F" font-size="11.8" font-weight="400">任务失利未进入回收阶段</text>
+  <line x1="656.7" y1="393" x2="910.0" y2="393" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="407.0" fill="#5A554C" font-size="11.2" font-weight="400">关键实证与状态</text>
+  <text x="656.7" y="423.0" fill="#2E322F" font-size="11.8" font-weight="400">T+182.2 s 于约 40 km 低空分离（原计划 70 km</text>
+  <text x="656.7" y="439.0" fill="#2E322F" font-size="11.8" font-weight="400">），约 T+189.5 s 飞行终止；09-11 确认排泄液</text>
+  <text x="656.7" y="455.0" fill="#2E322F" font-size="11.8" font-weight="400">氧吸入尾裙二次燃烧</text>
+  <text x="34.0" y="559.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Ace of Razgriz (@raz_liu) 追踪朱雀三号遥二（Zhuque-3 Y2）入轨暨中国首次陆上垂直回收现场画面 原文表…</text>
+</svg>

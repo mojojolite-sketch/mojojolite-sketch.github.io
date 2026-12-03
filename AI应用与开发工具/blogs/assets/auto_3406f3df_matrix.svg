@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 495" width="960" height="495" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="495" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI应用与开发工具</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">传统外包应答服务 vs Broccoli AI 平台</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="437.0" height="337" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="437.0" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">传统外包应答服务（Armstrong Plumbing 原方案）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">月度成本与计费参照</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">案例披露传统外包成本约 $5,000/月</text>
+  <line x1="50.0" y1="185" x2="455.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">CRM/调度软件建单率</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">仅 33% 通话成功写入调度软件</text>
+  <line x1="50.0" y1="237" x2="455.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">覆盖时段与多语种</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">夜间/高峰溢出易漏单，依赖人工排班</text>
+  <line x1="50.0" y1="289" x2="455.0" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">业务环节覆盖范围</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">单纯呼入记录与留言转达</text>
+  <line x1="50.0" y1="341" x2="455.0" y2="341" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="355.0" fill="#5A554C" font-size="11.2" font-weight="400">紧急情况与复杂判断</text>
+  <text x="50.0" y="371.0" fill="#2E322F" font-size="11.8" font-weight="400">需人工回听语音信箱二次分流</text>
+  <rect x="489.0" y="96" width="437.0" height="337" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="489.0" y="96" width="437.0" height="5" rx="2" fill="#1E563A"/>
+  <text x="505.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Broccoli AI 平台（官网及案例披露口径）</text>
+  <text x="505.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">月度成本与计费参照</text>
+  <text x="505.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">未公开标准 SaaS 客单价；需配套 30% 工程师驻场及 AI Strategy Lead 交</text>
+  <text x="505.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">付</text>
+  <line x1="505.0" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">CRM/调度软件建单率</text>
+  <text x="505.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">直接同步 ServiceTitan / Housecall Pro；Tuck &amp; Howell 案例转化率</text>
+  <text x="505.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">65.46%</text>
+  <line x1="505.0" y1="269" x2="910.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">覆盖时段与多语种</text>
+  <text x="505.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">24/7 全天候并发应答；支持英/西双语及 30+ 音色与 CSR 声纹复刻</text>
+  <line x1="505.0" y1="321" x2="910.0" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">业务环节覆盖范围</text>
+  <text x="505.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">呼入、淡季外呼补单（示例 86% 填充率）、报价追踪、QA 质检与会员续费</text>
+  <line x1="505.0" y1="373" x2="910.0" y2="373" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="387.0" fill="#5A554C" font-size="11.2" font-weight="400">紧急情况与复杂判断</text>
+  <text x="505.0" y="403.0" fill="#2E322F" font-size="11.8" font-weight="400">约 80% 常规任务由 AI 完成，约 20% 火灾/淹水等急单直转人工与值班技师</text>
+  <text x="34.0" y="459.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Broccoli AI 融资 5200 万美元，估值 3 亿美元：两个年轻人，靠AI 抢水管工的生意 原文表格自动编译</text>
+</svg>

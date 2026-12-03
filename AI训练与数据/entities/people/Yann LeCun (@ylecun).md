@@ -46,7 +46,7 @@
 
 关联文章：[《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwen！》](../../blogs/Yann%20LeCun%E6%96%B0%E8%AE%BA%E6%96%87%EF%BC%8C1.09%E4%BA%BFJEPA%E5%9C%A8%E5%9B%BE%E6%96%87%E5%AF%B9%E9%BD%90%E4%B8%8A%E8%B5%A2%E4%BA%86720%E4%BA%BFQwen%EF%BC%81.md)
 
-> 追查结论摘要：论文信息：Proving and Improving the Platonic Representation Hypothesis with JEPAs（arXiv:2610.39302，2026 年 10 月 29 日发布）
+> 追查结论摘要：柏拉图表征定理与好视角 LeJEPA（Proving and Improving the Platonic Representation Hypothesis with JEPAs）是什么（核心定义）：Randall Balestriero 与 Yann LeCun 将柏拉图表征假说（Platonic Representation Hypothesis, PRH）证明为有限世界状态下的数学定理（Platonic Representation Theorem），即多个独立模态的…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

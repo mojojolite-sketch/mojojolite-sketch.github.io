@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="960" height="418" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="418" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI产业与商业</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Salesforce / Slack + Anthropic (C… vs Microso…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Salesforce / Slack + Anthropic (C…</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">资本与合作背景</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">2023 年 Series C（$4.1 billion 投前）投约</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">$50 million，累计超 $300 million</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">产品与工作流嵌入</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">Claude 设为 Slack 与 Slackbot 默认模型，销</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">售工作流直连 Claude</text>
+  <line x1="50.0" y1="269" x2="303.3" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">代理时代演进方向</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">转向“live or living”自适应界面与企业级代理</text>
+  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">协作中枢</text>
+  <rect x="337.3" y="96" width="285.3" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Microsoft + OpenAI 体系</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">资本与合作背景</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">早期绑定关系阻断 Salesforce 等外部战略方投</text>
+  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">资 OpenAI</text>
+  <line x1="353.3" y1="201" x2="606.7" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">产品与工作流嵌入</text>
+  <text x="353.3" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">一手免费文本仅提及其早期投资阻断效应，未披</text>
+  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">露具体指标</text>
+  <line x1="353.3" y1="269" x2="606.7" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">代理时代演进方向</text>
+  <text x="353.3" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">模型端同步推高 Slack 在大模型公司内部的协作</text>
+  <text x="353.3" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">粘性</text>
+  <rect x="640.7" y="96" width="285.3" height="260" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">传统静态界面与人类阅读媒介</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">资本与合作背景</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">依赖传统人工访问广告曝光或常规软件授权</text>
+  <line x1="656.7" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">产品与工作流嵌入</text>
+  <text x="656.7" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">固定桌面图标、静态邮件列表与纯人工网页浏览</text>
+  <text x="656.7" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">流量</text>
+  <line x1="656.7" y1="253" x2="910.0" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">代理时代演进方向</text>
+  <text x="656.7" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">TIME 出现 AI 代理读取量反超人类读者的流量迁</text>
+  <text x="656.7" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">移</text>
+  <text x="34.0" y="382.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 TIME magazine owner Marc Benioff says more AI agents are reading it…</text>
+</svg>

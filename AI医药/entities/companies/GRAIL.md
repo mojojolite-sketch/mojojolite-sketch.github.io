@@ -68,7 +68,7 @@
 
 关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
-> 追查结论摘要：场景与利益标注：本文触发线索来自微信公众号「循因缉药」（作者：星海领航员，2026-11-10）对美国液体活检龙头 Guardant Health（NASDAQ: GH，SEC CIK-0001576280） 于 2026 年 11 月 4–5 日披露的 2026 年第三季度财报（Guardant-Health-Reports-Third-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance）、业…
+> 追查结论摘要：Guardant Health（NASDAQ: GH）及其 Shield / Reveal Ultra 是什么（核心定义）：Guardant Health 是以循环肿瘤 DNA（ctDNA）液体活检为核心的肿瘤诊断与筛查企业，由 Helmy Eltoukhy 与 AmirAli Talasaz 联合创立（Co-CEOs，SEC CIK 0001576280），业务横跨晚期伴随诊断（Guardant360）、术后微小残留病灶监测（Guardant Reveal / Reveal…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

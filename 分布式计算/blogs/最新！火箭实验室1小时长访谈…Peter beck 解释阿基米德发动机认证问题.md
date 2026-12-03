@@ -25,63 +25,59 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 深度拆解与复核
 
-- 来源：[Rocket Lab Weekly 独家专访（Vince is Bullish 联播）](https://www.youtube.com/watch?v=_JTTELcDtbE) · [Dave G Investing 联播](https://www.youtube.com/watch?v=mmD28kHDC2w) · [RKLB 2026 Q3 Form 8-K 财务对账](https://www.orbitalpha.cloud/results/rklb-q3-2026) · [OSC 1.5 亿美元贷款摘要](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron)
-- 口径与利益披露：本场 1 小时专访由 Rocket Lab（Nasdaq: RKLB）散户与投资观察栏目 Rocket Lab Weekly（Vince、Dave G、Scott O、Matt）在 Q3 财报后于 2026-11-21 录制播出，受访方为公司 CEO Sir Peter Beck 与 CFO Adam Spice，具有天然的上市管理层正面路演激励，且主持群多为公开多头股东；二手公众号《火箭Lab》译稿存在听写音译失真与小数点级编译错误，下文全部核心事实均经 SEC Form 8-K、OSC 公告及收购档案交叉复核。
-- ==核心结论==：Peter Beck 对 Archimedes 延迟“正式鉴定（Qualification）”的解释并非技术卡壳遮掩，而是清晰的工程取舍——只要火箭首飞窗口（已推迟至 2027 年）尚未到来，冻结设计拿一张静态鉴定证书后就必须转为增量鉴定，不如持续把同一台发动机烧到总装集成前以榨干可靠性余量；更关键的商业信号在“端到端垂直整合反哺发射”：独立卖发动机或造纯通用火箭已很难成立（正如其在访谈中以 ULA Vulcan/BE-4 与 AST SpaceMobile Blacklift 对比），Rocket Lab 正借 Electron（第 100 次发射达成、HASTE 放量与 2029 年后 SpaceX Transporter/Bandwagon 潜在退出窗口）提供稳定小载重现金流，再用 80 亿美元并购 Iridium（占领 Neutron 约 50% 自用发射配额）与 GEOST/Mynaric/Motiv/Gauss 组件闭环，把发射稀缺性变现为高毛利星座运营与国防主承包商溢价。
+### 核心定义、背景归属与实证边界
 
----
+- ==Rocket Lab Q3 2026 业绩与 Neutron OSC 贷款承诺是什么（核心定义）==：本条目归档对象为 Rocket Lab（NASDAQ: RKLB）2026 年 Q3（截至 2026 年 9 月 30 日）SEC Form 8-K 与 Form 10-Q 财务披露，以及美国国防部（Department of War）战略资本办公室（Office of Strategic Capital, OSC）于 2026 年 11 月 9 日向其主要运营子公司 Rocket Lab USA 签署的 \$150M 有条件贷款承诺，用于解决 Neutron 中型可复用火箭在完成首飞后提升发射频次（cadence）所需的船舶、复合材料结构件、发动机产能及发射台周转基建融资缺口，避免在 Iridium 并购消耗逾 \$3.0B 现金后额外稀释股权。
+- 背景与归属：已归档一手可核验信源为 Orbit Alpha 依据 Rocket Lab 2026 年 11 月 9 日 SEC EDGAR Form 8-K / Exhibit 99.1、Q3 Form 10-Q 及 US Department of War OSC 官方公告编制的定量摘要（[RKLB Q3 2026 业绩汇总](https://www.orbitalpha.cloud/results/rklb-q3-2026) 与 [Neutron OSC \$150M 贷款分析](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron)）；外部引用源包括 Yahoo Finance、Investing.com、Defense Daily 及 Air & Space Forces Magazine。
+- 核心实证与边界：Q3 2026 单季营收同比增 73% 至创纪录的 \$267.8M（约 \$268M），积压订单环比增 52% 至 \$3.57B（117 次发射），GAAP 运营现金流转正至 +\$7.2M，期末现金及等价物为 \$4.45B（现金及有价证券合计 \$4,703.8M）；但同期 GAAP 净亏损由 \$18.3M 扩大至 \$79.7M（每股亏损由 \$0.03 扩大至 \$0.12），Non-GAAP 毛利率由 41.9% 回落至 38.4%，且 Neutron 首飞时间表已延后至不早于 2027 年。信源边界方面，Rocket Lab Weekly（2026-11-21）两路 YouTube 联播长访谈视频（[视频 _JTTELcDtbE](https://www.youtube.com/watch?v=_JTTELcDtbE) 与 mmD28kHDC2w）未在归档环境中保留可下载字幕或完整英文逐字稿，Rocket Lab 官网与 GlobeNewswire 通稿在直连请求下返回 403，因而阿基米德（Archimedes）发动机认证细节、访谈口头利率表述（如接近 SOFR + 100 bps）以及 Neutron 自用 50% 发射配额远期单价尚无已归档一手原文可证；OSC \$150M 承诺亦仍处于未正式交割状态，利率、期限与契约条款尚未在 8-K 公开。
+> 口径与利益披露：SEC Form 8-K、Form 10-Q 与 Department of War OSC 公告为监管披露与联邦信贷项目官方口径；汇编方 Orbit Alpha 为面向航天上市公司的免费数据面板与周报（页面含 TradingView 等联属链接佣金提示，非投资建议），其衍生比例测算（如 Iridium 交割后留存现金占比）基于公开财报与 11 月 10 日股价倒推。
 
-### 一、 事实纠偏：中文译稿中必须剥离的 10 倍数字错译与专名音译误差
+### 一、核心机制与关键数据
 
-对照 Rocket Lab 2026-11-09 发布的 Q3 Form 8-K / Exhibit 99.1 及公开并购档案，触发线索中文译稿存在多处需原位纠正的硬伤：
+#### 1. Q3 2026 财务表现与订单结构
 
-| 原文（中文译稿）出现字段 | 一手原文与 SEC / 公开档案核实口径 | 偏差性质与投研影响 |
+依据 [Rocket Lab Q3 2026 业绩摘要（Form 8-K & Exhibit 99.1）](https://www.orbitalpha.cloud/results/rklb-q3-2026)，截至 2026 年 9 月 30 日的三个月内，Rocket Lab 收入与订单规模继续扩张，但 GAAP 利润仍承压：
+
+- 收入与利润率：Q3 营收 \$267.8M（较去年同期 \$155.1M 增长 73%，较 Q2 2026 高出 \$34M）；GAAP 毛利 \$90.1M，Non-GAAP 毛利率 38.4%（此前为 41.9%）。
+- 亏损与现金流：GAAP 净亏损 \$79.7M（同比 \$18.3M），每股亏损 \$0.12（同比 \$0.03）；Adjusted EBITDA 为 -\$18.0M（较去年同期的 -\$26.3M 收窄）；单季 GAAP 运营现金流录得 +\$7.2M，为单季转正。对照 Q3 Form 10-Q 累计口径，2026 年前九个月经营活动现金流出 \$127.3M、资本开支 \$84.2M，两者合计 \$211.4M（季均现金消耗约 \$70.5M）。
+- 资产负债表与在手订单：2026 年 9 月 30 日现金及等价物 \$4.45B（2025 年底为 \$828.7M），现金及有价证券总额 \$4,703.8M（约 \$4.70B）；总积压订单（Backlog）达 \$3.57B，较 Q2 2026 末增长 52%，其中包括创纪录的 117 次发射积压订单。Q3 单季新签 Electron、HASTE 与 Neutron 发射合同约 \$1B，航天系统（Space Systems）新签订单 \$470M。
+
+#### 2. Neutron、航天系统推进与 Q4 2026 指引
+
+- Neutron 交付与首飞节点：Q3 单季签署超 \$515M 的 Neutron 发射合同，使其积压订单增至 16 次任务；首枚 Neutron 飞行硬件已运抵 Launch Complex 3 进行总装、集成与测试（assembly, integration and testing），但首次发射窗口明确推迟至不早于 2027 年。
+- 航天器在轨与建造管线：季度内 12 颗 Rocket Lab 制造的航天器成功发射并投入运行，其中包括 8 个 Globalstar 卫星平台以及一对 NASA Mars 科学探测器（twin NASA Mars science spacecraft），另有超过 55 颗航天器处于研发与建造阶段。
+- Iridium 并购进展：待完成的 Iridium 收购案已获得 Iridium 股东批准并实现资金全额覆盖，目标于 2027 年中完成交割。
+- Q4 2026 业绩指引与股价反应：公司预计 Q4 2026 营收 \$270M 至 \$290M，GAAP 毛利率 34% 至 36%，Non-GAAP 毛利率 39% 至 41%，Adjusted EBITDA 亏损 \$14M 至 \$20M。财报公布后，RKLB 股价于 11 月 9 日盘后下跌 3.8%（据 Investing.com）；11 月 10 日盘中一度下探至 \$54.96（较 11 月 9 日收盘价 \$58.86 下跌 6.6%），至纽约午后回升至 \$60.06（上涨 2.0%），较 52 周高点 \$151 仍低 60%。
+
+#### 3. Pentagon OSC \$150M 有条件贷款的条款与资本算账
+
+依据 [Department of War OSC 公告与 Orbit Alpha 测算](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron)，该笔贷款的核心价值在资金成本与投向约束，不构成短期流动性救济：
+
+- 资金用途锁定在首飞之后：OSC 列明的贷款支持方向包括加快箭体交付与发射前处理、扩充海上回收与运输船舶、扩大复合材料结构与发动机产能，以及缩短两次发射间隔的基础设施建设。由于上述支出属于发射频次爬坡（cadence spending），在 Neutron 2027 年首飞前且在完成财务、法律、技术与尽调前提条件并签署最终协议前，资金预计不会大规模提取。
+- 并购后现金垫的真实占比：以 9 月 30 日 \$4,703.8M 现金及有价证券计，\$150M 仅占 3.2%；但 Iridium 交易需耗用超 \$3.0B 现金（含股权对价、部分 Iridium 债务偿还及交易费用），交易完成后 Rocket Lab USA 还将为约 \$1.8B、期限至 2030 年 9 月的 Iridium 定期贷款提供担保。扣除逾 \$3.0B 现金支出后，账面留存现金将低于 \$1.70B（未计入交割前 9 个月运营消耗），此时 \$150M 占留存现金约 9%，可覆盖约 2.1 个季度的前九个月季均 \$70.5M 运营加资本开支消耗。
+- 融资工具比较与利率机制：若按 11 月 4 日 632.0M 总股本与 11 月 10 日 \$60.06 股价测算，公开增发 \$150M 仅需发行约 2.5M 股（稀释 0.4%），但 RKLB 股价较 52 周高点 \$151 折价 60%，且 2026 年已通过场内增发（ATM）扩张股本。OSC 贷款按交割日同期限美国国债收益率（US Treasury yield）加风险溢价确定固定利率，较 Rocket Lab 此前票面 4.25%、实际利率 5.0% 的 2029 年到期可转债（绝大部分已转股，仅余 \$1.3M 未偿）更具利率与防稀释优势。
+- 政策信号边界：OSC 已于 10 月 26 日向另一家可复用火箭开发商 Stoke Space 授予同等规模 \$150M 有条件贷款承诺，用于其在 Cape Canaveral 建设第二座发射台。五角大楼的信用支持属于对美国整体可复用发射产能的扩充（不构成对 Neutron 优于竞争对手的排他性背书）。
+
+### 横向对比
+
+![机制横向对比：Rocket Lab vs Stoke Space](assets/auto_beec6a72_matrix.svg)
+
+| 对比维度 | Rocket Lab（Neutron OSC 承诺） | Stoke Space（Cape Canaveral 二号台） | 参照口径 / 备注 |
+| :--- | :--- | :--- | :--- |
+| 宣布时间与机构 | 2026-11-09 · Department of War OSC | 2026-10-26 · Department of War OSC | 均为 OSC Credit Program 有条件贷款承诺 |
+| 承诺金额 | \$150M | \$150M | 需满足财务、法律、技术与尽调条件后方可交割 |
+| 核心投向 | 首飞后回收与运输船舶、复材与发动机扩产、缩短发射间隔基建 | Cape Canaveral 第二座发射台建设 | 旨在扩充美国整体中型/可复用发射能力 |
+| 财务与商业约束 | 首飞不早于 2027 年；Iridium 交割耗资逾 \$3.0B 并新增约 \$1.8B 贷款担保 | 属于同类竞争性发射商基建扩充 | 行业背景含 SpaceX 计划待 Starship 周均多次可靠飞行后逐步退出 Falcon 9（2028 年后不再接单）与 Amazon Leo FCC 履约压力 |
+
+| Rocket Lab 融资与财务口径 | 核心数值 | 关键限制与对应关系 |
 | :--- | :--- | :--- |
-| 第三季度 GAAP 运营现金流正 7200 万美元 | 实为 +\$7.2M（720 万美元），由有利的大型客户里程碑付款时点推动 | ❌ 小数点 10 倍错译（本工作台核查）：若误信 7200 万美元，会严重高估并购前单季内生造血斜率 |
-| 47 亿美元现金 | Q3 期末现金及等价物 \$4.45B（较 2025 年底 \$828.7M 飙升，含并购备付现金及流动性合计约 \$4.70B） | ⚠️ 口径差异（本工作台核查）：需区分无限制现金与含 ATM 增发备付 Iridium 交易的流动性池 |
-| Aridium / 铱星 | Iridium Communications（2026-06 宣布 \$8B 现金+股票收购，99.6% 股东通过，拟 2027 年中交割） | ✅ 专名还原：访谈中“16 次 Neutron 外售 + 自用一半（约 32 次飞向 2030 年代）”即指整合 Iridium 需求 |
-| GEIOS / Manaric / Monarch / Motive / Gaus / Blacklift | 分别为 GEOST（2025-08 收购，EO/IR 载荷）、Mynaric（2026-04 收购，激光星间链路）、Motiv Space Systems（2026 年中收购并更名 Rocket Lab Robotics）、Gauss 霍尔电推进（2026-04 发布，年产 >200 台）、AST SpaceMobile Blacklift 火箭 | ✅ 专名还原：清晰拼出 Rocket Lab 太空系统（Space Systems）的全栈自研组件矩阵 |
-
----
-
-### 二、 Neutron 复材工艺、Archimedes 鉴定与“拒卖独立发动机”底层逻辑
-
-#### 1. 碳纤维（Carbon Composites）vs. 不锈钢的迭代非线性
-- 面对外界以 SpaceX Starship 改用不锈钢质疑 Neutron 延期的声音，Peter Beck 给出制造业工程反驳：碳纤维难点高度前置在模具与首台工装（如 Electron 时期前穹顶可单手拎起，改模具极快；Neutron 尺寸放大后每次修改重做周期极其痛苦），但一旦固化工艺，大尺寸批量制造速度反而显著加快。新西兰 Core Builders Composites（前身为制造美洲杯与 SailGP 帆船的班底，现称 Rocket Lab Works 工厂）制造 Hungry Hippo 整流罩与二级部件并运往弗吉尼亚 Wallops 发射场（LC3），目前全员围绕 Neutron 冲刺，后续随产线稳定再分流至航天器结构制造。
-
-#### 2. Archimedes 为何延迟“勾选正式鉴定完成”
-- 面对“离鉴定终点线还有多远”的追问，Peter Beck 否认存在固定日期门槛：发动机在所有工况时长、冷箱、TVC 摆动、混合比、MPS 吸入压降等测试科目上均已覆盖，但 Rocket Lab 的标准是冻结设计后用一台发动机一次性连续数周跑完正式鉴定，且一旦宣布鉴定完成，后续任何微调都必须走“增量鉴定（Incremental Qualification）”流程（如同 Rutherford 在约 15 年里持续微调）。因此工程最优解是在火箭完成总装、待集成到一级底部前才正式冻结敲章，在此之前尽量往台架上堆测试小时数。✅ 工程逻辑自洽（本工作台核查）：以 Neutron 首飞已被推迟至 2027 年初之后（NET 2027）的现实为前提，现在过早宣布 Archimedes 鉴定冻结毫无加速首飞的意义，反而锁死工程迭代空间。
-
-#### 3. 绝不独立对外出售 Rutherford 与 Archimedes
-- 针对 Firefly、AST SpaceMobile（Blacklift）及发动机外售趋势，Peter Beck 直接回答“不会”，CFO Adam Spice 给出系统工程与商业双维度解释：① 火箭各子系统处于相互拉扯的动态权衡中（“当所有工程学科都不满意时才算定型”），锁定外购发动机规格会剥夺整箭在结构、航电间微调耦合旋钮的能力（点名 ULA Vulcan 与 BE-4 供货矛盾作为反例）；② 独立发动机本身并不是好生意，只有作为端到端太空平台的“巴士”才有定价权。
-
----
-
-### 三、 发射业务双引擎：Neutron 爬坡节奏 vs. Electron“2029 年拼车退潮”红利
-
-| 载具与基础设施 | 关键定量与运营现状（含 26Q3 8-K 交叉数据） | 管理层对未来 1–3 年判断与风险边界 |
-| :--- | :--- | :--- |
-| Neutron 首飞与发射台 | 首飞目标 NET 2027；首套飞行硬件已运抵 Wallops LC3；首飞载荷暂无具体公布，不设类似 Roadster 的炫技优先级；现有 16 次外售（Q3 新签 >\$515M），目标自用占约 50% | LC3 旁若有其他厂商火箭（原文音译 ACS）失利爆炸会连带殃及，Beck 坦言对此“确实担心”；从 Wallops 飞太阳同步轨道做狗腿机动会损失 20%–30% 运力，未来必然需要另建第二座太阳同步发射台 |
-| Neutron 回收船与 OSC 贷款 | 首艘海上驳船 ROI（Return On Investment）在路易斯安那船厂建造，目标 2027 年 Q2 就绪接应第二发回收；最终至少需要 2 艘以对冲单船长航时周转 | 五角大楼 OSC \$150M 有条件贷款资金成本接近 SOFR + 100 bps，灵活性极高（可覆盖已支出产能资本开支）；因驳船另有融资渠道，该 1.5 亿美元不必锁死在海上资产上 |
-| Electron 与 HASTE | 2026 年 11 月中旬刚完成第 100 次发射（Peter Beck 因前 6 次去现场均推迟而被禁足，第 100 次才首次现场观礼）；总发射积压 117 次；当前工厂年产能设计为 52 枚（每周 1 枚） | Beck 明确 Electron 回收已无经济性（产线省下数千工时且 BOM 持续下降，海上打捞收益已高度边际化）；扩至年产 100 枚仅需增加 50,000–75,000 平方英尺及数千万美元轻量资本，真正瓶颈在总装熟练技工，提前期约 2 年 |
-
-- ⚠️ 关键商业推演核查（本工作台推断）：Adam Spice 在访谈中给出一个极具价值的反常识判断——Electron 真正的需求与涨价拐点尚未完全体现在当下财报里，而将在未来 6 到 9 个月（推进至 2027 年下半年）浮现。逻辑链是：SpaceX Falcon 9 Transporter 与 Bandwagon 拼车窗口正随 Falcon 退役预期收紧（传闻 2028 年后不再新接拼车预订），卫星客户通常提前 2 年做发射规划，一旦 2027 年初各家规划部门发现“2029 年后已无廉价拼车档期”，Electron 将成为小卫星专用发射的唯一规模化替代品，从而同时释放量增与提价空间。
-
----
-
-### 四、 太空系统、国防两用边界与 Iridium 并购后的资本结构
-
-1. 全栈组件内部消化率与并购滚雪球：
-   - Q3 太空系统（Space Systems）营收达 \$214.8M，Q3 新增预订 \$470M（年初至今 \$688M），10-Q 积压增长由合同行权与并购贡献共同驱动。
-   - 2025 年 8 月收购的 GEOST 帮公司拿下 SDA Tranche 3 Tracking Layer（跟踪层）；2026 年 4 月推出的自研 Gauss 霍尔电推进系统目前几乎 100% 内部自用，优先保障长滩高优先级国防卫星交期（避免此前外部电推进供应商拖累进度），待内部交付完成后再外销，可适配 Photon、Lightning、Flat 等全系列总线；Mynaric 补齐激光星间链路（星地链路尚需推进），但通信射频载荷仍是少数需继续补强“自研还是外购”的短板；Motiv 机械臂已拿下 NASA“Fly Foundational Robots”2027 年底搭载 Astro Digital 卫星的任务。
-2. “不造进攻性武器”与国防总包的灰色地带：
-   - 面对 SDA、Golden Dome 与天基拦截器（SBI）机会，Peter Beck 重申“Rocket Lab 不会出现在地面弹药上”，公司拒接常规高风险 NASA 月球主承包商项目（如 11 月 7 日 100 亿美元 CLPS2），宁可做供应链与任务合作伙伴以规避单届政府预算反复风险；对于轨道数据中心（已接 StarCloud 订单），Peter Beck 保持理性冷静态度——不押注全副身家做商业太空算力中心，但保留光学通信与国防算力节点的可选性，哪怕“将来证明我错了”也能用现有 100% 自产组件快速跟进。
-3. 财务拐点与 Iridium 交割后的流动性安全垫：
-   - 2026 Q3 营收 \$267.8M（YoY +73%），GAAP 净亏损 \$79.7M（EPS -\$0.12，含 \$27M 过桥贷款终止费及约 \$43M 融资展期等一次性交易费用），Q4 营收指引 \$270M–\$290M（未假设 Q4 交割 Iridium，仍待 FCC 审批）。
-   - 交割 Iridium（约 2027 年中）将动用大量现金并承接约 \$1.8B Term Loan B 定期贷款，管理层目标在交割后仍保留 \$1B–\$1.5B 健康流动性，随后凭借 Neutron 首飞后研发费用锐减（初期建立 4–6 枚可复用箭队每枚约 \$50M 资本开支）与合并后 Iridium 的稳态现金流反哺还债。✅ 资本结构逻辑清晰但容错率收紧（本工作台核查）：交割后流动性从 \$4.45B–\$4.70B 降至 \$1B–\$1.5B 且背负 \$1.8B 债务，意味着 2027 年 Neutron 首飞不能出现灾难性炸毁或再推迟 18 个月以上，否则研发资本开支尾巴与还本付息将形成现金流共振挤压。
+| OSC 有条件贷款承诺 | \$150M（占 \$4.70B 现金的 3.2%，占 Iridium 后 <\$1.70B 留存现金的约 9%） | 按交割日同期限 US Treasury 收益率加风险溢价定息；未交割前不提供即时现金流 |
+| 既有 2029 年到期可转债 | 票面 4.25% / 实际利率 5.0%，仅余 \$1.3M 未偿 | 绝大部分已转股，后续增量融资需避免在股价较 \$151 高点回撤 60% 时低位扩股 |
+| 等额 \$150M 股权融资测算 | 按 \$60.06 计需增发约 2.5M 股（占 632.0M 股本的 0.4%） | 稀释比例虽低，但叠加 2026 年 ATM 增发历史仍会向二级市场释放低位融资信号 |
 
 ### 核心观点
-- ==观点==：Rocket Lab 的真实估值锚点已不再是单一“小型火箭股”或单箭与 SpaceX 对打的发射商，而是正在成型的“非 SpaceX 阵营唯一全栈太空工业主承包商”（Electron 现金流奶牛 + Neutron 中型复用运力 + 太空系统高自给率组件 + Iridium L 波段运营星座）。只要 Neutron 在 2027 年完成首飞入轨并控制住前 4–6 枚复用箭队的制造资本开支，Iridium 交割后的经常性现金流与 2029 年后小卫星拼车退潮引发的 Electron 提价周期，将把公司推入稳定的正向自由现金流与去杠杆通道；反之，译稿中诸如“7200 万美元单季运营现金流”的夸大口径不应成为乐观定价的依据。
+
+- ==观点==：本工作台推断，Q3 2026 财报与 OSC \$150M 贷款承诺共同确立了 Rocket Lab 在 2027 年前的资产负债表双重约束——在手发射与航天系统订单（\$3.57B）和单季经营现金流转正（+\$7.2M）已验证现有 Electron/HASTE 与航天器平台业务的商业造血能力，但 Iridium 并购将抽走逾 \$3.0B 现金并引入约 \$1.8B 担保债务（至 2030 年 9 月），使 Neutron 后续批产与发射频次爬坡对低成本专款信贷（避免低位股权增发）产生实质依赖；在 Neutron 首飞（不早于 2027 年）、OSC 贷款正式交割 8-K 利率披露以及 Rocket Lab Weekly 长访谈中关于发动机认证的一手英文逐字稿补齐前，Neutron 的首飞兑现节奏与并购后资本留存安全垫仍是最核心的观察变量。
 
 ---
 

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 546" width="960" height="546" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="546" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 分布式计算</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">东京大学 &amp; NTT vs 乌普萨拉大学 vs John Carmack × Elon M…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="388" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">东京大学 &amp; NTT（SS-DFA + Single-Map）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">核心定位</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">光电物理深度学习训练与推理引擎</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">物理机制与介质</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">200 m 单模光纤 + LiNbO3 MZM；60 Gbaud TDM</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">环路</text>
+  <line x1="50.0" y1="253" x2="303.3" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">关键量化指标</text>
+  <text x="50.0" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">MNIST 97.10% 物理准确率；数字训练 FLOPs 降</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">~90%、参数降 ~75%</text>
+  <line x1="50.0" y1="321" x2="303.3" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">适用边界</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">时序与图像前向/替代反向任务；依赖外部激光</text>
+  <text x="50.0" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">/AWG/示波器</text>
+  <line x1="50.0" y1="389" x2="303.3" y2="389" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="403.0" fill="#5A554C" font-size="11.2" font-weight="400">落地阶段</text>
+  <text x="50.0" y="419.0" fill="#2E322F" font-size="11.8" font-weight="400">实验室 200 m 单环台架实测；整机墙插功耗未</text>
+  <text x="50.0" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">披露</text>
+  <rect x="337.3" y="96" width="285.3" height="388" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">乌普萨拉大学（Fiber Memory）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">核心定位</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">万卡集群静态权重光学广播延迟线</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">物理机制与介质</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">~1,000 km 级联 MCFs + DWDM + CPO 分光抽头</text>
+  <line x1="353.3" y1="237" x2="606.7" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">关键量化指标</text>
+  <text x="353.3" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">70 GB 权重取代 700 TB HBM 副本；权重能耗降</text>
+  <text x="353.3" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">&gt;70%（0.7 vs 4.0 pJ/bit）</text>
+  <line x1="353.3" y1="305" x2="606.7" y2="305" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="319.0" fill="#5A554C" font-size="11.2" font-weight="400">适用边界</text>
+  <text x="353.3" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">仅限不可变流式权重广播，不支持随机读写与</text>
+  <text x="353.3" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">KV Cache</text>
+  <line x1="353.3" y1="373" x2="606.7" y2="373" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="387.0" fill="#5A554C" font-size="11.2" font-weight="400">落地阶段</text>
+  <text x="353.3" y="403.0" fill="#2E322F" font-size="11.8" font-weight="400">系统级解析建模阶段，无实硅 3R 再生器与 BER</text>
+  <text x="353.3" y="419.0" fill="#2E322F" font-size="11.8" font-weight="400">长期数据</text>
+  <rect x="640.7" y="96" width="285.3" height="388" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">John Carmack × Elon Musk 构想与产业落</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">地</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">核心定位</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">在途 L2 光缓存 / 自由空间激光链路思想实验</text>
+  <line x1="656.7" y1="204" x2="910.0" y2="204" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="218.0" fill="#5A554C" font-size="11.2" font-weight="400">物理机制与介质</text>
+  <text x="656.7" y="234.0" fill="#2E322F" font-size="11.8" font-weight="400">200 km 光纤（n ≈ 1.468）或 2,000–4,000 km</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">真空 ISL</text>
+  <line x1="656.7" y1="272" x2="910.0" y2="272" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="286.0" fill="#5A554C" font-size="11.2" font-weight="400">关键量化指标</text>
+  <text x="656.7" y="302.0" fill="#2E322F" font-size="11.8" font-weight="400">256 Tbps 链路驻留 32 GB（32 TB/s）；真空传</text>
+  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">输快 ~47%</text>
+  <line x1="656.7" y1="340" x2="910.0" y2="340" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="354.0" fill="#5A554C" font-size="11.2" font-weight="400">适用边界</text>
+  <text x="656.7" y="370.0" fill="#2E322F" font-size="11.8" font-weight="400">仅限顺序流式读取；真空受限于光束衍射与跟踪</text>
+  <text x="656.7" y="386.0" fill="#2E322F" font-size="11.8" font-weight="400">功耗</text>
+  <line x1="656.7" y1="408" x2="910.0" y2="408" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="422.0" fill="#5A554C" font-size="11.2" font-weight="400">落地阶段</text>
+  <text x="656.7" y="438.0" fill="#2E322F" font-size="11.8" font-weight="400">停留在 X 讨论；SpaceX 实务已通过收购 Mesh</text>
+  <text x="656.7" y="454.0" fill="#2E322F" font-size="11.8" font-weight="400">Optical 落向 1.6T 光模块</text>
+  <text x="34.0" y="510.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明 原文表格自动编译</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 491" width="960" height="491" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="491" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 宏观与金融</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">大型行 vs 地方行 vs 信用金库</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="333" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">大型行（Major banks，10 家）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">资产与贷款特征</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">市场利率（TIBOR）挂钩贷款占比高，海外贷款</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">占比 &gt;30%（含外币基金 9%、项目融资 12%、数</text>
+  <text x="50.0" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">据中心 1%）</text>
+  <line x1="50.0" y1="217" x2="303.3" y2="217" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">加息期盈利与利差弹性</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">PPNR 与 RORA 改善最快，外币业务面临融资成</text>
+  <text x="50.0" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">本与信用利差波动</text>
+  <line x1="50.0" y1="285" x2="303.3" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">核心风险敞口与传染渠道</text>
+  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">海外 NBFI/PC 基金/数据中心提款与估值风险；</text>
+  <text x="50.0" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">证券浮亏直接计入 CET1 监管资本</text>
+  <line x1="50.0" y1="353" x2="303.3" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">监管底线与测压韧性</text>
+  <text x="50.0" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">CET1 底线 4.5%+缓冲（2.5%+SIB）；三大压力测</text>
+  <text x="50.0" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">试均值全程高于监管要求</text>
+  <rect x="337.3" y="96" width="285.3" height="333" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">地方行（Regional banks，95 家）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">资产与贷款特征</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">区域房贷（超 35 年新发占比过半）、跨县共通</text>
+  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">敞口与银团房地产基金（47.0% 大型行牵头）并</text>
+  <text x="353.3" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">行</text>
+  <line x1="353.3" y1="217" x2="606.7" y2="217" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">加息期盈利与利差弹性</text>
+  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">净利息收入随市场挂钩贷款稳步改善，部分高存</text>
+  <text x="353.3" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">贷比银行受高息揽存推升负债成本</text>
+  <line x1="353.3" y1="285" x2="606.7" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">核心风险敞口与传染渠道</text>
+  <text x="353.3" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">跨县非主银行信息滞后、房地产基金夹层贷款、</text>
+  <text x="353.3" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">存款结构向大额高息企业定存转移</text>
+  <line x1="353.3" y1="353" x2="606.7" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">监管底线与测压韧性</text>
+  <text x="353.3" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">国内行 Core capital 底线 4%；减债缩久期显著</text>
+  <text x="353.3" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">收窄浮亏，监管与市值口径均高于底线</text>
+  <rect x="640.7" y="96" width="285.3" height="333" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">信用金库（Shinkin banks，247 家）</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">资产与贷款特征</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">地区中小企业与个人客户为主，日元债券持仓占</text>
+  <text x="656.7" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">总资产比重高、久期相对较长，股票占比低</text>
+  <line x1="656.7" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">加息期盈利与利差弹性</text>
+  <text x="656.7" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">新发贷款利率上行最缓，为留存粘性存款克制存</text>
+  <text x="656.7" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">款提价，部分机构因出售浮亏日债录得已实现亏</text>
+  <text x="656.7" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">损</text>
+  <line x1="656.7" y1="285" x2="910.0" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">核心风险敞口与传染渠道</text>
+  <text x="656.7" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">日元长久期债券估值浮亏（在全部证券按市值计</text>
+  <text x="656.7" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">价测试中对资本下拉幅度最显著）</text>
+  <line x1="656.7" y1="353" x2="910.0" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">监管底线与测压韧性</text>
+  <text x="656.7" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">国内行 Core capital 底线 4%；虽估值承压但</text>
+  <text x="656.7" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">PPNR 改善与滚降效应逐步修复损失吸收力</text>
+  <text x="34.0" y="455.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 日本銀行《金融システムレポート（2026年10月号）》：加息周期下银行拨备缓冲与住宅贷款风险压力评估 原文表格自动编译</text>
+</svg>

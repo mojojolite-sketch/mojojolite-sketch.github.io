@@ -33,7 +33,7 @@
 
 关联文章：[《Turbalance：通过大基数交换机突破"网络墙"》](../../blogs/Turbalance%EF%BC%9A%E9%80%9A%E8%BF%87%E5%A4%A7%E5%9F%BA%E6%95%B0%E4%BA%A4%E6%8D%A2%E6%9C%BA%E7%AA%81%E7%A0%B4_%E7%BD%91%E7%BB%9C%E5%A2%99_.md)
 
-> 追查结论摘要：来源：IEEE Hot Interconnects 33 (HotI 2026) · P. Berdesinski, L. Montigny (Turbalance) & J. Shalf, G. Michelogiannakis (LBNL)：Breaking Through the Network Wall: Petabit-Class Switching for Single-Hop MoE Training at Scale（2026-08）；对照一手：Broadco…
+> 追查结论摘要：Turbalance HotI 2026 大基数交换机研究是什么（核心定义）：这是 Turbalance（运营品牌 Turba Labs）与劳伦斯伯克利国家实验室（LBNL）在 IEEE Hot Interconnects 33（HotI 2026，2026 年 8 月）发表的仿真研究，评估以单颗约 1 Pbps（5,120 条 200G SerDes 通道、约 10 倍于现有交换芯片基数）的假想大基数交换 ASIC 构建全对等单跳扁平网络，用于突破前沿万亿级 MoE 训练在…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

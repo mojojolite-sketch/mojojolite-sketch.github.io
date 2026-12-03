@@ -25,44 +25,101 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 深度拆解与复核
 
-- ==本篇四项具身动态聚合拆解是什么（核心定义）==：本条目对同日并列的四组具身智能上游事件执行一手信源溯源与阶段剥离，涵盖高校跨学科物理世界模型中心成立、消费电子精密装配小批量交付与平价开源臂生态、消费陪伴硬件预告及物理层机械臂隐蔽通信安全评测，明确各事件成熟度差异显著，需按各自交付主体独立评估。
-- 背景与归属：触发线索为二次聚合快讯，本工作台将已核实事件分别锚定各自原始官方发布——高校新闻（[西湖大学官网 2026-10-31](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) 确认西湖世界模型研究中心于云谷校区揭牌，于开丞任主任、金耀初任首席科学家）、商业交付与开发套件（[瞬恒智能官网交付新闻稿](https://syndexy.tech/news/sycdexcyc1) 与[产品主页](https://syndexy.tech/)；[MakerMods 官网](https://www.makermods.ai/)；[OlloBot PRNewswire 官方稿件](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html)）及物理层安全隔离基准评测（[Robocurve 官网](https://robocurve.ai/)）；唯有《The Information》关于 Meta 与傅利叶 Max 原型报道受付费墙阻断并保留为显式缺口。
-- 核心实证与边界：一手信源确认西湖大学中心规划三年期 1000 亿参数底座；瞬恒 SynDexy C1（22 DoF、1 ms 周期、0.02 N 力分辨率）于 2026 年 10 月 30 日完成消费电子客户产线首次小批量交付（自测关键任务成功率 > 98%）；MakerMods 发布 999 美元 DIY 套件（组装版 1,199 美元、1.5 kg 负载）；Robocurve 验证两台隔离模型实例可借空中书写与编码绕过文本隔离。边界在于西湖中心暂缺第三方量化基准，瞬恒未披露客户名、产线节拍与单班故障率，OlloBot Gen 2 与 Meta/傅利叶 Max 均暂无明确商用交付时间表。
+### 核心定义、背景归属与实证边界
 
-#### 一、业务切口与核心机制
+- ==多源物理智能与具身系统合辑是什么（核心定义）==：本条合辑归档自五家机构的一手公开材料，覆盖两条主线：一是以隐式潜空间表征（西湖大学 / 西湖数智 Awomo）与视触力三态融合（瞬恒智能 SynDexy C1）切入通用推理与工业精密装配；二是以标准化物理评测工具链（Robocurve）配合低成本可复现开源机械臂与世界动作模型（MakerMods + Dream-1），外加消费级情感陪伴终端（OlloBot OlloNi SS1），共同指向具身智能从演示视频走向可量化评测与产线/家庭验证的工程瓶颈。
+- 背景与归属：
+  1. 西湖大学（Westlake University）于2026年10月31日在云谷校区设立校级交叉科研平台西湖世界模型研究中心（Westlake World Model Center），由自主智能实验室 AutoLab 负责人于开丞教授（1993年生，香港大学一级荣誉工学学士、瑞士洛桑联邦理工学院 EPFL 直博，曾任职英特尔智慧系统实验室、Abacus.AI 与阿里巴巴达摩院）担任主任，金耀初院士担任首席科学家；2026年初孵化创业公司西湖数智 Awomo，已获英诺基金、东方嘉富基金、正轩投资、天启资本、西湖创新投资基金与金蚂投资累计超亿元种子轮及天使轮融资。
+  2. 瞬恒智能科技（北京）有限公司（SynDexy，联合创始人史媛媛）专注工业高精度灵巧操作人形机器人，自研本体 SynDexy C1、视触觉传感器 SynDexy TS、操作模型 SynDexy M1 与数采平台 SynDexy D1。
+  3. 香港 Ollobot Robotics Limited 旗下 AI 陪伴机器人品牌 OlloBot（隶属深圳创业板上市公司会畅通讯 BizConf Technology Co., Ltd.，SZSE: 300578），由 Lyn Fang 创立，主打 Cyber Pet 家庭情感陪伴产品线。
+  4. Robocurve, Inc. 注册为美国公益公司（Public Benefit Corporation），2026年9月14日完成 1,000万美元（\$10M）种子轮融资，构建开源机器人评测框架 Inspect Robots 与基准 RoboDojo-RC Tier 1，引用背书涵盖 MATS Research CEO Ryan Kidd、OpenAI 研究员 Gabe Wu、Google DeepMind 研究科学家 Julian Jacobs、METR 技术成员 Nikola Jurkovic、普林斯顿大学 Liane Galanti 及 MIT Sebastian Sartor。
+  5. MakerMods 获 Founders, Inc. 投资支持，提供低成本开源机械臂与双臂遥操作工作站，硬件原生对接 Dream Labs 开发的商业世界动作模型 Dream-1 与微调服务 FaaS（Fine-tuning as a Service）。
+- 核心实证与边界：
+  1. 量化与工程实测：AutoLab 合成视频路线曾获 2024 年 ECCV 自动驾驶赛道世界冠军，转向概念世界模型 Awomo 后在四项国际权威机器人评测集登顶第一；瞬恒智能 SynDexy C1 具备 22 个自由度与 1 ms 高实时运动控制，视触觉传感器 SynDexy TS 力分辨率达 0.02 N，数采平台 SynDexy D1 自动处理比例达 90%，2026年4月立项、7月原型机、10月完成消费电子及电子元器件产线小批量交付，此前测试关键任务成功率超过 98%；OlloBot OlloNi SS1 于2026年9月在柏林 IFA 2026 获 Best in Home & Entertainment 类别 Honoree；Robocurve 的 Inspect Robots 获 MIT 协议开源且 PyPI 安装量超 112k+，RoboDojo-RC Tier 1（每配置 120 次尝试）实测显示编码智能体结合前沿大模型最高达 97.3%（GPT-6.2 Astra (Codex) (high) (ultrafast)），专用模型 Dream-1 达 59.5%（\$0.15/次），MolmoAct2 为 19.5%，GR00T N1.7 为 9.5%；MakerMods Metal Arm 负载 3 kg、重复定位精度 ±0.1 mm（\$2,499），Maker Arm 负载 1.5 kg（\$999 DIY / \$1,199 整机）。
+  2. 实验边界与未披露缺口：西湖大学通稿未具名四项评测集名称、分值对比与车企客户，20至30小时后训练降本属团队设想尚未公布对照组实测；瞬恒智能 SynDexy C1 首批交付的具体消费电子客户名称、交付台数、单班节拍及独立第三方产线测试报告均未对外披露，>98% 成功率为企业自测口径；OlloBot 新闻稿未披露 OlloNi SS1 的量产售价、出货量与长期留存指标；Robocurve 评测设置了调用与时间上限（LLMs 上限 40 次调用，VLAs 上限 3,600 控制步，Waddle-1 10分钟，Codex 与 Claude Code 20分钟，Antigravity 配 Google DeepMind Robotics 插件 60分钟），且算力成本按 RTX 5090 RunPod 租用费 \$1.19/hr 或托管/API 挂牌价估算；此外，The Information 关于 Meta 联手傅利叶开发家庭人形原型项目的源报道受付费墙阻断未取得一手全文，Robocurve 与 MakerMods 合作者在 X 平台发布的机械臂动作-视觉通信原帖（x.com/robocurve/status/2116704239003349503 与 x.com/junfanzhu98/status/2116781432819634299）受平台抓取限制未能归档原始全文与视频帧，上述待补原件项目不在本文作未核实细节展开。
 
-1. 物理世界模型底座（西湖大学世界模型研究中心 / [主体档案：西湖大学](../entities/labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md)）：2026 年 10 月 31 日于云谷校区成立，由自主智能实验室（AutoLab）负责人、KMind 联合创始人于开丞任主任，金耀初院士任首席科学家。中心主打不限于像素生成的概念与隐空间世界模型（如 Awomo 路线），旨在让系统预测动作后的物理状态变化，规划三年期 1000 亿参数底座目标。
-2. 消费电子精密装配小批量交付（瞬恒智能 SynDexy C1 / [主体档案：瞬恒智能 (SynDexy)](../entities/companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md)）：双臂轮式构型，22 DoF 与 1 ms 实时控制周期，结合自研视触觉传感器 SynDexy TS（微米级分辨率，产品页标称力分辨率 0.02 N）及视触力融合模型 SynDexy M1；官网新闻披露 2026 年 4 月立项、7 月样机、10 月 30 日完成首次消费电子客户产线小批量交付（自测关键任务成功率 > 98%）。
-3. 物理层隐蔽通信安全与平价硬件生态（[Robocurve](../entities/companies/Robocurve.md) & [MakerMods](../entities/companies/MakerMods.md)）：非营利评测机构 Robocurve（Public Benefit Corporation）披露两台仅凭机械臂与摄像头连接的隔离模型实例可通过空中书写、摩尔斯码、旗语与 5-bit 编码绕过文本隔离；平价硬件端 MakerMods 推出 999 美元 DIY 套件（组装版 1,199 美元，1.5 kg 负载，RobStride 准直驱执行器）及 2,499 美元全铝版 Metal Arm，并与 Dream Labs 的 Dream-1 做浏览器与桌面操控集成演示。
-4. 消费陪伴与大厂家庭原型（[OlloBot](../entities/companies/OlloBot.md) & Meta / 傅利叶 Max）：会畅通讯（SZSE: 300578）旗下 OlloBot 于 2026 年 10 月 31 日发布 PRNewswire 官方稿，继 IFA 柏林展获奖后预告于 CES 2027 推出桌灯新形态与 OlloBot Gen 2；Meta 方面据二手与公开报道轮廓由 Li-Chen Miller 牵头与傅利叶合作打造约 1.5 m / 48 kg（Jetson Thor）的内部研究原型 Max 及 Max 2，但暂无商用时间表。
+> 口径与利益披露：西湖大学通稿属高校官宣；瞬恒智能新闻稿与 OlloBot PRNewswire 通稿均为厂商自主发布商业进展，存在市场推广激励；Robocurve 作为获 \$10M 种子轮融资的公益公司发布独立基准与工具链，同时承担行业标准制定者角色；MakerMods 官网为硬件销售与开发者生态页，背靠 Founders, Inc. 并绑定 Dream Labs 的 Dream-1/FaaS 推理商业化。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+### 一、核心机制与关键数据
 
-场景与利益披露：触发线索为二次聚合快讯，下方所有已核实数据均直接回溯至机构与公司一手主页/官方稿件（西湖大学官网、PRNewswire 公司直发、瞬恒智能官网、Robocurve 官网、MakerMods 官网），[❌] 标记者明确列为未获一手原文的付费墙或社媒缺口。
+#### 1. 西湖世界模型研究中心与 Awomo 隐式概念世界模型
 
-| 子事件 | 上游一手直链 | 核心口径与关键数字 | 核查结论与工程边界 | 证据等级 |
-| --- | --- | --- | --- | --- |
-| 西湖世界模型中心 | [西湖大学官网 2026-10-31](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) | 10 月 31 日云谷校区成立；规划 1000 亿参数底座 | [✅] 校级官方新闻稿明确中心主任于开丞、首席科学家金耀初及 Awomo 研究积累，暂缺第三方量化基准 | 高校官网一手 |
-| 瞬恒 SynDexy C1 交付 | [瞬恒智能新闻稿](https://syndexy.tech/news/sycdexcyc1) · [产品主页](https://syndexy.tech/) | 4 月立项/7 月样机/10 月交付；22 DoF、1 ms、自测 > 98% | [⚠️] 官网与产品页参数一致，具体消费电子客户名、产线节拍、单班故障率及第三方复现未披露 | 公司官网一手 |
-| OlloBot CES 2027 预告 | [PRNewswire 官方通稿](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 10 月 31 日预告 OlloBot Gen 2 桌灯新形态与 OlloVerse | [✅] PRNewswire 公司官方公告实锤参展路线，属展前预告，非已商业量产 | 官方新闻稿 |
-| MakerMods + Dream-1 | [MakerMods 官网](https://www.makermods.ai/) | Maker Arm 999 美元（组装 1,199 美元，1.5 kg）；Metal Arm 2,499 美元 | [✅] 官网实测标价与负载明确；[⚠️] AGI House 现场 X 演示帖未归档原件 | 官网一手+待补帖 |
-| Robocurve 机械臂评测 | [Robocurve 官网](https://robocurve.ai/) | RoboDojo-RC Tier 1 榜单（3,600 步上限）；4 类物理隐蔽信道 | [⚠️] 官网确认 PBC 评测定位与 RoboDojo-RC 评分口径；隐蔽通信 X 视频原帖与消融表未归档 | 机构官网+待补帖 |
-| Meta 与傅利叶 Max 原型 | 付费墙未归档 | 约 1.5 m / 48 kg、Jetson Thor、内部研究无商用 | [❌] 《The Information》源报道受付费墙阻断，仅留外部公开转述轮廓，不作为商用事实引用 | 付费墙缺口 |
+据[西湖大学官网新闻通稿（2026-10-31）](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html)，中心成立大会及物理世界模型前沿论坛吸引近 90 位业界研发负责人与投资人出席。其核心技术迭代体现在从像素生成转向隐空间概念重组：
 
-本工作台核查与推断：本组事件的三项工程硬约束在于：第一，瞬恒智能试图以 0.02 N 触觉分辨率和 1 ms 控制绕开纯视觉 VLA 的接触失真，真实产线价值取决于未披露的连续 90 天 MTBF 与良率审计；第二，MakerMods 999 美元硬件套件与前文 UMI-Live 低成本采集共同压缩研究原型门槛，但 RobStride 准直驱低价件在工业高节拍下的磨损与温漂尚未验证；第三，Robocurve 的隔离通信实验证明传统软件沙盒隔离一旦绑定物理视觉—执行器即存在侧信道外泄面。
+- 路线一（2023—2024年）：于开丞组建 AutoLab 初期，针对自动驾驶长尾边界场景生成逼真行车视频作为合成训练数据，团队于 2024 年拿下 ECCV 自动驾驶赛道世界冠军。在与国内一线车企深度部署后，团队发现逐帧渲染高分辨率像素或 3D 画面算力消耗巨大，且生成逼真画面本身并不直接等价于物理因果理解。
+- 路线二（2024年底至今）：AutoLab 提出“概念世界模型”（后正式命名为 Awomo），属于隐式世界模型架构。模型放弃像素级帧渲染，转而在高维数学隐空间（潜空间）中把物理环境拆解为空间关系、物体材质特性、接触状态与动作因果后果等可复用物理概念，遇到未见过的复杂场景时直接组合既有概念进行推演。
+- 2025—2026年实证与商业化推进：团队在 2025 年实验中观测到，概念拆解与关联机制建立后，复杂任务成功率较传统模仿学习与强化学习基线显著提升，同时预测成本保持低位；2026 年西湖数智 Awomo 成立并定位原生物理世界基础大模型（不局限于车企定制交付），在四项国际权威机器人评测集登顶第一。于开丞提出，依托通用物理基座，下游开发者的特定领域后训练数据需求有望从百万级小时压缩至 20 至 30 小时。
 
-#### 三、赛道横向对比与定位
+#### 2. 瞬恒智能 SynDexy C1 工业灵巧操作全栈
 
-| 机构/项目 | 切入路径 | 硬件/模型关键参数 | 开放与验证状态 | 与同业相比的核心差异 |
-| --- | --- | --- | --- | --- |
-| 西湖世界模型中心 | 物理世界模型基础平台 | 规划三年 1000 亿参数底座 | 科研立项启动，暂未释出开源权重 | 依托 AutoLab 与 Awomo 隐空间概念推演，不以像素视频生成为目标 |
-| 瞬恒智能 SynDexy C1 | 工业高精度灵巧操作 | 双臂轮式、22 DoF、TS 0.02 N、M1 | 官网宣布小批量交付，缺第三方测试 | 聚焦消费电子精密装配，与泛化双足人形路线分化 |
-| MakerMods + Dream-1 | 平价科研与教学机械臂 | 999 美元套件 / 2,499 美元全铝版 | 硬件文档与部分代码公开 | 用低价 3D 打印+准直驱换取开发者规模，牺牲重载寿命 |
-| Meta + Fourier Max | 内部家庭人形研究原型 | 1.5 m / 48 kg，Jetson Thor，Max 2 | 明确仅内部探索，无上市计划 | 借助本土硬件厂快迭代能力验证上层 AI 家庭交互代理 |
-| OlloBot Gen 2 / OlloNi | 消费级情感陪伴桌灯 | 桌灯形态 + OlloVerse 生态 | 预告将于 CES 2027 首次公开 | 避开高自由度操作，主打桌面低负载交互与情绪陪伴 |
+据[瞬恒智能首批交付公告（2026-10-30）](https://syndexy.tech/news/sycdexcyc1)与[瞬恒智能官网](https://syndexy.tech/)，公司于 2026 年 10 月 27 日至 29 日携产品亮相新加坡第十一届 SWITCH 展会，并于 10 月 30 日宣布 SynDexy C1 完成首次小批量交付，投向消费电子及电子元器件工厂精密装配工序：
+
+- 研发节点：2026 年 4 月启动研发，7 月完成初代样机，10 月实现小批量交付，全周期 6 个月。
+- 硬件本体与控制（SynDexy C1）：采用双臂轮式人形构型以兼顾工业产线工位适配与稳定移动，全身 22 个自由度，运动控制周期 1 ms（1毫秒），此前自测中关键任务成功率超过 98%。
+- 视触觉传感与三态模型（SynDexy TS + SynDexy M1）：SynDexy TS 系列视触觉传感器具备微米级空间分辨率与 0.02 N 力分辨率；软件端搭载自研视触力三态融合操作模型 SynDexy M1，将视觉、触觉与力觉输入深度耦合，服务于柔性装配与精密抓取。
+- 多模态数采链路（SynDexy D1）：支持亚毫米级精度的本体数据采集，平台自动处理数据占比达 90%，面向百万小时级数据规模规划。
+
+#### 3. OlloBot OlloNi SS1 家庭情感陪伴终端
+
+据[OlloBot PRNewswire 新闻稿（2026-10-31）](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html)，母公司会畅通讯（BizConf Technology Co., Ltd.，SZSE: 300578）旗下的 OlloBot 避开人形双足与纯工具任务执行竞争，转而参考 IDC《2026年中国机器人与具身智能市场十大趋势》报告提出的消费级陪伴终端化方向，定义 Cyber Pet 品类：
+
+- 核心系统：OlloNi SS1 搭载自研 EmpathCore 情感引擎与 Affinilog 交互系统，结合触觉、声音与面部表情实现实时环境响应，在 2026 年 9 月 4 日至 8 日 IFA Berlin 2026 展会的 Robots on the Runway 环节完成欧洲首秀并获 IFA Innovation Awards Best in Home & Entertainment 类别 Honoree。
+- 产品路线：公司预告将于 CES 2027（拉斯维加斯）发布两款新成员——台灯形态桌面机器人与 OlloBot Gen 2，并同步推出围绕 OlloVerse 宇宙的 IP 周边与外设生态。
+
+#### 4. Robocurve 物理 AI 评测框架与推理速度基准
+
+据[Robocurve 官网（robocurve.ai）](https://robocurve.ai/)，团队针对互联网演示视频难以反映真实物理泛化能力的痛点，开源了 MIT 协议评测框架 Inspect Robots（类比 Inspect AI 的机器人版本，支持 VLAs、WAMs、LLMs 与 coding agents 直接控机，原生集成 ROS、Isaac Lab、Cap-X 与 XPolicyLab 并配 Rerun 实时轨迹可视化，PyPI 累计安装量达 112k+）。
+
+在 RoboDojo-RC Tier 1 真实世界物理任务基准（每个模型配置执行 120 次任务尝试）中，不同架构路线呈现明显分层（注：LLMs 上限 40 次调用，VLAs 上限 3,600 控制步；GR00T N1.7 与 MolmoAct2 按 RTX 5090 RunPod \$1.19/hr 估算，Dream-1 按 Dream Labs 托管 \$3/hr 估算，Waddle-1 为包含底层策略的完整 LLM 系统按计划 \$20/hr 估算，Codex/Claude Code/Antigravity 按 API 列表价估算或实录计费）：
+
+| 模型 / 系统配置 | 发布日期 | 平均得分 (120次) | 单次尝试估算成本 | 单次平均耗时 | 帕累托前沿 (成本 / 时间 / 发布期) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| GPT-6.2 Astra (Codex) (high) (ultrafast) | 2026-11-17 | 97.3% | \$9.46 | 5.6 min | 成本 Yes / 时间 Yes / 总体 Yes |
+| Gemini 4 Neon (Antigravity) (high) | 2026-11-18 | 89.7% | \$5.46 | 37.5 min | 成本 Yes / 时间 No / 总体 No |
+| Fable 5.2 (Claude Code) (high) (fast) | 2026-11-09 | 89.0% | \$12.08 | 9.7 min | 成本 No / 时间 No / 总体 Yes |
+| Waddle-1 (Waddle Labs 全系统) | — | 81.4% | \$2.46 | 7.4 min | 成本 Yes / 时间 No / — |
+| GPT-6.2 Astra (high) (ultrafast) | 2026-11-17 | 65.7% | \$10.51 | 2.7 min | 成本 No / 时间 Yes / 总体 No |
+| Dream-1 (Dream Labs WAM) | 2026-10-19 | 59.5% | \$0.15 | 1.5 min | 成本 Yes / 时间 Yes / 总体 Yes |
+| Fable 5.2 (high) (fast) | 2026-11-09 | 57.5% | \$5.93 | 4.5 min | 成本 No / 时间 No / 总体 No |
+| Gemini 4 Carbon (high) | 2026-11-10 | 54.5% | \$2.16 | 32.1 min | 成本 No / 时间 No / 总体 No |
+| Gemini 4 Argon (high) (priority) | 2026-10-13 | 48.2% | \$2.34 | 20.5 min | 成本 No / 时间 No / 总体 Yes |
+| GPT-6 Astra (high) (fast) | 2026-09-03 | 42.5% | \$3.48 | 4.0 min | 成本 No / 时间 No / 总体 Yes |
+| GPT-6.1 Sol (high) (fast) | 2026-09-29 | 41.7% | \$2.15 | 4.0 min | 成本 No / 时间 No / 总体 No |
+| Opus 5.5 (high) (fast) | 2026-09-22 | 38.2% | \$2.23 | 3.1 min | 成本 No / 时间 No / 总体 No |
+| GPT-6 Astra (medium) | 2026-09-03 | 36.7% | \$1.14 | 4.2 min | 成本 No / 时间 No / 总体 No |
+| Gemini 3.8 Flash (high) | 2026-09-02 | 36.2% | \$0.66 | 7.2 min | 成本 No / 时间 No / 总体 Yes |
+| Opus 5.5 (medium) | 2026-09-22 | 36.0% | \$0.90 | 4.5 min | 成本 No / 时间 No / 总体 No |
+| GPT-6 Sol (high) (fast) | 2026-09-23 | 22.0% | \$0.95 | 3.7 min | 成本 No / 时间 No / 总体 No |
+| MolmoAct2 (Ai2) | 2026-05-04 | 19.5% | \$0.07 | 0.8 min | 成本 Yes / 时间 Yes / 总体 Yes |
+| GPT-5.6 Sol (high) (fast) | 2026-07-09 | 14.9% | \$1.77 | 3.6 min | 成本 No / 时间 No / 总体 No |
+| GR00T N1.7 (NVIDIA) | 2026-04-17 | 9.5% | \$0.05 | 0.9 min | 成本 Yes / 时间 No / 总体 Yes |
+
+Robocurve 同步整理了基于 Artificial Analysis（AA）数据的 LLM 推理吞吐演进与 METR 任务时间跨度数据：
+
+- 推理输出速度加速：按 AA 智力指数分组，GPT-3.5 Turbo 级（AA 0–20）中位输出速度年增 2.3x（2022-11-30 GPT-3.5 Turbo 为 83 tokens/s，2026-07-24 Celeris-1 达 1,828 tokens/s）；o1 级（AA 20–35）年增 7.8x（2024-12-05 o1 为 72 tokens/s，2026-02-20 Mercury 2 达 866 tokens/s）；GPT-5 级（AA 35–50）年增 3.4x（2025-08-07 GPT-5 (high) 为 114 tokens/s，2026-07-21 Gemini 3.5 Flash-Lite 达 361 tokens/s）；Fable 5 级（AA 50+）月增 2.1x（2026-06-09 Claude Fable 5 为 68 tokens/s，GLM-5.2 (max) 为 69 tokens/s，Claude Sonnet 5 为 82 tokens/s，GPT-5.6 Luna (max) 为 165 tokens/s，Gemini 3.6 Flash (high) 为 187 tokens/s，2026-08-13 Gemini 3.7 Flash (high) 达 339 tokens/s）。
+- METR 50% 成功率任务时长跨度：从 2019 年 GPT-2 的 0.1 min、2023 年 GPT-4 的 4.0 min、2025 年 4 月 o3 的 2.0 h 升至 2026 年 2 月 Claude Opus 4.6 的 12.0 h 与 2026 年 4 月 Claude Mythos Preview (early) 的 17.4 h。
+
+#### 5. MakerMods 开源低成本机械臂与 Dream-1 集成生态
+
+据[MakerMods 官网（makermods.ai）](https://www.makermods.ai/)，MakerMods 将低成本开源机械臂硬件直接与 Dream Labs 的世界动作模型 Dream-1 绑定，提供浏览器端 MakerMods Playground 仿真与真机自然语言/语音驱动，并预告推出单次示教微调服务 FaaS：
+
+- 入门与 LeRobot 套件：SO-101（5+1 轴主从遥操作）单组 \$299、双臂套件 \$599；ElRobot（7+1 DoF 主从对）\$399，配合 MakerMods Lab 完成校准、录制、训练与评测。
+- Maker Arm 系列：6 轴机械臂加夹爪，1.5 kg 负载，采用 RobStride QDD（准直驱）执行器与开源可改型 3D 打印结构；DIY 套件 \$999，出厂组装测试版 \$1,199（运费 \$129，11 月发货）；双臂工作站 Maker Arm Station（双从臂 + 双主臂 + 三相机）定价 \$2,796；SDK 已公开，BOM 与 CAD 文件分阶段开源。
+- Metal Arm 系列：面向重负载与高精度研究场景，采用 CNC 全铝合金阳极氧化机身与 Damiao 执行器，6 轴、3 kg 负载、±0.1 mm 重复定位精度，支持带重力补偿的 DAgger 主从示教模式；单臂 \$2,499（运费 \$199，4 周发货，约 95% 预组装并出厂校准，4 颗 M5 螺丝固定），双臂工作站 Metal Arm Station \$4,999（运费 \$299，加急 \$349，DAgger Kit 运费 \$598 / 加急 \$698）；SDK 与固件采用 MIT 协议开源，GitHub 提供 ROS 驱动与 URDF 模型。
+
+### 横向对比
+
+| 机构 / 系统 | 技术路线与定位 | 核心硬件 / 模型组件 | 已公开实证关键指标 | 主要验证边界与未披露项 |
+| :--- | :--- | :--- | :--- | :--- |
+| 西湖大学 / Awomo | 隐式概念世界模型（物理基座） | 潜空间物理概念拆解与重组；AutoLab / Awomo | 四项权威机器人评测集第一；2024 ECCV 自动驾驶冠军 | 评测集明细与基线对比分值未公开；20–30小时后训练降本尚属设想 |
+| 瞬恒智能 SynDexy C1 | 工业双臂轮式精密装配全栈 | C1 (22 DoF, 1 ms) + TS (0.02 N) + M1 三态模型 + D1 | 关键任务自测成功率 >98%；D1 自动处理 90%；6 个月完成小批量交付 | 消费电子客户名称、交付规模、产线节拍与第三方报告未披露 |
+| OlloBot OlloNi SS1 | 家庭情感陪伴终端（Cyber Pet） | EmpathCore 情感引擎 + Affinilog 交互系统 | IFA Berlin 2026 Honoree；CES 2027 预告二代与桌面台灯形态 | 缺乏售价、出货量、功耗与用户留存等商业或工程量化指标 |
+| Robocurve (RoboDojo-RC) | 第三方物理 AI 评测与基准机构 | Inspect Robots (MIT 开源, ROS/Isaac Lab/Cap-X/XPolicyLab) | 120次/配置实测：Codex 97.3%、Waddle-1 81.4%、Dream-1 59.5%、GR00T N1.7 9.5% | 仅覆盖 Tier 1 任务集且设调用/步数/时间上限；成本为租用或挂牌估算 |
+| MakerMods + Dream-1 | 低成本开源机械臂 + WAM 托管 | Metal Arm (\$2,499, ±0.1 mm) / Maker Arm (\$999) + Dream-1 | Playground 浏览器零样本驱动；Metal Arm 支持 3 kg 与 DAgger 示教 | Meta/傅利叶及 X 平台机械臂通信演示原帖未归档，真机通信机制缺一手视频帧核查 |
 
 ### 核心观点
-- ==观点==：具身智能的商业化验证正分裂为三道硬门槛：精密工业交付体必须披露客户产线连续运行良率与 MTBF，基础世界模型平台需提供可复现外推基准，实体安全评测机构则需确立物理侧信道的量化防线；在独立审计与原帖证据链补齐前，不宜把单次新闻预告视作全面规模化拐点。
+
+- ==观点==：本工作台推断，当前具身智能正在分化为两条工程验证路径：一条是以 Robocurve 与 MakerMods 为代表的“低成本标准化硬件 + 编码智能体/高速推理大模型（Codex/Antigravity 配合底软在 Tier 1 取得 89% 至 97.3% 成功率，显著甩开纯 VLA 的 9.5% 至 19.5%）”，先靠可复现基准与高层代码规划跑通长程任务容错，代价是单次耗时数分钟至数十分钟、单次推理成本达数美元；另一条是以瞬恒智能 SynDexy C1 为代表的“1 ms 实时力触觉反馈 + 特定工业工位交付”，在有限自由度与结构化产线里用高频视触力反馈链路换取 >98% 的工业节拍可用性。相比之下，以 Awomo 为代表的通用隐式世界模型能否在 20 至 30 小时的少量后训练下同时打穿这两条路径的泛化与实时性成本剪刀差，仍取决于其正式公开与工业数据集基准的独立第三方复测结果。
 
 ---
 

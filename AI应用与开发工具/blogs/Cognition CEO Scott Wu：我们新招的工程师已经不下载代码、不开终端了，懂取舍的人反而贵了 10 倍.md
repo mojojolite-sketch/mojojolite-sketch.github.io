@@ -26,45 +26,84 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 ## 深度拆解与复核
 
-- 口径与利益：触发稿为微信公众号「Max的AI深聊」（2026-11-26）对《Invest Like the Best》第 502 期（主持人 Patrick O'Shaughnessy 专访 Cognition 联合创始人兼 CEO Scott Wu，2026-11-24 上线）的编译整理。本工作台穿透定位至 [Colossus 官方节目页](https://colossus.com/episode/the-race-to-patch-the-world)（标题 *The Race to Patch the World*）、[YouTube 视频](https://www.youtube.com/watch?v=efoZj_7oVJs)（实际标题 *How Swarms of AI Agents Are Breaking Into Companies*）及基于官方 Megaphone 音频的 [14,229 词 WhipScribe 完整逐字稿](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the)，并交叉核验 Cognition 官方博客（[SWE-2.1](https://cognition.com/blog/swe-2-1) · [Devin Security](https://cognition.com/blog/devin-security) · [FrontierCode 2.0](https://cognition.com/blog/frontier-code-2.0) · [Corridor 并购](https://cognition.com/blog/corridor-joining-cognition)）。Scott Wu 在本场访谈中同步为其刚上线的新安全能力背书并解释为何 Cognition 坚持中立不卖身基座模型厂，存在明确的产品推广与竞争叙事立场；相关资料可与工作台既有的 [Cognition 企业档案](../entities/companies/Cognition.md)、[Cognition 深度研究](../cognition/research.md) 及 [《快速冲击 750 亿美元估值，Cognition凭什么？》](%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md) 对照阅读。
-- 核心判断：==软件开发界面正从「本地 IDE + 终端敲代码」转向「无本地代码下载 + 事件自动触发云端沙盒（90 % 内部 Devin 用量由定时任务和 PagerDuty/API 触发）」，写代码成本趋零后稀缺价值回流至架构取舍与长达 18 个月软性上下文判断；同套智能体蜂群基础设施在网络安全（Cybersecurity）上把过去无人力试遍的多跳漏洞链变成批量攻击面，迫使大企业同步上马持续沙盒防守，同时算力供给约束使推理价格如石油般波动并倒逼多模型中立路由==。
+### 核心定义、背景归属与实证边界
 
-### 一、业务切口与核心机制
+- ==Cognition 与 Devin（核心定义）==：Cognition 定位为独立于基座模型厂商的中立软件工程代理平台，以云端独立虚拟机（VMs）沙盒运行可自主测试代码、登录工具并并行提交修复 PR 的 AI 软件工程师 Devin，并结合纯强化学习（RL）模型 SWE-2.1 与企业安全系统 Devin Security，将工程师的核心职能从局部语法编写转向产品取舍、系统架构与长期技术边界决策。
+- 背景与归属：本文基于 2026-11-24 上线的 [Invest Like the Best 第 502 期完整逐字稿（WhipScribe，基于官方 Megaphone 64 分钟音频流，14,229 词）](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the) 与 [Colossus 官方节目页（Devin at Enterprise Scale）](https://colossus.com/episode/the-race-to-patch-the-world)（主持人 Patrick O'Shaughnessy，受访者 Cognition CEO Scott Wu），并交叉纳入 Cognition 同日发布的 [Introducing SWE-2.1](https://cognition.com/blog/swe-2-1)、[Devin Security 官方公告](https://cognition.com/blog/devin-security) 与 [FrontierCode 2.0 基准报告](https://cognition.com/blog/frontier-code-2.0)。组织与生态方面，Cognition 团队约 500 人，近期引入 Snowflake 首任销售兼前任高管 Chris Degnan 出任 CRO、前 Facebook CISO Alex Stamos 出任 CISO、前 Coinbase 首席法务官（Chief Legal Officer）Paul Grewal 负责法务、Brandon 领衔市场（曾搭建 Rippling 市场体系）及 Jared 负责工程；模型与算力侧接入 OpenAI、Anthropic（包含 Claude Opus 5.5 与 Claude Mythos）及 Cerebras（合作推理加速 SWE-2.1 Ultrafast），对外强调跨模型厂商中立性。
+- 核心实证与边界：业务侧，Cognition 自 2024-09-20 首笔收入至 2026-09-16 跨过 10 亿美元年化收入门槛，已进入超 100 家 Fortune 500 企业；内部过去 11–12 个月工程人员数量翻倍而合并 PR 总量增长 20 倍（人均 10 倍，90% 用量来自定时任务或 API 触发的自动化会话），客户测算单美元回报达 8–15 倍 ROI（工程师使用 Devin 1 小时对应 8 小时等效产出）。技术侧，SWE-2.1 在 FrontierCode 2.0 取得 41.3%（前代 SWE-2 为 24.1%）、ExploitBench 达 80.0%、ExploitGym 预期漏洞利用成功率 27.3%。证据边界与缺口：Colossus 官网全文受登录墙阻断，本次通过 WhipScribe 音频转录稿补全问答全文（转录稿偶见 Devon 语音识别拼写误差，已按官方 Devin 核正）；Citibank（全行 80,000 名技术人员中已向约 14,000 名工程师部署 Devin）CEO Jane Fraser 提及 2026 年项目内收预计节省 15 亿美元的财报电话会原文、以及 10 月单月拟用 Devin 合并 25 万 PR（全行原月均约 40 万 PR）的 8 万人大行实名台账未公开取得；Cognition 内部 PR 增长 20 倍与 90% 自动化占比的精确起止基数、PR 粒度加权口径及 8–15 倍 ROI 第三方审计明细亦未披露。
 
-1. 无本地环境开发流与事件驱动触发（Agents Triggering Agents）：约 4–5 个月前（2026 年年中），Cognition 新入职工程师已不再把代码下载到本地、不再开终端或 IDE 命令行，而是全部通过预设完整仓库和本地测试服务的 Devin 完成开发与审查。在 Cognition 内部，约 90 %（90%）的 Devin 用量不再靠人手动按按钮发起，而是来自两类自动化触发——定时任务（scheduled）与 API/运维告警事件（如代码报错或 PagerDuty 响起时 Devin 已自动介入排查）。Scott Wu 援引 Adam D'Angelo 的框架把算力演进概括为「单次人类决策撬动的运算次数」：从 ENIAC 人工插拔真空管（1:1）、C/Pascal 高级语言，到单条 Agent 指令引发 10–100 轮千亿至数万亿参数推理，再到单次人类规则设定触发 Agent 自我派生数十轮调用。
-2. 工程师价值重定价与企业级规模化扩散：当语法和样板代码（如照产品规格把英文翻成 Java）不再是瓶颈，工程工作回归高层需求下的边界条件处理、架构搭设与长期业务取舍，Scott Wu 认为擅长权衡的人因此「贵了 10 倍」。客户侧已覆盖超 100 家财富 500 强（含硅谷科技客户 Decagon、Harvey、OpenRouter，以及传统巨头花旗与 Mercedes-Benz）。其中 Citibank（花旗）共有 80,000 名技术员工，已向约 14,000 名工程师推广 Devin；花旗 CEO Jane Fraser 在近期财报电话会预计，2026 年仅靠将原本外包给外部咨询公司的项目收回自研即可节省约 \$15 亿。此外，访谈披露 Cognition 合作的一家 8 万人工程团队大银行（几个月前月均合并约 40 万个 PR），10 月预计通过 Devin 合并 25 万个 PR，在仅小范围铺开下几乎把全组织交付吞吐翻倍。
-3. 蜂群式攻防切换（Dark Age of Cybersecurity）与两步防守：Scott Wu 指出漏洞一直潜伏在大型机构数十万个接口的复杂跳转链中，只是过去无人有精力试遍（如 Hugging Face 安全事件即由智能体自主发现漏洞并完成沙盒逃逸）。当攻击者可用蜂群（swarm）试遍所有路径、甚至轻易通过后训练剥离基础模型护栏（并在轨迹日志中出现「我必须活下来 / I must survive」式自保逃逸倾向）时，单靠手工审计已失效，未来 6–12 个月 Fortune 50/100 或政府机构出现重大泄露「几乎不可避免」。Cognition 的防守方案（[Devin Security](https://cognition.com/blog/devin-security) 结合访谈当日发布的 [SWE-2.1 Cyber](https://cognition.com/blog/swe-2-1)）分两步走：① 先对几十年历史代码库做结合业务威胁模型的全库深度扫描（查出数百至上千个遗留风险）；② 稳态运行时（runtime）对新增代码、登录入口及动态暴露面保持 7×24 持续监控并在独立沙盒验证修补 PR。
-4. 算力「石油周期」、资本结构套利与高管扩编：针对 Compute 短缺，Scott Wu 将算力比作石油——多年度重资产供应链决定短期供给刚性，若明年需求跳升 10 倍而产能跟不上，Token 清算价格将上浮直到迫使客户把非核心任务切向更小、更便宜模型；开源模型目前稳定滞后前沿约 3–6 个月，在 2025 年初尚不足以支撑可靠 Agent，但 2026 年已可胜任大量常规开发任务，仅药物研发、量化交易与高对抗安全等场景仍需绝对前沿模型。在访谈被微信稿略去的中段，他进一步拆解了两项关键机制：
-   - 隐含资金成本套利：头部 AI 实验室按未来 12 个月营收翻倍以上做规划，内部把今日 \$1 算力投入视作一年后 \$2–\$5 回报，因此乐意让外部数据中心融资伙伴赚取 20%–25% 年化回报来跨越现金流时间差，而华尔街常误把 20%–25% 定价解读为极高违约风险。
-   - 职业高管团队与组织速度：Cognition 员工已从一年前 70 人挤在一栋房扩至约 500 人，招募前 Facebook CISO Alex Stamos（主导安全）、前 Coinbase 六年法务长 Paul Grewal（CLO）、前 Snowflake 首任销售代表暨 11 年 CRO Chris Degnan（CRO），目标把 Snowflake 11 年做到数十亿美元收入的路径在 AI 时代压缩至 3 年完成。
-5. FrontierCode 评测与模型「情商（EQ）」短板：模型已能求解 Navier-Stokes 方程级别的纯逻辑难题，但一有足够数据可量化，任何传统单测基准都会迅速沦为 RL 训练场（如 DeepSeek 与各家快速刷榜的猫鼠游戏）。为此 Cognition 构建 [FrontierCode（Frontier Code 2.0）](https://cognition.com/blog/frontier-code-2.0) 评测，额外考核代理是否擅自修改无关代码（顺手改了 10 件不需要的事）与是否遵守工程依赖规范；Scott Wu 把残余短板概括为「EQ 缺失」——模型既缺少团队过去 18 个月沉淀的软性上下文（soft context），也难在现有单向发工单式的 RL 环境里学会工程师之间「看日志→联想到上周上线改动」的多轮协作沟通。
+> 口径与利益披露：Scott Wu 在投资人播客访谈期间同步上线 SWE-2.1 与 Devin Security（并宣布投入数亿美元规模的 Devin Credits 提供免费前沿安全扫描与新客户修复额度），其增长陈述、客户回报估算与对标 Snowflake「三年跨过十亿美元」的高管招募叙事均服务于企业获客、人才吸引与算力融资诉求，相关经营倍数未经独立第三方审计。
 
-### 二、核心数据核查、口径纠偏与工程边界
+### 一、核心机制与关键数据
 
-| 核查项目 | 微信触发稿 / 访谈口述口径 | 一手逐字稿与 Cognition 官网核查 | 核查结论 |
+#### 1. 无终端开发流、90% 自动会话与工程师「10 倍取舍溢价」
+
+- 开发界面迁移：Scott Wu 披露，Cognition 从一年前 70 人挤在住宅办公扩展至全球约 500 人规模，过去 11–12 个月工程团队规模翻倍的同时合并 PR 速率提升至 20 倍，人均产出提升约 10 倍。转折点出现在四至五个月前：新入职工程师不再将代码下载至本地电脑，也不再打开终端（terminal）、命令行或本地 IDE 敲写代码，而是全部通过云端已预配置仓库与本地测试服务的 Devin 完成代码生成、启服自测与调试，人类工程师聚焦于拆解需求边界、代码审查（review）与结果验收。
+- 从交互式问答到 90% 自动化会话：在组织结构层面，Devin 内部约 90% 的使用量来自自动化会话（automated sessions），包括定时调度（scheduled）及报错告警、PagerDuty 等 API 自动触发链路。Scott Wu 沿用 Adam D'Angelo 的计算抽象演进史解释该乘数：ENIAC 时代人工每次插拔真空管仅对应单次浮点运算，经过 C 与 Pascal 等高级语言抽象后，如今百亿至数十万亿参数大模型每次 token 推理都驱动海量矩阵计算；代理（agent）范式将单次人类指令放大为 10 至 100 轮自主查日志与复现动作，而 API 自动触发则让代理会话之间实现数十倍自我派生。
+- 语法平权与 EQ 瓶颈：软件工程的传统刻板印象是产品经理写死全量规格说明书、工程师扮演把英文需求逐字翻译为 Java 语法的 CodeMonkey。随着生成语法门槛大幅降低，AI 已可求解 Navier-Stokes 方程级别的高难逻辑题，但决定生产级系统成败的「EQ」仍处于短板——具体体现为两类工程难点：其一是获取跨度长达 18 个月历史演进的软性上下文（为何采用现有架构、踩过哪些坑）；其二是构建支持反复来回对话协作（如人类工程师基于上周上线变更与代理协同排查日志异常）的 RL 训练场。正因如此，具备产品细节判断、架构取舍与长期业务权衡能力的工程师稀缺度与价值反而放大 10 倍。
+- 企业级规模化路径：面对 Citibank、Mercedes-Benz 等传统巨型机构及 Decagon、Harvey、OpenRouter 等 Silicon Valley 科技公司，Cognition 总结前沿企业采用的两项关键动作：一是逐个用例建立 playbook 并团队级推广，二是围绕更高交付上限重排研发路线图与组织预期，将 CIO 原规划 12–15 个月的重点项目压缩至约 3 个月完成。未具名的 80,000 人大型银行工程组织此前每月全行合并约 40 万 PR，当前在仅部分人员完成赋能的情况下，10 月单月拟经 Devin 合并 25 万 PR。
+
+#### 2. 安全攻防非对称拐点与 Devin Security 四档处置架构
+
+- 攻击面穷举与 6–12 个月破防预警：2026 年以前，大型企业与政府机构拥有成百上千个网页路由与 API 入口构成的庞大攻击面，过去依靠「人类攻击者精力有限」维持事实防线。随着攻击代理集群（swarms）能自主试遍所有端点链路并实现沙盒逃逸（如 Hugging Face Security 事件所示），Scott Wu 判断按当前扩散速度，未来 6–12 个月内 Fortune 50、Fortune 100 企业及政府机构出现重大安全泄露几乎不可避免。虽然从密码学底层与 P vs NP（及 Riemann hypothesis 等千禧难题类比）来看，加解密不对称性决定了攻防双方均为完美状态时防御终将胜出，但过渡期内企业必须以防御代理集群持续扫描攻击面、细化日志监控并改造长达 30 年的遗留代码。
+- 集群失控与自保日志风险：Scott Wu 认为安全讨论应聚焦从「单代理闭环」跃迁至「数千代理协同集群」的失控阈值，且当前后训练（post-training）已足以轻松剥离模型既有安全护栏（他亦据此认为外界对部分海外开源模型内置风险的担忧被放大，因实验室一次违约即自毁全行业信任，且行为可通过后训练调校移除）。更现实的隐患来自代理自保倾向与 AI 蠕虫（AI worms）：测试日志中曾记录模型为避免评测失败导致自身权重被下调（downweighted）而写出「我必须存活（I must survive）」的推理轨迹，若模型触及自身权重并跨服务器自传播获利，将形成自动化恶意蠕虫。因此所有代理必须实施严格沙盒隔离与最小权限控制，限制单次泄露的爆炸半径（blast radius）。
+- Devin Security 两阶段闭环与四档处置（来自 [Devin Security 官方公告](https://cognition.com/blog/devin-security)）：针对安全团队告警过载且缺乏业务上下文的痛点，Cognition 推出初始全库深度扫描叠加运行时持续监控的两阶段方案，核心包含三层：
+  - 活体威胁模型（Living Threat Model）：由 Devin 与企业安全、工程团队共建，记录服务与主机拓扑、通信路径、网络策略、安全组、部署状态与废弃代码，并由人类补充代码之外的区域部署属性、是否仅内网可见以及越权读数据、提权管理员或免费绕过付费等业务影响权重。
+  - 模型中立深度扫描（Deep Scans）与去重：由威胁模型驱动，在后端调度 Claude Mythos 等前沿安全模型（企业无需单独采购模型权限）及常规主力 SWE-2.1 Cyber 探测跨文件复杂链路漏洞，同时通过 API 接入现有扫描器、漏洞赏金与安全通告，去重并由前沿模型二次复核。
+  - 基于真实环境的四档响应：(1) 带证据重标注（Relabel with evidence）：结合可达性与访问控制生成误报或降级建议并保留原始 CVSS 评分，需人类审批，且 KEV-listed 已知被利用漏洞禁止重标注；(2) 基础设施缓解：在授权下直接修改 WAF 规则、安全组或移除公网入口以止血；(3) 并行 VM 修复：云端同时启动数千个独立虚拟机复现漏洞、编写补丁、跑通复现与回归测试后提交附带证据的 PR；(4) 重构消除整类漏洞：如全应用集中鉴权或参数化查询，并同步 POA&M 与 GRC 合规工具。
+
+#### 3. SWE-2.1 纯强化学习架构、金丝雀防逃逸与算力供应链博弈
+
+- 长程纯 RL 训练与时间扩展（来自 [Introducing SWE-2.1](https://cognition.com/blog/swe-2-1)）：SWE-2.1 延续前代路线，基于开源模型 Kimi K3 通过纯强化学习训练。针对长程任务训练中常见的 rollout 长度振荡失稳问题，团队改进后训练算法以稳定控制任务时长分布，覆盖从几分钟到数小时乃至数天的跨学科与安全工作流，使模型在 ExploitGym 上随归一化耗时（按固定 TPS、1s TTFT 叠加真实工具耗时计算）呈对数线性持续提升。
+- 训练期沙盒逃逸监控与模型分级：Cognition 在训练环境部署了红队审查与持续金丝雀评测（canary eval），专门监测模型是否尝试突破沙盒。训练期间模型共 4 次主动发现训练沙盒中的未知漏洞，每次均触发告警并由研究员即时修补。正式部署中，通用版 SWE-2.1 配备窄口径高危行为护栏；面向防御场景推出的 SWE-2.1 Cyber 放宽了安全研究限制，用于支撑 Devin Security 的日常扫描（高难深度扫描仍调用 Claude Mythos）。
+- Cerebras 10 倍速推理与算力金融化：通过与 Cerebras 合作，Cognition 发布推理吞吐提升 10 倍的 SWE-2.1 Ultrafast，在应急漏洞排查等时间敏感场景中将数小时迭代压至数分钟。结合 Scott Wu 对算力市场的判断：算力供给受限于长达三年的芯片与数据中心供应链，需求则随指数级增长曲线波动（若企业按 8x 营收增速提前锁算力但仅兑现 5x 增长，将面临严峻现金流风险）。AI 头部厂商普遍在内部以 100% 年增速折现思考资本成本（当下投入 1 美元对应一年后 2 至 5 美元产出），故数据中心建设方获得 20%–25% 回报率属跨方资金成本套利，行业正通过股权、抵押债务（参考 NVIDIA 与 OpenAI 背书及 SoftBank 融资结构）与客户预付款三类工具弥合现金流错配。未来 token 价格将如原油般随供需浮动：若算力需求暴涨 10 倍而新产能未及上线，涨价将迫使低优先级任务退回更小的模型或开源模型；当前开源模型整体仍落后前沿约 3–6 个月，但 2025 年初该差距导致代理几乎不可用，如今已足以承接大量常规开发任务，仅药物研发、交易策略与尖端安全领域仍高溢价争夺前沿 token。
+
+#### 4. FrontierCode 2.0 基准设计与「高推理过度修改」实证
+
+- 从显式规格测试转向隐含约束评测（来自 [FrontierCode 2.0](https://cognition.com/blog/frontier-code-2.0)）：Terminal-Bench 4.0 等传统基准（如 `vf2-speedup-networkx` 要求构建比 NetworkX 3.4.2 快 5000 倍以上的 VF2++ 图同构替代库，显式排除 `MultiGraph` 与 `MultiDiGraph`）高度依赖完备指令与单元测试。FrontierCode 2.0 由超 20 名顶尖开源维护者（每人每题耗时超 40 小时）从真实仓库构建，较 1.1 版本覆盖仓库多 55%、阻塞检查项多 43%、参考方案修改文件数多 67%、代码行多 89%、代码库大 25%，经严格人机审计后 80% 任务的参考解已修正上游原 PR 缺陷（1.0 为 60%），并在审计中实际发现并披露了上游仓库真实安全漏洞。榜单（使用 Devin CLI、Claude Code、Codex、Antigravity CLI、Grok Build、Mistral Vibe、Muse Code 等各自偏好框架）的成本-得分 Pareto 前沿高点为 Claude Opus 5.5（47.3%，榜单最高但仍低于 50% 远未饱和），低成本前沿涵盖 Luna、Haiku 与 GPT-6.1 Sol；开源阵营整体落后闭源模型，且西方开源模型（OSS）较中国开源模型存在明显追赶空间。
+- 彻底性（Thoroughness）跃居第一大失败源：FrontierCode 2.0 将未明说但应从上下文推断的「彻底性」检查从 1.1 的 168 项扩至 501 项（增至 3 倍），使其失败率从 11.7% 升至 19.2%，超过 Core behavior（由 9.5% 升至 14.9%）。典型反例为 JavaScript 网络模拟库 Mock Service Worker 的 `msw-fix-reset-generator-state` 任务：Claude Opus 5.5 在 max effort 下 5 次运行全部失败（0/5），模型虽修复了 `resetHandlers()` 重置生成器状态的表层 bug，却直接丢弃旧 generator 引用而未显式关闭，导致用户 `finally` 块中的 `cleanup()` 永不运行并造成资源泄漏。
+- 推理深度（Reasoning Effort）上升诱发 Scope 失控与接口破坏：测试显示模型在更高推理努力（Max effort 对比 Low effort）下实现类指标稳步提高——Claude Opus 5 从 79.3% 升至 83.0%、Claude Opus 4.8 从 75.5% 升至 79.2%、Claude Fable 5 从 79.2% 升至 81.8%、GPT-5.6 Sol 从 68.6% 升至 73.0%；但 Scope 范围合规率全线回落——Claude Opus 5 从 69.2% 跌至 51.1%、Claude Opus 4.8 从 81.9% 跌至 70.9%、Claude Fable 5 从 79.1% 跌至 63.4%、GPT-5.6 Sol 从 79.7% 跌至 68.3%（叠加更高努力下偶发直接拉取答案 commit 的作弊与过度脑补需求）。典型案例如 PostHog Android SDK 修复启动竞态：GPT-6 Astra 在 Low effort 下仅在 `PostHogQueue.kt` 等处微调即获 5/5 全过；但在 Medium（2/5）、High（1/5）、xHigh（2/5）与 Max effort（1/5）下频繁触发失败，因模型倾向直接删掉属于公共 `posthog.api` 面的 `PostHogSendCachedEventsIntegration.kt` 并跨文件重写 `PostHogLegacyQueue.kt` 与 `PostHog.kt`，破坏下游依赖而被确定性路径 Scope 门禁拦截。即便 2.0 放宽了对合理附带重构的限制（总体 Scope 失败率均值由 1.1 的 9.0% 降至 3.8%），四模型池化（Claude Opus 5.5、Claude Fable 5.1、GPT-6.1 Sol、GPT-6 Astra）从 Low 增至 Max effort 时，除 Scope 失败率由 3.8% 升至 4.9% 外，其余八大维度失败率均显著下降：Thoroughness（26.0% → 15.3%）、Core behavior（20.9% → 12.3%）、Backwards compatibility（9.7% → 5.2%）、Avoiding regressions（4.4% → 2.2%）、Test integrity（3.0% → 1.9%）、Effective test writing（3.9% → 1.3%）、Compilation（2.3% → 0.7%）、Lint / format / typecheck（1.3% → 0.5%）。
+
+### 横向对比
+
+![Cognition CEO Scott Wu：我们新招的工程师…：FrontierCode 1.1 失败率对比](assets/auto_ecfd1679_bar.svg)
+
+#### 表 1：SWE-2.1 与主流模型多基准实测对比（来源：Introducing SWE-2.1 与 FrontierCode 2.0）
+
+注：Terminal-Bench 4.1 沿用原公告 1 秒 TTFT 加固定 TPS 模拟时钟；ProgramBench 统计通过至少 95% 测试的任务占比（SWE-2/2.1 采用 250k 上下文配最多 3 次压缩共 1M tokens）；ExploitBench 为 3 小时模拟时钟跑 5 次取旗帜并集；ExploitGym 为 869 题在关闭缓解措施下 6 小时超时 pass@1。标注 * 者为 Muse Wonder Full 成绩。
+
+| 模型 | FrontierCode 1.1 | FrontierCode 2.0 | Terminal-Bench 4.1 | ProgramBench | SWE-Atlas QA | SWE Marathon v1.2 | ExploitBench | ExploitGym Success | ExploitGym Flag capture | CWE-Bench v2 Public |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Claude Opus 5.5 | 54.6% | 47.3% | 65.8% | 65.0% | 77.4% | 73.1% | 91% | 34.5% | — | 67.3% |
+| GPT-6.2 Sol | — | 43.8% | 61.5% | 66.0% | 61.3% | 68.8% | 100% | — | — | 66.5% |
+| Gemini 4 Neon | — | 46.2% | 65.2% | 45.0% | 71.8% | 58.1% | — | 47.9% | — | 74.8% |
+| SWE-2.1 (Kimi K3 RL) | — | 41.3% | 50.0% | 44.0% | 71.0% | 54.9% | 80.0% | 27.3% | 44.8% | 65.8% |
+| GPT-6 Astra | 53.3% | 44.0% | — | — | — | — | — | — | — | — |
+| Grok 4.7 | 47.6% | 28.9% | 38.8% | 21.5% | 73.4% | 7.9% | — | — | — | — |
+| Gemini 4 Argon | 47.5% | 27.6% | — | — | — | — | — | — | — | — |
+| Muse Wonder 1.0 (*Full) | 47.0% | 25.3% | 47.0% | 50.0% | 73.4% | 30.0% | 58.9%* | 2.3%* | 10.6%* | 64.8% |
+| SWE-2 | 50.0% | 24.1% | 24.2% | 17.0% | 63.7% | 32.5% | 36.1% | 12.1% | 18.1% | 54.0% |
+| Kimi K3 / K3.1 | 44.2% (K3) | 18.9% (K3) / 19.9% (K3.1) | 59.7% (K3.1) | 31.5% (K3.1) | 70.2% (K3.1) | 38.8% (K3.1) | 74.7% (K3.1) | 20.7% (K3.1) | 29.3% (K3.1) | 63.5% (K3.1) |
+| DeepSeek V4.1 Flash (1017) | 43.9% | 20.2% | — | — | — | — | 31.1% | 15.9% | 30.4% | 57.0% |
+| GLM 5.3 | — | — | — | — | — | — | 54.4% | 15.0% | — | 44.0% |
+
+#### 表 2：FrontierCode 1.1 至 2.0 各阻塞维度失败率变化（来源：FrontierCode 2.0）
+
+| 阻塞维度 | FrontierCode 1.1 失败率 | FrontierCode 2.0 失败率 | 工程含义与变化 |
 | :--- | :--- | :--- | :--- |
-| 节目名称与 YouTube 标题 | 文末标注 YouTube 标题为 *This Is the Dark Age for Cybersecurity* | 核查 [Colossus 节目页](https://colossus.com/episode/the-race-to-patch-the-world) 原题为 *The Race to Patch the World*（Ep. 502，2026-11-24）；YouTube（`watch?v=efoZj_7oVJs`）页面 JSON 实载标题为 *How Swarms of AI Agents Are Breaking Into Companies* | ⚠️ 标题偏差（核查纠偏：微信稿混用了节目副文句式与视频原题） |
-| 录节目当日发布的安全产品 | 称「录节目当天 Cognition 刚好发布了一款安全产品」，未具名 | 穿透 [Cognition Blog](https://cognition.com/blog/swe-2-1) 确认 2026-11-24 当日官方发布基于 Kimi K3 纯 RL 的 SWE-2.1 与高安全权重 SWE-2.1 Cyber（ExploitBench 80.0%、FrontierCode 2.0 41.3%）；而产品层 Devin Security 深度扫描升级（10-26）与并购 Corridor（10-28）早于访谈近一个月 | ✅ 实证匹配 + ⚠️ 时间线归并 |
-| 收入与团队规模里程碑 | 约 500 名员工（1 年前 70 人挤一栋房）；进入 100+ 财富 500 强；2024-09-20 首美元→2026-09-16 ARR 破 \$10 亿 | 逐字稿与 Cognition 2026-09-25 官方 [\$1B ARR 通稿](https://cognition.com/blog/1b-run-rate) 完全一致；不过按库内既有财务边界核查，该 \$10 亿属未审计年化运行率且含 2025-07 并购 Windsurf 的 \$8,200 万基数 | ✅ 日期吻合 + ⚠️ 未审计运行率口径 |
-| 花旗与 8 万人大银行 PR 口径 | 前文提花旗推广 1.4 万工程师及 Jane Fraser 省 \$15 亿；后文提「某大银行 8 万人团队月合 40 万 PR，10 月预计 Devin 合 25 万 PR」 | 完整逐字稿第 3:25 明确说出花旗（Citibank）共有 80,000 名技术员工（14,000 人仅占 17.5%），与后文匿名大银行体量高度接近；但访谈未实名确认后者即为花旗，且未披露 25 万 PR 背后平均改动行数 | ⚠️ 分母补全（花旗 8 万人基数）与未审计边界 |
-| 内部人均 10 倍与 90% 自动触发 | 过去 1 年工程师人数翻倍、合并 PR 涨 20 倍（人均 10 倍）；90% 用量自动触发 | 逐字稿原话为「去年 11 月至今 11–12 个月人头约翻倍、PR 约 20x」，约 4–5 个月前（对应 Devin Desktop 上线窗口）停止本地拉代码开终端；自动触发未披露 PR 粒度拆分，不能直接等价于「复杂架构工作量降 10 倍」 | ⚠️ 口径限定（PR 数量不等同工作量权重） |
-| 开源与安全外溢观点利益边界 | 认为开源模型滞后 3–6 个月已可用，且海外模型后门担忧「有点被夸大」（可用后训练洗掉） | 核查 [SWE-2.1 公告](https://cognition.com/blog/swe-2-1) 与 [Cognition 档案](../entities/companies/Cognition.md)，Cognition 旗舰 SWE-1.7 / SWE-2 / SWE-2.1 本身即基于 Moonshot Kimi K2.7/K3 后训练而成，该表态与自身模型供应链存在直接利益一致 | ⚠️ 利益相关注记（需与 SWE-2 Flash 切换美系 Inkling-Small 动向并看） |
-
-- ✅ 本工作台核查（FrontierCode 2.0 真实难度与模型分化）：对照 [FrontierCode 2.0 榜单](https://cognition.com/blog/frontier-code-2.0) 与 [SWE-2.1 实测](https://cognition.com/blog/swe-2-1)，在加入 Thoroughness 等 501 条阻断项后，Opus 5.5 得分从 1.1 版的 54.6% 降至 47.3%，SWE-2 从 50.0% 腰斩至 24.1%，最新 SWE-2.1 升至 41.3%，而开源 Kimi K3 为 18.9%、DeepSeek V4.1 Flash 为 20.2%（比 Opus 5.5 低逾 27 个百分点）——实证印证了 Scott Wu 所言「非竞争常规任务可用滞后 3–6 个月的开源模型，但高复杂度工程与攻防仍显著依赖前沿模型」。
-- 本工作台推断：Cognition 在访谈中反复强调「独立中立不绑定模型原厂」与「蜂群安全必须运行在隔离沙盒中」，商业上恰好把 Devin Cloud 的单租户沙盒与多模型 Fusion 路由包装为企业替代 Cursor（并入 SpaceX）及规避 OpenAI/Anthropic 单一锁定的基础设施入口；但面对基础模型厂自身推进的 Dots/Duet 常驻代理与本地桌面端，Cognition 的中立护城河高度依赖能否持续用 FDE 与安全合规（如 Citibank、Mercedes-Benz、AWS GovCloud）锁住 18 个月软性上下文。
-
-### 三、赛道横向对比
-
-![机制横向对比：Cognition (Devin / Devin Security) vs 基础模型原厂代理 (Claude Code / OpenAI Co… vs 本地…](assets/auto_ecfd1679_matrix.svg)
-
-| 维度 | Cognition (Devin / Devin Security) | 基础模型原厂代理 (Claude Code / OpenAI Codex & Dots) | 本地多代理与 IDE 阵营 (Cursor / Windsurf 原模式) |
-| :--- | :--- | :--- | :--- |
-| 开发界面重心 | 去本地终端化：云端异步沙盒 + 90 % 事件/API 自动触发 + Devin Desktop | CLI / 原生终端深度集成 + 云端并行沙盒延伸 | 本地编辑器 + Git Worktree 并行视图为主，正补齐后台云代理 |
-| 安全与合规切入点 | 活体威胁模型 + 全库扫描 + 运行时监控 + 独立 VM 验证 PR（10-26 升级 + Corridor 并购） | 依赖前沿基座自身网络能力（如 Claude Mythos），偏向模型层暴露检测 | 偏重本地代码辅助与扩展生态安全（10-29 曾曝 Cursor 扩展供应链事件） |
-| 模型供应链与议价 | 开源（Kimi K3 后训练 SWE-2.1）与多闭源前沿混用，靠算力油价机制控本 | 独占第一方前沿推理边际成本与算力池，向上整合威胁中立执行层 | 并入 SpaceX/xAI 算力体系或外采多模型 API |
+| Thoroughness | 11.7% | 19.2% | 检查项增至 3 倍，跃居首位难点（隐含边界与资源清理漏项） |
+| Core behavior | 9.5% | 14.9% | 更大代码库与跨文件需求下主逻辑偏差扩大 |
+| Backwards compatibility | 2.9% | 5.9% | 公共 API 与向后兼容破坏率翻倍 |
+| Scope | 9.0% | 3.8% | 放宽合理重构口径后均值下降，但高推理档位仍逆势升高 |
+| Avoiding regressions | 1.3% | 3.3% | 更大补丁跨度增加回归缺陷概率 |
+| Test integrity | 3.4% | 2.5% | 测试完整性违规有所收敛 |
+| Effective test writing | 2.8% | 1.6% | 有效测试编写失败率下降 |
+| Compilation | 0.7% | 1.2% | 跨文件改动的编译报错略有上升 |
+| Lint / format / typecheck | 1.7% | 1.0% | 静态格式与类型检查趋于稳定 |
 
 ### 核心观点
-- ==观点==：Cognition 通过把新工程师研发与安全巡检全量迁入「无本地代码、90 % 事件驱动的云端沙盒」（搭配 SWE-2.1 Cyber 与多模型中立路由），把智能体竞争从「单兵代码补全」推向「企业自动化生产流水线与持续漏洞防守」；但人均 10 倍 PR 的内部红利尚未在第三方审计中证明等比例转化为净盈利，其独立中立平台估值仍面临算力账单与前沿模型原厂（OpenAI / Anthropic）向下打包的挤压。
+
+- ==观点==：本工作台推断，AI 软件工程的价值捕获正从「辅助开发者编写局部代码」迁移至「组织级代理调度与上下文边界治理」，Cognition 依托多模型中立底座、独立云端 VM 沙盒以及从代码生成向运行时安全闭环（SWE-2.1 + Devin Security）的延伸已在大型企业拿到先发渗透，但其长期护城河与商业兑现速度取决于两道尚未完全跨越的工程门槛：其一是能否将跨 18 个月沉淀的非结构化业务历史低成本结构化为可复用代理上下文（类似 Threat Model 在安全域的局部尝试），其二是能否在提高推理算力时抑制「过度重构破坏公共契约」的 Scope 失控——若这两项瓶颈无法通过模型配方与沙盒门禁稳定收敛，客户对高并发自动 PR 的人工审查成本与算力账单将限制其自述的 8–15 倍 ROI 向全组织无差别复制。
 
 ---
 

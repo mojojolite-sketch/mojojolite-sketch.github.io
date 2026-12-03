@@ -125,7 +125,7 @@
 
 关联文章：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)
 
-> 追查结论摘要：口径与利益：本核查穿透至上游一手论文 arXiv:2611.09891v1（作者 Peter Belcak、Pavlo Molchanov 等 5 人均隶属 NVIDIA 旗下 NVIDIA LPR Lab）与 Project Moonshot: LFI 主页，将微信公号报道降格为触发线索。作者所属机构的商业利益与研究动机在于探索「云端大模型做离线编译工厂 + 端侧低功耗 CPU 与 1B 小模型做高频执行」的混合分工，借此缓解高频 Agent 推理的边际成本瓶颈并提前卡位 …
+> 追查结论摘要：CPU-ARC 是什么（核心定义）：NVIDIA LPR Lab 提出的混合式系统级缓存（SLC）方法 CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse，将前沿大模型（Source 模型）的离线推理轨迹编译为以自然语言描述与示例检索绑定的 Python 语义函数（Semantic Functions）网络，把「求解搜索」与「方案执行」解耦；上线调用阶段仅依靠本地 CPU（向量检索或静态编译后的 O(1)…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

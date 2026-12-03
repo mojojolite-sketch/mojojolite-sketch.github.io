@@ -45,7 +45,7 @@
 
 关联文章：[《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活》](../../blogs/Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md)
 
-> 追查结论摘要：口径与利益：本拆解汇总 Conductor 官方停服与并购公告（2026-11-04）、TechCrunch/Axios 并购报道、Mercor Deeptune 公告、Together AI CodeSandbox 公告、Nutanix FY2026 10-K、Cloudflare 财报、Akamai 披露、AMD EPYC、E2B、Modal 与 Daytona 一手材料，交叉关联 Conductor 档案、Meta 档案、Cursor 档案、Nutanix 档案、Clo…
+> 追查结论摘要：Conductor (Melty Labs) 与多 Agent 沙盒基建是什么（核心定义）：Conductor 是由 Melty Labs 开发的本地 macOS 多 Agent 编排客户端，通过为并发编码实例分配独立 git worktree 与 APFS 写时复制目录来避免本地文件覆盖冲突；当多 Agent 协同从本地桌面延伸至多租户云端后台执行时，运行底座从目录级调度切换为硬件隔离 MicroVM（KVM / AWS Firecracker）或轻量化 WebAssemb…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

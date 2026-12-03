@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 562" width="960" height="562" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="562" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI应用与开发工具</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Grok Bot vs pstack vs Claude Code 适配模式</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="404" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Grok Bot（SpaceXSI）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">核心定位</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">持久化云端桌面 Agent 与外环编排器</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">运行与交互形态</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">云端桌面 + 文件系统 + 终端 + Chat / 定时 /</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">Bot 链</text>
+  <line x1="50.0" y1="253" x2="303.3" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">上下文与状态策略</text>
+  <text x="50.0" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">外环读取 Slack/Notion/GitHub，隔离脏上下文</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">后再派单</text>
+  <line x1="50.0" y1="321" x2="303.3" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">安全与验证机制</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">自然语言权限规则 + 独立 Review Agent +</text>
+  <text x="50.0" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">CAPTCHA/2FA 人工交接</text>
+  <line x1="50.0" y1="389" x2="303.3" y2="389" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="403.0" fill="#5A554C" font-size="11.2" font-weight="400">与另一方的接口</text>
+  <text x="50.0" y="419.0" fill="#2E322F" font-size="11.8" font-weight="400">调用含 pstack 在内的 Skills 起草 Prompt，派</text>
+  <text x="50.0" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">发 Cursor Cloud Agent</text>
+  <rect x="337.3" y="96" width="285.3" height="404" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">pstack（Cursor / @poteto）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">核心定位</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">内环编码工作流 Playbook 与质量门禁插件</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">运行与交互形态</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">Cursor /poteto-mode Custom Mode + /loop</text>
+  <text x="353.3" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">并发执行</text>
+  <line x1="353.3" y1="253" x2="606.7" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">上下文与状态策略</text>
+  <text x="353.3" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">poteto-agent 强制全量加载 24 条原则，主线</text>
+  <text x="353.3" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">程禁吞大载荷</text>
+  <line x1="353.3" y1="321" x2="606.7" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">安全与验证机制</text>
+  <text x="353.3" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">opus 5.5 (xhigh) 主力 + 三模型面板 +</text>
+  <text x="353.3" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">/interrogate 运行实证</text>
+  <line x1="353.3" y1="389" x2="606.7" y2="389" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="403.0" fill="#5A554C" font-size="11.2" font-weight="400">与另一方的接口</text>
+  <text x="353.3" y="419.0" fill="#2E322F" font-size="11.8" font-weight="400">通过 /make-bot-ui 构建 Webhook +</text>
+  <text x="353.3" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">Tailscale 面板反向唤醒 Grok Bot</text>
+  <rect x="640.7" y="96" width="285.3" height="404" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Claude Code 适配模式（harness/pstack</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">）</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">核心定位</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">pstack 规范在 Claude Code 下的生成式映射版</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">本</text>
+  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">运行与交互形态</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">/pstack:poteto-mode 命令前缀 + ~</text>
+  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">/.claude/rules/pstack-models.md</text>
+  <line x1="656.7" y1="288" x2="910.0" y2="288" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="302.0" fill="#5A554C" font-size="11.2" font-weight="400">上下文与状态策略</text>
+  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">沿用 pstack 原则与模型映射文件，支持自动更</text>
+  <text x="656.7" y="334.0" fill="#2E322F" font-size="11.8" font-weight="400">新开关</text>
+  <line x1="656.7" y1="356" x2="910.0" y2="356" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="370.0" fill="#5A554C" font-size="11.2" font-weight="400">安全与验证机制</text>
+  <text x="656.7" y="386.0" fill="#2E322F" font-size="11.8" font-weight="400">保留多模型配置与技能路由，跳过 Cursor 专属</text>
+  <text x="656.7" y="402.0" fill="#2E322F" font-size="11.8" font-weight="400">的 bugbot 与 automations</text>
+  <line x1="656.7" y1="424" x2="910.0" y2="424" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="438.0" fill="#5A554C" font-size="11.2" font-weight="400">与另一方的接口</text>
+  <text x="656.7" y="454.0" fill="#2E322F" font-size="11.8" font-weight="400">通过脚本从 cursor/plugins 主目录同步生成并</text>
+  <text x="656.7" y="470.0" fill="#2E322F" font-size="11.8" font-weight="400">受 CI 校验</text>
+  <text x="34.0" y="526.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 @0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1…</text>
+</svg>

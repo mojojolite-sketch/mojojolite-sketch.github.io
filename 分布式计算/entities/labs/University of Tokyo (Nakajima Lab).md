@@ -38,7 +38,7 @@
 
 关联文章：[《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》](../../blogs/%E7%AE%97%E5%8A%9B%E6%9A%B4%E7%A0%8D90%25%EF%BC%81%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%94%A8200%E7%B1%B3%E5%85%89%E7%BA%A4%E8%B7%91%E9%80%9A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%EF%BC%8C%E7%A1%AC%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AB%9F%E8%AE%A9AI%E6%9B%B4%E8%81%AA%E6%98%8E.md)
 
-> 追查结论摘要：核心结论：东京大学与 NTT 论文（Nature Computational Science, 10.1038/s43588-026-01075-w）是用 200 m 光纤延迟环做模拟非线性特征映射计算（靠器件正弦失真与制造公差升维，仅在小规模基准省去最高 90% 数字矩阵乘加 FLOPs，墙插电费仍受 60 Gbaud 光电转换与 4-bit 有效精度锁死）；而用户记忆中 John Carmack 与 Elon Musk（2026-02-07） 讨论并由乌普萨拉大学（arX…
+> 追查结论摘要：光纤光电物理深度学习与在途延迟线存储是什么（核心定义）：两条以光学传播物理替代传统电子计算与存储的路径，其一是东京大学与 NTT 提出的 SS-DFA（State-Skipping Direct Feedback Alignment）加 Single-Map 光电延迟环物理神经网络框架（在 200 米单模光纤内利用光脉冲非线性动力学直接执行前向与反向替代训练，免除步进状态测量与 O(N^2) 矩阵乘加），其二是乌普萨拉大学与 John Carmack / Elon Musk …
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

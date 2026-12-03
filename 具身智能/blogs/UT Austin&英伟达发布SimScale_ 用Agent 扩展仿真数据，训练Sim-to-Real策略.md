@@ -26,11 +26,16 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 深度拆解与复核
 
-- ==核心定义==：SimScale 是由程序化资产引擎 AssetEngine 与示范扩展引擎 DemoEngine 构成的智能体仿真数据生成框架，前者通过多智能体闭环搜索真实参考并编写带有网格质量与任务约束探针的类别级参数化生成器，后者将单条仿真遥操作示范拆解为带时间约束的关键帧分镜并跨几何适配为运动规划脚本后交由 DexMimicGen 扩展初始位姿，再结合外观域随机化与实机动力学对齐直接训练零样本迁移至真实双臂机器人的 RGB 视觉运动策略。
+### 核心定义、背景归属与实证边界
 
-- 背景与归属（口径与利益）：一手原作为 UT Austin 与 NVIDIA 研究团队于 2026-11-30 联合提交的学术论文 [arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1)、官方项目页 [simscale-agentic.github.io](https://simscale-agentic.github.io/) 与仿真基建仓库 [ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale)，共同第一作者为 [Tianyuan Dai](../entities/people/Tianyuan%20Dai.md) 与 Kevin Lin，共同导师为 [Linxi "Jim" Fan](../entities/people/Jim%20Fan.md)、[Ajay Mandlekar](../entities/people/Ajay%20Mandlekar.md) 与 [Yuke Zhu](../entities/people/Yuke%20Zhu.md)（横跨 UT Austin 与 [NVIDIA](../entities/companies/NVIDIA.md) / [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md)）。微信公众号 SourceMind 仅作为中文编译触发线索（trigger_source）。立场与生态关联方面，该研究依托 NVIDIA Isaac Lab、Isaac Sim、CuRobo、DexMimicGen 与 GR00T N1.6 工具链构建，虽为学术开源发布（MIT 协议仿真代码与 Hugging Face 数据集），但客观上直接强化了“合成仿真优先于大规模真机人海数采”的路线叙事及 NVIDIA 物理仿真栈的生态粘性。
+- ==SimScale 是什么（核心定义）==：由 UT Austin 与 NVIDIA 联合提出的智能体仿真数据缩放框架，针对机器人策略学习中「仿真资产既要覆盖真实几何多样性、又要保持物理合理性，且每个新资产都需人工重采示范轨迹」的双重瓶颈，仅凭类目描述与单条仿真人类遥操作示范，通过类别级程序化资产生成器（AssetEngine）与跨几何动作迁移引擎（DemoEngine）自动扩增出数百小时训练轨迹，驱动纯 RGB 视觉运动策略零样本迁移至未见真实物体。
+- 背景与归属：论文《SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning》（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1)，2026 年 11 月 30 日提交）由 Tianyuan Dai、Kevin Lin 共同一作，Yunfan Jiang、Minghuan Liu、Junhong Xu、Justin Tran、Benjamin Nguyen、Yingrui Huang 参与，Linxi "Jim" Fan（NVIDIA）、Ajay Mandlekar（NVIDIA）与 Yuke Zhu（UT Austin）共同指导；配套提供 [SimScale 项目主页](https://simscale-agentic.github.io/)、MIT 开源仿真基建仓库 [ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale) 与数据集 [simscale-agentic/simscale-datasets](https://huggingface.co/datasets/simscale-agentic/simscale-datasets)。
+- 核心实证与边界：
+  - 量化实证：在 PutPot、HangMug、PutCharger 三项双臂操作任务、每任务 5 组未见真实物体各 20 次测试（跨各对比与消融实验累计超 5,000 次真机试验）中，仅用每任务 1 条示范的 SimScale 零样本真机得分平均领先 60 条真机示范的 Real-Demos 30.0%（DINOv3 + FMT 后端）与 24.3%（GR00T N1.6 后端），领先 120 条人类示范的最强仿真基线 SimFoundry cousins + DexMimicGen 31.7%（DINOv3 + FMT）与 32.9%（GR00T N1.6）；将资产与轨迹从 10 个 / 1,000 条（均值 57.6%，已超全部 40 资产基线）扩展至 160 个 / 16,000 条后，三任务零样本真机得分全部超过 96%。
+  - 开源与工程缺口边界：GitHub 仓库 [ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale) 仅开源 Isaac Lab 3.0.0 + Isaac Sim 6.2 仿真环境、DexMimicGen 扩展脚本、YAM 动力学标定及并行评测基建，未包含 AssetEngine 与 DemoEngine 的 LLM 智能体编排源码；Hugging Face 公开的 115 GB 数据集（1,200 个 USD 物体、56,908 条 LeRobot v2.0 轨迹、401.07 小时）基于 Isaac Lab 2 生成，仓库明确提示在 Isaac Lab 3 中重放可能出现动作差异；论文与仓库均未披露 GPT-5.6 编写 20 类生成器所消耗的 API 美元成本与失败重试明细，且相关社交平台原帖因登录墙未获取独立全文。
+  - 物理任务边界：真机评测聚焦双臂 6-DoF YAM 机械臂与平行夹爪的刚体及铰接体桌面操作，尚未验证可变形物体、灵巧多指手或接触力/触觉主导的高精装配任务。
 
-- 核心实证与边界：跨越三项双臂操作任务（PutPot、HangMug、PutCharger）与两类策略底座（DINOv3 + FMT 与 GR00T N1.6）、累计超过 5,000 次实机试验中，SimScale 仅用每任务 1 条人类仿真示范，标准规模（40 组资产、4,000 条轨迹）下跨两种策略综合得分分别超过 60 条真机示范基线 Real-Demos 30.0 个百分点、超过最强仿真基线 SimFoundry Cousins + DexMimicGen 31.7 个百分点；将数据扩展至每任务 160 组资产与 16,000 条轨迹（自动生成超 300 小时数据）时，DINOv3 + FMT 实机得分升至 97.0%、96.5% 与 97.0%。工程与开放边界方面，评测限定在固定底座双臂 YAM 并行夹爪桌面刚性/铰接任务，依赖 20–60 分钟高推理算力编撰单类生成器；开源仓库仅释放了 Isaac Lab 3.0 仿真基建与 Isaac Lab 2 生成的 56,908 条轨迹（401.07 小时、1,200 个物体），AssetEngine 与 DemoEngine 的智能体编排源码尚未公开。
+> 口径与利益披露：本条为 UT Austin 与 NVIDIA 研究团队公开发表的学术论文与开源仓库技术发布，硬件与软件栈深度绑定 NVIDIA Isaac Lab / Isaac Sim、CuRobo、GR00T N1.6 及 RTX 5090 生态（仓库同时列出 GR00T 2 与 SimFoundry 为关联项目），评测物体由研究团队自建 5 组实物集与数字孪生构成，尚未见第三方独立复现报告。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1. SimScale Overview. SimScale scales up simulation data from one human demonstr…](assets/auto_pdf_59bb63ca_fig1.webp)
@@ -46,57 +51,51 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.8 · Fig. 11. Our SimScale DemoEngine generates data from one human demonstration on par w…](assets/auto_pdf_59bb63ca_fig11.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、系统架构拆解：AssetEngine 与 DemoEngine 的闭环分工
+### 一、核心机制与关键数据
 
-SimScale 将“仿真物体从哪里来”与“动作怎样随物体几何自适应”拆分为两个串联的智能体引擎，并在策略训练端接入视觉与动力学对齐。
+#### 1. 问题形式化与两阶段耦合架构
+真实物体分布 p_real(O | l) 未知，实机采集往往被限制在较窄的训练子集 p_real,train 上。SimScale（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. II-A）不采用真实世界训练数据，仅以物体类别集合 l、可选任务描述和单条在仿真初始物体 O_sim,0 上遥操作采集的人类示范 tau_demo 为输入，由两套耦合引擎生成训练集 D_train：
 
-1. AssetEngine（类别级程序化资产生成器）：接收物体类别名称（如杯子 Mug）与可选任务约束，由三个子智能体协作迭代代码化的结构参数空间（不逐个单独生成静态网格），涵盖杯子、杯架、双耳锅、炉面、充电器、双抽屉柜等 6 类任务物体及床、椅子、水壶、冰箱、沙发、行李箱等共计 20 类家居物体。
-   - Generator Author：搜索互联网真实图片与尺寸分布，梳理部件共享结构与几何变化，调用几何基元（box、sphere、cone）与网格操作库（union、diff、intersect）编写程序化生成器，显式区分绝对尺寸（如杯身高度）、相对比例（如杯底与杯口直径比、确保部件随主尺寸更新仍保持连接）以及离散选项（如直壁或圆腹轮廓、椭圆或方形杯柄）。
-   - Coverage Critic：独立检索网络真实普通实例，与生成器规划、参数范围及渲染样本对照，识别遗漏的常见形状（如缺少圆腹杯身）或过度偏离常见分布的极端造型，退回 Author 补充覆盖。
-   - Geometry Validator：基于类别与任务描述生成网格质量（杯口是否有开口、杯柄是否附着）与任务适配性（夹爪能否抓取杯柄、杯架挂枝能否穿过闭合杯柄）两张清单，使用网格探针（raycast、contains、pair）对采样资产自动测试。
-   - 算力代价与扩展性：在相同 GPT-5.6（高推理强度）配置下，AssetEngine 为单一类别编写生成器需 20–60 分钟（后续可直接参数化低成本采样），对照组 Articraft 单次仅生成一个独立资产即需 8–16 分钟；在 160 组资产扩展实验中，团队将若干主参数范围放宽至多 10%，依托相对尺寸约束维持部件连通而未引入断裂伪影。
+- AssetEngine：学习并构建类别级程序化生成器 G: Theta -> A，以结构化参数空间 Theta 描述几何与语义元数据，通过采样 theta ~ p(theta) 定义逼近真实分布、同时压低物理畸形物体概率的仿真分布 p_sim(O | l)。
+- DemoEngine：将单条人类示范 tau_demo 跨资产几何迁移为源示范集 D_src，再交由姿态扩增器 M（默认 DexMimicGen）扩增至数千条成功轨迹。
 
-2. DemoEngine（单示范跨几何适配与位姿扩展）：从每任务 1 条仿真人类遥操作（JoyLo 或 YAM Leader）演示出发，经四步流水线放大为数千条训练轨迹。
-   - 关键帧分镜（Storyboard）：将原示范拆解为带时间戳的阶段动作与非接触观察动作（例如 HangMug 的左手抓柄、双手交接、左臂靠近杯架调整腕部相机观察位姿、右手悬挂与撤回），保证策略在关键遮挡节点拥有清晰视觉输入。
-   - 3 资产模板引导（Bootstrapping）：智能体调用运动规划（直线插值或遇障启用 CuRobo）、夹爪控制与碰撞检测工具编写执行脚本，并在随机抽取的 3 组资产上迭代直至任务稳定完成。
-   - 并行跨资产适配与节拍约束：将验证通过的脚本并行分发至其余资产，借助程序化资产自带的语义关键点映射提取接触位姿，为每组资产生成 3 条不同初始位姿的源示范（单资产特例可独立修订脚本而不影响全局）。轨迹入库同时校验物理完成度与时间节奏：里程碑到达时间须在人类演示前后 2 秒以内、总时长偏差控制在 15% 以内、经过中间关键帧保持连续运动并按人类平滑速度曲线按弧长重定时（retiming）。
-   - 位姿扩展（DexMimicGen）：将每组资产的 3 条源示范按手臂分阶段注解（per-arm stage annotations）输入 DexMimicGen，对动作片段做几何变换与拼接以覆盖随机初始摆放位姿，每组资产扩展至 100 条成功轨迹。
+#### 2. AssetEngine：互联网图像锚定的类别级程序化生成器
+针对现有资产管线的两极分化——手工库（RoboCasa）物理可信但实例有限、Real-to-Sim 方法（SimFoundry）受限于输入视频拍摄场景、逐资产 LLM/VLM 生成（Articraft、GPT-6-Astra）在批量采样时为追求差异而漂移出悬空/畸形几何——AssetEngine 采用「作者-双评审」三子智能体闭环（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. II-B、App. A.1、App. B.4）：
 
-3. Sim-to-Real 域随机化与 YAM 动力学系统辨识（附录 A.3 & A.4）：
-   - 视觉外观随机化：在轨迹生成阶段每 30 个控制步重采样一次材质与光照，训练集划分 43 种材质（5 类，每类 2 种纹理变换）与 210 张 Poly Haven 室内 HDRI，评测/保留集划分 17 种材质（7 类）与 10 张 HDRI；工作台与机械臂仅施加微弱色调扰动。
-   - 硬件与控制器对齐：真机采用双臂 6 轴旋转关节加平行夹爪的 YAM 机械臂，输入三路 320×240 RGB 图像及 14 维关节与夹爪状态，预测 50 步相对关节与绝对夹爪目标动作块。因厂商默认模型连杆质量不准，团队实测连杆质量重建重力补偿模型，将重力补偿缩放系数由出厂默认 [1.0, 1.1, 1.1, 1.2, 1.0, 1.0] 调校为 [1.0, 1.15, 1.2, 1.325, 1.0, 1.0]（在 k_p=k_d=0 下十个位姿静态悬停校验）；随后以 [0.3, 2] Hz、振幅 0.15 rad 扫频正弦信号激励 12 秒（100 Hz 采样），在实机 k_p=[80, 120, 120, 60, 10, 10]、k_d=[5, 5, 5, 1.5, 1.5, 1.5] 下通过傅里叶频域误差与 Levenberg-Marquardt 算法拟合仿真 PD 参数。
+- Generator Author：基于类别描述（多为一句话指令）主动检索互联网商品图像与尺寸规格，提取主要部件依赖与测量范围，基于 Articraft SDK 封装的几何原语库与网格操作库编写 Python 程序化生成器，参数显式分为三类：（1）连续绝对变量（如杯身高度、整体长宽高）；（2）连续相对变量（如相对杯口直径的杯底直径、确保尺度缩放后部件不脱落）；（3）离散变量（如手柄截面椭圆或方形、层数与结构选型）。
+- Coverage Critic：独立检索常见真实品类图像并与草稿生成器采样的物体对照，仅在缺失常见真实形态或异常样本拉偏分布时提议增补自由度或收敛范围；实验中运行 1 轮评审即完成收敛，生成 20 个类别的生成器（含 5 个任务相关类别与床、瓶、椅、壶、灯、冰箱、螺丝刀、沙发、行李箱、电视柜、桌子、垃圾桶、双门衣柜等 15 个拓展类别）。
+- Geometry Validator：依据物理常识与任务描述分别生成「网格质量清单」和「任务兼容性清单」，调用基于 trimesh 的网格探针库执行函数化检验（如 HangMug 任务强制检查杯柄封闭成环且与杯体牢固连接、PutCharger 任务校验双抽屉垂直堆叠与拉手可达性）。
+- 生成效率与可控数字孪生投影：在 GPT-5.6（high reasoning effort）下，AssetEngine 作者耗时 20–60 分钟构建 1 个类别的程序化生成器（生成该类别任意数量资产），而 Articraft 单一资产即需 8–16 分钟。冻结后的生成器还支持参数空间投影与可控数字表亲（digital cousins）采样：通过非线性最小二乘或 Powell 法将真实数字孪生投影至生成器最近邻，并按 10%、50%、100% 强度扰动生成可控变体；在 160 资产缩放实验中，仅需将连续主参数范围外扩 10% 即可保证所有派生部件贴合无穿模。
 
-4. 可控数字近亲（Controllable Digital Cousins，附录 A.5 & B.5）：针对从单张实拍图片或视频用 Real-to-Sim 重建出的真实物体数字孪生，通过最近邻搜索将其投影到 AssetEngine 生成器参数空间找到最接近实例，再对锅径、锅高、柄长、柄倾角或杯柄高度施加 10%、50%、100% 等可控扰动，兼顾局部几何保真与结构连贯性，延续了 Tianyuan Dai 团队此前的 Digital Cousins 研究脉络。
+#### 3. DemoEngine：单示范分镜提取与并行脚本适配
+传统 MimicGen 与 DexMimicGen 可扩展物体初始位姿，但每换一个新物体资产都需人工重新遥操作采集源示范（40 资产 × 3 条 = 120 条/任务）。DemoEngine 通过四阶段管线把人工成本压回恒定 1 条（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. II-C、App. A.2）：
 
-### 二、核心实证对比、口径核查与行业对照
+- Storyboard construction（分镜构建）：智能体从唯一人类示范 tau_demo 中抽取关键帧与时序注释，不仅捕获夹爪开合事件，还显式保留无接触辅助动作（如 HangMug 中左臂将腕部相机凑近杯架观察树枝的阶段）。
+- Source-demo bootstrapping（源示范脚本自举）：智能体依据分镜编写基于 CuRobo 运动规划、夹爪控制与碰撞检测的执行脚本，利用程序化资产自带的真实关键点语义对应关系完成接触关键位姿映射，在 3 个随机采样资产上迭代修正直至全部通过。
+- Parallel asset specialization（并行资产特化）：为剩余每个资产分配独立 GPU 与智能体并行微调基础脚本，不同初始位姿下每资产产出 3 条源示范进入 D_src；准入门槛同时校物理成功与人类节奏对齐（各阶段里程碑时间偏差 ≤ 2 s、总耗时偏差 ≤ 15%、按弧长重定时以复现人类平滑速度曲线及夹爪开合速率）。
+- Pose expansion（位姿扩增）：将 D_src 与每臂子任务阶段标注输入 DexMimicGen，在任务复位分布内随机采样新位姿并仅保留仿真成功轨迹。
 
-每项真实任务在 5 组未见真实物体（仅 Real-Demos 见过其中 3 组，SimFoundry 从其中 1 组重建视频，SimScale 对所有测试物体完全零样本）上各测 20 次，计分标准：PutPot 直立放置并松手计 1 分；HangMug 完成交接得 0.5 分、挂稳松手得 1 分；PutCharger 拿起充电器得 0.3 分、拉开抽屉得 0.7 分、放入关门得 1 分。
+#### 4. Sim-to-Real 对齐、数据集统计与策略评测
+- 物理与视觉对齐（App. A.3–A.4）：硬件平台为双臂 6 自由度 YAM 机械臂配平行夹爪（仿真数采支持 JoyLo 与 YAM Leader 遥操作，30 Hz 采样）。动力学标定分三步：实测各连杆质量修正重力补偿模型；将重力补偿缩放因子由厂商默认 [1.0, 1.1, 1.1, 1.2, 1.0, 1.0] 调校至 [1.0, 1.15, 1.2, 1.325, 1.0, 1.0]，在 kp = kd = 0 下验证 10 组姿态悬停后于仿真中关闭机械臂重力；对 6 个关节施加 0.15 rad 振幅、0.3–22 Hz 扫频正弦激励（12 s、100 Hz），通过 Levenberg-Marquardt 频域拟合对齐 PD 刚度与阻尼（实机增益 kp = [80, 120, 120, 60, 10, 10]、kd = [5, 5, 5, 1.5, 1.5, 1.5]）。外观随机化每 30 个控制步重采样一次材质纹理旋转（[0°, 360°]）、平移（[0, 100]）、色彩微调（物体 [0.5, 1.5]，工作台与臂体 [0.9, 1.1]）以及 Poly Haven 室内 HDRI（光照强度 [300, 1200]、色温 [2000, 8000] K、旋转 [0°, 360°]），训练集与评测集严格拆分（43 类/5 组材质 + 210 HDRI 用于训练，17 类/7 组材质 + 10 HDRI 留出评测）。
+- 策略训练与开源基建（[ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale)、[simscale-agentic/simscale-datasets](https://huggingface.co/datasets/simscale-agentic/simscale-datasets)）：评测 GR00T N1.6（微调 40k 步，Real-Demos 基线为防过拟合仅微调 20k 步、batch size 32）与 DINOv3 + FMT（微调 50k 步，160 资产缩放组为 80k 步，global batch size 256，AdamW）两种后端，均以 3 路 320×240 RGB 视角（顶视 + 左右腕视）与 14 维本体状态为输入，预测 50 步相对关节与绝对夹爪动作块。开源仓库在单张 RTX 5090、256 并行环境、三路 320×240 OVRTX quality 渲染下吞吐达 1,679 steps/s。Hugging Face 已发布 115 GB 数据（1,200 个物体、56,908 条轨迹、401.07 小时）：PutPotOnCooktop-v0（Human 80 物体/3,900 条/14.55 h + SimScale 320 物体/14,200 条/65.68 h）、HangMugOnTree-v0（Human 80/4,000/33.25 h + SimScale 320/15,508/133.69 h）、PutChargerInDrawer-v0（Human 80/3,900/25.99 h + SimScale 320/15,400/127.92 h）。
+- 资产与轨迹消融核心结果（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. III-B–III-D、App. B.2–B.8）：
+  - 资产对比：控制同用逐资产人工源示范时，AssetEngine 资产在 sim-to-sim 跨源评测中全线第一（即便在留出 20% 的 RoboCasa 资产上也超过 RoboCasa 原生训练策略）；在零样本真机上以 84.9% 均值显著高于 GPT-6-Astra（43.4%，高出 41.5%）与 Articraft（36.6%，高出 48.3%），在 GR00T N1.6 上领先最强其他资产源 SimFoundry cousins 37.5%。用户盲评与 DINOv3 Vendi score 联合印证：GPT-6-Astra 与 Articraft 的高 Vendi score 来自大量脱离真实分布的畸形样本（如无把手冰箱、悬空桌面、太阳能露营水壶），反而伤害策略表现。
+  - 轨迹对比：在未见测试物体上，SimScale 相对 Real-Demos 与 SimFoundry 的优势进一步拉大至 46.0% 与 35.5%。同一 AssetEngine 资产下，仅用 1 条示范的 DemoEngine 在 DINOv3 + FMT 上持平逐资产人工采数，在 GR00T N1.6 上差距在 5% 以内；而直接由 GPT-6-Astra 编写任务程序滚出的数据虽在仿真内取得 >95% 成功率，训练出的真机策略几乎完全失效，原因在于代码轨迹存在非自然停顿、速度突变及腕部相机未对准目标即抓取的盲区行为。
 
-| 实验维度与方法（标准 40 资产×100 轨迹） | 人类示范量/任务 | PutPot | HangMug | PutCharger | 三任务均值 | 核心结论与归因 |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Real-Demos（DINOv3 + FMT） | 60 条真机 | 50.0% | 51.0% | 51.1% | 50.7% | 对未见测试物体骤降至 36.1% |
-| SimFoundry Cousins + DexMimicGen（DINOv3 + FMT） | 120 条仿真 | 68.0% | 56.5% | 43.3% | 55.9% | 重建近亲存在畸变波浪边缘，未见物体仅 47.9% |
-| SimScale（DINOv3 + FMT） | 1 条仿真 | 90.0% | 84.5% | 84.5% | 86.3% | 40 资产训练 5 万步，未见物体达 82.1% / 83.4% |
-| Real-Demos / SimFoundry / SimScale（GR00T N1.6） | 60 / 120 / 1 条 | 53.0 / 62.0 / 80.0% | 51.0 / 50.0 / 79.5% | 67.6 / 33.7 / 85.0% | 57.2 / 48.6 / 81.5% | SimScale 综合领先 Real-Demos 24.3%、仿真基线 32.9% |
-| SimScale 规模缩扩（10 资产 / 1,000 轨迹，DINOv3+FMT） | 1 条仿真 | 75.0% | 50.0% | 47.8% | 57.6% | 仅 10 组资产均值已超所有 40 资产仿真基线 |
-| SimScale 规模缩扩（160 资产 / 16,000 轨迹，DINOv3+FMT） | 1 条仿真 | 97.0% | 96.5% | 97.0% | 96.8% | 训练 8 万步，自动生成超 300 小时数据 |
-| 演示来源消融（40 AssetEngine 资产，DINOv3+FMT） | 0 / 120 / 1 条 | 0.0 / 82.0 / 90.0% | 0.0 / 87.5 / 84.5% | 7.2 / 85.2 / 84.5% | 2.4 / 84.9 / 86.3% | GPT-6-Astra 程序仿真成功率 >95%，实机因视角断链归零 |
+### 横向对比
 
-- 本工作台核查：
-  - ✅ 口径一致性穿透核查（解开触发稿注释 [6] 疑点）：中文编译稿注释 [6] 指出论文总述“分别提升 30.0% 与 31.7%”与图 5 DINOv3 + FMT 数值直接求平均（86.3% − 50.7% = +35.6 pp、86.3% − 55.9% = +30.4 pp）存在表面不一致。本工作台调取官网 `figures.js` 底层图表数据并与附录 B.2 对账确认：GR00T N1.6 三任务均值为 SimScale 81.5% vs Real-Demos 57.2%（+24.3 pp）与 SimFoundry Cousins 48.6%（+32.9 pp）；将 DINOv3 + FMT 与 GR00T N1.6 两组策略架构合并取 6 项任务-模型均值，SimScale 83.9% 对比 Real-Demos 54.0% 恰为 +30.0 个百分点，对比 SimFoundry Cousins 52.3% 恰为 +31.7 个百分点，数据在跨架构合并口径下完全自洽。
-  - ✅ 多样性-合理性权衡与 Vendi 分数陷阱核查：附录 B.7 用户研究（20 名受试者对 20 类物体做盲测排序）显示，AssetEngine 几何合理性偏好达 71.9%（Articraft 仅 28.1%），多样性偏好为 47.2% vs 52.8%；尽管附录 B.8 中基于 DINOv3 特征计算的 Vendi 多样性分数显示 GPT-6-Astra 与 Articraft 数值更高，但实机策略表现分别落后 AssetEngine 41.5% 与 48.3%，证实脱离真实物理流形的“畸变多样性”（如波浪杯口、分离把手）在 Sim-to-Real 中实为噪声。
-  - ✅ 演示质量“仿真过关 ≠ 视觉策略可学”核查：GPT-6-Astra 为每组资产编写的启发式任务程序在仿真内能达到 95% 以上成功率，但训出的实机策略在 PutPot 和 HangMug 上得分为 0%、PutCharger 仅 7.2%（GR00T N1.6 同样为 0% / 0% / 5.1%）。原因在于程序轨迹包含无意义停顿、变速突变且未考虑腕部相机主动观察目标位姿，破坏了状态-动作因果一致性。
-  - ⚠️ 开源边界与版本落差核查（基于 GitHub 与 Hugging Face 一手检查）：公开数据集实测共包含 1,200 个物体、56,908 条 LeRobot v2.0 轨迹、401.07 小时（PutPot 80 人类+320 SimScale 资产共 18,100 条/80.23 小时；HangMug 400 资产共 19,508 条/166.94 小时；PutCharger 400 资产共 19,300 条/153.91 小时），单卡 RTX 5090 在 256 并行环境下 OVRTX 高质量三摄渲染吞吐达 1,679 env steps/s；但必须注意两个关键工程落差——其一，公开轨迹由 Isaac Lab 2 生成而开源代码基于 Isaac Lab 3.0.0 与 Isaac Sim 6.2，官方注明轨迹重放可能存在差异；其二，仓库仅包含仿真、动力学标定与 MimicGen 基础设施，并未开源 AssetEngine（三子智能体编排）与 DemoEngine（分镜与并行脚本改写）的代码。
-  - ❌ 物理形态与任务范围局限：当前全部实机评测均在固定底座、6-DoF 并行夹爪的 YAM 平台完成，未涉及灵巧手多指接触力控、移动全身操作（Whole-Body Control）、软体/布料等非刚体形变建模，且依赖每类物体事前耗费 20–60 分钟编写静态程序化生成器，遇到高度非结构化杂物堆（clutter）或强摩擦接触插拔装配时，仅靠几何参数空间与 PD 位置对齐仍存在物理间隙。
+| 方法 / 基线 | 资产来源与多样性机制 | 人类示范需求（每任务） | 核心失效模式 / 边界 | 真机代表表现（arXiv:2611.41502v1） |
+| :--- | :--- | :--- | :--- | :--- |
+| Real-Demos | 3 组实机测试物体实物 | 60 条真机遥操作 | 实机几何增广昂贵，未见物体显著过拟合掉点 | 基准基线（被 SimScale 领先 30.0% / 24.3%，未见物体落后 46.0%） |
+| RoboCasa + DexMimicGen | 有限手工精选资产库（无 Charger 类） | 120 条（40 资产×3 条） | 单类别实例数量受限，依赖人工建模 | 跨几何泛化低于 AssetEngine（即便在 RoboCasa 留出集上亦然） |
+| SimFoundry twins / cousins + DexMimicGen | 测试场景视频重建数字孪生 + 40 个数字表亲 | 120 条（40 资产×3 条） + 实拍视频 | 绑定特定测试场景视频，局部边缘易畸变（如波浪杯沿） | 最强外部基线（仍被 SimScale 领先 31.7% / 32.9%，未见物体落后 35.5%） |
+| Articraft / GPT-6-Astra 资产 + DexMimicGen | 逐资产文本/图像独立生成 | 120 条（40 资产×3 条） | 批量生成时为去重而漂移至物理畸形资产（Vendi score 虚高） | 真机均值仅 36.6% / 43.4%，大幅落后 AssetEngine 的 84.9% |
+| GPT-6-Astra Programs | AssetEngine 资产 | 1 条人类示范 | 任务代码含非自然停顿/变速且常脱离腕部相机视野 | 仿真成功率 >95%，但蒸馏出的真机策略几乎完全失败 |
+| SimScale（AssetEngine + DemoEngine） | 互联网图像锚定类别级参数空间 + 双评审 | 1 条仿真遥操作 | Agent 编排源码未开源；当前仅验证刚体/铰接体桌面双臂任务 | 10 资产即达 57.6% 超全部 40 资产基线；160 资产三任务均超 96% |
 
-- 跨主体与同业对照：
-  - 在 [NVIDIA](../entities/companies/NVIDIA.md) / [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) 内部技术栈中，[Yuke Zhu](../entities/people/Yuke%20Zhu.md) 与 [Jim Fan](../entities/people/Jim%20Fan.md) 团队同时推进三条互补数据飞轮：一是以 GR00T 2（402,730 小时人类视频 + 10 万小时开源子集）与 DreamDojo 为代表的“大规模人类视频世界动作模型预训练”；二是以 RoboCasa / DexMimicGen 为核心的“启发式轨迹乘数放大”；三是本次 SimScale 代表的“Agentic 程序化资产空间 + 单示范跨几何适配”。SimScale 实质上补齐了 RoboCasa 依赖固定精选资产库、SimFoundry 受限于实拍视频局部重建、以及 MimicGen 无法跨越拓扑/尺寸剧变物体的短板。
-  - 对比同业纯仿真训练路线（如剑桥/帝国理工分拆公司 [Machenta](../entities/companies/Machenta.md) 押注 0 真实像素预训练 VDA 基础模型实现单次示范 98%–100% 成功率，以及 [Eka Robotics](../entities/companies/Eka%20Robotics.md) 侧重指尖触觉与真机手感），SimScale 证明了在常见桌面刚性/铰接操作上，只要把“资产几何流形合理性”与“示范观察-节奏一致性”同时卡住，无需复杂触觉或真实像素也能靠纯仿真规模缩放逼近 97% 实机成功率；但在工业微米级插接与柔性纺织物场景，其技术边界仍受限于刚体几何生成与无力矩闭环。
+### 核心观点
 
-### 观点与可反驳条件
-
-- ==观点==：本工作台认为，SimScale 验证了由 Agent 编写结构化参数空间（不直接生成孤立单件 3D 网格）是突破 Sim-to-Real 几何长尾瓶颈的正确抽象层级，但它当前只跑通了双臂刚性夹爪桌面操作，真正决定该范式能否成为具身数据主流基建的瓶颈在于多接触力控、柔性体与 Agent 编排开源后的复现成本。
-- ==推翻条件==：若在 2027-06-30 前出现以下任一可观测证伪信号，则须重估该判断：① 在未引入真实遥操作微调的条件下，独立第三方团队基于 SimScale 公开工具链将该方法迁移至五指灵巧手精密装配或柔性织物折叠任务，实机零样本平均任务得分连续 3 项任务均高于 85.0%；或 ② AssetEngine 完整智能体代码开源后，在更复杂工业零件与非结构化杂物场景中，单类生成器的 LLM 编排与验证成功率低于 50% 或无法在 2 小时内收敛出可通过物理仿真碰撞检测的可用资产。
+- ==观点==：本工作台推断，SimScale 的工程增量价值不在「多用了一个 LLM 画 3D 模型」，而在于用「类别级低维可解释参数空间 + 双盲审查机制」替代逐实例提示词生成，从而在数学上把仿真分布 p_sim 锁在真实物理流形附近；同时以「分镜保留人类节奏与视线意图 + CuRobo 跨几何重规划」解耦了资产缩放对人类遥操作的线性依赖。对于具身智能数据基建而言，资产数量与特征方差（Vendi score）本身不自动转化为真机泛化能力，畸形长尾资产与非自然代码轨迹（仿真 >95% 成功却真机失效）恰是当前合成数据管线最隐蔽的陷阱；不过在 LLM 智能体编排代码未开源、API 生成成本未披露及可变形/接触力控任务尚未验证之前，该管线对非刚体工业装配场景的外推仍需实测边界确认。
 
 ---
 

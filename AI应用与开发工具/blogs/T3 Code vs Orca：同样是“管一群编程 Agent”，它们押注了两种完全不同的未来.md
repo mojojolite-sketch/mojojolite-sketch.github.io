@@ -28,69 +28,56 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 ## 针对性追查与回应
 
-## 口径与利益披露
+### 核心定义、背景归属与实证边界
 
-本文触发线索为中文技术媒体 [AICoder / AI Engineer（2026-11-19）](https://mp.weixin.qq.com/s/PkM3IVtqbsTgwDajEfvUZw) 发布的二手对比编译稿（转述 Flavio Copes 与 DEV Community 评测）。本工作台不以二手转述为据，已直接穿透并归档双方上游一手资料——[pingdotgg/t3code GitHub 仓库与内部架构文档](https://github.com/pingdotgg/t3code)、[T3 Code 官网](https://t3.codes/)、[Orca 官方 Chat UI 文档](https://orca.dev/docs/agents/native-chat) 与 [Orca CLI Orchestration 文档](https://orca.dev/docs/cli/orchestration)，并补充核查了用户基准工具 [herdr.dev](https://herdr.dev/) 与 [pi.dev](https://pi.dev/) 一手文档。两款工具均采用 MIT 开源且不转售模型 token，但各有商业与生态立场：T3 Tools（Theo Browne 与 Julius 团队）借开源入口与 T3 Connect 建立品牌分发并在 README 严格保留商标与品牌权；Stably AI（Orca）则以免费桌面端沉淀开发者心智，向企业版 Orca Enterprise 与云端运行时引流。以下体验对比严格基于各工具公开的运行时架构、UI 渲染管线、权限流与守护进程机制推导，不虚构未执行的实机操作。
+- ==T3 Code 与 Orca 是什么（核心定义）==：两者均定位为运行在本地或受控远程主机上的多编码代理（Coding Agents）管理层，其中 [T3 Code](https://github.com/pingdotgg/t3code) 是专注“单服务端 + 多客户端（Desktop / Web / iOS / Android）”的低延迟开源控制面（Open-Source Control Plane），通过 Git worktree 与统一权限模型驱动用户已有代理订阅；[Orca](https://orca.dev/docs/agents/native-chat) 是试图整合结构化 Chat UI、原生 CLI 终端、Monaco 编辑器、内置浏览器与任务编排的“代理开发环境”（ADE, Agent Development Environment）。两者在多代理调度链路中均把 [Pi](https://pi.dev/) 作为底层编码代理接入，并与 [Herdr](https://herdr.dev/) 所代表的轻量级终端守护进程路线形成直接对照。
+- 背景与归属：T3 Code 由 Ping Labs 旗下实体 T3 Tools, Inc. 开发并开源（源代码采用 MIT 协议，但 T3 Code 名称、标识与图标由 TRADEMARK.md 保留商标权），README 明确声明不转售模型 token、不向开发者兜售订阅。Orca 由位于旧金山、获 Y Combinator 投资的 Stably AI 推出，桌面端（macOS / Windows / Linux）免费开源，同时配套 Plugins 生态、Enterprise 企业版及 Android 移动端。对照对象 Herdr 采用 Apache 2.0 协议开源（含 herdr-app、herdr-core 与 Herdr TUI）；Pi 由 Earendil Inc. 与 Mario Zechner 等贡献者以 MIT 协议开源（pi.dev 域名由 exe.dev 捐赠）。
+- 核心实证与边界：一手官方仓库与文档核实了四款工具的协议范围与功能覆盖边界——T3 Code 原生适配 10 个明确列名的编码代理及任意 ACP（Agent Client Protocol）代理，内置 4 档权限模式与桌面端原生模块进程隔离；Orca 的结构化 Chat UI 覆盖 19 类代理（含 Claude Code、Codex、Pi、OMP、Cursor CLI、Antigravity 等），CLI 编排支持嵌套子 worker（Nested worker depth 默认 4 层）与 1 至 60 分钟心跳（默认 5 分钟），但 `Orchestration` 面板与开关文档明确标注处于 Experimental 实验状态且 UI 面板暂不可用，旧版 `orca orchestration run`、`run-stop`、`coordinator-start` 与 `coordinator-stop` 命令已退役无实际效果；Herdr 官网展示画廊已收录 312 个布局与 576 个 mod（来自 533 位用户）；Pi 已发布 Pi 1.0 与 Pi Durable，支持 15 家以上模型提供商与 4 种运行模式。信息披露边界：T3 Tools 与 Stably AI 均未公开月活留存（MAU / DAU）、企业版商业收入或 T3 Connect / 远程中继的带宽运维成本；此外，部分外部讨论中提及的 DEV Community 与 Flavio Copes 博文未附带完整原始链接，本分析全部直接基于上述四方 GitHub 与官网一手文档。
 
-## 针对提问：对比 herdr 与 pi 的使用体感差异
+> 口径与利益披露：T3 Code（Ping Labs / T3 Tools）、Orca（Stably AI）、Herdr 与 Pi 的功能描述及设计主张均来自各自官方开源仓库与产品文档。Ping Labs 强调非 token 转售立场但严格保留商业商标权；Stably AI 作为 Y Combinator 支持的商业公司，在开源 ADE 文档外同步运营 Plugins 与 Enterprise 产品线，对其“100 % 开箱即用”体验与多代理编排成熟度的陈述需结合 Experimental 标注审慎评估。
 
-![机制横向对比：herdr + pi vs T3 Code vs Orca](assets/auto_47159f08_matrix.svg)
+### 一、核心机制与关键数据
 
-若以你用过的 `pi`（极简终端单兵 Agent，`read`/`write`/`edit`/`bash` 四工具 + `pi-tui` 差量渲染 + `/tree` 会话分叉 + TS 扩展热重载）和 `herdr`（基于 Rust 守护进程 `herdr-core` 的多 Agent 终端复用器，按 Space/Tab 组织并向上冒泡 `working`/`blocked`/`done` 状态，支持 `hc run --bg` 互调与自改 UI mods）为基准坐标系，T3 Code 与 Orca 各自落在一条完全不同的演化分支上：
+#### 1. T3 Code：事件溯源控制面与极速跨端遥控
 
-1. 先定锚你当前的 `herdr + pi` 基线体感
-   - `herdr + pi` 本质上是「Rust 持久化终端底座 + 高度可编程的单体 CLI 锤子」：优点是内存占用低、原汁原味保留终端输入流与 `pi` 的 `/tree` 分叉/扩展机制、合盖或退出客户端后 `herdr-core` 照常续跑；痛点在于每个标签页呈现的依然是不同 CLI 各自的原始字符流（`pi`、Claude Code、Codex 各长各样），跨仓库集中审大段代码 diff、逐行留批注回传或一键发 PR 时仍需手动切工具，手机端操作也是以“打开真实终端敲字”为主。
+从 [T3 Code README](https://github.com/pingdotgg/t3code) 与 [架构规范（01_architecture.md）](https://github.com/pingdotgg/t3code/blob/main/docs/internals/01_architecture.md) 看，T3 Code 的工程重心在于保持单机执行主权的同时，把所有桌面、Web（[app.t3.codes](https://app.t3.codes)）与手机客户端（iOS App Store / Android Google Play）收敛为同一套基于强类型契约（`packages/contracts`）的远程遥控器：
 
-2. 切换到 T3 Code 的预期体感：给 herdr 减掉终端噪声，换成「统一事件流控制面板」
-   - 最直观的体感变化是“所有 Agent 长成同一张干净的脸”：T3 Code 不像 `herdr` 那样直接托管裸 PTY 终端给人看，而是由 `apps/server` 独占进程与文件，通过 `packages/provider-*` 适配器把 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、`pi` 以及任意 ACP 协议代理的原生输出翻译成同一套强类型事件投影。你在桌面端、Web（`app.t3.codes`）或 iOS/Android 上看到的永远是统一的审批卡片、每轮文件 checkpoint、diff 视图和一键 commit/push/PR 按钮。
-   - 跨模型无缝接力：`pi` 本身支持会话内 `/model` 切模型，而 T3 Code 更进一步允许在同一个线程中途让 Claude 把任务直接交接给 Codex；同时内置 4 档权限开关（`Supervised`、`Auto-accept edits`、`Auto`、`Full access`），搭配本地 `pre-push` hook 二次弹窗，非常契合“工位发起线程 + 离开桌面后用手机点一下批准”。
-   - 相比 `herdr + pi` 的明显折损：其一，你会被拉离原生 TUI 细节——虽然 T3 Code 内置终端也能跑复杂 TUI，但其主交互界面是标准化聊天流，`pi` 特有的 `/tree` 树状分叉面板等原生交互体验无法原样映射进统一卡片；其二，后台持久性默认不如 `herdr-core` 无感——T3 Code 桌面端关闭最后一个窗口时会停掉内置本地服务，要实现 `herdr-core` 式的合盖/脱离终端续跑，必须改用命令行 `t3 up` 或配置官方 `background-service` 并配合 `T3 Connect` / Tailscale；其三，它克制地不做浏览器预览与任务看板，写完之后的页面验收仍要切回外部环境。
+- 执行与状态归属边界：工作区文件系统、Provider 进程、终端、Git 与持久化状态全部由 `apps/server` 持有；桌面 Electron 应用内置该服务端，但渲染层与独立 Web/移动端遵循完全相同的认证 RPC 边界（socket 建立连接不代表自动授权所有方法）。`packages/client-runtime` 在各端复用重连与多环境状态逻辑；环境默认配置与项目覆盖留在服务端，客户端不跨环境静默回退。
+- 事务型事件溯源与检查点（Checkpoint）：`Orchestrator` 在无 I/O 状态下序列化命令并决策事件，`EventSink` 在单次数据库事务内原子提交事件、持久化投影（persisted projections）、命令回执与 outbox 副作用，再由 `EffectWorker` 在事务提交后执行外部副作用并将结果作为新命令回传（丢失进程关联的副作用在恢复时直接退役而非盲目重放）。因事件日志仅保留有界重放窗口（bounded replay window），投影不能从头全量重建，版本升级必须保证历史存储事件仍可解码。每次 turn 结束与 checkpoint 捕获被拆分为独立里程碑：turn 结束后运行态先置为 `completed`，随后在线程 effect lane 上通过隐藏 Git refs（不污染用户分支提交记录）捕获工作区快照；若需回滚，必须同步协调工作区与 Provider 会话状态（无法回滚对话的 Provider 会在触碰文件系统前拒绝回滚）。
+- 性能隔离与跨代理切换：Electron 主进程启动路径禁止加载原生模块，容易崩溃或阻塞的辅助能力（如无障碍或窗口捕获）被隔离到带超时截止时间（deadlines）的子进程或 worker 中运行，以保障“将掉帧视为 Bug”的交互流畅度。桌面安装包覆盖 macOS（`brew`）、Windows（`winget`/`scoop`）与 Linux（`.deb`、Arch Linux、NixOS、AppImage 及 WSL），并支持通过 `npx t3@latest` 免安装试用或 `t3` CLI 启停。线程级别支持直接调用用户已登录的 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx 及 ACP 代理，支持在同一线程内中途切换模型或由 Claude 交接任务给 Codex，并通过本地局域网、Tailscale 或 [T3 Connect](https://github.com/pingdotgg/t3code/blob/main/docs/user/remote-access.md) 实现电脑起任务、手机审批（Approve）下一步。
+- 细粒度权限与 Git Hook 护栏：依据 [Permission Modes 文档](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md)，单线程可在 `Supervised`、`Auto-accept edits`、`Auto` 与 `Full access`（默认）四档间切换（快捷键 `mod+shift+a`，受管理员 `managed policy` 上限约束），子代理（subagent）权限请求带名称直接汇总至父会话；在 Claude 待审批时直接输入文字即可带反馈拒绝该代理或子代理。在低于 `Full access` 档位下通过内置 PR 工具推送时，若会触发本地 `pre-push`、`reference-transaction` 或 `hook.<name>.command` 等 Git hook，T3 Code 每次均弹窗点名分支与 hook 脚本供确认（不提供“始终允许”选项）；各 Provider 在 `Auto` 档位能力不同（Codex、Claude、Cursor、Grok、fx 等支持，OpenCode 回退至逐项询问，Muse Code 与 Kiro 仅支持 `Supervised` 与 `Full access`）。
 
-3. 切换到 Orca 的预期体感：从轻量终端控制台跨进「重型 Agent 联合工坊（ADE）」
-   - 最直观的体感变化是“围绕 Git worktree 建起一整间全配工位”：在 `herdr` 里你开的是 Space 和 Tab；在 Orca 里每一个任务默认就是一个独立 Git worktree，同屏分栏并排摆着 Agent、内置 `Monaco` 编辑器、GPU 渲染终端、带行级批注（Annotate AI Diff）的 Diff 面板，以及专属于该 worktree 的完整 `Chromium` 浏览器和 iOS/Android 模拟器。
-   - 与 `pi` / `herdr` 的最大共鸣点在于“不丢原生 CLI”：根据 [Orca Chat UI 官方文档](https://orca.dev/docs/agents/native-chat)，Orca 原生支持 `pi`、`oh-my-pi`、Claude Code、Codex 等 30 余款代理，且允许同一会话在结构化 `Chat UI` 与原汁原味的 `Raw CLI` 之间来回切换而不丢上下文——如果你舍不得 `pi` 原生 TUI 或 `Claude Code` 的斜杠命令，Orca 比 T3 Code 更不强迫你放弃习惯。
-   - 相比 `herdr + pi` 的明显代价与风险：其一，重量级 Electron 架构叠加 Monaco、per-worktree Chromium 实例与插件生态，多开并发 worktree 时的内存和 CPU 税明显高于 Rust 写的 `herdr-core`（stablyai/orca 11 月底发布的 v1.4.272 专门追加了空闲 WSL 与标签页内存释放机制）；其二，虽然官网和媒体大篇幅宣传 `orca` CLI 编排与主从 worker 协同，但当前 [Orca Orchestration 官方文档](https://orca.dev/docs/cli/orchestration) 明确标注 `Runs / Tasks / Decision Gates` 仍处于 `Experimental`（需在实验开关启用，且面板暂不可用），日常真正成熟顺手的是“并行开多个 worktree 让不同模型赛跑 + 审 diff 挑赢家”，以及通过 Slack/Linear/GitHub 触发 `Orca Bots` 后回桌面 IDE 接管。
+#### 2. Orca：全栈 Agent 开发环境（ADE）与实验性多代理编排
 
-4. 选型收束对照表
+如果说 T3 Code 克制在“控制面 + 差异审阅 + PR”，[Orca Native Chat 文档](https://orca.dev/docs/agents/native-chat) 与 [Orca Orchestration 文档](https://orca.dev/docs/cli/orchestration) 展示的则是把编码代理周边所有开发界面全部收编进同一套桌面/远程工作台：
 
-| 维度 | herdr + pi（你当前的基准） | T3 Code（控制平面路线） | Orca（ADE 工坊路线） |
-| :--- | :--- | :--- | :--- |
-| 运行底座与开销 | Rust `herdr-core` 守护进程 + 轻量 TUI，低内存 | Electron / `t3` 服务端 + 统一事件流 GUI，帧率极快 | Electron 重型工作站 + Monaco + 每 worktree 独立 Chromium |
-| Agent 接入哲学 | 原生 PTY 托管，`pi` 可用 TS 扩展深度魔改自身 | 适配器翻译为统一协议（含 `pi` 与 ACP），屏蔽底层差异 | Chat UI 与原生 CLI 双向无损切换（支持 `pi` 与 30+ CLI） |
-| 后台常驻与远程 | `herdr-core` 天然常驻，SSH / Tailscale 直连无中继 | 需 `t3 up` 常驻进程，经局域网 / Tailscale / `T3 Connect` | Remote Orca Server / SSH / 云端 VM + `Orca Cloud` 转发 Bots |
-| 核心高频爽点 | 多窗不迷路（blocked 状态冒泡）、纯正终端可编程性 | 单人多端盯盘、线程中途换模型、手机一键审批、一键 PR | 同题多模型 worktree 赛跑、逐行 diff 批注、Design Mode 点页修前端 |
+- Chat UI 与原生 CLI 无损双向切换：用户在 `Settings → Chat UI` 或 `Settings → Agents` 中可按代理分别指定启动为结构化 `Chat UI` 还是原始 `Terminal`，并支持自定义启动 `Command` 与 `Arguments` 及环境变量白名单（默认继承登录 shell 导出的 `PATH`、`SSH_AUTH_SOCK` 等）。结构化模式目前覆盖 Claude、Codex、Grok、OpenCode（含 2.x）、Pi、OMP、Antigravity（需下载独立 chat server，支持 Google 账号、主机加密存储的 `GEMINI_API_KEY` 或 Google Agent Platform Application Default Credentials [ADC]）、GitHub Copilot（CLI 1.0.88+）、Kimi Code（2.5.0+）、Cursor、Hermes（0.23.0+，不支持 SSH 工作区但支持配对 `Remote Orca Server`）、Kiro（3.1.0+）、Goose、Auggie、Gemini CLI（0.68.0+）、Factory Droid、Kilo Code、MiMo Code 与 Qwen Code（0.16.0+，权限器支持 Ask、Accept edits、Approve for me、Full access；Claude 与 Codex 另支持 Manual、Auto、Yolo 预设）。支持通过 Right-click 右键菜单 Live 切换或 `Agent Session History` 中的 `Resume in New Native Chat` / `Resume in New CLI` 在富文本对话与 TUI 终端间分叉迁移，并可用 `Hand Off` 将任务移交其他代理。
+- 重度交互细节与限额自恢复：Composer 支持回车排队后续消息（可拖拽重排、在原地连带图片/@文件引用编辑，前轮失败时自动暂停排队避免撞墙）、`Cmd+Enter` / `Ctrl+Enter` 实时插话（Steer）、`/fork` 或 `Fork from this response` 分叉会话、`/btw` 或 `/side` 在主任务运行中旁路开分支提问、`/plan` 切换规划模式、`Rewind to here` 撤回整轮对话、`/compact` 排队压缩上下文、`/mcp` 盘点服务状态，以及针对 Claude 的上下文窗口环形占用图与内联 Mermaid / 图表 / Mockup 渲染。遇到 Claude 或 Codex 触发用量上限且返回明确重置时间时，默认开启 24 小时内的重置自动续跑（`Continue chats automatically when a usage limit resets`）；后台子代理（含 Claude `TodoWrite`、Codex `update_plan`、`AskUserQuestion` 结构化卡片）以独立活动条与侧栏缩进子行持续追踪。
+- 一体化 IDE 外围能力：导航架构显示 Orca 在 Worktrees 与多窗格分屏、Quick Open 与全局 Search 之上直接内置 Monaco 编辑器（带自动保存）、富文本 Markdown / HTML / PDF / 图片预览器、AI Diff 归因标注（Annotate AI Diff Attribution）、Hosted reviews、Linear 与 Jira 工单抽屉、按 worktree 隔离的内置 Browser 与 Design Mode（支持 Browser-use profiles）、Computer use、定时自动化（Scheduled automations）、Bots 连接器（Home Chat 与群组房间）、代理休眠（Agent hibernation）、Usage & rate-limit tracking、Agent hooks & memory、Android Notifications 移动端提醒以及 Codex 账号热切换（Hot-swap Codex accounts）。
+- CLI 结构化编排（Experimental）：[Orca Orchestration](https://orca.dev/docs/cli/orchestration) 引入 `Run`（仅作命名空间与协调者收件箱，不负责调度）、`Task`（含 `pending` / `ready` / `dispatched` / `completed` / `failed` / `blocked` 状态及依赖 DAG）、`Dispatch`（终端上的单次执行生命周期锚点，`taskId` 与 `dispatchId` 双重绑定防旧重试串台）、`Message`（FIFO 投递加 `--ack` 确认，支持 `@all`、`@idle`、`@claude`、`@codex` 等组播地址与 `worker_done` 回执）及 `Decision gate`（`gate-create` / `gate-resolve` 与 `orca orchestration ask` 阻断式提问）。支持通过 `--on` 向配对远程节点（如 Windows）联邦派发 worker，并支持 `--model` 与 `--effort`（包括 Codex 新模型的 `max` / `ultra`）按任务覆盖参数；`worker-release` 归档可检视输出后关闭终端，由 `worker-read` 复查。
 
-→ 对已习惯 `herdr + pi` 的用户：如果你想要的是“把多 Agent 的输出与手机审批体验做干净、少开几个终端但不想背 IDE 全家桶”，选 ==T3 Code==（把 `pi` 接进去并后台跑 `t3 up`）；如果你经常做前端/移动端 UI 调试、想用 `Design Mode` 或模拟器闭环验收，或习惯从 Linear/GitHub 拉出多路 worktree 让不同模型赛跑，再上 ==Orca==；若纯终端流已经顺手且无移动端高频审批或内置浏览器刚需，`herdr + pi` 组合在响应轻快度与可控性上反而更占优。
+#### 3. 对照 Pi 与 Herdr：从已有习惯切入两者的真实使用体感
 
-### 一、业务切口与核心机制对比
+结合你在用 [Pi](https://pi.dev/) 与 [Herdr](https://herdr.dev/) 的工作流参照，T3 Code 与 Orca 的体感差异非常清晰：
 
-1. 共性边界：均不做模型与 Token 中间商
-   - 两款产品均采用 MIT 开源协议免费分发，不训练专有基座模型也不加价转售 API token，而是直接复用开发者本机已通过 `claude auth login`、`codex login` 或其他 CLI 完成鉴权的既有订阅额度。本工作台提示一个经常被忽略的算力经济约束：同时并发 3 个 worktree 赛跑会以近 3 倍速率消耗订阅配额窗口（Orca 为此内置了 Claude/Codex 用量与重置倒计时看板及免登出热切换账号功能）。
+- 从 Pi（极简单代理底座）向上延伸的视角：Pi 主张“Primitives, not features”，核心内置极简工具集与 `MCP + Codemode`（JavaScript 沙盒组合工具调用），主动把 sub-agents（建议 `tmux` 或扩展）、权限弹窗（建议容器或扩展）、plan mode 与后台 bash 剥离给用户用 TypeScript 扩展（`/reload` 热加载）、`AGENTS.md` / `SYSTEM.md`、动态上下文注入（实现 RAG 或长程记忆）与单文件树状历史（`/tree`、`/export` HTML、`/share` GitHub Gist）自行组装；支持通过 API key 或 OAuth 接入 Anthropic、OpenAI、Google、Azure、Bedrock、Mistral、Groq、Cerebras、xAI、Hugging Face、Kimi For Coding、MiniMax、NVIDIA、OpenRouter 与 Ollama 等 15+ 提供商及自定义 `models.json`，提供 Interactive、Print/JSON（`pi -p` / `--mode json`）、RPC（stdin/stdout JSON）与 SDK（如 OpenClaw 集成）四种运行模式。因此 Pi 是“可被嵌入或直连的裸引擎”——T3 Code 与 Orca 均将其作为受支持的下游代理接入。
+- 从 Herdr（可自改的终端运行时）横向迁移到 T3 Code 的体感：Herdr 通过本机与 SSH 节点上的 `herdr-core` 守护进程保活真实终端（关窗/更新不中断，重启后恢复同目录空 shell 但不自动续跑代理），依赖开放协议 `OSC 7501` 上报 `working / blocked / done` 状态（注意套在 `tmux` 内会导致状态透传失效），用 `hc run --bg` 与 `hc send` 让代理通过 `<hc from="...">` 互调汇报，并把布局、按键与 JS/CSS mod 敞开在 `~/.config/herdr-app/`（含 `AGENTS.md` 让代理按一句话现场改写界面），手机端通过 SSH / Tailscale 点对点直连无账号体系。切换到 T3 Code 时，你会保留“本地执行、复用已有 CLI 订阅、跨端/手机遥控、多 worktree 隔离”的心智模型，但失去了 Herdr 原生终端自由度与对话式改 UI 能力，换来的是事务级事件溯源的稳定性、开箱即用的跨端 RPC 客户端（无需自己维护终端字体适配）、统一的 4 档权限弹窗与隐藏 ref 检查点回滚，以及一键审 Diff 发 PR 的完整提交流程。
+- 从 Herdr + Pi 迁移到 Orca 的体感：如果说 Herdr 是“把终端和状态灯管好、其余全交给原生 CLI 与用户魔改”，Orca 则是“反过来接管原生 CLI，再把编辑器、浏览器、工单与多代理 DAG 编排全装进来”。在 Orca 中你依然可以随时切回原始 TUI 或运行 Pi，但默认重心偏向结构化 Chat UI——排队插话、原地编辑队列、分支提问（`/btw`）、Mermaid 内联可视化、按 worktree 配浏览器做 Design Mode 调 UI、甚至在侧边栏拉起 Linear/Jira。代价是应用体积、设置层级（Chat UI / Agents / Experimental / Orchestration）与心智复杂度显著高于 Herdr，且目前多代理自动编排（Orchestration）仍依赖 CLI 命令驱动且处于 Experimental 阶段，UI 开关暂未开放。
 
-2. T3 Code：事件溯源服务端 + 多端瘦客户端的「减法控制面」
-   - 据 [T3 Code 内部架构文档](https://github.com/pingdotgg/t3code/blob/main/docs/internals/01_architecture.md)，其核心工程纪律是「执行态归属工作区宿主机」：`apps/server` 独占本地进程、终端、Git 与持久化投影状态（`Orchestrator` 序列化命令并落库事务，再由 `EffectWorker` 异步执行外部副作用），Web（`app.t3.codes`）、Desktop（macOS / Windows / Linux）与 iOS / Android 仅作为经过认证的 RPC 瘦客户端存在（`packages/client-runtime` + `packages/contracts`）。
-   - 这种减法设计将工程重心全部砸在跨 Agent 协议适配（`packages/provider-*`）、渲染帧率（官方将掉帧视作 bug）与轻量 Git 闭环（可选每线程独立 worktree + diff 审阅 + 一键生成 PR 标题/正文/changelog）。
+### 横向对比
 
-3. Orca：以 Git Worktree 为原子工位的「加法 ADE」
-   - 与 T3 Code 以“对话线程（thread）”为核心单位不同，Orca 把独立 Git worktree 提升为一等公民：每个任务默认隔离出独立目录、GPU 加速终端、Monaco 编辑器与专属 Chromium 浏览器实例。
-   - 除单机多工位外，Orca 在产品纵深上堆叠了三层能力：视觉闭环层（`Design Mode` 点击页面元素直接向 Agent 注入 HTML/样式/选择器与截图，以及 `Computer Use` 桌面控制与移动模拟器）、研发流集成层（GitHub / Linear / Jira 原生任务抽屉与 CI 失败/PR 批注回传）、异步 Bot 层（`Orca Bots` 经由 `Orca Cloud` 出站长连接接收 Slack / GitHub / Linear / Webhook 触发并落回本地 IDE 接管，无需暴露公网端口）。
-
-### 二、核心数据、工程边界与架构核查（✅ / ⚠️ / ❌）
-
-| 核查维度 | 公众号原文表述 | 一手信源与本工作台核查结论（✅ / ⚠️ / ❌） |
-| :--- | :--- | :--- |
-| 开源仓库真实体量与迭代速率 | Orca 截至 10 月超 8.8 万 Star；T3 Code 热度极高 | ✅ 量级趋势吻合，⚠️ 实时数值已大幅跃升（本工作台核查）：GitHub API 实测截至 2026-11-30，`stablyai/orca` 已达 145,100 Stars 与 9,307 Forks（创建于 2026-03-17，最新桌面版 `v1.4.282`、Android 版 `android-v0.0.72` 均于 2026-11-29 发布）；`pingdotgg/t3code` 已达 83,899 Stars 与 14,734 Forks（创建于 2026-02-08，持续发布 `v0.1.14-nightly` 构建）。 |
-| T3 Code 开源可控性与品牌边界 | 官网按钮叫“Steal our code (legally)”，可完全 fork 定制 | ✅ 源码协议属实，⚠️ 存在明确商标隔离（本工作台核查）：[pingdotgg/t3code README](https://github.com/pingdotgg/t3code) 确认源码为 MIT 协议，但明确声明 `TRADEMARK.md` 限制——MIT 不授予 T3 Tools, Inc. 任何商标与品牌权益，公开 fork 或二次分发必须替换 T3 Code 名称、图标与品牌标识。 |
-| Orca 多 Agent 自主编排成熟度 | 「把大任务交给一个 Agent，由它拆分并启动多个 worker 汇总结果」 | ⚠️ 存在版本阶段差（本工作台核查）：基础 `orca worktree` 与 `orca terminal send` 可用于脚本化派活，但 [Orca Orchestration 官方文档](https://orca.dev/docs/cli/orchestration) 明确标明结构化编排（Runs / Tasks / Dispatches / Decision Gates）目前处于 `Experimental` 实验状态且 UI 面板暂不可用，历史旧命令已下线。 |
-| Git Worktree 并发安全边界 | 每个线程/任务开独立 worktree 防止互相踩踏 | ❌ 仅做目录级隔离而非系统沙盒（本工作台推断）：无论是 T3 Code、Orca 还是 `herdr`，本地 Git worktree 只隔离工作树分支，所有 Agent 进程仍运行在宿主机同一用户权限下，共享 `~/.ssh` 密钥、本地 Git 凭据与内网可达性；若放开无人值守 `Full access` 模式或外部 Webhook/Slack 触发器，提示词注入风险将直接穿透到本机环境。 |
-
-### 三、赛道横向对比：控制平面 vs ADE 工坊 vs 终端运行时
-
-- 上游模型原厂与外部竞品挤压：2026 年下半年多 Agent 编排层呈现明显的两端分化。Meta 于 2026-11-05 收购多 worktree 编排先驱 Conductor（Melty Labs）并于 11-20 关停独立云服务后，T3 Code 与 Orca 迅速承接了开源替代流量（Orca 甚至上线了零拷贝迁移指南）。但两者的护城河也面临 Anthropic（Claude Code 桌面端/移动端）与 OpenAI（Codex 桌面应用）原生垂直整合的长期压力——当模型原厂自身补齐跨设备审批与异步后台线程时，纯调度壳必须靠「跨模型中立性」（如同时驱动 Claude + Codex + Gemini + Pi + Kimi + Qwen）与「工作流深度」（T3 的极端轻量跨端 vs Orca 的全栈视觉与任务集成）证明留存价值。
-- 本地 worktree 阵营 vs 云端 MicroVM 阵营：对于个人与中小团队，「本地订阅零抽成 + Git worktree」在边际成本和冷启动速度上完胜云端按时长计费的 MicroVM 沙盒（如 Daytona / Modal）；但在企业强合规或不可信代码大规模并发场景下，缺乏内核隔离的本机 worktree 仍需依托 SSH 远端主机或 Orca Remote Cloud VM 完成安全边界补课。
+| 维度 | Pi (pi.dev) | Herdr (herdr.dev) | T3 Code (T3 Tools) | Orca (Stably AI) |
+| --- | --- | --- | --- | --- |
+| 定位与核心抽象 | 极简编码代理 Harness（Primitives, not features） | 终端运行时与可自定制代理工作区（Spaces / Tabs） | 开源编码代理控制面（Server + Typed RPC + Worktree） | 全栈代理开发环境（ADE: Chat UI + IDE 外围 + 编排） |
+| 底层执行与驻留 | 单进程 CLI / Print / RPC / SDK，依赖容器或 tmux 扩展 | `herdr-core` 守护进程保活真实 PTY 终端，关窗不断连 | `apps/server` 独占本地/远程工作区、进程与隐藏 Git refs | 桌面/Remote Orca Server 托管结构化会话与终端双视图 |
+| 支持代理与协议 | 15+ 模型提供商、自带 MCP + Codemode | 任意终端代理；通过开放协议 `OSC 7501` 感知状态 | Claude/Codex/Cursor/Pi/OpenCode 等 10+ 代理及任意 ACP | Claude/Codex/Pi/OMP/Cursor/Antigravity 等 19 类 Chat UI |
+| 手机与远程访问 | 无官方手机端，可通过 SSH 或 SDK 集成（如 OpenClaw） | iOS/Android App 直连本地/SSH/Tailscale，无账号中继 | 原生 iOS/Android/Web 客户端通过 Tailscale 或 T3 Connect 遥控 | 配对 Remote Orca Server + Android 伴侣端接收通知与交互 |
+| 分叉、回滚与编排 | 单文件 `/tree` 分叉与定制 Compaction，无内置多代理 | `hc run --bg` + `hc send` CLI 互调汇报，重启不恢复代理 | 事件溯源 `Orchestrator`/`EventSink` + 协调式隐藏 ref 回滚 | `/fork` 与 `/btw` 分叉、24h 限额自动续跑 + Experimental DAG |
+| 可定制与许可边界 | TS 扩展 + `/reload` 热自改；MIT 开源 | `~/.config/herdr-app/` 全明文供代理改 UI；Apache 2.0 | 强调统一性能与固定控制面；MIT 源码但严格保留商标权 | 内置 Monaco/Browser/Design Mode/Linear/Jira；开源+商业版 |
 
 ### 核心观点
-- ==观点==：==T3 Code 与 Orca 代表了「BYO 原厂订阅 + 本地 Git Worktree」范式下的两条不可兼得的产品路线——T3 Code 用“统一协议适配器 + 轻量跨端审批流”赢在低心智负担与跨模型无缝交接，适合从 herdr/pi 寻求界面提纯的独行开发者；Orca 用“每 worktree 全套浏览器/编辑器/模拟器 + 原生 CLI 无损切换”赢在前端视觉闭环与多模型赛跑，但要为 Electron 全家桶付出更高的内存与复杂度税；两者真正的共同天敌不是彼此，而是上游模型原厂原生补齐跨平台后台调度能力，以及本地 worktree 在安全合规上的天然天花板==。
+
+- ==观点==：本工作台推断，T3 Code 与 Orca 针对“管一群编程代理”做出了截然相反的架构押注——T3 Code 把自己削薄为确定性的事件溯源控制面，把代码编辑、浏览器与复杂编排留给外部工具链，换取 100 % 一致的多端审批与低帧率损耗体验；Orca 则押注代理开发需要“终端之外的完整工作台”，试图以可逆的 Chat/CLI 双表面与内置编辑器、浏览器、工单流承接所有上下文，但其核心卖点之一的 DAG 多代理编排目前仍处于 Experimental 命令行阶段。对于已经习惯 Pi 的极简内核与 Herdr 的轻终端自定制的用户而言，若痛点集中在“多台机器开 worktree 后需要流畅的桌面/手机统一审批与可回滚检查点”，T3 Code 迁移摩擦最小；若需要的是在同一窗口内用结构化 UI 排队插话、开分支提问并顺手在按 worktree 隔离的浏览器里用 Design Mode 改前端，Orca 才值得引入其更高的界面与配置复杂度。
 
 ---
 

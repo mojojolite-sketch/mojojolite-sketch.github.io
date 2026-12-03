@@ -281,7 +281,7 @@
 
 关联文章：[《英伟达机器人负责人：Agent将加速机器人开发与部署 / 世界模型与动作模型终将融合 / 系统0—3需要端侧与云端协同》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%9AAgent%E5%B0%86%E5%8A%A0%E9%80%9F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91%E4%B8%8E%E9%83%A8%E7%BD%B2%20_%20%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%8A%A8%E4%BD%9C%E6%A8%A1%E5%9E%8B%E7%BB%88%E5%B0%86%E8%9E%8D%E5%90%88%20_%20%E7%B3%BB%E7%BB%9F0%E2%80%943%E9%9C%80%E8%A6%81%E7%AB%AF%E4%BE%A7%E4%B8%8E%E4%BA%91%E7%AB%AF%E5%8D%8F%E5%90%8C.md)
 
-> 追查结论摘要：NVIDIA 物理 AI 与机器人体系是什么（核心定义）：NVIDIA 的机器人体系围绕“三台计算机”架构（DGX 云端训练 + Omniverse / Isaac / Cosmos / Newton 物理仿真 + Jetson 运行时）与 OpenAI Astra / 外部 VLA API 协同搭建，意图将算力芯片、仿真底座与端侧运行环境确立为制造业 AMR、cobot 与灵巧手商业化跨越“四个 9”可靠性门槛的通用基础设施。
+> 追查结论摘要：NVIDIA 具身智能计算栈与 System 0-3 架构（核心定义）：由 NVIDIA Robotics 与 Edge AI 负责人 Deepu Talla 在 The Information AI Deep Dive 访谈中提出，以 Three Computers（DGX 训练集群、Omniverse/Isaac/Newton 物理仿真、Jetson 与 RTX Spark PC 端侧推理）为底座，结合代理式仿真工作流（如 OpenAI Astra 生成 CAD/Blen…
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -25,45 +25,77 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
+### 核心定义、背景归属与实证边界
 
-- 口径与利益：本期内容源自 [The a16z Show（YouTube 2026-11-20，《Why AI Has DHH Working 16-Hour Days》）](https://www.youtube.com/watch?v=TtOoLanFzGw)，同一期节目在 [Simplecast / Apple Podcasts / Spotify 官方音频源](https://a16z.simplecast.com/episodes/why-the-agent-era-needs-a-new-operating-system-dhh-aj7iuAnL) 标题为《Why the Agent Era Needs a New Operating System | DHH》（Intro 至 47:33 完整章节对应）。主讲嘉宾 David Heinemeier Hansson（DHH）为 Ruby on Rails 与 [Omarchy](https://omarchy.org/) 创建者、[37signals](https://37signals.com/) 联合所有人兼 CTO、Shopify 董事及 [Omacom Foundation](https://omarchy.org/foundation/) 主席；对谈方为 a16z General Partners Martin Casado 与 Anish Acharya。YouTube 端采用「16-Hour」工作时长作为传播切口（与 DHH 过往著作《It Doesn't Have to Be Crazy at Work》构成反差吸睛），而 DHH 本人亦天然具有推广 Omarchy 桌面生态、开源权重模型与反 macOS/App Store 封闭抽成的立场激励；a16z 则围绕基础设施重构与开源代理赛道输出行业议题。因完整逐字稿未公开，以下机制剖析与数据核查基于节目章节、公开音频分发源及 [omarchy.org](https://omarchy.org/news/)、[world.hey.com/dhh](https://world.hey.com/dhh) 一手文本交叉互证。
+- ==Omarchy 与 DHH 的 Agent 工程体系是什么（核心定义）==：Omarchy 是由 David Heinemeier Hansson（DHH）主导构建、非营利组织 Omacom Foundation 运营的 Arch Linux / Hyprland Agent-First 桌面发行版，通过纯文本配置文件、CLI 接口、统一多代理启动器与可共享技能目录把操作系统改造为可用自然语言驱动的“可塑计算机（malleable computer）”，以挑战 macOS 与 Windows 的长期桌面锁定。
+- 背景与归属：主讲人 David Heinemeier Hansson（DHH）为 37signals 联合所有者兼 CTO，曾创建 Ruby on Rails、Hotwire、Kamal、Basecamp、HEY 与 Omarchy，并担任 Omacom Foundation 创始人兼主席；对谈首发于 [The a16z Show](https://www.youtube.com/watch?v=TtOoLanFzGw)（2026-11-20），由 a16z General Partners Martin Casado 与 Anish Acharya 参与对话、Erik Torenberg 主持；硬件与算力生态由非营利机构 [Omacom Foundation](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) 承接，持有商标并资助开源上游开发。
+- 核心实证与边界：分发端，Omarchy Quattro 发布后 18 天服务器端完整 ISO 下载达 200,000+ 次（平均每 8 秒 1 次，峰值单小时 1,165 次即每 3 秒 1 次），覆盖 215 个国家和地区（美国占 28%，北欧三国人均下载率超美国两倍），在 1Password 跨 Linux 发行版统计中工作日排第 2（领先 Fedora）、周末升至第 1；工程端，Omarchy 4.5（Quattro RS）在 12 周内由 180+ 贡献者合并 740+ PR，F1 预构建根镜像安装器将约 940 个软件包的安装耗时减半（AMD 笔记本实测 7 秒装机），菜单直连 Hyprland 跳过 60 ms 进程启动延迟，最慢检查由 200 ms 降至 16 ms，终端提示符提前 30 ms 出现。原件边界方面：YouTube 视频（TtOoLanFzGw）字幕接口受反机器人登录校验拦截，且 `a16z.news/s/podcast` 与 Simplecast 未公开发布完整逐字稿文本，节目具体口语细节已通过 Omarchy 官方新闻、AI 手册与 DHH HEY World 一手博文交叉核验；此外，Omacom Foundation 披露的约 \$24M 资助含多年期现金与 Token 承诺（非一次性到账现金），Omarchy 真实 DAU 留存未从 ISO 下载量中拆分公布，37signals 内部团队规模、迁往 Linux 后的测试耗时对比及 AI 生成代码占比亦未公开披露。
 
-### 一、From Rails and Basecamp to Linux：Agent 时代为何重开桌面 OS 窗口
+> 口径与利益披露：a16z 在节目说明中明确提示内容仅供参考，不构成法律、商业、税务或投资建议，且 a16z 及其关联方可能持有被讨论公司的投资权益；DHH 同时作为 37signals CTO 与 Omacom Foundation 主席出镜布道，而 Omacom Foundation 接受 OpenAI、Meta Superintelligence Labs、Alibaba Cloud、SpaceXSI、OpenRouter、Fireworks、Greptile、Beelink、1Password 与 37signals 等软硬件及模型厂商的现金或 Token 赞助，其产品路线与资助方生态存在高度利益协同。
 
-1. Linux 从桌面弱势逆转为 Agent 最优执行基底（00:48–08:17）
-   - 确定性 GUI 阻力 vs 文本化系统可塑性：传统桌面系统（macOS 与 Windows）面向人类鼠标点击设计，将系统设置隐藏在多层图形面板与沙盒权限弹窗后，Agent 每次跨应用或改写系统配置均受阻于 GUI 视觉定位与签名权限墙。Linux 长期令普通消费级用户望而却步的三项特征——纯终端命令流（CLI）、纯文本配置文件（dotfiles / YAML / QML / bash）与冗长清晰的报错堆栈——恰恰构成大模型与终端 Agent 可直接读写、闭环自愈的天然接口。
-   - 实体化载体 Omarchy：由 37signals 孵化、基于 Arch Linux 与平铺窗口管理器 Hyprland 构建的 [Omarchy](https://omarchy.org/)，将「可对话修改的操作系统（malleable OS for the age of agents）」设为产品核心——用户遇到桌面布局、主题、快捷键或系统故障时，不必手动查 Wiki，直接向代理发出自然语言指令即可修改系统配置并实时生效。Omarchy 4.5（2026-11-04 发布）已新增兼容 macOS/Windows 习惯的浮动窗口与程序坞（Super + L 切换平铺/滚动/浮动模式），并在 [AI 手册](https://omarchy.org/manual/ai/) 中采取「不预设单一模型赢家」策略，预置 20 余款免默认锁定的 CLI 代理启动器，涵盖 `claude`（Claude Code）、`codex`（OpenAI Codex）、`opencode`（OpenCode）、`agy`（Google Antigravity CLI）、`cursor-agent`、`devin`、`grok`（Grok Build）、`hermes`、`kimi`（Kimi Code）、`mcode`（MiniMax Code）、`muse`（Muse Code）、`dsh`（DeepSeek Harness）与 `ori`（OpenRouter Ori）。
-   - 从桌面延伸至商业 SaaS 协议：DHH 在 [《Basecamp becomes agent accessible》（2026-03-25）](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) 中披露，37signals 实验 18 个月「应用内嵌 AI 按钮」均因体验平庸未上线，转而将 Basecamp 全量 API 重构、补齐官方 CLI 并封装为 Agent Skill（随后推进 Fizzy 与 HEY），使外部代理（如结合 Sentry MCP 自动抓错并写入 Basecamp 待办与消息）直接操作企业数据，绕开人类手工开发集成接口的高昂成本。
+---
 
-2. 代码供给充裕化、平台锁定松动与「最终 2%」品味壁垒（08:17–25:58，31:50–47:33）
-   - 应用商店与源码护城河稀释：DHH 指出过去数十年桌面（macOS / Windows）与移动平台（iOS / Android）维持双寡头垄断的核心壁垒是应用目录锁定——用户在特定平台绑定专用商业软件。当代理编写软件的边际成本接近归零、生成速度达每秒数千 Token 时，用户或小团队可按自身精确工作流现场复刻专用工具（节目提及 Omarchy 社区成员用约两周时间依托代理重建适配个人插件的 Adobe Lightroom 替代品，DHH 本人亦不再依赖传统 Word 类富文本软件，改由代理动态生成 PDF 与合同），从而削弱「因为某款独占软件而必须留守 macOS」的迁移锁死；不过面对移动端「能否诞生第三大手机 OS（08:17）」，物理硬件供应链与通信基带壁垒依然显著高于桌面端，桌面窗口期远大于移动端。
-   - 16-Hour 工作制与最终 2%（the final 2%）悖论：DHH 自嘲曾著《It Doesn't Have to Be Crazy at Work》，如今却因 AI 代理进入高强度 16 小时工作节奏。原因在于「发现问题到修复上线」的摩擦被压缩至分钟级，代理完成前 98% 的常规脚手架与 bash/QML/驱动调试后，产品能否脱颖而出完全取决于人类对最后 2% 审美、交互细节与边界打磨的执着。对应地，[《Over my dead pencil》（2026-10-06）](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) 记录了他在 Rails World 现场的举手调研——台下已仅剩极少数工程师每周仍手写大量代码，他由此主张程序员「放下铅笔」，转向架构审查、品味把关与并发代理团队指挥。
-   - Big AI labs vs 开源权重与黑客文化回归（25:58–47:33）：面对闭源前沿实验室寡头化风险，DHH 强调开源权重模型（如他在 [2026-01-07 博文](https://world.hey.com/dhh/promoting-ai-agents-3ee04945) 实测调用的 MiniMax M2.1、GLM-4.7 与后续高频使用的 Kimi K 系列）是抑制闭源巨头形成新式数字租税与审查封锁的必要制衡；同时社区氛围正回流至 1990 年代 Demo 场景与匿名/化名黑客文化（如 [Omarchy Doctrine](https://omarchy.org/doctrine/) 主张淡化身份政治与繁文缛节、以代码与作品论英雄，并在 [《Let the agents democratize open source》（2026-06-01）](https://world.hey.com/dhh/let-the-agents-democratize-open-source-9fd630a9) 中抨击部分开源项目封杀 AI 辅助提交为旧行会保护主义）。
+### 一、核心机制与关键数据
 
-### 二、核心数据与工程机制核查：16 小时、90% 自动化口径变迁与 $24M 资助底座（✅ / ⚠️ / ❌）
+#### 1. “可塑计算机”架构与 Agent 时代的 Linux 优势
 
-| 核查维度 | 访谈或传播表层表述 | 一手信源与本工作台核查结论（✅ / ⚠️ / ❌） |
-| :--- | :--- | :--- |
-| Omarchy 分发规模与增长斜率 | 「计划超越 macOS」且社区爆发增长 | ✅ / ⚠️ 口径分层（本工作台核查）：[Omarchy 官方公告](https://omarchy.org/news/2026/09/quattro-crosses-200000-iso-downloads/) 实证 Quattro 发布前 18 天完成 200,000 次完整 ISO 下载（覆盖 215 个国家/地区，均值每 8 秒 1 次、峰值每小时 1,165 次；美国占 28%、北欧人均超美国 2 倍；[2026-08-28 单周](https://omarchy.org/news/2026/08/100000-downloads-in-a-week/) 达 100,000 次下载、Cloudflare R2/CDN 承压 ~1 PB 周流量），且在 1Password 用户遥测中工作日跃居 Linux 发行版第 2（超 Fedora）、周末居第 1，Discord 约 35,000 人；但 ISO 下载量包含重装与尝鲜试验，并非 macOS 级常驻日活装机量，Apple Silicon 原生支持也刚通过 [Omarchy 4.5](https://omarchy.org/news/2026/11/omarchy-4-5/) 与 [Aurora Silicon](https://omarchy.org/news/2026/11/omacom-foundation-to-sponsor-aurora-silicon/) 完成 M1/M2/M3/Neo 初版适配（M4/M5/M6 仍在开发中）。 |
-| Omacom Foundation 资助体量与金主结构 | 非营利基金池号称达 $24M | ⚠️ 资金结构与兑付口径拆解（本工作台核查）：[基金公告](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) 最初以 8 名个人 $8M 起步，至 2026-11 已扩至约 $24M 承诺，但需拆为四类口径——① 12 位个人创始赞助人各 $1M 现金（含 Shopify CEO Tobi Lütke、Stripe CEO Patrick Collison、Michael Dell、Jack Dorsey、Cloudflare CEO Matthew Prince、Dropbox 联合 CEO Drew Houston、OpenClaw 作者 Peter Steinberger、Coinbase CEO Brian Armstrong、37signals CEO Jason Fried、Brendan Iribe、Yunjie Dai 与 DHH）；② 4 家创始企业/Token 赞助方（DigitalOcean 与 Alibaba Cloud 各承诺 $1M/年×3 年=$3M；Meta Superintelligence Labs 捐赠 $1.5M Meta Muse Spark Token；SpaceXSI 捐赠 $1.5M Grok Token）；③ 杰出个人/企业赞助方（1Password、37signals、Namespace、Beelink 各 $100K/年×3 年；OpenAI、Fireworks、Greptile 各 $150K Token，及 OpenRouter/OrcaRouter/Four Technologies 等）。可见近四成至半数承诺属多年期分期或算力/Token 抵扣券，并非一次性现金实缴资产。 |
-| DHH 对「代理写代码占比与纯 Vibe Coding」的态度 | 媒体转述为「一行代码不手写、全部 Vibe Coding 建成 OS」 | ⚠️ 前后时间线校准（本工作台核查）：在 [2026-01-07 博文](https://world.hey.com/dhh/promoting-ai-agents-3ee04945) 中，DHH 明确驳斥「90%+ 代码由代理生成」的行业炒作，坚持当时纯 vibe coding 无法守住专业代码库内聚性，仅认可「受监督协作（supervised collaboration）」；至 [2026-09-03 公告](https://omarchy.org/news/2026/09/omacom-foundation-secures-tokens-from-leading-labs/) 与 [2026-10-06 博文](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647)，因 Omarchy 核心栈大量由 bash/QML/Linux 配置构成且代理模型跃迁，Omarchy Quattro 已确认「几乎完全由代理编写与维护（应对 1,600+ 至近 7,000 个社区 PR 积压、550+ 贡献者）」。结论变化并非前后自相矛盾，而是任务基底差异——系统配置/外壳脚本（bash/QML）高度适配 Agent，且人类评审与 PR 门禁（如 Omabot 与 ThePrimeagen 主导的 Agentic QA）仍承担最后 2% 把关。 |
-| 37signals「全员迁出 MacBook」与云下迁效率基线 | 全面抛弃 Apple 硬件与公有云 | ✅ / ⚠️ 边界核实：37signals 确已将全部技术团队迁入 Omarchy 并以 Framework 笔记本/桌面机与 Beelink 迷你主机替代 MacBook（三年换机周期），Cloud Exit（借 Kamal 从 AWS/GCP 下迁）此前已将年云账单由 $3.2M 降至 ~$1.3M（5 年预计省超 $10M 且未增运维编制）；但 [DHH 与官方披露](https://omarchy.org/news/2026/09/introducing-omarchy-m/) 仍坦承 Apple Silicon 能效比优势（Framework 13 混合续航约 6 小时，且 Omarchy 4.5 反而大力开发 Mac 原生双系统安装器与 `mlx-omarchy` 适配 M1–M3 存量苹果用户），同时 37signals 内部迁移前后具体测试耗时/人效提升数字未对外公开。 |
-| 「16 小时狂热工作」作为软件行业普遍生产率模板 | AI 时代极客个人靠 16 小时超越千人团队 | ❌ 反例与约束条件提示（本工作台推断）：DHH 拥有 Rails 与 37signals 二十余年累计的架构直觉、审美品位与零官僚股权结构（与 Jason Fried 私人控股），才能将 16 小时输入稳定转化为高内聚产品；若缺乏架构判断力，盲目延长人机并发提示词时长只会呈指数级放大代码熵增与安全漏洞（参照 Omarchy 为应对 7,000 PR 仍须专门设立 $100,000 HackerOne 漏洞赏金并由专业安全团队与 Greptile/Omabot 分层审校）。 |
+在 [The a16z Show](https://www.youtube.com/watch?v=TtOoLanFzGw) 对话中，DHH 提出编码代理正在重新打开持续数十年的操作系统竞争窗口：过去令普通用户却步的命令行（CLI）、纯文本配置文件（dotfiles / Hyprland 规则）与详细错误输出，在 Agent 接管执行后转变为最高效的机器控制面，用户只需通过自然语言提问即可修改整个桌面环境。随着代码生成成本大幅下降，软件开发从稀缺变为充裕，DHH 认为决定产品胜负的核心转向品味（taste）、工艺以及打磨最后 2%（the final 2%）细节的意愿，同时小团队借助代理能力可撬动过往千人规模才具备的生产力，90 年代黑客与 Demo 文化以及匿名开发者生态正在回流。
 
-- ⚠️ 本工作台推断（OS 作为 Agent Harness 的结构性机会与隐性矛盾）：Alibaba Cloud 在加入 Omacom Foundation 时将 Qwen Book 核心架构明确定义为「OS as Harness（操作系统即代理驾驭框架）」，与 DHH 的 Omarchy 形成高度同构。然而，当「一切桌面系统都可被用户自然语言动态改写」时，系统稳定性、供应链投毒风险（社区插件、第三方 CLI 启动器、多模型密钥聚合）与跨硬件驱动长尾维护成本会急剧上升；Omacom Foundation 之所以在成立两个月内密集吸纳 $1.8M+ 大模型 Token（Meta $1.5M、SpaceXSI $1.5M、OpenAI $150K、Fireworks $150K）并雇佣全职内核/Shell/设计工程师，正是为了用「资本+Token 补贴开源社区 PR 审校」对抗高可变系统带来的维护复杂度爆炸。
+2026 年 11 月发布的 [Omarchy 4.5（Quattro RS）](https://omarchy.org/news/2026/11/omarchy-4-5/) 将这一理念拆解为具体的交互与桌面层工程实现：
+- 混合工作区与低迁移门槛：`Super + L` 在平铺（tiling）、滚动（scrolling）与浮动（floating）工作区之间循环切换，浮动模式下窗口带有主题配色标题栏及底部 Dock（支持固定应用、运行态视图、全部应用网格与 `Super + M` 最小化），兼顾来自 macOS 与 Windows 用户的过渡体验。
+- 预装原生生产力套件与通信集成：利用 C++ 与 Qt Quick 栈（遵循 `omarchy-app` 技能，默认预置编译器与 Qt 组件）打造 Hype（单 Markdown 文件生成并双向编辑幻灯片，导出 PDF / PowerPoint）、Signed（替代 Xournal++ 进行 PDF 签名填表）、Disktree（磁盘占用树状图与缓存清理标记）、Monologue（一键录制摄像头）、Gliff（基于 SSH 的多标签远程桌面，顶栏显示远控提示）与 Elsewhen（全球时区时钟与城市联系人视图，`Super + Ctrl + Alt + E` 呼出，支持 `t` 切换 12/24 小时制及 `Alt + T` 切换 °F/°C），并用 Monologue 与 Omacut 取代 OBS Studio 和 Kdenlive、在全新安装中移除 Lazydocker（保留 Docker 与 Docker Compose）。同时通过 `Install > Service > Microsoft` 将 Outlook、Word、Excel、PowerPoint、Teams 与 OneDrive 封装为独立窗口 Web Apps，并内置 Slack 服务入口及酒店/机场 Wi-Fi 强制门户自动探测（Open Captive Portal）。
+- 默认语音听写与多语种本地化：默认集成 Superwhisper（云端首 10,000 词免费，可切换至全本地免费离线模型，保留 Voxtype 备选），通过 `Alt + Space` 或长按 `Right Alt` 触发；系统界面支持 50 种语言（`omarchy language <code>` 即时生效）与 5 套输入法——Japanese（Mozc）、Korean（Hangul）、Simplified Chinese（Pinyin）、Taiwan（Zhuyin）与 Hong Kong（Cangjie），支持 Dvorak、Colemak、AZERTY 布局并保留 `Shift` 键快速切换拉丁字母习惯。
 
-### 三、赛道横向对比：Agent 原生本地 OS、云端 MicroVM 沙盒与开发工具控制权
+#### 2. 23 款免锁定 Agent 编排层与多账号限额调度
 
-1. 本地可塑桌面（Omarchy / OpenCode） vs 云端多 Agent 沙盒（Conductor / Daytona / Tigris）
-   - 隔离与状态层差异：本库此前追踪的 [Meta 收购 Conductor（Melty Labs）](Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md) 与 [Dropbox $350M 并购 Tigris Data](%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md) 证明，企业级多 Agent 并发任务在云端面临严重的多租户隔离与状态分叉难题（Meta Muse 曾出现 KVM 逃逸漏洞与被动 DNS 会话泄露，最终迫使 Meta 收购 Conductor 并加速转向 Firecracker/MicroVM 沙盒）。DHH 与 Omarchy 则代表另一条反向路径：将算力与执行环境彻底下沉至开发者个人本地 Linux 主机，凭借本地文件系统透明性、原生 Docker（避免 macOS 虚拟化损耗）与零云端延迟换取单兵极致开发体验，仅在需要跨设备协同或 24 小时后台驻留时外接 DigitalOcean 一键 OpenClaw/Hermes 实例。
-   - 与库内 Tobi Lütke（Shopify）及模型厂商的微妙结盟：值得关注的是，[Shopify CEO Tobi Lütke](Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md) 既在家中酒窖自建本地 GPU 集群推崇本地 Agent 主权，又是 Omacom Foundation 首期 $1M 创始赞助人兼 Omarchy Core 核心成员；同时 Meta（Muse Code）、OpenAI（Codex）、SpaceXSI（Grok Build）、Alibaba Cloud（Qwen）与 Fireworks（Kimi K）均争相向 Omarchy 注入 Token 与现金——本质上是各大模型与云厂商将中性、不锁定默认模型的 Agent 桌面系统视为分发自有 Coding CLI 与推理 API 的战略前哨站。
+根据 [AI - Omarchy Manual](https://omarchy.org/manual/ai/) 与 [Omarchy 4.5 发布说明](https://omarchy.org/news/2026/11/omarchy-4-5/)，Omarchy 将系统级 Agent 支撑从早期的 6 个扩展至 23 个编码代理与模型提供方，且刻意不在出厂时强绑定单一默认模型：
 
-2. 中性 CLI 调度器 vs 封闭 IDE/模型垂直整合
-   - DHH 在 2026-01 对 Cursor / GitHub Copilot 行内补全表达疏离后，重度转向 OpenCode 类终端多模型切换底座，并将「多 Harness 无偏好并存」写入 Omarchy 产品宪法。这解释了为何多模型路由商（OpenRouter、OrcaRouter、Fireworks）与代码审查工具（Greptile）愿意集中赞助 Omarchy：当操作系统的第一公民是命令行与文件系统而非某一封闭 IDE，模型层本身就必须持续在性价比与延迟（如 Kimi K fast mode、Meta Muse Spark）上竞争，而难以靠前端编辑器入口锁定开发者。
+- 懒加载包装器与隔离升级路径：除 Hermes 外，所有 CLI 代理均由 `mise` 管理懒安装（首次调用时拉取 CLI，最多每 4 小时在启动前或 Shell 提示符后台静默检查更新，离线或失败时自动回退本地版本；可通过 `mise install --include-lazy` 预拉取，由 `omarchy update` 或 `mup` 统一升级）。官方手册明确警示禁止使用 `claude update`、`codex update` 或 x.ai 的 `curl | bash` 安装器（会写入 `~/.grok/bin` 并篡改 `PATH` 覆盖 Omarchy 包装器），如需自管安装需在 `disable_tools` 中屏蔽对应项。
+- 23 路启动器与 OpenRouter 跨路由机制：涵盖 `claude`（Claude Code，自动配置 Chromium/Chrome/Brave/Brave Origin/Edge 浏览器扩展，不支持 Firefox 与 Zen）、`codex`（OpenAI Codex）、`opencode`（OpenCode）、`agy`（Google Antigravity CLI，替代旧 Gemini CLI，保留 `gemini` 别名）、`amp`（Amp）、`commandcode`（Command Code）、`copilot`（GitHub Copilot CLI）、`crush`（Crush）、`cursor-agent`（Cursor CLI）、`devin`（Cognition Devin CLI）、`dsh`（DeepSeek Harness，默认在 `127.0.0.1:3080` 启动浏览器 UI 且使用无审批模式，官方 API 默认上传会话日志，可通过 UI 或 `DSH_TELEMETRY_MODE=DISABLED` 关闭）、`freebuff`（Codebuff 免费广告支持代理）、`grok`（xAI Grok Build）、`hermes`（Nous Research Hermes Desktop，安装于 `~/.hermes`）、`kilo`（Kilo）、`kimi`（Kimi Code）、`kiro-cli`（Kiro CLI）、`mcode`（MiniMax Code，交互会话仍要求权限确认）、`muse`（Meta Muse Code）、`omp`（Oh My Pi）、`ori`（OpenRouter harness，可用 `ori claude`、`ori codex`、`ori opencode` 在 OpenRouter 全目录模型上运行外部框架，或运行 `ori code`）、`pi`（Mario Zechner Pi）与 `qwen`（Alibaba Qwen Code）。
+- 桌面级快捷唤醒、主题同步与崩溃自诊：`Super + ~` 可唤出 Quake-style 下拉控制台常驻默认代理，`Super + Shift + Ctrl + A` 打开独立终端代理，终端内提供 `a`、`c`（OpenCode）、`cx`（Claude Code）、`cy`（Codex）快捷命令，且从 `$HOME` 启动时会自动切至 `~/Work`（避开在用户主目录直接运行），以规避代理拒绝信任主目录的限制；系统内置桌面端图形入口（ChatGPT、Claude Linux beta 含 Chat/Cowork/Claude Code 标签、Grok Bot、Hermes Desktop、OpenClaw Control UI、Perplexity、T3 Code AppImage）以及 LM Studio 与 Ollama 本地开源权重运行环境；系统通过 `systemd-coredump` 监听进程段错误，点击通知即可调用默认代理与 `diagnose-crash` skill 分析核心转储，并把系统定制 skill 软链接至 `~/.claude/skills`、`~/.codex/skills`、`~/.pi/agent/skills`、`~/.gemini/config/skills`、`~/.hermes/skills` 与 `~/.agents/skills`。
+- 多账号限额监控与自动切换引擎：顶栏 Agents 面板每 15 分钟经由 `omarchy agent usage-update` 聚合各账号 5 小时会话额度与周度限额（覆盖 Claude Code、Codex、Grok、Kimi、Cursor 及 Grok Bot 配额、GitHub Copilot、Muse、Antigravity、Kimchi、Devin，以及 OpenCode Zen/Go、Z.ai GLM Coding Plan、Ollama Cloud、MiniMax Token Plan、Synthetic、Fireworks、OpenRouter、DeepSeek 余额与 Local models），并支持多机同步。通过 `omarchy agent account add` 可在隐私窗口隔离登录多个 Claude、Codex 或 Grok 订阅，`omarchy agent account copy` 经 SSH 迁移登录态（始终优先尊重 `CLAUDE_CONFIG_DIR`、`CODEX_HOME`、`GROK_HOME` 环境变量）；当主账号用量达到阈值（默认 95%，进入阈值前 15 个百分点即 80% 时检查间隔加密为每 3 分钟一次）时，系统提醒或经 `omarchy agent account mode auto` 自动切换至余量最充裕账号，对话历史跨账号共享，确保 `claude --continue` 无缝衔接。
+
+#### 3. 跨架构硬件扩展、性能与安全加固
+
+- Apple Silicon 与 ARM 生态扩展：Omarchy M 团队交付原生 macOS 安装器（`brew install omacom/mac/omarchy`），无需 U 盘即可在 M1 / M2 / M3 / Neo MacBook 上并存安装并询问启用 Touch ID，同时推进 M4、M5 与 M6 适配以延续 Asahi Linux 路线；4.5 同步推出首个 ARM ISO（支持 `aarch64` 的 `stable` 与 `rc` 通道），初步覆盖 NVIDIA DGX Spark（GB10）桌面机与基于 NVIDIA RTX Spark 的 Dell XPS 16 Creator Edition、ASUS ProArt P14 及 Lenovo Pro 9，修复了骁龙（Snapdragon / Snapdragon X2）笔记本磁盘解锁前黑屏、键盘无响应与登录摄像头缺失问题，并补齐 HP EliteBook Ultra G1q 麦克风、Intel Wildcat Lake 硬件解码、Arrow Lake-H 直播镜像崩溃、Motorcomm YT6801 Ethernet 驱动与 Elgato Cam Link 4K 虚拟摄像头（16:9）兼容；因架构差异，ARM 端屏蔽了 GeForce NOW、Battle.net 与 Lutris 安装项。
+- 安装与启动管线提速：F1 安装器以预构建根镜像解包替换原本逐包安装约 940 个软件包，安装耗时约减半（AMD 笔记本实测 7 秒完成）；移除启动阶段 `binfmt` 阻塞，主题选择器即时开启（此前约 0.25 秒延迟），Hyprland 直连面板免除 60 ms 进程冷启，Omarchy Menu 最慢检测由 200 ms 压至 16 ms，新终端早 30 ms 出提示符，Limine 引导菜单由 6 秒改为 1 秒静默启动；升级期统一 `sudo` 单次鉴权（覆盖 AUR 更新与启动校验）及全盘加密 4096-byte 扇区优化。
+- 桌面与系统安全加固（Security）：4.5 合并多项高危边界修复——将 Windows VM 密码移出 RDP 客户端命令行参数，将录屏状态迁出全局可写的 `/tmp` 目录，休眠恢复后收紧免密 `sudo` 过期判定，绑定更新抑制器清理至创建进程，隔离 OCaml 清理授权，锁定恢复出厂设置提权命令并清除对应指纹模板，将指纹与 FIDO2 的 polkit 配置交还 `system-auth`，禁止无 SSH 公钥时保留开启密码登录的 `sshd`，并阻断 Voxtype 升级期间本地用户替换二进制程序及限制非路径名称的 hook 注入。
+
+#### 4. DHH 的三阶段工程范式演进与 Basecamp Agent 化
+
+结合 DHH 在 HEY World 连续发表的三篇一手长文，可完整还原其个人从排斥 AI 辅助到全面转向代理编排的演化轨迹：
+- 2026-01-07 [Promoting AI agents](https://world.hey.com/dhh/promoting-ai-agents-3ee04945)：DHH 明确区分了早期以 GitHub Copilot、Cursor 为代表的编辑器内联自动补全（曾于 Lex Fridman 播客表示该模式会打断编码思路）与 2025 年底兴起的终端自主编码代理。通过在 OpenCode 中实测 Claude Opus 4.5、Codex 5、Gemini 3 以及中国开源权重模型 MiniMax M2.1、GLM-4.7，他认定代理借助终端执行、运行测试与阅读 Skill 已达到“监督式协作（supervised collaboration）”的生产级标准，但也指出网上宣称代理写出 90%+ 代码的说法在坚守质量与内聚度前提下远未成立，纯 vibe coding 尚不适用于严肃商业代码库。
+- 2026-03-25 [Basecamp becomes agent accessible](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949)：在 Fizzy 与 Basecamp 过去 18 个月内尝试多种原生“AI-infused”界面功能均未达到可交付水准后，37signals 切换技术路线——重构 Basecamp API、发布全新 CLI 并封装官方 Agent Skill，使外部代理可完成读写待办、发帖、上传文件、排期并与 Sentry MCP 或客服系统联动分析缺陷与客诉（后续扩展至 Fizzy 与 HEY）。DHH 指出过去极少 Basecamp 客户直接调用 API，而 OpenClaw 的流行正在倒逼 ChatGPT、Gemini、Grok 等主流入口内嵌个人执行代理，从而极大释放 API+CLI 需求。
+- 2026-10-06 [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647)：在 Rails World 现场就“每周仍手写相当比例代码者”进行举手调查发现仅寥寥数人后，DHH 公开宣称程序员应“放下铅笔”，人工逐行敲写绝大多数 Ruby、Rust、C++ 代码在经济上已不再可行；开发单价暴跌将像互联网普及一样激发海量尚未自动化的软件需求，唯一面临淘汰风险的是拒绝与新代理同事协作的开发者。
+
+#### 5. Omacom Foundation 资助结构与早期分发数据
+
+| 资助/指标维度 | 一手披露数值与构成 | 口径说明与边界 | 来源 |
+| --- | --- | --- | --- |
+| Founding Patrons（12 人） | 每人 \$1M（合计 \$12M） | 含 Tobi Lütke、Patrick Collison、Michael Dell、Jack Dorsey、Matthew Prince、Brendan Iribe、Jason Fried、Drew Houston、Peter Steinberger、Brian Armstrong、Yunjie Dai 与 DHH | [Omacom Foundation](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) |
+| Founding Corporate Patrons（4 家） | 每家 \$1M/年×3 年 或 \$1.5M Token | Meta Superintelligence Labs（Token）、DigitalOcean（现金）、Alibaba Cloud（现金）、SpaceXSI（Grok Token） | [Omacom Foundation](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) |
+| Distinguished（4 人 + 10 企） | 个人各 \$100,000；企业各 \$100,000/年×3 年 或 \$150,000 Token | 个人含 Ryan R. Hughes、Ed Huang（PingCAP）、Adrien Treccani（Metaco）、Max Schoening（Notion）；企业含 1Password、37signals、Four Technologies、Fireworks、OpenAI、OpenRouter、OrcaRouter、Namespace（算力）、Greptile（PR 审查 Token）、Beelink（硬件/现金） | [Omacom Foundation](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) |
+| 公开社区捐赠 | 800+ 捐赠者，累计超 \$120,000 | 连同上述个人与企业承诺合计约 \$24M（含多年期现金与非现金算力/Token 额度） | [Omacom Foundation](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) |
+| Quattro 发行 18 天下载量 | 200,000+ 次完整 ISO 下载 | 服务器端已完成下载口径；平均每 8 秒 1 次，峰值 1,165 次/小时；覆盖 215 个国家与地区，美国占 28%；未披露去重装机量与 DAU | [Omarchy Quattro](https://omarchy.org/news/2026/09/quattro-crosses-200000-iso-downloads/) |
+
+---
+
+### 横向对比
+
+![机制横向对比：传统桌面 OS vs IDE 内联助手 vs Omarchy Agent-First OS + Basecamp…](assets/auto_ec09de70_matrix.svg)
+
+| 维度 | 传统桌面 OS（macOS / Windows） | IDE 内联助手（早期 Copilot / Cursor） | Omarchy Agent-First OS + Basecamp CLI/Skill |
+| --- | --- | --- | --- |
+| 人机与代理控制面 | 图形界面与封闭系统配置为主，API 碎片化 | 局限于编辑器光标处单行或局部代码块补全 | 纯文本 dotfiles、CLI、`systemd-coredump` 日志与系统 Skill 目录打通系统全层 |
+| 模型与账号绑定 | 厂商自带封闭生态绑定单一账号/入口 | 依赖编辑器订阅或内置单通道计费 | 23 款代理 `mise` 懒加载免默认绑定；支持 OpenRouter `ori` 路由及多账号 95%/80% 自动切换 |
+| 硬件与软件栈约束 | 各自绑定苹果自研芯片或 x86/ARM 商业授权 | 跨平台运行于应用层，不介入 OS 调度 | 基于 Arch Linux + Hyprland，原生扩展至 M1–M3 Mac、NVIDIA DGX/RTX Spark 及 Snapdragon ARM |
+| SaaS 业务集成方式 | 依赖人工操作网页或重型定制脚本 | 仅处理代码仓库上下文 | 重构 API + 独立 CLI + Agent Skill（Basecamp / Fizzy / HEY），联动外部 MCP 工具 |
+
+---
 
 ### 核心观点
-- ==观点==：==DHH 与 Omarchy 揭示的并非“个人单靠 AI 就能普遍取代大型工程团队”，而是桌面操作系统层正在发生控制权反转——Linux 的纯文本配置与 CLI 透明度使其天然成为最强的本地 Agent Harness，在前沿模型实验室（Meta/OpenAI/SpaceXSI/Alibaba）与云基础设施商（Cloudflare/DigitalOcean）的 Token 与现金联合输血下，Omarchy 正迅速演变为多模型 Coding CLI 的中立分发入口==；但这一路径能否真正蚕食 macOS 核心开发者份额，取决于其能否在不引入桌面级安全灾难与碎片化崩溃的前提下解决「高可变配置系统的稳定维护与 Apple Silicon 全系驱动闭环」。
+
+- ==观点==：本工作台推断，DHH 与 Omacom Foundation 押注的战略锚点在于用“纯文本配置 + CLI + 标准化 Skill + 多账号限额调度”将桌面操作系统重构为跨模型、防供应商锁定的本地 Agent 运行底座，这在开发者与高频多模型用户群中具备明确的工程效率红利（200,000+ ISO 下载与 1Password 周末第 1 排位即体现极客自发拉动）；但约 \$24M 基金池中混合了多年期现金与各家 Token 算力额度，且 Apple Silicon（M4–M6 仍在开发中）、Snapdragon X2 早期驱动粗糙度以及纯 Linux 桌面在非开发人群中的硬件与商业软件生态摩擦，决定其短期内更可能先作为工程师与 AI 重度用户的专用工作站扩散，能否真正撬动大众消费级桌面存量仍取决于后续非开发场景的留存与真机稳定性数据。
 
 ---
 
