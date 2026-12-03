@@ -28,7 +28,9 @@ topic_confidence: 0.5017
 
 ## 针对性追查与回应
 
-口径与利益披露：本篇研判优先核验被研究主体官方主站 [Rocket (Rocket.new)](https://www.rocket.new/)（因其未发公开关服博客，仅通过用户私信邮件与付款页弹窗通知下线）及原始一手调查报道——TechCrunch（2025-09-22、2026-04-06、2026-11-29 独家专访与关服邮件/声明核实）、Moneycontrol（2026-03-30、2026-11-18 采访 7 位知情人士的安永尽调调查）与 The Economic Times（2026-06-29 融资条款报道）原文；触发线索微信公众号 Sense AI（深思SenseAI，2026-11-30）二手编译已按规范退居 trigger_source。本工作台与文中任何机构及公司无利益关联。
+- ==核心定义==：本条目核查印度 Vibe Coding 创业公司 Rocket（前身 DhiWise / Rocket.new）宣布于 2026-12-31 永久关服清算事件，并回应用户在日报中增设「高估值 AI 倒闭/清算追踪台账」以观测泡沫出清速率的机制需求。
+- 背景与归属（口径与利益）：本篇研判优先核验被研究主体官方主站 [Rocket (Rocket.new)](https://www.rocket.new/)（因其未发公开关服博客，仅通过用户私信邮件与付款页弹窗通知下线）及原始一手调查报道——TechCrunch（2025-09-22、2026-04-06、2026-11-29 独家专访与关服邮件/声明核实）、Moneycontrol（2026-03-30、2026-11-18 采访 7 位知情人士的安永尽调调查）与 The Economic Times（2026-06-29 融资条款报道）原文；触发线索微信公众号 Sense AI（深思SenseAI，2026-11-30）二手编译已按规范退居 trigger_source。本工作台与文中任何机构及公司无利益关联。
+- 核心实证与边界：一手报道（TechCrunch、Moneycontrol 与 The Economic Times）核实 Rocket 累计融资约 \$2,500 万、从 2025-09 种子轮至 2026-11 宣布清算仅历时 14 个月，产品历经 DhiWise → Rocket.new（Vibe Solutioning）→ Rocket 1.0（\$250–\$350/月战略报告订阅）三次转向后仍因安永尽调争议与留存承压进入外部清算；边界在于 Rocket 未发公开博客，部分内部财务与尽调细节来源于知情人士转述，已标明缺口并配套提出可量化准入门槛（峰值估值 >= \$1 亿或融资 >= \$1,500 万）的泡沫出清台账设计。
 
 ### 一、业务切口、核心机制与日报「泡沫消散追踪」台账设计回应
 
@@ -43,6 +45,8 @@ topic_confidence: 0.5017
 回到 Rocket（前身 DhiWise / Rocket.new）本身，其业务演化分为三段：2021 年 4 月由 Vishal Virani、Rahul Shingala 与 Deepak Dhanak 在印度古吉拉特邦苏拉特创立 DhiWise，最初做面向开发者的工作流自动化与 Figma 设计稿转前后端代码工具；2025 年 6 月受大模型直出代码冲击，团队重做工程底座上线 Vibe Coding 平台 Rocket.new，主打「Vibe Solutioning」（解决上线第二天 Day-Two 的生产问题，生成首个全栈应用耗时约 25 分钟而非同行 3 分钟原型，并支持直接对接用户现有 Supabase 后端生成网页与原生移动应用）；2026 年 4 月 6 日推出 Rocket 1.0，在代码生成之外接入 Meta 广告库、Similarweb API 与自建爬虫等 1,000 余个数据源，转型生成麦肯锡式（McKinsey-style）商业战略与竞品 PDF 咨询报告，月订阅阶梯拉高至 \$250 至 \$350。
 
 ### 二、核心数据核查、口径纠偏与财务/产品边界
+
+![原站图表 · Rocket’s platform generates consulting-style reports Based on text prompts given by user…](assets/auto_web_055e1c2a_fig2.png)
 
 ✅ 本工作台核查（融资历程、区域分布与关停时间线，来源：[TechCrunch 2025-09-22](https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/)、[TechCrunch 2026-11-29](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)）：据 Tracxn 与 Moneycontrol 统计，Rocket 自 DhiWise 至今累计股权融资 \$2,520 万，其中早期包含 2022 年 India Quotient 与 Dholakia Ventures 参与的 \$250 万种子轮及 Accel、Together Fund 领投的 \$700 万 A 轮；2025 年 9 月（公测 3 个月后）完成 Salesforce Ventures（投资人 Kartik Gupta）领投、Accel 与 Together Fund 跟投的 \$1,500 万种子轮（估值约 \$6,000 万）。彼时 CEO Vishal Virani 披露用户突破 40 万（覆盖 180 个国家和地区）、付费订阅超 1 万人、ARR 达 \$450 万、毛利率 50% 至 55%（目标数月内升至 60%–70%），美国收入占比 26%，欧洲占 15% 至 20%，印度本土占 10%，并喊出 2025 年底 ARR \$2,000 万–\$2,500 万、2026 年 6 月冲刺 \$6,000 万–\$7,000 万的目标。2026 年 11 月 29 日，TechCrunch 记者 Jagmeet Singh 核实 Rocket 已邮件通知用户并关闭新购与续费入口：12 月 5 日切断 AI 构建消耗功能（12 月后订阅按天退款），12 月 31 日永久关服下线，公司已委任外部机构接管债务核验、投资人退出与余款遣散。
 

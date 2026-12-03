@@ -14,6 +14,7 @@
 - ← [Andrew J. Barry](../people/Andrew%20J.%20Barry.md) · 无人机高速避障博士师承（曾任） [已离任/曾任]（human_certified/pending）
 - ← [Ezra Erives](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ezra%20Erives.md) · 任职 / 隶属 · M.Eng. Researcher (2024-2025)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Pulkit Agrawal](../people/Pulkit%20Agrawal.md) · 任职 / 隶属 · Associate Professor（decision1_verified/verified）
+- ← [Noah Ziems](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Noah%20Ziems.md) · 任职 / 隶属 · Researcher (prev)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Josh Gruenstein · 任职 / 隶属 · Graduate（曾任） [已离任/曾任]（decision1_verified/verified）
 
 

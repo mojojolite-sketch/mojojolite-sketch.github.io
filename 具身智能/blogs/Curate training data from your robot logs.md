@@ -42,6 +42,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 ### 二、核心数据核查、口径纠偏与合规/工程边界
 
+![原站图表 · Diagram of two chained Automations: an uploaded recording starts Automation 1, which run…](assets/auto_web_9ccc988d_fig2.png)
+
 - ✅ 100 条 DROID 实测定量核查：本工作台核查官方 Automations 评测数据，在 100 条转为 MCAP 的公开 DROID 数据集录音上，两段链式 Automation 并行处理总耗时 17 分钟，对齐全部 204 个参考事件（其中 202 个时间戳误差在 0.1 s 以内，2 个 `object_drop` 因 0.5 秒持续握持起点定义差异略有提前；`grasp_attempt` 123/123、`grasp_miss` 38/38、`contact_spike` 按 8 Nm 阈值 27/27、`hesitation` 15 对 14）。关键发现在于：仅靠夹爪闭合信号（位置 >= 0.95 视为全闭空抓）标记的 38 次 `grasp_miss` 中，Automation 2 结合腕部与外部相机画面核查出有 17 次并非漏抓，而是夹爪夹住了纸巾（tissue）或布料等薄物体。
 - ⚠️ 部署边界与隐性成本约束：本工作台核查官方文档发现三项明确限制：① Automations 仅支持 Foxglove Cloud 与 Cloud BYOS（自带存储）部署，不支持纯本地离线（On-premises）Primary Site，且需开启组织 Agent Sidebar 并占用开发者席位；② Datasets 创建数据集与版本免费，但新建 Episode 按月计入用量额度，且官网与直播均未公开具体超出额度的阶梯单价，也未公布 Trossen Mobile AI v4 策略重训后的定量抓取成功率提升；③ 零拷贝虽省去离线格式转换副本，但将视频逐帧解码（如 JPEG → RGB）与 100 ms 跨话题对齐开销转移至训练集群 CPU/I/O，若云厂商对象存储随机小范围读取带宽受限，仍可能拖慢 DDP 多卡喂数速度。
 
