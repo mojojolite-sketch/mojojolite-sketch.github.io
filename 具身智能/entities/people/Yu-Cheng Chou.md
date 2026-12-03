@@ -44,7 +44,7 @@
 
 关联文章：[《英伟达 VFlash：Jim Fan宣告“System-1视觉新时代”｜模型提速12倍》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%20VFlash%EF%BC%9AJim%20Fan%E5%AE%A3%E5%91%8A%E2%80%9CSystem-1%E8%A7%86%E8%A7%89%E6%96%B0%E6%97%B6%E4%BB%A3%E2%80%9D%EF%BD%9C%E6%A8%A1%E5%9E%8B%E6%8F%90%E9%80%9F12%E5%80%8D.md)
 
-> 追查结论摘要：VFlash（Flash Primitive Decoding）是什么（核心定义）：面向高层具身视觉语言模型（VLM）的通用视觉规划并行解码框架，通过单步结构化几何图元块并行草拟替代逐 token 自回归坐标生成，并以交叉注意力特征条件化下游世界动作模型（Cosmos-Predict2.5 WAM）与流匹配动作头（PIv3），打通感知—规划—动作闭环中最耗时的 VLM 推理瓶颈并抑制空间累积漂移。
+> 追查结论摘要：VFlash 是什么（核心定义）：VFlash 是面向具身操作与自动驾驶等物理 AI（Physical AI）任务的通用视觉规划并行解码框架，通过核心算法 Flash Primitive Decoding（FPD）将边界框、变长 2D/3D 轨迹及单帧稠密 3D 点运动作为完整几何原语进行单次前向并行生成并跳过逐 token 一致性核对直接接受，从而打破自回归视觉语言模型（AR VLM）逐坐标串行解码的吞吐与空间精度瓶颈（详细设计见 VFlash 技术报告与官方项目页）。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

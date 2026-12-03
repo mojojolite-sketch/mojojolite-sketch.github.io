@@ -29,7 +29,7 @@
 
 - review一下Leopold的持仓，追溯Q1Q2和Q3差别，观测在上一轮下跌中Leopold的损失
 
-> 导读核心结论：本复核以 SEC EDGAR（CIK 0002045724）2026 Q1–Q3 Form 13F-HR 与 2026-09-17 Schedule 13D/A 为法定基准，拆解 Leopold Aschenbrenner（曾任职 FTX Future Fund，2024 年发表《Situational Awareness: The Decade Ahead》）执掌基金 Situational Awareness LP 的仓位演变与回撤损失。触发来源 Odaily（作者 Az…
+> 导读核心结论：Situational Awareness LP 持仓结构转型是什么（核心定义）：指 Leopold Aschenbrenner 管理的对冲基金 Situational Awareness LP 在 2026 年 7 月高杠杆多头回撤与大宗抛售平仓后，于 2026 年 Q3 将公开市场美股仓位从杠杆现货重仓收缩并切换为全额预付权利金的看涨期权（Call Options，占 Q3 13F 名义仓位 66.3%），以将单笔交易最大下行风险锁定在权利金以内、规避主经纪商追加保证金（…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

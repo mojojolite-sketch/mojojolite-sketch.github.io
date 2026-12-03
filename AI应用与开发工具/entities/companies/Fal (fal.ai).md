@@ -3,10 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AI 生成式媒体推理基础设施与 Serverless 云平台 开源 FlashPack 等推理基础设施代码库
+- 核心定位与说明：AI 生成式媒体推理基础设施与 Serverless 云平台
 - 关联账号与官方入口：
   - Company Official Site（Fal (fal.ai)）：[机构／作者主页](https://fal.ai/) · 登记对象 `digest-publisher-d3ae446d670315f3d2013097` — AI 生成式媒体推理基础设施与 Serverless 云平台
-  - GitHub（Fal GitHub (fal-ai)）：[账号主页](https://github.com/fal-ai) · 登记对象 `digest-publisher-6b89f994660113cefbb50761` — 开源 FlashPack 等推理基础设施代码库
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
@@ -28,12 +27,6 @@
 
 - 复盘：跨云算存割裂与hidden搬运费下，Tigris做近机房免运费存储池与优化，结合Dropbox庞大自有存储硬件形成极佳AI-native Infra
 
-### 🖍️ 摘录与批注：《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？…》（1 条）
-
-关联文章：[《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元》](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)
-
-- 我记得我是从这家公司开始研究dropbox收购的
-
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -52,21 +45,6 @@
 - Dropbox \$350M Acquisition of Tigris Data, DBX Agent Cloud Launch & Q3 2026 Financial Results Dossier（Dropbox, Inc. / Tigris Data, Inc. Official Announcements & Technical Architecture Compilation）· [原站](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) · [本地原件](../../../../raw/ae03ff3eb7f8e45837fc0f1b2f3763bea6f942acbdeed352530576dc07f2346d) · 版本 `digest-material-ae03ff3eb7f8e45837fc0f1b2f3763bea6f942acbdeed352530576dc07f2346d@1`
   > Dropbox \$350M Acquisition of Tigris Data, DBX Agent Cloud Launch & Q3 2026 Financial Results Primary Source Dossier Dropbox, Inc. / Tigris Data, Inc. — 原文提取
 
-### [模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)
-
-2026-11-05 · 来源：Fal (fal.ai) · Bessemer Venture Partners · Tigris Data · 状态：有来源缺口
-
-[单篇导读（blogs/）](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md) · [微信原件](../../../../raw/cc82a80bd33eb14dc60a1cc182a29056cedf3c263895dfc4bf4347c45ae90306) · 固定版本 `digest-material-cc82a80bd33eb14dc60a1cc182a29056cedf3c263895dfc4bf4347c45ae90306@1`
-
-> AI 基础设施正 在进入一个容易被忽略的阶段： 模型训练仍然需要巨额算力，但真正开始产生商业价值之后，计算需求并没有结束，反而从一次性的训练任务转变为持续发生的推理请求。 每一次图片生成、视频生成、语音合成和 AI Agent 调用，最终都要在 GPU 上完成。
-
-> Fal 抓住的正是这部分需求。11 月 4 日，旧金山 AI 基础设施公司 Fal 宣布同时披露 Series E 和 Series F 两轮融资，合计筹集 16.5 亿美元 。
-
-关联一手材料：
-
-- Fal Official Blog & Research (Series E/F \$1.65B, H3 Max, FLUX 3 Max & FlashPack) + Tigris Case Study（Fal (fal.ai) / Bessemer Venture Partners / Sequoia Capital）· [原站](https://fal.ai/blog) · [本地原件](../../../../raw/d2c8e47c1790ff45ab87224927d5c6b0e67cc6c312b02d8fb5dfb7a1a2884d1f) · 版本 `digest-material-d2c8e47c1790ff45ab87224927d5c6b0e67cc6c312b02d8fb5dfb7a1a2884d1f@1`
-  > AI 基础设施正 在进入一个容易被忽略的阶段： 模型训练仍然需要巨额算力，但真正开始产生商业价值之后，计算需求并没有结束，反而从一次性的训练任务转变为持续发生的推理请求。 每一次图片生成、视频生成、语音合成和 AI Agent 调用，最终都要在 GPU 上完成。 — 原文提取
-
 
 ## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -80,14 +58,6 @@
 
 > 追查结论摘要：Tigris Data 与 DBX Agent Cloud 是什么（核心定义）：Tigris Data（t3.storage.dev）是面向多云 AI-native 负载的全球分布式 S3 兼容对象存储平台（S3-compatible Object Storage），通过 FoundationDB 有序键值元数据引擎、极小对象内联/键合并（key coalescing）与 LSM-backed 磁盘缓存，以及基于不可变写前日志（Write-Ahead Log）的 O(1) G…
 
-### 💬 追问与核查：《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？…》
-
-- 追问：所以是针对图像模型进行后训练的infra公司吗？
-
-关联文章：[《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元》](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)
-
-> 追查结论摘要：口径与利益：本拆解汇总 Fal 官方博客、Series E/F 融资公告、Bessemer Venture Partners 投资备忘录、fal-ai/flashpack 开源仓库 与 Tigris Data Fal 标杆案例，交叉关联 Fal 档案、Tigris Data 档案 与 Dropbox 档案；触发线索源自附带融资服务入口的媒体 Vibehood，且发行方 Fal 与领投方 Sequoia、Bessemer 存在明显的估值叙事与大 B 客户公关激励，「8 亿美元以…
-
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `not_disclosed`：Dropbox 管理层截至交割完成尚未公开披露 Tigris Data 的具体独立年化经常性收入（ARR）、净留存率及 DBX Agent Cloud 初期对公司整体 GAAP 毛利率（当前 80.6%）的稀释幅度，预计将在 2027 年 2 月财报窗口首次披露。 [线索](https://blog.dropbox.com/topics/company/dropbox-completes-acquisition-of-tigris-data)（关联：[《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元买走？Tigris 到底值什么？》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
@@ -95,9 +65,5 @@
 - `unverified_claim`：实体关系入库跳过 (Dropbox --acquired--\> Tigris Data)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元买走？Tigris 到底值什么？》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
 - `unverified_claim`：实体关系入库跳过 (Ovais Tariq (@ovaistariq) --founded--\> Tigris Data)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元买走？Tigris 到底值什么？》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
 - `unverified_claim`：实体关系入库跳过 (a16z --invested\_in--\> Tigris Data)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元买走？Tigris 到底值什么？》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
-- `not_disclosed`：Fal 8 亿美元以上年化收入（ARR）中，纯推理 API 调用、企业专属集群预留与 Post-Training（微调/联合后训练）各自贡献的精确收入占比与分项毛利率尚未公开披露。 [线索](https://fal.ai/blog)（关联：[《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元》](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Tigris Data --supplies--\> Fal (fal.ai))：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元》](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Dropbox --acquired--\> Tigris Data)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元》](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 
 - [《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元买走？Tigris 到底值什么？》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)：完成 gstack v2 升级、多源官方链接实证穿透与全部已有存储背景 Storage 101 科普、四大云巨头（AWS/GCP/Azure/Cloudflare）竞品对比、单位经济模型（Unit Economics）、认知复盘及跨云流量费（Egress Fee）扣费环节与账单归属拆解：核实 Dropbox（NASDAQ: DBX）于 2026-11-05 宣布并以约 3.5 亿美元全现金在 2026-11-17 正式完成对 Tigris Data 的收购并推出 DBX Agent Cloud；对照核验 Tigris 公开定价页（\$0.02/GB/月标准存储、免费额度后收 Class A \$0.005/千次与 Class B \$0.0005/千次，纠偏早先“完全免除请求费”口语表述）、YCSB 10M 1KB 小文件自测基准（P90 读延迟 7.867 ms vs S3 42.047 ms vs R2 680.959 ms）、Fal.ai 节省 85% 官方案例、Shadow Bucket 迁移机制（含 --write-through 模式与 Azure Blob 需 s3proxy 垫片）及 Cloudflare R2 定价（\$0.015/GB/月）；补充 Spark Capital、Basis Set Ventures、Himank Chaudhary、Cloudflare 与 AWS 本体关系边，并在 gaps 中显式记录 Tigris 独立 ARR 与毛利稀释指标待 2027 年 2 月披露缺口。
-- [《模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元》](../../blogs/%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)：已针对用户关于 Dropbox/Tigris 关联与图像后训练定位的追问完成一手核查：通过 Fal 官方博客（Series E \$350M / Series F \$1.3B，估值 \$16B）、Bessemer 投资备忘录、fal-ai/flashpack 源码仓库与 Tigris Data 客户案例，证实 Fal 约 80%+ 营收仍为 Serverless 实时推理执行层，Post-Training 属提高客户粘性与步数蒸馏毛利的第二层壁垒，并与 Tigris（已被 Dropbox 以 \$350M 收购）形成 FlashPack + 零出网费多云权重调度闭环。
