@@ -62,12 +62,8 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ---
 
-### 三、观点与可反驳条件
-
+### 三、核心观点
 - ==观点==：Caterpillar 的 Power & Energy 分部（OPM 24.4%）正在经历从“油气与矿山周期伴生品”向“北美 AI 算力物理供电核心定价层”的估值跃迁；在 GE Vernova 与西门子重型燃机交期延至 2029–2030 年且移动燃机遭遇环评诉讼的夹缝中，Caterpillar 凭借 Lafayette 大型燃气内燃机扩产（4 GW/年 以上）与 Solar Turbines 工业燃机双线供给，将在 2026–2029 年持续攫取表后基荷电源的超额利润率，且 \$78.0B 在手积压订单正在通过 Anthropic 式“Slot Takeover”向最强买方资产负债表自动置换、而非系统性违约清零。
-- ==推翻条件==：
-  1. ① Power Generation 增速失速或 OPM 见顶回落：若 2027 年连续两个季度 Caterpillar Power Generation 销售额同比增速跌破 10%（当前 +30%）或 Power & Energy 分部 OPM 回落至 20.0% 以下（当前 24.4%），说明 Lafayette 与 Solar Turbines 扩产释放后，代理商/开发商渠道的真实消化与定价权不如预期；
-  2. ② \$78.0B Order Backlog 出现净缩水或大额退单减值：若未来四个季度内集团 Order Backlog 环比净减少超过 \$5.0B 且管理层归因于数据中心能源开发商取消订单/无法支付里程碑尾款（而无终端云厂接盘），则当前积压订单的含金量假设将被证伪。
 
 ---
 

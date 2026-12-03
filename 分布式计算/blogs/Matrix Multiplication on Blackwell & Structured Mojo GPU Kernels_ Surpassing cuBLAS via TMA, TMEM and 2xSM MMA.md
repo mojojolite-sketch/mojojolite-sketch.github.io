@@ -68,13 +68,8 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 ---
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构，在不依赖任何闭源 CUDA 库的情况下实现了对 cuBLAS 的追平与局部反超（108%），具备成为继 CUTLASS 与 Triton 之后第三极底层算子开发底座的技术成色。
-- ==推翻条件==：
-  1. ① 编译器与生态迁移反驳：若 NVIDIA 在 CUDA 13.x / cuBLAS 与开源 CUTLASS 4.0 中引入等效的 Pythonic 高层 DSL（如 CuTe DSL）并在 B200 全尺寸矩阵基准上全面反超 Mojo 内核 5% 以上，同时将尾波形状差距抹平；
-  2. ② 非标准算子泛化受阻反驳：若将 Structured Mojo Kernels 从规则 GEMM 迁移至具有动态稀疏路由的 MoE Grouped GEMM 或 FlashAttention-3/4（长序列变长 KV）时，由于寄存器重分配或 TMEM 布局限制，Mojo 内核吞吐率跌至 cuDNN / FlashAttention 官方实现的 90% 以下；
-  3. ③ 商业化采纳率反驳：若在未来 12 个月内，主流开源推理引擎（vLLM、SGLang、TensorRT-LLM）无一将 Mojo 算子库纳入默认生产后端，导致其仅停留于 Modular 自家 MAX 框架内部自用。
 
 ---
 

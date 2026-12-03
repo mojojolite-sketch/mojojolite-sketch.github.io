@@ -80,12 +80,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 - ==核心机制==：Sutton & Barto 的 $p(s',r \mid s,a)$ 把状态转移与即时奖励绑定在同一一步动力学中，而 Spinning Up（Part 1 Key Concepts）与工程框架将其拆为 `step()` 返回的 `(obs, reward, terminated, truncated, info)`。
 - ==工程边界==：Puterman 理论框架下有限表格 MDP 保证 Bellman 最优解唯一且策略改进单调，但深度神经网络函数逼近加部分可观测下并不存在全局单调收敛保证，必须先用 Cartpole 或单臂启发式策略跑通 `reset()`/`step()` 最小闭环再接入神经网络训练。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==具身运控 RL 调参失效多数不是 PPO 算法本身或超参不敏，而是第 1–3 步 MDP 建模接口（执行器模式吞指令、`terminated` 与 `truncated` 混淆、控制频率与 $\gamma$ 物理视野脱节）未先闭合==；在无模型 MDP 范式下，可微世界模型解析梯度正在成为替代纯暴力并行采样的关键降本方向。
-- ==推翻条件==：
-  1. 在 legged_gym 或 Isaac 基准上保持策略频率 50 Hz 与 PD 200 Hz 不变、仅将 $\gamma=0.99$ 与 $\gamma=0.995$ 或关闭 `time-out bootstrapping` 的对照组在相同 4096 并行环境中训练至 20 分钟，若策略成功率与跟踪误差均无统计学差异（差距小于 2 个百分点），则本文对第 2–3 步接口敏感性的判断被推翻。
-  2. 若未来 12 个月内主流人形全身控制基准（类似 SONIC / SuperMimic 129,514 段动捕动作集）在同等单 GPU 算力预算下，纯无模型 PPO 通过改进采样器即可追平或反超可微世界模型 BPTT 方案的收敛速度与零失败率，则本工作台关于无模型 MDP 采样效率天花板的推断被推翻。
 
 ---
 

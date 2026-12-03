@@ -53,13 +53,8 @@ topic_confidence: 0.7603
 | 法律与监管架构 | 伦敦研究（Alastair LLP / 原 Trenchant）、马绍尔 IP（Corbiere）、离岸交易（Airain）三层分离；仅 Bell Rock 持 FCA 牌照 | 美国 SEC 注册投顾框架下按基金实体严格隔离内部与外部池子 | 美国 SEC / 英国 FCA 等在岸多牌照全监管实体，主体与资金透明度高 | 典型在岸受监管资管；Winton 创始人 David Harding 曾披露十年向英国财政部缴税约 £1B（10 亿英镑） |
 | 核心脆弱性与扩张约束 | 拼图隔离降低跨团队协作效率；资深人才分歧易触发集体出走（如 Quadrature）或诉讼曝光 | Medallion 容量上限刚性，外部基金绩效明显分化 | 人才竞价导致 Pass-Through 费用飙升与极端行情去杠杆踩踏风险（参考本库 Citadel 接盘分析） | 公开透明引发策略拥挤与管理费率下行，规模扩张后难以维持超高夏普 |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==G-Research 并非单纯依赖算法黑箱的传统对冲基金，而是一台依托「自有资本离岸免税复利（Guernsey/Cayman/Marshall Islands）+ 伦敦非持牌拼图式研发工厂 + 严苛刑事/竞业威慑」构筑起来的非对称套利机器==；然而随着该资本网络向高耗能实体基建（Spartanburg 460 MW 数据中心）与体育消费品牌（Williams F1）外溢，其跨司法管辖区黑箱正在被美国法院取证程序与地方环评诉讼结构性拆解。
-- ==推翻条件==：
-  1. 跨界诉讼与控制权隔离验证：若纽约州上诉法院或泽西岛司法体系最终裁定驳回对 Peter de Putron 的证词传唤与控制权关联认定，确认其对 Dorilton Capital 及 Williams Racing 仅属无管理权被动投资人，且 NorthMark / Valara 在 Spartanburg 的 460 MW 数据中心明确披露全额对外商用托管客户而与 G-Research 无关，则「实体扩张正系统性瓦解其隐身护城河」的判断将被削弱。
-  2. 税务与监管合规重构：若英国 HMRC 或经合组织（OECD）基于转让定价（Transfer Pricing）与经济实质法对 Alastair LLP—Airain Limited—Corbiere Limited 跨境链条做出重大补税调整或强制要求伦敦研究实体按实质投资管理纳入 FCA 全额监管，则其离岸复利与非持牌研究架构的长期可持续性假设将被证伪。
-  3. 人才留存与竞争优势实证：若未来 24 个月内公开法律文件或权威媒体披露 G-Research 资深研究员成规模流向 Citadel、Millennium 或 Quadrature Capital 等多经理/竞品平台且其被迫提高现金即时分成并放弃 5 年递延约束，则「拼图式培养与长周期递延足以低成本锁定长期 Alpha」的核心壁垒将被推翻。
 
 ---
 

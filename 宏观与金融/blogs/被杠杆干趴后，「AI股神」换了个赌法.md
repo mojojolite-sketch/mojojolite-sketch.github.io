@@ -52,12 +52,8 @@ topic_confidence: 0.9241
 - ⚠️ 本工作台推断（上一轮秋季下跌的真实损失力学：Call 切断二次强平，但 SHAZ 正股暴跌贡献主要现金亏损）：在 10 月中旬至 11 月中旬的新一轮 AI 估值压缩中（背景对应本库 [SemiAnalysis 加速器模型下修导读](../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md) 揭示的 2027–2030E 资本开支下调与 [Barclays AI CDS 导读](2008%E5%86%8D%E7%8E%B0%EF%BC%81%E4%B8%80%E6%96%87%E8%AF%BB%E6%87%82%E5%8D%8E%E5%B0%94%E8%A1%97%E6%9C%80%E7%83%AD%E9%97%A8%E4%BA%A4%E6%98%93%EF%BC%9AAI%20CDS.md) 追踪的算力信贷重定价），Situational Awareness 持仓标的普遭重挫：SHAZ 10 月单月暴跌 53%–58%（自季末 \$54–\$55 跌至 \$20–\$25），11 月 16 日公布 Q3 营收仅 \$9.9M（大幅低于预期约 \$26.9M）后再跌 7%–8% 至 \$19–\$22；Nebius Group（NBIS）因算力交付推迟与高达 \$27B/\$40B–\$45B 的资本开支指引在秋季暴跌逾 35%（较 6 月高点 \$299.86 回撤 40%–57% 至 \$105–\$115）；Bloom Energy（BE）自 10 月高点 \$258–\$300 回落约 27%–30%（11 月初低见 \$156，中旬回稳至 \$175–\$192）；SanDisk（SNDK）自季末高点 \$1,700–\$1,887 回调 40%–50% 至 \$820–\$930（11 月 20 日实施 1 拆 8 拆股）。==由于全额权利金 Call 彻底切断了 Margin Debt 强平链条，市场盛传的「二次爆仓」流言在结构上不成立，但 Q4 实际损失依然惨重：若 8,070,950 股 SHAZ 在 10–11 月未实质减持，单只正股按 \$20 计账面价值已由 \$441M 萎缩至约 \$161M（浮亏约 -\$280M），叠加四项 Call 在标的下挫 27%–50% 下的 Delta 与时间价值折损，Q4 二级组合净值回撤大概率达 \$300M–\$420M 量级==。
 - ✅ 本工作台核查（同日 13F 横向对照：Leopold 赌周期高 Beta 期权 vs Druckenmiller 转向近线 HDD 双寡头）：同于 2026-11-16 披露的 [Duquesne Q3 2026 13F 复核](Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md) 显示，Stanley Druckenmiller 在 Q3 果断清仓 SanDisk（-100% / \$79M）与 IREN（-100% / \$4.0M）并削减台积电 94%，转而将筹码重配于供应高度集中的 HAMR 近线机械硬盘双寡头（Seagate 与 Western Digital 合计 \$442.64M，占 13F 9.9%）及 \$129M 黄金矿商对冲。两位顶流基金经理在存储与 AI 基建退潮期的分化证明，Leopold 在 Q3 虽改写了风控工具，却仍停留在高贝塔单边多头贝塔押注上。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Situational Awareness LP 在 2026 年 7 月的实质溃败源于 Q2 撤除 \$8.46B 半导体 Put 护盾并叠加高倍 Margin Debt 豪赌强周期存储正股，而非单纯的赛道看错；Q3 转用 \$1.045B 全额权利金 Call 确已消除「融资追保二次爆仓」的流动性死亡螺旋，但被动锁仓 21.1% 流通股的 SharonAI（SHAZ）正股暴跌（-60%+）与高 Beta 期权在秋季下挫中的权利金损耗，仍使该基金在 2026 Q4 承受了重创。
-- ==推翻条件==：① 后续 SEC Schedule 13D/A 或 Q4 13F-HR 显示 Situational Awareness 在 2026 年 10 月中旬暴跌前已大额减持或通过大宗协议转让退出 8,070,950 股 SHAZ，且 BE/NBIS/SNDK/DRAM 看涨期权于 10 月初高位提前止盈平仓。
-- ==推翻条件==：② 基金致投资者信或经审计年报披露 2026 Q4 期间美股 Call 实际支付权利金占总基金权益不足 5%，且同期 Anthropic IPO 挂牌（NASDAQ: ANT）与非美直持资产（如存储本土现货多头或宏观利率头寸）带来的净值增值完全覆盖了二级公开持仓的秋季回撤。
-- ==推翻条件==：③ SEC 披露或主经纪商诉讼/监管文件证实 Situational Awareness 在 2026 年 9–11 月期间仍通过掉期（TRS）或保证金账户重启了高倍融资杠杆并触发新一轮强平清算。
 
 ---
 

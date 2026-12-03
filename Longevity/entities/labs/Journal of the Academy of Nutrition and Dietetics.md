@@ -11,7 +11,7 @@
 
 ### [@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)
 
-2026-11-06 · 来源：飞鱼Fly (@ichardrv on X) · PubMed (Gärtner 1997 / Fielding 2005 / Johnson 2012) · 状态：有来源缺口
+2026-11-06 · 来源：飞鱼Fly (@ichardrv) · X 原创长帖 · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md) · [微信原件](../../../../raw/5ac441f8d91bb20f36dab171fb95f9cb720fcfe58ffc063571239e9cf0d1b21f) · 固定版本 `digest-material-5ac441f8d91bb20f36dab171fb95f9cb720fcfe58ffc063571239e9cf0d1b21f@1`
 

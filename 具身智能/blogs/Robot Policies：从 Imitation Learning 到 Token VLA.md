@@ -88,12 +88,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 - ⚠️ 高层 Agentic Framework vs 底层直接控制（本工作台核查）：讲义末尾严格区分了两种基础模型范式——其一是高层 Planner 模式（如实验室演示用 GPT-5 或 GPT-5.4 调度多机器人技能 Skills 协同，PPT 另附 Google DeepMind 于 2026-07-30 发布的 Gemini Robotics 2 作为 Planner 案例），仅在 0.1–4 Hz 拆解任务并调度底层 Skill Policy；其二是让前沿模型直读图像与关节角直接输出动作，讲义中抓取演示视频虽经加速仍耗时数分钟且 API 成本高昂。本工作台推断，结合物理控制频谱（关节伺服 200–1,000 Hz、端侧策略 5–50 Hz），纯文本/多阶段离散自回归 Token VLA 的工程归宿正在快速分化：低频空间推演与故障回退上移至 S2 Planner，而 S1 实时动作生成已被 OpenVLA-OFT 连续回归头或 FAST+ / Flow-Matching 动作专家全面接管。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==标准离散 Token VLA（逐帧 256-Bin 自回归预测单步动作）作为过渡范式已经触及频率墙与精度天花板，具身策略的工程收敛态是「高层 S2 语义/空间 Trace 规划 + 中层高频压缩动作词表（FAST）或并行连续动作块头（OpenVLA-OFT / Flow-Matching）+ 底层阻抗/力控伺服」的三段式解耦==；Action Chunking 的不可替代性不在推理加速，而在把高维时序控制压缩为可控决策步长以抑制误差累积。
-- ==推翻条件==：
-  1. 若未来 12 个月内在主流 50 Hz 高频灵巧操作基准（如 ALOHA 双臂叠衣、插线或 LIBERO 长程套件）上，出现不依赖并行连续 Action Head 或扩散/流匹配专家、仅靠单模型端到端离散自回归 Token 解码即在端侧边缘芯片稳定跑满 >= 30 Hz 闭环且成功率超越 OpenVLA-OFT（97.1%）与 π0.5 的工作，则本文对离散 Token VLA 触及频率与精度天花板的判断被推翻。
-  2. 若大规模对比消融实验证明在相同真机遥操作数据量与 20 Hz 以上控制频率下，单步自回归策略（Chunk=1）叠加高速闭环重观测在长程接触任务上的成功率显著高于 Action Chunking（Chunk>=8 + Temporal Ensembling）且不引入高频抖动与误差累积，则本文关于 Action Chunking 抑制误差累积不可替代的判断被推翻。
 
 ---
 

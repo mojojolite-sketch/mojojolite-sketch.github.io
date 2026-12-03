@@ -55,12 +55,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 - ⚠️ 路线张力归纳（本工作台推断）：与 [UMI-Live 开源夹爪](%E4%BB%8E%E9%9B%B6%E4%BB%B6%E7%BB%84%E8%A3%85%E3%80%81%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E5%88%B0%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%EF%BC%8CUMI-Live%E5%85%A8%E6%B5%81%E7%A8%8B%E5%BC%80%E6%BA%90%EF%BD%9C%E5%8F%AF%E5%8A%A0%E8%A3%85%E8%A7%A6%E8%A7%89.md) 仅解决桌面刚性双臂不同，Pixel-UMI 与 [Ropedia Xperience 2](Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md) 共同押注「先重建环境几何再重定向全身轨迹」；但相比 Ropedia 为追求跨本体通用性而付出清场+手持扫描的双趟高摩擦（131 小时录制中厨房残缺率高达 81.6%），Pixel-UMI 选择牺牲跨本体泛化、将穿戴传感器与低于 \$15,000 的 Pixel 轮式平台高度耦合，换取更高的端到端实机策略成功率；而与 [Maxinsights 第一视角管线](Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md) 相比，Pixel-UMI 更像是一套精密的「小样本全身控制校准器」，尚待在百万小时级异构家庭场景下验证其 REAM 掩码外推极限。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Pixel-UMI（arXiv:2611.03647）的真正工程价值不在于提出全自动无遥操的全身学习模型，而在于诚实拆解了「人类示范落地全身移动操作」的三道现实门坎——必须用 EAR 补齐三维碰撞约束、用 REAM 屏蔽人机运动学导致的视角失真、并用在线 DAgger 兜底富接触交互；该管线在高度共设计的 Pixel（<\$15,000）平台上跑出 87.0% 任务进度，但其商业复用前提是下游机器人必须接受类似的视觉与夹爪同构硬件约束。
-- ==推翻条件==：
-  1. 零 DAgger 跨本体迁移突破：若后续研究在同等 5 类全身移动操作基准上，完全去掉在线真机 DAgger 人类纠偏与硬件同构夹爪约束，仅凭纯人类第一视角视频与 REAM/EAR 重定向即达到 >=85% 任务进度（较 Pixel-UMI 当前 87.0% 落差 <=2 个百分点），则「富接触必须依赖真机在环 DAgger」的边界将被推翻。
-  2. DAgger 边际成本逼近纯遥操：若完整开源代码与论文复现显示，Pixel-UMI 为把平均进度推升至 87.0% 所需的在线 DAgger 人类纠偏与离线三维重建人工清理总工时，超过直接用真机全身遥操采集同等性能策略所需工时的 70%，则「传感器人类示范大幅提升全身数据采集效率」的核心经济性命题将被证伪。
 
 ---
 

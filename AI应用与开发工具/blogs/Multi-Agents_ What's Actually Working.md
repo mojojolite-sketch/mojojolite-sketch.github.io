@@ -57,12 +57,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 | API 原生执行器 + 顾问分层工具 | Anthropic (Claude Advisor Tool / Agent Teams) | 单次请求内由 Sonnet/Haiku 主动调用 Opus 顾问共享策划（400–700 Token） | ✅ SWE-bench Multilingual +2.7 pct、降本 11.9%；⚠️ 16 并发全自动写编译器需 20,000 美元高成本且依赖硬性测试集 |
 | Planners-Workers 无锁并发写入 | Cursor (Anysphere) | 放弃早期的互斥锁与乐观并发（20 代理吞吐跌至 2–3 个），改由 Planners 派单、Workers 集中推进 | ✅ 1 周写出 >100 万行代码浏览器与 266K/-193K 行框架迁移；⚠️ 仅凭 CI 与测试驱动，仍需后期大量人工 Review |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：多 Agent 工程在 2026 年的真实收敛点在于把「隔离上下文的验证循环（Devin Review）」与「单请求/MCP 内部的跨智囊升级（Smart Friend / Advisor）」做成低耦合协作层，同时将代码写入主干锁在单线程路径上；决定 Cognition 能否守住技术护城河的关键，在于其专有 SWE 模型能否通过强化学习学会精确校准求助时机并维持低延迟高并发。
-- ==推翻条件==：
-  1. 截至 2027-06-30，若独立评测显示 Anthropic 原生 `advisor` 工具或 OpenAI 同类内置分级路由在 Windsurf / 企业真实仓库上的任务通过率与成本效率持平或反超 Cognition Devin Fusion（当前基准成本每任务 1.35 美元），且 SWE-1.x 系列在 SWE-Bench Pro 上未拉开代差，则 Cognition 自建多模型路由层的护城河将被证伪。
-  2. 截至 2027-06-30，若 Cursor Planners-Workers 或无中心代理群落在真实生产企业多 PR 交付中的人工返工率降到与单线程 Manager-Devin 持平（返工/回滚率差异 < 5 个百分点）且平均交付周期缩短 >= 40%，则「必须维持单线程写入主干」的架构约束将被推翻。
 
 ---
 

@@ -68,12 +68,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - ⚠️ UVE「FSD / Robotaxi / Optimus 三端共享」的具身迁移边界（本工作台推断）：对比本工作台具身智能已有研究（[GR00T 2](GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md)、[Where Physical AI Is Heading](Where%20Physical%20AI%20Is%20Heading.md) 与 [Robot Policies：从 Imitation Learning 到 Token VLA](Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)），UVE 依托百万级互联网视频学到跨本体空间语义表征，能够像 Ashok 展示的 Neural World Simulator 一样迁移至 Optimus 导航；但汽车端到端模型仅输出转向与加减速 2 维控制 Token，而人形灵巧操作受制于单目人手追踪 25–31 mm 误差、1–14 mm 指尖重定向误差与 1–10 ms 刚性接触力控盲区。==共享前端 UVE 视觉编码器只能统一“看见世界”的语义底座，远不代表 FSD 驾驶策略权重能零成本解决 Optimus 手部接触操作问题==。
 - ⚠️ 生成式视觉“脑补”在车端 UI 与驾驶决策间的隔离前提（本工作台推断）：Reality View 仅消耗 1/2 颗 AI4 TRIP 引擎，把原本 3B 驾驶网络前端特征分叉给用户可视化（含点击导航、路线箭头等交互）。只要 1B 扩散生成器严格停留在下游 UI 展示分支（只读 UVE 特征，不反向喂给 3B 驾驶决策头），生成的“视觉幻觉”（例如把被大货车挡住的路段脑补为空旷路面）就不会直接污染刹车与转向控制；一旦未来为了节省算力或做像素级世界模型规划而让生成画面反哺控制决策，缺少严格物理与几何约束的 Perceptual Realism 将直接放大长尾安全风险。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==Tesla FSD v15（2026.38.6.11）的工程分水岭不在“车机画面像 GTA”，而在用共享 Universal Vision Encoder（UVE）把感知主干与下游分支解耦——3B 动作模型负责物理驾驶、1B 条件均值流扩散模型以 1/2 颗 AI4 TRIP 引擎在 18 Hz 节拍下分 4 周期流式合成 Reality View 视频块==；`@David_yc607` 的长文敏锐抓住了 Generative 3DGS、Neural World Simulator 与 Reality View 的职责边界，但车端当前落地的并非 2025 年展示的显式 3DGS，而是隐特征条件视频生成，且跨向 Optimus 仍受制于连续力控而非纯视觉表征。
-- ==推翻条件==：
-  1. 若 Tesla 工程师公开披露或固件逆向证实 FSD v15.0.1（2026.38.6.11）车端 Reality View 在 1B 扩散去噪前仍先显式重构三维 Gaussian 椭球场并执行 Splatting 栅格化，而非由 UVE 特征直接条件生成 8 帧 @ 36 fps 屏幕像素视频块，则本文关于“Reality View 属于条件视频生成而非 3DGS 显式渲染”的判断被推翻。
-  2. 若 Tesla 在 2027 年上半年披露的 Optimus 灵巧手工业工位部署数据证明，仅靠与 FSD 共享同一套互联网视频预训练 UVE 视觉编码器加少量遥操微调（无需额外毫秒级触觉/力控传感器与物理接触专项模型），即可在紧密装配或线束插接任务中跑通 >=95% 连续良率且无 1–10 ms 接触过载损伤，则本文关于“UVE 共享视觉表征无法直接跨越手部力控瓶颈”的判断被推翻。
 
 ---
 

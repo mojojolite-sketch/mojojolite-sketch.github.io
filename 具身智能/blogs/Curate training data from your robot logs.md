@@ -47,10 +47,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 - 对应具身智能主线 T2（真机数据密度与 2.18 TB Manifest 瓶颈）与 T3（流程代码护栏 × 独立物理验证器）：与 [LeRobot 3 / RLDS 对比](../../具身智能/blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md) 相比，Foxglove Datasets 试图用「原位 MCAP + 版本化时间切片指针 + PyTorch/Ray 直读适配器」消除真机采集（MCAP）与模型训练（Parquet/WebDataset）之间的全量 ETL 割裂；而在质检层，其「User Script 算物理阈值 + 多模态 Agent 看图复核（排除 17/38 薄物误报）」的架构，正对应 T3 主线中「确定性规则过滤 × 独立多视角 Verifier」的工程落地样本。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：具身数据基建的核心竞争正从「谁能存更多视频」转向「谁能低成本从混杂真机日志中筛出高纯度失败样本并锁定模型-数据版本血缘」；Foxglove 用零拷贝 Datasets 接通训练端、用脚本加视觉复核的 Automations 接通清洗端，是当前少数打通采集到微调闭环的工具链。
-- ==推翻条件==：① 在大规模多机分布式 VLA 预训练场景（单 Epoch 千万级 Episode）下，按时间指针流式直读 MCAP 并在线 JPEG 解码的吞吐显著劣于预分片定长 GOP AV1 或顺序读取的 WebDataset/LeRobot 3，迫使客户仍必须离线重编码导出；② 开源社区（如 LeRobot + Rerun + 开源数据目录工具）在 12 个月内补齐零拷贝版本化切片与自动化质量审计能力，导致团队不愿为 Foxglove Cloud/BYOS 的 Episode 计量与企业席位付费。
 
 ---
 

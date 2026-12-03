@@ -67,16 +67,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | [Human Data EP06—Mocap+Video：GAE](Human%20Data%20EP06%E2%80%94Mocap%2BVideo%EF%BC%9AGAE.md) | 万小时级动捕 + 视频多模态融合 | 实时人体遥操作延迟预测接口 | 通用单一大模型（MoE） | 852M 参数面向实时通用追踪，牺牲机载轻量性与极简 IMU 部署假设 |
 | [专访罗正宜：关于SONIC全身控制框架的访谈](%E4%B8%93%E8%AE%BF%E7%BD%97%E6%AD%A3%E5%AE%9C%EF%BC%9A%E5%85%B3%E4%BA%8ESONIC%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BF%E8%B0%88.md) | 611–700 小时高精光学动捕 | 本体 + VR/VLA 多接口统一空间 | 42M 参数单一基础模型 | 兼顾通用自然追踪与 99.2% 真机完成率，但未如 HuB 主攻静态极限平衡保持 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.1 · Figure 1: Extreme Balance Tasks. HuB enables humanoids to perform extreme quasi-stati…](assets/auto_pdf_91c9fed0_fig1.png)
 
 ![原论文 p.4 · Figure 2: HuB Overview. To tackle the challenges of extreme balance tasks on humanoid…](assets/auto_pdf_91c9fed0_fig2.png)
 
 - ==观点==：HuB 验证了“在没有高精度动捕设备条件下，通过质心投影约束、地面锚定清洗和耦合 OU-IMU 噪声塑形，依然可以把单目固定机位视频转译为超越传统追踪器的高稳态真机平衡策略”；但这类物理重整链路属于面向单一准静态技能的数据精炼插件，无法替代大规模动捕库充当通用运动基础模型的底座。
-- ==推翻条件==：
-  1. ① 若后续单模型版本能在无任何外部动作捕捉数据补充的前提下，仅依靠互联网单目视频库同时掌握 >= 50 种含高动态跳跃、滚翻与连续单腿平衡转换的技能并由同一套策略参数在 Unitree G1 上实现 90%+ 真机零复位切换，则“单动作特化天花板”判断被推翻。
-  2. ② 若在工业实测中去掉独立外部 VIO 后，无里程计局部追踪策略在连续 10 分钟以上随机动态行走—单腿静态切换任务中仍出现高于 20% 的累积旋转倾覆，则 HuB 在长时间域上必须重新接回前向位置估计模块。
 
 ---
 

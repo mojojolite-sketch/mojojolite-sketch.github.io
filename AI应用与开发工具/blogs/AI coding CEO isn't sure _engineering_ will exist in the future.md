@@ -59,10 +59,8 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 - 纵向对比库内已深度建档的 [Cognition](../entities/companies/Cognition.md)：Cognition 2026-09 E 轮融逾 \$2B、估值 \$48B（并传以 \$75B 洽谈新一轮）、自报年化收入运行率破 \$1B，走「垂直整合自研后训练 + 专用算力供应链」路线（基于 Kimi K2.7/K3 纯 RL 微调出 SWE-1.7 / SWE-2.1，深度绑定 CoreWeave Vera Rubin 集群与 Cerebras 晶圆级超低延迟推理，并以 Devin Fusion 的 Lead+Sidekick 模式控本 60%、年烧钱约 \$800M、剔除训练成本后企业毛利率近 50%）。
 - Factory（\$5B 估值，仅为 Cognition 约 1/10）避开万亿参数集群重资产，切入「模型中立控制面 + 私有/气隙部署 + Agent Readiness 治理」赛道，以极轻资本撬动银行、芯片与国防合规大客。两者真正对决点并非短时多模路由省出的 20%–43% Token 账单，而是两点：① 当 Anthropic（Claude Code / Ship）、OpenAI（Codex）原生底座代理直接内嵌持久化沙盒与自动化 PR 审查时，无独立基模的 Factory 能否守住企业工作流调度权；② 在团队年内扩编 10 倍至 300 人且前 Snowflake CRO 倒戈后，Factory 的大企业直接销售转化速度能否跟上 50–100 倍估值隐含的 ARR 爬坡斜率。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Matan Grinberg 在 50 分钟访谈中把 Factory 的押注清晰绑定在「多模型长期并存 + 无需补贴自研算力即可正毛利」之上，但结合其年内扩编 10 倍 GTM 人力与次日 Chris Degnan 倒戈事件，Factory 面对原厂 CLI 与 Cognition（\$48B）时的真实壁垒并非模型价差路由（易被 Prompt Cache 击穿与基模降价侵蚀），而是气隙企业合规部署、Droid Computers 持久化状态沙盒与企业大客 GTM 组织能力。
-- ==推翻条件==：① 未来 12 个月内，Frontier 基础模型原厂 CLI/Cloud Agent 在企业私有合规仓库的端到端合并通过率与审计安全能力追平独立编排层，或某单一基模形成显著代差优势，导致 Factory 客户续费率跌破 90% 或大客转向直连原厂平台；② 因 Prompt Cache 失配与多模型转包透传毛利压缩，Factory 在下轮审计或融资披露中实际净毛利率低于 35% 或 ARR 显著低于 \$100M，无法支撑 \$5B 估值；③ Chris Degnan 转投 Cognition 带动多家原 Snowflake 体系大企业采购倒向 Devin，令 Factory 2027 年新增 Fortune 500 净签单及伦敦/悉尼/东京扩张投入产出比明显恶化。
 
 ---
 

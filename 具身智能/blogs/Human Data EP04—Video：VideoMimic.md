@@ -67,16 +67,13 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | [SuperMimic](SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md) | 跨本体仿真状态与运动库 | 单个可微物理世界模型梯度回传 | 视任务接入物理边界 | CoRL 2026 同源演进路线，将 RL 采样算力压低千倍以上 |
 | [HoloMotion-1 Technical Report](HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md) | 大规模 Hybrid Video + MoCap | 通用运动基础模型（MoE/多阶段追踪） | 可扩展多地形接口 | 用大规模混合动捕解决纯视频的运动学噪声与泛化失真 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.1 · Figure 1: VIDEOMIMIC is a real-to-sim-to-real pipeline that converts monocular videos…](assets/auto_pdf_d7929487_fig1.png)
 
 ![原论文 p.3 · Figure 2: VideoMimic Real-to-Sim. A casually captured phone video provides the only i…](assets/auto_pdf_d7929487_fig2.png)
 
 - ==观点==：单目消费级视频在人形机器人全身运控中的真实角色，是“环境语义与拓扑接触关系的低成本索引器”，而不能直接替代动捕成为高精度关节动力学真源；短期内工业界仍会沿“少量高质量 MoCap 建立本体动力学下限 + 局部深度/视频重建提供场景约束”的混合结构推进。
-- ==推翻条件==：
-  1. ① 若未来 18 个月内出现不依赖任何 MoCap 预训练阶段（去掉 MPT 后），仅凭开放互联网 RGB 视频（>10,000 段零筛选实拍）端到端训练的人形上下楼梯与坐立策略，且真机跨 5 类非结构化室内外地形零样本连续成功 50 次以上（成功率 >= 90%、无碎步保护跳），则“视频无法脱离 MoCap 底层基底”的判断被推翻。
-  2. ② 若在纯端到端视觉（无 Fast-lio2 建图与外置激光雷达）条件下，单目帧率级 4D 前馈几何模型的单步时延降至 10 ms 以下且真机台阶边缘误差稳定小于 1 cm，则基于高度图中继与显式点云网格重建的两阶段管线将被证实为过渡方案。
 
 ---
 

@@ -51,13 +51,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 结合本库既有本体档案，Sam Padilla 与 Peter Toth 联合创立的去中心化具身数采公司 Eidon AI 在运行两年（获 Framework Ventures 领投 \$3.5M）后停摆开源 1,270+ 小时数据并发表复盘，随后 Sam Padilla 联合创立 By Crux。本工作台推断：在 `sampadilla.me` 上，Sam Padilla 将 Montaj（AI 视频剪辑 CLI）与 By Crux 机器人数据图谱并列为应用 AI 产品线，显示出同一条工程方法论的跨场景迁移——放弃让模型端到端黑盒吞吐复杂多模态工程状态，转为由确定性程序骨架（`project.json` 三态机、120 帧缓存隔离、亚像素与告警测试门禁）承接高脆弱渲染状态，让通用 Coding Agent 只负责高层工具编排。对比同类开源视频工程方案 Remotion（偏向 React 开发者手写代码驱动）或云端封闭剪辑 Agent，Montaj 用「CLI + 本地 Puppeteer/ffmpeg 引擎 + SSE 人机共审」切入，核心瓶颈在于本地 8-bit `perspective` 编码 2.4x 算力开销与复杂 3D 场景在消费级 Mac 上的内存上限控制。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Montaj 2026-11-27 的四项渲染提交标志着 Agent 原生视频工具从「拼装生成模型 API」进入「确定性渲染管线工程化」深水区——通过将 3D 分块缓存与后置镜头时域滤波解耦、用 `perspective` 亚像素插值消除帧抖、用 `stage-warnings.js` 封堵 fail-open 静默降级，把原本容易在 headless Chrome 渲染中失控的视觉瑕疵转化为可自动化回归验证的工程指标。
-- ==推翻条件==：
-  1. 端到端渲染性能与 HDR 兼容性受阻：后续版本未能解决 8-bit `perspective` 导致 HDR/10-bit 退回整像素抖动以及移动素材 2.4x 编码延迟问题，使复杂 1080p/4K 多轨 3D 项目在本地 Mac 渲染耗时超过用户可接受交互阈值，迫使架构放弃本地 ffmpeg 合成而转向云端 GPU 渲染或原生 Metal/Vulkan 管线。
-  2. Agent 编排采用率证伪：发布后 6 个月内 GitHub 社区围绕 Montaj Skills 与自定义 Steps 的外部贡献停滞（如 stars 长期停留在 100 以下且缺乏第三方工作流复用），表明外部开发者与创作者仍更倾向直接在封闭商业剪辑界面或通用 Python/ffmpeg 脚本中工作，CLIP 模式未能形成网络效应。
-  3. 商用路线切换导致开源空心化：若 By Crux 将核心 3D 渲染与多模型编排能力闭源至 `montaj.ag` 付费桌面端或云端服务，使 GitHub 开源仓库停止同步主干工程改进，则本仓库的开源基础设施参考价值将被大幅削弱。
 
 ---
 

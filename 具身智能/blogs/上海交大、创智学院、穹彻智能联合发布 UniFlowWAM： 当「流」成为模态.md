@@ -62,16 +62,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | OpenWAM-α（arXiv:2609.07398） | 视频与动作双分支协同生成，无显式 3D 场景流模态 | 无需深度/抽流 | 大规模开源模块化 WAM 预训练 | RoboCasa-GR1 达 60.5%、LIBERO 99.3%，但 LIBERO-Plus 跌至 69.2%（视角扰动仅 33.8%） |
 | NVIDIA GR00T 2（2026-11） | 像素级未来视频与动作联合流匹配（无显式 3D 点流分支） | 无需深度/抽流 | 402,730h 人类视频 + 23,500h 遥操作 + 10,184h UMI | 跨本体 X-Adapt 与机载 124 ms 极强；像素压缩后同样缺失直接力触感知 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.2 · Figure 1. UniFlowWAM overview: UniFlowWAM couples visual features, scene-level 3D flo…](assets/auto_pdf_40c92157_fig1.png)
 
 ![原论文 p.4 · Figure 2. Network architecture. Actions, scene-level 3D flow, and future visual featu…](assets/auto_pdf_40c92157_fig2.png)
 
 - ==观点==：==UniFlowWAM 证明了「将 4D 场景流作为独立但部署可旁路的内部训练模态」是一条高性价比的几何正则路径：仅凭 1,200 小时纯单目 RGB 提取的 3D 流中训，就能把自由空间抓放与视角抗扰动性能显著推高（LIBERO-Plus 87.7%、ALOHA 87.0%），且不增加推理延迟==；但纯运动学位移流天然失明于接触力、摩擦与形变物理，在未接入触觉或力矩模态前，其优势上限仍被锁定在「空间轨迹引导」而非「工业紧配合装配」。
-- ==推翻条件==：
-  1. ① 3 万小时全量预训练消融失效：若后续将 3D 流联合预训练规模从 1,200 小时扩展至与 EI-30k 对等的 3 万小时以上时，在不引入额外流分支的情况下，单纯依靠更大规模多视角视频预测（如 OpenWAM-α 或 GR00T 2 路线）配合简单视角增强即可将 LIBERO-Plus 视角扰动提至 >=95% 且机器人初态保持 >=80%，则显式 4D 场景流模态的长期存在必要性将被削弱。
-  2. ② 多任务统一真机微调与接触任务受阻：若第三方在 ALOHA 或更高自由度灵巧手上测试单权重多任务联合微调（非每任务 50 条单独微调），或在插拔/拧盖/扣合等富接触任务上发现 UniFlowWAM 表现不及仅含视触觉输入的纯 VLA 基线 15 个百分点以上，则证明纯运动学 3D 流无法承载接触密集型工业落地。
 
 ---
 

@@ -62,12 +62,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 2. 中性 CLI 调度器 vs 封闭 IDE/模型垂直整合
    - DHH 在 2026-01 对 Cursor / GitHub Copilot 行内补全表达疏离后，重度转向 OpenCode 类终端多模型切换底座，并将「多 Harness 无偏好并存」写入 Omarchy 产品宪法。这解释了为何多模型路由商（OpenRouter、OrcaRouter、Fireworks）与代码审查工具（Greptile）愿意集中赞助 Omarchy：当操作系统的第一公民是命令行与文件系统而非某一封闭 IDE，模型层本身就必须持续在性价比与延迟（如 Kimi K fast mode、Meta Muse Spark）上竞争，而难以靠前端编辑器入口锁定开发者。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==DHH 与 Omarchy 揭示的并非“个人单靠 AI 就能普遍取代大型工程团队”，而是桌面操作系统层正在发生控制权反转——Linux 的纯文本配置与 CLI 透明度使其天然成为最强的本地 Agent Harness，在前沿模型实验室（Meta/OpenAI/SpaceXSI/Alibaba）与云基础设施商（Cloudflare/DigitalOcean）的 Token 与现金联合输血下，Omarchy 正迅速演变为多模型 Coding CLI 的中立分发入口==；但这一路径能否真正蚕食 macOS 核心开发者份额，取决于其能否在不引入桌面级安全灾难与碎片化崩溃的前提下解决「高可变配置系统的稳定维护与 Apple Silicon 全系驱动闭环」。
-- ==推翻条件==：
-  1. 若截至 2027-Q3，Omarchy 在 GitHub 与 1Password 公开遥测中未能在 M4/M5/M6 Apple Silicon Mac 上实现 GPU/电源管理/无线驱动的稳定商业级可用，且 1Password Linux 发行版排位跌出前 3 或月度新增活跃桌面节点连续两季度下滑超 25%，则「AI 代理消除桌面迁移摩擦、Linux 桌面迎来超越 macOS 的结构性窗口」命题将被证伪。
-  2. 若截至 2027-06-30，Omarchy 生态因「代理自动改写系统配置 + 社区插件/第三方 CLI 开放生态」爆发严重桌面级远程执行或本地凭据窃取供应链漏洞（导致 Omacom Foundation 紧急引入类似 macOS Gatekeeper 的强签名与沙盒权限拦截），同时主要 Token 赞助方（Meta/SpaceXSI/OpenAI）缩减免费额度转向封闭自家桌面/IDE 客户端（如 Muse Code 或 Codex 独立桌面端）排他绑定，则「可塑开放桌面保持中立且零摩擦碾压封闭系统」的核心机制前提将被推翻。
 
 ---
 

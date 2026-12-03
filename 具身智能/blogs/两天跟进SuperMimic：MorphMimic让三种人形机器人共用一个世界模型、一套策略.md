@@ -66,16 +66,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | 模块化专口 + 共享时序主干 | X-WBC（arXiv:2609.15213，CoRL 2026） | 共享时序主干，保留机器人专属指令编码器、本体编码器与动作解码器 | 机器人专属编解码适配器桥接共享潜令牌 | 添加全新机型仍需维护并训练独立的输入输出头部权重 |
 | 预训练追踪器局部微调 | Any2Any（arXiv:2605.23733） | 运动学对齐后仅微调对动力学敏感的策略局部模块 | 冻结大部分基础追踪网络参数 | 面向单源向目标迁移适配，并非单一权重同步控制多机 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.1 · Figure 1. One world model and one policy shared across humanoids. Full- motion latent…](assets/auto_pdf_99cf9ef3_fig1.png)
 
 ![原论文 p.2 · Figure 2. Shared policy and command interfaces. Robot-specific normalizers feed a sha…](assets/auto_pdf_99cf9ef3_fig2.png)
 
 - ==观点==：==MorphMimic 的真正贡献不在单次训练省算力（16.3 GPU-h 反较三套独立专模多耗 17%），而在于实证「只要用规范关节槽 + 125 维驱动几何描述符 + 共同重定向帧潜对齐，3 个不同重量与 IMU 位置的人形平台就能共用 99.9% 存活率的同一个可微世界模型与同一套策略权重」==；但未做未见第四机型的留出测试、且缺乏 X2 Ultra 与 Booster T2 的真机实跑，使其目前仍是「多机共训共享」而非「免重训即插即用通用人形控制器」。
-- ==推翻条件==：
-  1. ① 第 4 种未见机型零样本迁移失败：若独立复现将 MorphMimic 权重在 G1/X2/T2 上训练完成后，仅填入第四款未见人形机器人（如 Fourier GR-2 或宇树 H1）的关节映射与 125 维描述符而不微调世界模型与解码器，真机或仿真全动作存活率低于 50%（与单机 G1 跨 T2 同样崩塌），且重训微调耗时超过从零单机训练（~5 GPU-h）的 60%，则「新本体低成本直接复用共享权重」的价值主张将被推翻。
-  2. ② X2 Ultra 与 Booster T2 真机 Sim-to-Real 鸿沟放大：若在后续补齐的 AgiBot X2 Ultra 与 Booster T2 真机测试中，统一策略在实体电机饱和或躯干 IMU 高频振动下的站立/舞蹈跟踪成功率大幅落后于各机型专用控制器 15 个百分点以上，则说明共享世界模型在跨实体非理想机械间隙上存在隐性折损。
 
 ---
 

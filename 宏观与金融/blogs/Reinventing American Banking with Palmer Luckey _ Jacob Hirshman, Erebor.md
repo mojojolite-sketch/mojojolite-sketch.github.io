@@ -48,12 +48,8 @@ topic_confidence: 0.9139
 - 跨主体与同业对照：本导读衔接工作台 [Erebor 档案](../entities/companies/Erebor.md)、[Palmer Luckey 档案](../entities/people/Palmer%20Luckey.md)、[Jacob Hirshman 档案](../entities/people/Jacob%20Hirshman.md)、[David Senra 档案](../entities/people/David%20Senra.md) 与 [Founders Podcast 档案](../entities/labs/Founders%20Podcast.md)。对比 Chase Manhattan / J.P. Morgan（World War II 后积淀的万亿级实体网点与全美超 10% 资产份额），Erebor 以无历史技术债的 API-first 自研核心切入防务重资产、AI 算力与合规虚拟货币托管客群；对比依赖合作银行吸储发卡的纯软件 fintech（如早期借助 B2B SaaS 外包核心层），全牌照国民银行可直接捕获存款利差与联储主账户通道，但须承受前三年 12% 一级杠杆率对 ROE 的结构性稀释。
 - 本工作台推断：Erebor 能否真正复刻产业银行家在工业化周期中的枢纽地位，取决于两项硬财务检验——其一，在维持 50% 存贷比与 12% 杠杆率约束下，能否依靠低息企业活期沉淀存款（含海外合作 USD 账户）与托管/结算非息手续费覆盖自研工程与合规团队开支；其二，其重点服务的 AI 硬件、防务与加密客户在宏观紧缩时存在高度同向流动性抽血风险，跨周期存款留存率尚待真实信贷周期压力测试。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Erebor 趁 2025 年美国 OCC 重启新设银行牌照窗口抢先拿下无控股公司国民银行全牌照，并以「12% 强监管杠杆率 + 50% 内部存贷比上限 + 链上托管附随持币权 + 自研 API-first 核心」重建了后 SVB 时代的硬科技专业银行基础设施，但高资本冗余约束决定了其短期盈利高度依赖非息手续费与低成本活期存款沉淀，长期 ROE 存在被监管流动性铁箍压低的结构性上限。
-- ==推翻条件==：
-  ① 截至 2027-06-30，若美国联邦金融机构检查委员会（FFIEC）连续两个季度 Call Report 显示 Erebor 资产回报率（ROA）低于 0.6% 或净息差（NIM）受高息揽储挤压跌破 2.2%，同时非息收入占总营收比低于 15%，则其「以高安全垫换取极低存款成本并维持高盈利」的单位经济模型将被证伪。
-  ② 若至 2027-12-31，OCC 或 FDIC 对 Erebor 出具公开监管整改令（Consent Order）或因 BSA/AML 与拉美跨境美元合作通道合规瑕疵限制其存款扩张，则其「合规护城河支撑防务与跨境美元扩张」的核心假设将被推翻。
 
 ---
 

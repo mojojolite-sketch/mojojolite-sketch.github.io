@@ -61,16 +61,13 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | [Human Data EP04—Video：VideoMimic](Human%20Data%20EP04%E2%80%94Video%EF%BC%9AVideoMimic.md) | 123 段自拍 RGB 视频 + 10 段 LaFAN | MonST3R + 4 阶段 PPO + 11×11 高度图 | 依托 Fast-lio2 实现上下楼梯与坐站迁移，无百次定量成功率表 | 具备 SONIC 所欠缺的三维地形上下文感知，但真机步态高频抖动严重 |
 | [Weave](Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md) | 人机物体交互（HOI）专项数据 | 全身移动抓取 + 灵巧操作一体化策略 | 强化近身交互力控与物体协同 | 补齐了纯数字人动捕库中缺乏真实重物推拉、弯腰搬运接触反馈的盲区 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.2 · Figure 1: SONIC enables diverse humanoid tasks through a universal control policy tha…](assets/auto_pdf_78635547_fig1.png)
 
 ![原论文 p.4 · Figure 2: Scaling and benchmarking of SONIC for universal motion tracking. (A to C) E…](assets/auto_pdf_78635547_fig2.png)
 
 - ==观点==：SONIC 用 42M 参数 MLP 证明了在人形全身下肢稳态与常用上半身协调空间内，瓶颈并不在网络规模，而在高清洁度动捕清洗（611 小时）、离线数据重定向与 FSQ 紧凑潜空间对 VLA 动作空间的离散压缩与接口解耦；但“仅靠平地动作资产即可一统通用移动操作”的窗口正在关闭，下一代基础模型必须解决外置视觉地形（如爬梯、绕障、地面滑移材质）与通用 VLA 语言/VR 控制接口之间的兼容矛盾。
-- ==推翻条件==：
-  1. ① 若 NVIDIA GEAR Lab 或同行在不放弃既有 1–2 ms 机载速度与 FSQ 接口的前提下，于同一套单一 42M–100M 级控制器内接入深度/激光局部感知后，在真机复杂楼梯+杂物地面上同时维持 >= 98% 平地运动追踪率与 >= 95% 的 VLA 桌面抓取均值（苹果/罐子等操作任务不跌反升），则“通用稳定器与感知跑酷特化框架存在接口互斥”的判断被推翻。
-  2. ② 若更大规模纯单目视频+可微物理微调（类似 [SuperMimic](SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md) 路线）能在 1 年内不借助数字人商业光学动捕库（0 小时内部 700h 商业资产）、在 Unitree G1 等量产机上实现同等 25 mm 级真机跟踪精度和 99%+ 完成率，则高成本光学动捕资产作为底层基石的议价权将大幅缩水。
 
 ---
 

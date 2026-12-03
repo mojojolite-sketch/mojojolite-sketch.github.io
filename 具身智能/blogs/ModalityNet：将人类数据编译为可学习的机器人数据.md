@@ -64,12 +64,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | [Robotics Data Guide & Eidon AI Post-Mortem](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md) ([By Crux](../entities/companies/By%20Crux.md) / [Sam Padilla](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md)) | 分级：单目低配 vs 双目空间 vs 高保真触觉手部 | 定价锚定：单目约 USD 5/h（已难变现）→ 高保真触觉 USD 100–120/h | 揭示“普通数采商死于下游拒绝为未验真小时数付费”，迫使中小玩家转型或退出 |
 | [使用Pico 4 Ultra采集Egocentric Data](%E4%BD%BF%E7%94%A8Pico%204%20Ultra%E9%87%87%E9%9B%86Egocentric%20Data%EF%BC%9A%E8%A7%84%E6%A0%BC%E3%80%81%E5%AF%B9%E6%AF%94%E4%B8%8EWorkflow.md) / [Danfei Xu EgoScale](%E4%B8%93%E8%AE%BFDanfei%20Xu%EF%BC%9A%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E6%98%AF%E4%BC%AA%E8%A3%85%E6%88%90%E5%8F%A6%E4%B8%80%E7%A7%8D%E5%BD%A2%E5%BC%8F%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md) | 现成 VR 头显（Pico 4 Ultra / Aria Gen 2）+ 软件算子提取 | 极低单端硬件成本快速上量（EgoScale 用 2 万小时验证了预训练价值） | 若无后端如 HiPHI 先验或高精 SLAM 标定，裸数据常卡在 40% 成功率上限难以消纳 |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：诺亦腾切中了 2026 年具身数据赛道的真矛盾——商业买家采购瓶颈已从“采集不到视频”转向“无法低成本验证哪些小时数真正降低 VLA/WAM 损失并安全映射到异构实体”。依靠万平米光学基地筑造 HiPHI 真值壁垒再向便携头显反向编译的逻辑具备自洽性；但 2026–2027 年能否兑现高毛利“数据编译器”溢价，取决于两个核心验证：其一，World Compiler 能否在独立荒野设备上把误差压住并经大模型商实测；其二，客户预算是否真正为“百万小时”买单，而不像 [The State of Robotics Data In 2027](The%20State%20of%20Robotics%20Data%20In%202027.md) 警示的那样陷入高投入低回报的定制外包陷阱。
-- ==推翻条件==：
-  1. ① 若诺亦腾或其主要客户于未来 12 个月内公开发布基于纯 ITW+（无动捕基地同步追踪）经 World Compiler 补全后的数据集独立评测报告，证实其在灵巧操作与高动态全身任务中的真机成功率与同等体量昂贵 HiPHI-OM/光学真值库差距小于 5%，同时单小时全成本降到纯光学采集的 1/10 以下，则本工作台对“重资产基地高 Capex 拖累及编译器端外失真风险”的保留判断被推翻。
-  2. ② 若下游头部大模型厂（如 [Generalist AI](../entities/companies/Generalist%20AI.md)、Physical Intelligence、NVIDIA）在 2027 年前普遍证明通过开源自研头显（如 Aria Gen 2 级别低成本硬件）加纯自监督世界模型即可在百小时内部真机微调下跑通全部长尾需求，完全停止百万小时级高价商业数据外购，则第三方重资产全模态数据平台（包括 HiPHI-MOV/OM 模式）的商业规模叙事被证伪。
 
 ---
 

@@ -45,12 +45,8 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 | 长程推理推理成本 | 固定，但面对新边界频繁出错 | 随规则增多 Token 消耗线性膨胀、注意力退化 | 零额外推理上下文开销，错题一次修正永久生效 |
 | 代表厂商与资本押注 | Scale AI / Surge / Mercor | Mem0 / Letta | Trajectory（Sequoia 领投，NVIDIA / Bessemer / Bain 参投，估值 \$3 亿） |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：AI 训练与数据赛道的价值重心正在从「卖离线静态专家工时（人力密集型）」向「嵌入企业生产流的自服务奖励建模与持续后训练工具链（软件高毛利型）」迁移，Trajectory 与已闭合的该赛道未决问题印证了红杉与英伟达对这一基础设施层的重注。
-- ==推翻条件==：
-  1. 若 OpenAI 或 Anthropic 在 2027 年 Q4 前于企业 API/工作台正式 GA 面向非技术用户的零代码在线 RFT 与实时价值函数对齐功能（且支持私有闭环数据免出域），而 Trajectory 公开企业年净留存率（NDR）跌破 100% 或付费客户停止增长；
-  2. 若连续 2 个季度以上独立客户实测（样本量 n >= 5 家）显示非技术专家 Continual Grading 标注一致性低于 75% 且微调后未见任务基准 pass@1 较基座模型 + 少样本 Prompt 下降 >= 3 个百分点，则其「去 ML 团队化」主张被证伪。
 
 ---
 

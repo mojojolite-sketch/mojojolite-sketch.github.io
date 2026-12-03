@@ -79,13 +79,9 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "serverless_gpu_r
 
 ---
 
-### 三、观点与可反驳条件
-
+### 三、核心观点
 - 观点：1. 「推理即后训练（Inference Optimization via Post-Training）」是第三方推理云摆脱 50% 低毛利算力二道贩子宿命的唯一出路：无论是 Fireworks AI 平台 95% 流量来自专门化后训练模型，还是 Fal 下场做视频/图像模型的 Post-Training（步数蒸馏 + 视频 RL 对齐），都证明单纯托管公版开源权重会被 AWS、Google Cloud、Azure 或模型原厂（低价 API）轻易吞噬；只有掌握「后训练定制 → 独占加速权重 → 实时推理托管」闭环，才能产生模型与数据重力（Weight Gravity）。
   2. Fal 的 160 亿美元估值建立在「视频生成推理需求爆发 × 单位推理成本非线性下降」的双重假设之上。
-- 推翻条件：
-  1. 毛利率证伪：若未来 12–18 个月内，Fal 的年化收入跨越 15–20 亿美元，但其综合毛利率仍长期停滞在 50% 或以下（未能通过 Post-Training 步数蒸馏与 FlashPack/算子优化将毛利率拉升至 60%+），说明其对上游 GPU 扩产依然呈 1:1 线性重度依赖，软件溢价逻辑不成立。
-  2. 闭源原厂垂直整合或公有云反扑证伪：若主流闭源视频/图像生成原厂（如 OpenAI、Google Veo、快手可灵、Runway、Black Forest Labs）全面封锁底座权重授权、仅通过自有直销 API 低价供货，或 AWS Bedrock / Google Vertex AI 原生集成同等级亚秒级 Diffusion 蒸馏加速且免收跨区存储调度费，导致 Fal 的大客户（如 Adobe、Canva、Shopify）自建或回流公有云，使其 ARR 增速跌破 50% YoY，则独立生成式媒体执行层（Execution Layer）的护城河被证伪。
 
 ---
 

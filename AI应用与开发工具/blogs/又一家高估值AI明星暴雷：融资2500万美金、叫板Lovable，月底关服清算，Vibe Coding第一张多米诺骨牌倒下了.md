@@ -55,10 +55,8 @@ topic_confidence: 0.5017
 1. AI 时代 ARR 口径失真与同业对照：Moneycontrol（2026-03-30）[关于 Emergent 的深度调查](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html)揭示了印度乃至全球 Vibe Coding 赛道的共性估值陷阱。Emergent（2025-09 获 Prosus、Lightspeed、Together Fund \$2,300 万，后获 Google 战略投资及 Khosla Ventures、SoftBank 领投 \$7,000 万，估值 \$3 亿）在 2026 年 1 月宣布 \$2,500 万 ARR，数日内翻倍至 5000 万美元，2 月触及 \$1 亿，CEO Mukund Jha 坦言这是按单月实收 \$830 万–\$840 万乘以 12 外推的「年化实收运行率（Run Rate）」。传统企业 SaaS 的 ARR 依托 1–2 年期契约与高迁移成本（今年收 1000 万美元，明年大概率稳健续收 1100 万美元）；而以按 Token/Credit 额度消费为主的 Vibe Coding 工具，极易把社交媒体爆款演示带来的单月尝鲜脉冲直接乘以 12 当作稳态 ARR。印度创投圈因此将 Rocket 事件与早年 Byju's、GoMechanic、BharatPe 等治理风波并提，预计后续 B/C 轮尽调将把核心锚点从名义 Run Rate 强制切换为净留存率（NDR）与银行净现金流。
 2. 产业生态位上下夹击：在 Vibe Coding 赛道，上游模型原厂 Anthropic（Claude Code）与 OpenAI（Codex）持续将全栈代码生成与执行环境内化为底座能力，下游头部平台 Cursor、Replit 与 Lovable 已占据开发者与产品经理心智及社区生态。Rocket 这类依赖 Anthropic、OpenAI 与 Google Gemini 多模型路由封装、又未建立私有执行闭环或深厚企业级合约留存的中间层应用，在模型能力拉平后用户迁移成本趋近于零，一旦一级市场停止输血即迅速触发清算。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Rocket 的关服清算并非孤立的创始人生病偶发事件，而是 Vibe Coding 中游封装应用在「脉冲式用量流水误作企业 SaaS ARR」与「上下游双向挤压」下的首次估值出清；缺乏私有执行闭环与真实净留存验证的高估值 AI 应用工具，将在 B 轮前后财务尽调中集中面临估值折价或停摆。
-- ==推翻条件==：① Rocket 或其清算审计方后续公开经独立第三方审计的银行实收流水，证实 2026 年 Q2–Q3 真实年化经常性收入确实接近 \$6,000 万量级且净留存率高于 100%；② 同期未上市同业如 Emergent、Lovable 或 Replit 在 2027 年连续四个季度披露按契约口径计算的付费留存未出现显著脉冲回落，且独立中游 Vibe Coding 公司在 Claude Code 与 Codex 原生进化下仍能维持 50% 以上稳态毛利与独立融资扩张。
 
 ---
 

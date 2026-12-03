@@ -126,13 +126,8 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 ---
 
-### 观点与可反驳条件
-
+### 核心观点
 - 观点：本工作台推断，AI 编程与通用 Agent 的算力消耗结构正在经历一场从「单线程对话（95% 成本在 GPU Token 推理）」向「多分支并发执行（90% 运行时长在 Server CPU 编译测试 + MicroVM 内存快照分叉 + 零拷贝状态存储）」的范式转移。Meta 收购 Conductor 并立即在 11 月 20 日关停其公有云以收编进 Superintelligence Labs、叠加 Mercor 收购 Deeptune 与 Anthropic 签下 Akamai 116 亿美元全 CPU 合同，证明独立的多 Agent 客户端编排层（如基于本地 `git worktree` 的 GUI 工具）极易被巨头内化为一个产品功能，而真正具备极高工程壁垒与复利定价权的，是底层的「高密度机密计算 Server CPU（AMD EPYC Turin + SEV-SNP）」与「支持毫秒级内存分叉的云边 MicroVM / Wasm 沙盒底座（Cloudflare、Akamai、Modal、Daytona、E2B）」；同时，在传统企业虚拟化市场，Broadcom 旗下的 VMware 因重型架构错配与激进捆绑提价，将持续向 Nutanix (NTNX) 流失高毛利存量份额。
-- 推翻条件：
-  1. 端侧/浏览器内纯 WebAssembly 编译工具链全面替代云端 Linux MicroVM：若未来 18–24 个月内，Python、Rust、C++、Node.js 及主流数据库/测试框架全部实现 100% 零损耗编译为客户端浏览器内运行的 WebAssembly (WASI) 模块，使得每个用户的本地电脑或手机浏览器就能在不消耗云端 Server CPU 与 Firecracker 虚拟机的情况下安全跑完 20 个并发子 Agent 的完整编译与测试闭环，则云端 Agent 沙盒（E2B / Daytona / Modal Sandboxes / Akamai Agent Sandbox）的按秒计费商业模型将被证伪。
-  2. GPU 原生接管代码执行或大模型实现“零试错一次写对（Zero-Shot Formal Verification）”：若未来前沿模型通过内置神经编译器或形式化数学证明，无需在 CPU 沙盒中反复运行编译器、单元测试与无头浏览器验证即可保证生成代码 99.9% 零 Bug 交付，导致单次任务派生的并发沙盒分支数从 10–50 个坍缩回 1 个，则 Agent 对 Server CPU 线程的指数级放大效应将消失。
-  3. Broadcom 推出轻量化 MicroVM 沙盒或企业迁移停滞：若 Nutanix (NTNX) 在 FY2027 的 ARR 增速跌破 10% YoY（表明企业逃离 VMware 浪潮见顶），或公有云三巨头（AWS Bedrock / Google Vertex / Azure）将底层 Firecracker / Kata MicroVM 沙盒作为大模型 Token API 的免费赠品向开发者零毛利倾销，导致 Cloudflare (NET) 开发者平台、Modal 与 Daytona 的沙盒业务毛利率跌破 45%，则独立沙盒基础设施层的软件溢价逻辑将被推翻。
 
 ---
 

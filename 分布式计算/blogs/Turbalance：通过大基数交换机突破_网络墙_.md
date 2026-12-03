@@ -81,10 +81,8 @@ B. 增加 lane 数 / radix（512 → 5,120）
 | SerDes / 光 DSP | Broadcom（Taurus 3nm 400G/lane 光 DSP，OFC 2026） · Marvell（Ara 1.6T DSP；参与 OIF 448G 互通演示） · Credo（AEC 有源铜缆） | Broadcom/Marvell 一手 ✅；Credo 未单独核 |
 | 光模块 / CPO | 中际旭创、新易盛、Coherent（可插拔 800G/1.6T）；CPO：Broadcom、NVIDIA、Ayar Labs（光 I/O，见本赛道 Wiwynn × Ayar Labs 1024 ASIC Pod） | 部分已入库；份额数据未在本次核查 |
 
-### 五、观点与可反驳条件
-
+### 五、核心观点
 - ==观点==：2027–2028 年商用交换芯片仍以 512–1,024 lane 为主，代际容量增长约 80% 以上来自单 lane 提速；radix 10× 的单芯片在 2028 年前不会量产，"扁平单跳"更可能以多平面 + CPO 的系统方案出现。
-- ==推翻条件==：① 任何厂商（含初创）在 2028 年前公布 ≥2,048 条 200G lane（约 4× 现有）的单芯片交换 ASIC 实硅与功耗数据；② 204.8T 代产品以 1,024×200G 而非 512×400G 为主流配置出货（说明业界转向 radix 路线）；③ 若论文 PDF 给出"同带宽多层 CLOS"对照，且单跳仍有 ≥10% JCT 优势（这将证明拓扑本身而非带宽是主要收益来源）。
 
 ---
 

@@ -67,16 +67,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | [EgoWild2Dex](EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md) | 开放非受控野外人类手部互动视频 | 无专用手套/昂贵头显条件下的泛化指尖与语义对齐 | 面向纯荒野低成本人类视频向灵巧手的直接抽取 | 解决低成本输入噪声，但在精密捏合阈值上尚不及高精度标定数据 |
 | [Maxinsights Egocentric Data](Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md) / [Eidon AI Post-Mortem](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md) | 头戴双目/多目设备与毫米级 MaxSLAM 商业产线 | 商业标准化 3D 手部标注与 SLAM 轨迹 | 验证数采商业模式极度依赖下游大厂采购预算与复购认证 | 纯卖原始小时数毛利压缩，必须向“效果可验真”端到端管线转型 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.2 · Figure 1: EgoScale: Two-stage human-to-robot learning framework. A flow-based Vision…](assets/auto_pdf_6b994c42_fig1.png)
 
 ![原论文 p.4 · Figure 2: Human Data Collection and Model Architecture. (Left) Aligned human-robot mi…](assets/auto_pdf_6b994c42_fig2.png)
 
 - ==观点==：第一视角人类数据的护城河正在从“雇佣人力拍摄更多单目小时数”转向“能够同时交付高精度 3D 手姿 / SLAM 空间标定、低成本对齐中训（Aligned Mid-training）以及力觉或触觉伪标签的数据编译基础设施”；缺乏稳定下游大厂算力验证能力的纯初创“人类拍摄外包商”将在 2026–2027 年快速出清。
-- ==推翻条件==：
-  1. ① 若未来一年内有开源通用视觉—触觉合成管线能直接从廉价单一 RGB 头显（无手套、无双腕高精度 SLAM）稳定反推出低于 2 mm 指尖定位误差和力估计精度，且在纯零中训（0 小时高同步人类/机器人对齐）条件下将灵巧手 OOD 成功率拉过 70%，则本工作台对“Stage II 高同步对齐中训与高端采集头显壁垒”的强调被推翻。
-  2. ② 若商业具身基座公司普遍通过纯遥操作或纯物理仿真在长尾桌面灵活性上实现单条成本低于 0.5 美元并饱和覆盖长尾操作，使得外部人类第一视角采购量占比连续两个季度下滑，则“人类数据充当操作底座主力”的行业路线假设需向下修正。
 
 ---
 

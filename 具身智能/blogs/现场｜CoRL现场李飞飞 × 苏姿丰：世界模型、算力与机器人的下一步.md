@@ -121,12 +121,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ---
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：CoRL 是具身智能算法含金量最高的单轨风向标顶会之一（与 RSS 并列第一梯队），但本场李飞飞 × 苏姿丰炉边谈话的本质是 AMD \$8.2B 收购 World Labs 后的生态联合路演；World Labs Atlas 在三维几何一致视角合成（1469 Elo）与实时蒸馏（15 FPS）上确立了空间视觉底座优势，但因缺乏接触动力学求解器与成熟的 ROCm 机器人端侧软件栈，短期（12–18 个月）内仍只能充当具身智能的高层空间规划/视觉预训练层，尚不足以撼动英伟达 Isaac + GR00T + Jetson 在真机控制闭环上的生态锁定。
-- ==推翻条件==：
-  1. 若 World Labs 与 AMD 在 2027 年底前发布原生集成刚柔体接触力学的 Atlas 机器人策略接口（WAM/VLA），并在公开真机灵巧操作基准（如 BEHAVIOR 或双臂精细装配）上以纯 AMD 云边算力栈（Instinct + Ryzen AI / Versal FPGA）跑赢同代英伟达 GR00T 2 + Jetson 基线；
-  2. 若 CoRL / RSS 2027 录用的真机学习论文中，采用 AMD 边缘算力或 World Labs Atlas 作为标准训练/部署底座的独立高校与初创团队占比突破 15%，则证明「顶级空间世界模型反哺异构算力生态」路径跑通，本工作台对其短期生态破局难度的保守判断将被推翻。
 
 ---
 

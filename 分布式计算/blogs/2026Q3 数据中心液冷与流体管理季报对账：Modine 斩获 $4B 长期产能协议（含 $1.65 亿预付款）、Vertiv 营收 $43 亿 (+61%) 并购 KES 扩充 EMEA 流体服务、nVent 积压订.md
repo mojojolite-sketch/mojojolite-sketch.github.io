@@ -44,12 +44,8 @@ stack_claims: [{"layer_id": "thermal_cooling_facility", "pattern_id": "direct_to
 2. ⚠️ 产能与预付款条款复核（本工作台推断）
    - 本工作台推断，超大规模云厂愿意向 Modine 直接支付 1.65 亿美元无息现金预付款以扩建不锈钢扩展冷水机组（Chillers）与橇装 CDU 产线，证明 2026–2028 年高密数据中心的热交换器与 CDU 组装产能仍是硬物理瓶颈；但需警惕 2028 年后四大厂商（Vertiv、Modine、nVent、Ecolab/CoolIT）扩产集中释放带来的标准化 CDU 价格战。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：数据中心液冷的价值捕获正从单纯的「钣金/管路组装」向两端分化——前端锁定云厂数年 CapEx 的 定制化冷水机组 + 橇装 CDU 产能（Modine / Vertiv），以及后端高毛利、高粘性的 流体化学冲洗、调试验收与水质运维服务（Vertiv KES/PurgeRite vs. Ecolab CoolIT）。
-- ==推翻条件==：
-  1. 若 Modine \$40 亿美元 LTA 在 2027–2028 年因云厂数据中心电力并网延误而出现超过 20% 的提货展期（Pushout），则 LTA 对当期 EPS 的支撑力度将被削弱；
-  2. 若两相直接芯片冷却（Two-Phase Direct-to-Chip）或介电浸没液迅速替代单相水基/乙二醇冷却液，则围绕水基腐蚀与微生物控制的水处理服务壁垒将发生重构。
 
 ---
 

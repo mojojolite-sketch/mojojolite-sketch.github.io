@@ -65,14 +65,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | SmolVLA | Hugging Face 等 (2025-06) | 450M（SmolVLM2 前 16 层 + ~100M 动作专家，64 视觉 token） | Flow Matching 连续 Action Chunk + Asynchronous Inference | 22.9K episodes / 481 社区集：LIBERO 87.3%，SO100 78.3%（超 π0 61.7%） |
 | MolmoAct2 | Allen Institute for AI (Ai2, 2026-05) | Molmo2-ER 4B + Flow Matching 专家（逐层 KV 条件） | 连续流匹配（CUDA Graph 均摊 55.79 Hz）+ 自适应深度 Think（12.71 Hz） | 3.3M ER 语料 + 720h BimanualYAM：LIBERO 97.2% / Think 98.1%（vs π0.5 96.9%） |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.5 · Figure 2: (a) Robot classroom where we collect data at scale; (b) a real office kitch…](assets/auto_pdf_337c8061_fig2.png)
 
 - ==观点==：从 RT-1 到 MolmoAct2 的三年演化已清晰证伪「把大型 VLM 直接当高频伺服控制器」的早期路径——离散 256-Bin 自回归因精度截断与解码延迟全面让位于「中低频空间/语义 VLM 底座 + 逐层 KV 注入的 Flow Matching 连续 Action Chunk 专家」双系统架构；但行业仍未跨越「块内开环盲区」与「跨未知本体零样本泛化」两道关卡，LIBERO 刷榜逼近 98%（MolmoAct2-Think 98.1%、π0.5 96.9%）掩盖了真实开放世界接触扰动下的脆弱性（对比 Penn PAL Lab 实测 π0 仅 42.3%）。
-- ==推翻条件==：
-  1. ① 高频离散自回归逆袭证伪：若至 2027-Q4 出现不依赖 Flow Matching / Diffusion 连续动作专家、仅靠离散动作词表（含 FAST 类压缩）自回归解码即在真机 50 Hz 高频力接触装配与柔体操作中实现端到端推理延迟 <=20ms（>=50 Hz 真正实时反馈重规划，而非 Action Chunk 均摊）且多任务成功率超越 MolmoAct2（97.2%）与 π0.7，则本文对离散自回归受限频率墙的判断将被推翻。
-  2. ② 跨未知本体零样本突破证伪：若后续全开源 VLA（如 MolmoAct 系列下一代）在未纳入预训练集的全新异构机器人本体（如未见 5 指灵巧手或四轮足双臂平台）上，无需目标本体遥操作微调即取得 >=85% 真实开放环境任务成功率，则本文关于「当前开源 VLA 仍绑定已知本体分布」的边界判断将被推翻。
 
 ---
 

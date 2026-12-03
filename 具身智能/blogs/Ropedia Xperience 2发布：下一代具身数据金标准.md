@@ -58,12 +58,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 对照本库已归档的 [Maxinsights 主体档案](../entities/companies/Maxinsights.md) 及 Sam Padilla 的 [《The State of Robotics Data In 2027》](The%20State%20of%20Robotics%20Data%20In%202027.md)：
 - ⚠️ 吞吐、精度与商业许可的三重落差（本工作台推断）：Sam Padilla 调研 47 家供应商后指出，单目视频已跌至 \$5/h 红海，商业壁垒正收缩至「双目/触觉高价值模态 + B2B 现场准入 + 端到端良率」。Maxinsights 靠单趟硬同步采集（MaxSLAM 4.24 mm 精度、99.90% 完整率、MaxLoop 96% 良率）与 MaxGlove 触觉手套已做到 200 万+ 小时实采（45 万 h/月、\$250M 预计 ARR）；而 Ropedia Xperience 2 的双阶段静态清场协议（先手持 LiDAR 扫场再戴 HOMIE Headset 2 录制、配准 PASS 门槛 <= 5 cm）在规模上落后 3–4 个数量级（131 h），且首期以 CC BY-NC 4.0 开源 126 个未合并配准文件，其真正定位是==物理 AI 闭环仿真与空间评测基础设施==，而非替代高吞吐商业数采产线。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Ropedia Xperience 2（配合官方新近开放的 GitHub 配准工具与 Hugging Face 126 场景 Batch 1）在「米制场景重建 + 统一坐标系行为配准 + Real-to-Sim 闭环评测」这一学术基准维度构成了重要补全，但距离标题所称「下一代具身数据金标准」仍有三大未闭合缺口：131 小时行为体量、CC BY-NC 4.0 非商用限制以及至今缺失的「该数据训练策略在真实物理机器人上的成功率增益消融」；且中文发布稿将 Gemini-2.5-Pro 改写为 Gemini 3.8 Flash 等细节漂移提示引用时必须以英文研究页与 arXiv:2611.17060 原件为准。
-- ==推翻条件==：
-  1. 全量合规交付与真实策略增益实证：若 Ropedia 在 2027 年中前完成全部 1,589 场景与已合并配准矩阵的商用授权释放，且独立第三方或团队补充的真机对照实验证明，用 Xperience 2 生成的 Real-to-Sim 与 Retargeting 轨迹训练的策略在真机操作任务上较同等预算纯真机/纯第一视角视频基线提升 >= 20 个百分点，则「尚不构成商业数据金标准」的限定将被推翻。
-  2. 商业现场扫描效率突破：若双阶段 LiDAR + HOMIE 采集协议在非清场动态商业后厨/零售场景的可用良率突破 90%（彻底扭转当前厨房 81.6% Reuse 残缺率）并跑出 >= 50,000 小时商业交付，则其规模化瓶颈判断将被证伪。
 
 ---
 

@@ -53,12 +53,8 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "serverless_gpu_r
 
 - ✅ 本工作台推断：Vercel 的竞争策略不是靠重资产机房与 AWS/GCP 硬拼 IaaS，而是卡位“编排、沙盒与边际验证运行时（Agentic Runtime）”——用 AI Gateway 的 0% 模型加价、Fluid Compute 的不罚站计费（不收模型等待 I/O 费）及 `eve` / AI SDK 掌握开发者与智能体的默认部署入口，借“创业团队自下而上倒逼大企业（trickle-up effect）”与并购渗透吃下现代化应用预算；但其重度依赖上游大模型厂（Anthropic/OpenAI/SpaceXAI）生态且在裸存储状态层（如 Tigris/Cloudflare R2）与重型长程沙盒领域面临专有基础设施平台的双向分流压力。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Vercel 在智能体时代的真实护城河并非取代传统云计算的底层硬件集群，而是抢占了“Headless 接口收敛 + 按活跃 CPU 计费弹性运行时（Fluid Compute + Firecracker Sandbox）+ 验证/部署首选入口”的生态位；其将开发者注意力和代理默认工具链锁定在自驱动开发栈中，但商业变现的天花板取决于能否从零加价网关流量与免费开源框架成功转化为高客单价企业 Sandbox 与生产观测预算。
-- ==推翻条件==：
-  1. 若截至 2027-Q4，头部模型实验室（Anthropic Claude Code / OpenAI Codex / SpaceXSI Grok Bot）或超大规模云厂（AWS Bedrock AgentCore / Cloudflare Workers & Containers）全面推行自带闭环沙盒与一站式零配置托管，导致 AI 编程工具链新建生产项目默认部署至 Vercel 的比例或 Vercel 企业级 NRR 较 2026 年基线出现明显回落，则“智能体天然偏好并持续向 Vercel 收敛”的飞轮判断应被修正。
-  2. 若截至 2027-12-31，多步骤长程智能体对高状态持久化存储（如 Tigris / Dropbox DBX Agent Cloud）与重型专用算力沙盒（如 Modal / Daytona / Akamai）的消费预算增速持续压倒轻量级前端及无服务器函数运行时，迫使 Vercel 显著上调高状态集群重资产投入并压低平台软件毛利率，则“轻资产自驱动云即可捕获智能体基础设施主要溢价”的商业命题将被证伪。
 
 ---
 

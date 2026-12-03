@@ -52,12 +52,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 | 公开讲义与作业覆盖 | 逐页核读 8 套 127 页（L01–L05、L07、L09、L11）及 Week 1–5 作业 | 2026 秋共 20 讲（11-12 前 15 讲，L16–L20 排至 12-03）；GitHub 顶层仅含 week1–week5 `assignment.md` 与 `writeup.md` | ✅ 核查：8 套页数（15+17+18+17+15+14+15+16=127 页）与公开作业目录完全吻合，未夸大覆盖率 |
 | 后半程 CI/安全/嘉宾 | 仅列出 L06 PDF 缺失、L08/L10/L12/L14 嘉宾及 L13/L15 未得全文 | 核实 Week 6–10 覆盖 SAST、PR 审查、后台 Agent、MCP Portal；嘉宾含 Boris Cherney（Anthropic Claude Code）、Gaspar Garcia（Vercel AI 研究负责人）、Lee Robinson（[L06 录像](https://www.youtube.com/watch?v=L1OBRtfPS34)）、Martin Casado（a16z）及 Semgrep/Graphite/Cognition/Warp | ❌ 复核：Week 6–10 作业评分标准与 L06 PDF/L08/L10/L12–L20 文本未公开，后半程 CI 实操缺乏公开源码验证 |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==CS146S 的核心价值不在于教授特定 AI 编码工具，而在于将“RePPIT 规格留痕 + FastMCP 工具契约 + Hooks 确定性门禁 + 分层 Agentic Code Review + Git worktree/沙盒隔离”确立为 Agent 时代 CI/CD 之前的仓库必修基建；但其公开作业仍止步于 Week 5，尚未涵盖 #386 所揭示的大仓预测性测试选择与确定性仿真层。==
-- ==推翻条件==：
-  1. 若 CS146S 后续公开 Week 6–10 作业源码与评测数据，证实其后半程不仅包含多 Agent 异步 issue-to-PR 与 SAST 流水线，还能给出比拟 Meta ACH 或 Antithesis 的大仓自动化验证通过率量化指标，则本工作台关于“课程缺乏后半程工业级 CI 验证闭环实证”的判断应修正。
-  2. 若在按 CS146S 第 4–5 周标准完整改造（配置 `AGENTS.md`、`PreToolUse` Hooks 与分层 AI Review）的 100+ 真实开源/企业 PR 样本中，相比 arXiv:2601.15195 报告的 71.48% Agent PR 合入基线未见统计学显著提升（p < 0.05），或维护规则库的工程开销高于节省的 CI 重跑算力，则“仓库前置护栏可有效缓解 #386 CI/CD 拥堵”的推断被证伪。
 
 ---
 

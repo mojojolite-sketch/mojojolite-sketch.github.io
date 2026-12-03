@@ -85,13 +85,8 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 
 ---
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：HL-Gauss 交叉熵替代 MSE 是目前可扩展价值型 RL（含 ResNet、MoE 与 Transformer Critic）性价比最高的基础损失改进，其本质是通过序数局部平滑与有界交叉熵梯度阻断 TD 非平稳自举引发的可塑性坍塌，而非依赖分布式回报建模本身。
-- ==推翻条件==：
-  - ① 在百亿参数级 LLM RLHF/RLVR 或真实真机 VLA 长程任务上做对照消融，若采用 HL-Gauss Critic（m=51..128, sigma/varsigma=0.75）相对带值归一化（如 PopArt/Syinh）的 Huber/MSE Critic 在策略最终通过率或成功率上提升不足 3% 且无法稳定缩放至更高参数规模，则该方案对大模型后训练的泛化价值被推翻。
-  - ② 当任务回报量纲在训练中动态跨越数个数量级且预设 [v_min, v_max] 无法事先锁定（非归一化稀疏长程奖励）时，若 HL-Gauss 因边界截断或 bin 分辨率不足导致价值估计偏差大于自适应缩放回归基线，则「零成本即插即用替代」前提被推翻。
-  - ③ 若在固定策略（无 argmax 策略漂移）且确定性动力学任务中，经过相同学习率与 Adam epsilon 调优的 MSE 持续追平或反超 HL-Gauss，则说明其增益边界仅限于强随机性与高非平稳 TD 场景。
 
 ---
 

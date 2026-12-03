@@ -48,12 +48,8 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 - ✅ 本工作台核查（衔接 Alphabet \$4.75B 收购 Intersect Power）：回溯本库已归档的[Anthropic 为什么要亲自下场买发电机？](Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)，Alphabet 于 2025 年 12 月 22 日宣布、2026 年 3 月 10 日正式完成以 \$4.75B 现金加承债收购 Intersect Power 核心开发平台（同时将存量纯公用事业发电资产剥离给 TPG Rise Climate 与 Greenbelt Capital Partners 等原股东），目的就是将德州 Haskell County 等风光储气+数据中心同址（Co-located）园区与并网排队权收入囊中。
 - ⚠️ 本工作台推断（四大算力巨头的电力供应链卡位分化）：在 2026–2027 年燃机与变压器双双排期排至 2029–2030 年的背景下，xAI 选择现货买断移动燃机、韩国斗山 380MW 首台套重型燃机及 FTAI 航改燃机，Anthropic 选择以 \$3.4B 承接 OnePWR 的卡特彼勒排产槽位；而 Alphabet 在通过 Intersect 拿下吉瓦级清洁电源与同址土地后，本次又押注 Heron Power 1.5 GW 固态中压转换平台（2028 年起交付），本质是把“防变压器断供”的前置锁单从电厂开发层向下穿透至核心 SiC 电力电子与产线槽位层。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Intersect 与 Heron Power 签署的 1.5 GW 产能预订验证了大型算力基建商正在用标准化 SiC 固态中压转换器（5 MW、98.6% 效率、直出 34.5 kV）对冲传统油浸式变压器 2–4 年的交付瓶颈；但因 Heron Factory One 直至 2027 年末才启动量产、2028 年才向 Intersect 交付，该协议锁定的核心是 2028 年后 Alphabet 同址清洁能源园区的扩产弹性，对 2026–2027 年北美算力并网缺口并无即时缓解作用。
-- ==推翻条件==：
-  1. ① 若 Heron Factory One 未能在 2027 年末按期实现 5 MW Heron Link 模块商业化下线，或截至 2028 年底实际向 Intersect 交付并网装机量不足 500 MW（低于预订量三分之一），或现场运行 DC-to-MV 实测效率持续低于 97.5%，则表明高频 SiC 固态变压器在兆瓦级户外工况下的良率与可靠性尚未跨过商业替代阈值。
-  2. ② 若截至 2027 年底北美传统 34.5 kV 级油浸式升压变压器及逆变站成套设备交期回落至 12 个月以内且单瓦造价较 SiC 固态方案低 30% 以上，导致 Intersect 缩小或取消 1.5 GW 预订后续执行份额，则“固态变压器替代传统工频油浸变压器成为数据中心光储主力方案”的逻辑将被证伪。
 
 ---
 

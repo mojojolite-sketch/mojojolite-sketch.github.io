@@ -63,12 +63,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 | 专用数采硬件引擎（[Maxinsights](../entities/companies/Maxinsights.md) MaxSLAM / [Eidon AI](../entities/companies/Eidon%20AI.md) 开源套件） | MaxSLAM 双目+IMU（4.24 mm ATE）或 \$200 BOM 级穿戴套件 | Maxinsights 卖清洗后可用训练工时；Eidon AI 已因商业模式断裂停摆 | ZED Box 2 Max 定位高于轻量化人手采集帽，更适合车载、工位及全身机器人数采台架 |
 | 头部自研域控本体厂（Tesla / Figure） | 自研车载或人形主控域板（集成视觉输入与伺服总线） | 整机量产 BOM 内部消化，跳过第三方工业外盒溢价 | 车队达万台级后必定自研精简定制 PCB，压缩通用 Box 类产品在头部整机厂的渗透空间 |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==Ouster 借 Stereolabs 推出 ZED Box 2 系列并获股价单日 +10.37% 反馈，本质是把激光雷达单机硬件升级为「多路 GMSL2 立体视觉 + 数字雷达硬件同步 + Jetson Orin/Thor 载板」的标准化边缘感知底座；其在 2026–2027 年最稳健的商业落点并非替已经重度自研域控的头部人形厂供货，而是向工业 AMR、特种越野设备及具身数采实验室出售 1,799–7,999 美元的「五合一开箱同步套件」==。但从 80W 被动散热跳涨至 250W 主动散热与近万美元总配价来看，Thor Max 版在功耗、体积与成本上仍偏重研发原型与大型移动平台，且核心算力毛利与 FP4 生态适配节奏仍受制于 NVIDIA 上游模组。
-- ==推翻条件==：
-  1. ① 若截至 2027 年 Q3 财报，Ouster 并表 Stereolabs 后的整体传感器出货虽持续增长，但 Non-GAAP 毛利率从 2026Q3 的 47% 跌破 40% 且管理层披露嵌入式计算盒（ZED Box 系列）拉低硬件毛利、或全年边缘计算产品收入占比低于 10%，则「边缘计算盒协同抬升系统客单价与盈利弹性」的判断将被推翻。
-  2. ② 若在 2027 年底前，主流中小 AMR 与具身数采客户普遍改用低价通用 Jetson 载板（<1,000 美元）搭配软件 PTP 网络时间协议或第三方低成本 GMSL2 解串卡即可完成多摄与 LiDAR 同步，而不再为 Stereolabs 的 SYNC+IO 与 ZED X 成套打包支付溢价（导致 Stereolabs 硬件增速低于 Ouster 激光雷达主业增速），则「硬件同步与多传感打包构成持续商业壁垒」的观点将被推翻。
 
 ---
 

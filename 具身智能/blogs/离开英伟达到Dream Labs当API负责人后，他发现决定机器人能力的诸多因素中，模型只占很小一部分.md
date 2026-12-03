@@ -61,14 +61,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | [NVIDIA](../entities/companies/NVIDIA.md) (`GR00T 2` / `Isaac Lab`) | 开源基座权重 + 本地标注/仿真工具链（SimFoundry / FLORA） | 端侧 Jetson Thor（124 ms）+ Jetson Orin 50 Hz 参考架构 | 模型权重开放而锁死云端 H100/B200 与端侧芯片算力消耗 |
 | [Foxglove](../entities/companies/Foxglove.md) | 机器人多模态观测、日志与回放可观测性平台 | 统一 MCAP 时序记录格式与可视化调试工作台 | 专注传感器与控制流观测（不直接提供策略生成模型） |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.4 · Figure 1: Only a small fraction of real-world ML systems is composed of the ML code…](assets/auto_pdf_aadcf0a4_fig1.png)
 
 - ==观点==：Kundalia 的工程复盘切中了当前具身智能行业「重模型结构轻系统确定性」的普遍盲区——在动作块长度、同步/异步推理与多相机对齐尚未锁死为标准基建前，大量跨实验室论文榜单对比与微调消融结论实际上混入了不可复现的系统噪音；Dream Labs 试图把这套数据、评估与控制抽象封装为 `Dream API` + `FaaS` 公共底座，但其商业成败不取决于论文榜单微弱领先，而取决于本地 IK 适配与云端 1.6 秒动作块在非 YAM 异构硬件及工业复杂工况下的真实容错上限。
-- ==推翻条件==：
-  1. ① 若未来 12 个月内多家独立第三方机构在标准开源评测基准（如 RoboDojo-RealWorld 18 项真机任务）上证明，使用 Dream API 零样本接入超过 5 种非并行夹爪异构本体（如多指灵巧手或移动底盘双臂）无需 FaaS 微调即可稳定取得 >= 70% 完整任务成功率，且云端往返抖动不引发操作跌落，则「EEF 抽象严重受限于本地 IK 与几何差异、商业化仍高度依赖单任务微调」的判断将被推翻；
-  2. ② 若行业公开评测普遍采用未统一推理延迟与控制周期的端到端通用黑盒 API 仍能实现跨季度稳定复现且实验室无需自建 Lance/Temporal 级数据溯源基础设施即可跑通规模化数据飞轮，则本文关于「95% 周边系统控制才是具身实验可解释性与研发效率核心壁垒」的判断将被推翻。
 
 ---
 

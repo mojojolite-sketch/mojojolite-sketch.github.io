@@ -67,12 +67,8 @@ topic_confidence: 0.5227
 
 ---
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：*The a16z Show* EP1222 揭示了 AWS 在 2026 年 \$220B 资本开支豪赌背后的真正护城河并非纯算力租赁，而是围绕「Agent 为第一租户」重写的瞬时沙箱（Firecracker）、<30 秒极速开通、时间限制细粒度权限与压低 P99/P999 尾延迟的 AWS Context 存储底座；在多步长程 Agent 链路中，存储与数据库尾延迟将重新把高毛利生产级工作负载锁回具备全栈网络与数据重力的超大规模公有云。
-- ==推翻条件==：
-  ① 若至 2027 年底，AWS 推出的瞬时数据库、AWS Context 与 Firecracker Agent 沙箱未在主要开发者基准或客户案例中成为主流选择，超过 40% 的高频 Agent 运行时与无服务器推理流量仍流向 Modal、Cloudflare Workers/Containers、Daytona 或 E2B 等独立轻量运行时平台，则「全栈公有云凭借 P999 尾延迟优势垄断 Agent 生产层」的判断被证伪。
-  ② 若 Amazon 2027 财年披露初创与中小企业（SMB）分部对 AWS 增速的边际贡献持续萎缩，且 OpenAI 与 Anthropic 两家大客户在 AWS 总 RPO 占比继续攀升至 > 55%，则 Garman 所称「通过为初创预留 NVIDIA GPU 与 Trainium/Graviton 分散大客户集中度」的战略成效不成立。
 
 ---
 

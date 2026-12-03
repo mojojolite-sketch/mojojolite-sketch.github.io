@@ -70,17 +70,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | 任务判别器 / 云端API | Nua Artificer / 破壳 RoboAPI | 4B 模型做到 MAE 0.4308 逼近前沿大模型，RoboAPI 封装多机械臂 | 判别器外推鲁棒性与云端动作API的稳定性待独立审计 |
 | 工业少样本软件 | Bleu Robotics | 溯因学习回避端到端黑盒与海量遥操数据 | 99%+ 与 1 小时落地指标仅停留在融资宣讲阶段 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.5 · Figure 1: PRIME W0 architecture.](assets/auto_pdf_2b182ce9_fig1.png)
 
 ![原论文 p.6 · Figure 2: Four-stage training pipeline. (1) VLM Pretrain: the vision–language backbon…](assets/auto_pdf_2b182ce9_fig2.png)
 
 - ==观点==：本轮集中发布的成果清晰勾勒出 2026 年底具身软件栈的“分工加速”——动作策略训练正在向“密集子任务切分 + 异步视觉世界模型预测 + 4B 级轻量进度评估器”三层拆解演进，取代单一端到端 VLA 硬抗长程误差的旧思路；同时，诸如 Bleu Robotics 和 破壳机器人 试图通过工程封装绕开海量数据墙，但其真实分水岭仍取决于未经筛选的工厂真机 OOD 验证，不能用仿真（AcrossDEX）或自测套件（PRIME W0 / Artificer）直接外推商用成熟度。
-- ==推翻条件==：
-  1. ① 若 Scale AI FineART 或同类扁平 vs 子任务消融在大于 1 个完整 epoch 的全量训练中，证明普通多语言提示与纯动作模型在不借助子任务标签条件下亦能在空间消歧与跨本体少样本上达到同等效果（差值缩小至 < 3 个百分点），则“密集子任务标注必然带来核心增益”的判断失效。
-  2. ② AcrossDEX 1.0 在后续真机实验（非 Genesis 仿真）中被独立团队证实仅凭 100–200 分钟人手视频预训练即可在物理机械手开盖与复杂接触任务实现 >= 80% 真机成功率且 Flow/Diffusion 反超直接 BC。
-  3. ③ Bleu Robotics 在 2027 年 Q3 前公开合作工厂连续工位实测数据，证明非端到端溯因学习架构在无额外手工状态机编写下确能以 <= 10 次示范实现 <= 1 小时部署与 >= 99% 产线成功率。
 
 ---
 

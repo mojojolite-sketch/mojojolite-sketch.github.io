@@ -69,16 +69,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | [Maxinsights](../entities/companies/Maxinsights.md) MaxSLAM | 硬件硬同步双目头戴 + IMU | 相机 ATE 4.24 mm（58.37 min 动捕对账）；完整率 99.90% | 当日 MaxLoop 质检 96% 良率，已有 200 万h+ 实采现货与 MaxGlove 触觉扩展 |
 | [Unidata](../entities/companies/Unidata.md) Pico 4 Ultra 多目方案 | 消费级头显 + 4×ZED + Orin（软件 NTP 同步） | 无世界系 SLAM 轨迹输出（交付原始立体与 90 Hz 骨骼） | 硬件采购门槛最低，但 11 ms P95 同步限值与 30 fps 限制精微接触对齐 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.4 · Figure 1: The MEgoVista pipeline. A raw recording enters at the left. MEgoVista— gene…](assets/auto_pdf_9266aa56_fig1.png)
 
 ![原论文 p.7 · Figure 2: Validation of the motion-capture-to-camera transform. Left: projected corne…](assets/auto_pdf_9266aa56_fig2.png)
 
 - ==观点==：MEgoVista 的核心工程贡献在于以“标定鱼眼立体初始化固定米制尺度 + 佩戴者手部所有权消歧 + 26 镜头独立动捕按漏检扣分审计 + 14.05× GPU 工程栈”证明了：高质量野外 4D 手物数据的竞争正从单目视觉模型精调转向“自研标定多目穿戴硬件 × 离线几何求解 × 工业级 GPU 调度”的垂直集成；即便如此，14.30 mm 的非对齐手腕绝对误差说明纯靠头戴视觉仍未打穿精细工业装配所需的亚厘米级手物接触真值边界，双腕相机融合与触觉力反馈（如其配套 `MEgo Gripper` 的 0.05 N 阵列）仍是下一步必需拼图。
-- ==推翻条件==：
-  1. ① 若 2027 年底前纯单目基础模型（不依赖多目立体标定硬件）在第三方盲测动捕序列上将未对齐相机系绝对腕部位置误差 `CT-p` 稳定压至 < 10 mm 且多人同框手部所有权误判率 < 1%，则 `MEgo View` 三目鱼眼专用硬件在 4D 手部重建环节的壁垒将被显著削弱；
-  2. ② 若觅蜂科技在未来 12 个月内未能公布基于 `MEgo View` + `MEgoVista` 4D 伪标签规模化训练下游灵巧手/VLA 模型的真实真机成功率对照提升数据（如零样本操作提升 > 20 个百分点），或 `MEgoDeploy` 在含双腕 7 路流全开与室外长时程序列下出现明显算力回落与尺度漂移，则其全套管线的全链条商业化 ROI 将受质疑。
 
 ---
 

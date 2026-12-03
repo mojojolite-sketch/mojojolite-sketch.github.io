@@ -75,12 +75,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 - 本工作台推断：决定生产级 Coding Agent 跨语言成本的核心变量是「预训练语料密度 × 工具链校验确定性 × 止停机制（Early-stop）」，语法表面字节数仅占次要权重。对工业界而言，Rust/OCaml 类强静态类型语言在 Agent 流程中应当采用「Python 先行验证不变量 + 编译器结构化报错引导 + 通过全量单测后强制阻断 `cosmetic refactor` 轮次」的三段式编排，减少目标语言内的盲目试错与冗余抛光。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Coding Agent 在不同编程语言间的 Token 成本差异主要由「非熟悉语言的编译报错拉锯、工具链脚手架困惑（`infra confusion`）与过测后冗余重构」等过程轨迹摩擦驱动（最终代码长度影响有限）；同时评估低资源语言真实工程账单时，必须计入长上下文 Primer 重读与多轮构建导致的 Cache Input 膨胀，否则会低估低资源语言的隐性税负。
-- ==推翻条件==：
-  1. 若后续针对仓库级真实多文件基准（如 SWE-bench Multilingual 或 Multi-SWE-bench）的随机对照实验证明，主流前沿推理模型在控制任务复杂度后，OCaml 或 Rust 的全口径总 API 账单（Output + Cached Input）与 Python 之比收敛至 1.05x 以内（p > 0.05），且过程编译失败重试率低于 5%，则「低资源静态语言普遍存在显著过程轨迹损耗」的判断将被推翻。
-  2. 若主流模型提供商或 IDE/Agent 脚手架（如 Codex、Claude Code）通过默认集成过测硬阻断（Pass-and-Submit）与原生编译器 LSP 反馈，使各模型在所有语言上的 Tokens after Solution 统一降至与 GPT-5.5（42–44 tokens）同一水平，且预训练语料补齐消除了 `python3 -c` 转译绕行，则语言维度的过程耗散差距将不再构成 Agent 选型约束。
 
 ---
 

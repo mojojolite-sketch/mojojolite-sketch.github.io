@@ -67,16 +67,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | [Weave](Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md) | 人机物体交互（HOI）专项动捕片段 | 全身移动抓取 + 灵巧操作一体追踪 | 聚焦高接触物体操作与协同稳定性 | 覆盖极长尾动态跑跳动作的密度不如 GAE / SONIC 通用库 |
 | [HoloMotion-1 Technical Report](HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md) | 大规模混合 Video + MoCap 基础语料 | 统一运动基础模型架构 | 多接口全身策略兼容遥操与上层规划 | 开源全链路实机基准与延迟压力测试仍有待独立复测 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.1 · Fig. 1: Real-time whole-body humanoid teleoperation with GAE. GAE enables humanoid ro…](assets/auto_pdf_dbf0c743_fig1.png)
 
 ![原论文 p.3 · Fig. 2: Overview of GAE framework. GAE consists of three stages: 1) curating a large…](assets/auto_pdf_dbf0c743_fig2.png)
 
 - ==观点==：GAE 把通用全身遥操的瓶颈重心从“单点网络架构（MoE）”成功转移到“千万级多样动作重采样 + 人机几何重配（Humanoid-Proportioned SMPL）+ RoPE 物理前瞻补偿”，证明了无显式在线 IK 求解器的端到端延迟吞吐可支撑 1,300 km 级远程敏捷控制；但 852M 参数的 MoE 代价如果没有配套的蒸馏压缩、机载推理延时白皮书和外置视觉/深度传感器接入，就还只能停留在高配平地演示与数据采集底层工具，无法直接充当家庭/工业移动作业产品的全天候控制器。
-- ==推翻条件==：
-  1. ① 若团队公开 852M GAE 在 Unitree G1 机载 Jetson Orin NX（不依赖台式机无线回传计算）下的独立延迟基准测试，能以 >= 50 Hz 帧率（单步推理 <= 5 ms）稳定跑完含强外部冲击的 100 次高动态格斗—深蹲—单腿连续测试且成功率 >= 95%，则本工作台对其端侧推理算力过载的质疑被推翻。
-  2. ② 若在纯无 MOE（等参数量稠密网络 vs MoE）与同等 10,000 小时对齐训练条件下，学术界或工业界证实 MoE 架构本身在跨技能容量上仍能稳定拉开 >= 10% 绝对成功率差，则“MOE 仅贡献 1%–2% 边际微调”的经验判断失效。
 
 ---
 

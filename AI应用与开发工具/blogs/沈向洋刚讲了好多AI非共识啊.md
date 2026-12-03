@@ -76,12 +76,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 - ⚠️ 本工作台推断：决定 AI 时代一门新编程语言能否从「实验室工程实验」跨入工业主流的，并非单一轮次的语法紧凑度（-12% Output Token），而是「语义密度收益能否跑赢预训练滞后税」。在当前模型参数知识严重偏向 Python/TypeScript/Rust 的窗口期，MoonBit 靠 11.7k Token Primer 与 13% 编译错误几乎吃光了 12% 的代码密度红利；但随着工具链把常用办公/网络能力封装进 `moonx` 预制 Wasm 工具、开源语料（如 `office.mbt`、`SWE-AGI`）随版本定型进入主流基座模型下一轮预训练，以及并发 Agent 推动业界从重型虚拟机沙箱（推高 Server CPU 负载）下沉至轻量 Wasm 运行时，MoonBit 在「0.2 秒类型检查 + 形式化证明 + 语言级沙箱」三位一体的设计位置上具备清晰的长期架构价值；反之，若核心库迭代导致语法频繁破坏模型先验，或 2028 年前未能形成高吞吐真实开源代码库吸引模型厂主动纳入预训练语料，则其生态仍将局限于特定 Wasm 边缘场景与国内科研示范项目。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：编程语言通过「减少所有权/错误处理样板词（Write-Once, Reread-Many）、提供扁平化 KV-Cache 友好结构、以 0.2 秒静态类型检查与形式证明压缩返工轮数、并用预制工具替代重复造轮子」四重机制降低 Token 消耗；但张宏波团队自己公开的 minisql 对照实验证明，MoonBit 1.0 当前实现的 12% 节省严格局限于 Output Tokens 与源码体积，被 1% 语料占比带来的 11.7k Primer 重读税与 2.25 倍编译失败率完全对冲后，当下全流程 API 总成本仍与 Rust 持平（均值 0.94x、中位数 1.12x）。
-- ==推翻条件==：
-  1. 若截至 2027-12-31，主流前沿编程模型（[OpenAI](../entities/companies/OpenAI.md) Codex / [Anthropic](../entities/companies/Anthropic.md) Claude 下一代）在不外挂长 Primer 的零样本/标准仓库条件下重跑 `bobzhang/minisql-moonbit-vs-rust` 基准，MoonBit 的「总 API 成本（含全部输入与缓存读取）」仍未能稳定低于 Rust 至少 10%（即 MoonBit ÷ Rust 均值与中位数均 > 0.90），则「一旦模型语料补齐，语言级密度优势即可自动转化为净 Token 账单节约」的判断将被推翻。
-  2. 若截至 2028-06-30，MoonBit 在 `mooncakes.io` 的月度下载增速回落或核心生态包未能跨过「不依赖手工重写标准数据结构（如 BTreeMap/精确浮点格式化）」的工业门槛，且外部智能体厂商在生产环境中仍普遍采用 Python/TypeScript + MicroVM 沙箱（[Daytona](../entities/companies/Daytona.md) / [E2B](../entities/companies/E2B.md)）而非迁移至 MoonBit Wasm 沙箱交付软件，则「AI 原生语言可借 Agent 生态弯道追平 Rust 级基础设施地位」的路线将被证伪。
 
 ---
 

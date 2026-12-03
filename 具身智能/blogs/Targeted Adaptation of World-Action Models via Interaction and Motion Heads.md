@@ -58,12 +58,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 在 WAM 注意力头机制解释性与微调演进脉络中，前期工作如 DiTFlow 与 HALO 在视频扩散模型中挖掘跨帧运动头，EWAM 揭示具身模型的层级语义递进，Sparse Attention Vectors、SteerAct 与 Robotic Steering 则尝试逐任务挑选激活特征或 LoRA 微调头。HeadLight 区别于逐任务检索路线，一次发现跨任务通用的 Next-Interaction Heads 与 Motion Heads 并在多下游任务与不同 WAM 架构（Zero-WAM、LingBot-VA 及额外验证的开源 WAM）中固定复用，直接证明「视频交互预测」与「动作轨迹执行」在联合 Transformer 内部由可解耦的稀疏子空间各自承载（本工作台推断）。此外作者在 LLM Usage Statement 中如实披露使用 Claude Code、ChatGPT/Claude 与 GPT Image 2.6 辅助编码、作图与背景抠图。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：预训练世界动作模型（WAM）中「哪里交互（Next-Interaction Heads）」与「如何运动（Motion Heads）」在注意力头层面存在显著且可分离的功能专化；只针对这两类稀疏功能子空间（仅 1.1% 参数）进行路由式双损失微调，比全量微调或无差异全层 LoRA 更能抑制视觉背景过拟合、保留通用物理先验。
-- ==推翻条件==：
-  ① 若截至 2027-06-30，在 RoboTwin、LIBERO 或真机跨任务基准上，采用非因果随机子空间微调或高秩全层 LoRA 配合简单正则化/数据增强，在相同 1.1% 可训练参数预算与相同 400 条真机示教下即可追平或超过 HeadLight 的未见任务成功率（68.75%–72.50% 差距缩窄至 2 个百分点以内），则「功能头专化决定微调效率」的机制优势将被推翻。
-  ② 若至 2027-09-30，新一代采用非交叉逐帧注意力（如扩散状态空间模型 SSM / 线性注意力或隐空间无显式像素帧预测的 WAM）架构成为主流，或当真实场景涉及高遮挡长程多阶段双臂移动操作时，基于「下一交互目标掩码 + 相邻帧光流对齐」筛选的固定 24/48 个头在跨任务迁移中失效（成功率低于全量微调），则 HeadLight 发现协议的架构通用性将被推翻。
 
 ---
 

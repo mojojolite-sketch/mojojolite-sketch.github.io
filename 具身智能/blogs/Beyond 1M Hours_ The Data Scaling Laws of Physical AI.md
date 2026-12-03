@@ -138,13 +138,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
    - 客户集中度与车队飞轮替代（Built-in Expiration Date 依然有效）：Maxinsights 披露服务 30+ 家客户、签下 8 份长期复购合同，侧面印证了 Sam Padilla 指出的*“全球付得起百万美元级数据年框的前沿具身买家仅 20–30 家”*完全属实。更具警示意义的是，就在三天前（2026-11-09），PitchBook 发表深度报道《*Physical AI's data boom is a race to get out of the data business*》（已被 Maxinsights 官网 Newsroom 主动收录），直指第三方数采商正面临一场“赶在真机车队回流与物理仿真成熟前逃离纯卖数据业务的赛跑”——一旦 Dyna（商用洗衣房车队）、Generalist AI 或 Physical Intelligence 跨过万台商业工位部署拐点，现场真机自动回流的同分布失败恢复轨迹（On-Policy Failure & Recovery Rollouts）在末端控制精度上天然优于跨形态人手数据。这也是为何 Maxinsights 在官网明确写下战略转向：“Our direction is real-world evaluation and deployment”（向真实世界模型评测、仿真闭环与现场部署延伸）。
    - ⚠️ MaxGlove 穿戴触觉与刚体微米装配的物理鸿沟（本工作台推断）：轻量化穿戴传感手套（如 MaxGlove 与 GENE 电子皮肤手套）可高效捕获人手抓取柔性/日常物体时的法向接触压力分布（$F_n$）与接触时序，大幅加速灵巧手日常操作冷启动；但在过盈配合插拔、精密拧紧等工业刚性装配场景中，人手皮肤软组织形变阻尼与刚性金属/工程塑料指尖的接触刚度矩阵存在本质差异，穿戴手套难以替代机载六维力/力矩传感器与微米级视触觉闭环（如本库收录的 [ForceVLA2](https://arxiv.org/abs/2603.15169) 与 [瞬恒智能 SynDexy C1 1 ms 力控闭环](%E6%8A%8A%E5%B7%A5%E4%B8%9A%E7%B2%BE%E5%AF%86%E5%B7%A5%E5%BA%8F%E4%BA%A4%E7%BB%99%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%9A%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BDSynDexy%20C1%20%E5%AE%8C%E6%88%90%E9%A6%96%E6%AC%A1%E5%B0%8F%E6%89%B9%E9%87%8F%E4%BA%A4%E4%BB%98.md)）。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：具身智能数据赛道已正式告别“盲目比拼原始录制小时数（Recorded Hours）”的草莽阶段，进入以 Scale (Breadth) × Density (Depth) 乘积与 Cost per Unit of New Physical Information（单位新增物理状态转移信息成本） 定价的工业化精炼时代。在 2025–2027 年基模冷启动窗口期内，以 Maxinsights 为代表、握有硬件级双目同步标定（MaxSLAM 4.24 mm）、自动化质检闭环（MaxLoop 96% 端到端良率）与轻标定触觉采集（MaxGlove）的工业化供应商，确实击败了散户众包模式（Eidon AI）并成为 Dyna-2 与 Genesis AI GENE-26.5 不可或缺的外部燃料库；但从 3–5 年终局看，纯卖离线人类采集小时数仍受制于 20–30 家窄买家池与下游真机车队回流替代，第三方数据商唯有率先定义“边际信息增益”与“物理状态分类学覆盖率”两大行业评测标准并切入真机评测（Eval）与部署运维工具链，才能跨越周期留存软件级估值溢价。
-- ==推翻条件==：
-  1. 纯像素无标定缩放推翻密度壁垒：若 2027 年底前开源世界—动作模型仅凭无硬件同步、无深度/触觉传感器的互联网或众包原始视频（如纯 Human-1M 无标签视频，零 MaxSLAM 级相机位姿与零 MaxGlove 触觉手套输入），在包含抽屉卡阻、双臂工具协同与单手磕蛋等接触密集型基准上仅靠 <1 小时真机微调即达到与 GENE-26.5 持平（差距 <3%）的自主成功率，则 Axis II 高成本仪器化密度采集的商业溢价将被证伪；
-  2. 合成仿真全面替代真人数采：若以 [光轮智能 Newton](../entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) 校准级刚柔耦合仿真 + FLORA 自动奖励生成为代表的纯合成管线，在 2027–2028 年将新物理状态（含织物缠绕、流体与多指接触）的边际生成成本压降至真人穿戴采集（\$5–\$20/可用小时）的 1/10 以下且零 Sim-to-Real 性能折损，则 Maxinsights 的万人跨国人工采集网络将提前遭遇产能过剩；
-  3. 独立评测与经常性合同锁死终局护城河：反之，若 Maxinsights 在 2028 年前成功发布行业公认的“物理状态分类学覆盖度与边际信息增益”自动化评测基准，将其经常性年框客户从当前的 8 家扩展至 >40 家（切入传统工业自动化、车企与消费硬件巨头），且评测/软件工具链经常性收入占比突破 50%，则将推翻“第三方具身数据商具备内置消亡倒计时”的审慎折价判断。
 
 ---
 

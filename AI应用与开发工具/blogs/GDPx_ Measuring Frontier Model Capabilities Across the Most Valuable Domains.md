@@ -53,12 +53,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 - ✅ 本工作台核查 ③（横向对比 Mercor Labor Benchmark Map 与 APEX-Agents）：在本库已归档的 [90% 的美国工作，没有任何 AI 基准覆盖](../../AI训练与数据/blogs/90%25%E7%9A%84%E7%BE%8E%E5%9B%BD%E5%B7%A5%E4%BD%9C%EF%BC%8C%E6%B2%A1%E6%9C%89%E4%BB%BB%E4%BD%95AI%E5%9F%BA%E5%87%86%E8%A6%86%E7%9B%96.md) 中，Mercor 映射美国劳工部 O*NET 923 种职业、18,797 项任务指出 90% 的美国工时缺乏现有基准覆盖；而在同赛道 [Mercor APEX-Agents & AI Consumer Index (ACE)](Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md) 中，480 项投行/咨询/律所跨软件仿真任务最高 Pass@1 也仅 24.0%（且连续 8 次全过的 pass^8 仅 6.5%–13.4%）。SemiAnalysis GDPx（12.0%）与 Mercor APEX-Agents（24.0%）共同交叉印证：一旦脱离单轮问答进入跨多软件、多小时的长程状态保持，前沿模型独立交付率普遍卡在 10%–25% 区间。
 - ⚠️ 本工作台推断（12% 基准与 Anthropic ~900% NRR 的真实传导机制）：结合本库 [Anthropic 路演纪要全文+PPT](../../AI产业与商业/blogs/Anthropic%20路演纪要全文%2BPPT.md) 披露的 9M26 营收 \$332.42 亿、10 月 ARR 约 \$810 亿及企业/API 净收入留存率（NRR）约 900% 可见，企业付费扩量并不以「模型 100% 替代人类自主完成 8 小时任务」为前提。当前商业爆发来自「工程师或研究员主导的人机协同 Harness（如 Claude Code）」，哪怕端到端一次全过率仅 12.0%，单任务吞吐 548,000 输出 token 已成常态，反而因试错迭代与局部验证放大了 token 消耗斜率；真正被 12%（及 Finance/Legal 0%）锁死的，是无专业人员兜底的全自动白领外包场景。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：GDPx 以 11 域 206 项 8 小时原生 harness 评测将行业能力水位从 80%–90% 虚高重置至 12.0%，精准划定了当前商业落地的边界——token 消耗型研发辅助（Claude Code / Antigravity / Codex）已跨过可用拐点（对应 Anthropic ~900% NRR），而高合规容错率为零的端到端金融与法律自主交付（0%）在未来 12 个月仍难规模化放量，模型竞争重心正从榜单刷分转向单位成本（Gemini 4 Carbon \$16.29 vs Opus 5.5 \$51.41）与安全分类器精确度优化。
-- ==推翻条件==：
-  1. 若在 2027 年 Q2 前下一代主流旗舰模型在 GDPx v1.0 未放宽判分标准的条件下将综合 pass@1 突破 35.0% 且 Finance 与 Legal 分域得分同步升至 25.0% 以上，同时保持单任务有效交付成本（计入重试次数后）低于 \$100，则「自主知识工作短期难脱人工复核」的判断将被证伪。
-  2. 若企业大模型主要客户（如头部财报或 SEC 披露口径）显示非编程类金融、法务自主工作流在 2027H1 贡献的按量 API 增量收入占比超过 40%，且无需配套专业人员实时审校，则表明 GDPx 的二元苛刻判分低估了真实商业替代弹性。
 
 ---
 

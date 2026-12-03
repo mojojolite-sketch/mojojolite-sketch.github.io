@@ -77,13 +77,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ---
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线。其真正护城河并非模型结构本身，而是 NVIDIA 将 Isaac Lab 仿真器、Cosmos 世界模型与 GR00T 权重深度耦合的数据合成飞轮。
-- ==推翻条件==：
-  1. ① 合成数据边际收益饱和反驳：若在独立复现实验中，剔除全部 Cosmos 生成视频与 Ego4D 人类视频潜动作预训练、仅保留 OXE 真机数据与 DexMimicGen 仿真数据后，GR00T N1.5 在 Fourier GR-1 或 Unitree G1 100% 真机微调基准上的平均成功率回落幅度小于 3%，则证明无标签视频逆动力学潜动作对真机控制精度的实质贡献有限；
-  2. ② 跨本体零样本失灵反驳：若将预训练好的 GR00T N1.5 部署到未见过的第三方向量灵巧手（如 16-DoF 腱绳驱动手）或全新双臂本体时，在提供 < 20 条真机演示的条件下任务成功率低于 25%，证明其 Embodiment-Specific MLP 头仍需大量特定硬件微调；
-  3. ③ 端侧算力锁定反驳：若竞争对手基于纯开源 Qwen2.5-VL 或 PaliGemma 配合消费级显卡即可跑通同等 50Hz–100Hz 控制精度，无需依赖 Isaac Sim / Cosmos 专有合成管线即可在真机长程任务上超越 GR00T N1.5 10 个百分点以上。
 
 ---
 

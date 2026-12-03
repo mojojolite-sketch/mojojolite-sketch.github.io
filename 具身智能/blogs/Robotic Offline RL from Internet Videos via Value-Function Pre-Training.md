@@ -58,17 +58,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 - ❌ 视角与高度敏感性缺陷（作者自承）：论文第 6 节明确承认，包括 V-PTR 在内的所有当前方法对工作台高度、相机安装角度与机器人构型偏移仍高度敏感——一旦真实部署相机偏离 Bridge 肩部视角，阶段二桥接收益将快速衰减。
 - ⚠️ 算法路线演进定位（本工作台推断）：V-PTR 代表了 2023 年在“缺乏大规模真机跨本体数据时，用纯视觉 ResNet-50 + TD Value Function 榨干 Ego4D 人类视频”的离线 RL 路线顶点，也直接孕育了 Sergey Levine 与 Aviral Kumar 等团队后续向更大规模 VLA 与物理上下文学习（如 Physical Intelligence、GEN-1.5、Skild S1）演进；但其依赖固定二阶段 15 万条同构型机器人数据桥接、且绝对成功率徘徊在 41%–61% 之间的结构性瓶颈，决定了它只能作为表征与价值初始化底座，无法单靠 CQL 直接满足工厂级零样本泛化需求。
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.1 · Figure 1: Video pre-training for robots (V-PTR) pre-trains by learning value function…](assets/auto_pdf_c3edece6_fig1.png)
 
 ![原论文 p.4 · Figure 2: Network architecture. V-PTR first pre-trains image representations by train…](assets/auto_pdf_c3edece6_fig2.png)
 
 - ==观点==：V-PTR 的核心贡献在于用可复现的实证打破了“自监督重建/对比特征足以支撑机器人控制”的 CV 惯性——当下游控制器采用价值驱动的 Offline RL 时，上游视频预训练必须使用同构的时序差分价值目标（ICVF）并剔除 BatchNorm，才能学出对干扰物免疫、对齐操作意图的状态表征；但受限于 ResNetv2-50 容量与仍需同构型 Bridge 机器人数据做阶段二桥接，单靠价值函数预训练无法跨过“视角/高度偏移即大幅掉点”的工业实用门槛。
-- ==推翻条件==：
-  1. ① 方法论路线证伪条件：若在严格同等的 Ego4D 400 万帧 + Bridge 15 万条数据预算下，使用更大容量的 ViT/VLM 掩码自编码器或下一帧世界模型（World Model）预训练配合与 V-PTR 相同的 CQL 阶段二/三微调，在 WidowX 干扰物测试（Scenario 2）中同样达到 ≥42% 成功率且 SARSA 价值拟合误差低于 V-PTR，则“TD 价值预训练在视频到 RL 迁移中具有不可替代结构优势”的核心主张将被推翻。
-  2. ② 跨视角扩展正向突破条件：若后续将 V-PTR 的 ResNetv2-50 替换为多视角 3D/4D 几何编码器并在多样化跨本体数据集（而非单一视角 Bridge）上联合执行阶段二预训练，在相机高度/角度人为偏移 ±20% 的未见真机桌面下仍能维持 ≥50% 零样本成功率，则本文第 6 节指出的视角敏感性上限将被打破。
-  3. ③ 极低样本工业门槛检验条件：在仅提供 ≤10 条演示且存在多干扰物的复杂长程任务（如连续两步以上工具使用或铰链门操作）中，若 V-PTR 无需阶段二 15 万条同构型机器人数据即可稳定达到 ≥60% 成功率，则“阶段二同构型机器人数据桥接不可或缺”的推断将被修正。
 
 ---
 

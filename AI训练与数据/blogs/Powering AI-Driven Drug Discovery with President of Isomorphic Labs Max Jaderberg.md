@@ -51,12 +51,8 @@ Max Jaderberg 明确表示 Isomorphic Labs 绝不对外出售 API 或模型 Toke
 
 - ⚠️ 高毛利管线账的资本前提（本工作台推断）：交叉核对 AI医药 赛道《[Recursion Pharmaceuticals Q3 2026 Form 10-Q](../../AI医药/blogs/Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q_%20Revenue%20Jumps%20to%20%2418.55M%20%28%2410M%20Sanofi%20Milestone%29%20&%20Net%20Loss%20Narro.md)》可见，“不做 API、押注自研管线”极其依赖母体或一级市场巨额耐心资本托底——Recursion 在 2026 前 9 个月研发仍消耗高位现金、营收仅 \$32.69M（靠 Sanofi 单笔 \$10M 里程碑撑起 Q3 的 \$18.55M），最终不得不在 10 月以约 \$3.04/股折价增发 6,150 万股募资 \$1.872 亿续命，甚至曾用 RXRX 股票向卖水人 Tempus AI 抵付数据应收账款。Isomorphic 依靠 Alphabet 算力与 \$600M 外部融资暂时绕开了二级市场折价摊薄，但若其引擎设计的分子无法在人体 Phase 1/2 显著压低毒性失败率，远期里程碑依然无法线性兑现。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==AI 药物设计的基础结构预测能力已在 2026 年随 RFD4-Proteina 与 Boltz-2 快速平权，Isomorphic Labs 拒绝出售 API/Token 而选择闭源垂直整合，能否跑通高毛利商业闭环的唯一试金石不再是分子对接得分，而是其模型对人体临床毒性与 ADMET 成药性的真实预测胜率，以及能否在耗尽 \$600M 融资与药企首付款前拿到首批人体临床概念验证数据==。
-- ==推翻条件==：
-  1. ① 若截至 2028 年底，Isomorphic Labs 内部主导及联合 Eli Lilly、Novartis 推进的候选分子仍未实现任何一项进入人体 Phase 1/2 临床并展现出优于传统小分子基线的安全性与药代读数，或同期开源基座结合外部 CRO 湿实验的管线临床转化率反超闭源平台，则其全闭源不开放 API 的高溢价逻辑将被证伪。
-  2. ② 若 Isomorphic Labs 在未来 24 个月内宣布向中小 Biotech 开放商业 API 或推理 Token 订阅以补充现金流，说明高周期管线资本回收期已迫使其向软件卖水模式妥协。
 
 ---
 

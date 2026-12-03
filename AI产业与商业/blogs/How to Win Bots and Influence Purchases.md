@@ -62,13 +62,8 @@ topic_confidence: 0.9246
 - 主体档案协同：联合实测方 [The Prompting Company 档案](../entities/companies/The%20Prompting%20Company.md) 证明其首批客户涵盖 Vercel 与 Cloudflare 等边缘开发底座，而 Cloudflare 自身却因域名续费定价策略在 Agent 跑分中落后于透明定价的 Porkbun（第 17 vs 第 9），侧面印证即使具备基础设施壁垒的厂商也必须重构机器可读报价；在清算支付端，[Stripe 档案](../entities/companies/Stripe.md)（Link 单次虚拟卡）与 [OpenAI 档案](../entities/companies/OpenAI.md)（ChatGPT Wallet 令牌 + WebMCP）正把支付清算权从传统硬件卡包上移至云端对话审批，直接对标 [a16z 档案](../entities/companies/a16z%20%28@a16z%29.md) 重播访谈中的 Apple Pay 端侧硬件控制点。
 - 本工作台推断：对照库内 [Bending Spoons 档案](../entities/companies/Bending%20Spoons.md)（接盘邮件工具 Mailchimp）与 [Navan 档案](../entities/companies/Navan.md)（商旅直接交付改签结果），B2A 实测揭示了工作流软件与电商分发的同一条淘汰线——当 Agent 仅打开 3 个商品页、跳过 100% 登录墙且惩罚隐形涨价时，缺乏专有库存密度（Expedia）、直连协议权限（Stripe Link / Shop Pay）或端到端履约能力的中间层将被直接跳过，而 [a16z 档案](../entities/companies/a16z%20%28@a16z%29.md) 所追踪的 B2A 优化工具与令牌支付网关正成为新收费站。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：个人 Agent 购物并不会带来完全去中心化的长尾 DTC 乌托邦，而是将旧时代「Google 关键词竞价 + 视觉落地页」重塑为两层新控制点：上层是==目录接入与机器可读全包定价标准==（Meta Commerce Manager、Businesses in ChatGPT、Shopify Catalog 与无首年锁价的平坦报价，决定能否挤入仅 3 个页面的短名单），底层是==聚合平台与令牌化支付网关==（Expedia/Booking.com 靠选项密度承接旅游预算，Stripe Link/Shop Pay/ChatGPT Wallet 跨越 100% 登录墙拦截）；对同时承担 Agent 基础设施护城河与自身 SaaS 商业变现的厂商（如 Cloudflare），2027 年增量取决于机器可读 API/MCP 暴露与全周期透明定价改造。
-- ==推翻条件==：
-  1. 截至 2027-06-30，若开源浏览器 Agent 或深度搜索模型普遍将单次比价检索深度从平均 3 个商品页扩展至 >30 个长尾独立站，且品牌通过原生 MCP 与联合免密登录使 YipitData 口径 Top 50 商家中纯粹单一品牌 DTC 官网消费占比反超 50%（而非当前聚合/平台/多品牌合计 55%），则「聚合平台垄断 Agent 早期交易份额」的判断将被推翻。
-  2. 若 Meta Muse 与 ChatGPT 在 2027 年推出的商业赞助排名（Sponsored Listings）实质性压倒全包成本排序，导致类似 Porkbun（第 9 名）的无商业合作中小透明定价厂商跌出同类科技榜单前 30，而靠返佣与首年套路溢价的巨头重占榜首，则「Agent 优先奖赏平坦透明定价」的推论将被修正。
-  3. 若 Amazon 在 2027 年上半年前对 Muse、Instinct 与 Dots 全面解除结账拦截（或与 Stripe Link / OpenAI 达成双向结账协议），使 Grok Bot 当前 17.5% Amazon 外链份额的独占优势消失且 YipitData 纳入 Amazon 后渠道集中度结构重排，则现行四大 Agent 渠道分流格局将被改写。
 
 ---
 

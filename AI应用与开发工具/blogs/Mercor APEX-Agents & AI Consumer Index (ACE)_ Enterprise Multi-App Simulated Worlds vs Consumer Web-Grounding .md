@@ -88,13 +88,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 - ✅ 本工作台核查（生态协同闭环验证）：Mercor 既自研 Archipelago 并收购 Deeptune，又携手 CEO Brendan Foody 参投 Daytona，是因为两者处于上下游互补层：Deeptune 与 Archipelago 解决上层企业软件语义仿真与快照判分，而当实验室用该环境做 GRPO / PPO 并行采样时，单题同时派生数千条 50–100+ 步长轨迹，底层必须调用支持亚百毫秒拉起与内存分叉的 MicroVM 集群承载海量 Server CPU 进程，与本库《[Meta收购Conductor](Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md)》中「Agent 1:20 CPU/GPU 剪刀差引爆 MicroVM 基础设施开支」的推论完全契合。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：本工作台推断，前沿大模型在单轮知识问答上的边际进步已无法外推至真实商业交付——APEX-Agents 全员 Pass@1 <= 24.0%（Pass^8 <= 13.4%）证明跨软件长程执行受困于检索轮次、上下文腐化与误删风险（Gemini 3 Flash 以 5.3M tokens 高周转才勉强领先），而 ACE 网购域全员 <50% 证明通用联网搜索打不穿商业反爬与实时交易状态。在产业格局上，Mercor 凭借「免费高区分度基准定义短板 → 500 万专家网络产出初始环境与 Rubric → Deeptune / Archipelago 沙盒批量合成 RL 轨迹」的三级跳，正试图摆脱 30%–35% 净毛利人力外包的估值折价；未来 18 个月，企业级 Agent 基础设施的定价权将向掌握高保真可重置企业状态仿真器（Mercor / Plato）与交易级授权接口的厂商集中。
-- ==推翻条件==：
-  1. 原生基座模型在不依赖外部专家 RL 环境合成轨迹的条件下自发突破长程瓶颈：若 2027 年上半年内发布的新一代基座模型仅凭通用预训练与自博弈推理，在未采购 Mercor / Plato 类专有企业软件仿真轨迹的前提下，于 APEX-Agents（或同级闭源留存集）上的单次 Pass@1 跃升至 65% 以上、连续 8 次稳定通过率 Pass^8 突破 50%，则第三方高价专家 Rubric 与离线仿真数据包采购刚需将大幅萎缩。
-  2. Mercor 软件化毛利率跃迁受阻、净留存率滞留人力外包区间：若截至 2027 年底，Mercor 的 RL 仿真环境（Deeptune 整合产品线）软件订阅与合成数据收入占总流水比重仍低于 20%，平台整体毛利率（扣除支付给人类专家的 Stripe 分账后）长期停留在 35% 以下，且伴随大模型原厂削减外包人工标注预算导致 Gross Billings 环比停滞，则其 $200 亿美元 Series D 隐含的软件基础设施溢价逻辑将被证伪。
-  3. 头部零售电商全面开放标准化 MCP / Agentic Commerce 实时结算协议：若 Amazon、Walmart、Shopify 等主流电商在未来 12–18 个月内向大模型原厂全面开放零反爬拦截的官方实时库存、动态定价与一键下单协议（如标准化 Agentic Checkout API），使前沿模型在 ACE Shopping 域的平均得分从 <50% 直接跃升至 80% 以上，则当前困扰消费级购物 Agent 的实时 Grounding 断崖将被协议层直接抹平。
 
 ---
 

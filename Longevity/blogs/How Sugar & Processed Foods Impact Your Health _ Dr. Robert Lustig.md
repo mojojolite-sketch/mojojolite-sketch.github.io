@@ -53,12 +53,8 @@ topic_confidence: 0.8383
 - 回应用户关注点（Andrew Huberman 加入 Longevity 信源的定位裁决）：本工作台核查并锁定 Huberman Lab 官方三端稳态入口——YouTube 官方频道（`UC2D2CMWXMOVWx7giW1n3LIg`，[youtube.com/@hubermanlab](https://www.youtube.com/@hubermanlab)）、官方单集归档页（[hubermanlab.com](https://www.hubermanlab.com/)）与官方 Podcast RSS（[feeds.megaphone.fm/hubermanlab](https://feeds.megaphone.fm/hubermanlab)）。本工作台推断：Andrew Huberman 属典型的专家对谈型视角信源（role=lens），优势在于以 3 小时以上长对话构建内分泌与抗炎代谢知识框架，并通过 Show Notes 集中暴露 PubMed/DOI 文献池；将其接入 Longevity 赛道时须坚持「以 Huberman Lab 为选题触发与论文索引入口，以 Show Notes 内嵌的 PubMed/ClinicalTrials 文献为定量定论依据」，不被赞助口播或单一嘉宾叙事替代一线试验核查。
 - 与 Longevity 既有抗炎及久坐研究衔接：库内已有 Deakin University 证实高剂量 Vitamin C 通过中和餐后 ROS 熄灭 SAA1 先天免疫空转，以及 Lund University（N = 9,418）与 Maastricht University CRIS 证明每日久坐 >= 10 小时需叠加每周 >= 150 分钟活动与间断微动保活 LPL 与内皮剪切应力；本集引入的 Robert Lustig 糖代谢与超加工食品框架在机制上补齐「高果糖负荷 → 肝脏异位脂质堆积（+132%–143%）→ 胰岛素/瘦素抵抗与肠漏炎症」的上游膳食驱动端，与久坐骨骼肌 LPL 沉默形成 Longevity 抗炎稳态的双侧对照。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：将 Andrew Huberman（Huberman Lab）引入 Longevity 信源库时，应定位为「长篇机制拆解与一手文献索引枢纽」而非独立临床数据真源；在糖代谢议题上，6 个月人源随机对照试验（Maersk 2012, PMID 22205311）已确凿证实每日饮用含糖软饮显著推高肝脏、骨骼肌与内脏脂肪，但访谈中“人工甜味剂同样诱发显著胰岛素升高与体重增加”及“商业超加工食品可通过 Metabolic Matrix 配方重构消除代谢损伤”两项外推结论目前尚缺同等周期、去商业赞助利益冲突的人体随机对照硬终点验证。
-- ==推翻条件==：
-  1. ① 配方重构与非营养性甜味剂临床硬终点推翻条件：若在 >= 100 名代谢风险成人中开展 >= 6 个月无食品/甜味剂企业资助的双盲随机对照试验，采用 1H-MRS 实测证明按 Metabolic Matrix（PMID 37063330）重构的超加工食品组与等热量天然原型食物组在肝脏脂肪分数、HOMA-IR 及 hs-CRP 上无统计学差异，或证实阿斯巴甜/甜菊糖/罗汉果苷饮品同样诱发 >= 50% 肝脏脂肪增量，则本工作台对两项外推的审慎边界将被推翻。
-  2. ② Huberman Lab 信源筛选偏差修正条件：若连续追踪 Huberman Lab 最近 20 期代谢与长寿单集发现其 Show Notes 存在系统性选择偏倚（仅摘录支持嘉宾立场的阳性小样本研究而忽略同主题大型阴性 Meta 分析或 Cochrane 综述），且商业赞助产品与其节目结论存在未披露冲突，则应下调该信源在 Longevity 赛道的参考权重并仅做原始论文 URL 抓取。
 
 ---
 

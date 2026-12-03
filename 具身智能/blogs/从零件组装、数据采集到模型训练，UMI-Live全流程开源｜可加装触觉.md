@@ -61,16 +61,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | Pixel-UMI (前序档案对比) | 传感器化人体演示直接对齐环境感知 | 偏轻量传感器 | 环境感知更强 | 缺乏与 UMI-Live 等同体量的开箱异步入库工具链 |
 | 真机遥操作 (ALOHA / UMI-Teleop) | VIVE 外部追踪 / 主从臂编码器直读 | 需部署成对实体臂或基站 | 无人类与机器人本体动力学差异 | 无法带出户外，数据采集场景与空间受限 |
 
-### 观点与可反驳条件
+### 核心观点
 
 ![原论文 p.1 · Figure 1: UMI-Live connects in-the-wild bimanual collection and automated processing…](assets/auto_pdf_9862a1bd_fig1.png)
 
 ![原论文 p.2 · Figure 2: Assembled UMI-Live hardware. (a) Front view showing the wrist camera and Ar…](assets/auto_pdf_9862a1bd_fig2.png)
 
 - ==观点==：UMI-Live 是 2026 年极少数把“手持端侧采集 + 异步 SLAM 清洗 + LeRobot 标准入库”做成完整可复现全流程开源工具链的优质工程，对实验室与中小团队起步极具参考价值；但若因此把“90% 人类手持示范微调达成 10/10”直接理解为纯野生 UMI 无需机上遥操及多任务泛化已彻底打通，则属过度外推——现有论文数据只验证了窄分布高复现单任务（6 颗橙子），且缺乏 UMI-only 与 FlexiTac V2 触觉的定量实证。
-- ==推翻条件==：
-  1. ① 团队或第三方在 `AfterQuery-Research/umi-live` 仓库补充发布完整的 0% UMI-Teleop（100% 纯 UMI-Live 数据）对照实验与多种子多任务评测，且在包含形变体（如叠毛巾/倒水）的真机测试中仍保持 >= 80% 成功率。
-  2. ② 作者正式发布将 FlexiTac V2 压阻阵列接入主干 `umi-live-core` 管线与 LeRobot schema 的完整代码、驱动及对比消融报告，证明加入触觉通道相比纯双腕视觉在接触敏感任务（如插拔、划火柴）上带来 >= 15 个百分点的稳健提升。
 
 ---
 

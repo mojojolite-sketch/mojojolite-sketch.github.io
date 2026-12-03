@@ -402,12 +402,8 @@ Open-Source Library: GABRIEL (Generalized Attribute Based Ratings Information Ex
   3. Provides the direct microeconomic basis for Section III ("The Layering" / "The evolving employment contract") and Section IV ("Incomplete contracts") of "The Future of the Firm": in classical Coasean (1937) and Grossman-Hart-Moore (1986/1990) / Holmström (1979) contract theory, firms must vertically integrate or rely on rigid authority because rich qualitative performance is "observable but not verifiable" (or too costly to measure, forcing firms to measure "pantomimes of work" like mouse wiggles and green status dots). By turning qualitative work artifacts and communication threads into cheap, verifiable measurements ("a monitor that understands"), LLMs alter both the internal principal-agent monitoring constraint and the external incomplete-contract boundary of the firm.
 ```
 
-### 观点与可反驳条件
-
+### 核心观点
 - 观点：本工作台推断，OpenAI《The Future of the Firm》最有穿透力的洞察不在于「AI 会取代岗位」，而在于「Bigger scope is easier to adopt」与语义监工对委托代理摩擦的重构——但由于外部闭源模型自我入职企业后会形成高转换成本的组织资本转移，现实企业边界演化未必单向坍缩为文末设想的纯外包个体公司，而更有可能在核心专有数据层触发反向内化与多模型防锁定架构。
-- 推翻条件：
-  1. 若未来 24 个月内，美国或主要经济体企业数据实证显示采用企业级 Agent 编排后，头部大企业不仅未因 Vendor Hold-Up 担忧缩减外部闭源模型权重与记忆托管，反而普遍将核心组织上下文（Slack、代码库、客户决策流）单厂商全量托付并实现平均组织层级净压缩 >30%，且未发生显著初级人才断层引发的生产事故，则本文第三节关于「学徒制断代与供应商敲竹杠」的制约判断将被弱化。
-  2. 若实际企业采购数据表明，能够跨团队整合完整端到端工作流的高范围 Agent（Interleaving / Layering）在组织内的采纳速度与 ROI 持续显著低于针对单一工位 Copilot 辅助的点状工具（即「Bigger scope is easier to adopt」不对称定律在实际组织摩擦中失效），则原文核心理论主轴需重写。
 
 ---
 

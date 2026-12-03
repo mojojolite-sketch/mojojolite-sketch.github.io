@@ -50,11 +50,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 从工具链治理维度看，Philipp Schmid 的方案与近期多 Agent 工程收敛方向高度一致：在接口侧，将约束收束进强类型 Schema 与 CLI 错误提示，等价于把自然语言软提示替换为确定性代码边界，减少系统提示词膨胀；在状态侧，相比依赖单线程无限拉长再靠摘要压缩续命，Handoff 文件加轻量会话分叉把「上下文状态管理」显式化，既保住 Prompt Cache 的 95% 成本折让，也避免摘要信息损毁引发的二次读库开销。不过该模式把部分责任转移给了 Skills 索引质量与阶段切分纪律，若项目级规范缺乏自动化校验门禁，长期仍可能退化回人为维护的陈旧文档。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：面向具备强推理与工具遵循能力的新一代编码模型（如 Gemini 4 Neon），上下文工程的核心杠杆已从「堆叠禁止性规则与 Few-shot 示例」转向「极简通用底线 + 强类型工具 Schema + 阶段性 Handoff 保全 Prompt Cache」。
-- ==推翻条件==：① 若第三方受控基准（如 Terminal-Bench 4.1 或 SWE-sweep）的公开消融实验显示，在 Gemini 4 Neon 上剔除系统指令中的 Few-shot 示例与风格约束后，复杂边界任务的工具调用一次成功率或通过率反而显著低于保留示例的对照组。
-- ==推翻条件==：② 若 Google 后续在 Gemini API 或 Antigravity 服务端推出无损前缀缓存感知的自动 Compaction 机制，使 200k–500k Token 区间压缩后的缓存重命中成本与长程准确率衰减趋近于零，从而使人工维护 Handoff 文件与会话分叉失去净收益。
 
 ---
 

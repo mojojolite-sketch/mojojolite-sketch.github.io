@@ -44,10 +44,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 - 对应具身智能主线 T2（PB 级数据 I/O 与索引瓶颈）与 [MCAP/LeRobot/RLDS 对比](../../具身智能/blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)：本工作台推断，具身数据基建正明显分化为「采集格式（MCAP）」与「控制面索引（Event + Manifest）」两层。纯开源工具（如自建 ROS bag + 对象存储）缺乏跨设备事件检索与时间轴切片能力，而训练格式（LeRobot Parquet / RLDS TFRecord）不适合机端断点追加写入。Foxglove 用 Foxlet + `foxglove.Event` 卡住「传感器录制到云端可检索索引」这一中间层，也是后续连接 [Foxglove Datasets 与 Automations](../../具身智能/blogs/Curate%20training%20data%20from%20your%20robot%20logs.md) 的前置管道。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：具身车队的数据瓶颈首先不是训练集群算力，而是从机端采集、弱网回传到按事件索引的控制面缺失；Foxglove 以开源 MCAP 为兼容底座、以事件解耦与轻量化 Foxlet 占据采集到云端索引层，卡位清晰。
-- ==推翻条件==：① 头部机器人本体厂与云厂商在 12 个月内普遍采用直连对象存储的开源替代链路（如原生 ROS 2 + 开源 MCAP 索引器 + 自研元数据表）并实现零迁移成本平替，使 Foxglove 仅停留在可视化客户端定位而无法向商业团队收取平台控制面席位/流量费；② 在百万小时级多相机真实真机车队中，Foxglove Event 索引与跨录制对比查询延迟无法收敛到秒级，迫使大客户回退至自研 Parquet/Iceberg 数据湖。
 
 ---
 

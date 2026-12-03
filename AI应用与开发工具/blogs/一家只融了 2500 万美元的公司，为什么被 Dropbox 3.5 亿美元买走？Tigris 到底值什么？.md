@@ -292,12 +292,8 @@ Dropbox CFO 在财报电话会上非常坦诚：单纯卖 S3 对象存储的毛�
 - ⚠️ 本工作台核查（请求费与基准测试口径纠偏）：Tigris 在 [官方定价页](https://www.tigrisdata.com/pricing/) 当前并非完全免除一切 API 请求费，而是在每月 5GB 存储 + 10,000 次 Class A + 100,000 次 Class B 免费额度之后分别按 $0.005/千次与 $0.0005/千次计费（但对比 Bucket Forking/快照功能自身明确不额外收费）；此外，[1,000 万 1KB 小文件 YCSB 基准](https://www.tigrisdata.com/blog/benchmark-small-objects/)（P90 读延迟 <8ms vs S3 42ms vs R2 >199ms）系 Tigris 团队在 Oracle Cloud 西海岸单点测试发布，多云跨洲真实生产环境下与 Cloudflare R2 的差距幅度仍有待第三方独立复测。
 - ✅ 本工作台推断：Dropbox × Tigris 的真正定价权不在于“只靠 $0.02/GB 存储比 AWS 便宜”，而在于利用 Dropbox 已折旧摊平的 Magic Pocket 硬件底盘承接本来会拖垮独立创业公司毛利的零出口费带宽开销，进而把数千家多云 AI 开发者顺滑导流至上层 Agent File System 与企业合规权限层。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Dropbox 以 $350M 全现金收购 Tigris Data 并非防御性概念并购，而是精准互补的“重资产裸金属硬件 + 零出口费多云调度软件”垂直整合——Magic Pocket 消除了 Tigris 独立运营阶段当“二房东”的带宽与机房租金挤压，而 Tigris 的 FoundationDB 小文件引擎与 O(1) Bucket Forking 则为滞涨在 0.8% ARR 增速的 Dropbox 打开了 DBX Agent Cloud 开发者增量入口，最终估值重构取决于数据重力能否向上转化为第 2、3 层高毛利企业 Agent 软件订阅。
-- ==推翻条件==：
-  1. 若 Dropbox 在 2027 年 2 月财报披露窗及后续两个季度数据显示，Tigris 独立 ARR 体量过小或以“仅搬存模型权重/图片但极少付费调用 Agent File System 与 Content Processing”的零出口费流量套利客户为主，导致 DBX Agent Cloud 长期拖累 Dropbox 整体 GAAP 毛利率跌破 75% 且未能拉动 Total ARR 同比增速重回 3% 以上，则“存储引流向上转化高毛利软件层”的套利闭环假设将被证伪。
-  2. 若截至 2027-Q4，Cloudflare R2（叠加 Workers / Containers / Basin）或三大云厂商（AWS S3 Express One Zone 大幅降价或放松跨云 AI 算力出网豁免协议）推出同类桶级零拷贝分支与低价小文件索引，令多云 AI 开发者停留在原有平台而不迁移至 DBX Agent Cloud，则 Tigris 的护城河持续性与独立生态扩张逻辑应被下修。
 
 ---
 

@@ -1,6 +1,6 @@
 # ResearchWorkbench · 投研笔记本（Leuchtturm1917 Edition）
 
-更新日期：2026-12-02 · 8 个核心赛道图谱 · 853 个一手信源主体 · 361 篇单篇导读 · 6 份专题深挖
+更新日期：2026-12-03 · 8 个核心赛道图谱 · 853 个一手信源主体 · 361 篇单篇导读 · 6 份专题深挖
 
 ## 01 · 当前研究重点（Focus）
 
@@ -46,7 +46,7 @@
 - `M 11.30` · **[Compose your robotics data platform](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Compose%20your%20robotics%20data%20platform.md)**（具身智能 · Foxglove · 原刊 `2026-10-15`）
 - `M 11.30` · **[Taking On Apple & Building a Cult Following | Carl Pei, Nothing](https://mojojolite-sketch.github.io/AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md)**（AI产业与商业 · David Senra (Founders Podcast) · 原刊 `2026-11-29`）
 - `M 11.30` · **[What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics](https://mojojolite-sketch.github.io/%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=What%20It%20Means%20to%20Be%20a%20%E2%80%9CReal%E2%80%9D%20Entrepreneur%20_%20Michael%20Rubin%2C%20Fanatics.md)**（宏观与金融 · David Senra (Founders Podcast) · 原刊 `2026-11-15`）
-- `M 11.30` · **[@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。](https://mojojolite-sketch.github.io/Longevity/index.html#blog=%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)**（Longevity · 飞鱼Fly (@ichardrv on X) · PubMed (Gärtner 1997 / Fielding 2005 / Johnson 2012) · 原刊 `2026-11-06`）
+- `M 11.30` · **[@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。](https://mojojolite-sketch.github.io/Longevity/index.html#blog=%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md)**（Longevity · 飞鱼Fly (@ichardrv) · X 原创长帖 · 原刊 `2026-11-06`）
 - `M 11.30` · **[@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立](https://mojojolite-sketch.github.io/Longevity/index.html#blog=%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md)**（Longevity · AIS Sports Supplement Framework · ISSN (2017) · ACSM (2007) · 原刊 `2026-11-22`）
 - `M 11.30` · **[@BowTiedPhys (BowTiedPhys)："You need 8 hrs" was reductionist sleep advice](https://mojojolite-sketch.github.io/Longevity/index.html#blog=%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md)**（Longevity · PLOS Medicine · Capital Medical University · Peking University · 原刊 `2026-11-22`）
 - `M 11.30` · **[Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO](https://mojojolite-sketch.github.io/AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md)**（AI应用与开发工具 · EO (@eoglobal) · Circleback 官方文档 & YC W24 · 原刊 `2026-11-28`）

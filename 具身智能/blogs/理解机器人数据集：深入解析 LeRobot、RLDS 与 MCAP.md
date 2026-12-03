@@ -64,12 +64,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 | Generalist AI 百万小时基建 | 千万级轨迹预训练私有 I/O 引擎 | 定关键帧步长 AV1 (10 PB) + HTTP 字节范围直读 + 内部 Airflow 4 | 极致压缩与零盘直读打通 100 万h 训练，代价是全自研封闭不兼容外部生态 |
 | VideoDB (`RoboPeek`) | 跨容器统一可视与视频语义检索层 | 在线流式检视 LeRobot / RLDS / MCAP 与时间轴核验 | 降低人工审校与故障定位门槛，偏重检视/索引而非底层集群训练 I/O 替代 |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：机器人数据基础设施正在形成清晰的“双层分工”——真机与穿戴采集端继续收敛向 `MCAP` 等支持多时钟异步追加的日志容器，而云端训练侧则沿 `RLDS` → `LeRobot 3` → `定步长关键帧视频 + 分布式列式表（Parquet/Lance）` 持续压缩小文件与随机解码 I/O；VideoDB 的拆解证明任何脱离 `Measured State vs Action` 区分、`is_last` 边界剥离与真实时钟源核验的自动化转换管线，都会在入湖阶段静默污染下游策略。
-- ==推翻条件==：
-  1. ① 若 2027 年底前开源具身社区（如 Hugging Face LeRobot 4.x 或 Lance/Vortex 生态）推出同时兼顾原生视频时序压缩比与零 GOP 解码放大（如标准化硬切片 Intra-frame chunked AV1）的单一统一格式，且在主流机器人遥操作记录器中实现零转换直写，则“采集层 MCAP 与训练层列式视频容器长期分离”的双层分工格局将被改写；
-  2. ② 若纯端到端世界动作模型转向连续数分钟长序列全帧顺序流式训练（彻底摒弃单帧/稀疏步长随机采样），则常规长 GOP MP4 在 `LeRobot 3` 下的随机解码 I/O 放大痛点将显著消退。
 
 ---
 

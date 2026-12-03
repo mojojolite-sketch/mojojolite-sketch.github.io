@@ -48,12 +48,8 @@ topic_confidence: 0.9636
 - 跨主体与同业对照：在企业级私有 AI 部署市场中，[OpenAI 档案](../entities/companies/OpenAI.md) 正面对两股竞品的夹击——一侧是 [Anthropic 档案](../entities/companies/Anthropic.md) 借助 AWS Bedrock / Google Vertex AI 私有云 VPC 管道拿下的金融与企业工作流高留存（900% NRR）；另一侧则是 Apple Private Cloud Compute（自研硬件可验证无状态推理）及专做 TEE 加密代理的第三方方案（如 Tinfoil、Privatemode）。OpenAI 通过推出自建的 Private Intelligence 堆栈，试图在直接面向企业的直连 API 通道（绕开公有云托管抽成）上补齐「可审计机密计算」短板。
 - 本工作台推断：决定 Private Inference 商业放量速度的核心瓶颈在于机密计算硬件的可用产能与推理成本溢价。若 TEE 隔离导致长上下文或推理模型（Reasoning Models）的单位算力吞吐显著折损、或客户无法获得独立第三方密码学远程证明（Remote Attestation）报告，对数据主权要求极高的受监管行业仍可能优先选择公有云本地托管（AWS/Azure VPC）或开源模型私有化部署。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：OpenAI 推出 Private Inference 与 ZDR with PSP 把大模型企业隐私竞争从「法务条款零训练承诺」推进到「客户控密钥 + 硬件认证运行时」的工程验证阶段，核心战略意图是夺回被公有云托管平台（AWS/Azure）截流的高合规企业直连 API 预算，但短期商业化上限受制于机密 GPU 算力供给与推理延迟溢价。
-- ==推翻条件==：
-  ① 截至 2027-06-30，若 OpenAI 正式发布 Private Inference 全面商用（GA）规格书与独立第三方基准测试，显示其首字延迟（TTFT）与单 Token 价格相比标准企业 API 增幅不超过 10% 且支持主流推理旗舰模型全量特性，同时披露多家受监管大型金融/医疗客户由 Bedrock/Vertex 迁回 OpenAI 直连 API，则「TEE 性能与产能瓶颈制约直连 API 抢单」的保守判断将被推翻。
-  ② 若至 2027-12-31，Private Inference 仍未脱离小范围邀请测试状态或 OpenAI 主要增量企业 API 收入依然高度依赖 Microsoft Azure / AWS 等外部云托管渠道（占企业 API 新增合约过半以上），则「自建硬件机密推理层足以重塑企业直连分发格局」的乐观预期将被证伪。
 
 ---
 

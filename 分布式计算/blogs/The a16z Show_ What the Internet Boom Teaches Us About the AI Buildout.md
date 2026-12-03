@@ -48,13 +48,8 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "project_fin
 2. ⚠️ 本工作台核查（信贷市场贴现先行与 H100 经济寿命的电力约束）：与 EP1256「资产留存、薄资本所有者出局」吻合的先行信号已在二级信贷市场显性化——[ING 数据中心债 BWIC 拆解](%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md) 记录 Project Jupiter 银团贷款切片二级报价跌至面值 89–91 美分，[SemiAnalysis 加速器模型导读](Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md) 记录 CoreWeave 部分无担保债二级收益率触及 ~15%。但本工作台推断，H100 延寿至 5 年以上并非无条件成立：与地下暗光纤「零增量运行电耗」不同，GPU 持续吃满机房最稀缺的 MW 电力配额，当定制芯片（custom silicon）与下一代 Blackwell/Rubin 在相同功耗墙下实现 2–3 倍每瓦 Token 收入时，H100 仍将因电力机会成本而非物理损坏而被提前淘汰出核心主权与一线机房。
 3. ✅ 本工作台核查（定制芯片与确定性光网络替代节奏）：Volpi 与 Raghu Raghuram 在 EP1256 讨论 custom silicon 与数据中心网络重构时指出，大型训练与推理集群流量可预测性远高于互联网网页突发流量。不过在分布式计算场景中，Agentic 编程与多租户推理正快速推高并发短连接与 CPU 沙盒通信比例（参见 [Akamai Q3 2026 10-Q 对账](Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)），因此确定性光电路交换（OCS）将先渗透封闭型超大规模预训练底座，而多租户与 Agent 执行平面在中期仍难以绕开分组交换弹性。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：本轮 AI 算力基建周期与 1990 年代末光缆泡沫的核心相似点在于「重杠杆中间融资方率先承压出清、物理算力与电力土地资产留存」，但关键差异在于晶圆制造限制了供给瞬时膨胀，而单卡高功耗叠加巨头负现金流举债扩张使得「旧卡折旧期限」与「巨头纯现金免疫论」同时受制于每瓦算力换代效率与表外担保闭环；库内阅读与后续引用应以既有导读 [What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi)](What%20the%20Dot-Com%20Crash%20Teaches%20Us%20About%20AI%20Infrastructure%20%28with%20Mike%20Volpi%29.md) 为同集主记录。
-- ==推翻条件==：
-  1. 若截至 2027-12-31，五大超大规模云厂合并自由现金流集体回正且无需新增项目级债务或供应商融资担保，同时 ING $500M BWIC 类二级数据中心建设贷回升至面值 95 美分以上且 200 家 Neocloud 未出现估值 >\$5 亿级别违约重整，则「本轮泡沫出清将沿巨头与薄资本中间商债务双链共振传导」的判断将被推翻。
-  2. 若 2027–2028 年间 H100 在北美一类带电托管机房仍保持 >75% 装机留存率且现货时租稳定在 \$1.50/GPU 小时以上、未因 Vera Rubin 或定制芯片每瓦产值代差遭批量替换，则「电力配额机会成本将强制缩短旧代 GPU 经济寿命」的边界推论将被推翻。
-  3. 若截至 2028 年底 Google 体系之外的大型 AI 训练集群光电路交换（OCS）渗透率仍低于 10%，且传统以太网/InfiniBand 分组交换机在 AI 集群互联保持 >85% 份额，则「AI 确定性流量将颠覆数据中心分组交换范式」的工程预判将被证伪。
 
 ---
 

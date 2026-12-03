@@ -52,12 +52,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 | 机—云数据回流与 OTA 网 | 端侧置信度/影子筛选、场站 Wi-Fi、USB4 有线口、签名灰度回滚 | 自动驾驶原始流 4–5 TB/小时（对比具身双目 AV1 约 16 GB/小时）；车规强制 UN R156 与 ISO 24089 | 边推理边做 Triage 争夺端侧算力与功耗包络；机器人车队缺强制 OTA 法规倒逼，各厂安全规范参差 |
 | AI 工厂训推集群网 | Scale-up（UALink 200G / ESUN）+ Scale-out（Ultra Ethernet 1.6T）+ SerDes PHY | 3nm UALink 200G 实硅 IP；基于信用流控 + 链路级重试消除集合通信阻塞与头部损耗 | UALink 与 ESUN 仅服务非 NVLink 开放生态或云厂自研芯片；当前多数具身实验室仍租用 NVIDIA H100/B200 集群 |
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==Cadence（Ray Davtyan）提出的「机器内最坏延迟决定物理安全、机—云端侧 Triage 决定模型迭代速率、集群无损互连决定大模型训练利用率」三网协同框架，准确抓住了物理 AI 从单机演示迈向千台级车队后的底层半导体瓶颈==；但在具身机器人尚未出现百万台级自研专用 ASIC 之前，Cadence 所推销的车规级 ASIL/SIL 全栈安全接口 IP 与预验证 Chiplet 平台在商业机器人端仍超前于当前客户愿意支付的 BOM 预算（主流仍停留在 Jetson Orin/Thor 等通用模组），短期真实放量支撑主要在智能驾驶 SoC 与非英伟达阵营云端 AI 集群（UALink/1.6T ESUN）。
-- ==推翻条件==：
-  1. ① 若截至 2027 年底，公开披露量产方案的头部人形或商用具身主机厂（如 Tesla Optimus、Figure 或智元/宇树等）中有 >=3 家在主控域控上规模切换至基于 UCIe Chiplet 与车规级 ISO 26262 ASIL / IEC 61508 SIL 认证接口 IP 的自研具身 ASIC（替代通用商用模组），则「具身机器人短期仍以通用商规模块为主、未广泛采用车规安全/小芯片定制互连」的判断将被推翻。
-  2. ② 若 2028 年前，基于 UALink 200G 与 ESUN 标准的多厂商商用 AI 训练集群在已公开的头部具身基础模型（VLA / WAM）训练算力采购中占据 >=30% 份额且交付单卡有效利用率追平同代 NVLink 集群，则「AI 工厂端互联标准割裂短期仍受制于封闭 NVLink 生态」的边界判断将被推翻。
 
 ---
 

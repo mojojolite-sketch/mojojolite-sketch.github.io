@@ -59,12 +59,8 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 - 本工作台推断：把 Akamai 放进整个「AI 应用与开发工具 × 分布式计算」坐标系可以看到，Arista 站在纯卖水的高毛利以太网交换侧，Cloudflare 靠原生 Workers + Firecracker Sandboxes 吃下中小及 AI 应用开发者的标准化多租户沙盒增量（+39% 增速且持续正 FCF），而 Akamai 则以传统安全现金流和可转债融资能力押注了「超大规模模型厂外包纯 CPU 沙盒与分布式执行层」——短期自由现金流承压最重，但若 2027 年按期兑现 \$1.1B–\$1.3B CIS 放量并把 Spin Wasm Agent Sandbox 推向中小开发者，则将成为全球少数同时具备安全微隔离与百亿级 Agent 运行时底座的平台。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：Akamai Q3 2026 财报的核心意义在于用 Anthropic 7 年 \$11.6B 纯 CPU 合约与 \$19.9B RPO 证实「AI Agent 并发工作流已把隔离 CPU 沙盒推升为独立百亿美元级算力资产类别」；但相比轻资产的 Arista（49.1% Non-GAAP OPM）和开发者原生增长的 Cloudflare（+39% YoY 且正 FCF），Akamai 在 2026Q4–2027 年正走上一条靠 6.25x 杠杆豁免与 \$2.5B 可转债过桥的重资产定制交付窄路，平台估值能否从「重资产 IDC 代建」切向「Spin Wasm AI 开发工具云」，取决于 2027 下半年交付履约与 Beta 工具链的商业化外溢。
-- ==推翻条件==：
-  1. 若截至 2027-Q4，Akamai 因 Jabil / Lenovo 硬件交付或第三方托管机房并网延误导致 Anthropic 首批容量计费未能如期落地、2027 全年 CIS 营收低于 \$950M（大幅弱于 \$1.1B–\$1.3B 指引），同时公司合并杠杆率未能按信贷修订阶梯回落至 5.00x 以内，则其重资产承接大模型 CPU 外包订单的财务可持续性将被证伪。
-  2. 若截至 2027-12-31，Akamai Inference 与 Spin Wasm Agent Sandbox 仍未披露独立的开发者采纳指标或规模化企业客户收入，且 Cloudflare（Workers / Sandboxes）在开发者边缘 AI 沙盒收入增速继续保持 >35% YoY 而 Akamai 2028 年新增大单严重停滞于单一客户（Anthropic），则「Akamai 正在进化为通用 AI 应用开发者云平台」的逻辑将被推翻，仅剩单一重资产定制基础设施属性。
 
 ---
 

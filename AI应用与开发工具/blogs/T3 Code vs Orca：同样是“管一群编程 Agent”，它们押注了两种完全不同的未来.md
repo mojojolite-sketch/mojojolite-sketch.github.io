@@ -89,12 +89,8 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 - 上游模型原厂与外部竞品挤压：2026 年下半年多 Agent 编排层呈现明显的两端分化。Meta 于 2026-11-05 收购多 worktree 编排先驱 Conductor（Melty Labs）并于 11-20 关停独立云服务后，T3 Code 与 Orca 迅速承接了开源替代流量（Orca 甚至上线了零拷贝迁移指南）。但两者的护城河也面临 Anthropic（Claude Code 桌面端/移动端）与 OpenAI（Codex 桌面应用）原生垂直整合的长期压力——当模型原厂自身补齐跨设备审批与异步后台线程时，纯调度壳必须靠「跨模型中立性」（如同时驱动 Claude + Codex + Gemini + Pi + Kimi + Qwen）与「工作流深度」（T3 的极端轻量跨端 vs Orca 的全栈视觉与任务集成）证明留存价值。
 - 本地 worktree 阵营 vs 云端 MicroVM 阵营：对于个人与中小团队，「本地订阅零抽成 + Git worktree」在边际成本和冷启动速度上完胜云端按时长计费的 MicroVM 沙盒（如 Daytona / Modal）；但在企业强合规或不可信代码大规模并发场景下，缺乏内核隔离的本机 worktree 仍需依托 SSH 远端主机或 Orca Remote Cloud VM 完成安全边界补课。
 
-### 观点与可反驳条件
-
+### 核心观点
 - ==观点==：==T3 Code 与 Orca 代表了「BYO 原厂订阅 + 本地 Git Worktree」范式下的两条不可兼得的产品路线——T3 Code 用“统一协议适配器 + 轻量跨端审批流”赢在低心智负担与跨模型无缝交接，适合从 herdr/pi 寻求界面提纯的独行开发者；Orca 用“每 worktree 全套浏览器/编辑器/模拟器 + 原生 CLI 无损切换”赢在前端视觉闭环与多模型赛跑，但要为 Electron 全家桶付出更高的内存与复杂度税；两者真正的共同天敌不是彼此，而是上游模型原厂原生补齐跨平台后台调度能力，以及本地 worktree 在安全合规上的天然天花板==。
-- ==推翻条件==：
-  1. 若截至 2027-06-30，Anthropic 与 OpenAI 在自家官方桌面/移动端均原生上线跨 Git worktree 并行调度及低延迟手机端 diff 审批，导致 `pingdotgg/t3code` 与 `stablyai/orca` 在 GitHub 的连续两季度月均活跃 PR 提交者（contributors）双双下滑超过 40%，且 Orca Enterprise 未披露规模化付费企业客户，则“第三方 BYO 调度壳具备独立长期护城河”的判断将被推翻。
-  2. 若在 2027-03-31 之前，T3 Code 成功将插件化预览面板（浏览器/模拟器）以低内存开销合入统一控制平面，或 Orca 在不引入显著卡顿的前提下将结构化 `Orchestration` 脱离 `Experimental` 并跑通稳定多 worker DAG 交付，则两者“极简减法 vs 重型实验加法”的边界分化判断需按实测版本重新划定。
 
 ---
 
