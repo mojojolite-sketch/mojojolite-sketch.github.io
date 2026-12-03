@@ -22,7 +22,7 @@
 - → [RLWRLD](../companies/RLWRLD.md) · 合作 / 联合研发 · DexBench（decision1_verified/verified）
 - → Bones Studio · 合作 / 联合研发 · BONES-SEED（decision1_verified/verified）
 - ← [Yuvan Sharma](../people/Yuvan%20Sharma.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
-- → UT Austin · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
+- → [UT Austin](../labs/UT%20Austin.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - → UC Berkeley · 合作 / 联合研发 · VABAR（decision1_verified/verified）
 - ← [Yunhao Ge](../people/Yunhao%20Ge.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Ruijie Zheng](../people/Ruijie%20Zheng.md) · 任职 / 隶属 · researcher / intern collaborator（rule_verified/verified）
@@ -36,6 +36,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)
+
+2026-12-03 · 来源：UT Austin · NVIDIA · SimScale (arXiv:2611.41502) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md) · [微信原件](../../../../raw/59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7) · 固定版本 `digest-material-59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7@1`
+
+> UT Austin 与 NVIDIA 团队提出的 SimScale\[1\]，把每个任务的一条人类仿真演示扩展成跨物体形状、跨初始位姿的训练数据，让视觉动作策略直接迁移到此前未见的真实物体。
+
+> 为什么重要：扩大仿真数据时，物体要覆盖真实世界的变化，动作也要随几何改变。SimScale 将两端连接起来：智能体编写能够反复采样的物体生成器，再把人类示范中的操作顺序、观察动作和节奏适配到新物体上。它展示了如何让训练规模增长，同时减少逐个建模、逐个采集示范的人工投入。
+
+关联一手材料：
+
+- SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (arXiv:2611.41502v1)（UT Austin · NVIDIA）· [原站](https://arxiv.org/abs/2611.41502v1) · [本地原件](../../../../raw/921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5) · 版本 `digest-material-921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5@2`
+  > for Sim-to-Real Policy LearningThanks: \*Equal contribution. †Equal advising. — 原文提取
 
 ### [MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)
 
@@ -192,6 +207,12 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：GitHub 仓库 ARISE-Initiative/simscale 仅开源 Isaac Lab 3.0.0 仿真环境、DexMimicGen 扩展脚本、YAM 动力学标定及并行评测基建，未包含 AssetEngine（三子智能体搜索与程序化生成器编写闭环）与 DemoEngine（分镜提取及并行脚本适配智能体）的 LLM Agent 编排源码；项目页交互生成器仅暴露已生成的类别参数面板。 [线索](https://github.com/ARISE-Initiative/simscale)（关联：[《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)）
+- `not_disclosed`：Hugging Face 公开的 56,908 条轨迹（401.07 小时）由 Isaac Lab 2 生成，而当前开源代码库基于 Isaac Lab 3.0.0 与 Isaac Sim 6.2，仓库明确提示重放轨迹可能存在动作差异；同时论文未在公开仓库披露 AssetEngine 编写 20 类生成器所消耗的 GPT-5.6 API 美元成本与失败重试统计明细。 [线索](https://github.com/ARISE-Initiative/simscale)（关联：[《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)）
+- `unavailable`：触发线索注释 \[5\]\[7\]\[9\] 引用的 X（Twitter）原帖（x.com/i/web/status/2128197078417625222 及 @RogerDai1217 帖文）受 X 平台前端登录墙限制未抓取独立全文，核心事实已通过 arXiv:2611.41502v1、官方项目页及 GitHub/Hugging Face 一手档案穿透核实。 [线索](https://x.com/RogerDai1217/status/2128165123982344701)（关联：[《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)）
+- `unverified_claim`：实体关系入库跳过 (Tianyuan Dai --affiliated\_with--\> UT Austin)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)）
+- `unverified_claim`：实体关系入库跳过 (Tianyuan Dai --mentored\_by--\> Yuke Zhu)：谓词 'mentored\_by' 不允许 from 实体类型 'company'（仅允许 \['person'\]）（关联：[《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)）
+- `unverified_claim`：实体关系入库跳过 (Ajay Mandlekar --affiliated\_with--\> NVIDIA)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)）
 - `not_disclosed`：NVIDIA LPR Lab 项目页与 arXiv:2611.25105v2 均未开放 MAWAM 的训练/推理代码仓、2.76B 团队微调权重及 Galaxea R1 Pro 双机同步遥操作数据集，且其底座 GR00T 2 权重在官方页亦标示预计 2026 年 12 月开源，外部团队暂无法独立复现真机 67.8% 与仿真 90.3% 指标。 [线索](https://research.nvidia.com/labs/lpr/mawam/)（关联：[《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)）
 - `pending_verification`：MAWAM 真机实验仅在两台锁死底盘与躯干的同构 Galaxea R1 Pro 上各测 30 次、无指尖触觉或腕部力矩传感，且依赖单卡 H100 集中式推理（0.32 s 模型耗时未含网络往返）与固定 \<= 4 台智能体的正则单形池；端侧 Jetson Thor 部署、异构多机及动态编队尚未经真机验证。 [线索](https://arxiv.org/html/2611.25105v2)（关联：[《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)）
 - `unavailable`：YouTube 视频（https://www.youtube.com/watch?v=LAG26MUdH3w）触发反机器人验证拦截（Sign in to confirm you're not a bot），未能获取讲座原声字幕与现场 QA 文本；当前依据 UPenn GRASP SFI 官方讲座页、罗正宜个人主页及 PHC/HOVER/SONIC/CHIP/GRAIL/CHORD 论文摘要完成拆解。 [线索](https://www.youtube.com/watch?v=LAG26MUdH3w)（关联：[《Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids》](../../blogs/Fall%202026%20GRASP%20SFI%20-%20Zhengyi%20Zen%20Luo%2C%20NVIDIA_%20From%20Motion%20Tracking%20to%20World%20Action%20Models%20for%20Humanoids.md)）
@@ -209,6 +230,7 @@
 - `not_disclosed`：2026-04随访谈开源的NVlabs/GR00T-WholeBodyControl仅涵盖推理部署与PICO VR遥操栈，训练代码与内部全量700小时动捕资产未开放（后续仅由合作伙伴通过BONES-SEED释放288小时子集）。（关联：[《专访罗正宜：关于SONIC全身控制框架的访谈》](../../blogs/%E4%B8%93%E8%AE%BF%E7%BD%97%E6%AD%A3%E5%AE%9C%EF%BC%9A%E5%85%B3%E4%BA%8ESONIC%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BF%E8%B0%88.md)）
 - `pending_verification`：访谈与论文均确认SONIC缺乏深度/点云地形感知输入，无法上楼梯或跑酷（与Perceptive Humanoid Parkour存在接口耦合冲突），多模态地形泛化与日常居家精细杂活数据补全仍有待下一代工作验证。（关联：[《专访罗正宜：关于SONIC全身控制框架的访谈》](../../blogs/%E4%B8%93%E8%AE%BF%E7%BD%97%E6%AD%A3%E5%AE%9C%EF%BC%9A%E5%85%B3%E4%BA%8ESONIC%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BF%E8%B0%88.md)）
 
+- [《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)：已穿透核查 arXiv:2611.41502v1 全文 HTML、官方项目页（simscale-agentic.github.io 及 figures.js 图表原始数据）、GitHub 仿真基建仓库（ARISE-Initiative/simscale README 与目录树）及 Hugging Face 开源数据集（simscale-agentic/simscale-datasets）。将微信公众号 SourceMind 降级为中文编译触发线索（trigger\_source），主信源归属 UT Austin 与 NVIDIA 研究团队；补充核对出 30.0%/31.7% 跨策略均差计算口径、Isaac Lab 2 生成数据与 Isaac Lab 3 开源代码版本差异，以及 AssetEngine/DemoEngine 智能体编写管线尚未随仓库开源的边界缺口。
 - [《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)：已通过 ingest.fetch 抓回 arXiv:2611.25105v2 HTML 全文（83,418 字符）及 PDF 首页（23 页）、NVIDIA LPR Lab 官方项目页（research.nvidia.com/labs/lpr/mawam/，10,340 字符）完成全量穿透核查：13 位作者中 11 位署名 NVIDIA（横跨 Jan Kautz / Zhiding Yu 的 LPR Lab 与 Jim Fan / Johan Bjorck 的 GEAR Lab），仅 Xianzhe Fan / Hengshuang Zhao 兼署或署名香港大学（HKU）、Yecheng Wu 兼署 MIT，确认为 NVIDIA 主导的工业实验室联合成果而非纯高校学术论文；拆解了 4D RoPE 正单形身份编码、Action-to-Video Bias、两阶段训练、Table 1/2/3/7/8/9/11 全量定量消融，并定位出「推理期冻结未来帧几乎不损性能但删去未来 token 即归零」的共享工作区机理与 0.32 s H100 集中式推理边界；训练/部署代码与团队权重尚未开源及异构/触觉局限保留规范缺口。
 - [《Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids》](../../blogs/Fall%202026%20GRASP%20SFI%20-%20Zhengyi%20Zen%20Luo%2C%20NVIDIA_%20From%20Motion%20Tracking%20to%20World%20Action%20Models%20for%20Humanoids.md)：已穿透宾夕法尼亚大学 GRASP SFI 官方讲座页（grasp.upenn.edu）、罗正宜个人主页（zhengyiluo.com）及 PHC、HOVER、SONIC、CHIP、GRAIL、CHORD 六篇一手论文摘要；YouTube 原视频（LAG26MUdH3w）因反机器人拦截无法获取原声字幕，已如实保留 unavailable 缺口。
 - [《Zhengyi Luo (罗正宜) — 2025–2026 Humanoid & Embodied AI Research Profile》](../../blogs/Zhengyi%20Luo%20%28%E7%BD%97%E6%AD%A3%E5%AE%9C%29%20%E2%80%94%202025%E2%80%932026%20Humanoid%20%26%20Embodied%20AI%20Research%20Profile.md)：完成 zhengyiluo.com 一手主页溯源并复用库内已归档 SONIC（arXiv:2511.07820）全本 PDF；补齐罗正宜 2025–2026 年九篇核心论文（SONIC、VIRAL、Doorman、BFM-Zero、PLD、UniPhys、PDC、ASAP、HOVER）的 arXiv 出处、技术演进脉络与 Unitree G1/H1 真机关键量纲，并与库内既有 SONIC 访谈导读建立同目录相对引用；8 篇伴随论文全文 PDF 与第三方硬件独立复现保留来源缺口。
