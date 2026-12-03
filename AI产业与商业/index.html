@@ -1533,11 +1533,14 @@ svg {
 }
 .blog-upgrade-peer:hover { border-bottom-style: solid; text-decoration: none; }
 .blog-lineage-block {
-  margin: 0 0 18px;
+  margin: 22px 0 0;
   padding: 12px 14px;
   border: 1px solid var(--rule);
   border-left: 3px solid var(--ink-blue);
   background: var(--paper-alt);
+}
+.blog-lineage-block + .blog-latent-compare {
+  margin-top: 14px;
 }
 .blog-lineage-head {
   display: flex;
@@ -3996,19 +3999,20 @@ function openBlogModal(blogRef, updateHash = true) {
     .replace(/已针对你的批注（[^）]*）完成\s*/g, '本篇完成 ');
   let renderedHtml = renderBlogBodyWithAuditDrawer(cleanBody, { isBlog: true, originUrl: b.originUrl });
   const upgradeHtml = renderBlogUpgradeBanner(b, upgradeItems);
+  if (upgradeHtml) {
+    renderedHtml = upgradeHtml + renderedHtml;
+  }
   const lineagePeers = findOverlapLineageBlogs(b);
   const lineageHtml = renderBlogEntityLineageBlock(b, lineagePeers);
-  if (upgradeHtml || lineageHtml) {
-    renderedHtml = upgradeHtml + lineageHtml + renderedHtml;
-  }
   const latentHtml = renderBlogLatentStrip(b);
-  if (latentHtml) {
+  const crossRefHtml = lineageHtml + latentHtml;
+  if (crossRefHtml) {
     if (renderedHtml.includes('<details class="fiveq-drawer audit-drawer')) {
-      renderedHtml = renderedHtml.replace('<details class="fiveq-drawer audit-drawer', latentHtml + '<details class="fiveq-drawer audit-drawer');
+      renderedHtml = renderedHtml.replace('<details class="fiveq-drawer audit-drawer', crossRefHtml + '<details class="fiveq-drawer audit-drawer');
     } else if (renderedHtml.includes('<div class="blog-nav-foot">')) {
-      renderedHtml = renderedHtml.replace('<div class="blog-nav-foot">', latentHtml + '<div class="blog-nav-foot">');
+      renderedHtml = renderedHtml.replace('<div class="blog-nav-foot">', crossRefHtml + '<div class="blog-nav-foot">');
     } else {
-      renderedHtml += latentHtml;
+      renderedHtml += crossRefHtml;
     }
   }
   contentEl.innerHTML = renderedHtml;
