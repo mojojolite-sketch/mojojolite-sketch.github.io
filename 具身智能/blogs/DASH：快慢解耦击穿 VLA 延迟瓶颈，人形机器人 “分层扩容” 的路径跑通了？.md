@@ -29,6 +29,16 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 背景与归属：论文由小鹏机器人（XPENG Robotics，Santa Clara 团队与核心负责人 Jian Yao）联合华盛顿大学（第一兼通讯作者 Bingzhang Wang、Kehua Chen 等）于 2026 年 11 月 9 日提交、11 月 12 日修订并发布于 [arXiv:2611.11854](https://arxiv.org/abs/2611.11854)（[HTML 全文](https://arxiv.org/html/2611.11854v1)）。该研究在产业侧与 XPENG 自研人形平台落地推进高度关联，目前尚未公开完整源码与真机本体型号。
 - Empirical 核心结果与实证边界：在 RTX 4090 上实测，DASH 将 0.8B 至 8B 全尺度模型的动作路径延迟锁定在 50 ms（对应 20 Hz 控制频率，较同步架构 9.7 Hz 至 4.1 Hz 提速 2.1 倍至 4.9 倍），250 回合异步 RoboTwin 成功率较同步基线提升 +1.0 至 +5.9 个百分点，真机桌面抓放实现 23/24 次成功。实证边界在于 DASH 仅解耦了模型参数规模与控制频率的绑定，尚未解除参数扩容与语义陈旧度之间的精度约束（8B 成功率 65.9% 低于 4B 峰值 69.5%），且现有仿真与真机评测全部局限于准静态桌面操作。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Fig. 2. (a) Uncertainty grows along the prediction horizon: the early portion of an a…](assets/auto_pdf_3887ceb2_fig2.webp)
+![原论文 p.4 · Fig. 3. DASH architecture. The policy is split into a slow VLM (System 2) and a fast…](assets/auto_pdf_3887ceb2_fig3.webp)
+![原论文 p.5 · Fig. 4. Desynchronized training data. The two visual channels are sampled at differen…](assets/auto_pdf_3887ceb2_fig4.webp)
+![原论文 p.5 · Fig. 5. Adaptive interpolation for temporal aggregation. The fractional offset measur…](assets/auto_pdf_3887ceb2_fig5.webp)
+![原论文 p.6 · Fig. 6. Success rate by backbone size (Table I): synchronous inference, Async (w/o de…](assets/auto_pdf_3887ceb2_fig6.webp)
+![原论文 p.7 · Fig. 7. Matched simulation episodes, synchronous inference (top) vs. DASH (bottom). F…](assets/auto_pdf_3887ceb2_fig7.webp)
+![原论文 p.7 · Fig. 8. DASH on the real humanoid: three of the language-conditioned pick-and-place i…](assets/auto_pdf_3887ceb2_fig8.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 1. 为什么传统同步 VLA 无法靠堆参数扩容？
@@ -65,9 +75,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | NVIDIA GR00T N1.5（arXiv:2503.14734） | Eagle-2.5 VLM（截取中间层）+ 流匹配 DiT 动作专家，同步为主 | adaLN 适配器 + FLARE 未来潜表征对齐，底层插值 50–100 Hz | 单卡 L40 全链路 63.9 ms；下肢步态另由 GR00T-WholeBodyControl 独立承担 |
 
 ### 核心观点
-
-![原论文 p.1 · Fig. 2. (a) Uncertainty grows along the prediction horizon: the early portion of an a…](assets/auto_pdf_3887ceb2_fig2.png)
-
 - ==观点==：==DASH 的实质产业贡献不在于“消除 VLA 延迟诅咒”，而在于将双系统（System 2/1）工程接口从“硬拆双线程 + 经验手调固定延迟”推进到可复制的训练-部署一致性闭环（冻结 VLM + 实时 ResNet 补偿 + 随机失步采样 + 分数插值聚合）==。这一范式把推理延迟成本从“每增加十亿参数就必须升级端侧芯片”的同步困局中剥离出来，使 4B 级 VLM 配合轻量动作头即可在消费级单卡上稳态跑出 20 Hz 桌面灵巧操作；但在 8B 成功率倒挂与准静态测试边界未突破前，将异步快慢解耦泛化为“人形机器人大模型分层扩容已跑通”仍属过度外推。
 
 ![DASH：快慢解耦击穿 VLA 延迟瓶颈，人形机器人 “分层扩…：VLM 单体延迟对比](assets/auto_3887ceb2_bar.svg)

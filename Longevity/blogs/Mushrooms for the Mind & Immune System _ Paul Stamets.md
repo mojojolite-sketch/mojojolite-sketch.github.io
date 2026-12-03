@@ -25,10 +25,19 @@ topic_confidence: 0.5044
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
+### 核心定义、背景归属与实证边界
+
+- 本期核心议题是什么（核心定义）：探讨药用真菌菌丝体（云芝 Turkey Tail、苦白蹄 Agarikon）、猴头菇（Lion's Mane）与裸盖菇素（Psilocybin）在免疫调节、神经营养及难治性抑郁（TRD）中的生物学机制与临床分层。
+- 背景归属与利益边界：本集为 Stanford 神经科学家 Andrew Huberman 于 2026-11-16 访谈应用真菌学家 Paul Stamets 的 Huberman Lab 节目；Stamets 为 Fungi Perfecti, LLC（Host Defense 品牌）创始人及所有者并关联 MycoMedica Life Sciences，节目 Show Notes 直接链接其商业补充剂，多篇引文获该公司资助或员工署名。
+- 核心实证与验证边界：实证上仅临床医学指导下的单次高剂量合成裸盖菇素（25 mg，NEJM 2022，N = 233）具备大样本 2b 期随机双盲对照疗效证据；云芝菌丝体新冠疫苗佐剂 RCT（BMC Immunology 2026，N = 90，12 g/日 × 4 天）仅证实短期安全性，分层内抗体对比安慰剂均未达显著（p > 0.303）；“Stamets Stack”及功能菌菇体外研究均无随机对照人体临床终点。
 
 - 口径与利益：本集为 Stanford University 神经科学家 Andrew Huberman 于 2026-11-16 在 [Huberman Lab 官方单集页](https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets)（[YouTube 原片 7mEK5wZHpto](https://www.youtube.com/watch?v=7mEK5wZHpto)，由 Scicomm Media LLC 运营，时长约 2 小时 27 分）访谈应用真菌学家 Paul Stamets 的对谈节目。利益披露核查显示，Paul Stamets 为 Fungi Perfecti, LLC 创始人及所有者（旗下商业膳食补充剂品牌为 Host Defense），本集 Show Notes Resources 直接链接 Host Defense Agarikon、Host Defense Turkey Tail 与 Host Defense BrainPower Stack 商业产品，且 Paul Stamets 同时担任 MycoMedica Life Sciences 关联负责人；单集 24 篇引文中多篇体外与观察性研究由 Fungi Perfecti 资助或员工参与署名。另注：分诊提示 `focus_anchor` 中的 Uber 系 Huberman 字母子串误匹配，与本集无实体关联。
 - ==核心结论==：本集涵盖菌丝体（Mycelium）免疫调节、猴头菇（Lion's Mane）神经营养、云芝（Turkey Tail）与苦白蹄（Agarikon）抗病毒佐剂试验，以及裸盖菇素（Psilocybin）抗抑郁与微剂量（Microdosing）方案，其中==仅临床医学指导下的单次高剂量合成裸盖菇素（25 mg，NEJM 2022 N = 233）具备大样本 2b 期随机双盲对照疗效证据；Show Notes 引用的 FoTv 菌丝体新冠疫苗佐剂 RCT（BMC Immunology 2026, N = 90）虽验证了高剂量（12 g/日 × 4 天）4 日短期安全性，但组间交互检验（FoTv vs 安慰剂）在新冠初治与暴露分层内均未达统计学显著（p > 0.303），而“Stamets Stack”（裸盖菇素 + 猴头菇 + 烟酸）迄今尚无随机安慰剂对照人体试验证据==。
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Fig. 2](assets/auto_web_4b3f65eb_fig1.webp)
+![原站图表 · Fig. 3](assets/auto_web_4b3f65eb_fig2.webp)
+<!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制
 

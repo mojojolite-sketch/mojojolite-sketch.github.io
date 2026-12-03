@@ -28,6 +28,11 @@ topic_confidence: 0.4933
 
 ## 针对性追查与回应
 
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · AI interface with a prompt bar, agent manager, flight tracker widget, and a hotel websit…](assets/auto_web_c94c7bfe_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、Google AI Ultra 权益全图谱与机制拆解
 
 场景与利益标注：原微信文章出自《大林的AI透视镜》，属于消费级 AI 工具效率与羊毛整合教程，其核心目的是证明用 4 个 CLI/MCP 工具把网页权益收进 Google Antigravity 对话框可以避免配额过期。但该文对 Google AI Ultra 的拆解存在两类结构性偏差：一是以「每月 A100 + 10 到 100 美元 + Flow + 30TB 云盘」四件套概括全部权益，漏掉了 YouTube Premium Family、Google Home Premium Advanced、Google Flow Music 与 Project Genie 等现金等价极高的非开发者资产；二是将官方工具与社区第三方自动化脚本混讲，且未披露个人号与家庭组、地域功能的硬性隔离。

@@ -28,6 +28,14 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 - 口径与利益：本文为 Cognition 联合创始人 Walden Yan 于 2025-06-12 在 [Cognition 官方博客](https://cognition.com/blog/dont-build-multi-agents) 发表的工程架构方法论文章，立场直接服务于 Devin 的长程异步单线程沙盒设计哲学，并明确批评 OpenAI Swarm（`github.com/openai/swarm`）与 Microsoft AutoGen（`github.com/microsoft/autogen`）等并行多代理框架；文末附产品试用入口与招聘邮箱 `walden@cognition.ai`。交叉对比同期发布的 [Anthropic《Building effective AI agents》（2024-12-19）](https://www.anthropic.com/research/building-effective-agents) 及 [Cognition 企业档案](../entities/companies/Cognition.md)，原文侧重定性故障归因，未公开内部对照实验数据。
 - 核心判断：==2025 年生产级长程 AI Agent 的第一性约束是 Context Engineering（动态上下文工程）而非角色拆分的并行数量；在跨代理通信协议与状态共享机制成熟前，把写操作收束进单线程线性轨迹 + 专用压缩模型，并仅将子代理限定在只读信息检索，才是控制复合错误（compounding errors）的现实工程解==。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig1.webp)
+![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig2.webp)
+![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig3.webp)
+![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig4.webp)
+![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、业务切口与核心机制（Context Engineering 两条铁律）
 
 1. 从 Prompt Engineering 到 Context Engineering 的定位迁移：Walden Yan 将 2025 年的 Agent 工程比作 1993 年 HTML/CSS 诞生后、2013 年 Facebook 推出 React 之前的探索期——早期开发者只关注静态提示词（Prompt Engineering），但生产级 Building Long-running Agents（如 Devin）在多轮工具调用下极易因上下文失真触发复合错误，核心工程命题转为在动态系统中自动组织全量执行上下文（Context Engineering）。

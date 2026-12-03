@@ -30,15 +30,17 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "discrete_
 
 这篇中文文章之所以读起来晦涩，是因为微信转发过程把所有行内 LaTeX 公式全吞掉了，只留下干瘪的“方程 (85)–(87)”“定理 33”“例 34”等骨架。本文真正来源是 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》。下面用本工作台的「概念历程五步（认知演进框架）」剥掉繁琐记号，从物理直觉重走一遍离散扩散与文本生成的原理。
 
-### 口径与利益披露
+<!-- primary-visual-gallery:begin -->
+![原论文 p.8 · Figure 1: A flow ψt : Rd →Rd (red square grid) is defined by a velocity field ut : Rd…](assets/auto_pdf_810d5287_fig1.webp)
+![原论文 p.10 · Figure 2: Sample trajectories of a Brownian motion Wt in dimension d = 1 simulated u…](assets/auto_pdf_810d5287_fig2.webp)
+![原论文 p.11 · Figure 3: Illustration of Ornstein-Uhlenbeck processes (Equation (8)) in dimension d…](assets/auto_pdf_810d5287_fig3.webp)
+<!-- primary-visual-gallery:end -->
 
-![原论文 p.8 · Figure 1: A flow ψt : Rd →Rd (red square grid) is defined by a velocity field ut : Rd…](assets/auto_pdf_810d5287_fig1.png)
+### 口径与利益披露
 
 上游主信源为 Peter Holderrieth 与 Ezra Erives 编写的 MIT 教学讲义（偏重教学统一视角），且 Peter Holderrieth 同时是 Generator Matching（arXiv:2410.20587）一作，因此第 7 章天然将 Discrete Diffusion Models 收束进“马尔可夫生成元统一框架”；而公众号 human five（2026-11-16）仅为未附出处的中文搬运稿，公式渲染缺失严重。下文涉及的量纲测算、架构比较与商用指标均冠以「本工作台核查」或「本工作台推断」。
 
 ### 01 · 未解决的问题
-
-![原论文 p.10 · Figure 2: Sample trajectories of a Brownian motion Wt in dimension d = 1 simulated u…](assets/auto_pdf_810d5287_fig2.png)
 
 生成图像的 Flow Matching 与扩散模型依赖欧几里得空间 $\mathbb{R}^d$ 上的连续微分方程（ODE/SDE），核心工具是空间梯度 $\nabla_x \log p_t(x)$：把一张噪声像素微调 $\Delta x$，图像就会连续滑向清晰猫狗。但自然语言和 DNA 序列生活在完全不同的离散空间 $\mathcal{S} = \mathcal{V}^d$（$\mathcal{V}$ 为词表，$d$ 为序列长度，DNA 仅 4 个碱基）。
 

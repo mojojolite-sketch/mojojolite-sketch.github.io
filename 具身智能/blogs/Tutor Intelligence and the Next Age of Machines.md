@@ -29,6 +29,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - 背景与归属：场景与利益披露——《Tutor Intelligence and the Next Age of Machines》（2026-11-01）由 Co-Founder & CEO Josh Gruenstein 署名发于公司官方博客，写于 a16z 领投 7,500 万美元（\$75M）B 轮节点（与库内 [Investing in Tutor Intelligence](Investing%20in%20Tutor%20Intelligence.md) 互为创始人宣言与领投方叙事对照）；作为全栈软硬一体创业公司，作者倾向强调平台复利（full-stack compounding），评估时须把当下物理商业回路与远期宏观愿景拆开校验。
 - 核心实证与边界：公司累计融资 1.17 亿美元，以 14–18 美元/小时或按件收费交付 Cassie 与 Sonny（上线耗时低至 8 小时），将远程纠偏成本转化为付费工位现金流并规避了纯数采商被下游替代的风险；但创始人两项宏观主张存在口径边界——「未来一年制造美国工业机器人产量多数（plurality）」系基于美国本土制造整机狭义口径（未计日欧巨头主导的进口组装盘），且「已完成美国有效劳动 0.02 bps」缺乏在网机队台数与稼动工时披露。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Modern machine learning methods learn to model probability density functions over a trai…](assets/auto_web_6688bc2a_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、 起源逻辑与「部署前置」技术经济机制
 
 1. 物理自动化瓶颈与「人力智能联网」起源（本工作台梳理）：Josh Gruenstein 以 1800 年代初人类生活基线（全球逾四分之三人口处于极端贫困、5 岁以下儿童死亡率达 43%、成人识字率仅 12%）引出物理劳动降本的杠杆效应，指出即便截至 2025 年美国（United States / US）在 3.4 亿人口体量下仅部署 38,000 台商用机器人，约十分之九的美国工厂与仓库仍处于零机器人状态（Intelligence 仍是核心瓶颈）。2019 年 3 月在 MIT 就读期间，委内瑞拉（Venezuela）Guri Dam 输电线火灾导致供应该国超 80% 电力的 Simón Bolívar Hydroelectric Plant 瘫痪，约 10,000 名 Venezuelans 在 RuneScape 中全职打金换取 USD（规避 Bol 贬值、占 Venezuelan GDP 约 1 bp）的产业链随之断线——这让 Gruenstein 与 CTO Alon Kosowsky-Sachs 意识到通用人类智能早已完成联网与市场化定价，遂于 2021 年 2 月正式注册成立 Tutor Intelligence（Tutor）。

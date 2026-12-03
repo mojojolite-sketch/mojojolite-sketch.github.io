@@ -29,6 +29,14 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - 背景与归属：由 Caltech（Lizhi Yang、Fengze Xie、Yuyang Wang、Yisong Yue、Aaron D. Ames）与 Georgia Tech（Lu Gan）团队发布技术报告与项目页（获陶氏化学项目 #227027AW 资助）；中文触发线索为 SourceMind 2026-10-25 编译稿，本条目全部数据经原论文图表与附录直接核验。
 - Empirical 核心结果与实证边界：在由 BONES-SEED 与 NVIDIA SOMA Retargeter（提交 cbdb2b4）构建的 128,786 段共同动作集上，统一策略在全部 6 组「机型 × 指令接口」的均值归一化回报与单机专用模型之差均严格收敛在预设 0.02 容差内（最大差距 0.0181），三机型全动作存活率均超 99.7%（99.747%–99.891%），并在真实 Unitree G1 上实现舞蹈、行走与 PICO 遥操作零样本部署；主要约束在于三机联合训练消耗 16.3 GPU-h，反高于三套独立专用模型合计的 13.9 GPU-h（高出约 17%），且尚未对未参与联合训练的第四种人形本体验证零样本泛化。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1. One world model and one policy shared across humanoids. Full- motion latent…](assets/auto_pdf_99cf9ef3_fig1.webp)
+![原论文 p.2 · Figure 2. Shared policy and command interfaces. Robot-specific normalizers feed a sha…](assets/auto_pdf_99cf9ef3_fig2.webp)
+![原论文 p.5 · Figure 3. Five-point tracking with the shared policy during the walking (left) and wa…](assets/auto_pdf_99cf9ef3_fig3.webp)
+![原论文 p.5 · Figure 4. Broad jump, jogging, and dance (pirouette) with the same shared full-motion…](assets/auto_pdf_99cf9ef3_fig4.webp)
+![原论文 p.7 · Figure 5. MorphMimic on a real Unitree G1. (a) Dance, (b) walking, and (c) teleoperat…](assets/auto_pdf_99cf9ef3_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 1. 规范化三层身体表征与 125 维形态条件
@@ -67,11 +75,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | 预训练追踪器局部微调 | Any2Any（arXiv:2605.23733） | 运动学对齐后仅微调对动力学敏感的策略局部模块 | 冻结大部分基础追踪网络参数 | 面向单源向目标迁移适配，并非单一权重同步控制多机 |
 
 ### 核心观点
-
-![原论文 p.1 · Figure 1. One world model and one policy shared across humanoids. Full- motion latent…](assets/auto_pdf_99cf9ef3_fig1.png)
-
-![原论文 p.2 · Figure 2. Shared policy and command interfaces. Robot-specific normalizers feed a sha…](assets/auto_pdf_99cf9ef3_fig2.png)
-
 - ==观点==：==MorphMimic 的真正贡献不在单次训练省算力（16.3 GPU-h 反较三套独立专模多耗 17%），而在于实证「只要用规范关节槽 + 125 维驱动几何描述符 + 共同重定向帧潜对齐，3 个不同重量与 IMU 位置的人形平台就能共用 99.9% 存活率的同一个可微世界模型与同一套策略权重」==；但未做未见第四机型的留出测试、且缺乏 X2 Ultra 与 Booster T2 的真机实跑，使其目前仍是「多机共训共享」而非「免重训即插即用通用人形控制器」。
 
 ---

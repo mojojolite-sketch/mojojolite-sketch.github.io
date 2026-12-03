@@ -28,6 +28,13 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 - 口径与利益：本文为 Cognition 联合创始人 Walden Yan 于 2026-04-22 在 [Cognition 官方博客](https://cognition.com/blog/multi-agents-working) 发表的阶段复盘（距前作 [《Don’t Build Multi-Agents》](Don%E2%80%99t%20Build%20Multi-Agents.md) 约 10 个月），旨在为 Devin、Devin Review、Windsurf 与自研 SWE 模型家族建立多代理工程架构信誉。本工作台穿透核验了文中 14 条关键外链中的 8 篇（8/14）一手原文，包括 Cognition [SWE-1.5](https://cognition.com/blog/swe-1-5) 与 [SWE-1.6](https://cognition.com/blog/swe-1-6) 发布稿、[Anthropic《The advisor strategy》（2026-04-09）](https://claude.com/resources/articles/the-advisor-strategy)、[Anthropic《Building a C compiler》（2026-02-05）](https://www.anthropic.com/research/building-c-compiler)、[Cursor《Scaling long-running autonomous coding》（2026-01-14）](https://cursor.com/blog/scaling-agents) 及 [Chroma《Context Rot》（2025-07-14）](https://www.trychroma.com/research/context-rot)，另有 [Cognition 企业档案](../entities/companies/Cognition.md) 与 [Conductor 导读](Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活.md) 提供商业化上下文。
 - 核心判断：==2026 年生产级多 Agent 在工业界收敛为「单线程写入 + 多模型外挂智囊」结构（区别于无中心并发写代码的自由群落 unstructured swarms）：用干净短上下文的 Devin Review 对抗长程 Context Rot，用异构前沿模型（Claude + GPT）或逐步补齐自训练的 SWE-1.6 承担 Smart Friend 路由，并通过内部 MCP 让 Manager Devin 执行严格自上而下的 Map-Reduce 委派==。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig1.webp)
+![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig2.webp)
+![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig3.webp)
+![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、业务切口与核心机制（从单代理到单线程写入多智囊）
 
 1. 过去 10 个月（2025-06 至 2026-04）的供需转折：随着模型原生工具调用与自我上下文提炼能力成熟，大型保守企业客户在 Devin 上的使用量于过去 6 个月增长约 8x。这同时制造了「推力」（海量并发代理令管理、规划与 PR 审查成为人工瓶颈，催生 Devin 管理 Devin 与编码-审查自动循环）与「拉力」（随 Opus-class 与 Mythos 级更大模型推高单任务成本，团队迫切需要高低搭配降本）。文中同时点明：构建 Web 浏览器（200k LOC）、C 编译器（100k LOC）或 LLM 训练脚本优化（10k+ 次迭代）之所以适合大量并发，是因为它们具备单一可自动验证的成功标准，而真实商业软件必须规模化人类品味与一致性决策。
