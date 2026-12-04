@@ -16,6 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← Williams · 供应 / 服务（rule_verified/verified）
 - ← [John Carmack](../people/John%20Carmack.md) · 任职 / 隶属 · Consulting CTO（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Conductor (Melty Labs)](../companies/Conductor%20%28Melty%20Labs%29.md) · 2026-11-05 被并入 MSL / Muse Code (11.20 关停独立云) [2026-11-05..至今]（human_certified/verified）
 - ← [Wilson Yan](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Wilson%20Yan.md) · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）

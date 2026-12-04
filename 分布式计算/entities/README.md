@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 32 | 25 | 24 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 64 | 44 | 35 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 9 | 12 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 10 | 7 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [👤 个人与学者 (People)](#people) | 33 | 25 | 24 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 65 | 46 | 36 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 10 | 13 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 15 | 12 | 8 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -68,8 +68,9 @@
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [Orbital Data Centers: Spacecraft Constraints …](https://arxiv.org/abs/2604.27197) | 1 | 1 | 2 | NASA Jet Propulsion Laboratory (JPL) / Caltech 研究员，长期研究航天器系统工程与轨道数据中心可… | [查看档案](people/Slava%20G.%20Turyshev.md) |
 | Stefanos Kaxiras | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kaxiras%2C+Stefanos) | [Who Needs DRAM? We Have Fiber](https://arxiv.org/abs/2607.08407) | 1 | 1 | 3 | 乌普萨拉大学计算机体系结构讲席教授，长期深耕缓存一致性、内存层级能效与超算互连，主导 Fiber Memory 延迟线权重广播研究。 | [查看档案](people/Stefanos%20Kaxiras.md) |
 | Stephen Gaalema | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) | [Reduced-Mass Orbital AI Inference via Integra…](https://arxiv.org/abs/2604.07760) | 1 | 1 | 2 | 芯片与系统设计工程师（曾任职 Black Forest Engineering / Luminar Technologies），arXiv:… | [查看档案](people/Stephen%20Gaalema.md) |
+| Tony Hwong (Tony老师傅) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Tony%20Hwong%20%28Tony%E8%80%81%E5%B8%88%E5%82%85%29.md) |
 | Vince is Bullish | [YouTube](https://www.youtube.com/@vinceisbullish) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 社区型航天投资观察者，与 Dave G、Scott O、Matt 联合制作 Rocket Lab Weekly。 | [查看档案](people/Vince%20is%20Bullish.md) |
-| WNT Energy Research Catalog | [Research Portal](https://research.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) | 1 | 1 | 2 | 非商业研究目录门户 | [查看档案](people/WNT%20Energy%20Research%20Catalog.md) |
+| WNT Energy Research Catalog | [Research Portal](https://research.wntenergy.ca/) | [WNT Energy Research: US Data Center Panorama …](https://research.wntenergy.ca/en/a018/) | 1 | 1 | 3 | 非商业研究目录门户 | [查看档案](people/WNT%20Energy%20Research%20Catalog.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -79,6 +80,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [Former Intel CEO: Why This is the Best Time t…](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) +1 | 2 | 2 | 4 | a16z 官方 YouTube 频道 | [查看档案](companies/a16z%20YouTube.md) |
+| AEP Ohio | [Official Website](https://www.aepohio.com/) | [AEP Ohio Updates PUCO on Data Center Load: Fi…](https://www.aepohio.com/company/news/view?releaseID=10753) | 1 | 1 | 3 | AEP 旗下俄亥俄配电公用事业主体，服务中部与南部俄亥俄数据中心走廊 | [查看档案](companies/AEP%20Ohio.md) |
 | Akamai | [Official Site](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | 全球分布式边缘安全与云计算公司（NASDAQ: AKAM），2026Q3 营收 \$1.122B（CIS Compute \$108.8M,… | [查看档案](companies/Akamai.md) |
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [AESO Newsroom: Albertans Asked to Conserve Po…](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/) | 1 | 1 | 2 | 负责阿省电网实时调度、警报发布与大负荷并网队列管理 | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [Alberta Electricity System Events on January …](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf) | 1 | 1 | 2 | 阿省电力与天然气市场独立监管机构 | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
@@ -124,7 +126,7 @@
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | Qualcomm 官方网站与新闻中心 | [查看档案](companies/Qualcomm.md) |
 | Rocket Lab | [Official Website](https://www.rocketlabcorp.com/)、[Investor Relations](https://investors.rocketlabcorp.com/)、[GitHub](https://github.com/rocketlab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 资金指向 Neutron 复材、发动机产能与海上回收基础设施。 承载 Q3 2026 业绩通稿、Electron 第 100 次发射公告及并… | [查看档案](companies/Rocket%20Lab.md) |
 | Rocket Lab (X) | [X](https://x.com/RocketLab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 发布发射任务实时动态与硬件测试进展。 | [查看档案](companies/Rocket%20Lab%20%28X%29.md) |
-| SB Energy | [机构官网](https://sbenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 软银集团旗下能源与AI数据中心基础设施开发平台。 • 主导俄亥俄州10GW PORTS-Pike园区（OpenAI包销8GW-IT）。 … | [查看档案](companies/SB%20Energy.md) |
+| SB Energy | [机构官网](https://sbenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +1 | 2 | 2 | 4 | 软银集团旗下能源与AI数据中心基础设施开发平台 | [查看档案](companies/SB%20Energy.md) |
 | SemiAnalysis | [website](https://semianalysis.com/) | [Nvidia and the World Without Jensen](https://semianalysis.com/p/nvidia-and-the-world-without-jensen) +1 | 2 | 2 | 4 | 半导体与 AI 基础设施研究机构 SemiAnalysis 主站 | [查看档案](companies/SemiAnalysis.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | SpaceX | [官方网站](https://www.spacex.com/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) +4 | 5 | 5 | 13 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
@@ -135,7 +137,7 @@
 | Turner & Townsend | [Official Website](https://www.turnerandtownsend.com/) | [Turner & Townsend Data Centre Construction Co…](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/) | 1 | 1 | 2 | 全球基础设施与工料测量咨询机构 | [查看档案](companies/Turner%20%26%20Townsend.md) |
 | Veolia | [Official IR](https://www.veolia.com/en/veolia-group/finance) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025… | [查看档案](companies/Veolia.md) |
 | Vertiv Holdings | [Investor Relations](https://investors.vertiv.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/Vertiv%20Holdings.md) |
-| WNT Energy Inc. | [Official Website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) | 1 | 1 | 2 | CTO Tony Hwong（Tony老师傅）所属能源开发与工程咨询主体 | [查看档案](companies/WNT%20Energy%20Inc..md) |
+| WNT Energy Inc. | [Official Website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) | 2 | 1 | 5 | CTO Tony Hwong（Tony老师傅）所属能源开发与工程咨询主体 | [查看档案](companies/WNT%20Energy%20Inc..md) |
 | Xylem | [Official IR / SEC Filings](https://www.xylem.com/en-us/investors/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gosse… | [查看档案](companies/Xylem.md) |
 | 中科星图 | [机构官网](https://www.geovis.com.cn/) | [中科星图股份有限公司关于拟与关联方共同投资设立参股公司暨关联交易的公告](http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/688568_20261016_SZAU.pdf) | 1 | 1 | 3 | • 数字地球与空天信息软件企业，科创板上市。 • 业务覆盖特种领域、智慧政府、气象生态及云服务。 • 市值约200亿元（2026年口径），未… | [查看档案](companies/%E4%B8%AD%E7%A7%91%E6%98%9F%E5%9B%BE.md) |
 | 国星宇航 | [机构官网](https://www.adaspace.com/) | [成都国星宇航科技股份有限公司 聆讯后资料集](https://www1.hkexnews.hk/app/sehk/2026/108536/documents/sehk26102900163_c.pdf) | 1 | 1 | 2 | • 商业卫星研制与星基解决方案独角兽，赴港上市。 • 研制AI大模型智算卫星，运营星算计划星座。 • 2026年4月Pre-IPO轮融资投后… | [查看档案](companies/%E5%9B%BD%E6%98%9F%E5%AE%87%E8%88%AA.md) |
@@ -159,6 +161,7 @@
 | Mach33 (Aaron Burnett) | [机构官网](https://www.33fg.com/) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) | 2 | 1 | 4 | • 由 Aaron Burnett 创立的太空经济与商业航天独立投研及资产管理机构。 • 构建了轨道 AI 数据中心（StarMind / … | [查看档案](funds/Mach33%20%28Aaron%20Burnett%29.md) |
 | Sequoia Capital | [Official Site](https://sequoiacap.com/) | [Google's AI Infrastructure Chief, Amin Vahdat…](https://sequoiacap.com/podcast/google-s-ai-infrastructure-chief-amin-vahdat-on-the-physics-economics-of-frontier-ai) +1 | 2 | 2 | 3 | NuvaCore 种子轮孵化与领投方 | [查看档案](funds/Sequoia%20Capital.md) |
 | Seraphim Space | [机构官网](https://seraphim.vc/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) | 1 | 1 | 3 | • 全球领先的太空科技（SpaceTech）专项风险投资基金与行业研究机构。 • 每季度发布权威《Seraphim SpaceTech In… | [查看档案](funds/Seraphim%20Space.md) |
+| SoftBank Group Corp. | [Official Website](https://group.softbank/) | [SoftBank Group Corp.: SB Energy Announces Pub…](https://group.softbank/en/news/press/20260902) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -172,11 +175,13 @@
 | IMDA Singapore | [IMDA Official Site](https://www.imda.gov.sg/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 新加坡数字基础设施与AI算力准入核心监管机构。 | [查看档案](labs/IMDA%20Singapore.md) |
 | Lawrence Berkeley National Laboratory | [机构官网](https://www.lbl.gov/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • 美国能源部下属国家实验室，John Shalf 长期从事超算体系结构与互连研究。 • HotI 2026 论文合作方，提供 HPC 互连… | [查看档案](labs/Lawrence%20Berkeley%20National%20Laboratory.md) |
 | NTT Device Technology Laboratories | [机构官网](https://www.rd.ntt/e/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主… | [查看档案](labs/NTT%20Device%20Technology%20Laboratories.md) |
+| Ohio Chamber of Commerce Research Foundation | [Official Website](https://ohiochamberfoundation.com/) | [Ohio Chamber Foundation: Water Readiness and …](https://ohiochamberfoundation.com/wp-content/uploads/Ohio-Water-Readiness_6-8-26.pdf) | 1 | 1 | 3 | 发布俄亥俄州数据中心水资源与基础设施官方研究报告 | [查看档案](labs/Ohio%20Chamber%20of%20Commerce%20Research%20Foundation.md) |
 | PJM Interconnection | [website](https://www.pjm.com/) | [PJM Plan Would Cut Interconnection Process Ti…](https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/) | 1 | 1 | 2 | 负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提… | [查看档案](labs/PJM%20Interconnection.md) |
 | Reuters | [媒体官网](https://www.reuters.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 国际权威财经通讯社，追踪全球信贷与基础设施融资。 • 披露ING约5亿美元数据中心贷款组合BWIC竞价及定价基准。 | [查看档案](labs/Reuters.md) |
 | TechCrunch | [Official Website](https://techcrunch.com/) | [Next-gen CPU startup Nuvacore hits \$2.2B valu…](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/) | 1 | 1 | 3 | TechCrunch 官方入口，对齐库内已有 TechCrunch 实体 | [查看档案](labs/TechCrunch.md) |
 | Thailand BOI | [Thailand Board of Investment Official Site](https://www.boi.go.th/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 泰国国家投资审批与数字基建招商主管机构。 | [查看档案](labs/Thailand%20BOI.md) |
 | The Next Platform | [媒体官网](https://www.thenextplatform.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | • 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架… | [查看档案](labs/The%20Next%20Platform.md) |
+| U.S. Energy Information Administration (EIA) | [Official Website](https://www.eia.gov/) | [U.S. EIA: Ohio Natural Gas Marketed Productio…](https://www.eia.gov/dnav/ng/hist/n9050oh2m.htm) | 1 | 1 | 3 | 美国联邦能源统计权威机构 | [查看档案](labs/U.S.%20Energy%20Information%20Administration%20%28EIA%29.md) |
 | University of Tokyo (Nakajima Lab) | [高校官方主页](https://www.u-tokyo.ac.jp/en/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yas… | [查看档案](labs/University%20of%20Tokyo%20%28Nakajima%20Lab%29.md) |
 | Uppsala University | [高校官方主页](https://www.uu.se/en) | [Who Needs DRAM? We Have Fiber](https://arxiv.org/abs/2607.08407) | 1 | 1 | 3 | 瑞典顶尖研究型大学（1477 年创立），其计算机体系结构团队于 2026 年 7 月提出利用 1,000 km 级联多芯光纤（MCF）+ C… | [查看档案](labs/Uppsala%20University.md) |
 | World Economic Forum | [WEF Official Site](https://www.weforum.org/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 国际经济与可持续发展研究平台。 | [查看档案](labs/World%20Economic%20Forum.md) |

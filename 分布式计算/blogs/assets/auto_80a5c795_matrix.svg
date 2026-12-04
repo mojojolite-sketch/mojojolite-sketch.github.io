@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 627" width="960" height="627" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="627" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 分布式计算</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">德克萨斯 vs 弗吉尼亚 vs 俄亥俄</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">一、核心机制与关键数据</text>
+  <rect x="34.0" y="96" width="285.3" height="469" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">德克萨斯（Texas）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">DC 容量 (08 月 / 10 月)</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">08 月 90.09 GW（11.5x）；10 月 86.42 GW（取</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">消 2.00 GW）</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">工业平均电价 (EIA-861)</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">2024 年 6.12 → 2025 年 6.35 ¢/kWh（全美最低</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">梯队）</text>
+  <line x1="50.0" y1="269" x2="303.3" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">电网体系与拥堵</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">ERCOT 独立电网无 FERC 跨州管辖；&gt;=75 MW</text>
+  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">走 Large Load Section 9；BTM 自由</text>
+  <line x1="50.0" y1="337" x2="303.3" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">气源与气候适应性</text>
+  <text x="50.0" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">Permian 气极充裕，西德州建支线 $1–3M/mi；</text>
+  <text x="50.0" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">夏季 40°C+ 致航改机降额 15%–25%</text>
+  <line x1="50.0" y1="405" x2="303.3" y2="405" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="419.0" fill="#5A554C" font-size="11.2" font-weight="400">环保与选址制度</text>
+  <text x="50.0" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">TCEQ Standard Permit (1–2 月) vs PSD；2025</text>
+  <text x="50.0" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">批燃气 167 项/79.8 GW</text>
+  <line x1="50.0" y1="473" x2="303.3" y2="473" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="487.0" fill="#5A554C" font-size="11.2" font-weight="400">BTM 定位与兑现逻辑</text>
+  <text x="50.0" y="503.0" fill="#2E322F" font-size="11.8" font-weight="400">第一极；须剔除无租约/无实单水分（如</text>
+  <text x="50.0" y="519.0" fill="#2E322F" font-size="11.8" font-weight="400">Horizon 停滞、Borden/Scurry 1.74 GW 退订</text>
+  <text x="50.0" y="535.0" fill="#2E322F" font-size="11.8" font-weight="400">）</text>
+  <rect x="337.3" y="96" width="285.3" height="469" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">弗吉尼亚（Virginia）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">DC 容量 (08 月 / 10 月)</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">08 月 53.36 GW（1.9x）；10 月 50.24 GW（取</text>
+  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">消 2.40 GW）</text>
+  <line x1="353.3" y1="201" x2="606.7" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">工业平均电价 (EIA-861)</text>
+  <text x="353.3" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">2024 年 8.99 → 2025 年 9.49 ¢/kWh（连年显</text>
+  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">著上行）</text>
+  <line x1="353.3" y1="269" x2="606.7" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">电网体系与拥堵</text>
+  <text x="353.3" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">PJM-Dominion；北弗托管空置仅 21.5 MW；成</text>
+  <text x="353.3" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">熟 ESA 16.9 GW / ELOA 30.1 GW 排至 2030</text>
+  <line x1="353.3" y1="337" x2="606.7" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">气源与气候适应性</text>
+  <text x="353.3" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">无本土主力气田；跨州管线受阻，BTM 燃气几无</text>
+  <text x="353.3" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">落地空间</text>
+  <line x1="353.3" y1="405" x2="606.7" y2="405" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="419.0" fill="#5A554C" font-size="11.2" font-weight="400">环保与选址制度</text>
+  <text x="353.3" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">县级制度性收紧（Loudoun SPEX / PWC DCOZOD</text>
+  <text x="353.3" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">）+ 州级减碳政策</text>
+  <line x1="353.3" y1="473" x2="606.7" y2="473" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="487.0" fill="#5A554C" font-size="11.2" font-weight="400">BTM 定位与兑现逻辑</text>
+  <text x="353.3" y="503.0" fill="#2E322F" font-size="11.8" font-weight="400">存量消化为主，高确定性低增量</text>
+  <rect x="640.7" y="96" width="285.3" height="469" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">俄亥俄（Ohio）</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">DC 容量 (08 月 / 10 月)</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">08 月 24.20 GW（5.6x）；10 月 29.41 GW（净</text>
+  <text x="656.7" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">增 +5.22 GW）</text>
+  <line x1="656.7" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">工业平均电价 (EIA-861)</text>
+  <text x="656.7" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">2024 年 7.10 → 2025 年 8.39 ¢/kWh（同比</text>
+  <text x="656.7" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">+18.2%）</text>
+  <line x1="656.7" y1="269" x2="910.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">电网体系与拥堵</text>
+  <text x="656.7" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">PJM-AEP Ohio；签约 DC 17.86 GW 超峰荷；</text>
+  <text x="656.7" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">2028/29 BRA 缺 6,831 MW @ $325/MW-日</text>
+  <line x1="656.7" y1="337" x2="910.0" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">气源与气候适应性</text>
+  <text x="656.7" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">本土 5.88 Bcf/d + 阿巴拉契亚过境；ASHRAE</text>
+  <text x="656.7" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">5A 温带气候利好 PUE 与出力</text>
+  <line x1="656.7" y1="405" x2="910.0" y2="405" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="419.0" fill="#5A554C" font-size="11.2" font-weight="400">环保与选址制度</text>
+  <text x="656.7" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">HB 15 法定 150 天优先；中部 PM2.5 占标 91%–</text>
+  <text x="656.7" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">94%（2027-02-06 大限），Acton 2027-01-11</text>
+  <text x="656.7" y="467.0" fill="#2E322F" font-size="11.8" font-weight="400">就职</text>
+  <line x1="656.7" y1="489" x2="910.0" y2="489" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="503.0" fill="#5A554C" font-size="11.2" font-weight="400">BTM 定位与兑现逻辑</text>
+  <text x="656.7" y="519.0" fill="#2E322F" font-size="11.8" font-weight="400">有望居德州之后的第二极；强锚定绑定，受技工</text>
+  <text x="656.7" y="535.0" fill="#2E322F" font-size="11.8" font-weight="400">/PM2.5/管网三阶段硬约束</text>
+  <text x="34.0" y="591.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 俄亥俄州 AIDC 建设与表后燃气电站深度研究 原文表格自动编译</text>
+</svg>

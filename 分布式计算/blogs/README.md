@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | 俄亥俄州 AIDC 建设与表后燃气电站深度研究 | WNT Energy Research (Tony Hwong) · 加村Energy这些事 | 7 | 有来源缺口 | [查看导读](%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md) |
 | 2026-12-01 | 前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU | NuvaCore · Sequoia Capital · TechCrunch | 5 | 有来源缺口 | [查看导读](%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md) |
 | 2026-11-28 | 源荷协同：重构 AIDC 冗余体系，降低建设成本 | WNT Energy Inc. (Tony Hwong) · 加村Energy这些事 | 4 | 有来源缺口 | [查看导读](%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md) |
 | 2026-11-27 | DRAM Prices To Fall By As Much As 50% In 2028, Ana… | TrendForce 集邦咨询 · Longbridge（广发证券研报纪要） | 2 | 有来源缺口 | [查看导读](DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md) |

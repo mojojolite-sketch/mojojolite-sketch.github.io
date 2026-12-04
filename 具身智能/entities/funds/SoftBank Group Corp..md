@@ -3,11 +3,22 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：披露\$5.375B估值条款（后续2026-11涉华审查阻断见缺口记录）
+- 核心定位与说明：SB Energy 母公司及 Stargate 生态发起方
 - 关联账号与官方入口：
-  - official\_website（SoftBank Group Corp.）：[机构／作者主页](https://group.softbank/) · 登记对象 `digest-publisher-acb93bfc479202281498b043` — 披露\$5.375B估值条款（后续2026-11涉华审查阻断见缺口记录）
+  - Official Website（SoftBank Group Corp.）：[机构／作者主页](https://group.softbank/) · 登记对象 `digest-publisher-acb93bfc479202281498b043` — SB Energy 母公司及 Stargate 生态发起方
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+<!-- curated-profile:begin -->
+## 公司概况与 Stargate 资本布局
+- 主体定位：总部位于日本东京的投资控股集团（TSE: 9984），为 Stargate AI 基础设施计划联合发起方及 SB Energy, Inc. 的母公司（[官网](https://group.softbank/)）。
+- 算力与电力资产：旗下 SB Energy 推进俄亥俄州 PORTS-Pike 17 栋共 8,024 MW-IT 超算园区（OpenAI 20 年租约）。据 FY26 Q2 及 2026-11-12 IR 更新，旗下 Silver Bands 7（SB7）在 \$94.8 亿设备预付基础上确认 \$37.3 亿调整损失以退出无电网支撑冗余槽位，将留存 \$66 亿预付款中的 85%（\$56 亿）集中锚定 PORTS-Pike 发电回收。
+<!-- curated-profile:end -->
+
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [SB Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SB%20Energy.md) · 投资 / 领投（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [机器人百年史EP02：1970s-2000s 工业四大家族的崛起与统治](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E5%B9%B4%E5%8F%B2EP02%EF%BC%9A1970s-2000s%20%E5%B7%A5%E4%B8%9A%E5%9B%9B%E5%A4%A7%E5%AE%B6%E6%97%8F%E7%9A%84%E5%B4%9B%E8%B5%B7%E4%B8%8E%E7%BB%9F%E6%B2%BB.md)
 
@@ -25,7 +36,7 @@
   > The Acquisition has been approved by SBG’s Board of Directors and remains subject to customary regulatory approvals including in the European Union, China, and the United States, and the satisfaction of other customary closing conditions. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
