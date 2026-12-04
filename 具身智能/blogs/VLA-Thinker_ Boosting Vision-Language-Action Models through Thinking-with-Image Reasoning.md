@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 一手材料：
 
-- VLA-Thinker: Boosting Vision-Language-Action Models through Thinking-with-Image Reasoning (Full Paper HTML) · University of Central Florida · NVIDIA Research · [原站](https://arxiv.org/html/2603.14523v1) · [主体档案：Yunhao Ge](../entities/people/Yunhao%20Ge.md) / [主体档案：Chaoyang Wang](../entities/people/Chaoyang%20Wang.md) / [主体档案：Wenrui Bao](../entities/people/Wenrui%20Bao.md) · [本地原件](../../../raw/ca1987081b4419b047533a5c5b3ff333baa08d191928627e729b5859b02178d9)
+- VLA-Thinker: Boosting Vision-Language-Action Models through Thinking-with-Image Reasoning (Full Paper HTML) · University of Central Florida · NVIDIA Research · [原站](https://arxiv.org/html/2603.14523v1) · [主体档案：VLA-Thinker](../entities/companies/VLA-Thinker.md) / [主体档案：Bingxin Xu](../entities/people/Bingxin%20Xu.md) / [主体档案：Chaoyang Wang](../entities/people/Chaoyang%20Wang.md) · [本地原件](../../../raw/ca1987081b4419b047533a5c5b3ff333baa08d191928627e729b5859b02178d9)
   材料版本 `digest-material-ca1987081b4419b047533a5c5b3ff333baa08d191928627e729b5859b02178d9@1`；获取方式 `http_full_text`。
   > Enabling Vision–Language–Action (VLA) models to “think before acting” via Chain-of-Thought (CoT) reasoning has emerged as a promising direction for improving data efficiency and decision robustness in embodied intelligence. — 原文提取
   > To address these challenges, we propose VLA-Thinker, a thinking-with-image reasoning framework for embodied intelligence that aims to break away from text-based chain-of-thought reasoning by treating visual perception as an explicit component of the reasoning process. — 原文提取

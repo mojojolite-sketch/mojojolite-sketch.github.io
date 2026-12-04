@@ -95,7 +95,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 一手材料：
 
-- ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision (arXiv:2611.37854) · Tsinghua University · Peking University · Galbot · [原站](https://arxiv.org/html/2611.37854v1) · [主体档案：Tsinghua University](../entities/labs/Tsinghua%20University.md) / [主体档案：Galbot (银河通用)](../entities/companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) · [本地原件](../../../raw/26824771b76648e4fd9d976d7b6f3602e004be7929f1ba2ed0fb37f9c89b7462)
+- ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision (arXiv:2611.37854) · Tsinghua University · Peking University · Galbot · [原站](https://arxiv.org/html/2611.37854v1) · [主体档案：Galbot (银河通用)](../entities/companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) / [主体档案：Tsinghua University](../entities/labs/Tsinghua%20University.md) · [本地原件](../../../raw/26824771b76648e4fd9d976d7b6f3602e004be7929f1ba2ed0fb37f9c89b7462)
   材料版本 `digest-material-26824771b76648e4fd9d976d7b6f3602e004be7929f1ba2ed0fb37f9c89b7462@2`；获取方式 `http_full_text`。
   > Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. — 原文提取
   > ALV progressively learns Action, Language, and Vision: how to move, what to do, and where to act. — 原文提取
@@ -113,8 +113,5 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 - `not_disclosed`：GitHub 官方仓库 GalaxyGeneralRobotics/ALV 明确声明仅开源 Action 分词器与 Language 阶段（ALV-L / ALV-L-S）代码，Vision 阶段后训练代码（HumanoidArena / SIMPLE / 真机家务 VLA 管线）未包含在本次开源发布中，且自采 2,530 小时人体动捕数据与 11.1 小时物理 G1 遥操作数据未公开下载。 [线索](https://github.com/GalaxyGeneralRobotics/ALV)
 - `not_disclosed`：SwitchBench 在线指令切换耗时（周期 1.22 秒、中断 0.80 秒）仅在仿真 Humanoid-GPT 时钟下测得，论文 Appendix C.5 明确披露物理 Unitree G1 真机的指令切换起始响应延迟（onset latency）未在该基准中实测；同时真机四项家务（Table S11）仅做单任务微调各 5 次测试，未报告跨任务统一策略、未见物体泛化或多随机种子方差。 [线索](https://arxiv.org/html/2611.37854v1)
-- `unverified_claim`：实体关系入库跳过 (王鹤 (He Wang) --founded--\> Galbot (银河通用))：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）
-- `unverified_claim`：实体关系入库跳过 (王鹤 (He Wang) --affiliated\_with--\> Peking University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (弋力 (Li Yi) --affiliated\_with--\> Tsinghua University)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
 
 [返回赛道总览](../赛道总览.md#digest-e265cf8aa968a2a1) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

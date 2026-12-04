@@ -38,6 +38,8 @@
 
 - Zero-Shot to New Robots: Introducing Dream-1（Dream Labs）· [原站](https://dreamlabs.ai/research/dream-1/) · [本地原件](../../../../raw/71d0f1b62dbf1c544188010bb144bea7df5166781b492ac4203ef03ed54a34b5) · 版本 `digest-material-71d0f1b62dbf1c544188010bb144bea7df5166781b492ac4203ef03ed54a34b5@1`
   > , a World Action Model that controls robots it has never seen, performs tasks it was never shown, and runs from \$3/hour. — 原文提取
+- dreamlabs-co/dreamlabs: Python client for DreamAPI（Dream Labs (GitHub)）· [原站](https://github.com/dreamlabs-co/dreamlabs) · [本地原件](../../../../raw/1852a64158b68bbcf2817359c45c6df1fdddffbc7497fde9cb5cd34e30e44a4f) · 版本 `digest-material-1852a64158b68bbcf2817359c45c6df1fdddffbc7497fde9cb5cd34e30e44a4f@1`
+  > dreamlabs is the Python client for DreamAPI, which hosts Dream-1, the Dream Labs robot model. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

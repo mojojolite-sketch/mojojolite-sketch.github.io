@@ -6,6 +6,7 @@
 - 核心定位与说明：MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，Adagy Robotics 联创
 - 关联账号与官方入口：
   - linkedin（Kathleen Brandes）：[账号主页](https://www.linkedin.com/in/kathleenbrandes) · 登记对象 `digest-publisher-2fbb5c57a0a12f7a71251982` — MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，Adagy Robotics 联创
+  - web（Kathleen Brandes）：[账号主页](https://www.linkedin.com/in/kathleen-brandes/) · 登记对象 `digest-publisher-417d7945fa1ea2715be6efff` — MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，Adagy Robotics 联创
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

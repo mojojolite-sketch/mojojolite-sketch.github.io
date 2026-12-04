@@ -3,10 +3,12 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 全球工业软件与虚拟孪生龙头（DSY.PA），截至 2026 年服务超 39 万企业客户。 • 2026 CMD 确立 3D UNIV+RSES 与 Generation 7 智能体“席位 + 用量”双轨变现方向。 归并至 Dassault Systèmes。
+- 核心定位与说明：• 全球工业软件与虚拟孪生龙头（DSY.PA），截至 2026 年服务超 39 万企业客户。 • 2026 CMD 确立 3D UNIV+RSES 与 Generation 7 智能体“席位 + 用量”双轨变现方向。 同主体多入口归并至 Dassault Systèmes 实体。 1993 年由 Jon Hirschtick 创立，1997 年被达索系统以约 \$310M 收购，当前拥有 800 万+用户社区。 归并至 Dassault Systèmes。
 - 关联账号与官方入口：
+  - Investor Relations（Dassault Systèmes）：[机构／作者主页](https://investor.3ds.com/) · 登记对象 `digest-publisher-b700039c8d90f44c5acf75c5` — 同主体多入口归并至 Dassault Systèmes 实体。
   - Official Website（Dassault Systèmes）：[机构／作者主页](https://www.3ds.com/) · 登记对象 `digest-publisher-226f5fc94c18eb7a26a74108` — • 全球工业软件与虚拟孪生龙头（DSY.PA），截至 2026 年服务超 39 万企业客户。 • 2026 CMD 确立 3D UNIV+RSES 与 Generation 7 智能体“席位 + 用量”双轨变现方向。
   - SOLIDWORKS Official Blog（Dassault Systèmes）：[机构／作者主页](https://blogs.solidworks.com/) · 登记对象 `digest-publisher-3aeef612854b3ea7c7d2889c` — 归并至 Dassault Systèmes。
+  - SOLIDWORKS Product Website（Dassault Systèmes）：[机构／作者主页](https://www.solidworks.com/) · 登记对象 `digest-publisher-9f11f5454d939e20f89c18ee` — 1993 年由 Jon Hirschtick 创立，1997 年被达索系统以约 \$310M 收购，当前拥有 800 万+用户社区。
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况

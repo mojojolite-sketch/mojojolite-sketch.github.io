@@ -71,7 +71,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 一手材料：
 
-- What Does a Post-AGI Physical World Look Like? (Humanoid Hub Conference Keynote) · The Humanoid Hub · Ted Xiao · [原站](https://humanoidhubconference.com/) · [主体档案：Ted Xiao](../entities/people/Ted%20Xiao.md) / [主体档案：Project Prometheus](../entities/companies/Project%20Prometheus.md) / [主体档案：The Humanoid Hub](../entities/labs/The%20Humanoid%20Hub.md) · [本地原件](../../../raw/c3102da5ef493933671e3486a699fd6b6579eeaf38be8d4c3fcbdbfa424d5225)
+- What Does a Post-AGI Physical World Look Like? (Humanoid Hub Conference Keynote) · The Humanoid Hub · Ted Xiao · [原站](https://humanoidhubconference.com/) · [主体档案：Project Prometheus](../entities/companies/Project%20Prometheus.md) / [主体档案：The Humanoid Hub](../entities/labs/The%20Humanoid%20Hub.md) / [主体档案：Ted Xiao](../entities/people/Ted%20Xiao.md) · [本地原件](../../../raw/c3102da5ef493933671e3486a699fd6b6579eeaf38be8d4c3fcbdbfa424d5225)
   材料版本 `digest-material-c3102da5ef493933671e3486a699fd6b6579eeaf38be8d4c3fcbdbfa424d5225@1`；获取方式 `web_search_verified_primary`。
   > (a) Post-AGI Physical Bottleneck & Amdahl's Law: - Even if digital AGI ("Bits", data-center "country of geniuses") and general-purpose embodied robotics ("Atoms", dexterous manipulation) both achieve full success, physical-world prosperity and technology commercialization will not automatically accelerate proportionally. — 原文提取
   > (b) Verification as the Upper Bound of Post-Training: - In math and coding, deterministic verifiers (e.g., Lean formal proof verification, unit tests) let RLVR optimize models cheaply with compute. — 原文提取

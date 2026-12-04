@@ -92,7 +92,7 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 一手材料：
 
-- Proving and Improving the Platonic Representation Hypothesis with JEPAs · Randall Balestriero, Yann LeCun / Brown University, New York University (NYU), AMI Labs · [原站](https://arxiv.org/abs/2610.39302) · [主体档案：Yann LeCun (@ylecun)](../entities/people/Yann%20LeCun%20%28%40ylecun%29.md) / [主体档案：Randall Balestriero](../entities/people/Randall%20Balestriero.md) / [主体档案：GalilAI Group](../entities/labs/GalilAI%20Group.md) · [NotebookLM](https://notebook.google.com/notebook/a5a6cb11-e073-464c-ae6c-a945ef70f174) · [Drive](https://drive.google.com/file/d/107bhS1-0SG3qCeGw6iuE17ZzjKh5xRZB/view?usp=drivesdk)
+- Proving and Improving the Platonic Representation Hypothesis with JEPAs · Randall Balestriero, Yann LeCun / Brown University, New York University (NYU), AMI Labs · [原站](https://arxiv.org/abs/2610.39302) · [主体档案：Brown University Computer Science](../entities/labs/Brown%20University%20Computer%20Science.md) / [主体档案：GalilAI Group](../entities/labs/GalilAI%20Group.md) / [主体档案：NYU Courant Institute](../entities/labs/NYU%20Courant%20Institute.md) · [NotebookLM](https://notebook.google.com/notebook/a5a6cb11-e073-464c-ae6c-a945ef70f174) · [Drive](https://drive.google.com/file/d/107bhS1-0SG3qCeGw6iuE17ZzjKh5xRZB/view?usp=drivesdk)
   材料版本 `digest-material-06a5fc823460253bd81c09437f31342c8e90c4e0220d396ef1e41f2b933d6883@1`；获取方式 `http_pdf_download`。
   > Everything is read from \`data/\<name\>\`, a folder or a symbolic link to an existing copy; \[\`docs/data.md\`\](https://github.com/galilai-group/prh-proof/blob/main/docs/data.md) gives every download command and the expected layouts. — PDF p.3
 

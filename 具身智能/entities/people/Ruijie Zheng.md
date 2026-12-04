@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：EgoScale 第一作者
+- 核心定位与说明：EgoScale 第一作者 • 论文第一作者，聚焦第一视角人类数据与灵巧操作。 • 马里兰大学博士生，与NVIDIA GEAR合作完成。 • 共同提出EgoScale多模态数据规模化架构。
 - 关联账号与官方入口：
   - arXiv（Ruijie Zheng）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zheng%2C+Ruijie) · 登记对象 `digest-publisher-b378784ca120f1d267b2c7cc` — EgoScale 第一作者
+  - arXiv（Ruijie Zheng）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Zheng%2C+R) · 登记对象 `digest-publisher-99dc431c9db69ad1a374119c` — • 论文第一作者，聚焦第一视角人类数据与灵巧操作。 • 马里兰大学博士生，与NVIDIA GEAR合作完成。 • 共同提出EgoScale多模态数据规模化架构。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

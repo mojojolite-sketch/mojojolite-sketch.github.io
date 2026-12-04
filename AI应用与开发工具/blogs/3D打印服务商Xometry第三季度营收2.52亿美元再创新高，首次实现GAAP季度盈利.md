@@ -100,7 +100,7 @@ Xometry 通过 AI-native 报价引擎、Workcenter 供应商工作台及 Teamspa
 
 一手材料：
 
-- Xometry Reports Record Third Quarter 2026 Results, Siemens \$50M Strategic Partnership & FY2021-2026 SEC Filing Dossier · Xometry, Inc. Investor Relations / SEC EDGAR (CIK 0001657573) / Siemens AG Official Releases · [原站](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) · [主体档案：Xometry](../entities/companies/Xometry.md) / [主体档案：Siemens](../entities/companies/Siemens.md) · [本地原件](../../../raw/4abe0e7026b12b17e9e1cb088bbacec35aaf77bf7087015527a0e12356011b19)
+- Xometry Reports Record Third Quarter 2026 Results, Siemens \$50M Strategic Partnership & FY2021-2026 SEC Filing Dossier · Xometry, Inc. Investor Relations / SEC EDGAR (CIK 0001657573) / Siemens AG Official Releases · [原站](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) · [主体档案：Siemens](../entities/companies/Siemens.md) / [主体档案：Xometry](../entities/companies/Xometry.md) · [本地原件](../../../raw/4abe0e7026b12b17e9e1cb088bbacec35aaf77bf7087015527a0e12356011b19)
   材料版本 `digest-material-4abe0e7026b12b17e9e1cb088bbacec35aaf77bf7087015527a0e12356011b19@1`；获取方式 `primary_source_dossier_compilation`。
   > Document 1: Xometry Reports Record Third Quarter 2026 Results (First-Ever GAAP Profitable Quarter) Source: Xometry, Inc. — 原文提取
   > 1. CORPORATE IDENTITY & EXECUTIVE LEADERSHIP VERIFICATION - Legal Name: Xometry, Inc. — 原文提取

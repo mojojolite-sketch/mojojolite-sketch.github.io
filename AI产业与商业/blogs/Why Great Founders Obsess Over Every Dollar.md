@@ -63,11 +63,11 @@ topic_confidence: 0.8221
 
 一手材料：
 
-- Why Great Founders Obsess Over Every Dollar · Founders Podcast · [原站](https://www.youtube.com/shorts/QhjdQypqnRg) · [主体档案：David Senra](../entities/people/David%20Senra.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) · [本地原件](../../../raw/fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4)
+- Why Great Founders Obsess Over Every Dollar · Founders Podcast · [原站](https://www.youtube.com/shorts/QhjdQypqnRg) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4)
   材料版本 `digest-material-fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4@1`；获取方式 `tg_approved_source_update`。
   > Why Great Founders Obsess Over Every Dollar  一手发布主体：Founders Podcast 原始链接：https://www.youtube.com/shorts/QhjdQypqnRg 发布日期：2026-12-01 归属赛道：AI产业与商业  【信源巡检核心摘要】 Nothing CEO Carl Pei on why he personally reviews every expense in his — 原文提取
   > CEO Carl Pei on why he personally reviews every expense in his company, even a \$40 employee gym charge: "I get an email every time there's an expense even if it's like a \$40 gym expense from one of our employees I get copied on — 原文提取
-- Taking On Apple & Building a Cult Following | Carl Pei, Nothing · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/carl-pei) · [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f)
+- Taking On Apple & Building a Cult Following | Carl Pei, Nothing · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/carl-pei) · [主体档案：Nothing](../entities/companies/Nothing.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f)
   材料版本 `digest-material-94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f@1`；获取方式 `http_full_text`。
   > . At 17, he moved to South China and sold MP3 players on eBay, paying \$3,000 a month in listing fees. — 原文提取
   > This transcript was generated using speech recognition software and may contain errors. Please review the episode audio before quoting from this transcript. — 原文提取

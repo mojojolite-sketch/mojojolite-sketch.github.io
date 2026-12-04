@@ -30,6 +30,8 @@
 
 - pingdotgg/t3code GitHub Repository & README (The Open-Source Control Plane for Coding Agents)（T3 Tools (Ping Labs)）· [原站](https://github.com/pingdotgg/t3code) · [本地原件](../../../../raw/0b5c6330ecbf13341c31f0d0a95782184a758ddf96168c7868bcfa5dabc0fb5e) · 版本 `digest-material-0b5c6330ecbf13341c31f0d0a95782184a758ddf96168c7868bcfa5dabc0fb5e@1`
   > T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. — 原文提取
+- T3 Code Architecture & Ownership Boundaries (01\_architecture.md)（T3 Tools (Ping Labs)）· [原站](https://github.com/pingdotgg/t3code/blob/main/docs/internals/01_architecture.md) · [本地原件](../../../../raw/fa56b16fe9e5edee73896277de0ab7c603c9678cac147fc13c0ffa5dd6360846) · 版本 `digest-material-fa56b16fe9e5edee73896277de0ab7c603c9678cac147fc13c0ffa5dd6360846@1`
+  > T3 Code keeps execution in the environment that owns the workspace. Web, desktop, and mobile clients control it over authenticated RPC. — 原文提取
 - T3 Code Permission Modes & Remote Access Documentation（T3 Tools (Ping Labs)）· [原站](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md) · [本地原件](../../../../raw/9924ed04456e50b2848319a1187c2303007e60f7cbc4ba371a4149dae89f8d60) · 版本 `digest-material-9924ed04456e50b2848319a1187c2303007e60f7cbc4ba371a4149dae89f8d60@1`
   > Permission modes control when an agent must ask for your approval before running commands or editing files. Set the mode per thread from the composer (mod+shift+a or the model picker's Permissions menu). — 原文提取
 

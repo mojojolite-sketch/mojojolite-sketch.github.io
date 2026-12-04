@@ -74,7 +74,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 一手材料：
 
-- Introducing OWE-Bench for Long-Horizon Engineering Projects · Mercor · [原站](https://www.mercor.com/blog/introducing-owe-bench/) · [主体档案：Mercor Research](../entities/companies/Mercor%20Research.md) / [主体档案：Mercor](../entities/companies/Mercor.md) / [主体档案：OpenWorldEngineer Leaderboard](../entities/companies/OpenWorldEngineer%20Leaderboard.md) · [本地原件](../../../raw/e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc)
+- Introducing OWE-Bench for Long-Horizon Engineering Projects · Mercor · [原站](https://www.mercor.com/blog/introducing-owe-bench/) · [主体档案：Mercor](../entities/companies/Mercor.md) / [主体档案：Mercor Intelligence](../entities/companies/Mercor%20Intelligence.md) / [主体档案：Mercor Research](../entities/companies/Mercor%20Research.md) · [本地原件](../../../raw/e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc)
   材料版本 `digest-material-e9befc1fc53a7b0edbcb24ee9ca44e22af0fc3aa9565d266ec20eaf448ff0ccc@1`；获取方式 `http_full_text`。
   > , a frontier coding benchmark of 26 long-horizon engineering and research tasks across software engineering, physical engineering, machine learning, and scientific computing. — 原文提取
   > We built OWE-Bench to test whether AI agents can make real progress on long-horizon engineering projects, ranging from GPU kernels to aircraft design. Every task is graded on unseen cases and scored on a continuous scale. — 原文提取

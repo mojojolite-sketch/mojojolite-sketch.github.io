@@ -132,7 +132,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
   材料版本 `digest-material-ffbe3be4c303752efab6b39e7448f62fc144d32028c0937981263e1fc0aad5d6@1`；获取方式 `http_full_text`。
   > Omarchy includes launchers for the coding agents below without choosing a default for you. Run a command to install its CLI on first use, then authenticate when prompted. — 原文提取
   > ori is the odd one out: it runs the other harnesses against OpenRouter’s whole model catalog, so ori claude, ori codex, or ori opencode start those agents on whichever model you point them at, and ori code is Ori’s own agent. — 原文提取
-- Over my dead pencil · DHH (HEY World) · [原站](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) · [主体档案：David Heinemeier Hansson (HEY World)](../entities/people/David%20Heinemeier%20Hansson%20%28HEY%20World%29.md) / [主体档案：37signals](../entities/companies/37signals.md) · [本地原件](../../../raw/464ba8b1ccb053c6e171145c9c282ecc710d17df751e6600d39b9d171ca07150)
+- Over my dead pencil · DHH (HEY World) · [原站](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) · [主体档案：37signals](../entities/companies/37signals.md) / [主体档案：David Heinemeier Hansson (HEY World)](../entities/people/David%20Heinemeier%20Hansson%20%28HEY%20World%29.md) · [本地原件](../../../raw/464ba8b1ccb053c6e171145c9c282ecc710d17df751e6600d39b9d171ca07150)
   材料版本 `digest-material-464ba8b1ccb053c6e171145c9c282ecc710d17df751e6600d39b9d171ca07150@1`；获取方式 `http_full_text`。
   > . We're not going to write the vast majority of code by hand any longer. Coding agents have gotten so good that it's simply not an economically viable enterprise going forward to have humans typing out lines of Ruby, Rust, or C++. — 原文提取
   > for how many people were still writing a material amount of code by hand on a weekly basis, only a handful put up their hands. So they all knew this, but it still came as a shock to many to actually hear it. — 原文提取
@@ -140,7 +140,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
   材料版本 `digest-material-14fa1bf36ff8e04d45ef3d0e618bfd57d5c24745cb1592e890ddcbc9eb17a185@1`；获取方式 `http_full_text`。
   > At the end of last year, AI agents really came alive for me. Partly because the models got better, but more so because we gave them the tools to take their capacity beyond pure reasoning. — 原文提取
   > we taught them in plain English. Reality is fast catching the hype! — 原文提取
-- Basecamp becomes agent accessible · DHH (HEY World) · [原站](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) · [主体档案：37signals](../entities/companies/37signals.md) · [本地原件](../../../raw/cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266)
+- Basecamp becomes agent accessible · DHH (HEY World) · [原站](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) · [主体档案：37signals](../entities/companies/37signals.md) / [主体档案：David Heinemeier Hansson (HEY World)](../entities/people/David%20Heinemeier%20Hansson%20%28HEY%20World%29.md) · [本地原件](../../../raw/cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266)
   材料版本 `digest-material-cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266@1`；获取方式 `http_full_text`。
   > In the past 18 months, we've experimented with a ton of AI-infused features at 37signals. — 原文提取
   > In the meantime, agents have emerged has the killer app for AI. — 原文提取

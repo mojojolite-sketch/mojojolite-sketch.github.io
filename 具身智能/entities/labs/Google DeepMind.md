@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：RT-2 发布主体 Google DeepMind 官方站点，对齐库内已有实体
+- 核心定位与说明：Google DeepMind 官方站点，对齐库内已有实体 RT-2 发布主体
 - 关联账号与官方入口：
   - GitHub（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — RT-2 发布主体
   - Official Site（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方站点，对齐库内已有实体
@@ -24,7 +24,7 @@
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
-- ← Peter Toth · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
+- ← [Peter Toth](../people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - ← [Sergey Levine](../people/Sergey%20Levine.md) · 任职 / 隶属 · Researcher (Paper Affiliation)（rule_verified/verified）
 - ← Pablo Samuel Castro · 任职 / 隶属 · Researcher（rule_verified/verified）

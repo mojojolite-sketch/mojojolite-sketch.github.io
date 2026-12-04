@@ -47,7 +47,7 @@
 - ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 竞争 / 对标（rule_verified/verified）
 - ← [NVIDIA GEAR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20GEAR%20Lab.md) · 任职 / 隶属 · Research（decision1_verified/verified）
 - ← [NVIDIA LPR Lab](../labs/NVIDIA%20LPR%20Lab.md) · 任职 / 隶属 · Research（rule_verified/verified）
-- ← Johan Bjorck · 任职 / 隶属 · 核心研究员（rule_verified/verified）
+- ← [Johan Bjorck](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Johan%20Bjorck.md) · 任职 / 隶属 · 核心研究员（rule_verified/verified）
 - → [Factory](../companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
 - ← [光轮智能（Lightwheel）](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）

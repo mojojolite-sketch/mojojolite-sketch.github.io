@@ -132,7 +132,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 一手材料：
 
-- What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team · Latent Space (The AI Engineer Podcast) · [原站](https://latent.space/p/handshake/) · [主体档案：Latent Space](../entities/labs/Latent%20Space.md) / [主体档案：Latent Space (X)](../entities/labs/Latent%20Space%20%28X%29.md) / [主体档案：Handshake AI](../entities/companies/Handshake%20AI.md) · [本地原件](../../../raw/17b788fd2b7ddfd3f337f244e65053bb652adc679e902d10a7359c2994f8b03b)
+- What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team · Latent Space (The AI Engineer Podcast) · [原站](https://latent.space/p/handshake/) · [主体档案：Handshake AI](../entities/companies/Handshake%20AI.md) / [主体档案：Handshake-AI-Research](../entities/labs/Handshake-AI-Research.md) / [主体档案：Latent Space](../entities/labs/Latent%20Space.md) · [本地原件](../../../raw/17b788fd2b7ddfd3f337f244e65053bb652adc679e902d10a7359c2994f8b03b)
   材料版本 `digest-material-17b788fd2b7ddfd3f337f244e65053bb652adc679e902d10a7359c2994f8b03b@1`；获取方式 `http_full_text`。
   > This is our first Latent Space deep dive with an AI data company. In roughly a year, Handshake’s AI training business went from launch to \$1 billion in gross annualized revenue. — 原文提取
   > To cover the scope of Handshake, we had to produce a very special joint podcast across our Science/Engineering/Research/Finance podcast hosts, because Handshake’s business runs across all these and more. — 原文提取
@@ -140,7 +140,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
   材料版本 `digest-material-0133afd58dd3ceec078fcfa3aa0ff2ca62952f3547d1d379f6a45e3367c6f723@1`；获取方式 `http_full_text`。
   > 1 00:00:00.440 --\> 00:00:08.560 And so three years ago, this was a billion-dollar market. It's now a \$10 billion market. Three years from now, I don't see how it's not a hundred billion dollar market. — 原文提取
   > 2 00:00:08.780 --\> 00:00:13.120 AI is not gonna cure cancer before it can interpret these very basic types of images. — 原文提取
-- VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences (arXiv:2608.21357) · Handshake AI Research (Magazine, Mueller et al.) · [原站](https://arxiv.org/abs/2608.21357) · [主体档案：Handshake-AI-Research](../entities/labs/Handshake-AI-Research.md) / [主体档案：Jonas Mueller](../entities/people/Jonas%20Mueller.md) · [本地原件](../../../raw/06b09f4992638f00f00f6bd6e827688c9f9197f946a28a653a181650d6ff6c9e)
+- VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences (arXiv:2608.21357) · Handshake AI Research (Magazine, Mueller et al.) · [原站](https://arxiv.org/abs/2608.21357) · [主体档案：Handshake AI](../entities/companies/Handshake%20AI.md) / [主体档案：Handshake-AI-Research](../entities/labs/Handshake-AI-Research.md) / [主体档案：Jonas Mueller](../entities/people/Jonas%20Mueller.md) · [本地原件](../../../raw/06b09f4992638f00f00f6bd6e827688c9f9197f946a28a653a181650d6ff6c9e)
   材料版本 `digest-material-06b09f4992638f00f00f6bd6e827688c9f9197f946a28a653a181650d6ff6c9e@1`；获取方式 `http_full_text`。
   > Abstract:In professional life sciences workflows, scientists routinely interpret visual artifacts (gel blots, microscopy images, plasmid maps, flow cytometry plots, molecular structures, ...) to inform research decisions. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取

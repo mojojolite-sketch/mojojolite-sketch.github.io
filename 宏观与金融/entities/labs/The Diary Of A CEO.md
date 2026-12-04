@@ -36,6 +36,8 @@
 
 - Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman (The Diary Of A CEO, 2026-11-23)（The Diary Of A CEO）· [原站](https://www.youtube.com/watch?v=GegpGb8a6Pw) · [本地原件](../../../../raw/bcfb5297a8a561ffd2ec69c0babac80ff7f81bae2eb7d69da1ed5a6466e9204b) · 版本 `digest-material-bcfb5297a8a561ffd2ec69c0babac80ff7f81bae2eb7d69da1ed5a6466e9204b@1`
   > When evaluating any investment or industry, map the incentive structure before assessing quality. — 原文提取
+- Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman (Apple Podcasts Official Episode)（The Diary Of A CEO）· [原站](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) · [本地原件](../../../../raw/1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958) · 版本 `digest-material-1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958@1`
+  > Episode Description: Are we on the verge of a catastrophic economic recession driven by the AI boom? — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

@@ -27,6 +27,7 @@
 - ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
 - ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 供应 / 服务（rule_verified/verified）
 - ← [Baseten](../companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
+- ← [姜旭 (Roger Jiang)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) · 任职 / 隶属 · Researcher (InstructGPT / ChatGPT / GPT-4 Contributor)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
 - ← [NBER (National Bureau of Economic Research)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
 - ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）

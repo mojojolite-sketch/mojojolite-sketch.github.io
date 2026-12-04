@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：提供量子一号 Pro SDK、仿真与 WALL-API-1.0 接入规范 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重 开源 XInfer 高性能 VLA 推理服务引擎
+- 核心定位与说明：提供量子一号 Pro SDK、仿真与 WALL-API-1.0 接入规范 开源 XInfer 高性能 VLA 推理服务引擎 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重
 - 关联账号与官方入口：
   - GitHub（X-Square-Robot）：[账号主页](https://github.com/X-Square-Robot) · 登记对象 `digest-publisher-f40ff195170f77c1f60e28af` — 开源 XInfer 高性能 VLA 推理服务引擎
   - Hugging Face（x-square-robot）：[账号主页](https://huggingface.co/x-square-robot) · 登记对象 `digest-publisher-23c96e4a42f4cfe8c19c1bcc` — 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重
@@ -45,6 +45,8 @@
   > XR Harness is an open-source agent harness for robotics. It provides model integration, task context, robot tools, and execution feedback to connect reasoning and planning with action execution. — 原文提取
 - X-Square-Robot/xinfer & Scaling VLA Serving Under Robotic Execution Constraints (arXiv:2611.14969)（X-Square-Robot (GitHub)）· [原站](https://github.com/X-Square-Robot/xinfer) · [本地原件](../../../../raw/b7c45d2abdf91e416da61ecd3219582c462a5ba4204243e42b86eca41c483197) · 版本 `digest-material-b7c45d2abdf91e416da61ecd3219582c462a5ba4204243e42b86eca41c483197@1`
   > XInfer is an inference and serving framework for vision-language-action (VLA) models. — 原文提取
+- ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation (arXiv:2603.28545)（SYSU, MBZUAI & X Square Robot）· [原站](https://arxiv.org/abs/2603.28545) · [本地原件](../../../../raw/ee0b13c130a9324d0ade27b2aa69ee2a8b69ff505a8af429138c574d8509b376) · 版本 `digest-material-ee0b13c130a9324d0ade27b2aa69ee2a8b69ff505a8af429138c574d8509b376@1`
+  > Abstract:Vision-Language-Action (VLA) models and world-action models have emerged as central paradigms for general-purpose robotic intelligence, yet their empirical progress remains constrained by the absence of evaluation protocols that are both physically realistic and diagnostically controlled. — 原文提取
 
 ### [\[未决问题核验\] 自变量机器人 WALL-OSS-1.0 / WALL-API-1.0 一手发布核查（回应“标题党？”）](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md)
 

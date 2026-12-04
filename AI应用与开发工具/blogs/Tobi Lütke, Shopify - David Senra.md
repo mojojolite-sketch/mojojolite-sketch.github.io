@@ -87,7 +87,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 一手材料：
 
-- Tobi Lütke, Shopify - David Senra · David Senra · [原站](https://www.davidsenra.com/episode/tobi-lutke) · [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/95ecf52ea44232bc9f42ee873e3540efddce9db0c55c776aaf55426d66854c45)
+- Tobi Lütke, Shopify - David Senra · David Senra · [原站](https://www.davidsenra.com/episode/tobi-lutke) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/95ecf52ea44232bc9f42ee873e3540efddce9db0c55c776aaf55426d66854c45)
   材料版本 `digest-material-95ecf52ea44232bc9f42ee873e3540efddce9db0c55c776aaf55426d66854c45@1`；获取方式 `tg_approved_full_text`。
   > Tobi Lütke is the co-founder and CEO of Shopify. — 原文提取
   > Tobi Lütke is the co-founder of Shopify, where he has served as the company's CEO since 2008. — 原文提取

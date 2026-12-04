@@ -88,6 +88,5 @@ topic_confidence: 0.5253
 来源缺口：
 
 - `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)
-- `unverified_claim`：实体关系入库跳过 (NBER (National Bureau of Economic Research) --partners\_with--\> OpenAI)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖
 
 [返回赛道总览](../赛道总览.md#digest-98c12360b9b8f85f) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

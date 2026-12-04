@@ -25,7 +25,7 @@
 - ← [Sergey Levine](../people/Sergey%20Levine.md) · 联合创立 (π0 / π0.5 VLA)（human_certified/verified）
 - ← Karol Hausman · 创立 · Co-founder（rule_verified/verified）
 - ← Brian Ichter · 创立 · Co-founder（rule_verified/verified）
-- ← Kevin Black · openpi 核心架构作者（human_certified/verified）
+- ← [Kevin Black](../people/Kevin%20Black.md) · openpi 核心架构作者（human_certified/verified）
 - ← Lachy Groom · 创立 · Co-founder（rule_verified/verified）
 
 
@@ -43,7 +43,7 @@
 
 关联一手材料：
 
-- Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning（Stanford University & Physical Intelligence · Chelsea Finn et al.）· [原站](https://arxiv.org/abs/2610.05882) · [本地原件](../../../../raw/a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5) · 版本 `digest-material-a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5@1`
+- Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning · Stanford University & Physical Intelligence（Chelsea Finn et al.）· [原站](https://arxiv.org/abs/2610.05882) · [本地原件](../../../../raw/a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5) · 版本 `digest-material-a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5@1`
   > Abstract:Learning from human demonstrations is a reliable way to teach robots new tasks, but the gains from each additional demonstration shrink as the policy improves. — 原文提取
 
 ### [Robot Policies：从 Imitation Learning 到 Token VLA](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)
@@ -182,9 +182,6 @@
 - `not_disclosed`：Pi API Beta 的商业化按 Token/推理时长计费梯度与云端微调单任务 GPU 小时成本尚未公开披露。（关联：[《Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation》](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)）
 - `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Chelsea Finn --founded--\> Physical Intelligence)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Sergey Levine --founded--\> Physical Intelligence)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `unverified_claim`：实体关系入库跳过 (Physical Intelligence --produces--\> π0.7)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `not_disclosed`：arXiv:2610.20840主要在MolmoSpaces仿真器与离线DROID真实世界轨迹上完成了表征几何测绘与开环/仿真闭环干预，尚未披露在真实物理机械臂硬件（如Franka/UR5）上实时注入拉回引导向量（Pullback Steering）或状态信念编辑时的闭环控制频率开销、端到端抓取成功率变化及碰撞安全边界数据。（关联：[《【慢科研】VLA如何在内部表示物理世界？》](../../blogs/%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md)）
 
 - [《机器人需要多少训练数据？如何真正提升策略成功率？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)：已穿透公众号「human five」转载线索至原发英文博客 Voxel51（Mohamad Louai Shehab，2026-11-04），并逐一拉取核验 EgoScale (arXiv:2602.16710)、ABC (arXiv:2606.27375)、Dream Machines π0.5 微调实证、Seohong Park《Behavioral cloning mystery》、Lin et al. (arXiv:2410.18647)、CUPID (arXiv:2506.19121)、DataMIL (arXiv:2505.09603)、Mulligan (arXiv:2610.05882)、Voxel51 Sim-to-Real Gap 及 Google DeepMind IMO 博客原文；发现 Dream Machines 干预实验与服务推理设置的关键边界条件。

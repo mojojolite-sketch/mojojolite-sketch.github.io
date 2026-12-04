@@ -30,6 +30,8 @@
 
 - Rocket Lab Q3 2026 Earnings Summary (SEC Form 8-K & Exhibit 99.1)（Rocket Lab (SEC Form 8-K 口径汇总 · Orbit Alpha)）· [原站](https://www.orbitalpha.cloud/results/rklb-q3-2026) · [本地原件](../../../../raw/f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4) · 版本 `digest-material-f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4@1`
   > Rocket Lab revenue rose 73% to a record \$267.8M and backlog grew 52% in the quarter to \$3.57B, while the net loss widened to \$79.7M from \$18.3M. — 原文提取
+- Rocket Lab's \$150M Pentagon OSC Conditional Loan Commitment for Neutron（Department of War OSC / Orbit Alpha）· [原站](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron) · [本地原件](../../../../raw/8fd1947bd27db21f0311c36dd7aca6ed50a865b73320e4e05a1b89480a6377dd) · 版本 `digest-material-8fd1947bd27db21f0311c36dd7aca6ed50a865b73320e4e05a1b89480a6377dd@2`
+  > The Pentagon's Office of Strategic Capital offered Rocket Lab a \$150M conditional loan to raise Neutron's flight rate. — 原文提取
 
 
 ## 2. 核心研究问题与待核查争议（Questions & Open Debates）

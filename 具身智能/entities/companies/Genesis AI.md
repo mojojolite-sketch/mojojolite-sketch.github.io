@@ -84,6 +84,12 @@
 
 - Genesis AI Raises \$500M Series A at \$3.5B Valuation to Master Human-Level Dexterity in General-Purpose Robots and Deploy at Scale（Genesis AI）· [原站](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html) · [本地原件](../../../../raw/f6325ddcf08fbf5a11292e64f036c615e5b9404d97ac7c97efd2854b557f6ba8) · 版本 `digest-material-f6325ddcf08fbf5a11292e64f036c615e5b9404d97ac7c97efd2854b557f6ba8@1`
   > - Company: Genesis AI, full-stack physical AI and general-purpose robotics company co-founded in March 2025 by Zhou Xian (CEO, CMU robotics PhD) and Théophile Gervet (President, former Mistral AI researcher, CMU PhD), operating out of San Carlos, California and Paris, France. — 原文提取
+- Genesis Raises \$500M Series A to Fund Its Next Chapter（Genesis AI）· [原站](https://genesis.ai/blog/genesis-raises-500m-series-a-to-fund-its-next-chapter) · [本地原件](../../../../raw/d5b692e1d11227a0e420e4934fbfe20fc9be531f3a62076a688ee691e13915a8) · 版本 `digest-material-d5b692e1d11227a0e420e4934fbfe20fc9be531f3a62076a688ee691e13915a8@1`
+  > - Core Thesis (Full-Stack Embodied Native): Physical AGI requires co-designing robot hardware, data capture, physics simulation/evaluation, and foundation models in a closed loop rather than optimizing any single layer in isolation. — 原文提取
+- GENE-26.5: Advancing Robotic Manipulation to Human Level（Genesis AI）· [原站](https://genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level) · [本地原件](../../../../raw/34963b1ae13b2ed5428cfe6b795b938851fc8b1ce9ba57adf1abf5571127eebb) · 版本 `digest-material-34963b1ae13b2ed5428cfe6b795b938851fc8b1ce9ba57adf1abf5571127eebb@1`
+  > - Five Evaluation Axes: Spatial precision, temporal orchestration, contact richness, bimanual coordination, and tool interaction. — 原文提取
+- Genesis-Embodied-AI/genesis-world（Genesis AI）· [原站](https://github.com/Genesis-Embodied-AI/genesis-world) · [本地原件](../../../../raw/b7cb6b25d683cf0c0ee6020d00a03bb1e1fe440602fa01ad205a4f41a53117ff) · 版本 `digest-material-b7cb6b25d683cf0c0ee6020d00a03bb1e1fe440602fa01ad205a4f41a53117ff@1`
+  > - Pull requests for new features or bug fixes. - Bug reports through GitHub Issues. - Suggestions to improve Genesis's usability. — 原文提取
 
 ### [华人物理AI公司完成3000万美元种子轮](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)
 

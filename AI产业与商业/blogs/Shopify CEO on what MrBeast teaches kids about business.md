@@ -77,11 +77,11 @@ topic_confidence: 0.7862
 
 一手材料：
 
-- Tobi Lütke on the AI agent revolution and future of Shopify · Sources (Alex Heath) · [原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Shopify](../entities/companies/Shopify.md) · [本地原件](../../../raw/d9b797eb54525e3e18aa8e79754e12777f076435654255ddde1135cb6fcf99d2)
+- Tobi Lütke on the AI agent revolution and future of Shopify · Sources (Alex Heath) · [原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [主体档案：Shopify](../entities/companies/Shopify.md) / [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/d9b797eb54525e3e18aa8e79754e12777f076435654255ddde1135cb6fcf99d2)
   材料版本 `digest-material-d9b797eb54525e3e18aa8e79754e12777f076435654255ddde1135cb6fcf99d2@1`；获取方式 `substack_podcast_transcript`。
   > \[00:00\] SPEAKER\_01: Toby, there was something that happened recently and we had already scheduled to have this conversation and I saw it and I was like, man, I'm dying to know what Toby thinks of this. — 原文提取
   > \[00:16\] SPEAKER\_00: Yeah, I found out after posting that we are embracing Muse. So that was kind of a fun experience. — 原文提取
-- Shopify CEO on what MrBeast teaches kids about business · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/0Qli9nyVVpQ) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194)
+- Shopify CEO on what MrBeast teaches kids about business · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/0Qli9nyVVpQ) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194)
   材料版本 `digest-material-e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury. — 原文提取
 

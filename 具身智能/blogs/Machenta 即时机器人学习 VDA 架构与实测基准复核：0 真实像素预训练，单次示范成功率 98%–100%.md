@@ -85,7 +85,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
   材料版本 `digest-material-80508e12068285913bd81f99bd4cc99d50a141517eaf28cd88795c629747ea45@5`；获取方式 `notebooklm_indexed_text`。
   > without a single pixel of real-world training data. — 原文提取
   > Intelligence is not about what you can already do. It's about how quickly you can learn to do something new. — 原文提取
-- Instant Policy: In-Context Imitation Learning via Graph Diffusion · Imperial College London (Vitalis Vosylius & Edward Johns) · [原站](https://arxiv.org/abs/2411.12633) · [主体档案：Vitalis Vosylius (arXiv)](../entities/people/Vitalis%20Vosylius%20%28arXiv%29.md) / [主体档案：Imperial Robot Learning Lab](../entities/labs/Imperial%20Robot%20Learning%20Lab.md) · [本地原件](../../../raw/80b7d4d6da9d768773d4e250d3c53ec00efb0dcdf10a1a8985a016116b17597d)
+- Instant Policy: In-Context Imitation Learning via Graph Diffusion · Imperial College London (Vitalis Vosylius & Edward Johns) · [原站](https://arxiv.org/abs/2411.12633) · [主体档案：Imperial Robot Learning Lab](../entities/labs/Imperial%20Robot%20Learning%20Lab.md) / [主体档案：Vitalis Vosylius (arXiv)](../entities/people/Vitalis%20Vosylius%20%28arXiv%29.md) · [本地原件](../../../raw/80b7d4d6da9d768773d4e250d3c53ec00efb0dcdf10a1a8985a016116b17597d)
   材料版本 `digest-material-80b7d4d6da9d768773d4e250d3c53ec00efb0dcdf10a1a8985a016116b17597d@1`；获取方式 `http_full_text`。
   > Following the impressive capabilities of in-context learning with large transformers, In-Context Imitation Learning (ICIL) is a promising opportunity for robotics. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取

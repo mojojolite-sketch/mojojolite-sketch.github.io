@@ -115,11 +115,12 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
   > Factory CEO just accused his VC board adviser of spying for Cognition | TechCrunch TechCrunch Desktop Logo TechCrunch Mobile Logo Latest Startups Venture Apple Security AI Apps Disrupt 2026 Events Podcasts Newsletters Search — 原文提取
   > actually been in ongoing talks with Cognition. This caused Grinberg to grow concerned about how much confidential information Degnan had about Factory, and how much he had shared and might share in the future with his new — 原文提取
 
-归属与范围：已完成 Canonical 导读就地二次升级：经 Substack /api/v1/posts 接口取回 50:15（9,869 词 / 55,901 字符）完整公开逐字稿并推翻此前『付费订阅墙后』误判，补充 Matan Grinberg 关于 10x token 增速、团队一年内由 30 人（2 名销售）扩至 300 人与伦敦/悉尼/东京扩张、早期全额退款归零、并购式工程招聘、正毛利与不自研基模论据、OpenAI 切断 Cursor 合同及与 Cognition FDE 路线对比的完整原话，并保留 5 轮融资、Code Review 13 模型基准、Terminal-Bench 4、Sound Ventures 录音前 14 天参投关联及次日 Chris Degnan 倒戈风波核查。
+归属与范围：已完成 Canonical 导读就地实证复核：补齐 Factory 创立与 5 轮融资背景（Seed \$5M → \$50M@\$300M → \$150M@\$1.5B → \$200M@\$5B）、Code Review 13 模型 F1/成本基准（GPT-5.2 60.5% @ \$1.25/PR vs MiniMax M2.7 45.6% @ \$0.15/PR vs GPT-5.5 47.9% @ \$5.63/PR）、Terminal-Bench 4 对比、Sound Ventures 于 2026-09-15 参投即先于 09-29 访谈的利益关联，以及次日（09-30）前顾问 Chris Degnan 离任转投 Cognition 任 CRO 风波。
 
 来源缺口：
 
-- `not_disclosed`：Factory 官方及 \$5B 融资新闻稿未披露经审计 ARR（第三方 Dealroom 估测区间为 \$50M–\$100M）、企业业务净毛利率（创始人访谈仅定性自称 margin-positive 且无需自研模型补贴，未给出具体毛利率与多模型抽佣留存），以及金融/大型企业私有仓库上的真实 PR 端到端合并通过率
-- `not_disclosed`：Matan Grinberg 在完整逐字稿中披露 token 用量年增超 10 倍、团队在 2026 年由年初 30 人（含 2 名销售）扩至年底 300 人并开展多起并购式招聘，但未公开伦敦/悉尼/东京三地编制分配、已并购初创公司清单及企业客户净留存率（NDR）
+- `unavailable`：YouTube Shorts 原切片 extD2yfr2uc 字幕接口遭反爬拦截，且完整节目视频 IMxtXy2SnH0 在无浏览器 Cookie 环境下触发人机校验拦截，完整视频逐字稿仍未直接取回 [线索](https://www.youtube.com/watch?v=IMxtXy2SnH0)
+- `unavailable`：Sources (Alex Heath) Substack 页面完整播客逐字稿位于付费订阅墙后，公开页仅展露 4,907 字符节目纲要与核心引述 [线索](https://sources.news/p/factory-ceo-agi-is-already)
+- `not_disclosed`：Factory 官方及 \$5B 融资新闻稿未披露经审计 ARR（第三方 Dealroom 估测区间为 \$50M–\$100M）、企业业务净毛利率（多模型透传后抽佣留存），以及金融/大型企业私有仓库上的真实 PR 端到端合并通过率
 
 [返回赛道总览](../赛道总览.md#digest-14c56442fc9a8c30) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

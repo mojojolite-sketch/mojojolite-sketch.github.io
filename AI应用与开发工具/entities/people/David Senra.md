@@ -19,7 +19,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Founders Podcast](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/labs/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
+- → [Founders Podcast](../companies/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

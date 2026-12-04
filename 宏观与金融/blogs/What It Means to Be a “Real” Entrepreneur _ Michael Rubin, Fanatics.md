@@ -60,12 +60,12 @@ topic_confidence: 0.495
 
 一手材料：
 
-- What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/michael-rubin) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) · [本地原件](../../../raw/c76c6e71a5a607ab6ea34fe7d504708c18de3c11b410efac485e62df311bb2c1)
+- What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/michael-rubin) · [主体档案：Fanatics](../entities/companies/Fanatics.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/c76c6e71a5a607ab6ea34fe7d504708c18de3c11b410efac485e62df311bb2c1)
   材料版本 `digest-material-c76c6e71a5a607ab6ea34fe7d504708c18de3c11b410efac485e62df311bb2c1@1`；获取方式 `http_full_text`。
   > Michael Rubin is the founder and CEO of Fanatics. — 原文提取
   > . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. — 原文提取
 
-归属与范围：已从 davidsenra.com 补抓并核验 87,308 字符完整播客逐字稿（含 18 个章节时间戳），系统拆解 Michael Rubin 从 16 岁滑雪店债务和解（20 万美元 债务减免至 3.5 万美元 并 1.3 万美元 抄底 20 万美元 清仓库存）、2009 年金融危机距 GSI Commerce 质押强平仅剩数小时惊险自救（两年后以 24 亿美元售予 eBay），到构建 140 亿美元营收的 Fanatics 体育平台并重塑 55 亿美元球星卡金融化生态、以 0.0 概率拒投高估值预测市场及主动退还超 1 亿美元 NFT 募资的完整金融纪律。
+归属与范围：已从 davidsenra.com 补抓并核验 87,308 字符完整播客逐字稿（含 18 个章节时间戳），系统拆解 Michael Rubin 从 16 岁滑雪店债务和解（\$200,000 债务减免至 \$35,000 并 \$13,000 抄底 \$200,000 清仓库存）、2009 年金融危机距 GSI Commerce 质押强平仅剩数小时惊险自救（两年后以 24 亿美元售予 eBay），到构建 140 亿美元营收的 Fanatics 体育平台并重塑 55 亿美元球星卡金融化生态、以 0.0 概率拒投高估值预测市场及主动退还超 1 亿美元 NFT 募资的完整金融纪律。
 
 来源缺口：
 

@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 一手材料：
 
-- Infinite Hands: Healthcare’s Robotics Moment · The a16z Show (a16z Podcast) · [原站](https://www.a16z.news/p/infinite-hands-healthcares-robotics) · [主体档案：a16z News](../entities/funds/a16z%20News.md) / [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628)
+- Infinite Hands: Healthcare’s Robotics Moment · The a16z Show (a16z Podcast) · [原站](https://www.a16z.news/p/infinite-hands-healthcares-robotics) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：a16z News](../entities/funds/a16z%20News.md) / [主体档案：Eva Steinman](../entities/people/Eva%20Steinman.md) · [本地原件](../../../raw/39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628)
   材料版本 `digest-material-39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628@1`；获取方式 `tg_approved_full_text`。
   > AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands. — 原文提取
   > Today, investment is surging: in 2025, robotics and physical AI startups raised roughly \$28B, double the year before, and funding for humanoid robotics alone roughly quadrupled to over \$6B. Medical and healthcare robotics drew just 7% of the total, less than a third of what humanoids attracted. — 原文提取

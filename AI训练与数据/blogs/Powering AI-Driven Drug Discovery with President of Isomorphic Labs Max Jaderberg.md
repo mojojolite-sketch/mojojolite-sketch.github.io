@@ -63,7 +63,7 @@ Max Jaderberg 明确表示 Isomorphic Labs 绝不对外出售 API 或模型 Toke
 
 一手材料：
 
-- Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg · No Priors · [原站](https://www.youtube.com/watch?v=IiKf3BgBezE) · [主体档案：No Priors](../entities/labs/No%20Priors.md) / [主体档案：Isomorphic Labs](../entities/companies/Isomorphic%20Labs.md) · [本地原件](../../../raw/ca2290a859173a56e88f62258a2f7bc6bb0788c64e9770da83fc42339d5601b8)
+- Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg · No Priors · [原站](https://www.youtube.com/watch?v=IiKf3BgBezE) · [主体档案：Isomorphic Labs](../entities/companies/Isomorphic%20Labs.md) / [主体档案：No Priors](../entities/labs/No%20Priors.md) · [本地原件](../../../raw/ca2290a859173a56e88f62258a2f7bc6bb0788c64e9770da83fc42339d5601b8)
   材料版本 `digest-material-ca2290a859173a56e88f62258a2f7bc6bb0788c64e9770da83fc42339d5601b8@1`；获取方式 `web_search_verified_primary`。
   > Primary Source Verification Snapshot (d0058) Title: Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg Source / Show: No Priors Podcast (hosted by Sarah Guo and Elad Gil) Guest: Max Jaderberg, — 原文提取
   > biopharma from empirical trial-and-error toward precision in silico molecule engineering, eventually pairing predictive AI models with synthetic human tissues and automated wet labs to phase down animal testing.  2. AlphaFold 3 — 原文提取

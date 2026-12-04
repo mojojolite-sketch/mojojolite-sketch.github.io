@@ -37,6 +37,8 @@
 
 - Orca Bots: Bots Inside Your Agent IDE & Official Docs (Quickstart, Use Cases, Connectors, Security, Import & Conductor Migration)（Stably AI (Orca)）· [原站](https://orca.dev/bots) · [本地原件](../../../../raw/e613855096a2ddf4bb78bcb2084664c56119b43e93bc63033c8086dbf98c0b28) · 版本 `digest-material-e613855096a2ddf4bb78bcb2084664c56119b43e93bc63033c8086dbf98c0b28@1`
   > = https://orca.dev/bots = Orca Bots: bots inside your agent IDE Orca Bots Docs Changelog Enterprise 142.5k Plugins Download Bots inside your agent IDE. Open source. — 原文提取
+- stablyai/orca GitHub Repository, README & v1.4.265–v1.4.272 Releases（Stably AI (Orca)）· [原站](https://github.com/stablyai/orca/releases/tag/v1.4.265) · [本地原件](../../../../raw/8d0421fb510d3039f3d565648a16c3569d58b90200a58b28b1d7a8860c7584b8) · 版本 `digest-material-8d0421fb510d3039f3d565648a16c3569d58b90200a58b28b1d7a8860c7584b8@1`
+  > Repository: stablyai/orca (https://github.com/stablyai/orca) Homepage: https://orca.dev Description: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). — 原文提取
 
 ### [T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)
 

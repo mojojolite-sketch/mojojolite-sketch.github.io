@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Lumos SZ Lab / THU / CUHK / NTU联合研究一作
+- 核心定位与说明：Lumos SZ Lab / THU / CUHK / NTU联合研究一作 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
 - 关联账号与官方入口：
   - arXiv（Huabin Peng）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Peng%2C+Huabin) · 登记对象 `digest-publisher-8b031dc35c323d4a45b8a301` — Lumos SZ Lab / THU / CUHK / NTU联合研究一作
+  - arXiv（Huabin Peng）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Peng%2C+H) · 登记对象 `digest-publisher-225c7939496bce055aa4aee8` — 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

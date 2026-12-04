@@ -61,6 +61,12 @@
 
 - Zipline Raises \$1.5 Billion to Build Nationwide Drone Delivery Network（Zipline Official Newsroom）· [原站](https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network) · [本地原件](../../../../raw/4771857d10392d2781ec2889bebbf017ba0c171818c9569549de8d00c15413aa) · 版本 `digest-material-4771857d10392d2781ec2889bebbf017ba0c171818c9569549de8d00c15413aa@1`
   > Zipline announces a \$1.5 billion raise to build a nationwide U.S. drone delivery network, expand manufacturing and ramp hiring. — 原文提取
+- Zipline Now Making Quieter Deliveries with Acoustics Breakthrough（Zipline Official Newsroom）· [原站](https://www.zipline.com/newsroom/zipline-now-making-quieter-deliveries-with-acoustics-breakthrough) · [本地原件](../../../../raw/2aa1de19ac5ac6f0720710a759e0778bbaf933f3547a2de38c07b3d79c4e853d) · 版本 `digest-material-2aa1de19ac5ac6f0720710a759e0778bbaf933f3547a2de38c07b3d79c4e853d@1`
+  > SOUTH SAN FRANCISCO, October 27, 2026—Zipline, the world’s largest drone delivery service, now has a quieter fleet, thanks to a breakthrough from its engineering team: sound-optimized dynamic flying. — 原文提取
+- Zipline is now delivering to Uber Eats customers in Houston（Zipline Official Newsroom）· [原站](https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston) · [本地原件](../../../../raw/e073c835cd361a9c915754541a289f10bbc7f6fa51fb6721d61cbb0a15e1ba1c) · 版本 `digest-material-e073c835cd361a9c915754541a289f10bbc7f6fa51fb6721d61cbb0a15e1ba1c@1`
+  > At Zipline, we believe getting what you need should feel like magic. Just tap a button and it appears. Delivery should feel like teleportation. — 原文提取
+- Zipline Fact Sheet（Zipline Official Newsroom）· [原站](https://www.zipline.com/about/zipline-fact-sheet) · [本地原件](../../../../raw/213ebb7b2fc87e6f5018c31e427b620d4a4c43383198a8f78f91d9c82ed0095c) · 版本 `digest-material-213ebb7b2fc87e6f5018c31e427b620d4a4c43383198a8f78f91d9c82ed0095c@1`
+  > Zipline is the world's largest drone delivery service. We have flown nearly 150 million autonomous miles, operate on multiple continents, and safely make a delivery every 15 seconds. — 原文提取
 
 
 ## 4. 核心研究问题与待核查争议（Questions & Open Debates）

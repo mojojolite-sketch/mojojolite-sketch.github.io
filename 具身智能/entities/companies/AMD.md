@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据中心 GPU、Ryzen AI 嵌入式处理器与赛灵思（Xilinx）Versal 自适应 FPGA；2026-09-28 宣布以约 82 亿美元全股票收购空间智能公司 World Labs。 完成收购 World Labs 的上市公司官方披露入口
+- 核心定位与说明：完成收购 World Labs 的上市公司官方披露入口 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据中心 GPU、Ryzen AI 嵌入式处理器与赛灵思（Xilinx）Versal 自适应 FPGA；2026-09-28 宣布以约 82 亿美元全股票收购空间智能公司 World Labs。
 - 关联账号与官方入口：
   - Official Site · 机构官网（AMD）：[机构／作者主页](https://www.amd.com/) · 登记对象 `digest-publisher-402b3c74b76212235bffcd36` — 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据中心 GPU、Ryzen AI 嵌入式处理器与赛灵思（Xilinx）Versal 自适应 FPGA；2026-09-28 宣布以约 82 亿美元全股票收购空间智能公司 World Labs。
   - 官方网站（AMD）：[机构／作者主页](https://ir.amd.com/) · 登记对象 `digest-publisher-b41124d233210609a8a46224` — 完成收购 World Labs 的上市公司官方披露入口

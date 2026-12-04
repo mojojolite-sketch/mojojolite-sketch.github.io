@@ -28,6 +28,14 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 针对性追查与回应
 
+### 核心定义、背景归属与实证边界
+
+- ==StarMind AI1 轨道算力热控与入轨干重重算是什么（核心定义）==：指针对 SpaceX StarMind（AI1）近地轨道算力卫星星座的被动辐射散热面积配比、高温芯片热墙（~370 K）与单 GW 入轨干重（43.8 至 100 kW/吨）开展的热力学与航天工程参数核验，用以校准地面数据中心与太空算力基建的边界条件。
+- 背景与归属：本复核基于 [Elon Musk 回复 Mach33 创始人 Aaron Burnett（2026-01-20）](https://x.com/elonmusk/status/2013676764099199156)、[Elon Musk 与红杉资本合伙人 Shaun Maguire 对话（2026-11-03）](https://x.com/shaunmmaguire/status/2117325447600193900)、[Dwarkesh Patel × John Collison 专访 Elon Musk（2026-02-05）](https://www.youtube.com/watch?v=BYXbuik3dgA) 及 [X 用户 @Greg01000111 汇总帖](https://x.com/Greg01000111/status/2119160960677994981)；涉及核心主体为 SpaceX、Elon Musk、红杉资本 Shaun Maguire 及太空分析机构 Mach33。
+- 核心实证与边界：一手公开口径证实 AI1 初版太阳翼约 840 m²、辐射板由 110 m² 扩至 160 m²（约 5.25 倍面积比），单星减装甲并采用氨相变辐射器与电磁阀隔离方案后比功率区间由 FCC 申报口径 43.8 kW/吨（约 2.28 万吨/GW）向 75–100 kW/吨（1.00–1.33 万吨/GW）收敛。实证边界在于：上述参数出自 SpaceX CEO 与投资人公开推文及访谈摘要，尚无完整在轨热平衡遥测报告与 HBM4 在 85–95°C 高温辐射环境下的实测误码率账本；LEO 550 km 轨道 ~180 W/m² 地球红外回流及 5 年离轨折旧压力为本工作台第一性原理热力学核算推论。
+
+> 口径与利益披露：Elon Musk 兼任 SpaceX CEO，Shaun Maguire 所在红杉资本为 SpaceX 股东，双方公开参数表述偏向证明太空算力星座在工程热控上的可行性，与太空算力发射需求及航天融资叙事存在直接利益关联。
+
 - 来源：[Elon Musk 回复 Mach33 创始人 Aaron Burnett (2026-01-20)](https://x.com/elonmusk/status/2013676764099199156) · [Elon Musk 回复红杉合伙人 Shaun Maguire (2026-11-03)](https://x.com/shaunmmaguire/status/2117325447600193900) · [Dwarkesh Patel × John Collison 专访马斯克 (2026-02-05)](https://www.youtube.com/watch?v=BYXbuik3dgA) · [@Greg01000111 汇总帖](https://x.com/Greg01000111/status/2119160960677994981)
 - ==核心结论==：这份新证据非常有价值，它揭示了马斯克与 SpaceX 在 StarMind AI1 上正采用的三大工程减重杠杆（刀锋向日双面铝+氨相变回路、去重甲薄壁辐射器 2.5–4 kg/m²、以及设想将 GPU 提温至 ~370K / 97°C 利用 $T^4$ 定律砍半散热器质量）。经第一性原理重算：① 我们的辐射面积与太阳翼面积比无需大改（偏差 <18%），马斯克说的“双面排热 ~1,300 W/m²、太阳翼（250 W/m²）面积是辐射板的 5 倍”恰与 AI1 v1.0 实测（840 m² 太阳翼 vs 160 m² 辐射板 = 5.25 倍）吻合；② 但我们的「单 GW 入轨干重」需做重大向下修正（下修 40%–55%）——放弃空间站级厚重微陨石装甲（改用星链“5 年消耗品+多支路阀门隔离”策略）并提温后，整星比功率可从 AI1 初代 FCC 申报上限的 43.8 kW/吨（2.28 万吨/GW） 提升至运营目标 75 kW/吨（1.33 万吨/GW） 乃至迭代极限 100 kW/吨（1.00 万吨/GW），证实 1–5 GW/年 商业太空算力星座在工程上完全可行；③ 然而三道硬物理墙依然锁定：(a) HBM4 内存 85°C–95°C 漏电/刷新热墙 + 芯片至辐射板 20–25K 传热温差（正是 SpaceX 自己把 AI1 辐射板从初版 110 m² 扩大到 160 m² 的原因）；(b) 550 km 近地轨道地球红外回流（~180 W/m²）而非纯 3K 深空；(c) 哪怕按马斯克最乐观的 100 kW/吨（1 万吨/GW）计算，巴伦大会吹嘘的 100 GW–1 TW/年 仍需每年发射 6,700–100,000 发 星舰（每天 18–274 发），且无法摆脱 5 年离轨销毁的折旧黑洞。
 - 关联主稿与主体档案：[《纳指大跌后，马斯克最新对话直面数据中心争议……》主稿（已同步更新三档参数模型）](%E7%BA%B3%E6%8C%87%E5%A4%A7%E8%B7%8C%E5%90%8E%EF%BC%8C%E9%A9%AC%E6%96%AF%E5%85%8B%E6%9C%80%E6%96%B0%E5%AF%B9%E8%AF%9D%E7%9B%B4%E9%9D%A2%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%BA%89%E8%AE%AE%EF%BC%8C%E5%85%B3%E4%BA%8E%E5%BB%BA%E8%AE%BE%E6%94%BE%E7%BC%93%E3%80%81%E7%94%B5%E5%8A%9B%E7%93%B6%E9%A2%88%E3%80%81%E8%B5%84%E6%9C%AC%E5%9B%9E%E6%8A%A5%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%9B%B4%E5%8A%A0%E9%87%8D%E8%A6%81%E7%9A%84%E5%A4%AA%E7%A9%BA%E8%AE%A1%E5%88%92%E2%80%A6%E2%80%A6.md) · [SpaceX](../entities/companies/SpaceX.md) · [Elon Musk](../entities/people/Elon%20Musk.md) · [Shaun Maguire](../entities/people/Shaun%20Maguire.md) · [Mach33 (Aaron Burnett)](../entities/funds/Mach33%20%28Aaron%20Burnett%29.md)
@@ -140,12 +148,9 @@ $$q_{\text{net}} = \frac{P_{\text{rad}}}{A_{\text{panel}}} = 2 \cdot \eta_{\text
 > November 3, 2026 – Follow-up reply on scaling “Yup, T^4 scales super fast.” Link: https://x.com/elonmusk/status/2117466364407586921 (Responding to discussion of how sharply radiation rises with temperature.)
 > — 原文摘录，文字段落 2；证据 `digest-material-869ea9c9e7c1e54dcb05a8b851b1bc605321d1d4e8debeefd35a259e50efdf1a-excerpt-2@1`
 
-> October 24, 2025 – (T^4) and Kardashev scale “Radiative cooling rising as (T^4) really favors higher operating temperatures.
-> — 原文摘录，文字段落 3；证据 `digest-material-869ea9c9e7c1e54dcb05a8b851b1bc605321d1d4e8debeefd35a259e50efdf1a-excerpt-3@1`
-
 一手材料：
 
-- SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiator Heat Rejection (~1,300–1,400 W/m²), 370 K GPU Operating Envelope & \<100 kW/ton Dossier · Elon Musk (@elonmusk) / Shaun Maguire (@shaunmmaguire) / Mach33 (Aaron Burnett) / SpaceX StarMind AI1 Technical Disclosures · [原站](https://x.com/elonmusk/status/2013676764099199156) · [主体档案：Elon Musk](../entities/people/Elon%20Musk.md) / [主体档案：SpaceX](../entities/companies/SpaceX.md) / [主体档案：Shaun Maguire](../entities/people/Shaun%20Maguire.md) · [本地原件](../../../raw/23bb2e8d6f32b85de0ebde11ffad89908cfb2e1f863c3080c17fabe9a4a353bb)
+- SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiator Heat Rejection (~1,300–1,400 W/m²), 370 K GPU Operating Envelope & \<100 kW/ton Dossier · Elon Musk (@elonmusk) / Shaun Maguire (@shaunmmaguire) / Mach33 (Aaron Burnett) / SpaceX StarMind AI1 Technical Disclosures · [原站](https://x.com/elonmusk/status/2013676764099199156) · [主体档案：SpaceX](../entities/companies/SpaceX.md) / [主体档案：Mach33 (Aaron Burnett)](../entities/funds/Mach33%20%28Aaron%20Burnett%29.md) / [主体档案：Dwarkesh Patel](../entities/people/Dwarkesh%20Patel.md) · [本地原件](../../../raw/23bb2e8d6f32b85de0ebde11ffad89908cfb2e1f863c3080c17fabe9a4a353bb)
   材料版本 `digest-material-23bb2e8d6f32b85de0ebde11ffad89908cfb2e1f863c3080c17fabe9a4a353bb@1`；获取方式 `primary_source_dossier_compilation`。
   > 2. SpaceX StarMind / AI1 Satellite Engineering Specifications (June 2026 Concept vs. — 原文提取
 

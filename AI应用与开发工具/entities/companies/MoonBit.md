@@ -38,6 +38,8 @@
   > Our team's paper, MoonBit: Explore the Design of an AI-Friendly Programming Language , has been accepted for the LLM4Code 2024! — 原文提取
 - SeekMoon: From IDE to ADE（MoonBit）· [原站](https://www.moonbitlang.com/blog/seekmoon-from-ide-to-ade) · [本地原件](../../../../raw/a003f0424f559f2bbaff7e0ba7edc89482f0b6471af4a1797332588477e3dead) · 版本 `digest-material-a003f0424f559f2bbaff7e0ba7edc89482f0b6471af4a1797332588477e3dead@1`
   > Today, coding agents can independently complete complex development tasks, ushering software development into a new era in which agents generate code at scale. — 原文提取
+- Office for MoonBit (office.mbt): DOCX/XLSX/PPTX/PDF Engines & CLI（MoonBit）· [原站](https://github.com/moonbitlang/office.mbt) · [本地原件](../../../../raw/75b96bc15ea32f70992ddf7944cd97cd3e6b91c2f84a736930823588fce78ab2) · 版本 `digest-material-75b96bc15ea32f70992ddf7944cd97cd3e6b91c2f84a736930823588fce78ab2@1`
+  > This repository contains the Office CLI, its integration library, and the document engines they use. Modules have independent package identities; moon.work connects the nine modules for local development. — 原文提取
 
 
 ## 2. 核心研究问题与待核查争议（Questions & Open Debates）

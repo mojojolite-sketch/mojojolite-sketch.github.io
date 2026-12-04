@@ -61,7 +61,7 @@ topic_confidence: 0.6587
   材料版本 `digest-material-76770ad77ee438706915e05b8a01a4a1957e461f6ac0fbc8cc7a56e0f327d120@1`；获取方式 `http_full_text`。
   > Alex Davis recently raised \$10 billion and plans to invest it in about 10 companies, with checks of up to \$1 billion each. — 原文提取
   > The new \$10 billion fund puts Disruptive alongside the giants of tech investing, including Thrive Capital’s \$10 billion-plus raise this year, split between early and growth investments, and Andreessen Horowitz’s \$15 billion-plus haul across multiple funds at the start of this year. — 原文提取
-- AI investor: “I don’t want an AI culture” · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/WJc4B5VD88Q) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528)
+- AI investor: “I don’t want an AI culture” · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/WJc4B5VD88Q) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528)
   材料版本 `digest-material-af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury. — 原文提取
 

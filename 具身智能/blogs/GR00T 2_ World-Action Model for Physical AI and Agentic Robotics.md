@@ -83,15 +83,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 > Cross-Adapt 的重点，是让机器人执行它自己没有示范过的任务。 演讲展示了人体动捕、UMI 夹爪、DexUMI 外骨骼及仿真经验向机器人的迁移。论文将其称为 X-Adapt：联合预测未来视频与动作，为不同身体的经验建立联系。这里的“零样本”针对目标机器人上的新任务；人体动捕和 UMI 路径仍使用目标机器人的其他任务数据来建立身体对应。
 > — 原文摘录，文字段落 2；证据 `digest-material-e8b71a3de7c7aa50d6c424f4d6c54b0560e7f6855fd52d651c51aab56435f417-excerpt-2@2`
 
-> 这个机器人身上带着两块芯片。GR00T 2 Turbo 运行在 Jetson Thor 上，每次处理 80 个动作 token；SONIC 运行在 Jetson Orin 上，以 50 赫兹的频率进行全身控制。
-> — 原文摘录，文字段落 3；证据 `digest-material-e8b71a3de7c7aa50d6c424f4d6c54b0560e7f6855fd52d651c51aab56435f417-excerpt-3@2`
-
-> 我很高兴地宣布：GR00T 2 和 Turbo 的权重，以及 Cross-Adapt 的方法，将在 12 月开源。
-> — 原文摘录，文字段落 4；证据 `digest-material-e8b71a3de7c7aa50d6c424f4d6c54b0560e7f6855fd52d651c51aab56435f417-excerpt-4@1`
-
-> 如果你在本地部署 Flora，在同等性能下，成本可以降到 Astra 的约一百二十五分之一。
-> — 原文摘录，文字段落 5；证据 `digest-material-e8b71a3de7c7aa50d6c424f4d6c54b0560e7f6855fd52d651c51aab56435f417-excerpt-5@1`
-
 一手材料：
 
 - GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation (Technical Whitepaper, 135 pages) · NVIDIA GEAR Lab · [原站](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/a7316845d53aa61db023de15ca4f4fad422ed071f256d9fa7e8801aa7376dd50)

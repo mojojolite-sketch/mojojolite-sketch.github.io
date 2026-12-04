@@ -90,7 +90,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 一手材料：
 
-- 瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线 · TechWeb / 新浪科技 · [原站](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) · [主体档案：新浪科技 (TechWeb)](../entities/labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/15YovAvBh7eBDxcodL6-kgs3VCZQt4M1j/view?usp=drivesdk)
+- 瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线 · TechWeb / 新浪科技 · [原站](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) · [主体档案：瞬恒智能](../entities/companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD.md) / [主体档案：新浪科技 (TechWeb)](../entities/labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) · [NotebookLM](https://notebook.google.com/notebook/33f0076b-fc09-42cc-9cd9-fecfb847ce1c) · [Drive](https://drive.google.com/file/d/15YovAvBh7eBDxcodL6-kgs3VCZQt4M1j/view?usp=drivesdk)
   材料版本 `digest-material-8e83e9bb5e3d159db95f0810a60c902ec27f6c879a444858557efb0fa6491907@1`；获取方式 `http_html`。
   > 【TechWeb】10月30日消息，瞬恒智能宣布，其自研灵巧操作人形机器人 SynDexy C1 已完成首次小批量交付，此次交付的产品将用于消费电子及电子元器件客户工厂的精密装配工序。 — 原文提取
   > 数据显示，在此前测试中，SynDexy C1 的关键任务成功率超过98%。精密装配环节对机器人操作精度和运行稳定性要求较高，该产品也主要面向这类工业场景。 — 原文提取

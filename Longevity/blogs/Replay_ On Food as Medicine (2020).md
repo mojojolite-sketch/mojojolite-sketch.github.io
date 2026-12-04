@@ -69,7 +69,7 @@ topic_confidence: 0.7462
 
 一手材料：
 
-- Replay: On Food as Medicine (2020) · The a16z Show (a16z Podcast) · [原站](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：@joshhix (X)](../entities/people/%40joshhix%20%28X%29.md) / [主体档案：@julesyoo (X)](../entities/companies/%40julesyoo%20%28X%29.md) · [本地原件](../../../raw/e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46)
+- Replay: On Food as Medicine (2020) · The a16z Show (a16z Podcast) · [原站](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) · [主体档案：@julesyoo (X)](../entities/companies/%40julesyoo%20%28X%29.md) / [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：@eriktorenberg (X)](../entities/people/%40eriktorenberg%20%28X%29.md) · [本地原件](../../../raw/e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46)
   材料版本 `digest-material-e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46@1`；获取方式 `tg_approved_rss_full_text`。
   > What if one of healthcare’s most powerful interventions isn’t a drug, but food? Originally recorded in 2020, this conversation looks at how nutrition could help prevent and manage chronic disease while lowering healthcare costs. — 原文提取
   > Julie Yoo speaks with Dr. Andrea Feinberg and Plated co-founder Josh Hix about food insecurity, medically tailored meals, reimbursement, and why access and convenience can matter as much as knowing what’s healthy. — 原文提取

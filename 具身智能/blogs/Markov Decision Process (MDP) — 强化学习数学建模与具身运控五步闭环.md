@@ -93,9 +93,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 > 50 Hz 下 \$\\gamma=0.99\$ 大约 2 s；200 Hz 下只剩约 0.5 s。运控里随控制频率一起改 \$\\gamma\$，否则策略会「变短视」。
 > — 原文摘录，文字段落 2；证据 `digest-material-770ec9993b025305ae1689200ec430d6d78626009585200e002a07779124814c-excerpt-2@2`
 
-> 教材强调智能体—环境的边界是「智能体能任意改变的范围」，不是机器人的物理外壳。机器人的电机、连杆、传感硬件都应算环境；奖励的计算也在环境一侧。对应到仿真训练：策略只输出关节目标或力矩，PD 控制器、执行器模型、接触物理和奖励函数都属于「环境」。
-> — 原文摘录，文字段落 3；证据 `digest-material-770ec9993b025305ae1689200ec430d6d78626009585200e002a07779124814c-excerpt-3@2`
-
 一手材料：
 
 - Reinforcement Learning: An Introduction (2nd ed., Ch. 3 Finite MDPs) · Richard S. Sutton & Andrew G. Barto · [原站](http://incompleteideas.net/book/the-book-2nd.html) · [主体档案：Richard S. Sutton](../entities/people/Richard%20S.%20Sutton.md) · [本地原件](../../../raw/5569c63e1d51d2a0588587e1ec3fbc8d54d73200e9d72ed83ed5b11b22304941)
@@ -106,7 +103,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
   材料版本 `digest-material-657aa2af5c41bee0c9d9c16a7cff2fb1d247139faa88a91a93ff82f8d51410a7@1`；获取方式 `arxiv_abs_and_search_verified`。
   > Abstract:We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a "surrogate" objective function using stochastic gradient ascent. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
-- Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning (arXiv:2109.11978) · ETH RSL / NVIDIA · [原站](https://arxiv.org/abs/2109.11978) · [主体档案：Nikita Rudin](../entities/people/Nikita%20Rudin.md) / [主体档案：ETH Robotic Systems Lab (RSL)](../entities/labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md) / [主体档案：leggedrobotics](../entities/labs/leggedrobotics.md) · [本地原件](../../../raw/cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc)
+- Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning (arXiv:2109.11978) · ETH RSL / NVIDIA · [原站](https://arxiv.org/abs/2109.11978) · [主体档案：ETH Robotic Systems Lab (RSL)](../entities/labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md) / [主体档案：leggedrobotics](../entities/labs/leggedrobotics.md) / [主体档案：Nikita Rudin](../entities/people/Nikita%20Rudin.md) · [本地原件](../../../raw/cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc)
   材料版本 `digest-material-cf8f9db53a38c202373fee54a3c0d56d747268cfbf25a01f7f20b09de7b604dc@1`；获取方式 `arxiv_ar5iv_full_text`。
   > In this work, we present and study a training set-up that achieves fast policy generation for real-world robotic tasks by using massive parallelism on a single workstation GPU. — 原文提取
   > Thousands of robots learning to walk in simulation. — 原文提取

@@ -93,7 +93,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 一手材料：
 
-- MoonBit vs Rust: AI Agent Token Efficiency on a SQLite-Compatible Engine (minisql) · MoonBit (Hongbo Zhang / IDEA 研究院) · [原站](https://github.com/bobzhang/minisql-moonbit-vs-rust) · [主体档案：Hongbo Zhang (bobzhang)](../entities/people/Hongbo%20Zhang%20%28bobzhang%29.md) / [主体档案：MoonBit](../entities/companies/MoonBit.md) · [本地原件](../../../raw/d631a618a74a02cd382cab908dd007cd6b0b4d493e0e6bd3c52e5e6f3890b493)
+- MoonBit vs Rust: AI Agent Token Efficiency on a SQLite-Compatible Engine (minisql) · MoonBit (Hongbo Zhang / IDEA 研究院) · [原站](https://github.com/bobzhang/minisql-moonbit-vs-rust) · [主体档案：MoonBit](../entities/companies/MoonBit.md) / [主体档案：Hongbo Zhang (bobzhang)](../entities/people/Hongbo%20Zhang%20%28bobzhang%29.md) · [本地原件](../../../raw/d631a618a74a02cd382cab908dd007cd6b0b4d493e0e6bd3c52e5e6f3890b493)
   材料版本 `digest-material-d631a618a74a02cd382cab908dd007cd6b0b4d493e0e6bd3c52e5e6f3890b493@1`；获取方式 `http_full_text`。
   > This experiment measures how many tokens an AI coding agent (Claude Opus 5.5, effort \`high\`, driven by headless Claude Code) spends to build the \*\*same SQLite-compatible SQL engine\*\* in Rust and in MoonBit, and how large the resulting code is. — 原文提取
   > 1. \*\*Agent cost:\*\* tokens (output, input, cache reads/writes), turns, estimated    cost and wall time to implement each milestone. 2. \*\*Code size:\*\* tokens (in the model's own tokenizer), lines and bytes of the    finished source. — 原文提取
@@ -121,7 +121,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
   材料版本 `digest-material-a003f0424f559f2bbaff7e0ba7edc89482f0b6471af4a1797332588477e3dead@1`；获取方式 `http_full_text`。
   > Today, coding agents can independently complete complex development tasks, ushering software development into a new era in which agents generate code at scale. — 原文提取
   > In response to this shift, the MoonBit team built SeekMoon, a development environment whose core is implemented in MoonBit. In SeekMoon, the developer defines a goal and an agent makes the concrete code changes. — 原文提取
-- Office for MoonBit (office.mbt): DOCX/XLSX/PPTX/PDF Engines & CLI · MoonBit · [原站](https://github.com/moonbitlang/office.mbt) · [主体档案：moonbitlang](../entities/companies/moonbitlang.md) · [本地原件](../../../raw/75b96bc15ea32f70992ddf7944cd97cd3e6b91c2f84a736930823588fce78ab2)
+- Office for MoonBit (office.mbt): DOCX/XLSX/PPTX/PDF Engines & CLI · MoonBit · [原站](https://github.com/moonbitlang/office.mbt) · [主体档案：MoonBit](../entities/companies/MoonBit.md) / [主体档案：moonbitlang](../entities/companies/moonbitlang.md) · [本地原件](../../../raw/75b96bc15ea32f70992ddf7944cd97cd3e6b91c2f84a736930823588fce78ab2)
   材料版本 `digest-material-75b96bc15ea32f70992ddf7944cd97cd3e6b91c2f84a736930823588fce78ab2@1`；获取方式 `http_full_text`。
   > This repository contains the Office CLI, its integration library, and the document engines they use. Modules have independent package identities; \`moon.work\` connects the nine modules for local development. — 原文提取
   > The CLI implementation lives in \`office-cli\`, which integrates the document engines and layout packages. \`office-lib\` is the reusable library; \`office-cli\` is the executable entry point. — 原文提取

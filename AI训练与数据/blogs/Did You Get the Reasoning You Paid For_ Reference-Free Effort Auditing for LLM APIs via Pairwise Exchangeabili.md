@@ -89,7 +89,7 @@ SWAP（Sequential Without-reference effort Auditing via Pairwise exchangeability
 
 一手材料：
 
-- Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability (arXiv:2611.35912v1 PDF) · Beijing University of Posts and Telecommunications (BUPT) · [原站](https://arxiv.org/pdf/2611.35912v1) · [主体档案：Tong Zhang (BUPT)](../entities/people/Tong%20Zhang%20%28BUPT%29.md) / [主体档案：Ru Zhang](../entities/people/Ru%20Zhang.md) / [主体档案：Jianyi Liu](../entities/people/Jianyi%20Liu.md) · [本地原件](../../../raw/9b6e9ed36b84ad01a50e3ddfb0a567f819c42365244259d7232fe1ca12e676dc)
+- Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability (arXiv:2611.35912v1 PDF) · Beijing University of Posts and Telecommunications (BUPT) · [原站](https://arxiv.org/pdf/2611.35912v1) · [主体档案：Jianyi Liu](../entities/people/Jianyi%20Liu.md) / [主体档案：Ru Zhang](../entities/people/Ru%20Zhang.md) / [主体档案：Tong Zhang (BUPT)](../entities/people/Tong%20Zhang%20%28BUPT%29.md) · [本地原件](../../../raw/9b6e9ed36b84ad01a50e3ddfb0a567f819c42365244259d7232fe1ca12e676dc)
   材料版本 `digest-material-9b6e9ed36b84ad01a50e3ddfb0a567f819c42365244259d7232fe1ca12e676dc@2`；获取方式 `http_pdf`。
   > Reasoning effort is a metered service term in modern LLM APIs. Higher effort increases reasoning token counts and user charges. — PDF p.1
   > Recent reasoning models expose the amount of reasoning performed before generating an answer as an optional ser- vice level, such as low, medium, high, xhigh, and max. The unit price is the same across effort for a given model. — PDF p.1

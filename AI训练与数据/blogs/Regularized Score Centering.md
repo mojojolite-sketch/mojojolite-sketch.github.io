@@ -96,7 +96,7 @@ Score Centering（SC）通过减去行为策略下的条件均值 E_μ[ρ_TIS ψ
 
 一手材料：
 
-- Regularized Score Centering (arXiv:2611.21791v1 PDF) · UIUC & CMU · [原站](https://arxiv.org/pdf/2611.21791v1) · [主体档案：Tong Zhang](../entities/people/Tong%20Zhang.md) / [主体档案：Hao Bai](../entities/people/Hao%20Bai.md) / [主体档案：Chenlu Ye](../entities/people/Chenlu%20Ye.md) · [本地原件](../../../raw/2e9f66303d00112fa890bb1b724c66cabbd5bcbd705c80ec30c735a0c69293d3)
+- Regularized Score Centering (arXiv:2611.21791v1 PDF) · UIUC & CMU · [原站](https://arxiv.org/pdf/2611.21791v1) · [主体档案：Aviral Kumar](../entities/people/Aviral%20Kumar.md) / [主体档案：Chenlu Ye](../entities/people/Chenlu%20Ye.md) / [主体档案：Hao Bai](../entities/people/Hao%20Bai.md) · [本地原件](../../../raw/2e9f66303d00112fa890bb1b724c66cabbd5bcbd705c80ec30c735a0c69293d3)
   材料版本 `digest-material-2e9f66303d00112fa890bb1b724c66cabbd5bcbd705c80ec30c735a0c69293d3@2`；获取方式 `http_pdf`。
   > Asynchronous reinforcement learning increases training throughput, but data from stale policies and numerical mismatch between training and inference can destabilize learning. — PDF p.1
   > Figure 1: Regularization strengthens score centering. (a) RSC adds reverse KL to SC or SC+TIS, comparing distributions over next actions under the learner πθ and behavior policy µ at the same history. — PDF p.1

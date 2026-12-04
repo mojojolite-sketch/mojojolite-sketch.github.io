@@ -17,9 +17,9 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Framework Ventures · 领投 \$3.5M 种子轮 (去中心化具身数采)（human_certified/verified）
+- ← [Framework Ventures](../funds/Framework%20Ventures.md) · 领投 \$3.5M 种子轮 (去中心化具身数采)（human_certified/verified）
 - ← [Maxinsights](../companies/Maxinsights.md) · 竞争 / 对标 [2026-04-02..至今]（human_certified/verified）
-- ← Peter Toth · 联合创立 & CEO (众包穿戴式数采)（human_certified/verified）
+- ← [Peter Toth](../people/Peter%20Toth.md) · 联合创立 & CEO (众包穿戴式数采)（human_certified/verified）
 - ← [Sam Padilla (@theSamPadilla) · X账号](../people/Sam%20Padilla%20%28%40theSamPadilla%29.md) · 联合创立 & 产品负责人 (开源 1,270h+ 数据)（human_certified/verified）
 
 

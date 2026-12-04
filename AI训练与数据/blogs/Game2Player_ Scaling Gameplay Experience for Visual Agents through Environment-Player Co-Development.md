@@ -69,7 +69,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 一手材料：
 
-- Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development · Tong Zhang · [原站](https://arxiv.org/abs/2611.24154v1) · [主体档案：Tong Zhang](../entities/people/Tong%20Zhang.md) / [主体档案：Huan Zhang](../entities/people/Huan%20Zhang.md) / [主体档案：Xirui Jiang](../entities/people/Xirui%20Jiang.md) · [本地原件](../../../raw/872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10)
+- Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development · Tong Zhang · [原站](https://arxiv.org/abs/2611.24154v1) · [主体档案：Game2Player](../entities/companies/Game2Player.md) / [主体档案：Feng Luo](../entities/people/Feng%20Luo.md) / [主体档案：Huan Zhang](../entities/people/Huan%20Zhang.md) · [本地原件](../../../raw/872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10)
   材料版本 `digest-material-872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10@1`；获取方式 `tg_approved_rss_full_text`。
   > Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. — 原文提取
 

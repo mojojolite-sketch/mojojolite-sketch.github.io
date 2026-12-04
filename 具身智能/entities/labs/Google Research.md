@@ -23,7 +23,7 @@
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
-- ← Peter Toth · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
+- ← [Peter Toth](../people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - ← [Sergey Levine](../people/Sergey%20Levine.md) · 任职 / 隶属 · Researcher (Paper Affiliation)（rule_verified/verified）
 - ← Pablo Samuel Castro · 任职 / 隶属 · Researcher（rule_verified/verified）

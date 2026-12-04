@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Tesla 集团官方主站 发布 FSD (Supervised) v15 推送说明
+- 核心定位与说明：发布 FSD (Supervised) v15 推送说明 Tesla 集团官方主站
 - 关联账号与官方入口：
   - Official Site（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — Tesla 集团官方主站
   - X（Tesla）：[账号主页](https://x.com/Tesla) · 登记对象 `digest-publisher-fe320388a2ff2310b363ae08` — 发布 FSD (Supervised) v15 推送说明

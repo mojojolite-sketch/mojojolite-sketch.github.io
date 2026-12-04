@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 一手材料：
 
-- AutoPILOT: A Visual Agent Harness for Real-Time Gameplay · Tong Zhang · [原站](https://arxiv.org/abs/2611.28202v2) · [主体档案：Tong Zhang](../entities/people/Tong%20Zhang.md) / [主体档案：Huan Zhang](../entities/people/Huan%20Zhang.md) / [主体档案：Rui Yang](../entities/people/Rui%20Yang.md) · [本地原件](../../../raw/001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca)
+- AutoPILOT: A Visual Agent Harness for Real-Time Gameplay · Tong Zhang · [原站](https://arxiv.org/abs/2611.28202v2) · [主体档案：AutoPILOT](../entities/companies/AutoPILOT.md) / [主体档案：Huan Zhang](../entities/people/Huan%20Zhang.md) / [主体档案：Jiarui Yao](../entities/people/Jiarui%20Yao.md) · [本地原件](../../../raw/001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca)
   材料版本 `digest-material-001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca@1`；获取方式 `tg_approved_rss_full_text`。
   > Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. — 原文提取
 

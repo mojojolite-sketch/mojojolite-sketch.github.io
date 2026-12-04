@@ -90,7 +90,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   材料版本 `digest-material-71d0f1b62dbf1c544188010bb144bea7df5166781b492ac4203ef03ed54a34b5@1`；获取方式 `http_full_text`。
   > , a World Action Model that controls robots it has never seen, performs tasks it was never shown, and runs from \$3/hour. — 原文提取
   > a new bimanual robot with parallel grippers, connect it to our API, and it can start performing tasks out of the box. No fine-tuning, no demonstrations from that robot, and no machine learning expertise required. — 原文提取
-- dreamlabs-co/dreamlabs: Python client for DreamAPI · Dream Labs (GitHub) · [原站](https://github.com/dreamlabs-co/dreamlabs) · [主体档案：Dream Labs](../entities/companies/Dream%20Labs.md) · [本地原件](../../../raw/1852a64158b68bbcf2817359c45c6df1fdddffbc7497fde9cb5cd34e30e44a4f)
+- dreamlabs-co/dreamlabs: Python client for DreamAPI · Dream Labs (GitHub) · [原站](https://github.com/dreamlabs-co/dreamlabs) · [主体档案：Dream Labs](../entities/companies/Dream%20Labs.md) / [主体档案：Dream Labs](../entities/labs/Dream%20Labs.md) · [本地原件](../../../raw/1852a64158b68bbcf2817359c45c6df1fdddffbc7497fde9cb5cd34e30e44a4f)
   材料版本 `digest-material-1852a64158b68bbcf2817359c45c6df1fdddffbc7497fde9cb5cd34e30e44a4f@1`；获取方式 `http_full_text`。
   > \`dreamlabs\` is the Python client for DreamAPI, which hosts \*\*Dream-1\*\*, the Dream Labs robot model. — 原文提取
   > - \*\*\`dreamcli\`\*\* runs your robot on our control loop: setup, cameras, arms and Live View, with no code to write. - \*\*\`dream.DreamClient\`\*\* calls Dream-1 from your own control loop: you send observations, it returns actions. — 原文提取

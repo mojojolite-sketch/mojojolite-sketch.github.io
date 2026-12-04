@@ -101,7 +101,7 @@ MIT 6.S184 第 7 章 Remark 40 指出的统一底座，在《[Generator Matching
 
 一手材料：
 
-- An Introduction to Flow Matching and Diffusion Models (Chapter 7: Discrete Diffusion Models) · MIT CSAIL (Peter Holderrieth & Ezra Erives) · [原站](https://arxiv.org/abs/2506.02070) · [主体档案：Peter Holderrieth](../entities/people/Peter%20Holderrieth.md) / [主体档案：Ezra Erives](../entities/people/Ezra%20Erives.md) · [本地原件](../../../raw/ef0b5e9c5afb61af230e9d2affa57355c24568b49ee8492eae5d5b641e48c2f7)
+- An Introduction to Flow Matching and Diffusion Models (Chapter 7: Discrete Diffusion Models) · MIT CSAIL (Peter Holderrieth & Ezra Erives) · [原站](https://arxiv.org/abs/2506.02070) · [主体档案：Ezra Erives](../entities/people/Ezra%20Erives.md) / [主体档案：Peter Holderrieth](../entities/people/Peter%20Holderrieth.md) · [本地原件](../../../raw/ef0b5e9c5afb61af230e9d2affa57355c24568b49ee8492eae5d5b641e48c2f7)
   材料版本 `digest-material-ef0b5e9c5afb61af230e9d2affa57355c24568b49ee8492eae5d5b641e48c2f7@1`；获取方式 `search_web_verified_summary`。
   > - Section 7.1 Continuous-Time Markov Chain (CTMC) Models: Defines discrete state space S = V^d (vocabulary V, sequence length d, used for text or DNA). — 原文提取
   > - Equations (85)-(86): Off-diagonal transition rates Q\_t(y|x) \>= 0 for y != x; diagonal staying rate Q\_t(x|x) = -sum\_\{y != x\} Q\_t(y|x) to conserve total probability mass. — 原文提取

@@ -104,7 +104,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 一手材料：
 
-- Robotic Data Inoculation (arXiv:2610.39054v1) · UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine) · [原站](https://arxiv.org/pdf/2610.39054) · [主体档案：BAIR (Berkeley AI Research)](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) / [主体档案：Sergey Levine](../entities/people/Sergey%20Levine.md) / [主体档案：Qiyang Li](../entities/people/Qiyang%20Li.md) · [本地原件](../../../raw/cdeee3543a2483da2b5573700128c0007ab7bc248eea09ba0930a04d6a2f998f)
+- Robotic Data Inoculation (arXiv:2610.39054v1) · UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine) · [原站](https://arxiv.org/pdf/2610.39054) · [主体档案：BAIR (Berkeley AI Research)](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) / [主体档案：Charles Xu](../entities/people/Charles%20Xu.md) / [主体档案：Qiyang Li](../entities/people/Qiyang%20Li.md) · [本地原件](../../../raw/cdeee3543a2483da2b5573700128c0007ab7bc248eea09ba0930a04d6a2f998f)
   材料版本 `digest-material-cdeee3543a2483da2b5573700128c0007ab7bc248eea09ba0930a04d6a2f998f@1`；获取方式 `http_pdf`。
   > Abstract — Modern robot learning systems feed on high-quality demonstration data, and their performance hinges on coverage. — PDF p.1
   > Mirror a learned policy’s mistakes: “inoculating” the data distribution. — PDF p.1

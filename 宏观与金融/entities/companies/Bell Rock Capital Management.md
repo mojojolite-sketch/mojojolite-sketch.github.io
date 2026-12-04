@@ -36,6 +36,8 @@
 
 - UK Companies House: G-RESEARCH LIMITED (09649367), ALASTAIR LLP (OC451515) & BELL ROCK CAPITAL MANAGEMENT LLP (OC355426)（Bell Rock Capital Management）· [原站](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control) · [本地原件](../../../../raw/d0f8fb2f9be843c51d40c6ce6c4cf91802312d78d155ac7102630c0780e0ec46) · 版本 `digest-material-d0f8fb2f9be843c51d40c6ce6c4cf91802312d78d155ac7102630c0780e0ec46@1`
   > = UK Companies House: G-RESEARCH LIMITED (09649367) = URL: https://find-and-update.company-information.service.gov.uk/company/09649367 G-RESEARCH LIMITED overview - Find and update company information - GOV.UK Cookies on Companies House services We use some essential cookies to make our services work. — 原文提取
+- Who really controls the Williams F1 team? A bitter legal battle has put this question centre stage (2026-05-28) & Ke Xu High Court Ruling (2017-12-20)（The Guardian）· [原站](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) · [本地原件](../../../../raw/64acc2db7fd02c9459c07ef1a92d6103531327d827ddf2e843d5a103d7743f6c) · 版本 `digest-material-64acc2db7fd02c9459c07ef1a92d6103531327d827ddf2e843d5a103d7743f6c@3`
+  > = UK Companies House: G-RESEARCH LIMITED (09649367) = URL: https://find-and-update.company-information.service.gov.uk/company/09649367 G-RESEARCH LIMITED overview - Find and update company information - GOV.UK Cookies on Companies House services We use some essential cookies to make our services work. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

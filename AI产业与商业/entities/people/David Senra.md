@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：提供 Carl Pei 完整单集逐字稿 David Senra 节目可自动采集 RSS 源 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者 Apple Podcasts David Senra 主页 Spotify David Senra 主页
+- 核心定位与说明：提供 Carl Pei 完整单集逐字稿 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页
 - 关联账号与官方入口：
   - Official Website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — 提供 Carl Pei 完整单集逐字稿
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者

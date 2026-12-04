@@ -72,7 +72,7 @@ topic_confidence: 0.5044
 
 一手材料：
 
-- Airship AI Announces \$29.0M of Firm Fixed Price Brand Name Only Awards from Department of Homeland Security · Airship AI Holdings, Inc. (NASDAQ: AISP) · [原站](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) · [主体档案：Victor Huang](../entities/people/Victor%20Huang.md) / [主体档案：Mark Scott](../entities/people/Mark%20Scott.md) / [主体档案：Scott Searle](../entities/people/Scott%20Searle.md) · [本地原件](../../../raw/14ab5030660925e4e4a70c56e5d0f990fffd6d0cb769ae458cb2f577e8fcfd8f)
+- Airship AI Announces \$29.0M of Firm Fixed Price Brand Name Only Awards from Department of Homeland Security · Airship AI Holdings, Inc. (NASDAQ: AISP) · [原站](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) · [主体档案：Mark Scott](../entities/people/Mark%20Scott.md) / [主体档案：Scott Searle](../entities/people/Scott%20Searle.md) / [主体档案：Victor Huang](../entities/people/Victor%20Huang.md) · [本地原件](../../../raw/14ab5030660925e4e4a70c56e5d0f990fffd6d0cb769ae458cb2f577e8fcfd8f)
   材料版本 `digest-material-14ab5030660925e4e4a70c56e5d0f990fffd6d0cb769ae458cb2f577e8fcfd8f@1`；获取方式 `tg_approved_full_text`。
   > Awards Include Tailored Software Integrations, Edge and Server-Side AI Offerings, and Turnkey Integrated Hardware Solutions   Expects to Release New Agentic AI Functionality within Ask Airship Before the End of 2026   REDMOND, Wash., Oct. — 原文提取
   > Acropolis Software Ecosystem: Airship AI will develop new capabilities that enhance how users interact with its existing Acropolis software ecosystem. — 原文提取

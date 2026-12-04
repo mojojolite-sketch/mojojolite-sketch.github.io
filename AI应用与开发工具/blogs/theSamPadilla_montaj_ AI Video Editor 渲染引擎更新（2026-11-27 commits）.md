@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 一手材料：
 
-- theSamPadilla/montaj: README & 2026-11-27 Render Engine Commits (v5.44.0) · Sam Padilla (@theSamPadilla) · [原站](https://github.com/theSamPadilla/montaj) · [主体档案：Sam Padilla (@theSamPadilla)](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md) / [主体档案：By Crux](../entities/companies/By%20Crux.md) · [本地原件](../../../raw/664275afcbd02f5c8c82b9c6523e19372895684884f5921d7f19250a9bcae494)
+- theSamPadilla/montaj: README & 2026-11-27 Render Engine Commits (v5.44.0) · Sam Padilla (@theSamPadilla) · [原站](https://github.com/theSamPadilla/montaj) · [主体档案：By Crux](../entities/companies/By%20Crux.md) / [主体档案：Sam Padilla (@theSamPadilla)](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md) · [本地原件](../../../raw/664275afcbd02f5c8c82b9c6523e19372895684884f5921d7f19250a9bcae494)
   材料版本 `digest-material-664275afcbd02f5c8c82b9c6523e19372895684884f5921d7f19250a9bcae494@1`；获取方式 `github_api_full_text`。
   > The scene3d host may export segmentFilter(job), an ffmpeg video filter or null. — 原文提取
   > Known limit: a sliced render (§434) filters each slice on its own, so a slice edge inside a shot is a seam for the filter. — 原文提取

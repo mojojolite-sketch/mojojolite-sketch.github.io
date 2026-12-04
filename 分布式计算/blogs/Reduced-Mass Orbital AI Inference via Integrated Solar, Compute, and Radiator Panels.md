@@ -57,7 +57,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 一手材料：
 
-- Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels (arXiv:2604.07760) · arXiv (Stephen Gaalema, Samuel Indyk, Clinton Staley / UATX) · [原站](https://arxiv.org/abs/2604.07760) · [主体档案：Stephen Gaalema](../entities/people/Stephen%20Gaalema.md) / [主体档案：Samuel Indyk](../entities/people/Samuel%20Indyk.md) / [主体档案：Clinton Staley](../entities/people/Clinton%20Staley.md) · [本地原件](../../../raw/8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4)
+- Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels (arXiv:2604.07760) · arXiv (Stephen Gaalema, Samuel Indyk, Clinton Staley / UATX) · [原站](https://arxiv.org/abs/2604.07760) · [主体档案：Clinton Staley](../entities/people/Clinton%20Staley.md) / [主体档案：Samuel Indyk](../entities/people/Samuel%20Indyk.md) / [主体档案：Stephen Gaalema](../entities/people/Stephen%20Gaalema.md) · [本地原件](../../../raw/8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4)
   材料版本 `digest-material-8171765f49fe77d4d5023e03cceac3b92ecf0938b6f5f848590d10ec18d74cb4@1`；获取方式 `search_web_verified_summary`。
   > Abstract & Verified Technical Specifications (arXiv:2604.07760): We describe and analyze a distributed compute architecture for sun-synchronous orbit (SSO) computational satellites that can potentially provide \>100 kW compute power per launched metric ton (including deployment and station keeping mass). — 原文提取
   > The resultant large vapor chamber radiator area per panel should permit integrated circuits (ICs) to operate at junction temperatures near 40°C with benefits in compute efficiency and hardware reliability. — 原文提取

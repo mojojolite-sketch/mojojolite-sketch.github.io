@@ -70,7 +70,7 @@
 
 关联文章：[《@Greg01000111 (Greg)：He has. Multiple times on X, podcasts and interviews…》](../../blogs/%40Greg01000111%20%28Greg%29%EF%BC%9AHe%20has.%20Multiple%20times%20on%20X%2C%20podcasts%20and%20interviews%E2%80%A6.md)
 
-> 追查结论摘要：来源：Elon Musk 回复 Mach33 创始人 Aaron Burnett (2026-01-20) · Elon Musk 回复红杉合伙人 Shaun Maguire (2026-11-03) · Dwarkesh Patel × John Collison 专访马斯克 (2026-02-05) · @Greg01000111 汇总帖
+> 追查结论摘要：StarMind AI1 轨道算力热控与入轨干重重算是什么（核心定义）：指针对 SpaceX StarMind（AI1）近地轨道算力卫星星座的被动辐射散热面积配比、高温芯片热墙（~370 K）与单 GW 入轨干重（43.8 至 100 kW/吨）开展的热力学与航天工程参数核验，用以校准地面数据中心与太空算力基建的边界条件。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

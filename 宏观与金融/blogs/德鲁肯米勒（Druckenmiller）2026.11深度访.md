@@ -80,7 +80,7 @@ Druckenmiller 将 Duquesne 过去 50 年（以及早年为 George Soros 执掌 Q
 
 一手材料：
 
-- Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit · iConnections · TomorrowX Summit · [原站](https://www.youtube.com/watch?v=6r3D-CMJkuI) · [主体档案：Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) / [主体档案：iConnections](../entities/companies/iConnections.md) · [本地原件](../../../raw/8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12)
+- Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit · iConnections · TomorrowX Summit · [原站](https://www.youtube.com/watch?v=6r3D-CMJkuI) · [主体档案：iConnections](../entities/companies/iConnections.md) / [主体档案：Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) · [本地原件](../../../raw/8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12)
   材料版本 `digest-material-8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12@1`；获取方式 `http_full_text`。
   > I can’t remember a period when I had less clarity on where we’re going to be in 12 months. — 原文提取
   > Who’s going to compete with these guys in cybersecurity? — 原文提取

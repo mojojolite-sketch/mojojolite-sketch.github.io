@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：清华大学交叉信息研究院高阳团队研究者
+- 核心定位与说明：清华大学交叉信息研究院高阳团队研究者 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
 - 关联账号与官方入口：
   - arXiv（Fanqi Lin）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Fanqi) · 登记对象 `digest-publisher-13af2530b147ef8b9e674157` — 清华大学交叉信息研究院高阳团队研究者
+  - arXiv（Fanqi Lin）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Lin%2C+F) · 登记对象 `digest-publisher-97d1473855ea98bc639f1537` — 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

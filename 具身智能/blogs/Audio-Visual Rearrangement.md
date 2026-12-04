@@ -81,7 +81,7 @@ Audio-Visual Rearrangement (AVR) 将音频导航与家庭物体重排合并为�
 
 一手材料：
 
-- Audio-Visual Rearrangement · Dantong Niu · [原站](https://arxiv.org/abs/2611.30171v1) · [主体档案：Dantong Niu](../entities/people/Dantong%20Niu.md) / [主体档案：Ruohao Guo](../entities/people/Ruohao%20Guo.md) / [主体档案：Jiatong Ye](../entities/people/Jiatong%20Ye.md) · [本地原件](../../../raw/c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a)
+- Audio-Visual Rearrangement · Dantong Niu · [原站](https://arxiv.org/abs/2611.30171v1) · [主体档案：Chenwei Dong](../entities/people/Chenwei%20Dong.md) / [主体档案：Dantong Niu](../entities/people/Dantong%20Niu.md) / [主体档案：Jiatong Ye](../entities/people/Jiatong%20Ye.md) · [本地原件](../../../raw/c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a)
   材料版本 `digest-material-c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a@1`；获取方式 `tg_approved_rss_full_text`。
   > We introduce Audio-Visual Rearrangement (AVR), a novel task in which an agent hears a spoken request, retrieves a suitable object, and delivers it to the requesting user or an instruction-specified destination. — 原文提取
 - Audio-Visual Rearrangement (Full HTML Paper) · 中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等) · [原站](https://arxiv.org/html/2611.30171v1) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/45366b7171d8f81519ffd6f143803701fa5a2dc529a9a42ed2fd7d2266df1a43)

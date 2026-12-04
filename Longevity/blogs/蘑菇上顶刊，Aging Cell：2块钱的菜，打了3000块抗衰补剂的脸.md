@@ -93,7 +93,7 @@ topic_confidence: 0.8891
 
 一手材料：
 
-- Dietary Hercynine Protects Intestinal Stem Cell Function During Epithelial Repair and Aging Through Insulin Signaling (Aging Cell, 2026; PMC13798140) · Aging Cell (West China Hospital, Sichuan University) · [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) · [主体档案：四川大学华西医院 (West China Hospital, Sichuan University)](../entities/labs/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%8E%E8%A5%BF%E5%8C%BB%E9%99%A2%20%28West%20China%20Hospital%2C%20Sichuan%20University%29.md) / [主体档案：Aging Cell (Wiley)](../entities/labs/Aging%20Cell%20%28Wiley%29.md) · [本地原件](../../../raw/4a8471a8e585420cfbd6937917fbc43f55ad4a08e9531ed4b42e979b28e0846f)
+- Dietary Hercynine Protects Intestinal Stem Cell Function During Epithelial Repair and Aging Through Insulin Signaling (Aging Cell, 2026; PMC13798140) · Aging Cell (West China Hospital, Sichuan University) · [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) · [主体档案：Aging Cell (Wiley)](../entities/labs/Aging%20Cell%20%28Wiley%29.md) / [主体档案：四川大学华西医院 (West China Hospital, Sichuan University)](../entities/labs/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%8E%E8%A5%BF%E5%8C%BB%E9%99%A2%20%28West%20China%20Hospital%2C%20Sichuan%20University%29.md) · [本地原件](../../../raw/4a8471a8e585420cfbd6937917fbc43f55ad4a08e9531ed4b42e979b28e0846f)
   材料版本 `digest-material-4a8471a8e585420cfbd6937917fbc43f55ad4a08e9531ed4b42e979b28e0846f@1`；获取方式 `http_full_text`。
   > Revised 2026 Nov 11; Received 2026 Aug 9; Accepted 2026 Nov 16; Collection date 2026 Dec. — 原文提取
   > published by Anatomical Society and John Wiley & Sons Ltd. — 原文提取

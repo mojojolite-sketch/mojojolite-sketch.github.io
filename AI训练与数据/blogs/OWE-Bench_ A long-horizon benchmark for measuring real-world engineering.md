@@ -89,7 +89,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 一手材料：
 
-- OWE-Bench: A long-horizon benchmark for measuring real-world engineering · Bertie Vidgen · [原站](https://arxiv.org/abs/2611.30017v1) · [主体档案：Bertie Vidgen](../entities/people/Bertie%20Vidgen.md) / [主体档案：Jacob Cole](../entities/people/Jacob%20Cole.md) / [主体档案：Martin Dimakis](../entities/people/Martin%20Dimakis.md) · [本地原件](../../../raw/ce3af62c625f8a7d8303a80332b982f9fb344fc4f54c54d672d050af77f065c7)
+- OWE-Bench: A long-horizon benchmark for measuring real-world engineering · Bertie Vidgen · [原站](https://arxiv.org/abs/2611.30017v1) · [主体档案：Bertie Vidgen](../entities/people/Bertie%20Vidgen.md) / [主体档案：Edward Hu](../entities/people/Edward%20Hu.md) / [主体档案：Jacob Cole](../entities/people/Jacob%20Cole.md) · [本地原件](../../../raw/ce3af62c625f8a7d8303a80332b982f9fb344fc4f54c54d672d050af77f065c7)
   材料版本 `digest-material-ce3af62c625f8a7d8303a80332b982f9fb344fc4f54c54d672d050af77f065c7@1`；获取方式 `tg_approved_rss_full_text`。
   > We present OWE-Bench (OpenWorldEngineer-Bench), a benchmark of 26 long-horizon engineering tasks written by domain experts in software engineering, physical engineering, machine learning, and scientific computing. — 原文提取
 - OWE-Bench: A long-horizon benchmark for measuring real-world engineering (Full HTML Paper) · Mercor (OWE-Bench · arXiv:2611.30017v1) · [原站](https://arxiv.org/html/2611.30017v1) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/b06cf64a7b9b9962a224208e275d9506296404780d6a0f3eff864b8991bf3d90)

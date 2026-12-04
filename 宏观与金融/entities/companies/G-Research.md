@@ -39,6 +39,8 @@
 
 - G-Research: Terms of Use & Legal Information & About Us（G-Research (Alastair LLP)）· [原站](https://www.gresearch.com/terms/) · [本地原件](../../../../raw/9a731c42ccac11cdd2eacaf53461ad4ad2209bc121a7f2f2a029264ee0d9f527) · 版本 `digest-material-9a731c42ccac11cdd2eacaf53461ad4ad2209bc121a7f2f2a029264ee0d9f527@1`
   > We find patterns in noisy, real-world datasets to predict movement in global financial markets – blending mathematical precision with state-of-the-art machine learning. — 原文提取
+- Who really controls the Williams F1 team? A bitter legal battle has put this question centre stage (2026-05-28) & Ke Xu High Court Ruling (2017-12-20)（The Guardian）· [原站](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) · [本地原件](../../../../raw/64acc2db7fd02c9459c07ef1a92d6103531327d827ddf2e843d5a103d7743f6c) · 版本 `digest-material-64acc2db7fd02c9459c07ef1a92d6103531327d827ddf2e843d5a103d7743f6c@3`
+  > = UK Companies House: G-RESEARCH LIMITED (09649367) = URL: https://find-and-update.company-information.service.gov.uk/company/09649367 G-RESEARCH LIMITED overview - Find and update company information - GOV.UK Cookies on Companies House services We use some essential cookies to make our services work. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

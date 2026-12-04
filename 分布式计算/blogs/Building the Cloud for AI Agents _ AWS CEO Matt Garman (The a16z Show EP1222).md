@@ -79,7 +79,7 @@ topic_confidence: 0.5227
 
 一手材料：
 
-- Building the Cloud for AI Agents | AWS CEO Matt Garman (The a16z Show EP1222) · The a16z Show · [原站](https://a16z.com/podcast/building-the-cloud-for-ai-agents-aws-ceo-matt-garman/) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/4e9a2d75b98f355f380510692e920f05c6dfafeed3a7d0fac5ed40541e9bd985)
+- Building the Cloud for AI Agents | AWS CEO Matt Garman (The a16z Show EP1222) · The a16z Show · [原站](https://a16z.com/podcast/building-the-cloud-for-ai-agents-aws-ceo-matt-garman/) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/4e9a2d75b98f355f380510692e920f05c6dfafeed3a7d0fac5ed40541e9bd985)
   材料版本 `digest-material-4e9a2d75b98f355f380510692e920f05c6dfafeed3a7d0fac5ed40541e9bd985@1`；获取方式 `web_search_verified_primary`。
   > - Garman noted AWS was operating at an annualized revenue run rate of approximately \$169-\$170 billion, growing roughly 37% year-over-year. — 原文提取
   > - Amazon's projected 2026 capital expenditure (CapEx) sits around \$220 billion with no signs of slowing down, driven by enterprise AI and agent workloads. — 原文提取

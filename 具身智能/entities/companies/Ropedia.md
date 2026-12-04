@@ -18,11 +18,22 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Ziwei Liu](../people/Ziwei%20Liu.md) · 任职 / 隶属 · Advisor（rule_verified/verified）
-- ← Hao Li · 任职 / 隶属 · Project Lead（rule_verified/verified）
-- ← Zhaoxi Chen · 任职 / 隶属 · Project Lead（rule_verified/verified）
+- ← [Hao Li](../people/Hao%20Li.md) · 任职 / 隶属 · Project Lead（rule_verified/verified）
+- ← [Zhaoxi Chen](../people/Zhaoxi%20Chen.md) · 任职 / 隶属 · Project Lead（rule_verified/verified）
 
 
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
+
+### 🖍️ 摘录与批注：《Ropedia Xperience 2: A Gold Standard f…》（1 条）
+
+关联文章：[《Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors》](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md)
+
+- 这篇感觉很吊，可以和Maxinsight的工程文做个对比，看看双方的路线定义和取舍
+
+> 导读核心结论：Ropedia Xperience 2 是什么（核心定义）：Ropedia Xperience 2（arXiv:2611.17060）是面向物理 AI 的「环境（Environments） × 行为（Behaviors）联合采集与统一米制坐标系复用」基础设施，利用手持 LiDAR 3D 扫描仪（HESAI KOSMO）与自研头戴全局快门四目相机（HOMIE Gen2）同步采获可配准的三维场景与人类第一视角行为流，并经 Real-to-Sim、Human-Robot Retar…
+
+
+## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Ropedia Xperience 2发布：下一代具身数据金标准](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)
 
@@ -40,13 +51,34 @@
   > Align a processed HOMIE recording → KOSMO scene and export trajectories and estimated hand/body motion in the scene frame. — 原文提取
 - ropedia-ai/Ropedia-Xperience-2 Hugging Face Dataset Card（ropedia-ai (Hugging Face)）· [原站](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2) · [本地原件](../../../../raw/15248c96e4fc2a3773bed0213408fe4e5283a2c459e382055e6a62b97aa435f5) · 版本 `digest-material-15248c96e4fc2a3773bed0213408fe4e5283a2c459e382055e6a62b97aa435f5@1`
   > A Gold Standard for Scaling Physical AI Environments and Behaviors. 1,500+ scanned scenes and 4,000+ egocentric recordings, registered in one metric frame. — 原文提取
+- Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors（Ropedia Research Team）· [原站](https://arxiv.org/abs/2611.17060) · [本地原件](../../../../raw/504378c6e2ed064fddeeac5b30f3574a8affa418723dcb5dc581ac8104cf7ff0) · 版本 `digest-material-504378c6e2ed064fddeeac5b30f3574a8affa418723dcb5dc581ac8104cf7ff0@2`
+  > Large foundation models such as GPT-6 Astra and Claude Fable 5.1 have recently been shown to control robots directly from visual observations. They nevertheless remain brittle on long-horizon, contact-rich tasks in real-world environments. Further progress depends on two complementary resources: demonstrations of human behavior that supervise how tasks are performed, and interactive environments in which policies can be rolled out, evaluated, and improved in closed loop. — 原文提取
+
+### [Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md)
+
+2026-11-12 · 来源：arXiv:2611.17060 · Ropedia Xperience 2 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md) · [微信原件](../../../../raw/504378c6e2ed064fddeeac5b30f3574a8affa418723dcb5dc581ac8104cf7ff0) · 固定版本 `digest-material-504378c6e2ed064fddeeac5b30f3574a8affa418723dcb5dc581ac8104cf7ff0@1`
+
+> Large foundation models such as GPT-6 Astra and Claude Fable 5.1 have recently been shown to control robots directly from visual observations. They nevertheless remain brittle on long-horizon, contact-rich tasks in real-world environments. Further progress depends on two complementary resources: demonstrations of human behavior that supervise how tasks are performed, and interactive environments in which policies can be rolled out, evaluated, and improved in closed loop.
+
+> Ropedia Xperience 2 is collected with a two-stage protocol that requires a single operator and no robot or motion-capture infrastructure on site. Each scene is first scanned once with a handheld 3D scanner, and its assigned tasks are then recorded with the HOMIE head-mounted recorder, so that one scan provides the spatial context for multiple recordings.
+
+关联一手材料：
+
+- Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors（Ropedia Research Team）· [原站](https://arxiv.org/abs/2611.17060) · [本地原件](../../../../raw/504378c6e2ed064fddeeac5b30f3574a8affa418723dcb5dc581ac8104cf7ff0) · 版本 `digest-material-504378c6e2ed064fddeeac5b30f3574a8affa418723dcb5dc581ac8104cf7ff0@2`
+  > Large foundation models such as GPT-6 Astra and Claude Fable 5.1 have recently been shown to control robots directly from visual observations. They nevertheless remain brittle on long-horizon, contact-rich tasks in real-world environments. Further progress depends on two complementary resources: demonstrations of human behavior that supervise how tasks are performed, and interactive environments in which policies can be rolled out, evaluated, and improved in closed loop. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `not_disclosed`：Hugging Face 首期（Batch 1）仅上线 126 / 1,589 场景（约 1.07 TB）且扫描与录制文件坐标系尚未预合并，余下约 1,463 个场景上线排期、商业授权报价及基于 Xperience 2 训练真机策略的成功率增益消融均未公开。 [线索](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)（关联：[《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)）
 - `conflict`：中文官微稿件将 500 题空间推理榜首 74.2% 写作 Gemini 3.8 Flash，与英文研究主页 ropedia.com/xperience/2-research/ 明确标注的 Gemini-2.5-Pro 存在型号不一致；且已有同题英文主稿（504378c6）在库，需避免重复建档。 [线索](https://ropedia.com/xperience/2-research/)（关联：[《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)）
+- `unavailable`：论文披露的项目主页（ropedia.com/xperience/2-research/）、GitHub 代码库（github.com/Ropedia/Ropedia-Xperience-2.git）与 Hugging Face 数据集（huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2）本次仅完成 arXiv 论文全文提取，未单独拉取项目页动态视频及数据集原始压缩包验证。 [线索](https://ropedia.com/xperience/2-research/)（关联：[《Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors》](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md)）
+- `not_disclosed`：论文未公开 Ropedia HOMIE Gen2 头戴四目系统与 HESAI KOSMO 手持扫描仪的硬件 BOM 成本、单场景平均扫描与清场耗时（分钟）、单小时可用训练数据总成本（\$/hour），亦未报告 4,230 条 HOMIE 录制经 Scan–HOMIE Registration 后的总体 PASS/WEAK/FAIL 通过率分布。 [线索](https://arxiv.org/abs/2611.17060)（关联：[《Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors》](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md)）
+- `not_disclosed`：论文 Section 5.2 展示了 Real-to-Sim、Human-Robot Retargeting、Virtual Teleoperation 与 Long-Horizon Trajectory Generation 的单场景闭环可行性，但尚未给出基于该批合成/重定向轨迹训练 VLA 或 WAM 策略在真实物理机器人上的成功率消融对比。 [线索](https://arxiv.org/abs/2611.17060)（关联：[《Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors》](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md)）
 
 - [《Ropedia Xperience 2发布：下一代具身数据金标准》](../../blogs/Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)：已穿透并实际抓回此前 arXiv 单篇入库时缺失的三大官方一手入口：ropedia.com/xperience/2-research/ 交互研究页、github.com/Ropedia/Ropedia-Xperience-2（Apache-2.0 配准 CLI）与 huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2（Batch 1 仅上线 126 场景 / 1.07 TB、CC BY-NC 4.0 协议且扫描与录制坐标系尚未在文件层合并），同时交叉核验 arXiv:2611.17060 与库内 Maxinsights / 2027 具身数据调研，暴露中文官微把 Gemini-2.5-Pro 改写为 Gemini 3.8 Flash 等口径偏差。
+- [《Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors》](../../blogs/Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md)：归属与范围：已拉取 arXiv:2611.17060（2026-11-12 提交）HTML 全文与摘要元信息并入库本地原件，完整还原双设备硬件规格、50 µs 同步与 Umeyama 场景配准流水线、1,589 个释放扫描质量分布、三大空间基准（SpatialBench 几何/3D 目标检测/MMSI-Bench 空间推理）与四条机器人复用链路（Real-to-Sim、Human-Robot Retargeting、Virtual Teleoperation、Long-Horizon Trajectory Generation），并与本库已归档 Maxinsights 工程文献（Beyond 1M Hours 与 MaxSLAM）完成第一性原理路线对照。

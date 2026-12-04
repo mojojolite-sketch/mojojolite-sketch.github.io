@@ -80,11 +80,11 @@ topic_confidence: 0.8966
 
 一手材料：
 
-- Sundar Pichai on what's next for Google Gemini, Waymo, and data centers in space · Sources (Alex Heath) · [原站](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Google](../entities/companies/Google.md) · [本地原件](../../../raw/8ddfd9cbfcade66e86e7d23b3922817fc3bfc53f74ccc0240bf4471f7a1c3982)
+- Sundar Pichai on what's next for Google Gemini, Waymo, and data centers in space · Sources (Alex Heath) · [原站](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) · [主体档案：Google](../entities/companies/Google.md) / [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/8ddfd9cbfcade66e86e7d23b3922817fc3bfc53f74ccc0240bf4471f7a1c3982)
   材料版本 `digest-material-8ddfd9cbfcade66e86e7d23b3922817fc3bfc53f74ccc0240bf4471f7a1c3982@1`；获取方式 `substack_podcast_transcript`。
   > \[00:00\] SPEAKER\_01: Sundar, we're here talking about a week or so after the wider release of Gemini 4 Argon. And I'd love to hear from you what the early reception has been to the new model. — 原文提取
   > \[00:12\] SPEAKER\_00: Pretty excited. You know, we had been using it internally for a while. It's definitely a world-class frontier model. — 原文提取
-- How Google's CEO uses AI · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/iKcqJMBeu2c) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/9ec6fdec5870a2fbf8987d5d735c6c26894ea7e62eeb7d39879d00efc83b6a4e)
+- How Google's CEO uses AI · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/iKcqJMBeu2c) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/9ec6fdec5870a2fbf8987d5d735c6c26894ea7e62eeb7d39879d00efc83b6a4e)
   材料版本 `digest-material-9ec6fdec5870a2fbf8987d5d735c6c26894ea7e62eeb7d39879d00efc83b6a4e@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury. — 原文提取
 

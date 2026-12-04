@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 48 | 24 | 25 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 30 | 40 | 21 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 31 | 41 | 21 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 3 | 4 | 4 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 14 | 16 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -21,6 +21,7 @@
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger) | [查看档案](people/Ari%20Spiesberger.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [GitHub](https://github.com/basetenlabs) | [查看档案](companies/Baseten.md) |
+| Baseten (X) | [X](https://x.com/baseten) | [查看档案](companies/Baseten%20%28X%29.md) |
 | Charlie O'Neill (arXiv) | [arXiv](https://arxiv.org/search/?query=Charles+O%27Neill&searchtype=author) | [查看档案](people/Charlie%20O%27Neill%20%28arXiv%29.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/) | [查看档案](companies/Discovery%20Loop.md) |
 | Discovery Loop | [X](https://x.com/DiscoLoopAI) | [查看档案](companies/Discovery%20Loop.md) |
@@ -52,7 +53,7 @@
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger)、[arXiv](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本） ar… | [查看档案](people/Ari%20Spiesberger.md) |
 | Aviral Kumar | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kumar%2C+Aviral) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Aviral%20Kumar.md) |
 | Bertie Vidgen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Bertie%20Vidgen.md) |
-| Charlie O'Neill | [Official Website](https://charlesponeill.com/)、[GitHub](https://github.com/charlieoneill11) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +2 | 3 | 3 | 6 | Baseten 联合研发负责人、Base Labs 主理人、Parsed 联合创始人 公开研究代码与实验仓库。 | [查看档案](people/Charlie%20O%27Neill.md) |
+| Charlie O'Neill | [Official Website](https://charlesponeill.com/)、[GitHub](https://github.com/charlieoneill11) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +4 | 3 | 5 | 6 | Baseten 联合研发负责人、Base Labs 主理人、Parsed 联合创始人 公开研究代码与实验仓库。 | [查看档案](people/Charlie%20O%27Neill.md) |
 | Charlie O'Neill (arXiv) | [arXiv](https://arxiv.org/search/?query=Charles+O%27Neill&searchtype=author) | [Trying to actually define continual learning](https://charlesponeill.com/posts/defining-continual-learning/) +2 | 1 | 3 | 2 | Base Labs / Parsed KV Cache 压缩核心预印本。 | [查看档案](people/Charlie%20O%27Neill%20%28arXiv%29.md) |
 | Charlie O'Neill (X) | [X](https://x.com/oneill_c) | [Trying to actually define continual learning](https://charlesponeill.com/posts/defining-continual-learning/) | 1 | 1 | 2 | 公开发表开源模型经济性、RL 与持续学习观点。 | [查看档案](people/Charlie%20O%27Neill%20%28X%29.md) |
 | Chenlu Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Chenlu) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Chenlu%20Ye.md) |
@@ -92,7 +93,7 @@
 | Victor Barres | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Barres%2C+Victor) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Victor%20Barres.md) |
 | Weiqi Wang | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+W) | [\[2609.33848\] QwenGyre: An Elastic Reinforceme…](https://arxiv.org/abs/2609.33848) | 1 | 1 | 0 | • 论文作者，聚焦弹性RL训练长时程智能体。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Weiqi%20Wang.md) |
 | Xingang Guo | [GitHub](https://github.com/xingang2) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | Scale AI 研究员，Humanity's Sixth Sense (HSS) 共同第一作者。 | [查看档案](people/Xingang%20Guo.md) |
-| Xirui Jiang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Xirui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Xirui%20Jiang.md) |
+| Xirui Jiang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Xirui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Xirui%20Jiang.md) |
 | Xuanchang Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Xuanchang) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Xuanchang%20Zhang.md) |
 | Yann LeCun (@ylecun) | [X](https://x.com/ylecun) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资1… | [查看档案](people/Yann%20LeCun%20%28%40ylecun%29.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
@@ -108,18 +109,19 @@
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 1 | a16z 官方 YouTube 频道 | [查看档案](companies/a16z%20YouTube.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
+| Baseten (X) | [X](https://x.com/baseten) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) | 2 | 1 | 4 | 发布推理引擎、RL 训练及开放模型基准动态。 | [查看档案](companies/Baseten%20%28X%29.md) |
 | Databento | [Official Website](https://databento.com/)、[GitHub](https://github.com/databento) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) +5 | 1 | 6 | 3 | 金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加… | [查看档案](companies/Databento.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/)、[X](https://x.com/DiscoLoopAI) | [Our Seed Round — Discovery Loop](https://www.discoveryloop.com/blog/our-seed-round/) +2 | 1 | 3 | 2 | Continuous Exploration Discovery Loop 官方 X 账号 | [查看档案](companies/Discovery%20Loop.md) |
 | Elorian | [机构官网](https://elorian.ai/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI … | [查看档案](companies/Elorian.md) |
 | FrontierCS | [website](https://frontier-cs.org/)、[github](https://github.com/FrontierCS) | [Delete the Paper, Beat the Authors: Introduci…](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) +2 | 1 | 3 | 1 | 实时更新模型 FCI、通过率与单次运行成本 托管 FrontierCS 与 FrontierCS-2 基准仓库 | [查看档案](companies/FrontierCS.md) |
-| G2i | [Website](https://www.g2i.ai/) | [G2i.ai — The engineering layer powering AI tr…](https://www.g2i.ai/) +1 | 1 | 2 | 4 | G2i 官方研究与样本数据发布入口 | [查看档案](companies/G2i.md) |
+| G2i | [Website](https://www.g2i.ai/) | [AI Skills Augmentation: Data Sample Dataset a…](https://www.g2i.ai/research/ai-skills-augmentation) +1 | 1 | 2 | 4 | G2i 官方研究与样本数据发布入口 | [查看档案](companies/G2i.md) |
 | Game2Player | [GitHub Pages](https://game2player.github.io/) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | 项目官网（关联 GitHub 代码仓库与 Hugging Face 模型集合） | [查看档案](companies/Game2Player.md) |
 | Generalist AI | [Official Website](https://generalistai.com/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | — | [查看档案](companies/Generalist%20AI.md) |
 | Google Cloud | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Google%20Cloud.md) |
-| Handshake AI | [Official Website](https://joinhandshake.com/) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +2 | 1 | 3 | 2 | 涵盖 9 个行业与 20 余种金融分析方法。 | [查看档案](companies/Handshake%20AI.md) |
+| Handshake AI | [Official Website](https://joinhandshake.com/) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +3 | 1 | 4 | 2 | 涵盖 9 个行业与 20 余种金融分析方法。 | [查看档案](companies/Handshake%20AI.md) |
 | Ineffable Intelligence | [Official Website](https://www.ineffable.ai/)、[X](https://x.com/IneffableLabs) | [Ineffable Intelligence — Mission, Beliefs & A…](https://www.ineffable.ai/) +1 | 1 | 2 | 4 | Ineffable Intelligence 官方博客 官网页脚关联官方 X 账号 | [查看档案](companies/Ineffable%20Intelligence.md) |
 | Isomorphic Labs | [website](https://www.isomorphiclabs.com/) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 2 | 受访者 Max Jaderberg 担任总裁的药物设计引擎主体 | [查看档案](companies/Isomorphic%20Labs.md) |
-| Mercor | [Official Site](https://www.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | Mercor 主站入口 | [查看档案](companies/Mercor.md) |
+| Mercor | [Official Site](https://www.mercor.com/)、[Hugging Face](https://huggingface.co/mercor) | [Organizing human intelligence for the entire …](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy) +1 | 2 | 2 | 1 | Mercor 主站入口 Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | GitHub 官方组织入口 | [查看档案](companies/Mercor%20Intelligence.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [A benchmark map of the US economy \| Mercor](https://www.mercor.com/research/labor-index/benchmark-map/) +2 | 3 | 3 | 1 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | NVIDIA | [机构官网](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) | 1 | 1 | 4 | — | [查看档案](companies/NVIDIA.md) |

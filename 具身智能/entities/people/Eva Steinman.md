@@ -4,7 +4,8 @@
 
 - 主体类别：👤 个人与学者 (People)
 - 核心定位与说明：—
-- 关联账号与官方入口：—
+- 关联账号与官方入口：
+  - arXiv Author Index（Eva Steinman）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Steinman%2C+Eva) · 登记对象 `digest-publisher-0a7a1be88fce9ee53ced6269`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -23,6 +24,11 @@
 > AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands.
 
 > Today, investment is surging: in 2025, robotics and physical AI startups raised roughly \$28B, double the year before, and funding for humanoid robotics alone roughly quadrupled to over \$6B. Medical and healthcare robotics drew just 7% of the total, less than a third of what humanoids attracted.
+
+关联一手材料：
+
+- Infinite Hands: Healthcare’s Robotics Moment（The a16z Show (a16z Podcast)）· [原站](https://www.a16z.news/p/infinite-hands-healthcares-robotics) · [本地原件](../../../../raw/39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628) · 版本 `digest-material-39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628@1`
+  > AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands. — 原文提取
 
 
 ## 2. 核心研究问题与待核查争议（Questions & Open Debates）

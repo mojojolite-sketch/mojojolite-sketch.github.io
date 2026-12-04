@@ -50,6 +50,10 @@
   > Every model has an intelligence ceiling: the fraction of economically valuable work it can automate at a cost and quality where you'd be irrational not to deploy it. This is a lower bar than human-level performance — a model that's 80% as good as a domain expert but 200x cheaper and runs in seconds has cleared it comfortably for an enormous category of work. — 原文提取
 - Trying to actually define continual learning（Charlie O'Neill）· [原站](https://charlesponeill.com/posts/defining-continual-learning/) · [本地原件](../../../../raw/831560f4f09f10fcc8d4855dd7a524462c934920412e91243ba43fdad92de612) · 版本 `digest-material-831560f4f09f10fcc8d4855dd7a524462c934920412e91243ba43fdad92de612@1`
   > Every AI agent today is an amnesiac intern. You can teach it an astonishing amount inside one context window. Then the context window ends, a new intern arrives, and all it has are the notes the previous one left behind. — 原文提取
+- Can a Language Model Learn Facts Continually in Its Weights? (arXiv:2607.11020v3)（Charles O'Neill, Max Kirkby, Jonathon Liu & Michael Psenka (Base Labs)）· [原站](https://arxiv.org/abs/2607.11020) · [本地原件](../../../../raw/5563f6864b4117f5d25988857f53a1ff0bee90510ea82ff008157e86d872dc0b) · 版本 `digest-material-5563f6864b4117f5d25988857f53a1ff0bee90510ea82ff008157e86d872dc0b@1`
+  > Title:Can a Language Model Learn Facts Continually in Its Weights? — 原文提取
+- Still: Amortized KV Cache Compaction in a Single Forward Pass (arXiv:2606.07878)（Charles O'Neill, Alex Sandomirsky, Harry Partridge, Mudith Jayasekara & Max Kirkby）· [原站](https://arxiv.org/abs/2606.07878) · [本地原件](../../../../raw/d47e954f15cd713a4820aac415f1aa1562b39f6f7c7af11ec4702fe907aaffde) · 版本 `digest-material-d47e954f15cd713a4820aac415f1aa1562b39f6f7c7af11ec4702fe907aaffde@1`
+  > Abstract:The KV cache is the memory bottleneck of long-horizon language model deployment. — 原文提取
 
 ### [Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill](../../blogs/Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md)
 

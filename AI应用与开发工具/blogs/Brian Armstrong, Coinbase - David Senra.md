@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 一手材料：
 
-- Brian Armstrong, Coinbase - David Senra · David Senra · [原站](https://www.davidsenra.com/episode/brian-armstrong) · [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/ca6c1b828709a0296ccb21a6e58a8896f17f4349987c090181ebc8a8a57d3828)
+- Brian Armstrong, Coinbase - David Senra · David Senra · [原站](https://www.davidsenra.com/episode/brian-armstrong) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/ca6c1b828709a0296ccb21a6e58a8896f17f4349987c090181ebc8a8a57d3828)
   材料版本 `digest-material-ca6c1b828709a0296ccb21a6e58a8896f17f4349987c090181ebc8a8a57d3828@1`；获取方式 `tg_approved_full_text`。
   > Brian Armstrong is the co-founder and CEO of Coinbase and NewLimit. — 原文提取
   > Brian Armstrong is the co-founder and CEO of Coinbase, the publicly traded cryptocurrency exchange and one of the most recognized names in the digital asset industry. — 原文提取

@@ -106,7 +106,7 @@ Tigris 采用「Compute moves, storage stays constant（算力流动、存储恒
 
 一手材料：
 
-- Dropbox \$350M Acquisition of Tigris Data, DBX Agent Cloud Launch & Q3 2026 Financial Results Dossier · Dropbox, Inc. / Tigris Data, Inc. Official Announcements & Technical Architecture Compilation · [原站](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) · [主体档案：Dropbox](../entities/companies/Dropbox.md) / [主体档案：Tigris Data](../entities/companies/Tigris%20Data.md) / [主体档案：Ovais Tariq (@ovaistariq)](../entities/people/Ovais%20Tariq%20%28%40ovaistariq%29.md) · [本地原件](../../../raw/ae03ff3eb7f8e45837fc0f1b2f3763bea6f942acbdeed352530576dc07f2346d)
+- Dropbox \$350M Acquisition of Tigris Data, DBX Agent Cloud Launch & Q3 2026 Financial Results Dossier · Dropbox, Inc. / Tigris Data, Inc. Official Announcements & Technical Architecture Compilation · [原站](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) · [主体档案：Dropbox](../entities/companies/Dropbox.md) / [主体档案：Fal (fal.ai)](../entities/companies/Fal%20%28fal.ai%29.md) / [主体档案：Railway](../entities/companies/Railway.md) · [本地原件](../../../raw/ae03ff3eb7f8e45837fc0f1b2f3763bea6f942acbdeed352530576dc07f2346d)
   材料版本 `digest-material-ae03ff3eb7f8e45837fc0f1b2f3763bea6f942acbdeed352530576dc07f2346d@1`；获取方式 `primary_source_dossier_compilation`。
   > Dropbox \$350M Acquisition of Tigris Data, DBX Agent Cloud Launch & Q3 2026 Financial Results Primary Source Dossier Dropbox, Inc. / Tigris Data, Inc. — 原文提取
   > 1. Transaction Terms & Strategic Positioning: On November 5, 2026, Dropbox, Inc. — 原文提取

@@ -49,7 +49,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 - 完整作者与资助归属备考（`arXiv:2609.35761` / [项目主页](https://dexroam.github.io/)）：共同第一作者为周睿（Rui Zhou，HKUST / BAAI）、Yibo Yuan（北京航空航天大学 / BAAI）与 Junkai Zhao（BAAI），合作作者来自北京大学计算机学院多媒体信息处理全国重点实验室（Fangyuan Zhao、张尚杭 Shanghang Zhang）、中国科学院自动化研究所 CASIA（Xiaoguang Zhao）及 HKUST（韩斯睿 Sirui Han），获国家自然科学基金（T2600237、62476011）、香港 RGC ECS（26601126）、HKUST-DXM（DXM25EG01）及北京市自然科学基金（L252060）资助；Sample 数据仓见 [Hugging Face](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data)（20.7 分钟样本）。
 
-
 1. 无追踪器第一视角全身采集与单人遥操作双轨系统
 
 - 人类无追踪器采集（Tracker-free Egocentric Capture）：依据 [arXiv:2609.35761](https://arxiv.org/abs/2609.35761) Sec. III-A3 与 [DexRoam 采集仓](https://github.com/zhourui9813/DexRoam)，采集端仅由消费级 Meta Quest 3 头显与头戴式 ZED Mini 双目相机组成，不依赖外部动捕相机、环境标志物或全身穿戴式追踪器。Meta Quest 3 通过 WebXR 与 Vuer 推流（经 ADB 转发 8012 端口至 Linux 主机）实时输出 6-DoF 头部姿态、33 个人体全身关节点与单手 25 个手部关键点；ZED Mini 以 HD1080 模式在 30 fps 下采集 3840×1080 拼接双目 RGB（预处理中心裁剪至 1280×720 并缩放到双路 640×480），同时以约 20 Hz 实时回传至头显内部屏幕，使示范者的第一视角观察与策略推理视野严格一致。采集状态通过双手指捏合约 0.2 秒的纯手势完成（左食指+拇指延后 1 秒开录、左中指+拇指停止、右中指+拇指丢弃、右无名指+拇指保存）。
@@ -101,7 +100,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 一手材料：
 
-- DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations (arXiv:2609.35761) · HKUST, BAAI, Peking University, Beihang University & CASIA · [原站](https://arxiv.org/abs/2609.35761) · [主体档案：Rui Zhou](../entities/people/Rui%20Zhou.md) / [主体档案：zhourui9813](../entities/people/zhourui9813.md) / [主体档案：Rui Zhou (arXiv)](../entities/people/Rui%20Zhou%20%28arXiv%29.md) · [本地原件](../../../raw/48a0c15ce7242b9ddb9d6265144a498261dfba1c57c53a90fff3961a09ba39e0)
+- DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations (arXiv:2609.35761) · HKUST, BAAI, Peking University, Beihang University & CASIA · [原站](https://arxiv.org/abs/2609.35761) · [主体档案：Beijing Academy of Artificial Intelligence (BAAI)](../entities/labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) / [主体档案：Hong Kong University of Science and Technology (HKUST)](../entities/labs/Hong%20Kong%20University%20of%20Science%20and%20Technology%20%28HKUST%29.md) / [主体档案：Rui Zhou](../entities/people/Rui%20Zhou.md) · [本地原件](../../../raw/48a0c15ce7242b9ddb9d6265144a498261dfba1c57c53a90fff3961a09ba39e0)
   材料版本 `digest-material-48a0c15ce7242b9ddb9d6265144a498261dfba1c57c53a90fff3961a09ba39e0@1`；获取方式 `http_full_text`。
   > Mobile bimanual dexterous manipulation requires continuous coordination of locomotion, whole-body motion, and finger-level dexterity within a single trajectory, creating a severe robot demonstration bottleneck. — 原文提取
   > DexRoam unlocks motion-level human data for mobile bimanual dexterous manipulation by transforming egocentric whole-body demonstrations into a continuous, coupled, robot-compatible action space. — 原文提取

@@ -32,6 +32,8 @@
 
 关联一手材料：
 
+- Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation（Yunhao Ge）· [原站](https://arxiv.org/abs/2605.20085v2) · [本地原件](../../../../raw/d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777) · 版本 `digest-material-d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777@1`
+  > Language instructions offer a flexible way to specify task semantics but can become ambiguous in cluttered scenes containing multiple visually similar objects and candidate targets. We study Spatially Prompted Visual Trajectory Prediction (SP-VTP), an open-loop setting in which points or bounding boxes in the first egocentric frame specify an object--target pair and condition the prediction of future 3D end-effector (EE) trajectory chunks. — 原文提取
 - Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation (arXiv PDF Full Text)（Michigan State University · NVIDIA Research）· [原站](https://arxiv.org/pdf/2605.20085) · [本地原件](../../../../raw/23140b11bf532bc695811aefdbee7625b9a4465e9718175991c2ae834ff88c25) · 版本 `digest-material-23140b11bf532bc695811aefdbee7625b9a4465e9718175991c2ae834ff88c25@1`
   > Figure 1. Motivation for SP-VTP. Language instructions can be ambiguous when multiple visually similar objects and candidate targets appear in a cluttered scene. — PDF p.1
 - SP-VTP WACV 2027 Updated Paper PDF (with Autoregressive Rollout)（Michigan State University · NVIDIA Research）· [原站](https://jackyfl.github.io/SP-VTP-project-page/static/spvtp-paper.pdf) · [本地原件](../../../../raw/e00dc1e0d53d157eb0053f9f06fba7fb5bc62ef2f7d83570e6670d630140df8a) · 版本 `digest-material-e00dc1e0d53d157eb0053f9f06fba7fb5bc62ef2f7d83570e6670d630140df8a@1`

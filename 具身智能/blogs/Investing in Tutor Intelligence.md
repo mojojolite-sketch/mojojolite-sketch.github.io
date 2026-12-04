@@ -61,7 +61,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 一手材料：
 
-- Investing in Tutor Intelligence · Raghu Raghuram (a16z) · [原站](https://www.a16z.news/p/investing-in-tutor-intelligence) · [主体档案：Raghu Raghuram](../entities/people/Raghu%20Raghuram.md) / [主体档案：a16z News](../entities/funds/a16z%20News.md) / [主体档案：Tutor Intelligence](../entities/companies/Tutor%20Intelligence.md) · [本地原件](../../../raw/3c27ac4d772f6cbe1a33f5e256b82f819f3de3a8fa8c05d0ad25cd3997c4de93)
+- Investing in Tutor Intelligence · Raghu Raghuram (a16z) · [原站](https://www.a16z.news/p/investing-in-tutor-intelligence) · [主体档案：Tutor Intelligence](../entities/companies/Tutor%20Intelligence.md) / [主体档案：a16z News](../entities/funds/a16z%20News.md) / [主体档案：Raghu Raghuram](../entities/people/Raghu%20Raghuram.md) · [本地原件](../../../raw/3c27ac4d772f6cbe1a33f5e256b82f819f3de3a8fa8c05d0ad25cd3997c4de93)
   材料版本 `digest-material-3c27ac4d772f6cbe1a33f5e256b82f819f3de3a8fa8c05d0ad25cd3997c4de93@1`；获取方式 `web_search_verified_primary`。
   > 1. Financing & Company Background: - Andreessen Horowitz (a16z) led a \$75 million Series B round in Tutor Intelligence, with existing investors Union Square Ventures (USV) and Neo participating. — 原文提取
 

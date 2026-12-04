@@ -64,7 +64,7 @@ topic_confidence: 0.8047
 
 一手材料：
 
-- Databento raises \$100M Series C at a \$1.1B valuation · Databento 官方博客 (Series C) · [原站](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) · [主体档案：Databento](../entities/companies/Databento.md) / [主体档案：Christina Qi](../entities/people/Christina%20Qi.md) / [主体档案：Fifth Down Capital](../entities/funds/Fifth%20Down%20Capital.md) · [本地原件](../../../raw/9e79ddc37f5777c043e6f559d6e686522a305aefc7a4e405798f9443af5735a3)
+- Databento raises \$100M Series C at a \$1.1B valuation · Databento 官方博客 (Series C) · [原站](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) · [主体档案：Databento](../entities/companies/Databento.md) / [主体档案：Fifth Down Capital](../entities/funds/Fifth%20Down%20Capital.md) / [主体档案：Christina Qi](../entities/people/Christina%20Qi.md) · [本地原件](../../../raw/9e79ddc37f5777c043e6f559d6e686522a305aefc7a4e405798f9443af5735a3)
   材料版本 `digest-material-9e79ddc37f5777c043e6f559d6e686522a305aefc7a4e405798f9443af5735a3@1`；获取方式 `web_search_verified_primary`。
   > - Databento announced a \$100 million Series C financing round on November 12, 2026, reaching unicorn status at a \$1.1 billion post-money valuation. — 原文提取
   > - Lead Investor: Fifth Down Capital (early pre-revenue investor; Andrew Spellman, founder and CEO of Fifth Down Capital). — 原文提取

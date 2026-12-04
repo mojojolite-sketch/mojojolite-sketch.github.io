@@ -33,6 +33,10 @@
 
 - Financial System Report (October 2026) — Full Text（日本銀行 (Bank of Japan)）· [原站](https://www.boj.or.jp/en/research/brp/fsr/data/fsr261023a.pdf) · [本地原件](../../../../raw/e0054c8c79dc0aef488edb21c07dded5db6e47178ea8d3bafbac82c29e472b7a) · 版本 `digest-material-e0054c8c79dc0aef488edb21c07dded5db6e47178ea8d3bafbac82c29e472b7a@1`
   > Not to be released until 3:00 p.m. Japan Standard Time on Friday, October 23, 2026. — PDF p.1
+- 金融システムレポート（2026年10月号）公表ページ（日本銀行 (Bank of Japan)）· [原站](https://www.boj.or.jp/research/brp/fsr/fsr261023.htm) · [本地原件](../../../../raw/c1e78fb65dc6fcb2cb747e79f63e0af84265973a838129596f38ce6d3e1279db) · 版本 `digest-material-c1e78fb65dc6fcb2cb747e79f63e0af84265973a838129596f38ce6d3e1279db@1`
+  > 内外の金融市場では、中東情勢を巡る不確実性は引き続き高いものの、グローバルなAI関連需要の拡大が、市場センチメントを改善させる方向に作用し、株価が上昇したほか、社債スプレッドも引き続き低水準で推移した。ただし、今後の中東情勢、AI関連投資の収益性と資金調達、海外ノンバンク部門の動向等を巡る不確実性は引き続き高い。今回のレポートでは、こうした外部環境を踏まえ、わが国金融システムの安定性について点検する。 — 原文提取
+- Financial System Report (October 2026) — Official Release Page（日本銀行 (Bank of Japan)）· [原站](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) · [本地原件](../../../../raw/1d314cc821f4c1ef05646496b0e82ce9b4cebd98527342a9572706ba57470fc4) · 版本 `digest-material-1d314cc821f4c1ef05646496b0e82ce9b4cebd98527342a9572706ba57470fc4@1`
+  > In global and domestic financial markets, the expansion in global AI-related demand had the effect of improving market sentiment, although uncertainties remained high over the situation in the Middle East. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

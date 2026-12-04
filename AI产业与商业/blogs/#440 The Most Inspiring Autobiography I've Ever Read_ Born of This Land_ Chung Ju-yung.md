@@ -56,11 +56,11 @@ topic_confidence: 0.9137
 
 一手材料：
 
-- #440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung · Founders Podcast · [原站](https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) · [本地原件](../../../raw/50cd4e0c6e36a40a410cac80fa159f294ef05a1ffd0cb76062014816d2eb9fef)
+- #440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung · Founders Podcast · [原站](https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) · [本地原件](../../../raw/50cd4e0c6e36a40a410cac80fa159f294ef05a1ffd0cb76062014816d2eb9fef)
   材料版本 `digest-material-50cd4e0c6e36a40a410cac80fa159f294ef05a1ffd0cb76062014816d2eb9fef@1`；获取方式 `tg_approved_full_text`。
   > #440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung Source URL: — 原文提取
   > I learned from rereading Born of This Land: My Life Story by Chung Ju-yung. Made possible by: Ramp: ⁠ https://ramp.com AppLovin: ⁠https://applovin.com Vanta: ⁠ https://vanta.com/founders Studying history's greatest entrepreneurs — 原文提取
-- #117 Chung Ju-yung founder of Hyundai (the most inspiring autobiography I've read) · Founders Podcast · [原站](https://www.founderspodcast.com/episodes/117-chung-ju-yung-founder-of-hyundai-the-most-inspiring-autobiography-ive-read) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) · [本地原件](../../../raw/f9b492fbe7151446ce6adcf46d7de723f135194fde0b330e083afab1c7670929)
+- #117 Chung Ju-yung founder of Hyundai (the most inspiring autobiography I've read) · Founders Podcast · [原站](https://www.founderspodcast.com/episodes/117-chung-ju-yung-founder-of-hyundai-the-most-inspiring-autobiography-ive-read) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) · [本地原件](../../../raw/f9b492fbe7151446ce6adcf46d7de723f135194fde0b330e083afab1c7670929)
   材料版本 `digest-material-f9b492fbe7151446ce6adcf46d7de723f135194fde0b330e083afab1c7670929@1`；获取方式 `http_full_text`。
   > What I learned from reading Born of This Land: My Life Story by Chung Ju-yung. — 原文提取
   > Founders Notes gives you the ability to tap into the collective knowledge of history's greatest entrepreneurs on demand. Use it to supplement the decisions you make in your work. — 原文提取

@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "serverless_gpu_r
 
 一手材料：
 
-- Vercel CEO: How 1 Person + AI Agents Could Build a \$1T Company | Guillermo Rauch · Delphi · [原站](https://www.youtube.com/watch?v=W9YfKZaK7KI) · [主体档案：Delphi](../entities/labs/Delphi.md) / [主体档案：Vercel](../entities/companies/Vercel.md) / [主体档案：Guillermo Rauch](../entities/people/Guillermo%20Rauch.md) · [NotebookLM](https://notebook.google.com/notebook/a5a6cb11-e073-464c-ae6c-a945ef70f174) · [Drive](https://drive.google.com/file/d/1UhJ0RvNyxOjs2-vyKqG8nOnu1dmfRhMH/view?usp=drivesdk)
+- Vercel CEO: How 1 Person + AI Agents Could Build a \$1T Company | Guillermo Rauch · Delphi · [原站](https://www.youtube.com/watch?v=W9YfKZaK7KI) · [主体档案：Vercel](../entities/companies/Vercel.md) / [主体档案：Delphi](../entities/labs/Delphi.md) / [主体档案：Guillermo Rauch](../entities/people/Guillermo%20Rauch.md) · [NotebookLM](https://notebook.google.com/notebook/a5a6cb11-e073-464c-ae6c-a945ef70f174) · [Drive](https://drive.google.com/file/d/1UhJ0RvNyxOjs2-vyKqG8nOnu1dmfRhMH/view?usp=drivesdk)
   材料版本 `digest-material-8e543636b91b0c3f31ec0dfc15fa732e6d5e60326c15944f8dc40353e57a8ffa@2`；获取方式 `notebooklm_youtube_transcript`。
   > you're not confronting as much pain as you could be about the things that are broken or shitty what's the most challenging moment of your career in the middle of the night the freaking house caught fire not everyone made it out — 原文提取
   > and so I think I do think that trust is going to be one of the most valuable modes you could call it for a postagi business uh but I think trust is an output not an input i I one mental model that I like to share with — 原文提取

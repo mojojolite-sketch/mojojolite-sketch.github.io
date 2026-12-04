@@ -61,7 +61,7 @@ topic_confidence: 0.495
   材料版本 `digest-material-98755e13250cdebfef1b9f02830b7accd64d5a39905e3fa5a22c477c98ad7465@1`；获取方式 `http_full_text`。
   > Robinhood wants to put an AI hedge fund in your pocket. CEO Vlad Tenev tells me how Robinhood Agents brings AI trading into the app, and why he expects agents to generate a growing share of individual investors’ trading activity. — 原文提取
   > Sources is available wherever you get podcasts, including video or audio on YouTube and Spotify, and audio on Apple Podcasts. — 原文提取
-- Robinhood CEO was surprised by how good the DMV is · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/2fjGSFJ60xo) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4)
+- Robinhood CEO was surprised by how good the DMV is · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/2fjGSFJ60xo) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4)
   材料版本 `digest-material-5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show’s sponsors: Atlassian, Granola, Mercury, and Framer. — 原文提取
 

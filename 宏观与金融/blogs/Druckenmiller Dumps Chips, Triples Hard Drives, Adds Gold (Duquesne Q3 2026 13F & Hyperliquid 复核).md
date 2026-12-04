@@ -68,16 +68,13 @@ topic_confidence: 0.8578
 > Key Highlights: - Most Notable Sale (TSMC -94%): The chip book gets gutted. TSMC cut from 589,680 to 32,700 ADS (\$282M -\> \$15M). STMicro halved (\$144M -\> \$63M, -48%).
 > — 原文摘录，文字段落 2；证据 `digest-material-05a528b2d27ba1110ebfbac926782813c0063af5a1e0a3d32ee606cef29410cd-excerpt-2@1`
 
-> Top 10 Stock Positions (\$4.47BN 13F Value; OTHER 36% includes remaining stocks and calls): 1. Natera (NTRA): \$1.31BN (-0.8% sh), 29.2% 2. Seagate (STX): \$315M (+180% sh · +\$90M calls), 7.1% 3.
-> — 原文摘录，文字段落 3；证据 `digest-material-05a528b2d27ba1110ebfbac926782813c0063af5a1e0a3d32ee606cef29410cd-excerpt-3@1`
-
 一手材料：
 
 - Duquesne Family Office LLC — SEC Form 13F-HR (Q3 2026 Ended Sept. 30, 2026 & Q2 2026 Comparison) · Duquesne Family Office · SEC Form 13F-HR · [原站](https://www.sec.gov/edgar/browse/?CIK=0001536411) · [主体档案：Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) · [本地原件](../../../raw/28e1e9bc5198eed08abbee0c6c71b1fa72f61a0388a25cadb7b2fc6a2d544de1)
   材料版本 `digest-material-28e1e9bc5198eed08abbee0c6c71b1fa72f61a0388a25cadb7b2fc6a2d544de1@1`；获取方式 `web_search_verified_primary`。
   > SEC Form 13F-HR Forensic Snapshot: Duquesne Family Office LLC (CIK 0001536411) Filing Comparison: Q3 2026 (Period Ended Sept. 30, 2026; Filed Nov. 16, 2026) vs Q2 2026 (Period Ended June 30, 2026; Filed Aug. — 原文提取
   > 1. Portfolio Headline Metrics & Structural Decomposition - Total 13F Long Equity + Option Notional Value: \$4.47B (Q3 2026) vs \$5.21B (Q2 2026), net decline of -\$740M (-14.2%). — 原文提取
-- Stanley Druckenmiller (@standuquesne) & ICE Strategic Investment in Trade\[XYZ\] on Hyperliquid + Hyperliquid Strategies (NASDAQ: PURR) Filings · Stanley Druckenmiller (@standuquesne) · ICE & Trade\[XYZ\] · [原站](https://hyperliquid.xyz/) · [主体档案：Hyperliquid](../entities/companies/Hyperliquid.md) / [主体档案：Trade\[XYZ\]](../entities/companies/Trade%5BXYZ%5D.md) / [主体档案：Intercontinental Exchange (ICE)](../entities/companies/Intercontinental%20Exchange%20%28ICE%29.md) · [本地原件](../../../raw/7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292)
+- Stanley Druckenmiller (@standuquesne) & ICE Strategic Investment in Trade\[XYZ\] on Hyperliquid + Hyperliquid Strategies (NASDAQ: PURR) Filings · Stanley Druckenmiller (@standuquesne) · ICE & Trade\[XYZ\] · [原站](https://hyperliquid.xyz/) · [主体档案：Hyperliquid](../entities/companies/Hyperliquid.md) / [主体档案：Intercontinental Exchange (ICE)](../entities/companies/Intercontinental%20Exchange%20%28ICE%29.md) / [主体档案：Trade\[XYZ\]](../entities/companies/Trade%5BXYZ%5D.md) · [本地原件](../../../raw/7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292)
   材料版本 `digest-material-7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292@1`；获取方式 `web_search_verified_primary`。
   > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered:   (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
   > TRACK A: PUBLIC EQUITY TREASURY PROXY — HYPERLIQUID STRATEGIES INC. (NASDAQ: PURR)  1. — 原文提取

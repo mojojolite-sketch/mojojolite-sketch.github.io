@@ -98,7 +98,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 一手材料：
 
-- Elon Musk on FSD v15 Reality View, Universal Vision Encoder & Conditional Mean-Flow Diffusion Architecture · Elon Musk (@elonmusk) / Tesla · [原站](https://x.com/elonmusk/status/2124458557525397780) · [主体档案：Elon Musk](../entities/people/Elon%20Musk.md) / [主体档案：Tesla](../entities/companies/Tesla.md) · [本地原件](../../../raw/36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec)
+- Elon Musk on FSD v15 Reality View, Universal Vision Encoder & Conditional Mean-Flow Diffusion Architecture · Elon Musk (@elonmusk) / Tesla · [原站](https://x.com/elonmusk/status/2124458557525397780) · [主体档案：Tesla](../entities/companies/Tesla.md) / [主体档案：Elon Musk](../entities/people/Elon%20Musk.md) · [本地原件](../../../raw/36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec)
   材料版本 `digest-material-36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec@1`；获取方式 `fxtwitter_api`。
   > We’ve had a ~pixel-perfect world model since last year, which is critical for synthetic data generation. — 原文提取
   > The (much) smaller version of that in the car is a conditional mean-flow model, based on the recent sequence of Tesla Universal Vision Encoder features, which are the same ones that are plugged into the 3B encoder model that produces the driving actions. — 原文提取
@@ -106,7 +106,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   材料版本 `digest-material-8d24db6d1900f62477218318796761cb0851f032f02baebb21825f660f387dda@1`；获取方式 `tg_approved_full_text`。
   > Navigation for start & end of the trip now learns end-to-end from fleet route preferences. Later v15 releases will expand this to the entire route. — 原文提取
   > You also should notice better detection of signs, animals, debris, potholes and standing water, plus more natural speed handling in school zones and inclement weather. — 原文提取
-- BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers · Zhiqi Li et al. (Shanghai AI Lab / Nanjing University / SenseTime) · [原站](https://arxiv.org/abs/2203.17270) · [主体档案：Zhiqi Li](../entities/people/Zhiqi%20Li.md) / [主体档案：Shanghai AI Lab (上海人工智能实验室)](../entities/labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) · [本地原件](../../../raw/17557e1233466b1415d0f0c5898f836974556bdd34ac0421cf8103722df2f9ca)
+- BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers · Zhiqi Li et al. (Shanghai AI Lab / Nanjing University / SenseTime) · [原站](https://arxiv.org/abs/2203.17270) · [主体档案：Shanghai AI Lab (上海人工智能实验室)](../entities/labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) / [主体档案：Zhiqi Li](../entities/people/Zhiqi%20Li.md) · [本地原件](../../../raw/17557e1233466b1415d0f0c5898f836974556bdd34ac0421cf8103722df2f9ca)
   材料版本 `digest-material-17557e1233466b1415d0f0c5898f836974556bdd34ac0421cf8103722df2f9ca@1`；获取方式 `http_full_text`。
   > Abstract:3D visual perception tasks, including 3D detection and map segmentation based on multi-camera images, are essential for autonomous driving systems. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
@@ -130,7 +130,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   材料版本 `digest-material-c016eb91cf1eb5dd5e42c308f9941628e6c90ff5eb9e2aa3dd0c782bce5c6b30@1`；获取方式 `http_full_text`。
   > Abstract:Predicting future states is essential for autonomous agents, yet current Vision-Language-Action (VLA) models fundamentally lack this capability, relying instead on reactive perception-action mapping. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
-- DynVLA: Learning World Dynamics for Action Reasoning in Autonomous Driving · NLPR (CASIA) & Yinwang Intelligent Technology Co. Ltd. · [原站](https://arxiv.org/abs/2603.11041) · [主体档案：CASIA](../entities/labs/CASIA.md) / [主体档案：Huawei](../entities/companies/Huawei.md) · [本地原件](../../../raw/79888441a98c247f663ed2d5deb11f4aeac1296df600e7219a75c1f443063a83)
+- DynVLA: Learning World Dynamics for Action Reasoning in Autonomous Driving · NLPR (CASIA) & Yinwang Intelligent Technology Co. Ltd. · [原站](https://arxiv.org/abs/2603.11041) · [主体档案：Huawei](../entities/companies/Huawei.md) / [主体档案：CASIA](../entities/labs/CASIA.md) · [本地原件](../../../raw/79888441a98c247f663ed2d5deb11f4aeac1296df600e7219a75c1f443063a83)
   材料版本 `digest-material-79888441a98c247f663ed2d5deb11f4aeac1296df600e7219a75c1f443063a83@1`；获取方式 `http_full_text`。
   > Abstract:We propose DynVLA, a driving VLA model that introduces a new CoT paradigm termed Dynamics CoT. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取

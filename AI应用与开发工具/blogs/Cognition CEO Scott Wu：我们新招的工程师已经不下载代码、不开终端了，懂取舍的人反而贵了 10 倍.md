@@ -117,7 +117,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 一手材料：
 
-- The Race to Patch the World — Invest Like the Best Ep. 502 (Scott Wu) · Colossus (Invest Like the Best) · [原站](https://colossus.com/episode/the-race-to-patch-the-world) · [主体档案：Colossus (Invest Like the Best)](../entities/labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) / [主体档案：Invest Like The Best](../entities/companies/Invest%20Like%20The%20Best.md) · [本地原件](../../../raw/45a61352d2fb6420e9f20b27f7569c2c246204c6a355c7c73dc36aa81ca2cae1)
+- The Race to Patch the World — Invest Like the Best Ep. 502 (Scott Wu) · Colossus (Invest Like the Best) · [原站](https://colossus.com/episode/the-race-to-patch-the-world) · [主体档案：Invest Like The Best](../entities/companies/Invest%20Like%20The%20Best.md) / [主体档案：Colossus (Invest Like the Best)](../entities/labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) · [本地原件](../../../raw/45a61352d2fb6420e9f20b27f7569c2c246204c6a355c7c73dc36aa81ca2cae1)
   材料版本 `digest-material-45a61352d2fb6420e9f20b27f7569c2c246204c6a355c7c73dc36aa81ca2cae1@1`；获取方式 `http_full_text`。
   > Receive our quarterly print magazine and private audio experience. — 原文提取
   > PatrickMaybe just to frame the conversation before we get into all the details, could you give me a Cognition business snapshot? — 原文提取

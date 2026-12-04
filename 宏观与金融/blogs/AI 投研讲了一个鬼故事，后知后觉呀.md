@@ -98,7 +98,7 @@ topic_confidence: 0.8917
   材料版本 `digest-material-10d933186e61c88e74a0e82a0f8ff4e038a70a588b66a5b03a1a282acd148c5e@1`；获取方式 `http_full_text`。
   > Gerstner pitches Anthropic’s 10x-oversubscribed IPO as access to “the largest TAM in the history of technology.” — 原文提取
   > His \$1 trillion revenue scenario requires about 4% of global knowledge work. He expects his fund’s biggest-ever order despite a semiconductor index he says has fallen 60% and election-driven fears of data-center restrictions. — 原文提取
-- Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit · iConnections · TomorrowX Summit · [原站](https://www.youtube.com/watch?v=6r3D-CMJkuI) · [主体档案：Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) / [主体档案：iConnections](../entities/companies/iConnections.md) · [本地原件](../../../raw/8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12)
+- Stan Druckenmiller: Why He's "Not Playing" Right Now | TomorrowX Summit · iConnections · TomorrowX Summit · [原站](https://www.youtube.com/watch?v=6r3D-CMJkuI) · [主体档案：iConnections](../entities/companies/iConnections.md) / [主体档案：Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) · [本地原件](../../../raw/8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12)
   材料版本 `digest-material-8cfc1503eaff7cb6e3786760126a545c922812a847958e87cf8d3b5b7e238d12@1`；获取方式 `http_full_text`。
   > I can’t remember a period when I had less clarity on where we’re going to be in 12 months. — 原文提取
   > Who’s going to compete with these guys in cybersecurity? — 原文提取

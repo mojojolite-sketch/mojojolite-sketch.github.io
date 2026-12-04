@@ -64,7 +64,7 @@ topic_confidence: 0.9719
 
 一手材料：
 
-- Accelerometer-derived real-world sleep stages and risk of incident diseases: A UK Biobank cohort study and phenome-wide association analysis (PLOS Medicine 2026) · PLOS Medicine · [原站](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) · [主体档案：PLOS Medicine](../entities/labs/PLOS%20Medicine.md) / [主体档案：Capital Medical University](../entities/labs/Capital%20Medical%20University.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) · [本地原件](../../../raw/78f93d9a43536f3cc1a212d24407bd5314a517ecb55cbc67371b3c1948fd0646)
+- Accelerometer-derived real-world sleep stages and risk of incident diseases: A UK Biobank cohort study and phenome-wide association analysis (PLOS Medicine 2026) · PLOS Medicine · [原站](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) · [主体档案：Capital Medical University](../entities/labs/Capital%20Medical%20University.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) / [主体档案：PLOS Medicine](../entities/labs/PLOS%20Medicine.md) · [本地原件](../../../raw/78f93d9a43536f3cc1a212d24407bd5314a517ecb55cbc67371b3c1948fd0646)
   材料版本 `digest-material-78f93d9a43536f3cc1a212d24407bd5314a517ecb55cbc67371b3c1948fd0646@1`；获取方式 `pmc_efetch_full_text`。
   > ## 1. Introduction Sleep is a fundamental human behavior that plays a critical role in overall health and wellbeing. — 原文提取
   > ## 2. Methods This study used data from the UK Biobank, a large, prospective population-based cohort study. — 原文提取

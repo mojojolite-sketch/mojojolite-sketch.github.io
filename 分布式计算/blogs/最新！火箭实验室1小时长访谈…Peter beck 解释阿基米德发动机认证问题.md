@@ -91,11 +91,11 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 一手材料：
 
-- Rocket Lab Q3 2026 Earnings Summary (SEC Form 8-K & Exhibit 99.1) · Rocket Lab (SEC Form 8-K 口径汇总 · Orbit Alpha) · [原站](https://www.orbitalpha.cloud/results/rklb-q3-2026) · [主体档案：Rocket Lab](../entities/companies/Rocket%20Lab.md) / [主体档案：Rocket Lab (X)](../entities/companies/Rocket%20Lab%20%28X%29.md) / [主体档案：Vince is Bullish](../entities/people/Vince%20is%20Bullish.md) · [本地原件](../../../raw/f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4)
+- Rocket Lab Q3 2026 Earnings Summary (SEC Form 8-K & Exhibit 99.1) · Rocket Lab (SEC Form 8-K 口径汇总 · Orbit Alpha) · [原站](https://www.orbitalpha.cloud/results/rklb-q3-2026) · [主体档案：Orbit Alpha](../entities/companies/Orbit%20Alpha.md) / [主体档案：Rocket Lab](../entities/companies/Rocket%20Lab.md) / [主体档案：Rocket Lab (X)](../entities/companies/Rocket%20Lab%20%28X%29.md) · [本地原件](../../../raw/f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4)
   材料版本 `digest-material-f56bbd83637211a90963a184d883711393c60bf508abe37f99f4a19f14bfbfc4@1`；获取方式 `http_full_text`。
   > Rocket Lab revenue rose 73% to a record \$267.8M and backlog grew 52% in the quarter to \$3.57B, while the net loss widened to \$79.7M from \$18.3M. — 原文提取
   > Rocket Lab (RKLB) reported results for the three months to 30 September 2026 on 9 Nov 2026. Revenue up 73% to a record \$268M, backlog up 52% to \$3.57B. — 原文提取
-- Rocket Lab's \$150M Pentagon OSC Conditional Loan Commitment for Neutron · Department of War OSC / Orbit Alpha · [原站](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron) · [主体档案：Rocket Lab](../entities/companies/Rocket%20Lab.md) · [本地原件](../../../raw/8fd1947bd27db21f0311c36dd7aca6ed50a865b73320e4e05a1b89480a6377dd)
+- Rocket Lab's \$150M Pentagon OSC Conditional Loan Commitment for Neutron · Department of War OSC / Orbit Alpha · [原站](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron) · [主体档案：Orbit Alpha](../entities/companies/Orbit%20Alpha.md) / [主体档案：Rocket Lab](../entities/companies/Rocket%20Lab.md) · [本地原件](../../../raw/8fd1947bd27db21f0311c36dd7aca6ed50a865b73320e4e05a1b89480a6377dd)
   材料版本 `digest-material-8fd1947bd27db21f0311c36dd7aca6ed50a865b73320e4e05a1b89480a6377dd@2`；获取方式 `http_full_text`。
   > The Pentagon's Office of Strategic Capital offered Rocket Lab a \$150M conditional loan to raise Neutron's flight rate. — 原文提取
   > On 9 November the Department of War's Office of Strategic Capital (OSC) said it had signed a \$150 million conditional loan commitment with Rocket Lab USA, the main operating arm of Rocket Lab. — 原文提取

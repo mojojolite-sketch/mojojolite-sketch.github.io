@@ -43,7 +43,7 @@
 
 关联一手材料：
 
-- Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning (arXiv:2601.16163v1)（NVIDIA · Stanford University）· [原站](https://arxiv.org/html/2601.16163v1) · [本地原件](../../../../raw/5cd4e6ef84f6b100c7ab0ac33be0d0fb4dedbb88abc6a125114ef15da7019752) · 版本 `digest-material-5cd4e6ef84f6b100c7ab0ac33be0d0fb4dedbb88abc6a125114ef15da7019752@1`
+- Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning (arXiv:2601.16163v1) · NVIDIA（Stanford University）· [原站](https://arxiv.org/html/2601.16163v1) · [本地原件](../../../../raw/5cd4e6ef84f6b100c7ab0ac33be0d0fb4dedbb88abc6a125114ef15da7019752) · 版本 `digest-material-5cd4e6ef84f6b100c7ab0ac33be0d0fb4dedbb88abc6a125114ef15da7019752@1`
   > Recent video generation models demonstrate remarkable ability to capture complex physical interactions and scene evolution over time. — 原文提取
 - NVlabs/cosmos-policy Official GitHub Repository（NVlabs (NVIDIA Research)）· [原站](https://raw.githubusercontent.com/NVlabs/cosmos-policy/main/README.md) · [本地原件](../../../../raw/3588649aa825506930f14fbc78daf23ea579dbb87f1c822e50817251484cb99f) · 版本 `digest-material-3588649aa825506930f14fbc78daf23ea579dbb87f1c822e50817251484cb99f@1`
   > Training: \* Generally, it is recommended to have at least 1 node of 8 80GB GPUs. — 原文提取

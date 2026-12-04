@@ -59,6 +59,8 @@
 
 - 柏川数据（ByteTree.AI）官网 · 企业历程、测绘资质与全球布局（柏川数据 (ByteTree.AI) 官网）· [原站](https://www.bytetree-ai.com/about-us) · [本地原件](../../../../raw/52b5b58a2cbb82e307abed4d75d5aab80bb0a89fa903bcd3608d1dddcca59473) · 版本 `digest-material-52b5b58a2cbb82e307abed4d75d5aab80bb0a89fa903bcd3608d1dddcca59473@1`
   > 首页 / 关于我们 关于我们 以科技立命，以品质立本 速悉柏川 柏川历程 行业生态伙伴 荣誉资质 打造人工智能「数据+」基座 以苏州为国内总部、上海为研发中心、新加坡为海外总部面向广泛的人工智能应用场景提供国际化的数据闭环服务打造成为最领先的人工智能数据基础设施 1 st 江苏智驾数据服务规模 5 亿 总标注元素量 30 + 业务覆盖国家 50 + 客户伙伴 Data For AI · AI For — 原文提取
+- 柏川数据「山海」智能数据管理平台技术架构（柏川数据 (ByteTree.AI) 官网）· [原站](https://www.bytetree-ai.com/data-management-platform) · [本地原件](../../../../raw/d44ca3d5f7232c71b6eb4a47ebf39231c409c4cfbc18344dfd7f03fce044f682) · 版本 `digest-material-d44ca3d5f7232c71b6eb4a47ebf39231c409c4cfbc18344dfd7f03fce044f682@1`
+  > 针对高阶智驾数据需求，定向开发，支持4D静态、动态元素的自动化标注，准确率最高可达90%+，并可适配智驾厂商的4D动态标注场景，显著提升动态元素自动化标注准确率。 — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

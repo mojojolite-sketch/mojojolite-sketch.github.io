@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：David Senra 访谈母节目主站
+- 核心定位与说明：David Senra 访谈母节目主站 同源播客主品牌账号
 - 关联账号与官方入口：
   - Official Website（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — David Senra 访谈母节目主站
+  - YouTube（Founders Podcast）：[账号主页](https://www.youtube.com/@FoundersPodcast) · 登记对象 `digest-publisher-8e7deffbddb5876cc2b323c8` — 同源播客主品牌账号
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -76,5 +77,5 @@
 - `unavailable`：DTCC CEO Michael Bodson 2021-02-18 公开信原链（dtcc.com）及 Vlad Tenev 2021-02-18 书面证词原链（financialservices.house.gov）均返回 HTTP 404，相关 5:11 a.m. 与 9:11 a.m. 清算时间线与 \$3.7B/\$1.4B/\$734M 数字已通过美国众议院金融服务委员会 2022 年 6 月《Game Stopped》正式调查报告与 SEC 2021 年 10 月工作人员报告交叉核验 [线索](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf)（关联：[《Building Robinhood, Surviving GameStop & A \$500 Million Phone Call | Vlad Tenev》](../../blogs/Building%20Robinhood%2C%20Surviving%20GameStop%20%26%20A%20%24500%20Million%20Phone%20Call%20_%20Vlad%20Tenev.md)）
 
 - [《Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor》](../../blogs/Reinventing%20American%20Banking%20with%20Palmer%20Luckey%20_%20Jacob%20Hirshman%2C%20Erebor.md)：已核验 davidsenra.com/episode/jacob-hirshman 完整 82,508 字符访谈逐字稿，并穿透取得美国货币监理署 OCC Conditional Approval #1348 官方 PDF（2025-10-15，Control No. 2025-Charter-342076，Proposed Charter No. 25357）与 FDIC 批准记录。确认 Erebor Bank, N.A. 采用无银行控股公司（Erebor Group, Inc. 并入银行实体）架构、3 年内维持最低 12% Tier 1 杠杆率及 50% 内部存贷比上限，并获准在资产负债表持有有限非资产背书虚拟货币以支付链上 Gas 费。
-- [《What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics》](../../blogs/What%20It%20Means%20to%20Be%20a%20%E2%80%9CReal%E2%80%9D%20Entrepreneur%20_%20Michael%20Rubin%2C%20Fanatics.md)：已从 davidsenra.com 补抓并核验 87,308 字符完整播客逐字稿（含 18 个章节时间戳），系统拆解 Michael Rubin 从 16 岁滑雪店债务和解（20 万美元 债务减免至 3.5 万美元 并 1.3 万美元 抄底 20 万美元 清仓库存）、2009 年金融危机距 GSI Commerce 质押强平仅剩数小时惊险自救（两年后以 24 亿美元售予 eBay），到构建 140 亿美元营收的 Fanatics 体育平台并重塑 55 亿美元球星卡金融化生态、以 0.0 概率拒投高估值预测市场及主动退还超 1 亿美元 NFT 募资的完整金融纪律。
+- [《What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics》](../../blogs/What%20It%20Means%20to%20Be%20a%20%E2%80%9CReal%E2%80%9D%20Entrepreneur%20_%20Michael%20Rubin%2C%20Fanatics.md)：已从 davidsenra.com 补抓并核验 87,308 字符完整播客逐字稿（含 18 个章节时间戳），系统拆解 Michael Rubin 从 16 岁滑雪店债务和解（\$200,000 债务减免至 \$35,000 并 \$13,000 抄底 \$200,000 清仓库存）、2009 年金融危机距 GSI Commerce 质押强平仅剩数小时惊险自救（两年后以 24 亿美元售予 eBay），到构建 140 亿美元营收的 Fanatics 体育平台并重塑 55 亿美元球星卡金融化生态、以 0.0 概率拒投高估值预测市场及主动退还超 1 亿美元 NFT 募资的完整金融纪律。
 - [《Building Robinhood, Surviving GameStop & A \$500 Million Phone Call | Vlad Tenev》](../../blogs/Building%20Robinhood%2C%20Surviving%20GameStop%20%26%20A%20%24500%20Million%20Phone%20Call%20_%20Vlad%20Tenev.md)：已基于 74,822 字符完整访谈逐字稿，交叉核验 Robinhood SEC Form 10-K（FY2021、FY2025）、Form 10-Q（2021Q2、2026Q3）、Form 424B4 招股书、2026 DEF 14A、SEC 2021 年 10 月《早期市场结构工作人员报告》及美国众议院金融服务委员会 2022 年 6 月《Game Stopped》调查报告；完整印证 NSCC 2021-01-28 清算追缴（\$3.7B 总要求 / \$696M 已存管 → \$3.0B 净缺口 → 免除 \$2.2B ECP 后降至 \$1.4B / \$734M）与 Ribbit Capital \$501.6M 领投 \$3.55B 可转债细节，并纠正访谈对 2020 Q3–2021 Q2 加密收入时间轴及 2021 Q2 单季口径的口述记忆偏差。

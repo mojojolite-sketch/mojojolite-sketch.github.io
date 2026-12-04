@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：上海交通大学研究员/博士生，UVTA 共同第一作者。
+- 核心定位与说明：上海交通大学研究员/博士生，UVTA 共同第一作者。 • 上海交通大学博士生/研究员，UVTA共同一作。 • 专注于具身智能、灵巧操作与跨模态触觉学习。
 - 关联账号与官方入口：
   - arXiv（Wenqiao Li）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Li%2C+Wenqiao) · 登记对象 `digest-publisher-6515bf2b269e77be0f1c3483` — 上海交通大学研究员/博士生，UVTA 共同第一作者。
+  - arXiv（Wenqiao Li）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Li%2C+W) · 登记对象 `digest-publisher-45712a3bc76cf7090c785d87` — • 上海交通大学博士生/研究员，UVTA共同一作。 • 专注于具身智能、灵巧操作与跨模态触觉学习。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

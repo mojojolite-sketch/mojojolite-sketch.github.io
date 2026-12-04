@@ -20,10 +20,10 @@
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
 - ← [Oriol Vinyals](../people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
-- ← [Open X-Embodiment Collaboration](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
+- ← [Open X-Embodiment Collaboration](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Open%20X-Embodiment%20Collaboration.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
-- ← Peter Toth · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
+- ← [Peter Toth](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - ← [Sergey Levine](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Sergey%20Levine.md) · 任职 / 隶属 · Researcher (Paper Affiliation)（rule_verified/verified）
 - ← Pablo Samuel Castro · 任职 / 隶属 · Researcher（rule_verified/verified）

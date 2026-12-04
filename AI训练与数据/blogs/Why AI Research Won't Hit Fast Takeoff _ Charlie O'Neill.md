@@ -67,7 +67,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 
 一手材料：
 
-- Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill · MTS (Monitoring the Situation) · Charlie O'Neill · [原站](https://www.youtube.com/watch?v=xE3ZtaomcxI) · [主体档案：Baseten](../entities/companies/Baseten.md) / [主体档案：Charlie O'Neill](../entities/people/Charlie%20O%27Neill.md) / [主体档案：MTS](../entities/labs/MTS.md) · [本地原件](../../../raw/6ebd7d1983354cb2109b94cebb692aa49b8ec0cbc16b3a78983d53675eb72095)
+- Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill · MTS (Monitoring the Situation) · Charlie O'Neill · [原站](https://www.youtube.com/watch?v=xE3ZtaomcxI) · [主体档案：Baseten](../entities/companies/Baseten.md) / [主体档案：MTS](../entities/labs/MTS.md) / [主体档案：Charlie O'Neill](../entities/people/Charlie%20O%27Neill.md) · [本地原件](../../../raw/6ebd7d1983354cb2109b94cebb692aa49b8ec0cbc16b3a78983d53675eb72095)
   材料版本 `digest-material-6ebd7d1983354cb2109b94cebb692aa49b8ec0cbc16b3a78983d53675eb72095@1`；获取方式 `tg_approved_full_text`。
   > === STRUCTURED EPISODE SUMMARY, METRICS & KEY QUOTES === Key Takeaways Baseten's Charlie O'Neill argues recursive self-improvement under the transformer+RL paradigm will stay weak, since compute and experiment bottlenecks mean AI research automation is harder than assumed and fast takeoff unlikely. — 原文提取
 - The building blocks of the open frontier · Baseten (Amir Haghighat) · [原站](https://www.baseten.co/blog/the-building-blocks-of-the-open-frontier/) · [主体档案：Baseten](../entities/companies/Baseten.md) · [本地原件](../../../raw/5f4dc64357386d6fdd6a2e9abbacbda78384c4686bce1ebe8fc47e87cd4f75b1)

@@ -69,7 +69,7 @@ topic_confidence: 0.4614
 
 一手材料：
 
-- TIME magazine owner Marc Benioff says more AI agents are reading it than humans · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/yxndxNh5Rek) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505)
+- TIME magazine owner Marc Benioff says more AI agents are reading it than humans · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/yxndxNh5Rek) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505)
   材料版本 `digest-material-0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury. — 原文提取
 - Marc Benioff on the AI boom, SaaSpocalypse, and future of Slack · Sources (Alex Heath) · [原站](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/4748374b9d2c2ec77241c3a34b3fbe31ca3977bfdfcfd5dbe5339feacb885192)

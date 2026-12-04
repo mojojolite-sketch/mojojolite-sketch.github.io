@@ -52,11 +52,11 @@ topic_confidence: 0.8209
 
 一手材料：
 
-- From Swipe to Scale: How Tinder Became #1 · Andreessen Horowitz (a16z) · [原站](https://a16z.com/podcast/how-tinder-became-1/) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：Andrew Chen (@andrewchen)](../entities/people/Andrew%20Chen%20%28%40andrewchen%29.md) / [主体档案：Sean Rad (@seanrad)](../entities/people/Sean%20Rad%20%28%40seanrad%29.md) · [本地原件](../../../raw/322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3)
+- From Swipe to Scale: How Tinder Became #1 · Andreessen Horowitz (a16z) · [原站](https://a16z.com/podcast/how-tinder-became-1/) · [主体档案：a16z YouTube](../entities/companies/a16z%20YouTube.md) / [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：Andrew Chen (@andrewchen)](../entities/people/Andrew%20Chen%20%28%40andrewchen%29.md) · [本地原件](../../../raw/322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3)
   材料版本 `digest-material-322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3@1`；获取方式 `http_full_text`。
   > In 1995, just 2% of couples met online. Today, that number has surged to over 50%, making online dating the top way couples connect. — 原文提取
   > about how he built an app that changed culture. Sean shares why seamless experiences matter, how startups often get marketing wrong, and how Tinder became the catalyst for online dating’s explosive growth. — 原文提取
-- Replay: From Swipe to Scale: How Tinder Became #1 (2024) · The a16z Show (a16z Podcast) · [原站](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341)
+- Replay: From Swipe to Scale: How Tinder Became #1 (2024) · The a16z Show (a16z Podcast) · [原站](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：@eriktorenberg (X)](../entities/people/%40eriktorenberg%20%28X%29.md) / [主体档案：Andrew Chen (@andrewchen)](../entities/people/Andrew%20Chen%20%28%40andrewchen%29.md) · [本地原件](../../../raw/134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341)
   材料版本 `digest-material-134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341@1`；获取方式 `tg_approved_rss_full_text`。
   > How do you build a network product when it only works if everyone around you is already using it? — 原文提取
   > Sean joins a16z General Partner Andrew Chen to unpack Tinder’s early product decisions, why the team avoided mass marketing in favor of building density on college campuses, and how the swipe experience grew out of designing specifically for mobile. — 原文提取

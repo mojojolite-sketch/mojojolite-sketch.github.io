@@ -119,7 +119,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 一手材料：
 
-- \[2609.16684\] MEgoVista: Multi-view Ego-aware Motion Estimation for Metric 4D Hands and Head in the Wild · MEgoVista authors · [原站](https://arxiv.org/abs/2609.16684) · [主体档案：Jiangong Xiao](../entities/people/Jiangong%20Xiao.md) / [主体档案：Maniformer (觅蜂科技)](../entities/companies/Maniformer%20%28%E8%A7%85%E8%9C%82%E7%A7%91%E6%8A%80%29.md) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1fIYN8LpxR94H60t9Xtb0kcngcbS2z1mr/view?usp=drivesdk)
+- \[2609.16684\] MEgoVista: Multi-view Ego-aware Motion Estimation for Metric 4D Hands and Head in the Wild · MEgoVista authors · [原站](https://arxiv.org/abs/2609.16684) · [主体档案：Maniformer (觅蜂科技)](../entities/companies/Maniformer%20%28%E8%A7%85%E8%9C%82%E7%A7%91%E6%8A%80%29.md) / [主体档案：Jiangong Xiao](../entities/people/Jiangong%20Xiao.md) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1fIYN8LpxR94H60t9Xtb0kcngcbS2z1mr/view?usp=drivesdk)
   材料版本 `digest-material-41d9198cfd5853a326d21dc71c7dc29adafc5117a8135e33899f13c1dd98c9dc@3`；获取方式 `http_pdf`。
   > Learning manipulation from human video requires high-fidelity hand-motion re- construction in metric units. — PDF p.1
   > Egocentric video has become a central data source for embodied AI. — PDF p.1
@@ -134,8 +134,5 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 - `pending_verification`：arXiv:2609.16684v3 全文版权归属 Maniformer 且仅测试头戴 3 颗鱼眼相机在室内 Chingmu 动捕房 30–104 秒片段中的精度，未披露官网 MEgo View 配套双腕广角相机的联合重建误差、室外无回环长距离漂移以及 MEgoDeploy 开源或对外 API 定价计划；另中文报道所称联合西北工业大学与西安交通大学，arXiv PDF 正文中未明文标注两校单位全称（仅列学术顾问 Weihuang Chen、Hongbin Sun、Jinli Suo）。
 - `not_disclosed`：论文 3.1 节与 3.3 节标明 MEgo View 集成 500 Hz IMU，而 Maniformer 官网产品规格页标称为 1000 Hz 车规级 9 轴 IMU，且官网未披露 MEgo View / MEgo Gripper 的终端硬件售价及 MEgoDeploy 单小时云端推理电费/折旧成本。
-- `unverified_claim`：实体关系入库跳过 (Maniformer (觅蜂科技) --produces--\> MEgoVista)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
-- `unverified_claim`：实体关系入库跳过 (Maniformer (觅蜂科技) --produces--\> MEgo View)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
-- `unverified_claim`：实体关系入库跳过 (Maniformer (觅蜂科技) --produces--\> MEgoDeploy)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
 
 [返回赛道总览](../赛道总览.md#digest-9266aa5607776fc8) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

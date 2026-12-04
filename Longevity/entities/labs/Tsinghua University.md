@@ -18,9 +18,11 @@
 - ← [Nature Will (自然意志)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) · 合作 / 联合研发 · HandsOn Newton + Wuji Hand 2 Dataset · joint\_research [2026-10-19..至今]（rule_verified/verified）
 - ← [丁宁 (Ning Ding)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) · 任职 / 隶属 [2025-04-29..至今]（rule_verified/verified）
 - ← Tsinghua C3I Lab · 任职 / 隶属 · laboratory（rule_verified/verified）
+- ← [朱军 (Jun Zhu)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E6%9C%B1%E5%86%9B%20%28Jun%20Zhu%29.md) · 任职 / 隶属 · Professor, Dept. of Computer Science / Institute for AI（rule_verified/verified）
 - ← 李昊展 (Haozhan Li) · 任职 / 隶属 [2025-09-11..至今]（rule_verified/verified）
 - ← [Ziming Liu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Ziming%20Liu.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Junsheng Zhou（周俊昇）](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Junsheng%20Zhou%EF%BC%88%E5%91%A8%E4%BF%8A%E6%98%87%EF%BC%89.md) · 任职 / 隶属 · PhD, School of Software（rule_verified/verified）
+- ← [ShengShu Technology (GensPI)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/ShengShu%20Technology%20%28GensPI%29.md) · 分拆 / 衍生自（rule_verified/verified）
 - ← [Galbot (银河通用)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
 - → [Shanghai AI Lab (上海人工智能实验室)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) · 合作 / 联合研发 [2025-09-11..至今]（rule_verified/verified）
 

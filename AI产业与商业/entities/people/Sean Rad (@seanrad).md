@@ -37,6 +37,8 @@
 
 - From Swipe to Scale: How Tinder Became #1（Andreessen Horowitz (a16z)）· [原站](https://a16z.com/podcast/how-tinder-became-1/) · [本地原件](../../../../raw/322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3) · 版本 `digest-material-322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3@1`
   > In 1995, just 2% of couples met online. Today, that number has surged to over 50%, making online dating the top way couples connect. — 原文提取
+- Replay: From Swipe to Scale: How Tinder Became #1 (2024)（The a16z Show (a16z Podcast)）· [原站](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) · [本地原件](../../../../raw/134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341) · 版本 `digest-material-134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341@1`
+  > How do you build a network product when it only works if everyone around you is already using it? — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

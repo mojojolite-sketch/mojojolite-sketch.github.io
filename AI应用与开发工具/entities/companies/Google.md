@@ -3,11 +3,12 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发者文档 Google AI Studio 开发平台 Google Antigravity Agent 开发平台 Google Developers Blog 官方博客 Google Colab 官方开源组织 (googlecolab) googleworkspace GitHub 组织（gws 社区非官方支持项目） Google 官方发布与产品进展信源 Google 官方开源组织账号 EGM 官网
+- 核心定位与说明：Google 官方开源组织账号 EGM 官网 Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发者文档 Google AI Studio 开发平台 Google Antigravity Agent 开发平台 Google Developers Blog 官方博客 Google Colab 官方开源组织 (googlecolab) googleworkspace GitHub 组织（gws 社区非官方支持项目） Google 官方发布与产品进展信源
 - 关联账号与官方入口：
+  - GitHub（Google）：[账号主页](https://github.com/google) · 登记对象 `digest-publisher-4e5784bed573de92163fbf51` — Google 官方开源组织账号
   - GitHub（Google）：[账号主页](https://github.com/googlecolab) · 登记对象 `digest-publisher-c5ef125b7f4fc4cfb80a3d87` — Google Colab 官方开源组织 (googlecolab)
   - GitHub（Google）：[账号主页](https://github.com/googleworkspace) · 登记对象 `digest-publisher-f26f40ab7f18632eb973e66c` — googleworkspace GitHub 组织（gws 社区非官方支持项目）
-  - GitHub（Google）：[账号主页](https://github.com/google) · 登记对象 `digest-publisher-4e5784bed573de92163fbf51` — Google 官方开源组织账号
+  - Official Site（Google）：[机构／作者主页](https://egm.dev/) · 登记对象 `digest-publisher-558393f159d1b8bf4d4a2def` — EGM 官网
   - Official Site（Google）：[机构／作者主页](https://one.google.com/) · 登记对象 `digest-publisher-0d05d24a240b733648217897` — Google One 订阅服务入口
   - Official Site（Google）：[机构／作者主页](https://support.google.com/) · 登记对象 `digest-publisher-e4e11d9eabfcd8bab3799eaa` — Google Help Center 官方帮助支持站
   - Official Site（Google）：[机构／作者主页](https://developers.google.com/) · 登记对象 `digest-publisher-af7aa76e9c155f2a183de5dc` — Google Workspace CLI 官方开发者文档
@@ -15,7 +16,6 @@
   - Official Site（Google）：[机构／作者主页](https://antigravity.google/) · 登记对象 `digest-publisher-c34584c32a12aaceabbc1e9e` — Google Antigravity Agent 开发平台
   - Official Site（Google）：[机构／作者主页](https://developers.googleblog.com/) · 登记对象 `digest-publisher-feb3b72c7f4e77ba9d76d384` — Google Developers Blog 官方博客
   - Official Site（Google）：[机构／作者主页](https://blog.google/) · 登记对象 `digest-publisher-c22d547dd76a13ae5be5da4e` — Google 官方发布与产品进展信源
-  - Official Site（Google）：[机构／作者主页](https://egm.dev/) · 登记对象 `digest-publisher-558393f159d1b8bf4d4a2def` — EGM 官网
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

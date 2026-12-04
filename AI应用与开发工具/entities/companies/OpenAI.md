@@ -27,6 +27,7 @@
 - ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
 - ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 供应 / 服务（rule_verified/verified）
 - ← [Baseten](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
+- ← [姜旭 (Roger Jiang)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) · 任职 / 隶属 · Researcher (InstructGPT / ChatGPT / GPT-4 Contributor)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Ashoka Rajendra · 任职 / 隶属 [2026-10-20..至今]（rule_verified/verified）
 - ← [NBER (National Bureau of Economic Research)](../labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) · 企业组织边界实证研究 (w34834)（human_certified/pending）
 - ← Elliott Mokski (OpenAI Economic Research) · 任职 / 隶属（decision1_verified/verified）
@@ -81,7 +82,6 @@
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
-- `unverified_claim`：实体关系入库跳过 (NBER (National Bureau of Economic Research) --partners\_with--\> OpenAI)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
 - `pending_verification`：OpenAI 自述硬件团队自 2 月起 token 用量增长 23 倍（10 月 1–22 日中位数达 212M tokens/人/日）、BenchCAD 2.0 得分（0.875 vs 0.594）、「newer internal model」具体代号与对数纵轴相对成本比例，以及与 Chip Ganassi Racing、Mazda 的研发效率提升量化指标均未公开基准测试集或第三方审计报告。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
 - `pending_verification`：触发 PDF 中包含硬件团队 Codex 日均用量柱状图与 Mazda 车头气流仿真可视化图像，本次文本核查已核对正文、引语及图注标签，未取得原始仿真 CFD 网格参数与历史月份逐日原始数据表。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
 

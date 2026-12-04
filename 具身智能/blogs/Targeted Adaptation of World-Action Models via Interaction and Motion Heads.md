@@ -77,7 +77,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 一手材料：
 
-- Targeted Adaptation of World-Action Models via Interaction and Motion Heads (arXiv PDF Full Text) · UC Berkeley BAIR · U of T · USC · MIT · [原站](https://arxiv.org/pdf/2611.33963v1) · [主体档案：MIT CSAIL](../entities/labs/MIT%20CSAIL.md) / [主体档案：Trevor Darrell](../entities/people/Trevor%20Darrell.md) / [主体档案：BAIR (Berkeley AI Research)](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · [本地原件](../../../raw/73c4efcc1b2fa25bb4bbe9363d4f0a6f4d5425bc16aa18d8e19400882171e208)
+- Targeted Adaptation of World-Action Models via Interaction and Motion Heads (arXiv PDF Full Text) · UC Berkeley BAIR · U of T · USC · MIT · [原站](https://arxiv.org/pdf/2611.33963v1) · [主体档案：BAIR (Berkeley AI Research)](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) / [主体档案：MIT CSAIL](../entities/labs/MIT%20CSAIL.md) / [主体档案：University of Southern California](../entities/labs/University%20of%20Southern%20California.md) · [本地原件](../../../raw/73c4efcc1b2fa25bb4bbe9363d4f0a6f4d5425bc16aa18d8e19400882171e208)
   材料版本 `digest-material-73c4efcc1b2fa25bb4bbe9363d4f0a6f4d5425bc16aa18d8e19400882171e208@1`；获取方式 `notebooklm_indexed_text`。
   > World-Action Models (WAMs) are a promising new paradigm of robot manipulation policies that jointly generate future video and actions. — 原文提取
   > Successful manipulation requires both identifying where to interact and modeling how the robot and objects move. — 原文提取

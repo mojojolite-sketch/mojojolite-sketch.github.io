@@ -67,7 +67,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 一手材料：
 
-- Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations · CMU (Jason Jingzhou Liu, Tony Tao, Deepak Pathak, Ruslan Salakhutdinov) · [原站](https://arxiv.org/abs/2611.03647) · [主体档案：Carnegie Mellon University (CMU)](../entities/labs/Carnegie%20Mellon%20University%20%28CMU%29.md) / [主体档案：Jason Jingzhou Liu](../entities/people/Jason%20Jingzhou%20Liu.md) / [主体档案：Tony Tao](../entities/people/Tony%20Tao.md) · [本地原件](../../../raw/4d69cb9cdff3f2c0c103dda14de565be8b914eb974180845c32d47fc019aa636)
+- Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations · CMU (Jason Jingzhou Liu, Tony Tao, Deepak Pathak, Ruslan Salakhutdinov) · [原站](https://arxiv.org/abs/2611.03647) · [主体档案：Carnegie Mellon University (CMU)](../entities/labs/Carnegie%20Mellon%20University%20%28CMU%29.md) / [主体档案：Deepak Pathak](../entities/people/Deepak%20Pathak.md) / [主体档案：Jason Jingzhou Liu](../entities/people/Jason%20Jingzhou%20Liu.md) · [本地原件](../../../raw/4d69cb9cdff3f2c0c103dda14de565be8b914eb974180845c32d47fc019aa636)
   材料版本 `digest-material-4d69cb9cdff3f2c0c103dda14de565be8b914eb974180845c32d47fc019aa636@1`；获取方式 `web_search_verified_primary`。
   > 2. Three Core Algorithmic Modules: - Environment-Aware Retargeting (EAR): Combines offline 3D scene geometry reconstructed from human-worn depth/camera recordings with demonstrated human head and gripper trajectories. — 原文提取
 

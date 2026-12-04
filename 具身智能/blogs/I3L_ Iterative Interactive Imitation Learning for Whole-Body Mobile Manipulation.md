@@ -77,7 +77,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 一手材料：
 
-- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text) · Stanford University · Northwestern · Lambda · [原站](https://arxiv.org/pdf/2610.17748v2) · [主体档案：Stanford University](../entities/labs/Stanford%20University.md) / [主体档案：李飞飞 (Fei-Fei Li)](../entities/people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) / [主体档案：Yunfan Jiang](../entities/people/Yunfan%20Jiang.md) · [本地原件](../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046)
+- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text) · Stanford University · Northwestern · Lambda · [原站](https://arxiv.org/pdf/2610.17748v2) · [主体档案：Lambda Inc.](../entities/companies/Lambda%20Inc..md) / [主体档案：Northwestern University](../entities/labs/Northwestern%20University.md) / [主体档案：Stanford University](../entities/labs/Stanford%20University.md) · [本地原件](../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046)
   材料版本 `digest-material-8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046@1`；获取方式 `notebooklm_indexed_text`。
   > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
   > Policies trained offline from teleoperated demonstrations can degrade outside their training distribution. — 原文提取

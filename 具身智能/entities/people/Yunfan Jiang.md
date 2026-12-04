@@ -47,7 +47,7 @@
 
 关联一手材料：
 
-- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text)（Stanford University · Northwestern · Lambda）· [原站](https://arxiv.org/pdf/2610.17748v2) · [本地原件](../../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046) · 版本 `digest-material-8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046@1`
+- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text) · Stanford University · Northwestern（Lambda）· [原站](https://arxiv.org/pdf/2610.17748v2) · [本地原件](../../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046) · 版本 `digest-material-8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046@1`
   > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
 
 

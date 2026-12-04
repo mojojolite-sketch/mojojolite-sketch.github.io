@@ -109,7 +109,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
   材料版本 `digest-material-5bb4acb9a535740d6000c72421a06dd936abcddfd8290398528bf4b5f826f8ff@1`；获取方式 `http_full_text`。
   > URL: https://arxiv.org/abs/2410.00425  \[2410.00425\] ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search — 原文提取
   > python/pytorch overhead in the system, simulation on the GPU, and the use of the SAPIEN parallel rendering system. Tasks that used to take hours to train can now take minutes. We further provide the most comprehensive range of — 原文提取
-- Haozhi Qi's Homepage · Haozhi Qi · [原站](https://haozhi.io/) · [主体档案：Haozhi Qi](../entities/people/Haozhi%20Qi.md) / [主体档案：Amazon FAR](../entities/labs/Amazon%20FAR.md) · [本地原件](../../../raw/6d55e7d762ea4f9ed665e43021ab14f1638bf2d7b86e98e1727af3375801114a)
+- Haozhi Qi's Homepage · Haozhi Qi · [原站](https://haozhi.io/) · [主体档案：Amazon FAR](../entities/labs/Amazon%20FAR.md) / [主体档案：Haozhi Qi](../entities/people/Haozhi%20Qi.md) · [本地原件](../../../raw/6d55e7d762ea4f9ed665e43021ab14f1638bf2d7b86e98e1727af3375801114a)
   材料版本 `digest-material-6d55e7d762ea4f9ed665e43021ab14f1638bf2d7b86e98e1727af3375801114a@1`；获取方式 `http_full_text`。
   > Haozhi Qi's Homepage Haozhi Qi Email: haozhi AT uchicago.edu CV & Google Scholar & GitHub & Twitter I am a Member of Technical Staff at Amazon Frontier AI & Robotics (FAR) and an incoming Assistant Professor in the Computer Science Department at the University of Chicago. — 原文提取
 - Yunzhu Li's Homepage (Columbia RoboPIL / World Labs) · Yunzhu Li · [原站](https://yunzhuli.github.io/) · [主体档案：Yunzhu Li](../entities/people/Yunzhu%20Li.md) · [本地原件](../../../raw/0198600d9e701b407663ce33ea0af23922cc99992e66db15a59367e290f0b262)
@@ -123,13 +123,5 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 - `unavailable`：YouTube 一手圆桌录像（MGs3DC7nwNM）未能直接提取英文字幕逐字稿，本篇中文对谈细节依托 SourceMind 编译整理稿，并与 Origami Robotics 官方博客及嘉宾论文交叉核验；此外主持人 2 在录像片段外未通过公开文字页面独立确认全名。 [线索](https://www.youtube.com/watch?v=MGs3DC7nwNM)
 - `not_disclosed`：Origami Robotics 官方页面与圆桌未公开披露 Flow 五指机械手的整手重量、单指反射惯量实测克数、最大持续握持负载及量产单台售价，亦未披露 S1 手套在工厂试点的有效数据良率与客户采购金额。 [线索](https://www.origami-robotics.com/flow)
 - `pending_verification`：圆桌口述提及的 100 Days of Hands 仅约 4% 可用比例、市面高端机械手 90—870 克等效惯量区间及 Physical Intelligence API 候补与合作伙伴数据交换条款，具体实验边界与商业条款仍待对照完整英文原声与官方 API 文档进一步核验。 [线索](https://arxiv.org/html/2606.19333v1)
-- `unverified_claim`：实体关系入库跳过 (Quanting Xie (Daniel Xie) --founded--\> Origami Robotics)：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）
-- `unverified_claim`：实体关系入库跳过 (Origami Robotics --produces--\> Origami S1)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
-- `unverified_claim`：实体关系入库跳过 (Origami Robotics --produces--\> Origami Flow)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
-- `unverified_claim`：实体关系入库跳过 (Haozhi Qi --affiliated\_with--\> Amazon FAR)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Yunzhu Li --affiliated\_with--\> World Labs)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Stone Tao --affiliated\_with--\> Physical Intelligence)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Mahi Shafiullah --affiliated\_with--\> BAIR (Berkeley AI Research))：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Mahi Shafiullah --affiliated\_with--\> Amazon FAR)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
 
 [返回赛道总览](../赛道总览.md#digest-8630ed8d34d50e5d) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

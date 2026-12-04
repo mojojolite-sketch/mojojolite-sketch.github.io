@@ -101,7 +101,5 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 来源缺口：
 
 - `pending_verification`：129,514 段动作（BONES-SEED 264.56 小时）上对比 SONIC 的 0 失败（vs 179 失败）测试均为两者的训练集动作且锁定了确定性仿真环境（摩擦 1.0、无观测噪声与域随机化），仅证明动作库记忆覆盖能力而非未见动作泛化能力；另官方尚未开放可复现的完整训练代码仓与多随机种子真机连续稳定性日志。 [线索](https://arxiv.org/abs/2610.28480)
-- `unverified_claim`：实体关系入库跳过 (Qiayuan Liao --affiliated\_with--\> BAIR)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (BAIR --produces--\> SuperMimic)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
 
 [返回赛道总览](../赛道总览.md#digest-86303046c579baa2) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

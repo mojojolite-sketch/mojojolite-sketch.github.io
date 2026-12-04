@@ -73,7 +73,7 @@ topic_confidence: 0.6423
 
 一手材料：
 
-- OpenAI acquires Orchestra Bio (2026-10-20) · OpenAI · [原站](https://openai.com/index/openai-to-acquire-orchestra-bio/) · [主体档案：OpenAI](../entities/companies/OpenAI.md) / [主体档案：@OpenAI (X)](../entities/companies/%40OpenAI%20%28X%29.md) · [本地原件](../../../raw/8b4afae78623f2e379528d7a7ca55bb68feb31a6a29cc0d3349512e2ba46d52d)
+- OpenAI acquires Orchestra Bio (2026-10-20) · OpenAI · [原站](https://openai.com/index/openai-to-acquire-orchestra-bio/) · [主体档案：@OpenAI (X)](../entities/companies/%40OpenAI%20%28X%29.md) / [主体档案：OpenAI](../entities/companies/OpenAI.md) · [本地原件](../../../raw/8b4afae78623f2e379528d7a7ca55bb68feb31a6a29cc0d3349512e2ba46d52d)
   材料版本 `digest-material-8b4afae78623f2e379528d7a7ca55bb68feb31a6a29cc0d3349512e2ba46d52d@1`；获取方式 `http_full_text`。
   > AI-powered drug development platform accelerates progress toward new treatments. — 原文提取
   > OpenAI has acquired Orchestra Bio⁠(opens in a new window), a platform that helps biopharma teams coordinate the complex process of drug development. — 原文提取
@@ -93,7 +93,7 @@ topic_confidence: 0.6423
   材料版本 `digest-material-55d55259cce5fbb69129a162c0e68e83d69570aad96b7e174d16fe79615aa7e2@1`；获取方式 `http_full_text`。
   > In an NEJM AI study, experts used an OpenAI reasoning model to reanalyze 376 previously unsolved cases and surface leads for 18 diagnoses. — 原文提取
   > Even with genomic sequencing, many people with rare diseases never receive a clear genetic diagnosis. Roughly half remain undiagnosed after extensive testing and specialist review. — 原文提取
-- Why OpenAI Acquired a Biotech Startup · The a16z Show (a16z Podcast) · [原站](https://www.youtube.com/watch?v=RwYz8XhZiu0) · [主体档案：@ashokaraj\_ (X)](../entities/people/%40ashokaraj_%20%28X%29.md) / [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：@JayRughani (X)](../entities/companies/%40JayRughani%20%28X%29.md) · [本地原件](../../../raw/bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70)
+- Why OpenAI Acquired a Biotech Startup · The a16z Show (a16z Podcast) · [原站](https://www.youtube.com/watch?v=RwYz8XhZiu0) · [主体档案：@JayRughani (X)](../entities/companies/%40JayRughani%20%28X%29.md) / [主体档案：@JorgeCondeBio (X)](../entities/companies/%40JorgeCondeBio%20%28X%29.md) / [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70)
   材料版本 `digest-material-bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70@1`；获取方式 `tg_approved_rss_full_text`。
   > What happens when scientists are no longer limited by human attention? — 原文提取
   > They trace OpenAI’s life sciences work from scientific reasoning to the acquisition of Orchestra Bio, and how agents could search biological data, manage clinical trials, and navigate regulatory and manufacturing workflows. — 原文提取

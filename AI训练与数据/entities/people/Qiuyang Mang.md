@@ -19,7 +19,7 @@
 
 关联一手材料：
 
-- FrontierCS 2: A Benchmark for Computer Science R&D (arXiv:2610.29932)（arXiv · UC Berkeley / Princeton (Qiuyang Mang et al.)）· [原站](https://arxiv.org/abs/2610.29932) · [本地原件](../../../../raw/d75f426cf22c7828c98a4322d676862da826e621204231a9690befff80209eac) · 版本 `digest-material-d75f426cf22c7828c98a4322d676862da826e621204231a9690befff80209eac@1`
+- FrontierCS 2: A Benchmark for Computer Science R&D (arXiv:2610.29932) · arXiv（UC Berkeley / Princeton (Qiuyang Mang et al.)）· [原站](https://arxiv.org/abs/2610.29932) · [本地原件](../../../../raw/d75f426cf22c7828c98a4322d676862da826e621204231a9690befff80209eac) · 版本 `digest-material-d75f426cf22c7828c98a4322d676862da826e621204231a9690befff80209eac@1`
   > Can LLM agents make contributions to frontier computer science R&D? We introduce FrontierCS 2, a benchmark of 48 open-ended tasks. We take a paper and the code its authors released and delete the paper's contribution. — 原文提取
 
 

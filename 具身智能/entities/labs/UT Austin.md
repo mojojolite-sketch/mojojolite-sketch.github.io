@@ -32,9 +32,9 @@
 
 关联一手材料：
 
-- SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (arXiv:2611.41502v1)（UT Austin · NVIDIA）· [原站](https://arxiv.org/abs/2611.41502v1) · [本地原件](../../../../raw/921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5) · 版本 `digest-material-921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5@2`
+- SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (arXiv:2611.41502v1) · UT Austin（NVIDIA）· [原站](https://arxiv.org/abs/2611.41502v1) · [本地原件](../../../../raw/921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5) · 版本 `digest-material-921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5@2`
   > for Sim-to-Real Policy LearningThanks: \*Equal contribution. †Equal advising. — 原文提取
-- SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (Project Page)（UT Austin · NVIDIA (SimScale Team)）· [原站](https://simscale-agentic.github.io/) · [本地原件](../../../../raw/66fd62c9f51c628f3f29e1b1d7e9339380a54d1bc8083d84ee6c9df487f1e6cb) · 版本 `digest-material-66fd62c9f51c628f3f29e1b1d7e9339380a54d1bc8083d84ee6c9df487f1e6cb@2`
+- SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (Project Page) · UT Austin（NVIDIA (SimScale Team)）· [原站](https://simscale-agentic.github.io/) · [本地原件](../../../../raw/66fd62c9f51c628f3f29e1b1d7e9339380a54d1bc8083d84ee6c9df487f1e6cb) · 版本 `digest-material-66fd62c9f51c628f3f29e1b1d7e9339380a54d1bc8083d84ee6c9df487f1e6cb@2`
   > SimScale scales up simulation data across diverse and physically plausible assets from only one human demonstration per task. — 原文提取
 
 

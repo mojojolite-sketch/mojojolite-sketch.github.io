@@ -102,7 +102,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 一手材料：
 
-- The State of Robotics Data In 2027 · Sam Padilla · By Crux · [原站](https://x.com/theSamPadilla/status/2119497107446878510) · [主体档案：Sam Padilla (@theSamPadilla)](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md) / [主体档案：By Crux](../entities/companies/By%20Crux.md) / [主体档案：Eidon AI](../entities/companies/Eidon%20AI.md) · [本地原件](../../../raw/c1a1f9ee9130812018fc4f5a3137209517f3dfdc4e7d51d0a751300a7892adb3)
+- The State of Robotics Data In 2027 · Sam Padilla · By Crux · [原站](https://x.com/theSamPadilla/status/2119497107446878510) · [主体档案：By Crux](../entities/companies/By%20Crux.md) / [主体档案：Eidon AI](../entities/companies/Eidon%20AI.md) / [主体档案：Sam Padilla (@theSamPadilla)](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md) · [本地原件](../../../raw/c1a1f9ee9130812018fc4f5a3137209517f3dfdc4e7d51d0a751300a7892adb3)
   材料版本 `digest-material-c1a1f9ee9130812018fc4f5a3137209517f3dfdc4e7d51d0a751300a7892adb3@2`；获取方式 `x_article_full_text`。
   > I had 180 meetings in the last 46 days. Since posting my @Eidon\_AI post-mortem, I have spoken with dozens of investors, researchers, and founders across robotics. And since posting @ByCrux's intro form, we vetted 47 data producers and collected their detailed data specs. — 原文提取
   > The value of one hour of robotics data varies based on five primary factors: Modality, Geos, Environment, Exclusivity, and Annotations. — 原文提取

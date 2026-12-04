@@ -25,6 +25,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [Replay: From Swipe to Scale: How Tinder Became #1 (2024)](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)
+
+2026-11-27 · 来源：The a16z Show (a16z Podcast) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md) · [微信原件](../../../../raw/134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341) · 固定版本 `digest-material-134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341@1`
+
+> How do you build a network product when it only works if everyone around you is already using it?
+
+> Sean joins a16z General Partner Andrew Chen to unpack Tinder’s early product decisions, why the team avoided mass marketing in favor of building density on college campuses, and how the swipe experience grew out of designing specifically for mobile.
+
+关联一手材料：
+
+- Replay: From Swipe to Scale: How Tinder Became #1 (2024)（The a16z Show (a16z Podcast)）· [原站](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) · [本地原件](../../../../raw/134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341) · 版本 `digest-material-134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341@1`
+  > How do you build a network product when it only works if everyone around you is already using it? — 原文提取
+
 ### [REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)
 
 2026-11-24 · 来源：The a16z Show (a16z Podcast) · 状态：有来源缺口
@@ -60,8 +75,10 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：Simplecast RSS（27m02s MP3 音频流）与 a16z.com 原版首播页（2024-10-03）均未公开文字逐字稿，且官方 YouTube 视频页（watch?v=h8oKT7o6vC4）受反机器人登录校验拦截，当前仅可核验官方节目摘要、元数据及首播背景统计，音频内未见于文字的口述案例不可验证。 [线索](https://a16z.com/podcast/how-tinder-became-1/)（关联：[《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)）
 - `unavailable`：Simplecast 2026-11-24 REPLAY 页面仅提供 RSS 摘要与 31m21s 音频流（Hosted by Simplecast / AdsWizz），未附完整未删节逐字稿；本工作台已穿透至 a16z.com 2024-10-22 首播页获取官方精编实录（注明 condensed and edited for readability and clarity），未公开的删节口语片段仍属不可得。 [线索](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)（关联：[《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)）
 - `unavailable`：Simplecast 2026-11-22 REPLAY 页面（47m54s 音频，Hosted by Simplecast / AdsWizz）与 a16z.com 2018-12-24 首播原页（46m16s 音频）均仅公开节目摘要与音频流，未发布官方英文逐字稿；文中细节经第三方英文索引选段（OnTape）与中文机器转写笔记（Aftercasting，存在个别 ASR 年份/单位误差）交叉提取，节目口述提及但未附原始引文表的 Google 搜索框实验对照数据及 1999 年唱片业/宠物电商分项统计尚无法直接核验原文出处。 [线索](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt)（关联：[《Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)）
 
+- [《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)：已从 Andreessen Horowitz (a16z) 官网首播节目页（2024-10-03，Speedrun 栏目，Andrew Chen 对谈 Tinder 创始人 Sean Rad）与 Simplecast 重播 RSS 渠道完成一手核验。两处官方文本均仅包含节目介绍与历史渗透背景（线上婚恋占比自 1995 年 2% 升至 \>50%），未附带 27m02s 音频逐字稿，且 YouTube 同源视频（watch?v=h8oKT7o6vC4）受登录验证拦截；相关文字逐字稿缺口已登记为 unavailable，未做音频之外的细节脑补。
 - [《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)：已从 a16z 官网原版节目页穿透取回 2024-10-22 首播精编全文实录（In the Vault: The Story of Apple Pay with Jennifer Bailey，41,672 字符），并对照 Apple Newsroom 十周年官方数据（78 个市场、11,000+ 银行与卡网合作伙伴）完成多维口径核验及补全两份上游信源的 publisher\_accounts；Simplecast 重播页仅含 RSS 摘要与 31m21s 音频，未公开逐字未删节版本已在 gaps 如实登记。
 - [《Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)：已查重确认 work/views/AI产业与商业/blogs/ 仅存本条目既有日推占位稿；穿透核验 Simplecast 2026-11-22 REPLAY（Ep 1267，47m54s）、2022-03-10 重播（Ep 649，47m01s）及 a16z.com 2018-12-24 原期首播页（Ep 421，46m16s）。因 Simplecast 与 a16z 官网均未附官方英文逐字稿，gaps 如实保留 unavailable；另结合第三方英文索引选段（OnTape）与中文机器转写笔记（Aftercasting，标明非官方且存在 ASR 偏差）提取全部机制与时间线，围绕 T1–T3 锚点与库内同赛道主体完成跨周期商业控制点对照。

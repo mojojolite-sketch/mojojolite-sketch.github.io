@@ -28,7 +28,7 @@
 
 关联一手材料：
 
-- Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations (Technical Report)（Tencent Robotics X · 福田实验室 · 腾讯混元团队）· [原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · [本地原件](../../../../raw/29132c0cdc479d693dc143051bd440999c30cd1b070428e5e1672a1b02d83844) · 版本 `digest-material-29132c0cdc479d693dc143051bd440999c30cd1b070428e5e1672a1b02d83844@1`
+- Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations (Technical Report) · Tencent Robotics X · 福田实验室（腾讯混元团队）· [原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · [本地原件](../../../../raw/29132c0cdc479d693dc143051bd440999c30cd1b070428e5e1672a1b02d83844) · 版本 `digest-material-29132c0cdc479d693dc143051bd440999c30cd1b070428e5e1672a1b02d83844@1`
   > --- PAGE 2 --- Event Trigger Perception-Action Always-On ≥ 15 Hz Perception Action Prediction Execution Reflex Trigger ≥ 100 Hz Human / Agent Collaboration Locomotion, Manipulation & Dialogue Extrinsic / Intrinsic Goals Cognition ● On-Demand Cognition-Sys2 Cognition-Sys1 Low-level Control Router User Input Multimodal Observations Fig. — 原文提取
 - Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档（Tencent Robotics X · 福田实验室 · 腾讯混元团队）· [原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [本地原件](../../../../raw/2722da001a460518d6805a09cc7ab9bebc78235aee096c0d1020ce87fe0da6a0) · 版本 `digest-material-2722da001a460518d6805a09cc7ab9bebc78235aee096c0d1020ce87fe0da6a0@1`
   > \<!-- TODO(release): the arXiv and project page badges once they are published. — 原文提取

@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 8 | 5 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 26 | 24 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 27 | 24 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 4 | 2 | 2 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 4 | 2 | 2 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -24,6 +24,7 @@
 | insitro | [Substack](https://deepphenotype.substack.com/) | [查看档案](companies/insitro.md) |
 | insitro | [Official Website](https://www.insitro.com/) | [查看档案](companies/insitro.md) |
 | insitro | [Official Website](https://www.insitro.com/publications-press/) | [查看档案](companies/insitro.md) |
+| International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
 
 <a id="people"></a>
@@ -33,7 +34,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| @ashokaraj\_ (X) | [X](https://x.com/ashokaraj_) | [Orchestra Bio is joining OpenAI (Official Hom…](https://orchestra.bio/) +1 | 1 | 2 | 3 | — | [查看档案](people/%40ashokaraj_%20%28X%29.md) |
+| @ashokaraj\_ (X) | [X](https://x.com/ashokaraj_) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +1 | 1 | 2 | 3 | — | [查看档案](people/%40ashokaraj_%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) | 1 | 1 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Connor W. Coley | [MIT课题组主页](https://coley.mit.edu/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学工程系与电气工程及计算机科学系副教授，开源逆合成路线规划与反应条件预测系统ASKCOS核心开发者。 | [查看档案](people/Connor%20W.%20Coley.md) |
 | Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) | 1 | 1 | 3 | insitro 创始人兼 CEO | [查看档案](people/Daphne%20Koller.md) |
@@ -61,6 +62,7 @@
 | GRAIL | [公司官网](https://grail.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +1 | 2 | 2 | 2 | — | [查看档案](companies/GRAIL.md) |
 | Guardant Health | [公司官网](https://guardanthealth.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +1 | 2 | 2 | 3 | 美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1… | [查看档案](companies/Guardant%20Health.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/)、[Official Website](https://www.insitro.com/)、[Official Website](https://www.insitro.com/publications-press/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) +5 | 1 | 6 | 3 | insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单 | [查看档案](companies/insitro.md) |
+| International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [A pooled Cell Painting CRISPR screening platf…](https://www.nature.com/articles/s41467-025-66778-6) +1 | 1 | 2 | 3 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | Lila Sciences | [公司官网](https://www.lila.ai/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | Flagship Pioneering于2025年推出的科学超级智能与自主实验室公司，累计完成2亿美元种子轮及3.5亿美元A轮融资（估值超1… | [查看档案](companies/Lila%20Sciences.md) |
 | Natera | [公司官网](https://www.natera.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +3 | 4 | 4 | 5 | — | [查看档案](companies/Natera.md) |
 | Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [Artificial intelligence in drug discovery — w…](https://www.nature.com/articles/s41573-026-01496-2) | 1 | 1 | 3 | 药学综述同行评审期刊 | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
@@ -101,4 +103,4 @@
 | 浙江大学 / 浙大杭州国际科创中心 | [高校官网](https://www.zju.edu.cn/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 浙江大学化学工程与生物工程学院及浙江大学杭州国际科创中心生物与分子智造研究院，为肽为生物底层DAN连接子专利（CN202410573195.… | [查看档案](labs/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6%20_%20%E6%B5%99%E5%A4%A7%E6%9D%AD%E5%B7%9E%E5%9B%BD%E9%99%85%E7%A7%91%E5%88%9B%E4%B8%AD%E5%BF%83.md) |
 
 
-待补账号入口：Recursion Pharmaceuticals (SEC 10-Q)、SEC EDGAR (Natera)。
+待补账号入口：SEC EDGAR (Natera)。

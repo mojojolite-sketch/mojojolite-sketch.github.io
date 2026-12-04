@@ -9,6 +9,17 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [@BowTiedPhys (BowTiedPhys)："You need 8 hrs" was reductionist sleep advice](../../blogs/%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md)
+
+2026-11-22 · 来源：PLOS Medicine · Capital Medical University · Peking University · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md) · [微信原件](../../../../raw/0bb3ff52c49f5e41a45bc7ad61c76993e3f891713e4398d87dff491ce834944e) · 固定版本 `digest-material-0bb3ff52c49f5e41a45bc7ad61c76993e3f891713e4398d87dff491ce834944e@1`
+
+关联一手材料：
+
+- Accelerometer-derived real-world sleep stages and risk of incident diseases: A UK Biobank cohort study and phenome-wide association analysis (PLOS Medicine 2026)（PLOS Medicine）· [原站](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) · [本地原件](../../../../raw/78f93d9a43536f3cc1a212d24407bd5314a517ecb55cbc67371b3c1948fd0646) · 版本 `digest-material-78f93d9a43536f3cc1a212d24407bd5314a517ecb55cbc67371b3c1948fd0646@1`
+  > ## 1. Introduction Sleep is a fundamental human behavior that plays a critical role in overall health and wellbeing. — 原文提取
+
 ### [WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)
 
 2020-12-10 · 来源：PLOS ONE · J Appl Physiol · Sports Health · JMIR · 状态：有来源缺口
@@ -33,7 +44,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：PLOS Medicine 补充材料 S3–S13 附表（1,049 个 PheCODE X 表型完整明细及逐项置信区间）未单独解析入库，当前完整依据 PMC13585268 正文及 Table 1–3 核验数据。 [线索](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005213)（关联：[《@BowTiedPhys (BowTiedPhys)："You need 8 hrs" was reductionist sleep advice》](../../blogs/%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md)）
 - `not_disclosed`：WHOOP 免疫与健康队列普遍缺乏同步血液炎性因子（hs-CRP、IL-6、SAA1）或中和抗体滴度测定，自主神经与呼吸率偏移尚属外部生理代理信号，未直连细胞免疫通路。 [线索](https://pmc.ncbi.nlm.nih.gov/articles/PMC8816631/)（关联：[《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)）
 - `unavailable`：Grosicki et al. (AJP Heart Circ Physiol 2026, PMID 41309064) 期刊全文受 APS 付费墙限制，当前以 PubMed 摘要及 21,000+ 人次统计指标为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/41309064/)（关联：[《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)）
 
+- [《@BowTiedPhys (BowTiedPhys)："You need 8 hrs" was reductionist sleep advice》](../../blogs/%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md)：已完成 @BowTiedPhys 推文配图溯源与一手论文 Luo et al. (PLOS Medicine, 2026-09-17, PMC13585268) 全文抓取核验，并结合库内 WHOOP Sleep/Healthspan 临床验证档案完成横向对比。
 - [《WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列》](../../blogs/WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)：已提取并核验 WHOOP 团队 COVID-19 呼吸率预测（PLOS ONE 2020）、新冠疫苗免疫生理反应（J Appl Physiol 2022, N=69,619）、NCAA 女运动员早期检测（Sports Health 2024）、自由生活压力响应（PLOS ONE 2023）、母体早产 HRV（PLOS ONE 2024）、18.1 万人心理健康队列（JMIR 2025）、3.1 万人减重（Front Digit Health 2026）与雇主理赔/HRV-CV 研究全文或官方摘要。

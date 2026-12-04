@@ -104,7 +104,7 @@ DOAC 官方独立核查报告及本工作台归档的一手同行评审文献，
 
 一手材料：
 
-- Independent Research & Further Reading: Dr. Benjamin Bikman (DOAC Official Fact-Check Dossier, 202 References) · The Diary Of A CEO · [原站](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) · [主体档案：The Diary Of A CEO](../entities/labs/The%20Diary%20Of%20A%20CEO.md) / [主体档案：Steven Bartlett](../entities/people/Steven%20Bartlett.md) / [主体档案：FlightStory Studio](../entities/companies/FlightStory%20Studio.md) · [本地原件](../../../raw/f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29)
+- Independent Research & Further Reading: Dr. Benjamin Bikman (DOAC Official Fact-Check Dossier, 202 References) · The Diary Of A CEO · [原站](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) · [主体档案：FlightStory Studio](../entities/companies/FlightStory%20Studio.md) / [主体档案：The Diary Of A CEO](../entities/labs/The%20Diary%20Of%20A%20CEO.md) / [主体档案：Steven Bartlett](../entities/people/Steven%20Bartlett.md) · [本地原件](../../../raw/f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29)
   材料版本 `digest-material-f3a5be31fbfcab0cb3966cdf350de11d3f8f9178399c917d9b239af2e49ffd29@1`；获取方式 `http_full_text`。
   > Disclaimer 1: The literature presented here, directly (or as closely as possible), looks at statements made by the guest. — 原文提取
   > Insulin resistance and health problems “from things like Alzheimer's disease to heart disease to type two diabetes to liver failure, fatty liver disease, all of them are. Share a common metabolic core. — 原文提取
@@ -112,7 +112,7 @@ DOAC 官方独立核查报告及本工作台归档的一手同行评审文献，
   材料版本 `digest-material-f4855ad2b379b7079fd48a52a479da3ddf9ef5b2e83fe01ea91328c85b231688@1`；获取方式 `http_full_text`。
   > Dr Benjamin Bikman is a metabolic scientist and Professor of Cell Biology and Physiology. — 原文提取
   > In this conversation, Dr Benjamin and Steven discuss topics such as, the link between insulin and infertility, how to lose weight without counting calories, how ketosis can boost brain function, and the negative effects of Ozempic on bone density. — 原文提取
-- Ben Bikman, PhD | Metabolic Health, The Metabolic Classroom & Insulin IQ · Benjamin Bikman · [原站](https://benbikman.com/) · [主体档案：Benjamin Bikman](../entities/people/Benjamin%20Bikman.md) / [主体档案：Insulin IQ](../entities/companies/Insulin%20IQ.md) / [主体档案：Brigham Young University](../entities/labs/Brigham%20Young%20University.md) · [本地原件](../../../raw/9786b40f4c654e48a60037b03ebb9f5ef1231c1966964531ad4d36eb99c3d83a)
+- Ben Bikman, PhD | Metabolic Health, The Metabolic Classroom & Insulin IQ · Benjamin Bikman · [原站](https://benbikman.com/) · [主体档案：Insulin IQ](../entities/companies/Insulin%20IQ.md) / [主体档案：Brigham Young University](../entities/labs/Brigham%20Young%20University.md) / [主体档案：Benjamin Bikman](../entities/people/Benjamin%20Bikman.md) · [本地原件](../../../raw/9786b40f4c654e48a60037b03ebb9f5ef1231c1966964531ad4d36eb99c3d83a)
   材料版本 `digest-material-9786b40f4c654e48a60037b03ebb9f5ef1231c1966964531ad4d36eb99c3d83a@1`；获取方式 `http_full_text`。
   > My work explores how calories and hormones shape body weight, chronic disease, and overall well-being. I want to make this science simple and useful for you. — 原文提取
   > Subscribe in the way that fits you—wherever you are, there’s a place to start. — 原文提取

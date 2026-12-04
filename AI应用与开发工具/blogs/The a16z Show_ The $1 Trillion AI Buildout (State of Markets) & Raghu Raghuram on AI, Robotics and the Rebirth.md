@@ -62,7 +62,7 @@ topic_confidence: 0.722
 
 一手材料：
 
-- The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure · The a16z Show · [原站](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：David George](../entities/people/David%20George.md) / [主体档案：Sarah Wang](../entities/people/Sarah%20Wang.md) · [本地原件](../../../raw/5dbb686ebe140944572019bae8538695f919af7965132897419832c31ccefdd0)
+- The a16z Show: The \$1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure · The a16z Show · [原站](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：David George](../entities/people/David%20George.md) / [主体档案：Raghu Raghuram](../entities/people/Raghu%20Raghuram.md) · [本地原件](../../../raw/5dbb686ebe140944572019bae8538695f919af7965132897419832c31ccefdd0)
   材料版本 `digest-material-5dbb686ebe140944572019bae8538695f919af7965132897419832c31ccefdd0@1`；获取方式 `tg_approved_full_text`。
   > Important Disclosures This presentation is provided for informational purposes only. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. — 原文提取
   > © 2026 Andreessen Horowitz. All rights reserved worldwide. — 原文提取

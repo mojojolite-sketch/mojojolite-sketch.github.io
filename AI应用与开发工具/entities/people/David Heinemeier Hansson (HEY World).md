@@ -32,6 +32,8 @@
   > . We're not going to write the vast majority of code by hand any longer. Coding agents have gotten so good that it's simply not an economically viable enterprise going forward to have humans typing out lines of Ruby, Rust, or C++. — 原文提取
 - Promoting AI agents（DHH (HEY World)）· [原站](https://world.hey.com/dhh/promoting-ai-agents-3ee04945) · [本地原件](../../../../raw/14fa1bf36ff8e04d45ef3d0e618bfd57d5c24745cb1592e890ddcbc9eb17a185) · 版本 `digest-material-14fa1bf36ff8e04d45ef3d0e618bfd57d5c24745cb1592e890ddcbc9eb17a185@1`
   > At the end of last year, AI agents really came alive for me. Partly because the models got better, but more so because we gave them the tools to take their capacity beyond pure reasoning. — 原文提取
+- Basecamp becomes agent accessible（DHH (HEY World)）· [原站](https://world.hey.com/dhh/basecamp-becomes-agent-accessible-3ae6b949) · [本地原件](../../../../raw/cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266) · 版本 `digest-material-cb5bdb9c1b31b6ff80bdba8b7b5bf7d927f7cec826b5cc0e105a510721f95266@1`
+  > In the past 18 months, we've experimented with a ton of AI-infused features at 37signals. — 原文提取
 
 
 ## 2. 核心研究问题与待核查争议（Questions & Open Debates）

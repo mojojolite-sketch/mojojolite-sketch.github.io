@@ -62,9 +62,9 @@
 
 关联一手材料：
 
-- CUPID: Curating Data your Robot Loves with Influence Functions（Stanford University · Christopher Agia et al.）· [原站](https://arxiv.org/abs/2506.19121) · [本地原件](../../../../raw/722a23272eeea9aa2ff624e046266fad307e10861e5109903ba288671b560369) · 版本 `digest-material-722a23272eeea9aa2ff624e046266fad307e10861e5109903ba288671b560369@1`
+- CUPID: Curating Data your Robot Loves with Influence Functions · Stanford University（Christopher Agia et al.）· [原站](https://arxiv.org/abs/2506.19121) · [本地原件](../../../../raw/722a23272eeea9aa2ff624e046266fad307e10861e5109903ba288671b560369) · 版本 `digest-material-722a23272eeea9aa2ff624e046266fad307e10861e5109903ba288671b560369@1`
   > Abstract:In robot imitation learning, policy performance is tightly coupled with the quality and composition of the demonstration data. — 原文提取
-- Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning（Stanford University & Physical Intelligence · Chelsea Finn et al.）· [原站](https://arxiv.org/abs/2610.05882) · [本地原件](../../../../raw/a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5) · 版本 `digest-material-a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5@1`
+- Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning · Stanford University & Physical Intelligence（Chelsea Finn et al.）· [原站](https://arxiv.org/abs/2610.05882) · [本地原件](../../../../raw/a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5) · 版本 `digest-material-a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5@1`
   > Abstract:Learning from human demonstrations is a reliable way to teach robots new tasks, but the gains from each additional demonstration shrink as the policy improves. — 原文提取
 
 ### [Robot Policies：从 Imitation Learning 到 Token VLA](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)
@@ -113,7 +113,7 @@
 
 关联一手材料：
 
-- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text)（Stanford University · Northwestern · Lambda）· [原站](https://arxiv.org/pdf/2610.17748v2) · [本地原件](../../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046) · 版本 `digest-material-8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046@1`
+- I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation (arXiv PDF Full Text) · Stanford University · Northwestern（Lambda）· [原站](https://arxiv.org/pdf/2610.17748v2) · [本地原件](../../../../raw/8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046) · 版本 `digest-material-8c611137bc64600a8581b23a9c102c06ca4c6650b7aa6cc6fa5fb75d489a5046@1`
   > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
 
 ### [RT-H: Action Hierarchies Using Language](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)

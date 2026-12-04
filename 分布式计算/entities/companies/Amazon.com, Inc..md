@@ -41,6 +41,8 @@
 
 - Q3 Earnings: Andy Jassy on why demand for Amazon’s custom chips keeps growing（Amazon.com, Inc.）· [原站](https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings) · [本地原件](../../../../raw/856dc80250d20d83662d9032605df64aa74b41954097e4eb4ce15ca22b1c5f70) · 版本 `digest-material-856dc80250d20d83662d9032605df64aa74b41954097e4eb4ce15ca22b1c5f70@1`
   > Amazon’s chips business continues to grow triple-digit percentages year over year, and revenue commitments for Graviton and Trainium have each increased more than 20x year over year. — 原文提取
+- Amazon’s Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained (re:Invent 2026)（Amazon.com, Inc. (AWS re:Invent 2026)）· [原站](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) · [本地原件](../../../../raw/d9ece11dfa380fcdb3f07e5153cd0d52def42e19122c1033ec5c47982752de52) · 版本 `digest-material-d9ece11dfa380fcdb3f07e5153cd0d52def42e19122c1033ec5c47982752de52@1`
+  > New innovations build on more than a decade of chip design that powers everything from training AI models to running everyday cloud workloads. — 原文提取
 
 ### [AWS CEO Matt Garman 深度访谈（Sources）：5–10 年冲击万亿美元营收、每 14 秒装一卡、推理尚不足 1% 与形式化验证 Agent](../../blogs/AWS%20CEO%20Matt%20Garman%20%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%88Sources%EF%BC%89%EF%BC%9A5%E2%80%9310%20%E5%B9%B4%E5%86%B2%E5%87%BB%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E8%90%A5%E6%94%B6%E3%80%81%E6%AF%8F%2014%20%E7%A7%92%E8%A3%85%E4%B8%80%E5%8D%A1%E3%80%81%E6%8E%A8%E7%90%86%E5%B0%9A%E4%B8%8D%E8%B6%B3%201%25%20%E4%B8%8E%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%20Agent.md)
 

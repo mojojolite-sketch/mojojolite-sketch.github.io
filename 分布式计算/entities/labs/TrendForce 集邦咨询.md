@@ -41,6 +41,8 @@
 
 - TrendForce Press Release (2026-11-25): Changing CSP Demand Dynamics Weigh on 2027 DRAM & NAND Flash Revenue Forecasts (\$1.15T DRAM / \$419.3B NAND)（TrendForce 集邦咨询（官方新闻稿一手原文））· [原站](https://www.trendforce.com/presscenter/news/20261125-13321.html) · [本地原件](../../../../raw/c136ca6e92f01bedd7e9dc3bc9a2652d9f3bbd1b18b5c65f0e88fac9ca095fac) · 版本 `digest-material-c136ca6e92f01bedd7e9dc3bc9a2652d9f3bbd1b18b5c65f0e88fac9ca095fac@1`
   > TrendForce’s latest memory industry research indicates that Chinese CSPs have reduced their 2027 memory orders, putting downward pressure on the industry’s price outlook. — 原文提取
+- GF SECURITIES Lowers Forecast for DRAM Price Increases Next Year, but Remains Bullish on the Three Major Manufacturers（广发证券（GF Securities · Jeff Pu 蒲得宇，经智通/Longbridge 英文全文纪要））· [原站](https://longbridge.com/en/news/306912924) · [本地原件](../../../../raw/56d7f3c068815f27cb8df894c54a560537f0fa2fa8c965a582cbed15f75bd435) · 版本 `digest-material-56d7f3c068815f27cb8df894c54a560537f0fa2fa8c965a582cbed15f75bd435@1`
+  > - GF Securities (Hong Kong) lowered its 2027 quarterly DRAM contract price QoQ growth forecasts from 10%/7%/5%/3% to 6%/3%/0%/0% due to weaker-than-expected demand from Chinese cloud service providers and consumer electronics. — 原文提取
 
 
 ## 2. 核心研究问题与待核查争议（Questions & Open Debates）

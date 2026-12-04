@@ -59,7 +59,7 @@ topic_confidence: 0.6257
 
 一手材料：
 
-- Taking On Apple & Building a Cult Following | Carl Pei, Nothing · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/carl-pei) · [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f)
+- Taking On Apple & Building a Cult Following | Carl Pei, Nothing · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/carl-pei) · [主体档案：Nothing](../entities/companies/Nothing.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f)
   材料版本 `digest-material-94e77e9d0eb1044df2a3803c8fabdea9cfc9d7bfcc9ad54b23e4230f53f7558f@1`；获取方式 `http_full_text`。
   > . At 17, he moved to South China and sold MP3 players on eBay, paying \$3,000 a month in listing fees. — 原文提取
   > This transcript was generated using speech recognition software and may contain errors. Please review the episode audio before quoting from this transcript. — 原文提取

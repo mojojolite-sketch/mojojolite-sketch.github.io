@@ -23,6 +23,10 @@
 
 - \$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers（Bisnow (Matt Wasielewski)）· [原站](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) · [本地原件](../../../../raw/a9ef37800a4ff5697d1eccc2086a0de7c98cc992dc3e49c4a5362564361cd3a5) · 版本 `digest-material-a9ef37800a4ff5697d1eccc2086a0de7c98cc992dc3e49c4a5362564361cd3a5@1`
   > An auction for \$500M worth of data center debt stumbled out of the gate, and the lender is now at the door of buyers looking to make a deal. — 原文提取
+- HSBC Sells \$300M Of Data Center Debt Tied To Stargate Project At Big Discount（Bisnow (Dan Rabb)）· [原站](https://www.bisnow.com/news/national/data-center-capital-markets/hsbc-sells-300m-of-data-center-debt-at-steep-discount) · [本地原件](../../../../raw/783286f6e83130c1724bfeaefc11d8f15aef5badafe089a45342166702c494b9) · 版本 `digest-material-783286f6e83130c1724bfeaefc11d8f15aef5badafe089a45342166702c494b9@1`
+  > Financial giant HSBC has sold \$300M in data center construction debt at less than 90 cents on the dollar, the latest sign of lender wariness of the growing risks facing large-scale data center development. — 原文提取
+- Oracle Project Delays Raise Concerns On Debt-Heavy AI Data Center Deals（Bisnow (Jon Banister)）· [原站](https://www.bisnow.com/news/national/data-center-capital-markets/oracle-delays-raise-concerns-on-debt-heavy-ai-data-center-deals) · [本地原件](../../../../raw/3ef6b251a78644911383f907bdb5f7e4ebf514145542ff5aca76557ee49cb611) · 版本 `digest-material-3ef6b251a78644911383f907bdb5f7e4ebf514145542ff5aca76557ee49cb611@1`
+  > Billions of dollars of debt are tied to artificial intelligence data center campuses that are becoming increasingly unpopular, and delays on one of those projects are sending shockwaves through the market. — 原文提取
 
 
 ## 2. 核心研究问题与待核查争议（Questions & Open Debates）

@@ -76,7 +76,7 @@ topic_confidence: 0.7142
 
 一手材料：
 
-- AI, Design, and the Power of Open Models (AI + a16z Ep. 101) · Andreessen Horowitz (AI + a16z) · [原站](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：AI + a16z](../entities/labs/AI%20%2B%20a16z.md) / [主体档案：Yoko Li](../entities/people/Yoko%20Li.md) · [本地原件](../../../raw/06fbde6a1c6016e0656d7defd9ad4a9a85a74ad869333b7da216859db92725fc)
+- AI, Design, and the Power of Open Models (AI + a16z Ep. 101) · Andreessen Horowitz (AI + a16z) · [原站](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：AI + a16z](../entities/labs/AI%20%2B%20a16z.md) / [主体档案：Justine Moore](../entities/people/Justine%20Moore.md) · [本地原件](../../../raw/06fbde6a1c6016e0656d7defd9ad4a9a85a74ad869333b7da216859db92725fc)
   材料版本 `digest-material-06fbde6a1c6016e0656d7defd9ad4a9a85a74ad869333b7da216859db92725fc@1`；获取方式 `http_full_text`。
   > Yoko Li and Justine Moore speak with Ideogram founder and CEO Mohammad Norouzi about image generation models, design workflows, and the evolving relationship between AI and creative work. — 原文提取
   > The conversation covers Ideogram’s decision to release an open-weight model, the challenges of generating text and layouts within images, and why controllability has become an increasingly important area of research. — 原文提取

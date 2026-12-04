@@ -32,8 +32,25 @@
 
 关联一手材料：
 
+- WNT Energy Inc. Corporate Profile & Dongfang G50 Canada Cooperation Disclosure（WNT Energy Inc.）· [原站](https://www.wntenergy.ca/) · [本地原件](../../../../raw/12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271) · 版本 `digest-material-12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271@1`
+  > Practical power solutions for data centers, computing loads, and industrial users. — 原文提取
 - WNT Energy Research: US Data Center Panorama – 2026 (August)（WNT Energy Research Catalog）· [原站](https://research.wntenergy.ca/en/a018/) · [本地原件](../../../../raw/b0fca79122830b71ca73f92071bd4a1c07f2d3568c9c440517c42b106460c891) · 版本 `digest-material-b0fca79122830b71ca73f92071bd4a1c07f2d3568c9c440517c42b106460c891@1`
   > 2026-08-08 · AIDC / Datacenter · WNT Energy Inc. — 原文提取
+
+### [源荷协同：重构 AIDC 冗余体系，降低建设成本](../../blogs/%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md)
+
+2026-11-28 · 来源：WNT Energy Inc. (Tony Hwong) · 加村Energy这些事 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md) · [微信原件](../../../../raw/bb4328eb3d9f4a23e20f53b033784dc6bf2f66df66a1f41ff022a2422b52243b) · 固定版本 `digest-material-bb4328eb3d9f4a23e20f53b033784dc6bf2f66df66a1f41ff022a2422b52243b@1`
+
+> 评估任何数据中心降本方案之前，首先需要在全球造价坐标系中确立客观锚点。根据 Turner & Townsend 发布的《2026–27 全球数据中心建设成本指数》（覆盖全球 62 个市场、500 余个真实交付项目与 401 位行业受访者，以 60 MW 风冷超大规模项目纯建安口径为基准）\[1\]，全球 62 个市场的平均建造单价已达11.70 US\$/W（中位数11.57 US\$/W），但区域分化极为显著：最低的上海为5.79 US\$/W，最高的东京达18.28 US\$/W，极差高达3.16 倍——这意味着同一座 60 MW设施仅建造端投资便相差约 7.50 亿美元（上海约 3.47 亿美元，东京约 10.97 亿美元）。
+
+> 上述四大病灶清晰表明：要在北美实现大幅度降本，须依次精简跨层重复冗余设备（改架构）、打破西方单一硬件溢价（改供应链）、把高工时精细配线焊接移出北美寒区现场（改制造边界），并压缩总包层级与工期（改组织模式）。
+
+关联一手材料：
+
+- WNT Energy Inc. Corporate Profile & Dongfang G50 Canada Cooperation Disclosure（WNT Energy Inc.）· [原站](https://www.wntenergy.ca/) · [本地原件](../../../../raw/12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271) · 版本 `digest-material-12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271@1`
+  > Practical power solutions for data centers, computing loads, and industrial users. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）
@@ -43,5 +60,8 @@
 - `unavailable`：PJM 2028/2029 Base Residual Auction Report PDF 及 Inside Lines 报道因运行环境代理 SSL 握手超时未能自动拉取直存，已通过检索交叉核验 6,831 MW 短缺、149,182 MW 总容量及 \$325.00/MW-日上限参数。 [线索](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf)（关联：[《俄亥俄州 AIDC 建设与表后燃气电站深度研究》](../../blogs/%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md)）
 - `unavailable`：OPSB 案卷（26-0196-EL-BGN、26-0160-EL-BGN、26-0746-EL-BGN、26-1070-EL-BGN、26-0426-EL-BTX、26-0361-EL-BGN、26-0627-EL-BGN）、Ohio EPA PTI 草案（P0140492/A0081870）及 FERC ER27-126-000 案卷全文因政府门户 404/访问受限未直拉 PDF 原件，核心裁决与参数已通过公开搜索与原文引据交叉核对。 [线索](https://opsb.ohio.gov/)（关联：[《俄亥俄州 AIDC 建设与表后燃气电站深度研究》](../../blogs/%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md)）
 - `not_disclosed`：CleanView 2026-08/10/11 付费数据库快照及 WNT 内部工作底稿（03\_供气能力.docx、04\_技术工人劳动力.docx、05\_综合评估.docx、俄亥俄评估数据表.xlsx）属商业订阅或内部工程底稿，未随文公开原始逐项底表；另 Ashville/Fairfield 2026-11-19 OPSB 裁决仍处于截至约 2026-12-19 的 30 天法定复议窗口内。（关联：[《俄亥俄州 AIDC 建设与表后燃气电站深度研究》](../../blogs/%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md)）
+- `unavailable`：AUC Proceeding 30261（Greenlight Electricity Centre 1,864 MW 联合循环电厂及邻近 Meta Sturgeon County 园区）与 2026-08-17 AUC 驳回 Synapse Olds 园区（1.4 GW 燃气 + 600 台/1,800 MW 应急柴油机）裁决原卷，以及阿尔伯塔省 2026 年 11 月拟议 Bill 42（近零冷却水消耗、余热回收与 600 m 住宅退距）与 Bill 12 立法文本，因目标监管站点返回 403 或 SSL 超时未直拉全本，已通过 CBC、Blakes、WaterTechOnline 与 RMA Alberta 公开检索交叉核验核心裁决结论与条款。 [线索](https://www.auc.ab.ca/)（关联：[《源荷协同：重构 AIDC 冗余体系，降低建设成本》](../../blogs/%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md)）
+- `not_disclosed`：文中阿尔伯塔 50 MW Critical IT 算例的 WBS-00 至 WBS-09 预算属于 Pre-FEED Class 4+（精度带 -20% / +30%）工程经济模型，未披露具体供应商非公开报价底价与已签约商业项目主体；中国预制设备关税归类须在锁定订单前取得 CBSA 约束性预裁定（Advance Ruling），50 Hz 燃机在线切油时间窗与干式 DLE 免注水能力须由 OEM 技术协议实测锁定，且阿省 Bill 42 截至 2026-11-28 仍为拟议立法状态。（关联：[《源荷协同：重构 AIDC 冗余体系，降低建设成本》](../../blogs/%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md)）
 
 - [《俄亥俄州 AIDC 建设与表后燃气电站深度研究》](../../blogs/%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md)：确认为 WNT Energy Research（母体 WNT Energy Inc.）CTO Tony Hwong（Tony老师傅）发布的中文原创俄亥俄州 AIDC 与表后燃气电站深度研究报告（数据截止 2026-11-27）。已核验并归档 7 份上游官方/机构一手信源（WNT Energy 官网、WNT 美国数据中心全景 2026-08 报告、AEP Ohio 2026-02-13 向 PUCO 更新数据中心负荷官方新闻稿、Ohio Chamber Foundation 2026-06 水资源评估 50 页 PDF、U.S. EIA N9050OH2 俄州天然气产量表、SB Energy Form S-1/A SEC 招股书节选与 SoftBank Group 2026-09-02 官方新闻稿）；OPSB/Ohio EPA/FERC 案卷、PJM 2028/29 BRA PDF、SoftBank FY26 Q2 IR 及 CleanView 商业底表受门户访问限制或未公开披露已显式登记 gaps，并完成与本库既有 PJM、软银燃机及源荷协同导读的交叉校准。
+- [《源荷协同：重构 AIDC 冗余体系，降低建设成本》](../../blogs/%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md)：确认为 WNT Energy Inc. CTO Tony Hwong（Tony老师傅）于微信公众号「加村Energy这些事」发布的原创工程经济研究深化版（基于 WNT Energy 2026-11《北美 AIDC 造价解构与系统级降本路径深度分析》）。已抓站核验并归档 4 份上游一手/参照来源（WNT Energy 官网含 2026-09-15 东方汽轮机 G50 加拿大合作披露、Turner & Townsend 2026–27 全球数据中心建设成本指数、AESO 2024-01-13 Grid Alert 公告、Alberta MSA 2024 年 1 月与 4 月电力事件审查报告 PDF），并锚定 Tony Hwong、WNT Energy Inc. 与 Dongfang Turbine Co., Ltd. 实体关系；AUC Proceeding 30261 / Synapse Olds 裁决与阿省拟议 Bill 42/Bill 12 原卷因目标站点 403/SSL 超时以第三方权威检索交叉核验并显式登记 unavailable 缺口。

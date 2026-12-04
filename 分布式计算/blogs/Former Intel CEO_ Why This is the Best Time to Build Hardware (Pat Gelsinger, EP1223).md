@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 
 一手材料：
 
-- Former Intel CEO: Why This is the Best Time to Build Hardware (Pat Gelsinger, EP1223) · The a16z Show · [原站](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：a16z YouTube](../entities/companies/a16z%20YouTube.md) / [主体档案：Pat Gelsinger (X)](../entities/people/Pat%20Gelsinger%20%28X%29.md) · [本地原件](../../../raw/ef9cbcd4604209133a0a22a3b219d8b875dba5881bb6b0666da0acce1718a953)
+- Former Intel CEO: Why This is the Best Time to Build Hardware (Pat Gelsinger, EP1223) · The a16z Show · [原站](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) · [主体档案：a16z YouTube](../entities/companies/a16z%20YouTube.md) / [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：Pat Gelsinger (X)](../entities/people/Pat%20Gelsinger%20%28X%29.md) · [本地原件](../../../raw/ef9cbcd4604209133a0a22a3b219d8b875dba5881bb6b0666da0acce1718a953)
   材料版本 `digest-material-ef9cbcd4604209133a0a22a3b219d8b875dba5881bb6b0666da0acce1718a953@1`；获取方式 `http_full_text`。
   > a16z’s Raghu Raghuram and Guido Appenzeller sit down with Playground Global General Partner and former Intel CEO Pat Gelsinger to discuss the next wave of semiconductor innovation and the physical constraints shaping the AI buildout. — 原文提取
   > is a managing partner at Andreessen Horowitz as well as a general partner on the Growth and Infrastructure investing teams. — 原文提取

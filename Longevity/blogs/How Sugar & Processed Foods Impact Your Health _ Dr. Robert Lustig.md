@@ -87,7 +87,7 @@ topic_confidence: 0.8383
 
 一手材料：
 
-- How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig (Huberman Lab Official Episode) · Huberman Lab (Scicomm Media LLC) · [原站](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) · [主体档案：Andrew Huberman](../entities/people/Andrew%20Huberman.md) / [主体档案：Huberman Lab YouTube Channel](../entities/companies/Huberman%20Lab%20YouTube%20Channel.md) / [主体档案：Huberman Lab Podcast RSS](../entities/people/Huberman%20Lab%20Podcast%20RSS.md) · [本地原件](../../../raw/f5b97ab93497a967875be530fabae16802e50c2c6402141d2f61bdc83447f1c4)
+- How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig (Huberman Lab Official Episode) · Huberman Lab (Scicomm Media LLC) · [原站](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) · [主体档案：Huberman Lab YouTube Channel](../entities/companies/Huberman%20Lab%20YouTube%20Channel.md) / [主体档案：Andrew Huberman](../entities/people/Andrew%20Huberman.md) / [主体档案：Huberman Lab Podcast RSS](../entities/people/Huberman%20Lab%20Podcast%20RSS.md) · [本地原件](../../../raw/f5b97ab93497a967875be530fabae16802e50c2c6402141d2f61bdc83447f1c4)
   材料版本 `digest-material-f5b97ab93497a967875be530fabae16802e50c2c6402141d2f61bdc83447f1c4@1`；获取方式 `http_full_text`。
   > Aim for at least 10-15 minutes of sunlight right after waking, especially if you're waking before sunrise. If it's dark, consider using bright artificial lights to mimic natural cues. — 原文提取
   > Be sure to wear sunscreen or use physical protection to avoid getting burned. — 原文提取
@@ -99,7 +99,7 @@ topic_confidence: 0.8383
   材料版本 `digest-material-a0af117320c3209b4baa70a35b5fea999979ee9a58b9fcf80f12e1ca9e553763@1`；获取方式 `http_full_text`。
   > BACKGROUND: Substituting sweeteners with non-nutritive sweeteners (NNS) may aid in glycaemic control and body weight management. — 原文提取
   > OBJECTIVES: This study compared the effects of consuming NNS (artificial versus natural) and sucrose (65 g) on energy intake, blood glucose and insulin responses. — 原文提取
-- The Metabolic Matrix: Re-engineering ultraprocessed foods to feed the gut, protect the liver, and support the brain (Harlan, Lustig et al., Front Nutr 2023) · Frontiers in Nutrition · [原站](https://pubmed.ncbi.nlm.nih.gov/37063330/) · [主体档案：Frontiers in Nutrition](../entities/labs/Frontiers%20in%20Nutrition.md) / [主体档案：Robert Lustig UCSF Academic Profile](../entities/companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) · [本地原件](../../../raw/755f5396239ed00f638bc96952c68d46d07131b8c42fff795f598503b8e1c55a)
+- The Metabolic Matrix: Re-engineering ultraprocessed foods to feed the gut, protect the liver, and support the brain (Harlan, Lustig et al., Front Nutr 2023) · Frontiers in Nutrition · [原站](https://pubmed.ncbi.nlm.nih.gov/37063330/) · [主体档案：Robert Lustig UCSF Academic Profile](../entities/companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) / [主体档案：Frontiers in Nutrition](../entities/labs/Frontiers%20in%20Nutrition.md) · [本地原件](../../../raw/755f5396239ed00f638bc96952c68d46d07131b8c42fff795f598503b8e1c55a)
   材料版本 `digest-material-755f5396239ed00f638bc96952c68d46d07131b8c42fff795f598503b8e1c55a@1`；获取方式 `http_full_text`。
   > Ultraprocessed food is established as a metabolic disruptor acting to increase adiposity, reduce mitochondrial efficiency, drive insulin resistance, alter growth, and contribute to human morbidity and mortality. — 原文提取
 

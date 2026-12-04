@@ -21,7 +21,7 @@
 
 关联一手材料：
 
-- DataMIL: Selecting Data for Robot Imitation Learning with Datamodels（UT Austin & MIT · Shivin Dass et al.）· [原站](https://arxiv.org/abs/2505.09603) · [本地原件](../../../../raw/be3be78728f21ee1cb9bbfdf20fcae73991dcaf543b7d540529580da3591f892) · 版本 `digest-material-be3be78728f21ee1cb9bbfdf20fcae73991dcaf543b7d540529580da3591f892@1`
+- DataMIL: Selecting Data for Robot Imitation Learning with Datamodels · UT Austin & MIT（Shivin Dass et al.）· [原站](https://arxiv.org/abs/2505.09603) · [本地原件](../../../../raw/be3be78728f21ee1cb9bbfdf20fcae73991dcaf543b7d540529580da3591f892) · 版本 `digest-material-be3be78728f21ee1cb9bbfdf20fcae73991dcaf543b7d540529580da3591f892@1`
   > Abstract:Recently, the robotics community has amassed ever larger and more diverse datasets to train generalist policies. — 原文提取
 
 

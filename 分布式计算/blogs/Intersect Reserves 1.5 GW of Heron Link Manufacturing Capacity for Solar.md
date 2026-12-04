@@ -60,7 +60,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 
 一手材料：
 
-- Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar · Heron Power · Intersect Power · [原站](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar) · [主体档案：Intersect Power](../entities/companies/Intersect%20Power.md) / [主体档案：Heron Power](../entities/companies/Heron%20Power.md) · [本地原件](../../../raw/e93825f96fc9d3cab0958173ae7a88630b379398e073b1bf9de2b8f32d9de10a)
+- Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar · Heron Power · Intersect Power · [原站](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar) · [主体档案：Heron Power](../entities/companies/Heron%20Power.md) / [主体档案：Intersect Power](../entities/companies/Intersect%20Power.md) · [本地原件](../../../raw/e93825f96fc9d3cab0958173ae7a88630b379398e073b1bf9de2b8f32d9de10a)
   材料版本 `digest-material-e93825f96fc9d3cab0958173ae7a88630b379398e073b1bf9de2b8f32d9de10a@1`；获取方式 `web_search_verified_primary`。
   > Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar Publishers: Heron Power Electronics & Intersect (Intersect Power) Published: 2026-11-12 Primary URL: — 原文提取
   > One in Morgan Hill, California (a 286,000-square-foot automated facility targeting initial mass production in late 2027 and ramping toward 40 GW annual capacity, or ~10,000 units per year). Deliveries for Intersect projects are — 原文提取

@@ -65,7 +65,6 @@ topic_confidence: 0.9062
 - ALS 神经退行管线：基于来自多样化 ALS 患者遗传背景的 60 亿个 iPSC 运动神经元多模态数据，发现 3 个调控 TDP-43 错位与隐蔽外显子病理（覆盖约 97% ALS 患者）的新靶点。2026-03-23 公告确认 Bristol Myers Squibb（BMS）继 2024-12 提名 ALS-1（\$25M 里程碑）后扩选 ALS-2 与 ALS-3，再付 \$10M 里程碑（累计 \$35M）；insitro 同步推进自研寡核苷酸项目 CTRO-2018 及 BMS 小分子项目。
 - 代谢与心血管管线：从包含 UK Biobank 影像的 480 个肝脂肪遗传信号中锁定 IRS1，研发肝脏靶向 siRNA 候选物 CTRO-1013。2026-06-08 ADA 年会数据显示：DIO 小鼠单剂 1 个月后肝 IRS1 表达降 85%、新生脂肪生成降 59%、肝甘油三酯降 45% 且改善 NAS 评分；纤维化 MASH 小鼠给药 16 周（1 mg/kg Q4W）后 TIMP-1 降 37%、CK-18 降 68%；食蟹猴连续 90 天以上稳定抑靶且不干扰血糖稳态。2026-09-08 任命 Hideo Makimura（前 Affinia CMO、前强生早期转化医学全球副总裁）为 CMO；2026-10-15 与 AstraZeneca 达成 MASH 与心肌病全球独家研发合作，获 \$40M 首付款与最高约 \$1.46B 潜在里程碑及分级版税，后续临床开发与商业化由 AstraZeneca 负责。
 
-
 > 文献与公告索引：[Nature Communications 论文](https://www.nature.com/articles/s41467-025-66778-6)（Sivanandan、Leitmann、Lubeck、Muneeb Sultan、Stanitsas、Ranu、Ewer、Cesarek、Ruggiu、Feldman、Kaykas、Sharon、Salick、Chu 等，代码公开于 `Zenodo` 与 `cp-posh`）；2026 官方公告（[BMS](https://www.insitro.com/news/insitro-and-bristol-myers-squibb-collaboration-expanded-with-nomination-of-new-targets/)、[ADA CTRO-1013](https://www.insitro.com/news/insitro-presents-new-data-demonstrating-its-ai-discovered-mash-candidate-shows-anti-fibrotic-signal-beyond-liver-fat-reduction-at-the-american-diabetes-association-86th-scientific-sessions/)、[CMO 任命](https://www.insitro.com/news/insitro-appoints-hideo-makimura-as-chief-medical-officer-to-lead-its-transition-to-a-clinical-stage-company/)、[AstraZeneca](https://www.insitro.com/news/insitro-announces-a-strategic-collaboration-with-astrazeneca-for-ai-enabled-discovery-of-novel-therapeutics-for-mash-and-cardiomyopathies/)）；NRDD 作者含 Andreas Bender、Jack W. Scannell、David A. Shaywitz 等（2026-08-07）。
 
 ### 横向对比
@@ -97,7 +96,7 @@ topic_confidence: 0.9062
   材料版本 `digest-material-1bdcf821cf282d0e0a2b0211112eedd1039ff1ddd7106649f9c755edd50415ef@1`；获取方式 `http_full_text`。
   > \_Suppose you were handed the recipes of Joël Robuchon, who earned more Michelin stars than any chef in history, along with his equipment and a skilled crew. Could you serve his dishes at his standard, night after night? — 原文提取
   > \_In the first essay of this series, I explained why fulfilling AI’s promise in drug discovery requires identifying biological mechanisms with disease-transforming clinical benefit. — 原文提取
-- A pooled Cell Painting CRISPR screening platform enables de novo inference of gene function by self-supervised deep learning · Nature Communications · [原站](https://www.nature.com/articles/s41467-025-66778-6) · [主体档案：insitro](../entities/companies/insitro.md) · [本地原件](../../../raw/dc0e4e4287c91b2ec2adb7b9569c84dd831e7c754ed8dbfa50f10d0e8dce87b7)
+- A pooled Cell Painting CRISPR screening platform enables de novo inference of gene function by self-supervised deep learning · Nature Communications · [原站](https://www.nature.com/articles/s41467-025-66778-6) · [主体档案：insitro](../entities/companies/insitro.md) / [主体档案：International Journal of Obesity](../entities/companies/International%20Journal%20of%20Obesity.md) · [本地原件](../../../raw/dc0e4e4287c91b2ec2adb7b9569c84dd831e7c754ed8dbfa50f10d0e8dce87b7)
   材料版本 `digest-material-dc0e4e4287c91b2ec2adb7b9569c84dd831e7c754ed8dbfa50f10d0e8dce87b7@1`；获取方式 `http_full_text`。
   > Pooled CRISPR screening enables large-scale interrogation of gene functions but typically measures simple phenotypes such as fitness. — 原文提取
   > Discover the latest articles and news in related subjects. — 原文提取
@@ -117,7 +116,7 @@ topic_confidence: 0.9062
   材料版本 `digest-material-8a6705b1f34cb558d1c2d999de4d5fc611f3cf04bc7949457fdf0177794445eb@2`；获取方式 `http_full_text`。
   > platform to identify causal disease biology in both indications and advance AstraZeneca-nominated targets from discovery through to development candidate. — 原文提取
   > “MASH and cardiomyopathies are prevalent, underdiagnosed diseases where high-content data holds immense potential for uncovering disease drivers. — 原文提取
-- Artificial intelligence in drug discovery — what it is, where we stand and the path forward · Nature Reviews Drug Discovery · [原站](https://www.nature.com/articles/s41573-026-01496-2) · [主体档案：Nature Reviews Drug Discovery](../entities/companies/Nature%20Reviews%20Drug%20Discovery.md) · [本地原件](../../../raw/75a3347da9bf307b36ab5aadeeb75b6db506052a0b60a9bfc6f7a91f5bb660ee)
+- Artificial intelligence in drug discovery — what it is, where we stand and the path forward · Nature Reviews Drug Discovery · [原站](https://www.nature.com/articles/s41573-026-01496-2) · [主体档案：International Journal of Obesity](../entities/companies/International%20Journal%20of%20Obesity.md) / [主体档案：Nature Reviews Drug Discovery](../entities/companies/Nature%20Reviews%20Drug%20Discovery.md) · [本地原件](../../../raw/75a3347da9bf307b36ab5aadeeb75b6db506052a0b60a9bfc6f7a91f5bb660ee)
   材料版本 `digest-material-75a3347da9bf307b36ab5aadeeb75b6db506052a0b60a9bfc6f7a91f5bb660ee@1`；获取方式 `http_full_text`。
   > Artificial intelligence (AI) in drug discovery has attracted increasing interest over the past decade. — 原文提取
   > : Impact of selected drug development parameters on capitalized cost per successful drug launch. — 原文提取

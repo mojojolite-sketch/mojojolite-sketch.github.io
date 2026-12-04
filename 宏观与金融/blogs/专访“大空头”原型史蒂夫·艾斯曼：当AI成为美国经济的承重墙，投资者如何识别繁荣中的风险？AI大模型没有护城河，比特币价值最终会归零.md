@@ -83,7 +83,7 @@ topic_confidence: 0.8086
   材料版本 `digest-material-bcfb5297a8a561ffd2ec69c0babac80ff7f81bae2eb7d69da1ed5a6466e9204b@1`；获取方式 `web_primary_text`。
   > When evaluating any investment or industry, map the incentive structure before assessing quality. — 原文提取
   > Roughly 70% of NVIDIA's revenue comes from five hyperscaler customers — Microsoft, Amazon, Google, Oracle, and Meta — and approximately 70% of those customers' AI cloud revenue traces back to just Anthropic and OpenAI. — 原文提取
-- Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman (Apple Podcasts Official Episode) · The Diary Of A CEO · [原站](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) · [主体档案：The Diary Of A CEO](../entities/companies/The%20Diary%20Of%20A%20CEO.md) · [本地原件](../../../raw/1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958)
+- Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman (Apple Podcasts Official Episode) · The Diary Of A CEO · [原站](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) · [主体档案：The Diary Of A CEO](../entities/companies/The%20Diary%20Of%20A%20CEO.md) / [主体档案：The Diary Of A CEO](../entities/labs/The%20Diary%20Of%20A%20CEO.md) · [本地原件](../../../raw/1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958)
   材料版本 `digest-material-1fdb03ba63ef258fb0516e70d5245d869b37598b358c27d30554ded4dd76d958@1`；获取方式 `web_primary_text`。
   > Episode Description: Are we on the verge of a catastrophic economic recession driven by the AI boom? — 原文提取
   > Chapters: 00:00:00 Intro 00:02:20 Are We in an AI Bubble Right Now? — 原文提取

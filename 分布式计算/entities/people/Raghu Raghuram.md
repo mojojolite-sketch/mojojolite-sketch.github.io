@@ -6,6 +6,7 @@
 - 核心定位与说明：Simplecast Show Notes 显式列明的本期主持之一。
 - 关联账号与官方入口：
   - X（Raghu Raghuram）：[账号主页](https://x.com/RaghuRaghuram) · 登记对象 `digest-publisher-2ffe06f77da046098e1b3de8` — Simplecast Show Notes 显式列明的本期主持之一。
+  - rss（Raghu Raghuram）：[机构／作者主页](https://substack.com/) · 登记对象 `digest-publisher-a6f7d6026320852be83bd115`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：提供官方工业机器人出货规模证明 Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。
+- 核心定位与说明：Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。 提供官方工业机器人出货规模证明
 - 关联账号与官方入口：
   - Motoman战略合作官网（Yaskawa Electric Corporation）：[机构／作者主页](https://www.motoman.com/) · 登记对象 `digest-publisher-0a8abd9149801ec06d31f945` — Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。
   - official\_website（Yaskawa Electric Corporation）：[机构／作者主页](https://www.yaskawa-global.com/) · 登记对象 `digest-publisher-2479de5e929162fab89d73b2` — 提供官方工业机器人出货规模证明

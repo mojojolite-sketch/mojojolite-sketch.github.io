@@ -25,7 +25,7 @@
 
 关联一手材料：
 
-- How Much Data Does Your Robot Policy Actually Need?（Voxel51 · Mohamad Louai Shehab）· [原站](https://voxel51.com/blog/robot-policy-training-data) · [本地原件](../../../../raw/feb340788a7307f4f010ced4584611756811da80dc1c53a68118c11a90a27545) · 版本 `digest-material-feb340788a7307f4f010ced4584611756811da80dc1c53a68118c11a90a27545@1`
+- How Much Data Does Your Robot Policy Actually Need? · Voxel51（Mohamad Louai Shehab）· [原站](https://voxel51.com/blog/robot-policy-training-data) · [本地原件](../../../../raw/feb340788a7307f4f010ced4584611756811da80dc1c53a68118c11a90a27545) · 版本 `digest-material-feb340788a7307f4f010ced4584611756811da80dc1c53a68118c11a90a27545@1`
   > How Much Data Does Your Robot Policy Actually Need? — 原文提取
 
 

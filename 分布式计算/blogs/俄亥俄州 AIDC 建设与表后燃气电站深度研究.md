@@ -199,7 +199,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 一手材料：
 
-- WNT Energy Inc. Corporate Profile & Dongfang G50 Canada Cooperation Disclosure · WNT Energy Inc. · [原站](https://www.wntenergy.ca/) · [主体档案：WNT Energy Inc.](../entities/companies/WNT%20Energy%20Inc..md) · [本地原件](../../../raw/12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271)
+- WNT Energy Inc. Corporate Profile & Dongfang G50 Canada Cooperation Disclosure · WNT Energy Inc. · [原站](https://www.wntenergy.ca/) · [主体档案：WNT Energy Inc.](../entities/companies/WNT%20Energy%20Inc..md) / [主体档案：WNT Energy Research Catalog](../entities/people/WNT%20Energy%20Research%20Catalog.md) · [本地原件](../../../raw/12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271)
   材料版本 `digest-material-12772fe8988b87130b18b4d84042930e28b0e96f36508855713b3f4cf9a89271@1`；获取方式 `curl_verified_primary`。
   > Practical power solutions for data centers, computing loads, and industrial users. — 原文提取
   > On 15 September 2026, WNT Energy Inc. and Dongfang Turbine Co., Ltd. signed a cooperation agreement to promote the Dongfang G50 gas turbine in Canada. — 原文提取
