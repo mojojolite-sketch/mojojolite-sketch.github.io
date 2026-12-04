@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：北京大学官方主页。
+- 核心定位与说明：北京大学官方主页
 - 关联账号与官方入口：
-  - Official Website（Peking University）：[机构／作者主页](https://www.pku.edu.cn/) · 登记对象 `digest-publisher-b26f74c5b62bab05aa1d448f` — 北京大学官方主页。
+  - Official Site（Peking University）：[机构／作者主页](https://www.pku.edu.cn/) · 登记对象 `digest-publisher-b26f74c5b62bab05aa1d448f` — 北京大学官方主页
 
 <!-- curated-profile:begin -->
 ## 机构概况

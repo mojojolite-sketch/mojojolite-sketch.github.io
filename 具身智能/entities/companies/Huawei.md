@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：DynVLA 企业合作单位 Yinwang Intelligent Technology 为华为智能汽车解决方案 BU 独立主体
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - Official Site（Huawei）：[机构／作者主页](https://www.huawei.com/) · 登记对象 `digest-publisher-96b453406542d9aae5f9b570` — DynVLA 企业合作单位 Yinwang Intelligent Technology 为华为智能汽车解决方案 BU 独立主体
+  - 机构官网（Huawei）：[机构／作者主页](https://www.huawei.com/) · 登记对象 `digest-publisher-96b453406542d9aae5f9b570`
 
 <!-- curated-profile:begin -->
 ## 公司概况与智能驾驶技术生态
@@ -13,7 +13,13 @@
 - 关联学术线：2026 年关联团队联合中科院自动化所（CASIA）发表 ICML 2026 论文 DynVLA（arXiv:2603.11041），提出以 Dynamics Tokenizer 与自车/环境动力学解耦为核心的 Dynamics Chain-of-Thought，探索紧凑隐空间物理演化推理。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [DeepSeek（深度求索）](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) · 供应 / 服务（rule_verified/verified）
+- ← [DeepSeek（深度求索）](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) · 合作 / 联合研发 · hardware\_software\_co\_optimization（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)
 
@@ -31,7 +37,7 @@
   > Abstract:We propose DynVLA, a driving VLA model that introduces a new CoT paradigm termed Dynamics CoT. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

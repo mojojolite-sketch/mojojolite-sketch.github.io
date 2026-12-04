@@ -18,6 +18,7 @@
 
 - → [NYU Courant Institute](../labs/NYU%20Courant%20Institute.md) · 图灵奖得主 / 联席教授（human_certified/pending）
 - → [Randall Balestriero](../people/Randall%20Balestriero.md) · 合著 LeJEPA 与自监督世界模型综述（human_certified/pending）
+- → [Discovery Loop](../companies/Discovery%20Loop.md) · 投资 / 领投 · Individual angel investor · Seed [2026-12-02..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

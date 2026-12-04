@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 核心定位与说明：—
 - 关联账号与官方入口：
-  - Official Site（DeepSeek（深度求索））：[机构／作者主页](https://www.deepseek.com/) · 登记对象 `digest-publisher-bd62c0962c92f5aec74eaff6`
+  - 机构官网（DeepSeek（深度求索））：[机构／作者主页](https://www.deepseek.com/) · 登记对象 `digest-publisher-bd62c0962c92f5aec74eaff6`
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案
@@ -17,6 +17,8 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [腾讯](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E8%85%BE%E8%AE%AF.md) · 投资 / 领投 · \>RMB 10B [2026-05-20..至今]（rule_verified/verified）
+- ← [Huawei](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Huawei.md) · 供应 / 服务（rule_verified/verified）
+- → [Huawei](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Huawei.md) · 合作 / 联合研发 · hardware\_software\_co\_optimization（rule_verified/verified）
 - ← 严文韬 · 任职 / 隶属 · CFO（rule_verified/verified）
 
 

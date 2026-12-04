@@ -18,6 +18,7 @@
 - ← [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
+- ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：清华大学官方主页
+- 核心定位与说明：清华大学生命科学学院
 - 关联账号与官方入口：
-  - Official Website（Tsinghua University）：[机构／作者主页](https://www.tsinghua.edu.cn/) · 登记对象 `digest-publisher-896430aee7f572efc133504d` — 清华大学官方主页
+  - Official Site（Tsinghua University）：[机构／作者主页](https://www.tsinghua.edu.cn/) · 登记对象 `digest-publisher-896430aee7f572efc133504d` — 清华大学生命科学学院
 
 <!-- curated-profile:begin -->
 ## 机构概况

@@ -24,9 +24,12 @@
 - ← [Dave Rensin](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Dave%20Rensin.md) · 任职 / 隶属（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - ← [The Prompting Company](../companies/The%20Prompting%20Company.md) · 供应 / 服务（rule_verified/verified）
+- ← [Sanjay Ghemawat](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Sanjay%20Ghemawat.md) · 任职 / 隶属 · Google Senior Fellow（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← [Nikesh Arora](../people/Nikesh%20Arora.md) · 任职 / 隶属 · Head of Google Europe / Chief Business Officer（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Quoc Le](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Quoc%20Le.md) · 任职 / 隶属 · Google Brain Founding Member / Google Fellow（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Jinjing Liang · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← [Jeff Dean](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jeff%20Dean.md) · 任职 / 隶属 · Chief Scientist / Co-Founder of Google Brain（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 
 

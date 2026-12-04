@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Anthropic 官方网站
+- 核心定位与说明：2026-12-02 PQC 迁移联合声明官方承载体之一
 - 关联账号与官方入口：
-  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic 官方网站
+  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — 2026-12-02 PQC 迁移联合声明官方承载体之一
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -68,6 +68,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [Bernstein：Bitcoin & post-quantum cryptography: Our thoughts...](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md)
+
+2026-12-03 · 来源：Bernstein (Societe Generale Group) · Global Digital Assets (2026-12-03 PDF) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md) · [微信原件](../../../../raw/5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889) · 固定版本 `digest-material-5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889@1`
+
+> Over the last 24 hours, the National Security Agency issued a guidance for organizations to accelerate the transition to post-quantum cryptography standards set by NIST. This was supported in a joint statement by Amazon, Apple, Cloudflare, Google, Microsoft (all are covered by Bernstein) and the leading AI labs. The NSA guidance followed an announcement that a future quantum computer could break structured lattice based encryption which would undermine several math-based encryption schemes such as elliptic curve and RSA. We lay out the basics of current cryptographic standards and our view on Bitcoin's transition to post-quantum cryptography. TLDR: Bitcoin's elliptic curve signature scheme could be broken by a future quantum computer which does not exist today. However, Bitcoin governance has to narrow down towards a post-quantum path soon - doing nothing is not a choice anymore.
+
+> The 30 November research concerns structured lattices, not factoring or elliptic curves, so it does not directly affect Bitcoin. Coins whose public keys are already visible on the blockchain are the most exposed: ~6 million BTC, ~30% of supply, as of May 2026.
+
+关联一手材料：
+
+- Joint statement on transition to post-quantum cryptography (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle)（Anthropic (Joint Industry Statement)）· [原站](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · [本地原件](../../../../raw/24a12a7f20117bfe2c2bc6f204ceec06f7bb536ba307701277f456c4940cdb7f) · 版本 `digest-material-24a12a7f20117bfe2c2bc6f204ceec06f7bb536ba307701277f456c4940cdb7f@1`
+  > We strongly support the guidance issued by the U.S. — 原文提取
+
 ### [AI 投研讲了一个鬼故事，后知后觉呀](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)
 
 2026-11-23 · 来源：Saxo Options Brief · Anthropic S-1/A-3 · iConnections TomorrowX Summit · 状态：有来源缺口
@@ -88,8 +103,13 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：NSA 2026-12 加速迁移指南原文链接及 Coinbase 官方博客（Quantum Advisory Board / PQ-CoreKMS / 2026-10 提案）在当前抓取环境中返回 HTTP 403 Forbidden（WAF 拦截），其中 NSA 核心立场已通过 Anthropic 官网 2026-12-02 联合声明间接核验，Coinbase 进展以 Bernstein 研报与公开摘要为准。（关联：[《Bernstein：Bitcoin & post-quantum cryptography: Our thoughts...》](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md)）
+- `unavailable`：2026-11-30 发表的「结构化格密码准多项式时间量子攻击」原始学术论文作者、准确论文标题与参数推导全文未能通过公开检索独立获取，目前仅保留 Bernstein 研报转述的复杂度边界与标准层数防护结论。（关联：[《Bernstein：Bitcoin & post-quantum cryptography: Our thoughts...》](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md)）
+- `not_disclosed`：Bernstein 前序专题报告《Bitcoin: Quantum is manageable upgrade cycle not an existential risk》、Exhibit 7-9 背后 Bloomberg 原始逐日 ETF 资金流明细，以及 Strategy (MSTR) 2033E SOTP 模型中的权益成本（Cost of Equity）折现率、30% Bear case 具体 BTC 价格与软件分部收入拆分均属机构内部付费模型资产，未在公开文档披露。（关联：[《Bernstein：Bitcoin & post-quantum cryptography: Our thoughts...》](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md)）
+- `unavailable`：Strategy (MSTR) 于 2026-02 宣布的 Bitcoin Security Programme 原始新闻稿全文未在公开网页直接拉取，其 2026-07 参与 Bitcoin Security Consortium 及高管公开量子回应已通过 PostQuantum 公开资料交叉印证。（关联：[《Bernstein：Bitcoin & post-quantum cryptography: Our thoughts...》](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md)）
 - `unavailable`：ICE BofA US High Yield Index OAS（BAMLH0A0HYM2）FRED CSV 接口超时未返回序列，无法独立核验原文所引 HY OAS 352bp 的精确收盘日与单周变动幅 [线索](https://fred.stlouisfed.org/series/bamlh0a0hym2)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
 - `unavailable`：S&P / Visible Alpha 付费终端原表未获取，无法逐项复核 Hyperscaler 2026–30 年 \$5.3T 资本开支、2027 年资本开支增 50% 至 \$1T、NVIDIA FY28 \$741B 共识预测及 SOX 27.7x/13.7x 远期 PE 与 SOX -42.5%、创业板 -48% 的起止日期口径 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
 - `not_disclosed`：触发微信文章未披露文中 E1/E2 共识坍塌触发线及 Stage 2/Stage 3 流动性阶段矩阵所对应卖方或买方原始研报出处与发布时间 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
 
+- [《Bernstein：Bitcoin & post-quantum cryptography: Our thoughts...》](../../blogs/Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md)：已完整归档 Bernstein (Societe Generale Group) 2026-12-03 机构研报全文快照（msg\_785\_transcript.txt），并同步穿透抓取 BIP-360 GitHub/官网、NIST FIPS 203/204/205 官方公告、Anthropic 联合签署的 NSA/NIST PQC 迁移声明、Blockstream SHRINCS (ePrint 2025/2203 & Delving Bitcoin)、Localhost Research NAEST、Ethereum Foundation PQAI #0 与 Bitcoin Security Consortium 公开一手文献；NSA 原站与 Coinbase 博客在当前网络受 403 WAF 拦截，Bernstein 前序 quantum primer 及 MSTR 2033E SOTP 内部模型参数未公开，均已如实登记 gaps。
 - [《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)：已穿透 Saxo 2026-11-23 期权简报、Anthropic SEC Form S-1/A-3、TomorrowX Summit Brad Gerstner 与 Stanley Druckenmiller 一手来源；触发微信公号「多德村民丙的复利笔记」退居 trigger\_source，FRED HY OAS 与 Visible Alpha/S&P 付费终端原表登记为来源缺口。

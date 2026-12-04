@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 核心定位与说明：MDPI 开放获取期刊出版平台
 - 关联账号与官方入口：
-  - MDPI（MDPI）：[机构／作者主页](https://www.mdpi.com/) · 登记对象 `digest-publisher-38d46c7de72d50387c957951` — MDPI 开放获取期刊出版平台
+  - Official Site（MDPI）：[机构／作者主页](https://www.mdpi.com/) · 登记对象 `digest-publisher-38d46c7de72d50387c957951` — MDPI 开放获取期刊出版平台
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -61,6 +61,23 @@
 - A Validation Study of a Commercial Wearable Device to Automatically Detect and Estimate Sleep (Biosensors 2021)（Central Queensland University）· [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC8226553/) · [本地原件](../../../../raw/857f502fa89a047633455e94426b1179f7bfc3c5a3a9b4daf59a7a2829b67cb1) · 版本 `digest-material-857f502fa89a047633455e94426b1179f7bfc3c5a3a9b4daf59a7a2829b67cb1@1`
   > ## 1. Introduction Polysomnography (PSG) is the gold standard method of objectively assessing sleep \[1\]. However, PSG is expensive, time consuming and impractical in some field settings \[2\]. — 原文提取
 
+### [一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md)
+
+发布日期未知 · 来源：Harvard Medical School (Norwitz et al., Metabolites 2022) · Cell (2024) · AHA / AJCN / BMJ · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md) · [微信原件](../../../../raw/e2890dc0a70dea2a79a51f53b0bf9ac5050a82d91de907db19903e2bb5b2743a) · 固定版本 `digest-material-e2890dc0a70dea2a79a51f53b0bf9ac5050a82d91de907db19903e2bb5b2743a@1`
+
+> 你可能听说过一位名叫尼克·诺维茨的医学博士进行的“疯狂”实验：在一个月内，每天吃24个鸡蛋。结果出乎意料，他的“坏胆固醇”（LDL-C）水平不仅没有飙升，反而在实验后期下降了18%。
+
+> 人体内的胆固醇大约有三分之二是由肝脏自身合成的，只有三分之一左右来自食物。当我们从食物中摄入的胆固醇增多时，身体会通过一套精密的反馈机制，自动减少肝脏的合成量，以维持血液胆固醇水平的相对稳定。这个过程就像家里的恒温空调，外界温度变化，空调会自动调节以保持室内温度恒定。
+
+关联一手材料：
+
+- The Lipid Energy Model: Reimagining Lipoprotein Function in the Context of Carbohydrate-Restricted Diets (Norwitz et al., Metabolites 2022)（Harvard Medical School / MDPI (Metabolites)）· [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC9147253/) · [本地原件](../../../../raw/9b5d9eaf2b76575809f79239ae5aef46832d77d4129732c172fbedb545e2d2fc) · 版本 `digest-material-9b5d9eaf2b76575809f79239ae5aef46832d77d4129732c172fbedb545e2d2fc@1`
+  > Correspondence: nicholas\_norwitz@hms.harvard.edu (N.G.N.); dave@citizensciencefoundation.org (D.F.) — 原文提取
+- Egg Consumption and Mortality: A Prospective Cohort Study of Australian Community-Dwelling Older Adults (Wild et al., Nutrients 2025)（Nutrients (Monash University / ASPREE)）· [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC11767731/) · [本地原件](../../../../raw/f85a4691fb64cb2b3297242306b310cffc0f38c3cecfe1c8c3c47526eb131bc3) · 版本 `digest-material-f85a4691fb64cb2b3297242306b310cffc0f38c3cecfe1c8c3c47526eb131bc3@1`
+  > Received 2024 Dec 12; Revised 2025 Jan 12; Accepted 2025 Jan 14; Collection date 2025 Jan. — 原文提取
+
 ### [The Insulin & Glucose Doctor: This Will Strip Your Fat Faster Than Anything! - YouTube](../../blogs/The%20Insulin%20%26%20Glucose%20Doctor_%20This%20Will%20Strip%20Your%20Fat%20Faster%20Than%20Anything%21%20-%20YouTube.md)
 
 发布日期未知 · 来源：The Diary Of A CEO · DOAC Independent Fact-Check (202 Ref.) · PubMed · 状态：有来源缺口
@@ -81,6 +98,14 @@
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
+### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
+
+- 小红书笔记《每天5个鸡蛋对我的胆固醇的影响》（作者乏佬，BMI 27.41、高血压 140/100、基线 TG 1.90、TC 6.72→5.06、LDL-C 4.43→3.32 mmol/L）追问「啊？」+ 关联梅斯医学报道《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
+
+关联文章：[《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md)
+
+> 追查结论摘要：核心定义：本篇解析“每日高剂量摄入鸡蛋后血浆 LDL-C 不升反降”现象的生理与试验依据——涵盖极低碳水瘦型个体在脂质能量模型（LEM）下的 VLDL-TG 动力学变化、肠道吸收胆固醇触发 Cholesin（C7orf50–GPR146）抑制肝脏内源合成的负反馈稳态，以及膳食饱和脂肪占比变化对血脂的主导作用。
+
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `unavailable`：文献 \[9\] Bea JW 等 (2019)《Low Cruciferous Vegetable Intake is Associated with Elevated Inflammation in Preadolescent Girls》（Medicine & Science in Sports & Exercise 51:869, DOI: 10.1249/01.mss.0000563098.53539.a8）属 LWW/Ovid 付费墙会议摘要且无 PubMed/PMC 收录，未能核验女童样本量、摄入阈值及具体炎症标志物效应值。 [线索](https://doi.org/10.1249/01.mss.0000563098.53539.a8)（关联：[《最被低估的「抗炎高手」，一斤还不到 2 块钱，这种菜冬天给娃吃正好》](../../blogs/%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E3%80%8C%E6%8A%97%E7%82%8E%E9%AB%98%E6%89%8B%E3%80%8D%EF%BC%8C%E4%B8%80%E6%96%A4%E8%BF%98%E4%B8%8D%E5%88%B0%202%20%E5%9D%97%E9%92%B1%EF%BC%8C%E8%BF%99%E7%A7%8D%E8%8F%9C%E5%86%AC%E5%A4%A9%E7%BB%99%E5%A8%83%E5%90%83%E6%AD%A3%E5%A5%BD.md)）
@@ -89,10 +114,14 @@
 - `not_disclosed`：中式日常家庭烹调方式（白萝卜/大白菜久炖、清炒、做馅焯水）对成品保留的萝卜硫素或活性异硫氰酸酯实际体内吸收剂量未在所引临床文献中披露。 [线索](https://pmc.ncbi.nlm.nih.gov/articles/PMC11940962/)（关联：[《最被低估的「抗炎高手」，一斤还不到 2 块钱，这种菜冬天给娃吃正好》](../../blogs/%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E3%80%8C%E6%8A%97%E7%82%8E%E9%AB%98%E6%89%8B%E3%80%8D%EF%BC%8C%E4%B8%80%E6%96%A4%E8%BF%98%E4%B8%8D%E5%88%B0%202%20%E5%9D%97%E9%92%B1%EF%BC%8C%E8%BF%99%E7%A7%8D%E8%8F%9C%E5%86%AC%E5%A4%A9%E7%BB%99%E5%A8%83%E5%90%83%E6%AD%A3%E5%A5%BD.md)）
 - `not_disclosed`：WHOOP 未在任何同行评审论文或白皮书中公开 PPG 脉搏波抗运动伪影滤波器系数、四阶段睡眠神经网络分类权重、Recovery (0-100%) 加权公式及 Day Strain (0-21) 心血管负荷换算公式。 [线索](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
 - `unavailable`：Miller et al. (J Sports Sci 2020, PMID 32713257) 与 Støve et al. (J Sports Sci 2022, PMID 36803578) 期刊全文受 Taylor & Francis 付费墙限制，当前以 PubMed 官方摘要与统计点估计为准。 [线索](https://pubmed.ncbi.nlm.nih.gov/32713257/)（关联：[《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)）
+- `unavailable`：Nick Norwitz YouTube 原视频《I Ate 720 Eggs in 1 Month. Here's What Happened to my Cholesterol》（bhUMUCoJOsc）受 YouTube 机器人验证门禁拦截（Sign in to confirm you're not a bot），未能自动提取完整逐字口播稿；核心数字与机制已通过其同行评审 Lipid Energy Model 与 KETO/KETO-CTA 全文（PMC9147253 / PMC11450898 / PMC12418260）及公开数据交叉核实。 [线索](https://www.youtube.com/watch?v=bhUMUCoJOsc)（关联：[《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md)）
+- `unavailable`：Cell（PMID 38503280 Cholesin）、Circulation（PMID 31838890 AHA 声明）与 AJCN（PMID 40339906 Carter 2025 / PMID 30596814 Vincent 2019 / PMID 26864369 Virtanen 2016）出版商全站受 HTTP 403 / 付费墙限制，当前基于 NCBI PubMed E-utilities 官方完整摘要与统计参数入库，完整补充图表与原始补充表需机构订阅原件补全。 [线索](https://pubmed.ncbi.nlm.nih.gov/38503280/)（关联：[《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md)）
+- `not_disclosed`：小红书案例《每天5个鸡蛋对我的胆固醇的影响》（作者乏佬）复查报告单仅公开 TC 5.06、LDL-C 3.32、非 HDL-C 3.86 与 HDL-C 1.20 mmol/L，未披露复查甘油三酯（TG）、体重变化、血压控制、是否启动他汀/依折麦布等调脂药物及被鸡蛋替代的具体原有食谱与总热量变化。 [线索](https://www.rednote.com/discovery/item/6afd14e0000000002a0270d3)（关联：[《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md)）
 - `unavailable`：YouTube 原片 NyFSkGMWP5Q（时长 9,831 秒）自动化字幕抓取受平台机器人验证拦截（RequestBlocked / Sign in to confirm you're not a bot），未取回 2 小时 43 分完整逐字口播稿；本档案已通过 FlightCast 官方播客 RSS 33 段时间戳、DOAC 官方 202 篇文献独立核查 PDF（含 30 余段嘉宾口播原话摘录）及 11 篇 NCBI PubMed 摘要完成替代核验。 [线索](https://www.youtube.com/watch?v=NyFSkGMWP5Q)（关联：[《The Insulin & Glucose Doctor: This Will Strip Your Fat Faster Than Anything! - YouTube》](../../blogs/The%20Insulin%20%26%20Glucose%20Doctor_%20This%20Will%20Strip%20Your%20Fat%20Faster%20Than%20Anything%21%20-%20YouTube.md)）
 - `unavailable`：杨百翰大学教师名录页（cell.byu.edu 与 lifesciences.byu.edu）返回 HTTP 403 访问拦截，Bikman 实验室完整在研经费明细与未公开原始细胞呼吸原始数据未能从高校官网页面直接抓取，已由 PubMed 官方 XML（PMID 32872407、PMID 38673906）及 benbikman.com 交叉核验身份。 [线索](https://benbikman.com/)（关联：[《The Insulin & Glucose Doctor: This Will Strip Your Fat Faster Than Anything! - YouTube》](../../blogs/The%20Insulin%20%26%20Glucose%20Doctor_%20This%20Will%20Strip%20Your%20Fat%20Faster%20Than%20Anything%21%20-%20YouTube.md)）
 - `conflict`：嘉宾口播核心量化主张与 DOAC 官方独立核查报告及同行评审文献存在 3 处直接冲突：(1) 低碳水等热量饮食提升代谢率近 300 kcal/d 被 Hall & Guo 2017（PMID 28193517）32 项控食试验 Meta 分析否定（低脂组高 26 kcal/d）；(2) 有氧心肺适能是糟糕的寿命预测指标被 Clausen 2018 JACC 46 年随访（PMID 30139444）否定（VO2max 最高 5% 延长 4.9 年）；(3) 盐分非血压主因与生酮对肠道菌群无不利改变分别与 Cochrane 2013（PMID 23558162）及 Ang 2020 Cell（PMID 32437658）结论冲突。 [线索](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf)（关联：[《The Insulin & Glucose Doctor: This Will Strip Your Fat Faster Than Anything! - YouTube》](../../blogs/The%20Insulin%20%26%20Glucose%20Doctor_%20This%20Will%20Strip%20Your%20Fat%20Faster%20Than%20Anything%21%20-%20YouTube.md)）
 
 - [《最被低估的「抗炎高手」，一斤还不到 2 块钱，这种菜冬天给娃吃正好》](../../blogs/%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E3%80%8C%E6%8A%97%E7%82%8E%E9%AB%98%E6%89%8B%E3%80%8D%EF%BC%8C%E4%B8%80%E6%96%A4%E8%BF%98%E4%B8%8D%E5%88%B0%202%20%E5%9D%97%E9%92%B1%EF%BC%8C%E8%BF%99%E7%A7%8D%E8%8F%9C%E5%86%AC%E5%A4%A9%E7%BB%99%E5%A8%83%E5%90%83%E6%AD%A3%E5%A5%BD.md)：已完成跨学科一手文献穿透（拉取并核验文章引用的10篇核心同行评审论文之 PMC 全文，精选其中7篇最直接支撑机理、剂量、菜种定量差异与人体临床边界的文献入库）；揭示 Liu 2024 NHANES 队列 12,486 初筛 vs 5,556 终纳分母差异与 Model 3 显著性衰减、Li 2018 12种十字花科酚类近12倍密度梯度，以及儿童人群缺乏独立抗炎 RCT 的核心实证缺口。
 - [《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》](../../blogs/WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md)：已系统检索并核验 WHOOP Healthspan 42 页官方白皮书（2025-09-04 修订版）、CQUniversity 赞助验证系列（2020–2022）、独立第三方 PSG/ECG 验证（Schyvens 2025, Dial 2025）、WHOOP 回应（Grosicki 2025）、WARN 房颤协议（BMJ Open 2024）及 FDA 警告信复盘（JMIR 2026）。明确区分开源公式与闭源商业黑盒边界。
+- [《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》](../../blogs/%E4%B8%80%E5%A4%A9%E5%90%8324%E4%B8%AA%E9%B8%A1%E8%9B%8B%EF%BC%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%BD%93%E5%B0%8F%E7%99%BD%E9%BC%A0%EF%BC%8C%E4%B8%BA%E9%B8%A1%E8%9B%8B%E5%B9%B3%E5%8F%8D.md)：已穿透归档 13 篇核心同行评审一手学术文献（涵盖 PMC 开放获取全文 PMC9147253 / PMC11450898 / PMC12418260 / PMC7190072 / PMC11767731 / PMC6241631 / PMC1386675 / PMC7377579，及 NCBI PubMed 官方记录 PMID 38503280 Cholesin Cell 2024 / PMID 31838890 AHA Circulation 2020 / PMID 40339906 Carter AJCN 2025 / PMID 30596814 Vincent AJCN 2019 / PMID 26864369 Virtanen AJCN 2016），完整拆解 Nick Norwitz 720 颗鸡蛋 n=1 实验的碳水逆转机制与小红书每日 5 颗鸡蛋案例的混杂变量边界；YouTube 原片逐字稿受机器人验证拦截，已按规范登记 unavailable 缺口。
 - [《The Insulin & Glucose Doctor: This Will Strip Your Fat Faster Than Anything! - YouTube》](../../blogs/The%20Insulin%20%26%20Glucose%20Doctor_%20This%20Will%20Strip%20Your%20Fat%20Faster%20Than%20Anything%21%20-%20YouTube.md)：已穿透 YouTube 原片入口（NyFSkGMWP5Q）至 FlightCast 官方播客 RSS（2025-02-06 发布，时长 9,831 秒，33 段完整章节时间戳）、Apple Podcasts 官方单集页、DOAC 官方发布的 202 篇参考文献独立核查 PDF（DOAC-Benjamin-Bikman-independent-research.pdf）、Dr. Ben Bikman 官网（benbikman.com）及 13 篇 NCBI PubMed E-utilities 一手期刊摘要，交叉核对 Bikman 口播核心机制与事实越界处；YouTube 视频逐字稿受机器人验证门禁（RequestBlocked / Sign in to confirm you're not a bot）拦截，已规范登记 unavailable 缺口。

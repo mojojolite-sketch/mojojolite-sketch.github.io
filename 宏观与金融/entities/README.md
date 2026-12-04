@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 8 | 3 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 26 | 23 | 18 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 9 | 3 | 5 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 29 | 25 | 19 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 7 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 9 | 11 | 8 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 16 | 18 | 9 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -18,12 +18,19 @@
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
+| Bernstein | [website](https://www.bernsteinresearch.com/) | [查看档案](labs/Bernstein.md) |
+| BIP-360 Working Group | [website](https://bip360.org/) | [查看档案](labs/BIP-360%20Working%20Group.md) |
+| Bitcoin | [github](https://github.com/bitcoin) | [查看档案](labs/Bitcoin.md) |
+| Blockstream | [github](https://github.com/BlockstreamResearch) | [查看档案](companies/Blockstream.md) |
+| Ethereum Foundation | [website](https://blog.ethereum.org/) | [查看档案](labs/Ethereum%20Foundation.md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [查看档案](companies/G-Research.md) |
 | HSBC | [Official Site](https://www.hsbc.com/) | [查看档案](companies/HSBC.md) |
 | iConnections | [website](https://www.iconnections.io/) | [查看档案](companies/iConnections.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
+| Localhost Research | [website](https://lclhost.org/) | [查看档案](labs/Localhost%20Research.md) |
 | Office of the Comptroller of the Currency (OCC) | [Official Website](https://www.occ.gov/) | [查看档案](labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) |
+| PostQuantum | [website](https://postquantum.com/) | [查看档案](labs/PostQuantum.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
@@ -45,6 +52,7 @@
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
 | David Senra | [Official Website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [Building Robinhood, Surviving GameStop & A \$5…](https://www.davidsenra.com/episode/vlad-tenev) +1 | 2 | 2 | 4 | 提供 Carl Pei 完整单集逐字稿 发布 Why Great Founders Obsess Over Every Dollar 短视频… | [查看档案](people/David%20Senra.md) |
+| Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
@@ -58,10 +66,12 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | 1 | 1 | 3 | Anthropic 官方网站 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 2 | 2 | 7 | 2026-12-02 PQC 迁移联合声明官方承载体之一 | [查看档案](companies/Anthropic.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [UK Companies House: G-RESEARCH LIMITED (09649…](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control) | 1 | 1 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
+| Blockstream | [github](https://github.com/BlockstreamResearch) | [Hash-based Signature Schemes for Bitcoin (SHR…](https://eprint.iacr.org/2025/2203) | 1 | 1 | 4 | SHRINCS 论文与 shrincs-cpp 实现所属机构 | [查看档案](companies/Blockstream.md) |
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
 | Citadel Securities | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Citadel%20Securities.md) |
+| Coinbase | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Coinbase.md) |
 | CyrusOne | [Official Site](https://www.cyrusone.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | CyrusOne | [查看档案](companies/CyrusOne.md) |
 | Erebor | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Erebor.md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [G-Research: Terms of Use & Legal Information …](https://www.gresearch.com/terms/) | 1 | 1 | 2 | — | [查看档案](companies/G-Research.md) |
@@ -74,6 +84,7 @@
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [Robinhood Markets, Inc. Form 10-Q (Q3 2026, P…](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) | 1 | 1 | 3 | Robinhood 官方 IR 入口 | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
+| Strategy | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Strategy.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [Financial Crash Expert: Biggest Money Mistake…](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) | 1 | 1 | 1 | 官方音频播客主页 | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [年度上半期の「人手不足」倒産 過去最多の240件 深刻な“賃上げ疲れ”、『賃上げ倒産』が1…](https://www.tsr-net.co.jp/data/detail/1203295_1527.html) | 1 | 1 | 2 | 日本主要企业信用调查与倒产统计一手机构（TSR） | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
 | Trade\[XYZ\] | [Official Site](https://trade.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Trade\[XYZ\] perpetuals platform | [查看档案](companies/Trade%5BXYZ%5D.md) |
@@ -106,11 +117,18 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bernstein | [website](https://www.bernsteinresearch.com/) | [Bitcoin & post-quantum cryptography: Our thou…](https://www.bernsteinresearch.com/report/bitcoin-post-quantum-cryptography-2026-12-03) | 1 | 1 | 4 | Global Digital Assets 研报发布机构主体 | [查看档案](labs/Bernstein.md) |
+| BIP-360 Working Group | [website](https://bip360.org/) | [BIP-360 (Pay-to-Merkle-Root) Official Project…](https://bip360.org/) | 1 | 1 | 4 | Hunter Beast 等作者维护的 P2MR 专项文档站 | [查看档案](labs/BIP-360%20Working%20Group.md) |
 | Bisnow | [Official Site](https://www.bisnow.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Bisnow National Data Center Capital Markets | [查看档案](labs/Bisnow.md) |
+| Bitcoin | [github](https://github.com/bitcoin) | [BIP-360: Pay-to-Merkle-Root (P2MR) Specificat…](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) | 1 | 1 | 4 | BIP-360 规范托管官方组织账号 | [查看档案](labs/Bitcoin.md) |
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [Business Breakdowns Episode 151: Vulcan Mater…](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
+| Ethereum Foundation | [website](https://blog.ethereum.org/) | [PQAI #0: Preparing Ethereum for a post-quantu…](https://blog.ethereum.org/2026/11/23/pqai-0) | 1 | 1 | 4 | PQAI #0 路线文章官方发布站点 | [查看档案](labs/Ethereum%20Foundation.md) |
 | Financial Times | [Official Site](https://www.ft.com/) | [The Reclusive Quant Billionaire Coming into t…](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) | 1 | 1 | 2 | — | [查看档案](labs/Financial%20Times.md) |
 | Founders Podcast | [Official Website](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra 访谈母节目主站 | [查看档案](labs/Founders%20Podcast.md) |
+| Localhost Research | [website](https://lclhost.org/) | [NAEST: Nested FAEST for Post-Quantum Bitcoin …](https://lclhost.org/blog/naest/) | 1 | 1 | 4 | NAEST 提案发布机构 | [查看档案](labs/Localhost%20Research.md) |
+| NIST | [website](https://www.nist.gov/) | [NIST Releases First 3 Finalized Post-Quantum …](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards) | 1 | 1 | 4 | 联邦后量子密码标准发布机构 | [查看档案](labs/NIST.md) |
 | Office of the Comptroller of the Currency (OCC) | [Official Website](https://www.occ.gov/) | [OCC Conditional Approval #1348: Erebor Bank, …](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/ca1348.pdf) | 1 | 1 | 1 | 签发 Conditional Approval #1348 的监管机构 | [查看档案](labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) |
+| PostQuantum | [website](https://postquantum.com/) | [Bitcoin Security Consortium Launches \$15 Mill…](https://postquantum.com/security-pqc/bitcoin-security-consortium-quantum/) | 1 | 1 | 4 | 佐证 Bitcoin Security Consortium 九机构名单与治理运作方式 | [查看档案](labs/PostQuantum.md) |
 | The Diary Of A CEO | [YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Financial Crash Expert: Biggest Money Mistake…](https://www.youtube.com/watch?v=GegpGb8a6Pw) | 1 | 1 | 1 | The Diary Of A CEO 官方 YouTube 频道 | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](labs/The%20Guardian.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
