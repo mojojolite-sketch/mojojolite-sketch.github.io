@@ -7,6 +7,7 @@
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 | Open AI早期支持者投了一个新项目，领投方称：这将是未来全球估值最高的公司 | Discovery Loop · Radical Ventures · SEC Form D | 7 | 有来源缺口 | [查看导读](Open%20AI%E6%97%A9%E6%9C%9F%E6%94%AF%E6%8C%81%E8%80%85%E6%8A%95%E4%BA%86%E4%B8%80%E4%B8%AA%E6%96%B0%E9%A1%B9%E7%9B%AE%EF%BC%8C%E9%A2%86%E6%8A%95%E6%96%B9%E7%A7%B0%EF%BC%9A%E8%BF%99%E5%B0%86%E6%98%AF%E6%9C%AA%E6%9D%A5%E5%85%A8%E7%90%83%E4%BC%B0%E5%80%BC%E6%9C%80%E9%AB%98%E7%9A%84%E5%85%AC%E5%8F%B8.md) |
+| 2026-12-02 | Delete the Paper, Beat the Authors: Introducing Fr… | BAIR (Berkeley AI Research) · FrontierCS 2 | 4 | 有来源缺口 | [查看导读](Delete%20the%20Paper%2C%20Beat%20the%20Authors_%20Introducing%20FrontierCS%202.md) |
 | 2026-11-27 | Inside the AI Training Data Market — Gabe Greenber… | Latent Space · G2i | 4 | 有来源缺口 | [查看导读](Inside%20the%20AI%20Training%20Data%20Market%20%E2%80%94%20Gabe%20Greenberg%2C%20G2i.md) |
 | 2026-11-26 | Did You Get the Reasoning You Paid For? Reference-… | BUPT · arXiv:2611.35912v1 | 1 | 有来源缺口 | [查看导读](Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md) |
 | 2026-11-24 | Responding to objections to recursive self-improve… | Dwarkesh Podcast (Dwarkesh Patel · Max Farrens) | 1 | 有来源缺口 | [查看导读](Responding%20to%20objections%20to%20recursive%20self-improvement.md) |

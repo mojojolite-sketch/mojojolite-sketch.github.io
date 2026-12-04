@@ -17,6 +17,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← [Cerebras Systems Inc.](../companies/Cerebras%20Systems%20Inc..md) · 供应 / 服务 · OCI fast AI inference integration, 2027 availability（rule_verified/verified）
 - ← [Bloom Energy](../companies/Bloom%20Energy.md) · Project Jupiter 最高 2.45GW SOFC 微网（human_certified/verified）
 
 

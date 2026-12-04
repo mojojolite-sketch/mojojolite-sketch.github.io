@@ -66,7 +66,7 @@ topic_confidence: 0.5114
 
 一手材料：
 
-- TrendForce Press Release (2026-11-25): Changing CSP Demand Dynamics Weigh on 2027 DRAM & NAND Flash Revenue Forecasts (\$1.15T DRAM / \$419.3B NAND) · TrendForce 集邦咨询（官方新闻稿一手原文） · [原站](https://www.trendforce.com/presscenter/news/20261125-13321.html) · [主体档案：TrendForce 集邦咨询](../entities/companies/TrendForce%20%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A2.md) · [本地原件](../../../raw/c136ca6e92f01bedd7e9dc3bc9a2652d9f3bbd1b18b5c65f0e88fac9ca095fac)
+- TrendForce Press Release (2026-11-25): Changing CSP Demand Dynamics Weigh on 2027 DRAM & NAND Flash Revenue Forecasts (\$1.15T DRAM / \$419.3B NAND) · TrendForce 集邦咨询（官方新闻稿一手原文） · [原站](https://www.trendforce.com/presscenter/news/20261125-13321.html) · [主体档案：TrendForce 集邦咨询](../entities/labs/TrendForce%20%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A2.md) · [本地原件](../../../raw/c136ca6e92f01bedd7e9dc3bc9a2652d9f3bbd1b18b5c65f0e88fac9ca095fac)
   材料版本 `digest-material-c136ca6e92f01bedd7e9dc3bc9a2652d9f3bbd1b18b5c65f0e88fac9ca095fac@1`；获取方式 `http_full_text`。
   > TrendForce’s latest memory industry research indicates that Chinese CSPs have reduced their 2027 memory orders, putting downward pressure on the industry’s price outlook. — 原文提取
   > For more information on TrendForce’s semiconductor reports and market data, please visit the Report Page , leave a Message , or Email (SR\_MI@trendforce.com) the Sales Department. — 原文提取

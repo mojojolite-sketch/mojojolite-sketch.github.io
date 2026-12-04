@@ -142,13 +142,13 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +8 | 6 | 9 | 8 | Andreessen Horowitz 官网主体入口 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
-| a16z Newsletter | [Substack](https://www.a16z.news/) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) | 1 | 1 | 2 | a16z Newsletter 官方分发站 | [查看档案](funds/a16z%20Newsletter.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +8 | 6 | 9 | 8 | Andreessen Horowitz 投资与研究母体官网 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z News | [Substack](https://www.a16z.news/) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) | 1 | 1 | 2 | Andreessen Horowitz 官方 Substack 出版平台 | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from General…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | CVF 历史标杆案例 Fivetran 原始披露 | [查看档案](funds/General%20Catalyst.md) |
 | Monolith Management（砺思资本） | [Official Site](https://monolithmgt.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](funds/Monolith%20Management%EF%BC%88%E7%A0%BA%E6%80%9D%E8%B5%84%E6%9C%AC%EF%BC%89.md) |
 | Situational Awareness LP | [机构官网](https://situational-awareness.ai/) | [Situational Awareness LP · Letter 5 (Q3 2026,…](https://situational-awareness.ai/) +1 | 1 | 2 | 2 | Letter 5 Q3 2026 原信发布主体 | [查看档案](funds/Situational%20Awareness%20LP.md) |
-| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [DoorDash CEO: Customer Obsession, Surviving S…](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market) | 1 | 1 | 2 | Y Combinator 官方 YouTube 频道，Lightcone 与 Startup Podcast 原视频发布入口。 | [查看档案](funds/Y%20Combinator.md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [DoorDash CEO: Customer Obsession, Surviving S…](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market) | 1 | 1 | 2 | 官方视频发布频道 | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)

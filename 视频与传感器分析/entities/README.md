@@ -18,7 +18,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Jeff Pu 蒲得宇 (@sssjeffpu) | [X](https://x.com/sssjeffpu) | [iPhone Air 2 and iPhone 18 Rumored to Feature…](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) | 1 | 1 | 1 | 科技供应链与存储价格周期核心分析师 | [查看档案](people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) |
+| Jeff Pu 蒲得宇 (@sssjeffpu) | [X](https://x.com/sssjeffpu) | [iPhone Air 2 and iPhone 18 Rumored to Feature…](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) | 1 | 1 | 1 | — | [查看档案](people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)

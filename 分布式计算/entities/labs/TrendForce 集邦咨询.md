@@ -2,10 +2,10 @@
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
-- 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：TrendForce 官网主页
+- 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
+- 核心定位与说明：独立半导体市场研究机构
 - 关联账号与官方入口：
-  - Official Site（TrendForce 集邦咨询）：[机构／作者主页](https://www.trendforce.com/) · 登记对象 `digest-publisher-0717feda953cabb51bbd48ff` — TrendForce 官网主页
+  - website（TrendForce 集邦咨询）：[机构／作者主页](https://www.trendforce.com/) · 登记对象 `digest-publisher-0717feda953cabb51bbd48ff` — 独立半导体市场研究机构
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -15,6 +15,19 @@
 <!-- curated-profile:end -->
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [RAM prices could be cut in half in 2028 and even hit "pre-AI pricing," analysts say, but Micron and SK Hynix warn the shortage isn't ending](../../blogs/RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md)
+
+2026-11-30 · 来源：Micron FY26Q4 & SK Hynix 26Q3 财报 × TrendForce · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md) · [微信原件](../../../../raw/4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19) · 固定版本 `digest-material-4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19@1`
+
+> Chinese securities firm GF Securities now expects conventional DRAM to cost \$8 per GB in 2028 under its main scenario, which is half of the \$16 per GB it projects for 2027, and the firm’s most bearish scenario goes all the way down to \$4. Global market research service TrendForce also thinks DRAM contract prices could start falling in early 2028. But before you hold off on that RAM upgrade for GTA 6, both expect prices to keep climbing in the first half of 2027.
+
+关联一手材料：
+
+- Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028（TrendForce 集邦咨询）· [原站](https://www.trendforce.com/presscenter/news/20261127-13327.html) · [本地原件](../../../../raw/74e64b5ea86f5a7c381da7e14f617d574bf1fa970561df6c0c8d1a0e26b9b851) · 版本 `digest-material-74e64b5ea86f5a7c381da7e14f617d574bf1fa970561df6c0c8d1a0e26b9b851@1`
+  > TrendForce’s latest memory industry findings indicate that supply chain participants have been reassessing their production and sales plans for 2027 and 2028 since early 4Q26, resulting in a slight slowdown in overall DRAM procurement momentum. — 原文提取
 
 ### [DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)
 
@@ -34,6 +47,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：Micron 2026-09-30 FY26 Q4 财报电话会完整官方逐字稿（包含 CEO Sanjay Mehrotra「2027 年产能超 75% 已锁单」及「尚无法预见供需重回平衡时间点」原话上下文）以及广发证券 Jeff Pu 机构版原件均受机构/转录门禁限制未取回全文；SK Hynix「2029 年前实质售罄」系 CEO 郭鲁正公开表态与媒体转述，10-28 官方新闻稿书面确认的定量数字为「2027–2028 年逾 50% 产能已签 LTA」及「结构性短缺持续至 2030 年」。 [线索](https://investors.micron.com/)（关联：[《RAM prices could be cut in half in 2028 and even hit "pre-AI pricing," analysts say, but Micron and SK Hynix warn the shortage isn't ending》](../../blogs/RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md)）
 - `unavailable`：广发证券（GF Securities）香港 2026-11-26 机构版原始 PDF 研报属付费客户闭源分发，@sssjeffpu X 账号未公开原件；TrendForce 2026-11-25 官方新闻稿已取回完整正文（\$1.15T DRAM / \$419.3B NAND），但完整分品类价格表属付费会员数据，与各原厂 LTA 锁价地板条款均待后续季报交叉核验。 [线索](https://www.trendforce.com/presscenter/news/20261125-13321.html)（关联：[《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)）
 
+- [《RAM prices could be cut in half in 2028 and even hit "pre-AI pricing," analysts say, but Micron and SK Hynix warn the shortage isn't ending》](../../blogs/RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md)：本条目先交叉链接库内既有导读《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》（含 TrendForce 11-25 产值预测与广发证券 11-26 纪要），并穿透补采四份一手原件与法定文件（巡检线索来自 Windows Latest 2026-11-30）：① TrendForce 2026-11-27 最新官方新闻稿（trendforce.com，明确 2028Q1 全品类转跌基准与 2027Q4 提前转跌悲观情景及美国中期选举/BIS 出口管制/NVIDIA Neocloud 融资收紧三大催化）；② Micron 2026-09-30 FY26 Q4 财报新闻稿（investors.micron.com，单季营收 \$542.3 亿、GAAP 毛利率 86.8%、FQ1-27 指引 \$615 亿±\$15 亿）；③ Micron FY26 Form 10-K（2026-10-09 提交，披露 take-or-pay 战略客户协议含上下限价格带与现金押金、Idaho 首座新晶圆厂 2027 年中首片出片、HBM4E 2027 年爬坡）；④ SK Hynix 2026-10-28 Q3 财报官方新闻稿（news.skhynix.com，单季营收 104.62 万亿韩元、营业利润率 80%、2027–2028 年超 50% 产能已签含区间调价机制的 5 年期 LTA、预期短缺持续至 2030 年）。
 - [《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》](../../blogs/DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)：广发证券（香港）海外科技研究主管 Jeff Pu 蒲得宇在 2026-11-26 内存专题报告中采纳 TrendForce 2026-11-25 行业判断，将 2027 年四个季度传统 DRAM 合约价环比涨幅预测从 10%/7%/5%/3% 下调至 6%/3%/0%/0%（全年累计约 +9%，下半年持平），主因中国云厂受 GPU 供应受限削减非 LTA 服务器 DRAM 订单（约影响全球需求 1%，被北美 CSP 增量吸收）及消费电子（PC/手机）降配。报告估算 2026/2027/2028 年 DRAM 供需缺口仍维持 -5%/-5%/-4%，并首次给出 2028 年三情景定价：悲观/基准/乐观分别对应常规 DRAM \$4.0/\$8.0/\$12.0 per GB（较 2027 年基准 \$16/GB 分别下跌 75%/50%/25%，对应行业毛利率 60%/80%/87%），HBM 则为 \$20.7/\$23.7/\$29.6 per GB（较 2027 年 \$29.6/GB 变化 -30%/-20%/0%，毛利率 67%/73%/78%），对应 Micron 2028 年 EPS \$54/\$124/\$194、SK Hynix EPS \$15/\$30/\$42。尽管预期 2028 年价格均值回归，广发证券仍对 Micron、SK Hynix 与 Samsung Electronics 维持建设性看法（依托潜在减产托底 LTA 地板价）。

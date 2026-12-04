@@ -19,6 +19,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- → HandsOn · 合作 / 联合研发 · Co-maintainer with Tsinghua C3I（rule_verified/verified）
 - ← [光轮智能（Lightwheel）](../companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 供应 / 服务 [2026-10-16..至今]（rule_verified/verified）
 - → [Tsinghua University](../labs/Tsinghua%20University.md) · 合作 / 联合研发 · HandsOn Newton + Wuji Hand 2 Dataset · joint\_research [2026-10-19..至今]（rule_verified/verified）
 - ← [王旭佩](../people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md) · 任职 / 隶属 [2026-01-08..至今]（rule_verified/verified）

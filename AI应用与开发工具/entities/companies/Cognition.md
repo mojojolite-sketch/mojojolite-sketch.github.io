@@ -19,7 +19,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Cerebras Systems Inc. · 供应 / 服务（rule_verified/verified）
+- ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 供应 / 服务（rule_verified/verified）
 - → Itaú Unibanco · 供应 / 服务（rule_verified/verified）
 - ← LTM · 合作 / 联合研发（rule_verified/verified）
 - ← Chris Degnan · 任职 / 隶属 · CRO [2026-09-30..至今]（rule_verified/verified）

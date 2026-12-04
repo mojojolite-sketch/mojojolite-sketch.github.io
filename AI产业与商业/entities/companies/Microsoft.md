@@ -16,6 +16,7 @@
 
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · 至少 449 亿美元 Azure 算力（rule_verified/verified）
+- ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 合作 / 联合研发 · Microsoft Marketplace & Oct 2026 hyperscaler cloud inference deal (earnings call)（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
 
 

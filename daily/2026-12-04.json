@@ -1,0 +1,1188 @@
+{
+  "date": "2026-12-04",
+  "weekday": "周五",
+  "generated_at": "2026-12-04T02:21:36+00:00",
+  "headline": "具身智能 · 分布式计算 · AI训练与数据 · AI应用与开发工具（10 篇一手研究更新：TsinghuaC3I/HandsOn · GitHub、Amazon Q3 2026 & re:Invent 官方发布 · PyTorch (TorchNeuron)、Cerebras Systems 26Q3 Form 8-K / 10-Q、a16z News · Eva Steinman, Daisy Wolf & Oliver Hsu、RoboKrunch · Unitree Dex5-S 官网规格）",
+  "counts": {
+    "discovered_total": 10,
+    "approved_updates": 10,
+    "pending_tg": 0,
+    "skipped_tg": 0,
+    "approved_sources": 133,
+    "probation_sources": 64,
+    "recommended_sources": 6,
+    "open_questions": 226,
+    "casualties_30d": 1,
+    "casualties_total": 7
+  },
+  "top_signals": [
+    {
+      "id": "d0208",
+      "sector": "具身智能",
+      "title": "HandsOn: GPT-6.2 Astra Zero-Shot Benchmark Results and Leaderboard Update",
+      "source": "TsinghuaC3I/HandsOn · GitHub",
+      "origin_url": "https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HandsOn_%20GPT-6.2%20Astra%20Zero-Shot%20Benchmark%20Results%20and%20Leaderboard%20Update.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "HandsOn 仓库于 2026-11-28 发布 GPT-6.2 Astra 在 zero-shot move_eef 协议（每任务 10 次固定试验、100 次调用预算）下的评测结果，并在 2026-11-30 提交（1ba76dd）中更新了重置失败候选跳过与排行榜提交校验规则：GPT-6.2 Astra 取得 Core-50 9.20%（46/500）、Transfer-16 3.13%（5/160）、All 66 7.73%（51/660）…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.99
+    },
+    {
+      "id": "d0209",
+      "sector": "分布式计算",
+      "title": "Amazon Trainium Outside AWS in 2027: Impact on AI Chip Adoption",
+      "source": "Amazon Q3 2026 & re:Invent 官方发布 · PyTorch (TorchNeuron)",
+      "origin_url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Amazon%20Trainium%20Outside%20AWS%20in%202027_%20Impact%20on%20AI%20Chip%20Adoption.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "2026-11-12 分析指出：Amazon 于 2026-10-29 Q3 财报电话会确认计划自 2027 年底起向 AWS 外部数据中心供应 Trainium 芯片（Trainium 与 Graviton 收入承诺均同比增超 20 倍，AWS Q3 营收增 39.3% 至 460 亿美元，客户单季节省超 20 亿美元）。但在软件栈成熟度上…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.95
+    },
+    {
+      "id": "d0210",
+      "sector": "分布式计算",
+      "title": "Cerebras Lifts Q4 Guidance Above Street as Management Sees 2027 Revenue Tripling",
+      "source": "Cerebras Systems 26Q3 Form 8-K / 10-Q",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Cerebras%20Lifts%20Q4%20Guidance%20Above%20Street%20as%20Management%20Sees%202027%20Revenue%20Tripling.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "汇总 Cerebras Q3 财报后的产能与客户增量信号：管理层将 2026 全年 Core 收入指引中值上调至约 9.5–9.6 亿美元，并披露 2026 年 10 月与微软签署云推理协议（继 AWS、Oracle 后第三家超大规模云客户）；2027 年底前规划交付约 700 MW 数据中心产能（超 75% 位于美国境外）并引入 Flex 与 Sanmina 扩产。大客户与三大云厂集中签约进一步加剧中小客户在 CS-4 爬坡期面临产能挤出的验证压力",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.95
+    },
+    {
+      "id": "d0206",
+      "sector": "具身智能",
+      "title": "Infinite Hands: Healthcare’s Robotics Moment",
+      "source": "a16z News · Eva Steinman, Daisy Wolf & Oliver Hsu",
+      "origin_url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Infinite%20Hands_%20Healthcare%E2%80%99s%20Robotics%20Moment.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands . You can feel a lump…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.94
+    },
+    {
+      "id": "d0211",
+      "sector": "具身智能",
+      "title": "Unitree's $6,500 Dexterous Hand Brings Humanoid Manipulation to the Masses",
+      "source": "RoboKrunch · Unitree Dex5-S 官网规格",
+      "origin_url": "https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%27s%20%246%2C500%20Dexterous%20Hand%20Brings%20Humanoid%20Manipulation%20to%20the%20Masses.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "分析宇树 Dex5-S 22 自由度仿生灵巧手（¥39,900 / 约 $6,500）的技术架构：全 22 关节采用直驱电机配合双编码器与全反向驱动（backdrivable）设计，外力冲击时可顺应卸力以保护内部微齿轮箱免受打齿磨损，并与标称 ≥30 万次空载抓握寿命的 Wuji Hand 等直驱/微传动方案形成量产可靠性对比",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.94
+    },
+    {
+      "id": "d0212",
+      "sector": "AI训练与数据",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "source": "BAIR (Berkeley AI Research) · FrontierCS 2",
+      "origin_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Delete%20the%20Paper%2C%20Beat%20the%20Authors_%20Introducing%20FrontierCS%202.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "BAIR introduces FrontierCS 2, a benchmark of 48 open-ended R&D tasks across 13 CS domains constructed by removing each published paper's key contribution from its repository. Agents get 5 hours with a development workload judge an…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.94
+    },
+    {
+      "id": "d0213",
+      "sector": "具身智能",
+      "title": "Future Representation Distillation for Imagination-free World Action Models",
+      "source": "KAIST (Jaehyeong Jo, Seonghyeon Ye 等) · arXiv:2611.04527v2",
+      "origin_url": "https://arxiv.org/abs/2611.04527v2",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Future%20Representation%20Distillation%20for%20Imagination-free%20World%20Action%20Models.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "World Action Models (WAMs) use the predictive knowledge of pretrained video diffusion models for robot control through future video prediction. However, iterative video denoising is costly, and inaccurate visual predictions can co…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.87
+    },
+    {
+      "id": "d0214",
+      "sector": "具身智能",
+      "title": "Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation",
+      "source": "MSU · NVIDIA Research (WACV 2027 / arXiv:2605.20085)",
+      "origin_url": "https://arxiv.org/pdf/2605.20085",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Spatially%20Prompted%20Visual%20Trajectory%20Prediction%20for%20Egocentric%20Manipulation.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "Language instructions offer a flexible way to specify task semantics but can become ambiguous in cluttered scenes containing multiple visually similar objects and candidate targets. We study Spatially Prompted Visual Trajectory Pr…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.84
+    },
+    {
+      "id": "d0207",
+      "sector": "AI应用与开发工具",
+      "title": "We Built An AI Coworker At YC That You Can Use For Free",
+      "source": "YC Labs (Y Combinator) · GitHub yc-software/qm",
+      "origin_url": "https://labs.ycombinator.com/qm/",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=We%20Built%20An%20AI%20Coworker%20At%20YC%20That%20You%20Can%20Use%20For%20Free.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness. Try QM here: Apply to Y Combinator:",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.83
+    },
+    {
+      "id": "d0215",
+      "sector": "分布式计算",
+      "title": "RAM prices could be cut in half in 2028 and even hit \"pre-AI pricing,\" analysts say, but Micron and SK Hynix warn the shortage isn't ending",
+      "source": "Micron FY26Q4 & SK Hynix 26Q3 财报 × TrendForce",
+      "origin_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "Reports GF Securities analyst Jeff Pu's late-November X post revising 2027 conventional DRAM contract price QoQ growth down from +10%/+7%/+5%/+3% to +6% in Q1, +3% in Q2, and 0% in Q3–Q4 2027. Against an estimated $16/GB 2027 base…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.8
+    }
+  ],
+  "pending_cards": [],
+  "quant_observations": [
+    {
+      "sector": "具身智能",
+      "source": "GitHub (TsinghuaC3I/HandsOn)",
+      "metric_text": "HandsOn 仓库于 2026-11-28 发布 GPT-6.2 Astra 在 zero-shot move_eef 协议（每任务 10 次固定试验、100 次调用预算）下的评测结果，并在 2026-11-30 提交（1ba76dd）中更新了重置失败候…",
+      "url": "https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "I/O Fund",
+      "metric_text": "2026-11-12 分析指出：Amazon 于 2026-10-29 Q3 财报电话会确认计划自 2027 年底起向 AWS 外部数据中心供应 Trainium 芯片（Trainium 与 Graviton 收入承诺均同比增超 20 倍，AWS Q3 营…",
+      "url": "https://io-fund.com/ai-stocks/amazon-trainium-outside-aws-2027-ai-chip-adoption"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "BigGo Finance",
+      "metric_text": "汇总 Cerebras Q3 财报后的产能与客户增量信号：管理层将 2026 全年 Core 收入指引中值上调至约 9.5–9.6 亿美元，并披露 2026 年 10 月与微软签署云推理协议（继 AWS、Oracle 后第三家超大规模云客户）",
+      "url": "https://finance.biggo.com/news/c3c671ba-5f70-4758-83b8-08daae1c3226"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "BigGo Finance",
+      "metric_text": "2027 年底前规划交付约 700 MW 数据中心产能（超 75% 位于美国境外）并引入 Flex 与 Sanmina 扩产",
+      "url": "https://finance.biggo.com/news/c3c671ba-5f70-4758-83b8-08daae1c3226"
+    },
+    {
+      "sector": "具身智能",
+      "source": "RoboKrunch",
+      "metric_text": "分析宇树 Dex5-S 22 自由度仿生灵巧手（¥39,900 / 约 $6,500）的技术架构：全 22 关节采用直驱电机配合双编码器与全反向驱动（backdrivable）设计，外力冲击时可顺应卸力以保护内部微齿轮箱免受打齿磨损，并与标称 ≥30 万次…",
+      "url": "https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Windows Latest (citing Jeff Pu @sssjeffpu / GF Securities)",
+      "metric_text": "Reports GF Securities analyst Jeff Pu's late-November X post revising 2027 conventional DRAM contract price QoQ growth down…",
+      "url": "https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Windows Latest (citing Jeff Pu @sssjeffpu / GF Securities)",
+      "metric_text": "Against an estimated $16/GB 2027 base…",
+      "url": "https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/"
+    }
+  ],
+  "sector_increments": {
+    "具身智能": [
+      {
+        "id": "d0208",
+        "sector": "具身智能",
+        "title": "HandsOn: GPT-6.2 Astra Zero-Shot Benchmark Results and Leaderboard Update",
+        "source": "TsinghuaC3I/HandsOn · GitHub",
+        "origin_url": "https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HandsOn_%20GPT-6.2%20Astra%20Zero-Shot%20Benchmark%20Results%20and%20Leaderboard%20Update.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "HandsOn 仓库于 2026-11-28 发布 GPT-6.2 Astra 在 zero-shot move_eef 协议（每任务 10 次固定试验、100 次调用预算）下的评测结果，并在 2026-11-30 提交（1ba76dd）中更新了重置失败候选跳过与排行榜提交校验规则：GPT-6.2 Astra 取得 Core-50 9.20%（46/500）、Transfer-16 3.13%（5/160）、All 66 7.73%（51/660）…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.99
+      },
+      {
+        "id": "d0206",
+        "sector": "具身智能",
+        "title": "Infinite Hands: Healthcare’s Robotics Moment",
+        "source": "a16z News · Eva Steinman, Daisy Wolf & Oliver Hsu",
+        "origin_url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Infinite%20Hands_%20Healthcare%E2%80%99s%20Robotics%20Moment.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands . You can feel a lump…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.94
+      },
+      {
+        "id": "d0211",
+        "sector": "具身智能",
+        "title": "Unitree's $6,500 Dexterous Hand Brings Humanoid Manipulation to the Masses",
+        "source": "RoboKrunch · Unitree Dex5-S 官网规格",
+        "origin_url": "https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%27s%20%246%2C500%20Dexterous%20Hand%20Brings%20Humanoid%20Manipulation%20to%20the%20Masses.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "分析宇树 Dex5-S 22 自由度仿生灵巧手（¥39,900 / 约 $6,500）的技术架构：全 22 关节采用直驱电机配合双编码器与全反向驱动（backdrivable）设计，外力冲击时可顺应卸力以保护内部微齿轮箱免受打齿磨损，并与标称 ≥30 万次空载抓握寿命的 Wuji Hand 等直驱/微传动方案形成量产可靠性对比",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.94
+      },
+      {
+        "id": "d0213",
+        "sector": "具身智能",
+        "title": "Future Representation Distillation for Imagination-free World Action Models",
+        "source": "KAIST (Jaehyeong Jo, Seonghyeon Ye 等) · arXiv:2611.04527v2",
+        "origin_url": "https://arxiv.org/abs/2611.04527v2",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Future%20Representation%20Distillation%20for%20Imagination-free%20World%20Action%20Models.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "World Action Models (WAMs) use the predictive knowledge of pretrained video diffusion models for robot control through future video prediction. However, iterative video denoising is costly, and inaccurate visual predictions can co…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.87
+      },
+      {
+        "id": "d0214",
+        "sector": "具身智能",
+        "title": "Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation",
+        "source": "MSU · NVIDIA Research (WACV 2027 / arXiv:2605.20085)",
+        "origin_url": "https://arxiv.org/pdf/2605.20085",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Spatially%20Prompted%20Visual%20Trajectory%20Prediction%20for%20Egocentric%20Manipulation.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "Language instructions offer a flexible way to specify task semantics but can become ambiguous in cluttered scenes containing multiple visually similar objects and candidate targets. We study Spatially Prompted Visual Trajectory Pr…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.84
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "d0207",
+        "sector": "AI应用与开发工具",
+        "title": "We Built An AI Coworker At YC That You Can Use For Free",
+        "source": "YC Labs (Y Combinator) · GitHub yc-software/qm",
+        "origin_url": "https://labs.ycombinator.com/qm/",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=We%20Built%20An%20AI%20Coworker%20At%20YC%20That%20You%20Can%20Use%20For%20Free.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness. Try QM here: Apply to Y Combinator:",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.83
+      }
+    ],
+    "分布式计算": [
+      {
+        "id": "d0209",
+        "sector": "分布式计算",
+        "title": "Amazon Trainium Outside AWS in 2027: Impact on AI Chip Adoption",
+        "source": "Amazon Q3 2026 & re:Invent 官方发布 · PyTorch (TorchNeuron)",
+        "origin_url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Amazon%20Trainium%20Outside%20AWS%20in%202027_%20Impact%20on%20AI%20Chip%20Adoption.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "2026-11-12 分析指出：Amazon 于 2026-10-29 Q3 财报电话会确认计划自 2027 年底起向 AWS 外部数据中心供应 Trainium 芯片（Trainium 与 Graviton 收入承诺均同比增超 20 倍，AWS Q3 营收增 39.3% 至 460 亿美元，客户单季节省超 20 亿美元）。但在软件栈成熟度上…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.95
+      },
+      {
+        "id": "d0210",
+        "sector": "分布式计算",
+        "title": "Cerebras Lifts Q4 Guidance Above Street as Management Sees 2027 Revenue Tripling",
+        "source": "Cerebras Systems 26Q3 Form 8-K / 10-Q",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Cerebras%20Lifts%20Q4%20Guidance%20Above%20Street%20as%20Management%20Sees%202027%20Revenue%20Tripling.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "汇总 Cerebras Q3 财报后的产能与客户增量信号：管理层将 2026 全年 Core 收入指引中值上调至约 9.5–9.6 亿美元，并披露 2026 年 10 月与微软签署云推理协议（继 AWS、Oracle 后第三家超大规模云客户）；2027 年底前规划交付约 700 MW 数据中心产能（超 75% 位于美国境外）并引入 Flex 与 Sanmina 扩产。大客户与三大云厂集中签约进一步加剧中小客户在 CS-4 爬坡期面临产能挤出的验证压力",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.95
+      },
+      {
+        "id": "d0215",
+        "sector": "分布式计算",
+        "title": "RAM prices could be cut in half in 2028 and even hit \"pre-AI pricing,\" analysts say, but Micron and SK Hynix warn the shortage isn't ending",
+        "source": "Micron FY26Q4 & SK Hynix 26Q3 财报 × TrendForce",
+        "origin_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "Reports GF Securities analyst Jeff Pu's late-November X post revising 2027 conventional DRAM contract price QoQ growth down from +10%/+7%/+5%/+3% to +6% in Q1, +3% in Q2, and 0% in Q3–Q4 2027. Against an estimated $16/GB 2027 base…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.8
+      }
+    ],
+    "AI训练与数据": [
+      {
+        "id": "d0212",
+        "sector": "AI训练与数据",
+        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "source": "BAIR (Berkeley AI Research) · FrontierCS 2",
+        "origin_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Delete%20the%20Paper%2C%20Beat%20the%20Authors_%20Introducing%20FrontierCS%202.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "BAIR introduces FrontierCS 2, a benchmark of 48 open-ended R&D tasks across 13 CS domains constructed by removing each published paper's key contribution from its repository. Agents get 5 hours with a development workload judge an…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.94
+      }
+    ]
+  },
+  "source_recommendations": [
+    {
+      "entity_ref": "digest-publisher-3ad87811a4d86a2ab0357f32",
+      "source_id": "src-digest-publisher-3ad87811a4d86a2ab0357f32",
+      "name": "Linxi Fan",
+      "entity_kind": "个人",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "X @DrJimFan",
+          "url": "https://x.com/DrJimFan",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/DrJimFan",
+      "provenance_path": "Linxi Fan ─引用→ NVIDIA GEAR Lab",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+        "url": "https://research.nvidia.com/labs/lpr/vflash/",
+        "principles_str": "1.2/1.4/1.3"
+      },
+      "rec_score": 0.7864,
+      "graph_prior": 0.85,
+      "best_posterior": 0.67,
+      "n_items": 8,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.67",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-691ec8cd04cf53a08a13eb2c",
+      "source_id": "src-digest-publisher-691ec8cd04cf53a08a13eb2c",
+      "name": "Jim Fan",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "X @DrJimFan",
+          "url": "https://x.com/DrJimFan",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/DrJimFan",
+      "provenance_path": "Jim Fan ─引用→ NVIDIA GEAR Lab",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+        "url": "https://research.nvidia.com/labs/lpr/vflash/",
+        "principles_str": "1.2/1.4/1.3"
+      },
+      "rec_score": 0.7849,
+      "graph_prior": 0.85,
+      "best_posterior": 0.67,
+      "n_items": 8,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.67",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "aws",
+      "source_id": "src-aws",
+      "name": "Amazon Web Services (AWS)",
+      "entity_kind": "专栏/账号",
+      "role": "data",
+      "role_label": "原料型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "SEC CIK:0001018724",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (aws.amazon.com)",
+          "url": "https://aws.amazon.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (ir.aboutamazon.com)",
+          "url": "https://ir.aboutamazon.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+      "provenance_path": "Amazon Web Services (AWS) ─被投→ OpenAI ─合著/同一主体/引用→ OpenAI",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "principles_str": "1.7/1.2/0.0"
+      },
+      "rec_score": 0.5783,
+      "graph_prior": 0.52,
+      "best_posterior": 0.53,
+      "n_items": 7,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "有利益标注，默认试用期由结果说话",
+      "entity_edge_count": 34,
+      "entity_edge_neighbors": 29,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "competes_with",
+        "invested_in",
+        "partners_with",
+        "produces",
+        "regulatory_or_legal",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "amazon",
+      "source_id": "src-amazon",
+      "name": "Amazon.com, Inc. (NASDAQ: AMZN)",
+      "entity_kind": "公司",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "SEC CIK:0001018724",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (ir.aboutamazon.com)",
+          "url": "https://ir.aboutamazon.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (aboutamazon.com)",
+          "url": "https://www.aboutamazon.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0001018724",
+      "provenance_path": "Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─合著/同一主体/引用→ OpenAI",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "principles_str": "1.7/1.2/0.0"
+      },
+      "rec_score": 0.5716,
+      "graph_prior": 0.5,
+      "best_posterior": 0.53,
+      "n_items": 7,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议继续验证/转正",
+      "suggested_code": "try",
+      "why_reason": "有利益标注，默认试用期由结果说话",
+      "entity_edge_count": 34,
+      "entity_edge_neighbors": 29,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "competes_with",
+        "invested_in",
+        "partners_with",
+        "produces",
+        "regulatory_or_legal",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-d4d07700eb2d869306643fab",
+      "source_id": "src-digest-publisher-d4d07700eb2d869306643fab",
+      "name": "Xingang Guo",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI训练与数据",
+      "channels": [
+        {
+          "label": "GitHub @xingang2",
+          "url": "https://github.com/xingang2",
+          "type": "github_release"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/xingang2",
+      "provenance_path": "Xingang Guo ─同一主体→ Xingang Guo ─任职→ Scale AI Labs ─同一主体→ Scale AI Labs",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp",
+        "url": "https://arxiv.org/abs/2610.08966",
+        "principles_str": "1.3/1.5/0.0"
+      },
+      "rec_score": 0.5175,
+      "graph_prior": 0.44,
+      "best_posterior": 0.49,
+      "n_items": 1,
+      "incentive_flags": [],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "收缩品味 0.49，样本少",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-3ce7852b2587aa30bdb99bcf",
+      "source_id": "src-digest-publisher-3ce7852b2587aa30bdb99bcf",
+      "name": "Mihail Eric",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI应用与开发工具",
+      "channels": [
+        {
+          "label": "GitHub @mihail911",
+          "url": "https://github.com/mihail911",
+          "type": "github_release"
+        },
+        {
+          "label": "X @mihail_eric",
+          "url": "https://x.com/mihail_eric",
+          "type": "x_account"
+        },
+        {
+          "label": "官网 (mihaileric.com)",
+          "url": "https://www.mihaileric.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/mihail911",
+      "provenance_path": "Mihail Eric ─同一主体→ Mihail Eric ─任职→ Stanford University ─任职→ Andrew Huberman",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici",
+        "url": "https://github.com/mihail911/modern-software-dev-assignments",
+        "principles_str": "1.0/1.2/0.0"
+      },
+      "rec_score": 0.5123,
+      "graph_prior": 0.44,
+      "best_posterior": 0.47,
+      "n_items": 1,
+      "incentive_flags": [],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "收缩品味 0.47，样本少",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with"
+      ]
+    }
+  ],
+  "source_rec_formula": "0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge >= 3 · 同主体去重 + 赛道均衡）",
+  "low_snr_alerts": [
+    {
+      "entity_ref": "account-youtube-hailunzihellen",
+      "source_id": "src-account-youtube-hailunzihellen",
+      "name": "海伦子Hellen · YouTube频道",
+      "status": "approved",
+      "hits_30d": 0,
+      "skips_30d": 54,
+      "empirical_snr": 0.018
+    }
+  ],
+  "bubble_watch": {
+    "total_cases": 7,
+    "cases_last_30d": 1,
+    "cases_last_90d": 2,
+    "total_funding_burned_usd": 3195200000.0,
+    "total_funding_burned_label": "$3.2B",
+    "recent_30d_funding_usd": 25200000.0,
+    "recent_30d_funding_label": "$25.2M",
+    "cases": [
+      {
+        "id": "rocket_2026_11",
+        "company": "Rocket (Rocket.new / DhiWise)",
+        "sector": "AI应用与开发工具",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2026-11-29",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "约 $60M 实收估值（曾按 $500M 洽谈 B 轮）",
+        "total_funding_usd": 25200000.0,
+        "total_funding_label": "$25.2M",
+        "lead_investors": [
+          "Salesforce Ventures",
+          "Accel",
+          "Together Fund"
+        ],
+        "exit_outcome": "2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服",
+        "failure_mechanism": "冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）",
+        "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "blog_id": "055e1c2aaa4c0f9e9694374d6a3ea9557041b6d431a9852e1d1d2cb410669f93",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md"
+      },
+      {
+        "id": "character_ai_2026_10",
+        "company": "Character.AI",
+        "sector": "AI产业与商业",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2026-10-13",
+        "peak_valuation_usd": 2700000000.0,
+        "peak_valuation_label": "$2.7B（2024 Google 交易口径；2022 独角兽）",
+        "total_funding_usd": 150000000.0,
+        "total_funding_label": "$150M+ 股权融资",
+        "lead_investors": [],
+        "exit_outcome": "2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney",
+        "failure_mechanism": "核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压",
+        "primary_url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "builder_ai_2025_05",
+        "company": "Builder.ai (Engineer.ai)",
+        "sector": "AI应用与开发工具",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2025-05-20",
+        "peak_valuation_usd": 1500000000.0,
+        "peak_valuation_label": "逾 $1B（约 $1.5B）",
+        "total_funding_usd": 450000000.0,
+        "total_funding_label": "逾 $450M",
+        "lead_investors": [
+          "Qatar Investment Authority",
+          "Microsoft",
+          "Insight Partners"
+        ],
+        "exit_outcome": "2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零",
+        "failure_mechanism": "多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付",
+        "primary_url": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "humane_2025_02",
+        "company": "Humane",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2025-02-18",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "未公开披露",
+        "total_funding_usd": 230000000.0,
+        "total_funding_label": "逾 $230M",
+        "lead_investors": [
+          "Sam Altman",
+          "Tiger Global",
+          "SoftBank"
+        ],
+        "exit_outcome": "2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服",
+        "failure_mechanism": "无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半",
+        "primary_url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "forward_health_2024_11",
+        "company": "Forward (Forward Health)",
+        "sector": "AI医药",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2024-11-13",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "$1B",
+        "total_funding_usd": 400000000.0,
+        "total_funding_label": "逾 $400M（报道口径约 $657M）",
+        "lead_investors": [
+          "Khosla Ventures",
+          "Founders Fund",
+          "SoftBank"
+        ],
+        "exit_outcome": "2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人",
+        "failure_mechanism": "脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本",
+        "primary_url": "https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "adept_ai_2024_06",
+        "company": "Adept AI",
+        "sector": "AI应用与开发工具",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-06-28",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "约 $1B",
+        "total_funding_usd": 415000000.0,
+        "total_funding_label": "逾 $415M",
+        "lead_investors": [
+          "NVIDIA",
+          "Microsoft",
+          "Atlassian",
+          "Workday"
+        ],
+        "exit_outcome": "2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型",
+        "failure_mechanism": "同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛",
+        "primary_url": "https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "inflection_ai_2024_03",
+        "company": "Inflection AI",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-03-21",
+        "peak_valuation_usd": 4000000000.0,
+        "peak_valuation_label": "约 $4B",
+        "total_funding_usd": 1525000000.0,
+        "total_funding_label": "约 $1.525B",
+        "lead_investors": [
+          "Microsoft",
+          "Reid Hoffman",
+          "Greylock"
+        ],
+        "exit_outcome": "2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室",
+        "failure_mechanism": "面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金",
+        "primary_url": "https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      }
+    ]
+  },
+  "health": {
+    "active_sources": 197,
+    "healthy": 139,
+    "failing": 25,
+    "unchecked": 33,
+    "failing_list": [
+      {
+        "source_id": "src-digest-publisher-0e331aeed9369ce29fe2c231",
+        "name": "Yuefan Wang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:50:26+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-2b3bfddb6ab82a83142c031d",
+        "name": "Zhiding Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:50:48+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-350bf020b3671ac159d15bdb",
+        "name": "Siemens",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 22,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-691ec8cd04cf53a08a13eb2c",
+        "name": "Jim Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:51:35+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-99dc431c9db69ad1a374119c",
+        "name": "Ruijie Zheng",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:52:58+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 12
+      },
+      {
+        "source_id": "src-digest-publisher-ccefce2a9b95eebedaf6b0bc",
+        "name": "Joao Pedro Araujo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:54:53+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-d8194bae8af2e06e777d4230",
+        "name": "Tong Zhang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:55:13+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 20
+      },
+      {
+        "source_id": "src-digest-publisher-f1179d2ba56d960557974221",
+        "name": "Lawrence Berkeley National Laboratory",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4157a09baf5cc55ea9a8684",
+        "name": "Yoko Li",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": 2
+      },
+      {
+        "source_id": "src-entity-company-siemens",
+        "name": "Siemens AG",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-x-sssjeffpu",
+        "name": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-02T00:42:12+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 4
+      },
+      {
+        "source_id": "src-digest-publisher-2439953f6ef4ab53af2b0809",
+        "name": "Joel Jang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:50:45+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 6
+      },
+      {
+        "source_id": "src-digest-publisher-3ad87811a4d86a2ab0357f32",
+        "name": "Linxi Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:51:04+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 14
+      },
+      {
+        "source_id": "src-veolia",
+        "name": "Veolia Environnement S.A. (EPA: VIE)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-17T05:28:42+00:00",
+        "consecutive_failures": 5,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-5b56bd4a1fb2eb8311cbf607",
+        "name": "Dantong Niu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:51:35+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-6b1354e1d40079a47ee664e3",
+        "name": "Yuvan Sharma",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:51:37+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-digest-publisher-aea538a5072419423e99fc06",
+        "name": "Yuke Zhu",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:53:43+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-digest-publisher-af43bbad1597cb609db15ac8",
+        "name": "Roei Herzig",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:53:43+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-source-58a2ce1b50d12822cd129c5a",
+        "name": "SEC 10-Q Filings (Vertiv / Modine / nVent)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-585d192b75f0ee95ccf4b7f2",
+        "name": "Bertie Vidgen",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:51:34+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-digest-publisher-7aa1e856b7cbdffff912f205",
+        "name": "Deepu Talla",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-b0dcc20744db44cb4a834e78",
+        "name": "Yunfan Jiang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-03T01:53:51+00:00",
+        "consecutive_failures": 1,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-entity-person-ankur-handa",
+        "name": "Ankur Handa",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-dieter-fox",
+        "name": "Dieter Fox",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": null
+      }
+    ],
+    "healthy_sample": [
+      {
+        "source_id": "src-account-youtube-a16z",
+        "name": "a16z · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:44:59+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-account-youtube-hailunzihellen",
+        "name": "海伦子Hellen · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:44:59+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-airship-ai",
+        "name": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-04T00:45:04+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 6
+      },
+      {
+        "source_id": "src-akamai",
+        "name": "Akamai Technologies, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-04T00:45:06+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-anthropic",
+        "name": "Anthropic, PBC",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-04T00:45:20+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 23
+      },
+      {
+        "source_id": "src-digest-publisher-0119e3c0582045cad3b4a0e1",
+        "name": "Maxinsights",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:45:25+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-digest-publisher-04d39e8bd5d50dd5367f9de9",
+        "name": "OpenAI",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:45:42+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 26
+      },
+      {
+        "source_id": "src-digest-publisher-11ab626d68d50461e40c8045",
+        "name": "Scale AI Labs",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:45:50+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 11
+      },
+      {
+        "source_id": "src-digest-publisher-2117f23fb1458a432298746f",
+        "name": "Railway",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:46:01+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2adea3662600b0664f737c5f",
+        "name": "General Intuition",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:46:08+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-3cf11b73405ca65371f6f47c",
+        "name": "中科星图",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-04T00:46:56+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-3ebb2f29af869bcb006daec0",
+        "name": "Modular",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:47:06+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 23
+      },
+      {
+        "source_id": "src-digest-publisher-41a4277f72420d8601ffbc0b",
+        "name": "Spark Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:47:08+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-44ce915c0f16a6a79b181ec5",
+        "name": "InSpatio (影溯)",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:47:11+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-4c0d9709d6f395322b5d7464",
+        "name": "Alex Zheng (@AIex_3)",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-04T00:47:26+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 7
+      }
+    ]
+  }
+}

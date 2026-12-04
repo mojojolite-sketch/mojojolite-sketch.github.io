@@ -23,7 +23,7 @@
 - ← [Cristiano Amon](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Cristiano%20Amon.md) · 任职 / 隶属 · President & CEO [2021-06-30..至今]（decision1_verified/verified）
 - → [Meta](../companies/Meta.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
 - → Alphawave Semi · 并购 / 接盘 · SerDes / UCIe 高速互连 IP，约24亿美元 EV [2025-12-18..至今]（rule_verified/verified）
-- ← SK Hynix · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
+- ← [SK Hynix](../companies/SK%20Hynix.md) · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
 - → [HUMAIN](../companies/HUMAIN.md) · 供应 / 服务 · 200 MW AI200/AI250 推理方案 · AI200/AI250 rack-scale inference [2025-10-01..至今]（rule_verified/verified）
 
 

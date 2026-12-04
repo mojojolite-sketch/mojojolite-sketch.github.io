@@ -3,14 +3,21 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：Y Combinator 官方 YouTube 频道，Lightcone 与 Startup Podcast 原视频发布入口。
+- 核心定位与说明：官方视频发布频道
 - 关联账号与官方入口：
-  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — Y Combinator 官方 YouTube 频道，Lightcone 与 Startup Podcast 原视频发布入口。
+  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — 官方视频发布频道
+
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 机构概况：Y Combinator（YC）创立于 2005 年，总部位于美国旧金山，是全球知名早期科技创业加速器与风险投资机构，覆盖企业软件、AI 应用、基础设施与具身智能等多个早期孵化赛道。
+- 内部工程研发（YC Labs）：旗下研究与工程实验室 YC Labs 负责将 YC 内部实践转化为开源基础设施与公开技术产品，包括面向团队的多人协作代理编排框架 QM（Quartermaster，github.com/yc-software/qm）。
+<!-- curated-profile:end -->
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Circleback](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
 - → [Ping Labs (T3 Tools)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
+- ← [YC Labs](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/YC%20Labs.md) · 任职 / 隶属 · Internal R&D and open-source lab（rule_verified/verified）
 - → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
 - → [Stably AI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Stably%20AI.md) · 投资 / 领投（rule_verified/verified）
 - → [The Prompting Company](../companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
