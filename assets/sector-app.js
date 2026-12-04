@@ -728,6 +728,14 @@ function openBlogModal(blogRef, updateHash = true) {
     .filter(e => (e.blogFiles || []).includes(b.rawFile))
     .map(e => ({ id: e.id, name: e.name, catBadge: e.catBadge, relLabel: '' }));
 
+  const renderBlogCrossRefElement = (peers) => {
+    const html = renderBlogCrossRefBlock(b, peers);
+    if (!html) return null;
+    const tmp = document.createElement('div');
+    tmp.innerHTML = html;
+    return tmp.firstElementChild;
+  };
+
   const renderLoadedBlog = () => {
     let cleanBody = b.body || '';
     if (cleanBody.startsWith('## 针对性追查与回应')) {
@@ -761,14 +769,44 @@ function openBlogModal(blogRef, updateHash = true) {
     populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers);
   };
 
-  const stackReady = !DATA.engineeringStack || !DATA.engineeringStack.dataRef || Array.isArray(DATA.engineeringStack.layers);
-  if ((b._detailLoaded || typeof b.body === 'string') && stackReady) {
+  const patchBlogCrossRefAfterStack = () => {
+    if (mySeq !== readerLoadSeq) return;
+    const latentEdges = (DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || [];
+    if (!latentEdges.length) return;
+    const lineagePeers = findOverlapLineageBlogs(b);
+    const nextEl = renderBlogCrossRefElement(lineagePeers);
+    if (!nextEl) return;
+    const existingEl = contentEl.querySelector('.blog-crossref-block');
+    if (existingEl) {
+      existingEl.replaceWith(nextEl);
+    } else {
+      const anchorEl = contentEl.querySelector('details.fiveq-drawer.audit-drawer, .blog-nav-foot');
+      if (anchorEl && anchorEl.parentNode === contentEl) {
+        contentEl.insertBefore(nextEl, anchorEl);
+      } else {
+        contentEl.appendChild(nextEl);
+      }
+    }
+  };
+
+  const stackNeedsLazyLoad = Boolean(DATA.engineeringStack && DATA.engineeringStack.dataRef && !Array.isArray(DATA.engineeringStack.layers));
+  const detailReady = Boolean(b._detailLoaded || typeof b.body === 'string');
+  const detailPromise = detailReady
+    ? Promise.resolve(b)
+    : (() => {
+        contentEl.innerHTML = '<p class="muted" style="padding:20px 0;">加载导读正文…</p>';
+        populateReaderSidebar(null, b.linkedNodes || [], blogEntities, []);
+        return ensureBlogDetail(b).then(() => {
+          if (mySeq === readerLoadSeq) renderLoadedBlog();
+        });
+      })();
+
+  if (detailReady) {
     renderLoadedBlog();
-  } else {
-    contentEl.innerHTML = '<p class="muted" style="padding:20px 0;">加载导读正文…</p>';
-    populateReaderSidebar(null, b.linkedNodes || [], blogEntities, []);
-    Promise.all([ensureBlogDetail(b), ensureEngineeringStack()]).then(() => {
-      if (mySeq === readerLoadSeq) renderLoadedBlog();
+  }
+  if (stackNeedsLazyLoad) {
+    Promise.all([detailPromise, ensureEngineeringStack()]).then(() => {
+      patchBlogCrossRefAfterStack();
     });
   }
   openFullPageReader('#blog=' + encodeURIComponent(b.rawFile), updateHash);
@@ -1745,7 +1783,16 @@ renderArchive();
     return { layers, entities, multiEntities, blogs, claimById, layerById, nodes, entStats, blogStats, buildClusters };
   }
 
-  const stackModel = buildStackViewModel();
+  let stackModel = buildStackViewModel();
+  let stackModelLayerCount = stackModel.layers.length;
+  function ensureStackModel() {
+    const liveLayers = Array.isArray(stackData.layers) ? stackData.layers.length : 0;
+    if (liveLayers !== stackModelLayerCount) {
+      stackModel = buildStackViewModel();
+      stackModelLayerCount = stackModel.layers.length;
+    }
+    return stackModel;
+  }
 
   function getActiveCouplingContext() {
     const entPairs = stackModel.entStats.pairsGe2;
@@ -2403,6 +2450,11 @@ renderArchive();
 
   function renderStackView() {
     if (!stackCanvasEl) return;
+    if (stackData.dataRef && !Array.isArray(stackData.layers)) {
+      ensureEngineeringStack().then(() => renderStackView());
+      return;
+    }
+    ensureStackModel();
     updateStackTopPills();
     const ctx = getActiveCouplingContext();
     renderCouplingCanvas(ctx);
