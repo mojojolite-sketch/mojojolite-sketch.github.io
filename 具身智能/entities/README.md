@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 210 | 126 | 90 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 137 | 253 | 114 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 211 | 126 | 91 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 142 | 258 | 115 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 13 | 15 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 78 | 113 | 71 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 79 | 114 | 72 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -333,6 +333,7 @@
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 姜旭 (Roger Jiang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
+| 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
 | 朱军 (Jun Zhu) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E6%9C%B1%E5%86%9B%20%28Jun%20Zhu%29.md) |
 | 李飞飞 (Fei-Fei Li) | [个人学术主页](https://profiles.stanford.edu/fei-fei-li)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) +2 | 3 | 3 | 12 | 复用库内已有李飞飞主体 | [查看档案](people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) |
 | 王旭佩 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md) |
@@ -378,6 +379,8 @@
 | Embo | [Official Website](https://embo.com/)、[X](https://x.com/EmboAI)、[YouTube](https://youtube.com/@Embo_AI) | [Introducing Embo](https://embo.com/introducing-embo) +1 | 1 | 2 | 4 | 美国旧金山具身世界模型公司 Embo 官网 Embo 官方 X 账号（2025-06-30 注册，Location: San Francis… | [查看档案](companies/Embo.md) |
 | Faction | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Faction.md) |
 | FANUC | [official\_website](https://www.fanuc.co.jp/) | [FANUC History](https://www.fanuc.co.jp/en/profile/history) | 1 | 1 | 3 | 确认企业分拆沿革与全球工业机器人产线演进 | [查看档案](companies/FANUC.md) |
+| Figure AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Figure%20AI.md) |
+| Figure AI 官网 | [official\_site](https://www.figure.ai/) | [F.02 Decommission](https://www.figure.ai/news/f-02-decommission) | 1 | 1 | 2 | F.02 / F.03 / Helix 官方消息来源 | [查看档案](companies/Figure%20AI%20%E5%AE%98%E7%BD%91.md) |
 | Firefly (T-Chip Technology) | [官网](https://www.t-firefly.com/) | [ICORE-3572Q38 RK3572 AI System on Module \| Fi…](https://www.t-firefly.com/products/icore-3572q38) | 1 | 1 | 3 | RK3572 下游核心板竞品参照主体 | [查看档案](companies/Firefly%20%28T-Chip%20Technology%29.md) |
 | Foxglove | [YouTube](https://www.youtube.com/@foxglovedev)、[Official Site](https://foxglove.dev/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) +7 | 3 | 8 | 6 | 官方直播与技术演示频道 Foxglove 产品官网与文档体系母体入口 | [查看档案](companies/Foxglove.md) |
 | Galbot (银河通用) | [Official Website](https://www.galbot.com/)、[GitHub](https://github.com/GalaxyGeneralRobotics) | [ALV Project Page: Advancing Whole-Body Intell…](https://galaxygeneralrobotics.github.io/alv/) +2 | 1 | 3 | 2 | Galaxy General Robotics 官方网站。 GalaxyGeneralRobotics GitHub 组织。 | [查看档案](companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) |
@@ -397,6 +400,9 @@
 | Lambda Inc. | [Company Official Site](https://lambda.ai/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Lambda Inc. 官网 | [查看档案](companies/Lambda%20Inc..md) |
 | Li Auto | — | 待补 | 1 | 0 | 8 | — | [查看档案](companies/Li%20Auto.md) |
 | Light Origins (亮源新创) | [Official Website](https://www.lightorigins.com/)、[GitHub](https://github.com/lightorigins)、[Hugging Face](https://huggingface.co/LightOriginsHQ) | [LightNav-0.5：以“世界即程序”规模化 Real2Sim2Real，迈向开放世界…](https://www.lightorigins.com/blog/lightnav-0.5) +3 | 1 | 4 | 2 | 官网关于我们与团队页 开源代码仓库与评测脚本主入口 开源模型权重发布入口 | [查看档案](companies/Light%20Origins%20%28%E4%BA%AE%E6%BA%90%E6%96%B0%E5%88%9B%29.md) |
+| LimX Dynamics (X) | [x](https://x.com/LimX_Dynamics) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) | 1 | 1 | 2 | 官方动态发布渠道 | [查看档案](companies/LimX%20Dynamics%20%28X%29.md) |
+| LimX Dynamics 官网 | [official\_site](https://www.limxdynamics.com/en) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) +3 | 1 | 4 | 2 | 2026 年半年累计融资 4 亿美元官方披露 | [查看档案](companies/LimX%20Dynamics%20%E5%AE%98%E7%BD%91.md) |
+| limxdynamics | [github](https://github.com/limxdynamics)、[huggingface](https://huggingface.co/limxdynamics)、[youtube](https://www.youtube.com/@LimXDynamics) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) | 1 | 1 | 2 | 开源 FluxVLA Engine 与机器人软件栈仓库 开源具身模型与数据集发布入口 真机全自主长时程演示与产品发布频道 | [查看档案](companies/limxdynamics.md) |
 | Machenta | [Official Website](https://machenta.com/)、[X](https://x.com/Machenta_) | [Introducing Instant Robot Learning \| Machenta](https://machenta.com/blog/instant-robot-learning) +1 | 4 | 2 | 7 | Vision-Demo-Action (VDA) 模型发布方 Machenta 官方发布账号 | [查看档案](companies/Machenta.md) |
 | MakerMods | [official\_website](https://www.makermods.ai/) | [MakerMods Physical AI Infrastructure](https://www.makermods.ai/) | 1 | 1 | 3 | 由Founders, Inc.支持，Metal Arm文档按MIT开源 | [查看档案](companies/MakerMods.md) |
 | Maniformer (觅蜂科技) | [机构官网](https://www.maniformer.ai/) | [\[2609.16684\] MEgoVista: Multi-view Ego-aware …](https://arxiv.org/abs/2609.16684) +1 | 1 | 2 | 2 | 上海觅蜂具身智能科技有限公司（Maniformer）。 | [查看档案](companies/Maniformer%20%28%E8%A7%85%E8%9C%82%E7%A7%91%E6%8A%80%29.md) |
@@ -518,6 +524,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 42HOW Robotics | [tech\_media](https://ai.42how.com/en) | [LimX Dynamics Launches Skill Store to Deploy …](https://ai.42how.com/en/article/limx-oli-robot-skill-store) | 1 | 1 | 2 | 具身智能现场报道渠道 | [查看档案](labs/42HOW%20Robotics.md) |
 | Allen Institute for AI (Ai2) | [Official](https://allenai.org/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) +1 | 2 | 2 | 4 | Ai2 PRIOR / Molmo 团队 | [查看档案](labs/Allen%20Institute%20for%20AI%20%28Ai2%29.md) |
 | allenai | [GitHub](https://github.com/allenai) | [MolmoAct2](https://arxiv.org/abs/2605.02881) +1 | 2 | 2 | 3 | 开源 MolmoAct2 权重、训练代码与三大机器人数据集 | [查看档案](labs/allenai.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [Haozhi Qi's Homepage](https://haozhi.io/) | 1 | 1 | 3 | Amazon FAR 科研归属 | [查看档案](labs/Amazon%20FAR.md) |
