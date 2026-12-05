@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 48 | 24 | 25 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 31 | 41 | 21 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 49 | 24 | 26 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 32 | 44 | 22 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 3 | 4 | 4 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 14 | 16 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -34,6 +34,9 @@
 | Ineffable Intelligence | [X](https://x.com/IneffableLabs) | [查看档案](companies/Ineffable%20Intelligence.md) |
 | Jonas Mueller | [Hugging Face](https://huggingface.co/jonasmueller) | [查看档案](people/Jonas%20Mueller.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [查看档案](companies/Mercor%20Intelligence.md) |
+| Muchen AI（沐晨科技） | [Product Portal](https://cooperation.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
+| Muchen AI（沐晨科技） | [Product Portal](https://data.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
+| Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [查看档案](people/Peter%20Holderrieth.md) |
 | Qiuyang Mang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) | [查看档案](people/Qiuyang%20Mang.md) |
@@ -97,6 +100,7 @@
 | Xuanchang Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Xuanchang) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Xuanchang%20Zhang.md) |
 | Yann LeCun (@ylecun) | [X](https://x.com/ylecun) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资1… | [查看档案](people/Yann%20LeCun%20%28%40ylecun%29.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
+| 刘宇 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%88%98%E5%AE%87.md) |
 | 吴睿睿 | — | 待补 | 2 | 0 | 4 | — | [查看档案](people/%E5%90%B4%E7%9D%BF%E7%9D%BF.md) |
 
 <a id="companies"></a>
@@ -124,6 +128,7 @@
 | Mercor | [Official Site](https://www.mercor.com/)、[Hugging Face](https://huggingface.co/mercor) | [Organizing human intelligence for the entire …](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy) +1 | 2 | 2 | 1 | Mercor 主站入口 Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | GitHub 官方组织入口 | [查看档案](companies/Mercor%20Intelligence.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [A benchmark map of the US economy \| Mercor](https://www.mercor.com/research/labor-index/benchmark-map/) +2 | 3 | 3 | 1 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
+| Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | NVIDIA | [机构官网](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) | 1 | 1 | 4 | — | [查看档案](companies/NVIDIA.md) |
 | OpenAI | [Official Website](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 1 | API 官方文档发布主体 | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
