@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | 深度｜Instinct 创始人 Noah：Token 消耗已降到十分之一，再过 12-18 个月，个… | David Senra · Noah Shinn (Instinct) 访谈 & Instinct / Noah Shinn 官网 | 4 | 有来源缺口 | [查看导读](%E6%B7%B1%E5%BA%A6%EF%BD%9CInstinct%20%E5%88%9B%E5%A7%8B%E4%BA%BA%20Noah%EF%BC%9AToken%20%E6%B6%88%E8%80%97%E5%B7%B2%E9%99%8D%E5%88%B0%E5%8D%81%E5%88%86%E4%B9%8B%E4%B8%80%EF%BC%8C%E5%86%8D%E8%BF%87%2012-18%20%E4%B8%AA%E6%9C%88%EF%BC%8C%E4%B8%AA%E4%BA%BA%20Agent%20%E7%9A%84%E7%AE%97%E5%8A%9B%E6%88%90%E6%9C%AC%E5%8F%AF%E4%BB%A5%E5%BF%BD%E7%95%A5.md) |
 | 2026-12-02 | Qualcomm CEO on what 6G will unlock | Sources (Alex Heath) · Cristiano Amon 完整专访 + Qualcomm 6G / X105 / 3GPP Rel-21 官方发布 | 2 | 有来源缺口 | [查看导读](Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md) |
 | 2026-12-02 | AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件 | Aries Global & TechCrunch (via General Catalyst CVF) | 7 | 有来源缺口 | [查看导读](AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md) |
 | 2026-12-01 | Why Great Founders Obsess Over Every Dollar | David Senra (Founders Podcast) · Carl Pei 母访谈完整逐字稿 | 2 | 有来源缺口 | [查看导读](Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md) |

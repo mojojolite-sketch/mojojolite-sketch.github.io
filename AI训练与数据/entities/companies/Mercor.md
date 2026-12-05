@@ -28,7 +28,7 @@
 - ← [General Catalyst](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/General%20Catalyst.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Osvald Nitski · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Brendan Foody](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Brendan%20Foody.md) · 创立 · Co-founder & CEO [2023-04-01..至今]（rule_verified/verified）
-- ← Felicis · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- ← [Felicis](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/funds/Felicis.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← Benchmark · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← [Edward Hu](../people/Edward%20Hu.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Surya Midha · 创立 · Co-founder & COO [2023-04-01..至今]（rule_verified/verified）

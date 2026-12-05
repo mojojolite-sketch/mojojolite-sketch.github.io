@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：持续跟踪报道 Project Prometheus \$6.2B 启动轮及 General Agents（Ace VLA 模型）并购动态。
+- 核心定位与说明：Enterprise and robotics news outlet
 - 关联账号与官方入口：
-  - News Media（SiliconANGLE）：[机构／作者主页](https://siliconangle.com/) · 登记对象 `digest-publisher-8a21eabdf4469ef2070b3994` — 持续跟踪报道 Project Prometheus \$6.2B 启动轮及 General Agents（Ace VLA 模型）并购动态。
+  - website（SiliconANGLE）：[机构／作者主页](https://siliconangle.com/) · 登记对象 `digest-publisher-8a21eabdf4469ef2070b3994` — Enterprise and robotics news outlet
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

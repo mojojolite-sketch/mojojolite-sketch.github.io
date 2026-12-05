@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 211 | 126 | 91 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 142 | 258 | 115 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 13 | 15 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 79 | 114 | 72 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [👤 个人与学者 (People)](#people) | 212 | 126 | 92 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 143 | 259 | 116 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 14 | 16 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 81 | 116 | 73 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -22,6 +22,7 @@
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [查看档案](labs/Amazon%20FAR.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [查看档案](companies/ARISE%20Initiative.md) |
 | arXiv | [arXiv](https://arxiv.org/) | [查看档案](labs/arXiv.md) |
+| Association for Advancing Automation (A3) | [website](https://www.automate.org/) | [查看档案](labs/Association%20for%20Advancing%20Automation%20%28A3%29.md) |
 | Bernhard Kerbl | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) | [查看档案](people/Bernhard%20Kerbl.md) |
 | Bingxin Xu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Bingxin) | [查看档案](people/Bingxin%20Xu.md) |
 | Chancharik Mitra | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mitra%2C+Chancharik) | [查看档案](people/Chancharik%20Mitra.md) |
@@ -41,6 +42,7 @@
 | Evans Han | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Han%2C+Evans) | [查看档案](people/Evans%20Han.md) |
 | Fangzhou Hong | [arXiv](https://arxiv.org/search/?query=Fangzhou+Hong&searchtype=author) | [查看档案](people/Fangzhou%20Hong.md) |
 | Fanqi Lin | [arXiv](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Fanqi) | [查看档案](people/Fanqi%20Lin.md) |
+| Felicis | [website](https://www.felicis.com/) | [查看档案](funds/Felicis.md) |
 | Foxglove | [Official Site](https://foxglove.dev/) | [查看档案](companies/Foxglove.md) |
 | Govind Velamoor | [arXiv](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) | [查看档案](people/Govind%20Velamoor.md) |
 | Haixu Wu（吴海旭） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) | [查看档案](people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) |
@@ -94,6 +96,7 @@
 | Stef Ren | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ren%2C+Stef) | [查看档案](people/Stef%20Ren.md) |
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan) | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
+| TerraFirma | [website](https://terrafirma.inc/) | [查看档案](companies/TerraFirma.md) |
 | UMI-Live Project | [official\_website](https://umi-live.github.io/) | [查看档案](companies/UMI-Live%20Project.md) |
 | UT Austin & MIT | [arXiv](https://arxiv.org/search/?searchtype=author&query=Dass%2C+Shivin) | [查看档案](people/UT%20Austin%20%26%20MIT.md) |
 | VideoDB | [GitHub](https://github.com/video-db) | [查看档案](companies/VideoDB.md) |
@@ -238,6 +241,7 @@
 | Mozes Jacobs | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Jacobs%2C+Mozes) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 哈佛大学（Harvard University）与Goodfire AI研究者，《A Phenomenology of Neural Geo… | [查看档案](people/Mozes%20Jacobs.md) |
 | Mustafa Shukor | [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Shukor%2C+Mustafa) | [SmolVLA: A vision-language-action model for a…](https://arxiv.org/abs/2506.01844) | 1 | 1 | 1 | • SmolVLA论文作者，聚焦低成本高效VLA。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Mustafa%20Shukor.md) |
 | Nikita Rudin | [arXiv](https://arxiv.org/search/?searchtype=author&query=Rudin%2C+Nikita) | [Learning to Walk in Minutes Using Massively P…](https://arxiv.org/abs/2109.11978) | 1 | 1 | 2 | arXiv 作者索引 | [查看档案](people/Nikita%20Rudin.md) |
+| Noah Schochet | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Noah%20Schochet.md) |
 | Oliver Hsu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Oliver%20Hsu.md) |
 | Open X-Embodiment Collaboration (arXiv) | [arXiv](https://arxiv.org/search/?searchtype=author&query=O%27Neill%2C+A) | [Open X-Embodiment: Robotic Learning Datasets …](https://arxiv.org/abs/2310.08864) | 1 | 1 | 1 | 21 家机器人研究机构联合协作项目 | [查看档案](people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) |
 | Pete Florence | [web](https://www.peteflorence.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | MIT CSAIL 博士，前 Google DeepMind 高级研究科学家（IBC、RT-2、PaLM-E 核心作者） | [查看档案](people/Pete%20Florence.md) |
@@ -451,6 +455,7 @@
 | Stereolabs | [Official Website](https://www.stereolabs.com/) | [Stereolabs Launches ZED Box 2 Series for Phys…](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) +1 | 1 | 2 | 2 | 同主体官网入口。 | [查看档案](companies/Stereolabs.md) |
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan)、[official\_site](https://tairos.tencent.com/) | [Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) +1 | 1 | 2 | 3 | 腾讯混元与 Robotics X 联合开源主入口 腾讯具身智能开放平台主入口 | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [TensorWorld — Building physical reality in th…](https://tensorworld.com/) | 1 | 1 | 4 | 北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Nativ… | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
+| TerraFirma | [website](https://terrafirma.inc/) | [TerraFirma · Redefining construction from the…](https://terrafirma.inc/) | 1 | 1 | 3 | Primary company website | [查看档案](companies/TerraFirma.md) |
 | Tesla | [X](https://x.com/Tesla)、[Official Site](https://www.tesla.com/) | [Elon Musk on FSD v15 Reality View, Universal …](https://x.com/elonmusk/status/2124458557525397780) +2 | 3 | 3 | 12 | 发布 FSD (Supervised) v15 推送说明 Tesla 集团官方主站 | [查看档案](companies/Tesla.md) |
 | Tutor Intelligence | [公司官网](https://www.tutorintelligence.com/) | [Investing in Tutor Intelligence](https://www.a16z.news/p/investing-in-tutor-intelligence) +1 | 2 | 2 | 3 | Tutor Intelligence 官方网站入口（对齐主体档案 entity-company-tutorintelligence-c995… | [查看档案](companies/Tutor%20Intelligence.md) |
 | UMI-Live Project | [official\_website](https://umi-live.github.io/) | [UMI-Live for In-The-Wild Bimanual Robotics Da…](https://umi-live.github.io/) | 1 | 1 | 2 | 收录完整硬件组装指引与数据管线说明 | [查看档案](companies/UMI-Live%20Project.md) |
@@ -507,6 +512,7 @@
 | a16z News | [Substack](https://www.a16z.news/) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +2 | 4 | 3 | 8 | Andreessen Horowitz 官方 Substack 出版平台 | [查看档案](funds/a16z%20News.md) |
 | Creandum | [Official Website](https://creandum.com/)、[X](https://x.com/creandum) | [Backing Machenta: the era of Instant Robot Le…](https://creandum.com/stories/backing-machenta/) | 2 | 1 | 3 | 联合领投 Machenta \$40M 种子轮的欧洲风险投资机构 欧洲早期风险投资机构 Creandum 官方社交媒体 | [查看档案](funds/Creandum.md) |
 | cyber·Fund | [Official Website](https://cyber.fund/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) | 1 | 1 | 1 | — | [查看档案](funds/cyber%C2%B7Fund.md) |
+| Felicis | [website](https://www.felicis.com/) | [Breaking Ground: Why Felicis led TerraFirma's…](https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment) | 1 | 1 | 3 | Series B lead investor official domain | [查看档案](funds/Felicis.md) |
 | Framework Ventures | [Official Website](https://framework.ventures/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) | 1 | 1 | 1 | — | [查看档案](funds/Framework%20Ventures.md) |
 | Georgian | [投资机构官网](https://georgian.io/) | [Why Georgian Invested in Path Robotics](https://georgian.io/posts/why-georgian-invested-in-path-robotics) | 1 | 1 | 2 | 专注AI领域的成长型股权投资基金，合伙人Emily Walsh于2026年11月E轮后加入Path Robotics董事会。 | [查看档案](funds/Georgian.md) |
 | Peak XV Partners | [Peak XV Partners Official Website](https://www.peakxv.com/) | [CORRECTING and REPLACING Waymo, Google and Mi…](https://www.businesswire.com/news/home/20261022672609/en/) | 2 | 1 | 4 | — | [查看档案](funds/Peak%20XV%20Partners.md) |
@@ -530,6 +536,7 @@
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [Haozhi Qi's Homepage](https://haozhi.io/) | 1 | 1 | 3 | Amazon FAR 科研归属 | [查看档案](labs/Amazon%20FAR.md) |
 | AR Insider | [Official Site](https://arinsider.co/) | [Niantic Acquires 6d.ai (AR Insider, 2020-03-3…](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/) | 1 | 1 | 4 | 2020 年 3 月 Niantic 收购 6D.ai 原始行业记录 | [查看档案](labs/AR%20Insider.md) |
 | arXiv | [arXiv](https://arxiv.org/) | [InSpatio-WorldFM: An Open-Source Real-Time Ge…](https://arxiv.org/abs/2603.11911) +1 | 1 | 2 | 2 | 与本文发布主体同一 | [查看档案](labs/arXiv.md) |
+| Association for Advancing Automation (A3) | [website](https://www.automate.org/) | [The \$2.9 Billion Construction Robotics Compan…](https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots/boa) | 1 | 1 | 3 | Industry association publication | [查看档案](labs/Association%20for%20Advancing%20Automation%20%28A3%29.md) |
 | BAIR (Berkeley AI Research) | [website](https://bair.berkeley.edu/) | [Visual Imitation Enables Contextual Humanoid …](https://arxiv.org/abs/2505.03729) +8 | 8 | 9 | 22 | UC Berkeley AI Research 官方站点 | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
 | Beijing Academy of Artificial Intelligence (BAAI) | [Official Website](https://www.baai.ac.cn/) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) | 1 | 1 | 2 | 支撑 DexRoam 真机移动操作平台与联合研究。 | [查看档案](labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) |
 | BigGo Finance | [Official Site](https://finance.biggo.com/) | [Zipline CEO Keller Cliffton: 150 Million Auto…](https://finance.biggo.com/news/630b298aba9e4a82) | 1 | 1 | 5 | — | [查看档案](labs/BigGo%20Finance.md) |
@@ -579,6 +586,7 @@
 | Ropedia | [Official Website](https://ropedia.com/) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +1 | 2 | 2 | 5 | Ropedia Research Team 主体。 | [查看档案](labs/Ropedia.md) |
 | RSS (Robotics Science and Systems) | [机构官网 · 同行评议论文集](https://roboticsconference.org/) | [Call for Papers · Robotics: Science and Syste…](https://roboticsconference.org/information/cfp/) | 1 | 1 | 0 | Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文… | [查看档案](labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) |
 | Shanghai AI Lab (上海人工智能实验室) | [Official Site](https://www.shlab.org.cn/) | [BEVFormer: Learning Bird's-Eye-View Represent…](https://arxiv.org/abs/2203.17270) | 1 | 1 | 8 | 主导 OpenDriveLab 自动驾驶基准体系 | [查看档案](labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) |
+| SiliconANGLE | [website](https://siliconangle.com/) | [TerraFirma raises \$290M at a \$2.9B valuation …](https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/) | 1 | 1 | 3 | Enterprise and robotics news outlet | [查看档案](labs/SiliconANGLE.md) |
 | Stanford ILIAD Lab (Dorsa Sadigh) | [Official Website](https://iliad.stanford.edu/) | [Re-Mix: Optimizing Data Mixtures for Large Sc…](https://arxiv.org/abs/2408.14037) +1 | 2 | 2 | 5 | Stanford 具身操控与人机纠偏核心学术小组。 | [查看档案](labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) |
 | Stanford University | [Official Website](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +7 | 5 | 8 | 19 | Stanford University 具身学习研究主体 | [查看档案](labs/Stanford%20University.md) |
 | Stuttgarter Zeitung | [新闻媒体官网](https://www.stuttgarter-zeitung.de/) | [Übernahme beim Kartellamt beantragt: Nun ist …](https://www.stuttgarter-zeitung.de/lokales/goeppingen/uebernahme-beim-kartellamt-beantragt-nun-ist-es-offiziell-tesla-uebernimmt-salacher-emag-79790858.html) | 1 | 1 | 2 | 覆盖 Göppingen 与 Salach 工业带本地报道 | [查看档案](labs/Stuttgarter%20Zeitung.md) |

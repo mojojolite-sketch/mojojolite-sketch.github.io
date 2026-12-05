@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 30 | 29 | 23 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 49 | 52 | 30 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 32 | 31 | 24 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 50 | 54 | 31 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 16 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 20 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -32,9 +32,13 @@
 | Founders Podcast | [Apple Podcasts](https://podcasts.apple.com/us/podcast/founders/id1141877104) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast YouTube | [YouTube](https://www.youtube.com/@founderspodcast1) | [查看档案](companies/Founders%20Podcast%20YouTube.md) |
 | Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
+| Instinct | [Official Website](https://instinct.com/) | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
+| Noah Shinn | [GitHub](https://github.com/noahshinn) | [查看档案](people/Noah%20Shinn.md) |
+| Noah Shinn | [Official Website](https://noahshinn.com/) | [查看档案](people/Noah%20Shinn.md) |
+| Noah Shinn | [X](https://x.com/noahrshinn) | [查看档案](people/Noah%20Shinn.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [查看档案](companies/Nothing.md) |
 | Olivia Moore | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) | [查看档案](people/Olivia%20Moore.md) |
 | Palo Alto Networks | [Investor Relations](https://investors.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
@@ -57,11 +61,12 @@
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +2 | 3 | 3 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Alex Davis | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alex%20Davis.md) |
 | Alex Heath | [Substack](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +10 | 6 | 11 | 10 | Sources (Alex Heath) 官方原站 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主… | [查看档案](people/Alex%20Heath.md) |
+| Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
 | Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
 | Cristiano Amon | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Cristiano%20Amon.md) |
-| David Senra | [Official Website](https://www.davidsenra.com/)、[X](https://x.com/davidsenra)、[YouTube](https://www.youtube.com/@davidsenra)、[rss](https://feeds.megaphone.fm/david-senra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +4 | 5 | 5 | 9 | 提供 Carl Pei 完整单集逐字稿 主持人兼作者 发布 Why Great Founders Obsess Over Every Dol… | [查看档案](people/David%20Senra.md) |
+| David Senra | [Official Website](https://www.davidsenra.com/)、[X](https://x.com/davidsenra)、[YouTube](https://www.youtube.com/@davidsenra)、[rss](https://feeds.megaphone.fm/david-senra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A)、[YouTube](https://www.youtube.com/@DavidSenra) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +5 | 6 | 6 | 12 | 主持人兼制片人 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口… | [查看档案](people/David%20Senra.md) |
 | David Senra Newsletter | [Substack](https://davidsenra.substack.com/) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | davidsenra.substack.com | [查看档案](people/David%20Senra%20Newsletter.md) |
 | Egon Durban | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Egon%20Durban.md) |
 | Import AI (Jack Clark) | [website](https://jack-clark.net/) | [Import AI 482: Huawei kernel benchmarks; airb…](https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/) | 1 | 1 | 0 | Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站 | [查看档案](people/Import%20AI%20%28Jack%20Clark%29.md) |
@@ -71,6 +76,7 @@
 | Michael Mitterlehner | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Michael%20Mitterlehner.md) |
 | MrBeast | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/MrBeast.md) |
 | Nikesh Arora | [x](https://x.com/nikesharora) | [How to Win Deals & Grow a \$250B Business \| Ni…](https://www.davidsenra.com/episode/nikesh-arora) | 1 | 1 | 3 | Palo Alto Networks 董事长兼 CEO 本人公开言论入口 | [查看档案](people/Nikesh%20Arora.md) |
+| Noah Shinn | [X](https://x.com/noahrshinn)、[Official Website](https://noahshinn.com/)、[GitHub](https://github.com/noahshinn) | [The \$10B AI Assistant Challenging Meta, OpenA…](https://www.davidsenra.com/episode/noah-shinn) +1 | 1 | 2 | 3 | 单集页嘉宾关注入口 含教育、Sierra 履历与发表论文列表 Reflexion 等项目仓库 | [查看档案](people/Noah%20Shinn.md) |
 | Olivia Moore | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) | 1 | 1 | 2 | — | [查看档案](people/Olivia%20Moore.md) |
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam)、[X](https://x.com/sama) | [OpenAI begins testing Private Inference for b…](https://x.com/sama/status/2125638790593274259) | 1 | 1 | 1 | 发布 Private Inference 测试公告的一手账号 | [查看档案](people/Sam%20Altman.md) |
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
@@ -117,6 +123,7 @@
 | Google | [Official Site](https://blog.google/) | [Sundar Pichai on what's next for Google Gemin…](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) | 1 | 1 | 2 | Google 官方发布与产品进展信源 | [查看档案](companies/Google.md) |
 | Granola | — | 待补 | 2 | 0 | 2 | — | [查看档案](companies/Granola.md) |
 | Groq | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Groq.md) |
+| Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 1.01): Agreement t…](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) +2 | 1 | 3 | 3 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
