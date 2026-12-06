@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 32 | 31 | 24 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 50 | 54 | 31 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 34 | 33 | 25 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 52 | 55 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 16 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 20 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -31,6 +31,7 @@
 | Founders Podcast | [Spotify](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast | [Apple Podcasts](https://podcasts.apple.com/us/podcast/founders/id1141877104) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast YouTube | [YouTube](https://www.youtube.com/@founderspodcast1) | [查看档案](companies/Founders%20Podcast%20YouTube.md) |
+| FourWeekMBA | [website](https://fourweekmba.com/) | [查看档案](companies/FourWeekMBA.md) |
 | Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
 | Instinct | [Official Website](https://instinct.com/) | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
@@ -43,11 +44,15 @@
 | Olivia Moore | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) | [查看档案](people/Olivia%20Moore.md) |
 | Palo Alto Networks | [Investor Relations](https://investors.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
+| Sabrina Halper | [website](https://www.sabrinahalper.com/) | [查看档案](people/Sabrina%20Halper.md) |
+| Sabrina Halper | [youtube](https://www.youtube.com/@SabrinaHalper) | [查看档案](people/Sabrina%20Halper.md) |
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam) | [查看档案](people/Sam%20Altman.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [查看档案](companies/Shopify.md) |
 | Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [查看档案](people/Sources%20Podcast.md) |
 | Stripe | [Official Website](https://stripe.com/) | [查看档案](companies/Stripe.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [查看档案](labs/The%20Midas%20Project.md) |
+| Will DePue | [website](https://willdepue.net/) | [查看档案](people/Will%20DePue.md) |
+| Will DePue | [x](https://x.com/willdepue) | [查看档案](people/Will%20DePue.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [查看档案](companies/Work%20365.md) |
 
 <a id="people"></a>
@@ -78,6 +83,7 @@
 | Nikesh Arora | [x](https://x.com/nikesharora) | [How to Win Deals & Grow a \$250B Business \| Ni…](https://www.davidsenra.com/episode/nikesh-arora) | 1 | 1 | 3 | Palo Alto Networks 董事长兼 CEO 本人公开言论入口 | [查看档案](people/Nikesh%20Arora.md) |
 | Noah Shinn | [X](https://x.com/noahrshinn)、[Official Website](https://noahshinn.com/)、[GitHub](https://github.com/noahshinn) | [The \$10B AI Assistant Challenging Meta, OpenA…](https://www.davidsenra.com/episode/noah-shinn) +1 | 1 | 2 | 3 | 单集页嘉宾关注入口 含教育、Sierra 履历与发表论文列表 Reflexion 等项目仓库 | [查看档案](people/Noah%20Shinn.md) |
 | Olivia Moore | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) | 1 | 1 | 2 | — | [查看档案](people/Olivia%20Moore.md) |
+| Sabrina Halper | [website](https://www.sabrinahalper.com/)、[youtube](https://www.youtube.com/@SabrinaHalper) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) | 1 | 1 | 5 | 科技投资人与播客主持人 Sabrina Halper Sabrina Halper 播客视频官方发布频道 | [查看档案](people/Sabrina%20Halper.md) |
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam)、[X](https://x.com/sama) | [OpenAI begins testing Private Inference for b…](https://x.com/sama/status/2125638790593274259) | 1 | 1 | 1 | 发布 Private Inference 测试公告的一手账号 | [查看档案](people/Sam%20Altman.md) |
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
 | Sean Rad (@seanrad) | [X](https://x.com/seanrad) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Sean Rad 官方 X 账号 | [查看档案](people/Sean%20Rad%20%28%40seanrad%29.md) |
@@ -87,6 +93,7 @@
 | Tomasz Tunguz | [Official Site](https://tomtunguz.com/) | [The 10x Wall](https://tomtunguz.com/the-10x-wall/) | 1 | 1 | 1 | — | [查看档案](people/Tomasz%20Tunguz.md) |
 | Victor Huang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Victor) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Victor%20Huang.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Vlad%20Tenev.md) |
+| Will DePue | [x](https://x.com/willdepue)、[website](https://willdepue.net/) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) +1 | 1 | 2 | 5 | 前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants … | [查看档案](people/Will%20DePue.md) |
 | Will Manidis | [作者独立网站](https://willmanidis.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力… | [查看档案](people/Will%20Manidis.md) |
 | 今何在 | [微博 (Weibo)](https://weibo.com/) | [今何在（猴子）：关于AI风险、劳动者替代与有产无产分配矛盾的发言（2026-11-26 微…](https://mp.weixin.qq.com/s/GeOTHRLc2GYwUvrLY0SQ6A) | 1 | 1 | 1 | 中国作家曾雨，网名今何在、昵称猴子，《悟空传》作者 | [查看档案](people/%E4%BB%8A%E4%BD%95%E5%9C%A8.md) |
 
@@ -120,6 +127,7 @@
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/)、[GitHub](https://github.com/fal-ai) | [The work and the people behind the build](https://fal.ai/blog/the-work-and-the-people-behind-the-build) | 1 | 1 | 2 | AI 生成式媒体推理基础设施与 Serverless 云平台 开源 FlashPack 等推理基础设施代码库 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
 | Founders Podcast | [Apple Podcasts](https://podcasts.apple.com/us/podcast/founders/id1141877104)、[Spotify](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj)、[rss](https://feeds.megaphone.fm/DSLLC6297708582) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +3 | 3 | 4 | 6 | Apple Podcasts 频道 ID 1141877104。 Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。… | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast YouTube | [YouTube](https://www.youtube.com/@founderspodcast1) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | @founderspodcast1 | [查看档案](companies/Founders%20Podcast%20YouTube.md) |
+| FourWeekMBA | [website](https://fourweekmba.com/) | [An Ex-OpenAI Researcher's Anthropic Hiring Cl…](https://fourweekmba.com/ai-an-ex-openai-researchers-anthropic-hiring-claim-checked/) | 1 | 1 | 5 | 商业模式分析与 AI 产业事实核查媒体 | [查看档案](companies/FourWeekMBA.md) |
 | Google | [Official Site](https://blog.google/) | [Sundar Pichai on what's next for Google Gemin…](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) | 1 | 1 | 2 | Google 官方发布与产品进展信源 | [查看档案](companies/Google.md) |
 | Granola | — | 待补 | 2 | 0 | 2 | — | [查看档案](companies/Granola.md) |
 | Groq | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Groq.md) |
@@ -138,6 +146,7 @@
 | Robinhood | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Robinhood.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 1 | 1 | 2 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
 | Silver Lake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Silver%20Lake.md) |
+| Snapchat | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/Snapchat.md) |
 | Snowflake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Snowflake.md) |
 | SoftBank | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/SoftBank.md) |
 | SpaceX | [官方网站](https://www.spacex.com/)、[X](https://x.com/SpaceX) | [Space Exploration Technologies Corp. Form 10-…](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) | 1 | 1 | 4 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
