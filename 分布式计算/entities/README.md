@@ -7,8 +7,8 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 39 | 28 | 29 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 95 | 73 | 43 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 10 | 14 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 95 | 74 | 44 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 11 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 17 | 18 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -47,7 +47,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Abdul Dakkak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dakkak%2C+Abdul) | [Matrix Multiplication on Blackwell & Structur…](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1) | 1 | 1 | 0 | — | [查看档案](people/Abdul%20Dakkak.md) |
 | Ace of Razgriz (@raz\_liu) | [X](https://x.com/raz_liu) | [Ace of Razgriz (@raz\_liu) 追踪朱雀三号遥二（Zhuque-3 Y…](https://x.com/raz_liu/status/2089861699444801785) | 1 | 1 | 2 | X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）… | [查看档案](people/Ace%20of%20Razgriz%20%28%40raz_liu%29.md) |
-| Alex Heath | [Substack](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 2 | 1 | 4 | Sources (Alex Heath) 官方原站 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主… | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 2 | 1 | 4 | Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人 | [查看档案](people/Alex%20Heath.md) |
 | Austin Lyons (Chipstrat) | [Substack](https://newsletter.chipstrat.com/) | [My Conversation with Dylan Patel and Stacy Ra…](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel) | 1 | 1 | 0 | • 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis… | [查看档案](people/Austin%20Lyons%20%28Chipstrat%29.md) |
 | Charlie Holtz | [X](https://x.com/charlieholtz) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence… | [查看档案](people/Charlie%20Holtz.md) |
 | Chris Lattner | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lattner%2C+Chris) | [Matrix Multiplication on Blackwell & Structur…](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1) | 1 | 1 | 0 | — | [查看档案](people/Chris%20Lattner.md) |
@@ -75,7 +75,7 @@
 | Raghu Raghuram | [X](https://x.com/RaghuRaghuram)、[rss](https://substack.com/) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期主持之一。 | [查看档案](people/Raghu%20Raghuram.md) |
 | Ram Srinivasan | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Ram%20Srinivasan.md) |
 | Samuel Indyk | [arXiv](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel) | [Reduced-Mass Orbital AI Inference via Integra…](https://arxiv.org/abs/2604.07760) | 1 | 1 | 2 | University of Austin (UATX) 研究人员，arXiv:2604.07760 共同作者。 | [查看档案](people/Samuel%20Indyk.md) |
-| Shaun Maguire | [X](https://x.com/shaunmmaguire) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) +1 | 3 | 2 | 6 | 2026-11-08 公开为 Jensen Huang 辩护的核心投资人 | [查看档案](people/Shaun%20Maguire.md) |
+| Shaun Maguire | [X](https://x.com/shaunmmaguire) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) +1 | 3 | 2 | 6 | — | [查看档案](people/Shaun%20Maguire.md) |
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [Orbital Data Centers: Spacecraft Constraints …](https://arxiv.org/abs/2604.27197) | 1 | 1 | 2 | NASA Jet Propulsion Laboratory (JPL) / Caltech 研究员，长期研究航天器系统工程与轨道数据中心可… | [查看档案](people/Slava%20G.%20Turyshev.md) |
 | Stefanos Kaxiras | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kaxiras%2C+Stefanos) | [Who Needs DRAM? We Have Fiber](https://arxiv.org/abs/2607.08407) | 1 | 1 | 3 | 乌普萨拉大学计算机体系结构讲席教授，长期深耕缓存一致性、内存层级能效与超算互连，主导 Fiber Memory 延迟线权重广播研究。 | [查看档案](people/Stefanos%20Kaxiras.md) |
 | Stephen Gaalema | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) | [Reduced-Mass Orbital AI Inference via Integra…](https://arxiv.org/abs/2604.07760) | 1 | 1 | 2 | 芯片与系统设计工程师（曾任职 Black Forest Engineering / Luminar Technologies），arXiv:… | [查看档案](people/Stephen%20Gaalema.md) |
@@ -94,7 +94,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) +1 | 2 | 2 | 4 | a16z 官方 YouTube 频道 | [查看档案](companies/a16z%20YouTube.md) |
 | AEP Ohio | [Official Website](https://www.aepohio.com/) | [AEP Ohio Updates PUCO on Data Center Load: Fi…](https://www.aepohio.com/company/news/view?releaseID=10753) | 1 | 1 | 3 | AEP 旗下俄亥俄配电公用事业主体，服务中部与南部俄亥俄数据中心走廊 | [查看档案](companies/AEP%20Ohio.md) |
-| Akamai | [Official Site](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | 全球分布式边缘安全与云计算公司（NASDAQ: AKAM），2026Q3 营收 \$1.122B（CIS Compute \$108.8M,… | [查看档案](companies/Akamai.md) |
+| Akamai Technologies, Inc. | [web\_search\_only](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 3 | 3 | 3 | — | [查看档案](companies/Akamai%20Technologies%2C%20Inc..md) |
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [AESO Newsroom: Albertans Asked to Conserve Po…](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/) | 1 | 1 | 2 | 负责阿省电网实时调度、警报发布与大负荷并网队列管理 | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [Alberta Electricity System Events on January …](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf) | 1 | 1 | 2 | 阿省电力与天然气市场独立监管机构 | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Amazon Web Services (AWS) | [website](https://aws.amazon.com/) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +2 | 3 | 3 | 5 | AWS 官方公告站点 | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
@@ -205,6 +205,7 @@
 | Sequoia Capital | [Official Site](https://sequoiacap.com/) | [Google's AI Infrastructure Chief, Amin Vahdat…](https://sequoiacap.com/podcast/google-s-ai-infrastructure-chief-amin-vahdat-on-the-physics-economics-of-frontier-ai) +1 | 2 | 2 | 3 | NuvaCore 种子轮孵化与领投方 | [查看档案](funds/Sequoia%20Capital.md) |
 | Seraphim Space | [机构官网](https://seraphim.vc/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) | 1 | 1 | 3 | • 全球领先的太空科技（SpaceTech）专项风险投资基金与行业研究机构。 • 每季度发布权威《Seraphim SpaceTech In… | [查看档案](funds/Seraphim%20Space.md) |
 | SoftBank Group Corp. | [Official Website](https://group.softbank/) | [SoftBank Group Corp.: SB Energy Announces Pub…](https://group.softbank/en/news/press/20260902) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [Building Rockets to Industrialize Space](https://www.youtube.com/shorts/FZcj_5EorEU) +1 | 2 | 2 | 1 | — | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)

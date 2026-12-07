@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [广发证券（GF Securities）](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) · 任职 / 隶属 · Head of Overseas Technology and Communication Research (GF Securities Hong Kong)（rule_verified/verified）
+- → 广发证券（GF Securities） · 任职 / 隶属 · Head of Overseas Technology and Communication Research (GF Securities Hong Kong)（rule_verified/verified）
 - → Haitong International Securities · 任职 / 隶属 · Former Tech Analyst（曾任） [已离任/曾任]（rule_verified/verified）
 
 

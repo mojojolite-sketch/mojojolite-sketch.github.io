@@ -16,9 +16,9 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Chenlu Ye](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Chenlu%20Ye.md) · 师承 · PhD Advisor（rule_verified/verified）
-- ← [Jiarui Yao](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jiarui%20Yao.md) · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）
-- ← [Hao Bai](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Hao%20Bai.md) · 师承 · PhD Advisor（rule_verified/verified）
+- ← Chenlu Ye · 师承 · PhD Advisor（rule_verified/verified）
+- ← Jiarui Yao · 合作 / 联合研发 · research\_collaboration [2026-11-20..至今]（rule_verified/verified）
+- ← Hao Bai · 师承 · PhD Advisor（rule_verified/verified）
 - → UIUC · 任职 / 隶属（rule_verified/verified）
 
 

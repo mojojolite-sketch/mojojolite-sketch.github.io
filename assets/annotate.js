@@ -25,11 +25,20 @@
     repo: 'rw-annot-repo',
     hidden: 'rw-annot-hidden',
     collapsed: 'rw-annot-collapsed',
-    doc: 'rw-annot-doc:',
+    localDoc: 'rw-annot-local:',
+    ghDoc: 'rw-annot-gh:',
     pending: 'rw-annot-pending',
   };
 
   // ---------- Pure helpers (tested in Node) ----------
+
+  function trimOffsets(text, start, end) {
+    let s = Math.max(0, start);
+    let e = Math.min(text.length, end);
+    while (s < e && /\s/.test(text[s])) s += 1;
+    while (e > s && /\s/.test(text[e - 1])) e -= 1;
+    return e > s ? { start: s, end: e } : null;
+  }
 
   function buildSelector(text, start, end, ctx = CTX) {
     return {
@@ -136,16 +145,18 @@
   }
 
   class LocalAdapter {
-    constructor() { this.kind = 'local'; }
-    cached(scopeKey) { return lsJson(LS.doc + scopeKey, emptyDoc(scopeKey)); }
+    constructor() { this.kind = 'local'; this.prefix = LS.localDoc; }
+    cacheKey(scopeKey) { return this.prefix + scopeKey; }
+    cached(scopeKey) { return lsJson(this.cacheKey(scopeKey), emptyDoc(scopeKey)); }
     async load(scopeKey) { return this.cached(scopeKey); }
-    async save(scopeKey, doc) { lsSet(LS.doc + scopeKey, JSON.stringify(doc)); return 'synced'; }
+    async save(scopeKey, doc) { lsSet(this.cacheKey(scopeKey), JSON.stringify(doc)); return 'synced'; }
   }
 
   class GitHubAdapter extends LocalAdapter {
     constructor(repo, token, fetchImpl) {
       super();
       this.kind = 'github';
+      this.prefix = LS.ghDoc;
       this.repo = repo;
       this.token = token;
       this.fetch = fetchImpl || ((...args) => fetch(...args));
@@ -165,11 +176,11 @@
       const local = this.cached(scopeKey);
       const { doc } = await this.remoteGet(path);
       const merged = { ...emptyDoc(scopeKey), ...(doc || {}), ...local, annotations: mergeAnnotations(doc && doc.annotations, local.annotations) };
-      lsSet(LS.doc + scopeKey, JSON.stringify(merged));
+      lsSet(this.cacheKey(scopeKey), JSON.stringify(merged));
       return merged;
     }
     async save(scopeKey, doc) {
-      lsSet(LS.doc + scopeKey, JSON.stringify(doc));
+      lsSet(this.cacheKey(scopeKey), JSON.stringify(doc));
       const pending = new Set(lsJson(LS.pending, []));
       pending.add(scopeKey);
       lsSet(LS.pending, JSON.stringify([...pending]));
@@ -181,7 +192,7 @@
         if (sha) body.sha = sha;
         const r = await this.fetch(`https://api.github.com/repos/${this.repo}/contents/${path}`, { method: 'PUT', headers: { ...this.headers(), 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
         if (r.ok) {
-          lsSet(LS.doc + scopeKey, JSON.stringify(merged));
+          lsSet(this.cacheKey(scopeKey), JSON.stringify(merged));
           pending.delete(scopeKey);
           lsSet(LS.pending, JSON.stringify([...pending]));
           return 'synced';
@@ -243,14 +254,18 @@
     return { start, end };
   }
 
+  const NO_WRAP_PARENTS = new Set(['TABLE', 'THEAD', 'TBODY', 'TFOOT', 'TR', 'COLGROUP', 'UL', 'OL', 'DL', 'SELECT']);
+
   function wrapOffsets(container, start, end, ann) {
     const map = textMap(container);
     const marks = [];
     for (const e of map.entries) {
       if (e.end <= start || e.start >= end) continue;
       let node = e.node;
+      if (!node.parentNode || (node.parentNode.nodeType === 1 && NO_WRAP_PARENTS.has(node.parentNode.tagName))) continue;
       const s = Math.max(start, e.start) - e.start;
       const t = Math.min(end, e.end) - e.start;
+      if (!/\S/.test(node.nodeValue.slice(s, t))) continue;
       if (t < node.nodeValue.length) node.splitText(t);
       if (s > 0) node = node.splitText(s);
       const mark = document.createElement('mark');
@@ -476,8 +491,9 @@
       const range = sel.getRangeAt(0);
       if (!this.container.contains(range.commonAncestorContainer)) { this.hideBubble(); return; }
       const map = textMap(this.container);
-      const off = rangeToOffsets(range, map);
-      if (!off || !map.text.slice(off.start, off.end).trim()) { this.hideBubble(); return; }
+      const rawOff = rangeToOffsets(range, map);
+      const off = rawOff && trimOffsets(map.text, rawOff.start, rawOff.end);
+      if (!off) { this.hideBubble(); return; }
       const rect = range.getBoundingClientRect();
       this.pending = { selector: { ...buildSelector(map.text, off.start, off.end), blockHint: this.blockHint(range) }, rect };
       this.showBubble(rect);
@@ -547,7 +563,7 @@
       clearTimeout(this.saveTimer);
       const sk = this.scopeKey;
       const doc = this.doc;
-      lsSet(LS.doc + sk, JSON.stringify(doc));
+      lsSet(this.adapter.cacheKey(sk), JSON.stringify(doc));
       this.setStatus('syncing');
       this.saveTimer = setTimeout(async () => {
         try { this.setStatus(await this.adapter.save(sk, doc)); } catch (e) { this.setStatus(String(e.message) === 'conflict' ? 'conflict' : 'offline'); }
@@ -687,6 +703,7 @@
   }
 
   return {
+    trimOffsets,
     buildSelector,
     resolveSelector,
     pageKeyFromPath,

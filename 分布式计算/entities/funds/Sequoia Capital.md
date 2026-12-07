@@ -16,10 +16,10 @@ Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，�
 - → xAI · 投资 / 领投 · Major shareholder（rule_verified/verified）
 - → Evernote · 投资 / 领投 · \$50M Series D Lead（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Sonya Huang · 任职 / 隶属 · Partner（decision1_verified/verified）
-- → [Factory](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Factory.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
+- → Factory · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）
 - → [SpaceX](../companies/SpaceX.md) · Shaun Maguire 领投多轮融资（human_certified/verified）
 - ← [Shaun Maguire](../people/Shaun%20Maguire.md) · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
-- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）
+- → Trajectory · 投资 / 领投 · lead · Series A [2026-10-15..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

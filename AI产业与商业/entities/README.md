@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 34 | 33 | 25 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 34 | 35 | 27 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 52 | 55 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 16 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 20 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -65,7 +65,7 @@
 | @brianmcc (X) | [X](https://x.com/brianmcc) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) | 1 | 1 | 1 | Brian McCullough（《How the Internet Happened》作者） | [查看档案](people/%40brianmcc%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +2 | 3 | 3 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Alex Davis | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alex%20Davis.md) |
-| Alex Heath | [Substack](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +10 | 6 | 11 | 10 | Sources (Alex Heath) 官方原站 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主… | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +12 | 8 | 13 | 12 | Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人 | [查看档案](people/Alex%20Heath.md) |
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
@@ -87,8 +87,8 @@
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam)、[X](https://x.com/sama) | [OpenAI begins testing Private Inference for b…](https://x.com/sama/status/2125638790593274259) | 1 | 1 | 1 | 发布 Private Inference 测试公告的一手账号 | [查看档案](people/Sam%20Altman.md) |
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
 | Sean Rad (@seanrad) | [X](https://x.com/seanrad) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Sean Rad 官方 X 账号 | [查看档案](people/Sean%20Rad%20%28%40seanrad%29.md) |
-| Shaun Maguire | [X](https://x.com/shaunmmaguire) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) +1 | 1 | 2 | 3 | 2026-11-08 公开为 Jensen Huang 辩护的核心投资人 | [查看档案](people/Shaun%20Maguire.md) |
-| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +4 | 5 | 5 | 8 | — | [查看档案](people/Sources%20Podcast.md) |
+| Shaun Maguire | [X](https://x.com/shaunmmaguire) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) +1 | 1 | 2 | 3 | — | [查看档案](people/Shaun%20Maguire.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +6 | 7 | 7 | 10 | — | [查看档案](people/Sources%20Podcast.md) |
 | Thibaut Ceyrolle | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Thibaut%20Ceyrolle.md) |
 | Tomasz Tunguz | [Official Site](https://tomtunguz.com/) | [The 10x Wall](https://tomtunguz.com/the-10x-wall/) | 1 | 1 | 1 | — | [查看档案](people/Tomasz%20Tunguz.md) |
 | Victor Huang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Victor) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Victor%20Huang.md) |

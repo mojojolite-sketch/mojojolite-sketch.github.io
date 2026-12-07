@@ -20,7 +20,7 @@
 - → University of California, Berkeley · 任职 / 隶属 · PhD (BAIR)（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Google Research](../labs/Google%20Research.md) · 任职 / 隶属 · Senior Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Embo](../companies/Embo.md) · 任职 / 隶属 · CTO（rule_verified/verified）
-- → [Meta](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Meta.md) · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）
+- → Meta · 任职 / 隶属 · Researcher (AI at Meta)（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Pieter Abbeel](../people/Pieter%20Abbeel.md) · 师承 · PhD Advisor at UC Berkeley（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Embo](../companies/Embo.md) · 创立 · Co-founder & CTO（rule_verified/verified）
 

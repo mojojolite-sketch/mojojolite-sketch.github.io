@@ -49,3 +49,6 @@
 | Engadget | [Web](https://www.engadget.com/) | [New leaks reveal the iPhone 18e will have a r…](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) | 1 | 1 | 1 | — | [查看档案](labs/Engadget.md) |
 | MacRumors | [MacRumors](https://www.macrumors.com/) | [iPhone Air 2 and iPhone 18 Rumored to Feature…](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) | 1 | 1 | 1 | — | [查看档案](labs/MacRumors.md) |
 | Traffic Technology Today | [Industry Media](https://www.traffictechnologytoday.com/) | [Nashville adds 100 lidar intersections to Blu…](https://www.traffictechnologytoday.com/news/traffic-management/nashville-adds-100-lidar-intersections-to-bluecity-traffic-network.html) | 1 | 1 | 2 | ITS 行业专业媒体入口 | [查看档案](labs/Traffic%20Technology%20Today.md) |
+
+
+待补账号入口：SEC EDGAR。

@@ -17,7 +17,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Discovery Loop](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Discovery%20Loop.md) · 投资 / 领投 · Individual angel investor · Seed [2026-12-02..至今]（rule_verified/verified）
+- → Discovery Loop · 投资 / 领投 · Individual angel investor · Seed [2026-12-02..至今]（rule_verified/verified）
 - → [World Labs](../companies/World%20Labs.md) · 创立 · Co-Founder & CEO · Marble / Atlas（decision1_verified/verified）
 - → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属 · Faculty / Co-author（rule_verified/verified）
 - ← [Danfei Xu](../people/Danfei%20Xu.md) · 师承 · 博士导师（曾任） [已离任/曾任]（decision1_verified/verified）

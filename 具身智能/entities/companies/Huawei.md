@@ -15,8 +15,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [DeepSeek（深度求索）](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) · 供应 / 服务（rule_verified/verified）
-- ← [DeepSeek（深度求索）](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) · 合作 / 联合研发 · hardware\_software\_co\_optimization（rule_verified/verified）
+- → DeepSeek（深度求索） · 供应 / 服务（rule_verified/verified）
+- ← DeepSeek（深度求索） · 合作 / 联合研发 · hardware\_software\_co\_optimization（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

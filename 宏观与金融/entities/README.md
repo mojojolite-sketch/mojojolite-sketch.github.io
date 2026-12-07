@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 9 | 4 | 6 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 32 | 36 | 21 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 10 | 5 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 33 | 37 | 22 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 16 | 23 | 9 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -58,6 +58,7 @@
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
+| Shaun Maguire | [X](https://x.com/shaunmmaguire) | ['No need to panic': CZ, Saylor and crypto lea…](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700) | 1 | 1 | 1 | — | [查看档案](people/Shaun%20Maguire.md) |
 | Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
 
@@ -68,6 +69,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Akamai Technologies, Inc. | [web\_search\_only](https://www.akamai.com/) | [Akamai Technologies, Inc. Form 8-K (Closing o…](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm) | 1 | 1 | 1 | — | [查看档案](companies/Akamai%20Technologies%2C%20Inc..md) |
 | Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 2 | 2 | 7 | 2026-12-02 PQC 迁移联合声明官方承载体之一 | [查看档案](companies/Anthropic.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
 | Blockstream | [github](https://github.com/BlockstreamResearch) | [Hash-based Signature Schemes for Bitcoin (SHR…](https://eprint.iacr.org/2025/2203) | 1 | 1 | 4 | SHRINCS 论文与 shrincs-cpp 实现所属机构 | [查看档案](companies/Blockstream.md) |

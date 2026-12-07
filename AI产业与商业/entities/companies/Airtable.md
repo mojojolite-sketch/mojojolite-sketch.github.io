@@ -13,10 +13,10 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Hyperagent](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Hyperagent.md) · 分拆 / 衍生自 [2026-08-04..至今]（rule_verified/verified）
+- ← Hyperagent · 分拆 / 衍生自 [2026-08-04..至今]（rule_verified/verified）
 - ← [Bending Spoons](../companies/Bending%20Spoons.md) · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）
-- ← [Howie Liu](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Howie%20Liu.md) · 任职 / 隶属 · CEO（曾任） [已离任/曾任 · 截止 2026-09-04]（rule_verified/verified）
-- ← [Howie Liu](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Howie%20Liu.md) · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
+- ← Howie Liu · 任职 / 隶属 · CEO（曾任） [已离任/曾任 · 截止 2026-09-04]（rule_verified/verified）
+- ← Howie Liu · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

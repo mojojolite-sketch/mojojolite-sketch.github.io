@@ -19,8 +19,8 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [SpaceX](../companies/SpaceX.md) · 投资 / 领投 · \$2.00B [2026-03-01..至今]（rule_verified/verified）
-- ← [Ashok Elluswamy](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Ashok%20Elluswamy.md) · 任职 / 隶属 · VP of AI & Autopilot Software（rule_verified/verified）
-- ← [Elon Musk](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Elon%20Musk.md) · 任职 / 隶属 · CEO（rule_verified/verified）
+- ← Ashok Elluswamy · 任职 / 隶属 · VP of AI & Autopilot Software（rule_verified/verified）
+- ← Elon Musk · 任职 / 隶属 · CEO（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

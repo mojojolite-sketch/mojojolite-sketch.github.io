@@ -18,7 +18,7 @@
 
 - → [Oracle](../companies/Oracle.md) · Project Jupiter 最高 2.45GW SOFC 微网（human_certified/verified）
 - → [Amazon Web Services (AWS)](../companies/Amazon%20Web%20Services%20%28AWS%29.md) · 供应 / 服务（rule_verified/verified）
-- ← [Situational Awareness LP](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/Situational%20Awareness%20LP.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
+- ← Situational Awareness LP · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

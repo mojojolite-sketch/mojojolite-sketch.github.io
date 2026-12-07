@@ -16,8 +16,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Steven Bartlett](../../../Longevity/entities/people/Steven%20Bartlett.md) · 创立 · Founder & Host（rule_verified/verified）
-- → [FlightStory Studio](../../../Longevity/entities/companies/FlightStory%20Studio.md) · 任职 / 隶属 · Flagship podcast produced by FlightStory Studio（rule_verified/verified）
+- ← Steven Bartlett · 创立 · Founder & Host（rule_verified/verified）
+- → FlightStory Studio · 任职 / 隶属 · Flagship podcast produced by FlightStory Studio（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

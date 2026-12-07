@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
+- → Amazon.com, Inc. · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
 - → [Amazon FAR](../labs/Amazon%20FAR.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Wilson Yan](../people/Wilson%20Yan.md) · 师承 · PhD Advisor at UC Berkeley（曾任） [已离任/曾任]（rule_verified/verified）
 

@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [David Heinemeier Hansson (DHH)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/David%20Heinemeier%20Hansson%20%28DHH%29.md) · 任职 / 隶属 · Board Member（rule_verified/verified）
+- ← David Heinemeier Hansson (DHH) · 任职 / 隶属 · Board Member（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

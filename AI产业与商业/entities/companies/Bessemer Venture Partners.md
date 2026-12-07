@@ -20,8 +20,8 @@
 - → ServiceTitan · 投资 / 领投 · Early & Growth Investor（rule_verified/verified）
 - ← Talia Goldberg · 任职 / 隶属 · Partner（rule_verified/verified）
 - → Perplexity · 投资 / 领投 · Investor（rule_verified/verified）
-- → [Perceptron](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Perceptron.md) · 投资 / 领投 · Lead · Early（rule_verified/verified）
-- → [Trajectory](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
+- → Perceptron · 投资 / 领投 · Lead · Early（rule_verified/verified）
+- → Trajectory · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

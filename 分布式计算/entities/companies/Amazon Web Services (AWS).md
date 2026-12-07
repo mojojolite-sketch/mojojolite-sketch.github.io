@@ -18,10 +18,10 @@
 
 - ← [Matt Garman](../people/Matt%20Garman.md) · 任职 / 隶属 · CEO [2024-06-03..至今]（human_certified/verified）
 - ← [AEP Ohio](../companies/AEP%20Ohio.md) · 供应 / 服务（rule_verified/verified）
-- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 合作 / 联合研发（rule_verified/verified）
+- → Cognition · 合作 / 联合研发（rule_verified/verified）
 - ← [Bloom Energy](../companies/Bloom%20Energy.md) · 供应 / 服务（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · \$110.0B（rule_verified/verified）
-- ← [Neil Ashton](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Neil%20Ashton.md) · 任职 / 隶属 · Worldwide Technical Lead for CAE（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Neil Ashton · 任职 / 隶属 · Worldwide Technical Lead for CAE（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

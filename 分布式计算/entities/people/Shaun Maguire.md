@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：2026-11-08 公开为 Jensen Huang 辩护的核心投资人
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - X（Shaun Maguire）：[账号主页](https://x.com/shaunmmaguire) · 登记对象 `digest-publisher-3e52bbbb2b4dce5c34e756f6` — 2026-11-08 公开为 Jensen Huang 辩护的核心投资人
+  - X（Shaun Maguire）：[账号主页](https://x.com/shaunmmaguire) · 登记对象 `digest-publisher-3e52bbbb2b4dce5c34e756f6`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

@@ -18,22 +18,22 @@
 - ← [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
-- ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
+- ← Oriol Vinyals · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← [Peter Toth](../people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
-- ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
+- ← Aviral Kumar · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - ← [Sergey Levine](../people/Sergey%20Levine.md) · 任职 / 隶属 · Researcher (Paper Affiliation)（rule_verified/verified）
 - ← Pablo Samuel Castro · 任职 / 隶属 · Researcher（rule_verified/verified）
 - → [Stanford University](../labs/Stanford%20University.md) · 合作 / 联合研发（rule_verified/verified）
 - ← Manzil Zaheer · 任职 / 隶属 · researcher（rule_verified/verified）
 - ← [Danijar Hafner](../people/Danijar%20Hafner.md) · 任职 / 隶属 · Staff Research Scientist (10 years)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [Ronak Malde](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ronak%20Malde.md) · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Ronak Malde · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
 - ← [Andy Zeng](../people/Andy%20Zeng.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
-- ← [Philipp Schmid](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Philipp%20Schmid.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）
+- ← Philipp Schmid · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

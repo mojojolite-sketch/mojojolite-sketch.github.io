@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [UT Austin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/UT%20Austin.md) · 任职 / 隶属 · Alumnus (CS 2021)（曾任） [已离任/曾任]（rule_verified/verified）
+- → UT Austin · 任职 / 隶属 · Alumnus (CS 2021)（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

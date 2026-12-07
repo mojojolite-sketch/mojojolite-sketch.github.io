@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [NVIDIA](../companies/NVIDIA.md) · 合作 / 联合研发 · Pike County 园区租赁残值担保（rule_verified/verified）
-- → [OpenAI](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/OpenAI.md) · 供应 / 服务 · PORTS-Pike 8 GW-IT 20年租约（rule_verified/verified）
+- → OpenAI · 供应 / 服务 · PORTS-Pike 8 GW-IT 20年租约（rule_verified/verified）
 - ← [SoftBank Group Corp.](../funds/SoftBank%20Group%20Corp..md) · 投资 / 领投（rule_verified/verified）
 - ← [GE Vernova](../companies/GE%20Vernova.md) · 供应 / 服务（rule_verified/verified）
 - ← [ING Groep N.V.](../funds/ING%20Groep%20N.V..md) · \$500M 数据中心银团贷 BWIC 拍卖（human_certified/verified）

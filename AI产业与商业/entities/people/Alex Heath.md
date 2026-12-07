@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Sources (Alex Heath) 官方原站 Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人
+- 核心定位与说明：Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人
 - 关联账号与官方入口：
-  - Substack（Alex Heath）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Sources (Alex Heath) 官方原站
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — 科技记者、Sources 主理人兼 Sound Ventures 合伙人
   - YouTube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — Sources Podcast 官方 YouTube 频道
+  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -24,6 +24,32 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)
+
+2026-12-06 · 来源：Sources (Alex Heath) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md) · [微信原件](../../../../raw/b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02) · 固定版本 `digest-material-b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02@1`
+
+> 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.
+
+关联一手材料：
+
+- Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”（Sources (Alex Heath)）· [原站](https://www.youtube.com/shorts/5yCDe6W4dPo) · [本地原件](../../../../raw/b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02) · 版本 `digest-material-b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02@1`
+  > 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury. — 原文提取
+
+### [Sequoia’s Alfred Lin on the possibility of \$30 trillion companies](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md)
+
+2026-12-06 · 来源：Sources (Alex Heath) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md) · [微信原件](../../../../raw/7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0) · 固定版本 `digest-material-7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0@1`
+
+> 【信源巡检核心摘要】 Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.
+
+关联一手材料：
+
+- Sequoia’s Alfred Lin on the possibility of \$30 trillion companies（Sources (Alex Heath)）· [原站](https://www.youtube.com/shorts/g64ujmUW7PM) · [本地原件](../../../../raw/7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0) · 版本 `digest-material-7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0@1`
+  > 【信源巡检核心摘要】 Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury. — 原文提取
 
 ### [Qualcomm CEO on what 6G will unlock](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)
 
@@ -118,6 +144,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：日报收录自动抓取完整正文/播客逐字稿未成功（正文过短或仅含摘要 (157 chars)），当前仅保留 RSS 摘要，待深度处理补抓全文或逐字稿 [线索](https://www.youtube.com/shorts/5yCDe6W4dPo)（关联：[《Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”》](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)）
+- `unavailable`：日报收录自动抓取完整正文/播客逐字稿未成功（正文过短或仅含摘要 (157 chars)），当前仅保留 RSS 摘要，待深度处理补抓全文或逐字稿 [线索](https://www.youtube.com/shorts/g64ujmUW7PM)（关联：[《Sequoia’s Alfred Lin on the possibility of \$30 trillion companies》](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md)）
 - `unavailable`：YouTube Short 原页面（https://www.youtube.com/shorts/sOUWv2y38yQ）因 YouTube 反爬限制（yt-dlp 抓取报错）未能单独提取独立字幕逐字稿，RSS 仅含赞助商提要；已通过穿透 2026-10-08 完整母访谈 43,132 字符 Substack 逐字稿（sources.news/p/qualcomm-ceo-ai-phone）及高通官网 2026 年 6G 官方发布完成全量核查。 [线索](https://www.youtube.com/shorts/sOUWv2y38yQ)（关联：[《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)）
 - `pending_verification`：6G 原型与首颗硅片预计 2028 年洛杉矶奥运会演示、2029–2030 年早期商用，目前尚无全覆盖高清视频上行并发、射频雷达式感知精度、基站改造成本或智能眼镜终端功耗续航的外场商用实测；访谈中关于存储涨价 5x–6x 致当年手机市场下滑 20% 与 2028 年端侧 100B 模型需求亦缺乏第三方出货明细佐证。 [线索](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa)（关联：[《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)）
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/WJc4B5VD88Q）触发 YouTube 机器人验证拦截无法直接提取字幕，且 Sources 原站（https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet）完整长文逐字稿位于 Substack 付费墙后；当前已抓取原站免费精华全文（4,148 字符）并核对公开 13 章节索引（00:00–01:03:14） [线索](https://www.youtube.com/shorts/WJc4B5VD88Q)（关联：[《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
@@ -129,6 +157,8 @@
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/yxndxNh5Rek）与完整访谈视频（https://www.youtube.com/watch?v=wOkZQD\_2wTY）受 YouTube 反爬/IP 限制无法直接提取字幕逐字稿，且 Sources 原站（https://sources.news/p/marc-benioff-ai-boom-saaspocalypse）全文逐字稿位于 Substack 付费订阅墙后；当前已抓取原站免费亮点全文并结合公开播客章节索引（含 00:41:28 TIME 段落）交叉核验 [线索](https://www.youtube.com/shorts/yxndxNh5Rek)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 - `not_disclosed`：Marc Benioff 未披露 TIME 杂志每日 AI 代理读取次数与人类独立访客的精确绝对值、代理读取广告的 CPM 计费标准或广告主 ROI 归因，亦未披露 Salesforce 所持 Anthropic 股权在最新一轮下的账面公允价值 [线索](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 
+- [《Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”》](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)：Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.
+- [《Sequoia’s Alfred Lin on the possibility of \$30 trillion companies》](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md)：Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.
 - [《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)：已针对 YouTube Short 切片 sOUWv2y38yQ 完成上游穿透：定位并抓取 Sources (Alex Heath) 2026-10-08 完整专访页面与 43,132 字符 Substack 英文逐字稿（Qualcomm's CEO on the coming AI phone supercycle，于夏威夷 Snapdragon Summit 现场录制），并交叉核对高通官网 2026-03 MWC 6G 商业化路线图、2026-06 3GPP Release 21 里程碑及 Qualcomm X105 5G Modem-RF 官方发布。YouTube Short 原页反爬限制已显式保留 unavailable 缺口，6G 现网感知吞吐与能耗实测留待 2028–2029 验证。
 - [《AI investor: “I don’t want an AI culture”》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已穿透至 Sources (Alex Heath) 完整单集主文章《A quiet investor’s \$10 billion bet on AI, chips, and defense》（2026-11-03 首发），确认受访 AI 投资人为 Disruptive 创始人兼 Groq 执行主席 Alex Davis；原 YouTube Short (WJc4B5VD88Q) 触发机器人验证且原站长文逐字稿位于付费墙后，已在 gaps 显式留痕。
 - [《Shopify CEO on what MrBeast teaches kids about business》](../../blogs/Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md)：已穿透 YouTube Short (0Qli9nyVVpQ) 对应的真实母节目《Tobi Lütke on the AI agent revolution and future of Shopify》（sources.news，2026-10-28），并在官方 Substack VTT 全文逐字稿中核实 Tobi Lütke 关于 Shopify 独立站年轻化开店潮、MrBeast 内容中的资本复投教育效应及美国与欧洲早期 AI 采纳率分化的完整表述。
