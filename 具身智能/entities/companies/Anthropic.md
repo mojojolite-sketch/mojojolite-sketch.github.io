@@ -30,7 +30,7 @@
 - ← [Microsoft](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Microsoft.md) · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← TSMC Partners · 投资 / 领投 · \$500M（rule_verified/verified）
 - → AIG · 供应 / 服务 · insurance\_underwriting（rule_verified/verified）
-- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
+- ← [Google](../companies/Google.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
 - ← [Situational Awareness LP](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/Situational%20Awareness%20LP.md) · 投资 / 领投（rule_verified/verified）
 - → Accenture · 合作 / 联合研发 · enterprise\_distribution\_and\_cyber\_ai（rule_verified/verified）
 - ← [Akamai Technologies, Inc.](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Akamai.md) · 供应 / 服务 · 7-year \$11.6B dedicated CPU commitment（rule_verified/verified）
@@ -38,7 +38,7 @@
 - ← [Microsoft](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Microsoft.md) · 供应 / 服务 · 至少 449 亿美元 Azure 算力（rule_verified/verified）
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 - ← Fluidstack · 供应 / 服务（rule_verified/verified）
-- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- ← [Google](../companies/Google.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - ← [METR](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/labs/METR.md) · 合作 / 联合研发 · independent\_rd\_acceleration\_audit（rule_verified/verified）
 - ← Alphabet · 投资 / 领投 · 100 亿美元 Class N 战略私募（rule_verified/verified）
 - ← Micron Technology · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
@@ -60,7 +60,7 @@
 - ← Tom Brown · 创立 · Chief Compute Officer & Co-Founder（rule_verified/verified）
 - ← Fluidstack · 供应 / 服务 · Colocation & data center development services（rule_verified/verified）
 - ← Daniela Amodei · 创立 · President & Co-Founder（rule_verified/verified）
-- ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
+- ← [Google](../companies/Google.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
 - ← Jared Kaplan · 创立 · Chief Science Officer & Co-Founder（rule_verified/verified）
 - → Bristol Myers Squibb · 供应 / 服务 · enterprise\_ai\_deployment（rule_verified/verified）
 - → Vercept · 并购 / 接盘 [2026-02-01..至今]（rule_verified/verified）

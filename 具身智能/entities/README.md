@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 213 | 126 | 93 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 146 | 261 | 117 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 213 | 126 | 94 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 147 | 263 | 118 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 14 | 16 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 81 | 116 | 73 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 82 | 117 | 74 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -44,6 +44,7 @@
 | Fanqi Lin | [arXiv](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Fanqi) | [查看档案](people/Fanqi%20Lin.md) |
 | Felicis | [website](https://www.felicis.com/) | [查看档案](funds/Felicis.md) |
 | Foxglove | [Official Site](https://foxglove.dev/) | [查看档案](companies/Foxglove.md) |
+| Google | [website](https://developers.googleblog.com/) | [查看档案](companies/Google.md) |
 | Govind Velamoor | [arXiv](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) | [查看档案](people/Govind%20Velamoor.md) |
 | Haixu Wu（吴海旭） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) | [查看档案](people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) |
 | Hao Li | [arXiv](https://arxiv.org/search/?query=Hao+Li&searchtype=author) | [查看档案](people/Hao%20Li.md) |
@@ -221,7 +222,7 @@
 | Kevin Black | [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Black%2C+Kevin) | [π0: A Vision-Language-Action Flow Model for G…](https://arxiv.org/abs/2410.24164) | 1 | 1 | 1 | • π0论文作者，聚焦通用机器人VLA流模型。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Kevin%20Black.md) |
 | Kimin Lee | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Kimin%20Lee.md) |
 | Kunyang Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Kunyang) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](people/Kunyang%20Lin.md) |
-| Kyle Vedder | [website](https://vedder.io/) | [The End of Robot Learning and The Last Resear…](https://vedder.io/misc/end_of_robot_learning.html) | 1 | 1 | 4 | 机器人学习研究者 Kyle Vedder 个人研究主页 | [查看档案](people/Kyle%20Vedder.md) |
+| Kyle Vedder | [website](https://vedder.io/) | [The End of Robot Learning and The Last Resear…](https://vedder.io/misc/end_of_robot_learning.html) | 2 | 1 | 6 | UPenn GRASP Lab 博士，曾任职 Dyna Robotics 与 Physical Intelligence | [查看档案](people/Kyle%20Vedder.md) |
 | Li Chen | [arXiv](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Li) | [Anchor 1: Precise and Stable Humanoid Control…](https://arxiv.org/abs/2611.00193) | 1 | 1 | 2 | 源策未来联合创始人及项目负责人。 | [查看档案](people/Li%20Chen.md) |
 | Liu Cao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Cao%2C+Liu) | [Weave: Learning Whole-Body Dexterous Loco-Man…](https://arxiv.org/abs/2609.16683) | 1 | 1 | 1 | — | [查看档案](people/Liu%20Cao.md) |
 | Liuchuan Yu | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+L) | [EgoKit: Towards Unified Low-Cost Egocentric D…](https://arxiv.org/abs/2605.16797) | 1 | 1 | 4 | • 论文作者，聚焦异构设备低成本第一视角采集。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Liuchuan%20Yu.md) |
@@ -394,6 +395,7 @@
 | Generalist AI | [Official Website](https://generalistai.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | — | [查看档案](companies/Generalist%20AI.md) |
 | Genesis AI | [website](https://www.genesis.ai/)、[github](https://github.com/Genesis-Embodied-AI) | [CORRECTING and REPLACING Waymo, Google and Mi…](https://www.businesswire.com/news/home/20261022672609/en/) +6 | 4 | 7 | 9 | CMU 周宪（Zhou Xian）与前 Mistral AI 研究员 Théophile Gervet 于 2025 年 3 月创立的全栈物… | [查看档案](companies/Genesis%20AI.md) |
 | Goodfire AI | [公司官网](https://www.goodfire.ai/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.… | [查看档案](companies/Goodfire%20AI.md) |
+| Google | [website](https://developers.googleblog.com/) | [Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | 1 | 1 | 2 | 覆盖 Gemini 机器人控制与 Real2Sim 官方工程披露 | [查看档案](companies/Google.md) |
 | HII (Huntington Ingalls Industries) | [公司官网](https://www.hii.com/) | [HII Signs Performance-based Production Agreem…](https://www.hii.com/news/hii-signs-performance-based-production-agreements-with-path-robotics-and-graymatter-robotics) | 1 | 1 | 2 | 美国最大军用造船企业（NYSE: HII），HYPR高产能生产机器人项目主导方。 | [查看档案](companies/HII%20%28Huntington%20Ingalls%20Industries%29.md) |
 | Horizon Robotics | [机构官网](https://www.horizon.auto/)、[GitHub](https://github.com/HorizonRobotics) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | — | [查看档案](companies/Horizon%20Robotics.md) |
 | Huawei | [机构官网](https://www.huawei.com/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | — | [查看档案](companies/Huawei.md) |
@@ -485,7 +487,7 @@
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [一目科技 R-AGI 物理智能开放生态与五地协同网络](https://www.yimu.ai/zh-cn/ecosystem) +2 | 1 | 3 | 2 | 同主体官网入口。 | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
 | 乐聚机器人 (Leju Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Leju%20Robotics%29.md) |
 | 优必选 (UBTECH Robotics) | [Official Website](https://www.ubtrobot.com/) | [UBTECH ROBOTICS CORP LTD Interim Results Anno…](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) | 1 | 1 | 3 | 港股代码 09880.HK。 | [查看档案](companies/%E4%BC%98%E5%BF%85%E9%80%89%20%28UBTECH%20Robotics%29.md) |
-| 光轮智能（Lightwheel） | [光轮智能官网](https://lightwheel.ai/) | [Lightwheel (光轮智能): Calibrated Deformable Simu…](https://lightwheel.ai/) | 1 | 1 | 3 | 2026年5月完成蚂蚁集团领投超20亿美元估值融资，核心壁垒为真机材料力学实测标定工厂、Newton GPU 柔性体/接触求解器与 SimR… | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
+| 光轮智能（Lightwheel） | [website](https://lightwheel.ai/) | [Lightwheel (光轮智能): Calibrated Deformable Simu…](https://lightwheel.ai/) +1 | 2 | 2 | 5 | 2023 年创立，专注 Physical AI 仿真资产、实测标定工厂与 RoboFinals 训评平台 | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [商汤实测 GPT-6-Astra 并开源 SenseNova-RoboRSI：具身智能下一…](https://www.sensetime.com/cn/news/gpt-6-astra-sensenova-roborsi-20261019-1513) | 1 | 1 | 3 | 大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。 | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
 | 大晓机器人（ACE Robotics） | [大晓机器人官网](https://www.acerobotics.com/) | [ACE Robotics (大晓机器人) 酒店洗衣双脑协同披露 (2026-11-10) …](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) | 1 | 1 | 3 | 2025年7月成立，商汤联合创始人王晓刚任董事长、陶大程院士任首席科学家；2026年完成蚂蚁集团领投及吉利资本、深创投等参投的数亿美元级天使… | [查看档案](companies/%E5%A4%A7%E6%99%93%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88ACE%20Robotics%EF%BC%89.md) |
 | 宇树科技 (Unitree Robotics) | [Official Website](https://www.unitree.com/) | [Unitree Dex5-S 1:1 Human-Scale Five-Finger De…](https://www.unitree.com/dex5-s) +2 | 4 | 3 | 7 | A 股科创板股票代码 688836.SH。 | [查看档案](companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) |
@@ -573,6 +575,7 @@
 | leggedrobotics | [GitHub](https://github.com/leggedrobotics) | [Learning to Walk in Minutes Using Massively P…](https://arxiv.org/abs/2109.11978) | 1 | 1 | 2 | legged\_gym 开源组织 | [查看档案](labs/leggedrobotics.md) |
 | Metrology and Quality News | [Industry Media](https://www.metrology.news/) | [Omron to Acquire OnLogic for \$675 Million to …](https://www.metrology.news/omron-to-acquire-onlogic/) | 1 | 1 | 2 | — | [查看档案](labs/Metrology%20and%20Quality%20News.md) |
 | MIT CSAIL | [academic\_archive](https://www.csail.mit.edu/) | [Kinematics of the MIT-AI-VICARM Manipulator](https://people.csail.mit.edu/bkph/articles/Kinematics_Vicarm_WP_69.pdf) +2 | 3 | 3 | 10 | 复用库内已有 MIT CSAIL 主体 | [查看档案](labs/MIT%20CSAIL.md) |
+| MIT HAN Lab | [github](https://github.com/mit-han-lab) | [Training Reasoning Models in Simulation to Na…](https://arxiv.org/html/2611.18562v1) | 1 | 1 | 2 | arXiv 仅作学术分发通道，代码与模型产出归属 MIT HAN Lab | [查看档案](labs/MIT%20HAN%20Lab.md) |
 | MMLab@NTU（S-Lab） | [official\_website](https://www.mmlab-ntu.com/) | [ACE Robotics (大晓机器人) 酒店洗衣双脑协同披露 (2026-11-10) …](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) +2 | 2 | 3 | 6 | 南洋理工大学计算机与数据科学学院 MMLab@NTU / S-Lab | [查看档案](labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) |
 | Northwestern University | [Official University Site](https://www.northwestern.edu/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Northwestern University 官网 | [查看档案](labs/Northwestern%20University.md) |
 | NVIDIA GEAR Lab | [Official Research Lab](https://research.nvidia.com/labs/gear/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +11 | 15 | 12 | 36 | 复用库内已有 NVIDIA GEAR Lab 主体 | [查看档案](labs/NVIDIA%20GEAR%20Lab.md) |

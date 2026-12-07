@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 50 | 44 | 33 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 76 | 174 | 48 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 51 | 44 | 34 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 82 | 178 | 49 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 12 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 33 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -25,12 +25,16 @@
 | Carolyn Jane Anderson | [arXiv](https://arxiv.org/search/?searchtype=author&query=Anderson%2C+C+J) | [查看档案](people/Carolyn%20Jane%20Anderson.md) |
 | Chroma | [Official Site](https://www.trychroma.com/) | [查看档案](companies/Chroma.md) |
 | Cognizant | [Official Site](https://www.cognizant.com/) | [查看档案](companies/Cognizant.md) |
+| Flow Engineering | [Official Website](https://www.flowengineering.com/) | [查看档案](companies/Flow%20Engineering.md) |
+| Flow Engineering | [Official Blog](https://www.flowengineering.com/blog) | [查看档案](companies/Flow%20Engineering.md) |
+| Flow Engineering | [LinkedIn](https://www.linkedin.com/company/flowengineer/) | [查看档案](companies/Flow%20Engineering.md) |
+| Flow Engineering | [X](https://x.com/flowenghq) | [查看档案](companies/Flow%20Engineering.md) |
 | Founders Podcast | [podcast\_rss](https://feeds.megaphone.fm/) | [查看档案](companies/Founders%20Podcast.md) |
 | Google | [Official Site](https://aistudio.google.com/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://antigravity.google/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://developers.google.com/) | [查看档案](companies/Google.md) |
-| Google | [Official Site](https://developers.googleblog.com/) | [查看档案](companies/Google.md) |
+| Google | [website](https://developers.googleblog.com/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://egm.dev/) | [查看档案](companies/Google.md) |
 | Google | [GitHub](https://github.com/google) | [查看档案](companies/Google.md) |
 | Google | [GitHub](https://github.com/googlecolab) | [查看档案](companies/Google.md) |
@@ -109,6 +113,7 @@
 | Oliver Newth | [GitHub](https://github.com/n3wth) | [google/elephant-goldfish-model Repository & R…](https://github.com/google/elephant-goldfish-model) | 1 | 1 | 2 | EGM 开源仓库核心维护者 | [查看档案](people/Oliver%20Newth.md) |
 | Olivia Koshy | [个人主页](https://oliviakoshy.com/) | [Introducing Hex 4.0](https://hex.tech/blog/introducing-hex-4-0/) | 1 | 1 | 2 | • Hex产品主管，主导Hex AI与核心分析产品。 • 毕业于UC Berkeley，曾创办ML@Berkeley。 • 主笔Hex 4.… | [查看档案](people/Olivia%20Koshy.md) |
 | Ovais Tariq (@ovaistariq) | [X](https://x.com/ovaistariq) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • Tigris Data联合创始人兼CEO，前Uber存储平台工程负责人。 • 主导研发基于FoundationDB与不可变日志的全球分布… | [查看档案](people/Ovais%20Tariq%20%28%40ovaistariq%29.md) |
+| Pari Singh | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Pari%20Singh.md) |
 | Philipp Schmid | [Official Site](https://www.philschmid.de/)、[X](https://x.com/_philschmid) | [How my context engineering changed for Gemini…](https://www.philschmid.de/gemini-4-neon-context-engineering) +1 | 1 | 2 | 3 | Philipp Schmid 个人博客与 Context Engineering 一手文章发布站 Philipp Schmid 官方 X 账… | [查看档案](people/Philipp%20Schmid.md) |
 | Raghu Raghuram | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Raghuram%2C+Raghu) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) | 1 | 1 | 2 | — | [查看档案](people/Raghu%20Raghuram.md) |
 | Rahul Shingala | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Rahul%20Shingala.md) |
@@ -133,6 +138,7 @@
 | 37signals | [Official Site](https://37signals.com/) | [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) +1 | 1 | 2 | 2 | Basecamp / HEY 开发主体 | [查看档案](companies/37signals.md) |
 | Akamai | [Official Site](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 8 | 全球分布式边缘安全与云计算公司（NASDAQ: AKAM），2026Q3 营收 \$1.122B（CIS Compute \$108.8M,… | [查看档案](companies/Akamai.md) |
 | AMD | [Official Site · 机构官网](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据… | [查看档案](companies/AMD.md) |
+| Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
 | Anthropic | [website](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +4 | 3 | 5 | 6 | 2026-12-02 PQC 迁移联合声明官方承载体之一 Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | Bending Spoons | [Official IR](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K Ex-99.1: Compl…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000013/bsp_ex99-1.htm) +1 | 1 | 2 | 1 | SEC CIK 0002004711 / NASDAQ: BSP | [查看档案](companies/Bending%20Spoons.md) |
@@ -154,10 +160,11 @@
 | Factory | [official\_site](https://factory.com/) | [Factory \| Agent-Native Software Development](https://factory.com/) +8 | 1 | 9 | 3 | — | [查看档案](companies/Factory.md) |
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | AI 生成式媒体推理基础设施与 Serverless 云平台 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
 | Figma | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Figma.md) |
+| Flow Engineering | [Official Website](https://www.flowengineering.com/)、[Official Blog](https://www.flowengineering.com/blog)、[X](https://x.com/flowenghq)、[LinkedIn](https://www.linkedin.com/company/flowengineer/) | [Waterfall → Iterative → Agentic: Our new hand…](https://www.flowengineering.com/blog/ai-handbook) +3 | 1 | 4 | 3 | 2022-12-06 伦敦公告 集中发布《Agentic Systems Engineering Handbook》导论、Flow v3 发… | [查看档案](companies/Flow%20Engineering.md) |
 | Founders Podcast | [podcast\_rss](https://feeds.megaphone.fm/) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +1 | 2 | 2 | 4 | — | [查看档案](companies/Founders%20Podcast.md) |
 | GC AI | [Official Site](https://gc.ai/) | [GC AI Raises \$60 Million Series B to Give Eve…](https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage) +6 | 1 | 7 | 2 | 聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11… | [查看档案](companies/GC%20AI.md) |
 | GoEngineer | [Official Website](https://www.goengineer.com/) | [SOLIDWORKS AI Blue Tokens - FAQ (GoEngineer)](https://www.goengineer.com/blog/solidworks-ai-blue-tokens-faq) | 1 | 1 | 3 | 负责企业级 SOLIDWORKS 许可与 Blue Tokens 线下/企业租户交付。 | [查看档案](companies/GoEngineer.md) |
-| Google | [GitHub](https://github.com/google)、[Official Site](https://egm.dev/)、[Official Site](https://one.google.com/)、[Official Site](https://support.google.com/)、[Official Site](https://developers.google.com/)、[Official Site](https://aistudio.google.com/)、[Official Site](https://antigravity.google/)、[Official Site](https://developers.googleblog.com/)、[GitHub](https://github.com/googlecolab)、[GitHub](https://github.com/googleworkspace)、[Official Site](https://blog.google/) | [Google AI plans with cloud storage](https://one.google.com/about/google-ai-plans/) +17 | 3 | 18 | 7 | Google 官方开源组织账号 EGM 官网 Google One 订阅服务入口 Google Help Center 官方帮助支持站 Go… | [查看档案](companies/Google.md) |
+| Google | [GitHub](https://github.com/google)、[Official Site](https://egm.dev/)、[Official Site](https://one.google.com/)、[Official Site](https://support.google.com/)、[Official Site](https://developers.google.com/)、[Official Site](https://aistudio.google.com/)、[Official Site](https://antigravity.google/)、[website](https://developers.googleblog.com/)、[GitHub](https://github.com/googlecolab)、[GitHub](https://github.com/googleworkspace)、[Official Site](https://blog.google/) | [Google AI plans with cloud storage](https://one.google.com/about/google-ai-plans/) +17 | 3 | 18 | 7 | Google 官方开源组织账号 EGM 官网 Google One 订阅服务入口 Google Help Center 官方帮助支持站 Go… | [查看档案](companies/Google.md) |
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
 | Herdr | [Official Site](https://herdr.dev/)、[GitHub](https://github.com/herdrdev) | [Herdr Official Site: Terminal Runtime & Self-…](https://herdr.dev/) | 1 | 1 | 3 | herdrdev/herdr 官网 Herdr 开源组织 | [查看档案](companies/Herdr.md) |
 | Hex | [机构官网](https://hex.tech/) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) +1 | 1 | 2 | 2 | • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，… | [查看档案](companies/Hex.md) |
@@ -165,6 +172,7 @@
 | Ideogram | [Website](https://ideogram.ai/)、[GitHub](https://github.com/ideogram-oss)、[Hugging Face](https://huggingface.co/ideogram-ai) | [Ideogram 4.0 Technical Details: Open model at…](https://ideogram.ai/blog/ideogram-4.0/) +3 | 1 | 4 | 3 | 含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-… | [查看档案](companies/Ideogram.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | 发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breakin… | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | Jack & Jill | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Jack%20%26%20Jill.md) |
+| Joby Aviation | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Joby%20Aviation.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [AI-Native Software Companies Lead on Growth, …](https://www.prnewswire.com/news-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-followed-302939303.html) | 1 | 1 | 3 | KeyCorp 旗下企业及投资银行部门，连续 17 年发布年度软件基准调研。 | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | LangChain | [youtube](https://www.youtube.com/@LangChain)、[web](https://www.langchain.com/) | [Building a Harness with Jev](https://www.langchain.com/blog/building-a-harness-with-jev) +3 | 1 | 4 | 3 | LangChain 官方 YouTube 频道 LangChain 官网 | [查看档案](companies/LangChain.md) |
 | Mercor | [Hugging Face](https://huggingface.co/mercor) | [The AI Consumer Index (ACE, arXiv:2512.04921)…](https://arxiv.org/abs/2512.04921) +1 | 1 | 2 | 6 | Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
@@ -183,8 +191,10 @@
 | Plato | [机构官网](https://plato.so/) | [Plato Raises \$16 Million to Build the Trainin…](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html) +2 | 1 | 3 | 2 | • 浏览器/计算机工作agent仿真环境公司。 • Computer Work Val含300个真实工作任务环境。 • 2026-10 A轮… | [查看档案](companies/Plato.md) |
 | Railway | [机构官网](https://railway.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 新一代开发者优先的云应用即时部署与基础设施平台。 • Tigris Data核心平台客户，代表AI与现代应用开发者的分发网络。 | [查看档案](companies/Railway.md) |
 | Replit | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Replit.md) |
+| Rivian | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Rivian.md) |
 | Rocket (Rocket.new / DhiWise) | [web](https://www.rocket.new/) | [Rocket (Rocket.new) Official Site — Vibe Solu…](https://www.rocket.new/) | 1 | 1 | 3 | 核实产品定位与 1.5M 用户官方表述 | [查看档案](companies/Rocket%20%28Rocket.new%20_%20DhiWise%29.md) |
 | Rosie | [Official Site](https://www.rosiematch.com/) | [Rosie Raises \$7 Million to Bring Flexible Chi…](https://www.prnewswire.com/news-releases/rosie-raises-7-million-to-bring-flexible-childcare-and-household-support-beyond-seattle-302913603.html) +3 | 1 | 4 | 3 | 面向护理与家政人员（Pros）的入驻与职业阶梯规则页。 | [查看档案](companies/Rosie.md) |
+| RV Tech | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/RV%20Tech.md) |
 | SaaStr | [website](https://www.saastr.com/) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) +4 | 1 | 5 | 3 | B2B 软件创始人社区与基准研究发布平台。 | [查看档案](companies/SaaStr.md) |
 | Salesforce | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Salesforce.md) |
 | SemiAnalysis | [website](https://semianalysis.com/)、[substack](https://newsletter.semianalysis.com/)、[website](https://gdpx.semianalysis.com/) | [GDPx: Measuring Frontier Model Capabilities A…](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities) | 1 | 1 | 2 | 半导体与 AI 基础设施研究机构 SemiAnalysis 主站 SemiAnalysis Substack 研究通讯入口 GDPx 官方评… | [查看档案](companies/SemiAnalysis.md) |
@@ -194,6 +204,7 @@
 | SpaceX | [官方网站](https://www.spacex.com/)、[SpaceXSI / xAI 官方域](https://x.ai/) | [Grok Bot 101 · Grok Bot Guides](https://x.ai/bot/guides/grok-bot-101) | 1 | 1 | 2 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
 | Stably AI | [GitHub](https://github.com/stablyai)、[Official Site](https://stably.ai/) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) +2 | 2 | 3 | 5 | Stably AI GitHub 官方组织 Stably AI 母公司官网（YC W22） | [查看档案](companies/Stably%20AI.md) |
 | Stably AI (Orca) | [Official Site](https://orca.dev/) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) +3 | 2 | 4 | 5 | Stably AI 旗下 Orca 官网 | [查看档案](companies/Stably%20AI%20%28Orca%29.md) |
+| Stoke Space | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Stoke%20Space.md) |
 | Surrogate Models | [Official Website](https://surrogatemodels.com/) | [BeyondMath opens Physics Factory to everyone](https://surrogatemodels.com/news/beyondmath-physics-factory) | 1 | 1 | 3 | 非商业化行业跟踪网站，系统编目物理代理模型动态、论文与公开数据集。 | [查看档案](companies/Surrogate%20Models.md) |
 | T3 Code | [Official Site](https://t3.codes/) | [pingdotgg/t3code GitHub Repository & README (…](https://github.com/pingdotgg/t3code) +2 | 1 | 3 | 3 | T3 Code 产品主页 | [查看档案](companies/T3%20Code.md) |
 | Team Beef Studios | [Official Site](https://www.teambeefvr.com/) | [Team Beef - VR Game Ports & Mods](https://www.teambeefvr.com/) | 1 | 1 | 2 | 2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引… | [查看档案](companies/Team%20Beef%20Studios.md) |
