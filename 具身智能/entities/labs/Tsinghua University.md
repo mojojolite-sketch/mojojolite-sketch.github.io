@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：清华大学生命科学学院
+- 核心定位与说明：全库产出 356 篇、6 篇入选 Top 50
 - 关联账号与官方入口：
-  - Official Site（Tsinghua University）：[机构／作者主页](https://www.tsinghua.edu.cn/) · 登记对象 `digest-publisher-896430aee7f572efc133504d` — 清华大学生命科学学院
+  - Official Website（Tsinghua University）：[机构／作者主页](https://www.tsinghua.edu.cn/) · 登记对象 `digest-publisher-896430aee7f572efc133504d` — 全库产出 356 篇、6 篇入选 Top 50
 
 <!-- curated-profile:begin -->
 ## 机构概况
@@ -28,6 +28,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [2026 年具身智能领域引用量最高的 50 篇论文](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)
+
+2026-12-07 · 来源：Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md) · [微信原件](../../../../raw/c915c1074eab7808d1f17375084685020d43b55c35bdeeb14042b0dc3675b59a) · 固定版本 `digest-material-c915c1074eab7808d1f17375084685020d43b55c35bdeeb14042b0dc3675b59a@1`
+
+> 本榜单基于 Robot Learning 2026 数据集。该数据集收录了 2026 年 1 月 1 日至 12 月 4 日期间首次发布于 arXiv 的机器人学习相关论文，共计 10,308 篇。
+
+> 从最后一位作者所属机构的国家分布来看，中国以 3,213 篇排名第一，美国以 2,663 篇排名第二，两国合计占全部 10,308 篇论文的约 57%。
+
+关联一手材料：
+
+- Fast-WAM: Do World Action Models Need Test-time Future Imagination?（Tsinghua University）· [原站](https://arxiv.org/abs/2603.16666) · [本地原件](../../../../raw/a771b3a8f614664dfa37637087c77eacddffc353a53392735611f24db6f689da) · 版本 `digest-material-a771b3a8f614664dfa37637087c77eacddffc353a53392735611f24db6f689da@1`
+  > Title:Fast-WAM: Do World Action Models Need Test-time Future Imagination? — 原文提取
 
 ### [清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能](../../blogs/%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md)
 
@@ -93,6 +108,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：Robot Learning 2026 榜单未纳入无公开 API 的 Google Scholar 引用数，且 Top 50 中第 4 至第 50 名除此前工作台已单独收录篇目外，其余 40 余篇仅基于 papers.json 元数据核验引用/机构/Stars，未逐篇穿透全文 PDF 验证真机消融边界。 [线索](https://jiafei1224.github.io/top10robotlearning2026.github.io/)（关联：[《2026 年具身智能领域引用量最高的 50 篇论文》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)）
 - `not_disclosed`：GitHub 官方仓库 GalaxyGeneralRobotics/ALV 明确声明仅开源 Action 分词器与 Language 阶段（ALV-L / ALV-L-S）代码，Vision 阶段后训练代码（HumanoidArena / SIMPLE / 真机家务 VLA 管线）未包含在本次开源发布中，且自采 2,530 小时人体动捕数据与 11.1 小时物理 G1 遥操作数据未公开下载。 [线索](https://github.com/GalaxyGeneralRobotics/ALV)（关联：[《清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能》](../../blogs/%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
 - `not_disclosed`：SwitchBench 在线指令切换耗时（周期 1.22 秒、中断 0.80 秒）仅在仿真 Humanoid-GPT 时钟下测得，论文 Appendix C.5 明确披露物理 Unitree G1 真机的指令切换起始响应延迟（onset latency）未在该基准中实测；同时真机四项家务（Table S11）仅做单任务微调各 5 次测试，未报告跨任务统一策略、未见物体泛化或多随机种子方差。 [线索](https://arxiv.org/html/2611.37854v1)（关联：[《清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能》](../../blogs/%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md)）
 - `not_disclosed`：本次释放的 10,000 条 Newton + Wuji Hand 2 原始轨迹未附带 train/validation 划分、未预先渲染 30,000 段 RGB 训练视频，也未在 10 种基线策略上跑出 Newton/Wuji2 的闭环基准成功率对比分数。 [线索](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/newton-wuji2-dataset.md)（关联：[《HandsOn: Newton + Wuji Hand 2 Trajectories Dataset Release》](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)）
@@ -104,6 +120,7 @@
 - `unverified_claim`：实体关系入库跳过 (丁宁 (Ning Ding) --produces--\> HandsOn)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
 - `unverified_claim`：实体关系入库跳过 (HandsOn --uses\_artifact--\> Wuji Hand 1)：谓词 'uses\_artifact' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)）
 
+- [《2026 年具身智能领域引用量最高的 50 篇论文》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)：已穿透定位上游项目 Top 10 in Robot Learning 2026（Jiafei Duan 维护），拉取 README.md 方法论与 papers.json 全量 10,308 篇原始记录校验 Top 50、国别/机构分布、Citations/day 及 GitHub Stars，并核查前 3 名高引论文 arXiv 原文摘要；微信触发稿（human five）退居 trigger\_source。
 - [《清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能》](../../blogs/%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md)：已穿透核验 arXiv:2611.37854v1（含正文及 Appendix A–C / Table S1–S11 全文）、官方项目页及 GitHub 仓库 GalaxyGeneralRobotics/ALV。核实全部实验数值（12.08 mm / 12.78 mm MPJPE、Noitom R@3 90.4、SwitchBench 40.0%/48.8%、HumanoidArena 79.0%、SIMPLE 239/360、物理 G1 四任务 4/5、4/5、5/5、2/5），同时确认 GitHub 暂未释放 Vision 阶段代码与私有数据集，物理 G1 切换延迟未量化，SIMPLE 核心五任务 L0–L2 仍落后 Holo-M / λ0 / Ψ0 等同业方法。
 - [《HandsOn: Newton + Wuji Hand 2 Trajectories Dataset Release》](../../blogs/HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)：2026-11-08 HandsOn 团队（清华大学 C3I × 自然意志）在 Hugging Face Cyan666/HandsOn-Datasets 的 newton\_wuji2/ 子目录释放 10,000 条基于 NVIDIA Newton 后端与 Wuji Hand 2（20-DoF）的原始轨迹（50 项 Core 任务各取最短时长 200 条，共 7,077,577 个 30 Hz 时间步、65.53 小时、191.07 GB / 200 个 tar 分片）。结合 HandsOn 主论文导读与 docs/newton-evaluation.md 交叉核查，本次释放将 Wuji Hand 2 与 Newton 推进到了真实遥操轨迹采集层，但存在四重硬边界：其一为未渲染原始 Zarr 回放归档（需用户在 Isaac Sim 5.1 / Lab v2.3.2 上离线重渲染三视角视频），其二为渲染仅恢复位姿而未重跑 Newton 动力学（collection\_meta 的 success 标签不代表新仿真或策略认证），其三为状态/动作维度与 PhysX 52 维 EEF52 不通用且按最短时长筛选会改变时长分布，其四为当前 Newton 闭环评测分支（Isaac Sim 6.0.1.0 / Newton 1.4.0）仅覆盖 2 项任务且仍绑定 Wuji1 外观。
 - [《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)：已完整抓取并核查 arXiv:2610.26765v1 HTML 全文（142,850 字符）及开源仓库 github.com/TsinghuaC3I/HandsOn（README.md 与 docs/robot-assets.md、docs/newton-wuji2-dataset.md）；精准核实 10 种基线在 Core-50（最佳 OpenWAM 29.1%，GPT-6 move\_eef 5.2%）与 Transfer-16（最高 0.9%，GPT-6 1.9%）的全量成绩，并依据论文 4.6 节、Appendix F 与 robot-assets.md 界定多机械臂/多灵巧手「资产收录 vs 单一配置评测」及真机定性无计分边界，关联 Nature Will (自然意志)、丁宁 (Ning Ding)、Sharpa 与清华大学实体网络。

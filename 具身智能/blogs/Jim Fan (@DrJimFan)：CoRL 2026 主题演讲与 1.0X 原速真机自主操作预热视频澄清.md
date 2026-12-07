@@ -77,7 +77,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
   材料版本 `digest-material-82e87917dded6713d37e02c55899cf0349b3c8e90843f670b45edc4a5da60bb2@1`；获取方式 `http_full_text`。
   > Abstract:Being able to simulate the outcomes of actions in varied environments will revolutionize the development of generalist agents at scale. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
-- World Action Models are Zero-shot Policies (DreamZero) · Seonghyeon Ye, Linxi "Jim" Fan, Joel Jang et al. (NVIDIA / UT Austin / Harvard / Georgia Tech) · [原站](https://arxiv.org/abs/2602.15922) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7)
+- World Action Models are Zero-shot Policies (DreamZero) · Seonghyeon Ye, Linxi "Jim" Fan, Joel Jang et al. (NVIDIA / UT Austin / Harvard / Georgia Tech) · [原站](https://arxiv.org/abs/2602.15922) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7)
   材料版本 `digest-material-190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7@1`；获取方式 `http_full_text`。
   > Abstract:State-of-the-art Vision-Language-Action (VLA) models excel at semantic generalization but struggle to generalize to unseen physical motions in novel environments. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取

@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 214 | 126 | 95 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 148 | 264 | 119 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 215 | 127 | 96 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 148 | 266 | 120 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 14 | 16 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 84 | 119 | 75 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 84 | 120 | 76 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -193,6 +193,7 @@
 | Jade Choghari | [arXiv](https://arxiv.org/search/?searchtype=author&query=Choghari%2C+Jade) | [FineART: Fine-grained Annotated Robotic Traje…](https://arxiv.org/html/2609.36416v1) | 1 | 1 | 3 | Scale AI & Hugging Face合作论文一作 | [查看档案](people/Jade%20Choghari.md) |
 | Jaehyeong Jo | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jaehyeong%20Jo.md) |
 | Jason Jingzhou Liu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Jason+Jingzhou) | [Pixel-UMI: Learning Environment-Aware Whole-B…](https://arxiv.org/abs/2611.03647) | 1 | 1 | 2 | Pixel-UMI（arXiv:2611.03647）第一作者（CMU）。 | [查看档案](people/Jason%20Jingzhou%20Liu.md) |
+| Jiafei Duan | [Official Homepage](https://jiafei1224.github.io/)、[GitHub](https://github.com/jiafei1224) | [Top 10 in Robot Learning 2026 — Official Lead…](https://jiafei1224.github.io/top10robotlearning2026.github.io/) | 1 | 1 | 1 | NUS Computing 助理教授 / MAGIC Lab 负责人，兼任 NVIDIA Research (ARIEL Singapore… | [查看档案](people/Jiafei%20Duan.md) |
 | Jiajun Wu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Jiajun) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Jiajun Wu arXiv 作者索引 | [查看档案](people/Jiajun%20Wu.md) |
 | Jialin Tian | [arXiv](https://arxiv.org/search/?searchtype=author&query=Tian%2C+Jialin) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) | 1 | 1 | 3 | 上海交通大学 MVIG 实验室研究员，复用已有建档记录。 | [查看档案](people/Jialin%20Tian.md) |
 | Jian Yao | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jian%20Yao.md) |
@@ -429,7 +430,7 @@
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [Episode 2. The World Compiler: A Noitom Robot…](https://noitomrobotics.com/world-compiler/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
 | Nua AI, Inc. | [official\_blog](https://usenua.com/) | [Artificer by Nua: Frontier robotics task eval…](https://usenua.com/blog/artificer) | 1 | 1 | 3 | 此次补充提取了完整基准对比明细表共3,185字符 | [查看档案](companies/Nua%20AI%2C%20Inc..md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +11 | 15 | 12 | 38 | 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 NVIDIA 开源评… | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +12 | 16 | 13 | 39 | 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 覆盖 Top 50 … | [查看档案](companies/NVIDIA.md) |
 | NVIDIA Official Blog | [Official Blog](https://blogs.nvidia.com/) | [Practice Makes Precise: At CoRL, NVIDIA and P…](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) | 1 | 1 | 2 | 同主体 NVIDIA 官网新闻发布入口。 | [查看档案](companies/NVIDIA%20Official%20Blog.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
@@ -506,7 +507,7 @@
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 苏度科技（sudo robotics） | [Official Website](https://www.sudo.ai/) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) +1 | 1 | 2 | 2 | 苏度科技官方网站 | [查看档案](companies/%E8%8B%8F%E5%BA%A6%E7%A7%91%E6%8A%80%EF%BC%88sudo%20robotics%EF%BC%89.md) |
-| 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) | 1 | 1 | 4 | 发布 LingBot-Map 与 LingBot-World 系列 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
+| 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) +1 | 2 | 2 | 5 | 蚂蚁集团具身智能战略子公司，Top 50 占据第 3 位与第 13 位 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [Advancing Open-source World Models (LingBot-W…](https://arxiv.org/abs/2601.20540) | 1 | 1 | 4 | 蚂蚁集团旗下具身智能与世界模型研发团队蚂蚁灵波（Robbyant）的母公司入口 | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 
 <a id="funds"></a>
@@ -605,7 +606,7 @@
 | The Humanoid Hub | [Website](https://www.thehumanoidhub.com/)、[Conference](https://humanoidhubconference.com/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | 专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。 Humanoid Hub Co… | [查看档案](labs/The%20Humanoid%20Hub.md) |
 | The Information | [YouTube](https://www.youtube.com/@theinformation) | [The Information AI Deep Dive: Deepu Talla (NV…](https://www.youtube.com/watch?v=rarKwkLN-Bg) | 1 | 1 | 3 | The Information 官方视频频道，制作 AI Deep Dive 深度技术访谈栏目 | [查看档案](labs/The%20Information.md) |
 | The University of Hong Kong | [Official Website](https://mmlab.hk/) | [MAWAM: A Multi-Agent World-Action Model for C…](https://arxiv.org/abs/2611.25105v2) | 1 | 1 | 2 | MAWAM 高校联合研发单位。 | [查看档案](labs/The%20University%20of%20Hong%20Kong.md) |
-| Tsinghua University | [Official Site](https://www.tsinghua.edu.cn/) | [TsinghuaC3I/HandsOn Official Repository READM…](https://github.com/TsinghuaC3I/HandsOn) +4 | 3 | 5 | 11 | 清华大学生命科学学院 | [查看档案](labs/Tsinghua%20University.md) |
+| Tsinghua University | [Official Website](https://www.tsinghua.edu.cn/) | [TsinghuaC3I/HandsOn Official Repository READM…](https://github.com/TsinghuaC3I/HandsOn) +5 | 4 | 6 | 12 | 全库产出 356 篇、6 篇入选 Top 50 | [查看档案](labs/Tsinghua%20University.md) |
 | TsinghuaC3I | [GitHub](https://github.com/TsinghuaC3I) | [HandsOn: A Large-Scale Simulation Benchmark f…](https://arxiv.org/abs/2610.26765) +7 | 3 | 8 | 11 | 联合自然意志维护 HandsOn 基准仓库与统一榜单流水线 | [查看档案](labs/TsinghuaC3I.md) |
 | UC Berkeley Automation | [Official Website](https://berkeleyautomation.github.io/) | [VABAR: A Variational Automation Benchmark for…](https://arxiv.org/abs/2611.06881) | 1 | 1 | 1 | — | [查看档案](labs/UC%20Berkeley%20Automation.md) |
 | UCSB Geometric Intelligence Lab | [实验室官网](https://geometric-intelligence.github.io/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 加州大学圣塔芭芭拉分校（UCSB）Nina Miolane副教授领导的几何智能实验室，专注微分几何、流形学习与神经网络表征形状分析。 | [查看档案](labs/UCSB%20Geometric%20Intelligence%20Lab.md) |
@@ -624,6 +625,6 @@
 | 西湖大学 | [official\_website](https://www.westlake.edu.cn/) | [三年前布局，今年爆火丨西湖大学成立新中心](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) | 1 | 1 | 3 | 西湖世界模型研究中心主办高校官方发布源 | [查看档案](labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) |
 
 
-待补账号入口：36氪创投平台、Carnegie Mellon University (CMU)、DRONELIFE、Eidon AI (@eidon\_ai)、KAIST、NVIDIA & Skild AI、NVIDIA GEAR Lab、NVIDIA Research、NVIDIA Research · Stanford、Newton Physics、Seonghyeon Ye, Linxi "Jim" Fan, Joel Jang et al. (NVIDIA / UT Austin / Harvard / Georgia Tech)、Shenyuan Gao, Linxi "Jim" Fan et al. (NVIDIA / UC Berkeley / Stanford / UT Austin)、UAV Coach、UC Berkeley BAIR & Google DeepMind、UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine)、UCSD、Unmanned Safety Institute (FlyUSI)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)、丰翼无人机 (SF Express)、柏川数据官方新闻稿（具身之家全文刊载）、界面新闻、财联社 / 科创板日报、速新闻（宿迁日报社官方媒体）。
+待补账号入口：36氪创投平台、Carnegie Mellon University (CMU)、DRONELIFE、Eidon AI (@eidon\_ai)、KAIST、NVIDIA & Skild AI、NVIDIA GEAR Lab、NVIDIA Research、NVIDIA Research · Stanford、Newton Physics、Shenyuan Gao, Linxi "Jim" Fan et al. (NVIDIA / UC Berkeley / Stanford / UT Austin)、UAV Coach、UC Berkeley BAIR & Google DeepMind、UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine)、UCSD、Unmanned Safety Institute (FlyUSI)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)、丰翼无人机 (SF Express)、柏川数据官方新闻稿（具身之家全文刊载）、界面新闻、财联社 / 科创板日报、速新闻（宿迁日报社官方媒体）。
 
 arXiv作者索引仅用于按署名检索论文，不能证明同名作者的账号身份。

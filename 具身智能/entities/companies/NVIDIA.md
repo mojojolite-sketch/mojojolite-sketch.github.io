@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 NVIDIA 开源评测工具链统一机构入口 Linxi Jim Fan、Ajay Mandlekar、Yunfan Jiang、Justin Tran 所属研究机构 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
+- 核心定位与说明：托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 覆盖 Top 50 中 NVIDIA 主导的多项物理 AI 研究 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
 - 关联账号与官方入口：
-  - GitHub（NVIDIA）：[账号主页](https://github.com/NVIDIA) · 登记对象 `digest-publisher-65ef5c23b84176ec543431db` — NVIDIA 开源评测工具链统一机构入口
+  - GitHub（NVIDIA）：[账号主页](https://github.com/NVIDIA) · 登记对象 `digest-publisher-65ef5c23b84176ec543431db` — 覆盖 Top 50 中 NVIDIA 主导的多项物理 AI 研究
   - Hugging Face（NVIDIA）：[账号主页](https://huggingface.co/nvidia) · 登记对象 `digest-publisher-33b65f9e9c613e549accf638` — 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集
-  - Official Research（NVIDIA）：[机构／作者主页](https://www.nvidia.com/en-us/research/) · 登记对象 `digest-publisher-06bf3aa080c58962a981a138` — Linxi Jim Fan、Ajay Mandlekar、Yunfan Jiang、Justin Tran 所属研究机构
+  - Official Research（NVIDIA）：[机构／作者主页](https://www.nvidia.com/en-us/research/) · 登记对象 `digest-publisher-06bf3aa080c58962a981a138` — NVIDIA Research 统一机构入口
   - Official Robotics Blog（NVIDIA）：[机构／作者主页](https://blogs.nvidia.com/blog/category/robotics/) · 登记对象 `digest-publisher-b580468712a3eaca824463c8` — NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
   - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
 
@@ -79,6 +79,7 @@
 - ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 任职 / 隶属 · President, CEO & Board Director [1993-04-05..至今]（rule_verified/verified）
 - ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）
 - ← Colette M. Kress · 任职 / 隶属 · EVP & CFO (Interim CEO 2026-11-11..2026-11-22) [2013-09-01..至今]（rule_verified/verified）
+- ← [Jiafei Duan](../people/Jiafei%20Duan.md) · 任职 / 隶属 · Research Scientist, Agentic Robot Intelligence Laboratory (ARIEL), Singapore（rule_verified/verified）
 - ← [Kaushil Kundalia](../people/Kaushil%20Kundalia.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Ming-Yu Liu (刘明宇)](../people/Ming-Yu%20Liu.md) · 任职 / 隶属 · VP of Research（rule_verified/verified）
 - ← [UT Austin](../labs/UT%20Austin.md) · 合作 / 联合研发 · SimScale · joint\_research（rule_verified/verified）
@@ -91,6 +92,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [2026 年具身智能领域引用量最高的 50 篇论文](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)
+
+2026-12-07 · 来源：Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md) · [微信原件](../../../../raw/c915c1074eab7808d1f17375084685020d43b55c35bdeeb14042b0dc3675b59a) · 固定版本 `digest-material-c915c1074eab7808d1f17375084685020d43b55c35bdeeb14042b0dc3675b59a@1`
+
+> 本榜单基于 Robot Learning 2026 数据集。该数据集收录了 2026 年 1 月 1 日至 12 月 4 日期间首次发布于 arXiv 的机器人学习相关论文，共计 10,308 篇。
+
+> 从最后一位作者所属机构的国家分布来看，中国以 3,213 篇排名第一，美国以 2,663 篇排名第二，两国合计占全部 10,308 篇论文的约 57%。
+
+关联一手材料：
+
+- World Action Models are Zero-shot Policies (DreamZero)（Seonghyeon Ye, Linxi "Jim" Fan, Joel Jang et al. (NVIDIA / UT Austin / Harvard / Georgia Tech)）· [原站](https://arxiv.org/abs/2602.15922) · [本地原件](../../../../raw/190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7) · 版本 `digest-material-190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7@1`
+  > Abstract:State-of-the-art Vision-Language-Action (VLA) models excel at semantic generalization but struggle to generalize to unseen physical motions in novel environments. — 原文提取
 
 ### [机器人需要多少训练数据？如何真正提升策略成功率？](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)
 
@@ -205,6 +221,8 @@
 
 - GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo（NVIDIA GEAR Lab）· [原站](https://research.nvidia.com/labs/gear/gr00t-2/) · [本地原件](../../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654) · 版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1`
   > 【信源巡检核心摘要】 NVIDIA GEAR Lab 在 CoRL 2026 正式上线下一代机器人基础模型 GR00T 2 官方技术页与白皮书（https://research.nvidia.com/labs/gear/gr00t-2/ ，代码栈关联 https://github.com/NVIDIA/Isaac-GR00T ）。 — 原文提取
+- World Action Models are Zero-shot Policies (DreamZero)（Seonghyeon Ye, Linxi "Jim" Fan, Joel Jang et al. (NVIDIA / UT Austin / Harvard / Georgia Tech)）· [原站](https://arxiv.org/abs/2602.15922) · [本地原件](../../../../raw/190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7) · 版本 `digest-material-190356dc4ab0a0f71b261411dba4e19f3a3aaa9097b84fababbf90cf4a2e7ce7@1`
+  > Abstract:State-of-the-art Vision-Language-Action (VLA) models excel at semantic generalization but struggle to generalize to unseen physical motions in novel environments. — 原文提取
 
 ### [GR00T 2: World-Action Model for Physical AI and Agentic Robotics](../../blogs/GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md)
 
@@ -320,6 +338,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：Robot Learning 2026 榜单未纳入无公开 API 的 Google Scholar 引用数，且 Top 50 中第 4 至第 50 名除此前工作台已单独收录篇目外，其余 40 余篇仅基于 papers.json 元数据核验引用/机构/Stars，未逐篇穿透全文 PDF 验证真机消融边界。 [线索](https://jiafei1224.github.io/top10robotlearning2026.github.io/)（关联：[《2026 年具身智能领域引用量最高的 50 篇论文》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)）
 - `unavailable`：Deepak Pathak（Skild AI）2026 年 AI Engineer 演讲视频页面返回脚本壳，未能自动提取完整逐字稿，仅核验视频标题与引用归属。 [线索](https://www.youtube.com/watch?v=jFHteJjRl8A)（关联：[《机器人需要多少训练数据？如何真正提升策略成功率？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
 - `pending_verification`：原文参考资料中仅列书目未附直链的文献（Ken Goldberg Science Robotics 2025 与 ICRA 2026 主旨演讲、Jim Fan MACHINA 2026 主旨演讲、Physical Intelligence π\*0.6、SCIZOR、DemInf、Geometric Entropy、Is Diversity All You Need）本次仅核验摘要或 Voxel51 转述口径，未逐页审计 PDF 全文实验表。 [线索](https://voxel51.com/blog/robot-policy-training-data)（关联：[《机器人需要多少训练数据？如何真正提升策略成功率？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
 - `not_disclosed`：Dream Machines 与 Voxel51 均未披露工业现场连续无监督运行千小时级平均无故障时间（MTBF）及跨多厂区产线泛化数据。 [线索](https://dream-machines.eu/blog/pi05-fine-tuning)（关联：[《机器人需要多少训练数据？如何真正提升策略成功率？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
@@ -358,6 +377,7 @@
 - `not_disclosed`：模型权重虽已公开于 Hugging Face，但受 NVIDIA One-Way Noncommercial License (NSCLv1) 约束严禁用于商业场景，商用需另行向 cosmos-license@nvidia.com 申请定制授权。 [线索](https://huggingface.co/nvidia/Cosmos-Policy-ALOHA-Predict2-2B)（关联：[《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)）
 - `pending_verification`：ALOHA 真机 101 次评估全部在静态桌面双臂 25 Hz 节拍下执行（每次动作块 2 秒对应 0.95 秒停顿推理，规划模式需 8 张 H100 并行 4.9 秒搜索），且论文中 Cosmos Policy 未跨入多指灵巧手（如 20-DoF）或高速动态接抛/移动全身控制测试；端侧 Jetson 量化延迟与真实 OOD 分布下对 π0.5 的泛化短板（89.3 vs 92.5）有待后续 2.5 代骨干与端侧版本检验。 [线索](https://arxiv.org/html/2601.16163v1)（关联：[《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)）
 
+- [《2026 年具身智能领域引用量最高的 50 篇论文》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)：已穿透定位上游项目 Top 10 in Robot Learning 2026（Jiafei Duan 维护），拉取 README.md 方法论与 papers.json 全量 10,308 篇原始记录校验 Top 50、国别/机构分布、Citations/day 及 GitHub Stars，并核查前 3 名高引论文 arXiv 原文摘要；微信触发稿（human five）退居 trigger\_source。
 - [《机器人需要多少训练数据？如何真正提升策略成功率？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)：已穿透公众号「human five」转载线索至原发英文博客 Voxel51（Mohamad Louai Shehab，2026-11-04），并逐一拉取核验 EgoScale (arXiv:2602.16710)、ABC (arXiv:2606.27375)、Dream Machines π0.5 微调实证、Seohong Park《Behavioral cloning mystery》、Lin et al. (arXiv:2410.18647)、CUPID (arXiv:2506.19121)、DataMIL (arXiv:2505.09603)、Mulligan (arXiv:2610.05882)、Voxel51 Sim-to-Real Gap 及 Google DeepMind IMO 博客原文；发现 Dream Machines 干预实验与服务推理设置的关键边界条件。
 - [《UT Austin&英伟达发布SimScale: 用Agent 扩展仿真数据，训练Sim-to-Real策略》](../../blogs/UT%20Austin%26%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8F%91%E5%B8%83SimScale_%20%E7%94%A8Agent%20%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%AD%E7%BB%83Sim-to-Real%E7%AD%96%E7%95%A5.md)：已穿透核查 arXiv:2611.41502v1 全文 HTML、官方项目页（simscale-agentic.github.io 及 figures.js 图表原始数据）、GitHub 仿真基建仓库（ARISE-Initiative/simscale README 与目录树）及 Hugging Face 开源数据集（simscale-agentic/simscale-datasets）。将微信公众号 SourceMind 降级为中文编译触发线索（trigger\_source），主信源归属 UT Austin 与 NVIDIA 研究团队；补充核对出 30.0%/31.7% 跨策略均差计算口径、Isaac Lab 2 生成数据与 Isaac Lab 3 开源代码版本差异，以及 AssetEngine/DemoEngine 智能体编写管线尚未随仓库开源的边界缺口。
 - [《MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation》](../../blogs/MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md)：已通过 ingest.fetch 抓回 arXiv:2611.25105v2 HTML 全文（83,418 字符）及 PDF 首页（23 页）、NVIDIA LPR Lab 官方项目页（research.nvidia.com/labs/lpr/mawam/，10,340 字符）完成全量穿透核查：13 位作者中 11 位署名 NVIDIA（横跨 Jan Kautz / Zhiding Yu 的 LPR Lab 与 Jim Fan / Johan Bjorck 的 GEAR Lab），仅 Xianzhe Fan / Hengshuang Zhao 兼署或署名香港大学（HKU）、Yecheng Wu 兼署 MIT，确认为 NVIDIA 主导的工业实验室联合成果而非纯高校学术论文；拆解了 4D RoPE 正单形身份编码、Action-to-Video Bias、两阶段训练、Table 1/2/3/7/8/9/11 全量定量消融，并定位出「推理期冻结未来帧几乎不损性能但删去未来 token 即归零」的共享工作区机理与 0.32 s H100 集中式推理边界；训练/部署代码与团队权重尚未开源及异构/触觉局限保留规范缺口。
