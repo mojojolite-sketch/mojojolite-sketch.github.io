@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Qingyuan Lin · 任职 / 隶属 · China Semiconductors Research Analyst（rule_verified/verified）
+- ← [Qingyuan Lin](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Qingyuan%20Lin.md) · 任职 / 隶属 · China Semiconductors Research Analyst（rule_verified/verified）
 - ← Stacy Rasgon · 任职 / 隶属 · Senior Semiconductor Analyst（decision1_verified/verified）
 - ← [Gautam Chhugani](../people/Gautam%20Chhugani.md) · 任职 / 隶属 · Lead Analyst, Global Digital Assets（rule_verified/verified）
 - ← Mahika Sapra · 任职 / 隶属 · Digital Assets Research Analyst（rule_verified/verified）

@@ -13,7 +13,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Light Origins (亮源新创)](../companies/Light%20Origins%20%28%E4%BA%AE%E6%BA%90%E6%96%B0%E5%88%9B%29.md) · 创立 · Founder & CEO（rule_verified/verified）
-- → OpenAI · 任职 / 隶属 · Researcher (InstructGPT / ChatGPT / GPT-4 Contributor)（曾任） [已离任/曾任]（rule_verified/verified）
+- → [OpenAI](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/OpenAI.md) · 任职 / 隶属 · Researcher (InstructGPT / ChatGPT / GPT-4 Contributor)（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

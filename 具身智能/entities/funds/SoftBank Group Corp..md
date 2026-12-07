@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → SB Energy · 投资 / 领投（rule_verified/verified）
+- → [SB Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SB%20Energy.md) · 投资 / 领投（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

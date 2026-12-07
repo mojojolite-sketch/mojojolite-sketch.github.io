@@ -9,7 +9,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → The Prompting Company · 投资 / 领投 · \$6.5M · Seed Lead（rule_verified/verified）
+- → [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 投资 / 领投 · \$6.5M · Seed Lead（rule_verified/verified）
 - → [Maxinsights](../companies/Maxinsights.md) · 领投 \$30M 种子轮 (具身良率数采管线)（human_certified/verified）
 
 

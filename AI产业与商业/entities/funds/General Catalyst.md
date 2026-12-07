@@ -15,8 +15,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Chai Discovery · 投资 / 领投 · Series C (\$400M, \$3.8B valuation)（rule_verified/verified）
-- → Mercor · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · Series C (\$400M, \$3.8B valuation)（rule_verified/verified）
+- → [Mercor](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - → [Aries Global](../companies/Aries%20Global.md) · 投资 / 领投 · \$500M [2026-12-01..至今]（decision1_verified/verified）
 
 

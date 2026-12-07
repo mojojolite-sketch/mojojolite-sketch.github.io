@@ -16,6 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- → [Airship AI Holdings, Inc. (NASDAQ: AISP)](../companies/Airship%20AI.md) · 任职 / 隶属 · Chairman & CEO [2007-04..至今]（rule_verified/verified）
 - → [Mark E. Scott — CFO、Secretary、Treasurer](../people/Mark%20Scott.md) · Airship AI 联合创始与高管团队（human_certified/verified）
 - → [Scott Searle](../people/Scott%20Searle.md) · 26Q3 财报与 \$29M DHS 合同电话会对账（human_certified/verified）
 

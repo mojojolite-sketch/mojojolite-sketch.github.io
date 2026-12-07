@@ -826,6 +826,16 @@ readerDialog.addEventListener('close', () => {
 
 // Global delegated click listener for all blog & entity triggers (page + modals)
 document.addEventListener('click', ev => {
+  const ftBtn = ev.target.closest('[data-fulltext-toggle]');
+  if (ftBtn) {
+    const box = ftBtn.closest('[data-fulltext-box]');
+    if (box) {
+      const expanded = box.classList.toggle('is-expanded');
+      ftBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      ftBtn.textContent = expanded ? '恢复滚动窗口' : '展开全文';
+    }
+    return;
+  }
   const closeTrigger = ev.target.closest('[data-close-modal]');
   if (closeTrigger && readerDialog.open) {
     readerDialog.close();

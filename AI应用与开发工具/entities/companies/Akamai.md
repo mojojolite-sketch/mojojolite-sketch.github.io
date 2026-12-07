@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：全球分布式边缘安全与云计算公司（NASDAQ: AKAM），2026Q3 营收 \$1.122B（CIS Compute \$108.8M, +34% YoY），年内累计签署 \>\$14B 多年期云承诺（含 Anthropic 7 年 \$11.6B 专用 CPU 协议）。
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - Official Site（Akamai）：[机构／作者主页](https://www.akamai.com/) · 登记对象 `digest-publisher-0982f80bff901e6c53bbeda9` — 全球分布式边缘安全与云计算公司（NASDAQ: AKAM），2026Q3 营收 \$1.122B（CIS Compute \$108.8M, +34% YoY），年内累计签署 \>\$14B 多年期云承诺（含 Anthropic 7 年 \$11.6B 专用 CPU 协议）。
+  - Official Website（Akamai）：[机构／作者主页](https://www.akamai.com/) · 登记对象 `digest-publisher-0982f80bff901e6c53bbeda9`
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
@@ -16,11 +16,16 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · 7-year \$11.6B dedicated CPU commitment（rule_verified/verified）
+- ← JPMorgan Chase Bank, N.A. · Amendment No. 4 (6.25x leverage ceiling, 3.5% secured basket cap)（rule_verified/verified）
+- → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · \$11.6B · Project Plans 2 & 3 dedicated CPU compute capacity（rule_verified/verified）
+- ← Ed McGowan · 任职 / 隶属 · Executive Vice President and Chief Financial Officer（rule_verified/verified）
+- ← [Aaron S. Ahola](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/people/Aaron%20S.%20Ahola.md) · 任职 / 隶属 · Executive Vice President, General Counsel and Corporate Secretary（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 7 年 \$11.6B 专用 CPU 集群 + Agent 沙盒（human_certified/verified）
 - → Fermyon · 并购 / 接盘 · Spin\_WebAssembly\_runtime [2025-12-01..至今]（rule_verified/verified）
-- ← Jabil · 供应 / 服务（rule_verified/verified）
-- ← Lenovo · 供应 / 服务（rule_verified/verified）
+- ← Goldman Sachs & Co. LLC · 供应 / 服务 · \$2.5B（rule_verified/verified）
+- ← J.P. Morgan Securities LLC · 供应 / 服务 · \$2.5B（rule_verified/verified）
+- ← Jabil · 供应 / 服务 · \$1.7B · Memory components consignment build request, 2026-09-24（rule_verified/verified）
+- ← Lenovo · 供应 / 服务 · Lenovo MPSA (3-yr) & SOW No. 1 (7-yr) hardware/software, 2026-09-23（rule_verified/verified）
 - ← Tom Leighton · 任职 / 隶属 · CEO（rule_verified/verified）
 
 

@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 10 | 5 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 33 | 37 | 22 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 11 | 6 | 8 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 33 | 39 | 23 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 16 | 23 | 9 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 17 | 24 | 10 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -22,6 +22,7 @@
 | BIP-360 Working Group | [website](https://bip360.org/) | [查看档案](labs/BIP-360%20Working%20Group.md) |
 | Bitcoin | [github](https://github.com/bitcoin) | [查看档案](labs/Bitcoin.md) |
 | Blockstream | [github](https://github.com/BlockstreamResearch) | [查看档案](companies/Blockstream.md) |
+| BNB Chain | [Official Website](https://www.bnbchain.org/) | [查看档案](labs/BNB%20Chain.md) |
 | Ethereum Foundation | [website](https://blog.ethereum.org/) | [查看档案](labs/Ethereum%20Foundation.md) |
 | Fanatics | [Official Site](https://www.fanatics.com/) | [查看档案](companies/Fanatics.md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [查看档案](companies/G-Research.md) |
@@ -51,14 +52,15 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aaron S. Ahola | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Aaron%20S.%20Ahola.md) |
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
 | David Senra | [Official Website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | 主持人兼制片人 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者 | [查看档案](people/David%20Senra.md) |
 | Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
+| Michael Saylor | [X](https://x.com/saylor) | [Michael Saylor (@saylor) X Post on Bitcoin Qu…](https://x.com/saylor/status/2128846447642812588) +1 | 1 | 2 | 2 | — | [查看档案](people/Michael%20Saylor.md) |
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
-| Shaun Maguire | [X](https://x.com/shaunmmaguire) | ['No need to panic': CZ, Saylor and crypto lea…](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700) | 1 | 1 | 1 | — | [查看档案](people/Shaun%20Maguire.md) |
 | Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
 
@@ -69,8 +71,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Akamai Technologies, Inc. | [web\_search\_only](https://www.akamai.com/) | [Akamai Technologies, Inc. Form 8-K (Closing o…](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm) | 1 | 1 | 1 | — | [查看档案](companies/Akamai%20Technologies%2C%20Inc..md) |
-| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 2 | 2 | 7 | 2026-12-02 PQC 迁移联合声明官方承载体之一 | [查看档案](companies/Anthropic.md) |
+| Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
+| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
 | Blockstream | [github](https://github.com/BlockstreamResearch) | [Hash-based Signature Schemes for Bitcoin (SHR…](https://eprint.iacr.org/2025/2203) | 1 | 1 | 4 | SHRINCS 论文与 shrincs-cpp 实现所属机构 | [查看档案](companies/Blockstream.md) |
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
@@ -128,6 +130,7 @@
 | BIP-360 Working Group | [website](https://bip360.org/) | [BIP-360 (Pay-to-Merkle-Root) Official Project…](https://bip360.org/) | 1 | 1 | 4 | Hunter Beast 等作者维护的 P2MR 专项文档站 | [查看档案](labs/BIP-360%20Working%20Group.md) |
 | Bisnow | [Official Site](https://www.bisnow.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) +2 | 1 | 3 | 2 | Bisnow National Data Center Capital Markets | [查看档案](labs/Bisnow.md) |
 | Bitcoin | [github](https://github.com/bitcoin) | [BIP-360: Pay-to-Merkle-Root (P2MR) Specificat…](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) | 1 | 1 | 4 | BIP-360 规范托管官方组织账号 | [查看档案](labs/Bitcoin.md) |
+| BNB Chain | [Official Website](https://www.bnbchain.org/) | [BNB Chain's Next Steps in Post-Quantum Securi…](https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security) | 1 | 1 | 2 | — | [查看档案](labs/BNB%20Chain.md) |
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [Business Breakdowns Episode 151: Vulcan Mater…](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Ethereum Foundation | [website](https://blog.ethereum.org/) | [PQAI #0: Preparing Ethereum for a post-quantu…](https://blog.ethereum.org/2026/11/23/pqai-0) | 1 | 1 | 4 | PQAI #0 路线文章官方发布站点 | [查看档案](labs/Ethereum%20Foundation.md) |
 | Financial Times | [Official Site](https://www.ft.com/) | [The Reclusive Quant Billionaire Coming into t…](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) | 1 | 1 | 2 | — | [查看档案](labs/Financial%20Times.md) |

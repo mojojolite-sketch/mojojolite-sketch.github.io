@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：2026-12-02 PQC 迁移联合声明官方承载体之一 Claude 官方入口
+- 核心定位与说明：Anthropic, PBC 官方网站 Claude 官方入口
 - 关联账号与官方入口：
   - Official Site（Anthropic）：[机构／作者主页](https://claude.com/) · 登记对象 `digest-publisher-8b508401560d90364161320c` — Claude 官方入口
-  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — 2026-12-02 PQC 迁移联合声明官方承载体之一
+  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic, PBC 官方网站
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -34,12 +34,13 @@
 - ← [Google](../companies/Google.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
 - ← [Situational Awareness LP](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/Situational%20Awareness%20LP.md) · 投资 / 领投（rule_verified/verified）
 - → Accenture · 合作 / 联合研发 · enterprise\_distribution\_and\_cyber\_ai（rule_verified/verified）
-- ← [Akamai Technologies, Inc.](../companies/Akamai.md) · 供应 / 服务 · 7-year \$11.6B dedicated CPU commitment（rule_verified/verified）
+- ← [Akamai Technologies, Inc.](../companies/Akamai.md) · 供应 / 服务 · \$11.6B · Project Plans 2 & 3 dedicated CPU compute capacity（rule_verified/verified）
 - ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
 - ← [Microsoft](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Microsoft.md) · 供应 / 服务 · 至少 449 亿美元 Azure 算力（rule_verified/verified）
 - → [Cognition](../companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 - ← Fluidstack · 供应 / 服务（rule_verified/verified）
 - ← [Google](../companies/Google.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- ← [Katelyn Lesse](../people/Katelyn%20Lesse.md) · 任职 / 隶属 · Head of Engineering, Claude Platform（rule_verified/verified）
 - ← [METR](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/labs/METR.md) · 合作 / 联合研发 · independent\_rd\_acceleration\_audit（rule_verified/verified）
 - ← Alphabet · 投资 / 领投 · 100 亿美元 Class N 战略私募（rule_verified/verified）
 - ← Micron Technology · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
@@ -68,6 +69,25 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)
+
+2026-12-03 · 来源：The Pragmatic Engineer · Anthropic · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md) · [微信原件](../../../../raw/ec57e74b4c59a687b91670909f077cec5461746b07e97b9cc849c9d6125319b3) · 固定版本 `digest-material-ec57e74b4c59a687b91670909f077cec5461746b07e97b9cc849c9d6125319b3@1`
+
+> 把每个 Claude token 都会经过的核心 API 从 Python 迁到 Rust，Anthropic 花了约五至六个月。团队的 Rust 经验并不多，大量实现交给 Claude，但工程师仍要回答：怎样验证新系统，怎样在迁移时继续发布功能，出了故障又由谁负责？
+
+> 这期访谈中，平台工程负责人 Katelyn Lesse 与主持人 Gergely Orosz，从 API 重写、云端 Agent 谈到审查、招聘和职业发展。她此前在 Betterment 和 Stripe 带过工程团队，亲历了同类项目在 AI 出现前后的不同取舍。
+
+关联一手材料：
+
+- Migrating our Messages API to Rust（Anthropic）· [原站](https://www.anthropic.com/research/migrating-api-to-rust) · [本地原件](../../../../raw/d5facba3fc0370f6e9495bdc7aa639c748c7de4b0332a1a386dfced9b176eba6) · 版本 `digest-material-d5facba3fc0370f6e9495bdc7aa639c748c7de4b0332a1a386dfced9b176eba6@1`
+  > Many problems have a generator–verifier gap: it’s often far easier to verify that a solution is correct than to come up with one. Sudoku is a classic example. — 原文提取
+- Scaling Managed Agents with stable interfaces（Anthropic）· [原站](https://www.anthropic.com/research/managed-agents) · [本地原件](../../../../raw/3c6c00cf65065c6b1521285624f03c4cce3a928f5123754772f3c6c6abc975eb) · 版本 `digest-material-3c6c00cf65065c6b1521285624f03c4cce3a928f5123754772f3c6c6abc975eb@1`
+  > Get started with Claude Managed Agents by following our docs.A running topic on the Engineering Blog is how to build effective agents and design harnesses for long-running work. — 原文提取
+- Redesigning source control at Anthropic（Anthropic）· [原站](https://www.anthropic.com/research/redesigning-source-control) · [本地原件](../../../../raw/23922f110596b0002aa986358a722a5ade2f92315003f0fa9a917f00ba90fc78) · 版本 `digest-material-23922f110596b0002aa986358a722a5ade2f92315003f0fa9a917f00ba90fc78@1`
+  > Updated October 15 to include more detail on the projects that pioneered many of the techniques we use in Scion. — 原文提取
 
 ### [Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)
 
@@ -121,6 +141,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：Anthropic 未在播客与工程博客中披露 Messages API 与 Managed Agents 迁移前后的绝对 CPU 核数、机群规模与单请求美元算力成本，仅公开归一化相对降幅（单请求 CPU 降约 70%、Claude Code 中位 TTFT 降约 20%、Managed Agents 平均 CPU 降至原方案约三分之一及 p50/p95 TTFT 降 60%/\>90%）。（关联：[《和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
+- `not_disclosed`：Anthropic 未披露 Claude PR 风险分类器自动合并放行占比、误放行回滚率以及实验性 Agent 协作面试的候选人通过率与评分信度分布。（关联：[《和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
+- `unavailable`：节目笔记 References 列表中『Thariq’s post on how engineers and non-engineers feel about their skills』条目原文未附带超链接，无法定位对应原帖 URL。 [线索](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in)（关联：[《和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
 - `not_disclosed`：Akamai 于 2026-10-27 推出的 Akamai Inference（Serverless / Dedicated）与基于 Fermyon Spin WebAssembly 的 Akamai Agent Sandbox 目前仍处于 Beta 阶段，Q3 财报及 Form 10-Q 均未单独拆分披露两项开发者产品的调用量、活跃开发者数或独立营收贡献。 [线索](https://www.akamai.com/newsroom/press-release/akamai-launches-ai-inference-service-and-agent-execution-environment)（关联：[《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `not_disclosed`：Akamai 2026Q3 Form 10-Q 确认 Anthropic 7 年 \$11.6B 专用 CPU 容量协议细节，但未公开其内部工作负载在编程沙盒、容器托管与数据处理管线之间的核数配比，亦未最终锁定新建 CIS 专用服务器在 2026 年报（Form 10-K）采用的法定折旧年限（5 年 vs 7 年）。 [线索](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm)（关联：[《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `unverified_claim`：实体关系入库跳过 (Akamai --supplies--\> Anthropic)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
@@ -128,6 +151,7 @@
 - `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 - `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
 
+- [《和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)：基于 The Pragmatic Engineer 官方播客与通讯原站（2026-11-25，Gergely Orosz 专访 Anthropic Claude Platform 工程负责人 Katelyn Lesse，取回 Substack 官方 109 分钟完整英文逐字稿 2,114 段与节目笔记），并交叉检索核对 Anthropic 工程博客《Migrating our Messages API to Rust》（2026-11-25）、《Scaling Managed Agents with stable interfaces》（2026-04-08）、《Redesigning source control at Anthropic》（2026-10-13）及 Katelyn Lesse 个人技术博客（2026-09/10）一手原文。
 - [《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)：已从 SEC EDGAR（CIK 0001086222）完整抓回 Akamai 2026-11-05 Q3 2026 业绩新闻稿原件（Form 8-K Exhibit 99.1，42,116 字符）并同步核验 2026-11-06 Form 10-Q（0001086222-26-000100）、2026-10-27 Akamai Inference & Agent Sandbox 发布公告与 2026-11-09 循环信贷修订及 \$2.2B（含绿鞋 \$2.5B）可转债 8-K；同时按 SEC Q3 2026 一手财报横向对账 Cloudflare (NET)、Fastly (FSLY) 与 Arista Networks (ANET)。立足 AI 应用与开发工具赛道，以纯 CPU Agent 运行时与 Spin Wasm 沙盒机制前置，再行复核分部财报、\$19.9B RPO、Anthropic \$11.6B 合约与重资产融资压力。
 - [《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。
 - [《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)：已采集 Cognition 官方工程博客原件（2025-06-12，Walden Yan），并交叉核验 Anthropic《Building effective AI agents》（2024-12-19）、OpenAI Swarm、Microsoft AutoGen 与 MetaGPT 等引用框架背景（2/6 条重点架构文献完成正文核验）；原文未披露内部历史压缩模型的参数规模及单线程对比多代理的定量任务成功率，已登记 not\_disclosed 缺口。

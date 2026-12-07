@@ -17,7 +17,7 @@
 
 - ← [Qingyuan Lin](../people/Qingyuan%20Lin.md) · 任职 / 隶属 · China Semiconductors Research Analyst（rule_verified/verified）
 - ← Stacy Rasgon · 任职 / 隶属 · Senior Semiconductor Analyst（decision1_verified/verified）
-- ← Gautam Chhugani · 任职 / 隶属 · Lead Analyst, Global Digital Assets（rule_verified/verified）
+- ← [Gautam Chhugani](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/people/Gautam%20Chhugani.md) · 任职 / 隶属 · Lead Analyst, Global Digital Assets（rule_verified/verified）
 - ← Mahika Sapra · 任职 / 隶属 · Digital Assets Research Analyst（rule_verified/verified）
 - ← Sanskar Chindalia · 任职 / 隶属 · Digital Assets Research Analyst（rule_verified/verified）
 

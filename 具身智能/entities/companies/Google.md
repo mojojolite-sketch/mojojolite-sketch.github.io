@@ -16,21 +16,21 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Oliver Newth · 任职 / 隶属（rule_verified/verified）
-- ← SpaceX · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
+- ← [Oliver Newth](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Oliver%20Newth.md) · 任职 / 隶属（rule_verified/verified）
+- ← [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 供应 / 服务 · \$920M/month · ~110k GPUs [2026-06-01..至今]（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 供应 / 服务 · \$121.3B（rule_verified/verified）
 - ← D. Sculley · 任职 / 隶属 · Author of Hidden Technical Debt in Machine Learning Systems（decision1_verified/verified）
-- ← Tomasz Tunguz · 任职 / 隶属 · Product Manager, AdSense（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Dave Rensin · 任职 / 隶属（rule_verified/verified）
+- ← [Tomasz Tunguz](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Tomasz%20Tunguz.md) · 任职 / 隶属 · Product Manager, AdSense（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Dave Rensin](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Dave%20Rensin.md) · 任职 / 隶属（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
-- ← The Prompting Company · 供应 / 服务（rule_verified/verified）
-- ← Sanjay Ghemawat · 任职 / 隶属 · Google Senior Fellow（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
-- ← Nikesh Arora · 任职 / 隶属 · Head of Google Europe / Chief Business Officer（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Quoc Le · 任职 / 隶属 · Google Brain Founding Member / Google Fellow（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
+- ← [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 供应 / 服务（rule_verified/verified）
+- ← [Sanjay Ghemawat](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Sanjay%20Ghemawat.md) · 任职 / 隶属 · Google Senior Fellow（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
+- ← [Nikesh Arora](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Nikesh%20Arora.md) · 任职 / 隶属 · Head of Google Europe / Chief Business Officer（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Quoc Le](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Quoc%20Le.md) · 任职 / 隶属 · Google Brain Founding Member / Google Fellow（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Jinjing Liang · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$10.0B [2026-11-17..至今]（rule_verified/verified）
-- ← Jeff Dean · 任职 / 隶属 · Chief Scientist / Co-Founder of Google Brain（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
-- → Cognition · 供应 / 服务（rule_verified/verified）
+- ← [Jeff Dean](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jeff%20Dean.md) · 任职 / 隶属 · Chief Scientist / Co-Founder of Google Brain（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
+- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

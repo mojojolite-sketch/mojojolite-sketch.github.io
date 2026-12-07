@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Sequoia Capital · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
+- → [Sequoia Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Sequoia%20Capital.md) · 任职 / 隶属 · Partner [2019-01-01..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

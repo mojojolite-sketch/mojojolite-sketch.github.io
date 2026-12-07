@@ -16,7 +16,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Meta · 合作 / 联合研发 · Muse\_Link\_agent\_wallet\_checkout [2026-11-01..至今]（decision1_verified/verified）
+- → [Meta](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Meta.md) · 合作 / 联合研发 · Muse\_Link\_agent\_wallet\_checkout [2026-11-01..至今]（decision1_verified/verified）
+- ← [Katelyn Lesse](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Katelyn%20Lesse.md) · 任职 / 隶属 · Engineering Manager (Stripe Capital / Accounts API)（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

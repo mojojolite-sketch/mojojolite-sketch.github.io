@@ -9,7 +9,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → SB Energy · \$500M 数据中心银团贷 BWIC 拍卖（human_certified/verified）
+- → [SB Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SB%20Energy.md) · \$500M 数据中心银团贷 BWIC 拍卖（human_certified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

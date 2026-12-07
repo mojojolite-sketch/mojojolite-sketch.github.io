@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 34 | 35 | 27 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 52 | 55 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 37 | 36 | 27 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 52 | 55 | 33 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 16 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 20 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -65,8 +65,9 @@
 | @brianmcc (X) | [X](https://x.com/brianmcc) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) | 1 | 1 | 1 | Brian McCullough（《How the Internet Happened》作者） | [查看档案](people/%40brianmcc%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +2 | 3 | 3 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Alex Davis | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alex%20Davis.md) |
-| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +12 | 8 | 13 | 12 | Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +13 | 8 | 14 | 14 | Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人 | [查看档案](people/Alex%20Heath.md) |
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
+| Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
 | Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
@@ -78,6 +79,7 @@
 | Jensen Huang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Jensen%20Huang.md) |
 | Joe Roberts | [作者独立网站](https://josephjcroberts.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • 美国特殊情境投资者，长文合著者。 • 文章提出AI时代Commanding Heights框架。 • 聚焦稀缺节点如何捕获智能扩散收益。 | [查看档案](people/Joe%20Roberts.md) |
 | Mark Scott | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Scott%2C+Mark) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Mark%20Scott.md) |
+| Mark Zuckerberg | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Mark%20Zuckerberg.md) |
 | Michael Mitterlehner | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Michael%20Mitterlehner.md) |
 | MrBeast | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/MrBeast.md) |
 | Nikesh Arora | [x](https://x.com/nikesharora) | [How to Win Deals & Grow a \$250B Business \| Ni…](https://www.davidsenra.com/episode/nikesh-arora) | 1 | 1 | 3 | Palo Alto Networks 董事长兼 CEO 本人公开言论入口 | [查看档案](people/Nikesh%20Arora.md) |
@@ -88,8 +90,9 @@
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
 | Sean Rad (@seanrad) | [X](https://x.com/seanrad) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Sean Rad 官方 X 账号 | [查看档案](people/Sean%20Rad%20%28%40seanrad%29.md) |
 | Shaun Maguire | [X](https://x.com/shaunmmaguire) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) +1 | 1 | 2 | 3 | — | [查看档案](people/Shaun%20Maguire.md) |
-| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +6 | 7 | 7 | 10 | — | [查看档案](people/Sources%20Podcast.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +6 | 7 | 7 | 12 | — | [查看档案](people/Sources%20Podcast.md) |
 | Thibaut Ceyrolle | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Thibaut%20Ceyrolle.md) |
+| Tobi Lütke | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Tobi%20L%C3%BCtke.md) |
 | Tomasz Tunguz | [Official Site](https://tomtunguz.com/) | [The 10x Wall](https://tomtunguz.com/the-10x-wall/) | 1 | 1 | 1 | — | [查看档案](people/Tomasz%20Tunguz.md) |
 | Victor Huang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Victor) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Victor%20Huang.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Vlad%20Tenev.md) |
@@ -110,7 +113,7 @@
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [From Swipe to Scale: How Tinder Became #1](https://a16z.com/podcast/how-tinder-became-1/) | 1 | 1 | 1 | a16z 官方 YouTube 频道 | [查看档案](companies/a16z%20YouTube.md) |
 | Airship AI | [Official IR](https://ir.airship.ai/)、[Official Site](https://airship.ai/) | [Airship AI Holdings, Inc. Form 10-Q for the Q…](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm) +2 | 1 | 3 | 2 | NASDAQ: AISP官方IR新闻稿发布源 公司主体官网 | [查看档案](companies/Airship%20AI.md) |
 | Airtable | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Airtable.md) |
-| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +1 | 4 | 2 | 7 | 2026-12-02 PQC 迁移联合声明官方承载体之一 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +1 | 4 | 2 | 7 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Apple | [Web](https://www.apple.com/) | [Apple celebrates 10 years of Apple Pay](https://www.apple.com/newsroom/2024/10/apple-celebrates-10-years-of-apple-pay/) | 1 | 1 | 1 | — | [查看档案](companies/Apple.md) |
 | Applied Compute | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Applied%20Compute.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | 多层级 IT 渠道市场管理、CPQ 与订阅/用量计费 SaaS 平台 | [查看档案](companies/AppXite.md) |
@@ -138,13 +141,13 @@
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 1 | — | [查看档案](companies/Navan.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
-| NVIDIA | [机构官网](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | NVIDIA 官方站点 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
 | OpenAI | [Official Website](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +3 | 2 | 4 | 3 | API 官方文档发布主体 | [查看档案](companies/OpenAI.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm Official 6G Trajectory, 3GPP Release…](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa) | 1 | 1 | 2 | Qualcomm 官方网站与新闻中心 | [查看档案](companies/Qualcomm.md) |
 | Robinhood | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Robinhood.md) |
-| Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 1 | 1 | 2 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
+| Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 2 | 1 | 4 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
 | Silver Lake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Silver%20Lake.md) |
 | Snapchat | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/Snapchat.md) |
 | Snowflake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Snowflake.md) |
@@ -170,7 +173,7 @@
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | CVF 历史标杆案例 Fivetran 原始披露 | [查看档案](funds/General%20Catalyst.md) |
 | Monolith Management（砺思资本） | [Official Site](https://monolithmgt.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](funds/Monolith%20Management%EF%BC%88%E7%A0%BA%E6%80%9D%E8%B5%84%E6%9C%AC%EF%BC%89.md) |
 | Situational Awareness LP | [机构官网](https://situational-awareness.ai/) | [Situational Awareness LP — SEC Form 13F-HR & …](https://www.sec.gov/edgar/browse/?CIK=0002045724) +1 | 1 | 2 | 2 | Letter 5 Q3 2026 原信发布主体 | [查看档案](funds/Situational%20Awareness%20LP.md) |
-| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [DoorDash CEO: Customer Obsession, Surviving S…](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market) | 1 | 1 | 2 | 官方视频发布频道 | [查看档案](funds/Y%20Combinator.md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [DoorDash CEO: Customer Obsession, Surviving S…](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market) | 1 | 1 | 2 | 孵化器官方视频发布主体 | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：—
+- 核心定位与说明：孵化器官方视频发布主体
 - 关联账号与官方入口：
-  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750`
+  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — 孵化器官方视频发布主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -15,36 +15,21 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Circleback · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
-- → Ping Labs (T3 Tools) · 投资 / 领投（rule_verified/verified）
-- ← YC Labs · 任职 / 隶属 · Internal R&D and open-source lab（rule_verified/verified）
-- → Nua AI, Inc. · 投资 / 领投（rule_verified/verified）
-- → Stably AI · 投资 / 领投（rule_verified/verified）
-- → The Prompting Company · 投资 / 领投（rule_verified/verified）
-- → Broccoli · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
-- → Robocurve · 投资 / 领投 · Seed（rule_verified/verified）
+- → [Circleback](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Circleback.md) · 投资 / 领投 · YC W24 & Seed（rule_verified/verified）
+- → [Ping Labs (T3 Tools)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Ping%20Labs%20%28T3%20Tools%29.md) · 投资 / 领投（rule_verified/verified）
+- ← [YC Labs](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/YC%20Labs.md) · 任职 / 隶属 · Internal R&D and open-source lab（rule_verified/verified）
+- → [Nua AI, Inc.](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Nua%20AI%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
+- → [Stably AI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Stably%20AI.md) · 投资 / 领投（rule_verified/verified）
+- → [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 投资 / 领投（rule_verified/verified）
+- → [Broccoli](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Broccoli.md) · 投资 / 领投 · A轮及B轮参投（rule_verified/verified）
+- → [Robocurve](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robocurve.md) · 投资 / 领投 · Seed（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Inside The Startup Connecting Bluetooth To Space](../../blogs/Inside%20The%20Startup%20Connecting%20Bluetooth%20To%20Space.md)
-
-2026-12-04 · 来源：Bob McGrew (ex-Palantir) · YC Lightcone · 状态：已整理
-
-[单篇导读（blogs/）](../../blogs/Inside%20The%20Startup%20Connecting%20Bluetooth%20To%20Space.md) · [微信原件](../../../../raw/2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213) · 固定版本 `digest-material-2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213@1`
-
-> Bluetooth was built to connect devices across a room.
-
-> In this episode of Built to a Billion, co-founders Alex Haro and Ben Wild tell the story of how they turned an idea many experts thought was impossible into a \$1.6 billion company.
-
-关联一手材料：
-
-- Inside The Startup Connecting Bluetooth To Space（Y Combinator）· [原站](https://www.youtube.com/watch?v=O2NZbIlHUB4) · [本地原件](../../../../raw/2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213) · 版本 `digest-material-2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213@1`
-  > Bluetooth was built to connect devices across a room. — 原文提取
-
 ### [Building Rockets to Industrialize Space](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md)
 
-2026-12-04 · 来源：Bob McGrew (ex-Palantir) · YC Lightcone · 状态：有来源缺口
+2026-12-04 · 来源：Y Combinator (Shorts) · RATLOG 官方披露 · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md) · [微信原件](../../../../raw/2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80) · 固定版本 `digest-material-2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80@1`
 
@@ -52,15 +37,15 @@
 
 关联一手材料：
 
-- Building Rockets to Industrialize Space（Y Combinator）· [原站](https://www.youtube.com/shorts/FZcj_5EorEU) · [本地原件](../../../../raw/2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80) · 版本 `digest-material-2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80@1`
-  > 【信源巡检核心摘要】 RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured \$3.8B in launch reservations. — 原文提取
+- RATLOG: Reusable heavy-lift rockets powered by an engine with 90% fewer parts（RATLOG · Y Combinator Launch YC）· [原站](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) · [本地原件](../../../../raw/09e7ded2dd69d334fae5bb8e630f37c557409ff59985011277a07079df7078a4) · 版本 `digest-material-09e7ded2dd69d334fae5bb8e630f37c557409ff59985011277a07079df7078a4@1`
+  > \{"id":122077,"title":"RATLOG: Reusable heavy-lift rockets powered by an engine with 90% fewer parts","tagline":"First engine hot-fired in 4 months for under \$30K. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：日报收录自动抓取完整正文/播客逐字稿未成功（正文过短或仅含摘要 (157 chars)），当前仅保留 RSS 摘要，待深度处理补抓全文或逐字稿 [线索](https://www.youtube.com/shorts/FZcj_5EorEU)（关联：[《Building Rockets to Industrialize Space》](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md)）
+- `unavailable`：YouTube Shorts《Building Rockets to Industrialize Space》（FZcj\_5EorEU）及官网关联 Launch 视频（i-RuldD2YHU）完整语音逐字稿受 YouTube 反爬校验阻断未能拉取，已通过 Launch YC 原帖、YC 公司档案与官网补齐文字一手披露。 [线索](https://www.youtube.com/shorts/FZcj_5EorEU)（关联：[《Building Rockets to Industrialize Space》](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md)）
+- `not_disclosed`：RATLOG 尚未公开取消涡轮泵的新型发动机循环具体物理参数（室压、比冲 Isp、推进剂工质与旋转密封寿命测试），亦未披露 8 家客户 \$3.8B 有条件预订中 2 家已付定金的具体现金比例及 200 倍推力发动机 11 月热试车结果。 [线索](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts)（关联：[《Building Rockets to Industrialize Space》](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md)）
 
-- [《Inside The Startup Connecting Bluetooth To Space》](../../blogs/Inside%20The%20Startup%20Connecting%20Bluetooth%20To%20Space.md)：Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a tenth of the hardware cost. In t…
-- [《Building Rockets to Industrialize Space》](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md)：RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured \$3.8B in launch reservations. The founders met studying aerospace engineering in Germany and started their own rocket …
+- [《Building Rockets to Industrialize Space》](../../blogs/Building%20Rockets%20to%20Industrialize%20Space.md)：针对 YouTube Shorts（FZcj\_5EorEU，2026-12-04）追溯并抓取 Launch YC 原帖、YC 公司档案页（含更新的 \$3.8B 预订与 2 家付定金口径）及 RATLOG 官网 ratlog.space 完成交叉核查；YouTube Shorts 与关联长视频逐字稿受反爬阻断保留 unavailable 缺口。

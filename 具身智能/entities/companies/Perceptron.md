@@ -19,7 +19,7 @@
 
 - ← Akshat Shrivastava · 创立 · Co-founder & CTO（rule_verified/verified）
 - ← Armen Aghajanyan · 创立 · Co-founder & CEO（rule_verified/verified）
-- ← Bessemer Venture Partners · 投资 / 领投 · Lead · Early（rule_verified/verified）
+- ← [Bessemer Venture Partners](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Bessemer%20Venture%20Partners.md) · 投资 / 领投 · Lead · Early（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -18,12 +18,12 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（human_certified/verified）
-- → OpenAI · 投资 / 领投（human_certified/verified）
+- → [OpenAI](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/OpenAI.md) · 投资 / 领投（human_certified/verified）
 - ← Karthika Shankar · 任职 / 隶属 · Recruiting Operations Leader (12+ years)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Kelin Yu · 任职 / 隶属（rule_verified/verified）
+- ← [Kelin Yu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kelin%20Yu.md) · 任职 / 隶属（rule_verified/verified）
 - → [Cerebras Systems Inc.](../companies/Cerebras%20Systems%20Inc..md) · 投资 / 领投（rule_verified/verified）
-- ← Pieter Abbeel · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
-- ← Duquesne Family Office · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
+- ← [Pieter Abbeel](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pieter%20Abbeel.md) · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
+- ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
 - ← Mitra Raman · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
 

@@ -12,7 +12,7 @@ Google Cloud 为 Alphabet 旗下公有云与 AI 算力基础设施部门，除�
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 供应 / 服务 · \>=\$121.3B cloud/TPU commitment（rule_verified/verified）
+- → [Anthropic](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Anthropic.md) · 供应 / 服务 · \>=\$121.3B cloud/TPU commitment（rule_verified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

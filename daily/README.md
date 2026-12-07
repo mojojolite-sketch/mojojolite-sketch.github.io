@@ -2,7 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
-| 2026-12-07 | 视频与传感器分析 · 宏观与金融 · 分布式计算 · 具身智能 · AI产业与商业（9 篇一手研究更新：SEC EDGAR、Akamai Technologies, Inc.、Bob McGrew (ex-Palantir) · YC Lightcone） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-07.html) · [Markdown](2026-12-07.md) |
+| 2026-12-07 | 视频与传感器分析 · 宏观与金融 · 分布式计算 · 具身智能 · AI产业与商业（9 篇一手研究更新：Airship AI Holdings, Inc. (NASDAQ: AISP · SEC Form 8-K)、Akamai Technologies, Inc. (SEC Form 8-K · 2026-11-12)、Akamai Technologies, Inc. (SEC Form 8-K)、Y Combinator (Built to a Billion) · Hubble Network 官方披露、Y Combinator (Shorts) · RATLOG 官方披露） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-07.html) · [Markdown](2026-12-07.md) |
 | 2026-12-04 | 具身智能 · 分布式计算 · AI训练与数据 · AI应用与开发工具（10 篇一手研究更新：TsinghuaC3I/HandsOn · GitHub、Amazon Q3 2026 & re:Invent 官方发布 · PyTorch (TorchNeuron)、Cerebras Systems 26Q3 Form 8-K / 10-Q、a16z News · Eva Steinman, Daisy Wolf & Oliver Hsu、RoboKrunch · Unitree Dex5-S 官网规格） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-04.html) · [Markdown](2026-12-04.md) |
 | 2026-12-03 | 具身智能 · 宏观与金融 · AI应用与开发工具 · AI产业与商业（6 篇一手研究更新：GitHub (TsinghuaC3I/HandsOn)、arXiv:2601.16163 · Cosmos Policy、arXiv:2603.14523 · VLA-Thinker、SOPHIE Daddy Quant Blog、Sources (Alex Heath)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-03.html) · [Markdown](2026-12-03.md) |
 | 2026-12-02 | 宏观与金融 · AI产业与商业 · 具身智能（8 篇一手研究更新：Founders Podcast、罗正宜、arXiv:2610.17748 · I3L、arXiv:2611.33963 · Targeted Adaptation） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-02.html) · [Markdown](2026-12-02.md) |

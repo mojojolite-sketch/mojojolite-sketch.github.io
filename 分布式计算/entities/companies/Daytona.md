@@ -16,8 +16,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Brendan Foody · 投资 / 领投 [2026-10-01..至今]（human_certified/verified）
-- ← Mercor · 收购 RL 沙盒 Deeptune 并参投 Daytona \$60M B 轮（human_certified/verified）
+- ← [Brendan Foody](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Brendan%20Foody.md) · 投资 / 领投 [2026-10-01..至今]（human_certified/verified）
+- ← [Mercor](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Mercor.md) · 收购 RL 沙盒 Deeptune 并参投 Daytona \$60M B 轮（human_certified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

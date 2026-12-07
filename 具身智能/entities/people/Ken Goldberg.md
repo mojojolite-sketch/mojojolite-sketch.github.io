@@ -10,7 +10,12 @@
 加州大学伯克利分校 William S. Floyd 工程讲席教授、UC Berkeley AUTOLAB 主任，同时担任 Ambi Robotics 与 Jacobi Robotics 联合创始人及首席科学家。2025 年在 Science Robotics 发表文章并指出大模型文本语料与机器人数据集存在五个数量级（100,000 年阅读量对比约 1 年数据）的缺口，主张以传统工程系统冷启动实际部署并回流轨迹数据。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → UC Berkeley · 任职 / 隶属 · Professor / AUTOLab Director（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [机器人需要多少训练数据？如何真正提升策略成功率？](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)
 
@@ -23,7 +28,7 @@
 > 机器人领域已经出现了Scaling Laws，但这些定律预测的是验证损失（Validation Loss）。在 EgoScale 的实验环境中，验证损失与成功率存在相关性，但在 ABC 研究的 16 个检查点中，验证损失与真实世界成功率并无相关性（r = −0.04）。
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

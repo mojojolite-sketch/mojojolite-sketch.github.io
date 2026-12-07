@@ -16,15 +16,15 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Nuvia · 并购 / 接盘 · Oryon 服务器 CPU 核心，14亿美元 [2021-03-01..至今]（rule_verified/verified）
-- ← TSMC · 供应 / 服务 · 3nm 逻辑代工与 W2W 晶圆级键合 · 3nm base logic die foundry and W2W bonding for HBC（rule_verified/verified）
+- → [Nuvia](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Nuvia.md) · 并购 / 接盘 · Oryon 服务器 CPU 核心，14亿美元 [2021-03-01..至今]（rule_verified/verified）
+- ← [TSMC](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/TSMC.md) · 供应 / 服务 · 3nm 逻辑代工与 W2W 晶圆级键合 · 3nm base logic die foundry and W2W bonding for HBC（rule_verified/verified）
 - ← Samsung Electronics · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
 - ← Irwin Jacobs · 创立 · Co-founder [1985-07-01..至今]（rule_verified/verified）
 - ← [Cristiano Amon](../people/Cristiano%20Amon.md) · 任职 / 隶属 · President & CEO [2021-06-30..至今]（decision1_verified/verified）
-- → Meta · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
+- → [Meta](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Meta.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
 - → Alphawave Semi · 并购 / 接盘 · SerDes / UCIe 高速互连 IP，约24亿美元 EV [2025-12-18..至今]（rule_verified/verified）
-- ← SK Hynix · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
-- → HUMAIN · 供应 / 服务 · 200 MW AI200/AI250 推理方案 · AI200/AI250 rack-scale inference [2025-10-01..至今]（rule_verified/verified）
+- ← [SK Hynix](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SK%20Hynix.md) · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
+- → [HUMAIN](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/HUMAIN.md) · 供应 / 服务 · 200 MW AI200/AI250 推理方案 · AI200/AI250 rack-scale inference [2025-10-01..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

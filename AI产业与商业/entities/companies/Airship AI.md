@@ -18,7 +18,9 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → U.S. Department of Homeland Security · 供应 / 服务 [2026-10-01..至今]（rule_verified/verified）
+- ← [Victor Huang — CEO兼董事长](../people/Victor%20Huang.md) · 任职 / 隶属 · Chairman & CEO [2007-04..至今]（rule_verified/verified）
+- → U.S. Department of Homeland Security · 供应 / 服务 · Outpost AI / Fortress AI / Acropolis FFP awards (\$28.3M backlog as of 2026-09-30)（rule_verified/verified）
+- ← [Paul Allen](../../../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/entities/people/Paul%20Allen.md) · 任职 / 隶属 · President（rule_verified/verified）
 - → U.S. Customs and Border Protection · 供应 / 服务 · Brand-Name-Only FFP contract（rule_verified/verified）
 - → Department of Homeland Security · 供应 / 服务 · \$29.0M FFP Brand-Name-Only awards（rule_verified/verified）
 

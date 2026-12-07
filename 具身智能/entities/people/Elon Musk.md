@@ -18,7 +18,7 @@
 
 - → xAI · 创立并主导孟菲斯 Colossus I/II 集群（human_certified/verified）
 - → [Tesla](../companies/Tesla.md) · 任职 / 隶属 · CEO（rule_verified/verified）
-- → SpaceX · 创立并主导 StarMind AI1 轨道算力（human_certified/verified）
+- → [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 创立并主导 StarMind AI1 轨道算力（human_certified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

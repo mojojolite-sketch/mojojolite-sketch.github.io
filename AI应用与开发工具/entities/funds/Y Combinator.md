@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：官方视频发布频道
+- 核心定位与说明：孵化器官方视频发布主体
 - 关联账号与官方入口：
-  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — 官方视频发布频道
+  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — 孵化器官方视频发布主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

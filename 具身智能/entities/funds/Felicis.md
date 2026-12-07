@@ -9,7 +9,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Mercor · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
+- → [Mercor](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

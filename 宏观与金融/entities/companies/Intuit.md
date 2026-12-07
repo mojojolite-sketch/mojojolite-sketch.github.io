@@ -17,7 +17,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Bending Spoons · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
+- → [Bending Spoons](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Bending%20Spoons.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

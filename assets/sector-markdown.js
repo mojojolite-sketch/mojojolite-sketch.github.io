@@ -1065,16 +1065,57 @@ function renderMdSnippet(md, opts = {}) {
   return html;
 }
 
+function extractFullTextAppendix(md) {
+  const src = String(md || '');
+  const re = /(?:^|\r?\n)(?:---\s*(?:\r?\n)+)?(#{2,3}\s+(?:附[：:]\s*)?(?:原文全文|完整原文)[^\n]*)\r?\n+([\s\S]*?)(?=(?:\r?\n)+(?:---\s*(?:\r?\n)+)?##\s+|$)/;
+  const m = src.match(re);
+  if (!m) return { cleanedMd: src, fulltext: null };
+  const headingRaw = m[1].replace(/^#{2,3}\s+/, '').trim();
+  const bodyMd = m[2].trim();
+  if (!bodyMd) return { cleanedMd: src, fulltext: null };
+  const cleanedMd = (src.slice(0, m.index) + '\n' + src.slice(m.index + m[0].length))
+    .replace(/\n{3,}/g, '\n\n')
+    .replace(/(?:\r?\n)+---\s*$/, '')
+    .trim();
+  const plainLen = bodyMd.replace(/^>\s?/gm, '').replace(/\s+/g, '').length;
+  return {
+    cleanedMd,
+    fulltext: { headingText: headingRaw, bodyMd, plainLen },
+  };
+}
+
+function renderFullTextBoxHtml(ft, opts) {
+  if (!ft || !ft.bodyMd) return '';
+  const charLabel = ft.plainLen ? ('约 ' + ft.plainLen.toLocaleString('en-US') + ' 字 · 窗口内滚动阅读') : '窗口内滚动阅读';
+  return '<section class="blog-fulltext-box" data-fulltext-box>' +
+    '<div class="blog-fulltext-head">' +
+      '<h2 class="blog-fulltext-title">' + escHtml(ft.headingText) + '</h2>' +
+      '<div class="blog-fulltext-controls">' +
+        '<span class="blog-fulltext-meta">' + escHtml(charLabel) + '</span>' +
+        '<button type="button" class="blog-fulltext-toggle" data-fulltext-toggle aria-expanded="false">展开全文</button>' +
+      '</div>' +
+    '</div>' +
+    '<div class="blog-fulltext-scroll" tabindex="0" aria-label="' + escHtml(ft.headingText + '滚动阅读窗口') + '">' +
+      renderMdSnippet(ft.bodyMd, opts) +
+    '</div>' +
+  '</section>';
+}
+
 function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
   const raw = String(cleanBody || '');
   const splitRe = /(?:\r?\n)+---\s*(?:\r?\n)+## 原文摘录与一手信源存证\s*(?:\r?\n)+/;
   const splitIdx = raw.search(splitRe);
   if (splitIdx === -1) {
-    return renderMdSnippet(raw, opts);
+    const ext = extractFullTextAppendix(raw);
+    return renderMdSnippet(ext.cleanedMd, opts) + renderFullTextBoxHtml(ext.fulltext, opts);
   }
   const matchLen = raw.slice(splitIdx).match(splitRe)[0].length;
   let mainMd = raw.slice(0, splitIdx);
   let auditMd = raw.slice(splitIdx + matchLen);
+
+  const fulltextExtracted = extractFullTextAppendix(mainMd);
+  mainMd = fulltextExtracted.cleanedMd;
+  const fulltextData = fulltextExtracted.fulltext;
 
   const cleanAuditHeading = s => String(s || '')
     .replace(/^(###\s+)(?:[一二三四五六七八九十]+、|\d+\.)\s*/, '$1')
@@ -1168,6 +1209,10 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
   const excerptCount = (triggerMd.match(/—\s*原文摘录，/g) || []).length;
 
   let html = renderMdSnippet(mainMd, opts);
+
+  if (fulltextData) {
+    html += renderFullTextBoxHtml(fulltextData, opts);
+  }
 
   if (sec2Md) {
     html += '<details class="fiveq-drawer audit-drawer sec2-audit-drawer"><summary>核查备忘与口径注记（无明显事实错误或跨文冲突，默认折叠 · 点击展开）</summary><div class="audit-drawer-body">' + renderMdSnippet(sec2Md, opts) + '</div></details>';

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 全球工业自动化、数字孪生与工业软件巨头（Siemens AG）。 • 2026年向Xometry战略投资5000万美元，在Designcenter与Xcelerator中内嵌AI制造报价引擎。
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（Siemens）：[机构／作者主页](https://www.siemens.com/) · 登记对象 `digest-publisher-350bf020b3671ac159d15bdb` — • 全球工业自动化、数字孪生与工业软件巨头（Siemens AG）。 • 2026年向Xometry战略投资5000万美元，在Designcenter与Xcelerator中内嵌AI制造报价引擎。
+  - Official Website（Siemens）：[机构／作者主页](https://www.siemens.com/) · 登记对象 `digest-publisher-350bf020b3671ac159d15bdb`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -17,8 +17,10 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Dassault Systèmes](../companies/Dassault%20Syst%C3%A8mes.md) · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
+- ← UC Berkeley · 合作 / 联合研发 · VABAR · joint\_research（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-01..至今]（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
+- ← [Eugen Solowjow](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Eugen%20Solowjow.md) · 任职 / 隶属 · Researcher / VABAR Co-author（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

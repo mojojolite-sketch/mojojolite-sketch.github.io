@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Situational Awareness LP · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
+- ← [Situational Awareness LP](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/Situational%20Awareness%20LP.md) · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
 - → [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
 
 

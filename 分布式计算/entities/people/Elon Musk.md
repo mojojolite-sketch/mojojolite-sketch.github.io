@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → xAI · 创立并主导孟菲斯 Colossus I/II 集群（human_certified/verified）
-- → Tesla · 任职 / 隶属 · CEO（rule_verified/verified）
+- → [Tesla](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Tesla.md) · 任职 / 隶属 · CEO（rule_verified/verified）
 - → [SpaceX](../companies/SpaceX.md) · 创立并主导 StarMind AI1 轨道算力（human_certified/verified）
 
 
