@@ -6,6 +6,8 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | 具身智能的仿真热潮，又回来了？ | 智见RoboWeek（特约作者：虚时科技CTO 何泳澔） | 1 | 有来源缺口 | [查看导读](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md) |
+| 2026-12-07 | SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随 | Shanghai AI Laboratory (Physical Intelligence Team) | 4 | 有来源缺口 | [查看导读](SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md) |
 | 2026-12-07 | 2026 年具身智能领域引用量最高的 50 篇论文 | Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers | 4 | 有来源缺口 | [查看导读](2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md) |
 | 2026-12-06 | 刚刚，苏度用9个LLM验证自家S1，缓解了大家的部署焦虑。 | 苏度科技（sudo robotics）官方博客 | 2 | 有来源缺口 | [查看导读](%E5%88%9A%E5%88%9A%EF%BC%8C%E8%8B%8F%E5%BA%A6%E7%94%A89%E4%B8%AALLM%E9%AA%8C%E8%AF%81%E8%87%AA%E5%AE%B6S1%EF%BC%8C%E7%BC%93%E8%A7%A3%E4%BA%86%E5%A4%A7%E5%AE%B6%E7%9A%84%E9%83%A8%E7%BD%B2%E7%84%A6%E8%99%91%E3%80%82.md) |
 | 2026-12-05 | 解读｜具身智能进入后训练时代，谁来为模型建造物理世界？ | Lightwheel (光轮智能) · RoboFinals RL-Env / Kyle Vedder / MIT PEAR / Google | 4 | 有来源缺口 | [查看导读](%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E8%BF%9B%E5%85%A5%E5%90%8E%E8%AE%AD%E7%BB%83%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%B0%81%E6%9D%A5%E4%B8%BA%E6%A8%A1%E5%9E%8B%E5%BB%BA%E9%80%A0%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md) |

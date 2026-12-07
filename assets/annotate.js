@@ -300,7 +300,7 @@
   }
 
   function isDesktop() {
-    return window.matchMedia('(pointer: fine)').matches && window.innerWidth >= 900;
+    return window.matchMedia('(pointer: fine)').matches && window.innerWidth >= 480;
   }
 
   class Annotator {
@@ -513,8 +513,10 @@
       const b = this.bubble;
       this.host().appendChild(b);
       b.style.display = 'block';
-      b.style.left = Math.round(rect.left + rect.width / 2 - 30) + 'px';
-      b.style.top = Math.round(rect.top - 38) + 'px';
+      const maxLeft = Math.max(12, window.innerWidth - 72);
+      const maxTop = Math.max(12, window.innerHeight - 40);
+      b.style.left = Math.round(Math.min(maxLeft, Math.max(12, rect.left + rect.width / 2 - 30))) + 'px';
+      b.style.top = Math.round(Math.min(maxTop, Math.max(12, rect.top - 38))) + 'px';
     }
 
     hideBubble() { if (this.bubble) this.bubble.style.display = 'none'; }
@@ -524,8 +526,10 @@
       const ed = this.editor;
       this.host().appendChild(ed);
       ed.style.display = 'block';
-      ed.style.left = Math.round(Math.min(window.innerWidth - 340, Math.max(12, rect.left))) + 'px';
-      ed.style.top = Math.round(Math.min(window.innerHeight - 220, rect.bottom + 8)) + 'px';
+      const maxLeft = Math.max(12, window.innerWidth - 332);
+      const maxTop = Math.max(12, window.innerHeight - 230);
+      ed.style.left = Math.round(Math.min(maxLeft, Math.max(12, rect.left))) + 'px';
+      ed.style.top = Math.round(Math.min(maxTop, Math.max(12, rect.bottom + 8))) + 'px';
       const quote = ann ? ann.selector.exact : this.pending.selector.exact;
       ed.querySelector('.rw-annot-quote').textContent = quote.length > 120 ? quote.slice(0, 120) + '…' : quote;
       const ta = ed.querySelector('textarea');
@@ -690,13 +694,27 @@
   }
 
   let instance = null;
+  let deferredResizeBound = false;
   function autoMount() {
     document.addEventListener('keydown', ev => {
       if (ev.altKey && ev.shiftKey && ev.code === 'KeyA') { ev.preventDefault(); openSettings(); }
     });
     if (new URLSearchParams(location.search).get('annotate') === 'setup') openSettings();
     const adapter = makeAdapter();
-    if (!adapter || !isDesktop()) return null;
+    if (!adapter) return null;
+    if (!isDesktop()) {
+      if (!deferredResizeBound) {
+        deferredResizeBound = true;
+        const onResizeMount = () => {
+          if (instance || !isDesktop()) return;
+          window.removeEventListener('resize', onResizeMount);
+          document.documentElement.classList.add('rw-annot-on');
+          instance = new Annotator(adapter);
+        };
+        window.addEventListener('resize', onResizeMount);
+      }
+      return null;
+    }
     document.documentElement.classList.add('rw-annot-on');
     instance = new Annotator(adapter);
     return instance;

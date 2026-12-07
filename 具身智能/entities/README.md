@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 215 | 127 | 96 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 148 | 266 | 120 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 217 | 128 | 97 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 152 | 269 | 122 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 14 | 16 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 84 | 120 | 76 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 85 | 122 | 77 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -21,7 +21,7 @@
 | AfterQuery-Research | [GitHub](https://github.com/AfterQuery-Research) | [查看档案](companies/AfterQuery-Research.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [查看档案](labs/Amazon%20FAR.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [查看档案](companies/ARISE%20Initiative.md) |
-| arXiv | [arXiv](https://arxiv.org/) | [查看档案](labs/arXiv.md) |
+| arXiv | [arxiv](https://arxiv.org/) | [查看档案](labs/arXiv.md) |
 | Association for Advancing Automation (A3) | [website](https://www.automate.org/) | [查看档案](labs/Association%20for%20Advancing%20Automation%20%28A3%29.md) |
 | Bernhard Kerbl | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) | [查看档案](people/Bernhard%20Kerbl.md) |
 | Bingxin Xu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Bingxin) | [查看档案](people/Bingxin%20Xu.md) |
@@ -88,6 +88,7 @@
 | RoboKrunch | [Official Website](https://robokrunch.com/) | [查看档案](companies/RoboKrunch.md) |
 | Ropedia | [GitHub](https://github.com/Ropedia) | [查看档案](companies/Ropedia.md) |
 | Ruohan Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Ruohan) | [查看档案](people/Ruohan%20Zhang.md) |
+| Sage-PhysicalAI | [github](https://github.com/Sage-PhysicalAI) | [查看档案](companies/Sage-PhysicalAI.md) |
 | Semi IP Hub | [Official Website](https://semiiphub.com/) | [查看档案](companies/Semi%20IP%20Hub.md) |
 | ShengShu AI | [GitHub](https://github.com/shengshu-ai) | [查看档案](companies/ShengShu%20AI.md) |
 | ShengShu Technology (GensPI) | [Official Site](https://www.motubrain.com/) | [查看档案](companies/ShengShu%20Technology%20%28GensPI%29.md) |
@@ -125,10 +126,12 @@
 | Ziwei Liu | [arXiv](https://arxiv.org/search/?query=Ziwei+Liu&searchtype=author) | [查看档案](people/Ziwei%20Liu.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
+| 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 柏川数据（ByteTree.AI） | [ByteTree.AI Official Website](https://www.bytetree-ai.com/) | [查看档案](companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 范廷翔 (Tingxiang Fan) | [arXiv](https://arxiv.org/search/?query=Tingxiang+Fan&searchtype=author) | [查看档案](people/%E8%8C%83%E5%BB%B7%E7%BF%94%20%28Tingxiang%20Fan%29.md) |
+| 虚时科技 (Intime AI) | [官方网站](https://intimeai.cn/) | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80%20%28Intime%20AI%29.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 
 <a id="people"></a>
@@ -337,8 +340,10 @@
 | Zuxuan Wu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Zuxuan)、[arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论… | [查看档案](people/Zuxuan%20Wu.md) |
 | Zuxuan Wu (吴祖煊) | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) | 1 | 1 | 1 | • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论… | [查看档案](people/Zuxuan%20Wu%20%28%E5%90%B4%E7%A5%96%E7%85%8A%29.md) |
 | 丁宁 (Ning Ding) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) |
+| 何泳澔 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E4%BD%95%E6%B3%B3%E6%BE%94.md) |
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 姜旭 (Roger Jiang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) |
+| 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
 | 朱军 (Jun Zhu) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E6%9C%B1%E5%86%9B%20%28Jun%20Zhu%29.md) |
@@ -404,6 +409,7 @@
 | huggingface | [GitHub](https://github.com/huggingface) | [SmolVLA: A vision-language-action model for a…](https://arxiv.org/abs/2506.01844) | 1 | 1 | 1 | 发布 SmolVLA 与 LeRobot 社区数据集生态 | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [Physical Intelligence wants a \$20 billion val…](https://www.humanoidmegahub.com/news/physical-intelligence-wants-a-20-billion-valuation-and-has-zero-revenue-heres-th) | 1 | 1 | 2 | 汇总追踪 Bloomberg 融资报道及部署伙伴公开信息 | [查看档案](companies/HumanoidMegaHub.md) |
 | InSpatio (影溯) | [Official Website](https://www.inspatio.com/) | [InSpatio](https://www.inspatio.com/) +6 | 1 | 7 | 2 | 创始人章国锋（浙大 CAD&CG）、联创刘浩敏（前商汤 StarGen 负责人）。 | [查看档案](companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) |
+| InternRobotics | [huggingface](https://huggingface.co/InternRobotics) | [SageVLA-A2 - InternRobotics Collection](https://huggingface.co/collections/InternRobotics/sagevla-a2) | 1 | 1 | 3 | — | [查看档案](companies/InternRobotics.md) |
 | Kathleen Brandes | [youtube](https://www.youtube.com/@ModalLabs) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，… | [查看档案](companies/Kathleen%20Brandes.md) |
 | KUKA | [official\_website](https://www.kuka.com/) | [KUKA: Home of Robotik - Robotikgeschichte](https://www.kuka.com/en-de/company/iimagazine/2023/12/homeofrobotik-robotikgeschichte) | 1 | 1 | 3 | 记录1973年KR FAMULUS及2019 QUANTEC等里程碑 | [查看档案](companies/KUKA.md) |
 | Lambda Inc. | [Company Official Site](https://lambda.ai/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Lambda Inc. 官网 | [查看档案](companies/Lambda%20Inc..md) |
@@ -451,6 +457,7 @@
 | RoboKrunch | [Official Website](https://robokrunch.com/) | [Unitree's \$6,500 Dexterous Hand Brings Human…](https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing) | 1 | 1 | 2 | 专注具身机器人硬件拆解、扭矩曲线与 BOM 经济性分析 | [查看档案](companies/RoboKrunch.md) |
 | Rockchip Electronics (瑞芯微电子) | [官网](https://www.rock-chips.com/) | [Rockchip RK3572 Official Product Page (Englis…](https://www.rock-chips.com/a/en/products/RK35_Series/2026/1116/2188.html) +5 | 1 | 6 | 3 | 同主体官网统一归口 | [查看档案](companies/Rockchip%20Electronics%20%28%E7%91%9E%E8%8A%AF%E5%BE%AE%E7%94%B5%E5%AD%90%29.md) |
 | Ropedia | [GitHub](https://github.com/Ropedia)、[Hugging Face](https://huggingface.co/ropedia-ai) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +2 | 2 | 3 | 5 | 托管 Ropedia-Xperience-2 开源配准代码。 托管 Xperience 2 数据集。 | [查看档案](companies/Ropedia.md) |
+| Sage-PhysicalAI | [github](https://github.com/Sage-PhysicalAI) | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 1 | 1 | 3 | — | [查看档案](companies/Sage-PhysicalAI.md) |
 | Scale AI Labs | [official\_blog](https://labs.scale.com/)、[公司官网](https://scale.com/) | [FineART: Scale AI’s First Open-Source Robotic…](https://labs.scale.com/blog/fineart) +2 | 2 | 3 | 5 | 完整HTML清洗提取文本共72,670字符 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据… | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Semi IP Hub | [Official Website](https://semiiphub.com/) | [Data Movement Enabling Physical AI](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) | 1 | 1 | 2 | 半导体 IP 信息分发与选型平台（Semi IP Hub）。 | [查看档案](companies/Semi%20IP%20Hub.md) |
 | Sharpa | [Official](https://www.sharpa.com/)、[GitHub](https://github.com/sharpa-robotics) | [Unified Visual-Tactile-Action Modeling from H…](https://arxiv.org/abs/2609.34182) | 1 | 1 | 2 | 灵巧操作与具身智能机器人公司，研发 Wave 触觉灵巧手。 维护 Sharpa Wave 灵巧手 SDK 与 SharpaDex 等开源生态… | [查看档案](companies/Sharpa.md) |
@@ -507,6 +514,8 @@
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 苏度科技（sudo robotics） | [Official Website](https://www.sudo.ai/) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) +1 | 1 | 2 | 2 | 苏度科技官方网站 | [查看档案](companies/%E8%8B%8F%E5%BA%A6%E7%A7%91%E6%8A%80%EF%BC%88sudo%20robotics%EF%BC%89.md) |
+| 虚时科技 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80.md) |
+| 虚时科技 (Intime AI) | [官方网站](https://intimeai.cn/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80%20%28Intime%20AI%29.md) |
 | 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) +1 | 2 | 2 | 5 | 蚂蚁集团具身智能战略子公司，Top 50 占据第 3 位与第 13 位 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [Advancing Open-source World Models (LingBot-W…](https://arxiv.org/abs/2601.20540) | 1 | 1 | 4 | 蚂蚁集团旗下具身智能与世界模型研发团队蚂蚁灵波（Robbyant）的母公司入口 | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 
@@ -544,7 +553,7 @@
 | allenai | [GitHub](https://github.com/allenai) | [MolmoAct2](https://arxiv.org/abs/2605.02881) +1 | 2 | 2 | 3 | 开源 MolmoAct2 权重、训练代码与三大机器人数据集 | [查看档案](labs/allenai.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [Haozhi Qi's Homepage](https://haozhi.io/) | 1 | 1 | 3 | Amazon FAR 科研归属 | [查看档案](labs/Amazon%20FAR.md) |
 | AR Insider | [Official Site](https://arinsider.co/) | [Niantic Acquires 6d.ai (AR Insider, 2020-03-3…](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/) | 1 | 1 | 4 | 2020 年 3 月 Niantic 收购 6D.ai 原始行业记录 | [查看档案](labs/AR%20Insider.md) |
-| arXiv | [arXiv](https://arxiv.org/) | [InSpatio-WorldFM: An Open-Source Real-Time Ge…](https://arxiv.org/abs/2603.11911) +1 | 1 | 2 | 2 | 与本文发布主体同一 | [查看档案](labs/arXiv.md) |
+| arXiv | [arxiv](https://arxiv.org/) | [InSpatio-WorldFM: An Open-Source Real-Time Ge…](https://arxiv.org/abs/2603.11911) +2 | 2 | 3 | 5 | — | [查看档案](labs/arXiv.md) |
 | Association for Advancing Automation (A3) | [website](https://www.automate.org/) | [The \$2.9 Billion Construction Robotics Compan…](https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots/boa) | 1 | 1 | 3 | Industry association publication | [查看档案](labs/Association%20for%20Advancing%20Automation%20%28A3%29.md) |
 | BAIR (Berkeley AI Research) | [website](https://bair.berkeley.edu/) | [Visual Imitation Enables Contextual Humanoid …](https://arxiv.org/abs/2505.03729) +8 | 8 | 9 | 22 | UC Berkeley AI Research 官方站点 | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
 | Beijing Academy of Artificial Intelligence (BAAI) | [Official Website](https://www.baai.ac.cn/) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) | 1 | 1 | 2 | 支撑 DexRoam 真机移动操作平台与联合研究。 | [查看档案](labs/Beijing%20Academy%20of%20Artificial%20Intelligence%20%28BAAI%29.md) |
@@ -596,7 +605,8 @@
 | Robohub (Silicon Valley Robotics) | [media](https://robohub.org/) | [Farewell to Vic Scheinman, inventor of the mo…](https://robohub.org/farewell-to-vic-scheinman-inventor-of-the-modern-robot-arm/) | 1 | 1 | 3 | Victor Scheinman生平与Vicarm/PUMA研发脉络记录 | [查看档案](labs/Robohub%20%28Silicon%20Valley%20Robotics%29.md) |
 | Ropedia | [Official Website](https://ropedia.com/) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +1 | 2 | 2 | 5 | Ropedia Research Team 主体。 | [查看档案](labs/Ropedia.md) |
 | RSS (Robotics Science and Systems) | [机构官网 · 同行评议论文集](https://roboticsconference.org/) | [Call for Papers · Robotics: Science and Syste…](https://roboticsconference.org/information/cfp/) | 1 | 1 | 0 | Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文… | [查看档案](labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) |
-| Shanghai AI Lab (上海人工智能实验室) | [Official Site](https://www.shlab.org.cn/) | [BEVFormer: Learning Bird's-Eye-View Represent…](https://arxiv.org/abs/2203.17270) | 1 | 1 | 8 | 主导 OpenDriveLab 自动驾驶基准体系 | [查看档案](labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) |
+| Sage-PhysicalAI | [github\_pages](https://sage-physicalai.github.io/) | [SageVLA-A2: Zero-Shot Instruction Following w…](https://sage-physicalai.github.io/sagevla-a2/) | 1 | 1 | 3 | — | [查看档案](labs/Sage-PhysicalAI.md) |
+| Shanghai AI Lab (上海人工智能实验室) | [website](https://www.shlab.org.cn/) | [BEVFormer: Learning Bird's-Eye-View Represent…](https://arxiv.org/abs/2203.17270) +1 | 2 | 2 | 11 | — | [查看档案](labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) |
 | SiliconANGLE | [website](https://siliconangle.com/) | [TerraFirma raises \$290M at a \$2.9B valuation …](https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/) | 1 | 1 | 3 | Enterprise and robotics news outlet | [查看档案](labs/SiliconANGLE.md) |
 | Stanford ILIAD Lab (Dorsa Sadigh) | [Official Website](https://iliad.stanford.edu/) | [Re-Mix: Optimizing Data Mixtures for Large Sc…](https://arxiv.org/abs/2408.14037) +1 | 2 | 2 | 5 | Stanford 具身操控与人机纠偏核心学术小组。 | [查看档案](labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) |
 | Stanford University | [Official Website](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +7 | 5 | 8 | 19 | Stanford University 具身学习研究主体 | [查看档案](labs/Stanford%20University.md) |

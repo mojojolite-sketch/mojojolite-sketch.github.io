@@ -126,7 +126,7 @@ mark.rw-annot-hl.is-resolved {
   position: fixed;
   z-index: 2147483001;
   display: none;
-  width: 320px;
+  width: min(320px, calc(100vw - 24px));
   background: var(--paper, #faf7f0);
   border: 1px solid var(--rule-strong, #d8d0c0);
   box-shadow: 0 8px 28px rgba(30, 30, 20, 0.2);
@@ -173,12 +173,14 @@ mark.rw-annot-hl.is-resolved {
 
 .rw-annot-toolbar {
   position: fixed;
-  right: 18px;
-  bottom: 18px;
+  right: 12px;
+  bottom: 12px;
+  max-width: calc(100vw - 24px);
   z-index: 2147482999;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 8px 10px;
   padding: 6px 12px;
   background: var(--paper, #faf7f0);
   border: 1px solid var(--rule-strong, #d8d0c0);
@@ -213,7 +215,7 @@ mark.rw-annot-hl.is-resolved {
   justify-content: center;
 }
 .rw-annot-settings-card {
-  width: 400px;
+  width: min(400px, calc(100vw - 24px));
   background: var(--paper, #faf7f0);
   border: 1px solid var(--rule-strong, #d8d0c0);
   padding: 16px 18px;
@@ -241,7 +243,7 @@ mark.rw-annot-hl.is-resolved {
   padding-right: 300px;
 }
 
-@media (max-width: 899px), (pointer: coarse) {
+@media (max-width: 479px), (pointer: coarse) {
   .rw-annot-rail, .rw-annot-toolbar, .rw-annot-bubble, .rw-annot-editor { display: none !important; }
 }
 @media print {
