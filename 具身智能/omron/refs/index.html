@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="leuchtturm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>OMRON (TYO: 6645) · 深度公司研究 Tearsheet</title>
+<link rel="stylesheet" href="../../../assets/leuchtturm-base.css?v=20261128b">
+<script src="../../../assets/tearsheet-shell.js?v=20261128b" defer></script>
+<style>
+  .chart-wrap { position: relative; margin: 14px 0 22px; }
+  .chart-svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule, #dcd3c0); border-radius: 6px; background: #fbf9f3; }
+  .chart-tooltip {
+    position: absolute; pointer-events: none; display: none;
+    background: rgba(38, 35, 30, 0.94); color: #f7f3e8;
+    padding: 8px 11px; border-radius: 5px; font-size: 12px; line-height: 1.5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18); z-index: 20; white-space: nowrap;
+  }
+  .chart-caption { font-size: 12.5px; color: var(--muted, #6e6658); margin-top: 6px; line-height: 1.5; }
+  .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 14px 0 20px; }
+  .kpi-card { background: var(--paper-alt, #efe9d8); border: 1px solid var(--rule, #dcd3c0); border-radius: 6px; padding: 10px 12px; }
+  .kpi-label { font-size: 11.5px; color: var(--muted, #6e6658); }
+  .kpi-val { font-size: 19px; font-weight: 600; color: var(--ink, #26231e); margin: 2px 0; font-variant-numeric: tabular-nums; }
+  .kpi-sub { font-size: 11.5px; color: var(--muted, #6e6658); }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+</style>
+</head>
+<body class="reader-page">
+<div class="reader-topbar">
+  <div class="reader-topbar-left">
+    <a href="../../index.html" class="reader-back-btn">← 返回赛道图谱 (具身智能)</a>
+    <a href="../../../index.html" class="reader-home-link">← 研究总览</a>
+    <span class="reader-breadcrumb">Research Workbench / 具身智能 / /w 深度研究</span>
+  </div>
+  <div class="reader-topbar-right">
+    <a href="../../index.html#entity=companies%2FOMRON.md" class="reader-action-pill">主体档案：OMRON</a>
+    <a href="../ontology.svg" class="reader-action-pill" target="_blank" rel="noopener">Pele 逻辑图</a>
+    <a href="../../index.html#blog=%E6%AC%A7%E5%A7%86%E9%BE%99%E8%8A%B16.75%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E5%B7%A5%E4%B8%9A%E7%94%B5%E8%84%91%EF%BC%9APLC%E5%8E%82%E5%95%86%E4%B8%BA%E4%BB%80%E4%B9%88%E7%AA%81%E7%84%B6%E7%9B%AF%E4%B8%8A%E8%BE%B9%E7%BC%98AI%EF%BC%9F.md" class="reader-action-pill">并购原导读</a>
+    <a href="../research.md" class="reader-action-pill" target="_blank" rel="noopener">Markdown 主稿</a>
+  </div>
+</div>
+
+<div class="reader-page-grid">
+  <aside class="reader-sidebar" aria-label="报告目录与关联">
+    <div class="reader-side-section">
+      <div class="reader-side-title">章节目录</div>
+      <ul class="reader-toc-list" id="ts-toc-list"></ul>
+    </div>
+    <div class="reader-side-section">
+      <div class="reader-side-title">主体与资料锚点</div>
+      <ul class="ts-side-list">
+        <li><a class="ts-side-link" href="../../index.html#entity=companies%2FOMRON.md">主体档案 · OMRON (6645.T)</a></li>
+        <li><a class="ts-side-link" href="../../index.html#blog=%E6%AC%A7%E5%A7%86%E9%BE%99%E8%8A%B16.75%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E5%B7%A5%E4%B8%9A%E7%94%B5%E8%84%91%EF%BC%9APLC%E5%8E%82%E5%95%86%E4%B8%BA%E4%BB%80%E4%B9%88%E7%AA%81%E7%84%B6%E7%9B%AF%E4%B8%8A%E8%BE%B9%E7%BC%98AI%EF%BC%9F.md">并购导读 · 欧姆龙收购 OnLogic</a></li>
+        <li><a class="ts-side-link" href="https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic" target="_blank" rel="noopener">OMRON EU 并购公告 (2026-10)</a></li>
+        <li><a class="ts-side-link" href="https://industrial.omron.eu/en/products/ny5" target="_blank" rel="noopener">OMRON NY5 IPC 规格页</a></li>
+        <li><a class="ts-side-link" href="https://industrial.omron.eu/en/products/nyb" target="_blank" rel="noopener">OMRON NYB 工业电脑页</a></li>
+        <li><a class="ts-side-link" href="https://industrial.omron.eu/en/products/data-flow-controller" target="_blank" rel="noopener">OMRON DX1 数据控制器</a></li>
+        <li><a class="ts-side-link" href="https://industrial.omron.eu/en/products/autonomous-mobile-robot" target="_blank" rel="noopener">OMRON LD/HD/MD 移动机器人</a></li>
+        <li><a class="ts-side-link" href="https://www.metrology.news/omron-to-acquire-onlogic/" target="_blank" rel="noopener">Metrology News 技术报道</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article class="reader-main">
+    <header class="reader-article-header">
+      <div class="reader-kicker">深度公司研究 (/w) · 2026-12-07 · OMRON Corporation (TYO: 6645)</div>
+      <h1 class="reader-title">OMRON（欧姆龙）：五年周期与估值修复、工业电脑场景落地及 $675M 收购 OnLogic</h1>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+        <span class="raw-ref-badge">entity-company-omron-150832</span>
+        <span>社长兼 CEO 辻永顺太 (Junta Tsujinaga) · OnLogic CEO Sean Larkin · ISIN JP3197800000</span>
+        <a href="../research.md" target="_blank" rel="noopener" style="color:var(--ink-blue);">Markdown 主稿</a>
+      </div>
+    </header>
+
+    <div class="md-render">
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-label">2026-12-07 收盘价 (ROIC)</div>
+          <div class="kpi-val">¥4,948</div>
+          <div class="kpi-sub">总市值 ¥972.9B · 2Y 区间 ¥3,503–¥7,043</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">FY2025 持续经营营收 / 毛利率</div>
+          <div class="kpi-val">¥767.4B · 45.7%</div>
+          <div class="kpi-sub">截至 2026-03-31 · 不含 DMB</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">H1 FY2026 (IFRS 6M) 同比弹性</div>
+          <div class="kpi-val">¥425.3B (+22.9%)</div>
+          <div class="kpi-sub">毛利率 47.7% · IAB 营收 +36.2%</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">TTM P/E (截至 26-09 4Q 滚动)</div>
+          <div class="kpi-val">20.77×</div>
+          <div class="kpi-sub">TTM EPS ¥238.28 · FY25 静态 34.2×</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">收购 OnLogic 对价 (全现金)</div>
+          <div class="kpi-val">$675M (~¥104.6B)</div>
+          <div class="kpi-sub">约 4.38× 2025 营收 ($154.2M) · 2027-01 拟交割</div>
+        </div>
+      </div>
+
+      <h2 id="sec-stance">00 核心研究立场与分析边界</h2>
+      <blockquote>
+        <p>欧姆龙花 $675M 收购美国定制工业电脑（IPC）厂商 OnLogic，源于自动化主业（IAB）从 FY2023 库存低谷复苏后暴露的算力与渠道双短板：自身控制柜旗舰 IPC（NY5）仍停留在 Intel 第 7 代 Core i5（2017 年架构、主动风扇、仅 1 槽 PCIe x4），缺少边缘 GPU/NPU、原生 PoE/GMSL2 多相机聚合与 -40°C 至 70°C 车载抗振无风扇形态；商业上 OnLogic 的 $154.2M 营收与北美直接触达 OEM 工程师的线上 BTO 体系，则正好切入日系传统代理商最难覆盖的开源机器人与边缘 AI 客户群。</p>
+      </blockquote>
+      <p>核心约束与待检验张力：① 交割后 OnLogic 维持独立运营与直销 BTO 模式，双方迄今未发布 Sysmac/EtherCAT 实时内核向 OnLogic 边缘节点打通的统一产品路线图；② 直销 BTO 与欧姆龙既有代理商网络存在中长期渠道协调摩擦；③ 集团过去五年毛利率守在 42.3%–47.7% 区间，但盈利端经历了 FY2023 IAB 去库暴跌（EPS 跌至 ¥41.17，当年期末 P/E 被动抬高至 131.4×）及 FY2024–2025 NEXT 2025 裁员约 2,000 人改革；④ H1 FY2026 IAB 营收同比大增 36.2% 受生成式 AI 与半导体资本开支脉冲推动，需与常态周期区分。</p>
+
+      <h2 id="sec-charts">01 过去五年股价、营收、毛利率与 P/E 可视化</h2>
+
+      <h3>图 1 · 股价五年轨迹（6645.T）与财政年度末 / TTM 市盈率（P/E）变化</h3>
+      <div class="chart-wrap" id="wrap-chart1">
+        <svg id="omron-price-pe-svg" class="chart-svg" viewBox="0 0 980 488" width="980" height="488" role="img" aria-label="OMRON 五年股价与 P/E 可视化图表"></svg>
+        <div class="chart-tooltip" id="tip-chart1"></div>
+        <div class="chart-caption">口径说明：2024-12-09 至 2026-12-07 实线为 ROIC API（6645.T）实际交易日周采样收盘价（含 2Y 低点 ¥3,503、2Y 高点 ¥7,043 与 10-13 并购日 ¥6,498）；2022-03 至 2024-03 虚线锚点来自 OMRON IR 年度披露收盘价（因 ROIC Free 限 2 年日线且依契约不回退第三方行情，中间日内缺口明确留白）；下方 P/E 基于期末/最新收盘价除以对应基本 EPS（FY2023 因净利骤降至 ¥8.1B 出现 131.4× 分母失真断柱）。</div>
+      </div>
+
+      <h3>图 2 · 过去五年营收、毛利率与营业利润率（含 DMB 剥离重述分界）</h3>
+      <div class="chart-wrap" id="wrap-chart2">
+        <svg id="omron-rev-margin-svg" class="chart-svg" viewBox="0 0 980 410" width="980" height="410" role="img" aria-label="OMRON 五年营收、毛利率与营业利润率图表"></svg>
+        <div class="chart-tooltip" id="tip-chart2"></div>
+        <div class="chart-caption">口径说明：FY2021–FY2024 左侧浅石色柱为 U.S. GAAP 含电子元器件分部（DMB）原报口径；FY2024R–FY2025 为剥离 DMB 后的持续经营口径（ROIC 与 FY2025 财报交叉核实）；最右侧虚线框柱为 H1 FY2026（截至 2026-09-30 六个月 IFRS 持续经营），仅对比毛利率与利润率回升方向，不与全年营收直接加总。</div>
+      </div>
+
+      <h2 id="sec-segments">02 分部营收结构与五年周期拆解（FY2021–H1 FY2026）</h2>
+      <div class="md-table-wrap">
+        <table class="md-table">
+          <thead>
+            <tr>
+              <th>业务分部（十亿日元）</th>
+              <th>FY2021</th>
+              <th>FY2022</th>
+              <th>FY2023</th>
+              <th>FY2024</th>
+              <th>FY2025</th>
+              <th>H1 FY2026 (IFRS 6M)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>IAB 工业自动化（营收 / 营业利润）</td>
+              <td>418.1 / 76.3</td>
+              <td>485.7 / 85.8</td>
+              <td>393.6 / 21.5</td>
+              <td>360.8 / 36.3</td>
+              <td>409.5 / 42.8</td>
+              <td>260.2 / 40.7 (+36.2%)</td>
+            </tr>
+            <tr>
+              <td>HCB 健康医疗（营收 / 营业利润）</td>
+              <td>132.9 / 18.5</td>
+              <td>142.1 / 16.0</td>
+              <td>149.7 / 18.5</td>
+              <td>145.9 / 17.5</td>
+              <td>145.3 / 15.4</td>
+              <td>77.4 / 8.8 (+16.0%)</td>
+            </tr>
+            <tr>
+              <td>SSB 社会系统（营收 / 营业利润）</td>
+              <td>87.7 / 6.5</td>
+              <td>107.3 / 7.5</td>
+              <td>141.6 / 14.0</td>
+              <td>145.6 / 16.8</td>
+              <td>144.3 / 19.7</td>
+              <td>49.3 / 0.8 (-14.4%)</td>
+            </tr>
+            <tr>
+              <td>DSB 数据解决方案 / JMDC</td>
+              <td>—</td>
+              <td>—</td>
+              <td>17.4 / 2.2</td>
+              <td>42.7 / 2.8</td>
+              <td>51.2 / 未单列</td>
+              <td>28.5 / 1.4 (+24.5%)</td>
+            </tr>
+            <tr>
+              <td>DMB 电子元器件（FY25 已划终止经营）</td>
+              <td>121.0 / 10.1</td>
+              <td>138.9 / 15.5</td>
+              <td>114.4 / 3.1</td>
+              <td>105.4 / 0.3</td>
+              <td>剥离中</td>
+              <td>已出表</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>注：FY2024 持续经营重述营业利润在 OMRON IR 年报口径为 ¥53.45B（FY2025 为 ¥59.94B），ROIC 数据库因将非经常重整项列入 <code>is_other_operating_expenses</code>（-¥3.48B / +¥4.75B）录得 ¥56.93B 与 ¥55.19B，表格双口径保留不混算。</p>
+
+      <h2 id="sec-ipc">03 工业计算机（IPC）架构与 OMRON / OnLogic 真实落地场景</h2>
+
+      <h3>图 3 · 工业控制与边缘 AI 分层耦合架构图</h3>
+      <figure class="ts-figure">
+        <svg viewBox="0 0 1120 395" width="1120" height="395" class="chart-svg" role="img" aria-label="OMRON 与 OnLogic 工业计算机分层耦合及场景落地图">
+          <defs>
+            <marker id="ipc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#5b635e"/>
+            </marker>
+          </defs>
+          <rect x="8" y="8" width="1104" height="379" rx="4" fill="#f8f7f2" stroke="#d8c8b4"/>
+          <text x="185" y="34" font-size="13.5" fill="#22543d" text-anchor="middle">确定性控制与物理感知层 (OT)</text>
+          <text x="552" y="34" font-size="13.5" fill="#8b3a2b" text-anchor="middle">边缘 IPC 算力中枢层 (Compute)</text>
+          <text x="922" y="34" font-size="13.5" fill="#1f3b5b" text-anchor="middle">五大真实落地场景与工程约束</text>
+
+          <rect x="22" y="52" width="326" height="96" rx="4" fill="#efede6" stroke="#c8c2b4"/>
+          <text x="34" y="75" font-size="12.5" fill="#1e2421">NX/NJ 系列 PLC · Sysmac 确定性内核</text>
+          <text x="34" y="96" font-size="11.2" fill="#4d5651">500 µs 硬实时周期 · 最多 192 路 EtherCAT</text>
+          <text x="34" y="115" font-size="11.2" fill="#4d5651">FSoE 安全联锁与伺服回零硬线兜底</text>
+          <text x="34" y="134" font-size="11.2" fill="#6b5d4d">物理边界：RTOS 禁跑非确定性 AI 推理</text>
+
+          <rect x="22" y="162" width="326" height="96" rx="4" fill="#efede6" stroke="#c8c2b4"/>
+          <text x="34" y="185" font-size="12.5" fill="#1e2421">FH / FHV7 智能相机与传感网</text>
+          <text x="34" y="206" font-size="11.2" fill="#4d5651">FHV7 12MP 多色光 · FH 最高 21MP Camera Link</text>
+          <text x="34" y="225" font-size="11.2" fill="#4d5651">GMSL2 / PoE 多路工业视觉与力矩时序采集</text>
+          <text x="34" y="244" font-size="11.2" fill="#6b5d4d">物理边界：原始图像吞吐高，回传云端延迟违约</text>
+
+          <rect x="22" y="272" width="326" height="96" rx="4" fill="#efede6" stroke="#c8c2b4"/>
+          <text x="34" y="295" font-size="12.5" fill="#1e2421">AMR 自主移动车队 (LD / MD / HD / OL)</text>
+          <text x="34" y="316" font-size="11.2" fill="#4d5651">载重 250–1,500 kg · 速度 1.2–2.2 m/s</text>
+          <text x="34" y="335" font-size="11.2" fill="#4d5651">需抗冲击振动、冷库 -25°C 及 24V 点火波动</text>
+          <text x="34" y="354" font-size="11.2" fill="#6b5d4d">物理边界：标准控制柜 IPC 上限仅 0–55°C</text>
+
+          <rect x="388" y="52" width="328" height="102" rx="5" fill="#fffdf8" stroke="#234b5e" stroke-width="1.3"/>
+          <text x="400" y="75" font-size="12.5" fill="#234b5e">OMRON 既有 IPC：NY5 / NYB / DX1</text>
+          <text x="400" y="96" font-size="11.2" fill="#1e2421">NY5：7代 i5-7440EQ · 硬件分区隔核防死机</text>
+          <text x="400" y="115" font-size="11.2" fill="#1e2421">NYB：最高 11 代 Core/Xeon · 100m 远程拉屏</text>
+          <text x="400" y="134" font-size="11.2" fill="#8b3a2b">短板：缺原生 NPU/Jetson/RTX 槽与宽温认证</text>
+
+          <rect x="388" y="168" width="328" height="200" rx="5" fill="#fffdf8" stroke="#8b3a2b" stroke-width="1.6"/>
+          <text x="400" y="191" font-size="12.5" fill="#8b3a2b">OnLogic 全栈无风扇 / BTO 边缘算力</text>
+          <text x="400" y="213" font-size="11.0" fill="#1e2421">1. Helix 520：Core Ultra NPU · 密闭导热无风扇</text>
+          <text x="400" y="233" font-size="11.0" fill="#1e2421">2. Helix HN：Orin (275 TOPS) + 8×GMSL2/PoE</text>
+          <text x="400" y="253" font-size="11.0" fill="#1e2421">3. Karbon：-40..70°C · MIL-STD-810H · 点火供电</text>
+          <text x="400" y="273" font-size="11.0" fill="#1e2421">4. Factor 200：CM4/x86 导轨网关 · RS-485/DIO</text>
+          <text x="400" y="293" font-size="11.0" fill="#1e2421">5. Axial AX300：16寸 3U · 4×RTX Pro 6000 微云</text>
+          <text x="400" y="317" font-size="11.2" fill="#234b5e">架构护栏：OPC UA / EtherNet/IP 仅下发参数建议</text>
+          <text x="400" y="337" font-size="11.2" fill="#6b5d4d">商业壁垒：线上配置 + 三地工厂数日 BTO 定制交付</text>
+          <text x="400" y="357" font-size="11.2" fill="#8b3a2b">风险：交割前尚无统一 Sysmac + OnLogic 驱动栈</text>
+
+          <rect x="756" y="52" width="336" height="316" rx="4" fill="#efede6" stroke="#c8c2b4"/>
+          <text x="768" y="76" font-size="12.5" fill="#1f3b5b">落地场景 1–5 与检验门槛</text>
+          <text x="768" y="102" font-size="11.3" fill="#1e2421">1. 多相机缺陷复检与工艺补偿</text>
+          <text x="768" y="120" font-size="10.8" fill="#4d5651">→ Helix HN / Axial 推理偏差，受计量标定与追溯约束</text>
+          <text x="768" y="150" font-size="11.3" fill="#1e2421">2. 物流 AMR / 无人叉车车载导航</text>
+          <text x="768" y="168" font-size="10.8" fill="#4d5651">→ Karbon 抗冲击与宽温跑 ROS2/SLAM，安全 PLC 兜底</text>
+          <text x="768" y="198" font-size="11.3" fill="#1e2421">3. 棕色老旧机床旁路诊断网关</text>
+          <text x="768" y="216" font-size="10.8" fill="#4d5651">→ Factor / DX1 采集电流振动，不改动原有安全电路</text>
+          <text x="768" y="246" font-size="11.3" fill="#1e2421">4. 北美 OEM 设备商小批量 BTO 标配</text>
+          <text x="768" y="264" font-size="10.8" fill="#4d5651">→ 10–50 台锁定 BIOS/IO/丝印，填补日系代理空白</text>
+          <text x="768" y="294" font-size="11.3" fill="#1e2421">5. 洁净室 / 无人站带外 (OOB) 运维</text>
+          <text x="768" y="312" font-size="10.8" fill="#4d5651">→ 独立管理网口在主系统死机时远程强启与抓日志</text>
+          <text x="768" y="346" font-size="11.0" fill="#8b3a2b">核心待验证：独立直销是否与欧姆龙传统代理生态摩擦</text>
+
+          <line x1="348" y1="100" x2="386" y2="100" stroke="#5b635e" stroke-width="1.4" marker-end="url(#ipc-arr)"/>
+          <line x1="348" y1="210" x2="386" y2="230" stroke="#5b635e" stroke-width="1.4" marker-end="url(#ipc-arr)"/>
+          <line x1="348" y1="320" x2="386" y2="275" stroke="#5b635e" stroke-width="1.4" marker-end="url(#ipc-arr)"/>
+          <line x1="716" y1="100" x2="754" y2="115" stroke="#5b635e" stroke-width="1.4" marker-end="url(#ipc-arr)"/>
+          <line x1="716" y1="250" x2="754" y2="215" stroke="#5b635e" stroke-width="1.4" marker-end="url(#ipc-arr)"/>
+        </svg>
+      </figure>
+
+      <h3>工业电脑核心产品线对比表</h3>
+      <div class="md-table-wrap">
+        <table class="md-table">
+          <thead>
+            <tr>
+              <th>型号 / 系列</th>
+              <th>核心算力与散热</th>
+              <th>接口与耐候指标</th>
+              <th>主力落地场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>OMRON NY5 IPC</td>
+              <td>Intel 7 代 i5-7440EQ (2.9GHz) · 主动风扇 · 8/32GB 非 ECC</td>
+              <td>EtherCAT 500µs (192 从站) + EtherNet/IP · 1×PCIe x4 · 0–55°C</td>
+              <td>硬件分区同时跑 Sysmac PLC 与 Windows 10 IoT 包装/机床控制</td>
+            </tr>
+            <tr>
+              <td>OMRON NYB / DX1</td>
+              <td>NYB 最高 11 代 Core/Xeon；DX1 为轻采集器 (SpeeDBee)</td>
+              <td>双网口 IT/OT 隔离 · NY Monitor Link 100m；OPC UA / MODBUS</td>
+              <td>产线控制柜 SCADA/HMI（NYB）与跨品牌 PLC 数据旁路采集（DX1）</td>
+            </tr>
+            <tr>
+              <td>OnLogic Helix 520 / HN800</td>
+              <td>Core Ultra NPU / Jetson AGX Orin (275 TOPS) · 全无风扇</td>
+              <td>4×/8× GMSL2 或 PoE · ModBay 扩展 · 独立带外管理 OOB</td>
+              <td>多相机 3D 光学检测、物流分拣与工厂物理 AI 推理盒</td>
+            </tr>
+            <tr>
+              <td>OnLogic Karbon 800 / 520</td>
+              <td>12/13 代 Core (最高 i9) 或 Core Ultra + 可选 MXM GPU · 全无风扇</td>
+              <td>-40°C 至 70°C · MIL-STD-810H · 宽压汽车点火供电 · CAN/DIO</td>
+              <td>AMR/AGV/无人叉车、矿山农机、冷库与户外电网边缘终端</td>
+            </tr>
+            <tr>
+              <td>OnLogic Factor 200 / Axial AX300</td>
+              <td>CM4 ARM 网关 / 双路 5 代 Xeon + 4×RTX Pro 6000 (3U 短机箱)</td>
+              <td>Factor 导轨 RS-485/DIO；Axial 16 寸进深配防尘监测与 FIPS</td>
+              <td>棕色设备物联网采集（Factor）与多产线视觉/VLA 微调机柜（Axial）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="sec-comp">04 客户选择与全球替代方案对比</h2>
+      <div class="md-table-wrap">
+        <table class="md-table">
+          <thead>
+            <tr>
+              <th>厂商 / 平台</th>
+              <th>硬件定制与交期 (BTO)</th>
+              <th>软件生态绑定</th>
+              <th>主要优势与短板边界</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>OMRON + OnLogic</td>
+              <td>高（OnLogic 线上配置数日交付，美/欧/亚三地组装）</td>
+              <td>Sysmac/EtherCAT 与中立 Linux/ROS 并存</td>
+              <td>补齐控制 + 强边缘 AI 算力 + 北美直销；2027 交割后存在渠道分成与总线协同磨合期</td>
+            </tr>
+            <tr>
+              <td>Advantech（研华）</td>
+              <td>高（全球最大通用 IPC/ODM 目录与供应链）</td>
+              <td>完全中立 + WISE-Edge</td>
+              <td>规模效应与全品线覆盖极强；北美中小批量极速线上工程配置体验相对分散</td>
+            </tr>
+            <tr>
+              <td>Beckhoff（倍福 TwinCAT）</td>
+              <td>中（标准化超紧凑铝壳，配置受控）</td>
+              <td>强绑定 TwinCAT 3 + EtherCAT</td>
+              <td>“PC 即 PLC”超低抖动运动控制标杆；脱离 TwinCAT 后高功耗 GPU 扩展力受限</td>
+            </tr>
+            <tr>
+              <td>Siemens（SIMATIC IPC）</td>
+              <td>中低（严苛车规认证，偏标准机柜/导轨）</td>
+              <td>强绑定 TIA Portal / Industrial Edge</td>
+              <td>欧洲大型汽车与化工整厂标配，可靠性极强；定制慢、封闭度高且软件授权贵</td>
+            </tr>
+            <tr>
+              <td>KEYENCE（基恩士）</td>
+              <td>低（全封闭专用视觉主机，非开放 PC）</td>
+              <td>全闭源 GUI 视觉算法</td>
+              <td>传统工厂零算法团队开箱最快；无法自行部署开源多模态/PyTorch 模型</td>
+            </tr>
+            <tr>
+              <td>Cincoze / Neousys（德承/宸曜）</td>
+              <td>中高（专注高功率多卡 RTX/GMSL 车载工控机）</td>
+              <td>硬件中立</td>
+              <td>在重 GPU 车载节点与 Karbon/Helix HN 直接竞争；缺少 OnLogic 的北美线上 SaaS 化直销量表</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="sec-nok">05 对标复盘：Nokia (NOK) AI 转型质量拐点与 OMRON 可比性</h2>
+      <p>与欧姆龙相似，Nokia（NYSE: NOK）也先经历了成本重置与低毛利资产剥离（2023-10 启动 14,000 人裁员；2024-06-27 同一天宣布 €3.5 亿剥离 ASN 海缆并 $23 亿收购 Infinera），再迎来 AI 叙事重构。但 NOK 的两年复盘显示：<span style="color:#8b3a2b;">资产重估（2025-10 NVIDIA $1B 入股点火）与质量拐点（2026-04 Q1 可比毛利率 +320 bps、AI &amp; Cloud +49%）先后发生，前者提供脉冲估值，后者来自 Infinera 自研 InP 光芯片供给壁垒的真实并购协同。</span></p>
+
+      <h3>图 4 · Nokia (NOK) AI 转型走势标注与季度毛利率/AI 增速质量拐点</h3>
+      <div class="chart-wrap" id="wrap-chart4">
+        <svg id="nok-annotated-svg" class="chart-svg" viewBox="0 0 980 512" width="980" height="512" role="img" aria-label="Nokia NOK AI 转型走势标注与季度质量拐点图"></svg>
+        <div class="chart-tooltip" id="tip-chart4"></div>
+        <div class="chart-caption">数据来源：ROIC API（NYSE: NOK 日线 2024-12-09 至 2026-12-04；季度 IFRS 财报截至 2026-09-30）及 Nokia IR 季度可比口径（Comparable GM / AI &amp; Cloud YoY）。注：Infinera 2025-02-28 交割后 5 个月股价反跌至 $4.05（2025-08-01），直到 2025-10 光网+19% 叠加 NVIDIA $1B 入股才首次重估，并于 2026-04-23 Q1 兑现集团毛利率与 AI 营收双拐点。</div>
+      </div>
+
+      <div class="md-table-wrap">
+        <table class="md-table">
+          <thead>
+            <tr>
+              <th>对照维度</th>
+              <th>Nokia (NOK · 已验证三步走)</th>
+              <th>OMRON (6645.T · 前期同构，三条关键不对称)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>瘦身与清理包袱</td>
+              <td>2023-10 裁员 1.4 万人；2024-06 剥离海缆 ASN（NI OPM +100–150 bps）</td>
+              <td>2024-02 NEXT 2025 裁员 ~2,000 人；FY2025 剥离 DMB（GM 升至 45.7%–47.7%）</td>
+            </tr>
+            <tr>
+              <td>并购体量占收入比重</td>
+              <td>$2.3B 收购 Infinera，体量相当于原光网络业务翻倍</td>
+              <td>$675M 收购 OnLogic（$154.2M 营收），仅占 OMRON 总营收约 3.1%，必须靠 IAB 交叉撬动</td>
+            </tr>
+            <tr>
+              <td>技术供给壁垒属性</td>
+              <td>美国本土 InP 光芯片晶圆 + 800G ZR+ 相干 DSP（稀缺芯片产能瓶颈）</td>
+              <td>基于 Intel / Jetson 通用芯片的无风扇 BTO 工程配置与北美直销网络（壁垒偏交付与渠道）</td>
+            </tr>
+            <tr>
+              <td>质量拐点时间滞后</td>
+              <td>Infinera 交割 14 个月后（Q1 2026）集团可比 GM +320 bps 至 45.5%</td>
+              <td>OnLogic 预计 2027-01 交割；尚未公布 Sysmac 融合或外部 AI 巨头锚定合作</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="sec-ontology">06 Pele 因果脉络与估值对价标尺</h2>
+      <p>市值与交易标尺：截至 2026-12-07，OMRON 收盘 ¥4,948（1.966 亿股，总市值 ¥9,729 亿 / ~$63 亿），TTM P/E 回落至 20.77×（接近 FY2022 高景气周期水平 20.71×）；OnLogic 2025 年营收 $154.2M，$675M 现金对价对应 4.38× 静态市销率，占用欧姆龙截至 2026-03-31 账面现金（¥1,665 亿，约 $1.07B）约 63%。</p>
+      <figure class="ts-figure">
+        <img src="../ontology.svg" alt="OMRON 边缘 AI 并购逻辑与工业电脑因果图" style="width:100%;height:auto;display:block;"/>
+        <figcaption>图 5 · OMRON（6645.T）IAB 修复、NY5 算力边界与 OnLogic 边缘 AI 整合因果脉络图</figcaption>
+      </figure>
+
+      <h2 id="sec-gaps">07 待核验缺口与 Registry 证据账本</h2>
+      <ul class="md-ul">
+        <li><span class="ts-tag is-gap">unavailable</span> <code>q-omron-roic-2y-price-cap</code>：ROIC API Free 限最近 2 年日线与 2 期年报（pre-2024-12-09 返回 v2 403 / v3 402），EODHD 返回 401 且不含日本市场，<code>www.omron.com</code> 与 <code>onlogic.com</code> 分别受 Akamai 403 与 reCAPTCHA 阻断；FY2021–FY2023 期末股价与年报数来自 <code>site:omron.com</code> 检索索引，连续五年日级走势保留缺口。</li>
+        <li><span class="ts-tag is-gap">not_disclosed</span> <code>q-omron-dmb-5y-restatement</code>：FY2025 年报仅重述了 FY2024 持续经营口径，未回溯披露 FY2021–FY2023 剥离 DMB 后的重述毛利率；FY2026 切换 IFRS，图表已分栏隔离。</li>
+        <li><span class="ts-tag is-gap">not_disclosed</span> <code>q-omron-onlogic-margins-backlog</code>：Interlogic 仅披露 2023–2025 年营收（$129.6M / $122.3M / $154.2M），未公开毛利率、营业利润率与下游行业拆分。</li>
+        <li><span class="ts-tag is-gap">not_disclosed</span> <code>q-omron-onlogic-plc-ipc-integration</code>：预计 2027 年 1 月交割，双方尚未公布 Sysmac/EtherCAT 与 OnLogic Helix/Karbon 联合软硬件方案或渠道分润机制。</li>
+      </ul>
+
+      <details class="fiveq-drawer audit-drawer">
+        <summary>展开审阅：Registry 核心登记版本与一手归档散列索引（新增 observation 核验状态均为 pending）</summary>
+        <div class="audit-drawer-body">
+          <div class="md-table-wrap">
+            <table class="md-table">
+              <thead>
+                <tr>
+                  <th>Registry 记录</th>
+                  <th>对应 Material 版本</th>
+                  <th>一手出处或接口</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">obs-omron-fy25-rev-b@1 (¥767.35B)<br/>obs-omron-fy25-gm-pct@1 (45.74%)<br/>obs-omron-fy25-eps-jpy@1 (¥144.80)</td>
+                  <td class="mono">material-omron-roic-income-ann@1</td>
+                  <td><a href="https://api.roic.ai/v2/fundamental/income-statement/6645.T" target="_blank" rel="noopener">ROIC 6645.T Annual Income</a></td>
+                </tr>
+                <tr>
+                  <td class="mono">obs-omron-ttm-ni-jpy@1 (¥46.85B)<br/>obs-omron-ttm-eps-jpy@1 (¥238.28)<br/>obs-omron-pe-ttm@1 (20.77×)</td>
+                  <td class="mono">material-omron-roic-income-qtr@1</td>
+                  <td><a href="https://api.roic.ai/v2/fundamental/income-statement/6645.T?period=quarterly" target="_blank" rel="noopener">ROIC 6645.T Quarterly (8Q to 26-09)</a></td>
+                </tr>
+                <tr>
+                  <td class="mono">obs-omron-px-latest@1 (¥4,948)<br/>obs-omron-px-2y-high@1 (¥7,043)<br/>obs-omron-px-2y-low@1 (¥3,503)</td>
+                  <td class="mono">material-omron-roic-prices-2y@1</td>
+                  <td><a href="https://api.roic.ai/v2/stock-prices/6645.T" target="_blank" rel="noopener">ROIC 6645.T Daily Prices (484d)</a></td>
+                </tr>
+                <tr>
+                  <td class="mono">evidence-omron-ny5-specs@1</td>
+                  <td class="mono">material-omron-eu-ny5@1<br/>material-omron-eu-nyb@1</td>
+                  <td><a href="https://industrial.omron.eu/en/products/ny5" target="_blank" rel="noopener">OMRON EU NY5 / NYB</a></td>
+                </tr>
+                <tr>
+                  <td class="mono">obs-omron-onlogic-deal-usd-m@1 ($675M)<br/>stmt-omron-tsujinaga-onlogic@1</td>
+                  <td class="mono">material-omron-eu-onlogic-pr@1<br/>material-metrology-onlogic@1</td>
+                  <td><a href="https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic" target="_blank" rel="noopener">OMRON EU Release (2026-10-13)</a></td>
+                </tr>
+                <tr>
+                  <td class="mono">evidence-nok-ai-turnaround@1</td>
+                  <td class="mono">material-nok-roic-prices-2y@1<br/>material-nok-roic-income-qtr@1</td>
+                  <td><a href="https://api.roic.ai/v2/stock-prices/NOK" target="_blank" rel="noopener">ROIC NOK 2Y &amp; Quarterly</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <footer class="ts-foot">
+        <div>
+          <a href="../../../index.html">返回总门户</a> ·
+          <a href="../../index.html">返回具身智能赛道</a> ·
+          <a href="../research.md" target="_blank" rel="noopener">查看 Markdown 主稿</a> ·
+          <span>OMRON /w Dossier · 2026-12-07</span>
+        </div>
+        <div class="theme-switcher" role="group" aria-label="纸面配色切换">
+          <button type="button" class="theme-swatch" data-set-theme="leuchtturm" title="暖羊皮 × 火漆红" aria-label="切换为暖羊皮配火漆红" aria-pressed="true"><span class="theme-swatch-dot"></span></button>
+          <button type="button" class="theme-swatch" data-set-theme="pine" title="浅岩纸 × 深松绿" aria-label="切换为浅岩纸配深松绿" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+          <button type="button" class="theme-swatch" data-set-theme="cobalt" title="美术纸 × 钴蓝" aria-label="切换为美术纸配钴蓝" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+          <button type="button" class="theme-swatch" data-set-theme="slate" title="灰蓝纸 × 石板青" aria-label="切换为灰蓝纸配石板青" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+        </div>
+      </footer>
+    </div>
+  </article>
+</div>
+
+<script id="omron-chart-data" type="application/json">{"as_of": "2026-12-07", "latest_price_jpy": 4948.0, "latest_market_cap_b_jpy": 972.92, "ttm": {"quarters": ["2026-09-30", "2026-06-30", "2026-03-31", "2025-12-31"], "rev_b": 799.17, "gp_b": 381.5, "gm_pct": 47.74, "op_inc_roic_b": 72.89, "ni_b": 46.85, "eps_jpy": 238.28, "pe_ttm": 20.77, "pe_fy25_at_current_price": 34.17}, "h1_fy2026": {"scope": "IFRS 持续经营 (6M ended 2026-09-30)", "rev_b": 425.26, "gp_b": 203.03, "gm_pct": 47.74, "op_inc_b": 40.56, "om_pct": 9.54, "ni_b": 27.41, "eps_jpy_reported": 139.41}, "annual": [{"fy": "FY2021", "fy_end": "2022-03-31", "scope": "reported_incl_dmb", "scope_label": "U.S. GAAP 含 DMB", "source": "OMRON IR (Summary of Consolidated Financial Results / IR Stock Info)", "rev_b": 762.93, "gp_b": 346.83, "gm_pct": 45.46, "op_inc_b": 89.32, "om_pct": 11.71, "op_inc_roic_b": null, "ni_b": 61.4, "eps_jpy": 305.65, "bps_jpy": 3339.64, "fy_end_price_jpy": 8214.0, "price_source": "OMRON IR (site:omron.com)", "pe_fy_end": 26.87, "pb_fy_end": 2.46}, {"fy": "FY2022", "fy_end": "2023-03-31", "scope": "reported_incl_dmb", "scope_label": "U.S. GAAP 含 DMB", "source": "OMRON IR (Summary of Consolidated Financial Results / IR Stock Info)", "rev_b": 876.08, "gp_b": 393.88, "gm_pct": 44.96, "op_inc_b": 100.69, "om_pct": 11.49, "op_inc_roic_b": null, "ni_b": 73.86, "eps_jpy": 372.19, "bps_jpy": 3701.08, "fy_end_price_jpy": 7707.0, "price_source": "OMRON IR (site:omron.com)", "pe_fy_end": 20.71, "pb_fy_end": 2.08}, {"fy": "FY2023", "fy_end": "2024-03-31", "scope": "reported_incl_dmb", "scope_label": "U.S. GAAP 含 DMB", "source": "OMRON IR (Summary of Consolidated Financial Results / IR Stock Info)", "rev_b": 818.76, "gp_b": 346.5, "gm_pct": 42.32, "op_inc_b": 34.34, "om_pct": 4.19, "op_inc_roic_b": null, "ni_b": 8.11, "eps_jpy": 41.17, "bps_jpy": 3995.04, "fy_end_price_jpy": 5411.0, "price_source": "OMRON IR (site:omron.com)", "pe_fy_end": 131.43, "pb_fy_end": 1.35}, {"fy": "FY2024", "fy_end": "2025-03-31", "scope": "reported_incl_dmb", "scope_label": "U.S. GAAP 含 DMB (原报)", "source": "OMRON IR FY2024 Summary of Consolidated Financial Results", "rev_b": 801.8, "gp_b": 357.14, "gm_pct": 44.54, "op_inc_b": 54.0, "om_pct": 6.73, "op_inc_roic_b": null, "ni_b": 16.27, "eps_jpy": 82.63, "bps_jpy": 3920.3, "fy_end_price_jpy": 4212.0, "price_source": "ROIC (2025-03-31) + OMRON IR", "pe_fy_end": 50.97, "pb_fy_end": 1.07}, {"fy": "FY2024R", "fy_end": "2025-03-31", "scope": "cont_ops_ex_dmb", "scope_label": "U.S. GAAP 持续经营 (剥离 DMB 重述)", "source": "ROIC API + OMRON FY2025 Summary of Consolidated Financial Results", "rev_b": 715.38, "gp_b": 330.29, "gm_pct": 46.17, "op_inc_b": 53.45, "om_pct": 7.47, "op_inc_roic_b": 56.93, "ni_b": 16.27, "eps_jpy": 82.64, "bps_jpy": 3920.3, "fy_end_price_jpy": 4212.0, "price_source": "ROIC (2025-03-31)", "pe_fy_end": 50.97, "pb_fy_end": 1.07}, {"fy": "FY2025", "fy_end": "2026-03-31", "scope": "cont_ops_ex_dmb", "scope_label": "U.S. GAAP 持续经营 (不含 DMB)", "source": "ROIC API + OMRON FY2025 Summary of Consolidated Financial Results", "rev_b": 767.35, "gp_b": 351.0, "gm_pct": 45.74, "op_inc_b": 59.94, "om_pct": 7.81, "op_inc_roic_b": 55.19, "ni_b": 28.49, "eps_jpy": 144.8, "eps_cont_ops_jpy": 187.98, "bps_jpy": 4251.07, "fy_end_price_jpy": 4432.0, "price_source": "ROIC (2026-03-31) + OMRON IR", "pe_fy_end": 30.61, "pb_fy_end": 1.04}], "fy_end_anchors_ir": [{"fy": "FY2021", "date": "2022-03-31", "close": 8214.0, "pe": 26.87, "source": "OMRON IR"}, {"fy": "FY2022", "date": "2023-03-31", "close": 7707.0, "pe": 20.71, "source": "OMRON IR"}, {"fy": "FY2023", "date": "2024-03-31", "close": 5411.0, "pe": 131.43, "source": "OMRON IR"}, {"fy": "FY2024", "date": "2025-03-31", "close": 4212.0, "pe": 50.97, "source": "ROIC + OMRON IR"}, {"fy": "FY2025", "date": "2026-03-31", "close": 4432.0, "pe": 30.61, "source": "ROIC + OMRON IR"}, {"fy": "TTM(26.12)", "date": "2026-12-07", "close": 4948.0, "pe": 20.77, "source": "ROIC TTM"}], "weekly_prices_2y": [{"date": "2024-12-09", "close": 5020.0, "adj_close": 5020.0, "volume": 1231000, "source": "ROIC"}, {"date": "2024-12-16", "close": 4987.0, "adj_close": 4987.0, "volume": 1096100, "source": "ROIC"}, {"date": "2024-12-23", "close": 5174.0, "adj_close": 5174.0, "volume": 765000, "source": "ROIC"}, {"date": "2024-12-30", "close": 5353.0, "adj_close": 5353.0, "volume": 845000, "source": "ROIC"}, {"date": "2025-01-06", "close": 5158.0, "adj_close": 5158.0, "volume": 1205100, "source": "ROIC"}, {"date": "2025-01-14", "close": 4755.0, "adj_close": 4755.0, "volume": 1261500, "source": "ROIC"}, {"date": "2025-01-20", "close": 4967.0, "adj_close": 4967.0, "volume": 1350200, "source": "ROIC"}, {"date": "2025-01-27", "close": 5125.0, "adj_close": 5125.0, "volume": 1063900, "source": "ROIC"}, {"date": "2025-02-03", "close": 4872.0, "adj_close": 4872.0, "volume": 1646300, "source": "ROIC"}, {"date": "2025-02-10", "close": 4870.0, "adj_close": 4870.0, "volume": 1383800, "source": "ROIC"}, {"date": "2025-02-17", "close": 4463.0, "adj_close": 4463.0, "volume": 1080900, "source": "ROIC"}, {"date": "2025-02-25", "close": 4640.0, "adj_close": 4640.0, "volume": 1115400, "source": "ROIC"}, {"date": "2025-03-03", "close": 4523.0, "adj_close": 4523.0, "volume": 846000, "source": "ROIC"}, {"date": "2025-03-10", "close": 4721.0, "adj_close": 4721.0, "volume": 1088000, "source": "ROIC"}, {"date": "2025-03-17", "close": 4444.0, "adj_close": 4444.0, "volume": 1358700, "source": "ROIC"}, {"date": "2025-03-24", "close": 4373.0, "adj_close": 4373.0, "volume": 1296300, "source": "ROIC"}, {"date": "2025-03-31", "close": 4212.0, "adj_close": 4212.0, "volume": 1885300, "source": "ROIC"}, {"date": "2025-04-07", "close": 3746.0, "adj_close": 3746.0, "volume": 2463500, "source": "ROIC"}, {"date": "2025-04-14", "close": 4069.0, "adj_close": 4069.0, "volume": 1071700, "source": "ROIC"}, {"date": "2025-04-21", "close": 4171.0, "adj_close": 4171.0, "volume": 595600, "source": "ROIC"}, {"date": "2025-04-28", "close": 4228.0, "adj_close": 4228.0, "volume": 660400, "source": "ROIC"}, {"date": "2025-05-07", "close": 4253.0, "adj_close": 4253.0, "volume": 1147000, "source": "ROIC"}, {"date": "2025-05-12", "close": 4096.0, "adj_close": 4096.0, "volume": 1944700, "source": "ROIC"}, {"date": "2025-05-19", "close": 3862.0, "adj_close": 3862.0, "volume": 1536900, "source": "ROIC"}, {"date": "2025-05-26", "close": 3797.0, "adj_close": 3797.0, "volume": 729500, "source": "ROIC"}, {"date": "2025-06-02", "close": 3722.0, "adj_close": 3722.0, "volume": 1231700, "source": "ROIC"}, {"date": "2025-06-09", "close": 3700.0, "adj_close": 3700.0, "volume": 1039000, "source": "ROIC"}, {"date": "2025-06-16", "close": 3818.0, "adj_close": 3818.0, "volume": 655800, "source": "ROIC"}, {"date": "2025-06-23", "close": 3799.0, "adj_close": 3799.0, "volume": 897000, "source": "ROIC"}, {"date": "2025-06-30", "close": 3894.0, "adj_close": 3894.0, "volume": 1477900, "source": "ROIC"}, {"date": "2025-07-07", "close": 3503.0, "adj_close": 3503.0, "volume": 1749200, "source": "ROIC"}, {"date": "2025-07-14", "close": 3872.0, "adj_close": 3872.0, "volume": 1475100, "source": "ROIC"}, {"date": "2025-07-22", "close": 3664.0, "adj_close": 3664.0, "volume": 1393100, "source": "ROIC"}, {"date": "2025-07-28", "close": 3947.0, "adj_close": 3947.0, "volume": 1219300, "source": "ROIC"}, {"date": "2025-08-04", "close": 3908.0, "adj_close": 3908.0, "volume": 1262000, "source": "ROIC"}, {"date": "2025-08-12", "close": 3807.0, "adj_close": 3807.0, "volume": 2177600, "source": "ROIC"}, {"date": "2025-08-18", "close": 3947.0, "adj_close": 3947.0, "volume": 1916200, "source": "ROIC"}, {"date": "2025-08-25", "close": 3882.0, "adj_close": 3882.0, "volume": 1990500, "source": "ROIC"}, {"date": "2025-09-01", "close": 3792.0, "adj_close": 3792.0, "volume": 1172500, "source": "ROIC"}, {"date": "2025-09-08", "close": 3949.0, "adj_close": 3949.0, "volume": 1470500, "source": "ROIC"}, {"date": "2025-09-16", "close": 3946.0, "adj_close": 3946.0, "volume": 1507500, "source": "ROIC"}, {"date": "2025-09-22", "close": 4206.0, "adj_close": 4206.0, "volume": 3114500, "source": "ROIC"}, {"date": "2025-09-29", "close": 3979.0, "adj_close": 3979.0, "volume": 1140700, "source": "ROIC"}, {"date": "2025-09-30", "close": 4070.0, "adj_close": 4070.0, "volume": 1455400, "source": "ROIC"}, {"date": "2025-10-06", "close": 4337.0, "adj_close": 4337.0, "volume": 2416500, "source": "ROIC"}, {"date": "2025-10-14", "close": 4231.0, "adj_close": 4231.0, "volume": 1459500, "source": "ROIC"}, {"date": "2025-10-20", "close": 4365.0, "adj_close": 4365.0, "volume": 1176100, "source": "ROIC"}, {"date": "2025-10-27", "close": 4480.0, "adj_close": 4480.0, "volume": 1055200, "source": "ROIC"}, {"date": "2025-11-04", "close": 4447.0, "adj_close": 4447.0, "volume": 1421400, "source": "ROIC"}, {"date": "2025-11-10", "close": 3864.0, "adj_close": 3864.0, "volume": 4945000, "source": "ROIC"}, {"date": "2025-11-17", "close": 3920.0, "adj_close": 3920.0, "volume": 1418200, "source": "ROIC"}, {"date": "2025-11-25", "close": 3829.0, "adj_close": 3829.0, "volume": 1124700, "source": "ROIC"}, {"date": "2025-12-01", "close": 3950.0, "adj_close": 3950.0, "volume": 783900, "source": "ROIC"}, {"date": "2025-12-08", "close": 4117.0, "adj_close": 4117.0, "volume": 681600, "source": "ROIC"}, {"date": "2025-12-15", "close": 4020.0, "adj_close": 4020.0, "volume": 1211100, "source": "ROIC"}, {"date": "2025-12-22", "close": 3939.0, "adj_close": 3939.0, "volume": 1023800, "source": "ROIC"}, {"date": "2025-12-29", "close": 3978.0, "adj_close": 3978.0, "volume": 619600, "source": "ROIC"}, {"date": "2026-01-05", "close": 3996.0, "adj_close": 3996.0, "volume": 1147800, "source": "ROIC"}, {"date": "2026-01-13", "close": 4015.0, "adj_close": 4015.0, "volume": 1431300, "source": "ROIC"}, {"date": "2026-01-19", "close": 3967.0, "adj_close": 3967.0, "volume": 1062800, "source": "ROIC"}, {"date": "2026-01-26", "close": 3922.0, "adj_close": 3922.0, "volume": 1552400, "source": "ROIC"}, {"date": "2026-02-02", "close": 3897.0, "adj_close": 3897.0, "volume": 1186400, "source": "ROIC"}, {"date": "2026-02-09", "close": 4921.0, "adj_close": 4921.0, "volume": 4904400, "source": "ROIC"}, {"date": "2026-02-16", "close": 4705.0, "adj_close": 4705.0, "volume": 996000, "source": "ROIC"}, {"date": "2026-02-24", "close": 5290.0, "adj_close": 5290.0, "volume": 1431600, "source": "ROIC"}, {"date": "2026-03-02", "close": 5459.0, "adj_close": 5459.0, "volume": 1787700, "source": "ROIC"}, {"date": "2026-03-09", "close": 4576.0, "adj_close": 4576.0, "volume": 2002900, "source": "ROIC"}, {"date": "2026-03-16", "close": 4518.0, "adj_close": 4518.0, "volume": 1242000, "source": "ROIC"}, {"date": "2026-03-23", "close": 4293.0, "adj_close": 4293.0, "volume": 1354600, "source": "ROIC"}, {"date": "2026-03-30", "close": 4346.0, "adj_close": 4346.0, "volume": 1390500, "source": "ROIC"}, {"date": "2026-03-31", "close": 4432.0, "adj_close": 4432.0, "volume": 2838000, "source": "ROIC"}, {"date": "2026-04-06", "close": 4507.0, "adj_close": 4507.0, "volume": 914600, "source": "ROIC"}, {"date": "2026-04-13", "close": 4764.0, "adj_close": 4764.0, "volume": 1153400, "source": "ROIC"}, {"date": "2026-04-20", "close": 5096.0, "adj_close": 5096.0, "volume": 1035800, "source": "ROIC"}, {"date": "2026-04-27", "close": 5275.0, "adj_close": 5275.0, "volume": 2464000, "source": "ROIC"}, {"date": "2026-05-07", "close": 6043.0, "adj_close": 6043.0, "volume": 3159600, "source": "ROIC"}, {"date": "2026-05-11", "close": 6188.0, "adj_close": 6188.0, "volume": 2250400, "source": "ROIC"}, {"date": "2026-05-13", "close": 6272.0, "adj_close": 6272.0, "volume": 1617600, "source": "ROIC"}, {"date": "2026-05-18", "close": 5557.0, "adj_close": 5557.0, "volume": 2038200, "source": "ROIC"}, {"date": "2026-05-25", "close": 5641.0, "adj_close": 5641.0, "volume": 1302000, "source": "ROIC"}, {"date": "2026-06-01", "close": 6076.0, "adj_close": 6076.0, "volume": 2333900, "source": "ROIC"}, {"date": "2026-06-08", "close": 5862.0, "adj_close": 5862.0, "volume": 1989800, "source": "ROIC"}, {"date": "2026-06-15", "close": 5812.0, "adj_close": 5812.0, "volume": 1281600, "source": "ROIC"}, {"date": "2026-06-22", "close": 6101.0, "adj_close": 6101.0, "volume": 1170500, "source": "ROIC"}, {"date": "2026-06-29", "close": 5653.0, "adj_close": 5653.0, "volume": 1217000, "source": "ROIC"}, {"date": "2026-07-06", "close": 6174.0, "adj_close": 6174.0, "volume": 1337200, "source": "ROIC"}, {"date": "2026-07-13", "close": 5623.0, "adj_close": 5623.0, "volume": 1289400, "source": "ROIC"}, {"date": "2026-07-21", "close": 5358.0, "adj_close": 5358.0, "volume": 1087300, "source": "ROIC"}, {"date": "2026-07-27", "close": 5650.0, "adj_close": 5650.0, "volume": 1170800, "source": "ROIC"}, {"date": "2026-08-03", "close": 5360.0, "adj_close": 5360.0, "volume": 1325800, "source": "ROIC"}, {"date": "2026-08-10", "close": 6874.0, "adj_close": 6874.0, "volume": 2425300, "source": "ROIC"}, {"date": "2026-08-17", "close": 7043.0, "adj_close": 7043.0, "volume": 1248900, "source": "ROIC"}, {"date": "2026-08-24", "close": 6307.0, "adj_close": 6307.0, "volume": 702500, "source": "ROIC"}, {"date": "2026-08-31", "close": 6661.0, "adj_close": 6661.0, "volume": 1478800, "source": "ROIC"}, {"date": "2026-09-07", "close": 6290.0, "adj_close": 6290.0, "volume": 810500, "source": "ROIC"}, {"date": "2026-09-14", "close": 5994.0, "adj_close": 5994.0, "volume": 991800, "source": "ROIC"}, {"date": "2026-09-24", "close": 6328.0, "adj_close": 6328.0, "volume": 1017000, "source": "ROIC"}, {"date": "2026-09-28", "close": 6280.0, "adj_close": 6280.0, "volume": 1373800, "source": "ROIC"}, {"date": "2026-09-30", "close": 6436.0, "adj_close": 6436.0, "volume": 1422800, "source": "ROIC"}, {"date": "2026-10-05", "close": 6597.0, "adj_close": 6597.0, "volume": 1133000, "source": "ROIC"}, {"date": "2026-10-13", "close": 6498.0, "adj_close": 6498.0, "volume": 1424400, "source": "ROIC"}, {"date": "2026-10-19", "close": 5830.0, "adj_close": 5830.0, "volume": 982000, "source": "ROIC"}, {"date": "2026-10-26", "close": 5334.0, "adj_close": 5334.0, "volume": 1412200, "source": "ROIC"}, {"date": "2026-11-02", "close": 5234.0, "adj_close": 5234.0, "volume": 1036700, "source": "ROIC"}, {"date": "2026-11-09", "close": 4821.0, "adj_close": 4821.0, "volume": 1757900, "source": "ROIC"}, {"date": "2026-11-16", "close": 4671.0, "adj_close": 4671.0, "volume": 2051400, "source": "ROIC"}, {"date": "2026-11-24", "close": 4610.0, "adj_close": 4610.0, "volume": 2206700, "source": "ROIC"}, {"date": "2026-11-30", "close": 4760.0, "adj_close": 4760.0, "volume": 1001500, "source": "ROIC"}, {"date": "2026-12-07", "close": 4948.0, "adj_close": 4948.0, "volume": 533200, "source": "ROIC"}], "nok_benchmark": {"ticker": "NOK", "as_of": "2026-12-04", "latest_price_usd": 7.935, "low_2y": {"date": "2025-08-01", "close": 4.05}, "high_2y": {"date": "2026-06-02", "close": 16.85}, "weekly_prices_2y": [{"date": "2024-12-09", "close": 4.4, "adj_close": 4.4, "volume": 19756024, "source": "ROIC"}, {"date": "2024-12-16", "close": 4.47, "adj_close": 4.47, "volume": 11540300, "source": "ROIC"}, {"date": "2024-12-23", "close": 4.45, "adj_close": 4.45, "volume": 10854000, "source": "ROIC"}, {"date": "2024-12-30", "close": 4.42, "adj_close": 4.42, "volume": 8188800, "source": "ROIC"}, {"date": "2025-01-06", "close": 4.56, "adj_close": 4.56, "volume": 14600612, "source": "ROIC"}, {"date": "2025-01-13", "close": 4.47, "adj_close": 4.47, "volume": 13484046, "source": "ROIC"}, {"date": "2025-01-21", "close": 4.61, "adj_close": 4.61, "volume": 18114644, "source": "ROIC"}, {"date": "2025-01-27", "close": 4.5, "adj_close": 4.5, "volume": 20443718, "source": "ROIC"}, {"date": "2025-02-03", "close": 4.62, "adj_close": 4.62, "volume": 20338300, "source": "ROIC"}, {"date": "2025-02-10", "close": 4.83, "adj_close": 4.83, "volume": 12247248, "source": "ROIC"}, {"date": "2025-02-18", "close": 4.99, "adj_close": 4.99, "volume": 16837200, "source": "ROIC"}, {"date": "2025-02-24", "close": 4.9, "adj_close": 4.9, "volume": 13566400, "source": "ROIC"}, {"date": "2025-02-28", "close": 4.8, "adj_close": 4.8, "volume": 40079945, "source": "ROIC"}, {"date": "2025-03-03", "close": 5.01, "adj_close": 5.01, "volume": 58126800, "source": "ROIC"}, {"date": "2025-03-10", "close": 5.14, "adj_close": 5.14, "volume": 25137300, "source": "ROIC"}, {"date": "2025-03-17", "close": 5.39, "adj_close": 5.39, "volume": 15886822, "source": "ROIC"}, {"date": "2025-03-24", "close": 5.33, "adj_close": 5.33, "volume": 13389834, "source": "ROIC"}, {"date": "2025-03-31", "close": 5.27, "adj_close": 5.27, "volume": 26802400, "source": "ROIC"}, {"date": "2025-04-01", "close": 5.34, "adj_close": 5.34, "volume": 18968900, "source": "ROIC"}, {"date": "2025-04-07", "close": 4.68, "adj_close": 4.68, "volume": 31359642, "source": "ROIC"}, {"date": "2025-04-14", "close": 4.98, "adj_close": 4.98, "volume": 15997007, "source": "ROIC"}, {"date": "2025-04-21", "close": 5.07, "adj_close": 5.07, "volume": 14968546, "source": "ROIC"}, {"date": "2025-04-24", "close": 4.86, "adj_close": 4.86, "volume": 71796735, "source": "ROIC"}, {"date": "2025-04-28", "close": 4.91, "adj_close": 4.91, "volume": 16937000, "source": "ROIC"}, {"date": "2025-05-05", "close": 5.01, "adj_close": 5.01, "volume": 19450700, "source": "ROIC"}, {"date": "2025-05-12", "close": 5.2, "adj_close": 5.2, "volume": 20136119, "source": "ROIC"}, {"date": "2025-05-19", "close": 5.24, "adj_close": 5.24, "volume": 11782820, "source": "ROIC"}, {"date": "2025-05-27", "close": 5.41, "adj_close": 5.41, "volume": 17753800, "source": "ROIC"}, {"date": "2025-06-02", "close": 5.31, "adj_close": 5.31, "volume": 13350349, "source": "ROIC"}, {"date": "2025-06-09", "close": 5.43, "adj_close": 5.43, "volume": 8572011, "source": "ROIC"}, {"date": "2025-06-16", "close": 5.3, "adj_close": 5.3, "volume": 15756000, "source": "ROIC"}, {"date": "2025-06-23", "close": 5.17, "adj_close": 5.17, "volume": 19214540, "source": "ROIC"}, {"date": "2025-06-30", "close": 5.18, "adj_close": 5.18, "volume": 20788883, "source": "ROIC"}, {"date": "2025-07-07", "close": 5.13, "adj_close": 5.13, "volume": 24297417, "source": "ROIC"}, {"date": "2025-07-14", "close": 4.88, "adj_close": 4.88, "volume": 20078627, "source": "ROIC"}, {"date": "2025-07-21", "close": 4.75, "adj_close": 4.75, "volume": 14541100, "source": "ROIC"}, {"date": "2025-07-24", "close": 4.34, "adj_close": 4.34, "volume": 28654500, "source": "ROIC"}, {"date": "2025-07-28", "close": 4.26, "adj_close": 4.26, "volume": 15941538, "source": "ROIC"}, {"date": "2025-08-01", "close": 4.05, "adj_close": 4.05, "volume": 23529100, "source": "ROIC"}, {"date": "2025-08-04", "close": 4.09, "adj_close": 4.09, "volume": 19000846, "source": "ROIC"}, {"date": "2025-08-11", "close": 4.1, "adj_close": 4.1, "volume": 11063200, "source": "ROIC"}, {"date": "2025-08-18", "close": 4.25, "adj_close": 4.25, "volume": 27320128, "source": "ROIC"}, {"date": "2025-08-25", "close": 4.34, "adj_close": 4.34, "volume": 9732300, "source": "ROIC"}, {"date": "2025-09-02", "close": 4.23, "adj_close": 4.23, "volume": 16231500, "source": "ROIC"}, {"date": "2025-09-08", "close": 4.59, "adj_close": 4.59, "volume": 30494200, "source": "ROIC"}, {"date": "2025-09-15", "close": 4.55, "adj_close": 4.55, "volume": 26415900, "source": "ROIC"}, {"date": "2025-09-22", "close": 4.77, "adj_close": 4.77, "volume": 36366500, "source": "ROIC"}, {"date": "2025-09-29", "close": 4.7, "adj_close": 4.7, "volume": 35748637, "source": "ROIC"}, {"date": "2025-10-06", "close": 4.95, "adj_close": 4.95, "volume": 31326200, "source": "ROIC"}, {"date": "2025-10-13", "close": 5.25, "adj_close": 5.25, "volume": 42372529, "source": "ROIC"}, {"date": "2025-10-20", "close": 5.71, "adj_close": 5.71, "volume": 36090400, "source": "ROIC"}, {"date": "2025-10-23", "close": 6.17, "adj_close": 6.17, "volume": 114770300, "source": "ROIC"}, {"date": "2025-10-27", "close": 6.36, "adj_close": 6.36, "volume": 41247600, "source": "ROIC"}, {"date": "2025-10-28", "close": 7.77, "adj_close": 7.77, "volume": 377988500, "source": "ROIC"}, {"date": "2025-11-03", "close": 7.15, "adj_close": 7.15, "volume": 60252339, "source": "ROIC"}, {"date": "2025-11-10", "close": 6.97, "adj_close": 6.97, "volume": 48750507, "source": "ROIC"}, {"date": "2025-11-17", "close": 6.66, "adj_close": 6.66, "volume": 33430100, "source": "ROIC"}, {"date": "2025-11-24", "close": 6.09, "adj_close": 6.09, "volume": 31183147, "source": "ROIC"}, {"date": "2025-12-01", "close": 6.12, "adj_close": 6.12, "volume": 16859034, "source": "ROIC"}, {"date": "2025-12-08", "close": 6.15, "adj_close": 6.15, "volume": 22783000, "source": "ROIC"}, {"date": "2025-12-15", "close": 6.2, "adj_close": 6.2, "volume": 18299448, "source": "ROIC"}, {"date": "2025-12-22", "close": 6.54, "adj_close": 6.54, "volume": 25844526, "source": "ROIC"}, {"date": "2025-12-29", "close": 6.58, "adj_close": 6.58, "volume": 11980800, "source": "ROIC"}, {"date": "2026-01-05", "close": 6.5, "adj_close": 6.5, "volume": 32654000, "source": "ROIC"}, {"date": "2026-01-12", "close": 6.58, "adj_close": 6.58, "volume": 24617730, "source": "ROIC"}, {"date": "2026-01-20", "close": 6.41, "adj_close": 6.41, "volume": 38151904, "source": "ROIC"}, {"date": "2026-01-26", "close": 6.91, "adj_close": 6.91, "volume": 34604706, "source": "ROIC"}, {"date": "2026-01-29", "close": 6.29, "adj_close": 6.29, "volume": 82216400, "source": "ROIC"}, {"date": "2026-02-02", "close": 6.66, "adj_close": 6.66, "volume": 28776200, "source": "ROIC"}, {"date": "2026-02-09", "close": 7.18, "adj_close": 7.18, "volume": 27973134, "source": "ROIC"}, {"date": "2026-02-17", "close": 7.3, "adj_close": 7.3, "volume": 65856737, "source": "ROIC"}, {"date": "2026-02-23", "close": 7.57, "adj_close": 7.57, "volume": 32001014, "source": "ROIC"}, {"date": "2026-03-02", "close": 8.26, "adj_close": 8.26, "volume": 125013200, "source": "ROIC"}, {"date": "2026-03-09", "close": 7.89, "adj_close": 7.89, "volume": 46247348, "source": "ROIC"}, {"date": "2026-03-16", "close": 8.65, "adj_close": 8.65, "volume": 71010048, "source": "ROIC"}, {"date": "2026-03-23", "close": 8.06, "adj_close": 8.06, "volume": 45090908, "source": "ROIC"}, {"date": "2026-03-30", "close": 7.96, "adj_close": 7.96, "volume": 45739316, "source": "ROIC"}, {"date": "2026-04-06", "close": 8.89, "adj_close": 8.89, "volume": 83637500, "source": "ROIC"}, {"date": "2026-04-13", "close": 10.37, "adj_close": 10.37, "volume": 153190900, "source": "ROIC"}, {"date": "2026-04-20", "close": 10.6, "adj_close": 10.6, "volume": 88700546, "source": "ROIC"}, {"date": "2026-04-23", "close": 10.33, "adj_close": 10.33, "volume": 176863947, "source": "ROIC"}, {"date": "2026-04-27", "close": 10.76, "adj_close": 10.76, "volume": 141159900, "source": "ROIC"}, {"date": "2026-05-04", "close": 13.14, "adj_close": 13.14, "volume": 122095600, "source": "ROIC"}, {"date": "2026-05-11", "close": 13.92, "adj_close": 13.92, "volume": 143926914, "source": "ROIC"}, {"date": "2026-05-18", "close": 13.74, "adj_close": 13.74, "volume": 91726808, "source": "ROIC"}, {"date": "2026-05-26", "close": 16.46, "adj_close": 16.46, "volume": 191317800, "source": "ROIC"}, {"date": "2026-06-01", "close": 16.25, "adj_close": 16.25, "volume": 172998713, "source": "ROIC"}, {"date": "2026-06-02", "close": 16.85, "adj_close": 16.85, "volume": 136069521, "source": "ROIC"}, {"date": "2026-06-08", "close": 14.59, "adj_close": 14.59, "volume": 102809547, "source": "ROIC"}, {"date": "2026-06-15", "close": 14.82, "adj_close": 14.82, "volume": 131110900, "source": "ROIC"}, {"date": "2026-06-22", "close": 14.43, "adj_close": 14.43, "volume": 117605941, "source": "ROIC"}, {"date": "2026-06-29", "close": 13.03, "adj_close": 13.03, "volume": 97835000, "source": "ROIC"}, {"date": "2026-07-06", "close": 12.51, "adj_close": 12.51, "volume": 50473500, "source": "ROIC"}, {"date": "2026-07-13", "close": 11.69, "adj_close": 11.69, "volume": 103877820, "source": "ROIC"}, {"date": "2026-07-20", "close": 10.08, "adj_close": 10.08, "volume": 81281936, "source": "ROIC"}, {"date": "2026-07-23", "close": 9.73, "adj_close": 9.73, "volume": 183175435, "source": "ROIC"}, {"date": "2026-07-27", "close": 9.28, "adj_close": 9.28, "volume": 97130513, "source": "ROIC"}, {"date": "2026-08-03", "close": 9.36, "adj_close": 9.36, "volume": 61112500, "source": "ROIC"}, {"date": "2026-08-10", "close": 9.13, "adj_close": 9.13, "volume": 42593220, "source": "ROIC"}, {"date": "2026-08-17", "close": 10.78, "adj_close": 10.78, "volume": 89164507, "source": "ROIC"}, {"date": "2026-08-24", "close": 9.96, "adj_close": 9.96, "volume": 48352000, "source": "ROIC"}, {"date": "2026-08-31", "close": 10.14, "adj_close": 10.14, "volume": 45549200, "source": "ROIC"}, {"date": "2026-09-08", "close": 10.65, "adj_close": 10.65, "volume": 114104200, "source": "ROIC"}, {"date": "2026-09-14", "close": 9.65, "adj_close": 9.65, "volume": 125716600, "source": "ROIC"}, {"date": "2026-09-21", "close": 10.94, "adj_close": 10.94, "volume": 85030025, "source": "ROIC"}, {"date": "2026-09-28", "close": 10.12, "adj_close": 10.12, "volume": 56055900, "source": "ROIC"}, {"date": "2026-10-05", "close": 10.2, "adj_close": 10.2, "volume": 46232324, "source": "ROIC"}, {"date": "2026-10-12", "close": 9.9, "adj_close": 9.9, "volume": 71107948, "source": "ROIC"}, {"date": "2026-10-19", "close": 9.08, "adj_close": 9.08, "volume": 54831100, "source": "ROIC"}, {"date": "2026-10-22", "close": 7.88, "adj_close": 7.88, "volume": 207395800, "source": "ROIC"}, {"date": "2026-10-26", "close": 8.64, "adj_close": 8.64, "volume": 78745647, "source": "ROIC"}, {"date": "2026-11-02", "close": 8.3, "adj_close": 8.3, "volume": 60476337, "source": "ROIC"}, {"date": "2026-11-09", "close": 8.18, "adj_close": 8.18, "volume": 54847900, "source": "ROIC"}, {"date": "2026-11-16", "close": 7.69, "adj_close": 7.69, "volume": 61857800, "source": "ROIC"}, {"date": "2026-11-23", "close": 7.55, "adj_close": 7.55, "volume": 76204800, "source": "ROIC"}, {"date": "2026-11-30", "close": 7.91, "adj_close": 7.91, "volume": 62071180, "source": "ROIC"}, {"date": "2026-12-04", "close": 7.93, "adj_close": 7.93, "volume": 34474898, "source": "ROIC"}], "annotations": [{"date": "2025-02-28", "close": 4.8, "title": "Infinera 交割 ($2.3B)", "sub": "$4.80 · 垂直整合 InP 光芯片"}, {"date": "2025-04-01", "close": 5.34, "title": "Hotard 出任 CEO", "sub": "$5.34 · Intel 数据中心/AI 负责人接棒"}, {"date": "2025-08-01", "close": 4.05, "title": "2Y 谷底 (并购后冷淡期)", "sub": "$4.05 · 交割 5 个月尚未验证 AI 增速"}, {"date": "2025-10-28", "close": 7.77, "title": "Q3 光网+19% & NVIDIA $1B 入股", "sub": "$7.77 · 资产 AI 重估点火"}, {"date": "2026-04-23", "close": 10.33, "title": "Q1 质量拐点 (GM +320bps)", "sub": "$10.33 · 可比 GM 45.5% / AI+49%"}, {"date": "2026-06-02", "close": 16.85, "title": "2Y 情绪高点", "sub": "$16.85 · AI 基建倍增预期冲顶"}, {"date": "2026-10-22", "close": 7.88, "title": "Q3 AI+123% 但 IFRS 营业利润消化", "sub": "$7.88 · 12-04 收 $7.94"}], "quarters": [{"q": "Q1 25", "date": "2025-03-31", "rev_b": 4.39, "ifrs_gm_pct": 41.55, "comp_gm_pct": 42.3, "cc_rev_yoy_pct": -3.0, "ni_cc_yoy_pct": 11.0, "ai_cloud_yoy_pct": null, "note": "Infinera 2025-02-28 交割完成"}, {"q": "Q2 25", "date": "2025-06-30", "rev_b": 4.44, "ifrs_gm_pct": 43.98, "comp_gm_pct": 44.7, "cc_rev_yoy_pct": null, "ni_cc_yoy_pct": 8.0, "ai_cloud_yoy_pct": null, "note": "Hotard 上任；NI 稳增但未引发重估"}, {"q": "Q3 25", "date": "2025-09-30", "rev_b": 4.7, "ifrs_gm_pct": 44.36, "comp_gm_pct": 44.2, "cc_rev_yoy_pct": 9.0, "ni_cc_yoy_pct": null, "optical_yoy_pct": 19.0, "ai_cloud_yoy_pct": null, "note": "Optical +19% + NVIDIA $1B 入股引爆估值重估"}, {"q": "Q4 25", "date": "2025-12-31", "rev_b": 6.12, "ifrs_gm_pct": 44.96, "comp_gm_pct": 48.1, "cc_rev_yoy_pct": 3.0, "ni_cc_yoy_pct": 7.0, "optical_yoy_pct": 17.0, "ai_cloud_yoy_pct": null, "note": "FY25 收官 Book-to-bill > 1"}, {"q": "Q1 26", "date": "2026-03-31", "rev_b": 4.5, "ifrs_gm_pct": 44.21, "comp_gm_pct": 45.5, "cc_rev_yoy_pct": 4.0, "ni_cc_yoy_pct": null, "optical_yoy_pct": 20.0, "ai_cloud_yoy_pct": 49.0, "note": "质量拐点：可比毛利率 +320bps YoY，AI & Cloud +49%"}, {"q": "Q2 26", "date": "2026-06-30", "rev_b": 4.82, "ifrs_gm_pct": 44.57, "comp_gm_pct": 46.0, "cc_rev_yoy_pct": 9.0, "ni_cc_yoy_pct": 12.0, "optical_yoy_pct": 20.0, "ai_cloud_yoy_pct": 105.0, "note": "AI & Cloud 订单 €2.8B，营收 +105% YoY"}, {"q": "Q3 26", "date": "2026-09-30", "rev_b": 5.15, "ifrs_gm_pct": 42.2, "comp_gm_pct": 44.6, "cc_rev_yoy_pct": 10.0, "ni_cc_yoy_pct": 15.0, "optical_yoy_pct": 18.0, "ip_yoy_pct": 43.0, "ai_cloud_yoy_pct": 123.0, "note": "AI & Cloud +123% (€1.5B 订单)，IP +43%"}]}}</script>
+<script>
+(function() {
+  const raw = document.getElementById("omron-chart-data");
+  if (!raw) return;
+  const D = JSON.parse(raw.textContent);
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, text) {
+    const n = document.createElementNS(SVG_NS, tag);
+    if (attrs) for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+
+  // ── Chart 1: 5Y Stock Price + P/E Trajectory ──────────────────────────────────
+  (function renderPricePe() {
+    const svg = document.getElementById("omron-price-pe-svg");
+    const tip = document.getElementById("tip-chart1");
+    if (!svg) return;
+
+    const W = 980, H = 488;
+    const L = 66, R = 910;
+    const pTop = 44, pBot = 248;       // Price panel
+    const peTop = 312, peBot = 444;    // P/E panel (extra gap below sub-title)
+
+    const tMin = Date.parse("2022-01-01");
+    const tMax = Date.parse("2027-01-15");
+    const xOfDate = (d) => L + ((Date.parse(d) - tMin) / (tMax - tMin)) * (R - L);
+
+    const pMin = 3000, pMax = 8800;
+    const yPrice = (v) => pBot - ((v - pMin) / (pMax - pMin)) * (pBot - pTop);
+
+    // Background band for pre-ROIC IR anchor period
+    const xSplit = xOfDate("2024-12-09");
+    svg.appendChild(el("rect", { x: L, y: pTop, width: xSplit - L, height: pBot - pTop, fill: "#f2ece0", opacity: 0.75 }));
+    svg.appendChild(el("text", { x: (L + xSplit) / 2, y: pTop + 16, "font-size": 11, fill: "#6e6658", "text-anchor": "middle" }, "FY21–FY23 IR 年末锚点（ROIC Free 限 2Y 日线）"));
+    svg.appendChild(el("text", { x: (xSplit + R) / 2, y: pTop + 16, "font-size": 11, fill: "#234b5e", "text-anchor": "middle" }, "ROIC 6645.T 连续交易行情（2024-12-09 至 2026-12-07）"));
+
+    // Title
+    svg.appendChild(el("text", { x: L, y: 24, "font-size": 13, "font-weight": 600, fill: "#26231e" }, "OMRON (6645.T) 股价轨迹（¥）与财年末 / TTM 市盈率 P/E（×）"));
+
+    // Horizontal gridlines for price
+    [3500, 5000, 6500, 8000].forEach(val => {
+      const y = yPrice(val);
+      svg.appendChild(el("line", { x1: L, y1: y, x2: R, y2: y, stroke: "#e2dac8", "stroke-dasharray": "3,3" }));
+      svg.appendChild(el("text", { x: L - 8, y: y + 4, "font-size": 11, fill: "#6e6658", "text-anchor": "end" }, "¥" + val.toLocaleString()));
+    });
+
+    // Year ticks
+    ["2022-03-31", "2023-03-31", "2024-03-31", "2025-03-31", "2026-03-31", "2026-12-07"].forEach((d, i) => {
+      const x = xOfDate(d);
+      svg.appendChild(el("line", { x1: x, y1: pTop, x2: x, y2: pBot, stroke: "#ece5d5" }));
+      const lbl = d.slice(0, 7);
+      svg.appendChild(el("text", { x: x, y: pBot + 15, "font-size": 11, fill: "#6e6658", "text-anchor": "middle" }, lbl));
+    });
+
+    // Dashed IR anchor line (FY21..FY23 -> bridge to first ROIC 2024-12-09)
+    const irPts = [
+      ...D.fy_end_anchors_ir.slice(0, 3).map(a => ({ date: a.date, close: a.close, src: a.source, fy: a.fy })),
+      { date: D.weekly_prices_2y[0].date, close: D.weekly_prices_2y[0].close, src: "ROIC", fy: "2024-12" }
+    ];
+    svg.appendChild(el("polyline", {
+      fill: "none", stroke: "#8b7e6b", "stroke-width": 2, "stroke-dasharray": "5,4",
+      points: irPts.map(p => `${xOfDate(p.date).toFixed(1)},${yPrice(p.close).toFixed(1)}`).join(" ")
+    }));
+
+    // Area + solid curve for ROIC 2Y weekly closes
+    const roicPts = D.weekly_prices_2y;
+    const roicLineStr = roicPts.map(p => `${xOfDate(p.date).toFixed(1)},${yPrice(p.close).toFixed(1)}`).join(" ");
+    const areaStr = `${xOfDate(roicPts[0].date).toFixed(1)},${pBot} ` + roicLineStr + ` ${xOfDate(roicPts[roicPts.length - 1].date).toFixed(1)},${pBot}`;
+    svg.appendChild(el("polygon", { points: areaStr, fill: "rgba(35, 75, 94, 0.10)" }));
+    svg.appendChild(el("polyline", { fill: "none", stroke: "#234b5e", "stroke-width": 2.3, points: roicLineStr }));
+
+    // IR circles + labels
+    D.fy_end_anchors_ir.slice(0, 3).forEach((a, i) => {
+      const cx = xOfDate(a.date), cy = yPrice(a.close);
+      svg.appendChild(el("circle", { cx, cy, r: 4.2, fill: "#f7f3e8", stroke: "#8b7e6b", "stroke-width": 2 }));
+      const dy = i === 0 ? 15 : (i === 1 ? -10 : -10);
+      svg.appendChild(el("text", { x: cx + 4, y: cy + dy, "font-size": 10.5, fill: "#5a5244", "text-anchor": "middle" }, `¥${a.close.toLocaleString()} (${a.fy})`));
+    });
+
+    // Key turning points on ROIC curve (with crisp cream halo to prevent line collisions)
+    const callouts = [
+      { date: "2025-03-31", val: 4212, label: "FY24 ¥4,212", dx: -26, dy: 20, col: "#234b5e", anchor: "middle" },
+      { date: "2025-07-07", val: 3503, label: "2Y 低 ¥3,503", dx: 12, dy: 16, col: "#9e2a2b", anchor: "middle" },
+      { date: "2026-03-31", val: 4432, label: "FY25 ¥4,432", dx: 20, dy: 18, col: "#234b5e", anchor: "middle" },
+      { date: "2026-08-17", val: 7043, label: "2Y 高 ¥7,043", dx: -16, dy: -11, col: "#1f6b48", anchor: "middle" },
+      { date: "2026-10-13", val: 6498, label: "OnLogic ¥6,498", dx: 12, dy: -18, col: "#8b3a2b", anchor: "middle" },
+      { date: "2026-12-07", val: 4948, label: "¥4,948", dx: 8, dy: 4, col: "#234b5e", anchor: "start" },
+    ];
+    callouts.forEach(c => {
+      const cx = xOfDate(c.date), cy = yPrice(c.val);
+      svg.appendChild(el("circle", { cx, cy, r: 4, fill: c.col, stroke: "#f7f3e8", "stroke-width": 1.3 }));
+      svg.appendChild(el("text", { x: cx + c.dx, y: cy + c.dy, "font-size": 10.5, "font-weight": 600, fill: c.col, "text-anchor": c.anchor, style: "paint-order:stroke;stroke:#fbf9f3;stroke-width:3.5px;stroke-linejoin:round;" }, c.label));
+    });
+
+    // Lower Panel: Synchronized P/E Bars (capped visually at 65x with broken bar on 131.4x)
+    svg.appendChild(el("text", { x: L, y: peTop - 16, "font-size": 12, "font-weight": 600, fill: "#26231e" }, "财年末 / TTM 市盈率 P/E 倍数（视觉上限 65×；FY2023 盈利谷底为 131.4× 截断标注）"));
+    const peMaxCap = 65;
+    const yPe = (pe) => peBot - (Math.min(pe, peMaxCap) / peMaxCap) * (peBot - peTop);
+    [0, 20, 40, 60].forEach(v => {
+      const y = yPe(v);
+      svg.appendChild(el("line", { x1: L, y1: y, x2: R, y2: y, stroke: "#e2dac8", "stroke-dasharray": v === 0 ? "" : "3,3" }));
+      svg.appendChild(el("text", { x: L - 8, y: y + 4, "font-size": 10.5, fill: "#6e6658", "text-anchor": "end" }, v + "×"));
+    });
+
+    const bw = 38;
+    D.fy_end_anchors_ir.forEach(a => {
+      const cx = xOfDate(a.date);
+      const isBroken = a.pe > peMaxCap;
+      const topY = yPe(a.pe);
+      const fillCol = isBroken ? "#9a5b13" : (a.fy.startsWith("TTM") ? "#1f6b48" : "#8b3a2b");
+      svg.appendChild(el("rect", { x: cx - bw / 2, y: topY, width: bw, height: peBot - topY, rx: 2, fill: fillCol, opacity: 0.85 }));
+      if (isBroken) {
+        // White zigzag break mark
+        svg.appendChild(el("polygon", { points: `${cx - bw/2 - 1},${topY + 18} ${cx + bw/2 + 1},${topY + 12} ${cx + bw/2 + 1},${topY + 18} ${cx - bw/2 - 1},${topY + 24}`, fill: "#fbf9f3" }));
+      }
+      svg.appendChild(el("text", { x: cx, y: topY - 5, "font-size": 10.5, "font-weight": 600, fill: fillCol, "text-anchor": "middle" }, a.pe.toFixed(1) + "×" + (isBroken ? "*" : "")));
+      svg.appendChild(el("text", { x: cx, y: peBot + 15, "font-size": 10.5, fill: "#26231e", "text-anchor": "middle" }, a.fy));
+    });
+
+    // Interactive crosshair
+    const guide = el("line", { x1: 0, y1: pTop, x2: 0, y2: pBot, stroke: "#8b3a2b", "stroke-width": 1, "stroke-dasharray": "3,3", visibility: "hidden" });
+    const dot = el("circle", { cx: 0, cy: 0, r: 4.5, fill: "#8b3a2b", stroke: "#fff", "stroke-width": 1.5, visibility: "hidden" });
+    svg.appendChild(guide);
+    svg.appendChild(dot);
+
+    const allHoverPts = [
+      ...D.fy_end_anchors_ir.slice(0, 3).map(a => ({ date: a.date, close: a.close, pe: a.pe, tag: "OMRON IR (" + a.fy + ")" })),
+      ...roicPts.map(p => ({ date: p.date, close: p.close, pe: null, tag: "ROIC 6645.T" }))
+    ];
+    svg.addEventListener("mousemove", ev => {
+      const rect = svg.getBoundingClientRect();
+      const sx = ((ev.clientX - rect.left) / rect.width) * W;
+      let best = null, bestDist = 1e9;
+      for (const pt of allHoverPts) {
+        const px = xOfDate(pt.date);
+        const dist = Math.abs(px - sx);
+        if (dist < bestDist) { bestDist = dist; best = pt; }
+      }
+      if (!best || bestDist > 36) {
+        guide.setAttribute("visibility", "hidden");
+        dot.setAttribute("visibility", "hidden");
+        tip.style.display = "none";
+        return;
+      }
+      const bx = xOfDate(best.date), by = yPrice(best.close);
+      guide.setAttribute("x1", bx); guide.setAttribute("x2", bx); guide.setAttribute("visibility", "visible");
+      dot.setAttribute("cx", bx); dot.setAttribute("cy", by); dot.setAttribute("visibility", "visible");
+      const nearAnchor = D.fy_end_anchors_ir.find(a => a.date === best.date);
+      const peTxt = nearAnchor ? ` | P/E: ${nearAnchor.pe.toFixed(1)}×` : "";
+      tip.innerHTML = `${best.date} · ¥${best.close.toLocaleString()}${peTxt}<br/><span style="color:#d6cbb8">${best.tag}</span>`;
+      tip.style.display = "block";
+      const leftPx = Math.min(rect.width - 190, Math.max(10, ev.clientX - rect.left + 12));
+      const topPx = Math.max(8, ev.clientY - rect.top - 48);
+      tip.style.left = leftPx + "px";
+      tip.style.top = topPx + "px";
+    });
+    svg.addEventListener("mouseleave", () => {
+      guide.setAttribute("visibility", "hidden");
+      dot.setAttribute("visibility", "hidden");
+      tip.style.display = "none";
+    });
+  })();
+
+  // ── Chart 2: 5Y Revenue, Gross Margin & Operating Margin ──────────────────────
+  (function renderRevMargin() {
+    const svg = document.getElementById("omron-rev-margin-svg");
+    const tip = document.getElementById("tip-chart2");
+    if (!svg) return;
+
+    const W = 980, H = 410;
+    const L = 72, R = 900, T = 52, B = 350;
+
+    svg.appendChild(el("text", { x: L, y: 24, "font-size": 13, "font-weight": 600, fill: "#26231e" }, "五年营业收入（¥B，左轴）与毛利率 / 营业利润率（%，右轴）"));
+
+    const cols = [
+      ...D.annual.map(a => ({
+        key: a.fy,
+        sub: a.fy_end.slice(0, 7),
+        rev: a.rev_b,
+        gp: a.gp_b,
+        gm: a.gm_pct,
+        op: a.op_inc_b,
+        om: a.om_pct,
+        ni: a.ni_b,
+        eps: a.eps_jpy,
+        scope: a.scope_label,
+        isHalf: false,
+      })),
+      {
+        key: "H1 FY26",
+        sub: "2026-09 (6M)",
+        rev: D.h1_fy2026.rev_b,
+        gp: D.h1_fy2026.gp_b,
+        gm: D.h1_fy2026.gm_pct,
+        op: D.h1_fy2026.op_inc_b,
+        om: D.h1_fy2026.om_pct,
+        ni: D.h1_fy2026.ni_b,
+        eps: D.h1_fy2026.eps_jpy_reported,
+        scope: D.h1_fy2026.scope,
+        isHalf: true,
+      }
+    ];
+
+    const revMax = 1000;
+    const mMax = 55;
+    const yRev = (v) => B - (v / revMax) * (B - T);
+    const yPct = (p) => B - (p / mMax) * (B - T);
+
+    // Gridlines
+    [0, 250, 500, 750, 1000].forEach(v => {
+      const y = yRev(v);
+      svg.appendChild(el("line", { x1: L, y1: y, x2: R, y2: y, stroke: v === 0 ? "#b8ad99" : "#e5ddcc", "stroke-dasharray": v === 0 ? "" : "3,3" }));
+      svg.appendChild(el("text", { x: L - 8, y: y + 4, "font-size": 11, fill: "#6e6658", "text-anchor": "end" }, "¥" + v + "B"));
+    });
+    [0, 15, 30, 45].forEach(p => {
+      const y = yPct(p);
+      svg.appendChild(el("text", { x: R + 8, y: y + 4, "font-size": 11, fill: "#8b3a2b", "text-anchor": "start" }, p + "%"));
+    });
+
+    // Legend
+    const legItems = [
+      ["含 DMB 原口径营收", "#c8bea9"],
+      ["剥离 DMB 持续经营营收", "#234b5e"],
+      ["H1 FY26 IFRS (6M)", "#d7e3e8"],
+      ["毛利率 %", "#8b3a2b"],
+      ["营业利润率 %", "#1f6b48"],
+    ];
+    let lx = L;
+    legItems.forEach(([txt, col]) => {
+      svg.appendChild(el("rect", { x: lx, y: 34, width: 11, height: 11, rx: 2, fill: col, stroke: col === "#d7e3e8" ? "#234b5e" : "none" }));
+      svg.appendChild(el("text", { x: lx + 16, y: 44, "font-size": 11, fill: "#4d5651" }, txt));
+      lx += txt.length * 11 + 34;
+    });
+
+    const n = cols.length;
+    const step = (R - L) / n;
+    const bw = 54;
+    const xCenter = (i) => L + step * (i + 0.5);
+
+    // Structural break divider between FY2024 (idx 3) and FY2024R (idx 4)
+    const xBreak = (xCenter(3) + xCenter(4)) / 2;
+    svg.appendChild(el("line", { x1: xBreak, y1: T + 12, x2: xBreak, y2: B, stroke: "#8b3a2b", "stroke-width": 1.2, "stroke-dasharray": "4,3" }));
+    svg.appendChild(el("text", { x: xBreak, y: T + 8, "font-size": 10.5, fill: "#8b3a2b", "text-anchor": "middle" }, "DMB 剥离重述分界"));
+
+    // Draw bars
+    cols.forEach((c, i) => {
+      const cx = xCenter(i);
+      const yBar = yRev(c.rev);
+      const hBar = B - yBar;
+      const fill = c.isHalf ? "#e5edf0" : (c.scope.includes("不含 DMB") ? "#234b5e" : "#c8bea9");
+      const rectAttrs = { x: cx - bw / 2, y: yBar, width: bw, height: hBar, rx: 2, fill, opacity: c.isHalf ? 0.95 : 0.88 };
+      if (c.isHalf) {
+        rectAttrs.stroke = "#234b5e";
+        rectAttrs["stroke-dasharray"] = "4,3";
+        rectAttrs["stroke-width"] = 1.5;
+      }
+      svg.appendChild(el("rect", rectAttrs));
+      svg.appendChild(el("text", { x: cx, y: B - 8, "font-size": 10.5, "font-weight": 600, fill: (c.scope.includes("不含 DMB") && !c.isHalf) ? "#f7f3e8" : "#26231e", "text-anchor": "middle" }, `¥${c.rev.toFixed(1)}B`));
+      svg.appendChild(el("text", { x: cx, y: B + 17, "font-size": 11.5, "font-weight": 600, fill: "#26231e", "text-anchor": "middle" }, c.key));
+      svg.appendChild(el("text", { x: cx, y: B + 33, "font-size": 10, fill: "#6e6658", "text-anchor": "middle" }, c.sub));
+    });
+
+    // Margin lines (broken segments across FY24 -> FY24R and FY25 -> H1 FY26 so scopes don't falsely merge)
+    const segs = [[0, 1, 2, 3], [4, 5]];
+    segs.forEach(group => {
+      svg.appendChild(el("polyline", {
+        fill: "none", stroke: "#8b3a2b", "stroke-width": 2.4,
+        points: group.map(i => `${xCenter(i).toFixed(1)},${yPct(cols[i].gm).toFixed(1)}`).join(" ")
+      }));
+      svg.appendChild(el("polyline", {
+        fill: "none", stroke: "#1f6b48", "stroke-width": 2.2,
+        points: group.map(i => `${xCenter(i).toFixed(1)},${yPct(cols[i].om).toFixed(1)}`).join(" ")
+      }));
+    });
+    // Dashed jump lines across restatement / IFRS switch
+    [[3, 4], [5, 6]].forEach(([a, b]) => {
+      svg.appendChild(el("line", { x1: xCenter(a), y1: yPct(cols[a].gm), x2: xCenter(b), y2: yPct(cols[b].gm), stroke: "#8b3a2b", "stroke-width": 1.5, "stroke-dasharray": "3,3" }));
+      svg.appendChild(el("line", { x1: xCenter(a), y1: yPct(cols[a].om), x2: xCenter(b), y2: yPct(cols[b].om), stroke: "#1f6b48", "stroke-width": 1.5, "stroke-dasharray": "3,3" }));
+    });
+
+    // Margin dots & labels (halo keeps dark bar labels legible)
+    cols.forEach((c, i) => {
+      const cx = xCenter(i);
+      const yGm = yPct(c.gm), yOm = yPct(c.om);
+      const halo = "paint-order:stroke;stroke:#fbf9f3;stroke-width:3.5px;stroke-linejoin:round;";
+      svg.appendChild(el("circle", { cx, cy: yGm, r: 4.2, fill: "#8b3a2b", stroke: "#fbf9f3", "stroke-width": 1.4 }));
+      svg.appendChild(el("text", { x: cx, y: yGm - 9, "font-size": 10.5, "font-weight": 600, fill: "#8b3a2b", "text-anchor": "middle", style: halo }, c.gm.toFixed(1) + "%"));
+      svg.appendChild(el("circle", { cx, cy: yOm, r: 4, fill: "#1f6b48", stroke: "#fbf9f3", "stroke-width": 1.4 }));
+      svg.appendChild(el("text", { x: cx, y: yOm - 9, "font-size": 10.5, "font-weight": 600, fill: "#1f6b48", "text-anchor": "middle", style: halo }, c.om.toFixed(1) + "%"));
+
+      // Invisible column hover target
+      const hit = el("rect", { x: cx - step / 2, y: T, width: step, height: B - T, fill: "transparent", cursor: "pointer" });
+      hit.addEventListener("mousemove", ev => {
+        const rect = svg.getBoundingClientRect();
+        tip.innerHTML = `${c.key} (${c.scope})<br/>营收: ¥${c.rev.toFixed(2)}B · 毛利: ¥${c.gp.toFixed(2)}B (${c.gm.toFixed(2)}%)<br/>营业利润: ¥${c.op.toFixed(2)}B (${c.om.toFixed(2)}%) · 净利: ¥${c.ni.toFixed(2)}B · EPS: ¥${c.eps}`;
+        tip.style.display = "block";
+        tip.style.left = Math.min(rect.width - 260, Math.max(10, ev.clientX - rect.left + 12)) + "px";
+        tip.style.top = Math.max(8, ev.clientY - rect.top - 58) + "px";
+      });
+      hit.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      svg.appendChild(hit);
+    });
+  })();
+
+  // ── Chart 4: Nokia (NOK) AI Turnaround Annotated Price + Quarterly GM/AI Panel ──
+  (function renderNokAnnotated() {
+    const svg = document.getElementById("nok-annotated-svg");
+    const tip = document.getElementById("tip-chart4");
+    const nok = D.nok_benchmark;
+    if (!svg || !nok) return;
+
+    const W = 980, H = 512;
+    const L = 66, R = 928;
+    const pTop = 58, pBot = 282;       // Price trajectory
+    const qTop = 336, qBot = 468;      // Quarterly GM% & AI YoY
+
+    const tMin = Date.parse("2024-12-01");
+    const tMax = Date.parse("2027-01-05");
+    const xOfDate = (d) => L + ((Date.parse(d) - tMin) / (tMax - tMin)) * (R - L);
+
+    const pMin = 2.0, pMax = 18.5;
+    const yPrice = (v) => pBot - ((v - pMin) / (pMax - pMin)) * (pBot - pTop);
+
+    svg.appendChild(el("text", { x: L, y: 24, "font-size": 13, "font-weight": 600, fill: "#26231e" }, "Nokia (NYSE: NOK) AI 转型走势标注（USD）与季度毛利率 / AI&Cloud 增速质量拐点"));
+
+    // Groundwork badge top-left inside Chart 4
+    svg.appendChild(el("rect", { x: L + 8, y: 34, width: 516, height: 22, rx: 4, fill: "#f2ece0", stroke: "#d5cab6" }));
+    svg.appendChild(el("text", { x: L + 16, y: 49, "font-size": 10.5, fill: "#5a5244" }, "前期铺垫 (2023-10–2024-12)：裁员 1.4 万人降本 €0.8–1.2B · 24-06 同日剥离 ASN 海缆 + $2.3B 买 Infinera"));
+
+    // Gridlines
+    [4, 8, 12, 16].forEach(v => {
+      const y = yPrice(v);
+      svg.appendChild(el("line", { x1: L, y1: y, x2: R, y2: y, stroke: "#e4dccb", "stroke-dasharray": "3,3" }));
+      svg.appendChild(el("text", { x: L - 8, y: y + 4, "font-size": 11, fill: "#6e6658", "text-anchor": "end" }, "$" + v));
+    });
+    ["2025-01-01", "2025-07-01", "2026-01-01", "2026-07-01", "2026-12-04"].forEach(d => {
+      const x = xOfDate(d);
+      svg.appendChild(el("line", { x1: x, y1: pTop, x2: x, y2: pBot, stroke: "#ece5d5" }));
+      svg.appendChild(el("text", { x, y: pBot + 15, "font-size": 10.5, fill: "#6e6658", "text-anchor": "middle" }, d.slice(0, 7)));
+    });
+
+    // Phase shading: Lag / Catalyst / Inflection
+    const xNvid = xOfDate("2025-10-28");
+    const xInflect = xOfDate("2026-04-23");
+    svg.appendChild(el("rect", { x: xNvid, y: pTop, width: xInflect - xNvid, height: pBot - pTop, fill: "rgba(154,91,19,0.06)" }));
+    svg.appendChild(el("rect", { x: xInflect, y: pTop, width: R - xInflect, height: pBot - pTop, fill: "rgba(31,107,72,0.06)" }));
+    svg.appendChild(el("text", { x: (L + xNvid) / 2, y: pTop + 16, "font-size": 10.5, fill: "#6e6658", "text-anchor": "middle" }, "阶段0 · 交割整合与估值沉寂"));
+    svg.appendChild(el("text", { x: (xNvid + xInflect) / 2, y: pTop + 16, "font-size": 10.5, fill: "#9a5b13", "text-anchor": "middle" }, "阶段1 · NVIDIA $1B 重估点火"));
+    svg.appendChild(el("text", { x: (xInflect + R) / 2, y: pTop + 16, "font-size": 10.5, fill: "#1f6b48", "text-anchor": "middle" }, "阶段2 · 毛利与 AI 营收拐点兑现"));
+
+    // Price area & curve
+    const pts = nok.weekly_prices_2y;
+    const lineStr = pts.map(p => `${xOfDate(p.date).toFixed(1)},${yPrice(p.close).toFixed(1)}`).join(" ");
+    const areaStr = `${xOfDate(pts[0].date).toFixed(1)},${pBot} ` + lineStr + ` ${xOfDate(pts[pts.length - 1].date).toFixed(1)},${pBot}`;
+    svg.appendChild(el("polygon", { points: areaStr, fill: "rgba(35, 75, 94, 0.11)" }));
+    svg.appendChild(el("polyline", { fill: "none", stroke: "#234b5e", "stroke-width": 2.3, points: lineStr }));
+
+    // Staggered leader-line annotations (carefully positioned to avoid all collisions)
+    const pinLayouts = [
+      { date: "2025-02-28", bx: -10, by: -64, title: "25-02 Infinera 交割", sub: "$4.80 · $2.3B", col: "#5a5244", anchor: "middle" },
+      { date: "2025-04-01", bx: 6, by: -108, title: "25-04 Hotard 任 CEO", sub: "$5.34 · 原 Intel AI", col: "#5a5244", anchor: "middle" },
+      { date: "2025-08-01", bx: 0, by: -44, title: "25-08 谷底 $4.05", sub: "交割 5M 仍下行", col: "#9e2a2b", anchor: "middle" },
+      { date: "2025-10-28", bx: -14, by: -68, title: "25-10 光网+19% & NV $1B", sub: "$7.77 · 资产 AI 重估", col: "#9a5b13", anchor: "end" },
+      { date: "2026-04-23", bx: 18, by: 36, title: "26-04 Q1 质量拐点", sub: "$10.33 · GM+320bps", col: "#1f6b48", anchor: "start" },
+      { date: "2026-06-02", bx: 18, by: 4, title: "26-06 峰值 $16.85", sub: "AI+105% / €2.8B 订单", col: "#8b3a2b", anchor: "start" },
+      { date: "2026-10-22", bx: 30, by: -68, title: "26-10 Q3 AI+123%", sub: "$7.88 (12-04 收 $7.94)", col: "#234b5e", anchor: "middle" },
+    ];
+    const halo = "paint-order:stroke;stroke:#fbf9f3;stroke-width:3.5px;stroke-linejoin:round;";
+    pinLayouts.forEach(p => {
+      const a = nok.annotations.find(x => x.date === p.date) || { close: 0 };
+      const cx = xOfDate(p.date), cy = yPrice(a.close);
+      const tx = cx + p.bx, ty = cy + p.by;
+      svg.appendChild(el("line", { x1: cx, y1: cy, x2: tx, y2: ty + (p.by < 0 ? 4 : -10), stroke: p.col, "stroke-width": 1.1, "stroke-dasharray": "2,2" }));
+      svg.appendChild(el("circle", { cx, cy, r: 4.3, fill: p.col, stroke: "#fbf9f3", "stroke-width": 1.4 }));
+      svg.appendChild(el("text", { x: tx, y: ty, "font-size": 10.2, "font-weight": 600, fill: p.col, "text-anchor": p.anchor, style: halo }, p.title));
+      svg.appendChild(el("text", { x: tx, y: ty + 13, "font-size": 9.8, fill: "#4d5651", "text-anchor": p.anchor, style: halo }, p.sub));
+    });
+
+    // Lower Panel: Quarterly Comparable GM% + IFRS GM% + AI & Cloud YoY annotations
+    svg.appendChild(el("text", { x: L, y: qTop - 14, "font-size": 12, "font-weight": 600, fill: "#26231e" }, "季度可比毛利率（实线，Nokia IR）与 IFRS 毛利率（虚线，ROIC）· AI & Cloud 营收增速对照"));
+    const qs = nok.quarters;
+    const gmMin = 38, gmMax = 50;
+    const yGm = (v) => qBot - ((v - gmMin) / (gmMax - gmMin)) * (qBot - qTop);
+    [40, 44, 48].forEach(g => {
+      const y = yGm(g);
+      svg.appendChild(el("line", { x1: L, y1: y, x2: R, y2: y, stroke: "#e4dccb", "stroke-dasharray": "3,3" }));
+      svg.appendChild(el("text", { x: L - 8, y: y + 4, "font-size": 10.5, fill: "#6e6658", "text-anchor": "end" }, g + "%"));
+    });
+    svg.appendChild(el("line", { x1: L, y1: qBot, x2: R, y2: qBot, stroke: "#b8ad99" }));
+
+    // Draw Q1 26 highlight band aligned cleanly with quarterly x positions
+    const qStep = (R - L) / qs.length;
+    const xQ = (i) => L + qStep * (i + 0.5);
+    svg.appendChild(el("rect", { x: xQ(4) - qStep * 0.42, y: qTop, width: qStep * 0.84, height: qBot - qTop, rx: 3, fill: "rgba(31,107,72,0.10)", stroke: "#1f6b48", "stroke-dasharray": "3,2" }));
+
+    svg.appendChild(el("polyline", {
+      fill: "none", stroke: "#8b3a2b", "stroke-width": 2.3,
+      points: qs.map((q, i) => `${xQ(i).toFixed(1)},${yGm(q.comp_gm_pct).toFixed(1)}`).join(" ")
+    }));
+    svg.appendChild(el("polyline", {
+      fill: "none", stroke: "#234b5e", "stroke-width": 1.8, "stroke-dasharray": "4,3",
+      points: qs.map((q, i) => `${xQ(i).toFixed(1)},${yGm(q.ifrs_gm_pct).toFixed(1)}`).join(" ")
+    }));
+
+    qs.forEach((q, i) => {
+      const cx = xQ(i);
+      const yC = yGm(q.comp_gm_pct);
+      const yI = yGm(q.ifrs_gm_pct);
+      svg.appendChild(el("circle", { cx, cy: yC, r: 4, fill: "#8b3a2b", stroke: "#fbf9f3", "stroke-width": 1.3 }));
+      svg.appendChild(el("text", { x: cx, y: yC - 8, "font-size": 10.2, "font-weight": 600, fill: "#8b3a2b", "text-anchor": "middle", style: halo }, q.comp_gm_pct.toFixed(1) + "%"));
+      svg.appendChild(el("circle", { cx, cy: yI, r: 3.3, fill: "#234b5e", stroke: "#fbf9f3", "stroke-width": 1.2 }));
+      if (q.ai_cloud_yoy_pct) {
+        svg.appendChild(el("text", { x: cx, y: qBot - 8, "font-size": 10, "font-weight": 600, fill: "#1f6b48", "text-anchor": "middle", style: halo }, `AI +${q.ai_cloud_yoy_pct}%`));
+      } else if (q.optical_yoy_pct) {
+        svg.appendChild(el("text", { x: cx, y: qBot - 8, "font-size": 9.8, fill: "#9a5b13", "text-anchor": "middle", style: halo }, `Optical +${q.optical_yoy_pct}%`));
+      } else if (q.ni_cc_yoy_pct) {
+        svg.appendChild(el("text", { x: cx, y: qBot - 8, "font-size": 9.8, fill: "#6e6658", "text-anchor": "middle", style: halo }, `NI +${q.ni_cc_yoy_pct}%`));
+      }
+      svg.appendChild(el("text", { x: cx, y: qBot + 16, "font-size": 11, "font-weight": 600, fill: "#26231e", "text-anchor": "middle" }, q.q));
+      svg.appendChild(el("text", { x: cx, y: qBot + 31, "font-size": 9.5, fill: "#6e6658", "text-anchor": "middle" }, `€${q.rev_b.toFixed(2)}B`));
+    });
+
+    // Hover crosshair for NOK price curve
+    const guide = el("line", { x1: 0, y1: pTop, x2: 0, y2: pBot, stroke: "#8b3a2b", "stroke-width": 1, "stroke-dasharray": "3,3", visibility: "hidden" });
+    const dot = el("circle", { cx: 0, cy: 0, r: 4.5, fill: "#8b3a2b", stroke: "#fff", "stroke-width": 1.5, visibility: "hidden" });
+    svg.appendChild(guide);
+    svg.appendChild(dot);
+
+    svg.addEventListener("mousemove", ev => {
+      const rect = svg.getBoundingClientRect();
+      const sx = ((ev.clientX - rect.left) / rect.width) * W;
+      let best = null, bestDist = 1e9;
+      for (const pt of pts) {
+        const dist = Math.abs(xOfDate(pt.date) - sx);
+        if (dist < bestDist) { bestDist = dist; best = pt; }
+      }
+      if (!best || bestDist > 34) {
+        guide.setAttribute("visibility", "hidden");
+        dot.setAttribute("visibility", "hidden");
+        tip.style.display = "none";
+        return;
+      }
+      const bx = xOfDate(best.date), by = yPrice(best.close);
+      guide.setAttribute("x1", bx); guide.setAttribute("x2", bx); guide.setAttribute("visibility", "visible");
+      dot.setAttribute("cx", bx); dot.setAttribute("cy", by); dot.setAttribute("visibility", "visible");
+      const evPin = nok.annotations.find(a => a.date === best.date);
+      const evTxt = evPin ? `<br/><span style="color:#f4d092">${evPin.title}</span>` : "";
+      tip.innerHTML = `${best.date} · NOK $${best.close.toFixed(2)}${evTxt}`;
+      tip.style.display = "block";
+      tip.style.left = Math.min(rect.width - 210, Math.max(10, ev.clientX - rect.left + 12)) + "px";
+      tip.style.top = Math.max(8, ev.clientY - rect.top - 48) + "px";
+    });
+    svg.addEventListener("mouseleave", () => {
+      guide.setAttribute("visibility", "hidden");
+      dot.setAttribute("visibility", "hidden");
+      tip.style.display = "none";
+    });
+  })();
+})();
+</script>
+</body>
+</html>

@@ -4,14 +4,15 @@
 
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 核心定位与说明：• 日本工业自动化公司，覆盖工厂与边缘计算。 • 文章披露收购OnLogic补边缘算力。 • 全球入口本机Akamai拒绝，人工入口待复核。
+- 📊 深度研究报告（Tearsheet）：[OMRON (6645.T) · 工业电脑 (IPC) 落地、\$675M 收购 OnLogic 与 NOK AI 转型对标](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/omron/refs/index.html)
 - 关联账号与官方入口：
   - 机构官网（OMRON）：[机构／作者主页](https://www.omron.com/global/en/) · 登记对象 `digest-publisher-2c0cf51569d8e48508b16a30` — • 日本工业自动化公司，覆盖工厂与边缘计算。 • 文章披露收购OnLogic补边缘算力。 • 全球入口本机Akamai拒绝，人工入口待复核。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
-- 成立与总部：1933 年 5 月 10 日由立石一真（Kazuma Tateisi）创立于日本（前身立石电机制作所），现为跨国工业自动化与电子控制集团，总部位于日本京都市，东京证券交易所上市（TYO: 6645），现任社长兼 CEO 为辻永顺太（[官网](https://www.omron.com/global/en/)）。
-- 核心业务：涵盖工业自动化（PLC 控制器、传感、伺服运动、机器视觉与工业机器人）、健康医疗设备、社会系统及电子元器件，业务覆盖全球 130 余个国家和地区。
-- 边缘 AI 并购：2026 年 10 月 13 日签署约 \$675M 全现金协议，拟收购美国按需定制工业计算机厂商 OnLogic（及母公司 Interlogic），预计 2027 年 1 月完成监管交割，交割后 OnLogic 保留佛蒙特州总部与独立运营以补齐工厂边缘 AI 算力节点（[OMRON 公告](https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic)）。
+- 成立与上市主体：1933 年 5 月 10 日由立石一真创立于日本京都，东京证券交易所 Prime 市场上市（TYO: 6645，ISIN: JP3197800000，ADR: OMRNY），现任社长兼 CEO 为辻永顺太（Junta Tsujinaga）；截至 2026-12-07 收盘价 ¥4,948，总市值约 ¥9,729 亿（约 63 亿美元）。
+- 四大核心业务：工业自动化（IAB：PLC 控制器 NX/NJ、Sysmac 平台、工业 PC NY5/NYB/NYP、FH/FHV7 机器视觉、LD/HD/MD 自主移动机器人 AMR，FY2025 外部营收 ¥4,095 亿、营业利润 ¥428 亿，H1 FY2026 受益生成式 AI 与半导体设备投资同比高增 36.2% 至 ¥2,602 亿）；健康医疗（HCB：血压计/雾化器，FY2025 ¥1,453 亿）；社会系统（SSB：储能逆变器与站务交通，FY2025 ¥1,443 亿）；数据解决方案（DSB：含并表子公司 JMDC，FY2025 ¥512 亿）。原电子元器件分部 DMB（FY2024 营收 ¥1,054 亿）于 FY2025 划归终止经营并推进分拆转让。
+- 边缘 AI 并购与战略转向：继 2024 年启动 NEXT 2025 结构改革（全球裁员约 2,000 人并压降固定成本）后，2026 年 10 月 13 日签署 \$675M（约 1,046 亿日元）全现金反三角合并协议，收购美国 BTO 坚固型工业计算机制造商 OnLogic 及其母公司 Interlogic，预计 2027 年 1 月交割；旨在补齐高算力边缘 GPU/NPU 节点与北美直销客户接口。
 <!-- curated-profile:end -->
 
 ## 1. 关联实体网络（Verified Entity Ontology）
