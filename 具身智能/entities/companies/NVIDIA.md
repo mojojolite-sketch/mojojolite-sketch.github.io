@@ -3,13 +3,13 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 NVIDIA 开源评测工具链统一机构入口 Linxi Jim Fan、Ajay Mandlekar、Yunfan Jiang、Justin Tran 所属研究机构 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
+- 核心定位与说明：NVIDIA 官方站点 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 NVIDIA 开源评测工具链统一机构入口 Linxi Jim Fan、Ajay Mandlekar、Yunfan Jiang、Justin Tran 所属研究机构 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
 - 关联账号与官方入口：
   - GitHub（NVIDIA）：[账号主页](https://github.com/NVIDIA) · 登记对象 `digest-publisher-65ef5c23b84176ec543431db` — NVIDIA 开源评测工具链统一机构入口
   - Hugging Face（NVIDIA）：[账号主页](https://huggingface.co/nvidia) · 登记对象 `digest-publisher-33b65f9e9c613e549accf638` — 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集
   - Official Research（NVIDIA）：[机构／作者主页](https://www.nvidia.com/en-us/research/) · 登记对象 `digest-publisher-06bf3aa080c58962a981a138` — Linxi Jim Fan、Ajay Mandlekar、Yunfan Jiang、Justin Tran 所属研究机构
   - Official Robotics Blog（NVIDIA）：[机构／作者主页](https://blogs.nvidia.com/blog/category/robotics/) · 登记对象 `digest-publisher-b580468712a3eaca824463c8` — NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
-  - 机构官网（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
+  - 机构官网（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0` — NVIDIA 官方站点
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）

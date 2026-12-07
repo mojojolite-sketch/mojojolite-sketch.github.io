@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观 | 宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露 | 4 | 有来源缺口 | [查看导读](%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md) |
 | 2026-12-06 | 福特把汽车工业带进太空，Rocket Lab的真正优势浮出水面 | Rocket Lab Q3 2026 Form 10-Q (SEC EDGAR) · Ford & Revolution Space (2026-11-23) | 3 | 有来源缺口 | [查看导读](%E7%A6%8F%E7%89%B9%E6%8A%8A%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E5%B8%A6%E8%BF%9B%E5%A4%AA%E7%A9%BA%EF%BC%8CRocket%20Lab%E7%9A%84%E7%9C%9F%E6%AD%A3%E4%BC%98%E5%8A%BF%E6%B5%AE%E5%87%BA%E6%B0%B4%E9%9D%A2.md) |
 | 2026-12-04 | 俄亥俄州 AIDC 建设与表后燃气电站深度研究 | WNT Energy Research (Tony Hwong) · 加村Energy这些事 | 7 | 有来源缺口 | [查看导读](%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md) |
 | 2026-12-03 | Bernstein：China AI: DeepSeek + Huawei - Is there a… | Bernstein (Societe Generale Group) · China Semiconductors (2026-12-03 PDF) | 8 | 有来源缺口 | [查看导读](Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md) |

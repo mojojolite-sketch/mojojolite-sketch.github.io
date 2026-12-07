@@ -985,6 +985,7 @@
       '宏观与金融': '宏观',
       'AI医药': '医药',
       'Longevity': '长寿',
+      'BookList': '书单',
       '视频与传感器分析': '传感',
     };
     return map[sec] || truncStr(sec, 3);

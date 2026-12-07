@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 核心定位与说明：NVIDIA 官方站点
 - 关联账号与官方入口：
-  - 机构官网（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
+  - 机构官网（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0` — NVIDIA 官方站点
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）
@@ -86,6 +86,20 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)
+
+2026-12-06 · 来源：宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md) · [微信原件](../../../../raw/96b7981afa55b401984e945f8e69b33d30a912446d29a686f58cced959322797) · 固定版本 `digest-material-96b7981afa55b401984e945f8e69b33d30a912446d29a686f58cced959322797@1`
+
+> 以及服务器组装制造出口的猛增，带动今年台湾人均GDP一定会突破四万美元，甚至可能达到四万五千美元。 根据台湾行政院主计总处公布的数据，台湾今年前三季度累计经济增速高达约 14.38%，全年预计增速13.28%, 创下1979年以来增速最快纪录，上一次台湾达到这么高增速是1978年，全年经济增速13.56%。
+
+> 以最为核心的台积电的营收为例，2019年是346.3亿美元，2025年是1224.2亿美元，而今年全年营收更是预计会突破1700亿美元。 台积电为台湾创造了多少GDP？
+
+关联一手材料：
+
+- NVIDIA 2025 财年可持续发展报告（简体中文版）（NVIDIA）· [原站](https://images.nvidia.cn/aem-dam/zh_cn/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2025-zhCN.pdf) · [本地原件](../../../../raw/b8ad05ab8114208fd5fbe3c9973ceeb68c676296c09c9716c37ffcded4427105) · 版本 `digest-material-b8ad05ab8114208fd5fbe3c9973ceeb68c676296c09c9716c37ffcded4427105@1`
+
 ### [Bernstein：China AI: DeepSeek + Huawei - Is there any CUDA moat left?](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)
 
 2026-12-03 · 来源：Bernstein (Societe Generale Group) · China Semiconductors (2026-12-03 PDF) · 状态：有来源缺口
@@ -118,6 +132,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：IDC 2025-12-05 亚太 IC 设计报告（prAP53970525）原站链接返回 HTTP 403（反爬阻断），其「2025 年大陆 IC 设计营收超台湾、2026 亚太占比 45% vs 40%、年增 11%」核心结论已通过 Taipei Times / DigiTimes 同期新闻报道交叉核验。 [线索](https://my.idc.com/getdoc.jsp?containerId=prAP53970525)（关联：[《静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观》](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)）
+- `unavailable`：TSMC 投资者关系季度业绩页（investor.tsmc.com/english/quarterly-results/2026/q3）对自动抓站返回 HTTP 403，其 2025Q4–2026Q3 毛利率（62.33%/66.25%/67.72%/66.41%）已通过 SEC 披露与 MacroMicro 财报数据交叉核验。 [线索](https://investor.tsmc.com/english/quarterly-results/2026/q3)（关联：[《静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观》](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)）
+- `not_disclosed`：华为昇腾、阿里平头哥 PPU、百度昆仑芯、深圳昇维旭、福建晋华及国内浸润式 DUV/EUV 光刻机产线量产进度均未单独披露官方审计财务数据或量产良率报表，原文中 2026 年大陆 AI 算力芯片超 1,000 亿元、长鑫与长存合计超 5,000 亿元及 2030–2031 年 EUV 决战均属作者产业推演口径。（关联：[《静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观》](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)）
 - `not_disclosed`：Bernstein 未公开渠道调研底稿：中国区 HBM3E 采购 5 倍溢价（69 美元/GB vs 全球合约价 14 美元/GB）与中国区 NVIDIA GB200 NVL72 机柜 3 倍溢价（约 1,172 万–1,200 万美元/机柜 vs 无溢价 391 万美元/机柜）的具体报价样本、分销加价结构与采样时间区间未在研报内披露。 [线索](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03)（关联：[《Bernstein：China AI: DeepSeek + Huawei - Is there any CUDA moat left?》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)）
 - `unavailable`：Bernstein 付费模型与估值底表：Exhibit 1 中每 GW 资本开支（华为 296.6 亿美元 vs NVIDIA 1,155.4 亿美元）与单卡小时总成本（2.24 vs 7.90 美元/时）的折旧年限及机房电力拆解底表、Exhibit 2 敏感性矩阵底层模型及 Page 6 7 家中国半导体公司完整盈利预测模型仅限机构付费订阅客户获取。 [线索](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03)（关联：[《Bernstein：China AI: DeepSeek + Huawei - Is there any CUDA moat left?》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)）
 - `pending_verification`：DeepSeek 1H27 训练端实测兑现：DeepSeek 采用华为 8,192 颗 Ascend 950DT 组成 UB-Mesh SuperPoD 开展大模型训练（研报称较 VR300 NVL72 强 6.8 倍，华为官方口径为较 NVL144 强 6.7 倍）尚未公布独立训练吞吐与收敛报告，待 2027 年上半年 DeepSeek 下一代模型发布核验。 [线索](https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech)（关联：[《Bernstein：China AI: DeepSeek + Huawei - Is there any CUDA moat left?》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)）
@@ -126,5 +143,6 @@
 - `not_disclosed`：NuvaCore 首款芯片目前处于早期设计阶段（very early in chip design phase），官方未披露具体晶圆代工厂（Foundry）、制程节点、WarpCore 微架构实物/仿真基准测试（SPEC CPU / Geekbench）、最终指令集授权细节、计算芯粒与整颗处理器 SKU 的交付取舍及流片（tape-out）时间表。（关联：[《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)）
 - `not_disclosed`：本次逾 2 亿美元 A 轮融资（Coatue 领投、Arm 拟战略参投、目标估值超 22 亿美元）尚处于敲定交割阶段，Arm 的具体出资额、与 NuvaCore 的技术合作条款以及是否存在任何具名云厂商采购承诺均未公开披露。（关联：[《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)）
 
+- [《静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观》](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)：已穿透核验 TrendForce 2026Q2 晶圆代工与 2025 Fabless IC 设计官方新闻稿、NVIDIA 2025 财年可持续发展报告中文版 PDF，并交叉核对 TSMC 2025Q4–2026Q3 财报毛利率、A/H 股与台股存储及 AI 芯片公司 2026 年季报、晶合集成股权变动及本库 Bernstein 2026-12-03 导读；IDC 报告 prAP53970525 原链接返回 403 及 TSMC 官网受反爬阻断已显式登记 gaps，原文全文按用户批注完整保留于导读末尾。
 - [《Bernstein：China AI: DeepSeek + Huawei - Is there any CUDA moat left?》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)：已完成 Bernstein 2026-12-03 研报全文 6 页完整转录核验（保留 Exhibit 1–4 全部指标与 Page 6 中国半导体 8 家/10 行标的估值表），并穿透抓取 DeepSeek DeepInfer 官方开源仓库（README 与部署 Q&A 文档）、TileLang 官方仓库、华为 Connect 2025 徐直军演讲与 Atlas 950 SuperPoD 官方规格页、以及 NVIDIA GB200 NVL72 / Vera Rubin NVL72 官方产品页进行交叉核验；针对未公开的 5x HBM / 3x GB200 渠道底稿、付费估值模型与待兑现的 1H27 8,192 卡训练里程碑显式登记缺口，并锚定 12 个核心实体及工程 stack\_claims。
 - [《前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)：已穿透 NuvaCore 官方系列公告与管理层页面、Sequoia Capital 合伙人 Konstantine Buhler 投资专栏、TechCrunch 专访及 Apple Podcasts 平台上的 Bloomberg Tech / Power On 节目元数据（Mark Gurman 专访 Gerard Williams III），并交叉比对本工作台既有 Qualcomm / Nuvia（\$1.4B 收购及 Oryon CPU）实体档案。Bloomberg 音频完整逐字稿与付费全文暂无法直读，NuvaCore 芯片制程、代工方、指令集细节、跑分实测及流片时间表等未披露字段已按 unavailable / not\_disclosed 诚实记录。

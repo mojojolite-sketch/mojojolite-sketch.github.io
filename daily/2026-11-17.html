@@ -21,7 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261127b" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/annotate.css?v=20261207b" />
+  <script defer src="../assets/annotate.js?v=20261207b"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -204,6 +206,39 @@
     .rec-score { font-family: var(--font-mono); font-size: 14.5px; color: var(--accent); }
     .rec-act { font-size: 12.5px; color: var(--ink-blue); margin-top: 3px; }
     .rec-accent { font-size: 12.5px; color: var(--accent); margin-top: 3px; }
+    .bw-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      padding: 12px 16px;
+      margin: -4px 0 14px;
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+    }
+    .bw-stat {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .bw-stat-lbl {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .bw-stat-val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .bw-table { table-layout: auto; width: 100%; }
+    .col-bw-date { min-width: 102px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+    .col-bw-subj { min-width: 180px; width: 24%; }
+    .col-bw-cap { min-width: 145px; width: 18%; font-size: 13px; }
+    .col-bw-mech { min-width: 240px; width: 38%; font-size: 13.5px; line-height: 1.55; }
+    .col-bw-src { min-width: 112px; font-size: 13px; white-space: nowrap; }
+    .col-bw-src a { color: var(--ink-blue); }
+    .bw-co { font-size: 14.5px; color: var(--ink); }
+    .bw-status { color: var(--accent); }
     .muted { color: var(--muted); }
     @media (max-width: 960px) {
       .signal-spread { grid-template-columns: minmax(0, 1fr); gap: 16px; }
@@ -222,18 +257,20 @@
         align-items: center;
       }
       .signal-media .living-frame { height: 210px; }
-      .rec-table, .rec-table tbody, .rec-table tr, .rec-table td {
+      .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
+      .bw-table, .bw-table tbody, .bw-table tr, .bw-table td {
         display: block;
         width: 100%;
         min-width: 0;
         white-space: normal;
       }
-      .rec-table thead { display: none; }
-      .rec-table tr {
+      .rec-table thead, .bw-table thead { display: none; }
+      .rec-table tr, .bw-table tr {
         padding: 10px 0;
         border-bottom: 1px solid var(--rule);
       }
-      .rec-table th, .rec-table td {
+      .rec-table th, .rec-table td,
+      .bw-table th, .bw-table td {
         min-width: 0;
         width: 100%;
         white-space: normal;
@@ -269,6 +306,7 @@
           <a href="#signals">当日更新 (18)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
+          <a href="#bubble-watch">泡沫追踪 (0)</a>
           <a href="../研究工具与信源/信源库.md">信源库</a>
         </nav>
       </div>
@@ -282,20 +320,22 @@
       <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (18)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (7)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (4)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (3)</button></div>
       <div class="signal-list" id="daily-signal-list">
         
-                <article class="signal-item is-ledger" data-sector="具身智能">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">具身智能</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2610.28480" target="_blank" rel="noopener">BAIR ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2610.28480" target="_blank" rel="noopener">BAIR ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md">SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍</a></h3>
                       <p class="signal-takeaway">BAIR（Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等）提出基于单个可微世界模型的人形机器人全身动作跟踪框架 SuperMimic：通过对短时域想象轨迹进行时间反向传播（BPTT）获取解析梯度，仅在 1 张 GPU 上训练 3 小时即可超越需 128 张 GPU 训练 7 天的 SOTA 无模型 PPO 基线（GPU 小时算力消耗减少超 1,000 倍）…</p>
                       <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2610.28480" target="_blank" rel="noopener" class="sig-act-ext">原件 (BAIR) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_86303046_fig1.png" alt="SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍" width="825" height="384" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -318,20 +358,22 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="具身智能">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">03</span>
-                        <span class="signal-sec">具身智能</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md" target="_blank" rel="noopener">Machenta · 技术工程复核 ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md" target="_blank" rel="noopener">Machenta · 技术工程复核 ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md">Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%</a></h3>
                       <p class="signal-takeaway">复核 Machenta Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务时仅需人类提供 1 次真实示范，通过上下文学习直接输出闭环动作而无需微调或权重更新；在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）、螺丝刀递交 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩…</p>
                       <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md" target="_blank" rel="noopener" class="sig-act-ext">原件 (Machenta · 技术工程复核) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db6f49d0_fig1.png" alt="Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%" width="825" height="334" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -801,6 +843,21 @@
       <p class="rec-caption">低信噪比降级观察：海伦子Hellen · YouTube频道（30d 采纳 0 / 忽略 39，SNR 0.02）</p>
     </section>
 
+    <section class="panel" id="bubble-watch">
+      <div class="ed-sec-head">
+        <h2><span class="sec-no">04</span>泡沫消散追踪</h2>
+        <span class="sec-aside">0 家/30天 · 累计 0 家</span>
+      </div>
+      <p class="rec-caption">追踪高估值或明星 AI 公司倒闭、清算与折价退场案例，量化周期冷却速率与资本消耗轨迹。</p>
+      <div class="bw-metrics" aria-label="泡沫消散滚动指标"><div class="bw-stat"><span class="bw-stat-lbl">近 30 天</span><span class="bw-stat-val">0 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">近 90 天</span><span class="bw-stat-val">0 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计收录</span><span class="bw-stat-val">0 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计融资耗散</span><span class="bw-stat-val">$0</span></div></div>
+      <div class="table-wrap">
+        <table class="bw-table">
+          <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
+          <tbody><tr><td colspan="5" class="muted">暂无已登记 AI 高估值倒闭/清算案例</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
     <footer class="folio-foot">
       <div class="folio-foot-left">
         <span class="folio-page-corner">11.17</span>
@@ -836,7 +893,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:4": {"title": "帝国理工学院分拆公司 Machenta 宣布 4,000 万美元种子轮融资，研发即时机器人学习 VDA 基础模型", "sector": "具身智能", "source": "Imperial College London · Machenta", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%B8%9D%E5%9B%BD%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%88%86%E6%8B%86%E5%85%AC%E5%8F%B8%20Machenta%20%E5%AE%A3%E5%B8%83%204%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E7%A0%94%E5%8F%91%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_cf5d66e2_matrix.svg", "isDark": false, "w": 960, "h": 494}]}, "d:12": {"title": "Investing in Tutor Intelligence", "sector": "具身智能", "source": "Raghu Raghuram", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20Tutor%20Intelligence.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_6ec02d03_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:15": {"title": "GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains", "sector": "AI应用与开发工具", "source": "SemiAnalysis", "date": "2026-11-17", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=GDPx_%20Measuring%20Frontier%20Model%20Capabilities%20Across%20the%20Most%20Valuable%20Domains.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/gdpx_v1_models_cost_pareto.svg", "isDark": false, "w": 960, "h": 634}]}, "d:18": {"title": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations", "sector": "具身智能", "source": "CMU (Liu, Tao, Pathak, Salakhutdinov)", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_f17a7d85_fig1.png", "isDark": false, "w": 1041, "h": 549}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_f17a7d85_fig2.png", "isDark": false, "w": 1041, "h": 432}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"d:1": {"title": "SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍", "sector": "具身智能", "source": "BAIR", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_86303046_fig1.png", "isDark": false, "w": 825, "h": 384}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_86303046_fig2.png", "isDark": false, "w": 825, "h": 405}]}, "d:3": {"title": "Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%", "sector": "具身智能", "source": "Machenta · 技术工程复核", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db6f49d0_fig1.png", "isDark": false, "w": 825, "h": 334}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db6f49d0_fig2.png", "isDark": false, "w": 898, "h": 414}]}, "d:4": {"title": "帝国理工学院分拆公司 Machenta 宣布 4,000 万美元种子轮融资，研发即时机器人学习 VDA 基础模型", "sector": "具身智能", "source": "Imperial College London · Machenta", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%B8%9D%E5%9B%BD%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%88%86%E6%8B%86%E5%85%AC%E5%8F%B8%20Machenta%20%E5%AE%A3%E5%B8%83%204%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E7%A0%94%E5%8F%91%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_cf5d66e2_matrix.svg", "isDark": false, "w": 960, "h": 494}]}, "d:12": {"title": "Investing in Tutor Intelligence", "sector": "具身智能", "source": "Raghu Raghuram", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20Tutor%20Intelligence.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_6ec02d03_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:15": {"title": "GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains", "sector": "AI应用与开发工具", "source": "SemiAnalysis", "date": "2026-11-17", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=GDPx_%20Measuring%20Frontier%20Model%20Capabilities%20Across%20the%20Most%20Valuable%20Domains.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/gdpx_v1_models_cost_pareto.svg", "isDark": false, "w": 960, "h": 634}]}, "d:18": {"title": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations", "sector": "具身智能", "source": "CMU (Liu, Tao, Pathak, Salakhutdinov)", "date": "2026-11-17", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_f17a7d85_fig1.png", "isDark": false, "w": 1041, "h": 549}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_f17a7d85_fig2.png", "isDark": false, "w": 1041, "h": 432}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };

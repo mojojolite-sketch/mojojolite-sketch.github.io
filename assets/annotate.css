@@ -1,0 +1,250 @@
+/* Private highlight annotations (annotate.js). Uses leuchtturm-base.css theme variables. */
+mark.rw-annot-hl {
+  background: color-mix(in srgb, var(--highlight, #f6e7a8) 85%, transparent);
+  color: inherit;
+  padding: 0;
+  border-bottom: 1.5px solid color-mix(in srgb, var(--accent, #22543d) 55%, transparent);
+  cursor: pointer;
+}
+mark.rw-annot-hl.is-todo {
+  background: color-mix(in srgb, #e9a07c 32%, transparent);
+  border-bottom-color: #a63a20;
+}
+mark.rw-annot-hl.is-resolved {
+  background: color-mix(in srgb, var(--muted, #5a554c) 14%, transparent);
+  border-bottom-style: dashed;
+}
+
+.rw-annot-rail {
+  position: absolute;
+  top: 0;
+  width: 236px;
+  height: 0;
+  z-index: 5;
+  font-family: var(--font-sans, -apple-system, sans-serif);
+}
+.rw-annot-rail.is-margin { left: calc(100% + 22px); }
+.rw-annot-rail.is-inset { right: 4px; }
+
+.rw-annot-sticker {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--rule-strong, #d8d0c0);
+  border-left: 3px solid var(--accent, #22543d);
+  box-shadow: 0 2px 8px rgba(30, 30, 20, 0.08);
+  padding: 8px 10px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-body, #2e322f);
+  transition: box-shadow 120ms ease;
+}
+.rw-annot-rail.is-inset .rw-annot-sticker:not(.is-collapsed) {
+  left: auto;
+  right: 0;
+  box-shadow: 0 6px 22px rgba(30, 30, 20, 0.18);
+  z-index: 6;
+}
+.rw-annot-sticker.is-todo { border-left-color: #a63a20; }
+.rw-annot-sticker.is-resolved { opacity: 0.72; border-left-color: var(--muted, #5a554c); }
+.rw-annot-sticker.is-focus { box-shadow: 0 0 0 2px var(--accent-border, #98bfa8), 0 4px 14px rgba(30, 30, 20, 0.14); }
+.rw-annot-sticker.is-collapsed {
+  width: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.rw-annot-rail.is-inset .rw-annot-sticker.is-collapsed { left: auto; right: 0; }
+.rw-annot-sticker .rw-annot-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--accent-border, #98bfa8);
+  background: var(--accent-soft, #f2f7f4);
+  color: var(--accent, #22543d);
+  font-size: 11px;
+  line-height: 20px;
+  text-align: center;
+  padding: 0;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(30, 30, 20, 0.12);
+}
+.rw-annot-sticker.is-todo .rw-annot-dot { color: #a63a20; border-color: #df9e8c; background: #fdf4f1; }
+.rw-annot-sticker-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  color: var(--muted, #5a554c);
+  margin-bottom: 4px;
+}
+.rw-annot-sticker-head .rw-annot-time { margin-left: auto; }
+.rw-annot-tag { color: var(--accent, #22543d); }
+.rw-annot-sticker.is-todo .rw-annot-tag { color: #a63a20; }
+.rw-annot-note { white-space: pre-wrap; word-break: break-word; }
+.rw-annot-response {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--rule, #e4ddd0);
+  color: var(--ink-blue, #2b4c6f);
+  white-space: pre-wrap;
+}
+.rw-annot-actions { display: flex; gap: 10px; margin-top: 6px; }
+.rw-annot-sticker button,
+.rw-annot-toolbar button,
+.rw-annot-editor button,
+.rw-annot-settings button {
+  font: inherit;
+  font-size: 12px;
+  color: var(--ink-blue, #2b4c6f);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.rw-annot-sticker button:hover,
+.rw-annot-toolbar button:hover,
+.rw-annot-editor button:hover { color: var(--accent, #22543d); }
+
+.rw-annot-bubble {
+  position: fixed;
+  z-index: 2147483000;
+  display: none;
+  font: 12.5px var(--font-sans, -apple-system, sans-serif);
+  color: var(--paper, #faf7f0);
+  background: var(--ink, #1f2421);
+  border: 0;
+  padding: 5px 12px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+.rw-annot-editor {
+  position: fixed;
+  z-index: 2147483001;
+  display: none;
+  width: 320px;
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--rule-strong, #d8d0c0);
+  box-shadow: 0 8px 28px rgba(30, 30, 20, 0.2);
+  padding: 10px 12px;
+  font: 13px var(--font-sans, -apple-system, sans-serif);
+  color: var(--ink, #1f2421);
+}
+.rw-annot-quote {
+  font-size: 12px;
+  color: var(--muted, #5a554c);
+  border-left: 2px solid var(--rule-strong, #d8d0c0);
+  padding-left: 8px;
+  margin-bottom: 8px;
+  max-height: 4.6em;
+  overflow: hidden;
+}
+.rw-annot-editor textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  background: var(--paper-alt, #fff);
+  border: 1px solid var(--rule, #e4ddd0);
+  padding: 6px 8px;
+  resize: vertical;
+}
+.rw-annot-editor-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  gap: 10px;
+}
+.rw-annot-editor-row > span { display: inline-flex; gap: 12px; align-items: center; }
+.rw-annot-tags button { border: 1px solid var(--rule, #e4ddd0) !important; padding: 2px 8px !important; }
+.rw-annot-tags button.is-active { border-color: var(--accent, #22543d) !important; color: var(--accent, #22543d); }
+.rw-annot-tags button[data-tag="todo"].is-active { border-color: #a63a20 !important; color: #a63a20; }
+.rw-annot-editor .is-primary,
+.rw-annot-settings .is-primary {
+  color: var(--paper, #faf7f0);
+  background: var(--accent, #22543d);
+  padding: 3px 12px;
+}
+
+.rw-annot-toolbar {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2147482999;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px;
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--rule-strong, #d8d0c0);
+  box-shadow: 0 3px 12px rgba(30, 30, 20, 0.12);
+  font: 12px var(--font-mono, monospace);
+  color: var(--ink, #1f2421);
+}
+.rw-annot-status { color: var(--muted, #5a554c); }
+.rw-annot-status::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 5px;
+  background: var(--muted, #5a554c);
+  vertical-align: 1px;
+}
+.rw-annot-status.is-synced::before { background: #2f7a4f; }
+.rw-annot-status.is-syncing::before { background: #c69214; }
+.rw-annot-status.is-offline::before,
+.rw-annot-status.is-conflict::before { background: #a63a20; }
+.rw-annot-toolbar .is-warn { color: #a63a20; }
+
+.rw-annot-settings {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483002;
+  background: rgba(20, 20, 15, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rw-annot-settings-card {
+  width: 400px;
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--rule-strong, #d8d0c0);
+  padding: 16px 18px;
+  font: 13px var(--font-sans, -apple-system, sans-serif);
+  color: var(--ink, #1f2421);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.rw-annot-settings-card h3 { margin: 0 0 4px; font-size: 15px; }
+.rw-annot-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted, #5a554c); }
+.rw-annot-field input {
+  font: 13px var(--font-mono, monospace);
+  color: var(--ink, #1f2421);
+  background: var(--paper-alt, #fff);
+  border: 1px solid var(--rule, #e4ddd0);
+  padding: 5px 8px;
+}
+.rw-annot-hint { font-size: 11.5px; color: var(--muted, #5a554c); }
+
+/* Reserve a margin column for stickers in the full-page reader when annotations exist. */
+.reader-page-grid.rw-annot-room {
+  max-width: 1480px;
+  grid-template-columns: 240px minmax(0, 840px);
+  padding-right: 300px;
+}
+
+@media (max-width: 899px), (pointer: coarse) {
+  .rw-annot-rail, .rw-annot-toolbar, .rw-annot-bubble, .rw-annot-editor { display: none !important; }
+}
+@media print {
+  .rw-annot-rail, .rw-annot-toolbar, .rw-annot-bubble, .rw-annot-editor { display: none !important; }
+  mark.rw-annot-hl { background: none; border: 0; }
+}
