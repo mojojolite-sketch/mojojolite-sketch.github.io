@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 刚刚，苏度用9个LLM验证自家S1，缓解了大家的部署焦虑。 | 苏度科技（sudo robotics）官方博客 | 2 | 有来源缺口 | [查看导读](%E5%88%9A%E5%88%9A%EF%BC%8C%E8%8B%8F%E5%BA%A6%E7%94%A89%E4%B8%AALLM%E9%AA%8C%E8%AF%81%E8%87%AA%E5%AE%B6S1%EF%BC%8C%E7%BC%93%E8%A7%A3%E4%BA%86%E5%A4%A7%E5%AE%B6%E7%9A%84%E9%83%A8%E7%BD%B2%E7%84%A6%E8%99%91%E3%80%82.md) |
 | 2026-12-05 | 给机器人算时薪、给skill建工厂，逐际动力又爆非共识了 | LimX Dynamics (LIMX DAY · 张巍 / 官网档案) & Figure AI | 6 | 有来源缺口 | [查看导读](%E7%BB%99%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%AE%97%E6%97%B6%E8%96%AA%E3%80%81%E7%BB%99skill%E5%BB%BA%E5%B7%A5%E5%8E%82%EF%BC%8C%E9%80%90%E9%99%85%E5%8A%A8%E5%8A%9B%E5%8F%88%E7%88%86%E9%9D%9E%E5%85%B1%E8%AF%86%E4%BA%86.md) |
 | 2026-12-04 | 解读｜对话亮源，当代码驱动仿真成为通用导航的新变量 | Light Origins 官方技术报告 · GitHub | 5 | 有来源缺口 | [查看导读](%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md) |
 | 2026-12-03 | 认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布 | Tencent Robotics X · 福田实验室 · 腾讯混元团队（Hy-Embodied-Apexio-1.0 技术报告与开源仓库） | 3 | 有来源缺口 | [查看导读](%E8%AE%A4%E7%9F%A5%E6%88%90%E6%9C%AC%E9%99%8D%E4%BD%8E74%25%EF%BC%8C%E9%95%BF%E7%A8%8B%E4%BB%BB%E5%8A%A1%E6%88%90%E5%8A%9F%E7%8E%87%E8%BE%BE95%25%EF%BC%81%E8%85%BE%E8%AE%AF%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%9C%80%E6%96%B0%E6%88%90%E6%9E%9CApexio-1.0%E5%8F%91%E5%B8%83.md) |

@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 8 | 5 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 27 | 24 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 28 | 25 | 14 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 4 | 2 | 2 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 4 | 2 | 2 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 5 | 5 | 3 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -26,6 +26,7 @@
 | insitro | [Official Website](https://www.insitro.com/publications-press/) | [查看档案](companies/insitro.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
+| Tencent AI for Life Sciences Lab | [GitHub](https://github.com/TencentAI4S) | [查看档案](labs/Tencent%20AI%20for%20Life%20Sciences%20Lab.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -76,6 +77,7 @@
 | Xaira Therapeutics | [公司官网](https://www.xaira.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由David Baker与前基因泰克CSO Marc Tessier-Lavigne于2024年4月联合创立的AI制药旗舰公司，首轮融资超1… | [查看档案](companies/Xaira%20Therapeutics.md) |
 | 晶泰科技 (XtalPi) | [公司官网](https://www.xtalpi.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 晶泰控股（2228.HK），由MIT博士后团队创立的量子物理+AI+机器人自动化湿实验平台公司；2025全年营收8.026亿元人民币（+20… | [查看档案](companies/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%20%28XtalPi%29.md) |
 | 肽为生物 (Peptway) | [公司官网](https://www.peptway.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 杭州肽为生物科技有限公司（Hangzhou Peptway Biotechnology Co., Ltd.），2024年11月25日成立于杭… | [查看档案](companies/%E8%82%BD%E4%B8%BA%E7%94%9F%E7%89%A9%20%28Peptway%29.md) |
+| 腾讯 | [web](https://www.tencent.com/) | [De novo design of high-potency dual-target th…](https://doi.org/10.1038/s41586-026-11338-1) | 1 | 1 | 2 | 腾讯公司官方网站入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 英硅智能 (Insilico Medicine) | [公司官网](https://insilico.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 英硅智能（3696.HK），构建Pharma.AI（PandaOmics + Chemistry42）平台，特发性肺纤维化候选药Rentos… | [查看档案](companies/%E8%8B%B1%E7%A1%85%E6%99%BA%E8%83%BD%20%28Insilico%20Medicine%29.md) |
 
 <a id="funds"></a>
@@ -99,6 +101,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MIT Buchwald Lab | [实验室官网](https://chemistry-buchwald.mit.edu/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学系Stephen L. Buchwald教授实验室，国际有机合成与过渡金属催化交叉偶联领域核心团队，与Pentelute实验… | [查看档案](labs/MIT%20Buchwald%20Lab.md) |
 | MIT Pentelute Lab | [实验室官网](https://pentelutelabmit.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学系Bradley L. Pentelute教授实验室，开创自动快流多肽/蛋白合成（AFPS）与反义PMO寡核苷酸高温流化学合… | [查看档案](labs/MIT%20Pentelute%20Lab.md) |
+| Tencent AI for Life Sciences Lab | [GitHub](https://github.com/TencentAI4S) | [De novo design of high-potency dual-target th…](https://doi.org/10.1038/s41586-026-11338-1) +2 | 1 | 3 | 2 | TencentAI4S GitHub 组织主页 | [查看档案](labs/Tencent%20AI%20for%20Life%20Sciences%20Lab.md) |
 | UW Institute for Protein Design (IPD) | [研究所官网](https://www.ipd.uw.edu/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 华盛顿大学蛋白质设计研究所（UW IPD），由David Baker于2012年创立，全球从头蛋白质与人工酶计算设计核心学术大本营，累计孵化… | [查看档案](labs/UW%20Institute%20for%20Protein%20Design%20%28IPD%29.md) |
 | 浙江大学 / 浙大杭州国际科创中心 | [高校官网](https://www.zju.edu.cn/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 浙江大学化学工程与生物工程学院及浙江大学杭州国际科创中心生物与分子智造研究院，为肽为生物底层DAN连接子专利（CN202410573195.… | [查看档案](labs/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6%20_%20%E6%B5%99%E5%A4%A7%E6%9D%AD%E5%B7%9E%E5%9B%BD%E9%99%85%E7%A7%91%E5%88%9B%E4%B8%AD%E5%BF%83.md) |
 

@@ -16,9 +16,12 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Peter Beck · 任职 / 隶属 · CEO（decision1_verified/verified）
+- ← [Peter Beck](../people/Peter%20Beck.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
+- → Sinclair Interplanetary · 并购 / 接盘 [2020-04-01..至今]（rule_verified/verified）
+- → SolAero Technologies · 并购 / 接盘 [2022-01-01..至今]（rule_verified/verified）
 - ← Adam Spice · 任职 / 隶属 · CFO（decision1_verified/verified）
 - → Motiv Space Systems · 并购 / 接盘 · Rocket Lab Robotics（decision1_verified/verified）
+- → [Mynaric](../companies/Mynaric.md) · 并购 / 接盘 · 激光星间链路 · ~\$155.3M [2026-04-14..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

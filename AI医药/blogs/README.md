@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 不做药的腾讯做出了比司美格鲁肽更强的多肽，为什么值得每一个AIDD从业者反思？ | Nature · Tencent AI for Life Sciences Lab (ORIDTP) | 3 | 有来源缺口 | [查看导读](%E4%B8%8D%E5%81%9A%E8%8D%AF%E7%9A%84%E8%85%BE%E8%AE%AF%E5%81%9A%E5%87%BA%E4%BA%86%E6%AF%94%E5%8F%B8%E7%BE%8E%E6%A0%BC%E9%B2%81%E8%82%BD%E6%9B%B4%E5%BC%BA%E7%9A%84%E5%A4%9A%E8%82%BD%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%80%BC%E5%BE%97%E6%AF%8F%E4%B8%80%E4%B8%AAAIDD%E4%BB%8E%E4%B8%9A%E8%80%85%E5%8F%8D%E6%80%9D%EF%BC%9F.md) |
 | 2026-11-26 | 「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元 | insitro · Deep Phenotype (Daphne Koller) & Nature Communications | 7 | 有来源缺口 | [查看导读](%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md) |
 | 2026-11-23 | Why OpenAI Acquired a Biotech Startup | The a16z Show (a16z Podcast) · OpenAI & Orchestra Bio | 6 | 有来源缺口 | [查看导读](Why%20OpenAI%20Acquired%20a%20Biotech%20Startup.md) |
 | 2026-11-10 | Guardant\|癌症早筛好啊，得做啊 | Guardant Health 26Q3 10-Q & NEJM ECLIPSE | 1 | 已整理 | [查看导读](Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md) |

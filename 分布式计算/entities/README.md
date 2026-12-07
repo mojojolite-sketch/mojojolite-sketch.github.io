@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 37 | 27 | 27 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 86 | 69 | 41 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 38 | 27 | 28 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 91 | 72 | 42 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 10 | 14 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 17 | 16 | 11 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -69,6 +69,7 @@
 | Myron Xie | [SemiAnalysis Author](https://semianalysis.com/myron-xie/) | [Revising Down Accelerator Demand and Shipment…](https://semianalysis.com/institutional/revising-down-accelerator-demand-and-shipment-outlook-nvidia-bears-the-brunt/) | 1 | 1 | 2 | SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outloo… | [查看档案](people/Myron%20Xie.md) |
 | nVent Electric | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Electric%2C+nVent) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](people/nVent%20Electric.md) |
 | Pat Gelsinger (X) | [X](https://x.com/PGelsinger) | [Former Intel CEO: Why This is the Best Time t…](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) | 1 | 1 | 2 | 现任 Playground Global 普通合伙人，前 Intel CEO（2021–2024）与前 VMware CEO。 | [查看档案](people/Pat%20Gelsinger%20%28X%29.md) |
+| Peter Beck | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Peter%20Beck.md) |
 | Qingyuan Lin | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Qingyuan%20Lin.md) |
 | Raghu Raghuram | [X](https://x.com/RaghuRaghuram)、[rss](https://substack.com/) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期主持之一。 | [查看档案](people/Raghu%20Raghuram.md) |
 | Ram Srinivasan | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Ram%20Srinivasan.md) |
@@ -118,9 +119,12 @@
 | DuPont | [Official IR / SEC Filings](https://www.investors.dupont.com/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF)… | [查看档案](companies/DuPont.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Ecolab | [Official IR / SEC Filings](https://www.ecolab.com/investors) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electro… | [查看档案](companies/Ecolab.md) |
+| Ford From the Road Newsroom | [Official Website](https://www.fromtheroad.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 发布本次战略投资原始通稿的官方新闻平台 | [查看档案](companies/Ford%20From%20the%20Road%20Newsroom.md) |
+| Ford Motor Company | [Official Website](https://www.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 汽车工业制造能力输出方母体 | [查看档案](companies/Ford%20Motor%20Company.md) |
 | FTAI Aviation | [website](https://www.ftaiaviation.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 4 | 含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体 | [查看档案](companies/FTAI%20Aviation.md) |
 | GE Aerospace | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/GE%20Aerospace.md) |
 | GE Vernova | [Official Website](https://www.gevernova.com/) | [GE Vernova LM6000 Aeroderivative Gas Turbine …](https://www.gevernova.com/gas-power/products/gas-turbines/lm6000) | 1 | 1 | 2 | GE 拆分后的发电与电网设备集团，生产 LM2500/LM6000/TM2500 航改燃机 | [查看档案](companies/GE%20Vernova.md) |
+| GEOST | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GEOST.md) |
 | Heron Power | [website](https://www.heronpower.com/) | [Intersect Reserves 1.5 GW of Heron Link Manuf…](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar) | 1 | 1 | 2 | Heron Power Electronics 官网主页（前 Tesla 高管 Drew Baglino 创立） | [查看档案](companies/Heron%20Power.md) |
 | Hua Hong Semiconductor | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Hua%20Hong%20Semiconductor.md) |
 | Huawei | [昇腾官网](https://www.hiascend.com/)、[机构官网](https://www.huawei.com/) | [Atlas 950 SuperPoD Product Specifications (As…](https://www.hiascend.com/en-sg/hardware/cluster) +1 | 1 | 2 | 4 | — | [查看档案](companies/Huawei.md) |
@@ -139,6 +143,7 @@
 | Modular | [机构官网](https://www.modular.com/)、[GitHub](https://github.com/modular) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) +1 | 2 | 2 | 3 | — | [查看档案](companies/Modular.md) |
 | Montage Technology | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Montage%20Technology.md) |
 | MTU Aero Engines | [Official Website](https://www.mtu.de/) | [MTU Aero Engines JT8D-200 Official Technical …](https://www.mtu.de/engines/commercial-aircraft-engines/narrowbody-and-regional-jets/jt8d-200/) +2 | 1 | 3 | 2 | 普惠 JT8D-200（12.5%）、PW2000（21.2%）与 IAE V2500（16%）风险收益共担合作伙伴 | [查看档案](companies/MTU%20Aero%20Engines.md) |
+| Mynaric | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mynaric.md) |
 | NAURA | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/NAURA.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
 | NuvaCore | [Official Site](https://nuvacore.ai/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) +1 | 1 | 2 | 3 | 管理层履历与工程分工一手档案 | [查看档案](companies/NuvaCore.md) |
@@ -153,7 +158,8 @@
 | PW Power Systems | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/PW%20Power%20Systems.md) |
 | PyTorch | [website](https://pytorch.org/) | [Introducing TorchNeuron: Native PyTorch backe…](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/) | 1 | 1 | 1 | 开源深度学习框架官方站点 | [查看档案](companies/PyTorch.md) |
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | Qualcomm 官方网站与新闻中心 | [查看档案](companies/Qualcomm.md) |
-| Rocket Lab | [Official Website](https://www.rocketlabcorp.com/)、[Investor Relations](https://investors.rocketlabcorp.com/)、[GitHub](https://github.com/rocketlab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 资金指向 Neutron 复材、发动机产能与海上回收基础设施。 承载 Q3 2026 业绩通稿、Electron 第 100 次发射公告及并… | [查看档案](companies/Rocket%20Lab.md) |
+| Revolution Space | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Revolution%20Space.md) |
+| Rocket Lab | [Official Website](https://www.rocketlabcorp.com/)、[Investor Relations](https://investors.rocketlabcorp.com/)、[GitHub](https://github.com/rocketlab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +3 | 2 | 4 | 5 | 航天发射与太空系统主体官网 发布 GEOST 收购交割公告的官方 IR 渠道 官方代码托管入口。 | [查看档案](companies/Rocket%20Lab.md) |
 | Rocket Lab (X) | [X](https://x.com/RocketLab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 发布发射任务实时动态与硬件测试进展。 | [查看档案](companies/Rocket%20Lab%20%28X%29.md) |
 | RTX | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/RTX.md) |
 | SB Energy | [机构官网](https://sbenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +1 | 2 | 2 | 4 | 软银集团旗下能源与AI数据中心基础设施开发平台 | [查看档案](companies/SB%20Energy.md) |

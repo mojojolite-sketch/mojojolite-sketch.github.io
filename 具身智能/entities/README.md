@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 212 | 126 | 92 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 143 | 259 | 116 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 213 | 126 | 93 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 146 | 261 | 117 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 14 | 16 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 81 | 116 | 73 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -346,6 +346,7 @@
 | 王鹤 (He Wang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E7%8E%8B%E9%B9%A4%20%28He%20Wang%29.md) |
 | 罗正宜 | [Personal Academic Site](https://www.zhengyiluo.com/) | [SONIC: Supersizing Motion Tracking for Natura…](https://arxiv.org/abs/2511.07820) +2 | 3 | 3 | 6 | 复用库内已有罗正宜主体 | [查看档案](people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) |
 | 苏姿丰 (Lisa Su) | [X](https://x.com/LisaSu) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收… | [查看档案](people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) |
+| 苏昊（Hao Su） | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E8%8B%8F%E6%98%8A%EF%BC%88Hao%20Su%EF%BC%89.md) |
 | 范廷翔 (Tingxiang Fan) | [arXiv](https://arxiv.org/search/?query=Tingxiang+Fan&searchtype=author) | [LightNav-0: Eliciting VLM Spatial Intelligenc…](https://arxiv.org/abs/2608.30935) | 1 | 1 | 2 | arXiv 论文作者检索 | [查看档案](people/%E8%8C%83%E5%BB%B7%E7%BF%94%20%28Tingxiang%20Fan%29.md) |
 | 谭恒楷 (Hengkai Tan) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E8%B0%AD%E6%81%92%E6%A5%B7%20%28Hengkai%20Tan%29.md) |
 | 鲍凡 (Fan Bao) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E9%B2%8D%E5%87%A1%20%28Fan%20Bao%29.md) |
@@ -416,6 +417,7 @@
 | micro1 | [机构官网](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | 前沿模型数据实验室与 agent 评测公司；服务 AI labs，提供专家数据与 RL 环境。 | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
+| MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |
 | Modal | [Official Site](https://modal.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
 | Mohamad Louai Shehab | [Official Website](https://voxel51.com/blog) | [How Much Data Does Your Robot Policy Actually…](https://voxel51.com/blog/robot-policy-training-data) | 1 | 1 | 6 | 密歇根大学机器人系博士后，Voxel51 特邀机器人技术作者 | [查看档案](companies/Mohamad%20Louai%20Shehab.md) |
 | Momenta | [机构官网](https://www.momenta.ai/) | [MOMENTA GLOBAL LIMITED 全球发售招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf) | 1 | 1 | 2 | • 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 202… | [查看档案](companies/Momenta.md) |
@@ -453,6 +455,7 @@
 | SimScale | [Hugging Face](https://huggingface.co/simscale-agentic) | [simscale-agentic/simscale-datasets (Hugging F…](https://huggingface.co/datasets/simscale-agentic/simscale-datasets) | 1 | 1 | 6 | 托管 simscale-datasets | [查看档案](companies/SimScale.md) |
 | Skild AI | [Official Website](https://www.skild.ai/) | [Introducing S1: In-Context Learning for Robot…](https://www.skild.ai/blogs/s1) | 1 | 1 | 2 | 官方公司与模型发布入口 | [查看档案](companies/Skild%20AI.md) |
 | Stereolabs | [Official Website](https://www.stereolabs.com/) | [Stereolabs Launches ZED Box 2 Series for Phys…](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) +1 | 1 | 2 | 2 | 同主体官网入口。 | [查看档案](companies/Stereolabs.md) |
+| sudo robotics (@sudo\_robotics) | [X](https://x.com/sudo_robotics)、[YouTube](https://www.youtube.com/@SudoRobotics) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) | 1 | 1 | 2 | 苏度科技官方 X 账号 苏度科技官方 YouTube 频道 | [查看档案](companies/sudo%20robotics%20%28%40sudo_robotics%29.md) |
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan)、[official\_site](https://tairos.tencent.com/) | [Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) +1 | 1 | 2 | 3 | 腾讯混元与 Robotics X 联合开源主入口 腾讯具身智能开放平台主入口 | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [TensorWorld — Building physical reality in th…](https://tensorworld.com/) | 1 | 1 | 4 | 北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Nativ… | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | TerraFirma | [website](https://terrafirma.inc/) | [TerraFirma · Redefining construction from the…](https://terrafirma.inc/) | 1 | 1 | 3 | Primary company website | [查看档案](companies/TerraFirma.md) |
@@ -498,6 +501,7 @@
 | 瞬恒智能 (SynDexy) | [official\_website](https://syndexy.tech/) | [首批交付｜瞬恒智能自研灵巧操作人形机器人SynDexy C1小批量交付](https://syndexy.tech/news/sycdexcyc1) +3 | 2 | 4 | 5 | 官方页面确认10月30日交付通稿与0.02N等核心规格 | [查看档案](companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md) |
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
+| 苏度科技（sudo robotics） | [Official Website](https://www.sudo.ai/) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) +1 | 1 | 2 | 2 | 苏度科技官方网站 | [查看档案](companies/%E8%8B%8F%E5%BA%A6%E7%A7%91%E6%8A%80%EF%BC%88sudo%20robotics%EF%BC%89.md) |
 | 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) | 1 | 1 | 4 | 发布 LingBot-Map 与 LingBot-World 系列 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [Advancing Open-source World Models (LingBot-W…](https://arxiv.org/abs/2601.20540) | 1 | 1 | 4 | 蚂蚁集团旗下具身智能与世界模型研发团队蚂蚁灵波（Robbyant）的母公司入口 | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 

@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 福特把汽车工业带进太空，Rocket Lab的真正优势浮出水面 | Rocket Lab Q3 2026 Form 10-Q (SEC EDGAR) · Ford & Revolution Space (2026-11-23) | 3 | 有来源缺口 | [查看导读](%E7%A6%8F%E7%89%B9%E6%8A%8A%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E5%B8%A6%E8%BF%9B%E5%A4%AA%E7%A9%BA%EF%BC%8CRocket%20Lab%E7%9A%84%E7%9C%9F%E6%AD%A3%E4%BC%98%E5%8A%BF%E6%B5%AE%E5%87%BA%E6%B0%B4%E9%9D%A2.md) |
 | 2026-12-04 | 俄亥俄州 AIDC 建设与表后燃气电站深度研究 | WNT Energy Research (Tony Hwong) · 加村Energy这些事 | 7 | 有来源缺口 | [查看导读](%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md) |
 | 2026-12-03 | Bernstein：China AI: DeepSeek + Huawei - Is there a… | Bernstein (Societe Generale Group) · China Semiconductors (2026-12-03 PDF) | 8 | 有来源缺口 | [查看导读](Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md) |
 | 2026-12-01 | 前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU | NuvaCore · Sequoia Capital · TechCrunch | 5 | 有来源缺口 | [查看导读](%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md) |
