@@ -152,6 +152,11 @@
     async save(scopeKey, doc) { lsSet(this.cacheKey(scopeKey), JSON.stringify(doc)); return 'synced'; }
   }
 
+  function annotationsDigest(list) {
+    const clean = [...(list || [])].filter(Boolean).sort((p, q) => String(p.id || '').localeCompare(String(q.id || '')));
+    return JSON.stringify(clean);
+  }
+
   class GitHubAdapter extends LocalAdapter {
     constructor(repo, token, fetchImpl) {
       super();
@@ -160,22 +165,47 @@
       this.repo = repo;
       this.token = token;
       this.fetch = fetchImpl || ((...args) => fetch(...args));
+      this.lastError = '';
     }
     headers() {
       return { Authorization: `Bearer ${this.token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
     }
     async remoteGet(path) {
-      const r = await this.fetch(`https://api.github.com/repos/${this.repo}/contents/${path}?ref=main&t=${Date.now()}`, { headers: this.headers(), cache: 'no-store' });
+      let r;
+      try {
+        r = await this.fetch(`https://api.github.com/repos/${this.repo}/contents/${path}?ref=main&t=${Date.now()}`, { headers: this.headers(), cache: 'no-store' });
+      } catch (e) {
+        this.lastError = String((e && e.message) || e || 'network');
+        throw e;
+      }
       if (r.status === 404) return { doc: null, sha: null };
-      if (!r.ok) throw new Error('GET ' + r.status);
+      if (!r.ok) {
+        const msg = 'GET ' + r.status;
+        this.lastError = msg;
+        throw new Error(msg);
+      }
       const j = await r.json();
       return { doc: JSON.parse(b64DecodeUtf8(j.content)), sha: j.sha };
     }
     async load(scopeKey) {
       const path = await notePathForScope(scopeKey);
       const local = this.cached(scopeKey);
-      const { doc } = await this.remoteGet(path);
-      const merged = { ...emptyDoc(scopeKey), ...(doc || {}), ...local, annotations: mergeAnnotations(doc && doc.annotations, local.annotations) };
+      const { doc: remote } = await this.remoteGet(path);
+      const merged = {
+        ...emptyDoc(scopeKey),
+        ...(remote || {}),
+        ...local,
+        url: (local && local.url) || (remote && remote.url) || '',
+        title: (local && local.title) || (remote && remote.title) || '',
+        annotations: mergeAnnotations(remote && remote.annotations, local.annotations),
+      };
+      if (annotationsDigest(merged.annotations) !== annotationsDigest(remote && remote.annotations)) {
+        await this.save(scopeKey, merged);
+        return this.cached(scopeKey);
+      }
+      const pending = new Set(lsJson(LS.pending, []));
+      if (pending.delete(scopeKey)) lsSet(LS.pending, JSON.stringify([...pending]));
+      this.lastError = '';
       lsSet(this.cacheKey(scopeKey), JSON.stringify(merged));
       return merged;
     }
@@ -190,20 +220,32 @@
         const merged = { ...doc, annotations: mergeAnnotations(remote && remote.annotations, doc.annotations) };
         const body = { message: `annot: ${scopeKey}`, content: b64EncodeUtf8(JSON.stringify(merged, null, 2) + '\n'), branch: 'main' };
         if (sha) body.sha = sha;
-        const r = await this.fetch(`https://api.github.com/repos/${this.repo}/contents/${path}`, { method: 'PUT', headers: { ...this.headers(), 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        let r;
+        try {
+          r = await this.fetch(`https://api.github.com/repos/${this.repo}/contents/${path}`, { method: 'PUT', headers: { ...this.headers(), 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        } catch (e) {
+          this.lastError = String((e && e.message) || e || 'network');
+          throw e;
+        }
         if (r.ok) {
+          this.lastError = '';
           lsSet(this.cacheKey(scopeKey), JSON.stringify(merged));
           pending.delete(scopeKey);
           lsSet(LS.pending, JSON.stringify([...pending]));
           return 'synced';
         }
-        if (r.status !== 409 && r.status !== 422) throw new Error('PUT ' + r.status);
+        if (r.status !== 409 && r.status !== 422) {
+          const msg = 'PUT ' + r.status;
+          this.lastError = msg;
+          throw new Error(msg);
+        }
       }
+      this.lastError = 'conflict';
       throw new Error('conflict');
     }
     async flushPending() {
       for (const sk of lsJson(LS.pending, [])) {
-        try { await this.save(sk, this.cached(sk)); } catch (_e) { return; }
+        try { await this.save(sk, this.cached(sk)); } catch (e) { this.lastError = String((e && e.message) || e || 'offline'); }
       }
     }
   }
@@ -311,11 +353,12 @@
       this.doc = null;
       this.applying = false;
       this.status = 'idle';
+      this.lastError = '';
       this.hidden = lsGet(LS.hidden, '') === '1';
       this.collapsed = new Set(lsJson(LS.collapsed, []));
       this.focusId = null;
       this.observer = new MutationObserver(() => { if (!this.applying) this.scheduleRefresh(); });
-      this.saveTimer = null;
+      this.saveTimers = new Map();
       this.refreshTimer = null;
       this.buildChrome();
       document.addEventListener('mouseup', ev => setTimeout(() => this.onSelection(ev), 0));
@@ -323,6 +366,10 @@
       window.addEventListener('resize', () => this.scheduleRefresh());
       window.addEventListener('hashchange', () => this.syncScope());
       window.addEventListener('online', () => this.adapter.flushPending && this.adapter.flushPending());
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden' && this.adapter.flushPending) this.adapter.flushPending();
+      });
+      window.addEventListener('pagehide', () => this.adapter.flushPending && this.adapter.flushPending());
       const dlg = document.getElementById('reader-dialog');
       if (dlg) {
         new MutationObserver(() => this.syncScope()).observe(dlg, { attributes: true, attributeFilter: ['open'] });
@@ -369,12 +416,14 @@
       this.setStatus('syncing');
       try {
         const doc = await this.adapter.load(sk);
+        this.lastError = '';
         if (sk !== this.scopeKey) return;
         this.doc = doc;
         this.setStatus('synced');
         this.refresh();
-      } catch (_e) {
-        this.setStatus('offline');
+      } catch (e) {
+        this.lastError = String((e && e.message) || (this.adapter && this.adapter.lastError) || 'offline');
+        if (sk === this.scopeKey) this.setStatus('offline');
       }
     }
 
@@ -564,14 +613,29 @@
     }
 
     queueSave() {
-      clearTimeout(this.saveTimer);
       const sk = this.scopeKey;
       const doc = this.doc;
+      const prevTimer = this.saveTimers.get(sk);
+      if (prevTimer) clearTimeout(prevTimer);
       lsSet(this.adapter.cacheKey(sk), JSON.stringify(doc));
+      if (this.adapter.kind === 'github') {
+        const pending = new Set(lsJson(LS.pending, []));
+        pending.add(sk);
+        lsSet(LS.pending, JSON.stringify([...pending]));
+      }
       this.setStatus('syncing');
-      this.saveTimer = setTimeout(async () => {
-        try { this.setStatus(await this.adapter.save(sk, doc)); } catch (e) { this.setStatus(String(e.message) === 'conflict' ? 'conflict' : 'offline'); }
-      }, 800);
+      const timer = setTimeout(async () => {
+        this.saveTimers.delete(sk);
+        try {
+          const st = await this.adapter.save(sk, doc);
+          this.lastError = '';
+          if (sk === this.scopeKey) this.setStatus(st);
+        } catch (e) {
+          this.lastError = String((e && e.message) || e || 'offline');
+          if (sk === this.scopeKey) this.setStatus(this.lastError === 'conflict' ? 'conflict' : 'offline');
+        }
+      }, 150);
+      this.saveTimers.set(sk, timer);
     }
 
     // --- chrome: bubble, editor, toolbar, settings ---
@@ -635,9 +699,11 @@
     updateToolbar() {
       const n = this.live().length;
       const orphanN = (this.orphans || []).length;
-      const label = { idle: '', syncing: '同步中', synced: this.adapter.kind === 'local' ? '本地' : '已同步', offline: '离线', conflict: '冲突' }[this.status] || '';
+      const baseLabel = { idle: '', syncing: '同步中', synced: this.adapter.kind === 'local' ? '本地' : '已同步', offline: '离线', conflict: '冲突' }[this.status] || '';
+      const errDetail = (this.status === 'offline' || this.status === 'conflict') && this.lastError ? ` (${this.lastError})` : '';
+      const label = baseLabel + errDetail;
       this.toolbar.innerHTML = `<span class="rw-annot-count">批注 ${n}</span>
-        <span class="rw-annot-status is-${esc(this.status)}" title="${esc(label)}">${esc(label)}</span>
+        <span class="rw-annot-status is-${esc(this.status)}" title="${esc(label)}">${esc(baseLabel)}${errDetail ? ` ${esc(errDetail)}` : ''}</span>
         <button type="button" data-act="expand-all" title="展开全部">展开</button>
         <button type="button" data-act="collapse-all" title="折叠全部">折叠</button>
         <button type="button" data-act="toggle-hide">${this.hidden ? '显示' : '隐藏'}</button>
@@ -690,6 +756,9 @@
     panel.querySelectorAll('input[name="rw-annot-mode"]').forEach(r => { r.checked = r.value === mode; });
     panel.querySelector('[data-k="repo"]').value = lsGet(LS.repo, DEFAULT_REPO);
     panel.querySelector('[data-k="token"]').placeholder = lsGet(LS.token, '') ? '已保存（留空则不修改）' : 'github_pat_…';
+    const errMsg = (instance && (instance.lastError || (instance.adapter && instance.adapter.lastError))) || '';
+    const hintEl = panel.querySelector('.rw-annot-hint');
+    if (hintEl) hintEl.textContent = errMsg ? `最近同步错误：${errMsg}` : '快捷键 Alt+Shift+A';
     host.appendChild(panel);
   }
 
@@ -730,6 +799,7 @@
     notePathForScope,
     b64EncodeUtf8,
     b64DecodeUtf8,
+    annotationsDigest,
     LocalAdapter,
     GitHubAdapter,
     autoMount,
