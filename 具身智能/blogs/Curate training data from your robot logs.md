@@ -25,9 +25,25 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 ## 深度拆解与复核
 
-### 一、业务切口与核心机制
 
-![原站图表 · Foxglove Automations page showing 7 Automations, 456 automation runs, 454 succeeded and…](assets/auto_web_9ccc988d_fig1.png)
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Diagram of two overlapping episodes, Episode A (seconds 10â20) and Episode B (seconds…](assets/auto_web_9ccc988d_fig1.webp)
+![原站图表 · Diagram of how the data loaders work: a dataset version leads to selecting episodes and…](assets/auto_web_9ccc988d_fig2.webp)
+![原站图表 · Workflow diagram titled 'From robot demos to a retrained policy': collect demos, define…](assets/auto_web_9ccc988d_fig3.webp)
+![原站图表 · The Use for training dialog on the Sort Fruit dataset page, with the Python SDK and PyTo…](assets/auto_web_9ccc988d_fig4.webp)
+![原站图表 · The Compare versions view comparing Version 1 to Version 4, with 1,084 added, 0 removed…](assets/auto_web_9ccc988d_fig5.webp)
+![原站图表 · Foxglove Automations page showing 7 Automations, 456 automation runs, 454 succeeded and…](assets/auto_web_9ccc988d_fig6.webp)
+![原站图表 · Hero image for Import and Export Robotics Data Using the Foxglove CLI](assets/auto_web_9ccc988d_fig7.webp)
+![原站图表 · Diagram of two chained Automations: an uploaded recording starts Automation 1, which run…](assets/auto_web_9ccc988d_fig8.webp)
+![原站图表 · The Allowed MCP services settings page in Foxglove, with Linear enabled and other servic…](assets/auto_web_9ccc988d_fig9.webp)
+![原站图表 · The top of a Linear ticket titled 'Missed grasp on droid-05: false alarm, tissue was hel…](assets/auto_web_9ccc988d_fig10.webp)
+![原站图表 · Two more evidence screenshots in the Linear ticket, at 10.2 s and 11.5 s, each showing t…](assets/auto_web_9ccc988d_fig11.webp)
+![原站图表 · The end of the Linear ticket: a paragraph on the gripper signal, a details table with ro…](assets/auto_web_9ccc988d_fig12.webp)
+![原站图表 · Comparison of human-led review and review with Automations across five steps from record…](assets/auto_web_9ccc988d_fig13.webp)
+![原站图表 · The Sort Fruit dataset page in Foxglove at version 4, with 1,187 episodes, charts of epi…](assets/auto_web_9ccc988d_fig14.webp)
+<!-- primary-visual-gallery:end -->
+
+### 一、业务切口与核心机制
 
 - ==Foxglove Datasets 与 Automations 是什么（核心定义）==：Foxglove 新推出的 Datasets 与 Automations 是面向具身智能训练准备的两大平台功能：Datasets 以时间区间与属性标签指针原位索引 MCAP 录制文件（无需导出 Parquet 或 TFRecord 副本），通过不可变版本快照锁定模型权重血缘，并借助 Python SDK 直连 PyTorch 与 Ray 完成防泄漏切分与同步采样；Automations 则把碰撞尖峰和夹爪阈值等确定性数学检测固化至 User Scripts 派生 topic，再触发多视角视觉模型对抓取失败（`grasp_miss`）截图消歧并经 Linear MCP 自动生成工单。
 - 背景与归属：口径与利益方面，本导读基于 [Foxglove](https://foxglove.dev/) 2026-11-19 官方直播 [《Curate training data from your robot logs》](https://www.youtube.com/watch?v=BGw0Kud1kNs)（Lev Lazinskiy、Raphael Levy 演示洗衣机机器人策展流程，核心工程师 Mike 讲解架构），并穿透核验直播简介关联的三篇 2026-11-17 官方工程首发长文：[《Introducing Foxglove Datasets》](https://foxglove.dev/blog/introducing-foxglove-datasets)（Mike Guida & Alex Issa）、[《Training a Bimanual Policy on Foxglove Datasets》](https://foxglove.dev/blog/training-a-bimanual-policy-on-foxglove-datasets)（Mostafa Elshenawy）与 [《Automating analysis on robotic data with Foxglove Automations》](https://foxglove.dev/blog/automating-analysis-escalation-and-deep-dives-on-robotic-data-with-foxglove-automations)（Dante Hebert）。商业动机上，Foxglove 正从「事后调试回放工具」向「具身智能 ML 训练数据基础设施」扩张，旨在将此前流向 DVC、自研切片脚本与导出流水线的策展准备预算留在平台内部。
@@ -41,8 +57,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
   2. 多视角视觉消歧与 MCP 工单闭环：由 `grasp_miss` 事件触发 Automation 2，调取抓取前 1.5 s、抓取瞬间、抓取后 1.3 s 及重试中段的 3 路相机与夹爪曲线截图，判断究竟是位置偏移、滑脱还是假阳性，再通过 Linear MCP 自动生成含截图证据与时间轴直链的工单。
 
 ### 二、核心数据核查、口径纠偏与合规/工程边界
-
-![原站图表 · Diagram of two chained Automations: an uploaded recording starts Automation 1, which run…](assets/auto_web_9ccc988d_fig2.png)
 
 - ✅ 100 条 DROID 实测定量核查：本工作台核查官方 Automations 评测数据，在 100 条转为 MCAP 的公开 DROID 数据集录音上，两段链式 Automation 并行处理总耗时 17 分钟，对齐全部 204 个参考事件（其中 202 个时间戳误差在 0.1 s 以内，2 个 `object_drop` 因 0.5 秒持续握持起点定义差异略有提前；`grasp_attempt` 123/123、`grasp_miss` 38/38、`contact_spike` 按 8 Nm 阈值 27/27、`hesitation` 15 对 14）。关键发现在于：仅靠夹爪闭合信号（位置 >= 0.95 视为全闭空抓）标记的 38 次 `grasp_miss` 中，Automation 2 结合腕部与外部相机画面核查出有 17 次并非漏抓，而是夹爪夹住了纸巾（tissue）或布料等薄物体。
 - ⚠️ 部署边界与隐性成本约束：本工作台核查官方文档发现三项明确限制：① Automations 仅支持 Foxglove Cloud 与 Cloud BYOS（自带存储）部署，不支持纯本地离线（On-premises）Primary Site，且需开启组织 Agent Sidebar 并占用开发者席位；② Datasets 创建数据集与版本免费，但新建 Episode 按月计入用量额度，且官网与直播均未公开具体超出额度的阶梯单价，也未公布 Trossen Mobile AI v4 策略重训后的定量抓取成功率提升；③ 零拷贝虽省去离线格式转换副本，但将视频逐帧解码（如 JPEG → RGB）与 100 ms 跨话题对齐开销转移至训练集群 CPU/I/O，若云厂商对象存储随机小范围读取带宽受限，仍可能拖慢 DDP 多卡喂数速度。

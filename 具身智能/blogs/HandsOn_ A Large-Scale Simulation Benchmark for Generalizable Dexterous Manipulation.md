@@ -28,6 +28,11 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 ## 针对性追查与回应
 
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · HandsOn paper overview: robot platform, representative tasks, dataset statistics, and Co…](assets/auto_web_67cb95c7_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、业务切口与核心机制
 
 - ==HandsOn 是什么（核心定义）==：HandsOn（arXiv:2610.26765，2026-10-19）是一套面向高自由度五指灵巧手的开源仿真评测基准与人类遥操数据集——将 66 项需要多指精细配合的桌面任务（50 项带示范训练测试 Core-50 + 16 项零示范泛化迁移 Transfer-16）放入统一物理仿真器（NVIDIA Isaac Sim 5.1 / PhysX），配套 18,000 条人类遥操轨迹（56 小时、3 同步视角）与分阶段失败诊断状态机，用于给 VLA、WAM、DP 与 VLM 策略提供统一的可复现打分尺子（解决既有基准偏重二指夹爪、灵巧手模型成绩无法横向比较的缺口）。

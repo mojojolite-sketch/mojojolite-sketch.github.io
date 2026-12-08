@@ -31,6 +31,13 @@ topic_confidence: 0.5778
 - 背景与归属：信件由总部位于旧金山的 Situational Awareness LP 团队撰写，经《华尔街日报》（2026 年 11 月 25 日）与 MarketWatch（Dow Jones，Jules Rimmer，2026 年 11 月 30 日）报道进入公共视野。场景与利益披露方面，Anthropic 是 SALP 自 2025 年初以来最大的私有股权重仓标的，在 Anthropic 2026 年 11 月以每股 83 美元完成 IPO 后仍占该基金约 100 亿美元管理规模的一半；此外，Aschenbrenner 的配偶 Avital Balwit 担任 Anthropic 首席执行官 Dario Amodei 的幕僚长（Chief of Staff），且基金正处于 7 月巨额回撤后修复有限合伙人信心的关键周期，其看多论证与自身核心头寸及关联关系存在直接利益相关性。
 - 核心实证与边界：基金实证数据显示，SALP 自 2024 年 11 月成立至 2026 年 9 月 30 日累计费后净回报为 +477.6%（费前 +691.9%），2026 年上半年净回报 +438.7%，但 Q3 录得费后 65%（费前 67%）净亏损（7 月单月净亏 67%），截至 9 月 30 日年内净回报仍为 +88.5%，管理规模由 2026 年夏峰值约 450 亿美元回落至重组后的约 100 亿美元；SEC Form 13F-HR 显示其美股名义多头持仓由 Q2 末 202.4 亿美元缩水 92.2% 至 Q3 末 15.8 亿美元。实证边界在于：上述基金收益截至 9 月 30 日且未经独立审计，未涵盖 10 至 11 月美股科技与 AI 基建板块的二次回调；信件中 2027 年 3 倍进步与 1 万亿美元营收预测属 SALP 内部模型外推，且多项关键财务与算力指标经第三方核查存在口径切换或内部矛盾。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.11 · Figure 1: A preview of later analysis. Calibrated to datapoints on the acceler- atio…](assets/auto_pdf_ed490240_fig1.webp)
+![原论文 p.12 · Figure 2: The (historical) AI scaling loop of the past few years.](assets/auto_pdf_ed490240_fig2.webp)
+![原论文 p.14 · Figure 3: The trajectory of capex has followed the Situational Awareness forecast re…](assets/auto_pdf_ed490240_fig3.webp)
+![原论文 p.15 · Figure 4: Some of the core plots from the original essay, and the forecast on the co…](assets/auto_pdf_ed490240_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、7 月去杠杆危机复盘与组合结构重构
 
 - ==杠杆双杀与 Citadel 大宗出清==：SALP 于 2024 年 11 月以略超 1 亿美元净资产起步，2026 年初净值略高于 40 亿美元，至 6 月底增长近 10 倍至接近 400 亿美元净值（其中约 90% 来自投资盈亏，峰值总管理规模约 450 亿美元）。基金进入 7 月时维持约 1.6 倍净资产的多头敞口与约 1.0 倍净资产的空头敞口（此前外部追踪测算最高融资杠杆曾达近 4 倍）。7 月 AI 基建股急跌的同时，基金用于对冲或押注被 AI 颠覆的软件空头头寸在月末反向大幅上涨，导致多空两端同步失血且期权保护未能覆盖核心跌幅。7 月 29 日至 30 日，SALP 向 Ken Griffin 旗下的 Citadel 折价大宗出售大部分公开股票多头并回补全部空头，彻底退出主经纪商融资杠杆，单月净亏损达 67%。

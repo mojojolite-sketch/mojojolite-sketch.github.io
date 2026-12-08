@@ -27,6 +27,10 @@ topic_confidence: 0.5114
 
 口径与利益披露：本卡片触发链接为游戏硬件媒体 Tech4Gamers（作者 Sajjad Hussain，2026-11-28）转引报道，本工作台向上穿透至其引用的智通财经/Longbridge 2026-11-26 英文研报纪要及上游 TrendForce 2026-11-25 行业研究口径，主信源归属为广发证券（香港）GF Securities 海外科技研究主管 Jeff Pu 蒲得宇（@sssjeffpu）。激励与立场口径上，广发证券作为买方服务卖方机构，在多家投行密集下调存储股目标价、市场炒作「2028 年盈利悬崖（earnings cliff）」之际发布本报告，明确将 2027 年涨幅下修定性为「温和有限（moderate）」，并对 Micron Technology（MU）、SK Hynix（SKHY）与 Samsung Electronics 维持建设性看法（未附个股具体评级与目标价）；Tech4Gamers 作为二次消费硬件媒体（关注 PS6 与 Xbox Project Helix 整机定价）则偏重渲染「2028 年内存腰斩 50%」标题效应，略去了 2027 年供需仍偏紧以及 HBM 跌幅明显温和的关键分层。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_d97f3deb_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、2027 年预测下调拆解：中美 CSP 需求分化与 NAND 先行转跌
 
 1. 季度环比路径下修：依据 TrendForce 2026-11-25 最新行业数据，广发证券将 2027 年 Q1 至 Q4 传统 DRAM 合约价环比涨幅（QoQ）预测由原先的 10% / 7% / 5% / 3% 下调至 6% / 3% / 0% / 0%——即上半年延续温和上行、全年累计涨幅约 9%，下半年趋于持平（flat）。

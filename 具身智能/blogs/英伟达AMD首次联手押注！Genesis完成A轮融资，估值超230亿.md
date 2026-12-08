@@ -33,6 +33,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 > 口径与利益披露：本篇基于 Genesis AI 官方 Series A 新闻稿、公司博客、GENE-26.5 技术公告及官方开源仓库 README 整理。融资披露与商业化时间表源自公司及其股东背书口径，Maxinsights 供货关系经 Maxinsights 工程报告（MI-RSCH-001）交叉印证；NVIDIA 与 AMD Ventures 作为战略股东同时对应底层算力生态（CUDA 与 ROCm）合作利益方。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Genesis World stack](assets/auto_web_53bf5c55_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 1. 资本结构与商业化路径：\$500M Series A 与 Eno 量产节点

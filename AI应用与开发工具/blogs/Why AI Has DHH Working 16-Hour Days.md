@@ -33,6 +33,10 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 > 口径与利益披露：a16z 在节目说明中明确提示内容仅供参考，不构成法律、商业、税务或投资建议，且 a16z 及其关联方可能持有被讨论公司的投资权益；DHH 同时作为 37signals CTO 与 Omacom Foundation 主席出镜布道，而 Omacom Foundation 接受 OpenAI、Meta Superintelligence Labs、Alibaba Cloud、SpaceXSI、OpenRouter、Fireworks、Greptile、Beelink、1Password 与 37signals 等软硬件及模型厂商的现金或 Token 赞助，其产品路线与资助方生态存在高度利益协同。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · The agent setup panel with subscription agents, pay-as-you-go providers, and local model…](assets/auto_web_ec09de70_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ---
 
 ### 一、核心机制与关键数据

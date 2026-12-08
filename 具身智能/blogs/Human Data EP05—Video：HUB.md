@@ -30,6 +30,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 - 背景与归属：信源为 Human Data EP05 栏目围绕 HuB 论文展开的科研团队专访（核心成员含张彤、郑博远、高阳及 UC Berkeley Koushil Sreenath 等合作者），立场为高校科研团队对无动捕视频提纯与强化学习平衡控制的学术成果复盘。
 - 核心实证与边界：HuB 在传统全身动作追踪器几乎全部归零的极端静态平衡任务上，将 Unitree G1 真机成功率提升至 80%–100%，验证了互联网视频 SMPL 数据经运动学重整后可用于极端力学极限测试；但该方案属于面向单一动作重度特化的静态平衡稳控器（尚不具备通用多技能框架能力），且纯单目视频提纯在大位移与严重自遮挡动作（如“叶问蹲”）上会在源头发生提取失真而无法进入训练阶段。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: Extreme Balance Tasks. HuB enables humanoids to perform extreme quasi-stati…](assets/auto_pdf_91c9fed0_fig1.webp)
+![原论文 p.4 · Figure 2: HuB Overview. To tackle the challenges of extreme balance tasks on humanoid…](assets/auto_pdf_91c9fed0_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 这篇访谈录对应 Human Data EP05—Video（串联 EP01-MoCap 至 EP06 系列），围绕第一作者 [Tong Zhang](../entities/people/Tong%20Zhang.md)（张彤）、郑博远、导师高阳与 UC Berkeley Koushil Sreenath 等合作者打造的 HuB 框架展开，重点拆解如何在没有高精度地面真值动捕的条件下让 23 自由度人形机器人完成“燕式平衡（Swallow Balance）”“李小龙侧踢（Bruce Lee's Kick）”“哪吒造型（Ne Zha Pose）”等极端高质心单腿平衡任务：
@@ -68,10 +73,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | [专访罗正宜：关于SONIC全身控制框架的访谈](%E4%B8%93%E8%AE%BF%E7%BD%97%E6%AD%A3%E5%AE%9C%EF%BC%9A%E5%85%B3%E4%BA%8ESONIC%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BF%E8%B0%88.md) | 611–700 小时高精光学动捕 | 本体 + VR/VLA 多接口统一空间 | 42M 参数单一基础模型 | 兼顾通用自然追踪与 99.2% 真机完成率，但未如 HuB 主攻静态极限平衡保持 |
 
 ### 核心观点
-
-![原论文 p.1 · Figure 1: Extreme Balance Tasks. HuB enables humanoids to perform extreme quasi-stati…](assets/auto_pdf_91c9fed0_fig1.png)
-
-![原论文 p.4 · Figure 2: HuB Overview. To tackle the challenges of extreme balance tasks on humanoid…](assets/auto_pdf_91c9fed0_fig2.png)
 
 - ==观点==：HuB 验证了“在没有高精度动捕设备条件下，通过质心投影约束、地面锚定清洗和耦合 OU-IMU 噪声塑形，依然可以把单目固定机位视频转译为超越传统追踪器的高稳态真机平衡策略”；但这类物理重整链路属于面向单一准静态技能的数据精炼插件，无法替代大规模动捕库充当通用运动基础模型的底座。
 

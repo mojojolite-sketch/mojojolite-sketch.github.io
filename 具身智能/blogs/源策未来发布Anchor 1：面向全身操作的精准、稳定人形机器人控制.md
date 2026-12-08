@@ -29,6 +29,18 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 - 背景与归属：发布方为 [Archon Robotics](../entities/companies/Archon%20Robotics.md)（核心班底由李弘扬、陈立、李天羽、乔宇等领衔），一手信源为第一方[官网研究页](https://www.archon.tech/research/anchor1)及同期发表的 32 页技术论文 [arXiv:2611.00193](https://arxiv.org/abs/2611.00193)；团队尚未开源模型权重与部署代码，亦未披露公司融资估值。
 - Empirical 核心结果与实证边界：在 Unitree G1 实机上，Anchor 1 将前瞻需求压缩至 0.06 秒并免除在线重定向，72 段全身操作测试的手腕全局误差降至 75.69 mm（对比 MimicLite 105.74 mm 与 SONIC-G1 234.37 mm），踢纸箱遥操数采效率从 SONIC 的 9 条/小时（成功率 37.50%）提升至 43 条/小时（98.03%）。实证边界在于上层自主 VLA 执行取拖鞋任务成功率仅 0.45，所有硬件实验均局限于单一本体（Unitree G1）且缺乏接触力建模，尚未开源的权重亦限制第三方复现验证。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.3 · Figure 1. Anchor 1– Precise, responsive, and stable whole-body manipulation. (A) Prec…](assets/auto_pdf_cb3892fb_fig1.webp)
+![原论文 p.5 · Figure 2. Benchmark construction and motion coverage. (A) Construction of the In-hous…](assets/auto_pdf_cb3892fb_fig2.webp)
+![原论文 p.7 · Figure 3. Tracking accuracy and reachability across three tracks. All results are eva…](assets/auto_pdf_cb3892fb_fig3.webp)
+![原论文 p.9 · Figure 4. Real-world task success across position thresholds on a curated subset of t…](assets/auto_pdf_cb3892fb_fig4.webp)
+![原论文 p.10 · Figure 5. Wrist reference fidelity before motion encoding. (A) Right-wrist trajector…](assets/auto_pdf_cb3892fb_fig5.webp)
+![原论文 p.11 · Figure 6. Motion intent preservation and control stability under retargeting failure…](assets/auto_pdf_cb3892fb_fig6.webp)
+![原论文 p.13 · Figure 7. Motion token interpolation with coupled and decoupled feedback. Top: refer…](assets/auto_pdf_cb3892fb_fig7.webp)
+![原论文 p.14 · Figure 8. Precise and stable teleoperation across operators and input devices. (A) C…](assets/auto_pdf_cb3892fb_fig8.webp)
+![原论文 p.15 · Figure 9. Autonomous execution of downstream whole-body manipulation tasks. The robo…](assets/auto_pdf_cb3892fb_fig9.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 1. 团队定位与 WBI 全身智能技术栈
@@ -65,10 +77,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | Weave（清华 IIIS / CUHK） | HOI 接触感知全身+双手 41 DoF 统一策略 | 显式追踪 29 DoF 全身 + 12 主动 DoF Inspire 灵巧手与接触 | 仅仿真（D_train 92.5% / D_test 65.0%），依赖真值里程计 | 补齐手—物接触动力学，但尚未完成纯机载传感的真机迁移 |
 
 ### 核心观点
-
-![原论文 p.3 · Figure 1. Anchor 1– Precise, responsive, and stable whole-body manipulation. (A) Prec…](assets/auto_pdf_cb3892fb_fig1.png)
-
-![原论文 p.5 · Figure 2. Benchmark construction and motion coverage. (A) Construction of the In-hous…](assets/auto_pdf_cb3892fb_fig2.png)
 
 - ==观点==：==Anchor 1 证明了把人形全身控制从「在线 IK 全关节重定向」切回「稀疏关键部位引导 + 误差反馈旁路直连解码器」能大幅抑制全身漂移与遥操废片率==，但它本质上仍是纯运动学位置跟踪器而非力控操作手，其长期价值取决于能否在 2026 年底按期开源权重并成为 VLA 生态的高精度通用下盘（System 0）。
 

@@ -29,6 +29,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 背景与归属：口径与利益披露：一手材料为 GitHub 公开 MIT 协议开源仓库 `alexzh3/OpenHumanoid`，由 Alex Zheng（`@alexzh3`）联合五位队友（`@Kotochleb`、`@RoksolanaMazurak`、`@RybOlya`、`@Simoneutili`、`@VictoriaStarynchuk`）在苏黎世联邦理工学院机器人俱乐部（ETH Robotics Club）HACK2026 黑客松期间开发并获第 2 名，未披露任何商业赞助或厂商绑定。
 - 核心实证与边界：仓库代码已跑通 Fast 模式（OpenAI Realtime API，标称 ~500ms 延迟）与 Full 模式（OpenClaw Gateway，标称 ~2–5s 延迟）两条语音到双足步态链路，支持 slow 0.2 / medium 0.4 / fast 0.6 m/s 离散速度及定时定距动作串联。工程边界显著：上述延迟仅给出标称区间，缺乏 p95/p99 实测与户外非平坦地形恢复率统计；作为黑客松原型封装，Roadmap 中的 FAST-LIO + Open3D 3D SLAM 定位（Task 2）仅建骨架尚未接入控制闭环，VLA 操作集成（Task 3）尚在规划阶段，距离工业级户外鲁棒部署与长程自主作业存在显著工程代差。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Current status: what's built and what's planned](assets/auto_web_8f7f868c_fig1.webp)
+![原站图表 · Full framework vision](assets/auto_web_8f7f868c_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心架构与一手仓核查
 
 - 本工作台核查：逐字比对 `alexzh3/OpenHumanoid` 仓库完整 `README.md`（8,516 字符）确认：

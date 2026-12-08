@@ -28,6 +28,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Shows a really complex flow of software development, with a lot of manual work and a lot…](assets/auto_web_14c56442_fig1.webp)
+![原站原图](assets/auto_web_14c56442_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、Factory 公司基础档案与演进脉络（补齐背景）

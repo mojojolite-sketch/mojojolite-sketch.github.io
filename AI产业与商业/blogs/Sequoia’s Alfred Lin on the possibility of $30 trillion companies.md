@@ -54,6 +54,8 @@ topic_confidence: 0.5606
 
 ### 横向对比
 
+![机制横向对比：Sequoia Capital vs 扩表型超级综合基金 vs 传统早期/种子基金](assets/auto_7f787f56_matrix.svg)
+
 | 维度 | Sequoia Capital（“Sequoia of Tomorrow”精简模式） | 扩表型超级综合基金（AUM 扩张路线） | 传统早期/种子基金 |
 | --- | --- | --- | --- |
 | 组织结构与规模 | 7 名 GP、总投研不足 20 人，打通早期与成长期，关闭 London 与 Scouts | 全球多办公室、庞大投后运营团队、持续追逐 AUM 规模 | 小型合伙制，聚焦天使至种子轮 |

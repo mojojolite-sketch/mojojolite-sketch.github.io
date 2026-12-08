@@ -33,7 +33,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 > 口径与利益披露：两篇一手材料均为 sudo robotics（苏度科技）官方技术博客，代表软硬件全栈机器人技能底座厂商的工程叙事，核心商业主张是将「基础技能」定位为开发者基础设施，把上层规划选型权让渡给应用方和大模型供应商，从而在端到端大模型厂与通用 VLA 路线之间守住底层执行控制权与利润池。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Â· Three trays of pills and a four-compartment organizer; dashed lines mark the compartm…](assets/auto_web_04dc861a_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 核心机制与四项真实场景实证
+
+![机制横向对比：大模型直接控制机械臂 vs 大模型 + sudo 基础技能 vs 大模型 + 开源 VLA](assets/auto_04dc861a_matrix.svg)
 
 1. ==固定节拍无 LLM 自主闭环（电芯插装与高频物理抗扰）==
    - 苏度科技参照 1988 年 Hans Moravec《Mind Children》提出的感知运动悖论，将「无需深思熟虑的动作执行」抽象为具备可泛化（跨任务/物体/环境）、可组合（串联成复杂长程工序）与可靠（长时间稳定运行与抗扰恢复）三要素的基础技能（Foundation Skills），覆盖手办对插、传送带抓取玩具鞋与透明瓶、柔性叠布及装盒等刚柔对象。

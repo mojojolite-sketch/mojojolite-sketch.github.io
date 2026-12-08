@@ -37,6 +37,11 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 > 口径与利益披露：本档案整合被并购方官方公告、安全披露报告、上市公司财报与投融资公开记录，不构成对单家公司未拆分沙盒业务收入的独立审计；涉及公司商业化收益与资本开支预测均引自各自公开指引与签约公告。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig1.webp)
+![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. Conductor 并购时间线与产品架构：本地 `git worktree` 与云端沙盒的分界

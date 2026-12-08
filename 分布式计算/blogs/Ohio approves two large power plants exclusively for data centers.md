@@ -33,6 +33,8 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ### 一、两大表后燃气供电项目拆解与审批条件
 
+![机制横向对比：Ashville Energy Center vs Fairfield Energy Center](assets/auto_117cc9ee_matrix.svg)
+
 俄亥俄州中部数据中心建设浪潮持续推高涵盖 13 个州的 PJM 区域电网负荷与电价预期，开发商普遍转向建设与公共电网物理隔离的「表后」专用燃气电站。本工作台核查 OPSB 官方公告与申报记录，两项于 2026 年 11 月 19 日获批项目的核心参数对比如下：
 
 | 维度 | Ashville Energy Center | Fairfield Energy Center |

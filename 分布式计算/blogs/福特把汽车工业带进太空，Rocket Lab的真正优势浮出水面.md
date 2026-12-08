@@ -59,6 +59,8 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ### 横向对比
 
+![机制横向对比：Ford Industrial Platform LLC + Re… vs Rocket Lab vs 核验口径与边界](assets/auto_13490b1a_matrix.svg)
+
 | 对比维度 | Ford Industrial Platform LLC + Revolution Space | Rocket Lab（NASDAQ: RKLB） | 核验口径与边界 |
 | :--- | :--- | :--- | :--- |
 | 工业化组织方式 | 外部制造业赋能：汽车 DFM、自动化产线与供应链体系输出至专业航天公司 | 内部垂直整合：关键子系统并购自研 + 整星总装 + Launch Services 一体化 | 分别代表“外部生态协同”与“内部全栈收编” |

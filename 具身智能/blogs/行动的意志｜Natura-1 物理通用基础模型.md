@@ -33,10 +33,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 > 口径与利益披露：本条目依据 Nature Will 官方发布的技术报告 NW-TR-2026-001 与官方关于页撰写，机构自身存在向研究界及产业生态展示其全栈数据管线、训练基建与通用灵巧操作能力的技术传播诉求；文中基准得分、内部动捕对比与算子吞吐测试均由研发团队自测得出，目前尚缺独立第三方复现、开源权重核验或公开商业交付数据。
 
-<!-- primary-visual-gallery:begin -->
-![原站图表 · A monochrome Nature Will poster against a textured wall.](assets/auto_web_83023a87_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、核心机制与关键数据
 
 1. 统一序列建模与视频-动作联合去噪（Model）

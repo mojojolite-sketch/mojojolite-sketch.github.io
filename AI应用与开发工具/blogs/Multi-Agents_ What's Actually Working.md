@@ -36,6 +36,19 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig5.webp)
 ![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig6.webp)
 ![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig7.webp)
+![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig8.webp)
+![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig9.webp)
+![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig10.webp)
+![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig11.webp)
+![原站原图](assets/auto_web_bde0c646_fig12.webp)
+![原站原图](assets/auto_web_bde0c646_fig13.webp)
+![原站原图](assets/auto_web_bde0c646_fig14.webp)
+![原站原图](assets/auto_web_bde0c646_fig15.webp)
+![原站图表 · The multi-agent architecture in action: user queries flow through a lead agent that crea…](assets/auto_web_bde0c646_fig16.webp)
+![原站图表 · Process diagram showing the complete workflow of our multi-agent Research system. When a…](assets/auto_web_bde0c646_fig17.webp)
+![原站图表 · A Clio embedding plot showing the most common ways people are using the Research feature…](assets/auto_web_bde0c646_fig18.webp)
+![原站图表 · Pull request showing Solid to React migration](assets/auto_web_bde0c646_fig19.webp)
+![原站图表 · Claude Sonnet 4, GPT-4.1, Qwen3-32B, and Gemini 2.5 Flash on Repeated Words Task](assets/auto_web_bde0c646_fig20.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制（从单代理到单线程写入多智囊）

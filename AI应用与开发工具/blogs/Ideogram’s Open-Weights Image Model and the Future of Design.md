@@ -36,9 +36,7 @@ topic_confidence: 0.7142
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Six text bounding boxes anchor the title, subtitle, date, tagline, credit, and RSVP.](assets/auto_web_4a936f69_fig1.webp)
 ![原站图表 · Six text bounding boxes set each word at its own scale, position, and rotation.](assets/auto_web_4a936f69_fig2.webp)
-![原站图表 · A collage of Ideogram 4 samples spanning photorealism, illustration, typography, and pos…](assets/auto_web_4a936f69_fig3.webp)
-![原站图表 · Design Arena overall image Elo leaderboard with Ideogram 4.0 as the top open-weight model](assets/auto_web_4a936f69_fig4.webp)
-![原站原图](assets/auto_web_4a936f69_fig5.webp)
+![原站原图](assets/auto_web_4a936f69_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
 ==核心结论==：Ideogram 4.0 并非社区常规理解的「完全开放商用权重（如 Apache 2.0 权重）」，而是「Apache 2.0 推理代码 + 仅限非商用的量化权重（`nf4`/`fp8`）+ 面向企业的自托管付费许可（\$300/月起）与闭源升级梯队（4.5/4.6）」；其真正工程壁垒在于把 9.3B 单流 DiT 绑定至结构化 JSON 输入契约与 `Qwen3-VL-8B-Instruct` 多层语义提取，以远小于同行开源模型（20B–80B）的参数体积换取版式与文字排版确定性。

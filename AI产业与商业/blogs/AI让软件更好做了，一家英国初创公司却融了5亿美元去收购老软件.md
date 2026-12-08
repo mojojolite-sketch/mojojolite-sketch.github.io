@@ -32,6 +32,10 @@ topic_confidence: 0.9496
 
 > 口径与利益披露：本导读依据 Aries Global 官方新闻稿、General Catalyst 官方案例、TechCrunch 独家专访及微软 Partner Center 技术文档整理。Aries Global 与 General Catalyst 材料属融资方与资金方第一人称披露，TechCrunch 报道附编辑独立性声明（含联盟佣金提示），微软 Partner Center 文档注明部分用量计费 API 语法在正式发布（GA）前仍可能调整。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_24d2f4e9_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 商业命题与融资结构：收益分成购置客户关系与前置工程改造

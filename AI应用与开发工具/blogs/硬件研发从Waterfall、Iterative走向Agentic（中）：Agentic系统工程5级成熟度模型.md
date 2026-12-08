@@ -33,6 +33,10 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 > 口径与利益披露：上述材料主要由商业软件供应商 Flow Engineering 在产品发布（Flow v3）与融资节点（B 轮）对外公布，其论证“跳过前置层级直接部署 Agent 将放大混乱”与“高杠杆工作迁移至 Harness 工程”，客观上服务于验证自身 Systems Graph 底座与持续对齐平台的不可替代性；文中所涉“将迭代周期从数月压缩至数天甚至数小时”属公司方法论愿景与平台目标口径，尚缺第三方工业产线对照实验审计。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_31fe3786_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、范式演进逻辑与 5 级成熟度阶梯（含一手核验与门禁手册边界）
 
 #### 1. 三代硬件开发范式迁移与 ALM 延伸定位

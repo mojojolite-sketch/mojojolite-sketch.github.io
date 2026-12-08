@@ -33,6 +33,29 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 > 口径与利益披露：人员数量、离职名单与岗位分布统计截至 2026 年 11 月 27 日，受限于 LinkedIn 更新滞后与未公开隐秘团队；64.9% 对比 27.6% 仅代表 RoboDojo Sim 双臂仿真基准得分，不直接等同真机产线零样本可靠性。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Six bar graphs showing different AI models' classic control performance on various tasks…](assets/auto_web_68f59e60_fig1.webp)
+![原站图表 · Three bar graphs showing models' classic control performance when training an RL policy…](assets/auto_web_68f59e60_fig2.webp)
+![原站图表 · Three bar graphs with performance intervals showing various AI models' performance at di…](assets/auto_web_68f59e60_fig3.webp)
+![原站图表 · Four bar graphs showing various AI models' performance at controlling a robotic quadrupe…](assets/auto_web_68f59e60_fig4.webp)
+![原站图表 · Two bar graphs showing various AI models' performance on controlling a humanoid robot. M…](assets/auto_web_68f59e60_fig5.webp)
+![原站图表 · Two bar graphs (the second with performance intervals) showing various AI models' succes…](assets/auto_web_68f59e60_fig6.webp)
+![原站图表 · Three bar charts showing various AI models' performance on various LIBERO subgoals. Here…](assets/auto_web_68f59e60_fig7.webp)
+![原站图表 · Four bar charts showing how perceptual aids change various models' performance on high-l…](assets/auto_web_68f59e60_fig8.webp)
+![原站图表 · Two bar charts showing various models' performance on LIBERO tasks with VLA supervision.](assets/auto_web_68f59e60_fig9.webp)
+![原站图表 · Two bar charts showing various models' follow rate on familiar (LIBERO-40) and novel tas…](assets/auto_web_68f59e60_fig10.webp)
+![原站图表 · Two bar charts showing various models' VLA-supervised performance on novel tasks.](assets/auto_web_68f59e60_fig11.webp)
+![原站图表 · Two bar charts showing various LLMs' success on familiar and novel touch, grasp, and pla…](assets/auto_web_68f59e60_fig12.webp)
+![原站图表 · Four bar charts showing various models' success rates when given vision tools: RGB basel…](assets/auto_web_68f59e60_fig13.webp)
+![原站图表 · Bar chart showing the effect of reasoning on classic code control for various AI models…](assets/auto_web_68f59e60_fig14.webp)
+![原站图表 · Two bar charts showing the effect of reasoning on locomotion using code control for vari…](assets/auto_web_68f59e60_fig15.webp)
+![原站图表 · Three bar charts showing the effect of reasoning on VLA-familiar tasks for various model…](assets/auto_web_68f59e60_fig16.webp)
+![原站图表 · Three bar charts showing the effect of reasoning on VLA-familiar tasks with VLA and LLM…](assets/auto_web_68f59e60_fig17.webp)
+![原站图表 · Four bar charts showing how different reasoning levels and a perceptual aid affect vario…](assets/auto_web_68f59e60_fig18.webp)
+![原站图表 · Three charts showing performance ranges, from average first attempt to average best atte…](assets/auto_web_68f59e60_fig19.webp)
+![原站图表 · Three bar charts showing various models' performance on LIBERO-40 under three context tr…](assets/auto_web_68f59e60_fig20.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 核心机制与关键数据
 
 #### 1. 终局目标与商业切入点分歧

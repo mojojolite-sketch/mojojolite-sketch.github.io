@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 443" width="960" height="443" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="443" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 分布式计算</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">AWS 模式 vs 高杠杆债务融资 Neocloud</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">阶梯式 CapEx、产能分配与 Neocloud 风险对比</text>
+  <rect x="34.0" y="96" width="437.0" height="285" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="437.0" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">AWS 模式（Garman 口径）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">融资与现金流结构</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">依靠数百万客户长期协议（通常 3 至 6 年，部分 5 至 10 年）支撑内生现金</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">流</text>
+  <line x1="50.0" y1="201" x2="455.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">工作负载构成</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">以核心通用计算、HPC、网站、备份存储、数据库与分布式推理为主</text>
+  <line x1="50.0" y1="253" x2="455.0" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">客户集中度</text>
+  <text x="50.0" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">分散于数百万企业、政府与开发者；即使模型层集中于 Anthropic/OpenAI，</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">终端调用方仍分散于数千家应用企业</text>
+  <line x1="50.0" y1="321" x2="455.0" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">单一客户失效冲击</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">终端需求平滑切换至其他模型或开源权重模型，底层服务器可无缝复用</text>
+  <rect x="489.0" y="96" width="437.0" height="285" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="489.0" y="96" width="437.0" height="5" rx="2" fill="#1E563A"/>
+  <text x="505.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">高杠杆债务融资 Neocloud（Garman 口径）</text>
+  <text x="505.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">融资与现金流结构</text>
+  <text x="505.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">高度依赖相对高利率债务融资，现金流时间错配容错空间极窄</text>
+  <line x1="505.0" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">工作负载构成</text>
+  <text x="505.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">高度集中于超大规模模型训练集群</text>
+  <line x1="505.0" y1="237" x2="910.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">客户集中度</text>
+  <text x="505.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">高度集中于极少数头部大模型训练买方</text>
+  <line x1="505.0" y1="289" x2="910.0" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">单一客户失效冲击</text>
+  <text x="505.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">单一大客户撤单或延迟付款即可能击穿债务偿付边界</text>
+  <text x="34.0" y="407.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 AWS CEO on the state of AI inference 原文表格自动编译</text>
+</svg>

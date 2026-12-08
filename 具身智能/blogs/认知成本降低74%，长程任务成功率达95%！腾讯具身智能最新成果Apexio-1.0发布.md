@@ -33,6 +33,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 > 口径与利益披露：本文全部架构细节、消融对照与实验指标直接核验自官方 34 页技术报告 PDF、GitHub 开源仓库中英文 README 与 Hugging Face 官方模型卡（arXiv 编号与 Tairos 独立技术正文尚待上线）。项目由腾讯研发团队自主发布并开源，连续运行场景仅覆盖单一茶水间且依赖自然异常发生，尚无第三方独立复现报告。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Hy-Embodied-Apexio-1.0 architecture: On-Demand Cognition (Sys2 & Sys1) above the Always…](assets/auto_web_10a84df1_fig1.webp)
+![原站图表 · Task success rates on the RoboTwin 2.0 Co-train benchmark: Hy-Embodied-Apexio-1.0 agains…](assets/auto_web_10a84df1_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 核心机制与关键数据
 
 ![认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成…：任务成功率 (%)对比](assets/auto_10a84df1_bar.svg)

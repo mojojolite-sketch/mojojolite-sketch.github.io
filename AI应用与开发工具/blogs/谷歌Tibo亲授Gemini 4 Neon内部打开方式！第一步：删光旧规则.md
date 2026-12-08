@@ -34,8 +34,11 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 > 口径与利益披露：实操方法论作者 Philipp Schmid 就职于 Google Research，底座模型定价、能力排名与脚手架对比数据均源自 Google DeepMind 官方公告及其引用的第三方基准与 Google Antigravity 内部测试，存在明确的品牌与平台绑定立场。
 
 <!-- primary-visual-gallery:begin -->
-![原站图表 · a benchmark table](assets/auto_web_77581dff_fig1.webp)
-![原站图表 · a chart showing AA Index v5.01 cost per task](assets/auto_web_77581dff_fig2.webp)
+![原站图表 · Legacy vs lean Gemini 4 Neon stack](assets/auto_web_77581dff_fig1.webp)
+![原站图表 · On-demand skill and tool loading](assets/auto_web_77581dff_fig2.webp)
+![原站图表 · Context retention and phase handoffs](assets/auto_web_77581dff_fig3.webp)
+![原站图表 · a benchmark table](assets/auto_web_77581dff_fig4.webp)
+![原站图表 · a chart showing AA Index v5.01 cost per task](assets/auto_web_77581dff_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、核心机制与关键数据

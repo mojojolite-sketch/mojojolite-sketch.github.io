@@ -31,6 +31,20 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 - 背景与归属（口径与利益相关方披露）：一手发布主体为 BAIR 及 FrontierCS 团队（通讯作者 Hanchen Li / Qiuyang Mang / Wenhao Chai，指导教授包括 Ion Stoica、Matei Zaharia、Joseph E. Gonzalez、Alvin Cheung 等 61 位学者）；项目算力由 Modal 主赞助，并获 Kaggle、Laude Institute Slingshot、Scale AI、Handshake 与 Snorkel AI 支持，能力尺度 FCI 复用 Epoch AI 的 ECI 开源方法；论文、开源代码与榜单数据以学术开源协议发布，无商业模型站台利益绑定。
 - 核心实证与边界：2026-12-02 博客发布的 20 模型快照中，Claude Opus 5.5（Claude Code）以 28/48 项通过（58%）居首，Gemini 4 Carbon 与 Gemini 4 Argon 各过 26 项，Claude Sonnet 5.5 过 24 项，GPT-6 Astra 过 22 项，论文早期 12 模型测试中有 16 项（占三分之一）零模型通过；2026-12-03 官网实时榜单扩展至 26 模型，GPT-6.2 Astra（Codex CLI）升至 32/48（66.7%，FCI 61.9）。核心边界在于单次提交必须击败全部指标与全部隐藏负载（48 项公开集之外另有逾 100 项私有集未公开），且评测高度耦合模型配套 Harness 与预算上限。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: FrontierCS 2. Each task removes a paper’s key contribution; agents must bea…](assets/auto_pdf_a90cf97e_fig1.webp)
+![原论文 p.3 · Figure 2: Pass rate. Share of each agent’s runs whose final submission beats the huma…](assets/auto_pdf_a90cf97e_fig2.webp)
+![原论文 p.7 · Figure 3: FrontierCS 2 task building. We delete the paper’s contribution from its own…](assets/auto_pdf_a90cf97e_fig3.webp)
+![原论文 p.8 · Figure 4: FrontierCS 2 judge. Each colored box is a sandbox. The agent’s sandbox reac…](assets/auto_pdf_a90cf97e_fig4.webp)
+![原论文 p.9 · Figure 5: Pass rate and cost. Each point is one agent: pass rate on the y-axis agains…](assets/auto_pdf_a90cf97e_fig5.webp)
+![原论文 p.10 · Figure 6: Final score against the human reference. Each faint point is one run’s fin…](assets/auto_pdf_a90cf97e_fig6.webp)
+![原论文 p.11 · Figure 7: FrontierCS Capabilities Index. Each bar shows an agent’s FCI from 0 with i…](assets/auto_pdf_a90cf97e_fig7.webp)
+![原论文 p.12 · Figure 8: Test-time scaling. FCI of each agent against the cost budget per run, in U…](assets/auto_pdf_a90cf97e_fig8.webp)
+![原论文 p.13 · Figure 9: QuarterPIR bytes per lookup. Bytes per private lookup on the 67-million-en…](assets/auto_pdf_a90cf97e_fig9.webp)
+![原论文 p.14 · Figure 10: BBQ clock period and circuit size. Each point is one agent’s circuit on t…](assets/auto_pdf_a90cf97e_fig10.webp)
+![原论文 p.15 · Figure 11: SVG-EAR time and PSNR. Each run’s mean time per clip and mean PSNR agains…](assets/auto_pdf_a90cf97e_fig11.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、任务构造机制与全指标全负载通过门槛
 
 1. 减法构造与 Pumpkin 双沙盒隔离：FrontierCS 2 覆盖 13 个计算机科学领域共 48 项公开研发任务（涵盖 MLSys、HPC、Architecture、Network、Database、Cryptography、Security、Robotics、Machine Learning、Programming Languages、Software Engineering、Theory 与 Bioinformatics，多源自 VLDB、SIGMOD、NSDI、POPL、PLDI、PPoPP、SC、ECCV 等顶会）。每项任务保留原论文完整代码库并删除贡献函数（以 ECCV 2026 视频稀疏注意力 SVG-EAR 为例，删去误差感知注意力类及聚类均值、精确簇对选择与其余估算 3 个核心例程），仅允许智能体修改原文件。运行时采用 Pumpkin 编排，Agent 持有无外网权限的代码沙盒（GPU 任务可临时租用开发 GPU），Judge 独立掌握评估器、原作者参考解（Human Reference）及隐藏测试集。

@@ -31,6 +31,15 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggreg
 - 背景与归属：本文核心技术依据源自 DeepSeek-AI 在 GitHub 官方仓库维护的《DeepSeek V4.1 Flash Inference Deployment Q&A》、DeepInfer 开源文档及 DeepSeek API 官方定价与上下文缓存指南。==场景与利益披露==：DeepSeek 于 2026 年 10 月 20 日以 Apache 2.0 协议开源离线推理框架 DeepInfer，并以 MIT 协议开源协议转换组件 deepseek-recipe，但明确将与内部基础设施深度耦合的 kvcache-store 缓存管理、E/P/D 跨节点调度及副本负载均衡模块保留闭源。该披露组合既服务于开源生态对 DeepSeek V4.1 Flash 的兼容部署，也用于向产业界与 API 客户证明其双硬件平台（NVIDIA SM100 与华为昇腾 950DT）的集群产出与极低缓存命中定价的可持续性。
 - 核心实证与边界：官方披露单一推理集群日吞吐达 ==155 万亿 Token==，专用 3FS 缓存池规模约 ==100 PiB==（每在线 GPU 对应约 ==14.4 TB== 逻辑缓存容量）；推荐单台缓存服务器配备 ==20 块 30.73 TB SSD==（单机容量超 ==600 TB==），提供至少 ==40 GB/s== 读取吞吐与 ==5 GB/s== 写入吞吐。在 DeepSeek API 谷时段定价下，DeepSeek V4.1 Flash 缓存命中输入单价为 ==0.003 美元/百万 Token==，未命中为 ==0.15 美元/百万 Token==（相差 ==50 倍==），谷时单加速卡每小时收入为 ==17.6 美元==（Ascend 950DT-PC16 UBL128）与 ==47.5 美元==（NVIDIA SM100）。实证边界在于：开源版 DeepInfer 仅提供离线批量推理，最小高效部署单元需 ==64 卡 Prefill + 64 卡 Decode（共 128 卡）==，开源 FlashMLA 解码核因缺少一项手写 SASS 优化较内部版慢 5%–10%（端到端差距不超过 5%），且 50 倍价差仅针对从第 0 个 Token 起完全前缀匹配的输入部分，不包含输出 Token 计费。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · DeepSeek V4.1 Flash inference system architecture](assets/auto_web_5b035682_fig1.webp)
+![原站图表 · EP8 vs. EP64 decode throughput](assets/auto_web_5b035682_fig2.webp)
+![原站图表 · Prefill: non-cached input throughput vs. latency](assets/auto_web_5b035682_fig3.webp)
+![原站图表 · Decode: output throughput vs. per-user speed](assets/auto_web_5b035682_fig4.webp)
+![原站图表 · Prefill: non-cached input throughput vs. latency](assets/auto_web_5b035682_fig5.webp)
+![原站图表 · Decode: output throughput vs. per-user speed](assets/auto_web_5b035682_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、百 PiB 级 3FS 缓存池与存储服务器硬件拓扑
 
 DeepSeek V4.1 Flash 推理系统立项时确立了三项底层目标：兼容多厂商加速器、围绕常规 8 卡（Prefill）与 64–128 卡超节点（Decode）组织算力、以及实现超过 72 小时的 KV 缓存长周期留存。为避免将昂贵的主机 DRAM 或计算节点本地盘绑定为缓存层，DeepSeek 将持久化块状 KV 缓存（主 KV 与索引器 K）统一存放在独立的 ==3FS 分布式文件系统== 集群中，其核心工程设计如下：

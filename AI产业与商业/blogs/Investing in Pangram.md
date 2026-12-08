@@ -30,6 +30,16 @@ topic_confidence: 0.5974
 - 背景与归属：本文首发于 Andreessen Horowitz（a16z）官方 Substack 通讯（2026 年 12 月 3 日），作者为 a16z 投资合伙人 Olivia Moore。利益披露方面，a16z 系 Pangram 本轮 5000 万美元 Series A 领投方，且 Olivia Moore 随本轮投资加入 Pangram 董事会（Board），全文属于领投机构立场下的投资备忘录，天然侧重正面商业叙事与低误报优势，未充分展开争议案例、未披露估值与营收财务指标。
 - 核心实证与边界：备忘录披露 Pangram 公开研究误报率约为万分之一（1/10,000），并在 GPT-6 Astra 发布当日对其输出取得 99.6% 检测准确率。本工作台核查外部实证与工程边界发现：芝加哥大学学者 Brian Jabarian 与 Alex Imas（2025）工作论文测试证实 Pangram 在多数阈值下误报率接近零（假阴性率约 2%–4%）；但 CEO Max Spero 向 Fast Company 透露，面对未专门训练过的「拟人化改写器（humanizer）」工具时，检出率会降至 50%–70%，且 Pangram 模型卡及第三方测试显示其在 50 词以下短文本与非英语多语种样本（18 种语言漏检率 1.99%）上的可靠性明显下降。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.2 · Figure 1: Training process for the Pangram AI-generated text classifier. An initial c…](assets/auto_pdf_9c334156_fig1.webp)
+![原论文 p.3 · Figure 2: Overall results. (Left): Accuracy by detection method. (Right): False posit…](assets/auto_pdf_9c334156_fig2.webp)
+![原论文 p.4 · Figure 3: Accuracy by Domain. Pangram outperforms GPTZero and Originality on all 10 d…](assets/auto_pdf_9c334156_fig3.webp)
+![原论文 p.5 · Figure 4: False Positive and False Negative Rates by Domain. Other models show bias t…](assets/auto_pdf_9c334156_fig4.webp)
+![原论文 p.6 · Figure 5: Recall at 1% FPR by LLM that generated the AI text. Pangram’s performance r…](assets/auto_pdf_9c334156_fig5.webp)
+![原论文 p.7 · Figure 6: False positive rates on the TOEFL benchmark. Pangram is the only model to a…](assets/auto_pdf_9c334156_fig6.webp)
+![原论文 p.11 · Figure 7: Scaling laws: loss and accuracy against number of training examples seen.…](assets/auto_pdf_9c334156_fig7.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 投资逻辑：内容泛滥下的「人类输入」稀缺性
 
 在生成式 AI 能够以近乎零边际成本按需无限生成文本、图像与视频的环境下，内容供给不再稀缺，可验证的「人类输入（human input）」成为核心稀缺资产。a16z 将 Pangram 定位为使人类输入可验证的基础设施层。

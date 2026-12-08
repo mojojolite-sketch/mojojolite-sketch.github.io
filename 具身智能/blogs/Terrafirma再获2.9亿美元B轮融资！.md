@@ -31,6 +31,10 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
   - 实证与披露边界：公司尚未公开经审计的 GAAP 财务报表、项目级毛利率、设备采购与改装 BOM 成本及资产负债表债务结构（预期营收超 \$90M 与盈利声明均来自 CEO 公开表态）；SEC EDGAR 尚未检索到公开 Form D 文件，BusinessWire 原通稿抓取超时且 Forbes 报道原文受访问限制，部分关于单机改装 4 至 8 小时、极端障碍远程接管与电竞背景操机手招募的细节缺乏一手原始文本逐字核验。
 > 口径与利益披露：核心业务叙事与技术架构来自 TerraFirma 官网、领投方 Felicis 合伙人背书文章及客户 Rogers-O'Brien Construction CIO Todd Wynne 证言，各方均对「混合自主 + 垂直总包」路径持正面立场；本文同时引入第三方行业协会 A3 对工时算术归因与 32 倍市销率估值的独立审视进行平衡校对。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Two charts. Left (illustrative): cost versus autonomy rises sharply as autonomy approach…](assets/auto_web_3c5a2846_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 「混合自主 + 远程一控四机」技术栈与成本拐点
@@ -43,6 +47,8 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 - 三班倒排班与产能爬坡：由于操作员不再受限于偏远工地驾驶室，德州 Mission Control 更易组织早中晚三班倒连续作业（night shifts）。A3 总监 Aaron Prather 给出清晰的工时对照算术：传统单班每天 8 小时作业需 30 天才能累计 240 设备工时；在场地与许可条件允许下，远程三班倒 24 小时连轴转理论上只需 10 天即可完成同等 240 设备工时，这构成了「工期缩短至传统三分之一」的核心物理机制。
 
 ### 二、交叉核查与横向对比
+
+![机制横向对比：TerraFirma vs Bedrock Robotics vs 传统土方承包商](assets/auto_3c5a2846_matrix.svg)
 
 - ✅ 商业形态交叉核查（TerraFirma vs Bedrock Robotics）：对照本工作台《具身基模之上，还有应用层》已归档的同城竞品 Bedrock Robotics（2026 年 10 月以 \$4.1B 估值完成 \$600M C 轮融资，前 Waymo 团队在奥斯汀创立，经历一年驾驶室留人测试后于 2026 年 8 月启动首批无驾驶室人员部署），两家估值数十亿美元的重型施工机器人龙头选择了截然相反的变现层级——Bedrock 向既有建筑承包商销售自主改装套件（轻资产工具输出），TerraFirma 采取自持重资产机队直接竞标土方施工（重资产工程交付）。两条路径均印证重型土方赛道的刚性需求与远程/混合自主先行规律，轻资产技术输出与重资产总包的规模毛利率仍有待双方财报期裁决（`本工作台核查`）。
 - ⚠️ 「3 倍加速」归因与 32 倍营收估值倍数核查：A3 行业分析（2026-12-01）对市场宣传口径提出明确边界修正——TerraFirma 最高 3 倍的项目交付提速主要源自三班倒提升设备日均工作时长（8 小时单班扩至 24 小时），并不代表单台挖掘机单位小时挖掘效率提升 3 倍，且实际工地仍受暴雨天气、设备维保、场地准入与前置工序限制；与此同时，\$2.9B 估值对应 2026 年 \$90M+ 预期营收约为 32 倍市销率（P/S），在建筑行业属极端软件级定价，公司扩容必须持续购置实体机械并承担设备空档期折旧与安全合规兜底责任，在经审计项目毛利率披露前仍存在重资产回报周期验证风险（`本工作台核查`）。

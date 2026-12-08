@@ -30,6 +30,15 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 - 背景与归属：第一作者兼通讯作者为 UC Berkeley 博士/博士后研究员 Kaiyuan Chen（此前主导云机器人框架 FogROS2），共同作者包括 Letian Fu、David Huang、Yanxiang Zhang、Lawrence Yunliang Chen、Huang Huang、Kush Hari、系统领域教授 John Kubiatowicz、AUTOLab 主任 Ken Goldberg，以及 Google DeepMind 研究员 Ashwin Balakrishna、Ted Xiao 与 Pannag R Sanketi。该工作发表于 2025 年 5 月 21 日（DOI：10.48550/arXiv.2505.15558），入选 IEEE ICRA 2025 最佳论文决赛圈并获 AUTOLab 标注为 Best Robot Learning Paper Award（当届共 4153 篇投稿）。场景与利益披露：论文致谢部分明确指出该研究获 Google 部分资金捐赠支持，且三位共同作者来自主导 Open X-Embodiment（OXE）与 RT-1 生态的 Google DeepMind；其工程定位围绕现有 VLA 生态（如 Octo、RLDS）与 HuggingFace LeRobot 的存储和解码痛点构建开源基础设施。
 - 核心实证与边界：在存储压缩方面，相比 OXE 原生 RLDS 格式，Robo-DM 有损压缩（AV1 CRF 30）在 Bridge 等数据集上最高节省空间 73x（摘要称最高 70x），无损压缩（FFV1）节省 6x 至 29x（摘要称 3.5x，ICRT 数据集实测 3.41x）；在解码吞吐方面，顺序加载速度比同为有损视频压缩的 LeRobot 快 5x 至 33x（摘要及正文中最高达 50x），小批量微调 Octo 时加载提速 3.0x。在策略精度方面，以 RT-1 数据集微调 25.6M 参数的 Octo-small 时，验证集图像条件 MSE 由无损的 1.86 升至 1.91（增加 2.6%）；在 Franka Emika 真机 ICRT 抓取任务中，以 75.3x 有损压缩数据训练取得了 15/15（100%）的测试成功率。实验边界在于：基准测试仅在单机工作站（Intel i9-13900K CPU、96 GB RAM、NVIDIA 4070 Ti Super GPU、6 TB NVMe SSD）上以纯 CPU PyAV 解码完成，尚未覆盖 NVDEC GPU 硬解与大规模分布式对象存储直读场景；且该架构大量占用物理内存作解码缓存，当单条轨迹体积较大且仅做单帧细粒度采样时，吞吐会随 batch 增大而下滑。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Fig. 1: Robo-DM can streamline robot data collection, management, and learning. (B) R…](assets/auto_pdf_2aed2f44_fig1.webp)
+![原论文 p.2 · Fig. 2: A File Structure Comparison of RLDS, LeRobot and Robo-DM All formats include…](assets/auto_pdf_2aed2f44_fig2.webp)
+![原论文 p.4 · Fig. 3: How Robo-DM stores an episode of robot data with vision, language and action…](assets/auto_pdf_2aed2f44_fig3.webp)
+![原论文 p.5 · Fig. 4: Episode Per Second Throughput of Robo-DM on Three OXE datasets with Different…](assets/auto_pdf_2aed2f44_fig4.webp)
+![原论文 p.5 · Fig. 5: Concurrent Loading Latency with respect to Episode Size of Robo-DM We compare…](assets/auto_pdf_2aed2f44_fig5.webp)
+![原论文 p.6 · Fig. 6: ICRT Physical Experiment Setup with Robo-DM We setup ICRT to pick up a stuffe…](assets/auto_pdf_2aed2f44_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、行业痛点：TB 级具身数据的存储、出站成本与加载瓶颈
 随着视觉-语言-动作（VLA）模型（如 RT-1、RT-2、Octo、OpenVLA）向跨场景、跨本体泛化演进，遥操作示范轨迹的规模已进入 TB 乃至 PB 级。单条机器人轨迹（Episode）通常包含多路不同采样率的相机视频流、深度图、本体关节状态、动作矩阵与自然语言指令，体积在 1 MB 至 400 MB 之间，结构复杂程度远超 LLM 文本 Token 或 VLM 静态图像。论文指出当前三大主流存储范式各自面临结构性瓶颈：
 - ==云端出站传输成本高企==：在 Google Cloud Platform（GCP）托管的 Open-X-Embodiment v1.1 数据集总量为 8,964 GB（约 8.9 TB），每月存储费用仅约 172 美元，但每完成一次全量下载的出站网络流量费（Egress Cost）高达 172 美元至 1,540 美元（按 GCP 最低 0.02 美元/GB 至跨区最高费率计，且未计入丢包重传开销）。当本地磁盘无法容纳全量数据集时，云端反复拉取会使传输费用迅速超过存储费用。

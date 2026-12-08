@@ -24,6 +24,13 @@ topic_confidence: 0.6423
 
 ## 深度拆解与复核
 
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · A computer screen shows a workspace instructing the use of an NGS Analysis plugin to exp…](assets/auto_web_bf8683c6_fig1.webp)
+![原站图表 · Screenshot of a split-screen bioinformatics workflow. The left panel shows an AI assista…](assets/auto_web_bf8683c6_fig2.webp)
+![原站图表 · Turn a bulk RNA-seq sample sheet, FASTQ bundle, and reference files into a QC-reviewed c…](assets/auto_web_bf8683c6_fig3.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 深度拆解与一手核查
 
 - ==核心结论==：OpenAI 收购 Orchestra Bio 并非再买一个分子生成模型，而是用 ==GPT-Rosalind 推理模型 + Rosalind Workbench 插件层 + Orchestra 药研项目编排 Agent== 补齐从靶点发现到临床试验、CMO 生产与药政申报之间的“人机协同与跨部门调度层（Codex for Scientists）”；但穿透 OpenAI 一手技术发布可见，GPT-Rosalind 在长程药化与生信基准（MedChemBench 27.5%、GeneBench 21.6%）上的绝对准确率仍处于早期辅助区间，药研全流程“注意力瓶颈”的破局尚需经受湿实验交付与临床监管合规的硬检验。

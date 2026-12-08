@@ -28,11 +28,15 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 
 <!-- primary-visual-gallery:begin -->
-![原站图表 · How an autoregressive LLM and a System One Model (Jev) answer the same question.](assets/auto_web_fc7e6b30_fig1.webp)
-![原站图表 · How an LLM Judge generates structured results for an eval.](assets/auto_web_fc7e6b30_fig2.webp)
+![原站原图](assets/auto_web_fc7e6b30_fig1.webp)
+![原站原图](assets/auto_web_fc7e6b30_fig2.webp)
 ![原站原图](assets/auto_web_fc7e6b30_fig3.webp)
 ![原站原图](assets/auto_web_fc7e6b30_fig4.webp)
-![原站原图](assets/auto_web_fc7e6b30_fig5.webp)
+![原站图表 · How an autoregressive LLM and a System One Model (Jev) answer the same question.](assets/auto_web_fc7e6b30_fig5.webp)
+![原站图表 · How an LLM Judge generates structured results for an eval.](assets/auto_web_fc7e6b30_fig6.webp)
+![原站原图](assets/auto_web_fc7e6b30_fig7.webp)
+![原站原图](assets/auto_web_fc7e6b30_fig8.webp)
+![原站原图](assets/auto_web_fc7e6b30_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制

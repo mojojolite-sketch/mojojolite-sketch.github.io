@@ -34,6 +34,10 @@ topic_confidence: 0.9653
 
 > 口径与利益披露：本导读以 PubMed 摘要与作者元数据（PMID 43086428）、Crossref DOI 记录（`10.1038/s41586-026-11338-1`）及腾讯开源仓库 `TencentAI4S/ori/projects/oridtp` 为直接一手核验锚点；Nature 付费墙正文内的部分实验剂量、样本量与算力配置参数标注为待完整原文复核；腾讯 AI for Life Sciences Lab 作为研究发布方具有展示其平台有效性的立场倾向。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · image](assets/auto_web_9f3e6773_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 解耦三模块架构：`PepDif` + `PepDRL` + `PepDAF`

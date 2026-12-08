@@ -36,6 +36,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Figure 2 The two policy architectures. Left: the original SuperMimic architecture. An ML…](assets/auto_web_da057e99_fig1.webp)
 ![原站图表 · Figure 3 Return versus training time on a single H100. The gray line is taken from the S…](assets/auto_web_da057e99_fig2.webp)
+![原站图表 · Figure 5 The two video encoders. Left: the scaled-down V-JEPA, in which patch tokens pas…](assets/auto_web_da057e99_fig3.webp)
+![原站图表 · Figure 6 The same test video under the five kinds of perturbation (each at its strongest…](assets/auto_web_da057e99_fig4.webp)
+![原站图表 · Figure 7 The two denoisers. Left: the original DIAMOND architecture, in which the histor…](assets/auto_web_da057e99_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、核心机制与关键数据

@@ -30,6 +30,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 背景与归属：本组一手实证由多方独立开源项目与顶会论文共同构成，涵盖社区开发者实验（RomanSlack 的 `jev-drone`、Fazal Ali 的 `jev-robotics-demo`、Rok Benko 的 `quackd`、Tarun Tomar 的 `jev-askable-arm`）、模型相关方演示（Standard Agents 的 `JevPilot`，Andrew Boyd 为 Standard Agents 创始人并深度参与 TypeSafe AI / Jev 生态推广，存在明确产品展示的利益相关属性）、去中心化机器人评测网络（OpenRoboto AI 的 `jev-robot-control`，隶属 Bittensor 80 号子网生态，同样存在特定算力与评测生态的场景与利益关联），以及学术界 VLA 双系统与流式动作研究（NeurIPS 2025 `Fast-in-Slow`、ICLR 2026 `DualVLN`、RSS 2026 `AR-VLA`）。各方发布语境横跨产品技术验证与同行评审论文，结论适用范围存在显著分化。
 - 核心实证与边界：在仿真对比中，`jev-drone` 单次 65 秒运行借助 Jev（约 2.5 Hz，中位延迟 0.11 秒，80 次调用）飞越全部 77.5 米五关障碍（无 Jev 基线在 3 个种子下均止步于 17.7 米）；`jev-robotics-demo` 的 Franka 堆叠方块单次记录中 Jev 耗时 19.1 秒、成本 0.0006 美元（对比 Claude Opus 5 含重试耗时 158.8 秒、成本 0.75 美元）；`jev-robot-control` 的 xArm7 抓取苹果单次种子 0 对比中，Jev 1.13 耗时 181.847 秒、API 成本 0.018825 美元完成放置（GPT-6 Astra 低推理模式成本 5.933624 美元，GPT-4.1 mini 达 160 周期上限未完成）。但实证边界极为严格：所有 Jev 机器人抓放与无人机控制均为 MuJoCo 或 ManiSkill 仿真结果，依赖单次运行或单种子记录（`jev-drone` 在早期 3 种子简单场景中 Jev 与基线均通过 0/3），且机械臂项目普遍使用仿真特权几何状态（`xyz` 与接触反馈）或前端经典视觉（`numpy` 深度分割）先行转为文本 JSON，尚无 Jev 端到端闭环控制真实物理机器人的公开验证。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · climbing over a barrier](assets/auto_web_ae417b07_fig1.webp)
+![原站图表 · chasing through the course](assets/auto_web_ae417b07_fig2.webp)
+![原站图表 · threading the sliding gate](assets/auto_web_ae417b07_fig3.webp)
+![原站图表 · Final comparison](assets/auto_web_ae417b07_fig4.webp)
+![原站图表 · Three webcam frames from the run, side by side. Left: the arm folded on the bench with a…](assets/auto_web_ae417b07_fig5.webp)
+![原站图表 · The roboglot ui page in a browser. A sidebar shows the working folder and that nothing i…](assets/auto_web_ae417b07_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 多时间尺度控制拆解：从无人机、自动驾驶到机械臂的四种接入实验
 上游开源仓库展示了 Jev 在不同具身平台中的统一接口设计：底层代码负责感知提取、可行动作空间生成、运动学求解与安全兜底，Jev 在中间层对有限候选集执行快速概率裁决。
 

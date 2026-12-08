@@ -30,6 +30,11 @@ topic_confidence: 0.9282
 - 背景与归属：核心文本源自 Linear 联合创始人兼 CEO Karri Saarinen 于 2025 年 5 月在 Figma Config 大会发表的主题演讲，并于 2025 年 5 月 27 日发表于 Linear 官方博客《Why is quality so rare?》，辅以 Linear 官方 2025 年 6 月 C 轮公告及 2026 年 8 月《Sharing Linear's growth with the people building it》披露的经营数据，以及 a16z 旗下社区平台 Cosign 的 High taste companies 榜单。利益相关与场景披露：Karri Saarinen 曾任 Airbnb 首席设计师及 Coinbase 创始设计师，其论述天然服务于 Linear 在企业级研发工具市场对传统工具 Atlassian Jira 的「差异化对位（Counter-positioning）」，旨在论证高标准设计品味与商业规模化并不互斥，并为 Linear 自身拒绝高频 A/B 测试、坚持小团队与零付费买量的路线提供合法性叙事。
 - 核心实证与边界：一手信源披露的核心量化事实包括：Linear 于 2019 年创立（2020 年 6 月公开发布），成立第 2 年实现盈利，成立第 4 年在营销支出近乎为零（外部披露早期累计营销花费约 3.5 万至 3.6 万美元）的情况下积累超过 10,000 家付费企业客户；2025 年 6 月完成 8,200 万美元 C 轮融资时估值达 12.5 亿美元、付费企业超 15,000 家；2026 年（成立第 7 年）年经常性收入 ARR 正式突破 1 亿美元，付费企业增至 40,000+ 家，净收入留存率（NRR）高达 177%，并于 2026 年 8 月以 25 亿美元估值完成 9,900 万美元员工股权要约回购，同时其 AI Agent 平台已覆盖 95% 的付费工作区并生成 50% 的新建任务，客户涵盖 OpenAI（扩展至约 3,000 名用户）、Cursor、Salesforce、Figma、Ramp、Cognition 等。实证边界在于：该样本集中于高工程密度、重视响应速度与极简工作流的科技企业及 AI 原生团队，其「零传统 PM 交接、拒斥重度配置」的意见化模型难以直接平移至强合规审批、高度定制化或非软件主导的传统大型组织；此外，企业财务利润率明细与细分获客漏斗未经公开审计披露。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · The cycle of craft: Craft leads to new technology which enables us to build faster which…](assets/auto_web_3a64ce7d_fig1.webp)
+![原站图表 · A venn diagram with three circles: Belief, care, and craft. Quality happens at the inter…](assets/auto_web_3a64ce7d_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、技术周期与 Craft 的流失及复兴
 
 Karri Saarinen 在《Why is quality so rare?》中提出了一个贯穿制造史与软件史的「工艺周期（The cycle of craft）」框架：人类虽然拥有史上最强的技术与知识积累，但大量工业品与软件依然呈现未完成、易损与平庸的特征，根源在于创作者在效率红利中失去了对 Craft 的投入。

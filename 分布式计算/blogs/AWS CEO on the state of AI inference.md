@@ -49,6 +49,8 @@ Amazon CEO Andy Jassy 在 2026 年初曾提出 AWS 到 2036 年可达约 6000 �
 
 ### 阶梯式 CapEx、产能分配与 Neocloud 风险对比
 
+![机制横向对比：AWS 模式 vs 高杠杆债务融资 Neocloud](assets/auto_cd46a5fe_matrix.svg)
+
 面对二级市场对 CoreWeave 等 Neocloud 及数字资产财库（DAT）相关算力交易集中度风险的担忧，Garman 认为行业风险属于局部风险，未构成系统性风险。
 
 | 维度 | AWS 模式（Garman 口径） | 高杠杆债务融资 Neocloud（Garman 口径） |

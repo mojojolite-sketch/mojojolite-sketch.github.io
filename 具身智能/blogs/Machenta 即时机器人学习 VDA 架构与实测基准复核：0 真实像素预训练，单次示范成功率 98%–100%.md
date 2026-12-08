@@ -30,6 +30,16 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 - 背景与归属：本条目依托无利益绑定的第三方开源工程笔记 `ImChong/Robotics_Notebooks`（2026-11-17 更新），并与 Machenta 官方博客（2026-10-27）及直系学术前作 Instant Policy（[arXiv:2411.12633](https://arxiv.org/abs/2411.12633)）三方交叉审计；底层测试成绩来自 Machenta 官方宣传页，ImChong 与本工作台核查均采用工程可验收视角剥离公关包装。
 - Empirical 核心结果与实证边界：本工作台核查确认，VDA 在 3 项自复位刚体基础任务 1 小时连续压测中记录到积木入碗 74/74（100%）、螺丝刀往返交接 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，后者的 2 次失败源于碰撞与运动学受限，说明策略仍缺少全身主动避障边界；此外截至 2026-11-17 官方未公布任何代码、模型权重、网络参数量、控制频率（Hz）及动作空间细节（且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声），现阶段仅适合作纯仿真上下文学习演示案例，尚不具备工业精密产线可复现交付依据。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: Instant Policy acquires skills instantly after providing demos at test time…](assets/auto_pdf_db6f49d0_fig1.webp)
+![原论文 p.3 · Figure 2: (Left) A local graph, Gl, representing the robot’s state (blue nodes) and l…](assets/auto_pdf_db6f49d0_fig2.webp)
+![原论文 p.4 · Figure 3: (Left) High-level structure of the network used to train graph-based diffus…](assets/auto_pdf_db6f49d0_fig3.webp)
+![原论文 p.7 · Figure 5: Attention weights visualised on sub-graph edges at two different timesteps…](assets/auto_pdf_db6f49d0_fig5.webp)
+![原论文 p.8 · Figure 6: Validation loss curves for three different model sizes.](assets/auto_pdf_db6f49d0_fig6.webp)
+![原论文 p.9 · Figure 7: The 16 tasks used in our real-world evaluation.](assets/auto_pdf_db6f49d0_fig7.webp)
+![原论文 p.9 · Figure 8: Objects used in the generalisation ex- periment (numbers indicate their usa…](assets/auto_pdf_db6f49d0_fig8.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 本条目依托第三方技术社区 `ImChong/Robotics_Notebooks` 对 Machenta 发布的工程向审计笔记（[machenta-instant-robot-learning.md](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md)），并与 Machenta 官方首发博文及前序论文 [Instant Policy](https://arxiv.org/abs/2411.12633) 对账，重点剥离公关叙事、还原「可验收指标与黑盒边界」：
@@ -61,10 +71,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | MolmoAct2（Ai2，2026-05） | 3.3M 具身推理 + 720h 双臂 YAM + 过滤版 DROID/SO100 | 全开源（权重、代码、数据集与 FAST 分词器全公开） | LIBERO 平均 97.2%（Think 版 98.1%），CUDA Graph 均摊 55.79 Hz；局限为仅 3 类训练本体零样本可用 |
 
 ### 核心观点
-
-![原论文 p.1 · Figure 1: Instant Policy acquires skills instantly after providing demos at test time…](assets/auto_pdf_db6f49d0_fig1.png)
-
-![原论文 p.3 · Figure 2: (Left) A local graph, Gl, representing the robot’s state (blue nodes) and l…](assets/auto_pdf_db6f49d0_fig2.png)
 
 - ==观点==：ImChong/Robotics_Notebooks 对 Machenta VDA 的核心价值判断精准成立——VDA 证明了「纯仿真元学习 + 真实单次示范对齐环境」可以在跨本体简单刚体操作上跑出高稳定性（98%–100% 自复位短程压测），大幅压低换线示范门槛；但在官方开源可复现评估管线或公布控制频率、力反馈接口及第三方长程精密装配测评之前，所有「零微调通用化」宣称均只能划定在「刚体抓取与中低公差整理」实验室原型区，不构成工业产线免适配替代依据。
 

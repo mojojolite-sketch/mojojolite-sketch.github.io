@@ -29,6 +29,16 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 - 背景与归属：由商用 AI 数据采集与标注外包商 [Unidata](../entities/companies/Unidata.md) 发布（Production Workflow 技术披露），涉及头显硬件与 [Ouster (Stereolabs)](../entities/companies/Stereolabs.md) 工业相机的组合集成；文章带有明确的商业获客属性，用于向具身模型客户推广其现货数据集与外包数采服务。
 - 核心实证与边界：工程实测基于 4,050 小时商业采集成品（含 2,321 小时单头显方案与 1,729 小时多目方案，另附 1,000 小时 Robotic Household Activities Dataset），选型关键在于 `Pico 4 Ultra`（Snapdragon XR2 Gen 2、12 GB 内存、Wi-Fi 7）通过 `PXR_CameraImage` 可达 1280×960 / 89 fps 并支持 24 点全身追踪，避开了 Meta Quest 3（8 GB 内存、`PassthroughCameraAccess` 限 60 Hz）、Apple Vision Pro（受限 `Enterprise API`）与 Project Aria（仅限研究）的商用限制。本工作台核查确认，其腕部加装 `ZED X One GS` 与 `ZED X Mini` 后放弃硬件 genlock，改用每 500 ms 一次 WebSocket NTP 软件同步（典型偏差 2–3 ms、均值警告 6 ms、P95 报错 11 ms、起止漂移限 5 ms 内），且明确不交付世界系相机位姿与逐帧标注，在高速亚秒级抓握闭合瞬间存在时间与尺度折损，更适合充当高性价比原始视听与骨骼流供给（无法替代精密力控真值采集）。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Fig. 1: EgoMimic unlocks human embodiment data—egocentric videos paired with 3D hand…](assets/auto_pdf_11321de3_fig1.webp)
+![原论文 p.3 · Fig. 2: Our human data system uses Aria glasses to capture Egocentric RGB and uses it…](assets/auto_pdf_11321de3_fig2.webp)
+![原论文 p.4 · Fig. 3: a) Action normalization: The pose distributions are differ- ent between hand…](assets/auto_pdf_11321de3_fig3.webp)
+![原论文 p.4 · Fig. 4: Architecture of the joint human-robot policy learning frame- work. The model…](assets/auto_pdf_11321de3_fig4.webp)
+![原论文 p.5 · Fig. 5: We evaluate EgoMimic across three real world, long-horizon manipulation tasks…](assets/auto_pdf_11321de3_fig5.webp)
+![原论文 p.6 · Fig. 6: We highlight EgoMimic’s success, as well as failure modes, for instance (e) f…](assets/auto_pdf_11321de3_fig6.webp)
+![原论文 p.7 · Fig. 7: Evaluation Results on Policy Generalization. (a) We evaluate the policy on th…](assets/auto_pdf_11321de3_fig7.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与双套生产级采集架构
 
 1. 为什么单头显方案管不了精细操作？两套硬件拓扑拆解
@@ -63,10 +73,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | Generalist AI (Edge-Zero UMI) | 无源注塑 1-DoF UMI + SD 卡物理快递 | 云端 Airflow 4 离线 6-DoF 解算 + 10 PB AV1 | 端侧极简零同步摩擦、已跑通 100 万h；仅单自由度刚性夹爪，缺全身与触觉 |
 
 ### 核心观点
-
-![原论文 p.1 · Fig. 1: EgoMimic unlocks human embodiment data—egocentric videos paired with 3D hand…](assets/auto_pdf_11321de3_fig1.png)
-
-![原论文 p.3 · Fig. 2: Our human data system uses Aria glasses to capture Egocentric RGB and uses it…](assets/auto_pdf_11321de3_fig2.png)
 
 - ==观点==：Unidata 的实践证明消费级 XR 头显（`Pico 4 Ultra` 凭借 12 GB RAM 与开放 `PXR_CameraImage`）配合外挂腕部 `ZED` 与 `Jetson Orin` 已足以支撑千小时级全身移动与中等精度操作采数，是中小研发团队免于从头流片硬件的最快过渡路径；但当具身基模采购标尺从“有视频+骨骼”转向“硬同步毫米级接触真值 + 力/触觉信号”时，纯软件 NTP（11 ms P95 容忍度）与不交付世界系相机轨迹的消费头显组合在精细灵巧操作上的天花板会迅速显现。
 

@@ -32,6 +32,13 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 - 背景与归属：核心发布方为半导体厂商 AMD（自适应与嵌入式计算事业部 AECG 高级副总裁兼总经理 Salil Raje 主导业务阐述）及被收购方 Robotec.ai（联合创始人兼 CEO Michał Niezgoda）。场景与利益披露：本次收购是 AMD 推进 Physical AI 商业生态的关键落子，核心利益在于通过免费或低门槛的开源/商用仿真工具链锁定下游机器人开发流程，进而拉动 Ryzen AI Embedded、Kria AI SOM 与 Instinct GPU 出货；需注意相关软件生态兼容性与硬件性能对比高度依赖厂商自述与官方基准，独立第三方端到端实测尚未充分公开。
 - 核心实证与边界：1）已披露工程实证包括 Robotec.ai 的三大商业平台（RoSi、AIKROS 最高 10,000 倍实时仿真加速与 15,000–35,000 EUR/年订阅定价、SLINGSHOT 7 天现场数字孪生交付），以及双方自 2025 年 10 月起的联合落地（AMD Kria SOM 数字孪生、AMD Silo AI 基于 Instinct/ROCm 的场景重建、联合 Liquid AI 在 Ryzen AI 迷你主机上运行仓储视觉语言模型移动操作臂演示）；2）三周前（2026 年 11 月 16 日）AMD 刚完成对李飞飞联合创立的 World Labs 的收购（全股票交易，估值约 82 亿美元）；3）实证边界在于 Robotec.ai 交易金额、团队并入形式以及其仿真平台与 World Labs 世界模型（Marble/Atlas）的整合时间表均未披露。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · AIKROS interface](assets/auto_web_c3ecb094_fig1.webp)
+![原站图表 · RoSi interface](assets/auto_web_c3ecb094_fig2.webp)
+![原站图表 · Simulation interface showing an autonomous vehicle navigating a city street with real-ti…](assets/auto_web_c3ecb094_fig3.webp)
+![原站图表 · Autonomous forklift navigating a warehouse aisle with real-time object detection and dep…](assets/auto_web_c3ecb094_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、标的技术底座：Robotec.ai 的三层仿真矩阵与开源标准卡位
 
 Robotec.ai 成立于 2019 年，总部位于波兰华沙，员工规模约 50 至 60 人，核心客户覆盖仓储物流、矿业、农业、半导体制造（如 Analog Devices 产线数字孪生）及自动驾驶等领域。在技术定位上，Robotec.ai 将自身软件拆分为三款商业化核心产品及若干开源底层组件：

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 591" width="960" height="591" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="591" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI训练与数据</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">沐晨科技 vs Mercor vs Handshake AI</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比：沐晨科技 vs Mercor vs Handshake AI</text>
+  <rect x="34.0" y="96" width="285.3" height="433" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">沐晨科技（Muchen AI）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">工商主体与团队体量</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">重庆沐晨人工智能科技有限公司（2024 年 2 月</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">成立），截至 2026 年 8 月员工超 1000 人</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">融资与商业规模</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">未披露公开 VC 融资；媒体称 2026 年 11 月单月</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">开票额较 1 月约 10 倍（缺绝对额，已标缺口）</text>
+  <line x1="50.0" y1="269" x2="303.3" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">任务定义与执行环境</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">Muchen Data 公开 94 组数据集；样题采用</text>
+  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">Harbor 格式与 Docker；内部以 MES /</text>
+  <text x="50.0" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">Workbench 录制轨迹</text>
+  <line x1="50.0" y1="353" x2="303.3" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">供给与质量闭环</text>
+  <text x="50.0" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">金字塔三层协作 + Muchen Journey 双账本认证</text>
+  <text x="50.0" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">+ Muchen Work 封装 Skill/插件 + 企业存量数</text>
+  <text x="50.0" y="415.0" fill="#2E322F" font-size="11.8" font-weight="400">据采买</text>
+  <line x1="50.0" y1="437" x2="303.3" y2="437" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="451.0" fill="#5A554C" font-size="11.2" font-weight="400">公开基准与透明度</text>
+  <text x="50.0" y="467.0" fill="#2E322F" font-size="11.8" font-weight="400">Muchen Data 上线 94 组卡片及少数样题说明（</text>
+  <text x="50.0" y="483.0" fill="#2E322F" font-size="11.8" font-weight="400">如 thermal-ecm-transfer），缺系统级论文</text>
+  <text x="50.0" y="499.0" fill="#2E322F" font-size="11.8" font-weight="400">与开源仓库</text>
+  <rect x="337.3" y="96" width="285.3" height="433" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Mercor</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">工商主体与团队体量</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">旧金山总部（2023 年 4 月创立），超 700 名正</text>
+  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">式员工 + 500 万专业专家池（活跃平均时薪超</text>
+  <text x="353.3" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">$95）</text>
+  <line x1="353.3" y1="217" x2="606.7" y2="217" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">融资与商业规模</text>
+  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">2026 年 11 月完成 $750M D 轮融资，投后估值</text>
+  <text x="353.3" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">$20B（并收购 Deeptune、Sepal AI）</text>
+  <line x1="353.3" y1="285" x2="606.7" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">任务定义与执行环境</text>
+  <text x="353.3" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">开源 Archipelago（Docker + MCP 多软件环境</text>
+  <text x="353.3" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">与快照验证器）及 Harbor 格式（OWE-Bench）</text>
+  <line x1="353.3" y1="353" x2="606.7" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">供给与质量闭环</text>
+  <text x="353.3" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">500 万专家池二元全过制 Rubric + 高阶科研/工</text>
+  <text x="353.3" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">程基准研发团队（Jason Wei 等领衔）</text>
+  <line x1="353.3" y1="421" x2="606.7" y2="421" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="435.0" fill="#5A554C" font-size="11.2" font-weight="400">公开基准与透明度</text>
+  <text x="353.3" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">公开 APEX-Agents（arXiv:2601.14242）、ACE</text>
+  <text x="353.3" y="467.0" fill="#2E322F" font-size="11.8" font-weight="400">（arXiv:2512.04921）、OWE-Bench（</text>
+  <text x="353.3" y="483.0" fill="#2E322F" font-size="11.8" font-weight="400">arXiv:2611.30017）</text>
+  <rect x="640.7" y="96" width="285.3" height="433" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Handshake AI</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">工商主体与团队体量</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Handshake 旗下 AI 部门（旧金山，约 800 名内</text>
+  <text x="656.7" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">部全职专家 + 学科网络）</text>
+  <line x1="656.7" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">融资与商业规模</text>
+  <text x="656.7" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">公开访谈披露约一年达 $1B 年化总收入流水（</text>
+  <text x="656.7" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">Gross Annualized Revenue，净收入未披露）</text>
+  <line x1="656.7" y1="269" x2="910.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">任务定义与执行环境</text>
+  <text x="656.7" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">Docker 仿真复现 Excel、PPT、彭博终端与虚拟</text>
+  <text x="656.7" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">数据室，配自动上下文评分器 Gandalf</text>
+  <line x1="656.7" y1="337" x2="910.0" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">供给与质量闭环</text>
+  <text x="656.7" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">全职内部专家主导长程复杂环境构建 + 自动化评</text>
+  <text x="656.7" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">分器迭代</text>
+  <line x1="656.7" y1="405" x2="910.0" y2="405" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="419.0" fill="#5A554C" font-size="11.2" font-weight="400">公开基准与透明度</text>
+  <text x="656.7" y="435.0" fill="#2E322F" font-size="11.8" font-weight="400">公开 VIALS（arXiv:2608.21357）、CAREBench</text>
+  <text x="656.7" y="451.0" fill="#2E322F" font-size="11.8" font-weight="400">（arXiv:2606.29685）与 ATLAS-Finance 榜单</text>
+  <text x="34.0" y="555.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”生意 原文表格自动编译</text>
+</svg>

@@ -30,6 +30,13 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "inline_pr
 - 背景与归属：两项一手进展均于 2026 年 12 月 7 日前后对外披露。Google Gemini API 团队工程师 Patrick Loeber 与官方 Context Caching 文档公布了 Gemini 4 系列模型的持久化隐式缓存升级；MiniMax 联合北京大学与中国科学院大学团队在 MIT 协议下开源 MiniMax-AI/MFlashKV 仓库并发布技术报告《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》，同步披露其面向 MiniMax M4（MiniMax-M4）的推理底座。利益披露与立场方面，Google 侧旨在优化 Gemini API 多轮 Agent 用户的缓存命中率与推理经济性；MiniMax 侧则围绕自主旗舰模型在 HBM 受限与国产算力（如华为 Ascend 950DT / 950 AIV）环境下的大规模强化学习与并发推理降本增效。
 - 核心实证与边界：Google 公布自 11 月 29 日以来全球缓存未命中约减半、多数场景命中率提升 10% 以上，Gemini 4 SSD 缓存最长保留 12 小时并保持 95% 折扣（按原价 5% 计费），但采用尽力而为（best-effort）策略且排除零数据保留（ZDR）例外项目。MiniMax 在 4 节点 32 块 SSD 集群上回放 429 个 DeepSWE 会话（51,225 次请求，平均 prompt 114.4K token）显示，768 并发时达到全 HBM 方案吞吐的 99.3%（38.5K 对 38.8K token/s，读取停顿 1.7%），在 25 ms 中位 TPOT 目标下达到 53.8K token/s（全 HBM 的 1.39 倍）；实证边界在于上述数值均为 MiniMax 内部回放自测，尚无第三方独立复现，且 MFlashKV 需要模型-存储协同训练，开源仓库目前未包含索引器与 M4 模型权重。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · MiniMax M4 benchmark overview](assets/auto_web_1cd13a9a_fig1.webp)
+![原站图表 · M4 throughput on Huawei 950DT vs NVIDIA GB300](assets/auto_web_1cd13a9a_fig2.webp)
+![原站图表 · Model Pricing (USD)](assets/auto_web_1cd13a9a_fig3.webp)
+![原站图表 · MiniMax-M4 agentic benchmark results and decoding throughput](assets/auto_web_1cd13a9a_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、Google Gemini 4：请求级 RAM 与加密 SSD 双层隐式缓存
 
 Google 在 Gemini 4 全系模型（含 Gemini 4 Neon、Carbon、Hydrogen 与 Argon）与 Interactions API 中仅保留隐式缓存（Implicit Caching），移除手动 `cachedContents` 生命周期管理。多轮 Agent 会话重复提交系统提示、工具定义与历史记录时，服务端对 token 化请求执行从首个 token 开始的最长前缀匹配，最低触发门槛为 4096 token。
@@ -56,6 +63,8 @@ MFlashKV 的核心工程机制拆解为五部分：
 - ==异步双阶段 GPU 驱动 I/O==：开源引擎通过 `mflashkv_target.ko` 内核模块接管离线 NVMe 控制器并暴露 4 KiB 块接口，消除逐次 CPU 提交与 GPU 轮询开销。在 NVIDIA CUDA SM90+ 上由 GPU warp 通过 DOCA GPUNetIO 驱动 RoCEv2 RDMA 队列；在 Ascend 950 AIV 上通过 UDMA 访问本地 CPU URMA 端点。
 
 ### 三、高并发实测表现、横向对比与工程限制
+
+![机制横向对比：Google Gemini 4 持久化隐式缓存 vs MiniMax MFlashKV](assets/auto_1cd13a9a_matrix.svg)
 
 在 429 个 DeepSWE 会话、51,225 次请求（10 倍复制回放，平均 prompt 114.4K token，含历史约 113.8K、新输入约 0.65K、输出约 0.77K）及 4 节点 32 块低延迟 NVMe SSD 的测试中，MFlashKV 与全 HBM、节点本地 DRAM、SGLang HiCache 及预测式预取系统 Janus 的表现如下：
 

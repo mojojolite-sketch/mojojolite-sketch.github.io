@@ -31,6 +31,23 @@ topic_confidence: 0.8047
 - 核心实证与边界：C 轮披露团队规模为 39 人（不足 40 人，工程师少于 30 人，86% 具备科学与技术背景，46% 具备机构买方经验，60% 为女性及少数族裔），已签约前六大前沿 AI 实验室中的 5 家以及量化交易机构、券商与资管机构，在未主动募资的情况下于 B 轮后 4 个月内实现营收翻倍以上增长且维持盈利（[Series C 公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)）；B 轮时以 24 人提前实现月度盈利、营收同比增长 6.65 倍、创立以来企业客户留存率 97%，2024 年 10 月 \$10M A 轮扩展轮（A 轮累计 \$30M）披露营收增长 985% 并新增超 7,000 家客户（[Series B 公告](https://databento.com/blog/databento-raises-97-million-series-b)）。现网已接入 70+ 交易场所、可用存储容量超 100 PB，内部端到端中位延迟 6.1 微秒、架构吞吐上限 1400 万条/秒，Google Cloud VMs 单核全订单簿回放超 1910 万条/秒（[C++23 vs Rust 博客](https://databento.com/blog/why-we-didnt-rewrite-our-feed-handler-in-rust)、[DBN 技术文档](https://databento.com/docs/standards-and-conventions/databento-binary-encoding)）。信息边界方面，沙盒出口策略限制直接拉取 databento.com 完整页面 HTML（HTTP 403 policy），本文仅基于已核验官方公告、工程博客、技术文档快照及 GitHub 公开仓库；官方未披露营收绝对额、毛利率、EBITDA 利润率、\$1.1B 估值对应 ARR 倍数、各客户群体营收占比明细，亦未公开全部 5 家签约前沿 AI 实验室名单及具体合同金额，早年 2021-2023 年负毛利率细节与 A 轮签字后违约投资方名称同样未公开（[Series C 公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)、[Series B 公告](https://databento.com/blog/databento-raises-97-million-series-b)）。
 > 口径与利益披露：核心商业、融资与工程性能数据均来源于 Databento 官方融资公告（Series B/C）、官方工程博客、技术文档及开源仓库（[GitHub databento/dbn](https://github.com/databento/dbn)），带有公司官方发布口径属性；其中 1910 万条/秒单核回放速度注明为 Google Cloud VMs 上的用户实测基准，历史数据 \$0.50/GB 起步价及交易所牌照费零加价透传为公司公开商业口径，未经第三方审计复核。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · The situation 3585f30b55 png](assets/auto_web_f5b0941c_fig1.webp)
+![原站图表 · The problem opra is big 2 031a8f1e38 png](assets/auto_web_f5b0941c_fig11.webp)
+![原站图表 · Slide 12 b83ecef41b jpg](assets/auto_web_f5b0941c_fig2.webp)
+![原站图表 · And it s getting bigger bd6d3c708d png](assets/auto_web_f5b0941c_fig12.webp)
+![原站图表 · Slide 13 5aa16365b5 jpg](assets/auto_web_f5b0941c_fig3.webp)
+![原站图表 · Channel sharding pre and post rebalancing 1bd138f3d0 png](assets/auto_web_f5b0941c_fig13.webp)
+![原站图表 · Slide 14 749fbabfb7 jpg](assets/auto_web_f5b0941c_fig4.webp)
+![原站图表 · Impact of out-of-band computation.](assets/auto_web_f5b0941c_fig14.webp)
+![原站图表 · Slide 16 18899dfbf5 jpg](assets/auto_web_f5b0941c_fig5.webp)
+![原站图表 · Slide 17 0800b3aa45 jpg](assets/auto_web_f5b0941c_fig6.webp)
+![原站图表 · Slide 18 9abc8545b5 jpg](assets/auto_web_f5b0941c_fig7.webp)
+![原站图表 · Slide 20 05ac024aef jpg](assets/auto_web_f5b0941c_fig8.webp)
+![原站图表 · Slide 21 e20c9bfa45 jpg](assets/auto_web_f5b0941c_fig9.webp)
+![原站图表 · Slide 22 96c2a3f552 jpg](assets/auto_web_f5b0941c_fig10.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 - ==采集层微突发吸收：OPRA.PILLAR 96 通道与 100G FPGA 硬件旁路==：美国股票期权报价机构 OPRA.PILLAR 覆盖超 140 万个活跃合约，日均产生超 2000 亿条区域报价与 NBBO 更新；当 UDP 组播通道从 48 条扩展至 96 条后，开盘与收盘微突发带宽突破 40 Gbps 至 50 Gbps，超出标准 10 Gbps 链路与常规内核协议栈的处理极限。Databento 在 Equinix NY4/FR2 与 CyrusOne Aurora 机房的裸金属主机上部署 Napatech 100G FPGA 智能网卡（如 NT200A02），利用大容量硬件缓冲区、DPDK 内核旁路、动态通道分片及精度在 UTC 25 纳秒以内的 PTP GPS 主时钟完成接收打标，突发数据暂存 NVMe 后压缩为 PCAP 与 DBN 归档至超 100 PB 存储集群（[OPRA 工程博客](https://databento.com/blog/beyond-40-gbps-processing-opra-in-real-time)、[Series C 公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)）。

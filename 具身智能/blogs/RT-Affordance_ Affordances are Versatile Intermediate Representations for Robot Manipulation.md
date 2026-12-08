@@ -31,6 +31,14 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 - 背景与归属：论文最初于 2024 年 11 月 5 日发布于 arXiv（arXiv:2411.02704v1，DataCite 登记 DOI: 10.48550/arXiv.2411.02704，学科分类涵盖 Robotics (cs.RO)、Artificial Intelligence (cs.AI)、Computation and Language (cs.CL)、Computer Vision and Pattern Recognition (cs.CV) 与 Machine Learning (cs.LG)，官方条目提供 PDF、HTML、TeX Source 与 BibTeX 引文导出），后于 2025 年 5 月正式发表于 IEEE ICRA 2025（DOI: 10.1109/ICRA55743.2025.11127525）。第一作者 Soroush Nasiriany（UT Austin 博士生，研究期间任 Google DeepMind 学生研究员）与 Sean Kirmani、Tianli Ding、Laura Smith、Yuke Zhu（UT Austin 教授）、Danny Driess、Dorsa Sadigh（Stanford 副教授兼 Google DeepMind 研究科学家）及 Ted Xiao（Google DeepMind）共同署名。在场景与利益披露上，该研究依托 Google DeepMind 的 RT-1 机械臂硬件平台、PaLM-E 2 基础模型与 RT-2 网络数据管线完成，延续了 Google DeepMind 从 RT-1、RT-2 到 RT-Trajectory、RT-H 的封闭生态策略架构路线，评测环境与数据混合高度绑定其自有桌面操作设定；经本工作台核查 arXiv 原页 Bibliographic and Citation Tools（Google Scholar、Semantic Scholar、Connected Papers、Litmaps、scite.ai、CORE Recommender、Influence Flower）及 arXivLabs 下的 Links to Code Toggle（CatalyzeX、DagsHub、GotitPub、Hugging Face、Hugging Face Spaces、ScienceCast、Replicate、TXYZ.AI、alphaXiv）等代码与演示索引入口，作者团队尚未开源训练代码、模型权重或交互式演示。
 - 核心实证与边界：在 5 类未见复杂物体抓取（各 5 次测试）与 6 项未见放置及铰接操作（各 5 次测试）的真机评测中，全自动分层版本 RT-A 取得 69% 的综合成功率（抓取 68%、扩展操作 70%），较语言条件基线 RT-2（综合 15%，抓取 28%、扩展操作 3%）高出超过 50 个百分点；在分布外（OOD）离线人工审计中，相对分布内 77% 的成功率在视角变化、新背景与新物体实例下退化幅度均控制在 10 个百分点以内。核心边界在于：视觉投影算子依赖已知的相机内外参进行 3D 到 2D 映射；实验均在单目头部相机、固定桌面与单臂笛卡尔末端控制条件下完成，每项真机任务仅评估 5 次 rollout；作者亦明确指出模型无法泛化至训练分布之外的全新运动技能，且存在执行冻结与抬升高度不足等底层跟随失误。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Fig. 1: Bridging robot and internet data via affordances. Prior work has shown the ut…](assets/auto_pdf_f41c8426_fig1.webp)
+![原论文 p.2 · Fig. 2: Comparison of policy interfaces. Conditioning on language is intuitive, yet l…](assets/auto_pdf_f41c8426_fig2.webp)
+![原论文 p.3 · Fig. 3: Model overview. Our hierarchical model first predicts the affordance plan giv…](assets/auto_pdf_f41c8426_fig3.webp)
+![原论文 p.5 · Fig. 4: Evaluation of the affordance prediction model on out of distribution scenario…](assets/auto_pdf_f41c8426_fig4.webp)
+![原论文 p.6 · Fig. 5: Robustness to out of distribution factors We show examples of successful and…](assets/auto_pdf_f41c8426_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 中间表征的设计逻辑与分层架构
 
 机器人操作策略的输入接口长期面临信息密度与泛化成本的两难权衡。纯语言指令虽易于人类指定，但缺乏空间几何约束（例如无法指明抓握簸箕手柄或锅耳的精确抓手朝向）；目标图像（Goal Image）与手绘轨迹草图（Trajectory Sketch）虽包含空间细节，却因维度过高而导致过拟合与测试阶段构造繁琐；关键点（Keypoint）方法虽给出接触位置，但缺失末端执行器的姿态旋转信息。
@@ -49,6 +57,8 @@ RT-Affordance 的核心数据飞轮在于打通网络多模态先验与低成本
 - ==低成本静态图像增广==：研究团队仅在机器人桌面前摆放新物体拍摄静态快照，收集约 750 张域内图像（耗时约 1 小时）并通过交互界面人工标注末端可供性位姿（耗时约 2 小时），全程总计约 3 小时、零新增遥操作轨迹，即完成对未见物体与新任务的迁移适配。
 
 ### 真机评测、OOD 鲁棒性与消融实证
+
+![RT-Affordance: Affordances are…：平均成功率对比](assets/auto_f41c8426_bar.svg)
 
 所有对比模型均采用相同的机器人轨迹与网络数据集混合训练，硬件载体为 RT-1 移动操作臂（单头部相机观测、笛卡尔末端位姿控制）。需要特别指出的是，目标图像基线 GC-RT-2 为容纳额外的目标图像输入，使用了参数量更大的 24B PaLM 2 主干，而 RT-2 与 RT-A 均使用 1B PaLM-E 2 主干。
 

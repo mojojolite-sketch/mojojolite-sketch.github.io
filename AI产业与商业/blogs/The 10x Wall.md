@@ -26,6 +26,11 @@ topic_confidence: 0.7364
 
 - 口径与利益：本分析源自 Theory Ventures 创始普通合伙人 [Tomasz Tunguz（《The 10x Wall》原文）](https://tomtunguz.com/the-10x-wall/) 于 Anthropic 上市次日（2026-11-20）发布的专栏文章，属一级/成长期软件与 AI 基础设施基金视角。作者采用 Koyfin 与 S&P Global（经 stockanalysis.com 与 CNBC 转引，因 SpaceX 未被 Koyfin 覆盖而切换数据源）抓取刚上市标的的 TTM 与 2027E 共识数据，未对 SEC 招股书及季报附注的会计科目重分类与可转债留存条款做底层穿透；本工作台同步调阅 [Anthropic SEC Form S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 与 [SpaceX 2026 Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) 完成重分类校正。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Anthropic & SpaceX forward multiple vs growth scatter with 24 mega caps](assets/auto_web_f3b167bc_fig1.webp)
+![原站图表 · Trailing P/E multiples for trillion-dollar hyperscalers vs sub-\$500b software](assets/auto_web_f3b167bc_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制：万亿美元体量 10x Wall 铁壁与 20x–26x 盈余估值锚切换
 
 Tomasz Tunguz 提出万亿美元体量公司的公开市场核心定价机制：==当市值跨越 \$1T 门槛后，二级市场会强制关闭远期市销率（EV/NTM Sales）扩张通道——即使 Anthropic（+288%）与 SpaceX（+466%）拥有三位数营收增速，两者的 EV/2027E 营收依然精准锁定在 9.5x 的同一水平线，因为超大规模资产的终局估值锚已从营收成长率彻底切换为 20x–26x 盈余倍数（P/E）==。

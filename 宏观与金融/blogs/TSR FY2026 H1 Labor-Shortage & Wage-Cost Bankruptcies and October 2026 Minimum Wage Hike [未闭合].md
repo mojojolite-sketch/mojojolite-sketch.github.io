@@ -26,6 +26,15 @@ topic_confidence: 0.9684
 
 > 口径与利益披露（信源归属）：本拆解穿透原聚合触发线索（TSR FY2026 H1 Labor-Shortage & Wage-Cost Bankruptcies and October 2026 Minimum Wage Hike），直接核验两大日本一手权威口径——民间信用调查机构东京商工调查（Tokyo Shoko Research，简称 TSR）于 2026-10-05 发布的《年度上半期の「人手不足」倒産 過去最多の240件》（负债 1,000 万日元以上法定整理口径），以及日本厚生劳动省（MHLW）2026-09-03 公布的令和 8 年度地域别最低工资全国答申汇总。TSR 统计仅涵盖负债达 1,000 万日元门槛的倒产企业，未计入大量无债务违约的个体休废业/解散；MHLW 最低工资加权平均基于各都道府县雇员权重测算，且 10 月至 12 月分省陆续生效，对企业 H2 现金流的冲击尚处兑现初期。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · 「人手不足」関連倒産（4-9月）](assets/auto_web_b79f52ef_fig1.webp)
+![原站原图](assets/auto_web_b79f52ef_fig2.webp)
+![原站原图](assets/auto_web_b79f52ef_fig3.webp)
+![原站原图](assets/auto_web_b79f52ef_fig4.webp)
+![原站原图](assets/auto_web_b79f52ef_fig5.webp)
+![原站原图](assets/auto_web_b79f52ef_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、TSR FY2026 H1 倒产拆解：从“招不到人”转向“付不起工资”
 
 根据 Tokyo Shoko Research（TSR）2026-10-05 公开数据，2026 年度上半期（2026 年 4 月至 9 月）全日本「人手不足」关联倒产（Labor-Shortage Bankruptcies）总量攀升至 240 件，较上年同期（205 件）增长 17.0%，刷新 2013 年该项统计启动以来的上半期历史最高纪录，且自 2021 年度上半期触底（26 件）后连续 5 年录得同比增长。

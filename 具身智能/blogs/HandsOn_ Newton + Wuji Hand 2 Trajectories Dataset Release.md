@@ -30,6 +30,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - 核心实证与边界：本次增量释放包含 10,000 条完整原始轨迹（从 11,678 条候选中针对 50 项 Core 任务按时长升序各选 200 条），累计 7,077,577 个 30 Hz 时间步（约 65.53 小时）、104,758 个原始文件共 191,065,403,988 字节（约 191.07 GB），拆分为 200 个未压缩 tar 分片（每任务 4 片、每片 50 条）并以 MIT 协议开源（第三方机器人资产保留各自上游协议）；实证边界在于该批数据为未经视频渲染的原始 Zarr 回放归档（未提供 30,000 段预渲染 RGB 视频与 train/val 划分），不能沿用 PhysX 语料的 52 维 `EEF52` 归一化统计，离线渲染脚本仅还原位姿作视觉生成而未重跑 Newton 动力学校验，且截至本次核查尚未在 `handson.evaluation` 评测器中跑通 Wuji Hand 2 + Newton 的 Core-50 闭环基准打分。
 - 口径与利益：本次发布主体与 [HandsOn 主论文导读](HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)同源，归属于 [Tsinghua University](../entities/labs/Tsinghua%20University.md) 电子工程系 C3I 实验室与纯软件具身创业公司 [Nature Will (自然意志)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md)（由 [丁宁 (Ning Ding)](../entities/people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) 创立，[TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn) 同步维护），底层仿真依赖 [NVIDIA](../entities/companies/NVIDIA.md) 主导的 Isaac Sim / Isaac Lab 与 Linux 基金会开源 GPU 物理引擎 Newton（[光轮智能（Lightwheel）](../entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md)任其技术指导委员会中国成员），灵巧手本体由 [无际科技 (Wuji Tech)](../entities/companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) 供应。文档显式将本次释放定位为独立增量包，并声明原 PhysX/Wuji1 的 18,000 条 LeRobot 语料保留独立划分与统计口径。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · HandsOn paper overview: robot platform, representative tasks, dataset statistics, and Co…](assets/auto_web_7efd15b6_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、增量数据集规格、筛选逻辑与 Wuji2/Newton 技术锚点
 
 对照 [newton-wuji2-dataset.md](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/newton-wuji2-dataset.md) 与 Hugging Face [newton_wuji2/README.md](https://huggingface.co/datasets/Cyan666/HandsOn-Datasets/raw/main/newton_wuji2/README.md)，本批数据的核心构建规格与主论文语料的差异如下：

@@ -36,6 +36,8 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 <!-- primary-visual-gallery:begin -->
 ![原站原图](assets/auto_web_d26083b8_fig1.webp)
 ![原站原图](assets/auto_web_d26083b8_fig2.webp)
+![原站原图](assets/auto_web_d26083b8_fig3.webp)
+![原站原图](assets/auto_web_d26083b8_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制

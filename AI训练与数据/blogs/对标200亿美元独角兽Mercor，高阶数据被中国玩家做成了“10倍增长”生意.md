@@ -55,6 +55,8 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 
 ### 横向对比：沐晨科技 vs Mercor vs Handshake AI
 
+![机制横向对比：沐晨科技 vs Mercor vs Handshake AI](assets/auto_8e3c6465_matrix.svg)
+
 | 对比维度 | 沐晨科技（Muchen AI） | Mercor | Handshake AI |
 | :--- | :--- | :--- | :--- |
 | 工商主体与团队体量 | 重庆沐晨人工智能科技有限公司（2024 年 2 月成立），截至 2026 年 8 月员工超 1000 人 | 旧金山总部（2023 年 4 月创立），超 700 名正式员工 + 500 万专业专家池（活跃平均时薪超 \$95） | Handshake 旗下 AI 部门（旧金山，约 800 名内部全职专家 + 学科网络） |

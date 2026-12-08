@@ -30,6 +30,11 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 - 口径与利益：本拆解经一手穿透核查上游开源仓库 [NVIDIA/auto-ontology（v1.3.0）](https://github.com/NVIDIA/auto-ontology) 与评测配套库 [NVIDIA/auto-ontology-eval](https://github.com/NVIDIA/auto-ontology-eval)，将第三方博客 [warmwater.dev 架构拆解（2026-11-13）](https://warmwater.dev/blog/nvidia-auto-ontology-system-design) 降级为触发线索，并关联 [NVIDIA 档案](../entities/companies/NVIDIA.md)；核心结论在于将语义归纳、图路径计算、目录校验与有限重试拆分进确定性 Harness 骨架，把 LLM 压缩为受 Pydantic 结构化输出约束的提案器与修正器。NVIDIA 以 Apache-2.0 开源该语义层并将默认模型端点指向 [NVIDIA NIM](https://integrate.api.nvidia.com/v1)（build.nvidia.com 与 nvapi- 密钥体系），商业激励在于用企业级语义层标准锚定 Text-to-SQL Agent 工作流以拉动推理算力与软件栈消费。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Semantic graph of the Wide World Importers ontology, with the Order term selected](assets/auto_web_d57023a0_fig1.webp)
+![原站图表 · Chat answering which products drive the most revenue and highest customer count, with th…](assets/auto_web_d57023a0_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、技术架构拆解与程序/LLM 边界（含一手仓库对照核查）
 
 `NVIDIA Auto Ontology` 面向企业关系型数据库交付可信的 Text-to-SQL 能力，内部围绕 `Generate`、`Certify`、`Answer` 三段生命周期展开，核心元件全部落于 `Prompt`、`Context` 与 `Harness` 三层而无任何微调或训练代码：

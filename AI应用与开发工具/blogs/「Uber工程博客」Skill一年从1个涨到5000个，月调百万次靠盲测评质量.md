@@ -32,6 +32,24 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 - 背景与归属（口径与利益相关方披露）：一手出处为 Uber Engineering Blog 于 2026 年 11 月 23 日发布的技术长文（作者 Andrew Mager、Jason Varbedian、Uday Kiran Medisetty，汇总 AIFX 等内部团队实践）。该文属企业内部工程平台复盘，带有推广自研工具链的立场，全部数值出自内部遥测与自建评测，未附第三方独立审计。
 - 核心实证与边界：实证层面，Uber 技能市场一年间由 1 个增至逾 5,300 个、单月调用破 100 万次；数仓技能缺失时多发 13% 调用与 6 倍错误、挂载后盲判胜率达 87%，Worker 路由与预跑脚本分别降本 46% 与 32%。边界在于：默认 MCP 5–7 万及宽表 140 万→900 token 属内部估算，部署技能首周降本无效，全公司总 Token 账单与低频高危工作流评测精度未披露。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Diagram explaining parts of a skill: always loaded, loaded when the skill runs, and load…](assets/auto_web_3242c33c_fig1.webp)
+![原站图表 · Agent marketplace skills grew from 200+ in March to 5,300+ by November, showing rapid up…](assets/auto_web_3242c33c_fig2.webp)
+![原站图表 · Bar chart showing steady monthly growth in recorded skill invocations from March to Octo…](assets/auto_web_3242c33c_fig3.webp)
+![原站图表 · Three-tier marketplace repository structure with plugin layout and four-step pull reques…](assets/auto_web_3242c33c_fig4.webp)
+![原站图表 · AIFX command-line tool manages agents, skills, tools, and telemetry with unified sign-in…](assets/auto_web_3242c33c_fig5.webp)
+![原站图表 · Configuration layers merge into aifx agent run, generating configs for Claude Code, Code…](assets/auto_web_3242c33c_fig6.webp)
+![原站图表 · Workflow diagram showing a skill repository feeding into CLI, sync, and catalog, powerin…](assets/auto_web_3242c33c_fig7.webp)
+![原站图表 · Flowchart showing agent hook, usage event, and pipeline leading to usage dashboard, cata…](assets/auto_web_3242c33c_fig8.webp)
+![原站图表 · Twelve skill measures: usage, retention, reach, co-use, cost, context, latency, errors…](assets/auto_web_3242c33c_fig9.webp)
+![原站图表 · Workflow diagram for skill development: Discover, Review, Improve, and ship through the…](assets/auto_web_3242c33c_fig10.webp)
+![原站图表 · Eval suite prompts: 5% golden cases, 80% real prompts, 15% author judged; tested via cle…](assets/auto_web_3242c33c_fig11.webp)
+![原站图表 · Bar chart ranking skills by how much they improve answers; document download helps most…](assets/auto_web_3242c33c_fig12.webp)
+![原站图表 · Comparison of installed tool server and code mode, showing token usage: 1.4M vs 900 for…](assets/auto_web_3242c33c_fig13.webp)
+![原站图表 · Bug report template showing a failed search.py command with expected, actual, and sugges…](assets/auto_web_3242c33c_fig14.webp)
+![原站图表 · Workflow diagram showing six steps from reporting a papercut to closing a fix, with arro…](assets/auto_web_3242c33c_fig15.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 三段式按需加载、Git 三层治理与 `aifx` 跨宿主分发

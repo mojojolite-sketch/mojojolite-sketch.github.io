@@ -33,6 +33,29 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 > 口径与利益披露：本篇所引效率倍数与架构演进由 Anthropic 在 IPO 窗口期及平台开发者获客背景下公开披露，受访者亦正围绕平台工具（Claude Managed Agents、Prompt Cache 诊断、MCP 及 MHS 探索）建立开发者生态；其中「109 分钟访谈所呈现的高自主率」依托于内部无限 token 供给与高资深比团队，对预算受限的外部企业具有明显基建条件边界。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Bar chart of API requests per day by month, from January 2024 to October 2026. Bars are…](assets/auto_web_ec57e74b_fig1.webp)
+![原站图表 · Two diagrams of the request path. In the partial rewrite (March 2026), Rust receives and…](assets/auto_web_ec57e74b_fig2.webp)
+![原站图表 · Three rows, each sending a signal to a Claude agent. A rule, like Lean for proofs, is al…](assets/auto_web_ec57e74b_fig3.webp)
+![原站图表 · Two panels. Left, tests coupled to the legacy implementation: a Python test is ported to…](assets/auto_web_ec57e74b_fig4.webp)
+![原站图表 · Flow diagram of a request. The input path accepts or rejects it, resolves settings, and…](assets/auto_web_ec57e74b_fig5.webp)
+![原站图表 · Two comparisons. In a typical service, two old copies and a new one match on ID, the new…](assets/auto_web_ec57e74b_fig6.webp)
+![原站图表 · Python and Rust compared at each step, with the model called once and its output replaye…](assets/auto_web_ec57e74b_fig7.webp)
+![原站图表 · Four dot grids show mismatches being counted, grouped by fingerprint, split by build, an…](assets/auto_web_ec57e74b_fig8.webp)
+![原站图表 · Three nested loops. The inner loop asks whether an edit fixes the difference, using loca…](assets/auto_web_ec57e74b_fig9.webp)
+![原站图表 · The inner loop, highlighted. From a fingerprint, the agent guesses the cause and writes…](assets/auto_web_ec57e74b_fig10.webp)
+![原站图表 · A Slack channel, #rust-migration. An engineer asks a coordinating Claude agent to explai…](assets/auto_web_ec57e74b_fig11.webp)
+![原站图表 · The outer loop, highlighted. An engineer reviews the PR, which merges and deploys to a t…](assets/auto_web_ec57e74b_fig12.webp)
+![原站图表 · The memory loop, highlighted. A repeated mistake prompts an engineer’s correction, “Did…](assets/auto_web_ec57e74b_fig13.webp)
+![原站图表 · CPU and memory used per request, and median time to first token, as requests moved from…](assets/auto_web_ec57e74b_fig14.webp)
+![原站图表 · Bar chart of changes merged per two-week period, April 6 to September 7, 2026. Changes c…](assets/auto_web_ec57e74b_fig15.webp)
+![原站原图](assets/auto_web_ec57e74b_fig16.webp)
+![原站原图](assets/auto_web_ec57e74b_fig17.webp)
+![原站图表 · Changes merged to our monorepo per day, from January to September 2026.](assets/auto_web_ec57e74b_fig18.webp)
+![原站图表 · The typical setup for scaling git checkouts.](assets/auto_web_ec57e74b_fig19.webp)
+![原站图表 · The shape of a changeset in Scion.](assets/auto_web_ec57e74b_fig20.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 全局 CPU 约束与 Messages API Python→Rust 零停机迁移
@@ -66,6 +89,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 - 本工作台核查（Managed Agents 指标互补）：Anthropic 2026 年 4 月工程博客主要披露了脑手分离带来的首字延迟收益（p50 TTFT 降约 60%、p95 降超 90%），本次 11 月播客由 Katelyn Lesse 首次补全了资源侧实证——新架构平均 CPU 占用降至原单容器方案约三分之一，与全局 CPU 紧缩背景形成互证。
 
 ### 横向对比
+
+![机制横向对比：Anthropic vs Cognition](assets/auto_ec57e74b_matrix.svg)
 
 #### 表 1：Anthropic 两大核心平台重构项目的架构切分与量化收益对比（来源：The Pragmatic Engineer 访谈及 Anthropic 官方工程博客）
 

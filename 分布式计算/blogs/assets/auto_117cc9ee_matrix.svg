@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 531" width="960" height="531" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="531" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 分布式计算</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Ashville Energy Center vs Fairfield Energy Ce…</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">一、两大表后燃气供电项目拆解与审批条件</text>
+  <rect x="34.0" y="96" width="437.0" height="373" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="437.0" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Ashville Energy Center</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">申报/开发主体</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">PowerConneX, Inc.（EdgeConneX 关联电力实体）</text>
+  <line x1="50.0" y1="185" x2="455.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">供电目标园区</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">EdgeConneX 位于 Ashville 的 2 栋数据中心建筑</text>
+  <line x1="50.0" y1="237" x2="455.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">厂址与占地</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">皮卡韦县 Ashville 村（SR 752 沿线），约 110 英亩</text>
+  <line x1="50.0" y1="289" x2="455.0" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">装机与储能规模</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">最高 800 MW 天然气发电</text>
+  <line x1="50.0" y1="341" x2="455.0" y2="341" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="355.0" fill="#5A554C" font-size="11.2" font-weight="400">审批约束条件</text>
+  <text x="50.0" y="371.0" fill="#2E322F" font-size="11.8" font-weight="400">41 项建设运营条件（含履行对 Ashville 社区的财务承诺）</text>
+  <line x1="50.0" y1="393" x2="455.0" y2="393" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="407.0" fill="#5A554C" font-size="11.2" font-weight="400">预计商业投运</text>
+  <text x="50.0" y="423.0" fill="#2E322F" font-size="11.8" font-weight="400">最早 2027 年第 2 季度（2026 年 Q3 启动场地准备）</text>
+  <rect x="489.0" y="96" width="437.0" height="373" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="489.0" y="96" width="437.0" height="5" rx="2" fill="#1E563A"/>
+  <text x="505.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Fairfield Energy Center</text>
+  <text x="505.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">申报/开发主体</text>
+  <text x="505.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Fairfield Energy Center, LLC（由 Advanced Power 开发）</text>
+  <line x1="505.0" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">供电目标园区</text>
+  <text x="505.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">Vantage Data Centers 位于 Millersport 约 21 亿美元园区的 4 栋数据中</text>
+  <text x="505.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">心</text>
+  <line x1="505.0" y1="253" x2="910.0" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">厂址与占地</text>
+  <text x="505.0" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">费尔菲尔德县 Millersport 村（SR 37 与 SR 204 交汇处），122 英亩</text>
+  <line x1="505.0" y1="305" x2="910.0" y2="305" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="319.0" fill="#5A554C" font-size="11.2" font-weight="400">装机与储能规模</text>
+  <text x="505.0" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">1,350 MW 天然气发电 + 1,040 MW 电池储能系统</text>
+  <line x1="505.0" y1="357" x2="910.0" y2="357" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="371.0" fill="#5A554C" font-size="11.2" font-weight="400">审批约束条件</text>
+  <text x="505.0" y="387.0" fill="#2E322F" font-size="11.8" font-weight="400">36 项建设运营条件</text>
+  <line x1="505.0" y1="409" x2="910.0" y2="409" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="505.0" y="423.0" fill="#5A554C" font-size="11.2" font-weight="400">预计商业投运</text>
+  <text x="505.0" y="439.0" fill="#2E322F" font-size="11.8" font-weight="400">配合 Vantage 园区 2026 年起分期推进（具体机组投运节点未披露）</text>
+  <text x="34.0" y="495.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Ohio approves two large power plants exclusively for data centers 原文…</text>
+</svg>

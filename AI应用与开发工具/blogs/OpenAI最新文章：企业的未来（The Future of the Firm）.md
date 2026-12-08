@@ -35,6 +35,11 @@ topic_confidence: 0.5253
 
 > 口径与利益披露：原文在 Authors' note 中声明文章仅代表两位作者的独立观点，不代表 OpenAI 或其他同事的官方立场；但作者均任职于 OpenAI Economic Research，文中提及的 ChatGPT 企业知识库解析与开源库 GABRIEL 均归属 OpenAI 技术栈，将「高管直连的 AI 咨询层」与「更大跨度的端到端代理团队」论证为最易被企业采纳的形态，天然契合前沿基础模型厂商向企业核心工作流渗透的商业叙事。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Three organization charts show AI beneath human workers, beside human workers, and betwe…](assets/auto_web_98c12360_fig1.webp)
+![原站图表 · The scope of automation expands from task to worker, team, and firm; larger scope is har…](assets/auto_web_98c12360_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 三大组织嵌入拓扑与「范围扶梯」非对称性

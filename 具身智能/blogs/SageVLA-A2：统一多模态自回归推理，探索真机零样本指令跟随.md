@@ -30,6 +30,20 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 - 背景与归属：论文于 2026 年 12 月 3 日发布于 arXiv（2612.06090），项目负责人为马浩翔（Haoxiang Ma），通讯作者为姚木（Yao Mu）与张伟楠（Weinan Zhang），并联合沈春华、周东展等学者完成；代码与权重以 CC BY-NC-SA 4.0 协议开源于 GitHub（Sage-PhysicalAI/SageVLA-A-series）与 Hugging Face（InternRobotics）。利益相关声明：发布方为长期推进 InternVLA-A / SageVLA-A 系列与 InternRobotics 开源生态的科研机构团队，真机零样本与微调评测均基于团队自建环境及自采对齐数据完成，开源代码库中的部分仿真评测脚本（RoboDojo、X2Real、WET-OP Bench）在发布初期仍处于待补齐状态。
 - 核心实证与边界：在 18,000 小时机器人示教与 300 万条多模态 VQA 联合预训练后，单一权重在四项真机零样本任务上均分达 80.7%，显著高于同等对齐训练 20 万步的 π0.5（40.9%）与 OpenWAM（16.1%）。但实证存在三项明确边界：其一，==零样本测试平台 ARX-ACONE 与 ARX-LIFT2 均已包含在 InternVLA-real 预训练子集中（600 小时、35,445 条轨迹、占采样权重 12%）==，论文中的零样本界定为面向未见任务、全新自然语言指令、随机场景摆放及绝大多数未见物体的组合泛化，而非跨未见硬件本体的零样本真机控制；其二，面对预训练未见过的 Galbot G1 仅展示了 IDM 未来帧预测的定性推演，未披露闭环真机操作定量成功率，而迁移至未见形态的 Wuji 多指灵巧手仍需任务微调；其三，推理链存在延迟代价，开启文本推理时单张 RTX 5090 每块动作耗时 764.5 ms（其中约 70% 耗时用于自回归生成文本 Token），仅在跳过推理链时降至 128.6 ms。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: Overview of SageVLA-A2. Pre-trained with unified autoregressive reasoning o…](assets/auto_pdf_6887097a_fig1.webp)
+![原论文 p.3 · Figure 2: Architecture of SageVLA-A2. Conditioned on visual context, task specificati…](assets/auto_pdf_6887097a_fig2.webp)
+![原论文 p.5 · Figure 3: An embodied sequence from a robot demonstration. The upper panel expands th…](assets/auto_pdf_6887097a_fig3.webp)
+![原论文 p.6 · Figure 4: Zero-shot instruction-following reasoning and future-image prediction from…](assets/auto_pdf_6887097a_fig4.webp)
+![原论文 p.7 · Figure 5: Attention masks for FDM training, IDM training, and inference. Rows are que…](assets/auto_pdf_6887097a_fig5.webp)
+![原论文 p.8 · Figure 6: SageVLA-A2 pre-training data. The outer ring shows each dataset’s share of…](assets/auto_pdf_6887097a_fig6.webp)
+![原论文 p.11 · Figure 7: Automated language annotation pipeline. (a) State-aware hybrid sampling co…](assets/auto_pdf_6887097a_fig7.webp)
+![原论文 p.13 · Figure 9: Zero-shot instruction following results. We report picking success rate fo…](assets/auto_pdf_6887097a_fig9.webp)
+![原论文 p.13 · Figure 10: Task-specific fine-tuning on three real-world tasks. Top: real-world eval…](assets/auto_pdf_6887097a_fig10.webp)
+![原论文 p.14 · Figure 11: Visual following in sandwich assembly. A trial succeeds when the robot pl…](assets/auto_pdf_6887097a_fig11.webp)
+![原论文 p.14 · Figure 12: Memory-based adaptation in nail grasping. The bars show cumulative succes…](assets/auto_pdf_6887097a_fig12.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、统一多模态自回归架构与双向动力学
 - ==Mixture-of-Transformers 协同设计==：主干采用 Qwen3.5-4B（每 3 层 Gated DeltaNet 交替 1 层 Full-Attention 的 3:1 混合结构），完整保留原生视觉编码器以维持细粒度感知；825M 动作专家共享 Full-Attention 层的可见键值状态（K/V）并独立运行 Gated DeltaNet 层，在单阶段联合训练中不使用梯度隔离（without knowledge insulation），以 4 个流样本直接去噪输出 50 步连续动作块（chunk size = 50）。
 - ==统一离散词表与上下文前缀==：为将未来图像与动作纳入同一自回归空间，模型使用冻结的 IBQ（Index Backpropagation Quantization）将 t + H 时刻的目标图像编码为离散图像 Token，并用 FAST 将连续动作块编码为离散动作 Token，与文本共享输出投影头并在各自词表子集上计算交叉熵损失。序列前缀依次包含最长 32 帧头部相机历史（每 15 控制步采样一帧，30 fps 下覆盖 16 秒跨度，长边 192 分辨率）、可选人类示范帧、自然语言指令、控制模式标记（关节空间或末端位姿）、当前多视角观测（长边 256）及本体状态映射 Token。

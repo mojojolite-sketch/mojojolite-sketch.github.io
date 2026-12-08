@@ -29,6 +29,14 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 - 背景与归属：本篇为 2026-04-16 对 [罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md)（工作台已建档 [Zhengyi Luo (罗正宜) — 2025–2026 研究人物档案](Zhengyi%20Luo%20%28%E7%BD%97%E6%AD%A3%E5%AE%9C%29%20%E2%80%94%202025%E2%80%932026%20Humanoid%20%26%20Embodied%20AI%20Research%20Profile.md)）的一手深度专访，时间点卡在 4 月推理/部署代码包开源前后。立场上，受访人为论文第一作者及 NVIDIA GEAR Lab 核心成员，开源边界切分（释放部署推理与 PICO VR 栈，保留核心训练脚本与内部全量 700 小时资产）带有清晰的商业与科研护城河考量。
 - 核心实证与边界：专访与论文对账确认：700 小时核心动捕底座直接复用了英伟达早期数字人与游戏资产（后通过合作方 Bones Studio 开源 288 小时 BONES-SEED 子集，经离线重定向与清洗至 Unitree G1 留存 611 小时）；基于 42M 参数量及最高 128 GPU × 7 天（约 21k GPU 小时）训练，FSQ 潜空间将跨编码器 L2 误差由 4.23 压降至 0.57，VLA+Controller 解耦使 5 任务平均成功率从直接预测 SMPL 的 27% 跃升至 68%（整合多视角达 75%）。工程边界在于：通用基础模型（SONIC）与特化极限跑酷（Perceptive Humanoid Parkour）在多模态接入接口上面临根本性架构互斥，且强行跨本体训练单一策略会因网络容量稀释导致性能劣于单本体专训模型。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.2 · Figure 1: SONIC enables diverse humanoid tasks through a universal control policy tha…](assets/auto_pdf_78635547_fig1.webp)
+![原论文 p.4 · Figure 2: Scaling and benchmarking of SONIC for universal motion tracking. (A to C) E…](assets/auto_pdf_78635547_fig2.webp)
+![原论文 p.8 · Figure 4: Multi-modal, real-time control with SONIC. A single universal control polic…](assets/auto_pdf_78635547_fig4.webp)
+![原论文 p.10 · Figure 5: VLA-driven loco-manipulation tasks. Each row shows a temporally ordered se…](assets/auto_pdf_78635547_fig5.webp)
+![原论文 p.14 · Figure 6: SONIC enables universal humanoid motion tracking through a universal contr…](assets/auto_pdf_78635547_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 [罗正宜](../entities/people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) 在卡耐基梅隆大学（CMU，导师 Kris Kitani；亦与 Jason Peng、Kostas Daniilidis 及宾大团队有长期脉络交集）完成 PHC（仅约 40 小时学术 AMASS 数据底座）后，与 [Jim Fan](../entities/people/Jim%20Fan.md)、[Yuke Zhu](../entities/people/Yuke%20Zhu.md) 等人主导了基于 700 小时工业级动捕、42M 参数量及最高 128 GPU × 7 天（约 21k GPU 小时）训练的 SONIC 通用全身控制模型，本次访谈（对应 Human Data 系列 EP02 之后的一线研究者深谈）揭示了架构取舍的底层逻辑：
@@ -62,10 +70,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | [Weave](Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md) | 人机物体交互（HOI）专项数据 | 全身移动抓取 + 灵巧操作一体化策略 | 强化近身交互力控与物体协同 | 补齐了纯数字人动捕库中缺乏真实重物推拉、弯腰搬运接触反馈的盲区 |
 
 ### 核心观点
-
-![原论文 p.2 · Figure 1: SONIC enables diverse humanoid tasks through a universal control policy tha…](assets/auto_pdf_78635547_fig1.png)
-
-![原论文 p.4 · Figure 2: Scaling and benchmarking of SONIC for universal motion tracking. (A to C) E…](assets/auto_pdf_78635547_fig2.png)
 
 - ==观点==：SONIC 用 42M 参数 MLP 证明了在人形全身下肢稳态与常用上半身协调空间内，瓶颈并不在网络规模，而在高清洁度动捕清洗（611 小时）、离线数据重定向与 FSQ 紧凑潜空间对 VLA 动作空间的离散压缩与接口解耦；但“仅靠平地动作资产即可一统通用移动操作”的窗口正在关闭，下一代基础模型必须解决外置视觉地形（如爬梯、绕障、地面滑移材质）与通用 VLA 语言/VR 控制接口之间的兼容矛盾。
 

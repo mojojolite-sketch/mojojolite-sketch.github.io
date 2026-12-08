@@ -33,6 +33,14 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursi
 
 > 口径与利益披露：核心技术进展、10 倍人均产出与 5,000 轮自动实验口径全部源自 Discovery Loop 官网公告及联合领投方 Radical Ventures 官方备忘录，属于创始团队与领投机构在高强度招揽顶尖人才及资本定价语境下的自述披露，尚未经过独立第三方基准审计；媒体报道中关于董事会席位、非排他性算力伙伴及「成为全球估值最高公司」的表述受 Financial Times 付费墙限制，仅作外部线索留存，不作为已核实官方事实。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Pitch deck slide, “Common Cycle in many Disciplines”: the universal loop of science and…](assets/auto_web_fe684154_fig1.webp)
+![原站图表 · Pitch deck slide, “Mission: Automate ML, science, and engineering for impactful problems…](assets/auto_web_fe684154_fig2.webp)
+![原站图表 · Pitch deck slide, “Strong Expertise in AI and Systems”: Google Scholar lists of the most…](assets/auto_web_fe684154_fig3.webp)
+![原站图表 · Pitch deck slide, “Co-Founders: Jeff Dean, Sanjay Ghemawat, Quoc Le, and Oriol Vinyals”…](assets/auto_web_fe684154_fig4.webp)
+![原站图表 · Pitch deck slide on the co-founders' management and team-building experience, including…](assets/auto_web_fe684154_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制、基础设施与资本结构
 
 1. 为什么把基础设施全部重写进「递归自我改进」环路内部

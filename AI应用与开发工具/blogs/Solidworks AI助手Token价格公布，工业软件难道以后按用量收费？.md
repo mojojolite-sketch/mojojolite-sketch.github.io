@@ -35,6 +35,19 @@ topic_confidence: 0.9659
 
 > 口径与利益披露：官方商店条款、产品博客、高管专访及业绩通稿均属达索系统厂商一手商业与投资者关系口径，将按用量收费定义为“按工程成果与节省工时计价”，客观上承担引导存量桌面许可向 3DEXPERIENCE 公有云迁移的商业意图；GoEngineer 为认证增值代理商，其商业激励绑定于软件订阅、Blue Tokens 转售与实施交付服务。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_bbb50933_fig1.webp)
+![原站图表 · Virtual Companions \> Dassault Systèmes](assets/auto_web_bbb50933_fig2.webp)
+![原站图表 · Virtual Companions \> Dassault Systèmes](assets/auto_web_bbb50933_fig3.webp)
+![原站图表 · What’s New in SOLIDWORKS 2027 – CEO Manish Kumar on AI, Raising the Bar, and the Future…](assets/auto_web_bbb50933_fig4.webp)
+![原站图表 · AI macro generation](assets/auto_web_bbb50933_fig5.webp)
+![原站图表 · Edit in Large Design Review.](assets/auto_web_bbb50933_fig6.webp)
+![原站图表 · Ask LEO to apply or update material appearances across your assembly with a simple promp…](assets/auto_web_bbb50933_fig7.webp)
+![原站图表 · Save, organize, and browse platform content directly from SOLIDWORKS using the Content E…](assets/auto_web_bbb50933_fig8.webp)
+![原站图表 · Performance Assistant will inform you if you are using excessive threads and suggest to…](assets/auto_web_bbb50933_fig9.webp)
+![原站图表 · Import massive point-cloud files in full color for easier interpretation of detail.](assets/auto_web_bbb50933_fig10.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 产品定位与 3DEXPERIENCE Agentic 底座

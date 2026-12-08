@@ -26,6 +26,11 @@ topic_confidence: 0.8956
 
 - 口径与利益：本篇为 a16z 播客网络 The a16z Show 于 2026-11-24 重播的 [Simplecast REPLAY 单集](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)（原属 Fintech 子系列 In the Vault 于 [2024-10-22 首播的精编全文实录](https://a16z.com/podcast/in-the-vault-jennifer-bailey-apple-pay/)），由 General Partner Alex Rampell 对谈 Apple Pay 与 Apple Wallet 副总裁 Jennifer Bailey，并对照 [Apple Newsroom 十周年官方公告（2024-10-17）](https://www.apple.com/newsroom/2024/10/apple-celebrates-10-years-of-apple-pay/)。a16z 在官网披露其及关联方可能持有受访或讨论公司权益；Jennifer Bailey 作为 Apple 内部创业负责人（intrapreneur），叙述偏重隐私工程与长期耐心等正向产品架构，未展开银行分成费率谈判或与 Goldman Sachs 合作的商业摩擦，且「10 周年」时间锚点对应 2024-10 窗口。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · A graphic titled “Top reasons consumers love Apple Pay” contains three stats: 1) “90% ci…](assets/auto_web_c844c98b_fig1.webp)
+![原站图表 · A graphic titled “U.S. customer satisfaction with Apple Pay” contains two stats: 1) “85%…](assets/auto_web_c844c98b_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与工程事实拆解
 
 1. 从 Netscape 到 Apple 硬件底座的周期切换：Jennifer Bailey 1980 年代计算机系毕业后历练多家早期初创与 Netscape（亲历浏览器免费化倒逼转向服务器与门户广告变现），2003 年重返 Apple 向 Tim Cook 汇报并执掌线上商店 10 年，期间恰逢 iTunes for Windows 推出带动 iPod 平台起飞。十年后她转做内部创业，接手尚在成型期的 NFC 无线模块与 Secure Element 安全芯片团队，把终端硬件控制点转化为支付与卡包基础设施。

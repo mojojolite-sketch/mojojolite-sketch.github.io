@@ -31,6 +31,13 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 - 背景与归属（口径与利益披露）：论文于 2026-11-04 提交至 arXiv（cs.RO），由 UC Berkeley（Shuangyu Xie、Kaiyuan Chen、Uksang Yoo、Xinyue Zhu、Meadow Shen、Jaimyn Drake、Ken Goldberg）、Siemens（Eugen Solowjow）及 NVIDIA（Lionel Gulich、Alexander Millane、Rafael Cathomen、Tuur Stuyck、Sangeeta Subramanian、Yichao Pan、Bruce McGowan、Michael Benedict、Linxi Fan、Yuke Zhu、Spencer Huang）共 19 位作者联合发布，配套项目主页与代码仓库（BerkeleyAutomation/VABAR、RoboSimStudio、open-robot-skills）。口径与利益披露方面，NVIDIA 研发与产品团队深度参与基准构建，底层同时绑定 NVIDIA Newton 物理引擎、NVIDIA Isaac Lab-Arena（ILA）及 NVIDIA L40 GPU 集群，Siemens 则对应工业制造与产线落地场景需求，存在明确的仿真生态推广与基准对齐激励。
 - 核心实证与边界：在 6 类任务 × 2 个难度等级 × 每组 N=30 独立随机种子的 Newton 与 Isaac Lab-Arena 仿真评测中，接入 33 项 MORSL 可复用技能的自主编码基线 Graph-as-Policy（GaP，底层同为 Claude Opus 5）在 12 项条件中的 11 项超越无机器人支架的通用编码代理 Claude Code（例如 Gear Meshing Level 1 取得 70.0% 对 0.0%、Level 2 取得 60.0% 对 0.0%），但全部 12 项条件仍均显著落后于人工编写计算图 GaP（Human w/ Newton，如 Syringe Packing Level 2 12.1% 对 63.0%、Cable Insertion Level 1 36.7% 对 86.7%）；实证边界在于当前全部结果均源于纯 GPU 仿真环境，尚未披露 Franka 与双臂 YAM 真机迁移成功率、实机力触闭环节拍、连续运行 MTBF 及端到端 VLA/WAM 策略同台对照数据。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Fig. 1: Overview. Inspired by industrial applications, VABAR includes six manipulatio…](assets/auto_pdf_00e65d01_fig1.webp)
+![原论文 p.4 · Fig. 2: Overview of the VABAR evaluation framework. Left: Tasks are specified by init…](assets/auto_pdf_00e65d01_fig2.webp)
+![原论文 p.6 · Fig. 4: VABAR skill library. The 33 skills span perception, grasping, motion planning…](assets/auto_pdf_00e65d01_fig4.webp)
+![原论文 p.7 · Fig. 5: Example: Agent inspects Newton physics model to diagnose and fix failure due…](assets/auto_pdf_00e65d01_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ---
 
 ### 一、变体自动化（VA）形式化框架与 7 项基准设计准则

@@ -37,6 +37,23 @@ topic_confidence: 0.9661
 
 > 口径与利益披露：演讲与技术报告主讲人为 UW IPD 所长 David Baker，同时其为 Xaira Therapeutics（种子/启动轮超 \$1.0B）、Icosavax（已被 AstraZeneca 以最高 \$1.1B 收购）、Outpace Bio 与 Monod Bio 等多家衍生生物技术公司的联合创始人；`RFD4-Proteina` 预印本由 UW IPD 与提供底层算力及模型基础设施的 NVIDIA 联合署名。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_cd3ffd75_fig1.webp)
+![原站原图](assets/auto_web_cd3ffd75_fig2.webp)
+![原站原图](assets/auto_web_cd3ffd75_fig3.webp)
+![原站图表 · The paper's chemical latent-space projection, with highlighted locations connected to mo…](assets/auto_web_cd3ffd75_fig4.webp)
+![原站图表 · An enzyme-design trajectory progresses from noise to a protein–substrate complex. Recurr…](assets/auto_web_cd3ffd75_fig5.webp)
+![原站图表 · Clustered pass rate against generation throughput for protein binding, small-molecule bi…](assets/auto_web_cd3ffd75_fig6.webp)
+![原站图表 · Designed calmodulin binder: concept, K\_D histogram, design model, and BLI traces](assets/auto_web_cd3ffd75_fig7.webp)
+![原站图表 · Peptide-MHC binders: design models, titrations, and specificity matrices](assets/auto_web_cd3ffd75_fig8.webp)
+![原站图表 · Disordered-peptide binders: design models, SPR fits, and specificity matrix](assets/auto_web_cd3ffd75_fig9.webp)
+![原站图表 · TrkA binders: design models, BLI traces, and hit-rate comparison](assets/auto_web_cd3ffd75_fig10.webp)
+![原站图表 · Glycan shielding: concept, design B10, and underprocessing across campaigns](assets/auto_web_cd3ffd75_fig11.webp)
+![原站图表 · Phosphopeptide binders: design models, titrations, and selectivity](assets/auto_web_cd3ffd75_fig12.webp)
+![原站图表 · Phosphotriesterase design: reaction, active site, success rates, active designs, kinetic…](assets/auto_web_cd3ffd75_fig13.webp)
+![原站图表 · Ligase design: reaction, theozyme, success rates, designs, and conversion](assets/auto_web_cd3ffd75_fig14.webp)
+<!-- primary-visual-gallery:end -->
+
 ---
 
 ### 一、核心机制与关键数据

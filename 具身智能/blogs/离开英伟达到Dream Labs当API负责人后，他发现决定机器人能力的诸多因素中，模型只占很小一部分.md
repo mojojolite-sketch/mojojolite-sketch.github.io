@@ -29,6 +29,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - 背景与归属：主源为 Kaushil Kundalia 的工程手记（SourceMind 编译），理论锚点引自 Google D. Sculley 等人发表于 NeurIPS 2015 的《Hidden Technical Debt in Machine Learning Systems》，并对照 Dream Labs 同期公开的 Dream-1 技术资料。利益归属上，作者身为 Dream Labs 创始研究员兼 Dream API 负责人（公司于 2026 年 10 月披露 9,000 万美元种子轮融资），其复盘兼具工程经验总结与推广公开机器人模型 API 基础设施的双重语境。
 - 核心实证与边界：对照 Dream-1 公开数据与工程实践，团队以双臂 YAM 为主训本体并拆分 `dreamcli` 与 `DreamClient` SDK，借助共享末端位姿（EEF）抽象接入 27 款仿真未见机器人与 21 段真机实现零样本泛化，同时通过 Lance 列式表、不可变检查点注册（如 `yam-eef-20261003`）、CI 回归检查与 Temporal 持久化工作流控制实验混杂变量。实证边界在于，以统一 EEF 接口换取跨本体泛化时，真实性能上限仍反过来受制于各构型的逆运动学（IK）求解器、避障约束与关节限位，单一模型抽象层尚无法完全屏蔽底层硬件物理差异。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.4 · Figure 1: Only a small fraction of real-world ML systems is composed of the ML code…](assets/auto_pdf_aadcf0a4_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 #### 一、业务切口与核心机制
 
 文章（SourceMind 编译，属 RT-1 至 MolmoAct 2 演进讨论后的工程复盘）指出，LLM 流程的混杂因素相对可控，而机器人 VLA 策略嵌入真实物理执行回路后，同一份检查点权重在同一测试台上也可能因推理与控制同步/异步切换、动作执行长度变化、观测归一化口径或遥操作采集习惯改变而出现截然不同的分数。围绕“控制住中心小方块之外的实验变量”，Kundalia 梳理了七类系统工程机制：
@@ -62,8 +66,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | [Foxglove](../entities/companies/Foxglove.md) | 机器人多模态观测、日志与回放可观测性平台 | 统一 MCAP 时序记录格式与可视化调试工作台 | 专注传感器与控制流观测（不直接提供策略生成模型） |
 
 ### 核心观点
-
-![原论文 p.4 · Figure 1: Only a small fraction of real-world ML systems is composed of the ML code…](assets/auto_pdf_aadcf0a4_fig1.png)
 
 - ==观点==：Kundalia 的工程复盘切中了当前具身智能行业「重模型结构轻系统确定性」的普遍盲区——在动作块长度、同步/异步推理与多相机对齐尚未锁死为标准基建前，大量跨实验室论文榜单对比与微调消融结论实际上混入了不可复现的系统噪音；Dream Labs 试图把这套数据、评估与控制抽象封装为 `Dream API` + `FaaS` 公共底座，但其商业成败不取决于论文榜单微弱领先，而取决于本地 IK 适配与云端 1.6 秒动作块在非 YAM 异构硬件及工业复杂工况下的真实容错上限。
 

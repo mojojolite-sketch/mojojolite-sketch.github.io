@@ -46,6 +46,8 @@ status: "processed_with_gaps"
 
 ### 三、OpenAI vs Anthropic 组织路径与产业要素横向对照
 
+![机制横向对比：OpenAI vs Anthropic vs 访谈延伸对照：独立科研与数据供应链](assets/auto_fd2f253f_matrix.svg)
+
 | 对比维度 | OpenAI（[OpenAI.md](../entities/companies/OpenAI.md)） | Anthropic（[Anthropic.md](../entities/companies/Anthropic.md)） | 访谈延伸对照：独立科研与数据供应链 |
 | :--- | :--- | :--- | :--- | :--- |
 | 组织文化与人才流向 | 早期具风投实验室与自下而上特色（如 5 人起步 Sora），随后引入大量 Meta 人才呈科技大厂化；内部存在一定研究分散度（Will DePue 称类似 ADHD 文化） | 强使命驱动与系统化执行纪律，早期「教派感/安全信念」保留更完整；两家核心研究员跨厂流动与社交网络高度重叠 | Alexey Guzey 推荐非常规背景研究员（Will DePue 20 岁退学入行）；离职后形成以 Macrogrants、Luke Farritor、Mehran Jalali 为代表的线上极客独立科研网络 |

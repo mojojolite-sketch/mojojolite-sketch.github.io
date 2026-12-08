@@ -33,10 +33,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 - 核心实证与边界：在 1k 至 100k 小时受控预训练规模对比实验中，S1 的 ICL 范式在已见任务上从 43% 提升至约 96% 累积步成功率，在未见长程任务（4–8 分钟）上达到 66%（语言提示 VLA 仅 9%，差距约 7×）；单条视频上下文提示在未见任务上的表现相当于在 VLA 上收集约 380 条遥操作演示（耗时 50–100 小时）进行后训练，而在 2,000 条后训练演示下 VLA 可达 86%。边界方面，上述缩放定律与 L1–L5 扰动评测均基于 Skild AI 内部基准套件，且长程评测在发生失败时引入了人工干预恢复以便统计累积每步成功率（官方说明该机制主要用于避免 VLA 基线直接归零）；同时，关于公开演讲视频原件、会议日程与 PPT 图表（见研究者主页 [deepakpathak.com](https://deepakpathak.com/)），以及多垂直领域营收结构、纯模型软件与部署集成服务占比、收购 Zebra Technologies 机器人自动化业务（原 Fetch Robotics）的交易对价与并表时间点均缺一手公开披露原件，本篇不予转引或纳入实证结论。
 > 口径与利益披露：核心技术报告由模型研发方 Skild AI 官方自发布，用于展示 S1 模型能力与商业化合作进展（文中声明 S1 已在商业伙伴侧投入使用），且文中提及与 NVIDIA AI 基础设施的合作关系；对比实验所用的内部评测套件与数据筛选管线尚未开源复现。
 
-<!-- primary-visual-gallery:begin -->
-![原站图表 · Fig. 2The task demonstration enters the context window and the policy translates it to i…](assets/auto_web_5777e8d9_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、核心机制与关键数据
 
 Skild AI 在 [Introducing S1: In-Context Learning for Robotics](https://www.skild.ai/blogs/s1) 中将具身智能的当前阶段类比为自然语言处理早期的 BERT 时期（Devlin et al., 2019）：虽然深度神经网络已能学习复杂动作，但每迁移至一个新任务仍需收集数十至数百小时部署态数据并微调专用策略。结合外部力感知研究 FACTR 2（Oh et al., 2026，arXiv:2606.12406）的结论——当任务后训练数据足够密集时，从零训练的策略也能追平微调后的基础模型峰值——Skild AI 认为预训练的核心价值在于催生类似于从 GPT-1/GPT-2 到 GPT-3（Brown et al., 2020）及 ChatGPT 的上下文学习（ICL）范式迁移。
@@ -88,8 +84,6 @@ Skild AI 指出单一数据源无法同时兼顾硬件贴近度（Hardware proxi
 ![原站图表 · Fig. 7 未见长程任务下单条 ICL 视频提示（66%）对标 VLA 后训练演示数（约 380 条匹配、2,000 条达 86%）](assets/skild_s1_fig7_icl_vs_sft.webp)
 
 ### 横向对比
-
-![机制横向对比：Skild AI S1 vs 传统语言提示 VLA vs 同期操作/移动 ICL 工作](assets/auto_5777e8d9_matrix.svg)
 
 | 维度 | Skild AI S1（ICL 范式） | 传统语言提示 VLA（+ SFT 微调） | 同期操作/移动 ICL 工作（LocoFormer / Generalist AI / RoboTTT） |
 | --- | --- | --- | --- |

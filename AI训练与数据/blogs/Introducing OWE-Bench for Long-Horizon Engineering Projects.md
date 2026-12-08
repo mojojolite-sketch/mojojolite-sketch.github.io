@@ -31,15 +31,11 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 ### 一、开放世界任务设计：26 项长程工程、连续评分与沙盒隔离
 
-![原站图表 · OWE-Bench leaderboard bar chart of mean normalized scores across 26 tasks, 8 trials per…](assets/auto_web_f7eb76ac_fig1.png)
-
 1. 双形态任务结构与硬件配额：针对 AI 在真实开放工程中需要查文献、核对规范与改写开源代码的特征，OWE-Bench 放弃了自包含短题，将 26 项专家实务任务拆为两类：脚手架优化类（Scaffolded tasks，从可运行代码库出发推进可量化指标如算子速度、延迟或误差）与端到端构建类（End-to-end tasks，在裸环境中交付完整训练模型、数据管线或机械设计）。单次尝试限时 4 至 18 小时（中位数 8 小时），全集单轮累计 257 个智能体工时，匹配 CPU 沙盒或 NVIDIA H100 / B300 GPU（其中 7 项任务调用 GPU）。
 2. 四大领域分布与代表任务：2026-11-12 博客披露 26 项任务的初始分域为软件工程 8 项（如带故障注入告警的 Kafka 至 Iceberg 精确一次流式支付 ETL、数据库与解释器优化）、物理工程 5 项（如 CAD 重建、结构设计与参数化 Design/Build/Fly 电动飞机——在 3 个任务剖面共 34 场隐藏自动飞行测试中评分）、机器学习 7 项（如 GPU 算子与基于计费训练服务微调 Qwen3-8B 下国际象棋战术并在 1,000 道私密棋局上评估）、科学计算 6 项（如基于实测地震波形重定位地震序列及化学/地球科学建模）。每项任务均由领域专家编写提案并经 3 名人类审稿人及自动化静态检查、LM-assisted 评分标准（rubric）审查与对抗红队测试后入库。
 3. 连续线性归一化与无网离线验证：摒弃 0/1 二元通过制或模型主观打分，每个任务将未改动基线映射为 0%，任务理论或参考上限映射为 100%（例如程序加速至上限一半即得 50%），取 8 次独立尝试均值；模型交付物（模型权重、数据管线、算子包、CAD 代码或飞机设计）由外部无网隔离验证器在未暴露的隐藏输入上执行仿真或几何计算打分。在全部 2,912 次试验的作弊审计中，共检出 39 次利用漏洞企图（占比 1.3%），所有试图篡改或投机的提分均被强制清零。
 
 ### 二、排行榜实证、部署落差与 Token 成本前沿
-
-![原站图表 · Two scatter plots titled Score vs. tokens and cost, comparing OWE-Bench mean scores agai…](assets/auto_web_f7eb76ac_fig2.png)
 
 本博客重点披露的头部及尾部对照模型主榜单与分域数据如下（补全各模型 Token 与单次成本对照）：
 
