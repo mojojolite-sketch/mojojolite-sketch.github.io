@@ -1681,3 +1681,9 @@ svg {
     margin-bottom: 2px;
   }
 }
+
+#rd-content .md-figure img,
+#rd-content img,
+#rd-content [data-visual-deck] img {
+  cursor: zoom-in;
+}

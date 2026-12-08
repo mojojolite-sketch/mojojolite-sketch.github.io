@@ -941,6 +941,19 @@ function openVisualLightbox(deck, startIdx) {
   syncVisualLightbox();
 }
 
+function openSingleImageLightbox(src, caption) {
+  if (!visualLightbox || !src) return;
+  activeDeckForLightbox = null;
+  if (vlbImg) {
+    vlbImg.src = src;
+    vlbImg.alt = caption || '';
+  }
+  if (vlbCaption) vlbCaption.textContent = caption || '';
+  if (vlbCounter) vlbCounter.textContent = '1 / 1';
+  if (vlbNav) vlbNav.style.display = 'none';
+  if (!visualLightbox.open) visualLightbox.showModal();
+}
+
 document.addEventListener('click', ev => {
   const stepBtn = ev.target.closest('[data-vd-step]');
   if (stepBtn) {
@@ -973,6 +986,15 @@ document.addEventListener('click', ev => {
     if (deck && slide) {
       openVisualLightbox(deck, Number(slide.getAttribute('data-vd-slide') || 0));
     }
+    return;
+  }
+  const bodyImg = ev.target.closest('.md-figure img, #rd-content img');
+  if (bodyImg && !bodyImg.closest('[data-visual-deck], #visual-lightbox')) {
+    const src = bodyImg.currentSrc || bodyImg.getAttribute('src') || '';
+    const fig = bodyImg.closest('figure');
+    const capEl = fig && fig.querySelector('figcaption');
+    const cap = (capEl && capEl.textContent.trim()) || bodyImg.getAttribute('alt') || '';
+    if (src) openSingleImageLightbox(src, cap);
   }
 });
 
