@@ -624,12 +624,21 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
     const dm = item.dir ? (dirMeta[item.dir] || dirMeta.same) : null;
     const dirSpan = dm ? `<span class="blog-lineage-dir ${dm.cls}">${dm.label}</span>` : '';
     const dateSpan = p.date ? `<span class="blog-lineage-date">${escHtml(p.date)}</span>` : '';
+    const uniqueLatent = [];
+    const seenLat = new Set();
+    for (const e of item.latentEdges) {
+      const latKey = `${e.layerId || ''}|${e.peerSystem || ''}|${e.peerMechanism || ''}`;
+      if (seenLat.has(latKey)) continue;
+      seenLat.add(latKey);
+      uniqueLatent.push(e);
+    }
+    const kinds = new Set(uniqueLatent.map(x => x.kind));
+    const mixedCrossLayerKinds = kinds.size > 1;
     const latBadges = [];
-    if (item.latentEdges.length > 0) {
-      const kinds = new Set(item.latentEdges.map(x => x.kind));
+    if (uniqueLatent.length > 0 && !mixedCrossLayerKinds) {
       if (kinds.has('contrasts_with')) latBadges.push('<span class="blog-latent-badge is-contrast">路线分歧</span>');
       if (kinds.has('converges_on')) latBadges.push('<span class="blog-latent-badge is-converge">同向收敛</span>');
-      const firstLayer = item.latentEdges.find(x => x.layerLabel)?.layerLabel || '';
+      const firstLayer = uniqueLatent.find(x => x.layerLabel)?.layerLabel || '';
       if (firstLayer) latBadges.push(`<span class="blog-latent-layer">${escHtml(firstLayer)}</span>`);
     }
     const entTags = item.entities.slice(0, 3).map(e =>
@@ -639,17 +648,20 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
       ? `<span class="blog-lineage-topic">同话题 · ${escHtml(item.sharedTopic)}</span>`
       : '';
     let detailHtml = '';
-    if (item.latentEdges.length > 0) {
-      const latItems = item.latentEdges.slice(0, 2).map(e => {
+    if (uniqueLatent.length > 0) {
+      const latItems = uniqueLatent.slice(0, 2).map(e => {
         const metricBit = e.peerMetric ? ' · ' + escHtml(e.peerMetric) : '';
-        return `<div class="blog-crossref-latent-item"><span class="blog-crossref-sys">${escHtml(e.peerSystem || '')}${e.peerPattern ? ' · ' + escHtml(e.peerPattern) : ''}</span><span class="blog-crossref-mech">${escHtml(e.peerMechanism || '')}${metricBit}</span></div>`;
+        const itemBadge = mixedCrossLayerKinds
+          ? `<span class="blog-latent-badge ${e.kind === 'converges_on' ? 'is-converge' : 'is-contrast'}">${e.kind === 'converges_on' ? '同向收敛' : '路线分歧'}</span>${e.layerLabel ? `<span class="blog-latent-layer">${escHtml(e.layerLabel)}</span>` : ''}`
+          : '';
+        return `<div class="blog-crossref-latent-item">${itemBadge}<span class="blog-crossref-sys">${escHtml(e.peerSystem || '')}${e.peerPattern ? ' · ' + escHtml(e.peerPattern) : ''}</span><span class="blog-crossref-mech">${escHtml(e.peerMechanism || '')}${metricBit}</span></div>`;
       }).join('');
       detailHtml = `<div class="blog-crossref-latent-list">${latItems}</div>`;
     } else if (p.summary) {
       detailHtml = `<div class="blog-lineage-sum">${escHtml(p.summary)}</div>`;
     }
     const href = p.deepHash || ('#blog=' + encodeURIComponent(p.rawFile || ''));
-    return `<div class="blog-lineage-row${item.latentEdges.length ? ' has-latent' : ''}">
+    return `<div class="blog-lineage-row${uniqueLatent.length ? ' has-latent' : ''}">
       <div class="blog-lineage-top">
         ${latBadges.join('')}
         ${dirSpan}
