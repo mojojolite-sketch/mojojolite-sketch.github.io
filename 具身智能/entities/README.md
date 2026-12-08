@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 228 | 136 | 102 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 159 | 275 | 126 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 161 | 277 | 127 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 17 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 91 | 126 | 81 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -153,7 +153,7 @@
 | Andrew J. Barry | [web](https://abarry.org/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | MIT CSAIL 博士（师从 Russ Tedrake），前 Boston Dynamics Spot 机械臂核心研发工程师 | [查看档案](people/Andrew%20J.%20Barry.md) |
 | Andy Lonsberry | [Robotics Summit](https://www.roboticssummit.com/speaker/andy-lonsberry/) | [Path Robotics Announces \$300 Million Series E…](https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian) | 1 | 1 | 2 | Path Robotics联合创始人兼CEO（Andrew Lonsberry），Case Western Reserve Universi… | [查看档案](people/Andy%20Lonsberry.md) |
 | Andy Zeng | [web](https://andyzeng.github.io/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | Princeton 博士，前 Google DeepMind 研究科学家（Transporter Nets、SayCan、Code as P… | [查看档案](people/Andy%20Zeng.md) |
-| Anka He Chen | [Personal Website](https://ankachan.github.io/) | [Neural Deformable Optimizer (NeDO) Project Pa…](https://zhoujingyu.com/nedo/) | 1 | 1 | 8 | — | [查看档案](people/Anka%20He%20Chen.md) |
+| Anka He Chen | [Personal Website](https://ankachan.github.io/) | [Neural Deformable Optimizer (NeDO) Project Pa…](https://zhoujingyu.com/nedo/) | 1 | 1 | 2 | — | [查看档案](people/Anka%20He%20Chen.md) |
 | Anthony Brohan | [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Brohan%2C+Anthony) | [RT-2: Vision-Language-Action Models Transfer …](https://arxiv.org/abs/2307.15818) +1 | 2 | 2 | 3 | • RT-1/RT-2论文作者，聚焦机器人Transformer控制。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Anthony%20Brohan.md) |
 | Ashok Elluswamy | [X](https://x.com/aelluswamy) | [Tesla's approach to Autonomy (ICCV 2025 WDFM-…](https://x.com/aelluswamy/article/1981644831790379245) | 1 | 1 | 2 | Tesla AI 负责人（VP of AI & Autopilot Software），主导端到端 FSD、Generative Gauss… | [查看档案](people/Ashok%20Elluswamy.md) |
 | Bangzhe Huang | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bangzhe%20Huang.md) |
@@ -249,7 +249,7 @@
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) | 1 | 1 | 1 | 卡内基梅隆大学助理教授，控制理论与决策学习共同导师。 | [查看档案](people/Max%20Simchowitz.md) |
 | Mengdi Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Mengdi) | [Weave: Learning Whole-Body Dexterous Loco-Man…](https://arxiv.org/abs/2609.16683) | 1 | 1 | 1 | — | [查看档案](people/Mengdi%20Xu.md) |
 | Michelle Sun | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Michelle%20Sun.md) |
-| Miles Macklin | — | 待补 | 1 | 0 | 8 | — | [查看档案](people/Miles%20Macklin.md) |
+| Miles Macklin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Miles%20Macklin.md) |
 | Ming-Yu Liu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ming-Yu%20Liu.md) |
 | Modi Shi | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Shi%2C+M) | [EgoHumanoid: Unlocking In-the-Wild Loco-Manip…](https://arxiv.org/abs/2602.10106) | 1 | 1 | 4 | • 论文作者，聚焦免机器人示教与野外移动操作。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Modi%20Shi.md) |
 | Mohamad Louai Shehab | — | 待补 | 1 | 0 | 6 | — | [查看档案](people/Mohamad%20Louai%20Shehab.md) |
@@ -348,7 +348,7 @@
 | Zhihao Sun | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao)、[个人主页](https://sunzhihao18.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第… | [查看档案](people/Zhihao%20Sun.md) |
 | Zhiqi Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Zhiqi)、[GitHub](https://github.com/zhiqi-li) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) +1 | 2 | 2 | 9 | 维护 BEVFormer 官方代码仓库 | [查看档案](people/Zhiqi%20Li.md) |
 | Zhiyuan Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Zhiyuan) | [Robotic Data Inoculation (arXiv:2610.39054v1)](https://arxiv.org/pdf/2610.39054) | 1 | 1 | 1 | UC Berkeley RAIL Lab / BAIR 博士生 | [查看档案](people/Zhiyuan%20Zhou.md) |
-| Zhou Jingyu | [GitHub](https://github.com/zhojyu) | [Neural Deformable Optimizer](https://zhoujingyu.com/nedo.pdf) +1 | 1 | 2 | 8 | — | [查看档案](people/Zhou%20Jingyu.md) |
+| Zhou Jingyu | [GitHub](https://github.com/zhojyu) | [Neural Deformable Optimizer](https://zhoujingyu.com/nedo.pdf) +1 | 1 | 2 | 2 | — | [查看档案](people/Zhou%20Jingyu.md) |
 | zhourui9813 | [GitHub](https://github.com/zhourui9813)、[Hugging Face](https://huggingface.co/zhourui9813) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) +4 | 1 | 5 | 2 | DexRoam 策略训练仓库维护者。 DexRoam 数据集发布入口。 | [查看档案](people/zhourui9813.md) |
 | Ziming Liu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ziming%20Liu.md) |
 | Ziwei Liu | [personal\_site](https://liuziwei7.github.io/)、[arXiv](https://arxiv.org/search/?query=Ziwei+Liu&searchtype=author) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +1 | 3 | 2 | 8 | Ziwei Liu（刘子纬），NTU Associate Professor (Provost's Chair in AI) Ropedia… | [查看档案](people/Ziwei%20Liu.md) |
@@ -387,7 +387,8 @@
 | Agility Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Agility%20Robotics.md) |
 | Aleph Surgical | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Aleph%20Surgical.md) |
 | Ambi Robotics | — | 待补 | 1 | 0 | 6 | — | [查看档案](companies/Ambi%20Robotics.md) |
-| AMD | [官方网站](https://ir.amd.com/)、[Official Site · 机构官网](https://www.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +1 | 2 | 2 | 7 | 完成收购 World Labs 的上市公司官方披露入口 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EP… | [查看档案](companies/AMD.md) |
+| AMD | [官方网站](https://ir.amd.com/)、[web](https://www.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +2 | 3 | 3 | 10 | 完成收购 World Labs 的上市公司官方披露入口 | [查看档案](companies/AMD.md) |
+| AMD Newsroom | [web](https://newsroom.amd.com/) | [AMD Acquires Robotec.ai to Advance Physical A…](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) | 1 | 1 | 3 | — | [查看档案](companies/AMD%20Newsroom.md) |
 | Anthropic | [website](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) | 1 | 1 | 8 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
@@ -452,7 +453,7 @@
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [Episode 2. The World Compiler: A Noitom Robot…](https://noitomrobotics.com/world-compiler/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
 | Nua AI, Inc. | [official\_blog](https://usenua.com/) | [Artificer by Nua: Frontier robotics task eval…](https://usenua.com/blog/artificer) | 1 | 1 | 3 | 此次补充提取了完整基准对比明细表共3,185字符 | [查看档案](companies/Nua%20AI%2C%20Inc..md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +13 | 17 | 14 | 47 | 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 覆盖 Top 50 … | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +13 | 17 | 14 | 41 | 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 覆盖 Top 50 … | [查看档案](companies/NVIDIA.md) |
 | NVIDIA Official Blog | [Official Blog](https://blogs.nvidia.com/) | [Practice Makes Precise: At CoRL, NVIDIA and P…](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) | 1 | 1 | 2 | 同主体 NVIDIA 官网新闻发布入口。 | [查看档案](companies/NVIDIA%20Official%20Blog.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
@@ -473,6 +474,7 @@
 | Robocurve | [official\_website](https://robocurve.ai/) | [Robocurve — Real-world evaluations of physica…](https://robocurve.ai/) | 1 | 1 | 3 | 页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表 | [查看档案](companies/Robocurve.md) |
 | RoboDojo Benchmark | [GitHub](https://github.com/robodojo-benchmark) | [RoboDojo: A Unified Sim-and-Real Benchmark fo…](https://arxiv.org/abs/2607.04434) | 1 | 1 | 3 | 维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。 | [查看档案](companies/RoboDojo%20Benchmark.md) |
 | RoboKrunch | [Official Website](https://robokrunch.com/) | [Unitree's \$6,500 Dexterous Hand Brings Human…](https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing) | 1 | 1 | 2 | 专注具身机器人硬件拆解、扭矩曲线与 BOM 经济性分析 | [查看档案](companies/RoboKrunch.md) |
+| Robotec.ai | [web](https://www.robotec.ai/) | [Robotec.ai — AI-powered Simulation and Digita…](https://www.robotec.ai/) | 1 | 1 | 3 | — | [查看档案](companies/Robotec.ai.md) |
 | Rockchip Electronics (瑞芯微电子) | [官网](https://www.rock-chips.com/) | [Rockchip RK3572 Official Product Page (Englis…](https://www.rock-chips.com/a/en/products/RK35_Series/2026/1116/2188.html) +5 | 1 | 6 | 3 | 同主体官网统一归口 | [查看档案](companies/Rockchip%20Electronics%20%28%E7%91%9E%E8%8A%AF%E5%BE%AE%E7%94%B5%E5%AD%90%29.md) |
 | Ropedia | [GitHub](https://github.com/Ropedia)、[Hugging Face](https://huggingface.co/ropedia-ai) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +2 | 2 | 3 | 5 | 托管 Ropedia-Xperience-2 开源配准代码。 托管 Xperience 2 数据集。 | [查看档案](companies/Ropedia.md) |
 | Sage-PhysicalAI | [github](https://github.com/Sage-PhysicalAI) | [Sage-PhysicalAI/SageVLA-A-series](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | 1 | 1 | 3 | — | [查看档案](companies/Sage-PhysicalAI.md) |
@@ -512,7 +514,7 @@
 | Yaskawa Electric Corporation | [Motoman战略合作官网](https://www.motoman.com/)、[official\_website](https://www.yaskawa-global.com/) | [Yaskawa MOTOMAN Production Reaches 500,000 un…](https://www.yaskawa-global.com/newsrelease/news/38960) +1 | 2 | 2 | 5 | Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。 提供官方工业机器人出货规模证明 | [查看档案](companies/Yaskawa%20Electric%20Corporation.md) |
 | Yinwang Intelligent Technology | — | 待补 | 1 | 0 | 8 | — | [查看档案](companies/Yinwang%20Intelligent%20Technology.md) |
 | Zebra Robotics Automation | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Zebra%20Robotics%20Automation.md) |
-| Zhou Jingyu | [Personal Website](https://zhoujingyu.com/) | [Neural Deformable Optimizer (NeDO) Project Pa…](https://zhoujingyu.com/nedo/) | 1 | 1 | 8 | — | [查看档案](companies/Zhou%20Jingyu.md) |
+| Zhou Jingyu | [Personal Website](https://zhoujingyu.com/) | [Neural Deformable Optimizer (NeDO) Project Pa…](https://zhoujingyu.com/nedo/) | 1 | 1 | 2 | — | [查看档案](companies/Zhou%20Jingyu.md) |
 | Zipline | [official\_site](https://www.zipline.com/) | [Zipline Raises \$1.5 Billion to Build Nationwi…](https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network) +3 | 1 | 4 | 5 | Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。 | [查看档案](companies/Zipline.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [一目科技 R-AGI 物理智能开放生态与五地协同网络](https://www.yimu.ai/zh-cn/ecosystem) +2 | 1 | 3 | 2 | 同主体官网入口。 | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
 | 乐聚机器人 (Leju Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Leju%20Robotics%29.md) |

@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 43 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 100 | 87 | 47 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 102 | 91 | 48 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 15 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 18 | 19 | 13 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -24,6 +24,8 @@
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [查看档案](people/Clinton%20Staley.md) |
 | DeepSeek（深度求索） | [GitHub](https://github.com/deepseek-ai) | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Martin Casado | [X](https://x.com/martin_casado) | [查看档案](people/Martin%20Casado.md) |
+| MiniMax | [web](https://www.minimax.io/) | [查看档案](companies/MiniMax.md) |
+| MiniMax-AI | [github](https://github.com/MiniMax-AI) | [查看档案](companies/MiniMax-AI.md) |
 | Modine Manufacturing | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Manufacturing%2C+Modine) | [查看档案](people/Modine%20Manufacturing.md) |
 | nVent Electric | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Electric%2C+nVent) | [查看档案](people/nVent%20Electric.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [查看档案](companies/Orbit%20Alpha.md) |
@@ -103,7 +105,7 @@
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [Alberta Electricity System Events on January …](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf) | 1 | 1 | 2 | 阿省电力与天然气市场独立监管机构 | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Amazon Web Services (AWS) | [website](https://aws.amazon.com/) | [AWS announces TorchNeuron: Native PyTorch Sup…](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/) +1 | 1 | 2 | 1 | AWS 官方公告站点 | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. Form 10-Q for the Quarterly …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | 上市公司法定财务披露入口 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
-| AMD | [Official Site · 机构官网](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据… | [查看档案](companies/AMD.md) |
+| AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | — | [查看档案](companies/AMD.md) |
 | AMEC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AMEC.md) |
 | Anthropic | [website](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Apple | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Apple.md) |
@@ -147,6 +149,8 @@
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | Meta | [Official Site](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat F… | [查看档案](companies/Meta.md) |
 | Micron | [website](https://investors.micron.com/) | [Micron Technology, Inc. Reports Record Fiscal…](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) +1 | 1 | 2 | 1 | CIK 0000723125 官方投资者页面 | [查看档案](companies/Micron.md) |
+| MiniMax | [web](https://www.minimax.io/) | [MiniMax M4: The Intelligence Frontier Under C…](https://www.minimax.io/blog/m4) | 1 | 1 | 4 | — | [查看档案](companies/MiniMax.md) |
+| MiniMax-AI | [github](https://github.com/MiniMax-AI) | [MiniMax-AI/MFlashKV: Accelerator-driven 4 KiB…](https://github.com/MiniMax-AI/MFlashKV) +2 | 1 | 3 | 4 | — | [查看档案](companies/MiniMax-AI.md) |
 | Mitsubishi Power | [Official Website](https://power.mhi.com/) | [FT4000 SWIFTPAC Product Specification Page (F…](https://power.mhi.com/products/aerogasturbines/lineup/ft4000sp) | 1 | 1 | 2 | 三菱重工旗下火力与航改燃气轮机品牌 | [查看档案](companies/Mitsubishi%20Power.md) |
 | Mitsubishi Power Aero | [Official Website](https://power.mhi.com/group/aero/) | [FT4000 SWIFTPAC Gas Turbine Package Official …](https://power.mhi.com/group/aero/media/941/download/FT4000.pdf) +2 | 1 | 3 | 2 | 三菱重工旗下航改燃气轮机子公司，运营 FT8 与 FT4000 产品线 | [查看档案](companies/Mitsubishi%20Power%20Aero.md) |
 | Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |

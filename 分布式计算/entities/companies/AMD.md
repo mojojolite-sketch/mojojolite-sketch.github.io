@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据中心 GPU、Ryzen AI 嵌入式处理器与赛灵思（Xilinx）Versal 自适应 FPGA；2026-09-28 宣布以约 82 亿美元全股票收购空间智能公司 World Labs。
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - Official Site · 机构官网（AMD）：[机构／作者主页](https://www.amd.com/) · 登记对象 `digest-publisher-402b3c74b76212235bffcd36` — 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据中心 GPU、Ryzen AI 嵌入式处理器与赛灵思（Xilinx）Versal 自适应 FPGA；2026-09-28 宣布以约 82 亿美元全股票收购空间智能公司 World Labs。
+  - web（AMD）：[机构／作者主页](https://www.amd.com/) · 登记对象 `digest-publisher-402b3c74b76212235bffcd36`
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
@@ -17,6 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
+- → [Robotec.ai](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Robotec.ai.md) · 并购 / 接盘 [2026-12-07..至今]（decision1_verified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - → [Cloudflare, Inc.](../companies/Cloudflare.md) · EPYC Turin + SEV-SNP 支撑高密沙盒（human_certified/verified）
 - → [World Labs](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/World%20Labs.md) · 2026-09-28 宣布 \$8.2B 全股票收购 World Labs [2026-09-28..至今]（rule_verified/verified）

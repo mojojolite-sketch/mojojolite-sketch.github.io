@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | AMD 收购 Robotec.ai：芯片巨头开始争夺物理 AI 生态 | AMD | 2 | 有来源缺口 | [查看导读](AMD%20%E6%94%B6%E8%B4%AD%C2%A0Robotec.ai%EF%BC%9A%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%89%A9%E7%90%86%20AI%20%E7%94%9F%E6%80%81.md) |
 | 2026-12-07 | 英伟达研究员说“仿真已解决”：柔体仿真跑进手机浏览器，具身训练卡点松动了？ | 大连理工大学 & NVIDIA (NeDO 项目组) | 3 | 有来源缺口 | [查看导读](%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%A0%94%E7%A9%B6%E5%91%98%E8%AF%B4%E2%80%9C%E4%BB%BF%E7%9C%9F%E5%B7%B2%E8%A7%A3%E5%86%B3%E2%80%9D%EF%BC%9A%E6%9F%94%E4%BD%93%E4%BB%BF%E7%9C%9F%E8%B7%91%E8%BF%9B%E6%89%8B%E6%9C%BA%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%8C%E5%85%B7%E8%BA%AB%E8%AE%AD%E7%BB%83%E5%8D%A1%E7%82%B9%E6%9D%BE%E5%8A%A8%E4%BA%86%EF%BC%9F.md) |
 | 2026-12-07 | 具身智能的仿真热潮，又回来了？ | 智见RoboWeek（特约作者：虚时科技CTO 何泳澔） | 1 | 有来源缺口 | [查看导读](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md) |
 | 2026-12-07 | SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随 | Shanghai AI Laboratory (Physical Intelligence Team) | 4 | 有来源缺口 | [查看导读](SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md) |

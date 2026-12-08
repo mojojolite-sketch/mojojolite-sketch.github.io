@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开… | Google Gemini API / MiniMax | 4 | 有来源缺口 | [查看导读](Google%20%E5%92%8C%20MiniMax%20%E5%90%8C%E6%97%B6%E6%8A%8A%20SSD%20%E6%94%BE%E8%BF%9B%E6%8E%A8%E7%90%86%E9%93%BE%E8%B7%AF%EF%BC%9AAgent%20%E7%9A%84%20KV%20Cache%20%E5%BC%80%E5%A7%8B%E5%88%86%E5%B1%82.md) |
 | 2026-12-07 | DeepSeek的低价底气：超11万TB缓存池曝光！ | DeepSeek-AI | 4 | 有来源缺口 | [查看导读](DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md) |
 | 2026-12-06 | 静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观 | 宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露 | 4 | 有来源缺口 | [查看导读](%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md) |
 | 2026-12-06 | 福特把汽车工业带进太空，Rocket Lab的真正优势浮出水面 | Rocket Lab Q3 2026 Form 10-Q (SEC EDGAR) · Ford & Revolution Space (2026-11-23) | 3 | 有来源缺口 | [查看导读](%E7%A6%8F%E7%89%B9%E6%8A%8A%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E5%B8%A6%E8%BF%9B%E5%A4%AA%E7%A9%BA%EF%BC%8CRocket%20Lab%E7%9A%84%E7%9C%9F%E6%AD%A3%E4%BC%98%E5%8A%BF%E6%B5%AE%E5%87%BA%E6%B0%B4%E9%9D%A2.md) |
