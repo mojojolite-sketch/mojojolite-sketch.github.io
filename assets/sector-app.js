@@ -3180,6 +3180,33 @@ renderArchive();
 })();
 
 // URL Hash Deep-Linking (#blog=..., #entity=..., #node=..., #entities, #blogs, #charts, #ontology)
+function clearReloadQueryParam() {
+  try {
+    if (!window.location.search || !window.location.search.includes('_r=')) return;
+    const u = new URL(window.location.href);
+    if (u.searchParams.has('_r')) {
+      u.searchParams.delete('_r');
+      history.replaceState(null, '', u.pathname + (u.search || '') + (u.hash || ''));
+    }
+  } catch (_e) {}
+}
+
+function tryReloadStaleHash(hash) {
+  try {
+    const key = 'rw-stale-hash:' + window.location.pathname + hash;
+    const prev = Number(window.sessionStorage.getItem(key) || 0);
+    const now = Date.now();
+    if (prev && now - prev < 60000) return false;
+    window.sessionStorage.setItem(key, String(now));
+    const u = new URL(window.location.href);
+    u.searchParams.set('_r', String(now));
+    window.location.replace(u.toString());
+    return true;
+  } catch (_e) {
+    return false;
+  }
+}
+
 function handleHashDeepLink() {
   const h = window.location.hash || '';
   if (!h || h === '#') {
@@ -3191,9 +3218,13 @@ function handleHashDeepLink() {
   }
   if (h.startsWith('#blog=')) {
     const target = decodeURIComponent(h.slice(6));
+    if (!findBlog(target) && tryReloadStaleHash(h)) return;
+    clearReloadQueryParam();
     openBlogModal(target, false);
   } else if (h.startsWith('#entity=')) {
     const target = decodeURIComponent(h.slice(8));
+    if (!findEntity(target) && tryReloadStaleHash(h)) return;
+    clearReloadQueryParam();
     openEntityModal(target, false);
   } else if (h.startsWith('#node=')) {
     if (readerDialog && readerDialog.open) readerDialog.close();
