@@ -10,7 +10,13 @@
 MiniMax 为国内通用大模型创业公司，研发 M 系列大语言与多模态基座模型（含 MiniMax M2.1、M2.7 与 M3.1 Flash 等），提供面向开发者的 API 与编码代理工具（mcode）。在工作区跨赛道实证中，MiniMax M2.7 在 Factory 2026 年 4 月发布的 50 PR 代码审查基准取得 45.6% Mean F1 与低单次审查成本（0.15 美元/PR）；MiniMax M3.1 Flash 于 2026 年 12 月入围苏度科技（sudo robotics）基础技能 9 大语言模型物理执行验证，在商超取货（50 元购物卡剩 0.12 元）及自选麻辣烫 5 轮闭环配餐（415 克、满足主食与避油炸约束）中作为 S2 规划大脑完成真实机械臂执行联调。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [Peking University](../labs/Peking%20University.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
+- → [University of Chinese Academy of Sciences](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/labs/University%20of%20Chinese%20Academy%20of%20Sciences.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [刚刚，苏度用9个LLM验证自家S1，缓解了大家的部署焦虑。](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C%E8%8B%8F%E5%BA%A6%E7%94%A89%E4%B8%AALLM%E9%AA%8C%E8%AF%81%E8%87%AA%E5%AE%B6S1%EF%BC%8C%E7%BC%93%E8%A7%A3%E4%BA%86%E5%A4%A7%E5%AE%B6%E7%9A%84%E9%83%A8%E7%BD%B2%E7%84%A6%E8%99%91%E3%80%82.md)
 
@@ -23,7 +29,7 @@ MiniMax 为国内通用大模型创业公司，研发 M 系列大语言与多模
 > 两种方式的对比，是 6分11秒 vs 48秒。 三粒药整单下来，48 秒对 6 分 11 秒（苏度现场计时）。
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

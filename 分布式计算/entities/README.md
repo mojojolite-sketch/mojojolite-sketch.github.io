@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 43 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 102 | 91 | 48 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 102 | 92 | 49 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 15 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 18 | 19 | 13 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 20 | 20 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -150,7 +150,7 @@
 | Meta | [Official Site](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat F… | [查看档案](companies/Meta.md) |
 | Micron | [website](https://investors.micron.com/) | [Micron Technology, Inc. Reports Record Fiscal…](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) +1 | 1 | 2 | 1 | CIK 0000723125 官方投资者页面 | [查看档案](companies/Micron.md) |
 | MiniMax | [web](https://www.minimax.io/) | [MiniMax M4: The Intelligence Frontier Under C…](https://www.minimax.io/blog/m4) | 1 | 1 | 4 | — | [查看档案](companies/MiniMax.md) |
-| MiniMax-AI | [github](https://github.com/MiniMax-AI) | [MiniMax-AI/MFlashKV: Accelerator-driven 4 KiB…](https://github.com/MiniMax-AI/MFlashKV) +2 | 1 | 3 | 4 | — | [查看档案](companies/MiniMax-AI.md) |
+| MiniMax-AI | [github](https://github.com/MiniMax-AI) | [MiniMax-AI/MFlashKV: Accelerator-driven 4 KiB…](https://github.com/MiniMax-AI/MFlashKV) +3 | 2 | 4 | 7 | MiniMax 官方 GitHub 开源组织账号 | [查看档案](companies/MiniMax-AI.md) |
 | Mitsubishi Power | [Official Website](https://power.mhi.com/) | [FT4000 SWIFTPAC Product Specification Page (F…](https://power.mhi.com/products/aerogasturbines/lineup/ft4000sp) | 1 | 1 | 2 | 三菱重工旗下火力与航改燃气轮机品牌 | [查看档案](companies/Mitsubishi%20Power.md) |
 | Mitsubishi Power Aero | [Official Website](https://power.mhi.com/group/aero/) | [FT4000 SWIFTPAC Gas Turbine Package Official …](https://power.mhi.com/group/aero/media/941/download/FT4000.pdf) +2 | 1 | 3 | 2 | 三菱重工旗下航改燃气轮机子公司，运营 FT8 与 FT4000 产品线 | [查看档案](companies/Mitsubishi%20Power%20Aero.md) |
 | Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
@@ -234,6 +234,7 @@
 | Lawrence Berkeley National Laboratory | [机构官网](https://www.lbl.gov/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • 美国能源部下属国家实验室，John Shalf 长期从事超算体系结构与互连研究。 • HotI 2026 论文合作方，提供 HPC 互连… | [查看档案](labs/Lawrence%20Berkeley%20National%20Laboratory.md) |
 | NTT Device Technology Laboratories | [机构官网](https://www.rd.ntt/e/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主… | [查看档案](labs/NTT%20Device%20Technology%20Laboratories.md) |
 | Ohio Chamber of Commerce Research Foundation | [Official Website](https://ohiochamberfoundation.com/) | [Ohio Chamber Foundation: Water Readiness and …](https://ohiochamberfoundation.com/wp-content/uploads/Ohio-Water-Readiness_6-8-26.pdf) | 1 | 1 | 3 | 发布俄亥俄州数据中心水资源与基础设施官方研究报告 | [查看档案](labs/Ohio%20Chamber%20of%20Commerce%20Research%20Foundation.md) |
+| Peking University | [Official Site](https://www.pku.edu.cn/) | [MFlashKV: LLM Model and Storage Infrastructur…](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) | 1 | 1 | 3 | 北京大学官方主页 | [查看档案](labs/Peking%20University.md) |
 | PJM Interconnection | [website](https://www.pjm.com/) | [PJM Plan Would Cut Interconnection Process Ti…](https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/) | 1 | 1 | 2 | 负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提… | [查看档案](labs/PJM%20Interconnection.md) |
 | Reuters | [媒体官网](https://www.reuters.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 国际权威财经通讯社，追踪全球信贷与基础设施融资。 • 披露ING约5亿美元数据中心贷款组合BWIC竞价及定价基准。 | [查看档案](labs/Reuters.md) |
 | Signal Cleveland | [Web](https://signalcleveland.org/) | [Ohio approves two large power plants exclusiv…](https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/) | 1 | 1 | 4 | — | [查看档案](labs/Signal%20Cleveland.md) |
@@ -242,6 +243,7 @@
 | The Next Platform | [媒体官网](https://www.thenextplatform.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | • 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架… | [查看档案](labs/The%20Next%20Platform.md) |
 | TrendForce 集邦咨询 | [website](https://www.trendforce.com/) | [GF SECURITIES Lowers Forecast for DRAM Price …](https://longbridge.com/en/news/306912924) +4 | 3 | 5 | 5 | 独立半导体市场研究机构 | [查看档案](labs/TrendForce%20%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A2.md) |
 | U.S. Energy Information Administration (EIA) | [Official Website](https://www.eia.gov/) | [U.S. EIA: Ohio Natural Gas Marketed Productio…](https://www.eia.gov/dnav/ng/hist/n9050oh2m.htm) | 1 | 1 | 3 | 美国联邦能源统计权威机构 | [查看档案](labs/U.S.%20Energy%20Information%20Administration%20%28EIA%29.md) |
+| University of Chinese Academy of Sciences | [Official Site](https://www.ucas.ac.cn/) | [MFlashKV: LLM Model and Storage Infrastructur…](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) | 1 | 1 | 3 | 中国科学院大学官方主页 | [查看档案](labs/University%20of%20Chinese%20Academy%20of%20Sciences.md) |
 | University of Tokyo (Nakajima Lab) | [高校官方主页](https://www.u-tokyo.ac.jp/en/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yas… | [查看档案](labs/University%20of%20Tokyo%20%28Nakajima%20Lab%29.md) |
 | Uppsala University | [高校官方主页](https://www.uu.se/en) | [Who Needs DRAM? We Have Fiber](https://arxiv.org/abs/2607.08407) | 1 | 1 | 3 | 瑞典顶尖研究型大学（1477 年创立），其计算机体系结构团队于 2026 年 7 月提出利用 1,000 km 级联多芯光纤（MCF）+ C… | [查看档案](labs/Uppsala%20University.md) |
 | World Economic Forum | [WEF Official Site](https://www.weforum.org/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 国际经济与可持续发展研究平台。 | [查看档案](labs/World%20Economic%20Forum.md) |

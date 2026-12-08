@@ -11,7 +11,13 @@
 MiniMax 为国内通用大模型创业公司，研发 M 系列大语言与多模态基座模型（含 MiniMax M2.1、M2.7 与 M3.1 Flash 等），提供面向开发者的 API 与编码代理工具（mcode）。在工作区跨赛道实证中，MiniMax M2.7 在 Factory 2026 年 4 月发布的 50 PR 代码审查基准取得 45.6% Mean F1 与低单次审查成本（0.15 美元/PR）；MiniMax M3.1 Flash 于 2026 年 12 月入围苏度科技（sudo robotics）基础技能 9 大语言模型物理执行验证，在商超取货（50 元购物卡剩 0.12 元）及自选麻辣烫 5 轮闭环配餐（415 克、满足主食与避油炸约束）中作为 S2 规划大脑完成真实机械臂执行联调。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [Peking University](../labs/Peking%20University.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
+- → [University of Chinese Academy of Sciences](../labs/University%20of%20Chinese%20Academy%20of%20Sciences.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开始分层](../../blogs/Google%20%E5%92%8C%20MiniMax%20%E5%90%8C%E6%97%B6%E6%8A%8A%20SSD%20%E6%94%BE%E8%BF%9B%E6%8E%A8%E7%90%86%E9%93%BE%E8%B7%AF%EF%BC%9AAgent%20%E7%9A%84%20KV%20Cache%20%E5%BC%80%E5%A7%8B%E5%88%86%E5%B1%82.md)
 
@@ -29,7 +35,7 @@ MiniMax 为国内通用大模型创业公司，研发 M 系列大语言与多模
   > Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

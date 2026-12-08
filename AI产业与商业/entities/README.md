@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 39 | 36 | 30 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 60 | 62 | 38 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 43 | 39 | 31 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 61 | 63 | 39 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 16 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 17 | 27 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 20 | 30 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -26,8 +26,10 @@
 | AppXite | [Official Site](https://www.appxite.com/) | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [查看档案](companies/Atea.md) |
+| BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [查看档案](people/BESIII%20Collaboration.md) |
 | Bessemer Venture Partners | [VC Official Site](https://www.bvp.com/) | [查看档案](companies/Bessemer%20Venture%20Partners.md) |
 | Bureau of Industry and Security | [美国政府官网](https://www.bis.gov/) | [查看档案](companies/Bureau%20of%20Industry%20and%20Security.md) |
+| Cong-Feng Qiao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Qiao%2C+Cong-Feng) | [查看档案](people/Cong-Feng%20Qiao.md) |
 | Founders Podcast | [rss](https://feeds.megaphone.fm/DSLLC6297708582) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast | [Spotify](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) | [查看档案](companies/Founders%20Podcast.md) |
 | Founders Podcast | [Apple Podcasts](https://podcasts.apple.com/us/podcast/founders/id1141877104) | [查看档案](companies/Founders%20Podcast.md) |
@@ -39,6 +41,7 @@
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
+| Nature | [Nature](https://www.nature.com/) | [查看档案](companies/Nature.md) |
 | Noah Shinn | [GitHub](https://github.com/noahshinn) | [查看档案](people/Noah%20Shinn.md) |
 | Noah Shinn | [Official Website](https://noahshinn.com/) | [查看档案](people/Noah%20Shinn.md) |
 | Noah Shinn | [X](https://x.com/noahrshinn) | [查看档案](people/Noah%20Shinn.md) |
@@ -74,8 +77,10 @@
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
+| BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) +1 | 1 | 2 | 1 | Phys. Rev. Lett. 132, 181901 同源预印本归档 | [查看档案](people/BESIII%20Collaboration.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
 | Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
+| Cong-Feng Qiao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Qiao%2C+Cong-Feng) | [Decipher the nature of glueball candidate X(2…](https://arxiv.org/abs/2609.05908) | 1 | 1 | 1 | arXiv:2609.05908 理论研究团队 | [查看档案](people/Cong-Feng%20Qiao.md) |
 | Cristiano Amon | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Cristiano%20Amon.md) |
 | David Senra | [Official Website](https://www.davidsenra.com/)、[X](https://x.com/davidsenra)、[YouTube](https://www.youtube.com/@davidsenra)、[rss](https://feeds.megaphone.fm/david-senra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A)、[YouTube](https://www.youtube.com/@DavidSenra) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +5 | 6 | 6 | 12 | 主持人兼制片人 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口… | [查看档案](people/David%20Senra.md) |
 | David Senra Newsletter | [Substack](https://davidsenra.substack.com/) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | davidsenra.substack.com | [查看档案](people/David%20Senra%20Newsletter.md) |
@@ -106,6 +111,8 @@
 | Will DePue | [x](https://x.com/willdepue)、[website](https://willdepue.net/) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) +1 | 1 | 2 | 5 | 前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants … | [查看档案](people/Will%20DePue.md) |
 | Will Manidis | [作者独立网站](https://willmanidis.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力… | [查看档案](people/Will%20Manidis.md) |
 | 今何在 | [微博 (Weibo)](https://weibo.com/) | [今何在（猴子）：关于AI风险、劳动者替代与有产无产分配矛盾的发言（2026-11-26 微…](https://mp.weixin.qq.com/s/GeOTHRLc2GYwUvrLY0SQ6A) | 1 | 1 | 1 | 中国作家曾雨，网名今何在、昵称猴子，《悟空传》作者 | [查看档案](people/%E4%BB%8A%E4%BD%95%E5%9C%A8.md) |
+| 金山（Shan Jin） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%87%91%E5%B1%B1%EF%BC%88Shan%20Jin%EF%BC%89.md) |
+| 黄燕萍（Yanping Huang） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%BB%84%E7%87%95%E8%90%8D%EF%BC%88Yanping%20Huang%EF%BC%89.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -149,6 +156,7 @@
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
+| Nature | [Nature](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Springer Nature 旗下国际科学期刊主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 1 | — | [查看档案](companies/Navan.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
@@ -199,6 +207,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36氪（36Kr） | [Media](https://36kr.com/) | [《梁文锋攒了一个老乡局：老钱花35.5亿上船，但说不上话》（投中网 / 36氪参考原文）](https://eu.36kr.com/zh/p/4061947637699713) | 1 | 1 | 3 | — | [查看档案](labs/36%E6%B0%AA%EF%BC%8836Kr%EF%BC%89.md) |
 | AI Engineer | [YouTube](https://www.youtube.com/@aiDotEngineer) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | AI Engineer 峰会官方 YouTube 频道，首发本场 14 分 04 秒主题演讲录像。 | [查看档案](labs/AI%20Engineer.md) |
+| BESIII Collaboration | [IHEP BESIII](http://bes3.ihep.ac.cn/) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) | 1 | 1 | 1 | 依托 BEPCII 运行的北京谱仪 III 实验官网 | [查看档案](labs/BESIII%20Collaboration.md) |
 | Business Insider | [Website](https://www.businessinsider.com/) | [The 5 Wildest AI Predictions From Leopold Asc…](https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11) | 1 | 1 | 5 | — | [查看档案](labs/Business%20Insider.md) |
 | Electric Twin | [Official Site](https://www.electrictwin.com/) | [What we get wrong about Gen Z (Gen Z is Unbou…](https://www.electrictwin.com/research/gen-z-unbound) | 1 | 1 | 1 | — | [查看档案](labs/Electric%20Twin.md) |
 | Fortune | [website](https://fortune.com/) | [How David Senra built the podcast the world’s…](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/) | 1 | 1 | 2 | Fortune 商业财经媒体官网 | [查看档案](labs/Fortune.md) |
@@ -211,6 +220,8 @@
 | TechCrunch | [Official Site](https://techcrunch.com/) | [AI inference startup fal doubles its valuatio…](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) +1 | 2 | 2 | 5 | 美国科技创投报道媒体 | [查看档案](labs/TechCrunch.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [Nvidia Sockpuppets Spring Into Action (The Mi…](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html) | 1 | 1 | 3 | AI 问责与企业透明度非营利监督机构，2026-11 发布多份 NVIDIA 舆论操弄调查 | [查看档案](labs/The%20Midas%20Project.md) |
 | The Washington Post | [Official Website](https://www.washingtonpost.com/) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) | 1 | 1 | 3 | 主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件 | [查看档案](labs/The%20Washington%20Post.md) |
+| 中国科学院高能物理研究所（IHEP CAS） | [IHEP CAS](https://english.ihep.cas.cn/) | [BESIII Experiment Identifies X(2370) as a Glu…](https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html) | 1 | 1 | 1 | BEPCII 与 BESIII 实验依托单位官方网站 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80%EF%BC%88IHEP%20CAS%EF%BC%89.md) |
+| 中国科学院（CAS） | [CAS](https://www.cas.cn/) | [中国科学院高能所研究员黄燕萍入选《自然》2026年度十大科学人物](https://www.cas.cn/yw/202612/t20261208_5125840.shtml) | 1 | 1 | 1 | 国家自然科学最高学术机构官方发布平台 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%EF%BC%88CAS%EF%BC%89.md) |
 | 凤凰网科技 | [ifeng](https://tech.ifeng.com/) | [DeepSeek悄悄投了一家机器人新公司](https://tech.ifeng.com/c/8yezQTN7quw) | 1 | 1 | 5 | — | [查看档案](labs/%E5%87%A4%E5%87%B0%E7%BD%91%E7%A7%91%E6%8A%80.md) |
 | 投中网（ChinaVenture） | [Media](https://www.chinaventure.com.cn/) | [《梁文锋攒了一个老乡局：老钱花35.5亿上船，但说不上话》（投中网 / 36氪参考原文）](https://eu.36kr.com/zh/p/4061947637699713) | 1 | 1 | 3 | — | [查看档案](labs/%E6%8A%95%E4%B8%AD%E7%BD%91%EF%BC%88ChinaVenture%EF%BC%89.md) |
 | 晚点LatePost | [官方网站](https://www.latepost.com/) | [芯片管制收紧， 汽车智驾可能成为第一批受害者](https://mp.weixin.qq.com/s/i9-V0wrEAxgcpVyayGKDuQ) | 1 | 1 | 3 | — | [查看档案](labs/%E6%99%9A%E7%82%B9LatePost.md) |

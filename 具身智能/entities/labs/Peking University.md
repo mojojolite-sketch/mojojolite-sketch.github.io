@@ -15,6 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← [MiniMax](../companies/MiniMax.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
 - ← [Galbot (银河通用)](../companies/Galbot%20%28%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%29.md) · 合作 / 联合研发 · joint\_research（rule_verified/verified）
 
 
