@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← 王兴兴 · 创立 · Founder（rule_verified/verified）
+- ← [王兴兴](../people/%E7%8E%8B%E5%85%B4%E5%85%B4.md) · 创立 · Founder（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
