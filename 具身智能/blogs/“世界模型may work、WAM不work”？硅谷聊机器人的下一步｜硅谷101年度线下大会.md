@@ -47,6 +47,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | Bayley Wang（PrismaX） | 端侧受限下的高纯度针对性数据 | 整机散热功耗固定且网络不可靠，端侧小模型适配高纯度数据 |
 | Haozhi Qi（Amazon FAR） | 金字塔分层（通用打底、触觉收尾） | 通用物理先验之上可用少量多模态交互信号完成精调 |
 
+本工作台补充（Common Crawl、Dettmers 6.7B 拐点与 3B 模型超越早期 GPT-3 机制）：
+- Common Crawl 为非营利组织持续维护的 PB 级开源网页抓取语料库，作为早期大语言模型（含 GPT-3 及基于其清洗衍生的 C4、OPT 验证集等）的原始互联网预训练底座，含有大量重复页与低质噪声。
+- Tim Dettmers 等人在 NeurIPS 2022 论文 `LLM.int8()`（arXiv:2208.07339）中测试 OPT 等模型并在 C4（Common Crawl 清洗子集）上度量困惑度时发现：Transformer 语言模型在参数规模跨过约 6.7B（67 亿）临界点后，隐层激活会系统性涌现极端离群特征（emergent outliers，幅度可达其余维度 20 倍），标志大模型表征容量进入结构相变阶段。
+- 现代 3B 模型在多数实用任务上超过 175B 早期 GPT-3 的核心原因有两重：早期 GPT-3 仅训练约 300B tokens（按后续 Chinchilla 缩放律属严重欠训练），而现代小模型将预算从盲目堆参数转向三层数据提纯（严格去重与启发式过滤 → 分类器质量打分筛选 → 教材/代码与高质量合成数据配比）并配合数万亿 token 充分训练。这一逻辑与 [Skild AI 1:3 质控筛选](Skild%20AI%E8%90%A5%E6%94%B6%E7%A0%B41%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E6%94%B6%E8%B4%AD%E8%87%AA%E5%8A%A8%E5%8C%96%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E5%95%86%EF%BD%9CCEO%E6%9C%80%E6%96%B0%E6%8B%86%E8%A7%A3%E6%95%B0%E6%8D%AE%E9%A3%9E%E8%BD%AE%E4%B8%8E%E7%9C%9F%E5%AE%9E%E9%83%A8%E7%BD%B2%E8%B4%A6.md)（从数百万小时中筛出 10 万小时）及 [机器人需要多少训练数据](%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md) 的轨迹影响力筛选（CUPID / DataMIL）处于同一条数据提纯主线。
+
 ### 二、WAM路线质疑：欠指定难题与商业算力账
 
 圆桌中段约10分钟集中辩论了VLA、ICL与WAM三条策略架构路径。Jiachen Zhu将三者界定为：VLA依据简单文本指令与当前观测直接预测动作；ICL在文本指令外提供人类示范、机器人示范或过去1至2分钟历史重试轨迹，使策略主要依据上下文而非权重记忆执行；WAM（如DreamZero）在测试阶段先生成代表未来视频或图像的token，再以此为条件预测动作。

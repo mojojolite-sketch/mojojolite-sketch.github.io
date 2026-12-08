@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 228 | 136 | 102 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 157 | 274 | 125 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 159 | 275 | 126 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 17 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 89 | 125 | 80 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 91 | 126 | 81 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -129,6 +129,7 @@
 | Ziwei Liu | [arXiv](https://arxiv.org/search/?query=Ziwei+Liu&searchtype=author) | [查看档案](people/Ziwei%20Liu.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
+| 地瓜机器人（D-Robotics） | [Official Website](https://www.d-robotics.cc/) | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88D-Robotics%EF%BC%89.md) |
 | 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 柏川数据（ByteTree.AI） | [ByteTree.AI Official Website](https://www.bytetree-ai.com/) | [查看档案](companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) |
@@ -518,6 +519,8 @@
 | 优必选 (UBTECH Robotics) | [Official Website](https://www.ubtrobot.com/) | [UBTECH ROBOTICS CORP LTD Interim Results Anno…](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) | 1 | 1 | 3 | 港股代码 09880.HK。 | [查看档案](companies/%E4%BC%98%E5%BF%85%E9%80%89%20%28UBTECH%20Robotics%29.md) |
 | 光轮智能（Lightwheel） | [website](https://lightwheel.ai/) | [Lightwheel (光轮智能): Calibrated Deformable Simu…](https://lightwheel.ai/) +1 | 2 | 2 | 5 | 2023 年创立，专注 Physical AI 仿真资产、实测标定工厂与 RoboFinals 训评平台 | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [商汤实测 GPT-6-Astra 并开源 SenseNova-RoboRSI：具身智能下一…](https://www.sensetime.com/cn/news/gpt-6-astra-sensenova-roborsi-20261019-1513) | 1 | 1 | 3 | 大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。 | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
+| 地瓜机器人 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
+| 地瓜机器人（D-Robotics） | [Official Website](https://www.d-robotics.cc/) | [面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践－Q…](https://qcon.infoq.cn/2026/beijing/presentation/6983) | 1 | 1 | 3 | — | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88D-Robotics%EF%BC%89.md) |
 | 大晓机器人（ACE Robotics） | [大晓机器人官网](https://www.acerobotics.com/) | [ACE Robotics (大晓机器人) 酒店洗衣双脑协同披露 (2026-11-10) …](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) | 1 | 1 | 3 | 2025年7月成立，商汤联合创始人王晓刚任董事长、陶大程院士任首席科学家；2026年完成蚂蚁集团领投及吉利资本、深创投等参投的数亿美元级天使… | [查看档案](companies/%E5%A4%A7%E6%99%93%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88ACE%20Robotics%EF%BC%89.md) |
 | 宇树科技 (Unitree Robotics) | [Official Website](https://www.unitree.com/) | [Unitree Dex5-S 1:1 Human-Scale Five-Finger De…](https://www.unitree.com/dex5-s) +2 | 4 | 3 | 7 | A 股科创板股票代码 688836.SH。 | [查看档案](companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) |
 | 心言机器人 | [Official Website](https://www.xyrobot.com/) | [心言机器人基于Bubbo OS打造伙伴式交互 首次应用于具身家庭智能体“巴布”](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html) +1 | 1 | 2 | 2 | — | [查看档案](companies/%E5%BF%83%E8%A8%80%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
@@ -603,6 +606,7 @@
 | IEEE Spectrum | [engineering\_media](https://spectrum.ieee.org/) | [In 1961, the First Robot Arm Punched In](https://spectrum.ieee.org/unimation-robot) | 1 | 1 | 3 | 收录Unimation发展史实查证 | [查看档案](labs/IEEE%20Spectrum.md) |
 | Imperial College London | [Official Website](https://www.imperial.ac.uk/) | [Imperial AI spinout Machenta raises \$40 milli…](https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/) | 1 | 1 | 2 | Machenta 孵化高校主体，Robot Learning Lab 所属院校 | [查看档案](labs/Imperial%20College%20London.md) |
 | Imperial Robot Learning Lab | [Official Website](https://www.robot-learning.uk/) | [Instant Policy: In-Context Imitation Learning…](https://arxiv.org/abs/2411.12633) | 1 | 1 | 2 | Machenta 学术源头实验室主页 | [查看档案](labs/Imperial%20Robot%20Learning%20Lab.md) |
+| InfoQ 中国 | [Official Website](https://www.infoq.cn/) | [面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践－Q…](https://qcon.infoq.cn/2026/beijing/presentation/6983) | 1 | 1 | 3 | — | [查看档案](labs/InfoQ%20%E4%B8%AD%E5%9B%BD.md) |
 | Inria | [研究机构主页](https://inria.fr/) | [3D Gaussian Splatting for Real-Time Radiance …](https://arxiv.org/abs/2308.04079) | 1 | 1 | 2 | 法国国家信息与自动化研究所（Inria），GraphDeco 团队于 SIGGRAPH 2023 提出 3D Gaussian Splatt… | [查看档案](labs/Inria.md) |
 | INSAIT Vision Group | [Web](https://arvla.insait.ai/) | [AR-VLA: Autoregressive Action Expert for Visi…](https://arvla.insait.ai/) | 1 | 1 | 4 | — | [查看档案](labs/INSAIT%20Vision%20Group.md) |
 | insait-institute | [GitHub](https://github.com/insait-institute) | [AR-VLA: Autoregressive Action Expert for Visi…](https://arvla.insait.ai/) | 1 | 1 | 4 | — | [查看档案](labs/insait-institute.md) |
@@ -623,6 +627,7 @@
 | Penn PAL Lab | [Official Website](https://penn-pal-lab.github.io/) | [Evaluating π0 in the Wild: Strengths, Problem…](https://penn-pal-lab.github.io/Pi0-Experiment-in-the-Wild/) | 1 | 1 | 2 | 独立机器人策略真实环境测评研究组 | [查看档案](labs/Penn%20PAL%20Lab.md) |
 | PitchBook | [PitchBook News & Analysis](https://pitchbook.com/) | [Physical AI's data boom is a race to get out …](https://pitchbook.com/news/articles/physical-ais-data-boom-is-a-race-to-get-out-of-the-data-business) | 1 | 1 | 2 | 一级市场权威投研与交易数据平台 | [查看档案](labs/PitchBook.md) |
 | QbitAI Research | [Official Site](https://www.qbitai.com/) | [华人计算机视觉泰斗二次创业！离开苹果下场，专注下一代空间与物理AI（量子位 2026-11…](https://www.qbitai.com/2026/11/512498.html) | 1 | 1 | 4 | 权龙 2026-11-25 受访原文出处 | [查看档案](labs/QbitAI%20Research.md) |
+| QCon 全球软件开发大会 | [Official Website](https://qcon.infoq.cn/) | [面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践－Q…](https://qcon.infoq.cn/2026/beijing/presentation/6983) | 1 | 1 | 3 | — | [查看档案](labs/QCon%20%E5%85%A8%E7%90%83%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%A4%A7%E4%BC%9A.md) |
 | Robohub (Silicon Valley Robotics) | [media](https://robohub.org/) | [Farewell to Vic Scheinman, inventor of the mo…](https://robohub.org/farewell-to-vic-scheinman-inventor-of-the-modern-robot-arm/) | 1 | 1 | 3 | Victor Scheinman生平与Vicarm/PUMA研发脉络记录 | [查看档案](labs/Robohub%20%28Silicon%20Valley%20Robotics%29.md) |
 | Ropedia | [Official Website](https://ropedia.com/) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +1 | 2 | 2 | 5 | Ropedia Research Team 主体。 | [查看档案](labs/Ropedia.md) |
 | RSS (Robotics Science and Systems) | [机构官网 · 同行评议论文集](https://roboticsconference.org/) | [Call for Papers · Robotics: Science and Syste…](https://roboticsconference.org/information/cfp/) | 1 | 1 | 0 | Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文… | [查看档案](labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) |
