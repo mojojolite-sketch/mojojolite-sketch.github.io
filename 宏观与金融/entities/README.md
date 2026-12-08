@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 11 | 6 | 8 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 33 | 39 | 23 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 12 | 6 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 34 | 40 | 24 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 17 | 24 | 10 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 18 | 25 | 11 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -31,6 +31,7 @@
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | Localhost Research | [website](https://lclhost.org/) | [查看档案](labs/Localhost%20Research.md) |
+| Morningstar | [web](https://www.morningstar.com/) | [查看档案](companies/Morningstar.md) |
 | Office of the Comptroller of the Currency (OCC) | [Official Website](https://www.occ.gov/) | [查看档案](labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) |
 | PostQuantum | [website](https://postquantum.com/) | [查看档案](labs/PostQuantum.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
@@ -58,6 +59,7 @@
 | David Senra | [Official Website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | 主持人兼制片人 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者 | [查看档案](people/David%20Senra.md) |
 | Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
+| Leopold Aschenbrenner | — | 待补 | 1 | 0 | 7 | — | [查看档案](people/Leopold%20Aschenbrenner.md) |
 | Michael Saylor | [X](https://x.com/saylor) | [Michael Saylor (@saylor) X Post on Bitcoin Qu…](https://x.com/saylor/status/2128846447642812588) +1 | 1 | 2 | 2 | — | [查看档案](people/Michael%20Saylor.md) |
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
@@ -88,6 +90,7 @@
 | iConnections | [youtube](https://www.youtube.com/@iconnections)、[website](https://www.iconnections.io/) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | TomorrowX Summit 官方频道 LP-GP 资本对接平台与 TomorrowX Summit 主办方 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) | 1 | 1 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
+| Morningstar | [web](https://www.morningstar.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 1 | 1 | 7 | — | [查看档案](companies/Morningstar.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [Robinhood Markets, Inc. Form 10-Q (Q3 2026, P…](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) +5 | 1 | 6 | 3 | Robinhood 官方 IR 入口 | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
@@ -117,7 +120,7 @@
 | Dorilton Capital | [Official Site](https://www.doriltoncapital.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](funds/Dorilton%20Capital.md) |
 | Duquesne Family Office | [X](https://x.com/standuquesne) | [Duquesne Family Office LLC — SEC Form 13F-HR …](https://www.sec.gov/edgar/browse/?CIK=0001536411) +5 | 5 | 6 | 11 | 与 SEC CIK 0001536411 申报主体关联 | [查看档案](funds/Duquesne%20Family%20Office.md) |
 | ING Groep N.V. | [Official Site](https://www.ing.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | ING Groep N.V. (NYSE: ING) | [查看档案](funds/ING%20Groep%20N.V..md) |
-| Situational Awareness LP | [机构官网](https://situational-awareness.ai/) | [Situational Awareness LP — SEC Form 13F-HR & …](https://www.sec.gov/edgar/browse/?CIK=0002045724) | 1 | 1 | 1 | Letter 5 Q3 2026 原信发布主体 | [查看档案](funds/Situational%20Awareness%20LP.md) |
+| Situational Awareness LP | [web](https://situational-awareness.ai/) | [Situational Awareness LP · Letter 5 (Q3 2026,…](https://situational-awareness.ai/) | 1 | 1 | 7 | — | [查看档案](funds/Situational%20Awareness%20LP.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -136,6 +139,7 @@
 | Financial Times | [Official Site](https://www.ft.com/) | [The Reclusive Quant Billionaire Coming into t…](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) | 1 | 1 | 2 | — | [查看档案](labs/Financial%20Times.md) |
 | Founders Podcast | [Official Website](https://www.founderspodcast.com/)、[YouTube](https://www.youtube.com/@FoundersPodcast) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra 访谈母节目主站 同源播客主品牌账号 | [查看档案](labs/Founders%20Podcast.md) |
 | Localhost Research | [website](https://lclhost.org/) | [NAEST: Nested FAEST for Post-Quantum Bitcoin …](https://lclhost.org/blog/naest/) | 1 | 1 | 4 | NAEST 提案发布机构 | [查看档案](labs/Localhost%20Research.md) |
+| MarketWatch | [web](https://www.marketwatch.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 1 | 1 | 7 | — | [查看档案](labs/MarketWatch.md) |
 | NIST | [website](https://www.nist.gov/) | [NIST Releases First 3 Finalized Post-Quantum …](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards) | 1 | 1 | 4 | 联邦后量子密码标准发布机构 | [查看档案](labs/NIST.md) |
 | Office of the Comptroller of the Currency (OCC) | [Official Website](https://www.occ.gov/) | [OCC Conditional Approval #1348: Erebor Bank, …](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/ca1348.pdf) | 1 | 1 | 1 | 签发 Conditional Approval #1348 的监管机构 | [查看档案](labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) |
 | PostQuantum | [website](https://postquantum.com/) | [Bitcoin Security Consortium Launches \$15 Mill…](https://postquantum.com/security-pqc/bitcoin-security-consortium-quantum/) | 1 | 1 | 4 | 佐证 Bitcoin Security Consortium 九机构名单与治理运作方式 | [查看档案](labs/PostQuantum.md) |

@@ -11,7 +11,7 @@
 
 ### [1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)
 
-2026-11-07 · 来源：Linear · 状态：待补一手材料
+2026-11-07 · 来源：Linear · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md) · [微信原件](../../../../raw/3a64ce7df5bb7322c3f7bac8c658893d02fb251f93cadfa355728a4d0c03b1a9) · 固定版本 `digest-material-3a64ce7df5bb7322c3f7bac8c658893d02fb251f93cadfa355728a4d0c03b1a9@1`
 

@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 43 | 28 | 31 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 98 | 87 | 47 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 43 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 100 | 87 | 47 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 11 | 15 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 17 | 18 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 18 | 19 | 13 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -48,7 +48,7 @@
 | Abdul Dakkak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dakkak%2C+Abdul) | [Matrix Multiplication on Blackwell & Structur…](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1) | 1 | 1 | 0 | — | [查看档案](people/Abdul%20Dakkak.md) |
 | Ace of Razgriz (@raz\_liu) | [X](https://x.com/raz_liu) | [Ace of Razgriz (@raz\_liu) 追踪朱雀三号遥二（Zhuque-3 Y…](https://x.com/raz_liu/status/2089861699444801785) | 1 | 1 | 2 | X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）… | [查看档案](people/Ace%20of%20Razgriz%20%28%40raz_liu%29.md) |
 | Alex Haro | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alex%20Haro.md) |
-| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 2 | 1 | 4 | Sources Podcast 官方 YouTube 频道 科技记者、Sources 主理人兼 Sound Ventures 合伙人 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [Substack](https://sources.news/)、[X](https://x.com/alexeheath)、[YouTube](https://www.youtube.com/@sourcespod) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +1 | 3 | 2 | 7 | Alex Heath 创办的科技与 AI 一手访谈及深度报道媒体主页。 Sources 主理人及访谈提问者。 Shorts 切片原始发布频道… | [查看档案](people/Alex%20Heath.md) |
 | Austin Lyons (Chipstrat) | [Substack](https://newsletter.chipstrat.com/) | [My Conversation with Dylan Patel and Stacy Ra…](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel) | 1 | 1 | 0 | • 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis… | [查看档案](people/Austin%20Lyons%20%28Chipstrat%29.md) |
 | Ben Wild | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ben%20Wild.md) |
 | Charlie Holtz | [X](https://x.com/charlieholtz) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence… | [查看档案](people/Charlie%20Holtz.md) |
@@ -67,7 +67,7 @@
 | John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack & Elon Musk X Technical Thread o…](https://www.techspot.com/news/111952-john-carmack-proposes-fiber-optic-loops-high-speed.html) +1 | 2 | 2 | 4 | — | [查看档案](people/John%20Carmack.md) |
 | Kohei Nakajima | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Nakajima%2C+Kohei) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与… | [查看档案](people/Kohei%20Nakajima.md) |
 | Martin Casado | [X](https://x.com/martin_casado) | [Why This Isn't the Dot-Com Bubble \| Martin Ca…](https://a16z.com/podcast/why-this-isnt-the-dot-com-bubble-martin-casado-on-wsjs-bold-names/) | 1 | 1 | 2 | 主导 a16z 基础设施投资。 | [查看档案](people/Martin%20Casado.md) |
-| Matt Garman | [LinkedIn](https://www.linkedin.com/in/matt-garman) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 2 | 1 | 4 | 2024 年 6 月出任 AWS CEO；2005 年加入 Amazon，曾任 EC2 首位产品经理、计算业务副总裁及全球销售与营销高级副总… | [查看档案](people/Matt%20Garman.md) |
+| Matt Garman | [LinkedIn](https://www.linkedin.com/in/matt-garman) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 3 | 1 | 7 | 2024 年 6 月出任 AWS CEO；2005 年加入 Amazon，曾任 EC2 首位产品经理、计算业务副总裁及全球销售与营销高级副总… | [查看档案](people/Matt%20Garman.md) |
 | Mike Volpi | [X](https://x.com/mavolpi) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期唯一受访嘉宾。 | [查看档案](people/Mike%20Volpi.md) |
 | Modine Manufacturing | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Manufacturing%2C+Modine) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](people/Modine%20Manufacturing.md) |
 | Myron Xie | [SemiAnalysis Author](https://semianalysis.com/myron-xie/) | [Revising Down Accelerator Demand and Shipment…](https://semianalysis.com/institutional/revising-down-accelerator-demand-and-shipment-outlook-nvidia-bears-the-brunt/) | 1 | 1 | 2 | SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outloo… | [查看档案](people/Myron%20Xie.md) |
@@ -101,7 +101,7 @@
 | Akamai | [Official Website](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +4 | 3 | 5 | 3 | — | [查看档案](companies/Akamai.md) |
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [AESO Newsroom: Albertans Asked to Conserve Po…](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/) | 1 | 1 | 2 | 负责阿省电网实时调度、警报发布与大负荷并网队列管理 | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [Alberta Electricity System Events on January …](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf) | 1 | 1 | 2 | 阿省电力与天然气市场独立监管机构 | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
-| Amazon Web Services (AWS) | [website](https://aws.amazon.com/) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +2 | 3 | 3 | 5 | AWS 官方公告站点 | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
+| Amazon Web Services (AWS) | [website](https://aws.amazon.com/) | [AWS announces TorchNeuron: Native PyTorch Sup…](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/) +1 | 1 | 2 | 1 | AWS 官方公告站点 | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. Form 10-Q for the Quarterly …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | 上市公司法定财务披露入口 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | AMD | [Official Site · 机构官网](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 高密服务器 CPU 与异构 AI 算力芯片巨头（NASDAQ: AMD），拥有 EPYC Turin 服务器 CPU、Instinct 数据… | [查看档案](companies/AMD.md) |
 | AMEC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AMEC.md) |
@@ -127,6 +127,7 @@
 | DuPont | [Official IR / SEC Filings](https://www.investors.dupont.com/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF)… | [查看档案](companies/DuPont.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Ecolab | [Official IR / SEC Filings](https://www.ecolab.com/investors) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electro… | [查看档案](companies/Ecolab.md) |
+| EdgeConneX | [Web](https://www.edgeconnex.com/) | [PowerConneX Ashville Energy Center Project In…](https://www.edgeconnex.com/ashville-oh-energy-center/) | 1 | 1 | 4 | — | [查看档案](companies/EdgeConneX.md) |
 | Ford From the Road Newsroom | [Official Website](https://www.fromtheroad.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 发布本次战略投资原始通稿的官方新闻平台 | [查看档案](companies/Ford%20From%20the%20Road%20Newsroom.md) |
 | Ford Motor Company | [Official Website](https://www.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 汽车工业制造能力输出方母体 | [查看档案](companies/Ford%20Motor%20Company.md) |
 | FTAI Aviation | [website](https://www.ftaiaviation.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 4 | 含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体 | [查看档案](companies/FTAI%20Aviation.md) |
@@ -184,6 +185,7 @@
 | TSMC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/TSMC.md) |
 | Turbalance | [机构官网](https://www.turbalabs.com/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合… | [查看档案](companies/Turbalance.md) |
 | Turner & Townsend | [Official Website](https://www.turnerandtownsend.com/) | [Turner & Townsend Data Centre Construction Co…](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/) | 1 | 1 | 2 | 全球基础设施与工料测量咨询机构 | [查看档案](companies/Turner%20%26%20Townsend.md) |
+| Vantage Data Centers | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Vantage%20Data%20Centers.md) |
 | Veolia | [Official IR](https://www.veolia.com/en/veolia-group/finance) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025… | [查看档案](companies/Veolia.md) |
 | Vertiv Holdings | [Investor Relations](https://investors.vertiv.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/Vertiv%20Holdings.md) |
 | WNT Energy Inc. | [Official Website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +1 | 3 | 2 | 7 | CTO Tony Hwong（Tony老师傅）所属能源开发与工程咨询主体 | [查看档案](companies/WNT%20Energy%20Inc..md) |
@@ -202,7 +204,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | Baron Capital | [机构官网](https://www.baroncapitalgroup.com/) | [33rd Annual Baron Investment Conference: Elon…](https://www.baroncapitalgroup.com/) | 1 | 1 | 2 | • 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月3… | [查看档案](funds/Baron%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) | 1 | 1 | 3 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
@@ -212,7 +214,7 @@
 | Sequoia Capital | [Official Site](https://sequoiacap.com/) | [Google's AI Infrastructure Chief, Amin Vahdat…](https://sequoiacap.com/podcast/google-s-ai-infrastructure-chief-amin-vahdat-on-the-physics-economics-of-frontier-ai) +1 | 2 | 2 | 3 | NuvaCore 种子轮孵化与领投方 | [查看档案](funds/Sequoia%20Capital.md) |
 | Seraphim Space | [机构官网](https://seraphim.vc/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) | 1 | 1 | 3 | • 全球领先的太空科技（SpaceTech）专项风险投资基金与行业研究机构。 • 每季度发布权威《Seraphim SpaceTech In… | [查看档案](funds/Seraphim%20Space.md) |
 | SoftBank Group Corp. | [Official Website](https://group.softbank/) | [SoftBank Group Corp.: SB Energy Announces Pub…](https://group.softbank/en/news/press/20260902) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
-| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | 孵化器官方视频发布主体 | [查看档案](funds/Y%20Combinator.md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | — | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -230,6 +232,7 @@
 | Ohio Chamber of Commerce Research Foundation | [Official Website](https://ohiochamberfoundation.com/) | [Ohio Chamber Foundation: Water Readiness and …](https://ohiochamberfoundation.com/wp-content/uploads/Ohio-Water-Readiness_6-8-26.pdf) | 1 | 1 | 3 | 发布俄亥俄州数据中心水资源与基础设施官方研究报告 | [查看档案](labs/Ohio%20Chamber%20of%20Commerce%20Research%20Foundation.md) |
 | PJM Interconnection | [website](https://www.pjm.com/) | [PJM Plan Would Cut Interconnection Process Ti…](https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/) | 1 | 1 | 2 | 负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提… | [查看档案](labs/PJM%20Interconnection.md) |
 | Reuters | [媒体官网](https://www.reuters.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 国际权威财经通讯社，追踪全球信贷与基础设施融资。 • 披露ING约5亿美元数据中心贷款组合BWIC竞价及定价基准。 | [查看档案](labs/Reuters.md) |
+| Signal Cleveland | [Web](https://signalcleveland.org/) | [Ohio approves two large power plants exclusiv…](https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/) | 1 | 1 | 4 | — | [查看档案](labs/Signal%20Cleveland.md) |
 | TechCrunch | [Official Site](https://techcrunch.com/) | [Next-gen CPU startup Nuvacore hits \$2.2B val…](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/) | 1 | 1 | 3 | 美国科技创投报道媒体 | [查看档案](labs/TechCrunch.md) |
 | Thailand BOI | [Thailand Board of Investment Official Site](https://www.boi.go.th/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 泰国国家投资审批与数字基建招商主管机构。 | [查看档案](labs/Thailand%20BOI.md) |
 | The Next Platform | [媒体官网](https://www.thenextplatform.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | • 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架… | [查看档案](labs/The%20Next%20Platform.md) |

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：美国商业科技媒体，提供 David Senra Ep. 57 逐字原话新闻报道
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - News Media（Business Insider）：[机构／作者主页](https://www.businessinsider.com/) · 登记对象 `digest-publisher-0b92f2c0de3283895f79146b` — 美国商业科技媒体，提供 David Senra Ep. 57 逐字原话新闻报道
+  - Website（Business Insider）：[机构／作者主页](https://www.businessinsider.com/) · 登记对象 `digest-publisher-0b92f2c0de3283895f79146b`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

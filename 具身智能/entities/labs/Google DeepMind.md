@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Google DeepMind 官方站点，对齐库内已有实体 RT-2 发布主体
+- 核心定位与说明：RT-2 发布主体
 - 关联账号与官方入口：
   - GitHub（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — RT-2 发布主体
-  - Official Site（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方站点，对齐库内已有实体
+  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -19,10 +19,11 @@
 - ← [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
+- → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
-- ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
+- ← [Dorsa Sadigh](../people/Dorsa%20Sadigh.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← [Peter Toth](../people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
@@ -71,6 +72,21 @@
 - RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control（Anthony Brohan et al.）· [原站](https://arxiv.org/abs/2307.15818) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1ENu2dfhC8NR5zA8TDpCzQrplRQIcCZco/view?usp=drivesdk) · 版本 `digest-material-0a62dc36bbbfdea232ad45a0ab75c82e9cf535b55333ff22c02d5da1897ccac3@1`
   > We study how vision-language models trained on Internet-scale data can be incorporated directly into end-to-end robotic control to boost generalization and enable emergent semantic reasoning. — PDF p.1
 
+### [RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)
+
+2024-11-05 · 来源：arXiv / Google DeepMind & UT Austin · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md) · [微信原件](../../../../raw/f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a) · 固定版本 `digest-material-f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a@1`
+
+> We propose conditioning policies on affordances, which capture the pose of the robot at key stages of the task.
+
+> Our method, RT-Affordance, is a hierarchical model that first proposes an affordance plan given the task language, and then conditions the policy on this affordance plan to perform manipulation.
+
+关联一手材料：
+
+- RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation（Ted Xiao）· [原站](https://arxiv.org/abs/2411.02704v1) · [本地原件](../../../../raw/f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a) · 版本 `digest-material-f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a@1`
+  > We propose conditioning policies on affordances, which capture the pose of the robot at key stages of the task. — 原文提取
+
 ### [RT-H: Action Hierarchies Using Language](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)
 
 2024-03-04 · 来源：Google DeepMind · Stanford University (arXiv:2403.01823v2) · 状态：有来源缺口
@@ -96,9 +112,16 @@
 - `unavailable`：原课程授课讲师、所属高校课程编号及英文原版 PPT / 课堂录音 URL 未在微信转载稿（human five）中披露，公网检索亦未定位到可直采的原始课程页面；文中提到的 GPT-5 / GPT-5.4 多机器人协作演示与 PPT 中 Gemini Robotics 2 作为 Planner 的案例缺完整课程视频与实验配置日志。（关联：[《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
 - `not_disclosed`：微信正文多处以定性示例替代原始论文量化基准（如未披露 ACT 实际动作块长 K=100、OpenVLA-OFT 在 LIBERO 76.5% 至 97.1% 与 26 倍吞吐提升、FAST 5 倍训练加速与 10k 小时扩展曲线），且原稿因 HTML 转写丢失全部行内 LaTeX 公式。（关联：[《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
 - `not_disclosed`：human five 个人博文提及的自测 843 条 LIBERO 轨迹离散化脚本、各 Bin 下多步漂移定量曲线及 SmolVLA Checkpoint 语言扰动测试细节尚未随本文公开，留待作者后续博文释放。（关联：[《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)）
+- `not_disclosed`：论文及项目页未披露 RT-Affordance 训练代码、模型权重及新增约 750 张域内可供性标注图像数据集的开源下载链接。 [线索](https://snasiriany.me/rt-affordance)（关联：[《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)）
+- `not_disclosed`：论文未报告真机部署时两阶段分层推理的端到端延迟（ms）或控制频率（Hz），亦未给出开启自适应可供性重规划（Adaptive Re-planning）后的定量消融数据。 [线索](https://arxiv.org/abs/2411.02704v1)（关联：[《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)）
+- `not_disclosed`：Figure 4 与 Table III 离线评估仅说明样本规模为「数百张测试图像」，未披露各类别测试集精确样本数量，且新型物体与新型背景 OOD 分项的精确小数位百分比未以表格列出（仅给出 77% 基准、新型背景平均降 3% 及整体降幅不超过 10%）。 [线索](https://arxiv.org/abs/2411.02704v1)（关联：[《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Dorsa Sadigh --affiliated\_with--\> Stanford University)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Dorsa Sadigh --affiliated\_with--\> Google DeepMind)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)）
+- `unverified_claim`：实体关系入库跳过 (Soroush Nasiriany --affiliated\_with--\> Google DeepMind)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)）
 - `not_disclosed`：Google DeepMind 与 Stanford University 未在 arXiv:2403.01823v2 或项目主页 rt-hierarchy.github.io 开源 RT-H（PaLI-X 55B）模型权重、30K Diverse 扩充示范数据集及 9 维本体动作自动标签脚本。 [线索](https://rt-hierarchy.github.io/)（关联：[《RT-H: Action Hierarchies Using Language》](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)）
 - `pending_verification`：RT-H 的 Diverse+Kitchen 真机评测仅在单一移动机械臂本体上对 8 项任务各测 10 局（每方法共 80 局），且动作仍为 256 桶离散末端增量、无触力觉闭环或长程记忆状态；其在高频接触装配与跨本体迁移上的上限相比当代 2026 WAM（GR00T 2）与 MEM（π0.7）已显落伍。 [线索](https://arxiv.org/html/2403.01823v2)（关联：[《RT-H: Action Hierarchies Using Language》](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)）
 
 - [《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)：触发线索为微信公众号 human five 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（未披露原英文课程编号、讲师及原始 PPT/录音链接，且因微信 HTML 转写丢失行内 LaTeX 数学符号）。本工作台穿透核查并归档讲授脉络中 8 篇一手核心论文（ACT arXiv:2304.13705、DAgger arXiv:1011.0686、HG-DAgger arXiv:1810.02890、AMP arXiv:2104.02180、RT-2 arXiv:2307.15818、FAST arXiv:2501.09747、OpenVLA-OFT arXiv:2502.19645、MolmoAct arXiv:2508.07917），为各发布机构与代码仓补齐主页级 publisher\_accounts，补全缺失数学公式并联动站内 VLA 简史、RT-H、π0.5、MDP 五步闭环与 VLA 内部物理表征等已有导读；未公开的原始课堂录音/PPT 及定性省略的超参实验表保留规范缺口。
 - [《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)：逐项核验 RT-1 至 MolmoAct2 八篇 arXiv 原始论文 PDF（64K–178K 字符），精准校准参数规模、LIBERO / SO100 / 跨本体指标及 MolmoAct2 55.79 Hz 开环均摊吞吐限制；保留博主 843 条 LIBERO 离散化实验（5.5 倍 RMSE 差异）并补足离线/真机边界。
+- [《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)：已穿透核验 arXiv:2411.02704v1（2024 年 11 月 5 日提交，DataCite DOI: 10.48550/arXiv.2411.02704） HTML 全文及作者官方项目页（https://snasiriany.me/rt-affordance），并交叉确认该论文后续于 2025 年 5 月发表于 IEEE ICRA 2025（页码 8249-8257，DOI: 10.1109/ICRA55743.2025.11127525）。同时补充核查通讯与共同作者 Dorsa Sadigh 在 Stanford University 与 Google DeepMind 的履历及研究脉络。
 - [《RT-H: Action Hierarchies Using Language》](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)：已通过 ingest.fetch 抓回 arXiv:2403.01823v2 HTML 全文（100,244 字符）及 PDF 首页（23 页）、官方项目主页 rt-hierarchy.github.io（10,616 字符）完成全量穿透核查：确认作者为 Google DeepMind Robotics（Tianli Ding, Ted Xiao, Pierre Sermanet, Quan Vuong, Jonathan Tompson, Yevgen Chebotar, Debidatta Dwibedi）与 Stanford University（Suneel Belkhale, Dorsa Sadigh）；拆解了双查询语言动作层 π\_h/π\_l、9 维本体自动标注（2,500+ 词表）、异步推理缓存、Diverse+Kitchen 100K 真机量化提升（40% vs RT-2 25%）、30 条语言纠偏跃升至 63%（vs RT-2-IWR 13%）及对比 GR00T 2 / π0.7 MEM / MAWAM 的四大当代局限；未开源 55B 权重与 D+K 数据集保留规范缺口。

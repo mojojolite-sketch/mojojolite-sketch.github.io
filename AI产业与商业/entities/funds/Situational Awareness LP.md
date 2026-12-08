@@ -3,20 +3,25 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：Letter 5 Q3 2026 原信发布主体
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（Situational Awareness LP）：[机构／作者主页](https://situational-awareness.ai/) · 登记对象 `digest-publisher-1befe71d79c4d102040b2757` — Letter 5 Q3 2026 原信发布主体
+  - web（Situational Awareness LP）：[机构／作者主页](https://situational-awareness.ai/) · 登记对象 `digest-publisher-1befe71d79c4d102040b2757`
+
+<!-- curated-profile:begin -->
+Situational Awareness LP（简称 SALP，SEC CIK 0002045724）是由 Leopold Aschenbrenner 于 2024 年 9 月在旧金山创立的人工智能主题对冲基金（投资顾问机构），核心策略为围绕 AI 技术演进与产业链瓶颈（涵盖半导体、高带宽内存、大容量闪存、能源电力、数据中心及前沿模型实验室）进行一二级市场跨资产配置。基金于 2024 年 11 月以略超 1 亿美元初始净资产启动（早期种子与承诺资本约 2.25 亿美元），2026 年上半年实现 438.7% 净回报，净值接近 400 亿美元、管理规模峰值达约 450 亿美元。2026 年 7 月因 1.6 倍多头与 1.0 倍空头杠杆组合遭遇 AI 基建回调与软件空头轧空双杀，基金单月净亏损 67%（Q3 净亏损 65%），并于 7 月底向 Citadel 折价出售大部分公开股票仓位以解除主经纪商融资债务。截至 2026 年 9 月 30 日，基金年内净回报仍为 +88.5%、成立以来累计净回报 +477.6%；随着重仓私有标的 Anthropic 于 2026 年 11 月以每股 83 美元上市，基金规模稳定在约 100 亿美元，组合恢复为约 70% 公开股票与 30% 私有股权，并转为全面去杠杆、暂停卖空的纯多头加买入看涨期权运作模式。
+<!-- curated-profile:end -->
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Leopold Aschenbrenner · 创立 · founder（human_certified/verified）
+- ← [Leopold Aschenbrenner](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/people/Leopold%20Aschenbrenner.md) · 创立 · founder（human_certified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
 - → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
 - → [SK Hynix](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SK%20Hynix.md) · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
-- → Fluidstack · 投资 / 领投 [2025-10-01..至今]（rule_verified/verified）
+- → Fluidstack · 投资 / 领投（rule_verified/verified）
 - → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
 - → [Bloom Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Bloom%20Energy.md) · 投资 / 领投 [2025-09-01..至今]（rule_verified/verified）
-- → Sharon AI · 投资 / 领投 [2026-06-01..至今]（rule_verified/verified）
+- → Kioxia · 投资 / 领投（rule_verified/verified）
+- → Sharon AI · 投资 / 领投（rule_verified/verified）
 - ← Carl Shulman · 任职 / 隶属 · Research Partner（rule_verified/verified）
 - → Lumentum · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-03-31]（rule_verified/verified）
 
@@ -48,8 +53,6 @@
 
 - Situational Awareness LP · Letter 5 (Q3 2026, Nov 24, 2026)（Situational Awareness LP）· [原站](https://situational-awareness.ai/) · [本地原件](../../../../raw/741a3f48f049ca61770f8a1bcd9ef24a0ee89fa8926f768ffc29e8a3d9051057) · 版本 `digest-material-741a3f48f049ca61770f8a1bcd9ef24a0ee89fa8926f768ffc29e8a3d9051057@1`
   > This document is conﬁdential and subject to copyright protection. — PDF p.1
-- Situational Awareness LP — SEC Form 13F-HR & Schedule 13D Filings (Q1 2026, Q2 2026 & Q3 2026 Comparison)（Situational Awareness LP · SEC Form 13F-HR）· [原站](https://www.sec.gov/edgar/browse/?CIK=0002045724) · [本地原件](../../../../raw/858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310) · 版本 `digest-material-858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310@1`
-  > 2. QUARTERLY SEC FORM 13F-HR TRAJECTORY (Q4 2024 – Q3 2026) - Q4 2024: ~\$225M reported 13F public portfolio value. - Q4 2025 (reported Feb 2026): ~\$5.5B reported 13F public portfolio value. — 原文提取
 
 
 ## 4. 核心研究问题与待核查争议（Questions & Open Debates）

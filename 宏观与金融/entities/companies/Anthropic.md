@@ -58,6 +58,7 @@
 - → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
 - ← [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
+- ← Avital Balwit · 任职 / 隶属（rule_verified/verified）
 - ← Tom Brown · 创立 · Chief Compute Officer & Co-Founder（rule_verified/verified）
 - ← Fluidstack · 供应 / 服务 · Colocation & data center development services（rule_verified/verified）
 - ← Daniela Amodei · 创立 · President & Co-Founder（rule_verified/verified）

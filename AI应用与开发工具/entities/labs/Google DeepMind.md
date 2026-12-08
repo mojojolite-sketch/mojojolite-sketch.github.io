@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Google DeepMind 官方站点，对齐库内已有实体
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - Official Site（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方站点，对齐库内已有实体
+  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -18,10 +18,11 @@
 - ← [BAIR](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
+- → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Open%20X-Embodiment%20Collaboration.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
-- ← Dorsa Sadigh · 任职 / 隶属（rule_verified/verified）
+- ← [Dorsa Sadigh](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Dorsa%20Sadigh.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← [Peter Toth](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）

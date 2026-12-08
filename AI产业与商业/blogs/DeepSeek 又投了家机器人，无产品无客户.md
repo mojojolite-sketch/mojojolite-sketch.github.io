@@ -10,7 +10,7 @@ origin_url: "https://tech.ifeng.com/c/8yezQTN7quw"
 trigger_source: "微信公众平台"
 trigger_url: "https://mp.weixin.qq.com/s/oyGe5fDvL8LpD38Y1NZ84g"
 user_comments: "梳理deepseek投资的所有公司"
-status: "needs_research"
+status: "processed_with_gaps"
 primary_topic: "AI并购运营与企业转型"
 secondary_topics: ["模型经济学与护城河"]
 topic_confidence: 0.4366
@@ -19,7 +19,7 @@ topic_confidence: 0.4366
 <a id="digest-984ac5bc94d619e3"></a>
 # DeepSeek 又投了家机器人，无产品无客户
 
-发布日期未知 · 机器人前瞻（智东西） · 待补一手材料
+发布日期未知 · 机器人前瞻（智东西） · 有来源缺口
 
 [本地原件归档](../../../raw/984ac5bc94d619e332b530c732a5718c62868cbc2080dc1303961d5a87f56a6c) · 固定材料版本 `digest-material-984ac5bc94d619e332b530c732a5718c62868cbc2080dc1303961d5a87f56a6c@1` · [一手原站](https://tech.ifeng.com/c/8yezQTN7quw) · [触发线索（微信公众平台）](https://mp.weixin.qq.com/s/oyGe5fDvL8LpD38Y1NZ84g)
 

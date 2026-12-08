@@ -1,0 +1,95 @@
+---
+title: "“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会"
+type: blog_digest
+sector: "具身智能"
+source: "硅谷101"
+published_at: "2026-12-02"
+raw_sha256: "e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93"
+material_version: "digest-material-e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93@1"
+origin_url: "https://www.youtube.com/watch?v=YRm4UuK-_tY"
+trigger_source: "PrismaX"
+trigger_url: "https://www.youtube.com/watch?v=YRm4UuK-_tY"
+user_comments: ""
+status: "processed_with_gaps"
+primary_topic: "模型与策略架构"
+topic_confidence: 0.5819
+stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "World Action Model (WAM)", "entity": "Skild AI & PrismaX", "mechanism": "推理期基于简短指令先生成未来视频或图像帧token再预测动作，引入测试时计算。", "metric_or_tradeoff": "图像约1美分每帧、视频约20至30美分每10秒，算力高于美国人工且受提示欠指定与扩散随机性制约。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "In-Context Learning Robot Policy", "entity": "Skild AI", "mechanism": "在文本指令外提供人类示范、机器人示范或历史重试轨迹作为上下文，依赖上下文而非权重过拟合。", "metric_or_tradeoff": "消解单条指令对应10至20种抓取方式的欠指定问题，规避推理期高维像素生成开销。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "LLM-Planned Hierarchical Robot Agent", "entity": "PrismaX & Amazon FAR", "mechanism": "大语言模型利用输入输出同空间特性执行规划与自我反思并生成子提示，底层受限模块负责动作。", "metric_or_tradeoff": "具备记忆与反思可观测性，但单次抓取API往返耗时达2分钟，弹钢琴单键成本约10美分。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "Cross-Embodiment Tactile Glove", "entity": "Amazon FAR", "mechanism": "使用人手与机器人手通用的同规格触觉手套采集视觉外观与触觉信号，补齐手部遮挡与力矩盲区。", "metric_or_tradeoff": "提升精细装配后训练迁移效率，当前受制于传感器初创供应链不稳定及跨传感器迁移标准缺失。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard_inference", "system": "Onboard Bounded-Compute Policy", "entity": "PrismaX", "mechanism": "遵循整机散热、体积与功耗固定预算，用高纯度针对性数据训练紧凑模型并部署于机器人端侧。", "metric_or_tradeoff": "避免现场网络抖动导致云端推理断连数秒，参数规模与可拟合数据量受端侧硬件上限约束。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}]
+---
+
+<a id="digest-e55d2bf3a23ddc87"></a>
+# “世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会
+
+2026-12-02 · 硅谷101 · 有来源缺口
+
+[本地原件归档](../../../raw/e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93) · 固定材料版本 `digest-material-e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93@1` · [一手原站](https://www.youtube.com/watch?v=YRm4UuK-_tY)
+
+## 深度拆解与复核
+
+### 核心定义、背景归属与实证边界
+
+- ==具身智能下一阶段技术与商业化路径（核心定义）==：本场圆桌讨论围绕物理AI从实验室演示走向规模化部署的核心约束展开，对比视觉-语言-动作模型（VLA）、上下文学习（In-Context Learning, ICL）与世界动作模型（WAM）的策略泛化与推理经济性，界定数据多样性、力触觉传感及硬件本体收敛在当前工程落地中的边界条件。
+- 背景与归属：本材料为科技媒体《硅谷101》（YouTube频道 @TheValley101）于2026年12月2日发布的Alignment 2026年度线下大会42分钟圆桌实录（视频编号 YRm4UuK-_tY），由Blue River机器人工程师Junwu Zhang主持，受邀嘉宾包括PrismaX联合创始人兼CEO Bayley Wang、Skild AI预训练研究员Jiachen Zhu，以及Amazon FAR成员兼芝加哥大学教职Haozhi Qi。利益相关方面，三位嘉宾的判断与其所在机构的业务及研究定位直接对应：PrismaX运营去中心化遥操作数据采集与机器人真实场景部署网络，故CEO Bayley Wang侧重算力单位经济性、高质量针对性数据与供应链可控性；Skild AI研发跨本体通用机器人基础模型，故Jiachen Zhu强调数据多样性与上下文学习驱动的一脑多体扩展；Amazon FAR与芝加哥大学深耕灵巧操作与视触觉融合，故Haozhi Qi聚焦力觉缺失与触觉预训练。
+- 核心实证与边界：定量指标集中于推理成本与数据覆盖上限，包括图像生成API约每帧1美分、实时视频生成约每10秒20至30美分、大模型驱动弹钢琴约每键10美分、机器人智能体单次抓取耗时达2分钟，以及第一视角视频仅覆盖约20%至30%真实场景（其余70%至80%依赖互联网先验）。边界在于本圆桌属于工程实践与行业趋势对谈，未随附统一基准评测脚本或公开消融实验曲线，部分参数量估算（如GPT-6 Astra约15万亿参数）为嘉宾现场推算值。
+
+本工作台核查：原入库分诊摘要将一手发布主体标注为PrismaX；经核验视频页面（YRm4UuK-_tY）与频道归属，该视频由《硅谷101》制作并首发于其官方YouTube频道，PrismaX联合创始人兼CEO Bayley Wang为圆桌三位对谈嘉宾之一。
+
+### 一、数据策略分化：多样性优先、经济性约束与金字塔分层
+
+三位嘉宾从不同环节拆解了机器人数据缩放定律（Scaling Law）的现实权衡：
+
+1. ==长期多样性优先（Jiachen Zhu，Skild AI）==：约1年半前行业发布VLA模型时普遍依赖高纯度遥操作与UMI数据，原因在于当时预训练底座较弱，单任务过拟合更易出结果。随着模型与数据集规模扩大，仅拟合少数场景已触及上限，YouTube人类互动视频及第一视角视频虽与机器人本体形态差距较大，却具备更高场景多样性，长期来看多样性将决定泛化上限。
+2. ==高纯度针对性数据与端侧上限（Bayley Wang，PrismaX）==：Wang结合大语言模型演进指出，Dettmers等人2022至2023年的研究表明模型在Common Crawl上约60亿参数出现显著拟合拐点，而当下通过更严格的数据筛选，30亿参数模型即可在多数实用任务上超越早期GPT-3；前沿实验室已转向按吨采购扫描图书及投入数十亿美元通过Mercor等机构合成后训练与RL环境数据。映射到机器人领域，受Agility Robotics等同行确认的整机散热、体积与功耗硬上限约束，加之现场网络难以保证全天候无卡顿（如Zoom会议亦会掉线，断连数秒即意味着机器失去大脑），推理必须驻留端侧，因此模型规模与可拟合数据量均存在上限，少量极高质量、针对性数据更具商业可行性。
+3. ==分层数据金字塔（Haozhi Qi，Amazon FAR / 芝加哥大学）==：Qi提出两段式分工框架，预训练阶段依赖大规模多样化数据建立通用物理规律与语义先验，精细交互后段则依赖真实物理交互与触觉等多模态数据；一旦底座具备通用先验，仅需少量多模态信号即可建立新模态与视觉之间的映射。
+
+| 嘉宾及机构 | 核心数据立场 | 关键工程或商业依据 |
+| :--- | :--- | :--- |
+| Jiachen Zhu（Skild AI） | 长期多样性胜过单一高质量 | 预训练变强后，单任务过拟合不足以支撑跨场景泛化 |
+| Bayley Wang（PrismaX） | 端侧受限下的高纯度针对性数据 | 整机散热功耗固定且网络不可靠，端侧小模型适配高纯度数据 |
+| Haozhi Qi（Amazon FAR） | 金字塔分层（通用打底、触觉收尾） | 通用物理先验之上可用少量多模态交互信号完成精调 |
+
+### 二、WAM路线质疑：欠指定难题与商业算力账
+
+圆桌中段约10分钟集中辩论了VLA、ICL与WAM三条策略架构路径。Jiachen Zhu将三者界定为：VLA依据简单文本指令与当前观测直接预测动作；ICL在文本指令外提供人类示范、机器人示范或过去1至2分钟历史重试轨迹，使策略主要依据上下文而非权重记忆执行；WAM（如DreamZero）在测试阶段先生成代表未来视频或图像的token，再以此为条件预测动作。
+
+- ==欠指定（Underspecification）与算力冗余（Jiachen Zhu）==：简单指令如「拿起水杯」对应10到20种物理抓取轨迹，VLA因提示信息不足而记忆观测噪点导致过拟合。WAM在测试时生成未来像素，但从简短文本到未来视频的映射同样面临提示词欠指定，视频生成模型本身仍需扩写提示词才能稳定输出，因此WAM以高昂的测试时计算（Test-time compute）重复面对同一难题。Zhu明确区分了概念边界：其否定的是推理期生成像素的WAM范式，而世界模型作为物理先验学习框架仍具研究价值。
+- ==推理单位经济性与扩散不可控（Bayley Wang）==：按当前商用API价格，图像生成约每帧1美分，视频生成约每10秒20至30美分；在机器人工作期间实时生成全分辨率未来视频并同步计算动作，单卡算力成本即超过在美国直接雇佣人工。此外，动作本身是高度压缩的时空表征，强制让动作模块生成高维像素会引入扩散模型的随机性，使提示词沦为参考建议（例如面对两个收纳箱时难以稳定区分左右）。
+
+本工作台推断：结合此前学术界对世界模型提供物理先验的共识，当前产业分歧焦点已从「世界模型能否理解物理」下沉为「是否将视频像素生成移出端侧推理闭环」；后续具身基模若保留世界模型预训练收益同时剥离推理期像素重建，有望兼顾物理先验与端侧延迟预算。
+
+### 三、视觉盲区与触觉瓶颈：物理不可观测性与供应链锁定
+
+针对主持人Junwu Zhang提出的「开重门与轻门、拿满水杯与空水杯在视频中外观相近但所需动作力道不同」的反例，嘉宾从采集与供应链两端给出判断：
+
+- ==第一视角采集的力觉盲区与统一手套方案（Haozhi Qi）==：当前头戴第一视角相机徒手采集的百万级视频数据缺乏力学信息，在组装家具或拧紧CPU电路板微小螺丝时手部会遮挡目标且扭矩无法通过像素观测。Qi团队曾研发人手与机器人手通用的同规格触觉手套（Tactile Glove），在保持视觉外观与传感器一致的前提下完成小规模后训练迁移；一旦廉价可靠的触觉传感器量产，采集数百万小时视触觉数据纳入预训练将成为核心方向。
+- ==商业分化、供应链锁定与2027年严苛验证标准（Bayley Wang）==：重金投入商业部署的团队正优先落地可控的成熟方案（如可随时替换第三方产品的单自由度无传感器夹爪），而触觉探索仍集中在高校实验室与大公司前沿部门。Wang指出触觉规模化的核心障碍来自供应链与政策风险：当前灵巧手与触觉传感器厂商多为初创公司，缺乏成熟大厂背书且存在倒闭或战略转向风险，跨传感器迁移（Cross-tactile transfer）缺少行业标准，叠加美国即将出台的机器人零部件采购限制，企业忌惮被单一供应商锁定。Wang提出2027年的可证伪观察里程碑：触觉必须证明在常规任务（如装配紧固件、拧开罐子）上显著提升策略表现，而在玫瑰丛摘花这类天生依赖力觉的场景中将成功率从0%升到30%不计入有效验证。
+
+### 四、机器人智能体（Robot Agents）与跨本体泛化前景
+
+- ==语言模型引入成为行业共识，但现场部署构成护城河==：Bayley Wang实测指出，直接用Claude或估算达15万亿参数、需兆瓦级服务器供电的GPT-6 Astra控制机器人时，论文高成功率依赖反复试错，真实执行耗时数分钟且成本高于雇佣博士（如弹钢琴演示单次按键推理成本达10美分）。语言模型的价值在于输入与输出处于同一语义空间，支持自我反思与RL对齐，而扩散动作模型缺少该机制；未来更可行的是大模型在高层生成规划子提示，受限底层策略负责执行以换取可观测性。Jiachen Zhu补充，约99%的机器人团队已意识到必须引入LLM——即便购入全球第一视角视频也仅覆盖20%至30%场景，剩余70%至80%常识必须继承LLM的互联网先验；但大模型公司缺乏派遣千名工程师驻厂部署的意愿，现场工程经验与有效数据筛选仍属于机器人公司。
+- ==一脑多体与硬件形态收敛==：Jiachen Zhu认为同一机器人大脑可经统一接口驱动人形、双臂、机器狗及无人机；Haozhi Qi认同该方向但强调控制接口须处于抽象层（类似游戏手柄发送前进、攻击指令，避免逐关节直控）。Bayley Wang指出VLA/VLM视觉先验高度跨本体通用，去年市场存在超过250家厂商同质化竞争双臂系统与准直驱（QDD）机械臂，今年已向YAM等少数成熟本体收敛，预计灵巧手与轮式人形亦将经历并购出清。
+
+### 核心观点
+
+- ==观点==：硅谷101 Alignment 2026圆桌表明，具身智能商业落地的核心约束已由「参数规模不足」转向「推理单位算力成本、优质交互数据获取及供应链可替换性」；以测试时生成全分辨率视频驱动动作的WAM路线在商业经济性与提示可控性上均面临严峻瓶颈，短期行业演进将依托「LLM/VLM高层抽象规划 + 上下文学习/轻量化端侧策略 + 硬件本体收敛」推进，并将于2027年前后迎来触觉增强常规操作能力的公开实证检验。
+
+---
+
+## 原文摘录与一手信源存证
+
+> PrismaX 联合创始人兼 CEO Bayley Wang 在硅谷101年度线下大会圆桌（与 Skild AI 预训练研究员 Jiachen Zhu、Amazon FAR 研究员 Haozhi Qi 同台）的一手视频记录。
+> — 原文摘录，文字段落 1；证据 `digest-material-e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93-excerpt-1@2`
+
+一手材料：
+
+- “世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会 · PrismaX · [原站](https://www.youtube.com/watch?v=YRm4UuK-_tY) · [主体档案：硅谷101](../entities/labs/%E7%A1%85%E8%B0%B7101.md) · [本地原件](../../../raw/e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93)
+  材料版本 `digest-material-e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93@1`；获取方式 `tg_approved_source_update`。
+  > PrismaX 联合创始人兼 CEO Bayley Wang 在硅谷101年度线下大会圆桌（与 Skild AI 预训练研究员 Jiachen Zhu、Amazon FAR 研究员 Haozhi Qi 同台）的一手视频记录。 — 原文提取
+
+归属与范围：已穿透核查YouTube视频页（YRm4UuK-\_tY）及硅谷101 Alignment 2026圆桌完整13段章节结构与实录纪要，确认一线发布渠道为硅谷101（@TheValley101），圆桌嘉宾为PrismaX联合创始人兼CEO Bayley Wang、Skild AI研究员Jiachen Zhu、Amazon FAR与芝加哥大学研究员Haozhi Qi，主持人Blue River机器人工程师Junwu Zhang；同时补齐Bayley Wang档案与关键机构关联边。
+
+来源缺口：
+
+- `extraction_failed`：YouTube视频页面未通过网页抓取工具直接返回完整42分钟逐字时间轴字幕文本，导读基于视频官方简介、13段章节时间轴及多方交叉核验的会议实录整理，未收录逐秒口语细节。 [线索](https://www.youtube.com/watch?v=YRm4UuK-_tY)
+- `not_disclosed`：圆桌现场未公开Skild AI上下文学习（ICL）模型、PrismaX端侧策略及Amazon FAR触觉手套的对照基准数据集与完整消融实验指标。 [线索](https://www.youtube.com/watch?v=YRm4UuK-_tY)
+
+[返回赛道总览](../赛道总览.md#digest-e55d2bf3a23ddc87) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

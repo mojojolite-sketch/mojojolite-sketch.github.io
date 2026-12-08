@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。 机器人数据采集与部署服务商 PrismaX 官方开源账号。 PrismaX 官方技术动态发布账号。
+- 核心定位与说明：由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。 PrismaX 官方技术动态发布账号。
 - 关联账号与官方入口：
-  - GitHub（PrismaX）：[账号主页](https://github.com/PrismaXAI) · 登记对象 `digest-publisher-8cbf3ff6c44a43fb681b3f3c` — 机器人数据采集与部署服务商 PrismaX 官方开源账号。
+  - GitHub（PrismaX）：[账号主页](https://github.com/PrismaXAI) · 登记对象 `digest-publisher-8cbf3ff6c44a43fb681b3f3c`
   - Official（PrismaX）：[机构／作者主页](https://www.prismax.ai/) · 登记对象 `digest-publisher-0be3dc07c09102a7770fe299` — 由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。
   - X（PrismaX）：[账号主页](https://x.com/PrismaXai) · 登记对象 `digest-publisher-8c6d62ea945ceb8a773befcb` — PrismaX 官方技术动态发布账号。
 
@@ -19,7 +19,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Bayley Wang · 创立 · Co-Founder & CEO（rule_verified/verified）
+- ← [Bayley Wang](../people/Bayley%20Wang.md) · 创立 · Co-Founder & CEO（rule_verified/verified）
 - ← [a16z](../funds/a16z.md) · 投资 / 领投 · \$11M · Seed Lead（rule_verified/verified）
 
 

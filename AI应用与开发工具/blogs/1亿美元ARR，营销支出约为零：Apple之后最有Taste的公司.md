@@ -10,7 +10,7 @@ origin_url: "https://linear.app/now/why-is-quality-so-rare"
 trigger_source: "Bonjour 科技与手艺社区"
 trigger_url: "https://mp.weixin.qq.com/s/184QTGZxG5HsvSbbfMM_bg"
 user_comments: ""
-status: "needs_research"
+status: "processed_with_gaps"
 primary_topic: "创始人与产品增长"
 topic_confidence: 0.9282
 ---
@@ -18,7 +18,7 @@ topic_confidence: 0.9282
 <a id="digest-3a64ce7df5bb7322"></a>
 # 1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司
 
-2026-11-07 · Linear · 待补一手材料
+2026-11-07 · Linear · 有来源缺口
 
 [本地原件归档](../../../raw/3a64ce7df5bb7322c3f7bac8c658893d02fb251f93cadfa355728a4d0c03b1a9) · 固定材料版本 `digest-material-3a64ce7df5bb7322c3f7bac8c658893d02fb251f93cadfa355728a4d0c03b1a9@1` · [一手原站](https://linear.app/now/why-is-quality-so-rare) · [触发线索（Bonjour 科技与手艺社区）](https://mp.weixin.qq.com/s/184QTGZxG5HsvSbbfMM_bg)
 

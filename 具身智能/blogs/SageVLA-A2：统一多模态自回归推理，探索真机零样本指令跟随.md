@@ -74,7 +74,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 一手材料：
 
-- SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning · Shanghai AI Laboratory (Physical Intelligence Team) · [原站](https://arxiv.org/abs/2612.06090) · [主体档案：arXiv](../entities/labs/arXiv.md) / [主体档案：Shanghai AI Lab (上海人工智能实验室)](../entities/labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) · [本地原件](../../../raw/dbff2adbf1fd7ea47a840acf0d1b94a26db7d880901a215f612a16a3fe958487)
+- SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning · Shanghai AI Laboratory (Physical Intelligence Team) · [原站](https://arxiv.org/abs/2612.06090) · [主体档案：Shanghai AI Lab (上海人工智能实验室)](../entities/labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) · [本地原件](../../../raw/dbff2adbf1fd7ea47a840acf0d1b94a26db7d880901a215f612a16a3fe958487)
   材料版本 `digest-material-dbff2adbf1fd7ea47a840acf0d1b94a26db7d880901a215f612a16a3fe958487@1`；获取方式 `http_full_text`。
   > Abstract:How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取

@@ -100,11 +100,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   材料版本 `digest-material-2973565d0f0447d89e39ec1a6f872c60eeac1ec721435ea1c7f623832018e35c@1`；获取方式 `http_full_text`。
   > Why are 3D world models so rare while 2D models proliferate? — 原文提取
   > Building 3D world models requires a convergence of Generative AI, Infrastructure, Diffusion Models, Computer Graphics, and 3D Vision. Finding world-class talent across all these orthogonal disciplines is incredibly difficult. — 原文提取
-- InSpatio-WorldFM: An Open-Source Real-Time Generative Frame Model (arXiv:2603.11911v3) · InSpatio Research (arXiv) · [原站](https://arxiv.org/abs/2603.11911) · [主体档案：InSpatio (影溯)](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) / [主体档案：arXiv](../entities/labs/arXiv.md) · [本地原件](../../../raw/074aea9945376a48b765cad89bf950ce2c2c750b4ad77872df51037ed265ef4c)
+- InSpatio-WorldFM: An Open-Source Real-Time Generative Frame Model (arXiv:2603.11911v3) · InSpatio Research (arXiv) · [原站](https://arxiv.org/abs/2603.11911) · [主体档案：InSpatio (影溯)](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) · [本地原件](../../../raw/074aea9945376a48b765cad89bf950ce2c2c750b4ad77872df51037ed265ef4c)
   材料版本 `digest-material-074aea9945376a48b765cad89bf950ce2c2c750b4ad77872df51037ed265ef4c@1`；获取方式 `http_full_text`。
   > We present InSpatio-WorldFM, an open-source real-time frame model for spatial intelligence. — 原文提取
   > Examples of generated worlds across diverse styles, including photorealistic, science-fiction, game-like, and artistic environments. The joystick interface enables real-time interactive exploration with negligible latency. — 原文提取
-- QuerySplat: Decoupling Geometry and Appearance Representations in 3DGS Prediction (arXiv:2608.01186v1) · InSpatio Research & Beihang / ZJU (arXiv) · [原站](https://arxiv.org/abs/2608.01186) · [主体档案：InSpatio (影溯)](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) / [主体档案：arXiv](../entities/labs/arXiv.md) · [本地原件](../../../raw/ee06ff5600d77ae51c1aaa64522a914d790a73619d8c8261a958a175616cb362)
+- QuerySplat: Decoupling Geometry and Appearance Representations in 3DGS Prediction (arXiv:2608.01186v1) · InSpatio Research & Beihang / ZJU (arXiv) · [原站](https://arxiv.org/abs/2608.01186) · [主体档案：InSpatio (影溯)](../entities/companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) · [本地原件](../../../raw/ee06ff5600d77ae51c1aaa64522a914d790a73619d8c8261a958a175616cb362)
   材料版本 `digest-material-ee06ff5600d77ae51c1aaa64522a914d790a73619d8c8261a958a175616cb362@1`；获取方式 `http_full_text`。
   > In-the-wild comparison with a pose-required query model. — 原文提取
   > While feed-forward 3D Gaussian Splatting (3DGS) enables efficient 3D reconstruction, achieving high-fidelity rendering remains challenging. — 原文提取

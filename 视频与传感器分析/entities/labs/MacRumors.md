@@ -5,7 +5,7 @@
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 核心定位与说明：—
 - 关联账号与官方入口：
-  - MacRumors（MacRumors）：[机构／作者主页](https://www.macrumors.com/) · 登记对象 `digest-publisher-2d2937a3b119e0148668c2c3`
+  - web（MacRumors）：[机构／作者主页](https://www.macrumors.com/) · 登记对象 `digest-publisher-2d2937a3b119e0148668c2c3`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Sources Podcast 官方 YouTube 频道
+- 核心定位与说明：Alex Heath 创办的科技与 AI 一手访谈及深度报道媒体主页。 Shorts 切片原始发布频道。
 - 关联账号与官方入口：
-  - YouTube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — Sources Podcast 官方 YouTube 频道
-  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
+  - Substack（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Alex Heath 创办的科技与 AI 一手访谈及深度报道媒体主页。
+  - YouTube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — Shorts 切片原始发布频道。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

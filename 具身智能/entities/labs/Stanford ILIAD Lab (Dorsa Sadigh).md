@@ -11,6 +11,7 @@
 
 - ← [Joey Hejna](../people/Joey%20Hejna.md) · 任职 / 隶属 · PhD Researcher（rule_verified/verified）
 - ← [Chelsea Finn](../people/Chelsea%20Finn.md) · Stanford 具身操控学派（曾任） [已离任/曾任]（human_certified/verified）
+- ← [Dorsa Sadigh](../people/Dorsa%20Sadigh.md) · 任职 / 隶属 · PI（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

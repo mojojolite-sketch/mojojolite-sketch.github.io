@@ -87,7 +87,7 @@ topic_confidence: 0.9241
 
 一手材料：
 
-- Situational Awareness LP — SEC Form 13F-HR & Schedule 13D Filings (Q1 2026, Q2 2026 & Q3 2026 Comparison) · Situational Awareness LP · SEC Form 13F-HR · [原站](https://www.sec.gov/edgar/browse/?CIK=0002045724) · [主体档案：Situational Awareness LP](../entities/funds/Situational%20Awareness%20LP.md) · [本地原件](../../../raw/858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310)
+- Situational Awareness LP — SEC Form 13F-HR & Schedule 13D Filings (Q1 2026, Q2 2026 & Q3 2026 Comparison) · Situational Awareness LP · SEC Form 13F-HR · [原站](https://www.sec.gov/edgar/browse/?CIK=0002045724) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310)
   材料版本 `digest-material-858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310@1`；获取方式 `web_search_verified_primary`。
   > 2. QUARTERLY SEC FORM 13F-HR TRAJECTORY (Q4 2024 – Q3 2026)  - Q4 2024: ~\$225M reported 13F public portfolio value. - Q4 2025 (reported Feb 2026): ~\$5.5B reported 13F public portfolio value. — 原文提取
   > \[A\] Q1 2026 Form 13F-HR (Period Ended 2026-03-31; SEC Filing Window Mid-May 2026 / Deadline 2026-05-15, 13f.info submission timestamp May 18, 2026) - Total 13F Reported Value: \$13.68B across 42 line items. — 原文提取

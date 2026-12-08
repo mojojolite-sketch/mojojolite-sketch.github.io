@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Project Prometheus 创始技术成员；前 Google DeepMind Staff Research Scientist & Tech Lead（SayCan、RT-1、RT-2、Open X-Embodiment 核心共建者）；UC Berkeley 本硕。 Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
+- 核心定位与说明：Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
 - 关联账号与官方入口：
-  - Personal Website（Ted Xiao）：[机构／作者主页](https://tedxiao.me/) · 登记对象 `digest-publisher-5cc80247832358dbc2e76482` — Project Prometheus 创始技术成员；前 Google DeepMind Staff Research Scientist & Tech Lead（SayCan、RT-1、RT-2、Open X-Embodiment 核心共建者）；UC Berkeley 本硕。
+  - Personal Website（Ted Xiao）：[机构／作者主页](https://tedxiao.me/) · 登记对象 `digest-publisher-5cc80247832358dbc2e76482`
   - X（Ted Xiao）：[账号主页](https://x.com/xiao_ted) · 登记对象 `digest-publisher-b3b25b717a25cadc7ee22270` — Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
 
 <!-- curated-profile:begin -->

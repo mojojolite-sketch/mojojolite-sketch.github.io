@@ -22,7 +22,7 @@
 - ← [Kyle Vedder](../people/Kyle%20Vedder.md) · 任职 / 隶属 · RL Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Karol Hausman · 任职 / 隶属 · 核心成员（decision1_verified/verified）
 - ← [Sergey Levine](../people/Sergey%20Levine.md) · 任职 / 隶属 · 核心成员（decision1_verified/verified）
-- ← [Situational Awareness LP](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/Situational%20Awareness%20LP.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
+- ← [Situational Awareness LP](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Situational%20Awareness%20LP.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）
 - ← [Sergey Levine](../people/Sergey%20Levine.md) · 联合创立 (π0 / π0.5 VLA)（human_certified/verified）
 - ← Karol Hausman · 创立 · Co-founder（rule_verified/verified）
 - ← Brian Ichter · 创立 · Co-founder（rule_verified/verified）
