@@ -1170,7 +1170,12 @@ mark,
   white-space: nowrap;
   word-break: keep-all;
 }
-.md-render th.col-prose, .md-table th.col-prose { white-space: normal; }
+.md-render th.col-prose, .md-table th.col-prose,
+.md-render th.col-label, .md-table th.col-label {
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
 .md-render .col-idx, .md-table .col-idx {
   width: 1%;
   min-width: 38px;

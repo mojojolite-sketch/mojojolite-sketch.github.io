@@ -58,6 +58,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 - ==欠指定（Underspecification）与算力冗余（Jiachen Zhu）==：简单指令如「拿起水杯」对应10到20种物理抓取轨迹，VLA因提示信息不足而记忆观测噪点导致过拟合。WAM在测试时生成未来像素，但从简短文本到未来视频的映射同样面临提示词欠指定，视频生成模型本身仍需扩写提示词才能稳定输出，因此WAM以高昂的测试时计算（Test-time compute）重复面对同一难题。Zhu明确区分了概念边界：其否定的是推理期生成像素的WAM范式，而世界模型作为物理先验学习框架仍具研究价值。
 - ==推理单位经济性与扩散不可控（Bayley Wang）==：按当前商用API价格，图像生成约每帧1美分，视频生成约每10秒20至30美分；在机器人工作期间实时生成全分辨率未来视频并同步计算动作，单卡算力成本即超过在美国直接雇佣人工。此外，动作本身是高度压缩的时空表征，强制让动作模块生成高维像素会引入扩散模型的随机性，使提示词沦为参考建议（例如面对两个收纳箱时难以稳定区分左右）。
+  - 本工作台 /r 核查（商用图/视频 API 一手定价与 WAM 小时算力账）：
+    - 图像生成（核对「约 1 美分/帧」）：据 [OpenAI GPT Image 1 官方定价文档](https://developers.openai.com/api/docs/models/gpt-image-1)，1024×1024 分辨率 Low 档为 \$0.011/张（约 1.1 美分/帧）、Medium 档 \$0.042/张、High 档 \$0.167/张（1024×1536 Low 档 \$0.016/张）；Bayley 所引 1 美分/帧对应入门低清档底价。
+    - 视频生成（核对「约 20–30 美分/10 秒」）：据 [Google Gemini API 官方定价页](https://aistudio.google.dev/docs/pricing) 标准计费（\$12/1M output tokens），视频生成 360p 约 \$0.023/秒（10 秒约 \$0.23，落入 20–30 美分区间），720p 约 \$0.07/秒（10 秒 \$0.70），1080p 约 \$0.104/秒（10 秒 \$1.04）；交互式世界模型 Genie 4（24 fps、5,760 tokens/s）有效费率约 \$0.10/秒（10 秒 \$1.00，每分钟约 \$6.05）。[Runway Developer API 定价页](https://docs.dev.runwayml.com/guides/pricing/)（1 credit = \$0.01）下，480p 档约 5 credits/秒（\$0.05/秒，10 秒 \$0.50），720p 主流档位如 Kling 3.0 Standard 无音频 9 credits/秒（10 秒 \$0.90）、Kling 4 Flash 720p 9.4 credits/秒（10 秒 \$0.94）、Kling 3.0 Pro 12–17 credits/秒（10 秒 \$1.20–\$1.70）。
+    - 小时成本对照边界：即便按 360p 下限 \$0.20–\$0.30/10 秒连续实时生成，单路每小时 API 开销即达 \$72–\$108/小时；按 720p 或实时世界模型 \$0.07–\$0.10/秒测算达 \$252–\$363/小时，明显高于美国一线仓储与服务业人工时薪，印证 Bayley 的商业经济性判断。
 
 本工作台推断：结合此前学术界对世界模型提供物理先验的共识，当前产业分歧焦点已从「世界模型能否理解物理」下沉为「是否将视频像素生成移出端侧推理闭环」；后续具身基模若保留世界模型预训练收益同时剥离推理期像素重建，有望兼顾物理先验与端侧延迟预算。
 
@@ -72,6 +76,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 - ==语言模型引入成为行业共识，但现场部署构成护城河==：Bayley Wang实测指出，直接用Claude或估算达15万亿参数、需兆瓦级服务器供电的GPT-6 Astra控制机器人时，论文高成功率依赖反复试错，真实执行耗时数分钟且成本高于雇佣博士（如弹钢琴演示单次按键推理成本达10美分）。语言模型的价值在于输入与输出处于同一语义空间，支持自我反思与RL对齐，而扩散动作模型缺少该机制；未来更可行的是大模型在高层生成规划子提示，受限底层策略负责执行以换取可观测性。Jiachen Zhu补充，约99%的机器人团队已意识到必须引入LLM——即便购入全球第一视角视频也仅覆盖20%至30%场景，剩余70%至80%常识必须继承LLM的互联网先验；但大模型公司缺乏派遣千名工程师驻厂部署的意愿，现场工程经验与有效数据筛选仍属于机器人公司。
 - ==一脑多体与硬件形态收敛==：Jiachen Zhu认为同一机器人大脑可经统一接口驱动人形、双臂、机器狗及无人机；Haozhi Qi认同该方向但强调控制接口须处于抽象层（类似游戏手柄发送前进、攻击指令，避免逐关节直控）。Bayley Wang指出VLA/VLM视觉先验高度跨本体通用，去年市场存在超过250家厂商同质化竞争双臂系统与准直驱（QDD）机械臂，今年已向YAM等少数成熟本体收敛，预计灵巧手与轮式人形亦将经历并购出清。
+
+- ==本工作台核查（现场工程与虚时科技 Real-Sim Loop 互参、I2RT YAM 与 QDD 收敛证据）==：
+  - 虚时科技 Real-Sim Loop 互参（角色核对：作者为何泳澔 CTO）：针对 Jiachen Zhu「现场工程与数据筛选属于机器人公司」的判断，[具身智能的仿真热潮，又回来了？](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)（作者为虚时科技 CTO 何泳澔，该公司创始人为前亚马逊 Alexa 大模型技术负责人王德駪）提出进一步工程化的六步 Real-Sim Loop——把客户现场故障直接沉淀为仿真回归测试集，把交付排错前移至入场前。
+  - QDD 准直驱与 I2RT YAM 双臂收敛证据：据 [I2RT Robotics YAM 官方文档](https://doc.i2rt.com/products/yam) 与 [i2rt-robotics/i2rt 开源仓库](https://github.com/i2rt-robotics/i2rt)，YAM（Yet Another Manipulator）为 6 自由度 CAN 总线（1 Mbit/s）准直驱（QDD，肩部 3× DM4340 + 肘腕 3× DM4310）机械臂，自重约 4.3–5.0 kg、额定负载约 2 kg、臂展约 750–813 mm，官方提供 Python SDK、MuJoCo MJCF/URDF、重力补偿与主从遥操；单臂官网定价为 Standard \$2,999、Pro \$3,499、Ultra \$4,299、Big YAM \$4,999（Leader Arm \$2,999，移动双臂工作站约 \$15,999）。站内多篇一手评测印证桌面双臂研究向 YAM 收敛：如 [Vesta（NVIDIA GEAR Lab）](Vesta_%20A%20Generalist%20Embodied%20Reasoning%20Model.md) 采用 I2RT 双臂 YAM + GR00T-N1.6 完成 60 幕记忆真机评测、[UMI-Live](%E4%BB%8E%E9%9B%B6%E4%BB%B6%E7%BB%84%E8%A3%85%E3%80%81%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E5%88%B0%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%EF%BC%8CUMI-Live%E5%85%A8%E6%B5%81%E7%A8%8B%E5%BC%80%E6%BA%90%EF%BD%9C%E5%8F%AF%E5%8A%A0%E8%A3%85%E8%A7%A6%E8%A7%89.md) 在双 i2RT YAM 上实测 π0.5 与 MolmoAct2；同时低价 DIY 档位出现开源 RobStride QDD 方案，如 [Maker Arm](%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)（DIY 套件 \$999、双臂工作站 \$2,796）。
 
 ### 核心观点
 

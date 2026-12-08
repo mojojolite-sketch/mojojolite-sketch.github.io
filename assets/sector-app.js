@@ -564,13 +564,17 @@ function findOverlapLineageBlogs(b) {
 
 const findSameEntityOverlapBlogs = findOverlapLineageBlogs;
 
-function buildBlogCitePeers(b) {
-  const byKey = new Map();
-  const addLink = (link, dirType) => {
+function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
+  const peers = Array.isArray(precomputedPeers) ? precomputedPeers : findOverlapLineageBlogs(b);
+  const latentEdges = Array.isArray(precomputedLatent)
+    ? precomputedLatent
+    : ((DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || []);
+  const citeByKey = new Map();
+  const addCiteEntry = (link, dirType) => {
     if (!link || !link.file) return;
     const sameSector = link.sameSector !== false;
     const key = sameSector ? link.file : `${link.sector || ''}::${link.file}`;
-    let rec = byKey.get(key);
+    let rec = citeByKey.get(key);
     if (!rec) {
       rec = {
         file: link.file,
@@ -583,29 +587,18 @@ function buildBlogCitePeers(b) {
         hasForward: false,
         hasBacklink: false,
       };
-      byKey.set(key, rec);
+      citeByKey.set(key, rec);
     }
     if (dirType === 'forward') rec.hasForward = true;
     if (dirType === 'backlink') rec.hasBacklink = true;
     if (!rec.anchor && link.anchor) rec.anchor = link.anchor;
   };
-  for (const bl of (b.backlinks || [])) addLink(bl, 'backlink');
-  for (const fl of (b.forwardLinks || [])) addLink(fl, 'forward');
-  const list = [...byKey.values()].map(rec => ({
+  for (const bl of ((b && b.backlinks) || [])) addCiteEntry(bl, 'backlink');
+  for (const fl of ((b && b.forwardLinks) || [])) addCiteEntry(fl, 'forward');
+  const citePeers = [...citeByKey.values()].map(rec => ({
     ...rec,
     citeKind: (rec.hasForward && rec.hasBacklink) ? 'mutual' : (rec.hasBacklink ? 'backlink' : 'forward'),
   }));
-  const kindOrder = { mutual: 0, backlink: 1, forward: 2 };
-  list.sort((a, c) => (kindOrder[a.citeKind] - kindOrder[c.citeKind]) || String(c.date || '').localeCompare(String(a.date || '')));
-  return list;
-}
-
-function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
-  const peers = Array.isArray(precomputedPeers) ? precomputedPeers : findOverlapLineageBlogs(b);
-  const latentEdges = Array.isArray(precomputedLatent)
-    ? precomputedLatent
-    : ((DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || []);
-  const citePeers = buildBlogCitePeers(b);
   const byFile = new Map();
   for (const cp of citePeers) {
     const key = cp.sameSector ? cp.file : `${cp.sector}::${cp.file}`;
@@ -909,9 +902,40 @@ function openBlogModal(blogRef, updateHash = true) {
         renderedHtml += crossRefHtml;
       }
     }
-    const citePeers = buildBlogCitePeers(b);
     contentEl.innerHTML = renderedHtml;
-    populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers, citePeers);
+    const buildBlogCitePeers = blogObj => {
+      const byKey = new Map();
+      const addLink = (link, dirType) => {
+        if (!link || !link.file) return;
+        const sameSector = link.sameSector !== false;
+        const key = sameSector ? link.file : `${link.sector || ''}::${link.file}`;
+        let rec = byKey.get(key);
+        if (!rec) {
+          rec = {
+            file: link.file,
+            sector: link.sector || '',
+            title: link.title || link.file,
+            date: link.date || '',
+            sameSector,
+            href: link.href || ('#blog=' + encodeURIComponent(link.file)),
+            anchor: link.anchor || '',
+            hasForward: false,
+            hasBacklink: false,
+          };
+          byKey.set(key, rec);
+        }
+        if (dirType === 'forward') rec.hasForward = true;
+        if (dirType === 'backlink') rec.hasBacklink = true;
+        if (!rec.anchor && link.anchor) rec.anchor = link.anchor;
+      };
+      for (const bl of ((blogObj && blogObj.backlinks) || [])) addLink(bl, 'backlink');
+      for (const fl of ((blogObj && blogObj.forwardLinks) || [])) addLink(fl, 'forward');
+      const kindOrder = { mutual: 0, backlink: 1, forward: 2 };
+      return [...byKey.values()]
+        .map(rec => ({ ...rec, citeKind: (rec.hasForward && rec.hasBacklink) ? 'mutual' : (rec.hasBacklink ? 'backlink' : 'forward') }))
+        .sort((a, c) => (kindOrder[a.citeKind] - kindOrder[c.citeKind]) || String(c.date || '').localeCompare(String(a.date || '')));
+    };
+    populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers, buildBlogCitePeers(b));
   };
 
   const patchBlogCrossRefAfterStack = () => {
