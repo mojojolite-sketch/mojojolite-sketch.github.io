@@ -187,7 +187,7 @@ function findBlog(ref) {
 
 const readerDialog = document.getElementById('reader-dialog');
 
-function populateReaderSidebar(contentEl, linkedNodes, relatedEntities, lineagePeers = []) {
+function populateReaderSidebar(contentEl, linkedNodes, relatedEntities, lineagePeers = [], citePeers = []) {
   const tocSection = document.getElementById('rd-toc-section');
   const tocList = document.getElementById('rd-toc-list');
   const lineageSection = document.getElementById('rd-lineage-section');
@@ -219,9 +219,29 @@ function populateReaderSidebar(contentEl, linkedNodes, relatedEntities, lineageP
     }
   }
   if (lineageSection) {
-    if (Array.isArray(lineagePeers) && lineagePeers.length > 0) {
+    const safeCites = Array.isArray(citePeers) ? citePeers : [];
+    const safeLineage = Array.isArray(lineagePeers) ? lineagePeers : [];
+    const sameSecCiteFiles = new Set(safeCites.filter(c => c.sameSector !== false).map(c => c.file));
+    const filteredLineage = safeLineage.filter(item => item && item.peer && !sameSecCiteFiles.has(item.peer.rawFile));
+    const citeLbl = { mutual: '⇄ 互引', backlink: '← 被引', forward: '引用 →' };
+    const citeRows = safeCites.slice(0, 6).map(c => {
+      const openAttr = c.sameSector !== false ? ` data-open-blog="${escHtml(c.file)}"` : '';
+      const secMeta = c.sameSector === false && c.sector ? `<span>${escHtml(c.sector)}</span>` : '';
+      return `<li><a class="rd-lineage-item" href="${escHtml(c.href)}"${openAttr} title="${escHtml(c.title)}">
+        <div class="rd-lineage-item-top">
+          <span class="rd-lineage-dot is-cite"></span>
+          <span>${citeLbl[c.citeKind] || '互引'}</span>
+          ${secMeta}
+          <span>${escHtml(c.date || '')}</span>
+        </div>
+        <div class="rd-lineage-title">${escHtml(c.title)}</div>
+      </a></li>`;
+    }).join('');
+    const totalSide = safeCites.length + filteredLineage.length;
+    if (totalSide > 0) {
       const dirLbl = { after: '后续', same: '同期', before: '前置' };
-      const rows = lineagePeers.slice(0, 6).map(item => {
+      const linQuota = Math.max(0, 8 - Math.min(6, safeCites.length));
+      const rows = filteredLineage.slice(0, linQuota).map(item => {
         const p = item.peer;
         return `<li><a class="rd-lineage-item" href="${escHtml(p.deepHash)}" data-open-blog="${escHtml(p.rawFile)}" title="${escHtml(p.title)}">
           <div class="rd-lineage-item-top">
@@ -232,7 +252,8 @@ function populateReaderSidebar(contentEl, linkedNodes, relatedEntities, lineageP
           <div class="rd-lineage-title">${escHtml(p.title)}</div>
         </a></li>`;
       }).join('');
-      lineageSection.innerHTML = `<div class="reader-side-title">同主体 / 同话题脉络 (${lineagePeers.length})</div><ul class="rd-lineage-list">${rows}</ul>`;
+      const headLabel = safeCites.length > 0 ? `互引与关联脉络 (${totalSide})` : `同主体 / 同话题脉络 (${totalSide})`;
+      lineageSection.innerHTML = `<div class="reader-side-title">${headLabel}</div><ul class="rd-lineage-list">${citeRows}${rows}</ul>`;
       lineageSection.style.display = 'block';
     } else {
       lineageSection.innerHTML = '';
@@ -543,24 +564,104 @@ function findOverlapLineageBlogs(b) {
 
 const findSameEntityOverlapBlogs = findOverlapLineageBlogs;
 
+function buildBlogCitePeers(b) {
+  const byKey = new Map();
+  const addLink = (link, dirType) => {
+    if (!link || !link.file) return;
+    const sameSector = link.sameSector !== false;
+    const key = sameSector ? link.file : `${link.sector || ''}::${link.file}`;
+    let rec = byKey.get(key);
+    if (!rec) {
+      rec = {
+        file: link.file,
+        sector: link.sector || '',
+        title: link.title || link.file,
+        date: link.date || '',
+        sameSector,
+        href: link.href || ('#blog=' + encodeURIComponent(link.file)),
+        anchor: link.anchor || '',
+        hasForward: false,
+        hasBacklink: false,
+      };
+      byKey.set(key, rec);
+    }
+    if (dirType === 'forward') rec.hasForward = true;
+    if (dirType === 'backlink') rec.hasBacklink = true;
+    if (!rec.anchor && link.anchor) rec.anchor = link.anchor;
+  };
+  for (const bl of (b.backlinks || [])) addLink(bl, 'backlink');
+  for (const fl of (b.forwardLinks || [])) addLink(fl, 'forward');
+  const list = [...byKey.values()].map(rec => ({
+    ...rec,
+    citeKind: (rec.hasForward && rec.hasBacklink) ? 'mutual' : (rec.hasBacklink ? 'backlink' : 'forward'),
+  }));
+  const kindOrder = { mutual: 0, backlink: 1, forward: 2 };
+  list.sort((a, c) => (kindOrder[a.citeKind] - kindOrder[c.citeKind]) || String(c.date || '').localeCompare(String(a.date || '')));
+  return list;
+}
+
 function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
   const peers = Array.isArray(precomputedPeers) ? precomputedPeers : findOverlapLineageBlogs(b);
   const latentEdges = Array.isArray(precomputedLatent)
     ? precomputedLatent
     : ((DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || []);
+  const citePeers = buildBlogCitePeers(b);
   const byFile = new Map();
+  for (const cp of citePeers) {
+    const key = cp.sameSector ? cp.file : `${cp.sector}::${cp.file}`;
+    const matched = cp.sameSector && typeof findBlog === 'function' ? findBlog(cp.file) : null;
+    byFile.set(key, {
+      peer: matched || {
+        rawFile: cp.file,
+        title: cp.title,
+        deepHash: cp.href,
+        date: cp.date,
+        summary: '',
+      },
+      dir: null,
+      entities: [],
+      sharedTopic: '',
+      topicScore: 0,
+      latentEdges: [],
+      lineageOrder: 998,
+      sameSector: cp.sameSector,
+      peerSector: cp.sector,
+      peerHref: cp.href,
+      hasForward: cp.hasForward,
+      hasBacklink: cp.hasBacklink,
+      citeKind: cp.citeKind,
+      citeAnchor: cp.anchor || '',
+    });
+  }
   for (const p of peers) {
     const rf = (p && p.peer && p.peer.rawFile) || '';
     if (!rf) continue;
-    byFile.set(rf, {
-      peer: p.peer,
-      dir: p.dir || null,
-      entities: Array.isArray(p.entities) ? p.entities : [],
-      sharedTopic: p.sharedTopic || '',
-      topicScore: Number(p.topicScore) || 0,
-      latentEdges: [],
-      lineageOrder: byFile.size,
-    });
+    const prev = byFile.get(rf);
+    if (prev) {
+      prev.peer = p.peer;
+      prev.dir = p.dir || null;
+      prev.entities = Array.isArray(p.entities) ? p.entities : [];
+      prev.sharedTopic = p.sharedTopic || '';
+      prev.topicScore = Number(p.topicScore) || 0;
+      prev.lineageOrder = byFile.size;
+    } else {
+      byFile.set(rf, {
+        peer: p.peer,
+        dir: p.dir || null,
+        entities: Array.isArray(p.entities) ? p.entities : [],
+        sharedTopic: p.sharedTopic || '',
+        topicScore: Number(p.topicScore) || 0,
+        latentEdges: [],
+        lineageOrder: byFile.size,
+        sameSector: true,
+        peerSector: '',
+        peerHref: (p.peer && p.peer.deepHash) || ('#blog=' + encodeURIComponent(rf)),
+        hasForward: false,
+        hasBacklink: false,
+        citeKind: '',
+        citeAnchor: '',
+      });
+    }
   }
   for (const e of latentEdges) {
     const rf = (e && e.peerFile) || '';
@@ -582,6 +683,13 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
         topicScore: 0,
         latentEdges: [],
         lineageOrder: 999,
+        sameSector: true,
+        peerSector: '',
+        peerHref: e.peerDeepHash || ('#blog=' + encodeURIComponent(rf)),
+        hasForward: false,
+        hasBacklink: false,
+        citeKind: '',
+        citeAnchor: '',
       };
       byFile.set(rf, rec);
     }
@@ -590,7 +698,10 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
   const rows = [...byFile.values()];
   if (!rows.length) return '';
 
+  const citeRank = { mutual: 3, backlink: 2, forward: 1, '': 0 };
   rows.sort((a, c) => {
+    const cr = (citeRank[c.citeKind] || 0) - (citeRank[a.citeKind] || 0);
+    if (cr !== 0) return cr;
     const aHasLat = a.latentEdges.length > 0 ? 1 : 0;
     const cHasLat = c.latentEdges.length > 0 ? 1 : 0;
     if (cHasLat !== aHasLat) return cHasLat - aHasLat;
@@ -610,19 +721,33 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
 
   const sharedNames = new Set();
   let topicOnlyCount = 0;
+  let fwdCnt = 0;
+  let bwdCnt = 0;
   for (const r of rows) {
     for (const e of r.entities) sharedNames.add(e.name);
     if (r.topicScore > 0) topicOnlyCount += 1;
+    if (r.hasForward) fwdCnt += 1;
+    if (r.hasBacklink) bwdCnt += 1;
   }
   const dirMeta = {
     after: { cls: 'is-after', label: '后续进展' },
     same: { cls: 'is-same', label: '同期关联' },
     before: { cls: 'is-before', label: '前置脉络' },
   };
+  const citeMeta = {
+    mutual: { cls: 'is-mutual', label: '⇄ 互引' },
+    backlink: { cls: 'is-backlink', label: '← 被引用' },
+    forward: { cls: 'is-forward', label: '引用 →' },
+  };
   const renderRow = item => {
     const p = item.peer || {};
     const dm = item.dir ? (dirMeta[item.dir] || dirMeta.same) : null;
     const dirSpan = dm ? `<span class="blog-lineage-dir ${dm.cls}">${dm.label}</span>` : '';
+    const cm = item.citeKind ? citeMeta[item.citeKind] : null;
+    const citeSpan = cm ? `<span class="blog-cite-badge ${cm.cls}">${cm.label}</span>` : '';
+    const sectorSpan = (!item.sameSector && item.peerSector)
+      ? `<span class="blog-cite-sector">${escHtml(item.peerSector)}</span>`
+      : '';
     const dateSpan = p.date ? `<span class="blog-lineage-date">${escHtml(p.date)}</span>` : '';
     const uniqueLatent = [];
     const seenLat = new Set();
@@ -657,16 +782,22 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
         return `<div class="blog-crossref-latent-item">${itemBadge}<span class="blog-crossref-sys">${escHtml(e.peerSystem || '')}${e.peerPattern ? ' · ' + escHtml(e.peerPattern) : ''}</span><span class="blog-crossref-mech">${escHtml(e.peerMechanism || '')}${metricBit}</span></div>`;
       }).join('');
       detailHtml = `<div class="blog-crossref-latent-list">${latItems}</div>`;
-    } else if (p.summary) {
-      detailHtml = `<div class="blog-lineage-sum">${escHtml(p.summary)}</div>`;
+    } else if (item.citeAnchor || p.summary) {
+      const text = item.citeAnchor && p.summary
+        ? `引用语境：${item.citeAnchor} · ${p.summary}`
+        : (item.citeAnchor ? `引用语境：${item.citeAnchor}` : p.summary);
+      detailHtml = `<div class="blog-lineage-sum">${escHtml(text)}</div>`;
     }
-    const href = p.deepHash || ('#blog=' + encodeURIComponent(p.rawFile || ''));
-    return `<div class="blog-lineage-row${uniqueLatent.length ? ' has-latent' : ''}">
+    const href = item.peerHref || p.deepHash || ('#blog=' + encodeURIComponent(p.rawFile || ''));
+    const openBlogAttr = item.sameSector !== false ? ` data-open-blog="${escHtml(p.rawFile || '')}"` : '';
+    return `<div class="blog-lineage-row${uniqueLatent.length ? ' has-latent' : ''}${item.citeKind ? ' has-cite' : ''}">
       <div class="blog-lineage-top">
+        ${citeSpan}
+        ${sectorSpan}
         ${latBadges.join('')}
         ${dirSpan}
         ${dateSpan}
-        <a class="blog-lineage-title" href="${escHtml(href)}" data-open-blog="${escHtml(p.rawFile || '')}">${escHtml(p.title || p.rawFile || '')}</a>
+        <a class="blog-lineage-title" href="${escHtml(href)}"${openBlogAttr}>${escHtml(p.title || p.rawFile || '')}</a>
         <span class="blog-lineage-entities">${entTags}${topicTag}</span>
       </div>
       ${detailHtml}
@@ -677,13 +808,14 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
     ? `<details class="blog-lineage-more"><summary>展开其余 ${rows.length - 6} 篇关联导读</summary><div class="blog-lineage-list" style="margin-top:7px;">${rows.slice(6).map(renderRow).join('')}</div></details>`
     : '';
   const subParts = [];
+  if (fwdCnt + bwdCnt > 0) subParts.push(`显式互链（引用 ${fwdCnt} · 被引 ${bwdCnt}）`);
   if (latentEdges.length > 0) subParts.push(`工程对照 ${latentEdges.length} 条`);
   if (sharedNames.size > 0) subParts.push(`重合主体 ${sharedNames.size} 个`);
   if (topicOnlyCount > 0) subParts.push(`同话题 ${topicOnlyCount} 篇`);
   const subText = (subParts.length ? subParts.join(' · ') : '关联脉络') + ' · 旧篇正文保持事件快照不篡改';
   return `<section class="blog-lineage-block blog-crossref-block" aria-label="同主体脉络与工程对照">
     <div class="blog-lineage-head">
-      <h3>同主体脉络与工程对照（${rows.length} 篇关联导读）</h3>
+      <h3>互引网络、同主体脉络与工程对照（${rows.length} 篇关联导读）</h3>
       <span class="blog-lineage-sub">${escHtml(subText)}</span>
     </div>
     <div class="blog-lineage-list">${visible}</div>
@@ -777,8 +909,9 @@ function openBlogModal(blogRef, updateHash = true) {
         renderedHtml += crossRefHtml;
       }
     }
+    const citePeers = buildBlogCitePeers(b);
     contentEl.innerHTML = renderedHtml;
-    populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers);
+    populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers, citePeers);
   };
 
   const patchBlogCrossRefAfterStack = () => {
@@ -2671,6 +2804,7 @@ renderArchive();
 
   function renderEntityNetDrawer(node) {
     if (!netDrawer) return;
+    const citeEdges = Array.isArray(netData.citationEdges) ? netData.citationEdges : [];
     if (!node) {
       const topHubs = [...netData.nodes]
         .sort((a, b) => (netPromOf(b.id).norm - netPromOf(a.id).norm) || (b.degree - a.degree) || (b.articleCount - a.articleCount))
@@ -2687,11 +2821,12 @@ renderArchive();
           </div>
         </div>`
       ).join('');
+      const citeOverviewSuffix = citeEdges.length > 0 ? ` · ${citeEdges.length} 互引补充` : '';
       netDrawer.innerHTML = `
         <div class="drawer-head">
           <div>
             <h3 class="drawer-title">主体与机构详情</h3>
-            <div class="drawer-sub">核心枢纽集中于中心（${netData.nodes.length} 节点 · ${netData.edges.length} 关系），点击查看连线与导读</div>
+            <div class="drawer-sub">核心枢纽集中于中心（${netData.nodes.length} 节点 · ${netData.edges.length} 关系${citeOverviewSuffix}），点击查看连线与导读</div>
           </div>
         </div>
         <div class="drawer-scroll">
@@ -2745,6 +2880,29 @@ renderArchive();
         <div class="muted" style="font-size:12px;">${escHtml(peerMech)}</div>
       </div>`;
     }).join('');
+    const entCiteRels = citeEdges.filter(e => e.from === node.id || e.to === node.id);
+    const citeDrawerHtml = entCiteRels.map(e => {
+      const isFrom = e.from === node.id;
+      const peerId = isFrom ? e.to : e.from;
+      const peerName = isFrom ? e.toName : e.fromName;
+      const badgeCls = isFrom ? 'is-forward' : 'is-backlink';
+      const badgeLbl = isFrom ? '引用 →' : '← 被引';
+      const srcBlog = e.sampleSourceBlog ? findBlog(e.sampleSourceBlog) : null;
+      const cntTag = Number(e.citeCount) > 1 ? ` ×${e.citeCount}` : '';
+      const viaLink = srcBlog
+        ? ` · <a href="${escHtml(srcBlog.deepHash)}" data-open-blog="${escHtml(srcBlog.rawFile)}">via ${escHtml(e.sampleSourceTitle || '导读')} ↗</a>`
+        : '';
+      return `<div class="pnp-art-row">
+        <div class="pnp-art-meta">
+          <span class="blog-cite-badge ${badgeCls}">${badgeLbl}</span>
+          <span class="muted">${cntTag}${viaLink}</span>
+        </div>
+        <div class="pnp-art-ttl">
+          <button type="button" class="pnp-row-btn" data-net-jump="${escHtml(peerId)}">${escHtml(peerName)}</button>
+          ${e.sampleAnchor ? `<span class="muted"> · 语境「${escHtml(e.sampleAnchor)}」</span>` : ''}
+        </div>
+      </div>`;
+    }).join('');
 
     netDrawer.innerHTML = `
       <div class="drawer-head">
@@ -2760,6 +2918,7 @@ renderArchive();
       <div class="drawer-scroll">
         ${relChips ? `<div class="pnp-subhead">图谱关系（${rels.length}）</div><div class="pnp-edge-chips">${relChips}</div>` : ''}
         ${latentDrawerHtml ? `<div class="pnp-subhead">工程潜边对照（${latRels.length}）</div><div class="pnp-art-list">${latentDrawerHtml}</div>` : ''}
+        ${citeDrawerHtml ? `<div class="pnp-subhead">跨篇互引补充（${entCiteRels.length}）</div><div class="pnp-art-list">${citeDrawerHtml}</div>` : ''}
         ${blogLinksHtml ? `<div class="pnp-subhead">关联导读（${linkedBlogs.length}）</div><div class="pnp-art-list">${blogLinksHtml}</div>` : ''}
       </div>
     `;

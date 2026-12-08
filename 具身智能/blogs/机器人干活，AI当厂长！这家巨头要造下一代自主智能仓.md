@@ -48,7 +48,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
   - Plug-and-Play Agility（零样本通用抓取）：预训练于大规模真实仓储数据，支持对数万种 SKU（含不规则及软包装商品）免重训直接抓取，兼容单件拣选与波次拣选；
   - Ultra Efficiency（轻量化毫秒级推理与复核）：配备 Double Pick 双抓检测与扫码模块，支持 48 小时快速部署与 24/7 连续运行；
   - Data Security by Design（本地化数据安全）：全部模型推理与业务数据均在现场（On-premise）完成，不上传云端。Yong Zheng 同时指出，机械臂打包（Packing）技术正在研发中。
-- 本工作台核查（施耐德电气上海仓场景画像）：施耐德电气上海物流中心为施耐德在华自营旗舰智能分拨枢纽（面积 22,000 平方米，接入 EcoStruxure 工业自动化与能源管理系统，服务全国超 1,000 家工业客户，属于工业电气制造企业的自建分拨中心，有别于通用电商第三方物流 3PL）。仓内SKU高度混杂且涵盖多规格工业元器件与异形包装，传统刚性夹具极难覆盖长尾拆零拣选，构成极智嘉 Robot Arm Picking Station 以 48 小时棕色地带嵌入切入并获 2026 RBR50 创新奖的典型高价值工况。
+- 本工作台核查（施耐德电气上海仓场景画像）：据施耐德电气 EcoStruxure 上海旗舰智能分拨中心公开案例披露及 [Geek+ 2026 RBR50 获奖公告](https://www.geekplus.com/resources/news/geekwins-2026-rbr50-innovation-award-for-robot-arm-picking-station)，施耐德电气上海物流中心为施耐德在华自营旗舰智能分拨枢纽（面积 22,000 平方米，接入 EcoStruxure 工业自动化与能源管理系统，服务全国超 1,000 家工业客户，属于工业电气制造企业的自建分拨中心，有别于通用电商第三方物流 3PL）。仓内 SKU 高度混杂且涵盖多规格工业元器件与异形包装，传统刚性夹具极难覆盖长尾拆零拣选，构成极智嘉 Robot Arm Picking Station 以 48 小时棕色地带嵌入切入并获 2026 RBR50 创新奖的典型高价值工况。
 - ==Gravity“One Core, Dual Engine”架构与 4D 世界模型==：2026-07-17 在中国（China）上海 WAIC 2026 发布的 [Gravity 具身智能框架与 Gravity 4D 模型](https://www.geekplus.com/resources/news/geek-debuts-gravity-and-its-one-core-dual-engine-strategy-at-waic-2026-accelerating-the-next-era-of-embodied-ai) 采用 Mixture-of-Transformers（MoT）双脑（Dual-Brain）设计：
   - Cognitive Brain（AR Transformer，“参谋部 / Staff Headquarters”）：解析人类指令、理解场景语义并将长程（Long-horizon）任务拆解为可执行子步骤；
   - Action Brain（Diffusion Transformer，“前线指挥官 / Frontline Commander”，Gravity 4D 核心）：在动作输出前进行物理推演，生成连续安全动作序列；

@@ -1220,6 +1220,26 @@ svg {
 }
 .blog-latent-badge.is-converge { color: var(--ink-blue); }
 .blog-latent-badge.is-contrast { color: #8f4310; }
+.blog-cite-badge {
+  font-size: 11px;
+  padding: 0 5px;
+  border-radius: 2px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.blog-cite-badge.is-mutual { color: var(--accent); border-color: var(--accent); }
+.blog-cite-badge.is-backlink { color: var(--ink-blue); border-color: var(--ink-blue); }
+.blog-cite-badge.is-forward { color: var(--ink); border-color: var(--rule-strong); }
+.blog-cite-sector {
+  font-size: 11px;
+  color: var(--muted);
+  background: var(--paper-alt);
+  border: 1px solid var(--rule);
+  padding: 0 5px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
 .blog-latent-layer {
   font-size: 11px;
   color: var(--muted);
@@ -1460,6 +1480,7 @@ svg {
 }
 .rd-lineage-dot.is-after { background: var(--accent); }
 .rd-lineage-dot.is-same { background: var(--ink-blue); }
+.rd-lineage-dot.is-cite { background: var(--accent); }
 .rd-lineage-title {
   display: -webkit-box;
   -webkit-line-clamp: 2;
