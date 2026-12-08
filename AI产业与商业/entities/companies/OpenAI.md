@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：API 官方文档发布主体
+- 核心定位与说明：OpenAI 官方网站
 - 关联账号与官方入口：
-  - Official Website（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — API 官方文档发布主体
+  - website（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — OpenAI 官方网站
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -34,6 +34,23 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)
+
+2026-12-08 · 来源：Breaking Points (Max Tegmark) · Anthropic & OpenAI 联合声明 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md) · [微信原件](../../../../raw/9e34e2074c1a788fcddd97facdb03d5aad9900d5eb0d125bf4d0e9f31a8d34b0) · 固定版本 `digest-material-9e34e2074c1a788fcddd97facdb03d5aad9900d5eb0d125bf4d0e9f31a8d34b0@1`
+
+> 这事有点黑色幽默。我们很多人说了好几年，需要放慢一点，这样才能拿到好处，又避免灾难性的后果。
+
+> 政府本来可以说，不能让私人公司把有巨大破坏力的商品随便摆着卖，也不该让任何愿意月付 20 美元的人都能买到具有进攻能力的网络工具。这样我们就有时间先把防御建好。
+
+关联一手材料：
+
+- Joint statement from Anthropic and OpenAI on recent advances in cryptography（Anthropic & OpenAI）· [原站](https://www.anthropic.com/news/joint-statement-cryptography) · [本地原件](../../../../raw/b9700c56e9e2d43c16d1771b175fe71994c26061a373b149e3f7e0c1ae726734) · 版本 `digest-material-b9700c56e9e2d43c16d1771b175fe71994c26061a373b149e3f7e0c1ae726734@1`
+  > In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. — 原文提取
+- People must remain in control of the future（OpenAI）· [原站](https://openai.com/index/people-must-remain-in-control-of-the-future/) · [本地原件](../../../../raw/938ee24b2c9383b3ed2ec0ce1c4fde209eaa162e02e63dbfce0334715643ef80) · 版本 `digest-material-938ee24b2c9383b3ed2ec0ce1c4fde209eaa162e02e63dbfce0334715643ef80@1`
+  > Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. — 原文提取
 
 ### [OpenAI begins testing Private Inference for business customers](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)
 
@@ -74,9 +91,15 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：Axios 报道（https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning 与 https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears）及 NSA 官网新闻稿单页（https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/）返回 HTTP 403 反爬拦截，未取回全文；其中 NSA 与美国政府官方定性已通过 CISA/ONCD/NSA 2026-12-02 联合公告与 Anthropic/OpenAI 2026-12-05 联合声明交叉补全。 [线索](https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning)（关联：[《MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
+- `not_disclosed`：Max Tegmark 在访谈中引述的「不到 5% 美国人支持造神竞赛」「旧金山有效利他主义社群仅 6% 有孩子」、匿名竞争对手 CEO 关于 Anthropic 员工出现「AI 妄想」的私下转述，以及主持人所称「NSA、FBI、CIA 遭入侵」与 AI 破密之间的因果取证，均无公开样本量、机构名称或官方事件审计报告支持。 [线索](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414)（关联：[《MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
+- `unverified_claim`：实体关系入库跳过 (Max Tegmark --affiliated\_with--\> MIT)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
+- `unverified_claim`：实体关系入库跳过 (Max Tegmark --founded--\> Future of Life Institute)：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）（关联：[《MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
+- `unverified_claim`：实体关系入库跳过 (Google DeepMind --produces--\> AlphaFold)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
 - `not_disclosed`：Private Inference 当前处于小范围企业客户 API Preview 阶段，OpenAI 官方产品页与 API 文档均未公开披露其底层所采用的硬件 TEE 具体型号（如 NVIDIA H100/B200 Confidential Computing 或 AMD SEV-SNP）、推理延迟/吞吐损耗比例、单位 Token 溢价定价及全面开放（GA）时间表。 [线索](https://openai.com/business/private-intelligence/)（关联：[《OpenAI begins testing Private Inference for business customers》](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)）
 - `not_disclosed`：YipitData 银行卡消费面板（截至 2026-11-11）的样本总金额、Top 50 商家完整 50 席明细（原网页以图表图片嵌入）、Muse 与 Instinct 各自独立交易份额，以及剔除 Amazon 后造成的渠道集中度高估幅度均未披露。 [线索](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 - `not_disclosed`：Meta Commerce Manager、Walmart A2A 通道、Shopify Catalog 与 OpenAI Businesses in ChatGPT 等商业目录合作对各家 Agent 推荐排序的具体加权权重，以及测试中到达结账表单（81%）之后的真实支付成功转化率未公开量化。 [线索](https://promptingcompany.com/research/how-personal-agents-choose)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 
+- [《MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)：已穿透定位至 2026-12-07 Breaking Points 完整英文官方逐字稿（34,938 字符，Omny Studio 音频转写文本 + Apple Podcasts 单集 + YouTube 视频 ZePfANV39h4），并同步核验五份上游一手披露文件：Anthropic 与 OpenAI 于 2026-12-05 发布的密码学联合声明、九家科技巨头于 2026-12-02 发布的后量子加密联合声明、CISA/ONCD/NSA 于 2026-12-02 发布的联合公告、OpenAI 于 2026-11-30 发布的《People must remain in control of the future》及 Max Tegmark 联署的《The MisAnthropic Statement》。微信公众号「前排InFront」退居 trigger\_source；Axios 两篇 NSA 报道及 NSA 官网原文因 403 反爬拦截已登记 unavailable 缺口并经 CISA 与两家实验室联合声明交叉补全。
 - [《OpenAI begins testing Private Inference for business customers》](../../blogs/OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md)：已纠正误归类赛道（从具身智能迁回 AI产业与商业），并穿透核验 OpenAI 官方企业隐私主页（openai.com/business/private-intelligence/，4,232 字符）与 API 开发者文档（platform.openai.com/docs/guides/private-safety-processing，47,748 字符）。确认 OpenAI Private Intelligence 由两部分构成：面向运行期数据保护的 Private Inference（机密计算硬件隔离 + 可验证控制，处于小范围企业 API Preview 测试）与面向事后合规审计的 ZDR with Private Safety Processing（双层加密 HPKE + 客户 EKM，安全记录写入客户 AWS/Azure/GCP/OCI 存储桶并设 30 天 TTL，在禁用人工访问的硬件认证 Safety Review Runtime 内执行自动化审查）。
 - [《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)：已完整核验 a16z《How to Win Bots and Influence Purchases》（2026-11-23，Olivia Moore & Justine Moore）原文 16,242 字符，并穿透抓取联合实验方 The Prompting Company 原始实测报告《How personal agents choose》（2026-11-10，16,320 字符）以及 Stripe Link × Meta Muse 与 OpenAI ChatGPT Wallet 官方一手发布稿。同时厘清两套核心口径：The Prompting Company 测试 1,270 条提示、11,307 次完成运行（2026-10-22 至 2026-11-08），YipitData 信用卡/借记卡面板（截至 2026-11-11）统计「由个人 Agent 促成（facilitated by）」的交易且剔除 Amazon、未拆分 Muse 与 Instinct。文章正文所称按 Agent 消费额排名的 Top 50 商家榜单在原网页以嵌入式图片图表展示，未附可检索纯文本全表，故 Top 50 完整明细与各家最终成交转化漏斗保留为规范缺口。
