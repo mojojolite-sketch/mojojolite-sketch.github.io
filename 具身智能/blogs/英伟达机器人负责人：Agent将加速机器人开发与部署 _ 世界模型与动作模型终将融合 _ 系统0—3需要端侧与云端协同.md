@@ -41,6 +41,14 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 1. 代理式工作流与 OpenAI Astra 对仿真及产线集成的加速（100x 工程提速宣称）
    - [访谈](https://www.youtube.com/watch?v=rarKwkLN-Bg)中 Deepu Talla 指出，OpenAI 于 2026 年 9 月发布的 Astra 模型（GPT-6 家族成员，具备空间理解与 CAD/Blender 计算机使用能力）正在改写机器人部署周期：合成仿真环境与 CAD/Blender 资产构建时间宣称可提速至 100 倍（从数月压缩至数天），面向老旧工厂 PLC/ERP 系统的对接胶水代码开发同样宣称提速约 100 倍。
    - 工程落地案例对应 2026 年 10 月 21 日 NVIDIA GTC Berlin 主题演讲展示的 Microduck 演示：由 Pollen Robotics 与 Hugging Face 推出的 25 cm 高、15 电机开源双足机器人共 4 台，依托 RTX Spark PC 驱动，并在 Isaac Sim、Isaac Lab 与 Newton 物理引擎下训练，整体从概念到上台部署在代理式工作流辅助下不足 1 周完成。
+   - ==本工作台推演（PLC/ERP 胶水代码提速 100 倍对 OMRON 收购 OnLogic 的双向影响）==：结合站内 [OMRON 收购 OnLogic 导读](%E6%AC%A7%E5%A7%86%E9%BE%99%E8%8A%B16.75%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E5%B7%A5%E4%B8%9A%E7%94%B5%E8%84%91%EF%BC%9APLC%E5%8E%82%E5%95%86%E4%B8%BA%E4%BB%80%E4%B9%88%E7%AA%81%E7%84%B6%E7%9B%AF%E4%B8%8A%E8%BE%B9%E7%BC%98AI%EF%BC%9F.md) 与 [OMRON (6645.T) 深度 Tearsheet](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/omron/refs/index.html) 核查，Agent 将老旧工厂 PLC/ERP 对接胶水代码开发提速 100 倍，对 OnLogic 坚固型工业边缘计算机与棕色产线改造装机需求呈净正向放大效应，同时削弱传统 PLC 厂商依赖专有协议与软件集成壁垒收取封闭溢价的能力：
+     - 放大 OnLogic 价值的三条机制：
+       1. 互补品降价释放棕色工厂改造需求：存量产线导入边缘 AI 的传统成本瓶颈常在数月级异构 PLC/ERP 对接人天费用；胶水代码开发周期压降两个数量级后，直接降低改造成本门槛并扩大边缘计算项目立项规模。
+       2. 胶水代码仍须物理边缘宿主机承载：传统 PLC（如 OMRON NX/NJ）运行 500 µs 硬实时周期扫描与安全联锁，不能承载变长深度学习推理与 IT 协议桥接栈；公有云受断网停线、毫秒级延迟与工艺配方保密红线约束。Agent 生成的 OPC UA / MQTT / ERP 对接代码与 System 1/2 视觉模型仍需驻留在严苛工业环境的物理边缘盒（OnLogic Helix HN / Karbon / Factor 200 / Axial AX300）。
+       3. 缓解交割初期的跨体系整合摩擦：OnLogic 交割后保持独立品牌与 OS 中立且双方尚未公布 Sysmac/EtherCAT 原生统一产品线；Agent 自动生成 OPC UA / EtherNet/IP 桥接层可降低客户混搭 OnLogic 边缘盒与多品牌存量 PLC（欧姆龙 / 西门子 / 三菱 / 发那科）的接入门槛。
+     - 削弱溢价的两条约束边界：
+       1. 跨品牌接入平权削弱协议锁定：同一套 Agent 能力也让竞争对手工控机（研华、德承、宸曜及 RTX Spark PC）低成本对接欧姆龙老旧 PLC，削弱原厂凭借协议熟悉度绑售硬件的软性锁定。
+       2. 胜负手集中于不可代码化的物理与交付壁垒：胶水代码趋于商品化后，OMRON 该笔 \$675M（约 4.38× OnLogic 2025 年 \$154.2M 营收）并购的回报更直接依赖硬件工程壁垒——无风扇 `-40°C` 至 `+70°C` / `MIL-STD-810H` 抗振结构、5–10 年 BOM 锁定与带外管理（OOB）、数天交付的北美 BTO 直销体验，以及借边缘盒装机反向拉动 OMRON 视觉相机、传感器与安全 PLC 出货（且产线 99.99% 至 6–8 个 9 准入仍需确定性 PLC 安全联锁、计量校准与全链路追溯兜底，代码提速本身不替代现场验证）。
 
 2. 工业可靠性鸿沟与「10-Second Sprint」准入阈值
    - 容错率台阶差异：消费级数字 AI 在 90% 至 95% 准确率即可商用（剩余 5% 至 10% 由人类兜底修正）；Microduck 舞台演示可容忍 98% 至 99% 成功率；而无人值守工厂的 Physical AI 要求达到 99.99%（4 个 9）乃至 6 至 8 个 9 的可靠性。
