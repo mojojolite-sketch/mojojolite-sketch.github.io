@@ -12,7 +12,7 @@ Mark Chen 现任 OpenAI 首席研究官（Chief Research Officer），统筹 Ope
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [OpenAI](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/OpenAI.md) · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
+- → [OpenAI](../companies/OpenAI.md) · 任职 / 隶属 · Chief Research Officer（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

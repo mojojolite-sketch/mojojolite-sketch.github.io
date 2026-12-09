@@ -3,14 +3,14 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 核心定位与说明：通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
 - 关联账号与官方入口：
-  - Official Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006`
+  - Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006` — 通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
 - 基本信息：Generalist AI 创立于 2024 年，总部位于美国加州圣马特奥，联合创始人包括 Pete Florence（CEO，前 Google DeepMind）、Andy Zeng（首席科学家，PaLM-E/RT-2 共同作者）及 Andrew J. Barry（CTO，前 Boston Dynamics）。
-- 核心技术与路线：研发通用物理基础模型 GEN-0、GEN-1 与 GEN-1.5，主打基于上下文窗口内 3–12 秒单次演示的零梯度 One-Shot Physical Prompting，配套注塑无源 UMI 夹爪与近百万小时规模化数据基建。
+- 核心技术与路线：研发通用物理基础模型 GEN-0、GEN-1、GEN-1.5 与 GEN-1.6；配套注塑无源 UMI 夹爪、近百万小时规模化数据基建与跨洋流式训练管线，支持 3–12 秒单次演示的零梯度 One-Shot Physical Prompting；2026 年 12 月发布的 GEN-1.6 实现 71 倍预训练算力效率提升（1.4% 算力、1 天超越 GEN-1.5）并将多模态长上下文记忆召回从 20% 提升至 99%。
 - 融资进展：2026 年 6 月获 Radical Ventures 领投 \$4 亿 B 轮，8 月获 8VC 领投 \$2 亿 B 轮追加，估值升至 \$30 亿，累计披露融资超 \$6.5 亿。
 <!-- curated-profile:end -->
 

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 核心定位与说明：• NVIDIA 西雅图机器人实验室（SRL），发布 RoboLab 与 Astranomy 实证研究。
 - 关联账号与官方入口：
-  - Official Website（NVIDIA Seattle Robotics Lab）：[机构／作者主页](https://research.nvidia.com/labs/srl/) · 登记对象 `digest-publisher-5ed2eea2f831088bea79abbb`
+  - Official Website（NVIDIA Seattle Robotics Lab）：[机构／作者主页](https://research.nvidia.com/labs/srl/) · 登记对象 `digest-publisher-5ed2eea2f831088bea79abbb` — • NVIDIA 西雅图机器人实验室（SRL），发布 RoboLab 与 Astranomy 实证研究。
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -59,6 +59,21 @@
 - Astranomy: An empirical study of GPT-6 Astra as a native robot policy (NVIDIA SRL / CoRL 2026 LBR)（NVIDIA Seattle Robotics Lab）· [原站](https://research.nvidia.com/labs/srl/projects/astranomy/) · [本地原件](../../../../raw/6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1) · 版本 `digest-material-6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1@1`
   > Overview 1. Introduction 2. Study Design 2.1. Policy Configurations 2.2. Inference-time ablations 3. Results 3.1. What information and action choices affect Astra's behavior? 3.1.1. — 原文提取
 
+### [Astranomy: An empirical study of GPT-6 Astra as a native robot policy](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)
+
+发布日期未知 · 来源：NVIDIA Seattle Robotics Lab (Astranomy · CoRL 2026 LBR) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md) · [微信原件](../../../../raw/975fa62146702379b0c069bb39a7c9e7face3177b9520f64fe19e5428d66601b) · 固定版本 `digest-material-975fa62146702379b0c069bb39a7c9e7face3177b9520f64fe19e5428d66601b@1`
+
+> Can and should a general-purpose model serve as a robot policy?
+
+> We report results on the full RoboLab-120 \[1\] benchmark with focused ablations on a 30-task subset.
+
+关联一手材料：
+
+- Astranomy: An empirical study of GPT-6 Astra as a native robot policy (NVIDIA SRL / CoRL 2026 LBR)（NVIDIA Seattle Robotics Lab）· [原站](https://research.nvidia.com/labs/srl/projects/astranomy/) · [本地原件](../../../../raw/6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1) · 版本 `digest-material-6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1@1`
+  > Overview 1. Introduction 2. Study Design 2.1. Policy Configurations 2.2. Inference-time ablations 3. Results 3.1. What information and action choices affect Astra's behavior? 3.1.1. — 原文提取
+
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
@@ -73,7 +88,10 @@
 - `unavailable`：原文（高工人形机器人）引述的 GGII「20 家独立世界模型企业 36 起融资明细（超 132 亿元 vs 总额 2,032 亿元）」「前 9 月 195 款新款人形机器人名录」及工信部 10 万台产量预测原文未公布原始明细列表；上纬新材（688585.SH）关于启元 Q1/T1 下线 5,000 台与 10,000 台的上交所公告因站点 SPA 渲染未抓取 PDF 全文，暂以权威财经通报交叉核对。 [线索](https://www.sensetime.com/cn/news/gpt-6-astra-sensenova-roborsi-20261019-1513)（关联：[《原来世界模型并不受资本欢迎》](../../blogs/%E5%8E%9F%E6%9D%A5%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%B8%8D%E5%8F%97%E8%B5%84%E6%9C%AC%E6%AC%A2%E8%BF%8E.md)）
 - `pending_verification`：智元（AGIBOT）官方援引 Counterpoint 的 H1 约 9,700 台出货与文中 IDC 超 8,600 台存在统计口径差异，且各厂披露之出货/下线数字混杂工业全尺寸、文旅商演与消费级小尺寸个人机器人，尚未能全部折算为经审计工业复购现金流。 [线索](https://www.agibot.com/news/newsroom/agibot-ranks-no-1-in-global-humanoid-rob-89)（关联：[《原来世界模型并不受资本欢迎》](../../blogs/%E5%8E%9F%E6%9D%A5%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%B8%8D%E5%8F%97%E8%B5%84%E6%9C%AC%E6%AC%A2%E8%BF%8E.md)）
 - `unverified_claim`：实体关系入库跳过 (大晓机器人（ACE Robotics） --spun\_out\_of--\> 商汤科技（SenseTime）)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《原来世界模型并不受资本欢迎》](../../blogs/%E5%8E%9F%E6%9D%A5%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%B8%8D%E5%8F%97%E8%B5%84%E6%9C%AC%E6%AC%A2%E8%BF%8E.md)）
+- `pending_verification`：实验在等待大模型 API 期间暂停物理仿真时钟、仅覆盖 DROID 拾取放置任务且每任务仅测 5 个固定种子（0–4），缺少动态连续物理环境、接触富集装配与真机闭环部署实测；Astranomy 正式 arXiv 预印本页面当前仍标注 coming soon。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
+- `not_disclosed`：闭源托管模型（GPT-6 Astra / Codex）服务端内部是否启用未公开系统工具或推理加速策略未予披露，无法将底层模型原生能力与服务端脚手架完全剥离。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 
 - [《苹果背后的华人科学家，要做一家物理AI独角兽》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)：微信原文（新质动能，2026-11-26）系对 2026-11-25 多家科技媒体同日首发通稿的二次改写。本工作台穿透抓取了首发专访报道（量子位、投资界）、团队前期已发表的算法谱系原件（HKUST/Altizure MVSNet arXiv:1804.02505；DreamTech Direct3D-S2 arXiv:2505.17412；SIGGRAPH Asia 2026 / ACM TOG Direct3D-V3；蚂蚁灵波 LingBot-Map arXiv:2604.14141 与 LingBot-World 2.0 arXiv:2607.07534）、NVIDIA Seattle Robotics Lab 的 RoboLab-120 实测报告（Astranomy）、NYU AdaJEPA（arXiv:2606.32026）及 2020 年 Niantic 收购 6D.ai 原始报道。逐项核实了团队谱系与 74.8% 基准的隐藏前提（仿真推理期间暂停物理时钟且单集开销 36.40 美元），同时纠正原文将 6D.ai 买方误写为谷歌的事实偏差，并将格秩科技未公开的模型权重、客户合同与单场景 10 美元建模基准显式隔离为 not\_disclosed / pending\_verification 缺口。
 - [《大模型能不能吃掉具身，要先看能不能吃掉Momenta。》](../../blogs/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%BD%E4%B8%8D%E8%83%BD%E5%90%83%E6%8E%89%E5%85%B7%E8%BA%AB%EF%BC%8C%E8%A6%81%E5%85%88%E7%9C%8B%E8%83%BD%E4%B8%8D%E8%83%BD%E5%90%83%E6%8E%89Momenta%E3%80%82.md)：保留归档Momenta港交所法定全球发售招股章程PDF原件（6880.HK），逐项核对2023-2025年技术开发服务与许可服务收入、营业成本平缓带来的毛利率跃升（17.5%-\>71.6%）、研发与云/训练开支（6.65亿）及Momenta Adaptor 80%-90%主线复现率；本轮新增抓取NVIDIA Seattle Robotics Lab的Astranomy项目全文，实证核对GPT-6 Astra 18.56秒延迟与36.40美元/episode成本及其“推理期间仿真暂停”实验前提；同时纠偏文章所谓“10月底Momenta发自研芯片”实为兄弟独立芯片企业新芯航途（XHEART）发布X7 Ultra协同Momenta R7 Ultra，招股书外芯片股权边界与具身Adaptor推演仍保留缺口。
 - [《原来世界模型并不受资本欢迎》](../../blogs/%E5%8E%9F%E6%9D%A5%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%B8%8D%E5%8F%97%E8%B5%84%E6%9C%AC%E6%AC%A2%E8%BF%8E.md)：已穿透原文（高工人形机器人 Ivy，2026-11-01）所引行业数字并抓回五份一手公告与科研报告：优必选（09880.HK）港交所 2026 中期业绩 PDF（全尺寸人形销量 921 台、+1,946.7% YoY、营收 5.903 亿元，但同期净亏 3.388 亿元）、宇树科技科创板 IPO 审核意见落实函回复 PDF（2025 年营收 16.99 亿元，2026 Q1 营收增速回落至 68.49%、扣非净利降 52.55%）、智元官网 Counterpoint 公告（2026 H1 约 9,700 台 / \>43% 份额 vs 报道所引 IDC \>8,600 台 / 35% 份额）、NVIDIA Seattle Robotics Lab《Astranomy》（RoboLab-120 Direct 66.3% / Agentic 74.8% vs π0.5 28.0%，但推理耗时 13.37–18.56 s/call、单回合 \$36.40）与商汤联合大晓机器人评测报告（10 倍步数下 RoboDojo 81.9%，但叠碗 131 分钟/\$19、插笔 263 分钟/\$55）；GGII 20 家世界模型融资明细及上纬新材启元营收占比保留缺口。
+- [《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)：基于 NVIDIA Seattle Robotics Lab 官方项目主页（1.2MB 完整交互研究报告，2026-10-14，179,064 字符）及 NVlabs/RoboLab 开源代码仓完成一级核查与入库，逐项核实 RoboLab-120 全量结果、30 任务全套推理时消融（动作空间/几何提示/上下文历史/工具/显式规划/运动反馈/ICL）、13.37–18.56 秒延迟构成与 36.40 美元单集账单，并与库内 HandsOn 及 VLA 双系统导读完成跨文核验。

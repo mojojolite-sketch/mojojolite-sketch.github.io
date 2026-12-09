@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 57 | 49 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 91 | 187 | 53 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 96 | 196 | 57 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 6 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 28 | 40 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 29 | 42 | 25 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -51,12 +51,15 @@
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | LangChain | [youtube](https://www.youtube.com/@LangChain) | [查看档案](companies/LangChain.md) |
+| Microsoft | [机构官网](https://www.microsoft.com/en-us/research/) | [查看档案](companies/Microsoft.md) |
 | Mohammad Norouzi | [X](https://x.com/mo_norouzi) | [查看档案](people/Mohammad%20Norouzi.md) |
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [查看档案](companies/moonbitlang.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [查看档案](companies/Omarchy.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
+| PhysicsX | [Official Website](https://www.physicsx.ai/) | [查看档案](companies/PhysicsX.md) |
 | SaaStr | [website](https://www.saastr.com/) | [查看档案](companies/SaaStr.md) |
+| Safran Tech | [Official Website](https://www.safran-group.com/) | [查看档案](companies/Safran%20Tech.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [查看档案](companies/Shopify.md) |
 | SpaceX | [SpaceXSI / xAI 官方域](https://x.ai/) | [查看档案](companies/SpaceX.md) |
 | Stably AI | [GitHub](https://github.com/stablyai) | [查看档案](companies/Stably%20AI.md) |
@@ -67,6 +70,7 @@
 | The Pragmatic Engineer | [Substack](https://newsletter.pragmaticengineer.com/) | [查看档案](companies/The%20Pragmatic%20Engineer.md) |
 | Uber | [Official Site](https://www.uber.com/) | [查看档案](companies/Uber.md) |
 | Uber | [Uber Blog](https://www.uber.com/us/en/blog/) | [查看档案](companies/Uber.md) |
+| Volupe | [Official Website](https://volupe.com/) | [查看档案](companies/Volupe.md) |
 | WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [查看档案](companies/WhipScribe.md) |
 | YC Labs | [GitHub](https://github.com/yc-software) | [查看档案](companies/YC%20Labs.md) |
 | Yoko Li | [X](https://x.com/stuffyokodraws) | [查看档案](people/Yoko%20Li.md) |
@@ -169,6 +173,7 @@
 | DCVC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/DCVC.md) |
 | Dropbox | [Official Site](https://www.dropbox.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 1 | 2 | 8 | 全球云存储与内容协作平台（NASDAQ: DBX），自建 Exabyte 级 Magic Pocket 裸金属存储基础设施。 | [查看档案](companies/Dropbox.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
+| Emmi AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Emmi%20AI.md) |
 | Factory | [official\_site](https://factory.com/) | [Factory \| Agent-Native Software Development](https://factory.com/) +8 | 1 | 9 | 3 | — | [查看档案](companies/Factory.md) |
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | AI 生成式媒体推理基础设施与 Serverless 云平台 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
 | Figma | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Figma.md) |
@@ -192,15 +197,17 @@
 | Mercor | [Hugging Face](https://huggingface.co/mercor) | [The AI Consumer Index (ACE, arXiv:2512.04921)…](https://arxiv.org/abs/2512.04921) +1 | 1 | 2 | 6 | Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 11 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | Meta | [Official Site](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat F… | [查看档案](companies/Meta.md) |
+| Microsoft | [机构官网](https://www.microsoft.com/en-us/research/) | [LLM-as-Jev: LLMs Are Already Jev-Style Decisi…](https://arxiv.org/abs/2610.02076) | 1 | 1 | 1 | • Microsoft Research 研究团队发布 LLM-as-Jev（arXiv:2610.02076v3）。 | [查看档案](companies/Microsoft.md) |
 | Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
 | Model Hardware Standard (MHS) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Model%20Hardware%20Standard%20%28MHS%29.md) |
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [MoonBit vs Rust: AI Agent Token Efficiency on…](https://github.com/bobzhang/minisql-moonbit-vs-rust) +5 | 1 | 6 | 3 | 由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。 | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
-| NVIDIA | [GitHub](https://github.com/NVIDIA)、[Official Website](https://www.nvidia.com/) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +2 | 2 | 3 | 10 | 覆盖 Top 50 中 NVIDIA 主导的多项物理 AI 研究 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [GitHub](https://github.com/NVIDIA)、[Official Website](https://www.nvidia.com/) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +4 | 3 | 5 | 12 | 母体研发代码主页 母体公司规范主体 | [查看档案](companies/NVIDIA.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
-| OpenAI | [website](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +1 | 2 | 2 | 3 | OpenAI 官方网站 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [机构官网](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +1 | 2 | 2 | 3 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
+| PhysicsX | [Official Website](https://www.physicsx.ai/) | [How an AI Agent Cracked an Industry Benchmark](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark) +1 | 1 | 2 | 2 | PhysicsX 公司主页 | [查看档案](companies/PhysicsX.md) |
 | Pi (Earendil Inc.) | [Official Site](https://pi.dev/) | [Pi Official Site: Minimal Coding Agent Harnes…](https://pi.dev/) | 1 | 1 | 3 | Mario Zechner (badlogic) 主导的极简编码 Agent 工具链 | [查看档案](companies/Pi%20%28Earendil%20Inc.%29.md) |
 | Ping Labs (T3 Tools) | [GitHub](https://github.com/pingdotgg) | [pingdotgg/t3code GitHub Repository & README (…](https://github.com/pingdotgg/t3code) +1 | 1 | 2 | 3 | pingdotgg GitHub 组织 | [查看档案](companies/Ping%20Labs%20%28T3%20Tools%29.md) |
 | Plato | [机构官网](https://plato.so/) | [Plato Raises \$16 Million to Build the Trainin…](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html) +2 | 1 | 3 | 2 | • 浏览器/计算机工作agent仿真环境公司。 • Computer Work Val含300个真实工作任务环境。 • 2026-10 A轮… | [查看档案](companies/Plato.md) |
@@ -211,11 +218,12 @@
 | Rosie | [Official Site](https://www.rosiematch.com/) | [Rosie Raises \$7 Million to Bring Flexible Chi…](https://www.prnewswire.com/news-releases/rosie-raises-7-million-to-bring-flexible-childcare-and-household-support-beyond-seattle-302913603.html) +3 | 1 | 4 | 3 | 面向护理与家政人员（Pros）的入驻与职业阶梯规则页。 | [查看档案](companies/Rosie.md) |
 | RV Tech | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/RV%20Tech.md) |
 | SaaStr | [website](https://www.saastr.com/) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) +4 | 1 | 5 | 3 | B2B 软件创始人社区与基准研究发布平台。 | [查看档案](companies/SaaStr.md) |
+| Safran Tech | [Official Website](https://www.safran-group.com/) | [PLAID: A Unified Data Model for Machine Learn…](https://arxiv.org/abs/2505.02974) | 1 | 1 | 2 | Safran 集团工业研发中心 | [查看档案](companies/Safran%20Tech.md) |
 | Salesforce | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Salesforce.md) |
 | SemiAnalysis | [website](https://semianalysis.com/)、[substack](https://newsletter.semianalysis.com/)、[website](https://gdpx.semianalysis.com/) | [GDPx: Measuring Frontier Model Capabilities A…](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities) | 1 | 1 | 2 | 半导体与 AI 基础设施研究机构 SemiAnalysis 主站 SemiAnalysis Substack 研究通讯入口 GDPx 官方评… | [查看档案](companies/SemiAnalysis.md) |
 | Sequoia Capital | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Sequoia%20Capital.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 1 | 1 | 2 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
-| Siemens | [Official Website](https://www.siemens.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | 1 | 1 | 1 | — | [查看档案](companies/Siemens.md) |
+| Siemens | [Official Website](https://www.siemens.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) +2 | 2 | 3 | 3 | 母体公司规范主体 | [查看档案](companies/Siemens.md) |
 | Slack | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Slack.md) |
 | SpaceX | [官方网站](https://www.spacex.com/)、[SpaceXSI / xAI 官方域](https://x.ai/) | [Grok Bot 101 · Grok Bot Guides](https://x.ai/bot/guides/grok-bot-101) | 1 | 1 | 2 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
 | Spawn | [website](https://spawn.co/) | [What we're building \| Spawn (含 Spawn 7、Savi、C…](https://spawn.co/about) | 1 | 1 | 3 | Jacob Sansbury 创立的 AI 原生多人游戏共创平台官网 | [查看档案](companies/Spawn.md) |
@@ -229,9 +237,10 @@
 | The Pragmatic Engineer | [Substack](https://newsletter.pragmaticengineer.com/) | [How Anthropic builds software in 2026 with Ka…](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) | 1 | 1 | 3 | Gergely Orosz 创办的软件工程深度通讯与播客平台 | [查看档案](companies/The%20Pragmatic%20Engineer.md) |
 | Tigris Data | [Official Site](https://www.tigrisdata.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +4 | 1 | 5 | 8 | 前 Uber 存储基础设施核心团队创立的全球分布式、零出口费、S3 兼容 AI 对象存储平台。 | [查看档案](companies/Tigris%20Data.md) |
 | Together AI | [Official Site](https://www.together.ai/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 头部开源大模型推理与训练云平台，2024年12月全资收购 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照… | [查看档案](companies/Together%20AI.md) |
-| TypeSafe AI | [web](https://typesafe.ai/)、[web](https://docs.typesafe.ai/) | [Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) +5 | 1 | 6 | 3 | TypeSafe AI 官网 TypeSafe Docs | [查看档案](companies/TypeSafe%20AI.md) |
+| TypeSafe AI | [机构官网](https://typesafe.ai/)、[web](https://docs.typesafe.ai/) | [Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) +6 | 2 | 7 | 4 | • System One 决策模型 Jev 开发商，本论文以其模型与公开 JevBench 分数作为对标基线。 TypeSafe Docs | [查看档案](companies/TypeSafe%20AI.md) |
 | Uber | [Official Site](https://www.uber.com/)、[Uber Blog](https://www.uber.com/us/en/blog/) | [How Uber Evals 1 Million Agent Skill Invocati…](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) | 1 | 1 | 3 | Uber 企业官网 Uber 官方博客主页 | [查看档案](companies/Uber.md) |
 | Vercel | [Official Site](https://vercel.com/) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) +5 | 1 | 6 | 4 | Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。 | [查看档案](companies/Vercel.md) |
+| Volupe | [Official Website](https://volupe.com/) | [AI agents for Simcenter STAR-CCM+ via MCP](https://volupe.com/simcenter-ai-agents/) | 1 | 1 | 2 | 提供 Simcenter 软件许可与欧洲托管开源 LLM Token 包 | [查看档案](companies/Volupe.md) |
 | WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [Scott Wu: Invest Like the Best Ep. 502 Full T…](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the) | 1 | 1 | 2 | 非原始版权方，仅作第 502 期完整逐字稿文本取证入口 | [查看档案](companies/WhipScribe.md) |
 | Xometry | [Official Website](https://www.xometry.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | 1 | 1 | 1 | Xometry 官网主体入口 | [查看档案](companies/Xometry.md) |
 | YC Labs | [GitHub](https://github.com/yc-software) | [yc-software/qm README & Architecture](https://github.com/yc-software/qm) +2 | 1 | 3 | 2 | 官方代码托管组织 | [查看档案](companies/YC%20Labs.md) |
@@ -276,7 +285,7 @@
 | Moneycontrol | [web](https://www.moneycontrol.com/) | [Emergent’s \$100 million ARR puzzle: What coun…](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) +1 | 1 | 2 | 3 | 报道 Emergent \$100M ARR 口径拆解与投资方访谈 | [查看档案](labs/Moneycontrol.md) |
 | NBER (National Bureau of Economic Research) | [机构官网](https://www.nber.org/) | [The future of the firm (OpenAI Intelligence A…](https://openai.com/index/the-future-of-the-firm/) | 1 | 1 | 1 | • 美国国家经济研究局（National Bureau of Economic Research），全球顶级经济学工作论文发布机构。 • 2… | [查看档案](labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) |
 | Northeastern University Khoury College | [Official Site](https://www.khoury.northeastern.edu/) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Khoury College of Computer Sciences, Northeastern University | [查看档案](labs/Northeastern%20University%20Khoury%20College.md) |
-| NVIDIA LPR Lab | [Official Website](https://research.nvidia.com/labs/lpr/) | [CPU-ARC: Agentic Reasoning Caching for on-CPU…](https://arxiv.org/abs/2611.09891) +1 | 1 | 2 | 4 | NVIDIA LPR Lab 官方主页 | [查看档案](labs/NVIDIA%20LPR%20Lab.md) |
+| NVIDIA LPR Lab | [Official Website](https://research.nvidia.com/labs/lpr/) | [CPU-ARC: Agentic Reasoning Caching for on-CPU…](https://arxiv.org/abs/2611.09891) +2 | 2 | 3 | 6 | AI-Aided Engineering 研究组隶属 LPR Lab | [查看档案](labs/NVIDIA%20LPR%20Lab.md) |
 | Road to VR | [News Media](https://roadtovr.com/) | [Former Oculus CTO John Carmack Puts up \$1M fo…](https://roadtovr.com/john-carmack-1m-guarantee-id-software-vr-games/) | 1 | 1 | 2 | 跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。 | [查看档案](labs/Road%20to%20VR.md) |
 | SiliconANGLE | [website](https://siliconangle.com/) | [Jeff Bezos’ Project Prometheus reportedly acq…](https://siliconangle.com/2025/11/26/jeff-bezos-project-prometheus-reportedly-acquires-ai-startup-general-agents/) | 1 | 1 | 3 | Enterprise and robotics news outlet | [查看档案](labs/SiliconANGLE.md) |
 | Stanford CS146S | [website](https://themodernsoftware.dev/) | [Stanford Bulletin: CS 146S The Modern Softwar…](https://bulletin.stanford.edu/courses/2274401) | 1 | 1 | 3 | Stanford University AI 原生软件工程课（CS146S: The Modern Software Developer）总… | [查看档案](labs/Stanford%20CS146S.md) |
@@ -286,6 +295,7 @@
 | Tectonic Defense | [News Media](https://www.tectonicdefense.com/) | [Arda Emerges from Stealth with \$232M for Auto…](https://www.tectonicdefense.com/arda-emerges-from-stealth-with-232m-for-automated-manufacturing/) | 1 | 1 | 3 | 报道美国防务工业软件、ArsenalOS 与制造自动化融资的一手行业媒体。 | [查看档案](labs/Tectonic%20Defense.md) |
 | The Economic Times | [web](https://economictimes.indiatimes.com/) | [AI startup Rocket in talks to raise \$40-50 mi…](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms) | 1 | 1 | 3 | 首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道 | [查看档案](labs/The%20Economic%20Times.md) |
 | The Market Reporter | [News Media](https://www.themarketreporter.co.uk/) | [Bezos explores \$100 billion AI-driven manufac…](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html) | 1 | 1 | 3 | 留存《华尔街日报》关于 Jeff Bezos 探索设立 \$100B 制造业转型收购基金的公开报道摘要。 | [查看档案](labs/The%20Market%20Reporter.md) |
+| University of Technology Sydney | [机构官网](https://www.uts.edu.au/) | [Replacing Large Language Models with Jev Deci…](https://arxiv.org/abs/2609.22753) | 1 | 1 | 1 | • 悉尼科技大学（UTS）工程研究团队，发布边缘计算低延迟 Jev 替代实证论文。 | [查看档案](labs/University%20of%20Technology%20Sydney.md) |
 | UploadVR | [News Media](https://www.uploadvr.com/) | [John Carmack Reminds Microsoft He'll Guarante…](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/) | 1 | 1 | 2 | 报道并存档 John Carmack 2025-02 与 2026-07 两度为 Team Beef VR 移植提出 \$1M 担保的推文原… | [查看档案](labs/UploadVR.md) |
 
 

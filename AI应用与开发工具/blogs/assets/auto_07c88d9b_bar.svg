@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="526" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · AI应用与开发工具</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">真实 OCR p95 (稳态新文)（s）</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">边缘准入解释器核心性能对比 · N=6</text>
+  <rect x="34" y="94" width="892" height="382" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <line x1="296.0" y1="108" x2="296.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="296.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0s</text>
+  <line x1="365.8" y1="108" x2="365.8" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="365.8" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0.5s</text>
+  <line x1="449.6" y1="108" x2="449.6" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="449.6" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">1.1s</text>
+  <line x1="519.4" y1="108" x2="519.4" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="519.4" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">1.6s</text>
+  <line x1="592.0" y1="108" x2="592.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="592.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">2.12s</text>
+  <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">Jev-1.13.0</text>
+  <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="123" width="58.6" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="129.0" fill="#2E322F" font-size="11.8" font-weight="400">0.42 s (0.511) · 部署与推理模式: 托管并行强</text>
+  <text x="610.0" y="144.0" fill="#2E322F" font-size="11.8" font-weight="400">类型决策 API</text>
+  <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">DeepSeek-V4.1-Flash</text>
+  <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="177" width="149.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="183.0" fill="#2E322F" font-size="11.8" font-weight="400">1.07 s (0.411) · 部署与推理模式: 托管 LLM</text>
+  <text x="610.0" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">(JSON, temp=0)</text>
+  <line x1="50" y1="216" x2="910" y2="216" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="244.0" fill="#1F2421" font-size="12.4" font-weight="600">GLM-5.3-Flash</text>
+  <rect x="296" y="231" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="231" width="146.6" height="16" rx="3" fill="#945610"/>
+  <text x="610.0" y="237.0" fill="#2E322F" font-size="11.8" font-weight="400">1.05 s (0.450) · 部署与推理模式: 托管 LLM</text>
+  <text x="610.0" y="252.0" fill="#2E322F" font-size="11.8" font-weight="400">(JSON, 最低推理)</text>
+  <line x1="50" y1="270" x2="910" y2="270" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">Qwen3.8-Flash</text>
+  <rect x="296" y="285" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="285" width="256.9" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="291.0" fill="#2E322F" font-size="11.8" font-weight="400">1.84 s (0.317) · 部署与推理模式: 托管 LLM</text>
+  <text x="610.0" y="306.0" fill="#2E322F" font-size="11.8" font-weight="400">(JSON, temp=0)</text>
+  <line x1="50" y1="324" x2="910" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="352.0" fill="#1F2421" font-size="12.4" font-weight="600">SemIf-Qwen3.5-4B</text>
+  <rect x="296" y="339" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="339" width="234.6" height="16" rx="3" fill="#A63A20"/>
+  <text x="610.0" y="345.0" fill="#2E322F" font-size="11.8" font-weight="400">1.68 s (0.150) · 部署与推理模式: 自托管</text>
+  <text x="610.0" y="360.0" fill="#2E322F" font-size="11.8" font-weight="400">H100 读出 (&lt;=16 选项)</text>
+  <line x1="50" y1="378" x2="910" y2="378" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="406.0" fill="#1F2421" font-size="12.4" font-weight="600">Laya (421M)</text>
+  <rect x="296" y="393" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="393" width="32.1" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">0.23 s (0.256) · 部署与推理模式: 自托管</text>
+  <text x="610.0" y="414.0" fill="#2E322F" font-size="11.8" font-weight="400">H100 决策模型</text>
+  <text x="34.0" y="500.0" fill="#5A554C" font-size="12.2" font-weight="400">来源：Computer Science &gt; Distributed, Parallel, and Cluster Computing</text>
+</svg>

@@ -42,3 +42,4 @@
 | 2026-04-27 | @wallstengine (Wall St Engine)：Ineffable Intellige… | Ineffable Intelligence · Sequoia Capital · UK Sovereign AI | 6 | 有来源缺口 | [查看导读](%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md) |
 | 2026-02-12 | Soft Contamination Means Benchmarks Test Shallow G… | Arb Research (Spiesberger et al.) · arXiv:2602.12413 | 1 | 有来源缺口 | [查看导读](Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md) |
 | 2024-03-06 | Stop Regressing: Training Value Functions via Clas… | arXiv:2403.03950 · Stop Regressing | 1 | 已整理 | [查看导读](Stop%20Regressing_%20Training%20Value%20Functions%20via%20Classification%20for%20Scalable%20Deep%20RL.md) |
+| 未知 | Computer Science \> Artificial Intelligence | arXiv:2609.29429 (Griffith / NTU / UNSW · Ruoqi Guo 等) | 1 | 有来源缺口 | [查看导读](Computer%20Science%20_%20Artificial%20Intelligence.md) |

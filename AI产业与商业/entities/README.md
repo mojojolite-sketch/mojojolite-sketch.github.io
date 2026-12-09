@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 47 | 40 | 33 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 62 | 66 | 40 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 63 | 67 | 41 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 13 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 40 | 25 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 27 | 41 | 26 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -157,6 +157,7 @@
 | Google | [Official Site](https://blog.google/) | [Sundar Pichai on what's next for Google Gemin…](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) | 1 | 1 | 2 | Google 官方发布与产品进展信源 | [查看档案](companies/Google.md) |
 | Granola | — | 待补 | 2 | 0 | 2 | — | [查看档案](companies/Granola.md) |
 | Groq | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Groq.md) |
+| IDC | [Official Site](https://www.idc.com/) | [IDC：半年出货 2.5 万台，同比增长432.1%：全球人形机器人商业化探索持续升温](https://www.idc.com/resource-center/blog/%E5%8D%8A%E5%B9%B4%E5%87%BA%E8%B4%A7-2-5-%E4%B8%87%E5%8F%B0%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF432-1%EF%BC%9A%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A/) | 1 | 1 | 2 | 市场研究与咨询机构 | [查看档案](companies/IDC.md) |
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 1.01): Agreement t…](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) +2 | 1 | 3 | 3 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
@@ -166,9 +167,9 @@
 | Nature | [Nature](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Springer Nature 旗下国际科学期刊主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 1 | — | [查看档案](companies/Navan.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | 母体公司规范主体 | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
-| OpenAI | [website](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | OpenAI 官方网站 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [机构官网](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | OpenRouter | [website](https://openrouter.ai/) | [State of AI 2026](https://openrouter.ai/state-of-ai/2026) | 1 | 1 | 3 | Multi-model LLM gateway and token marketplace; publisher of State of A… | [查看档案](companies/OpenRouter.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Pangram Labs | [Official Website](https://www.pangram.com/) | [Technical Report on the Pangram AI-Generated …](https://arxiv.org/abs/2402.14873) | 1 | 1 | 8 | — | [查看档案](companies/Pangram%20Labs.md) |
@@ -229,6 +230,7 @@
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](labs/MacRumors.md) |
 | METR | [机构官网](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | 独立非营利前沿 AI 能力与失控风险评估机构，发布 AECI/时间视野基准及实验室内部 R&D 加速审计。 | [查看档案](labs/METR.md) |
+| QbitAI Research | [Official Site](https://www.qbitai.com/) | [这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了（MEET…](https://www.qbitai.com/2026/12/516096.html) | 1 | 1 | 2 | AI 产业媒体与智库研究机构 | [查看档案](labs/QbitAI%20Research.md) |
 | SocialNews.XYZ | [Official Website](https://www.socialnews.xyz/) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | 刊载 IANS 2026-11-08 关于 Musk、Ackman 与 Maguire 声援黄仁勋的完整电讯 | [查看档案](labs/SocialNews.XYZ.md) |
 | TechCrunch | [Official Site](https://techcrunch.com/) | [AI inference startup fal doubles its valuatio…](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) +1 | 2 | 2 | 5 | 美国科技创投报道媒体 | [查看档案](labs/TechCrunch.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [Nvidia Sockpuppets Spring Into Action (The Mi…](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html) | 1 | 1 | 3 | AI 问责与企业透明度非营利监督机构，2026-11 发布多份 NVIDIA 舆论操弄调查 | [查看档案](labs/The%20Midas%20Project.md) |

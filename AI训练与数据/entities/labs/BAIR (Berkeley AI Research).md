@@ -5,7 +5,7 @@
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 核心定位与说明：UC Berkeley AI Research 官方站点
 - 关联账号与官方入口：
-  - website（BAIR (Berkeley AI Research)）：[机构／作者主页](https://bair.berkeley.edu/) · 登记对象 `digest-publisher-9d9768d843fcee3c11b4f1fd` — UC Berkeley AI Research 官方站点
+  - Website（BAIR (Berkeley AI Research)）：[机构／作者主页](https://bair.berkeley.edu/) · 登记对象 `digest-publisher-9d9768d843fcee3c11b4f1fd` — UC Berkeley AI Research 官方站点
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -18,6 +18,7 @@
 - ← [Roei Herzig](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Roei%20Herzig.md) · 任职 / 隶属 · Postdoctoral Scholar（rule_verified/verified）
 - ← [Yuze Zhu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yuze%20Zhu.md) · 任职 / 隶属 · First Author / Researcher（rule_verified/verified）
 - ← [Hongsuk Choi](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Hongsuk%20Choi.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [HybridRobotics](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/HybridRobotics.md) · 合作 / 联合研发 · SuperMimic · joint\_research（rule_verified/verified）
 - ← [Yuvan Sharma](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yuvan%20Sharma.md) · 任职 / 隶属 · Research Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
 

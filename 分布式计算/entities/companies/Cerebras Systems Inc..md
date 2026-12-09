@@ -21,8 +21,8 @@
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 - → [Oracle](../companies/Oracle.md) · 供应 / 服务 · OCI fast AI inference integration, 2027 availability（rule_verified/verified）
 - ← [Amazon.com, Inc.](../companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（rule_verified/verified）
-- → [OpenAI](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/OpenAI.md) · 供应 / 服务（rule_verified/verified）
-- → [Microsoft](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Microsoft.md) · 合作 / 联合研发 · Microsoft Marketplace & Oct 2026 hyperscaler cloud inference deal (earnings call)（rule_verified/verified）
+- → [OpenAI](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/OpenAI.md) · 供应 / 服务（rule_verified/verified）
+- → [Microsoft](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Microsoft.md) · 合作 / 联合研发 · Microsoft Marketplace & Oct 2026 hyperscaler cloud inference deal (earnings call)（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

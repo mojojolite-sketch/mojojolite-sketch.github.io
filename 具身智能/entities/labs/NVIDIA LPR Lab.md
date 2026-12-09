@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：NVIDIA LPR Lab 官方主页
+- 核心定位与说明：AI-Aided Engineering 研究组隶属 LPR Lab
 - 关联账号与官方入口：
-  - Official Website（NVIDIA LPR Lab）：[机构／作者主页](https://research.nvidia.com/labs/lpr/) · 登记对象 `digest-publisher-a5a267cde230d776653ed4a1` — NVIDIA LPR Lab 官方主页
+  - Official Website（NVIDIA LPR Lab）：[机构／作者主页](https://research.nvidia.com/labs/lpr/) · 登记对象 `digest-publisher-a5a267cde230d776653ed4a1` — AI-Aided Engineering 研究组隶属 LPR Lab
 
 <!-- curated-profile:begin -->
 ## 0. 组织层级定位与关联入口

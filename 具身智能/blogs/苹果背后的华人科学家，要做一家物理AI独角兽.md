@@ -38,9 +38,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Mesh generation results from our method on different input images. Our meth…](assets/auto_pdf_77d4ca33_fig1.webp)
+![原站图表 · RoboLab scene for ReorientJug](assets/auto_web_77d4ca33_fig1.webp)
 ![原论文 p.4 · Figure 2. The framework of our Direct3D-S2. We propose a fully end-to-end sparse SDF…](assets/auto_pdf_77d4ca33_fig2.webp)
+![原站图表 · RoboLab scene for Stack3RubiksCube](assets/auto_web_77d4ca33_fig2.webp)
 ![原论文 p.5 · Figure 3. The framework of our Spatial Sparse Attention (SSA). We partition the input…](assets/auto_pdf_77d4ca33_fig3.webp)
+![原站图表 · RoboLab scene for TakeSpatulaOffShelf](assets/auto_web_77d4ca33_fig3.webp)
 ![原论文 p.8 · Figure 4. Qualitative comparisons between other image-to-3D methods and our approach.](assets/auto_pdf_77d4ca33_fig4.webp)
+![原站图表 · RoboLab scene for FoodPackingByColor](assets/auto_web_77d4ca33_fig4.webp)
 ![原论文 p.9 · Figure 5. User Study for Image-to-3D Generation.](assets/auto_pdf_77d4ca33_fig5.webp)
 ![原论文 p.10 · Figure 6. Qualitative comparisons of VAE reconstruction results. Note that we used a…](assets/auto_pdf_77d4ca33_fig6.webp)
 ![原论文 p.11 · Figure 7. Comparison of the forward and backward time of our SSA and FlashAttention…](assets/auto_pdf_77d4ca33_fig7.webp)
@@ -139,7 +143,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   材料版本 `digest-material-a9d8d3feb638b70e5c9e6ce04e6f09239eea25973e05d5826627b1cc77f27be0@1`；获取方式 `arxiv_abs_full_text`。
   > Abstract: Streaming 3D reconstruction aims to recover 3D information, such as camera poses and point clouds, from a video stream, which necessitates geometric accuracy, temporal consistency, and computational efficiency. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取
-- Astranomy: An empirical study of GPT-6 Astra as a native robot policy (NVIDIA SRL / CoRL 2026 LBR) · NVIDIA Seattle Robotics Lab · [原站](https://research.nvidia.com/labs/srl/projects/astranomy/) · [主体档案：NVIDIA Seattle Robotics Lab](../entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · [本地原件](../../../raw/6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1)
+- Astranomy: An empirical study of GPT-6 Astra as a native robot policy (NVIDIA SRL / CoRL 2026 LBR) · NVIDIA Seattle Robotics Lab · [原站](https://research.nvidia.com/labs/srl/projects/astranomy/) · [主体档案：OpenAI](../entities/companies/OpenAI.md) / [主体档案：NVIDIA Seattle Robotics Lab](../entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · [本地原件](../../../raw/6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1)
   材料版本 `digest-material-6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1@1`；获取方式 `web_fetch_full_text`。
   > Overview 1. Introduction 2. Study Design 2.1. Policy Configurations 2.2. Inference-time ablations 3. Results 3.1. What information and action choices affect Astra's behavior? 3.1.1. — 原文提取
   > Key takeaways A general-purpose model has the capability of operating as a native robot policy for general-purpose pick-and-place. — 原文提取

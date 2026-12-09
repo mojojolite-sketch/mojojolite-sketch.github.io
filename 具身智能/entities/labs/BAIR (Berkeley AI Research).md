@@ -5,7 +5,7 @@
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 核心定位与说明：UC Berkeley AI Research 官方站点
 - 关联账号与官方入口：
-  - website（BAIR (Berkeley AI Research)）：[机构／作者主页](https://bair.berkeley.edu/) · 登记对象 `digest-publisher-9d9768d843fcee3c11b4f1fd` — UC Berkeley AI Research 官方站点
+  - Website（BAIR (Berkeley AI Research)）：[机构／作者主页](https://bair.berkeley.edu/) · 登记对象 `digest-publisher-9d9768d843fcee3c11b4f1fd` — UC Berkeley AI Research 官方站点
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -18,6 +18,7 @@
 - ← [Roei Herzig](../people/Roei%20Herzig.md) · 任职 / 隶属 · Postdoctoral Scholar（rule_verified/verified）
 - ← [Yuze Zhu](../people/Yuze%20Zhu.md) · 任职 / 隶属 · First Author / Researcher（rule_verified/verified）
 - ← [Hongsuk Choi](../people/Hongsuk%20Choi.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
+- ← [HybridRobotics](../labs/HybridRobotics.md) · 合作 / 联合研发 · SuperMimic · joint\_research（rule_verified/verified）
 - ← [Yuvan Sharma](../people/Yuvan%20Sharma.md) · 任职 / 隶属 · Research Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
 
@@ -82,6 +83,21 @@
 
 - AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control（BAIR）· [原站](https://arxiv.org/abs/2104.02180) · [本地原件](../../../../raw/d0cbed5110a8e3439af506e75899e408ab84d85917cce544add880dc93015d57) · 版本 `digest-material-d0cbed5110a8e3439af506e75899e408ab84d85917cce544add880dc93015d57@1`
   > Abstract:Synthesizing graceful and life-like behaviors for physically simulated characters has been a fundamental challenge in computer animation. — 原文提取
+
+### [CoRL2026 SuperMimic：用世界模型加速人形机器人控制](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)
+
+2026-11-11 · 来源：UC Berkeley BAIR · CoRL 2026 Oral & HybridRobotics · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md) · [微信原件](../../../../raw/03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32) · 固定版本 `digest-material-03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32@1`
+
+> 相比当时最先进的方法，我们将训练所需的 GPU 小时数降低了三个数量级。每次我这么说，大家都会听成“三倍”，连我的导师也不例外。所以我想说清楚：是一千倍，不是三倍。
+
+> 这里展示了大量不同的人类动作。它们差异很大，但执行这些动作的身体没有改变，它们共享同一套动力学。
+
+关联一手材料：
+
+- SuperMimic Official Project Page & Compute Accounting FAQ（UC Berkeley BAIR · SuperMimic）· [原站](https://supermimic.github.io/) · [本地原件](../../../../raw/d95d63b22d9af08a30b5df05b9fc034d1399a561036bcd73298b7c142c1b4fd0) · 版本 `digest-material-d95d63b22d9af08a30b5df05b9fc034d1399a561036bcd73298b7c142c1b4fd0@1`
+  > Humanoid whole-body control, trained with one differentiable world model. — 原文提取
 
 ### [BAIR at CoRL 2026：33 篇主会论文、10 项 Oral/Spotlight 与最佳论文奖全览](../../blogs/BAIR%20at%20CoRL%202026%EF%BC%9A33%20%E7%AF%87%E4%B8%BB%E4%BC%9A%E8%AE%BA%E6%96%87%E3%80%8110%20%E9%A1%B9%20Oral_Spotlight%20%E4%B8%8E%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%A5%96%E5%85%A8%E8%A7%88.md)
 
@@ -164,6 +180,8 @@
 - `unverified_claim`：实体关系入库跳过 (Chancharik Mitra --affiliated\_with--\> MIT CSAIL)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《Targeted Adaptation of World-Action Models via Interaction and Motion Heads》](../../blogs/Targeted%20Adaptation%20of%20World-Action%20Models%20via%20Interaction%20and%20Motion%20Heads.md)）
 - `unavailable`：原课程授课讲师、所属高校课程编号及英文原版 PPT / 课堂录音 URL 未在微信转载稿（human five）中披露，公网检索亦未定位到可直采的原始课程页面；文中提到的 GPT-5 / GPT-5.4 多机器人协作演示与 PPT 中 Gemini Robotics 2 作为 Planner 的案例缺完整课程视频与实验配置日志。（关联：[《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
 - `not_disclosed`：微信正文多处以定性示例替代原始论文量化基准（如未披露 ACT 实际动作块长 K=100、OpenVLA-OFT 在 LIBERO 76.5% 至 97.1% 与 26 倍吞吐提升、FAST 5 倍训练加速与 10k 小时扩展曲线），且原稿因 HTML 转写丢失全部行内 LaTeX 公式。（关联：[《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
+- `unavailable`：CoRL 2026 Oral O7 现场演讲原声视频尚未直接提取英文字幕逐字稿，演讲现场的‘20 天内 200+ 社区跟进’、2.5 小时无码复现与实验室未发表延伸方向（700 肌肉模型、100 种物体灵巧搬运等）以现场实录转写为线索，具体指标待对应单篇论文发布后逐一核验。 [线索](https://supermimic.github.io/)（关联：[《CoRL2026 SuperMimic：用世界模型加速人形机器人控制》](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)）
+- `pending_verification`：HybridRobotics/supermimic 已于 2026-11-10 开源完整代码与提交历史（关闭此前代码未开源缺口），但 129,514 段零失败仍为训练集确定性仿真覆盖评测，未见动作泛化率与多随机种子真机连续稳定性日志仍待第三方复现验证。 [线索](https://github.com/HybridRobotics/supermimic)（关联：[《CoRL2026 SuperMimic：用世界模型加速人形机器人控制》](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)）
 - `unavailable`：原巡检短链 https://bair.berkeley.edu/blog/2026/11/09/corl/ 返回 HTTP 404，已定位替换为实际官方博客 https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/；CoRL 官网 \`/program/awards\` 页静态提取未加载奖项列表，Best Conference Paper Award 由会议获奖公告与 SuperMimic 相关报道互证。 [线索](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)（关联：[《BAIR at CoRL 2026：33 篇主会论文、10 项 Oral/Spotlight 与最佳论文奖全览》](../../blogs/BAIR%20at%20CoRL%202026%EF%BC%9A33%20%E7%AF%87%E4%B8%BB%E4%BC%9A%E8%AE%BA%E6%96%87%E3%80%8110%20%E9%A1%B9%20Oral_Spotlight%20%E4%B8%8E%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%A5%96%E5%85%A8%E8%A7%88.md)）
 - `not_disclosed`：BAIR 日程总览截至 2026-11-08 统计范围不含主会 Demo 赛道，且未列出各篇论文的原始定量基准表，具体算法消融与真机成功率需下钻对应单篇论文导读。 [线索](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)（关联：[《BAIR at CoRL 2026：33 篇主会论文、10 项 Oral/Spotlight 与最佳论文奖全览》](../../blogs/BAIR%20at%20CoRL%202026%EF%BC%9A33%20%E7%AF%87%E4%B8%BB%E4%BC%9A%E8%AE%BA%E6%96%87%E3%80%8110%20%E9%A1%B9%20Oral_Spotlight%20%E4%B8%8E%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%A5%96%E5%85%A8%E8%A7%88.md)）
 - `not_disclosed`：论文（arXiv:2610.39054v1）仅在 7-DoF Franka Panda 桌面单臂（5D 增量动作空间、3,000–10,000 步过渡数据）上实证，未披露多任务大参数 VLA（如 π0.5）或双臂移动平台上的扩展实验，且开源代码仓库链接尚未在项目主页公开。 [线索](https://arxiv.org/pdf/2610.39054)（关联：[《Sergey Levine：想采更好的机器人数据？竟然也可以用强化学习》](../../blogs/Sergey%20Levine%EF%BC%9A%E6%83%B3%E9%87%87%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%EF%BC%9F%E7%AB%9F%E7%84%B6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E7%94%A8%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md)）
@@ -175,6 +193,7 @@
 - [《Real2Sim2Real圆桌：大模型能接管仿真与规划，但灵巧操作仍卡在数据、物理直觉与硬件惯量》](../../blogs/Real2Sim2Real%E5%9C%86%E6%A1%8C%EF%BC%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%BD%E6%8E%A5%E7%AE%A1%E4%BB%BF%E7%9C%9F%E4%B8%8E%E8%A7%84%E5%88%92%EF%BC%8C%E4%BD%86%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E4%BB%8D%E5%8D%A1%E5%9C%A8%E6%95%B0%E6%8D%AE%E3%80%81%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E4%B8%8E%E7%A1%AC%E4%BB%B6%E6%83%AF%E9%87%8F.md)：已穿透 SourceMind 二手微信整理稿，定位一手出处为 Origami Robotics 官方 YouTube 频道发布的圆桌录像《Robotics Experts Discuss Real2Sim2Real and the Future of Robot Learning》（https://www.youtube.com/watch?v=MGs3DC7nwNM，同期活动合办方 RLWRLD 亦发布现场环节视频 H0HM7K8sxJs）。同步核验了四位嘉宾及主持人机构一手档案：Haozhi Qi（Amazon FAR / 芝加哥大学候任助理教授）、Yunzhu Li（World Labs 机器人负责人 / 哥伦比亚大学助理教授）、Stone Tao（Physical Intelligence 研究员 / ManiSkill3 第一作者）、Mahi Shafiullah（UC Berkeley BAIR 博士后 / Amazon FAR 成员 / Do as I Do 通讯作者），以及主办方 Origami Robotics 的 S1 数据手套、Flow 机械手与 YC Launch 公开信息。
 - [《Targeted Adaptation of World-Action Models via Interaction and Motion Heads》](../../blogs/Targeted%20Adaptation%20of%20World-Action%20Models%20via%20Interaction%20and%20Motion%20Heads.md)：已抓全 arXiv:2611.33963v1 HTML 全文（83,207 字符），核对 Next-Interaction Heads（K\_N=24）与 Motion Heads（K\_M=48）因果发现协议、推理消融（57.89% 暴跌至 0.94%/40.61%）、Zero-WAM/LingBot-VA RoboTwin（Table 1/2）及 7-DoF Franka 真机（Table 7/8，ZED 2i+ZED Mini）全部数据，并补齐全部 7 位作者及机构实体背景。
 - [《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)：触发线索为微信公众号 human five 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（未披露原英文课程编号、讲师及原始 PPT/录音链接，且因微信 HTML 转写丢失行内 LaTeX 数学符号）。本工作台穿透核查并归档讲授脉络中 8 篇一手核心论文（ACT arXiv:2304.13705、DAgger arXiv:1011.0686、HG-DAgger arXiv:1810.02890、AMP arXiv:2104.02180、RT-2 arXiv:2307.15818、FAST arXiv:2501.09747、OpenVLA-OFT arXiv:2502.19645、MolmoAct arXiv:2508.07917），为各发布机构与代码仓补齐主页级 publisher\_accounts，补全缺失数学公式并联动站内 VLA 简史、RT-H、π0.5、MDP 五步闭环与 VLA 内部物理表征等已有导读；未公开的原始课堂录音/PPT 及定性省略的超参实验表保留规范缺口。
+- [《CoRL2026 SuperMimic：用世界模型加速人形机器人控制》](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)：已定位 CoRL 2026 Oral O7 演讲关联的官方项目主页 supermimic.github.io 与同步开源仓库 HybridRobotics/supermimic（2026-11-10 创建，Apache-2.0，依赖 HybridRobotics/mjlab\_research）；与站内 2026-10-20 SuperMimic 精读及 2026-10-25 MorphMimic 精读逐项校对算力（1×H100 3h / 2×H100 9.8h vs SONIC 128×L40 168h）与失败率（179/25/0），聚焦开源任务配置与 20 天社区/实验室新进展并更新代码开源状态。
 - [《BAIR at CoRL 2026：33 篇主会论文、10 项 Oral/Spotlight 与最佳论文奖全览》](../../blogs/BAIR%20at%20CoRL%202026%EF%BC%9A33%20%E7%AF%87%E4%B8%BB%E4%BC%9A%E8%AE%BA%E6%96%87%E3%80%8110%20%E9%A1%B9%20Oral_Spotlight%20%E4%B8%8E%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%A5%96%E5%85%A8%E8%A7%88.md)：已纠正原巡检 404 链接并抓取 BAIR 官方博客全文（bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/）与 CoRL 2026 官方 Early Career Keynote 页面（corl.org/program/early-career-keynotes）；逐篇核对 33 篇主会论文（周一 10 篇、周二 11 篇、周三 12 篇）、3 篇 Oral（FPO++、EgoScale、SuperMimic）、7 篇 Spotlight（MEM、Diagnosing Compositional Generalization、Playful Agentic Robot Learning、GaP、LadderMan、ResSafe、TANGO）与 4 篇 LBR 海报及周四 Workshop 布局，揭示 BAIR 论文与 NVIDIA GEAR、Physical Intelligence、Amazon FAR 的高比例联合署名结构。
 - [《Sergey Levine：想采更好的机器人数据？竟然也可以用强化学习》](../../blogs/Sergey%20Levine%EF%BC%9A%E6%83%B3%E9%87%87%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%EF%BC%9F%E7%AB%9F%E7%84%B6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E7%94%A8%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md)：已抓取并全文核验一手论文 Robotic Data Inoculation (arXiv:2610.39054v1, 2026-10-28, 16 页 PDF, 47,449 字符) 与官方项目主页 data-inoculation.github.io；完整校验 Algorithm 1 公式、3 项 Franka 真机任务与 Table 1-7 全量逐种子实验及超参数数据，并挂接 UC Berkeley、BAIR、Sergey Levine 及三位共同作者实体与关系边。
 - [《SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍》](../../blogs/SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md)：已抓取并归档 SuperMimic 19 页 arXiv:2610.28480v3 论文 PDF 全文及官方项目页 supermimic.github.io；穿透核查 SONIC（128 张 L40 GPU 训练 168 小时、约 21,000 GPU-h、611 小时数据）与 SuperMimic（1 张 H100 训练 3 小时超越 0.90 归一化回报，2 张 H100 训练 9.8 小时在 129,514 段 BONES-SEED 264.56 小时动作实现 0 失败）的硬件与数据口径折算，拆解 0.007–0.011 动力学误差稳定性、\>10 倍至 62 倍想象吞吐加速与 ~64 倍步数降幅，并标注仅平地无地形物体交互、129,514 片段仅测训练集覆盖率与省略外力冲击扰动等边界。

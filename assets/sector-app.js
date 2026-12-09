@@ -1408,6 +1408,38 @@ function secEntityIdxItemHtml(e) {
   });
 }
 
+function ensureArchiveChartsGalleryRendered() {
+  if (!archiveChartsGallery || archiveChartsGallery.dataset.rendered === '1') return;
+  const illustrated = (DATA.allBlogs || []).filter(b => Array.isArray(b.charts) && b.charts.length > 0);
+  archiveChartsGallery.innerHTML = illustrated.map((b, idx) => {
+    const frames = b.charts || [];
+    const f0 = frames[0];
+    const key = `s:${idx}`;
+    const darkCls = f0 && f0.isDark ? ' is-dark' : '';
+    const multiCtrl = frames.length > 1
+      ? `<div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div>`
+      : '<span>1/1</span>';
+    const plateHtml = f0
+      ? `<div class="living-plate${darkCls}" data-living-key="${escHtml(key)}" data-cur="0">` +
+        `<div class="living-stage" data-lp-open title="点击放大阅图">` +
+        `<div class="living-frame" style="height:160px;"><img src="${escHtml(f0.src)}" alt="${escHtml(b.displayTitle || b.title || '')}" width="${Number(f0.w) || 1200}" height="${Number(f0.h) || 675}" loading="lazy"></div>` +
+        `</div>` +
+        `<div class="living-controls">${multiCtrl}<button type="button" class="living-zoom" data-lp-open>放大</button></div>` +
+        `</div>`
+      : '';
+    const dateLabel = b.validDate ? b.rawDate : (b.addedDate || b.date || '');
+    const chartDate = b.addedDate || (b.validDate ? b.rawDate : '');
+    const hay = `${b.displayTitle || b.title || ''} ${b.source || ''} ${b.primaryTopic || ''} ${b.cleanExcerpt || b.summary || ''}`;
+    return `<article class="dispatch-article" data-chart-hay="${escHtml(hay)}" data-chart-date="${escHtml(chartDate)}">` +
+      `<div class="dispatch-meta"><span>${escHtml(b.source || DATA.sector || '')}</span><span>${escHtml(dateLabel)}</span></div>` +
+      `<h3 class="dispatch-title"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.displayTitle || b.title || '')}</a></h3>` +
+      `<div class="dispatch-body">${plateHtml}<p>${escHtml(b.cleanExcerpt || b.summary || b.title || '')}</p></div>` +
+      `<div class="dispatch-foot"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">阅读导读</a>${b.originUrl ? `<a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a>` : '<span></span>'}</div>` +
+      `</article>`;
+  }).join('');
+  archiveChartsGallery.dataset.rendered = '1';
+}
+
 function renderArchive() {
   if (!archiveTbody) return;
   const q = (archiveInput?.value || '').trim().toLowerCase();
@@ -1503,6 +1535,7 @@ function renderArchive() {
   if (archiveEntitiesView) archiveEntitiesView.style.display = 'none';
 
   if (activeArchiveCat === 'charts' && archiveChartsGallery) {
+    ensureArchiveChartsGalleryRendered();
     if (archiveTable) archiveTable.style.display = 'none';
     if (archiveMoreBar) archiveMoreBar.style.display = 'none';
     archiveChartsGallery.style.display = 'grid';

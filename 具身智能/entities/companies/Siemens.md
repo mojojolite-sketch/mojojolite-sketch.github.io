@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 核心定位与说明：母体公司规范主体
 - 关联账号与官方入口：
-  - Official Website（Siemens）：[机构／作者主页](https://www.siemens.com/) · 登记对象 `digest-publisher-350bf020b3671ac159d15bdb`
+  - Official Website（Siemens）：[机构／作者主页](https://www.siemens.com/) · 登记对象 `digest-publisher-350bf020b3671ac159d15bdb` — 母体公司规范主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -19,6 +19,7 @@
 - ← [Dassault Systèmes](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Dassault%20Syst%C3%A8mes.md) · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
 - ← UC Berkeley · 合作 / 联合研发 · VABAR · joint\_research（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Xometry.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-01..至今]（rule_verified/verified）
+- → [PhysicsX](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/PhysicsX.md) · 投资 / 领投 [2025-06-01..至今]（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Xometry.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
 - ← [Eugen Solowjow](../people/Eugen%20Solowjow.md) · 任职 / 隶属 · Researcher / VABAR Co-author（rule_verified/verified）
 

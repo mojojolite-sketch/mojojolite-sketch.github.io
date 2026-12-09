@@ -19,12 +19,12 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← U.S. Bank Trust Company, National Association · 供应 / 服务 · Convertible notes trustee（rule_verified/verified）
-- ← [Siemens AG](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Siemens.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-01..至今]（rule_verified/verified）
+- ← [Siemens AG](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Siemens.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-01..至今]（rule_verified/verified）
 - → MxD · 合作 / 联合研发 · Xometry Foundation CMMC Level 2 cybersecurity compliance grant for SMB aerospace & defense manufacturers [2026-11-03..至今]（rule_verified/verified）
 - ← Sanjeev Singh Sahni · 任职 / 隶属 · CEO & President [2025-01-01..至今]（rule_verified/verified）
 - → Thomasnet · 并购 / 接盘 · \$300M [2021-12-09..至今]（rule_verified/verified）
 - → TradeCentric · 合作 / 联合研发 · PO & Invoice Automation integrated with PunchOut across 220+ eProcurement systems (Coupa, SAP Ariba, Microsoft Dynamics) [2026-11-03..至今]（rule_verified/verified）
-- ← [Siemens AG](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Siemens.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
+- ← [Siemens AG](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Siemens.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
 - ← Laurence Zuriff · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
 - ← Randy Altschuler · 创立 · Co-Founder & Executive Chair [2013-01-01..至今]（rule_verified/verified）
 - ← James Miln · 任职 / 隶属 · CFO & Principal Accounting Officer [2024-01-01..至今]（rule_verified/verified）

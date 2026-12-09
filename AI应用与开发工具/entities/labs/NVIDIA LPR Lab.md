@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：NVIDIA LPR Lab 官方主页
+- 核心定位与说明：AI-Aided Engineering 研究组隶属 LPR Lab
 - 关联账号与官方入口：
-  - Official Website（NVIDIA LPR Lab）：[机构／作者主页](https://research.nvidia.com/labs/lpr/) · 登记对象 `digest-publisher-a5a267cde230d776653ed4a1` — NVIDIA LPR Lab 官方主页
+  - Official Website（NVIDIA LPR Lab）：[机构／作者主页](https://research.nvidia.com/labs/lpr/) · 登记对象 `digest-publisher-a5a267cde230d776653ed4a1` — AI-Aided Engineering 研究组隶属 LPR Lab
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -20,6 +20,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)
+
+2026-12-09 · 来源：NVIDIA Research AI-Aided Engineering (arXiv:2609.36806) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md) · [微信原件](../../../../raw/fa89134c15065c4220d6285fe02c35dd2a6b4df3c9c849392eae87e166a2a87b) · 固定版本 `digest-material-fa89134c15065c4220d6285fe02c35dd2a6b4df3c9c849392eae87e166a2a87b@1`
+
+> 当前基于AI代理模型在求解时，已经可以将数天的计算压缩到很短，但在几何模型输入AI模型前，还是免不了将模型转为网格、点云、体素等格式的预处理工作，耗费不少的时间，还可能对仿真结果造成影响。
+
+> 为加速这一过程，NVIDIA公布了他们近期的研究成果：CANTO架构的模型，直接读取可编辑的CAD文件，跳过格式转换过程，预测仿真结果。
+
+关联一手材料：
+
+- CANTO: CAD-Native Transformer Operators for AI-Aided Engineering (Project Page)（NVIDIA Research (AI-Aided Engineering)）· [原站](https://research.nvidia.com/labs/aie/canto/) · [本地原件](../../../../raw/146381655085265e2f93828e3e5fae36bce753b22e20c1def67936824b5e8c0c) · 版本 `digest-material-146381655085265e2f93828e3e5fae36bce753b22e20c1def67936824b5e8c0c@1`
+  > Predict aerodynamic fields directly from parametric CAD, then use gradients to improve the design. — 原文提取
 
 ### [英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)
 
@@ -51,8 +66,11 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：arXiv:2609.36806 与 NVIDIA Research CANTO 项目页尚未开源模型推理代码、预训练权重及 NURBS boundary-first untrimming 脚本，外部暂无法直接复现 Table 1 与 Table 11 耗时。 [线索](https://arxiv.org/abs/2609.36806)（关联：[《NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）
+- `pending_verification`：CANTO 仅在汽车与飞机外气动定常 CFD 基准完成评测，尚未在三维结构力学、流固耦合及无参数树旧工业装配体上验证去裁剪与梯度逆向设计的工程可用性。 [线索](https://research.nvidia.com/labs/aie/canto/)（关联：[《NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）
 - `not_disclosed`：arXiv:2611.09891v1 与 Project Moonshot: LFI 主页均未开源 CPU-ARC 运行时框架、Builder 提示词模板、微调后的 Llama 3.2 1B 权重或合成微调数据集，外部暂无法一键复现 Table 2 指标。 [线索](https://arxiv.org/abs/2611.09891)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
 - `not_disclosed`：论文全文未披露实际端到端推理延迟（如复杂科学题在本地 CPU 运行 EmbeddingGemma 300M 与 Llama 3.2 1B 消耗 1.8 万输入 Token 的实测耗时），亦未在低于 1,000 美元、40 瓦端侧硬件上实测能耗与吞吐，Table 2 成本按 2026 年 3 月云端 API 零售价估算。 [线索](https://arxiv.org/html/2611.09891v1)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
 - `pending_verification`：论文鲁棒性测试仅覆盖 8 项数学与科学问答基准中缓存已答对的样本子集，且扰动生成与结果裁判全部由 Claude Opus 4.5 担任，尚未在真实多轮企业 Agent 工具调用生产负载上做跨模型或人工盲测验证。 [线索](https://arxiv.org/html/2611.09891v1)（关联：[《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)）
 
+- [《NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)：已穿透 NVIDIA Research CANTO 官方项目页与 arXiv:2609.36806 全文（HTML 25 页 15 表），核对四数据集相对 L2 误差表、推理显存分块与 NURBS 去裁剪端到端管线耗时权衡，显式标注与同批 PhysicsX/Siemens 导读及库内 BeyondMath/OpenAI 导读的交叉引用；微信触发稿退居 trigger\_source。
 - [《英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)：已穿透核查上游一手论文 arXiv:2611.09891v1（HTML 全文）及 NVIDIA LPR Lab Project Moonshot: Local Frontier Intelligence 官方项目页，逐表对照 Table 2、Appendix C 逐角色 Token 账单与 Appendix D 1B 模型微调配方，微信公号稿降格为 trigger\_source；未开源代码、未披露端到端延迟与端侧功耗实测登记为规范缺口。

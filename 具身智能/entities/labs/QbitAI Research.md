@@ -3,9 +3,13 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：权龙 2026-11-25 受访原文出处
+- 核心定位与说明：AI 产业媒体与智库研究机构
 - 关联账号与官方入口：
-  - Official Site（QbitAI Research）：[机构／作者主页](https://www.qbitai.com/) · 登记对象 `digest-publisher-bf6d5652fef9bd67d097162b` — 权龙 2026-11-25 受访原文出处
+  - Official Site（QbitAI Research）：[机构／作者主页](https://www.qbitai.com/) · 登记对象 `digest-publisher-bf6d5652fef9bd67d097162b` — AI 产业媒体与智库研究机构
+
+<!-- curated-profile:begin -->
+QbitAI Research（量子位 / 量子位智库）为中国本土专注于人工智能与前沿科技报道的产业媒体与智库平台，主办年度旗舰会议 MEET 智能未来大会并连续发布年度人工智能榜单与十大趋势报告，覆盖大模型、AI 芯片、云计算、具身智能及智能体应用赛道的企业、产品、解决方案与创业人物追踪。
+<!-- curated-profile:end -->
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

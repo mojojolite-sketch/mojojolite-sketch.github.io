@@ -33,6 +33,13 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 > 口径与利益披露：Momenta 招股章程属于 IPO 募资法定披露文件，具有向二级市场论证软件 Tier-1 规模效应、R6 强化学习迭代壁垒与盈利路径的商业激励，其中模型安全倍率提升（如 8 倍、4 倍、2.5 倍）均为公司内部测试数据；Astranomy 为 NVIDIA 旗下实验室发表的实证研究，其自研世界动作模型 Cosmos3-Nano-Policy 作为被评估与编排基线之一，且全部实验均在推理暂停的仿真环境中完成。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · RoboLab scene for ReorientJug](assets/auto_web_6b9138cf_fig1.webp)
+![原站图表 · RoboLab scene for Stack3RubiksCube](assets/auto_web_6b9138cf_fig2.webp)
+![原站图表 · RoboLab scene for TakeSpatulaOffShelf](assets/auto_web_6b9138cf_fig3.webp)
+![原站图表 · RoboLab scene for FoodPackingByColor](assets/auto_web_6b9138cf_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. Momenta 量产工程底座与商业飞轮（招股章程）
@@ -83,7 +90,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
   材料版本 `digest-material-f66dff96b9e2be19e09f014b2b4784a1f30209eeb6b26a6f7a1d593cd7151a1f@2`；获取方式 `http_pdf`。
   > \* The vehicle displayed is merely an illustration, instead of a real-world vehicle or a product of our Company. Our Company is principally engaged in providing OEMs with driving automation software solutions. — PDF p.1
   > If you are in any doubt about any of the contents in this prospectus, you should obtain independent professional advice. — PDF p.2
-- Astranomy: An empirical study of GPT-6 Astra as a native robot policy (NVIDIA SRL / CoRL 2026 LBR) · NVIDIA Seattle Robotics Lab · [原站](https://research.nvidia.com/labs/srl/projects/astranomy/) · [主体档案：NVIDIA Seattle Robotics Lab](../entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · [本地原件](../../../raw/6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1)
+- Astranomy: An empirical study of GPT-6 Astra as a native robot policy (NVIDIA SRL / CoRL 2026 LBR) · NVIDIA Seattle Robotics Lab · [原站](https://research.nvidia.com/labs/srl/projects/astranomy/) · [主体档案：OpenAI](../entities/companies/OpenAI.md) / [主体档案：NVIDIA Seattle Robotics Lab](../entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · [本地原件](../../../raw/6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1)
   材料版本 `digest-material-6bb218204f03bfb47814c399be514b25959a01eebba4ccb869945cc397854ab1@1`；获取方式 `web_fetch_full_text`。
   > Overview 1. Introduction 2. Study Design 2.1. Policy Configurations 2.2. Inference-time ablations 3. Results 3.1. What information and action choices affect Astra's behavior? 3.1.1. — 原文提取
   > Key takeaways A general-purpose model has the capability of operating as a native robot policy for general-purpose pick-and-place. — 原文提取
