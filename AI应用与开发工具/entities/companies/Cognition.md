@@ -29,7 +29,7 @@
 - ← [Factory](../companies/Factory.md) · 竞争 / 对标（rule_verified/verified）
 - ← [Applied Compute](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Applied%20Compute.md) · 合作 / 联合研发（rule_verified/verified）
 - ← [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 合作 / 联合研发（rule_verified/verified）
-- ← Moonshot AI · 供应 / 服务（rule_verified/verified）
+- ← [Moonshot AI](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Moonshot%20AI.md) · 供应 / 服务（rule_verified/verified）
 - ← [Modal](../companies/Modal.md) · 合作 / 联合研发（rule_verified/verified）
 - ← Scott Wu · 任职 / 隶属（decision1_verified/verified）
 - ← [CoreWeave](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/CoreWeave.md) · 供应 / 服务（rule_verified/verified）

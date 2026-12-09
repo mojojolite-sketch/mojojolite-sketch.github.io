@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 47 | 40 | 33 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 60 | 65 | 39 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 62 | 66 | 40 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 13 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 40 | 25 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -48,6 +48,7 @@
 | Noah Shinn | [X](https://x.com/noahrshinn) | [查看档案](people/Noah%20Shinn.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [查看档案](companies/Nothing.md) |
 | Olivia Moore | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) | [查看档案](people/Olivia%20Moore.md) |
+| OpenRouter | [website](https://openrouter.ai/) | [查看档案](companies/OpenRouter.md) |
 | Palo Alto Networks | [Investor Relations](https://investors.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Pangram Labs | [Official Website](https://www.pangram.com/) | [查看档案](companies/Pangram%20Labs.md) |
@@ -161,12 +162,14 @@
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
+| Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
 | Nature | [Nature](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Springer Nature 旗下国际科学期刊主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 1 | — | [查看档案](companies/Navan.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
 | OpenAI | [website](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | OpenAI 官方网站 | [查看档案](companies/OpenAI.md) |
+| OpenRouter | [website](https://openrouter.ai/) | [State of AI 2026](https://openrouter.ai/state-of-ai/2026) | 1 | 1 | 3 | Multi-model LLM gateway and token marketplace; publisher of State of A… | [查看档案](companies/OpenRouter.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Pangram Labs | [Official Website](https://www.pangram.com/) | [Technical Report on the Pangram AI-Generated …](https://arxiv.org/abs/2402.14873) | 1 | 1 | 8 | — | [查看档案](companies/Pangram%20Labs.md) |
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm Official 6G Trajectory, 3GPP Release…](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa) | 1 | 1 | 2 | Qualcomm 官方网站与新闻中心 | [查看档案](companies/Qualcomm.md) |

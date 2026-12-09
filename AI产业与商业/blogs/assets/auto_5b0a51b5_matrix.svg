@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 507" width="960" height="507" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="507" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI产业与商业</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">开源权重阵营 vs 闭源前沿阵营 vs 关键结构变化与代表模型</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">开源与闭源：78% 流量 vs 75% 支出的量价错配</text>
+  <rect x="34.0" y="96" width="285.3" height="349" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">开源权重阵营（Open-weight）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">平台 Token 份额</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">2025-12-01 占 31% → 2026-11-09 达 73% →</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">11-23 达 78%</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">平台支出份额</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">3 月前维持约 10%，7 月两周内从 15% 翻倍至</text>
+  <text x="50.0" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">29%</text>
+  <line x1="50.0" y1="269" x2="303.3" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">编程用例（Tokens）</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">DeepSeek 全年从 3% 升至 36%（11-09 峰值</text>
+  <text x="50.0" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">38%），9 月下旬起领跑</text>
+  <line x1="50.0" y1="337" x2="303.3" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">编程用例（Spend）</text>
+  <text x="50.0" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">11-09 当周 Moonshot AI（13%）+ Z.ai（12%）+</text>
+  <text x="50.0" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">DeepSeek（9%）合计 34%（2025-12 为 4%）</text>
+  <rect x="337.3" y="96" width="285.3" height="349" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">闭源前沿阵营（Closed-weight）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">平台 Token 份额</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">11 月下旬降至 22%（Stealth 模型另计）</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">平台支出份额</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">仍拿走每美元支出的近四分之三（约 75%）</text>
+  <line x1="353.3" y1="237" x2="606.7" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">编程用例（Tokens）</text>
+  <text x="353.3" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">全年 14 个模型轮流周冠（Grok Code Fast 1 前</text>
+  <text x="353.3" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">九周起步 42%）</text>
+  <line x1="353.3" y1="305" x2="606.7" y2="305" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="319.0" fill="#5A554C" font-size="11.2" font-weight="400">编程用例（Spend）</text>
+  <text x="353.3" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">Anthropic 52 周内 44 周第一（1 月 Opus 4.5</text>
+  <text x="353.3" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">占 74% → 11-09 降至 39%）</text>
+  <rect x="640.7" y="96" width="285.3" height="349" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">关键结构变化与代表模型</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">平台 Token 份额</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">2 月 Kimi K2.5 与 MiniMax M2.5 首破 50%，3</text>
+  <text x="656.7" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">月因小米 MiMo-V2-Pro 与阿里 Qwen3.6 Plus</text>
+  <text x="656.7" y="195.0" fill="#2E322F" font-size="11.8" font-weight="400">闭源版回调至 31%，4 月末永久反超</text>
+  <line x1="656.7" y1="217" x2="910.0" y2="217" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="231.0" fill="#5A554C" font-size="11.2" font-weight="400">平台支出份额</text>
+  <text x="656.7" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">闭源支出 1 月至 11 月中仍增长超 6 倍（开源支</text>
+  <text x="656.7" y="263.0" fill="#2E322F" font-size="11.8" font-weight="400">出同期增 26 倍），闭源绝对盘子继续扩大</text>
+  <line x1="656.7" y1="285" x2="910.0" y2="285" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="299.0" fill="#5A554C" font-size="11.2" font-weight="400">编程用例（Tokens）</text>
+  <text x="656.7" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">小米 MiMo-V2.5 连霸 11 周（峰值 44%），腾讯</text>
+  <text x="656.7" y="331.0" fill="#2E322F" font-size="11.8" font-weight="400">Hy4 Flash 11-16 当周达 42%</text>
+  <line x1="656.7" y1="353" x2="910.0" y2="353" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="367.0" fill="#5A554C" font-size="11.2" font-weight="400">编程用例（Spend）</text>
+  <text x="656.7" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">仅 4 个非 Claude 模型夺过周冠（GPT-5.2、</text>
+  <text x="656.7" y="399.0" fill="#2E322F" font-size="11.8" font-weight="400">GLM 5.2、GPT-6 Astra、Gemini 4 Neon 11-23</text>
+  <text x="656.7" y="415.0" fill="#2E322F" font-size="11.8" font-weight="400">占 17%）</text>
+  <text x="34.0" y="471.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 信息量巨大，OpenRouter年度报告 原文表格自动编译</text>
+</svg>

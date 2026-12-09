@@ -1,0 +1,42 @@
+# Moonshot AI
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：🏢 公司与产业主体 (Companies)
+- 核心定位与说明：—
+- 关联账号与官方入口：—
+
+<!-- curated-profile:begin -->
+## 背景与核心定位
+- 公司概况：月之暗面（Moonshot AI）由前 CMU 博士杨植麟（Transformer-XL 与 XLNet 论文合著者）联合创立并任 CEO，主打长上下文对话应用 Kimi 及 Kimi 系列基础模型。
+- 模型迭代与开源策略：2026 年相继发布 Kimi K2.5、2.8 万亿参数开源权重旗舰模型 Kimi K3（7 月 16 日）及 Kimi K3.1 Pro，推动自身从单一性价比路线向高单价开源性能档位上探。
+- 商业与流量特征：据 OpenRouter《State of AI 2026》统计，Moonshot AI 72% 的分类 Token 集中在软件工程场景且 1 月即突破 50% Agentic 占比；Kimi K3 以仅 4% 的开源 Token 份额贡献了 21% 的开源总支出（10 月混合有效均价 \$0.66/百万 tokens，高于 GPT-6.1 Sol 的 \$0.53），在 11 月 9 日当周拿下平台编程支出的 13%。
+<!-- curated-profile:end -->
+
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [信息量巨大，OpenRouter年度报告](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)
+
+2026-12-09 · 来源：OpenRouter · State of AI 2026 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md) · [微信原件](../../../../raw/5b0a51b5e2a12e28eaeed7c3c4f529d057da234a2a2e3b2788f36b0ef70c2fcc) · 固定版本 `digest-material-5b0a51b5e2a12e28eaeed7c3c4f529d057da234a2a2e3b2788f36b0ef70c2fcc@1`
+
+> 一、年度数字：25 倍 tokens，9 倍支出 • 总tokens 从 127 万亿增至 3.13 千万亿（25 倍），一年支出增长 9 倍 • 2026 年 11 月最后一个完整周，平台处理 250 万亿 tokens；自 9 月 28 日以来，每个完整周的 tokens 都超过 2024 年 12 月–2025 年 11 月整整一年的量。
+
+> 二、Agents 的崛起 • Agent 已超越人类成为主要 token 消费者：2025 年 12 月 agentic keys 约占 tokens 和支出的五分之一；到 11 月，agentic keys 发送了 79% 的 tokens（12 月为 19%）、54% 的支出，但只占总请求生成数的 21%。
+
+
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：OpenRouter《State of AI 2026》全篇披露比例、增速倍数（25x tokens、9x spend）与加权单价，但未公布平台绝对美元计费总额、抽成/毛利率及各模型实验室在平台上的绝对美元收入。（关联：[《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
+- `not_disclosed`：方法论明确限定统计仅覆盖 OpenRouter 路由流量，且 Part III 付费口径排除免费模型、自带密钥（BYOK）、转售商、内部/封禁账户及 Stealth 匿名测试模型，未涵盖 ChatGPT/Claude 官方直连订阅与企业私有协议盘子。（关联：[《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
+- `unavailable`：报告官网未提供可离线下载的完整 PDF 文档或全量底层 CSV 明细表，Part VIII 中 Fig. VIII.1 与 Fig. VIII.2 仅在交互端及结构化 state-of-ai-2026.json 中暴露完整字段。（关联：[《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
+
+- [《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)：已穿透至 OpenRouter 官方报告原站（https://openrouter.ai/state-of-ai/2026）及 JSON-LD 声明的官方 Markdown 原文（state-of-ai-2026.md）与结构化数据（state-of-ai-2026.json），并交叉核对 OpenRouter 2025 版 100T 报告、Series B 与 Stripe 收购公告及工作台已有 Anthropic S-1/A、Charts of the Week 档案；原微信触发链接已退居 trigger\_source，绝对美元营收规模与 BYOK/直连端数据等未披露口径已显式登记缺口。
