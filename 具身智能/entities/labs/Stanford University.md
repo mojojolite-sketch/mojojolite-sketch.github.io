@@ -34,7 +34,7 @@
 - ← Jack Clark · 任职 / 隶属 · AI Index Co-Chair（rule_verified/verified）
 - ← [Zhanyi Sun](../people/Zhanyi%20Sun.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）
 - ← [Ruoqu Chen](../people/Ruoqu%20Chen.md) · 任职 / 隶属 · Research Intern (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
-- ← Tony Z. Zhao · 任职 / 隶属 · Ph.D. student (IRIS Lab)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Tony Z. Zhao](../people/Tony%20Z.%20Zhao.md) · 任职 / 隶属 · Ph.D. student (IRIS Lab)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Andrew Huberman](../../../Longevity/entities/people/Andrew%20Huberman.md) · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）
 - → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 合作 / 联合研发 · Beyond Validation Loss (arXiv:2611.01565) · joint\_research（rule_verified/verified）
 - ← [Ruohan Gao](../people/Ruohan%20Gao.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
