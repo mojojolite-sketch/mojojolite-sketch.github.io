@@ -70,7 +70,7 @@ topic_confidence: 0.9689
 
 一手材料：
 
-- Lycopene is more bioavailable from tomato paste than from fresh tomatoes (Gärtner et al., AJCN 1997) · The American Journal of Clinical Nutrition · [原站](https://pubmed.ncbi.nlm.nih.gov/9209178/) · [主体档案：The American Journal of Clinical Nutrition](../entities/companies/The%20American%20Journal%20of%20Clinical%20Nutrition.md) / [主体档案：The American Journal of Clinical Nutrition](../entities/labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) · [本地原件](../../../raw/a1e0fc8bf8e84b2962ea15bb5e88d439757e0aec54d46a92099f1496f4839fe7)
+- Lycopene is more bioavailable from tomato paste than from fresh tomatoes (Gärtner et al., AJCN 1997) · The American Journal of Clinical Nutrition · [原站](https://pubmed.ncbi.nlm.nih.gov/9209178/) · [主体档案：The American Journal of Clinical Nutrition](../entities/labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) · [本地原件](../../../raw/a1e0fc8bf8e84b2962ea15bb5e88d439757e0aec54d46a92099f1496f4839fe7)
   材料版本 `digest-material-a1e0fc8bf8e84b2962ea15bb5e88d439757e0aec54d46a92099f1496f4839fe7@1`；获取方式 `http_full_text`。
   > Title: Lycopene is more bioavailable from tomato paste than from fresh tomatoes. — 原文提取
   > Lycopene bioavailability from a single dose of fresh tomatoes or tomato paste (23 mg lycopene) ingested together with 15 g corn oil was compared by analyzing carotenoid concentrations in the chylomicron fraction. — 原文提取

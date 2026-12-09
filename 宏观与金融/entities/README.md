@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 12 | 6 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 38 | 43 | 26 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 37 | 42 | 26 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 18 | 25 | 11 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 26 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -41,7 +41,6 @@
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | Vulcan Materials Company | [Official Website / Investor Relations](https://www.vulcanmaterials.com/) | [查看档案](companies/Vulcan%20Materials%20Company.md) |
 | 全国保証株式会社 | [Company Official Site](https://www.zenkoku.co.jp/) | [查看档案](companies/%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE.md) |
-| 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [查看档案](companies/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
 | 宏观边际 MacroMargin | [website](https://ocmacro.com/) | [查看档案](companies/%E5%AE%8F%E8%A7%82%E8%BE%B9%E9%99%85%20MacroMargin.md) |
 | 株式会社高知銀行 (8416.T) | [Company IR Website](https://www.kochi-bank.co.jp/) | [查看档案](companies/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AB%98%E7%9F%A5%E9%8A%80%E8%A1%8C%20%288416.T%29.md) |
 | 近畿産業信用組合 | [official\_site](https://www.kinsan.co.jp/) | [查看档案](companies/%E8%BF%91%E7%95%BF%E7%94%A3%E6%A5%AD%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88.md) |
@@ -106,7 +105,6 @@
 | Xometry | [Official Website](https://www.xometry.com/)、[Company IR](https://investors.xometry.com/) | [Xometry, Inc. Form 10-Q for Q3 2026 (Period E…](https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm) +1 | 2 | 2 | 4 | Xometry 官网主体入口 Xometry 官方 IR 门户（SEC EDGAR 仅作采集管道不单独建实体） | [查看档案](companies/Xometry.md) |
 | Yahoo | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Yahoo.md) |
 | 全国保証株式会社 | [Company Official Site](https://www.zenkoku.co.jp/) | [全国保証株式会社 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）](https://www.zenkoku.co.jp/ir/library/tanshin.html) +1 | 1 | 2 | 2 | 日本独立系住房贷款信用担保龙头，截至 2026-09 担保债务余额约 21.5 万亿–21.6 万亿日元 | [查看档案](companies/%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE.md) |
-| 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](companies/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
 | 宏观边际 MacroMargin | [website](https://ocmacro.com/) | [美联储鹰鸽指数公开 JSON 数据接口 (macromargin.fed-hawk-dov…](https://ocmacro.com/data/fed-hawk-dove.json) +2 | 1 | 3 | 3 | 与 JSON 接口同步更新的公开表格导出源 | [查看档案](companies/%E5%AE%8F%E8%A7%82%E8%BE%B9%E9%99%85%20MacroMargin.md) |
 | 株式会社高知銀行 (8416.T) | [Company IR Website](https://www.kochi-bank.co.jp/) | [高知銀行 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）及決算概要（I…](https://www.kochi-bank.co.jp/ir/kessan.html) | 1 | 1 | 2 | 日本高知县地方银行（第二地方银行协会成员），证券代码 8416。 | [查看档案](companies/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AB%98%E7%9F%A5%E9%8A%80%E8%A1%8C%20%288416.T%29.md) |
 | 美联储公开市场委员会 (FOMC) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E7%BE%8E%E8%81%94%E5%82%A8%E5%85%AC%E5%BC%80%E5%B8%82%E5%9C%BA%E5%A7%94%E5%91%98%E4%BC%9A%20%28FOMC%29.md) |
@@ -150,6 +148,7 @@
 | The Diary Of A CEO | [YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Financial Crash Expert: Biggest Money Mistake…](https://www.youtube.com/watch?v=GegpGb8a6Pw) +1 | 1 | 2 | 1 | The Diary Of A CEO 官方 YouTube 频道 | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | 2003-01-03 首发《The Luck Factor》出版日专访 | [查看档案](labs/The%20Guardian.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
+| 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](labs/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
 | 日本銀行 (Bank of Japan) | [Central Bank Official Site](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +2 | 1 | 3 | 2 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 

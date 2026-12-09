@@ -1,0 +1,41 @@
+# International Journal of Food Science (Wiley Hindawi)
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
+- 核心定位与说明：食品科学开放获取期刊主页
+- 关联账号与官方入口：
+  - Publisher（International Journal of Food Science (Wiley Hindawi)）：[机构／作者主页](https://onlinelibrary.wiley.com/journal/20905297) · 登记对象 `digest-publisher-95fa127c130498742149090c` — 食品科学开放获取期刊主页
+
+<!-- curated-profile:begin -->
+International Journal of Food Science 是 Wiley 旗下开放获取食品科学同行评审期刊，发表薯类淀粉加工、抗性淀粉改性、花青素保留率与人体餐后血糖应答实测研究。该刊 2022 年发表的紫薯制品血糖生成指数测定（PMC9033360）直接实测了带皮水煮紫薯（花青素 95.64 mg/100 g、碳水 34.48 g/100 g）在健康成人中的 GI（83.75），界定了儿童及成人用紫薯替代主食的代谢边界。
+<!-- curated-profile:end -->
+
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md)
+
+2026-12-09 · 来源：Foods (Zhao 2024; 2024b) · Heliyon (2019) · Metabolites (Nabot 2024) · Nutrients (Ockermann 2021) · USDA FDC · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md) · [微信原件](../../../../raw/e5ada1eca1db2ca2d9c3165b4fe84d5957e3d800a2c9d0ba3a8dd689e178229f) · 固定版本 `digest-material-e5ada1eca1db2ca2d9c3165b4fe84d5957e3d800a2c9d0ba3a8dd689e178229f@1`
+
+> 紫薯里的花青素，以矢车菊素和芍药花素型为主，不同品种的含量和比例会有所不同，但都有着天然抗氧化特性\[1\]。
+
+> 紫薯中的花青素主要是酰化糖苷结构，读着绕口，简单说就是，紫薯与许多其它食物里的花青素相比，更「皮实」，耐热性和颜色稳定性相对更好，也更耐蒸、煮等热加工。
+
+关联一手材料：
+
+- Chemical Components, Antioxidant Activity, and Glycemic Response Values of Purple Sweet Potato Products (Int J Food Sci, 2022; PMC9033360)（International Journal of Food Science (Wiley Hindawi)）· [原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC9033360/) · [本地原件](../../../../raw/06cb1143729401c6db02fafc441e05579ccd7738f8a2d5373366a2722778a794) · 版本 `digest-material-06cb1143729401c6db02fafc441e05579ccd7738f8a2d5373366a2722778a794@1`
+  > = ABSTRACT = Purple sweet potato is a source of starch with high potential to be developed as a functional food. It can be boiled and consumed as a snack or processed into intermediate goods such as flour. — 原文提取
+
+
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：中文核心期刊论文：马孟佳等 (2024)《4种不同来源花青素的稳定性及抗氧化性比较》（食品研究与开发 45(4):31-39）、孔霜霜等 (2016)《不同熟化方式对紫薯品质的影响》（食品研究与开发 37(6):34-38）、周翠等 (2018) 及张毅等 (2017) 属国内数据库订阅全文且未在开放获取库收录，未能直接读取原始实验料液比与完整提取计算公式。 [线索](https://doi.org/10.12161/j.issn.1005-6521.2024.04.005)（关联：[《花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排》](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md)）
+- `unavailable`：文献 Teow CC et al. (2007, Food Chemistry 103(3):829-838)、Truong VD et al. (2010, J Agric Food Chem 58(1):404-410, PMID: 20017481)、Steed LE & Truong VD (2008, J Food Sci 73(5):S215-21, PMID: 18577013) 及专著《中国食物成分表标准版第6版》《中国居民膳食指南（2022）》全文受出版付费墙或纸质版权限制，仅通过 PubMed 摘要及后续开放获取综述交叉核对关键量值。 [线索](https://pubmed.ncbi.nlm.nih.gov/20017481/)（关联：[《花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排》](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md)）
+- `not_disclosed`：健康儿童人群直接食用紫薯的随机对照临床试验（RCT）及儿童体内酰化花青素药代动力学、视力/认知定量效应量在现有同行评审文献中完全未见披露；现有儿童数据仅涉及高剂量野生蓝莓（n=15）或叶黄素+玉米黄质+花青素复方补剂。 [线索](https://pmc.ncbi.nlm.nih.gov/articles/PMC8572198/)（关联：[《花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排》](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md)）
+- `not_disclosed`：USDA FoodData Central Foundation Foods 目前仅收录橙肉甘薯（FDC 2346404）标准全谱数据，缺乏针对中国市售不同紫薯品种（深紫 vs 浅紫花纹）的统一鲜重草酸与血糖生成指数（GI）官方分品种对照表。 [线索](https://fdc.nal.usda.gov/)（关联：[《花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排》](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md)）
+
+- [《花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排》](../../blogs/%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md)：已完成跨学科一手文献穿透（提取并核验 12 篇 PMC 开放获取同行评审论文全文 XML 及 USDA FoodData Central 实测成分数据，补充比对 PubMed PMID 16719536 / 20017481 / 18577013）；揭示提取液浓度 mg/L 与鲜重密度混淆、Nabot 2024 自身 55.7–143.4 mg/g DW 百倍量纲异常、中国紫薯品种间 20 倍浓度落差、酰化花青素人体低原型吸收与结肠菌群酚酸代谢机制，以及儿童紫薯临床试验完全缺席与煮紫薯高 GI（83.75）/ 零 β-胡萝卜素边界。

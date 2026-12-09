@@ -75,7 +75,7 @@ topic_confidence: 0.9684
   材料版本 `digest-material-0850e90955c715cfeb3c268db4173ad1c6271fcfad3e9c7e41332ae54aee4c37@1`；获取方式 `search_web_verified_summary`。
   > 采集说明：沙箱无直连外网权限，本文件为基于 search\_web 多次检索核验汇总的官方公开数据摘要（TSR 原始网页全文 HTML 暂未本地归档）。 — 原文提取
   > 1. 总件数：240件（前年同期2025年度上半期为205件，同比增长17.0%）。刷新2013年调查开始以来年度上半期历史新高，自2021年度上半期触底（26件）后连续5年同比增长。 — 原文提取
-- 全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金） · 厚生労働省 (MHLW) · [原站](https://www.mhlw.go.jp/stf/newpage_75950.html) · [主体档案：厚生労働省 (MHLW)](../entities/companies/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) · [本地原件](../../../raw/e94be045a2269977e21bf3ed1b5fe1685d29050ad1b8a66dd1c60f9b94bf6928)
+- 全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金） · 厚生労働省 (MHLW) · [原站](https://www.mhlw.go.jp/stf/newpage_75950.html) · [主体档案：厚生労働省 (MHLW)](../entities/labs/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) · [本地原件](../../../raw/e94be045a2269977e21bf3ed1b5fe1685d29050ad1b8a66dd1c60f9b94bf6928)
   材料版本 `digest-material-e94be045a2269977e21bf3ed1b5fe1685d29050ad1b8a66dd1c60f9b94bf6928@1`；获取方式 `search_web_verified_summary`。
   > 采集说明：沙箱无直连外网权限，本文件为基于 search\_web 检索核验的厚生劳动省官方发布数据摘要（47都道府县改定明细 PDF 暂未本地归档）。 — 原文提取
   > 1. 全国加重平均时薪：1,177日元（较令和7年度／2025年度的1,121日元上调56日元，涨幅约5.0%）。 — 原文提取

@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 18 | 13 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 19 | 35 | 12 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 19 | 42 | 12 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 1 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 59 | 84 | 17 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 63 | 89 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -30,12 +30,12 @@
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [查看档案](companies/Insulin%20IQ.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [查看档案](companies/JMIR%20Publications.md) |
-| MDPI | [Official Site](https://www.mdpi.com/) | [查看档案](companies/MDPI.md) |
+| MDPI | [Publisher](https://www.mdpi.com/) | [查看档案](companies/MDPI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
-| The American Journal of Clinical Nutrition | [journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [查看档案](companies/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Journal of Urology | [web](https://www.auajournals.org/journal/juro) | [查看档案](labs/The%20Journal%20of%20Urology.md) |
 | The New England Journal of Medicine | [期刊官网](https://www.nejm.org/) | [查看档案](labs/The%20New%20England%20Journal%20of%20Medicine.md) |
 | Translational Andrology and Urology | [web](https://tau.amegroups.org/) | [查看档案](labs/Translational%20Andrology%20and%20Urology.md) |
+| USDA FoodData Central | [Government Database](https://fdc.nal.usda.gov/) | [查看档案](companies/USDA%20FoodData%20Central.md) |
 | WHOOP Inc. | [Official Website](https://www.whoop.com/) | [查看档案](companies/WHOOP%20Inc..md) |
 | WHOOP Support | [Official Documentation](https://support.whoop.com/) | [查看档案](companies/WHOOP%20Support.md) |
 
@@ -81,12 +81,12 @@
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 基于 Benjamin Bikman 研究建立的商业课程与教练社区 | [查看档案](companies/Insulin%20IQ.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [Effects of aspartame-, monk fruit-, stevia- a…](https://pubmed.ncbi.nlm.nih.gov/27956737/) | 1 | 1 | 2 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | 发表 FDA 警告信剖析与大规模心理健康穿戴队列 | [查看档案](companies/JMIR%20Publications.md) |
-| MDPI | [Official Site](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +10 | 4 | 11 | 13 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
+| MDPI | [Publisher](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +18 | 5 | 19 | 17 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
 | PubMed / NCBI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/PubMed%20_%20NCBI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
 | SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD. | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/SICHUAN%20RUZHEN%20EDIBLE%20MUSHROOM%20CO.%20LTD..md) |
-| The American Journal of Clinical Nutrition | [journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +1 | 2 | 2 | 4 | Peer-reviewed nutrition journal | [查看档案](companies/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | Twitter | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Twitter.md) |
+| USDA FoodData Central | [Government Database](https://fdc.nal.usda.gov/) | [USDA FoodData Central Foundation Foods: Blueb…](https://fdc.nal.usda.gov/) | 1 | 1 | 4 | 美国农业部官方食品成分数据库 | [查看档案](companies/USDA%20FoodData%20Central.md) |
 | WHOOP Inc. | [Official Website](https://www.whoop.com/) | [Observational study protocol for an arrhythmi…](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149124/) +10 | 2 | 11 | 4 | 可穿戴设备与 Performance Science / Data Science 研究团队母体 | [查看档案](companies/WHOOP%20Inc..md) |
 | WHOOP Support | [Official Documentation](https://support.whoop.com/) | [Observational study protocol for an arrhythmi…](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149124/) +10 | 2 | 11 | 4 | Healthspan 与算法指标官方口径入口 | [查看档案](companies/WHOOP%20Support.md) |
 | Wuhan University | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Wuhan%20University.md) |
@@ -129,14 +129,18 @@
 | Cochrane Library | [学术数据库官网](https://www.cochranelibrary.com/) | [Zinc for prevention and treatment of the comm…](https://pubmed.ncbi.nlm.nih.gov/38719213/) +3 | 2 | 4 | 6 | Cochrane 循证医学系统综述平台 | [查看档案](labs/Cochrane%20Library.md) |
 | Deakin University IPAN | [deakin.edu.au](https://www.deakin.edu.au/ipan) | [Ascorbic acid supplementation improves skelet…](https://pubmed.ncbi.nlm.nih.gov/26774673/) +3 | 1 | 4 | 3 | — | [查看档案](labs/Deakin%20University%20IPAN.md) |
 | Endocrine Society | [学会期刊官网](https://academic.oup.com/jcem) | [A single night of partial sleep deprivation i…](https://pubmed.ncbi.nlm.nih.gov/20371664/) | 1 | 1 | 3 | The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口 | [查看档案](labs/Endocrine%20Society.md) |
+| European Journal of Nutrition (Springer) | [Publisher](https://link.springer.com/journal/394) | [Effects of daily consumption of wild blueberr…](https://pmc.ncbi.nlm.nih.gov/articles/PMC8572198/) | 1 | 1 | 4 | 营养学同行评审期刊主页 | [查看档案](labs/European%20Journal%20of%20Nutrition%20%28Springer%29.md) |
 | Florida State University | [University Portal](https://www.fsu.edu/) | [Early Detection of COVID-19 in Female Athlete…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333556/) | 1 | 1 | 2 | Renteria et al. 2024 独立女运动员 COVID 研究机构 | [查看档案](labs/Florida%20State%20University.md) |
 | Frontiers | [Journal Publisher](https://www.frontiersin.org/) | [Cardiac autonomic and behavioral signatures o…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793530/) | 1 | 1 | 2 | Frontiers in Digital Health 出版商 | [查看档案](labs/Frontiers.md) |
 | Frontiers in Immunology | [学术期刊](https://www.frontiersin.org/journals/immunology) | [Adaptive resilience: agarikon mycelium modula…](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1946950/full) | 1 | 1 | 2 | 发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究 | [查看档案](labs/Frontiers%20in%20Immunology.md) |
 | Frontiers in Nutrition | [Frontiers](https://www.frontiersin.org/journals/nutrition) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) +2 | 3 | 3 | 8 | Open-access peer-reviewed nutrition journal | [查看档案](labs/Frontiers%20in%20Nutrition.md) |
 | Gastroenterology | [期刊官网](https://www.gastrojournal.org/) | [Obesity Energetics: Body Weight Regulation an…](https://pubmed.ncbi.nlm.nih.gov/28193517/) | 1 | 1 | 3 | American Gastroenterological Association 旗舰期刊 | [查看档案](labs/Gastroenterology.md) |
 | Harvard Medical School | [Official Site](https://hms.harvard.edu/) | [Marine n-3 Fatty Acids and Prevention of Card…](https://pubmed.ncbi.nlm.nih.gov/30415637/) +1 | 2 | 2 | 7 | Harvard Medical School 官方主页 | [查看档案](labs/Harvard%20Medical%20School.md) |
+| Heliyon (Elsevier) | [Publisher](https://www.sciencedirect.com/journal/heliyon) | [Effect of domestic cooking methods on the ant…](https://pmc.ncbi.nlm.nih.gov/articles/PMC6475894/) | 1 | 1 | 4 | 同行评审开放获取期刊主页 | [查看档案](labs/Heliyon%20%28Elsevier%29.md) |
+| International Journal of Food Science (Wiley Hindawi) | [Publisher](https://onlinelibrary.wiley.com/journal/20905297) | [Chemical Components, Antioxidant Activity, an…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9033360/) | 1 | 1 | 4 | 食品科学开放获取期刊主页 | [查看档案](labs/International%20Journal%20of%20Food%20Science%20%28Wiley%20Hindawi%29.md) |
 | International Society of Sports Nutrition (ISSN) | [Official Site](https://www.sportsnutritionsociety.org/) | [International society of sports nutrition pos…](https://pubmed.ncbi.nlm.nih.gov/28919842/) | 1 | 1 | 2 | JISSN 官方立场声明发布机构（PMID 28919842） | [查看档案](labs/International%20Society%20of%20Sports%20Nutrition%20%28ISSN%29.md) |
 | Japanese Urological Association | [web](https://www.urol.or.jp/) | [Study on nocturnal penile tumescence (NPT) in…](https://pubmed.ncbi.nlm.nih.gov/7990298/) | 1 | 1 | 3 | 发表 Horita & Kumamoto (1994) 189 人健康男性 NPT 年龄曲线研究 | [查看档案](labs/Japanese%20Urological%20Association.md) |
+| Journal of Clinical Biochemistry and Nutrition | [Publisher](https://www.jstage.jst.go.jp/browse/jcbn) | [The effects of lutein, zeaxanthin and anthocy…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13412534/) | 1 | 1 | 4 | 临床生化学与营养学同行评审期刊 | [查看档案](labs/Journal%20of%20Clinical%20Biochemistry%20and%20Nutrition.md) |
 | Journal of the Academy of Nutrition and Dietetics | [Academic Journal](https://www.jandonline.org/) | [Effect of dietary linoleic acid on markers of…](https://pubmed.ncbi.nlm.nih.gov/22889633/) | 1 | 1 | 2 | — | [查看档案](labs/Journal%20of%20the%20Academy%20of%20Nutrition%20and%20Dietetics.md) |
 | Journal of the American College of Cardiology (JACC) | [期刊官网](https://www.jacc.org/) | [Erectile dysfunction and risk of cardiovascul…](https://pubmed.ncbi.nlm.nih.gov/21920268/) +1 | 2 | 2 | 6 | American College of Cardiology 旗舰期刊 | [查看档案](labs/Journal%20of%20the%20American%20College%20of%20Cardiology%20%28JACC%29.md) |
 | Lund University | [Research Portal](https://portal.research.lu.se/) | [Sedentary behavior, physical activity, and ca…](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) | 1 | 1 | 2 | Scania Targeted Health Dialogues 研究主力机构仓储 | [查看档案](labs/Lund%20University.md) |
@@ -147,7 +151,7 @@
 | PLOS Medicine | [PLOS Medicine](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | PLOS 医学旗舰开放获取期刊，发表 Luo et al. (2026) UK Biobank 腕部加速度计睡眠分期研究 | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 3 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
 | Queen Mary University of London | [qmul.ac.uk](https://www.qmul.ac.uk/) | [Vitamin D supplementation to prevent acute re…](https://pubmed.ncbi.nlm.nih.gov/39993397/) +1 | 1 | 2 | 3 | BMJ 2017 个体数据汇总主导机构 | [查看档案](labs/Queen%20Mary%20University%20of%20London.md) |
-| The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/) | [Lycopene is more bioavailable from tomato pas…](https://pubmed.ncbi.nlm.nih.gov/9209178/) +3 | 2 | 4 | 6 | 美国营养学会官方临床营养学期刊 | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
+| The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +4 | 3 | 5 | 8 | 美国营养学会官方临床营养学期刊 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Diary Of A CEO | [podcast\_rss](https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn)、[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644)、[YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) +1 | 1 | 2 | 3 | Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CE… | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Journal of Clinical Investigation | [期刊官网](https://www.jci.org/) | [Elevated insulin receptor content in human br…](https://pubmed.ncbi.nlm.nih.gov/2243127/) | 1 | 1 | 3 | American Society for Clinical Investigation 旗下期刊 | [查看档案](labs/The%20Journal%20of%20Clinical%20Investigation.md) |
 | The Journal of Sexual Medicine | [web](https://academic.oup.com/jsm) | [Erectile Dysfunction Predicts Cardiovascular …](https://pubmed.ncbi.nlm.nih.gov/31104857/) +1 | 1 | 2 | 3 | 发表 Loprinzi & Nooe 2015 NHANES 死亡率研究 | [查看档案](labs/The%20Journal%20of%20Sexual%20Medicine.md) |
