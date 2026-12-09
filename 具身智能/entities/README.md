@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 241 | 148 | 110 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 166 | 285 | 132 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 243 | 148 | 111 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 171 | 289 | 133 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 15 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 95 | 132 | 88 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 89 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -45,6 +45,7 @@
 | Felicis | [website](https://www.felicis.com/) | [查看档案](funds/Felicis.md) |
 | Foxglove | [Official Site](https://foxglove.dev/) | [查看档案](companies/Foxglove.md) |
 | Generalist AI | [X](https://x.com/GeneralistAI) | [查看档案](companies/Generalist%20AI.md) |
+| GITEX GLOBAL | [official\_website](https://www.gitex.com/) | [查看档案](labs/GITEX%20GLOBAL.md) |
 | Google | [website](https://developers.googleblog.com/) | [查看档案](companies/Google.md) |
 | Govind Velamoor | [arXiv](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) | [查看档案](people/Govind%20Velamoor.md) |
 | Haixu Wu（吴海旭） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) | [查看档案](people/Haixu%20Wu%EF%BC%88%E5%90%B4%E6%B5%B7%E6%97%AD%EF%BC%89.md) |
@@ -54,6 +55,8 @@
 | Huabin Peng | [arXiv](https://arxiv.org/search/?searchtype=author&query=Peng%2C+Huabin) | [查看档案](people/Huabin%20Peng.md) |
 | huggingface | [GitHub](https://github.com/huggingface) | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [查看档案](companies/HumanoidMegaHub.md) |
+| Hyperhands (中科慧思) | [GitHub](https://github.com/Hyperhands) | [查看档案](companies/Hyperhands%20%28%E4%B8%AD%E7%A7%91%E6%85%A7%E6%80%9D%29.md) |
+| Hyperhands (中科慧思) | [YouTube](https://www.youtube.com/channel/UCNbFioKyGJeCi7PHju_Kyrg) | [查看档案](companies/Hyperhands%20%28%E4%B8%AD%E7%A7%91%E6%85%A7%E6%80%9D%29.md) |
 | Jacky Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Jacky) | [查看档案](people/Jacky%20Li.md) |
 | Jade Choghari | [arXiv](https://arxiv.org/search/?searchtype=author&query=Choghari%2C+Jade) | [查看档案](people/Jade%20Choghari.md) |
 | Jeannette Bohg | [arXiv](https://arxiv.org/search/?searchtype=author&query=Bohg%2C+J) | [查看档案](people/Jeannette%20Bohg.md) |
@@ -382,6 +385,7 @@
 | 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
+| 张正涛 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%BC%A0%E6%AD%A3%E6%B6%9B.md) |
 | 朱军 (Jun Zhu) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E6%9C%B1%E5%86%9B%20%28Jun%20Zhu%29.md) |
 | 李飞飞 (Fei-Fei Li) | [个人学术主页](https://profiles.stanford.edu/fei-fei-li)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) +2 | 3 | 3 | 12 | 复用库内已有李飞飞主体 | [查看档案](people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) |
 | 王兴兴 | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/%E7%8E%8B%E5%85%B4%E5%85%B4.md) |
@@ -393,6 +397,7 @@
 | 苏姿丰 (Lisa Su) | [X](https://x.com/LisaSu) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收… | [查看档案](people/%E8%8B%8F%E5%A7%BF%E4%B8%B0%20%28Lisa%20Su%29.md) |
 | 苏昊（Hao Su） | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E8%8B%8F%E6%98%8A%EF%BC%88Hao%20Su%EF%BC%89.md) |
 | 范廷翔 (Tingxiang Fan) | [arXiv](https://arxiv.org/search/?query=Tingxiang+Fan&searchtype=author) | [LightNav-0: Eliciting VLM Spatial Intelligenc…](https://arxiv.org/abs/2608.30935) | 1 | 1 | 2 | arXiv 论文作者检索 | [查看档案](people/%E8%8C%83%E5%BB%B7%E7%BF%94%20%28Tingxiang%20Fan%29.md) |
+| 詹亮飞 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E8%A9%B9%E4%BA%AE%E9%A3%9E.md) |
 | 谭恒楷 (Hengkai Tan) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E8%B0%AD%E6%81%92%E6%A5%B7%20%28Hengkai%20Tan%29.md) |
 | 高阳 | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/%E9%AB%98%E9%98%B3.md) |
 | 鲍凡 (Fan Bao) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E9%B2%8D%E5%87%A1%20%28Fan%20Bao%29.md) |
@@ -448,6 +453,7 @@
 | Huawei | [机构官网](https://www.huawei.com/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | — | [查看档案](companies/Huawei.md) |
 | huggingface | [GitHub](https://github.com/huggingface) | [SmolVLA: A vision-language-action model for a…](https://arxiv.org/abs/2506.01844) | 1 | 1 | 1 | 发布 SmolVLA 与 LeRobot 社区数据集生态 | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [Physical Intelligence wants a \$20 billion val…](https://www.humanoidmegahub.com/news/physical-intelligence-wants-a-20-billion-valuation-and-has-zero-revenue-heres-th) | 1 | 1 | 2 | 汇总追踪 Bloomberg 融资报道及部署伙伴公开信息 | [查看档案](companies/HumanoidMegaHub.md) |
+| Hyperhands (中科慧思) | [YouTube](https://www.youtube.com/channel/UCNbFioKyGJeCi7PHju_Kyrg)、[GitHub](https://github.com/Hyperhands) | [Hyperhands F1 — Pin-Free, Tendon-Driven, 37 D…](https://www.youtube.com/watch?v=VYe1Wp2VUko) +1 | 1 | 2 | 3 | 中科慧思出海品牌官方视频发布入口 官方代码与模型描述仓库入口 | [查看档案](companies/Hyperhands%20%28%E4%B8%AD%E7%A7%91%E6%85%A7%E6%80%9D%29.md) |
 | InSpatio (影溯) | [Official Website](https://www.inspatio.com/) | [InSpatio](https://www.inspatio.com/) +6 | 1 | 7 | 2 | 创始人章国锋（浙大 CAD&CG）、联创刘浩敏（前商汤 StarGen 负责人）。 | [查看档案](companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) |
 | InternRobotics | [huggingface](https://huggingface.co/InternRobotics) | [SageVLA-A2 - InternRobotics Collection](https://huggingface.co/collections/InternRobotics/sagevla-a2) | 1 | 1 | 3 | — | [查看档案](companies/InternRobotics.md) |
 | Kathleen Brandes | [youtube](https://www.youtube.com/@ModalLabs) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，… | [查看档案](companies/Kathleen%20Brandes.md) |
@@ -542,6 +548,7 @@
 | Zhou Jingyu | [Personal Website](https://zhoujingyu.com/) | [Neural Deformable Optimizer (NeDO) Project Pa…](https://zhoujingyu.com/nedo/) | 1 | 1 | 2 | — | [查看档案](companies/Zhou%20Jingyu.md) |
 | Zipline | [official\_site](https://www.zipline.com/) | [Zipline Raises \$1.5 Billion to Build Nationwi…](https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network) +3 | 1 | 4 | 5 | Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。 | [查看档案](companies/Zipline.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [一目科技 R-AGI 物理智能开放生态与五地协同网络](https://www.yimu.ai/zh-cn/ecosystem) +2 | 1 | 3 | 2 | 同主体官网入口。 | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
+| 中科慧灵 (CASBOT) | [official\_website](https://casbot.tech/) | [CASBOT Handle-L1 高集成度通用轻量版灵巧手官方规格页](https://casbot.tech/product/l1) | 1 | 1 | 3 | 张正涛创立的具身整机母体公司及中科慧思核心股东 | [查看档案](companies/%E4%B8%AD%E7%A7%91%E6%85%A7%E7%81%B5%20%28CASBOT%29.md) |
 | 乐聚机器人 (Leju Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Leju%20Robotics%29.md) |
 | 优必选 (UBTECH Robotics) | [Official Website](https://www.ubtrobot.com/) | [UBTECH ROBOTICS CORP LTD Interim Results Anno…](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) | 1 | 1 | 3 | 港股代码 09880.HK。 | [查看档案](companies/%E4%BC%98%E5%BF%85%E9%80%89%20%28UBTECH%20Robotics%29.md) |
 | 傅利叶（Fourier） | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E5%82%85%E5%88%A9%E5%8F%B6%EF%BC%88Fourier%EF%BC%89.md) |
@@ -555,6 +562,7 @@
 | 宇树科技 (Unitree Robotics) | [Official Website](https://www.unitree.com/) | [Unitree Dex5-S 1:1 Human-Scale Five-Finger De…](https://www.unitree.com/dex5-s) +2 | 4 | 3 | 7 | A 股科创板股票代码 688836.SH。 | [查看档案](companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) |
 | 心言机器人 | [Official Website](https://www.xyrobot.com/) | [心言机器人基于Bubbo OS打造伙伴式交互 首次应用于具身家庭智能体“巴布”](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html) +1 | 1 | 2 | 2 | — | [查看档案](companies/%E5%BF%83%E8%A8%80%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
 | 招商局集团 (China Merchants Group) | [机构官网](https://www.cmhk.com/) | [cmriat/lion-ER-35B-A3B (驭物™ Lion-ER-35B-A3B —…](https://huggingface.co/cmriat/lion-ER-35B-A3B) | 1 | 1 | 3 | • 百年央企招商局集团官方网站，统筹招商局创新科技集团（招商创科）及招商局先进技术研究院。 • 为狮子山人工智能实验室提供产业场景（港口物流… | [查看档案](companies/%E6%8B%9B%E5%95%86%E5%B1%80%E9%9B%86%E5%9B%A2%20%28China%20Merchants%20Group%29.md) |
+| 新华网 | [official\_website](http://www.xinhuanet.com/) | [中科慧思携三款灵巧手入局 推动具身智能从“能动”迈向“能干”（2026-08-10 新华网…](http://www.xinhuanet.com/finance/20260810/9b3599aa3e784d1cad31a1e5abc2731d/c.html) | 1 | 1 | 3 | 核实 2026-08-07 发布会原始引语 | [查看档案](companies/%E6%96%B0%E5%8D%8E%E7%BD%91.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [Wuji Technology Official Robot Description (w…](https://raw.githubusercontent.com/wuji-technology/wuji-description/main/README.md) | 1 | 1 | 2 | 托管 wuji-description 官方仓库 | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 星动纪元 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83.md) |
 | 星海图（Galaxea AI） | [Galaxea AI Official Website](https://www.galaxea-ai.com/) | [星海图（Galaxea AI）官方 EDP 具身开发平台（采标训评全链路与自研 G0.5 …](https://www.galaxea-ai.com/zh/edp.html) | 1 | 1 | 4 | 清华/前Waymo及Momenta团队（高继扬等）于2023-09在苏州创立的具身智能独角兽（2026-04 B+ 轮估值达 ¥200亿）。… | [查看档案](companies/%E6%98%9F%E6%B5%B7%E5%9B%BE%EF%BC%88Galaxea%20AI%EF%BC%89.md) |
@@ -566,10 +574,12 @@
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 苏度科技（sudo robotics） | [Official Website](https://www.sudo.ai/) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) +1 | 1 | 2 | 2 | 苏度科技官方网站 | [查看档案](companies/%E8%8B%8F%E5%BA%A6%E7%A7%91%E6%8A%80%EF%BC%88sudo%20robotics%EF%BC%89.md) |
+| 蓝思科技 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E8%93%9D%E6%80%9D%E7%A7%91%E6%8A%80.md) |
 | 虚时科技 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80.md) |
 | 虚时科技 (Intime AI) | [官方网站](https://intimeai.cn/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80%20%28Intime%20AI%29.md) |
 | 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) +1 | 2 | 2 | 5 | 蚂蚁集团具身智能战略子公司，Top 50 占据第 3 位与第 13 位 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [Advancing Open-source World Models (LingBot-W…](https://arxiv.org/abs/2601.20540) | 1 | 1 | 4 | 蚂蚁集团旗下具身智能与世界模型研发团队蚂蚁灵波（Robbyant）的母公司入口 | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
+| 鹿明机器人 (Lumos Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E9%B9%BF%E6%98%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Lumos%20Robotics%29.md) |
 
 <a id="funds"></a>
 ## 💰 基金与投资机构 (Funds)
@@ -625,6 +635,7 @@
 | Fortune | [website](https://fortune.com/) | [OpenAI disbands robotics team as its general …](https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/) | 1 | 1 | 8 | Fortune 商业财经媒体官网 | [查看档案](labs/Fortune.md) |
 | Fudan Vision and Learning Lab | [机构官网](https://fudan-vl.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) | 1 | 1 | 1 | • 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 •… | [查看档案](labs/Fudan%20Vision%20and%20Learning%20Lab.md) |
 | Gasgoo Auto News | [Official Website](https://autonews.gasgoo.com/) | [Seeds \| PHYMI Closes Nearly \$100 Million Seed…](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) | 1 | 1 | 2 | 刊载 PHYMI 种子轮融资与技术栈披露 | [查看档案](labs/Gasgoo%20Auto%20News.md) |
+| GITEX GLOBAL | [official\_website](https://www.gitex.com/) | [GITEX GLOBAL 2026 官方演讲者名录与主舞台议程（张正涛、詹亮飞）](https://www.gitex.com/speakers-2026) | 1 | 1 | 3 | 迪拜展会主舞台与演讲者信息权威源 | [查看档案](labs/GITEX%20GLOBAL.md) |
 | Google DeepMind | [Web](https://deepmind.google/)、[GitHub](https://github.com/google-deepmind) | [RT-2: Vision-Language-Action Models Transfer …](https://arxiv.org/abs/2307.15818) +4 | 4 | 5 | 11 | RT-2 发布主体 | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [Official Website](https://research.google/) | [Hidden Technical Debt in Machine Learning Sys…](https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf) +1 | 2 | 2 | 4 | Google 科研与机器人学派总览入口。 | [查看档案](labs/Google%20Research.md) |
 | Harvard Kempner Institute | [研究机构官网](https://kempnerinstitute.harvard.edu/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Art… | [查看档案](labs/Harvard%20Kempner%20Institute.md) |
@@ -687,6 +698,7 @@
 | UT Austin | [Official Website](https://www.utexas.edu/) | [SimScale: Agentic Simulation Data Scaling for…](https://arxiv.org/abs/2611.41502v1) +1 | 1 | 2 | 6 | UT Austin | [查看档案](labs/UT%20Austin.md) |
 | UT Austin Robot Perception and Learning Lab | [Web](https://ut-austin-rpl.github.io/) | [RT-Affordance: Affordances are Versatile Inte…](https://arxiv.org/abs/2411.02704v1) | 1 | 1 | 6 | — | [查看档案](labs/UT%20Austin%20Robot%20Perception%20and%20Learning%20Lab.md) |
 | 中国日报网 | [媒体门户](https://cn.chinadaily.com.cn/) | [心言机器人基于Bubbo OS打造伙伴式交互 首次应用于具身家庭智能体“巴布”](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html) | 1 | 1 | 2 | • 国家英文日报中国日报旗下中央重点新闻网站。 • 权威刊发科技产业要闻与新品发布通稿。 • 官方媒体机构，无商业估值口径。 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E6%97%A5%E6%8A%A5%E7%BD%91.md) |
+| 中国科学院（CAS） | [official\_website](https://ia.cas.cn/) | [张正涛 — 中国科学院大学官方导师主页](https://people.ucas.ac.cn/~zhangzhengtao) | 1 | 1 | 3 | 张正涛科研依托单位官网 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%EF%BC%88CAS%EF%BC%89.md) |
 | 北京通用人工智能研究院 | [Official](https://www.bigai.ai/) | [Unified Visual-Tactile-Action Modeling from H…](https://arxiv.org/abs/2609.34182) | 1 | 1 | 2 | 通用人工智能国家级研究机构，论文联合主导团队。 | [查看档案](labs/%E5%8C%97%E4%BA%AC%E9%80%9A%E7%94%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%A0%94%E7%A9%B6%E9%99%A2.md) |
 | 投资界 (PEDaily) | [Official Site](https://news.pedaily.cn/) | [港科大教授权龙二次创业，成立Envision AI押注空间与物理AI（投资界 2026-1…](https://news.pedaily.cn/202611/572356.shtml) | 1 | 1 | 4 | 首发格秩科技成立报道 | [查看档案](labs/%E6%8A%95%E8%B5%84%E7%95%8C%20%28PEDaily%29.md) |
 | 招商局狮子山人工智能实验室 (LionRock AI Lab) | [Hugging Face](https://huggingface.co/cmriat) | [cmriat/lion-ER-35B-A3B (驭物™ Lion-ER-35B-A3B —…](https://huggingface.co/cmriat/lion-ER-35B-A3B) | 1 | 1 | 3 | • 招商局先进技术研究院（CMRIAT）下属狮子山人工智能实验室官方开源平台。 • 聚焦具身智能推理大模型（驭物™ Lion-ER-35B-… | [查看档案](labs/%E6%8B%9B%E5%95%86%E5%B1%80%E7%8B%AE%E5%AD%90%E5%B1%B1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%20%28LionRock%20AI%20Lab%29.md) |

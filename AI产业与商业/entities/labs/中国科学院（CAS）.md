@@ -10,6 +10,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [中国科学院高能物理研究所（IHEP CAS）](../labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80%EF%BC%88IHEP%20CAS%EF%BC%89.md) · 任职 / 隶属 · 直属研究所（rule_verified/verified）
+- ← [张正涛](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/%E5%BC%A0%E6%AD%A3%E6%B6%9B.md) · 任职 / 隶属 · 研究员、博士生导师、中国科学院工业视觉智能装备技术工程实验室主任（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -40,6 +40,9 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 ![原站图表 · Turbulence model visualization supporting accuracy and robustness](assets/auto_web_50bcef29_fig6.webp)
 ![原站图表 · Adaptive mesh refinement around a complex boundary layer](assets/auto_web_50bcef29_fig7.webp)
 ![原站图表 · Thermo-diffusive effects in a hydrogen flame](assets/auto_web_50bcef29_fig8.webp)
+![原站图表 · Simcenter STAR-CCM+ scene of a jet aircraft with pressure coefficient on its surface and…](assets/auto_web_50bcef29_fig9.webp)
+![原站图表 · The agent’s findings table: the physics, material, numerics, solver and boundary checks…](assets/auto_web_50bcef29_fig10.webp)
+![原站原图](assets/auto_web_50bcef29_fig11.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、核心机制与关键数据
