@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 核心定位与说明：SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI
 - 关联账号与官方入口：
-  - 公司IR（Tempus AI Investor Relations）：[机构／作者主页](https://investors.tempus.com/) · 登记对象 `digest-publisher-369a157ee6596d23bc9c72fc`
+  - website（Tempus AI Investor Relations）：[机构／作者主页](https://investors.tempus.com/) · 登记对象 `digest-publisher-369a157ee6596d23bc9c72fc` — SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI
   - 公司官网（Tempus AI）：[机构／作者主页](https://www.tempus.com/) · 登记对象 `digest-publisher-a6625643cb6c0bce844602cc`
 
 <!-- curated-profile:begin -->
@@ -17,13 +17,14 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← [Ares Capital Corporation](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Ares%20Capital%20Corporation.md) · 供应 / 服务 [2026-11-25..至今]（rule_verified/verified）
 - ← Eric Lefkofsky · 创立 · 创始人兼 CEO（rule_verified/verified）
 - → Moderna · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
-- → Personalis · 并购 / 接盘（rule_verified/verified）
+- → [Personalis](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Personalis.md) · 并购 / 接盘（rule_verified/verified）
 - → Merck · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
 - ← Eric Lefkofsky · 任职 / 隶属 · CEO（rule_verified/verified）
 - ← [Recursion Pharmaceuticals](../companies/Recursion%20Pharmaceuticals.md) · 合作 / 联合研发（rule_verified/verified）
-- → Personalis · 投资 / 领投（rule_verified/verified）
+- → [Personalis](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Personalis.md) · 投资 / 领投（rule_verified/verified）
 - → BMS · 供应 / 服务 · 五年期肿瘤数据授权（rule_verified/verified）
 - → Pathos AI · 供应 / 服务 · 数据授权（rule_verified/verified）
 

@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 43 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 102 | 92 | 49 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 11 | 15 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 20 | 20 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 104 | 90 | 48 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 26 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -17,7 +17,7 @@
 
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
-| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](companies/a16z%20YouTube.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [查看档案](labs/Bernstein.md) |
@@ -36,6 +36,7 @@
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [查看档案](people/Slava%20G.%20Turyshev.md) |
 | Stephen Gaalema | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) | [查看档案](people/Stephen%20Gaalema.md) |
 | Turner & Townsend | [Official Website](https://www.turnerandtownsend.com/) | [查看档案](companies/Turner%20%26%20Townsend.md) |
+| US Data Center Projects | [Official Site](https://usdatacenterprojects.com/) | [查看档案](companies/US%20Data%20Center%20Projects.md) |
 | Vertiv Holdings | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Holdings%2C+Vertiv) | [查看档案](people/Vertiv%20Holdings.md) |
 | 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
@@ -50,7 +51,7 @@
 | Abdul Dakkak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dakkak%2C+Abdul) | [Matrix Multiplication on Blackwell & Structur…](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1) | 1 | 1 | 0 | — | [查看档案](people/Abdul%20Dakkak.md) |
 | Ace of Razgriz (@raz\_liu) | [X](https://x.com/raz_liu) | [Ace of Razgriz (@raz\_liu) 追踪朱雀三号遥二（Zhuque-3 Y…](https://x.com/raz_liu/status/2089861699444801785) | 1 | 1 | 2 | X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）… | [查看档案](people/Ace%20of%20Razgriz%20%28%40raz_liu%29.md) |
 | Alex Haro | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alex%20Haro.md) |
-| Alex Heath | [Substack](https://sources.news/)、[X](https://x.com/alexeheath)、[YouTube](https://www.youtube.com/@sourcespod) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +1 | 3 | 2 | 7 | Alex Heath 创办的科技与 AI 一手访谈及深度报道媒体主页。 Sources 主理人及访谈提问者。 Shorts 切片原始发布频道… | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[X](https://x.com/alexeheath)、[YouTube](https://www.youtube.com/@sourcespod) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +1 | 3 | 2 | 7 | 完整访谈逐字稿归档原站 Sources 主理人及访谈提问者 YouTube Shorts 切片发布频道 | [查看档案](people/Alex%20Heath.md) |
 | Austin Lyons (Chipstrat) | [Substack](https://newsletter.chipstrat.com/) | [My Conversation with Dylan Patel and Stacy Ra…](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel) | 1 | 1 | 0 | • 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis… | [查看档案](people/Austin%20Lyons%20%28Chipstrat%29.md) |
 | Ben Wild | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ben%20Wild.md) |
 | Charlie Holtz | [X](https://x.com/charlieholtz) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence… | [查看档案](people/Charlie%20Holtz.md) |
@@ -98,13 +99,13 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) +1 | 2 | 2 | 4 | a16z 官方 YouTube 频道 | [查看档案](companies/a16z%20YouTube.md) |
+| Advanced Power | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Advanced%20Power.md) |
 | AEP Ohio | [Official Website](https://www.aepohio.com/) | [AEP Ohio Updates PUCO on Data Center Load: Fi…](https://www.aepohio.com/company/news/view?releaseID=10753) | 1 | 1 | 3 | AEP 旗下俄亥俄配电公用事业主体，服务中部与南部俄亥俄数据中心走廊 | [查看档案](companies/AEP%20Ohio.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +4 | 3 | 5 | 3 | — | [查看档案](companies/Akamai.md) |
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [AESO Newsroom: Albertans Asked to Conserve Po…](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/) | 1 | 1 | 2 | 负责阿省电网实时调度、警报发布与大负荷并网队列管理 | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [Alberta Electricity System Events on January …](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf) | 1 | 1 | 2 | 阿省电力与天然气市场独立监管机构 | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
-| Amazon Web Services (AWS) | [website](https://aws.amazon.com/) | [AWS announces TorchNeuron: Native PyTorch Sup…](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/) +1 | 1 | 2 | 1 | AWS 官方公告站点 | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
-| Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. Form 10-Q for the Quarterly …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | 上市公司法定财务披露入口 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
+| Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [AWS announces TorchNeuron: Native PyTorch Sup…](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/) +1 | 1 | 2 | 1 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
+| Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. Form 10-Q for the Quarterly …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | Amazon.com, Inc. 官方定价公告 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | — | [查看档案](companies/AMD.md) |
 | AMEC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AMEC.md) |
 | Anthropic | [website](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
@@ -129,7 +130,7 @@
 | DuPont | [Official IR / SEC Filings](https://www.investors.dupont.com/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF)… | [查看档案](companies/DuPont.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Ecolab | [Official IR / SEC Filings](https://www.ecolab.com/investors) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electro… | [查看档案](companies/Ecolab.md) |
-| EdgeConneX | [Web](https://www.edgeconnex.com/) | [PowerConneX Ashville Energy Center Project In…](https://www.edgeconnex.com/ashville-oh-energy-center/) | 1 | 1 | 4 | — | [查看档案](companies/EdgeConneX.md) |
+| EdgeConneX | [Web](https://www.edgeconnex.com/) | [PowerConneX Ashville Energy Center Project In…](https://www.edgeconnex.com/ashville-oh-energy-center/) | 2 | 1 | 7 | PowerConneX 关联母公司及 Ashville 数据中心园区开发商官网 | [查看档案](companies/EdgeConneX.md) |
 | Ford From the Road Newsroom | [Official Website](https://www.fromtheroad.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 发布本次战略投资原始通稿的官方新闻平台 | [查看档案](companies/Ford%20From%20the%20Road%20Newsroom.md) |
 | Ford Motor Company | [Official Website](https://www.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 汽车工业制造能力输出方母体 | [查看档案](companies/Ford%20Motor%20Company.md) |
 | FTAI Aviation | [website](https://www.ftaiaviation.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 4 | 含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体 | [查看档案](companies/FTAI%20Aviation.md) |
@@ -169,11 +170,12 @@
 | Oracle | [机构官网](https://www.oracle.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天… | [查看档案](companies/Oracle.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。 | [查看档案](companies/Orbit%20Alpha.md) |
 | Piotech | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Piotech.md) |
+| PowerConneX | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/PowerConneX.md) |
 | Pratt & Whitney | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Pratt%20%26%20Whitney.md) |
 | PW Power Systems | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/PW%20Power%20Systems.md) |
 | PyTorch | [website](https://pytorch.org/) | [Introducing TorchNeuron: Native PyTorch backe…](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/) | 1 | 1 | 1 | 开源深度学习框架官方站点 | [查看档案](companies/PyTorch.md) |
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | Qualcomm 官方网站与新闻中心 | [查看档案](companies/Qualcomm.md) |
-| RATLOG | [Website](https://www.ratlog.space/) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) +2 | 1 | 3 | 2 | 德国德累斯顿可复用重型运载火箭初创公司（YC F26） | [查看档案](companies/RATLOG.md) |
+| RATLOG | [Website](https://www.ratlog.space/) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) +1 | 1 | 2 | 2 | 德国德累斯顿可复用重型运载火箭初创公司（YC F26） | [查看档案](companies/RATLOG.md) |
 | Revolution Space | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Revolution%20Space.md) |
 | Rocket Lab | [Official Website](https://www.rocketlabcorp.com/)、[Investor Relations](https://investors.rocketlabcorp.com/)、[GitHub](https://github.com/rocketlab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +3 | 2 | 4 | 5 | 航天发射与太空系统主体官网 发布 GEOST 收购交割公告的官方 IR 渠道 官方代码托管入口。 | [查看档案](companies/Rocket%20Lab.md) |
 | Rocket Lab (X) | [X](https://x.com/RocketLab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 发布发射任务实时动态与硬件测试进展。 | [查看档案](companies/Rocket%20Lab%20%28X%29.md) |
@@ -189,6 +191,7 @@
 | TSMC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/TSMC.md) |
 | Turbalance | [机构官网](https://www.turbalabs.com/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合… | [查看档案](companies/Turbalance.md) |
 | Turner & Townsend | [Official Website](https://www.turnerandtownsend.com/) | [Turner & Townsend Data Centre Construction Co…](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/) | 1 | 1 | 2 | 全球基础设施与工料测量咨询机构 | [查看档案](companies/Turner%20%26%20Townsend.md) |
+| US Data Center Projects | [Official Site](https://usdatacenterprojects.com/) | [OPSB Greenlights Behind-the-Meter Power for D…](https://usdatacenterprojects.com/ohio/opsb-greenlights-2150-mw-behind-the-meter-gas-generation-for-ohio-data-centers) | 1 | 1 | 3 | 覆盖美国 50 州数据中心建设、并网装机与项目追踪 | [查看档案](companies/US%20Data%20Center%20Projects.md) |
 | Vantage Data Centers | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Vantage%20Data%20Centers.md) |
 | Veolia | [Official IR](https://www.veolia.com/en/veolia-group/finance) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025… | [查看档案](companies/Veolia.md) |
 | Vertiv Holdings | [Investor Relations](https://investors.vertiv.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/Vertiv%20Holdings.md) |
@@ -208,7 +211,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +2 | 3 | 3 | 5 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | Baron Capital | [机构官网](https://www.baroncapitalgroup.com/) | [33rd Annual Baron Investment Conference: Elon…](https://www.baroncapitalgroup.com/) | 1 | 1 | 2 | • 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月3… | [查看档案](funds/Baron%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) | 1 | 1 | 3 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
@@ -227,6 +230,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| a16z | [website](https://a16z.com/) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | The a16z Show 播客主办机构官网 | [查看档案](labs/a16z.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) +1 | 2 | 2 | 4 | Andreessen Horowitz 官方视频播客发布频道 | [查看档案](labs/a16z%20YouTube.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [China AI: DeepSeek + Huawei - Is there any CU…](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03) | 1 | 1 | 4 | Global Digital Assets 研报发布机构主体 | [查看档案](labs/Bernstein.md) |
 | Bloomberg | [Official Site](https://www.bloomberg.com/) | [Weekend Listen: Apple’s Former Chief Chip Arc…](https://podcasts.apple.com/gb/podcast/weekend-listen-apples-former-chief-chip-architect-on/id1611767434?i=1000801895131) | 1 | 1 | 3 | Power On / Bloomberg Tech 节目发布方 | [查看档案](labs/Bloomberg.md) |
 | Cushman & Wakefield | [Cushman & Wakefield Official Site](https://www.cushmanwakefield.com/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 全球商业地产与数据中心基础设施容量研究机构。 | [查看档案](labs/Cushman%20%26%20Wakefield.md) |

@@ -22,7 +22,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Amazon.com, Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
+- ← [Amazon.com, Inc.](../companies/Amazon.com%2C%20Inc..md) · 投资 / 领投（human_certified/verified）
 - ← SpaceX.AI LLC · 供应 / 服务 · Up to \$120.5B NVIDIA GPU compute agreement（rule_verified/verified）
 - ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B（rule_verified/verified）
 - ← [NVIDIA](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/NVIDIA.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）

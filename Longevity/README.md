@@ -10,5 +10,5 @@
 <!-- theses-summary:end -->
 
 <!-- daily-digest:begin -->
-归档：[交互图谱](https://mojojolite-sketch.github.io/Longevity/index.html) · [主体档案（96）](entities/README.md) · [单篇导读（19）](blogs/README.md)
+归档：[交互图谱](https://mojojolite-sketch.github.io/Longevity/index.html) · [主体档案（97）](entities/README.md) · [单篇导读（19）](blogs/README.md)
 <!-- daily-digest:end -->

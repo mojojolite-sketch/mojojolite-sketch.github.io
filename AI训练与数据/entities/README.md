@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 49 | 24 | 26 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 32 | 44 | 22 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 54 | 25 | 27 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 31 | 44 | 23 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 3 | 4 | 4 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 14 | 16 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 15 | 17 | 13 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -17,7 +17,7 @@
 
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
-| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](companies/a16z%20YouTube.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger) | [查看档案](people/Ari%20Spiesberger.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [GitHub](https://github.com/basetenlabs) | [查看档案](companies/Baseten.md) |
@@ -37,6 +37,7 @@
 | Muchen AI（沐晨科技） | [Product Portal](https://cooperation.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | Muchen AI（沐晨科技） | [Product Portal](https://data.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
+| NVIDIA | [website](https://research.nvidia.com/) | [查看档案](companies/NVIDIA.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [查看档案](people/Peter%20Holderrieth.md) |
 | Qiuyang Mang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) | [查看档案](people/Qiuyang%20Mang.md) |
@@ -62,12 +63,14 @@
 | Chenlu Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Chenlu) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Chenlu%20Ye.md) |
 | Christina Qi | [Official Website](https://www.christinaqi.com/)、[X](https://x.com/christinaqi) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。… | [查看档案](people/Christina%20Qi.md) |
 | David Silver | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/David%20Silver.md) |
+| Deming Li | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Deming%20Li.md) |
 | Dwarkesh Patel | [web\_search\_only](https://www.dwarkesh.com/)、[youtube](https://www.youtube.com/@DwarkeshPatel) | [The avalanche that hit math is coming for AI …](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development) +1 | 2 | 2 | 3 | 同主体视频播客分发主入口 | [查看档案](people/Dwarkesh%20Patel.md) |
 | Edward Hu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Hu%2C+Edward) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Edward%20Hu.md) |
 | Ezra Erives | [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) | 1 | 1 | 2 | MIT 6.S184 Flow Matching and Diffusion Models 讲义共同作者。 | [查看档案](people/Ezra%20Erives.md) |
 | Feng Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Feng%20Luo.md) |
 | Gabe Greenberg | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gabe%20Greenberg.md) |
 | Hao Bai | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Bai%2C+Hao) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | 项目主页 biechi.github.io/blog/rsc/，GitHub 开源仓库 BiEchi/rsc | [查看档案](people/Hao%20Bai.md) |
+| Hongyuan Yuan | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Hongyuan%20Yuan.md) |
 | Huan Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Huan) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | UIUC 教授，论文资深作者 | [查看档案](people/Huan%20Zhang.md) |
 | Jacob Cole | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Cole%2C+Jacob) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Jacob%20Cole.md) |
 | Jeff Dean | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jeff%20Dean.md) |
@@ -90,6 +93,7 @@
 | Ru Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Ru) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | — | [查看档案](people/Ru%20Zhang.md) |
 | Rui Yang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Rui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Rui%20Yang.md) |
 | Sanjay Ghemawat | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Sanjay%20Ghemawat.md) |
+| Shuang Wu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Shuang%20Wu.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [Simple and Effective Masked Diffusion Languag…](https://arxiv.org/abs/2406.07524) | 1 | 1 | 2 | Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。 | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +2 | 3 | 3 | 5 | — | [查看档案](people/Tong%20Zhang.md) |
 | Tong Zhang (BUPT) | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | 同单位合著者：Ru Zhang（通讯作者）、Jianyi Liu | [查看档案](people/Tong%20Zhang%20%28BUPT%29.md) |
@@ -99,6 +103,8 @@
 | Xirui Jiang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Xirui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Xirui%20Jiang.md) |
 | Xuanchang Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Xuanchang) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Xuanchang%20Zhang.md) |
 | Yann LeCun (@ylecun) | [X](https://x.com/ylecun) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资1… | [查看档案](people/Yann%20LeCun%20%28%40ylecun%29.md) |
+| Yilun Du | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Yilun%20Du.md) |
+| Yuke Zhu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuke) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) | 1 | 1 | 1 | NVIDIA / UT Austin | [查看档案](people/Yuke%20Zhu.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
 | 刘宇 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%88%98%E5%AE%87.md) |
 | 吴睿睿 | — | 待补 | 2 | 0 | 4 | — | [查看档案](people/%E5%90%B4%E7%9D%BF%E7%9D%BF.md) |
@@ -110,7 +116,6 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 1 | a16z 官方 YouTube 频道 | [查看档案](companies/a16z%20YouTube.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
 | Baseten (X) | [X](https://x.com/baseten) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) | 2 | 1 | 4 | 发布推理引擎、RL 训练及开放模型基准动态。 | [查看档案](companies/Baseten%20%28X%29.md) |
@@ -129,7 +134,7 @@
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | GitHub 官方组织入口 | [查看档案](companies/Mercor%20Intelligence.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [A benchmark map of the US economy \| Mercor](https://www.mercor.com/research/labor-index/benchmark-map/) +2 | 3 | 3 | 1 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) | 1 | 1 | 4 | — | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[website](https://research.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) +1 | 2 | 2 | 5 | NVIDIA Research | [查看档案](companies/NVIDIA.md) |
 | OpenAI | [website](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 1 | OpenAI 官方网站 | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 4 | G2i 孵化的企业级 Rust 多 Agent 编排平台 | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
@@ -161,6 +166,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 1 | Andreessen Horowitz 官方视频播客发布频道 | [查看档案](labs/a16z%20YouTube.md) |
 | Arb Research | [Official Site](https://arbresearch.com/) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | 独立机器学习泛化与 AI 评估研究机构（Gavin Leech、Tomáš Gavenčiak、Juan Vazquez 联合主导），arX… | [查看档案](labs/Arb%20Research.md) |
 | BAIR (Berkeley AI Research) | [website](https://bair.berkeley.edu/) | [Delete the Paper, Beat the Authors: Introduci…](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | 1 | 1 | 1 | UC Berkeley AI Research 官方站点 | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
 | Brown University Computer Science | [机构官网](https://cs.brown.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 美国常春藤盟校布朗大学计算机科学系。 • 在自监督表征学习数学理论、计算机视觉与机器人领域拥有深厚积累。 | [查看档案](labs/Brown%20University%20Computer%20Science.md) |

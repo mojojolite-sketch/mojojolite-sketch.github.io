@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：主持人兼制片人 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者
+- 核心定位与说明：David Senra 官方访谈逐字稿发布主站 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者
 - 关联账号与官方入口：
-  - Official Website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — 主持人兼制片人
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口
+  - website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra 官方访谈逐字稿发布主站
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AWS 官方公告站点
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - website（Amazon Web Services (AWS)）：[机构／作者主页](https://aws.amazon.com/) · 登记对象 `digest-publisher-7c2e05eaeb44aeecdc2277c0` — AWS 官方公告站点
+  - Official Site（Amazon Web Services (AWS)）：[机构／作者主页](https://aws.amazon.com/) · 登记对象 `digest-publisher-7c2e05eaeb44aeecdc2277c0`
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案

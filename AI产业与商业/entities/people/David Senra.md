@@ -3,15 +3,15 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：主持人兼制片人 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页 David Senra 官方 YouTube 频道
+- 核心定位与说明：David Senra 官方访谈逐字稿发布主站 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页 David Senra 官方 YouTube 频道
 - 关联账号与官方入口：
-  - Official Website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — 主持人兼制片人
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@DavidSenra) · 登记对象 `digest-publisher-471ab195d0a573fb63d0529c` — David Senra 官方 YouTube 频道
   - apple\_podcasts（David Senra）：[账号主页](https://podcasts.apple.com/us/podcast/david-senra/id1836497887) · 登记对象 `digest-publisher-2184b9de732716159615cb71` — Apple Podcasts David Senra 主页
   - rss（David Senra）：[账号主页](https://feeds.megaphone.fm/david-senra) · 登记对象 `digest-publisher-171d6162f8d2ca52cb958850` — David Senra 节目可自动采集 RSS 源
   - spotify（David Senra）：[账号主页](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) · 登记对象 `digest-publisher-03e8e8f09f080bfc6dfa92ad` — Spotify David Senra 主页
+  - website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra 官方访谈逐字稿发布主站
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

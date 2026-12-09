@@ -10,7 +10,12 @@
 Alfred Lin 现任 Sequoia Capital（红杉资本）联合管理合伙人（Co-Steward，与 Pat Grady 共同掌舵），早年曾任 Zappos 首席运营官与首席财务官，并曾就读统计学博士项目。自 2010 年加入红杉以来，他早期主导投资 Airbnb（为红杉创造逾 100 亿美元回报）、DoorDash（与 Airbnb 于 2020 年连续两天上市）、Reddit（Series B）及 Kalshi（2020 年 CFTC 牌照获批后领投 Series A 并任董事），并协同主导红杉于 2021 年 GPT-3 发布后对 OpenAI 的首笔 3,000 万美元投资及后续 Anthropic 重仓配置。曾三次在福布斯 Midas List 榜单排名第一。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [Sequoia Capital](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/funds/Sequoia%20Capital.md) · 任职 / 隶属 · Managing Partner & Co-Steward（decision1_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Sequoia’s Alfred Lin on the possibility of \$30 trillion companies](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md)
 
@@ -21,7 +26,7 @@ Alfred Lin 现任 Sequoia Capital（红杉资本）联合管理合伙人（Co-St
 > 【信源巡检核心摘要】 Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

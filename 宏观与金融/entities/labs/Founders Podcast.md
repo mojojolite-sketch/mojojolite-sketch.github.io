@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：David Senra 访谈母节目主站 同源播客主品牌账号
+- 核心定位与说明：David Senra 创办并主持的商业史与创始人研究播客官网 同源播客主品牌账号
 - 关联账号与官方入口：
-  - Official Website（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — David Senra 访谈母节目主站
   - YouTube（Founders Podcast）：[账号主页](https://www.youtube.com/@FoundersPodcast) · 登记对象 `digest-publisher-8e7deffbddb5876cc2b323c8` — 同源播客主品牌账号
+  - website（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — David Senra 创办并主持的商业史与创始人研究播客官网
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

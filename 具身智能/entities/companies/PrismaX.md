@@ -20,7 +20,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Bayley Wang](../people/Bayley%20Wang.md) · 创立 · Co-Founder & CEO（rule_verified/verified）
-- ← [a16z](../funds/a16z.md) · 投资 / 领投 · \$11M · Seed Lead（rule_verified/verified）
+- ← [a16z](../labs/a16z.md) · 投资 / 领投 · \$11M · Seed Lead（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

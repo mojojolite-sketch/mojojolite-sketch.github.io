@@ -13,6 +13,7 @@ Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，�
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → xAI · 投资 / 领投 · Major shareholder（rule_verified/verified）
+- ← [Alfred Lin](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Alfred%20Lin.md) · 任职 / 隶属 · Managing Partner & Co-Steward（decision1_verified/verified）
 - → Evernote · 投资 / 领投 · \$50M Series D Lead（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Sonya Huang · 任职 / 隶属 · Partner（decision1_verified/verified）
 - → [Factory](../companies/Factory.md) · 投资 / 领投 [2023-11-02..至今]（rule_verified/verified）

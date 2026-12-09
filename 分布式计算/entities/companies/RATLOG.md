@@ -28,8 +28,6 @@
 
 - RATLOG: Reusable heavy-lift rockets powered by an engine with 90% fewer parts（RATLOG · Y Combinator Launch YC）· [原站](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) · [本地原件](../../../../raw/09e7ded2dd69d334fae5bb8e630f37c557409ff59985011277a07079df7078a4) · 版本 `digest-material-09e7ded2dd69d334fae5bb8e630f37c557409ff59985011277a07079df7078a4@1`
   > \{"id":122077,"title":"RATLOG: Reusable heavy-lift rockets powered by an engine with 90% fewer parts","tagline":"First engine hot-fired in 4 months for under \$30K. — 原文提取
-- RATLOG: Reusable heavy-lift rockets with \$3.8B in reservations | Y Combinator（Y Combinator · RATLOG）· [原站](https://www.ycombinator.com/companies/ratlog) · [本地原件](../../../../raw/b6bb95adf6399159c3a09223d7e0a07f52456f08f6ca61def79b70c624cb3882) · 版本 `digest-material-b6bb95adf6399159c3a09223d7e0a07f52456f08f6ca61def79b70c624cb3882@1`
-  > RATLOG builds reusable heavy-lift rockets to make space transportation as boring as logistics. We designed a rocket engine with 90% fewer parts, which lets us launch the rocket at silicon valley speed. — 原文提取
 - RATLOG Official Website — Reusable heavy-lift（RATLOG）· [原站](https://www.ratlog.space/) · [本地原件](../../../../raw/0f816a27ce3d8ceef62d1efa4e7047f7e49ed1e57b521925369473d448c68623) · 版本 `digest-material-0f816a27ce3d8ceef62d1efa4e7047f7e49ed1e57b521925369473d448c68623@1`
   > Your satellite is ready. Your launch slot isn’t. Long waits, high prices and limited alternatives hold missions back. — 原文提取
 

@@ -42,7 +42,7 @@
 - ← [Joao Pedro Araujo](../people/Joao%20Pedro%20Araujo.md) · 任职 / 隶属 · PhD, The Movement Lab（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Wensi Ai](../people/Wensi%20Ai.md) · 任职 / 隶属 · Co-first Author / Correspondence（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
-- → Jane Street · 合作 / 联合研发 · Rewriting Scaling Laws (arXiv:2610.31867)（rule_verified/verified）
+- → [Jane Street](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Jane%20Street.md) · 合作 / 联合研发 · Rewriting Scaling Laws (arXiv:2610.31867)（rule_verified/verified）
 - ← [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - ← [Scale AI Labs](../companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
 - ← [Aiden Swann](../people/Aiden%20Swann.md) · 任职 / 隶属 · PhD Student（rule_verified/verified）

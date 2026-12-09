@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：上市公司法定财务披露入口 Amazon 企业官方新闻中心
+- 核心定位与说明：Amazon.com, Inc. 官方定价公告 Amazon 企业官方新闻中心
 - 关联账号与官方入口：
-  - website（Amazon.com, Inc.）：[机构／作者主页](https://ir.aboutamazon.com/) · 登记对象 `digest-publisher-e9e9e57ba2d73ff8d5ab5e77` — 上市公司法定财务披露入口
+  - website（Amazon.com, Inc.）：[机构／作者主页](https://ir.aboutamazon.com/) · 登记对象 `digest-publisher-e9e9e57ba2d73ff8d5ab5e77` — Amazon.com, Inc. 官方定价公告
   - website（Amazon.com, Inc.）：[机构／作者主页](https://www.aboutamazon.com/) · 登记对象 `digest-publisher-6656cd68be4bee66ba4436ca` — Amazon 企业官方新闻中心
 
 <!-- curated-profile:begin -->
@@ -23,6 +23,7 @@
 - ← [Kelin Yu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kelin%20Yu.md) · 任职 / 隶属（rule_verified/verified）
 - → [Cerebras Systems Inc.](../companies/Cerebras%20Systems%20Inc..md) · 投资 / 领投（rule_verified/verified）
 - ← [Pieter Abbeel](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pieter%20Abbeel.md) · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
+- ← Computershare Trust Company, National Association · 供应 / 服务 · Trustee for \$13.0B 0.75% Convertible Senior Notes due 2030 [2026-12-04..至今]（rule_verified/verified）
 - ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
 - ← Mitra Raman · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 

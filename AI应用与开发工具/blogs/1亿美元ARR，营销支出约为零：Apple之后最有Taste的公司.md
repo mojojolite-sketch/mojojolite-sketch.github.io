@@ -110,7 +110,7 @@ Karri Saarinen 强调他所谈论的品质覆盖从首次接触到日常协作�
   材料版本 `digest-material-c2f96c212d076f5c520911b987433c3afde0c9c392a7df88f446d99aa70f8dda@1`；获取方式 `http_full_text`。
   > Today, I’m happy to share that we’ve raised an \$82M Series C at a \$1.25B valuation. — 原文提取
   > I could write the usual post about how excited we are for what’s next — but I won’t. The truth is, not much changes after a raise. We go back to building. — 原文提取
-- High taste companies | Cosign · Cosign (Andreessen Horowitz / a16z) · [原站](https://cosign.co/) · [主体档案：Cosign](../entities/companies/Cosign.md) / [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/80227d8e1b397cd556bbb9f010d8c70cd5d3194aee6e7fa94f6368844412f86e)
+- High taste companies | Cosign · Cosign (Andreessen Horowitz / a16z) · [原站](https://cosign.co/) · [主体档案：Cosign](../entities/companies/Cosign.md) / [主体档案：a16z](../entities/labs/a16z.md) · [本地原件](../../../raw/80227d8e1b397cd556bbb9f010d8c70cd5d3194aee6e7fa94f6368844412f86e)
   材料版本 `digest-material-80227d8e1b397cd556bbb9f010d8c70cd5d3194aee6e7fa94f6368844412f86e@1`；获取方式 `http_full_text`。
   > Where the startup ecosystem tells the world who they believe in. — 原文提取
   > Years ago I asked @pmarca for advice on successful M&A … His advice was “make their chiefs your chiefs!” — 原文提取

@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [a16z](../funds/a16z.md) · 领投机器人可观测性与数据工具链（human_certified/pending）
+- ← [a16z](../labs/a16z.md) · 领投机器人可观测性与数据工具链（human_certified/pending）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

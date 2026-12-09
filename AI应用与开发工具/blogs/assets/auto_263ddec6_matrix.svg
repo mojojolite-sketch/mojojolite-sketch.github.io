@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 475" width="960" height="475" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="475" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · AI应用与开发工具</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Spawn vs 传统引擎外挂 AI vs 通用 AI 编程栈</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">三、横向对比：AI 原生游戏引擎 vs 传统引擎外挂 AI vs 主流 AI 编程工具</text>
+  <rect x="34.0" y="96" width="285.3" height="317" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Spawn（AI 原生多人共创平台）</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">底层架构前提</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">Git 仓库即世界状态，原生支持多人热更新与</text>
+  <text x="50.0" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">Agent SDK 读写</text>
+  <line x1="50.0" y1="201" x2="303.3" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">创作反馈回路</text>
+  <text x="50.0" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">几分钟内边玩边改，多人同房即时体验与迭代</text>
+  <line x1="50.0" y1="253" x2="303.3" y2="253" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="267.0" fill="#5A554C" font-size="11.2" font-weight="400">组织与算力杠杆</text>
+  <text x="50.0" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">10 人以下团队配合具名实体全天候运转；创作者</text>
+  <text x="50.0" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">侧每日约 $1,000 算力补贴</text>
+  <line x1="50.0" y1="321" x2="303.3" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">核心风险敞口</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">强绑定单家闭源前沿模型可用性（如 Fable 5 断</text>
+  <text x="50.0" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">供事件）及高额 token 补贴可持续性</text>
+  <rect x="337.3" y="96" width="285.3" height="317" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">传统引擎外挂 AI（Unity / Roblox + 助手）</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">底层架构前提</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">继承场景图、Prefab 与独立编译发布链路，AI</text>
+  <text x="353.3" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">仅辅助填表或生成孤立脚本</text>
+  <line x1="353.3" y1="201" x2="606.7" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">创作反馈回路</text>
+  <text x="353.3" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">生成后需人工挂载节点、修联机代码并重新打包</text>
+  <text x="353.3" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">测试</text>
+  <line x1="353.3" y1="269" x2="606.7" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">组织与算力杠杆</text>
+  <text x="353.3" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">传统中大型研发与平台运维团队架构</text>
+  <line x1="353.3" y1="321" x2="606.7" y2="321" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="335.0" fill="#5A554C" font-size="11.2" font-weight="400">核心风险敞口</text>
+  <text x="353.3" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">工具链包袱重，非专业创作者流失率高</text>
+  <rect x="640.7" y="96" width="285.3" height="317" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">通用 AI 编程栈（Cursor / Claude Code）</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">底层架构前提</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">面向专业软件工程代码库，假设使用者具备架构</text>
+  <text x="656.7" y="179.0" fill="#2E322F" font-size="11.8" font-weight="400">拆分、联调与部署能力</text>
+  <line x1="656.7" y1="201" x2="910.0" y2="201" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="215.0" fill="#5A554C" font-size="11.2" font-weight="400">创作反馈回路</text>
+  <text x="656.7" y="231.0" fill="#2E322F" font-size="11.8" font-weight="400">分钟级修改局部功能，但缺乏原生多人物理世界</text>
+  <text x="656.7" y="247.0" fill="#2E322F" font-size="11.8" font-weight="400">与即时试玩托管环境</text>
+  <line x1="656.7" y1="269" x2="910.0" y2="269" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="283.0" fill="#5A554C" font-size="11.2" font-weight="400">组织与算力杠杆</text>
+  <text x="656.7" y="299.0" fill="#2E322F" font-size="11.8" font-weight="400">开发者个人或工程团队按席位/用量付费，无平</text>
+  <text x="656.7" y="315.0" fill="#2E322F" font-size="11.8" font-weight="400">台级算力补贴与内购分成</text>
+  <line x1="656.7" y1="337" x2="910.0" y2="337" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="351.0" fill="#5A554C" font-size="11.2" font-weight="400">核心风险敞口</text>
+  <text x="656.7" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">模型平权后易被基础实验室原生工具吸收，垂直</text>
+  <text x="656.7" y="383.0" fill="#2E322F" font-size="11.8" font-weight="400">留存依赖工程上下文锁定</text>
+  <text x="34.0" y="439.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 How Spawn Uses Claude to Build Games and Run the Company 原文表格自动编译</text>
+</svg>

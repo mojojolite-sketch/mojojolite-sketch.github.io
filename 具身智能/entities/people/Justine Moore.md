@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → CRV · 任职 / 隶属 · Investor（曾任） [已离任/曾任]（rule_verified/verified）
-- → [a16z](../funds/a16z.md) · 任职 / 隶属 · Partner (AI)（rule_verified/verified）
+- → [a16z](../labs/a16z.md) · 任职 / 隶属 · Partner (AI)（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

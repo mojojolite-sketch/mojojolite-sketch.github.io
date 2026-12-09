@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-09 | 视频与传感器分析 · 宏观与金融 · AI训练与数据 · 具身智能 · BookList · 分布式计算 · AI应用与开发工具 · AI产业与商业（9 篇一手研究更新：Ouster, Inc. (SEC Form 8-K Exhibit 99.1)、Amazon.com, Inc. (SEC Form 8-K / Ex-4.1 · Ex-99.2)、NVIDIA · UT Austin · JHU · Harvard (arXiv:2612.08573)、arXiv:2612.10470 · RoboCodeVerse、Tempus AI, Inc. (SEC Form 8-K)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-09.html) · [Markdown](2026-12-09.md) |
 | 2026-12-08 | 具身智能 · 宏观与金融 · 分布式计算 · AI产业与商业（10 篇一手研究更新：arXiv (UC Berkeley AUTOLab & Google DeepMind)、Situational Awareness LP（经 MarketWatch 与 SEC 披露交叉核验）、Signal Cleveland、Situational Awareness LP、硅谷101） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-08.html) · [Markdown](2026-12-08.md) |
 | 2026-12-07 | 视频与传感器分析 · 宏观与金融 · 分布式计算 · 具身智能 · AI产业与商业（9 篇一手研究更新：Airship AI Holdings, Inc. (NASDAQ: AISP · SEC Form 8-K)、Akamai Technologies, Inc. (SEC Form 8-K · 2026-11-12)、Akamai Technologies, Inc. (SEC Form 8-K)、Y Combinator (Built to a Billion) · Hubble Network 官方披露、Y Combinator (Shorts) · RATLOG 官方披露） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-07.html) · [Markdown](2026-12-07.md) |
 | 2026-12-04 | 具身智能 · 分布式计算 · AI训练与数据 · AI应用与开发工具（10 篇一手研究更新：TsinghuaC3I/HandsOn · GitHub、Amazon Q3 2026 & re:Invent 官方发布 · PyTorch (TorchNeuron)、Cerebras Systems 26Q3 Form 8-K / 10-Q、a16z News · Eva Steinman, Daisy Wolf & Oliver Hsu、RoboKrunch · Unitree Dex5-S 官网规格） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-04.html) · [Markdown](2026-12-04.md) |
