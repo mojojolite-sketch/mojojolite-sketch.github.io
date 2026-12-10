@@ -2,7 +2,7 @@
   "date": "2026-11-26",
   "weekday": "周四",
   "generated_at": "2026-11-26T01:16:01+00:00",
-  "headline": "具身智能 · AI产业与商业 · AI训练与数据 · AI应用与开发工具（8 篇一手研究更新：X Square Robot (自变量机器人)、Tomasz Tunguz、The a16z Show (a16z Podcast)、arXiv (Spiesberger et al.)）",
+  "headline": "具身智能 · AI应用与开发工具 · Longevity · AI产业与商业 · AI训练与数据（6 篇主动收录 · 8 篇信源推荐：一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)、格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文、MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)、Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO、Deakin University / Free Radical Biology & Medicine (2016 RCT) · Nutrition & Diabetes (2026)）",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 8,
@@ -11,7 +11,9 @@
     "approved_sources": 120,
     "probation_sources": 64,
     "recommended_sources": 6,
-    "open_questions": 170
+    "open_questions": 170,
+    "direct_updates": 6,
+    "total_updates": 14
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "一手核验结论（半标题党）：量子位2026-11-24推文《具身行业，终于等来了自己的通用智能时刻》对应自变量机器人2026-11-23 GlobeNewswire一手公告——发布基于Qwen3.5原生联合预训练的VLA模型WALL-OSS-1.0、XR Harness智能体框架及WALL-API-1.0…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "origin_group": "radar"
     },
     {
       "id": "d0143",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Tomasz Tunguz 在 Anthropic 上市次日对比 Anthropic 与 SpaceX 公开市场定价：截至 2026-11-20，Anthropic 股价约 86 美元，对应市值 1.56 万亿美元、扣除 2540 亿美元净现金后 EV 1.30 万亿美元，TTM 营收 353 亿美元而 Koyfin 口径 TTM 毛利率仅 22%，2027E 共识营收 1370 亿美元（+288%）对应 EV/2027E 营收 9.5x…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.93
+      "triage_score": 0.93,
+      "origin_group": "radar"
     },
     {
       "id": "d0136",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Tony Xu, co-founder and CEO of DoorDash, on the Stanford football Saturday that became a company value. It was the fall of 2013, shortly after Xu and three fellow Stanford students started the company. Refunding every customer tha…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.79
+      "triage_score": 0.79,
+      "origin_group": "radar"
     },
     {
       "id": "d0137",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Why do technologies that look like bad ideas in one era become enormous companies in the next? Originally recorded in 2018, Brian McCullough and Chris Dixon trace the companies, failures, and accidents that built the modern intern…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.74
+      "triage_score": 0.74,
+      "origin_group": "radar"
     },
     {
       "id": "d0144",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "研究系统揭示传统 n-gram 去重无法拦截语义等价但字面改写的“软污染”（Soft Contamination）：对 OLMo 3 语料审计发现 CodeForces 存在 76%–78%、MBPP 存在 100% 语义重复，ZebraLogic 存在 50% 精确重复。基于 OLMo 与 Qwen 的受控消融显示，按真实污染率混入语义重复即可令保留测试集准确率虚增 10–11 个百分点（极值达 +22 pp）且无法迁移至同类概念测试集…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.67
+      "triage_score": 0.67,
+      "origin_group": "radar"
     },
     {
       "id": "d0138",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Charles O'Neill（Baseten Base Labs 负责人）在 MTS 访谈中论证 AI 研发难以触发爆炸式递归自我改进（fast takeoff），只能形成弱递归改进：在当前 Transformer + RL 范式下，进一步压低预训练损失与自动化 ML 研发面临算力/token 边际收益陡降以及真实 RL 仿真环境构建瓶颈，与前述基于专有工作流环境的渐进式专业化分工论点一致",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.58
+      "triage_score": 0.58,
+      "origin_group": "radar"
     },
     {
       "id": "d0140",
@@ -103,7 +111,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Sources podcast interview with Shopify CEO Tobi Lütke discussing agentic commerce, retail tech shifts driven by AI agents, running AI models locally, and his home wine-cellar GPU server setup.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.45
+      "triage_score": 0.45,
+      "origin_group": "radar"
     },
     {
       "id": "d0145",
@@ -116,7 +125,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Tesla 官方在 X 宣布 FSD v15 启动首批推送，升级端到端驾驶网络与共享视觉编码器（宣称安全关键接管场景改善 25 倍），并上线实时生成式可视化界面 Tesla Reality View 替代传统几何线框渲染",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.43
+      "triage_score": 0.43,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [
@@ -150,6 +160,24 @@
   ],
   "quant_observations": [
     {
+      "sector": "AI应用与开发工具",
+      "source": "MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)",
+      "metric_text": "本工作台推断，编程语言对智能体 token 成本的决定权正在从「语法写得短（Output 压缩 12%）」转向「少错、少重读与快验证（Input 与迭代轮次压缩）」：在 minisql 实测中，MoonBit 凭借无所有权注释与效应类型在代码密度上切实领先…",
+      "url": "https://github.com/bobzhang/minisql-moonbit-vs-rust"
+    },
+    {
+      "sector": "Longevity",
+      "source": "Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO",
+      "metric_text": "Restaino（2017）人体实验虽显示坐前 45 分钟骑行能缓冲随后 3 小时静坐对腘动脉 FMD 的急性破坏（维持 3.6 ± 0.7%），但仰卧状态下单纯保持髋膝 90 度弯曲 3 小时即可因动脉成角引发低剪切率与扰动血流，使 FMD 跌至…",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40483777/"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "GC AI 官方博客与融资公告 (Cecilia Ziniti / Bardia Pourvakil)",
+      "metric_text": "本工作台推断，GC AI 能在 36 个月实现 \\$40M ARR 与 139% NRR 的核心机制在于把企业法务对「容错下限」和「数据边界」的要求工程化为三层结构：运行时通过 Easy Prompt（<=3 步）、Orchestrator Node（<=…",
+      "url": "https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage"
+    },
+    {
       "sector": "AI产业与商业",
       "source": "Tomasz Tunguz",
       "metric_text": "Tomasz Tunguz 在 Anthropic 上市次日对比 Anthropic 与 SpaceX 公开市场定价：截至 2026-11-20，Anthropic 股价约 86 美元，对应市值 1.56 万亿美元、扣除 2540 亿美元净现金后 EV…",
@@ -171,6 +199,36 @@
   "sector_increments": {
     "具身智能": [
       {
+        "id": "direct:665944b413",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
+        "source": "一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)",
+        "origin_url": "https://www.yimu.ai/zh-cn/ecosystem",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，一目科技从水务微光谱传感（SENTRA E0）切入具身视触觉（SENTRA T0）与 World Action Model 的工程主线具有清晰的物理信号自洽性——8 ms 响应与 5 mN 分辨率能够为触觉驱动强化学习提供纯视觉方案缺少的密集接触真值，且北京科研、南京 APEX 制造与苏州 CRO/3C 数采基地构成了完整的硬件制造与数据采集链路；但“开放生态标准”与“跨本体泛化”能否从厂商愿景转化为行业事实…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-26T18:19:51+08:00"
+      },
+      {
+        "id": "direct:77d4ca33f8",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "苹果背后的华人科学家，要做一家物理AI独角兽",
+        "source": "格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文",
+        "origin_url": "https://news.pedaily.cn/202611/572356.shtml",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，格秩科技能否真正兑现「物理 AI 领域的 Anthropic」路线，取决于能否在 2027 年内完成两项工程自证：其一，把团队已经经顶会检验的原生体素生成（Direct3D-S2/V3 的 SSA 与无 VAE 架构）和流式三维重建（MVSNet 与 LingBot-Map 的 GCT）进一步扩展为支持可微动力学、刚柔接触与形式化约束校验的统一基座，并发布可复现的公开基准对比数据…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-26T17:36:18+08:00"
+      },
+      {
         "id": "d0141",
         "sector": "具身智能",
         "title": "[未决问题核验] 自变量机器人 WALL-OSS-1.0 / WALL-API-1.0 一手发布核查（回应“标题党？”）",
@@ -181,7 +239,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "一手核验结论（半标题党）：量子位2026-11-24推文《具身行业，终于等来了自己的通用智能时刻》对应自变量机器人2026-11-23 GlobeNewswire一手公告——发布基于Qwen3.5原生联合预训练的VLA模型WALL-OSS-1.0、XR Harness智能体框架及WALL-API-1.0…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "origin_group": "radar"
       },
       {
         "id": "d0145",
@@ -194,10 +253,41 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Tesla 官方在 X 宣布 FSD v15 启动首批推送，升级端到端驾驶网络与共享视觉编码器（宣称安全关键接管场景改善 25 倍），并上线实时生成式可视化界面 Tesla Reality View 替代传统几何线框渲染",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.43
+        "triage_score": 0.43,
+        "origin_group": "radar"
       }
     ],
     "AI应用与开发工具": [
+      {
+        "id": "direct:36ff1fc577",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "沈向洋刚讲了好多AI非共识啊",
+        "source": "MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)",
+        "origin_url": "https://github.com/bobzhang/minisql-moonbit-vs-rust",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，编程语言对智能体 token 成本的决定权正在从「语法写得短（Output 压缩 12%）」转向「少错、少重读与快验证（Input 与迭代轮次压缩）」：在 minisql 实测中，MoonBit 凭借无所有权注释与效应类型在代码密度上切实领先 Rust，但训练语料先验不足迫使每次调用重读 11.7k-token Primer 所增加的输入税（+\\$1.39）…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-26T17:27:47+08:00"
+      },
+      {
+        "id": "direct:97161f0c0e",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？",
+        "source": "GC AI 官方博客与融资公告 (Cecilia Ziniti / Bardia Pourvakil)",
+        "origin_url": "https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，GC AI 能在 36 个月实现 \\$40M ARR 与 139% NRR 的核心机制在于把企业法务对「容错下限」和「数据边界」的要求工程化为三层结构：运行时通过 Easy Prompt（<=3 步）、Orchestrator Node（<=50 步）、28 路并行 Playbook 子循环（<=6 步）与交付前 Verification Node 压低长上下文幻觉率…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-26T09:39:06+08:00"
+      },
       {
         "id": "d0140",
         "sector": "AI应用与开发工具",
@@ -209,7 +299,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Sources podcast interview with Shopify CEO Tobi Lütke discussing agentic commerce, retail tech shifts driven by AI agents, running AI models locally, and his home wine-cellar GPU server setup.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.45
+        "triage_score": 0.45,
+        "origin_group": "radar"
       }
     ],
     "AI训练与数据": [
@@ -224,7 +315,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "研究系统揭示传统 n-gram 去重无法拦截语义等价但字面改写的“软污染”（Soft Contamination）：对 OLMo 3 语料审计发现 CodeForces 存在 76%–78%、MBPP 存在 100% 语义重复，ZebraLogic 存在 50% 精确重复。基于 OLMo 与 Qwen 的受控消融显示，按真实污染率混入语义重复即可令保留测试集准确率虚增 10–11 个百分点（极值达 +22 pp）且无法迁移至同类概念测试集…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.67
+        "triage_score": 0.67,
+        "origin_group": "radar"
       },
       {
         "id": "d0138",
@@ -237,7 +329,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Charles O'Neill（Baseten Base Labs 负责人）在 MTS 访谈中论证 AI 研发难以触发爆炸式递归自我改进（fast takeoff），只能形成弱递归改进：在当前 Transformer + RL 范式下，进一步压低预训练损失与自动化 ML 研发面临算力/token 边际收益陡降以及真实 RL 仿真环境构建瓶颈，与前述基于专有工作流环境的渐进式专业化分工论点一致",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.58
+        "triage_score": 0.58,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
@@ -252,7 +345,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Tomasz Tunguz 在 Anthropic 上市次日对比 Anthropic 与 SpaceX 公开市场定价：截至 2026-11-20，Anthropic 股价约 86 美元，对应市值 1.56 万亿美元、扣除 2540 亿美元净现金后 EV 1.30 万亿美元，TTM 营收 353 亿美元而 Koyfin 口径 TTM 毛利率仅 22%，2027E 共识营收 1370 亿美元（+288%）对应 EV/2027E 营收 9.5x…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.93
+        "triage_score": 0.93,
+        "origin_group": "radar"
       },
       {
         "id": "d0136",
@@ -265,7 +359,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Tony Xu, co-founder and CEO of DoorDash, on the Stanford football Saturday that became a company value. It was the fall of 2013, shortly after Xu and three fellow Stanford students started the company. Refunding every customer tha…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.79
+        "triage_score": 0.79,
+        "origin_group": "radar"
       },
       {
         "id": "d0137",
@@ -278,7 +373,40 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Why do technologies that look like bad ideas in one era become enormous companies in the next? Originally recorded in 2018, Brian McCullough and Chris Dixon trace the companies, failures, and accidents that built the modern intern…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.74
+        "triage_score": 0.74,
+        "origin_group": "radar"
+      }
+    ],
+    "Longevity": [
+      {
+        "id": "direct:e3a83e5824",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "为何坚持运动的我体检结果还是亮红灯？顶刊《metabolism》的答案：久坐如何独立于身体活动对身体健康产生影响",
+        "source": "Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO",
+        "origin_url": "https://pubmed.ncbi.nlm.nih.gov/40483777/",
+        "blog_rel_url": "../Longevity/index.html#blog=%E4%B8%BA%E4%BD%95%E5%9D%9A%E6%8C%81%E8%BF%90%E5%8A%A8%E7%9A%84%E6%88%91%E4%BD%93%E6%A3%80%E7%BB%93%E6%9E%9C%E8%BF%98%E6%98%AF%E4%BA%AE%E7%BA%A2%E7%81%AF%EF%BC%9F%E9%A1%B6%E5%88%8A%E3%80%8Ametabolism%E3%80%8B%E7%9A%84%E7%AD%94%E6%A1%88%EF%BC%9A%E4%B9%85%E5%9D%90%E5%A6%82%E4%BD%95%E7%8B%AC%E7%AB%8B%E4%BA%8E%E8%BA%AB%E4%BD%93%E6%B4%BB%E5%8A%A8%E5%AF%B9%E8%BA%AB%E4%BD%93%E5%81%A5%E5%BA%B7%E4%BA%A7%E7%94%9F%E5%BD%B1%E5%93%8D.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "本工作台推断，在长寿与代谢健康实践中，单次运动达标与打断连续屈曲久坐属于两条物理机制相异的时间尺度变量，无法互相替代为免死金牌。Restaino（2017）人体实验虽显示坐前 45 分钟骑行能缓冲随后 3 小时静坐对腘动脉 FMD 的急性破坏（维持 3.6 ± 0.7%），但仰卧状态下单纯保持髋膝 90 度弯曲 3 小时即可因动脉成角引发低剪切率与扰动血流，使 FMD 跌至 2.8 ± 0.91%，说明血管内皮对连续静止弯曲时长高度敏感…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-26T17:26:03+08:00"
+      },
+      {
+        "id": "direct:82f0802b84",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "临床研究|每日1000mg维生素C，连续4月，糖尿病患者胰岛素敏感性提升20%，让葡萄糖消耗能力提升56%！并改善肌肉胰岛素抵抗",
+        "source": "Deakin University / Free Radical Biology & Medicine (2016 RCT) · Nutrition & Diabetes (2026)",
+        "origin_url": "https://pubmed.ncbi.nlm.nih.gov/26774673/",
+        "blog_rel_url": "../Longevity/index.html#blog=%E4%B8%B4%E5%BA%8A%E7%A0%94%E7%A9%B6_%E6%AF%8F%E6%97%A51000mg%E7%BB%B4%E7%94%9F%E7%B4%A0C%EF%BC%8C%E8%BF%9E%E7%BB%AD4%E6%9C%88%EF%BC%8C%E7%B3%96%E5%B0%BF%E7%97%85%E6%82%A3%E8%80%85%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%95%8F%E6%84%9F%E6%80%A7%E6%8F%90%E5%8D%8720%25%EF%BC%8C%E8%AE%A9%E8%91%A1%E8%90%84%E7%B3%96%E6%B6%88%E8%80%97%E8%83%BD%E5%8A%9B%E6%8F%90%E5%8D%8756%25%EF%BC%81%E5%B9%B6%E6%94%B9%E5%96%84%E8%82%8C%E8%82%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "本工作台推断，每日 1000 mg 分次补充维生素 C 在代谢与抗炎干预中的定位，属于针对 2 型糖尿病等“高糖脂/高胰岛素氧化超载”状态的条件性缓冲工具，适用于缓解餐后或高胰岛素窗口的骨骼肌活性氧干扰（DCFH 氧化）及下调过高的先天免疫/急性期炎症信号（如 SAA1、TRAP1）并辅助降低收缩压；鉴于健康男性试验已证实无应激基线下不改善肌肉氧化还原稳态，且 GRADE 荟萃中长期降糖（HbA1c）证据确定性极低…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-26T17:26:00+08:00"
       }
     ]
   },
@@ -790,5 +918,97 @@
         "hits_30d": 7
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:665944b413",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
+      "source": "一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)",
+      "origin_url": "https://www.yimu.ai/zh-cn/ecosystem",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，一目科技从水务微光谱传感（SENTRA E0）切入具身视触觉（SENTRA T0）与 World Action Model 的工程主线具有清晰的物理信号自洽性——8 ms 响应与 5 mN 分辨率能够为触觉驱动强化学习提供纯视觉方案缺少的密集接触真值，且北京科研、南京 APEX 制造与苏州 CRO/3C 数采基地构成了完整的硬件制造与数据采集链路；但“开放生态标准”与“跨本体泛化”能否从厂商愿景转化为行业事实…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-26T18:19:51+08:00"
+    },
+    {
+      "id": "direct:77d4ca33f8",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "苹果背后的华人科学家，要做一家物理AI独角兽",
+      "source": "格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文",
+      "origin_url": "https://news.pedaily.cn/202611/572356.shtml",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，格秩科技能否真正兑现「物理 AI 领域的 Anthropic」路线，取决于能否在 2027 年内完成两项工程自证：其一，把团队已经经顶会检验的原生体素生成（Direct3D-S2/V3 的 SSA 与无 VAE 架构）和流式三维重建（MVSNet 与 LingBot-Map 的 GCT）进一步扩展为支持可微动力学、刚柔接触与形式化约束校验的统一基座，并发布可复现的公开基准对比数据…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-26T17:36:18+08:00"
+    },
+    {
+      "id": "direct:36ff1fc577",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "沈向洋刚讲了好多AI非共识啊",
+      "source": "MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)",
+      "origin_url": "https://github.com/bobzhang/minisql-moonbit-vs-rust",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，编程语言对智能体 token 成本的决定权正在从「语法写得短（Output 压缩 12%）」转向「少错、少重读与快验证（Input 与迭代轮次压缩）」：在 minisql 实测中，MoonBit 凭借无所有权注释与效应类型在代码密度上切实领先 Rust，但训练语料先验不足迫使每次调用重读 11.7k-token Primer 所增加的输入税（+\\$1.39）…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-26T17:27:47+08:00"
+    },
+    {
+      "id": "direct:e3a83e5824",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "为何坚持运动的我体检结果还是亮红灯？顶刊《metabolism》的答案：久坐如何独立于身体活动对身体健康产生影响",
+      "source": "Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO",
+      "origin_url": "https://pubmed.ncbi.nlm.nih.gov/40483777/",
+      "blog_rel_url": "../Longevity/index.html#blog=%E4%B8%BA%E4%BD%95%E5%9D%9A%E6%8C%81%E8%BF%90%E5%8A%A8%E7%9A%84%E6%88%91%E4%BD%93%E6%A3%80%E7%BB%93%E6%9E%9C%E8%BF%98%E6%98%AF%E4%BA%AE%E7%BA%A2%E7%81%AF%EF%BC%9F%E9%A1%B6%E5%88%8A%E3%80%8Ametabolism%E3%80%8B%E7%9A%84%E7%AD%94%E6%A1%88%EF%BC%9A%E4%B9%85%E5%9D%90%E5%A6%82%E4%BD%95%E7%8B%AC%E7%AB%8B%E4%BA%8E%E8%BA%AB%E4%BD%93%E6%B4%BB%E5%8A%A8%E5%AF%B9%E8%BA%AB%E4%BD%93%E5%81%A5%E5%BA%B7%E4%BA%A7%E7%94%9F%E5%BD%B1%E5%93%8D.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "本工作台推断，在长寿与代谢健康实践中，单次运动达标与打断连续屈曲久坐属于两条物理机制相异的时间尺度变量，无法互相替代为免死金牌。Restaino（2017）人体实验虽显示坐前 45 分钟骑行能缓冲随后 3 小时静坐对腘动脉 FMD 的急性破坏（维持 3.6 ± 0.7%），但仰卧状态下单纯保持髋膝 90 度弯曲 3 小时即可因动脉成角引发低剪切率与扰动血流，使 FMD 跌至 2.8 ± 0.91%，说明血管内皮对连续静止弯曲时长高度敏感…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-26T17:26:03+08:00"
+    },
+    {
+      "id": "direct:82f0802b84",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "临床研究|每日1000mg维生素C，连续4月，糖尿病患者胰岛素敏感性提升20%，让葡萄糖消耗能力提升56%！并改善肌肉胰岛素抵抗",
+      "source": "Deakin University / Free Radical Biology & Medicine (2016 RCT) · Nutrition & Diabetes (2026)",
+      "origin_url": "https://pubmed.ncbi.nlm.nih.gov/26774673/",
+      "blog_rel_url": "../Longevity/index.html#blog=%E4%B8%B4%E5%BA%8A%E7%A0%94%E7%A9%B6_%E6%AF%8F%E6%97%A51000mg%E7%BB%B4%E7%94%9F%E7%B4%A0C%EF%BC%8C%E8%BF%9E%E7%BB%AD4%E6%9C%88%EF%BC%8C%E7%B3%96%E5%B0%BF%E7%97%85%E6%82%A3%E8%80%85%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%95%8F%E6%84%9F%E6%80%A7%E6%8F%90%E5%8D%8720%25%EF%BC%8C%E8%AE%A9%E8%91%A1%E8%90%84%E7%B3%96%E6%B6%88%E8%80%97%E8%83%BD%E5%8A%9B%E6%8F%90%E5%8D%8756%25%EF%BC%81%E5%B9%B6%E6%94%B9%E5%96%84%E8%82%8C%E8%82%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "本工作台推断，每日 1000 mg 分次补充维生素 C 在代谢与抗炎干预中的定位，属于针对 2 型糖尿病等“高糖脂/高胰岛素氧化超载”状态的条件性缓冲工具，适用于缓解餐后或高胰岛素窗口的骨骼肌活性氧干扰（DCFH 氧化）及下调过高的先天免疫/急性期炎症信号（如 SAA1、TRAP1）并辅助降低收缩压；鉴于健康男性试验已证实无应激基线下不改善肌肉氧化还原稳态，且 GRADE 荟萃中长期降糖（HbA1c）证据确定性极低…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-26T17:26:00+08:00"
+    },
+    {
+      "id": "direct:97161f0c0e",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？",
+      "source": "GC AI 官方博客与融资公告 (Cecilia Ziniti / Bardia Pourvakil)",
+      "origin_url": "https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，GC AI 能在 36 个月实现 \\$40M ARR 与 139% NRR 的核心机制在于把企业法务对「容错下限」和「数据边界」的要求工程化为三层结构：运行时通过 Easy Prompt（<=3 步）、Orchestrator Node（<=50 步）、28 路并行 Playbook 子循环（<=6 步）与交付前 Verification Node 压低长上下文幻觉率…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-26T09:39:06+08:00"
+    }
+  ]
 }

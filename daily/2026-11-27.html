@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-27：AI应用与开发工具 · 宏观与金融 · AI产业与商业 · Longevity · 视频与传感器分析（10 篇一手研究更新：arXiv:2607.22807 · Northeastern University &amp; Wellesley College (Wu, Anderson, Guha)、Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)、Founders Podcast (David Senra) · founderspodcast.com &amp; Ask Sage、Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q、Dassault Systèmes · 2026 Capital Markets Day &amp; Blue Tokens）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-27：AI应用与开发工具 · AI产业与商业 · Longevity · 宏观与金融 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Google · Google Cloud · Google Developers、Cognition · Anthropic · Cursor (Anysphere) · Chroma、Cognition、Cognition · Devin · Cognizant · Fortune、Prompt神棍（原样转载今何在 2026-11-26 微博截图与九段原文））" />
   <meta property="og:title" content="研究日报 · 2026-11-27 | ResearchWorkbench" />
-  <meta property="og:description" content="AI应用与开发工具 · 宏观与金融 · AI产业与商业 · Longevity · 视频与传感器分析（10 篇一手研究更新：arXiv:2607.22807 · Northeastern University &amp; Wellesley College (Wu, Anderson, Guha)、Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)、Founders Podcast (David Senra) · founderspodcast.com &amp; Ask Sage、Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q、Dassault Systèmes · 2026 Capital Markets Day &amp; Blue Tokens）" />
+  <meta property="og:description" content="AI应用与开发工具 · AI产业与商业 · Longevity · 宏观与金融 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Google · Google Cloud · Google Developers、Cognition · Anthropic · Cursor (Anysphere) · Chroma、Cognition、Cognition · Devin · Cognizant · Fortune、Prompt神棍（原样转载今何在 2026-11-26 微博截图与九段原文））" />
   <title>研究日报 · 2026-11-27 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">AI应用与开发工具 · 宏观与金融 · AI产业与商业 · Longevity · 视频与传感器分析（10 篇一手研究更新：arXiv:2607.22807 · Northeastern University &amp; Wellesley College (Wu, Anderson, Guha)、Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)、Founders Podcast (David Senra) · founderspodcast.com &amp; Ask Sage、Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q、Dassault Systèmes · 2026 Capital Markets Day &amp; Blue Tokens）</span>
-        <span class="folio-stats">10 篇 · 5 赛道 · 6 候选</span>
+        <span class="folio-epigraph">AI应用与开发工具 · AI产业与商业 · Longevity · 宏观与金融 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Google · Google Cloud · Google Developers、Cognition · Anthropic · Cursor (Anysphere) · Chroma、Cognition、Cognition · Devin · Cognizant · Fortune、Prompt神棍（原样转载今何在 2026-11-26 微博截图与九段原文））</span>
+        <span class="folio-stats">18 篇（主动 8 · 推荐 10） · 5 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (10)</a>
+          <a href="#signals">当日更新 (18)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,11 +345,167 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">10 篇</span>
+        <span class="sec-aside">18 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (10)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (3)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (2)</button><button type="button" class="sig-pill" data-sec-filter="视频与传感器分析" aria-pressed="false">视频与传感器分析 (1)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (18)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (9)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (3)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (3)</button><button type="button" class="sig-pill" data-sec-filter="视频与传感器分析" aria-pressed="false">视频与传感器分析 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>8 篇</span></div>
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://one.google.com/about/google-ai-plans/" target="_blank" rel="noopener">Google · Google Cloud · Google Developers ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md">别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Google AI Pro 与 Ultra 实质上是将消费级存储及音视频会员与开发者算力打包捆绑的分发渠道，其中具备最高工程杠杆的是可通过独立凭证直接挂入自动化代理工作流的四大可编程入口（Antigravity 5 小时刷新代理池、Colab CCU 云端 GPU/TPU、Developer Program 月度 Cloud 赠金与 gwscli 工作区连接器），网页端对话限额只是辅助层。但在实际配置时…</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://one.google.com/about/google-ai-plans/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Google · Google Cloud · Google Developers) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_c94c7bfe_fig1.webp" alt="别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利" width="1240" height="960" loading="eager"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://cognition.com/blog/multi-agents-working" target="_blank" rel="noopener">Cognition · Anthropic · Cursor (Anysphere) · Chroma ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Multi-Agents_%20What%27s%20Actually%20Working.md">Multi-Agents: What&#x27;s Actually Working</a></h3>
+                      <p class="signal-takeaway">多 Agent 工程在 2026 年的真实收敛点在于把「隔离上下文的验证循环（Devin Review）」与「单请求/MCP 内部的跨智囊升级（Smart Friend / Advisor）」做成低耦合协作层，同时将代码写入主干锁在单线程路径上；决定 Cognition 能否守住技术护城河的关键，在于其专有 SWE 模型能否通过强化学习学会精确校准求助时机并维持低延迟高并发</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Multi-Agents_%20What%27s%20Actually%20Working.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://cognition.com/blog/multi-agents-working" target="_blank" rel="noopener" class="sig-act-ext">原件 (Cognition · Anthropic · Cursor (Anysphere) · Chroma) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig1.webp" alt="Multi-Agents: What&#x27;s Actually Working" width="1600" height="1063" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://cognition.com/blog/dont-build-multi-agents" target="_blank" rel="noopener">Cognition ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Don%E2%80%99t%20Build%20Multi-Agents.md">Don’t Build Multi-Agents</a></h3>
+                      <p class="signal-takeaway">2025 年 AI 编程代理的核心分水岭在于是否严格隔离「只读上下文压缩/检索」与「单线程状态写入」；在模型具备跨实例主动对齐隐式架构假设的能力之前，多代理角色编排框架（Swarm/AutoGen 式）增加的协调失真代价普遍大于并行收益</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Don%E2%80%99t%20Build%20Multi-Agents.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://cognition.com/blog/dont-build-multi-agents" target="_blank" rel="noopener" class="sig-act-ext">原件 (Cognition) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig1.webp" alt="Don’t Build Multi-Agents" width="1404" height="1228" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://cognition.com/blog/series-e" target="_blank" rel="noopener">Cognition · Devin · Cognizant · Fortune ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md">快速冲击 750 亿美元估值，Cognition凭什么？</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Cognition 估值半年内从 \$26B 跃升至 \$48B 并冲击 \$75B 的支撑逻辑已脱离单纯代码补全工具叙事，核心定价锚在于其用「混合模型路由器（Devin Fusion）+ 隔离企业网关 + FDE 驻场交付」将上游基础模型能力转化为可审计、可限权的异步组织劳动力，从而实现高客单企业扩张（如花旗 14,000 席与 Wayfair 1,600 席）及向非工程数据分析与跨职能运维（Tavrn、Rohlik）的外溢…</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://cognition.com/blog/series-e" target="_blank" rel="noopener" class="sig-act-ext">原件 (Cognition · Devin · Cognizant · Fortune) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig1.webp" alt="快速冲击 750 亿美元估值，Cognition凭什么？" width="1600" height="1202" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://mp.weixin.qq.com/s/GeOTHRLc2GYwUvrLY0SQ6A" target="_blank" rel="noopener">Prompt神棍（原样转载今何在 2026-11-26 微博截图与九段原文） ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%B8%8C%E6%9C%9B%E5%A4%A7%E5%AE%B6%E9%83%BD%E7%9C%8B%E7%9C%8B%E7%8C%B4%E5%AD%90%E5%AF%B9AI%E8%BF%99%E6%AE%B5%E5%8F%91%E8%A8%80.md">希望大家都看看猴子对AI这段发言</a></h3>
+                  <p class="signal-takeaway">今何在（猴子）该段发言的真正洞见不在站队科技乐观，而在于用「自耕农 vs 长工」的所有权边界拆穿了「人机对抗」叙事，并诚实留出「实物极丰但工资归零导致买不起食物」的分配悖论；但仅靠制造业技术通缩无法自动平抑资产集中与刚性服务通胀，若缺少二次分配重构，微观效率提升会直接放大宏观有效需求缺口</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%B8%8C%E6%9C%9B%E5%A4%A7%E5%AE%B6%E9%83%BD%E7%9C%8B%E7%9C%8B%E7%8C%B4%E5%AD%90%E5%AF%B9AI%E8%BF%99%E6%AE%B5%E5%8F%91%E8%A8%80.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/GeOTHRLc2GYwUvrLY0SQ6A" target="_blank" rel="noopener" class="sig-act-ext">原件 (Prompt神棍（原样转载今何在 2026-11-26 微博截图与九段原文）) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="Longevity">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">Longevity</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health" target="_blank" rel="noopener">Huberman Lab · PubMed (Tey 2016 / Maersk 2012 / Harlan 2023) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../Longevity/index.html#blog=How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md">How Sugar &amp; Processed Foods Impact Your Health | Dr. Robert Lustig</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Lustig 框架中最具临床与公共卫生穿透力的贡献，在于用 Maersk 2012 等影像学实证将糖危害的重心从「总脂肪/体重（BMI）」锚定至「肝、肌与内脏异位脂肪沉积及线粒体氧化效率」；但其在播客口述中对哥本哈根试验无糖汽水组体重变化与 Tey 2016 试验参数的记忆偏离，以及对自身担任首席医疗官的 BioLumen 纤维补剂与 KDD 商业重构项目的背书…</p>
+                  <div class="signal-actions"><a href="../Longevity/index.html#blog=How%20Sugar%20%26%20Processed%20Foods%20Impact%20Your%20Health%20_%20Dr.%20Robert%20Lustig.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health" target="_blank" rel="noopener" class="sig-act-ext">原件 (Huberman Lab · PubMed (Tey 2016 / Maersk 2012 / Harlan 2023)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/" target="_blank" rel="noopener">KeyBanc Capital Markets (17th AI x Software Benchmark) · SaaStr · ICONIQ Growth ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md">调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品</a></h3>
+                      <p class="signal-takeaway">本工作台推断，软件行业在 2026–2027 年的主导分化不在于“是否接入大模型”，而在于三道硬分水岭——第一，客户自建替代的真正豁免区只存在于深度掌控专有/授权数据、跨系统写入状态机（如 Salesforce 账户归属与高客单价审批流）或底层内容与安全基建的厂商，前端无状态工具层（如独立预约、浅层表单与简单自动化）已被压降至 20 分钟级自建边际成本；第二…</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/" target="_blank" rel="noopener" class="sig-act-ext">原件 (KeyBanc Capital Markets (17th AI x Software Benchmark) · SaaStr · ICONIQ Growth) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig1.webp" alt="调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品" width="924" height="1000" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">08</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/" target="_blank" rel="noopener">BeyondMath (Physics Factory / Developer Blog) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E4%BD%A0%E6%8F%90%E4%BE%9B%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E5%92%8C%E7%9B%AE%E6%A0%87%EF%BC%8CAI%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA%E6%9C%80%E5%A5%BD%E7%9A%84%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%EF%BC%9ABeyondMath%20Physics%20Factory.md">你提供仿真数据和目标，AI自动构建最好的代理模型：BeyondMath Physics Factory</a></h3>
+                      <p class="signal-takeaway">本工作台推断，BeyondMath Physics Factory 的差异化价值在于把工程物理代理模型的瓶颈从单纯拟合求解器结果前移到「约束驱动的参数化/无特征树几何批量生成（Cadgen2）+ 自动化架构搜索与超参调优（Forge）+ 秒级流场推理（Studio）」整条管线，并在 DrivAerML 基准上将精度预算优先分配给直接决定整车气动排序的表面压力与阻力系数（MAE 达 3 个 drag counts）…</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E4%BD%A0%E6%8F%90%E4%BE%9B%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E5%92%8C%E7%9B%AE%E6%A0%87%EF%BC%8CAI%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA%E6%9C%80%E5%A5%BD%E7%9A%84%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%EF%BC%9ABeyondMath%20Physics%20Factory.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/" target="_blank" rel="noopener" class="sig-act-ext">原件 (BeyondMath (Physics Factory / Developer Blog)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:8" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig2.webp" alt="你提供仿真数据和目标，AI自动构建最好的代理模型：BeyondMath Physics Factory" width="825" height="497" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>10 篇</span></div>
                 <article class="signal-item has-plate" data-sector="AI应用与开发工具">
                   <div class="signal-meta">
                     <span class="signal-idx">01</span>
@@ -335,7 +521,7 @@
                       <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20Best%20Programming%20Language%20for%20Tokenmaxxing_%20An%20Investigation%20of%20Coding%20Agent%20Behavior%20Across%20Programming%20L.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2607.22807" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv:2607.22807 · Northeastern University &amp; Wellesley College (Wu, Anderson, Guha)) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.png" alt="The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)" width="469" height="441" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.png" alt="The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)" width="469" height="441" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -440,24 +626,24 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="Longevity">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">07</span>
-                        <span class="signal-sec">Longevity</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../Longevity/index.html#blog=Replay_%20On%20Food%20as%20Medicine%20%282020%29.md">Replay: On Food as Medicine (2020)</a></h3>
-                      <p class="signal-takeaway">What if one of healthcare’s most powerful interventions isn’t a drug, but food? Originally recorded in 2020, this conversation looks at how nutrition could help prevent and manage chronic disease while lowering healthcare costs. J…</p>
-                      <div class="signal-actions"><a href="../Longevity/index.html#blog=Replay_%20On%20Food%20as%20Medicine%20%282020%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="Longevity">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">Longevity</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../Longevity/index.html#blog=Replay_%20On%20Food%20as%20Medicine%20%282020%29.md">Replay: On Food as Medicine (2020)</a></h3>
+                  <p class="signal-takeaway">What if one of healthcare’s most powerful interventions isn’t a drug, but food? Originally recorded in 2020, this conversation looks at how nutrition could help prevent and manage chronic disease while lowering healthcare costs. J…</p>
+                  <div class="signal-actions"><a href="../Longevity/index.html#blog=Replay_%20On%20Food%20as%20Medicine%20%282020%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="AI应用与开发工具">
                   <div class="signal-meta">
                     <span class="signal-idx">08</span>
@@ -473,29 +659,29 @@
                       <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/watch?v=TtOoLanFzGw" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:8" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_ec09de70_matrix.svg" alt="Why AI Has DHH Working 16-Hour Days" width="960" height="507" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate is-dark" data-living-key="d:8" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_ec09de70_fig1.webp" alt="Why AI Has DHH Working 16-Hour Days" width="770" height="1186" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="Longevity">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">09</span>
-                        <span class="signal-sec">Longevity</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4" target="_blank" rel="noopener">BMC Primary Care (Lahti et al., 2026) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../Longevity/index.html#blog=Physical%20Activity%20May%20Mitigate%20Midlife%20Cardiovascular%20Risks%20Linked%20to%20Sedentary%20Behavior%20%28BMC%20DOI_%2010.1186_s12.md">Physical Activity May Mitigate Midlife Cardiovascular Risks Linked to Sedentary Behavior (BMC DOI: 10.1186/s12875-026-03652-4)</a></h3>
-                      <p class="signal-takeaway">Research report (citing 2026 BMC study DOI 10.1186/s12875-026-03652-4) examining how physical activity interacts with and mitigates midlife cardiovascular risks associated with prolonged sedentary behavior.</p>
-                      <div class="signal-actions"><a href="../Longevity/index.html#blog=Physical%20Activity%20May%20Mitigate%20Midlife%20Cardiovascular%20Risks%20Linked%20to%20Sedentary%20Behavior%20%28BMC%20DOI_%2010.1186_s12.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4" target="_blank" rel="noopener" class="sig-act-ext">原件 (BMC Primary Care (Lahti et al., 2026)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="Longevity">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">09</span>
+                    <span class="signal-sec">Longevity</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4" target="_blank" rel="noopener">BMC Primary Care (Lahti et al., 2026) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../Longevity/index.html#blog=Physical%20Activity%20May%20Mitigate%20Midlife%20Cardiovascular%20Risks%20Linked%20to%20Sedentary%20Behavior%20%28BMC%20DOI_%2010.1186_s12.md">Physical Activity May Mitigate Midlife Cardiovascular Risks Linked to Sedentary Behavior (BMC DOI: 10.1186/s12875-026-03652-4)</a></h3>
+                  <p class="signal-takeaway">Research report (citing 2026 BMC study DOI 10.1186/s12875-026-03652-4) examining how physical activity interacts with and mitigates midlife cardiovascular risks associated with prolonged sedentary behavior.</p>
+                  <div class="signal-actions"><a href="../Longevity/index.html#blog=Physical%20Activity%20May%20Mitigate%20Midlife%20Cardiovascular%20Risks%20Linked%20to%20Sedentary%20Behavior%20%28BMC%20DOI_%2010.1186_s12.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4" target="_blank" rel="noopener" class="sig-act-ext">原件 (BMC Primary Care (Lahti et al., 2026)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="视频与传感器分析">
                   <div class="signal-meta">
                     <span class="signal-idx">10</span>
@@ -515,40 +701,52 @@
                     </div>
                   </div>
                 </article>
-                
+                </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">4 条</span>
+        <span class="sec-aside">6 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
             <tr>
+              <td class="col-sec">AI应用与开发工具</td>
+              <td class="col-src">Google · Google Cloud · Google Developers</td>
+              <td>本工作台推断，Google AI Pro 与 Ultra 实质上是将消费级存储及音视频会员与开发者算力打包捆绑的分发渠道，其中具备最高工程杠杆的是可通过独立凭证直接挂入自动化代理工作流的四大可编程入口（Antigravity 5…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI应用与开发工具</td>
+              <td class="col-src">Cognition · Devin · Cognizant · Fortune</td>
+              <td>本工作台推断，Cognition 估值半年内从 \$26B 跃升至 \$48B 并冲击 \$75B 的支撑逻辑已脱离单纯代码补全工具叙事，核心定价锚在于其用「混合模型路由器（Devin Fusion）+ 隔离企业网关 + FDE 驻场交付」将上游基础模型能…</td>
+            </tr>
+            
+            <tr>
               <td class="col-sec">宏观与金融</td>
-              <td class="col-src">Bisnow</td>
+              <td class="col-src">Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)</td>
               <td>跟进 open_question 中 2026-11-19 ING 5 亿美元数据中心贷款 BWIC 进展：据彭博及 Bisnow 报道，ING 打包出售约 12 笔数据中心贷款（含与 OpenAI/Oracle 新墨西哥州 Project…</td>
             </tr>
             
             <tr>
               <td class="col-sec">宏观与金融</td>
-              <td class="col-src">Caterpillar Inc.</td>
+              <td class="col-src">Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q</td>
               <td>Caterpillar Financial Services Corporation 提交 Form 8-K 非经常性融资公告，披露于 2026-11-13 发行 Series L 中期票据共 10 亿美元（2026-11-09 定价），包括 4 亿美元…</td>
             </tr>
             
             <tr>
               <td class="col-sec">宏观与金融</td>
-              <td class="col-src">Xometry, Inc. Investor Relations / SEC EDGAR (CIK 0001657573) / Siemens AG Official Releases</td>
+              <td class="col-src">Xometry, Inc. · SEC Form 8-K / Form 10-Q</td>
               <td>Xometry向SEC提交非经常性Form 8-K（Item 8.01）公告，于2026年11月5日发出赎回通知，计划在2026年11月20日赎回全部未转股的约8,500万美元2027年到期1.00%可转换优先票据（按100%本金加应计未付利息现金兑付）</td>
             </tr>
             
             <tr>
               <td class="col-sec">视频与传感器分析</td>
-              <td class="col-src">Jeff Pu 蒲得宇 (@sssjeffpu) · X账号</td>
+              <td class="col-src">Engadget (Filipe Espósito CAD 原始披露) · Apple iPhone Air 官方规格基准 (附 Jeff Pu 口径)</td>
               <td>MacRumors 援引广发证券（GF Securities）分析师 Jeff Pu（蒲得宇）供应链研究报告称，iPhone Air 2 预计增配 4800 万像素超广角后置镜头，并搭载 A20 Pro 芯片、C2 基带与 N2 无线芯片（6.5 英寸屏…</td>
             </tr>
             </tbody>
@@ -663,7 +861,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:1": {"title": "The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)", "sector": "AI应用与开发工具", "source": "arXiv:2607.22807 · Northeastern University & Wellesley College (Wu, Anderson, Guha)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20Best%20Programming%20Language%20for%20Tokenmaxxing_%20An%20Investigation%20of%20Coding%20Agent%20Behavior%20Across%20Programming%20L.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.png", "isDark": false, "w": 469, "h": 441}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_c0731531_matrix.svg", "isDark": false, "w": 960, "h": 491}]}, "d:2": {"title": "$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers", "sector": "宏观与金融", "source": "Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_575847fa_matrix.svg", "isDark": false, "w": 960, "h": 542}]}, "d:3": {"title": "[未决问题核验] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客", "sector": "AI产业与商业", "source": "Founders Podcast (David Senra) · founderspodcast.com & Ask Sage", "date": "2026-11-27", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_b75af5a1_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:4": {"title": "Caterpillar Financial Services Corporation Form 8-K: $1B Medium-Term Notes Series L Issuance", "sector": "宏观与金融", "source": "Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_68325e7a_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:5": {"title": "Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data", "sector": "AI应用与开发工具", "source": "Dassault Systèmes · 2026 Capital Markets Day & Blue Tokens", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_db056501_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:6": {"title": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027", "sector": "宏观与金融", "source": "Xometry, Inc. · SEC Form 8-K / Form 10-Q", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_8bb2857f_matrix.svg", "isDark": false, "w": 960, "h": 439}]}, "d:8": {"title": "Why AI Has DHH Working 16-Hour Days", "sector": "AI应用与开发工具", "source": "The a16z Show (a16z Podcast)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_ec09de70_matrix.svg", "isDark": false, "w": 960, "h": 507}]}, "d:10": {"title": "iPhone Air 2 and iPhone 18 Rumored to Feature Thicker Cameras", "sector": "视频与传感器分析", "source": "Engadget (Filipe Espósito CAD 原始披露) · Apple iPhone Air 官方规格基准 (附 Jeff Pu 口径)", "date": "2026-11-27", "blogUrl": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=iPhone%20Air%202%20and%20iPhone%2018%20Rumored%20to%20Feature%20Thicker%20Cameras.md", "frames": [{"src": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/blogs/assets/auto_5c67aafb_matrix.svg", "isDark": false, "w": 960, "h": 546}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利", "sector": "AI应用与开发工具", "source": "Google · Google Cloud · Google Developers", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_c94c7bfe_fig1.webp", "isDark": false, "w": 1240, "h": 960}]}, "u:2": {"title": "Multi-Agents: What's Actually Working", "sector": "AI应用与开发工具", "source": "Cognition · Anthropic · Cursor (Anysphere) · Chroma", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Multi-Agents_%20What%27s%20Actually%20Working.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig1.webp", "isDark": false, "w": 1600, "h": 1063}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig2.webp", "isDark": false, "w": 768, "h": 593}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig3.webp", "isDark": true, "w": 1060, "h": 872}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig4.webp", "isDark": false, "w": 686, "h": 564}]}, "u:3": {"title": "Don’t Build Multi-Agents", "sector": "AI应用与开发工具", "source": "Cognition", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Don%E2%80%99t%20Build%20Multi-Agents.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig1.webp", "isDark": false, "w": 1404, "h": 1228}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig2.webp", "isDark": false, "w": 1408, "h": 1232}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig3.webp", "isDark": false, "w": 1404, "h": 1230}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig4.webp", "isDark": false, "w": 1394, "h": 1218}]}, "u:4": {"title": "快速冲击 750 亿美元估值，Cognition凭什么？", "sector": "AI应用与开发工具", "source": "Cognition · Devin · Cognizant · Fortune", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig1.webp", "isDark": false, "w": 1600, "h": 1202}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig2.webp", "isDark": true, "w": 640, "h": 360}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig3.webp", "isDark": false, "w": 1600, "h": 1121}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig4.webp", "isDark": false, "w": 926, "h": 768}]}, "u:7": {"title": "调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品", "sector": "AI应用与开发工具", "source": "KeyBanc Capital Markets (17th AI x Software Benchmark) · SaaStr · ICONIQ Growth", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig1.webp", "isDark": false, "w": 924, "h": 1000}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig2.webp", "isDark": false, "w": 994, "h": 650}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig3.webp", "isDark": false, "w": 1000, "h": 625}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig4.webp", "isDark": false, "w": 996, "h": 608}]}, "u:8": {"title": "你提供仿真数据和目标，AI自动构建最好的代理模型：BeyondMath Physics Factory", "sector": "AI应用与开发工具", "source": "BeyondMath (Physics Factory / Developer Blog)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E4%BD%A0%E6%8F%90%E4%BE%9B%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E5%92%8C%E7%9B%AE%E6%A0%87%EF%BC%8CAI%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA%E6%9C%80%E5%A5%BD%E7%9A%84%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%EF%BC%9ABeyondMath%20Physics%20Factory.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig2.webp", "isDark": false, "w": 825, "h": 497}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig3.webp", "isDark": false, "w": 825, "h": 310}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig4.webp", "isDark": false, "w": 746, "h": 369}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig5.webp", "isDark": false, "w": 825, "h": 694}]}, "d:1": {"title": "The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)", "sector": "AI应用与开发工具", "source": "arXiv:2607.22807 · Northeastern University & Wellesley College (Wu, Anderson, Guha)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20Best%20Programming%20Language%20for%20Tokenmaxxing_%20An%20Investigation%20of%20Coding%20Agent%20Behavior%20Across%20Programming%20L.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.png", "isDark": false, "w": 469, "h": 441}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_c0731531_matrix.svg", "isDark": false, "w": 960, "h": 491}]}, "d:2": {"title": "$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers", "sector": "宏观与金融", "source": "Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_575847fa_matrix.svg", "isDark": false, "w": 960, "h": 542}]}, "d:3": {"title": "[未决问题核验] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客", "sector": "AI产业与商业", "source": "Founders Podcast (David Senra) · founderspodcast.com & Ask Sage", "date": "2026-11-27", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_b75af5a1_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:4": {"title": "Caterpillar Financial Services Corporation Form 8-K: $1B Medium-Term Notes Series L Issuance", "sector": "宏观与金融", "source": "Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_68325e7a_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:5": {"title": "Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data", "sector": "AI应用与开发工具", "source": "Dassault Systèmes · 2026 Capital Markets Day & Blue Tokens", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_db056501_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:6": {"title": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027", "sector": "宏观与金融", "source": "Xometry, Inc. · SEC Form 8-K / Form 10-Q", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_8bb2857f_matrix.svg", "isDark": false, "w": 960, "h": 439}]}, "d:8": {"title": "Why AI Has DHH Working 16-Hour Days", "sector": "AI应用与开发工具", "source": "The a16z Show (a16z Podcast)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_ec09de70_fig1.webp", "isDark": true, "w": 770, "h": 1186}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_ec09de70_matrix.svg", "isDark": false, "w": 960, "h": 507}]}, "d:10": {"title": "iPhone Air 2 and iPhone 18 Rumored to Feature Thicker Cameras", "sector": "视频与传感器分析", "source": "Engadget (Filipe Espósito CAD 原始披露) · Apple iPhone Air 官方规格基准 (附 Jeff Pu 口径)", "date": "2026-11-27", "blogUrl": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=iPhone%20Air%202%20and%20iPhone%2018%20Rumored%20to%20Feature%20Thicker%20Cameras.md", "frames": [{"src": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/blogs/assets/auto_5c67aafb_matrix.svg", "isDark": false, "w": 960, "h": 546}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -685,6 +883,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -698,6 +897,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

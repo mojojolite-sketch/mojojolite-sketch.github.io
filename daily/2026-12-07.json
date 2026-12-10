@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "weekday": "周一",
   "generated_at": "2026-12-07T03:36:44+00:00",
-  "headline": "视频与传感器分析 · 宏观与金融 · 分布式计算 · 具身智能 · AI产业与商业（9 篇一手研究更新：Airship AI Holdings, Inc. (NASDAQ: AISP · SEC Form 8-K)、Akamai Technologies, Inc. (SEC Form 8-K · 2026-11-12)、Akamai Technologies, Inc. (SEC Form 8-K)、Y Combinator (Built to a Billion) · Hubble Network 官方披露、Y Combinator (Shorts) · RATLOG 官方披露）",
+  "headline": "具身智能 · AI产业与商业 · AI应用与开发工具 · 分布式计算 · BookList · AI医药 · 视频与传感器分析 · 宏观与金融（17 篇主动收录 · 9 篇信源推荐：大连理工大学 & NVIDIA (NeDO 项目组)、Tim Pool Show、Linear、DeepSeek-AI、机器人前瞻（智东西））",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 9,
@@ -13,7 +13,9 @@
     "recommended_sources": 6,
     "open_questions": 232,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "direct_updates": 17,
+    "total_updates": 26
   },
   "top_signals": [
     {
@@ -27,7 +29,8 @@
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
       "takeaway": "Form 8-K (Item 2.02) furnishing Airship AI's Q3 2026 financial results press release for the period ended September 30, 2026 ($6.23M revenue, 56.2% gross margin, $28.3M firm-fixed-price backlog).",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 1.0
+      "triage_score": 1.0,
+      "origin_group": "radar"
     },
     {
       "id": "d0221",
@@ -40,7 +43,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "SEC Form 8-K reporting the closing of Akamai's private offering of $2.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2028 and 2031 (including full initial purchasers' option), to fund debt maturities an…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.99
+      "triage_score": 0.99,
+      "origin_group": "radar"
     },
     {
       "id": "d0222",
@@ -53,7 +57,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "SEC Form 8-K disclosing Project Plans 2 and 3 under a Master Services Agreement with Anthropic, PBC to supply dedicated cloud computing capacity and managed support services valued at approximately $11.6 billion over a seven-year …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0216",
@@ -66,7 +71,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a te…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.93
+      "triage_score": 0.93,
+      "origin_group": "radar"
     },
     {
       "id": "d0217",
@@ -79,7 +85,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured $3.8B in launch reservations. The founders met studying aerospace engineering in Germany…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "origin_group": "radar"
     },
     {
       "id": "d0223",
@@ -92,7 +99,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Open-source benchmark built on Newton and Isaac Lab-Arena (UC Berkeley, Siemens, NVIDIA) evaluating Variational Automation across six industrial/medical manipulation task classes (tool sorting, tool hanging, gear meshing, syringe …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.85
+      "triage_score": 0.85,
+      "origin_group": "radar"
     },
     {
       "id": "d0218",
@@ -105,7 +113,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     },
     {
       "id": "d0225",
@@ -118,7 +127,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "2026-12-03，Sequoia Capital 合伙人 Shaun Maguire 在 X 发文批评科技界处理近期后量子密码学（PQC）与 AI 风险披露的方式，指出负责任披露与推动加密标准加速升级值得肯定，但模糊表态引发市场恐慌（比特币一度下跌逾 15% 至约 5.1 万美元）损害公众对 AI 的信任",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.61
+      "triage_score": 0.61,
+      "origin_group": "radar"
     },
     {
       "id": "d0219",
@@ -131,50 +141,207 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.6
+      "triage_score": 0.6,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
     {
+      "sector": "具身智能",
+      "source": "大连理工大学 & NVIDIA (NeDO 项目组)",
+      "metric_text": "该成果显著缓解了柔性物体动力学内层求解的速度-精度矛盾，但由于传统几何碰撞检测与截断仍占据单步 64.9% 的耗时，且刚柔耦合、多传感仿真与 Sim2Real 闭环尚在系统之外…",
+      "url": "https://zhoujingyu.com/nedo/"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "Linear",
+      "metric_text": "Linear 的实证轨迹表明，当产品本身达到极高工艺标准时，品质会转化为直接的商业引力与极高净收入留存（177% NRR），使小团队在不依赖重度营销投放的前提下实现盈利并迈过 1 亿美元 ARR 门槛",
+      "url": "https://linear.app/now/why-is-quality-so-rare"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "DeepSeek-AI",
+      "metric_text": "本工作台基于 DeepSeek 一手部署文档与 API 定价测算认为，DeepSeek V4.1 Flash 缓存命中输入低至 0.003 美元/百万 Token（较未命中低 50 倍）源自「模型侧 CED 非对称激活 + 1/8 SSD 压缩」与「系统侧…",
+      "url": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "机器人前瞻（智东西）",
+      "metric_text": "本工作台研判，截至 2026 年 12 月 7 日，DeepSeek 对外股权投资呈现极高赛道集中度——除 1 家 100% 控股的北京研发子公司外，公开可查的 4 笔外部投资（宇树科技、理格万物、Winverse AI、上海温宇瓦力科技）全部落在机器人与…",
+      "url": "https://tech.ifeng.com/c/8yezQTN7quw"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Shanghai AI Laboratory (Physical Intelligence Team)",
+      "metric_text": "上海人工智能实验室通过 SageVLA-A2 验证了“长程视觉历史 + 显式文本进度推理 + FDM/IDM 双向未来图像自回归”对单一预训练权重泛化能力的杠杆效应（真机零样本均分由 π0.5 的 40.9% 跃升至 80.7%），且推理期可选跳过文本实现…",
+      "url": "https://arxiv.org/abs/2612.06090"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers",
+      "metric_text": "本工作台推断，2026 年机器人学习论文版图已形成“高校主导总量扩张、产业界主导范式定义”的明确分化——中国高校虽然包揽全库 10,308 篇的总量前列，但决定领域注意力流向的 Top 50 高引区有 60.5% 的引用集中于…",
+      "url": "https://jiafei1224.github.io/top10robotlearning2026.github.io/"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "The Pragmatic Engineer · Anthropic",
+      "metric_text": "本工作台推断，当基座实验室内部超过 80% 的代码由代理生成、合并吞吐冲上日均 3 万次量级时，软件工程真正的稀缺壁垒与成本中心已从「生成代码」彻底迁移至「可验证信号设计（Verification Oracle）与通用 CPU/沙盒状态底座」",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "The Pragmatic Engineer · Anthropic",
+      "metric_text": "Anthropic 将线上 Python 服务无隐私泄露地改造为字节指纹 Oracle 并在半年内以非 Rust 专家团队榨出 70% CPU 降幅，同时用脑手分离将云端 Agent CPU 压缩至三分之一…",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露",
+      "metric_text": "本工作台判断，宁南山对两岸「外围与腰部半导体规模追赶」的实证捕捉准确——截至 2026Q2–Q3，大陆已在标准/利基存储（长鑫 403 亿美元对比台湾三强 152 亿美元）、IC 设计总盘（IDC 亚太占比 45% vs 40%）及除台积电外的晶圆代工（中…",
+      "url": "https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Rocket Lab Q3 2026 Form 10-Q (SEC EDGAR) · Ford & Revolution Space (2026-11-23)",
+      "metric_text": "本工作台推断，Ford 通过 Industrial Platform LLC 投资 Revolution Space 印证了商业航天从作坊式定制向工业化批产演进的行业共识，但两家主体所处的实证阶段存在代际差异——Rocket Lab 依托 Q3 2026…",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+    },
+    {
+      "sector": "AI医药",
+      "source": "Nature · Tencent AI for Life Sciences Lab (ORIDTP)",
+      "metric_text": "本工作台推断，ORIDTP 用 8 张 NVIDIA V100（32G）与 1,532 对 PDBbind 核心亲和力数据跑出 GLP-1R/GCGR 与 PD-1/CTLA-4 双适应症临床前先导分子，直接证明在当前生物医药 Scaling Law 尚未…",
+      "url": "https://doi.org/10.1038/s41586-026-11338-1"
+    },
+    {
       "sector": "视频与传感器分析",
-      "source": "SEC EDGAR",
+      "source": "Airship AI Holdings, Inc. (NASDAQ: AISP · SEC Form 8-K)",
       "metric_text": "Form 8-K (Item 2.02) furnishing Airship AI's Q3 2026 financial results press release for the period ended September 30, 2026…",
       "url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426009547/airsp_8k.htm"
     },
     {
       "sector": "宏观与金融",
-      "source": "Akamai Technologies, Inc.",
+      "source": "Akamai Technologies, Inc. (SEC Form 8-K · 2026-11-12)",
       "metric_text": "SEC Form 8-K reporting the closing of Akamai's private offering of $2.5 billion aggregate principal amount of 1.00% Convertible…",
-      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm"
     },
     {
       "sector": "分布式计算",
-      "source": "Akamai Technologies, Inc.",
+      "source": "Akamai Technologies, Inc. (SEC Form 8-K)",
       "metric_text": "SEC Form 8-K disclosing Project Plans 2 and 3 under a Master Services Agreement with Anthropic, PBC to supply dedicated cloud…",
-      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000091/akam-20260918.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm"
     },
     {
       "sector": "分布式计算",
-      "source": "Y Combinator",
+      "source": "Y Combinator (Built to a Billion) · Hubble Network 官方披露",
       "metric_text": "But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away…",
       "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4"
     },
     {
       "sector": "分布式计算",
-      "source": "Y Combinator",
+      "source": "Y Combinator (Shorts) · RATLOG 官方披露",
       "metric_text": "During the batch, they secured $3.8B in launch reservations.",
       "url": "https://www.youtube.com/shorts/FZcj_5EorEU"
     },
     {
       "sector": "宏观与金融",
-      "source": "Shaun Maguire",
+      "source": "Shaun Maguire (@shaunmmaguire) · Michael Saylor (@saylor) · BNB Chain · Anthropic PQC Joint Statement",
       "metric_text": "2026-12-03，Sequoia Capital 合伙人 Shaun Maguire 在 X 发文批评科技界处理近期后量子密码学（PQC）与 AI 风险披露的方式，指出负责任披露与推动加密标准加速升级值得肯定，但模糊表态引发市场恐慌（比特币一度下跌逾…",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700"
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
     }
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:e32d9f9c82",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "英伟达研究员说“仿真已解决”：柔体仿真跑进手机浏览器，具身训练卡点松动了？",
+        "source": "大连理工大学 & NVIDIA (NeDO 项目组)",
+        "origin_url": "https://zhoujingyu.com/nedo/",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%A0%94%E7%A9%B6%E5%91%98%E8%AF%B4%E2%80%9C%E4%BB%BF%E7%9C%9F%E5%B7%B2%E8%A7%A3%E5%86%B3%E2%80%9D%EF%BC%9A%E6%9F%94%E4%BD%93%E4%BB%BF%E7%9C%9F%E8%B7%91%E8%BF%9B%E6%89%8B%E6%9C%BA%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%8C%E5%85%B7%E8%BA%AB%E8%AE%AD%E7%BB%83%E5%8D%A1%E7%82%B9%E6%9D%BE%E5%8A%A8%E4%BA%86%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "（本工作台基于论文实证与产业上下文研判）NeDO 通过将轻量神经网络严格限定为“只读一阶梯度的迭代更新器”，并把物理能量方程与 DAT 硬防穿模约束保留在外部循环中，以 11.4 万参数与 98 分钟单卡训练验证了可变形体求解的跨几何、跨本构泛化能力；该成果显著缓解了柔性物体动力学内层求解的速度-精度矛盾，但由于传统几何碰撞检测与截断仍占据单步 64.9% 的耗时，且刚柔耦合、多传感仿真与 Sim2Real 闭环尚在系统之外…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T21:03:12+08:00"
+      },
+      {
+        "id": "direct:ae26533c64",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "具身智能的仿真热潮，又回来了？",
+        "source": "智见RoboWeek（特约作者：虚时科技CTO 何泳澔）",
+        "origin_url": "https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "何泳澔（虚时科技）认为，基础模型借助代码与物理引擎正在打通具身仿真的生成与控制瓶颈，具身智能研发与交付必须超越单向的 Real2Sim2Real，升级为融合真机失败回流与回归测试沉淀的 Real-Sim Loop，从而把交付第一现场前移至仿真环境并在 2027 年成为具身商业落地的行业标配",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T16:08:14+08:00"
+      },
+      {
+        "id": "direct:6887097a8b",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随",
+        "source": "Shanghai AI Laboratory (Physical Intelligence Team)",
+        "origin_url": "https://arxiv.org/abs/2612.06090",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "上海人工智能实验室通过 SageVLA-A2 验证了“长程视觉历史 + 显式文本进度推理 + FDM/IDM 双向未来图像自回归”对单一预训练权重泛化能力的杠杆效应（真机零样本均分由 π0.5 的 40.9% 跃升至 80.7%），且推理期可选跳过文本实现 128.6 ms 低延迟控制；但本工作台研判，其零样本边界目前仍锁定在预训练已见双臂平台（ARX-ACONE/LIFT2）上的任务与物体组合泛化…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T16:08:10+08:00"
+      },
+      {
+        "id": "direct:c915c1074e",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "2026 年具身智能领域引用量最高的 50 篇论文",
+        "source": "Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers",
+        "origin_url": "https://jiafei1224.github.io/top10robotlearning2026.github.io/",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，2026 年机器人学习论文版图已形成“高校主导总量扩张、产业界主导范式定义”的明确分化——中国高校虽然包揽全库 10,308 篇的总量前列，但决定领域注意力流向的 Top 50 高引区有 60.5% 的引用集中于 NVIDIA、Physical Intelligence、阿里巴巴、蚂蚁灵波、Xiaomi 与 BeingBeyond 等具备大规模视频算力与真机集群的产业主体…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T12:48:38+08:00"
+      },
+      {
+        "id": "direct:c7c8879263",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "解读｜具身智能进入后训练时代，谁来为模型建造物理世界？",
+        "source": "Lightwheel (光轮智能) · RoboFinals RL-Env / Kyle Vedder / MIT PEAR / Google",
+        "origin_url": "https://lightwheel.ai/robofinals-rl-env",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E8%BF%9B%E5%85%A5%E5%90%8E%E8%AE%AD%E7%BB%83%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%B0%81%E6%9D%A5%E4%B8%BA%E6%A8%A1%E5%9E%8B%E5%BB%BA%E9%80%A0%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断：参照 Kyle Vedder 关于 Real2Sim2Real 为机器人学习最后研究议程的论断与光轮智能 RoboFinals RL-Env、MIT PEAR 的工程及实证进展，具身智能基模跨越 Zero-shot 门槛后，竞争瓶颈正在从单纯采集遥操作示范转向规模化供给真实任务分布、实测校准物理属性及分钟级长程因果一致的可交互 RL 物理世界；能否借助 Agent 自动建场与参库沉淀飞轮压低高保真环境边际成本，同时经得起真机迁移分母检验…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T09:28:37+08:00"
+      },
+      {
+        "id": "direct:04dc861a59",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "刚刚，苏度用9个LLM验证自家S1，缓解了大家的部署焦虑。",
+        "source": "苏度科技（sudo robotics）官方博客",
+        "origin_url": "https://www.sudo.ai/blog/sudo-skill-foundation-model",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C%E8%8B%8F%E5%BA%A6%E7%94%A89%E4%B8%AALLM%E9%AA%8C%E8%AF%81%E8%87%AA%E5%AE%B6S1%EF%BC%8C%E7%BC%93%E8%A7%A3%E4%BA%86%E5%A4%A7%E5%AE%B6%E7%9A%84%E9%83%A8%E7%BD%B2%E7%84%A6%E8%99%91%E3%80%82.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，在通用多模态大模型尚无法将全链路视觉-力觉闭环推理延迟压入 100 ms 以内且单次调用成本未降两个量级前，具身智能最先跑通商业交付的形态是「可插拔通用 LLM 语义规划（S2）+ 跨本体高频力控基础技能（S1）」的硬解耦分工；苏度科技借由九款开闭源 LLM（含大量国产轻量化 Flash 模型）验证 S2 商品化替换可行性，把护城河锚定在工业与服务现场的抗扰动执行成功率与无 LLM 固定节拍交付上…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T09:01:39+08:00"
+      },
       {
         "id": "d0223",
         "sector": "具身智能",
@@ -186,10 +353,103 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Open-source benchmark built on Newton and Isaac Lab-Arena (UC Berkeley, Siemens, NVIDIA) evaluating Variational Automation across six industrial/medical manipulation task classes (tool sorting, tool hanging, gear meshing, syringe …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.85
+        "triage_score": 0.85,
+        "origin_group": "radar"
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "direct:3a64ce7df5",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司",
+        "source": "Linear",
+        "origin_url": "https://linear.app/now/why-is-quality-so-rare",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "Karri Saarinen 认为在 AI 大幅降低代码与界面生成边际成本的背景下，决定软件护城河的不再是开发速度与指标堆砌，而是创作者不可外包的判断力、Taste 与对「无名的品质」的持续投入；Linear 的实证轨迹表明，当产品本身达到极高工艺标准时，品质会转化为直接的商业引力与极高净收入留存（177% NRR），使小团队在不依赖重度营销投放的前提下实现盈利并迈过 1 亿美元 ARR 门槛",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T18:37:05+08:00"
+      },
+      {
+        "id": "direct:ec57e74b4c",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer",
+        "source": "The Pragmatic Engineer · Anthropic",
+        "origin_url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，当基座实验室内部超过 80% 的代码由代理生成、合并吞吐冲上日均 3 万次量级时，软件工程真正的稀缺壁垒与成本中心已从「生成代码」彻底迁移至「可验证信号设计（Verification Oracle）与通用 CPU/沙盒状态底座」。Anthropic 将线上 Python 服务无隐私泄露地改造为字节指纹 Oracle 并在半年内以非 Rust 专家团队榨出 70% CPU 降幅，同时用脑手分离将云端 Agent CPU 压缩至三分之一…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T11:20:37+08:00"
+      },
+      {
+        "id": "direct:31fe3786ae",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "硬件研发从Waterfall、Iterative走向Agentic（中）：Agentic系统工程5级成熟度模型",
+        "source": "Flow Engineering 官方发布（flowengineering.com）",
+        "origin_url": "https://www.flowengineering.com/blog/ai-handbook",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E7%A1%AC%E4%BB%B6%E7%A0%94%E5%8F%91%E4%BB%8EWaterfall%E3%80%81Iterative%E8%B5%B0%E5%90%91Agentic%EF%BC%88%E4%B8%AD%EF%BC%89%EF%BC%9AAgentic%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B5%E7%BA%A7%E6%88%90%E7%86%9F%E5%BA%A6%E6%A8%A1%E5%9E%8B.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "据 Flow Engineering 创始人 Pari Singh 在官网手册导论及 Flow v3 架构阐释，软件定义与自主化硬件的真正瓶颈已从单点计算速度转移至跨子系统变更审查覆盖率（Coverage），未来系统工程师的最高杠杆工作从手工维护文档与单点执行转向构建版本化、可监控、制约 Agents 行为边界的 Harness 元系统…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T09:32:00+08:00"
       }
     ],
     "分布式计算": [
+      {
+        "id": "direct:5b03568238",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "DeepSeek的低价底气：超11万TB缓存池曝光！",
+        "source": "DeepSeek-AI",
+        "origin_url": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台基于 DeepSeek 一手部署文档与 API 定价测算认为，DeepSeek V4.1 Flash 缓存命中输入低至 0.003 美元/百万 Token（较未命中低 50 倍）源自「模型侧 CED 非对称激活 + 1/8 SSD 压缩」与「系统侧 100 PiB 独立 3FS 存储池 + 10+2 纠删码 + GDR 异步预取 + SWA 有界重放」协同耦合的结果…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T18:21:17+08:00"
+      },
+      {
+        "id": "direct:96b7981afa",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观",
+        "source": "宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露",
+        "origin_url": "https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台判断，宁南山对两岸「外围与腰部半导体规模追赶」的实证捕捉准确——截至 2026Q2–Q3，大陆已在标准/利基存储（长鑫 403 亿美元对比台湾三强 152 亿美元）、IC 设计总盘（IDC 亚太占比 45% vs 40%）及除台积电外的晶圆代工（中芯超联电 38.2%、华虹超世界先进与力积电、晶合超力积电）三线完成营收反超；但该推演将「外围营收体量反超」线性外推至「全产业最终超越」…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T10:48:48+08:00"
+      },
+      {
+        "id": "direct:13490b1ae3",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "福特把汽车工业带进太空，Rocket Lab的真正优势浮出水面",
+        "source": "Rocket Lab Q3 2026 Form 10-Q (SEC EDGAR) · Ford & Revolution Space (2026-11-23)",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%A6%8F%E7%89%B9%E6%8A%8A%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E5%B8%A6%E8%BF%9B%E5%A4%AA%E7%A9%BA%EF%BC%8CRocket%20Lab%E7%9A%84%E7%9C%9F%E6%AD%A3%E4%BC%98%E5%8A%BF%E6%B5%AE%E5%87%BA%E6%B0%B4%E9%9D%A2.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台推断，Ford 通过 Industrial Platform LLC 投资 Revolution Space 印证了商业航天从作坊式定制向工业化批产演进的行业共识，但两家主体所处的实证阶段存在代际差异——Rocket Lab 依托 Q3 2026 Space Systems \\$214.76M 单季营收（占总营收 80.2%）、\\$3.57B 在手积压订单及 Sinclair Interplanetary/SolAero/GEOST/Mynaric…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T09:02:40+08:00"
+      },
       {
         "id": "d0222",
         "sector": "分布式计算",
@@ -201,7 +461,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "SEC Form 8-K disclosing Project Plans 2 and 3 under a Master Services Agreement with Anthropic, PBC to supply dedicated cloud computing capacity and managed support services valued at approximately $11.6 billion over a seven-year …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       },
       {
         "id": "d0216",
@@ -214,7 +475,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a te…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.93
+        "triage_score": 0.93,
+        "origin_group": "radar"
       },
       {
         "id": "d0217",
@@ -227,10 +489,56 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured $3.8B in launch reservations. The founders met studying aerospace engineering in Germany…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
+      {
+        "id": "direct:051400edd8",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "马斯克最新采访：人类已经在“奇点”里了，五年实现「全民超高收入」，AI 消除一切贫困、饥饿",
+        "source": "Tim Pool Show",
+        "origin_url": "https://www.youtube.com/watch?v=JtqP8AufO64",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%9C%80%E6%96%B0%E9%87%87%E8%AE%BF%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%B7%B2%E7%BB%8F%E5%9C%A8%E2%80%9C%E5%A5%87%E7%82%B9%E2%80%9D%E9%87%8C%E4%BA%86%EF%BC%8C%E4%BA%94%E5%B9%B4%E5%AE%9E%E7%8E%B0%E3%80%8C%E5%85%A8%E6%B0%91%E8%B6%85%E9%AB%98%E6%94%B6%E5%85%A5%E3%80%8D%EF%BC%8CAI%20%E6%B6%88%E9%99%A4%E4%B8%80%E5%88%87%E8%B4%AB%E5%9B%B0%E3%80%81%E9%A5%A5%E9%A5%BF.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本场专访清晰揭示了马斯克在 2026 年底「AI 奇点叙事」背后的核心商业逻辑与实证张力。一方面，数字世界的智能通缩已在前沿数学证明（Claude 辅助完成黎曼猜想 Lean 证明）、内容批量生成（AI 视频与新闻写作）及代理工作流（GrokBot）中呈现陡峭斜率，马斯克试图将特斯拉（Optimus 产线切换与 Cybercab 租赁车队）和 SpaceXAI（X 实时数据独占与算力基础设施）共同锚定为「老龄化债务危机下的供给侧生产力解药」；另一方面…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T19:06:37+08:00"
+      },
+      {
+        "id": "direct:984ac5bc94",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "DeepSeek 又投了家机器人，无产品无客户",
+        "source": "机器人前瞻（智东西）",
+        "origin_url": "https://tech.ifeng.com/c/8yezQTN7quw",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=DeepSeek%20%E5%8F%88%E6%8A%95%E4%BA%86%E5%AE%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E6%97%A0%E4%BA%A7%E5%93%81%E6%97%A0%E5%AE%A2%E6%88%B7.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本工作台研判，截至 2026 年 12 月 7 日，DeepSeek 对外股权投资呈现极高赛道集中度——除 1 家 100% 控股的北京研发子公司外，公开可查的 4 笔外部投资（宇树科技、理格万物、Winverse AI、上海温宇瓦力科技）全部落在机器人与具身智能领域，体现出「重顶尖技术团队、轻早期商业营收、本体靠长锁定期战配绑定、大脑靠早期投资试错」的生态期权逻辑",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T17:36:31+08:00"
+      },
+      {
+        "id": "direct:e6b56c95dd",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会",
+        "source": "XVC（XVC和朋友们）",
+        "origin_url": "https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=LLM%E4%BC%9A%E5%90%9E%E5%99%AC%E4%B8%80%E5%88%87%E5%90%97%EF%BC%9A%E8%B0%88%E8%B0%88%E6%88%91%E8%AE%A4%E4%B8%BA%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84AI%E6%8A%95%E8%B5%84%E6%9C%BA%E4%BC%9A.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "XVC（孜然排骨）认为，LLM 作为通用智能基础设施确实会削弱单纯软件功能公司的壁垒，但不会吞噬未曾被完整记录与充分理解的物理世界；未来被低估的 AI 投资机会在于能够改造实验或交互方式、高效率获取稀缺正向物理反馈，并依靠「AI 设计工具—真实世界采集—专有模型迭代」闭环持续积累独有数据的软硬件及生物技术公司",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T13:42:33+08:00"
+      },
       {
         "id": "d0218",
         "sector": "AI产业与商业",
@@ -242,7 +550,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       },
       {
         "id": "d0219",
@@ -255,7 +564,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.6
+        "triage_score": 0.6,
+        "origin_group": "radar"
       }
     ],
     "宏观与金融": [
@@ -270,7 +580,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "SEC Form 8-K reporting the closing of Akamai's private offering of $2.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2028 and 2031 (including full initial purchasers' option), to fund debt maturities an…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.99
+        "triage_score": 0.99,
+        "origin_group": "radar"
       },
       {
         "id": "d0225",
@@ -283,7 +594,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "2026-12-03，Sequoia Capital 合伙人 Shaun Maguire 在 X 发文批评科技界处理近期后量子密码学（PQC）与 AI 风险披露的方式，指出负责任披露与推动加密标准加速升级值得肯定，但模糊表态引发市场恐慌（比特币一度下跌逾 15% 至约 5.1 万美元）损害公众对 AI 的信任",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.61
+        "triage_score": 0.61,
+        "origin_group": "radar"
       }
     ],
     "视频与传感器分析": [
@@ -298,7 +610,42 @@
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
         "takeaway": "Form 8-K (Item 2.02) furnishing Airship AI's Q3 2026 financial results press release for the period ended September 30, 2026 ($6.23M revenue, 56.2% gross margin, $28.3M firm-fixed-price backlog).",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 1.0
+        "triage_score": 1.0,
+        "origin_group": "radar"
+      }
+    ],
+    "AI医药": [
+      {
+        "id": "direct:9f3e67736f",
+        "origin_group": "direct",
+        "sector": "AI医药",
+        "title": "不做药的腾讯做出了比司美格鲁肽更强的多肽，为什么值得每一个AIDD从业者反思？",
+        "source": "Nature · Tencent AI for Life Sciences Lab (ORIDTP)",
+        "origin_url": "https://doi.org/10.1038/s41586-026-11338-1",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E4%B8%8D%E5%81%9A%E8%8D%AF%E7%9A%84%E8%85%BE%E8%AE%AF%E5%81%9A%E5%87%BA%E4%BA%86%E6%AF%94%E5%8F%B8%E7%BE%8E%E6%A0%BC%E9%B2%81%E8%82%BD%E6%9B%B4%E5%BC%BA%E7%9A%84%E5%A4%9A%E8%82%BD%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%80%BC%E5%BE%97%E6%AF%8F%E4%B8%80%E4%B8%AAAIDD%E4%BB%8E%E4%B8%9A%E8%80%85%E5%8F%8D%E6%80%9D%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+        "takeaway": "本工作台推断，ORIDTP 用 8 张 NVIDIA V100（32G）与 1,532 对 PDBbind 核心亲和力数据跑出 GLP-1R/GCGR 与 PD-1/CTLA-4 双适应症临床前先导分子，直接证明在当前生物医药 Scaling Law 尚未跨越临界点（AI 真实研发赋能处于 30%–40% 区间）的阶段…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T09:02:08+08:00"
+      }
+    ],
+    "BookList": [
+      {
+        "id": "direct:279ab8c6ba",
+        "origin_group": "direct",
+        "sector": "BookList",
+        "title": "用「运气」做可迭代的现实实验！",
+        "source": "Richard Wiseman · 《The Luck Factor》(Skeptical Inquirer / UHRA)",
+        "origin_url": "https://uhra.herts.ac.uk/id/eprint/2319/1/902384.pdf",
+        "blog_rel_url": "../BookList/index.html#blog=%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md",
+        "has_blog": true,
+        "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
+        "takeaway": "《The Luck Factor》的核心价值不在励志归因，而在用「报纸 250 美元提示」与「中心光点焦虑实验」实证了焦虑对人类外周信息感知的物理窄化效应（超过三分之一受试者漏看显眼异常信号）；对于研究与投资决策而言，降低紧绷度、制度化保持跨界随机采样（打破果园局部耗竭）以及建立情绪止损机制，能够实质性扩大非对称机会暴露面，但仍须以 Luck School 缺少盲测对照与原著全本尚存缺口为前提谨慎引用具体改善比例",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-07T10:26:56+08:00"
       }
     ]
   },
@@ -1037,5 +1384,262 @@
         "hits_30d": 0
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:e32d9f9c82",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "英伟达研究员说“仿真已解决”：柔体仿真跑进手机浏览器，具身训练卡点松动了？",
+      "source": "大连理工大学 & NVIDIA (NeDO 项目组)",
+      "origin_url": "https://zhoujingyu.com/nedo/",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%A0%94%E7%A9%B6%E5%91%98%E8%AF%B4%E2%80%9C%E4%BB%BF%E7%9C%9F%E5%B7%B2%E8%A7%A3%E5%86%B3%E2%80%9D%EF%BC%9A%E6%9F%94%E4%BD%93%E4%BB%BF%E7%9C%9F%E8%B7%91%E8%BF%9B%E6%89%8B%E6%9C%BA%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%8C%E5%85%B7%E8%BA%AB%E8%AE%AD%E7%BB%83%E5%8D%A1%E7%82%B9%E6%9D%BE%E5%8A%A8%E4%BA%86%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "（本工作台基于论文实证与产业上下文研判）NeDO 通过将轻量神经网络严格限定为“只读一阶梯度的迭代更新器”，并把物理能量方程与 DAT 硬防穿模约束保留在外部循环中，以 11.4 万参数与 98 分钟单卡训练验证了可变形体求解的跨几何、跨本构泛化能力；该成果显著缓解了柔性物体动力学内层求解的速度-精度矛盾，但由于传统几何碰撞检测与截断仍占据单步 64.9% 的耗时，且刚柔耦合、多传感仿真与 Sim2Real 闭环尚在系统之外…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T21:03:12+08:00"
+    },
+    {
+      "id": "direct:051400edd8",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "马斯克最新采访：人类已经在“奇点”里了，五年实现「全民超高收入」，AI 消除一切贫困、饥饿",
+      "source": "Tim Pool Show",
+      "origin_url": "https://www.youtube.com/watch?v=JtqP8AufO64",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%9C%80%E6%96%B0%E9%87%87%E8%AE%BF%EF%BC%9A%E4%BA%BA%E7%B1%BB%E5%B7%B2%E7%BB%8F%E5%9C%A8%E2%80%9C%E5%A5%87%E7%82%B9%E2%80%9D%E9%87%8C%E4%BA%86%EF%BC%8C%E4%BA%94%E5%B9%B4%E5%AE%9E%E7%8E%B0%E3%80%8C%E5%85%A8%E6%B0%91%E8%B6%85%E9%AB%98%E6%94%B6%E5%85%A5%E3%80%8D%EF%BC%8CAI%20%E6%B6%88%E9%99%A4%E4%B8%80%E5%88%87%E8%B4%AB%E5%9B%B0%E3%80%81%E9%A5%A5%E9%A5%BF.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本场专访清晰揭示了马斯克在 2026 年底「AI 奇点叙事」背后的核心商业逻辑与实证张力。一方面，数字世界的智能通缩已在前沿数学证明（Claude 辅助完成黎曼猜想 Lean 证明）、内容批量生成（AI 视频与新闻写作）及代理工作流（GrokBot）中呈现陡峭斜率，马斯克试图将特斯拉（Optimus 产线切换与 Cybercab 租赁车队）和 SpaceXAI（X 实时数据独占与算力基础设施）共同锚定为「老龄化债务危机下的供给侧生产力解药」；另一方面…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T19:06:37+08:00"
+    },
+    {
+      "id": "direct:3a64ce7df5",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司",
+      "source": "Linear",
+      "origin_url": "https://linear.app/now/why-is-quality-so-rare",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "Karri Saarinen 认为在 AI 大幅降低代码与界面生成边际成本的背景下，决定软件护城河的不再是开发速度与指标堆砌，而是创作者不可外包的判断力、Taste 与对「无名的品质」的持续投入；Linear 的实证轨迹表明，当产品本身达到极高工艺标准时，品质会转化为直接的商业引力与极高净收入留存（177% NRR），使小团队在不依赖重度营销投放的前提下实现盈利并迈过 1 亿美元 ARR 门槛",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T18:37:05+08:00"
+    },
+    {
+      "id": "direct:5b03568238",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "DeepSeek的低价底气：超11万TB缓存池曝光！",
+      "source": "DeepSeek-AI",
+      "origin_url": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台基于 DeepSeek 一手部署文档与 API 定价测算认为，DeepSeek V4.1 Flash 缓存命中输入低至 0.003 美元/百万 Token（较未命中低 50 倍）源自「模型侧 CED 非对称激活 + 1/8 SSD 压缩」与「系统侧 100 PiB 独立 3FS 存储池 + 10+2 纠删码 + GDR 异步预取 + SWA 有界重放」协同耦合的结果…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T18:21:17+08:00"
+    },
+    {
+      "id": "direct:984ac5bc94",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "DeepSeek 又投了家机器人，无产品无客户",
+      "source": "机器人前瞻（智东西）",
+      "origin_url": "https://tech.ifeng.com/c/8yezQTN7quw",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=DeepSeek%20%E5%8F%88%E6%8A%95%E4%BA%86%E5%AE%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%8C%E6%97%A0%E4%BA%A7%E5%93%81%E6%97%A0%E5%AE%A2%E6%88%B7.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本工作台研判，截至 2026 年 12 月 7 日，DeepSeek 对外股权投资呈现极高赛道集中度——除 1 家 100% 控股的北京研发子公司外，公开可查的 4 笔外部投资（宇树科技、理格万物、Winverse AI、上海温宇瓦力科技）全部落在机器人与具身智能领域，体现出「重顶尖技术团队、轻早期商业营收、本体靠长锁定期战配绑定、大脑靠早期投资试错」的生态期权逻辑",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T17:36:31+08:00"
+    },
+    {
+      "id": "direct:ae26533c64",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "具身智能的仿真热潮，又回来了？",
+      "source": "智见RoboWeek（特约作者：虚时科技CTO 何泳澔）",
+      "origin_url": "https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "何泳澔（虚时科技）认为，基础模型借助代码与物理引擎正在打通具身仿真的生成与控制瓶颈，具身智能研发与交付必须超越单向的 Real2Sim2Real，升级为融合真机失败回流与回归测试沉淀的 Real-Sim Loop，从而把交付第一现场前移至仿真环境并在 2027 年成为具身商业落地的行业标配",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T16:08:14+08:00"
+    },
+    {
+      "id": "direct:6887097a8b",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随",
+      "source": "Shanghai AI Laboratory (Physical Intelligence Team)",
+      "origin_url": "https://arxiv.org/abs/2612.06090",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "上海人工智能实验室通过 SageVLA-A2 验证了“长程视觉历史 + 显式文本进度推理 + FDM/IDM 双向未来图像自回归”对单一预训练权重泛化能力的杠杆效应（真机零样本均分由 π0.5 的 40.9% 跃升至 80.7%），且推理期可选跳过文本实现 128.6 ms 低延迟控制；但本工作台研判，其零样本边界目前仍锁定在预训练已见双臂平台（ARX-ACONE/LIFT2）上的任务与物体组合泛化…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T16:08:10+08:00"
+    },
+    {
+      "id": "direct:e6b56c95dd",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会",
+      "source": "XVC（XVC和朋友们）",
+      "origin_url": "https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=LLM%E4%BC%9A%E5%90%9E%E5%99%AC%E4%B8%80%E5%88%87%E5%90%97%EF%BC%9A%E8%B0%88%E8%B0%88%E6%88%91%E8%AE%A4%E4%B8%BA%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84AI%E6%8A%95%E8%B5%84%E6%9C%BA%E4%BC%9A.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "XVC（孜然排骨）认为，LLM 作为通用智能基础设施确实会削弱单纯软件功能公司的壁垒，但不会吞噬未曾被完整记录与充分理解的物理世界；未来被低估的 AI 投资机会在于能够改造实验或交互方式、高效率获取稀缺正向物理反馈，并依靠「AI 设计工具—真实世界采集—专有模型迭代」闭环持续积累独有数据的软硬件及生物技术公司",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T13:42:33+08:00"
+    },
+    {
+      "id": "direct:c915c1074e",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "2026 年具身智能领域引用量最高的 50 篇论文",
+      "source": "Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers",
+      "origin_url": "https://jiafei1224.github.io/top10robotlearning2026.github.io/",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，2026 年机器人学习论文版图已形成“高校主导总量扩张、产业界主导范式定义”的明确分化——中国高校虽然包揽全库 10,308 篇的总量前列，但决定领域注意力流向的 Top 50 高引区有 60.5% 的引用集中于 NVIDIA、Physical Intelligence、阿里巴巴、蚂蚁灵波、Xiaomi 与 BeingBeyond 等具备大规模视频算力与真机集群的产业主体…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T12:48:38+08:00"
+    },
+    {
+      "id": "direct:ec57e74b4c",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "和 Anthropic 的平台工程负责人探讨，2026 年是如何开发软件的？丨The Pragmatic Engineer",
+      "source": "The Pragmatic Engineer · Anthropic",
+      "origin_url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，当基座实验室内部超过 80% 的代码由代理生成、合并吞吐冲上日均 3 万次量级时，软件工程真正的稀缺壁垒与成本中心已从「生成代码」彻底迁移至「可验证信号设计（Verification Oracle）与通用 CPU/沙盒状态底座」。Anthropic 将线上 Python 服务无隐私泄露地改造为字节指纹 Oracle 并在半年内以非 Rust 专家团队榨出 70% CPU 降幅，同时用脑手分离将云端 Agent CPU 压缩至三分之一…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T11:20:37+08:00"
+    },
+    {
+      "id": "direct:96b7981afa",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观",
+      "source": "宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露",
+      "origin_url": "https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台判断，宁南山对两岸「外围与腰部半导体规模追赶」的实证捕捉准确——截至 2026Q2–Q3，大陆已在标准/利基存储（长鑫 403 亿美元对比台湾三强 152 亿美元）、IC 设计总盘（IDC 亚太占比 45% vs 40%）及除台积电外的晶圆代工（中芯超联电 38.2%、华虹超世界先进与力积电、晶合超力积电）三线完成营收反超；但该推演将「外围营收体量反超」线性外推至「全产业最终超越」…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T10:48:48+08:00"
+    },
+    {
+      "id": "direct:279ab8c6ba",
+      "origin_group": "direct",
+      "sector": "BookList",
+      "title": "用「运气」做可迭代的现实实验！",
+      "source": "Richard Wiseman · 《The Luck Factor》(Skeptical Inquirer / UHRA)",
+      "origin_url": "https://uhra.herts.ac.uk/id/eprint/2319/1/902384.pdf",
+      "blog_rel_url": "../BookList/index.html#blog=%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md",
+      "has_blog": true,
+      "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
+      "takeaway": "《The Luck Factor》的核心价值不在励志归因，而在用「报纸 250 美元提示」与「中心光点焦虑实验」实证了焦虑对人类外周信息感知的物理窄化效应（超过三分之一受试者漏看显眼异常信号）；对于研究与投资决策而言，降低紧绷度、制度化保持跨界随机采样（打破果园局部耗竭）以及建立情绪止损机制，能够实质性扩大非对称机会暴露面，但仍须以 Luck School 缺少盲测对照与原著全本尚存缺口为前提谨慎引用具体改善比例",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T10:26:56+08:00"
+    },
+    {
+      "id": "direct:31fe3786ae",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "硬件研发从Waterfall、Iterative走向Agentic（中）：Agentic系统工程5级成熟度模型",
+      "source": "Flow Engineering 官方发布（flowengineering.com）",
+      "origin_url": "https://www.flowengineering.com/blog/ai-handbook",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E7%A1%AC%E4%BB%B6%E7%A0%94%E5%8F%91%E4%BB%8EWaterfall%E3%80%81Iterative%E8%B5%B0%E5%90%91Agentic%EF%BC%88%E4%B8%AD%EF%BC%89%EF%BC%9AAgentic%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B5%E7%BA%A7%E6%88%90%E7%86%9F%E5%BA%A6%E6%A8%A1%E5%9E%8B.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "据 Flow Engineering 创始人 Pari Singh 在官网手册导论及 Flow v3 架构阐释，软件定义与自主化硬件的真正瓶颈已从单点计算速度转移至跨子系统变更审查覆盖率（Coverage），未来系统工程师的最高杠杆工作从手工维护文档与单点执行转向构建版本化、可监控、制约 Agents 行为边界的 Harness 元系统…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T09:32:00+08:00"
+    },
+    {
+      "id": "direct:c7c8879263",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "解读｜具身智能进入后训练时代，谁来为模型建造物理世界？",
+      "source": "Lightwheel (光轮智能) · RoboFinals RL-Env / Kyle Vedder / MIT PEAR / Google",
+      "origin_url": "https://lightwheel.ai/robofinals-rl-env",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E8%BF%9B%E5%85%A5%E5%90%8E%E8%AE%AD%E7%BB%83%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%B0%81%E6%9D%A5%E4%B8%BA%E6%A8%A1%E5%9E%8B%E5%BB%BA%E9%80%A0%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断：参照 Kyle Vedder 关于 Real2Sim2Real 为机器人学习最后研究议程的论断与光轮智能 RoboFinals RL-Env、MIT PEAR 的工程及实证进展，具身智能基模跨越 Zero-shot 门槛后，竞争瓶颈正在从单纯采集遥操作示范转向规模化供给真实任务分布、实测校准物理属性及分钟级长程因果一致的可交互 RL 物理世界；能否借助 Agent 自动建场与参库沉淀飞轮压低高保真环境边际成本，同时经得起真机迁移分母检验…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T09:28:37+08:00"
+    },
+    {
+      "id": "direct:13490b1ae3",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "福特把汽车工业带进太空，Rocket Lab的真正优势浮出水面",
+      "source": "Rocket Lab Q3 2026 Form 10-Q (SEC EDGAR) · Ford & Revolution Space (2026-11-23)",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%A6%8F%E7%89%B9%E6%8A%8A%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E5%B8%A6%E8%BF%9B%E5%A4%AA%E7%A9%BA%EF%BC%8CRocket%20Lab%E7%9A%84%E7%9C%9F%E6%AD%A3%E4%BC%98%E5%8A%BF%E6%B5%AE%E5%87%BA%E6%B0%B4%E9%9D%A2.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台推断，Ford 通过 Industrial Platform LLC 投资 Revolution Space 印证了商业航天从作坊式定制向工业化批产演进的行业共识，但两家主体所处的实证阶段存在代际差异——Rocket Lab 依托 Q3 2026 Space Systems \\$214.76M 单季营收（占总营收 80.2%）、\\$3.57B 在手积压订单及 Sinclair Interplanetary/SolAero/GEOST/Mynaric…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T09:02:40+08:00"
+    },
+    {
+      "id": "direct:9f3e67736f",
+      "origin_group": "direct",
+      "sector": "AI医药",
+      "title": "不做药的腾讯做出了比司美格鲁肽更强的多肽，为什么值得每一个AIDD从业者反思？",
+      "source": "Nature · Tencent AI for Life Sciences Lab (ORIDTP)",
+      "origin_url": "https://doi.org/10.1038/s41586-026-11338-1",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E4%B8%8D%E5%81%9A%E8%8D%AF%E7%9A%84%E8%85%BE%E8%AE%AF%E5%81%9A%E5%87%BA%E4%BA%86%E6%AF%94%E5%8F%B8%E7%BE%8E%E6%A0%BC%E9%B2%81%E8%82%BD%E6%9B%B4%E5%BC%BA%E7%9A%84%E5%A4%9A%E8%82%BD%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%80%BC%E5%BE%97%E6%AF%8F%E4%B8%80%E4%B8%AAAIDD%E4%BB%8E%E4%B8%9A%E8%80%85%E5%8F%8D%E6%80%9D%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+      "takeaway": "本工作台推断，ORIDTP 用 8 张 NVIDIA V100（32G）与 1,532 对 PDBbind 核心亲和力数据跑出 GLP-1R/GCGR 与 PD-1/CTLA-4 双适应症临床前先导分子，直接证明在当前生物医药 Scaling Law 尚未跨越临界点（AI 真实研发赋能处于 30%–40% 区间）的阶段…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T09:02:08+08:00"
+    },
+    {
+      "id": "direct:04dc861a59",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "刚刚，苏度用9个LLM验证自家S1，缓解了大家的部署焦虑。",
+      "source": "苏度科技（sudo robotics）官方博客",
+      "origin_url": "https://www.sudo.ai/blog/sudo-skill-foundation-model",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C%E8%8B%8F%E5%BA%A6%E7%94%A89%E4%B8%AALLM%E9%AA%8C%E8%AF%81%E8%87%AA%E5%AE%B6S1%EF%BC%8C%E7%BC%93%E8%A7%A3%E4%BA%86%E5%A4%A7%E5%AE%B6%E7%9A%84%E9%83%A8%E7%BD%B2%E7%84%A6%E8%99%91%E3%80%82.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，在通用多模态大模型尚无法将全链路视觉-力觉闭环推理延迟压入 100 ms 以内且单次调用成本未降两个量级前，具身智能最先跑通商业交付的形态是「可插拔通用 LLM 语义规划（S2）+ 跨本体高频力控基础技能（S1）」的硬解耦分工；苏度科技借由九款开闭源 LLM（含大量国产轻量化 Flash 模型）验证 S2 商品化替换可行性，把护城河锚定在工业与服务现场的抗扰动执行成功率与无 LLM 固定节拍交付上…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-07T09:01:39+08:00"
+    }
+  ]
 }

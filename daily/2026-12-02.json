@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "weekday": "周三",
   "generated_at": "2026-12-02T03:49:39+00:00",
-  "headline": "宏观与金融 · AI产业与商业 · 具身智能（8 篇一手研究更新：Founders Podcast、罗正宜、arXiv:2610.17748 · I3L、arXiv:2611.33963 · Targeted Adaptation）",
+  "headline": "分布式计算 · AI产业与商业 · Longevity · 具身智能 · AI训练与数据 · 宏观与金融（7 篇主动收录 · 8 篇信源推荐：NuvaCore · Sequoia Capital · TechCrunch、Aries Global & TechCrunch (via General Catalyst CVF)、Aging Cell (West China Hospital, Sichuan University)、Tsinghua University · Peking University · Galbot (arXiv:2611.37854)、elsewhere (@吴睿睿)）",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 8,
@@ -13,7 +13,9 @@
     "recommended_sources": 6,
     "open_questions": 218,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "direct_updates": 7,
+    "total_updates": 15
   },
   "top_signals": [
     {
@@ -27,7 +29,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "Jacob Hirshman is the co-founder of Erebor , a national bank he started with Palmer Luckey in May 2025. A lawyer who has spent his career in financial services regulation, Jacob saw that the new administration was likely to start …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0187",
@@ -40,7 +43,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Nothing CEO Carl Pei on why he personally reviews every expense in his company, even a $40 employee gym charge: \"I get an email every time there's an expense even if it's like a $40 gym expense from one of our employees I get copi…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0188",
@@ -53,7 +57,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "NVIDIA GEAR Lab 高级研究科学家罗正宜（Zhengyi Luo）2026年11月18日在宾夕法尼亚大学 GRASP Lab SFI Seminar 的受邀报告录像（其个人主页同步更新了该报告与 X 帖子链接），系统梳理人形机器人研究从全身动作追踪（SONIC）向世界动作模型与全身移动操作（GRAIL、CHIP、CHORD）的演进",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.85
+      "triage_score": 0.85,
+      "origin_group": "radar"
     },
     {
       "id": "d0193",
@@ -66,7 +71,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Policies trained offline from teleoperated demonstrations can degrade outside their training distribution. This gap is particularly acute in long-horizon whole-body mobile manipulation, where long horizons amplify compounding erro…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.84
+      "triage_score": 0.84,
+      "origin_group": "radar"
     },
     {
       "id": "d0194",
@@ -79,7 +85,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "World-Action Models (WAMs) are a promising new paradigm of robot manipulation policies that jointly generate future video and actions. Successful manipulation requires both identifying where to interact and modeling how the robot …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
+      "triage_score": 0.83,
+      "origin_group": "radar"
     },
     {
       "id": "d0191",
@@ -92,7 +99,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.59
+      "triage_score": 0.59,
+      "origin_group": "radar"
     },
     {
       "id": "d0192",
@@ -105,7 +113,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.58
+      "triage_score": 0.58,
+      "origin_group": "radar"
     },
     {
       "id": "d0195",
@@ -118,11 +127,30 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Sam Altman 在 X 宣布 OpenAI 开始向小部分企业客户测试 Private Inference（属于 OpenAI Private Intelligence 体系），结合机密计算硬件、零数据留存（ZDR）与自动化安全审查机制，确保推理过程中的提示词与输出对 OpenAI 员工不可见",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.47
+      "triage_score": 0.47,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
+    {
+      "sector": "分布式计算",
+      "source": "NuvaCore · Sequoia Capital · TechCrunch",
+      "metric_text": "本工作台推断，NuvaCore 以尚无硅片实证的极早期阶段即锁定超 \\$2.2B 目标估值，定价核心在于市场对“AI Agent 触发通用 CPU 顺序计算短缺”的叙事重估，以及 Gerard Williams III、John Bruno、Ram…",
+      "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+    },
+    {
+      "sector": "AI训练与数据",
+      "source": "elsewhere (@吴睿睿)",
+      "metric_text": "当前 \\$300M–\\$2.5B 一级市场高估值数据公司的定价同时计入了“短期高毛利 ToB 集成卖水”与“远期 Neo Lab 垂直模型期权”，但这两者存在天然张力：一方面模型厂自身快速内部化数据筛选与自博弈管线（外采淘汰率已极高，且 3 个月数据保质期…",
+      "url": "https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Core Matter (Michelle Sun)",
+      "metric_text": "本工作台推断，具身智能的产业价值正从纯粹“出货台数与纯数据外包”向“现场作业控制权与干预闭环效率”集中——通用大模型已可在真机盲测中直接接管底层控制且 API 租用低至 \\$2/hr，独立数据外包商（仅获统计融资额 0.7%）若不转向自有部署运营，将在车企…",
+      "url": "https://stateofphysical.ai/"
+    },
     {
       "sector": "AI产业与商业",
       "source": "Founders Podcast",
@@ -132,6 +160,36 @@
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:e265cf8aa9",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能",
+        "source": "Tsinghua University · Peking University · Galbot (arXiv:2611.37854)",
+        "origin_url": "https://arxiv.org/abs/2611.37854v1",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，ALV 的核心工程贡献在于将“全身跟踪器物理可执行性”从后验筛选指标前移为动作潜空间的构造约束，并通过四流 RVQ 词表与有界前瞻重规划，在未改变底层全身跟踪器接口的前提下显著压低了长程扰动跌倒率并提升了少样本 VLA 迁移上限（HumanoidArena +16.7 个百分点、SIMPLE +74 个回合）；但在商业与工程落地验证上…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T13:06:32+08:00"
+      },
+      {
+        "id": "direct:3ec9707b1f",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "2026具身智能年度复盘：数据与部署走向融合",
+        "source": "Core Matter (Michelle Sun)",
+        "origin_url": "https://stateofphysical.ai/",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%B9%B4%E5%BA%A6%E5%A4%8D%E7%9B%98%EF%BC%9A%E6%95%B0%E6%8D%AE%E4%B8%8E%E9%83%A8%E7%BD%B2%E8%B5%B0%E5%90%91%E8%9E%8D%E5%90%88.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，具身智能的产业价值正从纯粹“出货台数与纯数据外包”向“现场作业控制权与干预闭环效率”集中——通用大模型已可在真机盲测中直接接管底层控制且 API 租用低至 \\$2/hr，独立数据外包商（仅获统计融资额 0.7%）若不转向自有部署运营，将在车企/制造商自建产线训练场（\\$2.1bn 资本集中）与稀缺上游执行器/磁材/机床产能的双重夹击下丧失议价权…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T08:15:32+08:00"
+      },
       {
         "id": "d0188",
         "sector": "具身智能",
@@ -143,7 +201,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "NVIDIA GEAR Lab 高级研究科学家罗正宜（Zhengyi Luo）2026年11月18日在宾夕法尼亚大学 GRASP Lab SFI Seminar 的受邀报告录像（其个人主页同步更新了该报告与 X 帖子链接），系统梳理人形机器人研究从全身动作追踪（SONIC）向世界动作模型与全身移动操作（GRAIL、CHIP、CHORD）的演进",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.85
+        "triage_score": 0.85,
+        "origin_group": "radar"
       },
       {
         "id": "d0193",
@@ -156,7 +215,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Policies trained offline from teleoperated demonstrations can degrade outside their training distribution. This gap is particularly acute in long-horizon whole-body mobile manipulation, where long horizons amplify compounding erro…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.84
+        "triage_score": 0.84,
+        "origin_group": "radar"
       },
       {
         "id": "d0194",
@@ -169,10 +229,75 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "World-Action Models (WAMs) are a promising new paradigm of robot manipulation policies that jointly generate future video and actions. Successful manipulation requires both identifying where to interact and modeling how the robot …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
+        "triage_score": 0.83,
+        "origin_group": "radar"
+      }
+    ],
+    "分布式计算": [
+      {
+        "id": "direct:bd0a09c113",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU",
+        "source": "NuvaCore · Sequoia Capital · TechCrunch",
+        "origin_url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台推断，NuvaCore 以尚无硅片实证的极早期阶段即锁定超 \\$2.2B 目标估值，定价核心在于市场对“AI Agent 触发通用 CPU 顺序计算短缺”的叙事重估，以及 Gerard Williams III、John Bruno、Ram Srinivasan 原 Nuvia 班底的稀缺执行溢价；后续能否兑现这一估值…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T13:42:54+08:00"
+      }
+    ],
+    "AI训练与数据": [
+      {
+        "id": "direct:5550596290",
+        "origin_group": "direct",
+        "sector": "AI训练与数据",
+        "title": "数据公司一个个都太神了",
+        "source": "elsewhere (@吴睿睿)",
+        "origin_url": "https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "当前 \\$300M–\\$2.5B 一级市场高估值数据公司的定价同时计入了“短期高毛利 ToB 集成卖水”与“远期 Neo Lab 垂直模型期权”，但这两者存在天然张力：一方面模型厂自身快速内部化数据筛选与自博弈管线（外采淘汰率已极高，且 3 个月数据保质期逼迫供应商持续承担研发前置成本），另一方面一旦数商借助 UniPat Fellows 等路径向模型主体演进并触及核心算法/权重竞争…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T12:05:27+08:00"
+      },
+      {
+        "id": "direct:761b2c0a54",
+        "origin_group": "direct",
+        "sector": "AI训练与数据",
+        "title": "一个小人物在数据江湖",
+        "source": "elsewhere (@吴睿睿)",
+        "origin_url": "https://mp.weixin.qq.com/s/8oocJVWsxYB5pccJMo7mpA",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E4%B8%80%E4%B8%AA%E5%B0%8F%E4%BA%BA%E7%89%A9%E5%9C%A8%E6%95%B0%E6%8D%AE%E6%B1%9F%E6%B9%96.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "AI 训练数据行业正在发生剧烈的价值上移：静态爬取与众包转售（“三源里集市”）处于不可逆的通缩通道，而水下灰产依靠“API 中转轨迹截取”和“破产企业轨迹收购”赚取的只是模型厂合规外包与高价值轨迹供给青黄不接时期的窗口套利；随着上游集成商（明星数商）掌握实验室直连通道与沙盒验证标准、叠加合规监管收紧，无自主环境生成与验证能力的纯中间倒爷将在 12–18 个月内被挤出核心采购预算",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T12:05:24+08:00"
       }
     ],
     "AI产业与商业": [
+      {
+        "id": "direct:24d2f4e935",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件",
+        "source": "Aries Global & TechCrunch (via General Catalyst CVF)",
+        "origin_url": "https://www.aries.global/newsroom/aries-global-general-catalyst",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本工作台推断，Aries Global 的核心壁垒建立在结构化资金与微软企业生态卡位两项非对称要素之上：用 CVF 收益分成替代高稀释股权与硬约束杠杆来购买软件存量客户关系，并在微软 CSP 全面切换至“席位+用量”混合 AI 计费与 Active Directory 混合身份治理的关键节点连续控股 AppXite、Work 365 与 IS Decisions，使集团掌握了跨多级渠道的真实交易流与权限控制面…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T13:35:02+08:00"
+      },
       {
         "id": "d0187",
         "sector": "AI产业与商业",
@@ -184,7 +309,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Nothing CEO Carl Pei on why he personally reviews every expense in his company, even a $40 employee gym charge: \"I get an email every time there's an expense even if it's like a $40 gym expense from one of our employees I get copi…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       },
       {
         "id": "d0191",
@@ -197,7 +323,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.59
+        "triage_score": 0.59,
+        "origin_group": "radar"
       },
       {
         "id": "d0192",
@@ -210,7 +337,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.58
+        "triage_score": 0.58,
+        "origin_group": "radar"
       },
       {
         "id": "d0195",
@@ -223,7 +351,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Sam Altman 在 X 宣布 OpenAI 开始向小部分企业客户测试 Private Inference（属于 OpenAI Private Intelligence 体系），结合机密计算硬件、零数据留存（ZDR）与自动化安全审查机制，确保推理过程中的提示词与输出对 OpenAI 员工不可见",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.47
+        "triage_score": 0.47,
+        "origin_group": "radar"
       }
     ],
     "宏观与金融": [
@@ -238,7 +367,25 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "Jacob Hirshman is the co-founder of Erebor , a national bank he started with Palmer Luckey in May 2025. A lawyer who has spent his career in financial services regulation, Jacob saw that the new administration was likely to start …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
+      }
+    ],
+    "Longevity": [
+      {
+        "id": "direct:d84ac2a3b4",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸",
+        "source": "Aging Cell (West China Hospital, Sichuan University)",
+        "origin_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/",
+        "blog_rel_url": "../Longevity/index.html#blog=%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "本工作台推断，这篇 Aging Cell 论文的扎实价值在于用果蝇遗传上位性（InR RNAi / InR-CA）、抗生素清零与粪菌移植对照实验把蘑菇水提物中的丰度第一代谢物 HER 从笼统的“抗氧化或益生元”叙事中剥离出来，给出了“食品小分子通过衰减衰老 ISC 过度激活的胰岛素/AKT 信号而非通过菌群介导来维持上皮稳态”的清晰因果链；但该成果目前仅停留在无脊椎动物（果蝇）与体外人源类器官层面…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-02T13:18:52+08:00"
       }
     ]
   },
@@ -1112,5 +1259,112 @@
         "hits_30d": 6
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:bd0a09c113",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU",
+      "source": "NuvaCore · Sequoia Capital · TechCrunch",
+      "origin_url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台推断，NuvaCore 以尚无硅片实证的极早期阶段即锁定超 \\$2.2B 目标估值，定价核心在于市场对“AI Agent 触发通用 CPU 顺序计算短缺”的叙事重估，以及 Gerard Williams III、John Bruno、Ram Srinivasan 原 Nuvia 班底的稀缺执行溢价；后续能否兑现这一估值…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T13:42:54+08:00"
+    },
+    {
+      "id": "direct:24d2f4e935",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件",
+      "source": "Aries Global & TechCrunch (via General Catalyst CVF)",
+      "origin_url": "https://www.aries.global/newsroom/aries-global-general-catalyst",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本工作台推断，Aries Global 的核心壁垒建立在结构化资金与微软企业生态卡位两项非对称要素之上：用 CVF 收益分成替代高稀释股权与硬约束杠杆来购买软件存量客户关系，并在微软 CSP 全面切换至“席位+用量”混合 AI 计费与 Active Directory 混合身份治理的关键节点连续控股 AppXite、Work 365 与 IS Decisions，使集团掌握了跨多级渠道的真实交易流与权限控制面…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T13:35:02+08:00"
+    },
+    {
+      "id": "direct:d84ac2a3b4",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸",
+      "source": "Aging Cell (West China Hospital, Sichuan University)",
+      "origin_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/",
+      "blog_rel_url": "../Longevity/index.html#blog=%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "本工作台推断，这篇 Aging Cell 论文的扎实价值在于用果蝇遗传上位性（InR RNAi / InR-CA）、抗生素清零与粪菌移植对照实验把蘑菇水提物中的丰度第一代谢物 HER 从笼统的“抗氧化或益生元”叙事中剥离出来，给出了“食品小分子通过衰减衰老 ISC 过度激活的胰岛素/AKT 信号而非通过菌群介导来维持上皮稳态”的清晰因果链；但该成果目前仅停留在无脊椎动物（果蝇）与体外人源类器官层面…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T13:18:52+08:00"
+    },
+    {
+      "id": "direct:e265cf8aa9",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能",
+      "source": "Tsinghua University · Peking University · Galbot (arXiv:2611.37854)",
+      "origin_url": "https://arxiv.org/abs/2611.37854v1",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，ALV 的核心工程贡献在于将“全身跟踪器物理可执行性”从后验筛选指标前移为动作潜空间的构造约束，并通过四流 RVQ 词表与有界前瞻重规划，在未改变底层全身跟踪器接口的前提下显著压低了长程扰动跌倒率并提升了少样本 VLA 迁移上限（HumanoidArena +16.7 个百分点、SIMPLE +74 个回合）；但在商业与工程落地验证上…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T13:06:32+08:00"
+    },
+    {
+      "id": "direct:5550596290",
+      "origin_group": "direct",
+      "sector": "AI训练与数据",
+      "title": "数据公司一个个都太神了",
+      "source": "elsewhere (@吴睿睿)",
+      "origin_url": "https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "当前 \\$300M–\\$2.5B 一级市场高估值数据公司的定价同时计入了“短期高毛利 ToB 集成卖水”与“远期 Neo Lab 垂直模型期权”，但这两者存在天然张力：一方面模型厂自身快速内部化数据筛选与自博弈管线（外采淘汰率已极高，且 3 个月数据保质期逼迫供应商持续承担研发前置成本），另一方面一旦数商借助 UniPat Fellows 等路径向模型主体演进并触及核心算法/权重竞争…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T12:05:27+08:00"
+    },
+    {
+      "id": "direct:761b2c0a54",
+      "origin_group": "direct",
+      "sector": "AI训练与数据",
+      "title": "一个小人物在数据江湖",
+      "source": "elsewhere (@吴睿睿)",
+      "origin_url": "https://mp.weixin.qq.com/s/8oocJVWsxYB5pccJMo7mpA",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E4%B8%80%E4%B8%AA%E5%B0%8F%E4%BA%BA%E7%89%A9%E5%9C%A8%E6%95%B0%E6%8D%AE%E6%B1%9F%E6%B9%96.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "AI 训练数据行业正在发生剧烈的价值上移：静态爬取与众包转售（“三源里集市”）处于不可逆的通缩通道，而水下灰产依靠“API 中转轨迹截取”和“破产企业轨迹收购”赚取的只是模型厂合规外包与高价值轨迹供给青黄不接时期的窗口套利；随着上游集成商（明星数商）掌握实验室直连通道与沙盒验证标准、叠加合规监管收紧，无自主环境生成与验证能力的纯中间倒爷将在 12–18 个月内被挤出核心采购预算",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T12:05:24+08:00"
+    },
+    {
+      "id": "direct:3ec9707b1f",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "2026具身智能年度复盘：数据与部署走向融合",
+      "source": "Core Matter (Michelle Sun)",
+      "origin_url": "https://stateofphysical.ai/",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%B9%B4%E5%BA%A6%E5%A4%8D%E7%9B%98%EF%BC%9A%E6%95%B0%E6%8D%AE%E4%B8%8E%E9%83%A8%E7%BD%B2%E8%B5%B0%E5%90%91%E8%9E%8D%E5%90%88.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，具身智能的产业价值正从纯粹“出货台数与纯数据外包”向“现场作业控制权与干预闭环效率”集中——通用大模型已可在真机盲测中直接接管底层控制且 API 租用低至 \\$2/hr，独立数据外包商（仅获统计融资额 0.7%）若不转向自有部署运营，将在车企/制造商自建产线训练场（\\$2.1bn 资本集中）与稀缺上游执行器/磁材/机床产能的双重夹击下丧失议价权…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-02T08:15:32+08:00"
+    }
+  ]
 }

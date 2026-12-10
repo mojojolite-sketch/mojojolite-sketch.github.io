@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-18：当日巡检发现 10 条一手信源更新候选。" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-18：具身智能 · AI应用与开发工具 · AI训练与数据（4 篇主动收录：Genesis AI、Richard S. Sutton &amp; Andrew G. Barto、Stanford CS146S (themodernsoftware.dev)、Databento 官方博客 (Series C)）" />
   <meta property="og:title" content="研究日报 · 2026-11-18 | ResearchWorkbench" />
-  <meta property="og:description" content="当日巡检发现 10 条一手信源更新候选。" />
+  <meta property="og:description" content="具身智能 · AI应用与开发工具 · AI训练与数据（4 篇主动收录：Genesis AI、Richard S. Sutton &amp; Andrew G. Barto、Stanford CS146S (themodernsoftware.dev)、Databento 官方博客 (Series C)）" />
   <title>研究日报 · 2026-11-18 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">当日巡检发现 10 条一手信源更新候选。</span>
-        <span class="folio-stats">0 篇 · 0 赛道 · 6 候选</span>
+        <span class="folio-epigraph">具身智能 · AI应用与开发工具 · AI训练与数据（4 篇主动收录：Genesis AI、Richard S. Sutton &amp; Andrew G. Barto、Stanford CS146S (themodernsoftware.dev)、Databento 官方博客 (Series C)）</span>
+        <span class="folio-stats">4 篇（主动 4） · 3 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (0)</a>
+          <a href="#signals">当日更新 (4)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,23 +345,113 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">0 篇</span>
+        <span class="sec-aside">4 篇</span>
       </div>
-      
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (4)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        <div class="signal-empty"><p class="muted">当日暂无已发布的一手信源更新。</p></div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>4 篇</span></div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html" target="_blank" rel="noopener">Genesis AI ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md">英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Genesis AI 能够吸引 NVIDIA 与 AMD Ventures 同轮入股并获得 \$3.5B 估值，核心支撑在于其以 Quadrants 编译器与 Genesis World 仿真底座确立了跨芯片后端的物理仿真标准入口，并用非人形轮式 Eno 配合 1:1:1 EMF 触觉映射率先切入工业、物流与实验室等结构化可付费工位…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Genesis AI) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_53bf5c55_fig1.webp" alt="英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿" width="1600" height="601" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="http://incompleteideas.net/book/the-book-2nd.html" target="_blank" rel="noopener">Richard S. Sutton &amp; Andrew G. Barto ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Markov%20Decision%20Process%20%28MDP%29%20%E2%80%94%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%85%B7%E8%BA%AB%E8%BF%90%E6%8E%A7%E4%BA%94%E6%AD%A5%E9%97%AD%E7%8E%AF.md">Markov Decision Process (MDP) — 强化学习数学建模与具身运控五步闭环</a></h3>
+                      <p class="signal-takeaway">具身运控 RL 调参失效多数实为（区别于 PPO 算法本身或超参不敏）第 1–3 步 MDP 建模接口（执行器模式吞指令、terminated 与 truncated 混淆、控制频率与 $\gamma$ 物理视野脱节）未先闭合；在无模型 MDP 范式下，可微世界模型解析梯度正在成为替代纯暴力并行采样的关键降本方向</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Markov%20Decision%20Process%20%28MDP%29%20%E2%80%94%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%85%B7%E8%BA%AB%E8%BF%90%E6%8E%A7%E4%BA%94%E6%AD%A5%E9%97%AD%E7%8E%AF.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="http://incompleteideas.net/book/the-book-2nd.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Richard S. Sutton &amp; Andrew G. Barto) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_770ec999_fig1.png" alt="Markov Decision Process (MDP) — 强化学习数学建模与具身运控五步闭环" width="944" height="396" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://themodernsoftware.dev/" target="_blank" rel="noopener">Stanford CS146S (themodernsoftware.dev) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md">斯坦福 CS146S：现代软件开发者 / The Modern Software Developer</a></h3>
+                  <p class="signal-takeaway">CS146S 的核心价值不在于教授特定 AI 编码工具，而在于将“RePPIT 规格留痕 + FastMCP 工具契约 + Hooks 确定性门禁 + 分层 Agentic Code Review + Git worktree/沙盒隔离”确立为 Agent 时代 CI/CD 之前的仓库必修基建；但其公开作业仍止步于 Week 5，尚未涵盖 386 所揭示的大仓预测性测试选择与确定性仿真层</p>
+                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://themodernsoftware.dev/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Stanford CS146S (themodernsoftware.dev)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="AI训练与数据">
+                  <div class="signal-meta">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation" target="_blank" rel="noopener">Databento 官方博客 (Series C) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md">OpenAI和Google都在买单：39 人撑起数据独角兽</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Databento 以 39 人团队跨越 \$1.1B 估值并覆盖前六大前沿 AI 实验室中的 5 家，核心支撑在于将高频交易机房里的 100G FPGA 旁路、C++23 与 Rust 隔离管线及零拷贝 DBN 格式封装为按 \$0.50/GB 起步的自助基础设施，把原本分散在买方机构内部的百人级行情基建重资产转化为跨量化交易与 AI 训练数据管线复用的公共底座…</p>
+                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation" target="_blank" rel="noopener" class="sig-act-ext">原件 (Databento 官方博客 (Series C)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f5b0941c_fig1.webp" alt="OpenAI和Google都在买单：39 人撑起数据独角兽" width="1600" height="900" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">0 条</span>
+        <span class="sec-aside">2 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
-          <tbody><tr><td colspan="3" class="muted">暂无当日新增量化读数</td></tr></tbody>
+          <tbody>
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">Genesis AI</td>
+              <td>本工作台推断，Genesis AI 能够吸引 NVIDIA 与 AMD Ventures 同轮入股并获得 \$3.5B 估值，核心支撑在于其以 Quadrants 编译器与 Genesis World 仿真底座确立了跨芯片后端的物理仿真标准入口，并用非人形…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">Databento 官方博客 (Series C)</td>
+              <td>本工作台推断，Databento 以 39 人团队跨越 \$1.1B 估值并覆盖前六大前沿 AI 实验室中的 5 家，核心支撑在于将高频交易机房里的 100G FPGA 旁路、C++23 与 Rust 隔离管线及零拷贝 DBN 格式封装为按 \$0.50/…</td>
+            </tr>
+            </tbody>
         </table>
       </div>
     </section>
@@ -443,7 +563,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿", "sector": "具身智能", "source": "Genesis AI", "date": "2026-11-18", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_53bf5c55_fig1.webp", "isDark": false, "w": 1600, "h": 601}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_53bf5c55_matrix.svg", "isDark": false, "w": 960, "h": 523}]}, "u:2": {"title": "Markov Decision Process (MDP) — 强化学习数学建模与具身运控五步闭环", "sector": "具身智能", "source": "Richard S. Sutton & Andrew G. Barto", "date": "2026-11-18", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Markov%20Decision%20Process%20%28MDP%29%20%E2%80%94%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%85%B7%E8%BA%AB%E8%BF%90%E6%8E%A7%E4%BA%94%E6%AD%A5%E9%97%AD%E7%8E%AF.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_770ec999_fig1.png", "isDark": false, "w": 944, "h": 396}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_770ec999_fig2.png", "isDark": false, "w": 944, "h": 404}]}, "u:4": {"title": "OpenAI和Google都在买单：39 人撑起数据独角兽", "sector": "AI训练与数据", "source": "Databento 官方博客 (Series C)", "date": "2026-11-18", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f5b0941c_fig1.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f5b0941c_fig11.webp", "isDark": false, "w": 795, "h": 364}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f5b0941c_fig2.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f5b0941c_fig12.webp", "isDark": false, "w": 795, "h": 375}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -465,6 +585,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -478,6 +599,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

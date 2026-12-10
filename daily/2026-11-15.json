@@ -11,7 +11,9 @@
     "approved_sources": 81,
     "probation_sources": 49,
     "recommended_sources": 6,
-    "open_questions": 137
+    "open_questions": 137,
+    "direct_updates": 0,
+    "total_updates": 7
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Akamai（NASDAQ: AKAM）于 2026-11-05 在官网（akamai.com）发布 Q3 2026 财报（随后于 11-06 向 SEC 提交 Form 10-Q）。Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +34%，固定汇率 +35%）、交付与其他云应用营收 3.91 亿美元（同比 -3%）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "origin_group": "radar"
     },
     {
       "id": "d0035",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "罗正宜（NVIDIA GEAR Lab研究科学家，2025年5月加入；CMU博士）个人主页发表更新，涵盖2026年最新论文：SONIC（Science Robotics 2026年8月，超大规模全身运动跟踪控制）、VIRAL与Doorman（CVPR 2026）、PLD与BFM-Zero（ICLR 2026）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.85
+      "triage_score": 0.85,
+      "origin_group": "radar"
     },
     {
       "id": "d0042",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "日本独立系住房贷款担保龙头全国保証（7164）于 2026-11-05 发布 2027 年 3 月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积；营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0% 至 124.87 亿日元。在信用质量方面，受益于就业与收入环境稳健，其担保资产代位清偿率维持在 0.09% 的低位…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.84
+      "triage_score": 0.84,
+      "origin_group": "radar"
     },
     {
       "id": "d0036",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "2026-11-03报道：AI生成式媒体推理基础设施公司Fal（fal.ai，2021年由前Coinbase ML负责人/Oracle工程师Burkay Gür与前Amazon工程师Görkem Yurtseven创立）宣布完成13亿美元F轮融资（Bessemer Venture Partners领投，Nvidia、Sound Ventures、T. Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
+      "triage_score": 0.83,
+      "origin_group": "radar"
     },
     {
       "id": "d0043",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "日本银行（BOJ）于 2026-10-23 在官网（boj.or.jp）发布《金融系统报告（2026年10月号）》。报告维持日本金融体系整体稳健的基准判断，但针对追加加息周期下的利率上行传导开展重点压力检视，专题分析借款利率上升对企业部门、背负住房贷款的家计部门以及金融机构损失吸收能力（含拨备缓冲与自有资本耐性）的影响…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.8
+      "triage_score": 0.8,
+      "origin_group": "radar"
     },
     {
       "id": "d0044",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "NVIDIA Project GR00T 联合负责人兼 GEAR 具身智能研究主管 Jim Fan（X 账号 @DrJimFan）在 2026-11-09 至 11-12 德州奥斯汀 CoRL 2026 大会期间及会前在 X 引发广泛传播。他公开澄清预热视频中展示复杂灵巧手操作与人形控制的画面均为真实物理硬件在 1.0X 原速下完全自主运行（无剪辑、无加速、非仿真或遥操作）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.78
+      "triage_score": 0.78,
+      "origin_group": "radar"
     },
     {
       "id": "d0045",
@@ -103,7 +111,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Alex Heath 于 2026-11-10 在西雅图专访 AWS CEO Matt Garman（一手载体为 Sources 播客与通讯，刊载于 sources.news）。Garman 披露 AWS 目前每 14 秒新增 1 颗 GPU，折合年新增约 225 万颗 GPU；同时明确否定近期在太空部署 AI 数据中心的工程与经济可行性，指出重型火箭发射成本与真空环境极端散热难度构成硬约束…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [
@@ -193,37 +202,31 @@
     {
       "sector": "AI应用与开发工具",
       "source": "Akamai Technologies, Inc.",
-      "metric_text": "Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw"
-    },
-    {
-      "sector": "AI应用与开发工具",
-      "source": "Akamai Technologies, Inc.",
-      "metric_text": "22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +",
+      "metric_text": "Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +34%，固定汇率 +35%）、交付与其他云应用营收 3.91 亿美元（同比…",
       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw"
     },
     {
       "sector": "宏观与金融",
       "source": "全国保証株式会社 (7164.T)",
-      "metric_text": "月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积",
+      "metric_text": "日本独立系住房贷款担保龙头全国保証（7164）于 2026-11-05 发布 2027 年 3 月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积",
       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3FatubsxZKUjifygDhdNe5Y9xvx59vRvFEfWVrJNr73kQR6WQZw1qiFi6f4PnHke3xnk3tg-dOWB4KOLNwCtb0zIwsJ60NNfS77cSdkLolmwaF7snE9kMktC6Z0K3YTKywJsMhbR8Sy8OSnZhlzcg"
     },
     {
       "sector": "宏观与金融",
       "source": "全国保証株式会社 (7164.T)",
-      "metric_text": "营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0%",
+      "metric_text": "营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0% 至 124.87 亿日元",
       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3FatubsxZKUjifygDhdNe5Y9xvx59vRvFEfWVrJNr73kQR6WQZw1qiFi6f4PnHke3xnk3tg-dOWB4KOLNwCtb0zIwsJ60NNfS77cSdkLolmwaF7snE9kMktC6Z0K3YTKywJsMhbR8Sy8OSnZhlzcg"
     },
     {
       "sector": "AI产业与商业",
       "source": "TechCrunch",
-      "metric_text": "师Burkay Gür与前Amazon工程师Görkem Yurtseven创立）宣布完成13亿美元F轮融资（Bessemer Venture Partners",
+      "metric_text": "2026-11-03报道：AI生成式媒体推理基础设施公司Fal（fal.ai，2021年由前Coinbase ML负责人/Oracle工程师Burkay Gür与前Amazon工程师Görkem…",
       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPm_iIUzj7IvbEXEkd_1Q-Gi7kjRjYmifXMi9yb8MwBTG2zmw479qlgCYRRSSvyR0bOvTEecBRwK09OcEEp3l3qB_LwHK5W1zXHgAWHkzfm_MbzvF1yl0ImaKbjDHI5Vz60uVxosev_vH66zohgOVFOWkvPy2q6jTkioa0pht7UYFuqKtdy1NSDpOgZYaNFIMMqdnMY573-kv16ZI-w=="
     },
     {
       "sector": "AI产业与商业",
       "source": "TechCrunch",
-      "metric_text": "entures、T. Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…",
+      "metric_text": "Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…",
       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPm_iIUzj7IvbEXEkd_1Q-Gi7kjRjYmifXMi9yb8MwBTG2zmw479qlgCYRRSSvyR0bOvTEecBRwK09OcEEp3l3qB_LwHK5W1zXHgAWHkzfm_MbzvF1yl0ImaKbjDHI5Vz60uVxosev_vH66zohgOVFOWkvPy2q6jTkioa0pht7UYFuqKtdy1NSDpOgZYaNFIMMqdnMY573-kv16ZI-w=="
     }
   ],
@@ -240,7 +243,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "罗正宜（NVIDIA GEAR Lab研究科学家，2025年5月加入；CMU博士）个人主页发表更新，涵盖2026年最新论文：SONIC（Science Robotics 2026年8月，超大规模全身运动跟踪控制）、VIRAL与Doorman（CVPR 2026）、PLD与BFM-Zero（ICLR 2026）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.85
+        "triage_score": 0.85,
+        "origin_group": "radar"
       },
       {
         "id": "d0044",
@@ -253,7 +257,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "NVIDIA Project GR00T 联合负责人兼 GEAR 具身智能研究主管 Jim Fan（X 账号 @DrJimFan）在 2026-11-09 至 11-12 德州奥斯汀 CoRL 2026 大会期间及会前在 X 引发广泛传播。他公开澄清预热视频中展示复杂灵巧手操作与人形控制的画面均为真实物理硬件在 1.0X 原速下完全自主运行（无剪辑、无加速、非仿真或遥操作）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.78
+        "triage_score": 0.78,
+        "origin_group": "radar"
       }
     ],
     "AI应用与开发工具": [
@@ -268,7 +273,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Akamai（NASDAQ: AKAM）于 2026-11-05 在官网（akamai.com）发布 Q3 2026 财报（随后于 11-06 向 SEC 提交 Form 10-Q）。Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +34%，固定汇率 +35%）、交付与其他云应用营收 3.91 亿美元（同比 -3%）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "origin_group": "radar"
       }
     ],
     "分布式计算": [
@@ -283,7 +289,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Alex Heath 于 2026-11-10 在西雅图专访 AWS CEO Matt Garman（一手载体为 Sources 播客与通讯，刊载于 sources.news）。Garman 披露 AWS 目前每 14 秒新增 1 颗 GPU，折合年新增约 225 万颗 GPU；同时明确否定近期在太空部署 AI 数据中心的工程与经济可行性，指出重型火箭发射成本与真空环境极端散热难度构成硬约束…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
@@ -298,7 +305,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "2026-11-03报道：AI生成式媒体推理基础设施公司Fal（fal.ai，2021年由前Coinbase ML负责人/Oracle工程师Burkay Gür与前Amazon工程师Görkem Yurtseven创立）宣布完成13亿美元F轮融资（Bessemer Venture Partners领投，Nvidia、Sound Ventures、T. Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
+        "triage_score": 0.83,
+        "origin_group": "radar"
       }
     ],
     "宏观与金融": [
@@ -313,7 +321,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "日本独立系住房贷款担保龙头全国保証（7164）于 2026-11-05 发布 2027 年 3 月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积；营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0% 至 124.87 亿日元。在信用质量方面，受益于就业与收入环境稳健，其担保资产代位清偿率维持在 0.09% 的低位…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.84
+        "triage_score": 0.84,
+        "origin_group": "radar"
       },
       {
         "id": "d0043",
@@ -326,7 +335,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "日本银行（BOJ）于 2026-10-23 在官网（boj.or.jp）发布《金融系统报告（2026年10月号）》。报告维持日本金融体系整体稳健的基准判断，但针对追加加息周期下的利率上行传导开展重点压力检视，专题分析借款利率上升对企业部门、背负住房贷款的家计部门以及金融机构损失吸收能力（含拨备缓冲与自有资本耐性）的影响…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.8
+        "triage_score": 0.8,
+        "origin_group": "radar"
       }
     ]
   },
@@ -1058,5 +1068,6 @@
         "hits_30d": 0
       }
     ]
-  }
+  },
+  "direct_signals": []
 }

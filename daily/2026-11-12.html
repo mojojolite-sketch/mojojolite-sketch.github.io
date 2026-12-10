@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-12：具身智能 · AI医药 · AI训练与数据 · 分布式计算 · AI应用与开发工具（8 篇一手研究更新：NVIDIA GEAR Lab、Guardant Health, Inc. (SEC 10-Q &amp; IR)、Scale AI Labs、Akamai Technologies, Inc. (SEC 10-Q &amp; IR)、Mercor）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-12：具身智能 · 分布式计算 · AI医药 · AI训练与数据 · AI应用与开发工具（5 篇主动收录 · 8 篇信源推荐：Maxinsights · Official Engineering Blog、东京大学中嶋实验室 &amp; NTT · Nat. Comput. Sci.、CoRL 2026 · Fei-Fei Li × Lisa Su 对谈）" />
   <meta property="og:title" content="研究日报 · 2026-11-12 | ResearchWorkbench" />
-  <meta property="og:description" content="具身智能 · AI医药 · AI训练与数据 · 分布式计算 · AI应用与开发工具（8 篇一手研究更新：NVIDIA GEAR Lab、Guardant Health, Inc. (SEC 10-Q &amp; IR)、Scale AI Labs、Akamai Technologies, Inc. (SEC 10-Q &amp; IR)、Mercor）" />
+  <meta property="og:description" content="具身智能 · 分布式计算 · AI医药 · AI训练与数据 · AI应用与开发工具（5 篇主动收录 · 8 篇信源推荐：Maxinsights · Official Engineering Blog、东京大学中嶋实验室 &amp; NTT · Nat. Comput. Sci.、CoRL 2026 · Fei-Fei Li × Lisa Su 对谈）" />
   <title>研究日报 · 2026-11-12 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">具身智能 · AI医药 · AI训练与数据 · 分布式计算 · AI应用与开发工具（8 篇一手研究更新：NVIDIA GEAR Lab、Guardant Health, Inc. (SEC 10-Q &amp; IR)、Scale AI Labs、Akamai Technologies, Inc. (SEC 10-Q &amp; IR)、Mercor）</span>
-        <span class="folio-stats">8 篇 · 5 赛道 · 6 候选</span>
+        <span class="folio-epigraph">具身智能 · 分布式计算 · AI医药 · AI训练与数据 · AI应用与开发工具（5 篇主动收录 · 8 篇信源推荐：Maxinsights · Official Engineering Blog、东京大学中嶋实验室 &amp; NTT · Nat. Comput. Sci.、CoRL 2026 · Fei-Fei Li × Lisa Su 对谈）</span>
+        <span class="folio-stats">13 篇（主动 5 · 推荐 8） · 5 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (8)</a>
+          <a href="#signals">当日更新 (13)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,11 +345,109 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">8 篇</span>
+        <span class="sec-aside">13 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (8)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (13)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (6)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>5 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.linkedin.com/pulse/maxinsights-egocentric-data-now-embedded-training-leading-myp4c" target="_blank" rel="noopener">Maxinsights · Official Engineering Blog ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md">Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models</a></h3>
+                  <p class="signal-takeaway">Maxinsights 在 2026-05 抢先跑通跨六大洲真实生活与商业场景的工程化第一视角采集，并绑定 Genesis AI (GENE-26.5) 与 Dyna Robotics (Dyna-2) 两大标杆基模，抓住了 2025–2026 具身世界模型冷启动最稀缺的“真实世界物理状态分布广度”；但其官网规划的 09 大物理模态中…</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.linkedin.com/pulse/maxinsights-egocentric-data-now-embedded-training-leading-myp4c" target="_blank" rel="noopener" class="sig-act-ext">原件 (Maxinsights · Official Engineering Blog) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.maxinsights.ai/maxslam.html" target="_blank" rel="noopener">Maxinsights · Official Engineering Blog ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md">MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data</a></h3>
+                      <p class="signal-takeaway">MaxSLAM 用实测数据证明了穿戴式第一视角具身数据采集的第一道硬壁垒不在后端大模型标注，而在前端亚毫秒硬同步双目+IMU终端与学习特征全局束平差的软硬协同；唯有同时做到 &gt;99.5% 帧位姿完整率与 &lt;5 mm / &lt;0.6° 相机轨迹精度，才能将人手末端世界系监督误差收敛在 1 cm 以内并避免长程动作块断裂，这使纯靠廉价消费级手机/运动相机外加开源 ORB-SLAM3 / Basalt 后处理的轻资产众包路线在精细操作赛道彻底丧失工程竞争力</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.maxinsights.ai/maxslam.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Maxinsights · Official Engineering Blog) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxinsights_maxslam_architecture_benchmark.svg" alt="MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data" width="1120" height="560" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.maxinsights.ai/beyond-1m-hours.html" target="_blank" rel="noopener">Maxinsights · Official Engineering Blog ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md">Beyond 1M Hours: The Data Scaling Laws of Physical AI</a></h3>
+                      <p class="signal-takeaway">具身智能数据赛道已正式告别“盲目比拼原始录制小时数（Recorded Hours）”的草莽阶段，进入以 Scale (Breadth) × Density (Depth) 乘积与 Cost per Unit of New Physical Information（单位新增物理状态转移信息成本） 定价的工业化精炼时代。在 2025–2027 年基模冷启动窗口期内…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.maxinsights.ai/beyond-1m-hours.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Maxinsights · Official Engineering Blog) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate is-dark" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxinsights_beyond_1m_hours_scaling_matrix.svg" alt="Beyond 1M Hours: The Data Scaling Laws of Physical AI" width="1220" height="776" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="分布式计算">
+                  <div class="signal-meta">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">分布式计算</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://doi.org/10.1038/s43588-026-01075-w" target="_blank" rel="noopener">东京大学中嶋实验室 &amp; NTT · Nat. Comput. Sci. ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%AE%97%E5%8A%9B%E6%9A%B4%E7%A0%8D90%25%EF%BC%81%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%94%A8200%E7%B1%B3%E5%85%89%E7%BA%A4%E8%B7%91%E9%80%9A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%EF%BC%8C%E7%A1%AC%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AB%9F%E8%AE%A9AI%E6%9B%B4%E8%81%AA%E6%98%8E.md">算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明</a></h3>
+                      <p class="signal-takeaway">本工作台推断，东京大学与 NTT 的 200 米光纤研究验证了光学非线性动力学结合 SS-DFA 与 Single-Map 在算法层面绕过全状态采样和密集矩阵反传的可行性，但在未完成片上微环谐振器集成并补齐整机墙插能耗（Joules/sample）实测前，其 90% 数字 FLOPs 削减无法折算为数据中心级的全系统能效优势；同理…</p>
+                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%AE%97%E5%8A%9B%E6%9A%B4%E7%A0%8D90%25%EF%BC%81%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%94%A8200%E7%B1%B3%E5%85%89%E7%BA%A4%E8%B7%91%E9%80%9A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%EF%BC%8C%E7%A1%AC%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AB%9F%E8%AE%A9AI%E6%9B%B4%E8%81%AA%E6%98%8E.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://doi.org/10.1038/s43588-026-01075-w" target="_blank" rel="noopener" class="sig-act-ext">原件 (东京大学中嶋实验室 &amp; NTT · Nat. Comput. Sci.) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_4160969c_fig1.webp" alt="算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明" width="517" height="438" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.corl.org/program" target="_blank" rel="noopener">CoRL 2026 · Fei-Fei Li × Lisa Su 对谈 ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md">现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步</a></h3>
+                      <p class="signal-takeaway">本工作台推断，AMD 以约 \$8.2B 全股票收购 World Labs 并在 CoRL 2026 主会共同定位&quot;云端多 GW 训练—端侧 FPGA/Ryzen AI 推理&quot;路线，核心工程意义在于以显式三维几何生成解耦物理动力学引擎、并借助工业自动化存量嵌入式芯片切入 NVIDIA 全栈闭环之外的异构替代路径；后续该路线能否转化为真机部署优势，将取决于 2026 年底交割后 Atlas 与 ROCm 及端侧实时控制中间件的软件栈落地进度…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.corl.org/program" target="_blank" rel="noopener" class="sig-act-ext">原件 (CoRL 2026 · Fei-Fei Li × Lisa Su 对谈) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_fcb359fd_matrix.svg" alt="现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步" width="960" height="511" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>8 篇</span></div>
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">01</span>
@@ -335,7 +463,7 @@
                       <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://research.nvidia.com/labs/gear/gr00t-2/" target="_blank" rel="noopener" class="sig-act-ext">原件 (NVIDIA GEAR Lab) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate is-dark" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/gr00t_2_wam_xadapt_thor_benchmark.svg" alt="GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt &amp; Jetson Thor 2B Turbo" width="1180" height="620" loading="eager"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate is-dark" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/gr00t_2_wam_xadapt_thor_benchmark.svg" alt="GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt &amp; Jetson Thor 2B Turbo" width="1180" height="620" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -420,24 +548,24 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">06</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/" target="_blank" rel="noopener">Natera, Inc. (SEC 10-Q &amp; IR) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md">Natera Q3 2026 Financial Results &amp; Form 10-Q: Revenue $794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~$1,290 ASP)</a></h3>
-                      <p class="signal-takeaway">穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY），其中肿瘤板块总检测 339,500 例（+60.9% YoY）、核心肿瘤知情 Signatera Clinical MRD Volume 达 316,000 Units（+56% YoY…</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Natera, Inc. (SEC 10-Q &amp; IR)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">AI医药</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/" target="_blank" rel="noopener">Natera, Inc. (SEC 10-Q &amp; IR) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md">Natera Q3 2026 Financial Results &amp; Form 10-Q: Revenue $794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~$1,290 ASP)</a></h3>
+                  <p class="signal-takeaway">穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY），其中肿瘤板块总检测 339,500 例（+60.9% YoY）、核心肿瘤知情 Signatera Clinical MRD Volume 达 316,000 Units（+56% YoY…</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Natera, Inc. (SEC 10-Q &amp; IR)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">07</span>
@@ -477,14 +605,14 @@
                     </div>
                   </div>
                 </article>
-                
+                </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">12 条</span>
+        <span class="sec-aside">11 条</span>
       </div>
       <div class="table-wrap">
         <table>
@@ -492,74 +620,68 @@
           <tbody>
             <tr>
               <td class="col-sec">具身智能</td>
-              <td class="col-src">NVIDIA GEAR Lab</td>
-              <td>Cosmos-Predict2.5-2B 的统一序列世界—动作模型（WAM），在 402,730 小时第一视角无标签人类视频（占总时长 92.3%）、23,500</td>
+              <td class="col-src">Maxinsights · Official Engineering Blog</td>
+              <td>唯有同时做到 &gt;99.5% 帧位姿完整率与 &lt;5 mm / &lt;0.6° 相机轨迹精度，才能将人手末端世界系监督误差收敛在 1 cm 以内并避免长程动作块断裂，这使纯靠廉价消费级手机/运动相机外加开源 ORB-SLAM3 / Basalt 后处理的轻资产众包…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">分布式计算</td>
+              <td class="col-src">东京大学中嶋实验室 &amp; NTT · Nat. Comput. Sci.</td>
+              <td>本工作台推断，东京大学与 NTT 的 200 米光纤研究验证了光学非线性动力学结合 SS-DFA 与 Single-Map 在算法层面绕过全状态采样和密集矩阵反传的可行性，但在未完成片上微环谐振器集成并补齐整机墙插能耗（Joules/sample）实测前…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">CoRL 2026 · Fei-Fei Li × Lisa Su 对谈</td>
+              <td>本工作台推断，AMD 以约 \$8.2B 全股票收购 World Labs 并在 CoRL 2026 主会共同定位&quot;云端多 GW 训练—端侧 FPGA/Ryzen AI 推理&quot;路线，核心工程意义在于以显式三维几何生成解耦物理动力学引擎、并借助工业自动化存量…</td>
             </tr>
             
             <tr>
               <td class="col-sec">具身智能</td>
               <td class="col-src">NVIDIA GEAR Lab</td>
-              <td>小时真机遥操作与 10,184 小时手持 UMI 数据上通过「动作 Token 定向读取预测未来</td>
+              <td>GR00T 2 将英伟达具身基础模型从前代 N1/N1.5 的“静态 VLM 特征拼接动作头”推进至基于 Cosmos-Predict2.5-2B 的统一序列世界—动作模型（WAM），在 402,730 小时第一视角无标签人类视频（占总时长 92.3%）…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">Guardant Health, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 $360.975M（+36.1% YoY），法定四大收入分部完整闭合为临床肿瘤</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI医药</td>
-              <td class="col-src">Guardant Health, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>Oncology $231.264M（117,000 Tests +58% YoY…</td>
+              <td>穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 $360.975M（+36.1% YoY），法定四大收入分部完整闭合…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI训练与数据</td>
               <td class="col-src">Scale AI Labs</td>
-              <td>S 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%…</td>
+              <td>HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%…</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Akamai Technologies, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 $2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产</td>
+              <td>Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 $2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Akamai Technologies, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>订单侧，2026 年内累计新签逾 $14B 多年期 CIS 云基础设施承诺（含 Anthropic 7</td>
+              <td>订单侧，2026 年内累计新签逾 $14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 $11.6B 纯 CPU 专用集群与上半年逾 $2.8B 机器人/AI 云合同）…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI应用与开发工具</td>
               <td class="col-src">Mercor</td>
-              <td>dex / ACE（arXiv:2512.04921），表面是学术公益评测，实质是支撑其 $200 亿美元 Series D 估值的核心商业获客与毛利率改造飞轮—</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI应用与开发工具</td>
-              <td class="col-src">Mercor</td>
-              <td>—用高区分度公开基准精准刺破前沿模型在「企业多软件协同（最高 Pass@1 仅 24.0%、Pass^8 连续稳定率 ≤13.4%）」与「实时…</td>
+              <td>Mercor 连续开源企业级跨软件长程基准 APEX-Agents（arXiv:2601.14242）与消费级实时联网核查基准 AI Consumer Index / ACE（arXiv:2512.04921），表面是学术公益评测，实质是支撑其 $200…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">Natera, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100 例（</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI医药</td>
-              <td class="col-src">Natera, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>+22% YoY），其中肿瘤板块总检测 339,500 例（+60.9% YoY）、核心肿瘤知情 Signatera Clinica</td>
+              <td>穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100…</td>
             </tr>
             
             <tr>
               <td class="col-sec">具身智能</td>
               <td class="col-src">宇树科技 (Unitree Robotics)</td>
-              <td>宇树科技 Dex5-S 以 ¥39,900（海外约 $6,500，单主动自由度成本仅 ¥1,814）首次将「1:1</td>
+              <td>宇树科技 Dex5-S 以 ¥39,900（海外约 $6,500，单主动自由度成本仅 ¥1,814）首次将「1:1 成人手尺寸、620 g 自重、22 Active DoF 全直驱反向驱动五指灵巧手」拉入万美元以内，其工程减法是将前代 1.1 kg 的…</td>
             </tr>
             </tbody>
         </table>
@@ -673,7 +795,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:1": {"title": "GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo", "sector": "具身智能", "source": "NVIDIA GEAR Lab", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/gr00t_2_wam_xadapt_thor_benchmark.svg", "isDark": true, "w": 1180, "h": 620}]}, "d:2": {"title": "Guardant Health Q3 2026 Form 10-Q: Total Revenue $361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (>$800 ASP)", "sector": "AI医药", "source": "Guardant Health, Inc. (SEC 10-Q & IR)", "date": "2026-11-12", "blogUrl": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md", "frames": [{"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_2bceb705_bar.svg", "isDark": false, "w": 960, "h": 472}]}, "d:3": {"title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)", "sector": "AI训练与数据", "source": "Scale AI Labs", "date": "2026-11-12", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/hss_benchmark_taxonomy_leaderboard.svg", "isDark": true, "w": 1180, "h": 620}]}, "d:4": {"title": "Akamai Q3 2026 Form 10-Q & Financial Results: CIS Compute +34% YoY ($108.8M), $14B+ Multi-Year Cloud Commitments ($11.6B Anthropic) & $2.45B–$2.65B Q4 CapEx Surge", "sector": "分布式计算", "source": "Akamai Technologies, Inc. (SEC 10-Q & IR)", "date": "2026-11-12", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_6324dc80_bar.svg", "isDark": false, "w": 960, "h": 526}]}, "d:5": {"title": "Mercor APEX-Agents & AI Consumer Index (ACE): Enterprise Multi-App Simulated Worlds vs Consumer Web-Grounding Benchmarks (arXiv:2601.14242 & arXiv:2512.04921)", "sector": "AI应用与开发工具", "source": "Mercor", "date": "2026-11-12", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_0db67960_fig2.webp", "isDark": false, "w": 940, "h": 597}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_0db67960_fig3.webp", "isDark": false, "w": 940, "h": 578}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_0db67960_fig4.webp", "isDark": false, "w": 940, "h": 579}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_0db67960_bar.svg", "isDark": false, "w": 960, "h": 634}]}, "d:7": {"title": "Unitree Dex5-S 1:1 Human-Scale Five-Finger Dexterous Hand Release: 22 Active DoF, 620g Weight & RMB 39,900 ($6,500) Pricing for G1/H1", "sector": "具身智能", "source": "宇树科技 (Unitree Robotics)", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/unitree_dex5s_22dof_lifespan_comparison.svg", "isDark": true, "w": 1180, "h": 620}]}, "d:8": {"title": "CliniCARE-Bench: Clinical Calibrated Audit of Medical Reasoning in Longitudinal Electronic Health Records (arXiv:2608.07796)", "sector": "AI医药", "source": "Scale AI Labs", "date": "2026-11-12", "blogUrl": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=CliniCARE-Bench_%20Clinical%20Calibrated%20Audit%20of%20Medical%20Reasoning%20in%20Longitudinal%20Electronic%20Health%20Records%20%28arX.md", "frames": [{"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_pdf_5eab0e15_fig1.png", "isDark": false, "w": 1024, "h": 892}, {"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_pdf_5eab0e15_fig2.png", "isDark": false, "w": 1025, "h": 869}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:2": {"title": "MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data", "sector": "具身智能", "source": "Maxinsights · Official Engineering Blog", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxinsights_maxslam_architecture_benchmark.svg", "isDark": false, "w": 1120, "h": 560}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxslam-training-trends.png", "isDark": false, "w": 2880, "h": 1224}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxslam-accuracy-comparison.png", "isDark": false, "w": 3200, "h": 2080}]}, "u:3": {"title": "Beyond 1M Hours: The Data Scaling Laws of Physical AI", "sector": "具身智能", "source": "Maxinsights · Official Engineering Blog", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxinsights_beyond_1m_hours_scaling_matrix.svg", "isDark": true, "w": 1220, "h": 776}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/maxinsights_dyna_genesis_vs_eidon_supply_chain.svg", "isDark": true, "w": 1220, "h": 680}]}, "u:4": {"title": "算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明", "sector": "分布式计算", "source": "东京大学中嶋实验室 & NTT · Nat. Comput. Sci.", "date": "2026-11-12", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%AE%97%E5%8A%9B%E6%9A%B4%E7%A0%8D90%25%EF%BC%81%E4%B8%9C%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%94%A8200%E7%B1%B3%E5%85%89%E7%BA%A4%E8%B7%91%E9%80%9A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%EF%BC%8C%E7%A1%AC%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AB%9F%E8%AE%A9AI%E6%9B%B4%E8%81%AA%E6%98%8E.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_4160969c_fig1.webp", "isDark": false, "w": 517, "h": 438}, {"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_4160969c_fig2.webp", "isDark": false, "w": 517, "h": 341}, {"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_4160969c_fig4.webp", "isDark": false, "w": 517, "h": 597}, {"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_4160969c_fig6.webp", "isDark": false, "w": 514, "h": 544}]}, "u:5": {"title": "现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步", "sector": "具身智能", "source": "CoRL 2026 · Fei-Fei Li × Lisa Su 对谈", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_fcb359fd_matrix.svg", "isDark": false, "w": 960, "h": 511}]}, "d:1": {"title": "GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo", "sector": "具身智能", "source": "NVIDIA GEAR Lab", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/gr00t_2_wam_xadapt_thor_benchmark.svg", "isDark": true, "w": 1180, "h": 620}]}, "d:2": {"title": "Guardant Health Q3 2026 Form 10-Q: Total Revenue $361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (>$800 ASP)", "sector": "AI医药", "source": "Guardant Health, Inc. (SEC 10-Q & IR)", "date": "2026-11-12", "blogUrl": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md", "frames": [{"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_2bceb705_bar.svg", "isDark": false, "w": 960, "h": 472}]}, "d:3": {"title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)", "sector": "AI训练与数据", "source": "Scale AI Labs", "date": "2026-11-12", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/hss_benchmark_taxonomy_leaderboard.svg", "isDark": true, "w": 1180, "h": 620}]}, "d:4": {"title": "Akamai Q3 2026 Form 10-Q & Financial Results: CIS Compute +34% YoY ($108.8M), $14B+ Multi-Year Cloud Commitments ($11.6B Anthropic) & $2.45B–$2.65B Q4 CapEx Surge", "sector": "分布式计算", "source": "Akamai Technologies, Inc. (SEC 10-Q & IR)", "date": "2026-11-12", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_6324dc80_bar.svg", "isDark": false, "w": 960, "h": 526}]}, "d:5": {"title": "Mercor APEX-Agents & AI Consumer Index (ACE): Enterprise Multi-App Simulated Worlds vs Consumer Web-Grounding Benchmarks (arXiv:2601.14242 & arXiv:2512.04921)", "sector": "AI应用与开发工具", "source": "Mercor", "date": "2026-11-12", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_0db67960_fig2.webp", "isDark": false, "w": 940, "h": 597}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_0db67960_fig3.webp", "isDark": false, "w": 940, "h": 578}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_0db67960_fig4.webp", "isDark": false, "w": 940, "h": 579}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_0db67960_bar.svg", "isDark": false, "w": 960, "h": 634}]}, "d:7": {"title": "Unitree Dex5-S 1:1 Human-Scale Five-Finger Dexterous Hand Release: 22 Active DoF, 620g Weight & RMB 39,900 ($6,500) Pricing for G1/H1", "sector": "具身智能", "source": "宇树科技 (Unitree Robotics)", "date": "2026-11-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/unitree_dex5s_22dof_lifespan_comparison.svg", "isDark": true, "w": 1180, "h": 620}]}, "d:8": {"title": "CliniCARE-Bench: Clinical Calibrated Audit of Medical Reasoning in Longitudinal Electronic Health Records (arXiv:2608.07796)", "sector": "AI医药", "source": "Scale AI Labs", "date": "2026-11-12", "blogUrl": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=CliniCARE-Bench_%20Clinical%20Calibrated%20Audit%20of%20Medical%20Reasoning%20in%20Longitudinal%20Electronic%20Health%20Records%20%28arX.md", "frames": [{"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_pdf_5eab0e15_fig1.png", "isDark": false, "w": 1024, "h": 892}, {"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_pdf_5eab0e15_fig2.png", "isDark": false, "w": 1025, "h": 869}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -695,6 +817,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -708,6 +831,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -299,7 +329,7 @@
       <div class="folio-mast-left">
         <h1>研究日报</h1>
         <span class="folio-epigraph">AI应用与开发工具 · 具身智能 · 宏观与金融 · AI产业与商业 · 分布式计算（7 篇一手研究更新：Akamai Technologies, Inc.、zhengyiluo.com、全国保証株式会社 (7164.T)、TechCrunch、日本銀行 (Bank of Japan)）</span>
-        <span class="folio-stats">7 篇 · 5 赛道 · 6 候选</span>
+        <span class="folio-stats">7 篇（7 篇） · 5 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
@@ -320,24 +350,24 @@
       <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (7)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
         
-                <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">AI应用与开发工具</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw" target="_blank" rel="noopener">Akamai Technologies, Inc. ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md">Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元</a></h3>
-                      <p class="signal-takeaway">Akamai（NASDAQ: AKAM）于 2026-11-05 在官网（akamai.com）发布 Q3 2026 财报（随后于 11-06 向 SEC 提交 Form 10-Q）。Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +34%，固定汇率 +35%）、交付与其他云应用营收 3.91 亿美元（同比 -3%）…</p>
-                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw" target="_blank" rel="noopener" class="sig-act-ext">原件 (Akamai Technologies, Inc.) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw" target="_blank" rel="noopener">Akamai Technologies, Inc. ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md">Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元</a></h3>
+                  <p class="signal-takeaway">Akamai（NASDAQ: AKAM）于 2026-11-05 在官网（akamai.com）发布 Q3 2026 财报（随后于 11-06 向 SEC 提交 Form 10-Q）。Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +34%，固定汇率 +35%）、交付与其他云应用营收 3.91 亿美元（同比 -3%）…</p>
+                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw" target="_blank" rel="noopener" class="sig-act-ext">原件 (Akamai Technologies, Inc.) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">02</span>
@@ -358,42 +388,42 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="宏观与金融">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">03</span>
-                        <span class="signal-sec">宏观与金融</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3FatubsxZKUjifygDhdNe5Y9xvx59vRvFEfWVrJNr73kQR6WQZw1qiFi6f4PnHke3xnk3tg-dOWB4KOLNwCtb0zIwsJ60NNfS77cSdkLolmwaF7snE9kMktC6Z0K3YTKywJsMhbR8Sy8OSnZhlzcg" target="_blank" rel="noopener">全国保証株式会社 (7164.T) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%EF%BC%887164%EF%BC%892027%E5%B9%B43%E6%9C%88%E6%9C%9F%20Q2%20%E4%B8%AD%E6%9C%9F%E8%B4%A2%E6%8A%A5%EF%BC%9A%E6%96%B0%E5%A2%9E%E6%8B%85%E4%BF%9D%E9%A2%9D%E5%A2%9E%2017.2%25%EF%BC%8C%E4%BB%A3%E4%BD%8D%E6%B8%85%E5%81%BF%E7%8E%87%E7%A8%B3%E5%AE%9A%E4%BA%8E%200.09%25.md">全国保証（7164）2027年3月期 Q2 中期财报：新增担保额增 17.2%，代位清偿率稳定于 0.09%</a></h3>
-                      <p class="signal-takeaway">日本独立系住房贷款担保龙头全国保証（7164）于 2026-11-05 发布 2027 年 3 月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积；营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0% 至 124.87 亿日元。在信用质量方面，受益于就业与收入环境稳健，其担保资产代位清偿率维持在 0.09% 的低位…</p>
-                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%EF%BC%887164%EF%BC%892027%E5%B9%B43%E6%9C%88%E6%9C%9F%20Q2%20%E4%B8%AD%E6%9C%9F%E8%B4%A2%E6%8A%A5%EF%BC%9A%E6%96%B0%E5%A2%9E%E6%8B%85%E4%BF%9D%E9%A2%9D%E5%A2%9E%2017.2%25%EF%BC%8C%E4%BB%A3%E4%BD%8D%E6%B8%85%E5%81%BF%E7%8E%87%E7%A8%B3%E5%AE%9A%E4%BA%8E%200.09%25.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3FatubsxZKUjifygDhdNe5Y9xvx59vRvFEfWVrJNr73kQR6WQZw1qiFi6f4PnHke3xnk3tg-dOWB4KOLNwCtb0zIwsJ60NNfS77cSdkLolmwaF7snE9kMktC6Z0K3YTKywJsMhbR8Sy8OSnZhlzcg" target="_blank" rel="noopener" class="sig-act-ext">原件 (全国保証株式会社 (7164.T)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">宏观与金融</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">04</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPm_iIUzj7IvbEXEkd_1Q-Gi7kjRjYmifXMi9yb8MwBTG2zmw479qlgCYRRSSvyR0bOvTEecBRwK09OcEEp3l3qB_LwHK5W1zXHgAWHkzfm_MbzvF1yl0ImaKbjDHI5Vz60uVxosev_vH66zohgOVFOWkvPy2q6jTkioa0pht7UYFuqKtdy1NSDpOgZYaNFIMMqdnMY573-kv16ZI-w==" target="_blank" rel="noopener">TechCrunch ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md">AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation</a></h3>
-                      <p class="signal-takeaway">2026-11-03报道：AI生成式媒体推理基础设施公司Fal（fal.ai，2021年由前Coinbase ML负责人/Oracle工程师Burkay Gür与前Amazon工程师Görkem Yurtseven创立）宣布完成13亿美元F轮融资（Bessemer Venture Partners领投，Nvidia、Sound Ventures、T. Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPm_iIUzj7IvbEXEkd_1Q-Gi7kjRjYmifXMi9yb8MwBTG2zmw479qlgCYRRSSvyR0bOvTEecBRwK09OcEEp3l3qB_LwHK5W1zXHgAWHkzfm_MbzvF1yl0ImaKbjDHI5Vz60uVxosev_vH66zohgOVFOWkvPy2q6jTkioa0pht7UYFuqKtdy1NSDpOgZYaNFIMMqdnMY573-kv16ZI-w==" target="_blank" rel="noopener" class="sig-act-ext">原件 (TechCrunch) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3FatubsxZKUjifygDhdNe5Y9xvx59vRvFEfWVrJNr73kQR6WQZw1qiFi6f4PnHke3xnk3tg-dOWB4KOLNwCtb0zIwsJ60NNfS77cSdkLolmwaF7snE9kMktC6Z0K3YTKywJsMhbR8Sy8OSnZhlzcg" target="_blank" rel="noopener">全国保証株式会社 (7164.T) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%EF%BC%887164%EF%BC%892027%E5%B9%B43%E6%9C%88%E6%9C%9F%20Q2%20%E4%B8%AD%E6%9C%9F%E8%B4%A2%E6%8A%A5%EF%BC%9A%E6%96%B0%E5%A2%9E%E6%8B%85%E4%BF%9D%E9%A2%9D%E5%A2%9E%2017.2%25%EF%BC%8C%E4%BB%A3%E4%BD%8D%E6%B8%85%E5%81%BF%E7%8E%87%E7%A8%B3%E5%AE%9A%E4%BA%8E%200.09%25.md">全国保証（7164）2027年3月期 Q2 中期财报：新增担保额增 17.2%，代位清偿率稳定于 0.09%</a></h3>
+                  <p class="signal-takeaway">日本独立系住房贷款担保龙头全国保証（7164）于 2026-11-05 发布 2027 年 3 月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积；营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0% 至 124.87 亿日元。在信用质量方面，受益于就业与收入环境稳健，其担保资产代位清偿率维持在 0.09% 的低位…</p>
+                  <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%EF%BC%887164%EF%BC%892027%E5%B9%B43%E6%9C%88%E6%9C%9F%20Q2%20%E4%B8%AD%E6%9C%9F%E8%B4%A2%E6%8A%A5%EF%BC%9A%E6%96%B0%E5%A2%9E%E6%8B%85%E4%BF%9D%E9%A2%9D%E5%A2%9E%2017.2%25%EF%BC%8C%E4%BB%A3%E4%BD%8D%E6%B8%85%E5%81%BF%E7%8E%87%E7%A8%B3%E5%AE%9A%E4%BA%8E%200.09%25.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3FatubsxZKUjifygDhdNe5Y9xvx59vRvFEfWVrJNr73kQR6WQZw1qiFi6f4PnHke3xnk3tg-dOWB4KOLNwCtb0zIwsJ60NNfS77cSdkLolmwaF7snE9kMktC6Z0K3YTKywJsMhbR8Sy8OSnZhlzcg" target="_blank" rel="noopener" class="sig-act-ext">原件 (全国保証株式会社 (7164.T)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI产业与商业</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPm_iIUzj7IvbEXEkd_1Q-Gi7kjRjYmifXMi9yb8MwBTG2zmw479qlgCYRRSSvyR0bOvTEecBRwK09OcEEp3l3qB_LwHK5W1zXHgAWHkzfm_MbzvF1yl0ImaKbjDHI5Vz60uVxosev_vH66zohgOVFOWkvPy2q6jTkioa0pht7UYFuqKtdy1NSDpOgZYaNFIMMqdnMY573-kv16ZI-w==" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md">AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation</a></h3>
+                  <p class="signal-takeaway">2026-11-03报道：AI生成式媒体推理基础设施公司Fal（fal.ai，2021年由前Coinbase ML负责人/Oracle工程师Burkay Gür与前Amazon工程师Görkem Yurtseven创立）宣布完成13亿美元F轮融资（Bessemer Venture Partners领投，Nvidia、Sound Ventures、T. Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPm_iIUzj7IvbEXEkd_1Q-Gi7kjRjYmifXMi9yb8MwBTG2zmw479qlgCYRRSSvyR0bOvTEecBRwK09OcEEp3l3qB_LwHK5W1zXHgAWHkzfm_MbzvF1yl0ImaKbjDHI5Vz60uVxosev_vH66zohgOVFOWkvPy2q6jTkioa0pht7UYFuqKtdy1NSDpOgZYaNFIMMqdnMY573-kv16ZI-w==" target="_blank" rel="noopener" class="sig-act-ext">原件 (TechCrunch) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="宏观与金融">
                   <div class="signal-meta">
                     <span class="signal-idx">05</span>
@@ -434,31 +464,31 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">07</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvuUXEA7_8qE3Ps0ual60pSuWIc6xau_hQH3gHdqmU2-LIxm1hzLAk2bVJthPBA5aH0wIbL6DuM5pkXRTu5ROhaVifA--k9UULMd2v7BJM8QcBcBmjmamDQjg_vpIGQZBj_2dAoG0peIjUQ==" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Sources%20%28Alex%20Heath%29%EF%BC%9A%E4%B8%93%E8%AE%BF%20AWS%20CEO%20Matt%20Garman%E2%80%94%E2%80%94%E6%AF%8F%2014%20%E7%A7%92%E6%96%B0%E5%A2%9E%201%20%E9%A2%97%20GPU%20%E4%B8%8E%E5%A4%AA%E7%A9%BA%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8F%AF%E8%A1%8C%E6%80%A7%E8%BE%A8%E6%9E%90.md">Sources (Alex Heath)：专访 AWS CEO Matt Garman——每 14 秒新增 1 颗 GPU 与太空数据中心可行性辨析</a></h3>
-                      <p class="signal-takeaway">Alex Heath 于 2026-11-10 在西雅图专访 AWS CEO Matt Garman（一手载体为 Sources 播客与通讯，刊载于 sources.news）。Garman 披露 AWS 目前每 14 秒新增 1 颗 GPU，折合年新增约 225 万颗 GPU；同时明确否定近期在太空部署 AI 数据中心的工程与经济可行性，指出重型火箭发射成本与真空环境极端散热难度构成硬约束…</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Sources%20%28Alex%20Heath%29%EF%BC%9A%E4%B8%93%E8%AE%BF%20AWS%20CEO%20Matt%20Garman%E2%80%94%E2%80%94%E6%AF%8F%2014%20%E7%A7%92%E6%96%B0%E5%A2%9E%201%20%E9%A2%97%20GPU%20%E4%B8%8E%E5%A4%AA%E7%A9%BA%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8F%AF%E8%A1%8C%E6%80%A7%E8%BE%A8%E6%9E%90.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvuUXEA7_8qE3Ps0ual60pSuWIc6xau_hQH3gHdqmU2-LIxm1hzLAk2bVJthPBA5aH0wIbL6DuM5pkXRTu5ROhaVifA--k9UULMd2v7BJM8QcBcBmjmamDQjg_vpIGQZBj_2dAoG0peIjUQ==" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">分布式计算</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvuUXEA7_8qE3Ps0ual60pSuWIc6xau_hQH3gHdqmU2-LIxm1hzLAk2bVJthPBA5aH0wIbL6DuM5pkXRTu5ROhaVifA--k9UULMd2v7BJM8QcBcBmjmamDQjg_vpIGQZBj_2dAoG0peIjUQ==" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Sources%20%28Alex%20Heath%29%EF%BC%9A%E4%B8%93%E8%AE%BF%20AWS%20CEO%20Matt%20Garman%E2%80%94%E2%80%94%E6%AF%8F%2014%20%E7%A7%92%E6%96%B0%E5%A2%9E%201%20%E9%A2%97%20GPU%20%E4%B8%8E%E5%A4%AA%E7%A9%BA%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8F%AF%E8%A1%8C%E6%80%A7%E8%BE%A8%E6%9E%90.md">Sources (Alex Heath)：专访 AWS CEO Matt Garman——每 14 秒新增 1 颗 GPU 与太空数据中心可行性辨析</a></h3>
+                  <p class="signal-takeaway">Alex Heath 于 2026-11-10 在西雅图专访 AWS CEO Matt Garman（一手载体为 Sources 播客与通讯，刊载于 sources.news）。Garman 披露 AWS 目前每 14 秒新增 1 颗 GPU，折合年新增约 225 万颗 GPU；同时明确否定近期在太空部署 AI 数据中心的工程与经济可行性，指出重型火箭发射成本与真空环境极端散热难度构成硬约束…</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Sources%20%28Alex%20Heath%29%EF%BC%9A%E4%B8%93%E8%AE%BF%20AWS%20CEO%20Matt%20Garman%E2%80%94%E2%80%94%E6%AF%8F%2014%20%E7%A7%92%E6%96%B0%E5%A2%9E%201%20%E9%A2%97%20GPU%20%E4%B8%8E%E5%A4%AA%E7%A9%BA%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8F%AF%E8%A1%8C%E6%80%A7%E8%BE%A8%E6%9E%90.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvuUXEA7_8qE3Ps0ual60pSuWIc6xau_hQH3gHdqmU2-LIxm1hzLAk2bVJthPBA5aH0wIbL6DuM5pkXRTu5ROhaVifA--k9UULMd2v7BJM8QcBcBmjmamDQjg_vpIGQZBj_2dAoG0peIjUQ==" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">6 条</span>
+        <span class="sec-aside">5 条</span>
       </div>
       <div class="table-wrap">
         <table>
@@ -467,37 +497,31 @@
             <tr>
               <td class="col-sec">AI应用与开发工具</td>
               <td class="col-src">Akamai Technologies, Inc.</td>
-              <td>Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI应用与开发工具</td>
-              <td class="col-src">Akamai Technologies, Inc.</td>
-              <td>22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +</td>
+              <td>Q3 总营收 11.22 亿美元（同比 +6%，按固定汇率 +7%），其中安全业务营收 6.22 亿美元（同比 +9%）、云基础设施服务 CIS 营收 1.09 亿美元（同比 +34%，固定汇率 +35%）、交付与其他云应用营收 3.91 亿美元（同比…</td>
             </tr>
             
             <tr>
               <td class="col-sec">宏观与金融</td>
               <td class="col-src">全国保証株式会社 (7164.T)</td>
-              <td>月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积</td>
+              <td>日本独立系住房贷款担保龙头全国保証（7164）于 2026-11-05 发布 2027 年 3 月期第 2 季度（中期）财报：受地方银行与信用金库渠道合作推进，新增担保执行金额同比增长 17.2% 至 10,664 亿日元，在保债务余额持续累积</td>
             </tr>
             
             <tr>
               <td class="col-sec">宏观与金融</td>
               <td class="col-src">全国保証株式会社 (7164.T)</td>
-              <td>营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0%</td>
+              <td>营业收益同比增长 3.0% 至 237.56 亿日元，归母中期净利润同比增长 7.0% 至 124.87 亿日元</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI产业与商业</td>
               <td class="col-src">TechCrunch</td>
-              <td>师Burkay Gür与前Amazon工程师Görkem Yurtseven创立）宣布完成13亿美元F轮融资（Bessemer Venture Partners</td>
+              <td>2026-11-03报道：AI生成式媒体推理基础设施公司Fal（fal.ai，2021年由前Coinbase ML负责人/Oracle工程师Burkay Gür与前Amazon工程师Görkem…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI产业与商业</td>
               <td class="col-src">TechCrunch</td>
-              <td>entures、T. Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…</td>
+              <td>Rowe Price参投），连同此前Sequoia领投的E轮累计融资16.5亿美元…</td>
             </tr>
             </tbody>
         </table>
@@ -633,6 +657,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -646,6 +671,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

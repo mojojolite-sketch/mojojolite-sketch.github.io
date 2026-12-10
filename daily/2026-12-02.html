@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-12-02：宏观与金融 · AI产业与商业 · 具身智能（8 篇一手研究更新：Founders Podcast、罗正宜、arXiv:2610.17748 · I3L、arXiv:2611.33963 · Targeted Adaptation）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-12-02：分布式计算 · AI产业与商业 · Longevity · 具身智能 · AI训练与数据 · 宏观与金融（7 篇主动收录 · 8 篇信源推荐：NuvaCore · Sequoia Capital · TechCrunch、Aries Global &amp; TechCrunch (via General Catalyst CVF)、Aging Cell (West China Hospital, Sichuan University)、Tsinghua University · Peking University · Galbot (arXiv:2611.37854)、elsewhere (@吴睿睿)）" />
   <meta property="og:title" content="研究日报 · 2026-12-02 | ResearchWorkbench" />
-  <meta property="og:description" content="宏观与金融 · AI产业与商业 · 具身智能（8 篇一手研究更新：Founders Podcast、罗正宜、arXiv:2610.17748 · I3L、arXiv:2611.33963 · Targeted Adaptation）" />
+  <meta property="og:description" content="分布式计算 · AI产业与商业 · Longevity · 具身智能 · AI训练与数据 · 宏观与金融（7 篇主动收录 · 8 篇信源推荐：NuvaCore · Sequoia Capital · TechCrunch、Aries Global &amp; TechCrunch (via General Catalyst CVF)、Aging Cell (West China Hospital, Sichuan University)、Tsinghua University · Peking University · Galbot (arXiv:2611.37854)、elsewhere (@吴睿睿)）" />
   <title>研究日报 · 2026-12-02 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">宏观与金融 · AI产业与商业 · 具身智能（8 篇一手研究更新：Founders Podcast、罗正宜、arXiv:2610.17748 · I3L、arXiv:2611.33963 · Targeted Adaptation）</span>
-        <span class="folio-stats">8 篇 · 3 赛道 · 6 候选</span>
+        <span class="folio-epigraph">分布式计算 · AI产业与商业 · Longevity · 具身智能 · AI训练与数据 · 宏观与金融（7 篇主动收录 · 8 篇信源推荐：NuvaCore · Sequoia Capital · TechCrunch、Aries Global &amp; TechCrunch (via General Catalyst CVF)、Aging Cell (West China Hospital, Sichuan University)、Tsinghua University · Peking University · Galbot (arXiv:2611.37854)、elsewhere (@吴睿睿)）</span>
+        <span class="folio-stats">15 篇（主动 7 · 推荐 8） · 6 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (8)</a>
+          <a href="#signals">当日更新 (15)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (7)</a>
@@ -315,47 +345,179 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">8 篇</span>
+        <span class="sec-aside">15 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (8)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (4)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (3)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (15)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (5)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (5)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
-                <article class="signal-item is-ledger" data-sector="宏观与金融">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">宏观与金融</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.davidsenra.com/episode/jacob-hirshman" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
-                    </div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>7 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">分布式计算</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era" target="_blank" rel="noopener">NuvaCore · Sequoia Capital · TechCrunch ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md">前苹果首席CPU架构师获Coatue两亿美元领投，押注AI数据中心CPU</a></h3>
+                  <p class="signal-takeaway">本工作台推断，NuvaCore 以尚无硅片实证的极早期阶段即锁定超 \$2.2B 目标估值，定价核心在于市场对“AI Agent 触发通用 CPU 顺序计算短缺”的叙事重估，以及 Gerard Williams III、John Bruno、Ram Srinivasan 原 Nuvia 班底的稀缺执行溢价；后续能否兑现这一估值…</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era" target="_blank" rel="noopener" class="sig-act-ext">原件 (NuvaCore · Sequoia Capital · TechCrunch) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="AI产业与商业">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.aries.global/newsroom/aries-global-general-catalyst" target="_blank" rel="noopener">Aries Global &amp; TechCrunch (via General Catalyst CVF) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Reinventing%20American%20Banking%20with%20Palmer%20Luckey%20_%20Jacob%20Hirshman%2C%20Erebor.md">Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor</a></h3>
-                      <p class="signal-takeaway">Jacob Hirshman is the co-founder of Erebor , a national bank he started with Palmer Luckey in May 2025. A lawyer who has spent his career in financial services regulation, Jacob saw that the new administration was likely to start …</p>
-                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Reinventing%20American%20Banking%20with%20Palmer%20Luckey%20_%20Jacob%20Hirshman%2C%20Erebor.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.davidsenra.com/episode/jacob-hirshman" target="_blank" rel="noopener" class="sig-act-ext">原件 (Founders Podcast) ↗</a></div>
+                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md">AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Aries Global 的核心壁垒建立在结构化资金与微软企业生态卡位两项非对称要素之上：用 CVF 收益分成替代高稀释股权与硬约束杠杆来购买软件存量客户关系，并在微软 CSP 全面切换至“席位+用量”混合 AI 计费与 Active Directory 混合身份治理的关键节点连续控股 AppXite、Work 365 与 IS Decisions，使集团掌握了跨多级渠道的真实交易流与权限控制面…</p>
+                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.aries.global/newsroom/aries-global-general-catalyst" target="_blank" rel="noopener" class="sig-act-ext">原件 (Aries Global &amp; TechCrunch (via General Catalyst CVF)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_24d2f4e9_fig1.webp" alt="AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件" width="975" height="508" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">02</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.youtube.com/shorts/QhjdQypqnRg" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="Longevity">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">Longevity</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/" target="_blank" rel="noopener">Aging Cell (West China Hospital, Sichuan University) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md">Why Great Founders Obsess Over Every Dollar</a></h3>
-                      <p class="signal-takeaway">Nothing CEO Carl Pei on why he personally reviews every expense in his company, even a $40 employee gym charge: &quot;I get an email every time there&#x27;s an expense even if it&#x27;s like a $40 gym expense from one of our employees I get copi…</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/shorts/QhjdQypqnRg" target="_blank" rel="noopener" class="sig-act-ext">原件 (Founders Podcast) ↗</a></div>
+                      <h3 class="signal-title"><a href="../Longevity/index.html#blog=%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md">蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸</a></h3>
+                      <p class="signal-takeaway">本工作台推断，这篇 Aging Cell 论文的扎实价值在于用果蝇遗传上位性（InR RNAi / InR-CA）、抗生素清零与粪菌移植对照实验把蘑菇水提物中的丰度第一代谢物 HER 从笼统的“抗氧化或益生元”叙事中剥离出来，给出了“食品小分子通过衰减衰老 ISC 过度激活的胰岛素/AKT 信号而非通过菌群介导来维持上皮稳态”的清晰因果链；但该成果目前仅停留在无脊椎动物（果蝇）与体外人源类器官层面…</p>
+                      <div class="signal-actions"><a href="../Longevity/index.html#blog=%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Aging Cell (West China Hospital, Sichuan University)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../Longevity/blogs/assets/auto_web_d84ac2a3_fig1.webp" alt="蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸" width="1064" height="1403" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2611.37854v1" target="_blank" rel="noopener">Tsinghua University · Peking University · Galbot (arXiv:2611.37854) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md">清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能</a></h3>
+                  <p class="signal-takeaway">本工作台推断，ALV 的核心工程贡献在于将“全身跟踪器物理可执行性”从后验筛选指标前移为动作潜空间的构造约束，并通过四流 RVQ 词表与有界前瞻重规划，在未改变底层全身跟踪器接口的前提下显著压低了长程扰动跌倒率并提升了少样本 VLA 迁移上限（HumanoidArena +16.7 个百分点、SIMPLE +74 个回合）；但在商业与工程落地验证上…</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B8%85%E5%8D%8E%E3%80%81%E5%8C%97%E5%A4%A7%E4%B8%8E%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%E6%8F%90%E5%87%BAALV%EF%BC%9A%E6%8A%8AVLA%E5%80%92%E8%BF%87%E6%9D%A5%EF%BC%8C%E4%BB%8E%E5%8A%A8%E4%BD%9C%E5%BC%80%E5%A7%8B%E6%9E%84%E5%BB%BA%E5%85%A8%E8%BA%AB%E6%99%BA%E8%83%BD.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2611.37854v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (Tsinghua University · Peking University · Galbot (arXiv:2611.37854)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow" target="_blank" rel="noopener">elsewhere (@吴睿睿) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md">数据公司一个个都太神了</a></h3>
+                  <p class="signal-takeaway">当前 \$300M–\$2.5B 一级市场高估值数据公司的定价同时计入了“短期高毛利 ToB 集成卖水”与“远期 Neo Lab 垂直模型期权”，但这两者存在天然张力：一方面模型厂自身快速内部化数据筛选与自博弈管线（外采淘汰率已极高，且 3 个月数据保质期逼迫供应商持续承担研发前置成本），另一方面一旦数商借助 UniPat Fellows 等路径向模型主体演进并触及核心算法/权重竞争…</p>
+                  <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow" target="_blank" rel="noopener" class="sig-act-ext">原件 (elsewhere (@吴睿睿)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://mp.weixin.qq.com/s/8oocJVWsxYB5pccJMo7mpA" target="_blank" rel="noopener">elsewhere (@吴睿睿) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E4%B8%80%E4%B8%AA%E5%B0%8F%E4%BA%BA%E7%89%A9%E5%9C%A8%E6%95%B0%E6%8D%AE%E6%B1%9F%E6%B9%96.md">一个小人物在数据江湖</a></h3>
+                  <p class="signal-takeaway">AI 训练数据行业正在发生剧烈的价值上移：静态爬取与众包转售（“三源里集市”）处于不可逆的通缩通道，而水下灰产依靠“API 中转轨迹截取”和“破产企业轨迹收购”赚取的只是模型厂合规外包与高价值轨迹供给青黄不接时期的窗口套利；随着上游集成商（明星数商）掌握实验室直连通道与沙盒验证标准、叠加合规监管收紧，无自主环境生成与验证能力的纯中间倒爷将在 12–18 个月内被挤出核心采购预算</p>
+                  <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E4%B8%80%E4%B8%AA%E5%B0%8F%E4%BA%BA%E7%89%A9%E5%9C%A8%E6%95%B0%E6%8D%AE%E6%B1%9F%E6%B9%96.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/8oocJVWsxYB5pccJMo7mpA" target="_blank" rel="noopener" class="sig-act-ext">原件 (elsewhere (@吴睿睿)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://stateofphysical.ai/" target="_blank" rel="noopener">Core Matter (Michelle Sun) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%B9%B4%E5%BA%A6%E5%A4%8D%E7%9B%98%EF%BC%9A%E6%95%B0%E6%8D%AE%E4%B8%8E%E9%83%A8%E7%BD%B2%E8%B5%B0%E5%90%91%E8%9E%8D%E5%90%88.md">2026具身智能年度复盘：数据与部署走向融合</a></h3>
+                      <p class="signal-takeaway">本工作台推断，具身智能的产业价值正从纯粹“出货台数与纯数据外包”向“现场作业控制权与干预闭环效率”集中——通用大模型已可在真机盲测中直接接管底层控制且 API 租用低至 \$2/hr，独立数据外包商（仅获统计融资额 0.7%）若不转向自有部署运营，将在车企/制造商自建产线训练场（\$2.1bn 资本集中）与稀缺上游执行器/磁材/机床产能的双重夹击下丧失议价权…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%B9%B4%E5%BA%A6%E5%A4%8D%E7%9B%98%EF%BC%9A%E6%95%B0%E6%8D%AE%E4%B8%8E%E9%83%A8%E7%BD%B2%E8%B5%B0%E5%90%91%E8%9E%8D%E5%90%88.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://stateofphysical.ai/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Core Matter (Michelle Sun)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/corematter_2026_slide06_world_models.webp" alt="2026具身智能年度复盘：数据与部署走向融合" width="1600" height="900" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>8 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.davidsenra.com/episode/jacob-hirshman" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Reinventing%20American%20Banking%20with%20Palmer%20Luckey%20_%20Jacob%20Hirshman%2C%20Erebor.md">Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor</a></h3>
+                  <p class="signal-takeaway">Jacob Hirshman is the co-founder of Erebor , a national bank he started with Palmer Luckey in May 2025. A lawyer who has spent his career in financial services regulation, Jacob saw that the new administration was likely to start …</p>
+                  <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Reinventing%20American%20Banking%20with%20Palmer%20Luckey%20_%20Jacob%20Hirshman%2C%20Erebor.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.davidsenra.com/episode/jacob-hirshman" target="_blank" rel="noopener" class="sig-act-ext">原件 (Founders Podcast) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.youtube.com/shorts/QhjdQypqnRg" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md">Why Great Founders Obsess Over Every Dollar</a></h3>
+                  <p class="signal-takeaway">Nothing CEO Carl Pei on why he personally reviews every expense in his company, even a $40 employee gym charge: &quot;I get an email every time there&#x27;s an expense even if it&#x27;s like a $40 gym expense from one of our employees I get copi…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/shorts/QhjdQypqnRg" target="_blank" rel="noopener" class="sig-act-ext">原件 (Founders Podcast) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">03</span>
@@ -456,36 +618,54 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">08</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://x.com/sama/status/2125638790593274259" target="_blank" rel="noopener">OpenAI ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md">OpenAI begins testing Private Inference for business customers</a></h3>
-                      <p class="signal-takeaway">Sam Altman 在 X 宣布 OpenAI 开始向小部分企业客户测试 Private Inference（属于 OpenAI Private Intelligence 体系），结合机密计算硬件、零数据留存（ZDR）与自动化安全审查机制，确保推理过程中的提示词与输出对 OpenAI 员工不可见</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/sama/status/2125638790593274259" target="_blank" rel="noopener" class="sig-act-ext">原件 (OpenAI) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">08</span>
+                    <span class="signal-sec">AI产业与商业</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://x.com/sama/status/2125638790593274259" target="_blank" rel="noopener">OpenAI ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md">OpenAI begins testing Private Inference for business customers</a></h3>
+                  <p class="signal-takeaway">Sam Altman 在 X 宣布 OpenAI 开始向小部分企业客户测试 Private Inference（属于 OpenAI Private Intelligence 体系），结合机密计算硬件、零数据留存（ZDR）与自动化安全审查机制，确保推理过程中的提示词与输出对 OpenAI 员工不可见</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/sama/status/2125638790593274259" target="_blank" rel="noopener" class="sig-act-ext">原件 (OpenAI) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">1 条</span>
+        <span class="sec-aside">4 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
+            <tr>
+              <td class="col-sec">分布式计算</td>
+              <td class="col-src">NuvaCore · Sequoia Capital · TechCrunch</td>
+              <td>本工作台推断，NuvaCore 以尚无硅片实证的极早期阶段即锁定超 \$2.2B 目标估值，定价核心在于市场对“AI Agent 触发通用 CPU 顺序计算短缺”的叙事重估，以及 Gerard Williams III、John Bruno、Ram…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">elsewhere (@吴睿睿)</td>
+              <td>当前 \$300M–\$2.5B 一级市场高估值数据公司的定价同时计入了“短期高毛利 ToB 集成卖水”与“远期 Neo Lab 垂直模型期权”，但这两者存在天然张力：一方面模型厂自身快速内部化数据筛选与自博弈管线（外采淘汰率已极高，且 3 个月数据保质期…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">Core Matter (Michelle Sun)</td>
+              <td>本工作台推断，具身智能的产业价值正从纯粹“出货台数与纯数据外包”向“现场作业控制权与干预闭环效率”集中——通用大模型已可在真机盲测中直接接管底层控制且 API 租用低至 \$2/hr，独立数据外包商（仅获统计融资额 0.7%）若不转向自有部署运营，将在车企…</td>
+            </tr>
+            
             <tr>
               <td class="col-sec">AI产业与商业</td>
               <td class="col-src">Founders Podcast</td>
@@ -722,7 +902,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:3": {"title": "Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids", "sector": "具身智能", "source": "罗正宜", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Fall%202026%20GRASP%20SFI%20-%20Zhengyi%20Zen%20Luo%2C%20NVIDIA_%20From%20Motion%20Tracking%20to%20World%20Action%20Models%20for%20Humanoids.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_49ce94c3_fig1.png", "isDark": false, "w": 975, "h": 773}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_49ce94c3_fig2.png", "isDark": false, "w": 977, "h": 1140}]}, "d:4": {"title": "I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation", "sector": "具身智能", "source": "arXiv:2610.17748 · I3L", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_d80e314b_fig1.png", "isDark": false, "w": 1040, "h": 459}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_d80e314b_fig2.png", "isDark": false, "w": 1040, "h": 382}]}, "d:5": {"title": "Targeted Adaptation of World-Action Models via Interaction and Motion Heads", "sector": "具身智能", "source": "arXiv:2611.33963 · Targeted Adaptation", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Targeted%20Adaptation%20of%20World-Action%20Models%20via%20Interaction%20and%20Motion%20Heads.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ff7d622f_fig1.png", "isDark": false, "w": 1054, "h": 604}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ff7d622f_fig2.png", "isDark": false, "w": 1036, "h": 781}]}, "d:6": {"title": "Shopify CEO on what MrBeast teaches kids about business", "sector": "AI产业与商业", "source": "Sources (Alex Heath)", "date": "2026-12-02", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_e7985e1b_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:7": {"title": "How Google's CEO uses AI", "sector": "AI产业与商业", "source": "Sources (Alex Heath)", "date": "2026-12-02", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20Google%27s%20CEO%20uses%20AI.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_9ec6fdec_matrix.svg", "isDark": false, "w": 960, "h": 475}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:2": {"title": "AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件", "sector": "AI产业与商业", "source": "Aries Global & TechCrunch (via General Catalyst CVF)", "date": "2026-12-02", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_24d2f4e9_fig1.webp", "isDark": false, "w": 975, "h": 508}]}, "u:3": {"title": "蘑菇上顶刊，Aging Cell：2块钱的菜，打了3000块抗衰补剂的脸", "sector": "Longevity", "source": "Aging Cell (West China Hospital, Sichuan University)", "date": "2026-12-02", "blogUrl": "../Longevity/index.html#blog=%E8%98%91%E8%8F%87%E4%B8%8A%E9%A1%B6%E5%88%8A%EF%BC%8CAging%20Cell%EF%BC%9A2%E5%9D%97%E9%92%B1%E7%9A%84%E8%8F%9C%EF%BC%8C%E6%89%93%E4%BA%863000%E5%9D%97%E6%8A%97%E8%A1%B0%E8%A1%A5%E5%89%82%E7%9A%84%E8%84%B8.md", "frames": [{"src": "../Longevity/blogs/assets/auto_web_d84ac2a3_fig1.webp", "isDark": false, "w": 1064, "h": 1403}, {"src": "../Longevity/blogs/assets/auto_web_d84ac2a3_fig2.webp", "isDark": false, "w": 1064, "h": 1495}, {"src": "../Longevity/blogs/assets/auto_web_d84ac2a3_fig3.webp", "isDark": false, "w": 1064, "h": 1510}, {"src": "../Longevity/blogs/assets/auto_web_d84ac2a3_fig4.webp", "isDark": false, "w": 1064, "h": 1433}]}, "u:7": {"title": "2026具身智能年度复盘：数据与部署走向融合", "sector": "具身智能", "source": "Core Matter (Michelle Sun)", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%B9%B4%E5%BA%A6%E5%A4%8D%E7%9B%98%EF%BC%9A%E6%95%B0%E6%8D%AE%E4%B8%8E%E9%83%A8%E7%BD%B2%E8%B5%B0%E5%90%91%E8%9E%8D%E5%90%88.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/corematter_2026_slide06_world_models.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/corematter_2026_slide13_deployment_monitor.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/corematter_2026_slide14_humanoid_count.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/corematter_2026_slide16_11_verticals.webp", "isDark": false, "w": 1600, "h": 900}]}, "d:3": {"title": "Fall 2026 GRASP SFI - Zhengyi Zen Luo, NVIDIA: From Motion Tracking to World Action Models for Humanoids", "sector": "具身智能", "source": "罗正宜", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Fall%202026%20GRASP%20SFI%20-%20Zhengyi%20Zen%20Luo%2C%20NVIDIA_%20From%20Motion%20Tracking%20to%20World%20Action%20Models%20for%20Humanoids.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_49ce94c3_fig1.png", "isDark": false, "w": 975, "h": 773}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_49ce94c3_fig2.png", "isDark": false, "w": 977, "h": 1140}]}, "d:4": {"title": "I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation", "sector": "具身智能", "source": "arXiv:2610.17748 · I3L", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_d80e314b_fig1.png", "isDark": false, "w": 1040, "h": 459}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_d80e314b_fig2.png", "isDark": false, "w": 1040, "h": 382}]}, "d:5": {"title": "Targeted Adaptation of World-Action Models via Interaction and Motion Heads", "sector": "具身智能", "source": "arXiv:2611.33963 · Targeted Adaptation", "date": "2026-12-02", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Targeted%20Adaptation%20of%20World-Action%20Models%20via%20Interaction%20and%20Motion%20Heads.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ff7d622f_fig1.png", "isDark": false, "w": 1054, "h": 604}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ff7d622f_fig2.png", "isDark": false, "w": 1036, "h": 781}]}, "d:6": {"title": "Shopify CEO on what MrBeast teaches kids about business", "sector": "AI产业与商业", "source": "Sources (Alex Heath)", "date": "2026-12-02", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_e7985e1b_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:7": {"title": "How Google's CEO uses AI", "sector": "AI产业与商业", "source": "Sources (Alex Heath)", "date": "2026-12-02", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20Google%27s%20CEO%20uses%20AI.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_9ec6fdec_matrix.svg", "isDark": false, "w": 960, "h": 475}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -744,6 +924,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -757,6 +938,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

@@ -2,7 +2,7 @@
   "date": "2026-11-10",
   "weekday": "周二",
   "generated_at": "2026-11-11T04:08:19+00:00",
-  "headline": "具身智能 · 分布式计算 · AI产业与商业（6 篇一手研究更新：Horizon Robotics、Modular、NVIDIA GEAR Lab、Trevor Darrell、Airship AI Holdings, Inc. (NASDAQ: AISP)）",
+  "headline": "分布式计算 · 具身智能 · AI应用与开发工具 · AI医药 · AI产业与商业（11 篇主动收录 · 6 篇信源推荐：加村Energy这些事、arXiv:2610.20840 · Goodfire AI & Harvard/Stanford、Conductor (Melty Labs) · Meta · Nutanix · Cloudflare · Akamai · AMD、Guardant Health 26Q3 10-Q & NEJM ECLIPSE）",
   "counts": {
     "discovered_total": 6,
     "approved_updates": 6,
@@ -11,7 +11,9 @@
     "approved_sources": 69,
     "probation_sources": 44,
     "recommended_sources": 6,
-    "open_questions": 235
+    "open_questions": 235,
+    "direct_updates": 11,
+    "total_updates": 17
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "HoloMotion-1 证明了在人形机器人全身运动控制（WBMT）中，「野外单目视频 3D 重建 + 物理仿真强化学习过滤 + Sparse MoE 时序策略」是突破光学 MoCap 数据枯竭瓶颈的高性价比路径；其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件。但该模型目前解决的是「自由空间全身姿态模仿（Motion Imitation）」…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "origin_group": "radar"
     },
     {
       "id": "d0002",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0003",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线。其真正护城河并非模型结构本身…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.94
+      "triage_score": 0.94,
+      "origin_group": "radar"
     },
     {
       "id": "d0004",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens 视频预训练即将真机数据效率提升 3.2 倍、在 Kinova Gen3 真机上以 83.1% 成功率大幅击败 OpenVLA（37.2%）与 2D 轨迹基线（58.6%）。它证明了在具身预训练中…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.94
+      "triage_score": 0.94,
+      "origin_group": "radar"
     },
     {
       "id": "d0005",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC 上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog 的高兑现率…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.77
+      "triage_score": 0.77,
+      "origin_group": "radar"
     },
     {
       "id": "d0006",
@@ -90,56 +97,90 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "$\\pi_{0.5}$ 是具身智能 VLA 从「特定实验台复现动作」走向「开放世界未见家庭长程泛化」的分水岭之作。它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行异构协同训练，即可抹平未见家庭与训练家庭的泛化鸿沟（长程完成率 82% vs 83%）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.74
+      "triage_score": 0.74,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
     {
+      "sector": "分布式计算",
+      "source": "加村Energy这些事",
+      "metric_text": "两台国产 12 L 直列六缸重卡天然气平台改装发电机组（铭牌 2 × 300 kW = 600 kW，设备合同总价约 14 万 CAD）在加拿大阿尔伯塔省连续观测 395 天（9,480 h）后，累计发电仅 837,849 kWh，全场名义容量系数 14.…",
+      "url": "https://mp.weixin.qq.com/s/drxVn2gpDEk-IdYfvNUmiQ"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "加村Energy这些事",
+      "metric_text": "12–1月低谷仅 25.0 kW / 4.2%）…",
+      "url": "https://mp.weixin.qq.com/s/drxVn2gpDEk-IdYfvNUmiQ"
+    },
+    {
+      "sector": "具身智能",
+      "source": "arXiv:2610.20840 · Goodfire AI & Harvard/Stanford",
+      "metric_text": "二是状态信念编辑与动作控制信号耦合较深，单维特征引导会引发 200%–350% 的跨关节动作泄漏…",
+      "url": "https://arxiv.org/abs/2610.20840"
+    },
+    {
+      "sector": "AI医药",
+      "source": "Guardant Health 26Q3 10-Q & NEJM ECLIPSE",
+      "metric_text": "本工作台推断，Guardant Health 的基本面定价权分化于两条截然不同的临床与财务曲线：Shield 血液早筛受制于癌前病变不上血的生理天花板（AA 灵敏度 13.2%、I 期 55%–65%），其商业天花板取决于 USPSTF 指南能否赋予足够合…",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001576280"
+    },
+    {
+      "sector": "AI医药",
+      "source": "Royal Society · David Baker Croonian Lecture & RFD4-Proteina",
+      "metric_text": "本工作台推断，以 RFD4-Proteina 为代表的第三代计算蛋白设计正在把蛋白质工程从「静态结构拟合与高通量盲筛（0.1%–1% 命中率）」推向「带逻辑门、可逆开关与原子级过渡态约束的零样本功能编程」",
+      "url": "https://rfd4-proteina.org/"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Anthropic S-1/A · FT & Caterpillar 披露",
+      "metric_text": "当 \\$213.8B 的第三方机房承诺因开发商融资受阻而带有高度不确定性、且高杠杆 Neocloud 在 2026 年 11 月市场冲击中融资成本骤升时…",
+      "url": "https://www.sec.gov/"
+    },
+    {
       "sector": "具身智能",
       "source": "Horizon Robotics",
-      "metric_text": "其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬",
+      "metric_text": "其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件",
       "url": "https://arxiv.org/abs/2605.15336"
     },
     {
       "sector": "具身智能",
       "source": "Trevor Darrell",
-      "metric_text": "3)$ 线性同构性，仅靠公开 Epic-Kitchens 视频预训练即将真机数据效率提升 3.2 倍、在 Kinova Gen3 真机上以 83.1% 成功率大",
-      "url": "https://arxiv.org/abs/2502.13142"
-    },
-    {
-      "sector": "具身智能",
-      "source": "Trevor Darrell",
-      "metric_text": "幅击败 OpenVLA（37.2%）与 2D 轨迹基线（58.6%）",
+      "metric_text": "ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens…",
       "url": "https://arxiv.org/abs/2502.13142"
     },
     {
       "sector": "AI产业与商业",
       "source": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
-      "metric_text": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC",
-      "url": "https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results"
-    },
-    {
-      "sector": "AI产业与商业",
-      "source": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
-      "metric_text": "上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog 的高兑现率…",
+      "metric_text": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC 上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog…",
       "url": "https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results"
     },
     {
       "sector": "具身智能",
       "source": "Physical Intelligence",
-      "metric_text": "它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器",
-      "url": "https://arxiv.org/abs/2504.16054"
-    },
-    {
-      "sector": "具身智能",
-      "source": "Physical Intelligence",
-      "metric_text": "人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行",
+      "metric_text": "它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行异构协同训练，即可抹平未…",
       "url": "https://arxiv.org/abs/2504.16054"
     }
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:7a8f304705",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "【慢科研】VLA如何在内部表示物理世界？",
+        "source": "arXiv:2610.20840 · Goodfire AI & Harvard/Stanford",
+        "origin_url": "https://arxiv.org/abs/2610.20840",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，VLA 内部物理几何已呈现跨架构收敛趋势（MolmoBot、MolmoAct2 与 π0.5 在 DROID 实机轨迹上形成一致的低维几何流形与双尺度标尺），但当前端到端 VLA 架构在部署端暴露出两项明确工程瓶颈：一是缺乏跨动作块的显式状态记忆，使策略依赖瞬时速度推断阶段并在意外停顿时触发「运动冻结错觉」误开合夹爪；二是状态信念编辑与动作控制信号耦合较深，单维特征引导会引发 200%–350% 的跨关节动作泄漏…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T16:55:33+08:00"
+      },
       {
         "id": "d0001",
         "sector": "具身智能",
@@ -151,7 +192,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "HoloMotion-1 证明了在人形机器人全身运动控制（WBMT）中，「野外单目视频 3D 重建 + 物理仿真强化学习过滤 + Sparse MoE 时序策略」是突破光学 MoCap 数据枯竭瓶颈的高性价比路径；其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件。但该模型目前解决的是「自由空间全身姿态模仿（Motion Imitation）」…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "origin_group": "radar"
       },
       {
         "id": "d0003",
@@ -164,7 +206,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线。其真正护城河并非模型结构本身…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.94
+        "triage_score": 0.94,
+        "origin_group": "radar"
       },
       {
         "id": "d0004",
@@ -177,7 +220,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens 视频预训练即将真机数据效率提升 3.2 倍、在 Kinova Gen3 真机上以 83.1% 成功率大幅击败 OpenVLA（37.2%）与 2D 轨迹基线（58.6%）。它证明了在具身预训练中…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.94
+        "triage_score": 0.94,
+        "origin_group": "radar"
       },
       {
         "id": "d0006",
@@ -190,7 +234,131 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "$\\pi_{0.5}$ 是具身智能 VLA 从「特定实验台复现动作」走向「开放世界未见家庭长程泛化」的分水岭之作。它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行异构协同训练，即可抹平未见家庭与训练家庭的泛化鸿沟（长程完成率 82% vs 83%）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.74
+        "triage_score": 0.74,
+        "origin_group": "radar"
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "direct:41f4e81b9b",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活",
+        "source": "Conductor (Melty Labs) · Meta · Nutanix · Cloudflare · Akamai · AMD",
+        "origin_url": "https://conductor.build/",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，多 Agent 并发编码把「本地多分支调度」与「云端硬件级沙盒执行」撕裂为两层独立市场：Conductor 本地客户端用 git worktree 解决的是开发机上的 Git 锁与目录冲突，无法替代云端多租户所需的 MicroVM 与内存加密隔离，这解释了 Meta 为何在收购 Conductor 的同时直接关停其云端产品并把团队并入 MSL；而在资本市场映射上…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T16:29:08+08:00"
+      },
+      {
+        "id": "direct:cc82a80bd3",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元",
+        "source": "Fal (fal.ai) · Bessemer Venture Partners · Tigris Data",
+        "origin_url": "https://fal.ai/blog",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，Fal 在多模态推理赛道建立工程辨识度的关键在于把“跨云无出网费对象存储（Tigris）”与“无 GDS 内核依赖的高并发权重加载器（FlashPack）”打通成冷启动基础设施，使数百个快速轮动的图像、视频和 3D 权重能在不同公有云 GPU 节点间以秒级迁移而非受困于百秒级网络 I/O；至于其后训练能力（Post-Training）则属于服务主流推理调用速度与画质收敛的增值工程层（附属于多模态推理运营体系）…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T12:55:19+08:00"
+      }
+    ],
+    "分布式计算": [
+      {
+        "id": "direct:a86b6bab14",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "车机在北美高寒地区的应用实证:两台 300 kW 十二升直列六缸燃气发电机组在阿尔伯塔运行一年的观测",
+        "source": "加村Energy这些事",
+        "origin_url": "https://mp.weixin.qq.com/s/drxVn2gpDEk-IdYfvNUmiQ",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E8%BD%A6%E6%9C%BA%E5%9C%A8%E5%8C%97%E7%BE%8E%E9%AB%98%E5%AF%92%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E8%AF%81_%E4%B8%A4%E5%8F%B0%20300%20kW%20%E5%8D%81%E4%BA%8C%E5%8D%87%E7%9B%B4%E5%88%97%E5%85%AD%E7%BC%B8%E7%87%83%E6%B0%94%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84%E5%9C%A8%E9%98%BF%E5%B0%94%E4%BC%AF%E5%A1%94%E8%BF%90%E8%A1%8C%E4%B8%80%E5%B9%B4%E7%9A%84%E8%A7%82%E6%B5%8B.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "两台国产 12 L 直列六缸重卡天然气平台改装发电机组（铭牌 2 × 300 kW = 600 kW，设备合同总价约 14 万 CAD）在加拿大阿尔伯塔省连续观测 395 天（9,480 h）后，累计发电仅 837,849 kWh，全场名义容量系数 14.7%（1号机 21.9% / 65.6 kW，2号机 7.6% / 22.8 kW；12–1月低谷仅 25.0 kW / 4.2%）…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T18:24:35+08:00"
+      },
+      {
+        "id": "direct:0f9c38889b",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "理想和现实的偏差：阿尔伯塔一座小型内燃机电厂运行全回顾",
+        "source": "加村Energy这些事",
+        "origin_url": "https://mp.weixin.qq.com/s/loinCH21YSaB6VzL9WD9zA",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%90%86%E6%83%B3%E5%92%8C%E7%8E%B0%E5%AE%9E%E7%9A%84%E5%81%8F%E5%B7%AE%EF%BC%9A%E9%98%BF%E5%B0%94%E4%BC%AF%E5%A1%94%E4%B8%80%E5%BA%A7%E5%B0%8F%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E7%94%B5%E5%8E%82%E8%BF%90%E8%A1%8C%E5%85%A8%E5%9B%9E%E9%A1%BE.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "这两篇报告实为（区别于二手编译）北美能源工程咨询与现场运维机构 WNT Energy Inc.（主理人 Tony Huang / Tony老师傅） 亲自经手的一手场站复盘（符合本库「无上游出处的一手原创研究/一线操盘实录」最高品味标准）。将两座阿尔伯塔离网电站的实测账本放在一起…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T18:24:10+08:00"
+      },
+      {
+        "id": "direct:511c8df78f",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "2026年11月，东南亚数据中心为何集体踩刹车？",
+        "source": "IMDA & BCA · Cushman & Wakefield",
+        "origin_url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=2026%E5%B9%B411%E6%9C%88%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台推断，东南亚数据中心在 2026 年下半年出现的政策急刹车与欧美地方抵制同属“外部性显性化”周期——当低效算力园区把发电燃料涨价（如泰国拟隔离的进口 LNG 成本）、电网扩建投资与枯水期饮水/农业灌溉风险转嫁给地方居民时，单纯靠税收优惠换取土地与电力批文的窗口已经关闭；未来能够留存并拿到配额的 AIDC 方案…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T14:21:51+08:00"
+      },
+      {
+        "id": "direct:4fdab661dd",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "Anthropic 为什么要亲自下场买发电机？",
+        "source": "Anthropic S-1/A · FT & Caterpillar 披露",
+        "origin_url": "https://www.sec.gov/",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台推断，AI 实验室直接向下游设备商锁定乃至抢购上游燃气机组排产槽位，本质上是利用自身强流动性资产负债表替代高杠杆开发商承担尾款信用风险，从而把 2029–2030 年的外部供应链排期重新拉回 2026–2028 年交付窗口。当 \\$213.8B 的第三方机房承诺因开发商融资受阻而带有高度不确定性、且高杠杆 Neocloud 在 2026 年 11 月市场冲击中融资成本骤升时…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T14:13:28+08:00"
+      },
+      {
+        "id": "direct:b7fc26f540",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "Turbalance：通过大基数交换机突破\"网络墙\"",
+        "source": "IEEE HotI 2026 · Turbalance × LBNL",
+        "origin_url": "https://hoti.org/",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Turbalance%EF%BC%9A%E9%80%9A%E8%BF%87%E5%A4%A7%E5%9F%BA%E6%95%B0%E4%BA%A4%E6%8D%A2%E6%9C%BA%E7%AA%81%E7%A0%B4_%E7%BD%91%E7%BB%9C%E5%A2%99_.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台推断，在 IEEE P802.3dj（200G/lane）刚刚步入量产、OIF CEI-448G（400G/lane）受限于 90 GHz 信道插损与 DSP/FEC 功耗的现实周期内，单颗 ASIC 集成 5,120 条 200G 通道的 1 Pbps 交换机在 2028–2029 年前难以单片落地，行业更现实的演进路径是“4 芯片级 CPO + 液冷系统封装（如 SN6800 409.6 Tbps 模式）”配合多轨道拓扑调优…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T10:42:45+08:00"
+      },
+      {
+        "id": "d0002",
+        "sector": "分布式计算",
+        "title": "Matrix Multiplication on Blackwell & Structured Mojo GPU Kernels: Surpassing cuBLAS via TMA, TMEM and 2xSM MMA",
+        "source": "Modular",
+        "origin_url": "https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Matrix%20Multiplication%20on%20Blackwell%20%26%20Structured%20Mojo%20GPU%20Kernels_%20Surpassing%20cuBLAS%20via%20TMA%2C%20TMEM%20and%202xSM%20MMA.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.95,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
@@ -205,22 +373,55 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC 上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog 的高兑现率…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.77
+        "triage_score": 0.77,
+        "origin_group": "radar"
       }
     ],
-    "分布式计算": [
+    "AI医药": [
       {
-        "id": "d0002",
-        "sector": "分布式计算",
-        "title": "Matrix Multiplication on Blackwell & Structured Mojo GPU Kernels: Surpassing cuBLAS via TMA, TMEM and 2xSM MMA",
-        "source": "Modular",
-        "origin_url": "https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1",
-        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Matrix%20Multiplication%20on%20Blackwell%20%26%20Structured%20Mojo%20GPU%20Kernels_%20Surpassing%20cuBLAS%20via%20TMA%2C%20TMEM%20and%202xSM%20MMA.md",
+        "id": "direct:78ffa4c933",
+        "origin_group": "direct",
+        "sector": "AI医药",
+        "title": "Guardant|癌症早筛好啊，得做啊",
+        "source": "Guardant Health 26Q3 10-Q & NEJM ECLIPSE",
+        "origin_url": "https://www.sec.gov/edgar/browse/?CIK=0001576280",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md",
         "has_blog": true,
-        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+        "takeaway": "本工作台推断，Guardant Health 的基本面定价权分化于两条截然不同的临床与财务曲线：Shield 血液早筛受制于癌前病变不上血的生理天花板（AA 灵敏度 13.2%、I 期 55%–65%），其商业天花板取决于 USPSTF 指南能否赋予足够合规增量以覆盖拒绝肠镜/粪检的边际人群，且单检实现 ASP（\\$815）能否向 \\$1,495 ADLT 靠拢并在 2028 年将 COGS 压至 \\$200 以下；而在确定性更高的 MRD 战场…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T16:29:06+08:00"
+      },
+      {
+        "id": "direct:cd3ffd7510",
+        "origin_group": "direct",
+        "sector": "AI医药",
+        "title": "诺奖得主Baker最新演讲：AI正在颠覆生命科学！",
+        "source": "Royal Society · David Baker Croonian Lecture & RFD4-Proteina",
+        "origin_url": "https://rfd4-proteina.org/",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+        "takeaway": "本工作台推断，以 RFD4-Proteina 为代表的第三代计算蛋白设计正在把蛋白质工程从「静态结构拟合与高通量盲筛（0.1%–1% 命中率）」推向「带逻辑门、可逆开关与原子级过渡态约束的零样本功能编程」。在商业化价值分配上，短期更早兑现现金流的路径集中在三类高壁垒切口：一是绕开外周毒性的条件激活细胞因子前药与 CAR-T 逻辑开关（解决传统生物药治疗窗窄的痛点）；二是针对现有高价小分子合成瓶颈的绿色生物催化酶（如 Lenacapavir 手性酰胺连接酶…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T16:29:04+08:00"
+      },
+      {
+        "id": "direct:88479e97d1",
+        "origin_group": "direct",
+        "sector": "AI医药",
+        "title": "融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」",
+        "source": "JACS & Nat. Commun. · 浙大李承喜团队论文与肽为生物披露",
+        "origin_url": "https://doi.org/10.1021/jacs.5c16902",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+        "takeaway": "本工作台推断，肽为生物的工程可信度建立在“窄化学边界内的化学—硬件—算法协同设计”之上——通过 DAN/PMDA 固载自纯化连接子、SuFEx 100 mM 高浓度环化与 CycloPepper 断键位点预测，把环肽与 PMO 的合成与纯化从多步溶液试错收敛为标准化连续流工艺；相较于通才型云实验室（ECL）与尚待跨学科商业闭环的平台（Lila Sciences），该路径在多肽与寡核苷酸细分赛道更容易率先跑通单位经济性…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-10T16:03:17+08:00"
       }
     ]
   },
@@ -651,5 +852,172 @@
         "hits_30d": 0
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:a86b6bab14",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "车机在北美高寒地区的应用实证:两台 300 kW 十二升直列六缸燃气发电机组在阿尔伯塔运行一年的观测",
+      "source": "加村Energy这些事",
+      "origin_url": "https://mp.weixin.qq.com/s/drxVn2gpDEk-IdYfvNUmiQ",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E8%BD%A6%E6%9C%BA%E5%9C%A8%E5%8C%97%E7%BE%8E%E9%AB%98%E5%AF%92%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E8%AF%81_%E4%B8%A4%E5%8F%B0%20300%20kW%20%E5%8D%81%E4%BA%8C%E5%8D%87%E7%9B%B4%E5%88%97%E5%85%AD%E7%BC%B8%E7%87%83%E6%B0%94%E5%8F%91%E7%94%B5%E6%9C%BA%E7%BB%84%E5%9C%A8%E9%98%BF%E5%B0%94%E4%BC%AF%E5%A1%94%E8%BF%90%E8%A1%8C%E4%B8%80%E5%B9%B4%E7%9A%84%E8%A7%82%E6%B5%8B.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "两台国产 12 L 直列六缸重卡天然气平台改装发电机组（铭牌 2 × 300 kW = 600 kW，设备合同总价约 14 万 CAD）在加拿大阿尔伯塔省连续观测 395 天（9,480 h）后，累计发电仅 837,849 kWh，全场名义容量系数 14.7%（1号机 21.9% / 65.6 kW，2号机 7.6% / 22.8 kW；12–1月低谷仅 25.0 kW / 4.2%）…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T18:24:35+08:00"
+    },
+    {
+      "id": "direct:0f9c38889b",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "理想和现实的偏差：阿尔伯塔一座小型内燃机电厂运行全回顾",
+      "source": "加村Energy这些事",
+      "origin_url": "https://mp.weixin.qq.com/s/loinCH21YSaB6VzL9WD9zA",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E7%90%86%E6%83%B3%E5%92%8C%E7%8E%B0%E5%AE%9E%E7%9A%84%E5%81%8F%E5%B7%AE%EF%BC%9A%E9%98%BF%E5%B0%94%E4%BC%AF%E5%A1%94%E4%B8%80%E5%BA%A7%E5%B0%8F%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E7%94%B5%E5%8E%82%E8%BF%90%E8%A1%8C%E5%85%A8%E5%9B%9E%E9%A1%BE.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "这两篇报告实为（区别于二手编译）北美能源工程咨询与现场运维机构 WNT Energy Inc.（主理人 Tony Huang / Tony老师傅） 亲自经手的一手场站复盘（符合本库「无上游出处的一手原创研究/一线操盘实录」最高品味标准）。将两座阿尔伯塔离网电站的实测账本放在一起…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T18:24:10+08:00"
+    },
+    {
+      "id": "direct:7a8f304705",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "【慢科研】VLA如何在内部表示物理世界？",
+      "source": "arXiv:2610.20840 · Goodfire AI & Harvard/Stanford",
+      "origin_url": "https://arxiv.org/abs/2610.20840",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，VLA 内部物理几何已呈现跨架构收敛趋势（MolmoBot、MolmoAct2 与 π0.5 在 DROID 实机轨迹上形成一致的低维几何流形与双尺度标尺），但当前端到端 VLA 架构在部署端暴露出两项明确工程瓶颈：一是缺乏跨动作块的显式状态记忆，使策略依赖瞬时速度推断阶段并在意外停顿时触发「运动冻结错觉」误开合夹爪；二是状态信念编辑与动作控制信号耦合较深，单维特征引导会引发 200%–350% 的跨关节动作泄漏…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T16:55:33+08:00"
+    },
+    {
+      "id": "direct:41f4e81b9b",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活",
+      "source": "Conductor (Melty Labs) · Meta · Nutanix · Cloudflare · Akamai · AMD",
+      "origin_url": "https://conductor.build/",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，多 Agent 并发编码把「本地多分支调度」与「云端硬件级沙盒执行」撕裂为两层独立市场：Conductor 本地客户端用 git worktree 解决的是开发机上的 Git 锁与目录冲突，无法替代云端多租户所需的 MicroVM 与内存加密隔离，这解释了 Meta 为何在收购 Conductor 的同时直接关停其云端产品并把团队并入 MSL；而在资本市场映射上…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T16:29:08+08:00"
+    },
+    {
+      "id": "direct:78ffa4c933",
+      "origin_group": "direct",
+      "sector": "AI医药",
+      "title": "Guardant|癌症早筛好啊，得做啊",
+      "source": "Guardant Health 26Q3 10-Q & NEJM ECLIPSE",
+      "origin_url": "https://www.sec.gov/edgar/browse/?CIK=0001576280",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+      "takeaway": "本工作台推断，Guardant Health 的基本面定价权分化于两条截然不同的临床与财务曲线：Shield 血液早筛受制于癌前病变不上血的生理天花板（AA 灵敏度 13.2%、I 期 55%–65%），其商业天花板取决于 USPSTF 指南能否赋予足够合规增量以覆盖拒绝肠镜/粪检的边际人群，且单检实现 ASP（\\$815）能否向 \\$1,495 ADLT 靠拢并在 2028 年将 COGS 压至 \\$200 以下；而在确定性更高的 MRD 战场…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T16:29:06+08:00"
+    },
+    {
+      "id": "direct:cd3ffd7510",
+      "origin_group": "direct",
+      "sector": "AI医药",
+      "title": "诺奖得主Baker最新演讲：AI正在颠覆生命科学！",
+      "source": "Royal Society · David Baker Croonian Lecture & RFD4-Proteina",
+      "origin_url": "https://rfd4-proteina.org/",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E8%AF%BA%E5%A5%96%E5%BE%97%E4%B8%BBBaker%E6%9C%80%E6%96%B0%E6%BC%94%E8%AE%B2%EF%BC%9AAI%E6%AD%A3%E5%9C%A8%E9%A2%A0%E8%A6%86%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%EF%BC%81.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+      "takeaway": "本工作台推断，以 RFD4-Proteina 为代表的第三代计算蛋白设计正在把蛋白质工程从「静态结构拟合与高通量盲筛（0.1%–1% 命中率）」推向「带逻辑门、可逆开关与原子级过渡态约束的零样本功能编程」。在商业化价值分配上，短期更早兑现现金流的路径集中在三类高壁垒切口：一是绕开外周毒性的条件激活细胞因子前药与 CAR-T 逻辑开关（解决传统生物药治疗窗窄的痛点）；二是针对现有高价小分子合成瓶颈的绿色生物催化酶（如 Lenacapavir 手性酰胺连接酶…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T16:29:04+08:00"
+    },
+    {
+      "id": "direct:88479e97d1",
+      "origin_group": "direct",
+      "sector": "AI医药",
+      "title": "融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」",
+      "source": "JACS & Nat. Commun. · 浙大李承喜团队论文与肽为生物披露",
+      "origin_url": "https://doi.org/10.1021/jacs.5c16902",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E8%9E%8D%E8%B5%84%E6%95%B0%E5%8D%83%E4%B8%87%E5%85%83%EF%BC%8CMIT%E5%BD%92%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E8%A6%81%E8%AE%A9AI%E4%BB%8E%E3%80%8C%E8%AE%BE%E8%AE%A1%E8%8D%AF%E3%80%8D%E5%8F%98%E6%88%90%E3%80%8C%E9%80%A0%E5%87%BA%E8%8D%AF%E3%80%8D.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+      "takeaway": "本工作台推断，肽为生物的工程可信度建立在“窄化学边界内的化学—硬件—算法协同设计”之上——通过 DAN/PMDA 固载自纯化连接子、SuFEx 100 mM 高浓度环化与 CycloPepper 断键位点预测，把环肽与 PMO 的合成与纯化从多步溶液试错收敛为标准化连续流工艺；相较于通才型云实验室（ECL）与尚待跨学科商业闭环的平台（Lila Sciences），该路径在多肽与寡核苷酸细分赛道更容易率先跑通单位经济性…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T16:03:17+08:00"
+    },
+    {
+      "id": "direct:511c8df78f",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "2026年11月，东南亚数据中心为何集体踩刹车？",
+      "source": "IMDA & BCA · Cushman & Wakefield",
+      "origin_url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=2026%E5%B9%B411%E6%9C%88%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台推断，东南亚数据中心在 2026 年下半年出现的政策急刹车与欧美地方抵制同属“外部性显性化”周期——当低效算力园区把发电燃料涨价（如泰国拟隔离的进口 LNG 成本）、电网扩建投资与枯水期饮水/农业灌溉风险转嫁给地方居民时，单纯靠税收优惠换取土地与电力批文的窗口已经关闭；未来能够留存并拿到配额的 AIDC 方案…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T14:21:51+08:00"
+    },
+    {
+      "id": "direct:4fdab661dd",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "Anthropic 为什么要亲自下场买发电机？",
+      "source": "Anthropic S-1/A · FT & Caterpillar 披露",
+      "origin_url": "https://www.sec.gov/",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台推断，AI 实验室直接向下游设备商锁定乃至抢购上游燃气机组排产槽位，本质上是利用自身强流动性资产负债表替代高杠杆开发商承担尾款信用风险，从而把 2029–2030 年的外部供应链排期重新拉回 2026–2028 年交付窗口。当 \\$213.8B 的第三方机房承诺因开发商融资受阻而带有高度不确定性、且高杠杆 Neocloud 在 2026 年 11 月市场冲击中融资成本骤升时…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T14:13:28+08:00"
+    },
+    {
+      "id": "direct:cc82a80bd3",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "模型越来越便宜，AI 推理基础设施 Fal 为什么却拿下 16.5 亿美元？估值半年翻倍至 160 亿美元",
+      "source": "Fal (fal.ai) · Bessemer Venture Partners · Tigris Data",
+      "origin_url": "https://fal.ai/blog",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%A8%A1%E5%9E%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%EF%BC%8CAI%20%E6%8E%A8%E7%90%86%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20Fal%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%B4%E6%8B%BF%E4%B8%8B%2016.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9F%E4%BC%B0%E5%80%BC%E5%8D%8A%E5%B9%B4%E7%BF%BB%E5%80%8D%E8%87%B3%20160%20%E4%BA%BF%E7%BE%8E%E5%85%83.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，Fal 在多模态推理赛道建立工程辨识度的关键在于把“跨云无出网费对象存储（Tigris）”与“无 GDS 内核依赖的高并发权重加载器（FlashPack）”打通成冷启动基础设施，使数百个快速轮动的图像、视频和 3D 权重能在不同公有云 GPU 节点间以秒级迁移而非受困于百秒级网络 I/O；至于其后训练能力（Post-Training）则属于服务主流推理调用速度与画质收敛的增值工程层（附属于多模态推理运营体系）…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T12:55:19+08:00"
+    },
+    {
+      "id": "direct:b7fc26f540",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "Turbalance：通过大基数交换机突破\"网络墙\"",
+      "source": "IEEE HotI 2026 · Turbalance × LBNL",
+      "origin_url": "https://hoti.org/",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Turbalance%EF%BC%9A%E9%80%9A%E8%BF%87%E5%A4%A7%E5%9F%BA%E6%95%B0%E4%BA%A4%E6%8D%A2%E6%9C%BA%E7%AA%81%E7%A0%B4_%E7%BD%91%E7%BB%9C%E5%A2%99_.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台推断，在 IEEE P802.3dj（200G/lane）刚刚步入量产、OIF CEI-448G（400G/lane）受限于 90 GHz 信道插损与 DSP/FEC 功耗的现实周期内，单颗 ASIC 集成 5,120 条 200G 通道的 1 Pbps 交换机在 2028–2029 年前难以单片落地，行业更现实的演进路径是“4 芯片级 CPO + 液冷系统封装（如 SN6800 409.6 Tbps 模式）”配合多轨道拓扑调优…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-10T10:42:45+08:00"
+    }
+  ]
 }

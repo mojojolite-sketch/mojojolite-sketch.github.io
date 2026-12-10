@@ -2,7 +2,7 @@
   "date": "2026-11-28",
   "weekday": "周六",
   "generated_at": "2026-11-28T02:24:14+00:00",
-  "headline": "AI产业与商业 · 宏观与金融 · 具身智能 · AI训练与数据 · 视频与传感器分析 · Longevity · 分布式计算（10 篇一手研究更新：Xometry, Inc. (SEC Form 8-K Ex. 99.1)、Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q、Tutor Intelligence、Mercor (OpenWorldEngineer / OWE-Bench)、Ouster, Inc.）",
+  "headline": "具身智能 · AI产业与商业 · AI应用与开发工具 · Longevity · 分布式计算 · 宏观与金融 · AI训练与数据 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Cody Poh (@0xhopydoc · Pantera Capital)、Situational Awareness LP · Letter 5 Q3 2026、NVIDIA LPR Lab (arXiv:2611.09891)、Import AI #482 (Jack Clark · Anthropic Co-Founder)、BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)）",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 10,
@@ -11,7 +11,9 @@
     "approved_sources": 125,
     "probation_sources": 65,
     "recommended_sources": 6,
-    "open_questions": 194
+    "open_questions": 194,
+    "direct_updates": 8,
+    "total_updates": 18
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million quarterly revenue (+40% YoY), alongside next-gen Workcenter and TradeCentric eProcurement updates.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 1.0
+      "triage_score": 1.0,
+      "origin_group": "radar"
     },
     {
       "id": "d0159",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2,647,059 Class A common shares at $85.00/share (~$225M) led by J.P. Morgan and Goldman Sachs.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 1.0
+      "triage_score": 1.0,
+      "origin_group": "radar"
     },
     {
       "id": "d0160",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Official Tutor Intelligence announcement post detailing its robot-by-the-hour warehouse model (starting around $14/hour with Sonny and Cassie robots), Data Factory training, and frontier robot foundation model scaling around its $…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "origin_group": "radar"
     },
     {
       "id": "d0161",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "origin_group": "radar"
     },
     {
       "id": "d0162",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
       "takeaway": "Ouster 宣布纳什维尔交通局（NDOT）及合作伙伴 Southern Lighting & Traffic Systems 选定 Ouster BlueCity 智慧交通方案进行第二期数百万美元扩建，在原有基础上新增 100 个路口（当地签约总规模超 200 个路口），由美国交通部 1000 万美元 SMART 二期拨款支持，首次在该项目引入具备原生色彩探测与最远 500 英尺量程的新一代 Rev8 OS1 Max 3D 数字激光雷达与边缘 AI",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.87
+      "triage_score": 0.87,
+      "origin_group": "radar"
     },
     {
       "id": "d0156",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
       "takeaway": "Huberman Lab guest episode with mycologist Paul Stamets discussing functional and psychedelic mushrooms (including lion's mane and psilocybin), neurogenesis, and immune system modulation.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
+      "triage_score": 0.83,
+      "origin_group": "radar"
     },
     {
       "id": "d0157",
@@ -103,7 +111,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s 1 dating …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.81,
+      "origin_group": "radar"
     },
     {
       "id": "d0163",
@@ -116,7 +125,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Author guidelines for the IEEE Transactions on Robot Learning (T-RL), enabling paper presentation pathways to flagship conferences including ICRA, IROS, CASE, and CoRL.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.75
+      "triage_score": 0.75,
+      "origin_group": "radar"
     },
     {
       "id": "d0164",
@@ -129,7 +139,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer capacity diversion, then correct ~50% YoY in 2028 from $16/GB to $8/GB in the base case ($12/GB optimisti…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.74
+      "triage_score": 0.74,
+      "origin_group": "radar"
     },
     {
       "id": "d0165",
@@ -142,22 +153,41 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.73
+      "triage_score": 0.73,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
     {
+      "sector": "Longevity",
+      "source": "BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)",
+      "metric_text": "本工作台推断，用「膳食纤维 + 睡眠」打底、将补剂压缩至特定临床缺口的层级框架本身符合循证优先级，但将其冠以「40 岁后真正抗衰」则存在明显跨人群与跨终点外推——一手文献中唯一获中等及以上确定性且面向一般人群的干预只有每日 25–29 g…",
+      "url": "https://mp.weixin.qq.com/s/C8c1gSPW3_5hfakCXryCDA"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "WNT Energy Inc. (Tony Hwong) · 加村Energy这些事",
+      "metric_text": "本工作台推断，在 AI 机房造价飙升至 US\\$14.00–16.00/W 且北美 2029–2030 年面临约 25 GW 表后供电需求、电网又受极寒与并网排队双重挤压的背景下，自备燃气发电与燃料交付确定性（如 NGTL 确定性管输）正成为算力园区可融资…",
+      "url": "https://www.wntenergy.ca/"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "WNT Energy Inc. (Tony Hwong) · 加村Energy这些事",
+      "metric_text": "但现有归档一手信源尚未提供 50 MW 级别源荷协同冗余体系的实测分项造价与未定案监管审批原件…",
+      "url": "https://www.wntenergy.ca/"
+    },
+    {
       "sector": "AI产业与商业",
-      "source": "Xometry Investor Relations & SEC Filings (CIK 0001657573)",
+      "source": "Xometry, Inc. (SEC Form 8-K Ex. 99.1)",
       "metric_text": "Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million…",
       "url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm"
     },
     {
       "sector": "宏观与金融",
-      "source": "Xometry Investor Relations & SEC Filings (CIK 0001657573)",
+      "source": "Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q",
       "metric_text": "Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2…",
-      "url": "https://investors.xometry.com/news-releases/news-release-details/xometry-announces-proposed-public-offering-class-common-stock"
+      "url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm"
     },
     {
       "sector": "具身智能",
@@ -167,7 +197,7 @@
     },
     {
       "sector": "AI训练与数据",
-      "source": "Mercor",
+      "source": "Mercor (OpenWorldEngineer / OWE-Bench)",
       "metric_text": "Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试…",
       "url": "https://www.mercor.com/blog/introducing-owe-bench/"
     },
@@ -179,13 +209,43 @@
     },
     {
       "sector": "分布式计算",
-      "source": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
+      "source": "Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)",
       "metric_text": "GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer…",
-      "url": "https://tech4gamers.com/dram-prices-fall-by-50-in-2028-analyst-predicts/"
+      "url": "https://x.com/sssjeffpu"
     }
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:80f243455c",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。",
+        "source": "Cody Poh (@0xhopydoc · Pantera Capital)",
+        "origin_url": "https://x.com/0xhopydoc/status/2126359696009241078",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "Cody Poh 对具身数采「供给端良率/嵌入式壁垒促成寡头收敛」的判断准确且已被 Maxinsights 与 Eidon AI 分化所证实，但其以「部署期数据上游化」推导第三方数采具备长期独立高估值持久度则过于乐观——商用部署产生的长尾失败恢复数据天然优先流向机器人本体的自有车队飞轮与全栈实验室自建管线，独立第三方寡头的真实长期溢价仅收敛于新型传感硬件共研、非住宅 B2B 现场准入网络及中立真机评测三处稀缺控制点",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T22:09:10+08:00"
+      },
+      {
+        "id": "direct:88d452eb26",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "马斯克抄底并购百年德企，为Optimus造精密齿轮！",
+        "source": "德国联邦卡特尔局 B5-132/26 · 慕尼黑商业登记 HRB 315756 · EMAG 官方技术规格",
+        "origin_url": "https://www.bundeskartellamt.de/DE/Aufgaben/Fusionskontrolle/LaufendeVerfahren/laufendeverfahren_node.html",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%8A%84%E5%BA%95%E5%B9%B6%E8%B4%AD%E7%99%BE%E5%B9%B4%E5%BE%B7%E4%BC%81%EF%BC%8C%E4%B8%BAOptimus%E9%80%A0%E7%B2%BE%E5%AF%86%E9%BD%BF%E8%BD%AE%EF%BC%81.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，Tesla 此次申报收购 EMAG 部分资产（B5-132/26）延续了其在 Reutlingen 承接 Manz 破产资产与整合自有电池、软件、原材料（Batterien / Rohstoffen）及制造系统的同一套垂直整合逻辑（Elon Musks Strategie）——趁欧洲汽车行业下行周期直接收编百年机床厂（Maschinenbauer Emag / Werkzeugmaschinenhersteller）的精密母机工艺平台与熟练工…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T08:32:57+08:00"
+      },
       {
         "id": "d0160",
         "sector": "具身智能",
@@ -197,7 +257,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Official Tutor Intelligence announcement post detailing its robot-by-the-hour warehouse model (starting around $14/hour with Sonny and Cassie robots), Data Factory training, and frontier robot foundation model scaling around its $…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "origin_group": "radar"
       },
       {
         "id": "d0163",
@@ -210,7 +271,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Author guidelines for the IEEE Transactions on Robot Learning (T-RL), enabling paper presentation pathways to flagship conferences including ICRA, IROS, CASE, and CoRL.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.75
+        "triage_score": 0.75,
+        "origin_group": "radar"
       },
       {
         "id": "d0165",
@@ -223,10 +285,58 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.73
+        "triage_score": 0.73,
+        "origin_group": "radar"
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "direct:be55168659",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus",
+        "source": "NVIDIA LPR Lab (arXiv:2611.09891)",
+        "origin_url": "https://arxiv.org/abs/2611.09891",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，CPU-ARC 的工程本质是把传统「针对单条提示词的 KV 缓存」升级为「针对同构业务流程的 LLM 离线编译为代码（Trace-to-Code Compiler）」，其真正适用边界落在高频重复、强结构化、具备明确验证真值且调用次数远超 13–90 次回本阈值的企业 Agent 端点（如固定工单提取、合规核对、量化计算流水线），对于开放式创造或每轮工具环境剧烈变化的长程任务尚不适用…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T16:08:15+08:00"
+      },
+      {
+        "id": "direct:3da7ba3128",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发",
+        "source": "Stably AI (Orca) · GitHub · Y Combinator",
+        "origin_url": "https://orca.dev/bots",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，Orca Bots 的核心工程卡位在借助 Conductor Cloud 2026-11-20 关停迁移窗口，以“本地 Git worktree 隔离 + 复用用户既有 CLI 订阅 + Orca Cloud 出站长连接中继”将异步研发自动化直接拉回桌面 IDE 与移动端审批流；然而受限于默认 Full access 权限敞口、对模型提示词软约束的依赖以及宿主机在线前置条件，其现阶段最优适配场景仍是个人高并发开发者或高度互信的小型工程团队…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T09:32:36+08:00"
       }
     ],
     "分布式计算": [
+      {
+        "id": "direct:bb4328eb3d",
+        "origin_group": "direct",
+        "sector": "分布式计算",
+        "title": "源荷协同：重构 AIDC 冗余体系，降低建设成本",
+        "source": "WNT Energy Inc. (Tony Hwong) · 加村Energy这些事",
+        "origin_url": "https://www.wntenergy.ca/",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "本工作台推断，在 AI 机房造价飙升至 US\\$14.00–16.00/W 且北美 2029–2030 年面临约 25 GW 表后供电需求、电网又受极寒与并网排队双重挤压的背景下，自备燃气发电与燃料交付确定性（如 NGTL 确定性管输）正成为算力园区可融资与按期交付的真正约束；但现有归档一手信源尚未提供 50 MW 级别源荷协同冗余体系的实测分项造价与未定案监管审批原件…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T10:12:12+08:00"
+      },
       {
         "id": "d0164",
         "sector": "分布式计算",
@@ -238,7 +348,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer capacity diversion, then correct ~50% YoY in 2028 from $16/GB to $8/GB in the base case ($12/GB optimisti…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.74
+        "triage_score": 0.74,
+        "origin_group": "radar"
       }
     ],
     "AI训练与数据": [
@@ -253,10 +364,41 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
+      {
+        "id": "direct:881203565c",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "Leopold三季度投资者信",
+        "source": "Situational Awareness LP · Letter 5 Q3 2026",
+        "origin_url": "https://situational-awareness.ai/",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本工作台推断，Situational Awareness LP 的投资框架已从早期“算力外推”演进为“短现金回本期优先于长久期护城河”的极端久期压缩策略——在 2027 年 AI 进展速率究竟是按实验室内部推断实现 2x–3x 加速还是按公开市场隐含定价放缓至 0.3x–0.6x 揭晓前，该基金通过剥离主经纪商融资杠杆与空头敞口、并将公募博弈全面切换为全额预付看涨期权，有效消除了类似 2026 年 7 月被强平清盘的生存风险…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T16:12:32+08:00"
+      },
+      {
+        "id": "direct:1ada7399e8",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "刚刚，Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」",
+        "source": "Import AI #482 (Jack Clark · Anthropic Co-Founder)",
+        "origin_url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本工作台推断，Jack Clark 在 Import AI 482 中将四则工程情报与《Machine Hermeneutics》寓言并置，揭示出 2026 年末 AI 产业的瓶颈正在从「算力与生成能力」转向「验证与理解带宽」——SciResearch-Eval 证明前沿模型一旦面对损坏的物理仪器或失真模拟器，除 GPT-6 Astra 与 Claude Fable 5.2 外的绝大多数模型都会输出高置信度错数…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T13:43:02+08:00"
+      },
       {
         "id": "d0158",
         "sector": "AI产业与商业",
@@ -268,7 +410,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million quarterly revenue (+40% YoY), alongside next-gen Workcenter and TradeCentric eProcurement updates.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 1.0
+        "triage_score": 1.0,
+        "origin_group": "radar"
       },
       {
         "id": "d0157",
@@ -281,7 +424,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s 1 dating …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
+        "triage_score": 0.81,
+        "origin_group": "radar"
       }
     ],
     "宏观与金融": [
@@ -296,7 +440,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2,647,059 Class A common shares at $85.00/share (~$225M) led by J.P. Morgan and Goldman Sachs.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 1.0
+        "triage_score": 1.0,
+        "origin_group": "radar"
       }
     ],
     "视频与传感器分析": [
@@ -311,10 +456,26 @@
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
         "takeaway": "Ouster 宣布纳什维尔交通局（NDOT）及合作伙伴 Southern Lighting & Traffic Systems 选定 Ouster BlueCity 智慧交通方案进行第二期数百万美元扩建，在原有基础上新增 100 个路口（当地签约总规模超 200 个路口），由美国交通部 1000 万美元 SMART 二期拨款支持，首次在该项目引入具备原生色彩探测与最远 500 英尺量程的新一代 Rev8 OS1 Max 3D 数字激光雷达与边缘 AI",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.87
+        "triage_score": 0.87,
+        "origin_group": "radar"
       }
     ],
     "Longevity": [
+      {
+        "id": "direct:ec626eeddc",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇",
+        "source": "BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)",
+        "origin_url": "https://mp.weixin.qq.com/s/C8c1gSPW3_5hfakCXryCDA",
+        "blog_rel_url": "../Longevity/index.html#blog=40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "本工作台推断，用「膳食纤维 + 睡眠」打底、将补剂压缩至特定临床缺口的层级框架本身符合循证优先级，但将其冠以「40 岁后真正抗衰」则存在明显跨人群与跨终点外推——一手文献中唯一获中等及以上确定性且面向一般人群的干预只有每日 25–29 g 膳食纤维（Lancet 2019）与保证 >7 小时客观睡眠（Sleep 2015）…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-28T13:15:06+08:00"
+      },
       {
         "id": "d0156",
         "sector": "Longevity",
@@ -326,7 +487,8 @@
         "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
         "takeaway": "Huberman Lab guest episode with mycologist Paul Stamets discussing functional and psychedelic mushrooms (including lion's mane and psilocybin), neurogenesis, and immune system modulation.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
+        "triage_score": 0.83,
+        "origin_group": "radar"
       }
     ]
   },
@@ -839,5 +1001,127 @@
         "hits_30d": 0
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:80f243455c",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。",
+      "source": "Cody Poh (@0xhopydoc · Pantera Capital)",
+      "origin_url": "https://x.com/0xhopydoc/status/2126359696009241078",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "Cody Poh 对具身数采「供给端良率/嵌入式壁垒促成寡头收敛」的判断准确且已被 Maxinsights 与 Eidon AI 分化所证实，但其以「部署期数据上游化」推导第三方数采具备长期独立高估值持久度则过于乐观——商用部署产生的长尾失败恢复数据天然优先流向机器人本体的自有车队飞轮与全栈实验室自建管线，独立第三方寡头的真实长期溢价仅收敛于新型传感硬件共研、非住宅 B2B 现场准入网络及中立真机评测三处稀缺控制点",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T22:09:10+08:00"
+    },
+    {
+      "id": "direct:881203565c",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "Leopold三季度投资者信",
+      "source": "Situational Awareness LP · Letter 5 Q3 2026",
+      "origin_url": "https://situational-awareness.ai/",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本工作台推断，Situational Awareness LP 的投资框架已从早期“算力外推”演进为“短现金回本期优先于长久期护城河”的极端久期压缩策略——在 2027 年 AI 进展速率究竟是按实验室内部推断实现 2x–3x 加速还是按公开市场隐含定价放缓至 0.3x–0.6x 揭晓前，该基金通过剥离主经纪商融资杠杆与空头敞口、并将公募博弈全面切换为全额预付看涨期权，有效消除了类似 2026 年 7 月被强平清盘的生存风险…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T16:12:32+08:00"
+    },
+    {
+      "id": "direct:be55168659",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus",
+      "source": "NVIDIA LPR Lab (arXiv:2611.09891)",
+      "origin_url": "https://arxiv.org/abs/2611.09891",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，CPU-ARC 的工程本质是把传统「针对单条提示词的 KV 缓存」升级为「针对同构业务流程的 LLM 离线编译为代码（Trace-to-Code Compiler）」，其真正适用边界落在高频重复、强结构化、具备明确验证真值且调用次数远超 13–90 次回本阈值的企业 Agent 端点（如固定工单提取、合规核对、量化计算流水线），对于开放式创造或每轮工具环境剧烈变化的长程任务尚不适用…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T16:08:15+08:00"
+    },
+    {
+      "id": "direct:1ada7399e8",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "刚刚，Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」",
+      "source": "Import AI #482 (Jack Clark · Anthropic Co-Founder)",
+      "origin_url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本工作台推断，Jack Clark 在 Import AI 482 中将四则工程情报与《Machine Hermeneutics》寓言并置，揭示出 2026 年末 AI 产业的瓶颈正在从「算力与生成能力」转向「验证与理解带宽」——SciResearch-Eval 证明前沿模型一旦面对损坏的物理仪器或失真模拟器，除 GPT-6 Astra 与 Claude Fable 5.2 外的绝大多数模型都会输出高置信度错数…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T13:43:02+08:00"
+    },
+    {
+      "id": "direct:ec626eeddc",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇",
+      "source": "BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)",
+      "origin_url": "https://mp.weixin.qq.com/s/C8c1gSPW3_5hfakCXryCDA",
+      "blog_rel_url": "../Longevity/index.html#blog=40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "本工作台推断，用「膳食纤维 + 睡眠」打底、将补剂压缩至特定临床缺口的层级框架本身符合循证优先级，但将其冠以「40 岁后真正抗衰」则存在明显跨人群与跨终点外推——一手文献中唯一获中等及以上确定性且面向一般人群的干预只有每日 25–29 g 膳食纤维（Lancet 2019）与保证 >7 小时客观睡眠（Sleep 2015）…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T13:15:06+08:00"
+    },
+    {
+      "id": "direct:bb4328eb3d",
+      "origin_group": "direct",
+      "sector": "分布式计算",
+      "title": "源荷协同：重构 AIDC 冗余体系，降低建设成本",
+      "source": "WNT Energy Inc. (Tony Hwong) · 加村Energy这些事",
+      "origin_url": "https://www.wntenergy.ca/",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "本工作台推断，在 AI 机房造价飙升至 US\\$14.00–16.00/W 且北美 2029–2030 年面临约 25 GW 表后供电需求、电网又受极寒与并网排队双重挤压的背景下，自备燃气发电与燃料交付确定性（如 NGTL 确定性管输）正成为算力园区可融资与按期交付的真正约束；但现有归档一手信源尚未提供 50 MW 级别源荷协同冗余体系的实测分项造价与未定案监管审批原件…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T10:12:12+08:00"
+    },
+    {
+      "id": "direct:3da7ba3128",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发",
+      "source": "Stably AI (Orca) · GitHub · Y Combinator",
+      "origin_url": "https://orca.dev/bots",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，Orca Bots 的核心工程卡位在借助 Conductor Cloud 2026-11-20 关停迁移窗口，以“本地 Git worktree 隔离 + 复用用户既有 CLI 订阅 + Orca Cloud 出站长连接中继”将异步研发自动化直接拉回桌面 IDE 与移动端审批流；然而受限于默认 Full access 权限敞口、对模型提示词软约束的依赖以及宿主机在线前置条件，其现阶段最优适配场景仍是个人高并发开发者或高度互信的小型工程团队…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T09:32:36+08:00"
+    },
+    {
+      "id": "direct:88d452eb26",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "马斯克抄底并购百年德企，为Optimus造精密齿轮！",
+      "source": "德国联邦卡特尔局 B5-132/26 · 慕尼黑商业登记 HRB 315756 · EMAG 官方技术规格",
+      "origin_url": "https://www.bundeskartellamt.de/DE/Aufgaben/Fusionskontrolle/LaufendeVerfahren/laufendeverfahren_node.html",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%8A%84%E5%BA%95%E5%B9%B6%E8%B4%AD%E7%99%BE%E5%B9%B4%E5%BE%B7%E4%BC%81%EF%BC%8C%E4%B8%BAOptimus%E9%80%A0%E7%B2%BE%E5%AF%86%E9%BD%BF%E8%BD%AE%EF%BC%81.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，Tesla 此次申报收购 EMAG 部分资产（B5-132/26）延续了其在 Reutlingen 承接 Manz 破产资产与整合自有电池、软件、原材料（Batterien / Rohstoffen）及制造系统的同一套垂直整合逻辑（Elon Musks Strategie）——趁欧洲汽车行业下行周期直接收编百年机床厂（Maschinenbauer Emag / Werkzeugmaschinenhersteller）的精密母机工艺平台与熟练工…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-28T08:32:57+08:00"
+    }
+  ]
 }

@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -299,7 +329,7 @@
       <div class="folio-mast-left">
         <h1>研究日报</h1>
         <span class="folio-epigraph">AI医药 · 分布式计算 · 视频与传感器分析 · 具身智能（6 篇一手研究更新：GRAIL, Inc. (SEC 10-Q &amp; IR)、Caterpillar Inc. (SEC 10-Q)、Solaris Energy Infrastructure &amp; FTAI Aviation (SEC 10-Q)、Doosan Enerbility、Ouster, Inc. (SEC 10-Q)）</span>
-        <span class="folio-stats">6 篇 · 4 赛道 · 6 候选</span>
+        <span class="folio-stats">6 篇（6 篇） · 4 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
@@ -320,42 +350,42 @@
       <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (6)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (3)</button><button type="button" class="sig-pill" data-sec-filter="视频与传感器分析" aria-pressed="false">视频与传感器分析 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
         
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001699031" target="_blank" rel="noopener">GRAIL, Inc. (SEC 10-Q &amp; IR) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md">GRAIL Q3 2026 Form 10-Q &amp; NHS-Galleri Readout: Galleri Volume +24% YoY (&gt;56,000 Tests, $37.3M Revenue), $788.7M Cash &amp; Early 2027Q1 FDA PMA Target</a></h3>
-                      <p class="signal-takeaway">穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 $37.535M（$37.5M，+3.7% YoY），其中核心多癌种早筛 Galleri 商业筛查 Revenue 达 $37.269M（$37.3M…</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001699031" target="_blank" rel="noopener" class="sig-act-ext">原件 (GRAIL, Inc. (SEC 10-Q &amp; IR)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI医药</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">02</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm" target="_blank" rel="noopener">Caterpillar Inc. (SEC 10-Q) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Caterpillar%20Q3%202026%20Form%2010-Q_%20Power%20Generation%20Sales%20%2B30%25%20YoY%20to%20%243.42B%20Driven%20by%20AI%20Data%20Center%20Turbines%20%26%20R.md">Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to $3.42B Driven by AI Data Center Turbines &amp; Record $78B Enterprise Backlog</a></h3>
-                      <p class="signal-takeaway">Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power &amp; Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 $3.421B…</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Caterpillar%20Q3%202026%20Form%2010-Q_%20Power%20Generation%20Sales%20%2B30%25%20YoY%20to%20%243.42B%20Driven%20by%20AI%20Data%20Center%20Turbines%20%26%20R.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Caterpillar Inc. (SEC 10-Q)) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001699031" target="_blank" rel="noopener">GRAIL, Inc. (SEC 10-Q &amp; IR) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md">GRAIL Q3 2026 Form 10-Q &amp; NHS-Galleri Readout: Galleri Volume +24% YoY (&gt;56,000 Tests, $37.3M Revenue), $788.7M Cash &amp; Early 2027Q1 FDA PMA Target</a></h3>
+                  <p class="signal-takeaway">穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 $37.535M（$37.5M，+3.7% YoY），其中核心多癌种早筛 Galleri 商业筛查 Revenue 达 $37.269M（$37.3M…</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001699031" target="_blank" rel="noopener" class="sig-act-ext">原件 (GRAIL, Inc. (SEC 10-Q &amp; IR)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">分布式计算</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm" target="_blank" rel="noopener">Caterpillar Inc. (SEC 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Caterpillar%20Q3%202026%20Form%2010-Q_%20Power%20Generation%20Sales%20%2B30%25%20YoY%20to%20%243.42B%20Driven%20by%20AI%20Data%20Center%20Turbines%20%26%20R.md">Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to $3.42B Driven by AI Data Center Turbines &amp; Record $78B Enterprise Backlog</a></h3>
+                  <p class="signal-takeaway">Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power &amp; Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 $3.421B…</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Caterpillar%20Q3%202026%20Form%2010-Q_%20Power%20Generation%20Sales%20%2B30%25%20YoY%20to%20%243.42B%20Driven%20by%20AI%20Data%20Center%20Turbines%20%26%20R.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Caterpillar Inc. (SEC 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="分布式计算">
                   <div class="signal-meta">
                     <span class="signal-idx">03</span>
@@ -376,42 +406,42 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">04</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.doosanenerbility.com/en/about/news/21000829" target="_blank" rel="noopener">Doosan Enerbility ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md">Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center &amp; Signs NuScale SMR URPV Contract</a></h3>
-                      <p class="signal-takeaway">韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同…</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.doosanenerbility.com/en/about/news/21000829" target="_blank" rel="noopener" class="sig-act-ext">原件 (Doosan Enerbility) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">分布式计算</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="视频与传感器分析">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">05</span>
-                        <span class="signal-sec">视频与传感器分析</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001816581" target="_blank" rel="noopener">Ouster, Inc. (SEC 10-Q) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md">Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to $59.33M, &gt;27,000 Physical AI LiDAR &amp; Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin</a></h3>
-                      <p class="signal-takeaway">穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 $59.33M（精确 $59,325k，+50.1% YoY，+9% QoQ）…</p>
-                      <div class="signal-actions"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001816581" target="_blank" rel="noopener" class="sig-act-ext">原件 (Ouster, Inc. (SEC 10-Q)) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.doosanenerbility.com/en/about/news/21000829" target="_blank" rel="noopener">Doosan Enerbility ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md">Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center &amp; Signs NuScale SMR URPV Contract</a></h3>
+                  <p class="signal-takeaway">韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同…</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.doosanenerbility.com/en/about/news/21000829" target="_blank" rel="noopener" class="sig-act-ext">原件 (Doosan Enerbility) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="视频与传感器分析">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">视频与传感器分析</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001816581" target="_blank" rel="noopener">Ouster, Inc. (SEC 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md">Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to $59.33M, &gt;27,000 Physical AI LiDAR &amp; Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin</a></h3>
+                  <p class="signal-takeaway">穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 $59.33M（精确 $59,325k，+50.1% YoY，+9% QoQ）…</p>
+                  <div class="signal-actions"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001816581" target="_blank" rel="noopener" class="sig-act-ext">原件 (Ouster, Inc. (SEC 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">06</span>
@@ -438,7 +468,7 @@
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">8 条</span>
+        <span class="sec-aside">5 条</span>
       </div>
       <div class="table-wrap">
         <table>
@@ -447,49 +477,31 @@
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">GRAIL, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>HS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 $37.535M（$37.5M，+3.7% YoY），其中核心多癌种早筛 G</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI医药</td>
-              <td class="col-src">GRAIL, Inc. (SEC 10-Q &amp; IR)</td>
-              <td>alleri 商业筛查 Revenue 达 $37.269M（$37.3M…</td>
+              <td>穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为…</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Caterpillar Inc. (SEC 10-Q)</td>
-              <td>Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power &amp; Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B 利润（+31%</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">分布式计算</td>
-              <td class="col-src">Caterpillar Inc. (SEC 10-Q)</td>
-              <td>YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Ge</td>
+              <td>Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power &amp; Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B…</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Solaris Energy Infrastructure &amp; FTAI Aviation (SEC 10-Q)</td>
-              <td>ure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 $341.09M [+104.5% YoY]、Solaris Power S</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">分布式计算</td>
-              <td class="col-src">Solaris Energy Infrastructure &amp; FTAI Aviation (SEC 10-Q)</td>
-              <td>olutions 贡献 $284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW /</td>
+              <td>2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持…</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Doosan Enerbility</td>
-              <td>y 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H</td>
+              <td>韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center…</td>
             </tr>
             
             <tr>
               <td class="col-sec">视频与传感器分析</td>
               <td class="col-src">Ouster, Inc. (SEC 10-Q)</td>
-              <td>26-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 $59.33M（精确 $59,325k，+50.1% YoY，+9% Qo</td>
+              <td>穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录…</td>
             </tr>
             </tbody>
         </table>
@@ -625,6 +637,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -638,6 +651,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

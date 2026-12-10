@@ -11,7 +11,9 @@
     "approved_sources": 81,
     "probation_sources": 51,
     "recommended_sources": 6,
-    "open_questions": 125
+    "open_questions": 125,
+    "direct_updates": 0,
+    "total_updates": 6
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
       "takeaway": "穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 $37.535M（$37.5M，+3.7% YoY），其中核心多癌种早筛 Galleri 商业筛查 Revenue 达 $37.269M（$37.3M…",
       "action_label": "Site 导读",
-      "triage_score": 1.0
+      "triage_score": 1.0,
+      "origin_group": "radar"
     },
     {
       "id": "d0024",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 $3.421B…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.97
+      "triage_score": 0.97,
+      "origin_group": "radar"
     },
     {
       "id": "d0025",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 $341.09M [+104.5% YoY]、Solaris Power Solutions 贡献 $284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW / Backlo…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.97
+      "triage_score": 0.97,
+      "origin_group": "radar"
     },
     {
       "id": "d0026",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.9
+      "triage_score": 0.9,
+      "origin_group": "radar"
     },
     {
       "id": "d0027",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
       "takeaway": "穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 $59.33M（精确 $59,325k，+50.1% YoY，+9% QoQ）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.9
+      "triage_score": 0.9,
+      "origin_group": "radar"
     },
     {
       "id": "d0028",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "FPO++（Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid & Manipulation Policies，arXiv:2602.02481，CoRL 2026 Oral…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.78
+      "triage_score": 0.78,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [
@@ -149,49 +157,31 @@
     {
       "sector": "AI医药",
       "source": "GRAIL, Inc. (SEC 10-Q & IR)",
-      "metric_text": "HS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 $37.535M（$37.5M，+3.7% YoY），其中核心多癌种早筛 G",
-      "url": "https://www.sec.gov/edgar/browse/?CIK=0001699031"
-    },
-    {
-      "sector": "AI医药",
-      "source": "GRAIL, Inc. (SEC 10-Q & IR)",
-      "metric_text": "alleri 商业筛查 Revenue 达 $37.269M（$37.3M…",
+      "metric_text": "穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为…",
       "url": "https://www.sec.gov/edgar/browse/?CIK=0001699031"
     },
     {
       "sector": "分布式计算",
       "source": "Caterpillar Inc. (SEC 10-Q)",
-      "metric_text": "Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B 利润（+31%",
-      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm"
-    },
-    {
-      "sector": "分布式计算",
-      "source": "Caterpillar Inc. (SEC 10-Q)",
-      "metric_text": "YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Ge",
+      "metric_text": "Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B…",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm"
     },
     {
       "sector": "分布式计算",
       "source": "Solaris Energy Infrastructure & FTAI Aviation (SEC 10-Q)",
-      "metric_text": "ure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 $341.09M [+104.5% YoY]、Solaris Power S",
-      "url": "https://www.sec.gov/edgar/browse/?CIK=0001697500"
-    },
-    {
-      "sector": "分布式计算",
-      "source": "Solaris Energy Infrastructure & FTAI Aviation (SEC 10-Q)",
-      "metric_text": "olutions 贡献 $284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW /",
+      "metric_text": "2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持…",
       "url": "https://www.sec.gov/edgar/browse/?CIK=0001697500"
     },
     {
       "sector": "分布式计算",
       "source": "Doosan Enerbility",
-      "metric_text": "y 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H",
+      "metric_text": "韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center…",
       "url": "https://www.doosanenerbility.com/en/about/news/21000829"
     },
     {
       "sector": "视频与传感器分析",
       "source": "Ouster, Inc. (SEC 10-Q)",
-      "metric_text": "26-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 $59.33M（精确 $59,325k，+50.1% YoY，+9% Qo",
+      "metric_text": "穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录…",
       "url": "https://www.sec.gov/edgar/browse/?CIK=0001816581"
     }
   ],
@@ -208,7 +198,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "FPO++（Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid & Manipulation Policies，arXiv:2602.02481，CoRL 2026 Oral…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.78
+        "triage_score": 0.78,
+        "origin_group": "radar"
       }
     ],
     "分布式计算": [
@@ -223,7 +214,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 $8.784B 营收（+18% YoY）与 $2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 $3.421B…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.97
+        "triage_score": 0.97,
+        "origin_group": "radar"
       },
       {
         "id": "d0025",
@@ -236,7 +228,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 $341.09M [+104.5% YoY]、Solaris Power Solutions 贡献 $284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW / Backlo…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.97
+        "triage_score": 0.97,
+        "origin_group": "radar"
       },
       {
         "id": "d0026",
@@ -249,7 +242,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.9
+        "triage_score": 0.9,
+        "origin_group": "radar"
       }
     ],
     "视频与传感器分析": [
@@ -264,7 +258,8 @@
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
         "takeaway": "穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 $59.33M（精确 $59,325k，+50.1% YoY，+9% QoQ）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.9
+        "triage_score": 0.9,
+        "origin_group": "radar"
       }
     ],
     "AI医药": [
@@ -279,7 +274,8 @@
         "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
         "takeaway": "穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 $37.535M（$37.5M，+3.7% YoY），其中核心多癌种早筛 Galleri 商业筛查 Revenue 达 $37.269M（$37.3M…",
         "action_label": "Site 导读",
-        "triage_score": 1.0
+        "triage_score": 1.0,
+        "origin_group": "radar"
       }
     ]
   },
@@ -1027,5 +1023,6 @@
         "hits_30d": 0
       }
     ]
-  }
+  },
+  "direct_signals": []
 }

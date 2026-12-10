@@ -2,7 +2,7 @@
   "date": "2026-11-20",
   "weekday": "周五",
   "generated_at": "2026-11-23T02:42:01+00:00",
-  "headline": "宏观与金融 · AI医药 · AI产业与商业 · 具身智能 · AI训练与数据（8 篇一手研究更新：SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)、一手信源）",
+  "headline": "AI产业与商业 · 具身智能 · 宏观与金融 · AI医药 · AI训练与数据（3 篇主动收录 · 8 篇信源推荐：Bending Spoons S.p.A. & Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)、Zipline Official Newsroom、柏川数据 (ByteTree.AI) 官网、SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)）",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 8,
@@ -11,7 +11,9 @@
     "approved_sources": 113,
     "probation_sources": 72,
     "recommended_sources": 6,
-    "open_questions": 154
+    "open_questions": 154,
+    "direct_updates": 3,
+    "total_updates": 11
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its $1.25B 7.000% Senior Notes due 2032 offering.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0097",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
       "takeaway": "Natera, Inc. Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&A for the three and nine months ended September 30, 2026 (Q3 revenue $794.0M per search results).",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0099",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
       "takeaway": "Natera, Inc. Form 8-K filed 2026-11-05 under Item 2.02 furnishing its Q3 2026 earnings press release (Exhibit 99.1) and investor presentation (Exhibit 99.2).",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.84
+      "triage_score": 0.84,
+      "origin_group": "radar"
     },
     {
       "id": "d0100",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Anthropic, PBC (CIK 0002130357)；表格：S-1/A；披露日期：2026-11-17",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
+      "triage_score": 0.83,
+      "origin_group": "radar"
     },
     {
       "id": "d0101",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Pre-training on Internet data has proven to be a key ingredient for broad generalization in many modern ML systems. What would it take to enable such capabilities in robotic reinforcement learning (RL)? Offline RL methods, which l…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.81,
+      "origin_group": "radar"
     },
     {
       "id": "d0102",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Manufacturing floors, warehouses and production lines rarely stay fixed — tasks change, layouts shift and new products arrive, and most robots can’t keep up without significant reprogramming. Skild AI’s new S1 robot foundation mod…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.79
+      "triage_score": 0.79,
+      "origin_group": "radar"
     },
     {
       "id": "d0103",
@@ -103,7 +111,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Value functions are a central component of deep reinforcement learning (RL). These functions, parameterized by neural networks, are trained using a mean squared error regression objective to match bootstrapped target values. Howev…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     },
     {
       "id": "d0104",
@@ -116,26 +125,75 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Mark Chen, Chief Research Officer at OpenAI, on where models fit into the work of aligning other models. In July 2025, Chen co-authored Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety, a position paper…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
     {
+      "sector": "AI产业与商业",
+      "source": "Bending Spoons S.p.A. & Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)",
+      "metric_text": "本工作台推断，Intuit 在签约前一个季度已将 Mailchimp 拆分为独立分部并先期完成了 \\$67 million 单季营业费用削减（推动分部利润率升至 65%），使 Mailchimp 在现金流维度具备即时承债能力",
+      "url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "Bending Spoons S.p.A. & Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)",
+      "metric_text": "Bending Spoons 敢于以 \\$3.68 billion（约 2.92 倍 FY27 指引营收）接盘的关键支撑在于…",
+      "url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Zipline Official Newsroom",
+      "metric_text": "本工作台推断，Zipline 之所以能在 2026 年获得 215 亿美元估值并拿到 Walmart（+300 站点）与 Uber Eats 的大额订单锚定，核心壁垒在于其通过 Rwanda 等医疗刚需市场提前跑通 1.5 亿英里零事故记录、并同步自研出“…",
+      "url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network"
+    },
+    {
       "sector": "宏观与金融",
       "source": "SEC EDGAR (Solaris Energy Infrastructure)",
-      "metric_text": "iling segment results and the closing of its $1.25B 7.000% Senior Notes due 2032",
+      "metric_text": "Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its $1.…",
       "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm"
     },
     {
       "sector": "AI医药",
       "source": "SEC EDGAR (Natera)",
-      "metric_text": "months ended September 30, 2026 (Q3 revenue $794.0M per search results).",
+      "metric_text": "Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&A for the three and…",
       "url": "https://www.sec.gov/Archives/edgar/data/1604821/000162828026071145/ntra-20260930.htm"
     }
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:4303f9a5a3",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统",
+        "source": "Zipline Official Newsroom",
+        "origin_url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，Zipline 之所以能在 2026 年获得 215 亿美元估值并拿到 Walmart（+300 站点）与 Uber Eats 的大额订单锚定，核心壁垒在于其通过 Rwanda 等医疗刚需市场提前跑通 1.5 亿英里零事故记录、并同步自研出“330 英尺高空悬停 + Delivery Zip 绳投 + 声学动态降噪 + Dropbox 异步装货”这一绕开美国低空噪音抵制与高人力装卸成本的全链路无人化运营工程体系…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-20T08:26:59+08:00"
+      },
+      {
+        "id": "direct:0cc1ef60e3",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "一个做标注的公司凭啥融了5000万？",
+        "source": "柏川数据 (ByteTree.AI) 官网",
+        "origin_url": "https://www.bytetree-ai.com/about-us",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%B8%80%E4%B8%AA%E5%81%9A%E6%A0%87%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E5%87%AD%E5%95%A5%E8%9E%8D%E4%BA%865000%E4%B8%87%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，柏川数据获得 5,000 万元 Pre-A 轮融资的核心支撑在于其智驾业务沉淀的现金流（2023 年营收已过 5,000 万元）、四项乙级测绘与全球 40 余国合规出海底座，以及在宿迁快速落地的低成本人力密集型数采交付能力（近 200 人团队、预计达产年营收超 2,200 万元）；随着星海图等头部买方自建 EDP 数据与训练工具链…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-20T07:52:55+08:00"
+      },
       {
         "id": "d0101",
         "sector": "具身智能",
@@ -147,7 +205,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Pre-training on Internet data has proven to be a key ingredient for broad generalization in many modern ML systems. What would it take to enable such capabilities in robotic reinforcement learning (RL)? Offline RL methods, which l…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
+        "triage_score": 0.81,
+        "origin_group": "radar"
       },
       {
         "id": "d0102",
@@ -160,7 +219,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Manufacturing floors, warehouses and production lines rarely stay fixed — tasks change, layouts shift and new products arrive, and most robots can’t keep up without significant reprogramming. Skild AI’s new S1 robot foundation mod…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.79
+        "triage_score": 0.79,
+        "origin_group": "radar"
       }
     ],
     "AI训练与数据": [
@@ -175,7 +235,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Value functions are a central component of deep reinforcement learning (RL). These functions, parameterized by neural networks, are trained using a mean squared error regression objective to match bootstrapped target values. Howev…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       },
       {
         "id": "d0104",
@@ -188,10 +249,26 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Mark Chen, Chief Research Officer at OpenAI, on where models fit into the work of aligning other models. In July 2025, Chen co-authored Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety, a position paper…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
+      {
+        "id": "direct:e06f5b5d72",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp",
+        "source": "Bending Spoons S.p.A. & Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本工作台推断，Intuit 在签约前一个季度已将 Mailchimp 拆分为独立分部并先期完成了 \\$67 million 单季营业费用削减（推动分部利润率升至 65%），使 Mailchimp 在现金流维度具备即时承债能力；Bending Spoons 敢于以 \\$3.68 billion（约 2.92 倍 FY27 指引营收）接盘的关键支撑在于…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-20T12:25:49+08:00"
+      },
       {
         "id": "d0100",
         "sector": "AI产业与商业",
@@ -203,7 +280,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Anthropic, PBC (CIK 0002130357)；表格：S-1/A；披露日期：2026-11-17",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
+        "triage_score": 0.83,
+        "origin_group": "radar"
       }
     ],
     "宏观与金融": [
@@ -218,7 +296,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its $1.25B 7.000% Senior Notes due 2032 offering.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       }
     ],
     "AI医药": [
@@ -233,7 +312,8 @@
         "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
         "takeaway": "Natera, Inc. Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&A for the three and nine months ended September 30, 2026 (Q3 revenue $794.0M per search results).",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       },
       {
         "id": "d0099",
@@ -246,7 +326,8 @@
         "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
         "takeaway": "Natera, Inc. Form 8-K filed 2026-11-05 under Item 2.02 furnishing its Q3 2026 earnings press release (Exhibit 99.1) and investor presentation (Exhibit 99.2).",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.84
+        "triage_score": 0.84,
+        "origin_group": "radar"
       }
     ]
   },
@@ -753,5 +834,52 @@
         "hits_30d": 61
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:e06f5b5d72",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp",
+      "source": "Bending Spoons S.p.A. & Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本工作台推断，Intuit 在签约前一个季度已将 Mailchimp 拆分为独立分部并先期完成了 \\$67 million 单季营业费用削减（推动分部利润率升至 65%），使 Mailchimp 在现金流维度具备即时承债能力；Bending Spoons 敢于以 \\$3.68 billion（约 2.92 倍 FY27 指引营收）接盘的关键支撑在于…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-20T12:25:49+08:00"
+    },
+    {
+      "id": "direct:4303f9a5a3",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统",
+      "source": "Zipline Official Newsroom",
+      "origin_url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，Zipline 之所以能在 2026 年获得 215 亿美元估值并拿到 Walmart（+300 站点）与 Uber Eats 的大额订单锚定，核心壁垒在于其通过 Rwanda 等医疗刚需市场提前跑通 1.5 亿英里零事故记录、并同步自研出“330 英尺高空悬停 + Delivery Zip 绳投 + 声学动态降噪 + Dropbox 异步装货”这一绕开美国低空噪音抵制与高人力装卸成本的全链路无人化运营工程体系…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-20T08:26:59+08:00"
+    },
+    {
+      "id": "direct:0cc1ef60e3",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "一个做标注的公司凭啥融了5000万？",
+      "source": "柏川数据 (ByteTree.AI) 官网",
+      "origin_url": "https://www.bytetree-ai.com/about-us",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%B8%80%E4%B8%AA%E5%81%9A%E6%A0%87%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E5%87%AD%E5%95%A5%E8%9E%8D%E4%BA%865000%E4%B8%87%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，柏川数据获得 5,000 万元 Pre-A 轮融资的核心支撑在于其智驾业务沉淀的现金流（2023 年营收已过 5,000 万元）、四项乙级测绘与全球 40 余国合规出海底座，以及在宿迁快速落地的低成本人力密集型数采交付能力（近 200 人团队、预计达产年营收超 2,200 万元）；随着星海图等头部买方自建 EDP 数据与训练工具链…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-20T07:52:55+08:00"
+    }
+  ]
 }

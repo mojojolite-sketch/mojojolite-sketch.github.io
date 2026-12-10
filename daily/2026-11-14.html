@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-14：具身智能 · 分布式计算 · AI医药（6 篇一手研究更新：arXiv · HKU / Kinetix AI (Ping Luo Lab)、arXiv · Tsinghua / CUHK、NVIDIA GEAR Lab / Stanford / UT Austin、Arista Networks, Inc. (SEC 10-Q)、Tempus AI, Inc. (SEC 10-Q)）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-14：具身智能 · AI产业与商业 · 分布式计算 · AI医药（3 篇主动收录 · 6 篇信源推荐：Dyna Robotics、Zhihu Inc. (SEC / HKEX: 02390) · AMAC · Monolith 法定披露穿透、Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G)、arXiv · HKU / Kinetix AI (Ping Luo Lab)、arXiv · Tsinghua / CUHK）" />
   <meta property="og:title" content="研究日报 · 2026-11-14 | ResearchWorkbench" />
-  <meta property="og:description" content="具身智能 · 分布式计算 · AI医药（6 篇一手研究更新：arXiv · HKU / Kinetix AI (Ping Luo Lab)、arXiv · Tsinghua / CUHK、NVIDIA GEAR Lab / Stanford / UT Austin、Arista Networks, Inc. (SEC 10-Q)、Tempus AI, Inc. (SEC 10-Q)）" />
+  <meta property="og:description" content="具身智能 · AI产业与商业 · 分布式计算 · AI医药（3 篇主动收录 · 6 篇信源推荐：Dyna Robotics、Zhihu Inc. (SEC / HKEX: 02390) · AMAC · Monolith 法定披露穿透、Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G)、arXiv · HKU / Kinetix AI (Ping Luo Lab)、arXiv · Tsinghua / CUHK）" />
   <title>研究日报 · 2026-11-14 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">具身智能 · 分布式计算 · AI医药（6 篇一手研究更新：arXiv · HKU / Kinetix AI (Ping Luo Lab)、arXiv · Tsinghua / CUHK、NVIDIA GEAR Lab / Stanford / UT Austin、Arista Networks, Inc. (SEC 10-Q)、Tempus AI, Inc. (SEC 10-Q)）</span>
-        <span class="folio-stats">6 篇 · 3 赛道 · 6 候选</span>
+        <span class="folio-epigraph">具身智能 · AI产业与商业 · 分布式计算 · AI医药（3 篇主动收录 · 6 篇信源推荐：Dyna Robotics、Zhihu Inc. (SEC / HKEX: 02390) · AMAC · Monolith 法定披露穿透、Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G)、arXiv · HKU / Kinetix AI (Ping Luo Lab)、arXiv · Tsinghua / CUHK）</span>
+        <span class="folio-stats">9 篇（主动 3 · 推荐 6） · 4 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (6)</a>
+          <a href="#signals">当日更新 (9)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,11 +345,65 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">6 篇</span>
+        <span class="sec-aside">9 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (6)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (3)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (2)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (9)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (4)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (2)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>3 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.dyna.co/dyna-2.1" target="_blank" rel="noopener">Dyna Robotics ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Dyna-2.1_%20A%20Physical%20Agent%20for%20End-to-End%20Workflows.md">Dyna-2.1: A Physical Agent for End-to-End Workflows</a></h3>
+                  <p class="signal-takeaway">对于 2026–2028 年商业室内岗位替代而言，「轮式可折叠半人形 + URR 任务空间解耦 + 过阻尼 100 Hz RL 底层控制 + VLM 文本记忆」构成比全双足端到端 VLA 显著更优的商业可行架构；其真正壁垒在于硬件改款与百万小时人类视频沉淀的双向数据复用闭环</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Dyna-2.1_%20A%20Physical%20Agent%20for%20End-to-End%20Workflows.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.dyna.co/dyna-2.1" target="_blank" rel="noopener" class="sig-act-ext">原件 (Dyna Robotics) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001835724" target="_blank" rel="noopener">Zhihu Inc. (SEC / HKEX: 02390) · AMAC · Monolith 法定披露穿透 ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%9C%A8%E8%82%A1%E5%B8%82%E6%8A%95%20DeepSeek%EF%BC%9A%E7%9F%A5%E4%B9%8E%E6%98%AF%E7%BA%AF%E5%BA%A6%E6%9C%80%E9%AB%98%E7%9A%84%E6%A0%87%E7%9A%84.md">在股市投 DeepSeek：知乎是纯度最高的标的</a></h3>
+                  <p class="signal-takeaway">本工作台推断，知乎 15 亿元认缴「天津砺思星深」在结构上是腾讯系跨机构生态枢纽（李朝晖、哔哩哔哩）与砺思资本（曹曦、沐曦）在相同 LP 池内交汇的产物，曹曦与梁文锋及周源在 2026 年 9 月前均无已证实的既往私交背书；鉴于盲池条款（7 年锁定、5% 一次性管理费、85%/15% 无门槛分成）、DeepSeek 外部份额（5 年锁定、零投票权）及星深底层持仓尚未获法定披露…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%9C%A8%E8%82%A1%E5%B8%82%E6%8A%95%20DeepSeek%EF%BC%9A%E7%9F%A5%E4%B9%8E%E6%98%AF%E7%BA%AF%E5%BA%A6%E6%9C%80%E9%AB%98%E7%9A%84%E6%A0%87%E7%9A%84.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001835724" target="_blank" rel="noopener" class="sig-act-ext">原件 (Zhihu Inc. (SEC / HKEX: 02390) · AMAC · Monolith 法定披露穿透) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0002004711" target="_blank" rel="noopener">Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md">靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI 管更多公司</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Bending Spoons 的核心竞争优势在于将“低于 0.04% 录用率的核心工程团队（Spooners）+ AI 原生开发与智能体管线（AI 参与 PR 超 90%、Alt-Spooner 处理量破千亿 tokens）+ 25% 无杠杆 / 65% 杠杆 IRR 约束”固化为跨品类的投后重构能力；不过…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0002004711" target="_blank" rel="noopener" class="sig-act-ext">原件 (Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>6 篇</span></div>
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">01</span>
@@ -335,7 +419,7 @@
                       <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=EgoWild2Dex_%20Learning%20Dexterous%20Robotic%20Manipulation%20from%20In-the-Wild%20Human%20Experience%20%28arXiv_2609.23755%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2609.23755" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv · HKU / Kinetix AI (Ping Luo Lab)) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a08b7db_fig1.png" alt="EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)" width="1042" height="502" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a08b7db_fig1.png" alt="EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience (arXiv:2609.23755)" width="1042" height="502" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -380,67 +464,67 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">04</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001596532" target="_blank" rel="noopener">Arista Networks, Inc. (SEC 10-Q) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md">Arista Networks Q3 2026 Form 10-Q: Revenue $3.66B (+58.5% YoY), Q4 Guide $3.90B–$4.00B &amp; FY27 ~$18.5B Outlook (AI Fabrics ~$7B)</a></h3>
-                      <p class="signal-takeaway">Arista Networks (NYSE: ANET, SEC CIK 0001596532) 2026Q3 Form 10-Q（2026-11-04 递交）：单季营收创纪录达 $3.66B（+58.5% YoY），显著高于 $3.3B 原先指引上限；管理层给出 2026Q4 营收指引 $3.90B–$4.00B（中值 $3.95B），并首次披露 2027 全年营收展望约 $18.5B（隐含 +38%–40% 年增速）…</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001596532" target="_blank" rel="noopener" class="sig-act-ext">原件 (Arista Networks, Inc. (SEC 10-Q)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">分布式计算</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">05</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001717115" target="_blank" rel="noopener">Tempus AI, Inc. (SEC 10-Q) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md">Tempus AI Q3 2026 Form 10-Q: Record Revenue $411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% &amp; $590.5M Cash</a></h3>
-                      <p class="signal-takeaway">Tempus AI (NASDAQ: TEM, SEC CIK 0001717115) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收创纪录达 $411.5M（+23% YoY），由肿瘤基因检测检测量同比增长 32% 与 Data Applications 数据应用板块增长 33% 共同驱动；截至 2026-09-30 期末现金及现金等价物 $590.5M，应收账款净额 $380.7M</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001717115" target="_blank" rel="noopener" class="sig-act-ext">原件 (Tempus AI, Inc. (SEC 10-Q)) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001596532" target="_blank" rel="noopener">Arista Networks, Inc. (SEC 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md">Arista Networks Q3 2026 Form 10-Q: Revenue $3.66B (+58.5% YoY), Q4 Guide $3.90B–$4.00B &amp; FY27 ~$18.5B Outlook (AI Fabrics ~$7B)</a></h3>
+                  <p class="signal-takeaway">Arista Networks (NYSE: ANET, SEC CIK 0001596532) 2026Q3 Form 10-Q（2026-11-04 递交）：单季营收创纪录达 $3.66B（+58.5% YoY），显著高于 $3.3B 原先指引上限；管理层给出 2026Q4 营收指引 $3.90B–$4.00B（中值 $3.95B），并首次披露 2027 全年营收展望约 $18.5B（隐含 +38%–40% 年增速）…</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001596532" target="_blank" rel="noopener" class="sig-act-ext">原件 (Arista Networks, Inc. (SEC 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">AI医药</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">06</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001601830" target="_blank" rel="noopener">Recursion Pharmaceuticals (SEC 10-Q) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q_%20Revenue%20Jumps%20to%20%2418.55M%20%28%2410M%20Sanofi%20Milestone%29%20%26%20Net%20Loss%20Narro.md">Recursion Pharmaceuticals Q3 2026 Form 10-Q: Revenue Jumps to $18.55M ($10M Sanofi Milestone) &amp; Net Loss Narrows to $119.04M</a></h3>
-                      <p class="signal-takeaway">Recursion Pharmaceuticals (NASDAQ: RXRX, SEC CIK 0001601830) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收跃升至 $18.55M（2025Q3 为 $5.18M，主要受 Sanofi 研发合作 $10M 里程碑款拉动），单季净亏损收窄至 $119.04M（摊薄 EPS -$0.22），截至 10 月下旬流通 Class A 普通股 622,759,259 股</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q_%20Revenue%20Jumps%20to%20%2418.55M%20%28%2410M%20Sanofi%20Milestone%29%20%26%20Net%20Loss%20Narro.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001601830" target="_blank" rel="noopener" class="sig-act-ext">原件 (Recursion Pharmaceuticals (SEC 10-Q)) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001717115" target="_blank" rel="noopener">Tempus AI, Inc. (SEC 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md">Tempus AI Q3 2026 Form 10-Q: Record Revenue $411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% &amp; $590.5M Cash</a></h3>
+                  <p class="signal-takeaway">Tempus AI (NASDAQ: TEM, SEC CIK 0001717115) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收创纪录达 $411.5M（+23% YoY），由肿瘤基因检测检测量同比增长 32% 与 Data Applications 数据应用板块增长 33% 共同驱动；截至 2026-09-30 期末现金及现金等价物 $590.5M，应收账款净额 $380.7M</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001717115" target="_blank" rel="noopener" class="sig-act-ext">原件 (Tempus AI, Inc. (SEC 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">AI医药</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001601830" target="_blank" rel="noopener">Recursion Pharmaceuticals (SEC 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q_%20Revenue%20Jumps%20to%20%2418.55M%20%28%2410M%20Sanofi%20Milestone%29%20%26%20Net%20Loss%20Narro.md">Recursion Pharmaceuticals Q3 2026 Form 10-Q: Revenue Jumps to $18.55M ($10M Sanofi Milestone) &amp; Net Loss Narrows to $119.04M</a></h3>
+                  <p class="signal-takeaway">Recursion Pharmaceuticals (NASDAQ: RXRX, SEC CIK 0001601830) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收跃升至 $18.55M（2025Q3 为 $5.18M，主要受 Sanofi 研发合作 $10M 里程碑款拉动），单季净亏损收窄至 $119.04M（摊薄 EPS -$0.22），截至 10 月下旬流通 Class A 普通股 622,759,259 股</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q_%20Revenue%20Jumps%20to%20%2418.55M%20%28%2410M%20Sanofi%20Milestone%29%20%26%20Net%20Loss%20Narro.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/edgar/browse/?CIK=0001601830" target="_blank" rel="noopener" class="sig-act-ext">原件 (Recursion Pharmaceuticals (SEC 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">7 条</span>
+        <span class="sec-aside">9 条</span>
       </div>
       <div class="table-wrap">
         <table>
@@ -448,44 +532,56 @@
           <tbody>
             <tr>
               <td class="col-sec">具身智能</td>
+              <td class="col-src">Dyna Robotics</td>
+              <td>对于 2026–2028 年商业室内岗位替代而言，「轮式可折叠半人形 + URR 任务空间解耦 + 过阻尼 100 Hz RL 底层控制 + VLM 文本记忆」构成比全双足端到端 VLA 显著更优的商业可行架构</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI产业与商业</td>
+              <td class="col-src">Zhihu Inc. (SEC / HKEX: 02390) · AMAC · Monolith 法定披露穿透</td>
+              <td>鉴于盲池条款（7 年锁定、5% 一次性管理费、85%/15% 无门槛分成）、DeepSeek 外部份额（5 年锁定、零投票权）及星深底层持仓尚未获法定披露…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI产业与商业</td>
+              <td class="col-src">Bending Spoons S.p.A. (SEC 424B4 · 6-K · 13G)</td>
+              <td>本工作台推断，Bending Spoons 的核心竞争优势在于将“低于 0.04% 录用率的核心工程团队（Spooners）+ AI 原生开发与智能体管线（AI 参与 PR 超 90%、Alt-Spooner 处理量破千亿 tokens）+ 25% 无杠杆…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
               <td class="col-src">arXiv · HKU / Kinetix AI (Ping Luo Lab)</td>
-              <td>g Lin、Ping Luo 等）：提出大规模野外第一视角人类操作数据集 EgoWild（538.9 小时）及可微几何变换器 GeoFormer，直接将无约束野外人类</td>
+              <td>arXiv:2609.23755（HKU &amp; Kinetix AI，Kunyang Lin、Ping Luo 等）：提出大规模野外第一视角人类操作数据集 EgoWild（538.9 小时）及可微几何变换器 GeoFormer，直接将无约束野外人类手部动作经…</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Arista Networks, Inc. (SEC 10-Q)</td>
-              <td>32) 2026Q3 Form 10-Q（2026-11-04 递交）：单季营收创纪录达 $3.66B（+58.5% YoY），显著高于 $3.3B 原先指引上限</td>
+              <td>Arista Networks (NYSE: ANET, SEC CIK 0001596532) 2026Q3 Form 10-Q（2026-11-04 递交）：单季营收创纪录达 $3.66B（+58.5% YoY），显著高于 $3.3B 原先指引上限</td>
             </tr>
             
             <tr>
               <td class="col-sec">分布式计算</td>
               <td class="col-src">Arista Networks, Inc. (SEC 10-Q)</td>
-              <td>管理层给出 2026Q4 营收指引 $3.90B–$4.00B（中值 $3.95B），并首次披露 2027</td>
+              <td>管理层给出 2026Q4 营收指引 $3.90B–$4.00B（中值 $3.95B），并首次披露 2027 全年营收展望约 $18.5B（隐含 +38%–40% 年增速）…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">Tempus AI, Inc. (SEC 10-Q)</td>
-              <td>5) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收创纪录达 $411.5M（+23% YoY），由肿瘤基因检测检测量同比增长 32%</td>
+              <td>Tempus AI (NASDAQ: TEM, SEC CIK 0001717115) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收创纪录达 $411.5M（+23% YoY），由肿瘤基因检测检测量同比增长 32% 与…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">Tempus AI, Inc. (SEC 10-Q)</td>
-              <td>与 Data Applications 数据应用板块增长 33% 共同驱动</td>
+              <td>截至 2026-09-30 期末现金及现金等价物 $590.5M，应收账款净额 $380.7M</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">Recursion Pharmaceuticals (SEC 10-Q)</td>
-              <td>30) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收跃升至 $18.55M（2025Q3 为 $5.18M，主要受 Sanofi 研发</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI医药</td>
-              <td class="col-src">Recursion Pharmaceuticals (SEC 10-Q)</td>
-              <td>合作 $10M 里程碑款拉动），单季净亏损收窄至 $119.04M（摊薄</td>
+              <td>Recursion Pharmaceuticals (NASDAQ: RXRX, SEC CIK 0001601830) 2026Q3 Form 10-Q（2026-11-02 递交）：单季总营收跃升至 $18.55M（2025Q3 为 $5.18M，主要…</td>
             </tr>
             </tbody>
         </table>
@@ -621,6 +717,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -634,6 +731,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

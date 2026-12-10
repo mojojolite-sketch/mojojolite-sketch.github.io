@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-25：AI产业与商业 · AI训练与数据 · 具身智能 · 分布式计算 · AI应用与开发工具（7 篇一手研究更新：The a16z Show (a16z Podcast)、Bertie Vidgen、Dantong Niu、John Carmack、Sources (Alex Heath)）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-25：具身智能 · AI训练与数据 · AI产业与商业 · 分布式计算 · AI应用与开发工具（2 篇主动收录 · 7 篇信源推荐：Embo 官方公告 · a16z、Baseten / Base Labs (Charlie O&#x27;Neill)、The a16z Show (a16z Podcast)、Bertie Vidgen、Dantong Niu）" />
   <meta property="og:title" content="研究日报 · 2026-11-25 | ResearchWorkbench" />
-  <meta property="og:description" content="AI产业与商业 · AI训练与数据 · 具身智能 · 分布式计算 · AI应用与开发工具（7 篇一手研究更新：The a16z Show (a16z Podcast)、Bertie Vidgen、Dantong Niu、John Carmack、Sources (Alex Heath)）" />
+  <meta property="og:description" content="具身智能 · AI训练与数据 · AI产业与商业 · 分布式计算 · AI应用与开发工具（2 篇主动收录 · 7 篇信源推荐：Embo 官方公告 · a16z、Baseten / Base Labs (Charlie O&#x27;Neill)、The a16z Show (a16z Podcast)、Bertie Vidgen、Dantong Niu）" />
   <title>研究日报 · 2026-11-25 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">AI产业与商业 · AI训练与数据 · 具身智能 · 分布式计算 · AI应用与开发工具（7 篇一手研究更新：The a16z Show (a16z Podcast)、Bertie Vidgen、Dantong Niu、John Carmack、Sources (Alex Heath)）</span>
-        <span class="folio-stats">7 篇 · 5 赛道 · 6 候选</span>
+        <span class="folio-epigraph">具身智能 · AI训练与数据 · AI产业与商业 · 分布式计算 · AI应用与开发工具（2 篇主动收录 · 7 篇信源推荐：Embo 官方公告 · a16z、Baseten / Base Labs (Charlie O&#x27;Neill)、The a16z Show (a16z Podcast)、Bertie Vidgen、Dantong Niu）</span>
+        <span class="folio-stats">9 篇（主动 2 · 推荐 7） · 5 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (7)</a>
+          <a href="#signals">当日更新 (9)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,25 +345,65 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">7 篇</span>
+        <span class="sec-aside">9 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (7)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (9)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>2 篇</span></div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://embo.com/introducing-embo" target="_blank" rel="noopener">Embo 官方公告 · a16z ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md">英伟达投了！华人科学家造具身大脑，融资8亿元</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Embo 本轮 \$110M 种子轮的核心看点在于将 Dreamer 4 在纯离线虚拟长序列任务中验证过的「无标注视频预训练 + 少量动作对齐 + 想象空间 RL」范式迁移至人形机器人物理世界；决定其工程成败的关键变量聚焦于世界模型在真机高频闭环控制中对刚体接触、力反馈与形变摩擦的建模精度（目前尚无真机视频或基准成功率分母可供验证，70,000 GPUs 系团队过往大厂履历），后续应重点追踪其首批真机长程任务实测分母与传感器配置披露</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://embo.com/introducing-embo" target="_blank" rel="noopener" class="sig-act-ext">原件 (Embo 官方公告 · a16z) ↗</a></div>
                     </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db795e23_fig1.webp" alt="英伟达投了！华人科学家造具身大脑，融资8亿元" width="976" height="671" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/" target="_blank" rel="noopener">Baseten / Base Labs (Charlie O&#x27;Neill) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Michael%20Scott%20Paper%20Company%20of%20AI.md">The Michael Scott Paper Company of AI</a></h3>
+                  <p class="signal-takeaway">O&#x27;Neill 提出开源生态无需在通用预训练基准上追平闭源前沿实验室，只需沿着「企业专精化后训练 × 推理硬件降本」两条独立坐标等待智能天花板（Intelligence Ceiling）逐步覆盖约 90% 具经济价值的工作流；一旦基座越过特定任务的经济可行线（例如达到人类专家 80% 质量、成本低 200 倍且数秒内交付），价值重心的 70 分到 95 分来自客户私有分布数据与强化学习（RL）反馈循环，而非通用参数规模</p>
+                  <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Michael%20Scott%20Paper%20Company%20of%20AI.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Baseten / Base Labs (Charlie O&#x27;Neill)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>7 篇</span></div>
+                <article class="signal-item has-plate" data-sector="AI产业与商业">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md">REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)</a></h3>
                       <p class="signal-takeaway">When Apple Pay launched in the U.S., only about 3% of merchants accepted contactless payments. A decade later, Jennifer Bailey has helped expand it to 75 markets and more than 11,000 bank and network partners. Jennifer joins a16z …</p>
                       <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_c844c98b_fig1.webp" alt="REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)" width="1306" height="674" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -378,90 +448,108 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">04</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://x.com/ID_AA_Carmack/status/2122478083319992513" target="_blank" rel="noopener">John Carmack ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=John%20Carmack%20on%20NeXT%20and%203DFX%20linear%20color%20spaces%20and%20gamma%20perception.md">John Carmack on NeXT and 3DFX linear color spaces and gamma perception</a></h3>
-                      <p class="signal-takeaway">John Carmack 在 X 复盘 NeXT（每通道 4-bit）与 3DFX（每通道 5–6-bit）早期显示硬件采用线性色彩空间的工程教训：由于低位深条件下线性编码与人眼对光强的对数感知不匹配，导致暗部亮度出现明显断层，且在常规非线性显示器上制作的纹理显现发灰效果</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=John%20Carmack%20on%20NeXT%20and%203DFX%20linear%20color%20spaces%20and%20gamma%20perception.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/ID_AA_Carmack/status/2122478083319992513" target="_blank" rel="noopener" class="sig-act-ext">原件 (John Carmack) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">分布式计算</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">05</span>
-                        <span class="signal-sec">AI应用与开发工具</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md">Why Airtable’s founder is betting on teams of AI agents</a></h3>
-                      <p class="signal-takeaway">Alex Heath《Sources》播客专访Airtable创始人Howie Liu——这是Airtable出售给Bending Spoons后Liu的首次深度访谈，披露并购交易细节、未将新项目留在Airtable内部孵化的原因，以及转向创办面向SMB的多人协同AI Agent团队平台Hyperagent的产品判断</p>
-                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://x.com/ID_AA_Carmack/status/2122478083319992513" target="_blank" rel="noopener">John Carmack ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=John%20Carmack%20on%20NeXT%20and%203DFX%20linear%20color%20spaces%20and%20gamma%20perception.md">John Carmack on NeXT and 3DFX linear color spaces and gamma perception</a></h3>
+                  <p class="signal-takeaway">John Carmack 在 X 复盘 NeXT（每通道 4-bit）与 3DFX（每通道 5–6-bit）早期显示硬件采用线性色彩空间的工程教训：由于低位深条件下线性编码与人眼对光强的对数感知不匹配，导致暗部亮度出现明显断层，且在常规非线性显示器上制作的纹理显现发灰效果</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=John%20Carmack%20on%20NeXT%20and%203DFX%20linear%20color%20spaces%20and%20gamma%20perception.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/ID_AA_Carmack/status/2122478083319992513" target="_blank" rel="noopener" class="sig-act-ext">原件 (John Carmack) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI训练与数据">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">06</span>
-                        <span class="signal-sec">AI训练与数据</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.dwarkesh.com/p/rsiobjections" target="_blank" rel="noopener">Dwarkesh Patel ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Responding%20to%20objections%20to%20recursive%20self-improvement.md">Responding to objections to recursive self-improvement</a></h3>
-                      <p class="signal-takeaway">Dwarkesh Patel 与 Max Farrens（64 分钟播客对话与文字实录）系统回应外界对其 2030 年超级智能及递归自我改进（RSI）判断的主要反对意见，逐项拆解 AI 研发是否属于可验证领域、在线学习瓶颈、METR 基准外推争议、数学进展向 AI 研发的迁移效率、算力约束及 Paul Christiano 失控风险评估</p>
-                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Responding%20to%20objections%20to%20recursive%20self-improvement.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.dwarkesh.com/p/rsiobjections" target="_blank" rel="noopener" class="sig-act-ext">原件 (Dwarkesh Patel) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md">Why Airtable’s founder is betting on teams of AI agents</a></h3>
+                  <p class="signal-takeaway">Alex Heath《Sources》播客专访Airtable创始人Howie Liu——这是Airtable出售给Bending Spoons后Liu的首次深度访谈，披露并购交易细节、未将新项目留在Airtable内部孵化的原因，以及转向创办面向SMB的多人协同AI Agent团队平台Hyperagent的产品判断</p>
+                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">AI训练与数据</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">07</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md">#440 The Most Inspiring Autobiography I&#x27;ve Ever Read: Born of This Land: Chung Ju-yung</a></h3>
-                      <p class="signal-takeaway">Founders Podcast 第 440 期（2026-11-17 发布）：David Senra 重读现代集团（Hyundai）创始人郑周永自传《Born of This Land》，系统梳理其从农村赤贫起步构建现代重工帝国的极度韧性、反脆弱决策与工业化执行力</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung" target="_blank" rel="noopener" class="sig-act-ext">原件 (Founders Podcast) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.dwarkesh.com/p/rsiobjections" target="_blank" rel="noopener">Dwarkesh Patel ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Responding%20to%20objections%20to%20recursive%20self-improvement.md">Responding to objections to recursive self-improvement</a></h3>
+                  <p class="signal-takeaway">Dwarkesh Patel 与 Max Farrens（64 分钟播客对话与文字实录）系统回应外界对其 2030 年超级智能及递归自我改进（RSI）判断的主要反对意见，逐项拆解 AI 研发是否属于可验证领域、在线学习瓶颈、METR 基准外推争议、数学进展向 AI 研发的迁移效率、算力约束及 Paul Christiano 失控风险评估</p>
+                  <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Responding%20to%20objections%20to%20recursive%20self-improvement.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.dwarkesh.com/p/rsiobjections" target="_blank" rel="noopener" class="sig-act-ext">原件 (Dwarkesh Patel) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">AI产业与商业</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md">#440 The Most Inspiring Autobiography I&#x27;ve Ever Read: Born of This Land: Chung Ju-yung</a></h3>
+                  <p class="signal-takeaway">Founders Podcast 第 440 期（2026-11-17 发布）：David Senra 重读现代集团（Hyundai）创始人郑周永自传《Born of This Land》，系统梳理其从农村赤贫起步构建现代重工帝国的极度韧性、反脆弱决策与工业化执行力</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung" target="_blank" rel="noopener" class="sig-act-ext">原件 (Founders Podcast) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">1 条</span>
+        <span class="sec-aside">4 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">Embo 官方公告 · a16z</td>
+              <td>本工作台推断，Embo 本轮 \$110M 种子轮的核心看点在于将 Dreamer 4 在纯离线虚拟长序列任务中验证过的「无标注视频预训练 + 少量动作对齐 + 想象空间 RL」范式迁移至人形机器人物理世界</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">Baseten / Base Labs (Charlie O&#x27;Neill)</td>
+              <td>O&#x27;Neill 提出开源生态无需在通用预训练基准上追平闭源前沿实验室，只需沿着「企业专精化后训练 × 推理硬件降本」两条独立坐标等待智能天花板（Intelligence Ceiling）逐步覆盖约 90% 具经济价值的工作流</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">Baseten / Base Labs (Charlie O&#x27;Neill)</td>
+              <td>一旦基座越过特定任务的经济可行线（例如达到人类专家 80% 质量、成本低 200 倍且数秒内交付），价值重心的 70 分到 95 分来自客户私有分布数据与强化学习（RL）反馈循环，而非通用参数规模</td>
+            </tr>
+            
             <tr>
               <td class="col-sec">AI产业与商业</td>
               <td class="col-src">The a16z Show (a16z Podcast)</td>
@@ -579,7 +667,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:2": {"title": "OWE-Bench: A long-horizon benchmark for measuring real-world engineering", "sector": "AI训练与数据", "source": "Bertie Vidgen", "date": "2026-11-25", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ce3af62c_fig1.png", "isDark": false, "w": 1081, "h": 1109}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ce3af62c_fig2.png", "isDark": false, "w": 502, "h": 587}]}, "d:3": {"title": "Audio-Visual Rearrangement", "sector": "具身智能", "source": "Dantong Niu", "date": "2026-11-25", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Audio-Visual%20Rearrangement.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c8e48e37_fig1.png", "isDark": false, "w": 505, "h": 422}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_c8e48e37_bar.svg", "isDark": false, "w": 960, "h": 688}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "英伟达投了！华人科学家造具身大脑，融资8亿元", "sector": "具身智能", "source": "Embo 官方公告 · a16z", "date": "2026-11-25", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db795e23_fig1.webp", "isDark": false, "w": 976, "h": 671}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db795e23_fig2.webp", "isDark": false, "w": 1006, "h": 682}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db795e23_fig3.webp", "isDark": false, "w": 1019, "h": 580}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_db795e23_fig4.webp", "isDark": false, "w": 997, "h": 449}]}, "d:1": {"title": "REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)", "sector": "AI产业与商业", "source": "The a16z Show (a16z Podcast)", "date": "2026-11-25", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_c844c98b_fig1.webp", "isDark": false, "w": 1306, "h": 674}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_c844c98b_fig2.webp", "isDark": false, "w": 1306, "h": 674}]}, "d:2": {"title": "OWE-Bench: A long-horizon benchmark for measuring real-world engineering", "sector": "AI训练与数据", "source": "Bertie Vidgen", "date": "2026-11-25", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ce3af62c_fig1.png", "isDark": false, "w": 1081, "h": 1109}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ce3af62c_fig2.png", "isDark": false, "w": 502, "h": 587}]}, "d:3": {"title": "Audio-Visual Rearrangement", "sector": "具身智能", "source": "Dantong Niu", "date": "2026-11-25", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Audio-Visual%20Rearrangement.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c8e48e37_fig1.png", "isDark": false, "w": 505, "h": 422}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_c8e48e37_bar.svg", "isDark": false, "w": 960, "h": 688}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -601,6 +689,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -614,6 +703,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

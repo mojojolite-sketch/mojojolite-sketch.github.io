@@ -21,10 +21,10 @@
   }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
 })();
 </script>
-<link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261208a">
+<link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a">
 <script src="../assets/topic-bubbles.js?v=20261128a"></script>
 <script defer src="../assets/lineage-tree.js?v=20261127b"></script>
-<link rel="stylesheet" href="../assets/sector-view.css?v=20261208d">
+<link rel="stylesheet" href="../assets/sector-view.css?v=20261210a">
 <link rel="stylesheet" href="../assets/annotate.css?v=20261207e">
 </head>
 <body>
@@ -77,15 +77,14 @@
   <section id="sec-landscape">
     <div class="ed-sec-head">
       <h2><span class="sec-no">01</span>资料分布与演化脉络</h2>
-      <div class="landscape-head-tools">
-        <div class="landscape-tabs" role="tablist" aria-label="视图切换">
-          <button type="button" role="tab" class="landscape-tab active" data-ltab="topics" aria-selected="true">主题分布气泡 (3)</button>
-          <button type="button" role="tab" class="landscape-tab" data-ltab="network" aria-selected="false">机构与人物关系网 (3 · 2 关系)</button>
-          
-          <button type="button" role="tab" class="landscape-tab" data-ltab="focus" aria-selected="false">判断演化</button>
-        </div>
-      </div>
     </div>
+    <div class="landscape-tabs-dock" role="tablist" aria-label="视图切换">
+      <button type="button" role="tab" class="landscape-tab active" data-ltab="topics" aria-selected="true">主题分布气泡 (3)</button>
+      <button type="button" role="tab" class="landscape-tab" data-ltab="network" aria-selected="false">机构与人物关系网 (3 · 2 关系)</button>
+      
+      <button type="button" role="tab" class="landscape-tab" data-ltab="focus" aria-selected="false">判断演化</button>
+    </div>
+    <div class="landscape-stage-box">
     
     <div id="pane-topics">
       <div class="topic-prop-strip" id="topic-prop-strip"></div>
@@ -147,6 +146,7 @@
       <ul class="focus-list"><li><span class="focus-label">赛道定位</span>聚焦书籍精读、实证心理学与行为决策研究、商业与科技传记及跨学科方法论，优先穿透至原著实证实验与原始数据，将阅读摘记沉淀为可检索、可证伪的长期认知卡片。</li></ul>
       
     </div>
+    </div>
   </section>
 
   
@@ -170,8 +170,8 @@
           <button type="button" class="search-submit-btn" id="archive-search-btn">搜索</button>
         </div>
         <div class="filter-pills" id="archive-pills">
-          <button type="button" class="pill-btn active" data-acat="blogs">单篇导读 (3)</button>
-          <button type="button" class="pill-btn" data-acat="charts">专题附图 (1)</button>
+          <button type="button" class="pill-btn active" data-acat="blogs">全部导读 (3)</button>
+          <button type="button" class="pill-btn" id="archive-charts-only-btn" data-charts-only="1" aria-pressed="false">仅看有图 (1)</button>
           <button type="button" class="pill-btn" data-acat="entities">主体 (8)</button>
         </div>
         
@@ -189,7 +189,7 @@
             <button type="button" class="wk-nav-btn" id="archive-wk-next">下一周 ›</button>
           </div>
           <div class="week-filter-right">
-            <span class="muted" id="archive-wk-note">默认展示最新 10 篇 · 点击上一周/周区间按周切片</span>
+            <span class="muted" id="archive-wk-note">默认展示最新 12 篇 · 点击上一周/周区间按周切片</span>
           </div>
         </div>
       </div>
@@ -198,15 +198,14 @@
         <button type="button" class="text-btn" id="archive-collapse" style="display:none;color:var(--accent);">重置 ↺</button>
       </div>
       <div id="archive-results" class="open">
-        <table class="notebook-table" id="archive-table">
+        <div class="broadsheet-columns archive-card-feed" id="archive-charts-gallery" style="margin-top:10px;"></div>
+        <table class="notebook-table" id="archive-table" style="display:none;">
           <tbody id="archive-tbody"></tbody>
         </table>
         <div class="archive-more-bar" id="archive-more-bar" style="display:none;">
           <button type="button" class="text-btn" id="archive-expand-btn"></button>
         </div>
         <div id="archive-entities-view" style="display:none;margin-top:10px;"></div>
-        
-        <div class="broadsheet-columns" id="archive-charts-gallery" style="display:none;margin-top:10px;"></div>
       </div>
     </div>
   </section>
@@ -304,9 +303,9 @@
 <script type="application/json" id="sector-charts-data">{"s:0":{"title":"441 The Mind of Warren Buffett","fullTitle":"#441 The Mind of Warren Buffett","sector":"BookList","source":"Founders Podcast (David Senra) · Warren Buffett","date":"2026-12-10","rawFile":"#441 The Mind of Warren Buffett.md","blogUrl":"#blog=%23441%20The%20Mind%20of%20Warren%20Buffett.md","frames":[{"src":"blogs/assets/auto_96bcdeeb_matrix.svg","isDark":false,"w":960,"h":418}]}}</script>
 <script type="application/json" id="weekly-updates-data">{"todayIso":"2026-12-10","totalCount":3,"weeks":[{"weekStart":"2026-12-06","weekEnd":"2026-12-12","rangeLabel":"2026 · 12.06 – 12.12","shortRange":"12.06 – 12.12","count":3,"days":[{"letter":"S","iso":"2026-12-06","mmdd":"12.06","entries":[]},{"letter":"M","iso":"2026-12-07","mmdd":"12.07","entries":[{"kind":"blog","title":"用「运气」做可迭代的现实实验！","href":"#blog=%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md","openBlog":"用「运气」做可迭代的现实实验！.md","source":"Richard Wiseman · 《The Luck Factor》(Skeptical Inquirer / UHRA)","origLabel":"原刊","origDate":"2026-12-07","addedDate":"2026-12-07","addedSortKey":"2026-12-07T02:26:56.000Z"}]},{"letter":"T","iso":"2026-12-08","mmdd":"12.08","entries":[]},{"letter":"W","iso":"2026-12-09","mmdd":"12.09","entries":[{"kind":"blog","title":"Why Great Companies Hire Former Founders","href":"#blog=Why%20Great%20Companies%20Hire%20Former%20Founders.md","openBlog":"Why Great Companies Hire Former Founders.md","source":"Founders Podcast (David Senra × Jacob Hirshman) · The Founders (Jimmy Soni)","origLabel":"原刊","origDate":"2026-12-08","addedDate":"2026-12-09","addedSortKey":"2026-12-09T01:36:02.000Z"}]},{"letter":"T","iso":"2026-12-10","mmdd":"12.10","entries":[{"kind":"blog","title":"#441 The Mind of Warren Buffett","href":"#blog=%23441%20The%20Mind%20of%20Warren%20Buffett.md","openBlog":"#441 The Mind of Warren Buffett.md","source":"Founders Podcast (David Senra) · Warren Buffett","origLabel":"原刊","origDate":"2026-12-10","addedDate":"2026-12-10","addedSortKey":"2026-12-10T01:09:07.000Z"}]},{"letter":"F","iso":"2026-12-11","mmdd":"12.11","entries":[]},{"letter":"S","iso":"2026-12-12","mmdd":"12.12","entries":[]}]}],"folio":"102"}</script>
 
-<script src="../assets/workbench-common.js?v=20261204a"></script>
+<script src="../assets/workbench-common.js?v=20261210a"></script>
 <script src="../assets/sector-markdown.js?v=20261204a"></script>
-<script defer src="../assets/sector-app.js?v=20261209a"></script>
+<script defer src="../assets/sector-app.js?v=20261210a"></script>
 <script defer src="../assets/annotate.js?v=20261207e"></script>
 </body>
 </html>

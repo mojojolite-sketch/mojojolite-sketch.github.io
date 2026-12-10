@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-23：AI医药 · 宏观与金融 · 具身智能 · AI产业与商业（5 篇一手研究更新：Recursion Pharmaceuticals (SEC 10-Q)、Duquesne Family Office、Jim Fan、一手信源）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-23：分布式计算 · 具身智能 · AI产业与商业 · 宏观与金融 · AI医药（4 篇主动收录 · 5 篇信源推荐：Rocket Lab Weekly (Sir Peter Beck &amp; Adam Spice) · RKLB 26Q3 8-K、arXiv:2607.03723 · UMD &amp; Georgia Tech (CoRL 2026)、Fortune · Lily Mae Lazarus (2026-07-05) · David Senra、iConnections · TomorrowX Summit、Recursion Pharmaceuticals (SEC 10-Q)）" />
   <meta property="og:title" content="研究日报 · 2026-11-23 | ResearchWorkbench" />
-  <meta property="og:description" content="AI医药 · 宏观与金融 · 具身智能 · AI产业与商业（5 篇一手研究更新：Recursion Pharmaceuticals (SEC 10-Q)、Duquesne Family Office、Jim Fan、一手信源）" />
+  <meta property="og:description" content="分布式计算 · 具身智能 · AI产业与商业 · 宏观与金融 · AI医药（4 篇主动收录 · 5 篇信源推荐：Rocket Lab Weekly (Sir Peter Beck &amp; Adam Spice) · RKLB 26Q3 8-K、arXiv:2607.03723 · UMD &amp; Georgia Tech (CoRL 2026)、Fortune · Lily Mae Lazarus (2026-07-05) · David Senra、iConnections · TomorrowX Summit、Recursion Pharmaceuticals (SEC 10-Q)）" />
   <title>研究日报 · 2026-11-23 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">AI医药 · 宏观与金融 · 具身智能 · AI产业与商业（5 篇一手研究更新：Recursion Pharmaceuticals (SEC 10-Q)、Duquesne Family Office、Jim Fan、一手信源）</span>
-        <span class="folio-stats">5 篇 · 4 赛道 · 6 候选</span>
+        <span class="folio-epigraph">分布式计算 · 具身智能 · AI产业与商业 · 宏观与金融 · AI医药（4 篇主动收录 · 5 篇信源推荐：Rocket Lab Weekly (Sir Peter Beck &amp; Adam Spice) · RKLB 26Q3 8-K、arXiv:2607.03723 · UMD &amp; Georgia Tech (CoRL 2026)、Fortune · Lily Mae Lazarus (2026-07-05) · David Senra、iConnections · TomorrowX Summit、Recursion Pharmaceuticals (SEC 10-Q)）</span>
+        <span class="folio-stats">9 篇（主动 4 · 推荐 5） · 5 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (5)</a>
+          <a href="#signals">当日更新 (9)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,47 +345,125 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">5 篇</span>
+        <span class="sec-aside">9 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (5)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (1)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (9)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://ir.recursion.com/sec-filings/sec-filing/10-q/0001601830-26-000145" target="_blank" rel="noopener">Recursion Pharmaceuticals (SEC 10-Q) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>4 篇</span></div>
+                <article class="signal-item has-plate" data-sector="分布式计算">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">分布式计算</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.youtube.com/watch?v=_JTTELcDtbE" target="_blank" rel="noopener">Rocket Lab Weekly (Sir Peter Beck &amp; Adam Spice) · RKLB 26Q3 8-K ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q%20%26%20Pipeline%20Update%20%28REC-4881%2C%20REC-1245%2C%20Sanofi%20Milestone%29.md">Recursion Pharmaceuticals Q3 2026 Form 10-Q &amp; Pipeline Update (REC-4881, REC-1245, Sanofi Milestone)</a></h3>
-                      <p class="signal-takeaway">Recursion Pharmaceuticals（NASDAQ: RXRX，CIK 0001601830）于 2026-11-02 提交 Q3 2026 Form 10-Q（Accession No. 0001601830-26-000145，SEC 入口 ）。Q3 2026 营收 1855 万美元（去年同期 518 万美元），主要受 Sanofi 行使首个免疫学双靶点口服小分子候选药期权所触发的 1000 万美元里程碑付…</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q%20%26%20Pipeline%20Update%20%28REC-4881%2C%20REC-1245%2C%20Sanofi%20Milestone%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://ir.recursion.com/sec-filings/sec-filing/10-q/0001601830-26-000145" target="_blank" rel="noopener" class="sig-act-ext">原件 (Recursion Pharmaceuticals (SEC 10-Q)) ↗</a></div>
+                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%9C%80%E6%96%B0%EF%BC%81%E7%81%AB%E7%AE%AD%E5%AE%9E%E9%AA%8C%E5%AE%A41%E5%B0%8F%E6%97%B6%E9%95%BF%E8%AE%BF%E8%B0%88%E2%80%A6Peter%20beck%20%E8%A7%A3%E9%87%8A%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%E5%8F%91%E5%8A%A8%E6%9C%BA%E8%AE%A4%E8%AF%81%E9%97%AE%E9%A2%98.md">最新！火箭实验室1小时长访谈…Peter beck 解释阿基米德发动机认证问题</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Q3 2026 财报与 OSC \$150M 贷款承诺共同确立了 Rocket Lab 在 2027 年前的资产负债表双重约束——在手发射与航天系统订单（\$3.57B）和单季经营现金流转正（+\$7.2M）已验证现有 Electron/HASTE 与航天器平台业务的商业造血能力，但 Iridium 并购将抽走逾 \$3.0B 现金并引入约 \$1.8B 担保债务（至 2030 年 9 月）…</p>
+                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%9C%80%E6%96%B0%EF%BC%81%E7%81%AB%E7%AE%AD%E5%AE%9E%E9%AA%8C%E5%AE%A41%E5%B0%8F%E6%97%B6%E9%95%BF%E8%AE%BF%E8%B0%88%E2%80%A6Peter%20beck%20%E8%A7%A3%E9%87%8A%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%E5%8F%91%E5%8A%A8%E6%9C%BA%E8%AE%A4%E8%AF%81%E9%97%AE%E9%A2%98.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/watch?v=_JTTELcDtbE" target="_blank" rel="noopener" class="sig-act-ext">原件 (Rocket Lab Weekly (Sir Peter Beck &amp; Adam Spice) · RKLB 26Q3 8-K) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_beec6a72_matrix.svg" alt="最新！火箭实验室1小时长访谈…Peter beck 解释阿基米德发动机认证问题" width="960" height="418" loading="eager"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="宏观与金融">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">02</span>
-                        <span class="signal-sec">宏观与金融</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html" target="_blank" rel="noopener">Duquesne Family Office ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2607.03723" target="_blank" rel="noopener">arXiv:2607.03723 · UMD &amp; Georgia Tech (CoRL 2026) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md">Duquesne Family Office LLC Q3 2026 Form 13F Holdings Report</a></h3>
-                      <p class="signal-takeaway">Stanley Druckenmiller 旗下 Duquesne Family Office（CIK 0001536411）于 2026-11-16 向 SEC 提交截至 2026-09-30 的 Q3 2026 Form 13F：美股披露持仓从 95 只大幅缩减至 65 只，总披露市值约 41.5–44.7 亿美元（Q2 为约 52.1 亿美元），并清仓标普 500 与罗素 2000 宽基看涨期权…</p>
-                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Duquesne Family Office) ↗</a></div>
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md">洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路</a></h3>
+                      <p class="signal-takeaway">本工作台推断，当人类遥操作缺乏直接力反馈而产生接触阶段轨迹抖动时，用低成本人类视频提供平滑的全局物体运动先验，再通过策略无关接口在真机上执行受控小幅触觉残差 RL（热启动触觉编码器与 Critic 配合轨迹级触觉增强），其单位时间样本效率系统性高于继续堆叠遥操作视触觉示教；但该路线当前仍受限于人工复位成本与视触觉硅胶传感膜磨损，向非预抓取长程操作与跨本体工业节拍迁移仍需额外工程验证</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2607.03723" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv:2607.03723 · UMD &amp; Georgia Tech (CoRL 2026)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1d8f83a4_fig1.webp" alt="洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路" width="929" height="486" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/" target="_blank" rel="noopener">Fortune · Lily Mae Lazarus (2026-07-05) · David Senra ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md">这档“一人播客”，让贝佐斯等亿万富翁争相追更</a></h3>
+                  <p class="signal-takeaway">本工作台推断，David Senra 凭借 5.5 年冷启动积累与 415 本传记建立起罕见的创始人信任筛选器，使 Founders 具备极高的单位受众密度与近零边际成本的商业韧性，值得纳入本工作台核心人物与一线运营者叙事信源；但新节目与 Scicomm Media 的重资产工业化扩张（5 机位、5 人团队及大众化盈利预期）打破了此前 Autotelic 小众俱乐部的稀缺平衡，其长期商业壁垒的真正考验在于当制作体系向大众媒体机构靠拢后…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Fortune · Lily Mae Lazarus (2026-07-05) · David Senra) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="宏观与金融">
+                  <div class="signal-meta">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">宏观与金融</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.youtube.com/watch?v=6r3D-CMJkuI" target="_blank" rel="noopener">iConnections · TomorrowX Summit ↗</a></span>
+                    <span class="signal-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md">德鲁肯米勒（Druckenmiller）2026.11深度访</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Stanley Druckenmiller 在 2026 年 11 月将美股仓位压平并反手做空铜，本质上是依托「利率转向紧缩、大宗商品见顶、腾落线提前两个月背离、信用利差走阔」四重宏观共振启动资本保全机制，其自身并未否认 AI 长期生产力价值，只是在相关性崩塌与 2027 年下半年经济放缓隐忧下拒绝被动承受回撤；至于其提出的「AI 实验室将告别 token 计费、转为直接交付任务（selling tasks）并切入网络安全等垂直市场」推演…</p>
+                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/watch?v=6r3D-CMJkuI" target="_blank" rel="noopener" class="sig-act-ext">原件 (iConnections · TomorrowX Summit) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_03f88164_matrix.svg" alt="德鲁肯米勒（Druckenmiller）2026.11深度访" width="960" height="443" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>5 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI医药</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://ir.recursion.com/sec-filings/sec-filing/10-q/0001601830-26-000145" target="_blank" rel="noopener">Recursion Pharmaceuticals (SEC 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q%20%26%20Pipeline%20Update%20%28REC-4881%2C%20REC-1245%2C%20Sanofi%20Milestone%29.md">Recursion Pharmaceuticals Q3 2026 Form 10-Q &amp; Pipeline Update (REC-4881, REC-1245, Sanofi Milestone)</a></h3>
+                  <p class="signal-takeaway">Recursion Pharmaceuticals（NASDAQ: RXRX，CIK 0001601830）于 2026-11-02 提交 Q3 2026 Form 10-Q（Accession No. 0001601830-26-000145，SEC 入口 ）。Q3 2026 营收 1855 万美元（去年同期 518 万美元），主要受 Sanofi 行使首个免疫学双靶点口服小分子候选药期权所触发的 1000 万美元里程碑付…</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q%20%26%20Pipeline%20Update%20%28REC-4881%2C%20REC-1245%2C%20Sanofi%20Milestone%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://ir.recursion.com/sec-filings/sec-filing/10-q/0001601830-26-000145" target="_blank" rel="noopener" class="sig-act-ext">原件 (Recursion Pharmaceuticals (SEC 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html" target="_blank" rel="noopener">Duquesne Family Office ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md">Duquesne Family Office LLC Q3 2026 Form 13F Holdings Report</a></h3>
+                  <p class="signal-takeaway">Stanley Druckenmiller 旗下 Duquesne Family Office（CIK 0001536411）于 2026-11-16 向 SEC 提交截至 2026-09-30 的 Q3 2026 Form 13F：美股披露持仓从 95 只大幅缩减至 65 只，总披露市值约 41.5–44.7 亿美元（Q2 为约 52.1 亿美元），并清仓标普 500 与罗素 2000 宽基看涨期权…</p>
+                  <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Duquesne Family Office) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">03</span>
@@ -376,24 +484,24 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">04</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/charts-of-the-week-there-is-no-gen" target="_blank" rel="noopener">一手信源 ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md">Charts of the Week: There is No Gen Z</a></h3>
-                      <p class="signal-takeaway">What If There is No Gen Z? Midterm elections have come and gone, but ‘twas the season for surveys, and this little report “The Great Unbundling” from Electric Twin on Gen Z caught my attention. The premise of the report is that Zo…</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/charts-of-the-week-there-is-no-gen" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI产业与商业</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/charts-of-the-week-there-is-no-gen" target="_blank" rel="noopener">一手信源 ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md">Charts of the Week: There is No Gen Z</a></h3>
+                  <p class="signal-takeaway">What If There is No Gen Z? Midterm elections have come and gone, but ‘twas the season for surveys, and this little report “The Great Unbundling” from Electric Twin on Gen Z caught my attention. The premise of the report is that Zo…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/charts-of-the-week-there-is-no-gen" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">05</span>
@@ -413,7 +521,7 @@
                     </div>
                   </div>
                 </article>
-                
+                </div>
       </div>
     </section>
 
@@ -427,21 +535,21 @@
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
             <tr>
-              <td class="col-sec">AI医药</td>
-              <td class="col-src">Recursion Pharmaceuticals (SEC 10-Q)</td>
-              <td>Q3 2026 营收 1855 万美元（去年同期 518 万美元），主要受 Sanofi 行使首个</td>
+              <td class="col-sec">分布式计算</td>
+              <td class="col-src">Rocket Lab Weekly (Sir Peter Beck &amp; Adam Spice) · RKLB 26Q3 8-K</td>
+              <td>本工作台推断，Q3 2026 财报与 OSC \$150M 贷款承诺共同确立了 Rocket Lab 在 2027 年前的资产负债表双重约束——在手发射与航天系统订单（\$3.57B）和单季经营现金流转正（+\$7.2M）已验证现有…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">Recursion Pharmaceuticals (SEC 10-Q)</td>
-              <td>免疫学双靶点口服小分子候选药期权所触发的 1000 万美元里程碑付…</td>
+              <td>Q3 2026 营收 1855 万美元（去年同期 518 万美元），主要受 Sanofi 行使首个免疫学双靶点口服小分子候选药期权所触发的 1000 万美元里程碑付…</td>
             </tr>
             
             <tr>
               <td class="col-sec">宏观与金融</td>
               <td class="col-src">Duquesne Family Office</td>
-              <td>Form 13F：美股披露持仓从 95 只大幅缩减至 65 只，总披露市值约 41.5–44.7 亿美元（Q2 为约 52.1 亿美元），并清仓标普 500 与罗素</td>
+              <td>Stanley Druckenmiller 旗下 Duquesne Family Office（CIK 0001536411）于 2026-11-16 向 SEC 提交截至 2026-09-30 的 Q3 2026 Form 13F：美股披露持仓从 95…</td>
             </tr>
             </tbody>
         </table>
@@ -555,7 +663,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:3": {"title": "GR00T 2: World-Action Model for Physical AI and Agentic Robotics", "sector": "具身智能", "source": "Jim Fan", "date": "2026-11-23", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_e8b71a3d_fig1.png", "isDark": false, "w": 977, "h": 1101}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_e8b71a3d_fig2.png", "isDark": false, "w": 975, "h": 404}]}, "d:5": {"title": "Vesta: A Generalist Embodied Reasoning Model", "sector": "具身智能", "source": "一手信源", "date": "2026-11-23", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Vesta_%20A%20Generalist%20Embodied%20Reasoning%20Model.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_bb7038e0_fig1.png", "isDark": false, "w": 977, "h": 419}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_bb7038e0_fig2.png", "isDark": false, "w": 975, "h": 602}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "最新！火箭实验室1小时长访谈…Peter beck 解释阿基米德发动机认证问题", "sector": "分布式计算", "source": "Rocket Lab Weekly (Sir Peter Beck & Adam Spice) · RKLB 26Q3 8-K", "date": "2026-11-23", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%9C%80%E6%96%B0%EF%BC%81%E7%81%AB%E7%AE%AD%E5%AE%9E%E9%AA%8C%E5%AE%A41%E5%B0%8F%E6%97%B6%E9%95%BF%E8%AE%BF%E8%B0%88%E2%80%A6Peter%20beck%20%E8%A7%A3%E9%87%8A%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%E5%8F%91%E5%8A%A8%E6%9C%BA%E8%AE%A4%E8%AF%81%E9%97%AE%E9%A2%98.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_beec6a72_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "u:2": {"title": "洞察｜只要人和机器人的接触动态差异存在，真机后训练就是必经之路", "sector": "具身智能", "source": "arXiv:2607.03723 · UMD & Georgia Tech (CoRL 2026)", "date": "2026-11-23", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%B4%9E%E5%AF%9F%EF%BD%9C%E5%8F%AA%E8%A6%81%E4%BA%BA%E5%92%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%8E%A5%E8%A7%A6%E5%8A%A8%E6%80%81%E5%B7%AE%E5%BC%82%E5%AD%98%E5%9C%A8%EF%BC%8C%E7%9C%9F%E6%9C%BA%E5%90%8E%E8%AE%AD%E7%BB%83%E5%B0%B1%E6%98%AF%E5%BF%85%E7%BB%8F%E4%B9%8B%E8%B7%AF.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1d8f83a4_fig1.webp", "isDark": false, "w": 929, "h": 486}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1d8f83a4_fig2.webp", "isDark": false, "w": 864, "h": 578}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1d8f83a4_fig3.webp", "isDark": false, "w": 991, "h": 597}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1d8f83a4_fig5.webp", "isDark": false, "w": 390, "h": 331}]}, "u:4": {"title": "德鲁肯米勒（Druckenmiller）2026.11深度访", "sector": "宏观与金融", "source": "iConnections · TomorrowX Summit", "date": "2026-11-23", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E5%BE%B7%E9%B2%81%E8%82%AF%E7%B1%B3%E5%8B%92%EF%BC%88Druckenmiller%EF%BC%892026.11%E6%B7%B1%E5%BA%A6%E8%AE%BF.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_03f88164_matrix.svg", "isDark": false, "w": 960, "h": 443}]}, "d:3": {"title": "GR00T 2: World-Action Model for Physical AI and Agentic Robotics", "sector": "具身智能", "source": "Jim Fan", "date": "2026-11-23", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_e8b71a3d_fig1.png", "isDark": false, "w": 977, "h": 1101}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_e8b71a3d_fig2.png", "isDark": false, "w": 975, "h": 404}]}, "d:5": {"title": "Vesta: A Generalist Embodied Reasoning Model", "sector": "具身智能", "source": "一手信源", "date": "2026-11-23", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Vesta_%20A%20Generalist%20Embodied%20Reasoning%20Model.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_bb7038e0_fig1.png", "isDark": false, "w": 977, "h": 419}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_bb7038e0_fig2.png", "isDark": false, "w": 975, "h": 602}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -577,6 +685,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -590,6 +699,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

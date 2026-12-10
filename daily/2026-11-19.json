@@ -2,7 +2,7 @@
   "date": "2026-11-19",
   "weekday": "周四",
   "generated_at": "2026-11-19T01:32:05+00:00",
-  "headline": "具身智能 · 分布式计算 · AI训练与数据（7 篇一手研究更新：NVIDIA、PJM Interconnection、Andreessen Horowitz (a16z)、arXiv (Stanford / Percy Liang et al.)、The a16z Show）",
+  "headline": "AI应用与开发工具 · 具身智能 · 分布式计算 · AI训练与数据（2 篇主动收录 · 7 篇信源推荐：SpaceXSI (xAI) · Cursor (pstack)、NVIDIA (auto-ontology & auto-ontology-eval)、NVIDIA、PJM Interconnection、Andreessen Horowitz (a16z)）",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 7,
@@ -11,7 +11,9 @@
     "approved_sources": 112,
     "probation_sources": 72,
     "recommended_sources": 6,
-    "open_questions": 154
+    "open_questions": 154,
+    "direct_updates": 2,
+    "total_updates": 9
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "NVIDIA 于 2026 年 11 月 9 日在 CoRL 2026 发布 Isaac Lab 3.0 与开源物理引擎 Newton 的深度集成及 20 亿参数 World Action Model——GR00T 2，标志具身智能向高精度灵巧操作迈进。将精确建模缆线/织物等软体与多指手接触动力学的 Newton 接入 Isaac Lab 3.0 的 RL 训练管线后，视觉灵巧操作基准吞吐提升最高达 2.5 倍…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.94
+      "triage_score": 0.94,
+      "origin_group": "radar"
     },
     {
       "id": "d0090",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "美国最大电网运营商 PJM 于 2026 年 11 月 16 日向 FERC 提交 1,067 页“快速通电（Fast Energization）”费率修订案（Docket ER27-531-000），拟合并发电、输电与大型负荷研究并将并网评估周期从约 2 年缩短至 12 个月（4 个月筛查 + 7 个月系统影响研究 + 1 个月协议），同时前置保证金与场址控制审核…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.82,
+      "origin_group": "radar"
     },
     {
       "id": "d0091",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Yoko Li 与 Raghu Raghuram 于 2026 年 10 月 20 日联合署名的 a16z 官方投资备忘录（同步分发于 a16z Substack），宣布与 F-Prime 联合领投物理 AI 初创公司 Eka Robotics 1.5 亿美元 A 轮融资（投后估值约 14.5 亿美元）。针对制造业与电子装配等非结构化接触场景，Eka 将专有 Vision-Force-Action（VFA）模型与传感器、控制器及硬件协同设计…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.81,
+      "origin_group": "radar"
     },
     {
       "id": "d0092",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Nicholas Roberts、Percy Liang 等人于 2026 年 10 月 22 日发表的研究，首次将生成合成改写数据的算力成本正式计入总训练算力预算，并提出联合建模模型规模、训练 token、改写比例与自然数据轮次的缩放律。在算力受限下，最优合成改写比例随算力从 3e18 FLOPs 的不足 10% 升至 1e22 FLOPs 的 32%…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.72
+      "triage_score": 0.72,
+      "origin_group": "radar"
     },
     {
       "id": "d0093",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Raghu Raghuram 专访 AWS CEO Matt Garman，探讨智能体取代人类成为云平台核心租户后的架构演进（瞬时数据库、上下文细粒度权限与计算沙箱）。Garman 披露亚马逊 2026 年预计资本开支约 2,200 亿美元，当前瓶颈在电力、土建施工与组件供应间轮动而非需求不足，AWS 仍主动为初创公司预留 NVIDIA GPU 及自研 Trainium/Graviton 算力；企业端卡点则集中于工作流重构与自主执行信任建立",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     },
     {
       "id": "d0094",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "ICLR 2026 论文基于超 40 万 GPU 小时的系统性 RL 实验，证明大语言模型 RL 计算缩放遵循可预测的 S 型曲线，可由小规模试验外推至 10 万 GPU 小时级单次运行。消融实验明确区分了两类因素的作用边界：损失目标（CISPO 优于 GRPO/DAPO）与 FP32 输出头数值精度直接决定性能渐近上限，而损失聚合、优势归一化、课程学习与异步离策略（如 PipelineRL）主要调节算力效率而非上限本身",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.64
+      "triage_score": 0.64,
+      "origin_group": "radar"
     },
     {
       "id": "d0095",
@@ -103,7 +111,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "航天追踪账号 @raz_liu 于 2026 年 8 月 18–19 日在 X 平台持续发布蓝箭航天朱雀三号遥二（Zhuque-3 Y2）发射入轨与戈壁滩首次陆上展开着陆腿垂直回收的现场多角度视频、飞控中心画面及箭体回收后检查细节；此前该账号在 2026 年亦重点记录了长征十号乙（CZ-10B）7 月 10 日首飞海上网捕回收（“领航者”号）与天龙三号 4 月 3 日首飞 T+33 秒发动机舱异常爆炸等中国商业/国有可重复使用火箭关键节点",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.46
+      "triage_score": 0.46,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [
@@ -193,13 +202,13 @@
     {
       "sector": "具身智能",
       "source": "NVIDIA",
-      "metric_text": "接入 Isaac Lab 3.0 的 RL 训练管线后，视觉灵巧操作基准吞吐提升最高达 2.5 倍…",
+      "metric_text": "将精确建模缆线/织物等软体与多指手接触动力学的 Newton 接入 Isaac Lab 3.0 的 RL 训练管线后，视觉灵巧操作基准吞吐提升最高达 2.5 倍…",
       "url": "https://blogs.nvidia.com/blog/practice-makes-precise-at-corl-nvidia-and-partners-reveal-how-robots-rehearse-delicate-work-in-simulation/"
     },
     {
       "sector": "具身智能",
       "source": "Andreessen Horowitz (a16z)",
-      "metric_text": "ack），宣布与 F-Prime 联合领投物理 AI 初创公司 Eka Robotics 1.5 亿美元 A 轮融资（投后估值约 14.5 亿美元）",
+      "metric_text": "Yoko Li 与 Raghu Raghuram 于 2026 年 10 月 20 日联合署名的 a16z 官方投资备忘录（同步分发于 a16z Substack），宣布与 F-Prime 联合领投物理 AI 初创公司 Eka Robotics 1.5 亿…",
       "url": "https://a16z.com/investing-in-eka-robotics/"
     },
     {
@@ -211,7 +220,7 @@
     {
       "sector": "分布式计算",
       "source": "The a16z Show",
-      "metric_text": "Garman 披露亚马逊 2026 年预计资本开支约 2,200 亿美元，当前瓶颈在电力、土建施工与组件供应间轮动而非需求不足，AW",
+      "metric_text": "Garman 披露亚马逊 2026 年预计资本开支约 2,200 亿美元，当前瓶颈在电力、土建施工与组件供应间轮动而非需求不足，AWS 仍主动为初创公司预留 NVIDIA GPU 及自研 Trainium/Graviton 算力",
       "url": "https://a16z.com/podcast/building-the-cloud-for-ai-agents-aws-ceo-matt-garman/"
     }
   ],
@@ -228,7 +237,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "NVIDIA 于 2026 年 11 月 9 日在 CoRL 2026 发布 Isaac Lab 3.0 与开源物理引擎 Newton 的深度集成及 20 亿参数 World Action Model——GR00T 2，标志具身智能向高精度灵巧操作迈进。将精确建模缆线/织物等软体与多指手接触动力学的 Newton 接入 Isaac Lab 3.0 的 RL 训练管线后，视觉灵巧操作基准吞吐提升最高达 2.5 倍…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.94
+        "triage_score": 0.94,
+        "origin_group": "radar"
       },
       {
         "id": "d0091",
@@ -241,7 +251,40 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Yoko Li 与 Raghu Raghuram 于 2026 年 10 月 20 日联合署名的 a16z 官方投资备忘录（同步分发于 a16z Substack），宣布与 F-Prime 联合领投物理 AI 初创公司 Eka Robotics 1.5 亿美元 A 轮融资（投后估值约 14.5 亿美元）。针对制造业与电子装配等非结构化接触场景，Eka 将专有 Vision-Force-Action（VFA）模型与传感器、控制器及硬件协同设计…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
+        "triage_score": 0.81,
+        "origin_group": "radar"
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "direct:24e58e803e",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass",
+        "source": "SpaceXSI (xAI) · Cursor (pstack)",
+        "origin_url": "https://x.ai/bot/guides/grok-bot-101",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，Grok Bot 与 pstack 的交汇揭示了高并发 Agent 工程的真实瓶颈在于「外环脏上下文隔离」与「内环确定性验证门禁」的分层解耦——当个人云端桌面 Agent 承担跨应用状态采集与提示词组装，而编码 Harness 借助多模型对抗审查、运行时取证与类型/CI 固化守住代码下限时，开发者的核心工作正从手写胶水代码转向设计权限边界、验证准则与可复用的技能路由表",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-19T16:31:06+08:00"
+      },
+      {
+        "id": "direct:d57023a092",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界",
+        "source": "NVIDIA (auto-ontology & auto-ontology-eval)",
+        "origin_url": "https://github.com/NVIDIA/auto-ontology",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "已完成一手信源穿透：将触发线索 warmwater.dev（2026-11-13 技术博客拆解）降级为 trigger_source，穿透定位至上游官方仓库 NVIDIA/auto-ontology（Apache-2.0，v1.3.0）及配套评测库 NVIDIA/auto-ontology-eval（NeMo Gym 对照基准）。实体统一归口至母体 NVIDIA（GitHub 与官网入口），不拆分子项目壳…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-19T16:00:34+08:00"
       }
     ],
     "分布式计算": [
@@ -256,7 +299,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "美国最大电网运营商 PJM 于 2026 年 11 月 16 日向 FERC 提交 1,067 页“快速通电（Fast Energization）”费率修订案（Docket ER27-531-000），拟合并发电、输电与大型负荷研究并将并网评估周期从约 2 年缩短至 12 个月（4 个月筛查 + 7 个月系统影响研究 + 1 个月协议），同时前置保证金与场址控制审核…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "origin_group": "radar"
       },
       {
         "id": "d0093",
@@ -269,7 +313,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Raghu Raghuram 专访 AWS CEO Matt Garman，探讨智能体取代人类成为云平台核心租户后的架构演进（瞬时数据库、上下文细粒度权限与计算沙箱）。Garman 披露亚马逊 2026 年预计资本开支约 2,200 亿美元，当前瓶颈在电力、土建施工与组件供应间轮动而非需求不足，AWS 仍主动为初创公司预留 NVIDIA GPU 及自研 Trainium/Graviton 算力；企业端卡点则集中于工作流重构与自主执行信任建立",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       },
       {
         "id": "d0094",
@@ -282,7 +327,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "ICLR 2026 论文基于超 40 万 GPU 小时的系统性 RL 实验，证明大语言模型 RL 计算缩放遵循可预测的 S 型曲线，可由小规模试验外推至 10 万 GPU 小时级单次运行。消融实验明确区分了两类因素的作用边界：损失目标（CISPO 优于 GRPO/DAPO）与 FP32 输出头数值精度直接决定性能渐近上限，而损失聚合、优势归一化、课程学习与异步离策略（如 PipelineRL）主要调节算力效率而非上限本身",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.64
+        "triage_score": 0.64,
+        "origin_group": "radar"
       },
       {
         "id": "d0095",
@@ -295,7 +341,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "航天追踪账号 @raz_liu 于 2026 年 8 月 18–19 日在 X 平台持续发布蓝箭航天朱雀三号遥二（Zhuque-3 Y2）发射入轨与戈壁滩首次陆上展开着陆腿垂直回收的现场多角度视频、飞控中心画面及箭体回收后检查细节；此前该账号在 2026 年亦重点记录了长征十号乙（CZ-10B）7 月 10 日首飞海上网捕回收（“领航者”号）与天龙三号 4 月 3 日首飞 T+33 秒发动机舱异常爆炸等中国商业/国有可重复使用火箭关键节点",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.46
+        "triage_score": 0.46,
+        "origin_group": "radar"
       }
     ],
     "AI训练与数据": [
@@ -310,7 +357,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Nicholas Roberts、Percy Liang 等人于 2026 年 10 月 22 日发表的研究，首次将生成合成改写数据的算力成本正式计入总训练算力预算，并提出联合建模模型规模、训练 token、改写比例与自然数据轮次的缩放律。在算力受限下，最优合成改写比例随算力从 3e18 FLOPs 的不足 10% 升至 1e22 FLOPs 的 32%…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.72
+        "triage_score": 0.72,
+        "origin_group": "radar"
       }
     ]
   },
@@ -1034,5 +1082,37 @@
         "hits_30d": 2
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:24e58e803e",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass",
+      "source": "SpaceXSI (xAI) · Cursor (pstack)",
+      "origin_url": "https://x.ai/bot/guides/grok-bot-101",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，Grok Bot 与 pstack 的交汇揭示了高并发 Agent 工程的真实瓶颈在于「外环脏上下文隔离」与「内环确定性验证门禁」的分层解耦——当个人云端桌面 Agent 承担跨应用状态采集与提示词组装，而编码 Harness 借助多模型对抗审查、运行时取证与类型/CI 固化守住代码下限时，开发者的核心工作正从手写胶水代码转向设计权限边界、验证准则与可复用的技能路由表",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-19T16:31:06+08:00"
+    },
+    {
+      "id": "direct:d57023a092",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界",
+      "source": "NVIDIA (auto-ontology & auto-ontology-eval)",
+      "origin_url": "https://github.com/NVIDIA/auto-ontology",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "已完成一手信源穿透：将触发线索 warmwater.dev（2026-11-13 技术博客拆解）降级为 trigger_source，穿透定位至上游官方仓库 NVIDIA/auto-ontology（Apache-2.0，v1.3.0）及配套评测库 NVIDIA/auto-ontology-eval（NeMo Gym 对照基准）。实体统一归口至母体 NVIDIA（GitHub 与官网入口），不拆分子项目壳…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-19T16:00:34+08:00"
+    }
+  ]
 }

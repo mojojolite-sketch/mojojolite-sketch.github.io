@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-20：宏观与金融 · AI医药 · AI产业与商业 · 具身智能 · AI训练与数据（8 篇一手研究更新：SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)、一手信源）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-20：AI产业与商业 · 具身智能 · 宏观与金融 · AI医药 · AI训练与数据（3 篇主动收录 · 8 篇信源推荐：Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)、Zipline Official Newsroom、柏川数据 (ByteTree.AI) 官网、SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)）" />
   <meta property="og:title" content="研究日报 · 2026-11-20 | ResearchWorkbench" />
-  <meta property="og:description" content="宏观与金融 · AI医药 · AI产业与商业 · 具身智能 · AI训练与数据（8 篇一手研究更新：SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)、一手信源）" />
+  <meta property="og:description" content="AI产业与商业 · 具身智能 · 宏观与金融 · AI医药 · AI训练与数据（3 篇主动收录 · 8 篇信源推荐：Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)、Zipline Official Newsroom、柏川数据 (ByteTree.AI) 官网、SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)）" />
   <title>研究日报 · 2026-11-20 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">宏观与金融 · AI医药 · AI产业与商业 · 具身智能 · AI训练与数据（8 篇一手研究更新：SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)、一手信源）</span>
-        <span class="folio-stats">8 篇 · 5 赛道 · 6 候选</span>
+        <span class="folio-epigraph">AI产业与商业 · 具身智能 · 宏观与金融 · AI医药 · AI训练与数据（3 篇主动收录 · 8 篇信源推荐：Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)、Zipline Official Newsroom、柏川数据 (ByteTree.AI) 官网、SEC EDGAR (Solaris Energy Infrastructure)、SEC EDGAR (Natera)）</span>
+        <span class="folio-stats">11 篇（主动 3 · 推荐 8） · 5 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (8)</a>
+          <a href="#signals">当日更新 (11)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,65 +345,123 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">8 篇</span>
+        <span class="sec-aside">11 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (8)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (11)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (4)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
-                <article class="signal-item is-ledger" data-sector="宏观与金融">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">宏观与金融</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm" target="_blank" rel="noopener">SEC EDGAR (Solaris Energy Infrastructure) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
-                    </div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>3 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm" target="_blank" rel="noopener">Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md">120 亿美元买来，36.8 亿美元卖掉，五年蒸发 83 亿，Bending Spoons 为什么敢接下 Mailchimp</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Intuit 在签约前一个季度已将 Mailchimp 拆分为独立分部并先期完成了 \$67 million 单季营业费用削减（推动分部利润率升至 65%），使 Mailchimp 在现金流维度具备即时承债能力；Bending Spoons 敢于以 \$3.68 billion（约 2.92 倍 FY27 指引营收）接盘的关键支撑在于…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=120%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E6%9D%A5%EF%BC%8C36.8%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%96%E6%8E%89%EF%BC%8C%E4%BA%94%E5%B9%B4%E8%92%B8%E5%8F%91%2083%20%E4%BA%BF%EF%BC%8CBending%20Spoons%20%E4%B8%BA%E4%BB%80%E4%B9%88%E6%95%A2%E6%8E%A5%E4%B8%8B%20Mailchimp.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp-20261119x6k.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network" target="_blank" rel="noopener">Zipline Official Newsroom ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md">Solaris Energy Infrastructure, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)</a></h3>
-                      <p class="signal-takeaway">Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its $1.25B 7.000% Senior Notes due 2032 offering.</p>
-                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (SEC EDGAR (Solaris Energy Infrastructure)) ↗</a></div>
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md">硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Zipline 之所以能在 2026 年获得 215 亿美元估值并拿到 Walmart（+300 站点）与 Uber Eats 的大额订单锚定，核心壁垒在于其通过 Rwanda 等医疗刚需市场提前跑通 1.5 亿英里零事故记录、并同步自研出“330 英尺高空悬停 + Delivery Zip 绳投 + 声学动态降噪 + Dropbox 异步装货”这一绕开美国低空噪音抵制与高人力装卸成本的全链路无人化运营工程体系…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network" target="_blank" rel="noopener" class="sig-act-ext">原件 (Zipline Official Newsroom) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_4303f9a5_fig1.webp" alt="硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统" width="1600" height="1035" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">02</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1604821/000162828026071145/ntra-20260930.htm" target="_blank" rel="noopener">SEC EDGAR (Natera) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.bytetree-ai.com/about-us" target="_blank" rel="noopener">柏川数据 (ByteTree.AI) 官网 ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md">Natera, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)</a></h3>
-                      <p class="signal-takeaway">Natera, Inc. Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&amp;A for the three and nine months ended September 30, 2026 (Q3 revenue $794.0M per search results).</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1604821/000162828026071145/ntra-20260930.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (SEC EDGAR (Natera)) ↗</a></div>
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%B8%80%E4%B8%AA%E5%81%9A%E6%A0%87%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E5%87%AD%E5%95%A5%E8%9E%8D%E4%BA%865000%E4%B8%87%EF%BC%9F.md">一个做标注的公司凭啥融了5000万？</a></h3>
+                      <p class="signal-takeaway">本工作台推断，柏川数据获得 5,000 万元 Pre-A 轮融资的核心支撑在于其智驾业务沉淀的现金流（2023 年营收已过 5,000 万元）、四项乙级测绘与全球 40 余国合规出海底座，以及在宿迁快速落地的低成本人力密集型数采交付能力（近 200 人团队、预计达产年营收超 2,200 万元）；随着星海图等头部买方自建 EDP 数据与训练工具链…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%B8%80%E4%B8%AA%E5%81%9A%E6%A0%87%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E5%87%AD%E5%95%A5%E8%9E%8D%E4%BA%865000%E4%B8%87%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.bytetree-ai.com/about-us" target="_blank" rel="noopener" class="sig-act-ext">原件 (柏川数据 (ByteTree.AI) 官网) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_0cc1ef60_fig1.webp" alt="一个做标注的公司凭啥融了5000万？" width="1600" height="664" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">03</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20261105.htm" target="_blank" rel="noopener">SEC EDGAR (Natera) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%208-K%20%28Item%202.02%20Q3%202026%20Results%20%26%20Investor%20Presentation%29.md">Natera, Inc. Form 8-K (Item 2.02 Q3 2026 Results &amp; Investor Presentation)</a></h3>
-                      <p class="signal-takeaway">Natera, Inc. Form 8-K filed 2026-11-05 under Item 2.02 furnishing its Q3 2026 earnings press release (Exhibit 99.1) and investor presentation (Exhibit 99.2).</p>
-                      <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%208-K%20%28Item%202.02%20Q3%202026%20Results%20%26%20Investor%20Presentation%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20261105.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (SEC EDGAR (Natera)) ↗</a></div>
-                    </div>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>8 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">宏观与金融</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm" target="_blank" rel="noopener">SEC EDGAR (Solaris Energy Infrastructure) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md">Solaris Energy Infrastructure, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)</a></h3>
+                  <p class="signal-takeaway">Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its $1.25B 7.000% Senior Notes due 2032 offering.</p>
+                  <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Solaris%20Energy%20Infrastructure%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (SEC EDGAR (Solaris Energy Infrastructure)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI医药</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1604821/000162828026071145/ntra-20260930.htm" target="_blank" rel="noopener">SEC EDGAR (Natera) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md">Natera, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)</a></h3>
+                  <p class="signal-takeaway">Natera, Inc. Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&amp;A for the three and nine months ended September 30, 2026 (Q3 revenue $794.0M per search results).</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1604821/000162828026071145/ntra-20260930.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (SEC EDGAR (Natera)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">AI医药</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20261105.htm" target="_blank" rel="noopener">SEC EDGAR (Natera) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%208-K%20%28Item%202.02%20Q3%202026%20Results%20%26%20Investor%20Presentation%29.md">Natera, Inc. Form 8-K (Item 2.02 Q3 2026 Results &amp; Investor Presentation)</a></h3>
+                  <p class="signal-takeaway">Natera, Inc. Form 8-K filed 2026-11-05 under Item 2.02 furnishing its Q3 2026 earnings press release (Exhibit 99.1) and investor presentation (Exhibit 99.2).</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%2C%20Inc.%20Form%208-K%20%28Item%202.02%20Q3%202026%20Results%20%26%20Investor%20Presentation%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20261105.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (SEC EDGAR (Natera)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="AI产业与商业">
                   <div class="signal-meta">
                     <span class="signal-idx">04</span>
@@ -409,47 +497,47 @@
                       <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotic%20Offline%20RL%20from%20Internet%20Videos%20via%20Value-Function%20Pre-Training.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2309.13041v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig1.png" alt="Robotic Offline RL from Internet Videos via Value-Function Pre-Training" width="1048" height="419" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="d:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig1.webp" alt="Robotic Offline RL from Internet Videos via Value-Function Pre-Training" width="1048" height="419" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="具身智能">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">06</span>
-                        <span class="signal-sec">具身智能</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/" target="_blank" rel="noopener">一手信源 ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md">Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video</a></h3>
-                      <p class="signal-takeaway">Manufacturing floors, warehouses and production lines rarely stay fixed — tasks change, layouts shift and new products arrive, and most robots can’t keep up without significant reprogramming. Skild AI’s new S1 robot foundation mod…</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">具身智能</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="AI训练与数据">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">07</span>
-                        <span class="signal-sec">AI训练与数据</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2403.03950v1" target="_blank" rel="noopener">一手信源 ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Stop%20Regressing_%20Training%20Value%20Functions%20via%20Classification%20for%20Scalable%20Deep%20RL.md">Stop Regressing: Training Value Functions via Classification for Scalable Deep RL</a></h3>
-                      <p class="signal-takeaway">Value functions are a central component of deep reinforcement learning (RL). These functions, parameterized by neural networks, are trained using a mean squared error regression objective to match bootstrapped target values. Howev…</p>
-                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Stop%20Regressing_%20Training%20Value%20Functions%20via%20Classification%20for%20Scalable%20Deep%20RL.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2403.03950v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/" target="_blank" rel="noopener">一手信源 ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md">Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video</a></h3>
+                  <p class="signal-takeaway">Manufacturing floors, warehouses and production lines rarely stay fixed — tasks change, layouts shift and new products arrive, and most robots can’t keep up without significant reprogramming. Skild AI’s new S1 robot foundation mod…</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Skild%20AI%20Taps%20NVIDIA%20Physical%20AI%20to%20Teach%20Robots%20New%20Tasks%20From%20a%20Single%20Video.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">AI训练与数据</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2403.03950v1" target="_blank" rel="noopener">一手信源 ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Stop%20Regressing_%20Training%20Value%20Functions%20via%20Classification%20for%20Scalable%20Deep%20RL.md">Stop Regressing: Training Value Functions via Classification for Scalable Deep RL</a></h3>
+                  <p class="signal-takeaway">Value functions are a central component of deep reinforcement learning (RL). These functions, parameterized by neural networks, are trained using a mean squared error regression objective to match bootstrapped target values. Howev…</p>
+                  <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Stop%20Regressing_%20Training%20Value%20Functions%20via%20Classification%20for%20Scalable%20Deep%20RL.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2403.03950v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (一手信源) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="AI训练与数据">
                   <div class="signal-meta">
                     <span class="signal-idx">08</span>
@@ -469,29 +557,47 @@
                     </div>
                   </div>
                 </article>
-                
+                </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">2 条</span>
+        <span class="sec-aside">5 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
             <tr>
+              <td class="col-sec">AI产业与商业</td>
+              <td class="col-src">Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)</td>
+              <td>本工作台推断，Intuit 在签约前一个季度已将 Mailchimp 拆分为独立分部并先期完成了 \$67 million 单季营业费用削减（推动分部利润率升至 65%），使 Mailchimp 在现金流维度具备即时承债能力</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI产业与商业</td>
+              <td class="col-src">Bending Spoons S.p.A. &amp; Intuit Inc. (SEC Form 6-K / 8-K / Q1 FY27 10-Q)</td>
+              <td>Bending Spoons 敢于以 \$3.68 billion（约 2.92 倍 FY27 指引营收）接盘的关键支撑在于…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">Zipline Official Newsroom</td>
+              <td>本工作台推断，Zipline 之所以能在 2026 年获得 215 亿美元估值并拿到 Walmart（+300 站点）与 Uber Eats 的大额订单锚定，核心壁垒在于其通过 Rwanda 等医疗刚需市场提前跑通 1.5 亿英里零事故记录、并同步自研出“…</td>
+            </tr>
+            
+            <tr>
               <td class="col-sec">宏观与金融</td>
               <td class="col-src">SEC EDGAR (Solaris Energy Infrastructure)</td>
-              <td>iling segment results and the closing of its $1.25B 7.000% Senior Notes due 2032</td>
+              <td>Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its $1.…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI医药</td>
               <td class="col-src">SEC EDGAR (Natera)</td>
-              <td>months ended September 30, 2026 (Q3 revenue $794.0M per search results).</td>
+              <td>Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&amp;A for the three and…</td>
             </tr>
             </tbody>
         </table>
@@ -605,7 +711,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:4": {"title": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)", "sector": "AI产业与商业", "source": "一手信源", "date": "2026-11-20", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_e55e7ded_matrix.svg", "isDark": false, "w": 960, "h": 471}]}, "d:5": {"title": "Robotic Offline RL from Internet Videos via Value-Function Pre-Training", "sector": "具身智能", "source": "一手信源", "date": "2026-11-20", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotic%20Offline%20RL%20from%20Internet%20Videos%20via%20Value-Function%20Pre-Training.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig1.png", "isDark": false, "w": 1048, "h": 419}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig2.png", "isDark": false, "w": 974, "h": 414}]}, "d:8": {"title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models", "sector": "AI训练与数据", "source": "一手信源", "date": "2026-11-20", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_28ec7988_fig1.png", "isDark": false, "w": 969, "h": 694}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:2": {"title": "硅谷无人机配送估值破215亿美元，十年磨出的壁垒是运营系统", "sector": "具身智能", "source": "Zipline Official Newsroom", "date": "2026-11-20", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%A1%85%E8%B0%B7%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%85%8D%E9%80%81%E4%BC%B0%E5%80%BC%E7%A0%B4215%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%8D%81%E5%B9%B4%E7%A3%A8%E5%87%BA%E7%9A%84%E5%A3%81%E5%9E%92%E6%98%AF%E8%BF%90%E8%90%A5%E7%B3%BB%E7%BB%9F.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_4303f9a5_fig1.webp", "isDark": false, "w": 1600, "h": 1035}]}, "u:3": {"title": "一个做标注的公司凭啥融了5000万？", "sector": "具身智能", "source": "柏川数据 (ByteTree.AI) 官网", "date": "2026-11-20", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%B8%80%E4%B8%AA%E5%81%9A%E6%A0%87%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E5%87%AD%E5%95%A5%E8%9E%8D%E4%BA%865000%E4%B8%87%EF%BC%9F.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_0cc1ef60_fig1.webp", "isDark": false, "w": 1600, "h": 664}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_0cc1ef60_fig2.webp", "isDark": true, "w": 640, "h": 400}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_0cc1ef60_fig3.webp", "isDark": true, "w": 600, "h": 343}]}, "d:4": {"title": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)", "sector": "AI产业与商业", "source": "一手信源", "date": "2026-11-20", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_e55e7ded_matrix.svg", "isDark": false, "w": 960, "h": 471}]}, "d:5": {"title": "Robotic Offline RL from Internet Videos via Value-Function Pre-Training", "sector": "具身智能", "source": "一手信源", "date": "2026-11-20", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotic%20Offline%20RL%20from%20Internet%20Videos%20via%20Value-Function%20Pre-Training.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig1.webp", "isDark": false, "w": 1048, "h": 419}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig2.webp", "isDark": false, "w": 974, "h": 414}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig3.webp", "isDark": false, "w": 974, "h": 326}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c3edece6_fig4.webp", "isDark": false, "w": 975, "h": 686}]}, "d:8": {"title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models", "sector": "AI训练与数据", "source": "一手信源", "date": "2026-11-20", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_28ec7988_fig1.png", "isDark": false, "w": 969, "h": 694}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -627,6 +733,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -640,6 +747,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

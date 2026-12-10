@@ -1314,12 +1314,14 @@ const archiveTbody = document.getElementById('archive-tbody');
 const archiveMoreBar = document.getElementById('archive-more-bar');
 const archiveExpandBtn = document.getElementById('archive-expand-btn');
 const archiveChartsGallery = document.getElementById('archive-charts-gallery');
+const archiveChartsOnlyBtn = document.getElementById('archive-charts-only-btn');
 const archiveEntitiesView = document.getElementById('archive-entities-view');
 const archiveWeekBar = document.getElementById('archive-week-bar');
 const archiveStatus = document.getElementById('archive-status');
 const archiveCollapse = document.getElementById('archive-collapse');
-const defaultArchiveCat = document.querySelector('#archive-pills .pill-btn.active')?.getAttribute('data-acat') || 'blogs';
+const defaultArchiveCat = document.querySelector('#archive-pills .pill-btn[data-acat].active')?.getAttribute('data-acat') || 'blogs';
 let activeArchiveCat = defaultArchiveCat;
+let archiveChartsOnly = false;
 let activeTopicFilter = '';
 let archiveShowAll = false;
 let activeEntityRole = 'all';
@@ -1328,6 +1330,19 @@ const weeklyRawEl = document.getElementById('weekly-updates-data');
 const WEEKLY_META = weeklyRawEl ? JSON.parse(weeklyRawEl.textContent) : { weeks: [] };
 const WEEKLY_LIST = WEEKLY_META.weeks || [];
 let activeWeekIdx = -1; // -1 = all weeks
+
+function syncArchivePillState() {
+  document.querySelectorAll('#archive-pills .pill-btn[data-acat]').forEach(b => {
+    const cat = b.getAttribute('data-acat');
+    const isAct = (cat === activeArchiveCat) && !(cat === 'blogs' && archiveChartsOnly);
+    b.classList.toggle('active', isAct);
+  });
+  if (archiveChartsOnlyBtn) {
+    const on = activeArchiveCat === 'blogs' && archiveChartsOnly;
+    archiveChartsOnlyBtn.classList.toggle('active', on);
+    archiveChartsOnlyBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+}
 
 function renderOntoChipsHtml(links) {
   if (!links || !links.length) return '';
@@ -1408,48 +1423,83 @@ function secEntityIdxItemHtml(e) {
   });
 }
 
-function ensureArchiveChartsGalleryRendered() {
-  if (!archiveChartsGallery || archiveChartsGallery.dataset.rendered === '1') return;
-  const illustrated = (DATA.allBlogs || []).filter(b => Array.isArray(b.charts) && b.charts.length > 0);
-  archiveChartsGallery.innerHTML = illustrated.map((b, idx) => {
-    const frames = b.charts || [];
-    const f0 = frames[0];
-    const key = `s:${idx}`;
-    const darkCls = f0 && f0.isDark ? ' is-dark' : '';
+let _chartKeyByFileCache = null;
+function getChartKeyByFile() {
+  if (_chartKeyByFileCache) return _chartKeyByFileCache;
+  _chartKeyByFileCache = {};
+  const rawEl = document.getElementById('sector-charts-data');
+  if (rawEl) {
+    try {
+      const parsed = JSON.parse(rawEl.textContent || '{}');
+      for (const [k, v] of Object.entries(parsed)) {
+        if (v && v.rawFile) _chartKeyByFileCache[v.rawFile] = k;
+      }
+    } catch (_e) {}
+  }
+  return _chartKeyByFileCache;
+}
+
+function renderUnifiedArchiveCard(item, chartKeys) {
+  if (item.kind === 'tearsheet') {
+    const ts = item.data;
+    return `<article class="dispatch-article is-text-only">` +
+      `<div class="dispatch-meta"><span>${escHtml(ts.badge || '专题报告')}</span><span>${escHtml(ts.date || '')}</span></div>` +
+      `<h3 class="dispatch-title"><a href="${escHtml(ts.href)}">${escHtml(ts.title)}</a></h3>` +
+      `<div class="dispatch-body"><p class="archive-excerpt-clamp">${escHtml(ts.summary || '')}</p></div>` +
+      `<div class="dispatch-foot"><a href="${escHtml(ts.href)}">阅读专题报告 ↗</a><span></span></div>` +
+      `</article>`;
+  }
+  const b = item.data;
+  const frames = Array.isArray(b.charts) ? b.charts : [];
+  const key = frames.length ? (chartKeys[b.rawFile] || '') : '';
+  const f0 = frames[0];
+  let plateHtml = '';
+  if (f0 && key) {
+    const darkCls = f0.isDark ? ' is-dark' : '';
     const multiCtrl = frames.length > 1
       ? `<div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div>`
       : '<span>1/1</span>';
-    const plateHtml = f0
-      ? `<div class="living-plate${darkCls}" data-living-key="${escHtml(key)}" data-cur="0">` +
-        `<div class="living-stage" data-lp-open title="点击放大阅图">` +
-        `<div class="living-frame" style="height:160px;"><img src="${escHtml(f0.src)}" alt="${escHtml(b.displayTitle || b.title || '')}" width="${Number(f0.w) || 1200}" height="${Number(f0.h) || 675}" loading="lazy"></div>` +
-        `</div>` +
-        `<div class="living-controls">${multiCtrl}<button type="button" class="living-zoom" data-lp-open>放大</button></div>` +
-        `</div>`
-      : '';
-    const dateLabel = b.validDate ? b.rawDate : (b.addedDate || b.date || '');
-    const chartDate = b.addedDate || (b.validDate ? b.rawDate : '');
-    const hay = `${b.displayTitle || b.title || ''} ${b.source || ''} ${b.primaryTopic || ''} ${b.cleanExcerpt || b.summary || ''}`;
-    return `<article class="dispatch-article" data-chart-hay="${escHtml(hay)}" data-chart-date="${escHtml(chartDate)}">` +
-      `<div class="dispatch-meta"><span>${escHtml(b.source || DATA.sector || '')}</span><span>${escHtml(dateLabel)}</span></div>` +
-      `<h3 class="dispatch-title"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.displayTitle || b.title || '')}</a></h3>` +
-      `<div class="dispatch-body">${plateHtml}<p>${escHtml(b.cleanExcerpt || b.summary || b.title || '')}</p></div>` +
-      `<div class="dispatch-foot"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">阅读导读</a>${b.originUrl ? `<a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a>` : '<span></span>'}</div>` +
-      `</article>`;
-  }).join('');
-  archiveChartsGallery.dataset.rendered = '1';
+    plateHtml = `<div class="living-plate${darkCls}" data-living-key="${escHtml(key)}" data-cur="0">` +
+      `<div class="living-stage" data-lp-open title="点击放大阅图">` +
+      `<div class="living-frame" style="height:160px;"><img src="${escHtml(f0.src)}" alt="${escHtml(b.displayTitle || b.title || '')}" width="${Number(f0.w) || 1200}" height="${Number(f0.h) || 675}" loading="lazy"></div>` +
+      `</div>` +
+      `<div class="living-controls">${multiCtrl}<button type="button" class="living-zoom" data-lp-open>放大</button></div>` +
+      `</div>`;
+  }
+  const dateLabel = b.validDate ? b.rawDate : (b.addedDate || b.date || '');
+  const topicBadge = b.primaryTopic ? `<span class="topic-sec-chip">${escHtml(b.primaryTopic)}</span>` : '';
+  const upTsList = findUpgradedTearsheetsForBlog(b);
+  const upgradeBadge = upTsList.length > 0
+    ? `<a class="archive-upgrade-chip" href="${escHtml(upTsList[0].href)}" target="_blank" rel="noopener" title="${escHtml(upTsList[0].entityName)} 已升格为 /w 深度研究">${escHtml(upTsList[0].entityName)} /w ↗</a>`
+    : '';
+  const textTag = plateHtml ? '' : '<span class="archive-text-tag">纯文</span>';
+  const chipsHtml = (topicBadge || upgradeBadge || textTag)
+    ? `<span class="archive-card-chips">${textTag}${topicBadge}${upgradeBadge}</span>`
+    : '';
+  const excerpt = b.cleanExcerpt || b.summary || b.title || '';
+  const cardCls = plateHtml ? 'dispatch-article has-plate' : 'dispatch-article is-text-only';
+  const bodyP = plateHtml
+    ? `<p>${escHtml(excerpt)}</p>`
+    : `<p class="archive-excerpt-clamp">${escHtml(excerpt)}</p>`;
+  return `<article class="${cardCls}">` +
+    `<div class="dispatch-meta"><span>${escHtml(b.source || DATA.sector || '')}</span><span>${escHtml(dateLabel)}</span></div>` +
+    `<h3 class="dispatch-title"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.displayTitle || b.title || '')}</a>${chipsHtml}</h3>` +
+    `<div class="dispatch-body">${plateHtml}${bodyP}</div>` +
+    `<div class="dispatch-foot"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">阅读导读</a>${b.originUrl ? `<a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a>` : '<span></span>'}</div>` +
+    `</article>`;
 }
 
 function renderArchive() {
-  if (!archiveTbody) return;
+  if (!archiveTbody && !archiveChartsGallery) return;
   const q = (archiveInput?.value || '').trim().toLowerCase();
   if (archiveClear) archiveClear.style.display = q ? 'inline-block' : 'none';
   const wk = (activeWeekIdx >= 0 && WEEKLY_LIST[activeWeekIdx]) ? WEEKLY_LIST[activeWeekIdx] : null;
   const inWeekRange = iso => !wk || (iso && iso >= wk.weekStart && iso <= wk.weekEnd);
   const topicBar = document.getElementById('archive-topic-pills');
   const isEntitiesView = activeArchiveCat === 'entities';
-  if (topicBar) topicBar.style.display = (activeArchiveCat === 'charts' || isEntitiesView) ? 'none' : '';
+  if (topicBar) topicBar.style.display = isEntitiesView ? 'none' : '';
   if (archiveWeekBar) archiveWeekBar.style.display = isEntitiesView ? 'none' : '';
+  syncArchivePillState();
 
   if (isEntitiesView && archiveEntitiesView) {
     if (archiveTable) archiveTable.style.display = 'none';
@@ -1534,26 +1584,79 @@ function renderArchive() {
   }
   if (archiveEntitiesView) archiveEntitiesView.style.display = 'none';
 
-  if (activeArchiveCat === 'charts' && archiveChartsGallery) {
-    ensureArchiveChartsGalleryRendered();
+  const effDateOf = b => (b.validDate ? b.rawDate : (b.addedDate || b.date || ''));
+  const sortedBlogs = [...(DATA.allBlogs || [])].sort((a, b) => {
+    const da = effDateOf(a);
+    const db = effDateOf(b);
+    if (da !== db) return db.localeCompare(da);
+    const ka = a.addedSortKey || a.addedDate || '';
+    const kb = b.addedSortKey || b.addedDate || '';
+    if (ka !== kb) return kb.localeCompare(ka);
+    return String(a.title || '').localeCompare(String(b.title || ''));
+  });
+
+  if (archiveChartsGallery) {
     if (archiveTable) archiveTable.style.display = 'none';
-    if (archiveMoreBar) archiveMoreBar.style.display = 'none';
-    archiveChartsGallery.style.display = 'grid';
-    let shownCharts = 0;
-    archiveChartsGallery.querySelectorAll('.dispatch-article').forEach(card => {
-      const hay = (card.getAttribute('data-chart-hay') || '').toLowerCase();
-      const dt = card.getAttribute('data-chart-date') || '';
-      const ok = (!q || hay.includes(q)) && (!wk || inWeekRange(dt));
-      card.style.display = ok ? '' : 'none';
-      if (ok) shownCharts++;
-    });
+    const matched = [];
+    if (!activeTopicFilter && !archiveChartsOnly) {
+      for (const ts of (DATA.sectorTearsheets || [])) {
+        if (!inWeekRange(ts.addedDate || ts.date)) continue;
+        const hay = `${ts.title || ''} ${ts.summary || ''} ${ts.badge || ''} ${ts.date || ''}`.toLowerCase();
+        if (!q || hay.includes(q)) {
+          matched.push({ kind: 'tearsheet', data: ts });
+        }
+      }
+    }
+    for (const b of sortedBlogs) {
+      if (!inWeekRange(b.addedDate || (b.validDate ? b.rawDate : ''))) continue;
+      if (activeTopicFilter && b.primaryTopic !== activeTopicFilter) continue;
+      const hasCharts = Array.isArray(b.charts) && b.charts.length > 0;
+      if (archiveChartsOnly && !hasCharts) continue;
+      const hay = `${b.title || ''} ${b.displayTitle || ''} ${b.source || ''} ${b.date || ''} ${b.primaryTopic || ''} ${b.summary || ''} ${b.cleanExcerpt || ''} ${b.body || ''}`.toLowerCase();
+      if (!q || hay.includes(q)) {
+        matched.push({ kind: 'blog', data: b });
+      }
+    }
+
+    const pageSize = 12;
+    const isDefaultFeed = !q && !activeTopicFilter && activeWeekIdx < 0;
+    const chartKeys = getChartKeyByFile();
+    let visible = matched;
+    if (isDefaultFeed && matched.length > pageSize && !archiveShowAll) {
+      visible = matched.slice(0, pageSize);
+      if (archiveMoreBar && archiveExpandBtn) {
+        archiveMoreBar.style.display = 'flex';
+        archiveExpandBtn.textContent = `展开全部 ${matched.length} 篇${archiveChartsOnly ? '附图表导读' : '导读'} ↓`;
+      }
+    } else if (isDefaultFeed && matched.length > pageSize && archiveShowAll) {
+      visible = matched.slice(0, 200);
+      if (archiveMoreBar && archiveExpandBtn) {
+        archiveMoreBar.style.display = 'flex';
+        archiveExpandBtn.textContent = `仅看最新 ${pageSize} 篇 ↑`;
+      }
+    } else {
+      visible = matched.slice(0, 200);
+      if (archiveMoreBar) archiveMoreBar.style.display = 'none';
+    }
+
+    archiveChartsGallery.style.display = visible.length ? 'grid' : 'block';
+    archiveChartsGallery.innerHTML = visible.length
+      ? visible.map(it => renderUnifiedArchiveCard(it, chartKeys)).join('')
+      : '<p class="muted" style="padding:12px 0;">没有匹配的导读或专题图表，可尝试清空筛选条件。</p>';
+
+    const totalIllustrated = sortedBlogs.filter(b => Array.isArray(b.charts) && b.charts.length > 0).length;
+    if (isDefaultFeed) {
+      archiveStatus.textContent = archiveChartsOnly
+        ? `${archiveShowAll ? '全部' : `最新 ${Math.min(pageSize, matched.length)} 篇`}附图表导读（共 ${matched.length} 篇）`
+        : `${archiveShowAll ? '全部' : `最新 ${Math.min(pageSize, matched.length)} 篇`}导读（共 ${matched.length} 篇，其中 ${totalIllustrated} 篇含附图）`;
+    } else {
+      archiveStatus.textContent = `${matched.length} 篇${archiveChartsOnly ? '附图表导读' : '记录'}${matched.length > 200 ? '（仅展示前 200 篇）' : ''}`;
+    }
     archiveResults.classList.add('open');
-    if (archiveCollapse) archiveCollapse.style.display = (q || activeArchiveCat !== defaultArchiveCat || activeWeekIdx >= 0) ? 'inline' : 'none';
-    archiveStatus.textContent = `${shownCharts} 篇附图表导读`;
+    if (archiveCollapse) archiveCollapse.style.display = (q || activeArchiveCat !== defaultArchiveCat || archiveChartsOnly || activeTopicFilter || activeWeekIdx >= 0) ? 'inline' : 'none';
     updateWeekBarUi();
     return;
   }
-  if (archiveChartsGallery) archiveChartsGallery.style.display = 'none';
   if (archiveTable) archiveTable.style.display = '';
 
   const rows = [];
@@ -1687,14 +1790,23 @@ archiveClear?.addEventListener('click', () => {
   if (archiveInput) { archiveInput.value = ''; archiveInput.focus(); }
   renderArchive();
 });
-document.querySelectorAll('#archive-pills .pill-btn').forEach(btn => {
+document.querySelectorAll('#archive-pills .pill-btn[data-acat]').forEach(btn => {
   btn.addEventListener('click', () => {
     activeArchiveCat = btn.getAttribute('data-acat');
+    if (activeArchiveCat === 'blogs') archiveChartsOnly = false;
     archiveShowAll = false;
-    document.querySelectorAll('#archive-pills .pill-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
     renderArchive();
   });
+});
+archiveChartsOnlyBtn?.addEventListener('click', () => {
+  if (activeArchiveCat !== 'blogs') {
+    activeArchiveCat = 'blogs';
+    archiveChartsOnly = true;
+  } else {
+    archiveChartsOnly = !archiveChartsOnly;
+  }
+  archiveShowAll = false;
+  renderArchive();
 });
 document.querySelectorAll('#archive-topic-pills .pill-btn').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -1702,9 +1814,8 @@ document.querySelectorAll('#archive-topic-pills .pill-btn').forEach(btn => {
     archiveShowAll = false;
     document.querySelectorAll('#archive-topic-pills .pill-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    if (activeTopicFilter && !['blogs', 'all'].includes(activeArchiveCat)) {
+    if (activeTopicFilter && activeArchiveCat !== 'blogs') {
       activeArchiveCat = 'blogs';
-      document.querySelectorAll('#archive-pills .pill-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-acat') === 'blogs'));
     }
     renderArchive();
   });
@@ -1735,14 +1846,12 @@ document.getElementById('archive-wk-next')?.addEventListener('click', () => {
 archiveCollapse?.addEventListener('click', () => {
   if (archiveInput) archiveInput.value = '';
   activeArchiveCat = defaultArchiveCat;
+  archiveChartsOnly = false;
   activeTopicFilter = '';
   activeWeekIdx = -1;
   archiveShowAll = false;
   activeEntityRole = 'all';
   activeEntitySort = 'weight';
-  document.querySelectorAll('#archive-pills .pill-btn').forEach(b => {
-    b.classList.toggle('active', b.getAttribute('data-acat') === defaultArchiveCat);
-  });
   document.querySelectorAll('#archive-topic-pills .pill-btn').forEach(b => {
     b.classList.toggle('active', (b.getAttribute('data-topic-filter') || '') === '');
   });
@@ -3489,11 +3598,10 @@ function handleHashDeepLink() {
     document.getElementById('sec-focus')?.scrollIntoView({ behavior: 'smooth' });
   } else if (h === '#entities' || h === '#blogs' || h === '#blogs-anchor' || h === '#charts' || h === '#sec-charts') {
     if (readerDialog && readerDialog.open) readerDialog.close();
-    activeArchiveCat = (h === '#charts' || h === '#sec-charts') ? 'charts' : (h === '#blogs-anchor' ? 'blogs' : h.slice(1));
+    const wantCharts = (h === '#charts' || h === '#sec-charts');
+    activeArchiveCat = (h === '#entities') ? 'entities' : 'blogs';
+    archiveChartsOnly = wantCharts;
     archiveShowAll = false;
-    document.querySelectorAll('#archive-pills .pill-btn').forEach(b => {
-      b.classList.toggle('active', b.getAttribute('data-acat') === activeArchiveCat);
-    });
     renderArchive();
     document.getElementById('sec-archive')?.scrollIntoView({ behavior: 'smooth' });
   }

@@ -2,7 +2,7 @@
   "date": "2026-11-17",
   "weekday": "周二",
   "generated_at": "2026-11-17T05:46:47+00:00",
-  "headline": "具身智能 · 分布式计算 · 宏观与金融 · AI训练与数据 · AI应用与开发工具（18 篇一手研究更新：BAIR、Jeff Pu 蒲得宇 (@sssjeffpu) / GF Securities (via Seeking Alpha)、Machenta · 技术工程复核、Imperial College London · Machenta、Intersect Power）",
+  "headline": "具身智能 · 宏观与金融 · AI产业与商业 · 分布式计算 · AI训练与数据 · AI应用与开发工具（5 篇主动收录 · 18 篇信源推荐：The Information · AI Deep Dive、The Humanoid Hub · Ted Xiao、Situational Awareness LP · SEC Form 13F-HR、Duquesne Family Office · SEC Form 13F-HR、Coatue Management · AI Engineer NYC 2026）",
   "counts": {
     "discovered_total": 20,
     "approved_updates": 18,
@@ -11,7 +11,9 @@
     "approved_sources": 84,
     "probation_sources": 46,
     "recommended_sources": 6,
-    "open_questions": 150
+    "open_questions": 150,
+    "direct_updates": 5,
+    "total_updates": 23
   },
   "top_signals": [
     {
@@ -25,7 +27,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "BAIR（Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等）提出基于单个可微世界模型的人形机器人全身动作跟踪框架 SuperMimic：通过对短时域想象轨迹进行时间反向传播（BPTT）获取解析梯度，仅在 1 张 GPU 上训练 3 小时即可超越需 128 张 GPU 训练 7 天的 SOTA 无模型 PPO 基线（GPU 小时算力消耗减少超 1,000 倍）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0067",
@@ -38,7 +41,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0068",
@@ -51,7 +55,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "复核 Machenta Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务时仅需人类提供 1 次真实示范，通过上下文学习直接输出闭环动作而无需微调或权重更新；在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）、螺丝刀递交 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
+      "triage_score": 0.95,
+      "origin_group": "radar"
     },
     {
       "id": "d0069",
@@ -64,7 +69,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "2026 年 10 月 27 日，由帝国理工学院机器人学习实验室主任 Edward Johns 教授（CEO）与博士研究员 Vitalis Vosylius（CTO）联合创立的 Machenta 走出隐身，宣布完成由 Creandum 与 Union Square Ventures 联合领投的 4,000 万美元（$40M）种子轮融资，刷新英国机器人初创公司种子轮融资历史纪录。公司驻伦敦 King's Cross，现有 11 人研发团队…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.93
+      "triage_score": 0.93,
+      "origin_group": "radar"
     },
     {
       "id": "d0056",
@@ -77,7 +83,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Heron Power Electronics 宣布与 Alphabet 旗下清洁能源开发商 Intersect 签署 1.5 GW 产能预订协议：Intersect 作为历时 18 个月共研的首个灯塔客户，锁定加州 Morgan Hill 的 Heron Factory One 工厂自 2028 年起交付 5 MW 模块化 Heron Link 固态中压转换平台（集成逆变与升压功能，DC-to-MV 效率 98.6%）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
+      "triage_score": 0.83,
+      "origin_group": "radar"
     },
     {
       "id": "d0070",
@@ -90,7 +97,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "Stanley Druckenmiller 旗下 Duquesne Family Office 于 2026-11-16 向 SEC 递交 Q3 2026 13F-HR（Accession: 0001536411-26-000011），期末披露美股组合总市值约 44.7 亿美元、共 65 个条目（较 Q2 的 52.1 亿美元、95 只标的明显缩表）…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
+      "triage_score": 0.83,
+      "origin_group": "radar"
     },
     {
       "id": "d0071",
@@ -103,7 +111,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "AI 专家数据与模型评测平台 Mercor 宣布完成 7.5 亿美元 D 轮融资，投后估值达到 200 亿美元，较 2025 年 10 月 C 轮 100 亿美元估值翻倍；参投方包括 NVIDIA、Salesforce、Benchmark、General Catalyst、Felicis、Zoom 及 Apollo 关联基金。公告披露其平台已覆盖超 500 万名各领域专业专家，数万名活跃专家平均时薪超过 95 美元…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.81,
+      "origin_group": "radar"
     },
     {
       "id": "d0072",
@@ -116,7 +125,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "NVIDIA 机器人总监 Jim Fan（@DrJimFan）于 2026 年 11 月 9–12 日 CoRL 2026 联合推出基于 Cosmos 架构的新一代世界动作模型（WAM）GR00T 2，采用单一扩散 Transformer 联合预测未来视觉帧与电机动作，支持超 20 步、5 分钟以上长程灵巧操作及 X-Adapt 跨本体迁移…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.81,
+      "origin_group": "radar"
     },
     {
       "id": "d0057",
@@ -129,7 +139,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "SEC Form 8-K (Accession 0001140361-26-042548, event date 2026-11-06) under Item 1.01 reporting subsidiary FTAI Aviation Investors LLC's closing of $1.0B 7.125% Senior Notes due 2034, guaranteed on a senior unsecured basis by FTAI …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     },
     {
       "id": "d0074",
@@ -142,7 +153,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "伯克利人工智能研究院（BAIR）于 2026 年 11 月 9 日发布 CoRL 2026（奥斯汀）研究总览：共入选 33 篇主会论文、10 项高光报告（3 篇 Oral 与 7 篇 Spotlight）及 4 篇 Late-Breaking Results 海报；包含 Negar Mehr 教授的 Early Career Keynote…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.69
+      "triage_score": 0.69,
+      "origin_group": "radar"
     },
     {
       "id": "d0058",
@@ -155,7 +167,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Isomorphic Labs总裁Max Jaderberg在Sarah Guo与Elad Gil主持的《No Priors》访谈中指出，传统新药研发周期约15年、成本约15亿美元且受困于后期临床毒性失败，而Isomorphic旨在用高精度in-silico预测模型替代经验试错。他透露公司60%–80%的ML研究员并无生物或化学专业背景，以跨疾病泛化（聚焦肿瘤、免疫与炎症）的工程视角推进AlphaFold体系演化…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.66
+      "triage_score": 0.66,
+      "origin_group": "radar"
     },
     {
       "id": "d0060",
@@ -168,7 +181,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Raghu Raghuram 与 Martin Casado、Jamie Sullivan 代表 a16z 领投机器人部署公司 Tutor Intelligence 7,500 万美元 B 轮融资（USV、Neo 跟投）。文章阐明其「先商用部署、后泛化基模」路径：将成熟工业机械臂直接部署至美国制造与物流现场（部署耗时低至 8 小时、签约迈向 1,000+ 台），按小时或抓取件数收费，并通过远程人工导师（tutors）持续回流真实物理操作数据反哺具身基模迭代",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.61
+      "triage_score": 0.61,
+      "origin_group": "radar"
     },
     {
       "id": "d0075",
@@ -181,7 +195,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "2026 年 7 月 9 日（正值微软及 id Software 裁员潮期间），John Carmack 在 X 公开喊话微软 Xbox 部门，重申仍愿出资 100 万美元（$1M）销售担保，支持独立模组团队 @TeamBeefVR 将 id Software 早期开源经典游戏的 VR 移植版本正式商业化上架 Quest 商店",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.58
+      "triage_score": 0.58,
+      "origin_group": "radar"
     },
     {
       "id": "d0061",
@@ -194,7 +209,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Essay and episode by Dwarkesh Patel revising his superintelligence timeline to ~2030 (with AI matching top human AI researchers around 2028), arguing verifiable automated feedback loops are accelerating AI R&D like automated math …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.57
+      "triage_score": 0.57,
+      "origin_group": "radar"
     },
     {
       "id": "d0062",
@@ -207,7 +223,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "SemiAnalysis发布真实经济价值域Agent能力基准测试GDPx（榜单托管于gdpx.semianalysis.com），横跨11个高价值行业域、共设206项复杂Agent任务，测评显示目前表现最强的前沿模型综合得分仍仅为12%，以量化工程数据揭示当前自主Agent在真实经济工作流中的能力上限与落地缺口",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.55
+      "triage_score": 0.55,
+      "origin_group": "radar"
     },
     {
       "id": "d0063",
@@ -220,7 +237,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Alex Heath newsletter analyzing the nascent AI agent market, tech M&A, and Nvidia's deal-making footprint, contrasting San Francisco and New York agent adoption sentiment against hard usage metrics (such as Uber's ~320M Halloween-…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.54
+      "triage_score": 0.54,
+      "origin_group": "radar"
     },
     {
       "id": "d0064",
@@ -233,7 +251,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "2026年10月研究论文。构建耦合芯片结温、冷却回路、辐射器与光伏阵列的闭合在轨质量模型，指出尽管将辐射器工作温度升至350–385 K可依Stefan-Boltzmann T^4定律缩小散热面积与质量，但半导体芯片漏电功耗随温度指数上升，会大幅抵消高温散热减重收益",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.53
+      "triage_score": 0.53,
+      "origin_group": "radar"
     },
     {
       "id": "d0065",
@@ -246,7 +265,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "卡内基梅隆大学（CMU）Deepak Pathak 与 Ruslan Salakhutdinov 团队提出 Pixel-UMI 全身移动操作学习管线：通过环境感知重定向（EAR）结合重建场景几何生成无碰撞全身与底盘目标，引入重定向误差感知掩码（REAM）缓解人机视角错配，并配合在线 DAgger 人类纠偏应对富接触交互，在铰接物体、柔性物体、受限空间伸展、全身避障与双臂协同 5 类全身移动操作任务上取得 87.0% 平均任务进度",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.5
+      "triage_score": 0.5,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [
@@ -281,121 +301,151 @@
   "quant_observations": [
     {
       "sector": "具身智能",
-      "source": "BAIR",
-      "metric_text": "过对短时域想象轨迹进行时间反向传播（BPTT）获取解析梯度，仅在 1 张 GPU 上训练 3 小时即可超越需 128 张 GPU 训练 7 天的 SOTA 无",
-      "url": "https://arxiv.org/abs/2610.28480"
+      "source": "The Information · AI Deep Dive",
+      "metric_text": "本工作台推断，NVIDIA 机器人业务通过 Deepu Talla（Edge AI 与商用平台）、研究线团队（LPR Lab 等）与底座工具链（Isaac/Cosmos/GR00T/Jetson）形成「算力+仿真卖水人」结构，其宣称 OpenAI…",
+      "url": "https://www.youtube.com/watch?v=rarKwkLN-Bg"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Situational Awareness LP · SEC Form 13F-HR",
+      "metric_text": "本工作台推断，Situational Awareness LP 在 2026 年 7 月因撤除 Q1 半导体看跌期权对冲并叠加超 10 倍融资杠杆遭遇 -67% 回撤与约 \\$16B 仓位折价强平后，Q3 将 66.3% 的美股 13F 名义敞口转为全额预…",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Duquesne Family Office · SEC Form 13F-HR",
+      "metric_text": "Duquesne Family Office 2026Q3 的实质策略是“美股期权名义杠杆去化（-\\$627M）+ AI 算力仓位从代工/设备/NAND 向 HAMR 近线硬盘双寡头（\\$442.64M）与黄金矿商（\\$129M）转移 + 借公开金库股…",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001536411"
     },
     {
       "sector": "具身智能",
       "source": "BAIR",
-      "metric_text": "模型 PPO 基线（GPU 小时算力消耗减少超 1,000 倍）…",
+      "metric_text": "BAIR（Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等）提出基于单个可微世界模型的人形机器人全身动作跟踪框架 SuperMimic：通过对短时域想象轨迹进行时间反向传播（BPTT）获取解析梯度，仅在 1 张…",
       "url": "https://arxiv.org/abs/2610.28480"
     },
     {
       "sector": "分布式计算",
       "source": "Jeff Pu 蒲得宇 (@sssjeffpu) / GF Securities (via Seeking Alpha)",
-      "metric_text": "英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk",
+      "metric_text": "广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188…",
       "url": "https://seekingalpha.com/news/4534731-nvidia-attempts-to-rebound-after-huangs-resignation-gf-joins-the-downgrade-parade"
     },
     {
       "sector": "具身智能",
       "source": "Machenta · 技术工程复核",
-      "metric_text": "Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务",
+      "metric_text": "复核 Machenta Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务时仅需人类提供 1 次真实示范，通过上下文学习直接输出闭环动作而无需微调或…",
       "url": "https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md"
     },
     {
       "sector": "具身智能",
       "source": "Machenta · 技术工程复核",
-      "metric_text": "在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）",
+      "metric_text": "在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）、螺丝刀递交 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩…",
       "url": "https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md"
     },
     {
       "sector": "具身智能",
       "source": "Imperial College London · Machenta",
-      "metric_text": "完成由 Creandum 与 Union Square Ventures 联合领投的 4,000 万美元（$40M）种子轮融资，刷新英国机器人初创公司种子轮融资历史",
+      "metric_text": "2026 年 10 月 27 日，由帝国理工学院机器人学习实验室主任 Edward Johns 教授（CEO）与博士研究员 Vitalis Vosylius（CTO）联合创立的 Machenta 走出隐身，宣布完成由 Creandum 与 Union…",
       "url": "https://www.imperial.ac.uk/news/263223/imperial-spinout-machenta-raises-40-million-make/"
     },
     {
       "sector": "分布式计算",
       "source": "Intersect Power",
-      "metric_text": "ctronics 宣布与 Alphabet 旗下清洁能源开发商 Intersect 签署 1.5 GW 产能预订协议：Intersect 作为历时 18 个月共研",
-      "url": "https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar"
-    },
-    {
-      "sector": "分布式计算",
-      "source": "Intersect Power",
-      "metric_text": "organ Hill 的 Heron Factory One 工厂自 2028 年起交付 5 MW 模块化 Heron Link 固态中压转换平台（集成逆变与",
+      "metric_text": "Heron Power Electronics 宣布与 Alphabet 旗下清洁能源开发商 Intersect 签署 1.5 GW 产能预订协议：Intersect 作为历时 18 个月共研的首个灯塔客户，锁定加州 Morgan Hill 的…",
       "url": "https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar"
     },
     {
       "sector": "宏观与金融",
       "source": "SEC EDGAR (Duquesne Family Office LLC)",
-      "metric_text": "ccession: 0001536411-26-000011），期末披露美股组合总市值约 44.7 亿美元、共 65 个条目（较 Q2 的 52.1 亿美元、95 只",
+      "metric_text": "Stanley Druckenmiller 旗下 Duquesne Family Office 于 2026-11-16 向 SEC 递交 Q3 2026 13F-HR（Accession: 0001536411-26-000011），期末披露美股组合总市…",
       "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011.txt"
     },
     {
       "sector": "AI训练与数据",
       "source": "Mercor",
-      "metric_text": "AI 专家数据与模型评测平台 Mercor 宣布完成 7.5 亿美元 D 轮融资，投后估值达到 200 亿美元，较 2025 年",
-      "url": "https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy"
-    },
-    {
-      "sector": "AI训练与数据",
-      "source": "Mercor",
-      "metric_text": "10 月 C 轮 100 亿美元估值翻倍",
+      "metric_text": "AI 专家数据与模型评测平台 Mercor 宣布完成 7.5 亿美元 D 轮融资，投后估值达到 200 亿美元，较 2025 年 10 月 C 轮 100 亿美元估值翻倍",
       "url": "https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy"
     },
     {
       "sector": "分布式计算",
       "source": "FTAI Aviation",
-      "metric_text": "ary FTAI Aviation Investors LLC's closing of $1.0B 7.125% Senior Notes due 2034,",
+      "metric_text": "SEC Form 8-K (Accession 0001140361-26-042548, event date 2026-11-06) under Item 1.01 reporting subsidiary FTAI Aviation…",
       "url": "https://www.sec.gov/Archives/edgar/data/1590364/000114036126042548/form8-k.htm"
     },
     {
       "sector": "AI训练与数据",
       "source": "No Priors",
-      "metric_text": "与Elad Gil主持的《No Priors》访谈中指出，传统新药研发周期约15年、成本约15亿美元且受困于后期临床毒性失败，而Isomorphic旨在用高精度",
+      "metric_text": "Isomorphic Labs总裁Max Jaderberg在Sarah Guo与Elad Gil主持的《No…",
       "url": "https://www.youtube.com/watch?v=IiKf3BgBezE"
     },
     {
       "sector": "AI训练与数据",
       "source": "No Priors",
-      "metric_text": "他透露公司60%–80%的ML研究员并无生物或化学专业背景，以跨疾病泛化（聚",
+      "metric_text": "他透露公司60%–80%的ML研究员并无生物或化学专业背景，以跨疾病泛化（聚焦肿瘤、免疫与炎症）的工程视角推进AlphaFold体系演化…",
       "url": "https://www.youtube.com/watch?v=IiKf3BgBezE"
     },
     {
       "sector": "具身智能",
       "source": "Raghu Raghuram",
-      "metric_text": "livan 代表 a16z 领投机器人部署公司 Tutor Intelligence 7,500 万美元 B 轮融资（USV、Neo 跟投）",
+      "metric_text": "Raghu Raghuram 与 Martin Casado、Jamie Sullivan 代表 a16z 领投机器人部署公司 Tutor Intelligence 7,500 万美元 B 轮融资（USV、Neo 跟投）",
       "url": "https://www.a16z.news/p/investing-in-tutor-intelligence"
     },
     {
       "sector": "具身智能",
       "source": "Raghu Raghuram",
-      "metric_text": "先商用部署、后泛化基模」路径：将成熟工业机械臂直接部署至美国制造与物流现场（部署耗时低至 8 小时、签约迈向 1,000+ 台），按小时或抓取件数收费，并通过",
+      "metric_text": "文章阐明其「先商用部署、后泛化基模」路径：将成熟工业机械臂直接部署至美国制造与物流现场（部署耗时低至 8 小时、签约迈向 1,000+ 台），按小时或抓取件数收费，并通过远程人工导师（tutors）持续回流真实物理操作数据反哺具身基模迭代",
       "url": "https://www.a16z.news/p/investing-in-tutor-intelligence"
     },
     {
       "sector": "AI应用与开发工具",
       "source": "John Carmack",
-      "metric_text": "员潮期间），John Carmack 在 X 公开喊话微软 Xbox 部门，重申仍愿出资 100 万美元（$1M）销售担保，支持独立模组团队 @TeamBeefVR",
+      "metric_text": "2026 年 7 月 9 日（正值微软及 id Software 裁员潮期间），John Carmack 在 X 公开喊话微软 Xbox 部门，重申仍愿出资 100 万美元（$1M）销售担保，支持独立模组团队 @TeamBeefVR 将 id…",
       "url": "https://x.com/ID_AA_Carmack/status/2075319665564234012"
     },
     {
       "sector": "AI应用与开发工具",
       "source": "SemiAnalysis",
-      "metric_text": "高价值行业域、共设206项复杂Agent任务，测评显示目前表现最强的前沿模型综合得分仍仅为12%，以量化工程数据揭示当前自主Agent在真实经济工作流中的能",
+      "metric_text": "SemiAnalysis发布真实经济价值域Agent能力基准测试GDPx（榜单托管于gdpx.semianalysis.com），横跨11个高价值行业域、共设206项复杂Agent任务，测评显示目前表现最强的前沿模型综合得分仍仅为12%，以量化工程数据揭示…",
       "url": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities"
     },
     {
       "sector": "具身智能",
       "source": "CMU (Liu, Tao, Pathak, Salakhutdinov)",
-      "metric_text": "互，在铰接物体、柔性物体、受限空间伸展、全身避障与双臂协同 5 类全身移动操作任务上取得 87.0% 平均任务进度",
+      "metric_text": "卡内基梅隆大学（CMU）Deepak Pathak 与 Ruslan Salakhutdinov 团队提出 Pixel-UMI 全身移动操作学习管线：通过环境感知重定向（EAR）结合重建场景几何生成无碰撞全身与底盘目标，引入重定向误差感知掩码（REAM）缓…",
       "url": "https://arxiv.org/abs/2611.03647"
     }
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:18ec3f1264",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "英伟达机器人负责人：Agent将加速机器人开发与部署 / 世界模型与动作模型终将融合 / 系统0—3需要端侧与云端协同",
+        "source": "The Information · AI Deep Dive",
+        "origin_url": "https://www.youtube.com/watch?v=rarKwkLN-Bg",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%9AAgent%E5%B0%86%E5%8A%A0%E9%80%9F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91%E4%B8%8E%E9%83%A8%E7%BD%B2%20_%20%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%8A%A8%E4%BD%9C%E6%A8%A1%E5%9E%8B%E7%BB%88%E5%B0%86%E8%9E%8D%E5%90%88%20_%20%E7%B3%BB%E7%BB%9F0%E2%80%943%E9%9C%80%E8%A6%81%E7%AB%AF%E4%BE%A7%E4%B8%8E%E4%BA%91%E7%AB%AF%E5%8D%8F%E5%90%8C.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，NVIDIA 机器人业务通过 Deepu Talla（Edge AI 与商用平台）、研究线团队（LPR Lab 等）与底座工具链（Isaac/Cosmos/GR00T/Jetson）形成「算力+仿真卖水人」结构，其宣称 OpenAI Astra 带来 100 倍资产与胶水代码提速的真实工程意义，在于用外部多模态代理填补工业长尾数字孪生建模的人力瓶颈，从而把机器人厂的验证周期拉进 Isaac/DGX 生态…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-17T15:06:55+08:00"
+      },
+      {
+        "id": "direct:7a3afa8d27",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "Close the Loop：Verification是AI加速物理世界的关键",
+        "source": "The Humanoid Hub · Ted Xiao",
+        "origin_url": "https://humanoidhubconference.com/",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，后 AGI 阶段物理世界 AI 的竞争壁垒集中在领域专属验证器（Verifier）与产线现场反馈回路的构建密度，单纯扩大模型参数或数字端推理能力难以绕开 Amdahl 定律设定的商业化上限；短期内，将工程团队嵌入高价值制造现场以沉淀私有工况数据与验收标准的路径（如 Project Prometheus 主张的车间嵌入式迭代），较依赖学术基准或纯离线合成训练的通用模型更具工程护城河…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-17T13:38:48+08:00"
+      },
       {
         "id": "d0066",
         "sector": "具身智能",
@@ -407,7 +457,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "BAIR（Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等）提出基于单个可微世界模型的人形机器人全身动作跟踪框架 SuperMimic：通过对短时域想象轨迹进行时间反向传播（BPTT）获取解析梯度，仅在 1 张 GPU 上训练 3 小时即可超越需 128 张 GPU 训练 7 天的 SOTA 无模型 PPO 基线（GPU 小时算力消耗减少超 1,000 倍）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       },
       {
         "id": "d0068",
@@ -420,7 +471,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "复核 Machenta Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务时仅需人类提供 1 次真实示范，通过上下文学习直接输出闭环动作而无需微调或权重更新；在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）、螺丝刀递交 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       },
       {
         "id": "d0069",
@@ -433,7 +485,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "2026 年 10 月 27 日，由帝国理工学院机器人学习实验室主任 Edward Johns 教授（CEO）与博士研究员 Vitalis Vosylius（CTO）联合创立的 Machenta 走出隐身，宣布完成由 Creandum 与 Union Square Ventures 联合领投的 4,000 万美元（$40M）种子轮融资，刷新英国机器人初创公司种子轮融资历史纪录。公司驻伦敦 King's Cross，现有 11 人研发团队…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.93
+        "triage_score": 0.93,
+        "origin_group": "radar"
       },
       {
         "id": "d0072",
@@ -446,7 +499,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "NVIDIA 机器人总监 Jim Fan（@DrJimFan）于 2026 年 11 月 9–12 日 CoRL 2026 联合推出基于 Cosmos 架构的新一代世界动作模型（WAM）GR00T 2，采用单一扩散 Transformer 联合预测未来视觉帧与电机动作，支持超 20 步、5 分钟以上长程灵巧操作及 X-Adapt 跨本体迁移…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
+        "triage_score": 0.81,
+        "origin_group": "radar"
       },
       {
         "id": "d0074",
@@ -459,7 +513,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "伯克利人工智能研究院（BAIR）于 2026 年 11 月 9 日发布 CoRL 2026（奥斯汀）研究总览：共入选 33 篇主会论文、10 项高光报告（3 篇 Oral 与 7 篇 Spotlight）及 4 篇 Late-Breaking Results 海报；包含 Negar Mehr 教授的 Early Career Keynote…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.69
+        "triage_score": 0.69,
+        "origin_group": "radar"
       },
       {
         "id": "d0060",
@@ -472,7 +527,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Raghu Raghuram 与 Martin Casado、Jamie Sullivan 代表 a16z 领投机器人部署公司 Tutor Intelligence 7,500 万美元 B 轮融资（USV、Neo 跟投）。文章阐明其「先商用部署、后泛化基模」路径：将成熟工业机械臂直接部署至美国制造与物流现场（部署耗时低至 8 小时、签约迈向 1,000+ 台），按小时或抓取件数收费，并通过远程人工导师（tutors）持续回流真实物理操作数据反哺具身基模迭代",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.61
+        "triage_score": 0.61,
+        "origin_group": "radar"
       },
       {
         "id": "d0065",
@@ -485,7 +541,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "卡内基梅隆大学（CMU）Deepak Pathak 与 Ruslan Salakhutdinov 团队提出 Pixel-UMI 全身移动操作学习管线：通过环境感知重定向（EAR）结合重建场景几何生成无碰撞全身与底盘目标，引入重定向误差感知掩码（REAM）缓解人机视角错配，并配合在线 DAgger 人类纠偏应对富接触交互，在铰接物体、柔性物体、受限空间伸展、全身避障与双臂协同 5 类全身移动操作任务上取得 87.0% 平均任务进度",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.5
+        "triage_score": 0.5,
+        "origin_group": "radar"
       }
     ],
     "AI应用与开发工具": [
@@ -500,7 +557,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "2026 年 7 月 9 日（正值微软及 id Software 裁员潮期间），John Carmack 在 X 公开喊话微软 Xbox 部门，重申仍愿出资 100 万美元（$1M）销售担保，支持独立模组团队 @TeamBeefVR 将 id Software 早期开源经典游戏的 VR 移植版本正式商业化上架 Quest 商店",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.58
+        "triage_score": 0.58,
+        "origin_group": "radar"
       },
       {
         "id": "d0062",
@@ -513,7 +571,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "SemiAnalysis发布真实经济价值域Agent能力基准测试GDPx（榜单托管于gdpx.semianalysis.com），横跨11个高价值行业域、共设206项复杂Agent任务，测评显示目前表现最强的前沿模型综合得分仍仅为12%，以量化工程数据揭示当前自主Agent在真实经济工作流中的能力上限与落地缺口",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.55
+        "triage_score": 0.55,
+        "origin_group": "radar"
       },
       {
         "id": "d0063",
@@ -526,7 +585,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Alex Heath newsletter analyzing the nascent AI agent market, tech M&A, and Nvidia's deal-making footprint, contrasting San Francisco and New York agent adoption sentiment against hard usage metrics (such as Uber's ~320M Halloween-…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.54
+        "triage_score": 0.54,
+        "origin_group": "radar"
       }
     ],
     "分布式计算": [
@@ -541,7 +601,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.95,
+        "origin_group": "radar"
       },
       {
         "id": "d0056",
@@ -554,7 +615,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Heron Power Electronics 宣布与 Alphabet 旗下清洁能源开发商 Intersect 签署 1.5 GW 产能预订协议：Intersect 作为历时 18 个月共研的首个灯塔客户，锁定加州 Morgan Hill 的 Heron Factory One 工厂自 2028 年起交付 5 MW 模块化 Heron Link 固态中压转换平台（集成逆变与升压功能，DC-to-MV 效率 98.6%）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
+        "triage_score": 0.83,
+        "origin_group": "radar"
       },
       {
         "id": "d0057",
@@ -567,7 +629,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "SEC Form 8-K (Accession 0001140361-26-042548, event date 2026-11-06) under Item 1.01 reporting subsidiary FTAI Aviation Investors LLC's closing of $1.0B 7.125% Senior Notes due 2034, guaranteed on a senior unsecured basis by FTAI …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       },
       {
         "id": "d0064",
@@ -580,7 +643,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "2026年10月研究论文。构建耦合芯片结温、冷却回路、辐射器与光伏阵列的闭合在轨质量模型，指出尽管将辐射器工作温度升至350–385 K可依Stefan-Boltzmann T^4定律缩小散热面积与质量，但半导体芯片漏电功耗随温度指数上升，会大幅抵消高温散热减重收益",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.53
+        "triage_score": 0.53,
+        "origin_group": "radar"
       }
     ],
     "AI训练与数据": [
@@ -595,7 +659,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "AI 专家数据与模型评测平台 Mercor 宣布完成 7.5 亿美元 D 轮融资，投后估值达到 200 亿美元，较 2025 年 10 月 C 轮 100 亿美元估值翻倍；参投方包括 NVIDIA、Salesforce、Benchmark、General Catalyst、Felicis、Zoom 及 Apollo 关联基金。公告披露其平台已覆盖超 500 万名各领域专业专家，数万名活跃专家平均时薪超过 95 美元…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
+        "triage_score": 0.81,
+        "origin_group": "radar"
       },
       {
         "id": "d0058",
@@ -608,7 +673,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Isomorphic Labs总裁Max Jaderberg在Sarah Guo与Elad Gil主持的《No Priors》访谈中指出，传统新药研发周期约15年、成本约15亿美元且受困于后期临床毒性失败，而Isomorphic旨在用高精度in-silico预测模型替代经验试错。他透露公司60%–80%的ML研究员并无生物或化学专业背景，以跨疾病泛化（聚焦肿瘤、免疫与炎症）的工程视角推进AlphaFold体系演化…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.66
+        "triage_score": 0.66,
+        "origin_group": "radar"
       },
       {
         "id": "d0061",
@@ -621,10 +687,58 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Essay and episode by Dwarkesh Patel revising his superintelligence timeline to ~2030 (with AI matching top human AI researchers around 2028), arguing verifiable automated feedback loops are accelerating AI R&D like automated math …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.57
+        "triage_score": 0.57,
+        "origin_group": "radar"
+      }
+    ],
+    "AI产业与商业": [
+      {
+        "id": "direct:ee6d45945d",
+        "origin_group": "direct",
+        "sector": "AI产业与商业",
+        "title": "Coatue：用 AI 做投资，把一个对冲基金写成一个函数",
+        "source": "Coatue Management · AI Engineer NYC 2026",
+        "origin_url": "https://www.youtube.com/watch?v=AYFcmnQrZCg",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "本工作台推断，Coatue 这套工程体系真正拉开与常规 AI 投研差距的护城河，在于 10 余年沉淀且可被 check 节点实时检索的 c_internal 历史交易与放弃交易档案库，配合将组合仓位映射显式留给人类（拒绝全盘 LLM 接管）以及按 North Star 指标做子模块爬坡的工程克制；但鉴于 14 分钟公开演讲未披露实盘 PnL 归因、夏普比提升与实际模型及数据源配比，外部尚无法从公开资料验证该架构对二级市场超额收益的真实边际贡献…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-17T09:41:43+08:00"
       }
     ],
     "宏观与金融": [
+      {
+        "id": "direct:dea83f08ba",
+        "origin_group": "direct",
+        "sector": "宏观与金融",
+        "title": "被杠杆干趴后，「AI股神」换了个赌法",
+        "source": "Situational Awareness LP · SEC Form 13F-HR",
+        "origin_url": "https://www.sec.gov/edgar/browse/?CIK=0002045724",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "本工作台推断，Situational Awareness LP 在 2026 年 7 月因撤除 Q1 半导体看跌期权对冲并叠加超 10 倍融资杠杆遭遇 -67% 回撤与约 \\$16B 仓位折价强平后，Q3 将 66.3% 的美股 13F 名义敞口转为全额预付看涨期权，成功切断了主经纪商追加保证金的二次强平链条，但在 2026 年 Q4 秋季 AI 基建股 27%–60% 的深度回调中…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-17T11:12:37+08:00"
+      },
+      {
+        "id": "direct:05a528b2d2",
+        "origin_group": "direct",
+        "sector": "宏观与金融",
+        "title": "Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)",
+        "source": "Duquesne Family Office · SEC Form 13F-HR",
+        "origin_url": "https://www.sec.gov/edgar/browse/?CIK=0001536411",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "Duquesne Family Office 2026Q3 的实质策略是“美股期权名义杠杆去化（-\\$627M）+ AI 算力仓位从代工/设备/NAND 向 HAMR 近线硬盘双寡头（\\$442.64M）与黄金矿商（\\$129M）转移 + 借公开金库股 PURR（\\$36.092M）与 Q4 私募 Trade[XYZ] × ICE 双轨布局 Hyperliquid 生态”",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-17T10:12:45+08:00"
+      },
       {
         "id": "d0070",
         "sector": "宏观与金融",
@@ -636,7 +750,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "Stanley Druckenmiller 旗下 Duquesne Family Office 于 2026-11-16 向 SEC 递交 Q3 2026 13F-HR（Accession: 0001536411-26-000011），期末披露美股组合总市值约 44.7 亿美元、共 65 个条目（较 Q2 的 52.1 亿美元、95 只标的明显缩表）…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
+        "triage_score": 0.83,
+        "origin_group": "radar"
       }
     ]
   },
@@ -1071,5 +1186,82 @@
         "hits_30d": 7
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:18ec3f1264",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "英伟达机器人负责人：Agent将加速机器人开发与部署 / 世界模型与动作模型终将融合 / 系统0—3需要端侧与云端协同",
+      "source": "The Information · AI Deep Dive",
+      "origin_url": "https://www.youtube.com/watch?v=rarKwkLN-Bg",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%9AAgent%E5%B0%86%E5%8A%A0%E9%80%9F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91%E4%B8%8E%E9%83%A8%E7%BD%B2%20_%20%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%8A%A8%E4%BD%9C%E6%A8%A1%E5%9E%8B%E7%BB%88%E5%B0%86%E8%9E%8D%E5%90%88%20_%20%E7%B3%BB%E7%BB%9F0%E2%80%943%E9%9C%80%E8%A6%81%E7%AB%AF%E4%BE%A7%E4%B8%8E%E4%BA%91%E7%AB%AF%E5%8D%8F%E5%90%8C.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，NVIDIA 机器人业务通过 Deepu Talla（Edge AI 与商用平台）、研究线团队（LPR Lab 等）与底座工具链（Isaac/Cosmos/GR00T/Jetson）形成「算力+仿真卖水人」结构，其宣称 OpenAI Astra 带来 100 倍资产与胶水代码提速的真实工程意义，在于用外部多模态代理填补工业长尾数字孪生建模的人力瓶颈，从而把机器人厂的验证周期拉进 Isaac/DGX 生态…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-17T15:06:55+08:00"
+    },
+    {
+      "id": "direct:7a3afa8d27",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "Close the Loop：Verification是AI加速物理世界的关键",
+      "source": "The Humanoid Hub · Ted Xiao",
+      "origin_url": "https://humanoidhubconference.com/",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Close%20the%20Loop%EF%BC%9AVerification%E6%98%AFAI%E5%8A%A0%E9%80%9F%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%85%B3%E9%94%AE.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，后 AGI 阶段物理世界 AI 的竞争壁垒集中在领域专属验证器（Verifier）与产线现场反馈回路的构建密度，单纯扩大模型参数或数字端推理能力难以绕开 Amdahl 定律设定的商业化上限；短期内，将工程团队嵌入高价值制造现场以沉淀私有工况数据与验收标准的路径（如 Project Prometheus 主张的车间嵌入式迭代），较依赖学术基准或纯离线合成训练的通用模型更具工程护城河…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-17T13:38:48+08:00"
+    },
+    {
+      "id": "direct:dea83f08ba",
+      "origin_group": "direct",
+      "sector": "宏观与金融",
+      "title": "被杠杆干趴后，「AI股神」换了个赌法",
+      "source": "Situational Awareness LP · SEC Form 13F-HR",
+      "origin_url": "https://www.sec.gov/edgar/browse/?CIK=0002045724",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E8%A2%AB%E6%9D%A0%E6%9D%86%E5%B9%B2%E8%B6%B4%E5%90%8E%EF%BC%8C%E3%80%8CAI%E8%82%A1%E7%A5%9E%E3%80%8D%E6%8D%A2%E4%BA%86%E4%B8%AA%E8%B5%8C%E6%B3%95.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "本工作台推断，Situational Awareness LP 在 2026 年 7 月因撤除 Q1 半导体看跌期权对冲并叠加超 10 倍融资杠杆遭遇 -67% 回撤与约 \\$16B 仓位折价强平后，Q3 将 66.3% 的美股 13F 名义敞口转为全额预付看涨期权，成功切断了主经纪商追加保证金的二次强平链条，但在 2026 年 Q4 秋季 AI 基建股 27%–60% 的深度回调中…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-17T11:12:37+08:00"
+    },
+    {
+      "id": "direct:05a528b2d2",
+      "origin_group": "direct",
+      "sector": "宏观与金融",
+      "title": "Druckenmiller Dumps Chips, Triples Hard Drives, Adds Gold (Duquesne Q3 2026 13F & Hyperliquid 复核)",
+      "source": "Duquesne Family Office · SEC Form 13F-HR",
+      "origin_url": "https://www.sec.gov/edgar/browse/?CIK=0001536411",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Druckenmiller%20Dumps%20Chips%2C%20Triples%20Hard%20Drives%2C%20Adds%20Gold%20%28Duquesne%20Q3%202026%2013F%20%26%20Hyperliquid%20%E5%A4%8D%E6%A0%B8%29.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "Duquesne Family Office 2026Q3 的实质策略是“美股期权名义杠杆去化（-\\$627M）+ AI 算力仓位从代工/设备/NAND 向 HAMR 近线硬盘双寡头（\\$442.64M）与黄金矿商（\\$129M）转移 + 借公开金库股 PURR（\\$36.092M）与 Q4 私募 Trade[XYZ] × ICE 双轨布局 Hyperliquid 生态”",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-17T10:12:45+08:00"
+    },
+    {
+      "id": "direct:ee6d45945d",
+      "origin_group": "direct",
+      "sector": "AI产业与商业",
+      "title": "Coatue：用 AI 做投资，把一个对冲基金写成一个函数",
+      "source": "Coatue Management · AI Engineer NYC 2026",
+      "origin_url": "https://www.youtube.com/watch?v=AYFcmnQrZCg",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "本工作台推断，Coatue 这套工程体系真正拉开与常规 AI 投研差距的护城河，在于 10 余年沉淀且可被 check 节点实时检索的 c_internal 历史交易与放弃交易档案库，配合将组合仓位映射显式留给人类（拒绝全盘 LLM 接管）以及按 North Star 指标做子模块爬坡的工程克制；但鉴于 14 分钟公开演讲未披露实盘 PnL 归因、夏普比提升与实际模型及数据源配比，外部尚无法从公开资料验证该架构对二级市场超额收益的真实边际贡献…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-17T09:41:43+08:00"
+    }
+  ]
 }

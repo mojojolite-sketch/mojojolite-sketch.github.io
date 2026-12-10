@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-28：AI产业与商业 · 宏观与金融 · 具身智能 · AI训练与数据 · 视频与传感器分析 · Longevity · 分布式计算（10 篇一手研究更新：Xometry, Inc. (SEC Form 8-K Ex. 99.1)、Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q、Tutor Intelligence、Mercor (OpenWorldEngineer / OWE-Bench)、Ouster, Inc.）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-28：具身智能 · AI产业与商业 · AI应用与开发工具 · Longevity · 分布式计算 · 宏观与金融 · AI训练与数据 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Cody Poh (@0xhopydoc · Pantera Capital)、Situational Awareness LP · Letter 5 Q3 2026、NVIDIA LPR Lab (arXiv:2611.09891)、Import AI #482 (Jack Clark · Anthropic Co-Founder)、BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)）" />
   <meta property="og:title" content="研究日报 · 2026-11-28 | ResearchWorkbench" />
-  <meta property="og:description" content="AI产业与商业 · 宏观与金融 · 具身智能 · AI训练与数据 · 视频与传感器分析 · Longevity · 分布式计算（10 篇一手研究更新：Xometry, Inc. (SEC Form 8-K Ex. 99.1)、Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q、Tutor Intelligence、Mercor (OpenWorldEngineer / OWE-Bench)、Ouster, Inc.）" />
+  <meta property="og:description" content="具身智能 · AI产业与商业 · AI应用与开发工具 · Longevity · 分布式计算 · 宏观与金融 · AI训练与数据 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Cody Poh (@0xhopydoc · Pantera Capital)、Situational Awareness LP · Letter 5 Q3 2026、NVIDIA LPR Lab (arXiv:2611.09891)、Import AI #482 (Jack Clark · Anthropic Co-Founder)、BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)）" />
   <title>研究日报 · 2026-11-28 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">AI产业与商业 · 宏观与金融 · 具身智能 · AI训练与数据 · 视频与传感器分析 · Longevity · 分布式计算（10 篇一手研究更新：Xometry, Inc. (SEC Form 8-K Ex. 99.1)、Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q、Tutor Intelligence、Mercor (OpenWorldEngineer / OWE-Bench)、Ouster, Inc.）</span>
-        <span class="folio-stats">10 篇 · 7 赛道 · 6 候选</span>
+        <span class="folio-epigraph">具身智能 · AI产业与商业 · AI应用与开发工具 · Longevity · 分布式计算 · 宏观与金融 · AI训练与数据 · 视频与传感器分析（8 篇主动收录 · 10 篇信源推荐：Cody Poh (@0xhopydoc · Pantera Capital)、Situational Awareness LP · Letter 5 Q3 2026、NVIDIA LPR Lab (arXiv:2611.09891)、Import AI #482 (Jack Clark · Anthropic Co-Founder)、BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)）</span>
+        <span class="folio-stats">18 篇（主动 8 · 推荐 10） · 8 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (10)</a>
+          <a href="#signals">当日更新 (18)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,47 +345,199 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">10 篇</span>
+        <span class="sec-aside">18 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (10)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (2)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button><button type="button" class="sig-pill" data-sec-filter="视频与传感器分析" aria-pressed="false">视频与传感器分析 (1)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (18)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (5)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (4)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (2)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (2)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (2)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button><button type="button" class="sig-pill" data-sec-filter="视频与传感器分析" aria-pressed="false">视频与传感器分析 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm" target="_blank" rel="noopener">Xometry, Inc. (SEC Form 8-K Ex. 99.1) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>8 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://x.com/0xhopydoc/status/2126359696009241078" target="_blank" rel="noopener">Cody Poh (@0xhopydoc · Pantera Capital) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md">@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长成什么样，觉得挺有意思。</a></h3>
+                  <p class="signal-takeaway">Cody Poh 对具身数采「供给端良率/嵌入式壁垒促成寡头收敛」的判断准确且已被 Maxinsights 与 Eidon AI 分化所证实，但其以「部署期数据上游化」推导第三方数采具备长期独立高估值持久度则过于乐观——商用部署产生的长尾失败恢复数据天然优先流向机器人本体的自有车队飞轮与全栈实验室自建管线，独立第三方寡头的真实长期溢价仅收敛于新型传感硬件共研、非住宅 B2B 现场准入网络及中立真机评测三处稀缺控制点</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%400xhopydoc%20%28Cody%20Poh%29%EF%BC%9A%E6%9C%80%E8%BF%91%E8%8A%B1%E4%BA%86%E5%BE%88%E5%A4%9A%E6%97%B6%E9%97%B4%E6%80%9D%E8%80%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E8%BF%99%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%BC%9A%E9%95%BF%E6%88%90%E4%BB%80%E4%B9%88%E6%A0%B7%EF%BC%8C%E8%A7%89%E5%BE%97%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E3%80%82.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/0xhopydoc/status/2126359696009241078" target="_blank" rel="noopener" class="sig-act-ext">原件 (Cody Poh (@0xhopydoc · Pantera Capital)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="AI产业与商业">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://situational-awareness.ai/" target="_blank" rel="noopener">Situational Awareness LP · Letter 5 Q3 2026 ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md">Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2026 Financial Results</a></h3>
-                      <p class="signal-takeaway">Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million quarterly revenue (+40% YoY), alongside next-gen Workcenter and TradeCentric eProcurement updates.</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Xometry, Inc. (SEC Form 8-K Ex. 99.1)) ↗</a></div>
+                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md">Leopold三季度投资者信</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Situational Awareness LP 的投资框架已从早期“算力外推”演进为“短现金回本期优先于长久期护城河”的极端久期压缩策略——在 2027 年 AI 进展速率究竟是按实验室内部推断实现 2x–3x 加速还是按公开市场隐含定价放缓至 0.3x–0.6x 揭晓前，该基金通过剥离主经纪商融资杠杆与空头敞口、并将公募博弈全面切换为全额预付看涨期权，有效消除了类似 2026 年 7 月被强平清盘的生存风险…</p>
+                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://situational-awareness.ai/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Situational Awareness LP · Letter 5 Q3 2026) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_88120356_fig1.webp" alt="Leopold三季度投资者信" width="1140" height="946" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="宏观与金融">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">02</span>
-                        <span class="signal-sec">宏观与金融</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm" target="_blank" rel="noopener">Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2611.09891" target="_blank" rel="noopener">NVIDIA LPR Lab (arXiv:2611.09891) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md">Xometry S-3 &amp; Form 8-K: $225M Public Offering of Class A Common Stock</a></h3>
-                      <p class="signal-takeaway">Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2,647,059 Class A common shares at $85.00/share (~$225M) led by J.P. Morgan and Goldman Sachs.</p>
-                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q) ↗</a></div>
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md">英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus</a></h3>
+                      <p class="signal-takeaway">本工作台推断，CPU-ARC 的工程本质是把传统「针对单条提示词的 KV 缓存」升级为「针对同构业务流程的 LLM 离线编译为代码（Trace-to-Code Compiler）」，其真正适用边界落在高频重复、强结构化、具备明确验证真值且调用次数远超 13–90 次回本阈值的企业 Agent 端点（如固定工单提取、合规核对、量化计算流水线），对于开放式创造或每轮工具环境剧烈变化的长程任务尚不适用…</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2611.09891" target="_blank" rel="noopener" class="sig-act-ext">原件 (NVIDIA LPR Lab (arXiv:2611.09891)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_be551686_bar.svg" alt="英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus" width="960" height="634" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/" target="_blank" rel="noopener">Import AI #482 (Jack Clark · Anthropic Co-Founder) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md">刚刚，Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Jack Clark 在 Import AI 482 中将四则工程情报与《Machine Hermeneutics》寓言并置，揭示出 2026 年末 AI 产业的瓶颈正在从「算力与生成能力」转向「验证与理解带宽」——SciResearch-Eval 证明前沿模型一旦面对损坏的物理仪器或失真模拟器，除 GPT-6 Astra 与 Claude Fable 5.2 外的绝大多数模型都会输出高置信度错数…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Import AI #482 (Jack Clark · Anthropic Co-Founder)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="Longevity">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">Longevity</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://mp.weixin.qq.com/s/C8c1gSPW3_5hfakCXryCDA" target="_blank" rel="noopener">BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../Longevity/index.html#blog=40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md">40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇</a></h3>
+                  <p class="signal-takeaway">本工作台推断，用「膳食纤维 + 睡眠」打底、将补剂压缩至特定临床缺口的层级框架本身符合循证优先级，但将其冠以「40 岁后真正抗衰」则存在明显跨人群与跨终点外推——一手文献中唯一获中等及以上确定性且面向一般人群的干预只有每日 25–29 g 膳食纤维（Lancet 2019）与保证 &gt;7 小时客观睡眠（Sleep 2015）…</p>
+                  <div class="signal-actions"><a href="../Longevity/index.html#blog=40%E5%B2%81%E5%90%8E%E5%88%B0%E5%BA%95%E5%93%AA%E4%BA%9B%E8%A1%A5%E5%89%82%E8%83%BD%E7%9C%9F%E6%AD%A3%E6%8A%97%E8%A1%B0%20%E2%80%94%E2%80%94%20%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E5%85%8D%E7%96%AB%E4%B8%8E%E4%BB%A3%E8%B0%A2%E7%AF%87.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/C8c1gSPW3_5hfakCXryCDA" target="_blank" rel="noopener" class="sig-act-ext">原件 (BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="分布式计算">
+                  <div class="signal-meta">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">分布式计算</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.wntenergy.ca/" target="_blank" rel="noopener">WNT Energy Inc. (Tony Hwong) · 加村Energy这些事 ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md">源荷协同：重构 AIDC 冗余体系，降低建设成本</a></h3>
+                      <p class="signal-takeaway">本工作台推断，在 AI 机房造价飙升至 US\$14.00–16.00/W 且北美 2029–2030 年面临约 25 GW 表后供电需求、电网又受极寒与并网排队双重挤压的背景下，自备燃气发电与燃料交付确定性（如 NGTL 确定性管输）正成为算力园区可融资与按期交付的真正约束；但现有归档一手信源尚未提供 50 MW 级别源荷协同冗余体系的实测分项造价与未定案监管审批原件…</p>
+                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.wntenergy.ca/" target="_blank" rel="noopener" class="sig-act-ext">原件 (WNT Energy Inc. (Tony Hwong) · 加村Energy这些事) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:6" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_bb4328eb_matrix.svg" alt="源荷协同：重构 AIDC 冗余体系，降低建设成本" width="960" height="543" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
+                  <div class="signal-meta">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://orca.dev/bots" target="_blank" rel="noopener">Stably AI (Orca) · GitHub · Y Combinator ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md">刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发</a></h3>
+                      <p class="signal-takeaway">本工作台推断，Orca Bots 的核心工程卡位在借助 Conductor Cloud 2026-11-20 关停迁移窗口，以“本地 Git worktree 隔离 + 复用用户既有 CLI 订阅 + Orca Cloud 出站长连接中继”将异步研发自动化直接拉回桌面 IDE 与移动端审批流；然而受限于默认 Full access 权限敞口、对模型提示词软约束的依赖以及宿主机在线前置条件，其现阶段最优适配场景仍是个人高并发开发者或高度互信的小型工程团队…</p>
+                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://orca.dev/bots" target="_blank" rel="noopener" class="sig-act-ext">原件 (Stably AI (Orca) · GitHub · Y Combinator) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_3da7ba31_matrix.svg" alt="刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发" width="960" height="523" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">08</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.bundeskartellamt.de/DE/Aufgaben/Fusionskontrolle/LaufendeVerfahren/laufendeverfahren_node.html" target="_blank" rel="noopener">德国联邦卡特尔局 B5-132/26 · 慕尼黑商业登记 HRB 315756 · EMAG 官方技术规格 ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%8A%84%E5%BA%95%E5%B9%B6%E8%B4%AD%E7%99%BE%E5%B9%B4%E5%BE%B7%E4%BC%81%EF%BC%8C%E4%B8%BAOptimus%E9%80%A0%E7%B2%BE%E5%AF%86%E9%BD%BF%E8%BD%AE%EF%BC%81.md">马斯克抄底并购百年德企，为Optimus造精密齿轮！</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Tesla 此次申报收购 EMAG 部分资产（B5-132/26）延续了其在 Reutlingen 承接 Manz 破产资产与整合自有电池、软件、原材料（Batterien / Rohstoffen）及制造系统的同一套垂直整合逻辑（Elon Musks Strategie）——趁欧洲汽车行业下行周期直接收编百年机床厂（Maschinenbauer Emag / Werkzeugmaschinenhersteller）的精密母机工艺平台与熟练工…</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%8A%84%E5%BA%95%E5%B9%B6%E8%B4%AD%E7%99%BE%E5%B9%B4%E5%BE%B7%E4%BC%81%EF%BC%8C%E4%B8%BAOptimus%E9%80%A0%E7%B2%BE%E5%AF%86%E9%BD%BF%E8%BD%AE%EF%BC%81.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.bundeskartellamt.de/DE/Aufgaben/Fusionskontrolle/LaufendeVerfahren/laufendeverfahren_node.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (德国联邦卡特尔局 B5-132/26 · 慕尼黑商业登记 HRB 315756 · EMAG 官方技术规格) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>10 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm" target="_blank" rel="noopener">Xometry, Inc. (SEC Form 8-K Ex. 99.1) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md">Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2026 Financial Results</a></h3>
+                  <p class="signal-takeaway">Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million quarterly revenue (+40% YoY), alongside next-gen Workcenter and TradeCentric eProcurement updates.</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Xometry, Inc. (SEC Form 8-K Ex. 99.1)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm" target="_blank" rel="noopener">Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md">Xometry S-3 &amp; Form 8-K: $225M Public Offering of Class A Common Stock</a></h3>
+                  <p class="signal-takeaway">Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2,647,059 Class A common shares at $85.00/share (~$225M) led by J.P. Morgan and Goldman Sachs.</p>
+                  <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">03</span>
@@ -376,26 +558,24 @@
                   </div>
                 </article>
                 
-                <article class="signal-item has-plate" data-sector="AI训练与数据">
-                  <div class="signal-meta">
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
                     <span class="signal-idx">04</span>
                     <span class="signal-sec">AI训练与数据</span>
-                    <span class="signal-sep" aria-hidden="true">·</span>
-                    <span class="signal-src">信源：<a href="https://www.mercor.com/blog/introducing-owe-bench/" target="_blank" rel="noopener">Mercor (OpenWorldEngineer / OWE-Bench) ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</span>
                   </div>
-                  <div class="signal-spread">
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md">Introducing OWE-Bench for Long-Horizon Engineering Projects</a></h3>
-                      <p class="signal-takeaway">Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展</p>
-                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.mercor.com/blog/introducing-owe-bench/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Mercor (OpenWorldEngineer / OWE-Bench)) ↗</a></div>
-                    </div>
-                    <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f7eb76ac_fig1.png" alt="Introducing OWE-Bench for Long-Horizon Engineering Projects" width="1800" height="1012" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
-                    </div>
-                  </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.mercor.com/blog/introducing-owe-bench/" target="_blank" rel="noopener">Mercor (OpenWorldEngineer / OWE-Bench) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md">Introducing OWE-Bench for Long-Horizon Engineering Projects</a></h3>
+                  <p class="signal-takeaway">Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展</p>
+                  <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.mercor.com/blog/introducing-owe-bench/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Mercor (OpenWorldEngineer / OWE-Bench)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="视频与传感器分析">
                   <div class="signal-meta">
                     <span class="signal-idx">05</span>
@@ -436,24 +616,24 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">07</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://a16z.com/podcast/how-tinder-became-1/" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md">Replay: From Swipe to Scale: How Tinder Became #1 (2024)</a></h3>
-                      <p class="signal-takeaway">How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s 1 dating …</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.com/podcast/how-tinder-became-1/" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">AI产业与商业</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://a16z.com/podcast/how-tinder-became-1/" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md">Replay: From Swipe to Scale: How Tinder Became #1 (2024)</a></h3>
+                  <p class="signal-takeaway">How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s 1 dating …</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.com/podcast/how-tinder-became-1/" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">08</span>
@@ -474,63 +654,83 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">09</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://x.com/sssjeffpu" target="_blank" rel="noopener">Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="分布式计算">
+                  <div class="signal-meta">
+                    <span class="signal-idx">09</span>
+                    <span class="signal-sec">分布式计算</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://x.com/sssjeffpu" target="_blank" rel="noopener">Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md">DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)</a></h3>
                       <p class="signal-takeaway">GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer capacity diversion, then correct ~50% YoY in 2028 from $16/GB to $8/GB in the base case ($12/GB optimisti…</p>
                       <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/sssjeffpu" target="_blank" rel="noopener" class="sig-act-ext">原件 (Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)) ↗</a></div>
                     </div>
-                  </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="具身智能">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">10</span>
-                        <span class="signal-sec">具身智能</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://roboticsconference.org/information/cfp/" target="_blank" rel="noopener">RSS (Robotics Science and Systems) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md">Call for Papers · Robotics: Science and Systems (RSS 2027)</a></h3>
-                      <p class="signal-takeaway">RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://roboticsconference.org/information/cfp/" target="_blank" rel="noopener" class="sig-act-ext">原件 (RSS (Robotics Science and Systems)) ↗</a></div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:9" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_web_d97f3deb_fig1.webp" alt="DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)" width="1080" height="560" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">10</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://roboticsconference.org/information/cfp/" target="_blank" rel="noopener">RSS (Robotics Science and Systems) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md">Call for Papers · Robotics: Science and Systems (RSS 2027)</a></h3>
+                  <p class="signal-takeaway">RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://roboticsconference.org/information/cfp/" target="_blank" rel="noopener" class="sig-act-ext">原件 (RSS (Robotics Science and Systems)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">6 条</span>
+        <span class="sec-aside">9 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
             <tr>
+              <td class="col-sec">Longevity</td>
+              <td class="col-src">BasicDynamics (Michael Infinite) · Lancet (2019) · Lancet Diabetes Endocrinol (2025) · Cochrane (2024/2022/2013) · Science (2021)</td>
+              <td>本工作台推断，用「膳食纤维 + 睡眠」打底、将补剂压缩至特定临床缺口的层级框架本身符合循证优先级，但将其冠以「40 岁后真正抗衰」则存在明显跨人群与跨终点外推——一手文献中唯一获中等及以上确定性且面向一般人群的干预只有每日 25–29 g…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">分布式计算</td>
+              <td class="col-src">WNT Energy Inc. (Tony Hwong) · 加村Energy这些事</td>
+              <td>本工作台推断，在 AI 机房造价飙升至 US\$14.00–16.00/W 且北美 2029–2030 年面临约 25 GW 表后供电需求、电网又受极寒与并网排队双重挤压的背景下，自备燃气发电与燃料交付确定性（如 NGTL 确定性管输）正成为算力园区可融资…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">分布式计算</td>
+              <td class="col-src">WNT Energy Inc. (Tony Hwong) · 加村Energy这些事</td>
+              <td>但现有归档一手信源尚未提供 50 MW 级别源荷协同冗余体系的实测分项造价与未定案监管审批原件…</td>
+            </tr>
+            
+            <tr>
               <td class="col-sec">AI产业与商业</td>
-              <td class="col-src">Xometry Investor Relations &amp; SEC Filings (CIK 0001657573)</td>
+              <td class="col-src">Xometry, Inc. (SEC Form 8-K Ex. 99.1)</td>
               <td>Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million…</td>
             </tr>
             
             <tr>
               <td class="col-sec">宏观与金融</td>
-              <td class="col-src">Xometry Investor Relations &amp; SEC Filings (CIK 0001657573)</td>
+              <td class="col-src">Xometry, Inc. · SEC Form 8-K / 424B5 / S-3ASR / Q2 10-Q</td>
               <td>Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2…</td>
             </tr>
             
@@ -542,7 +742,7 @@
             
             <tr>
               <td class="col-sec">AI训练与数据</td>
-              <td class="col-src">Mercor</td>
+              <td class="col-src">Mercor (OpenWorldEngineer / OWE-Bench)</td>
               <td>Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试…</td>
             </tr>
             
@@ -554,7 +754,7 @@
             
             <tr>
               <td class="col-sec">分布式计算</td>
-              <td class="col-src">Jeff Pu 蒲得宇 (@sssjeffpu) · X账号</td>
+              <td class="col-src">Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)</td>
               <td>GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer…</td>
             </tr>
             </tbody>
@@ -669,7 +869,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:3": {"title": "Tutor Intelligence and the Next Age of Machines", "sector": "具身智能", "source": "Tutor Intelligence", "date": "2026-11-28", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_6688bc2a_fig1.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_6688bc2a_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:4": {"title": "Introducing OWE-Bench for Long-Horizon Engineering Projects", "sector": "AI训练与数据", "source": "Mercor (OpenWorldEngineer / OWE-Bench)", "date": "2026-11-28", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f7eb76ac_fig1.png", "isDark": false, "w": 1800, "h": 1012}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f7eb76ac_fig2.png", "isDark": false, "w": 1800, "h": 1012}]}, "d:5": {"title": "Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville", "sector": "视频与传感器分析", "source": "Ouster, Inc.", "date": "2026-11-28", "blogUrl": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md", "frames": [{"src": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/blogs/assets/auto_web_aacfab87_fig1.webp", "isDark": true, "w": 1600, "h": 691}]}, "d:6": {"title": "Mushrooms for the Mind & Immune System | Paul Stamets", "sector": "Longevity", "source": "Huberman Lab · BMC Immunology (Saxe 2026) · NEJM (Goodwin 2022) · Sci Rep (Rootman 2022)", "date": "2026-11-28", "blogUrl": "../Longevity/index.html#blog=Mushrooms%20for%20the%20Mind%20%26%20Immune%20System%20_%20Paul%20Stamets.md", "frames": [{"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig1.webp", "isDark": false, "w": 685, "h": 670}, {"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig2.webp", "isDark": false, "w": 685, "h": 282}, {"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig3.webp", "isDark": false, "w": 1600, "h": 1112}, {"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig4.webp", "isDark": false, "w": 1600, "h": 896}]}, "d:8": {"title": "IEEE Transactions on Robot Learning (T-RL) - Information for Authors", "sector": "具身智能", "source": "IEEE-RAS", "date": "2026-11-28", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=IEEE%20Transactions%20on%20Robot%20Learning%20%28T-RL%29%20-%20Information%20for%20Authors.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_824719db_matrix.svg", "isDark": false, "w": 960, "h": 418}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:2": {"title": "Leopold三季度投资者信", "sector": "AI产业与商业", "source": "Situational Awareness LP · Letter 5 Q3 2026", "date": "2026-11-28", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_88120356_fig1.webp", "isDark": false, "w": 1140, "h": 946}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_88120356_fig2.webp", "isDark": false, "w": 1065, "h": 892}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_88120356_fig3.webp", "isDark": false, "w": 1065, "h": 833}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_88120356_fig4.webp", "isDark": false, "w": 1140, "h": 1138}]}, "u:3": {"title": "英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟反超Opus", "sector": "AI应用与开发工具", "source": "NVIDIA LPR Lab (arXiv:2611.09891)", "date": "2026-11-28", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_be551686_bar.svg", "isDark": false, "w": 960, "h": 634}]}, "u:6": {"title": "源荷协同：重构 AIDC 冗余体系，降低建设成本", "sector": "分布式计算", "source": "WNT Energy Inc. (Tony Hwong) · 加村Energy这些事", "date": "2026-11-28", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%BA%90%E8%8D%B7%E5%8D%8F%E5%90%8C%EF%BC%9A%E9%87%8D%E6%9E%84%20AIDC%20%E5%86%97%E4%BD%99%E4%BD%93%E7%B3%BB%EF%BC%8C%E9%99%8D%E4%BD%8E%E5%BB%BA%E8%AE%BE%E6%88%90%E6%9C%AC.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_bb4328eb_matrix.svg", "isDark": false, "w": 960, "h": 543}]}, "u:7": {"title": "刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发", "sector": "AI应用与开发工具", "source": "Stably AI (Orca) · GitHub · Y Combinator", "date": "2026-11-28", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_3da7ba31_matrix.svg", "isDark": false, "w": 960, "h": 523}]}, "d:3": {"title": "Tutor Intelligence and the Next Age of Machines", "sector": "具身智能", "source": "Tutor Intelligence", "date": "2026-11-28", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_6688bc2a_fig1.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_6688bc2a_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:5": {"title": "Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville", "sector": "视频与传感器分析", "source": "Ouster, Inc.", "date": "2026-11-28", "blogUrl": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md", "frames": [{"src": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/blogs/assets/auto_web_aacfab87_fig1.webp", "isDark": true, "w": 1600, "h": 691}]}, "d:6": {"title": "Mushrooms for the Mind & Immune System | Paul Stamets", "sector": "Longevity", "source": "Huberman Lab · BMC Immunology (Saxe 2026) · NEJM (Goodwin 2022) · Sci Rep (Rootman 2022)", "date": "2026-11-28", "blogUrl": "../Longevity/index.html#blog=Mushrooms%20for%20the%20Mind%20%26%20Immune%20System%20_%20Paul%20Stamets.md", "frames": [{"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig1.webp", "isDark": false, "w": 685, "h": 670}, {"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig2.webp", "isDark": false, "w": 685, "h": 282}, {"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig3.webp", "isDark": false, "w": 685, "h": 289}, {"src": "../Longevity/blogs/assets/auto_web_4b3f65eb_fig4.webp", "isDark": false, "w": 1600, "h": 1112}]}, "d:8": {"title": "IEEE Transactions on Robot Learning (T-RL) - Information for Authors", "sector": "具身智能", "source": "IEEE-RAS", "date": "2026-11-28", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=IEEE%20Transactions%20on%20Robot%20Learning%20%28T-RL%29%20-%20Information%20for%20Authors.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_824719db_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:9": {"title": "DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)", "sector": "分布式计算", "source": "Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)", "date": "2026-11-28", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_web_d97f3deb_fig1.webp", "isDark": false, "w": 1080, "h": 560}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -691,6 +891,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -704,6 +905,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });

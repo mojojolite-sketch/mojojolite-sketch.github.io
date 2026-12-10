@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "weekday": "周一",
   "generated_at": "2026-11-30T07:36:36+00:00",
-  "headline": "宏观与金融 · AI产业与商业 · AI训练与数据 · 具身智能 · AI应用与开发工具（10 篇一手研究更新：David Senra (Founders Podcast)、UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154、UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2、Intuit Inc. (SEC Form 8-K)）",
+  "headline": "AI医药 · 具身智能 · AI应用与开发工具 · AI训练与数据 · Longevity · 宏观与金融 · AI产业与商业（16 篇主动收录 · 10 篇信源推荐：insitro · Deep Phenotype (Daphne Koller) & Nature Communications、Deepak Pathak (Skild AI)、MetaCircle AI (元环智能)、MMLab@NTU（S-Lab） · arXiv:2611.36564、Rocket (Rocket.new) · TechCrunch (original report) · Moneycontrol）",
   "counts": {
     "discovered_total": 10,
     "approved_updates": 10,
@@ -13,7 +13,9 @@
     "recommended_sources": 6,
     "open_questions": 207,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "direct_updates": 16,
+    "total_updates": 26
   },
   "top_signals": [
     {
@@ -27,7 +29,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "Michael Rubin is the founder and CEO of Fanatics . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. At 16, after a winte…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.97
+      "triage_score": 0.97,
+      "origin_group": "radar"
     },
     {
       "id": "d0167",
@@ -40,7 +43,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "origin_group": "radar"
     },
     {
       "id": "d0172",
@@ -53,7 +57,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Exis…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "origin_group": "radar"
     },
     {
       "id": "d0173",
@@ -66,7 +71,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, an…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "origin_group": "radar"
     },
     {
       "id": "d0174",
@@ -79,7 +85,8 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-11-19。 8-K 事项代码：8.01",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "origin_group": "radar"
     },
     {
       "id": "d0168",
@@ -92,7 +99,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Most robotics teams still review field data by hand: SSH into the robot, pull the files, copy them to a shared drive, then tell a colleague which minute to scrub to. In this livestream, Lev Lazinskiy and host Raphael Levy automate…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.72
+      "triage_score": 0.72,
+      "origin_group": "radar"
     },
     {
       "id": "d0169",
@@ -105,7 +113,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Turn hours of robot logs into training data you can trust. Lev and Raphael demo Foxglove Datasets and Automations on a laundry robot, then engineer Mike explains how Datasets was built and takes questions from the chat. Chapters 3…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.71
+      "triage_score": 0.71,
+      "origin_group": "radar"
     },
     {
       "id": "d0175",
@@ -118,7 +127,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Sam Padilla（@theSamPadilla）于 2026-11-27 在开源 AI 视频编辑器 Montaj 仓库推送多次提交，重点完善 3D 分段滤镜继承逻辑与图像/视频关键帧推拉摇移平滑插值；其近期同步在 By Crux 推进应用 AI 与机器人数据业务",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.7
+      "triage_score": 0.7,
+      "origin_group": "radar"
     },
     {
       "id": "d0170",
@@ -131,7 +141,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.6
+      "triage_score": 0.6,
+      "origin_group": "radar"
     },
     {
       "id": "d0171",
@@ -144,20 +155,156 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.59
+      "triage_score": 0.59,
+      "origin_group": "radar"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
     {
+      "sector": "AI医药",
+      "source": "insitro · Deep Phenotype (Daphne Koller) & Nature Communications",
+      "metric_text": "然而在投资与科学评估中，必须将「A549 细胞系上的体外数据产能」与「复杂疾病人体临床兑现」严格拆开——当前 71%–78.8% 的条码回收率与 4 人周/\\$50,000 的全基因组成本基准均来自永生化 A549 细胞…",
+      "url": "https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Deepak Pathak (Skild AI)",
+      "metric_text": "本工作台推断，S1 展示出极具说服力的长程上下文学习缩放曲线（100k 小时下未见任务 66% 对 9%、1:3 数据质控配比及 11 分钟演示即上线流程），标志着具身操作模型正从「每任务重采集重微调」向「视频提示即部署」迁移",
+      "url": "https://www.skild.ai/blogs/s1"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Deepak Pathak (Skild AI)",
+      "metric_text": "但现阶段该范式的真实商业边界仍受两重约束限制：其一是 66% 的未见单次成功率距高可靠性工业节拍（及 2,000 条 SFT 的 86%）仍有差距，长程任务一旦跨臂重组规划（L5）仍明显掉点…",
+      "url": "https://www.skild.ai/blogs/s1"
+    },
+    {
+      "sector": "具身智能",
+      "source": "MMLab@NTU（S-Lab） · arXiv:2611.36564",
+      "metric_text": "本工作台推断，LEAP 将操作策略从「大模型直猜单条轨迹」改写为「大模型编写带物理单位的可行域规范 + 确定性整数区间求解与认证」，在不引入微调策略权重的前提下有效消除了跨配置记忆失效（LIBERO-PRO 由 48.0% 跃升至 95.0%）并可直接充当…",
+      "url": "https://arxiv.org/abs/2611.36564"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "Rocket (Rocket.new) · TechCrunch (original report) · Moneycontrol",
+      "metric_text": "本工作台推断，Rocket.new 从 2025 年 9 月 \\$60M 估值种子轮到 2026 年 12 月 31 日关服清算的 15 个月剧烈反转，显示 Vibe Coding 赛道早期以「流量扩张 + 高客单叙事 + 单月流水年化」换取十倍估值跃迁（…",
+      "url": "https://www.rocket.new/"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "Philipp Schmid (philschmid.de / @_philschmid)",
+      "metric_text": "本工作台推断，当底层模型进入 Gemini 4 Neon 这一代（具备跨长会话遵循严格 JSON Schema、低误触发按需加载技能且缓存输入折价 95 % 的成本结构）后，编码智能体的上下文工程重心已经转向精简接口真源与保护提示词缓存生命周期",
+      "url": "https://www.philschmid.de/gemini-4-neon-context-engineering"
+    },
+    {
+      "sector": "Longevity",
+      "source": "飞鱼Fly (@ichardrv) · X 原创长帖",
+      "metric_text": "本工作台推断，评估高营养密度食谱时仅做生鲜食材表层营养素加总容易偏离实际吸收效率，热加工破壁与脂质配伍（如番茄搭配特级初榨橄榄油烹调使反式番茄红素血浆浓度上升 82%）才是决定类胡萝卜素生物利用度的关键变量",
+      "url": "https://x.com/ichardrv/status/2118586426883514443"
+    },
+    {
+      "sector": "Longevity",
+      "source": "AIS Sports Supplement Framework · ISSN (2017) · ACSM (2007)",
+      "metric_text": "对膳食糖、盐、脂的评估必须按“骨骼肌糖原耗竭度与汗液钠流失量”进行状态切换而非全天候一刀切——在力量训练及 > 60 分钟耐力运动窗口期，AIS Group A 标准的 4%–8% 碳水与 23–69 mg/100 mL 钠补给具有充分运动生理学实证，但…",
+      "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a"
+    },
+    {
+      "sector": "Longevity",
+      "source": "PLOS Medicine · Capital Medical University · Peking University",
+      "metric_text": "对中老年群体而言，睡眠管理的核心目标应从「追求 >=8 小时总时长」转向「守住 6–8 小时核心窗口、压低 <5 小时极端短睡与日间节律波动、并保护 REM 结构占比」",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213"
+    },
+    {
+      "sector": "Longevity",
+      "source": "PLOS Medicine · Capital Medical University · Peking University",
+      "metric_text": "6–8 小时之外的长睡升险主要集中于精神抑郁前驱期信号，而非普通健康人睡满 8 小时以上带来直接生理毒性",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Saxo Options Brief · Anthropic S-1/A-3 · iConnections TomorrowX Summit",
+      "metric_text": "本工作台推断，当前市场波动的核心张力在于 AI 实验室高速扩张的远期刚性算力承诺与宏观紧缩周期下的现金流折现重定价碰撞——Anthropic 截至 2026-09-30 虽已实现 9 个月 +\\$6.569B 经营现金流转正与 \\$131.8B 在手现金…",
+      "url": "https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026"
+    },
+    {
+      "sector": "Longevity",
+      "source": "WHOOP Inc. · Sensors · Sleep Advances · Physiol Rep · JMIR",
+      "metric_text": "WHOOP 从未开源其商业核心指标（四阶段睡眠分期分类器、PPG 原始脉冲滤波、Recovery 恢复度 0–100% 权重与 Day Strain 0–21 心血管负荷公式），但在「可拆解建模方法」与「金标准临床对照」两层公开发表了大量同行评审论文与白皮…",
+      "url": "https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf"
+    },
+    {
+      "sector": "Longevity",
+      "source": "PLOS ONE · J Appl Physiol · Sports Health · JMIR",
+      "metric_text": "Grosicki 等）在「健康、免疫力与疾病预警」方向发表了两条高价值、大样本的同行评审证据链：① 急性感染与免疫应激链——2020 年 PLOS ONE（N = 25,000 健康基线 + 271 名有症状检测者）率先证实夜间呼吸率（RR）因个体内日常变…",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728254/"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "T3 Code (GitHub) · Stably AI (Orca) · Herdr · Pi",
+      "metric_text": "本工作台推断，T3 Code 与 Orca 针对“管一群编程代理”做出了截然相反的架构押注——T3 Code 把自己削薄为确定性的事件溯源控制面，把代码编辑、浏览器与复杂编排留给外部工具链，换取 100 % 一致的多端审批与低帧率损耗体验",
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Colossus (Business Breakdowns Ep. 151) · Vulcan Materials SEC 10-K/10-Q",
+      "metric_text": "本工作台推断，Vulcan Materials 的核心护城河来自「许可不可复制的都市圈储量位置 + 水铁多式联运网络」共同构成的区域定价权，使骨料板块以合并毛利 90.4% 的权重支撑起跨周期现金毛利扩张（2023 年 \\$9.46/吨 → 2026Q3…",
+      "url": "https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/"
+    },
+    {
       "sector": "AI产业与商业",
-      "source": "Founders Podcast",
+      "source": "David Senra (Founders Podcast)",
       "metric_text": "At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees.",
       "url": "https://www.davidsenra.com/episode/carl-pei"
     }
   ],
   "sector_increments": {
     "具身智能": [
+      {
+        "id": "direct:5777e8d925",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "Skild AI营收破1亿美元、收购自动化解决方案提供商｜CEO最新拆解数据飞轮与真实部署账",
+        "source": "Deepak Pathak (Skild AI)",
+        "origin_url": "https://www.skild.ai/blogs/s1",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Skild%20AI%E8%90%A5%E6%94%B6%E7%A0%B41%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E6%94%B6%E8%B4%AD%E8%87%AA%E5%8A%A8%E5%8C%96%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E5%95%86%EF%BD%9CCEO%E6%9C%80%E6%96%B0%E6%8B%86%E8%A7%A3%E6%95%B0%E6%8D%AE%E9%A3%9E%E8%BD%AE%E4%B8%8E%E7%9C%9F%E5%AE%9E%E9%83%A8%E7%BD%B2%E8%B4%A6.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，S1 展示出极具说服力的长程上下文学习缩放曲线（100k 小时下未见任务 66% 对 9%、1:3 数据质控配比及 11 分钟演示即上线流程），标志着具身操作模型正从「每任务重采集重微调」向「视频提示即部署」迁移；但现阶段该范式的真实商业边界仍受两重约束限制：其一是 66% 的未见单次成功率距高可靠性工业节拍（及 2,000 条 SFT 的 86%）仍有差距，长程任务一旦跨臂重组规划（L5）仍明显掉点…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T15:25:33+08:00"
+      },
+      {
+        "id": "direct:da057e9902",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "当数据不再是唯一答案：AI 如何开始探索自己的计算架构？",
+        "source": "MetaCircle AI (元环智能)",
+        "origin_url": "https://metacircleai.github.io/better-world-models/",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，当具身控制、物理表征与扩散世界模型在数据规模与训练目标之外仍普遍沿用通用 MLP、标准 ViT 与单通道拼接 U-Net 时，针对物理信号特性（时序差分 Δt、状态与参考条件解耦、高低频信息分流）的归纳偏置重构能够以更低参数量释放接近半个量级的样本与收敛效率红利；不过在 meta-model 本身的搜索空间、试错算力账本以及高维真实物理场景（真机迁移与高分辨率真实视频）的缩放代价公开之前，当前实证仍属于面向中小型受控模型的结构效率验证…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T15:25:27+08:00"
+      },
+      {
+        "id": "direct:6a9f0c986e",
+        "origin_group": "direct",
+        "sector": "具身智能",
+        "title": "Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能",
+        "source": "MMLab@NTU（S-Lab） · arXiv:2611.36564",
+        "origin_url": "https://arxiv.org/abs/2611.36564",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "本工作台推断，LEAP 将操作策略从「大模型直猜单条轨迹」改写为「大模型编写带物理单位的可行域规范 + 确定性整数区间求解与认证」，在不引入微调策略权重的前提下有效消除了跨配置记忆失效（LIBERO-PRO 由 48.0% 跃升至 95.0%）并可直接充当异构策略与数据集的离线质检器…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T15:17:13+08:00"
+      },
       {
         "id": "d0168",
         "sector": "具身智能",
@@ -169,7 +316,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Most robotics teams still review field data by hand: SSH into the robot, pull the files, copy them to a shared drive, then tell a colleague which minute to scrub to. In this livestream, Lev Lazinskiy and host Raphael Levy automate…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.72
+        "triage_score": 0.72,
+        "origin_group": "radar"
       },
       {
         "id": "d0169",
@@ -182,10 +330,71 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Turn hours of robot logs into training data you can trust. Lev and Raphael demo Foxglove Datasets and Automations on a laundry robot, then engineer Mike explains how Datasets was built and takes questions from the chat. Chapters 3…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.71
+        "triage_score": 0.71,
+        "origin_group": "radar"
       }
     ],
     "AI应用与开发工具": [
+      {
+        "id": "direct:055e1c2aaa",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "又一家高估值AI明星暴雷：融资2500万美金、叫板Lovable，月底关服清算，Vibe Coding第一张多米诺骨牌倒下了",
+        "source": "Rocket (Rocket.new) · TechCrunch (original report) · Moneycontrol",
+        "origin_url": "https://www.rocket.new/",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，Rocket.new 从 2025 年 9 月 \\$60M 估值种子轮到 2026 年 12 月 31 日关服清算的 15 个月剧烈反转，显示 Vibe Coding 赛道早期以「流量扩张 + 高客单叙事 + 单月流水年化」换取十倍估值跃迁（\\$60M 至 \\$500M）的融资模式在机构级财务尽调下难以维持：一旦大模型底座将代码生成压低至商品化、而产品又缺乏不依赖核心创始人且经银行实收与票据交叉核验的真实高毛利留存曲线…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T15:14:26+08:00"
+      },
+      {
+        "id": "direct:77581dffb4",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+        "source": "Philipp Schmid (philschmid.de / @_philschmid)",
+        "origin_url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，当底层模型进入 Gemini 4 Neon 这一代（具备跨长会话遵循严格 JSON Schema、低误触发按需加载技能且缓存输入折价 95 % 的成本结构）后，编码智能体的上下文工程重心已经转向精简接口真源与保护提示词缓存生命周期；继续沿用旧模型时代堆砌的防呆禁令、重复工具说明与 few-shot 示例，不仅会额外消耗思考 Token 并诱导规则冲突，也会直接挤压模型在边缘任务上的自主泛化空间",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T13:10:30+08:00"
+      },
+      {
+        "id": "direct:0bdbf4eb58",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO",
+        "source": "EO (@eoglobal) · Circleback 官方文档 & YC W24",
+        "origin_url": "https://www.youtube.com/watch?v=W0hCs45h6QY",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，Circleback 在拥挤的 AI 会议记录赛道中建立起清晰的产品工程辨识度：其一，通过自研 Swift 原生采集引擎（ScreenCaptureKit/OBSKit + Atomic 宏桥接 + fragmented MP4）彻底剥离 Electron 渲染进程的稳定性债务，使免 Bot 录制具备低丢包与抗时钟漂移能力；其二，将 MCP 上下文边界从单点会议扩展至日历与邮件线程…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T09:17:33+08:00"
+      },
+      {
+        "id": "direct:47159f085e",
+        "origin_group": "direct",
+        "sector": "AI应用与开发工具",
+        "title": "T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来",
+        "source": "T3 Code (GitHub) · Stably AI (Orca) · Herdr · Pi",
+        "origin_url": "https://github.com/pingdotgg/t3code",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "本工作台推断，T3 Code 与 Orca 针对“管一群编程代理”做出了截然相反的架构押注——T3 Code 把自己削薄为确定性的事件溯源控制面，把代码编辑、浏览器与复杂编排留给外部工具链，换取 100 % 一致的多端审批与低帧率损耗体验；Orca 则押注代理开发需要“终端之外的完整工作台”，试图以可逆的 Chat/CLI 双表面与内置编辑器、浏览器、工单流承接所有上下文…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T08:30:05+08:00"
+      },
       {
         "id": "d0175",
         "sector": "AI应用与开发工具",
@@ -197,7 +406,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Sam Padilla（@theSamPadilla）于 2026-11-27 在开源 AI 视频编辑器 Montaj 仓库推送多次提交，重点完善 3D 分段滤镜继承逻辑与图像/视频关键帧推拉摇移平滑插值；其近期同步在 By Crux 推进应用 AI 与机器人数据业务",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.7
+        "triage_score": 0.7,
+        "origin_group": "radar"
       },
       {
         "id": "d0171",
@@ -210,10 +420,26 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.59
+        "triage_score": 0.59,
+        "origin_group": "radar"
       }
     ],
     "AI训练与数据": [
+      {
+        "id": "direct:d26083b8ad",
+        "origin_group": "direct",
+        "sector": "AI训练与数据",
+        "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+        "source": "Latent Space · G2i",
+        "origin_url": "https://www.youtube.com/watch?v=lCtMq8jegvo",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Inside%20the%20AI%20Training%20Data%20Market%20%E2%80%94%20Gabe%20Greenberg%2C%20G2i.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "前沿实验室在后训练阶段对外部数据供应商的持续依赖，短期内（未来 12–18 个月）不会因实验室「自建团队」而终结，原因在于隔离 6,000 人级招聘漏斗的合规/诉讼风险与应对闲置 GPU 算力紧迫性；但供应商超额利润将迅速向能以内部 Agent 脚手架（如 ORC）压缩人工 AHT 耗时、且切入 CAD/芯片/物理仿真等硬验证领域的少数头部集中，纯静态现货数据将加速通缩",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T13:32:35+08:00"
+      },
       {
         "id": "d0172",
         "sector": "AI训练与数据",
@@ -225,7 +451,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Exis…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "origin_group": "radar"
       },
       {
         "id": "d0173",
@@ -238,7 +465,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, an…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "origin_group": "radar"
       }
     ],
     "AI产业与商业": [
@@ -253,7 +481,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "origin_group": "radar"
       },
       {
         "id": "d0170",
@@ -266,10 +495,41 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.6
+        "triage_score": 0.6,
+        "origin_group": "radar"
       }
     ],
     "宏观与金融": [
+      {
+        "id": "direct:e033cb0f1b",
+        "origin_group": "direct",
+        "sector": "宏观与金融",
+        "title": "AI 投研讲了一个鬼故事，后知后觉呀",
+        "source": "Saxo Options Brief · Anthropic S-1/A-3 · iConnections TomorrowX Summit",
+        "origin_url": "https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "本工作台推断，当前市场波动的核心张力在于 AI 实验室高速扩张的远期刚性算力承诺与宏观紧缩周期下的现金流折现重定价碰撞——Anthropic 截至 2026-09-30 虽已实现 9 个月 +\\$6.569B 经营现金流转正与 \\$131.8B 在手现金，但 \\$900.9B 固定基建承诺（未来 12 个月到期 \\$70.7B）叠加 7 家芯片与云伙伴无锁定期的 \\$26.0B 同步闭环配售，使其商业扩张高度绑定消费型营收续增与外部资本市场承接力…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T09:01:51+08:00"
+      },
+      {
+        "id": "direct:d41cf256d7",
+        "origin_group": "direct",
+        "sector": "宏观与金融",
+        "title": "读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》",
+        "source": "Colossus (Business Breakdowns Ep. 151) · Vulcan Materials SEC 10-K/10-Q",
+        "origin_url": "https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "本工作台推断，Vulcan Materials 的核心护城河来自「许可不可复制的都市圈储量位置 + 水铁多式联运网络」共同构成的区域定价权，使骨料板块以合并毛利 90.4% 的权重支撑起跨周期现金毛利扩张（2023 年 \\$9.46/吨 → 2026Q3 \\$11.95/吨），并令管理层得以果断剥离低 ROIC 下游混凝土/沥青资产以维持 15.7%–15.9% 的资本回报率…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T07:51:52+08:00"
+      },
       {
         "id": "d0166",
         "sector": "宏观与金融",
@@ -281,7 +541,8 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "Michael Rubin is the founder and CEO of Fanatics . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. At 16, after a winte…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.97
+        "triage_score": 0.97,
+        "origin_group": "radar"
       },
       {
         "id": "d0174",
@@ -294,7 +555,102 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-11-19。 8-K 事项代码：8.01",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "origin_group": "radar"
+      }
+    ],
+    "AI医药": [
+      {
+        "id": "direct:413502782e",
+        "origin_group": "direct",
+        "sector": "AI医药",
+        "title": "「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元",
+        "source": "insitro · Deep Phenotype (Daphne Koller) & Nature Communications",
+        "origin_url": "https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+        "takeaway": "本工作台推断，insitro 这篇平台复盘的核心工程启示在于把「活细胞变异与光机化学耦合」下的统计过程控制（SPC）与软件流控做成了可复利的基础设施，这构成了单纯购买高通量仪器或套用公开视觉模型难以短时间追平的经验壁垒；然而在投资与科学评估中，必须将「A549 细胞系上的体外数据产能」与「复杂疾病人体临床兑现」严格拆开——当前 71%–78.8% 的条码回收率与 4 人周/\\$50,000 的全基因组成本基准均来自永生化 A549 细胞…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T17:08:00+08:00"
+      }
+    ],
+    "Longevity": [
+      {
+        "id": "direct:5ac441f8d9",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。",
+        "source": "飞鱼Fly (@ichardrv) · X 原创长帖",
+        "origin_url": "https://x.com/ichardrv/status/2118586426883514443",
+        "blog_rel_url": "../Longevity/index.html#blog=%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "本工作台推断，评估高营养密度食谱时仅做生鲜食材表层营养素加总容易偏离实际吸收效率，热加工破壁与脂质配伍（如番茄搭配特级初榨橄榄油烹调使反式番茄红素血浆浓度上升 82%）才是决定类胡萝卜素生物利用度的关键变量；同时，在健康非婴儿成人中把膳食亚油酸等同于促炎因子的说法缺乏随机对照试验证据支撑，而一套日常食谱能否稳定复现，仍有赖于单日食材克重、总热量与蛋白质定量的完整公开",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T09:54:31+08:00"
+      },
+      {
+        "id": "direct:692feee021",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立",
+        "source": "AIS Sports Supplement Framework · ISSN (2017) · ACSM (2007)",
+        "origin_url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a",
+        "blog_rel_url": "../Longevity/index.html#blog=%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "对膳食糖、盐、脂的评估必须按“骨骼肌糖原耗竭度与汗液钠流失量”进行状态切换而非全天候一刀切——在力量训练及 > 60 分钟耐力运动窗口期，AIS Group A 标准的 4%–8% 碳水与 23–69 mg/100 mL 钠补给具有充分运动生理学实证，但 Bruce Qin 将标准佳得乐归为高咖啡因饮料并引入“慢性肾上腺疲劳”属于事实与医学概念混淆，且周期性高油饮食仅适用于高消耗人群防热量缺口，不可泛化为减脂通用法则",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T09:54:30+08:00"
+      },
+      {
+        "id": "direct:0bb3ff52c4",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "@BowTiedPhys (BowTiedPhys)：\"You need 8 hrs\" was reductionist sleep advice",
+        "source": "PLOS Medicine · Capital Medical University · Peking University",
+        "origin_url": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213",
+        "blog_rel_url": "../Longevity/index.html#blog=%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "对中老年群体而言，睡眠管理的核心目标应从「追求 >=8 小时总时长」转向「守住 6–8 小时核心窗口、压低 <5 小时极端短睡与日间节律波动、并保护 REM 结构占比」；6–8 小时之外的长睡升险主要集中于精神抑郁前驱期信号，而非普通健康人睡满 8 小时以上带来直接生理毒性",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T09:54:28+08:00"
+      },
+      {
+        "id": "direct:ca48619114",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）",
+        "source": "WHOOP Inc. · Sensors · Sleep Advances · Physiol Rep · JMIR",
+        "origin_url": "https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf",
+        "blog_rel_url": "../Longevity/index.html#blog=WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "WHOOP 从未开源其商业核心指标（四阶段睡眠分期分类器、PPG 原始脉冲滤波、Recovery 恢复度 0–100% 权重与 Day Strain 0–21 心血管负荷公式），但在「可拆解建模方法」与「金标准临床对照」两层公开发表了大量同行评审论文与白皮书：其一…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T08:57:33+08:00"
+      },
+      {
+        "id": "direct:98cbbdcfe7",
+        "origin_group": "direct",
+        "sector": "Longevity",
+        "title": "WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列",
+        "source": "PLOS ONE · J Appl Physiol · Sports Health · JMIR",
+        "origin_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728254/",
+        "blog_rel_url": "../Longevity/index.html#blog=WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "WHOOP 研究团队（Emily R. Capodilupo、David M. Presby、Gregory J. Grosicki 等）在「健康、免疫力与疾病预警」方向发表了两条高价值、大样本的同行评审证据链：① 急性感染与免疫应激链——2020 年 PLOS ONE（N = 25,000 健康基线 + 271 名有症状检测者）率先证实夜间呼吸率（RR）因个体内日常变异极低（CV = 3.28%…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-11-30T08:57:33+08:00"
       }
     ]
   },
@@ -1017,5 +1373,247 @@
         "hits_30d": 0
       }
     ]
-  }
+  },
+  "direct_signals": [
+    {
+      "id": "direct:413502782e",
+      "origin_group": "direct",
+      "sector": "AI医药",
+      "title": "「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元",
+      "source": "insitro · Deep Phenotype (Daphne Koller) & Nature Communications",
+      "origin_url": "https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+      "takeaway": "本工作台推断，insitro 这篇平台复盘的核心工程启示在于把「活细胞变异与光机化学耦合」下的统计过程控制（SPC）与软件流控做成了可复利的基础设施，这构成了单纯购买高通量仪器或套用公开视觉模型难以短时间追平的经验壁垒；然而在投资与科学评估中，必须将「A549 细胞系上的体外数据产能」与「复杂疾病人体临床兑现」严格拆开——当前 71%–78.8% 的条码回收率与 4 人周/\\$50,000 的全基因组成本基准均来自永生化 A549 细胞…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T17:08:00+08:00"
+    },
+    {
+      "id": "direct:5777e8d925",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "Skild AI营收破1亿美元、收购自动化解决方案提供商｜CEO最新拆解数据飞轮与真实部署账",
+      "source": "Deepak Pathak (Skild AI)",
+      "origin_url": "https://www.skild.ai/blogs/s1",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Skild%20AI%E8%90%A5%E6%94%B6%E7%A0%B41%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E6%94%B6%E8%B4%AD%E8%87%AA%E5%8A%A8%E5%8C%96%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E5%95%86%EF%BD%9CCEO%E6%9C%80%E6%96%B0%E6%8B%86%E8%A7%A3%E6%95%B0%E6%8D%AE%E9%A3%9E%E8%BD%AE%E4%B8%8E%E7%9C%9F%E5%AE%9E%E9%83%A8%E7%BD%B2%E8%B4%A6.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，S1 展示出极具说服力的长程上下文学习缩放曲线（100k 小时下未见任务 66% 对 9%、1:3 数据质控配比及 11 分钟演示即上线流程），标志着具身操作模型正从「每任务重采集重微调」向「视频提示即部署」迁移；但现阶段该范式的真实商业边界仍受两重约束限制：其一是 66% 的未见单次成功率距高可靠性工业节拍（及 2,000 条 SFT 的 86%）仍有差距，长程任务一旦跨臂重组规划（L5）仍明显掉点…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T15:25:33+08:00"
+    },
+    {
+      "id": "direct:da057e9902",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "当数据不再是唯一答案：AI 如何开始探索自己的计算架构？",
+      "source": "MetaCircle AI (元环智能)",
+      "origin_url": "https://metacircleai.github.io/better-world-models/",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%BD%93%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%94%AF%E4%B8%80%E7%AD%94%E6%A1%88%EF%BC%9AAI%20%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E6%8E%A2%E7%B4%A2%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，当具身控制、物理表征与扩散世界模型在数据规模与训练目标之外仍普遍沿用通用 MLP、标准 ViT 与单通道拼接 U-Net 时，针对物理信号特性（时序差分 Δt、状态与参考条件解耦、高低频信息分流）的归纳偏置重构能够以更低参数量释放接近半个量级的样本与收敛效率红利；不过在 meta-model 本身的搜索空间、试错算力账本以及高维真实物理场景（真机迁移与高分辨率真实视频）的缩放代价公开之前，当前实证仍属于面向中小型受控模型的结构效率验证…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T15:25:27+08:00"
+    },
+    {
+      "id": "direct:6a9f0c986e",
+      "origin_group": "direct",
+      "sector": "具身智能",
+      "title": "Lean as Policy：面向机器人控制的执行前可验证策略｜验完黎曼猜想，Lean切入具身智能",
+      "source": "MMLab@NTU（S-Lab） · arXiv:2611.36564",
+      "origin_url": "https://arxiv.org/abs/2611.36564",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Lean%20as%20Policy%EF%BC%9A%E9%9D%A2%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E7%9A%84%E6%89%A7%E8%A1%8C%E5%89%8D%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%AD%96%E7%95%A5%EF%BD%9C%E9%AA%8C%E5%AE%8C%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%EF%BC%8CLean%E5%88%87%E5%85%A5%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "本工作台推断，LEAP 将操作策略从「大模型直猜单条轨迹」改写为「大模型编写带物理单位的可行域规范 + 确定性整数区间求解与认证」，在不引入微调策略权重的前提下有效消除了跨配置记忆失效（LIBERO-PRO 由 48.0% 跃升至 95.0%）并可直接充当异构策略与数据集的离线质检器…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T15:17:13+08:00"
+    },
+    {
+      "id": "direct:055e1c2aaa",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "又一家高估值AI明星暴雷：融资2500万美金、叫板Lovable，月底关服清算，Vibe Coding第一张多米诺骨牌倒下了",
+      "source": "Rocket (Rocket.new) · TechCrunch (original report) · Moneycontrol",
+      "origin_url": "https://www.rocket.new/",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，Rocket.new 从 2025 年 9 月 \\$60M 估值种子轮到 2026 年 12 月 31 日关服清算的 15 个月剧烈反转，显示 Vibe Coding 赛道早期以「流量扩张 + 高客单叙事 + 单月流水年化」换取十倍估值跃迁（\\$60M 至 \\$500M）的融资模式在机构级财务尽调下难以维持：一旦大模型底座将代码生成压低至商品化、而产品又缺乏不依赖核心创始人且经银行实收与票据交叉核验的真实高毛利留存曲线…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T15:14:26+08:00"
+    },
+    {
+      "id": "direct:d26083b8ad",
+      "origin_group": "direct",
+      "sector": "AI训练与数据",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "source": "Latent Space · G2i",
+      "origin_url": "https://www.youtube.com/watch?v=lCtMq8jegvo",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Inside%20the%20AI%20Training%20Data%20Market%20%E2%80%94%20Gabe%20Greenberg%2C%20G2i.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "前沿实验室在后训练阶段对外部数据供应商的持续依赖，短期内（未来 12–18 个月）不会因实验室「自建团队」而终结，原因在于隔离 6,000 人级招聘漏斗的合规/诉讼风险与应对闲置 GPU 算力紧迫性；但供应商超额利润将迅速向能以内部 Agent 脚手架（如 ORC）压缩人工 AHT 耗时、且切入 CAD/芯片/物理仿真等硬验证领域的少数头部集中，纯静态现货数据将加速通缩",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T13:32:35+08:00"
+    },
+    {
+      "id": "direct:77581dffb4",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "source": "Philipp Schmid (philschmid.de / @_philschmid)",
+      "origin_url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，当底层模型进入 Gemini 4 Neon 这一代（具备跨长会话遵循严格 JSON Schema、低误触发按需加载技能且缓存输入折价 95 % 的成本结构）后，编码智能体的上下文工程重心已经转向精简接口真源与保护提示词缓存生命周期；继续沿用旧模型时代堆砌的防呆禁令、重复工具说明与 few-shot 示例，不仅会额外消耗思考 Token 并诱导规则冲突，也会直接挤压模型在边缘任务上的自主泛化空间",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T13:10:30+08:00"
+    },
+    {
+      "id": "direct:5ac441f8d9",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "@ichardrv (飞鱼Fly)：简单，挑最健康和营养密度最好的吃就对了。",
+      "source": "飞鱼Fly (@ichardrv) · X 原创长帖",
+      "origin_url": "https://x.com/ichardrv/status/2118586426883514443",
+      "blog_rel_url": "../Longevity/index.html#blog=%40ichardrv%20%28%E9%A3%9E%E9%B1%BCFly%29%EF%BC%9A%E7%AE%80%E5%8D%95%EF%BC%8C%E6%8C%91%E6%9C%80%E5%81%A5%E5%BA%B7%E5%92%8C%E8%90%A5%E5%85%BB%E5%AF%86%E5%BA%A6%E6%9C%80%E5%A5%BD%E7%9A%84%E5%90%83%E5%B0%B1%E5%AF%B9%E4%BA%86%E3%80%82.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "本工作台推断，评估高营养密度食谱时仅做生鲜食材表层营养素加总容易偏离实际吸收效率，热加工破壁与脂质配伍（如番茄搭配特级初榨橄榄油烹调使反式番茄红素血浆浓度上升 82%）才是决定类胡萝卜素生物利用度的关键变量；同时，在健康非婴儿成人中把膳食亚油酸等同于促炎因子的说法缺乏随机对照试验证据支撑，而一套日常食谱能否稳定复现，仍有赖于单日食材克重、总热量与蛋白质定量的完整公开",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T09:54:31+08:00"
+    },
+    {
+      "id": "direct:692feee021",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立",
+      "source": "AIS Sports Supplement Framework · ISSN (2017) · ACSM (2007)",
+      "origin_url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a",
+      "blog_rel_url": "../Longevity/index.html#blog=%40qzhxjhj%20%28Bruce%20Qin%29%EF%BC%9A%E5%85%B6%E5%AE%9E%E8%BF%99%E4%BA%9B%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%8F%8D%E8%80%8C%E9%9C%80%E8%A6%81%E5%9C%A8%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%8D%E8%83%BD%E6%88%90%E7%AB%8B.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "对膳食糖、盐、脂的评估必须按“骨骼肌糖原耗竭度与汗液钠流失量”进行状态切换而非全天候一刀切——在力量训练及 > 60 分钟耐力运动窗口期，AIS Group A 标准的 4%–8% 碳水与 23–69 mg/100 mL 钠补给具有充分运动生理学实证，但 Bruce Qin 将标准佳得乐归为高咖啡因饮料并引入“慢性肾上腺疲劳”属于事实与医学概念混淆，且周期性高油饮食仅适用于高消耗人群防热量缺口，不可泛化为减脂通用法则",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T09:54:30+08:00"
+    },
+    {
+      "id": "direct:0bb3ff52c4",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "@BowTiedPhys (BowTiedPhys)：\"You need 8 hrs\" was reductionist sleep advice",
+      "source": "PLOS Medicine · Capital Medical University · Peking University",
+      "origin_url": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213",
+      "blog_rel_url": "../Longevity/index.html#blog=%40BowTiedPhys%20%28BowTiedPhys%29%EF%BC%9A_You%20need%208%20hrs_%20was%20reductionist%20sleep%20advice.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "对中老年群体而言，睡眠管理的核心目标应从「追求 >=8 小时总时长」转向「守住 6–8 小时核心窗口、压低 <5 小时极端短睡与日间节律波动、并保护 REM 结构占比」；6–8 小时之外的长睡升险主要集中于精神抑郁前驱期信号，而非普通健康人睡满 8 小时以上带来直接生理毒性",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T09:54:28+08:00"
+    },
+    {
+      "id": "direct:0bdbf4eb58",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "Circleback创始人：8人团队如何用AI做到人均百万美元ARR？丨EO",
+      "source": "EO (@eoglobal) · Circleback 官方文档 & YC W24",
+      "origin_url": "https://www.youtube.com/watch?v=W0hCs45h6QY",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Circleback%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9A8%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%A8AI%E5%81%9A%E5%88%B0%E4%BA%BA%E5%9D%87%E7%99%BE%E4%B8%87%E7%BE%8E%E5%85%83ARR%EF%BC%9F%E4%B8%A8EO.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，Circleback 在拥挤的 AI 会议记录赛道中建立起清晰的产品工程辨识度：其一，通过自研 Swift 原生采集引擎（ScreenCaptureKit/OBSKit + Atomic 宏桥接 + fragmented MP4）彻底剥离 Electron 渲染进程的稳定性债务，使免 Bot 录制具备低丢包与抗时钟漂移能力；其二，将 MCP 上下文边界从单点会议扩展至日历与邮件线程…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T09:17:33+08:00"
+    },
+    {
+      "id": "direct:e033cb0f1b",
+      "origin_group": "direct",
+      "sector": "宏观与金融",
+      "title": "AI 投研讲了一个鬼故事，后知后觉呀",
+      "source": "Saxo Options Brief · Anthropic S-1/A-3 · iConnections TomorrowX Summit",
+      "origin_url": "https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "本工作台推断，当前市场波动的核心张力在于 AI 实验室高速扩张的远期刚性算力承诺与宏观紧缩周期下的现金流折现重定价碰撞——Anthropic 截至 2026-09-30 虽已实现 9 个月 +\\$6.569B 经营现金流转正与 \\$131.8B 在手现金，但 \\$900.9B 固定基建承诺（未来 12 个月到期 \\$70.7B）叠加 7 家芯片与云伙伴无锁定期的 \\$26.0B 同步闭环配售，使其商业扩张高度绑定消费型营收续增与外部资本市场承接力…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T09:01:51+08:00"
+    },
+    {
+      "id": "direct:ca48619114",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）",
+      "source": "WHOOP Inc. · Sensors · Sleep Advances · Physiol Rep · JMIR",
+      "origin_url": "https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf",
+      "blog_rel_url": "../Longevity/index.html#blog=WHOOP%20%E7%AE%97%E6%B3%95%E5%85%AC%E5%BC%80%E5%BA%A6%E3%80%81Healthspan%20%E7%99%BD%E7%9A%AE%E4%B9%A6%E4%B8%8E%E7%AC%AC%E4%B8%89%E6%96%B9%E9%87%91%E6%A0%87%E5%87%86%E9%AA%8C%E8%AF%81%EF%BC%88Sleep%E3%80%81HRV%20%E4%B8%8E%E8%A1%80%E5%8E%8B%E5%90%88%E8%A7%84%E8%BE%B9%E7%95%8C%EF%BC%89.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "WHOOP 从未开源其商业核心指标（四阶段睡眠分期分类器、PPG 原始脉冲滤波、Recovery 恢复度 0–100% 权重与 Day Strain 0–21 心血管负荷公式），但在「可拆解建模方法」与「金标准临床对照」两层公开发表了大量同行评审论文与白皮书：其一…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T08:57:33+08:00"
+    },
+    {
+      "id": "direct:98cbbdcfe7",
+      "origin_group": "direct",
+      "sector": "Longevity",
+      "title": "WHOOP 团队健康与免疫力研究：夜间呼吸率感染预警（COVID-19）、疫苗免疫反应与衰老队列",
+      "source": "PLOS ONE · J Appl Physiol · Sports Health · JMIR",
+      "origin_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728254/",
+      "blog_rel_url": "../Longevity/index.html#blog=WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "WHOOP 研究团队（Emily R. Capodilupo、David M. Presby、Gregory J. Grosicki 等）在「健康、免疫力与疾病预警」方向发表了两条高价值、大样本的同行评审证据链：① 急性感染与免疫应激链——2020 年 PLOS ONE（N = 25,000 健康基线 + 271 名有症状检测者）率先证实夜间呼吸率（RR）因个体内日常变异极低（CV = 3.28%…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T08:57:33+08:00"
+    },
+    {
+      "id": "direct:47159f085e",
+      "origin_group": "direct",
+      "sector": "AI应用与开发工具",
+      "title": "T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来",
+      "source": "T3 Code (GitHub) · Stably AI (Orca) · Herdr · Pi",
+      "origin_url": "https://github.com/pingdotgg/t3code",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "本工作台推断，T3 Code 与 Orca 针对“管一群编程代理”做出了截然相反的架构押注——T3 Code 把自己削薄为确定性的事件溯源控制面，把代码编辑、浏览器与复杂编排留给外部工具链，换取 100 % 一致的多端审批与低帧率损耗体验；Orca 则押注代理开发需要“终端之外的完整工作台”，试图以可逆的 Chat/CLI 双表面与内置编辑器、浏览器、工单流承接所有上下文…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T08:30:05+08:00"
+    },
+    {
+      "id": "direct:d41cf256d7",
+      "origin_group": "direct",
+      "sector": "宏观与金融",
+      "title": "读书笔记｜《Vulcan Materials：不起眼的石头，了不起的生意》",
+      "source": "Colossus (Business Breakdowns Ep. 151) · Vulcan Materials SEC 10-K/10-Q",
+      "origin_url": "https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BD%9C%E3%80%8AVulcan%20Materials%EF%BC%9A%E4%B8%8D%E8%B5%B7%E7%9C%BC%E7%9A%84%E7%9F%B3%E5%A4%B4%EF%BC%8C%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%94%9F%E6%84%8F%E3%80%8B.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "本工作台推断，Vulcan Materials 的核心护城河来自「许可不可复制的都市圈储量位置 + 水铁多式联运网络」共同构成的区域定价权，使骨料板块以合并毛利 90.4% 的权重支撑起跨周期现金毛利扩张（2023 年 \\$9.46/吨 → 2026Q3 \\$11.95/吨），并令管理层得以果断剥离低 ROIC 下游混凝土/沥青资产以维持 15.7%–15.9% 的资本回报率…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-11-30T07:51:52+08:00"
+    }
+  ]
 }

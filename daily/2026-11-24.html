@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-24：AI产业与商业 · AI应用与开发工具 · 具身智能 · AI医药 · 分布式计算 · AI训练与数据（9 篇一手研究更新：The a16z Show (a16z Podcast)、David Senra、Linxi Fan、The a16z Show）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-24：具身智能 · AI训练与数据 · AI产业与商业 · AI应用与开发工具 · AI医药 · 分布式计算（7 篇主动收录 · 9 篇信源推荐：@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露）、human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）、商业分析家（匿名行业专家独家专访）、Latent Space × Handshake AI (Garrett Lord &amp; Team)、X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog）" />
   <meta property="og:title" content="研究日报 · 2026-11-24 | ResearchWorkbench" />
-  <meta property="og:description" content="AI产业与商业 · AI应用与开发工具 · 具身智能 · AI医药 · 分布式计算 · AI训练与数据（9 篇一手研究更新：The a16z Show (a16z Podcast)、David Senra、Linxi Fan、The a16z Show）" />
+  <meta property="og:description" content="具身智能 · AI训练与数据 · AI产业与商业 · AI应用与开发工具 · AI医药 · 分布式计算（7 篇主动收录 · 9 篇信源推荐：@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露）、human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）、商业分析家（匿名行业专家独家专访）、Latent Space × Handshake AI (Garrett Lord &amp; Team)、X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog）" />
   <title>研究日报 · 2026-11-24 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +21,9 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261204a" />
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210a" />
   <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210a"></script>
   <script defer src="../assets/annotate.js?v=20261207e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
@@ -61,6 +62,35 @@
     .signal-list {
       display: flex;
       flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
     }
     .signal-item {
       padding: 22px 0;
@@ -298,12 +328,12 @@
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
         <h1>研究日报</h1>
-        <span class="folio-epigraph">AI产业与商业 · AI应用与开发工具 · 具身智能 · AI医药 · 分布式计算 · AI训练与数据（9 篇一手研究更新：The a16z Show (a16z Podcast)、David Senra、Linxi Fan、The a16z Show）</span>
-        <span class="folio-stats">9 篇 · 6 赛道 · 6 候选</span>
+        <span class="folio-epigraph">具身智能 · AI训练与数据 · AI产业与商业 · AI应用与开发工具 · AI医药 · 分布式计算（7 篇主动收录 · 9 篇信源推荐：@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露）、human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）、商业分析家（匿名行业专家独家专访）、Latent Space × Handshake AI (Garrett Lord &amp; Team)、X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog）</span>
+        <span class="folio-stats">16 篇（主动 7 · 推荐 9） · 6 赛道 · 6 候选</span>
       </div>
       <div class="folio-datum-right">
         <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (9)</a>
+          <a href="#signals">当日更新 (16)</a>
           <a href="#observations">量化读数</a>
           <a href="#source-recs">候选信源 (6)</a>
           <a href="#bubble-watch">泡沫追踪 (0)</a>
@@ -315,47 +345,185 @@
     <section class="panel" id="signals">
       <div class="ed-sec-head">
         <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">9 篇</span>
+        <span class="sec-aside">16 篇</span>
       </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (9)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (2)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button></div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (16)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (8)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (2)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        
-                <article class="signal-item is-ledger" data-sector="AI产业与商业">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">01</span>
-                        <span class="signal-sec">AI产业与商业</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
-                    </div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>7 篇</span></div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://x.com/David_yc607/status/2124806306762563629" target="_blank" rel="noopener">@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露） ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20to%20Win%20Bots%20and%20Influence%20Purchases.md">How to Win Bots and Influence Purchases</a></h3>
-                      <p class="signal-takeaway">In our first piece on the B2A economy, we argued that agents will increasingly influence what products we buy, which apps we use, and where we spend money - and tokens. Almost every business will want to tap into this new distribu…</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20to%20Win%20Bots%20and%20Influence%20Purchases.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md">🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？</a></h3>
+                      <p class="signal-takeaway">Tesla FSD v15（2026.38.6.11）的工程分水岭不在“车机画面像 GTA”，而在用共享 Universal Vision Encoder（UVE）把感知主干与下游分支解耦——3B 动作模型负责物理驾驶、1B 条件均值流扩散模型以 1/2 颗 AI4 TRIP 引擎在 18 Hz 节拍下分 4 周期流式合成 Reality View 视频块…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/David_yc607/status/2124806306762563629" target="_blank" rel="noopener" class="sig-act-ext">原件 (@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露）) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_a6b129b0_fig1.png" alt="🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？" width="1052" height="374" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">02</span>
-                        <span class="signal-sec">AI应用与开发工具</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.davidsenra.com/episode/brian-armstrong" target="_blank" rel="noopener">David Senra ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ" target="_blank" rel="noopener">human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文） ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md">Brian Armstrong, Coinbase - David Senra</a></h3>
-                      <p class="signal-takeaway">Coinbase联合创始人兼CEO Brian Armstrong在David Senra播客中分享其亲自管理7–8个AI主管智能体及AI幕僚长的实践、代码部署前由AI Agent逐行审查的安全流程、99%以上客户资产离线冷存储架构，以及Agent-to-Agent经济与使命驱动型创始人的长期壁垒</p>
-                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.davidsenra.com/episode/brian-armstrong" target="_blank" rel="noopener" class="sig-act-ext">原件 (David Senra) ↗</a></div>
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md">Robot Policies：从 Imitation Learning 到 Token VLA</a></h3>
+                      <p class="signal-takeaway">本工作台推断，从模仿学习到 Token VLA 的演进主线围绕「动作表示带宽与推理控制频率的工程平衡」展开——RT-2 用 55B 参数与 50%–66% 联合微调配比证明了 Web 语义可无需新增架构参数直接迁移至底层控制（未见泛化翻倍），但其 1–3 Hz 云端延迟与无法突破已有物理动作分布的缺陷决定了单纯自回归离散分箱无法胜任高频灵巧操作…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ" target="_blank" rel="noopener" class="sig-act-ext">原件 (human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_67f2fa93_fig3.webp" alt="Robot Policies：从 Imitation Learning 到 Token VLA" width="1111" height="345" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://worldlabs.ai/blog/atlas" target="_blank" rel="noopener">商业分析家（匿名行业专家独家专访） ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md">独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备</a></h3>
+                      <p class="signal-takeaway">本工作台推断，针对「是否与 World Labs 处于同一赛道」的问题，需将泛化的「世界模型」概念拆分为两条工程主线来看待：以 World Labs Atlas / Frameboy 为代表的空间智能路线，将显式 3D 相机几何与深度嵌入自回归扩散底座，优先解决 3D 一致重建、3DGS 导出与具身 Real-to-Sim 仿真，并通过并入 AMD 绑定开放算力栈；以 LingBot-World 为代表的视频生成派世界模拟器…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://worldlabs.ai/blog/atlas" target="_blank" rel="noopener" class="sig-act-ext">原件 (商业分析家（匿名行业专家独家专访）) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_63504d11_fig1.webp" alt="独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备" width="974" height="1197" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI训练与数据">
+                  <div class="signal-meta">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://latent.space/p/handshake/" target="_blank" rel="noopener">Latent Space × Handshake AI (Garrett Lord &amp; Team) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md">深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？</a></h3>
+                      <p class="signal-takeaway">本工作台推断，生成式 AI 数据基础设施正从「低门槛文本偏好标注」全面转向「高保真仿真工作空间 + 严苛验证闸门」，但这一赛道正面临商业毛利与技术架构的双重考验：一方面，ATLAS-Finance 暴露出大模型「Rubric 分数达 75.00% 但端到端交付通过率仅 14.00%」的结构性剪刀差，意味着 2027 年前企业端高价值专业场景难以依赖全自主 Agent 替换人工，评测集与可解释性审计工具本身比全自动替代更具近期商业转化确定性；另一方面…</p>
+                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://latent.space/p/handshake/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Latent Space × Handshake AI (Garrett Lord &amp; Team)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c60bd07f_fig1.webp" alt="深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？" width="977" height="715" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://x2robot.com/blog/wall-oss-1" target="_blank" rel="noopener">X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md">具身行业，终于等来了自己的通用智能时刻</a></h3>
+                      <p class="signal-takeaway">本工作台推断，X Square Robot 此次发布的实质工程价值集中在可复现的中小规模基础设施链路（XR Harness 三层框架分离了推理规划与高频控制，XInfer 将 2B Nano 策略的单卡多机延迟压进 15.1–20.1 ms 与 2,231 parcels/h 工业节拍），但将整套发布定性为通用智能时刻缺乏一手实证支撑：旗舰版参数、训练与接管数据量及商业定价均处于未披露状态，唯一公开权重的 4B Lite 版仅限定仿真环境且未通过真机验证…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x2robot.com/blog/wall-oss-1" target="_blank" rel="noopener" class="sig-act-ext">原件 (X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_06b98817_fig1.webp" alt="具身行业，终于等来了自己的通用智能时刻" width="833" height="835" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://ropedia.com/xperience/2-research/" target="_blank" rel="noopener">Ropedia Official Release · GitHub &amp; HuggingFace (arXiv:2611.17060) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md">Ropedia Xperience 2发布：下一代具身数据金标准</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Ropedia Xperience 2 的核心工程价值在于用单人便携的 KOSMO + HOMIE 采集分工，把昂贵的真机遥操前置成本转化为先采集静态米制空间几何、再按需扩展人类示范与仿真轨迹的算力成本，并借 20 场景三项基准暴露了当前多模态模型在紧致 3D 框（最高 6.09% AP50）与绝对距离推算（最高 33.33%）上的硬瓶颈；但其能否成立为下一代具身预训练数据金标准…</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Ropedia%20Xperience%202%E5%8F%91%E5%B8%83%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://ropedia.com/xperience/2-research/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Ropedia Official Release · GitHub &amp; HuggingFace (arXiv:2611.17060)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2609.35761" target="_blank" rel="noopener">arXiv:2609.35761 · HKUST &amp; BAAI (CoRL 2026) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md">对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据</a></h3>
+                      <p class="signal-takeaway">本工作台推断，DexRoam 的核心工程价值在于证明了「消费级 VR + 双目相机无追踪器采集」配合「局部相对动作 + 任务进度时间重采样」的三段显式对齐，能够以极低穿戴成本将移动双臂灵巧操作所需的机器人遥操作数据压缩约一半，且保持连续耦合的 56 维全身动作空间直接喂给主流 VLA 主干；但该范式的现实上限同样清晰——人类示范本质上是需要至少 10 至 25 条真机轨迹才能被激活的「动作分布放大器」（纯人类数据零样本成功率为 0%）…</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2609.35761" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv:2609.35761 · HKUST &amp; BAAI (CoRL 2026)) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ab649be1_fig1.webp" alt="对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据" width="1084" height="776" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>9 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20to%20Win%20Bots%20and%20Influence%20Purchases.md">How to Win Bots and Influence Purchases</a></h3>
+                  <p class="signal-takeaway">In our first piece on the B2A economy, we argued that agents will increasingly influence what products we buy, which apps we use, and where we spend money - and tokens. Almost every business will want to tap into this new distribu…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20to%20Win%20Bots%20and%20Influence%20Purchases.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.davidsenra.com/episode/brian-armstrong" target="_blank" rel="noopener">David Senra ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md">Brian Armstrong, Coinbase - David Senra</a></h3>
+                  <p class="signal-takeaway">Coinbase联合创始人兼CEO Brian Armstrong在David Senra播客中分享其亲自管理7–8个AI主管智能体及AI幕僚长的实践、代码部署前由AI Agent逐行审查的安全流程、99%以上客户资产离线冷存储架构，以及Agent-to-Agent经济与使命驱动型创始人的长期壁垒</p>
+                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Brian%20Armstrong%2C%20Coinbase%20-%20David%20Senra.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.davidsenra.com/episode/brian-armstrong" target="_blank" rel="noopener" class="sig-act-ext">原件 (David Senra) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">03</span>
@@ -376,78 +544,80 @@
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI医药">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">04</span>
-                        <span class="signal-sec">AI医药</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=RwYz8XhZiu0" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
-                    </div>
+                <article class="signal-item has-plate" data-sector="AI医药">
+                  <div class="signal-meta">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">AI医药</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://www.youtube.com/watch?v=RwYz8XhZiu0" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></span>
+                    <span class="signal-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</span>
+                  </div>
+                  <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Why%20OpenAI%20Acquired%20a%20Biotech%20Startup.md">Why OpenAI Acquired a Biotech Startup</a></h3>
                       <p class="signal-takeaway">What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16z’s Jay Rughani and Jorge Conde to discuss how AI and thousands of parallel agents could reshape drug discovery a…</p>
                       <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Why%20OpenAI%20Acquired%20a%20Biotech%20Startup.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/watch?v=RwYz8XhZiu0" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show (a16z Podcast)) ↗</a></div>
                     </div>
-                  </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">05</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://a16z.com/podcast/former-intel-ceo-why-this-s-the-best-time-to-build-hardware-pat-gelsinger/" target="_blank" rel="noopener">The a16z Show ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Former%20Intel%20CEO_%20Why%20This%20is%20the%20Best%20Time%20to%20Build%20Hardware%20%28Pat%20Gelsinger%2C%20EP1223%29.md">Former Intel CEO: Why This is the Best Time to Build Hardware (Pat Gelsinger, EP1223)</a></h3>
-                      <p class="signal-takeaway">Raghu Raghuram 与 Guido Appenzeller 对谈前 Intel CEO Pat Gelsinger，解析 AI 算力硬件的物理约束边界。Gelsinger 指出 AI 工具虽将芯片设计周期压缩至数月，但晶圆制造、封装与量产部署仍需约 9 个月，且停滞的电网供电能力将导致部分数据中心项目违约；半导体瓶颈正全面下沉至 3D 先进封装、HBM 内存带宽与铜退光进互连架构，长尾定制 AI 芯片将迎来整合</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Former%20Intel%20CEO_%20Why%20This%20is%20the%20Best%20Time%20to%20Build%20Hardware%20%28Pat%20Gelsinger%2C%20EP1223%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.com/podcast/former-intel-ceo-why-this-s-the-best-time-to-build-hardware-pat-gelsinger/" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show) ↗</a></div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_web_bf8683c6_fig1.webp" alt="Why OpenAI Acquired a Biotech Startup" width="1600" height="900" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">06</span>
-                        <span class="signal-sec">AI应用与开发工具</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://www.davidsenra.com/episode/tobi-lutke" target="_blank" rel="noopener">David Senra ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md">Tobi Lütke, Shopify - David Senra</a></h3>
-                      <p class="signal-takeaway">Shopify联合创始人兼CEO Tobi Lütke做客David Senra访谈播客（David Senra于X @davidsenra同步推荐该期），探讨创始人在企业中的不可替代性、第一性原理工程管理、AI作为工具使软件趋近零缺陷，并公开批评Nvidia董事会处理黄仁勋离任一事带有“choreographed（编排）”痕迹</p>
-                      <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.davidsenra.com/episode/tobi-lutke" target="_blank" rel="noopener" class="sig-act-ext">原件 (David Senra) ↗</a></div>
-                    </div>
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">分布式计算</span>
                   </div>
-                </article>
-                
-                <article class="signal-item is-ledger" data-sector="分布式计算">
-                  <div class="signal-ledger">
-                    <div class="signal-rail">
-                      <div class="signal-rail-head">
-                        <span class="signal-idx">07</span>
-                        <span class="signal-sec">分布式计算</span>
-                      </div>
-                      <div class="signal-rail-src">信源：<a href="https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308" target="_blank" rel="noopener">Raghu Raghuram ↗</a></div>
-                      <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
-                    </div>
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20a16z%20Show_%20What%20the%20Internet%20Boom%20Teaches%20Us%20About%20the%20AI%20Buildout.md">The a16z Show: What the Internet Boom Teaches Us About the AI Buildout</a></h3>
-                      <p class="signal-takeaway">Raghu Raghuram 与 Guido Appenzeller 在 2026-11-11 期 The a16z Show 对谈 Mike Volpi，将当下 GPU、数据中心及电力配套资本开支浪潮与 1990 年代末光纤互联网周期做结构性比较，解析算力基建与定制芯片商业回报规律</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20a16z%20Show_%20What%20the%20Internet%20Boom%20Teaches%20Us%20About%20the%20AI%20Buildout.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308" target="_blank" rel="noopener" class="sig-act-ext">原件 (Raghu Raghuram) ↗</a></div>
-                    </div>
+                  <div class="signal-rail-src">信源：<a href="https://a16z.com/podcast/former-intel-ceo-why-this-s-the-best-time-to-build-hardware-pat-gelsinger/" target="_blank" rel="noopener">The a16z Show ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Former%20Intel%20CEO_%20Why%20This%20is%20the%20Best%20Time%20to%20Build%20Hardware%20%28Pat%20Gelsinger%2C%20EP1223%29.md">Former Intel CEO: Why This is the Best Time to Build Hardware (Pat Gelsinger, EP1223)</a></h3>
+                  <p class="signal-takeaway">Raghu Raghuram 与 Guido Appenzeller 对谈前 Intel CEO Pat Gelsinger，解析 AI 算力硬件的物理约束边界。Gelsinger 指出 AI 工具虽将芯片设计周期压缩至数月，但晶圆制造、封装与量产部署仍需约 9 个月，且停滞的电网供电能力将导致部分数据中心项目违约；半导体瓶颈正全面下沉至 3D 先进封装、HBM 内存带宽与铜退光进互连架构，长尾定制 AI 芯片将迎来整合</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Former%20Intel%20CEO_%20Why%20This%20is%20the%20Best%20Time%20to%20Build%20Hardware%20%28Pat%20Gelsinger%2C%20EP1223%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://a16z.com/podcast/former-intel-ceo-why-this-s-the-best-time-to-build-hardware-pat-gelsinger/" target="_blank" rel="noopener" class="sig-act-ext">原件 (The a16z Show) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
                   </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.davidsenra.com/episode/tobi-lutke" target="_blank" rel="noopener">David Senra ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md">Tobi Lütke, Shopify - David Senra</a></h3>
+                  <p class="signal-takeaway">Shopify联合创始人兼CEO Tobi Lütke做客David Senra访谈播客（David Senra于X @davidsenra同步推荐该期），探讨创始人在企业中的不可替代性、第一性原理工程管理、AI作为工具使软件趋近零缺陷，并公开批评Nvidia董事会处理黄仁勋离任一事带有“choreographed（编排）”痕迹</p>
+                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.davidsenra.com/episode/tobi-lutke" target="_blank" rel="noopener" class="sig-act-ext">原件 (David Senra) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">分布式计算</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308" target="_blank" rel="noopener">Raghu Raghuram ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20a16z%20Show_%20What%20the%20Internet%20Boom%20Teaches%20Us%20About%20the%20AI%20Buildout.md">The a16z Show: What the Internet Boom Teaches Us About the AI Buildout</a></h3>
+                  <p class="signal-takeaway">Raghu Raghuram 与 Guido Appenzeller 在 2026-11-11 期 The a16z Show 对谈 Mike Volpi，将当下 GPU、数据中心及电力配套资本开支浪潮与 1990 年代末光纤互联网周期做结构性比较，解析算力基建与定制芯片商业回报规律</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20a16z%20Show_%20What%20the%20Internet%20Boom%20Teaches%20Us%20About%20the%20AI%20Buildout.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308" target="_blank" rel="noopener" class="sig-act-ext">原件 (Raghu Raghuram) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-idx">08</span>
@@ -487,29 +657,59 @@
                     </div>
                   </div>
                 </article>
-                
+                </div>
       </div>
     </section>
 
     <section class="panel" id="observations">
       <div class="ed-sec-head">
         <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">2 条</span>
+        <span class="sec-aside">7 条</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
           <tbody>
             <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露）</td>
+              <td>Tesla FSD v15（2026.38.6.11）的工程分水岭不在“车机画面像 GTA”，而在用共享 Universal Vision Encoder（UVE）把感知主干与下游分支解耦——3B 动作模型负责物理驾驶、1B 条件均值流扩散模型以 1/2…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）</td>
+              <td>本工作台推断，从模仿学习到 Token VLA 的演进主线围绕「动作表示带宽与推理控制频率的工程平衡」展开——RT-2 用 55B 参数与 50%–66% 联合微调配比证明了 Web 语义可无需新增架构参数直接迁移至底层控制（未见泛化翻倍），但其 1–3…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">Latent Space × Handshake AI (Garrett Lord &amp; Team)</td>
+              <td>本工作台推断，生成式 AI 数据基础设施正从「低门槛文本偏好标注」全面转向「高保真仿真工作空间 + 严苛验证闸门」，但这一赛道正面临商业毛利与技术架构的双重考验：一方面，ATLAS-Finance 暴露出大模型「Rubric 分数达 75.00% 但端到端…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">Ropedia Official Release · GitHub &amp; HuggingFace (arXiv:2611.17060)</td>
+              <td>本工作台推断，Ropedia Xperience 2 的核心工程价值在于用单人便携的 KOSMO + HOMIE 采集分工，把昂贵的真机遥操前置成本转化为先采集静态米制空间几何、再按需扩展人类示范与仿真轨迹的算力成本，并借 20 场景三项基准暴露了当前多模…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">arXiv:2609.35761 · HKUST &amp; BAAI (CoRL 2026)</td>
+              <td>但该范式的现实上限同样清晰——人类示范本质上是需要至少 10 至 25 条真机轨迹才能被激活的「动作分布放大器」（纯人类数据零样本成功率为 0%）…</td>
+            </tr>
+            
+            <tr>
               <td class="col-sec">AI应用与开发工具</td>
               <td class="col-src">David Senra</td>
-              <td>7–8个AI主管智能体及AI幕僚长的实践、代码部署前由AI Agent逐行审查的安全流程、99%以上客户资产离线冷存储架构，以及Agent-to-Agent</td>
+              <td>Coinbase联合创始人兼CEO Brian Armstrong在David Senra播客中分享其亲自管理7–8个AI主管智能体及AI幕僚长的实践、代码部署前由AI Agent逐行审查的安全流程、99%以上客户资产离线冷存储架构，以及Agent-to…</td>
             </tr>
             
             <tr>
               <td class="col-sec">AI训练与数据</td>
               <td class="col-src">Substrate Magazine (Cat Tang)</td>
-              <td>ill on open-source AI token share surpassing 75%, neocloud compute…</td>
+              <td>Second full-length interview on Cat Tang&#x27;s Substrate Magazine (55 min; companion YouTube video interviewing Baseten Co-Head of…</td>
             </tr>
             </tbody>
         </table>
@@ -623,7 +823,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"d:3": {"title": "MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation", "sector": "具身智能", "source": "Linxi Fan", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_8f1cb399_fig1.png", "isDark": false, "w": 975, "h": 764}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_8f1cb399_fig2.png", "isDark": false, "w": 979, "h": 716}]}, "d:8": {"title": "RT-H: Action Hierarchies Using Language", "sector": "具身智能", "source": "Yevgen Chebotar", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RT-H_%20Action%20Hierarchies%20Using%20Language.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_84a54258_fig1.png", "isDark": false, "w": 1062, "h": 723}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_84a54258_fig2.png", "isDark": false, "w": 1062, "h": 609}]}, "d:9": {"title": "Open Source AI with Baseten's Co-Head of Research Charlie O'Neill", "sector": "AI训练与数据", "source": "Substrate Magazine (Cat Tang)", "date": "2026-11-24", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Open%20Source%20AI%20with%20Baseten%27s%20Co-Head%20of%20Research%20Charlie%20O%27Neill.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_bcf456f1_fig1.png", "isDark": false, "w": 868, "h": 734}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_bcf456f1_fig2.png", "isDark": false, "w": 826, "h": 494}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？", "sector": "具身智能", "source": "@David_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露）", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_a6b129b0_fig1.png", "isDark": false, "w": 1052, "h": 374}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_a6b129b0_fig2.png", "isDark": false, "w": 1052, "h": 284}]}, "u:2": {"title": "Robot Policies：从 Imitation Learning 到 Token VLA", "sector": "具身智能", "source": "human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_67f2fa93_fig3.webp", "isDark": false, "w": 1111, "h": 345}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_67f2fa93_fig4.webp", "isDark": false, "w": 1084, "h": 390}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_67f2fa93_fig5.webp", "isDark": false, "w": 529, "h": 335}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_67f2fa93_fig7.webp", "isDark": false, "w": 1099, "h": 245}]}, "u:3": {"title": "独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备", "sector": "具身智能", "source": "商业分析家（匿名行业专家独家专访）", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_63504d11_fig1.webp", "isDark": false, "w": 974, "h": 1197}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_63504d11_fig2.webp", "isDark": false, "w": 974, "h": 392}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_63504d11_fig3.webp", "isDark": false, "w": 974, "h": 551}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_63504d11_fig4.webp", "isDark": false, "w": 974, "h": 437}]}, "u:4": {"title": "深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？", "sector": "AI训练与数据", "source": "Latent Space × Handshake AI (Garrett Lord & Team)", "date": "2026-11-24", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c60bd07f_fig1.webp", "isDark": false, "w": 977, "h": 715}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c60bd07f_fig2.webp", "isDark": false, "w": 977, "h": 450}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c60bd07f_fig4.webp", "isDark": false, "w": 975, "h": 706}]}, "u:5": {"title": "具身行业，终于等来了自己的通用智能时刻", "sector": "具身智能", "source": "X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_06b98817_fig1.webp", "isDark": false, "w": 833, "h": 835}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_06b98817_fig2.webp", "isDark": false, "w": 828, "h": 420}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_06b98817_fig3.webp", "isDark": false, "w": 827, "h": 392}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_06b98817_fig5.webp", "isDark": false, "w": 828, "h": 428}]}, "u:7": {"title": "对话 DexRoam 作者周睿，谈人类示范如何变成机器人动作数据", "sector": "具身智能", "source": "arXiv:2609.35761 · HKUST & BAAI (CoRL 2026)", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%AF%B9%E8%AF%9D%20DexRoam%20%E4%BD%9C%E8%80%85%E5%91%A8%E7%9D%BF%EF%BC%8C%E8%B0%88%E4%BA%BA%E7%B1%BB%E7%A4%BA%E8%8C%83%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ab649be1_fig1.webp", "isDark": false, "w": 1084, "h": 776}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ab649be1_fig2.webp", "isDark": false, "w": 1063, "h": 563}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ab649be1_fig3.webp", "isDark": false, "w": 1063, "h": 589}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ab649be1_fig4.webp", "isDark": false, "w": 1062, "h": 776}]}, "d:3": {"title": "MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation", "sector": "具身智能", "source": "Linxi Fan", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MAWAM_%20A%20Multi-Agent%20World-Action%20Model%20for%20Coordinated%20Manipulation.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_8f1cb399_fig1.png", "isDark": false, "w": 975, "h": 764}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_8f1cb399_fig2.png", "isDark": false, "w": 979, "h": 716}]}, "d:4": {"title": "Why OpenAI Acquired a Biotech Startup", "sector": "AI医药", "source": "The a16z Show (a16z Podcast)", "date": "2026-11-24", "blogUrl": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Why%20OpenAI%20Acquired%20a%20Biotech%20Startup.md", "frames": [{"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_web_bf8683c6_fig1.webp", "isDark": false, "w": 1600, "h": 900}, {"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_web_bf8683c6_fig2.webp", "isDark": true, "w": 1600, "h": 900}, {"src": "../AI%E5%8C%BB%E8%8D%AF/blogs/assets/auto_web_bf8683c6_fig3.webp", "isDark": true, "w": 1600, "h": 900}]}, "d:8": {"title": "RT-H: Action Hierarchies Using Language", "sector": "具身智能", "source": "Yevgen Chebotar", "date": "2026-11-24", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RT-H_%20Action%20Hierarchies%20Using%20Language.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_84a54258_fig1.png", "isDark": false, "w": 1062, "h": 723}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_84a54258_fig2.png", "isDark": false, "w": 1062, "h": 609}]}, "d:9": {"title": "Open Source AI with Baseten's Co-Head of Research Charlie O'Neill", "sector": "AI训练与数据", "source": "Substrate Magazine (Cat Tang)", "date": "2026-11-24", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Open%20Source%20AI%20with%20Baseten%27s%20Co-Head%20of%20Research%20Charlie%20O%27Neill.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_bcf456f1_fig1.png", "isDark": false, "w": 868, "h": 734}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_bcf456f1_fig2.png", "isDark": false, "w": 826, "h": 494}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
@@ -645,6 +845,7 @@
   (function initSectorFilter() {
     const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
     const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
     if (!pills.length || !items.length) return;
     pills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -658,6 +859,11 @@
           const match = target === 'all' || el.getAttribute('data-sector') === target;
           if (match) el.removeAttribute('hidden');
           else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
         });
       });
     });
