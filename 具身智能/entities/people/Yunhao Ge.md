@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：RoboCodeVerse 合作作者（论文署名 USC，另任 Dream Labs 联合创始人兼 CTO）
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - arXiv Author Index（Yunhao Ge）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ge%2C+Yunhao) · 登记对象 `digest-publisher-ee0aabf292f7d59a043d60f4` — RoboCodeVerse 合作作者（论文署名 USC，另任 Dream Labs 联合创始人兼 CTO）
+  - arXiv Author Index（Yunhao Ge）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ge%2C+Yunhao) · 登记对象 `digest-publisher-ee0aabf292f7d59a043d60f4`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

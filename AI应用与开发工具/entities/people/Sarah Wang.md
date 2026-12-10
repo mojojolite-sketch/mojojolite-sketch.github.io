@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [a16z](../labs/a16z.md) · 任职 / 隶属 · General Partner, Growth Fund（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner, Growth Fund（rule_verified/verified）
 - → TA Associates · 任职 / 隶属 · Vice President（曾任） [已离任/曾任]（rule_verified/verified）
 
 

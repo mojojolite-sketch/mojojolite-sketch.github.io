@@ -14,12 +14,7 @@
 - 商业模式与边界：放弃泛流量 CPM 插播，采用单期独家年费赞助（Ramp 为最大赞助商）及 \$1,500 终身买断的 [Ask Sage](https://www.founderspodcast.com/sage) 知识库双引擎变现，曾拒绝超 \$50M 收购邀约；精确年营收与利润数字公开资料未披露。
 <!-- curated-profile:end -->
 
-## 1. 关联实体网络（Verified Entity Ontology）
-
-- ← [David Senra](../people/David%20Senra.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
-
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Tobi Lütke, Shopify - David Senra](../../blogs/Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md)
 
@@ -52,7 +47,7 @@
   > Brian Armstrong is the co-founder and CEO of Coinbase and NewLimit. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

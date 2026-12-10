@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：David Senra 官方访谈逐字稿发布主站 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者
+- 核心定位与说明：David Senra official website 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者
 - 关联账号与官方入口：
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口
-  - website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra 官方访谈逐字稿发布主站
+  - website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra official website
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -16,12 +16,7 @@
 - 媒体与变现矩阵：2016 年 9 月在厨房以 \$100 麦克风创办 Founders，十年精读 415 本传记（465 期）；2025 年 9 月联合 Scicomm Media 推出同名重资产访谈节目（对谈 Tobi Lütke、Brian Armstrong、Marc Andreessen 等），并推出 \$1,500 买断的 Ask Sage AI 知识库，曾拒绝超 \$50M 收购要约（详见 [Fortune 人物特写](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)）。
 <!-- curated-profile:end -->
 
-## 1. 关联实体网络（Verified Entity Ontology）
-
-- → [Founders Podcast](../labs/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
-
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor](../../blogs/Reinventing%20American%20Banking%20with%20Palmer%20Luckey%20_%20Jacob%20Hirshman%2C%20Erebor.md)
 
@@ -67,7 +62,7 @@
   > Vlad Tenev is the co-founder and CEO of Robinhood. He was born in Bulgaria in 1987 and moved to the US at age five, a few years before hyperinflation wiped out his grandparents' savings. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

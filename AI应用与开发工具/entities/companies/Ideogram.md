@@ -19,7 +19,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Mohammad Norouzi](../people/Mohammad%20Norouzi.md) · 创立 · Co-founder & CEO（rule_verified/verified）
-- ← [a16z](../labs/a16z.md) · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A Lead (\$80M, 2024-02) [2023-08-01..至今]（rule_verified/verified）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A Lead (\$80M, 2024-02) [2023-08-01..至今]（rule_verified/verified）
 - ← [Mohammad Norouzi](../people/Mohammad%20Norouzi.md) · 任职 / 隶属 · CEO（rule_verified/verified）
 - ← Index Ventures · 投资 / 领投 · Seed Co-lead (\$16.5M) & Series A [2023-08-01..至今]（rule_verified/verified）
 

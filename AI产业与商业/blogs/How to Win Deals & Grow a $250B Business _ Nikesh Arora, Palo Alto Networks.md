@@ -70,7 +70,7 @@ topic_confidence: 0.841
 
 一手材料：
 
-- How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks · Founders Podcast · [原站](https://www.davidsenra.com/episode/nikesh-arora) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3)
+- How to Win Deals & Grow a \$250B Business | Nikesh Arora, Palo Alto Networks · Founders Podcast · [原站](https://www.davidsenra.com/episode/nikesh-arora) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) / [主体档案：Nikesh Arora](../entities/people/Nikesh%20Arora.md) · [本地原件](../../../raw/8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3)
   材料版本 `digest-material-8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3@1`；获取方式 `tg_approved_full_text`。
   > If you can find a way of taking 60% of your costs, which typically live in sales, marketing, and customer support, take them down to 20, you could be a 40% operating margin business. That was my insight. — 原文提取
   > I don't sign the definitive term sheet until I get the founder to sign on a joint product roadmap. — 原文提取

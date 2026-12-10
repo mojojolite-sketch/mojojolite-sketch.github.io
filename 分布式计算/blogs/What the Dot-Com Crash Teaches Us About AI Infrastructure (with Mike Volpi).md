@@ -86,7 +86,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 一手材料：
 
-- What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi) · The a16z Show · [原站](https://www.youtube.com/watch?v=LI3lxzHfRrU) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：a16z](../entities/labs/a16z.md) · [本地原件](../../../raw/86a5157969414062d9fbdd465ae0fd8924942acd67b358c1d3e47453c26afc9e)
+- What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi) · The a16z Show · [原站](https://www.youtube.com/watch?v=LI3lxzHfRrU) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/86a5157969414062d9fbdd465ae0fd8924942acd67b358c1d3e47453c26afc9e)
   材料版本 `digest-material-86a5157969414062d9fbdd465ae0fd8924942acd67b358c1d3e47453c26afc9e@1`；获取方式 `search_web_verified_summary`。
   > Official Episode Chapters (YouTube ID: LI3lxzHfRrU): - 00:00 Intro - 00:53 The internet buildout vs. — 原文提取
   > Verified Core Arguments & Quantitative Data Points (from search\_web cross-verification): 1. Scale & GDP Share: Guido Appenzeller notes that 1990s internet infrastructure investment consumed only a fraction of a percent of U.S. — 原文提取

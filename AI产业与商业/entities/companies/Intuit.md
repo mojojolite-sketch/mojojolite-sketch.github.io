@@ -17,6 +17,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← Sandeep S. Aujla · 任职 / 隶属 · EVP & Chief Financial Officer（rule_verified/verified）
+- ← U.S. Bank Trust Company, National Association · 供应 / 服务 · Senior Notes Trustee (2031 & 2036 Notes under Second Supplemental Indenture) [2026-06-11..至今]（rule_verified/verified）
 - → [Bending Spoons](../companies/Bending%20Spoons.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
 
 

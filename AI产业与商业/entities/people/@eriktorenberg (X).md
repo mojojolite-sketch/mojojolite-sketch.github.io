@@ -19,7 +19,7 @@
 - → Product Hunt · 任职 / 隶属 · Founding Team / First Employee（曾任） [已离任/曾任]（rule_verified/verified）
 - → Turpentine · 创立 · Founder（rule_verified/verified）
 - → Village Global · 创立 · Co-Founder & General Partner（rule_verified/verified）
-- → [a16z](../labs/a16z.md) · 任职 / 隶属 · General Partner（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 任职 / 隶属 · General Partner（rule_verified/verified）
 - → On Deck · 创立 · Co-Founder & Former Chairman（rule_verified/verified）
 
 

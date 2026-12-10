@@ -66,7 +66,7 @@ topic_confidence: 0.9139
 
 一手材料：
 
-- Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor · Founders Podcast · [原站](https://www.davidsenra.com/episode/jacob-hirshman) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950)
+- Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor · Founders Podcast · [原站](https://www.davidsenra.com/episode/jacob-hirshman) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950)
   材料版本 `digest-material-a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950@1`；获取方式 `tg_approved_full_text`。
   > Jacob Hirshman is the co-founder of Erebor, a national bank he started with Palmer Luckey in May 2025. — 原文提取
   > This transcript was generated using speech recognition software and may contain errors. Please review the episode audio before quoting from this transcript. — 原文提取

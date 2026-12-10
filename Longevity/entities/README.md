@@ -8,8 +8,8 @@
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 18 | 13 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 19 | 42 | 12 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 1 | 1 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 63 | 89 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 62 | 88 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -99,7 +99,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[website](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | Andreessen Horowitz official website | [查看档案](funds/a16z.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -108,7 +108,6 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [website](https://a16z.com/) | [Investing in Season Health](https://a16z.com/announcement/investing-in-season-health/) | 1 | 1 | 2 | The a16z Show 播客主办机构官网 | [查看档案](labs/a16z.md) |
 | Aging Cell (Wiley) | [Journal](https://onlinelibrary.wiley.com/journal/14749726) | [Dietary Hercynine Protects Intestinal Stem Ce…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) | 1 | 1 | 2 | Aging Cell 官方期刊主页。 | [查看档案](labs/Aging%20Cell%20%28Wiley%29.md) |
 | American College of Sports Medicine (ACSM) | [Official Site](https://www.acsm.org/) | [American College of Sports Medicine position …](https://pubmed.ncbi.nlm.nih.gov/17277604/) | 1 | 1 | 2 | ACSM 官方运动补液与电解质指南发布机构（PMID 17277604） | [查看档案](labs/American%20College%20of%20Sports%20Medicine%20%28ACSM%29.md) |
 | American Heart Association (AHA) | [Official Site](https://www.heart.org/) | [Dietary Cholesterol and Cardiovascular Risk: …](https://pubmed.ncbi.nlm.nih.gov/31838890/) | 1 | 1 | 4 | 美国心脏协会官方网站 | [查看档案](labs/American%20Heart%20Association%20%28AHA%29.md) |

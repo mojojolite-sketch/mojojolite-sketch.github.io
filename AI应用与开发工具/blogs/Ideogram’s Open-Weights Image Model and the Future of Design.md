@@ -74,7 +74,7 @@ topic_confidence: 0.7142
 
 一手材料：
 
-- AI, Design, and the Power of Open Models (AI + a16z Ep. 101) · Andreessen Horowitz (AI + a16z) · [原站](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) · [主体档案：a16z](../entities/labs/a16z.md) / [主体档案：AI + a16z](../entities/labs/AI%20%2B%20a16z.md) / [主体档案：Justine Moore](../entities/people/Justine%20Moore.md) · [本地原件](../../../raw/06fbde6a1c6016e0656d7defd9ad4a9a85a74ad869333b7da216859db92725fc)
+- AI, Design, and the Power of Open Models (AI + a16z Ep. 101) · Andreessen Horowitz (AI + a16z) · [原站](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：AI + a16z](../entities/labs/AI%20%2B%20a16z.md) / [主体档案：Justine Moore](../entities/people/Justine%20Moore.md) · [本地原件](../../../raw/06fbde6a1c6016e0656d7defd9ad4a9a85a74ad869333b7da216859db92725fc)
   材料版本 `digest-material-06fbde6a1c6016e0656d7defd9ad4a9a85a74ad869333b7da216859db92725fc@1`；获取方式 `http_full_text`。
   > Yoko Li and Justine Moore speak with Ideogram founder and CEO Mohammad Norouzi about image generation models, design workflows, and the evolving relationship between AI and creative work. — 原文提取
   > The conversation covers Ideogram’s decision to release an open-weight model, the challenges of generating text and layouts within images, and why controllability has become an increasingly important area of research. — 原文提取
@@ -94,7 +94,7 @@ topic_confidence: 0.7142
   材料版本 `digest-material-f4890b12e7a65143756fc42a8d520d622dabf2f3ea3f7d279c4d812080831379@1`；获取方式 `http_full_text`。
   > Each generation uses credits by model and settings. When priority credits run out, you keep generating in the slow queue, except for features that need priority credits. MCP usage draws from the same subscription. — 原文提取
   > Credits work across all apps and models and cover API access with credit-based usage. — 原文提取
-- Investing in Ideogram (a16z Official Announcement) · Andreessen Horowitz (a16z) · [原站](https://a16z.com/announcement/investing-in-ideogram/) · [主体档案：a16z](../entities/labs/a16z.md) · [本地原件](../../../raw/ffb265d6ac3c29c95cdd93a79959ba9417bb7684dacb3ed4c18a26b03f681286)
+- Investing in Ideogram (a16z Official Announcement) · Andreessen Horowitz (a16z) · [原站](https://a16z.com/announcement/investing-in-ideogram/) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/ffb265d6ac3c29c95cdd93a79959ba9417bb7684dacb3ed4c18a26b03f681286)
   材料版本 `digest-material-ffb265d6ac3c29c95cdd93a79959ba9417bb7684dacb3ed4c18a26b03f681286@1`；获取方式 `http_full_text`。
   > There is no culture, country, nor period of human history where creative expression hasn’t been central. — 原文提取
   > Unfortunately, not all of us either have the time or acumen to engage deeply in creative work. This despite often engaging in tasks, whether personal or professional, where an artistic touch would help immensely. — 原文提取

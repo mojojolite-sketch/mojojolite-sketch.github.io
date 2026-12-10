@@ -7,12 +7,7 @@
 - 关联账号与官方入口：
   - X（Founders Podcast (X)）：[账号主页](https://x.com/FoundersPodcast) · 登记对象 `digest-publisher-64252ccc6a5e0b6d5257d63f` — @FoundersPodcast
 
-## 1. 关联实体网络（Verified Entity Ontology）
-
-- ← [David Senra](../people/David%20Senra.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
-
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [这档“一人播客”，让贝佐斯等亿万富翁争相追更](../../blogs/%E8%BF%99%E6%A1%A3%E2%80%9C%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E2%80%9D%EF%BC%8C%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E7%AD%89%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E4%BA%89%E7%9B%B8%E8%BF%BD%E6%9B%B4.md)
 
@@ -45,7 +40,7 @@
   > Tagline: Learn from history's greatest entrepreneurs. Studying history's greatest entrepreneurs for 10 years. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -52,7 +52,7 @@ topic_confidence: 0.8209
 
 一手材料：
 
-- From Swipe to Scale: How Tinder Became #1 · Andreessen Horowitz (a16z) · [原站](https://a16z.com/podcast/how-tinder-became-1/) · [主体档案：a16z](../entities/labs/a16z.md) / [主体档案：a16z YouTube](../entities/labs/a16z%20YouTube.md) / [主体档案：Andrew Chen (@andrewchen)](../entities/people/Andrew%20Chen%20%28%40andrewchen%29.md) · [本地原件](../../../raw/322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3)
+- From Swipe to Scale: How Tinder Became #1 · Andreessen Horowitz (a16z) · [原站](https://a16z.com/podcast/how-tinder-became-1/) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：a16z YouTube](../entities/labs/a16z%20YouTube.md) / [主体档案：Andrew Chen (@andrewchen)](../entities/people/Andrew%20Chen%20%28%40andrewchen%29.md) · [本地原件](../../../raw/322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3)
   材料版本 `digest-material-322862da49c9acc5adc2d5cca4bbc8c722d708154eb9b677fdfdd223b9bb8ac3@1`；获取方式 `http_full_text`。
   > In 1995, just 2% of couples met online. Today, that number has surged to over 50%, making online dating the top way couples connect. — 原文提取
   > about how he built an app that changed culture. Sean shares why seamless experiences matter, how startups often get marketing wrong, and how Tinder became the catalyst for online dating’s explosive growth. — 原文提取

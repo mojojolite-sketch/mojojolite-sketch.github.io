@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 43 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 104 | 90 | 48 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 11 | 12 | 11 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 26 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [👤 个人与学者 (People)](#people) | 43 | 28 | 31 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 107 | 93 | 49 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 11 | 15 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 17 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -32,6 +32,7 @@
 | PyTorch | [website](https://pytorch.org/) | [查看档案](companies/PyTorch.md) |
 | Raghu Raghuram | [rss](https://substack.com/) | [查看档案](people/Raghu%20Raghuram.md) |
 | Raghu Raghuram | [X](https://x.com/RaghuRaghuram) | [查看档案](people/Raghu%20Raghuram.md) |
+| Samsung Electronics | [website](https://news.samsung.com/global/) | [查看档案](companies/Samsung%20Electronics.md) |
 | Samuel Indyk | [arXiv](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel) | [查看档案](people/Samuel%20Indyk.md) |
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [查看档案](people/Slava%20G.%20Turyshev.md) |
 | Stephen Gaalema | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) | [查看档案](people/Stephen%20Gaalema.md) |
@@ -64,7 +65,7 @@
 | Elon Musk | [X](https://x.com/elonmusk) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +3 | 4 | 4 | 8 | 发布 FSD v15 Reality View 与 UVE 架构细节 | [查看档案](people/Elon%20Musk.md) |
 | Gerard Williams III | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Gerard%20Williams%20III.md) |
 | Guido Appenzeller | [X](https://x.com/appenz) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期主持之一。 | [查看档案](people/Guido%20Appenzeller.md) |
-| Jeff Pu 蒲得宇 (@sssjeffpu) | [X](https://x.com/sssjeffpu) | [Nvidia attempts to rebound after Huang's resi…](https://seekingalpha.com/news/4534731-nvidia-attempts-to-rebound-after-huangs-resignation-gf-joins-the-downgrade-parade) +1 | 2 | 2 | 1 | — | [查看档案](people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) |
+| Jeff Pu 蒲得宇 (@sssjeffpu) | [X](https://x.com/sssjeffpu) | [Nvidia attempts to rebound after Huang's resi…](https://seekingalpha.com/news/4534731-nvidia-attempts-to-rebound-after-huangs-resignation-gf-joins-the-downgrade-parade) | 1 | 1 | 0 | — | [查看档案](people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) |
 | Jiawei Jing | [ResearchGate](https://www.researchgate.net/search/publication?q=Jiawei+Jing+Makuhari+Development+Corporation) | [Running orbital AI data centers hot: chip lea…](https://www.researchgate.net/publication/406874564) | 1 | 1 | 2 | 围绕轨道 AI 数据中心热物理、太空碎片避让（DOI 10.21203/rs.3.rs-11500348/v1）及发射生命周期评估发表多项预… | [查看档案](people/Jiawei%20Jing.md) |
 | John Bruno | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/John%20Bruno.md) |
 | John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack & Elon Musk X Technical Thread o…](https://www.techspot.com/news/111952-john-carmack-proposes-fiber-optic-loops-high-speed.html) +1 | 2 | 2 | 4 | — | [查看档案](people/John%20Carmack.md) |
@@ -160,6 +161,7 @@
 | Montage Technology | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Montage%20Technology.md) |
 | MTU Aero Engines | [Official Website](https://www.mtu.de/) | [MTU Aero Engines JT8D-200 Official Technical …](https://www.mtu.de/engines/commercial-aircraft-engines/narrowbody-and-regional-jets/jt8d-200/) +2 | 1 | 3 | 2 | 普惠 JT8D-200（12.5%）、PW2000（21.2%）与 IAE V2500（16%）风险收益共担合作伙伴 | [查看档案](companies/MTU%20Aero%20Engines.md) |
 | Mynaric | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mynaric.md) |
+| Nanya Technology | [website](https://www.nanya.com/) | [Nanya Technology Reports Results for the Thir…](https://www.nanya.com/Content/InvestorCalendar/6729_20261012_Press%20Release_NTC%203Q26%20Financial%20Report.pdf) | 1 | 1 | 2 | 南亚科技股份有限公司（TWSE: 2408）官方投资者页面 | [查看档案](companies/Nanya%20Technology.md) |
 | NAURA | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/NAURA.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
 | NuvaCore | [Official Site](https://nuvacore.ai/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) +1 | 1 | 2 | 3 | 管理层履历与工程分工一手档案 | [查看档案](companies/NuvaCore.md) |
@@ -180,6 +182,7 @@
 | Rocket Lab | [Official Website](https://www.rocketlabcorp.com/)、[Investor Relations](https://investors.rocketlabcorp.com/)、[GitHub](https://github.com/rocketlab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +3 | 2 | 4 | 5 | 航天发射与太空系统主体官网 发布 GEOST 收购交割公告的官方 IR 渠道 官方代码托管入口。 | [查看档案](companies/Rocket%20Lab.md) |
 | Rocket Lab (X) | [X](https://x.com/RocketLab) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 发布发射任务实时动态与硬件测试进展。 | [查看档案](companies/Rocket%20Lab%20%28X%29.md) |
 | RTX | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/RTX.md) |
+| Samsung Electronics | [website](https://news.samsung.com/global/) | [Samsung Electronics Announces Third Quarter 2…](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) | 1 | 1 | 2 | 三星电子官方全球新闻与季度财报发布站 | [查看档案](companies/Samsung%20Electronics.md) |
 | SB Energy | [机构官网](https://sbenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +1 | 2 | 2 | 4 | 软银集团旗下能源与AI数据中心基础设施开发平台 | [查看档案](companies/SB%20Energy.md) |
 | SemiAnalysis | [website](https://semianalysis.com/) | [Nvidia and the World Without Jensen](https://semianalysis.com/p/nvidia-and-the-world-without-jensen) +1 | 2 | 2 | 4 | 半导体与 AI 基础设施研究机构 SemiAnalysis 主站 | [查看档案](companies/SemiAnalysis.md) |
 | SK Hynix | [website](https://news.skhynix.com/) | [SK hynix Announces 3Q26 Financial Results](https://news.skhynix.com/en/q3-2026-business-results/) | 1 | 1 | 1 | 官方季度业绩与产能公告站点 | [查看档案](companies/SK%20Hynix.md) |
@@ -195,12 +198,13 @@
 | Vantage Data Centers | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Vantage%20Data%20Centers.md) |
 | Veolia | [Official IR](https://www.veolia.com/en/veolia-group/finance) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025… | [查看档案](companies/Veolia.md) |
 | Vertiv Holdings | [Investor Relations](https://investors.vertiv.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/Vertiv%20Holdings.md) |
+| Winbond Electronics | [website](https://www.winbond.com/) | [Winbond Announces Q3 2026 Business Results](https://www.winbond.com/hq/about-winbond/news-and-events/news/news00593.html?__locale=en) | 1 | 1 | 2 | 华邦电子股份有限公司官方投资者与新闻发布站 | [查看档案](companies/Winbond%20Electronics.md) |
 | WNT Energy Inc. | [Official Website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +1 | 3 | 2 | 7 | CTO Tony Hwong（Tony老师傅）所属能源开发与工程咨询主体 | [查看档案](companies/WNT%20Energy%20Inc..md) |
 | Xylem | [Official IR / SEC Filings](https://www.xylem.com/en-us/investors/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gosse… | [查看档案](companies/Xylem.md) |
 | YMTC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/YMTC.md) |
 | 中科星图 | [机构官网](https://www.geovis.com.cn/) | [中科星图股份有限公司关于拟与关联方共同投资设立参股公司暨关联交易的公告](http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/688568_20261016_SZAU.pdf) | 1 | 1 | 3 | • 数字地球与空天信息软件企业，科创板上市。 • 业务覆盖特种领域、智慧政府、气象生态及云服务。 • 市值约200亿元（2026年口径），未… | [查看档案](companies/%E4%B8%AD%E7%A7%91%E6%98%9F%E5%9B%BE.md) |
 | 国星宇航 | [机构官网](https://www.adaspace.com/) | [成都国星宇航科技股份有限公司 聆讯后资料集](https://www1.hkexnews.hk/app/sehk/2026/108536/documents/sehk26102900163_c.pdf) | 1 | 1 | 2 | • 商业卫星研制与星基解决方案独角兽，赴港上市。 • 研制AI大模型智算卫星，运营星算计划星座。 • 2026年4月Pre-IPO轮融资投后… | [查看档案](companies/%E5%9B%BD%E6%98%9F%E5%AE%87%E8%88%AA.md) |
-| 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [GF SECURITIES Lowers Forecast for DRAM Price …](https://longbridge.com/en/news/306912924) | 1 | 1 | 1 | 广发证券香港机构主页 | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
+| 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [GF SECURITIES Lowers Forecast for DRAM Price …](https://longbridge.com/en/news/306912924) | 2 | 1 | 3 | 广发证券香港机构主页 | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
 | 纬颖科技 | [机构官网](https://www.wiwynn.com/) | [Wiwynn, Ayar Labs, and GUC Advance Co-Package…](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026) | 1 | 1 | 2 | • 云端IT基础设施与服务器ODM厂商，纬创集团旗下。 • 提供超大规模数据中心机架级计算、存储与液冷系统。 • 台湾上市公司（2382.T… | [查看档案](companies/%E7%BA%AC%E9%A2%96%E7%A7%91%E6%8A%80.md) |
 | 蓝箭航天 | [机构官网](https://www.landspace.com/) | [朱雀二号改进型遥四运载火箭一箭十星任务取得圆满成功](https://www.landspace.com/news-detail.html?itemid=78) | 1 | 1 | 3 | • 国内民营运载火箭企业，主研液氧甲烷火箭。 • 研制朱雀二号、朱雀三号，提供常态商业发射。 • 估值/市值未披露。 | [查看档案](companies/%E8%93%9D%E7%AE%AD%E8%88%AA%E5%A4%A9.md) |
 
@@ -211,7 +215,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +2 | 3 | 3 | 5 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | Andreessen Horowitz official website The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | Baron Capital | [机构官网](https://www.baroncapitalgroup.com/) | [33rd Annual Baron Investment Conference: Elon…](https://www.baroncapitalgroup.com/) | 1 | 1 | 2 | • 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月3… | [查看档案](funds/Baron%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) | 1 | 1 | 3 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
@@ -230,7 +234,6 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [website](https://a16z.com/) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | The a16z Show 播客主办机构官网 | [查看档案](labs/a16z.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) +1 | 2 | 2 | 4 | Andreessen Horowitz 官方视频播客发布频道 | [查看档案](labs/a16z%20YouTube.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [China AI: DeepSeek + Huawei - Is there any CU…](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03) | 1 | 1 | 4 | Global Digital Assets 研报发布机构主体 | [查看档案](labs/Bernstein.md) |
 | Bloomberg | [Official Site](https://www.bloomberg.com/) | [Weekend Listen: Apple’s Former Chief Chip Arc…](https://podcasts.apple.com/gb/podcast/weekend-listen-apples-former-chief-chip-architect-on/id1611767434?i=1000801895131) | 1 | 1 | 3 | Power On / Bloomberg Tech 节目发布方 | [查看档案](labs/Bloomberg.md) |
@@ -246,7 +249,7 @@
 | TechCrunch | [Official Site](https://techcrunch.com/) | [Next-gen CPU startup Nuvacore hits \$2.2B val…](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/) | 1 | 1 | 3 | 美国科技创投报道媒体 | [查看档案](labs/TechCrunch.md) |
 | Thailand BOI | [Thailand Board of Investment Official Site](https://www.boi.go.th/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 泰国国家投资审批与数字基建招商主管机构。 | [查看档案](labs/Thailand%20BOI.md) |
 | The Next Platform | [媒体官网](https://www.thenextplatform.com/) | [Qualcomm HBC Demonstrates AI Inference Leader…](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-demonstrates-ai-inference-leadership-with-validated-silicon) | 1 | 1 | 3 | • 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架… | [查看档案](labs/The%20Next%20Platform.md) |
-| TrendForce 集邦咨询 | [website](https://www.trendforce.com/) | [GF SECURITIES Lowers Forecast for DRAM Price …](https://longbridge.com/en/news/306912924) +4 | 3 | 5 | 5 | 独立半导体市场研究机构 | [查看档案](labs/TrendForce%20%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A2.md) |
+| TrendForce 集邦咨询 | [website](https://www.trendforce.com/) | [TrendForce Press Release (2026-11-25): Changi…](https://www.trendforce.com/presscenter/news/20261125-13321.html) +4 | 4 | 5 | 7 | 独立半导体市场研究机构 | [查看档案](labs/TrendForce%20%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A2.md) |
 | U.S. Energy Information Administration (EIA) | [Official Website](https://www.eia.gov/) | [U.S. EIA: Ohio Natural Gas Marketed Productio…](https://www.eia.gov/dnav/ng/hist/n9050oh2m.htm) | 1 | 1 | 3 | 美国联邦能源统计权威机构 | [查看档案](labs/U.S.%20Energy%20Information%20Administration%20%28EIA%29.md) |
 | University of Chinese Academy of Sciences | [Official Site](https://www.ucas.ac.cn/) | [MFlashKV: LLM Model and Storage Infrastructur…](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) | 1 | 1 | 3 | 中国科学院大学官方主页 | [查看档案](labs/University%20of%20Chinese%20Academy%20of%20Sciences.md) |
 | University of Tokyo (Nakajima Lab) | [高校官方主页](https://www.u-tokyo.ac.jp/en/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yas… | [查看档案](labs/University%20of%20Tokyo%20%28Nakajima%20Lab%29.md) |

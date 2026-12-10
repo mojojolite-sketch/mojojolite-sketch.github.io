@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 12 | 6 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 37 | 42 | 26 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 39 | 49 | 28 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 26 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 24 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -32,6 +32,7 @@
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | Localhost Research | [website](https://lclhost.org/) | [查看档案](labs/Localhost%20Research.md) |
 | Morningstar | [web](https://www.morningstar.com/) | [查看档案](companies/Morningstar.md) |
+| Nuvve Holding Corp. | [Official IR](https://investors.nuvve.com/) | [查看档案](companies/Nuvve%20Holding%20Corp..md) |
 | Office of the Comptroller of the Currency (OCC) | [Official Website](https://www.occ.gov/) | [查看档案](labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) |
 | PostQuantum | [website](https://postquantum.com/) | [查看档案](labs/PostQuantum.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
@@ -55,7 +56,7 @@
 | Aaron S. Ahola | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Aaron%20S.%20Ahola.md) |
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
-| David Senra | [website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra 官方访谈逐字稿发布主站 发布 Why Great Founders Obsess Over Every Dollar… | [查看档案](people/David%20Senra.md) |
+| David Senra | [website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra official website 发布 Why Great Founders Obsess Over Every D… | [查看档案](people/David%20Senra.md) |
 | Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
 | Leopold Aschenbrenner | — | 待补 | 1 | 0 | 7 | — | [查看档案](people/Leopold%20Aschenbrenner.md) |
@@ -84,14 +85,16 @@
 | CyrusOne | [Official Site](https://www.cyrusone.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | CyrusOne | [查看档案](companies/CyrusOne.md) |
 | Erebor | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Erebor.md) |
 | Fanatics | [Official Site](https://www.fanatics.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | Fanatics Commerce、Collectibles 与 Betting 主入口 | [查看档案](companies/Fanatics.md) |
+| Founders Podcast | [website](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | Founders Podcast official website | [查看档案](companies/Founders%20Podcast.md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/G-Research.md) |
 | GameStop | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GameStop.md) |
 | HSBC | [Official Site](https://www.hsbc.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | HSBC Holdings plc | [查看档案](companies/HSBC.md) |
 | Hyperliquid | [Official Site](https://hyperliquid.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Hyperliquid Layer-1 protocol official site | [查看档案](companies/Hyperliquid.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections)、[website](https://www.iconnections.io/) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | TomorrowX Summit 官方频道 LP-GP 资本对接平台与 TomorrowX Summit 主办方 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
-| Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) | 1 | 1 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
+| Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) +3 | 2 | 4 | 2 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | Morningstar | [web](https://www.morningstar.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 1 | 1 | 7 | — | [查看档案](companies/Morningstar.md) |
+| Nuvve Holding Corp. | [Official IR](https://investors.nuvve.com/) | [Nuvve Holding Corp. Form 8-K Exhibit 10.1: Pu…](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm) +1 | 1 | 2 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Nuvve%20Holding%20Corp..md) |
 | Personalis | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Personalis.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [Robinhood Markets, Inc. Form 10-Q (Q3 2026, P…](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) +5 | 1 | 6 | 3 | Robinhood 官方 IR 入口 | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
@@ -139,7 +142,7 @@
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [Business Breakdowns Episode 151: Vulcan Mater…](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Ethereum Foundation | [website](https://blog.ethereum.org/) | [PQAI #0: Preparing Ethereum for a post-quantu…](https://blog.ethereum.org/2026/11/23/pqai-0) | 1 | 1 | 4 | PQAI #0 路线文章官方发布站点 | [查看档案](labs/Ethereum%20Foundation.md) |
 | Financial Times | [Official Site](https://www.ft.com/) | [The Reclusive Quant Billionaire Coming into t…](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) | 1 | 1 | 2 | — | [查看档案](labs/Financial%20Times.md) |
-| Founders Podcast | [website](https://www.founderspodcast.com/)、[YouTube](https://www.youtube.com/@FoundersPodcast) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra 创办并主持的商业史与创始人研究播客官网 同源播客主品牌账号 | [查看档案](labs/Founders%20Podcast.md) |
+| Founders Podcast | [YouTube](https://www.youtube.com/@FoundersPodcast) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | 同源播客主品牌账号 | [查看档案](labs/Founders%20Podcast.md) |
 | Localhost Research | [website](https://lclhost.org/) | [NAEST: Nested FAEST for Post-Quantum Bitcoin …](https://lclhost.org/blog/naest/) | 1 | 1 | 4 | NAEST 提案发布机构 | [查看档案](labs/Localhost%20Research.md) |
 | MarketWatch | [web](https://www.marketwatch.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 1 | 1 | 7 | — | [查看档案](labs/MarketWatch.md) |
 | NIST | [website](https://www.nist.gov/) | [NIST Releases First 3 Finalized Post-Quantum …](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards) | 1 | 1 | 4 | 联邦后量子密码标准发布机构 | [查看档案](labs/NIST.md) |

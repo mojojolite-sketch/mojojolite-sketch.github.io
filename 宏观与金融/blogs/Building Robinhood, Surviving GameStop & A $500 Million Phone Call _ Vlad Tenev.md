@@ -70,7 +70,7 @@ topic_confidence: 0.8222
 
 一手材料：
 
-- Building Robinhood, Surviving GameStop & A \$500 Million Phone Call | Vlad Tenev · Founders Podcast · [原站](https://www.davidsenra.com/episode/vlad-tenev) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb)
+- Building Robinhood, Surviving GameStop & A \$500 Million Phone Call | Vlad Tenev · Founders Podcast · [原站](https://www.davidsenra.com/episode/vlad-tenev) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb)
   材料版本 `digest-material-81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb@1`；获取方式 `tg_approved_full_text`。
   > Vlad Tenev is the co-founder and CEO of Robinhood. He was born in Bulgaria in 1987 and moved to the US at age five, a few years before hyperinflation wiped out his grandparents' savings. — 原文提取
   > It was like, well, first they asked for 3 billion, then it was 1.8. We didn't have that much money. Maybe it was a little bit more than that, but definitely not 3 billion. 1.8 would have been tough. — 原文提取

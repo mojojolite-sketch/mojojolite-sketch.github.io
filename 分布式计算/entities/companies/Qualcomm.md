@@ -18,7 +18,7 @@
 
 - → [Nuvia](../companies/Nuvia.md) · 并购 / 接盘 · Oryon 服务器 CPU 核心，14亿美元 [2021-03-01..至今]（rule_verified/verified）
 - ← [TSMC](../companies/TSMC.md) · 供应 / 服务 · 3nm 逻辑代工与 W2W 晶圆级键合 · 3nm base logic die foundry and W2W bonding for HBC（rule_verified/verified）
-- ← Samsung Electronics · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
+- ← [Samsung Electronics](../companies/Samsung%20Electronics.md) · 供应 / 服务 · Custom stacked LPDDR5X wafers for HBC（rule_verified/verified）
 - ← Irwin Jacobs · 创立 · Co-founder [1985-07-01..至今]（rule_verified/verified）
 - ← [Cristiano Amon](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Cristiano%20Amon.md) · 任职 / 隶属 · President & CEO [2021-06-30..至今]（decision1_verified/verified）
 - → [Meta](../companies/Meta.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）

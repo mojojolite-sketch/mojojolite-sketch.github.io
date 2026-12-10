@@ -23,7 +23,7 @@
 - ← Matteo Danieli · 创立 · Co-Founder, Director & Head of Product [2013-01-01..至今]（rule_verified/verified）
 - → Evernote · 并购 / 接盘（rule_verified/verified）
 - ← Baillie Gifford · 投资 / 领投 [2026-08-03..至今]（rule_verified/verified）
-- ← Berkshire Hathaway · 投资 / 领投 · \$930M [2026-07-01..至今]（rule_verified/verified）
+- ← [Berkshire Hathaway](../../../BookList/entities/companies/Berkshire%20Hathaway.md) · 投资 / 领投 · \$930M [2026-07-01..至今]（rule_verified/verified）
 - ← Joshua Motta · 任职 / 隶属 · Independent Director [2025-09-01..至今]（rule_verified/verified）
 - ← Luca Ferrari · 创立 · Co-Founder & CEO [2013-01-01..至今]（rule_verified/verified）
 - → [Airtable](../companies/Airtable.md) · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）

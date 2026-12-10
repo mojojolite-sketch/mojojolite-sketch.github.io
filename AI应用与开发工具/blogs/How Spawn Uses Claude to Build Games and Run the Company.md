@@ -91,7 +91,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 一手材料：
 
-- How Spawn Uses Claude to Build Games and Run the Company · a16z · YouTube频道 · [原站](https://www.youtube.com/watch?v=5SLCzk56hb8) · [主体档案：a16z](../entities/labs/a16z.md) / [主体档案：a16z YouTube](../entities/labs/a16z%20YouTube.md) · [本地原件](../../../raw/263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f)
+- How Spawn Uses Claude to Build Games and Run the Company · a16z · YouTube频道 · [原站](https://www.youtube.com/watch?v=5SLCzk56hb8) · [主体档案：a16z](../entities/funds/a16z.md) / [主体档案：a16z YouTube](../entities/labs/a16z%20YouTube.md) · [本地原件](../../../raw/263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f)
   材料版本 `digest-material-263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 a16z's Anish Acharya and Josh Elman interview Spawn founder Jacob Sansbury on running a lean ~10-person game studio powered by Claude agent swarms for coding, testing, and live game generation. — 原文提取
 - What we're building | Spawn (含 Spawn 7、Savi、Creator Fund 与 Agents 文档) · Spawn · [原站](https://spawn.co/about) · [主体档案：Spawn](../entities/companies/Spawn.md) · [本地原件](../../../raw/c14328bf66cff755a3d46c3e9c252d5006e90afc024baec85ba65d04139ea273)

@@ -68,11 +68,11 @@ topic_confidence: 0.8308
 
 一手材料：
 
-- Founders Podcast Official Hub & Episode Catalog (David Senra) · Founders Podcast (David Senra) · [原站](https://www.founderspodcast.com/) · [主体档案：Founders Podcast YouTube](../entities/companies/Founders%20Podcast%20YouTube.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：Founders Podcast (X)](../entities/labs/Founders%20Podcast%20%28X%29.md) · [本地原件](../../../raw/88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd)
+- Founders Podcast Official Hub & Episode Catalog (David Senra) · Founders Podcast (David Senra) · [原站](https://www.founderspodcast.com/) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：Founders Podcast YouTube](../entities/companies/Founders%20Podcast%20YouTube.md) / [主体档案：Founders Podcast (X)](../entities/labs/Founders%20Podcast%20%28X%29.md) · [本地原件](../../../raw/88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd)
   材料版本 `digest-material-88060ebb6196ed918b0f0399dada331eda9168d7e6a582b5d76c0a5fcc1e44dd@1`；获取方式 `http_full_text`。
   > Tagline: Learn from history's greatest entrepreneurs. Studying history's greatest entrepreneurs for 10 years. — 原文提取
   > Navigation: Episodes (/#archive), Books (Amazon curated list), Founders Notes & Ask Sage (/sage), Newsletter (https://davidsenra.substack.com/). — 原文提取
-- Founders Notes & Ask Sage — AI Assistant Built From 400+ Biographies (\$1,500 Lifetime) · Founders Podcast (David Senra) · [原站](https://www.founderspodcast.com/sage) · [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) · [本地原件](../../../raw/7c7ea9053354649cbe9de790e5d6b4e4747311fffe7a65e1245f550003916f4a)
+- Founders Notes & Ask Sage — AI Assistant Built From 400+ Biographies (\$1,500 Lifetime) · Founders Podcast (David Senra) · [原站](https://www.founderspodcast.com/sage) · [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) · [本地原件](../../../raw/7c7ea9053354649cbe9de790e5d6b4e4747311fffe7a65e1245f550003916f4a)
   材料版本 `digest-material-7c7ea9053354649cbe9de790e5d6b4e4747311fffe7a65e1245f550003916f4a@1`；获取方式 `http_full_text`。
   > Pull up any idea from Founders at the moment you need it. — 原文提取
   > Sage has read every note and highlight from every book covered on the podcast and the transcript from every episode. — 原文提取

@@ -18,7 +18,7 @@
 
 - → Databricks · 供应 / 服务（rule_verified/verified）
 - ← [Peak XV Partners](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/funds/Peak%20XV%20Partners.md) · 投资 / 领投 · \$6.5M · Seed Lead（rule_verified/verified）
-- → [a16z](../labs/a16z.md) · 合作 / 联合研发 · Joint B2A personal agent shopping study (11,307 runs) [2026-11-10..至今]（rule_verified/verified）
+- → [a16z](../funds/a16z.md) · 合作 / 联合研发 · Joint B2A personal agent shopping study (11,307 runs) [2026-11-10..至今]（rule_verified/verified）
 - → [Google](../companies/Google.md) · 供应 / 服务（rule_verified/verified）
 - → [NVIDIA](../companies/NVIDIA.md) · 供应 / 服务（rule_verified/verified）
 - → [Vercel](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Vercel.md) · 供应 / 服务（rule_verified/verified）

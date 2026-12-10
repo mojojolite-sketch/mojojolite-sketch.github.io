@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：David Senra 官方访谈逐字稿发布主站 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页 David Senra 官方 YouTube 频道
+- 核心定位与说明：David Senra official website 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页 David Senra 官方 YouTube 频道
 - 关联账号与官方入口：
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口
@@ -11,7 +11,7 @@
   - apple\_podcasts（David Senra）：[账号主页](https://podcasts.apple.com/us/podcast/david-senra/id1836497887) · 登记对象 `digest-publisher-2184b9de732716159615cb71` — Apple Podcasts David Senra 主页
   - rss（David Senra）：[账号主页](https://feeds.megaphone.fm/david-senra) · 登记对象 `digest-publisher-171d6162f8d2ca52cb958850` — David Senra 节目可自动采集 RSS 源
   - spotify（David Senra）：[账号主页](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) · 登记对象 `digest-publisher-03e8e8f09f080bfc6dfa92ad` — Spotify David Senra 主页
-  - website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra 官方访谈逐字稿发布主站
+  - website（David Senra）：[机构／作者主页](https://www.davidsenra.com/) · 登记对象 `digest-publisher-fbc163c4f67d830fa21dde5b` — David Senra official website
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -20,12 +20,7 @@
 - 媒体与变现矩阵：2016 年 9 月在厨房以 \$100 麦克风创办 Founders，十年精读 415 本传记（465 期）；2025 年 9 月联合 Scicomm Media 推出同名重资产访谈节目（对谈 Tobi Lütke、Brian Armstrong、Marc Andreessen 等），并推出 \$1,500 买断的 Ask Sage AI 知识库，曾拒绝超 \$50M 收购要约（详见 [Fortune 人物特写](https://fortune.com/2026/07/05/how-david-senra-built-founders-podcast-powerful-ceos-spotify-bezos-coinbase-ramp-tbpn/)）。
 <!-- curated-profile:end -->
 
-## 1. 关联实体网络（Verified Entity Ontology）
-
-- → [Founders Podcast](../labs/Founders%20Podcast.md) · 任职 / 隶属 · Host & Creator（rule_verified/verified）
-
-
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [深度｜Instinct 创始人 Noah：Token 消耗已降到十分之一，再过 12-18 个月，个人 Agent 的算力成本可以忽略](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9CInstinct%20%E5%88%9B%E5%A7%8B%E4%BA%BA%20Noah%EF%BC%9AToken%20%E6%B6%88%E8%80%97%E5%B7%B2%E9%99%8D%E5%88%B0%E5%8D%81%E5%88%86%E4%B9%8B%E4%B8%80%EF%BC%8C%E5%86%8D%E8%BF%87%2012-18%20%E4%B8%AA%E6%9C%88%EF%BC%8C%E4%B8%AA%E4%BA%BA%20Agent%20%E7%9A%84%E7%AE%97%E5%8A%9B%E6%88%90%E6%9C%AC%E5%8F%AF%E4%BB%A5%E5%BF%BD%E7%95%A5.md)
 
@@ -118,7 +113,7 @@
   > If you can find a way of taking 60% of your costs, which typically live in sales, marketing, and customer support, take them down to 20, you could be a 40% operating margin business. That was my insight. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Intersect Power](../companies/Intersect%20Power.md) · 供应 / 服务 [2026-11-12..至今]（rule_verified/verified）
-- ← [a16z](../labs/a16z.md) · 投资 / 领投 · Series B (\$140M co-lead) [2026-02-01..至今]（rule_verified/verified）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投 · Series B (\$140M co-lead) [2026-02-01..至今]（rule_verified/verified）
 - ← Drew Baglino · 创立 · Founder & CEO [2024-01-01..至今]（rule_verified/verified）
 - ← Breakthrough Energy Ventures · 投资 / 领投 · Series B (\$140M co-lead) [2026-02-01..至今]（rule_verified/verified）
 

@@ -73,7 +73,7 @@ topic_confidence: 0.7462
   材料版本 `digest-material-e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46@1`；获取方式 `tg_approved_rss_full_text`。
   > What if one of healthcare’s most powerful interventions isn’t a drug, but food? Originally recorded in 2020, this conversation looks at how nutrition could help prevent and manage chronic disease while lowering healthcare costs. — 原文提取
   > Julie Yoo speaks with Dr. Andrea Feinberg and Plated co-founder Josh Hix about food insecurity, medically tailored meals, reimbursement, and why access and convenience can matter as much as knowing what’s healthy. — 原文提取
-- Investing in Season Health · a16z · [原站](https://a16z.com/announcement/investing-in-season-health/) · [主体档案：a16z](../entities/labs/a16z.md) · [本地原件](../../../raw/c9076872d8a0011e8c69ab003aae5eaac446d8de818a0a3badf4b1d44a2762d4)
+- Investing in Season Health · a16z · [原站](https://a16z.com/announcement/investing-in-season-health/) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/c9076872d8a0011e8c69ab003aae5eaac446d8de818a0a3badf4b1d44a2762d4)
   材料版本 `digest-material-c9076872d8a0011e8c69ab003aae5eaac446d8de818a0a3badf4b1d44a2762d4@1`；获取方式 `http_full_text`。
   > Title: Investing in Season Health Author: Julie Yoo (a16z Bio + Health) Date: 2022-04-04 URL: https://a16z.com/announcement/investing-in-season-health/  Investing in Season Health Julie Yoo Posted April 4, 2022 Subscribe Share — 原文提取
   > chronic diseases. While these programs may address nutrition through content and coaching, they generally don&rsquo;t address the actual attainment of healthy foods, tailored to the patient&rsquo;s specific health needs and — 原文提取

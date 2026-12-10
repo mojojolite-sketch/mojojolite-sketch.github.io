@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：完整HTML清洗提取文本共72,670字符 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
+- 核心定位与说明：Scale AI Labs 官方博客 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
 - 关联账号与官方入口：
-  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045` — 完整HTML清洗提取文本共72,670字符
+  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045` — Scale AI Labs 官方博客
   - 公司官网（Scale AI）：[机构／作者主页](https://scale.com/) · 登记对象 `digest-publisher-07988b08822af96329575969` — 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
 
 <!-- curated-profile:begin -->
@@ -25,11 +25,15 @@
 - ← [Jade Choghari](../people/Jade%20Choghari.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - → [Universal Robots](../companies/Universal%20Robots.md) · 联合发布 UR AI Trainer（依托 100,000+ 存量协作臂主从遥操数采） [2026-03-16..至今]（decision1_verified/verified）
 - ← Sahil Bhaiwala · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Razvan-Gabriel Dumitru · 任职 / 隶属 · Researcher（rule_verified/verified）
 - → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
 - ← [Xingang Guo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
+- ← Edgar Arakelyan · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← Isaac Ng · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
 - → Emory University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
 - → [Stanford University](../labs/Stanford%20University.md) · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
+- → [Daytona](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Daytona.md) · 合作 / 联合研发 · sandbox\_compute\_infrastructure [2026-12-01..至今]（rule_verified/verified）
 - → Center for AI Safety (CAIS) · 合作 / 联合研发 · benchmark [2025-01-24..至今]（human_certified/verified）
 - ← Yunzhong He · 任职 / 隶属 · Research [2026-10-14..至今]（human_certified/verified）
 

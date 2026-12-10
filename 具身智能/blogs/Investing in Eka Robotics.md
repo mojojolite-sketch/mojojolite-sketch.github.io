@@ -87,7 +87,7 @@ Eka Robotics 采用物理仿真器中的大规模强化学习（Reinforcement Le
 
 一手材料：
 
-- Investing in Eka Robotics · Andreessen Horowitz (a16z) · [原站](https://a16z.com/investing-in-eka-robotics/) · [主体档案：a16z](../entities/labs/a16z.md) · [本地原件](../../../raw/75d7c5af64e42053c08c099956c32d1da576f23a083ce04d94202c16889b889f)
+- Investing in Eka Robotics · Andreessen Horowitz (a16z) · [原站](https://a16z.com/investing-in-eka-robotics/) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/75d7c5af64e42053c08c099956c32d1da576f23a083ce04d94202c16889b889f)
   材料版本 `digest-material-75d7c5af64e42053c08c099956c32d1da576f23a083ce04d94202c16889b889f@1`；获取方式 `web_search_verified_primary`。
   > While modern vision, language, and world models help robots understand what to do, knowing what should happen is not physically making it happen. — 原文提取
   > Eka builds a proprietary Vision-Force-Action (VFA) model co-designed with force-sensing grippers, controllers, and hardware so physical contact itself serves as a native feedback signal—allowing real-time slip correction, surface contact localization, and resistance-adaptive insertion without per-part engineering retuning. — 原文提取

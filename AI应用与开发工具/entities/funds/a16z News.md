@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：—
+- 核心定位与说明：a16z News Substack publication
 - 关联账号与官方入口：
-  - Substack（a16z News）：[账号主页](https://www.a16z.news/) · 登记对象 `digest-publisher-177a7194f3c0c1dd86913eff`
+  - Substack（a16z News）：[账号主页](https://www.a16z.news/) · 登记对象 `digest-publisher-177a7194f3c0c1dd86913eff` — a16z News Substack publication
 
 ## 1. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 

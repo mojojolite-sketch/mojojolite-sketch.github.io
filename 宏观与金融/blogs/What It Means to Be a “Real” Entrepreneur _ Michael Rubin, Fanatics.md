@@ -60,7 +60,7 @@ topic_confidence: 0.495
 
 一手材料：
 
-- What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/michael-rubin) · [主体档案：Fanatics](../entities/companies/Fanatics.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) / [主体档案：David Senra](../entities/people/David%20Senra.md) · [本地原件](../../../raw/c76c6e71a5a607ab6ea34fe7d504708c18de3c11b410efac485e62df311bb2c1)
+- What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics · David Senra (Founders Podcast) · [原站](https://www.davidsenra.com/episode/michael-rubin) · [主体档案：Fanatics](../entities/companies/Fanatics.md) / [主体档案：Founders Podcast](../entities/companies/Founders%20Podcast.md) / [主体档案：Founders Podcast](../entities/labs/Founders%20Podcast.md) · [本地原件](../../../raw/c76c6e71a5a607ab6ea34fe7d504708c18de3c11b410efac485e62df311bb2c1)
   材料版本 `digest-material-c76c6e71a5a607ab6ea34fe7d504708c18de3c11b410efac485e62df311bb2c1@1`；获取方式 `http_full_text`。
   > Michael Rubin is the founder and CEO of Fanatics. — 原文提取
   > . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. — 原文提取

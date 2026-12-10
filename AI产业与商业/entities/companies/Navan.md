@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [a16z](../labs/a16z.md) · 投资 / 领投（rule_verified/verified）
+- ← [a16z](../funds/a16z.md) · 投资 / 领投（rule_verified/verified）
 - ← Ariel Cohen · 创立 · Co-Founder & CEO（rule_verified/verified）
 - ← Ilan Twig · 创立 · Co-Founder & CTO（rule_verified/verified）
 
