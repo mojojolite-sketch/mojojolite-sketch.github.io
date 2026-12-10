@@ -235,27 +235,11 @@
       } catch (_e) {}
     }
 
-    function injectTopbarBtn() {
-      const topbarRight = document.querySelector('.site-topbar .topbar-right');
-      if (!topbarRight || document.getElementById('rw-global-search-btn')) return;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'topbar-search-btn';
-      btn.id = 'rw-global-search-btn';
-      btn.setAttribute('aria-label', '检索全站 (⌘K)');
-      btn.innerHTML =
-        '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
-        '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
-        '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
-        '</svg>' +
-        '<span class="topbar-search-txt">检索全站…</span>' +
-        '<kbd class="topbar-search-kbd">⌘K</kbd>';
-      btn.addEventListener('click', openModal);
-      topbarRight.insertBefore(btn, topbarRight.firstChild);
-    }
-
-    let dialogEl = null;
+    let boxEl = null;
     let inputEl = null;
+    let clearEl = null;
+    let kbdEl = null;
+    let dropEl = null;
     let resultsEl = null;
     let statusEl = null;
     let indexPromise = null;
@@ -263,6 +247,7 @@
     let scopeMode = 'all';
     let activeIdx = 0;
     let lastMatches = [];
+    let isOpen = false;
 
     function buildDomFallbackItems() {
       const out = [];
@@ -334,89 +319,15 @@
       return indexPromise;
     }
 
-    function ensureDialog() {
-      if (dialogEl) return dialogEl;
-      dialogEl = document.createElement('dialog');
-      dialogEl.id = 'rw-search-dialog';
-      dialogEl.className = 'rw-search-dialog';
-      dialogEl.setAttribute('aria-label', '全局检索');
-      const scopeHtml = curSector
-        ? '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
-          '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>'
-        : '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>';
-      dialogEl.innerHTML =
-        '<div class="rw-search-head">' +
-          '<svg class="rw-search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
-            '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
-            '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
-          '</svg>' +
-          '<input type="search" id="rw-search-input" class="rw-search-input" placeholder="搜索导读标题、公司、人物、信源或技术词…" autocomplete="off" />' +
-          '<button type="button" class="rw-search-close" id="rw-search-close">ESC</button>' +
-        '</div>' +
-        '<div class="rw-search-bar">' +
-          '<div class="rw-search-scopes" id="rw-search-scopes">' + scopeHtml + '</div>' +
-          '<span class="rw-search-status" id="rw-search-status">加载索引中…</span>' +
-        '</div>' +
-        '<div class="rw-search-list" id="rw-search-list" role="listbox"></div>' +
-        '<div class="rw-search-foot"><span>↑ ↓ 选择 · Enter 跳转 · Esc 关闭</span><span>快捷键 ⌘K / /</span></div>';
-      document.body.appendChild(dialogEl);
-
-      inputEl = document.getElementById('rw-search-input');
-      resultsEl = document.getElementById('rw-search-list');
-      statusEl = document.getElementById('rw-search-status');
-
-      dialogEl.addEventListener('click', function (ev) {
-        if (ev.target === dialogEl) closeModal();
-      });
-      document.getElementById('rw-search-close')?.addEventListener('click', closeModal);
-      dialogEl.querySelectorAll('[data-rw-scope]').forEach(function (b) {
-        b.addEventListener('click', function () {
-          scopeMode = b.getAttribute('data-rw-scope') || 'all';
-          dialogEl.querySelectorAll('[data-rw-scope]').forEach(function (x) {
-            x.classList.toggle('is-active', x === b);
-          });
-          activeIdx = 0;
-          renderResults();
-          inputEl?.focus();
-        });
-      });
-      inputEl?.addEventListener('input', function () {
-        activeIdx = 0;
-        renderResults();
-      });
-      inputEl?.addEventListener('keydown', function (ev) {
-        if (ev.key === 'ArrowDown') {
-          ev.preventDefault();
-          if (lastMatches.length) {
-            activeIdx = (activeIdx + 1) % lastMatches.length;
-            syncActiveRow();
-          }
-        } else if (ev.key === 'ArrowUp') {
-          ev.preventDefault();
-          if (lastMatches.length) {
-            activeIdx = (activeIdx - 1 + lastMatches.length) % lastMatches.length;
-            syncActiveRow();
-          }
-        } else if (ev.key === 'Enter') {
-          if (lastMatches[activeIdx]) {
-            ev.preventDefault();
-            navigateTo(lastMatches[activeIdx]);
-          }
-        }
-      });
-      resultsEl?.addEventListener('click', function (ev) {
-        const row = ev.target.closest('[data-rw-idx]');
-        if (!row) return;
-        ev.preventDefault();
-        const item = lastMatches[Number(row.getAttribute('data-rw-idx'))];
-        if (item) navigateTo(item);
-      });
-      return dialogEl;
+    function syncInputControls() {
+      const hasVal = Boolean(inputEl && inputEl.value);
+      if (clearEl) clearEl.hidden = !hasVal;
+      if (kbdEl) kbdEl.hidden = isOpen || hasVal;
     }
 
     function navigateTo(item) {
       const rawUrl = String(item && item.u ? item.u : '');
-      closeModal();
+      closeDrop(true);
       if (!rawUrl) return;
       if (curSector) {
         const samePrefix = encodeURIComponent(curSector) + '/index.html#';
@@ -454,8 +365,8 @@
       if (!tokens.length) {
         hits = scoped
           .filter(function (it) { return it.k === 'b'; })
-          .slice(0, 12);
-        statusEl.textContent = (scopeMode === 'sector' && curSector ? curSector : '全站') + ' · 共 ' + scoped.length + ' 条（展示最新 12 篇）';
+          .slice(0, 10);
+        statusEl.textContent = (scopeMode === 'sector' && curSector ? curSector : '全站') + ' · 共 ' + scoped.length + ' 条（最新 10 篇）';
       } else {
         const scored = [];
         for (let i = 0; i < scoped.length; i++) {
@@ -478,8 +389,8 @@
           if (b.score !== a.score) return b.score - a.score;
           return b.d.localeCompare(a.d);
         });
-        hits = scored.slice(0, 30).map(function (x) { return x.it; });
-        statusEl.textContent = '命中 ' + scored.length + ' 条' + (scored.length > 30 ? '（显示前 30 条）' : '');
+        hits = scored.slice(0, 24).map(function (x) { return x.it; });
+        statusEl.textContent = '命中 ' + scored.length + ' 条' + (scored.length > 24 ? '（显示前 24 条）' : '');
       }
       lastMatches = hits;
       if (activeIdx >= hits.length) activeIdx = 0;
@@ -503,32 +414,151 @@
       }).join('');
     }
 
-    function openModal() {
-      injectTopbarBtn();
-      const dlg = ensureDialog();
-      if (typeof dlg.showModal === 'function') {
-        if (!dlg.open) dlg.showModal();
-      } else {
-        dlg.setAttribute('open', '');
-      }
+    function openDrop(selectText) {
+      injectOmnibox();
+      if (!boxEl || !dropEl) return;
+      isOpen = true;
+      boxEl.classList.add('is-open');
+      dropEl.hidden = false;
       if (inputEl) {
-        inputEl.focus();
-        inputEl.select();
+        inputEl.setAttribute('aria-expanded', 'true');
+        if (document.activeElement !== inputEl) inputEl.focus();
+        if (selectText && inputEl.value) inputEl.select();
       }
-      loadIndex().then(renderResults);
+      syncInputControls();
+      loadIndex().then(function () {
+        if (isOpen) renderResults();
+      });
     }
 
-    function closeModal() {
-      if (!dialogEl) return;
-      if (typeof dialogEl.close === 'function' && dialogEl.open) dialogEl.close();
-      else dialogEl.removeAttribute('open');
+    function closeDrop(shouldBlur) {
+      if (!boxEl || !dropEl) return;
+      isOpen = false;
+      boxEl.classList.remove('is-open');
+      dropEl.hidden = true;
+      if (inputEl) {
+        inputEl.setAttribute('aria-expanded', 'false');
+        if (shouldBlur) inputEl.blur();
+      }
+      syncInputControls();
+    }
+
+    function injectOmnibox() {
+      const topbarRight = document.querySelector('.site-topbar .topbar-right');
+      if (!topbarRight || document.getElementById('rw-omnibox')) return;
+      const wrap = document.createElement('div');
+      wrap.className = 'rw-omnibox';
+      wrap.id = 'rw-omnibox';
+      const scopeHtml = curSector
+        ? '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
+          '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>'
+        : '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>';
+      wrap.innerHTML =
+        '<div class="rw-omnibox-bar">' +
+          '<svg class="rw-omnibox-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+            '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
+            '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
+          '</svg>' +
+          '<input type="search" id="rw-omnibox-input" class="rw-omnibox-input" placeholder="检索全站…" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop" />' +
+          '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear" aria-label="清空检索" hidden>×</button>' +
+          '<kbd class="rw-omnibox-kbd" id="rw-omnibox-kbd">⌘K</kbd>' +
+        '</div>' +
+        '<div class="rw-omnibox-drop" id="rw-omnibox-drop" hidden>' +
+          '<div class="rw-omnibox-drop-head">' +
+            '<div class="rw-search-scopes" id="rw-search-scopes">' + scopeHtml + '</div>' +
+            '<span class="rw-search-status" id="rw-omnibox-status">加载索引中…</span>' +
+          '</div>' +
+          '<div class="rw-search-list" id="rw-omnibox-list" role="listbox"></div>' +
+        '</div>';
+      topbarRight.insertBefore(wrap, topbarRight.firstChild);
+
+      boxEl = wrap;
+      inputEl = document.getElementById('rw-omnibox-input');
+      clearEl = document.getElementById('rw-omnibox-clear');
+      kbdEl = document.getElementById('rw-omnibox-kbd');
+      dropEl = document.getElementById('rw-omnibox-drop');
+      resultsEl = document.getElementById('rw-omnibox-list');
+      statusEl = document.getElementById('rw-omnibox-status');
+
+      inputEl?.addEventListener('focus', function () {
+        openDrop(false);
+      });
+      inputEl?.addEventListener('click', function () {
+        if (!isOpen) openDrop(false);
+      });
+      inputEl?.addEventListener('input', function () {
+        activeIdx = 0;
+        syncInputControls();
+        if (!isOpen) openDrop(false);
+        else renderResults();
+      });
+      inputEl?.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape') {
+          ev.preventDefault();
+          closeDrop(true);
+        } else if (ev.key === 'ArrowDown') {
+          ev.preventDefault();
+          if (!isOpen) openDrop(false);
+          else if (lastMatches.length) {
+            activeIdx = (activeIdx + 1) % lastMatches.length;
+            syncActiveRow();
+          }
+        } else if (ev.key === 'ArrowUp') {
+          ev.preventDefault();
+          if (lastMatches.length) {
+            activeIdx = (activeIdx - 1 + lastMatches.length) % lastMatches.length;
+            syncActiveRow();
+          }
+        } else if (ev.key === 'Enter') {
+          if (isOpen && lastMatches[activeIdx]) {
+            ev.preventDefault();
+            navigateTo(lastMatches[activeIdx]);
+          }
+        }
+      });
+
+      clearEl?.addEventListener('click', function () {
+        if (inputEl) {
+          inputEl.value = '';
+          inputEl.focus();
+        }
+        activeIdx = 0;
+        syncInputControls();
+        renderResults();
+      });
+
+      wrap.querySelectorAll('[data-rw-scope]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          scopeMode = b.getAttribute('data-rw-scope') || 'all';
+          wrap.querySelectorAll('[data-rw-scope]').forEach(function (x) {
+            x.classList.toggle('is-active', x === b);
+          });
+          activeIdx = 0;
+          renderResults();
+          inputEl?.focus();
+        });
+      });
+
+      resultsEl?.addEventListener('click', function (ev) {
+        const row = ev.target.closest('[data-rw-idx]');
+        if (!row) return;
+        ev.preventDefault();
+        const item = lastMatches[Number(row.getAttribute('data-rw-idx'))];
+        if (item) navigateTo(item);
+      });
+
+      document.addEventListener('mousedown', function (ev) {
+        if (isOpen && boxEl && !boxEl.contains(ev.target)) {
+          closeDrop(false);
+        }
+      });
     }
 
     document.addEventListener('keydown', function (ev) {
       if ((ev.metaKey || ev.ctrlKey) && String(ev.key || '').toLowerCase() === 'k') {
         ev.preventDefault();
-        if (dialogEl && dialogEl.open) closeModal();
-        else openModal();
+        if (isOpen && document.activeElement === inputEl) closeDrop(true);
+        else openDrop(true);
         return;
       }
       if (ev.key === '/' && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
@@ -537,16 +567,16 @@
         if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
         if (document.querySelector('dialog[open]')) return;
         ev.preventDefault();
-        openModal();
+        openDrop(true);
       }
     });
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', injectTopbarBtn);
+      document.addEventListener('DOMContentLoaded', injectOmnibox);
     } else {
-      injectTopbarBtn();
+      injectOmnibox();
     }
-    return { open: openModal, close: closeModal };
+    return { open: function () { openDrop(true); }, close: function () { closeDrop(true); } };
   }
 
   initGlobalSearch();
