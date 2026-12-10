@@ -46,16 +46,15 @@
     <div class="folio-mast-left">
       <h1>视频与传感器分析</h1>
       <span class="folio-epigraph">8 逻辑节点 · 12 主体 · 6 导读</span>
-      <nav class="topbar-nav" aria-label="赛道内导航" style="width:100%;margin-top:4px;">
+    </div>
+    <div class="folio-datum-right">
+      <nav class="topbar-nav" aria-label="赛道内导航">
         <a href="#sec-focus">研究重点</a>
         <a href="#sec-map">逻辑图谱</a>
         
         <a href="#sec-updates">周历 (+3)</a>
         <a href="#sec-archive">检索</a>
       </nav>
-    </div>
-    <div class="folio-datum-right">
-      <div id="rw-r1-masthead-search" class="rw-r1-wrap"></div>
     </div>
   </div>
 
@@ -247,7 +246,6 @@
           <button type="button" class="pill-btn active" data-acat="blogs">全部导读 (6)</button>
           <button type="button" class="pill-btn" id="archive-charts-only-btn" data-charts-only="1" aria-pressed="false">仅看有图 (4)</button>
           <button type="button" class="pill-btn" data-acat="entities">主体 (12)</button>
-          <select id="archive-kind-select" class="sig-kind-select" aria-label="按体裁筛选"><option value="">全部体裁</option><option value="filing">披露</option><option value="paper">论文</option><option value="engineering">工程</option><option value="dialogue">访谈</option><option value="research">研报</option><option value="news">动态</option></select>
         </div>
         
         
@@ -257,8 +255,6 @@
         <button type="button" class="text-btn" id="archive-collapse" style="display:none;color:var(--accent);">重置 ↺</button>
       </div>
       <div id="archive-results" class="open">
-        <div class="signal-list" id="archive-daily-feed" style="margin-top:10px;"></div>
-        <div class="signal-pager" id="archive-feed-pager" style="display:none;"></div>
         <div class="broadsheet-columns archive-card-feed" id="archive-charts-gallery" style="display:none;margin-top:10px;"></div>
         <table class="notebook-table" id="archive-table" style="display:none;">
           <tbody id="archive-tbody"></tbody>

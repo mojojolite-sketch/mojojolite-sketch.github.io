@@ -46,16 +46,15 @@
     <div class="folio-mast-left">
       <h1>AI训练与数据</h1>
       <span class="folio-epigraph">3 条核心判断 · 105 个机构与人物 · 38 篇资料</span>
-      <nav class="topbar-nav" aria-label="赛道内导航" style="width:100%;margin-top:4px;">
+    </div>
+    <div class="folio-datum-right">
+      <nav class="topbar-nav" aria-label="赛道内导航">
         
         
         <a href="#sec-landscape">资料分布与演化脉络</a>
         
-        <a href="#sec-archive">按周归档</a>
+        <a href="#sec-archive">检索与归档</a>
       </nav>
-    </div>
-    <div class="folio-datum-right">
-      <div id="rw-r1-masthead-search" class="rw-r1-wrap"></div>
     </div>
   </div>
 
@@ -205,7 +204,6 @@
           <button type="button" class="pill-btn active" data-acat="blogs">全部导读 (38)</button>
           <button type="button" class="pill-btn" id="archive-charts-only-btn" data-charts-only="1" aria-pressed="false">仅看有图 (20)</button>
           <button type="button" class="pill-btn" data-acat="entities">主体 (105)</button>
-          <select id="archive-kind-select" class="sig-kind-select" aria-label="按体裁筛选"><option value="">全部体裁</option><option value="filing">披露</option><option value="paper">论文</option><option value="engineering">工程</option><option value="dialogue">访谈</option><option value="research">研报</option><option value="news">动态</option></select>
         </div>
         
         <div class="topic-filter-row" id="archive-topic-pills">
@@ -222,7 +220,7 @@
             <button type="button" class="wk-nav-btn" id="archive-wk-next">下一周 ›</button>
           </div>
           <div class="week-filter-right">
-            <span class="muted" id="archive-wk-note">默认展示最新 10 篇（按周分段）· 点击上一周/周区间按周切换</span>
+            <span class="muted" id="archive-wk-note">默认展示最新 12 篇 · 点击上一周/周区间按周切片</span>
           </div>
         </div>
       </div>
@@ -231,8 +229,6 @@
         <button type="button" class="text-btn" id="archive-collapse" style="display:none;color:var(--accent);">重置 ↺</button>
       </div>
       <div id="archive-results" class="open">
-        <div class="signal-list" id="archive-daily-feed" style="margin-top:10px;"></div>
-        <div class="signal-pager" id="archive-feed-pager" style="display:none;"></div>
         <div class="broadsheet-columns archive-card-feed" id="archive-charts-gallery" style="display:none;margin-top:10px;"></div>
         <table class="notebook-table" id="archive-table" style="display:none;">
           <tbody id="archive-tbody"></tbody>
