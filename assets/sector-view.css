@@ -1772,3 +1772,188 @@ svg {
 #rd-content [data-visual-deck] img {
   cursor: zoom-in;
 }
+
+.crossref-jump-strip {
+  margin-top: 10px;
+  padding: 5px 10px;
+  border-left: 2px solid var(--accent);
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.crossref-jump-btn {
+  border: 0;
+  border-bottom: 1px dotted var(--accent);
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--accent);
+  cursor: pointer;
+}
+.crossref-jump-btn:hover {
+  border-bottom-style: solid;
+}
+.reader-toc-crossref {
+  color: var(--accent) !important;
+}
+
+.onto-orbit-wrap {
+  margin-top: 2px;
+}
+.onto-orbit-svg {
+  display: block;
+  overflow: visible;
+}
+.onto-orbit-node {
+  cursor: pointer;
+}
+.onto-orbit-node circle {
+  transition: stroke-width 140ms ease, stroke-opacity 140ms ease;
+}
+.onto-orbit-node:not(.is-focus):hover circle:first-of-type {
+  stroke: var(--accent);
+  stroke-width: 1.9px;
+}
+.onto-orbit-node:not(.is-focus):hover text {
+  fill: var(--accent);
+}
+.onto-overflow-row {
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.onto-overflow-lbl {
+  color: var(--faint);
+}
+.onto-overflow-btn {
+  border: 0;
+  border-bottom: 1px dotted var(--rule-strong);
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  font-size: 11px;
+  color: var(--ink-body);
+  cursor: pointer;
+}
+.onto-overflow-btn:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.onto-dot-sep {
+  color: var(--rule-strong);
+  margin: 0 3px;
+}
+.onto-detail-clean {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+.onto-clean-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.onto-clean-name {
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.onto-clean-link {
+  font-size: 11.5px;
+  color: var(--muted);
+  border-bottom: 1px dotted var(--rule-strong);
+  white-space: nowrap;
+}
+.onto-clean-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.onto-clean-rels {
+  margin-top: 5px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.onto-rel-phrase em {
+  font-style: normal;
+  color: var(--faint);
+  font-size: 10.5px;
+  margin-right: 1px;
+}
+.onto-blog-ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+.onto-blog-li {
+  padding: 7px 0;
+  border-top: 1px solid var(--rule);
+}
+.onto-blog-li.is-cur {
+  padding-left: 8px;
+  border-left: 2px solid var(--accent);
+}
+.onto-blog-a {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+}
+.onto-blog-a:hover .onto-blog-title {
+  color: var(--accent);
+}
+.onto-blog-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--faint);
+  margin-bottom: 2px;
+}
+.onto-cur-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: inline-block;
+}
+.onto-cur-txt {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  color: var(--accent);
+}
+.onto-blog-title {
+  font-size: 12.2px;
+  line-height: 1.44;
+  color: var(--ink-body);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.onto-more-btn {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px 0 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: transparent;
+  font: inherit;
+  font-size: 11px;
+  color: var(--accent);
+  text-align: right;
+  cursor: pointer;
+}
+.onto-more-btn:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

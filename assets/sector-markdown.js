@@ -1210,10 +1210,6 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
 
   let html = renderMdSnippet(mainMd, opts);
 
-  if (fulltextData) {
-    html += renderFullTextBoxHtml(fulltextData, opts);
-  }
-
   if (sec2Md) {
     html += '<details class="fiveq-drawer audit-drawer sec2-audit-drawer"><summary>核查备忘与口径注记（无明显事实错误或跨文冲突，默认折叠 · 点击展开）</summary><div class="audit-drawer-body">' + renderMdSnippet(sec2Md, opts) + '</div></details>';
   }
@@ -1239,6 +1235,9 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
     const gapCount = (gapsBody.match(/^-\s+/gm) || []).length;
     const gapSuffix = gapCount ? '（' + gapCount + ' 条）' : '';
     html += '<details class="fiveq-drawer audit-drawer blog-gaps-drawer"><summary>来源缺口与证据边界' + gapSuffix + '</summary><div class="audit-drawer-body">' + renderMdSnippet(gapsBody, opts) + '</div></details>';
+  }
+  if (fulltextData) {
+    html += renderFullTextBoxHtml(fulltextData, opts);
   }
   if (navFooterMd) {
     html += '<div class="blog-nav-foot">' + renderMdSnippet(navFooterMd, opts) + '</div>';
