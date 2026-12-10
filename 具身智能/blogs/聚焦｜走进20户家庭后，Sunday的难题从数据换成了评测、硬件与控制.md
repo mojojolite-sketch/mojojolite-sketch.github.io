@@ -34,6 +34,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 > 口径与利益披露：上述一手报告与帖文均发布于 Sunday Robotics 开放下一批 Founding Beta Family 申请与多岗位（ML、HRI、Eval Ops、Robotics Systems、Mechanical）招聘窗口期；12 月 99.8% 按运行时间计，与 7 月 99.1% 按件计数分母不同。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Skill Capture Glove (left) and Memo's hand (right)](assets/auto_web_acaa19db_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、核心机制与关键数据
 
 #### 1. 从「数据瓶颈」到「智能充裕（Abundant Intelligence）」的三重制约

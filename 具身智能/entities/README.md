@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 243 | 148 | 111 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 171 | 289 | 133 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 177 | 296 | 134 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 15 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 89 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -146,6 +146,7 @@
 | 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 柏川数据（ByteTree.AI） | [ByteTree.AI Official Website](https://www.bytetree-ai.com/) | [查看档案](companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) |
+| 科达利 (Kedali) | [Official Site](https://www.kedali.com/) | [查看档案](companies/%E7%A7%91%E8%BE%BE%E5%88%A9%20%28Kedali%29.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 范廷翔 (Tingxiang Fan) | [arXiv](https://arxiv.org/search/?query=Tingxiang+Fan&searchtype=author) | [查看档案](people/%E8%8C%83%E5%BB%B7%E7%BF%94%20%28Tingxiang%20Fan%29.md) |
 | 虚时科技 (Intime AI) | [官方网站](https://intimeai.cn/) | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80%20%28Intime%20AI%29.md) |
@@ -382,7 +383,7 @@
 | 何泳澔 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E4%BD%95%E6%B3%B3%E6%BE%94.md) |
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 姜旭 (Roger Jiang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) |
-| 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | 关联社群 Cybertron001 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
 | 张正涛 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%BC%A0%E6%AD%A3%E6%B6%9B.md) |
@@ -523,7 +524,7 @@
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan)、[official\_site](https://tairos.tencent.com/) | [Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) +1 | 1 | 2 | 3 | 腾讯混元与 Robotics X 联合开源主入口 腾讯具身智能开放平台主入口 | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [TensorWorld — Building physical reality in th…](https://tensorworld.com/) | 1 | 1 | 4 | 北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Nativ… | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | TerraFirma | [website](https://terrafirma.inc/) | [TerraFirma · Redefining construction from the…](https://terrafirma.inc/) | 1 | 1 | 3 | Primary company website | [查看档案](companies/TerraFirma.md) |
-| Tesla | [X](https://x.com/Tesla)、[Official Site](https://www.tesla.com/) | [Elon Musk on FSD v15 Reality View, Universal …](https://x.com/elonmusk/status/2124458557525397780) +2 | 3 | 3 | 12 | 发布 FSD (Supervised) v15 推送说明 Tesla 集团官方主站 | [查看档案](companies/Tesla.md) |
+| Tesla | [X](https://x.com/Tesla)、[Official Site](https://www.tesla.com/) | [Elon Musk on FSD v15 Reality View, Universal …](https://x.com/elonmusk/status/2124458557525397780) +4 | 4 | 5 | 15 | 发布 FSD (Supervised) v15 推送说明 | [查看档案](companies/Tesla.md) |
 | Tutor Intelligence | [Web](https://www.tutorintelligence.com/) | [Investing in Tutor Intelligence](https://www.a16z.news/p/investing-in-tutor-intelligence) +2 | 3 | 3 | 9 | — | [查看档案](companies/Tutor%20Intelligence.md) |
 | UMI-Live Project | [official\_website](https://umi-live.github.io/) | [UMI-Live for In-The-Wild Bimanual Robotics Da…](https://umi-live.github.io/) | 1 | 1 | 2 | 收录完整硬件组装指引与数据管线说明 | [查看档案](companies/UMI-Live%20Project.md) |
 | Unidata | [机构官网](https://unidata.pro/) | [Pico 4 Ultra for Egocentric Data Collection: …](https://unidata.pro/blog/pico-4-ultra-for-egocentric-data-collection/) | 1 | 1 | 4 | AI 训练数据与标注服务商，提供 Egocentric Video (4,050h) 与 Robotic Household Activit… | [查看档案](companies/Unidata.md) |
@@ -548,11 +549,13 @@
 | Zhou Jingyu | [Personal Website](https://zhoujingyu.com/) | [Neural Deformable Optimizer (NeDO) Project Pa…](https://zhoujingyu.com/nedo/) | 1 | 1 | 2 | — | [查看档案](companies/Zhou%20Jingyu.md) |
 | Zipline | [official\_site](https://www.zipline.com/) | [Zipline Raises \$1.5 Billion to Build Nationwi…](https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network) +3 | 1 | 4 | 5 | Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。 | [查看档案](companies/Zipline.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [一目科技 R-AGI 物理智能开放生态与五地协同网络](https://www.yimu.ai/zh-cn/ecosystem) +2 | 1 | 3 | 2 | 同主体官网入口。 | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
+| 上银科技 (HIWIN Technologies) | [Official Site](https://www.hiwin.tw/) | [上銀和大銀微系統11月營收創高 半導體和AIDC應用助攻](https://www.cna.com.tw/news/afe/202612070150.aspx) | 1 | 1 | 3 | — | [查看档案](companies/%E4%B8%8A%E9%93%B6%E7%A7%91%E6%8A%80%20%28HIWIN%20Technologies%29.md) |
 | 中科慧灵 (CASBOT) | [official\_website](https://casbot.tech/) | [CASBOT Handle-L1 高集成度通用轻量版灵巧手官方规格页](https://casbot.tech/product/l1) | 1 | 1 | 3 | 张正涛创立的具身整机母体公司及中科慧思核心股东 | [查看档案](companies/%E4%B8%AD%E7%A7%91%E6%85%A7%E7%81%B5%20%28CASBOT%29.md) |
 | 乐聚机器人 (Leju Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Leju%20Robotics%29.md) |
 | 优必选 (UBTECH Robotics) | [Official Website](https://www.ubtrobot.com/) | [UBTECH ROBOTICS CORP LTD Interim Results Anno…](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) | 1 | 1 | 3 | 港股代码 09880.HK。 | [查看档案](companies/%E4%BC%98%E5%BF%85%E9%80%89%20%28UBTECH%20Robotics%29.md) |
 | 傅利叶（Fourier） | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E5%82%85%E5%88%A9%E5%8F%B6%EF%BC%88Fourier%EF%BC%89.md) |
 | 光轮智能（Lightwheel） | [website](https://lightwheel.ai/) | [Lightwheel (光轮智能): Calibrated Deformable Simu…](https://lightwheel.ai/) +1 | 2 | 2 | 5 | 2023 年创立，专注 Physical AI 仿真资产、实测标定工厂与 RoboFinals 训评平台 | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
+| 北特科技 (Beite) | [Official Site](https://www.beite.com.cn/) | [上海北特科技集团股份有限公司 2026年半年度报告](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603009&id=12531828) | 1 | 1 | 3 | — | [查看档案](companies/%E5%8C%97%E7%89%B9%E7%A7%91%E6%8A%80%20%28Beite%29.md) |
 | 千寻智能 (Spirit AI) | [Official Website](https://www.spirit-ai.com/)、[GitHub](https://github.com/Spirit-AI-Tech)、[Hugging Face](https://huggingface.co/Spirit-AI-robotics) | [Spirit-AI-Tech/spirit-v1.8 Official Implement…](https://github.com/Spirit-AI-Tech/spirit-v1.8) +1 | 1 | 2 | 4 | 千寻智能母体官方主站 Spirit v1.8 代码发布组织 Spirit v1.5 / v1.8 权重发布主页 | [查看档案](companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [商汤实测 GPT-6-Astra 并开源 SenseNova-RoboRSI：具身智能下一…](https://www.sensetime.com/cn/news/gpt-6-astra-sensenova-roborsi-20261019-1513) | 1 | 1 | 3 | 大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。 | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
 | 地瓜机器人 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
@@ -561,7 +564,9 @@
 | 奥比中光 (Orbbec) | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E5%A5%A5%E6%AF%94%E4%B8%AD%E5%85%89%20%28Orbbec%29.md) |
 | 宇树科技 (Unitree Robotics) | [Official Website](https://www.unitree.com/) | [Unitree Dex5-S 1:1 Human-Scale Five-Finger De…](https://www.unitree.com/dex5-s) +2 | 4 | 3 | 7 | A 股科创板股票代码 688836.SH。 | [查看档案](companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) |
 | 心言机器人 | [Official Website](https://www.xyrobot.com/) | [心言机器人基于Bubbo OS打造伙伴式交互 首次应用于具身家庭智能体“巴布”](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html) +1 | 1 | 2 | 2 | — | [查看档案](companies/%E5%BF%83%E8%A8%80%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
+| 拓普集团 (Tuopu Group) | [Official Site](https://www.tuopu.com/) | [拓普集团(601689.SH)：发行境外上市股份（H 股）获得中国证监会备案](https://finance.sina.com.cn/stock/bxjj/2026-11-09/doc-iniycrzy3276159.shtml) | 1 | 1 | 3 | — | [查看档案](companies/%E6%8B%93%E6%99%AE%E9%9B%86%E5%9B%A2%20%28Tuopu%20Group%29.md) |
 | 招商局集团 (China Merchants Group) | [机构官网](https://www.cmhk.com/) | [cmriat/lion-ER-35B-A3B (驭物™ Lion-ER-35B-A3B —…](https://huggingface.co/cmriat/lion-ER-35B-A3B) | 1 | 1 | 3 | • 百年央企招商局集团官方网站，统筹招商局创新科技集团（招商创科）及招商局先进技术研究院。 • 为狮子山人工智能实验室提供产业场景（港口物流… | [查看档案](companies/%E6%8B%9B%E5%95%86%E5%B1%80%E9%9B%86%E5%9B%A2%20%28China%20Merchants%20Group%29.md) |
+| 斯凯孚 (SKF) | [Official Site](https://www.skf.com/) | [斯凯孚与绿的谐波成立合资公司，聚焦人形机器人精密部件](https://www.skf.com/cn/news-and-events/news/2026/2026-Jul-02-skf-and-leaderdrive-form-a-venture-for-precision-components-in-humanoids) | 1 | 1 | 3 | — | [查看档案](companies/%E6%96%AF%E5%87%AF%E5%AD%9A%20%28SKF%29.md) |
 | 新华网 | [official\_website](http://www.xinhuanet.com/) | [中科慧思携三款灵巧手入局 推动具身智能从“能动”迈向“能干”（2026-08-10 新华网…](http://www.xinhuanet.com/finance/20260810/9b3599aa3e784d1cad31a1e5abc2731d/c.html) | 1 | 1 | 3 | 核实 2026-08-07 发布会原始引语 | [查看档案](companies/%E6%96%B0%E5%8D%8E%E7%BD%91.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [Wuji Technology Official Robot Description (w…](https://raw.githubusercontent.com/wuji-technology/wuji-description/main/README.md) | 1 | 1 | 2 | 托管 wuji-description 官方仓库 | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 星动纪元 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83.md) |
@@ -572,6 +577,8 @@
 | 瞬恒智能 | [机构官网](https://sh-robots.com/) | [瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) | 1 | 1 | 2 | • 具身智能灵巧操作创企，北京成立。 • 自研视触觉传感器与SynDexy C1机器人。 • 2026年10月完成精密装配首次小批量交付。 | [查看档案](companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD.md) |
 | 瞬恒智能 (SynDexy) | [official\_website](https://syndexy.tech/) | [首批交付｜瞬恒智能自研灵巧操作人形机器人SynDexy C1小批量交付](https://syndexy.tech/news/sycdexcyc1) +3 | 2 | 4 | 5 | 官方页面确认10月30日交付通稿与0.02N等核心规格 | [查看档案](companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md) |
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
+| 科达利 (Kedali) | [Official Site](https://www.kedali.com/) | [科达利：拟在泰国设控股子公司并投建谐波减速机生产基地](https://www.stcn.com/article/detail/3964876.html) | 1 | 1 | 3 | — | [查看档案](companies/%E7%A7%91%E8%BE%BE%E5%88%A9%20%28Kedali%29.md) |
+| 绿的谐波 (Leaderdrive) | [Official Site](https://www.leaderdrive.com/) | [斯凯孚与绿的谐波成立合资公司，聚焦人形机器人精密部件](https://www.skf.com/cn/news-and-events/news/2026/2026-Jul-02-skf-and-leaderdrive-form-a-venture-for-precision-components-in-humanoids) | 1 | 1 | 3 | — | [查看档案](companies/%E7%BB%BF%E7%9A%84%E8%B0%90%E6%B3%A2%20%28Leaderdrive%29.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
 | 苏度科技（sudo robotics） | [Official Website](https://www.sudo.ai/) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) +1 | 1 | 2 | 2 | 苏度科技官方网站 | [查看档案](companies/%E8%8B%8F%E5%BA%A6%E7%A7%91%E6%8A%80%EF%BC%88sudo%20robotics%EF%BC%89.md) |
 | 蓝思科技 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E8%93%9D%E6%80%9D%E7%A7%91%E6%8A%80.md) |

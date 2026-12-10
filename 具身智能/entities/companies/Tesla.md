@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：发布 FSD (Supervised) v15 推送说明 Tesla 集团官方主站
+- 核心定位与说明：发布 FSD (Supervised) v15 推送说明
 - 关联账号与官方入口：
-  - Official Site（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e` — Tesla 集团官方主站
+  - Official Site（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e`
   - X（Tesla）：[账号主页](https://x.com/Tesla) · 登记对象 `digest-publisher-fe320388a2ff2310b363ae08` — 发布 FSD (Supervised) v15 推送说明
 
 <!-- curated-profile:begin -->
@@ -35,6 +35,23 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [机器人零部件公司大乱斗进入四强赛了？](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md)
+
+2026-12-10 · 来源：Robot001 (Cybertron001 原创评述 · 交叉核查 Tesla SEC / 斯凯孚-绿的 / 上银 / 北特 / 科达利一手披露) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md) · [微信原件](../../../../raw/beef7f1ef9f8b117972675ed60d50818a37e6a8b220c82dd5a9ad0978d8f47c3) · 固定版本 `digest-material-beef7f1ef9f8b117972675ed60d50818a37e6a8b220c82dd5a9ad0978d8f47c3@1`
+
+> 好久好久好久没写机器人零部件了，前两年秀一张北美机票就可以涨的时候实在是不好写，咱也不好写啥，一不小心就会被说是割韭菜，也容易被喷，现在终于是好写一些了，公开信息多了起来，逐渐可以用常识帮助判断，大部分环节的大乱斗应该是逐渐进入四强赛了，你可以说我份额少、价格低，但你不能说我不是四强？
+
+> 我们搞的 agent 收集信息越来越麻利了，基本上硬件的、软件的都能总结出来，正常情况下每天往星球发。借着这几天 agent 搜集的结果，聊聊几个方向的想法。
+
+关联一手材料：
+
+- Tesla Q3 2026 Update (Form 8-K Exhibit 99.14)（Tesla）· [原站](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm) · [本地原件](../../../../raw/c11d48da6f3efad3e79f06c3d210bf985626635883ea1c3edb980d641c3d8c10) · 版本 `digest-material-c11d48da6f3efad3e79f06c3d210bf985626635883ea1c3edb980d641c3d8c10@1`
+  > S I & O T H E R S E R V I C E S Cumulative Unsupervised Robotaxi Miles Cumulative Miles Driven with FSD (Supervised)1 (billions) 8 (1) Active driver supervision required; does not make the vehicle autonomous. — 原文提取
+- Tesla, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)（Tesla）· [原站](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) · [本地原件](../../../../raw/346e1520e42354241f79758aa568d5afa0eef9417bc43d3fe920751ec623aeca) · 版本 `digest-material-346e1520e42354241f79758aa568d5afa0eef9417bc43d3fe920751ec623aeca@1`
+  > Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). — 原文提取
 
 ### [番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)
 
@@ -90,6 +107,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：原文内嵌图片汇编引用的 6 份券商研报与纪要（Citi 12-07、Morgan Stanley 12-08/12-09、J.P. Morgan 12-08、中金公司 12-08、德银 12-04、招银国际 12-07）均未随文提供原始 PDF（0/6），其中 Optimus 周产 1,500–8,000 台爬坡表、科盟创新/Nidec/Schaeffler 三大谐波主供名单、恒立液压 70%+ 份额与拓普集团 2 万 vs 5–7 万元单机价值量均待原研报或公司官方公告核验。 \[线索\](https://mp.weixin.qq.com/s/SQeNL1s9gEDKDuW0cjxJWA)（关联：[《机器人零部件公司大乱斗进入四强赛了？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md)）
+- `not_disclosed`：Tesla SEC 文件（Q3 2026 Form 10-Q 与 Exhibit 99.14）、奇鋐科技（3017.TW）与富世达（6805.TW）公开披露均未证实 Optimus 灵巧手转向手指直驱、单手两根四滚柱行星滚柱丝杠、腱绳推拉力传感器或小臂 22 颗微电机蛇形主动液冷流道的具体定点与量产方案。 \[线索\](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm)（关联：[《机器人零部件公司大乱斗进入四强赛了？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md)）
+- `pending_verification`：上银科技（2049.TW）官方披露口径为“收到美国大厂对线性滑轨小批量订单”，尚未实名确认客户为 Tesla；J.P. Morgan 12-08 所提“数万台下肢微型线性导轨订单及 FY27 出货行星滚柱丝杠”与“柔轮冲压、钢轮球墨铸铁替代进展”尚待后续定期报告与出货数据验证。 \[线索\](https://www.cna.com.tw/news/afe/202612070150.aspx)（关联：[《机器人零部件公司大乱斗进入四强赛了？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md)）
 - `not_disclosed`：Tesla 尚未公开 Universal Vision Encoder（UVE）内部隐空间结构（BEV / 3D-4D / Scene Tokens / Hybrid Latent 具体配比）、损失函数权重、3B 驾驶网络是否内置隐空间未来推演分支，以及 Reality View 的几何幻觉率与不确定性标定基准。 [线索](https://x.com/elonmusk/status/2124458557525397780)（关联：[《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)）
 - `not_disclosed`：理想汽车于 2026-03-17 NVIDIA GTC 发布的 MindVLA-o1 截至 2026-12-03 尚未发布可核查的同行评审 arXiv 论文或开源评测表，其原生 3D ViT、前馈 3DGS 与隐空间世界模型的具体算力预算与真实道路指标仅依赖发布会及媒体转述口径。 [线索](https://x.com/David_yc607/status/2128110702141534404)（关联：[《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)）
 - `unavailable`：原帖末尾附带的 X Article 链接（article/2128097273993375744）与作者 @David\_yc607（David Chang）自身行业履历均无公开机构背书；其中 Article 正文已随推文主体完整捕获入库。 [线索](https://x.com/i/article/2128097273993375744)（关联：[《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)）
@@ -103,6 +123,7 @@
 - `not_disclosed`：Tesla 官方原帖（2124222447855743019）、Phil Duan（@pduan）补充说明及 FSD v15.0.1（2026.38.6.11）发行说明均未披露“25x 关键安全接管改善”的绝对基准值与分母细节：包括 FSD v14 车队基线关键接管里程（miles per critical intervention）、“safety critical cases / critical intervention”的精确判定阈值、v15 统计样本总里程及是否包含内部测试或影子模式权重。 [线索](https://x.com/Tesla/status/2124222447855743019)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
 - `not_disclosed`：Tesla Vehicle Safety Report 当前公开北美数据周期（截止 2026 年 10 月滚动 12 个月，600.62 万英里/重大碰撞）尚未单独拆分 v15 碰撞率，且 Reality View 车端实测几何幻觉率与端到端延迟分布（除 Elon Musk 提及当前偏高、拟通过 DiT 层间交错削减约 35% 外）未公布实测基准。 [线索](https://www.tesla.com/fsd/safety)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
 
+- [《机器人零部件公司大乱斗进入四强赛了？》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md)：已完成公众号原文及 6 张内嵌图表完整解析，并对 8 家核心整机及零部件主体中的 6 家（6/8：Tesla、上银科技、绿的谐波/SKF、北特科技、科达利、拓普集团）完成 SEC EDGAR、企业官网新闻稿、定期报告或官方媒体一手披露交叉核查；未随附原件的 6 份券商研报与未公开客户实名信息（含 AVC/富世达灵巧手散热方案、恒立液压份额及 2027 周拉货预测）均以未披露/待核验缺口显式隔离。
 - [《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)：已完成 @David\_yc607 2026-12-02 番外篇长文与全部引用技术路线的一手论文/官方披露穿透核查：（1）核验 BEVFormer（arXiv:2203.17270）、UniAD（arXiv:2212.10156）、Tesla FSD v15（status/2124222447855743019 及 Musk status/2124458557525397780）、DriveLaW（arXiv:2512.23421 / CVPR 2026）、Xiaomi Auto World Model 2.0（arXiv:2611.01677）、X-Foresight（arXiv:2605.24892）、X-Mind（arXiv:2606.28758）与 DynVLA（arXiv:2603.11041 / ICML 2026）；（2）纠正原帖对 DynVLA 机构归属的笼统表述（论文第一完成单位为中科院自动化所 NLPR，企业合作方为深圳引望智能技术有限公司 Yinwang Intelligent Technology Co. Ltd.，对应华为车BU独立新主体）；（3）补全各家论文公开量化指标（X-Mind 12 帧压缩至 96 Token 带来 1.1x 推理开销 vs 3DGS 19.0x 与图像 22.0x；DriveLaW NAVSIM PDMS 89.1；Xiaomi WM 2.0 12.6M 片段与 WorldRec 2.0 深度精度 96.3%）并单列理想 MindVLA-o1 缺纸质论文/公开评测的证据边界。
 - [《🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)：完成 @David\_yc607 原创 X 长文《Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》的深度核查与一级信源建档：（1）如实将该长文定性为 @David\_yc607 原创技术评述并保持 display\_source / display\_url / 正文开篇完全一致，同时穿透抓取并存证其引用的全部三份一手材料——Elon Musk 2026-11-22 X 原帖（status/2124458557525397780）、Ashok Elluswamy 2025-10-24 ICCV 2025 长文（article/1981644831790379245）及 Kerbl et al. SIGGRAPH 2023 3DGS 论文（arXiv:2308.04079），配齐 Elon Musk、Tesla、Ashok Elluswamy、Bernhard Kerbl 与 Inria 账户/机构级入口及本体关系；（2）正面回应「这篇文章好好」：肯定其准确切分 Generative 3DGS（重建）、Neural World Simulator（预测）、End-to-End Driving（行动）与 Reality View（视觉呈现），并抓住 Rendering 实时 ≠ Reconstruction 实时与感知真实感 ≠ 几何准确性的核心边界；（3）补全原文遗漏的 Musk 一手车端算力与参数账本（云端 ~pixel-perfect 世界模型、车端 1B 条件均值流扩散模型、3B 驾驶模型共享 UVE、8 帧 @ 36 fps、1/2 颗 AI4 TRIP 引擎 18 Hz 分 4 周期、DiT 层交错降延迟 ~35%），并纠偏历史车机使用 Godot / Unreal 而非「类似网页端可视化」的事实偏差。
 - [《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)：补全 @Tesla 官方 X 首发原帖（status/2124222447855743019）及 46.5 秒官方实车演示视频画面字幕核验，并与库内既有 @David\_yc607 第三方架构拆解形成增量分工：重点穿透核查 FSD v15.0.1（2026.38.6.11）车端发行说明、@pduan 车队统计分母口径（对标 v14 而非人类基线）、Tesla Vehicle Safety Report 历史碰撞分母以及 Tesla Reality View 在 L2 Supervised 监管边界下的产品化实质。

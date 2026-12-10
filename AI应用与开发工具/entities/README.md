@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 57 | 49 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 59 | 50 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 96 | 196 | 57 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 6 | 6 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 29 | 42 | 25 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 30 | 44 | 26 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -51,6 +51,8 @@
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | LangChain | [youtube](https://www.youtube.com/@LangChain) | [查看档案](companies/LangChain.md) |
+| Lee Marom | [arxiv](https://arxiv.org/search/cs?searchtype=author&query=Marom%2C+L) | [查看档案](people/Lee%20Marom.md) |
+| Markus J. Buehler | [arxiv](https://arxiv.org/search/cs?searchtype=author&query=Buehler%2C+M+J) | [查看档案](people/Markus%20J.%20Buehler.md) |
 | Microsoft | [机构官网](https://www.microsoft.com/en-us/research/) | [查看档案](companies/Microsoft.md) |
 | Mohammad Norouzi | [X](https://x.com/mo_norouzi) | [查看档案](people/Mohammad%20Norouzi.md) |
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [查看档案](companies/MoonBit.md) |
@@ -120,6 +122,8 @@
 | Karri Saarinen | [x](https://x.com/karrisaarinen) | [Why is quality so rare?](https://linear.app/now/why-is-quality-so-rare) | 1 | 1 | 3 | — | [查看档案](people/Karri%20Saarinen.md) |
 | Katelyn Lesse | [website](https://www.katelynlesse.com/) | [What the CPU shortage means for software team…](https://www.katelynlesse.com/blog/cpu-shortage-software-teams) +1 | 1 | 2 | 3 | Anthropic Claude Platform 工程负责人 | [查看档案](people/Katelyn%20Lesse.md) |
 | Lauren Tan | [X (Twitter)](https://x.com/poteto) | [pstack: Agent Skills & /poteto-mode Playbook …](https://raw.githubusercontent.com/cursor/plugins/main/pstack/README.md) | 1 | 1 | 2 | SpaceXSI Grok Bot 核心工程师，前 Cursor、Netflix、Meta 及 React 核心团队成员，pstack 作者… | [查看档案](people/Lauren%20Tan.md) |
+| Lee Marom | [arxiv](https://arxiv.org/search/cs?searchtype=author&query=Marom%2C+L) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) | 1 | 1 | 2 | MIT CEE 研究员，FormalGen 框架主要作者与软件实现者 | [查看档案](people/Lee%20Marom.md) |
+| Markus J. Buehler | [arxiv](https://arxiv.org/search/cs?searchtype=author&query=Buehler%2C+M+J) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) | 1 | 1 | 2 | MIT 教授，LAMM 实验室负责人 | [查看档案](people/Markus%20J.%20Buehler.md) |
 | Mihail Eric | [website](https://www.mihaileric.com/)、[x](https://x.com/mihail_eric)、[github](https://github.com/mihail911) | [mihail911/modern-software-dev-assignments (Fa…](https://github.com/mihail911/modern-software-dev-assignments) | 1 | 1 | 3 | Stanford CS146S 主讲人、Monaco Head of AI、前 Storia AI 联合创始人及 Amazon Alexa … | [查看档案](people/Mihail%20Eric.md) |
 | Mohammad Norouzi | [X](https://x.com/mo_norouzi) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | Ideogram 联合创始人兼 CEO | [查看档案](people/Mohammad%20Norouzi.md) |
 | Neil Ashton | [arXiv Author Index](https://arxiv.org/search/physics?searchtype=author&query=Ashton%2C+N) | [DrivAerML: High-Fidelity Computational Fluid …](https://arxiv.org/abs/2408.11969) | 1 | 1 | 3 | 汽车外流场高保真公开数据集 DrivAerML（arXiv:2408.11969）第一作者。 | [查看档案](people/Neil%20Ashton.md) |
@@ -281,6 +285,7 @@
 | Google DeepMind | [Web](https://deepmind.google/) | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | 1 | 1 | 3 | — | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [Official Website](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) | 1 | 1 | 2 | Google 科研与机器人学派总览入口。 | [查看档案](labs/Google%20Research.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
+| MIT LAMM | [official\_site](https://lamm.mit.edu/)、[github](https://github.com/lamm-mit) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) +1 | 1 | 2 | 2 | MIT Laboratory for Atomistic and Molecular Mechanics (PI: Markus J. Bu… | [查看档案](labs/MIT%20LAMM.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |
 | Moneycontrol | [web](https://www.moneycontrol.com/) | [Emergent’s \$100 million ARR puzzle: What coun…](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) +1 | 1 | 2 | 3 | 报道 Emergent \$100M ARR 口径拆解与投资方访谈 | [查看档案](labs/Moneycontrol.md) |
 | NBER (National Bureau of Economic Research) | [机构官网](https://www.nber.org/) | [The future of the firm (OpenAI Intelligence A…](https://openai.com/index/the-future-of-the-firm/) | 1 | 1 | 1 | • 美国国家经济研究局（National Bureau of Economic Research），全球顶级经济学工作论文发布机构。 • 2… | [查看档案](labs/NBER%20%28National%20Bureau%20of%20Economic%20Research%29.md) |

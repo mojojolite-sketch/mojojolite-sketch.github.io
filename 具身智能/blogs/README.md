@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | 机器人零部件公司大乱斗进入四强赛了？ | Robot001 (Cybertron001 原创评述 · 交叉核查 Tesla SEC / 斯凯孚-绿的 / 上银 / 北特 / 科达利一手披露) | 7 | 有来源缺口 | [查看导读](%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md) |
 | 2026-12-09 | 聚焦｜走进20户家庭后，Sunday的难题从数据换成了评测、硬件与控制 | Sunday Robotics | 6 | 有来源缺口 | [查看导读](%E8%81%9A%E7%84%A6%EF%BD%9C%E8%B5%B0%E8%BF%9B20%E6%88%B7%E5%AE%B6%E5%BA%AD%E5%90%8E%EF%BC%8CSunday%E7%9A%84%E9%9A%BE%E9%A2%98%E4%BB%8E%E6%95%B0%E6%8D%AE%E6%8D%A2%E6%88%90%E4%BA%86%E8%AF%84%E6%B5%8B%E3%80%81%E7%A1%AC%E4%BB%B6%E4%B8%8E%E6%8E%A7%E5%88%B6.md) |
 | 2026-12-09 | 国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！ | Hyperhands (中科慧思) · GITEX 2026 / YouTube / GitHub & 中科慧灵 CASBOT | 6 | 有来源缺口 | [查看导读](%E5%9B%BD%E4%BA%A7%E7%81%B5%E5%B7%A7%E6%89%8B%E8%B5%9B%E9%81%93%E8%B7%91%E5%87%BA%E9%BB%91%E9%A9%AC%EF%BC%81%E6%88%90%E7%AB%8B%E5%8D%8A%E5%B9%B4%EF%BC%8C%E5%9C%A8%E8%BF%AA%E6%8B%9C%E7%88%86%E7%81%AB%EF%BC%81.md) |
 | 2026-12-08 | 对话千寻高阳：GPT-6 之后，具身公司还有独立存在的必要吗？ | 晚点LatePost (晚点AI · 原创专访) | 3 | 有来源缺口 | [查看导读](%E5%AF%B9%E8%AF%9D%E5%8D%83%E5%AF%BB%E9%AB%98%E9%98%B3%EF%BC%9AGPT-6%20%E4%B9%8B%E5%90%8E%EF%BC%8C%E5%85%B7%E8%BA%AB%E5%85%AC%E5%8F%B8%E8%BF%98%E6%9C%89%E7%8B%AC%E7%AB%8B%E5%AD%98%E5%9C%A8%E7%9A%84%E5%BF%85%E8%A6%81%E5%90%97%EF%BC%9F.md) |
