@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 62 | 52 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 65 | 54 | 40 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 98 | 198 | 59 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 14 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 29 | 38 | 24 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 30 | 39 | 25 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -107,9 +107,11 @@
 | Deepak Dhanak | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Deepak%20Dhanak.md) |
 | Diogo Almeida | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Diogo%20Almeida.md) |
 | ffroliva | [GitHub](https://github.com/ffroliva) | [ffroliva/gflow-cli README](https://raw.githubusercontent.com/ffroliva/gflow-cli/main/README.md) | 1 | 1 | 2 | MIT 协议独立第三方作者 | [查看档案](people/ffroliva.md) |
+| Flesymeb (Haoyang Yan) | [GitHub](https://github.com/Flesymeb) | [GitHub - Flesymeb/HarnessOfHarness: Multi-Day…](https://github.com/Flesymeb/HarnessOfHarness) +1 | 1 | 2 | 3 | 项目页归属账户 | [查看档案](people/Flesymeb%20%28Haoyang%20Yan%29.md) |
 | Gergely Orosz | [YouTube](https://www.youtube.com/@pragmaticengineer) | [How Anthropic builds software in 2026 with Ka…](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) | 1 | 1 | 3 | The Pragmatic Engineer 创始人兼播客主持人 | [查看档案](people/Gergely%20Orosz.md) |
 | Greg Isenberg | [YouTube](https://www.youtube.com/@GregIsenberg) | [\$100M ARR Founder: The Next Big AI Opportunit…](https://www.youtube.com/watch?v=st61aKW8P5A) | 1 | 1 | 2 | • Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork… | [查看档案](people/Greg%20Isenberg.md) |
 | Guillermo Rauch | [个人主页](https://rauchg.com/) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) | 1 | 1 | 4 | • Vercel创始人兼CEO，阿根廷籍工程师。 • 创办Next.js、Socket.io与Mongoose。 • 主张自驱动基础设施与后… | [查看档案](people/Guillermo%20Rauch.md) |
+| Haoyang Yan (闫浩扬) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Haoyang%20Yan%20%28%E9%97%AB%E6%B5%A9%E6%89%AC%29.md) |
 | Harrison Chase | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Harrison%20Chase.md) |
 | Hongbo Zhang (bobzhang) | [GitHub](https://github.com/bobzhang) | [MoonBit vs Rust: AI Agent Token Efficiency on…](https://github.com/bobzhang/minisql-moonbit-vs-rust) +2 | 1 | 3 | 3 | IDEA 研究院基础软件中心首席科学家、MoonBit 项目负责人。 | [查看档案](people/Hongbo%20Zhang%20%28bobzhang%29.md) |
 | Howie Liu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Howie%20Liu.md) |
@@ -143,6 +145,7 @@
 | Sam Padilla (@theSamPadilla) | [GitHub](https://github.com/theSamPadilla) | [theSamPadilla/montaj: README & 2026-11-27 Ren…](https://github.com/theSamPadilla/montaj) | 1 | 1 | 1 | 同属 X @theSamPadilla 与 By Crux 联合创始人 | [查看档案](people/Sam%20Padilla%20%28%40theSamPadilla%29.md) |
 | Sarah Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Sarah) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) | 1 | 1 | 2 | — | [查看档案](people/Sarah%20Wang.md) |
 | Sasha Sheng | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sasha%20Sheng.md) |
+| Shuyue Hu (胡舒悦) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Shuyue%20Hu%20%28%E8%83%A1%E8%88%92%E6%82%A6%29.md) |
 | SolidBoris | [Official Site](https://solidboris.com/) | [Dassault Systèmes Will Charge for AI by Usage…](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing) | 1 | 1 | 2 | • CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXP… | [查看档案](people/SolidBoris.md) |
 | Sydney Runkle | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sydney%20Runkle.md) |
 | Uday Kiran Medisetty | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Uday%20Kiran%20Medisetty.md) |
@@ -298,6 +301,7 @@
 | Northeastern University Khoury College | [Official Site](https://www.khoury.northeastern.edu/) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Khoury College of Computer Sciences, Northeastern University | [查看档案](labs/Northeastern%20University%20Khoury%20College.md) |
 | NVIDIA LPR Lab | [Official Website](https://research.nvidia.com/labs/lpr/) | [CPU-ARC: Agentic Reasoning Caching for on-CPU…](https://arxiv.org/abs/2611.09891) +2 | 2 | 3 | 6 | AI-Aided Engineering 研究组隶属 LPR Lab | [查看档案](labs/NVIDIA%20LPR%20Lab.md) |
 | Road to VR | [News Media](https://roadtovr.com/) | [Former Oculus CTO John Carmack Puts up \$1M fo…](https://roadtovr.com/john-carmack-1m-guarantee-id-software-vr-games/) | 1 | 1 | 2 | 跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。 | [查看档案](labs/Road%20to%20VR.md) |
+| Shanghai AI Lab (上海人工智能实验室) | [Official Website](https://www.shlab.org.cn/) | [Harness-of-Harness: Multi-Day Autonomous Soft…](https://arxiv.org/abs/2609.01481) | 1 | 1 | 3 | 机构主页 | [查看档案](labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) |
 | SiliconANGLE | [website](https://siliconangle.com/) | [Jeff Bezos’ Project Prometheus reportedly acq…](https://siliconangle.com/2025/11/26/jeff-bezos-project-prometheus-reportedly-acquires-ai-startup-general-agents/) | 1 | 1 | 3 | Enterprise and robotics news outlet | [查看档案](labs/SiliconANGLE.md) |
 | Stanford CS146S | [website](https://themodernsoftware.dev/) | [Stanford Bulletin: CS 146S The Modern Softwar…](https://bulletin.stanford.edu/courses/2274401) | 1 | 1 | 3 | Stanford University AI 原生软件工程课（CS146S: The Modern Software Developer）总… | [查看档案](labs/Stanford%20CS146S.md) |
 | Superpower Daily | [News Media](https://superpowerdaily.com/) | [Broccoli AI raises \$30 million to automate ca…](https://superpowerdaily.com/posts/broccoli-ai-raises-30-million-to-automate-calls-and-office-work-for-contractors) | 1 | 1 | 3 | 完整转述 Fortune 2026-10-28 对 AJ Jain 与 Marcelle Flowers 的专访细节。 | [查看档案](labs/Superpower%20Daily.md) |

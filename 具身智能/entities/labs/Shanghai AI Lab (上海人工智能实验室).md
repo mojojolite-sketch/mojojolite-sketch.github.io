@@ -3,14 +3,16 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 核心定位与说明：机构主页
 - 关联账号与官方入口：
-  - website（Shanghai AI Lab (上海人工智能实验室)）：[机构／作者主页](https://www.shlab.org.cn/) · 登记对象 `digest-publisher-304ced2da7806082d1b060ff`
+  - Official Website（Shanghai AI Lab (上海人工智能实验室)）：[机构／作者主页](https://www.shlab.org.cn/) · 登记对象 `digest-publisher-304ced2da7806082d1b060ff` — 机构主页
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← Weinan Zhang · 任职 / 隶属（rule_verified/verified）
 - ← Haoxiang Ma · 任职 / 隶属（rule_verified/verified）
+- ← [Shuyue Hu (胡舒悦)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Shuyue%20Hu%20%28%E8%83%A1%E8%88%92%E6%82%A6%29.md) · 任职 / 隶属（rule_verified/verified）
+- ← [Haoyang Yan (闫浩扬)](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Haoyang%20Yan%20%28%E9%97%AB%E6%B5%A9%E6%89%AC%29.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Tsinghua University](../labs/Tsinghua%20University.md) · 合作 / 联合研发 [2025-09-11..至今]（rule_verified/verified）
 
 
