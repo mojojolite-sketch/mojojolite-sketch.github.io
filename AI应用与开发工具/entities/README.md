@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 59 | 50 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 96 | 196 | 57 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 96 | 197 | 58 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 14 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 29 | 38 | 24 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -27,6 +27,7 @@
 | Chroma | [Official Site](https://www.trychroma.com/) | [查看档案](companies/Chroma.md) |
 | Cognizant | [Official Site](https://www.cognizant.com/) | [查看档案](companies/Cognizant.md) |
 | Cosign | [website](https://cosign.co/) | [查看档案](companies/Cosign.md) |
+| Flow Engineering | [Official Docs](https://docs.flowengineering.com/) | [查看档案](companies/Flow%20Engineering.md) |
 | Flow Engineering | [Official Website](https://www.flowengineering.com/) | [查看档案](companies/Flow%20Engineering.md) |
 | Flow Engineering | [Official Blog](https://www.flowengineering.com/blog) | [查看档案](companies/Flow%20Engineering.md) |
 | Flow Engineering | [LinkedIn](https://www.linkedin.com/company/flowengineer/) | [查看档案](companies/Flow%20Engineering.md) |
@@ -181,7 +182,7 @@
 | Factory | [official\_site](https://factory.com/) | [Factory \| Agent-Native Software Development](https://factory.com/) +8 | 1 | 9 | 3 | — | [查看档案](companies/Factory.md) |
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | AI 生成式媒体推理基础设施与 Serverless 云平台 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
 | Figma | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Figma.md) |
-| Flow Engineering | [Official Website](https://www.flowengineering.com/)、[Official Blog](https://www.flowengineering.com/blog)、[X](https://x.com/flowenghq)、[LinkedIn](https://www.linkedin.com/company/flowengineer/) | [Waterfall → Iterative → Agentic: Our new hand…](https://www.flowengineering.com/blog/ai-handbook) +3 | 1 | 4 | 3 | 2022-12-06 伦敦公告 集中发布《Agentic Systems Engineering Handbook》导论、Flow v3 发… | [查看档案](companies/Flow%20Engineering.md) |
+| Flow Engineering | [Official Website](https://www.flowengineering.com/)、[Official Blog](https://www.flowengineering.com/blog)、[X](https://x.com/flowenghq)、[LinkedIn](https://www.linkedin.com/company/flowengineer/)、[Official Docs](https://docs.flowengineering.com/) | [Waterfall → Iterative → Agentic: Our new hand…](https://www.flowengineering.com/blog/ai-handbook) +4 | 2 | 5 | 5 | 官方产品与客户案例主页 集中发布《Agentic Systems Engineering Handbook》导论、Flow v3 发布与融资… | [查看档案](companies/Flow%20Engineering.md) |
 | Founders Podcast | [podcast\_rss](https://feeds.megaphone.fm/) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +1 | 2 | 2 | 4 | — | [查看档案](companies/Founders%20Podcast.md) |
 | GC AI | [Official Site](https://gc.ai/) | [GC AI Raises \$60 Million Series B to Give Eve…](https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage) +6 | 1 | 7 | 2 | 聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11… | [查看档案](companies/GC%20AI.md) |
 | GoEngineer | [Official Website](https://www.goengineer.com/) | [SOLIDWORKS AI Blue Tokens - FAQ (GoEngineer)](https://www.goengineer.com/blog/solidworks-ai-blue-tokens-faq) | 1 | 1 | 3 | 负责企业级 SOLIDWORKS 许可与 Blue Tokens 线下/企业租户交付。 | [查看档案](companies/GoEngineer.md) |
@@ -303,6 +304,6 @@
 | UploadVR | [News Media](https://www.uploadvr.com/) | [John Carmack Reminds Microsoft He'll Guarante…](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/) | 1 | 1 | 2 | 报道并存档 John Carmack 2025-02 与 2026-07 两度为 Team Beef VR 移植提出 \$1M 担保的推文原… | [查看档案](labs/UploadVR.md) |
 
 
-待补账号入口：Fal (fal.ai)、Noah Ziems、Tigris Data。
+待补账号入口：Fal (fal.ai)、Flow Engineering、Noah Ziems、Tigris Data。
 
 arXiv作者索引仅用于按署名检索论文，不能证明同名作者的账号身份。
