@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 249 | 151 | 113 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 178 | 299 | 137 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 250 | 151 | 114 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 179 | 302 | 138 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 17 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 96 | 133 | 88 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 89 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -106,6 +106,7 @@
 | SimScale | [Hugging Face](https://huggingface.co/simscale-agentic) | [查看档案](companies/SimScale.md) |
 | standardagents | [GitHub](https://github.com/standardagents) | [查看档案](companies/standardagents.md) |
 | Stef Ren | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ren%2C+Stef) | [查看档案](people/Stef%20Ren.md) |
+| T-Rex Project | [GitHub Pages](https://tactile-reactive-dexterous.github.io/) | [查看档案](labs/T-Rex%20Project.md) |
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan) | [查看档案](companies/Tencent%20Robotics%20X.md) |
 | TensorWorld（物原科技） | [Official Website](https://tensorworld.com/) | [查看档案](companies/TensorWorld%EF%BC%88%E7%89%A9%E5%8E%9F%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | TerraFirma | [website](https://terrafirma.inc/) | [查看档案](companies/TerraFirma.md) |
@@ -147,7 +148,7 @@
 | 千寻智能 (Spirit AI) | [GitHub](https://github.com/Spirit-AI-Tech) | [查看档案](companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
 | 地瓜机器人（D-Robotics） | [Official Website](https://www.d-robotics.cc/) | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88D-Robotics%EF%BC%89.md) |
-| 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 柏川数据（ByteTree.AI） | [ByteTree.AI Official Website](https://www.bytetree-ai.com/) | [查看档案](companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) |
 | 科达利 (Kedali) | [Official Site](https://www.kedali.com/) | [查看档案](companies/%E7%A7%91%E8%BE%BE%E5%88%A9%20%28Kedali%29.md) |
@@ -393,12 +394,13 @@
 | 何泳澔 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E4%BD%95%E6%B3%B3%E6%BE%94.md) |
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 姜旭 (Roger Jiang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) |
-| 宁南山 | [微信公众号](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | 关联社群 Cybertron001 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
 | 张正涛 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%BC%A0%E6%AD%A3%E6%B6%9B.md) |
 | 朱军 (Jun Zhu) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E6%9C%B1%E5%86%9B%20%28Jun%20Zhu%29.md) |
 | 李飞飞 (Fei-Fei Li) | [个人学术主页](https://profiles.stanford.edu/fei-fei-li)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) +2 | 3 | 3 | 12 | 复用库内已有李飞飞主体 | [查看档案](people/%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%28Fei-Fei%20Li%29.md) |
+| 沈宇军 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E6%B2%88%E5%AE%87%E5%86%9B.md) |
 | 王兴兴 | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/%E7%8E%8B%E5%85%B4%E5%85%B4.md) |
 | 王旭佩 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E7%8E%8B%E6%97%AD%E4%BD%A9.md) |
 | 王泽远 (Zeyuan Wang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E7%8E%8B%E6%B3%BD%E8%BF%9C%20%28Zeyuan%20Wang%29.md) |
@@ -512,6 +514,7 @@
 | Project Prometheus | [Website](https://prometheus.co/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，… | [查看档案](companies/Project%20Prometheus.md) |
 | RLinf | [website](https://rlinf.org/en/) | [RLinf: Flexible and Efficient Large-scale Rei…](https://arxiv.org/abs/2509.15965) +1 | 1 | 2 | 4 | RLinf 具身强化学习训练基建官方主页 | [查看档案](companies/RLinf.md) |
 | RLWRLD | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/RLWRLD.md) |
+| Robbyant | [GitHub](https://github.com/Robbyant) | [Learning Heterogeneous Tactile Representation…](https://arxiv.org/abs/2611.12806) +1 | 1 | 2 | 3 | 发布 LingBot-Touch 开源推理与数据接口 | [查看档案](companies/Robbyant.md) |
 | Robocurve | [official\_website](https://robocurve.ai/) | [Robocurve — Real-world evaluations of physica…](https://robocurve.ai/) | 1 | 1 | 3 | 页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表 | [查看档案](companies/Robocurve.md) |
 | RoboDojo Benchmark | [GitHub](https://github.com/robodojo-benchmark) | [RoboDojo: A Unified Sim-and-Real Benchmark fo…](https://arxiv.org/abs/2607.04434) | 1 | 1 | 3 | 维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。 | [查看档案](companies/RoboDojo%20Benchmark.md) |
 | RoboKrunch | [Official Website](https://robokrunch.com/) | [Unitree's \$6,500 Dexterous Hand Brings Human…](https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing) | 1 | 1 | 2 | 专注具身机器人硬件拆解、扭矩曲线与 BOM 经济性分析 | [查看档案](companies/RoboKrunch.md) |
@@ -595,7 +598,7 @@
 | 蓝思科技 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E8%93%9D%E6%80%9D%E7%A7%91%E6%8A%80.md) |
 | 虚时科技 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80.md) |
 | 虚时科技 (Intime AI) | [官方网站](https://intimeai.cn/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](companies/%E8%99%9A%E6%97%B6%E7%A7%91%E6%8A%80%20%28Intime%20AI%29.md) |
-| 蚂蚁灵波（Robbyant） | [Official Site](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) +1 | 2 | 2 | 5 | 蚂蚁集团具身智能战略子公司，Top 50 占据第 3 位与第 13 位 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
+| 蚂蚁灵波（Robbyant） | [website](https://www.robbyant.com/) | [LingBot-Map: Geometric Context Transformer fo…](https://arxiv.org/abs/2604.14141) +3 | 3 | 4 | 8 | 蚂蚁集团旗下具身智能子公司官方主页 | [查看档案](companies/%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md) |
 | 蚂蚁集团 (Ant Group) | [官方网站](https://www.antgroup.com/) | [Advancing Open-source World Models (LingBot-W…](https://arxiv.org/abs/2601.20540) | 1 | 1 | 4 | 蚂蚁集团旗下具身智能与世界模型研发团队蚂蚁灵波（Robbyant）的母公司入口 | [查看档案](companies/%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2%20%28Ant%20Group%29.md) |
 | 鹿明机器人 (Lumos Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E9%B9%BF%E6%98%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Lumos%20Robotics%29.md) |
 
@@ -698,6 +701,7 @@
 | Stanford ILIAD Lab (Dorsa Sadigh) | [Official Website](https://iliad.stanford.edu/) | [Re-Mix: Optimizing Data Mixtures for Large Sc…](https://arxiv.org/abs/2408.14037) +1 | 2 | 2 | 5 | Stanford 具身操控与人机纠偏核心学术小组。 | [查看档案](labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) |
 | Stanford University | [Official Website](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +7 | 5 | 8 | 19 | Stanford University 具身学习研究主体 | [查看档案](labs/Stanford%20University.md) |
 | Stuttgarter Zeitung | [新闻媒体官网](https://www.stuttgarter-zeitung.de/) | [Übernahme beim Kartellamt beantragt: Nun ist …](https://www.stuttgarter-zeitung.de/lokales/goeppingen/uebernahme-beim-kartellamt-beantragt-nun-ist-es-offiziell-tesla-uebernimmt-salacher-emag-79790858.html) | 1 | 1 | 2 | 覆盖 Göppingen 与 Salach 工业带本地报道 | [查看档案](labs/Stuttgarter%20Zeitung.md) |
+| T-Rex Project | [GitHub Pages](https://tactile-reactive-dexterous.github.io/) | [T-Rex: Tactile-Reactive Dexterous Manipulatio…](https://arxiv.org/abs/2606.17055) | 1 | 1 | 3 | UC Berkeley 等联合发布的 T-Rex 触觉反应式灵巧操作项目页 | [查看档案](labs/T-Rex%20Project.md) |
 | TechCrunch | [Official Site](https://techcrunch.com/) | [Zipline hits \$21.5B valuation as Walmart expa…](https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/) | 1 | 1 | 5 | 美国科技创投报道媒体 | [查看档案](labs/TechCrunch.md) |
 | Technical University of Munich (TUM) | [Official Website](https://www.tum.de/)、[机构官网](https://www.tum.de/en/) | [TUM opens Convergence Center and TUM RoboGym …](https://www.tum.de/en/news-and-events/all-news/press-releases/details/tum-eroeffnet-convergence-center-und-tum-robogym-powered-by-neura) | 1 | 1 | 2 | 通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。 • 德国理工研究型大学，设机器人与AI相关学科。 • 新闻稿宣… | [查看档案](labs/Technical%20University%20of%20Munich%20%28TUM%29.md) |
 | The Humanoid Hub | [Website](https://www.thehumanoidhub.com/)、[Conference](https://humanoidhubconference.com/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | 专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。 Humanoid Hub Co… | [查看档案](labs/The%20Humanoid%20Hub.md) |
