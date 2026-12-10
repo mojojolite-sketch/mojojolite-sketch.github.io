@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.7506
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "press"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Spirit v1.8 (Qwen3-VL-4B + MoT Action Expert) 与规划执行融合路线", "entity": "千寻智能 (Spirit AI)", "mechanism": "以 Qwen3-VL-4B-Instruct 作为视觉语言前缀提供高层语义规划（System 2），联动 18 层宽度 1024 的 MoT 流匹配动作专家输出 60 步 30 Hz 末端执行轨迹（System 1），并计划将双系统合并至单一神经网络共享上下文。", "metric_or_tradeoff": "避免第三方基础模型 API（如 GPT-6 Astra）自回归推理十几秒级延迟与双系统上下文割裂；但开源 README 技术报告链接尚空缺，受访者提及的 20 万小时训练与 95% 人机接管成功率待第三方复测。", "source_url": "https://github.com/Spirit-AI-Tech/spirit-v1.8"}, {"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "千寻智能 WiFi 实时质检数采平台（UMI / Ego / 真机对齐）", "entity": "千寻智能 (Spirit AI)", "mechanism": "通过多台联网采数设备以 WiFi 实时上传采集轨迹至云端数据平台进行自动化质量提示，强化位置、时间同步及传感器与真机本体对齐，同时控制互联网视频比例防止稀释机器人操作数据。", "metric_or_tradeoff": "高阳自述采数员有效数据产出率约 50%，新模型将微调步数由三四万步降至约 5,000 步（后训练降本约 80%）、现场采数由上百小时缩至约 10 小时；依赖重资产自建采数与平台治理，对众包多样性存疑。", "source_url": "https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ"}, {"layer_id": "dexterity_tactile", "pattern_id": "wheeled_industrial_arm", "system": "千寻智能 Moz1 轮式双臂加夹爪本体平台", "entity": "千寻智能 (Spirit AI)", "mechanism": "放弃短期可靠性仅 3 至 6 个月的双足人形加多指灵巧手方案，先行锁定机械结构成熟的轮式移动底盘、双臂与工业夹爪，集中算力与数据预算抬升模型在受限形态下的泛化上限。", "metric_or_tradeoff": "避开灵巧手遥操高难度与硬件折旧瓶颈并已在宁德时代中州工厂实现常态化使用；代价是放弃双足跨地形与五指精细内操作上限，需与大厂通用人形方案争夺时间窗口。", "source_url": "https://www.spirit-ai.com/"}]
 ---
 

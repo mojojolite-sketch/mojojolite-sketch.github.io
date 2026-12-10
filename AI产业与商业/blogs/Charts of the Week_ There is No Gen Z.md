@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "市场周期、人口与传记"
 topic_confidence: 0.6164
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-4fdeffbfb4ffb84b"></a>

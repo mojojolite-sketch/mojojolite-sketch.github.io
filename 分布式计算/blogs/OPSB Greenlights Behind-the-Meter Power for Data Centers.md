@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.8998
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "Ashville Energy Center 表后离网燃气电站", "entity": "PowerConneX", "mechanism": "在 110 英亩场地部署与公共电网完全物理隔离的天然气发电设施，紧邻并直接向同址 EdgeConneX 数据中心供电，规避区域电网并网队列。", "metric_or_tradeoff": "核准装机 800 MW，OPSB 附加 41 项约束并强制履行社区财务承诺，仍待 Ohio EPA 环评与地方摩擦消化", "source_url": "https://usdatacenterprojects.com/ohio/opsb-greenlights-2150-mw-behind-the-meter-gas-generation-for-ohio-data-centers"}, {"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "Fairfield Energy Center 离网燃气加储能微网", "entity": "Advanced Power", "mechanism": "在 Millersport 122 英亩场地建设与公共电网物理隔离的天然气发电设施并配建百兆瓦级电池储能系统，直接供给相邻 Vantage 数据中心园区。", "metric_or_tradeoff": "1,350 MW 燃气发电配套 1,040 MW BESS，OPSB 附加 36 项约束，仍待 Ohio EPA 空气与排水许可", "source_url": "https://usdatacenterprojects.com/ohio/opsb-greenlights-2150-mw-behind-the-meter-gas-generation-for-ohio-data-centers"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "能力评测与基准缺口"
 topic_confidence: 0.8431
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupational_real_bench", "system": "FrontierCS 2 Pumpkin 隔离科研评测架构", "entity": "BAIR (Berkeley AI Research)", "mechanism": "从 48 篇顶会论文仓库删除核心贡献并保留其余依赖，使用 Pumpkin 分离 Agent 无网沙盒与 Judge 裁判沙盒，开发集即时反馈但仅对 Agent 选定的最终补丁做一次全指标全负载隐藏集验收。", "metric_or_tradeoff": "5 小时墙钟预算，要求最终补丁在全部指标与全部隐藏工作负载上同时击败原作者实现；20 模型快照由 Claude Opus 5.5 以 28/48（58%）居首，单次全套约 1400 美元。", "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"}, {"layer_id": "evaluation_contamination", "pattern_id": "contamination_generalization_audit", "system": "FrontierCS Capabilities Index (FCI) 能力校准尺度", "entity": "BAIR (Berkeley AI Research)", "mechanism": "复刻 Epoch AI 的 ECI 项目反应理论模型，联合拟合单指标超越情况与相对人类基线得分差值，同时保留逾 100 项私有防污染任务。", "metric_or_tradeoff": "以 Kimi K2.7 为 5 分锚点且每 10 分对应 1 个 logit；消除平均值掩盖单指标回归，但二元通过位仍未对电路面积等侧向代价记账。", "source_url": "https://frontier-cs.org/"}]
 ---
 

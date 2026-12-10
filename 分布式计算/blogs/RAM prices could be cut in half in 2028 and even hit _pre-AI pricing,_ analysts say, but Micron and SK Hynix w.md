@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.825
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "other"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleup", "system": "存储双寡头 HBM4 / 1γ DRAM 产能锁定与定价护城河", "entity": "Micron / SK Hynix", "mechanism": "通过 5 年期照付不议（Take-or-Pay）战略协议、客户现金押金与带上下限价格带的浮动定价机制锁定 2027–2028 年过半产出，并以 M15X、Yongin Phase 1 与 Idaho 新厂扩产受限于洁净室长周期。", "metric_or_tradeoff": "SK Hynix 2026Q3 营业利润率达 80%、Micron FQ4-26 GAAP 毛利率达 86.8%；但与广发证券 2028 年传统 DRAM 腰斩至 8 美元/GB 及 TrendForce 2028Q1 转跌预测形成核心定价剪刀差。", "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/"}]
 ---
 

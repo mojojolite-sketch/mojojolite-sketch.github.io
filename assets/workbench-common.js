@@ -218,6 +218,158 @@
       + '</a>';
   }
 
+  const DOC_KINDS = [
+    { id: 'filing', label: '披露', rigor: 'hard', color: '#1a1713' },
+    { id: 'paper', label: '论文', rigor: 'hard', color: '#22543d' },
+    { id: 'engineering', label: '工程', rigor: 'hard', color: '#2f6f52' },
+    { id: 'dialogue', label: '访谈', rigor: 'interpretive', color: '#5c7a6b' },
+    { id: 'research', label: '研报', rigor: 'interpretive', color: '#575f59' },
+    { id: 'news', label: '动态', rigor: 'soft', color: '#8b3a2b' },
+  ];
+
+  const RESEARCH_LENSES = [
+    { id: 'tech_arch', label: '技术机理' },
+    { id: 'company_deal', label: '公司与交易' },
+    { id: 'sector_macro', label: '赛道与宏观' },
+    { id: 'framework_bio', label: '方法论与框架' },
+  ];
+
+  const KIND_ALIAS_MAP = {
+    'filing': 'filing', '披露': 'filing', '8-k': 'filing', '10-k': 'filing', '10-q': 'filing',
+    'paper': 'paper', '论文': 'paper', 'arxiv': 'paper',
+    'engineering': 'engineering', '工程': 'engineering', '开源': 'engineering',
+    'dialogue': 'dialogue', '访谈': 'dialogue', '播客': 'dialogue',
+    'research': 'research', '研报': 'research', '研究': 'research',
+    'news': 'news', '动态': 'news', '新闻': 'news',
+  };
+
+  const LENS_ALIAS_MAP = {
+    'tech_arch': 'tech_arch', 'tech': 'tech_arch', '技术': 'tech_arch', '技术机理': 'tech_arch',
+    'company_deal': 'company_deal', 'deal': 'company_deal', 'company': 'company_deal', '公司': 'company_deal', '交易': 'company_deal',
+    'sector_macro': 'sector_macro', 'macro': 'sector_macro', '宏观': 'sector_macro', '赛道': 'sector_macro',
+    'framework_bio': 'framework_bio', 'framework': 'framework_bio', '方法论': 'framework_bio',
+  };
+
+  let _entityRollupPromise = null;
+  function loadEntityRollup(rootPrefix) {
+    if (_entityRollupPromise) return _entityRollupPromise;
+    const pref = rootPrefix != null ? rootPrefix : '';
+    _entityRollupPromise = fetch(pref + 'entity-rollup.json', { cache: 'default' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .catch(function () { return null; });
+    return _entityRollupPromise;
+  }
+
+  function normEntityLookupKey(name) {
+    return String(name || '')
+      .toLowerCase()
+      .split(/[（(:：·]/)[0]
+      .replace(/[^a-z0-9\u4e00-\u9fff]+/g, '');
+  }
+
+  function renderEpistemicMixBarHtml(blogs, activeKind) {
+    const list = Array.isArray(blogs) ? blogs : [];
+    const total = list.length;
+    if (!total) return '';
+    const counts = {};
+    DOC_KINDS.forEach(function (k) { counts[k.id] = 0; });
+    list.forEach(function (b) {
+      const dk = (b && b.docKind) || '';
+      if (counts[dk] != null) counts[dk] += 1;
+    });
+    const nonZero = DOC_KINDS.filter(function (k) { return counts[k.id] > 0; });
+    if (!nonZero.length) return '';
+
+    const segs = nonZero.map(function (k) {
+      const pct = Math.max(2, Math.round((counts[k.id] / total) * 1000) / 10);
+      const op = (!activeKind || activeKind === k.id) ? '1' : '0.28';
+      return '<button type="button" class="epistemic-seg" data-ep-kind="' + escHtml(k.id) + '" style="width:' + pct + '%;background:' + k.color + ';opacity:' + op + ';" title="' + escHtml(k.label) + ' ' + counts[k.id] + ' 篇（点击筛选）"></button>';
+    }).join('');
+
+    const legend = nonZero.map(function (k) {
+      const pct = Math.round((counts[k.id] / total) * 100);
+      const isAct = activeKind === k.id;
+      return '<button type="button" class="epistemic-chip' + (isAct ? ' is-active' : '') + '" data-ep-kind="' + escHtml(k.id) + '">'
+        + '<span class="epistemic-swatch" style="background:' + k.color + ';"></span>'
+        + escHtml(k.label) + ' ' + pct + '%</button>';
+    }).join('');
+
+    const hardCnt = (counts.filing || 0) + (counts.paper || 0) + (counts.engineering || 0);
+    const hardPct = Math.round((hardCnt / total) * 100);
+    return '<div class="epistemic-box">'
+      + '<div class="epistemic-box-head"><span>证据体裁构成（点击切分）</span><span>硬证据 ' + hardPct + '% (' + hardCnt + '/' + total + ')</span></div>'
+      + '<div class="epistemic-bar">' + segs + '</div>'
+      + '<div class="epistemic-legend">' + legend
+      + (activeKind ? '<button type="button" class="epistemic-chip" data-ep-kind="" style="margin-left:auto;color:var(--accent);">全部</button>' : '')
+      + '</div></div>';
+  }
+
+  function renderEntityCoverageHtml(opts) {
+    const o = opts || {};
+    const kindCounts = o.kindCounts || {};
+    const rollupEntry = o.rollupEntry || null;
+    const rootPrefix = o.rootPrefix != null ? o.rootPrefix : '';
+    const activeLens = o.activeLens || 'all';
+
+    const cells = DOC_KINDS.map(function (k) {
+      const v = Number(kindCounts[k.id] || 0);
+      return '<div class="ent-kind-cell' + (v === 0 ? ' is-zero' : '') + '">'
+        + '<div class="ent-kind-lbl">' + escHtml(k.label) + '</div>'
+        + '<div class="ent-kind-val">' + v + '</div>'
+        + '</div>';
+    }).join('');
+
+    const totalKinds = DOC_KINDS.reduce(function (s, k) { return s + Number(kindCounts[k.id] || 0); }, 0);
+    let gapText = '';
+    if (totalKinds > 0) {
+      const nFiling = Number(kindCounts.filing || 0);
+      const nEng = Number(kindCounts.engineering || 0);
+      const nPaper = Number(kindCounts.paper || 0);
+      const nNews = Number(kindCounts.news || 0);
+      if (nNews >= 2 && (nFiling + nEng + nPaper) === 0) {
+        gapText = '盲区提示：当前关联偏市场动态（' + nNews + ' 篇），缺一手披露与工程/论文实证，建议纳入下轮 /w 核查。';
+      } else if (nFiling === 0 && (nEng + nPaper) >= 2) {
+        gapText = '实证结构：技术与论文依据充足，缺法定财务或商业订单披露（披露 0）。';
+      } else if (nFiling >= 1 && nEng === 0 && nPaper === 0) {
+        gapText = '实证结构：以法定财务披露为主，可按需补充一线工程或学术基准验证。';
+      }
+    }
+
+    let crossHtml = '';
+    if (rollupEntry && Array.isArray(rollupEntry.blogs) && rollupEntry.blogs.length) {
+      const secs = rollupEntry.sectors || [];
+      const tabs = ['<button type="button" class="ent-lens-tab' + (activeLens === 'all' ? ' is-active' : '') + '" data-ent-lens="all">全部视角 (' + rollupEntry.blogs.length + ')</button>'];
+      RESEARCH_LENSES.forEach(function (rl) {
+        const cnt = rollupEntry.blogs.filter(function (b) { return b.researchLens === rl.id; }).length;
+        if (cnt > 0) {
+          tabs.push('<button type="button" class="ent-lens-tab' + (activeLens === rl.id ? ' is-active' : '') + '" data-ent-lens="' + escHtml(rl.id) + '">' + escHtml(rl.label) + ' (' + cnt + ')</button>');
+        }
+      });
+      const shown = rollupEntry.blogs.filter(function (b) {
+        return activeLens === 'all' || b.researchLens === activeLens;
+      }).slice(0, 8);
+      const rows = shown.map(function (b) {
+        const href = escHtml(rootPrefix + b.url);
+        return '<div class="pnp-art-row">'
+          + '<div class="pnp-art-meta">' + escHtml(b.docKindLabel || '研报') + ' · ' + escHtml(b.sector) + (b.date ? ' · ' + escHtml(b.date) : '') + '</div>'
+          + '<div class="pnp-art-ttl"><a href="' + href + '">' + escHtml(b.title) + '</a></div>'
+          + '</div>';
+      }).join('');
+      crossHtml = '<div class="ent-cross-box">'
+        + '<div class="pnp-subhead">跨赛道视角延伸（覆盖 ' + secs.length + ' 个赛道：' + escHtml(secs.join(' / ')) + '）</div>'
+        + '<div class="ent-lens-tabs">' + tabs.join('') + '</div>'
+        + '<div class="pnp-art-list">' + rows + '</div>'
+        + '</div>';
+    }
+
+    if (!totalKinds && !crossHtml) return '';
+    return (totalKinds > 0
+      ? '<div class="pnp-subhead">证据体裁矩阵</div><div class="ent-kind-matrix">' + cells + '</div>'
+        + (gapText ? '<div class="ent-gap-note">' + escHtml(gapText) + '</div>' : '')
+      : '')
+      + crossHtml;
+  }
+
   function initGlobalSearch() {
     if (typeof document === 'undefined' || global.__rwGlobalSearchReady) return;
     global.__rwGlobalSearchReady = true;
@@ -235,19 +387,15 @@
       } catch (_e) {}
     }
 
-    let boxEl = null;
-    let inputEl = null;
-    let clearEl = null;
-    let kbdEl = null;
-    let dropEl = null;
-    let resultsEl = null;
-    let statusEl = null;
-    let indexPromise = null;
+    let r1HostEl = document.getElementById('rw-r1-masthead-search');
+    const hosts = []; // active search controls (r1 masthead + topbar scroll fallback)
     let cachedItems = null;
+    let indexPromise = null;
     let scopeMode = 'all';
+    let kindFilter = 'all';
     let activeIdx = 0;
     let lastMatches = [];
-    let isOpen = false;
+    let activeHost = null;
 
     function buildDomFallbackItems() {
       const out = [];
@@ -263,6 +411,10 @@
               t: b.displayTitle || b.title || '',
               d: b.date || '',
               src: b.source || '',
+              dk: b.docKind || '',
+              dkl: b.docKindLabel || '研报',
+              rl: b.researchLens || '',
+              od: b.originDomain || '',
               sub: String(b.summary || '').slice(0, 70),
               u: qSec + '/index.html' + (b.deepHash || ('#blog=' + encodeURIComponent(b.rawFile || ''))),
             });
@@ -291,6 +443,10 @@
               t: it.title || '',
               d: it.date === '日期未披露' ? '' : (it.date || ''),
               src: it.badge || '',
+              dk: it.docKind || '',
+              dkl: it.docKindLabel || (it.kind === 'blog' ? '研报' : (it.badge || '主体')),
+              rl: it.researchLens || '',
+              od: it.originDomain || '',
               sub: String(it.summary || '').slice(0, 70),
               u: it.url || '',
             });
@@ -319,15 +475,30 @@
       return indexPromise;
     }
 
-    function syncInputControls() {
-      const hasVal = Boolean(inputEl && inputEl.value);
-      if (clearEl) clearEl.hidden = !hasVal;
-      if (kbdEl) kbdEl.hidden = isOpen || hasVal;
+    function syncAllInputs(val, sourceInput) {
+      hosts.forEach(function (h) {
+        if (h.input && h.input !== sourceInput) h.input.value = val;
+        if (h.clearBtn) h.clearBtn.hidden = !val;
+        if (h.kbd) h.kbd.hidden = Boolean((activeHost === h && !h.drop.hidden) || val);
+      });
+    }
+
+    function closeAll(shouldBlur) {
+      hosts.forEach(function (h) {
+        h.box.classList.remove('is-open');
+        h.drop.hidden = true;
+        if (h.input) {
+          h.input.setAttribute('aria-expanded', 'false');
+          if (shouldBlur) h.input.blur();
+        }
+        if (h.kbd) h.kbd.hidden = Boolean(h.input && h.input.value);
+      });
+      activeHost = null;
     }
 
     function navigateTo(item) {
       const rawUrl = String(item && item.u ? item.u : '');
-      closeDrop(true);
+      closeAll(true);
       if (!rawUrl) return;
       if (curSector) {
         const samePrefix = encodeURIComponent(curSector) + '/index.html#';
@@ -343,45 +514,79 @@
       window.location.href = rootPrefix + rawUrl;
     }
 
-    function syncActiveRow() {
-      if (!resultsEl) return;
-      const rows = resultsEl.querySelectorAll('.rw-search-item');
-      rows.forEach(function (r, idx) {
+    function syncActiveRow(host) {
+      if (!host || !host.list) return;
+      host.list.querySelectorAll('.rw-search-item').forEach(function (r, idx) {
         const act = idx === activeIdx;
         r.classList.toggle('is-active', act);
         if (act) r.scrollIntoView({ block: 'nearest' });
       });
     }
 
-    function renderResults() {
-      if (!resultsEl || !statusEl) return;
+    function renderResultsFor(host) {
+      if (!host || !host.list || !host.status) return;
       const pool = cachedItems || [];
-      const scoped = (scopeMode === 'sector' && curSector)
+      let scoped = (scopeMode === 'sector' && curSector)
         ? pool.filter(function (it) { return String(it.s || '').split(' · ').includes(curSector); })
         : pool;
-      const q = (inputEl ? inputEl.value : '').trim().toLowerCase();
-      const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+      if (kindFilter && kindFilter !== 'all') {
+        if (kindFilter === 'entity') {
+          scoped = scoped.filter(function (it) { return it.k === 'e'; });
+        } else {
+          scoped = scoped.filter(function (it) { return it.k === 'b' && it.dk === kindFilter; });
+        }
+      }
+      const rawQ = (host.input ? host.input.value : '').trim();
+      const rawTokens = rawQ ? rawQ.split(/\s+/).filter(Boolean) : [];
+      const textTokens = [];
+      let prefixKind = '';
+      let prefixLens = '';
+      let prefixOrigin = '';
+
+      rawTokens.forEach(function (tk) {
+        const low = tk.toLowerCase();
+        if (low.startsWith('kind:') || low.startsWith('form:')) {
+          const arg = low.split(':')[1] || '';
+          prefixKind = KIND_ALIAS_MAP[arg] || arg;
+        } else if (low.startsWith('lens:')) {
+          const arg = low.split(':')[1] || '';
+          prefixLens = LENS_ALIAS_MAP[arg] || arg;
+        } else if (low.startsWith('origin:') || low.startsWith('domain:')) {
+          prefixOrigin = low.split(':')[1] || '';
+        } else {
+          textTokens.push(low);
+        }
+      });
+
+      if (prefixKind) {
+        scoped = scoped.filter(function (it) { return it.k === 'b' && (it.dk === prefixKind || it.dkl === prefixKind); });
+      }
+      if (prefixLens) {
+        scoped = scoped.filter(function (it) { return it.rl === prefixLens; });
+      }
+      if (prefixOrigin) {
+        scoped = scoped.filter(function (it) { return String(it.od || '').toLowerCase().includes(prefixOrigin); });
+      }
+
       let hits = [];
-      if (!tokens.length) {
-        hits = scoped
-          .filter(function (it) { return it.k === 'b'; })
-          .slice(0, 10);
-        statusEl.textContent = (scopeMode === 'sector' && curSector ? curSector : '全站') + ' · 共 ' + scoped.length + ' 条（最新 10 篇）';
+      if (!textTokens.length) {
+        hits = scoped.slice(0, 12);
+        host.status.textContent = (scopeMode === 'sector' && curSector ? curSector : '全站') + ' · 共 ' + scoped.length + ' 条';
       } else {
         const scored = [];
         for (let i = 0; i < scoped.length; i++) {
           const it = scoped[i];
           const tLow = String(it.t || '').toLowerCase();
-          const hay = (tLow + ' ' + String(it.src || '').toLowerCase() + ' ' + String(it.s || '').toLowerCase() + ' ' + String(it.sub || '').toLowerCase() + ' ' + String(it.d || '')).trim();
+          const hay = (tLow + ' ' + String(it.src || '').toLowerCase() + ' ' + String(it.s || '').toLowerCase() + ' ' + String(it.dkl || '') + ' ' + String(it.sub || '').toLowerCase() + ' ' + String(it.d || '')).trim();
           let ok = true;
-          for (let j = 0; j < tokens.length; j++) {
-            if (!hay.includes(tokens[j])) {
+          for (let j = 0; j < textTokens.length; j++) {
+            if (!hay.includes(textTokens[j])) {
               ok = false;
               break;
             }
           }
           if (!ok) continue;
-          const titleHit = tokens.every(function (tk) { return tLow.includes(tk); }) ? 2 : 0;
+          const titleHit = textTokens.every(function (tk) { return tLow.includes(tk); }) ? 2 : 0;
           const secBoost = curSector && String(it.s || '').includes(curSector) ? 1 : 0;
           scored.push({ it: it, score: titleHit * 10 + secBoost, d: String(it.d || '') });
         }
@@ -390,17 +595,17 @@
           return b.d.localeCompare(a.d);
         });
         hits = scored.slice(0, 24).map(function (x) { return x.it; });
-        statusEl.textContent = '命中 ' + scored.length + ' 条' + (scored.length > 24 ? '（显示前 24 条）' : '');
+        host.status.textContent = '命中 ' + scored.length + ' 条' + (scored.length > 24 ? '（显示前 24 条）' : '');
       }
       lastMatches = hits;
       if (activeIdx >= hits.length) activeIdx = 0;
       if (!hits.length) {
-        resultsEl.innerHTML = '<div class="rw-search-empty">没有匹配结果。尝试切换「全站」或换个关键词。</div>';
+        host.list.innerHTML = '<div class="rw-search-empty">没有匹配结果。支持 kind:paper / lens:deal / origin:sec 前缀或切换范围。</div>';
         return;
       }
-      resultsEl.innerHTML = hits.map(function (it, idx) {
+      host.list.innerHTML = hits.map(function (it, idx) {
         const isBlog = it.k === 'b';
-        const kindTag = isBlog ? '导读' : (it.src || '主体');
+        const kindTag = isBlog ? (it.dkl || '研报') : (it.src || '主体');
         const kindCls = isBlog ? 'is-blog' : 'is-ent';
         const metaParts = [it.s, isBlog ? it.src : '', it.d].filter(Boolean);
         return '<a class="rw-search-item' + (idx === activeIdx ? ' is-active' : '') + '" href="' + escHtml(rootPrefix + it.u) + '" data-rw-idx="' + idx + '" role="option">' +
@@ -414,151 +619,231 @@
       }).join('');
     }
 
-    function openDrop(selectText) {
-      injectOmnibox();
-      if (!boxEl || !dropEl) return;
-      isOpen = true;
-      boxEl.classList.add('is-open');
-      dropEl.hidden = false;
-      if (inputEl) {
-        inputEl.setAttribute('aria-expanded', 'true');
-        if (document.activeElement !== inputEl) inputEl.focus();
-        if (selectText && inputEl.value) inputEl.select();
+    function openHostDrop(host, selectText) {
+      if (!host) return;
+      hosts.forEach(function (h) {
+        if (h !== host) {
+          h.box.classList.remove('is-open');
+          h.drop.hidden = true;
+          if (h.input) h.input.setAttribute('aria-expanded', 'false');
+        }
+      });
+      activeHost = host;
+      host.box.classList.add('is-open');
+      host.drop.hidden = false;
+      if (host.input) {
+        host.input.setAttribute('aria-expanded', 'true');
+        if (document.activeElement !== host.input) host.input.focus();
+        if (selectText && host.input.value) host.input.select();
       }
-      syncInputControls();
+      if (host.kbd) host.kbd.hidden = true;
       loadIndex().then(function () {
-        if (isOpen) renderResults();
+        if (activeHost === host && !host.drop.hidden) renderResultsFor(host);
       });
     }
 
-    function closeDrop(shouldBlur) {
-      if (!boxEl || !dropEl) return;
-      isOpen = false;
-      boxEl.classList.remove('is-open');
-      dropEl.hidden = true;
-      if (inputEl) {
-        inputEl.setAttribute('aria-expanded', 'false');
-        if (shouldBlur) inputEl.blur();
-      }
-      syncInputControls();
-    }
-
-    function injectOmnibox() {
-      const topbarRight = document.querySelector('.site-topbar .topbar-right');
-      if (!topbarRight || document.getElementById('rw-omnibox')) return;
-      const wrap = document.createElement('div');
-      wrap.className = 'rw-omnibox';
-      wrap.id = 'rw-omnibox';
-      const scopeHtml = curSector
-        ? '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
-          '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>'
-        : '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>';
-      wrap.innerHTML =
-        '<div class="rw-omnibox-bar">' +
-          '<svg class="rw-omnibox-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
-            '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
-            '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
-          '</svg>' +
-          '<input type="search" id="rw-omnibox-input" class="rw-omnibox-input" placeholder="检索全站…" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop" />' +
-          '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear" aria-label="清空检索" hidden>×</button>' +
-          '<kbd class="rw-omnibox-kbd" id="rw-omnibox-kbd">⌘K</kbd>' +
-        '</div>' +
-        '<div class="rw-omnibox-drop" id="rw-omnibox-drop" hidden>' +
-          '<div class="rw-omnibox-drop-head">' +
-            '<div class="rw-search-scopes" id="rw-search-scopes">' + scopeHtml + '</div>' +
-            '<span class="rw-search-status" id="rw-omnibox-status">加载索引中…</span>' +
-          '</div>' +
-          '<div class="rw-search-list" id="rw-omnibox-list" role="listbox"></div>' +
-        '</div>';
-      topbarRight.insertBefore(wrap, topbarRight.firstChild);
-
-      boxEl = wrap;
-      inputEl = document.getElementById('rw-omnibox-input');
-      clearEl = document.getElementById('rw-omnibox-clear');
-      kbdEl = document.getElementById('rw-omnibox-kbd');
-      dropEl = document.getElementById('rw-omnibox-drop');
-      resultsEl = document.getElementById('rw-omnibox-list');
-      statusEl = document.getElementById('rw-omnibox-status');
-
-      inputEl?.addEventListener('focus', function () {
-        openDrop(false);
+    function bindHost(host) {
+      hosts.push(host);
+      host.input.addEventListener('focus', function () {
+        openHostDrop(host, false);
       });
-      inputEl?.addEventListener('click', function () {
-        if (!isOpen) openDrop(false);
+      host.input.addEventListener('click', function () {
+        if (host.drop.hidden) openHostDrop(host, false);
       });
-      inputEl?.addEventListener('input', function () {
+      host.input.addEventListener('input', function () {
         activeIdx = 0;
-        syncInputControls();
-        if (!isOpen) openDrop(false);
-        else renderResults();
+        syncAllInputs(host.input.value, host.input);
+        if (host.drop.hidden) openHostDrop(host, false);
+        else renderResultsFor(host);
       });
-      inputEl?.addEventListener('keydown', function (ev) {
+      host.input.addEventListener('keydown', function (ev) {
         if (ev.key === 'Escape') {
           ev.preventDefault();
-          closeDrop(true);
+          closeAll(true);
         } else if (ev.key === 'ArrowDown') {
           ev.preventDefault();
-          if (!isOpen) openDrop(false);
+          if (host.drop.hidden) openHostDrop(host, false);
           else if (lastMatches.length) {
             activeIdx = (activeIdx + 1) % lastMatches.length;
-            syncActiveRow();
+            syncActiveRow(host);
           }
         } else if (ev.key === 'ArrowUp') {
           ev.preventDefault();
           if (lastMatches.length) {
             activeIdx = (activeIdx - 1 + lastMatches.length) % lastMatches.length;
-            syncActiveRow();
+            syncActiveRow(host);
           }
         } else if (ev.key === 'Enter') {
-          if (isOpen && lastMatches[activeIdx]) {
+          if (!host.drop.hidden && lastMatches[activeIdx]) {
             ev.preventDefault();
             navigateTo(lastMatches[activeIdx]);
           }
         }
       });
-
-      clearEl?.addEventListener('click', function () {
-        if (inputEl) {
-          inputEl.value = '';
-          inputEl.focus();
-        }
+      host.clearBtn?.addEventListener('click', function () {
+        syncAllInputs('', null);
         activeIdx = 0;
-        syncInputControls();
-        renderResults();
+        host.input.focus();
+        renderResultsFor(host);
       });
-
-      wrap.querySelectorAll('[data-rw-scope]').forEach(function (b) {
+      host.box.querySelectorAll('[data-rw-scope]').forEach(function (b) {
         b.addEventListener('click', function () {
           scopeMode = b.getAttribute('data-rw-scope') || 'all';
-          wrap.querySelectorAll('[data-rw-scope]').forEach(function (x) {
-            x.classList.toggle('is-active', x === b);
+          hosts.forEach(function (h) {
+            h.box.querySelectorAll('[data-rw-scope]').forEach(function (x) {
+              x.classList.toggle('is-active', x.getAttribute('data-rw-scope') === scopeMode);
+            });
           });
           activeIdx = 0;
-          renderResults();
-          inputEl?.focus();
+          renderResultsFor(host);
+          host.input.focus();
         });
       });
-
-      resultsEl?.addEventListener('click', function (ev) {
+      host.list.addEventListener('click', function (ev) {
         const row = ev.target.closest('[data-rw-idx]');
         if (!row) return;
         ev.preventDefault();
         const item = lastMatches[Number(row.getAttribute('data-rw-idx'))];
         if (item) navigateTo(item);
       });
+    }
 
-      document.addEventListener('mousedown', function (ev) {
-        if (isOpen && boxEl && !boxEl.contains(ev.target)) {
-          closeDrop(false);
+    function dropMarkup(idPrefix) {
+      const scopeHtml = curSector
+        ? '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
+          '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>'
+        : '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>';
+      return '<div class="rw-omnibox-drop" id="' + idPrefix + '-drop" hidden>' +
+        '<div class="rw-omnibox-drop-head">' +
+          '<div class="rw-search-scopes">' + scopeHtml + '</div>' +
+          '<span class="rw-search-status" id="' + idPrefix + '-status">加载索引中…</span>' +
+        '</div>' +
+        '<div class="rw-search-list" id="' + idPrefix + '-list" role="listbox"></div>' +
+      '</div>';
+    }
+
+    function injectSearchHosts() {
+      if (!r1HostEl) r1HostEl = document.getElementById('rw-r1-masthead-search');
+      // 1. Mount R1 Masthead baseline search if placeholder exists
+      if (r1HostEl && !r1HostEl.dataset.rwBound) {
+        r1HostEl.dataset.rwBound = '1';
+        const scopeTabs = [
+          { k: 'all', lbl: '全部' },
+          { k: 'filing', lbl: '披露' },
+          { k: 'paper', lbl: '论文' },
+          { k: 'engineering', lbl: '工程' },
+          { k: 'dialogue', lbl: '访谈' },
+          { k: 'research', lbl: '研报' },
+          { k: 'news', lbl: '动态' },
+          { k: 'entity', lbl: '主体' },
+        ];
+        r1HostEl.innerHTML =
+          '<div class="rw-r1-line">' +
+            '<svg class="rw-omnibox-icon" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+              '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
+              '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
+            '</svg>' +
+            '<input type="search" id="rw-r1-input" class="rw-r1-input" placeholder="检索全库导读、主体与 6 类体裁（支持 kind: / lens:）" autocomplete="off" aria-label="检索全库 (⌘K)" aria-expanded="false" aria-controls="rw-r1-drop" />' +
+            '<button type="button" class="rw-omnibox-clear" id="rw-r1-clear" aria-label="清空检索" hidden>×</button>' +
+            '<kbd class="rw-omnibox-kbd" id="rw-r1-kbd">/</kbd>' +
+          '</div>' +
+          '<div class="rw-r1-scopes">' +
+            scopeTabs.map(function (st) {
+              return '<button type="button" class="rw-r1-scope' + (st.k === kindFilter ? ' is-active' : '') + '" data-r1-kind="' + st.k + '">' + escHtml(st.lbl) + '</button>';
+            }).join('') +
+          '</div>' +
+          dropMarkup('rw-r1');
+
+        const r1Host = {
+          box: r1HostEl,
+          input: document.getElementById('rw-r1-input'),
+          clearBtn: document.getElementById('rw-r1-clear'),
+          kbd: document.getElementById('rw-r1-kbd'),
+          drop: document.getElementById('rw-r1-drop'),
+          list: document.getElementById('rw-r1-list'),
+          status: document.getElementById('rw-r1-status'),
+        };
+        bindHost(r1Host);
+        r1HostEl.querySelectorAll('[data-r1-kind]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            kindFilter = btn.getAttribute('data-r1-kind') || 'all';
+            r1HostEl.querySelectorAll('[data-r1-kind]').forEach(function (b) {
+              b.classList.toggle('is-active', b.getAttribute('data-r1-kind') === kindFilter);
+            });
+            activeIdx = 0;
+            openHostDrop(r1Host, false);
+            renderResultsFor(r1Host);
+          });
+        });
+      }
+
+      // 2. Mount compact topbar baseline omnibox (hidden while R1 masthead is visible on scroll-top, shown when scrolled past or on pages without R1)
+      const topbarRight = document.querySelector('.site-topbar .topbar-right');
+      if (topbarRight && !document.getElementById('rw-omnibox')) {
+        const wrap = document.createElement('div');
+        wrap.className = 'rw-omnibox' + (r1HostEl ? ' is-r1-hidden' : '');
+        wrap.id = 'rw-omnibox';
+        wrap.innerHTML =
+          '<div class="rw-omnibox-bar">' +
+            '<svg class="rw-omnibox-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+              '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
+              '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
+            '</svg>' +
+            '<input type="search" id="rw-omnibox-input" class="rw-omnibox-input" placeholder="检索全站…" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop" />' +
+            '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear" aria-label="清空检索" hidden>×</button>' +
+            '<kbd class="rw-omnibox-kbd" id="rw-omnibox-kbd">⌘K</kbd>' +
+          '</div>' +
+          dropMarkup('rw-omnibox');
+        topbarRight.insertBefore(wrap, topbarRight.firstChild);
+
+        const topHost = {
+          box: wrap,
+          input: document.getElementById('rw-omnibox-input'),
+          clearBtn: document.getElementById('rw-omnibox-clear'),
+          kbd: document.getElementById('rw-omnibox-kbd'),
+          drop: document.getElementById('rw-omnibox-drop'),
+          list: document.getElementById('rw-omnibox-list'),
+          status: document.getElementById('rw-omnibox-status'),
+        };
+        bindHost(topHost);
+
+        if (r1HostEl && typeof IntersectionObserver === 'function') {
+          const io = new IntersectionObserver(function (entries) {
+            const visible = Boolean(entries[0] && entries[0].isIntersecting);
+            wrap.classList.toggle('is-r1-hidden', visible);
+            if (visible && activeHost === topHost) closeAll(false);
+            if (!visible && activeHost && activeHost.box === r1HostEl) closeAll(false);
+          }, { rootMargin: '-48px 0px 0px 0px', threshold: 0.05 });
+          io.observe(r1HostEl);
         }
-      });
+      }
+    }
+
+    document.addEventListener('mousedown', function (ev) {
+      if (!activeHost) return;
+      if (!hosts.some(function (h) { return h.box.contains(ev.target); })) {
+        closeAll(false);
+      }
+    });
+
+    function preferredHost() {
+      const topEl = document.getElementById('rw-omnibox');
+      if (r1HostEl) {
+        const rect = r1HostEl.getBoundingClientRect();
+        if (rect.bottom > 48 && rect.top < window.innerHeight) return hosts[0];
+      }
+      if (topEl && !topEl.classList.contains('is-r1-hidden')) {
+        return hosts.find(function (h) { return h.box === topEl; }) || hosts[0];
+      }
+      return hosts[0];
     }
 
     document.addEventListener('keydown', function (ev) {
       if ((ev.metaKey || ev.ctrlKey) && String(ev.key || '').toLowerCase() === 'k') {
         ev.preventDefault();
-        if (isOpen && document.activeElement === inputEl) closeDrop(true);
-        else openDrop(true);
+        const pref = preferredHost();
+        if (activeHost && document.activeElement === activeHost.input) closeAll(true);
+        else openHostDrop(pref, true);
         return;
       }
       if (ev.key === '/' && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
@@ -567,27 +852,36 @@
         if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
         if (document.querySelector('dialog[open]')) return;
         ev.preventDefault();
-        openDrop(true);
+        openHostDrop(preferredHost(), true);
       }
     });
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', injectOmnibox);
+      document.addEventListener('DOMContentLoaded', injectSearchHosts);
     } else {
-      injectOmnibox();
+      injectSearchHosts();
     }
-    return { open: function () { openDrop(true); }, close: function () { closeDrop(true); } };
+    return {
+      open: function () { openHostDrop(preferredHost(), true); },
+      close: function () { closeAll(true); },
+    };
   }
 
   initGlobalSearch();
 
   global.RWCommon = {
     THEME_BG: THEME_BG,
+    DOC_KINDS: DOC_KINDS,
+    RESEARCH_LENSES: RESEARCH_LENSES,
     escHtml: escHtml,
     initThemeSwitcher: initThemeSwitcher,
     initScrollSpy: initScrollSpy,
     initLivingCharts: initLivingCharts,
     initGlobalSearch: initGlobalSearch,
+    loadEntityRollup: loadEntityRollup,
+    normEntityLookupKey: normEntityLookupKey,
+    renderEpistemicMixBarHtml: renderEpistemicMixBarHtml,
+    renderEntityCoverageHtml: renderEntityCoverageHtml,
     renderEntityHubCardHtml: renderEntityHubCardHtml,
     renderEntityIdxItemHtml: renderEntityIdxItemHtml,
   };

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed"
 primary_topic: "仿真与评测基准"
 topic_confidence: 0.87
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "journal"
 ---
 
 <a id="digest-ca7210b4c51c26ed"></a>

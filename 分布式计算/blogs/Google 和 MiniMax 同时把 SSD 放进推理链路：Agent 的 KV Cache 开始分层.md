@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.8539
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "inline_prefix_speculative", "system": "Gemini 4 持久化隐式上下文缓存", "entity": "Google", "mechanism": "四段式固定前缀序列化后执行最长前缀匹配，内存逐出条目转入按项目隔离的加密 SSD 持久层，保留最长 12 小时并接续后缀 prefill。", "metric_or_tradeoff": "命中部分享受 95% 折扣（按原价 5% 计费且零存储费），每轮至少重算末尾 2050 token，尽力而为保留且排除 ZDR 例外项目。", "source_url": "https://ai.google.dev/gemini-api/docs/caching"}, {"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleup", "system": "MFlashKV 分层 KV 存储引擎", "entity": "MiniMax", "mechanism": "将完整历史 KV 卸载至 4 KiB 页对齐的共享 NVMe SSD 池，HBM 仅驻留 14.2 倍压缩后的 FP4 索引、sink/local 块与跨层 exact-LRU 热缓存池。", "metric_or_tradeoff": "介质单位成本由 HBM 约 220 美元/GB 降至 SSD 约 1.25 美元/GB；768 并发达全 HBM 吞吐 99.3%，25 ms 延迟下达 53.8K tok/s（1.39 倍）。", "source_url": "https://github.com/MiniMax-AI/MFlashKV"}, {"layer_id": "kernel_inference_serving", "pattern_id": "custom_low_precision_kernel", "system": "MFlashKV 两层前瞻索引与异步 NVMe I/O", "entity": "MiniMax", "mechanism": "在 L-2 层 MoE 前预测第 L 层 Top-128 FP8 共享 KV 块，经 Softmax Pool 压缩与 DOCA GPUNetIO 或 UDMA 异步读盘隐藏延迟。", "metric_or_tradeoff": "1152 并发吞吐 47.6K tok/s（17.1 ms 中位 TPOT），读取停顿占解码时间 0.8% 至 1.7%，但需约 420B token 恢复训练并绑定硬件白名单。", "source_url": "https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf"}]
 ---
 

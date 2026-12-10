@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "商业史与人物传记"
 topic_confidence: 0.8361
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "podcast"
 ---
 
 <a id="digest-96bcdeeb786f0f14"></a>

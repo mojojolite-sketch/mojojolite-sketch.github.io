@@ -11,6 +11,9 @@ trigger_source: "Ouster, Inc. (SEC 10-Q)"
 trigger_url: "https://www.sec.gov/edgar/browse/?CIK=0001816581"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-f0cb95e7958902a5"></a>

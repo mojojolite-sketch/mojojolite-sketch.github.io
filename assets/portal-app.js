@@ -4,11 +4,15 @@ const ARCHIVE = JSON.parse(document.getElementById('archive-data').textContent);
 const RECS = JSON.parse(document.getElementById('rec-data').textContent);
 const PORTAL_SECTORS = JSON.parse(document.getElementById('portal-sectors-data').textContent);
 const PORTAL_CHARTS = JSON.parse(document.getElementById('portal-charts-data').textContent || '[]');
+const PORTAL_DAILY = JSON.parse(document.getElementById('portal-daily-feed')?.textContent || '{"days":[]}');
 const CHART_BY_KEY = Object.fromEntries(PORTAL_CHARTS.map(c => [c.key, c]));
 const qInput = document.getElementById('archive-q');
+const kindSelect = document.getElementById('portal-kind-select');
 const resultsEl = document.getElementById('archive-results');
 const clearBtn = document.getElementById('archive-clear');
-let activeKind = 'recommended';
+let activeKind = 'daily';
+let activeDailyDate = (PORTAL_DAILY.days && PORTAL_DAILY.days[0]) ? PORTAL_DAILY.days[0].date : '';
+let activeDailyDocKind = '';
 let activeEntityRole = 'all';
 let activeEntitySort = 'weight';
 let activeChartSector = 'all';
@@ -23,10 +27,10 @@ const escHtml = RWCommon.escHtml;
   const INIT_SEC_IDX = Number(document.getElementById('portal-sectors-data')?.dataset.defaultSectorIdx || 0);
 
   function setPortalRailInspect(isInspecting) {
-    const railFeedEl = document.getElementById('portal-rail-feed');
+    const layoutEl = document.getElementById('portal-stage-layout');
     const panelEl = document.getElementById('portal-node-panel');
     const on = Boolean(isInspecting);
-    if (railFeedEl) railFeedEl.hidden = on;
+    if (layoutEl) layoutEl.classList.toggle('is-inspecting', on);
     if (panelEl) {
       panelEl.hidden = !on;
       if (!on) panelEl.innerHTML = '';
@@ -229,6 +233,7 @@ const escHtml = RWCommon.escHtml;
         + '<a href="' + escHtml(s.mapUrl) + '">完整图谱 ↗</a>'
         + '</div></div>'
         + '</div>'
+        + '<div class="portal-node-panel" id="portal-node-panel" aria-live="polite" hidden></div>'
         + '</div>';
     } else if (tlBuckets.length > 0) {
       diagHtml = '<div class="plate-stage-layout is-bubbles-layout" id="portal-stage-layout">'
@@ -249,9 +254,10 @@ const escHtml = RWCommon.escHtml;
         + '<a href="' + escHtml(s.mapUrl) + '">关系网与完整图谱 ↗</a>'
         + '</div></div>'
         + '</div>'
+        + '<div class="portal-node-panel" id="portal-node-panel" aria-live="polite" hidden></div>'
         + '</div>';
     } else {
-      diagHtml = '<p class="muted" style="margin:6px 0 0;font-size:13.5px;">' + escHtml(stats.join(' · ')) + ' · 主题气泡与关系网见 <a href="' + escHtml(s.mapUrl) + '">' + escHtml(s.sector) + '研究工作台 ↗</a></p>';
+      diagHtml = '<p class="muted" style="margin:6px 0 0;font-size:13.5px;">' + escHtml(stats.join(' · ')) + ' · 主题气泡与关系网见 <a href="' + escHtml(s.mapUrl) + '">' + escHtml(s.sector) + '研究工作台 ↗</a></p><div class="portal-node-panel" id="portal-node-panel" aria-live="polite" hidden></div>';
     }
     stageEl.setAttribute('aria-labelledby', 'sec-tab-' + idx);
     stageEl.innerHTML =
@@ -357,14 +363,97 @@ function renderPortalLivingPlate(c) {
     + `</div>`;
 }
 
+function renderPortalDailySignalItem(it) {
+  const ch = it.chartKey ? CHART_BY_KEY[it.chartKey] : null;
+  const plateHtml = ch ? renderPortalLivingPlate(ch) : '';
+  const actionsHtml = `<div class="signal-actions">`
+    + `<a class="sig-act-primary" href="${escHtml(it.blogUrl || '#')}">阅读导读</a>`
+    + (it.originUrl ? `<a class="sig-act-ext" href="${escHtml(it.originUrl)}" target="_blank" rel="noopener">一手原件 ↗</a>` : '')
+    + `</div>`;
+
+  if (plateHtml) {
+    return `<article class="signal-item has-plate">`
+      + `<div class="signal-meta">`
+      + `<span class="signal-idx">${escHtml(it.idx || '')}</span>`
+      + `<span class="signal-sec">${escHtml(it.sector || '')}</span>`
+      + `<span class="signal-kind-tag">${escHtml(it.docKindLabel || '研报')}</span>`
+      + (it.source ? `<span class="signal-sep">·</span><span class="signal-src">${escHtml(it.source)}</span>` : '')
+      + (it.hub ? `<span class="signal-hub">${escHtml(it.hub)}</span>` : '')
+      + `</div>`
+      + `<div class="signal-spread">`
+      + `<div class="signal-copy">`
+      + `<h3 class="signal-title"><a href="${escHtml(it.blogUrl || '#')}">${escHtml(it.title || '')}</a></h3>`
+      + (it.takeaway ? `<p class="signal-takeaway">${escHtml(it.takeaway)}</p>` : '')
+      + actionsHtml
+      + `</div>`
+      + `<div class="signal-media">${plateHtml}</div>`
+      + `</div></article>`;
+  }
+
+  return `<article class="signal-item is-ledger">`
+    + `<div class="signal-ledger">`
+    + `<div class="signal-rail">`
+    + `<div class="signal-rail-head">`
+    + `<span class="signal-idx">${escHtml(it.idx || '')}</span>`
+    + `<span class="signal-sec">${escHtml(it.sector || '')}</span>`
+    + `<span class="signal-kind-tag">${escHtml(it.docKindLabel || '研报')}</span>`
+    + `</div>`
+    + (it.source ? `<div class="signal-rail-src">${escHtml(it.source)}</div>` : '')
+    + (it.hub ? `<div class="signal-rail-hub">${escHtml(it.hub)}</div>` : '')
+    + `</div>`
+    + `<div class="signal-copy">`
+    + `<h3 class="signal-title"><a href="${escHtml(it.blogUrl || '#')}">${escHtml(it.title || '')}</a></h3>`
+    + (it.takeaway ? `<p class="signal-takeaway">${escHtml(it.takeaway)}</p>` : '')
+    + actionsHtml
+    + `</div>`
+    + `</div></article>`;
+}
+
 function renderArchive() {
-  const q = qInput.value.trim().toLowerCase();
+  const q = qInput ? qInput.value.trim().toLowerCase() : '';
+  const dayPillsWrap = document.getElementById('portal-day-pills');
+  const isDailyMode = activeKind === 'daily' || activeKind === 'direct' || activeKind === 'radar';
+  if (dayPillsWrap) dayPillsWrap.style.display = isDailyMode ? 'inline-flex' : 'none';
+  if (kindSelect) kindSelect.style.display = isDailyMode ? '' : 'none';
+
+  if (isDailyMode) {
+    const days = Array.isArray(PORTAL_DAILY.days) ? PORTAL_DAILY.days : [];
+    const curDay = days.find(d => d.date === activeDailyDate) || days[0] || null;
+    const asideEl = document.getElementById('portal-daily-aside');
+    if (asideEl && curDay) {
+      asideEl.innerHTML = `${escHtml(curDay.mmdd)} · ${curDay.total} 篇 · <a href="${escHtml(curDay.href)}">打开完整日报 ↗</a>`;
+    }
+    if (!curDay) {
+      resultsEl.innerHTML = '<p class="archive-empty-note">暂无今日研究日报数据。</p>';
+      return;
+    }
+    const groupsOut = [];
+    for (const grp of (curDay.groups || [])) {
+      if (activeKind === 'direct' && grp.key !== 'direct') continue;
+      if (activeKind === 'radar' && grp.key !== 'radar') continue;
+      const filteredItems = (grp.items || []).filter(it =>
+        !activeDailyDocKind || it.docKind === activeDailyDocKind
+      );
+      if (!filteredItems.length) continue;
+      groupsOut.push(
+        `<div class="signal-group">`
+        + `<div class="signal-group-head"><h3>${escHtml(grp.title)}</h3><span>${filteredItems.length} 篇</span></div>`
+        + `<div class="signal-list">${filteredItems.map(renderPortalDailySignalItem).join('')}</div>`
+        + `</div>`
+      );
+    }
+    resultsEl.innerHTML = groupsOut.length
+      ? groupsOut.join('')
+      : '<p class="archive-empty-note">该体裁在当日日报中暂无条目，可切回「全部体裁」或切换日期。</p>';
+    return;
+  }
+
   if (!q && activeKind === 'recommended') {
-    clearBtn.style.display = 'none';
+    if (clearBtn) clearBtn.style.display = 'none';
     resultsEl.innerHTML = '<table class="res-table"><tbody>' + RECS.map(item => rowHtml(item, item.summary)).join('') + '</tbody></table>';
     return;
   }
-  clearBtn.style.display = 'inline-block';
+  if (clearBtn) clearBtn.style.display = 'inline-block';
 
   if (activeKind === 'charts') {
     const qMatched = PORTAL_CHARTS.filter(c =>
@@ -502,23 +591,42 @@ function renderArchive() {
     + (filtered.length > cap ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>` : '');
 }
 
-qInput.addEventListener('input', renderArchive);
+if (qInput) qInput.addEventListener('input', renderArchive);
+if (kindSelect) {
+  kindSelect.addEventListener('change', () => {
+    activeDailyDocKind = kindSelect.value || '';
+    renderArchive();
+  });
+}
+for (const btn of document.querySelectorAll('#portal-day-pills button[data-daily-date]')) {
+  btn.addEventListener('click', () => {
+    activeDailyDate = btn.getAttribute('data-daily-date') || '';
+    document.querySelectorAll('#portal-day-pills button[data-daily-date]').forEach(b => b.classList.toggle('active', b === btn));
+    if (activeKind !== 'daily' && activeKind !== 'direct' && activeKind !== 'radar') {
+      activeKind = 'daily';
+      document.querySelectorAll('#archive-pills button[data-kind]').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'daily'));
+    }
+    renderArchive();
+  });
+}
 for (const btn of document.querySelectorAll('#archive-pills button[data-kind]')) {
   btn.addEventListener('click', () => {
     const k = btn.getAttribute('data-kind');
     if (k === 'clear') {
-      activeKind = 'recommended';
+      activeKind = 'daily';
+      activeDailyDocKind = '';
+      if (kindSelect) kindSelect.value = '';
       activeEntityRole = 'all';
       activeEntitySort = 'weight';
       activeChartSector = 'all';
       chartsPageSize = 12;
-      qInput.value = '';
-      document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'recommended'));
+      if (qInput) qInput.value = '';
+      document.querySelectorAll('#archive-pills button[data-kind]').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'daily'));
       renderArchive();
       return;
     }
     activeKind = k;
-    document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b === btn));
+    document.querySelectorAll('#archive-pills button[data-kind]').forEach(b => b.classList.toggle('active', b === btn));
     renderArchive();
   });
 }

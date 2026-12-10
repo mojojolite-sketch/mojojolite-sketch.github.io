@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9671
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggregated_prefill_decode", "system": "DeepInfer + 3FS KV Cache Cluster", "entity": "DeepSeek（深度求索）", "mechanism": "E/P/D 分离推理配合独立 3FS 存储集群（约 100 PiB SSD、10+2 纠删码），经 GDR RDMA 异步预取重叠计算；SWA 状态留存本机内存并以 128-token 有界重放重建。", "metric_or_tradeoff": "单集群日吞吐 155 万亿 Token，每 GPU 逻辑缓存 14.4 TB；Agent 72 小时/对话 7 天保留；谷时卡时收入 17.6 美元（950DT）与 47.5 美元（SM100）。", "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md"}, {"layer_id": "kernel_inference_serving", "pattern_id": "custom_low_precision_kernel", "system": "DeepInfer (FlashMLA / DeepGEMM / DSpark)", "entity": "DeepSeek（深度求索）", "mechanism": "Decode 启用 Wide-EP（EP64-128）与 EPLB 冗余专家热迁移，结合 FP4/MXFP8 量化（主 KV e4m3、SWA 528B/token）及 DSpark 动态长度投机解码。", "metric_or_tradeoff": "最小高效单元 64P+64D（128 卡）；DSpark 减少约 30% 验证量、60 并发增效 5.4%；开源版 FlashMLA 端到端性能差距不超过 5%。", "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md"}]
 ---
 

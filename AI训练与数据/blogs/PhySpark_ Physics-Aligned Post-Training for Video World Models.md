@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "架构、表征与缩放定律"
 topic_confidence: 0.6779
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_bounded_synthetic", "system": "PhySpark (4D Geometry VAE + Shared DiT Post-Training)", "entity": "NVIDIA", "mechanism": "11.29h Isaac Sim/PhysX 理想刚体轨迹经 4D 几何 VAE 与共享 DiT 定向注意力协同去噪，以刚性与一阶机械能/动量损失写入视频权重，推理零 3D 分支。", "metric_or_tradeoff": "16B Cosmos 3 Nano Solid Mechanics 58.24 追平 64B（57.74），加参选尺度达 67.09；冻结骨干 RoboTwin +8.6 pp；流体/热学/光学存在负迁移。", "source_url": "https://arxiv.org/html/2612.08573v1"}]
 ---
 

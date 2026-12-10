@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9001
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Three-Step Nav 三视图分层导航规划器", "entity": "University of Southern California", "mechanism": "免微调挂载于 Open-Nav TRM 航点预测器之上，循环执行 Look Forward 地标拆分、Look Now 候选视角对齐与 Look Backward 轨迹回放（触发 continue/stay/backtrack/look-around 四元技能）。", "metric_or_tradeoff": "GPT-5 在 R2R-CE 100 回合达 SR 34% / SPL 29.12%（较纯局部视图 20% 升 14 pct），但未验证开源端侧模型及实体机器人动态避障延迟。", "source_url": "https://arxiv.org/html/2604.26946v2"}]
 ---
 

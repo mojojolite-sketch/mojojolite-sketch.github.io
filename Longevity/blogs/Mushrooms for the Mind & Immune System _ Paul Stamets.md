@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "炎症机制与免疫稳态"
 secondary_topics: ["抗炎饮食与营养代谢"]
 topic_confidence: 0.5044
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "podcast"
 ---
 
 <a id="digest-4b3f65ebe4011ff1"></a>

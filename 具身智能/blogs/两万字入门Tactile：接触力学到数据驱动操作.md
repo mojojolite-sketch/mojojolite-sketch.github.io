@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "本体、灵巧手与触觉硬件"
 secondary_topics: ["模型与策略架构"]
 topic_confidence: 0.5618
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "三类触觉传感硬件与力学抽象", "entity": "University of Illinois Urbana-Champaign", "mechanism": "统一抽象为可变形接触介质（弹性体/气液）与换能器（电阻/电容/磁学/压电/光学），覆盖单点 F/T、4-100 单元阵列式与 GelSight/DIGIT/TacTip 视觉式。", "metric_or_tradeoff": "空间分辨率越高的视触觉传感器往往体积越大且迁移脆弱；多数实际策略最终降维至二值接触或低维力特征。", "source_url": "https://arxiv.org/abs/2610.30438"}, {"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "触觉增强 VLA 双路径融合", "entity": "University of Illinois Urbana-Champaign", "mechanism": "区分平等融合骨干（Tactile-VLA 非因果掩码对齐）与隔离接入（FD-VLA 定向掩码、TA-VLA 注入 Action Expert、T-Rex/AT-VLA 级联流匹配与 FTP-1 独立触觉专家）。", "metric_or_tradeoff": "直接微调 VLM 骨干易损伤互联网预训练语义空间；FTP-1 用 21 种传感器约 3000 小时试图缓解异构迁移障碍。", "source_url": "https://arxiv.org/abs/2610.30438"}, {"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "触觉预测模型 (MPC / 世界模型 / 辅助头)", "entity": "University of Illinois Urbana-Champaign", "mechanism": "沿 Predict-Then-Control 范式演化为动力学+MPC（Tian 等、Sutanto 等、LeTac-MPC）、潜空间/视触觉世界模型（RoboPack、VT-WM、OmniVTA、Dream-Tac、DreamTacVLA）及训练期辅助预测头。", "metric_or_tradeoff": "OmniVTA 以 60 Hz 反射控制器弥补慢速世界模型延迟；像素/token 均值误差易淹没关键接触尖峰且长程预测尚未验证。", "source_url": "https://arxiv.org/abs/2610.30438"}]
 ---
 

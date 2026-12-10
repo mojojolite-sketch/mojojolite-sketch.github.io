@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "轨道算力与商业航天"
 topic_confidence: 0.8411
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "youtube"
 ---
 
 <a id="digest-2a7cab875558923a"></a>

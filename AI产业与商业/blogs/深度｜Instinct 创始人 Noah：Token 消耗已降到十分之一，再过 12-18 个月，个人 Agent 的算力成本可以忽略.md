@@ -11,6 +11,9 @@ trigger_source: "前排InFront"
 trigger_url: "https://mp.weixin.qq.com/s/S-UJiGCxwQlRlVXXv5iz6Q"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "podcast"
 ---
 
 <a id="digest-17c2e1158792667a"></a>

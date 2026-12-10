@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.8833
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "SageVLA-A2", "entity": "Shanghai AI Lab (上海人工智能实验室)", "mechanism": "以 Qwen3.5-4B 为统一自回归主干并在同一离散词表内建模 32 帧视觉历史、结构化文本推理（Memory/Scene/Subtask）、IBQ 未来图像与 FAST 动作 Token，同时以 1:1 比例交错混合前向 FDM 与逆向 IDM 动力学顺序，配合共享 Full-Attention 键值状态的 825M 流匹配专家输出 50 步连续动作块", "metric_or_tradeoff": "四项真机零样本均分 80.7%（π0.5 为 40.9%、OpenWAM 为 16.1%）；开启文本推理延迟 764.5 ms（多步三明治由 10.0% 升至 70.0%），跳过推理降至 128.6 ms 且倾倒升至 91.1%。", "source_url": "https://arxiv.org/abs/2612.06090"}, {"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "SageVLA-A2 数据配方与规范化标注管线", "entity": "Shanghai AI Lab (上海人工智能实验室)", "mechanism": "汇集 9 大数据源共 210 万条轨迹（约 18,000 小时、17 亿帧），通过两级分组采样按真机 55%、手持 UMI 27%、仿真 18% 分配预算，统一映射至 32 维规范化相对末端位姿/关节动作空间并与 300 万多模态 VQA 按 7:1 混训；结合夹爪速度变化锚点与 Qwen3.8 生成 18 种规范技能的步级推理标注，经三项确定性规则自动质检", "metric_or_tradeoff": "消除多源 UMI 与真机数据集间旋转格式与坐标系冲突，但两级预算对高帧数大数据集进行了降权（如 InternVLA-real 仅占原始帧数的 3.3%，分配了 12% 的采样权重）", "source_url": "https://arxiv.org/abs/2612.06090"}, {"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard_inference", "system": "SageVLA-A2 推理模式按需切换引擎", "entity": "Shanghai AI Lab (上海人工智能实验室)", "mechanism": "部署时支持三种推理模式（none / text / text_image）及 CUDA Graph 加速，允许跳过文本和未来图像自回归生成，直接复用前缀键值由 825M 动作专家执行欧拉积分连续控制", "metric_or_tradeoff": "单张 RTX 5090 上跳过文本生成可将每块 50 步动作推理延时从 764.5 ms 压缩至 128.6 ms（满足 30 Hz 实时控制），但会牺牲复杂语义指代与长程多步进度追踪能力", "source_url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series"}]
 ---
 

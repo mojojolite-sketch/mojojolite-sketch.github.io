@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["自进化、对齐与研判", "架构、表征与缩放定律"]
 topic_confidence: 0.3677
+doc_kind: "news"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_sim_gym", "system": "Ineffable Superlearner + NVIDIA RL Pipeline", "entity": "Ineffable Intelligence", "mechanism": "完全跳过人类语料预训练与监督模仿，由智能体在复杂模拟与交互环境中执行 act-observe-score-update 紧耦合强化学习循环，并在持续经验流（Streams）中从零自发构建知识与能力", "metric_or_tradeoff": "与 NVIDIA 共研面向高互联、高显存带宽与高吞吐在线数据生成管线；目前零公开模型基准与商业产品，且受制于开放环境仿真保真度鸿沟与非博弈领域奖励稀疏性", "source_url": "https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure"}]
 ---
 

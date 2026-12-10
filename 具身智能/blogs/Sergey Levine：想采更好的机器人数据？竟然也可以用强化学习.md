@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 secondary_topics: ["模型与策略架构"]
 topic_confidence: 0.6448
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "Data Inoculation (DI) 共享控制在线残差数采", "entity": "UC Berkeley", "mechanism": "操作员以 10 Hz 通过 3D 鼠标提供遥操作指令 a_t，在线异步训练的残差策略 π_θ 每 0.5 秒输出 L_∞ ≤ 0.1 有界扰动叠加执行，诱发人手实时纠偏从而同步记录近失败状态与恢复轨迹。", "metric_or_tradeoff": "Franka 真机 3 项精密任务离线 RL 成功率全面领先纯示范（cable 35%→67%、t-cube 42%→59%、keycap 81%→84%）；需人类全程在线遥操作且冷启动初期略压低采集成功率。", "source_url": "https://arxiv.org/pdf/2610.39054"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.9016
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "press"
 ---
 
 <a id="digest-c316db982f676ea8"></a>

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "从头蛋白与分子设计"
 topic_confidence: 0.9653
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "journal"
 ---
 
 <a id="digest-9f3e67736fada06a"></a>

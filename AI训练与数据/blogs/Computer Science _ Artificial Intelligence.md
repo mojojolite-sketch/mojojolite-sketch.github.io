@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "自进化、对齐与研判"
 secondary_topics: ["能力评测与基准缺口"]
 topic_confidence: 0.4856
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamination_generalization_audit", "system": "RLCDAlignBench 对齐失效检测与标签审计套件", "entity": "Griffith University / NTU", "mechanism": "将提问措辞/答案类型与上下文暴露字段正交解耦，对 Jev 高置信分歧样本做人工回溯审计既有对齐基准标签缺陷，并以十样本本地阈值拟合加置信分流替代静态阈值", "metric_or_tradeoff": "通用 Noul 中位 AUROC 0.886 且 19 基准总成本仅 0.30 美元（降 63 倍）；但单基准中位 ECE 达 0.168 且 GPT-3.5 子集一致性落后参考裁判", "source_url": "https://arxiv.org/abs/2609.29429"}]
 ---
 

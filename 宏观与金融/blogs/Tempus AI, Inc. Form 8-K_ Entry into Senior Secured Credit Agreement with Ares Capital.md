@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI资本开支与信用定价"
 topic_confidence: 0.8209
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-5952a68c12255089"></a>

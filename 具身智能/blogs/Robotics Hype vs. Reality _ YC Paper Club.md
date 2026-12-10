@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.5755
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "RAX (Robot Agent eXploration)", "entity": "Harvard University (Yilun Du)", "mechanism": "冻结编码智能体接收RGB-D与力传感在线探索，将物理笔记与技能写入持久记忆并调试编译为静态Python控制程序", "metric_or_tradeoff": "无示教在RoboDojo困难子集达78.3%成功率，空气炸锅任务耗时从72分钟压至18秒，多柜长程搜索易记忆过载", "source_url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"}, {"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Waddle-1 Agentic Orchestration", "entity": "Waddle Labs", "mechanism": "以原始rollout轨迹上下文替代显式Python技能库，并用预测编码不确定性量化触发快慢策略热切换", "metric_or_tradeoff": "RoboDojo-RC Tier 1得分81%高于GPT-6.2 Astra(65%)，上下文检索与OOD切换仍处早期", "source_url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"}, {"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "Data Factory 1 (VR开环遥操)", "entity": "Tutor Intelligence", "mechanism": "100台Sonny真机配合VR场景重建，跨国操作员在100-200ms延迟下以开环本体感觉高速采集并做人工密集奖励标注", "metric_or_tradeoff": "99.99%训练数据来自遥操，单臂Cassie按14至18美元每机器人小时计费，依赖远程人工在环", "source_url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"}, {"layer_id": "sim_verification", "pattern_id": "sim2real_domain_rand", "system": "TRACE & TI-0.1", "entity": "Tutor Intelligence", "mechanism": "前沿LLM智能体基于真机遥测重构仿真与物理参数，用离散语义状态约束RL训练并蒸馏为相机输入策略TI-0.1", "metric_or_tradeoff": "Sonny双臂乐高拣选达99.8%成功率，物理参数对齐难于视觉对齐且需车队遥测持续校准", "source_url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"}, {"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_body", "system": "Joga (Active Vision + Real-to-Sim)", "entity": "MIT CSAIL", "mechanism": "2自由度主动视觉颈部配合10分钟动捕真机数据，学习状态相关感知偏差模型与全身残差执行器模型校准仿真", "metric_or_tradeoff": "Unitree G1持续带球1.7m/s(峰值2.3m/s)与135度急转，1小时长程运行受电机发热摩擦漂移制约", "source_url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"}]
 ---
 

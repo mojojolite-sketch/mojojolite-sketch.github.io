@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "能力评测与基准缺口"
 secondary_topics: ["数据基建与交互RL环境"]
 topic_confidence: 0.4755
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_sim_gym", "system": "AutoPILOT 三模时序执行脚手架", "entity": "UIUC", "mechanism": "每次模型调用可选原语动作 act、开环宏 run_macro 或无网沙箱闭环 Python 控制器 run(api)（约 0.4s/步读屏），经 6 类唤醒事件交还控制权", "metric_or_tradeoff": "GPT-6.1 Sol 在 AFK-Bench 实时胜率 68.6%（VISTA 38.3%），单局成本 0.89 美元（VISTA 1.50 美元），五分之一总预算即追平 VISTA 最终胜率", "source_url": "https://arxiv.org/abs/2611.28202v2"}, {"layer_id": "evaluation_contamination", "pattern_id": "intuitive_multimodal_eval", "system": "AFK-Bench 实时与暂停双时钟评测基准", "entity": "UIUC", "mechanism": "以 60 秒无操作探针将 120 款网页游戏三分为敌对实时、良性实时与回合制，并在 100 次调用/2000 秒/2000 步预算下对照实时与暂停时钟剥离推理延迟损失", "metric_or_tradeoff": "从暂停切实时后 VISTA 在 AFK-Bench 掉 17.8 点、GameWorld 掉 41.2 点（84.1% 降至 42.9%），AutoPILOT 仅掉 4.5 与 2.9 点（保持 80.0%）", "source_url": "https://arxiv.org/abs/2611.28202v2"}]
 ---
 

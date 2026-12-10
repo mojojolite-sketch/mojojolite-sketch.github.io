@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed"
 primary_topic: "数据基建与交互RL环境"
 topic_confidence: 0.6441
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "other"
 ---
 
 <a id="digest-2e0f45025e2305e7"></a>

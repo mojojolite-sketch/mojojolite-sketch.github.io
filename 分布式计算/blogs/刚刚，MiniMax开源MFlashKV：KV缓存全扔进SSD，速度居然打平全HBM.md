@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9688
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleup", "system": "MFlashKV HBM–SSD 两级存算分层与 4 KiB Shared-KV 布局", "entity": "MiniMax", "mechanism": "去除主机 DRAM KV 层，全量历史按 4 KiB 条带化存放在共享 NVMe SSD 池；128 查询头共享单套 256 维 FP8 向量（前 64 维 RoPE 作 K、后 192 维复用为 V），16 token 占 4 KiB，实现逻辑块、HBM 槽位与 SSD 物理页 1:1 对齐。", "metric_or_tradeoff": "介质单价由 HBM 约 220 美元/GB 降至 SSD 约 1.25 美元/GB；768 并发达全 HBM 99.3%，25 ms 中位 TPOT 下达 53.8K tok/s（1.39 倍）。", "source_url": "https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf"}, {"layer_id": "kernel_inference_serving", "pattern_id": "custom_low_precision_kernel", "system": "MFlashKV 两层前瞻索引、Softmax Pool 与全局 LRU", "entity": "MiniMax", "mechanism": "第 L 层截断梯度读取第 L-2 层 MoE 前残差直接输出最终 Top-128 块 ID；每 4 个索引键经可学习探针 Softmax Pool 汇聚并量化为 FP4（72 B/4 token），配合跨层全局 exact-LRU 与 prefill 末尾 512 token 预热。", "metric_or_tradeoff": "索引压缩 14.2 倍至 18 B/token/层，1,152 并发读停顿 0.8%，DeepSWE 达 43.48%（高于基线 40.22%）；需约 420B token 续训适配。", "source_url": "https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf"}, {"layer_id": "interconnect_networking", "pattern_id": "high_radix_ethernet_ib", "system": "MFlashKV GPU 直驱单边 RDMA / UDMA 异步 NVMe I/O 引擎", "entity": "MiniMax", "mechanism": "mflashkv_target.ko 接管离线 SSD 并导出 SQ/CQ、暂存槽与门铃；CUDA SM90+ 经 DOCA GPUNetIO 发单边 RDMA（Ascend 950 AIV 经 UDMA 访 URMA），将 submit_batches 与 finish_batches 嵌进执行图且零 CPU 转发。", "metric_or_tradeoff": "64 块批读 137.02 us，链式提交提速 3.4 倍，32 组 GPU/SSD 522 万次零错误；但接管裸盘且仅支持 DapuStor/Samsung/Huawei。", "source_url": "https://github.com/MiniMax-AI/MFlashKV"}]
 ---
 

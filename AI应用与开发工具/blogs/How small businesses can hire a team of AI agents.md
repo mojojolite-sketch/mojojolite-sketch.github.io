@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "创始人与产品增长"
 topic_confidence: 0.417
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "press"
 stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sandbox", "system": "Hyperagent 2.0 Agent Fleet Runtime", "entity": "Hyperagent", "mechanism": "为每个 AI 员工分配隔离 24/7 云端执行环境（真实浏览器、Shell 与代码执行）及独立身份账号与选择性策略护栏，避免共用管理员主账号导致越权或上下文污染。", "metric_or_tradeoff": "支持跨夜异步后台交付与按角色审计；代价是单并发云端沙盒与持续状态保留带来的算力及毛利压力（官方尚未披露单实例成本与 SLA）。", "source_url": "https://hyperagent.com/"}, {"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_map_reduce", "system": "Hyperagent 2.0 Multiplayer Coordination", "entity": "Hyperagent", "mechanism": "围绕 SMB 业务流将调研、图像渲染、报价生成与项目排期拆分为具独立身份的专业 Agent，由企业主在群聊与群语音界面统一派单并协调多 Agent 并行交付。", "metric_or_tradeoff": "面向非技术用户隐藏底层配置复杂度以加速接单转化；边界在于多 Agent 跨周外部履约错误责任与报价精度尚未公布实测基准。", "source_url": "https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons"}]
 ---
 

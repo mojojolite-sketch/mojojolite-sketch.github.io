@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "自进化、对齐与研判"
 topic_confidence: 0.8414
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursive_self_improvement", "system": "Discovery Loop 自研环内基础设施与自动实验循环", "entity": "Discovery Loop", "mechanism": "从零自建可扩展版本控制、分布式文件系统、集群调度器与协作编码执行框架，使 AI 智能体得以直接修改基础设施、模型与实验代码并自动闭环迭代", "metric_or_tradeoff": "43 人团队已运行超 5,000 轮自动改进循环，官方口径人均产出至少为外部观察水平的 10 倍；尚未公开商业产品或独立基准验证", "source_url": "https://www.discoveryloop.com/blog/our-seed-round/"}]
 ---
 

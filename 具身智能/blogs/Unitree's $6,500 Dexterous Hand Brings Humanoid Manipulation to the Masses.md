@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "本体、灵巧手与触觉硬件"
 topic_confidence: 0.9392
+doc_kind: "research"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "Unitree Dex5-S 全反向驱动 22-DoF 灵巧手", "entity": "宇树科技 (Unitree Robotics)", "mechanism": "1:1 成人手尺寸 620 g 内集成 22 路独立主动直驱关节与双编码器闭环（位置/速度/力矩/温度/电压/电流），全关节支持外力顺应反向驱动及极限冲击扭矩保护，1,000 Hz 控频且掌心相机无外置飞线直通。", "metric_or_tradeoff": "单手起售价 39,900 元（约 6,500 美元，较 Linker Hand L20 降价 20%），但峰值负载 2 kg（持续 1 kg）大幅让渡于 L20 的 10 kg，且标配版不含触觉与未披露量化循环次数。", "source_url": "https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing"}]
 ---
 

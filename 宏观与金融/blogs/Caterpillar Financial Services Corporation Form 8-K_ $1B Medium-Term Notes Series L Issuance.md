@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["联储财政与流动性周期"]
 topic_confidence: 0.5464
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-68325e7ac170e30d"></a>

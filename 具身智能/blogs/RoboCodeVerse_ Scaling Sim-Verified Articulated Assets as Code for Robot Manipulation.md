@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 secondary_topics: ["模型与策略架构", "数据采集与数据基建"]
 topic_confidence: 0.4119
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "RoboCodeVerse", "entity": "Ziyao Zeng / Yunhao Ge et al.", "mechanism": "Planner LLM 将单句产品描述展开为部件、关节与物理声明，Coding LLM 输出 Blender 几何与 URDF 运动树，MuJoCo 闭环返修并产出 19,849 个可交互关节资产", "metric_or_tradeoff": "10 至 10,000 资产使点云策略 RoboCasa 成功率从 20.5% 升至 58.1%（PartNet-Mobility 从 3.1% 升至 50.6%）；Gemini 4 Argon 单资产成本 9.49 美元", "source_url": "https://arxiv.org/html/2612.10470v1"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "RoboCodeVerse 独立物理验证器与结构守卫", "entity": "Ziyao Zeng / Yale / USC", "mechanism": "5 项 MuJoCo 测试（加载、静息碰撞、全限位驱动、重力稳态、Franka Hand 等多末端夹爪抓拉）加结构守卫防删改零件，并经 Isaac Sim 回放与缺陷注入反测", "metric_or_tradeoff": "闭环仿真使资产验证通过率从 7.5% 升至 51.0%，MuJoCo 通过任务在 Isaac Sim 复现率 95.1%；静检与视觉裁判漏检 40.9% 物理失败", "source_url": "https://arxiv.org/html/2612.10470v1"}, {"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "RoboCodeVerse + MimicGen + π0.5", "entity": "Ziyao Zeng / Yunhao Ge et al.", "mechanism": "利用程序化资产已知的关节名与任务区域自动转写为 RoboCasa fixture，经 MimicGen 适配人类示教微调 π0.5（LoRA）", "metric_or_tradeoff": "每任务生成资产从 10 扩至 100 时，56 个未见 RoboCasa 测试夹具成功率从 15.8% 升至 45.4%（未微调 0.3%），但仅单次训练运行", "source_url": "https://arxiv.org/html/2612.10470v1"}]
 ---
 

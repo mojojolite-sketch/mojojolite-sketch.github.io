@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.7381
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Robota-RSI / Robota-Harness", "entity": "NVIDIA", "mechanism": "保持基础模型权重固定，由 Coding Agent 经三阶段循环进化共享策略 P 与工具库 L，将反复出现的感知、cuRobo 规划与有界恢复编译为原生工具（carry、stand_up、advance）供模型在线调度。", "metric_or_tradeoff": "34 项 RoboDojo 配置上 Opus 5.5 达 49.4%（GPT-6.2 Astra 65.3%），整合提速 1.49 倍且降成本 45.5%，但 RoboWild 测试原生成功率仅 15.0%。", "source_url": "https://arxiv.org/abs/2612.13193"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "Robota-Harness 预执行 Dry Run 与局部恢复机制", "entity": "NVIDIA", "mechanism": "在运动执行层集成 cuRobo 逆运动学与碰撞检测 Dry Run，双端点不可达直接返回 refused；每个封装 Skill k(x) 内置阶段验证 v_i 与上限 R_i 次局部恢复 rho_i，并在接触追踪误差超阈时停止。", "metric_or_tradeoff": "避免模型输出冗长程序并降低每回合输出 Token 67.6%（18,046 降至 5,846），但当前感知仍依赖已知相机位姿与 RoMa/Depth Anything 3 融合。", "source_url": "https://arxiv.org/abs/2612.13193"}]
 ---
 

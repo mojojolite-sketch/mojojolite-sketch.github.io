@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "液体活检、早筛与MRD"
 topic_confidence: 0.9905
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-90f1f607e4990073"></a>

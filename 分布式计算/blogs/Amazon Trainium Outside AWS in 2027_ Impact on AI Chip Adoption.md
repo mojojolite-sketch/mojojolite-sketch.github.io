@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.8789
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "other"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tpu", "system": "AWS Trainium3 / Trainium3SR / Trainium4 异构芯片栈", "entity": "Amazon Web Services (AWS)", "mechanism": "TSMC 3nm 工艺制造 Trainium3 承担计算密集型 Prefill；Trainium3SR 将 Trainium3 与专用片上 SRAM 解码芯片通过统一扩展网络与 SDK 协同，Trainium4 则引入 CPTC 量化将 KV cache 压缩 3.5 倍。", "metric_or_tradeoff": "Trainium3SR 将 Amazon Ergo 输出速度从逾 400 tokens/s 提至 2,200 tokens/s（近 5 倍）；2027 年末首次向 AWS 外部销售，但外售形态、定价与网络解耦成本尚未披露。", "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"}, {"layer_id": "kernel_inference_serving", "pattern_id": "custom_low_precision_kernel", "system": "TorchNeuron (PrivateUse1 原生 PyTorch 后端)", "entity": "Amazon Web Services (AWS)", "mechanism": "通过 PyTorch 官方 PrivateUse1 与 torch.accelerator 扩展点注册 neuron 设备，支持 Eager、Adaptive Eager、torch.compile（经 Torch-MLIR/StableHLO 编译为 NEFF）及 NKI-lib 自定义算子。", "metric_or_tradeoff": "Deepgram 语音基准实现每美元音频秒数提升约 60%；但 2026 年 8 月 15.4 万项上游测试中约 3.9 万项由 Neuron 主动跳过（含约 2.2 万项算子未原生下沉），且首版不支持动态形状、CUDA Graphs 与 NCCL。", "source_url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"}]
 ---
 

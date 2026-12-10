@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "本体、灵巧手与触觉硬件"
 secondary_topics: ["模型与策略架构"]
 topic_confidence: 0.557
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "LingBot-Touch 跨传感器触觉基础模型", "entity": "蚂蚁灵波（Robbyant）", "mechanism": "通过球面几何归一化与分传感原理编码器（压阻、磁触觉、视触觉）将异构阵列表征映射到标准指尖空间，由共享 Haptic Transformer 基于 Tactile-JEPA 隐空间预测学习动态接触物理，输出冻结 5.46M HaT-Tiny 特征直插下游策略。", "metric_or_tradeoff": "预训练覆盖 4,983 小时（464,431 条轨迹、13.3 亿帧），在 26 项真机任务上使四类策略成功率均值提升 14 至 26 个百分点并零样本迁移至未见 XHand1；局限在于尚未纳入电容式传感且原始清洗语料未公开。", "source_url": "https://arxiv.org/abs/2611.12806"}, {"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "触觉手套与双臂遥操混合数采管线", "entity": "蚂蚁灵波（Robbyant）", "mechanism": "以人类第一视角触觉手套（压阻 2,197 小时 + 磁触觉 1,136 小时）配合 Sharpa Wave 双臂遥操视触觉（1,650 小时）组成约 2:1 混合语料，放弃绝对力值精确标定而聚焦力变化方向、滑移与接触事件。", "metric_or_tradeoff": "用佩戴手套拓展 24 类任务覆盖面，但手套存在手型预压力规律伪影、传感器饱和截断与约两周漂移损耗，团队在数采质检与去噪上耗时近一年。", "source_url": "https://arxiv.org/abs/2611.12806"}]
 ---
 

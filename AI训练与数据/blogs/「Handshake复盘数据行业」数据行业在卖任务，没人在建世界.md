@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据基建与交互RL环境"
 topic_confidence: 0.5729
+doc_kind: "research"
+research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-adb55570017f6aee"></a>

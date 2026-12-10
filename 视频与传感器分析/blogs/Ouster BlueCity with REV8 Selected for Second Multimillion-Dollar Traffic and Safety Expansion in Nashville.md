@@ -11,6 +11,9 @@ trigger_source: "Ouster, Inc."
 trigger_url: "https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "other"
 ---
 
 <a id="digest-aacfab87b88a6c0b"></a>

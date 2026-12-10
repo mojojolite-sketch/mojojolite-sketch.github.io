@@ -13,6 +13,9 @@ user_comments: "男性睡觉勃起时长 相关高信度论文，以及硅谷富
 status: "processed_with_gaps"
 primary_topic: "睡眠节律与衰老干预"
 topic_confidence: 0.9038
+doc_kind: "paper"
+research_lens: "framework_bio"
+origin_domain: "journal"
 ---
 
 <a id="digest-f65f39afddb25324"></a>

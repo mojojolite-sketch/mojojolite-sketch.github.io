@@ -13,6 +13,9 @@ user_comments: "重点核查多灵巧手支持与实验范围：平台宣称支�
 status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 topic_confidence: 0.8915
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "HandsOn Benchmark (Core-50 + Transfer-16)", "entity": "Nature Will (自然意志)", "mechanism": "基于 NVIDIA Isaac Sim 5.1 (PhysX) 与 EEF52 30 Hz 控制接口构建 66 项人类验证任务，按原语、功能理解、富接触与技能组合划分并内嵌分阶段状态机失败诊断。", "metric_or_tradeoff": "8 个多任务 VLA/WAM 最高 Core-50 成功率仅 29.1%（OpenWAM），工具使用仅 2.9%、精密配合 2.2%，且全量打分仅跑 ROKAE AR5-08 + Wuji Hand 1。", "source_url": "https://arxiv.org/abs/2610.26765"}, {"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "HandsOn PhysX/Wuji1 & Newton/Wuji2 Trajectory Corpora", "entity": "Nature Will (自然意志)", "mechanism": "在评测同一物理仿真器内采集 18,000 条清洗后人类遥操轨迹（56 小时、3 同步视角、6,053,555 步），并支持视效域随机化与保留约束的指令重渲染，后续追加 10,000 条 Newton + Wuji2 原始 Zarr 轨迹。", "metric_or_tradeoff": "确保状态动作监督可对齐仿真物理，但增加示范量后工具与精密任务仍比抓握搬运低 20–25 个百分点，且无触觉传感器反馈。", "source_url": "https://github.com/TsinghuaC3I/HandsOn"}]
 ---
 

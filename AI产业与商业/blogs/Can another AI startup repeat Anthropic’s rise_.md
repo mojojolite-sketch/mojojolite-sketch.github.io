@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "市场周期、人口与传记"
 secondary_topics: ["模型经济学与护城河"]
 topic_confidence: 0.4762
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "press"
 ---
 
 <a id="digest-4c9c4652da1b862e"></a>

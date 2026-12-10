@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9688
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "MetaCircle SuperMimic Joint-Attention Policy", "entity": "MetaCircle AI", "mechanism": "参考动作与本体观测各转为 10 个帧级 Token，先经分 Q/K/V 投影的 Joint Attention 交互，再各自经 SwiGLU 精炼并由 MLP 输出 29 关节角。", "metric_or_tradeoff": "A100 45 分钟同配 Return 0.897 升至 0.938，参数 912 万降至 167 万（降 82%）；H100 3 小时达标缩至 26.6 分钟（仓库纪录 16.08 分钟）。", "source_url": "https://metacircleai.github.io/better-world-models/"}, {"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "MetaCircle V-JEPA & DIAMOND World Models", "entity": "MetaCircle AI", "mechanism": "V-JEPA 将显式帧差 Δt 支路经 Cross-Attention 注入时空注意；DIAMOND 将干净历史+Δt 走 W 形主干，带噪当前帧全分辨率直通末端融合。", "metric_or_tradeoff": "CLEVRER 碰撞准确率 59.0% 升至 85.7%（19.9M 参数、免 Warmup）；DIAMOND Krull FVD 降 18.4%、LPIPS 降 7.4%（419 万参数）。", "source_url": "https://metacircleai.github.io/better-world-models/"}]
 ---
 

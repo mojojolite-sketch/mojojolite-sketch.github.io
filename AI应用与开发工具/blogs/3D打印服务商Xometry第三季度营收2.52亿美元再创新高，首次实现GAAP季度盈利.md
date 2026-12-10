@@ -13,6 +13,9 @@ user_comments: "这家公司我一直都很感兴趣，帮我做个gstack的公�
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.9491
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "press"
 ---
 
 <a id="digest-2b6d801e23b6b1a7"></a>

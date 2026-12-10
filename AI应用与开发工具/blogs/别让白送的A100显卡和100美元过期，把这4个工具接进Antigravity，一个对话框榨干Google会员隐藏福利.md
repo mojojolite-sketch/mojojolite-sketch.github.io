@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 secondary_topics: ["沙盒、推理与状态基建"]
 topic_confidence: 0.4933
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-c94c7bfe58d37b82"></a>

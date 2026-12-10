@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "云厂扩张、CapEx与信贷"
 topic_confidence: 0.7889
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rpo_take_or_pay", "system": "Akamai-Anthropic 7年116亿美元专用计算协议与寄售备货结构", "entity": "Akamai Technologies, Inc.", "mechanism": "在 2026-05-05 MSA 项下签署 Project Plan 2/3（各 7 年），配合 Jabil 17 亿美元内存寄售代采、Lenovo 7 年硬件 SOW 及 5% 现金行权优先股认股权证。", "metric_or_tradeoff": "总 CapEx 预计 55 亿美元（2026 年增投约 17 亿美元），认股权证等价行权价 111.33 美元需现金交割且按每新增 30 亿美元承诺分批归属 1%。", "source_url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm"}]
 ---
 

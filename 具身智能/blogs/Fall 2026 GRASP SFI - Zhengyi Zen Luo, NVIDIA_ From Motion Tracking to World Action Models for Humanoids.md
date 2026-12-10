@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9792
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_body", "system": "SONIC + CHIP", "entity": "NVIDIA GEAR Lab", "mechanism": "SONIC 缩放 42M 参数与 700h 动捕建立全身运控底座，CHIP 通过事后扰动赋予末端可调刚度与顺应性", "metric_or_tradeoff": "1.2M 到 42M 参数、100M+ 帧、21k GPU 小时；当前版本缺少三维地形点云输入", "source_url": "https://arxiv.org/abs/2511.07820"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "GRAIL + CHORD", "entity": "NVIDIA GEAR Lab", "mechanism": "GRAIL 利用已知 3D 资产与视频世界模型合成 4D 人机交互轨迹；CHORD 以接触力矩空间指导双手灵巧 RL", "metric_or_tradeoff": "GRAIL 20,000+ 序列支撑 Unitree G1 84% 拾取/90% 爬梯；CHORD 1,831 任务 82.12%", "source_url": "https://arxiv.org/abs/2606.05160"}]
 ---
 

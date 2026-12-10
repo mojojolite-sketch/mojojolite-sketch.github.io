@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
 topic_confidence: 0.8611
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "LimX COSA 0.5", "entity": "LimX Dynamics", "mechanism": "将人形大脑拆为 S2 认知规划层、S1 VLA 技能调用层与 S0 全身运动控制层，去掉现场遥控器实现全自主长时程作业", "metric_or_tradeoff": "2026-07 更新至 COSA 0.5 并在 Oli 验证自主长程任务，但复杂场景连续成功率与人工接管频次尚未量化披露", "source_url": "https://www.limxdynamics.com/en/news/limx-cosa-agentic-os-humanoid-robots"}, {"layer_id": "data_acquisition", "pattern_id": "human_egocentric_video", "system": "LimX Data Recipe / DreamActor", "entity": "LimX Dynamics", "mechanism": "整合互联网人类视频、物理仿真与真机 RL 闭环（Real2Sim2Real + RL in real），降低对高成本真机遥操数据的依赖", "metric_or_tradeoff": "自动标注成本压至人工 1/50、模型选型降至行业 1/10，运动技能训练提效 1,000 倍，但跨环境泛化边界待独立评测", "source_url": "https://www.limxdynamics.com/en/news/limx-dreamactor-multi-source-training"}, {"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard_inference", "system": "LimX Skill Studio & Skill Store", "entity": "LimX Dynamics", "mechanism": "通过 Skill Studio 零代码视频模仿工具（ShowMe）构建技能，经 Skill Store 按「角色+技能」范式向端侧本体快速下发", "metric_or_tradeoff": "演示态动作复现压至 5–10 分钟、Skill Store 部署耗时低于 30 秒，商业抽成与长期运维 TCO 尚未公开", "source_url": "https://www.limxdynamics.com/en/about"}]
 ---
 

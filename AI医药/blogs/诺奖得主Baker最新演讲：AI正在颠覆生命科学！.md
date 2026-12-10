@@ -13,6 +13,9 @@ user_comments: "因为我没有background knowledge，所以先不给comment了�
 status: "completed"
 primary_topic: "从头蛋白与分子设计"
 topic_confidence: 0.9661
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-cd3ffd75100c8bf6"></a>

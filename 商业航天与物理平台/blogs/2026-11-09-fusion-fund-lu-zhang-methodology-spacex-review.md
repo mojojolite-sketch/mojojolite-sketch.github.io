@@ -1,3 +1,19 @@
+---
+title: "Fusion Fund（张璐 Lu Zhang）完整投资方法论与决策框架拆解 · 兼评腾讯科技 SpaceX 专访事实核查（/w + /r）"
+type: blog_digest
+sector: "商业航天与物理平台"
+source: "Fusion Fund 官方披露 · 腾讯科技专访核查"
+published_at: "2026-11-09"
+raw_sha256: "2d8b7e14fbce1dd8962b07f9b4cd38d4b744756cd73fb4e816e880a989930d2c_review"
+origin_url: "https://mp.weixin.qq.com/s/RZZT2Jk0SFuApuoEsMXBjA"
+trigger_source: "微信公众号 · 腾讯科技"
+trigger_url: "https://mp.weixin.qq.com/s/RZZT2Jk0SFuApuoEsMXBjA"
+status: "processed"
+primary_topic: "商业航天与轨道基础设施"
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "press"
+---
 # Fusion Fund（张璐 Lu Zhang）完整投资方法论与决策框架拆解 · 兼评腾讯科技 SpaceX 专访事实核查（/w + /r）
 
 - 关联入库材料：2d8b7e14fbce1dd8962b07f9b4cd38d4b744756cd73fb4e816e880a989930d2c（《对话SpaceX投资人张璐：马斯克的5000亿美元增长目标，靠什么支撑？》，腾讯科技，2026-11-09，[微信原文](https://mp.weixin.qq.com/s/RZZT2Jk0SFuApuoEsMXBjA)）

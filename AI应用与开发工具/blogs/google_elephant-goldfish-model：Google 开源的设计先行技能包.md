@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.9773
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_context", "system": "Elephant-Goldfish Model (EGM)", "entity": "Google", "mechanism": "Elephant 主会话持完整上下文起草规格，Goldfish 子智能体仅读文档与引用源码、屏蔽历史对话；无子智能体能力时直接停机报错不降级。", "metric_or_tradeoff": "需多轮子会话 Token 开销；Codex CLI 0.166.0 与 Antigravity CLI 仍注入 AGENTS.md/GEMINI.md（#237），仅 Claude 设 omitClaudeMd 隔离。", "source_url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md"}, {"layer_id": "multi_agent_topology", "pattern_id": "single_thread_write_review", "system": "Elephant-Goldfish Model (EGM)", "entity": "Google", "mechanism": "Phases 1-4 仅写 concepts_brief.md、design_draft.md、评审报告与 docs/designs/ 规格，不改生产代码；synthesizer 编排 10 类只读审查人格并由人拍板。", "metric_or_tradeoff": "按节停顿与 Artifact-First 防止上下文污染，但不适用单行配置调整或明确小 bug 修复。", "source_url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md"}, {"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "Elephant-Goldfish Model (EGM)", "entity": "Google", "mechanism": "egm-review 五阶段流水线（Zoom Out/Comprehension/Design Critique/Zoom Out/Implementation Readiness）叠加 10 条反谄媚规则与 drift-report。", "metric_or_tradeoff": "8 套技能配 TEST.md 与 test_scenarios.yaml，但单测仅查结构链接，尚无返工率下降定量基准。", "source_url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/skills/egm-review/SKILL.md"}]
 ---
 

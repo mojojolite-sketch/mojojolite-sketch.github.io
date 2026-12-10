@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 topic_confidence: 0.9469
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "x"
 ---
 
 <a id="digest-80f243455ce4db7e"></a>

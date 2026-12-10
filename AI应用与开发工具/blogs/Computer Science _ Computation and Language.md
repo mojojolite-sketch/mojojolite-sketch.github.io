@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "沙盒、推理与状态基建"
 topic_confidence: 0.9008
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_low_latency", "system": "LLM-as-Jev 无前缀冲突后缀树框架", "entity": "Microsoft", "mechanism": "以 Best answer: [ 前缀配右括号数字后缀构造无前缀冲突树，单次预填充后 1–3 步并行求值校准概率，配合树分解 Listwise 损失与 Top-64 三重 KL 锚点微调", "metric_or_tradeoff": "Qwen3.5-4B 免训练 JevBench 81.4%（ECE 0.057）、LoRA 84.0%、Thinking 4096 达 94.8%；单次仅 2 步前向合 30 美元/百万决策，但数字分词共享首位易碰撞", "source_url": "https://arxiv.org/abs/2610.02076"}]
 ---
 

@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 secondary_topics: ["企业交付、评测与FDE治理"]
 topic_confidence: 0.5102
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineage", "system": "Uber Skill Workshop & Git 三层市场", "entity": "Uber", "mechanism": "用单一 Git 仓库与 Domain/Core/Always-on 三层审查收拢 5300 余个技能；以 spec.md 记录意图与工具约束并随模型重编译 SKILL.md，规则沉淀进 Linter 与 OTel 12 项遥测。", "metric_or_tradeoff": "2025-10 至 2026-11 从 1 个增至 5300+ 个技能，2026-10 月调用破百万次；高阶准入降低发布速度。", "source_url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/"}, {"layer_id": "context_retrieval", "pattern_id": "isolated_clean_context", "system": "aifx Code Mode 与三段式渐进加载", "entity": "Uber", "mechanism": "SKILL.md 按 100 token 摘要、500 行正文、按需脚本三段加载；禁用 .mcp.json 预灌工具定义，改为脚本经 aifx 网关调工具并将结果落盘文件，或由廉价 Worker 返回有界摘要。", "metric_or_tradeoff": "消除 100+ 工具 5 万至 7 万 token 预载，50 行宽表自估从 140 万降至 900 token；追踪技能成本降 46%，搜索降 32%，部署技能首周无降。", "source_url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/"}, {"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "Uber Skill 5/80/15 轨迹评测与 log-papercut 闭环", "entity": "Uber", "mechanism": "在 Minion/AES/devpods 洁净室跑 5% mock golden、80% 真实轨迹评测与 15% 作者案例，以盲判消融淘汰负收益技能，并用常驻 log-papercut 与 Fawkes 退回 PR 自动收集故障。", "metric_or_tradeoff": "70%–90% 通过率较 100% 绿灯更具信号；数仓技能盲判胜率 87%，缺席时多 13% 调用、6 倍错误、慢 31%；3 个月报数千条修数百个。", "source_url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/"}]
 ---
 

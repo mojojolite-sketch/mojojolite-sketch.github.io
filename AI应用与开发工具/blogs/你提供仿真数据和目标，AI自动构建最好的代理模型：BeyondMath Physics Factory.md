@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.9331
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 ---
 
 <a id="digest-acdbc955250c4bdd"></a>

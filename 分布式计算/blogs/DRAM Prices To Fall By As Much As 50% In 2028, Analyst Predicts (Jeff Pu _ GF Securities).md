@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 secondary_topics: ["云厂扩张、CapEx与信贷"]
 topic_confidence: 0.5114
+doc_kind: "research"
+research_lens: "company_deal"
+origin_domain: "press"
 ---
 
 <a id="digest-d97f3deb1b8dba79"></a>

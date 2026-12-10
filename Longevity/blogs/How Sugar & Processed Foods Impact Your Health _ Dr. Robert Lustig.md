@@ -13,6 +13,9 @@ user_comments: "Andrew Huberman加入longevity的信源"
 status: "processed_with_gaps"
 primary_topic: "抗炎饮食与营养代谢"
 topic_confidence: 0.8383
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "podcast"
 ---
 
 <a id="digest-611afd9d90fd2cc8"></a>

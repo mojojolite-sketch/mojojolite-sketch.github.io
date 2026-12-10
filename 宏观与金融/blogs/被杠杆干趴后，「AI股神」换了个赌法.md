@@ -13,6 +13,9 @@ user_comments: "review一下Leopold的持仓，追溯Q1Q2和Q3差别，观测在
 status: "processed_with_gaps"
 primary_topic: "宏观配置与13F持仓"
 topic_confidence: 0.9241
+doc_kind: "research"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-dea83f08bac5d864"></a>

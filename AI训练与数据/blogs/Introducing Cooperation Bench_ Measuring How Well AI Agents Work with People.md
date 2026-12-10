@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "能力评测与基准缺口"
 secondary_topics: ["数据基建与交互RL环境"]
 topic_confidence: 0.5334
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_sim_gym", "system": "Cooperation Bench (AgentEnv + Daytona)", "entity": "Scale AI Labs", "mechanism": "基于开源 AgentEnv 容器协议与 Daytona 沙盒构建 62 人模拟物业公司，以时间/状态/动作确定性触发同事响应并通过 11 个实时企业工具演化环境。", "metric_or_tradeoff": "75 项任务（25 开源+50 私有），单次上限 4 小时（14,400s）；榜单 20 款有公开报价模型的评测单题成本区间 0.25–35.05 美元。", "source_url": "https://huggingface.co/datasets/ScaleAI/cooperation-bench"}, {"layer_id": "evaluation_contamination", "pattern_id": "occupational_real_bench", "system": "Cooperation Bench End-State Rubric", "entity": "Scale AI Labs", "mechanism": "仅由只读 Claude Opus 5.5（max effort）查验 11 个企业系统终态，每行准则测 3 次取中位数，并设负分禁止项惩罚越权与轻信。", "metric_or_tradeoff": "22 款模型 75 题 pass^3 最高 38.7%（GPT-6.2 Astra）、Claude Fable 5.2 为 36.0%；32% 跑次触发负分禁止项，裁判三判一致率 99%。", "source_url": "https://huggingface.co/datasets/ScaleAI/cooperation-bench"}]
 ---
 

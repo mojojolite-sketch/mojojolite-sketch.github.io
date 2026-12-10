@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 secondary_topics: ["本体、灵巧手与触觉硬件"]
 topic_confidence: 0.5844
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "SimToolReal (60 Hz LSTM)", "entity": "Stanford University", "mechanism": "将多样工具操作统一为物体 6-DoF 目标位姿追踪，以本体感知、物体现态与把手边界框驱动 LSTM 在 60 Hz 输出 22+7 自由度关节位置目标。", "metric_or_tradeoff": "120 次真机零样本超越固定抓取与重定向基线 37%，但 44% 失败源于 FoundationPose 跟踪失效。", "source_url": "https://arxiv.org/abs/2602.16863"}, {"layer_id": "sim_verification", "pattern_id": "sim2real_domain_rand", "system": "Play2Perfect 玩耍预训练微调", "entity": "Stanford University", "mechanism": "先用 1000 个随机物体及 1 cm 容差做通用玩耍预训练习得手内重定向，再以 CAD 稀疏奖励微调 2-5 小时完成 0.5 mm 间隙插装。", "metric_or_tradeoff": "4.1 小时即达稠密奖励 135 小时精度（约 33 倍提速）且扰动下保持超 80% 成功率，但按任务分策略且需学生硬编码切换。", "source_url": "https://arxiv.org/abs/2606.26428"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "EigenDEXplore 协同探索偏置", "entity": "Stanford University", "mechanism": "对重定向至机械手的人手运动做 PCA 提取前 9 个主方向（覆盖 90% 方差），仅将其作为结构化探索噪声偏置叠加于完整关节空间。", "metric_or_tradeoff": "保留全部 22+7 自由度表达力同时将真机工具任务进度由 32% 提升至 82%，已跨 6 种手与 Isaac Lab/MJLab 验证。", "source_url": "https://arxiv.org/abs/2610.07681"}]
 ---
 

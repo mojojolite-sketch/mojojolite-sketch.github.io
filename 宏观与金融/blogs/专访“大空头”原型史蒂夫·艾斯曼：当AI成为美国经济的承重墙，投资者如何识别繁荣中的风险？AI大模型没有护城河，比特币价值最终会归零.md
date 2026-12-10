@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI资本开支与信用定价"
 topic_confidence: 0.8086
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "youtube"
 ---
 
 <a id="digest-86c93fff2676352a"></a>

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "抗炎饮食与营养代谢"
 topic_confidence: 0.9689
+doc_kind: "research"
+research_lens: "framework_bio"
+origin_domain: "x"
 ---
 
 <a id="digest-5ac441f8d91bb20f"></a>

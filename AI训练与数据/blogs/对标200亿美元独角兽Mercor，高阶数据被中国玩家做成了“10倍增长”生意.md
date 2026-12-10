@@ -11,6 +11,9 @@ trigger_source: "量子位"
 trigger_url: "https://mp.weixin.qq.com/s/l4sLnNRbubd6Amj3lto9_w"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_expert_feedback", "system": "Muchen Journey / Muchen Work + 金字塔专家协作体系", "entity": "Muchen AI（沐晨科技）", "mechanism": "以领域核心专家定义前沿问题与裁决边界、任务工程师拆解 Rubric 与 Golden Solution、专业执行团队规模化交付；通过 Muchen Journey 实操试炼与游戏/证据双账本（真人签字放行）管控准入，并在 Muchen Work 沐晨市场将专家解法沉淀为可复用 Skill 与 CLI 插件。", "metric_or_tradeoff": "试图突破顶尖博士零散手搓的产能瓶颈，同时辅以 cooperation.muchenai.com 采购企业存量数据；截至 2026 年 8 月团队超 1000 人，内部平台复用率未公开量化。", "source_url": "https://muchenai.com/"}, {"layer_id": "rl_environment_loop", "pattern_id": "interactive_sim_gym", "system": "Muchen Expert Studio (MES) / Muchen Workbench", "entity": "Muchen AI（沐晨科技）", "mechanism": "为 MATLAB 等专业软件与跨文件长链路办公/研发任务提供受控实验舱与五要素封装（异构材料、受控协议、Golden Solution、Rubric 与评分器、证据与诊断报告），全程记录调用与排障轨迹，按项目配置参考答案比对、确定性脚本、LLM as Judge 与混合评分四类 Verifier 及非出题专家 Peer Review。", "metric_or_tradeoff": "实现过程轨迹验证与逐环节失分归因，但 MES 与 Workbench 属闭源内部平台，外部仅能通过 Muchen Data 公开样题验证部分机制。", "source_url": "https://data.muchenai.com/"}, {"layer_id": "evaluation_contamination", "pattern_id": "occupational_real_bench", "system": "Muchen Data (thermal-ecm-transfer)", "entity": "Muchen AI（沐晨科技）", "mechanism": "采用 Harbor 格式（task.toml、instruction.md、environment/、solution/、tests/）与 Docker（Python 3.11、NumPy、SciPy）构建可验证科学计算与工程任务包，立项起实施训练与评测数据双轨隔离；将物理约束与鲁棒加权 RMS 误差阈值（0.0036V）硬编码进隔离评分器。", "metric_or_tradeoff": "6 组 10°C–46°C 循环共 2065 采样点隐去约 80%（415 点可见），领域专家解完约需 10 小时；参考解 10/10 通过，GPT-6 Sol 为 3/3 通过、DeepSeek-v4-pro 为 0/3 通过（工作/隐藏电压含模型生成成分）。", "source_url": "https://data.muchenai.com/"}]
 ---
 

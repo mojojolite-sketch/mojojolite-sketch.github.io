@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["模型与策略架构", "仿真与评测基准"]
 topic_confidence: 0.3349
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "Origami Flow & S1", "entity": "Origami Robotics", "mechanism": "S1 手套以 20 关节编码器+指尖/掌心压力+腕部全局快门相机采集闭塞可追踪示教，配对 Flow 手的液冷低减速比直驱、可反向驱动与电机电流力反馈，降低人手—机械手本体鸿沟与反射惯量。", "metric_or_tradeoff": "直驱可反向驱动利于 Sim2Real 容错柔顺性，但持续抓取重物时缺乏四连杆/自锁结构，电机发热与持重能耗负担上升。", "source_url": "https://www.origami-robotics.com/flow"}, {"layer_id": "data_acquisition", "pattern_id": "human_egocentric_video", "system": "Do as I Do", "entity": "BAIR (Berkeley AI Research)", "mechanism": "从互联网与日常单目 RGB 人类手物交互视频中重建三维手物接触轨迹，再经运动学与接触约束重定向为多指灵巧手可执行动作序列。", "metric_or_tradeoff": "互联网视频含大量剪辑与镜头摇移，连专筛人手交互的 100 Days of Hands 也仅约 4% 片段可用，筛选算力成本常高于策略学习本身。", "source_url": "https://arxiv.org/html/2606.19333v1"}, {"layer_id": "sim_verification", "pattern_id": "sim2real_domain_rand", "system": "ManiSkill3", "entity": "Stone Tao", "mechanism": "GPU 并行仿真与渲染基准支持大规模自动化测试控制器与强化学习策略，结合基础模型先验，用物理合理的数字表亲资产取代逐一高精度复刻现实。", "metric_or_tradeoff": "宽泛域随机化与数字表亲适合泛化预训练，但接触密集精密装配及刚柔耦合任务仍受限于物理求解器摩擦精度而需精确系统辨识。", "source_url": "https://arxiv.org/abs/2410.00425"}]
 ---
 

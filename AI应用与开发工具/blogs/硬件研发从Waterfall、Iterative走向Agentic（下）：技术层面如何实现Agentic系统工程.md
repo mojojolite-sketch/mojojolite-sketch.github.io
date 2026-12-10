@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.908
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineage", "system": "Flow Systems Graph & FLOW.md Skills 分层编码", "entity": "Flow Engineering", "mechanism": "以有向系统图谱作单一事实源，并用 Markdown 编码组织规范（FLOW.md 对全项目及 Automations 生效，My FLOW.md 严格隔离至个人对话）", "metric_or_tradeoff": "消除隐性经验依赖并支持 Loaded skill 追溯；但图谱缺失边会直接遮蔽依赖，且需人工维护跨工具同步", "source_url": "https://docs.flowengineering.com/ai-automations/skills.md"}, {"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "Flow Branch Automations & Script Gate", "entity": "Flow Engineering", "mechanism": "经外部 Git/Onshape/Slack 事件及 5 分钟轮询触发，AI 仅在独立分支提案，合并硬阻断权（Required to merge）仅开放给确定性 Python Script", "metric_or_tradeoff": "防止未经审批的 AI 改动污染基线；但 Connected tools 外部写动作一旦发出便不可通过分支回滚", "source_url": "https://docs.flowengineering.com/ai-automations/automations.md"}]
 ---
 

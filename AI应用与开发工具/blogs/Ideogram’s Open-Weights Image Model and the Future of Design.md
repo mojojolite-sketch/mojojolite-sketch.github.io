@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "创始人与产品增长"
 topic_confidence: 0.7142
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-4a936f69db25e708"></a>

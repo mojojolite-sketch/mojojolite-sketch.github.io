@@ -11,6 +11,9 @@ trigger_source: "机械智心"
 trigger_url: "https://mp.weixin.qq.com/s/kRyvheNcETZZY3i15Ux9Rg"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "research"
+research_lens: "company_deal"
+origin_domain: "other"
 stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industrial_cell", "system": "TerraFirma 垂直土方总包体系 (Mission Control)", "entity": "TerraFirma", "mechanism": "在常规挖掘机、推土机与轮式装载机上加装传感器、LiDAR、GPS 与计算单元后接入奥斯汀 Mission Control 中心，采取自持重资产机队直接承包土方工程的垂直交付模式（未向传统施工方销售套件）。", "metric_or_tradeoff": "单名操作员远程监管 3 至 4 台设备并解锁三班倒 24 小时作业，截至 2026-11 机队达 80 台、团队 166 人，预计 2026 年营收超 9000 万美元；代价是扩产高度依赖资产负债表资本开支，需自行兜底设备折旧、现场维保与项目空档期稼动率风险。", "source_url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "TerraFirma 混合自主人机接力与 LiDAR 安全环", "entity": "TerraFirma", "mechanism": "平地、挖沟、压实等高重复动作由端侧自主策略与调度软件执行，配合 LiDAR 实时核查场地高程及多层安全冗余系统探测现场人员与障碍；一旦遭遇非结构化异常工况，系统即时将控制权移交 Mission Control 远程驾驶员接管处置后切回自动。", "metric_or_tradeoff": "主动放弃 100% 全无人长尾攻坚（规避最后数个百分点可靠性所需的指数级研发成本），先以一控四压缩四分之三驾驶室人力；实证边界在于远程人工介入延迟、跨区网络波动及多机并发下的现场安全事故率尚未公开定量指标。", "source_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: "两个我都听过但是没用过，好奇他们的使用体感�
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.9478
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktree", "system": "T3 Code (pingdotgg/t3code)", "entity": "T3 Tools (Ping Labs)", "mechanism": "围绕单一线程（thread）按需分配独立 Git worktree，服务端（apps/server）独占本地文件、终端与 checkpoint 状态，桌面/Web/移动端经类型化 RPC（packages/contracts）与 T3 Connect 或 Tailscale 远程接入", "metric_or_tradeoff": "截至 2026-11-30 GitHub 仓库达 83,899 Stars（14,734 Forks，MIT 协议）；对比本地默认关闭即停的桌面内置服务端，无人值守远程审批需单独运行 t3 up 或后台服务，且 worktree 不隔离宿主机系统凭据", "source_url": "https://github.com/pingdotgg/t3code/blob/main/docs/internals/01_architecture.md"}, {"layer_id": "multi_agent_topology", "pattern_id": "single_thread_write_review", "system": "T3 Code Provider Adapter & Permission Gate", "entity": "T3 Tools (Ping Labs)", "mechanism": "以 packages/provider-* 适配器将 Claude Code、Codex、Cursor、Pi 与 ACP 代理输出统一为强类型事件流，支持中途换模型、4 档权限审批与一键开 PR", "metric_or_tradeoff": "抹平跨模型 UI 割裂并把手机端审批压缩为一键确认；但原生 TUI 特性（如 Pi 的 /tree 分叉视图）会被折中为标准事件卡片", "source_url": "https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md"}]
 ---
 

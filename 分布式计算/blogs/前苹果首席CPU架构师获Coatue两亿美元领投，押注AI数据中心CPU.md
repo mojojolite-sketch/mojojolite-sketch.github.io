@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.8168
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "press"
 ---
 
 <a id="digest-bd0a09c1130e8bc1"></a>

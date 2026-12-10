@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 topic_confidence: 0.976
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_data_pipeline", "system": "Robo-DM EBML Container", "entity": "UC Berkeley AUTOLab", "mechanism": "扩展 EBML 与 MKV 封装规范，将多路 RGB/深度视频与序列化动作、语言字节包按相对时间戳复用进单一自包含文件，数采先原始落盘再异步转码重封装", "metric_or_tradeoff": "相比 RLDS 有损压缩省空间 18x 至 73x（无损 6x 至 29x）；小轨迹（平均 1.51 MB）因索引元数据开销压缩率降至 3.04x", "source_url": "https://arxiv.org/abs/2505.15558v1"}, {"layer_id": "training_infra_deploy", "pattern_id": "pb_video_data_pipeline", "system": "Robo-DM mmap Decoding Cache", "entity": "UC Berkeley AUTOLab", "mechanism": "采用 Linux mmap 内存映射按需调页缓存已解码帧，并依据物理内存占用与缓存命中率在内存缓存、磁盘映射与直接视频解码间动态负载均衡", "metric_or_tradeoff": "顺序解码比 LeRobot 快 5x 至 33x（最高 50x），Octo 小批量加载快 3.0x；大轨迹单帧细粒度采样时高 RAM 占用会拉低吞吐", "source_url": "https://arxiv.org/abs/2505.15558v1"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9609
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "VLA-Thinker (OpenVLA-OFT + ZOOM-IN CoT)", "entity": "University of Central Florida / NVIDIA Research", "mechanism": "在 OpenVLA-OFT（LLaMA2-7B + 并行连续/块解码）上引入动态 ZOOM-IN 工具调用，使文本推理与局部视觉重采样在单次轨迹内交错执行，并按夹爪开合切分关键帧。", "metric_or_tradeoff": "LIBERO 四套件均分 97.5%（Long 96.9%、Spatial 98.7%），但单视角推理耗时较 OpenVLA-OFT 增加 19%，且尚未做真机验证。", "source_url": "https://arxiv.org/html/2603.14523v1"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "Qwen3-VL-30B-A3B CoT Synthesis + GRPO", "entity": "University of Central Florida", "mechanism": "先用 Qwen3-VL-30B-A3B-Instruct 对夹爪转换关键帧合成 48.9 万条视觉 CoT 数据做 SFT 冷启动，再以稀疏成功率奖励与格式正则驱动 GRPO 在线对齐完整推理—动作轨迹。", "metric_or_tradeoff": "SFT 冷启动将均分从 91.0% 提至 95.0%，GRPO 再提至 97.5% 并压缩冗余工具长度；跳过 SFT 直接 GRPO 会跌至 88.2%。", "source_url": "https://arxiv.org/html/2603.14523v1"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "云厂扩张、CapEx与信贷"
 topic_confidence: 0.7431
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "press"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tpu", "system": "AWS Trainium", "entity": "Amazon Web Services (AWS)", "mechanism": "云厂自研 AI 训练与推理专用 ASIC 芯片，除支撑 AWS 内部基础设施外正式开放外部销售，用于服务本地机房、政府机构与主权 AI 部署需求。", "metric_or_tradeoff": "面向尚占全球工作负载约 85% 的本地与主权算力场景，但在未来 2 年产能紧缺周期内与 AWS 自用集群争夺同一芯片供应链配额。", "source_url": "https://www.youtube.com/watch?v=1C_MErgk2Z0"}]
 ---
 

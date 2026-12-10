@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "云厂扩张、CapEx与信贷"
 topic_confidence: 0.5227
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "other"
 ---
 
 <a id="digest-50b8fa565bd5131b"></a>

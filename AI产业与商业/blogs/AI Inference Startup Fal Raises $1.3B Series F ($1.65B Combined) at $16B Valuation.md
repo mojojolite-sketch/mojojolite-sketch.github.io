@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型经济学与护城河"
 topic_confidence: 0.8429
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "exchange"
 ---
 
 <a id="digest-bfabe4fc0df27ef3"></a>

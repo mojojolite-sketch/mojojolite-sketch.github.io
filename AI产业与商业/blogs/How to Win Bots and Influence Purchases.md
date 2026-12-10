@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "分发渠道、平台与支付"
 topic_confidence: 0.9246
+doc_kind: "research"
+research_lens: "company_deal"
+origin_domain: "other"
 ---
 
 <a id="digest-e2060220af905db8"></a>

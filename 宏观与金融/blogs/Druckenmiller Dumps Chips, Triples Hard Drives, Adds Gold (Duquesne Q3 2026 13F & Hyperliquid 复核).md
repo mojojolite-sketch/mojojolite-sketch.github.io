@@ -13,6 +13,9 @@ user_comments: "review一下，最近druckenmiller好像还投了Hyperliquid"
 status: "processed_with_gaps"
 primary_topic: "宏观配置与13F持仓"
 topic_confidence: 0.8578
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-05a528b2d27ba111"></a>

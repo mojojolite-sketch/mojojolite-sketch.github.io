@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.8908
+doc_kind: "research"
+research_lens: "tech_arch"
+origin_domain: "x"
 stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_context", "system": "Gemini 4 Neon 上下文分层规范（GEMINI.md + Skills）", "entity": "Philipp Schmid", "mechanism": "将用户级 GEMINI.md 压缩至一屏以内（仅留审批安全与回复格式约束），清理项目级 AGENTS.md 冗余目录描述与冲突禁令，将高频变动 CLI/SDK 与领域流程迁入按需延迟加载的轻量 Skills 树状文档。", "metric_or_tradeoff": "减少第 1 轮无效上下文与规则打架消耗的思考 Token；代价是依赖模型主动检索匹配索引，若一行的 Skill 摘要不精准仍可能出现漏触发。", "source_url": "https://www.philschmid.de/gemini-4-neon-context-engineering"}, {"layer_id": "context_retrieval", "pattern_id": "trajectory_compression", "system": "Gemini 4 Neon 阶段交接与会话分叉（Handoff & Fork）", "entity": "Philipp Schmid", "mechanism": "在任务阶段切换时让 Agent 生成包含目标、已拍板决策与精确文件路径的短交接文件并开启新会话，遇并行支线直接 fork 会话，将自动 Compaction 兜底阈值延后至约 500k Token。", "metric_or_tradeoff": "避免中途摘要压缩击穿 Prompt Cache（缓存输入单价低至标准输入 5%）并丢失代码行级细节；需显式设计阶段切换边界。", "source_url": "https://www.philschmid.de/gemini-4-neon-context-engineering"}]
 ---
 

@@ -11,6 +11,9 @@ trigger_source: "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-
 trigger_url: "https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-2e3ef97c494c27aa"></a>

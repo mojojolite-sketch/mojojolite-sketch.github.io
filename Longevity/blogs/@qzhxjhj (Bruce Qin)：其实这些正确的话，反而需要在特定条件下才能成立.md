@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "抗炎饮食与营养代谢"
 secondary_topics: ["运动习惯与久坐拮抗"]
 topic_confidence: 0.4736
+doc_kind: "research"
+research_lens: "framework_bio"
+origin_domain: "other"
 ---
 
 <a id="digest-692feee0214bcb0b"></a>

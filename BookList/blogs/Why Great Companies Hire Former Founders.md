@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "商业史与人物传记"
 topic_confidence: 0.9551
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "youtube"
 ---
 
 <a id="digest-79b1530999a6ae3e"></a>

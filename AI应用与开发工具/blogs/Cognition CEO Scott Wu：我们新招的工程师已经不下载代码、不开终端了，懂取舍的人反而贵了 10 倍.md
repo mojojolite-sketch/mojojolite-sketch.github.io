@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 secondary_topics: ["创始人与产品增长"]
 topic_confidence: 0.5745
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "podcast"
 stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sandbox", "system": "Devin 云端异步研发与安全修补沙盒", "entity": "Cognition", "mechanism": "新工程师不下载代码且不开本地终端，全流程在独立虚拟机沙盒内起本地服务、验证测试并并行修复安全漏洞", "metric_or_tradeoff": "内部 90% 用量由定时任务和 PagerDuty 等 API 自动触发，工程人数翻倍下合并 PR 增 20 倍；蜂群协作需严格权限沙盒", "source_url": "https://colossus.com/episode/the-race-to-patch-the-world"}, {"layer_id": "model_inference_routing", "pattern_id": "custom_rl_low_latency", "system": "算力约束下的多模型中立路由与 SWE-2.1 Cyber", "entity": "Cognition", "mechanism": "保持不绑定单一模型原厂，算力吃紧推高定价时将常规任务下沉至滞后 3 至 6 个月的开源或小模型，前沿模型留给攻防等高回报场景", "metric_or_tradeoff": "SWE-2.1 FrontierCode 2.0 得分 41.3%，Cerebras Ultrafast 推理达 600 tok/s；维持自研 RL 需承担长期算力承诺", "source_url": "https://cognition.com/blog/swe-2-1"}, {"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "FrontierCode 2.0 生产级彻底性与防越界门禁", "entity": "Cognition", "mechanism": "超越传统单元测试通过率，引入资深开源维护者阻断标准检验代理是否遗漏兄弟路径缺陷、越界修改文件或违背依赖规范", "metric_or_tradeoff": "加入 Thoroughness 阻断项后 Opus 5.5 仅 47.3%、SWE-2 仅 24.1%，暴露模型缺少 18 个月软性上下文与多轮协作情商", "source_url": "https://cognition.com/blog/frontier-code-2.0"}]
 ---
 

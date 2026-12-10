@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.5819
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "World Action Model (WAM)", "entity": "Skild AI & PrismaX", "mechanism": "推理期基于简短指令先生成未来视频或图像帧token再预测动作，引入测试时计算。", "metric_or_tradeoff": "图像约1美分每帧、视频约20至30美分每10秒，算力高于美国人工且受提示欠指定与扩散随机性制约。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "In-Context Learning Robot Policy", "entity": "Skild AI", "mechanism": "在文本指令外提供人类示范、机器人示范或历史重试轨迹作为上下文，依赖上下文而非权重过拟合。", "metric_or_tradeoff": "消解单条指令对应10至20种抓取方式的欠指定问题，规避推理期高维像素生成开销。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "LLM-Planned Hierarchical Robot Agent", "entity": "PrismaX & Amazon FAR", "mechanism": "大语言模型利用输入输出同空间特性执行规划与自我反思并生成子提示，底层受限模块负责动作。", "metric_or_tradeoff": "具备记忆与反思可观测性，但单次抓取API往返耗时达2分钟，弹钢琴单键成本约10美分。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "Cross-Embodiment Tactile Glove", "entity": "Amazon FAR", "mechanism": "使用人手与机器人手通用的同规格触觉手套采集视觉外观与触觉信号，补齐手部遮挡与力矩盲区。", "metric_or_tradeoff": "提升精细装配后训练迁移效率，当前受制于传感器初创供应链不稳定及跨传感器迁移标准缺失。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}, {"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard_inference", "system": "Onboard Bounded-Compute Policy", "entity": "PrismaX", "mechanism": "遵循整机散热、体积与功耗固定预算，用高纯度针对性数据训练紧凑模型并部署于机器人端侧。", "metric_or_tradeoff": "避免现场网络抖动导致云端推理断连数秒，参数规模与可拟合数据量受端侧硬件上限约束。", "source_url": "https://www.youtube.com/watch?v=YRm4UuK-_tY"}]
 ---
 

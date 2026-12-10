@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "轨道算力与商业航天"
 topic_confidence: 0.9876
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_space_compute", "system": "Space Systems 垂直整合航天器制造平台", "entity": "Rocket Lab", "mechanism": "自研 Gauss 霍尔电推进（>200 台/年产线）配合并购 Sinclair、SolAero、GEOST（2.75 亿美元）、Mynaric（约 1.553 亿美元光通信）与 Motiv（4000 万美元现金，SADAs），打通卫星关键子系统内部供应。", "metric_or_tradeoff": "Q3 2026 Space Systems 营收 2.1476 亿美元（占比 80.2%，+88.1% YoY），GAAP 分部毛利率 33.2%；单一政府客户占 9M 营收 42%，Neutron 推迟至 2027 年首飞。", "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"}]
 ---
 

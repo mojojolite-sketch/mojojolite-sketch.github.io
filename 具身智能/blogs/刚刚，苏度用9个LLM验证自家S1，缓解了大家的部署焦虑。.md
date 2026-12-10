@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.8009
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "sudo Foundation Skills 快慢分层架构", "entity": "苏度科技（sudo robotics）", "mechanism": "由通用 LLM 充当上层 S2 完成需求解析与画面目标框选，底层 S1 基础技能以高频视觉-力觉闭环连续执行抓取、放置与插接。", "metric_or_tradeoff": "按单配药 3 粒总耗时 48 秒对比 LLM 直控 6 分 11 秒（单粒 14 秒 vs 57 秒）且可无缝替换 9 款 LLM；但多轮成功率分母未披露。", "source_url": "https://www.sudo.ai/blog/sudo-skill-foundation-model"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "sudo 虚实融合数据闭环（Sim-Real Fusion）", "entity": "苏度科技（sudo robotics）", "mechanism": "以 #sudo R1 零真机数据纯仿真泛化训练为基线，扩展融合仿真边界恢复数据与真机遥操、UMI 手持及第一人称人类操作数据。", "metric_or_tradeoff": "#sudo R1 60 分钟评测首试成功率约 98%、两次近 100%（15–25 Hz）；虚实融合覆盖布料折叠与毫米级配药，但数据配比未披露。", "source_url": "https://www.sudo.ai/blog/sudo-skill-foundation-model"}, {"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_feedback", "system": "视觉-力觉高频闭环抗扰操作", "entity": "苏度科技（sudo robotics）", "mechanism": "无预设轨迹与 LLM 干预，依托实时视觉与力觉反馈在动作过程中纠偏电芯入槽歪斜、挤位偏移及密排货架遮挡抓空。", "metric_or_tradeoff": "电芯插装 10 次无扰动中位 2.8 秒，拨歪恢复 7.0 秒（6.4–7.1 秒），推开恢复 3.3–3.4 秒；仅测双臂夹爪未及灵巧手。", "source_url": "https://www.sudo.ai/blog/sudo-skill-foundation-model"}]
 ---
 

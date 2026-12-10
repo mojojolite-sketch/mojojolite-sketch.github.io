@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.7754
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "Messages API Rust 迁移三层影子校验闭环", "entity": "Anthropic", "mechanism": "以线上 Python Messages API 作动态 Oracle：内循环沙盒低于 1 秒本地核验输入输出；外循环按检查点与字节偏移指纹聚簇排障；记忆循环将审校规则沉淀进 CLAUDE.md、静态 lint 与双写门禁。", "metric_or_tradeoff": "98% 单测通过时实网输入仅约 25% 匹配（含超 100 条弱化断言）；全量迁移 5–6 个月完成，单请求 CPU 降约 70%、中位 TTFT 降约 20%。", "source_url": "https://www.anthropic.com/research/migrating-api-to-rust"}, {"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sandbox", "system": "Claude Managed Agents 脑手分离与外置会话架构", "entity": "Anthropic", "mechanism": "放弃单容器耦合原型，将大脑（Claude 与 harness）托管为无状态服务，会话事件流外置日志（getEvents/emitEvent），仅在工具调用时按需拉起执行沙盒，外部凭据存独立金库经代理注入。", "metric_or_tradeoff": "首 Token 延迟 p50 降约 60%、p95 降超 90%，平均 CPU 降至原方案约三分之一；沙盒崩溃不丢会话且阻断容器内窃取凭据。", "source_url": "https://www.anthropic.com/research/managed-agents"}, {"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineage", "system": "Scion 自研版本控制与 Claude PR 风险分类门禁", "entity": "Anthropic", "mechanism": "5 个月自研内部版本控制 Scion 与审查界面 Antique 替代 Git 镜像；所有 PR 经 Claude 分类器判定风险等级，自动放行 SDK 升级与不稳定测试修复并路由高风险变更至人工审查。", "metric_or_tradeoff": "合并量由 5 月日均 2,500 次增至 9 月超 30,000 次、CI 日检出 2,500 万次（原单仓历史近 100 GB）；高风险系统仍保留人审。", "source_url": "https://www.anthropic.com/research/redesigning-source-control"}]
 ---
 

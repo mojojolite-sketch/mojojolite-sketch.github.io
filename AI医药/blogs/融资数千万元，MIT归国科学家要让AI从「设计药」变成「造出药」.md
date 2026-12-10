@@ -13,6 +13,9 @@ user_comments: "我们也开一个AI医药的专题，还蛮有趣的：穿透�
 status: "completed"
 primary_topic: "自动化合成与湿实验闭环"
 topic_confidence: 0.8794
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "journal"
 ---
 
 <a id="digest-88479e97d1b29fe8"></a>

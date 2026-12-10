@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["AI编程与多Agent协作"]
 topic_confidence: 0.3702
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "Montaj Render Engine (v5.44.0)", "entity": "Sam Padilla (@theSamPadilla)", "mechanism": "通过 stage-warnings.js 与 sample-frame.js 拦截 3D 舞台 model3d 与 overlay 静默降级日志，阻止降级帧写入采样缓存，并配套集成测试门禁", "metric_or_tradeoff": "根治无报错降级出片黑盒，但 §434 分段切片渲染边界内跨镜头时域降噪仍存在接缝限制", "source_url": "https://github.com/theSamPadilla/montaj"}, {"layer_id": "state_lineage", "pattern_id": "deterministic_ontology_boundary", "system": "Montaj project.json State Contract", "entity": "Sam Padilla (@theSamPadilla)", "mechanism": "Agent 通过带 JSON Schema 的 Python steps 读写唯一 project.json（pending -> draft -> final），由 Puppeteer + ffmpeg 渲染引擎确定性合成 MP4", "metric_or_tradeoff": "3D 缓存分块保持未滤波以实现改参免重渲；8-bit perspective 亚像素插值使移动素材编码耗时增至约 2.4 倍且 HDR 10-bit 退回整像素", "source_url": "https://github.com/theSamPadilla/montaj"}]
 ---
 

@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 secondary_topics: ["创始人与产品增长"]
 topic_confidence: 0.5017
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "press"
 ---
 
 <a id="digest-055e1c2aaa4c0f9e"></a>

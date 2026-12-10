@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "宏观配置与13F持仓"
 topic_confidence: 0.9577
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-e96f51a2a0c2cb60"></a>

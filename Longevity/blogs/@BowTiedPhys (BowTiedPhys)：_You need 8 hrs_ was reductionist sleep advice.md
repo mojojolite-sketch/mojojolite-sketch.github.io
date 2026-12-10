@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "睡眠节律与衰老干预"
 topic_confidence: 0.9719
+doc_kind: "paper"
+research_lens: "framework_bio"
+origin_domain: "other"
 ---
 
 <a id="digest-0bb3ff52c49f5e41"></a>

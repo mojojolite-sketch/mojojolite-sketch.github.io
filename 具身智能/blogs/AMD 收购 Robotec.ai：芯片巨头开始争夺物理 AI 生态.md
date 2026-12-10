@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 secondary_topics: ["工业落地与商业模式"]
 topic_confidence: 0.5727
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "other"
 stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "RoSi 物理仿真与硬件在环验证平台", "entity": "Robotec.ai", "mechanism": "基于开源核心引擎串联 O3DE、Gazebo、Genesis 与 Isaac Sim，实现部件级、整机级与车队级闭环回归测试，并支持真实控制器硬件在环（HIL）与软件在环（SIL）验证。", "metric_or_tradeoff": "支持传感器噪声与异常工况注入，但与 World Labs 生成式 3D 模型整合路线尚未公布。", "source_url": "https://www.robotec.ai/"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "SLINGSHOT 与 Robotec GPU Lidar (RGL)", "entity": "Robotec.ai", "mechanism": "将现场 LiDAR 扫描、视频、CAD 与传感器日志自动重建为 OpenUSD SimReady 3D 数字孪生，并利用 GPU 光线追踪传感器库生成带标注合成点云与感知训练数据。", "metric_or_tradeoff": "SLINGSHOT 将现场数字孪生交付周期压缩至 7 天，精度依赖现场原始扫描与传感日志质量。", "source_url": "https://www.robotec.ai/"}, {"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard_inference", "system": "Kria AI 平台与 Ryzen AI Embedded X100", "entity": "AMD", "mechanism": "单平台集成最多 16 核 Zen 5 CPU、RDNA 3.5 iGPU、XDNA 2 NPU 与 Spartan UltraScale+ FPGA 基板，将实时电机控制与多模态推理分流至近端及异构单元。", "metric_or_tradeoff": "官方宣称对比 Jetson T5000 实时可靠性提升 3.4 倍且并发代理多 2.3 倍，尚缺独立第三方实测。", "source_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"}]
 ---
 

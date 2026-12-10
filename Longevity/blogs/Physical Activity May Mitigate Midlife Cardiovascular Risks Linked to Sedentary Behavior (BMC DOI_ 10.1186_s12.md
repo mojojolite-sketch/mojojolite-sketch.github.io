@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "运动习惯与久坐拮抗"
 topic_confidence: 0.9261
+doc_kind: "paper"
+research_lens: "framework_bio"
+origin_domain: "other"
 ---
 
 <a id="digest-349b881189985320"></a>

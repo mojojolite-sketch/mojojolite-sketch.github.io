@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "从头蛋白与分子设计"
 topic_confidence: 0.6423
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "podcast"
 ---
 
 <a id="digest-bf8683c611ec7a65"></a>

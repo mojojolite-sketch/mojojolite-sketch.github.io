@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9896
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "HeadLight", "entity": "BAIR (Berkeley AI Research)", "mechanism": "因果筛选 24 个 Next-Interaction Heads 接收视频损失、冻结 48 个 Motion Heads 并路由动作损失更新其对应动作头，实现功能隔离微调", "metric_or_tradeoff": "仅更新 1.1% 参数（113.3M/10.0B），RoboTwin 未见任务 62.28% vs Full FT 57.89%；Franka 未见任务 68.75%–72.50%", "source_url": "https://arxiv.org/pdf/2611.33963v1"}]
 ---
 

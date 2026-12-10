@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 secondary_topics: ["仿真与评测基准"]
 topic_confidence: 0.564
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "HandsOn Newton + Wuji Hand 2 Raw Trajectory Corpus", "entity": "Tsinghua University", "mechanism": "在 NVIDIA Newton 引擎下对 50 项 Core 任务采集 11,678 条 20-DoF Wuji Hand 2 原始轨迹，按最短时长各筛 200 条输出 10,000 条 Zarr 压缩包（30 Hz、65.53 小时），配 V16 离线路径追踪重渲染管线。", "metric_or_tradeoff": "共 7,077,577 步 / 191.07 GB，含 9,800 条 Newton v1 与 200 条跨 GPU v2；属未渲染原始回放档，非开箱 LeRobot 训练集且缺基准评测分数。", "source_url": "https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/newton-wuji2-dataset.md"}]
 ---
 

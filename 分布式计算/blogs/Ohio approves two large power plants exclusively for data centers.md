@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.961
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "Ashville Energy Center 表后离网燃气电站", "entity": "PowerConneX / EdgeConneX", "mechanism": "在 110 英亩场地部署与公共电网完全物理隔离的表后天然气发电设施，直接向同址 2 栋 EdgeConneX 数据中心供电，规避 PJM 并网拥堵。", "metric_or_tradeoff": "最高装机 800 MW，OPSB 附加 41 项条件；需履行社区财务承诺且受地方公投及 Ohio EPA 二次许可约束。", "source_url": "https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/"}, {"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "Fairfield Energy Center 表后燃气+储能微网", "entity": "Advanced Power / Vantage Data Centers", "mechanism": "在 Millersport 122 英亩场地建设与电网隔离的天然气电站并搭配大容量电池储能，专供相邻 Vantage Data Centers 4 栋建筑园区。", "metric_or_tradeoff": "1,350 MW 燃气发电配套 1,040 MW 储能，OPSB 附加 36 项条件；仍待 Ohio EPA 空气与排水许可。", "source_url": "https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/"}]
 ---
 

@@ -11,6 +11,9 @@ trigger_source: "SEC EDGAR"
 trigger_url: "https://www.sec.gov/Archives/edgar/data/1842566/000165495426009547/airsp_8k.htm"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-dc20c13a7c8069e4"></a>

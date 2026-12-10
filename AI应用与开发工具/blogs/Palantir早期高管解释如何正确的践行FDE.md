@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "企业交付、评测与FDE治理"
 topic_confidence: 0.8917
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "youtube"
 ---
 
 <a id="digest-e131d69dbe50fdf4"></a>

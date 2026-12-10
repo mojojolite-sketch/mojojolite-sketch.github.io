@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "宏观配置与13F持仓"
 secondary_topics: ["AI资本开支与信用定价"]
 topic_confidence: 0.5778
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-ed49024071a139f7"></a>

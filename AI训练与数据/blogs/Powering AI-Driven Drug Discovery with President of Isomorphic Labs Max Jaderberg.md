@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["自进化、对齐与研判", "架构、表征与缩放定律"]
 topic_confidence: 0.3135
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 ---
 
 <a id="digest-9016417cdc8ce77d"></a>

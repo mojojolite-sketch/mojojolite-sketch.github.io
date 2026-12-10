@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["模型与策略架构", "工业落地与商业模式"]
 topic_confidence: 0.3354
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "Skill Capture Glove + Skill Transform", "entity": "Sunday Robotics", "mechanism": "穿戴与 Memo 三指手几何及传感器布局对齐的 Skill Capture Glove 采集人类家庭动作，经 Skill Transform 消除人机外观与运动学差异转化为机器人训练轨迹。", "metric_or_tradeoff": "Skill Transform 转化成功率 90%，零遥操作数据训练 ACT-1；要求手部与手套硬件形态严格预对齐", "source_url": "https://www.sunday.ai/blog/no-robot-data"}, {"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "ACT-2", "entity": "Sunday Robotics", "mechanism": "在大规模多样化人类手套数据预训练以消除域内外泛化落差，再以内部精选小样本后训练叠衣长尾，并将 App 分类偏好作为条件输入实现跨户零微调部署。", "metric_or_tradeoff": "7 月 785 次测试达 99.1% 成功率与 4.72/5 质量分，12 月 20 户 Beta 无遥操作时间占比 99.8%；目前仅叠衣通过 Solve 评测", "source_url": "https://www.sunday.ai/blog/act-2-preview"}, {"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "三层评测体系与 A/A 控制变量去噪", "entity": "Sunday Robotics", "mechanism": "先做机群出厂标定对齐执行一致性，再通过 A/A 实验量化机器/环境/标注员固有方差并在 A/B 对比中做控制变量去噪，按指标仿真、定向验证、全栈耐力三层门控。", "metric_or_tradeoff": "Beta 前完成 4,400+ 小时真机评测与 2,000+ 件衣物测试，单轮策略迭代压缩至最快 5 小时；高度依赖自建真机与 Memory Developers 团队", "source_url": "https://www.sunday.ai/blog/beta"}, {"layer_id": "dexterity_tactile", "pattern_id": "wheeled_industrial_arm", "system": "Memo 轮式双臂家庭本体", "entity": "Sunday Robotics", "mechanism": "采用轮式底座配合可调高度躯干与三指手，围绕手套动作分布协同设计运动学与端侧 MCU/CPU/GPU 算力分配，Beta 期临时加装 LiDAR 采集深度真值以训练后续纯视觉感知。", "metric_or_tradeoff": "加州自建产线每台出厂执行 50 小时老化与震动冲击测试，Beta 20 户零硬件故障；单件叠衣中位 2 分 13 秒且去雷达纯视觉尚待验证", "source_url": "https://www.sunday.ai/blog/beta"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 topic_confidence: 0.6915
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "I3L / JoyLo+", "entity": "Stanford University", "mechanism": "Dynamixel 随动主手跟踪策略关节目标，铜箔电容感应触发零按键接管并切换重力补偿，Joy-Con 控制底盘躯干，仅聚合纠偏帧执行 HG-DAgger", "metric_or_tradeoff": "双臂主手 BOM 约 2,515 美元；8 项任务均值 25.6% 升至 93.9%，4 轮后接管时长降 72%", "source_url": "https://arxiv.org/pdf/2610.17748v2"}]
 ---
 

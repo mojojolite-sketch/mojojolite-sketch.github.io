@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 topic_confidence: 0.8577
+doc_kind: "filing"
+research_lens: "sector_macro"
+origin_domain: "exchange"
 ---
 
 <a id="digest-5192e0227917a372"></a>

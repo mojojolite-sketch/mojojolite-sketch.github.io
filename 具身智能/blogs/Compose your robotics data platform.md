@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 topic_confidence: 0.9762
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_data_pipeline", "system": "Foxlet + MCAP + 事件驱动云端流水线", "entity": "Foxglove", "mechanism": "机端 Foxlet（foxglove-agent）监听 fsnotify 存储目录并分片上传 MCAP，经 Webhook、队列与 AWS Lambda 通过 Foxglove API 仅拉取事件主题并回写类型化 foxglove.Event。", "metric_or_tradeoff": "事件元数据与底层 MCAP 解耦，弱网最低 0.56 Mbit/s 即可断点上传（默认 5 路分片、600 秒超时），避免人工 SSH 整包拷贝。", "source_url": "https://docs.foxglove.dev/docs/fleet/foxlet/installation"}]
 ---
 

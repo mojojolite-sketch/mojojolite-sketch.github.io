@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "临床EHR与医疗数据AI"
 topic_confidence: 0.9891
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 ---
 
 <a id="digest-5eab0e1578b9b065"></a>

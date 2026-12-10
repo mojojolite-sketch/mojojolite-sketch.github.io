@@ -13,6 +13,9 @@ user_comments: "穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报�
 status: "completed"
 primary_topic: "液体活检、早筛与MRD"
 topic_confidence: 0.9865
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-78ffa4c933bc7815"></a>

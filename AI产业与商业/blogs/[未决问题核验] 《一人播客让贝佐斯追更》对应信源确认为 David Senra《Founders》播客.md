@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "市场周期、人口与传记"
 topic_confidence: 0.8308
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "podcast"
 ---
 
 <a id="digest-b75af5a18e8f258f"></a>

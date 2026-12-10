@@ -13,6 +13,9 @@ user_comments: "coatue真是前沿啊…"
 status: "processed_with_gaps"
 primary_topic: "AI并购运营与企业转型"
 topic_confidence: 0.8108
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 ---
 
 <a id="digest-ee6d45945db42f87"></a>

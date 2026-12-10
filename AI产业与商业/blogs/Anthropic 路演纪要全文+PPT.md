@@ -13,6 +13,9 @@ user_comments: "Anthropic要上市了，AI era的阶段性高潮还是周期性�
 status: "processed_with_gaps"
 primary_topic: "模型经济学与护城河"
 topic_confidence: 0.8923
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-c1c709f9ecf44e24"></a>

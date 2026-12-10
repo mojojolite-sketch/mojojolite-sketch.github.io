@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "模型经济学与护城河"
 secondary_topics: ["市场周期、人口与传记"]
 topic_confidence: 0.4671
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-7e288a35f0ef44f1"></a>

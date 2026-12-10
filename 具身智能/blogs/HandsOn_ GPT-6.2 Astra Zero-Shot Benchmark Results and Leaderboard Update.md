@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 topic_confidence: 0.7484
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "HandsOn Unified Leaderboard (handson-eval-v1)", "entity": "GitHub (TsinghuaC3I/HandsOn)", "mechanism": "为大模型提供三视角 RGB、实测关节状态与静态指导，通过 move_eef 接口下发掌心位姿与最多 40 路指关节目标，在 30 Hz 原生执行器等待 API 期间暂停物理仿真并强制 100 次调用封顶。", "metric_or_tradeoff": "GPT-6.2 Astra 零样本 All 66 升至 7.73%（51/660，280 次因预算耗尽中止），Transfer-16 达 3.13% 超越全员监督模型（0.0%–0.9%），但 Core-50 仍以 9.20% 远低于 OpenWAM 29.1%。", "source_url": "https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md"}]
 ---
 

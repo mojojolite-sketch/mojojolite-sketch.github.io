@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 topic_confidence: 0.9177
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "VABAR 变体自动化工业评测基准", "entity": "UC Berkeley", "mechanism": "基于 Newton 物理引擎（扩展 BDDL 支持刚柔耦合）与 Isaac Lab-Arena（L40 GPU 集群），以 55+ 标准化资产和 33 项 MORSL 技能覆盖 6 类工业/医疗/布线双难度任务并记录物理接触历史。", "metric_or_tradeoff": "GaP 超越通用编码代理（11/12 条件占优，Gear Meshing L1 达 70.0% 对比 0.0%），但自动建图仍全面落后人工参考解且全为纯仿真未测真机。", "source_url": "https://arxiv.org/abs/2611.06881"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "VABAR 物理接触诊断与执行验证流水线", "entity": "UC Berkeley", "mechanism": "按观测估计、程序规划、物理接触历史 Ct 与验证事件 et+1 四段解耦记录特权仿真状态，定位阻塞卡死等物理归因（如注射器跨越箱盖平面）。", "metric_or_tradeoff": "精准区分感知、抓取与运动规划三类失败源（USB-C L2 失败 96.0% 源于运动对齐），依赖特权仿真状态而在真机侧缺失同等接触可观测性。", "source_url": "https://arxiv.org/abs/2611.06881"}]
 ---
 

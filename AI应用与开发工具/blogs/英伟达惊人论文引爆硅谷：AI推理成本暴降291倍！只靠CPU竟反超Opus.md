@@ -13,6 +13,9 @@ user_comments: "真？有什么前提限制呢"
 status: "processed_with_gaps"
 primary_topic: "沙盒、推理与状态基建"
 topic_confidence: 0.9291
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidekick_fusion", "system": "CPU-ARC (Agentic Reasoning Caching)", "entity": "NVIDIA LPR Lab", "mechanism": "构建期由 Claude Opus 4.5 将思维链编译为语义函数网络，运行期用 EmbeddingGemma 检索与 SFT Llama 3.2 1B 抽取参数并在 CPU 执行确定性 Python 代码，未命中回退源模型", "metric_or_tradeoff": "运行期单次调用成本降 16.3 至 291.1 倍（0.0004 至 0.0019 美元），但构建开销达 12.1 至 83.7 倍且依赖 85% 至 93% 提示缓存折扣，AIME 需 13 次、GSM8K 需 90 次回本", "source_url": "https://arxiv.org/abs/2611.09891"}]
 ---
 

@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["能力评测与基准缺口"]
 topic_confidence: 0.5532
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamination_generalization_audit", "system": "SWAP (Pairwise Exchangeability Auditing)", "entity": "BUPT", "mechanism": "将作弊设为零假设 H0，随机交替发送付费高 effort 与低控制 effort 的动态确定性探针，用赌博鞅序贯 e-process 在不依赖官方 API、token 计数和延迟的前提下认证履约。", "metric_or_tradeoff": "20/27 模型可认证（最少 14 请求、0.001 USD），误认证率 3.7%（<=5%），7 家商业中转 6 家违规；自适应旗舰模型暂不可审计。", "source_url": "https://arxiv.org/abs/2611.35912v1"}]
 ---
 

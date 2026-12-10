@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9786
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "Cosmos Policy (Cosmos-Predict2-2B Latent Injection)", "entity": "NVIDIA", "mechanism": "不改动 Cosmos-Predict2-2B 扩散 Transformer 结构，通过隐空间帧注入将归一化复制后的本体状态、动作块与价值标量直接写入 VAE 占位隐帧，单阶段联合训练策略、世界模型与价值函数。", "metric_or_tradeoff": "LIBERO 均分 98.5%、RoboCasa 仅用 50 条示范/任务达 67.1%、ALOHA 真机 93.6；但 10 步推理耗 0.95 秒且规划需 8× H100 4.9 秒，权重限非商用 NSCLv1。", "source_url": "https://arxiv.org/html/2601.16163v1"}]
 ---
 

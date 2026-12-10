@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["市场周期、人口与传记", "模型经济学与护城河"]
 topic_confidence: 0.3726
+doc_kind: "dialogue"
+research_lens: "sector_macro"
+origin_domain: "youtube"
 ---
 
 <a id="digest-051400edd87bf88b"></a>

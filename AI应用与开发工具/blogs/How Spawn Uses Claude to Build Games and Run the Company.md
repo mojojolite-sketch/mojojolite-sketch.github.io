@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.7444
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineage", "system": "Spawn Git-Backed Company Memory & World Repo", "entity": "Spawn", "mechanism": "自 2024-11-21 首通电话起将全部会议逐字稿、Discord/Slack 档案、Playtest 反馈与策略文档按时间目录直接写入 Git 仓库，每个游戏世界本身亦为包含 YAML 对象行、update(ctx, dt) 行为脚本与 AGENTS.md 的 Git 仓库，通过 git push 至 main 分支热更新线上多人房间", "metric_or_tradeoff": "跳过传统有损摘要层并实现新入职 Agent 秒级回溯完整上下文，但强制要求全员保持书面化与结构化索引纪律", "source_url": "https://workbyjacob.com/thoughts/written-for-readers-that-didnt-exist-yet"}, {"layer_id": "multi_agent_topology", "pattern_id": "single_thread_write_review", "system": "Savi + Wisps & Gavi/Ravi/Mavi Entities", "entity": "Spawn", "mechanism": "产品侧由 Savi 默认调用 Claude Opus 5.5 在共享世界内实时响应创作者并分派 Wisps 子代理并行修改场景与脚本；公司运营侧以 6 名人类配合 Gavi（故障与算力财务追踪）、Ravi（优化 Savi）、Mavi（社区与发布说明）三个具名实体分担工程、产品与运营，各自持有独立生产部署密钥并遵循单分支独占与票据认领协议", "metric_or_tradeoff": "4 天内关闭 634 张工单并实现高频连续发布，但单一大模型断供（2026-06-12 Fable 5 下线）会直接导致核心运营与千人级构建同时停摆", "source_url": "https://workbyjacob.com/thoughts/entities"}, {"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "Adversarial Entity Review & Mechanical Approval", "entity": "Spawn", "mechanism": "强制构建实体与审查攻击实体物理隔离（绝不由同一实体既写代码又自审合并），叠加机械式审批权限校验与实体自检阻断机制（如 Ravi 发现自身引入安全漏洞后主动中止部署）", "metric_or_tradeoff": "降低同源上下文盲区导致的生产事故概率，但增加了跨实体协调与多轮模型推理的 token 消耗", "source_url": "https://workbyjacob.com/thoughts/written-for-readers-that-didnt-exist-yet"}]
 ---
 

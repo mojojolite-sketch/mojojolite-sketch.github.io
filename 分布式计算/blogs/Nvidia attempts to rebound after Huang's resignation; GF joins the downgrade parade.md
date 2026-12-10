@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.6023
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "x"
 ---
 
 <a id="digest-0ce81baa1b476e25"></a>

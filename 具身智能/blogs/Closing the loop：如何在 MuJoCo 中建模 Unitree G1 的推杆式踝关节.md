@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 topic_confidence: 0.6836
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_rand", "system": "Unitree G1 Closed-Loop Ankle (MuJoCo)", "entity": "Kevin Zakka & Qiayuan Liao", "mechanism": "用 4 条 Fixed Tendon 复现耦合机械限位，通过 Spatial Tendon 或双铰链刚体配合 Connect 约束还原推杆闭链，并以闭式重置与 Discrete 积分器消除 4 ms 步长发散。", "metric_or_tradeoff": "串联模型致 1.5% 支撑脚超出限位超 1 度、独立电机增益致舞蹈失败率由 16% 升至 20%；Tendon/Connect 分别增 4/12 个自由度与约束。", "source_url": "https://kzakka.com/closing-the-loop/"}]
 ---
 

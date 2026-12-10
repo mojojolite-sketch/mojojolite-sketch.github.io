@@ -14,6 +14,9 @@ status: "processed"
 primary_topic: "其他/独立议题"
 secondary_topics: ["模型经济学与护城河"]
 topic_confidence: 0.4305
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 ---
 
 <a id="digest-1ada7399e89e2e82"></a>

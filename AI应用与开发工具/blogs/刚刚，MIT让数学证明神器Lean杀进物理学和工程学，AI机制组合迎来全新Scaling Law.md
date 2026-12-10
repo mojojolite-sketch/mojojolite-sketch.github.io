@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.9315
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontology_boundary", "system": "FormalGen 范畴论接口与 Z3 组合图谱", "entity": "MIT LAMM", "mechanism": "用带类型物理量与 SI 量纲约束的范畴论态射（Object/Morphism）编码文献定律，先经接口类型检查与 Z3 5.1.0 联合线性可行性筛查再交给 LLM 提出跨机制突变。", "metric_or_tradeoff": "100 个可验证直连候选平均仅排查 455 个候选（图连通基线需 15,166 个，降幅 97%）；受限于已录入的线性与区间定义域边界。", "source_url": "https://arxiv.org/abs/2611.41809"}, {"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "FormalGen 文献审查-Lean修复-FEA闭环", "entity": "MIT LAMM", "mechanism": "并行设置独立文献审查代理与 Lean 4.12.0（mathlib）内核校验；证明失败时由修复代理在不改动定理陈述的前提下修正证明，通过后进入 CalculiX/JAX 有限元测试并回流。", "metric_or_tradeoff": "32 种机制产出 59,653 条无搜索复用的已认证定律链，向日葵-竹子仿真刚度比 2.447 对齐模型预测 2.460；仍需人类或物理实验验收。", "source_url": "https://github.com/lamm-mit/FormalGen"}]
 ---
 

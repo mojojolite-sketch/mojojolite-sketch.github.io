@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
 topic_confidence: 0.7309
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "other"
 stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industrial_cell", "system": "临床“1 拖 N”监督自治交付模式", "entity": "Vitestro / Aleph Surgical", "mechanism": "先在无创超声与采血等可映射解剖结构建立 1 名临床人员监督 3 台机器人（如 Vitestro Aletta），并叠加术前扫描+术中带注记视频+术后随访三层数据闭环。", "metric_or_tradeoff": "2025 年医疗机器人仅获全球物理 AI 280 亿美元融资中的 7%（不足人形 60 亿美元的三分之一），FDA 审评与长期随访构成护城河也拉长冷启动周期。", "source_url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics"}]
 ---
 

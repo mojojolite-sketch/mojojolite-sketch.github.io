@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "日本加息与区域银行信用"
 topic_confidence: 0.9684
+doc_kind: "news"
+research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-b79f52ef5e2bbe83"></a>

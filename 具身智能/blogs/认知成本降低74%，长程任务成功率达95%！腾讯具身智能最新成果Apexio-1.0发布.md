@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.957
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Hy-Embodied-Apexio-1.0", "entity": "Tencent Robotics X", "mechanism": "On-Demand 认知层（Trigger Router + Sys2 + Sys1 32 个 register tokens 缓存目标表征）与常驻 ≥15 Hz PerAction MoT 核心异步解耦", "metric_or_tradeoff": "动作延迟 7.8–28.1 ms（RTX 5090 D v2），Sys2 输入 token 较 5 s 轮询降低 74%，1.0 版未实现原生 100 Hz 反射执行层", "source_url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "Hy-Embodied-Apexio-1.0 Prediction Expert", "entity": "Tencent Robotics X", "mechanism": "block-attention mask 强制目标隔离的 Prediction Expert 复用感知 KV cache，以 1 步流匹配预测 1.0 s 末端视觉与本体轨迹并由 Event Trigger 上报异常", "metric_or_tradeoff": "95% 待机唤醒准确率与 100% 事件召回率，预测分支仅增 2.3–7.4 ms 非阻塞开销，缺失触力觉预训练致擦拭接触易误触发", "source_url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf"}, {"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "Hy-Embodied-Apexio-1.0 跨本体预训练语料", "entity": "Tencent Robotics X", "mechanism": "17 源 2,934,783 轨迹经 29 条 Data Doctor 规则清洗为 30,585 有效小时（69.1% 人类 UMI + 21.2% 真机 + 9.7% 仿真），映射至 15 Hz pose100 槽位", "metric_or_tradeoff": "√小时采样重平衡为 44.0% UMI / 35.7% 真机 / 20.3% 仿真，RoboTwin C2R 随 3k→20k 小时单调提升至 27.0%", "source_url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf"}]
 ---
 

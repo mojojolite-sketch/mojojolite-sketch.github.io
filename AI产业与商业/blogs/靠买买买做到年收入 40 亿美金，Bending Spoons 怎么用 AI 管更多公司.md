@@ -13,6 +13,9 @@ user_comments: "bending spoon很有趣，公司ceo背景是啥？和我们的net
 status: "processed_with_gaps"
 primary_topic: "AI并购运营与企业转型"
 topic_confidence: 0.8774
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-2a3bf53afef11f26"></a>

@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "AI并购运营与企业转型"
 secondary_topics: ["模型经济学与护城河"]
 topic_confidence: 0.5044
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-03e2d4b2cccd967f"></a>

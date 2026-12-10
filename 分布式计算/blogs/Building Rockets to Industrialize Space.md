@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "轨道算力与商业航天"
 topic_confidence: 0.9881
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_space_compute", "system": "RATLOG 无涡轮泵旋转增压重型可复用火箭架构", "entity": "RATLOG", "mechanism": "以取消传统涡轮泵的新型发动机循环替代高压涡轮机械，目标削减约 90% 发动机零件数并实现 20 吨级可复用重型运载与按公斤拼车发射。", "metric_or_tradeoff": "4 个月以不足 3 万美元完成首台点火并获 38 亿美元意向预订（仅 2 家付定金）；2030 年首飞前仍受大型旋转发动机轴承密封与全尺寸推力放大验证约束。", "source_url": "https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts"}]
 ---
 

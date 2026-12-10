@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.91
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontology_boundary", "system": "Simcenter STAR-CCM+ 2612 MCP Server", "entity": "Siemens AG", "mechanism": "STAR-CCM+ 内置原生 MCP Server 向外部暴露读取与修改工具，Simcenter AI Agents SaaS 应用经协议读入边界配置、提出修改建议并经人工审批写入报告", "metric_or_tradeoff": "保留确定性求解器与几何内核控制权且支持 BYOK 模型解耦，但区域与边界命名等文本上下文仍需出境至外部 SaaS 与 LLM 接口", "source_url": "https://volupe.com/simcenter-ai-agents/"}]
 ---
 

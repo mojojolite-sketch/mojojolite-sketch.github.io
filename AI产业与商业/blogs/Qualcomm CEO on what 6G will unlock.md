@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 topic_confidence: 0.6187
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "press"
 ---
 
 <a id="digest-44d624effec10f9b"></a>

@@ -11,6 +11,9 @@ trigger_source: "Ouster, Inc. (SEC Form 8-K)"
 trigger_url: "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-15481e6390c20345"></a>

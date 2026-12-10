@@ -13,6 +13,9 @@ user_comments: "有趣的，重点要看原文，二手信息还是差了点味�
 status: "processed_with_gaps"
 primary_topic: "企业交付、评测与FDE治理"
 topic_confidence: 0.5253
+doc_kind: "paper"
+research_lens: "framework_bio"
+origin_domain: "journal"
 ---
 
 <a id="digest-98c12360b9b8f85f"></a>

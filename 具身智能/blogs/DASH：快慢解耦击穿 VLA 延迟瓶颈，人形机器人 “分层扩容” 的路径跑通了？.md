@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.989
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "DASH (Decoupled Asynchronous System for Humanoids)", "entity": "XPENG Robotics", "mechanism": "冻结 Qwen3.5/Qwen3-VL（System 2）取 25/50/75/100% 路由隐藏态，经 LCM 三进程最新值总线接入 ResNet-152 + 12 层 4 步流匹配 DiT 动作头（System 1），配随机帧偏移失步训练与分数步长自适应聚合。", "metric_or_tradeoff": "RTX 4090 上 0.8B–8B 动作路径锁 50 ms / 20 Hz（较同步 9.7→4.1 Hz 提速 2.1×–4.9×），4B 异步 RoboTwin 达 69.5%（+5.9 pp），但 8B 降至 65.9% 且仅测准静态任务。", "source_url": "https://arxiv.org/abs/2611.11854"}, {"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "Asynchronous RoboTwin Benchmark", "entity": "XPENG Robotics", "mechanism": "改造暂停等待推理的原版 RoboTwin（50 任务 × 5 种子，250 回合），按真实推演耗时在仿真时间轴计费延迟，内生暴露执行延迟 δ_exec 与语义陈旧度 δ_ctx。", "metric_or_tradeoff": "揭示无失步训练的纯异步运行较同步降 0.9–2.7 pp；真机 24 次抓放对比（23/24 vs 16/24）混杂了固定偏移与自适应聚合器变量。", "source_url": "https://arxiv.org/html/2611.11854v1"}]
 ---
 

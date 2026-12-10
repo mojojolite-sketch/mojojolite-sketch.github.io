@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.8804
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "SuperMimic Open-Source Stack", "entity": "BAIR / HybridRobotics", "mechanism": "基于 mjlab_research 开源 GenCoord 与 MaxCoord 两套 G1 任务，用简单可微 MLP 世界模型替代可微物理引擎做短时域 BPTT。", "metric_or_tradeoff": "避开物理引擎反向传播高开销并于 20 天内促成 200+ 跟进（PH1 <3 分钟速通）；仍强依赖仿真特权态而难在真机直接拟合。", "source_url": "https://github.com/HybridRobotics/supermimic"}]
 ---
 

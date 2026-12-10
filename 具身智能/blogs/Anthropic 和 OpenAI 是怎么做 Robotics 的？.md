@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
 topic_confidence: 0.7453
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "OpenAI 旧金山与 Richmond 遥操作数采产线及自研硬件栈", "entity": "OpenAI", "mechanism": "经外包公司 Apex Systems 雇佣三班倒操作员用 3D 打印 GELLO 控制器遥操作 Franka 机械臂并按有效时长考核，同时在内部组建覆盖灵巧手、电机、执行器与电路板验收的硬件团队与基模主研协同", "metric_or_tradeoff": "旧金山实验室约 100 名采集员且跨部门协调 200 多名操作员，另于加州 Richmond 租入约 20 万平方英尺仓库；操作员时薪 24-27 美元（折合年薪约 5 万美元，约为工程师基本薪酬的 10%-25%），但伴随多位团队负责人离职与供应链法务摩擦", "source_url": "https://www.businessinsider.com/open-ai-robotics-lab-humanoid-robots-2026-1"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "Anthropic MHS 接口规范 + RoboDojo Sim 闭环评测栈", "entity": "Anthropic", "mechanism": "将具身研究人才直接编入 Claude 预训练与 Computer Use 团队，不自研人形本体与真机数采产线，而是通过 Model Hardware Standard（MHS）统一接入显微镜、机械臂和移液工作站等存量设备，并用 RoboDojo Sim 检验跨代模型的闭环控制泛化", "metric_or_tradeoff": "Claude Fable 5.2 在 RoboDojo Sim 双臂任务平均得分达 64.9%（对比 Fable 5.1 的 27.6%）；轻资产策略避免了本体制造与真机数采重投入，但屏幕操作泛化至真机物理接触的有效性仍待实证", "source_url": "https://www.anthropic.com/research/claude-plays-robotics"}]
 ---
 

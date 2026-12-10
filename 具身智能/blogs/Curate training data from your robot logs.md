@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 topic_confidence: 0.886
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_data_pipeline", "system": "Foxglove Datasets 零拷贝版本化训练流水线", "entity": "Foxglove", "mechanism": "Episode 仅记录原位 MCAP 的时间区间指针而不复制传感器文件；提交不可变 Dataset 版本后，Python SDK 的 read_dataset 按 100 ms staleness 门限对齐多相机与关节状态并直连 PyTorch/Ray。", "metric_or_tradeoff": "避免 DVC 或脚本导出的多份副本存储爆炸并锁定模型到数据的精确血缘；权衡在于视频解码与帧对齐算力转移到训练端 DataLoader。", "source_url": "https://foxglove.dev/blog/training-a-bimanual-policy-on-foxglove-datasets"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "Foxglove Automations 确定性脚本 + 视觉复核链", "entity": "Foxglove", "mechanism": "由 User Scripts（gripper_check/motion_check/torque_check）承担精确阈值计算并生成类型化事件，再触发第二段 Automation 截取 3 路相机画面核验并经 MCP 提交 Linear 工单。", "metric_or_tradeoff": "100 条 DROID 录制 17 分钟完成 204 处参考事件对齐，从 38 次夹爪闭合预警中核出 17 次纸巾薄物误报；限 Foxglove Cloud/BYOS 启用且需开发者席位。", "source_url": "https://foxglove.dev/blog/automating-analysis-escalation-and-deep-dives-on-robotic-data-with-foxglove-automations"}]
 ---
 

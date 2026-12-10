@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据基建与交互RL环境"
 topic_confidence: 0.652
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_sim_gym", "system": "Game2Player 环境-玩家协同开发管线", "entity": "UIUC", "mechanism": "Builder 挂载引擎技能封装 568 款网页游戏并暴露 state probe 与 player observation，Coding Player 与 VLM Player 试玩回传缺陷修复环境并联合录制 307 小时双模态轨迹", "metric_or_tradeoff": "代码策略单小时录 7775 步且成本 0.13 美元/小时（对比 VLM 玩家 354 步、54.7 美元/小时）；联合报告将 Builder 误建任务从 51 降至 40 个", "source_url": "https://arxiv.org/abs/2611.24154v1"}, {"layer_id": "synthetic_expert_data", "pattern_id": "compute_bounded_synthetic", "system": "Progress-weighted SFT 轨迹重采样训练", "entity": "UIUC", "mechanism": "按状态进度增量赋予正步信用权重 c_t 并对失败末端与无效重复动作施加惩罚 rho_t，经随机取整重采样把 2.05M 候选步压缩为 1.56M 平衡训练样本微调 Qwen3.5", "metric_or_tradeoff": "Game2Player-9B 在 PlayerBench 进度由 14.3% 升至 31.2%，外部 GameWorld 由 30.0% 升至 53.1%；相对均匀采样 9B 进度高出 4.7 个百分点", "source_url": "https://arxiv.org/abs/2611.24154v1"}]
 ---
 

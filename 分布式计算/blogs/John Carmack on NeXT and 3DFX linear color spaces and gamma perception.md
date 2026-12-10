@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 topic_confidence: 0.8273
+doc_kind: "research"
+research_lens: "company_deal"
+origin_domain: "x"
 ---
 
 <a id="digest-0b565ddf78acaccd"></a>

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.8252
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "EgoSPT Modified UMI Rig", "entity": "Michigan State University", "mechanism": "使用 GoPro 170 度鱼眼相机（1920x1080 @ 30fps，下采样至 10fps）与 iPhone 视觉惯性 SLAM 恢复 6-DoF 末端轨迹，结合夹爪 ArUco 标签标定宽度，并由 9 名采集员在首帧标注双边界框", "metric_or_tradeoff": "共 2,841 条约 5 秒示范、112,856 个滑窗样本（102,832 训练 / 10,024 验证）；iPhone VIO 提升了轨迹恢复稳定性，但品类限定为 5 把叉子 x 9 个桌面容器", "source_url": "https://arxiv.org/pdf/2605.20085"}, {"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "SPOT (Flow-Matching Spatial Prompt Policy)", "entity": "Michigan State University", "mechanism": "冻结 DINOv2 ViT-B/14 同时编码首帧视觉提示图与当前帧，坐标提示经傅里叶编码与 4 层 12 头交叉注意力产生 5 个固定任务 token（无显式目标追踪器），拼接 K=4 历史动作后由 6 层流匹配解码器 10 步欧拉积分生成 H=16 步 10D 相对轨迹块", "metric_or_tradeoff": "相比扩散策略头 FDE 降 49.7%、Pos. L2 降 42.8%，冻结 DINOv2 较微调 FDE 降 33.1%；但自回归预测历史回放（Pred/Pred）下累计终点 FDE 仍达 22.59 cm、S@2 仅 3.80%", "source_url": "https://jackyfl.github.io/SP-VTP-project-page/"}]
 ---
 

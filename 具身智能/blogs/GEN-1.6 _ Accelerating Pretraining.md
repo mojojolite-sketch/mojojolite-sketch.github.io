@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9631
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "Generalist GEN-1.6", "entity": "Generalist AI", "mechanism": "通过未公开的预训练算法与架构改进优化物理经验训练动态，保留 One-Shot 上下文学习并大幅提升长上下文多模态记忆。", "metric_or_tradeoff": "称以 1.4% 算力（71 倍效率）及 1 天超越 8 个月训练的 GEN-1.5，预测误差降至 0.006747，长上下文记忆达 99%；未披露算力绝对值与架构细节。", "source_url": "https://generalistai.com/blog/gen-1.6"}]
 ---
 

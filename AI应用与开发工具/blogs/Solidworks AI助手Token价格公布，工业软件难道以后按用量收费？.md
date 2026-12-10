@@ -13,6 +13,9 @@ user_comments: "solidwok是啥"
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.9659
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "other"
 ---
 
 <a id="digest-bbb50933ded0a6f5"></a>

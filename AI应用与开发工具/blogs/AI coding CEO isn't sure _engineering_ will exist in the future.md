@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.6434
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "press"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidekick_fusion", "system": "Factory Router 多模型按任务分发层", "entity": "Factory", "mechanism": "围绕 Droid 按子任务与推理预算路由至商用/开源及本地自定义模型（Custom Models 仅限 CLI/Desktop），屏蔽单模型锁死。", "metric_or_tradeoff": "TB2（89题）达 Opus 4.7 基线 99% 通过率且省本 20%，生产账单降 43%；但中途切模会击穿 Prompt Cache。", "source_url": "https://factory.com/articles/terminal-bench-agent-comparison"}, {"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "Factory Code Review 帕累托性价比审查层", "entity": "Factory", "mechanism": "在 PR 合并前调用自动化行内缺陷审查，按 13 模型 50 PR 基准分层配对高性价比初筛模型与前沿复核模型。", "metric_or_tradeoff": "GPT-5.2 均值 F1 60.5%（1.25 美元/PR），Kimi K2.5 51.9%（0.41 美元/PR），MiniMax M2.7 45.6%（0.15 美元/PR）；缺私有库合入率。", "source_url": "https://factory.com/news/code-review-benchmark"}, {"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sandbox", "system": "Droid Computers 持久化状态沙盒", "entity": "Factory", "mechanism": "提供云端专用机与 BYOM 本地工作站双形态，跨异步后台会话保留文件系统、凭证与进程内存，支持气隙部署。", "metric_or_tradeoff": "避免跨会话重搭环境浪费 token，但非容器环境需严控最小权限边界防失控越权。", "source_url": "https://factory.com/news/droid-computers"}]
 ---
 

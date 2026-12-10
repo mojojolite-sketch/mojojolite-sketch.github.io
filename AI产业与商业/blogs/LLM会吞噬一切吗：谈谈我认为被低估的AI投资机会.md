@@ -13,6 +13,9 @@ user_comments: "有意思"
 status: "processed_with_gaps"
 primary_topic: "模型经济学与护城河"
 topic_confidence: 0.9452
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "press"
 ---
 
 <a id="digest-e6b56c95dda6443e"></a>

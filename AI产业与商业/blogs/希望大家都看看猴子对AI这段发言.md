@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["市场周期、人口与传记"]
 topic_confidence: 0.5706
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "press"
 ---
 
 <a id="digest-87b55ac839bb81ce"></a>

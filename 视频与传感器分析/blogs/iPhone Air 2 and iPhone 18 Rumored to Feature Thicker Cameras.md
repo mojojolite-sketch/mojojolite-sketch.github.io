@@ -11,6 +11,9 @@ trigger_source: "MacRumors (传闻汇总 · 触发线索)"
 trigger_url: "https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/"
 user_comments: ""
 status: "processed_with_gaps"
+doc_kind: "news"
+research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-5c67aafbdacf304c"></a>

@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "分发渠道、平台与支付"
 secondary_topics: ["市场周期、人口与传记"]
 topic_confidence: 0.4493
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "press"
 ---
 
 <a id="digest-b637ad5f0e6a7a71"></a>

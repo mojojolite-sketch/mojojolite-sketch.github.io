@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.9621
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineage", "system": "Flow v3 Systems Graph & Agentic Harness", "entity": "Flow Engineering", "mechanism": "将跨子系统需求、CAD 几何、仿真、Git 变更、测试与合规证据统一建模为双向可追溯系统图谱（Systems Graph），并将命名规范、格式标准及 DO-178C / ISO 26262 ASIL 法规条款固化为可复用 Skills，结合事件驱动变更传播与 Harness 元指标监控（误报率、平均检测时间、上下文覆盖率、幻觉频率）", "metric_or_tradeoff": "官网披露 Rivian 在 7 个月内从 40 人扩展至 1,500 名工程师并产生每周数百万次 API 调用，需求变更影响传播由数天或数周缩至秒级；但完整版 5 级手册 PDF 尚处门禁未取回，且生产环境误报率与周期缩短对照实证暂未公开（not_disclosed）", "source_url": "https://www.flowengineering.com/blog/agents-have-reached-hardware"}, {"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "Event-Driven Hardware V&V Alignment Gate", "entity": "Flow Engineering", "mechanism": "在 Level 4 至 Level 5 架构中以 Git Pull Request、CAD 修改、分支创建与里程碑事件自动触发一致性校验，将工程文件“完成”判定标准由人工声明切换为系统关联验证通过，覆盖范围从人工抽检的约 10% 变更扩展至 100% 全量变更", "metric_or_tradeoff": "全量实时检验初期会集中暴露既往未发现的跨子系统冲突并伴随误报筛选成本，要求团队先完成 Level 2（全量流经 AI）与 Level 3（编码化 Skills）纪律建设再推进自动化", "source_url": "https://www.flowengineering.com/blog/ai-handbook"}]
 ---
 

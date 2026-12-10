@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据基建与交互RL环境"
 topic_confidence: 0.9551
+doc_kind: "dialogue"
+research_lens: "company_deal"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_sim_gym", "system": "G2i RL Environments & ORC Scaffolding", "entity": "G2i", "mechanism": "由 10+ 年经验 Staff 级工程师基于真实业务仓库构建含 UI/API 对等环境、Seed Data、任务及上百条 Rubrics 的可验证 RL 环境，并用 Rust 编排平台 ORC 承担约 70% 脚手架生成（人类补足剩余 30%），将任务难度精确卡在当前前沿模型能力前沿外几步。", "metric_or_tradeoff": "按平均处理时间（AHT）计价（Staff 工程师约 USD 250/小时、长程任务可耗时数小时至两周）；高难度任务若过难即退化为无法提供梯度信号的 Eval，且内部脚手架提效仍受限于 30% 人工收尾与 6,000 人漏斗的 CISO/供应链安全审查。", "source_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i"}, {"layer_id": "synthetic_expert_data", "pattern_id": "domain_expert_feedback", "system": "Dual-Track Off-the-Shelf vs Exclusive Licensing", "entity": "G2i", "mechanism": "针对前沿实验室算力闲置（Idle GPUs）导致的紧迫时间约束，数据供应商将高质量编码/Computer Use 任务以非独占现货（Off-the-shelf，可同时卖给 4 家实验室换取折价）或高溢价独占定制（Exclusive + Gap Analysis）双轨模式交付。", "metric_or_tradeoff": "实验室将后训练数据预算从算力支出的 2%–3% 提升至 4%–6%（访谈主张极限可至 50%），采购决策快至数百万美元试点无需漫长 RFP（对比 Fortune 100 企业 6–12 个月采购周期）；非独占模式压低单家成本但削弱头部 1–2 家之外实验室的差异化壁垒。", "source_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i"}]
 ---
 

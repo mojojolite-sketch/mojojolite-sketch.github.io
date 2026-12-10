@@ -13,6 +13,9 @@ user_comments: "whoop有没有发paper介绍他们的算法？以及团队关于
 status: "processed_with_gaps"
 primary_topic: "睡眠节律与衰老干预"
 topic_confidence: 0.9212
+doc_kind: "research"
+research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-ca486191146266c0"></a>

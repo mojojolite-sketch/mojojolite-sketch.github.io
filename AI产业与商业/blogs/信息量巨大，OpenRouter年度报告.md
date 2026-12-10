@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "模型经济学与护城河"
 secondary_topics: ["分发渠道、平台与支付"]
 topic_confidence: 0.6175
+doc_kind: "research"
+research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-5b0a51b5e2a12e28"></a>

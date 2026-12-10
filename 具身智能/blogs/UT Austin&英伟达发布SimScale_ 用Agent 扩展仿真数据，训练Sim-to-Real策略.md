@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 secondary_topics: ["数据采集与数据基建"]
 topic_confidence: 0.6087
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "SimScale AssetEngine + DemoEngine", "entity": "NVIDIA", "mechanism": "三子智能体闭环编写类别级程序化几何生成器，再由 DemoEngine 提取单示范分镜并经 CuRobo 与 DexMimicGen 跨几何和初始位姿扩展轨迹", "metric_or_tradeoff": "单任务 1 条示范扩至 160 资产 / 16,000 轨迹，实机三任务超 96%；单类生成需 20–60 分钟且 Agent 编排源码未开源", "source_url": "https://arxiv.org/abs/2611.41502v1"}, {"layer_id": "sim_verification", "pattern_id": "sim2real_domain_rand", "system": "SimScale YAM Sim-to-Real 迁移管线", "entity": "NVIDIA", "mechanism": "每 30 控制步重采样 43 类材质与 210 张 HDRI，实测连杆质量重建重力补偿并经 0.3–2 Hz 扫频与 LM 拟合 PD 增益", "metric_or_tradeoff": "5,000+ 次实机试验零样本综合领先 Real-Demos 30.0 pp；限定固定底座 YAM 夹爪，不含触觉或柔性体", "source_url": "https://github.com/ARISE-Initiative/simscale"}]
 ---
 

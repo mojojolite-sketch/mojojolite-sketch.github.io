@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.8878
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "Mundo 可定制代理世界模型", "entity": "大晓机器人（ACE Robotics）", "mechanism": "以显式 JSON 场景程序分离物理布局与视觉外观：GPT-6 Astra 驱动 Boxer/SAM 3 经 Render-and-Compare 拟合 3D 代理，MuJoCo 执行刚体交互生成语义类别代理帧，MiniMax H3 Ref2VA LoRA 渲染 640x480 视频。", "metric_or_tradeoff": "20 物理交互场景轨迹 IoU 0.83、CA-1M F1@25 51.3；当前仅支持刚体且场景重建耗时数十分钟、8 卡 A100 渲染 124 帧约 2 分钟，尚未达到实时控制。", "source_url": "https://arxiv.org/html/2611.37932v1"}]
 ---
 

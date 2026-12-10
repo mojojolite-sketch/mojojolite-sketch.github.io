@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.9899
+doc_kind: "engineering"
+research_lens: "company_deal"
+origin_domain: "press"
 stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "普惠 JT8D-219 改制 FT8 SWIFTPAC / MOBILEPAC 航改燃机", "entity": "Pratt & Whitney / Mitsubishi Power", "mechanism": "沿用 7 级高压压气机、9 火焰筒环管燃烧室与单级高压涡轮，低压压气机 6 改 8 级配 CDA 与 ACC，后接 4 级自由动力透平 PT8 及第 13 级 PTTB 推力平衡，实现 10 分钟冷启动。", "metric_or_tradeoff": "单机 28.5–30.9 MW、简单循环效率 34.7%–36.7%；交付 9–14 个月快于新机 26–36 个月，但 LCOE 57.7 美元/MWh 高于全新 LM6000（51.3 美元/MWh）", "source_url": "https://power.mhi.com/group/aero/media/941/download/FT8.pdf"}, {"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "普惠 PW4000 衍生 FT4000 SWIFTPAC 70/140 航改燃机", "entity": "Mitsubishi Power / PW Power Systems", "mechanism": "以 PW4000 高涵道涡扇核心机驱动独立自由动力透平（3,000/3,600 rpm），免除减速齿轮箱并支持无离合器同步调相，覆盖简单循环与 1x1 联合循环。", "metric_or_tradeoff": "单机 70.2–71.9 MW（效率 40.4%–41.5%），联合循环净效率 50.7%–51.1%；PW4000-94 退役较慢导致核心机与备件稀缺，翻新交期 14–20 个月", "source_url": "https://power.mhi.com/products/aerogasturbines/lineup/ft4000sp"}]
 ---
 

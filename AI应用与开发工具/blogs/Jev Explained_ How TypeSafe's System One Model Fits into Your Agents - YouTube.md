@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "沙盒、推理与状态基建"
 secondary_topics: ["企业交付、评测与FDE治理"]
 topic_confidence: 0.399
+doc_kind: "dialogue"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_low_latency", "system": "Jev (System One Model)", "entity": "TypeSafe AI", "mechanism": "以专用架构、并行采样器与 RLCD 替代自回归文本生成，对非结构化 state 并行求值 Choice/Score/Noul/Box 四类强类型概率原语", "metric_or_tradeoff": "输入 0.042 美元/MTok（输出免费），延迟 70-500ms；官方工作流快 193.6x 且 0% 类型错误，但不支持文本生成、长上下文精度下降", "source_url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"}, {"layer_id": "verification_gate", "pattern_id": "cost_weighted_gym_verifier", "system": "LangSmith Jev-as-a-Judge & AutoModeMiddleware", "entity": "LangChain", "mechanism": "通过 langchain-typesafe 在 Agent 循环部署路由与工具门控中间件，并在 LangSmith Evals 对在线轨迹并行评分告警", "metric_or_tradeoff": "5 案例×100 次均价 0.00035 美元、均时 0.44s、方差 0.0000149（低 92-913x）；样本单一、无文字理由且误判会高频放大", "source_url": "https://www.langchain.com/blog/jev-agent-evals-langsmith"}]
 ---
 

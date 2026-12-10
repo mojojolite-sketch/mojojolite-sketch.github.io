@@ -13,6 +13,9 @@ user_comments: "whoop有没有发paper介绍他们的算法？以及团队关于
 status: "processed_with_gaps"
 primary_topic: "炎症机制与免疫稳态"
 topic_confidence: 0.74
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "journal"
 ---
 
 <a id="digest-98cbbdcfe73feddf"></a>

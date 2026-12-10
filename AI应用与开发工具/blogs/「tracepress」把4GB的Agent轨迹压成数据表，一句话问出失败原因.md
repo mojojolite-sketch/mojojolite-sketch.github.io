@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "企业交付、评测与FDE治理"
 topic_confidence: 0.4699
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_map_reduce", "system": "tracepress (lm_map / lm_reduce / lm_fold)", "entity": "Noah Ziems", "mechanism": "基于 DSPy 签名将长程 Agent 轨迹按步并行 lm_map 压缩，再分层 lm_reduce / lm_fold 聚合，支持 DataFrame 溯源与磁盘缓存重算。", "metric_or_tradeoff": "2 任务 10 尝试 map 160 次/42.3 万 token/67s/0.048 美元，reduce 10 次/1.2 万 token/0.0018 美元；存在语义失真与多层误差放大风险。", "source_url": "https://noahziems.com/trace-science"}, {"layer_id": "verification_gate", "pattern_id": "cost_weighted_gym_verifier", "system": "tracepress GEPA 优化器 + TypeSafe Jev 决策后端", "entity": "Noah Ziems", "mechanism": "用 GEPA 基于标注步骤进化各层查询提示词，并支持接入 TypeSafe Jev（Noul/Choice 概率输出）替代高价生成模型做分类门控。", "metric_or_tradeoff": "160 标注步骤（48 验证）513 次/459s/0.025 美元使验证准确率 60.4%→68.8%；仓库称 Jev 成本约为 GPT-6-luna 三分之一，缺独立复验。", "source_url": "https://github.com/Ziems/tracepress"}]
 ---
 

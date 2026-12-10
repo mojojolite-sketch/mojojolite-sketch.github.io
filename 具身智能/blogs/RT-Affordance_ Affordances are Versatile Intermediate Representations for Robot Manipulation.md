@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9788
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "RT-Affordance (RT-A)", "entity": "Google DeepMind / UT Austin", "mechanism": "双阶段分层 VLA（均基于 1B 参数 PaLM-E 2）：先由可供性生成器预测关键步末端位姿像素投影，再以彩色机械爪轮廓叠加图像与语言指令共同条件化底层策略输出动作。", "metric_or_tradeoff": "真机未见抓取与操作任务综合成功率 69%（对比 RT-2 仅 15%）；依赖相机内外参进行 3D-to-2D 投影，无法泛化至全新运动技能。", "source_url": "https://arxiv.org/abs/2411.02704v1"}, {"layer_id": "sim_verification", "pattern_id": "real_world_benchmark", "system": "RT-Affordance OOD & Unseen Evaluation", "entity": "Google DeepMind", "mechanism": "在 RT-1 操作臂（单头部相机、笛卡尔末端控制）评测 5 类未见复杂物体抓取与 6 项未见放置/铰接任务，并对视角、背景与实例 OOD 进行离线人工审计。", "metric_or_tradeoff": "抓取 68%（Oracle 76%）、扩展操作 70%（RT-2 为 3%）；OOD 离线成功率较分布内 77% 降幅均在 10 个百分点内，去增强图跌至 24%。", "source_url": "https://arxiv.org/abs/2411.02704v1"}]
 ---
 

@@ -13,6 +13,9 @@ user_comments: "加一个Longevity赛道，赛道focus目前是如何通过运�
 status: "processed_with_gaps"
 primary_topic: "运动习惯与久坐拮抗"
 topic_confidence: 0.8159
+doc_kind: "paper"
+research_lens: "framework_bio"
+origin_domain: "journal"
 ---
 
 <a id="digest-e3a83e5824fb7cb7"></a>

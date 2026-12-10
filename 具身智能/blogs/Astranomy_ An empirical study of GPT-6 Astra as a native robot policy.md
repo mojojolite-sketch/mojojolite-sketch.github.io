@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 secondary_topics: ["仿真与评测基准"]
 topic_confidence: 0.5737
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Astranomy Direct / Agentic / Orchestrated 三态策略", "entity": "NVIDIA Seattle Robotics Lab", "mechanism": "在 15 Hz DROID 控制器上以推理时提示几何与持久化 Codex 会话驱动 GPT-6 Astra 直接预测 EEF/关节/B样条块，或对 Cosmos3-Nano-Policy 提议做 14.5% 步数监督干预", "metric_or_tradeoff": "RoboLab-120 Agentic 达 74.8%（超 Lakeside 23.8 pp），但平均耗时 13.37–18.56 秒/次（占墙钟 97%）、每回合 30.9M tokens 约 36.40 美元且仿真等待暂停", "source_url": "https://research.nvidia.com/labs/srl/projects/astranomy/"}]
 ---
 

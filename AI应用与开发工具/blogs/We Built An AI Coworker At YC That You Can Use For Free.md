@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
 secondary_topics: ["沙盒、推理与状态基建"]
 topic_confidence: 0.4728
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sandbox", "system": "QM Per-Scope Sandbox & Scratch/Job Isolation", "entity": "YC Labs", "mechanism": "每个个人、频道或项目 Scope 绑定独立持久化计算机（支持 Docker、Fly Machines、AWS ARM64 ECS Fargate + Lambda MicroVM、E2B、Modal、Agent37 等后端）；共享对话调用凭证自动路由至回合级一次性 scratch 计算机或后台 job-<id> 计算机", "metric_or_tradeoff": "E2B 公开模板提供 8 vCPU / 8 GiB（需设置 E2B_MAX_LIFETIME_SEC=3600），Agent37 限单次 exec 280 s 且空闲 5 分钟休眠仅计磁盘费；运行态凭证仍以明文存于沙盒环境，无法防住已沦陷代理进程外泄", "source_url": "https://labs.ycombinator.com/qm/agents.txt"}, {"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_map_reduce", "system": "QM Swarms (Durable Agent Pools)", "entity": "YC Labs", "mechanism": "依托 Postgres durable-map 与 outbox 为每个 worker 分配空白沙盒与共享 forumSandboxId 看板计算机，通过 /v1/swarm 支持带 seq 去重、wake:false 邮箱与 goal 预算循环（token_cap/floor.minMs）的层级协作", "metric_or_tradeoff": "默认单 swarm 上限 16 代理、单轮 turnMs=900,000 ms，每次 outbox 扫描最多调节 16 个 swarm 且并发 4 槽位；worker 不继承父会话文件与命令审批授权，必须独立申请", "source_url": "https://github.com/yc-software/qm/blob/main/docs/swarms.md"}, {"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "QM Portal-Only Walls & Three-Tier Posture", "entity": "YC Labs", "mechanism": "将身份切换（Impersonation）与命令审批（Command-approval）硬隔离为仅 Web Portal 人类可达接口，配合 Strict/Auto/Dangerous 姿态、securityScreen（off/observe/enforce）及 7 天 npm 依赖冷静期", "metric_or_tradeoff": "彻底堵死提示词注入触发的自审批闭环；但 SECURITY.md 披露默认无内置命令策略规则且静态命令文本检查可被脚本编码绕过，属于纵深减速带而非硬沙盒边界", "source_url": "https://github.com/yc-software/qm/blob/main/SECURITY.md"}]
 ---
 

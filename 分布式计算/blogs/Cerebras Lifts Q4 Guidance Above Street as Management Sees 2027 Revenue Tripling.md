@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "云厂扩张、CapEx与信贷"
 secondary_topics: ["芯片、算子与光互连"]
 topic_confidence: 0.4563
+doc_kind: "filing"
+research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "wafer_sram_near_memory", "system": "Cerebras CS-4 / CS-5 (WSE-5) 晶圆级片上 SRAM 引擎", "entity": "Cerebras Systems Inc.", "mechanism": "通过全晶圆片上 SRAM 存储权重并结合生产级异构分离推理（Disaggregated Inference），消除 HBM 访存带宽墙以提升单兆瓦吞吐与单用户解码速率。", "metric_or_tradeoff": "异构分离推理将单兆瓦输出提升至多 5 倍；CS-4 提速至 30 倍，WSE-5 已入系统测试（CS-5 拟 2027 初夏发布，10,000 tokens/s）；权证摊销压低 GAAP 毛利率至 20.0%。", "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"}]
 ---
 

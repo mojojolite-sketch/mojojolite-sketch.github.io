@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI并购运营与企业转型"
 topic_confidence: 0.6587
+doc_kind: "dialogue"
+research_lens: "framework_bio"
+origin_domain: "press"
 ---
 
 <a id="digest-af14dd760f4ffa9a"></a>

@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9579
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "ALV (Action-Language-Vision)", "entity": "Galbot (银河通用)", "mechanism": "先用跟踪器过滤的可执行轨迹训练 4 流 RVQ 词表（304 维 / 638 bits），再以冻结 Qwen3-VL 前 16 层配 32 层 DiT 生成动作，最后迁移至头腕视觉 VLA。", "metric_or_tradeoff": "Noitom 执行 MPJPE 12.08 mm（因果版 12.78 mm vs 参考 12.01 mm），100 N 推力跌倒率 0.0%；Vision 代码未开源。", "source_url": "https://arxiv.org/html/2611.37854v1"}, {"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_body", "system": "ALV-L-S 滚动重规划与有界前瞻解码器", "entity": "Galbot (银河通用)", "mechanism": "每 0.56 s 重规划 3.2 s 窗口并锁定 0.96 s 已提交前缀（d=7 + l=3 <= 12），配切换链与自回放后训练实现运动中改指令。", "metric_or_tradeoff": "SwitchBench 周期/中断规则成功率 40.0%/48.8%（参考上限 88.6%）；周期首次生效耗时 1.22 s（中断 0.80 s）。", "source_url": "https://github.com/GalaxyGeneralRobotics/ALV"}]
 ---
 

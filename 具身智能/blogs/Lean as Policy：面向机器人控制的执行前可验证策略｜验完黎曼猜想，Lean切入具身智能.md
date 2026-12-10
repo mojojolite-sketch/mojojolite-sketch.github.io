@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.9134
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "LEAP / LEAP-Harness", "entity": "MMLab@NTU（S-Lab）", "mechanism": "LLM 作为 Formalizer 将任务目标 G、共享物理定律 P 与本体约束 E 写成 Lean 4 动作族，与偏好目标 J 解耦；无模型采样器在执行前求解并校验唯一关节指令。", "metric_or_tradeoff": "LIBERO-PRO 总成功率从 Claude Opus 5.5 直出 EEF 的 48.0% 提升至 95.0%（一次重规划）；任务受限于预编译定律库且改定律需重编。", "source_url": "https://arxiv.org/abs/2611.36564"}, {"layer_id": "sim_verification", "pattern_id": "closed_loop_verifier", "system": "LEAP Verifier & Exact Interval Checker", "entity": "MMLab@NTU（S-Lab）", "mechanism": "SAM 3 与 Depth Anything 3 输出区间信念 Theta，求解器、精确区间验证器与 Lean 4.19.0 内核共用编译约束；过宽时回退至 256 样本 Wilson 区间准入。", "metric_or_tradeoff": "RoboDojo 单检 41–95 ms（LIBERO-PRO 搜索 50.8 s），实机 30 条轨迹判别 30/30（Astra 2/30）；证书仅覆盖已声明定律与检查点。", "source_url": "https://arxiv.org/abs/2611.36564"}, {"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl", "system": "LEAP Episode-to-Target Rule Filter", "entity": "MMLab@NTU（S-Lab）", "mechanism": "免训练规则按 manifest 与本体表将 AgiBot 录制回合转为带类型 Lean 目标（拟合容器半尺寸 ?h 与最大步长 ?s），执行前筛除帧间突跳等坏日志。", "metric_or_tradeoff": "6 项 AgiBot 任务接受 66.7%–100% 未见回合（N=100 校准后 709/503 达 97.9%/98.0%），58 条拒收含 15 条坏日志；跨物体泛化降至 88.2%。", "source_url": "https://arxiv.org/abs/2611.36564"}]
 ---
 

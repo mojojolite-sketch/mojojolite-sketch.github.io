@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
 topic_confidence: 0.96
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "DreamFree (14B FRD 视觉编码器 + 1B Action DiT)", "entity": "KAIST", "mechanism": "冻结全视频扩散教师 g 并通过结构化注意掩码与 2 层解码投影器做未来表示蒸馏（L_gen + L_distill），Stage 2 冻结编码器后经 64-query Perceiver Readout 与 1B Flow-Matching Action DiT 输出 32 步动作块。", "metric_or_tradeoff": "单 H200 上 14B 骨干达 11 Hz（91 ms/chunk），比 DreamZero 快 17.8 倍且可塞入单卡 48 GB A6000；DROID 真机 64% SR，RoboCasa+视频 74.4%。", "source_url": "https://arxiv.org/abs/2611.04527v2"}, {"layer_id": "data_acquisition", "pattern_id": "human_egocentric_video", "system": "DreamFree 无动作视频蒸馏与跨本体迁移", "entity": "KAIST", "mechanism": "Stage 1 仅需无动作标签视频即可同时优化流匹配与未来特征蒸馏损失；可在原子动作训练之外用复合任务视频或异构本体（Franka Panda 视频迁移至 ALOHA-AgileX）扩增编码器先验。", "metric_or_tradeoff": "RoboCasa 叠加无动作视频由 71.7% 升至 74.4%，跨本体迁移由 6.7% 升至 30%；但基础策略缺原子运动技能（如开柜门）时仅微调视觉编码器无法习得新动作。", "source_url": "https://arxiv.org/abs/2611.04527v2"}]
 ---
 

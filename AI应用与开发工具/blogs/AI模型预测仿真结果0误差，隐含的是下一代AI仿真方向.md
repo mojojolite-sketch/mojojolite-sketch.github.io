@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.669
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "other"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidekick_fusion", "system": "PhysicsX Composer 2.5 Fast + Opus 5", "entity": "PhysicsX", "mechanism": "Composer 2.5 Fast 执行多轮代码实验与交接文档维护，按需调用 Opus 5 / Sonnet 5 高推理模式担任计算力学顾问提出本构假设", "metric_or_tradeoff": "在 PLAID Tensile2D 将 Python 代理仿真压至中位 0.437s 并达 10^-8 精度，但依赖人工先启动逆向指令且仅验证 2D 准静态工况", "source_url": "https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark"}]
 ---
 

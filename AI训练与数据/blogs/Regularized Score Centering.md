@@ -14,6 +14,9 @@ status: "processed_with_gaps"
 primary_topic: "数据基建与交互RL环境"
 secondary_topics: ["架构、表征与缩放定律"]
 topic_confidence: 0.4003
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_async_rl", "system": "Regularized Score Centering (RSC)", "entity": "UIUC", "mechanism": "在 Score Centering（扣除行为策略条件得分均值）基础上引入以行为策略为参考的 token 级逆向 KL 惩罚及蒙特卡洛辅助抽样（MC32–MC128），抑制多步 Agent 分支与高陈旧度 MoE/SWE 异步训练下的策略漂移。", "metric_or_tradeoff": "6 项交互式 Agent 任务全胜（AppWorld +14.3%、BabyAI 达 IS-PPOClip 的 9.9 倍），高学习率 SWE（2e-6）达 54.47% vs SC+TIS 36.04%；代价是每步需额外抽取辅助 token 计算中心与 KL。", "source_url": "https://arxiv.org/abs/2611.21791v1"}]
 ---
 

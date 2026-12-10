@@ -13,6 +13,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "沙盒、推理与状态基建"
 topic_confidence: 0.9267
+doc_kind: "paper"
+research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_low_latency", "system": "Edge-Computing-JEV 边缘服务准入编排管线", "entity": "University of Technology Sydney", "mechanism": "在共享契约校验与规范化缓存后，以 Jev 并行评估 4–6 字段有界意图契约及随请求下发的动态服务目录，缩短准入等待以保留执行死线余量", "metric_or_tradeoff": "33 条件下中位延迟降 22.7%–64.5%、4 字段费用降 59.7%–80.9%、16 req/s 保持 0.907–0.953 完成率；但 8 字段 EM 跌至 0.527–0.577 且重复缓存会抹平差异", "source_url": "https://arxiv.org/abs/2609.22753"}]
 ---
 
