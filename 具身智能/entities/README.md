@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 243 | 148 | 111 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 177 | 296 | 134 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 177 | 297 | 135 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 15 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 89 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -79,6 +79,7 @@
 | Nature Will (自然意志) | [Official Website](https://www.naturewill.com/) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | Nature Will (自然意志) | [YouTube](https://www.youtube.com/channel/UC862ODFOVARM3ezMXHFDDfw) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | Nature Will (自然意志) | [X](https://x.com/naturewill) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
+| NVIDIA | [GitHub (robota-ai)](https://github.com/robota-ai) | [查看档案](companies/NVIDIA.md) |
 | NVIDIA | [Official Research](https://www.nvidia.com/en-us/research/) | [查看档案](companies/NVIDIA.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [查看档案](companies/octo-models.md) |
 | openroboto-ai | [GitHub](https://github.com/openroboto-ai) | [查看档案](companies/openroboto-ai.md) |
@@ -483,7 +484,7 @@
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [Episode 2. The World Compiler: A Noitom Robot…](https://noitomrobotics.com/world-compiler/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
 | Nua AI, Inc. | [official\_blog](https://usenua.com/) | [Artificer by Nua: Frontier robotics task eval…](https://usenua.com/blog/artificer) | 1 | 1 | 3 | 此次补充提取了完整基准对比明细表共3,185字符 | [查看档案](companies/Nua%20AI%2C%20Inc..md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +13 | 17 | 14 | 41 | 母体公司规范主体 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 母… | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/)、[GitHub (robota-ai)](https://github.com/robota-ai) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +14 | 18 | 15 | 43 | 母体公司规范主体 托管 Cosmos-Policy-\*-Predict2-2B 权重及 ALOHA-Cosmos-Policy 数据集 母… | [查看档案](companies/NVIDIA.md) |
 | NVIDIA Official Blog | [Official Blog](https://blogs.nvidia.com/) | [Practice Makes Precise: At CoRL, NVIDIA and P…](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) | 1 | 1 | 2 | 同主体 NVIDIA 官网新闻发布入口。 | [查看档案](companies/NVIDIA%20Official%20Blog.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
@@ -717,6 +718,6 @@
 | 西湖大学 | [official\_website](https://www.westlake.edu.cn/) | [三年前布局，今年爆火丨西湖大学成立新中心](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) | 1 | 1 | 3 | 西湖世界模型研究中心主办高校官方发布源 | [查看档案](labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) |
 
 
-待补账号入口：36氪创投平台、Carnegie Mellon University (CMU)、DRONELIFE、Eidon AI (@eidon\_ai)、KAIST、NVIDIA & Skild AI、NVIDIA GEAR Lab、NVIDIA Research、NVIDIA Research · Stanford、Newton Physics、Shenyuan Gao, Linxi "Jim" Fan et al. (NVIDIA / UC Berkeley / Stanford / UT Austin)、UAV Coach、UC Berkeley BAIR & Google DeepMind、UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine)、UCSD、Unmanned Safety Institute (FlyUSI)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)、丰翼无人机 (SF Express)、柏川数据官方新闻稿（具身之家全文刊载）、界面新闻、财联社 / 科创板日报、速新闻（宿迁日报社官方媒体）。
+待补账号入口：36氪创投平台、Carnegie Mellon University (CMU)、DRONELIFE、Eidon AI (@eidon\_ai)、KAIST、NVIDIA、NVIDIA & Skild AI、NVIDIA GEAR Lab、NVIDIA Research、NVIDIA Research · Stanford、Newton Physics、Shenyuan Gao, Linxi "Jim" Fan et al. (NVIDIA / UC Berkeley / Stanford / UT Austin)、UAV Coach、UC Berkeley BAIR & Google DeepMind、UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine)、UCSD、Unmanned Safety Institute (FlyUSI)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)、丰翼无人机 (SF Express)、柏川数据官方新闻稿（具身之家全文刊载）、界面新闻、财联社 / 科创板日报、速新闻（宿迁日报社官方媒体）。
 
 arXiv作者索引仅用于按署名检索论文，不能证明同名作者的账号身份。
