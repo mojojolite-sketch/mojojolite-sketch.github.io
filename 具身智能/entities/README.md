@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 250 | 151 | 114 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 179 | 302 | 138 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 182 | 303 | 139 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 17 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 89 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -17,6 +17,7 @@
 
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
+| @bfl\_ai | [X (Twitter)](https://x.com/bfl_ai) | [查看档案](companies/%40bfl_ai.md) |
 | a16z (@a16z) | [X](https://x.com/a16z) | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | AfterQuery-Research | [GitHub](https://github.com/AfterQuery-Research) | [查看档案](companies/AfterQuery-Research.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [查看档案](labs/Amazon%20FAR.md) |
@@ -24,6 +25,7 @@
 | Association for Advancing Automation (A3) | [website](https://www.automate.org/) | [查看档案](labs/Association%20for%20Advancing%20Automation%20%28A3%29.md) |
 | Bernhard Kerbl | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) | [查看档案](people/Bernhard%20Kerbl.md) |
 | Bingxin Xu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Bingxin) | [查看档案](people/Bingxin%20Xu.md) |
+| Black Forest Labs | [Official Website](https://bfl.ai/) | [查看档案](companies/Black%20Forest%20Labs.md) |
 | Chancharik Mitra | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mitra%2C+Chancharik) | [查看档案](people/Chancharik%20Mitra.md) |
 | Chaoyang Wang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Chaoyang) | [查看档案](people/Chaoyang%20Wang.md) |
 | Charles Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Charles) | [查看档案](people/Charles%20Xu.md) |
@@ -422,6 +424,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| @bfl\_ai | [X (Twitter)](https://x.com/bfl_ai) | [Black Forest Labs acquires @mimicrobotics to …](https://x.com/bfl_ai/status/2130936846410518746) | 1 | 1 | 5 | — | [查看档案](companies/%40bfl_ai.md) |
 | a16z (@a16z) | [X](https://x.com/a16z) | [Investing in Embo](https://a16z.com/announcement/investing-in-embo/) | 1 | 1 | 4 | Andreessen Horowitz 官方社交媒体分发账号。 | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | ABB | [official\_website](https://global.abb/) | [ABB Review Robotics Special Report](https://library.e.abb.com/public/ef27d6c7e1c59be1c1256fc500385aed/ABB%20SP%201-05_72dpi.pdf) | 1 | 1 | 3 | 确认1998年IRB 340 FlexPicker首发参数，勘误IRB 360误称 | [查看档案](companies/ABB.md) |
 | AfterQuery-Research | [GitHub](https://github.com/AfterQuery-Research) | [GitHub - AfterQuery-Research/umi-live](https://github.com/AfterQuery-Research/umi-live) | 1 | 1 | 2 | 包含数据采集脚本与LeRobot训练管线代码 | [查看档案](companies/AfterQuery-Research.md) |
@@ -433,6 +436,7 @@
 | Anthropic | [website](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) | 1 | 1 | 8 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
+| Black Forest Labs | [Official Website](https://bfl.ai/) | [Black Forest Labs acquires @mimicrobotics to …](https://x.com/bfl_ai/status/2130936846410518746) | 1 | 1 | 5 | — | [查看档案](companies/Black%20Forest%20Labs.md) |
 | By Crux | [Official Website](https://bycrux.com/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | Montaj 独立官网为 https://montaj.ag/ | [查看档案](companies/By%20Crux.md) |
 | Cadence Design Systems | [Official Website](https://www.cadence.com/) | [Data Movement Enabling Physical AI](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) | 1 | 1 | 2 | 全球 EDA 与半导体接口 IP（MIPI/PCIe/CXL/UCIe/TSN/1.6T Ethernet/UALink 200G）核心供应… | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Core Matter | [Official Site](https://corematter.com/)、[Report Microsite](https://stateofphysical.ai/)、[Substack](https://read.corematter.com/) | [State of Physical AI 2026 \| Core Matter](https://stateofphysical.ai/) +2 | 1 | 3 | 3 | State of Physical AI 2026 报告出品主体 承载 56 页幻灯片浏览器与行业分节索引的官方报告门户 发布 Michel… | [查看档案](companies/Core%20Matter.md) |
@@ -485,6 +489,7 @@
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [机构官网](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | 前沿模型数据实验室与 agent 评测公司；服务 AI labs，提供专家数据与 RL 环境。 | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
+| mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |
 | Modal | [Official Site](https://modal.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |

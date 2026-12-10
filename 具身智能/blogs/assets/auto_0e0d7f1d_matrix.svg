@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 459" width="960" height="459" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="459" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">FLUX-mimic vs FLUX 3 Action vs FLUX-mimic-x</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">实证表现、基准对齐与工程约束</text>
+  <rect x="34.0" y="96" width="285.3" height="301" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">FLUX-mimic</text>
+  <text x="50.0" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">发布时间</text>
+  <text x="50.0" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">2026-07 / 2026-11 论文</text>
+  <line x1="50.0" y1="185" x2="303.3" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">参数量与开放状态</text>
+  <text x="50.0" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">闭源合作模型（基于 FLUX 3）</text>
+  <line x1="50.0" y1="237" x2="303.3" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">核心架构与功能定位</text>
+  <text x="50.0" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">面向工业灵巧操作的视频-动作模型</text>
+  <line x1="50.0" y1="289" x2="303.3" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">公开关键实证指标</text>
+  <text x="50.0" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">宝马 31 任务 295.8 小时数据集；柔性件分拣 2</text>
+  <text x="50.0" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">小时微调 77.5%、8 小时达 95%；新闻稿称工业</text>
+  <text x="50.0" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">任务最高超 99% 成功率</text>
+  <rect x="337.3" y="96" width="285.3" height="301" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">FLUX 3 Action</text>
+  <text x="353.3" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">发布时间</text>
+  <text x="353.3" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">2026-09</text>
+  <line x1="353.3" y1="185" x2="606.7" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">参数量与开放状态</text>
+  <text x="353.3" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">7B 参数，FLUX Kommunity License 开源权重</text>
+  <line x1="353.3" y1="237" x2="606.7" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">核心架构与功能定位</text>
+  <text x="353.3" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">联合去噪未来约 2 秒动作与预测帧的开源世界动</text>
+  <text x="353.3" y="283.0" fill="#2E322F" font-size="11.8" font-weight="400">作模型（14 种本体训练）</text>
+  <line x1="353.3" y1="305" x2="606.7" y2="305" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="319.0" fill="#5A554C" font-size="11.2" font-weight="400">公开关键实证指标</text>
+  <text x="353.3" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">RoboLab-120 成功率 42.92%；PAW-GEN-10 真</text>
+  <text x="353.3" y="351.0" fill="#2E322F" font-size="11.8" font-weight="400">机 2700 次评测成功率 30%（领先同期 Rho 的</text>
+  <text x="353.3" y="367.0" fill="#2E322F" font-size="11.8" font-weight="400">24% 与 MolmoAct 2 的 21%）</text>
+  <rect x="640.7" y="96" width="285.3" height="301" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">FLUX-mimic-x</text>
+  <text x="656.7" y="147.0" fill="#5A554C" font-size="11.2" font-weight="400">发布时间</text>
+  <text x="656.7" y="163.0" fill="#2E322F" font-size="11.8" font-weight="400">2026-11 预览</text>
+  <line x1="656.7" y1="185" x2="910.0" y2="185" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="199.0" fill="#5A554C" font-size="11.2" font-weight="400">参数量与开放状态</text>
+  <text x="656.7" y="215.0" fill="#2E322F" font-size="11.8" font-weight="400">7B 参数，暂未公开权重与论文</text>
+  <line x1="656.7" y1="237" x2="910.0" y2="237" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="251.0" fill="#5A554C" font-size="11.2" font-weight="400">核心架构与功能定位</text>
+  <text x="656.7" y="267.0" fill="#2E322F" font-size="11.8" font-weight="400">基于 FLUX 3 的跨本体通用实时视频-动作模型</text>
+  <line x1="656.7" y1="289" x2="910.0" y2="289" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="303.0" fill="#5A554C" font-size="11.2" font-weight="400">公开关键实证指标</text>
+  <text x="656.7" y="319.0" fill="#2E322F" font-size="11.8" font-weight="400">NVIDIA RoboLab 实时模型榜单第 1（自报 51.4%</text>
+  <text x="656.7" y="335.0" fill="#2E322F" font-size="11.8" font-weight="400">得分），无需重训即可泛化至夹爪与灵巧手</text>
+  <text x="34.0" y="423.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 @bfl_ai (Black Forest Labs)：Black Forest Labs has acquired @mimicrob…</text>
+</svg>
