@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | @JeanRemiKing (Jean-Rémi King)：We're very happy to… | Meta FAIR | 3 | 有来源缺口 | [查看导读](%40JeanRemiKing%20%28Jean-R%C3%A9mi%20King%29%EF%BC%9AWe%27re%20very%20happy%20to%20release%20Universal%20Brain%20Model%20%F0%9F%A7%A0.md) |
 | 2026-12-05 | PhySpark: Physics-Aligned Post-Training for Video … | NVIDIA · UT Austin · JHU · Harvard (arXiv:2612.08573) | 1 | 有来源缺口 | [查看导读](PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md) |
 | 2026-12-03 | 对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”生意 | Muchen AI (沐晨科技官网 & Muchen Data) | 3 | 有来源缺口 | [查看导读](%E5%AF%B9%E6%A0%87200%E4%BA%BF%E7%BE%8E%E5%85%83%E7%8B%AC%E8%A7%92%E5%85%BDMercor%EF%BC%8C%E9%AB%98%E9%98%B6%E6%95%B0%E6%8D%AE%E8%A2%AB%E4%B8%AD%E5%9B%BD%E7%8E%A9%E5%AE%B6%E5%81%9A%E6%88%90%E4%BA%86%E2%80%9C10%E5%80%8D%E5%A2%9E%E9%95%BF%E2%80%9D%E7%94%9F%E6%84%8F.md) |
 | 2026-12-03 | Open AI早期支持者投了一个新项目，领投方称：这将是未来全球估值最高的公司 | Discovery Loop · Radical Ventures · SEC Form D | 7 | 有来源缺口 | [查看导读](Open%20AI%E6%97%A9%E6%9C%9F%E6%94%AF%E6%8C%81%E8%80%85%E6%8A%95%E4%BA%86%E4%B8%80%E4%B8%AA%E6%96%B0%E9%A1%B9%E7%9B%AE%EF%BC%8C%E9%A2%86%E6%8A%95%E6%96%B9%E7%A7%B0%EF%BC%9A%E8%BF%99%E5%B0%86%E6%98%AF%E6%9C%AA%E6%9D%A5%E5%85%A8%E7%90%83%E4%BC%B0%E5%80%BC%E6%9C%80%E9%AB%98%E7%9A%84%E5%85%AC%E5%8F%B8.md) |
@@ -13,6 +14,7 @@
 | 2026-12-01 | Introducing Cooperation Bench: Measuring How Well … | Scale AI Labs | 3 | 有来源缺口 | [查看导读](Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md) |
 | 2026-11-27 | Inside the AI Training Data Market — Gabe Greenber… | Latent Space · G2i | 4 | 有来源缺口 | [查看导读](Inside%20the%20AI%20Training%20Data%20Market%20%E2%80%94%20Gabe%20Greenberg%2C%20G2i.md) |
 | 2026-11-26 | Did You Get the Reasoning You Paid For? Reference-… | BUPT · arXiv:2611.35912v1 | 1 | 有来源缺口 | [查看导读](Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md) |
+| 2026-11-26 | @viviencheng\_\_ (Vivien Cheng)：🗝️ Introducing Plato… | Hazy Research | 1 | 有来源缺口 | [查看导读](%40viviencheng__%20%28Vivien%20Cheng%29%EF%BC%9A%F0%9F%97%9D%EF%B8%8F%20Introducing%20Plato%27s%20Key.%20A%20single%20rotation%20lets%20independently%20tra.md) |
 | 2026-11-24 | Responding to objections to recursive self-improve… | Dwarkesh Podcast (Dwarkesh Patel · Max Farrens) | 1 | 有来源缺口 | [查看导读](Responding%20to%20objections%20to%20recursive%20self-improvement.md) |
 | 2026-11-23 | OWE-Bench: A long-horizon benchmark for measuring … | Mercor (OWE-Bench · arXiv:2611.30017v1) | 2 | 已整理 | [查看导读](OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md) |
 | 2026-11-20 | 深度｜硅谷新一代数据公司，如何服务最顶尖的 AI 实验室？ | Latent Space × Handshake AI (Garrett Lord & Team) | 5 | 有来源缺口 | [查看导读](%E6%B7%B1%E5%BA%A6%EF%BD%9C%E7%A1%85%E8%B0%B7%E6%96%B0%E4%B8%80%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E6%9C%80%E9%A1%B6%E5%B0%96%E7%9A%84%20AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4%EF%BC%9F.md) |
