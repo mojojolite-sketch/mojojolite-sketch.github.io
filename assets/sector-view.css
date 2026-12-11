@@ -788,6 +788,18 @@ svg {
   color: var(--muted);
   margin-top: 3px;
 }
+#entity-net-drawer .drawer-head {
+  align-items: flex-start;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+}
+#entity-net-drawer .drawer-head .drawer-sub {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.45;
+}
 /* Sector Right-Rail Updates Feed (aligned with portal right rail) */
 .landscape-drawer-pane .rail-head {
   flex: 0 0 auto;
@@ -1956,4 +1968,46 @@ svg {
 .onto-more-btn:hover {
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+/* Editorial Reader Polish: Optimal Measure, Semantic Callouts, Sequential Nav */
+#rd-content.md-render > p,
+#rd-content.md-render > ul,
+#rd-content.md-render > ol,
+#rd-content.md-render > blockquote {
+  max-width: 68ch;
+}
+.reader-seq-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 10px;
+  margin-right: 2px;
+  border-right: 1px solid var(--rule);
+}
+.reader-seq-pos {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11.5px;
+  color: var(--faint);
+}
+.reader-seq-nav .reader-action-pill:disabled {
+  opacity: 0.36;
+  cursor: default;
+}
+.rd-callout-verdict {
+  background: var(--paper-alt);
+  border-left: 2.5px solid var(--accent);
+  padding: 8px 12px 8px 14px;
+  margin: 8px 0;
+  list-style: none;
+  border-radius: 0 2px 2px 0;
+}
+.rd-callout-boundary {
+  background: rgba(156, 74, 57, 0.055);
+  border-left: 2.5px solid #9c4a39;
+  padding: 8px 12px 8px 14px;
+  margin: 8px 0;
+  list-style: none;
+  border-radius: 0 2px 2px 0;
 }

@@ -21,14 +21,23 @@
   const kgSvgEl = document.getElementById('wb-kg-svg');
   const kgLegendEl = document.getElementById('wb-kg-legend');
   const kgDrawerEl = document.getElementById('wb-kg-drawer');
+  const leftTabsEl = document.getElementById('wb-left-tabs');
+  const calSvgEl = document.getElementById('wb-cal-svg');
+  const calGridWrapEl = document.getElementById('wb-cal-grid-wrap');
+  const calTooltipEl = document.getElementById('wb-cal-tooltip');
+  const calDetailEl = document.getElementById('wb-cal-detail');
+  const calRangeTabsEl = document.getElementById('wb-cal-range-tabs');
 
   const stationById = new Map((DATA.stations || []).map(s => [s.id, s]));
   const edgeById = new Map((DATA.edges || []).map(e => [e.id, e]));
   const routeById = new Map((DATA.routes || []).map(r => [r.id, r]));
   const hasArticleSamples = Array.isArray(DATA.article_cooking) && DATA.article_cooking.length > 0;
+  const calMeta = DATA.activity_calendar || {};
+  const calDays = calMeta.days || {};
 
   const state = {
     mode: hasArticleSamples ? 'article' : 'route',
+    leftTab: hasArticleSamples ? 'cooking' : 'drawer',
     articleIndex: 0,
     routeId: (DATA.routes && DATA.routes[0] && DATA.routes[0].id) || 'tg_capture',
     runIndex: 0,
@@ -41,7 +50,41 @@
     inspectStageIdx: null,
     ontoTab: 'tension',
     kgFocus: null,
+    calRange: '26w',
+    calDate: calMeta.default_date || calMeta.end_date || null,
   };
+
+  function setLeftTab(nextTab) {
+    const canCooking = state.mode === 'article' && hasArticleSamples;
+    const resolved = (nextTab === 'cooking' && canCooking) ? 'cooking' : 'drawer';
+    state.leftTab = resolved;
+    const tabCooking = document.getElementById('wb-ltab-cooking');
+    const tabDrawer = document.getElementById('wb-ltab-drawer');
+    if (tabCooking) {
+      tabCooking.disabled = !canCooking;
+      tabCooking.classList.toggle('is-active', resolved === 'cooking');
+      tabCooking.setAttribute('aria-selected', resolved === 'cooking' ? 'true' : 'false');
+    }
+    if (tabDrawer) {
+      tabDrawer.classList.toggle('is-active', resolved === 'drawer');
+      tabDrawer.setAttribute('aria-selected', resolved === 'drawer' ? 'true' : 'false');
+    }
+    if (articleCookingEl) {
+      articleCookingEl.style.display = (resolved === 'cooking' && canCooking) ? 'block' : 'none';
+    }
+    if (drawerEl) {
+      drawerEl.style.display = resolved === 'drawer' ? 'flex' : 'none';
+    }
+    if (resolved === 'cooking' && canCooking) {
+      renderArticleCookingSection();
+      requestAnimationFrame(() => {
+        layoutCookingBridge();
+        syncCookingFrameVisuals();
+      });
+    } else {
+      renderDrawer();
+    }
+  }
 
   const escHtml = RWCommon.escHtml;
 
@@ -367,7 +410,7 @@
     state.selectedStationId = null;
     state.selectedCookingItem = null;
     state.inspectStageIdx = state.stepIdx;
-    renderDrawer();
+    setLeftTab('drawer');
     refreshSceneVisuals();
   }
 
@@ -389,8 +432,10 @@
       state.playing = false;
       playBtn.textContent = '播放';
       state.selectedCookingItem = null;
+      setLeftTab('drawer');
+    } else {
+      renderDrawer();
     }
-    renderDrawer();
     refreshSceneVisuals();
   }
 
@@ -470,9 +515,7 @@
     ).join('');
 
     const headTabs = inArticleMode
-      ? (state.selectedStationId
-          ? `<button type="button" class="btn-secondary" id="wb-drawer-back">← 跟随运行</button>`
-          : (stageLabel ? `<span class="wb-ac-bbadge">${escHtml(stageLabel)}</span>` : ''))
+      ? `<button type="button" class="btn-secondary" id="wb-drawer-back-cooking">← 返回单篇增量</button>`
       : `<button type="button" class="btn-secondary" id="wb-drawer-back">← 总览</button>`;
 
     drawerEl.innerHTML = `
@@ -733,14 +776,18 @@
     commitSvg.setAttribute('viewBox', `0 0 ${cw} ${ch}`);
     const sx = cw * 0.5;
     let ox = cw * 0.25;
-    if (ontoCard) {
-      const or = ontoCard.getBoundingClientRect();
-      if (or.width > 0) ox = (or.left + or.width * 0.5) - cRect.left;
-    }
     let lx = cw * 0.75;
-    if (latCard) {
+    if (ontoCard && latCard) {
+      const or = ontoCard.getBoundingClientRect();
       const lr = latCard.getBoundingClientRect();
-      if (lr.width > 0) lx = (lr.left + lr.width * 0.5) - cRect.left;
+      const stackedSingleCol = Math.abs((or.left + or.width * 0.5) - (lr.left + lr.width * 0.5)) < 40;
+      if (stackedSingleCol) {
+        ox = cw * 0.27;
+        lx = cw * 0.73;
+      } else {
+        if (or.width > 0) ox = (or.left + or.width * 0.5) - cRect.left;
+        if (lr.width > 0) lx = (lr.left + lr.width * 0.5) - cRect.left;
+      }
     }
     const ontoP = commitSvg.querySelector('[data-commit-pipe="ontology"]');
     const latP = commitSvg.querySelector('[data-commit-pipe="latent"]');
@@ -793,7 +840,7 @@
       articleCookingEl.style.display = 'none';
       return;
     }
-    articleCookingEl.style.display = 'block';
+    articleCookingEl.style.display = state.leftTab === 'cooking' ? 'block' : 'none';
     const stages = art.stages || [];
     const curIdx = stages.length ? (state.stepIdx % stages.length) : 0;
 
@@ -863,8 +910,8 @@
           <circle class="wb-commit-dot is-latent" data-commit-for="latent" cx="600" cy="26" r="4"></circle>
           <circle class="wb-commit-dot is-latent" data-commit-for="latent" cx="600" cy="26" r="3.2" opacity="0.75"></circle>
         </svg>
-        <span class="wb-commit-pill${ontoPillAct}" id="wb-commit-pill-onto">COMMIT → ONTOLOGY MAP</span>
-        <span class="wb-commit-pill is-latent${latPillAct}" id="wb-commit-pill-lat">ENRICH → LATENT SPACE</span>
+        <span class="wb-commit-pill${ontoPillAct}" id="wb-commit-pill-onto">ONTOLOGY MAP</span>
+        <span class="wb-commit-pill is-latent${latPillAct}" id="wb-commit-pill-lat">LATENT SPACE</span>
       </div>
       <div class="wb-db-delta-grid">
         <section class="wb-delta-card${entLit ? ' is-visible' : ''}${(curIdx >= 2 && curIdx <= 4) ? ' is-active' : ''}" id="wb-delta-ontology" aria-label="Ontology Map 增量">
@@ -922,10 +969,17 @@
 
   function bindDrawerActions() {
     document.getElementById('wb-drawer-back')?.addEventListener('click', () => selectStation(null));
+    document.getElementById('wb-drawer-back-cooking')?.addEventListener('click', () => {
+      state.selectedStationId = null;
+      state.inspectStageIdx = null;
+      state.selectedCookingItem = null;
+      setLeftTab('cooking');
+      refreshSceneVisuals();
+    });
     document.getElementById('wb-clear-inspect')?.addEventListener('click', () => {
       state.inspectStageIdx = null;
       state.selectedCookingItem = null;
-      renderDrawer();
+      setLeftTab('cooking');
       refreshSceneVisuals();
     });
     document.getElementById('wb-clear-ac-item')?.addEventListener('click', () => {
@@ -1714,9 +1768,213 @@
     runSelectEl.style.display = state.mode === 'replay' ? 'inline-block' : 'none';
     if (state.mode === 'replay') runSelectEl.value = String(state.runIndex);
     if (stageBarEl) stageBarEl.style.display = state.mode === 'article' ? 'flex' : 'none';
-    if (articleCookingEl) articleCookingEl.style.display = state.mode === 'article' ? 'block' : 'none';
-    renderDrawer();
+    setLeftTab(state.mode === 'article' ? 'cooking' : 'drawer');
     refreshSceneVisuals();
+  }
+
+  leftTabsEl?.querySelectorAll('[data-left-tab]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      setLeftTab(btn.getAttribute('data-left-tab') || 'drawer');
+    });
+  });
+
+  function isoDateOffset(isoStr, daysDelta) {
+    const parts = String(isoStr || '').split('-').map(Number);
+    if (parts.length !== 3) return isoStr;
+    const d = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2] + daysDelta));
+    return d.toISOString().slice(0, 10);
+  }
+
+  function isoWeekdayMon0(isoStr) {
+    const parts = String(isoStr || '').split('-').map(Number);
+    if (parts.length !== 3) return 0;
+    const d = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+    return (d.getUTCDay() + 6) % 7; // Mon=0 .. Sun=6
+  }
+
+  function renderCalendarDetail(dateStr) {
+    if (!calDetailEl) return;
+    const info = dateStr ? calDays[dateStr] : null;
+    if (!info) {
+      calDetailEl.innerHTML = `
+        <div class="wb-cal-det-head">
+          <div class="wb-cal-det-date">${escHtml(dateStr || '暂无选中日期')}</div>
+          <div class="wb-cal-det-meta"><span>当日无新增归档记录</span></div>
+        </div>
+        <p class="wb-cal-det-sum">选择左侧任意深松绿方格，回溯该日的概念主题、方法演进与精选导读。</p>`;
+      return;
+    }
+    const c = info.counts || {};
+    const countPills = [
+      c.digests ? `日报信号 ${c.digests}` : '',
+      c.materials ? `原件 +${c.materials}` : '',
+      c.entities ? `实体 +${c.entities}` : '',
+      c.relationships ? `关系 +${c.relationships}` : '',
+      c.questions ? `追问 +${c.questions}` : '',
+      c.reviews ? `复核 ${c.reviews}` : '',
+    ].filter(Boolean).map(t => `<span class="wb-cal-det-pill">${escHtml(t)}</span>`).join('');
+
+    const milestonesHtml = (info.milestones || []).length
+      ? `<div class="wb-cal-det-sub">概念与方法演化</div><ul class="wb-cal-det-list">${
+          info.milestones.map(ms => `<li class="wb-cal-det-item">${escHtml(ms)}</li>`).join('')
+        }</ul>`
+      : '';
+
+    const highlightsHtml = (info.highlights || []).length
+      ? `<div class="wb-cal-det-sub">当日研究脉络 (${info.highlights.length})</div><ul class="wb-cal-det-list">${
+          info.highlights.map(hl => {
+            const ttlHtml = hl.href
+              ? `<a href="${escHtml(hl.href)}">${escHtml(hl.title)} ↗</a>`
+              : escHtml(hl.title);
+            return `<li class="wb-cal-det-item">
+              <div><span class="wb-cal-det-sec">[${escHtml(hl.sector || '研究')}]</span>${ttlHtml}</div>
+              ${hl.takeaway ? `<div class="wb-cal-det-take">${escHtml(hl.takeaway)}</div>` : ''}
+            </li>`;
+          }).join('')
+        }</ul>`
+      : '';
+
+    calDetailEl.innerHTML = `
+      <div class="wb-cal-det-head">
+        <div class="wb-cal-det-date">${escHtml(info.date)}${info.weekday ? ` · ${escHtml(info.weekday)}` : ''}</div>
+        <div class="wb-cal-det-meta">
+          ${(info.sectors || []).slice(0, 3).map(s => `<span>${escHtml(s)}</span>`).join('')}
+          ${info.daily_href ? `<a href="${escHtml(info.daily_href)}">完整日报 ↗</a>` : ''}
+        </div>
+      </div>
+      <div class="wb-cal-det-sum">${escHtml(info.summary || '研究记录增量')}</div>
+      ${countPills ? `<div class="wb-cal-det-counts">${countPills}</div>` : ''}
+      ${milestonesHtml}
+      ${highlightsHtml}`;
+  }
+
+  function renderActivityCalendar() {
+    if (!calSvgEl) return;
+    const endDate = calMeta.end_date || state.calDate;
+    const earliestDate = calMeta.start_date || endDate;
+    if (!endDate) return;
+
+    const endSunOffset = 6 - isoWeekdayMon0(endDate);
+    const gridEnd = isoDateOffset(endDate, endSunOffset);
+    let gridStart = state.calRange === '26w' ? isoDateOffset(gridEnd, -(26 * 7 - 1)) : earliestDate;
+    if (gridStart > earliestDate && state.calRange === 'all') {
+      gridStart = earliestDate;
+    }
+    gridStart = isoDateOffset(gridStart, -isoWeekdayMon0(gridStart));
+
+    const cells = [];
+    for (let d = gridStart; d <= gridEnd; d = isoDateOffset(d, 1)) {
+      cells.push(d);
+    }
+    const weekCount = Math.max(1, Math.ceil(cells.length / 7));
+    const cellSz = 12;
+    const gap = 3.5;
+    const step = cellSz + gap;
+    const padL = 24;
+    const padT = 18;
+    const w = padL + weekCount * step + 4;
+    const h = padT + 7 * step + 2;
+
+    const NS = 'http://www.w3.org/2000/svg';
+    calSvgEl.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    calSvgEl.setAttribute('tabindex', '0');
+    calSvgEl.innerHTML = '';
+
+    [0, 2, 4].forEach(wd => {
+      const lbl = ['一', '', '三', '', '五', '', ''][wd];
+      const ty = padT + wd * step + cellSz - 2;
+      calSvgEl.appendChild(makeSvgEl(NS, 'text', {
+        x: 0, y: ty, 'font-size': 10, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
+      }, lbl));
+    });
+
+    let lastMonth = '';
+    for (let wk = 0; wk < weekCount; wk += 1) {
+      const dWeek = cells[wk * 7];
+      if (!dWeek) continue;
+      const mon = dWeek.slice(0, 7);
+      if (mon !== lastMonth) {
+        lastMonth = mon;
+        const monNum = Number(dWeek.slice(5, 7));
+        calSvgEl.appendChild(makeSvgEl(NS, 'text', {
+          x: padL + wk * step, y: 11, 'font-size': 10, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
+        }, `${monNum}月`));
+      }
+    }
+
+    const levelColor = lvl => `var(--cal-${Math.max(0, Math.min(4, Number(lvl || 0)))})`;
+    cells.forEach((dstr, idx) => {
+      if (dstr > endDate) return;
+      const wk = Math.floor(idx / 7);
+      const wd = idx % 7;
+      const info = calDays[dstr];
+      const lvl = info ? (info.level || 1) : 0;
+      const rect = makeSvgEl(NS, 'rect', {
+        class: `wb-cal-cell${state.calDate === dstr ? ' is-selected' : ''}`,
+        x: (padL + wk * step).toFixed(1),
+        y: (padT + wd * step).toFixed(1),
+        width: cellSz,
+        height: cellSz,
+        rx: 2,
+        fill: levelColor(lvl),
+        'data-cal-date': dstr,
+      });
+      rect.addEventListener('mouseenter', ev => {
+        if (!calTooltipEl || !calGridWrapEl) return;
+        const wrapRect = calGridWrapEl.getBoundingClientRect();
+        const rRect = rect.getBoundingClientRect();
+        const tipText = info
+          ? `${dstr}${info.weekday ? ' · ' + info.weekday : ''}\n${info.summary}`
+          : `${dstr} · 无新增归档`;
+        calTooltipEl.textContent = tipText;
+        calTooltipEl.style.whiteSpace = 'pre-line';
+        calTooltipEl.style.display = 'block';
+        const leftPx = Math.max(4, Math.min(wrapRect.width - 260, rRect.left - wrapRect.left - 20));
+        const topPx = Math.max(4, rRect.top - wrapRect.top - 48);
+        calTooltipEl.style.left = `${leftPx.toFixed(0)}px`;
+        calTooltipEl.style.top = `${topPx.toFixed(0)}px`;
+      });
+      rect.addEventListener('mouseleave', () => {
+        if (calTooltipEl) calTooltipEl.style.display = 'none';
+      });
+      rect.addEventListener('click', () => {
+        state.calDate = dstr;
+        calSvgEl.querySelectorAll('.wb-cal-cell').forEach(c => {
+          c.classList.toggle('is-selected', c.getAttribute('data-cal-date') === dstr);
+        });
+        renderCalendarDetail(dstr);
+      });
+      calSvgEl.appendChild(rect);
+    });
+    renderCalendarDetail(state.calDate);
+  }
+
+  function initActivityCalendar() {
+    if (!calSvgEl) return;
+    calRangeTabsEl?.querySelectorAll('[data-cal-range]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.calRange = btn.getAttribute('data-cal-range') || '26w';
+        calRangeTabsEl.querySelectorAll('[data-cal-range]').forEach(b => {
+          b.classList.toggle('is-active', b === btn);
+        });
+        renderActivityCalendar();
+      });
+    });
+    calSvgEl.addEventListener('keydown', ev => {
+      if (!state.calDate) return;
+      const stepMap = { ArrowLeft: -7, ArrowRight: 7, ArrowUp: -1, ArrowDown: 1 };
+      const delta = stepMap[ev.key];
+      if (!delta) return;
+      ev.preventDefault();
+      const cand = isoDateOffset(state.calDate, delta);
+      const minD = calMeta.start_date || cand;
+      const maxD = calMeta.end_date || cand;
+      if (cand >= minD && cand <= maxD) {
+        state.calDate = cand;
+        renderActivityCalendar();
+      }
+    });
+    renderActivityCalendar();
   }
 
   document.getElementById('mode-article-btn')?.addEventListener('click', () => setMode('article'));
@@ -1797,6 +2055,7 @@
 
   buildBlueprintSvg();
   populateRouteAndRunControls();
+  initActivityCalendar();
   renderKnowledgeView();
   setMode(state.mode);
   window.addEventListener('resize', () => {

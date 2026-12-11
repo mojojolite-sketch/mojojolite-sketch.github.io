@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | Notion 创始人：AI 时代最大的缺口，已经不在模型本身了 | Notion | 8 | 有来源缺口 | [查看导读](Notion%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9AAI%20%E6%97%B6%E4%BB%A3%E6%9C%80%E5%A4%A7%E7%9A%84%E7%BC%BA%E5%8F%A3%EF%BC%8C%E5%B7%B2%E7%BB%8F%E4%B8%8D%E5%9C%A8%E6%A8%A1%E5%9E%8B%E6%9C%AC%E8%BA%AB%E4%BA%86.md) |
 | 2026-12-10 | 硬件研发从Waterfall、Iterative走向Agentic（下）：技术层面如何实现Agent… | Flow Engineering 官方文档与产品架构（flowengineering.com） | 9 | 有来源缺口 | [查看导读](%E7%A1%AC%E4%BB%B6%E7%A0%94%E5%8F%91%E4%BB%8EWaterfall%E3%80%81Iterative%E8%B5%B0%E5%90%91Agentic%EF%BC%88%E4%B8%8B%EF%BC%89%EF%BC%9A%E6%8A%80%E6%9C%AF%E5%B1%82%E9%9D%A2%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0Agentic%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B.md) |
 | 2026-12-10 | Uncovering Hidden Giants in the Industrial Stack | Andreessen Horowitz (a16z) | 1 | 有来源缺口 | [查看导读](Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md) |
 | 2026-12-09 | 西门子最新发布：工业软件跑步进入Agent时代 | Siemens Digital Industries Software (Simcenter) | 3 | 有来源缺口 | [查看导读](%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md) |

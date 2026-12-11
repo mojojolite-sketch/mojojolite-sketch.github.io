@@ -1,3 +1,10 @@
+:root {
+  --cal-0: #ebeae2;
+  --cal-1: #cde3d5;
+  --cal-2: #86c5a0;
+  --cal-3: #3e9366;
+  --cal-4: #1d5c3b;
+}
 a {
   color: var(--ink);
   text-decoration: none;
@@ -78,10 +85,12 @@ a:hover {
   color: var(--ink);
   font-family: var(--font-mono);
   font-size: 12px;
-  padding: 4px 8px;
+  line-height: 1.25;
+  height: 30px;
+  padding: 4px 22px 4px 8px;
   border-radius: 2px;
-  width: 100%;
-  max-width: 310px;
+  width: auto;
+  max-width: 280px;
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -90,6 +99,314 @@ a:hover {
 @media (max-width: 680px) {
   .wb-play-bar { width: 100%; }
   .wb-select { flex: 1 1 100%; max-width: 100%; }
+}
+/* Personal CV Masthead */
+.wb-cv-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.38fr);
+  gap: 18px 28px;
+  padding: 16px 0 18px;
+  border-bottom: 1px solid var(--rule-strong);
+  align-items: start;
+}
+.wb-cv-lead { min-width: 0; }
+.wb-cv-kicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+  margin-bottom: 4px;
+}
+.wb-cv-name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 14px;
+}
+.wb-cv-name {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+.wb-cv-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+}
+.wb-cv-link { color: var(--ink-blue); }
+.wb-cv-loc { color: var(--muted); }
+.wb-cv-role {
+  font-size: 13px;
+  color: var(--accent);
+  margin-top: 3px;
+}
+.wb-cv-bio {
+  margin: 8px 0 10px;
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: var(--ink-body);
+}
+.wb-cv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.wb-cv-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-body);
+  background: var(--paper-alt);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 2px 7px;
+}
+.wb-cv-ledger {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.wb-cv-ghead {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 4px;
+}
+.wb-cv-row {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 4px 12px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--rule);
+  align-items: baseline;
+}
+.wb-cv-row:last-child { border-bottom: 0; }
+.wb-cv-period {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  color: var(--muted);
+}
+.wb-cv-main { min-width: 0; }
+.wb-cv-org {
+  font-size: 13px;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.wb-cv-note {
+  font-size: 12px;
+  line-height: 1.48;
+  color: var(--muted);
+  margin-top: 1px;
+}
+/* GitHub-Style Green Contribution Heatmap & Daily Conceptual Retrospective */
+.wb-cal-section {
+  padding: 16px 0 18px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+.wb-cal-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 12px;
+}
+.wb-cal-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+.wb-cal-aside {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.wb-cal-range-tabs {
+  display: inline-flex;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--paper-alt);
+}
+.wb-cal-range-btn {
+  border: 0;
+  border-right: 1px solid var(--rule);
+  background: transparent;
+  color: var(--muted);
+  font-size: 11.5px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+.wb-cal-range-btn:last-child { border-right: 0; }
+.wb-cal-range-btn.is-active {
+  background: var(--accent);
+  color: var(--paper);
+}
+.wb-cal-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.35fr);
+  gap: 18px;
+  align-items: stretch;
+}
+.wb-cal-board {
+  min-width: 0;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  padding: 12px 14px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.wb-cal-grid-wrap {
+  position: relative;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+#wb-cal-svg {
+  display: block;
+  width: 100%;
+  min-width: 420px;
+  height: auto;
+  outline: none;
+}
+.wb-cal-cell {
+  cursor: pointer;
+  transition: opacity 120ms ease, stroke 120ms ease;
+}
+.wb-cal-cell:hover { opacity: 0.85; stroke: var(--ink); stroke-width: 1.2px; }
+.wb-cal-cell.is-selected { stroke: var(--ink); stroke-width: 1.7px; }
+.wb-cal-tooltip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 6;
+  display: none;
+  max-width: 280px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 11.5px;
+  line-height: 1.42;
+  padding: 5px 8px;
+  border-radius: 2px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+.wb-cal-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.wb-cal-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.wb-cal-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid rgba(26, 29, 27, 0.08);
+}
+.wb-cal-detail {
+  min-width: 0;
+  border: 1px solid var(--rule);
+  background: var(--paper-alt);
+  padding: 12px 14px;
+  max-height: 248px;
+  overflow-y: auto;
+}
+.wb-cal-det-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+}
+.wb-cal-det-date {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  color: var(--ink);
+}
+.wb-cal-det-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.wb-cal-det-sum {
+  margin: 7px 0 6px;
+  font-size: 13px;
+  line-height: 1.52;
+  color: var(--ink);
+}
+.wb-cal-det-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+.wb-cal-det-pill {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  color: var(--ink-body);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 1px 6px;
+  border-radius: 2px;
+}
+.wb-cal-det-sub {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  margin: 7px 0 4px;
+}
+.wb-cal-det-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wb-cal-det-item {
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--rule);
+  font-size: 12.2px;
+  line-height: 1.45;
+  color: var(--ink-body);
+}
+.wb-cal-det-item:last-child { border-bottom: 0; }
+.wb-cal-det-sec {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--accent);
+  margin-right: 5px;
+}
+.wb-cal-det-take {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 2px;
 }
 .wb-ticker {
   display: flex;
@@ -119,8 +436,8 @@ a:hover {
 }
 .wb-split {
   display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.95fr);
-  gap: 18px;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.54fr);
+  gap: 16px;
   align-items: stretch;
 }
 .wb-blueprint-box {
@@ -144,6 +461,48 @@ a:hover {
   border-left: 1px solid var(--rule);
   background: var(--paper);
 }
+.wb-left-pane {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  min-height: 410px;
+}
+.wb-left-tabs {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper-alt);
+}
+.wb-left-tab {
+  flex: 1 1 50%;
+  border: 0;
+  border-right: 1px solid var(--rule);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  padding: 7px 10px;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+.wb-left-tab:last-child { border-right: 0; }
+.wb-left-tab:hover:not(:disabled) { color: var(--accent); }
+.wb-left-tab.is-active {
+  background: var(--paper);
+  color: var(--accent);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.wb-left-tab:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.wb-left-body {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
 .wb-drawer-pane {
   position: absolute;
   inset: 0;
@@ -153,10 +512,28 @@ a:hover {
   overflow: hidden;
   background: var(--paper);
 }
+.wb-left-pane .wb-drawer-pane {
+  padding: 10px 8px 10px 12px;
+}
+.wb-left-pane .wb-ac-section {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  border: 0;
+  padding: 10px 12px 14px;
+  overflow-y: auto;
+  background: var(--paper);
+}
 @media (max-width: 1040px) {
+  .wb-cv-section,
+  .wb-cal-split,
   .wb-split { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .wb-cal-detail { max-height: 360px; }
   .wb-drawer-slot { border-left: 0; }
-  .wb-drawer-pane { position: static; max-height: 460px; padding: 12px 0 8px; }
+  .wb-left-pane { border: 1px solid var(--rule); min-height: 0; }
+  .wb-left-body { position: static; overflow: visible; }
+  .wb-drawer-pane,
+  .wb-left-pane .wb-ac-section { position: static; max-height: 460px; padding: 12px 10px 10px; }
 }
 .wb-drawer-head {
   flex: 0 0 auto;
@@ -653,24 +1030,24 @@ a:hover {
   overflow-wrap: anywhere;
 }
 .wb-ac-section {
-  margin-top: 14px;
-  border: 1px solid var(--rule-strong);
+  margin-top: 0;
+  border: 0;
   background: var(--paper);
-  padding: 12px 14px;
+  padding: 10px 12px;
 }
 .wb-ac-head {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px 14px;
-  padding-bottom: 9px;
-  margin-bottom: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding-bottom: 7px;
+  margin-bottom: 6px;
   border-bottom: 1px solid var(--rule);
 }
 .wb-ac-title {
   font-family: var(--font-serif);
-  font-size: 16px;
+  font-size: 14.5px;
+  line-height: 1.4;
   color: var(--ink);
   margin: 0;
   min-width: 0;
@@ -680,9 +1057,9 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 10px;
+  gap: 4px 8px;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--muted);
 }
 .wb-ac-bbadge {
@@ -693,8 +1070,8 @@ a:hover {
 }
 .wb-db-commit-wrap {
   position: relative;
-  height: 52px;
-  margin: 8px 0 6px;
+  height: 36px;
+  margin: 4px 0 6px;
 }
 #wb-db-commit-svg {
   width: 100%;
@@ -760,8 +1137,8 @@ a:hover {
 }
 .wb-db-delta-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
 }
 .wb-delta-card {
   border: 1px solid var(--rule-strong);
@@ -808,7 +1185,7 @@ a:hover {
 .wb-delta-metrics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px;
+  gap: 5px;
   margin-bottom: 8px;
 }
 .wb-delta-metric {
@@ -817,7 +1194,7 @@ a:hover {
   font-family: inherit;
   border: 1px solid var(--rule);
   background: var(--paper-alt);
-  padding: 5px 7px;
+  padding: 4px 6px;
   min-width: 0;
   cursor: pointer;
   transition: border-color 140ms ease, background 140ms ease;

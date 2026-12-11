@@ -21,10 +21,10 @@
   }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
 })();
 </script>
-<link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210d">
-<script src="../assets/topic-bubbles.js?v=20261210d"></script>
+<link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261211d">
+<script src="../assets/topic-bubbles.js?v=20261211c"></script>
 <script defer src="../assets/lineage-tree.js?v=20261127b"></script>
-<link rel="stylesheet" href="../assets/sector-view.css?v=20261210d">
+<link rel="stylesheet" href="../assets/sector-view.css?v=20261211c">
 <link rel="stylesheet" href="../assets/annotate.css?v=20261207e">
 </head>
 <body>
@@ -89,9 +89,12 @@
     <div id="pane-topics">
       <div class="topic-prop-strip" id="topic-prop-strip"></div>
       <div class="topic-legend-bar" aria-label="图例说明">
-        <span class="topic-legend-item"><span class="topic-legend-dot"></span>圆面积与点数 = 篇数</span>
+        <span class="topic-legend-item"><span class="topic-legend-dot is-hard"></span>硬证据（披露/论文/工程）</span>
+        <span class="topic-legend-item"><span class="topic-legend-dot is-secondary"></span>访谈/研报</span>
+        <span class="topic-legend-item"><span class="topic-legend-dot is-news"></span>市场动态</span>
+        <span class="topic-legend-item"><span class="topic-legend-dot is-fresh"></span>近7天入库</span>
+        <span class="topic-legend-item"><span class="topic-legend-dot is-bridge"></span>跨主题（悬停显线）</span>
         
-        <span class="topic-legend-item"><span class="topic-legend-dot is-bridge"></span>空心环点 = 跨主题文章（悬停显示动态连线）</span>
       </div>
       <div class="landscape-canvas-split">
         <div class="landscape-svg-wrap">
@@ -232,15 +235,14 @@
 <dialog id="reader-dialog" class="reader-dialog" aria-labelledby="rd-title">
   <div class="reader-topbar">
     <div class="reader-topbar-left">
-      <button type="button" class="reader-back-btn" id="rd-back-btn">← 返回赛道图谱 (BookList)</button>
-      <a href="../index.html" class="reader-home-link">← 研究总览</a>
-      <span class="reader-breadcrumb">Research Workbench / BookList / <span id="rd-breadcrumb-type">单篇导读</span></span>
+      <button type="button" class="reader-back-btn" id="rd-back-btn" title="返回 BookList 赛道图谱">← 返回赛道</button>
+      <a href="../index.html" class="reader-home-link">研究总览</a>
     </div>
     <div class="reader-topbar-right">
-      <a id="rd-tearsheet-link" target="_blank" rel="noopener" class="reader-action-pill" style="display:none;color:var(--accent);">独立打开报告 ↗</a>
-      <a id="rd-source-link" target="_blank" rel="noopener" class="reader-action-pill" style="display:none;">查看原网页 ↗</a>
-      <a id="rd-md-link" target="_blank" rel="noopener" class="reader-action-pill" style="display:none;">Markdown 原稿 ↗</a>
-      <button type="button" class="reader-esc-btn" id="rd-close">ESC 关闭 ✕</button>
+      <span class="reader-seq-nav" id="rd-seq-nav" style="display:none;"><button type="button" class="reader-action-pill" id="rd-prev-btn" title="上一篇 (K)">‹ 上篇</button><span class="reader-seq-pos" id="rd-seq-pos"></span><button type="button" class="reader-action-pill" id="rd-next-btn" title="下一篇 (J)">下篇 ›</button></span>
+      <a id="rd-tearsheet-link" target="_blank" rel="noopener" class="reader-action-pill" style="display:none;color:var(--accent);" title="独立打开深度报告页">报告 ↗</a>
+      <a id="rd-source-link" target="_blank" rel="noopener" class="reader-action-pill" style="display:none;">原站 ↗</a>
+      <button type="button" class="reader-esc-btn" id="rd-close" title="按 ESC 关闭">ESC ✕</button>
     </div>
   </div>
   <div class="reader-page-grid" id="rd-page-grid">
@@ -308,9 +310,9 @@
 <script type="application/json" id="sector-charts-data">{"s:0":{"title":"441 The Mind of Warren Buffett","fullTitle":"#441 The Mind of Warren Buffett","sector":"BookList","source":"Founders Podcast (David Senra) · Warren Buffett","date":"2026-12-10","rawFile":"#441 The Mind of Warren Buffett.md","blogUrl":"#blog=%23441%20The%20Mind%20of%20Warren%20Buffett.md","frames":[{"src":"blogs/assets/auto_96bcdeeb_matrix.svg","isDark":false,"w":960,"h":418}]}}</script>
 <script type="application/json" id="weekly-updates-data">{"todayIso":"2026-12-11","totalCount":3,"weeks":[{"weekStart":"2026-12-06","weekEnd":"2026-12-12","rangeLabel":"2026 · 12.06 – 12.12","shortRange":"12.06 – 12.12","count":3,"days":[{"letter":"S","iso":"2026-12-06","mmdd":"12.06","entries":[]},{"letter":"M","iso":"2026-12-07","mmdd":"12.07","entries":[{"kind":"blog","title":"用「运气」做可迭代的现实实验！","href":"#blog=%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md","openBlog":"用「运气」做可迭代的现实实验！.md","source":"Richard Wiseman · 《The Luck Factor》(Skeptical Inquirer / UHRA)","origLabel":"原刊","origDate":"2026-12-07","addedDate":"2026-12-07","addedSortKey":"2026-12-07T02:26:56.000Z"}]},{"letter":"T","iso":"2026-12-08","mmdd":"12.08","entries":[]},{"letter":"W","iso":"2026-12-09","mmdd":"12.09","entries":[{"kind":"blog","title":"Why Great Companies Hire Former Founders","href":"#blog=Why%20Great%20Companies%20Hire%20Former%20Founders.md","openBlog":"Why Great Companies Hire Former Founders.md","source":"Founders Podcast (David Senra × Jacob Hirshman) · The Founders (Jimmy Soni)","origLabel":"原刊","origDate":"2026-12-08","addedDate":"2026-12-09","addedSortKey":"2026-12-09T01:36:02.000Z"}]},{"letter":"T","iso":"2026-12-10","mmdd":"12.10","entries":[{"kind":"blog","title":"#441 The Mind of Warren Buffett","href":"#blog=%23441%20The%20Mind%20of%20Warren%20Buffett.md","openBlog":"#441 The Mind of Warren Buffett.md","source":"Founders Podcast (David Senra) · Warren Buffett","origLabel":"原刊","origDate":"2026-12-10","addedDate":"2026-12-10","addedSortKey":"2026-12-10T01:09:07.000Z"}]},{"letter":"F","iso":"2026-12-11","mmdd":"12.11","entries":[]},{"letter":"S","iso":"2026-12-12","mmdd":"12.12","entries":[]}]}],"folio":"102"}</script>
 
-<script src="../assets/workbench-common.js?v=20261210d"></script>
+<script src="../assets/workbench-common.js?v=20261211d"></script>
 <script src="../assets/sector-markdown.js?v=20261210a"></script>
-<script defer src="../assets/sector-app.js?v=20261210d"></script>
+<script defer src="../assets/sector-app.js?v=20261211d"></script>
 <script defer src="../assets/annotate.js?v=20261207e"></script>
 </body>
 </html>

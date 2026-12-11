@@ -1451,12 +1451,20 @@
         });
       }
 
+      var maxIso = '';
+      bk.blogs.forEach(function (b) {
+        if (b && /^\d{4}-\d{2}-\d{2}$/.test(b.date || '') && b.date > maxIso) maxIso = b.date;
+      });
+      var freshCutoffMs = maxIso ? (Date.parse(maxIso + 'T00:00:00Z') - 7 * 86400_000) : NaN;
       dotPts.forEach(function (dp) {
         var b = dp.b;
         var dx = cx + dp.dx;
         var dy = cy + dp.dy;
+        var bMs = (b && /^\d{4}-\d{2}-\d{2}$/.test(b.date || '')) ? Date.parse(b.date + 'T00:00:00Z') : NaN;
+        var isFresh = Number.isFinite(freshCutoffMs) && Number.isFinite(bMs) && bMs >= freshCutoffMs;
         var dot = document.createElementNS(NS, 'circle');
-        dot.setAttribute('class', 'topic-bubble-dot' + (dp.isBridge ? ' is-bridge' : ''));
+        dot.setAttribute('class', 'topic-bubble-dot' + (dp.isBridge ? ' is-bridge' : '') + (isFresh ? ' is-fresh' : ''));
+        if (b && b.docKind) dot.setAttribute('data-kind', b.docKind);
         dot.setAttribute('data-file', b.rawFile || '');
         dot.setAttribute('data-bid', bk.id);
         dot.setAttribute('cx', dx.toFixed(1));
@@ -1484,8 +1492,9 @@
           var bridgeNote = lkLabels.length > 0 ? '<div class="lt-tip-bridge">跨主题：' + escHtml(lkLabels.join('、')) + '</div>' : '';
           var rawSrc = String(b.source || '');
           var shortSrc = rawSrc.length > 28 ? (rawSrc.slice(0, 27) + '…') : rawSrc;
+          var tipMeta = [b.docKindLabel || '', b.date || '', shortSrc].filter(Boolean).join(' · ');
           topicTip.innerHTML = '<div class="lt-tip-title">' + escHtml(b.title) + '</div>' + bridgeNote
-            + '<div class="lt-tip-meta">' + escHtml(b.date) + (shortSrc ? (' · ' + escHtml(shortSrc)) : '') + ' · 点击直开</div>';
+            + '<div class="lt-tip-meta">' + escHtml(tipMeta) + ' · 点击直开</div>';
           var activeIds = new Set([bk.id]);
           (b.linkedBuckets || []).forEach(function (lk) { activeIds.add(lk.bucketId); });
           placeTipAvoidingObstacles(dx, dy, rayVec, activeIds);

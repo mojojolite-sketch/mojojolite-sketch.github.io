@@ -310,16 +310,32 @@
     const rollupEntry = o.rollupEntry || null;
     const rootPrefix = o.rootPrefix != null ? o.rootPrefix : '';
     const activeLens = o.activeLens || 'all';
-
-    const cells = DOC_KINDS.map(function (k) {
-      const v = Number(kindCounts[k.id] || 0);
-      return '<div class="ent-kind-cell' + (v === 0 ? ' is-zero' : '') + '">'
-        + '<div class="ent-kind-lbl">' + escHtml(k.label) + '</div>'
-        + '<div class="ent-kind-val">' + v + '</div>'
-        + '</div>';
-    }).join('');
+    const compactModal = Boolean(o.compactModal);
+    const currentSector = String(o.currentSector || '').trim();
 
     const totalKinds = DOC_KINDS.reduce(function (s, k) { return s + Number(kindCounts[k.id] || 0); }, 0);
+    let kindHtml = '';
+    if (totalKinds > 0) {
+      if (compactModal) {
+        const pills = DOC_KINDS.map(function (k) {
+          const v = Number(kindCounts[k.id] || 0);
+          return '<span class="ent-kind-pill' + (v === 0 ? ' is-zero' : '') + '">'
+            + escHtml(k.label) + '<span class="ent-kind-pill-v">' + v + '</span>'
+            + '</span>';
+        }).join('');
+        kindHtml = '<div class="pnp-subhead">证据体裁分布</div><div class="ent-kind-strip">' + pills + '</div>';
+      } else {
+        const cells = DOC_KINDS.map(function (k) {
+          const v = Number(kindCounts[k.id] || 0);
+          return '<div class="ent-kind-cell' + (v === 0 ? ' is-zero' : '') + '">'
+            + '<div class="ent-kind-lbl">' + escHtml(k.label) + '</div>'
+            + '<div class="ent-kind-val">' + v + '</div>'
+            + '</div>';
+        }).join('');
+        kindHtml = '<div class="pnp-subhead">证据体裁矩阵</div><div class="ent-kind-matrix">' + cells + '</div>';
+      }
+    }
+
     let gapText = '';
     if (totalKinds > 0) {
       const nFiling = Number(kindCounts.filing || 0);
@@ -337,35 +353,46 @@
 
     let crossHtml = '';
     if (rollupEntry && Array.isArray(rollupEntry.blogs) && rollupEntry.blogs.length) {
-      const secs = rollupEntry.sectors || [];
-      const tabs = ['<button type="button" class="ent-lens-tab' + (activeLens === 'all' ? ' is-active' : '') + '" data-ent-lens="all">全部视角 (' + rollupEntry.blogs.length + ')</button>'];
-      RESEARCH_LENSES.forEach(function (rl) {
-        const cnt = rollupEntry.blogs.filter(function (b) { return b.researchLens === rl.id; }).length;
-        if (cnt > 0) {
-          tabs.push('<button type="button" class="ent-lens-tab' + (activeLens === rl.id ? ' is-active' : '') + '" data-ent-lens="' + escHtml(rl.id) + '">' + escHtml(rl.label) + ' (' + cnt + ')</button>');
-        }
-      });
-      const shown = rollupEntry.blogs.filter(function (b) {
-        return activeLens === 'all' || b.researchLens === activeLens;
-      }).slice(0, 8);
-      const rows = shown.map(function (b) {
-        const href = escHtml(rootPrefix + b.url);
-        return '<div class="pnp-art-row">'
-          + '<div class="pnp-art-meta">' + escHtml(b.docKindLabel || '研报') + ' · ' + escHtml(b.sector) + (b.date ? ' · ' + escHtml(b.date) : '') + '</div>'
-          + '<div class="pnp-art-ttl"><a href="' + href + '">' + escHtml(b.title) + '</a></div>'
+      const sourceBlogs = (compactModal && currentSector)
+        ? rollupEntry.blogs.filter(function (b) { return b && b.sector && b.sector !== currentSector; })
+        : rollupEntry.blogs;
+      const secs = compactModal && currentSector
+        ? (rollupEntry.sectors || []).filter(function (s) { return s !== currentSector; })
+        : (rollupEntry.sectors || []);
+      if (sourceBlogs.length > 0) {
+        const lensTabs = ['<button type="button" class="ent-lens-tab' + (activeLens === 'all' ? ' is-active' : '') + '" data-ent-lens="all">全部视角 (' + sourceBlogs.length + ')</button>'];
+        let nonEmptyLensCount = 0;
+        RESEARCH_LENSES.forEach(function (rl) {
+          const cnt = sourceBlogs.filter(function (b) { return b.researchLens === rl.id; }).length;
+          if (cnt > 0) {
+            nonEmptyLensCount += 1;
+            lensTabs.push('<button type="button" class="ent-lens-tab' + (activeLens === rl.id ? ' is-active' : '') + '" data-ent-lens="' + escHtml(rl.id) + '">' + escHtml(rl.label) + ' (' + cnt + ')</button>');
+          }
+        });
+        const shown = sourceBlogs.filter(function (b) {
+          return activeLens === 'all' || b.researchLens === activeLens;
+        }).slice(0, 8);
+        const rows = shown.map(function (b) {
+          const href = escHtml(rootPrefix + b.url);
+          return '<div class="pnp-art-row">'
+            + '<div class="pnp-art-meta">' + escHtml(b.docKindLabel || '研报') + ' · ' + escHtml(b.sector) + (b.date ? ' · ' + escHtml(b.date) : '') + '</div>'
+            + '<div class="pnp-art-ttl"><a href="' + href + '">' + escHtml(b.title) + '</a></div>'
+            + '</div>';
+        }).join('');
+        const subHead = (compactModal && currentSector)
+          ? ('跨赛道关联（另见于 ' + secs.length + ' 个赛道：' + escHtml(secs.join(' / ')) + '）')
+          : ('跨赛道视角延伸（覆盖 ' + secs.length + ' 个赛道：' + escHtml(secs.join(' / ')) + '）');
+        crossHtml = '<div class="ent-cross-box">'
+          + '<div class="pnp-subhead">' + subHead + '</div>'
+          + (nonEmptyLensCount > 1 ? '<div class="ent-lens-tabs">' + lensTabs.join('') + '</div>' : '')
+          + '<div class="pnp-art-list">' + rows + '</div>'
           + '</div>';
-      }).join('');
-      crossHtml = '<div class="ent-cross-box">'
-        + '<div class="pnp-subhead">跨赛道视角延伸（覆盖 ' + secs.length + ' 个赛道：' + escHtml(secs.join(' / ')) + '）</div>'
-        + '<div class="ent-lens-tabs">' + tabs.join('') + '</div>'
-        + '<div class="pnp-art-list">' + rows + '</div>'
-        + '</div>';
+      }
     }
 
     if (!totalKinds && !crossHtml) return '';
     return (totalKinds > 0
-      ? '<div class="pnp-subhead">证据体裁矩阵</div><div class="ent-kind-matrix">' + cells + '</div>'
-        + (gapText ? '<div class="ent-gap-note">' + escHtml(gapText) + '</div>' : '')
+      ? kindHtml + (gapText ? '<div class="ent-gap-note">' + escHtml(gapText) + '</div>' : '')
       : '')
       + crossHtml;
   }
@@ -388,18 +415,10 @@
     }
 
     let boxEl = null;
-    let inputEl = null;
-    let clearEl = null;
-    let kbdEl = null;
-    let dropEl = null;
-    let resultsEl = null;
-    let statusEl = null;
     let indexPromise = null;
     let cachedItems = null;
     let scopeMode = 'all';
-    let activeIdx = 0;
-    let lastMatches = [];
-    let isOpen = false;
+    const instances = [];
 
     function buildDomFallbackItems() {
       const out = [];
@@ -471,163 +490,13 @@
       return indexPromise;
     }
 
-    function syncInputControls() {
-      const hasVal = Boolean(inputEl && inputEl.value);
-      if (clearEl) clearEl.hidden = !hasVal;
-      if (kbdEl) kbdEl.hidden = isOpen || hasVal;
-    }
+    function mountOmnibox(hostEl, suffix) {
+      const boxId = 'rw-omnibox' + suffix;
+      if (!hostEl || document.getElementById(boxId)) return null;
 
-    function navigateTo(item) {
-      const rawUrl = String(item && item.u ? item.u : '');
-      closeDrop(true);
-      if (!rawUrl) return;
-      if (curSector) {
-        const samePrefix = encodeURIComponent(curSector) + '/index.html#';
-        const decodedPrefix = curSector + '/index.html#';
-        if (rawUrl.startsWith(samePrefix) || rawUrl.startsWith(decodedPrefix)) {
-          const hashIdx = rawUrl.indexOf('#');
-          if (hashIdx !== -1) {
-            window.location.hash = rawUrl.slice(hashIdx);
-            return;
-          }
-        }
-      }
-      window.location.href = rootPrefix + rawUrl;
-    }
-
-    function syncActiveRow() {
-      if (!resultsEl) return;
-      const rows = resultsEl.querySelectorAll('.rw-search-item');
-      rows.forEach(function (r, idx) {
-        const act = idx === activeIdx;
-        r.classList.toggle('is-active', act);
-        if (act) r.scrollIntoView({ block: 'nearest' });
-      });
-    }
-
-    function renderResults() {
-      if (!resultsEl || !statusEl) return;
-      const pool = cachedItems || [];
-      let scoped = (scopeMode === 'sector' && curSector)
-        ? pool.filter(function (it) { return String(it.s || '').split(' · ').includes(curSector); })
-        : pool;
-      const q = (inputEl ? inputEl.value : '').trim();
-      const rawTokens = q ? q.split(/\s+/).filter(Boolean) : [];
-      const tokens = [];
-      let prefixKind = '';
-      let prefixLens = '';
-      let prefixOrigin = '';
-      rawTokens.forEach(function (tk) {
-        const low = tk.toLowerCase();
-        if (low.startsWith('kind:') || low.startsWith('form:')) {
-          const arg = low.split(':')[1] || '';
-          prefixKind = KIND_ALIAS_MAP[arg] || arg;
-        } else if (low.startsWith('lens:')) {
-          const arg = low.split(':')[1] || '';
-          prefixLens = LENS_ALIAS_MAP[arg] || arg;
-        } else if (low.startsWith('origin:') || low.startsWith('domain:')) {
-          prefixOrigin = low.split(':')[1] || '';
-        } else {
-          tokens.push(low);
-        }
-      });
-      if (prefixKind) {
-        scoped = scoped.filter(function (it) { return it.k === 'b' && (it.dk === prefixKind || it.dkl === prefixKind); });
-      }
-      if (prefixLens) {
-        scoped = scoped.filter(function (it) { return it.rl === prefixLens; });
-      }
-      if (prefixOrigin) {
-        scoped = scoped.filter(function (it) { return String(it.od || '').toLowerCase().includes(prefixOrigin); });
-      }
-      let hits = [];
-      if (!tokens.length) {
-        hits = scoped
-          .filter(function (it) { return prefixKind || prefixLens || prefixOrigin ? true : it.k === 'b'; })
-          .slice(0, 10);
-        statusEl.textContent = (scopeMode === 'sector' && curSector ? curSector : '全站') + ' · 共 ' + scoped.length + ' 条（最新 ' + hits.length + ' 篇）';
-      } else {
-        const scored = [];
-        for (let i = 0; i < scoped.length; i++) {
-          const it = scoped[i];
-          const tLow = String(it.t || '').toLowerCase();
-          const hay = (tLow + ' ' + String(it.src || '').toLowerCase() + ' ' + String(it.s || '').toLowerCase() + ' ' + String(it.dkl || '') + ' ' + String(it.sub || '').toLowerCase() + ' ' + String(it.d || '')).trim();
-          let ok = true;
-          for (let j = 0; j < tokens.length; j++) {
-            if (!hay.includes(tokens[j])) {
-              ok = false;
-              break;
-            }
-          }
-          if (!ok) continue;
-          const titleHit = tokens.every(function (tk) { return tLow.includes(tk); }) ? 2 : 0;
-          const secBoost = curSector && String(it.s || '').includes(curSector) ? 1 : 0;
-          scored.push({ it: it, score: titleHit * 10 + secBoost, d: String(it.d || '') });
-        }
-        scored.sort(function (a, b) {
-          if (b.score !== a.score) return b.score - a.score;
-          return b.d.localeCompare(a.d);
-        });
-        hits = scored.slice(0, 24).map(function (x) { return x.it; });
-        statusEl.textContent = '命中 ' + scored.length + ' 条' + (scored.length > 24 ? '（显示前 24 条）' : '');
-      }
-      lastMatches = hits;
-      if (activeIdx >= hits.length) activeIdx = 0;
-      if (!hits.length) {
-        resultsEl.innerHTML = '<div class="rw-search-empty">没有匹配结果。支持 kind:paper / lens:deal / origin:sec 前缀或切换「全站」。</div>';
-        return;
-      }
-      resultsEl.innerHTML = hits.map(function (it, idx) {
-        const isBlog = it.k === 'b';
-        const kindTag = isBlog ? (it.dkl || '导读') : (it.src || '主体');
-        const kindCls = isBlog ? 'is-blog' : 'is-ent';
-        const metaParts = [it.s, isBlog ? it.src : '', it.d].filter(Boolean);
-        return '<a class="rw-search-item' + (idx === activeIdx ? ' is-active' : '') + '" href="' + escHtml(rootPrefix + it.u) + '" data-rw-idx="' + idx + '" role="option">' +
-          '<div class="rw-search-row-top">' +
-            '<span class="rw-search-kind ' + kindCls + '">' + escHtml(kindTag) + '</span>' +
-            '<span class="rw-search-ttl">' + escHtml(it.t) + '</span>' +
-            '<span class="rw-search-meta">' + escHtml(metaParts.join(' · ')) + '</span>' +
-          '</div>' +
-          (it.sub ? '<div class="rw-search-sub">' + escHtml(it.sub) + '</div>' : '') +
-        '</a>';
-      }).join('');
-    }
-
-    function openDrop(selectText) {
-      injectOmnibox();
-      if (!boxEl || !dropEl) return;
-      isOpen = true;
-      boxEl.classList.add('is-open');
-      dropEl.hidden = false;
-      if (inputEl) {
-        inputEl.setAttribute('aria-expanded', 'true');
-        if (document.activeElement !== inputEl) inputEl.focus();
-        if (selectText && inputEl.value) inputEl.select();
-      }
-      syncInputControls();
-      loadIndex().then(function () {
-        if (isOpen) renderResults();
-      });
-    }
-
-    function closeDrop(shouldBlur) {
-      if (!boxEl || !dropEl) return;
-      isOpen = false;
-      boxEl.classList.remove('is-open');
-      dropEl.hidden = true;
-      if (inputEl) {
-        inputEl.setAttribute('aria-expanded', 'false');
-        if (shouldBlur) inputEl.blur();
-      }
-      syncInputControls();
-    }
-
-    function injectOmnibox() {
-      const topbarRight = document.querySelector('.site-topbar .topbar-right');
-      if (!topbarRight || document.getElementById('rw-omnibox')) return;
       const wrap = document.createElement('div');
       wrap.className = 'rw-omnibox';
-      wrap.id = 'rw-omnibox';
+      wrap.id = boxId;
       const scopeHtml = curSector
         ? '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
           '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>'
@@ -638,70 +507,244 @@
             '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
             '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
           '</svg>' +
-          '<input type="search" id="rw-omnibox-input" class="rw-omnibox-input" placeholder="检索全站…" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop" />' +
-          '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear" aria-label="清空检索" hidden>×</button>' +
-          '<kbd class="rw-omnibox-kbd" id="rw-omnibox-kbd">⌘K</kbd>' +
+          '<input type="search" id="rw-omnibox-input' + suffix + '" class="rw-omnibox-input" placeholder="检索全站…" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop' + suffix + '" />' +
+          '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear' + suffix + '" aria-label="清空检索" hidden>×</button>' +
+          '<kbd class="rw-omnibox-kbd" id="rw-omnibox-kbd' + suffix + '">⌘K</kbd>' +
         '</div>' +
-        '<div class="rw-omnibox-drop" id="rw-omnibox-drop" hidden>' +
+        '<div class="rw-omnibox-drop" id="rw-omnibox-drop' + suffix + '" hidden>' +
           '<div class="rw-omnibox-drop-head">' +
-            '<div class="rw-search-scopes" id="rw-search-scopes">' + scopeHtml + '</div>' +
-            '<span class="rw-search-status" id="rw-omnibox-status">加载索引中…</span>' +
+            '<div class="rw-search-scopes">' + scopeHtml + '</div>' +
+            '<span class="rw-search-status" id="rw-omnibox-status' + suffix + '">加载索引中…</span>' +
           '</div>' +
-          '<div class="rw-search-list" id="rw-omnibox-list" role="listbox"></div>' +
+          '<div class="rw-search-list" id="rw-omnibox-list' + suffix + '" role="listbox"></div>' +
         '</div>';
-      topbarRight.insertBefore(wrap, topbarRight.firstChild);
+      hostEl.insertBefore(wrap, hostEl.firstChild);
 
-      boxEl = wrap;
-      inputEl = document.getElementById('rw-omnibox-input');
-      clearEl = document.getElementById('rw-omnibox-clear');
-      kbdEl = document.getElementById('rw-omnibox-kbd');
-      dropEl = document.getElementById('rw-omnibox-drop');
-      resultsEl = document.getElementById('rw-omnibox-list');
-      statusEl = document.getElementById('rw-omnibox-status');
+      const inst = {
+        id: boxId,
+        boxEl: wrap,
+        inputEl: document.getElementById('rw-omnibox-input' + suffix),
+        clearEl: document.getElementById('rw-omnibox-clear' + suffix),
+        kbdEl: document.getElementById('rw-omnibox-kbd' + suffix),
+        dropEl: document.getElementById('rw-omnibox-drop' + suffix),
+        resultsEl: document.getElementById('rw-omnibox-list' + suffix),
+        statusEl: document.getElementById('rw-omnibox-status' + suffix),
+        dialogEl: wrap.closest('dialog'),
+        isOpen: false,
+        lastEscAt: 0,
+        activeIdx: 0,
+        lastMatches: [],
+      };
 
-      inputEl?.addEventListener('focus', function () {
+      function syncInputControls() {
+        const hasVal = Boolean(inst.inputEl && inst.inputEl.value);
+        if (inst.clearEl) inst.clearEl.hidden = !hasVal;
+        if (inst.kbdEl) inst.kbdEl.hidden = inst.isOpen || hasVal;
+      }
+
+      function syncScopeButtons() {
+        wrap.querySelectorAll('[data-rw-scope]').forEach(function (x) {
+          x.classList.toggle('is-active', (x.getAttribute('data-rw-scope') || 'all') === scopeMode);
+        });
+      }
+
+      function closeDrop(shouldBlur) {
+        inst.isOpen = false;
+        inst.boxEl.classList.remove('is-open');
+        inst.dropEl.hidden = true;
+        inst.dropEl.style.display = 'none';
+        if (inst.inputEl) {
+          inst.inputEl.setAttribute('aria-expanded', 'false');
+          if (shouldBlur) inst.inputEl.blur();
+        }
+        syncInputControls();
+      }
+
+      function navigateTo(item) {
+        const rawUrl = String(item && item.u ? item.u : '');
+        closeDrop(true);
+        if (!rawUrl) return;
+        if (curSector) {
+          const samePrefix = encodeURIComponent(curSector) + '/index.html#';
+          const decodedPrefix = curSector + '/index.html#';
+          if (rawUrl.startsWith(samePrefix) || rawUrl.startsWith(decodedPrefix)) {
+            const hashIdx = rawUrl.indexOf('#');
+            if (hashIdx !== -1) {
+              window.location.hash = rawUrl.slice(hashIdx);
+              return;
+            }
+          }
+        }
+        window.location.href = rootPrefix + rawUrl;
+      }
+
+      function syncActiveRow() {
+        if (!inst.resultsEl) return;
+        const rows = inst.resultsEl.querySelectorAll('.rw-search-item');
+        rows.forEach(function (r, idx) {
+          const act = idx === inst.activeIdx;
+          r.classList.toggle('is-active', act);
+          if (act) r.scrollIntoView({ block: 'nearest' });
+        });
+      }
+
+      function renderResults() {
+        if (!inst.resultsEl || !inst.statusEl) return;
+        syncScopeButtons();
+        const pool = cachedItems || [];
+        let scoped = (scopeMode === 'sector' && curSector)
+          ? pool.filter(function (it) { return String(it.s || '').split(' · ').includes(curSector); })
+          : pool;
+        const q = (inst.inputEl ? inst.inputEl.value : '').trim();
+        const rawTokens = q ? q.split(/\s+/).filter(Boolean) : [];
+        const tokens = [];
+        let prefixKind = '';
+        let prefixLens = '';
+        let prefixOrigin = '';
+        rawTokens.forEach(function (tk) {
+          const low = tk.toLowerCase();
+          if (low.startsWith('kind:') || low.startsWith('form:')) {
+            const arg = low.split(':')[1] || '';
+            prefixKind = KIND_ALIAS_MAP[arg] || arg;
+          } else if (low.startsWith('lens:')) {
+            const arg = low.split(':')[1] || '';
+            prefixLens = LENS_ALIAS_MAP[arg] || arg;
+          } else if (low.startsWith('origin:') || low.startsWith('domain:')) {
+            prefixOrigin = low.split(':')[1] || '';
+          } else {
+            tokens.push(low);
+          }
+        });
+        if (prefixKind) {
+          scoped = scoped.filter(function (it) { return it.k === 'b' && (it.dk === prefixKind || it.dkl === prefixKind); });
+        }
+        if (prefixLens) {
+          scoped = scoped.filter(function (it) { return it.rl === prefixLens; });
+        }
+        if (prefixOrigin) {
+          scoped = scoped.filter(function (it) { return String(it.od || '').toLowerCase().includes(prefixOrigin); });
+        }
+        let hits = [];
+        if (!tokens.length) {
+          hits = scoped
+            .filter(function (it) { return prefixKind || prefixLens || prefixOrigin ? true : it.k === 'b'; })
+            .slice(0, 10);
+          inst.statusEl.textContent = (scopeMode === 'sector' && curSector ? curSector : '全站') + ' · 共 ' + scoped.length + ' 条（最新 ' + hits.length + ' 篇）';
+        } else {
+          const scored = [];
+          for (let i = 0; i < scoped.length; i++) {
+            const it = scoped[i];
+            const tLow = String(it.t || '').toLowerCase();
+            const hay = (tLow + ' ' + String(it.src || '').toLowerCase() + ' ' + String(it.s || '').toLowerCase() + ' ' + String(it.dkl || '') + ' ' + String(it.sub || '').toLowerCase() + ' ' + String(it.d || '')).trim();
+            let ok = true;
+            for (let j = 0; j < tokens.length; j++) {
+              if (!hay.includes(tokens[j])) {
+                ok = false;
+                break;
+              }
+            }
+            if (!ok) continue;
+            const titleHit = tokens.every(function (tk) { return tLow.includes(tk); }) ? 2 : 0;
+            const secBoost = curSector && String(it.s || '').includes(curSector) ? 1 : 0;
+            scored.push({ it: it, score: titleHit * 10 + secBoost, d: String(it.d || '') });
+          }
+          scored.sort(function (a, b) {
+            if (b.score !== a.score) return b.score - a.score;
+            return b.d.localeCompare(a.d);
+          });
+          hits = scored.slice(0, 24).map(function (x) { return x.it; });
+          inst.statusEl.textContent = '命中 ' + scored.length + ' 条' + (scored.length > 24 ? '（显示前 24 条）' : '');
+        }
+        inst.lastMatches = hits;
+        if (inst.activeIdx >= hits.length) inst.activeIdx = 0;
+        if (!hits.length) {
+          inst.resultsEl.innerHTML = '<div class="rw-search-empty">没有匹配结果。支持 kind:paper / lens:deal / origin:sec 前缀或切换「全站」。</div>';
+          return;
+        }
+        inst.resultsEl.innerHTML = hits.map(function (it, idx) {
+          const isBlog = it.k === 'b';
+          const kindTag = isBlog ? (it.dkl || '导读') : (it.src || '主体');
+          const kindCls = isBlog ? 'is-blog' : 'is-ent';
+          const metaParts = [it.s, isBlog ? it.src : '', it.d].filter(Boolean);
+          return '<a class="rw-search-item' + (idx === inst.activeIdx ? ' is-active' : '') + '" href="' + escHtml(rootPrefix + it.u) + '" data-rw-idx="' + idx + '" role="option">' +
+            '<div class="rw-search-row-top">' +
+              '<span class="rw-search-kind ' + kindCls + '">' + escHtml(kindTag) + '</span>' +
+              '<span class="rw-search-ttl">' + escHtml(it.t) + '</span>' +
+              '<span class="rw-search-meta">' + escHtml(metaParts.join(' · ')) + '</span>' +
+            '</div>' +
+            (it.sub ? '<div class="rw-search-sub">' + escHtml(it.sub) + '</div>' : '') +
+          '</a>';
+        }).join('');
+      }
+
+      function openDrop(selectText) {
+        inst.isOpen = true;
+        inst.boxEl.classList.add('is-open');
+        inst.dropEl.hidden = false;
+        inst.dropEl.style.display = '';
+        if (inst.inputEl) {
+          inst.inputEl.setAttribute('aria-expanded', 'true');
+          if (document.activeElement !== inst.inputEl) inst.inputEl.focus();
+          if (selectText && inst.inputEl.value) inst.inputEl.select();
+        }
+        syncInputControls();
+        loadIndex().then(function () {
+          if (inst.isOpen) renderResults();
+        });
+      }
+
+      inst.openDrop = openDrop;
+      inst.closeDrop = closeDrop;
+      inst.renderResults = renderResults;
+      instances.push(inst);
+
+      inst.inputEl?.addEventListener('focus', function () {
+        if (Date.now() - inst.lastEscAt < 120) return;
         openDrop(false);
       });
-      inputEl?.addEventListener('click', function () {
-        if (!isOpen) openDrop(false);
+      inst.inputEl?.addEventListener('click', function () {
+        if (!inst.isOpen) openDrop(false);
       });
-      inputEl?.addEventListener('input', function () {
-        activeIdx = 0;
+      inst.inputEl?.addEventListener('input', function () {
+        if (Date.now() - inst.lastEscAt < 120) return;
+        inst.activeIdx = 0;
         syncInputControls();
-        if (!isOpen) openDrop(false);
+        if (!inst.isOpen) openDrop(false);
         else renderResults();
       });
-      inputEl?.addEventListener('keydown', function (ev) {
+      inst.inputEl?.addEventListener('keydown', function (ev) {
         if (ev.key === 'Escape') {
+          inst.lastEscAt = Date.now();
           ev.preventDefault();
+          ev.stopPropagation();
           closeDrop(true);
         } else if (ev.key === 'ArrowDown') {
           ev.preventDefault();
-          if (!isOpen) openDrop(false);
-          else if (lastMatches.length) {
-            activeIdx = (activeIdx + 1) % lastMatches.length;
+          if (!inst.isOpen) openDrop(false);
+          else if (inst.lastMatches.length) {
+            inst.activeIdx = (inst.activeIdx + 1) % inst.lastMatches.length;
             syncActiveRow();
           }
         } else if (ev.key === 'ArrowUp') {
           ev.preventDefault();
-          if (lastMatches.length) {
-            activeIdx = (activeIdx - 1 + lastMatches.length) % lastMatches.length;
+          if (inst.lastMatches.length) {
+            inst.activeIdx = (inst.activeIdx - 1 + inst.lastMatches.length) % inst.lastMatches.length;
             syncActiveRow();
           }
         } else if (ev.key === 'Enter') {
-          if (isOpen && lastMatches[activeIdx]) {
+          if (inst.isOpen && inst.lastMatches[inst.activeIdx]) {
             ev.preventDefault();
-            navigateTo(lastMatches[activeIdx]);
+            navigateTo(inst.lastMatches[inst.activeIdx]);
           }
         }
       });
 
-      clearEl?.addEventListener('click', function () {
-        if (inputEl) {
-          inputEl.value = '';
-          inputEl.focus();
+      inst.clearEl?.addEventListener('click', function () {
+        if (inst.inputEl) {
+          inst.inputEl.value = '';
+          inst.inputEl.focus();
         }
-        activeIdx = 0;
+        inst.activeIdx = 0;
         syncInputControls();
         renderResults();
       });
@@ -709,53 +752,105 @@
       wrap.querySelectorAll('[data-rw-scope]').forEach(function (b) {
         b.addEventListener('click', function () {
           scopeMode = b.getAttribute('data-rw-scope') || 'all';
-          wrap.querySelectorAll('[data-rw-scope]').forEach(function (x) {
-            x.classList.toggle('is-active', x === b);
+          instances.forEach(function (other) {
+            if (other.isOpen) other.renderResults();
           });
-          activeIdx = 0;
-          renderResults();
-          inputEl?.focus();
+          if (!inst.isOpen) openDrop(false);
+          else renderResults();
+          inst.inputEl?.focus();
         });
       });
 
-      resultsEl?.addEventListener('click', function (ev) {
+      inst.resultsEl?.addEventListener('click', function (ev) {
         const row = ev.target.closest('[data-rw-idx]');
         if (!row) return;
         ev.preventDefault();
-        const item = lastMatches[Number(row.getAttribute('data-rw-idx'))];
+        const item = inst.lastMatches[Number(row.getAttribute('data-rw-idx'))];
         if (item) navigateTo(item);
       });
 
       document.addEventListener('mousedown', function (ev) {
-        if (isOpen && boxEl && !boxEl.contains(ev.target)) {
+        if (inst.isOpen && !inst.boxEl.contains(ev.target)) {
           closeDrop(false);
         }
       });
+
+      if (inst.dialogEl) {
+        inst.dialogEl.addEventListener('cancel', function (ev) {
+          if (inst.isOpen) {
+            ev.preventDefault();
+            closeDrop(true);
+          }
+        });
+      }
+
+      return inst;
     }
+
+    function injectAllOmniboxes() {
+      const topbarRight = document.querySelector('.site-topbar .topbar-right');
+      if (topbarRight) mountOmnibox(topbarRight, '');
+      const readerTopbarRight = document.querySelector('.reader-topbar .reader-topbar-right');
+      if (readerTopbarRight) mountOmnibox(readerTopbarRight, '-reader');
+    }
+
+    function activeOmnibox() {
+      const openDialog = document.querySelector('dialog[open]');
+      if (openDialog) {
+        const inside = instances.find(function (inst) { return inst.dialogEl === openDialog; });
+        if (inside) return inside;
+      }
+      return instances[0] || null;
+    }
+
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') {
+        let closedAny = false;
+        instances.forEach(function (inst) {
+          if (inst.isOpen) {
+            inst.lastEscAt = Date.now();
+            inst.closeDrop(true);
+            closedAny = true;
+          }
+        });
+        if (closedAny) {
+          ev.preventDefault();
+          ev.stopPropagation();
+        }
+      }
+    }, true);
 
     document.addEventListener('keydown', function (ev) {
       if ((ev.metaKey || ev.ctrlKey) && String(ev.key || '').toLowerCase() === 'k') {
         ev.preventDefault();
-        if (isOpen && document.activeElement === inputEl) closeDrop(true);
-        else openDrop(true);
+        injectAllOmniboxes();
+        const inst = activeOmnibox();
+        if (!inst) return;
+        if (inst.isOpen && document.activeElement === inst.inputEl) inst.closeDrop(true);
+        else inst.openDrop(true);
         return;
       }
       if (ev.key === '/' && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
         const t = ev.target;
         const tag = t && t.tagName ? t.tagName.toUpperCase() : '';
         if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
-        if (document.querySelector('dialog[open]')) return;
+        injectAllOmniboxes();
+        const inst = activeOmnibox();
+        if (!inst) return;
         ev.preventDefault();
-        openDrop(true);
+        inst.openDrop(true);
       }
     });
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', injectOmnibox);
+      document.addEventListener('DOMContentLoaded', injectAllOmniboxes);
     } else {
-      injectOmnibox();
+      injectAllOmniboxes();
     }
-    return { open: function () { openDrop(true); }, close: function () { closeDrop(true); } };
+    return {
+      open: function () { injectAllOmniboxes(); const inst = activeOmnibox(); if (inst) inst.openDrop(true); },
+      close: function () { instances.forEach(function (inst) { inst.closeDrop(true); }); },
+    };
   }
 
   initGlobalSearch();
