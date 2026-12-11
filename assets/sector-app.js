@@ -728,7 +728,7 @@ function stepReaderBlog(delta) {
 
 function enhanceReaderSemanticCallouts(contentEl) {
   if (!contentEl) return;
-  const verdictRe = /^(?:==)?(?:核心定义|核心判断|核心结论|本工作台判断|本工作台推断|本工作台核查)/;
+  const verdictRe = /^(?:==)?(?:核心观点|观点|核心定义|核心判断|核心结论|本工作台判断|本工作台推断|本工作台核查)/;
   const boundaryRe = /^(?:==)?(?:核心实证与边界|披露与财务边界|证据与披露边界|证据边界|信息缺口|来源缺口|反方边界|关键边界|反方与风险|风险与证伪条件|已知缺口)/;
   contentEl.querySelectorAll('p, li').forEach(el => {
     if (el.closest('blockquote, table, details')) return;
@@ -1716,16 +1716,12 @@ function openBlogModal(blogRef, updateHash = true) {
   };
 
   const renderLoadedBlog = () => {
-    let cleanBody = b.body || '';
-    if (cleanBody.startsWith('## 针对性追查与回应')) {
-      cleanBody = '## 深度拆解与复核' + cleanBody.slice('## 针对性追查与回应'.length);
-    }
-    cleanBody = cleanBody
-      .replace(/^## 针对性追查与回应$/m, '## 深度拆解与复核')
+    let cleanBody = String(b.body || '')
       .replace(/已针对你的批注（[^）]*）完成\s*/g, '本篇完成 ');
     let renderedHtml = renderBlogBodyWithAuditDrawer(cleanBody, {
       isBlog: true,
       originUrl: b.originUrl,
+      humanRefined: Boolean(b.humanRefined),
       sec2Collapse: Boolean(b.sec2Collapse),
       sec2CollapseHeadings: Array.isArray(b.sec2CollapseHeadings) ? b.sec2CollapseHeadings : undefined,
     });

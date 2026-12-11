@@ -149,7 +149,7 @@ Yoni 引用其前作《Spiritual Salvation Through AI》（99d.substack.com/p/th
   > Overview 1. Introduction 2. Study Design 2.1. Policy Configurations 2.2. Inference-time ablations 3. Results 3.1. What information and action choices affect Astra's behavior? 3.1.1. — 原文提取
   > Key takeaways A general-purpose model has the capability of operating as a native robot policy for general-purpose pick-and-place. — 原文提取
 
-归属与范围：已直接抓取并完整归档一手英文全文：Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在个人 Substack《99% Derisible》发布的《There is no internet for robots》（https://99d.substack.com/p/building-the-robot-corpus ，正文 3,899 词 / 23,855 字符，含 11 个完整章节、12 张嵌入式演示幻灯片、伴随 DocSend 演示稿 https://docsend.com/view/ep78qivf4anzyr4w ，以及《Data to deployment》《The Task Factory》《Spiritual Salvation Through AI》站内超链接），并结合 NVIDIA Seattle Robotics Lab 的 CoRL 2026 LBR 实证报告《Astranomy》（https://research.nvidia.com/labs/srl/projects/astranomy/）与硬件执行层「天机」（广东天机智能系统有限公司）核查及《Incidental Producers》跨文章推演完成全量改写。
+归属与范围：已直接抓取并完整归档一手英文全文：Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在个人 Substack《99% Derisible》发布的《There is no internet for robots》（https://99d.substack.com/p/building-the-robot-corpus ，正文 3,899 词 / 23,855 字符，含 11 个完整章节、12 张嵌入式演示幻灯片、伴随 DocSend 演示稿 https://docsend.com/view/ep78qivf4anzyr4w ，以及《Data to deployment》《The Task Factory》《Spiritual Salvation Through AI》站内超链接），并结合 NVIDIA Seattle Robotics Lab 的 CoRL 2026 LBR 实证报告《Astranomy》（https://research.nvidia.com/labs/srl/projects/astranomy/）与硬件执行层「天机」（广东天机智能系统有限公司）核查及《Incidental Producers》跨文章推演完成全量改写；已合并同源 X 长文镜像 https://x.com/yrechtman/status/2131042026183434657 （@yrechtman，X 版 DocSend 链接 https://docsend.com/view/853rehdptchfh9se ）
 
 来源缺口：
 

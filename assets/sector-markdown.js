@@ -763,7 +763,7 @@ function renderMdSnippet(md, opts = {}) {
   let inGallery = false;
   let galleryBuf = [];
   let seenH1 = false;
-  const listStack = []; // [{ tag: 'ul'|'ol', indent: number, items: [{ lead: string, blocks: string[] }] }]
+  const listStack = []; // [{ tag: 'ul'|'ol', indent: number, start: number, items: [{ lead: string, blocks: string[] }] }]
 
   function appendOutput(chunk, indent = 0) {
     if (listStack.length > 0 && indent >= 2) {
@@ -784,7 +784,8 @@ function renderMdSnippet(md, opts = {}) {
         const extra = it.blocks.join('');
         return '<li>' + it.lead + extra + '</li>';
       }).join('');
-      const listHtml = '<' + frame.tag + ' class="' + cls + '">' + inner + '</' + frame.tag + '>';
+      const startAttr = (frame.tag === 'ol' && frame.start && frame.start !== 1) ? ' start="' + frame.start + '"' : '';
+      const listHtml = '<' + frame.tag + ' class="' + cls + '"' + startAttr + '>' + inner + '</' + frame.tag + '>';
       if (listStack.length > 0 && listStack[listStack.length - 1].items.length > 0) {
         const parent = listStack[listStack.length - 1];
         parent.items[parent.items.length - 1].blocks.push(listHtml);
@@ -794,19 +795,20 @@ function renderMdSnippet(md, opts = {}) {
     }
   }
 
-  function pushListItem(tag, indent, contentHtml) {
+  function pushListItem(tag, indent, contentHtml, startNum = 1) {
+    const olStart = tag === 'ol' ? (Number(startNum) || 1) : 1;
     if (listStack.length === 0) {
-      listStack.push({ tag, indent, items: [] });
+      listStack.push({ tag, indent, start: olStart, items: [] });
     } else {
       let top = listStack[listStack.length - 1];
       if (indent > top.indent) {
-        listStack.push({ tag, indent, items: [] });
+        listStack.push({ tag, indent, start: olStart, items: [] });
       } else {
         if (indent < top.indent) closeLists(indent);
         top = listStack[listStack.length - 1];
         if (!top || top.tag !== tag || top.indent !== indent) {
           if (top && top.indent === indent) closeLists(indent - 1);
-          listStack.push({ tag, indent, items: [] });
+          listStack.push({ tag, indent, start: olStart, items: [] });
         }
       }
     }
@@ -883,7 +885,8 @@ function renderMdSnippet(md, opts = {}) {
         '<div class="md-callout-head">' + (labels[kind] || kind) + '</div>' +
         '<div>' + bodyLines.join('<br>') + '</div></div>';
     } else {
-      const qHtml = '<blockquote>' + quoteBuf.filter(Boolean).map(l => inlineFmt(l)).join('<br>') + '</blockquote>';
+      const cleanQuoteLine = l => (l.includes('$') ? l : l.replace(/\\+\*/g, '').replace(/\\([\[\]])/g, '$1'));
+      const qHtml = '<blockquote>' + quoteBuf.filter(Boolean).map(l => inlineFmt(cleanQuoteLine(l))).join('<br>') + '</blockquote>';
       if (listStack.length > 0 && quoteIndent >= 2) {
         appendOutput(qHtml, quoteIndent);
       } else {
@@ -1030,7 +1033,7 @@ function renderMdSnippet(md, opts = {}) {
     if (ulMatch) {
       pushListItem('ul', indent < 2 ? 0 : indent, inlineFmt(ulMatch[1]));
     } else if (olMatch) {
-      pushListItem('ol', indent < 2 ? 0 : indent, inlineFmt(olMatch[2]));
+      pushListItem('ol', indent < 2 ? 0 : indent, inlineFmt(olMatch[2]), parseInt(olMatch[1], 10) || 1);
     } else if (listStack.length > 0 && indent >= 2 && !t.startsWith('#') && !/^!\[/.test(t) && !/^(?:-{3,}|\*{3,}|_{3,})$/.test(t)) {
       appendOutput('<p>' + inlineFmt(t) + '</p>', indent);
     } else {
@@ -1143,6 +1146,23 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
     }
   }
   let sec2Md = extractedAuditSections.join('\n\n');
+  if (!opts.humanRefined) {
+    mainMd = mainMd.replace(/(?:^|\n)## (?:深度拆解与复核|针对性追查与回应|拆解与复核)\s*(?=\n|$)/g, '\n');
+  }
+  const thesisRe = /(?:^|\n)(#{2,3}\s+(?:[一二三四五六七八九十]+、)?(?:核心)?观点(与可反驳条件)?\s*\n[\s\S]*?)(?=\n#{2,3}\s+|\n---\s*(?:\n|$)|$)/;
+  const mThesis = mainMd.match(thesisRe);
+  if (mThesis) {
+    const suffix = mThesis[2] || '';
+    const cleanedThesis = mThesis[1].trim()
+      .replace(/^#{2,3}\s+[^\n]+/, '## 核心观点' + suffix)
+      .replace(/^(\s*[-*]\s+)==(?:核心观点|观点|核心判断)==[：:]\s*/gm, '$1')
+      .replace(/^(\s*[-*]\s+)==(?:核心观点|观点|核心判断)[：:]\s*/gm, '$1==')
+      .replace(/^(\s*[-*]\s+)(?:核心观点|观点|核心判断)[：:]\s*/gm, '$1');
+    const restMd = (mainMd.slice(0, mThesis.index) + '\n' + mainMd.slice(mThesis.index + mThesis[0].length))
+      .replace(/\n{3,}/g, '\n\n')
+      .trim();
+    mainMd = cleanedThesis + (restMd ? '\n\n' + restMd : '');
+  }
   mainMd = mainMd.replace(/(^|\n)(###\s+[^\n]+?)(?:（|\()\s*[✅⚠️❌⚠/\s]+(?:）|\))\s*(?=\n|$)/gu, '$1$2');
   const cnOrdinals = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
   const numberedH3Matches = [...mainMd.matchAll(/(^|\n)(###\s+)([一二三四五六七八九十])、\s*/g)];
