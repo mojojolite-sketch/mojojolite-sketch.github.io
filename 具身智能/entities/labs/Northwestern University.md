@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Northwestern University 官网
+- 核心定位与说明：共同作者所属高校主体
 - 关联账号与官方入口：
-  - Official University Site（Northwestern University）：[机构／作者主页](https://www.northwestern.edu/) · 登记对象 `digest-publisher-441aa302ff60a0f66165c859` — Northwestern University 官网
+  - Official Website（Northwestern University）：[机构／作者主页](https://www.northwestern.edu/) · 登记对象 `digest-publisher-441aa302ff60a0f66165c859` — 共同作者所属高校主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -13,7 +13,13 @@
 - 近期关联：通过教员 Ruohan Zhang 深度参与 Stanford University 主导的全身移动操作迭代交互学习项目 I3L（arXiv:2610.17748）。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- ← Ruiyao Xu · 任职 / 隶属 · First Author / PhD Student（rule_verified/verified）
+- ← [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发 [2026-10-09..至今]（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)
 
@@ -31,7 +37,7 @@
   > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

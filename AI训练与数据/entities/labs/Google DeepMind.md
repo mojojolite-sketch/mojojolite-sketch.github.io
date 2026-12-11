@@ -11,6 +11,7 @@
 
 - ← Nishant Ranka · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Rishabh Agarwal · 任职 / 隶属 · Research Scientist / Co-first author（rule_verified/verified）
+- ← Yanfei Chen · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Ted Xiao](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Ted%20Xiao.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Yevgen Chebotar](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Yevgen%20Chebotar.md) · 任职 / 隶属 · Research Scientist (arXiv:2309.13041v1)（rule_verified/verified）
 - ← Pierre Sermanet · 任职 / 隶属（rule_verified/verified）
@@ -20,7 +21,9 @@
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
 - → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
+- → [Northwestern University](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Northwestern%20University.md) · 合作 / 联合研发 [2026-10-09..至今]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
+- ← Chen-Yu Lee · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Open%20X-Embodiment%20Collaboration.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← [Dorsa Sadigh](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Dorsa%20Sadigh.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
@@ -34,6 +37,7 @@
 - ← [Ronak Malde](../people/Ronak%20Malde.md) · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
 - ← [Andy Zeng](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Andy%20Zeng.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
+- ← Tomas Pfister · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Philipp Schmid](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Philipp%20Schmid.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）
 
 

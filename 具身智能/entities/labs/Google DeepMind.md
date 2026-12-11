@@ -12,6 +12,7 @@
 
 - ← Nishant Ranka · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Rishabh Agarwal · 任职 / 隶属 · Research Scientist / Co-first author（rule_verified/verified）
+- ← Yanfei Chen · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Ted Xiao](../people/Ted%20Xiao.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Yevgen Chebotar](../people/Yevgen%20Chebotar.md) · 任职 / 隶属 · Research Scientist (arXiv:2309.13041v1)（rule_verified/verified）
 - ← Pierre Sermanet · 任职 / 隶属（rule_verified/verified）
@@ -21,7 +22,9 @@
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
 - → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
+- → [Northwestern University](../labs/Northwestern%20University.md) · 合作 / 联合研发 [2026-10-09..至今]（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
+- ← Chen-Yu Lee · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← [Dorsa Sadigh](../people/Dorsa%20Sadigh.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
@@ -35,6 +38,7 @@
 - ← [Ronak Malde](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ronak%20Malde.md) · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
 - ← [Andy Zeng](../people/Andy%20Zeng.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
+- ← Tomas Pfister · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Philipp Schmid](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Philipp%20Schmid.md) · 任职 / 隶属 · Staff Engineer / MTS（rule_verified/verified）
 
 
