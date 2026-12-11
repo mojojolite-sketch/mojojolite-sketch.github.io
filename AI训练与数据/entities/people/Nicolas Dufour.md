@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Inria](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Inria.md) · 任职 / 隶属 · Research Collaborator（rule_verified/verified）
+- → Inria · 任职 / 隶属 · Research Collaborator（rule_verified/verified）
 - → ENPC · 任职 / 隶属 · PhD Researcher (IMAGINE Lab)（曾任） [已离任/曾任]（rule_verified/verified）
 
 
