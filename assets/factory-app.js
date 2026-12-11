@@ -212,16 +212,32 @@
         applyFocus();
       });
       n.addEventListener('click', ev => {
+        if (ev.target.closest('a')) return;
         ev.stopPropagation();
         toggleLock({ kind: 'node', id });
+      });
+      n.addEventListener('keydown', ev => {
+        if (ev.target.closest('a')) return;
+        if (ev.key === 'Enter' || ev.key === ' ') {
+          ev.preventDefault();
+          toggleLock({ kind: 'node', id });
+        }
       });
     });
 
     eraBtns.forEach(c => {
       const id = c.getAttribute('data-era');
       c.addEventListener('click', ev => {
+        if (ev.target.closest('a')) return;
         ev.stopPropagation();
         toggleLock({ kind: 'era', id });
+      });
+      c.addEventListener('keydown', ev => {
+        if (ev.target.closest('a')) return;
+        if (ev.key === 'Enter' || ev.key === ' ') {
+          ev.preventDefault();
+          toggleLock({ kind: 'era', id });
+        }
       });
     });
 
@@ -999,7 +1015,7 @@
 
     const endSunOffset = 6 - isoWeekdayMon0(endDate);
     const gridEnd = isoDateOffset(endDate, endSunOffset);
-    const minStart = isoDateOffset(gridEnd, -(24 * 7 - 1));
+    const minStart = isoDateOffset(gridEnd, -(36 * 7 - 1));
     let gridStart = earliestDate < minStart ? earliestDate : minStart;
     gridStart = isoDateOffset(gridStart, -isoWeekdayMon0(gridStart));
 
@@ -1009,25 +1025,26 @@
     }
     const weekCount = Math.max(1, Math.ceil(cells.length / 7));
 
-    // Strict 1:1 uniform pixel mosaic grid (Background + Calendar + Wok + Flames + 28x27 Mojo Jojo)
-    const u = 10.5;
-    const gap = 1.8;
-    const px = u - gap; // 8.7
-    const rx = 1.5;
+    // Strict 1:1 uniform pixel mosaic grid (Top-left 36w Calendar + 19x5 Wok closer up + 27x23 Mojo Jojo)
+    const u = 8.5;
+    const gap = 1.5;
+    const px = u - gap; // 7.0
+    const rx = 1.2;
     const padL = 20;
     const padT = 0;
-    const calCol0 = 3;
-    const calRow0 = 6;
+    const calCol0 = 0;
+    const calRow0 = 1;
     const calCols = weekCount;
-    const wokL = 1;
-    const wokR = calCol0 + calCols + 2;
+    const wokW = 19;
+    const wokR = calCol0 + calCols - 1;
+    const wokL = Math.max(1, wokR - wokW + 1);
     const sprite = DATA.mojo_sprite || {};
-    const mojoW = Number(sprite.w || 28);
-    const mojoH = Number(sprite.h || 27);
-    const mojoCol0 = wokR + 4;
-    const mojoRow0 = 0;
+    const mojoW = Number(sprite.w || 27);
+    const mojoH = Number(sprite.h || 23);
+    const mojoCol0 = wokR + 3;
+    const mojoRow0 = 2;
     const totalCols = mojoCol0 + mojoW + 1;
-    const totalRows = Math.max(27, mojoRow0 + mojoH);
+    const totalRows = Math.max(25, mojoRow0 + mojoH);
     const w = Math.ceil(padL + totalCols * u - gap);
     const h = Math.ceil(padT + totalRows * u - gap);
 
@@ -1037,6 +1054,20 @@
     calSvgEl.setAttribute('viewBox', `0 0 ${w} ${h}`);
     calSvgEl.setAttribute('tabindex', '0');
     calSvgEl.innerHTML = '';
+
+    // Clean up any existing timers before wiring fresh SVG layers
+    if (state.calSimmerTimer) {
+      clearInterval(state.calSimmerTimer);
+      state.calSimmerTimer = null;
+    }
+    if (state.calTossTimers && state.calTossTimers.length) {
+      state.calTossTimers.forEach(t => clearTimeout(t));
+      state.calTossTimers = [];
+    }
+    if (state.calBubbleTimer) {
+      clearTimeout(state.calBubbleTimer);
+      state.calBubbleTimer = null;
+    }
 
     // Layer 0: Shared background pixel matrix pattern
     const defs = document.createElementNS(NS, 'defs');
@@ -1058,6 +1089,7 @@
     }));
 
     const pxRect = (parent, col, row, fill, cls) => {
+      if (row < 0 || row >= totalRows || col < 0 || col >= totalCols) return;
       const attrs = {
         x: (padL + col * u).toFixed(1),
         y: (padT + row * u).toFixed(1),
@@ -1070,16 +1102,16 @@
       parent.appendChild(makeSvgEl(NS, 'rect', attrs));
     };
 
-    // Axis labels anchored cleanly to 1u grid rows/cols
+    // Axis labels anchored cleanly to top-left calendar rows/cols
     [0, 2, 4].forEach(wd => {
       const lbl = ['一', '', '三', '', '五', '', ''][wd];
-      const ty = padT + (calRow0 + wd) * u + px * 0.85;
+      const ty = padT + (calRow0 + wd) * u + px * 0.88;
       calSvgEl.appendChild(makeSvgEl(NS, 'text', {
-        x: 2, y: ty.toFixed(1), 'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
+        x: 2, y: ty.toFixed(1), 'font-size': 9, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
       }, lbl));
     });
 
-    const monthY = padT + (calRow0 - 1) * u + 3;
+    const monthY = 7.4;
     let lastMonth = '';
     let lastLabelWk = -99;
     for (let wk = 0; wk < weekCount; wk += 1) {
@@ -1088,84 +1120,234 @@
       const mon = dWeek.slice(0, 7);
       if (mon !== lastMonth) {
         lastMonth = mon;
+        if (wk === 0 && cells[2 * 7] && cells[2 * 7].slice(0, 7) !== mon) continue;
         if (wk - lastLabelWk < 3) continue;
         lastLabelWk = wk;
         const monNum = Number(dWeek.slice(5, 7));
         calSvgEl.appendChild(makeSvgEl(NS, 'text', {
           x: (padL + (calCol0 + wk) * u).toFixed(1), y: monthY.toFixed(1),
-          'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
+          'font-size': 9, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
         }, `${monNum}月`));
       }
     }
 
-    const decorG = makeSvgEl(NS, 'g', { class: 'wb-cal-wok-decor', 'pointer-events': 'none', 'aria-hidden': 'true' });
-
-    // Layer 1: Pixel-art roaring flames underneath the wok belly (rows 21..26)
-    const fStart = wokL + 6;
-    const fEnd = wokR - 6;
-    const fCenter = (fStart + fEnd) * 0.5;
-    for (let c = fStart; c <= fEnd; c += 1) {
-      const norm = Math.abs(c - fCenter) / Math.max(1, (fEnd - fStart) * 0.5);
-      const lick = ((c * 7) % 3 === 0 ? 1 : 0) + ((c % 4 === 1) ? 1 : 0);
-      const topR = Math.min(24, 21 + Math.floor(norm * 2) + lick);
-      for (let r = topR; r <= 26; r += 1) {
-        let color = '#e55925';
-        if (r === topR && (c % 2 === 0 || norm > 0.72)) color = '#1b1f1c';
-        else if (r >= 23 && norm < 0.72) color = (r >= 25 && norm < 0.42) ? '#fff3b0' : '#f6c945';
-        pxRect(decorG, c, r, color);
-      }
-    }
-
-    // Layer 2: Pixel-art cast-iron wok cradling the calendar (rows 15..20) + handle into Mojo's fist
-    pxRect(decorG, wokL - 1, 15, '#1b1f1c');
-    pxRect(decorG, wokL - 1, 16, '#1b1f1c');
-    // Wok handle connecting right side of wok (wokR, row 18) smoothly down-right into Mojo's fist
-    const fistAbsCol = mojoCol0 + Number(sprite.fist_col || 5);
-    const fistAbsRow = mojoRow0 + Number(sprite.fist_row || 22);
-    for (let c = wokR; c <= fistAbsCol; c += 1) {
-      const t = (c - wokR) / Math.max(1, fistAbsCol - wokR);
-      const hr = Math.round(18 + t * ((fistAbsRow - 1) - 18));
-      pxRect(decorG, c, hr, '#1b1f1c');
-      pxRect(decorG, c, hr + 1, '#343a40');
-    }
-    for (let r = 15; r <= 20; r += 1) {
-      const inset = r <= 15 ? 0 : (r - 15);
-      const c0 = wokL + Math.max(0, inset - 1);
-      const c1 = wokR - Math.max(0, inset - 1);
-      for (let c = c0; c <= c1; c += 1) {
-        let fill = '#343a40';
-        if (r === 15) {
-          fill = (c === c0 || c === c1) ? '#1b1f1c' : '#68737d';
-        } else if (r === 20 || c === c0 || c === c1) {
-          fill = '#1b1f1c';
-        }
-        pxRect(decorG, c, r, fill);
-      }
-    }
-
-    // Sizzling green pixel ingredients tumbling into wok & popping near Mojo's spatula
-    [
-      [calCol0 + 4, 13, 'var(--cal-2)'],
-      [calCol0 + 10, 14, 'var(--cal-3)'],
-      [calCol0 + 16, 13, 'var(--cal-4)'],
-      [calCol0 + 21, 14, 'var(--cal-2)'],
-      [wokR + 1, 5, 'var(--cal-2)'],
-      [wokR + 3, 7, 'var(--cal-3)'],
-      [wokR + 2, 10, 'var(--cal-1)'],
-    ].forEach(([sc, sr, sf]) => pxRect(decorG, sc, sr, sf));
-
-    // Layer 4: 1998 PPG Mojo Jojo pixel-art sprite rendered directly on the shared 1u matrix
-    const mojoPal = sprite.palette || {};
-    (sprite.rows || []).forEach((rowStr, rIdx) => {
-      for (let cIdx = 0; cIdx < rowStr.length; cIdx += 1) {
-        const ch = rowStr[cIdx];
-        if (ch === '.' || !mojoPal[ch]) continue;
-        pxRect(decorG, mojoCol0 + cIdx, mojoRow0 + rIdx, mojoPal[ch]);
-      }
+    // Persistent Layer 1: Dynamic Wok + Flames + 27x26 Mojo Jojo scene (updated in-place on beat/state/toss)
+    const decorG = makeSvgEl(NS, 'g', {
+      class: 'wb-cal-wok-decor',
+      id: 'wb-cal-scene',
+      'pointer-events': 'none',
+      'aria-hidden': 'true',
     });
     calSvgEl.appendChild(decorG);
 
-    // Layer 3: Interactive 1x1 green calendar day squares (exact same px x px and rx as all pixels)
+    const mojoPal = sprite.palette || {};
+    const mojoPoses = sprite.poses || {};
+    const simmerRows = mojoPoses.simmer || sprite.rows || [];
+    const deadpanRows = mojoPoses.deadpan || simmerRows;
+    const tossRows = mojoPoses.toss || simmerRows;
+
+    const getRestMode = () => {
+      if (!state.calLockedDate) return 'simmer';
+      const info = calDays[state.calLockedDate];
+      const lvl = info ? Number(info.level || 1) : 0;
+      if (lvl <= 0) return 'deadpan';
+      if (lvl >= 3) return 'wok_hei';
+      return 'simmer';
+    };
+
+    const sceneState = { mode: getRestMode(), flameTick: 0, tossing: false };
+
+    function drawCookScene(mode, opts) {
+      const tossDy = (opts && opts.tossDy) || 0;
+      const wokTilt = (opts && opts.wokTilt) || 0;
+      const mojoDy = (opts && opts.mojoDy) || 0;
+      const flameTick = (opts && opts.flameTick) || 0;
+      const sparkLift = (opts && opts.sparkLift) || 0;
+      decorG.innerHTML = '';
+
+      // 1a. Flames / Deadpan Smoke underneath wok belly (totalRows = 25, wok rows 12..16)
+      const fStart = wokL + 4;
+      const fEnd = wokR - 4;
+      const fCenter = (fStart + fEnd) * 0.5;
+      if (mode === 'deadpan') {
+        [
+          [wokL + 6, 18, '#9ca3ab'],
+          [wokL + 9, 19, '#b9b4a7'],
+          [wokL + 12, 18, '#9ca3ab'],
+          [wokL + 5, 10, '#b9b4a7'],
+          [wokL + 8, 9, '#ebeae2'],
+          [wokL + 13, 10, '#b9b4a7'],
+        ].forEach(([sc, sr, hx]) => pxRect(decorG, sc, sr, hx));
+      } else if (mode === 'wok_hei') {
+        const fS2 = wokL + 2;
+        const fE2 = wokR - 2;
+        const fC2 = (fS2 + fE2) * 0.5;
+        for (let c = fS2; c <= fE2; c += 1) {
+          const norm = Math.abs(c - fC2) / Math.max(1, (fE2 - fS2) * 0.5);
+          const lick = ((c + flameTick) % 2 === 0) ? 1 : 0;
+          const topR = Math.min(21, 17 + Math.floor(norm * 2.0) + lick);
+          for (let r = topR; r <= 23; r += 1) {
+            let color = '#e55925';
+            if (r === topR && norm > 0.55) color = '#1b1f1c';
+            else if (r >= 21 && norm < 0.52) color = '#fff3b0';
+            else if (r >= 19 && norm < 0.85) color = '#f6c945';
+            pxRect(decorG, c, r, color);
+          }
+        }
+        [
+          [wokL - 1, 10, '#f6c945'],
+          [wokR, 10, '#fff3b0'],
+          [wokL + 1, 9, '#e55925'],
+        ].forEach(([sc, sr, hx]) => pxRect(decorG, sc, sr, hx));
+      } else {
+        const lift = tossDy < 0 ? 1 : 0;
+        for (let c = fStart; c <= fEnd; c += 1) {
+          const norm = Math.abs(c - fCenter) / Math.max(1, (fEnd - fStart) * 0.5);
+          const lick = ((c * 7 + flameTick) % 3 === 0) ? 1 : 0;
+          const topR = Math.min(21, 18 - lift + Math.floor(norm * 1.6) + lick);
+          for (let r = topR; r <= 23; r += 1) {
+            let color = '#e55925';
+            if (r === topR && (c % 2 === 0 || norm > 0.72)) color = '#1b1f1c';
+            else if (r >= 22 && norm < 0.45) color = '#fff3b0';
+            else if (r >= 20 && norm < 0.75) color = '#f6c945';
+            pxRect(decorG, c, r, color);
+          }
+        }
+      }
+
+      // 1b. Animated cast-iron wok close underneath calendar (rows 12..16) + handle into Mojo's fist
+      const wokTop = 12 + tossDy;
+      const wokMid = Math.floor((wokL + wokR) * 0.5);
+      const earDy = (wokTilt === 1) ? -1 : 0;
+      pxRect(decorG, wokL - 1, wokTop + earDy, '#1b1f1c');
+      pxRect(decorG, wokL - 1, wokTop + 1 + earDy, '#1b1f1c');
+
+      const useTossPose = tossDy < 0 || mojoDy < 0;
+      const poseRows = mode === 'deadpan' ? deadpanRows : (useTossPose ? tossRows : simmerRows);
+      const fistAbsCol = mojoCol0 + Number(sprite.fist_col || 4);
+      const fistAbsRow = mojoRow0 + mojoDy + (useTossPose ? 16 : Number(sprite.fist_row || 17));
+      const hStart = wokTop + 2;
+      for (let c = wokR; c <= fistAbsCol; c += 1) {
+        const t = (c - wokR) / Math.max(1, fistAbsCol - wokR);
+        const hr = Math.round(hStart + t * ((fistAbsRow - 1) - hStart));
+        pxRect(decorG, c, hr, '#1b1f1c');
+        pxRect(decorG, c, hr + 1, '#343a40');
+      }
+
+      for (let r = wokTop; r < wokTop + 5; r += 1) {
+        const inset = r <= wokTop ? 0 : (r - wokTop);
+        const c0 = wokL + Math.max(0, inset - 1);
+        const c1 = wokR - Math.max(0, inset - 1);
+        for (let c = c0; c <= c1; c += 1) {
+          let fill = '#343a40';
+          if (r === wokTop) {
+            fill = (c === c0 || c === c1) ? '#1b1f1c' : '#68737d';
+          } else if (r === wokTop + 4 || c === c0 || c === c1) {
+            fill = '#1b1f1c';
+          }
+          const tiltOffset = (wokTilt === 1 && c < wokMid) ? -1 : 0;
+          pxRect(decorG, c, r + tiltOffset, fill);
+        }
+      }
+
+      // 1c. Sizzling green pixel sparks bridging calendar row 7 directly into wok rim row 12
+      const sparks = mode === 'deadpan'
+        ? []
+        : mode === 'wok_hei'
+          ? [
+              [wokL + 2, 10 + tossDy, 'var(--cal-3)'],
+              [wokL + 6, 9 + tossDy, 'var(--cal-4)'],
+              [wokL + 10, 8 + tossDy, 'var(--cal-2)'],
+              [wokL + 14, 9 + tossDy, 'var(--cal-4)'],
+              [wokL + 17, 10 + tossDy, 'var(--cal-3)'],
+              [wokR, 9 + tossDy, 'var(--cal-4)'],
+              [wokR + 1, 8 + tossDy, 'var(--cal-2)'],
+              [wokR + 2, 7, 'var(--cal-3)'],
+              [wokL + 12, 10, 'var(--cal-2)'],
+            ]
+          : [
+              [wokL + 3, 10 - Math.min(1, sparkLift), 'var(--cal-2)'],
+              [wokL + 7, 11 - sparkLift, 'var(--cal-3)'],
+              [wokL + 11, 10 - Math.min(1, sparkLift), 'var(--cal-4)'],
+              [wokL + 15, 11 - sparkLift, 'var(--cal-2)'],
+              [wokL + 5, 9 - Math.min(1, sparkLift), 'var(--cal-1)'],
+              [wokR + 1, 10 - Math.min(1, sparkLift), 'var(--cal-2)'],
+              [wokR + 2, 8, 'var(--cal-3)'],
+            ];
+      sparks.forEach(([sc, sr, sf]) => pxRect(decorG, sc, sr, sf));
+
+      // 1d. 27x23 1998 PPG Mojo Jojo sprite
+      poseRows.forEach((rowStr, rIdx) => {
+        for (let cIdx = 0; cIdx < rowStr.length; cIdx += 1) {
+          const ch = rowStr[cIdx];
+          if (ch === '.' || !mojoPal[ch]) continue;
+          pxRect(decorG, mojoCol0 + cIdx, mojoRow0 + mojoDy + rIdx, mojoPal[ch]);
+        }
+      });
+    }
+
+    const reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+    function clearTossTimers() {
+      if (state.calTossTimers && state.calTossTimers.length) {
+        state.calTossTimers.forEach(t => clearTimeout(t));
+        state.calTossTimers = [];
+      }
+      sceneState.tossing = false;
+    }
+
+    function setRestScene(mode) {
+      clearTossTimers();
+      sceneState.mode = mode;
+      drawCookScene(mode, { flameTick: sceneState.flameTick });
+    }
+
+    function triggerOneShotToss(endMode) {
+      clearTossTimers();
+      sceneState.mode = 'wok_hei';
+      if (reducedMotion) {
+        drawCookScene(endMode || 'wok_hei', { tossDy: 0, mojoDy: 0, flameTick: sceneState.flameTick });
+        return;
+      }
+      sceneState.tossing = true;
+      drawCookScene('wok_hei', { tossDy: -1, mojoDy: 0, flameTick: 1 });
+      const t1 = setTimeout(() => {
+        drawCookScene('wok_hei', { tossDy: -1, mojoDy: -1, flameTick: 0 });
+      }, 220);
+      const t2 = setTimeout(() => {
+        drawCookScene('wok_hei', { tossDy: 0, mojoDy: 0, flameTick: 1 });
+      }, 460);
+      const t3 = setTimeout(() => {
+        sceneState.tossing = false;
+        sceneState.mode = endMode || 'wok_hei';
+        drawCookScene(sceneState.mode, { tossDy: 0, mojoDy: 0, flameTick: sceneState.flameTick });
+      }, 720);
+      state.calTossTimers = [t1, t2, t3];
+    }
+
+    drawCookScene(sceneState.mode, { flameTick: 0 });
+
+    const IDLE_BEATS = [
+      { tossDy: 0, wokTilt: 0, sparkLift: 0, flameTick: 0 },
+      { tossDy: 0, wokTilt: 0, sparkLift: 0, flameTick: 1 },
+      { tossDy: 0, wokTilt: 1, sparkLift: 1, flameTick: 0 },
+      { tossDy: -1, wokTilt: 0, sparkLift: 2, flameTick: 1 },
+      { tossDy: 0, wokTilt: 0, sparkLift: 1, flameTick: 0 },
+      { tossDy: 0, wokTilt: 0, sparkLift: 0, flameTick: 1 },
+    ];
+    let beatIdx = 0;
+    if (!reducedMotion) {
+      state.calSimmerTimer = setInterval(() => {
+        if (sceneState.mode !== 'simmer' || sceneState.tossing) return;
+        beatIdx = (beatIdx + 1) % IDLE_BEATS.length;
+        const b = IDLE_BEATS[beatIdx];
+        sceneState.flameTick = b.flameTick;
+        drawCookScene('simmer', b);
+      }, 480);
+    }
+
+    // Persistent Layer 2: Interactive 1x1 green calendar day squares (never rebuilt during beat/hover/toss)
+    const cellsG = makeSvgEl(NS, 'g', { id: 'wb-cal-cells' });
     const levelColor = lvl => `var(--cal-${Math.max(0, Math.min(4, Number(lvl || 0)))})`;
     cells.forEach((dstr, idx) => {
       if (dstr > endDate) return;
@@ -1186,24 +1368,108 @@
         'data-cal-date': dstr,
       });
       rect.addEventListener('mouseenter', () => {
-        if (!state.calLockedDate) showCalPopover(dstr, rect, false);
+        if (!state.calLockedDate) {
+          showCalPopover(dstr, rect, false);
+          if (lvl <= 0) setRestScene('deadpan');
+          else if (lvl >= 3) triggerOneShotToss('wok_hei');
+          else setRestScene('simmer');
+        }
       });
       rect.addEventListener('mouseleave', () => {
         hideCalPopover(false);
+        setRestScene(getRestMode());
       });
       rect.addEventListener('click', ev => {
         ev.stopPropagation();
         const sameLocked = state.calLockedDate === dstr;
         state.calDate = dstr;
         state.calLockedDate = sameLocked ? null : dstr;
-        calSvgEl.querySelectorAll('.wb-cal-cell').forEach(c => {
+        cellsG.querySelectorAll('.wb-cal-cell').forEach(c => {
           c.classList.toggle('is-selected', c.getAttribute('data-cal-date') === dstr);
         });
-        if (state.calLockedDate) showCalPopover(dstr, rect, true);
-        else hideCalPopover(true);
+        if (state.calLockedDate) {
+          showCalPopover(dstr, rect, true);
+          if (lvl >= 3) triggerOneShotToss('wok_hei');
+          else if (lvl <= 0) setRestScene('deadpan');
+          else setRestScene('simmer');
+        } else {
+          hideCalPopover(true);
+          setRestScene('simmer');
+        }
       });
-      calSvgEl.appendChild(rect);
+      cellsG.appendChild(rect);
     });
+    calSvgEl.appendChild(cellsG);
+
+    // Layer 3: Mojo Jojo comic speech bubble ("Mojojojo!") + transparent click hitbox (NO persistent badge)
+    const bubbleW = 84;
+    const bubbleH = 16;
+    const bubbleX = Math.round(padL + (mojoCol0 + mojoW * 0.48) * u - bubbleW * 0.5);
+    const bubbleY = 1;
+    const tailX = bubbleX + Math.round(bubbleW * 0.48);
+    const bubbleG = makeSvgEl(NS, 'g', {
+      class: 'wb-mojo-bubble',
+      id: 'wb-mojo-bubble',
+      'pointer-events': 'none',
+      'aria-live': 'polite',
+    });
+    bubbleG.appendChild(makeSvgEl(NS, 'rect', {
+      x: bubbleX, y: bubbleY, width: bubbleW, height: bubbleH, rx: 3,
+      fill: '#ffffff', stroke: '#1b1f1c', 'stroke-width': 1.2,
+    }));
+    bubbleG.appendChild(makeSvgEl(NS, 'polygon', {
+      points: `${tailX - 4},${bubbleY + bubbleH - 0.5} ${tailX + 4},${bubbleY + bubbleH - 0.5} ${tailX},${bubbleY + bubbleH + 4}`,
+      fill: '#ffffff', stroke: '#1b1f1c', 'stroke-width': 1.2,
+    }));
+    bubbleG.appendChild(makeSvgEl(NS, 'line', {
+      x1: tailX - 3.5, y1: bubbleY + bubbleH - 0.3, x2: tailX + 3.5, y2: bubbleY + bubbleH - 0.3,
+      stroke: '#ffffff', 'stroke-width': 1.8,
+    }));
+    bubbleG.appendChild(makeSvgEl(NS, 'text', {
+      x: bubbleX + bubbleW * 0.5,
+      y: bubbleY + 11.4,
+      'text-anchor': 'middle',
+      'font-size': 10,
+      'font-weight': 700,
+      'font-family': 'var(--font-mono)',
+      fill: '#1b1f1c',
+    }, 'Mojojojo!'));
+    calSvgEl.appendChild(bubbleG);
+
+    const mojoHit = makeSvgEl(NS, 'rect', {
+      class: 'wb-mojo-hit',
+      x: (padL + mojoCol0 * u).toFixed(1),
+      y: (padT + mojoRow0 * u).toFixed(1),
+      width: (mojoW * u).toFixed(1),
+      height: (mojoH * u).toFixed(1),
+      fill: 'transparent',
+      role: 'button',
+      tabindex: '0',
+      'aria-label': '点击 Mojo Jojo 触发台词 Mojojojo!',
+    });
+
+    function triggerMojoRoar() {
+      triggerOneShotToss(getRestMode());
+      bubbleG.classList.add('is-open');
+      if (state.calBubbleTimer) clearTimeout(state.calBubbleTimer);
+      state.calBubbleTimer = setTimeout(() => {
+        bubbleG.classList.remove('is-open');
+        state.calBubbleTimer = null;
+      }, 2100);
+    }
+
+    mojoHit.addEventListener('click', ev => {
+      ev.stopPropagation();
+      triggerMojoRoar();
+    });
+    mojoHit.addEventListener('keydown', ev => {
+      if (ev.key === 'Enter' || ev.key === ' ') {
+        ev.preventDefault();
+        ev.stopPropagation();
+        triggerMojoRoar();
+      }
+    });
+    calSvgEl.appendChild(mojoHit);
   }
 
   function initActivityCalendar() {

@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 254 | 153 | 117 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 189 | 309 | 144 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 16 | 19 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 254 | 154 | 118 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 189 | 310 | 145 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 17 | 20 | 20 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 91 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -340,7 +340,7 @@
 | Tianyuan Dai | — | 待补 | 1 | 0 | 6 | — | [查看档案](people/Tianyuan%20Dai.md) |
 | Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [HuB: Learning Extreme Humanoid Balance](https://arxiv.org/abs/2505.07294) | 1 | 1 | 2 | — | [查看档案](people/Tong%20Zhang.md) |
 | Tony Tao | [个人学术主页](https://tony-tao.com/) | [Pixel-UMI: Learning Environment-Aware Whole-B…](https://arxiv.org/abs/2611.03647) | 1 | 1 | 2 | CMU 具身机器人研究员，共同发布 Pixel 与 Pixel-UMI 系统。 | [查看档案](people/Tony%20Tao.md) |
-| Tony Z. Zhao | [X](https://x.com/tonyzzhao) | [Tony Zhao (@tonyzzhao): We almost cancelled B…](https://x.com/tonyzzhao/status/2128958564257677754) | 1 | 1 | 3 | CEO 一手技术复盘与观点发布账号 | [查看档案](people/Tony%20Z.%20Zhao.md) |
+| Tony Z. Zhao | [X](https://x.com/tonyzzhao) | [Tony Zhao (@tonyzzhao): We almost cancelled B…](https://x.com/tonyzzhao/status/2128958564257677754) +1 | 2 | 2 | 4 | 对齐库内已登记主体 Tony Z. Zhao | [查看档案](people/Tony%20Z.%20Zhao.md) |
 | tonyzhaozh (Tony Z. Zhao) | [GitHub](https://github.com/tonyzhaozh) | [Learning Fine-Grained Bimanual Manipulation w…](https://arxiv.org/abs/2304.13705) | 1 | 1 | 2 | Action Chunking with Transformers 开源实现 | [查看档案](people/tonyzhaozh%20%28Tony%20Z.%20Zhao%29.md) |
 | Trevor Darrell | [个人学术主页](https://people.eecs.berkeley.edu/~trevor/) | [Visual Imitation Enables Contextual Humanoid …](https://arxiv.org/abs/2505.03729) +2 | 3 | 3 | 7 | 复用库内已有 Trevor Darrell 主体 | [查看档案](people/Trevor%20Darrell.md) |
 | Tsung-Yi Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Tsung-Yi%20Lin.md) |
@@ -547,7 +547,7 @@
 | standardagents | [GitHub](https://github.com/standardagents) | [JevPilot: A playable Three.js driving simulat…](https://github.com/standardagents/jevpilot) | 1 | 1 | 4 | — | [查看档案](companies/standardagents.md) |
 | Stereolabs | [Official Website](https://www.stereolabs.com/) | [Stereolabs Launches ZED Box 2 Series for Phys…](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) +1 | 1 | 2 | 2 | 同主体官网入口。 | [查看档案](companies/Stereolabs.md) |
 | sudo robotics (@sudo\_robotics) | [X](https://x.com/sudo_robotics)、[YouTube](https://www.youtube.com/@SudoRobotics) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) | 1 | 1 | 2 | 苏度科技官方 X 账号 苏度科技官方 YouTube 频道 | [查看档案](companies/sudo%20robotics%20%28%40sudo_robotics%29.md) |
-| Sunday Robotics | [Official Website](https://www.sunday.ai/) | [Bringing Intelligence Home: The Full Stack Be…](https://www.sunday.ai/blog/beta) +3 | 1 | 4 | 3 | ACT-1 与 Skill Capture Glove 技术首发主体 | [查看档案](companies/Sunday%20Robotics.md) |
+| Sunday Robotics | [Official Website](https://www.sunday.ai/) | [Bringing Intelligence Home: The Full Stack Be…](https://www.sunday.ai/blog/beta) +4 | 2 | 5 | 4 | 对齐库内已登记主体 Sunday Robotics | [查看档案](companies/Sunday%20Robotics.md) |
 | T2-z Project Page | [GitHub Pages](https://t2-z-latent-optimization.github.io/) | [T2-z: Test-Time Optimization of Environment L…](https://arxiv.org/abs/2610.22364v1) | 1 | 1 | 3 | — | [查看档案](companies/T2-z%20Project%20Page.md) |
 | T2-z-latent-optimization | [GitHub](https://github.com/T2-z-latent-optimization) | [T2-z: Test-Time Optimization of Environment L…](https://github.com/T2-z-latent-optimization/T2-z) | 1 | 1 | 3 | — | [查看档案](companies/T2-z-latent-optimization.md) |
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan)、[official\_site](https://tairos.tencent.com/) | [Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) +1 | 1 | 2 | 3 | 腾讯混元与 Robotics X 联合开源主入口 腾讯具身智能开放平台主入口 | [查看档案](companies/Tencent%20Robotics%20X.md) |
@@ -642,6 +642,7 @@
 | Scale Venture Partners | [Official Website](https://www.scalevp.com/) | [What it will take to win in robotics \| Insigh…](https://www.scalevp.com/blog/what-it-will-take-to-win-in-robotics) | 1 | 1 | 2 | Scale Venture Partners 机构官网 | [查看档案](funds/Scale%20Venture%20Partners.md) |
 | Slow Ventures | [Official Website](https://slow.co/) | [There is no internet for robots (99% Derisibl…](https://99d.substack.com/p/building-the-robot-corpus) | 1 | 1 | 2 | — | [查看档案](funds/Slow%20Ventures.md) |
 | SoftBank Group Corp. | [Official Website](https://group.softbank/) | [Acquisition of ABB Ltd’s Robotics Business](https://group.softbank/en/news/press/20251008) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
+| South Park Commons | [Official Website](https://www.southparkcommons.com/) | [Why the Future of Robotics Starts With Laundr…](https://www.youtube.com/watch?v=15veevmbVAM) | 1 | 1 | 1 | SPC 机构官网 | [查看档案](funds/South%20Park%20Commons.md) |
 | Tola Capital | [Tola Capital Official Website](https://tolacapital.com/) | [CORRECTING and REPLACING Waymo, Google and Mi…](https://www.businesswire.com/news/home/20261022672609/en/) +2 | 3 | 3 | 5 | 专注企业级数据与 AI 基础设施的西雅图/硅谷风险投资机构，早期投资支持 Maxinsights。 | [查看档案](funds/Tola%20Capital.md) |
 | Union Square Ventures (@usv) | [X](https://x.com/usv) | [Physical Vibe Coding: Our Investment in Mache…](https://www.usv.com/writing/physical-vibe-coding-our-investment-in-machenta) | 1 | 1 | 1 | USV 官方发布通道 | [查看档案](funds/Union%20Square%20Ventures%20%28%40usv%29.md) |
 | Union Square Ventures (USV) | [Official Website](https://www.usv.com/) | [Physical Vibe Coding: Our Investment in Mache…](https://www.usv.com/writing/physical-vibe-coding-our-investment-in-machenta) | 1 | 1 | 1 | 与 Creandum 联合领投 Machenta \$40M 种子轮 | [查看档案](funds/Union%20Square%20Ventures%20%28USV%29.md) |

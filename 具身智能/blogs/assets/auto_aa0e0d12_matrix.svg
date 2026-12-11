@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="526" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">CROSS-CHECK MATRIX · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Sunday Robotics vs 通用多模态推理控制 vs 纯第一视角人类视频迁移路线</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比</text>
+  <rect x="34.0" y="96" width="285.3" height="368" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="34.0" y="96" width="285.3" height="5" rx="2" fill="#2B4C6F"/>
+  <text x="50.0" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">Sunday Robotics（全栈硬件 + 手套数采 +</text>
+  <text x="50.0" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">ACT…</text>
+  <text x="50.0" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">数据形态与保真度</text>
+  <text x="50.0" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">美国 1,000+ 人佩戴 Skill Capture Glove 采集</text>
+  <text x="50.0" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">手指关节、位姿与力信号，1:1 映射 Memo 三指</text>
+  <text x="50.0" y="214.0" fill="#2E322F" font-size="11.8" font-weight="400">手</text>
+  <line x1="50.0" y1="236" x2="303.3" y2="236" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="250.0" fill="#5A554C" font-size="11.2" font-weight="400">部署架构与延迟</text>
+  <text x="50.0" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">实测家庭 Wi-Fi 上行受限后数天内蒸馏为本体端</text>
+  <text x="50.0" y="282.0" fill="#2E322F" font-size="11.8" font-weight="400">侧本地推理，支持连续真实家庭运行</text>
+  <line x1="50.0" y1="304" x2="303.3" y2="304" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="318.0" fill="#5A554C" font-size="11.2" font-weight="400">实证可靠性与边界</text>
+  <text x="50.0" y="334.0" fill="#2E322F" font-size="11.8" font-weight="400">7 月实验室 785 次 99.1% 按件成功；12 月 20</text>
+  <text x="50.0" y="350.0" fill="#2E322F" font-size="11.8" font-weight="400">户家庭 Beta 99.8% 时间无遥操作，当前收敛至</text>
+  <text x="50.0" y="366.0" fill="#2E322F" font-size="11.8" font-weight="400">叠衣单一任务</text>
+  <line x1="50.0" y1="388" x2="303.3" y2="388" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="50.0" y="402.0" fill="#5A554C" font-size="11.2" font-weight="400">商业与工程成本</text>
+  <text x="50.0" y="418.0" fill="#2E322F" font-size="11.8" font-weight="400">承担加州自建产线、50 小时老化、千人采集运</text>
+  <text x="50.0" y="434.0" fill="#2E322F" font-size="11.8" font-weight="400">维与现场交付重资产</text>
+  <rect x="337.3" y="96" width="285.3" height="368" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="337.3" y="96" width="285.3" height="5" rx="2" fill="#1E563A"/>
+  <text x="353.3" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">通用多模态推理控制（以 GPT-6 Astra 零样</text>
+  <text x="353.3" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">本方案为代表）</text>
+  <text x="353.3" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">数据形态与保真度</text>
+  <text x="353.3" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">依赖互联网通用多模态语料与空间推理，零微调</text>
+  <text x="353.3" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">直接输出末端位姿或逆运动学目标</text>
+  <line x1="353.3" y1="220" x2="606.7" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">部署架构与延迟</text>
+  <text x="353.3" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">云端大模型调用单步延迟达 13.37–18.56 秒（</text>
+  <text x="353.3" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">RoboLab-120），仿真需暂停等待 API</text>
+  <line x1="353.3" y1="288" x2="606.7" y2="288" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="302.0" fill="#5A554C" font-size="11.2" font-weight="400">实证可靠性与边界</text>
+  <text x="353.3" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">RoboLab-120 Agentic 74.8%（约 36.40 美元/</text>
+  <text x="353.3" y="334.0" fill="#2E322F" font-size="11.8" font-weight="400">回合）；HandsOn 20-DoF 灵巧操作零样本</text>
+  <text x="353.3" y="350.0" fill="#2E322F" font-size="11.8" font-weight="400">7.73%</text>
+  <line x1="353.3" y1="372" x2="606.7" y2="372" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="353.3" y="386.0" fill="#5A554C" font-size="11.2" font-weight="400">商业与工程成本</text>
+  <text x="353.3" y="402.0" fill="#2E322F" font-size="11.8" font-weight="400">无需自建整机硬件，但高昂 token 费用与云端</text>
+  <text x="353.3" y="418.0" fill="#2E322F" font-size="11.8" font-weight="400">延迟限制端到端实时控制</text>
+  <rect x="640.7" y="96" width="285.3" height="368" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <rect x="640.7" y="96" width="285.3" height="5" rx="2" fill="#945610"/>
+  <text x="656.7" y="124.0" fill="#1F2421" font-size="13.5" font-weight="700">纯第一视角人类视频迁移路线（Ego Video</text>
+  <text x="656.7" y="143.0" fill="#1F2421" font-size="13.5" font-weight="700">预训练）</text>
+  <text x="656.7" y="166.0" fill="#5A554C" font-size="11.2" font-weight="400">数据形态与保真度</text>
+  <text x="656.7" y="182.0" fill="#2E322F" font-size="11.8" font-weight="400">低成本获取海量人类第一视角日常视频，受手物</text>
+  <text x="656.7" y="198.0" fill="#2E322F" font-size="11.8" font-weight="400">遮挡限制难以直接反推接触力与精确指姿</text>
+  <line x1="656.7" y1="220" x2="910.0" y2="220" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="234.0" fill="#5A554C" font-size="11.2" font-weight="400">部署架构与延迟</text>
+  <text x="656.7" y="250.0" fill="#2E322F" font-size="11.8" font-weight="400">需额外结合真机遥操作或对齐模块完成跨本体动</text>
+  <text x="656.7" y="266.0" fill="#2E322F" font-size="11.8" font-weight="400">作空间映射，端侧部署延迟取决于下游策略</text>
+  <line x1="656.7" y1="288" x2="910.0" y2="288" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="302.0" fill="#5A554C" font-size="11.2" font-weight="400">实证可靠性与边界</text>
+  <text x="656.7" y="318.0" fill="#2E322F" font-size="11.8" font-weight="400">可泛化至多样语义与长程规划先验，但毫米级力</text>
+  <text x="656.7" y="334.0" fill="#2E322F" font-size="11.8" font-weight="400">控（如抓双酒杯、拧螺丝）最后 1% 稳定性尚待</text>
+  <text x="656.7" y="350.0" fill="#2E322F" font-size="11.8" font-weight="400">实证</text>
+  <line x1="656.7" y1="372" x2="910.0" y2="372" stroke="#D8D0C0" stroke-width="1" opacity="0.5"/>
+  <text x="656.7" y="386.0" fill="#5A554C" font-size="11.2" font-weight="400">商业与工程成本</text>
+  <text x="656.7" y="402.0" fill="#2E322F" font-size="11.8" font-weight="400">数据获取边际成本低，但真机最后一毫米硬件适</text>
+  <text x="656.7" y="418.0" fill="#2E322F" font-size="11.8" font-weight="400">配与长尾失效兜底仍需全栈补课</text>
+  <text x="34.0" y="490.0" fill="#5A554C" font-size="12.2" font-weight="400">依据 Sunday Robotics CEO最新访谈：具身做到95%很容易，有GPT也绕不开真实部署 原文表格自动编译</text>
+</svg>
