@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 [本地原件归档](../../../raw/0bdbf4eb581d02d13f2f24675774be00fcf0ac709ea4c78a9ce374ba153f3f99) · 固定材料版本 `digest-material-0bdbf4eb581d02d13f2f24675774be00fcf0ac709ea4c78a9ce374ba153f3f99@1` · [一手原站](https://www.youtube.com/watch?v=W0hCs45h6QY) · [触发线索（晚点再听LaterCast）](https://mp.weixin.qq.com/s/QiXeVPsWMDrZ8p3KixI44w)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Circleback 是什么（核心定义）==：面向团队协作的 AI-powered 会议纪要与组织对话记忆平台（AI-powered meeting notes and automations），在工程上以跨平台 Swift 原生音视频采集引擎（macOS ScreenCaptureKit 与 Windows OBSKit/libobs）实现免 Bot 会议录制，再经分段 MP4 流式持久化、多模态屏幕读取与覆盖会议/日历/邮件的远程 MCP 服务（Circleback CLI 与 API 并行），将分散对话转化为可溯源纪要、自动派发行动项及外部 AI 助手可调用的实时上下文。

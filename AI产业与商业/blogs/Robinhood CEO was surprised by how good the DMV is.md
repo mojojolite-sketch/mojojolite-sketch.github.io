@@ -26,8 +26,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4) · 固定材料版本 `digest-material-5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4@1` · [一手原站](https://sources.news/p/robinhood-ceo-ai-trading) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/2fjGSFJ60xo)
 
-## 深度拆解与复核
-
 - 口径与利益：本条原卡片为 Alex Heath 主理播客 Sources 发布的 YouTube Short 切片（2fjGSFJ60xo，2026-11-29 抓取；赞助方列出 Atlassian、Granola、Mercury 与 Framer），追溯其完整母节目为 2026-10-13 在 [sources.news 原站](https://sources.news/p/robinhood-ceo-ai-trading) 首发的《Robinhood’s CEO on letting AI trade your money》，受访者为 Robinhood 联合创始人兼 CEO Vlad Tenev。Tenev 作为零售券商掌门人，其核心商业利益在于提高散户交易活跃度、留存资产规模及拓宽 Robinhood Ventures、预测市场与代币化资产的变现空间，因此有强动机把 AI 代理交易与一级市场私募大众化包装为“赋权散户”。同时必须优先披露实证缺口：由于原 YouTube Short（2fjGSFJ60xo）触发机器人验证拦截无法提取逐字稿，且原站完整逐字稿位于 Substack 付费墙后，标题所涉“DMV 意外高效”片段（外部检索索引提示为 Tenev 谈及在加州 Redwood City DMV 办理 Real ID 体验顺畅的插曲）未见于原站免费精华文本；以下机制拆解严格锚定原站免费全文（3,020 字符）与公开 12 章节索引（00:00–55:40），对 DMV 片段不作超出公开标题与索引范围的逐字补写。
 
 ### 一、业务切口与核心机制：独立代理账户隔离、差异化数据源与“AI 所有权缺口”

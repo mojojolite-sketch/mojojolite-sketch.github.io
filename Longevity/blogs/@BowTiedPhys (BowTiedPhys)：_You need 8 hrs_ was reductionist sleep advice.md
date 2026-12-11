@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/0bb3ff52c49f5e41a45bc7ad61c76993e3f891713e4398d87dff491ce834944e) · 固定材料版本 `digest-material-0bb3ff52c49f5e41a45bc7ad61c76993e3f891713e4398d87dff491ce834944e@1` · [一手原站](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) · [触发线索（X (@BowTiedPhys)）](https://x.com/BowTiedPhys/status/2124176007879942358)
 
-## 深度拆解与复核
-
 ==核心结论==：对中老年人群而言，「每人每晚必须睡满 8 小时」确实是对睡眠医学的过度简化——[PLOS Medicine 2026-09-17 论文](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005213)（[PMC13585268 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13585268/)）基于 UK Biobank 95,559 人客观腕部加速度计数据与 8.9 年中位随访证明，86 个呈显著非线性关系的疾病表型中，有 69 个最低风险点集中在 6–8 小时窗口（推文配图所列 9 种高发疾病谷底分布在 6.57h–7.53h）；且真正与长期疾病风险强绑定的是 REM 睡眠充足度（83 项 Bonferroni 显著保护关联）与极端短睡（<5 小时贡献 41 项显著升险关联中的 37 项），而非盲目拉长总睡眠至 8 小时以上。
 
 口径与利益披露：触发推文来自匿名健身科普账号 `@BowTiedPhys`（3.89 万粉丝），本身无学术背书，仅作线索入口；正文全部事实与图表均穿透核验自上游一手同行评审论文 Luo et al. (PLOS Medicine, 2026-09-17)。该研究由首都医科大学公共卫生学院（Rui Chen 通讯）与北京大学公共卫生学院联合完成，获国家自然科学基金（82025031、82230109）、北京市杰青（JWZQ20240101024）及首都医学科学创新中心（CX23YZ01）资助，无商业可穿戴硬件厂商利益冲突。

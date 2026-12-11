@@ -277,8 +277,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +9 | 6 | 10 | 16 | 收录 Justine Moore、Christine Cheng 与 Martin Casado 团队主页及投资组合披露。 | [查看档案](funds/a16z.md) |
-| a16z News | [Substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 2 | 2 | 11 | Andreessen Horowitz 官方文章分发站点，同步发布于 a16z.com。 | [查看档案](funds/a16z%20News.md) |
+| a16z | [Web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +9 | 6 | 10 | 16 | — | [查看档案](funds/a16z.md) |
+| a16z News | [Substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 2 | 2 | 11 | — | [查看档案](funds/a16z%20News.md) |
 | Basis Set Ventures | [机构官网](https://www.basisset.ventures/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 专注于AI、自动化与开发者基础设施的早期风投基金。 • 早期投资Tigris Data并参与其2500万美元Series A轮融资。 | [查看档案](funds/Basis%20Set%20Ventures.md) |
 | David George | [Official Site](https://a16z.com/author/david-george/) | [There are only two paths left for software](https://a16z.com/there-are-only-two-paths-left-for-software/) | 1 | 1 | 2 | State of Markets 系列及 Software Two Paths 原文作者。 | [查看档案](funds/David%20George.md) |
 | NEA | [official\_site](https://www.nea.com/) | [Factory: The Platform for Agent-Native Develo…](https://www.nea.com/blog/factory-the-platform-for-agent-native-development) | 1 | 1 | 3 | New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站） | [查看档案](funds/NEA.md) |

@@ -25,8 +25,6 @@ origin_domain: "official_blog"
 
 [本地原件归档](../../../raw/a715d227cfdbc79ce7bcd5c81df876a9da280dbeb28281cda613d7ee1a87561d) · 固定材料版本 `digest-material-a715d227cfdbc79ce7bcd5c81df876a9da280dbeb28281cda613d7ee1a87561d@1` · [一手原站](https://www.valkai.com/) · [触发线索（Vibehood）](https://mp.weixin.qq.com/s/DicBd5363TkGLtxd_4s0NA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Valkai（核心定义）==：面向制药、生物技术与医疗器械企业的生命科学 Agent 编排操作系统（Agent Systems for Life Sciences）。平台通过统一数据层接入企业 100 余种内部记录系统与外部行业数据源，并调度超过 200 个遵循标准操作规程（SOP）的专业 Agent，覆盖临床试验设计、试验后数据转换、证据生成、监管申报、安全性监测、质量管理与商业化运营，且以逐条原文溯源与全流程审计日志保障强监管合规复核。
 - 背景与归属：综合上游一手材料撰写，涵盖 Valkai 官方公告《Introducing Valkai》（联合创始人 Vignesh Rajendran 与 Steven Takeshita 于 2026 年 12 月 7 日发布）及官网架构与安全文档、Andreessen Horowitz（a16z Growth 合伙人 Sarah Wang、Caroline Goggins 与 Stephenie Zhang 于 2026 年 12 月 9 日发布《Investing in Valkai》）、Index Ventures（Sofia Dolfe 与 Shardul Shah 于 2026 年 12 月 9 日发布《Investing in Valkai: Agent Systems for Life Sciences》）、Sequoia Capital（Alfred Lin 与 David Cahn 发布《Partnering with Valkai: Closing the Gap Between Discovery and Patients》）、AbbVie 官方合作公告（2026 年 9 月 29 日）、Y Combinator W25 档案以及 Forbes 专访报道。场景与利益披露：Valkai 为商业软件提供方，Sequoia Capital、Index Ventures 与 a16z 均为其领投股东且三方合伙人（Alfred Lin、Shardul Shah、Sarah Wang）均担任董事会成员，AbbVie 为其公开披露的商业合作伙伴，各方披露的效率加速与潜在收益测算服务于融资官宣与行业定位阐述。

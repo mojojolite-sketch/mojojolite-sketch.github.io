@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/5b960d931d0ebe22d9545744ee0fab5c6174b1691af5b72ceee56dd3d499c123) · 固定材料版本 `digest-material-5b960d931d0ebe22d9545744ee0fab5c6174b1691af5b72ceee56dd3d499c123@1` · [一手原站](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaNY93JRHg0GrJg6HcbdvEby7Cn6oA_xIqafO4bCueuHH2eQhY7_5ON3APayZFQU4B8G7RWz0mvSiFg7ZawRaPS60AGI4ept08lph2z5REYC00JBT8maBmWuhJjlTIqgqO4MeA6pRv_aZ13CLlXcb6UbeK89XpRgjJfRTSz1L-ngS1wfvtamUxWfd0-Elrw7SbtO_QuL97sHCEWYabGr_q7oQu-i6R7u_jFLZzmsg=)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Shaun Maguire SpaceX AI 算力数据中心营收预测模型是什么（核心定义）==：红杉资本（Sequoia Capital）合伙人 Shaun Maguire（@shaunmmaguire）于 2026-10-30 在 X 发布自下而上财务预测模型与长文 [People don't understand SpaceX](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaNY93JRHg0GrJg6HcbdvEby7Cn6oA_xIqafO4bCueuHH2eQhY7_5ON3APayZFQU4B8G7RWz0mvSiFg7ZawRaPS60AGI4ept08lph2z5REYC00JBT8maBmWuhJjlTIqgqO4MeA6pRv_aZ13CLlXcb6UbeK89XpRgjJfRTSz1L-ngS1wfvtamUxWfd0-Elrw7SbtO_QuL97sHCEWYabGr_q7oQu-i6R7u_jFLZzmsg=)，核心机制是将 SpaceX 2026–2028 年估值重心从航天发射与星链通信重定锚至物理世界 AI 算力数据中心（SI / AI Compute Infrastructure）扩张，试图填补华尔街（Wall Street）传统航天模型与物理基础设施高速交付能力之间的认知与预测缺口。

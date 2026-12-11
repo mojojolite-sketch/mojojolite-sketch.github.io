@@ -26,8 +26,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/d41cf256d715fb352635f6af7ba4d8972d139ad00abaebba1dd30d14edbe8a23) · 固定材料版本 `digest-material-d41cf256d715fb352635f6af7ba4d8972d139ad00abaebba1dd30d14edbe8a23@1` · [一手原站](https://colossus.com/episode/mcmahon-vulcan-materials-rock-on/) · [触发线索（夜莺夜莺）](https://mp.weixin.qq.com/s/GfEqcakEzSIL39LwEIbtPQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Vulcan Materials（NYSE: VMC）是什么（核心定义）==：美国最大的建筑骨料（crushed stone、sand and gravel）生产商及重型基建材料供应链运营商，依托贴近高增长都市圈的 425 座活跃骨料设施、16.6B 吨已探明与概略储量以及卡车、铁路、驳船与 Panamax 自卸海轮多式联运网络，解决建筑骨料因高重价比导致的长距陆运经济性受限与都市圈环保许可稀缺问题。

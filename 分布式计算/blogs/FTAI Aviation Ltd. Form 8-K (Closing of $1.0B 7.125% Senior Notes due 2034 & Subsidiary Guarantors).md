@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/89059e6d0febdf7ab1c2f33bab15cb2f0d79d43d095f13e2621a2d3ad32f593c) · 固定材料版本 `digest-material-89059e6d0febdf7ab1c2f33bab15cb2f0d79d43d095f13e2621a2d3ad32f593c@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1590364/000114036126042548/form8-k.htm)
 
-## 深度拆解与复核
-
 ## 场景与利益标注
 
 本文件为 FTAI Aviation Ltd.（NASDAQ: FTAI，SEC CIK 0001590364）就全资子公司 FTAI Aviation Investors LLC 发行 10 亿美元优先票据向美国证监会提交的法定 Form 8-K（Accession 0001140361-26-042548，事件日 2026-11-06，公告日 2026-11-09）。==口径与利益披露==：管理层在 2026 年 10 月下旬至 11 月初密集叠加 5 亿美元加速股票回购（ASR）与 10 亿美元长债置换，客观上具备“借发债延展债务到期墙（Maturity Wall）+ 回购托举每股收益与股价”的资本运作意图，需将这笔 \$1.0B 发债拆解为“股东回报融资”与“Mod-1 电力设备扩产备货”两本账。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/ae417b072bad8d8943b067155969597ac25b25c843fe4644d784fe8b6010d06a) · 固定材料版本 `digest-material-ae417b072bad8d8943b067155969597ac25b25c843fe4644d784fe8b6010d06a@1` · [一手原站](https://github.com/RomanSlack/jev-drone) · [触发线索（深蓝具身智能）](https://mp.weixin.qq.com/s/35PKHokdmGpSMTn26YMMzw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Jev 具身中间层决策范式（核心定义）==：将 TypeSafe AI 发布的 System One 离散决策模型 Jev（仅接收结构化 JSON 状态并输出带概率分布的 Choice、Score 或布尔 Noul，不生成自由文本、图像或连续关节力矩）置于高层慢速语义规划（VLM/LLM）与底层高频运动控制（50 Hz 至 500 Hz 几何飞控、逆运动学或扩散动作策略）之间，在几十至数百毫秒时间尺度上承担战术意图选择与状态门控职能，从而绕开大模型完整前向推理阻塞实时控制的瓶颈。
 - 背景与归属：本组一手实证由多方独立开源项目与顶会论文共同构成，涵盖社区开发者实验（RomanSlack 的 `jev-drone`、Fazal Ali 的 `jev-robotics-demo`、Rok Benko 的 `quackd`、Tarun Tomar 的 `jev-askable-arm`）、模型相关方演示（Standard Agents 的 `JevPilot`，Andrew Boyd 为 Standard Agents 创始人并深度参与 TypeSafe AI / Jev 生态推广，存在明确产品展示的利益相关属性）、去中心化机器人评测网络（OpenRoboto AI 的 `jev-robot-control`，隶属 Bittensor 80 号子网生态，同样存在特定算力与评测生态的场景与利益关联），以及学术界 VLA 双系统与流式动作研究（NeurIPS 2025 `Fast-in-Slow`、ICLR 2026 `DualVLN`、RSS 2026 `AR-VLA`）。各方发布语境横跨产品技术验证与同行评审论文，结论适用范围存在显著分化。

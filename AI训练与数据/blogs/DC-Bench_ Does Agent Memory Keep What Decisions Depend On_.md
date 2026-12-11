@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978) · 固定材料版本 `digest-material-629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978@1` · [一手原站](https://arxiv.org/abs/2612.01503v1)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==DC-Bench 与 DC-Ledger（核心定义）==：==DC-Bench==（Decision-Critical Memory Benchmark）是首个基于反事实轨迹对构建的多步智能体记忆诊断基准，用于严格分离并评测记忆系统在「信息可恢复性（L1）」与「动作决策使用（L2）」两个层面上的真实效能；配套提出的 ==DC-Ledger== 是一种训练无关的上下文内结构化记忆账本方法，通过推理「某个历史字段取不同值时是否正确下一步动作随之改变」来动态筛选需要保留的状态变量。

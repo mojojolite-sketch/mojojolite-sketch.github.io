@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa) · 固定材料版本 `digest-material-4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa@2` · [一手原站](https://arxiv.org/abs/2605.15336)
 
-## 深度拆解与复核
-
 ### 一、 场景与利益标注及一手技术报告身份穿透
 
 - ==HoloMotion-1 是什么（核心定义）==：HoloMotion-1 是地平线（Horizon Robotics）推出的人形机器人全身运动控制基座模型，通过混合高精度光学动捕（MoCap）与野外单目人类视频提取的 3D 运动轨迹，经运动学重定向、仿真物理可行性过滤与 Sparse MoE 因果自回归 Transformer 训练，缓解传统全身追踪在“数据规模与端侧推理延迟”之间的容量冲突。

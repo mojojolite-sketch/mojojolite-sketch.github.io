@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 [本地原件归档](../../../raw/00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5) · 固定材料版本 `digest-material-00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5@1` · [一手原站](https://arxiv.org/abs/2611.06881)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：VABAR（Variational Automation Benchmark for Agentic Robotics，arXiv:2611.06881v1）是面向「变体自动化（Variational Automation, VA）」场景的开源仿真操作评测基准，定位介于高度固化但缺乏泛化的传统固定自动化与自由开放式通用具身策略之间——要求机器人在工作单元、传感器与基础构型固定前提下，依靠 LLM/VLM 编码智能体调用可复用技能库与物理接触诊断流水线，持续完成对象几何形状、位姿及排布存在有界结构化变化（SE(3) 分布采样）的工业、医疗与基础设施操作任务。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 [本地原件归档](../../../raw/14c56442fc9a8c3056c22a0b1e2db4abf9e66140d0ca5c90bee9ba51a64e7033) · 固定材料版本 `digest-material-14c56442fc9a8c3056c22a0b1e2db4abf9e66140d0ca5c90bee9ba51a64e7033@1` · [一手原站](https://sources.news/p/factory-ceo-agi-is-already) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/extD2yfr2uc)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Shows a really complex flow of software development, with a lot of manual work and a lot…](assets/auto_web_14c56442_fig1.webp)

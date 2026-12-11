@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/8bb2857fee775aeb3545ec26ffa2a78beac49a5335feb7e85ba0d8a6824b0bf6) · 固定材料版本 `digest-material-8bb2857fee775aeb3545ec26ffa2a78beac49a5335feb7e85ba0d8a6824b0bf6@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm) · [触发线索（Xometry, Inc. Investor Relations / SEC EDGAR (CIK 0001657573) / Siemens AG Official Releases）](https://www.sec.gov/Archives/edgar/data/1657573/000119312526449980/xmtr-20261105.htm)
 
-## 深度拆解与复核
-
 - 口径与利益：本文底层事实直接取自 Xometry, Inc.（NASDAQ: XMTR, CIK 0001657573）向 SEC 提交的 [2026-11-05 Form 8-K（Item 8.01，CFO James Miln 签署）](https://www.sec.gov/Archives/edgar/data/1657573/000119312526449980/xmtr-20261105.htm) 及 [Q3 2026 Form 10-Q（2026-11-03 披露，Note 10 可转债附注与资产负债表）](https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm)，并与库内已入库的 Xometry 26Q3 盈利导读（digest-2b6d801e23b6b1a7）交叉对账。SEC 8-K/10-Q 为法定证券申报文件（注：8-K 末段前瞻陈述模板误植“Form 6-K”笔误字样，不影响条款法律效力），管理层选择在首次实现 GAAP 季度盈利（26Q3 归母净利 +$1.94M）后两日发出赎回通知，客观服务于提前清零 2027 年流动负债、向西门子等战略伙伴与机构投资者展示无近期偿债压力的资产负债表形象。
 - ==核心结论==：Xometry 于 2026-11-05 发出赎回通知（Notice of Redemption），定于 2026-11-20 按 100% 本金加应计利息赎回全部未转股的约 $85.0M 2027 年 2 月到期 1.00% 可转换优先票据（1.00% Convertible Senior Notes due 2027）。结合 Q3 2026 10-Q 披露“Q3 已触发 2027 Sale Price Trigger（即股价连续满足 >=130% 转股价 $72.94 门槛）”，且本次 8-K 对 11 月 19 日前转股明确指定实物交割（Physical Settlement），==本次赎回兼具“若股价高于 $56.11 则倒逼持有人转股（省下 $85M 现金且不新增稀释 EPS，因 1.528M 股已计入 Q3 60.46M 稀释股本分母）”与“若全部现金兑付则仅消耗 $504.98M 流动性的 16.9%、将总有息债务一次性压降 25.8% 并清零一年内到期负债”的双重结构意义==；但若走现金赎回路径，用 ~3.5% 收益率的理财证券偿付 1.00% 低息债务将产生约 $0.5M–$0.6M/季度的净利息负利差，对微薄的 GAAP 营业利润（26Q3 仅 +$57k）形成短期净利拖拽。
 
@@ -64,8 +62,6 @@ Xometry 原于 2022-02-04 私募发行 $287.5M 2027 年 2 月 1 日到期 1.00% 
 - 本工作台推断：结合 Q3 10-Q 已触发 130% 股价条件（>$72.94）以及公司刻意选择 Physical Settlement（只交股票不付现金）来看，CFO James Miln 发出本次赎回通知的核心意图大概率是借强制转股（Forced Conversion）在不额外稀释 Q3 既定 60.46M 稀释分母的前提下，把 $85.0M 债务转为永久股东权益并把净现金推高至 ~$261M，为 2027Q1 西门子 Designcenter 原生报价嵌入上线预留充沛扩张弹药。
 
 ### 三、赛道横向对比
-
-![机制横向对比：Xometry (NASDAQ: XMTR) vs Protolabs (NYSE: PRLB) vs Materialise (NASDAQ: MTLS)](assets/auto_8bb2857f_matrix.svg)
 
 | 对比维度 | Xometry (NASDAQ: XMTR) | Protolabs (NYSE: PRLB) | Materialise (NASDAQ: MTLS) |
 | :--- | :--- | :--- | :--- |

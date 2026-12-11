@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 
 [本地原件归档](../../../raw/e621901b4dc6c9ae18b0a6cc62200fa708073bb3cc7922b148e200817f39a871) · 固定材料版本 `digest-material-e621901b4dc6c9ae18b0a6cc62200fa708073bb3cc7922b148e200817f39a871@1` · [一手原站](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Proactive AI（主动式 AI 智能体）是什么（核心定义）==：在[Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)（203 页综述）中，主动性（Proactiveness）被界定为智能体在常设目标、预设职责与已授予权限范围内，针对任务执行空间（Execution Space）里未被显式指令（Task Instructions）详尽规定的残余决策空间（Residual Decision Space）行使受托裁量权，无需人类每次发出新请求即可识别有价值目标并发起行动（Self-Initiated Action）的能力；它与推理执行能力（Intelligence）及价值对齐（Alignment）构成互补机制，共同支撑长程任务（Long-Horizon Tasks），并决定人类基于行为可靠性记录授予多少自主权（Autonomy）。

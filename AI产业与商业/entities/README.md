@@ -203,8 +203,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | 收录 Justine Moore、Christine Cheng 与 Martin Casado 团队主页及投资组合披露。 The a16z… | [查看档案](funds/a16z.md) |
-| a16z News | [Substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 12 | Andreessen Horowitz 官方文章分发站点，同步发布于 a16z.com。 | [查看档案](funds/a16z%20News.md) |
+| a16z | [Web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z News | [Substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 12 | — | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | CVF 历史标杆案例 Fivetran 原始披露 | [查看档案](funds/General%20Catalyst.md) |
 | Monolith Management（砺思资本） | [Official Site](https://monolithmgt.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](funds/Monolith%20Management%EF%BC%88%E7%A0%BA%E6%80%9D%E8%B5%84%E6%9C%AC%EF%BC%89.md) |

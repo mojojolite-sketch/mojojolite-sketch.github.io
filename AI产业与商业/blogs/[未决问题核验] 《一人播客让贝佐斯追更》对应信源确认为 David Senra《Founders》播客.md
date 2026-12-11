@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/b75af5a18e8f258f9785ceee55e5191bacf2b7d3d1f53e1c563d00126c0ffeb0) · 固定材料版本 `digest-material-b75af5a18e8f258f9785ceee55e5191bacf2b7d3d1f53e1c563d00126c0ffeb0@1` · [一手原站](https://www.founderspodcast.com/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Founders 播客与 Ask Sage（Founders Notes）是什么（核心定义）==：由 David Senra 独立运营 10 年的商业传记播客及配套知识库产品，通过单人持续精读 400 余部企业家与历史人物传记并输出音频节目，再将全部读书笔记、高亮摘录与单集逐字稿整合进私有 AI 检索助手 Ask Sage，以一次性买断（\$1,500）模式解决长篇传记跨集知识难以即时检索与复用的缺口。

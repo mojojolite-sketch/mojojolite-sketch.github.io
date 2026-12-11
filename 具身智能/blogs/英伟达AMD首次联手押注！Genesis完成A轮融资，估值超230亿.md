@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/53bf5c55620f343d04a95520cb020d04ff6c0d754dba1923cd4dc65cd3dd2594) · 固定材料版本 `digest-material-53bf5c55620f343d04a95520cb020d04ff6c0d754dba1923cd4dc65cd3dd2594@1` · [一手原站](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html) · [触发线索（量子位）](https://mp.weixin.qq.com/s/QM1Y6we_zmgONpXhgc0aSQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Genesis AI 是什么（核心定义）==：一家全栈具身智能（Full-Stack Embodied Native）与通用机器人公司，致力于通往物理通用人工智能（Physical AGI），通过将轮式可折叠双臂本体 Eno、20 自由度（20-DoF）仿生柔顺触觉灵巧手、基于电磁场与高密度触觉手套的 1:1:1 人机动作映射数据引擎、通用操作基础模型 GENE-26.5 以及开源多物理仿真平台 Genesis World 耦合设计，解决通用机器人在长程、富接触灵巧操作与大规模真机验证之间的效率与可靠性缺口（[Genesis AI 官方公告](https://genesis.ai/blog/genesis-raises-500m-series-a-to-fund-its-next-chapter)）。
@@ -59,8 +57,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 - 关联开源工具链：Genesis-Embodied-AI 组织下还公开维护了 [RoboGen](https://github.com/Genesis-Embodied-AI/RoboGen)（1,231 Stars，生成式自主技能探索智能体）、[DiffTactile](https://github.com/Genesis-Embodied-AI/DiffTactile)（317 Stars，ICLR 2024 Differentiable Tactile Simulator）、[ThinShellLab](https://github.com/Genesis-Embodied-AI/ThinShellLab)（63 Stars，ICLR 2024 Differentiable Physics Simulations）、[gs-madrona](https://github.com/Genesis-Embodied-AI/gs-madrona)（Madrona 集成）、[lerobot](https://github.com/Genesis-Embodied-AI/lerobot)（LeRobot 端到端学习适配）、[libsurvive](https://github.com/Genesis-Embodied-AI/libsurvive)（Open Source Lighthouse Tracking System）、[real-time-monitor](https://github.com/Genesis-Embodied-AI/real-time-monitor)、[img2dataset](https://github.com/Genesis-Embodied-AI/img2dataset)（单机 20 小时处理 1 亿 URL）、[proto-plugins](https://github.com/Genesis-Embodied-AI/proto-plugins)、[genesis-doc](https://github.com/Genesis-Embodied-AI/genesis-doc) 与 [genesis-embodied-ai.github.io](https://github.com/Genesis-Embodied-AI/genesis-embodied-ai.github.io)。
 
 ### 横向对比
-
-![机制横向对比：方案 / 路径 vs 一手披露定位与技术特性 vs 工程取舍与公开边界](assets/auto_53bf5c55_matrix.svg)
 
 | 维度 | 方案 / 路径 | 一手披露定位与技术特性 | 工程取舍与公开边界 |
 |---|---|---|---|

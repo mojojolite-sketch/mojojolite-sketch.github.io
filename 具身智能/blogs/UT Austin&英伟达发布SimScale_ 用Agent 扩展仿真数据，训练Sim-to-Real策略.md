@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7) · 固定材料版本 `digest-material-59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7@1` · [一手原站](https://arxiv.org/abs/2611.41502v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/8qyt2kgTsegUDaI6EjZbYw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==SimScale 是什么（核心定义）==：由 UT Austin 与 NVIDIA 联合提出的智能体仿真数据缩放框架，针对机器人策略学习中「仿真资产既要覆盖真实几何多样性、又要保持物理合理性，且每个新资产都需人工重采示范轨迹」的双重瓶颈，仅凭类目描述与单条仿真人类遥操作示范，通过类别级程序化资产生成器（AssetEngine）与跨几何动作迁移引擎（DemoEngine）自动扩增出数百小时训练轨迹，驱动纯 RGB 视觉运动策略零样本迁移至未见真实物体。

@@ -23,8 +23,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5) · 固定材料版本 `digest-material-f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001816581)
 
-## 深度拆解与复核
-
 - ==核心结论==：穿透 Ouster, Inc.（NYSE: OUST，SEC CIK 0001816581）于 2026 年 11 月披露的 2026Q3 Form 10-Q（截至 2026-09-30）与 Q3 2026 官方业绩公告，单季总营收（Revenue）创纪录达 \$59.33M（精确 \$59,325k，+50.1% YoY，+9% QoQ），其中产品硬件与软件收入 \$56,032k、专利许可及特许权使用费（Royalties）收入 \$3,293k（约 \$3M）；在连续第 15 个季度产品收入增长的同时，GAAP Gross Margin 守住 43%、Non-GAAP Gross Margin 稳定在 47%，净亏损同比收窄 34.8% 至 \$14.16M（Adjusted EBITDA 亏损收窄 60% 至 \$3M），期末现金及短投增至 \$421M 且账面零有息负债。出货结构层面，单季确认收入的传感器总出货量（Sensors Shipped）突破 27,000 台套，其中数字激光雷达（LiDAR：REV7 / OS / DF 及爬坡中的原生彩色 REV8）占约 27%（>7,000 台），2026 年 2 月并购 Stereolabs 整合的双目深度视觉相机（Stereolabs Camera / ZED 系列）占比逾 73%（>20,000 台），揭示了物理 AI 传感器厂商通过「高价值数字 LiDAR + 放量双目视觉 + 边缘计算与软件栈（Ouster Gemini / BlueCity / ZED SDK）」跨越单品 ASP 稀释与车载价格战陷阱的新商业范式。
 
 ### 一、 场景与利益标注及 2026Q3 Form 10-Q 法定报表全量对账

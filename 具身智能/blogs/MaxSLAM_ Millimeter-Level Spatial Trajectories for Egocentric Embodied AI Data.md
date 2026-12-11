@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/fd804bdd429c3add170c3cce93a167e2525a3cb9e44d5d9361e4888e620030dd) · 固定材料版本 `digest-material-fd804bdd429c3add170c3cce93a167e2525a3cb9e44d5d9361e4888e620030dd@1` · [一手原站](https://www.maxinsights.ai/maxslam.html)
 
-## 深度拆解与复核
-
 - ==MaxSLAM 是什么（核心定义）==：MaxSLAM 是 Maxinsights（海宇数维）面向第一视角（Egocentric）人类灵巧操作采集的自研空间轨迹引擎，通过自研双目硬同步穿戴硬件与学习特征视觉惯性里程计（VIO）协同输出连续六自由度相机位姿。该引擎将晃动相机系下的局部三维关节点统一对齐至世界参考系，支撑 [Beyond 1M Hours (MI-RSCH-001)](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 提出的五元物理状态 $S_t = (H_t, B_t, O_t, C_t, E_t)$ 中“第一顺位低成本攻克身体与三维环境几何 $(B_t, E_t)$”及四道串联质检门首关高良率（calibration × sync）要求。
 - 背景与归属：本文（2026-08-20，`https://www.maxinsights.ai/maxslam.html`）由具身训练数据供应商 Maxinsights（海宇数维）官方工程团队撰写并发布于官网 Research 专栏，旨在向 Dyna Robotics、Genesis AI 等具身基模买家证明“自研双目硬同步穿戴硬件 + 学习特征 VIO”相比手机/GoPro 众包及现成开源 SLAM 的差异化壁垒。场景与利益披露（商业激励标注）：本文属供应商商业技术白皮书，须严格区分两类证据——第 2–4 节位姿误差与完整率为基于光学动捕真值的实测工程数据（`verification=company_internal_benchmark`），而第 1 节展示的 VLA 训练动作损失下降曲线则被官方图注显式声明为概念示意趋势（Illustrative trends），属于示意展示（未作为实测消融实验报告）。
 - Empirical 核心结果与实证边界：在覆盖近距遮挡、反复弯腰转身与精细桌面装配的 20 段真实操作序列（四大任务类别各 5 段，累计有效光学动捕区间 58.37 分钟）内部基准评测中，MaxSLAM 在头戴终端左目相机原点处相对光学动作捕捉（Motion-Capture）参考真值取得池化 Positional ATE RMSE = 4.24 mm、Positional Error P95 = 8.63 mm、Orientation RMSE = 0.57°（全类别位置 ATE RMSE < 6 mm、姿态 < 1°）。横评三大主流开源 VIO 时，MaxSLAM 取得最高位姿输出帧完整率（Pose-output completeness）99.90%，在保持与 Basalt（99.80%）同级连续不丢帧的前提下将位置 ATE 从 80.12 mm 压降至 4.24 mm（削减 94.7%），并规避了 ORB-SLAM3（74.30% 完整率）与 OKVIS2（72.50% 完整率）逾四分之一丢帧导致的训练片段碎裂。实证边界在于：基准系企业内部评测（`verification=company_internal_benchmark`），仅度量头戴设备左目相机原点位姿，手部与物体的最终标注精度仍需叠加下游三维感知模块误差；同时第 1 节 VLA 损失收敛曲线仅作概念趋势演示。

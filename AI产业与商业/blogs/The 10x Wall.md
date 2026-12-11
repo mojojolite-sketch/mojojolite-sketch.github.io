@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/f3b167bce2e979516d873eda85dff9a30d03602690a45e7fe8851b6722a91ae6) · 固定材料版本 `digest-material-f3b167bce2e979516d873eda85dff9a30d03602690a45e7fe8851b6722a91ae6@1` · [一手原站](https://tomtunguz.com/the-10x-wall/)
 
-## 深度拆解与复核
-
 - 口径与利益：本分析源自 Theory Ventures 创始普通合伙人 [Tomasz Tunguz（《The 10x Wall》原文）](https://tomtunguz.com/the-10x-wall/) 于 Anthropic 上市次日（2026-11-20）发布的专栏文章，属一级/成长期软件与 AI 基础设施基金视角。作者采用 Koyfin 与 S&P Global（经 stockanalysis.com 与 CNBC 转引，因 SpaceX 未被 Koyfin 覆盖而切换数据源）抓取刚上市标的的 TTM 与 2027E 共识数据，未对 SEC 招股书及季报附注的会计科目重分类与可转债留存条款做底层穿透；本工作台同步调阅 [Anthropic SEC Form S-1/A-3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 与 [SpaceX 2026 Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) 完成重分类校正。
 
 <!-- primary-visual-gallery:begin -->

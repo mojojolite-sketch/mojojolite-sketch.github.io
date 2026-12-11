@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/711d871e0c39acaf6af6adad7c10c9b87ecc5a90dc770da7ed98f047ff6c064a) · 固定材料版本 `digest-material-711d871e0c39acaf6af6adad7c10c9b87ecc5a90dc770da7ed98f047ff6c064a@1` · [一手原站](https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung)
 
-## 深度拆解与复核
-
 - 口径与利益：本篇为 David Senra 主理的传记商业播客 [Founders #440 官方单集页（2026-11-17，时长 49m32s / 2,972 秒）](https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung)，系其继 [第 117 期（2020-03-26，80m26s）](https://www.founderspodcast.com/episodes/117-chung-ju-yung-founder-of-hyundai-the-most-inspiring-autobiography-ive-read) 与 [2024-12-27 加更期（75m50s）](https://www.founderspodcast.com/episodes/the-most-inspiring-autobiography-ive-read-chung-ju-yung-founder-of-hyundai) 后第三次重读现代集团（Hyundai）创始人郑周永（Chung Ju-yung）自传《Born of This Land: My Life Story》。本期商业赞助商为 Ramp、AppLovin 与 Vanta，节目核心变现入口为付费会员库 Founders Notes 与 Ask Sage。传记写于郑周永 80 余岁高龄，天然存在个人意志美化与幸存者视角，且 David Senra 倾向强化精神毅力而较少拆解韩国财阀（Chaebol）时代政策性低息信贷特权。
 
 ### 一、核心机制拆解：负资产约束下的重工业逆向预售与执行模型

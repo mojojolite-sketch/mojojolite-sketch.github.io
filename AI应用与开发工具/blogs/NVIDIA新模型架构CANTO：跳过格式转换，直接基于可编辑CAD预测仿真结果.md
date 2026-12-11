@@ -25,8 +25,6 @@ origin_domain: "arxiv"
 
 [本地原件归档](../../../raw/fa89134c15065c4220d6285fe02c35dd2a6b4df3c9c849392eae87e166a2a87b) · 固定材料版本 `digest-material-fa89134c15065c4220d6285fe02c35dd2a6b4df3c9c849392eae87e166a2a87b@1` · [一手原站](https://research.nvidia.com/labs/aie/canto/) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/0ln15BvQiEc-zn_8vY0Rig)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==CANTO 是什么（核心定义）==：NVIDIA Research 提出的 CAD 原生 Transformer 神经算子（CAD-Native Transformer Operator），直接读取可编辑参数化 CAD 几何中的非均匀有理 B 样条（NURBS）曲面控制点、有理权重与节点向量并编码为几何 Token，跳过网格划分、点云采样或体素化前处理，在连续空间任意查询点预测表面与体积物理场，并保留对原始 CAD 参数的可微梯度以支持直接逆向外形优化。

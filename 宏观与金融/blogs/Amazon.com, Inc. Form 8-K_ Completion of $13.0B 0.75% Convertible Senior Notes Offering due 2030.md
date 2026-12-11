@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6) · 固定材料版本 `digest-material-dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm)
 
-## 深度拆解与复核
-
 ### Amazon 2030 年到期 0.75% 可转换优先票据是什么（核心定义）
 
 - ==核心定义==：本事件为 Amazon.com, Inc.（NASDAQ: AMZN，CIK 0001018724）于 2026-12-01 定价并于 2026-12-04 正式交割完成的 130 亿美元（本金总额 \$13,000,000,000）2030 年到期 0.75% 可转换优先票据（0.75% Convertible Senior Notes due 2030）私募发行，同时配套约 13.85 亿美元看涨期权上限交易（Capped Call Transactions），将净现金留存后用于偿债、并购、投资、营运资金及资本开支等一般公司用途。

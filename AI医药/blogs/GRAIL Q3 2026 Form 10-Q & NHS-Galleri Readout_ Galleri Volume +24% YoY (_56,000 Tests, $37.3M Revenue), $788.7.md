@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/a769ba87aec331498cdb5a7cf1fac58d6f3571826dd6c57e0d4525007976bae8) · 固定材料版本 `digest-material-a769ba87aec331498cdb5a7cf1fac58d6f3571826dd6c57e0d4525007976bae8@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001699031)
 
-## 深度拆解与复核
-
 - ==核心结论==：穿透 GRAIL, Inc.（NASDAQ: GRAL，SEC CIK 0001699031）2026Q3 Form 10-Q 法定季报与 NHS-Galleri 临床/监管更新，2026Q3 合并 Total Revenue 为 \$37.535M（\$37.5M，+3.7% YoY），其中核心多癌种早筛 Galleri 商业筛查 Revenue 达 \$37.269M（\$37.3M，+14% YoY）、Galleri Volume 交付 >56,000 Tests（+24% YoY），前九个月 Galleri 累计收入达 \$119.7M（\$119.743M / >174,000 Tests +36% YoY，加开发服务后 9M 合并总营收 \$123.007M）；受 9 月促销定价策略影响，单季实际 ASP 同比回落约 9% 至 ~\$666/例（管理层披露口径约 \$660–\$666/例，显著低于 Guardant Shield 的 \$814.6 > \$800 ASP）。损益与现金方面，研发降本（R&D -9.4% YoY）被商业化扩编（S&M +63.5% YoY）抵消，GAAP 净亏损 \$103.6M（含固定无形资产摊销 \$33.5M），Adjusted EBITDA 亏损 $(92.6)M，但账面 \$788.7M Cash 及短期有价证券且零有息长债，足以支撑运营跑道至 2028 年末—2029 年；监管端，虽 NHS-Galleri 14.2 万人随机对照试验未达全体癌种 III–IV 期减量主要终点，但预设 12 高致死癌种末轮 IV 期降 26% 且总体癌症检出率提升 4 倍，叠加 9 月 FDA 专家组 7:2 支持，公司正冲刺 Early 2027Q1 FDA PMA 最终批准裁决。
 
 ### 一、 场景与利益标注及原件口径核查

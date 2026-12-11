@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/5952a68c12255089f27437ed0cd8758a5830d7e4debc82d5327d708c559b8db7) · 固定材料版本 `digest-material-5952a68c12255089f27437ed0cd8758a5830d7e4debc82d5327d708c559b8db7@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1717115/000119312526478564/d51820d8k.htm)
 
-## 深度拆解与复核
-
 ### Tempus AI 与 Ares Capital 5 亿美元高级担保信贷协议是什么（核心定义）
 
 - ==核心定义==：本文件为 Tempus AI, Inc.（NASDAQ: TEM，CIK 0001717115）于 2026-11-25 向 SEC EDGAR 提交的 Form 8-K（Item 1.01、Item 2.03、Item 8.01），披露两项联动资本动作：① Tempus 于 2026-11-24 行使对并购标的 Personalis, Inc.（NASDAQ: PSNL）的母公司现金选择权（Parent Cash Election），决定在约 15 亿美元合并总对价中以约 6 亿美元现金（对应 36,923,077 股 Personalis 普通股）及约 9 亿美元 TEM A 类普通股完成收购；② 为筹集该笔现金对价及交易成本，Tempus 于 2026-11-25 与直贷机构 Ares Capital Corporation（作为管理代理行及担保代理行）正式签署总额 5.0 亿美元的高级担保信贷协议（包含 3.85 亿美元定期贷款及 1.15 亿美元循环信贷额度）。

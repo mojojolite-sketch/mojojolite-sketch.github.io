@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80) · 固定材料版本 `digest-material-2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80@1` · [一手原站](https://www.youtube.com/shorts/FZcj_5EorEU)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==RATLOG 无涡轮泵可复用重型火箭架构（核心定义）==：指德国慕尼黑/德累斯顿初创团队 RATLOG（YC F26）提出的一种取消传统液体火箭发动机涡轮泵（Turbopump）、采用全新增压发动机循环以削减约 90% 发动机零件数的可复用重型运载火箭方案，设计近地轨道运力上限达 20 吨（20 tonnes），拟以“太空巴士”按公斤拼车模式缓解卫星星座与轨道基础设施的发射排期瓶颈。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 [本地原件归档](../../../raw/18a225b93d4b5f585a20114e68895b91c851726ba253da6274318a39cfc9b20d) · 固定材料版本 `digest-material-18a225b93d4b5f585a20114e68895b91c851726ba253da6274318a39cfc9b20d@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) · [触发线索（Akamai Technologies, Inc.）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000091/akam-20260918.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Akamai–Anthropic 7 年 \$11.6B 专用 CPU 算力协议与供应链备货架构（核心定义）==：指 Akamai Technologies, Inc.（NASDAQ: AKAM）依据 2026-05-05 主服务协议（Anthropic MSA），于 2026-09-18 与 Anthropic, PBC 签署 Project Plan 2 与 Project Plan 3（Akamai Dedicated Compute Regions），约定由 Akamai 在 7 年初始服务期内交付大规模专用云计算容量与托管支持服务（合同总额约 \$11.6B 美元），并同步以高达 5% 股本比例的可转换优先股认股权证、Lenovo 7 年硬件采购 SOW 及 Jabil \$1.7B 美元内存寄售代采协议锁定硬件交付与商业绑定。

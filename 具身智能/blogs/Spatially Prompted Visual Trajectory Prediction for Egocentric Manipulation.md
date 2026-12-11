@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777) · 固定材料版本 `digest-material-d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777@1` · [一手原站](https://arxiv.org/pdf/2605.20085) · [触发线索（Yunhao Ge）](https://arxiv.org/abs/2605.20085v2)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析空间提示视觉轨迹预测框架 SP-VTP、伴生第一视角数据集 EgoSPT 及策略基线 SPOT。针对杂乱桌面存在多件相似物体导致语言指令歧义的痛点，SP-VTP 改为在首帧给出物体与目标的 2D 点或边界框静态提示，令模型在不依赖显式目标追踪器下，结合当前帧与 K=4 步历史由流匹配头预测未来 H=16 步 10D 相对 3D 末端执行器轨迹块。

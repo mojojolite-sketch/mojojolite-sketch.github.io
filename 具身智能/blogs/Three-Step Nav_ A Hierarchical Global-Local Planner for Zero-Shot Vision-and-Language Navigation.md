@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/798da790a73787a9e148c697bad59d7bf0fa737ee2e17645eb3a93ec80e44d99) · 固定材料版本 `digest-material-798da790a73787a9e148c697bad59d7bf0fa737ee2e17645eb3a93ec80e44d99@1` · [一手原站](https://arxiv.org/abs/2604.26946v2)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 2: Illustration of the overall pipeline of the proposed methodology. We have t…](assets/auto_pdf_798da790_fig2.webp)

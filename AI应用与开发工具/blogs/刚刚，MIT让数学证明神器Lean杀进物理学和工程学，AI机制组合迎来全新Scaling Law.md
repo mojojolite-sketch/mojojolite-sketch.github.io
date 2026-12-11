@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 [本地原件归档](../../../raw/7c7c6bbf1b64927562ac88616d32521765b3bcaef76df3d2de705ccbcba65896) · 固定材料版本 `digest-material-7c7c6bbf1b64927562ac88616d32521765b3bcaef76df3d2de705ccbcba65896@1` · [一手原站](https://arxiv.org/abs/2611.41809) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/bHc6y0r4nZKmsHTYJM7Z-Q)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==FormalGen 是什么（核心定义）==：一种面向多尺度材料与工程物理设计的自主多智能体形式化建模框架。其核心机制是将文献中的物理定律编译为带类型物理量与定义域约束的范畴论弦图（string diagram），在遗传算子（增补、替换、交叉）提出机制组合突变后，依次通过独立文献审查、Lean 4.12.0（mathlib）定理内核证明与 CalculiX 2.23 / JAX 有限元数值检验，把纯数学的「生成式探索 + 形式化验证」工作流引入工程物理机制发现。

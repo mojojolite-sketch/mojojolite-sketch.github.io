@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/c4f08403adc03a22bca503247562a1defc57f7c090022cca2a3bd2ee0cfed5ce) · 固定材料版本 `digest-material-c4f08403adc03a22bca503247562a1defc57f7c090022cca2a3bd2ee0cfed5ce@1` · [一手原站](https://pubmed.ncbi.nlm.nih.gov/40339906/) · [触发线索（The People's Pharmacy）](https://www.peoplespharmacy.com/articles/egg-experiment-med-student-eats-720-eggs-in-30-days-and-lowers-ldl-cholesterol)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==膳食胆固醇、饱和脂肪与鸡蛋对 LDL-C 影响的实证拆解（核心定义）==：本条目基于《American Journal of Clinical Nutrition》（AJCN 2025）随机交叉对照试验（NCT05267522）与哈佛医学院博士生 Nick Norwitz 的 30 天 720 枚鸡蛋及奥利奥饼干 N=1 代谢实验（《Metabolites》2024），剥离外源性膳食胆固醇、饱和脂肪酸与碳水化合物通量（Lipid Energy Model）对血液 LDL-C 浓度及脂蛋白颗粒大小分布的独立因果效应。
 - 背景与归属：一手学术发表方包括南澳大学/RMIT 研究团队（Carter 等，AJCN 2025，获 Egg Nutrition Center 资助并声明资助方未参与数据分析）、Nick Norwitz（哈佛医学院/牛津大学代谢博士，长期倡导生酮饮食并运营 130 万订阅 YouTube 频道）及多篇前瞻性队列论文（Qin 等 2018 《Heart》、Virtanen 等 2016 《AJCN》、de Souza 等 2015 《BMJ》）。场景与利益披露：Egg Nutrition Center 存在行业赞助背景；Norwitz 的 N=1 极端饮食记录具社交媒体传播目的。

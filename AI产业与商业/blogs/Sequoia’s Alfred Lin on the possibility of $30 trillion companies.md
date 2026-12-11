@@ -26,8 +26,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0) · 固定材料版本 `digest-material-7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0@1` · [一手原站](https://sources.news/p/sequoia-alfred-lin-ai-investing) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/g64ujmUW7PM)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Sequoia 超级市值算术与「Sequoia of Tomorrow」策略框架（核心定义）==：这是 Sequoia Capital 联合管理合伙人 Alfred Lin 在 [Sources 深度访谈](https://sources.news/p/sequoia-alfred-lin-ai-investing)（对应 [YouTube Short 片段](https://www.youtube.com/shorts/g64ujmUW7PM)）中提出的跨代际资本配置逻辑——在 15 年间全球最大市值公司从 ExxonMobil（2010 年约 \$369B–\$400B）跃升 15x 至 \$6T 的背景下，未来十年即使增速放缓至 5x–10x，新一代传奇公司标尺也将上移至 \$30T–\$60T；为匹配这一尺度并应对模型商品化，Sequoia 将投资团队压缩至 7 名普通合伙人（总投研团队不足 20 人）并重募约 \$10B 新基金，聚焦高信念押注，同时沿「AI 扩散缺口（diffusion gap）」布局法律、医疗、生物与物理 AI 应用。
@@ -56,8 +54,6 @@ origin_domain: "press"
 - 本工作台核查（结合库内 [Anthropic S-1/A 拆解](Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md) 与赛道锚点 T1/T3）：Lin 关于 Anthropic 从创立到约 \$1.5T IPO 仅耗时 6–7 年、从而把传奇市值推向 \$30T–\$60T 的算术推演，属于基于过去 15 年“ExxonMobil \$369B → 头部 \$6T”斜率的资本市场外推；对比库内 Anthropic S-1/A 实证（9M26 营收 \$332.42 亿、57.88% 研发占比与 8,954 亿美元表外租约承诺），基础模型层虽然高速吸纳企业预算，但其估值能否从 \$1.5T 迈向 \$20T–\$30T（Alex Heath 在 00:16:30 直接质疑这已接近全球 GDP 的显著份额），仍受制于算力折旧周期、研发军备投入与大数定律下的增量现金流兑现，远较早期互联网或消费平台复杂。
 
 ### 横向对比
-
-![机制横向对比：Sequoia Capital vs 扩表型超级综合基金 vs 传统早期/种子基金](assets/auto_7f787f56_matrix.svg)
 
 | 维度 | Sequoia Capital（“Sequoia of Tomorrow”精简模式） | 扩表型超级综合基金（AUM 扩张路线） | 传统早期/种子基金 |
 | --- | --- | --- | --- |

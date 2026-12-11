@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/c844c98b4ec37c04c049001a6e93c746bbddb1b11808a17b3215fa9776b77580) · 固定材料版本 `digest-material-c844c98b4ec37c04c049001a6e93c746bbddb1b11808a17b3215fa9776b77580@1` · [一手原站](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)
 
-## 深度拆解与复核
-
 - 口径与利益：本篇为 a16z 播客网络 The a16z Show 于 2026-11-24 重播的 [Simplecast REPLAY 单集](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)（原属 Fintech 子系列 In the Vault 于 [2024-10-22 首播的精编全文实录](https://a16z.com/podcast/in-the-vault-jennifer-bailey-apple-pay/)），由 General Partner Alex Rampell 对谈 Apple Pay 与 Apple Wallet 副总裁 Jennifer Bailey，并对照 [Apple Newsroom 十周年官方公告（2024-10-17）](https://www.apple.com/newsroom/2024/10/apple-celebrates-10-years-of-apple-pay/)。a16z 在官网披露其及关联方可能持有受访或讨论公司权益；Jennifer Bailey 作为 Apple 内部创业负责人（intrapreneur），叙述偏重隐私工程与长期耐心等正向产品架构，未展开银行分成费率谈判或与 Goldman Sachs 合作的商业摩擦，且「10 周年」时间锚点对应 2024-10 窗口。
 
 <!-- primary-visual-gallery:begin -->

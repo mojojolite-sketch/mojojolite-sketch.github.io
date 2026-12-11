@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/a69dd547217dff3209d59d6295dea191f4700336e156c955c6005db2843c8bf0) · 固定材料版本 `digest-material-a69dd547217dff3209d59d6295dea191f4700336e156c955c6005db2843c8bf0@1` · [一手原站](https://www.youtube.com/watch?v=42TLt69ajes)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Eka Robotics 与 VFA 路线是什么（核心定义）==：Eka Robotics 由 MIT 教授 Pulkit Agrawal 联合创立并任 CEO，围绕「力是物理世界的交互语言」提出 Vision-Force-Action（VFA）基础模型与自研力感知灵巧手协同路线，依托 GPU 算力在物理仿真中运行大规模强化学习（RL）从失败轨迹中学习接触力控策略，旨在同时突破传统工业机械臂通用性受限与现有 VLA、世界模型速度及可靠性未达商业 ROI 阈值的行业瓶颈（[Actuate 26 演讲录像](https://www.youtube.com/watch?v=42TLt69ajes)）。
@@ -57,8 +55,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 - 模型大脑与自研手本体协同：商业交付路径上，Eka 一方面研发可跨不同机器人平台部署的 VFA「大脑」，另一方面自研机械手，主张将自研 VFA 模型运行于自研灵巧手之上才能达到最高性能的黄金标准（[Actuate 26 演讲录像](https://www.youtube.com/watch?v=42TLt69ajes)）。
 
 ### 横向对比
-
-![机制横向对比：传统工业机械臂 vs 现有 VLA / 世界模型 vs Eka Robotics VFA 路线](assets/auto_a69dd547_matrix.svg)
 
 | 维度 | 传统工业机械臂 | 现有 VLA / 世界模型 | Eka Robotics VFA 路线 |
 | --- | --- | --- | --- |

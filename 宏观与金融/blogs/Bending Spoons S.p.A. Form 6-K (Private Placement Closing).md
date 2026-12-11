@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/186b5a35d0d59ea17e2440d0263f11572ded78ad90c2aed244bd666bc69b1e17) · 固定材料版本 `digest-material-186b5a35d0d59ea17e2440d0263f11572ded78ad90c2aed244bd666bc69b1e17@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Bending Spoons S.p.A. 私募股权交割公告（核心定义）==：本件是意大利数字业务收购与运营平台 Bending Spoons S.p.A.（NASDAQ: BSP）依据美国《1934年证券交易法》Rule 13a-16/15d-16 向美国证券交易委员会（SEC）提交的 Form 6-K 外国私人发行人临时报告，正式确认其 2026 年 11 月 19 日签署的定向增发协议已于 2026 年 12 月 4 日完成交割（Private Placement Closing），用于扩充一般公司营运资金与未来并购资本储备。
 - 背景与归属：文件由发行人 Bending Spoons S.p.A.（同步经由 Bending Spoons Investor Relations 渠道对外同步监管动态）编制，并由公司董事长、联合创始人兼 CEO Luca Ferrari 于 2026 年 12 月 7 日签署报备（Commission File Number 001-43382，SIC 7370）。场景与利益相关方面，发行人在宣布以 36.8 亿美元企业价值收购 Mailchimp 后密集推进股债融资，存在向二级市场与债权人展示股权融资顺利落地及资本缓冲充足度的直接利益动机；此外，本文件被援引并入公司 Form S-8 员工股权激励注册声明（File No. 333-297730），属于监管合规程序的一部分。

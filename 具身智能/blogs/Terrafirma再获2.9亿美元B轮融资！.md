@@ -24,8 +24,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/3c5a2846df0df7176d33e578229422620a4780868cd3d08c3d5a095ace18d85c) · 固定材料版本 `digest-material-3c5a2846df0df7176d33e578229422620a4780868cd3d08c3d5a095ace18d85c@1` · [一手原站](https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment) · [触发线索（机械智心）](https://mp.weixin.qq.com/s/kRyvheNcETZZY3i15Ux9Rg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==TerraFirma 是什么（核心定义）==：一家总部位于美国德州奥斯汀（Buda 基地）的自主施工与土方工程公司，通过在常规挖掘机、推土机与轮式装载机上加装激光雷达（LiDAR）、摄像头、GPS 与计算单元，并由集中式远程调度中心 Mission Control 执行「混合自主（Mixed Autonomy）+ 一控多机」调度，以垂直总承包商身份直接交付场地平整、挖沟与压实等土方工程结果，解决重型建筑业长期面临的熟练机手短缺与设备昼夜稼动率低下问题。
 - 背景与归属：本文综合四份一手公开材料交叉核对——TerraFirma 官网主站（[terrafirma.inc](https://terrafirma.inc/)）、2026 年 12 月 1 日领投机构 Felicis 合伙人 Graham Littlehale 与 Sundeep Peechu 发布的官方投资备忘录（[Breaking Ground](https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment)）、北美自动化行业协会 A3 Market Intelligence 总监 Aaron Prather 的行业拆解（[A3 Industry Insights](https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots/boa)）以及 SiliconANGLE 现场融资报道（[SiliconANGLE](https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/)）。公司由前 SpaceX 工程师 Noah Schochet（CEO，曾参与 Starship、Starlink 与 Starshield）与 Noah McGuinness（CTO）于 2024 年创办；2026 年 7 月完成 \$115M 融资（含 Kleiner Perkins 领投的 \$100M A 轮），2026 年 12 月 1 日宣布完成由 Felicis 领投的 \$290M B 轮融资，投后估值达 \$2.9B（累计融资约 \$405M），参投方涵盖 Kleiner Perkins、Bain Capital Ventures、Lithos Capital、Trust Ventures、Banner Ventures、Glade Brook Capital Partners、137 Ventures、Saga Ventures、Definition Capital、Ravelin Capital、Riot Ventures 与 Katie Haun。
@@ -50,8 +48,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 - 三班倒排班与产能爬坡：由于操作员不再受限于偏远工地驾驶室，德州 Mission Control 更易组织早中晚三班倒连续作业（night shifts）。A3 总监 Aaron Prather 给出清晰的工时对照算术：传统单班每天 8 小时作业需 30 天才能累计 240 设备工时；在场地与许可条件允许下，远程三班倒 24 小时连轴转理论上只需 10 天即可完成同等 240 设备工时，这构成了「工期缩短至传统三分之一」的核心物理机制。
 
 ### 二、交叉核查与横向对比
-
-![机制横向对比：TerraFirma vs Bedrock Robotics vs 传统土方承包商](assets/auto_3c5a2846_matrix.svg)
 
 - ✅ 商业形态交叉核查（TerraFirma vs Bedrock Robotics）：对照本工作台《具身基模之上，还有应用层》已归档的同城竞品 Bedrock Robotics（2026 年 10 月以 \$4.1B 估值完成 \$600M C 轮融资，前 Waymo 团队在奥斯汀创立，经历一年驾驶室留人测试后于 2026 年 8 月启动首批无驾驶室人员部署），两家估值数十亿美元的重型施工机器人龙头选择了截然相反的变现层级——Bedrock 向既有建筑承包商销售自主改装套件（轻资产工具输出），TerraFirma 采取自持重资产机队直接竞标土方施工（重资产工程交付）。两条路径均印证重型土方赛道的刚性需求与远程/混合自主先行规律，轻资产技术输出与重资产总包的规模毛利率仍有待双方财报期裁决（`本工作台核查`）。
 - ⚠️ 「3 倍加速」归因与 32 倍营收估值倍数核查：A3 行业分析（2026-12-01）对市场宣传口径提出明确边界修正——TerraFirma 最高 3 倍的项目交付提速主要源自三班倒提升设备日均工作时长（8 小时单班扩至 24 小时），并不代表单台挖掘机单位小时挖掘效率提升 3 倍，且实际工地仍受暴雨天气、设备维保、场地准入与前置工序限制；与此同时，\$2.9B 估值对应 2026 年 \$90M+ 预期营收约为 32 倍市销率（P/S），在建筑行业属极端软件级定价，公司扩容必须持续购置实体机械并承担设备空档期折旧与安全合规兜底责任，在经审计项目毛利率披露前仍存在重资产回报周期验证风险（`本工作台核查`）。

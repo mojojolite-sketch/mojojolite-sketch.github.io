@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/05bd5b4f9742de6d3acf2ec7b1a6d79c29153a70526766770e911390ef16a120) · 固定材料版本 `digest-material-05bd5b4f9742de6d3acf2ec7b1a6d79c29153a70526766770e911390ef16a120@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm)
 
-## 深度拆解与复核
-
 - ==核心结论==：穿透 Solaris Energy Infrastructure, Inc.（NYSE: SEI，CIK 0001697500）于 2026-11-06 向 SEC EDGAR 提交的 Q3 2026 Form 10-Q（Period Ended September 30, 2026），从宏观信用与资本结构视角看，Solaris 已成为典型的“高息债权驱动型重资产电力基建平台”：截至 2026-09-30 账面有息债务已达 \$2,599.80M（不含融资租赁 \$6.54M，较 2025 年末暴增 +143.9%），9M 2026 资本开支（\$1,382.37M）叠加并购现金支出（\$211.48M）致自由现金流深陷 -\$(904.37)M 缺口；10 月 1 日期后公司再按面值私募发行 \$1.25B 7.000% Senior Notes due 2032（净募资约 \$1.23B），同步由 MUFG Bank, Ltd. 牵头将高级担保循环信贷额度扩至 \$850.0M 并由合资 VIE Stateline 追加提款 \$25.0M 至 \$433.2M——备考总债务直逼 \$3.87B，且表内高度依赖利息资本化与 59.6% 占比的客户预付款（\$284.79M）支撑经营现金流。关联跨公司燃机路线对比见 [Solaris vs FTAI 2026Q3 10-Q 跨赛道审计](../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md#digest-98613818aaf85ba7)（涵盖同业 FTAI Aviation Ltd. 轻资本对照）。
 
 ### 一、口径与利益披露及跨期资产负债表重塑

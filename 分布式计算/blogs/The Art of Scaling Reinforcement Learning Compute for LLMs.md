@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 [本地原件归档](../../../raw/dac6bf1d5815041f29a42158638e66268ca9d7f2395600045528cd18782e5f68) · 固定材料版本 `digest-material-dac6bf1d5815041f29a42158638e66268ca9d7f2395600045528cd18782e5f68@1` · [一手原站](https://arxiv.org/abs/2510.13786)
 
-## 深度拆解与复核
-
 ### 一、场景与利益披露及研究边界
 
 - 论文全称：The Art of Scaling Reinforcement Learning Compute for LLMs（arXiv:2510.13786，2025-10-15 发布，入选 ICLR 2026）。

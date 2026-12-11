@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 [本地原件归档](../../../raw/d21521541de7a24fb417d5306021618dbc9de6362de6811277307244c536b3f0) · 固定材料版本 `digest-material-d21521541de7a24fb417d5306021618dbc9de6362de6811277307244c536b3f0@1` · [一手原站](https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings) · [触发线索（I/O Fund）](https://io-fund.com/ai-stocks/amazon-trainium-outside-aws-2027-ai-chip-adoption)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 Amazon（NASDAQ: AMZN）自研 AI 芯片 Trainium 从「仅限 AWS 公有云内部租用」向「2027 年末开放 AWS 外部数据中心商用」的战略转向，及其配套开源 PyTorch 原生后端 TorchNeuron、re:Invent 2026 推出的 Trainium3SR（SRAM 异构解码）与 Trainium4 硬件路线。

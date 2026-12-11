@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/d79294879f3062ac0397fb10c26a1be860663775947b03995411b5dce85aa472) · 固定材料版本 `digest-material-d79294879f3062ac0397fb10c26a1be860663775947b03995411b5dce85aa472@1` · [一手原站](https://arxiv.org/abs/2505.03729)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==VideoMimic 是什么（核心定义）==：UC Berkeley BAIR 提出的 Real-to-Sim-to-Real 人形机器人全身控制管线（[arXiv:2505.03729](https://arxiv.org/abs/2505.03729)），从日常单目 RGB 视频联合重建 4D 人体运动轨迹与周围环境网格，经运动学重定向与四阶段强化学习蒸馏为单一端到端策略，使人形机器人仅凭本体感知、360° 局部高程图与根节点方向指令即可执行攀爬楼梯、坐下/起身与复杂地形穿越等场景自适应动作，解决传统轨迹模仿仅能平地复现或依赖动捕棚与人工奖励工程的瓶颈。

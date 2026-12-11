@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/8148707b2dd6dc7ec79b8592c4c7318c2a13ec1aad77d1d41550d4b949d0505f) · 固定材料版本 `digest-material-8148707b2dd6dc7ec79b8592c4c7318c2a13ec1aad77d1d41550d4b949d0505f@1` · [一手原站](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) · [触发线索（LLMQuant）](https://mp.weixin.qq.com/s/zMrQVLy9m6p5PMwfPy-qlg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==G-Research（Alastair LLP）是什么（核心定义）==：由英国投资人 Peter Nicholas De Putron 实控的伦敦量化研究与技术研发平台，依托中频统计套利策略（持仓周期数小时至数天、分散数千个小额头寸）及大规模高性能计算与机器学习基础设施为关联实体提供信号研发服务，同时通过“伦敦研发实体 + 离岸交易执行（Guernsey/BVI/Bermuda/Cayman）+ 马绍尔群岛 IP 持有 + FCA 持牌资管”的跨法域架构隔离商业秘密、监管边界与控制权敞口。

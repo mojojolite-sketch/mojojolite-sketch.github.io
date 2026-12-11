@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/0f2eb3a6cb8751f67b038f2eae300fe5aec55df8d1489b04b6fc05ac148c7031) · 固定材料版本 `digest-material-0f2eb3a6cb8751f67b038f2eae300fe5aec55df8d1489b04b6fc05ac148c7031@1` · [一手原站](https://arxiv.org/abs/2612.13193) · [触发线索（human five）](https://mp.weixin.qq.com/s/x7pVsOKQ9SHEVNSzlMIheQ)
 
-## 深度拆解与复核
-
 ### Robota-RSI 与 Robota-Harness 是什么（核心定义）
 
 - ==Robota-RSI 与 Robota-Harness 是什么（核心定义）==：NVIDIA 研究团队于 2026-12-08 提出的 Robot-Use Agents（RUA）外部运行框架（Harness）自动化递归自我改进（RSI）体系；在保持大模型权重完全冻结的前提下，利用 Coding Agent 根据仿真执行反馈持续修订共享策略文本与可执行代码库，经「跨任务 Harness Pre-training → 工具组合编译与验证封装的 Harness Consolidation → 独立任务副本 Harness Post-training」三阶段生成共享接口 `Robota-Harness`，使通用模型能通过简洁的 Native Tools 调用实现跨任务、跨 Backbone 与跨机器人平台迁移。

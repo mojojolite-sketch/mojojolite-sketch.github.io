@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/1a952196f48588f1d82c4f6b5a763a96d51eab758e87afc410e9e41c24a715bb) · 固定材料版本 `digest-material-1a952196f48588f1d82c4f6b5a763a96d51eab758e87afc410e9e41c24a715bb@1` · [一手原站](https://www.youtube.com/watch?v=rz5eV70xtvM) · [触发线索（罗博脉动 RoboVibe）](https://mp.weixin.qq.com/s/CRSbVewI4-pj5y-Cg-634A)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：SimToolReal、Play2Perfect 与 EigenDEXplore 是斯坦福大学 Jeannette Bohg 团队针对 22 自由度多指灵巧手与 7 自由度机械臂构建的仿真到现实强化学习控制体系，通过物体 6-DoF 目标位姿统一表述、玩耍预训练叠加稀疏奖励精密微调及人手 PCA 协同探索偏置，解决灵巧手遥操作采集难与固定抓取无法手内重定向的吞吐量瓶颈。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 [本地原件归档](../../../raw/0db679609c98e9b4fd15d137f9c00e899847eaa8434973de9a187d86ef38cbae) · 固定材料版本 `digest-material-0db679609c98e9b4fd15d137f9c00e899847eaa8434973de9a187d86ef38cbae@1` · [一手原站](https://arxiv.org/abs/2601.14242)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==APEX-Agents 与 AI Consumer Index (ACE) 是什么（核心定义）==：Mercor Research 发布的双轨智能体生产力基准体系，其中 [APEX-Agents](https://arxiv.org/abs/2601.14242)（arXiv:2601.14242）基于开源 Docker 与 MCP 执行框架 [Archipelago](https://github.com/Mercor-Intelligence/archipelago) 构建可重置的企业多应用仿真世界，评测模型在投资银行、管理咨询与公司法领域的长程跨软件任务完成率；[ACE](https://arxiv.org/abs/2512.04921)（arXiv:2512.04921）则开启实时联网检索，评测模型在消费级购物、餐饮、游戏与 DIY 场景中的事实核查与幻觉抑制能力。

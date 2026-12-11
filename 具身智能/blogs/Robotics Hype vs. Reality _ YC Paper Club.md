@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/a64913401d33312dafcdaa104ea98299f5ef478729b8186bf164ccb778837638) · 固定材料版本 `digest-material-a64913401d33312dafcdaa104ea98299f5ef478729b8186bf164ccb778837638@1` · [一手原站](https://www.youtube.com/watch?v=JPt21ArQ8Ec)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==YC Paper Club 剑桥机器人专场（核心定义）==：由 Y Combinator（YC）于 2026 年 11 月 18 日在剑桥（Cambridge）首次举办、2026 年 12 月 7 日发布完整录像的产学研专题研讨会（原预告名曾为 Can LLMs Control Robots? | YC Paper Club，现题 Robotics Hype vs. Reality | YC Paper Club），通过对照十年前融资金额达数亿美元却大面积关停的机器人泡沫周期，集中检视当前大模型（LLMs）、世界模型、视觉-语言-动作模型（VLA）与双足人形路线在「在线探索编码、上下文编排、真机遥操与仿真重建、Real-to-Sim 动力学对齐」四条工程路径上的真实进展与瓶颈。

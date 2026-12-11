@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/50b8fa565bd5131b53b20e5049ba85e8239dced9cd260ba2da4be863305eefc9) · 固定材料版本 `digest-material-50b8fa565bd5131b53b20e5049ba85e8239dced9cd260ba2da4be863305eefc9@1` · [一手原站](https://a16z.com/podcast/building-the-cloud-for-ai-agents-aws-ceo-matt-garman/)
 
-## 深度拆解与复核
-
 ### 口径与利益披露：26Q3 财报前夕的开发者布道与架构原语宣示
 
 本单集出自 [a16z](../entities/funds/a16z.md) 旗舰播客 *The a16z Show* EP1222（发布于 2026-10-08，总时长 56 分 18 秒），由 [Raghu Raghuram](../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Raghu%20Raghuram.md)（a16z 普通合伙人、前 VMware CEO，深谙企业级基础软件与私有云痛点）对话 [Amazon Web Services (AWS)](../entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) CEO [Matt Garman](../entities/people/Matt%20Garman.md)。本对话录制于 Amazon 2026Q3 Form 10-Q 披露（2026-10-30）前三周，也是本工作台已归档的 [AWS CEO Matt Garman 深度访谈（Sources）：5–10 年冲击万亿美元营收、每 14 秒装一卡、推理尚不足 1% 与形式化验证 Agent](./AWS%20CEO%20Matt%20Garman%20%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%88Sources%EF%BC%89%EF%BC%9A5%E2%80%9310%20%E5%B9%B4%E5%86%B2%E5%87%BB%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E8%90%A5%E6%94%B6%E3%80%81%E6%AF%8F%2014%20%E7%A7%92%E8%A3%85%E4%B8%80%E5%8D%A1%E3%80%81%E6%8E%A8%E7%90%86%E5%B0%9A%E4%B8%8D%E8%B6%B3%201%25%20%E4%B8%8E%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%20Agent.md) 的前置姊妹篇（以下 10-Q 财务审计、每 14 秒装卡与太空算力辨析均不再重复，专注拆解 EP1222 独有的云原语重构与跨月演进差异）。a16z 平台天然聚焦初创生态与开发者工具心智争夺，Raghuram 的提问围绕「Agent 为何倒逼云基础设施重写底层原语」展开，而 Garman 则借此巩固 AWS 在 AI 原生初创团队中的底座吸引力，弱化高资本消耗带来的利润压力。
@@ -34,8 +32,6 @@ origin_domain: "other"
 ---
 
 ### 一、核心增量差异：EP1222（2026-10-08）与 Sources（2026-11-10）的跨月演进
-
-![机制横向对比：The a16z Show EP1222 vs Sources 专访 vs 演进与口径揭示](assets/auto_50b8fa56_matrix.svg)
 
 | 对比维度 | The a16z Show EP1222（2026-10-08，Raghu Raghuram） | Sources 专访（2026-11-10，Alex Heath） | 演进与口径揭示 |
 | :--- | :--- | :--- | :--- |

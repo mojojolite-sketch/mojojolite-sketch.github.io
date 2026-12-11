@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "parallel_readonl
 
 [本地原件归档](../../../raw/4f054fd0dfb9335009e152dc4175e0619b65297fb778621d347b2b1de43890f7) · 固定材料版本 `digest-material-4f054fd0dfb9335009e152dc4175e0619b65297fb778621d347b2b1de43890f7@1` · [一手原站](https://www.notion.com/blog/the-next-era-of-notion) · [触发线索（深思圈）](https://mp.weixin.qq.com/s/Rd9Nn05TCbLBFqjS0ABygg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Notion 第四章与企业级 Agent 上下文层（核心定义）==：Notion 于 2026 年 11 月正式确立创立十三年来的第四阶段战略定位，即从面向人类协作的文档与通用数据库工作台，演进为连接外部多方 Agent（如 Claude Code、Codex、ChatGPT、Claude）与自研 Custom Agents 的==模型中立企业级共享上下文系统（Context System）与权限控制层==，通过双向 MCP 连接与按工作量计费的 Notion Credits，解决基础模型推理能力与企业分散业务上下文脱节的结构性缺口。
 - 背景与归属：本导读直接基于 Notion 联合创始人兼 CEO Ivan Zhao 于 2026 年 11 月 5 日发表的纲领文章《The Next Era of Notion》，并交叉核对 Notion 任命新任 CTO Max Schoening 的官方公告（2026 年 9 月 24 日）、Ivan Zhao 年末长文《Steam, Steel, and Infinite Minds》（2025 年 12 月）、Notion 3.3 与 3.8 产品发布日志，以及 Meta（2026 年 4 月）、Stripe（2026 年 7 月）与 Uber（2026 年 8 月）工程团队的一手实践。==场景与利益披露==：Ivan Zhao 作为估值 110 亿美元且现金流为正的企业掌舵人，在 2026 年完成老股回购并推进产研、市场与财务全线重构之际发布该文，具有明确的生态卡位意图（确立 Notion 作为外部 Agent 通用上下文底座的行业标准，进而拉动席位留存与 Credits 消耗）；Meta、Stripe 与 Uber 的工程博文亦均代表各家内部平台团队的技术披露，侧重展示落地收益而较少公开失败样本。

@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/4adf50a7fe6f7aa9cecff856d22a3aa3b807dd61c16af5c9a1a733eb489a0175) · 固定材料版本 `digest-material-4adf50a7fe6f7aa9cecff856d22a3aa3b807dd61c16af5c9a1a733eb489a0175@1` · [一手原站](https://www.ineffable.ai/) · [触发线索（X (@wallstengine)）](https://x.com/wallstengine/status/2048783831453598182)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Ineffable Intelligence 是什么（核心定义）==：由前 Google DeepMind 强化学习负责人 David Silver 于 2026 年在伦敦创立的 AI 研究实验室（主体为 Ineffable Intelligence LTD），目标是在脱离人类语料预训练的前提下，直接通过连续经验流中的强化学习（RL）与环境交互构建通用“超学习者（superlearner）”，以解决静态人类数据在数学、代码与科学发现领域逼近上限且难以生成超越人类既有认知新知识的缺口。
@@ -65,8 +63,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
    根据 [英国 DSIT 官方公告（2026-04-27）](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge)，Ineffable Intelligence 是新设立的 Sovereign AI Unit 公开支持的第 8 家英国本土公司，由该基金（Head of Ventures Josephine Kant）与 British Business Bank 联合注入股权资本。科技大臣 Liz Kendall MP 与人工智能部长 Kanishka Narayan MP 在公告中将该笔投资定调为锚定英国（Britain / British AI）本土研发与产业化的标志性项目；同期 Sovereign AI Unit 还向算力基础设施初创公司 Callosum 提供直接股权投资，并向 6 家本土企业（Prima Mente、Cosine、Cursive、Doubleword、Twig Bio、Odyssey）开放包含大规模 GPUs 算力在内的英国国家 AI 研究资源（AIRR）超算网络以支持前沿模型训练与复杂仿真（Sovereign AI 对部分算力受助方保有未来融资优先认购权）。
 
 ### 横向对比
-
-![机制横向对比：人类数据预训练 LLM 范式 vs AlphaGo Zero / AlphaProof 过渡范式 vs Ineffable Intelligence](assets/auto_4adf50a7_matrix.svg)
 
 | 维度 | 人类数据预训练 LLM 范式 | AlphaGo Zero / AlphaProof 过渡范式 | Ineffable Intelligence（经验流超学习者） |
 | :--- | :--- | :--- | :--- |

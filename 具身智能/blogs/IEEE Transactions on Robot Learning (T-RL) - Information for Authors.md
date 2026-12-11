@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/824719dbb828d47bd58eef90d4ef2395931b92656671e29b28238b1d985086dd) · 固定材料版本 `digest-material-824719dbb828d47bd58eef90d4ef2395931b92656671e29b28238b1d985086dd@1` · [一手原站](https://www.ieee-ras.org/publications/t-rl/information-for-authors/)
 
-## 深度拆解与复核
-
 - ==IEEE T-RL 投稿规范是什么（核心定义）==：《IEEE Transactions on Robot Learning (T-RL) - Information for Authors》是 IEEE 旗下聚焦机器人与自动化系统物理约束及 AI 驱动方法交叉方向的旗舰期刊（Transactions）官方投稿与审稿规则，旨在规范 AI 论文量产背景下的真机物理验证标准、双盲评审纪律及顶会联动秩序。
 - 背景与归属：场景与利益披露：本文件为 IEEE Robotics and Automation Society（IEEE RAS / IEEE-RAS）出版管理委员会（Publication Activities Board）发布的一手制度规则文本（2026-03-05 收录版，Role=Data，非商业公司路演）。
 - 核心实证与边界：规则将真实硬件实验验证列为仿真评测之外的常态硬性预期，录用常规论文可在 270 天内择一申请在 ICRA、IROS、CASE 或 CoRL 专属环节宣讲；同时自 2025 年 1 月起全面执行双盲匿名评审并取消演化论文（evolved papers）类别，绑定作者审稿互惠义务且限制正文篇幅为 12 页双栏，但具体录用率与各年度特刊执行尺度仍受编委会三方会签及独立审稿意见约束。
@@ -52,8 +50,6 @@ origin_domain: "other"
    - 预印本、OA 费率与 Generative AI 披露：允许在 ArXiv 或 TechRxiv 发布 Preprints，录用后须替换为已接收版本（非 IEEE 排版终版）并加注 IEEE Xplore 与 DOI 链接；2026-01-01 起 Open Access（OA）APC 调至 USD \$2,800（IEEE Members 享 5% 折扣、IEEE Society Members 享 20% 折扣，不可叠加且不适用学生会员，另有 Lower-middle Income Country Program 减免）。AI-generated 内容必须在致谢中明确标出所用系统与对应章节（语法润色除外），并遵守 RAS Generative AI Guidelines。
 
 ### 三、 原位口径核查与赛道制度对照（T-RL vs CoRL vs RSS）
-
-![机制横向对比：IEEE T-RL vs CoRL vs RSS 2027](assets/auto_824719db_matrix.svg)
 
 - ✅ 期刊—顶会联合宣讲机制的真实权重（本工作台核查）：不同于传统期刊「发完就沉底」或会议「一锤子买卖」，T-RL 把 12 页深度的期刊审稿与 CoRL2026 / ICRA / IROS / CASE 现场曝光打通（270 天窗口 + CoRL 专属席位），在 `Beyond 1M Hours` 等真机基准与长程系统论文需要详尽消融实验时，提供比 8 页顶会更充裕的论证篇幅。
 - ⚠️ 双盲与预印本扩散的实际脆弱点（本工作台推断）：尽管 T-RL 废除 evolved papers 并强制双盲，但指南同时允许 ArXiv / TechRxiv 预印本提前占位；在具身智能大模型高频刷榜周期下，顶会/头部实验室往往在投稿同期于 X 与 GitHub 公开项目主页与视频，审稿人极易通过开源视频风格或基准名称反推作者身份，「形式双盲 + 事实明牌」的张力短期难以根除。

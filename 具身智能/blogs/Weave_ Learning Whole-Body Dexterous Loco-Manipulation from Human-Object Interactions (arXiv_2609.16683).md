@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/6d8e3213f0c29c3435aee94d028174b9f3f2919ea1c0d3fef9f93e514c23371c) · 固定材料版本 `digest-material-6d8e3213f0c29c3435aee94d028174b9f3f2919ea1c0d3fef9f93e514c23371c@1` · [一手原站](https://arxiv.org/abs/2609.16683)
 
-## 深度拆解与复核
-
 - ==Weave是什么（核心定义）==：Weave（arXiv:2609.16683）是面向人形机器人全身灵巧移动操作（Loco-Manipulation）的统一强化学习跟踪策略框架，基于 SimBaV2 网络与 Muon 优化器在 41 自由度空间（29 个全身关节 + 12 个主动灵巧手手指关节）联合控制双足行走、双臂与双手抓握，打通人类—物体交互（HOI）动捕演示向动力学可执行轨迹的物理映射。
 - 背景与归属：由清华大学交叉信息研究院（IIIS）、清华学院人工智能班、大连理工大学与香港中文大学（Liu Cao、Xingze Wu、Jingzhi Cui、Botian Xu、Mingzhi Pei、Ruoqu Chen、Mengdi Xu 等）联合发布，脚注注明部分工作完成于商业团队 CocoMatrix，围绕 Unitree G1 人形本体与 Inspire 五指灵巧手在仿真环境中实现并配套释放物理执行轨迹语料。
 - Empirical 核心结果与实证边界：在覆盖 9 种日常物体的仿真评测中，单一统一策略取得 92.5% 的已见序列成功率与 65.0% 的未见序列零样本成功率。关键实验边界在于当前推理阶段直接输入仿真器提供的真值里程计与物体六自由度位姿（odometry & object pose），尚未蒸馏至纯机载视觉感知模型，也未部署到真实 Unitree G1 实体机进行 sim2real 验证（碰撞摩擦、传动背隙与真机抗跌落鲁棒性仍属未测项）。

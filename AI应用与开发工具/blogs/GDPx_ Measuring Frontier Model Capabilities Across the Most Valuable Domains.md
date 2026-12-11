@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 [本地原件归档](../../../raw/0c8fea001bbce89e1e9f4b52e53b827ff235b1392ed468ba3777b16590e1338d) · 固定材料版本 `digest-material-0c8fea001bbce89e1e9f4b52e53b827ff235b1392ed468ba3777b16590e1338d@1` · [一手原站](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities)
 
-## 深度拆解与复核
-
 - 口径与利益：本篇基于 [SemiAnalysis GDPx 官方发布文章（2026-11-02，Max Kan、Andrew Megalaa、Dylan Patel 署名）](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities) 与 [GDPx 公开榜单门户](https://gdpx.semianalysis.com/)，并对照 [OpenAI GDPval 基准发布页](https://openai.com/index/gdpval/) 及主体档案 [SemiAnalysis](../entities/companies/SemiAnalysis.md)、[OpenAI](../entities/companies/OpenAI.md)、[Anthropic](../entities/companies/Anthropic.md)。SemiAnalysis 主营半导体、算力供给与机构级 AI 付费研报，将全量 206 项任务明细及深层剖面锁定于付费机构订阅并保留部分题库闭源防刷榜；同时相比按美国全经济行业抽样的 GDPval，GDPx 剔除政府、房地产、保险等低 ROI 官僚部门以聚焦高客单技术场景，客观上强化「复杂任务仍需重度算力投入与精密工具链选型」的买方研究叙事。
 
 ### 一、评测机制设计与 Harness 架构：11 域 206 项长程任务（对比 OpenAI GDPval）

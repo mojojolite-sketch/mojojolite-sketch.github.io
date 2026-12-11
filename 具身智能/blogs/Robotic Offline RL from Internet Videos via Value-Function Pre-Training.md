@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/c3edece6e7eb7d2c3dd3ea915c11aa500ac7f0a9105ac1ef5cb33563f569c837) · 固定材料版本 `digest-material-c3edece6e7eb7d2c3dd3ea915c11aa500ac7f0a9105ac1ef5cb33563f569c837@1` · [一手原站](https://arxiv.org/abs/2309.13041v1)
 
-## 深度拆解与复核
-
 - ==V-PTR 是什么（核心定义）==：V-PTR（arXiv:2309.13041v1）是 UC Berkeley（BAIR）与 Google DeepMind 联合提出的机器人离线强化学习预训练框架，针对互联网第一人称人类视频缺乏动作与奖励标注（Type Mismatch）的断层，通过时序差分学习（TD-Learning）在无动作视频上预训练意图条件价值函数（ICVF），再经跨任务机器人数据集（Bridge）开展多任务保守 Q 学习（CQL）桥接至物理执行。
 - 背景与归属：由 UC Berkeley（BAIR）与 Google DeepMind 联合团队（Chethan Bhateja、Derek Guo、Dibya Ghosh、Anikait Singh、Manan Tomar、Quan Vuong、Yevgen Chebotar、Sergey Levine、Aviral Kumar）于 2023-09-22 发表预印本；立场属早期离线强化学习与跨视角表征方法论研究，无商业售卖动机。本工作台交叉档案：[主体档案：Sergey Levine](../entities/people/Sergey%20Levine.md) · [主体档案：Yevgen Chebotar](../entities/people/Yevgen%20Chebotar.md) · [主体档案：BAIR (Berkeley AI Research)](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · [主体档案：Google Research](../entities/labs/Google%20Research.md)。
 - Empirical 核心结果与实证边界：V-PTR 在 400 万条 Ego4D 无动作人类视频上预训练 ICVF 并经 Bridge 数据集 CQL 桥接后，在真实 6-DoF WidowX 机械臂上显著超越 R3M、MVP、VIP 等视觉自监督或对比学习基线（如在初始位姿变化与未见干扰物测试中实现 50.0% 与 41.7% 成功率）；但其实验边界局限于低自由度玩具厨房桌面环境、每条件 9–12 次的小样本真机测试及 10–44 条微调轨迹，尚未验证高自由度双臂灵巧操作或工业产线级可靠性。

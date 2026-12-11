@@ -26,8 +26,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/692feee0214bcb0b2ab21d35900081016033bd9b164d79a700715f0469af7186) · 固定材料版本 `digest-material-692feee0214bcb0b2ab21d35900081016033bd9b164d79a700715f0469af7186@1` · [一手原站](https://www.ausport.gov.au/ais/nutrition/supplements/group_a) · [触发线索（X (@qzhxjhj)）](https://x.com/qzhxjhj/status/2124441238908878981)
 
-## 深度拆解与复核
-
 - ==@qzhxjhj 运动代谢条件化饮食框架是什么（核心定义）==：本文拆解基于「骨骼肌糖原耗竭度与汗液钠流失量」切换糖、盐、油评估标准的运动生理学逻辑——论证在高强度力量与耐力训练窗口期内，游离糖与电解质钠属高循证补剂（[AIS Group A](https://www.ausport.gov.au/ais/nutrition/supplements/group_a)），而在久坐状态下则需收紧游离糖与热量红线。
 - 背景与归属：触发来源为 X 创作者 Bruce Qin（[X @qzhxjhj](https://x.com/qzhxjhj/status/2124441238908878981)，粉丝 17,308，无食品补剂商业赞助披露）回应孙宇晨绝对控糖禁令的经验长文；本工作台以澳大利亚体育学院 [AIS Group A 官方指南](https://www.ausport.gov.au/ais/nutrition/supplements/group_a)、[ISSN 2017 立场声明 (PMID 28919842)](https://pubmed.ncbi.nlm.nih.gov/28919842/)、[ACSM 补液共识 (PMID 17277604)](https://pubmed.ncbi.nlm.nih.gov/17277604/) 与百事佳得乐公开成分表进行一手对齐。
 - 核心实证与边界：运动生理学一线共识支持高训练量碳水 8–12 g/kg/d（[ISSN 2017](https://pubmed.ncbi.nlm.nih.gov/28919842/)）与 23–69 mg/100 mL 钠补给窗口以防 >2% 体重脱水（[ACSM 2007](https://pubmed.ncbi.nlm.nih.gov/17277604/)）；事实偏差与适用边界在于原文将零咖啡因的标准版佳得乐（0 mg 咖啡因、160 mg 钠/12 oz）混入含咖啡因能量饮料，引入缺乏主流内分泌学临床承认的「慢性肾上腺疲劳」概念，且周期性高油提升依从性不可外推至久坐减脂人群。

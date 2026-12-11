@@ -25,8 +25,6 @@ origin_domain: "x"
 
 [本地原件归档](../../../raw/80f243455ce4db7e87bc6dec776f8dfc91745ec3303cfd030297d65dd776cb4c) · 固定材料版本 `digest-material-80f243455ce4db7e87bc6dec776f8dfc91745ec3303cfd030297d65dd776cb4c@1` · [一手原站](https://x.com/0xhopydoc/status/2126359696009241078) · [触发线索（Cody Poh (@0xhopydoc)）](https://x.com/0xhopydoc/status/2126359696009241078?s=46)
 
-## 深度拆解与复核
-
 - ==Cody Poh具身数据行业分析是什么（核心定义）==：本篇拆解投资人 Cody Poh 对具身智能数据采集行业格局的推演，主张第三方具身数采将凭数据缩放需求、部署长尾反哺及非线性运营壁垒演进为高壁垒寡头赛道，摆脱传统文本标注外包的低估值宿命。
 - 背景与归属：场景与利益披露：作者 Cody Poh（X 账号 `@0xhopydoc`，3,610 粉丝）系风险投资机构 Pantera Capital 投资分析师（前 McKinsey 顾问），曾与合伙人 Cosmo Jiang 合著 Pantera 具身智能现场调研报告《Machines Have Entered The Loop》（批评过国内补贴驱动的同质化数采作坊）。Pantera Capital 近年重仓去中心化机器人与物理 AI 基础设施赛道（例如领投 OpenMind 2,000 万美元融资），因此作者天然带有看多「独立第三方具身数据基建可长期享有高估值倍数」的机构立场偏置。
 - 核心实证与边界：对比本库已录一手账本，Maxinsights（2026 年预计年化经常性收入 2.5 亿美元）与 micro1（机器人业务年化破 1 亿美元）等头部体量印证当前全行业年化投入处于 3.5 亿—5 亿美元范围，接近原文「约 4 亿美元」量级，且供给侧全链路良率壁垒也正加快出清低效众包作坊。但原文将领先模型数据规模定格在「几十万小时」已滞后于 Dyna-2 及 Generalist AI 的百万小时级进展，且未区分一次性现货交付与多年期经常性合同的营收成色差异。

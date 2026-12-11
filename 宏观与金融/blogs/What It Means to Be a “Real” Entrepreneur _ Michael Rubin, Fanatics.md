@@ -28,8 +28,6 @@ origin_domain: "podcast"
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
-
 - 口径与利益：本集为 David Senra（Founders Podcast 主理人）于 2026-11-15 发布的深度专访（[davidsenra.com 单集页与 8.7 万字语音识别逐字稿](https://www.davidsenra.com/episode/michael-rubin)），赞助方为 Ramp（router.com）、AppLovin 与 Deel。受访者 Michael Rubin（54 岁）为 Fanatics 创始人兼 CEO（自述个人持股 31% 并握有超级投票权，公司年内营收约 140 亿美元、员工 22,000 人、全球 100 余个办公点），正处于与前球星卡龙头 Panini 的反垄断诉讼及美国体育博彩白热化竞争中，其「做大整个品类蛋糕」「把合作伙伴利益放首位」的叙事具有鲜明的监管抗辩与联盟公关属性。
 
 ### 一、业务切口与核心机制：保证金流动性危机课、高水位保底契约与二级市场金融化

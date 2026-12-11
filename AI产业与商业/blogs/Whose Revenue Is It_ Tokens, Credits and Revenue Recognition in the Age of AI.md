@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/42761d543e95d917c7339a61a42d8f4bf0dc868969f82817bfac343f461bfbb9) · 固定材料版本 `digest-material-42761d543e95d917c7339a61a42d8f4bf0dc868969f82817bfac343f461bfbb9@1` · [一手原站](https://www.a16z.news/p/whose-revenue-is-it-tokens-credits)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》是 Andreessen Horowitz (a16z) 投后财务团队基于美国会计准则 ASC 606（及国际准则 IFRS 15）编制的 AI 原生商业收入确认操作框架。该框架将过去在传统 SaaS 阶段被视为纯后端财务合规的问题前移为商业条款与产品计量架构决策，核心解决调用外部基座模型、采用 Token 与 Credit 计费或经由多方云市场分发的 AI 公司在「总额法（Gross / Principal）与净额法（Net / Agent）切换」及「履约确认时点」上的估值口径失真问题。

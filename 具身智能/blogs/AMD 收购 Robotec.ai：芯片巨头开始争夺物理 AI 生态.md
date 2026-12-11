@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 [本地原件归档](../../../raw/c3ecb094d1b2f31e9684a1608205c350d2bccf657ecbdb3990403ec8ba9fe3ba) · 固定材料版本 `digest-material-c3ecb094d1b2f31e9684a1608205c350d2bccf657ecbdb3990403ec8ba9fe3ba@1` · [一手原站](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) · [触发线索（PhysicsAI）](https://mp.weixin.qq.com/s/EuZQ8keJsBg-chNbKBSxCQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==AMD 收购 Robotec.ai（核心定义）==：2026 年 12 月 7 日，AMD 宣布收购总部位于波兰华沙的机器人仿真与数字孪生软件公司 Robotec.ai，旨在将数字孪生、物理高精度仿真及硬件在环（HIL）验证工具链直接耦合至 AMD 的 CPU、GPU、NPU 与 FPGA 异构算力组合，使机器人与自动驾驶开发团队在硬件定型前即可完成算力分区与功耗/时延权衡评估。

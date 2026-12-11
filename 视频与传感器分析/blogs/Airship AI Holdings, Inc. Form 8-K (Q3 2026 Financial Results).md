@@ -23,8 +23,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/dc20c13a7c8069e4a81fcdcc527ade35c6adce4558302f6cf758f004f4039414) · 固定材料版本 `digest-material-dc20c13a7c8069e4a81fcdcc527ade35c6adce4558302f6cf758f004f4039414@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009547/airsp_8k.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Airship AI 联邦边缘物理 AI 与 Agentic 情报软件层（核心定义）==：Airship AI Holdings, Inc.（NASDAQ: AISP / AISPW，新兴成长公司 Emerging Growth Company）向美国国土安全部（DHS）、联邦执法机构及商业伙伴交付分布式边缘视频、雷达与传感器融合系统——由前端抗恶劣环境节点 Outpost AI、服务端千路实时分析集群 Fortress AI、企业数据底座 Acropolis 与 Command 可视化组成，并通过在客户既有摄像机、视频管理系统（VMS）及门禁系统之上叠加自然语言 Agentic AI 软件层（Ask Airship，无需拆除既有硬件），把存量非结构化视听与传感器流转化为实时行动情报。

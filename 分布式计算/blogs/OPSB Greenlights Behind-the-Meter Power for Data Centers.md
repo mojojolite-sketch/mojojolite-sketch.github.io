@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/aea592919b3fa1ebf832b34aa1316861cf1f1efa841d2dfe3b4dcd194391b79b) · 固定材料版本 `digest-material-aea592919b3fa1ebf832b34aa1316861cf1f1efa841d2dfe3b4dcd194391b79b@1` · [一手原站](https://usdatacenterprojects.com/ohio/opsb-greenlights-2150-mw-behind-the-meter-gas-generation-for-ohio-data-centers)
 
-## 深度拆解与复核
-
 ### 俄亥俄州表后数据中心离网燃气微网是什么（核心定义）
 
 - ==俄亥俄州表后数据中心离网燃气微网（核心定义）==：这是由俄亥俄州电力选址委员会（Ohio Power Siting Board，简称 OPSB）核准、与公共输配电网完全物理隔离的园区级专用能源基础设施，通过在超大规模数据中心相邻地块自建天然气发电装置（部分项目同步配建大规模电池储能 BESS）直接向园区供电，从而绕开区域电网并网排队瓶颈与公共电价传导压力。

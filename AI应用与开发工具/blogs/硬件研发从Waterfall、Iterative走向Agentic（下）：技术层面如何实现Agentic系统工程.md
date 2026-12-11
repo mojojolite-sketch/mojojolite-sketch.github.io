@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/1ccff8163f832299d353a768390f0c1f717f6ccaf6c5689e492836db787b5f18) · 固定材料版本 `digest-material-1ccff8163f832299d353a768390f0c1f717f6ccaf6c5689e492836db787b5f18@1` · [一手原站](https://www.flowengineering.com/product/agents) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/7z5xDM2t6YsF1fvU8FP7Gw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Agentic 系统工程技术栈（Skills / Automations / Agents / Harness）是什么（核心定义）==：由 [Flow Engineering](../entities/companies/Flow%20Engineering.md) 在 Flow v3 平台及《Agentic Systems Engineering Handbook》中提出的复杂硬件研发工程架构，以连接需求、接口、CAD 几何、代码、测试与合规证据的统一系统图谱（Systems Graph）为单一事实源，把组织规范与行业标准编码为可复用 Markdown Skills，经由外部工具事件与分支状态触发的后台 Automations 调度专业化 Agents（辅以沙盒计算与只读检索子代理），并将所有改动严格隔离在独立分支与人工审批护栏之内，解决现代软件定义硬件跨子系统变更频繁、人工审查带宽不足引发的集成冲突与合规追溯缺口。

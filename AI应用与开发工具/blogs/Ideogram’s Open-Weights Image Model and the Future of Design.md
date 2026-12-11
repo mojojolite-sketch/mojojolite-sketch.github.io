@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/4a936f69db25e7087dac582923b10db7c968564d6c182bdfc3e019a299b38b98) · 固定材料版本 `digest-material-4a936f69db25e7087dac582923b10db7c968564d6c182bdfc3e019a299b38b98@1` · [一手原站](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) · [触发线索（Yoko Li）](https://podcasts.apple.com/us/podcast/ideograms-open-weights-image-model-and-the-future/id1740178076?i=1000772827282)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - Ideogram 4.0 是什么（核心定义）：Ideogram 从零训练的 9.3B 参数单流扩散变换器（DiT）文生图模型，以冻结的 `Qwen3-VL-8B-Instruct` 13 层隐状态构建多模态文本表征，强制采用结构化 JSON 描述与归一化 `bbox` 坐标控制版式、色板与多行文字排版。

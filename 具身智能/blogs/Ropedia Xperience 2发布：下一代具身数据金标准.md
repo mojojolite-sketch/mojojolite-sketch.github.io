@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/4868b8ab971fb4a3f92a278744162fbb8054fb9fa2632882c21e7399d72fd0e4) · 固定材料版本 `digest-material-4868b8ab971fb4a3f92a278744162fbb8054fb9fa2632882c21e7399d72fd0e4@1` · [一手原站](https://ropedia.com/xperience/2-research/) · [触发线索（Ropedia）](https://mp.weixin.qq.com/s/FZInKyb7mgFxeuDwlDwjFQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Ropedia Xperience 2 是什么（核心定义）==：由 Ropedia 研究团队推出的两阶段具身多模态数据集与空间配准管线，通过手持 LiDAR 扫描仪（HESAI KOSMO）建立米制 3D 场景几何基准，再以头戴多目设备（HOMIE Gen 2）录制人类第一视角操作并配准至同一米制坐标系，用以解决具身学习中真实环境几何缺失与长程人类行为无法直接复用的数据缺口。

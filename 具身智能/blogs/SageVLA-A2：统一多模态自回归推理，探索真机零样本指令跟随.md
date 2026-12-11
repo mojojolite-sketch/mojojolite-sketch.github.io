@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/6887097a8b261fde1566f152c2e970d41b2c407fb93972bcb2831f67fc88e0c8) · 固定材料版本 `digest-material-6887097a8b261fde1566f152c2e970d41b2c407fb93972bcb2831f67fc88e0c8@1` · [一手原站](https://arxiv.org/abs/2612.06090) · [触发线索（human five）](https://mp.weixin.qq.com/s/39SvA2PpD8A9w9XYzXiIjQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==SageVLA-A2（核心定义）==：由上海人工智能实验室物理智能团队（Physical Intelligence Team）开源的统一多模态自回归具身操作基座模型，以 Qwen3.5-4B 为自回归视觉语言主干并搭配 825M 参数流匹配（Flow-Matching）动作专家（Mixture-of-Transformers 架构），将最长 32 帧视觉历史、结构化文本推理（Memory、Scene Caption、Subtask）、IBQ 离散未来图像与 FAST 离散动作置于同一词表与因果流中联合训练，旨在解决传统短程动作模仿丢弃长程进度与物理演化的瓶颈。
 - 背景与归属：论文于 2026 年 12 月 3 日发布于 arXiv（2612.06090），项目负责人为马浩翔（Haoxiang Ma），通讯作者为姚木（Yao Mu）与张伟楠（Weinan Zhang），并联合沈春华、周东展等学者完成；代码与权重以 CC BY-NC-SA 4.0 协议开源于 GitHub（Sage-PhysicalAI/SageVLA-A-series）与 Hugging Face（InternRobotics）。利益相关声明：发布方为长期推进 InternVLA-A / SageVLA-A 系列与 InternRobotics 开源生态的科研机构团队，真机零样本与微调评测均基于团队自建环境及自采对齐数据完成，开源代码库中的部分仿真评测脚本（RoboDojo、X2Real、WET-OP Bench）在发布初期仍处于待补齐状态。

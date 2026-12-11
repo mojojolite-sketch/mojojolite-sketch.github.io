@@ -27,8 +27,6 @@ origin_domain: "sec"
 
 ## 深度拆解与复核
 
-## 深度拆解与复核
-
 - 口径与利益：本文底层事实穿透 SEC EDGAR（CIK 0001657573）归档的四份 Xometry, Inc.（NASDAQ: XMTR）法定申报文件交叉核验：[2026-06-01 Form S-3ASR 自动货架注册文件（333-296394）](https://www.sec.gov/Archives/edgar/data/1657573/000119312526251559/d137033ds3asr.htm)、[2026-06-02 Form 8-K（2026-06-01 承销协议签署，时任 CEO Randolph Altschuler 签发）](https://www.sec.gov/Archives/edgar/data/1657573/000119312526253897/d109952d8k.htm)、[2026-06-02 Form 424B5 终版招股说明书补充文件](https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm) 及 [2026-08-04 Q2 2026 Form 10-Q 季报](https://www.sec.gov/Archives/edgar/data/1657573/000119312526332776/xmtr-20260630.htm)（原触发线索 [Xometry Investor Relations 新闻稿页](https://investors.xometry.com/news-releases/news-release-details/xometry-announces-proposed-public-offering-class-common-stock) 存在边缘访问拒绝）。管理层选择在 2026-05-29 收盘价 $95.29 的高位窗口、且紧接 2026-05-06 与 Siemens ISW 签约及 Siemens $50.0M 定增（$47.63/股）后火速启动增发，客观上利用股权高位折价 10.8% 完成大额资本金储备。
 - ==核心结论==：Xometry 于 2026-06-01 启动的 Class A 普通股公开发行（Public Offering）并非新闻稿摘要口径的 2,647,059 股 / $225.0M——==经 Q2 2026 Form 10-Q 实证核查，主承销商 J.P. Morgan 与 Goldman Sachs 牵头的承销团已于 2026-06-22 全额行使 397,058 股超额配售权（Greenshoe），最终发行 3,044,117 股（发行价 $85.00/股）、毛募资 $258.75M、扣除 $11.1M 发行费用后实收净募资 $247.6M==；叠加 2026-05 同期 Siemens $50.0M 战略定增，Xometry 在 26Q2 单季净注入约 $297.6M 股权现金，将现金及有价证券由 2025 年末的 $219.14M 推升至 2026-06-30 的 $516.67M，直接为 2026-11-05 发出全额赎回 $85.0M 2027 年 1.00% 可转债的 Form 8-K 公告奠定了零流动性摩擦的资产负债表底座。
 

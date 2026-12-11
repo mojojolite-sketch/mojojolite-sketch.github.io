@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 [本地原件归档](../../../raw/214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b) · 固定材料版本 `digest-material-214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b@1` · [一手原站](https://github.com/google/elephant-goldfish-model) · [触发线索（段燚的学习笔记）](https://mp.weixin.qq.com/s/FFmKGp08oPyp4WCleE7lHQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==google/elephant-goldfish-model（EGM）是什么（核心定义）==：Google 开源的 Spec-Driven Development（SDD，规格驱动开发）多宿主 AI 编程与文档评审插件（[GitHub 主仓库](https://github.com/google/elephant-goldfish-model)），将负责探索与起草的高上下文“Elephant（大象）”代理和零对话历史隔离评审的“Goldfish（金鱼）”子代理拆分为独立上下文角色，在编码前通过 5 阶段结构化审查暴露隐含假设、上下文污染与过早实现风险。

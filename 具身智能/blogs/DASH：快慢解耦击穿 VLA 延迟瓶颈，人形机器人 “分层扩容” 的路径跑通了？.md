@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/3887ceb2d7df791cd3fc575310ef50a09bdb31ae4d1f11733cbcbd75d94646e2) · 固定材料版本 `digest-material-3887ceb2d7df791cd3fc575310ef50a09bdb31ae4d1f11733cbcbd75d94646e2@1` · [一手原站](https://arxiv.org/abs/2611.11854) · [触发线索（机器人产业应用 INNOLINK）](https://mp.weixin.qq.com/s/ohrODmivbaebVThu_TYsLw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==DASH 是什么（核心定义）==：DASH（Decoupled Asynchronous System for Humanoids，见 [arXiv:2611.11854v1 HTML 全文](https://arxiv.org/html/2611.11854v1)）是一套面向人形机器人灵巧操作的快慢双系统异步 Vision-Language-Action（VLA）推理与训练框架，将高延迟的视觉语言主干（System 2）移出实时控制关键路径，由独立的 ResNet-152 视觉编码器与 12 层 Flow-Matching DiT 动作头（System 1）按固定高频周期融合过期语义与实时视觉，并通过异步错帧训练与自适应分步时间聚合实现控制频率与 VLM 参数规模的延迟无关解耦（Latency-Agnostic Scaling）。

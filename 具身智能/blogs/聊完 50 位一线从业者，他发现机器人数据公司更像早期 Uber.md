@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/e9d96eee5cc8cfea7f5b8022cfaa09b041940c541d0dbff1900f4aa92e96800d) · 固定材料版本 `digest-material-e9d96eee5cc8cfea7f5b8022cfaa09b041940c541d0dbff1900f4aa92e96800d@1` · [一手原站](https://99d.substack.com/p/building-the-robot-corpus) · [触发线索（深思SenseAI）](https://mp.weixin.qq.com/s/1yfjFViGSLHriyhVSFIVBg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==机器人训练数据供应链与部署公司（Deployco）演进路径（核心定义）==：由于物理世界缺少可供免费抓取的互联网语料库，机器人训练数据必须由人类穿戴采集硬件、遥操作与现场接管纠偏（DAgger）在真实或模拟工业场景中逐小时「原生创造（Originated）」。这种重线下履约、重硬件运维与脉冲式买方需求的供应链结构，决定了纯售卖训练数据属于高现金流、低终局价值（Low Terminal Value）的阶段性生意；胜出者将借助早期入厂积累的交付团队、实验室信誉与客户关系，在仿真与强化学习（RL）跨过可用性拐点后演进为对产线结果负责的机器人部署公司（Deployco）。

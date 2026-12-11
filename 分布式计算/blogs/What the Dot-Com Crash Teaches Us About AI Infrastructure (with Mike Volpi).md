@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 [本地原件归档](../../../raw/01ef5f9f29b4be4f26bf62188f1ea3a277dd70d36d3526da1c05f7f527f3196a) · 固定材料版本 `digest-material-01ef5f9f29b4be4f26bf62188f1ea3a277dd70d36d3526da1c05f7f527f3196a@1` · [一手原站](https://www.youtube.com/watch?v=LI3lxzHfRrU) · [触发线索（The a16z Show）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtaxGiHwjJnbQ_aCkRPngZUbZp7FwmRbqgMWqXdLOXcOA4syPHTEedn9TgawX0GF_jDJ93y8y_6mrE6EYsS0QuHo1-7b2n15DK4q6Gabi9QsohvZFnhdJ-tBx4d4YfNIqp)
 
-## 深度拆解与复核
-
 ### 口径与利益披露及一手信源边界
 
 - 场景与利益标注：本期为 Andreessen Horowitz (a16z) 官方播客 The a16z Show（2026-11-11 发布，YouTube 视频标题 What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi)，[官方视频直链](https://www.youtube.com/watch?v=LI3lxzHfRrU)；Simplecast/Apple Podcasts 同步标题 What the Internet Boom Teaches Us About the AI Buildout，[Simplecast 单集页面](https://a16z.simplecast.com/episodes/what-the-internet-boom-teaches-us-about-the-ai-buildout-mike-volpi-wS30R3Xp)）。受访嘉宾 Mike Volpi 现任 Index Ventures 联合创始人兼合伙人（曾于 1990 年代泡沫期出任 Cisco 企业发展高级副总裁及首席战略官），两位主持人 Raghu Raghuram（a16z 普通合伙人、前 VMware CEO）与 Guido Appenzeller（a16z 合伙人）同属一级市场软件与算力投资方。三方均有显性投资立场驱动：既需提示重杠杆算力房东的周期洗牌风险（验证软件与早期风险投资在算力通缩后的捕获红利，对应章节 53:46 Why this is the best time to be investing），又倾向论证占 GDP 约 2% 的底层基础设施长期具备真实效用而非纯属废墟。

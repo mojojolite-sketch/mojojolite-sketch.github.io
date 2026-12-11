@@ -25,8 +25,6 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/d84ac2a3b4c6826ac52a0c2ff40e1c85ce27cf9cd3bd4af2b2c550829cd153b9) · 固定材料版本 `digest-material-d84ac2a3b4c6826ac52a0c2ff40e1c85ce27cf9cd3bd4af2b2c550829cd153b9@1` · [一手原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) · [触发线索（王药师健康说）](https://mp.weixin.qq.com/s/3mn-6f7-sY7Yh0Ek7ERXHA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==麦角硫因前体组氨酸三甲基内盐（Hercynine，HER）及食用菌提取物（Ab-Pe）是什么（核心定义）==：Ab-Pe（代号 PA1702）是由双孢蘑菇（Agaricus bisporus，Sylvan A15 菌株）与杏鲍菇（Pleurotus eryngii）经多级热水提取浓缩而成的标准化食用菌水提物，HER（L-组氨酸三甲基内盐）是其中 LC-MS/MS 峰面积丰度最高的小分子代谢物（亦为麦角硫因的生物合成前体），该研究验证了二者通过下调保守的胰岛素/PI3K/AKT 信号通路抑制衰老或损伤后肠干细胞（ISC）异常扩增、促进肠内分泌细胞分化并维持肠道稳态，而菌群重塑仅伴随发生（不作为首要因果驱动）。

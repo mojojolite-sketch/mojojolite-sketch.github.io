@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/df83347263ee4e5117e336a517882164d9fa91351baf803cfc1065de0e8844ac) · 固定材料版本 `digest-material-df83347263ee4e5117e336a517882164d9fa91351baf803cfc1065de0e8844ac@1` · [一手原站](https://www.youtube.com/watch?v=st61aKW8P5A)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Agent Harness（Gamma 创意智能体套件）是什么（核心定义）==：Agent Harness 是围绕大语言模型构建的环境执行层、工具接口与反馈闭环，通过云端沙盒、连接器取数、生成式界面（Generative UI）澄清偏好与视觉质检（Visual QA）多轮返修，解决单次或手工串联 LLM 调用难以交付高主观审美要求的演示文稿、文档与网页等复杂成品的缺口。

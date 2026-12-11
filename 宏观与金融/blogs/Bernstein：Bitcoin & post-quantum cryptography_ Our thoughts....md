@@ -25,8 +25,6 @@ origin_domain: "exchange"
 
 [本地原件归档](../../../raw/5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889) · 固定材料版本 `digest-material-5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889@1` · [一手原站](https://www.bernsteinresearch.com/report/bitcoin-post-quantum-cryptography-2026-12-03)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析公钥密码体制在量子计算与 AI 搜索加速下的安全迁移边界——在区块链资产体系中，工作量证明与地址指纹依赖单向哈希（SHA-256），交易签名所有权依赖椭圆曲线数字签名（ECDSA / Schnorr）；未来容错量子计算机通过 Shor 算法可逆向推导出已暴露公钥对应的私钥，迫使加密协议评估向抗量子签名标准（如哈希签名与格密码）迁移。

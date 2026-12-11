@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "wafer_sram_nea
 
 [本地原件归档](../../../raw/95c5b1f8b236c0cbbd7cd4e188078967bf7cd6793e76709ae22da9b0a0fc0e7d) · 固定材料版本 `digest-material-95c5b1f8b236c0cbbd7cd4e188078967bf7cd6793e76709ae22da9b0a0fc0e7d@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm) · [触发线索（BigGo Finance）](https://finance.biggo.com/news/c3c671ba-5f70-4758-83b8-08daae1c3226)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 Cerebras Systems Inc.（NASDAQ: CBRS）2026Q3 法定披露文件（Form 8-K Ex-99.1 与 Form 10-Q）中的核心营收与产能信号，涵盖单季 Core 营收 2.309 亿美元、Q4 指引上调至 3.10–3.30 亿美元、管理层提出 2027 年营收翻三倍目标及 700 MW 国际算力基建交付规划背后的会计口径差异与客户绑定结构。

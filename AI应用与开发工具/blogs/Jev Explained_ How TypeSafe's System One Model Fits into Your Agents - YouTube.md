@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 [本地原件归档](../../../raw/fc7e6b30921b46da0c282de86d4741f3b28af96f8d89522b77ed4474e5d8b97a) · 固定材料版本 `digest-material-fc7e6b30921b46da0c282de86d4741f3b28af96f8d89522b77ed4474e5d8b97a@1` · [一手原站](https://www.youtube.com/watch?v=0vz5slHWAp8)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原站原图](assets/auto_web_fc7e6b30_fig1.webp)

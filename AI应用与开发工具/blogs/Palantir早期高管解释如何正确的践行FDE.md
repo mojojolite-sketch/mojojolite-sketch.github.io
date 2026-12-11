@@ -25,8 +25,6 @@ origin_domain: "youtube"
 
 [本地原件归档](../../../raw/e131d69dbe50fdf4e06293b4e66e139f27701cbaed4748f35adf7a9cb9f8a626) · 固定材料版本 `digest-material-e131d69dbe50fdf4e06293b4e66e139f27701cbaed4748f35adf7a9cb9f8a626@1` · [一手原站](https://www.youtube.com/watch?v=Zyw-YA0k3xo)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==FDE（Forward Deployed Engineer，前线部署工程师）是什么（核心定义）==：FDE 是长期驻扎客户现场的技术工程师配置模式，由技术团队直接承担需求发现与现场原型交付，把定制化交付过程转化为平台抽象能力（以 Palantir Ontology 本体层为代表），解决无现成标品可替代的新市场类别中产品能力与客户实际采纳之间的结构性缺口。

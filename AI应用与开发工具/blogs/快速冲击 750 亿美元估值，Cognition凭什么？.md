@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/169ee4638425e463dd46fbf3e5bc96c7fd08d5a2a9db5a45df0365efb94cf58d) · 固定材料版本 `digest-material-169ee4638425e463dd46fbf3e5bc96c7fd08d5a2a9db5a45df0365efb94cf58d@1` · [一手原站](https://cognition.com/blog/series-e) · [触发线索（具身阿尔法）](https://mp.weixin.qq.com/s/OvCZqKhzlbsnHwg445RwDg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Cognition（Devin）是什么（核心定义）==：成立于 2024 年 1 月的独立 AI 软件工程实验室（Autonomous AI Software Engineer），以云端隔离虚拟机（VM）、Windsurf 收购整合后的 Devin Desktop（Agent Command Center、Spaces、Agent Client Protocol / ACP）、多模型动态路由（Devin Fusion）与持久编排代理（Devin Bots）构成全生命周期自动化软件交付栈，解决大型组织软件交付产能受制于工程人力与单模型推理成本过高的双重缺口。

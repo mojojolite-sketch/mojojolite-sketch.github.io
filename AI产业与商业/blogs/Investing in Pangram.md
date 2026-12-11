@@ -25,8 +25,6 @@ origin_domain: "exchange"
 
 [本地原件归档](../../../raw/9c3341562f8108ec93862c0be25fde71279b87621cca7bcd0c90caf3366d09f4) · 固定材料版本 `digest-material-9c3341562f8108ec93862c0be25fde71279b87621cca7bcd0c90caf3366d09f4@1` · [一手原站](https://www.a16z.news/p/investing-in-pangram)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Pangram（核心定义）==：面向文本、图像与视频的内容溯源与 AI 检测基础设施平台，输出从 100% 人类创作到 100% AI 生成的连续评分，并细分标注 AI-assisted（人类撰写后经 AI 编辑润色）与完全 AI-generated（完全由 AI 生成）的片段边界，解决生成式 AI 零边际成本泛滥下人类输入难以验证的信任缺口。

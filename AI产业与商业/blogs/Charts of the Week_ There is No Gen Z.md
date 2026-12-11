@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/4fdeffbfb4ffb84bc6034d3358edd6b911fb71bbc929ef2ad78cac26c315cb99) · 固定材料版本 `digest-material-4fdeffbfb4ffb84bc6034d3358edd6b911fb71bbc929ef2ad78cac26c315cb99@1` · [一手原站](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen)
 
-## 深度拆解与复核
-
 - 口径与利益：本文主力来源是 [a16z News（Charts of the Week）](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) 2026-11-20 刊发的市场通讯（Moses Sternstein 撰稿，文末声明非投资建议）；其首段引用的 [Electric Twin《Gen Z is Unbound》](https://www.electrictwin.com/research/gen-z-unbound)（又称 The Great Unbundling）由 AI 合成受众调研公司发布，其「年龄人口标签失效、必须转向颗粒度微文化与价值观建模」结论高度服务于自身商业产品叙事（官网背书客户含 The Times、Wingstop 等）。文内同时交叉引用了 Navan 业务运行数据、美国交通统计局（BTS）、Databricks / OpenRouter / Ramp 统计与 BofA 基金经理调查。
 
 ### 一、核心机制：旧坐标解体下的「结果交付型 AI」与推理 ROI 切换

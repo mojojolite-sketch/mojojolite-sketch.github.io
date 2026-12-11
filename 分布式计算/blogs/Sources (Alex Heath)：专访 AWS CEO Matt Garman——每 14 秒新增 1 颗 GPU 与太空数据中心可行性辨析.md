@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/1820b1fcc9744854e2b6a2f0d216632b38bd7b95ea6501e44cd5aebb2a9c888d) · 固定材料版本 `digest-material-1820b1fcc9744854e2b6a2f0d216632b38bd7b95ea6501e44cd5aebb2a9c888d@1` · [一手原站](https://sources.news/p/aws-ceo-matt-garman-1-trillion) · [触发线索（Sources (Alex Heath)）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvuUXEA7_8qE3Ps0ual60pSuWIc6xau_hQH3gHdqmU2-LIxm1hzLAk2bVJthPBA5aH0wIbL6DuM5pkXRTu5ROhaVifA--k9UULMd2v7BJM8QcBcBmjmamDQjg_vpIGQZBj_2dAoG0peIjUQ==)
 
-## 深度拆解与复核
-
 > 口径与利益披露（信源归属）：本导读上游源自独立科技记者 Alex Heath 创办的 [Sources 官网西雅图专访实录](https://sources.news/p/aws-ceo-matt-garman-1-trillion)（发布于 2026-11-10，对应 YouTube 频道 `@sourcespod` 视频单集 [watch?v=1C_MErgk2Z0](https://www.youtube.com/watch?v=1C_MErgk2Z0)），受访者为 AWS CEO Matt Garman（Amazon 内部晋升老将）。访谈录制于 2026 年 11 月 6 日（美国中期选举后数日），受访者天然承载向华尔街展示算力高增长、向各州政府传递合规合作姿态，以及将 AWS 与高杠杆 Neoclouds 做风险切割的公关激励（本场完整财务报表对账与 Form 10-Q 深度拆解可参阅库内同源长篇导读 [《AWS CEO Matt Garman 深度访谈（Sources）：5–10 年冲击万亿美元营收、每 14 秒装一卡、推理尚不足 1% 与形式化验证 Agent》](AWS%20CEO%20Matt%20Garman%20%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%88Sources%EF%BC%89%EF%BC%9A5%E2%80%9310%20%E5%B9%B4%E5%86%B2%E5%87%BB%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E8%90%A5%E6%94%B6%E3%80%81%E6%AF%8F%2014%20%E7%A7%92%E8%A3%85%E4%B8%80%E5%8D%A1%E3%80%81%E6%8E%A8%E7%90%86%E5%B0%9A%E4%B8%8D%E8%B6%B3%201%25%20%E4%B8%8E%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%20Agent.md)）。
 
 ### 一、核心增量事实拆解：装机节奏、选址决断与中期选举后监管博弈

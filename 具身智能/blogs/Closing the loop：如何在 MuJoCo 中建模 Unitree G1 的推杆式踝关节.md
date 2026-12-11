@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 [本地原件归档](../../../raw/1982393b7255196a1038db618be49f436fc6ad05a20e4c9b8a935c2f93460df2) · 固定材料版本 `digest-material-1982393b7255196a1038db618be49f436fc6ad05a20e4c9b8a935c2f93460df2@1` · [一手原站](https://kzakka.com/closing-the-loop/) · [触发线索（human five）](https://mp.weixin.qq.com/s/57cru8YYFZIK1dcK-a7PfQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：Closing the loop 提出一套针对双足人形机器人并联推杆式踝关节的 MuJoCo 闭环建模与稳定仿真方法，通过四条固定肌腱（Fixed Tendon）编码耦合机械限位、通过空间肌腱（Spatial Tendon）或刚体 Connect 等式约束恢复曲柄-推杆传动比与折算惯量，并结合闭式状态重置与 Discrete 积分器解决强化学习大步长仿真中的约束撕裂。
@@ -62,8 +60,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 - 与库内 SuperMimic / MorphMimic 训练管线的衔接（本工作台推断）：站内已收录的 BAIR SuperMimic（50 Hz 控制、4×5 ms 子步、MuJoCo Warp）与 Caltech MorphMimic 均将 Unitree G1 作为主要真机部署对象（SuperMimic 在 GitHub HybridRobotics/supermimic 中依赖作者团队维护的 mjlab_research）。G1 推杆踝关节在姿态极限处的非矩形限位与增益耦合（K_u = G^{-T} K_x G^{-1}），恰恰解释了高动态动作（如侧滚、跳远落地、高速转弯）直接采用串联模型训练后再迁往真机固件时，足部刚度/阻尼与限位边界出现系统性偏差的底层机械原因。
 
 ### 横向对比
-
-![机制横向对比：Serial vs Spatial Tendon 闭环 vs Rod-Body Connect 闭环](assets/auto_1982393b_matrix.svg)
 
 | 模型表示方案 | 自由度与约束增量（双脚合计） | 还原的物理与传动特性 | 适用场景与积分器要求 |
 | :--- | :--- | :--- | :--- |

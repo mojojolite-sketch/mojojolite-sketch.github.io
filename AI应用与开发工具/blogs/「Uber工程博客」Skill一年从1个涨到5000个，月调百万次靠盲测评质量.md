@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/3242c33cc58f4461d3a7541cd4d02864a64f5d8e2fe05c32554e913e9d7d65f5) · 固定材料版本 `digest-material-3242c33cc58f4461d3a7541cd4d02864a64f5d8e2fe05c32554e913e9d7d65f5@1` · [一手原站](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [触发线索（无尽前沿 Endless Frontier）](https://mp.weixin.qq.com/s/QEk-mVyAdUq_uYo1wLz9KA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析企业级编码代理生态下的 Agent Skills 工程化治理架构——即以声明式 `SKILL.md` 目录与 Git 分层市场统一多代理技能分发，并以自动化轨迹盲测及脚本化网关控制质量退化与上下文成本。

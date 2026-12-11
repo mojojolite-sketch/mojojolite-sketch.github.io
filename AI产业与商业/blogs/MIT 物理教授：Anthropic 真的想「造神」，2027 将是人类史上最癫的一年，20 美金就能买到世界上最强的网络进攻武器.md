@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/9e34e2074c1a788fcddd97facdb03d5aad9900d5eb0d125bf4d0e9f31a8d34b0) · 固定材料版本 `digest-material-9e34e2074c1a788fcddd97facdb03d5aad9900d5eb0d125bf4d0e9f31a8d34b0@1` · [一手原站](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) · [触发线索（前排InFront）](https://mp.weixin.qq.com/s/eUxbskRCjJ4QxXVEGZO1LQ)
 
-## 深度拆解与复核
-
 ### Breaking Points 专访：AI 密码学破译与 2027 治理分岔是什么（核心定义）
 
 - ==核心定义==：本篇归档面向 2026-12-07 美国独立新闻节目 Breaking Points 对 MIT 物理学教授、未来生命研究所（FLI）联合创始人 Max Tegmark 的 35 分钟专题访谈全文，以及同期披露的美国联邦网络机构与两大前沿实验室一手公告。该访谈以 NSA 私下要求前沿 AI 实验室暂缓部分密码学研究为切入点，串联古典互联网加密数学弱点发现、递归自我改进（RSI）加速与「交权主义（Handoverism）」路线分歧，提出「以类似 FDA 临床试验的独立上市前安全审查取代实验室自律、将技术投入从通用机器之神转向 AlphaFold 式可控窄域工具」的 2027 年治理窗口主张。

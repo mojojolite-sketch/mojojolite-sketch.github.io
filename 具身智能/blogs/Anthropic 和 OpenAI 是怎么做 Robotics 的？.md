@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c) · 固定材料版本 `digest-material-68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c@1` · [一手原站](https://www.anthropic.com/research/claude-plays-robotics) · [触发线索（海外独角兽）](https://mp.weixin.qq.com/s/K7bBLTtdsvVmSkBCYAHfjw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==OpenAI 与 Anthropic 具身智能路线分化（全栈软硬一体 vs 通用接口与环境闭环）是什么（核心定义）==：两大前沿实验室均押注以通用大语言模型（LLM）直接驱动物理世界操作，但呈现截然不同的工程与商业边界——OpenAI 走类 Tesla Optimus 路线，自建电机、执行器与灵巧手硬件并规模化重资产采集真机遥操作数据，于 2026 年 11 月中旬将独立机器人团队并入核心基模主研究团队以图软硬协同；Anthropic 走轻资产通用底座与生态连接路线，将具身人才编入 Claude 预训练与 Computer Use 团队，借 Model Hardware Standard（MHS）调用客户存量实验及工业设备，并以仿真闭环评测驱动模型演进。

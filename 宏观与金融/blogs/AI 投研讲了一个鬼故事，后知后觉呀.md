@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/e033cb0f1bbe90bed8e38e7c208d45c2e70a25d01af567c8d1fcca9daf7e42d4) · 固定材料版本 `digest-material-e033cb0f1bbe90bed8e38e7c208d45c2e70a25d01af567c8d1fcca9daf7e42d4@1` · [一手原站](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) · [触发线索（多德村民丙的复利笔记）](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==AI 资本开支重定价与 Anthropic IPO 压力测试是什么（核心定义）==：2026 年 11 月下旬围绕 AI 算力循环融资、紧缩货币转向与头部大模型上市估值的跨市场压力测试，表现为高波动率空头期权结构（VIX 盘中触及 40、期限结构倒挂）、发行人高增长营收与巨额远期算力承诺的资产负债错配，以及买方多空阵营在货币与融资约束下的仓位分化。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/5fc4fdcc9d7ddd55d2d6a0f0dadf18118cb476675c83497c54aa6743f91658b1) · 固定材料版本 `digest-material-5fc4fdcc9d7ddd55d2d6a0f0dadf18118cb476675c83497c54aa6743f91658b1@1` · [一手原站](https://arxiv.org/abs/2604.07760) · [触发线索（arxiv.org）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTSuLc8aDZJC4RYLi5qHPnZZ0QgIyWHU4LzrYIfKwVc8UMmMs71Fm6EdfZzV1HkOuUK_4wF7MdaqH3Kz3ZFlGKyWD4m7f9A0jO7ebp6uIIP0VN8_YHLzBgRw==)
 
-## 深度拆解与复核
-
 > 口径与主体纠正（利益与信源披露）：本导读穿透原触发链接（vertexaisearch 重定向）至真实一手预印本 arXiv:2604.07760（提交日期 2026-04-09），同时纠正上游巡检摘要中的署名错配——*Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels* 的实际作者为 Stephen Gaalema（IC 设计工程师，曾任职 Black Forest Engineering / Luminar Technologies）、Samuel Indyk 与 Clinton Staley（University of Austin / UATX 科学学院院长兼计算机科学教授），而非上游摘要所称「Bargatin 等，宾夕法尼亚大学等」；UPenn 的 Igor Bargatin 团队发表于 2025 年 12 月的另一篇轨道算力论文为系留绳架构 *Tether-Based Architecture for Solar-Powered Orbital AI Data Centers*（arXiv:2512.09044）。本论文属于高校与工程界联合发起的架构探索型预印本，依赖对芯片、光伏与均温板的定制化设计假设（assuming development of custom solutions for all components），天然倾向展示轻量化共集成构型的理论上限。
 
 ### 一、核心架构与物理参数拆解（ISCR 共定位集成面板）

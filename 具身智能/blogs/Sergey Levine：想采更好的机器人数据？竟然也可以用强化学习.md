@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/53b44df4e6bfdf657ed46de68c64c7020624a2eaaf0e6b1b9e3d50646f43d347) · 固定材料版本 `digest-material-53b44df4e6bfdf657ed46de68c64c7020624a2eaaf0e6b1b9e3d50646f43d347@1` · [一手原站](https://arxiv.org/pdf/2610.39054) · [触发线索（具身信号站）](https://mp.weixin.qq.com/s/No2tS7KcVDPz60LPXiGqHw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Data Inoculation（DI，机器人数据接种）是什么（核心定义）==：一种面向真机遥操作的共享控制（shared-control）数据采集框架。操作员全程维持反应式遥操作指令 a_t，在线异步训练的残差策略 π_θ 同步叠加 L_∞ 有界扰动 αΔ_t（ã_t = a_t + αΔ_t），诱发人手实时纠偏，使单次采集直接封装「近失败状态 + 人类恢复动作」。

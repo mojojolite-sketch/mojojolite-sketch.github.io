@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32) · 固定材料版本 `digest-material-03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32@1` · [一手原站](https://github.com/HybridRobotics/supermimic) · [触发线索（human five）](https://mp.weixin.qq.com/s/bV_nfKU6a_8pcxeGFALI1w)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==SuperMimic 是什么（核心定义）==：一种面向人形机器人全身动作跟踪的在线模型强化学习框架，用单个随策略同步更新的可微 MLP 世界模型替代可微物理引擎或大规模无模型 PPO 采样器，并在短时域想象轨迹上执行 SHAC 解析梯度反向传播，从而将全身控制训练从百卡多日集群压缩至单卡数小时。

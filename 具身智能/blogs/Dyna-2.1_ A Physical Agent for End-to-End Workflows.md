@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/a912e3f5d3256c4fea89b39f9ea55b4bd985ce888d4f43a76eed7ca140453376) · 固定材料版本 `digest-material-a912e3f5d3256c4fea89b39f9ea55b4bd985ce888d4f43a76eed7ca140453376@1` · [一手原站](https://www.dyna.co/dyna-2.1)
 
-## 深度拆解与复核
-
 - ==Dyna-2.1是什么（核心定义）==：Dyna-2.1 是 Dyna Robotics 推出的端到端长程物理工作流智能体架构，配套半人形轮式机器人 Taku，通过统一任务空间接口 URR（Unified Robot Representation）、100 Hz 过阻尼强化学习全身控制器、基于百万小时人类视频预训练的 Dyna-2 世界动作模型（WAM）及低频 VLM 文本记忆编排器四层解耦设计，实现从固定工位单任务向多工位小时级非线性岗位的跨越，并借助 URR 与 NVIDIA Isaac Lab 仿真重训使硬件改款无需重新采集真机数据。
 - 背景与归属：本文为 Dyna Robotics 官方研究发布博客（2026-09-29，出镜团队成员为 Ling Li、Ming Qin、Chet Bhateja）。场景与利益相关标注：该发布紧随其 2026 年 5 月质疑双足人形工业收入的观点文（What 10 Months in Production Taught Us）与 8 月鼎泰丰全美餐厅固定工位商业推广公告（Not Just a Model, But a Product，指引 2027H1 部署达数百台），核心商业诉求在于论证自家「半人形轮式本体 + WAM 分层智能体」在酒店洗衣与数据中心服务器维护（server servicing）等长程场景中的 ROI 优势。
 - 核心实证与边界：架构通过 URR 承接 Egocentric-100K 等人类视频与历史遥操作轨迹，配合四轮转向与折叠躯干（取消双足动态平衡耦合代价）在仿真中完成底层控制器重训，支撑多工位长程异步作业与误差恢复。但当前披露主要依托公司单段 1 小时完整录像与定性泛化展示，存在商业发布口径偏优动机，尚未公布独立第三方大样本跨场景复测数据及与双足、固定臂竞品的同条件对照基准。

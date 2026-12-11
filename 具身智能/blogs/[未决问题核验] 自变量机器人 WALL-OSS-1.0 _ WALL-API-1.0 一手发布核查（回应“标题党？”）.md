@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/19b2c53e3576aef87c59e54c4e5c73c35763caa93fd543f930a561ad0094e84e) · 固定材料版本 `digest-material-19b2c53e3576aef87c59e54c4e5c73c35763caa93fd543f930a561ad0094e84e@1` · [一手原站](https://x2robot.com/en/blog/wall-oss-1) · [触发线索（X Square Robot (自变量机器人)）](https://www.streetinsider.com/Globe+Newswire/X+Square+Robot+Introduces+WALL-OSS-1.0%3A+Understand+More%2C+Act+Better+%E2%80%94+A+Native+Foundation+Model+for+the+Physical+World/27383297.html)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==WALL-OSS-1.0 / WALL-API-1.0 是什么（核心定义）==：自变量机器人（X Square Robot）发布的原生视觉—语言—动作（VLA）基础模型家族及配套推理、智能体与云端接入栈，以 Qwen3.5 为基座将语言、视觉语言与改进型 X-Tokenizer 离散动作纳入统一自回归下一 token 预测预训练，再扩展为流匹配 MoT Action Expert 与实时分块（RTC）连续控制架构，旨在打通开放语义理解与高频物理执行并缓解传统 VLM 后训练接入动作导致的通用能力退化缺口。

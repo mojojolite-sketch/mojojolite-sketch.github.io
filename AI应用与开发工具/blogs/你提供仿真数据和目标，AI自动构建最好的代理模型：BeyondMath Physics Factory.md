@@ -25,8 +25,6 @@ origin_domain: "official_blog"
 
 [本地原件归档](../../../raw/acdbc955250c4bddcc2c088c19b0d93f7c857966191908ccb2728086bd2d6a4c) · 固定材料版本 `digest-material-acdbc955250c4bddcc2c088c19b0d93f7c857966191908ccb2728086bd2d6a4c@1` · [一手原站](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/ERlooNORkNTtXoDkFr-_4g)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==BeyondMath Physics Factory 是什么（核心定义）==：英国工业物理 AI 公司 BeyondMath 推出的多 Agent 物理代理模型（Physics AI）构建与仿真平台，整合了自动生成及参数化修改工程 CAD 的 AI-based CAD / AI-driven CAD 模块 Cadgen2、以五组自主 Agent（Organise / Analyse / Train / Optimise / Predict）从基础 Physics AI 组件库自动组合训练模型的 Forge，以及秒级交互推理界面 Generative Physics Studio，旨在降低企业从高保真 CFD/FEA 仿真数据到可部署代理模型的研发门槛与周期成本。

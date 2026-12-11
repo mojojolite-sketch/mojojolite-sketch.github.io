@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/6ec02d035d65b8a26c1db3d8a4886a7351a33fa149a18fce25329d59fc1a39d6) · 固定材料版本 `digest-material-6ec02d035d65b8a26c1db3d8a4886a7351a33fa149a18fce25329d59fc1a39d6@1` · [一手原站](https://www.a16z.news/p/investing-in-tutor-intelligence)
 
-## 深度拆解与复核
-
 - ==Tutor Intelligence 是什么（核心定义）==：Tutor Intelligence 是一家工业部署与机器人基础模型一体化公司（2021 年由 MIT CSAIL 毕业生 Josh Gruenstein 与 Alon Kosowsky-Sachs 创立），通过将自研单臂移动机器人 Cassie 与双臂半人形机器人 Sonny 以「按小时或按抓取件数」模式租入制造、物流及快消产线，并在长尾异常时由远程人工导师接管作业以同步回流真实工况交互数据。
 - 背景与归属：场景与利益披露——原文《Investing in Tutor Intelligence》（2026-11-02）由 a16z 合伙人 Raghu Raghuram（前 VMware CEO）、Martin Casado 与 Jamie Sullivan 联名发布；作为 Tutor Intelligence 7,500 万美元（\$75M）B 轮领投方及股东（USV 与 Neo 跟投，公司累计融资升至 1.17 亿美元），a16z 具有将「先商业部署、后泛化基模」塑造为赛道最优范式的激励立场，阅读时需将投资叙事与单工位运营经济性分开核验。
 - 核心实证与边界：多源通稿交叉证实其上线部署耗时低至 8 小时、小时费率约 14–18 美元、服务厂区数量同比增近 4 倍且近三分之一近期客户已复购增配。商业边界集中于两项未披露口径：2027 年底 1,000+ 台属于签约合同目标（尚不代表当前在网收费机队规模）；同时公开材料未披露远程导师对机队的 1:N 托管比例及硬件 BOM 折旧，单工位真实毛利仍受制于人力接管比例与基模自主率爬坡节奏。
@@ -38,8 +36,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 2. 商业模式与硬件交付：Tutor 不做一次性设备卖断或长周期融资租赁，而是将自研单臂移动装箱/拆码垛机器人 Cassie 与双臂半人形机器人 Sonny 以「按小时或按抓取件数（by the hour or by the pick）」模式租给制造、物流与 CPG 客户（小时费率约 \$14–\$18/小时，早期口径为 \$14–\$16/小时），上线部署耗时低至 8 小时。当端侧策略遇到长尾异常时，由远程人工导师（tutors）联网接管完成作业，同步将真实工况交互数据回流至私有机器人基础模型训练。公司披露服务厂区数量同比近 4 倍，近三分之一（1/3）近期客户已复购增配，计划于 2027 年底前将签约规模扩至 1,000+ 台。
 
 ### 二、 原位口径核查与跨库对比（Path Robotics / Scale VP / Eidon AI）
-
-![机制横向对比：Tutor Intelligence vs Path Robotics vs Eidon AI](assets/auto_6ec02d03_matrix.svg)
 
 - ✅ 融资额与部署周期数字核查（本工作台核查）：对照 Business Wire 与 Forbes 同期通稿，\$75M B 轮、\$117M 累计融资、8 小时快速部署、服务厂区同比近 4 倍及 2027 年底 1,000+ 台合同目标均得到独立信源交叉证实；但需注意「1,000+ 台」为 2027 年底前签约目标（under contract by end of 2027），并非当前已全量通电收费的在网机队规模。
 - ⚠️ 按小时租用毛利率与人机比盲区（本工作台推断）：按 \$14–\$18/小时 对标美国仓储人工时薪（含社保约 \$22–\$30/小时）虽具备名义替代空间，但公开材料未披露远程人工导师对机队的 1:N 接管比例及单台 Sonny/Cassie 硬件 BOM 折旧。若 1 名远程导师仅能同时托管 2–3 台设备且自身时薪叠加设备折旧超过 \$10/小时，则当前单工位毛利仍高度依赖未来基模自主率抬升后的梯次释放。

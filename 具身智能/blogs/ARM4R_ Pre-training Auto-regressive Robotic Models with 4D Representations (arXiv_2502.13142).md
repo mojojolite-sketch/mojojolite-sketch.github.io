@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/a7a8db26ba80e8694422edea9a914657a614686601c9f65e22e71451af5c67cd) · 固定材料版本 `digest-material-a7a8db26ba80e8694422edea9a914657a614686601c9f65e22e71451af5c67cd@2` · [一手原站](https://arxiv.org/abs/2502.13142)
 
-## 深度拆解与复核
-
 ### 一、场景与利益标注及一手论文身份穿透
 
 - ==ARM4R 是什么（核心定义）==：ARM4R（arXiv:2502.13142）是由 UC Berkeley BAIR 提出的自回归机器人控制预训练模型，将此前 LLARVA 的 2D 像素视觉轨迹中间表征升级为跨时间帧的 3D 空间点云轨迹（4D 时空表征），利用公开第一视角人类视频完成低成本几何运动规律预训练。

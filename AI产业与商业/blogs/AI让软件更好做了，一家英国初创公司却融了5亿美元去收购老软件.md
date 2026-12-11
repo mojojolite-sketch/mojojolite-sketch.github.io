@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/24d2f4e9350cf532fd6652efc89657e466b921763ab0c2afbb3fca1919fe9236) · 固定材料版本 `digest-material-24d2f4e9350cf532fd6652efc89657e466b921763ab0c2afbb3fca1919fe9236@1` · [一手原站](https://www.aries.global/newsroom/aries-global-general-catalyst) · [触发线索（有新Newin）](https://mp.weixin.qq.com/s/hG2r1hqBYcaGMjK95LY4Fg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Aries Global 是什么（核心定义）==：注册于英国伦敦的永久持有型 B2B SaaS 与企业软件并购转型平台（法律实体 ARIES GLOBAL SOFTWARE LIMITED，成立于 2024 年），通过引入 General Catalyst 旗下 Customer Value Fund（CVF）的非稀释收益分成资金收购已建立客户壁垒的垂直软件企业，将其从独立软件产品转化为 AI-native 平台，并依托自研 AI-enabled 操作系统 AriesOne 与前置部署 AI 工程师团队将其重构为 Agentic 工作流以放大长期营收增长。

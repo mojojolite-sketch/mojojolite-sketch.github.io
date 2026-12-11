@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/67f2fa935195a16e5c94011ab4725501f78d42d6438377a308a1e67019492a70) · 固定材料版本 `digest-material-67f2fa935195a16e5c94011ab4725501f78d42d6438377a308a1e67019492a70@1` · [一手原站](https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Robot Policies（从 Imitation Learning 到 Token VLA）是什么（核心定义）==：指机器人控制策略从早期克服协变量偏移的在线模仿学习（DAgger / HG-DAgger）与动作分块序列生成（ACT / AMP），演进至将视觉语言模型（Vision-Language Models, VLMs）联合微调为闭环控制策略的视觉-语言-动作模型（Vision-Language-Action, RT-2 VLA），再通过频域动作分词（FAST）、并行连续回归（OpenVLA-OFT）与空间推理中间态（MolmoAct）解决高频灵巧控制延迟与空间泛化缺口的技术谱系。

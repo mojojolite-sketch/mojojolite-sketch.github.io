@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/42129386af82268ad1db86e120cd393ad13b888c4f32f6b87a576161865099d1) · 固定材料版本 `digest-material-42129386af82268ad1db86e120cd393ad13b888c4f32f6b87a576161865099d1@1` · [一手原站](https://generalistai.com/blog/gen-1-5)
 
-## 深度拆解与复核
-
 - ==核心结论/观点==：2026 年下半年，硅谷两大头部具身基模独角兽 Generalist AI（Pete Florence、Andy Zeng 等创立）与 Skild AI（CMU 教授 Deepak Pathak、Abhinav Gupta 创立）同步将具身模型竞争推入 「物理上下文学习（Physical In-Context Learning, ICL）+ 仿真自博弈后训练（Physical Self-Play RL）」 新阶段：① Generalist AI 发布 GEN-1.5：在数十万小时真机物理交互预训练的 GEN-1（特定工业基准成功率达 99%）之上，GEN-1.5 仅需在上下文窗口内输入一段 3–12 秒 的单次动作演示，即可在不更新任何模型权重（零梯度微调）的前提下完成新物理技能的 One-Shot Physical Prompting；② Skild AI 发布 S1 与 Physical Self-Play：将单条人类操作视频直接作为 Prompt 驱动机器人实时执行长达 10 分钟 的未见长程操作，并引入物理自博弈强化学习突破人类遥操作数据天花板。
 - 场景与利益相关标注：原始材料来自 Generalist AI 与 Skild AI 官方模型发布博客；两家公司均处于高估值一级市场商业化竞速阶段，官方演示视频与基准测试天然偏向展示成功轨迹，需对其在非结构化干扰及高精度力控公差下的零样本/单样本边界进行独立复核。
 

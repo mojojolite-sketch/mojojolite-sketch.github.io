@@ -25,8 +25,6 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/9f3e67736fada06abc548fa0091ebaa1c2551442d1288e80e1510a906f237672) · 固定材料版本 `digest-material-9f3e67736fada06abc548fa0091ebaa1c2551442d1288e80e1510a906f237672@1` · [一手原站](https://doi.org/10.1038/s41586-026-11338-1) · [触发线索（AIDeepDive）](https://mp.weixin.qq.com/s/44gyhIcArViULkv_t50cQg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==ORIDTP（双靶点多肽从头设计平台）是什么（核心定义）==：由腾讯 AI for Life Sciences Lab 联合高校及医院合作团队开发的双靶点治疗性多肽从头设计（De Novo）AI 平台（DOI: `10.1038/s41586-026-11338-1`），将单靶点扩散生成知识迁移（`PepDif`）、AlphaZero 式双靶点自博弈强化学习优化（`PepDRL` + 蒙特卡洛树搜索 `MCTS`）与结合亲和力图神经网络打分（`PepDAF`）耦合进少样本湿实验主动学习闭环，解决双靶点多肽研发中两靶点亲和力此消彼长、成药筛选命中率偏低及公开三维复合物数据稀缺的工程难题。

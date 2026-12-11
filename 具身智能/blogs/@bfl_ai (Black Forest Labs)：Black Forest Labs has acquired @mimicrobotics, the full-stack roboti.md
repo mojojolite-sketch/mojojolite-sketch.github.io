@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/0e0d7f1d1dceadbaacd0b19b914b71098d664037355e15b944c8612aef13a2c2) · 固定材料版本 `digest-material-0e0d7f1d1dceadbaacd0b19b914b71098d664037355e15b944c8612aef13a2c2@1` · [一手原站](https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html) · [触发线索（X (@bfl\_ai)）](https://x.com/bfl_ai/status/2130936846410518746)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Black Forest Labs 收购 mimic robotics（核心定义）==：德国前沿视觉生成实验室 Black Forest Labs 于 2026 年 12 月 10 日宣布以 9 位数美元交易额收购苏黎世全栈具身智能企业 mimic robotics，将其团队整体并入新成立的 ==Black Forest Labs Robotics== 事业部，把 FLUX 3 多模态世界模型与肌腱驱动灵巧手硬件、可穿戴示教数据管线及工厂端系统交付合并为同一研发与商业闭环。
@@ -48,8 +46,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - ==M1 灵巧手与 U1 外骨骼数据金字塔==：硬件层面上，mimic 于 2026 年 7 月推出针对工业耐久度设计的 ==mimic hand M1==（21 自由度，含 15 个主动自由度与 6 个耦合自由度，采用前臂执行器后置与滑轮导向腱驱动，实现低于 0.05 Nm 的反驱扭矩与超过 25 kg 的稳态抓握力，闭环指尖定位精度达正负 0.18 mm）以及 ==mimic wearable U1（umimic）== 被动外骨骼采集设备。U1 在运动学、接触几何与全局快门腕相机视角上与 M1 保持 1:1 映射，使产线工人可在无真机在场的情况下直接采集高质量动作空间示教数据，打通「互联网人类视频预训练—U1 人类示教中层—M1 真机少量遥操微调」的数据金字塔。
 
 ### 实证表现、基准对齐与工程约束
-
-![机制横向对比：FLUX-mimic vs FLUX 3 Action vs FLUX-mimic-x](assets/auto_0e0d7f1d_matrix.svg)
 
 | 模型名称 | 发布时间 | 参数量与开放状态 | 核心架构与功能定位 | 公开关键实证指标 |
 | :--- | :--- | :--- | :--- | :--- |

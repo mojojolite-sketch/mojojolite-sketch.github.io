@@ -25,8 +25,6 @@ origin_domain: "youtube"
 
 [本地原件归档](../../../raw/79b1530999a6ae3e8f36582aa1b4146eed784dea489f1b450e037d255ce9c4b7) · 固定材料版本 `digest-material-79b1530999a6ae3e8f36582aa1b4146eed784dea489f1b450e037d255ce9c4b7@1` · [一手原站](https://www.youtube.com/shorts/bgxdzSGe4_I)
 
-## 深度拆解与复核
-
 ### 《Why Great Companies Hire Former Founders》是什么（核心定义）
 
 - ==核心定义==：本篇归档面向 Founders Podcast 主持人 David Senra 于 2026-12-08 发布的短视频切片《Why Great Companies Hire Former Founders》及其对应的母体长访谈一手原文（2026-11-25 发布的 Erebor 联合创始人 Jacob Hirshman 专访 29:20 章节）。核心议题围绕「高密度招募前创始人」这一组织人才策略展开：以所有权心态（business-owner mindset）替代传统职能打工人心态，并借由 Jimmy Soni 所著《The Founders》中 PayPal 联合创始人 Max Levchin 的用人准则（「你雇到的最好的人，你的公司将是他最后一份受雇工作」）建立筛选与留存机制。

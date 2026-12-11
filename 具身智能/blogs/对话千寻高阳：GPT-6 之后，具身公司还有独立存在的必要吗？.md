@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/60efd11dcc1eaab2897693171c315dcba6b3f76ff10a3529d393dfec6f58c15e) · 固定材料版本 `digest-material-60efd11dcc1eaab2897693171c315dcba6b3f76ff10a3529d393dfec6f58c15e@1` · [一手原站](https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ)
 
-## 深度拆解与复核
-
 ### GPT-6 之后具身智能创业公司的定位与护城河是什么（核心定义）
 
 - ==大模型时代具身智能创业公司的护城河重构（核心定义）==：在 GPT-6 Astra 展现跨环境零样本规划（System 2）与初步动作生成（System 1）能力后，具身智能创业公司的独立价值落在「本体适配下的高频物理执行（System 1）、真实力控/触觉数据闭环以及将规划与执行合并为单一共享上下文网络」，从而解决通用基础模型自回归推理延迟高（十几秒 vs 人类 2 秒）与精细手感缺失的结构瓶颈。

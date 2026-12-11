@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/b79f52ef5e2bbe83fafb130d8ad9666b6dcd996b920a35f2319e49cf1dce52bb) · 固定材料版本 `digest-material-b79f52ef5e2bbe83fafb130d8ad9666b6dcd996b920a35f2319e49cf1dce52bb@1` · [一手原站](https://www.tsr-net.co.jp/data/detail/1203295_1527.html) · [触发线索（Tokyo Shoko Research）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj0hFycrl7WPEjDCVh27yKQ_ZkLaCrHcVlvtnWrF4_8zNGWY-FH6ftcMaXOlsHGRC_gHMB5JGJ3yq7ijzzTxFL0fn65UepVVqkNSLhQLUrYqlKeO8-cDtdJRk5Igjz0WCHj-Z1C_Zn3559Bxwt)
 
-## 深度拆解与复核
-
 > 口径与利益披露（信源归属）：本拆解穿透原聚合触发线索（TSR FY2026 H1 Labor-Shortage & Wage-Cost Bankruptcies and October 2026 Minimum Wage Hike），直接核验两大日本一手权威口径——民间信用调查机构东京商工调查（Tokyo Shoko Research，简称 TSR）于 2026-10-05 发布的《年度上半期の「人手不足」倒産 過去最多の240件》（负债 1,000 万日元以上法定整理口径），以及日本厚生劳动省（MHLW）2026-09-03 公布的令和 8 年度地域别最低工资全国答申汇总。TSR 统计仅涵盖负债达 1,000 万日元门槛的倒产企业，未计入大量无债务违约的个体休废业/解散；MHLW 最低工资加权平均基于各都道府县雇员权重测算，且 10 月至 12 月分省陆续生效，对企业 H2 现金流的冲击尚处兑现初期。
 
 <!-- primary-visual-gallery:begin -->

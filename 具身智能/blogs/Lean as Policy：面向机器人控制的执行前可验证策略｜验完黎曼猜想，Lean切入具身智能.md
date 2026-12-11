@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/6a9f0c986eb4634c9275f45627b93ea2a6366872335b78b564f7823f8b7af658) · 固定材料版本 `digest-material-6a9f0c986eb4634c9275f45627b93ea2a6366872335b78b564f7823f8b7af658@1` · [一手原站](https://arxiv.org/abs/2611.36564) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/5MNBdycw_d3VkBheGfKmPw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==LEAP（Lean-as-Policy）是什么（核心定义）==：面向机器人操作任务的执行前可验证控制策略框架（[arXiv:2611.36564v1](https://arxiv.org/abs/2611.36564)），其核心机制是将语言模型从直接生成单一轨迹切换为用 Lean 4 编写受物理定律、任务目标与本体限制约束的可行动作集（action family），再由无模型求解器与精确区间算术验证器在机器人运动前对候选动作执行统一校验，借此填补 VLA、Agent 与 Code-as-Policies（CaP）只能通过实机试错验证动作有效性的缺口。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 
 [本地原件归档](../../../raw/28ec79881495d4822a6e7b66ae2e41241fc8ca186541c2982b30cf1617bd3d35) · 固定材料版本 `digest-material-28ec79881495d4822a6e7b66ae2e41241fc8ca186541c2982b30cf1617bd3d35@1` · [一手原站](https://www.youtube.com/shorts/5OszlMNUZD0)
 
-## 深度拆解与复核
-
 ## 核心结论
 
 ![原论文 p.3 · Figure 1: Long serial chains of cognition must pass through the chain of thought. We…](assets/auto_pdf_28ec7988_fig1.png)

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/da057e9902c2928edc57fc8524ab7eaf470631ca6e16643d355acf8c81d018b0) · 固定材料版本 `digest-material-da057e9902c2928edc57fc8524ab7eaf470631ca6e16643d355acf8c81d018b0@1` · [一手原站](https://metacircleai.github.io/better-world-models/) · [触发线索（human five）](https://mp.weixin.qq.com/s/vANYMFE_1aYbX0wDzliDYA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==MetaCircle AI 世界模型架构重构实验是什么（核心定义）==：由 MetaCircle AI 联合复旦大学物理系与清华大学 AI 学院研究者发起的一组受控架构消融与基准复现实验，在保持训练数据、损失目标与优化配方不变的条件下，将元模型（meta-model）搜索出的分流交互与时序差分计算图分别替换控制类（SuperMimic）、表征类（V-JEPA）与生成类（DIAMOND）三类世界模型的默认骨干网络（MLP、ViT、U-Net），在更少或同等参数量下实现跨三类任务平均 49.6% 的指标提升。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 [本地原件归档](../../../raw/50bcef29fb4b7d25b31f0c96b5205ec3b6a576d48ede56ae9b9405960cdf5c2c) · 固定材料版本 `digest-material-50bcef29fb4b7d25b31f0c96b5205ec3b6a576d48ede56ae9b9405960cdf5c2c@1` · [一手原站](https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-star-ccm-2612/) · [触发线索（PhysicsAI）](https://mp.weixin.qq.com/s/2sVhOJM6UzHZJJYVuFYdZQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Simcenter STAR-CCM+ 2612 是什么（核心定义）==：[Siemens AG](../entities/companies/Siemens.md) 数字工业软件部门发布的旗舰多物理场 CFD 仿真平台 2026 年 12 月大版本，首次在商业流体求解器中原生内置模型上下文协议（MCP）服务器以对接 Agentic AI 工作流，并同步引入基于几何相似性的 AI 零件自动分类（AI-based Part Classification）与最高 6.4 倍加速的并行表面网格生成引擎，推动工业仿真从「人工前处理与单点辅助」迈向由智能体读写配置与协同迭代的工程工作流。

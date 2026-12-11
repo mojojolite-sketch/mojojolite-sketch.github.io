@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/e96f51a2a0c2cb60d4d23e4b2add29417cc7607b6e8f3993f591b5d91092533b) · 固定材料版本 `digest-material-e96f51a2a0c2cb60d4d23e4b2add29417cc7607b6e8f3993f591b5d91092533b@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html) · [触发线索（SOPHIE Daddy Quant Blog）](https://www.sophie-ai-finance.com/articles/stanley-druckenmiller-q3-2026-13f-portfolio-overhaul)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Duquesne Family Office LLC 2026 年 Q3 Form 13F-HR 是什么（核心定义）==：美国证监会（SEC EDGAR）体系下的季度法定持仓披露原件（[Form 13F-HR 原件索引](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html)），用于逐行记录 Duquesne Family Office LLC 截至 2026-09-30 在美股公开市场持有的普通股、ADR、ETF 及交易所挂牌看涨/看跌期权名义市值，并作为与 Q2 2026 季末截面（Period Ended 2026-06-30）进行结构对比的直接定量依据。

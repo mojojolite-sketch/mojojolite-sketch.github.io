@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 [本地原件归档](../../../raw/ec09de70f42407e3d247277a84cb29cab1dfa79f9fe0d04e3e41ac29ef8a7d88) · 固定材料版本 `digest-material-ec09de70f42407e3d247277a84cb29cab1dfa79f9fe0d04e3e41ac29ef8a7d88@1` · [一手原站](https://www.youtube.com/watch?v=TtOoLanFzGw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Omarchy 与 DHH 的 Agent 工程体系是什么（核心定义）==：Omarchy 是由 David Heinemeier Hansson（DHH）主导构建、非营利组织 Omacom Foundation 运营的 Arch Linux / Hyprland Agent-First 桌面发行版，通过纯文本配置文件、CLI 接口、统一多代理启动器与可共享技能目录把操作系统改造为可用自然语言驱动的“可塑计算机（malleable computer）”，以挑战 macOS 与 Windows 的长期桌面锁定。

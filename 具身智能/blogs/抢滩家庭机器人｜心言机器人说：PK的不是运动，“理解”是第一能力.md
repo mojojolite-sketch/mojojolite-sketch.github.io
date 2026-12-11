@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/08e1374adef044440089220525e3c595d638a43a8c20465e79c176fecf9d05cb) · 固定材料版本 `digest-material-08e1374adef044440089220525e3c595d638a43a8c20465e79c176fecf9d05cb@1` · [一手原站](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==巴布（Bubbo 1）是什么（核心定义）==：北京心言机器人科技有限公司推出的消费级具身家庭陪伴智能体，搭载自研 Bubbo OS 与多模态情感交互栈，通过 13 类 26 个传感器、6 自由度机构及双动态表情屏构建“Family Agent”主动感知体系，旨在填补传统屏幕端 AI 依赖显式唤醒、缺乏家庭成员关系记忆与情绪共情能力的场景缺口。

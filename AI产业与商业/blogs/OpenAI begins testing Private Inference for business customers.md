@@ -25,8 +25,6 @@ origin_domain: "official_blog"
 
 [本地原件归档](../../../raw/8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b) · 固定材料版本 `digest-material-8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b@1` · [一手原站](https://openai.com/business/private-intelligence/) · [触发线索（OpenAI）](https://x.com/sama/status/2125638790593274259)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：OpenAI Private Intelligence 是 OpenAI 面向高敏感企业工作流推出的硬件级隐私保护框架，核心由「Private Inference（基于机密计算的运行期推理隔离，确保提示词与输出在 GPU 计算阶段对 OpenAI 员工与底层云基础设施均不可见）」与「ZDR with Private Safety Processing（零数据留存下的客户托管自动化安全审查）」两项机制组成，解决云端大模型「传输与存储加密、但推理内存明文暴露」的数据在用（Data-in-Use）信任缺口。

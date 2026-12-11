@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/dbf0c7438df818560638b6daabc82ecce09d4f5ad21649f8f28a70df74da92b6) · 固定材料版本 `digest-material-dbf0c7438df818560638b6daabc82ecce09d4f5ad21649f8f28a70df74da92b6@1` · [一手原站](https://arxiv.org/abs/2609.34233)
 
-## 深度拆解与复核
-
 - ==GAE 是什么（核心定义）==：GAE（General Action Expert，arXiv:2609.34233）是西湖大学 MiLAB 王东林与一作 [Yuefan Wang](../entities/people/Yuefan%20Wang.md)（王悦凡）团队面向人形机器人全身遥操作与动作追踪提出的通用动作策略模型，通过定制体型代理模型（Humanoid-Proportioned SMPL）几何对齐、两阶段 Generator–Executor 解耦及 RoPE 时延前瞻训练，直接消化多源人类动作中的重定向畸变与通信延迟。
 - 背景与归属：信源为 Human Data EP06 栏目对西湖大学 MiLAB 与西湖机器人研发团队的专访，关联论文 arXiv:2609.34233；访谈发生于团队真机视频曝光后的商业化与融资推进期，观点立场偏重工程规模化与多源数据融合路线。
 - 核心实证与边界：在超 10,000 小时 MoCap 与视频混合的百万级轨迹上，团队指出引入 MoE 等模型架构调整仅带来约 1%–2% 的性能差异，而数据多样性配比、几何对齐重定向与延迟自适应（Anticipation）训练带来 10%–20% 的跃升；但 852M 参数的 MoE Transformer 相比同级 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) SONIC（42M MLP）体量膨胀约 20 倍，且论文在强调无需外置感知的同时未披露机载 Jetson 端到端推理耗时与百次级真实掉线摔机率。

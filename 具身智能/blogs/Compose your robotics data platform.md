@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 [本地原件归档](../../../raw/dfaa878a54052a760ad74655aeb03cd97543eaa6bd42e701b1bf60472f8bcf4c) · 固定材料版本 `digest-material-dfaa878a54052a760ad74655aeb03cd97543eaa6bd42e701b1bf60472f8bcf4c@1` · [一手原站](https://www.youtube.com/watch?v=2JYFxf7A36I)
 
-## 深度拆解与复核
-
 ### 一、业务切口与核心机制
 
 - ==Foxglove 机器人数据平台架构是什么（核心定义）==：本篇拆解 Foxglove 围绕「机端轻量代理 Foxlet + 开源 MCAP 录制格式 + 独立强类型 Event 控制面」构建的端到端机器人数据流水线，解决具身智能与移动机器人车队在无网离线采样、GB 级多传感器文件低效拖拽（SSH）及跨设备事件定位上的数据基础设施缺口。其商业实质是以免费开源格式和机端轻量代理为入口，把机器人团队带入由 Foxglove 托管索引、事件检索与嵌入视图的数据控制面。

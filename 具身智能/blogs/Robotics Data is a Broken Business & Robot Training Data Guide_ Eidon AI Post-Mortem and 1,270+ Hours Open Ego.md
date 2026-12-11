@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083) · 固定材料版本 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083@1` · [一手原站](https://bycrux.com/insights/robotics-data-is-a-broken-business)
 
-## 深度拆解与复核
-
 - ==Eidon AI 停摆复盘是什么（核心定义）==：去中心化具身数采公司 Eidon AI 在运营两年多后于 2026-09-22 宣布停摆并开源全部资产，其联合创始人 Sam Padilla 的复盘指出纯第三方独立售卖原始具身采集数据难以跑通商业模式。该模式面临三重结构性约束：全球付得起百万美元级数据合同的前沿实验室大客户仅约 20 家、穿戴硬件制造与跨国运维及非标重定向格式定制持续吞噬毛利、客户真机车队商业部署后自动回流高价值同分布长尾数据将替代第三方外包数采。
 - 背景与归属：场景与利益相关标注：本文作者 Sam Padilla（`@theSamPadilla`，前 Google Cloud Web3 创始团队成员）与前 DeepMind 研究员 Peter Toth（CEO）联合创立 Eidon AI（曾获 Framework Ventures 领投、cyber·Fund 参投 350 万美元种子轮），在 2026-09-22 官号 `@eidon_ai` 关停公司并开源全部数据后撰写本复盘，46 天后发布续篇《[The State of Robotics Data In 2027](The%20State%20of%20Robotics%20Data%20In%202027.md)》，此后转型创立应用级 AI 与数据撮合公司 By Crux（`bycrux.com`）。相比仍在融资路演的在业数采创始人（如 PrismaX 等 DePIN 数采项目），其停摆后复盘脱离了募资吹捧激励，属于可信度极高的「负面证伪一手史料」。
 - 核心实证与边界：Eidon AI 于 2024 年起步多模态数据、2025 年初转向机器人领域（构建全身臂追踪 + 第一视角视频平台及初代 Eidon hand），关停时将全量采集的 1,270+ 小时配对家庭第一视角视频与 7 点上肢 IMU 追踪数据集（`eidon-ai/tracker-pov` 与 `eidon-ai/tracker-pov-imu`）以 CC-BY-4.0 协议开源至 Hugging Face。证据边界在于：该案例直接证伪的是「低精度众包穿戴原始数据掮客」商业路径，仍需与「高精力控工业遥操作硬件/高良率传感同步工具链/中立物理仿真评测体系」的技术壁垒区分开来。

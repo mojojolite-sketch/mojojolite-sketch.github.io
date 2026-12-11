@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 
 [本地原件归档](../../../raw/4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19) · 固定材料版本 `digest-material-4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19@1` · [一手原站](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) · [触发线索（Windows Latest (citing Jeff Pu @sssjeffpu / GF Securities)）](https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 2027–2028 年全球存储芯片供需与定价的核心分歧——广发证券（GF Securities）与研究机构 TrendForce 预计传统 DRAM 合约价将于 2027 下半年见顶并在 2028 年回落 25%–75%（基准腰斩 50%），而存储双寡头 Micron 与 SK Hynix 则警告高阶 AI 需求与晶圆/洁净室约束将使供不应求延续至 2028–2030 年。

@@ -26,8 +26,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/5b0a51b5e2a12e28eaeed7c3c4f529d057da234a2a2e3b2788f36b0ef70c2fcc) · 固定材料版本 `digest-material-5b0a51b5e2a12e28eaeed7c3c4f529d057da234a2a2e3b2788f36b0ef70c2fcc@1` · [一手原站](https://openrouter.ai/state-of-ai/2026) · [触发线索（2030FY）](https://mp.weixin.qq.com/s/wf8AfTA21IgeHnxfAPcR8w)
 
-## 深度拆解与复核
-
 ### OpenRouter State of AI 2026 是什么（核心定义）
 
 - ==OpenRouter State of AI 2026（核心定义）==：多模型 LLM API 统一路由平台 OpenRouter 发布的年度平台级推理实证报告，基于 2025 年 12 月至 2026 年 11 月 30 日期间跨越 131 家推理供应商、832 个有流量模型（3,073 个模型-供应商端点）的 3.13 千万亿（3.13Q）tokens 与 2,093 亿（209.3B）次请求，量化拆解自主 Agent 接管推理流量、开源与闭源权重份额错配、Prompt 缓存驱动的单位成本塌陷以及实时多目标路由机制。
@@ -49,8 +47,6 @@ origin_domain: "other"
 3. 实验室 Agentic 化节奏分化：2025 年 12 月初 Opus 4.5 上线后，Anthropic 全家族 Agentic tokens 占比一周内由 24% 跳升至 42%；Anthropic 与 Moonshot AI 在 1 月均突破 50%；2–3 月小米（41%→89%）与 NVIDIA（46%→88%）放量跟进；DeepSeek 直到 4 月末 V4 Flash 发布才摆脱个位数滞后（4 月 16%→5 月 52%）；OpenAI 于 7–8 月从 44% 升至 71%；截至 11 月仅 Google 整体仍低于 50%，但其最新 Gemini 4 Argon 单模型 Agentic 占比已达 80% 以上。场景分工上，Moonshot AI 72% 分类 tokens 集中于软件工程，Google 软件仅占 17%（数据处理占 31%），OpenAI 数据（38%）与软件（36%）近乎均分，专精模型如 TypeSafe 的 Jev 有 99% 用量属于数据分类任务。
 
 ### 开源与闭源：78% 流量 vs 75% 支出的量价错配
-
-![机制横向对比：开源权重阵营 vs 闭源前沿阵营 vs 关键结构变化与代表模型](assets/auto_5b0a51b5_matrix.svg)
 
 | 观察维度 | 开源权重阵营（Open-weight） | 闭源前沿阵营（Closed-weight） | 关键结构变化与代表模型 |
 | :--- | :--- | :--- | :--- |

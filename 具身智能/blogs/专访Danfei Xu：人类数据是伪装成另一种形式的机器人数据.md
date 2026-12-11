@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/6b994c422a6b5ed6332abda16ec1d5b63ec609df2cc1b637063d998161f90937) · 固定材料版本 `digest-material-6b994c422a6b5ed6332abda16ec1d5b63ec609df2cc1b637063d998161f90937@1` · [一手原站](https://arxiv.org/abs/2602.16710)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==EgoScale 是什么（核心定义）==：由 NVIDIA GEAR 团队联合 University of California, Berkeley 与 University of Maryland 提出的跨具身灵巧操作（Dexterous Manipulation）迁移框架，将 20,854 小时第一视角人类操作视频（Diverse Egocentric Human Data）统一映射至相对腕部 SE(3) 运动与 22-DoF Sharpa 灵巧手关节动作空间，通过「大规模人类视频预训练 + 轻量人机对齐中训（Human-Robot Mid-Training Data）」把人类日常行为转化为可预测缩放的机器人运动先验，以此突破高自由度灵巧手遥操作样本匮乏的瓶颈。

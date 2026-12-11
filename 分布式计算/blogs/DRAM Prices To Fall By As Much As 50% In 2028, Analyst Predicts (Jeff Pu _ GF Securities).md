@@ -26,8 +26,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/d97f3deb1b8dba7914f990cc0d57a9968b0319b09f3db5455d4c3c02703560e1) · 固定材料版本 `digest-material-d97f3deb1b8dba7914f990cc0d57a9968b0319b09f3db5455d4c3c02703560e1@1` · [一手原站](https://www.trendforce.com/presscenter/news/20261125-13321.html) · [触发线索（Jeff Pu 蒲得宇 (@sssjeffpu) · X账号）](https://tech4gamers.com/dram-prices-fall-by-50-in-2028-analyst-predicts/)
 
-## 深度拆解与复核
-
 口径与利益披露：本卡片触发链接为游戏硬件媒体 Tech4Gamers（作者 Sajjad Hussain，2026-11-28）转引报道，本工作台向上穿透至其引用的智通财经/Longbridge 2026-11-26 英文研报纪要及上游 TrendForce 2026-11-25 行业研究口径，主信源归属为广发证券（香港）GF Securities 海外科技研究主管 Jeff Pu 蒲得宇（@sssjeffpu）。激励与立场口径上，广发证券作为买方服务卖方机构，在多家投行密集下调存储股目标价、市场炒作「2028 年盈利悬崖（earnings cliff）」之际发布本报告，明确将 2027 年涨幅下修定性为「温和有限（moderate）」，并对 Micron Technology（MU）、SK Hynix（SKHY）与 Samsung Electronics 维持建设性看法（未附个股具体评级与目标价）；Tech4Gamers 作为二次消费硬件媒体（关注 PS6 与 Xbox Project Helix 整机定价）则偏重渲染「2028 年内存腰斩 50%」标题效应，略去了 2027 年供需仍偏紧以及 HBM 跌幅明显温和的关键分层。
 
 <!-- primary-visual-gallery:begin -->

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/13490b1ae369ddfd32bfe273b5d89b3346a70739a6dd256a1380747576060843) · 固定材料版本 `digest-material-13490b1ae369ddfd32bfe273b5d89b3346a70739a6dd256a1380747576060843@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) · [触发线索（火箭lab）](https://mp.weixin.qq.com/s/62O76WgIx90HA0XHx8FgoQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==航天器工业化批量制造路径是什么（核心定义）==：面对通信、国防与地球观测星座从单星定制转向数十至数百颗规模化补网的需求，工业化路径旨在通过标准化接口、供应商品控、自动化产线与过程数据控制压缩单星成本并稳定交付节奏。产业内呈现两条互补对照路线：其一是外部制造业赋能（2026 年 11 月 23 日 Ford Motor Company 经旗下 Industrial Platform LLC 对美国航天系统主承包商 Revolution Space 进行少数股权投资，导入汽车工业设计、自动化制造与供应链管理体系）；其二是内部垂直整合（Rocket Lab 经自研 Gauss 霍尔电推进及连续并购 Sinclair Interplanetary、Planetary Systems、SolAero、Advanced Solutions、GEOST、Mynaric 与 Motiv Space Systems，将关键子系统、整星制造与 Launch Services 收归自有体系）。
@@ -61,8 +59,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 - ⚠️ Ford 历史航天项目与本次交易未披露条款边界（本工作台核查）：Ford 经 Industrial Platform LLC 少数股权投资 Revolution Space（2026-11-23）及 Daniel S. Goldin 任董事长已获公开通稿摘要验证，但交易金额与卫星目标产量属未披露项；旧报道中提及的 Philco-Ford 1976 年 INTELSAT \$235M 7 颗卫星合同细节未在本次抓获的一手通稿或 SEC 文件中出现，暂不纳入决策依据。
 
 ### 横向对比
-
-![机制横向对比：Ford Industrial Platform LLC + Re… vs Rocket Lab vs 核验口径与边界](assets/auto_13490b1a_matrix.svg)
 
 | 对比维度 | Ford Industrial Platform LLC + Revolution Space | Rocket Lab（NASDAQ: RKLB） | 核验口径与边界 |
 | :--- | :--- | :--- | :--- |

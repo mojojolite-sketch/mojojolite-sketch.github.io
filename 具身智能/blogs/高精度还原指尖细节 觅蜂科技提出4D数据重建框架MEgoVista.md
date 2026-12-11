@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/9266aa5607776fc89cfb230a55e2e5d790efda66396e5f8dae704056fa35702e) · 固定材料版本 `digest-material-9266aa5607776fc89cfb230a55e2e5d790efda66396e5f8dae704056fa35702e@1` · [一手原站](https://arxiv.org/abs/2609.16684)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==MEgoVista 是什么（核心定义）==：MEgoVista 是觅蜂科技（Maniformer）提出的离线多视角第一视角 4D 运动重建框架，配套自研头戴采集硬件 [MEgo View](https://www.maniformer.ai/en/mego) 与 GPU 批处理管线 MEgoDeploy，利用标定双目基线初始化物理尺度、广义相机冻结内参约束与三鱼眼虚拟平面立体深度，在无动捕房和桌面预设限制的野外作业场景中，将双臂 MANO 手部轨迹与 6-DoF 头部轨迹联合重建至同一重力对齐的米制世界坐标系，解决单目先验尺度失真、多人场景手部归属混淆与遮挡漂移问题。

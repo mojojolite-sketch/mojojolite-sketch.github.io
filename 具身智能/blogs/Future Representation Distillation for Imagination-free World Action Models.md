@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/400ba208b55732b4bc6e5f5406aca75f6b48ae96930b6c5762746fb57e3d915c) · 固定材料版本 `digest-material-400ba208b55732b4bc6e5f5406aca75f6b48ae96930b6c5762746fb57e3d915c@1` · [一手原站](https://arxiv.org/abs/2611.04527v2)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 KAIST 提出的无未来想象世界动作模型（Imagination-free World Action Models, WAMs）DreamFree（Future Representation Distillation, FRD，[arXiv:2611.04527v2](https://arxiv.org/abs/2611.04527v2)）——对比传统 VLAs 与生成式 WAMs，不靠测试期生成未来视频，而用「未来表示蒸馏」把冻结全视频扩散教师的未来特征注入单帧预测编码器，经 Perceiver Readout 与 1B Action DiT 让 14B 骨干在单卡 H200 达到 11 Hz 实时闭环控制。

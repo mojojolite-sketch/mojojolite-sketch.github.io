@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df) · 固定材料版本 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001697500)
 
-## 深度拆解与复核
-
 - ==核心结论==：2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 \$341.09M [+104.5% YoY]、Solaris Power Solutions 贡献 \$284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW / Backlog >\$16B）换取 ~11 年超长合同现金流，但代价是单季高达 \$547.2M 的 CapEx、\$2.40B 存量债务及 7.000% 高息举债扩张，且面临 Stateline / Southaven 移动燃机环保许可博弈；相比之下，FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）凭全球最大 CFM56 航发 MRO 库存池改造 25 MW Mod-1 Turbines，在不重资产自建电厂的前提下斩获超 100 台（>2.5 GW）排产订单并在 26Q3 实收 \$234M 客户预付款（Deposits）反哺产线爬坡。
 - 一手信源：[Solaris Energy Infrastructure Q3 2026 Form 10-Q（SEC EDGAR, CIK 0001697500）](https://www.sec.gov/edgar/browse/?CIK=0001697500) · [FTAI Aviation Q3 2026 Form 10-Q & Shareholder Letter（SEC EDGAR, CIK 0001590364）](https://www.ftaiaviation.com/)
 - 关联主体档案：[Solaris Energy Infrastructure](../entities/companies/Solaris%20Energy%20Infrastructure.md) · [FTAI Aviation](../entities/companies/FTAI%20Aviation.md) · [Caterpillar](../entities/companies/Caterpillar.md) · [SpaceX](../entities/companies/SpaceX.md)
@@ -53,8 +51,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 ---
 
 ### 二、工程边界、环保许可博弈与航改燃机经济性深度拆解
-
-![机制横向对比：FTAI Mod-1 航改燃机 (25 MW / 退役 CFM56… vs 重型 H 级燃机 (如 Doosan DGT6-300H S2… vs 大型往复…](assets/auto_98613818_matrix.svg)
 
 #### 1. Solaris 的环保/许可博弈与项目融资杠杆约束
 - Stateline / Southaven 跨州博弈实证：SEI 与 xAI 设立的合资公司 Stateline Power, LLC（SEI 持股 50.1%、xAI 持股 49.9%，配独立定期贷款且季后追加提款 \$25M）在密西西比州 Southaven 部署海量车载 Solar Turbines（SMT60/SMT130/Titan 350）集群，向跨界仅数英里的孟菲斯算力中心直供电力。

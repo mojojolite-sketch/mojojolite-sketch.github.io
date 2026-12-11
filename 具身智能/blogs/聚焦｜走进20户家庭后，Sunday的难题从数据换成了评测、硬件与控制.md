@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/acaa19db555aea00f1e60ef0f4505f57ac25838a53b288b26439709d0dc5f8ce) · 固定材料版本 `digest-material-acaa19db555aea00f1e60ef0f4505f57ac25838a53b288b26439709d0dc5f8ce@1` · [一手原站](https://www.sunday.ai/blog/beta) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/5zmiQQj4_bydcpEX6GA5ig)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Sunday Robotics 2026 家庭 Beta（Memo + ACT-2）是什么（核心定义）==：家用机器人公司 Sunday Robotics 将轮式双臂三指手机器人 Memo 与第二代操作模型 ACT-2 首次送入 20 户非受控真实家庭执行自主叠衣与分类任务的全栈部署项目，验证「穿戴式手套零遥操作预训练 + 单一检查点零逐户微调 + 自建产线老化标定」在真实客厅环境的可行性。

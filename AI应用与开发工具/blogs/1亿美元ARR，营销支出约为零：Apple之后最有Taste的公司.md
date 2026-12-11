@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/3a64ce7df5bb7322c3f7bac8c658893d02fb251f93cadfa355728a4d0c03b1a9) · 固定材料版本 `digest-material-3a64ce7df5bb7322c3f7bac8c658893d02fb251f93cadfa355728a4d0c03b1a9@1` · [一手原站](https://linear.app/now/why-is-quality-so-rare) · [触发线索（Bonjour 科技与手艺社区）](https://mp.weixin.qq.com/s/184QTGZxG5HsvSbbfMM_bg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Linear 工艺驱动研发系统与增长模型（核心定义）==：Linear 是由 Karri Saarinen、Tuomas Artman 与 Jori Lallo 于 2019 年创立的软件产品开发与 AI 代理协作系统，其核心工程与产品方法论以「Craft（工艺/手艺）」替代传统流水线式功能堆砌，通过低延迟交互、极简意见化工作流与严苛的品质门禁建立产品重力（Gravity），实现从团队使用到口碑扩散的零营销自然增长。

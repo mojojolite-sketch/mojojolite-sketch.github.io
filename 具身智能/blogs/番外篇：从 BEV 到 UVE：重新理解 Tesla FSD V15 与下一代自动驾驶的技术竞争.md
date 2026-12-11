@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/c655ee480949beb605b317e6064d77c2034e15ad87e49c707459d5409e71efac) · 固定材料版本 `digest-material-c655ee480949beb605b317e6064d77c2034e15ad87e49c707459d5409e71efac@1` · [一手原站](https://x.com/David_yc607/status/2128110702141534404)
 
-## 深度拆解与复核
-
 - ==核心定义==：Universal Vision Encoder（UVE）是 [Tesla](../entities/companies/Tesla.md) 在 FSD V15 中部署的 18 Hz 共享视觉编码器主干；本篇为独立技术作者 [David Chang](../entities/people/David%20Chang.md)（`@David_yc607`）面向自动驾驶表征层级（BEV 空间网格、Occupancy 三维占用、End-to-End 联合训练、UVE 共享编码器与 World Model 状态推演）及中美世界模型驾驶路线的机制综述。
 - 核心实证与边界：穿透原帖引用的一手披露与 arXiv 论文可见，车端实测层面 Tesla 公开了 18 Hz UVE 同步驱动 3B 驾驶模型与 1B Conditional MeanFlow 渲染分支（8 帧 @ 36 fps、约占 1/2 颗 AI4 SoC TRIP 引擎）且编码器经数百万互联网视频预训练；学术验证层面，[Xiaomi EV](../entities/companies/Xiaomi%20EV.md) × HUST 的 DriveLaW 在 NAVSIM 达 89.1 PDMS、Xiaomi Auto World Model 2.0 在 PAI-Bench-G 达 78.0，[XPeng](../entities/companies/XPeng.md) 的 X-Mind 将 12 帧未来推演压缩至 96 个 Token 并以 1.1 倍基线开销降低 6 秒规划误差。实证边界在于：Tesla 未公开 UVE 隐空间组织方式、3B 网络是否内置未来推演及 FSD V15 车队接管统计，国内方案多停留在 nuScenes / NAVSIM / Bench2Drive 离线或闭环仿真基准（[Li Auto](../entities/companies/Li%20Auto.md) MindVLA-o1 截至 2026-12 尚无公开论文与评测表），且 1B 生成式 Reality View 的画面保真度不构成对 3B 驾驶策略内部决策或物理精确几何的直接验证。
 - 口径与利益：原件为中文个人技术博主 `@David_yc607`（2026-12-02 粉丝约 1.10 万）的独立长文（`https://x.com/David_yc607/status/2128110702141534404`，文末链接同源 X Article `2128097273993375744`），属上篇 FSD V15 拆解的「番外篇」，作者自述具备工程背景但无官方机构背书；本工作台对照的 [Elon Musk](../entities/people/Elon%20Musk.md) 原帖与 Tesla 公告带有产品宣发及人才招揽口径，小米、小鹏、引望与中科院自动化所的 arXiv 论文代表各团队公开科研口径，理想 MindVLA-o1 则目前仅有 GTC 2026 发布会公开披露口径。

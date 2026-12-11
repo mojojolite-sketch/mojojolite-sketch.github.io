@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/86303046c579baa2c856313033eb30cbc922926d21f7b38de72fcc37b8d75207) · 固定材料版本 `digest-material-86303046c579baa2c856313033eb30cbc922926d21f7b38de72fcc37b8d75207@1` · [一手原站](https://arxiv.org/abs/2610.28480)
 
-## 深度拆解与复核
-
 - ==SuperMimic 是什么（核心定义）==：SuperMimic 是一套面向人形机器人全身动作模仿的在线基于模型强化学习框架，用单个同步更新的确定性可微世界模型替代黑盒无模型 PPO 采样器，以解决传统全身控制依赖百卡集群试错、算力门槛极高的行业痛点。系统无需物理引擎自身可微，直接在短时域（H=32 步）想象轨迹上执行时间反向传播（BPTT），联合软存活权重与 Critic 自举提取解析一阶策略梯度。
 - 背景与归属：论文（arXiv:2610.28480v3，2026-10-20 提交、2026-11-19 修订）由 UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)（Qiayuan Liao、Yiyang Shao、Junfeng Long、Kevin Zakka、Roberto Horowitz、[Pieter Abbeel](../entities/people/Pieter%20Abbeel.md)、Koushil Sreenath）发表并获 CoRL 2026 最佳论文奖（Oral O7）；研究受 Komatsu、BAIR 人形中心、Apple、RAI Institute 资助及 Lambda 算力支持（Pieter Abbeel 与 Koushil Sreenath 兼任 Amazon Scholars）。
 - Empirical 核心结果与实证边界：在单张 NVIDIA H100（80 GB SXM5）训练 3 小时（3 GPU-h）即实现超越 SOTA 基线 SONIC（128 张 L40 训练 7 天 / 168 小时、约 21,000 GPU-h）的归一化回报，壁钟时间缩减 >50 倍、GPU 小时算力降幅 >1,000 倍；在 2 张 H100 训练 9.8 小时后，在 129,514 段动捕动作基准达成 0 跟踪失败（SONIC 发布权重失败 179 段），并完成 Unitree G1 真机跳过跳、侧滚翻与原地 360° 后空翻零样本部署。实证边界在于算力以 Lambda 按需 H100 实例口径统计，实验主要覆盖平地动捕复现与单一速度编码器探索，仍待复杂地形及第三方工业硬件长期复测。

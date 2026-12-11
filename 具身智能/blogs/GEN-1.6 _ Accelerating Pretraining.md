@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3) · 固定材料版本 `digest-material-472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3@1` · [一手原站](https://generalistai.com/blog/gen-1.6)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==GEN-1.6 是什么（核心定义）==：Generalist AI 发布的最新一代物理基础模型与预训练引擎迭代成果，通过算法与架构协同优化改进物理经验数据的训练动态（Training Dynamics），在保留单次演示上下文学习（One-Shot In-Context Learning）能力的基础上，大幅压缩从零预训练的算力与时间门槛并显著提升多模态长上下文记忆召回率。

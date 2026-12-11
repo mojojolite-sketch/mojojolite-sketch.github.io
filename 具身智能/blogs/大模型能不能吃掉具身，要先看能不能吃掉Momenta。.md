@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 [本地原件归档](../../../raw/6b9138cf3ae13366f1bee01c5eabf19bdce2b27ac07abbab117885819a09b7a0) · 固定材料版本 `digest-material-6b9138cf3ae13366f1bee01c5eabf19bdce2b27ac07abbab117885819a09b7a0@1` · [一手原站](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Momenta（6880.HK）工程交付体系与 GPT-6 Astra 原生机器人策略对比框架是什么（核心定义）==：本组一手文献分别揭示了自动驾驶量产软件体系的商业工程底座与通用大模型原生控制物理机械臂的实证边界——前者为第三方驾驶自动化软件 Tier-1 供应商 [Momenta Global Limited 全球发售招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf) 披露的「One Flywheel, Two-leg（单飞轮双腿）」数据闭环与 Momenta Mainline 标准化工程平台，通过量产前装软件（Solutions for Mass-produced Vehicles）规模化获取真实长尾行驶数据并反哺 L4（Solutions for Robotaxi Services）；后者为 NVIDIA Seattle Robotics Lab 在 [Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/) 中针对 GPT-6 Astra 的系统实证，测量通用多模态大模型在直接预测、持久化代理脚手架与混合监督三种形态下执行物理操作的性能、延迟与 Token 成本缺口。

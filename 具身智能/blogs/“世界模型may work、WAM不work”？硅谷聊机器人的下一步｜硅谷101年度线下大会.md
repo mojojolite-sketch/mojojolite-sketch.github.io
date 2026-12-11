@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93) · 固定材料版本 `digest-material-e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93@1` · [一手原站](https://www.youtube.com/watch?v=YRm4UuK-_tY)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==具身智能下一阶段技术与商业化路径（核心定义）==：本场圆桌讨论围绕物理AI从实验室演示走向规模化部署的核心约束展开，对比视觉-语言-动作模型（VLA）、上下文学习（In-Context Learning, ICL）与世界动作模型（WAM）的策略泛化与推理经济性，界定数据多样性、力触觉传感及硬件本体收敛在当前工程落地中的边界条件。

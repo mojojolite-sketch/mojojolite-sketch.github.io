@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 [本地原件归档](../../../raw/400db212fe1ffd16742e2206d6709ed55bf4762c504508bb47c7b3e5b2aa10e7) · 固定材料版本 `digest-material-400db212fe1ffd16742e2206d6709ed55bf4762c504508bb47c7b3e5b2aa10e7@1` · [一手原站](https://blogs.nvidia.com/blog/practice-makes-precise-at-corl-nvidia-and-partners-reveal-how-robots-rehearse-delicate-work-in-simulation/)
 
-## 深度拆解与复核
-
 - ==Isaac Lab 3.0 与 Newton 仿真全栈是什么（核心定义）==：NVIDIA 在 CoRL 2026 发布的物理仿真与强化学习排练全栈架构，核心是将 Isaac Lab 3.0 的任务接口与底层物理及渲染引擎彻底解耦，并把开源多物理引擎 Newton（含 VBD/MPM 柔体与多指接触求解）及 Skild AI STEEL 等第三方求解器统一接入标准训练管线，使毫米级接触、柔性装配与视频转仿真合成轨迹可在 GPU 集群上并行排练。
 - 背景与归属：主源为 NVIDIA CoRL 2026 官方生态主题博客（2026-11-09），配合本工作台对 `isaac-sim/IsaacLab`（`v3.0.0`）与 `newton-physics/newton`（`v1.8.0`）GitHub 仓库的交叉核查，关联 [GR00T 2 官方技术发布拆解](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 与 [NVIDIA 主体档案](../entities/companies/NVIDIA.md)；Newton 由 Disney Research、Google DeepMind 与 NVIDIA 联合发起并托管于 Linux Foundation（Apache-2.0）。商业归属上，两者虽开源并去除了桌面端 Kit 强依赖，但内核层绑定 `NVIDIA Warp` 与 CUDA 13.0 生态，服务于将数据中心 GPU 算力留在自家硬件并向上游策略层（如 GR00T 2 20 亿参数 WAM）输送合成数据。
 - 核心实证与边界：开源工程与性能实测方面，`IsaacLab` `v3.0.0`（8,679 Stars / 4,018 Forks）支持通过 `uv run isaaclab train` 按需组合后端并借助 `ProxyArray` 实现 PyTorch 与 Warp 零拷贝张量视图，`Newton` `v1.8.0`（5,968 Stars / 780 Forks）上线无质量路由肌腱等柔体特性；在视觉灵巧操作基准上，Newton 接入 Isaac Lab 3.0 RL 管线相对旧版 PhysX 实现最高 2.5× 训练吞吐提升，同时推出 AlphaNIST、Video to Data 与 DexBench / VABAR。边界在于计算底座仍受限于 Turing 算力 7.5+ 的 NVIDIA GPU 及 CUDA 13.0 / PyTorch 2.11 栈，且仿真高吞吐能否直接转化为复杂物理接触场景的真机泛化，仍依赖下游策略迁移（Sim-to-Sim / LEAPP）与真实硬件验证。

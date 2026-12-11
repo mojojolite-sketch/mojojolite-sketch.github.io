@@ -25,8 +25,6 @@ origin_domain: "official_blog"
 
 [本地原件归档](../../../raw/f5b0941cb8c9dc944cb9d4499752faac12385574d601f129abaeaec12393951f) · 固定材料版本 `digest-material-f5b0941cb8c9dc944cb9d4499752faac12385574d601f129abaeaec12393951f@1` · [一手原站](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) · [触发线索（QuantML）](https://mp.weixin.qq.com/s/7l6t3UOE4vrOBfJpoee1Ew)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Databento 是什么（核心定义）==：Databento 是一家面向机构交易与前沿 AI 实验室的市场数据基础设施公司，通过在 Equinix NY4/FR2 与 CyrusOne Aurora 托管机房部署 Napatech 100G FPGA 智能网卡、现代 C++23 行情解析器、Rust 异步分发网关及自描述零拷贝二进制格式 DBN（Databento Binary Encoding），解决传统 10 Gbps 内核网络栈无法无丢包承接微突发行情以及历史与实时数据格式割裂的工程缺口（[Series C 公告](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation)、[OPRA 工程博客](https://databento.com/blog/beyond-40-gbps-processing-opra-in-real-time)）。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628) · 固定材料版本 `digest-material-39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628@1` · [一手原站](https://www.a16z.news/p/infinite-hands-healthcares-robotics)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 a16z 提出的医疗物理 AI 框架「Infinite Hands」——依托高薪稀缺医师替代经济学、FDA 监管准入与「术前规划—术中带注记视频—术后随访」三层闭环数据，借助通用机器人基础模型与解剖仿真降本，将临床机器人在非侵入及高壁垒术式推向「1 名专家监管多台设备」与垂直服务收费模式。

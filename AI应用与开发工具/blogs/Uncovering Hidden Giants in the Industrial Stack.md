@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 [本地原件归档](../../../raw/cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97) · 固定材料版本 `digest-material-cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97@1` · [一手原站](https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Agentic Operator（连续流程制造代理式操作员，核心定义）==：面向炼油、化工等 24/7 连续流程制造（Continuous Manufacturing）场景构建的 AI 智能体运行框架（Harness），通过连续读取历史数据库（Historian）、分布式控制系统（DCS）报警日志、化验室数据与管道仪表流程图（P&ID），结合 Aspen HYSYS 等物理过程仿真器开展根因推理，并以开环（Open-loop）方式向人类操作员输出具备物理确定性与可审计推理链的运营建议。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "inline_pr
 
 [本地原件归档](../../../raw/1cd13a9af6885f59d67d2ef2398ad77c71bca19276742cfdd93c2e83f0851f67) · 固定材料版本 `digest-material-1cd13a9af6885f59d67d2ef2398ad77c71bca19276742cfdd93c2e83f0851f67@1` · [一手原站](https://ai.google.dev/gemini-api/docs/caching) · [触发线索（NeuralTalk）](https://mp.weixin.qq.com/s/nCwSQ2YdWurYejTGFGr0bw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==长上下文推理 SSD KV 分层存储（核心定义）==：在大模型多轮 Agent 与超长上下文推理链路中，将 KV Cache 从高成本但容量受限的 HBM 与主机 DRAM 延伸至企业级 NVMe SSD，通过请求级前缀持久化（Google Gemini 4）或层间两步前瞻稀疏预取与页对齐异步 I/O（MiniMax MFlashKV）降低显存占用并维持解码吞吐。
 - 背景与归属：两项一手进展均于 2026 年 12 月 7 日前后对外披露。Google Gemini API 团队工程师 Patrick Loeber 与官方 Context Caching 文档公布了 Gemini 4 系列模型的持久化隐式缓存升级；MiniMax 联合北京大学与中国科学院大学团队在 MIT 协议下开源 MiniMax-AI/MFlashKV 仓库并发布技术报告《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》，同步披露其面向 MiniMax M4（MiniMax-M4）的推理底座。利益披露与立场方面，Google 侧旨在优化 Gemini API 多轮 Agent 用户的缓存命中率与推理经济性；MiniMax 侧则围绕自主旗舰模型在 HBM 受限与国产算力（如华为 Ascend 950DT / 950 AIV）环境下的大规模强化学习与并发推理降本增效。
@@ -66,8 +64,6 @@ MFlashKV 的核心工程机制拆解为五部分：
 - ==异步双阶段 GPU 驱动 I/O==：开源引擎通过 `mflashkv_target.ko` 内核模块接管离线 NVMe 控制器并暴露 4 KiB 块接口，消除逐次 CPU 提交与 GPU 轮询开销。在 NVIDIA CUDA SM90+ 上由 GPU warp 通过 DOCA GPUNetIO 驱动 RoCEv2 RDMA 队列；在 Ascend 950 AIV 上通过 UDMA 访问本地 CPU URMA 端点。
 
 ### 三、高并发实测表现、横向对比与工程限制
-
-![机制横向对比：Google Gemini 4 持久化隐式缓存 vs MiniMax MFlashKV](assets/auto_1cd13a9a_matrix.svg)
 
 在 429 个 DeepSWE 会话、51,225 次请求（10 倍复制回放，平均 prompt 114.4K token，含历史约 113.8K、新输入约 0.65K、输出约 0.77K）及 4 节点 32 块低延迟 NVMe SSD 的测试中，MFlashKV 与全 HBM、节点本地 DRAM、SGLang HiCache 及预测式预取系统 Janus 的表现如下：
 

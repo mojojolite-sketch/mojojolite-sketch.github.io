@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8) · 固定材料版本 `digest-material-e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8@1` · [一手原站](https://arxiv.org/abs/2611.37854v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/kuPzuoctuGFo19P4i87lRg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==ALV 是什么（核心定义）==：ALV（Action-Language-Vision）是一套面向人形机器人的自底向上全身智能框架，将传统从视觉到动作的策略训练顺序倒置为动作（Action）→ 语言（Language）→ 视觉（Vision），先基于物理跟踪器验证可执行的轨迹构建四流残差量化动作词表，再训练支持流式重规划的语言条件流匹配扩散策略，最后通过门控交叉注意力与少量遥操作数据迁移至视觉条件全身控制。

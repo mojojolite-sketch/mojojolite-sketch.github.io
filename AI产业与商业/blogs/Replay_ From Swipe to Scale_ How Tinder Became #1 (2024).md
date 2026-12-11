@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341) · 固定材料版本 `digest-material-134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341@1` · [一手原站](https://a16z.com/podcast/how-tinder-became-1/) · [触发线索（The a16z Show (a16z Podcast)）](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J)
 
-## 深度拆解与复核
-
 ### 一、 场景与利益标注及内容真实边界
 
 - 场景与利益标注：本期材料为 Andreessen Horowitz (a16z) 旗下 The a16z Show（托管于 AdsWizz 旗下 Simplecast，同步分发至 Spotify 与 Apple Podcasts）于 2026-11-27 感恩节假期档期重播的 2024 年存档节目（原版于 2024-10-03 发布在 a16z Speedrun 栏目）。对谈双方为 a16z General Partner Andrew Chen 与 Tinder 创始人 Sean Rad。该内容属早期消费互联网创始人方法论复盘与 a16z Speedrun 创业加速器生态品牌传播，不涉及 2026 年最新财务披露。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 [本地原件归档](../../../raw/dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a) · 固定材料版本 `digest-material-dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a@1` · [一手原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析清华大学 C3I 实验室与自然意志在 [TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md) 公布的 `gpt-6.2-astra` 零样本灵巧操作全量评测及 `1ba76dd` 榜单更新——在不微调与零示范下，通过 `move_eef` 直接输出双掌位姿与最多 40 路指关节目标，测量通用多模态推理在 20-DoF 五指物理操作中的上限与调用预算约束。

@@ -23,8 +23,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/15481e6390c203458b30ea550e64cc6434ee1db440ad4664dea34643c613286e) · 固定材料版本 `digest-material-15481e6390c203458b30ea550e64cc6434ee1db440ad4664dea34643c613286e@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm)
 
-## 深度拆解与复核
-
 ### Ouster Q3 2026 Form 8-K Exhibit 99.1 是什么（核心定义）
 
 - ==核心定义==：本文件为总部位于美国加州旧金山（San Francisco, CA）的 Physical AI 感知企业 Ouster, Inc.（SEC 原件披露交易所为 Nasdaq: OUST，CIK 0001816581；库内主体规范键沿用历史名称 Ouster, Inc. (NYSE: OUST)）于 2026 年 11 月 3 日向美国证监会递交的 Form 8-K 附件 Exhibit 99.1（Ouster Announces Results for Third Quarter 2026）业绩公告原件，完整披露截至 2026 年 9 月 30 日第三季度（Three Months Ended September 30, 2026）的未审计合并损益表（Condensed Consolidated Statements of Operations）、资产负债表（Condensed Consolidated Balance Sheets）、9 个月现金流量表（Cash Flows）、Non-GAAP Financial Measures（含 Non-GAAP Gross Profit 与 Non-GAAP Gross Margin 调节表）、Fourth Quarter 2026 Outlook 及 Ouster CEO Angus Pacala 对 Rev8 与 Stereolabs 整合进展的正式声明。

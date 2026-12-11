@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb) · 固定材料版本 `digest-material-117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb@1` · [一手原站](https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==俄亥俄州表后数据中心专属燃气供电审批（核心定义）==：2026 年 11 月 19 日，俄亥俄州电力选址委员会（Ohio Power Siting Board，简称 OPSB）正式批复两座完全脱离公共电网、采用表后（Behind-the-Meter）离网直连架构的天然气发电项目，分别为 PowerConneX 申报的 800 MW Ashville Energy Center（案号 26-196-EL-BGN）与 Fairfield Energy Center, LLC（由 Advanced Power 开发）申报的 1,350 MW 燃气发电配套 1,040 MW 电池储能项目（案号 26-160-EL-BGN），专用于向相邻超大规模数据中心园区供电，规避 PJM 跨州电网并网排队与公共电价传导压力。
@@ -35,8 +33,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 - 核心实证与边界：OPSB 此次批准合计 2,150 MW 专属燃气装机及 1,040 MW 储能容量，分别附加 41 项（Ashville）与 36 项（Fairfield）建设和运营约束条件。实证边界在于：OPSB 法定管辖权仅覆盖发电设施选址，对相邻数据中心本体无审批权限；此外，获批 OPSB 选址证书后，两座电站仍需取得俄亥俄州环保局（Ohio EPA）针对排水、空气排放及备用柴油发电机的专项环境许可，且 Ashville 社区逾 80% 选民公投推翻村庄开发协议后的法律与建设协调摩擦尚未完全消除。
 
 ### 一、两大表后燃气供电项目拆解与审批条件
-
-![机制横向对比：Ashville Energy Center vs Fairfield Energy Center](assets/auto_117cc9ee_matrix.svg)
 
 俄亥俄州中部数据中心建设浪潮持续推高涵盖 13 个州的 PJM 区域电网负荷与电价预期，开发商普遍转向建设与公共电网物理隔离的「表后」专用燃气电站。本工作台核查 OPSB 官方公告与申报记录，两项于 2026 年 11 月 19 日获批项目的核心参数对比如下：
 

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/9862a1bdf3e9ca8056234dc1b871ff47b704fd3411192b93cae3c655bf5ef97f) · 固定材料版本 `digest-material-9862a1bdf3e9ca8056234dc1b871ff47b704fd3411192b93cae3c655bf5ef97f@1` · [一手原站](https://arxiv.org/abs/2610.39385)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==UMI-Live 是什么（核心定义）==：面向野外双臂操作数据采集与策略学习的全栈开源手持系统，通过在双持夹爪上集成全局快门超广角相机、RoboSense Airy 激光雷达-惯性单元（LiDAR-IMU）、Raspberry Pi 5 与可拆卸电池，配合服务端异步 SLAM 重建与 LeRobot 数据集入库流水线，解决实体机器人遥操作难以跨场景扩展、以及传统手持采集方案依赖外部动捕或缺乏自动化后处理的数据制备瓶颈。

@@ -23,8 +23,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/2e3ef97c494c27aa7f2279f3b7e1be74418e435279ca83dea01d906e5509c236) · 固定材料版本 `digest-material-2e3ef97c494c27aa7f2279f3b7e1be74418e435279ca83dea01d906e5509c236@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：Silynxcom Ltd.（NYSE American: SYNX）是一家专注于军警单兵入耳式战术通信与主动听力保护耳机的以色列防务声学硬件厂商，并正在研发原型阶段的 AI 声学可穿戴反无人机（C-UAS）早期预警平台；其 2026-12-07 公告的核心事件是获得同一亚洲军方客户的后续追加采购订单（承接 2026 年 7 月已交付完毕的前序逾 \$3M 订单），旨在借助既有战术耳麦部队部署建立未来 C-UAS 平台的导入渠道。
@@ -59,8 +57,6 @@ origin_domain: "sec"
 | 资本运作与控制权诉讼 | 2026-12-07 聚焦业务扩张与新产品导入 | 2026-12-01（6 天前）刚启动战略替代方案审查（含并购/合并）；2026-08-24 以色列法院受理 Ran Nir 与 Smadar Nir 针对 CEO Nir Klein 及 VP Gal Nir Klein 的家族控制权诉讼（索赔 NIS 16.93M 或各转让 650,694 股） | ⚠️ 需叠加跟踪公司战略出售/并购走向及控股家族诉讼对治理稳定性的潜在影响 |
 
 ### 横向对比
-
-![机制横向对比：Silynxcom (NYSE American: SYNX ·… vs Airship AI (NASDAQ: AISP · 2026 Q… vs Ous…](assets/auto_2e3ef97c_matrix.svg)
 
 在「视频与传感器分析」赛道内，将微型防务声学传感器厂商 Silynxcom（SYNX）与联邦边缘视频融合厂商 [Airship AI (NASDAQ: AISP)](Airship%20AI%20Holdings%2C%20Inc.%20Form%208-K%20%28Q3%202026%20Financial%20Results%29.md) 及工业/机器人 LiDAR 与双目视觉厂商 [Ouster (NYSE: OUST)](Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md) 对照：
 

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursi
 
 [本地原件归档](../../../raw/2eae1fbc7190dcd6fadfc21abd9084e921730a1a9882bf133d294ca43b51dcf8) · 固定材料版本 `digest-material-2eae1fbc7190dcd6fadfc21abd9084e921730a1a9882bf133d294ca43b51dcf8@1` · [一手原站](https://www.dwarkesh.com/p/rsiobjections)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本条为独立技术评论人与媒体主理人 Dwarkesh Patel 携总经理 Max Farrens 发布的 65 分钟播客文字实录，核心立场是为其此前提出的「2028 年全自动 AI 研究员、2029–2030 年实现超级智能（ASI）、次年出现概率约 25%」辩护。播客自认多处依赖直觉推演（intuition pumps）与外部实验室披露，且 Dwarkesh 本人与 Princeton 学生 Jerry Han 自行出资数万至 $100,000 GPU 算力完成预训练数据归因实验，不存在硬件或模型厂商商业赞助披露，但存在维护原文章核心结论的叙事惯性。
 
 ### 一、七组核心质疑的逐项拆解与机制边界

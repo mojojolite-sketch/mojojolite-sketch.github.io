@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "intuitive
 
 [本地原件归档](../../../raw/570606646688fb30e274946f14a66defe942430b647f37b8190e77ce69bf21f9) · 固定材料版本 `digest-material-570606646688fb30e274946f14a66defe942430b647f37b8190e77ce69bf21f9@1` · [一手原站](https://arxiv.org/abs/2610.08966)
 
-## 深度拆解与复核
-
 - ==核心结论/观点==：Scale AI（SEAL 评测实验室）联合硅谷原生视觉推理初创实验室 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense（HSS，[arXiv:2610.08966](https://arxiv.org/abs/2610.08966)，评测框架 [xingang2/HSS-Eval](https://github.com/xingang2/HSS-Eval)，数据集 [ScaleAI/HSS](https://huggingface.co/datasets/ScaleAI/HSS)）。HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%，含 288 张静态图像与 234 段累计 17.6 小时的无声视频，配 723 条原子评分细则）。对 25 款前沿多模态大模型的系统实测揭示了巨大的「人类第六感鸿沟」：人类受试者平均准确率（Pass@1）达 93.1%，而最强商业模型 GPT-6-astra（最大推理强度）单通得分仅 53.6%，25 款模型中位数低至 30.9%；对 8,573 次失败样本的归因证明 94% 源于视觉感知与潜空间隐式推断失明（仅 5% 为逻辑推理错误），单纯拉长纯文本思维链（Test-Time Compute）在逆向溯因等任务上甚至因「有损视觉摘要上的过度脑补」引发 -14 个百分点的准确率倒退。
 - 场景与利益相关标注：本文由两大直接商业利益相关方联合主导——① Scale AI（SEAL 实验室）：曾与 CAIS 联合打造博士级学科基准 Humanity's Last Exam (HLE)，主营业务为向头部基模厂商出售高毛利专家评测集与多模态后训练 RL 环境（文中 15.1% 严苛人工漏斗正是其高端数据产线的能力展示）；② Elorian（[elorian.ai](https://elorian.ai/)）：2026 年 4 月刚以 3 亿美元投后估值完成 5,500 万美元种子轮融资（Striker Venture Partners、Menlo Ventures、Altimeter 领投，NVIDIA 与 Jeff Dean 参投），由前 Apple 多模态负责人 Yinfei Yang、前 xAI 后训练负责人兼 Google Gemini 核心主创 Dustin Tran 与前 Google Gemini 数据负责人 Andrew Dai 创立，其核心商业叙事正是「传统 VLM 将视觉转文本推理存在结构性天花板，必须构建支持动态裁剪、抽帧与代码交互的原生视觉推理（Native Visual Reasoning）模型」。因此，对文中 Agentic 视觉工具循环（Table 2）的收益解读需剥离其产品路线背书效应，独立审视延迟代价与基准半衰期。
 

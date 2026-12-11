@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a) · 固定材料版本 `digest-material-f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a@1` · [一手原站](https://arxiv.org/abs/2411.02704v1)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==RT-Affordance（核心定义）==：由 Google DeepMind 与 UT Austin 联合提出的分层视觉-语言-动作（VLA）操作框架（简称 RT-A）。该框架以==末端执行器关键阶段位姿（Affordance Plan）==作为中间表征，先由高层预测器结合语言指令与初始图像生成机械爪关键位姿序列并投影叠加到观测图像上，再由底层策略联合语言与投影图像输出控制动作，从而在语言指令过粗与目标图像过细之间建立兼具几何精度与跨数据源迁移能力的轻量级接口。

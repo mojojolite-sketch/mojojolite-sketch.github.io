@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5) · 固定材料版本 `digest-material-10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5@1` · [一手原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [触发线索（量子位）](https://mp.weixin.qq.com/s/9IRi4DBDjbGExeH_OBVJZw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Hy-Embodied-Apexio-1.0 是什么（核心定义）==：面向开放环境连续交互运行的分层具身智能体架构与开源模型族（Always-on Perceptual Embodied X-agent for Interactive Operations，简称 Apexio）。核心工程设计是将按需介入（On-Demand）的快慢认知层（Cognition-Sys2 与 Cognition-Sys1）解耦置于 15 Hz 控制环之外，使常驻感知行动核心（PerAction）在同一隐空间混合 Transformer（MoT）主干内同步完成目标盲感知、基于 64 个确定性意图查询的动作生成，以及目标隔离的 1 步物理后果预测，仅在预测偏差超阈值或子目标接近完成时经 Event Trigger 按需唤醒高层认知。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/05032fcf70d9374308f50313ccb8d2332cfe3d1b1d546a488fb2362c9f278093) · 固定材料版本 `digest-material-05032fcf70d9374308f50313ccb8d2332cfe3d1b1d546a488fb2362c9f278093@1` · [一手原站](https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0)
 
-## 深度拆解与复核
-
 - ==Perceptron Egocentric 1.0 是什么（核心定义）==：[Perceptron](../entities/companies/Perceptron.md) 于 2026-11-04 发布的自助式异步批处理 API，可将第一视角人手与双臂机器人视频（示例含 Galaxea Open-World 与 Build AI Egocentric-10K）转化为亚秒级子任务时间线、单手/夹爪独立活动标签及无需预先相机标定的 3D 手部网格，以降低具身视频数据的后处理与标注门槛。
 - 背景与归属：主源出自商业 API 供应商 Perceptron 官方发布博客，商业目的明确指向向具身模型实验室销售异步标注接口及定制合同；全套功能捆绑标价 \$29/视频小时（基础 4 fps 子任务切分 \$9/小时，3D 手部重建加收 \$14/小时，单手时间线加收 \$6/小时），同任务定价约为 GPT-6 Astra（\$76/小时）的八分之一，且所有评测指标均来自厂商自测或引用第三方表格（含自建基准 EgoHome）。
 - 核心实证与边界：本工作台核查确认，Perceptron 在局部手部形状指标 PA-MPJPE 上于 HOT3D（5.21 mm）与 ARCTIC（6.61 mm）较 ACE-Ego-Hand 降低 12%–25%；但在惩罚全局朝向与空间尺度偏差的手腕对齐姿态指标 wrist-aligned MPJPE 上，Perceptron（15.29–15.65 mm）在 HOT3D 标定/未标定及 ARCTIC 标定三项均落后于 ACE-Ego-Hand（12.89–15.26 mm），且在 EgoHome <0.5 s 极短片段上（4 fps 得 0.559）仍略低于 1 fps GPT-6 Astra（0.595）与 NVIDIA FLORA（0.579）。实证边界表明，纯软件无标定后处理虽压低了语义切分与局部手指形态的标注单价，仍无法替代双目硬同步或显式标定提供的物理空间尺度（且机器人夹爪不输出手部关键点或网格）；随着后端打标价格快速下探，上游高良率传感硬件与稀缺现场数据的议价权反而进一步集中。

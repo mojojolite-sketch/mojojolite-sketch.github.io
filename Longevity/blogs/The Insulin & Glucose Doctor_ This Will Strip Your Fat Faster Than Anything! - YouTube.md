@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/969c460d67a9e4baed0bcb12611dd593822426f6737d615be09a84db583ff379) · 固定材料版本 `digest-material-969c460d67a9e4baed0bcb12611dd593822426f6737d615be09a84db583ff379@1` · [一手原站](https://podcasts.apple.com/us/podcast/the-insulin-glucose-doctor-this-will-strip-fat/id1291423644?i=1000691456209) · [触发线索（微信公众号）](https://youtu.be/NyFSkGMWP5Q?si=jzhiB83ZkI0gwBQz)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Benjamin Bikman 胰岛素中心代谢模型是什么（核心定义）==：围绕高胰岛素血症（Hyperinsulinemia）与胰岛素抵抗（Insulin Resistance）驱动多系统慢性病的整合框架，核心物理/生理机制以脂肪细胞过度肥大（Adipocyte Hypertrophy）触发巨噬细胞炎症溢出、激素对脂肪分解与生酮的门控及酮体 βHB 诱导脂肪线粒体解偶联为轴心，旨在弥合传统单纯「卡路里失衡」范式对代谢异质性与神经退行性脑葡萄糖低代谢解释不足的缺口。

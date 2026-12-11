@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 [本地原件归档](../../../raw/9ccc988d828857737b86a2de39c49d16d43b276c4c35eadd368f1c4a369c8503) · 固定材料版本 `digest-material-9ccc988d828857737b86a2de39c49d16d43b276c4c35eadd368f1c4a369c8503@1` · [一手原站](https://www.youtube.com/watch?v=BGw0Kud1kNs)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Diagram of two overlapping episodes, Episode A (seconds 10â20) and Episode B (seconds…](assets/auto_web_9ccc988d_fig1.webp)

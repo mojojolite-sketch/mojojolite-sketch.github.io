@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/91b8b066603e16d9d8756f968757465bcbc0e072a25a6b81ebe269ee144f7bc5) · 固定材料版本 `digest-material-91b8b066603e16d9d8756f968757465bcbc0e072a25a6b81ebe269ee144f7bc5@1` · [一手原站](https://arxiv.org/abs/2611.37932)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. MUNDO is a customizable world model that turns context views of a scene int…](assets/auto_pdf_91b8b066_fig1.webp)

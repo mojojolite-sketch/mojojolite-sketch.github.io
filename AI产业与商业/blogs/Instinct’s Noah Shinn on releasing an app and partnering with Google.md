@@ -26,8 +26,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08) · 固定材料版本 `digest-material-d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08@1` · [一手原站](https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Instinct 多渠道分发与独立应用升级（核心定义）==：Instinct（运营主体为旧金山初创公司 Spear Street Technology Inc.，由前 Sierra 研究科学家 Noah Shinn 于 2025年创立）是一款运行在云端虚拟计算机与电话环境中的个人 AI 智能体，支持通过短信与语音指令跨应用自主完成订餐、差旅预订、日程协调与退订等现实操作。本次战略更新在延续仅限邀请制的基础上，首次发布面向 iOS（早期测试）与 Android 的独立移动应用，并通过与 Google 合作将产品接入 Android 默认短信应用 Google Messages（基于 RCS for Business 协议），同时原生上线 Telegram 与 Signal 通道，实现跨通讯软件的记忆、已连接账户与进行中任务连续性。
 - 背景与归属：一手发布源为独立科技通讯与播客 ==Sources==（依托 Substack 基础设施运行，域名 sources.news），由曾长期任职 The Verge 与 The Information 的资深硅谷记者 ==Alex Heath== 创办并主持，于 2026年12月10日发布本场时长 1小时02分50秒的访谈节目与导读文章。==场景与利益披露==：Alex Heath 于 2026年9月起担任风险投资机构 ==Sound Ventures== 合伙人，他在本期文字导读中明确披露 Sound Ventures 是 Instinct 的投资方，并在文中附上个人专属 Instinct 邀请链接；受访方 Noah Shinn 领导的团队成立约 10个月、规模约 30人，刚于 2026年9月底以 100亿美元估值完成 10亿美元 C 轮融资，在访谈中承担向资本市场与商业伙伴论证零营销高增长、成本快速下降及无广告中立变现模型可行性的叙事角色。

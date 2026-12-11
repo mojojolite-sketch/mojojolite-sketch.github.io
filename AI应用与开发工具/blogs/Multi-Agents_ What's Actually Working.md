@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 [本地原件归档](../../../raw/bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088) · 固定材料版本 `digest-material-bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088@1` · [一手原站](https://cognition.com/blog/multi-agents-working)
 
-## 深度拆解与复核
-
 - 口径与利益：本文为 Cognition 联合创始人 Walden Yan 于 2026-04-22 在 [Cognition 官方博客](https://cognition.com/blog/multi-agents-working) 发表的阶段复盘（距前作 [《Don’t Build Multi-Agents》](Don%E2%80%99t%20Build%20Multi-Agents.md) 约 10 个月），旨在为 Devin、Devin Review、Windsurf 与自研 SWE 模型家族建立多代理工程架构信誉。本工作台穿透核验了文中 14 条关键外链中的 8 篇（8/14）一手原文，包括 Cognition [SWE-1.5](https://cognition.com/blog/swe-1-5) 与 [SWE-1.6](https://cognition.com/blog/swe-1-6) 发布稿、[Anthropic《The advisor strategy》（2026-04-09）](https://claude.com/resources/articles/the-advisor-strategy)、[Anthropic《Building a C compiler》（2026-02-05）](https://www.anthropic.com/research/building-c-compiler)、[Cursor《Scaling long-running autonomous coding》（2026-01-14）](https://cursor.com/blog/scaling-agents) 及 [Chroma《Context Rot》（2025-07-14）](https://www.trychroma.com/research/context-rot)，另有 [Cognition 企业档案](../entities/companies/Cognition.md) 与 [Conductor 导读](Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活.md) 提供商业化上下文。
 - 核心判断：==2026 年生产级多 Agent 在工业界收敛为「单线程写入 + 多模型外挂智囊」结构（区别于无中心并发写代码的自由群落 unstructured swarms）：用干净短上下文的 Devin Review 对抗长程 Context Rot，用异构前沿模型（Claude + GPT）或逐步补齐自训练的 SWE-1.6 承担 Smart Friend 路由，并通过内部 MCP 让 Manager Devin 执行严格自上而下的 Map-Reduce 委派==。
 

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 [本地原件归档](../../../raw/80aa38da0f954b009fbbc5e6a37b9a0b6691a79a2c684d3529e7a0d973f5c59c) · 固定材料版本 `digest-material-80aa38da0f954b009fbbc5e6a37b9a0b6691a79a2c684d3529e7a0d973f5c59c@1` · [一手原站](https://arda.ai/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Arda Industries 是什么（核心定义）==：由前 OpenAI 首席研究官 Bob McGrew 等创立的工业制造 AI 软件公司，核心机制是以 AI 代理整合 CAD、PDF 与 PLM 等多源工程文件生成统一制造数据模型（Single Source of Truth），自动输出工序、工装与可视化作业指导书并在设计变更时快速重排产线，旨在解决硬件设计迭代快于制造工程（ME/IE）与产线重配置速度的结构性缺口。
@@ -66,8 +64,6 @@ Arda 的 \$232M 总融资（\$72M 种子轮 + \$160M A 轮，估值 \$1.5B）使
 在商业化版图上，Arda 计划将本轮资金用于从国防军工横向拓展至无人机、智能手机等消费电子及数据中心硬件供应链（Industrial, Energy & Climate 相关硬件制造场景）。[AIPressRoom](https://aipressroom.com/arda-industries-232m-manufacturing-ai/) 同时指出，AI-driven 制造流程的规模化面临现实阻碍：既有工厂工作流阻力、系统集成所需的资本开支（CAPEX）、一线技工再培训成本，以及消费电子领域深厚的全球既有供应链与成本结构壁垒。
 
 ### 横向对比
-
-![机制横向对比：传统人工编制与固定自动化产线 vs Arda 现役商业版 vs Arda 下一阶段路线](assets/auto_80aa38da_matrix.svg)
 
 | 维度 | 传统人工编制与固定自动化产线 | Arda 现役商业版（接入 Anduril ArsenalOS） | Arda 下一阶段路线（机器人执行原型） |
 | --- | --- | --- | --- |

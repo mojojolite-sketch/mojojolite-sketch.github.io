@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 
 [本地原件归档](../../../raw/e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba) · 固定材料版本 `digest-material-e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba@1` · [一手原站](https://github.com/MiniMax-AI/MFlashKV) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/iRcUqM8pmK4M2zQzw1HCJg)
 
-## 深度拆解与复核
-
 ### MFlashKV 是什么（核心定义）
 
 - ==MFlashKV（核心定义）==：由 MiniMax 联合北京大学与中国科学院大学提出的模型–存储协同稀疏注意力推理引擎，直接取消主机 DRAM KV 缓存层，将完整历史 KV 卸载至分布式 NVMe SSD 共享池，仅在 GPU HBM 保留 14.2 倍压缩的 FP4 索引、固定首尾块与全局 exact-LRU 热缓存池，并通过模型前瞻选块与 GPU/NPU 直驱异步 I/O 隐藏读盘延迟。

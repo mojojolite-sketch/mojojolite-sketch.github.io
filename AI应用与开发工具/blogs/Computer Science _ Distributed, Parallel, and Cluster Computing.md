@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 [本地原件归档](../../../raw/07c88d9b51549a2dd2e9fdcda801bf6ad909bda5092c22a63a97802f6744ed74) · 固定材料版本 `digest-material-07c88d9b51549a2dd2e9fdcda801bf6ad909bda5092c22a63a97802f6744ed74@1` · [一手原站](https://arxiv.org/abs/2609.22753)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Two ways to interpret the same edge request. A camera or phone at an edge s…](assets/auto_pdf_07c88d9b_fig1.webp)

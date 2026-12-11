@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/ecfd1679b918715b87eaea849ed12ac335023e51a325360bc17b0ff34b255c5e) · 固定材料版本 `digest-material-ecfd1679b918715b87eaea849ed12ac335023e51a325360bc17b0ff34b255c5e@1` · [一手原站](https://colossus.com/episode/the-race-to-patch-the-world) · [触发线索（Max的AI深聊）](https://mp.weixin.qq.com/s/_A1hqmRIxZ_2snc1eY9vpw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Cognition 与 Devin（核心定义）==：Cognition 定位为独立于基座模型厂商的中立软件工程代理平台，以云端独立虚拟机（VMs）沙盒运行可自主测试代码、登录工具并并行提交修复 PR 的 AI 软件工程师 Devin，并结合纯强化学习（RL）模型 SWE-2.1 与企业安全系统 Devin Security，将工程师的核心职能从局部语法编写转向产品取舍、系统架构与长期技术边界决策。

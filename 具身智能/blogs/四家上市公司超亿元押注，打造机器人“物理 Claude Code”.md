@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/02292e29bf38e01100181bb736f2c6577ce6a4269b892bb58d65d2fa00ba0355) · 固定材料版本 `digest-material-02292e29bf38e01100181bb736f2c6577ce6a4269b892bb58d65d2fa00ba0355@1` · [一手原站](https://logicorigin.com/) · [触发线索（有新Newin）](https://mp.weixin.qq.com/s/8GUNJMZVU6MuK3UWvy3rTA)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Versatile capabilities of Epona. Given historical driving context, our Epon…](assets/auto_pdf_02292e29_fig1.webp)

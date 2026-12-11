@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 [本地原件归档](../../../raw/a7a696529d4ac8807ab806a81c72adf7d6d82be02af7dce97171507461de7170) · 固定材料版本 `digest-material-a7a696529d4ac8807ab806a81c72adf7d6d82be02af7dce97171507461de7170@1` · [一手原站](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai)
 
-## 深度拆解与复核
-
 - ==物理 AI 三层数据移动架构是什么（核心定义）==：本文把具身智能的系统瓶颈从单一算力 FLOPS 与模型参数转回决定控制生死的「三层数据移动网络」：机器内部每跳受最坏情况延迟、链路纳秒级重传与功能安全（ISO 26262 ASIL / IEC 61508 SIL）约束；机—云间受限于单车每小时 4–5 TB 原始流无法全量回传，需占用端侧算力做低置信度/安全接管筛选并通过 UN R156 / ISO 24089 签名 OTA 下发；AI 工厂内依靠 UALink 200G（3nm）、Ultra Ethernet 与 ESUN 支撑千卡无损同步。
 - 背景与归属：中文稿源自半导体平台 AISilicon（2026-10-28）编译，上游实为 EDA 与接口 IP 厂商 Cadence Design Systems 供稿人 Ray Davtyan 于 2026-10-22 在 Cadence SoC & IP 博客与 Semi IP Hub 同步发表的第一方架构阐述；文章核心商业目的在于将多供应商互连拼装风险归因于系统复杂度，从而推销 Cadence 全栈接口 IP 与 Chiplet 打包方案。
 - 核心实证与边界：文章系统梳理了机内控制实时性、车载边缘数据筛选及千卡互连同步的工程约束，但本工作台核查指出，作为上游 IP 卖方软文，其论述明显服务于商业打包推广——车规级功能安全与 AI 工厂开放互连标准在真实机器人量产部署中，短期内均面临显著的硬件成本溢价与生态割裂边界。

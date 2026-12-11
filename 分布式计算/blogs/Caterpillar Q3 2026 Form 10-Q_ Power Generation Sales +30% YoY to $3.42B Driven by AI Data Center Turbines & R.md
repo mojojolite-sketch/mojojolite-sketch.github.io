@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840) · 固定材料版本 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm)
 
-## 深度拆解与复核
-
 - ==核心结论==：Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 \$8.784B 营收（+18% YoY）与 \$2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 \$3.421B，并推动企业级 Order Backlog 飙升至创纪录的 \$78.0B；伴随 Lafayette 往复式机组扩至 4 GW/年 以上及 Solar Turbines 排产排至 2029–2030 年，排产槽位本身已演变为可被 Anthropic（\$3.4B 承接 OnePWR 1.7 GW）等大模型现金霸主直接并购的硬通货。
 - 一手信源：[Caterpillar Inc. Q3 2026 Form 10-Q（SEC Archives, CIK 0000018230, 2026-11-04）](https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm) · [Caterpillar Q3 2026 Earnings Release & Call（2026-10-29）](https://www.caterpillar.com/)
 - 关联主体档案：[Caterpillar](../entities/companies/Caterpillar.md) · [Anthropic](../entities/companies/Anthropic.md) · [OnePWR Solutions](../entities/companies/OnePWR%20Solutions.md) · [Solaris Energy Infrastructure](../entities/companies/Solaris%20Energy%20Infrastructure.md)

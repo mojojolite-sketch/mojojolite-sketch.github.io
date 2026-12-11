@@ -26,8 +26,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/4c9c4652da1b862e9a1c3231cc1f027b5c45a4a24f4e3df731ef298f347a3697) · 固定材料版本 `digest-material-4c9c4652da1b862e9a1c3231cc1f027b5c45a4a24f4e3df731ef298f347a3697@1` · [一手原站](https://sources.news/p/sequoia-alfred-lin-ai-investing) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/8o2k23FXeVQ)
 
-## 深度拆解与复核
-
 ### 标尺跃迁与 Anthropic 增速可复制性框架是什么（核心定义）
 
 - ==标尺跃迁与 Anthropic 增速可复制性框架（核心定义）==：这是 Sequoia Capital 联合管理合伙人 Alfred Lin 提出的跨周期风险投资评估框架，用于判断新一代 AI 创业公司能否复刻 Anthropic 从创立到万亿级公开市场估值的成长速度；其核心逻辑是当代创业者直接复用前代软件基建与 AI 编码工具链形成开发复利，从而持续推高头部公司的市值上限并不断刷新既有退出与增长纪录。
@@ -53,8 +51,6 @@ origin_domain: "press"
 - 对“后来者能否复刻”的结构约束：后来者面临的门槛已经发生变化。一方面，模型与编码 Agent 生态成熟确实压缩了单人或小团队做出原型的周期；另一方面，若目标仍是通用前沿闭源模型，新进入者须在起步阶段即面对百亿美元级研发军备与千亿美元级表外算力租约锁死，资本开支与自由现金流折现压力显著高于 2021–2023 年周期。
 
 ### 横向对比
-
-![机制横向对比：Sequoia Capital vs 早期高信念基金 vs 后发新入场 AI 创业公司](assets/auto_4c9c4652_matrix.svg)
 
 | 维度 | Sequoia Capital（“迟到重仓”模式） | 早期高信念基金（以 Sound Ventures 为例） | 后发新入场 AI 创业公司 |
 | --- | --- | --- | --- |

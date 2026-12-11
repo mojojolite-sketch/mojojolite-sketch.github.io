@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/2bceb7052fc5df4e6e9a4dbaa03969c3e5e3ee15eaf5c8b9fb55d188a9327d1e) · 固定材料版本 `digest-material-2bceb7052fc5df4e6e9a4dbaa03969c3e5e3ee15eaf5c8b9fb55d188a9327d1e@1` · [一手原站](https://investors.guardanthealth.com/press-releases/press-releases-details/2026/Guardant-Health-Reports-Third-Quarter-2026-Financial-Results/)
 
-## 深度拆解与复核
-
 - ==核心结论==：穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 \$360.975M（+36.1% YoY），法定四大收入分部完整闭合为临床肿瘤 Oncology \$231.264M（117,000 Tests +58% YoY，Reveal MRD 检测量翻倍增长）、血液肠癌早筛 Shield Blood CRC Screening \$67.614M（+180.4% YoY，交付 Volume 83,000 Tests +246% YoY，实现 ASP \$814.6 > \$800，单检 COGS 提前一季从 \$410 降至 \$330）、药企数据 Biopharma & data \$58.972M 与授权 Licensing & other \$3.125M；剔除早筛地推投入后核心业务在 2026 全年已实现正向自由现金流，但账面 \$1,502.413M 可转债（含 2027 年 0% 存续券）与 TwinStrand \$245.2M 终审判赔及 6% 持续提成（冻结 \$110.2M 受限现金担保）仍是压制 2027 年底全司 FCF 盈亏平衡的硬约束。
 
 ### 一、 场景与利益标注及 26Q3 Form 10-Q 法定增量边界

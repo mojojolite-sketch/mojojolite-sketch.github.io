@@ -43,8 +43,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ### 一、核心机制与关键数据
 
-![机制横向对比：德克萨斯 vs 弗吉尼亚 vs 俄亥俄](assets/auto_80a5c795_matrix.svg)
-
 #### 1. 全州 AIDC 与表后燃气电站核心定量坐标
 
 - 供电矛盾由电价转向物理上电时序：PJM 2027/2028 与 2028/2029 连续两次基本残余拍卖（BRA）跌破 20% 目标备用率（IRM）并触发价格上限，表前并网排队拉长至 4 年以上；叠加 AEP Ohio 签约负荷远超峰荷，推动超大规模云厂与托管商转向强锚定租户绑定的表后燃气自备供电（BTM）。

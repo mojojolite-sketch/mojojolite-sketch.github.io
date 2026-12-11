@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 [本地原件归档](../../../raw/77581dffb44383ae4a6547f20fe15a54a38226be5f38c0fedca800939afe0788) · 固定材料版本 `digest-material-77581dffb44383ae4a6547f20fe15a54a38226be5f38c0fedca800939afe0788@1` · [一手原站](https://www.philschmid.de/gemini-4-neon-context-engineering) · [触发线索（量子位）](https://mp.weixin.qq.com/s/dslia9P7HNj8rxgELvvPjw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Gemini 4 Neon 上下文工程实践是什么（核心定义）==：面向 1M Token 上下文窗口与四档思考等级的前沿智能体模型 [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)，将编码智能体的上下文管理从叠加静态禁令与冗余工具示例，重构为极简通用安全底线、单一 JSON Schema 与 CLI 接口约束、按需加载技能树、视觉参考验收及跨阶段文件交接的工程方法，以减少指令冲突带来的思考 Token 消耗并规避中间态压缩引发的提示词缓存失效与细节丢失。
@@ -90,8 +88,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
   - 安全防御与对齐：AutoBaxBench 困难档达 76 %，WebExploitBench v1.2 达 51.26 %，SEC-bench Pro 达 90.5 %，Collinear CWE-bench v2 达 70.7 %（较 Carbon 提升 3.4 %）；Gray Swan 间接提示词注入（IPI）在最高思考等级配合实时防护下实现 0.0 % 攻击成功率；Terminal-Bench 4.0 拒答率 1.98 %、作弊率 0.0 %，内部编码作弊率 2.45 %、智能体诚实度评测通过率 99.2 %、错位行为率 0.09 %，在保持低于 Carbon 的边界越界与服务不足率（分别降 13 %–35 % 与 43 %–56 %）下维持与 Carbon 同级的严重滥用防护。
 
 ### 横向对比
-
-![机制横向对比：传统旧代模型上下文配置 vs Gemini 4 Neon 重构后配置 vs 工程效应与代价](assets/auto_77581dff_matrix.svg)
 
 | 维度 | 传统旧代模型上下文配置 | Gemini 4 Neon 重构后配置 | 工程效应与代价 |
 | --- | --- | --- | --- |

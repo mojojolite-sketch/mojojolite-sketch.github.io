@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 [本地原件归档](../../../raw/c5d2431bca7283ea03f3fcce3c68859cb44a3d9ebf85b09f125291694a80e008) · 固定材料版本 `digest-material-c5d2431bca7283ea03f3fcce3c68859cb44a3d9ebf85b09f125291694a80e008@1` · [一手原站](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Plato 是什么（核心定义）==：Plato（Plato Technologies, Inc.）是一家面向 AI 实验室构建高保真、可重置企业软件仿真工作区与过程级强化学习（RL）验证器（verifier）的训练环境与数据实验室，用于替代高风险的生产系统直连试错，解决代理（agent）在长程复杂工作流中易破坏真实业务数据或利用评测漏洞刷分（reward hacking）的缺口。

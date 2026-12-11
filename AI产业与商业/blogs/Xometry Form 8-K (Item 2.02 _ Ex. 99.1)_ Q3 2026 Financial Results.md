@@ -26,8 +26,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/3a7642c34fc647b80cef1b81393d05f5dd325132341adb0c9b7b92f7b892e6b9) · 固定材料版本 `digest-material-3a7642c34fc647b80cef1b81393d05f5dd325132341adb0c9b7b92f7b892e6b9@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm)
 
-## 深度拆解与复核
-
 ### 一、 场景与利益标注及 2026Q3 Form 8-K 全口径财务核查
 
 - 场景与利益标注：本文锚定 Xometry, Inc.（NASDAQ: XMTR，位于 NORTH BETHESDA, MD.，SEC CIK 0001657573）于 2026-11-03 向美国证监会递交的 Form 8-K (Item 2.02 / Exhibit 99.1) 截至 2026-09-30 的三季度及前九个月未审计财务业绩（由 CEO Sanjeev Singh Sahni、CFO James Miln 与 IR/传播负责人 Shawn Milne、Lauran Cacciatori 发布）。需注意管理层重点突出 Non-GAAP Net Income 与 Adjusted EBITDA 大幅跃升，且公司在 2026Q1 修改了 Non-GAAP 净利口径（改为剔除折旧费用并追溯重述同期），同时在 2026 年前 9 个月完成了 2.484 亿美元（\$248.4M）普通股增发融资及 Siemens 5,000 万美元（\$50.0M）战略入股，必须按 GAAP 损益与自由现金流口径交叉还原真实盈利质量。

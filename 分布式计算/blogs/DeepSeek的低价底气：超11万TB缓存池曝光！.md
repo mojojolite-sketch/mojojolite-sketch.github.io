@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggreg
 
 [本地原件归档](../../../raw/5b03568238b4e74e9f4e345d2b8050a19fbb313a4fba0542fc6c910080c50b09) · 固定材料版本 `digest-material-5b03568238b4e74e9f4e345d2b8050a19fbb313a4fba0542fc6c910080c50b09@1` · [一手原站](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) · [触发线索（智猩猩AI）](https://mp.weixin.qq.com/s/wzVUUF6XSo-aIN25jLL84g)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==DeepSeek V4.1 Flash 推理系统与 3FS KV 缓存架构（核心定义）==：DeepSeek 面向大规模云端服务的生产级分布式推理栈，以 ==DeepInfer== 引擎与 ==100 PiB 级 3FS 分布式 SSD 缓存池== 为底座，采用视觉编码（VE）/预填充（Prefill）/解码（Decode）三阶段分离部署与前缀哈希链式匹配，将长上下文与多轮 Agent 历史计算结果持久化复用，从而把高命中场景下的输入推理成本与首字时延压缩至纯计算路径的极低分位。

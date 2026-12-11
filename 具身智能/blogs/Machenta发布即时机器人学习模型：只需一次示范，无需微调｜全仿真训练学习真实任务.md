@@ -71,8 +71,6 @@ Machenta 强调其展示的「Instant Robot Learning」标准流程为：人员�
 
 ### 横向对比
 
-![机制横向对比：Machenta VDA vs 传统 VLA vs 真实数据路线上下文学习同行](assets/auto_92862c9a_matrix.svg)
-
 | 维度 | Machenta VDA | 传统 VLA（后训练范式） | 真实数据路线上下文学习同行（Rhoda AI / Generalist GEN-1.5 / Skild AI S1） |
 | --- | --- | --- | --- |
 | 训练数据来源 | 100% 物理仿真（零真实像素预训练） | 大规模真实遥操作与多模态预训练数据 | 大规模真实世界数据采集（见 Machenta 博客及工作区 GEN-0/Modal 数据管线锚点） |

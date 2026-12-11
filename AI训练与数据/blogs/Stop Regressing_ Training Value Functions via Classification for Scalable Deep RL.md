@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 
 [本地原件归档](../../../raw/6541a8fc0fa3b45b66e93c25c0e5e43c4f5099f6121d7b53b471b069fe637113) · 固定材料版本 `digest-material-6541a8fc0fa3b45b66e93c25c0e5e43c4f5099f6121d7b53b471b069fe637113@1` · [一手原站](https://arxiv.org/abs/2403.03950v1)
 
-## 深度拆解与复核
-
 ## 核心结论
 
 ==把深度强化学习（RL）价值网络训练从均方误差（MSE）回归重写为 HL-Gauss 分类交叉熵损失（Classification），是解锁 ResNet、SoftMoE 与 Transformer 价值函数参数扩展性的低成本 drop-in 替换方案==；论文在单任务 Atari、多任务 Atari、Wordle、无搜索 Chess 与 Q-Transformer 机器人操作上全面击败 MSE 回归与 Two-Hot 编码，且核心收益源自缓解高噪目标过拟合、提升特征表示秩与对抗非平稳目标下的可塑性丧失。

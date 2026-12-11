@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98) · 固定材料版本 `digest-material-c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98@1` · [一手原站](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Project Prometheus 是什么（核心定义）==：由 Jeff Bezos 与 Vik Bajaj 联合创立的物理 AI 通用工程智能体（Artificial General Engineer, AGE）研发公司，致力于构建端到端多物理场仿真与制造工艺协同工具，将复杂实体产品从三维几何设计、物理场验证到可制造性工艺规划压缩进统一 AI 闭环，填补通用大语言模型（LLMs）因缺乏真实物理实验数据与三维时空物理约束而无法胜任硬核工业研发的缺口。

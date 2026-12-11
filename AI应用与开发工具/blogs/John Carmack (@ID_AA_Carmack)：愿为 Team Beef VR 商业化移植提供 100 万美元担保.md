@@ -25,8 +25,6 @@ origin_domain: "x"
 
 [本地原件归档](../../../raw/c77934ea44755921b69317b31f1f3d10932850b50ddeb645f40fd1c60b042584) · 固定材料版本 `digest-material-c77934ea44755921b69317b31f1f3d10932850b50ddeb645f40fd1c60b042584@1` · [一手原站](https://x.com/ID_AA_Carmack/status/2075319665564234012)
 
-## 深度拆解与复核
-
 - 口径与利益：本篇源自 [John Carmack (@ID_AA_Carmack) 2026-07-09 X 帖子](https://x.com/ID_AA_Carmack/status/2075319665564234012)，结合 [UploadVR（2026-07-10）](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/)、[Road to VR（2026-07-10）](https://roadtovr.com/john-carmack-1m-guarantee-id-software-vr-games/) 与 [Team Beef 官方站](https://www.teambeefvr.com/) 核实完整语境。John Carmack 既是 id Software 联合创始人与前 Oculus / Meta CTO，亦是推动 XR 开源生态与经典游戏 VR 化的长期倡导者（自称已无 id Software 股权与财务账簿访问权），其发帖兼具哀悼老东家裁员与向微软 Xbox 部门公开施加舆论及商业提案的明确意图。
 
 ### 一、100 万美元担保架构与「开源引擎 + 私有资产」产权割裂机制

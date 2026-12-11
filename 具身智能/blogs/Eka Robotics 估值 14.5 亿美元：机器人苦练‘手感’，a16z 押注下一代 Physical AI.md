@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/d535506b9883b2f01e9ef759c05fdf2cd64fb5fee0fe9ee01cb64b6c85e4419d) · 固定材料版本 `digest-material-d535506b9883b2f01e9ef759c05fdf2cd64fb5fee0fe9ee01cb64b6c85e4419d@1` · [一手原站](https://www.ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Eka Robotics 与 Vision-Force-Action (VFA) 是什么（核心定义）==：Eka Robotics 是一家专注于通用物理操作（dexterous manipulation）的具身智能公司，通过将视觉感知与机械手接触力反馈耦合的 Vision-Force-Action（VFA）软硬协同模型，结合物理仿真中的大规模强化学习（Reinforcement Learning），解决制造业、电子装配、物流与食品加工中兼顾高速度与跨任务泛化的灵巧操作缺口。

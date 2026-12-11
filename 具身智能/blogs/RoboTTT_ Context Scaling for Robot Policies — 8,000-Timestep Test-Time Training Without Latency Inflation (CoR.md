@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/2ddf7493c342156f9c48f4f735c8bfc85072b83235b225bb2e2ef2dd6e9c8c31) · 固定材料版本 `digest-material-2ddf7493c342156f9c48f4f735c8bfc85072b83235b225bb2e2ef2dd6e9c8c31@1` · [一手原站](https://arxiv.org/abs/2607.15275)
 
-## 深度拆解与复核
-
 - ==RoboTTT 是什么（核心定义）==：RoboTTT（arXiv:2607.15275）是面向视觉-语言-动作（VLA）具身策略的测试时训练长上下文架构，针对传统 VLA 仅依赖单步或数帧短历史、以及引入长历史后 KV-Cache 延迟随序列线性膨胀的瓶颈，在流匹配骨干模型 GR00T-N1.7 的全部 16 层 DiT 中植入测试时训练（Test-Time Training, TTT）两层 MLP 快权重（Fast Weights），以固定推理状态大小将视觉运动上下文扩展 3 个数量级至 8,000 时间步（约 5 分钟 @ 30 Hz）且保持推理耗时恒定。
 - 背景与归属：由 NVIDIA GEAR Lab（Yunfan Jiang、Yevgen Chebotar、Ruijie Zheng、Scott Reed、Linxi "Jim" Fan 等）联合 Stanford（Li Fei-Fei）与 UT Austin（Yuke Zhu）发布，入选 CoRL 2026（Austin）Best Paper Finalist；论文基于 16 张 NVIDIA GB200 训练栈与 RTX 5090 端侧推理栈完成验证，服务于 NVIDIA 端云一体具身全栈生态。
 - Empirical 核心结果与实证边界：真机闭环测试显示预训练上下文长度与成功率呈正相关（1K 的 43.9% 跃升至 8K 的 71.5%，相对提升 62%–63%），RTX 5090 端侧维持 30 Hz 实时闭环，并解锁跨片段人类视频一次性模仿与单幕内自主纠错恢复；三项 YAM 双臂长程装配主评测综合完成分达 79%，在 5 分钟十阶段 Gear Bot 任务上成为唯一获得 2/10 完全成功的模型（其余基线 0/10），但桌面双臂预训练即耗用 16 张 GB200 且超长程绝对成功率仍低。

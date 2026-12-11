@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/d26083b8ad32bca23500b7aa6efadfd57ef6a03f616bc36f9efcab1ea51d26b2) · 固定材料版本 `digest-material-d26083b8ad32bca23500b7aa6efadfd57ef6a03f616bc36f9efcab1ea51d26b2@1` · [一手原站](https://www.youtube.com/watch?v=lCtMq8jegvo)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - G2i 是什么（核心定义）：面向前沿 AI 实验室的后训练数据与可验证强化学习环境（RL Environments）供应商，由具备 10+ 年经验的 Staff 级软件、基础设施与安全工程师构建含真实仓库、Seed Data 与数百条自动化 Rubrics/Verifiers 的长程工程任务，并配内部 Rust 多 Agent 编排脚手架 ORC 承担约 70% 搭建工作。

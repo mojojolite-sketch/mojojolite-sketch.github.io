@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/465fda530b1949e01628a38620bfe13f740f2b6350063e0f08c05d36e2098412) · 固定材料版本 `digest-material-465fda530b1949e01628a38620bfe13f740f2b6350063e0f08c05d36e2098412@1` · [一手原站](https://labs.ycombinator.com/qm/) · [触发线索（Y Combinator）](https://www.youtube.com/watch?v=2e0fJekCBxk)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 YC Labs 开源的自托管团队级多人协作代理编排框架 QM（Quartermaster，仓库 yc-software/qm，MIT 协议）。其将员工私密工作区、共享频道（Slack 与 Web/Desktop）及定时/Webhook 任务绑定至独立作用域（Scope），以 Postgres 持久化会话与队列，并将工具执行下沉至按 Scope 隔离的持久化云端计算机（Per-scope Sandbox，支持 Docker、Fly、AWS、E2B、Modal、Agent37 等），解决个人本地代理难以集中权限治理与多端协作的痛点。

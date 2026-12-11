@@ -25,8 +25,6 @@ origin_domain: "youtube"
 
 [本地原件归档](../../../raw/86c93fff2676352a16e878c96dd122298652d86bfe2800ef2f6e8bcf8589c320) · 固定材料版本 `digest-material-86c93fff2676352a16e878c96dd122298652d86bfe2800ef2f6e8bcf8589c320@1` · [一手原站](https://www.youtube.com/watch?v=GegpGb8a6Pw) · [触发线索（羊说）](https://mp.weixin.qq.com/s/wDWEaANXLj8mAbdr3kBh4w)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Steve Eisman AI 周期风险研判是什么（核心定义）==：前华尔街空头投资人 Steve Eisman 在 94 分钟长访谈中提出的宏观与产业定价框架，核心机制是通过追踪下游资本开支集中度（两家基础模型公司支撑五大云厂商 AI 收入与芯片采购）和激励结构错配，识别无护城河大模型层的商品化风险及传导至 S&P 500 指数的系统性衰退敞口，核心实证缺口在于公开访谈仅给出宏观比例估算且原片完整逐字稿受访问限制未能全量归档。

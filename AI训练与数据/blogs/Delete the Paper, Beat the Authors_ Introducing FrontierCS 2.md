@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 [本地原件归档](../../../raw/a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860) · 固定材料版本 `digest-material-a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860@1` · [一手原站](https://bair.berkeley.edu/blog/2026/12/02/fcs2/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 BAIR（Berkeley AI Research）联合普林斯顿等高校发布的 FrontierCS 2 评测基准（arXiv:2610.29932，开源仓库 FrontierCS/FrontierCS-2），该基准采用「从已发表顶会论文原始仓库中删去核心贡献代码、仅保留依赖框架」的减法任务设计，在 Pumpkin 隔离双沙盒（5 小时墙钟预算）下评估智能体能否重写并全面超越原作者在隐藏负载上的实测表现。

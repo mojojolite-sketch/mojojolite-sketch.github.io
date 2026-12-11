@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46) · 固定材料版本 `digest-material-e4cf6b2efae28d6f1249f9c0482164c8d9238c028aaf355083da5f39e3fedd46@1` · [一手原站](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X)
 
-## 深度拆解与复核
-
 ### 一、播客场景、利益披露与 2020/2026 时间错位
 
 - 场景与利益披露（激励标注）：2026 年 11 月 26 日发布于 The a16z Show（第 1271 期，[Simplecast 节目页](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X)，托管方 Simplecast / AdsWizz，同步分发于 Spotify 与 Apple Podcasts，频道主理人 Erik Torenberg，音频时长 19 分 41 秒）的《Replay: On Food as Medicine (2020)》，实为 2020 年 11 月 26 日感恩节原期《On Food As Medicine (A Holiday Snack)》的重播（归属 a16z Bio + Health 内容线）。节目由 a16z 普通合伙人 Julie Yoo（@julesyoo）主持，访谈 Geisinger Fresh Food Farmacy 创始人兼前医疗总监 Dr. Andrea Feinberg（Feinberg）与生鲜半成品企业 Plated 联合创始人 Josh Hix。

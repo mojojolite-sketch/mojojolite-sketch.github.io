@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/d80e314b6a6e8d423b190d345983dad5b8842ec7aab5ec1246a423986a9ba9c6) · 固定材料版本 `digest-material-d80e314b6a6e8d423b190d345983dad5b8842ec7aab5ec1246a423986a9ba9c6@1` · [一手原站](https://arxiv.org/pdf/2610.17748v2) · [触发线索（Yunfan Jiang）](https://arxiv.org/abs/2610.17748v2)
 
-## 深度拆解与复核
-
 ### 一、业务切口与核心机制
 
 ![原论文 p.1 · Fig. 1. I3L combines interactive correction with iterative policy refinement. Left: 1…](assets/auto_pdf_d80e314b_fig1.png)

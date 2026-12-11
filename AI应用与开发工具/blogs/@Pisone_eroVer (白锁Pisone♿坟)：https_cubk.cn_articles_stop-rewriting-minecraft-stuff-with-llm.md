@@ -74,8 +74,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ### 四、横向对比
 
-![机制横向对比：Java 原版 + Fabric / Sodium / Lithi… vs CoreSwap (unknowbug/CoreSwap) vs Horizon…](assets/auto_831d8f7a_matrix.svg)
-
 | 维度 | Java 原版 + Fabric / Sodium / Lithium | CoreSwap (unknowbug/CoreSwap) | Horizon (horizon-rust/horizon) |
 |---|---|---|---|
 | 架构路线 | JVM + JIT 运行时优化 + 局部图形/算法替换 | Java 上层 + JNI 桥接 C++/Rust 原生世界生成 | 纯 Rust 从零重写客户端与服务端（Vulkan/wgpu） |

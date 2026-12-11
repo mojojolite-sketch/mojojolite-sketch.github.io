@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/2b182ce9bb5eb0289be141cbe3074accd41fe74fafe682ebafb99178930d632d) · 固定材料版本 `digest-material-2b182ce9bb5eb0289be141cbe3074accd41fe74fafe682ebafb99178930d632d@1` · [一手原站](https://arxiv.org/html/2609.36416v1)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==本组具身智能数据、策略与评测基建是什么（核心定义）==：本条记录汇聚 2026 年 10 月下旬发布的六项具身智能工程与融资一手材料，围绕长程双手操作密集子任务监督（Scale AI 与 Hugging Face 的 FineART 与 FineART-VLA）、世界模型前瞻子目标异步注入（Lumos 的 PRIME W0）、人类第一视角运动到异构灵巧手迁移（AcrossDEX 1.0）、UMI 化零样本云端策略接口（破壳机器人 RoboAPI 与 Poke-Aurora）、4B 轻量级任务进度评测模型（Nua Artificer）以及工业人形机器人少样本溯因学习（Bleu Robotics），核心目标是突破扁平视觉-语言-动作模型（VLA）在长程时序退化、跨本体运动学割裂与真机评测不可复现上的瓶颈。

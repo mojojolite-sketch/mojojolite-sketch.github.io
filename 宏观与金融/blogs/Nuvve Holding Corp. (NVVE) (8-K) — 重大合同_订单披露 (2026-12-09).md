@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02) · 固定材料版本 `digest-material-a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：Nuvve Holding Corp.（OTCQB: NVVE）与 E Advance Services LLC 签署的未来营收预售融资协议（Purchase and Sale of Future Receipts Agreement / MCA），实质为企业以折价预售未来特定比例营业收款权益换取即时营运现金的短期融资交易（区别于商业销售订单）。

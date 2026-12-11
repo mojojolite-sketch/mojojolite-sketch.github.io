@@ -26,8 +26,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/03e2d4b2cccd967fa7b18b09b229f8c5604f8fd29296155343aaca80df8aa522) · 固定材料版本 `digest-material-03e2d4b2cccd967fa7b18b09b229f8c5604f8fd29296155343aaca80df8aa522@2` · [一手原站](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm) · [触发线索（Airship AI Holdings, Inc. (NASDAQ: AISP)）](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results)
 
-## 深度拆解与复核
-
 ### 一、核心机制：联邦边缘物理 AI 的软硬一体化与联邦拨款交付飞轮
 
 - 主体定位与本次披露内容：Airship AI Holdings, Inc.（NASDAQ: AISP）是一家面向美国联邦执法、国防与国土安全机构的边缘视频与传感器 AI 软硬一体化供应商，核心产品包括 Outpost AI 与 Fortress AI 边缘计算节点、Acropolis 企业级数据管理平台及 Ask Airship 自然语言检索模块。本次分析覆盖公司 2026 年 Q3 季度财报（Form 10-Q）与 2026 年 10 月新获的美国国土安全部（DHS）及海关与边境保护局（CBP）唯一品牌固定总价合同。

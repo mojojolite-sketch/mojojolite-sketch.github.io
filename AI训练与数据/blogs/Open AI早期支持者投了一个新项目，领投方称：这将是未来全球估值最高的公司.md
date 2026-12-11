@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursi
 
 [本地原件归档](../../../raw/fe6841543059ad2f4f2cce738fcb2b998703a92ac1446b03911fc2b49dcd63b6) · 固定材料版本 `digest-material-fe6841543059ad2f4f2cce738fcb2b998703a92ac1446b03911fc2b49dcd63b6@1` · [一手原站](https://www.discoveryloop.com/blog/our-seed-round/) · [触发线索（AI How）](https://mp.weixin.qq.com/s/ok46fhKDCrYhFwvSiFeWyQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Discovery Loop 是什么（核心定义）==：由前 Google 首席科学家 Jeff Dean 等四人创立的人工智能研究实验室（主体为美国特拉华州注册、总部位于加州山景城的公共利益公司 Discovery Loop Inc.），目标是通过前沿模型与自研分布式基础设施自动化提出假设、执行代码、评估观测与迭代修正的完整实验循环（automating the experimental loop），以并行数千路自动实验突破人工串行试错的科研带宽瓶颈。

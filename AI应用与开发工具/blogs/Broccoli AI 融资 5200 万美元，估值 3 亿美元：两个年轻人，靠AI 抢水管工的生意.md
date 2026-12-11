@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/3406f3dfe0286ba445b3fbfa0078333eba85b0d32b5cb0c21a4a5091530ffcc9) · 固定材料版本 `digest-material-3406f3dfe0286ba445b3fbfa0078333eba85b0d32b5cb0c21a4a5091530ffcc9@1` · [一手原站](https://www.broccoli.com/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Broccoli AI 是什么（核心定义）==：面向水暖管道（Plumbing）、暖通空调（HVAC）、电气（Electrical）、屋顶修缮（Roofing）、车库门（Garage Door Repair）、害虫防治（Pest Control）、太阳能（Solar）与家居清洁（Residential Cleaning）等美国家庭服务承包商（Home Service Businesses）的 AI 原生运营平台（AI-native operating system），通过接入电话系统与现有 CRM/ERP（如 ServiceTitan、Housecall Pro、Salesforce、AccuLynx），以多角色 AI 语音与外呼/在线调度代理处理呼入接单、报价追踪、淡季补单与会员续费，解决夜间及高峰期漏单与人工调度低效问题。
@@ -77,8 +75,6 @@ Broccoli 在 [官网平台](https://www.broccoli.com/) 将产品定位为连接�
 - 劳动替代比与客户效率指标：公司披露其 AI 代理承担相当于承包商约 30% 办公室员工的工作量，覆盖约 80% 常规任务，目标是以 "business in a box" 形态让年轻技师在无需先雇佣前台与簿记员的前提下独立创业。典型客户方面，[Tuck & Howell 案例](https://www.broccoli.com/blog/tuck-and-howell) 显示，成立于 1969 年的家族水暖暖通公司在 Jay 与 Amanda Mahaffey 2023 年接手时年营收约 \$4M、净利率 -11%、周末夜间来电积压为周一语音信箱；引入 Broccoli 承接夜间与占线溢出呼入后，过去一年接听 2,254 通本会流失的电话、完成 375 笔预约（线索到预约转化率 65.46%）、带来 \$405.7K 直接营收（折合均单价约 \$1,082），企业整体在 3 年内借由营销扩张与系统承接实现营收从 \$4M 增至 \$19M（+375%）。另据公司新闻稿，一家全国性多门店企业在使用 Broccoli 首年实现营收增长 29%、管理开销下降 36%。
 
 ### 横向对比
-
-![机制横向对比：传统外包应答服务 vs Broccoli AI 平台](assets/auto_3406f3df_matrix.svg)
 
 | 对比维度 | 传统外包应答服务（Armstrong Plumbing 原方案） | Broccoli AI 平台（官网及案例披露口径） |
 | :--- | :--- | :--- |

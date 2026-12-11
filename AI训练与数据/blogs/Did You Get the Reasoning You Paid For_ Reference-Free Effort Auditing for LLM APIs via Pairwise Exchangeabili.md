@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/51f72244cc2e6b244af63b8fffb211d384acf15c2b4bb002a10b3c23ce2da979) · 固定材料版本 `digest-material-51f72244cc2e6b244af63b8fffb211d384acf15c2b4bb002a10b3c23ce2da979@1` · [一手原站](https://arxiv.org/abs/2611.35912v1)
 
-## 深度拆解与复核
-
 ## 口径与利益披露
 
 主体纠正：arXiv 作者索引将本文第一作者 Tong Zhang 自动归并至已订阅的 UIUC 教授 Tong Zhang；本工作台核查论文原文（[arXiv:2611.35912v1](https://arxiv.org/abs/2611.35912v1) 第 1 页署名与通讯作者标注）确认，三名作者 Tong Zhang、Ru Zhang（通讯作者）与 Jianyi Liu 均隶属北京邮电大学网络空间安全学院（School of Cyberspace Security, Beijing University of Posts and Telecommunications, China），与 UIUC 教授 Tong Zhang 及清华大学 IIIS 博士生张彤为同名不同人。本文为独立学术安全审计研究（2026-11-26 发布），实测审计的 7 家商业 API 中转站均匿名化为 A–G。

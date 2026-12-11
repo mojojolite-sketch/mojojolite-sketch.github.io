@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/77d4ca33f8897fbf966f2d8a369888a82cce396bec5f6c335bcc65a1092502e3) · 固定材料版本 `digest-material-77d4ca33f8897fbf966f2d8a369888a82cce396bec5f6c335bcc65a1092502e3@1` · [一手原站](https://news.pedaily.cn/202611/572356.shtml) · [触发线索（新质动能）](https://mp.weixin.qq.com/s/RuXb7paKjrnqoh96hCiRWA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==格秩科技（Envision AI）是什么（核心定义）==：由原香港科技大学计算机视觉学者、前苹果（Apple）空间智能首席科学家权龙（Long Quan）二次创业成立的空间与物理基础模型（Spatial & Physical AI）公司（工商主体格秩科技（深圳）有限公司，2026 年 6 月注册，品牌取意量子力学狄拉克符号 `<n|vision>`），通过「空间—物理—泛化」三层递进路线与形式化（Formalization）原生物理表征，叠加逻辑编码、稀疏表征（Sparse Representation）及空间稀疏注意力机制（Spatial Sparse Attention, SSA），面向通用人工智能（AGI）补齐物理世界底座，解决离散 Token 通用大模型依赖外部工具试错导致三维重建与物理推理算力高企、以及传统 3D DiT 模型仅生成静态外观而缺乏力学交互逻辑的行业缺口。

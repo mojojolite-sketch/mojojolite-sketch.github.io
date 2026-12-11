@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/3ced71472cbfd5b47ded80cc0f3564a396808e5549145494037d759ed3f96631) · 固定材料版本 `digest-material-3ced71472cbfd5b47ded80cc0f3564a396808e5549145494037d759ed3f96631@1` · [一手原站](https://arxiv.org/abs/2610.30438) · [触发线索（human five）](https://mp.weixin.qq.com/s/YDwbaEx6HWJbSvZ9RJXU9Q)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==触觉驱动机器人操作全景框架是什么（核心定义）==：UIUC Wenzhen Yuan 团队在 [arXiv:2610.30438](https://arxiv.org/abs/2610.30438) 提出的机器人触觉操作统一综述框架，将各类触觉硬件抽象为「可变形接触介质 + 换能器」的间接形变测量系统，并沿「力学驱动（Mechanics-Driven：显式接触力学与触觉伺服闭环）」与「数据驱动（Data-Driven：触觉增强模仿学习 IL、强化学习 RL、VLA 与触觉预测模型）」两条路径解析视觉与触觉协同的操作机制与迁移瓶颈。

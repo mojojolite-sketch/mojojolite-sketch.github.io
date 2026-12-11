@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/2d0329bd7b960b5b23ef348c0879b65e92b02f1ca304ac361c6afcb5faed2b77) · 固定材料版本 `digest-material-2d0329bd7b960b5b23ef348c0879b65e92b02f1ca304ac361c6afcb5faed2b77@1` · [一手原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [触发线索（Sources (Alex Heath)）](https://sources.news/p/tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify)
 
-## 深度拆解与复核
-
 - 口径与利益：本材料为 [Sources (Alex Heath) 官方专访（2026-10-28）](https://sources.news/p/tobi-lutke-shopify-ai-agents) 在 Shopify 多伦多（Toronto）办公室对 Shopify 联合创始人兼 CEO、同时担任 Meta 董事的 Tobi Lütke 进行的 1 小时 24 分 20 秒一对一专访（含 96,737 字符 Substack VTT 逐字稿与 5,858 字符节目摘要，由 Hyperagent 冠名赞助，Atlassian Jira / Teamwork Graph、Granola、Mercury Books [与 Choice Financial Group / Column NA 合作提供 FDIC-insured 银行服务及 CPA 协作] 及 Framer Pro 赞助；Alex Heath 亦在节目中披露自己约两个月前兼任 VC 投资人）。主体档案详见 [Shopify](../entities/companies/Shopify.md)、[Stripe](../../AI产业与商业/entities/companies/Stripe.md)、[OpenAI](../entities/companies/OpenAI.md) 与 [Alex Heath](../entities/people/Alex%20Heath.md)，并与库内 [Tobi Lütke × David Senra 双期拆解](Tobi%20L%C3%BCtke%2C%20Shopify%20-%20David%20Senra.md) 严格区隔。Lütke 作为强控制权 Founder-CEO 与 Meta 董事，其发言兼具把 Shopify 塑造成对抗 Amazon 封闭生态的开放商户基础设施底座、为 Shopify 内部强制 AI 考核及 Meta 创始人掌舵背书的双重激励。
 
 ### 一、Agentic Commerce：开放商户目录 vs 广告聚合商防线（对应 T4）

@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/cae76cc4a9e6c8eae5da5733edb1dfce0f0781c3fc56738bf58673d8f65e5a40) · 固定材料版本 `digest-material-cae76cc4a9e6c8eae5da5733edb1dfce0f0781c3fc56738bf58673d8f65e5a40@1` · [一手原站](https://creandum.com/stories/backing-machenta/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Machenta（Instant Robot Learning / VDA）是什么（核心定义）==：一家衍生自帝国理工学院（Imperial College London）Robot Learning Lab 的具身智能初创公司，其构建的 Vision-Demo-Action（VDA）基础模型完全在仿真环境中进行元学习训练（零真实世界训练像素），使未见过目标物体的机械臂或灵巧手在人类提供单次现场示范后即可即时执行并适应空间变化，旨在消除传统视觉-语言-动作（Vision-Language-Action，VLA / VLAs）模型在每项新任务上耗时数天至数周的数据采集与后训练（post-training）瓶颈。

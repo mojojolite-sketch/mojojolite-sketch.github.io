@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 [本地原件归档](../../../raw/e6d94c8f557f18e137e10b76a07b7d5126f5a27dd5c3a10c2dfb81fe360eb14e) · 固定材料版本 `digest-material-e6d94c8f557f18e137e10b76a07b7d5126f5a27dd5c3a10c2dfb81fe360eb14e@1` · [一手原站](https://github.com/theSamPadilla/montaj)
 
-## 深度拆解与复核
-
 口径与利益：本资料源自 GitHub 开源仓库 [theSamPadilla/montaj](https://github.com/theSamPadilla/montaj)（MIT 协议，v5.44.0）主干提交记录、README 技术架构文档与作者主页 [sampadilla.me](https://sampadilla.me/) / [montaj.ag](https://montaj.ag)。作者 Sam Padilla（@theSamPadilla）为 By Crux 联合创始人（曾任 Eidon AI 联合创始人兼产品负责人、Google Cloud Web3 创始团队成员），同时提供免费 Mac 桌面版与开源 CLI 工具，存在推广其应用级 AI 产品矩阵与建立开发者生态的正向动机，但关键工程改动均有独立测试文件与实测数据佐证。
 
 ### 一、产品切口与核心机制：面向 Agent 的视频编辑 CLIP 架构

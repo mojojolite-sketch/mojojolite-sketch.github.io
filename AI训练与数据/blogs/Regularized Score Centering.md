@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 
 [本地原件归档](../../../raw/c4dca0f58acb4916523dbe5f76acb74ed37d877553626cbbc8591e01377dda35) · 固定材料版本 `digest-material-c4dca0f58acb4916523dbe5f76acb74ed37d877553626cbbc8591e01377dda35@1` · [一手原站](https://arxiv.org/abs/2611.21791v1)
 
-## 深度拆解与复核
-
 ## 口径与利益披露
 
 ![原论文 p.1 · Figure 1: Regularization strengthens score centering. (a) RSC adds reverse KL to SC o…](assets/auto_pdf_c4dca0f5_fig1.png)

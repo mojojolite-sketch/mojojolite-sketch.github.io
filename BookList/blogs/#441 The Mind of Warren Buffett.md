@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004) · 固定材料版本 `digest-material-96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004@1` · [一手原站](https://www.founderspodcast.com/episodes/441-the-mind-of-warren-buffett) · [触发线索（Founders Podcast）](https://traffic.megaphone.fm/DSLLC7214983936.mp3)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：《#441 The Mind of Warren Buffett》是商业传记播客 Founders Podcast 于 2026-12-10 发布的思想汇编特辑（音频时长 45m30s / 2,730 秒），以「Warren Buffett's ideas in his own words」为主线，围绕护城河优先、机会成本筛选、业务船体优于划桨效率、声誉与尾部风险红线、反官僚组织衰败（ABCs）及内在计分卡六大维度组织 17 个时间戳节点，串联 Warren Buffett 跨越近四十年的资本配置与企业经营准则。
@@ -57,8 +55,6 @@ origin_domain: "podcast"
 - ⚠️ 本工作台核查（时间演化与人口数字微调）：1998–2009 年代 Buffett 最初讲述弹珠思想实验时罐中人数随全球人口增长多用「6 billion / 7 billion」，第 441 期引文采用当代更新后的「eight billion marbles」版本；同时需注意，第 441 期仅提供 17 个时间锚点而缺少音频中对这些格言的现场案例展开，单靠节目单不足以还原音频内的全部具体公司案例。
 
 ### 三、横向对照：Founders Podcast 近期方法论特辑对比
-
-![机制横向对比：#441 The Mind of Warren Buffett vs Why Great Companies Hire Former F… vs #440…](assets/auto_96bcdeeb_matrix.svg)
 
 | 对比维度 | [#441 The Mind of Warren Buffett](%23441%20The%20Mind%20of%20Warren%20Buffett.md) | [Why Great Companies Hire Former Founders](Why%20Great%20Companies%20Hire%20Former%20Founders.md) | [#440 Chung Ju-yung](../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md) |
 | :--- | :--- | :--- | :--- |

@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194) · 固定材料版本 `digest-material-e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194@1` · [一手原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/0Qli9nyVVpQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Shopify 青年创业潮与 Agentic 商业基建（核心定义）==：Shopify 创始人兼 CEO Tobi Lütke 在 [Sources 播客全长访谈](https://sources.news/p/tobi-lutke-shopify-ai-agents) 中阐明，新一轮青年创业浪潮由 AI 编程/决策平权与 MrBeast（Jimmy Donaldson）等创作者展示的资源再投资叙事共同驱动，而在 AI Agent 商业分发层面，Shopify 通过开放结账 APIs、Shop Pay 与商户端 AI 工具（Sidekick、Canvas），选择与 Muse、Instinct、GrokBot 等外部代理全面互通，以商户侧基础设施定位区别于依赖广告与三边撮合护城河的聚合平台（Amazon）。

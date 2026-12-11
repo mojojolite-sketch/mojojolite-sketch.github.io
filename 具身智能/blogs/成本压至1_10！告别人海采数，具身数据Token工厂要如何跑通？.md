@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/a8da6d726b085704925d10e26163961ac81e961fe062be0ba5972ea9281dfb91) · 固定材料版本 `digest-material-a8da6d726b085704925d10e26163961ac81e961fe062be0ba5972ea9281dfb91@1` · [一手原站](https://www.inspatio.com/blog/introducing-topos)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==InSpatio（影溯）3D 世界模型与空间仿真技术栈是什么（核心定义）==：InSpatio 是一套面向空间智能（Spatial Intelligence）与具身 AI 仿真的三维基础设施（Infrastructure），通过逐帧条件扩散模型（Diffusion Models）与蒸馏框架（InSpatio-WorldFM）、几何与外观双分支解耦的无位姿前馈 3D Gaussian Splatting 框架（QuerySplat）以及可交互与可仿真（Interactive & Simulatable）的对象级世界模拟器（Topos），将单目/多目图像、视频、LiDAR 与无人机航拍数据转化为低延迟、可编辑的三维空间环境，旨在缓解 3D 训练数据稀缺及视频扩散世界模型交互延迟高、长程几何漂移的瓶颈。

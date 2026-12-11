@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursi
 
 [本地原件归档](../../../raw/5f23e2ff9fbcde4c18bcf013567f2d1f508b80114e80fc9ff4d86221cf5f74e2) · 固定材料版本 `digest-material-5f23e2ff9fbcde4c18bcf013567f2d1f508b80114e80fc9ff4d86221cf5f74e2@1` · [一手原站](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development)
 
-## 深度拆解与复核
-
 ## 场景与利益标注
 
 本文由独立科技播客主与研究员 Dwarkesh Patel 于 2026-11-13 在个人网站发布，核心代表其将超级智能（Superintelligence）时间表从原先约十年尺度大幅前移至 2030 年左右的立场修正。==口径与利益披露==：作者长期深度访谈前沿实验室高层，文中所引 METR、Anthropic 与 OpenAI 内部研发加速指标多源自实验室自身选择性披露或短期驻场观察，天然倾向凸显内部编码智能体效率红利，对非软件类算力硬件墙与样本效率瓶颈存在低估可能。

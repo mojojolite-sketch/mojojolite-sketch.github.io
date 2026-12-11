@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 
 [本地原件归档](../../../raw/8570d4959f933bccde1e1b73c6c430d08f2c77a517b74ff89bc31b66a6ad83fc) · 固定材料版本 `digest-material-8570d4959f933bccde1e1b73c6c430d08f2c77a517b74ff89bc31b66a6ad83fc@1` · [一手原站](https://arxiv.org/abs/2610.31867)
 
-## 深度拆解与复核
-
 ### 一、场景与利益披露及一手信源定位
 
 ![原论文 p.2 · Figure 1: (Left; compute-limited) Effective rewriting recipes are predictable via sca…](assets/auto_pdf_8570d495_fig1.png)

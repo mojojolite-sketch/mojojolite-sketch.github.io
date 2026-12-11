@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/f8b7d3b34ef7e40a4f2c3f3a39f81c9c92cda1b16ccd53e37ebfcec6258b1b1b) · 固定材料版本 `digest-material-f8b7d3b34ef7e40a4f2c3f3a39f81c9c92cda1b16ccd53e37ebfcec6258b1b1b@1` · [一手原站](https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/)
 
-## 深度拆解与复核
-
 - ==核心结论==：穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 \$794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY），其中肿瘤板块总检测 339,500 例（+60.9% YoY）、核心肿瘤知情 Signatera Clinical MRD Volume 达 316,000 Units（+56% YoY，单季环比净增 32,700 例）且 ASP 站稳 ~\$1,290（单品年化营收超 \$1.63B，超越竞争对手 Guardant Health 全公司总营收）；全司 GAAP 毛利率达 64.7%（剔除前期回款追补后底层毛利率环比扩张 +140 bps 至 63.2%），单季实现正向现金流（广义现金环比净增 +\$5.7M 至 \$1,097.2M，有息负债仅 \$80.3M），并将 2026 全年法定营收指引上调 \$140M 中枢至 \$3.005B–\$3.035B（注：自动巡检摘要误写为 \$3.30B–\$3.35B，经一手核查予以修正）。
 
 ### 一、 场景与利益标注及一手 Form 10-Q 口径核查

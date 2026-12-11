@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/11321de331892daf77b4a57c3b843e745f411f0f96235835315444d9de21061c) · 固定材料版本 `digest-material-11321de331892daf77b4a57c3b843e745f411f0f96235835315444d9de21061c@1` · [一手原站](https://unidata.pro/blog/pico-4-ultra-for-egocentric-data-collection/)
 
-## 深度拆解与复核
-
 - ==Pico 4 Ultra多目数采架构是什么（核心定义）==：该方案是商用数据服务商 [Unidata](../entities/companies/Unidata.md) 基于消费级 XR 头显搭建的具身第一视角规模化数采产线，利用 `Pico 4 Ultra` 开放的后台并行录制权限与全身追踪能力，并可选叠加机载 `NVIDIA Jetson Orin` 与腕部双目相机实现兼顾移动操作与手部细节的低成本采集工作流。
 - 背景与归属：由商用 AI 数据采集与标注外包商 [Unidata](../entities/companies/Unidata.md) 发布（Production Workflow 技术披露），涉及头显硬件与 [Ouster (Stereolabs)](../entities/companies/Stereolabs.md) 工业相机的组合集成；文章带有明确的商业获客属性，用于向具身模型客户推广其现货数据集与外包数采服务。
 - 核心实证与边界：工程实测基于 4,050 小时商业采集成品（含 2,321 小时单头显方案与 1,729 小时多目方案，另附 1,000 小时 Robotic Household Activities Dataset），选型关键在于 `Pico 4 Ultra`（Snapdragon XR2 Gen 2、12 GB 内存、Wi-Fi 7）通过 `PXR_CameraImage` 可达 1280×960 / 89 fps 并支持 24 点全身追踪，避开了 Meta Quest 3（8 GB 内存、`PassthroughCameraAccess` 限 60 Hz）、Apple Vision Pro（受限 `Enterprise API`）与 Project Aria（仅限研究）的商用限制。本工作台核查确认，其腕部加装 `ZED X One GS` 与 `ZED X Mini` 后放弃硬件 genlock，改用每 500 ms 一次 WebSocket NTP 软件同步（典型偏差 2–3 ms、均值警告 6 ms、P95 报错 11 ms、起止漂移限 5 ms 内），且明确不交付世界系相机位姿与逐帧标注，在高速亚秒级抓握闭合瞬间存在时间与尺度折损，更适合充当高性价比原始视听与骨骼流供给（无法替代精密力控真值采集）。

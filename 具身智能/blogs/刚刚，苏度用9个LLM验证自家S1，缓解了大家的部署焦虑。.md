@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/04dc861a590afb6ffa80902924c70cbcc7493517f61eaddbbe87f68cb4ad747f) · 固定材料版本 `digest-material-04dc861a590afb6ffa80902924c70cbcc7493517f61eaddbbe87f68cb4ad747f@1` · [一手原站](https://www.sudo.ai/blog/sudo-skill-foundation-model) · [触发线索（天南具身公园）](https://mp.weixin.qq.com/s/6n83RMteb1zC-k6VQIMNdw)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==基础技能（Foundation Skills）是什么（核心定义）==：苏度科技（sudo robotics）提出的物理世界高频闭环短程操作原语层（S1），涵盖抓取、放置、插接、拧紧与柔性布料折叠等可泛化、可组合、可抗扰恢复的动作模块，通过视觉与力觉反馈在动作进行中实时纠偏，向上暴露统一边界框/目标点交接接口，实现与上层大语言模型（S2）解耦协同。
@@ -41,8 +39,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 <!-- primary-visual-gallery:end -->
 
 ### 核心机制与四项真实场景实证
-
-![机制横向对比：大模型直接控制机械臂 vs 大模型 + sudo 基础技能 vs 大模型 + 开源 VLA](assets/auto_04dc861a_matrix.svg)
 
 1. ==固定节拍无 LLM 自主闭环（电芯插装与高频物理抗扰）==
    - 苏度科技参照 1988 年 Hans Moravec《Mind Children》提出的感知运动悖论，将「无需深思熟虑的动作执行」抽象为具备可泛化（跨任务/物体/环境）、可组合（串联成复杂长程工序）与可靠（长时间稳定运行与抗扰恢复）三要素的基础技能（Foundation Skills），覆盖手办对插、传送带抓取玩具鞋与透明瓶、柔性叠布及装盒等刚柔对象。

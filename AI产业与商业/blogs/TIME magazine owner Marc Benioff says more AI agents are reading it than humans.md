@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505) · 固定材料版本 `digest-material-0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505@1` · [一手原站](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/yxndxNh5Rek)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==TIME 杂志 AI 代理流量与 Salesforce 生态转型（核心定义）==：TIME 杂志所有者兼 Salesforce CEO Marc Benioff 在 [Sources (Alex Heath)](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse) 专访（[YouTube Short 00:41:28 片段](https://www.youtube.com/shorts/yxndxNh5Rek)）中提出，AI 代理对媒体内容的读取量已超过人类读者，同时企业软件正通过 Slack 代理底座与自适应交互界面转向“live or living”动态形态。
@@ -50,8 +48,6 @@ origin_domain: "press"
    - 生态同台与资本预期：Benioff 在 Dreamforce 现场与 Sam Altman、Dario Amodei 及 Jensen Huang 同台，并预测 Anthropic IPO 有望为 Salesforce 带来数百亿美元级别（tens of billions）回报；节目亦触及 Silicon Valley 周期演进与 Hugging Face 近期收购案中的个人角色。
 
 ### 横向对比
-
-![机制横向对比：Salesforce / Slack + Anthropic (C… vs Microsoft + OpenAI 体系 vs 传统静态界面与人类阅读媒介](assets/auto_0c89fdf2_matrix.svg)
 
 | 维度 | Salesforce / Slack + Anthropic (Claudeforce) | Microsoft + OpenAI 体系 | 传统静态界面与人类阅读媒介 |
 | --- | --- | --- | --- |

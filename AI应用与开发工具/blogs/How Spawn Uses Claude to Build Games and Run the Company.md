@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f) · 固定材料版本 `digest-material-263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f@1` · [一手原站](https://www.youtube.com/watch?v=5SLCzk56hb8)
 
-## 深度拆解与复核
-
 ### Spawn 是什么（核心定义）
 
 - ==核心定义==：Spawn（官网 spawn.co）是由连续创业者 Jacob Sansbury 创立的浏览器原生多人游戏共创平台与 AI 原生软件组织样本；在产品层，创作者在已经在线的多人房间内与内置设计 Agent「Savi」（默认调用 Anthropic Claude Opus 5.5）对话即可实时生成并修改 2D/3D 世界、物理规则与脚本，把「搭建游戏」与「游玩试错」合并为实时试错的同一过程；在公司层，不足 10 人的核心团队以高强度模型算力替代传统部门扩张，将公司决策、客服、财务算力审计与引擎热更新直接交由具备独立生产部署密钥的具名 AI 实体（Gavi、Ravi、Mavi）与全量 Git 文本记忆系统协同运转。
@@ -71,8 +69,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
    - 最严峻的现实约束发生在 2026 年 6 月 12 日 17:21（《Entities: The New Work》记录）：美国政府向 Anthropic 下达出口管制指令后，Anthropic 立即关停了 Fable 5 服务，导致当时正在进行的 1,000 余个 Savi 游戏构建瞬间中断、16 个处理中缺陷悬置、Gavi/Ravi/Mavi 在句子中途静默，而团队切换至其他替代模型后均无法胜任原有工作流，整个版本迭代被迫暂停。这一一手记录清晰标明了「全员重度绑定单一前沿闭源模型」在供应链连续性上的单点脆弱性。
 
 ### 三、横向对比：AI 原生游戏引擎 vs 传统引擎外挂 AI vs 主流 AI 编程工具
-
-![机制横向对比：Spawn vs 传统引擎外挂 AI vs 通用 AI 编程栈](assets/auto_263ddec6_matrix.svg)
 
 | 对比维度 | Spawn（AI 原生多人共创平台） | 传统引擎外挂 AI（Unity / Roblox + 助手） | 通用 AI 编程栈（Cursor / Claude Code） |
 | :--- | :--- | :--- | :--- |

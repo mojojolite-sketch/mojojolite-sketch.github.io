@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/8630ed8d34d50e5dbc9bf1a070378b43969090d08af9cbae229640edd5ea1812) · 固定材料版本 `digest-material-8630ed8d34d50e5dbc9bf1a070378b43969090d08af9cbae229640edd5ea1812@1` · [一手原站](https://www.youtube.com/watch?v=MGs3DC7nwNM) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/cKVX8h_XdvXKuvrYNgw58w)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Real2Sim2Real 灵巧操作数据与硬件闭环是什么（核心定义）==：指围绕多指灵巧手（Robotic Hand）操作构建「人类真实示范采集—单目/多模态物理重建与动力学重定向—GPU 并行仿真训练—真机低惯量力控执行」的技术链路，旨在弥补纯视觉观测数据缺少接触力与物理可行性、以及传统高减速比机械手与人类手部之间的运动学与动力学本体鸿沟（embodiment gap）。

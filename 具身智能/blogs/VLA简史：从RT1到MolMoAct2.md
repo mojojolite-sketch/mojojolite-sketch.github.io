@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/337c8061044197579ff7f572a9c11aa6d2ca7b2e8d2cd1fb0e3e80ee95ddc2cc) · 固定材料版本 `digest-material-337c8061044197579ff7f572a9c11aa6d2ca7b2e8d2cd1fb0e3e80ee95ddc2cc@1` · [一手原站](https://arxiv.org/abs/2212.06817)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==视觉-语言-动作模型（VLA，RT-1 至 MolmoAct2）是什么（核心定义）==：将互联网尺度预训练的视觉-语言理解能力直接接入机器人底层闭环控制的多模态策略范式，技术机制从早期在单一 Transformer 内将 6-DoF 末端动作离散化为 256 个分桶词元（RT-1 / RT-2 / OpenVLA），演进为以视觉-语言模型作语义与空间骨干、外挂扩散或流匹配（Flow Matching）连续动作专家生成多步动作块（Octo / π0 / SmolVLA / MolmoAct2），并通过逐层 KV 条件注入与自适应深度缓存解决高频率灵巧操控与推理延迟矛盾。

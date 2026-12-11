@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/a9a0c7f0b641c24ae7d02b4233b17baaaeb6b162b4d4fb3764f4aa749fb83793) · 固定材料版本 `digest-material-a9a0c7f0b641c24ae7d02b4233b17baaaeb6b162b4d4fb3764f4aa749fb83793@1` · [一手原站](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) · [触发线索（Jim Fan）](https://blogs.nvidia.com/blog/2026/11/09/practice-makes-precise-corl/)
 
-## 深度拆解与复核
-
 - ==GR00T 2 CoRL 生态总览公告是什么（核心定义）==：本条目汇总 [Jim Fan](../entities/people/Jim%20Fan.md)（@DrJimFan）与 [NVIDIA](../entities/companies/NVIDIA.md) 在 CoRL 2026 面向开发者发布的通用机器人世界—动作模型（WAM）与仿真数据工具链总览，技术主线围绕基于 Cosmos 架构、用单一扩散 Transformer 联合预测未来视觉帧与电机动作的 GR00T 2 / Turbo，以及支持 20 步以上、5 分钟以上长程操作和 X-Adapt 跨本体迁移的全栈组件；同时与库内《Practice Makes Precise》《GR00T 2 Official Technical Release》及《GR00T 2: World-Action Model for Physical AI and Agentic Robotics》互补，重点厘清原巡检链接 404 纠偏、数据规模层级与生态交付进展。
 - 背景与归属：发布方为 [Jim Fan](../entities/people/Jim%20Fan.md) 与 [NVIDIA](../entities/companies/NVIDIA.md) GEAR Lab（CoRL 2026，奥斯汀，2026-11-09 至 11-12），官方同步在 Hugging Face 开源 10 万（100,000）小时第一视角人类视频数据集 PhysicalAI-Human-1M-100K，并绑定 Isaac Lab 3.0、Newton 多物理引擎、Video to Data、EgoHand、DexBench 与 VABAR 构成标准仿真评测管线。作为算力与芯片卖方，NVIDIA 免费开放部分人类视频、仿真器与权重预期的商业动机在于将大规模预训练算力留在自家云端 GPU，并将下游整机机载控制锁定于 Jetson Thor 与 Jetson Orin 双芯片生态。
 - Empirical 核心结果与实证边界：端侧实测显示，20 亿（2B）参数的 GR00T 2 Turbo 在[宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) Unitree G1 的机载 Jetson Thor 上以 124 ms 中位延迟脱离云端本地运行；核查同时厘清口径边界——Hugging Face 开源的 10 万（100,000）小时仅属内部 40.27 万小时人类视频预训练全集的首批子集，原巡检博文 URL 已 404 失效，且 GR00T 2 模型权重截至发布时尚未正式落地开源（官方预计 12 月开源），部分少样本高成功率结果亦包含预筛选任务口径约束。

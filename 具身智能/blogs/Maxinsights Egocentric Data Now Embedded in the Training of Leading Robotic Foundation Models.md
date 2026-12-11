@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/227c1724da57a7f3e5888e5d1fa96a76699a53c7809f1e936615c99ae5ab09bd) · 固定材料版本 `digest-material-227c1724da57a7f3e5888e5d1fa96a76699a53c7809f1e936615c99ae5ab09bd@1` · [一手原站](https://www.linkedin.com/pulse/maxinsights-egocentric-data-now-embedded-training-leading-myp4c)
 
-## 深度拆解与复核
-
 - ==Maxinsights 合作声明是什么（核心定义）==：这篇官宣稿（副标题：Datasets collected across six continents and powered by Maxinsights' engineering-led pipeline are helping train next-generation embodied AI systems）是硅谷具身数据基础设施商 Maxinsights（CEO 袁宇光 Yuguang Yuan）走出隐身模式前夕的首份公开技术合作宣言，首次确认其工程化第一视角人类操作数据集已嵌入湾区主流机器人基础模型预训练管线，并以 Genesis AI 旗舰灵巧操作基模 GENE-26.5 作为首个具名标杆案例。将该 2026-05 首发原件与 2026-09 [Beyond 1M Hours (MI-RSCH-001)](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、2026-10 [3000 万美元种子轮暨 MaxLoop/MaxGlove 发布](%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md) 纵向拉通，可追踪公司在 5 个月内从纯视频供应商向“三维几何 + 接触力”多模态物理状态基础设施商的演进轨迹。
 - 背景与归属：场景与利益披露（商业激励标注）：本文于 2026-05-18 由 Maxinsights 官方发布在 LinkedIn Pulse（`https://www.linkedin.com/pulse/maxinsights-egocentric-data-now-embedded-training-leading-myp4c`）并陈列于官网 `maxinsights.ai/research.html`（卡片标签：GENE-26.5 · COLLABORATION），同时披露早期机构股东为 Tola Capital。文章发布时间卡在核心客户 Genesis AI 官宣 GENE-26.5 一周之后，属于典型的供应链反向背书公关（借标杆模型确立湾区“默认数据底座”心智，并为后续 Peak XV 领投的 3,000 万美元种子轮造势）。
 - 核心实证与边界：全文确认了横跨六大洲分布式采集网搭建、Tola Capital 早期投资背书以及与 Genesis AI 围绕 GENE-26.5 合作落地三项核心事实，在 09 大结构化物理模态谱系中尚处于早期“自然场景第一视角高清视频 + 基础质检标准”交付阶段。口径边界在于：文中“支持湾区大多数基模开发者（supports the majority of foundation model developers in the Bay Area）”属定性商业宣称，原文未提供渗透率明细或模型消融增益，须结合后续披露的 30+ 付费客户、8 份经常性年框及前三大客户占 30% 营收等定量账本交叉审视。

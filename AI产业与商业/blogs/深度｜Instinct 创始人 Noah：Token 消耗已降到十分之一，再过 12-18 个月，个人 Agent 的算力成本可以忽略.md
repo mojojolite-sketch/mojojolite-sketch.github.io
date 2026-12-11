@@ -23,8 +23,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/17c2e1158792667a8fb66dbabdc44d3f17956d50c75e7749369fe9cf482d854f) · 固定材料版本 `digest-material-17c2e1158792667a8fb66dbabdc44d3f17956d50c75e7749369fe9cf482d854f@1` · [一手原站](https://www.davidsenra.com/episode/noah-shinn) · [触发线索（前排InFront）](https://mp.weixin.qq.com/s/S-UJiGCxwQlRlVXXv5iz6Q)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Instinct 个人 Agent 商业与交互范式是什么（核心定义）==：由前 Sierra 早期研究员 Noah Shinn 于 2025 年创立的消费级自主个人 Agent（法律主体 Spear Street Technology, Inc.），产品交互定位于「无新 App 的可信联系人」（直接嵌入 iMessage、WhatsApp、电话与电子邮件），底层依赖后台虚拟机（VM）、浏览器操作与批量异步 GPU 调度，试图通过「高可理解性产品手感 → 个人敏感数据授权信任飞轮 → 拒绝广告竞价、100% 站在用户侧的共享规模经济（Scale Economy Shared）交易履约」替代传统搜索框、比价网站与独立应用入口。

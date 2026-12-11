@@ -26,8 +26,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/4b3f65ebe4011ff1351df809d88bd804bf2981095101110cfe13b2fbd01c33b2) · 固定材料版本 `digest-material-4b3f65ebe4011ff1351df809d88bd804bf2981095101110cfe13b2fbd01c33b2@1` · [一手原站](https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Paul Stamets 药用真菌与菌丝体体系（以 FoTv 与 Agarikon 为核心）是什么（核心定义）==：指以应用真菌学家 Paul Stamets 及其创立的 Fungi Perfecti / Host Defense 体系为核心、基于无菌固态发酵糙米基质培育的多孔菌菌丝体制剂（代表组合为 Agarikon 即 Fomitopsis officinalis syn. Laricifomes officinalis 与 Turkey Tail 云芝即 Trametes versicolor syn. Coriolus versicolor 的复方 FoTv），旨在通过调节天然免疫应答与氧化还原稳态（包括上调 IL-1RA 拮抗 IL-1 轴、上下文依赖性调控 TLR 与 NF-κB 通路及螯合亚铁离子）降低疫苗急性反应原性并维持抗体持久度，但目前人体随机对照证据仍受限于结合抗体替代终点、微小亚组样本量及逐字口播与部分引文原文缺失。

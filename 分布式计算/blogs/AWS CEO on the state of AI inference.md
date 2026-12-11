@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 [本地原件归档](../../../raw/cd46a5fea7b43c9a32f101f5c3e03fdee8c5053b0dcf95966090b01140e4a806) · 固定材料版本 `digest-material-cd46a5fea7b43c9a32f101f5c3e03fdee8c5053b0dcf95966090b01140e4a806@1` · [一手原站](https://sources.news/p/aws-ceo-matt-garman-1-trillion) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/TSOaX8xHHUY)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==AWS 推理算力与全栈基础设施（核心定义）==：指 AWS 在 AI 从内容生成与对话走向长周期自主 Agent 阶段的战略与工程框架，核心机制是通过推理工作负载拉动仍在本地运行的核心企业系统上云，并以自研芯片 Trainium、Bedrock 多模型平台、阶梯式土地/电力资本开支与自动化推理（Automated Reasoning）数学证明护栏构建全栈服务能力。

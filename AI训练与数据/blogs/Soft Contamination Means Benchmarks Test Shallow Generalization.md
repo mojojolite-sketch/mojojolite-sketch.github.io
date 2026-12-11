@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/e3358442675af2da4244bccc079df8b73f210be1114ef661b2268ad5b34d6311) · 固定材料版本 `digest-material-e3358442675af2da4244bccc079df8b73f210be1114ef661b2268ad5b34d6311@1` · [一手原站](https://arxiv.org/abs/2602.12413)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本篇研究《Soft Contamination Means Benchmarks Test Shallow Generalization》（arXiv:2602.12413，v1 于 2026-02-12 提交，v2 于 2026-11-07 修订，录用于 40th Conference on Neural Information Processing Systems / NeurIPS 2026）由独立研究与咨询机构 Arb Research（并列一作 Ari Spiesberger、Juan J. Vazquez；合作者 Nicky Pochinkov、Peli Grietzer；联合导师 Gavin Leech）联合 Charles University（Tomáš Gavenčiak）与 University of Oxford（Nandi Schoots）完成。利益与激励边界上，Arb Research 主营 AI 泛化机制、评估方法与大数据管线研究（客户包含 Stripe、SCSP、LawZero、European Commission、Coefficient Giving、Schmidt Futures 等），并不出售预训练语料或托管大模型，其动机聚焦于揭示既有推理基准被「语义重复（Semantic Duplicates / SemDs）」混淆的方法论局限；论文依托 OLMo 3（Allen Institute for AI）开放权重与全量开放语料开展审计，致谢明确肯定 OLMo 团队对批评的开放回应并披露其已修复 ZebraLogic 精确漏题。全部实验代码以 MIT 协议开源于 GitHub（AriSpiesberger/Soft-Contamination-Prevelance），但不随库附带 260 GB 语料嵌入向量或模型权重。
 
 ### 一、定义框架与 260 GB 全链条语料审计管线

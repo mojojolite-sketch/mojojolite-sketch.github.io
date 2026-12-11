@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db) · 固定材料版本 `digest-material-16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db@1` · [一手原站](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Shaun Maguire X 声援与围绕 Jensen Huang 的舆论/治理事件是什么（核心定义）==：2026 年 11 月 Financial Times 披露美国情报机构怀疑 NVIDIA CEO Jensen Huang（Jen-Hsun Huang）卷入涉中国情报人员婚外情后，由硅谷风投/创始人公开声援、第三方社媒伪装账号协同放大与 NVIDIA 董事会先撤后复的合规重建三条平行线索构成的公司治理与芯片出口政治事件；其核心缺口在于 X 原生帖文受平台门控、The Washington Post 全文超时未取回，且 400+ 伪装账号网络的最终出资方至今未获披露。
@@ -58,8 +56,6 @@ origin_domain: "sec"
 - 持续调查与独立风控设置：2026-11-23 公告同时确认三项常设合规机制——① 针对近期“Huang 成为外国情报活动目标”的报道，此前由纯独立董事组成的调查委员会（已聘请独立法律顾问）将继续调查直至结案，Huang 全力支持并承诺配合；② 董事会近期新设纯独立董事组成的 National Security and Export Control Committee，并聘请具备国家安全经验的法律顾问与外部专家，统筹贸易合规与国安风险；③ 公司启动新设职位 Chief Compliance Officer（向 Nominating and Corporate Governance Committee 汇报）的招聘，并继续配合正在进行的政府调查与问询。
 
 ### 横向对比
-
-![机制横向对比：公开科技资本界 X 声援 vs 400+ 伪装账号协同网络 vs NVIDIA 董事会与 SEC 治理动作](assets/auto_16ccabe8_matrix.svg)
 
 | 维度 | 公开科技资本界 X 声援 | 400+ 伪装账号协同网络 | NVIDIA 董事会与 SEC 治理动作 |
 | :--- | :--- | :--- | :--- |

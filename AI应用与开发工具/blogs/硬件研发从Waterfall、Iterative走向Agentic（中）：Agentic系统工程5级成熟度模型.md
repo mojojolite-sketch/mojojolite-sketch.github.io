@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/31fe3786aef25500600b150e45fd859be5e92aa2ed180ec5510ff015d0bd1548) · 固定材料版本 `digest-material-31fe3786aef25500600b150e45fd859be5e92aa2ed180ec5510ff015d0bd1548@1` · [一手原站](https://www.flowengineering.com/blog/ai-handbook) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/IrKCwIEpq8V5m5rwOU8vkQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Agentic 系统工程 5 级成熟度模型是什么（核心定义）==：由工业软件公司 Flow Engineering 在《Agentic系统工程手册》及 Flow v3 发布矩阵中提出的复杂硬件研发能力演化框架（属于连接 PLM 上层项目管理与合规取证的 ALM 体系向自主智能体时代的延伸），将物理系统研发与变更验证划分为 0 级手动、1 级 AI 辅助、2 级 AI 原生、3 级 Agents（Skills 编码化）、4 级 Autonomous（事件驱动自治）与 5 级 Harness 工程六个递进阶位，核心机制是用连接需求、CAD、仿真、代码与测试的系统图谱（Systems Graph）及持续对齐流水线取代人工抽检，填补现代软件定义硬件跨子系统依赖爆炸与传统人工审查带宽严重失配的缺口。

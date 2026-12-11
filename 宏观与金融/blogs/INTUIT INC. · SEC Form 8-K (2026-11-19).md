@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/c278a1362d002c560f1195fa9fde27e6dac215a813805a400b5083e1ef7db199) · 固定材料版本 `digest-material-c278a1362d002c560f1195fa9fde27e6dac215a813805a400b5083e1ef7db199@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm)
 
-## 深度拆解与复核
-
 口径与利益：本报告为 Intuit Inc.（NASDAQ: INTU，CIK 0000896878）依据美国证券交易委员会 1934 年证券交易法向 SEC 提交的法定 Form 8-K（Item 8.01 与 Exhibit 99.01，审计机构 Ernst & Young LLP 于 2026-11-19 出具 Exhibit 23.01 同意函），不含前瞻盈利指引。本工作台核查确认：原巡检摘要将发布主体标注为 Bending Spoons 且触发通道指向 SEC EDGAR Archives，均属采集监控链路映射偏差；SEC EDGAR 仅作公开披露管道不予建档为公司实体，本文件法定披露主体应规范归属 Intuit Inc.（CIK 0000896878）。
 
 ### 一、业务切口与核心机制：同日剥离前的分部切分与商誉落袋

@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/f46a81203e06344908c8c1e1ea89d3e7547c25d1ae2ef093b989fbf87f041da5) · 固定材料版本 `digest-material-f46a81203e06344908c8c1e1ea89d3e7547c25d1ae2ef093b989fbf87f041da5@1` · [一手原站](https://sources.news/p/we-are-so-early)
 
-## 深度拆解与复核
-
 - 口径与利益：本篇直溯 [Sources (Alex Heath) 原文：We are so early（2026-11-14）](https://sources.news/p/we-are-so-early)；作者 Alex Heath 已从 The Verge 资深科技记者转任 Guy Oseary 执掌的风投机构 Sound Ventures 合伙人并兼主笔 Sources，本期基于旧金山（Eric Newcomer 主办的 Cerebral Valley 峰会及 KPMG Tech M&A 会议）与纽约创投圈一线走访成文。作为刚转入买方一线筛选早期标的的 VC 合伙人，Heath 有明显动机在高估值共识下对消费级 Agent 泡沫进行冷静祛魅并凸显早期窗口定位。
 
 ### 一、消费级 Agent 商业阶段判断与 B2B/B2C 结构性分化机制

@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a) · 固定材料版本 `digest-material-c8e48e375759284e4c8e4af372f9c2a00dd7445a1501c8a030f9b87f3e16a72a@1` · [一手原站](https://arxiv.org/abs/2611.30171v1)
 
-## 深度拆解与复核
-
 - ==Audio-Visual Rearrangement (AVR) 与 MAS 架构是什么（核心定义）==：Audio-Visual Rearrangement 将声源定位导航与室内物体重排合并为单轮语音驱动任务（唯一说话人仅在回合起点发声 1 次，移动机械臂须在 5,000 步内同时解出目标物体与交付方位并完成抓取递送）。论文基于 Qwen2.5-Omni-7B 旁路引入 Motion-Aware Spatial (MAS) Audio Encoder，从 16 kHz 双耳音频梅尔谱与耳间相位差提取初始空间声学特征，并利用 Motion Adapter 结合智能体移动相对位姿动态更新声源表征。
 - 背景与归属：口径与利益披露方面，本篇为高校联合学术预印本（arXiv:2611.30171v1），7 位作者中有 5 位来自中国农业大学（Ruohao Guo、Jiatong Ye、Chenwei Dong、Guangyao Li、Zhenbo Li，占 5/7），其余两位分别来自 MBZUAI（Jinxing Zhou）与 UC Berkeley（Dantong Niu）；Triage 自动线索曾误标为 Intel（系字符子串误匹配，正文单位不含 Intel）。项目虽声明即将开源代码与权重，但截至 2026-11-25 尚未正式释放，论文定位是在受控仿真基准中突出自提空间音频模块的增益。
 - Empirical 核心结果与实证边界：在 Habitat 3.0 与 SoundSpaces 2.0 构建的 400 条评测轨迹（200 seen / 200 unseen，涵盖 11 个未见场景、初始测地距离 2–25 m）上，本文全模型取得 Seen OSR 20.5%、Unseen OSR 17.0%（Unseen TSA 47.6%、CDSR 49.3%，平均步数 2,685.5），高于零样本 Qwen2.5-Omni（0.0%）、模块化语言智能体（Unseen 7.0%）及带真值场景图的 LLM Planner（Unseen 11.5%），并明显拉开单声道消融基线（Unseen OSR 3.5%）。实证边界在于，全部 150k 训练样本与评测均依赖 Qwen3-TTS 合成语音及「说话人全程静止」的仿真假设，未在真实物理噪声、复杂混响或移动声源真机上验证，且未见场景绝对任务成功率仍不足 18%。

@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8) · 固定材料版本 `digest-material-ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8@2` · [一手原站](https://www.pi.website/blog/pi-api-beta)
 
-## 深度拆解与复核
-
 - ==π0.7 + MEM 与 Pi API Beta 是什么（核心定义）==：Physical Intelligence（π）推出的 $\pi_{0.7}$ 与多尺度具身记忆（MEM, arXiv:2603.03596）及托管服务 Pi API Beta，旨在突破传统 VLA 仅依赖当前帧或数秒短窗、直接输入长视频又引发 Transformer $O(N^2)$ 算力膨胀的「短时记忆」瓶颈，同时打开具身基模的 API 化商业分发通路。技术上，MEM 融合短期高频视频编码器（应对机械臂瞬时视觉遮挡与空间动态）与长期文本语义记忆（压缩汇总已完成工序与工单阶段），并允许外部本体厂通过 Pi API 上传遥操作数据完成云端微调与跨本体推理。
 - 背景与归属：场景与利益相关标注——发布方为 Physical Intelligence 官方团队（Karol Hausman、Sergey Levine 等），MEM 论文入选 CoRL Spotlight，Pi API Beta 于 2026 年 10 月推出；作为商业基础模型实验室，其核心商业诉求在于模仿大模型时代的 OpenAI API 生态卡位，将 $\pi$ 系列确立为跨本体机器人的通用控制「大脑层」并吸引下游本体厂商回流数据。
 - Empirical 核心结果与实证边界：MEM 架构在厨房清理、多工序装配等连续长程操作任务中将连续执行跨度推升至 15 分钟；边界约束方面，官方宣传的跨本体泛化能力及云端 Pi API 方案仍需结合真实工位节拍与边缘端控制延迟独立审视（高频底层接触力控无法单纯依赖云端往返），且工业本体客户是否愿意把产线核心遥操作数据上传托管仍存在生态博弈。

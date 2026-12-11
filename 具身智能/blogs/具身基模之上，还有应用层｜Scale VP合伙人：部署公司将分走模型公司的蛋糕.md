@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/a910bfc982e0d464b5a9e05ffc6c21d8eb05030441d6c34564ebe20cc3c5269b) · 固定材料版本 `digest-material-a910bfc982e0d464b5a9e05ffc6c21d8eb05030441d6c34564ebe20cc3c5269b@1` · [一手原站](https://www.scalevp.com/blog/what-it-will-take-to-win-in-robotics)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==具身部署与应用层（Neo Systems Integrators）是什么（核心定义）==：指处于具身基础模型之上的工程交付与流程集成层，通过将通用视觉动作策略接入具体建筑动线、WMS 仓储系统、安全认证、保险与现场运维体系，把演示级（95% 可靠性）能力爬坡至客户签署多年期全额合同所需的五个九（99.999%）可用度并直接承接算账结果。

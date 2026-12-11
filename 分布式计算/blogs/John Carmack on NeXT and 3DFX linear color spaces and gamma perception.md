@@ -25,8 +25,6 @@ origin_domain: "x"
 
 [本地原件归档](../../../raw/0b565ddf78acaccdacffec3687aed1f268afaa5b2f0ca877d8791acd07d6905f) · 固定材料版本 `digest-material-0b565ddf78acaccdacffec3687aed1f268afaa5b2f0ca877d8791acd07d6905f@1` · [一手原站](https://x.com/ID_AA_Carmack/status/2122478083319992513)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本条为 John Carmack（@ID_AA_Carmack）于 2026-11-16 在 X 发布的独立历史技术复盘，直接引用图形学者 Fabien Sanglard（@fabynou）关于 1997 年 3DFX 1 输出色彩发灰原因的公开提问；Carmack 以当年 glQuake 主程亲历者身份坦承早期只顾追逐绝对帧率性能而忽略色域校正，无当期商业利益冲突。受 X 抓站限制，主帖正文与被引推文已完整落盘，154 条评论区回复仍标记为来源缺口。
 
 ### 一、硬件初衷与 4–6 bit 低位深量化陷阱

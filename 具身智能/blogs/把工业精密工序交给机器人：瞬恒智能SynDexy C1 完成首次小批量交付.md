@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/7f342000b78c8fc68f06d113f594351f758b8fe03cfbe1dcb2839122662e7c2e) · 固定材料版本 `digest-material-7f342000b78c8fc68f06d113f594351f758b8fe03cfbe1dcb2839122662e7c2e@1` · [一手原站](https://syndexy.tech/news/sycdexcyc1)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==SynDexy C1 是什么（核心定义）==：瞬恒智能（SynDexy）研发的双臂轮式灵巧操作人形机器人，以移动底盘搭配 22 DOF 上半身与自研指尖视触觉传感器，通过视触力三态融合模型 SynDexy M1 和 1 毫秒级运动控制，解决纯视觉方案在消费电子精密装配中因亚毫米级公差与接触力不可见导致的稳定性不足问题。
@@ -64,8 +62,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 - 边用边采数采体系：配套高精度多模态数据采集平台 SynDexy D1，支持开箱即用与数据自动推送，打通主流办公软件并在客户产线运行中持续采集真实工况轨迹用于模型迭代。
 
 ### 横向对比
-
-![机制横向对比：SynDexy C1 vs SynDexy TS-F30 / TS-C30 vs 相对纯视觉基线差异](assets/auto_7f342000_matrix.svg)
 
 | 维度 | SynDexy C1（整机本体） | SynDexy TS-F30 / TS-C30（视触觉传感） | 相对纯视觉基线差异 |
 | --- | --- | --- | --- |

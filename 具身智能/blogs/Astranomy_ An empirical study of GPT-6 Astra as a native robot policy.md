@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/975fa62146702379b0c069bb39a7c9e7face3177b9520f64fe19e5428d66601b) · 固定材料版本 `digest-material-975fa62146702379b0c069bb39a7c9e7face3177b9520f64fe19e5428d66601b@1` · [一手原站](https://research.nvidia.com/labs/srl/projects/astranomy/)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · RoboLab scene for ReorientJug](assets/auto_web_975fa621_fig1.webp)

@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70) · 固定材料版本 `digest-material-bf8683c611ec7a653656bc73a13ab5ab570a1fec585b839aebc237ec6721fa70@1` · [一手原站](https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB) · [触发线索（The a16z Show (a16z Podcast)）](https://www.youtube.com/watch?v=RwYz8XhZiu0)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · A computer screen shows a workspace instructing the use of an NGS Analysis plugin to exp…](assets/auto_web_bf8683c6_fig1.webp)

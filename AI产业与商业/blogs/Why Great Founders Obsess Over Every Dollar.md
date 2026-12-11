@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4) · 固定材料版本 `digest-material-fc6ab6f623630d7fe410b63586a97df19c63e78db53cf6885274c54ebe3f0af4@1` · [一手原站](https://www.davidsenra.com/episode/carl-pei) · [触发线索（Founders Podcast）](https://www.youtube.com/shorts/QhjdQypqnRg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本条短视频切片提炼的是「创始人现金痛感机制（An email for every expense）」——Nothing CEO Carl Pei 要求公司每一笔支出（低至 \$40 员工健身房报销）抄送其个人邮箱并坚持手动清理、故意拒绝交由 AI Agent 自动审批，以此用高频细颗粒现金反馈防止组织膨胀并倒逼运营效率。

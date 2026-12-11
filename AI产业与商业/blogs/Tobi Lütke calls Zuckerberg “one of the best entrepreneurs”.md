@@ -26,8 +26,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02) · 固定材料版本 `digest-material-b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02@1` · [一手原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/5yCDe6W4dPo)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：「Founder Slot（创始人席位）治权」指公司由创始人直接掌握战略拍板权与道德权威的治理形态——在 AI 模型半年一次范式迭代的竞争中，拥有创始人治权的企业（以 Mark Zuckerberg 掌舵的 Meta 与 Tobi Lütke 掌舵的 Shopify 为代表）能够绕开科层委员会阻力，快速决定开源核心资产（Meta 开源 Llama）或在训练受挫后立即重组研发团队，而 Shopify 则以开放结账 APIs、Shop Pay 与全员 Reflexive AI 制度承接外部代理流量。

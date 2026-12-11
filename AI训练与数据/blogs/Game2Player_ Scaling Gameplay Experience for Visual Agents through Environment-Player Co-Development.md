@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10) · 固定材料版本 `digest-material-872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10@1` · [一手原站](https://arxiv.org/abs/2611.24154v1)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本篇论文《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》（arXiv:2611.24154v1，2026-11-18 提交）由 UIUC（并列一作 Xirui Jiang、Yuxi Chen、项目负责人 Rui Yang，资深作者 Tong Zhang、Huan Zhang）联合 UC Santa Barbara（并列一作 Feng Luo、Shiyu Chang）、Georgia Tech、Northwestern University 与 IBM 完成，项目主页公布于 [game2player.github.io](https://game2player.github.io/) 并声明开放代码（github.com/game2player/Game2Player）与模型（huggingface.co/game2player）。激励与方法论立场上，作者团队着力解决「人工采集游戏轨迹成本高、纯视频学习缺乏动作标签且既有交互环境覆盖面窄」的数据基建瓶颈；由于团队自身并未直接发布通用大模型产品，评测重点集中在开源小参数 VLM（4B/9B）的轨迹蒸馏增益与跨基准迁移。
 
 ### 一、核心机制：Builder 与双玩家协同演化闭环

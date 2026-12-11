@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/72f6e21a179dcdbb9e32e3def7f66cba65c57c0cf232935d8802f4e52a989b81) · 固定材料版本 `digest-material-72f6e21a179dcdbb9e32e3def7f66cba65c57c0cf232935d8802f4e52a989b81@1` · [一手原站](https://a16z.com/investing-in-eka-robotics/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Eka Robotics 是什么（核心定义）==：Eka Robotics 是一家总部位于美国马萨诸塞州剑桥（Cambridge, Massachusetts）的灵巧物理智能公司，通过将视觉-力-动作（Vision-Force-Action，VFA）模型与定制力感知机械手协同设计（Co-Design），并在物理仿真器中运行大规模强化学习（Reinforcement Learning，RL），专门解决工业制造、电子装配与物流分拣中易碎品抓取、防滑调控及接触密集型插入（Contact-Rich Manipulation）的通用性-性能缺口。
@@ -67,8 +65,6 @@ Eka Robotics 采用物理仿真器中的大规模强化学习（Reinforcement Le
 工业自动化的评估标准集中于四项硬指标：每小时单位产出（units per hour）、报错率（error rates）、正常运行时间（uptime）与单件成本（cost per unit）。[Eka Robotics 官网](https://www.ekarobotics.com/) 与 [a16z 备忘录](https://a16z.com/investing-in-eka-robotics/) 披露，系统在实验室上料与料箱拣选任务中最高达到每小时 1,500 次抓取（人类作业速度的 2.5 倍），针对 1 kg 以下物体的抓取成功率超过 95%。如果该适应能力能够跨产线稳定兑现，制造企业引入新产品时将减少围绕特定零件重构夹具与重新编程的集成成本，拓展多 SKU、小批量与非结构化物料工位的经济可自动化边界。
 
 ### 横向对比
-
-![机制横向对比：Eka Robotics vs 传统结构化工业自动化 vs 人类遥操作模仿学习路线](assets/auto_72f6e21a_matrix.svg)
 
 | 维度 | Eka Robotics（VFA + 仿真 RL） | 传统结构化工业自动化 | 人类遥操作模仿学习路线 |
 | --- | --- | --- | --- |

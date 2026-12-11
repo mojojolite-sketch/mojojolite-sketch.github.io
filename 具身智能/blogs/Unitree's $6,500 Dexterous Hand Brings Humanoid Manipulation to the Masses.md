@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/1035e6c0fc005c84e88825dd2d9cf19386871fc71a9c99a9facb4128e854da50) · 固定材料版本 `digest-material-1035e6c0fc005c84e88825dd2d9cf19386871fc71a9c99a9facb4128e854da50@1` · [一手原站](https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇解析 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) 1:1 成人手尺寸五指灵巧手 Unitree Dex5-S 的定价与机械取舍——在 620 g 壳体内集成 22 个全部主动自由度、全关节可反向驱动与极限冲击扭矩保护，以 ¥39,900（约 \$6,500）将多指手单自由度采购门槛压至 ¥1,814，主攻科研与遥操数采生态。

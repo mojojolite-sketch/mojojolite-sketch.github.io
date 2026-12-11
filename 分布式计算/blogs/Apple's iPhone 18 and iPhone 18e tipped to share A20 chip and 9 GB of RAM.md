@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/195688e505120d222e403be8586f9cc5da058a7ed815fad3f8026c384cecf046) · 固定材料版本 `digest-material-195688e505120d222e403be8586f9cc5da058a7ed815fad3f8026c384cecf046@1` · [一手原站](https://x.com/mingchikuo/status/2070545159620809003) · [触发线索（Jeff Pu 蒲得宇 (@sssjeffpu) · X账号）](https://macdailynews.com/2026/12/01/apples-iphone-18-and-iphone-18e-tipped-to-share-a20-chip-and-9-gb-of-ram/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==iPhone 18 / 18e 9 GB 非对称 DRAM 与 A20 芯片分级方案是什么（核心定义）==：一项围绕 Apple 2027 年春季主流手机（iPhone 18 与 iPhone 18e）的端侧 AI 硬件架构与物料选型分析，核心机制是采用台积电（TSMC）2 nm 制程 A20 SoC 配合 6 颗 1.5 GB 晶粒组成的 9 GB 非对称 LPDDR 封装，以最低 BOM 增量支撑 iOS 27 Apple Intelligence 常驻内存需求，并与 12 GB Pro 旗舰线拉开车规/算力梯度。
 - 背景与归属：上游供应链信源为天风国际分析师郭明錤（Ming-Chi Kuo，2026-06-26 X/Medium）、广发证券（GF Securities）分析师蒲得宇（Jeff Pu，2026-07-31 与 8 月研报）及微博数码博主定焦数码（Fixed Focus Digital，2026-12-01 与 12-04），MacRumors 与 MacDailyNews 对其进行了同步汇总报道。场景与利益相关说明：郭明錤与 Jeff Pu 服务二级市场及机构买方，研究聚焦代工与存储晶粒 BOM；定焦数码属非官方爆料源；MacDailyNews 依赖 Substack 付费订阅及导购返佣；Apple 官方未证实任何 2027 年春季机型参数。

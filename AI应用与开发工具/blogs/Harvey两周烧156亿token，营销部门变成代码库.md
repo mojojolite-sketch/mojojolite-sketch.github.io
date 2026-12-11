@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/2d58c86bebb4f3c44a99e7695d299c97c06994b66e68fadc99c338ef8344ff89) · 固定材料版本 `digest-material-2d58c86bebb4f3c44a99e7695d299c97c06994b66e68fadc99c338ef8344ff89@1` · [一手原站](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Harvey Frontier Marketing Org 是什么（核心定义）==：Harvey 市场与开发工具团队构建的代理驱动（agent-powered）创意生产体系，通过 MCP（Model Context Protocol）将前沿模型接入 Figma、Figma Motion、Figma Weave、ElevenLabs 与内部代理平台 Spectre，并把品牌规范拆解为类似 AGENTS.md 的层级式组件真源库，将单条人工提示词调优转为可并发执行的发布片与客户定制演示视频管线。
@@ -58,8 +56,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 - 基于 Spectre 的 Slack 协同创作：Spectre 原为 Harvey 内部供工程师运行编程代理、供销售团队运行数据代理的平台。Shawn Farsai 与 Joey 将其指向品牌代码库与 Figma 文件后，Spectre 接入 Slack 频道充当创意代理——产品、法务、销售与市场成员直接在日常工作的 Slack 线程中发出调整指令，Spectre 在 Figma 中落盘修改并回复产出链接、改动明细以及需要人工确认的决策项。
 
 ### 横向对比
-
-![机制横向对比：早期手工提示词 / HTML+Markdown 路线 vs Harvey Figma-MCP 代理化生产体系](assets/auto_2d58c86b_matrix.svg)
 
 | 对比维度 | 早期手工提示词 / HTML+Markdown 路线 | Harvey Figma-MCP 代理化生产体系 |
 | --- | --- | --- |

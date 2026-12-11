@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/4f543ac50801f8f7bcbcca75a19c9d78d6859356a672752800002e123a139992) · 固定材料版本 `digest-material-4f543ac50801f8f7bcbcca75a19c9d78d6859356a672752800002e123a139992@1` · [一手原站](https://arxiv.org/abs/2612.10470v1)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. RoboCodeVerse generates sim-verified articulated assets as code, and policy…](assets/auto_pdf_4f543ac5_fig1.webp)

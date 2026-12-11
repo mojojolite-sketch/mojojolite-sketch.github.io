@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb) · 固定材料版本 `digest-material-81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb@1` · [一手原站](https://www.davidsenra.com/episode/vlad-tenev)
 
-## 深度拆解与复核
-
 - 口径与利益：本集为 [David Senra](https://www.davidsenra.com/) 于 2026-11-10 在同名深度访谈节目（Founders Podcast 姊妹频道）发布的专访（[davidsenra.com 单集页与 7.48 万字语音识别逐字稿](https://www.davidsenra.com/episode/vlad-tenev)），赞助方为 Ramp（Router，宣称降低 92% 模型推理成本）、AppLovin、WorkOS（提供企业级单点登录与 SCIM 等基础设施，客户含 Anthropic、OpenAI 与 Cursor）及 Deel（服务 Uber、DoorDash、Shopify 与 ElevenLabs 等超 4 万家企业）。受访者 Vlad Tenev（Vladimir Tenev）现任 Robinhood 董事长兼 CEO，自述聚焦 2021 年 GameStop 危机自救与个人创业动机叙事，天然淡化自身事前风控与清算模型缺陷及监管罚单背景，阅读时须结合 SEC 文件与国会调查交叉核验。
 
 ### 一、业务切口与核心机制：两次流动性死线、算法交易前传与「50 年遗产测试」

@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950) · 固定材料版本 `digest-material-a34091cccd6b4b980dc96557986262daa30f7473665b8bfedefdc9b15cdc1950@1` · [一手原站](https://www.davidsenra.com/episode/jacob-hirshman)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：Erebor（法定主体 Erebor Bank, National Association）是 2025 年 5 月发起、2026 年 2 月开业的美国新设（de novo）全牌照国民银行，通过「内部 50% 存贷比上限 + 自研 API-first 银行核心与承销软件 + OCC 许可的高流动性与虚拟资产托管合规框架」，为防务科技、AI 供应链及海外美元需求方填补硅谷银行（Silicon Valley Bank / SVB）与 First Republic Bank 倒闭后的美国专业科技银行缺口。

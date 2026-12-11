@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 
 [本地原件归档](../../../raw/53dac0d23eff2cfb41da09c75dd0f52b0fe5dd4e9fd5064e8df8fca433011cf8) · 固定材料版本 `digest-material-53dac0d23eff2cfb41da09c75dd0f52b0fe5dd4e9fd5064e8df8fca433011cf8@1` · [一手原站](https://www.youtube.com/watch?v=xE3ZtaomcxI)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本条为 2026-11-04 发布于 YouTube 频道 MTS（Monitoring the Situation，@mtsituation，视频时长 00:16:46）的访谈《Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill》，受访者 Charles O'Neill（即 Charlie O'Neill）曾联合创立模型后训练公司 Parsed（2025 年底被 Baseten 收购），现任 Baseten 联合研发负责人及旗下开放研究实验室 Baseten Base Labs 主理人。作为访谈当周（2026-11-03 至 2026-11-06）密集发布 Grid、Sandboxes 与 Serverless Loops 三大商业产品的开源推理与后训练基础设施厂商高管，O'Neill 具有明确的商业叙事动机：既需说服企业客户放弃“坐等明年闭源模型自主递归飞跃（fast takeoff）解决一切”的观望心理，又需证明“高质量 RL 环境构建 + 智能体执行沙盒 + 多模型路由”才是未来数年的真正稀缺瓶颈，恰好落入 Baseten 当周发布的新品矩阵。
 
 <!-- primary-visual-gallery:begin -->

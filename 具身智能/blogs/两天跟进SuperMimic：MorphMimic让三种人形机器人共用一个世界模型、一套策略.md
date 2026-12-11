@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/99cf9ef36e1e68da7d8c5b49db3399d0f4dfdbdd41a9d7953e035bf810f20d0e) · 固定材料版本 `digest-material-99cf9ef36e1e68da7d8c5b49db3399d0f4dfdbdd41a9d7953e035bf810f20d0e@1` · [一手原站](https://lzyang2000.github.io/morphmimic/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==MorphMimic（Morphology-Conditioned World Model and Policy Sharing Across Humanoids）是什么（核心定义）==：由 Caltech 与 Georgia Tech 联合提出的跨本体人形机器人全身运动追踪框架（基于可微世界模型系统 [SuperMimic](https://lzyang2000.github.io/morphmimic/) 扩展），通过规范关节与刚体映射（Canonical Joints & Tracked Bodies）、显式物理形态描述符（Morphology Descriptor）以及跨本体潜指令对齐（Latent Command Alignment），使 Unitree G1、AgiBot X2 Ultra 与 Booster T2 三款构型、质量、驱动参数与 IMU 安装位姿不同的人形机器人共用同一个可微世界模型（Shared World Model）与同一套全动作/五点追踪策略。

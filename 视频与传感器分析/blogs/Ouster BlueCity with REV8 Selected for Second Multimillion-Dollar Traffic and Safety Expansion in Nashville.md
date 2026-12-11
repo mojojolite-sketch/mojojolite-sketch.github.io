@@ -23,8 +23,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/aacfab87b88a6c0b5f2dc3890b4bf8ca60d4a613cecc50ea0614411786914e51) · 固定材料版本 `digest-material-aacfab87b88a6c0b5f2dc3890b4bf8ca60d4a613cecc50ea0614411786914e51@1` · [一手原站](https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - 事件与核心系统是什么（核心定义）：Ouster, Inc.（NYSE: OUST）面向城市智慧交通的 3D 数字激光雷达与边缘 AI 交通感知方案（BlueCity 边缘计算盒搭载 NVIDIA Orin AGX + 新一代 REV8 OS1 Max 传感器），在纳什维尔二期扩建中新增 100 个路口部署。

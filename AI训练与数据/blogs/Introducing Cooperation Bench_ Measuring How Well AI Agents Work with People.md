@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d) · 固定材料版本 `digest-material-f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d@1` · [一手原站](https://labs.scale.com/blog/cooperation-bench)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Cooperation Bench 与 AgentEnv 是什么（核心定义）==：Scale AI Labs（SEAL）于 2026 年 12 月发布的多方动态职场协作评测基准与开源强化学习（RL）环境体系。基准基于开源容器框架 AgentEnv（github.com/scaleapi/agentenv-framework）与 Daytona 沙盒算力，在模拟住宅物业管理公司 Star Property Management（位于德克萨斯州 San Antonio）内设置 75 项动态职场任务（覆盖 21 名内部员工、41 名外部联系人、2 个月运营历史与 11 个实时企业工具），要求智能体扮演指定员工，在仅能通过真实邮件/Slack 沟通且任务答案会在运行中途发生变化的前提下，经由协调他人与遵守权限红线完成终态交付。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 [本地原件归档](../../../raw/ce3af62c625f8a7d8303a80332b982f9fb344fc4f54c54d672d050af77f065c7) · 固定材料版本 `digest-material-ce3af62c625f8a7d8303a80332b982f9fb344fc4f54c54d672d050af77f065c7@1` · [一手原站](https://arxiv.org/abs/2611.30017v1)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本论文（arXiv:2611.30017v1，2026-11-23）由 AI 专家网络与后训练数据公司 Mercor（Jacob Cole、Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu、Jason Wei，2026 年 11 月刚完成 $750M D 轮融资、估值 $20B，Jason Wei 出任首席科学家）发布。利益归属上，Mercor 主营高门槛专家数据、验证器（已收购 Sepal AI、Deeptune 并参投 Daytona $60M B 轮）及长程评估业务，因此具备天然动机证明「低门槛短程静态题库与 LLM-as-a-judge 已失效，行业必须转向高工时专家级隐藏仿真评测」。论文以 CC BY 4.0 发布，并在 GitHub（Mercor-Intelligence/OpenWorldEngineer）与 Hugging Face（mercor/OpenWorldEngineer）以 Apache 2.0 协议完全开源代码、任务与完整评测轨迹（leaderboard 托管于 openworldengineer.mercor.com），附带防训练污染 canary 字符串。
 
 ### 一、OWE-Bench 任务架构与对抗筛选机制

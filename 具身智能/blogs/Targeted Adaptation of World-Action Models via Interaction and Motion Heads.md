@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/ff7d622f4791bab56341b057f6df31219081ab486834151f67646ca77ba4db42) · 固定材料版本 `digest-material-ff7d622f4791bab56341b057f6df31219081ab486834151f67646ca77ba4db42@1` · [一手原站](https://arxiv.org/pdf/2611.33963v1) · [触发线索（Roei Herzig）](https://arxiv.org/abs/2611.33963v1)
 
-## 深度拆解与复核
-
 ### 一、业务切口与核心机制
 
 ![原论文 p.1 · Figure 1. HeadLight: Targeted adaptation of WAMs via specialized attention heads. (a)…](assets/auto_pdf_ff7d622f_fig1.png)

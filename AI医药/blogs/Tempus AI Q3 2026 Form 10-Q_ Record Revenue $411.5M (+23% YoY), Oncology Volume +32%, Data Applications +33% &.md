@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/91f67bdda04982e44d24e03138a7128d1fc4d002a12a94c916937fdcb0df243a) · 固定材料版本 `digest-material-91f67bdda04982e44d24e03138a7128d1fc4d002a12a94c916937fdcb0df243a@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001717115)
 
-## 深度拆解与复核
-
 ### 导读与核心拆解
 
 - ==核心结论==：Tempus AI, Inc.（NASDAQ: TEM，SEC CIK 0001717115）2026Q3 Form 10-Q 与 Ex-99.1（11 月 2 日发布）展示了罕见的“诊断放量 + 高毛利药企数据授权双飞轮”——单季总营收 \$411.537M（+23% YoY），毛利率稳居 64.8%（\$266.701M），Data and Applications 同比增长 33% 至 \$108.1M（年初至今数据合同签约超 \$550M，多年度剩余履约义务 RPO 达 \$514.0M），全年营收指引上调至 \$1.60B–\$1.605B 且 Non-GAAP 营业利润实现转正（\$14.422M，Adj EBITDA \$25.6M）；==但穿透 10-Q 利润表与 Note 15/16 后可以发现关键质量预警：Q3 GAAP 净亏损能够收窄至 \$(14.851)M，核心依赖证券持仓（Recursion RXRX 与 Personalis PSNL）贡献的 \$42.773M 未实现公允价值浮盈掩护，同期核心 GAAP 营业亏损仍达 \$(56.864)M，且部分数据授权回款竟以关联方 Pathos AI 优先股或客户 RXRX 股票等非现金资产结算==。

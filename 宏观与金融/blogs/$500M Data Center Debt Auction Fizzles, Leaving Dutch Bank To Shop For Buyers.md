@@ -25,13 +25,9 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/575847fa45a7d97ae70b9f276716df88d074a8d8df3dd40bc04ea567fbd6cbc7) · 固定材料版本 `digest-material-575847fa45a7d97ae70b9f276716df88d074a8d8df3dd40bc04ea567fbd6cbc7@1` · [一手原站](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers)
 
-## 深度拆解与复核
-
 - 口径与利益：本稿穿透核查 Bisnow 记者 Matt Wasielewski 于 2026-11-23 发表的一手跟进报道《$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers》及其关联系列报道（Dan Rabb 与 Jon Banister 采写），上游核心交易动向转引自 Bloomberg 2026-11-20 报道（受 403 付费墙拦截，匿名交易知情人士未具名；ING 向 Bisnow 拒绝置评）。本次入库直接兑现本工作台 2026-11-06 在 [《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据中心债的价格》](../../分布式计算/blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md) 中设定的 11 月 19 日 BWIC 观测节点，检验「重定价压力是否由借户迁移扩散至银行损失及信贷供给」。
 
 ### 一、核心增量事实：11.19 BWIC 流拍与 HSBC 折价清仓 \$300M
-
-![机制横向对比：ING Groep N.V. 二级市场 BWIC vs HSBC 双边二级出清 vs 美国数据中心信用利差与权益连锁反应](assets/auto_575847fa_matrix.svg)
 
 1. ING 5 亿（\$500M）BWIC 流拍并转入逐笔双边洽谈：荷兰银行 [ING Groep N.V.](../../分布式计算/entities/funds/ING%20Groep%20N.V..md)（全球超 200 笔数据中心融资的头部牵头行）原计划通过罕见的纯数据中心贷款 BWIC（Bids Wanted In Competition，约 12 笔贷款、总面值 \$500M / 5 亿美元、单笔起投门槛 \$10M）一揽子出表。Bloomberg 2026-11-20 报道证实该拍卖已搁浅——整体需求冷淡，且针对新墨西哥州 Project Jupiter（与 [OpenAI](../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/OpenAI.md) 及 [Oracle](../../分布式计算/entities/companies/Oracle.md) 挂钩）2500 万美元（\$25M）切片的投标报价过低；同时因底层项目融资结构复杂、部分买方需更长尽调时间，ING 已放弃整体 BWIC，转向逐笔私下双边洽谈（individual deals），并在评估现有报价是否可接受。除 Project Jupiter 外，该 12 笔组合亦涵盖 Vantage、CyrusOne 开发的园区以及 2025 年 1 月白宫发布的德州 Stargate 项目相关债权。
 2. 银团底账与 HSBC 低于 90 美分清仓：Bisnow 系列报道补全了 Project Jupiter 的完整资本栈——该 1,400 英亩、远期最高 2.4–2.45 GW 园区由 [Blue Owl Capital](../../分布式计算/entities/funds/Blue%20Owl%20Capital.md) 旗下 Stack Infrastructure 开发，Blue Owl 投入 \$3B（30 亿美元）股权并向 20 家银行组成的大银团融得 \$18B（180 亿美元）建设期贷款（去年曾以代号 Project Miner 向贷款方推介）。2026 年 9 月 Oracle 因园区电力许可与燃气管道受阻发出不可抗力（Force Majeure）通知（若项目晚于 2028 年投运，协议条款允许 Oracle 最多顺延 3 年全额租金支付）后，参贷行 HSBC 随即在 11 月初以低于面值 90 美分（less than 90 cents on the dollar）的价格出清了 \$300M Project Jupiter 建设贷。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 [本地原件归档](../../../raw/4b5ed331910953c87142a936ddf6ce2e1b9a54579812c92bc2268546262153ed) · 固定材料版本 `digest-material-4b5ed331910953c87142a936ddf6ce2e1b9a54579812c92bc2268546262153ed@1` · [一手原站](https://arxiv.org/abs/2609.01481) · [触发线索（PaperWeekly）](https://mp.weixin.qq.com/s/wsLcCvkGFISGQA-owigZYQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Harness-of-Harness（HoH）是什么（核心定义）==：一种面向长程自主软件开发的元层多 Agent 编排框架，在不修改底层编码 Agent Harness（Codex CLI、OpenCode、Pi Coding Agent）与模型权重的前提下，将开发流程组织为持续迭代的「规划-编码-测试（Project Planner — Developer — QA Tester）」闭环，并在轮次边界显式传递软件工件状态与执行证据状态，以解决多日无人类干预开发中的需求遗忘、功能回归、停滞与过早宣告完成问题。

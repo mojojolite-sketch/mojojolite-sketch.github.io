@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/cb173a3693b8ec1a22f4212c2ed3d7874796878d7b0458316da45ca873647ba0) · 固定材料版本 `digest-material-cb173a3693b8ec1a22f4212c2ed3d7874796878d7b0458316da45ca873647ba0@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm) · [触发线索（Akamai Technologies, Inc.）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Akamai \$2.5B 可转债交割与期权价差对冲（核心定义）==：本件披露 Akamai Technologies, Inc. 在云基础设施重资产扩张与循环信贷收紧子公司资产抵押上限的约束下，于母公司层面发行双档 Rule 144A 无担保可转换高级票据，并同步嵌入看涨期权价差对冲（Convertible Note Hedge + Sold Warrants）以抬高实际转股稀释门槛，借低现金票息过桥资本开支高峰与短期旧债兑付。

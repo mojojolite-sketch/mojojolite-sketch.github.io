@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/4ac349de2158600222d0aa31727cd8746443d1b9128859ad25e6bc9e7bf10183) · 固定材料版本 `digest-material-4ac349de2158600222d0aa31727cd8746443d1b9128859ad25e6bc9e7bf10183@1` · [一手原站](https://www.unitree.com/dex5-s)
 
-## 深度拆解与复核
-
 - ==Unitree Dex5-S是什么（核心定义）==：Unitree Dex5-S 是宇树科技发布的 1:1 成人手尺寸 22 主动自由度（22 Active DoF）全直驱可反向驱动五指灵巧手，原生适配 G1 与 H1 腕部接口，通过取消欠驱动连杆与跨腕腱绳并在掌指内置微型减速器直驱，将单主动自由度采购成本压低至 ¥1,814，定位为高校与大模型团队采集灵巧操作真机数据的低门槛标准硬件。
 - 背景与归属：由 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) 官方发布（利益立场为以低关节单价绑定科研与具身算法生态），关联参考主体包括 [Sharpa](../entities/companies/Sharpa.md) · [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) · [Physical Intelligence](../entities/companies/Physical%20Intelligence.md)。
 - 核心实证与边界：官方起售价 ¥39,900（海外约 6,500 美元），整手自重 620 g，峰值功率 200 W；工程取舍表现为相对前代 1.1 kg 的 Dex5-1P 大幅减重，同时将 94 点触觉阵列剥离至高配 Dex5-S Pro 版，并将握持负载从 3.5–4.5 kg 下调至持续 1 kg / 峰值 2 kg（单指尖力约 10 N）。商业落地边界在于 322.6 W/kg 掌内高热功率密度与未公开的额定循环寿命（参考同构直驱 Wuji Hand 约 30 万次寿命在高频工业拣选中约合 1 个月损耗），当前主要服务于科研与数采耗材场景（尚不具备替代产线气动夹爪的耐久条件）。

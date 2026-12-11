@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/33aa680fa2095f7cb9e2c9bd823fd4049c1e54672638fd4a862e482bfbb1a9a2) · 固定材料版本 `digest-material-33aa680fa2095f7cb9e2c9bd823fd4049c1e54672638fd4a862e482bfbb1a9a2@1` · [一手原站](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==多源物理智能与具身系统合辑是什么（核心定义）==：本条合辑归档自五家机构的一手公开材料，覆盖两条主线：一是以隐式潜空间表征（西湖大学 / 西湖数智 Awomo）与视触力三态融合（瞬恒智能 SynDexy C1）切入通用推理与工业精密装配；二是以标准化物理评测工具链（Robocurve）配合低成本可复现开源机械臂与世界动作模型（MakerMods + Dream-1），外加消费级情感陪伴终端（OlloBot OlloNi SS1），共同指向具身智能从演示视频走向可量化评测与产线/家庭验证的工程瓶颈。

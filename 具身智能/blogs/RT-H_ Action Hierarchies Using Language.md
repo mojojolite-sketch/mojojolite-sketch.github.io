@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/84a5425857072cb7c09545b1a2716d8e3bb67d092b715e8c0132d1e0af551fcc) · 固定材料版本 `digest-material-84a5425857072cb7c09545b1a2716d8e3bb67d092b715e8c0132d1e0af551fcc@1` · [一手原站](https://arxiv.org/abs/2403.01823v2)
 
-## 深度拆解与复核
-
 - ==RT-H 是什么（核心定义）==：RT-H（Action Hierarchies Using Language）是 Google DeepMind Robotics 与 Stanford University 在扁平自回归 VLA（RT-2，55B PaLI-X）遭遇跨任务泛化与遥操作纠偏瓶颈后提出的分层具身架构（对应 2024→2026 具身智能 S2→S1 演化谱系），通过「中间动作抽象层 + 9 维本体自动标注动词 + 在线语言纠偏」与双层查询分解，将“抓可乐罐”与“倒杯子”等异构高层语义任务压缩进共享的低层运动空间。
 - 背景与归属：口径与利益披露：一手来源为 [arXiv:2403.01823v2 (HTML 全文)](https://arxiv.org/html/2403.01823v2) · [arXiv 摘要页](https://arxiv.org/abs/2403.01823v2) · [RT-H 官方项目主页](https://rt-hierarchy.github.io/)；由 Google DeepMind Robotics 与 Stanford University 联合团队（Suneel Belkhale、Tianli Ding、Ted Xiao、Pierre Sermanet、Quan Vuong、Jonathan Tompson、Yevgen Chebotar、Debidatta Dwibedi、Dorsa Sadigh）于 2024-03-04 UTC 提交 v1、2024-06-01 UTC 修订 v2（Mar / Jun 2024；DOI 10.48550/arXiv.2403.01823，DataCite），学科归类为 cs.RO / Robotics 与 cs.AI（Artificial Intelligence）。页面提供 PDF、HTML、TeX 源码与 BibTeX，但 Google DeepMind 未在 Code / Hugging Face Spaces / Replicate / DagsHub / CatalyzeX / ScienceCast 等区域开放模型权重或数据集（引用演化可通过 Litmaps、Connected Papers、Google Scholar、Semantic Scholar、CORE、SciX、Smart Citations Explorer 检索）；作为承接 RT-2（55B PaLI-X）的路线研究，实验全部基于内部专用移动操作器与自有 100K Kitchen+Diverse 数据集，部分图注与定量对比服务于论证「语言动作中间层优于扁平 VLA 与遥操作纠偏」。
 - Empirical 核心结果与实证边界：在 8 项高难度真机操作基准上，RT-H 平均成功率较扁平 RT-2 提升 15 个百分点（40% vs 25%），且每任务仅需 30 条键盘或语音纠偏示范即可将成功率推升至 63%（较暴跌至 13% 的遥操作基线 RT-2-IWR 高出 50 个百分点）；但以 2026 年 WAM / GR00T 2 / π0.7 + MEM 的演进视角审视，其「9 维离散规则动词 + 55B 自回归词表双查询」范式存在工程天花板——语言短语无法传递力矩、速度与多分钟状态记忆，异步单步缓存也难以承接 50–1,000 Hz 的接触密集控制闭环。

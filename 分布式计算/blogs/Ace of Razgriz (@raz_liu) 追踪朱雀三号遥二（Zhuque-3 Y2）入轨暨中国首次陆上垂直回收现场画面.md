@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/f2bd57f79f3c613ed8edc158217f3378581c59b7f7fe29e1f5fbc05d1e438a92) · 固定材料版本 `digest-material-f2bd57f79f3c613ed8edc158217f3378581c59b7f7fe29e1f5fbc05d1e438a92@1` · [一手原站](https://x.com/raz_liu/status/2089861699444801785)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==朱雀三号遥二（Zhuque-3 Y2）暨中国首次陆上垂直回收观测记录是什么（核心定义）==：这是航天发射开源观测账号 Ace of Razgriz (@raz_liu) 在 X 平台发布的现场观测追踪记录（[X 原帖](https://x.com/raz_liu/status/2089861699444801785)），围绕蓝箭航天（LandSpace，[官网](https://www.landspace.com/)）朱雀三号遥二（Zhuque-3 Y2 / ZQ-3）两级单芯级不锈钢液氧甲烷（LOX/methane）运载火箭的入轨发射，记录一子级展开着陆腿在甘肃民勤戈壁回收场软着陆的中国首次轨道级火箭陆上垂直回收现场与飞控画面，并结合 2026 年同期中国可复用火箭公开任务多源事实核查校准工程参数与同行进展。

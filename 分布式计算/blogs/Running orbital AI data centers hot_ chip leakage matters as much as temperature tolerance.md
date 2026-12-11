@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/e3bd3a924f5a667c26f8f6b4e55f54bbec4b620f179d019b4a5592921feb3ba6) · 固定材料版本 `digest-material-e3bd3a924f5a667c26f8f6b4e55f54bbec4b620f179d019b4a5592921feb3ba6@1` · [一手原站](https://www.researchgate.net/publication/406874564)
 
-## 深度拆解与复核
-
 ==场景与利益披露==：本文《Running orbital AI data centers hot: chip leakage matters as much as temperature tolerance》（ResearchGate 406874564 / Research Square Preprint DOI 10.21203/rs.3.rs-11473415，2026 年 10 月发表、本库索引日期 2026-11-15）由独立研究者 Jiawei Jing（任职于日本千叶 Makuhari Development Corporation）撰写。相比商业航天公司或太空算力初创企业倾向展示「高工作温度按 Stefan-Boltzmann T^4 定律压缩散热翼」的理想上限，该研究以半导体器件热漏电反馈为核心约束构建闭合质量模型，视角偏向系统物理纠偏。
 
 ### 一、 闭合在轨质量模型与 90% 减重抵消机制拆解

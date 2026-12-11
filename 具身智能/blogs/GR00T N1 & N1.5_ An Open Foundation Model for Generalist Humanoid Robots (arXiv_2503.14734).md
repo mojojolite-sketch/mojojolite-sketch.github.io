@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/c9a0741e776758e779354cc88a1fd8559e8046bff55f8b58cd12e7937629373e) · 固定材料版本 `digest-material-c9a0741e776758e779354cc88a1fd8559e8046bff55f8b58cd12e7937629373e@2` · [一手原站](https://arxiv.org/abs/2503.14734)
 
-## 深度拆解与复核
-
 ### 一、 场景与利益标注及一手技术报告身份穿透
 
 - ==GR00T N1 & N1.5 是什么（核心定义）==：GR00T N1 及其迭代版本 N1.5 是 NVIDIA GEAR Lab 发布的通用人形机器人开源基础模型，采用“慢思考视觉—语言主干 System 2（Eagle-2/2.5 VLM）+ 快思考连续流匹配动作专家 System 1（DiT）”双系统解耦架构，配合跨形态 MLP 状态/动作编解码器与三层异构数据金字塔（互联网/人手视频、仿真合成数据、真机轨迹），在实时端到端延迟约束下实现跨本体连续动作生成。

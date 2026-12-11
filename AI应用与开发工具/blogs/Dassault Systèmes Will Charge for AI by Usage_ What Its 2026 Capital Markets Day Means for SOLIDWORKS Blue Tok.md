@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/db0565016ac2617d64c4cc93fa0c08a140ce11831086b7cfac6ba6c36b6815a4) · 固定材料版本 `digest-material-db0565016ac2617d64c4cc93fa0c08a140ce11831086b7cfac6ba6c36b6815a4@1` · [一手原站](https://www.3ds.com/store/blue-tokens) · [触发线索（SolidBoris）](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Dassault Systèmes 用量计费与 Blue Tokens 是什么（核心定义）==：Dassault Systèmes 在 2026 Capital Markets Day 确立的「席位许可 + AI 按用量叠加计费」商业化框架，以及已在 SOLIDWORKS Design 中落地的预付费租户共享计量包机制（通过 AURA、LEO、MARIE 等 Virtual Companions 执行工程技能并产生输出时按任务复杂度扣减，用以将工业 AI 算力与工程交付价值从固定席位费中拆分计量）。

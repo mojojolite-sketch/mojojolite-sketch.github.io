@@ -25,8 +25,6 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef) · 固定材料版本 `digest-material-ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef@1` · [一手原站](https://roboticsconference.org/information/cfp/)
 
-## 深度拆解与复核
-
 - ==RSS 2027 CfP是什么（核心定义）==：RSS 2027 官方征稿章程首次推行「两阶段导师制（Two-Stage Shepherding）」与契约式实验评审，将方法论立项与最终实验补充拆分并引入 Extension Charter，旨在应对大模型普及引发的投稿洪峰及单轮截稿下「重刷榜、轻实验设计」的行业通病。
 - 背景与归属：场景与利益披露：本文为 Robotics: Science and Systems（RSS 2027，将于 2027 年 7 月 6–11 日在希腊雅典 Athens, Greece 举办）Program Committee 与 Organizing Committee 发布的官方 Call for Papers（Role=Data）。作为与 CoRL 并列具身智能与机器人系统领域审稿门槛最高的顶会，本规则体现官方应对投稿过载与学术诚信风险的治理立场。
 - 核心实证与边界：制度规定 Stage 1 扩展摘要于 2026 年 12 月 4 日 AoE 截稿（限 5 页正文与 1 页参考文献），2027 年 2 月 26 日由审稿人与领域主席签发 Extension Charter 锁定补充实验契约，Stage 2 终稿于 2027 年 4 月 16 日 AoE 截稿（正文上限 8 页）；同时明确严谨证伪假设所得的阴性结果免于单纯拒稿，录用论文随文公开审稿人与领域主席署名（Signed Reviews），自动化校验发现虚假参考文献即直接桌拒（Desk Rejection）。执行边界在于盲审阶段禁止一切外部链接并原则锁定 Stage 1 作者名单，新注册无机构邮箱账号须经历最长 2 周人工审核。

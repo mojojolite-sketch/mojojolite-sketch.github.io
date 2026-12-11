@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654) · 固定材料版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1` · [一手原站](https://research.nvidia.com/labs/gear/gr00t-2/)
 
-## 深度拆解与复核
-
 - ==GR00T 2 是什么（核心定义）==：英伟达推出的具身基础模型，以 Cosmos-Predict2.5-2B 统一序列世界—动作模型（WAM）取代前代 N1/N1.5 的静态 VLM 特征拼接动作头架构，在 402,730 小时第一视角无标签人类视频（占 92.3%）、23,500 小时真机遥操作与 10,184 小时 UMI 手持数据上联合训练。模型通过动作 Token 定向预测未来帧并在纯视频样本上屏蔽动作流匹配损失，绕开离线逆动力学伪标签误差；端侧版 GR00T 2 Turbo 冻结 Wan 2.2 VAE（4×16×16 压缩）将空间视频 Token 减至 1/4，输出 80 步动作块驱动 50 Hz 全身控制。
 - 背景与归属：由 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md)（[NVIDIA](../entities/companies/NVIDIA.md) 旗下，[Jim Fan](../entities/people/Jim%20Fan.md) 与 [Yuke Zhu](../entities/people/Yuke%20Zhu.md) 领衔，骨干含 [Joel Jang](../entities/people/Joel%20Jang.md)、[Seonghyeon Ye](../entities/people/Seonghyeon%20Ye.md)、[Yunhao Ge](../entities/people/Yunhao%20Ge.md)）于 CoRL 2026 发布（项目页 `https://research.nvidia.com/labs/gear/gr00t-2/`，代码主仓 `NVIDIA/Isaac-GR00T`，开源 Human-1M 首批 100,000 小时子集与 Flora-Rewarder-27B，模型权重计划 2026 年 12 月开源）；硬件与生态涉及 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md)、[Sharpa](../entities/companies/Sharpa.md) 与 [Physical Intelligence](../entities/companies/Physical%20Intelligence.md)。信源属第一方技术发布，其开源数据、模型与仿真工具链服务于云端 H100/B200 训练集群及端侧 Jetson Thor + Jetson Orin 双芯片参考架构生态绑定。
 - Empirical 核心结果与实证边界：GR00T 2 Turbo 在机载 Jetson Thor 上以 124 ms 中位延迟输出 80 步动作块并联动 Jetson Orin 上的 SONIC（50 Hz）全身控制，X-Adapt 少样本适配在 50 项任务上报告 5-Shot 95% 成功率。实证边界在于该 95% 指标仅统计预筛选 ≥80% 可学任务子集，且基于像素空间预测的世界模型仍存在接触后微米级六维力控盲区，尚未开源的模型权重与高算力门槛亦限制第三方独立复现。

@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/0833b2b3bceff769aa1045388cde59de16d88e32af23f04e2e88b46f55dfc1d9) · 固定材料版本 `digest-material-0833b2b3bceff769aa1045388cde59de16d88e32af23f04e2e88b46f55dfc1d9@1` · [一手原站](https://arxiv.org/abs/2611.12806) · [触发线索（天南（天南具身公园））](https://mp.weixin.qq.com/s/h7zWcRKwywqqPlog3DGRCg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==LingBot-Touch 是什么（核心定义）==：LingBot-Touch 是蚂蚁灵波（Robbyant）推出的跨传感器即插即用触觉基础模型（[arXiv:2611.12806](https://arxiv.org/abs/2611.12806)），通过标准指尖球面几何接口与分传感原理分词器，将压阻、霍尔磁与视触觉三类异构传感器信号映射到同一隐空间，基于 Tactile-JEPA 时空掩码潜变量预测提取可复用接触表征，使冻结的 5.46M 参数编码器可直接作为视觉-触觉表征模块接入 Diffusion Policy、pi0.5、LingBot-VLA 与 T-Rex 等下游策略。

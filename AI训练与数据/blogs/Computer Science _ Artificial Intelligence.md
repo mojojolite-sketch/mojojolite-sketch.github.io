@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/c734b2a7a3ca3857a4023c98900d75deba6a2eafebc16e56e11fa0e998627a90) · 固定材料版本 `digest-material-c734b2a7a3ca3857a4023c98900d75deba6a2eafebc16e56e11fa0e998627a90@1` · [一手原站](https://arxiv.org/abs/2609.29429)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1: One Jev call per item ranks most alignment failures well. Each row is a fai…](assets/auto_pdf_c734b2a7_fig1.webp)

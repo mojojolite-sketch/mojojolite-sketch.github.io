@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "high_radix
 
 [本地原件归档](../../../raw/2e2bd5a70300d763f4c6aaa59a9fc59980fe8bd3024ecd8d96f2b16bb44418b0) · 固定材料版本 `digest-material-2e2bd5a70300d763f4c6aaa59a9fc59980fe8bd3024ecd8d96f2b16bb44418b0@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001596532)
 
-## 深度拆解与复核
-
 ### 导读与核心拆解
 
 - ==核心结论==：Arista Networks, Inc.（NYSE: ANET，SEC CIK 0001596532）2026Q3 财报（11 月 3 日 Ex-99.1 与 11 月 4 日 Form 10-Q）交出了 AI 以太网后端（AI Fabrics）兑现拐点——单季营收 \$3,657.6M（+58.5% YoY，产品营收 \$3,190.0M、服务 \$467.6M），GAAP 营业利润 \$1,642.4M（营业利润率 44.9%，Non-GAAP 49.1%），Q4 营收指引跳升至 \$3.9B–\$4.0B；==更实质的先行信号藏在 10-Q 资产负债表与 Note 4 中：递延收入（Deferred Revenue）攀升至 \$6,839.5M（其中一年内流动部分 \$5,102.2M），账外不可取消采购承诺（Purchase Commitments）达到惊人的 \$11.4B（一年内交货占 \$9.3B），说明超大客户已用真金白银锁定 2027 年上游高基数交换机芯片与整机产能，不过需留意“FY27 约 \$18.5B（AI Fabrics 约 \$7B）”的展望口径仅现身管理层电话会议，并未写入 Form 10-Q 或 8-K 书面新闻稿==。

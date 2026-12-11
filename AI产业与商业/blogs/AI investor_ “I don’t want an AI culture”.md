@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528) · 固定材料版本 `digest-material-af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528@1` · [一手原站](https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/WJc4B5VD88Q)
 
-## 深度拆解与复核
-
 - 口径与利益：本条原卡片为 Alex Heath 主理播客 Sources（2026-11-30 拆出 YouTube Short 切片 WJc4B5VD88Q，原节目赞助商包括 Atlassian、Granola 与 Mercury，本集于 2026-11-03 在 [sources.news 原站](https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet) 首发《A quiet investor’s $10 billion bet on AI, chips, and defense》）。受访者为达拉斯成长期基金 Disruptive 创始人兼 Groq 执行主席 Alex Davis。由于 Davis 刚完成 100 亿美元新基金募集并亲自接管 Groq 推理云运营，且这是其首次接受播客专访，其论述天然带有为大额集中押注模型背书、区隔传统硅谷 VC 叙事并向 LP 展示风险控制纪律的立场动机；此外，原站完整逐字稿位于 Substack 付费墙后，YouTube Short 亦受机器人验证拦截，以下事实均基于原站免费精华全文（4,148 字符）及公开 13 章节索引（00:00–01:03:14）交叉核定。
 
 ### 一、业务切口与核心机制：100 亿美元集中支票、管理费解绑与“非 AI 文化”的人力边界

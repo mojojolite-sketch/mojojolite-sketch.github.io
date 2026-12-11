@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 [本地原件归档](../../../raw/fca947a738c17591c791a6746aef60e1b8e1b69c9c6b43bef1d16ae47b0da3ca) · 固定材料版本 `digest-material-fca947a738c17591c791a6746aef60e1b8e1b69c9c6b43bef1d16ae47b0da3ca@1` · [一手原站](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/mqUyhL49_N31gMNQ7GXz-Q)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==AI 仿真方程逆向重构实验是什么（核心定义）==：伦敦物理 AI 公司 [PhysicsX](../entities/companies/PhysicsX.md) 在法国航空航天发动机巨头赛峰旗下研发中心 [Safran Tech](../entities/companies/Safran%20Tech.md) 牵头发布的 PLAID 物理机器学习基准中，利用代码实验 Agent（Composer 2.5 Fast）协同高推理大模型（Opus 5 / Sonnet 5）担任计算力学顾问，仅凭 500 组含载荷、网格与材料标量的仿真训练样本，在完全隐藏本构方程的前提下自动提出物理假设并迭代编写 Python 有限元脚本，最终以 10^-8 级误差完全复现闭源商业求解器 Z-set 的物理计算结果并在 Tensile2D 榜单取得零误差排名第一。

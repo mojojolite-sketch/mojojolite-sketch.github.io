@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/e78fd425cbe6b7f13e7c1ce42bcacf06f46236b51908735364feb0aba0e63100) · 固定材料版本 `digest-material-e78fd425cbe6b7f13e7c1ce42bcacf06f46236b51908735364feb0aba0e63100@2` · [一手原站](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) · [触发线索（The a16z Show）](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets)
 
-## 深度拆解与复核
-
 - 口径与利益：原始线索将 [a16z Growth《The $1 Trillion AI Buildout | State of Markets》（2026-09-30）](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/)（主讲 David George、Sarah Wang、Alex Immerman、Santiago Rodriguez）与前 VMware CEO Raghu Raghuram 联合 Ben Horowitz、Martin Casado、David George 录制的《[AI, Robotics, and the Rebirth of Infrastructure（2025-10-27）](https://a16z.com/podcast/raghu-raghuram-ai-robotics-and-the-rebirth-of-infrastructure/)》合并整理。作为一级市场最大规模的 AI 算力、机器人与企业应用投资方，a16z 在[《State of Markets》88 页完整报告（2026 年 9 月）](https://a16z.com/state-of-markets-report-2) 中天然具有论证「万亿美元 CapEx 并非泡沫且重资产与 Agent 基础设施将持续重估」的商业激励，下文先拆解万亿基建与系统软件重构机制，再对关键口径做原位核查。
 
 <!-- primary-visual-gallery:begin -->

@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d) · 固定材料版本 `digest-material-db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d@1` · [一手原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md)
 
-## 深度拆解与复核
-
 - ==Machenta VDA 是什么（核心定义）==：Machenta 提出的 Vision-Demo-Action（VDA）即时机器人学习架构，在预训练期完全依靠仿真器构造跨任务与任务内高随机分布学习「如何从示范推断策略」，部署新任务时仅需 1 次真实示范配合连续图像流端到端输出动作，无需触发权重微调即可跨 6 种本体与 4 类示教接口迁移。
 - 背景与归属：本条目依托无利益绑定的第三方开源工程笔记 `ImChong/Robotics_Notebooks`（2026-11-17 更新），并与 Machenta 官方博客（2026-10-27）及直系学术前作 Instant Policy（[arXiv:2411.12633](https://arxiv.org/abs/2411.12633)）三方交叉审计；底层测试成绩来自 Machenta 官方宣传页，ImChong 与本工作台核查均采用工程可验收视角剥离公关包装。
 - Empirical 核心结果与实证边界：本工作台核查确认，VDA 在 3 项自复位刚体基础任务 1 小时连续压测中记录到积木入碗 74/74（100%）、螺丝刀往返交接 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，后者的 2 次失败源于碰撞与运动学受限，说明策略仍缺少全身主动避障边界；此外截至 2026-11-17 官方未公布任何代码、模型权重、网络参数量、控制频率（Hz）及动作空间细节（且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声），现阶段仅适合作纯仿真上下文学习演示案例，尚不具备工业精密产线可复现交付依据。

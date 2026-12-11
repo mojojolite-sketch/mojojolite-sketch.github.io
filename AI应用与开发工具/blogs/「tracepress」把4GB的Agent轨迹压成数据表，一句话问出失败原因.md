@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 [本地原件归档](../../../raw/fab00eec4c76c1e76856df81c295a7653228f2b784192214cc745ae4f4d79c0c) · 固定材料版本 `digest-material-fab00eec4c76c1e76856df81c295a7653228f2b784192214cc745ae4f4d79c0c@1` · [一手原站](https://noahziems.com/trace-science) · [触发线索（无尽前沿 Endless Frontier）](https://mp.weixin.qq.com/s/bNXGkRZ-xrsK3YEVM4KDNQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==tracepress 是什么（核心定义）==：[tracepress](https://github.com/Ziems/tracepress) 是由 Noah Ziems 开源的 Python 与实时服务端工具库（Apache-2.0，v0.2.4），基于 [DSPy](https://dspy.ai) 将长周期 Agent 轨迹按步骤拆入惰性 DataFrame，通过层级化 LLM Map-Reduce（`lm_map`、`lm_reduce`、`lm_fold`）与磁盘缓存对吉字节级批处理或 OTLP 实时流轨迹执行语义归因，解决人工通读不可行及编程助手用窄正则/grep 抽查易漏检作弊与静默失败（如 reward hacking、doom loops）的评测与可观测性缺口。

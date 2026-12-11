@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/0f7975c3b85d6fd9c7706d8543c4184675facc16d4f721893f4ae2764d4789c3) · 固定材料版本 `digest-material-0f7975c3b85d6fd9c7706d8543c4184675facc16d4f721893f4ae2764d4789c3@1` · [一手原站](https://www.dyna.co/dyna-2.1)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==面向部署的物理代理与预训练体系（核心定义）==：Dyna Robotics 提出的全栈具身智能技术与商业闭环架构，以百万小时级人类第一视角视频预训练的世界动作模型（World-Action Model, WAM）为核心策略，经由任务空间统一表征接口（Unified Robot Representation, URR）与模拟强化学习全身控制器（100 Hz）解耦本体硬件迭代，并在高阶由视觉-语言编排器（Orchestrator）驱动长程工作流，同时以生产现场全量遥测与自动标注流水线反哺预训练与后训练数据筛选，解决定点单任务机器人仍需人工伴随上下料、实验室高分模型在真实客户现场退化及跨本体数据复用的核心缺口。
@@ -83,8 +81,6 @@ York Yang 在 [What 10 Months in Production Taught Us About the Robotics “Bubb
 ---
 
 ### 横向对比
-
-![机制横向对比：Dyna-1 vs Dyna-2 vs Dyna-2.1 / Taku](assets/auto_0f7975c3_matrix.svg)
 
 | 维度 | Dyna-1（2025-06） | Dyna-2（2026-08） | Dyna-2.1 / Taku（2026-09） | 来源依据 |
 | --- | --- | --- | --- | --- |

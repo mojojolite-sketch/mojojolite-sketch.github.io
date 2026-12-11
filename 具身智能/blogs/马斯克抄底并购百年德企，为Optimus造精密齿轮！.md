@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/88d452eb26a894d1ba3d1c7a962cff5f4c272f74c9a83fe607a3443ad71a1fd7) · 固定材料版本 `digest-material-88d452eb26a894d1ba3d1c7a962cff5f4c272f74c9a83fe607a3443ad71a1fd7@1` · [一手原站](https://www.bundeskartellamt.de/DE/Aufgaben/Fusionskontrolle/LaufendeVerfahren/laufendeverfahren_node.html) · [触发线索（人形机器人洞察研究）](https://mp.weixin.qq.com/s/8eM8SEJIAGBTKiIIEFPQ4A)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Tesla 收购 EMAG 资产案（B5-132/26）是什么（核心定义）==：本案是 Tesla（TESLA INC）通过新设德国机械制造管理公司向德国联邦卡特尔局（Bundeskartellamt）申报的对百年机床集团 EMAG-Gruppe 部分资产的收购交易（Vermögenserwerb），工程实质在于将谐波减速器（Strain Wave Gear）柔轮、波发生器与行星齿轮的亚 5 微米级高节拍制造系统及母机工艺平台纳入内部，以缓解 Optimus 百万台量产规划下的执行器精密齿轮产能与良率缺口。

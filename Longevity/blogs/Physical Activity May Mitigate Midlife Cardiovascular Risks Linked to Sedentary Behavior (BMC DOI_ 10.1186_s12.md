@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/349b8811899853208662780d2ef5ce6b62958691cf4a23d153c7ad09529e90b2) · 固定材料版本 `digest-material-349b8811899853208662780d2ef5ce6b62958691cf4a23d153c7ad09529e90b2@1` · [一手原站](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) · [触发线索（Bioengineer.org / BMC）](https://bioengineer.org/physical-activity-may-mitigate-midlife-cardiovascular-risks-linked-to-sedentary-behavior/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Scania Targeted Health Dialogues（THD）中年久坐与心血管代谢风险研究是什么（核心定义）==：一项基于瑞典初级保健生活方式筛查队列（N = 9,418，40 岁与 50 岁人群）的横断面流行病学研究，检验达到每周 >= 150 分钟体力活动指南能否缓解每日 >= 10 小时高久坐行为对血压、腰臀比（WHR）、空腹血糖、胆固醇与 BMI 的不良关联，核心缺口在于横断面自填问卷设计无法确立因果且本次受限于内网抓取限制未能取回 BMC Primary Care 原文 HTML/PDF 中的逐项校正比值比（aOR）与 95% 置信区间。

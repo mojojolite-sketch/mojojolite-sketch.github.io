@@ -26,8 +26,6 @@ origin_domain: "youtube"
 
 [本地原件归档](../../../raw/9016417cdc8ce77d2d9de3e953079508e154e823cfb1295721cba4715a6dbe81) · 固定材料版本 `digest-material-9016417cdc8ce77d2d9de3e953079508e154e823cfb1295721cba4715a6dbe81@1` · [一手原站](https://www.youtube.com/watch?v=IiKf3BgBezE)
 
-## 深度拆解与复核
-
 ## 场景与利益标注
 
 本访谈于 2026-11-12 发布于风险投资人 Sarah Guo（Conviction）与 Elad Gil 主持的《No Priors》播客，受访者 Max Jaderberg 为 Alphabet 分拆子公司 Isomorphic Labs 总裁。==口径与利益披露==：Alphabet 及 Thrive Capital（2025 年领投 6 亿美元外部融资）持有 Isomorphic Labs 股权，嘉宾有明确动机论证闭源药物设计引擎的长期高毛利壁垒，并淡化临床周期长与资金沉淀风险；两名主持人亦长期重仓应用层 AI 赛道，对话默认偏向垂直整合优于纯粹 API 卖水。

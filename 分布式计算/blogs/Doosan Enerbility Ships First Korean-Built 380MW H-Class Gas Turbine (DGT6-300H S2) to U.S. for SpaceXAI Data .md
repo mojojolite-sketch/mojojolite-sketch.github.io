@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/68e1852201f71c12a692eae9b92ee6177a141533c3d769c065b73291a67ee527) · 固定材料版本 `digest-material-68e1852201f71c12a692eae9b92ee6177a141533c3d769c065b73291a67ee527@1` · [一手原站](https://www.doosanenerbility.com/en/about/news/21000829)
 
-## 深度拆解与复核
-
 - ==核心结论==：韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同；在欧美重型燃机三巨头（GE Vernova、Siemens Energy、Mitsubishi Power）北美排产排至 2029–2031 年的供应真空期，xAI 宁愿承担 DGT6-300H S2“签约时全球 0 小时商业运行记录”的首台套（FOAK）转子风险连砸 12 台（4.56 GW），本质是用韩国自有万吨锻压机换取 提前 3 年通电 与 不足欧美一半的裸机单价（~\$303–\$347/kW），而同步落地的 90MW 中型燃机与 NuScale SMR 则分别卡位 2028 年分布式微网与 2030 年代零碳基荷。
 - 一手信源：[Doosan Enerbility Official Release: Ships First Korean-Built 380MW Gas Turbine to U.S. (2026-10-06)](https://www.doosanenerbility.com/en/about/news/21000829) · [NuScale Power & Doosan Enerbility Commercial URCS/URPV Manufacturing Agreement (2026-10-29)](https://www.nuscalepower.com/)
 - 关联主体档案：[Doosan Enerbility](../entities/companies/Doosan%20Enerbility.md) · [SpaceX](../entities/companies/SpaceX.md) · [FTAI Aviation](../entities/companies/FTAI%20Aviation.md) · [Caterpillar](../entities/companies/Caterpillar.md)

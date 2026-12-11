@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 [本地原件归档](../../../raw/ec57e74b4c59a687b91670909f077cec5461746b07e97b9cc849c9d6125319b3) · 固定材料版本 `digest-material-ec57e74b4c59a687b91670909f077cec5461746b07e97b9cc849c9d6125319b3@1` · [一手原站](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) · [触发线索（晚点再听LaterCast）](https://mp.weixin.qq.com/s/xp8Kjky3qJL6BpP9MyfiZQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Anthropic 平台工程演进（核心定义）==：Anthropic Claude Platform 团队通过将软件研发的核心约束从「手写语法实现」重定位至「构建可验证结果与风险分级门禁」，在约 5–6 个月内借助 Claude 代理闭环完成全量承接 Claude token 流量的 Messages API 从 Python 单体向 Rust 的零停机迁移，并以「脑-手-会话」解耦重构云端长程运行时 Claude Managed Agents，同步将研发组织重塑为围绕结果验收、跨团队协调、无手写代码协作面试与持续运维分类器的 AI 原生工程体系。

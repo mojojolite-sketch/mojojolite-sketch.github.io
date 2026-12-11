@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 
 [本地原件归档](../../../raw/524903d36f995ee40dada201d7c70905eea69e7599fe2b04a23d8ca35c9d172c) · 固定材料版本 `digest-material-524903d36f995ee40dada201d7c70905eea69e7599fe2b04a23d8ca35c9d172c@1` · [一手原站](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
 
-## 深度拆解与复核
-
 ## 深度导读与跨库核查
 
 - 来源：[Heron Power 官方公告：Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)

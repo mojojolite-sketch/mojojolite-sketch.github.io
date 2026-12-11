@@ -26,8 +26,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/73006ba727770ff54159df8f916fd28f06aa1ee7e9bc28b256ee971cbdaa6d74) · 固定材料版本 `digest-material-73006ba727770ff54159df8f916fd28f06aa1ee7e9bc28b256ee971cbdaa6d74@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/896878/000119312526267866/d159651d8k.htm)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：Intuit Inc. 2026-06-11 Form 8-K 披露的投资级储架优先票据发行（Shelf Takedown Senior Notes Offering），是公司在 Form S-3 注册额度下分两档发行固定利率无担保优先债券、用于债务再融资与拉长久期的常规公开市场债项融资。

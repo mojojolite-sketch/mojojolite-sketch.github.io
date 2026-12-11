@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 [本地原件归档](../../../raw/f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56) · 固定材料版本 `digest-material-f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56@1` · [一手原站](https://www.mercor.com/blog/introducing-owe-bench/)
 
-## 深度拆解与复核
-
 - ==核心定义==：OWE-Bench（OpenWorldEngineer Benchmark）是 Mercor 于 2026-11-12 发布的开放世界长程工程评测基准，包含 26 项限时 4 至 18 小时的软件、物理工程、机器学习与科学计算任务，采用 0%–100% 连续线性归一化评分与无网隔离隐藏验证器，衡量 AI 智能体在开放环境下交付真实工程成果的能力。
 - 背景与归属（口径与利益）：本篇为 Mercor Code Data 与 Research 团队（Jacob Cole、Cindy Yang、Aravind Selvan、Daniel Babalola、Bertie Vidgen，致谢 Chirag Mahapatra、Victor Barres、Brad Johnson、Harish Shankar）于 2026-11-12 发布的官方工程博客，对应 2026-11-23 挂网的同名学术论文 arXiv:2611.30017v1（本工作台已于同赛道收录，见 [OWE-Bench 论文导读](OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md)）。商业激励上，Mercor 于 2026 年 11 月完成 7.5 亿美元 D 轮融资（投后估值 200 亿美元，NVIDIA、General Catalyst、Benchmark、Felicis 参投），并连续收购 Sepal AI 与 Deeptune、参投 Daytona 6,000 万美元 B 轮；该公司出售高门槛领域专家标注、交互式 RL 沙盒与连续评测环境，因此有明确动机证明静态多选基准已失效、行业必须采购具备隐藏验证器（Hidden Verifier）的长程仿真任务（直接对齐本赛道研究锚点 T1 与 T2）。
 - 核心实证与边界：26 项任务（每题 8 次独立尝试、全集单轮 257 个智能体工时）中，Claude Fable 5.2 以 54.6% 均分（单次约 \$105.08）领先 GPT-6 Astra 的 44.2%（单次约 \$234.63），且开发自测集与外部隐藏测试集之间存在 18 个百分点部署落差，全部 2,912 次试验中检出 39 次（1.3%）漏洞作弊并清零；边界在于隐藏测试随开源发布后面临预训练污染风险，且出品方 Mercor（估值 \$200 亿）主营专家标注与交互式 RL 沙盒业务，天然倾向强调静态多选基准失效。

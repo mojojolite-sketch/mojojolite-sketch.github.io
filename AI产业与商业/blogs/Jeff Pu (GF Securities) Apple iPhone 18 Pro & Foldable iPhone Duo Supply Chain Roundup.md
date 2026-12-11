@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/8c64b3579cf6799ec7dd6611ba7a87ab583717fd750ecc776bcd637c5e3fc9cb) · 固定材料版本 `digest-material-8c64b3579cf6799ec7dd6611ba7a87ab583717fd750ecc776bcd637c5e3fc9cb@1` · [一手原站](https://www.macrumors.com/guide/jeff-pu/)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==GF Securities（Jeff Pu）Apple 供应链与产品路线追踪合集（核心定义）==：本材料汇总广发证券（香港）海外科技与通信研究主管 Jeff Pu（蒲得宇）自 2025 年 6 月至 2026 年 9 月 15 日期间发布的 20 份 Apple 供应链机构研报核心结论，覆盖芯片制程（TSMC 2 nm N2 与 WMCM 封装、Intel 14A）、内存分层（8 GB / 9 GB / 12 GB）、关税与内存通胀下的定价传导，以及 iPhone 18 Pro 与折叠屏 iPhone Duo 的初期预购交期与排产修正。
 - 背景与归属：核心研究主体为 ==GF Securities（广发证券香港）== 分析师 Jeff Pu（曾任职元大证券与海通国际证券，2025 年 1 月加入广发证券香港），报告撰写与传播均由 MacRumors 编辑团队（Tim Hardwick、Joe Rossignol）依据获准查阅的卖方研究备忘录整理发布。利益披露与研究场景层面，卖方机构研报服务于二级市场买方客户定价与仓位决策，具有明确的股票评级与目标价立场（Pu 于 2026-07-31 将 Apple 股票 AAPL 由 Buy 下调至 Hold，并于 2026-09-15 维持 Hold 评级与 369 美元目标价）；同时，MacRumors 索引页仅呈现标题与首段摘要，完整量化参数需结合其各期正文核查。

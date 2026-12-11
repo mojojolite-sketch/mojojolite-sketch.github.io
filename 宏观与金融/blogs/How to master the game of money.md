@@ -26,8 +26,6 @@ origin_domain: "x"
 
 [本地原件归档](../../../raw/10e7b7c948a2e5d5b7f578b88b5e490f8ee08fa1602f7e22607b88ee55ed6f34) · 固定材料版本 `digest-material-10e7b7c948a2e5d5b7f578b88b5e490f8ee08fa1602f7e22607b88ee55ed6f34@1` · [一手原站](https://x.com/antibearthesis/status/2130369758831034744)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==个人财富与长期复利操作系统（核心定义）==：本文提出一套面向个人及家庭资产配置的年度执行框架（Wealth Day + 一页 Operating Manual），核心机制是把“放弃市场预测、防止归零的资产负债表约束（Zero Audit）、投资者行为偏误审计（Gap Audit）、分层仓位预算与事前承诺的暴跌应对信（Crash Letter）”固化为每年一次、约 6 小时的书面规则，核心目标是用时间购买自主权（Months of Freedom）并压降投资者实得回报与资产本身回报之间的行为损耗。

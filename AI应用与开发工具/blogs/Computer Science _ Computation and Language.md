@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 [本地原件归档](../../../raw/61252402565f67ca996d69dde8bafc35c481bce12bc254b82600c230353887aa) · 固定材料版本 `digest-material-61252402565f67ca996d69dde8bafc35c481bce12bc254b82600c230353887aa@1` · [一手原站](https://arxiv.org/abs/2610.02076)
 
-## 深度拆解与复核
-
 ### LLM-as-Jev 是什么（核心定义）
 
 - ==LLM-as-Jev 是什么（核心定义）==：由 Microsoft 研究团队提出的零架构修改决策适配框架，不新增分类头或专用保留词表，仅通过固定回答前缀 `Best answer: [` 与右括号闭合数字后缀（如 `1]`、`12]`）构造无前缀冲突候选树，在免训练单次 KV-cache 预填充与最多 1–3 步并行前向打分下直接从通用自回归大语言模型（`Qwen3.5-4B`、`Qwen3-0.6B`）提取校准概率分布，并配套树分解 Listwise 损失与三项 Top-64 KL 散度锚点实现保持通用对话能力的有界微调。

@@ -25,8 +25,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/e2060220af905db8cba6c40c3966b1759fc6b901426bc6401144aa0e01ed67e9) · 固定材料版本 `digest-material-e2060220af905db8cba6c40c3966b1759fc6b901426bc6401144aa0e01ed67e9@1` · [一手原站](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)
 
-## 深度拆解与复核
-
 - 口径与利益：本篇拆解已全部穿透 [a16z《How to Win Bots and Influence Purchases》原文（2026-11-23）](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)、[The Prompting Company 11,307 次实测报告（2026-11-10）](https://promptingcompany.com/research/how-personal-agents-choose)、[Stripe Link × Meta Muse 官方通稿（2026-11-01）](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link) 与 [OpenAI ChatGPT Wallet 官方发布（2026-11-13）](https://openai.com/index/introducing-chatgpt-wallet/)。作者 Olivia Moore 与 Justine Moore 为 a16z 消费科技团队合伙人，文末声明 a16z 可能持有提及公司权益且未独立审计第三方数据；联合实验方 The Prompting Company 自身向 NVIDIA、Google、Databricks、Cloudflare、Kalshi、Vercel、Snapchat、Exa、Clay 等企业销售面向 Agent 的可见性优化软件，存在推动商家采购 Agent Optimization 工具的明确商业激励。
 
 ### 一、核心机制拆解：B2A 购物决策链路与三重控制点收敛（对应 T2）

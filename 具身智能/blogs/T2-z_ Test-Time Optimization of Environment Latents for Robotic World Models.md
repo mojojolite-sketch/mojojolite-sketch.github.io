@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/c747f26053ff694fcd3d53d78a77edd189da0310b7d52ccf7c0de9daac0fc6e3) · 固定材料版本 `digest-material-c747f26053ff694fcd3d53d78a77edd189da0310b7d52ccf7c0de9daac0fc6e3@1` · [一手原站](https://arxiv.org/abs/2610.22364v1)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==T2-z（核心定义）==：由 Stanford University、CMU、Toyota Research Institute（TRI）与 University of Southern California（USC）联合提出的一种面向机器人动作条件世界模型（Robotic World Models）的==测试时环境潜变量优化（Test-Time Optimization of Environment Latents）框架==（论文摘要亦写作 T2-Z）。该框架在基于 Wan2.2-TI2V-5B 与 Boundless World Model（BWM）的视频扩散世界模型中引入无监督 32 维可学习环境潜变量 z_e，通过「固定潜变量训练共享动力学」与「冻结世界模型反向优化潜变量」的慢-快交替流匹配训练，使模型在测试时冻结主干权重，仅借助 1 至 2 条交互轨迹进行 40 步梯度优化即可自适应未知物理属性（摩擦、质量、重力、弹簧锁刚度）及人工交互规则。
 - 背景与归属：本论文发布于 arXiv（Robotics cs.RO、Artificial Intelligence cs.AI、Computer Vision and Pattern Recognition cs.CV，DOI:10.48550/arXiv.2610.22364，v1 提交于 2026-10-15），共同一作为 Chenyuan Zhou（上海交通大学 ACM 班、Stanford CS 实习生）与 Yining Hong（Stanford CS 博士后），共同二作为 Huang Huang、Yunfan Jiang 与 Wenlong Huang，指导作者包括 David Held、Vitor Campagnolo Guizilini（TRI）、Yue Wang（USC）、Li Fei-Fei、Jiajun Wu、Leonidas Guibas 与 Yejin Choi，代码（GitHub，Apache-2.0）与数据集（Hugging Face）均已开源。==场景与利益披露==：本研究属于学术机构与企业研究院（TRI）联合产出的基础算法预印本（CC BY 4.0），研究团队本身也是方法提出方与评测数据集构建方；实验任务以自定义单臂桌面操作为主，尚未经过独立第三方闭环产线或双臂长程基准的复核，存在任务设计偏向展示隐藏物理参数辨识增益的固有视角局限。

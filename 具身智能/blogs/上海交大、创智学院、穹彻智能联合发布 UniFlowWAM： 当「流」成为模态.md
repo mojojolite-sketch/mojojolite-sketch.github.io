@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/40c9215721a303a76c1e466ca6b7e6b671413260f1d89fccf180cd56e107a9a2) · 固定材料版本 `digest-material-40c9215721a303a76c1e466ca6b7e6b671413260f1d89fccf180cd56e107a9a2@1` · [一手原站](https://arxiv.org/abs/2610.30991)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==UniFlowWAM 是什么（核心定义）==：由上海交通大学 MVIG 实验室、上海创智学院与穹彻智能（Noematrix）联合提出的统一世界动作模型（Unified World-Action Model），在扩散变换器（MMDiT）中为场景级 3D 流设置独立专家分支，通过联合自注意力与十目标角色网格训练，将视觉语义（DINOv3 未来特征）与 4D 几何位移（点图与 3D 场景流）统一纳入策略学习，在推理阶段无需提取场景流即可直接输出动作块（[arXiv:2610.30991](https://arxiv.org/abs/2610.30991)）。

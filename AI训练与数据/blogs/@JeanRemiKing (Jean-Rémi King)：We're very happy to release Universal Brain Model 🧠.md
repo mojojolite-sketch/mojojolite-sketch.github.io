@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 [本地原件归档](../../../raw/f6fc592e6d001d87c7b7fe4471f745ccacb21a0aceb2d081d42af5476c288928) · 固定材料版本 `digest-material-f6fc592e6d001d87c7b7fe4471f745ccacb21a0aceb2d081d42af5476c288928@1` · [一手原站](https://aidemos.atmeta.com/universal-brain/) · [触发线索（X (@JeanRemiKing)）](https://x.com/JeanRemiKing/status/2130621090518974743)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Universal Brain Model（核心定义）==：由Meta FAIR（Fundamental AI Research）Brain & AI团队联合多家欧洲神经科学机构发布的多模态神经信号基础模型，通过设备专属输入投影层与统一的三维空间位置编码（MNI305/fs_LR），将EEG、MEG、颅内脑电（iEEG）、fMRI与fNIRS五类异构脑活动记录映射到同一非自回归Transformer编码器中，以75%随机掩蔽重建及外部刺激特征预测进行联合自监督预训练，用于下游脑解码、神经科学表征分析与临床回顾性研究。
 - 背景与归属：核心发布方为Meta FAIR（AI at Meta）Brain & AI团队，由团队负责人Jean-Rémi King（@JeanRemiKing，CNRS及巴黎高等师范学院ENS-PSL研究员派驻Meta）与一作Hubert Banville、Stéphane d'Ascoli等人牵头，合作方包括阿道夫·德·罗斯柴尔德医院基金会、ENS-PSL、CNRS、Inria、巴黎西岱大学、巴黎萨克雷大学、蒙彼利埃大学、Donders研究所、UC San Diego、Yneuro与Emotiv。场景与利益披露：Meta FAIR承担模型算力投入与开源基础设施建设（PyPI包universal-brain、NeuralBench基准），并主导NeuralBench评测框架的扩展设计；权重采用CC BY-NC 4.0非商业许可协议，明确把商业BCI与临床医疗产品的商业化部署挡在免费授权之外，商业应用需另行取得Meta授权。

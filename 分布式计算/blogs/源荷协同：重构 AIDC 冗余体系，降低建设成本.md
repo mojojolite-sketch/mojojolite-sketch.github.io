@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/bb4328eb3d9f4a23e20f53b033784dc6bf2f66df66a1f41ff022a2422b52243b) · 固定材料版本 `digest-material-bb4328eb3d9f4a23e20f53b033784dc6bf2f66df66a1f41ff022a2422b52243b@1` · [一手原站](https://www.wntenergy.ca/) · [触发线索（加村Energy这些事）](https://mp.weixin.qq.com/s/exslglukrcJZ44YCpEo4UA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==AIDC 表后燃气供电与建设降本路径（核心定义）==：指面向 AI 数据中心（AIDC）高密度算力负荷，以天然气表后发电（BTM / BYOP / BYOG）绕开多年期电网并网排队，并配合燃料管输锁定与工程成本控制来压低单位瓦特造价的能源基建架构，旨在解决北美电网硬上限、极寒备用裕度不足与 AI 机房造价持续通胀的交付缺口。

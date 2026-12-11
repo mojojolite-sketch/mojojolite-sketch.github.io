@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 
 [本地原件归档](../../../raw/bcf456f1d2f3920cb6b85f3f997fb6f2868fdd2d9214276a36c81dd4bcd29aa2) · 固定材料版本 `digest-material-bcf456f1d2f3920cb6b85f3f997fb6f2868fdd2d9214276a36c81dd4bcd29aa2@1` · [一手原站](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca)
 
-## 深度拆解与复核
-
 - 查重与上下文对齐：经全库核查，Substrate Magazine（Cat Tang）于 2026-11-17 专访 Baseten 联合研发负责人暨 Base Labs 负责人 Charlie O'Neill 的本篇长对话在工作台内尚无既有深度导读（Baseten 此前仅在 [AWS CEO Matt Garman 访谈](../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/AWS%20CEO%20Matt%20Garman%20%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%88Sources%EF%BC%89%EF%BC%9A5%E2%80%9310%20%E5%B9%B4%E5%86%B2%E5%87%BB%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E8%90%A5%E6%94%B6%E3%80%81%E6%AF%8F%2014%20%E7%A7%92%E8%A3%85%E4%B8%80%E5%8D%A1%E3%80%81%E6%8E%A8%E7%90%86%E5%B0%9A%E4%B8%8D%E8%B6%B3%201%25%20%E4%B8%8E%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%20Agent.md) 中被归为「开源权重生态伙伴」并被 AWS 定位为底层 EC2/S3 收税对象）。
 - 口径与利益披露：本场 55 分钟对话（39,755 字符公开逐字稿截取至第 45 分钟 KV Cache 混合记忆章节）受访者 Charlie O'Neill 曾联合创立专精模型后训练公司 Parsed（2025 年底被 Baseten 收购），现任 Baseten 联合研发负责人及旗下开放研究实验室 Base Labs 主理人。作为第三方开源推理与后训练基础设施商业利益方，O'Neill 具有明确的利益叙事动机：既需论证「开源权重 + 企业私有 RL 环境」构成长期真实护城河（对抗「等待下一代闭源基模」的观望惰性），又需将 6–9 个月闭源领先窗口合理化为「既安全、又足以让推理云避开零和烧钱研发的稳态」。下文将访谈主张置于其本人多篇一手博客、Baseten 技术通稿、arXiv 实证论文及库内 S-1/A 财务文件下逐项校验。
 - ==核心结论==：开源模型在 OpenRouter 的 Token 份额一年内从 21% 跃升至 75%（约 70% Token 量对应 30% 收入），证实了 O'Neill 提出的「绝对智能门槛」假设——一旦开源权重越过特定任务的经济可行线，算子级定制量化、硬件拓扑调优与专用 RL 环境复利将把边际 ROI 留在应用层与推理基础设施端；但这一格局并不意味着通用连续学习已被攻克，O'Neill 团队自身的 arXiv:2607.11020 实证表明，20 轮连续权重写入后重复陈述旧事实的准确率会跌至 1%，迫使行业短期仍须在「外置工作区记忆」与「潜空间神经 KV Cache 压缩（Still / Cartridges / Engram）」之间寻找百万至十亿 Token 级折中解。

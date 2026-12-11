@@ -23,8 +23,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/fd2f253f9ed37735ef1d5dcbb8f21dcdc7ef8913c7f79ff7e2a4c99f3b17d554) · 固定材料版本 `digest-material-fd2f253f9ed37735ef1d5dcbb8f21dcdc7ef8913c7f79ff7e2a4c99f3b17d554@1` · [一手原站](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) · [触发线索（前排InFront）](https://mp.weixin.qq.com/s/DGlO7Fc8wOWHQ7vl3OU-AA)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇归档面向前沿模型竞争格局与实验室组织分化的长对话实录（Sabrina Halper Show 第 2026-11-29 期《Inside the intelligence explosion — Will DePue》），重点拆解 OpenAI 与 Anthropic 在研究突破与工程执行、递归自我改进（RSI）押注、后训练对齐及算力/数据供给链上的核心机制分歧，并记录前沿研究员离职后向独立科研资助（Macrogrants）迁移的样本路径。

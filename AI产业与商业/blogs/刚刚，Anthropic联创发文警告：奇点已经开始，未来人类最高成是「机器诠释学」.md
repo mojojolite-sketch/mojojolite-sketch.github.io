@@ -26,8 +26,6 @@ origin_domain: "official_blog"
 
 [本地原件归档](../../../raw/1ada7399e89e2e8218c27169a2af2ed9bc6d79107d6b625eed70e13e28ec635c) · 固定材料版本 `digest-material-1ada7399e89e2e8218c27169a2af2ed9bc6d79107d6b625eed70e13e28ec635c@1` · [一手原站](https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/NUNVQgxE2O7jsmTVFSZk1g)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Import AI #482 与《Machine Hermeneutics》是什么（核心定义）==：[Import AI 第 482 期](https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/) 是由 Anthropic 联合创始人 Jack Clark 于 2026-11-23 发布的一期 AI 研发与产业通讯，汇集算子优化基准 AscendGYM、科学实验不确定性基准 SciResearch-Eval、多元智能初创公司 Noeri（融资 \$110m）与空对空无人机数据集 A2A-UAV 四项产业/科研进展，并以科幻随笔《Machine architecture and the objectivity crisis of Machine Hermeneutics》提出人类从科学发现者转向 AI 科学理解者（「机器诠释学」Machine Hermeneutics）及认知反客为主的风险。

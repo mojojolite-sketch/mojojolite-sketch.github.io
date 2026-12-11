@@ -24,8 +24,6 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 
 [本地原件归档](../../../raw/8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77) · 固定材料版本 `digest-material-8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77@1` · [一手原站](https://muchenai.com/) · [触发线索（量子位）](https://mp.weixin.qq.com/s/l4sLnNRbubd6Amj3lto9_w)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：沐晨科技（Muchen AI，工商主体为重庆沐晨人工智能科技有限公司）是一家面向大模型厂商与企业客户的高阶 AI 训练数据工程及模型评测运营服务商（官网定位为 Long-Horizon AI Data Operations），核心通过任务规格定义（Muchen Data）、受控沙盒执行与过程核验（Muchen Expert Studio / Muchen Workbench）以及金字塔式专家准入认证与经验工具化复用（Muchen Journey / Muchen Work），将高复杂度科研计算、跨模块代码修复与企业财务/办公长链路任务封装为可规模化交付、可客观评分的数据集与强化学习环境。
@@ -57,8 +55,6 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 - ⚠️ 内部平台可验证性与对标深度核查：Muchen Expert Studio (MES)、Muchen Workbench、Muchen Journey 与 Muchen Work 的完整产品界面与流程目前仅见于量子位授权报道，在 `muchenai.com` 与 `data.muchenai.com` 公开前端代码及 API 中未直接开放对应独立控制台或公开基准技术报告（已登记 `unavailable`）。对比工作区已收录的 Mercor（2026 年 11 月以 \$20B 估值完成 \$750M D 轮融资，由 General Catalyst、Benchmark、Felicis 与 NVIDIA 等参投，开源 Archipelago 多软件 Docker+MCP 执行底座及 APEX-Agents / ACE / OWE-Bench 三篇 arXiv 论文，并收购 Deeptune 与 Sepal AI）与 Handshake AI（依托约 800 名内部全职专家达约 \$1B 年化总收入流水，开源 VIALS / CAREBench / ATLAS-Finance），沐晨科技已与海外头部同步采用 Harbor 任务契约与执行环境+过程 Verifier 范式，但在公开基准影响力、资本规模及外部可审计透明度上仍处于早期阶段。
 
 ### 横向对比：沐晨科技 vs Mercor vs Handshake AI
-
-![机制横向对比：沐晨科技 vs Mercor vs Handshake AI](assets/auto_8e3c6465_matrix.svg)
 
 | 对比维度 | 沐晨科技（Muchen AI） | Mercor | Handshake AI |
 | :--- | :--- | :--- | :--- |

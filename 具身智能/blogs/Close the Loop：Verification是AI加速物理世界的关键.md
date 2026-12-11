@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 [本地原件归档](../../../raw/7a3afa8d2742aedf6b8d256fa7421d959863e2262c190d77a2592085777a063d) · 固定材料版本 `digest-material-7a3afa8d2742aedf6b8d256fa7421d959863e2262c190d77a2592085777a063d@1` · [一手原站](https://humanoidhubconference.com/) · [触发线索（海外独角兽）](https://mp.weixin.qq.com/s/q4kNPQ2n6Av88Q9zSzc-nQ)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==物理世界 AI 验证回路（Physical AI Verification Loop）是什么（核心定义）==：将数字端模型推理与物理工程链条中不可压缩的实验测试、产线校验及现场部署数据直接耦合的验证架构，用于突破 Amdahl 定律对实体研发与制造整体加速比的限制。

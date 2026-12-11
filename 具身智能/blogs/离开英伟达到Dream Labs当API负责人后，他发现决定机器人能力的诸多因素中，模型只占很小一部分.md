@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/aadcf0a4850a3bfd044d0d45b30a8ff50b72ce5b127bbc44856ec0da654f4701) · 固定材料版本 `digest-material-aadcf0a4850a3bfd044d0d45b30a8ff50b72ce5b127bbc44856ec0da654f4701@1` · [一手原站](https://dreamlabs.ai/research/dream-1/)
 
-## 深度拆解与复核
-
 - ==具身系统工程边界论是什么（核心定义）==：前 [NVIDIA](../entities/companies/NVIDIA.md) GR00T 早期成员、[Dream Labs](https://dreamlabs.ai/research/dream-1/) 研发负责人 [Kaushil Kundalia](../entities/people/Kaushil%20Kundalia.md) 基于一线开发复盘提出的机器人系统工程论断——在物理交互回路中，列式存储、检查点溯源、通道顺序、动作执行分块及同步/异步控制等周边基础设施（占成熟 ML 系统的至少 95%，模型代码至多占 5%）会直接改写消融实验分数并决定商业可用性上限。
 - 背景与归属：主源为 Kaushil Kundalia 的工程手记（SourceMind 编译），理论锚点引自 Google D. Sculley 等人发表于 NeurIPS 2015 的《Hidden Technical Debt in Machine Learning Systems》，并对照 Dream Labs 同期公开的 Dream-1 技术资料。利益归属上，作者身为 Dream Labs 创始研究员兼 Dream API 负责人（公司于 2026 年 10 月披露 9,000 万美元种子轮融资），其复盘兼具工程经验总结与推广公开机器人模型 API 基础设施的双重语境。
 - 核心实证与边界：对照 Dream-1 公开数据与工程实践，团队以双臂 YAM 为主训本体并拆分 `dreamcli` 与 `DreamClient` SDK，借助共享末端位姿（EEF）抽象接入 27 款仿真未见机器人与 21 段真机实现零样本泛化，同时通过 Lance 列式表、不可变检查点注册（如 `yam-eef-20261003`）、CI 回归检查与 Temporal 持久化工作流控制实验混杂变量。实证边界在于，以统一 EEF 接口换取跨本体泛化时，真实性能上限仍反过来受制于各构型的逆运动学（IK）求解器、避障约束与关节限位，单一模型抽象层尚无法完全屏蔽底层硬件物理差异。

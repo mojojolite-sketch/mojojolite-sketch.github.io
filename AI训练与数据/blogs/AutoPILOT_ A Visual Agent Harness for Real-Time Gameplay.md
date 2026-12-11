@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca) · 固定材料版本 `digest-material-001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca@1` · [一手原站](https://arxiv.org/abs/2611.28202v2)
 
-## 深度拆解与复核
-
 - 口径与利益披露：本篇论文《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》（arXiv:2611.28202v2，v2 于 2026-11-25 修订）由 UIUC（并列一作 Mark Zhao、Pengcheng Wang、Rui Yang，资深作者 Tong Zhang、Huan Zhang，与同组 Game2Player 团队一脉相承）联合 Georgia Tech 与 Northwestern University 完成，项目主页为 [autopilot-harness.github.io](https://autopilot-harness.github.io/)。研究动机聚焦 Agent Harness（智能体脚手架）设计中被忽视的第三维——「模型输出如何在时间轴上转化为动作」，对比单步视觉脚手架 VISTA 与 Codex / Claude Code 原生接口，完全基于无训练（training-free）推理时调度评测，不涉及卖方模型绑定或自建训练权重宣传。
 
 ### 一、核心机制：三模时序委派与 AFK-Bench 双时钟协议

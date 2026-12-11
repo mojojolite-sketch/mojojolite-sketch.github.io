@@ -25,8 +25,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/90f1f607e499007348c3f5c97b31a2f681d685a24dee8c54fdc29c7a932f1729) · 固定材料版本 `digest-material-90f1f607e499007348c3f5c97b31a2f681d685a24dee8c54fdc29c7a932f1729@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20261105.htm)
 
-## 深度拆解与复核
-
 - ==核心结论==：对照同日提交的法定 Form 10-Q（d0097），Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026-11-05 Form 8-K（Item 2.02，含 Exhibit 99.1 新闻稿与 Exhibit 99.2 共 21 页 Investor Presentation）释放了两层关键增量信号：其一，管理层将 2026 全年营收指引中枢大幅上调 \$140M 至 \$3.005B–\$3.035B，并披露剔除前期现金追补（True-ups，3Q26 降至 \$32.3M）后的底层有机营收同比增速高达 ~42%、底层毛利率环比扩张 +137 bps（约 +1.4%）至 63.2%；其二，肿瘤临床 MRD 检测量（Signatera + Latitude）单季达 ~316,000 例（+56% YoY，连续两季环比净增超 30K），配合肝癌（HCC）Medicare 医保获批、日本 PMDA 结直肠癌与膀胱癌 CDx 获批及 FIND-CRC 30K 入组收官，管理层首次喊出 2029 年 \$6 Billion 营收目标（三年翻倍），但同时也同步上调了全年 SG&A（+\$87.5M 中枢）与 R&D（+\$25M 中枢）费用指引，且 8-K 叙事刻意淡化了 10-Q 中 9M 应收账款净增 \$174.8M 与 9M FCF 萎缩至 \$14.7M 的营运资金消耗。
 
 ### 一、口径与利益披露及 8-K vs 10-Q 叙事温差核查

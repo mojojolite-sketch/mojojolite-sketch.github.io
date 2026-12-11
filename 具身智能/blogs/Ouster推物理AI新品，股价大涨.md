@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 [本地原件归档](../../../raw/15b4f21c3bcf6154f8876a794e76b276bb85898d6de89e25b83d15c1a773d768) · 固定材料版本 `digest-material-15b4f21c3bcf6154f8876a794e76b276bb85898d6de89e25b83d15c1a773d768@1` · [一手原站](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==ZED Box 2 系列是什么（核心定义）==：由 [Ouster, Inc.](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) 旗下全资子公司 [Stereolabs](https://www.stereolabs.com/store/products/zed-box-2) 推出的工业级嵌入式边缘 AI 计算平台（含 ZED Box 2 与 ZED Box 2 Max 两个子系列），通过定制 NVIDIA Jetson 载板（Orin NX / AGX Thor）、双 Quad Fakra-Z 八路 GMSL2 相机接口、硬件级 SYNC + IO 帧同步总线及预装 ZED SDK，将多目 3D 视觉采集、激光雷达融合与端侧模型推理整合为单机系统，用于消除 AMR、机械臂与人形机器人集成多供应商传感器和算力板卡时的时间失步与驱动碎片化缺口。

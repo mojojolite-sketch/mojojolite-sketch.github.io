@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34) · 固定材料版本 `digest-material-ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34@1` · [一手原站](https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving)
 
-## 深度拆解与复核
-
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Scaling laws across different action types (lane keeping, lane change and t…](assets/auto_pdf_ef6619f9_fig1.webp)

@@ -26,8 +26,6 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/ed49024071a139f7cfe67f7bea711f73c7752da5b29e06c69b70d9418cac9540) · 固定材料版本 `digest-material-ed49024071a139f7cfe67f7bea711f73c7752da5b29e06c69b70d9418cac9540@1` · [一手原站](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Situational Awareness LP 2026 年 Q3 致投资者信（核心定义）==：由 Leopold Aschenbrenner 创立的 AI 主题对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向合伙人发布的第 5 号季度信件（Letter 5，共 167 页），在复盘 2026 年 7 月杠杆去化危机并宣布取消主经纪商融资杠杆与卖空操作的同时，系统论证==递归自我改进（RSI）==将推动 2027 年实现相当于 2024 年基准 3 年的 AI 进步、前沿实验室年化营收运行率突破 1 万亿美元，并据此重仓 Anthropic、高带宽内存（HBM）、大容量 NAND 闪存及现货算力资产。

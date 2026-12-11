@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "utility_grid
 
 [本地原件归档](../../../raw/870ac8ce015199e78cfd386b8afd17a873a519e4d9ced816d9d9465a6a52874c) · 固定材料版本 `digest-material-870ac8ce015199e78cfd386b8afd17a873a519e4d9ced816d9d9465a6a52874c@1` · [一手原站](https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/)
 
-## 深度拆解与复核
-
 ### 口径与利益披露：区域电网运营商（RTO）的可靠性自保与州权成本博弈
 
 本文件组发布主体为美国最大区域输电组织 PJM Interconnection（非营利独立系统运营商，调度北美 13 州及华盛顿特区 6,500 万人口电网，覆盖全球核心算力集群北弗吉尼亚 Data Center Alley）。PJM 面临三重制度压力：① FERC 于 2026-06-18 依据联邦电力法第 206 条启动 EL26-67-000 示因令（show-cause proceeding），限期 PJM 补齐大负荷、厂内共址负荷（co-located loads）与表后电源的统一费率规则；② PJM 预计 2030 年网内新增数据中心负荷达 30 GW，且近期容量拍卖（如 2028/2029 BRA）多次出现裕度缺口与电价飙升引发各州公用事业委员会强烈不满；③ 2026-07-22 突发约 3.9 GW 数据中心负荷脱网险情迫使运营团队将系统稳定性置于开发商上电速度之上。因此 PJM 提案天然偏向「以高资金门槛清退投机排队 + 强制机房端承担电网扰动穿越义务 + 把新增输电升级账单透明摊给州监管与大负荷方」，对中小矿场/投机园区及高敏旧型 UPS 机房构成硬约束。

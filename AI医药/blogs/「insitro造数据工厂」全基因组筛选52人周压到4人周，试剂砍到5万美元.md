@@ -25,8 +25,6 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/413502782e9432d29a02c2c4c0025fe871f5a76945932e51ab68dd22bf6f2d1b) · 固定材料版本 `digest-material-413502782e9432d29a02c2c4c0025fe871f5a76945932e51ab68dd22bf6f2d1b@1` · [一手原站](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) · [触发线索（无尽前沿 Endless Frontier）](https://mp.weixin.qq.com/s/zlO9JHCnhvtYnu9cQTBbTg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==insitro POSH 细胞数据工厂是什么（核心定义）==：AI 制药公司 insitro 自 2018 年搭建的高通量湿实验与自监督视觉数据工厂，基于 Pooled Optical Screening in Human cells（[CellPaint-POSH](https://www.nature.com/articles/s41467-025-66778-6)）将单池混合 CRISPR 基因敲除、原位测序（ISS/SBS）与显微镜高内涵表型绑定，为 `Virtual Human™` 与 `TherML™` 提供因果扰动训练语料。

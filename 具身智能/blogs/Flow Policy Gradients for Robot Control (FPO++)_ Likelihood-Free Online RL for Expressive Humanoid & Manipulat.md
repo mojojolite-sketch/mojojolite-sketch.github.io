@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/011ae5ad5185ffad30357a307fe8d3ecd7700d214e23442b61e8de11617d7ca7) · 固定材料版本 `digest-material-011ae5ad5185ffad30357a307fe8d3ecd7700d214e23442b61e8de11617d7ca7@1` · [一手原站](https://arxiv.org/abs/2602.02481)
 
-## 深度拆解与复核
-
 - ==FPO++ 是什么（核心定义）==：FPO++（arXiv:2602.02481）是面向流匹配（Flow Matching）生成式机器人动作策略的无似然在线强化学习算法（Likelihood-Free Online RL），旨在解决传统高斯 PPO 的单峰表达局限与连续归一化流（CNF）求解 ODE 雅可比散度积分（Hutchinson 迹估计噪声及跨步反向传播爆炸）的工程死结。该算法利用条件流匹配（CFM）训练损失差值构造 ELBO 代理密度比，并结合分样本比率裁剪（Per-Sample Ratio Clipping）与非对称信赖域 ASPO（正优势沿用 PPO 裁剪、负优势切换 SPO 二次恢复惩罚），避免 Vanilla FPO 在复杂任务中的梯度方差爆炸与模式坍缩（Mode Collapse）。
 - 背景与归属：场景与利益标注——论文由 Amazon FAR（Brent Yi、Hongsuk Choi、Himanshu Gaurav Singh、Xiaoyu Huang、Carmelo Sferrazza、Rocky Duan、Pieter Abbeel、Guanya Shi）、UC Berkeley（Angjoo Kanazawa、Yi Ma）、Stanford（Karen Liu、Takara E. Truong）、CMU 与 HKU 联合发表于同行评议顶会 CoRL 2026（Oral 口头报告），并开源代码仓 `github.com/BrentYi/fpo`。研究切入产学界共性痛点，即 VLA 与 Diffusion Policy 在后训练阶段长期被迫退回单峰对角高斯 PPO 或离线筛选。
 - Empirical 核心结果与实证边界：算法实现了四足与人形全身运控（Unitree Go2、Spot、Unitree H1、Unitree G1、Booster T1）的从零在线训练，以及双臂灵巧操作（Robomimic / DexMimicGen）的在线微调（操作任务固定抽取 N=8 对噪声—时间对以稳定抑制多步流策略方差）。实证边界在于当前主要验证于 Isaac Lab / Robosuite / DexMimicGen 仿真与运动控制真机零样本迁移（Unitree G1 / Booster T1），多指灵巧手高接触装配任务的真机闭环在线 RL 收敛耗时尚未在公开指标中披露。
@@ -56,8 +54,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
    - ⚠️ 机制与口径复核（本工作台核查）：SPO 项的物理作用是提供持续的恢复性梯度（Restorative Gradient），当某条噪声—时间路径的流匹配误差因惩罚负优势而大幅偏离采样后验时，二次惩罚将 $\hat{r}$ 主动拉回 1 并抑制相对采样后验的 KL 散度过度扩张。换言之，FPO++ 并非在损失函数里外挂一个难以精确计算的微分熵 $\mathcal{H}(\pi_\theta)$，而是借由 ASPO 对负优势边界的双向约束隐式保熵。本工作台推断，这种隐式熵保持极度依赖裁剪超参 $\varepsilon_{\text{clip}}$ 与负优势缩放尺度；若切换至极稀疏奖励且正样本比例极低的开放桌面任务，仍需配合演示先验或离线数据混合以防初期探索效率退化。
 
 ### 三、定量实验基准与行业路线横向对比（含 π0.7 / GR00T 2 闭环对照）
-
-![机制横向对比：端到端流策略在线梯度优化 vs 瓶颈表征抽提轻量在线 RL vs 大规模人类视频 WAM + 离线奖励过滤](assets/auto_011ae5ad_matrix.svg)
 
 1. 人形全身追踪与四足移动（Isaac Lab 仿真 + 真机零样本 Sim-to-Real）
    - 实验涵盖四足机器人 Unitree Go2、Boston Dynamics Spot 与人形机器人 Unitree H1、Unitree G1、Booster T1。

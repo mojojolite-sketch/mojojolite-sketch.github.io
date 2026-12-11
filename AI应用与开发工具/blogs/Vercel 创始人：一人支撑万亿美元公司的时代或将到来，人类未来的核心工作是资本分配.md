@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "serverless_gpu_r
 
 [本地原件归档](../../../raw/fa95bbde0e59181dc3b12d9ace28c71e2be698d6f8754c27bf920476b789b916) · 固定材料版本 `digest-material-fa95bbde0e59181dc3b12d9ace28c71e2be698d6f8754c27bf920476b789b916@1` · [一手原站](https://www.youtube.com/watch?v=W9YfKZaK7KI)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 - ==Vercel Agentic Infrastructure（Agent Stack 与 Fluid Compute）是什么（核心定义）==：一套面向自主智能体（Agent）工作负载的自驱动云运行时与全栈基础设施，通过函数内并发算力（Fluid Compute）、Firecracker microVM 隔离沙盒（Vercel Sandbox）、零加价多模型路由（AI Gateway）、短生命周期细权限令牌（Vercel Connect）以及持久化编排框架（Workflow SDK 与 eve），解决 Agent 异步等待闲置计费高、未审代码执行风险、跨模型与多端接入碎片化以及长效密钥泄露的工程缺口。
 - 背景与归属：综合自两组一手信源，其一为 [Delphi 深度对谈视频完整转录](https://www.youtube.com/watch?v=W9YfKZaK7KI)（时长 56 分钟），受访者为 Vercel 创始人兼 CEO Guillermo Rauch（曾推动 Vercel 从 Next.js 前端云转向 Self-Driving Cloud / Agentic Infrastructure，并个人作为战略天使投资人投资了 GC AI 及若干构建在 Vercel 之上的全自主软件公司），采访方为 12 人规模的 AI 初创团队 Delphi；其二为 Vercel 官方发布的五份产品与工程文档，涵盖 CPO Tom Occhino 署名的 [The Agent Stack](https://vercel.com/blog/agent-stack)（2026 年 6 月 20 日）、[Fluid Compute](https://vercel.com/fluid)、[Vercel Sandbox Documentation](https://vercel.com/docs/sandbox)、[AI Gateway](https://vercel.com/ai-gateway) 及 Andrew Barba、Shar Dara、Casey Gowrie 等 9 位工程师联合发布的 [Introducing eve 1.0](https://vercel.com/blog/eve-is-now-generally-available)（2026 年 11 月 17 日）。

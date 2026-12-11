@@ -70,8 +70,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ### 横向对比
 
-![机制横向对比：Rust (minisql 3 次均值) vs MoonBit (minisql 3 次均值) vs 关键机制拆解与对冲因素](assets/auto_36ff1fc5_matrix.svg)
-
 | 评估维度 | Rust (minisql 3 次均值) | MoonBit (minisql 3 次均值) | 关键机制拆解与对冲因素 |
 |---|---|---|---|
 | 隐藏测试通过率 (242 项) | 96.3% (233.0±2.6) | 95.6% (231.3±0.6) | 两者质量打平（差异约 2 项测试，处于 n=3 随机波动内） |

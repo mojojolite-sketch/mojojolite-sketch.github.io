@@ -26,8 +26,6 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/df3a9e6f8d5dc90549fe0ff412682a997438669218579d43655e04531a2307bf) · 固定材料版本 `digest-material-df3a9e6f8d5dc90549fe0ff412682a997438669218579d43655e04531a2307bf@1` · [一手原站](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market) · [触发线索（The a16z Show (a16z Podcast)）](https://www.youtube.com/shorts/_EFi5y_ULE4)
 
-## 深度拆解与复核
-
 - 口径与利益：本条素材源自 [a16z Podcast 官方 YouTube Shorts](https://www.youtube.com/shorts/_EFi5y_ULE4)（2026-11-20），其简介尾注标出上游原片为 [Y Combinator《How to Build the Future》专访](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market)（Garry Tan 对话 DoorDash CEO Tony Xu，2025-03-26 首播，全长 31 分 33 秒 / 1,893 秒）。Tony Xu 作为在位 CEO、Garry Tan 作为早期机构投资者（DoorDash 出身 YC S13 批次，Paul Buchheit 任组内合伙人），均存在将早期生死时刻提炼为长期价值观叙事的激励，且自带幸存者偏差（Tony Xu 亦在片中主动坦承存在 survival bias）。
 
 ### 一、核心机制：非标履约控制点与物理世界数据护城河

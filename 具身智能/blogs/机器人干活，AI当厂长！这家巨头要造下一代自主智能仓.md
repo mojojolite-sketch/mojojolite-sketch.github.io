@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc4879486d91b806de87e56) · 固定材料版本 `digest-material-ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc4879486d91b806de87e56@1` · [一手原站](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Geek+ 24/7 Warehouse Autonomy Plan 是什么（核心定义）==：极智嘉（Geek+，HKEX: 2590.HK）于 2026-11-06 发布的下一代全天候自主智能仓战略路线图，通过将 End-to-End Robotics（含 AMR 车队与搭载 Geek+ Brain / Gravity 4D 具身世界模型的 Robot Arm Picking Station、Gino 1 人形机器人）与 Geek+ Warehouse Brain（由 Robot Management System 即 RMS、Warehouse Execution System 即 WES、Intelligent Operations Platform 即 IOP 组成的多智能体软件中枢）结合，解决仓储自动化在长尾 SKU 拣选与夜间异常恢复阶段仍依赖人工介入的断点问题。

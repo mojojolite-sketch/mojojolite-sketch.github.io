@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/beec6a72c9a898cdfd6025958d022ac5e267b1c17ac0f06a33b33d838f68e8c0) · 固定材料版本 `digest-material-beec6a72c9a898cdfd6025958d022ac5e267b1c17ac0f06a33b33d838f68e8c0@1` · [一手原站](https://www.youtube.com/watch?v=_JTTELcDtbE) · [触发线索（火箭lab）](https://mp.weixin.qq.com/s/avMDYQA5toLBAt8Cql-pvg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Rocket Lab Q3 2026 业绩与 Neutron OSC 贷款承诺是什么（核心定义）==：本条目归档对象为 Rocket Lab（NASDAQ: RKLB）2026 年 Q3（截至 2026 年 9 月 30 日）SEC Form 8-K 与 Form 10-Q 财务披露，以及美国国防部（Department of War）战略资本办公室（Office of Strategic Capital, OSC）于 2026 年 11 月 9 日向其主要运营子公司 Rocket Lab USA 签署的 \$150M 有条件贷款承诺，用于解决 Neutron 中型可复用火箭在完成首飞后提升发射频次（cadence）所需的船舶、复合材料结构件、发动机产能及发射台周转基建融资缺口，避免在 Iridium 并购消耗逾 \$3.0B 现金后额外稀释股权。

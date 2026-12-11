@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/ab453c5ec40e394f5be028fe1e40e7ddf2103b7f15da8778e9a5186618cfbe40) · 固定材料版本 `digest-material-ab453c5ec40e394f5be028fe1e40e7ddf2103b7f15da8778e9a5186618cfbe40@1` · [一手原站](https://modalitynet.com/)
 
-## 深度拆解与复核
-
 - ==ModalityNet 与 World Compiler 是什么（核心定义）==：ModalityNet（`modalitynet.com`）与 World Compiler 是诺亦腾机器人（[Noitom Robotics](../entities/companies/Noitom%20Robotics.md)）推进的具身多模态数据基础设施体系。针对纯原始人类视频外包模式（约 200 元/小时毛利见底且易因质量瑕疵导致下游模型 Loss 停滞、成功率停留在 40%）的行业困局，该体系先在百平米及万平米动捕基地验证数据的可学习性（Learnability），再借助人体结构先验将低配便携设备采集的稀疏信号编译成全模态物理真值。
 - 背景与归属：本材料整理自 2026-07-20 对诺亦腾机器人（[Noitom Robotics](../entities/companies/Noitom%20Robotics.md)）创始人戴若犁的深度行业对话，并结合 2026 年 8 月团队官方发布的 Episode 3（`arXiv:2608.16222`）开源进展进行对账。立场上，受访人为商业具身数据基础设施供应商创始人，访谈阐述直接服务于商业客户拓展与生态路线心智建立，须区分可下载的开源数据集实体与前瞻性产能宣讲。
 - 核心实证与边界：2026 年 8 月发布的 Episode 3（`arXiv:2608.16222`）于 Hugging Face 开放 617.5 小时（约 200.1M 帧 @ 90 Hz、132 名演员、215 GB）高精度 HiPHI-MOV 全身动捕及 245.7 小时人机交互（HOI）数据，首次用可下载实体兑现 7 月访谈的开源承诺。商业与物理边界在于：访谈披露的“海外千小时至千万小时级需求暴涨”与“百万人小时规模产能规划”带有强烈的商业路线图宣讲成分，而当前下游大厂普遍缺乏对应体量的训练算力配置，也尚未跑通百万小时级数据的单调正收益。

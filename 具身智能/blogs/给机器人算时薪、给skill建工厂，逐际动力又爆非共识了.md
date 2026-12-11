@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/ce7943816837ad70862aea9e4748f6f9e0992a27351228d3969a1393bef4aed6) · 固定材料版本 `digest-material-ce7943816837ad70862aea9e4748f6f9e0992a27351228d3969a1393bef4aed6@1` · [一手原站](https://www.limxdynamics.com/en/about) · [触发线索（量子位）](https://mp.weixin.qq.com/s/8461eO0tqOEu4MMTUMs0_g)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 > 口径与利益披露：本导读主体事实锚定逐际动力（LimX Dynamics）2026-11-30 深圳 LIMX DAY 创始人张巍演讲与现场实测报道（42HOW、36Kr），并交叉核对逐际动力官网公司里程碑/技术公告及 Figure AI 官方 F.02 退役公告；涉及 1,000 倍与 100 倍提效、1/50 标注成本及 1/10 模型成本源自企业现场披露（待官网白皮书补证），逐际动力作为融资近 4 亿美元（2026 年半年内完成 B 轮及 Pre-IPO 轮）的具身智能创业公司，其 RNV 标尺与双产线叙事服务于自身「算法+OS+工具链」平台定位。

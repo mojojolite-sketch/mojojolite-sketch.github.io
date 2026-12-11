@@ -25,8 +25,6 @@ origin_domain: "x"
 
 [本地原件归档](../../../raw/17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980) · 固定材料版本 `digest-material-17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980@1` · [一手原站](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · [触发线索（Shaun Maguire）](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：后量子密码（PQC）危机沟通与链上治理响应机制，是指当政府安全机构或互联网基础设施厂商发布密码学迁移预警时，数字资产市场参与方与公链开发团队如何区分「面向 RSA 与传统 PKI 的远期标准升级动员」同「针对区块链椭圆曲线签名（ECDSA / Schnorr）的即时可验证破译威胁」，并通过协议升级路线图（如预编译验证、软/硬分叉）协调资产托管安全与社区产权共识的治理过程。

@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 [本地原件归档](../../../raw/c0731531fed378322a6a2aed89b0594ec29d6cbf834bb0468b3904ca2e37bd65) · 固定材料版本 `digest-material-c0731531fed378322a6a2aed89b0594ec29d6cbf834bb0468b3904ca2e37bd65@1` · [一手原站](https://arxiv.org/abs/2607.22807)
 
-## 深度拆解与复核
-
 - 口径与利益：本文为东北大学（Northeastern University：Zixuan Wu、Arjun Guha）与韦尔斯利学院（Wellesley College：Carolyn Jane Anderson）联合发表的实证研究论文《The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages》（arXiv:2607.22807，v1 提交于 2026-07-24、v2 修订于 2026-10-21）。作者无特定语言商业推广利益，但需锁定两项实验边界：第一，采用单一轻量脚手架 `mini-swe-agent` 与 100 道竞赛算法题（MiniLCB，单文件或小目录、可见全量单测），不等同于十万行级多文件工程仓库；第二，成本口径仅计量 Output Tokens（含闭源模型的隐藏推理 Token，不统计启用 Prefix Caching 后的 Input Tokens 账单）。
 
 ### 一、实验设计与跨语言 Output Token 惩罚全表

@@ -25,8 +25,6 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/5eda73f16b07518941b64be273b7553e036b36ae94943f5cffd984875d5ee91c) · 固定材料版本 `digest-material-5eda73f16b07518941b64be273b7553e036b36ae94943f5cffd984875d5ee91c@1` · [一手原站](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt)
 
-## 深度拆解与复核
-
 - 口径与利益：本条为 The a16z Show（Hosted by Simplecast / AdsWizz，Apple Podcasts 与 Spotify 同步分发）于 2026-11-22 重播的 [Simplecast REPLAY 单集（Ep 1267，47m54s）](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt)，原期为 [a16z 官网 2018-12-24 首播（Ep 421，46m16s）](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/)，由 a16z 合伙人 Chris Dixon 对话科技史作者 Brian McCullough，围绕其著作《How the Internet Happened: From Netscape to the iPhone》（覆盖约 1993 年 Netscape 至 2007 年初代 iPhone）展开。a16z 在 [官网披露声明](https://a16z.com/disclosures/) 注明其及关联方可能持有讨论公司权益；Chris Dixon 作为风险投资人天然倾向论证「低门槛开放生态终将打破既有巨头」，且 2018 年录音中关于移动创新低谷、VR/加密候选的判断仅反映 2018 年历史现场，不可直接视为 2026 年现状。
 
 ### 一、核心机制拆解：互联网周期的五条结构规律

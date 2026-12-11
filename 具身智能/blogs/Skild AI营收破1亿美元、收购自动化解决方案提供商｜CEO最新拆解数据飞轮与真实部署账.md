@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/5777e8d9259315ea26d24f3226da991e3430ec706963057b93e1a599ccd301f3) · 固定材料版本 `digest-material-5777e8d9259315ea26d24f3226da991e3430ec706963057b93e1a599ccd301f3@1` · [一手原站](https://www.skild.ai/blogs/s1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/1EcvLeYGUR6ua2nvzul5Cg)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==S1（Skild AI 视频上下文具身基础模型）是什么（核心定义）==：S1 是 Skild AI 面向机器人操作任务推出的具身基础模型，通过大规模多源数据预训练习得视频上下文学习（In-Context Learning，ICL）能力，在推理阶段仅凭单条演示视频提示即可在不更新模型权重（无 SFT 后训练）的条件下跨本体执行长达 10 分钟的未见长程操作任务，旨在替代传统视觉-语言-动作（VLAs）模型每逢新任务便需重采遥操作数据并微调的部署范式。

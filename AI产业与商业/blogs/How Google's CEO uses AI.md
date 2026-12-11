@@ -25,8 +25,6 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/9ec6fdec5870a2fbf8987d5d735c6c26894ea7e62eeb7d39879d00efc83b6a4e) · 固定材料版本 `digest-material-9ec6fdec5870a2fbf8987d5d735c6c26894ea7e62eeb7d39879d00efc83b6a4e@1` · [一手原站](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/iKcqJMBeu2c)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==How Google's CEO uses AI（核心定义）==：这是 Alphabet 与 Google CEO Sundar Pichai 在 [Sources 深度访谈](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets)（对应 [YouTube Short 节选](https://www.youtube.com/shorts/iKcqJMBeu2c)）中披露的内部工作流与技术路线全景：Pichai 通过两类内部 Agent（跨研发群聊摘要 Agent 与分产品线算力遥测利用率 Agent）压缩日常信息获取耗时并辅助资本开支判断，同时保留人类在环拍板（未交由模型自动审批），并以 Gemini 4 Argon 发布、递归自我改进（RSI）与 24/7 微虚拟机（micro-VM）沙盒承载消费及企业智能体演进。
@@ -60,8 +58,6 @@ origin_domain: "press"
 - 监管与量子时间表：针对多边白宫协议，Google 已自愿将前沿模型提交美国政府测试；Pichai 反对美国各州出台碎片化法规，主张参考金融业会计准则与 FINRA 模式建立统一测试标准与独立第三方评估机制。量子计算方面，Google 团队在近 10 年周期内持续达成或超越内部里程碑，Pichai 预计未来 5 年内将出现实际商业应用，届时 Google Cloud 团队有望与客户谈判商业化量子算力（quantum deployments）订单。
 
 ### 横向对比
-
-![机制横向对比：内部 CEO 决策代理 vs 消费与企业通用智能体 vs 长远算力与自主系统底座](assets/auto_9ec6fdec_matrix.svg)
 
 | 维度 | 内部 CEO 决策代理 | 消费与企业通用智能体（Gemini / Spark） | 长远算力与自主系统底座 |
 | :--- | :--- | :--- | :--- |

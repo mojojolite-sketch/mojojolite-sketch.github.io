@@ -27,8 +27,6 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/95ecf52ea44232bc9f42ee873e3540efddce9db0c55c776aaf55426d66854c45) · 固定材料版本 `digest-material-95ecf52ea44232bc9f42ee873e3540efddce9db0c55c776aaf55426d66854c45@1` · [一手原站](https://www.davidsenra.com/episode/tobi-lutke)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Tobi Lütke 公司工程化、AI 代理工作流与创始人治理体系是什么（核心定义）==：Shopify 联合创始人兼 CEO Tobi Lütke 在 2026 年两期 David Senra 长篇访谈中提出的一套以软件工程原语重构组织与研发的系统方法论，核心机制包括以 Python 与 SAT solver 构建期望状态组织模型 Shopify OS、以动态薪酬滑块（sliders）与相位跃迁门禁（phase transitions）实现风险与自治权交易，并在 AI 代理（AI factories）与形式化验证（formal verification）加持下推动从多年度项目向周末级代码重构（weekend rewrite）演进；其核心边界在于 Ep. 57 的 AI 工程实效尚缺完整逐字稿及量化仓库审计披露。

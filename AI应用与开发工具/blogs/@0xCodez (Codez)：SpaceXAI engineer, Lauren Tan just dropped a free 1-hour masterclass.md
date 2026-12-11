@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/24e58e803eb6a5db405fdcb3ef821998c66b8a1a215e436e8f81096010fde1ea) · 固定材料版本 `digest-material-24e58e803eb6a5db405fdcb3ef821998c66b8a1a215e436e8f81096010fde1ea@1` · [一手原站](https://x.ai/bot/guides/grok-bot-101) · [触发线索（X (@0xCodez)）](https://x.com/0xCodez/status/2122089481373421966)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Grok Bot 与 pstack 是什么（核心定义）==：前者是 SpaceXSI（xAI）推出的持久化云端桌面智能体，通过为 Agent 分配真实云电脑（含桌面、文件系统、终端与已登录应用）并结合 Cursor 生态的 MCP、Plugins 与 Skills，承担外环上下文聚合与日常任务编排；后者是 Lauren Tan（@poteto）开源于 `cursor/plugins` 仓库的工程化 Agent 技能与验证工具集（以 `/poteto-mode` 为统一入口），通过 22 个标准化 playbook、24 条工程原则与多模型对抗审查门禁，约束内环编码 Agent 减少低质冗余代码（slop）并实现可验证的并发开发。
@@ -62,8 +60,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 - 插件边界、Benny 自动化包与跨宿主适配：`pstack` 明确不内置规划技能（作者认为最佳规格说明书就是代码本身），`/deslop`、`control-cli`（面向 CLI 与 TUIs）和 `control-ui`（面向浏览器、Electron 与 Web 应用）需另行安装 `cursor-team-kit` 插件；仓库同时附带处于休眠状态的 `benny` 自动化包（通过 `FOR_AGENTS.md` 安装至 `.cursor/automations/benny/`，依托 Cursor Automations 自动分诊 Slack 问题报告并附带真实 UI 证据修复）；针对 Claude Code 用户，项目根目录通过 `node scripts/generate-pstack-harness-trees.mjs` 在 `harness/pstack/` 生成兼容目录，遇到依赖 Cursor 原生能力（如 bugbot 或 automations）的步骤时以单行提示跳过。
 
 ### 横向对比
-
-![机制横向对比：Grok Bot vs pstack vs Claude Code 适配模式](assets/auto_24e58e80_matrix.svg)
 
 | 维度 | Grok Bot（SpaceXSI） | pstack（Cursor / @poteto） | Claude Code 适配模式（harness/pstack） |
 |---|---|---|---|

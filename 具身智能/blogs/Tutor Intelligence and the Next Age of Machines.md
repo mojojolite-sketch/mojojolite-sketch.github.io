@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9) · 固定材料版本 `digest-material-6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9@1` · [一手原站](https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines)
 
-## 深度拆解与复核
-
 - ==Tutor Intelligence「部署前置」飞轮是什么（核心定义）==：Tutor Intelligence 主张越过实验室等待通用智能成熟的阶段，直接将单臂码垛机器人 Cassie 与双臂半人形机器人 Sonny 租入北美制造与物流产线，借助远程人类导师（Tutors）实时接管长尾异常以保证首日正净经济价值，同时利用付费机队回流同构型真实操作数据训练基础模型。
 - 背景与归属：场景与利益披露——《Tutor Intelligence and the Next Age of Machines》（2026-11-01）由 Co-Founder & CEO Josh Gruenstein 署名发于公司官方博客，写于 a16z 领投 7,500 万美元（\$75M）B 轮节点（与库内 [Investing in Tutor Intelligence](Investing%20in%20Tutor%20Intelligence.md) 互为创始人宣言与领投方叙事对照）；作为全栈软硬一体创业公司，作者倾向强调平台复利（full-stack compounding），评估时须把当下物理商业回路与远期宏观愿景拆开校验。
 - 核心实证与边界：公司累计融资 1.17 亿美元，以 14–18 美元/小时或按件收费交付 Cassie 与 Sonny（上线耗时低至 8 小时），将远程纠偏成本转化为付费工位现金流并规避了纯数采商被下游替代的风险；但创始人两项宏观主张存在口径边界——「未来一年制造美国工业机器人产量多数（plurality）」系基于美国本土制造整机狭义口径（未计日欧巨头主导的进口组装盘），且「已完成美国有效劳动 0.02 bps」缺乏在网机队台数与稼动工时披露。
@@ -43,8 +41,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 3. Cassie 与 Sonny 双代本体分工（本工作台核查）：首款平台 Cassie 瞄准纸箱与托盘等「物理世界协议缓冲区（protocol buffers）」的码垛与拆垛（该工种全美年均流动率周期仅 3 个月、存在约 500K 岗位缺口），公司宣称未来一年将制造美国全部工业机器人中的多数（plurality），其中主力为 Cassies；第二款平台 Sonny 为面向高灵巧度手工作业（handwork）的半人形机器人（semi-humanoid），兼顾可规模制造性与前沿基础模型的速率与可靠性边界。双方已在北美（North America）Fortune 50 巨头至中小家族企业规模化运行，累计参与生产与发运数亿件 Americans 日常消费品。
 
 ### 二、 核心数据核查、口径边界与赛道锚点对照
-
-![机制横向对比：Tutor Intelligence vs 纯第三方数采商 vs 重工交钥匙 RaaS](assets/auto_6688bc2a_matrix.svg)
 
 - ✅ 融资、商业计费与《Investing in Tutor》互证（本工作台核查）：对照本库 [Investing in Tutor Intelligence](Investing%20in%20Tutor%20Intelligence.md) 与 [Scale VP 部署层拆解](具身基模之上，还有应用层｜Scale%20VP合伙人：部署公司将分走模型公司的蛋糕.md)，Tutor 累计融资 \$117M（\$75M B 轮 + \$34M A 轮等），以 \$14–\$18/小时或按件收费交付 Cassie 与 Sonny（上线耗时低至 8 小时），将「远程人工纠偏成本」转化为付费工位现金流。==对照赛道锚点 T2 与 T4（Beyond 1M Hours 与 Eidon AI 复盘），Tutor 避开了第三方数采商「客户池仅约 20 家 + 下游自采即遭抛弃」的消亡陷阱，因为其 Data Factory 与客户机队采自同构型、直接服务同一 SLA==。
 - ⚠️ 「美国工业机器人产量多数（plurality）」与「0.02 bps 劳动占比」口径审视（本工作台推断）：原文称未来一年 Tutor 将制造美国工业机器人产量中的多数（主要为 Cassies），并估算当前 Tutor 已完成美国经济有效劳动的 0.02 bps（并设定终极 KPI 为超越当今全球经济价值的 100%）。需注意美国本土工业机器人制造业本就高度日欧化（FANUC、KUKA、ABB、Yaskawa 主导整机进口与组装），若仅以「美国本土注册制造单臂物流整机口径」统计，少数千台产能即可形成所谓 plurality，并不等同于在北美全行业装机份额中占主导；同时 0.02 bps 劳动占比缺乏可核验机队台数与稼动工时披露。

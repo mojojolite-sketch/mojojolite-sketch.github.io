@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/f207d95220bcea08c6eb7fb8d94a3659f590db310ca266f9635daacba03c0e28) · 固定材料版本 `digest-material-f207d95220bcea08c6eb7fb8d94a3659f590db310ca266f9635daacba03c0e28@1` · [一手原站](https://mp.weixin.qq.com/s/FaQ1xPIc8hsAg9x1qSWd5A)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：航改型工业燃气轮机通过拆除民航涡扇发动机风扇与涵道并重构低压压气机及动力透平，将退役核心机转化为 25–70 MW 级表后发电（BTM）机组。普惠（Pratt & Whitney）系主力路径包括基于 JT8D-219 的 FT8（30 MW 级）、基于 PW4000 的 FT4000（70 MW 级）及尚无货架航改方案的 PW2000 与 IAE V2500。

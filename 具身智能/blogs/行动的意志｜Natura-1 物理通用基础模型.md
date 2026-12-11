@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/83023a87934009d2f2507762c00db07f161133beeb1ca4e31039096b8d7e79a1) · 固定材料版本 `digest-material-83023a87934009d2f2507762c00db07f161133beeb1ca4e31039096b8d7e79a1@1` · [一手原站](https://www.naturewill.com/blog/natura-1) · [触发线索（自然意志 Nature Will）](https://mp.weixin.qq.com/s/aedMTLomdr9MuVb1sU5y5A)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==Natura-1 是什么（核心定义）==：[Nature Will (自然意志)](https://www.naturewill.com/about) 推出的首个面向物理世界的通用基础模型，采用 50B 参数 MoE Transformer 架构，通过超 100 万小时第一人称人类操作视频-语言-动作联合预训练与少量真机后训练，在 100 毫秒控制闭环内直接驱动 20-DoF 灵巧手执行零样本自然语言指令与长程灵巧操作，着力打通通用策略泛化能力与高自由度灵巧手控制精度之间的行业断层。

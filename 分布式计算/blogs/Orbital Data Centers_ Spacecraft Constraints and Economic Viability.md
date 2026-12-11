@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/228bad06d810e25c1caa1f42cf051d6d59b94de2ab41d469b22b9612bba262ff) · 固定材料版本 `digest-material-228bad06d810e25c1caa1f42cf051d6d59b94de2ab41d469b22b9612bba262ff@1` · [一手原站](https://arxiv.org/abs/2604.27197) · [触发线索（arxiv.org）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFED_jVeCjce1UHVN65zV96NUgf2nDLcRjS6EcSNi7JueU_VyRZrJnoP3ypM6s4CDjFuaxH7coaRVxJGdZCv-YkNSrZbWwjUIrn8K3IU0-D6THVshsI-g==)
 
-## 深度拆解与复核
-
 > 口径与利益披露（信源归属）：本导读穿透原触发链接（vertexaisearch 重定向）至真实一手预印本 *Orbital Data Centers: Spacecraft Constraints and Economic Viability*（arXiv:2604.27197 [physics.gen-ph]，2026-04-29 arXiv 公开，手稿日期 2026-05-01），唯一作者为 Slava G. Turyshev（NASA Jet Propulsion Laboratory / Caltech，即 JPL/Caltech）。与商业航天发射商或初创算力卫星公司的路演视角相反，Turyshev 代表传统宇航系统工程「保守全闭环核算」立场——强制要求把日蚀储能、固定平台结构、空地通信带宽上限与有限寿命硬件更新周期全部计入分母。
 
 ### 一、1 MW 锚点质量预算与集群闭合框架拆解

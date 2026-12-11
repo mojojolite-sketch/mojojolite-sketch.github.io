@@ -26,8 +26,6 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 [本地原件归档](../../../raw/b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca) · 固定材料版本 `digest-material-b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca@1` · [一手原站](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03)
 
-## 深度拆解与复核
-
 ### 核心定义、背景归属与实证边界
 
 - ==核心定义==：本篇为 Bernstein 于 2026-12-03 发布的中国半导体行业快评，评估 DeepSeek 在华为昇腾 Ascend 950DT-PC16 UBL128 上的推理优化突破与非 CUDA 算力栈的经济性。报告指出，中国 AI 基建正由早期将 CUDA 模型简单移植至国产芯片，转向围绕本土芯片拓扑、P/D 配比与网络互联的深度软硬协同：DeepSeek 以 DeepInfer 框架、TileLang 编译环境及算子/调度重写配合华为硬件微架构调整，将单卡实际推理产出追至 GB200 的 37%（118 vs 318 元/卡/时），较 20% 纸面 FP8 算力比实现 1.85 倍协同提效；训练端华为依托 8,192 卡 UB-Mesh SuperPoD 推进替代，整体中美代际差由 5 年收窄至约 2 年。
