@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Scale AI & Hugging Face合作论文一作
+- 定位与说明：Scale AI & Hugging Face合作论文一作
 - 关联账号与官方入口：
   - arXiv（Jade Choghari）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Choghari%2C+Jade) · 登记对象 `digest-publisher-09b7667a3d7f7363aa767843` — Scale AI & Hugging Face合作论文一作
 
@@ -37,7 +37,7 @@
   > Robots operating in real-world environments must execute complex, multi-step bimanual tasks over long horizons rather than single, isolated actions. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

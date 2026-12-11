@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 [本地原件归档](../../../raw/0bdbf4eb581d02d13f2f24675774be00fcf0ac709ea4c78a9ce374ba153f3f99) · 固定材料版本 `digest-material-0bdbf4eb581d02d13f2f24675774be00fcf0ac709ea4c78a9ce374ba153f3f99@1` · [一手原站](https://www.youtube.com/watch?v=W0hCs45h6QY) · [触发线索（晚点再听LaterCast）](https://mp.weixin.qq.com/s/QiXeVPsWMDrZ8p3KixI44w)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Circleback 是什么（核心定义）==：面向团队协作的 AI-powered 会议纪要与组织对话记忆平台（AI-powered meeting notes and automations），在工程上以跨平台 Swift 原生音视频采集引擎（macOS ScreenCaptureKit 与 Windows OBSKit/libobs）实现免 Bot 会议录制，再经分段 MP4 流式持久化、多模态屏幕读取与覆盖会议/日历/邮件的远程 MCP 服务（Circleback CLI 与 API 并行），将分散对话转化为可溯源纪要、自动派发行动项及外部 AI 助手可调用的实时上下文。
+- ==Circleback 是什么（定义）==：面向团队协作的 AI-powered 会议纪要与组织对话记忆平台（AI-powered meeting notes and automations），在工程上以跨平台 Swift 原生音视频采集引擎（macOS ScreenCaptureKit 与 Windows OBSKit/libobs）实现免 Bot 会议录制，再经分段 MP4 流式持久化、多模态屏幕读取与覆盖会议/日历/邮件的远程 MCP 服务（Circleback CLI 与 API 并行），将分散对话转化为可溯源纪要、自动派发行动项及外部 AI 助手可调用的实时上下文。
 - 背景与归属：产品于 2023 年 1 月由两位软件工程师在职启动、同年 7 月全职投入，总部位于旧金山（San Francisco），入选 Y Combinator Winter 2024（W24）批次（Primary Partner 为 Gustaf Alströmer），[YC 官方档案](https://www.ycombinator.com/companies/circleback)显示其 `Founded: 2023`、`Batch: Winter 2024`、`Location: San Francisco`、`Team Size: 8`（招聘页同步挂出 Senior Software Engineer、Software Engineer、Founding Marketer、Design Engineer 与 Software Engineering Intern 岗位，全职年薪区间 \$140K-\$280K）。联合创始人兼 CEO Ali Haghani 曾任 Stripe 软件工程师（主导将 LLMs 首次集成至客服支持体验，年降运营成本超 \$2M）及 Twitter 广告与实验系统工程师；联合创始人兼 CPO Kevin Jacyna 曾任 Tableau 高级软件工程师（负责预测分析与桌面/Web 兼容性，早年曾在加拿大 Canada 打 Junior A 冰球）。2024 年 11 月 26 日公司宣布完成 [\$2.5M 种子轮融资](https://circleback.ai/blog/seed-funding)，投资方包括 Y Combinator、Rebel Fund、Pioneer Fund、Transpose Platform 及天使投资人 Kulveer Taggar、Oliver Jung、JJ Fliegelman、Rich Aberman、Jason Freedman 等（YC 新闻栏同时收录 2024 年 3 月 Computer Science at UBC 报道投资 \$500K、2024 年 6 月 TIME 评选及 2024 年 11 月 TechCrunch 报道）。
-- 核心实证与边界：已归档一手资料核验了 2024 年 11 月的数千名早期客户基础（公开背书用户包括 Machine Learning Engineer 顾问 Hamel Husain、Pensford/LoanBoss 创始人 JP Conklin、Mise Studio 联合创始人 Aly Lopez、Coinshift CEO Tarun Gupta、Nora CEO Behrouz Hariri 及 Variance CEO Karine Mellata）与 \$2.5M 种子轮融资、2026 年 3 月上线的跨会议/日历/邮件 MCP 连接器（Free 档即开放）、2026 年 4 月耗时 2 个月完成的 Electron 至 Swift 原生录音引擎重构（含 500 ms 时钟停滞降级与分段 MP4 崩溃至多丢 1 秒的容错设计），以及 2026 年 10 月披露的多模态屏幕解析硬边界（仅限视频录制、单文件超 512 MiB 跳过、8 分钟后停止分析）。主要缺失与未核验边界在于：EO 频道（EO (@eoglobal)）YouTube 访谈原片《A Small Team is Winning with AI. Here's How They're Making It | Circleback》（[视频链接](https://www.youtube.com/watch?v=W0hCs45h6QY)）因平台反爬风控阻断未能抓取完整逐字稿，外部归因的 11,000+ 付费客户、350 家 YC 公司、8 人团队人均超 \$1M ARR（推算总 ARR 超 \$8M）及 99% 代码非手写等口述指标尚无第三方审计财报或代码仓提交统计复核；同时，[官方定价页](https://circleback.ai/pricing)及文档未披露免费转付费转化率、Pro/Business/Enterprise 席位分布、净美元留存率（NDR）、ASR 与大模型推理毛利率及线上代码回滚率。
+- 实证与边界：已归档一手资料核验了 2024 年 11 月的数千名早期客户基础（公开背书用户包括 Machine Learning Engineer 顾问 Hamel Husain、Pensford/LoanBoss 创始人 JP Conklin、Mise Studio 联合创始人 Aly Lopez、Coinshift CEO Tarun Gupta、Nora CEO Behrouz Hariri 及 Variance CEO Karine Mellata）与 \$2.5M 种子轮融资、2026 年 3 月上线的跨会议/日历/邮件 MCP 连接器（Free 档即开放）、2026 年 4 月耗时 2 个月完成的 Electron 至 Swift 原生录音引擎重构（含 500 ms 时钟停滞降级与分段 MP4 崩溃至多丢 1 秒的容错设计），以及 2026 年 10 月披露的多模态屏幕解析硬边界（仅限视频录制、单文件超 512 MiB 跳过、8 分钟后停止分析）。主要缺失与未核验边界在于：EO 频道（EO (@eoglobal)）YouTube 访谈原片《A Small Team is Winning with AI. Here's How They're Making It | Circleback》（[视频链接](https://www.youtube.com/watch?v=W0hCs45h6QY)）因平台反爬风控阻断未能抓取完整逐字稿，外部归因的 11,000+ 付费客户、350 家 YC 公司、8 人团队人均超 \$1M ARR（推算总 ARR 超 \$8M）及 99% 代码非手写等口述指标尚无第三方审计财报或代码仓提交统计复核；同时，[官方定价页](https://circleback.ai/pricing)及文档未披露免费转付费转化率、Pro/Business/Enterprise 席位分布、净美元留存率（NDR）、ASR 与大模型推理毛利率及线上代码回滚率。
 
 > 口径与利益披露：本导读主线严格基于 Circleback 官方博客、工程技术文档、公开定价页及 Y Combinator 官方档案。上述一手信源均出自公司自身或投资方披露通道，带有商业推广与产品招募属性；涉及团队人数（8 人）、种子轮金额（\$2.5M）与工程架构参数均有一手原文互证，未归档视频中的经营与代码占比数字在未获审计依据前仅作待核验口径处理。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 桌面端免 Bot 录音引擎重构与跨端状态桥接
 Circleback 早期桌面端（Desktop）与移动端（Mobile）共同支撑线上（Online）及线下会议采集，早期桌面端将实时音视频录制逻辑置于 Electron 渲染进程中，长期受制于浏览器运行时的垃圾回收（GC）停顿、进程节流及与 React 渲染周期耦合引发的故障。工程团队 Arthur Guiot 在 2026 年 4 月发布的[工程博客](https://circleback.ai/blog/how-we-rebuilt-our-electron-recording-engine-in-swift)中披露，其用 2 个月完成原生层重写，将采集核心迁移至共享 Swift 运行时：
@@ -67,7 +67,7 @@ Circleback 早期桌面端（Desktop）与移动端（Mobile）共同支撑线�
 | Windows 桌面端（免 Bot） | Swift + OBSKit(libobs) + WGC/BitBlt 回退 + fragmented MP4 | 声纹匹配日历受邀人（无匹配时退化为 Participant N） | 支持视频录制解析（受 512 MiB 与 8 分钟截断限制） | 复杂桌面窗口/模拟器采集与动态黑帧回退 |
 | 移动端 / Apple Watch | 原生 Mobile 与手表端音频录制 | 声纹匹配日历受邀人（无匹配时退化为 Participant N） | 无（纯音频录制无屏幕上下文） | 线下当面沟通与临时语音记录 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Circleback 在拥挤的 AI 会议记录赛道中建立起清晰的产品工程辨识度：其一，通过自研 Swift 原生采集引擎（`ScreenCaptureKit`/`OBSKit` + `Atomic` 宏桥接 + `fragmented MP4`）彻底剥离 Electron 渲染进程的稳定性债务，使免 Bot 录制具备低丢包与抗时钟漂移能力；其二，将 MCP 上下文边界从单点会议扩展至日历与邮件线程，并在 Free 档开放 API/MCP/CLI 借力 Cursor、Claude Code 等开发者生态扩散，再以 Business/Enterprise 的“无限免费查看者”降低全组织扩散门槛。不过，其屏幕多模态解析仍受 512 MiB 与 8 分钟截断的成本/算力约束，且当前外界关注的“8 人团队人均超 \$1M ARR 与 99% 代码非手写”等经营及研发效率指标均缺乏可独立验证的一手财务与代码仓数据，商业化留存与大模型推理单位经济尚待进一步披露。
 

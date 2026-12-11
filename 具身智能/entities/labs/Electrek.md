@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：新能源车与自动驾驶/机器人垂直科技媒体
+- 定位与说明：新能源车与自动驾驶/机器人垂直科技媒体
 - 关联账号与官方入口：
   - 科技媒体官网（Electrek）：[机构／作者主页](https://electrek.co/) · 登记对象 `digest-publisher-1dbee7d1de8c7aa009e413ff` — 新能源车与自动驾驶/机器人垂直科技媒体
 
@@ -25,7 +25,7 @@
   > Tesla has registered a new German company whose business address is the headquarters of EMAG, a struggling machine-tool maker that builds production equipment for the gears inside humanoid robots. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。
+- 定位与说明：• IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。
 - 关联账号与官方入口：
   - 机构官网（Gartner）：[机构／作者主页](https://www.gartner.com/en/newsroom) · 登记对象 `digest-publisher-08375f5318c207ece5507a6e` — • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。
 
@@ -25,7 +25,7 @@
   > Worldwide IT spending is expected to reach \$6.37 trillion in 2026, up 14.2% from 2025, according to the latest forecast by Gartner, Inc., a business and technology insights company. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：总部位于德国 Metzingen，创始人兼 CEO David Reger。
+- 定位与说明：总部位于德国 Metzingen，创始人兼 CEO David Reger。
 - 关联账号与官方入口：
   - Official Website（NEURA Robotics）：[机构／作者主页](https://neura-robotics.com/) · 登记对象 `digest-publisher-acaca78c5bb27630a147d4a1` — 总部位于德国 Metzingen，创始人兼 CEO David Reger。
 
@@ -73,7 +73,7 @@
   > Physical AI needs real-world training data: vision, sound, touch, force, spatial awareness. None of it can be sourced online or generated synthetically. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

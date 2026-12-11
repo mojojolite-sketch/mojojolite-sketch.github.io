@@ -28,10 +28,10 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 [本地原件归档](../../../raw/0620c47da20f85f61f634c87731dd8c1b1029c507dac9682b9e1f4cb37b88ef9) · 固定材料版本 `digest-material-0620c47da20f85f61f634c87731dd8c1b1029c507dac9682b9e1f4cb37b88ef9@1` · [一手原站](https://www.a16z.news/p/investing-in-world-mechanics)
 
-## 核心观点
+## 观点
 
 - ==观点==：==物理 AI 的规模化落地瓶颈正从行为黑盒测试转向内部机理可解释性==，白盒归因是验证世界模型真实泛化边界的必要前提。
-- ==核心定义==：World Mechanics 研发多模态神经网络机理可解释性工具，识别物理 AI 学到的概念表征并反向追溯训练数据缺陷。
+- ==定义==：World Mechanics 研发多模态神经网络机理可解释性工具，识别物理 AI 学到的概念表征并反向追溯训练数据缺陷。
 - 背景与归属：本文由领投方 a16z 合伙人 Justine Moore 等三人署名发布，属于利益相关方官宣。
 
 ## 物理 AI 落地的验证盲区

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - arXiv Author Index（Abdul Dakkak）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Dakkak%2C+Abdul) · 登记对象 `digest-publisher-993ab42cf5288f57c635c98d`
 
@@ -35,7 +35,7 @@
   > 【信源巡检核心摘要】 Modular 官方工程博客深度拆解基于 Mojo 语言在 NVIDIA Blackwell B200 GPU 上编写超越 cuBLAS 的矩阵乘法内核与结构化算子框架，并开源 MAX 内核基准套件 https://github.com/modular/modular 。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

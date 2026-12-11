@@ -31,11 +31,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==VLA 内部物理几何与表征介入（Realized Geometry）是什么（核心定义）==：由 Goodfire AI 联合高校研究团队在 [arXiv:2610.20840](https://arxiv.org/abs/2610.20840) 中提出的机械可解释性测绘与因果介入框架，通过在激活空间中刻画视觉-语言-动作（VLA）模型对 7 项核心控制变量所形成的流形形状、曲率与拓扑结构，解决以往线性探针仅证明信息存在、却无法区分「感知状态信念（State Belief）」与「电机动作指令（Action Command）」的机制盲区。
 - 背景与归属：论文主体来自 AI 可解释性公司 Goodfire AI（联合创始人兼首席科学家 Thomas McGrath 曾任 Google DeepMind Interpretability Lead）与 Harvard University（Kempner Institute 等，Mozes Jacobs、Fenil R. Doshi、Usha Bhalla、Demba Ba、Ekdeep Singh Lubana、Thomas Fel 等）、Stanford University（Aiden Swann、Thomas Icard）、UC Santa Barbara（UCSB Geometric Intelligence Lab，Mathilde Papillon、Nina Miolane）及 UC San Diego（Leon Bergen）；Mozes Jacobs、Aiden Swann 与 Mathilde Papillon 为共同第一作者，Matthew Kowal 与 Thomas Fel 为共同资深作者。该工作于 2026-10-14 提交 v1 并于 2026-11-02 更新 v3（共 41 页，含 8 张主图与 Appendices A–D），同时配套发表了聚焦多维特征器精细引导与数据塑形的 [arXiv:2610.20767](https://arxiv.org/abs/2610.20767)（Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models）及因果层剪枝提效的 [arXiv:2610.20750](https://arxiv.org/abs/2610.20750)（Causal Analysis of Robot Foundation Models Enables Efficiency Gains）。
-- 核心实证与边界：在 MolmoSpaces 仿真环境中对 Ai2 的 MolmoBot（VLM + Flow Matching Action Expert，arXiv:2603.16861）测绘全部 7 项变量，并在真实机器人轨迹数据集 DROID 上跨 MolmoBot、Physical Intelligence 的 π0.5（arXiv:2504.16054）与 Ai2 的 MolmoAct2 完成跨架构对齐验证（夹爪指令 Procrustes 相似度 0.82–0.93，末端位置 0.71–0.73，抓取距离 0.60–0.77，显著高于置乱空基线 Null Baseline 的 0.00–0.18）。实验边界在于当前仅在 MolmoSpaces 仿真器与离线 DROID 轨迹上完成了表征测绘与开环/仿真闭环干预，尚未披露在真实物理机械臂硬件（如 Franka 或 UR5）上实时注入拉回引导向量（Pullback Action Steering）或进行状态信念编辑时的闭环控制频率开销、端到端抓取成功率变化与碰撞安全边界数据。
+- 实证与边界：在 MolmoSpaces 仿真环境中对 Ai2 的 MolmoBot（VLM + Flow Matching Action Expert，arXiv:2603.16861）测绘全部 7 项变量，并在真实机器人轨迹数据集 DROID 上跨 MolmoBot、Physical Intelligence 的 π0.5（arXiv:2504.16054）与 Ai2 的 MolmoAct2 完成跨架构对齐验证（夹爪指令 Procrustes 相似度 0.82–0.93，末端位置 0.71–0.73，抓取距离 0.60–0.77，显著高于置乱空基线 Null Baseline 的 0.00–0.18）。实验边界在于当前仅在 MolmoSpaces 仿真器与离线 DROID 轨迹上完成了表征测绘与开环/仿真闭环干预，尚未披露在真实物理机械臂硬件（如 Franka 或 UR5）上实时注入拉回引导向量（Pullback Action Steering）或进行状态信念编辑时的闭环控制频率开销、端到端抓取成功率变化与碰撞安全边界数据。
 
 > 口径与利益披露：本导读依据一手英文论文 [arXiv:2610.20840v3](https://arxiv.org/abs/2610.20840)（[PDF 原文](https://arxiv.org/pdf/2610.20840)）整理。Goodfire AI 主导核心可解释性工具链与同系列配套论文，研究团队横跨 Goodfire AI 与多所高校实验室，原文未披露外部机器人本体厂商或商业赞助绑定，所评测策略模型均来自 Ai2 与 Physical Intelligence 的公开权重。
 
@@ -50,7 +50,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 ![原论文 p.9 · Figure 8: The geometry recovered in MolmoBot largely reappears in π0.5 and MolmoAct2…](assets/auto_pdf_7a8f3047_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 针对「线性可读性（(F, ε)-Realization）仅证明信息存在、未揭示几何形态与因果方向」的问题，作者在第 2 节提出实现几何（Realized Geometry）的形式化定义：在固定其余上下文变量 z_{-c} 的条件下单独扫描单一概念 z_c = v ∈ V_c，其条件期望激活映射 φ_{c, z_{-c}}(v) = E[f(x)] 在激活空间中张成的流形 M_{c, z_{-c}} 及参数化映射本身即构成该概念的实现几何。以下按「VLM 空间感知 → 任务结构 → Action Expert 动作控制」三层拆解 MolmoBot 的 7 项核心控制变量。
 
@@ -97,7 +97,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | 末端位置（EE Position，ℝ³） | MolmoAct2–MolmoBot：0.73；MolmoAct2–π0.5：0.71；π0.5–MolmoBot：0.72 | 0.11–0.18 | MolmoAct2（AE L16）：R² = 0.78；π0.5（VLM L7）：R² = 0.79；MolmoBot（AE L16）：R² = 0.92 |
 | 抓取距离（Distance to Grasp，双标尺 m / cm） | MolmoAct2–π0.5：0.77；π0.5–MolmoBot：0.64；MolmoAct2–MolmoBot：0.60 | 0.00–0.02 | MolmoAct2（VLM L25）：R² = 0.65 (m) / 0.54 (cm)；π0.5（VLM L14）：R² = 0.71 (m) / 0.62 (cm)；MolmoBot（VLM L25，零样本 sim-to-real 分布外）：R² = 0.39 (m) / 0.44 (cm) |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，VLA 内部物理几何已呈现跨架构收敛趋势（MolmoBot、MolmoAct2 与 π0.5 在 DROID 实机轨迹上形成一致的低维几何流形与双尺度标尺），但当前端到端 VLA 架构在部署端暴露出两项明确工程瓶颈：一是缺乏跨动作块的显式状态记忆，使策略依赖瞬时速度推断阶段并在意外停顿时触发「运动冻结错觉」误开合夹爪；二是状态信念编辑与动作控制信号耦合较深，单维特征引导会引发 200%–350% 的跨关节动作泄漏。后续提升 VLA 真机安全性的有效路径在于引入周期连续的关节角表征（S¹）、显式时序记忆与多维正交拉回护栏（k = 16–64），并在 Franka/UR5 等真实机械臂闭环中补齐控制延迟与碰撞安全边界测试。
 

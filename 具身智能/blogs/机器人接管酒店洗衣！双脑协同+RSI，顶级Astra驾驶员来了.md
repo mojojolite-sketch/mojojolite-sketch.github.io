@@ -32,15 +32,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==大晓机器人“晓新”酒店洗衣方案与 Mundo 是什么（核心定义）==：大晓机器人（ACE Robotics）披露的酒店洗衣“晓新”方案，是面向连锁酒店住客自助洗衣房跑腿流程的双脑分层系统，由云端冻结大模型 GPT-6 Astra 配合 BotAgent 分层技能图谱及 ACE-Brain-0.6 负责任务编排与物理递归自改进（RSI），结合仅输入 1 至 12 张稀疏照片构建刚体/铰接体 MuJoCo 代理场景的 Mundo 定制世界模型做冷启动，目前跑通洗衣篮取送与滚筒开关取放，尚未覆盖布草展平折叠、材料物理标定与一镜到底长程无人值守验证。
+- ==大晓机器人“晓新”酒店洗衣方案与 Mundo 是什么（定义）==：大晓机器人（ACE Robotics）披露的酒店洗衣“晓新”方案，是面向连锁酒店住客自助洗衣房跑腿流程的双脑分层系统，由云端冻结大模型 GPT-6 Astra 配合 BotAgent 分层技能图谱及 ACE-Brain-0.6 负责任务编排与物理递归自改进（RSI），结合仅输入 1 至 12 张稀疏照片构建刚体/铰接体 MuJoCo 代理场景的 Mundo 定制世界模型做冷启动，目前跑通洗衣篮取送与滚筒开关取放，尚未覆盖布草展平折叠、材料物理标定与一镜到底长程无人值守验证。
 - 背景与归属：大晓机器人（ACE Robotics，SenseTime Embodied AI Spin-off，官网 https://www.acerobotics.com/ ）于 2025年7月从商汤科技（SenseTime，00020.HK）“1+X”战略重组中独立分拆，主打“环境先行（ACE, Environment-First）”具身智能路线；董事长王晓刚（Xiaogang Wang）为商汤科技 Co-founder、Executive Director、首席科学家及香港中文大学 CUHK MMLab 教授，首席科学家陶大程（Dacheng Tao）为 Australian Academy of Science（澳大利亚科学院）Fellow、新加坡南洋理工大学 NTU S-Lab Distinguished University Professor 及前京东探索研究院（JD Explore Academy）首任院长；2026年2月完成蚂蚁集团（Ant Group）领投的天使轮（Angel Round，Qiming Venture Partners 启明创投、Legend Capital 联想创投、Hony Capital 弘毅投资、上海交大菡源资产、SenseTime Guoxiang Capital 商汤国香资本跟投），2026年6月完成 Angel+ Round（Geely Capital 吉利资本、上海科创基金、临港科创种子基金、Fortune Capital 达晨财智、SCGC 深创投、MetaX 沐曦股份、Fosun RZ Capital 复星锐正参投），累计融资达数亿美元级。核心开源技术底座 Mundo: Customized World Model（2026年10月）由南洋理工大学 MMLab@NTU（S-Lab）研究团队（Yihang Luo、Zunnan Xu、Shangchen Zhou、Yushi Lan、Kang Liao、Chen Change Loy）联合 ACE Robotics 发布（[技术博客](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) / [项目页](https://mundo-world-model.github.io/) / [GitHub](https://github.com/Luo-Yihang/Mundo)）。参照体系一手基准来自 [Dyna-2.1: A Physical Agent for End-to-End Workflows](https://www.dyna.co/dyna-2.1)（Dyna Robotics，2026-09-29）、[World Labs Atlas 官方技术博客](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds)（Fei-Fei Li、Justin Johnson、Christoph Lassner、Ben Mildenhall 联合创立，2026-09-01）以及 [光轮智能 Lightwheel 一手架构档案](https://lightwheel.ai/)（谢晨 Chen Xie 创立，2026年5月蚂蚁集团领投后估值超 20 亿美元）。
-- 核心实证与边界：已披露量化实证包括三项：1）云端 GPT-6 Astra 首次在线探索单一新原子操作耗时 30 分 15.64 秒（1,815.64 秒），固化为本地可复用技能后该单原子子技能执行降至 18.648 秒（约 97 倍加速，延迟下降超 98%）；2）BotAgent 分层技能图谱覆盖 53 个原子操作原语、14 个语义阶段与 200 余条组合序列；3）烘干机取衣物理 RSI 经 57 小时、165 轮真机自复位试验（含复位与云端诊断平均每轮约 20.7 分钟），迭代 37 条改进假设与约 80 个参数版本后，单次取衣耗时稳定在 170–210 秒，牛仔裤与洗衣网袋等缠绕重物的滚筒平均残留率从 48% 降至 32%（单次最优样本为 19%，按均值口径仍有近三分之一衣物滞留筒内）。商业与验证边界同样明确：2026-11-10 方案仅通过科技日报（Science and Technology Daily）、财经网（Caijing）、品玩（PingWest）、雷锋网（Leiphone）等媒体通稿与专访披露，未公开 arXiv 技术报告、数据集代码或一镜到底无剪辑连续长视频（官方素材仅含 4 段 400x225 至 506x285 分辨率局部剪辑 GIF 动图），且未披露住客洗衣单笔端到端总周转耗时、每小时吞吐量（UPH）、连续多小时无人干预平均无故障时间（MTBF）、工业湿重床单被套拆解及任何衣物展平折叠良率。
+- 实证与边界：已披露量化实证包括三项：1）云端 GPT-6 Astra 首次在线探索单一新原子操作耗时 30 分 15.64 秒（1,815.64 秒），固化为本地可复用技能后该单原子子技能执行降至 18.648 秒（约 97 倍加速，延迟下降超 98%）；2）BotAgent 分层技能图谱覆盖 53 个原子操作原语、14 个语义阶段与 200 余条组合序列；3）烘干机取衣物理 RSI 经 57 小时、165 轮真机自复位试验（含复位与云端诊断平均每轮约 20.7 分钟），迭代 37 条改进假设与约 80 个参数版本后，单次取衣耗时稳定在 170–210 秒，牛仔裤与洗衣网袋等缠绕重物的滚筒平均残留率从 48% 降至 32%（单次最优样本为 19%，按均值口径仍有近三分之一衣物滞留筒内）。商业与验证边界同样明确：2026-11-10 方案仅通过科技日报（Science and Technology Daily）、财经网（Caijing）、品玩（PingWest）、雷锋网（Leiphone）等媒体通稿与专访披露，未公开 arXiv 技术报告、数据集代码或一镜到底无剪辑连续长视频（官方素材仅含 4 段 400x225 至 506x285 分辨率局部剪辑 GIF 动图），且未披露住客洗衣单笔端到端总周转耗时、每小时吞吐量（UPH）、连续多小时无人干预平均无故障时间（MTBF）、工业湿重床单被套拆解及任何衣物展平折叠良率。
 
 > 口径与利益披露：大晓机器人 2026-11-10 酒店洗衣披露属于企业媒体通稿与专访宣传口径，董事长王晓刚在专访中明确表示选择酒店洗衣“也有一部分秀肌肉的考量”，并同步面向 B2B 即时零售前置仓客户推介轮式双臂 W1“晓满”方案；蚂蚁集团同时领投大晓机器人 2026年2月天使轮与光轮智能 2026年5月融资；World Labs、光轮智能与 Dyna-2.1 的一手资料均源于各公司官方产品与研究发布。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Mundo 定制世界模型与大晓具身基座栈
 
@@ -68,7 +68,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | 模型与数据路径 | 冻结云端 GPT-6 Astra + BotAgent（53 原语/14 阶段/200+ 序列）+ 真机 RSI | 单图/多图/文本输入，显式 3D 相机控制，物理动力学交由外部引擎 | OpenUSD SimReady 资产与合成轨迹（Sim-to-Real 迁移差距低于 5%） | URR 统一表征 + 100 万小时人类视频预训练 Dyna-2 + 带长程文本记忆 VLM 编排器 |
 | 实证交付状态 | 媒体通稿与 4 段局部 GIF 动图；单原子技能 30m15.64s 降至 18.648s；取衣 170–210s 且均值残留 32%（最优 19%） | 开放空间模型与 GLB/OpenUSD 导出，明确划界不直接求解接触物理 | 与 NVIDIA 共建 Isaac Lab-Arena 与 RoboFinals，面向高保真柔性体与接触操作 | 公开 1 小时一镜到底无剪辑全流程视频；涵盖 79 步与 13 个决策点；固定折叠站最快 3 天上线 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，大晓机器人“晓新”方案并未在同一技术栈内复刻并打通 World Labs 的高保真三维空间基座、光轮智能的标定级柔性体物理仿真与 Dyna-2.1 的小时级商业布草闭环，而是以“稀疏照片重建加 MuJoCo 刚体冷启动（Mundo）”与“云端 GPT-6 Astra 驱动技能编排及单阶段物理 RSI”组合出了酒店住客自助洗衣篮取送跑腿原型。该组合在刚性篮具搬运、开关门与按键环节具备可演示性，但距离商业化无人洗衣交付仍隔着三项硬约束：其一，Mundo 用 VLM 启发式猜测与刚体 MuJoCo 替代真实材料测量及 FEM/XPBD 布料自碰撞求解，仿真层无法支撑复杂布草展平与防缠绕训练；其二，真机 RSI 迭代后烘干机单次取衣仍耗时 170–210 秒且牛仔裤等缠绕物均值残留率达 32%，尚无法满足长程串行工作流对单步高九可靠性的复利要求；其三，在公开一镜到底连续长视频以及端到端 UPH、MTBF 和展平折叠良率之前，“晓新”跑腿原型与 Dyna-2.1 所验证的 79 步商用布草间整班作业处于不同的工程成熟度层级。
 

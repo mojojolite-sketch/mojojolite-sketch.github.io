@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：光轮智能官网入口 Data and Simulation Infrastructure for Physical AI（@LightwheelAI）
+- 定位与说明：光轮智能官网入口 Data and Simulation Infrastructure for Physical AI（@LightwheelAI）
 - 关联账号与官方入口：
   - website（光轮智能（Lightwheel））：[机构／作者主页](https://lightwheel.ai/) · 登记对象 `digest-publisher-3c7108770660b3b3da543799` — 光轮智能官网入口
   - x（光轮智能（Lightwheel））：[账号主页](https://x.com/LightwheelAI) · 登记对象 `digest-publisher-cbccbcb06a3f5fed3587e135` — Data and Simulation Infrastructure for Physical AI（@LightwheelAI）
@@ -69,7 +69,7 @@
   > - Organization: 光轮智能 (Lightwheel AI, https://lightwheel.ai/), founded in 2023 by Dr. Chen Xie (谢晨, former NVIDIA Simulation Lead / Cruise Simulation Director). Reached \>\$2B valuation in May 2026 financing led by Ant Group. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了》
 

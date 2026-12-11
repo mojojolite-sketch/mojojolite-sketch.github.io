@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：legged\_gym 开源组织
+- 定位与说明：legged\_gym 开源组织
 - 关联账号与官方入口：
   - GitHub（leggedrobotics）：[账号主页](https://github.com/leggedrobotics) · 登记对象 `digest-publisher-22ed57418bd028fc1cc80207` — legged\_gym 开源组织
 
@@ -15,7 +15,7 @@
 
 - MDP强化学习5步
 
-> 导读核心结论：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
+> 导读要点：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -36,7 +36,7 @@
   > In this work, we present and study a training set-up that achieves fast policy generation for real-world robotic tasks by using massive parallelism on a single workstation GPU. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

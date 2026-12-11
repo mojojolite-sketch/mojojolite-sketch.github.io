@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：同主体官网统一归口
+- 定位与说明：同主体官网统一归口
 - 关联账号与官方入口：
   - 官网（Rockchip Electronics (瑞芯微电子)）：[机构／作者主页](https://www.rock-chips.com/) · 登记对象 `digest-publisher-1d86133101116cfee2908896` — 同主体官网统一归口
 
@@ -41,7 +41,7 @@
   > URL: https://www.rock-chips.com/a/en/products/RK35\_Series/2022/0926/1660.html Rockchip-瑞芯微电子股份有限公司 Toggle navigation Stock Code: 603893 中文 / EN Products Solutions News Careers Contact About Wiki PSIRT Support — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

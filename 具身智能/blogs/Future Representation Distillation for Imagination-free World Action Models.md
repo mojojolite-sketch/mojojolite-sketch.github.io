@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/400ba208b55732b4bc6e5f5406aca75f6b48ae96930b6c5762746fb57e3d915c) · 固定材料版本 `digest-material-400ba208b55732b4bc6e5f5406aca75f6b48ae96930b6c5762746fb57e3d915c@1` · [一手原站](https://arxiv.org/abs/2611.04527v2)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析 KAIST 提出的无未来想象世界动作模型（Imagination-free World Action Models, WAMs）DreamFree（Future Representation Distillation, FRD，[arXiv:2611.04527v2](https://arxiv.org/abs/2611.04527v2)）——对比传统 VLAs 与生成式 WAMs，不靠测试期生成未来视频，而用「未来表示蒸馏」把冻结全视频扩散教师的未来特征注入单帧预测编码器，经 Perceiver Readout 与 1B Action DiT 让 14B 骨干在单卡 H200 达到 11 Hz 实时闭环控制。
+- ==定义==：本篇解析 KAIST 提出的无未来想象世界动作模型（Imagination-free World Action Models, WAMs）DreamFree（Future Representation Distillation, FRD，[arXiv:2611.04527v2](https://arxiv.org/abs/2611.04527v2)）——对比传统 VLAs 与生成式 WAMs，不靠测试期生成未来视频，而用「未来表示蒸馏」把冻结全视频扩散教师的未来特征注入单帧预测编码器，经 Perceiver Readout 与 1B Action DiT 让 14B 骨干在单卡 H200 达到 11 Hz 实时闭环控制。
 - 背景与归属（口径与利益相关方披露）：论文由 KAIST Jaehyeong Jo、Sangwon Jang（共同一作）、Sihyun Yu（REPA 一作）、[Seonghyeon Ye](../entities/people/Seonghyeon%20Ye.md)（[NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) 实习生、[DreamZero](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 一作）等联合 Kimin Lee、Sung Ju Hwang 于 2026-11-03 发布（[代码开源](https://github.com/harryjo97/dreamfree)），获韩国 MSIT/NRF 资助，直接对标同组前作 DreamZero 与清华 Fast-WAM。
-- 核心实证与边界：RoboCasa 14B 达 71.7%（加无动作视频 74.4%，5B 为 58.5%），领先 Fast-WAM（44.4%/44.7%）与 Cosmos Policy（67.1%）；LIBERO 均分 98.6%；DROID 真机 50 局 64% 成功率 / 83% 进度（91 ms/chunk），较 DreamZero（56% / 71.8% / 1,632 ms）提速 17.8× 且显著高于 π0.5（16% / 33.5%）。边界在于真机测试局限于分布内且「按压泵头」仅 1/5 成功，跨本体迁移仅在仿真验证。
+- 实证与边界：RoboCasa 14B 达 71.7%（加无动作视频 74.4%，5B 为 58.5%），领先 Fast-WAM（44.4%/44.7%）与 Cosmos Policy（67.1%）；LIBERO 均分 98.6%；DROID 真机 50 局 64% 成功率 / 83% 进度（91 ms/chunk），较 DreamZero（56% / 71.8% / 1,632 ms）提速 17.8× 且显著高于 π0.5（16% / 33.5%）。边界在于真机测试局限于分布内且「按压泵头」仅 1/5 成功，跨本体迁移仅在仿真验证。
 
-### 核心机制与关键数据
+### 机制与关键数据
 
 1. 两阶段 Future Representation Distillation（FRD）机制（核自第 3 节与附录 A/B）：
    - 阶段一（预测视觉编码器蒸馏）：从预训练视频扩散模型（Wan2.2-TI2V-5B 与 Wan2.2-I2V-A14B high-noise expert）做域适配后同时初始化教师 g 与学生编码器 u_theta。对学生 u_theta 施加结构化注意力掩码——当前观测帧 Token 仅彼此自注意，未来潜在帧仅关注当前帧与自身且禁用文本交叉注意力（保证推理时当前帧隐藏状态完全不依赖未来帧）。在训练时对当前帧保持干净（t=0）、未来帧加噪，同步优化原生视频流匹配损失 L_gen 与未来表示对齐损失 L_distill：教师 g 接收干净+加噪完整视频（固定噪声水平 t_d=0.7 仿真 / 0.8 DROID）提取第 j 层特征，学生经两层 Transformer 解码投影器 p_psi 将当前帧特征展开并最大化余弦相似度（仅监督未来帧位置，推理期丢弃教师与投影器）。
@@ -59,7 +59,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 注：表中数值均取自 [arXiv:2611.04527v2](https://arxiv.org/abs/2611.04527v2) 表 1–3、图 4 与图 7。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台认为，DreamFree 用同一组核心作者（Seonghyeon Ye）对自家前作 DreamZero 完成了一次关键范式修正——证实「预测未来像素」对部署端控制属于计算冗余（甚至在柔体形变时变成错误传播源），真正不可替代的是视频扩散教师中间层的时空表征几何；通过 Future Representation Distillation 将 14B 骨干推理耗时压低 17.8 倍至 11 Hz（48 GB A6000 可跑）且保住 5B→14B 与无动作视频的缩放斜率，这一路线为端侧高效利用大视频先验提供了清晰可复现的技术底座，但仍需补足基础原子技能库以突破纯视频迁移的运动学下限。
 

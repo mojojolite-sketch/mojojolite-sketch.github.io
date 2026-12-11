@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Tesla AI 负责人（VP of AI & Autopilot Software），主导端到端 FSD、Generative Gaussian Splatting 与 Neural World Simulator 研发与 ICCV 2025 主题披露。
+- 定位与说明：Tesla AI 负责人（VP of AI & Autopilot Software），主导端到端 FSD、Generative Gaussian Splatting 与 Neural World Simulator 研发与 ICCV 2025 主题披露。
 - 关联账号与官方入口：
   - X（Ashok Elluswamy）：[账号主页](https://x.com/aelluswamy) · 登记对象 `digest-publisher-e8460fe52f0743ad952f6dac` — Tesla AI 负责人（VP of AI & Autopilot Software），主导端到端 FSD、Generative Gaussian Splatting 与 Neural World Simulator 研发与 ICCV 2025 主题披露。
 
@@ -27,7 +27,7 @@
 
 - 这篇文章好好
 
-> 导读核心结论：Tesla FSD V15 世界模型技术拆解是什么（核心定义）：该长文针对 Tesla FSD V15（软件版本 2026.38.6.11，2026-11-21 起向早期 HW4 / AI4 车队推送）推出的车机端实景渲染界面 Reality View 进行工程解构，把外界常混为一谈的视觉模块明确拆分为四套目标各自独立的系统：负责三维重建的 Generative 3DGS、负责未来推演的 Neural World Simulator、直接输出驾驶决策的 End-to-End …
+> 导读要点：Tesla FSD V15 世界模型技术拆解是什么（核心定义）：该长文针对 Tesla FSD V15（软件版本 2026.38.6.11，2026-11-21 起向早期 HW4 / AI4 车队推送）推出的车机端实景渲染界面 Reality View 进行工程解构，把外界常混为一谈的视觉模块明确拆分为四套目标各自独立的系统：负责三维重建的 Generative 3DGS、负责未来推演的 Neural World Simulator、直接输出驾驶决策的 End-to-End …
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -48,7 +48,7 @@
   > I had the pleasure of presenting some of the recent work on behalf of the @Tesla\_AI team at the International Conference of Computer Vision this week. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

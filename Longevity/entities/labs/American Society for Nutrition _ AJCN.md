@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - web（American Society for Nutrition / AJCN）：[机构／作者主页](https://nutrition.org/) · 登记对象 `digest-publisher-9f366cee5120dbdad81672d4`
 
@@ -44,7 +44,7 @@
   > Title: Associations of egg and cholesterol intakes with carotid intima-media thickness and risk of incident coronary artery disease according to apolipoprotein E phenotype in men: the Kuopio Ischaemic Heart Disease Risk Factor Study. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：CISA（Cybersecurity and Infrastructure Security Agency）官方网站
+- 定位与说明：CISA（Cybersecurity and Infrastructure Security Agency）官方网站
 - 关联账号与官方入口：
   - website（CISA）：[机构／作者主页](https://www.cisa.gov/) · 登记对象 `digest-publisher-c427a035b19d102d64c91e60` — CISA（Cybersecurity and Infrastructure Security Agency）官方网站
 
@@ -25,7 +25,7 @@
   > The United States has long led the world in the development and deployment of advanced technologies, creating extraordinary prosperity and opportunity for the American people. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

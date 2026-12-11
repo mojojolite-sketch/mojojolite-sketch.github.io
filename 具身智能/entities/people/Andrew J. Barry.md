@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：MIT CSAIL 博士（师从 Russ Tedrake），前 Boston Dynamics Spot 机械臂核心研发工程师
+- 定位与说明：MIT CSAIL 博士（师从 Russ Tedrake），前 Boston Dynamics Spot 机械臂核心研发工程师
 - 关联账号与官方入口：
   - web（Andrew J. Barry）：[机构／作者主页](https://abarry.org/) · 登记对象 `digest-publisher-d37aa8c4f11a33b0dc554bae` — MIT CSAIL 博士（师从 Russ Tedrake），前 Boston Dynamics Spot 机械臂核心研发工程师
 
@@ -38,7 +38,7 @@
   > The WeChat article is a full Chinese translation of the technical conference talk given by Kathleen Brandes (Member of Technical Staff, Generalist AI) at Modal Runtime 2026 (San Francisco, October 1, 2026): "The High-Stakes Infrastructure Problems That Are Defining Robotics". — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

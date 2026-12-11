@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：发表 Saxe et al. 2026 FoTv 新冠疫苗佐剂 RCT（27:24）
+- 定位与说明：发表 Saxe et al. 2026 FoTv 新冠疫苗佐剂 RCT（27:24）
 - 关联账号与官方入口：
   - 学术期刊（BMC Immunology）：[机构／作者主页](https://bmcimmunol.biomedcentral.com/) · 登记对象 `digest-publisher-d9113f39a9fd746f72f2f0ac` — 发表 Saxe et al. 2026 FoTv 新冠疫苗佐剂 RCT（27:24）
 
@@ -23,7 +23,7 @@
   > Polypore mushroom mycelia as an adjunct to COVID-19 vaccination: a randomized clinical trial | BMC Immunology | Springer Nature Link Skip to main content Advertisement BMC journals have moved to Springer Nature Link. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

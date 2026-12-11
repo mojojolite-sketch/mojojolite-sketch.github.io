@@ -26,14 +26,14 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/beec6a72c9a898cdfd6025958d022ac5e267b1c17ac0f06a33b33d838f68e8c0) · 固定材料版本 `digest-material-beec6a72c9a898cdfd6025958d022ac5e267b1c17ac0f06a33b33d838f68e8c0@1` · [一手原站](https://www.youtube.com/watch?v=_JTTELcDtbE) · [触发线索（火箭lab）](https://mp.weixin.qq.com/s/avMDYQA5toLBAt8Cql-pvg)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Rocket Lab Q3 2026 业绩与 Neutron OSC 贷款承诺是什么（核心定义）==：本条目归档对象为 Rocket Lab（NASDAQ: RKLB）2026 年 Q3（截至 2026 年 9 月 30 日）SEC Form 8-K 与 Form 10-Q 财务披露，以及美国国防部（Department of War）战略资本办公室（Office of Strategic Capital, OSC）于 2026 年 11 月 9 日向其主要运营子公司 Rocket Lab USA 签署的 \$150M 有条件贷款承诺，用于解决 Neutron 中型可复用火箭在完成首飞后提升发射频次（cadence）所需的船舶、复合材料结构件、发动机产能及发射台周转基建融资缺口，避免在 Iridium 并购消耗逾 \$3.0B 现金后额外稀释股权。
 - 背景与归属：已归档一手可核验信源为 Orbit Alpha 依据 Rocket Lab 2026 年 11 月 9 日 SEC EDGAR Form 8-K / Exhibit 99.1、Q3 Form 10-Q 及 US Department of War OSC 官方公告编制的定量摘要（[RKLB Q3 2026 业绩汇总](https://www.orbitalpha.cloud/results/rklb-q3-2026) 与 [Neutron OSC \$150M 贷款分析](https://www.orbitalpha.cloud/articles/rocket-lab-pentagon-150-million-loan-neutron)）；外部引用源包括 Yahoo Finance、Investing.com、Defense Daily 及 Air & Space Forces Magazine。
-- 核心实证与边界：Q3 2026 单季营收同比增 73% 至创纪录的 \$267.8M（约 \$268M），积压订单环比增 52% 至 \$3.57B（117 次发射），GAAP 运营现金流转正至 +\$7.2M，期末现金及等价物为 \$4.45B（现金及有价证券合计 \$4,703.8M）；但同期 GAAP 净亏损由 \$18.3M 扩大至 \$79.7M（每股亏损由 \$0.03 扩大至 \$0.12），Non-GAAP 毛利率由 41.9% 回落至 38.4%，且 Neutron 首飞时间表已延后至不早于 2027 年。信源边界方面，Rocket Lab Weekly（2026-11-21）两路 YouTube 联播长访谈视频（[视频 _JTTELcDtbE](https://www.youtube.com/watch?v=_JTTELcDtbE) 与 mmD28kHDC2w）未在归档环境中保留可下载字幕或完整英文逐字稿，Rocket Lab 官网与 GlobeNewswire 通稿在直连请求下返回 403，因而阿基米德（Archimedes）发动机认证细节、访谈口头利率表述（如接近 SOFR + 100 bps）以及 Neutron 自用 50% 发射配额远期单价尚无已归档一手原文可证；OSC \$150M 承诺亦仍处于未正式交割状态，利率、期限与契约条款尚未在 8-K 公开。
+- 实证与边界：Q3 2026 单季营收同比增 73% 至创纪录的 \$267.8M（约 \$268M），积压订单环比增 52% 至 \$3.57B（117 次发射），GAAP 运营现金流转正至 +\$7.2M，期末现金及等价物为 \$4.45B（现金及有价证券合计 \$4,703.8M）；但同期 GAAP 净亏损由 \$18.3M 扩大至 \$79.7M（每股亏损由 \$0.03 扩大至 \$0.12），Non-GAAP 毛利率由 41.9% 回落至 38.4%，且 Neutron 首飞时间表已延后至不早于 2027 年。信源边界方面，Rocket Lab Weekly（2026-11-21）两路 YouTube 联播长访谈视频（[视频 _JTTELcDtbE](https://www.youtube.com/watch?v=_JTTELcDtbE) 与 mmD28kHDC2w）未在归档环境中保留可下载字幕或完整英文逐字稿，Rocket Lab 官网与 GlobeNewswire 通稿在直连请求下返回 403，因而阿基米德（Archimedes）发动机认证细节、访谈口头利率表述（如接近 SOFR + 100 bps）以及 Neutron 自用 50% 发射配额远期单价尚无已归档一手原文可证；OSC \$150M 承诺亦仍处于未正式交割状态，利率、期限与契约条款尚未在 8-K 公开。
 > 口径与利益披露：SEC Form 8-K、Form 10-Q 与 Department of War OSC 公告为监管披露与联邦信贷项目官方口径；汇编方 Orbit Alpha 为面向航天上市公司的免费数据面板与周报（页面含 TradingView 等联属链接佣金提示，非投资建议），其衍生比例测算（如 Iridium 交割后留存现金占比）基于公开财报与 11 月 10 日股价倒推。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Q3 2026 财务表现与订单结构
 
@@ -74,7 +74,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 | 既有 2029 年到期可转债 | 票面 4.25% / 实际利率 5.0%，仅余 \$1.3M 未偿 | 绝大部分已转股，后续增量融资需避免在股价较 \$151 高点回撤 60% 时低位扩股 |
 | 等额 \$150M 股权融资测算 | 按 \$60.06 计需增发约 2.5M 股（占 632.0M 股本的 0.4%） | 稀释比例虽低，但叠加 2026 年 ATM 增发历史仍会向二级市场释放低位融资信号 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Q3 2026 财报与 OSC \$150M 贷款承诺共同确立了 Rocket Lab 在 2027 年前的资产负债表双重约束——在手发射与航天系统订单（\$3.57B）和单季经营现金流转正（+\$7.2M）已验证现有 Electron/HASTE 与航天器平台业务的商业造血能力，但 Iridium 并购将抽走逾 \$3.0B 现金并引入约 \$1.8B 担保债务（至 2030 年 9 月），使 Neutron 后续批产与发射频次爬坡对低成本专款信贷（避免低位股权增发）产生实质依赖；在 Neutron 首飞（不早于 2027 年）、OSC 贷款正式交割 8-K 利率披露以及 Rocket Lab Weekly 长访谈中关于发动机认证的一手英文逐字稿补齐前，Neutron 的首飞兑现节奏与并购后资本留存安全垫仍是最核心的观察变量。
 

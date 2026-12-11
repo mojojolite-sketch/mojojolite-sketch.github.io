@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：官方产品说明、新闻稿与安全合规中心唯一一手站点
+- 定位与说明：官方产品说明、新闻稿与安全合规中心唯一一手站点
 - 关联账号与官方入口：
   - web（Valkai）：[机构／作者主页](https://www.valkai.com/) · 登记对象 `digest-publisher-447b177bc5f946c626f8225c` — 官方产品说明、新闻稿与安全合规中心唯一一手站点
 
@@ -25,7 +25,7 @@
   > The Agent Orchestration Layer for Life Sciences. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：独立机器人策略真实环境测评研究组
+- 定位与说明：独立机器人策略真实环境测评研究组
 - 关联账号与官方入口：
   - Official Website（Penn PAL Lab）：[机构／作者主页](https://penn-pal-lab.github.io/) · 登记对象 `digest-publisher-fcf754b8f871def014c992f6` — 独立机器人策略真实环境测评研究组
 
@@ -30,7 +30,7 @@
   > sensible behavior in new situations, reducing the burden on the end user. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

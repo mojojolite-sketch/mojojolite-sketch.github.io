@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 [本地原件归档](../../../raw/0db679609c98e9b4fd15d137f9c00e899847eaa8434973de9a187d86ef38cbae) · 固定材料版本 `digest-material-0db679609c98e9b4fd15d137f9c00e899847eaa8434973de9a187d86ef38cbae@1` · [一手原站](https://arxiv.org/abs/2601.14242)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==APEX-Agents 与 AI Consumer Index (ACE) 是什么（核心定义）==：Mercor Research 发布的双轨智能体生产力基准体系，其中 [APEX-Agents](https://arxiv.org/abs/2601.14242)（arXiv:2601.14242）基于开源 Docker 与 MCP 执行框架 [Archipelago](https://github.com/Mercor-Intelligence/archipelago) 构建可重置的企业多应用仿真世界，评测模型在投资银行、管理咨询与公司法领域的长程跨软件任务完成率；[ACE](https://arxiv.org/abs/2512.04921)（arXiv:2512.04921）则开启实时联网检索，评测模型在消费级购物、餐饮、游戏与 DIY 场景中的事实核查与幻觉抑制能力。
 - 背景与归属：两篇论文均由 Mercor Research 团队署名发布。APEX-Agents（[arXiv:2601.14242](https://arxiv.org/abs/2601.14242)，DOI: 10.48550/arXiv.2601.14242，学科分类涵盖 Computation and Language (cs.CL)、Artificial Intelligence (cs.AI) 与 Machine Learning (cs.LG)，v1 提交于 2026-01-20，v3 修订于 2026-02-23，CC BY 4.0 许可）由 Bertie Vidgen 任第一作者，联合 Austin Mann、Abby Fennelly、John Wright Stanly、Lucas Rothman、Marco Burstein、Julien Benchek、David Ostrofsky、Anirudh Ravichandran、Debnil Sur、Neel Venugopal、Alannah Hsia、Isaac Robinson、Calix Huang、Olivia Varones、Daniyal Khan、Michael Haines、Austin Bridges、Jesse Boyle、Koby Twist、Zach Richards、Chirag Mahapatra、Mercor 联合创始人兼 CEO Brendan Foody 与 Osvald Nitski 共 24 位作者完成，数据集托管于 Hugging Face，执行基础设施发布于 GitHub；ACE 由 Julien Benchek、Rohit Shetty、Benjamin Hunsberger、Ajay Arun、Zach Richards、Brendan Foody、Osvald Nitski 与 Bertie Vidgen 联合署名。Mercor 创立于 2023 年 4 月（Brendan Foody 任 CEO、Adarsh Hiremath 任 CTO、Surya Midha 任 COO），2025 年 2 月完成 \$1 亿 Series B（\$20 亿估值），2025 年 10 月完成 \$3.5 亿 Series C（\$100 亿估值），2026 年 11 月 10 日宣布 \$7.5 亿 Series D（\$200 亿估值，投资方包括 Benchmark、Felicis、General Catalyst、NVIDIA、Salesforce、Zoom、Sapphire Ventures 与 Apollo 关联基金），并在 2026 年 2 月收购 Sepal AI、2026 年 7 月收购多应用并发 RL 沙盒平台 Deeptune、2026 年 10 月由 Brendan Foody 参投 Daytona \$6,000 万 Series B（\$10 亿估值）。
-- 核心实证与边界：在 APEX-Agents（n=480 项任务、每对模型-任务运行 8 次共 30,720 条轨迹、单次上限 250 步）实测中，8 款模型（覆盖 Google DeepMind 的 Gemini 3 Flash 与 Gemini 3 Pro、OpenAI 的 GPT-5.2、GPT-5 与 GPT-OSS-120B、Anthropic 的 Claude Opus 4.5、xAI 的 Grok 4 以及 Moonshot AI 的 Kimi K2 Thinking）全部设定 Thinking=High（Grok 4 与 Kimi K2 Thinking 为默认开启），榜首 Gemini 3 Flash（Pass@1 为 24.0%，95% CI 20.7%–27.3%）与第二名 GPT-5.2（Pass@1 为 23.0%，95% CI 19.8%–26.2%）之间的 1.0 个百分点差距经 McNemar 精确检验与 Benjamini-Hochberg 校正后无统计显著性（p=0.5550，q=0.5970），Claude Opus 4.5 与 Gemini 3 Pro 同为 18.4%，GPT-5 为 18.3%，Grok 4 为 15.2%，两款开源权重模型 GPT-OSS-120B（4.7%）与 Kimi K2 Thinking（4.0%）均低于 5%；在 ACE-v1-heldout（n=400 题）中，GPT-5（Thinking=High）以 56.1% 综合均分居首，OpenAI o3 Pro（55.2%）与 GPT-5.1（55.1%）紧随其后，Shopping 子项没有任何前沿模型达到 50%。实验边界与数据缺口在于：① 为保障可复现性，APEX-Agents 关闭了外部联网搜索且仅包含 33 个封闭仿真世界；② Gemini 3 Flash（Thinking=Low）同时担任裁判模型与榜首受测模型（尽管裁判仅看任务提示、变更日志与产出而不看执行轨迹，在 60 题/249 准则/747 人工标签真值集上准确率 98.5%、Gemini 3 Flash 自身 84 条准则假阳性仅 1 条即 1.2%）；③ 防污染留存集 ACE-v1-heldout（400 题）题目原文及 APEX-Agents 全部闭源细节未完全公开，外部可复验范围为 Hugging Face 上的 [mercor/apex-agents](https://huggingface.co/datasets/mercor/apex-agents)（CC-BY 协议，n=480）与 [ACE-v1-dev](https://huggingface.co/datasets/mercor/ACE)（80 题）；④ Mercor 未披露扣除经 Stripe Connect 日均约 \$500 万（年化约 \$18.25 亿）专家分账后的经审计 GAAP 净收入与净留存率，也未披露收购 Deeptune 的具体交易对价。
+- 实证与边界：在 APEX-Agents（n=480 项任务、每对模型-任务运行 8 次共 30,720 条轨迹、单次上限 250 步）实测中，8 款模型（覆盖 Google DeepMind 的 Gemini 3 Flash 与 Gemini 3 Pro、OpenAI 的 GPT-5.2、GPT-5 与 GPT-OSS-120B、Anthropic 的 Claude Opus 4.5、xAI 的 Grok 4 以及 Moonshot AI 的 Kimi K2 Thinking）全部设定 Thinking=High（Grok 4 与 Kimi K2 Thinking 为默认开启），榜首 Gemini 3 Flash（Pass@1 为 24.0%，95% CI 20.7%–27.3%）与第二名 GPT-5.2（Pass@1 为 23.0%，95% CI 19.8%–26.2%）之间的 1.0 个百分点差距经 McNemar 精确检验与 Benjamini-Hochberg 校正后无统计显著性（p=0.5550，q=0.5970），Claude Opus 4.5 与 Gemini 3 Pro 同为 18.4%，GPT-5 为 18.3%，Grok 4 为 15.2%，两款开源权重模型 GPT-OSS-120B（4.7%）与 Kimi K2 Thinking（4.0%）均低于 5%；在 ACE-v1-heldout（n=400 题）中，GPT-5（Thinking=High）以 56.1% 综合均分居首，OpenAI o3 Pro（55.2%）与 GPT-5.1（55.1%）紧随其后，Shopping 子项没有任何前沿模型达到 50%。实验边界与数据缺口在于：① 为保障可复现性，APEX-Agents 关闭了外部联网搜索且仅包含 33 个封闭仿真世界；② Gemini 3 Flash（Thinking=Low）同时担任裁判模型与榜首受测模型（尽管裁判仅看任务提示、变更日志与产出而不看执行轨迹，在 60 题/249 准则/747 人工标签真值集上准确率 98.5%、Gemini 3 Flash 自身 84 条准则假阳性仅 1 条即 1.2%）；③ 防污染留存集 ACE-v1-heldout（400 题）题目原文及 APEX-Agents 全部闭源细节未完全公开，外部可复验范围为 Hugging Face 上的 [mercor/apex-agents](https://huggingface.co/datasets/mercor/apex-agents)（CC-BY 协议，n=480）与 [ACE-v1-dev](https://huggingface.co/datasets/mercor/ACE)（80 题）；④ Mercor 未披露扣除经 Stripe Connect 日均约 \$500 万（年化约 \$18.25 亿）专家分账后的经审计 GAAP 净收入与净留存率，也未披露收购 Deeptune 的具体交易对价。
 
 > 口径与利益披露：Mercor 主营业务为向 AI 实验室提供专家后训练数据、强化学习仿真环境与沙盒评测基建（平台注册专家超 500 万名，\$20 亿+ 毛年化收入运行率中约 60%–70% 流向专家分成）；发布 APEX-Agents、ACE 与开源 Archipelago 既确立企业/消费级智能体评测标准，也直接服务于其企业 RL 环境与专家标注业务的市场定位。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 ---
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. APEX-Agents：33 个仿真世界、APEX Survey 与 Archipelago 架构（arXiv:2601.14242）
 
@@ -92,7 +92,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 ---
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，APEX-Agents 与 ACE 共同揭示了当前前沿智能体距离高可靠商业交付的两道硬门槛：封闭企业环境中单次 Pass@1 尚徘徊在 24.0% 且 8 次全过一致性跌至 13.4%（顶尖得分还伴随单次 531.5 万 tokens 的暴力试错成本与偶发未授权删档），开放联网消费场景中只要叠加坡度更高的实时库存核查与幻觉负向罚则，所有前沿模型在 Shopping 均跌破 50%；对于 Mercor 而言，开源 Archipelago 配合收购 Sepal AI 与 Deeptune 并联结 Daytona 沙盒底座，实质上是把高客单价专家人力数据工厂向上游延伸为可控可重置的 RL 训练与企业交付验收标准制定者，从而巩固其 \$200 亿估值所依赖的高阶后训练壁垒。
 

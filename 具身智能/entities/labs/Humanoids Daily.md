@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：聚焦人形机器人与具身 AI 的行业媒体官网
+- 定位与说明：聚焦人形机器人与具身 AI 的行业媒体官网
 - 关联账号与官方入口：
   - website（Humanoids Daily）：[机构／作者主页](https://www.humanoidsdaily.com/) · 登记对象 `digest-publisher-bf33c909ce64753026c3324f` — 聚焦人形机器人与具身 AI 的行业媒体官网
 
@@ -25,7 +25,7 @@
   > Leading robotics companies are still private.BOT gives you exposure to them. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 [本地原件归档](../../../raw/57ac0242d83bff68ca3735fae715f2b8c645bab64204ce32a7c52fb20d2a5b0a) · 固定材料版本 `digest-material-57ac0242d83bff68ca3735fae715f2b8c645bab64204ce32a7c52fb20d2a5b0a@2` · [一手原站](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1)
 
-### 一、 场景与利益标注及一手工程源头穿透
+### 一、场景与利益标注及一手工程源头穿透
 
 - 场景与利益标注：本文系编译器与 AI 基础设施初创公司 Modular（由 LLVM / Swift / MLIR 创始人 Chris Lattner 与前 Google 深度学习基础设施负责人 Tim Davis 创立，算子内核团队由 Abdul Dakkak 等主导）发布的官方深度技术博客系列《Matrix Multiplication on Blackwell & Structured Mojo GPU Kernels》，配套代码完全开源于 `https://github.com/modular/modular`（MAX Kernels 标准库）。Modular 的核心商业诉求是向大模型推理与算力集群客户证明：其自研的 Mojo 语言与 MAX 引擎不仅能摆脱对 NVIDIA 闭源运行库（cuBLAS / cuDNN）的黑盒依赖，还能在最新一代 NVIDIA Blackwell (B200 / `sm_100`) 架构上直接通过高层结构化抽象榨干底层 PTX 指令极限，甚至取得超越 cuBLAS（最高达 108% 相对吞吐率）的实测表现。对该文中的性能超车比例，需按矩阵形状（M/N/K 维度）与热功耗墙边界进行严格分层核查。
 - 本工作台核查（Blackwell 硬件微架构代际跃迁与代码仓库存证）：
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 ---
 
-### 二、 Blackwell 硬件原语拆解与 Structured Mojo Kernels 六步性能优化复盘
+### 二、Blackwell 硬件原语拆解与 Structured Mojo Kernels 六步性能优化复盘
 
 #### 1. 从 48% 到 108% cuBLAS：Blackwell B200 矩阵乘法的六阶跃迁
 - 原文机制展开：Modular 团队详细披露了在单卡 NVIDIA B200 GPU 上从零编写 BF16/FP8 GEMM 内核并逐步逼近直至反超 cuBLAS 的六个工程阶段：
@@ -69,7 +69,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构，在不依赖任何闭源 CUDA 库的情况下实现了对 cuBLAS 的追平与局部反超（108%），具备成为继 CUTLASS 与 Triton 之后第三极底层算子开发底座的技术成色。
 
 ---

@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df) · 固定材料版本 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001697500)
 
-- ==核心结论==：2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 \$341.09M [+104.5% YoY]、Solaris Power Solutions 贡献 \$284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW / Backlog >\$16B）换取 ~11 年超长合同现金流，但代价是单季高达 \$547.2M 的 CapEx、\$2.40B 存量债务及 7.000% 高息举债扩张，且面临 Stateline / Southaven 移动燃机环保许可博弈；相比之下，FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）凭全球最大 CFM56 航发 MRO 库存池改造 25 MW Mod-1 Turbines，在不重资产自建电厂的前提下斩获超 100 台（>2.5 GW）排产订单并在 26Q3 实收 \$234M 客户预付款（Deposits）反哺产线爬坡。
+- ==结论==：2026Q3 Form 10-Q 交叉审计揭示了北美 AI 数据中心表后（BTM）“快速通电”赛道的两条截然不同的资本效率路径——Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）依靠重资产自持机队（单季营收 \$341.09M [+104.5% YoY]、Solaris Power Solutions 贡献 \$284.2M 占比 83%、在运约 1 GW、远期签约 3.2 GW / Backlog >\$16B）换取 ~11 年超长合同现金流，但代价是单季高达 \$547.2M 的 CapEx、\$2.40B 存量债务及 7.000% 高息举债扩张，且面临 Stateline / Southaven 移动燃机环保许可博弈；相比之下，FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）凭全球最大 CFM56 航发 MRO 库存池改造 25 MW Mod-1 Turbines，在不重资产自建电厂的前提下斩获超 100 台（>2.5 GW）排产订单并在 26Q3 实收 \$234M 客户预付款（Deposits）反哺产线爬坡。
 - 一手信源：[Solaris Energy Infrastructure Q3 2026 Form 10-Q（SEC EDGAR, CIK 0001697500）](https://www.sec.gov/edgar/browse/?CIK=0001697500) · [FTAI Aviation Q3 2026 Form 10-Q & Shareholder Letter（SEC EDGAR, CIK 0001590364）](https://www.ftaiaviation.com/)
 - 关联主体档案：[Solaris Energy Infrastructure](../entities/companies/Solaris%20Energy%20Infrastructure.md) · [FTAI Aviation](../entities/companies/FTAI%20Aviation.md) · [Caterpillar](../entities/companies/Caterpillar.md) · [SpaceX](../entities/companies/SpaceX.md)
 
 ---
 
-### 一、场景与利益标注及 2026Q3 双公司 Form 10-Q 核心财务审计
+### 一、场景与利益标注及 2026Q3 双公司 Form 10-Q 财务审计
 
 #### 1. 场景与利益标注（Editorial Attribution & Incentives）
 - 信源属性与披露视角：本审计严格基于两家美股上市公司向 SEC 提交的 2026Q3 Form 10-Q 法定季报与业绩补充材料。需要注意的披露口径差异在于：① SEI 重点突出 >\$16B Backlog 与 3.2 GW 远期签约规模，但其中包含含续约选择权（如 15+15 年）及合资公司 Stateline Power, LLC（50.1% SEI / 49.9% xAI）的合并口径，且高 CapEx 依赖高频债券融资支撑；② FTAI 重点渲染 FTAI Power 切入 AI 电力带来的高估值倍数重估与 >2.5 GW 订单储备，但其将航发模块维修体系直接跨界至连续基荷工业发电的长期热端磨损率尚未经历 10,000+ 小时商业电站实测验证。
@@ -50,13 +50,13 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ---
 
-### 二、工程边界、环保许可博弈与航改燃机经济性深度拆解
+### 二、工程边界、环保许可博弈与航改燃机经济性拆解
 
 #### 1. Solaris 的环保/许可博弈与项目融资杠杆约束
 - Stateline / Southaven 跨州博弈实证：SEI 与 xAI 设立的合资公司 Stateline Power, LLC（SEI 持股 50.1%、xAI 持股 49.9%，配独立定期贷款且季后追加提款 \$25M）在密西西比州 Southaven 部署海量车载 Solar Turbines（SMT60/SMT130/Titan 350）集群，向跨界仅数英里的孟菲斯算力中心直供电力。
 - ⚠️ 监管摩擦与双刃剑（本工作台核查）：围绕移动燃机是否适用《清洁空气法》（Clean Air Act）临时热源豁免还是必须按固定污染源加装严格 SCR 脱硝，SELC 与 NAACP 持续发起法律诉讼；尽管密西西比州环境质量部（MDEQ）许可委员会在 2026 年 11 月听证会上投票维持了 Southaven 空气许可，但孟菲斯市议会已于 10 月 20 日祭出 135 天新数据中心冻结令。这证明单纯依赖无 SCR 车载移动燃机“抢时间”的监管套利窗口正在关闭，SEI 新建固定式园区必须追加合规脱硝与降噪 CapEx。
 
-#### 2. FTAI Mod-1 航改燃机（CFM56 核心机改造）的经济性边界对比
+#### 2. FTAI Mod-1 航改燃机（CFM56 机改造）的经济性边界对比
 - 技术转换与生产底座：FTAI 自持超 400 台航空发动机并在 Q3 生产 311 个 CFM56 模块（+50% YoY，前三季度 877 个，全年目标 1,200 个，全球 MRO 份额约 15%）。FTAI Power 通过与杰瑞股份合资的 J&F Power Systems LLC，摘除退役波音 737NG/空客 A320ceo 上 CFM56-5B/7B 发动机的前端风扇，后接新研工业动力透平与发电机，集成出 25 MW 峰值 / 23.1 MW 连续基荷出力的 Mod-1 机组（支持天然气与液体双燃料，10 分钟内冷启动），并研发加装 +9 MW 移动式联合循环模块（目标 2027H2 首台测试，热效率由简单循环 ~38%–40% 推升至 >50%）。
 - 四大发电技术路线的单位经济性与运维边界对比（本工作台推断）：
 
@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ---
 
-### 三、核心观点
+### 三、观点
 - ==观点==：在 2026–2028 年北美数据中心表后供电抢装战中，FTAI Power（Mod-1）比 Solaris（SEI）拥有更优的风险调整后资本效率——SEI 用 \$1.38B 9M CapEx 与 \$2.40B 债务重资产锁死 11 年租金合同，将利率风险、环保合规改造风险与单一算力大客户信用集中度全盘揽入自身资产负债表；而 FTAI 利用航发 MRO 存量池切入 25 MW 模块化发电，以 \$234M 客户预付款实现负营运资金扩产，并将热端维护转化为自身最擅长的模块池快换（~2 天复机）生意。但 FTAI 的长期天花板受限于全球退役 CFM56 核心机可拆解数量，无法替代百兆瓦至吉瓦级固定 H 级联合循环电站作为终局基荷电源。
 
 ---

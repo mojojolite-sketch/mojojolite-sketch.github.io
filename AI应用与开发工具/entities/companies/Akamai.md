@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Official Website（Akamai）：[机构／作者主页](https://www.akamai.com/) · 登记对象 `digest-publisher-0982f80bff901e6c53bbeda9`
 
@@ -62,7 +62,7 @@
   > Key Financial Metrics & Disclosures (Q3 2026 ended September 30, 2026): - Total Revenue: \$1,122 million (\$1.122 billion), +6% YoY (+7% constant currency). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》
 

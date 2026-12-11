@@ -26,17 +26,17 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/ff7d622f4791bab56341b057f6df31219081ab486834151f67646ca77ba4db42) · 固定材料版本 `digest-material-ff7d622f4791bab56341b057f6df31219081ab486834151f67646ca77ba4db42@1` · [一手原站](https://arxiv.org/pdf/2611.33963v1) · [触发线索（Roei Herzig）](https://arxiv.org/abs/2611.33963v1)
 
-### 一、业务切口与核心机制
+### 一、业务切口与机制
 
 ![原论文 p.1 · Figure 1. HeadLight: Targeted adaptation of WAMs via specialized attention heads. (a)…](assets/auto_pdf_ff7d622f_fig1.png)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 ![原论文 p.3 · Figure 2. Overview of HeadLight. (1) We identify Next-Interaction Heads by their sele…](assets/auto_pdf_ff7d622f_fig2.png)
 
-- ==HeadLight 方法核心定义==：HeadLight 是针对世界动作模型（World-Action Models, WAMs）泛化微调的功能导向稀疏参数选择方法。作者在冻结预训练 WAM 的 720 个视频注意力头（30 层×24 头）中因果识别出两类互不重叠的功能头——定位即将抓取或释放目标的 Next-Interaction Heads（Top K_N = 24，按掩码目标相对四类对照块 Random、Equidistant、Previous、After-next 的最小对数损失比边际 S_N 筛选）与追踪跨帧物体及机械臂位移的 Motion Heads（Top K_M = 48，按跨帧注意力诱导电位移场与参考光流余弦相似度 S_M 筛选）；随后在适配期冻结其余全部层与权重，仅用视频预测损失微调 24 个视频 Next-Interaction Heads、冻结 48 个视频 Motion Heads 并将动作预测梯度定向更新其配对的 48 个动作注意力头，合计仅更新 1.1% 模型参数（113.3M / 10.0B）即可同步校准交互落点与动作跟随。
+- ==HeadLight 方法定义==：HeadLight 是针对世界动作模型（World-Action Models, WAMs）泛化微调的功能导向稀疏参数选择方法。作者在冻结预训练 WAM 的 720 个视频注意力头（30 层×24 头）中因果识别出两类互不重叠的功能头——定位即将抓取或释放目标的 Next-Interaction Heads（Top K_N = 24，按掩码目标相对四类对照块 Random、Equidistant、Previous、After-next 的最小对数损失比边际 S_N 筛选）与追踪跨帧物体及机械臂位移的 Motion Heads（Top K_M = 48，按跨帧注意力诱导电位移场与参考光流余弦相似度 S_M 筛选）；随后在适配期冻结其余全部层与权重，仅用视频预测损失微调 24 个视频 Next-Interaction Heads、冻结 48 个视频 Motion Heads 并将动作预测梯度定向更新其配对的 48 个动作注意力头，合计仅更新 1.1% 模型参数（113.3M / 10.0B）即可同步校准交互落点与动作跟随。
 - 背景与归属（场景与利益归属）：论文（arXiv:2611.33963v1，2026-11-25 发布）由 UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 团队主导（Yuze Zhu 一作、Ken Jiankun Zheng，以及 [Trevor Darrell](../entities/people/Trevor%20Darrell.md) 与 [Roei Herzig](../entities/people/Roei%20Herzig.md)），联合多伦多大学（University of Toronto：Jacky Li）、南加州大学（University of Southern California, USC：Yusen Luo）及麻省理工学院（Massachusetts Institute of Technology, MIT：Chancharik Mitra）共同完成，全部作者均属高校学术机构、无企业实验室直接署名；实验底座复用了 Zero-WAM（10.0B 参数、分离双流联合注意力）与 LingBot-VA（共享权重统一 Transformer）。
-- Empirical 核心结果与实证边界：在 RoboTwin 43 项已见任务微调、6 项未见双手任务评测（每任务 100 次×3 随机种子，已因仿真器门铰链无阻尼漏洞排除 Open Microwave）上，HeadLight 在 Zero-WAM 取得 62.28% ± 2.30%（约 62.3%）平均成功率，超越 Full Fine-Tuning（Full FT）的 57.89% ± 0.77%（约 57.9%）与同参数预算 LoRA（rank r=77，113.5M 参数）的 58.66% ± 1.87%（约 58.7%），而仅更新 113.3M 参数（1.1%）；在 LingBot-VA 上取得 38.17% ± 1.11%（超越 Full FT 32.61% 与 LoRA 34.11%）。在 7-DoF Franka Panda 真机桌面实验（4 项已见任务各 100 条示教、4 项物体-目标重组未见任务各 20 次物理 rollout）中，HeadLight 在未见任务达到 68.75%（Zero-WAM，较 LoRA +8.75 pp）与 72.50%（LingBot-VA，较 LoRA +11.25 pp）。实证边界在于：初始发现 Next-Interaction Heads 仍需标注了「下一交互目标」的数据集，Motion Heads 依赖相邻帧跨帧注意力计算光流对齐；同时复杂多步堆叠任务 Stack blocks three 在 LingBot-VA 上全部微调方法均为 0.00%、在 Zero-WAM 上 HeadLight 亦仅 7.67%，距离高可靠性长程工业节拍仍有显著余量。
+- Empirical 结果与实证边界：在 RoboTwin 43 项已见任务微调、6 项未见双手任务评测（每任务 100 次×3 随机种子，已因仿真器门铰链无阻尼漏洞排除 Open Microwave）上，HeadLight 在 Zero-WAM 取得 62.28% ± 2.30%（约 62.3%）平均成功率，超越 Full Fine-Tuning（Full FT）的 57.89% ± 0.77%（约 57.9%）与同参数预算 LoRA（rank r=77，113.5M 参数）的 58.66% ± 1.87%（约 58.7%），而仅更新 113.3M 参数（1.1%）；在 LingBot-VA 上取得 38.17% ± 1.11%（超越 Full FT 32.61% 与 LoRA 34.11%）。在 7-DoF Franka Panda 真机桌面实验（4 项已见任务各 100 条示教、4 项物体-目标重组未见任务各 20 次物理 rollout）中，HeadLight 在未见任务达到 68.75%（Zero-WAM，较 LoRA +8.75 pp）与 72.50%（LingBot-VA，较 LoRA +11.25 pp）。实证边界在于：初始发现 Next-Interaction Heads 仍需标注了「下一交互目标」的数据集，Motion Heads 依赖相邻帧跨帧注意力计算光流对齐；同时复杂多步堆叠任务 Stack blocks three 在 LingBot-VA 上全部微调方法均为 0.00%、在 Zero-WAM 上 HeadLight 亦仅 7.67%，距离高可靠性长程工业节拍仍有显著余量。
 
 ### 二、核心数据核查、工程边界与机制拆解
 
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 在 WAM 注意力头机制解释性与微调演进脉络中，前期工作如 DiTFlow 与 HALO 在视频扩散模型中挖掘跨帧运动头，EWAM 揭示具身模型的层级语义递进，Sparse Attention Vectors、SteerAct 与 Robotic Steering 则尝试逐任务挑选激活特征或 LoRA 微调头。HeadLight 区别于逐任务检索路线，一次发现跨任务通用的 Next-Interaction Heads 与 Motion Heads 并在多下游任务与不同 WAM 架构（Zero-WAM、LingBot-VA 及额外验证的开源 WAM）中固定复用，直接证明「视频交互预测」与「动作轨迹执行」在联合 Transformer 内部由可解耦的稀疏子空间各自承载（本工作台推断）。此外作者在 LLM Usage Statement 中如实披露使用 Claude Code、ChatGPT/Claude 与 GPT Image 2.6 辅助编码、作图与背景抠图。
 
-### 核心观点
+### 观点
 - ==观点==：预训练世界动作模型（WAM）中「哪里交互（Next-Interaction Heads）」与「如何运动（Motion Heads）」在注意力头层面存在显著且可分离的功能专化；只针对这两类稀疏功能子空间（仅 1.1% 参数）进行路由式双损失微调，比全量微调或无差异全层 LoRA 更能抑制视觉背景过拟合、保留通用物理先验。
 
 ---

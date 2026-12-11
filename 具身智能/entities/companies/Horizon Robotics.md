@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - GitHub（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1`
   - web（Horizon Robotics）：[机构／作者主页](https://www.horizon.auto/) · 登记对象 `digest-publisher-e83ce7bc5a68294c63f220d5`
@@ -33,7 +33,7 @@
 
 - 和我们之前讨论的jev as system 1.5一个思路
 
-> 导读核心结论：观点：逻辑起源与 TypeSafe Jev 同源跳过传统端到端中间动作层，但工程流向相反；Jev 把快速非生成分类器嵌入确定性脚本，逻辑起源则将显式分支代码留在 System 1.5 并把连续多模态伺服推入端侧 System 0.5。
+> 导读要点：观点：逻辑起源与 TypeSafe Jev 同源跳过传统端到端中间动作层，但工程流向相反；Jev 把快速非生成分类器嵌入确定性脚本，逻辑起源则将显式分支代码留在 System 1.5 并把连续多模态伺服推入端侧 System 0.5。
 
 ### 🖍️ 摘录与批注：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》（1 条）
 
@@ -88,7 +88,7 @@
   > 【信源巡检核心摘要】 Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。 — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
 

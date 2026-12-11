@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：MIT 教授，LAMM 实验室负责人
+- 定位与说明：MIT 教授，LAMM 实验室负责人
 - 关联账号与官方入口：
   - arxiv（Markus J. Buehler）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Buehler%2C+M+J) · 登记对象 `digest-publisher-8ea236a6c888c23425793218` — MIT 教授，LAMM 实验室负责人
 
@@ -35,7 +35,7 @@ Markus J. Buehler 为麻省理工学院（MIT）土木与环境工程系（CEE�
   > Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

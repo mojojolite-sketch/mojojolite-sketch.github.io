@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：清华大学本硕、USC 博士，自变量机器人创始人兼 CEO。
+- 定位与说明：清华大学本硕、USC 博士，自变量机器人创始人兼 CEO。
 - 关联账号与官方入口：
   - Personal / arXiv Author（Qian Wang (王潜)）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) · 登记对象 `digest-publisher-c8d9bf14f2954b53e1215480` — 清华大学本硕、USC 博士，自变量机器人创始人兼 CEO。
 
@@ -37,7 +37,7 @@
   > Abstract:Vision-Language-Action (VLA) models and world-action models have emerged as central paradigms for general-purpose robotic intelligence, yet their empirical progress remains constrained by the absence of evaluation protocols that are both physically realistic and diagnostically controlled. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》
 

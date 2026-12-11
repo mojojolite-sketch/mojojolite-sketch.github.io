@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Independent commentator on 3D vision, world models, and AI engineering (prev. acc @noahatwhere, 1034 followers at capture)
+- 定位与说明：Independent commentator on 3D vision, world models, and AI engineering (prev. acc @noahatwhere, 1034 followers at capture)
 - 关联账号与官方入口：
   - X（Lucid (@staylucid9)）：[账号主页](https://x.com/staylucid9) · 登记对象 `digest-publisher-7b3230f2352ef71cd0b56790` — Independent commentator on 3D vision, world models, and AI engineering (prev. acc @noahatwhere, 1034 followers at capture)
 
@@ -31,7 +31,7 @@
   > 回看过去几年 3D 视觉的演进，从 NeRF 到 3DGS 再到 4DGS，表面看是一路高歌猛进的渲染革命，撕开来看，却是一场不断与经典图形学脱耦，最终把自己锁死在“观测过拟合”死胡同里的过程。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

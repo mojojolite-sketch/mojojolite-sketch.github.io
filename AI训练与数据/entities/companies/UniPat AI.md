@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AI 训练数据合成、RL 环境与评测基准公司 UniPat AI 托管 BabyVision、SWE-Vision、UniScientist 与 SaaS-Bench 等基准代码
+- 定位与说明：AI 训练数据合成、RL 环境与评测基准公司 UniPat AI 托管 BabyVision、SWE-Vision、UniScientist 与 SaaS-Bench 等基准代码
 - 关联账号与官方入口：
   - GitHub（UniPat AI (GitHub)）：[账号主页](https://github.com/UniPat-AI) · 登记对象 `digest-publisher-70aaf055e2c14ca20a84bc84` — 托管 BabyVision、SWE-Vision、UniScientist 与 SaaS-Bench 等基准代码
   - Official Website（UniPat AI）：[机构／作者主页](https://unipat.ai/) · 登记对象 `digest-publisher-efb15226b0a2289bbc23c7d9` — AI 训练数据合成、RL 环境与评测基准公司 UniPat AI
@@ -20,7 +20,7 @@ UniPat AI（Universe of Patterns，官网 unipat.ai）为 2025 年末成立的�
 
 - ； ；这两篇文章可以结合来看
 
-> 导读核心结论：核心定义：本文拆解 2026 年成立不满一年即冲刺 3 亿–25 亿美元高估值的头部 AI 数据公司（以 UniPat AI 为代表），揭示其表层“Neo Lab / RL 环境”叙事之下，本质仍高度依赖模厂高层私交、信息差囤货（Bench-as-Marketing）、分批验收年框合同与合规体外代理的 ToB 生意结构。
+> 导读要点：核心定义：本文拆解 2026 年成立不满一年即冲刺 3 亿–25 亿美元高估值的头部 AI 数据公司（以 UniPat AI 为代表），揭示其表层“Neo Lab / RL 环境”叙事之下，本质仍高度依赖模厂高层私交、信息差囤货（Bench-as-Marketing）、分批验收年框合同与合规体外代理的 ToB 生意结构。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -41,7 +41,7 @@ UniPat AI（Universe of Patterns，官网 unipat.ai）为 2025 年末成立的�
   > Models, agents and evaluation methods from the UniPat team and collaborators. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

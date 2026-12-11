@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：粤港澳大湾区数字经济研究院（IDEA），由沈向洋任创院理事长、郑立中任院长兼首席科学家。
+- 定位与说明：粤港澳大湾区数字经济研究院（IDEA），由沈向洋任创院理事长、郑立中任院长兼首席科学家。
 - 关联账号与官方入口：
   - arXiv（IDEA研究院 (International Digital Economy Academy)）：[作者索引](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) · 登记对象 `digest-publisher-9c4df73dcfa89e26ec90a857` — 粤港澳大湾区数字经济研究院（IDEA），由沈向洋任创院理事长、郑立中任院长兼首席科学家。
 
@@ -37,7 +37,7 @@
   > \[2602.09447\] SWE-AGI: Benchmarking Specification-Driven Software Construction with MoonBit in the Era of Autonomous Agents Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --\> — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》
 

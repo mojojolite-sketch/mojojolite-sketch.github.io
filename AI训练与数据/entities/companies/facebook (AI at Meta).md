@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Hugging Face（facebook (AI at Meta)）：[账号主页](https://huggingface.co/facebook) · 登记对象 `digest-publisher-0f26a950fd3db040682b92dc`
 
@@ -33,7 +33,7 @@
   > load\_processor and load\_encoder take device="eeg", "meg", "ieeg", "fnirs" and "fmri"; load\_encoder(..., representation="registers") returns the 4 register tokens instead, and hf://facebook/universal-brain-base@\<revision\> pins a revision. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：发布 Private Inference 测试公告的一手账号
+- 定位与说明：发布 Private Inference 测试公告的一手账号
 - 关联账号与官方入口：
   - X（Sam Altman）：[账号主页](https://x.com/sama) · 登记对象 `digest-publisher-940ec5d542c30ebd7c3d6cf1` — 发布 Private Inference 测试公告的一手账号
   - arXiv Author Index（Sam Altman）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam) · 登记对象 `digest-publisher-4faae2b00c0afc4b7408fd18`
@@ -30,7 +30,7 @@ Sam Altman 是 OpenAI 联合创始人兼首席执行官，长期负责公司战�
   > Sam Altman on X: "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

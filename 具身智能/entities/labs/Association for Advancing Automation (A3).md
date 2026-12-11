@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Industry association publication
+- 定位与说明：Industry association publication
 - 关联账号与官方入口：
   - website（Association for Advancing Automation (A3)）：[机构／作者主页](https://www.automate.org/) · 登记对象 `digest-publisher-a7e25f03e2c8af4191537387` — Industry association publication
 
@@ -25,7 +25,7 @@
   > An Austin, Texas, startup has raised \$290 million to expand its robotic construction operations, reaching a \$2.9 billion valuation just two years after its founding. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

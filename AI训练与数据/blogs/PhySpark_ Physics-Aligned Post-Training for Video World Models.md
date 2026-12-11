@@ -36,17 +36,17 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 ![原论文 p.8 · Figure 6. RoboTwin rollouts of the pretrained and the PhyS- park policy in the same s…](assets/auto_pdf_a968289e_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### PhySpark 是什么（核心定义）
+### PhySpark 是什么（定义）
 
-- ==核心定义==：PhySpark（arXiv:2612.08573v1，2026-12-05 提交）是一套面向视频世界模型的物理对齐后训练（Post-Training）框架。它模仿物理学家“思想实验”思路，构建仅 11.29 小时的 Isaac Sim / PhysX 理想化刚体仿真视频与配对 3D 物理状态数据集，让共享扩散 Transformer（DiT）在后训练阶段同时去噪 RGB 视频潜空间与 4D 几何 VAE 编码的 3D 运动点状态，并通过定向注意力（Directional Attention）把运动学刚体约束与能量/动量守恒动力学损失反向注入视频权重——从而在推理阶段无需任何 3D 分支或物理参数输入即可提升视频物理预测精度（也可在参数可得时启用条件注入）。
-- 解决的核心缺口：既有物理对齐工作要么仅依赖深度或点轨迹监督而未校验动量/能量守恒，要么在推理期外挂物理仿真器或 ControlNet 带来额外计算负担；相比同属视频世界模型路线的 [Cosmos Policy（arXiv:2601.16163）](../../具身智能/blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md) 通过隐帧注入将动作与状态联合微调为机器人策略，PhySpark 将刚体动力学与守恒律直接内化进预训练视频扩散模型（Cosmos-Predict2.5、LVP、Cosmos 3 Nano）本身的骨干表征权重。
+- ==定义==：PhySpark（arXiv:2612.08573v1，2026-12-05 提交）是一套面向视频世界模型的物理对齐后训练（Post-Training）框架。它模仿物理学家“思想实验”思路，构建仅 11.29 小时的 Isaac Sim / PhysX 理想化刚体仿真视频与配对 3D 物理状态数据集，让共享扩散 Transformer（DiT）在后训练阶段同时去噪 RGB 视频潜空间与 4D 几何 VAE 编码的 3D 运动点状态，并通过定向注意力（Directional Attention）把运动学刚体约束与能量/动量守恒动力学损失反向注入视频权重——从而在推理阶段无需任何 3D 分支或物理参数输入即可提升视频物理预测精度（也可在参数可得时启用条件注入）。
+- 解决的缺口：既有物理对齐工作要么仅依赖深度或点轨迹监督而未校验动量/能量守恒，要么在推理期外挂物理仿真器或 ControlNet 带来额外计算负担；相比同属视频世界模型路线的 [Cosmos Policy（arXiv:2601.16163）](../../具身智能/blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md) 通过隐帧注入将动作与状态联合微调为机器人策略，PhySpark 将刚体动力学与守恒律直接内化进预训练视频扩散模型（Cosmos-Predict2.5、LVP、Cosmos 3 Nano）本身的骨干表征权重。
 
 ### 背景、发布主体与立场归属
 
 - 发布机构与作者谱系：论文第一作者为 Johns Hopkins University 的 Deming Li（注释标明工作完成于 NVIDIA 实习期间），其余四位作者 Shuang Wu（NVIDIA）、Yuke Zhu（NVIDIA、UT Austin，兼 NVIDIA GEAR Lab 联合负责人）、Yilun Du（NVIDIA、Harvard University，LVP 共同作者）及通讯作者 Hongyuan Yuan（NVIDIA，hongyuany@nvidia.com，CVPR 2026 WMReward 论文一作）均具有 NVIDIA 归属；模型实验底座涵盖 NVIDIA Cosmos 3 Nano（16B）、Cosmos 3 Super（64B）、Cosmos-Predict2.5 与基于 Wan 2.1 的 Large Video Planner（LVP）。
 - 场景与利益披露：本工作台按一手学术论文原件（arXiv:2612.08573v1 HTML 全文及附录 A–G）立档，全员作者与核心基座模型（Cosmos 系列、Isaac Sim / PhysX）高度绑定 NVIDIA 物理 AI 生态，实证重点放在刚体碰撞、跌落与堆叠等仿真可控场景，同时使用 GPT-6 Astra 做测试期物理参数估计及自家 WMReward 做尺度假选，存在主创生态正向选择偏差；所有延伸分析均显式标明为本工作台核查或本工作台推断。
 
-### 核心实证与边界
+### 实证与边界
 
 - 跨模型实测主结论：
   1. 仿真外推泛化（663 条超训练参数边界的 held-out 轨迹，Table 1）：在 Cosmos 3 Nano 上，相比仅视频微调，完整 PhySpark 将视频物理可观测量平均误差比从 0.648 降至 0.523（再降 19%，相对预训练模型 1.000 降幅 47.7%，其中视频微调先消除 35%）；具体看，自由落体引力 g 误差从预训练 11.80 m/s2 与纯视频微调 4.136 m/s2 降至 2.330 m/s2（再降 44%），碰撞恢复系数 e 误差从 0.331 降至 0.236（再降 29%），弹簧振幅误差从 0.321 m 降至 0.241 m（再降 25%）；若启用参数条件化（Param-conditioned PhySpark），平均误差比进一步降至 0.337（再降 36%），弹簧角频率误差缩小 3.3 倍至 0.639 rad/s，摩擦减速度误差降 40% 至 3.207 m/s2。
@@ -57,7 +57,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
   2. 多方块隐蔽倾倒仍有缺口：三方块测试中 14 例上层双块仅倾斜 2–3 度的隐蔽倾倒场景，预训练模型 0/14，PhySpark 亦仅命中 8/14（仍有 6 例失误）；RoboTwin 2.0 冻结骨干下 Stack Bowls Three 从 61% 略降至 60%（-1 个百分点），且仅跑了单个随机种子（seed 42）及仿真环境验证，尚未在真实机械臂硬件上复现。
   3. 开源与算力透明度缺口：论文未公开代码与 11.29 小时数据集链接，且未披露 2D–3D 协同微调的具体 GPU 卡时成本；此外参数条件化版本依赖外部 VLM（GPT-6 Astra）估计初值及 5 路候选采样（WMReward）引入推理端开销。
 
-### 核心机制、消融拆解与工程细节
+### 机制、消融拆解与工程细节
 
 - 数据与 4D VAE 表征（Section 3.1 & Appendix A.1 / B）：
   1. 16 维点状态与 Hilbert 排布：每帧在静态支撑、动态刚体与弹簧连接件表面固定采样 8,192 个对应点，排布为 64×128 几何视频网格，每个物体占据整行并采用物体感知 3D-to-2D Hilbert 空间填充曲线保持局部邻域连续。每点编码 16 维向量：3 维位置 p_i、3 维质心平动速度、3 维切向转动速度 u_i，以及 7 维物理参数 phi_i（物体级质量 m_j 与恢复系数 e_j，场景级重力 g、倾角 theta、动摩擦系数 mu_d、弹簧刚度 k 与长度 L）。
@@ -80,7 +80,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 | 实证与效率特征 | 11.29h 合成数据使 16B 模型 Physics-IQ 追平 64B（58.24 vs 57.74），冻结骨干迁移 RoboTwin +8.6 pp | RoboCasa 50 示范 67.1%、ALOHA 93.6，但单块推理停顿 0.95s、规划需 8×H100 4.9s | 物理响应可控但推理必须承担仿真重建或多次采样搜索开销 |
 | 已知短板 | 仅限刚体物理、流体/光学/热学存在负迁移、参数条件版仍依赖 VLM 估参 | 分布外泛化逊于 VLM 底座 VLA（89.3 vs 92.5）、权重限非商用 NSCLv1 | 物理未内化入生成器权重，复杂场景状态估计误差易累积 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断，PhySpark 验证了“小体量高保真合成物理仿真（11.29 小时）+ 守恒律辅助分支后训练”可以作为独立于互联网大规模视频预训练的杠杆——它证明视频世界模型欠缺刚体动力学主要是表征未被物理状态锚定，因此仅用 16B 模型即可在刚体物理基准上追平 64B 旗舰并把表征增益直接传导至冻结骨干的机器人策略（+8.6 个百分点）；但同时暴露出刚体单域后训练会损害流体与光学等跨类物理先验，未来工程落地（与本赛道 T2/T3 及具身世界模型演进对接）需要把多物理场仿真覆盖与端侧低延迟策略架构结合，并在真实机器人平台上补齐实证。
 

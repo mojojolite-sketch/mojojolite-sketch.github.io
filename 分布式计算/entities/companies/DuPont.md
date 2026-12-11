@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF) 与 AmberLite 半导体级离子交换树脂
+- 定位与说明：旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF) 与 AmberLite 半导体级离子交换树脂
 - 关联账号与官方入口：
   - Official IR / SEC Filings（DuPont (NYSE: DD)）：[机构／作者主页](https://www.investors.dupont.com/) · 登记对象 `digest-publisher-590b935f5c72e90483147f81` — 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF) 与 AmberLite 半导体级离子交换树脂
 
@@ -37,7 +37,7 @@
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
 

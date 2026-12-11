@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 [本地原件归档](../../../raw/7c7c6bbf1b64927562ac88616d32521765b3bcaef76df3d2de705ccbcba65896) · 固定材料版本 `digest-material-7c7c6bbf1b64927562ac88616d32521765b3bcaef76df3d2de705ccbcba65896@1` · [一手原站](https://arxiv.org/abs/2611.41809) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/bHc6y0r4nZKmsHTYJM7Z-Q)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==FormalGen 是什么（核心定义）==：一种面向多尺度材料与工程物理设计的自主多智能体形式化建模框架。其核心机制是将文献中的物理定律编译为带类型物理量与定义域约束的范畴论弦图（string diagram），在遗传算子（增补、替换、交叉）提出机制组合突变后，依次通过独立文献审查、Lean 4.12.0（mathlib）定理内核证明与 CalculiX 2.23 / JAX 有限元数值检验，把纯数学的「生成式探索 + 形式化验证」工作流引入工程物理机制发现。
+- ==FormalGen 是什么（定义）==：一种面向多尺度材料与工程物理设计的自主多智能体形式化建模框架。其核心机制是将文献中的物理定律编译为带类型物理量与定义域约束的范畴论弦图（string diagram），在遗传算子（增补、替换、交叉）提出机制组合突变后，依次通过独立文献审查、Lean 4.12.0（mathlib）定理内核证明与 CalculiX 2.23 / JAX 有限元数值检验，把纯数学的「生成式探索 + 形式化验证」工作流引入工程物理机制发现。
 - 背景与归属：论文《FormalGen: Agentic formalization and verification of physical mechanisms for compositional design》由麻省理工学院原子与分子力学实验室（[MIT LAMM](../entities/labs/MIT%20LAMM.md)）的 [Lee Marom](../entities/people/Lee%20Marom.md)（第一作者）与 [Markus J. Buehler](../entities/people/Markus%20J.%20Buehler.md)（通讯作者）于 2026-11-30 提交至 arXiv（[arXiv:2611.41809](https://arxiv.org/abs/2611.41809)，CC BY-NC-ND 4.0），配套代码以 Apache-2.0 协议开源于 [lamm-mit/FormalGen](https://github.com/lamm-mit/FormalGen)，获 DARPA（COSMIC）、MIT 生成式 AI 联盟（MGAIC）及美国能源部 SciDAC（FORUM-AI）资助。口径与利益披露：全部对比指标、证明复用曲线与向日葵-竹子仿真算例均由原研究团队在自建 32 种机制与 2,225 篇文献索引上完成，推理调用闭源模型 gpt-6-astra，尚无第三方独立复现或实物实验制备结果。
-- 核心实证与边界：
+- 实证与边界：
   - 量化实证结果：在 32 种机制、295 个对象的基准测试中，接口类型检查与 Z3 5.1.0 联合线性可行性筛查使召回 100 条可验证直连所需的平均候选排查量从 15,166 降至 455（降幅 97%）；当机制库从 8 种扩至 32 种时，单定律定义域证明中位数从 58 增至 234（4 倍），经证明复用组装的双机制链中位数从 175 增至 4,766（27 倍），连同三机制（14,872 条）与四机制链（40,015 条）共形成 59,653 条无需搜索的已认证定律链；在向日葵向光弯曲与竹子梯度壁厚耦合算例中，模型预测刚度提升 2.46 倍（6,049 升至 14,882 N m²），CalculiX 有限元测得 2.447 倍（6,090 升至 14,903 N m²，24 组拉丁超立方设计误差在 1.8% 以内）。
   - 关键实证边界：Lean 4 证明仅核验简化代数或有限维常微分方程（ODE）模型的量纲向量、非零分母与定义域传递，不保证复杂三维非线性力学或可制造性；同时向日葵-竹子 2.447 倍刚度比是在仿真中人工预设 53° 与 0° 两态纤维角测得，JAX 黏结层有限应变测试显示纤维仅能旋转至 16°–18° 且基体超限失效，驱动硬件与实物样机尚未验证。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 ![原论文 p.10 · Figure 5: Compositional knowledge graph benchmarking. a, Directed object pairs linke…](assets/auto_pdf_7c7c6bbf_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 四阶段自治流水线与防篡改技术栈
 
@@ -89,7 +89,7 @@ FormalGen 由语料（Corpus）、组合（Compose）、发现（Discover）与�
 
 - 本工作台推断：CANTO 与 BeyondMath 主攻的是「已知物理边界内的几何外形与代理加速」，PhysicsX 演示了「从求解器黑盒输出反推单一本构公式」，而 FormalGen 切入的是更上游的「跨论文机制嫁接与可行域前置筛查」。由于物理设计中绝大多数跨界类比（如向日葵到竹子 1,144 条知识图谱连线中有 0 条可直接直连）会在量纲、数学类型或联合约束上直接坍塌，把 Z3 与 Lean 4 前置到昂贵的有限元求解器之前，本质上是用毫秒级符号验证过滤掉 97% 的无效仿真算力浪费。不过，一旦从宏观结构/材料力学迈向复杂三维湍流、多场耦合 PDE 或工厂公差约束，Lean 4 尚无法直接承载完整连续介质求解，未来更有可行性的形态是「FormalGen 负责上游机制拓扑与边界合法性证明 + CANTO/商业求解器负责三维场高精度数值评估」的分层耦合。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，FormalGen 的真正工程价值在于用「范畴论接口契约 + Z3 线性筛选 + Lean 4 证明复用」为科学发现智能体补上了量纲与前提假设的确定性过滤门禁（候选筛查量下降 97%、30 项植入故障中凭定义域检查拦截 28 项），使跨领域机理组合首次具备可审计的累加底座；但所谓「数十亿条定律链」的组合缩放目前仅在 32 种精选力学机制的简化代数/ODE 抽象上实证成立，且向日葵-竹子 2.447 倍刚度增益依赖人工预设纤维角（未在真实驱动材料中闭环验证），短期内更适合嵌入 CAE 研发前端充当跨文献假设初筛与接口合规引擎，难以直接替代高保真三维求解器与实物实验验收。
 

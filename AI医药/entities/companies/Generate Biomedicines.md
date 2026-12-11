@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司（Chroma模型），2026年2月完成4亿美元纳斯达克IPO，从头设计超长效抗TSLP单抗GB-0895（半年一针）已进入全球III期哮喘临床。
+- 定位与说明：Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司（Chroma模型），2026年2月完成4亿美元纳斯达克IPO，从头设计超长效抗TSLP单抗GB-0895（半年一针）已进入全球III期哮喘临床。
 - 关联账号与官方入口：
   - 公司官网（Generate Biomedicines）：[机构／作者主页](https://generatebiomedicines.com/) · 登记对象 `digest-publisher-cfcbed2dc7c9547664bc55e4` — Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司（Chroma模型），2026年2月完成4亿美元纳斯达克IPO，从头设计超长效抗TSLP单抗GB-0895（半年一针）已进入全球III期哮喘临床。
 
@@ -41,7 +41,7 @@
   > - Primary Source Title: Advances in computational protein design (Royal Society Croonian Prize Lecture, Nov 3–4, 2026) & Biomolecular design through latent reasoning with RFD4-Proteina (UW IPD / NVIDIA Preprint, Oct 2026) - Principal Investigator: Prof. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

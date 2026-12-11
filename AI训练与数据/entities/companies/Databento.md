@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加价牌照透传与按 GB 计费 API。 Databento 官方 GitHub 组织入口，Apache-2.0 协议开源维护 dbn、databento-python、databento-cpp 与 databento-rs。
+- 定位与说明：金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加价牌照透传与按 GB 计费 API。 Databento 官方 GitHub 组织入口，Apache-2.0 协议开源维护 dbn、databento-python、databento-cpp 与 databento-rs。
 - 关联账号与官方入口：
   - GitHub（Databento）：[账号主页](https://github.com/databento) · 登记对象 `digest-publisher-22d4b8c815df79c9d81fe2d1` — Databento 官方 GitHub 组织入口，Apache-2.0 协议开源维护 dbn、databento-python、databento-cpp 与 databento-rs。
   - Official Website（Databento）：[机构／作者主页](https://databento.com/) · 登记对象 `digest-publisher-c3badd81f1430469c4a97a92` — 金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加价牌照透传与按 GB 计费 API。
@@ -52,7 +52,7 @@
   > - DBN is Databento's normalized binary encoding and storage format across live streaming, historical streaming, and batch flat files. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

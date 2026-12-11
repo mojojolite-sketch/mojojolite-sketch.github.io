@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -23,7 +23,7 @@
 > 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public grid: PowerConneX (EdgeConneX affiliate) 800 MW Ashville Energy Center (Case 26-196-EL-BGN, 41
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

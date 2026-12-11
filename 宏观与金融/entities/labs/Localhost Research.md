@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：NAEST 提案发布机构
+- 定位与说明：NAEST 提案发布机构
 - 关联账号与官方入口：
   - website（Localhost Research）：[机构／作者主页](https://lclhost.org/) · 登记对象 `digest-publisher-13092511818173ae451a06e8` — NAEST 提案发布机构
 
@@ -29,7 +29,7 @@ Localhost Research 是专注于后量子密码学与比特币协议安全建设�
   > At Localhost, we’ve been digging into Bitcoin’s post-quantum problem. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

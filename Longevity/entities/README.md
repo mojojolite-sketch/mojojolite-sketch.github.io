@@ -44,7 +44,7 @@
 
 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshhix (X) | [X](https://x.com/joshhix) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40joshhix%20%28X%29.md) |
@@ -70,7 +70,7 @@
 
 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @julesyoo (X) | [X](https://x.com/julesyoo) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](companies/%40julesyoo%20%28X%29.md) |
 | Blueprint | [official\_site](https://blueprint.bryanjohnson.com/) | [How I’m de-aging my penis (Blueprint Protocol…](https://blueprint.bryanjohnson.com/blogs/news/how-i-m-de-aging-my-penis) | 1 | 1 | 3 | Bryan Johnson 旗下长寿协议与补充剂品牌 | [查看档案](companies/Blueprint.md) |
@@ -98,7 +98,7 @@
 
 风险投资机构、产业基金与二级市场投资载体档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Web](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | — | [查看档案](funds/a16z.md) |
 
@@ -107,7 +107,7 @@
 
 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aging Cell (Wiley) | [Journal](https://onlinelibrary.wiley.com/journal/14749726) | [Dietary Hercynine Protects Intestinal Stem Ce…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) | 1 | 1 | 2 | Aging Cell 官方期刊主页。 | [查看档案](labs/Aging%20Cell%20%28Wiley%29.md) |
 | American College of Sports Medicine (ACSM) | [Official Site](https://www.acsm.org/) | [American College of Sports Medicine position …](https://pubmed.ncbi.nlm.nih.gov/17277604/) | 1 | 1 | 2 | ACSM 官方运动补液与电解质指南发布机构（PMID 17277604） | [查看档案](labs/American%20College%20of%20Sports%20Medicine%20%28ACSM%29.md) |

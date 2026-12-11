@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：密歇根大学机器人系博士后，Voxel51 特邀机器人技术作者
+- 定位与说明：密歇根大学机器人系博士后，Voxel51 特邀机器人技术作者
 - 关联账号与官方入口：
   - Official Website（Mohamad Louai Shehab）：[机构／作者主页](https://voxel51.com/blog) · 登记对象 `digest-publisher-17fbea1f613dd4c6af6f9295` — 密歇根大学机器人系博士后，Voxel51 特邀机器人技术作者
 
@@ -29,7 +29,7 @@
   > How Much Data Does Your Robot Policy Actually Need? — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

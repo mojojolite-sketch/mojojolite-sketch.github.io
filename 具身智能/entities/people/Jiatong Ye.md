@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - arXiv Author Index（Jiatong Ye）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Jiatong) · 登记对象 `digest-publisher-2bdb1dfd1393bed8caaf4db0`
 
@@ -35,7 +35,7 @@
   > We introduce Audio-Visual Rearrangement (AVR), a novel task in which an agent hears a spoken request, retrieves a suitable object, and delivers it to the requesting user or an instruction-specified destination. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

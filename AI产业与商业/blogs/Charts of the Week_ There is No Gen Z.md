@@ -27,7 +27,7 @@ origin_domain: "other"
 
 - 口径与利益：本文主力来源是 [a16z News（Charts of the Week）](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) 2026-11-20 刊发的市场通讯（Moses Sternstein 撰稿，文末声明非投资建议）；其首段引用的 [Electric Twin《Gen Z is Unbound》](https://www.electrictwin.com/research/gen-z-unbound)（又称 The Great Unbundling）由 AI 合成受众调研公司发布，其「年龄人口标签失效、必须转向颗粒度微文化与价值观建模」结论高度服务于自身商业产品叙事（官网背书客户含 The Times、Wingstop 等）。文内同时交叉引用了 Navan 业务运行数据、美国交通统计局（BTS）、Databricks / OpenRouter / Ramp 统计与 BofA 基金经理调查。
 
-### 一、核心机制：旧坐标解体下的「结果交付型 AI」与推理 ROI 切换
+### 一、机制：旧坐标解体下的「结果交付型 AI」与推理 ROI 切换
 
 看似彼此独立的「代际标签消失」「商旅 AI 客服抗压」与「科技股 4-sigma 减仓」三组图表，在底层商业逻辑上指向同一个收敛机制：==支撑过去十年互联网增长与软件估值的单一启发式坐标（按出生年代打包受众、按席位规模堆砌人工客服、按算力投入线性外推产出）同时失灵，资本正快速撤离无法自证回报的基础设施叙事，转而聚焦能在尾部突发脉冲中直接出售业务结果（selling outcomes）的垂直代理==。
 
@@ -51,7 +51,7 @@ origin_domain: "other"
 - 对比通用聊天窗口与垂直结果交付（Selling Outcomes）：无论是 Navan Ava 在突发 5x 改签峰值下扛住 80% 解决率，还是 AI 医药与法律软件的真实复购路径，商业化最稳固的层位都在「接管高摩擦、非标且波峰极陡的刚性流程」。通用模型一旦脱离高频端到端工作流，就很容易沦为受限于 Ramp 曲线后段（除前 1% 头部企业外其余企业增势趋平）的低粘性工具。
 - 二级市场算力审慎期共振：BofA 认为企业过度投资占比飙升至 38% 以及 Info Tech 的 4-sigma+ 减仓，与本周同步跟踪的机构 13F 仓位退潮及大模型 10x 估值铁壁（The 10x Wall）相互印证——二级市场不再为没有对应利润增厚的上游算力账单买单。
 
-### 核心观点
+### 观点
 - 观点：2026 年底美股 AI 产业已进入「宏观与基模 CAPEX 退避、结果交付型垂直 AI 客服/医疗持续验证、多空因企业 ROI 口径分裂而高波动观望」的估值切换期，单一外部 Token 量或人口代际标签均不再具备可靠的趋势外推效力。
 
 ---

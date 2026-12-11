@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：The Information 官方视频频道，制作 AI Deep Dive 深度技术访谈栏目
+- 定位与说明：The Information 官方视频频道，制作 AI Deep Dive 深度技术访谈栏目
 - 关联账号与官方入口：
   - YouTube（The Information）：[账号主页](https://www.youtube.com/@theinformation) · 登记对象 `digest-publisher-a1ac75304383125a41f70339` — The Information 官方视频频道，制作 AI Deep Dive 深度技术访谈栏目
 
@@ -25,7 +25,7 @@
   > The Information · AI Deep Dive — Interview with Deepu Talla (VP of Robotics & Edge AI, NVIDIA) Primary Source Video URL: https://www.youtube.com/watch?v=rarKwkLN-Bg Channel: The Information (TITV / AI Deep Dive) — — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达机器人负责人：Agent将加速机器人开发与部署 / 世界模型与动作模型…》
 

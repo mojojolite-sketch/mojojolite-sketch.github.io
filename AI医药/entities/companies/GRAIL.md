@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - 公司官网（GRAIL）：[机构／作者主页](https://grail.com/) · 登记对象 `digest-publisher-69642183e00015f1c3da12a3`
 
@@ -60,7 +60,7 @@
   > GRAIL Q3 2026 Form 10-Q & NHS-Galleri Readout: Galleri Volume +24% YoY (\>56,000 Tests, \$37.3M Revenue), \$788.7M Cash & Early 2027Q1 FDA PMA Target 一手发布主体：GRAIL, Inc. (SEC 10-Q & — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
 

@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/d79294879f3062ac0397fb10c26a1be860663775947b03995411b5dce85aa472) · 固定材料版本 `digest-material-d79294879f3062ac0397fb10c26a1be860663775947b03995411b5dce85aa472@1` · [一手原站](https://arxiv.org/abs/2505.03729)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==VideoMimic 是什么（核心定义）==：UC Berkeley BAIR 提出的 Real-to-Sim-to-Real 人形机器人全身控制管线（[arXiv:2505.03729](https://arxiv.org/abs/2505.03729)），从日常单目 RGB 视频联合重建 4D 人体运动轨迹与周围环境网格，经运动学重定向与四阶段强化学习蒸馏为单一端到端策略，使人形机器人仅凭本体感知、360° 局部高程图与根节点方向指令即可执行攀爬楼梯、坐下/起身与复杂地形穿越等场景自适应动作，解决传统轨迹模仿仅能平地复现或依赖动捕棚与人工奖励工程的瓶颈。
+- ==VideoMimic 是什么（定义）==：UC Berkeley BAIR 提出的 Real-to-Sim-to-Real 人形机器人全身控制管线（[arXiv:2505.03729](https://arxiv.org/abs/2505.03729)），从日常单目 RGB 视频联合重建 4D 人体运动轨迹与周围环境网格，经运动学重定向与四阶段强化学习蒸馏为单一端到端策略，使人形机器人仅凭本体感知、360° 局部高程图与根节点方向指令即可执行攀爬楼梯、坐下/起身与复杂地形穿越等场景自适应动作，解决传统轨迹模仿仅能平地复现或依赖动捕棚与人工奖励工程的瓶颈。
 - 背景与归属：第一作者为 Arthur Allshire、Hongsuk Choi、Junyi Zhang、David McAllister（共同一作），通讯作者为 Arthur Allshire 与 Hongsuk Choi，合作作者包括 Anthony Zhang、Chung Min Kim、Trevor Darrell、Pieter Abbeel、Jitendra Malik 与 Angjoo Kanazawa，成果隶属 UC Berkeley（BAIR Humanoid Intelligence Center），发表于 CoRL 2025（Seoul, Korea；arXiv:2505.03729v5，2025 年 8 月 29 日）。项目获 BAIR Humanoid Intelligence Center、NSF（DGE 2146752、CNS-2235013）、IARPA DOI/IBC（140D0423C0035）、ONR MURI（N00014-21-1-2801、W911NF-23-1-0277）及 Bakar Fellows 资助；论文致谢部分并提及 Viser 开发者 Brent Yi、Ritvik Singh、Ilija Radosavovic 等人的讨论协助。
-- 核心实证与边界：在重建端，基于 SLOPER4D 数据集中 Grounded SAM2 追踪成功的 6 段子集（跑、走、上下楼梯各 2 段，每段切分 100 帧），联合优化方法取得 WA-MPJPE 112.13 mm、W-MPJPE 696.62 mm 与环境点云 Chamfer Distance 0.75 m，均优于基线 TRAM（149.48 mm / 954.90 mm / 10.66 m）与 WHAM（189.29 mm / 1148.49 mm，不恢复环境）。策略基于 123 段手机自拍单目视频与 10 段 LAFAN 动捕片段训练，零样本部署至 23-DoF Unitree G1 真机（机载 Jetson Orin NX 以 50 Hz 推理），完成室内外楼梯上下、土坡/植被穿越及椅子/长椅坐立等动作。实证边界与信息缺口如下：① 论文未报告 Unitree G1 真机在非结构化楼梯、座椅与障碍物上的百次级量化成功率统计，且项目主页（videomimic.net）展示的多地形测试原片与分场景试错日志未做结构化开放归档；② 重建依赖静态刚性网格假设，MegaSaM 在低纹理表面存在相机漂移与重影层，NKSR 网格化会平滑过窄楼梯踏面（需人工剔除失败视频），且训练集中视频规模仅 123 段，真机偶发恢复性碎步，长期迁移稳定性仍待第三方实验室独立复测。
+- 实证与边界：在重建端，基于 SLOPER4D 数据集中 Grounded SAM2 追踪成功的 6 段子集（跑、走、上下楼梯各 2 段，每段切分 100 帧），联合优化方法取得 WA-MPJPE 112.13 mm、W-MPJPE 696.62 mm 与环境点云 Chamfer Distance 0.75 m，均优于基线 TRAM（149.48 mm / 954.90 mm / 10.66 m）与 WHAM（189.29 mm / 1148.49 mm，不恢复环境）。策略基于 123 段手机自拍单目视频与 10 段 LAFAN 动捕片段训练，零样本部署至 23-DoF Unitree G1 真机（机载 Jetson Orin NX 以 50 Hz 推理），完成室内外楼梯上下、土坡/植被穿越及椅子/长椅坐立等动作。实证边界与信息缺口如下：① 论文未报告 Unitree G1 真机在非结构化楼梯、座椅与障碍物上的百次级量化成功率统计，且项目主页（videomimic.net）展示的多地形测试原片与分场景试错日志未做结构化开放归档；② 重建依赖静态刚性网格假设，MegaSaM 在低纹理表面存在相机漂移与重影层，NKSR 网格化会平滑过窄楼梯踏面（需人工剔除失败视频），且训练集中视频规模仅 123 段，真机偶发恢复性碎步，长期迁移稳定性仍待第三方实验室独立复测。
 
 > 口径与利益披露：本导读完全基于已归档学术论文全文（[arXiv:2505.03729v5](https://arxiv.org/abs/2505.03729)）。论文在致谢段明确披露：Pieter Abbeel 同时担任 UC Berkeley 教授与 Amazon Scholar，但本研究完全在 UC Berkeley 完成，与 Amazon 无关；作者团队受学术基金（NSF / IARPA / ONR / BAIR）资助，存在发表科研成果与开源影响力的学术激励，无商业硬件或商业数据集赞助披露。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 ![原论文 p.8 · Figure 6: Impact of MoCap pre-training (MPT). Pre- training the policy on motion-capt…](assets/auto_pdf_d7929487_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. Real-to-Sim 4D 人景联合重建与尺度求解（[arXiv:2505.03729](https://arxiv.org/abs/2505.03729) §3 & Appendix A）
 - 预处理与初值对齐：单目 RGB 视频先经 Grounded SAM2 完成人体检测与跨帧关联，VIMO 提取逐帧 SMPL 局部姿态 θ、体型 β 与 3D 关节 J3D，ViTPose 检测 2D 关键点 J2D，BSTRO 回归足部接触信号；场景几何与相机位姿由 MegaSaM（纹理丰富场景）或 MonST3R（无纹理场景）估计逐帧深度与外参。随后沿用 SLAHMR 策略，结合 SfM 焦距与 2D/3D 肢长比获得粗略全局轨迹，并将 2D 关节反投影至 3D（以 SMPL 人体身高先验锚定真实物理尺度）。
@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | Egocentric Loco / Parkour | 否 | 是 | 是 | 第一视角/高程图驱动敏捷运动，依赖人工任务奖励与脚本环境 |
 | VideoMimic（本文） | 是 | 是 | 是 | 单目视频联合重建 4D 人体与场景网格，MPT + DAgger + RL 端到端真机部署 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，VideoMimic 验证了单目日常视频联合 4D 人景几何重建后直接喂入物理仿真（Real-to-Sim-to-Real）的可行性，把此前割裂的视觉三维重建与双足全身运控压缩进同一条无需动捕棚与复杂奖励调参的数据管线；然而该路径目前仍高度受限于上游单目 SLAM（MegaSaM）对低纹理与动态遮挡的脆弱性、11 × 11 激光雷达高程图的低空间分辨率（无法感知悬空障碍与可变形物体），以及 123 段视频规模下依赖高容差恢复动作导致的步态碎步问题，在补齐大样本量产级视频清洗管道、多模态 RGB-D 感知与真机百次级成功率基准前，其工程价值主要体现为可扩展的全身移动技能冷启动管线，距离稳定工业级泛化部署仍有明显距离。
 

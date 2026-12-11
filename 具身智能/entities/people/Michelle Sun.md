@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -23,7 +23,7 @@ Michelle Sun 为机器人与物理 AI 独立研究机构 Core Matter 创始人�
 > 其中，AgiBot的估算出货量为8,400—9,700台，Unitree为5,000—7,000台，UBTech为900—1,200台，Leju为460—650台，Galbot为300—1,100台，Figure为350台以上。
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

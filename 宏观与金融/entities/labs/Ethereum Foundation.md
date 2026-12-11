@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：PQAI #0 路线文章官方发布站点
+- 定位与说明：PQAI #0 路线文章官方发布站点
 - 关联账号与官方入口：
   - website（Ethereum Foundation）：[机构／作者主页](https://blog.ethereum.org/) · 登记对象 `digest-publisher-7319680e225b341d21544fe5` — PQAI #0 路线文章官方发布站点
 
@@ -34,7 +34,7 @@ Ethereum Foundation（以太坊基金会）负责协调以太坊协议研发、�
   > Coming away from Devcon in Mumbai, one thing was clear across client teams, researchers, and the wider Ethereum community: people are ready to take on Ethereum's next major transition. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

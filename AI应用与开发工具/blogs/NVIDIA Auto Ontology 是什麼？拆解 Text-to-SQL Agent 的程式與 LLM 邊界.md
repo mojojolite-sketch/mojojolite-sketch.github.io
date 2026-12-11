@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 `NVIDIA Auto Ontology` 面向企业关系型数据库交付可信的 Text-to-SQL 能力，内部围绕 `Generate`、`Certify`、`Answer` 三段生命周期展开，核心元件全部落于 `Prompt`、`Context` 与 `Harness` 三层而无任何微调或训练代码：
 
 1. Semantic Compiler 与「只补不盖」编译律：`Catalog Ingest` 抽取表结构、抽样字段值并解析查询历史，`Semantic Compiler` 分四阶段在 `Postgres` 与 `pgvector` 唯一存储中构建三类本体定义——`Term`（业务概念如 `Customer`、`Invoice Line` 及其同义词与字段映射）、`SQL Attribute`（挂载在 `Term` 下且经人工审核的一致性指标表达式如 `margin`、`rolling total`）、`Relationship`（表间显式外键、隐式 FK 候选与 `bridge table` 路径）。
-   - ✅ 本工作台核查（核心机制与增量口径确认）：拉取上游 [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) 源码确认，`semantic_scheduler.py` 在服务启动后每 24 小时从上一轮结束起重新调度编译；`semantic/pipeline.py` 确凿调用 `fetch_all_tables_without_term`，仅对尚无 `Term` 的表执行生成，确保专家 `Certify` 修正后的定义不被周期编译覆盖；`README` 演示的 Wide World Importers 示例对「2015 年 6 月 Pennsylvania 州 USB 寿司卷闪存盘收入」返回 $588.80（来自 3 条发票明细），且可通过 `Apache Ossie` YAML 导入导出跨系统迁移；对外通过 `MCP` 暴露 `check_answerable`（例如检测到无 `ad spend` 词条时返回 `coverage = 1/2` 并拒答）与 `ask_question`，并支持 `REST` API 与 Web UI。
+   - ✅ 本工作台核查（机制与增量口径确认）：拉取上游 [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) 源码确认，`semantic_scheduler.py` 在服务启动后每 24 小时从上一轮结束起重新调度编译；`semantic/pipeline.py` 确凿调用 `fetch_all_tables_without_term`，仅对尚无 `Term` 的表执行生成，确保专家 `Certify` 修正后的定义不被周期编译覆盖；`README` 演示的 Wide World Importers 示例对「2015 年 6 月 Pennsylvania 州 USB 寿司卷闪存盘收入」返回 $588.80（来自 3 条发票明细），且可通过 `Apache Ossie` YAML 导入导出跨系统迁移；对外通过 `MCP` 暴露 `check_answerable`（例如检测到无 `ad spend` 词条时返回 `coverage = 1/2` 并拒答）与 `ask_question`，并支持 `REST` API 与 Web UI。
 2. 三层工程化约束（Prompt / Context / Harness）：
    - `Prompt Engineering`：全链路使用 `Pydantic` structured output，撰写 `SQL` 强制遵循 `thought -> sql_code -> response` 顺序先暴露 `NULL`、除以零与同分排序假设；程式确认的 join 路径直接切换精简 prompt 不让模型重判；真实库查得的拼写值（如 `Pennsylvania` vs `PA`）以 `value anchors` 观察事实写入而非建议。
    - `Context Engineering`：离线将 `Term`、`SQL Attribute` 与 `Relationship` 编入 `pgvector`，在线按单题意图检索并拼接最短 join 路径与范例；修正阶段将过往所有错误 `SQL` 压缩为单条失败清单，避免重复膨胀 schema 上下文。
@@ -68,7 +68,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 3. 可迁移三（前置拒答门控与对照组评测）：借鉴 `check_answerable` 概念覆盖度门槛与 `auto-ontology-eval` 对照实验（`schema_only_sql` vs `auto_ontology_sql`），当投研图谱缺少一手 `evidence` 或存在未闭合 `gaps` 时应直接阻断强行合成结论，并用同一批历史研究问题对比「纯原文检索」与「挂载 Entity Ontology」的事实准确率及幻觉率。
 4. 不可迁移（单真值假设与执行器自愈环）：✅ 本工作台核查，关系型数据库的外键与列名可在真实库中被 `run_sql` 与 `DB probe` 低成本试错，即使错 5 次也能靠空结果或语法报错拉回；但投研文本推论没有客观数据库执行器返回错误码，若在无确定性验算的语料图谱中套用多轮重试修正，只会把大模型幻觉包装得更自洽。投研图谱必须坚持「数据层（客观实体/财报/论文）确定性 Certify + 视角层（`lens`/争议）保留 `question` 与 `supersedes` 时间边」的双层隔离设计，而不是强求全图统一口径。
 
-### 核心观点
+### 观点
 - 观点：企业级 Agent 语义层的核心壁垒不在于「自动提取有多炫」，而在于「只补不盖的人机边界、前置确定性校验与明确拒答出口」；面向投研场景设计 Entity–Edge–Entity Ontology 时，应全面吸收其确定性路径收束与增量认证保护，同时拒绝把非结构化投研多口径争议压缩进单真值 SQL Attribute 范式或依赖多次生成-报错重试闭环。
 
 ---

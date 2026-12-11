@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Mercor 联合创始人兼 CEO（Thiel Fellow），主导收购 Deeptune 与 Sepal AI，并个人参投 Agent 代码沙盒独角兽 Daytona \$60M Series B。
+- 定位与说明：Mercor 联合创始人兼 CEO（Thiel Fellow），主导收购 Deeptune 与 Sepal AI，并个人参投 Agent 代码沙盒独角兽 Daytona \$60M Series B。
 - 关联账号与官方入口：
   - arXiv Author Index（Brendan Foody）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Foody%2C+Brendan) · 登记对象 `digest-publisher-f634486a2e6cadc48bebc363` — Mercor 联合创始人兼 CEO（Thiel Fellow），主导收购 Deeptune 与 Sepal AI，并个人参投 Agent 代码沙盒独角兽 Daytona \$60M Series B。
 
@@ -38,7 +38,7 @@
   > ## 3. Mercor Corporate & M&A Context (2025–2026) - Founders: Brendan Foody (CEO), Adarsh Hiremath (CTO), Surya Midha (COO), founded April 2023. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

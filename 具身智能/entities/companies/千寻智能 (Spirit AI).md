@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：千寻智能母体官方主站 Spirit v1.8 代码发布组织 Spirit v1.5 / v1.8 权重发布主页
+- 定位与说明：千寻智能母体官方主站 Spirit v1.8 代码发布组织 Spirit v1.5 / v1.8 权重发布主页
 - 关联账号与官方入口：
   - GitHub（千寻智能 (Spirit AI)）：[账号主页](https://github.com/Spirit-AI-Tech) · 登记对象 `digest-publisher-80ad4538dd661cf5361fa4fd` — Spirit v1.8 代码发布组织
   - Hugging Face（千寻智能 (Spirit AI)）：[账号主页](https://huggingface.co/Spirit-AI-robotics) · 登记对象 `digest-publisher-3eb2e3dc671b9a06ee59eac2` — Spirit v1.5 / v1.8 权重发布主页
@@ -43,7 +43,7 @@
   > Spirit v1.8 is a Vision-Language-Action (VLA) model for robotic manipulation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

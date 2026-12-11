@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：刊载 PHYMI 种子轮融资与技术栈披露
+- 定位与说明：刊载 PHYMI 种子轮融资与技术栈披露
 - 关联账号与官方入口：
   - Official Website（Gasgoo Auto News）：[机构／作者主页](https://autonews.gasgoo.com/) · 登记对象 `digest-publisher-66a467f817ca2b7fdd973ed5` — 刊载 PHYMI 种子轮融资与技术栈披露
 
@@ -25,7 +25,7 @@
   > PHYMI announced on September 9 that it has closed a seed round totaling nearly \$100 million. The round was led by IDG Capital, with participation from Yunqi Capital, Didi, Fosun RZ, Joy Capital, and Hesai Technology. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

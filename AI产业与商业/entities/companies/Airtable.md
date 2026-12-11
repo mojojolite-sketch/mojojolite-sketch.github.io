@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -32,7 +32,7 @@
 > 12 月 1 日，Aries 宣布获得 General Catalyst 旗下客户价值基金领衔的 5 亿美元增长融资。按公司的计划，这笔钱将用于继续收购，也用来派工程师给买下来的公司做 AI 产品。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

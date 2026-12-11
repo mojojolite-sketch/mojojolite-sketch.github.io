@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：核实产品定位与 1.5M 用户官方表述
+- 定位与说明：核实产品定位与 1.5M 用户官方表述
 - 关联账号与官方入口：
   - web（Rocket (Rocket.new / DhiWise)）：[机构／作者主页](https://www.rocket.new/) · 登记对象 `digest-publisher-e01d09e5c857be67e9242f4a` — 核实产品定位与 1.5M 用户官方表述
 
@@ -34,7 +34,7 @@ Rocket（前身 DhiWise，产品域名 Rocket.new）于 2021 年 4 月由 Vishal
   > 1.5 million people have tried Rocket across 180 countries . — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

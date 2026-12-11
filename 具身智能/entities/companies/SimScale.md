@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：托管 simscale-datasets
+- 定位与说明：托管 simscale-datasets
 - 关联账号与官方入口：
   - Hugging Face（SimScale (Hugging Face)）：[账号主页](https://huggingface.co/simscale-agentic) · 登记对象 `digest-publisher-dc60a8a41b45b495e86ede2b` — 托管 simscale-datasets
 
@@ -25,7 +25,7 @@
   > Dataset Viewer Auto-converted to Parquet API Embed Duplicate Data Studio Subset (1) default · 179 rows default (179 rows) Split (2) train · 126 rows train (126 rows) test (53 rows) Search is not available for — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

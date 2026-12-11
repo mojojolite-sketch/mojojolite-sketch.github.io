@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：SEC CIK 0002004711 / NASDAQ: BSP
+- 定位与说明：SEC CIK 0002004711 / NASDAQ: BSP
 - 关联账号与官方入口：
   - Official IR（Bending Spoons）：[机构／作者主页](https://bendingspoons.com/) · 登记对象 `digest-publisher-6c141a360e3bead87c726757`
   - Official IR（Bending Spoons Investor Relations）：[机构／作者主页](https://bendingspoons.com/investors) · 登记对象 `digest-publisher-aca8174b387b4a92dfb69d66` — SEC CIK 0002004711 / NASDAQ: BSP
@@ -77,7 +77,7 @@
   > Sources: SEC Form 424B4 Prospectus (2026-07-01, \$29.00/sh IPO), Form 6-K Filings (2026-07-28 through 2026-10-29), Schedule 13G Filings (2026-07-09 through 2026-11-12). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《靠买买买做到年收入 40 亿美金，Bending Spoons 怎么用 AI…》
 

@@ -31,11 +31,11 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Handshake AI 是什么（核心定义）==：专注于前沿 AI 实验室与大型企业后训练及评测的专家数据与强化学习（RL）环境基础设施商，通过构建隔离 Docker 沙盒（模拟 Outlook、Google Drive、Excel、PowerPoint、Bloomberg、FactSet、SEC Edgar 等办公软件）、由行业专家编写真实种子数据与数百条细分评分细则（Rubric），将传统静态众包标注转化为长程多工具交互轨迹训练与自动化诊断基建，填补通用大模型在生命科学、投行建模与企业合规场景中的真实能力缺口。
+- ==Handshake AI 是什么（定义）==：专注于前沿 AI 实验室与大型企业后训练及评测的专家数据与强化学习（RL）环境基础设施商，通过构建隔离 Docker 沙盒（模拟 Outlook、Google Drive、Excel、PowerPoint、Bloomberg、FactSet、SEC Edgar 等办公软件）、由行业专家编写真实种子数据与数百条细分评分细则（Rubric），将传统静态众包标注转化为长程多工具交互轨迹训练与自动化诊断基建，填补通用大模型在生命科学、投行建模与企业合规场景中的真实能力缺口。
 - 背景与归属：本期内容源自 [Latent Space 访谈主页](https://latent.space/p/handshake/) 与 [YouTube 完整视频](https://www.youtube.com/watch?v=v5IJwVnTxzg)（2026-11-09 发布，164 分钟深访），由 Handshake AI 联合创始人兼 CEO Garrett Lord 携核心团队（数据业务负责人 Sahil Bhaiwala、前 Google Research / MEI / GDM 研究员 Nishant Ranka、STEM 与生命科学负责人 Nick Magazine、AI 研究负责人 Jonas Mueller、13 年投行及房地产私募背景的金融负责人 Collin Schweiker、安全与对齐负责人 Steve Kelling）现场拆解环境与轨迹；同步交叉印证 Handshake AI Research 公开发布的三大一手基准——[VIALS 论文 arXiv:2608.21357](https://arxiv.org/abs/2608.21357)（Elaine Lau、Nicholas Magazine、Jonas Mueller 等，2026-08-21 提交 v1，2026-09-19 修订 v2）、[CAREBench 论文 arXiv:2606.29685](https://arxiv.org/abs/2606.29685)（Kaavya Krishna-Kumar、Steven Kelling、Jonas Mueller 等，2026-06-29 提交）以及 [ATLAS-Finance 官方榜单 v1.1](https://joinhandshake.com/research/benchmarks/atlas-finance/)。
-- 核心实证与边界：Handshake AI 推出约一年即达成 \$1B 年化总收入（Gross Annualized Revenue），内部全职团队约 800 人（另有全球多领域专家网络）。实证指标方面：① 生命科学基准 VIALS 共 161 项实验室原始图像判读任务，专家耗时通常低于 1 分钟，而前沿视觉语言模型（VLM）单次调用准确率普遍低于 50%（部分模型如 Minimax、GLM、Grok 低于 20%），即便接入 Python（SciPy、OpenCV）工具链后智能体准确率仍低于 60%，距实验室可用阈值（>90%，关键实验需 99.99%）差距明显；② 投行长程基准 ATLAS-Finance（v1.1）含 13 家模拟机构、100 项端到端建模任务（人类专家需 15–30 小时，平均 146 项/中位数 124.5 项 Rubric 准则），OpenCode 高推理配置下 25 款主流模型通过率（Pass Rate）最高仅 14.00%（Gemini 4 Neon High，Pass@3 为 17.00%，Rubric 得分 75.00%，单任务成本 \$5.73、耗时 29 分钟），最低 0.67%；③ 儿童上游安全基准 CAREBench 覆盖 12 类风险、500 条提示词，7 款前沿模型失守率跨度达 2%–58%。披露与样本边界包括：① \$1B 为总流水口径，专家分成成本、净收入/毛利率及约 800 名全职人员薪酬结构均未披露；② 节目演示的 Project Falcon 真实轨迹与企业私有保留测试集（Held-out sets）未开源，自动评分器 Gandalf（基于 Opus 4.8，声称与人类评审一致率 >90% 且已投稿 NeurIPS）尚缺独立公开论文的复现实验细节；③ 客户采购存在高度迭代筛选，部分前沿实验室客户实际进入最终训练混合比（Data Mix）的数据比例低于采购总量的 10%。
+- 实证与边界：Handshake AI 推出约一年即达成 \$1B 年化总收入（Gross Annualized Revenue），内部全职团队约 800 人（另有全球多领域专家网络）。实证指标方面：① 生命科学基准 VIALS 共 161 项实验室原始图像判读任务，专家耗时通常低于 1 分钟，而前沿视觉语言模型（VLM）单次调用准确率普遍低于 50%（部分模型如 Minimax、GLM、Grok 低于 20%），即便接入 Python（SciPy、OpenCV）工具链后智能体准确率仍低于 60%，距实验室可用阈值（>90%，关键实验需 99.99%）差距明显；② 投行长程基准 ATLAS-Finance（v1.1）含 13 家模拟机构、100 项端到端建模任务（人类专家需 15–30 小时，平均 146 项/中位数 124.5 项 Rubric 准则），OpenCode 高推理配置下 25 款主流模型通过率（Pass Rate）最高仅 14.00%（Gemini 4 Neon High，Pass@3 为 17.00%，Rubric 得分 75.00%，单任务成本 \$5.73、耗时 29 分钟），最低 0.67%；③ 儿童上游安全基准 CAREBench 覆盖 12 类风险、500 条提示词，7 款前沿模型失守率跨度达 2%–58%。披露与样本边界包括：① \$1B 为总流水口径，专家分成成本、净收入/毛利率及约 800 名全职人员薪酬结构均未披露；② 节目演示的 Project Falcon 真实轨迹与企业私有保留测试集（Held-out sets）未开源，自动评分器 Gandalf（基于 Opus 4.8，声称与人类评审一致率 >90% 且已投稿 NeurIPS）尚缺独立公开论文的复现实验细节；③ 客户采购存在高度迭代筛选，部分前沿实验室客户实际进入最终训练混合比（Data Mix）的数据比例低于采购总量的 10%。
 
 > 口径与利益披露：本组信源以商业数据供应商 Handshake AI 在行业媒体 Latent Space 的深度产品展示与自研公开基准论文为主；团队在节目末尾明确面向大模型实验室与大型企业推广数据/评测采购方案（Data down the stack）并公开招聘，其商业动机与市场规模预测（三年前 \$1B → 当前 \$10B → 三年后 \$100B）带有明确的供给侧乐观立场，财务利润率与未开源保留集效果缺乏第三方审计。
 
@@ -45,7 +45,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 ![原论文 p.7 · Figure 4. Performance of various vision-language models on VIALS (averaged across 3 i…](assets/auto_pdf_c60bd07f_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 数据工程范式：Docker 沙盒环境构建、反作弊与开源模型闭环验证
 
@@ -119,7 +119,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 | 前沿模型实测上限 | 单次 <50%（部分 <20%）；配 Python 工具 <60% | Pass Rate 最高 14.00%（Gemini 4 Neon High） | 7 款前沿模型失守率 2%–58% |
 | 核心失败机制 | 视觉编码器空间特征丢失 + 置信度未校准 | 分散上下文规则未在关键代码行激活（95% 对即全错） | 拒绝后仍向恶意方提供替代引导、多轮情感依赖 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，生成式 AI 数据基础设施正从「低门槛文本偏好标注」全面转向「高保真仿真工作空间 + 严苛验证闸门」，但这一赛道正面临商业毛利与技术架构的双重考验：一方面，ATLAS-Finance 暴露出大模型「Rubric 分数达 75.00% 但端到端交付通过率仅 14.00%」的结构性剪刀差，意味着 2027 年前企业端高价值专业场景难以依赖全自主 Agent 替换人工，评测集与可解释性审计工具本身比全自动替代更具近期商业转化确定性；另一方面，Handshake AI 凭借约 800 名全职员工与专家网络在一年内撬动 \$1B 年化总收入，但其核心护城河取决于从人力重交付转向基于自研验证器（如 Gandalf）与私有保留基准的软件化复用能力——若净留存毛利持续受制于高频动态专家薪酬与不足 10% 的客户数据采纳率，其长期估值倍数仍将明显低于纯软件基础设施。
 

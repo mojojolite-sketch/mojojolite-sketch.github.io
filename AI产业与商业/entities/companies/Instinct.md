@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Spear Street Technology, Inc.
+- 定位与说明：Spear Street Technology, Inc.
 - 关联账号与官方入口：
   - Official Website（Instinct）：[机构／作者主页](https://instinct.com/) · 登记对象 `digest-publisher-cd98a15a8243941bca2bdb26` — Spear Street Technology, Inc.
 
@@ -31,7 +31,7 @@ Instinct（法律运营主体 Spear Street Technology, Inc.，特拉华州注册
   > These Terms govern your access to and use of Instinct. PLEASE READ THESE TERMS CAREFULLY, AS THEY INCLUDE IMPORTANT INFORMATION ABOUT YOUR LEGAL RIGHTS. BY ACCESSING AND/OR USING INSTINCT, YOU ARE AGREEING TO THESE TERMS. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

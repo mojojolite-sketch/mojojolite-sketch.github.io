@@ -50,7 +50,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ⚠️ 保守 JPL 口径 vs 商业减重派核心分歧（本工作台推断）：将 Turyshev（34–59 kg/kW，2,500 m²/MW）与本库既有的 SpaceX StarMind AI1 模型（[《@Greg01000111 (Greg)：He has. Multiple times on X, podcasts and interviews…》](%40Greg01000111%20%28Greg%29%EF%BC%9AHe%20has.%20Multiple%20times%20on%20X%2C%20podcasts%20and%20interviews%E2%80%A6.md) 与 [《纳指大跌后，马斯克最新对话直面数据中心争议……》](%E7%BA%B3%E6%8C%87%E5%A4%A7%E8%B7%8C%E5%90%8E%EF%BC%8C%E9%A9%AC%E6%96%AF%E5%85%8B%E6%9C%80%E6%96%B0%E5%AF%B9%E8%AF%9D%E7%9B%B4%E9%9D%A2%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%BA%89%E8%AE%AE%EF%BC%8C%E5%85%B3%E4%BA%8E%E5%BB%BA%E8%AE%BE%E6%94%BE%E7%BC%93%E3%80%81%E7%94%B5%E5%8A%9B%E7%93%B6%E9%A2%88%E3%80%81%E8%B5%84%E6%9C%AC%E5%9B%9E%E6%8A%A5%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%9B%B4%E5%8A%A0%E9%87%8D%E8%A6%81%E7%9A%84%E5%A4%AA%E7%A9%BA%E8%AE%A1%E5%88%92%E2%80%A6%E2%80%A6.md)）及 Gaalema 等人的 ISCR 架构（arXiv:2604.07760，>100 kW/吨即 ~9.4 kg/kW）并列比对可见（参见 [《太空中一颗芯片的热量，要走多远才能离开卫星？》](%E5%A4%AA%E7%A9%BA%E4%B8%AD%E4%B8%80%E9%A2%97%E8%8A%AF%E7%89%87%E7%9A%84%E7%83%AD%E9%87%8F%EF%BC%8C%E8%A6%81%E8%B5%B0%E5%A4%9A%E8%BF%9C%E6%89%8D%E8%83%BD%E7%A6%BB%E5%BC%80%E5%8D%AB%E6%98%9F%EF%BC%9F.md)），3.6–6.3 倍质量落差主要源于三条设计假设分叉：① 辐射器温度从 300 K 抬升至 335–353 K（SpaceX 双面氨相变刀锋排热 1,094 W/m²，将面积由 2,500 m²/MW 砍至 914 m²/MW）；② 改走晨昏 SSO 轨道以削减地影期电池储能质量；③ 放弃空间站级装甲，采用 5 年消耗品卫星去重甲化（使工程干重下修至 10–13.3 kg/kW）。但即便采用激进的 10–13.3 kg/kW 口径，只要星舰发射边际成本未能跌破 \$100–\$300/kg 且在轨刷新与通信瓶颈未解，Turyshev 关于「通用地面计算难以闭合」的底线判据依然成立。
 
-### 核心观点
+### 观点
 - ==观点==：Turyshev 的 JPL 系统工程框架构成了太空数据中心可行性的最严谨物理与财务基准——在 34–59 kg/kW 的常规航天器质量预算下，==单靠「太空免费太阳能」远不足以弥补庞大散热翼、日影储能与 5 年级短寿命折旧带来的资本成本鸿沟==；近期轨道算力唯一顺畅的商业闭环仍是太空原生遥感/通信预处理，而非大规模分流地面 AI 通用负载。
 
 ---

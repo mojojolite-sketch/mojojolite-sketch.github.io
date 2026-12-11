@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：共同一作实习所在单位及资深作者归属机构。 母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。 Robota-RSI 项目代码与开源演示组织主页
+- 定位与说明：共同一作实习所在单位及资深作者归属机构。 母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。 Robota-RSI 项目代码与开源演示组织主页
 - 关联账号与官方入口：
   - GitHub（NVIDIA）：[账号主页](https://github.com/NVIDIA) · 登记对象 `digest-publisher-65ef5c23b84176ec543431db` — 母体研发代码主页
   - GitHub (robota-ai)（NVIDIA）：[账号主页](https://github.com/robota-ai) · 登记对象 `digest-publisher-2a4d697b338a6be2e38f92a0` — Robota-RSI 项目代码与开源演示组织主页
@@ -391,7 +391,7 @@
   > Cosmos-Policy-ALOHA-Predict2-2B is a 2B-parameter bimanual robot manipulation policy model fine-tuned from the NVIDIA Cosmos-Predict2-2B-Video2World video foundation model. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达机器人负责人：Agent将加速机器人开发与部署 / 世界模型与动作模型…》
 

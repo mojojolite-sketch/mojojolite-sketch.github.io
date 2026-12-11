@@ -25,10 +25,10 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/195688e505120d222e403be8586f9cc5da058a7ed815fad3f8026c384cecf046) · 固定材料版本 `digest-material-195688e505120d222e403be8586f9cc5da058a7ed815fad3f8026c384cecf046@1` · [一手原站](https://x.com/mingchikuo/status/2070545159620809003) · [触发线索（Jeff Pu 蒲得宇 (@sssjeffpu) · X账号）](https://macdailynews.com/2026/12/01/apples-iphone-18-and-iphone-18e-tipped-to-share-a20-chip-and-9-gb-of-ram/)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 - ==iPhone 18 / 18e 9 GB 非对称 DRAM 与 A20 芯片分级方案是什么（核心定义）==：一项围绕 Apple 2027 年春季主流手机（iPhone 18 与 iPhone 18e）的端侧 AI 硬件架构与物料选型分析，核心机制是采用台积电（TSMC）2 nm 制程 A20 SoC 配合 6 颗 1.5 GB 晶粒组成的 9 GB 非对称 LPDDR 封装，以最低 BOM 增量支撑 iOS 27 Apple Intelligence 常驻内存需求，并与 12 GB Pro 旗舰线拉开车规/算力梯度。
 - 背景与归属：上游供应链信源为天风国际分析师郭明錤（Ming-Chi Kuo，2026-06-26 X/Medium）、广发证券（GF Securities）分析师蒲得宇（Jeff Pu，2026-07-31 与 8 月研报）及微博数码博主定焦数码（Fixed Focus Digital，2026-12-01 与 12-04），MacRumors 与 MacDailyNews 对其进行了同步汇总报道。场景与利益相关说明：郭明錤与 Jeff Pu 服务二级市场及机构买方，研究聚焦代工与存储晶粒 BOM；定焦数码属非官方爆料源；MacDailyNews 依赖 Substack 付费订阅及导购返佣；Apple 官方未证实任何 2027 年春季机型参数。
-- 核心实证与边界：既定事实基线方面，iPhone 17 与 17e 采用 A19（3 nm）搭配 8 GB（4 × 2 GB die）内存。供应链交叉预期方面，郭明錤与定焦数码预计 2027 年春季 iPhone 18 与 18e 均配 A20（TSMC 2 nm）、C2 基带与 9 GB（6 × 1.5 GB die，+12.5%），而秋季旗舰 iPhone 18 Pro / Pro Max / Duo 及 Air 2 配 A20 Pro 与 12 GB（8 × 1.5 GB die）；边界条件在于全部预测属非官方传闻，Jeff Pu 对标准版 iPhone 18 给出 12 GB 的相反预估，量产推迟至 2027 年 1 月亦待官方发布验证。
+- 实证与边界：既定事实基线方面，iPhone 17 与 17e 采用 A19（3 nm）搭配 8 GB（4 × 2 GB die）内存。供应链交叉预期方面，郭明錤与定焦数码预计 2027 年春季 iPhone 18 与 18e 均配 A20（TSMC 2 nm）、C2 基带与 9 GB（6 × 1.5 GB die，+12.5%），而秋季旗舰 iPhone 18 Pro / Pro Max / Duo 及 Air 2 配 A20 Pro 与 12 GB（8 × 1.5 GB die）；边界条件在于全部预测属非官方传闻，Jeff Pu 对标准版 iPhone 18 给出 12 GB 的相反预估，量产推迟至 2027 年 1 月亦待官方发布验证。
 
 ### 一、2 nm 制程切换与 9 GB 非对称 DRAM 封装权衡
 - ==A20 与 A20 Pro 制程及差异化分级==：据供应链披露，A20 与 A20 Pro 均采用 TSMC 2 nm 工艺制造，相较 3 nm 工艺的 A19 预计带来显著能效提升；其中高端线（iPhone 18 Pro、iPhone 18 Pro Max、iPhone Duo 及预期推出的 iPhone Air 2）采用 A20 Pro 与 12 GB RAM，而标准版 iPhone 18 与入门版 iPhone 18e 共享标准版 A20，Apple 还可能通过屏蔽 1 颗 GPU 核心对 iPhone 18e 进行芯片分级（binning），两款春季机型亦传闻统一换装 Apple 自研 C2 蜂窝基带芯片。
@@ -47,7 +47,7 @@ origin_domain: "other"
 | iPhone Air 2 | 2027 年上半年（传闻） | A20 Pro（TSMC 2 nm） | 12 GB | 6.5 英寸（预期） | 双 48 MP（预期） | 轻薄线，Jeff Pu 与 Fixed Focus Digital 均看齐 Pro 芯内存 |
 | iPhone 18 Pro / Pro Max / Duo | 2026 年秋季（已发布） | A20 Pro（TSMC 2 nm） | 12 GB（1.5 GB x 8 die） | ProMotion / 折叠双屏 | 多摄旗舰模组 | 高端旗舰线，保留完整端侧 AI 内存冗余 |
 
-### 核心观点
+### 观点
 - ==观点==：综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5 GB x 6 die）非对称内存，本质上是用最低边际 BOM 增量（+1 GB）守住 iOS 27 基础端侧 Apple Intelligence 的体验底线，同时将 12 GB 内存与完整 Siri AI 算力留给 A20 Pro 高毛利旗舰阵营（本工作台推断，若 2027 年春季两款新机如期共享核心芯片与基带，iPhone 18 与 18e 的真实溢价将主要来自 120 Hz 屏幕与双摄模组）。
 
 ---

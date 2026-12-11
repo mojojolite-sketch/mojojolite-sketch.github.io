@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Cell Press 生命科学期刊集群
+- 定位与说明：Cell Press 生命科学期刊集群
 - 关联账号与官方入口：
   - Official Site（Cell）：[机构／作者主页](https://www.cell.com/) · 登记对象 `digest-publisher-e86da6e4c6758d02f5b3d0e2` — Cell Press 生命科学期刊集群
 
@@ -42,7 +42,7 @@
   > Title: A Ketogenic Diet Extends Longevity and Healthspan in Adult Mice. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

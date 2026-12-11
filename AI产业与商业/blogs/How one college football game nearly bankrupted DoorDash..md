@@ -28,7 +28,7 @@ origin_domain: "other"
 
 - 口径与利益：本条素材源自 [a16z Podcast 官方 YouTube Shorts](https://www.youtube.com/shorts/_EFi5y_ULE4)（2026-11-20），其简介尾注标出上游原片为 [Y Combinator《How to Build the Future》专访](https://www.ycombinator.com/library/MJ-doordash-ceo-customer-obsession-surviving-startup-death-creating-a-new-market)（Garry Tan 对话 DoorDash CEO Tony Xu，2025-03-26 首播，全长 31 分 33 秒 / 1,893 秒）。Tony Xu 作为在位 CEO、Garry Tan 作为早期机构投资者（DoorDash 出身 YC S13 批次，Paul Buchheit 任组内合伙人），均存在将早期生死时刻提炼为长期价值观叙事的激励，且自带幸存者偏差（Tony Xu 亦在片中主动坦承存在 survival bias）。
 
-### 一、核心机制：非标履约控制点与物理世界数据护城河
+### 一、机制：非标履约控制点与物理世界数据护城河
 
 DoorDash 从 Stanford 校园静态网页演进为占据美国外卖市场 60% 以上份额（mid-60%）的本地履约平台，证明在存在物理交付摩擦的行业中，纯软件撮合与前端对话界面不构成长期护城河；==真正锁定利润归属的控制点，是由「非标运力组织 + 峰值异常熔断 + 实时物理状态遥测」共同组成的地面运营体系，直接印证本工作台 T2 核心命题==。
 
@@ -55,7 +55,7 @@ DoorDash 从 Stanford 校园静态网页演进为占据美国外卖市场 60% �
 - 对比纯线上 B2A 协议（如个人 AI 代理通过开放网页比价下单）：商品标准化的纯电商环节更容易被大模型直接压扁毛利，因为库存与履约已由标准化快递网络解决；但在即时本地零售、餐饮非标制备、线下即时履约等存在高度并发拥塞与物理不确定性的场景，拥有自有运力网与商户端实况遥测的一方（如 DoorDash、Uber Eats）反而从 AI 代理手中反向收取接口税，就像 DoorDash 花 12 年将 98 万家无数字化配送能力的小商户接入标准网络。
 - 对比 AI 软件的冷启动陷阱：paloaltodelivery.com 证明「极简可用原型」可以低成本验证真实需求，但能否穿越 Stanford 爆单与 Series C 寒冬，取决于团队是否愿意在低关注度期去啃高摩擦的线下供给与容错工程。
 
-### 核心观点
+### 观点
 - 观点：DoorDash 案例揭示在存在物理摩擦或复杂长尾履约的商业赛道中，早期与终局控制点均非前端界面或通用推理能力，而是「非标运力组织 + 峰值熔断容错 + 实时物理状态数据」；当前切入本地实体服务的 AI Agent 创业者若不掌控末端履约确认权与商户实时状态接口，面对真实并发或平台接口封锁时将迅速失去议价权。
 
 ---

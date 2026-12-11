@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：NVIDIA VP of Robotics and Edge AI（商业产品与端侧生态 P&L 第一负责人），统筹 Jetson（Orin/Thor）、Isaac 商业软件平台与 Metropolis。 NVIDIA VP of Robotics and Edge AI（@deeputalla），统筹 Jetson/Isaac 平台、物理 AI 商业生态与边缘端出货。
+- 定位与说明：NVIDIA VP of Robotics and Edge AI（商业产品与端侧生态 P&L 第一负责人），统筹 Jetson（Orin/Thor）、Isaac 商业软件平台与 Metropolis。 NVIDIA VP of Robotics and Edge AI（@deeputalla），统筹 Jetson/Isaac 平台、物理 AI 商业生态与边缘端出货。
 - 关联账号与官方入口：
   - UT Austin ECE Alumni（Deepu Talla）：[账号主页](https://ece.utexas.edu/people/alumni/deepu-talla) · 登记对象 `digest-publisher-b714f043919c856cd26e88c3` — NVIDIA VP of Robotics and Edge AI（商业产品与端侧生态 P&L 第一负责人），统筹 Jetson（Orin/Thor）、Isaac 商业软件平台与 Metropolis。
   - X (Twitter)（Deepu Talla）：[账号主页](https://x.com/deeputalla) · 登记对象 `digest-publisher-7aa1e856b7cbdffff912f205` — NVIDIA VP of Robotics and Edge AI（@deeputalla），统筹 Jetson/Isaac 平台、物理 AI 商业生态与边缘端出货。
@@ -34,7 +34,7 @@
   > The Information · AI Deep Dive — Interview with Deepu Talla (VP of Robotics & Edge AI, NVIDIA) Primary Source Video URL: https://www.youtube.com/watch?v=rarKwkLN-Bg Channel: The Information (TITV / AI Deep Dive) — — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达机器人负责人：Agent将加速机器人开发与部署 / 世界模型与动作模型…》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月 \$100M Series C。
+- 定位与说明：由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月 \$100M Series C。
 - 关联账号与官方入口：
   - Official Website（Fifth Down Capital）：[机构／作者主页](https://fifthdown.com/) · 登记对象 `digest-publisher-0fd8ba6da2d8146ad96c9c31` — 由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月 \$100M Series C。
 
@@ -30,7 +30,7 @@
   > - Databento announced a \$100 million Series C financing round on November 12, 2026, reaching unicorn status at a \$1.1 billion post-money valuation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

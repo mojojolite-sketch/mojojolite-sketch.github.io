@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Sleep 2015 睡眠时长与鼻病毒易感性试验主体单位
+- 定位与说明：Sleep 2015 睡眠时长与鼻病毒易感性试验主体单位
 - 关联账号与官方入口：
   - pitt.edu（University of Pittsburgh）：[机构／作者主页](https://www.pitt.edu/) · 登记对象 `digest-publisher-41d63b0b4ec05c31c022df8e` — Sleep 2015 睡眠时长与鼻病毒易感性试验主体单位
 
@@ -25,7 +25,7 @@
   > Title: Behaviorally Assessed Sleep and Susceptibility to the Common Cold. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》
 

@@ -26,9 +26,9 @@ origin_domain: "x"
 
 [本地原件归档](../../../raw/0ce81baa1b476e25890eecd1b920d5d71dc6c2dfb8229ed01e74120916b70540) · 固定材料版本 `digest-material-0ce81baa1b476e25890eecd1b920d5d71dc6c2dfb8229ed01e74120916b70540@1` · [一手原站](https://seekingalpha.com/news/4534731-nvidia-attempts-to-rebound-after-huangs-resignation-gf-joins-the-downgrade-parade)
 
-## 核心观点
+## 观点
 - ==观点==：==黄仁勋 2026 年 11 月辞任 CEO 引发治理折价，GF Securities 将 NVDA 目标价下调 20%，11 天后复职逆转该冲击==。
-- ==核心定义==：==关键人风险（key-man risk）指核心创始人离任引发的执行与估值折价==。
+- ==定义==：==关键人风险（key-man risk）指核心创始人离任引发的执行与估值折价==。
 - 背景与归属：Seeking Alpha 报道与 GF Securities 研报（Jeff Pu），场景与利益：卖方下调反映短期治理冲击，与前期产业链乐观预测并存。
 
 ## 治理冲击与评级下调事件链

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口
+- 定位与说明：The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口
 - 关联账号与官方入口：
   - 学会期刊官网（Endocrine Society）：[机构／作者主页](https://academic.oup.com/jcem) · 登记对象 `digest-publisher-300986f8af6dfeb2c9729348` — The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口
 
@@ -25,7 +25,7 @@
   > Title: A single night of partial sleep deprivation induces insulin resistance in multiple metabolic pathways in healthy subjects. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

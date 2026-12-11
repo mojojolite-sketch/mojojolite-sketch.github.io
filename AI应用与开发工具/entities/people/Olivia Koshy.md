@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• Hex产品主管，主导Hex AI与核心分析产品。 • 毕业于UC Berkeley，曾创办ML@Berkeley。 • 主笔Hex 4.0发布稿，负责MCP与执行引擎。
+- 定位与说明：• Hex产品主管，主导Hex AI与核心分析产品。 • 毕业于UC Berkeley，曾创办ML@Berkeley。 • 主笔Hex 4.0发布稿，负责MCP与执行引擎。
 - 关联账号与官方入口：
   - 个人主页（Olivia Koshy）：[机构／作者主页](https://oliviakoshy.com/) · 登记对象 `digest-publisher-9523086a67993d7f461327b4` — • Hex产品主管，主导Hex AI与核心分析产品。 • 毕业于UC Berkeley，曾创办ML@Berkeley。 • 主笔Hex 4.0发布稿，负责MCP与执行引擎。
 
@@ -37,7 +37,7 @@
   > Today, we’re introducing Hex 4.0 to solve exactly this. It’s the next major version of our platform, built to embrace AI agents and code, with the context and controls necessary to make it actually work for your company at scale. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

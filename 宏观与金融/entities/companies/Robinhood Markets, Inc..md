@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Robinhood 官方 IR 入口
+- 定位与说明：Robinhood 官方 IR 入口
 - 关联账号与官方入口：
   - Official Site（Robinhood Markets, Inc.）：[机构／作者主页](https://investors.robinhood.com/) · 登记对象 `digest-publisher-e802ec6aee40fd9d0caa7db2` — Robinhood 官方 IR 入口
 
@@ -54,7 +54,7 @@
   > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm = VLAD TENEV = g technological opportunities and risks, including AI QUALIFICATIONS AND ADDITIONAL EXPERIENCES Mr. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

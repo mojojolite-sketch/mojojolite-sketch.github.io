@@ -28,14 +28,14 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 - 口径与利益：本拆解直接核验 [Akamai Q3 2026 官方业绩新闻稿（SEC 8-K Exhibit 99.1 全本 42,116 字符）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000097/exhibit991-q32026.htm)（对应官网新闻稿 [akamai.com](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results)）、[SEC Form 10-Q 法定季报（2026-11-06）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm)、[Akamai Inference 与 Agent Sandbox 公告（2026-10-27）](https://www.akamai.com/newsroom/press-release/akamai-launches-ai-inference-service-and-agent-execution-environment) 与 [11 月 9 日信贷修订/可转债 8-K](https://www.sec.gov/Archives/edgar/data/1086222/000119312526452631/d137487d8k.htm)，并结合主体档案 [Akamai](../entities/companies/Akamai.md)、[Anthropic](../entities/companies/Anthropic.md)、[Cloudflare](../entities/companies/Cloudflare.md) 及姊妹拆解 [Akamai Q3 2026 资本开支与融资拆解](../../分布式计算/blogs/Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)。管理层在 11-05 财报后紧接着于 11-09 修订信贷契约并定价可转债（初始 \$2.2B、绿鞋全行权增至 \$2.5B），因此破例前置披露 2027 年 CIS（\$1.1B–\$1.3B）与 2028 年全司营收（>\$7.0B）远期目标，具有明显的债券融资估值锚定激励。
 
-### 一、核心机制与基础设施切口：纯 CPU Agent 运行时与 Spin Wasm 沙盒隔离
+### 一、机制与基础设施切口：纯 CPU Agent 运行时与 Spin Wasm 沙盒隔离
 
 - 为什么大模型原厂向分布式云签署百亿级「纯 CPU」容量：根据 [SEC Form 10-Q](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm) 披露，Anthropic 于 2026 年 9 月在既有主服务协议下签署了两项额外项目计划（Project Plan 2 & 3），承诺在各自服务启动日起计 7 年内支付约 \$11.6B 专用纯 CPU 云计算容量费用（附带约 \$9.0B 潜在扩展选项，总潜力约 \$20B），配套向 Anthropic 发行最多 387,051 股 Series B 无投票权可转换优先股权证（按 1:20 折算等价约 774 万股普通股，行权价 \$111.33/股，约占普通股本 5%；截至 2026-09-30 归属 0 股、未发行任何股数）。该大单 100% 针对纯 CPU 负载，不用于主模型 GPU 训练。
 - 机制拆解（GPU 脉冲推理 vs CPU 长驻沙盒的占空比分裂）：在 Claude Code、Cowork 与多智能体编程工作流中，昂贵 GPU 集群仅在毫秒至亚秒级吐出工具调用指令，随后代码编译、依赖安装、单元测试、无头浏览器渲染与文件系统操作在数十秒至数分钟内 100% 占用 Server CPU、DRAM 与本地存储。将工具沙盒与代理运行时从 GPU 主集群剥离至分布式 CPU 集群，既能防止高带宽显存芯片空等 I/O，也能规避三大超大规模公有云的跨区出站流量溢价——这一逻辑与库内 [Meta 收购 Conductor 拆解](Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md) 揭示的并发隔离刚需完全同源。
 - 10-27 开发者产品矩阵（Beta）：在 Q3 业绩公告中 CEO Tom Leighton 重点强调了 2026-10-27 新推出的两项面向企业与开发者的产品——[Akamai Inference 与 Akamai Agent Sandbox](https://www.akamai.com/newsroom/press-release/akamai-launches-ai-inference-service-and-agent-execution-environment)。前者以 OpenAI 兼容 API 提供 Serverless 按 Token 计费与 Dedicated GPU 两种推理模式，承载 8B–2.8T 开放权重模型并微调专有数据；后者依托 Akamai Functions 与此前收购 Fermyon 获得的 Spin WebAssembly（Wasm）隔离技术，默认拒绝外部未授权出站网络访问（deny-by-default），将动态生成的 Agent 代码关进亚毫秒级轻量边界内。
 - ⚠️ 口径边界核查（本工作台核查）：必须严格区隔两条不同产品线——① Anthropic 7 年 \$11.6B 协议在 2026Q3 报表确认收入为 \$0（预计 2027 下半年起逐步爬坡 \$150M–\$300M，2028 年末年化运行率约 \$1.7B），其交付依赖多地第三方托管机房与 Jabil / Lenovo 定制服务器集采；② 10-27 发布的 Akamai Inference 与 Spin Wasm Agent Sandbox 尚属早期 Beta，不是当季 \$108.8M CIS 营收或 \$14B+ 多年期承诺的驱动来源。
 
-### 二、Q3 2026 核心财报指标复核、RPO 勾稽与 CapEx/信贷边界
+### 二、Q3 2026 财报指标复核、RPO 勾稽与 CapEx/信贷边界
 
 | 法定科目 / 核心指标（[Q3 Ex-99.1](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000097/exhibit991-q32026.htm) & [10-Q](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm)） | 2026Q3 实绩 | 同比 / 环比变动 | 原位口径与勾稽核查（✅ / ⚠️） |
 | :--- | ---: | :--- | :--- |
@@ -60,7 +60,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 - 本工作台推断：把 Akamai 放进整个「AI 应用与开发工具 × 分布式计算」坐标系可以看到，Arista 站在纯卖水的高毛利以太网交换侧，Cloudflare 靠原生 Workers + Firecracker Sandboxes 吃下中小及 AI 应用开发者的标准化多租户沙盒增量（+39% 增速且持续正 FCF），而 Akamai 则以传统安全现金流和可转债融资能力押注了「超大规模模型厂外包纯 CPU 沙盒与分布式执行层」——短期自由现金流承压最重，但若 2027 年按期兑现 \$1.1B–\$1.3B CIS 放量并把 Spin Wasm Agent Sandbox 推向中小开发者，则将成为全球少数同时具备安全微隔离与百亿级 Agent 运行时底座的平台。
 
-### 核心观点
+### 观点
 - ==观点==：Akamai Q3 2026 财报的核心意义在于用 Anthropic 7 年 \$11.6B 纯 CPU 合约与 \$19.9B RPO 证实「AI Agent 并发工作流已把隔离 CPU 沙盒推升为独立百亿美元级算力资产类别」；但相比轻资产的 Arista（49.1% Non-GAAP OPM）和开发者原生增长的 Cloudflare（+39% YoY 且正 FCF），Akamai 在 2026Q4–2027 年正走上一条靠 6.25x 杠杆豁免与 \$2.5B 可转债过桥的重资产定制交付窄路，平台估值能否从「重资产 IDC 代建」切向「Spin Wasm AI 开发工具云」，取决于 2027 下半年交付履约与 Beta 工具链的商业化外溢。
 
 ---

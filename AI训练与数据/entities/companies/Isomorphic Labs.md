@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：受访者 Max Jaderberg 担任总裁的药物设计引擎主体
+- 定位与说明：受访者 Max Jaderberg 担任总裁的药物设计引擎主体
 - 关联账号与官方入口：
   - website（Isomorphic Labs）：[机构／作者主页](https://www.isomorphiclabs.com/) · 登记对象 `digest-publisher-315c1a6070c33d8770e9fedd` — 受访者 Max Jaderberg 担任总裁的药物设计引擎主体
 
@@ -36,7 +36,7 @@
   > Primary Source Verification Snapshot (d0058) Title: Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg Source / Show: No Priors Podcast (hosted by Sarah Guo and Elad Gil) Guest: Max Jaderberg, — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,9 +26,9 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/88f5d08d5f9af0954aefd03eed328c275d3e32d33ab01b1b9c2588229ce50813) · 固定材料版本 `digest-material-88f5d08d5f9af0954aefd03eed328c275d3e32d33ab01b1b9c2588229ce50813@1` · [一手原站](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel)
 
-## 核心观点
+## 观点
 - ==观点==：AI算力瓶颈正从电力转向载板、存储与光器件，NVIDIA高毛利则取决于每代能否压缩单位Token成本。
-- ==核心定义==：CASPA 2026半导体展望圆桌从融资约束、晶圆供给与每美元算力回报重估2027—2029年算力格局。
+- ==定义==：CASPA 2026半导体展望圆桌从融资约束、晶圆供给与每美元算力回报重估2027—2029年算力格局。
 - 背景与归属：场景与利益归属Austin Lyons主持、SemiAnalysis Dylan Patel与Bernstein Stacy Rasgon圆桌；利益披露各方均为产业研究机构。
 
 ## 融资约束重塑与供应链瓶颈重排序

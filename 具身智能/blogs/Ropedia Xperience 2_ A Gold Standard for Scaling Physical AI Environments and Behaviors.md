@@ -32,13 +32,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 针对性追查与回应
 
-- ==Ropedia Xperience 2 是什么（核心定义）==：Ropedia Xperience 2（arXiv:2611.17060）是面向物理 AI 的「环境（Environments） × 行为（Behaviors）联合采集与统一米制坐标系复用」基础设施，利用手持 LiDAR 3D 扫描仪（HESAI KOSMO）与自研头戴全局快门四目相机（HOMIE Gen2）同步采获可配准的三维场景与人类第一视角行为流，并经 Real-to-Sim、Human-Robot Retargeting、Virtual Teleoperation 与 Long-Horizon Trajectory Generation 转化为可复位策略训练与评测沙盒，为 Xperience-10M（10,000 小时）等纯行为库补齐可交互三维环境底盘。
+- ==Ropedia Xperience 2 是什么（定义）==：Ropedia Xperience 2（arXiv:2611.17060）是面向物理 AI 的「环境（Environments） × 行为（Behaviors）联合采集与统一米制坐标系复用」基础设施，利用手持 LiDAR 3D 扫描仪（HESAI KOSMO）与自研头戴全局快门四目相机（HOMIE Gen2）同步采获可配准的三维场景与人类第一视角行为流，并经 Real-to-Sim、Human-Robot Retargeting、Virtual Teleoperation 与 Long-Horizon Trajectory Generation 转化为可复位策略训练与评测沙盒，为 Xperience-10M（10,000 小时）等纯行为库补齐可交互三维环境底盘。
 - 背景与归属：场景与利益披露（研究动机与立场口径）——arXiv:2611.17060《Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors》（2026-11-12 提交）由 Ropedia Research Team（Project Leads：Hao Li、Zhaoxi Chen、Fangzhou Hong；Advisor：Ziwei Liu）发布，同步于官网 ropedia.com/xperience/2-research/、GitHub 与 Hugging Face 开源基准，致谢披露 Ropedia HOMIE Gen2 与 HESAI KOSMO 硬件支持；团队核心诉求在于确立「Joint capture of environments and behaviors」标准并衔接自研 Xperience-10M、Holi-World（HoliWorld-VL-4B）与 SpatialBench 技术栈，存在将学术基准范式冠以「Gold Standard」的品牌叙事激励。
-- Empirical 核心结果与实证边界：直答与 Maxinsights 工程文献（[Maxinsights 主体档案](../entities/companies/Maxinsights.md)、[《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、[《MaxSLAM》](MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)）的路线对比与取舍——Maxinsights 走的是「单趟穿戴硬件同步 + 触觉力传感 + 工业良率工厂」的高吞吐开环经验燃料路线（200 万+ 小时实采、45 万小时/月工业产线、4.24 mm 轨迹精度、99.90% 帧完整率、\$250M 预计 ARR），在百万小时规模经济学与动态接触交互密度上显著领先；Ropedia Xperience 2 走的是「先扫静态米制环境、再穿戴录制并配准复用为 Real-to-Sim 沙盒」的高复用闭环资产与评测基准路线，切中 Maxinsights 尚未补齐的可复位物理仿真与闭环评测短板。实证体量与边界上，本论文释放 1,589 个 LiDAR 米制三维场景扫描与 596 个站点（含 443 户家庭）的 4,230 条 / 131 小时 HOMIE Gen2 录制，因当前行为库仅 131 小时且实机策略训练增益尚未完成闭环消融，定位属于学术与基准级范式验证，短期内尚无法直接对等替代工业级数采交付产线。
+- Empirical 结果与实证边界：直答与 Maxinsights 工程文献（[Maxinsights 主体档案](../entities/companies/Maxinsights.md)、[《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、[《MaxSLAM》](MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)）的路线对比与取舍——Maxinsights 走的是「单趟穿戴硬件同步 + 触觉力传感 + 工业良率工厂」的高吞吐开环经验燃料路线（200 万+ 小时实采、45 万小时/月工业产线、4.24 mm 轨迹精度、99.90% 帧完整率、\$250M 预计 ARR），在百万小时规模经济学与动态接触交互密度上显著领先；Ropedia Xperience 2 走的是「先扫静态米制环境、再穿戴录制并配准复用为 Real-to-Sim 沙盒」的高复用闭环资产与评测基准路线，切中 Maxinsights 尚未补齐的可复位物理仿真与闭环评测短板。实证体量与边界上，本论文释放 1,589 个 LiDAR 米制三维场景扫描与 596 个站点（含 443 户家庭）的 4,230 条 / 131 小时 HOMIE Gen2 录制，因当前行为库仅 131 小时且实机策略训练增益尚未完成闭环消融，定位属于学术与基准级范式验证，短期内尚无法直接对等替代工业级数采交付产线。
 
 ---
 
-### 一、 论文技术底座 100% 展开：双设备采集、配准流水线、1,589 场景 QC 与三大基准
+### 一、论文技术底座 100% 展开：双设备采集、配准流水线、1,589 场景 QC 与三大基准
 
 #### 1. 问题起点：为什么大模型直出控制依然脆弱，且单靠行为视频不够
 - 前沿模型真机瓶颈：文中援引 RoboDojo（42 任务基准）与实机跨本体评测指出，虽然 GPT-6 Astra 在 RoboDojo 取得 22.48% 平均成功率（超越对比的 40 个公开策略），并在 RxR 指令跟随达 92%、HM3D 目标搜索达 82%，但在 8 种机器人构型实测中，GPT-6 Astra 在 3 平台共 11 次插头插拔尝试中 0 次成功、23 次导航搜索仅成功 9 次（Claude Fable 5.1 同属观察直出控制脆性阵营）。因此物理 AI 必须同时扩展两类互补资源：监督执行方式的行为示范（Behaviors）与支持闭环推演纠错的交互环境（Environments）。
@@ -71,7 +71,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ---
 
-### 二、 第一性原理深度对账：Ropedia Xperience 2 vs Maxinsights 路线定义与工程取舍
+### 二、第一性原理对账：Ropedia Xperience 2 vs Maxinsights 路线定义与工程取舍
 
 基于本库已入库的 Maxinsights 核心文献（《Beyond 1M Hours》与《MaxSLAM》）及 Ropedia Xperience 2 原文实测口径，以下从四个工程维度展开结构化对比：
 
@@ -85,7 +85,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - ✅ 原位核查 4（本工作台测算 · 指尖世界系杠杆臂误差对账）：根据 MaxSLAM 博客与 Ropedia 论文对齐精度倒算——穿戴头显距操作指尖约 L = 0.50 m 杠杆臂下，MaxSLAM（平移 4.24 mm、姿态 0.57°）的纯轨迹指尖基准偏移约 √(4.24² + 4.97²) = 6.53 mm，支撑精密插拔与桌面装配监督；而 Ropedia 当前 Scan–HOMIE 配准 PASS 门槛允许的中位误差为 5 cm（50 mm）、P90 为 12 cm（120 mm），且单次全局 S 无法消除长片段内局部 SLAM 漂移，因此其在 Section 5.2.2 演示的 0.40–0.55 cm 指尖跟踪误差仅衡量「已选片段内重定向轨迹相对于原始估计人手轨迹的运动学跟随度」，并不代表世界场景坐标下人手相对于真实桌面物体具备 5 mm 绝对物理接触真值。
 - ⚠️ 原位核查 5（本工作台推断 · 两家路线的终局交汇点）：Maxinsights 在《Beyond 1M Hours》与 PitchBook 专访中显式提出向 Train → Evaluate → Deploy 延伸，其痛点恰在于只有离线人手视频和局部片段 SLAM 而缺乏可交互复位评测场；反过来，Ropedia Xperience 2 用 Real-to-Sim 与 217 物体转换完美定义了 Evaluate 评测与算力扩增沙盒的理想结构，却卡在「1,589 个静态清场扫描 × 131 小时录制」的重人力采集摩擦与 81.6% 厨房残缺率上。若要在百万小时维度建立真正兼具 Scale 与 Closed-loop Eval 的护城河，工程可行解大概率是 Maxinsights 式轻量化单趟高通量穿戴采集主线，叠加由前馈三维重建大模型（如 π³ / DA3-Giant 等持续演进模型）从高保真单趟多视角视频中按需自动升维为局部可交互数字孪生，而非要求一线采集员在每家商用后厨先清场慢走手持 LiDAR。
 
-### 核心观点
+### 观点
 - ==观点==：Ropedia Xperience 2 的核心贡献不在于 131 小时的行为采集量级，而在于把「静态米制 3D 场景扫描（Real-to-Sim 交互资产）」与「场景坐标系配准的人类第一视角动作流」打通为一个统一评测与算力放大底座，精准命中了当前机器人大模型长程脆性与纯开环人手视频无法闭环 Rollout 的真痛点；但就数据生产经济学而言，其双设备静态清场协议与 5 cm 级全局配准口径尚属高摩擦学术/基准范式，短期内无法替代 Maxinsights 凭借单趟硬同步 MaxSLAM（4.24 mm）、MaxLoop 自动化良率引擎（96%）与 MaxGlove 触觉手套建立的百万小时级商业交付护城河，两者在物理 AI 栈中分别占据「闭环环境/评测层」与「动态行为/接触燃料层」的互补生态位。
 
 ---

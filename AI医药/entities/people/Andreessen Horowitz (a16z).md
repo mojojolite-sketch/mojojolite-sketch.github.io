@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：a16z 投资官宣与深度研究内容分发主站
+- 定位与说明：a16z 投资官宣与深度研究内容分发主站
 - 关联账号与官方入口：
   - substack（Andreessen Horowitz (a16z)）：[机构／作者主页](https://a16z.news/) · 登记对象 `digest-publisher-21403f0fff3c0b17d81d5d15` — a16z 投资官宣与深度研究内容分发主站
 
@@ -34,7 +34,7 @@
   > My mom spent 25 years in R&D at AbbVie. I had a front-row seat to the joy of seeing a new medicine make it to patients, but also the heartbreak of a clinical trial failure. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/6b994c422a6b5ed6332abda16ec1d5b63ec609df2cc1b637063d998161f90937) · 固定材料版本 `digest-material-6b994c422a6b5ed6332abda16ec1d5b63ec609df2cc1b637063d998161f90937@1` · [一手原站](https://arxiv.org/abs/2602.16710)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==EgoScale 是什么（核心定义）==：由 NVIDIA GEAR 团队联合 University of California, Berkeley 与 University of Maryland 提出的跨具身灵巧操作（Dexterous Manipulation）迁移框架，将 20,854 小时第一视角人类操作视频（Diverse Egocentric Human Data）统一映射至相对腕部 SE(3) 运动与 22-DoF Sharpa 灵巧手关节动作空间，通过「大规模人类视频预训练 + 轻量人机对齐中训（Human-Robot Mid-Training Data）」把人类日常行为转化为可预测缩放的机器人运动先验，以此突破高自由度灵巧手遥操作样本匮乏的瓶颈。
+- ==EgoScale 是什么（定义）==：由 NVIDIA GEAR 团队联合 University of California, Berkeley 与 University of Maryland 提出的跨具身灵巧操作（Dexterous Manipulation）迁移框架，将 20,854 小时第一视角人类操作视频（Diverse Egocentric Human Data）统一映射至相对腕部 SE(3) 运动与 22-DoF Sharpa 灵巧手关节动作空间，通过「大规模人类视频预训练 + 轻量人机对齐中训（Human-Robot Mid-Training Data）」把人类日常行为转化为可预测缩放的机器人运动先验，以此突破高自由度灵巧手遥操作样本匮乏的瓶颈。
 - 背景与归属：已归档一手原文为研究论文 [EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data](https://arxiv.org/abs/2602.16710)（[NVIDIA 项目主页](https://research.nvidia.com/labs/gear/egoscale/)，2026 年 2 月 18 日提交 arXiv）；共同第一作者为 Ruijie Zheng、Dantong Niu（NVIDIA、UC Berkeley）与 Yuqi Xie（NVIDIA），项目负责人（Project Lead）为 Yuke Zhu、Danfei Xu 与 Linxi Fan（均隶属 NVIDIA），合作作者包含 Trevor Darrell、Letian Fu（UC Berkeley）、Jing Wang、Mengda Xu、Yunfan Jiang、Fernando Castañeda、Fengyuan Hu、You Liang Tan 及 Furong Huang（University of Maryland）。
-- 核心实证与边界：在 Galaxea R1Pro 双 7-DoF 机械臂配 22-DoF Sharpa Wave 灵巧手的五项高灵巧任务（Highly Dexterous Tasks）上，Human Pretrain + Midtrain 取得 0.83 平均任务完成分（Task Completion Score）与 56% 平均绝对成功率，较无预训练基线（0.24 / 2%）分别绝对提升 59 个百分点（论文正文中表述为超 55%）与 54 个百分点；在仅 1 条真机示教（辅以每物体 100 条对齐人类示教）的 1-shot 泛化（One-Shot Generalization）设定下，折衬衫（Fold Shirt）与拧瓶盖分别实现 88% 与 55% 成功率；跨构型迁移至配备 7-DoF 三指手的 Unitree G1 两项任务时，绝对成功率均比无人类预训练基线高出超 30%。实证边界包括：① Scaling 曲线仅观测至 20k 小时且依赖 256 块 GB200 GPUs 预训练与 50 小时对齐人机中训（单独人类预训练在五项任务上的平均成功率为 38%，低于叠加中训后的 56%）；② 1-shot 适应仍额外使用每物体 100 条对齐人类轨迹，尚非纯无额外示教的零样本迁移；③ R1Pro 真机评测固定了底盘与躯干并采用图像叠加（image-overlay）辅助初始摆位，每个方法训练 2 个随机种子、多数任务每检查点测 10 次（拧瓶盖按 4 种瓶型测试，第 3.1 节记为每瓶 4 次共 16 次、附录 B 记为 12 次），暂未验证移动全身长程及强接触工业装配场景；④ Danfei Xu 于 2026 年 2 月 26 日在 X 平台发布的长文受登录墙阻断未归档开放全文，工作区亦未收录独立专访逐字原件，本拆解严格依据已归档论文原文展开。
+- 实证与边界：在 Galaxea R1Pro 双 7-DoF 机械臂配 22-DoF Sharpa Wave 灵巧手的五项高灵巧任务（Highly Dexterous Tasks）上，Human Pretrain + Midtrain 取得 0.83 平均任务完成分（Task Completion Score）与 56% 平均绝对成功率，较无预训练基线（0.24 / 2%）分别绝对提升 59 个百分点（论文正文中表述为超 55%）与 54 个百分点；在仅 1 条真机示教（辅以每物体 100 条对齐人类示教）的 1-shot 泛化（One-Shot Generalization）设定下，折衬衫（Fold Shirt）与拧瓶盖分别实现 88% 与 55% 成功率；跨构型迁移至配备 7-DoF 三指手的 Unitree G1 两项任务时，绝对成功率均比无人类预训练基线高出超 30%。实证边界包括：① Scaling 曲线仅观测至 20k 小时且依赖 256 块 GB200 GPUs 预训练与 50 小时对齐人机中训（单独人类预训练在五项任务上的平均成功率为 38%，低于叠加中训后的 56%）；② 1-shot 适应仍额外使用每物体 100 条对齐人类轨迹，尚非纯无额外示教的零样本迁移；③ R1Pro 真机评测固定了底盘与躯干并采用图像叠加（image-overlay）辅助初始摆位，每个方法训练 2 个随机种子、多数任务每检查点测 10 次（拧瓶盖按 4 种瓶型测试，第 3.1 节记为每瓶 4 次共 16 次、附录 B 记为 12 次），暂未验证移动全身长程及强接触工业装配场景；④ Danfei Xu 于 2026 年 2 月 26 日在 X 平台发布的长文受登录墙阻断未归档开放全文，工作区亦未收录独立专访逐字原件，本拆解严格依据已归档论文原文展开。
 
 > 口径与利益披露：该研究署名与版权归属 NVIDIA，架构沿用团队自研的 GR00T N1 路线并在 NVIDIA GB200 集群完成大规模训练，发布方具有验证自家硬件算力需求与基础模型技术路线的第一方激励；文中全部量化结果均出自作者自建真机评测集，尚未经第三方独立实验室在低算力条件下的复现审计。
 
@@ -47,7 +47,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.13 · Figure 9: Visualization of the robot system setups on the Galaxea R1 Pro and Unitree…](assets/auto_pdf_6b994c42_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 两阶段数据解耦：20,854 小时在野覆盖与 54 小时物理对齐
 
@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | Task V: Syringe Liquid Transfer（注射器抽液注入丢弃） | 0.16（0%） | 0.23（0%） | 0.53（17%） | 0.70（42%） |
 | 五项任务平均值（Average） | 0.24（2%） | 0.53（28%） | 0.71（38%） | 0.83（56%） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，EgoScale 用实测曲线确立了「大规模第一视角人类视频 + 轻量对齐中训」在灵巧操作上的工程可行性——人类数据作为可扩展的运动先验（20,854 小时确立手物交互结构）与 54 小时对齐数据（完成传感与执行器锚定）形成强互补，使 7-DoF 三指手等异构平台也能共享同源表征；但当前 56% 的平均真机成功率、256 块 GB200 GPUs 的预训练门槛以及 1-shot 任务对百条对齐人类视频的依赖，说明该范式距离无需特定任务数据即可稳定交付高节拍工业产线仍有明显间隙，后续突破点在于降低对齐数据依赖并将触觉/力控信号纳入统一表征。
 

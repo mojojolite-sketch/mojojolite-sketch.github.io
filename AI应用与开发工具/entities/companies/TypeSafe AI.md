@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• System One 决策模型 Jev 开发商，本论文以其模型与公开 JevBench 分数作为对标基线。 TypeSafe Docs
+- 定位与说明：• System One 决策模型 Jev 开发商，本论文以其模型与公开 JevBench 分数作为对标基线。 TypeSafe Docs
 - 关联账号与官方入口：
   - web（TypeSafe AI）：[机构／作者主页](https://docs.typesafe.ai/) · 登记对象 `digest-publisher-4de57a145145727ab0e92f51` — TypeSafe Docs
   - 机构官网（TypeSafe AI）：[机构／作者主页](https://typesafe.ai/) · 登记对象 `digest-publisher-d12734b4fa0f4647517fbf35` — • System One 决策模型 Jev 开发商，本论文以其模型与公开 JevBench 分数作为对标基线。
@@ -53,7 +53,7 @@ TypeSafe AI 成立于旧金山，由前 OpenAI 研究员 Diogo Almeida（CEO）�
   > ## H1: LLM-as-Jev: LLMs Are Already Jev-Style Decision Models—When and How to Fine-Tune Them Abstract Jev-style decision models have gained surging traction by making decision-making dramatically faster and more efficient, returning categorical probability distributions over predefined options without generating free-form text. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

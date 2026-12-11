@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat Friedman 领衔），2026年8月推出 Muse Code 与 Muse Agent（超千万用户），11月收购 Conductor。
+- 定位与说明：Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat Friedman 领衔），2026年8月推出 Muse Code 与 Muse Agent（超千万用户），11月收购 Conductor。
 - 关联账号与官方入口：
   - Official Site（Meta）：[机构／作者主页](https://ai.meta.com/) · 登记对象 `digest-publisher-278254c1e0630e9d39c63c30` — Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat Friedman 领衔），2026年8月推出 Muse Code 与 Muse Agent（超千万用户），11月收购 Conductor。
 
@@ -48,7 +48,7 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》
 

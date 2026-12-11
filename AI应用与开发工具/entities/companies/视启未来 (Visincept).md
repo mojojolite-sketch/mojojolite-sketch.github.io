@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。
+- 定位与说明：IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。
 - 关联账号与官方入口：
   - Official Site（视启未来 (Visincept)）：[机构／作者主页](https://visincept.com/) · 登记对象 `digest-publisher-918b40b7ac4c98f2fddd1a65` — IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。
 
@@ -38,7 +38,7 @@
   > Based on first-person (Ego) video, EgoTwin accurately reconstructs 3D hand keypoints and hand mesh models, recovering the motion details and spatial relationships of real interactions. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》
 

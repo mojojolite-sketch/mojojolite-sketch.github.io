@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Google 官方开源组织账号 EGM 官网 Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发者文档 Google AI Studio 开发平台 Google Antigravity Agent 开发平台 覆盖 Gemini 机器人控制与 Real2Sim 官方工程披露 Google Colab 官方开源组织 (googlecolab) googleworkspace GitHub 组织（gws 社区非官方支持项目） Google 官方发布与产品进展信源
+- 定位与说明：Google 官方开源组织账号 EGM 官网 Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发者文档 Google AI Studio 开发平台 Google Antigravity Agent 开发平台 覆盖 Gemini 机器人控制与 Real2Sim 官方工程披露 Google Colab 官方开源组织 (googlecolab) googleworkspace GitHub 组织（gws 社区非官方支持项目） Google 官方发布与产品进展信源
 - 关联账号与官方入口：
   - GitHub（Google）：[账号主页](https://github.com/google) · 登记对象 `digest-publisher-4e5784bed573de92163fbf51` — Google 官方开源组织账号
   - GitHub（Google）：[账号主页](https://github.com/googlecolab) · 登记对象 `digest-publisher-c5ef125b7f4fc4cfb80a3d87` — Google Colab 官方开源组织 (googlecolab)
@@ -53,7 +53,7 @@
 
 - 哇，好好整理一下gemini ultra附送的权益才行
 
-> 导读核心结论：Google AI 订阅生态与 Antigravity 工具编排是什么（核心定义）：Google One 将消费级 Gemini 4 模型配额、Google Colab GPU/TPU 算力单元、Google Flow 音视频生成积分与 Google Developer Program（亦称 Google Developer Programme）月度 Cloud 赠金合并打包进统一订阅体系，并借助原生 Antigravity 代理平台及 Colab、Flow、Google W…
+> 导读要点：Google AI 订阅生态与 Antigravity 工具编排是什么（核心定义）：Google One 将消费级 Gemini 4 模型配额、Google Colab GPU/TPU 算力单元、Google Flow 音视频生成积分与 Google Developer Program（亦称 Google Developer Programme）月度 Cloud 赠金合并打包进统一订阅体系，并借助原生 Antigravity 代理平台及 Colab、Flow、Google W…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -134,7 +134,7 @@
   > EGM is an open-source plugin for AI assistants. You develop a plan with an assistant that knows the background. Reviewers that do not see the conversation then read the plan and report what is missing or unclear. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc4879486d91b806de87e56) · 固定材料版本 `digest-material-ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc4879486d91b806de87e56@1` · [一手原站](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Geek+ 24/7 Warehouse Autonomy Plan 是什么（核心定义）==：极智嘉（Geek+，HKEX: 2590.HK）于 2026-11-06 发布的下一代全天候自主智能仓战略路线图，通过将 End-to-End Robotics（含 AMR 车队与搭载 Geek+ Brain / Gravity 4D 具身世界模型的 Robot Arm Picking Station、Gino 1 人形机器人）与 Geek+ Warehouse Brain（由 Robot Management System 即 RMS、Warehouse Execution System 即 WES、Intelligent Operations Platform 即 IOP 组成的多智能体软件中枢）结合，解决仓储自动化在长尾 SKU 拣选与夜间异常恢复阶段仍依赖人工介入的断点问题。
 - 背景与归属：全部事实均来自 Geek+ 官方新闻室与博客共 6 篇一手发布，核心发言人为 Geek+ 创始人兼 CEO Yong Zheng（郑勇）、EMEA 战略增长副总裁 Marie Peterson、北欧销售总监 Simon Houghton（媒体联络 Bernice Zhang、Andrés Espuelas）；研究路线横跨 2025-12-09 机械臂拣选站发布、2026-03 德国 Stuttgart Trade Fair Centre LogiMAT 2026 展会、2026-05-19 RBR50 Innovation Award 获奖（与 ABB、Amazon、Boston Dynamics、Nvidia 同列该届榜单，并为其第 5 次入选）、2026-05-22 下一代 Intelligent Operations Platform（IOP）发布、2026-07-17 中国上海 World Artificial Intelligence Conference（WAIC 2026）Gravity 发布及 2026-11-06 24/7 Warehouse Autonomy Plan。
-- 核心实证与边界：在商业客户试点方面，[RBR50 Innovation Award 公告](https://www.geekplus.com/resources/news/geekwins-2026-rbr50-innovation-award-for-robot-arm-picking-station)披露 Schneider Electric 上海物流中心依托 All-in-One 统一软件架构部署 Robot Arm Picking Station 后，拣选效率达到人工基线（150–300 pieces/hour，波动）的 2x，准确率 ≥99.99%（测试阶段 100%），48 小时内上线，支持零样本（Zero-shot）跨 SKU 拣选且数据全量本地留存（On-premise）；在公开基准方面，[WAIC 2026 Gravity 发布稿](https://www.geekplus.com/resources/news/geek-debuts-gravity-and-its-one-core-dual-engine-strategy-at-waic-2026-accelerating-the-next-era-of-embodied-ai)披露在 LIBERO-Plus 零样本测试中引入 4D 表征将主版本成功率由 73.73% 提升至 78.62%（最优变体达 79.25%）。实证边界方面，官方未披露施耐德上海仓试点的 SKU 总数、异形或软包破损拦截率、连续无故障运行天数与夜间人工清障频率；LIBERO-Plus 评测脚本与权重未开源验证，Gravity 4D 模型参数量与具体端侧推理毫秒数亦未公布；商业口径上，2026-03 LogiMAT 披露覆盖 Europe、Americas 与 Asia Pacific 累计部署超 66,000 台机器人、服务 950+ 客户（含 80+ Forbes Global 500 企业，客户复购率超 80%），2026-05 IOP 与 2026-11 自主仓计划将客户口径更新为 1,000+ 全球行业领先企业（注：WAIC 2026 文末通用公司简介仍沿用 850+ 旧口径），2026-11 公告未更新累计机器人部署台数，且未披露 IOP 订阅定价、ARPU 与软件毛利率（缺少 2590.HK 定期财报数据交叉核验）。
+- 实证与边界：在商业客户试点方面，[RBR50 Innovation Award 公告](https://www.geekplus.com/resources/news/geekwins-2026-rbr50-innovation-award-for-robot-arm-picking-station)披露 Schneider Electric 上海物流中心依托 All-in-One 统一软件架构部署 Robot Arm Picking Station 后，拣选效率达到人工基线（150–300 pieces/hour，波动）的 2x，准确率 ≥99.99%（测试阶段 100%），48 小时内上线，支持零样本（Zero-shot）跨 SKU 拣选且数据全量本地留存（On-premise）；在公开基准方面，[WAIC 2026 Gravity 发布稿](https://www.geekplus.com/resources/news/geek-debuts-gravity-and-its-one-core-dual-engine-strategy-at-waic-2026-accelerating-the-next-era-of-embodied-ai)披露在 LIBERO-Plus 零样本测试中引入 4D 表征将主版本成功率由 73.73% 提升至 78.62%（最优变体达 79.25%）。实证边界方面，官方未披露施耐德上海仓试点的 SKU 总数、异形或软包破损拦截率、连续无故障运行天数与夜间人工清障频率；LIBERO-Plus 评测脚本与权重未开源验证，Gravity 4D 模型参数量与具体端侧推理毫秒数亦未公布；商业口径上，2026-03 LogiMAT 披露覆盖 Europe、Americas 与 Asia Pacific 累计部署超 66,000 台机器人、服务 950+ 客户（含 80+ Forbes Global 500 企业，客户复购率超 80%），2026-05 IOP 与 2026-11 自主仓计划将客户口径更新为 1,000+ 全球行业领先企业（注：WAIC 2026 文末通用公司简介仍沿用 850+ 旧口径），2026-11 公告未更新累计机器人部署台数，且未披露 IOP 订阅定价、ARPU 与软件毛利率（缺少 2590.HK 定期财报数据交叉核验）。
 
 > 口径与利益披露：本文全部技术参数、商业客户名单与基准测试数据均源自 Geek+（HKEX: 2590.HK）官方发布的新闻稿与产品博客，属于企业市场沟通与路线图宣发口径；其中 RBR50 奖项由 The Robot Report 颁发，但试点对比表与 LIBERO-Plus 自测数据均由 Geek+ 单方披露，存在选样偏倚与商业推广激励。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 整体战略：双引擎驱动与三阶段全天候自主路线
 
@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | Gravity / Gravity 4D | MoT 双脑架构（AR Transformer 认知 + Diffusion Transformer 动作）；4D-VAE 蒸馏 RGB / Pointmaps / Scene flow 至 WAM | LIBERO-Plus 零样本成功率 73.73% → 78.62%（最优 79.25%）；支持单仓 >5,000 台车队协同与 GINO ECO 生态 | 仅见官方自测公告，脚本与权重未开源；质量/摩擦/形变表征及 Gino 1 量产商业参数未披露 |
 | Geek+ Warehouse Brain（RMS / WES / IOP） | Orchestration（调度）+ Operational（AI Agent 运维）双智能；云原生多租户 IOP | 适配 <100 至 >1,000 台规模；支持公有云/私有云/本地部署；符合 MLPS 2.0、ISO 27001、SOC 2；1,000+ 企业采用 | 定位向 AI 订阅式运营服务延伸，但未披露订阅定价、续费率与软件收入/毛利占比 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Geek+ 将 2026 年的技术叙事从“单点 AMR 硬件交付”升级为“Gravity 4D 物理执行 + Warehouse Brain（RMS/WES/IOP）全局调度”的双智能耦合，其真实商业壁垒在于先发累积的 1,700+ 现场工作流、超 80% 客户复购率与本地化交付网络，使 24/7 自主仓能够沿现有棕色地带的局部工位改造（如 48 小时嵌入 Schneider Electric 现有产线）渐进渗透，而无需客户推翻重来；但全天候熄灯运营能否真正兑现为 SaaS 化的 IOP 经常性收入与跨行业泛化能力，仍取决于未来披露的三项硬指标：高混合 SKU 下的长期无人运行故障间隔（MTBF）与人工介入率、IOP 软件订阅在总营收中的独立占比与毛利率，以及 Gravity 4D 针对非标软包与复杂物理接触的开源/第三方实测复现。
 

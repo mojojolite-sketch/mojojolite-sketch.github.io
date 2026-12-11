@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：官网关于我们与团队页 开源代码仓库与评测脚本主入口 开源模型权重发布入口
+- 定位与说明：官网关于我们与团队页 开源代码仓库与评测脚本主入口 开源模型权重发布入口
 - 关联账号与官方入口：
   - GitHub（Light Origins (亮源新创)）：[账号主页](https://github.com/lightorigins) · 登记对象 `digest-publisher-edf828deb8547a589c8f5af4` — 开源代码仓库与评测脚本主入口
   - Hugging Face（Light Origins (亮源新创)）：[账号主页](https://huggingface.co/LightOriginsHQ) · 登记对象 `digest-publisher-7f6edc2a8e2a6c0f4305acc0` — 开源模型权重发布入口
@@ -44,7 +44,7 @@
   > Light Origins builds foundation models for Physical AI, extending foundation model intelligence from the digital world into the physical world. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

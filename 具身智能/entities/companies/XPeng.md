@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：XPeng PWM Team 研发主体
+- 定位与说明：XPeng PWM Team 研发主体
 - 关联账号与官方入口：
   - Official Site（XPeng）：[机构／作者主页](https://www.xpeng.com/) · 登记对象 `digest-publisher-8c47a3080650305ac9075b4c` — XPeng PWM Team 研发主体
 
@@ -50,7 +50,7 @@
   > Abstract: Vision-language-action (VLA) models pair a vision-language backbone with an action head, but in closed-loop control the backbone sits on the control-critical path: while it computes, the robot keeps moving, so each executed action is conditioned on an increasingly stale observation. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

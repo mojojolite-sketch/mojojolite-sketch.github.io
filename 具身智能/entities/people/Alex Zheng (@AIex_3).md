@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• TU Delft具身智能研究者，前DFKI研究员。 • ETH HACK2026亚军、Unicorn Mafia旧金山优胜者。 • 撰写Physical AI旧金山一线访谈与产业终局报告。
+- 定位与说明：• TU Delft具身智能研究者，前DFKI研究员。 • ETH HACK2026亚军、Unicorn Mafia旧金山优胜者。 • 撰写Physical AI旧金山一线访谈与产业终局报告。
 - 关联账号与官方入口：
   - GitHub（Alex Zheng (@AIex\_3)）：[账号主页](https://github.com/alexzh3) · 登记对象 `digest-publisher-4c0d9709d6f395322b5d7464`
   - X（Alex Zheng (@AIex\_3)）：[账号主页](https://x.com/AIex_3) · 登记对象 `digest-publisher-ad7ace52461e0c2ce3293281` — • TU Delft具身智能研究者，前DFKI研究员。 • ETH HACK2026亚军、Unicorn Mafia旧金山优胜者。 • 撰写Physical AI旧金山一线访谈与产业终局报告。
@@ -52,7 +52,7 @@
   > Open-source agentic AI framework for voice-controlled humanoid robots. Currently running voice-driven locomotion on the Unitree G1 via OpenClaw and GR00T Whole-Body Control. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Where Physical AI Is Heading》
 

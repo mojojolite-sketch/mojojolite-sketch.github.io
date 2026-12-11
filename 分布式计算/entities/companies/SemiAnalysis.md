@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：半导体与 AI 基础设施研究机构 SemiAnalysis 主站
+- 定位与说明：半导体与 AI 基础设施研究机构 SemiAnalysis 主站
 - 关联账号与官方入口：
   - website（SemiAnalysis）：[机构／作者主页](https://semianalysis.com/) · 登记对象 `digest-publisher-8432a51e141ff588d48349c7` — 半导体与 AI 基础设施研究机构 SemiAnalysis 主站
 
@@ -28,7 +28,7 @@
 
 - 收录这个
 
-> 导读核心结论：核心结论：SemiAnalysis（Myron Xie、Ivan Chiam，2026-11-13）在《Accelerator Model Update》中全面下修 2027–2030E 全球 AI 加速卡资本开支与新增功耗预测：名义加速卡资本开支在 2027E/2028E/2029E/2030E 分别下修 19% / 28% / 41% / 40%（2028E 由 \$1,054B 降至 \$758B，2030E 由 \$1,531B 降至 \$923B），新增算力功耗 2030E…
+> 导读要点：核心结论：SemiAnalysis（Myron Xie、Ivan Chiam，2026-11-13）在《Accelerator Model Update》中全面下修 2027–2030E 全球 AI 加速卡资本开支与新增功耗预测：名义加速卡资本开支在 2027E/2028E/2029E/2030E 分别下修 19% / 28% / 41% / 40%（2028E 由 \$1,054B 降至 \$758B，2030E 由 \$1,531B 降至 \$923B），新增算力功耗 2030E…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -64,7 +64,7 @@
   > Nvidia and the World Without Jensen 一手发布主体：SemiAnalysis 原始链接：https://semianalysis.com/p/nvidia-and-the-world-without-jensen 发布日期：2026-11-12 归属赛道：分布式计算 【信源巡检核心摘要】 SemiAnalysis（Dylan Patel团队）深度剖析Nvidia — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

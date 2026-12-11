@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI 后训练负责人 Dustin Tran 与 Andrew Dai 创立，2026 年 4 月获 \$55M 种子轮（投后估值 \$300M）。
+- 定位与说明：Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI 后训练负责人 Dustin Tran 与 Andrew Dai 创立，2026 年 4 月获 \$55M 种子轮（投后估值 \$300M）。
 - 关联账号与官方入口：
   - 机构官网（Elorian）：[机构／作者主页](https://elorian.ai/) · 登记对象 `digest-publisher-05d9ea1894cf6d8f33041858` — Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI 后训练负责人 Dustin Tran 与 Andrew Dai 创立，2026 年 4 月获 \$55M 种子轮（投后估值 \$300M）。
 
@@ -44,7 +44,7 @@
   > 【信源巡检核心摘要】 Scale AI Labs 联合 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense (HSS, https://arxiv.org/abs/2610.08966 ，开源评测集托管于 https://huggingface.co/ScaleAI )。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

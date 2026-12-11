@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXPERIENCE 云迁移与 CAD 知识产权存证合规。
+- 定位与说明：• CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXPERIENCE 云迁移与 CAD 知识产权存证合规。
 - 关联账号与官方入口：
   - Official Site（SolidBoris）：[机构／作者主页](https://solidboris.com/) · 登记对象 `digest-publisher-a3f2c7080cd2dc7fe587d488` — • CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXPERIENCE 云迁移与 CAD 知识产权存证合规。
 
@@ -30,7 +30,7 @@
   > Dassault Systèmes, the company behind SOLIDWORKS, told investors on 17 November 2026 that it will complement seat-based licences with usage-based models that charge for the work its AI Virtual Companions perform. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

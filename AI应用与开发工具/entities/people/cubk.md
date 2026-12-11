@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：独立开发者与逆向工程师，个人站点 cubk.cn，GitHub 353 followers
+- 定位与说明：独立开发者与逆向工程师，个人站点 cubk.cn，GitHub 353 followers
 - 关联账号与官方入口：
   - github（cubk）：[账号主页](https://github.com/cubk1) · 登记对象 `digest-publisher-32446f78a5f403eced0fadfc` — 独立开发者与逆向工程师，个人站点 cubk.cn，GitHub 353 followers
 
@@ -29,7 +29,7 @@ cubk（GitHub 账号 cubk1，353 followers，常驻北京）为独立开发者�
   > 在公园 2026 年，由于狗屁通 6，无损音频 5.5之类的高端溜溜梅释放，当个创世神社区里突然爆发了一场烈度堪比大炼钢的别样的 Native 重写大战，首先登场的就是 CoreSwap 使用 native 重写了区块生成就发视频炒作自己做了最伟大的优化 Mod、然后就是 Horizon 使用 Rust 重写了 26.3 更是将这个别样的大炼钢行动推到了一个崭新的高度，进行了编程史上比较少有的，丑角表演。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

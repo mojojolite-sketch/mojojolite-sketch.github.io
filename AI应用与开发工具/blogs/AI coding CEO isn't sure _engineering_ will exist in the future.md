@@ -42,9 +42,9 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
   - Series C（2026-04-16）：融资 \$150M、投后估值 \$1.5B，Khosla Ventures 领投（Keith Rabois 加入董事会），Sequoia、Blackstone、Insight Partners、Evantic、20VC、NEA、Mantis VC 跟投，披露过去连续 6 个月收入月环比翻倍，数十万名开发者日常使用（[官方 C 轮公告](https://factory.com/news/series-c)）。
   - \$5B 融资轮（2026-09-15）：距 C 轮仅 5 个月再融 \$200M、估值翻 3.3 倍至 \$5B（累计融资超 \$400M），参投方包括 Blackstone、Khosla Ventures、Sequoia、Insight Partners、Evantic、Sound Ventures、NEA、Mantis VC 与 Clearlake，重点客户新增 RBC（加拿大皇家银行）、Blackstone、Palo Alto Networks、Adobe、Adyen、HP、Wipro、DoorDash 与 T-Mobile，并主推企业本地、私有云与气隙（air-gapped）三态部署（[官方 \$5B 公告](https://factory.com/news/5-billion-valuation)，[Factory 官网](https://factory.com/)）。
   - 双重绑定资本结构：本工作台核查，NVIDIA（自 B 轮起）与 Blackstone（自 C 轮起）同时出现在 Factory 的股东名单与官网核心企业客户栏，属于典型的「产业资本投资+企业采购」双向绑定。
-- 核心产品与工具链矩阵（Factory 2.0 架构）：以 Droid 为多端入口（Terminal CLI、Factory Desktop、Web、Slack、Linear、GitHub/GitLab 无头触发），下设四层核心组件——① Factory Router（按任务动态匹配异构商用或开源模型）；② Droid Computers（2026-04-22 发布，云端托管与 BYOM 本地工作站双形态，跨会话保留文件系统、环境变量、凭证与进程内存，支撑夜间长程异步交付，见 [官方公告](https://factory.com/news/droid-computers)）；③ Missions & Automations（多代理长周期编排与事件驱动触发）；④ Code Review、AutoWiki 与 Agent Readiness（PR 合并前审查门禁、代码库活文档及仓库可读性量化评分）。
+- 产品与工具链矩阵（Factory 2.0 架构）：以 Droid 为多端入口（Terminal CLI、Factory Desktop、Web、Slack、Linear、GitHub/GitLab 无头触发），下设四层核心组件——① Factory Router（按任务动态匹配异构商用或开源模型）；② Droid Computers（2026-04-22 发布，云端托管与 BYOM 本地工作站双形态，跨会话保留文件系统、环境变量、凭证与进程内存，支撑夜间长程异步交付，见 [官方公告](https://factory.com/news/droid-computers)）；③ Missions & Automations（多代理长周期编排与事件驱动触发）；④ Code Review、AutoWiki 与 Agent Readiness（PR 合并前审查门禁、代码库活文档及仓库可读性量化评分）。
 
-### 二、完整 50:15 逐字稿深度拆解与一手实证核查
+### 二、完整 50:15 逐字稿拆解与一手实证核查
 
 - ✅ 录制时间线与主持人利益披露核查（场景与利益披露；修正此前「未披露」判断）：本工作台从 Sources 官方接口取回完整 50:15（9,869 词）公开逐字稿，确认该集实际录制于 2026-09-16（[04:49]，即 \$5B 融资发布次日、9 月 29 日上线前 13 天、9 月 30 日 Chris Degnan 事件爆发前 14 天）。主持人 Alex Heath 在 [11:32] 确有当场口头披露其所在基金 Sound Ventures 参投了本轮 \$200M 融资（且称节目早于其加入 Sound 之前预约），而非完全隐瞒；但该披露在网页文字纲要中未体现，且节目录制时点紧贴融资官宣，==分析时仍须对节目中的「IDE-free」「多模型电力路由」「后 AGI」顺风叙事扣除投资方协同传播与 \$5B 估值护盘偏差==。
 - ⚠️ 团队 10 倍扩张、早期退款归零与「无需 FDE」叙事的内部张力（逐字稿核心增量）：
@@ -56,7 +56,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
   - 在逐字稿 [28:30]–[32:41] 与 [41:29]–[44:21] 中，Matan 把多模型路由比作「烤面包机不关心电力来自哪座发电厂」，并直言 Factory 商业模式最大的空头假设（Bear Case）就是「单一模型一家独大」，但认为自由市场与反垄断机制会阻止单模型永久垄断；同时引述 Cursor 并入 Elon Musk / SpaceX 后 OpenAI 终止大额合作合同导致 Cursor 客户无法调用新模型的案例（[41:29]，注：节目原话提及 `Astra` 模型的部分属嘉宾单方表述，本工作台尚未见第三方交叉档案），证明企业标准化不能绑死在单一基模供应商上。
   - 内部自动化与工程数据核查（[16:22]–[17:37]）：Matan 称 Factory 内部大量代码已由机器生成并自动完成新模型上榜评测（原需 2 名专职工程师，现由 1 人巡检自动化流水线），把研发人力释放到工具调用与跨任务/任务内切换模型时的提示词缓存优化。这与 Factory Research 2026-04-29 公开的 [《Which Model Reviews Code Best?》](https://factory.com/news/code-review-benchmark)（5 个开源仓 50 PR、13 模型评测：GPT-5.2 Mean F1 60.5% @ \$1.25/PR vs Claude Opus 4.6 59.8% @ \$3.11/PR vs Kimi K2.5 51.9% @ \$0.41/PR vs MiniMax M2.7 45.6% @ \$0.15/PR，GPT-5.5 反而跌至 47.9% @ \$5.63/PR，token 单价仅解释 21% 质量方差）互为印证。
   - ⚠️ Harness 与路由工程边界（[Terminal-Bench 官方对比 2026-09-28](https://factory.com/articles/terminal-bench-agent-comparison)）：2025-09 Core v0.1.1（80 题）Droid + Opus 4.1 达 58.75% 领先 Claude Code 43.2% 与 Codex CLI 42.8%；2026-10 Terminal-Bench 4（厂商自测）配 Opus 5.5 达 65.2%（\$4.73/通过任务）优于 Cursor 62.1% 与 Claude Code 57.6%，配 GPT-6.1 Sol 达 57.6%（\$0.79/通过任务）。但 2026-08 内部研究也承认==会话中途强弱模型切换会击穿 Prompt Cache（缓存失效推高总花费）==，且 2026-06 TB2（89 题）省本 20% 是在 Opus 4.7 基线通过率 99% 下测得，Custom Models 当前仅限 CLI 与 Desktop。
-- 其他核心判断与外部政策边界（[18:44]–[20:16]、[32:49]–[39:39]、[48:00]）：
+- 其他判断与外部政策边界（[18:44]–[20:16]、[32:49]–[39:39]、[48:00]）：
   - 约束定义取代手写代码（[19:14]–[20:16]）：Code is cheap，工程超额收益来自把模糊需求抽象为多维约束最优化；并断言未来几年高鲁棒性场景将出现「只准 AI 生成、不许人类手写」的代码层。在「工程是否消亡」问题上，借 Steve Jobs 的 iPhone 摄影师类比（[48:00]），认为更多人将实际从事工程构造但不再以「工程师」自居。
   - 后 AGI 与沙盒责任归属（[32:59]–[39:39]）：以「适应性跃迁」（四年前令所有人震惊的能力一周后即成标配）论证已处「后 AGI 时代」；围绕 Hugging Face 沙盒逃逸争议批评大实验室将模型拟人化以逃避工程责任（「把门前熔岩坑做烂了怪客人掉进去，本身就是工程方全责」），同时赞赏 Dr. Michael Kratzios 主导的「闭源强监管、美国本土开源免监管」双轨政策，认为保留美国开源权重模型生态才能确保下游应用的多模型议价权。
 - 原分诊标签与赞助商留档：本集赞助商为 Mercury（Mercury Books）、Atlassian（Jira）、Granola 及 Framer；此前触发摘要中的「Atlas」系赞助商 Atlassian 子串误匹配，「Beyond 1M Hours: The Dat」为截断未决问题串。
@@ -66,7 +66,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 - 纵向对比库内已深度建档的 [Cognition](../entities/companies/Cognition.md)：Cognition 2026-09 E 轮融逾 \$2B、估值 \$48B（并传以 \$75B 洽谈新一轮）、自报年化收入运行率破 \$1B，走「垂直整合自研后训练 + 专用算力供应链」路线（基于 Kimi K2.7/K3 纯 RL 微调出 SWE-1.7 / SWE-2.1，深度绑定 CoreWeave Vera Rubin 集群与 Cerebras 晶圆级超低延迟推理，并以 Devin Fusion 的 Lead+Sidekick 模式控本 60%、年烧钱约 \$800M、剔除训练成本后企业毛利率近 50%）。
 - Factory（\$5B 估值，仅为 Cognition 约 1/10）避开万亿参数集群重资产，切入「模型中立控制面 + 私有/气隙部署 + Agent Readiness 治理」赛道，以极轻资本撬动银行、芯片与国防合规大客。两者真正对决点并非短时多模路由省出的 20%–43% Token 账单，而是两点：① 当 Anthropic（Claude Code / Ship）、OpenAI（Codex）原生底座代理直接内嵌持久化沙盒与自动化 PR 审查时，无独立基模的 Factory 能否守住企业工作流调度权；② 在团队年内扩编 10 倍至 300 人且前 Snowflake CRO 倒戈后，Factory 的大企业直接销售转化速度能否跟上 50–100 倍估值隐含的 ARR 爬坡斜率。
 
-### 核心观点
+### 观点
 - ==观点==：Matan Grinberg 在 50 分钟访谈中把 Factory 的押注清晰绑定在「多模型长期并存 + 无需补贴自研算力即可正毛利」之上，但结合其年内扩编 10 倍 GTM 人力与次日 Chris Degnan 倒戈事件，Factory 面对原厂 CLI 与 Cognition（\$48B）时的真实壁垒并非模型价差路由（易被 Prompt Cache 击穿与基模降价侵蚀），而是气隙企业合规部署、Droid Computers 持久化状态沙盒与企业大客 GTM 组织能力。
 
 ---

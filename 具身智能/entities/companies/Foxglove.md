@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：官方直播与技术演示频道 Foxglove 产品官网与文档体系母体入口
+- 定位与说明：官方直播与技术演示频道 Foxglove 产品官网与文档体系母体入口
 - 关联账号与官方入口：
   - Official Site（Foxglove）：[机构／作者主页](https://foxglove.dev/) · 登记对象 `digest-publisher-c8925a82ccf8b124f655db7e` — Foxglove 产品官网与文档体系母体入口
   - YouTube（Foxglove）：[账号主页](https://www.youtube.com/@foxglovedev) · 登记对象 `digest-publisher-b04e0dcc19c5e21b925203df` — 官方直播与技术演示频道
@@ -73,7 +73,7 @@
   > good afternoon everyone i'm Pulkit i'm the co-founder and CEO of Echar Robotics MIT professor and previously co-founder of Safelyu and today I'm going to talk to you about robotics and manipulation you know trillions of dollars — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

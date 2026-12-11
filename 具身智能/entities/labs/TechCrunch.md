@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：美国科技创投报道媒体
+- 定位与说明：美国科技创投报道媒体
 - 关联账号与官方入口：
   - Official Site（TechCrunch）：[机构／作者主页](https://techcrunch.com/) · 登记对象 `digest-publisher-b2f30b8ca0dd850e32cf1fa9` — 美国科技创投报道媒体
 
@@ -15,7 +15,7 @@
 
 - 这家也有趣
 
-> 导读核心结论：Zipline 无人配送系统是什么（核心定义）：Zipline 是一套面向长航程医疗补给与城市高频末端履约的全栈自主无人机物流系统，由固定翼长途平台（Platform 1）、高空悬停绳索投递平台（Platform 2 / Delivery Zip）、异步装货箱（Zipline Dropboxes）、机载感知套件（FlightIQ）及声学与空域调度软件（UTM）组成，旨在解决传统 3,000 磅地面机动车配送 5 磅以下小件时受路网拥堵、人工成本高与低空噪声投诉限制的履约效率缺…
+> 导读要点：Zipline 无人配送系统是什么（核心定义）：Zipline 是一套面向长航程医疗补给与城市高频末端履约的全栈自主无人机物流系统，由固定翼长途平台（Platform 1）、高空悬停绳索投递平台（Platform 2 / Delivery Zip）、异步装货箱（Zipline Dropboxes）、机载感知套件（FlightIQ）及声学与空域调度软件（UTM）组成，旨在解决传统 3,000 磅地面机动车配送 5 磅以下小件时受路网拥堵、人工成本高与低空噪声投诉限制的履约效率缺…
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -36,7 +36,7 @@
   > Zipline has raised \$1.5 billion and ramped up its partnership with Walmart, a pair of deals that have raised the autonomous drone delivery and logistics startup’s profile and valuation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

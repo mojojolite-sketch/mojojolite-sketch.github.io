@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/fd804bdd429c3add170c3cce93a167e2525a3cb9e44d5d9361e4888e620030dd) · 固定材料版本 `digest-material-fd804bdd429c3add170c3cce93a167e2525a3cb9e44d5d9361e4888e620030dd@1` · [一手原站](https://www.maxinsights.ai/maxslam.html)
 
-- ==MaxSLAM 是什么（核心定义）==：MaxSLAM 是 Maxinsights（海宇数维）面向第一视角（Egocentric）人类灵巧操作采集的自研空间轨迹引擎，通过自研双目硬同步穿戴硬件与学习特征视觉惯性里程计（VIO）协同输出连续六自由度相机位姿。该引擎将晃动相机系下的局部三维关节点统一对齐至世界参考系，支撑 [Beyond 1M Hours (MI-RSCH-001)](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 提出的五元物理状态 $S_t = (H_t, B_t, O_t, C_t, E_t)$ 中“第一顺位低成本攻克身体与三维环境几何 $(B_t, E_t)$”及四道串联质检门首关高良率（calibration × sync）要求。
+- ==MaxSLAM 是什么（定义）==：MaxSLAM 是 Maxinsights（海宇数维）面向第一视角（Egocentric）人类灵巧操作采集的自研空间轨迹引擎，通过自研双目硬同步穿戴硬件与学习特征视觉惯性里程计（VIO）协同输出连续六自由度相机位姿。该引擎将晃动相机系下的局部三维关节点统一对齐至世界参考系，支撑 [Beyond 1M Hours (MI-RSCH-001)](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 提出的五元物理状态 $S_t = (H_t, B_t, O_t, C_t, E_t)$ 中“第一顺位低成本攻克身体与三维环境几何 $(B_t, E_t)$”及四道串联质检门首关高良率（calibration × sync）要求。
 - 背景与归属：本文（2026-08-20，`https://www.maxinsights.ai/maxslam.html`）由具身训练数据供应商 Maxinsights（海宇数维）官方工程团队撰写并发布于官网 Research 专栏，旨在向 Dyna Robotics、Genesis AI 等具身基模买家证明“自研双目硬同步穿戴硬件 + 学习特征 VIO”相比手机/GoPro 众包及现成开源 SLAM 的差异化壁垒。场景与利益披露（商业激励标注）：本文属供应商商业技术白皮书，须严格区分两类证据——第 2–4 节位姿误差与完整率为基于光学动捕真值的实测工程数据（`verification=company_internal_benchmark`），而第 1 节展示的 VLA 训练动作损失下降曲线则被官方图注显式声明为概念示意趋势（Illustrative trends），属于示意展示（未作为实测消融实验报告）。
-- Empirical 核心结果与实证边界：在覆盖近距遮挡、反复弯腰转身与精细桌面装配的 20 段真实操作序列（四大任务类别各 5 段，累计有效光学动捕区间 58.37 分钟）内部基准评测中，MaxSLAM 在头戴终端左目相机原点处相对光学动作捕捉（Motion-Capture）参考真值取得池化 Positional ATE RMSE = 4.24 mm、Positional Error P95 = 8.63 mm、Orientation RMSE = 0.57°（全类别位置 ATE RMSE < 6 mm、姿态 < 1°）。横评三大主流开源 VIO 时，MaxSLAM 取得最高位姿输出帧完整率（Pose-output completeness）99.90%，在保持与 Basalt（99.80%）同级连续不丢帧的前提下将位置 ATE 从 80.12 mm 压降至 4.24 mm（削减 94.7%），并规避了 ORB-SLAM3（74.30% 完整率）与 OKVIS2（72.50% 完整率）逾四分之一丢帧导致的训练片段碎裂。实证边界在于：基准系企业内部评测（`verification=company_internal_benchmark`），仅度量头戴设备左目相机原点位姿，手部与物体的最终标注精度仍需叠加下游三维感知模块误差；同时第 1 节 VLA 损失收敛曲线仅作概念趋势演示。
+- Empirical 结果与实证边界：在覆盖近距遮挡、反复弯腰转身与精细桌面装配的 20 段真实操作序列（四大任务类别各 5 段，累计有效光学动捕区间 58.37 分钟）内部基准评测中，MaxSLAM 在头戴终端左目相机原点处相对光学动作捕捉（Motion-Capture）参考真值取得池化 Positional ATE RMSE = 4.24 mm、Positional Error P95 = 8.63 mm、Orientation RMSE = 0.57°（全类别位置 ATE RMSE < 6 mm、姿态 < 1°）。横评三大主流开源 VIO 时，MaxSLAM 取得最高位姿输出帧完整率（Pose-output completeness）99.90%，在保持与 Basalt（99.80%）同级连续不丢帧的前提下将位置 ATE 从 80.12 mm 压降至 4.24 mm（削减 94.7%），并规避了 ORB-SLAM3（74.30% 完整率）与 OKVIS2（72.50% 完整率）逾四分之一丢帧导致的训练片段碎裂。实证边界在于：基准系企业内部评测（`verification=company_internal_benchmark`），仅度量头戴设备左目相机原点位姿，手部与物体的最终标注精度仍需叠加下游三维感知模块误差；同时第 1 节 VLA 损失收敛曲线仅作概念趋势演示。
 
 ![MaxSLAM 软硬协同五级空间轨迹引擎、四大操作场景动捕对账与开源基线丢帧幸存者偏差拆解](assets/maxinsights_maxslam_architecture_benchmark.svg)
 
 ---
 
-### 一、 全文六节技术机制、评测表格与单序列样本 100% 展开
+### 一、全文六节技术机制、评测表格与单序列样本 100% 展开
 
 #### 第 1 节：为什么第一视角具身数据必须具备毫米级空间轨迹（Why Egocentric Data Needs Accurate Spatial Trajectories）
 - 世界系三维关节轨迹的合成链路：第一视角视频天然记录了人类如何观察环境、使用工具与执行长程操作，但单帧视觉模型（Single-frame 3D detection）给出的手部与手指三维关节位置仅停留在随头部剧烈晃动的瞬时相机坐标系（Camera Coordinate System）中。要为引入三维运动监督的视觉—语言—动作模型（Vision–Language–Action, VLA）与世界模型（World Models）提供连贯的物理动作标签，必须依赖 SLAM 恢复的逐帧六自由度相机位姿 $T_{w,c}(t) \in SE(3)$，将每帧局部三维关节点统一变换至固定世界参考系（Common Reference Frame）：
@@ -109,7 +109,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
   - 单段时长与回环密度差异：本次动捕基准 20 段共 58.37 分钟，折算单段平均有效时长仅 ~2.92 分钟，且操作员基本围绕固定工作台或纸箱区往返作业，背景高频重现有利于第 5 层全局地图回环消除漂移；而在酒店客房清洁、商超巡检补货等跨房间单向长距离移动（30–120 分钟不走回头路）场景下，全局回环约束减弱后绝对位置漂移必然随路程增长（但用于 1–2 秒局部窗口相对动作块监督的局部里程计精度仍可保持毫米级）。
   - 结构化红外动捕环境 vs 野外真实光照与温漂：架设光学动捕相机的测试间通常无阳光直射频闪、无大面积镜面不锈钢反射（商用后厨洗碗间常态），且 3 分钟短序列内铝镁支架尚未经历连续佩戴 2–4 小时发热导致的微米级双目基线热胀冷缩（双目基线若因发热或磕碰产生 0.05° 外参偏角，在 0.6 m 处即会引入深度系统偏差）。因此，野外规模化产线仍高度依赖 [MaxLoop](%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md) 在上传瞬间对标定健康度做在线拦截。
 
-### 核心观点
+### 观点
 - ==观点==：MaxSLAM 用实测数据证明了穿戴式第一视角具身数据采集的第一道硬壁垒不在后端大模型标注，而在前端亚毫秒硬同步双目+IMU终端与学习特征全局束平差的软硬协同；唯有同时做到 >99.5% 帧位姿完整率与 <5 mm / <0.6° 相机轨迹精度，才能将人手末端世界系监督误差收敛在 1 cm 以内并避免长程动作块断裂，这使纯靠廉价消费级手机/运动相机外加开源 ORB-SLAM3 / Basalt 后处理的轻资产众包路线在精细操作赛道彻底丧失工程竞争力。
 
 ---

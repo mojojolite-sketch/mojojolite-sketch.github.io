@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：佐治亚理工助理教授、NVIDIA研究员，主研模仿学习、世界模型与机器人人类数据规模化
+- 定位与说明：佐治亚理工助理教授、NVIDIA研究员，主研模仿学习、世界模型与机器人人类数据规模化
 - 关联账号与官方入口：
   - 个人学术主页（Danfei Xu）：[机构／作者主页](https://faculty.cc.gatech.edu/~danfei/) · 登记对象 `digest-publisher-aba2c75e62a36172439675b6` — 佐治亚理工助理教授、NVIDIA研究员，主研模仿学习、世界模型与机器人人类数据规模化
 
@@ -70,7 +70,7 @@
   > Human behavior is among the most scalable sources of data for learning physical intelligence, yet how to effectively leverage it for dexterous manipulation remains unclear. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

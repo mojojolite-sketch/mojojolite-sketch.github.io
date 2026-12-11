@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：依托 BEPCII 运行的北京谱仪 III 实验官网
+- 定位与说明：依托 BEPCII 运行的北京谱仪 III 实验官网
 - 关联账号与官方入口：
   - IHEP BESIII（BESIII Collaboration）：[机构／作者主页](http://bes3.ihep.ac.cn/) · 登记对象 `digest-publisher-3fba92af6d25733f13e200c2` — 依托 BEPCII 运行的北京谱仪 III 实验官网
 
@@ -36,7 +36,7 @@
   > Full author list given at the end of the Letter. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

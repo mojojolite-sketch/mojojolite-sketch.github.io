@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：UC Berkeley EECS 教授（BAIR 联合主任）、Covariant 联合创始人、Amazon FAR 核心领军研究者；深度强化学习与机器人控制奠基人之一，CoRL 联合发起人。
+- 定位与说明：UC Berkeley EECS 教授（BAIR 联合主任）、Covariant 联合创始人、Amazon FAR 核心领军研究者；深度强化学习与机器人控制奠基人之一，CoRL 联合发起人。
 - 关联账号与官方入口：
   - arXiv Author Index（Pieter Abbeel）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Abbeel%2C+Pieter) · 登记对象 `digest-publisher-98efb7a56c5dad073e9a7da9` — UC Berkeley EECS 教授（BAIR 联合主任）、Covariant 联合创始人、Amazon FAR 核心领军研究者；深度强化学习与机器人控制奠基人之一，CoRL 联合发起人。
 
@@ -36,7 +36,7 @@
   > 【信源巡检核心摘要】 CoRL 2026 Oral 报告（Amazon FAR 联合 UC Berkeley、Stanford、CMU、HKU，项目与代码公开于 https://github.com/BrentYi/fpo）。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

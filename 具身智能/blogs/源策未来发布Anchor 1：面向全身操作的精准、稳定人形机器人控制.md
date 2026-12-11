@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/cb3892fbac439534f34bdd119befb2c85b71ee7a1080076591373e7cf1ace27f) · 固定材料版本 `digest-material-cb3892fbac439534f34bdd119befb2c85b71ee7a1080076591373e7cf1ace27f@1` · [一手原站](https://www.archon.tech/research/anchor1)
 
-- ==Anchor 1 是什么（核心定义）==：源策未来（[Archon Robotics](../entities/companies/Archon%20Robotics.md)）研发的人形机器人全身控制底座模型，采用“T-pose 尺度校准 5 部位稀疏人体参考 + 离线精选机器人轨迹分布 + 解码器显式误差解耦”架构，绕过传统 GMR/UMR 在线关节空间重定向模块。该设计使编码器仅基于稀疏参考生成纯粹意图 token，将实时手腕与脚踝跟踪误差直接注入解码器，从而解决低矮取物、半跪及移动搬运时的姿态奇异与漂移失稳问题。
+- ==Anchor 1 是什么（定义）==：源策未来（[Archon Robotics](../entities/companies/Archon%20Robotics.md)）研发的人形机器人全身控制底座模型，采用“T-pose 尺度校准 5 部位稀疏人体参考 + 离线精选机器人轨迹分布 + 解码器显式误差解耦”架构，绕过传统 GMR/UMR 在线关节空间重定向模块。该设计使编码器仅基于稀疏参考生成纯粹意图 token，将实时手腕与脚踝跟踪误差直接注入解码器，从而解决低矮取物、半跪及移动搬运时的姿态奇异与漂移失稳问题。
 - 背景与归属：发布方为 [Archon Robotics](../entities/companies/Archon%20Robotics.md)（核心班底由李弘扬、陈立、李天羽、乔宇等领衔），一手信源为第一方[官网研究页](https://www.archon.tech/research/anchor1)及同期发表的 32 页技术论文 [arXiv:2611.00193](https://arxiv.org/abs/2611.00193)；团队尚未开源模型权重与部署代码，亦未披露公司融资估值。
-- Empirical 核心结果与实证边界：在 Unitree G1 实机上，Anchor 1 将前瞻需求压缩至 0.06 秒并免除在线重定向，72 段全身操作测试的手腕全局误差降至 75.69 mm（对比 MimicLite 105.74 mm 与 SONIC-G1 234.37 mm），踢纸箱遥操数采效率从 SONIC 的 9 条/小时（成功率 37.50%）提升至 43 条/小时（98.03%）。实证边界在于上层自主 VLA 执行取拖鞋任务成功率仅 0.45，所有硬件实验均局限于单一本体（Unitree G1）且缺乏接触力建模，尚未开源的权重亦限制第三方复现验证。
+- Empirical 结果与实证边界：在 Unitree G1 实机上，Anchor 1 将前瞻需求压缩至 0.06 秒并免除在线重定向，72 段全身操作测试的手腕全局误差降至 75.69 mm（对比 MimicLite 105.74 mm 与 SONIC-G1 234.37 mm），踢纸箱遥操数采效率从 SONIC 的 9 条/小时（成功率 37.50%）提升至 43 条/小时（98.03%）。实证边界在于上层自主 VLA 执行取拖鞋任务成功率仅 0.45，所有硬件实验均局限于单一本体（Unitree G1）且缺乏接触力建模，尚未开源的权重亦限制第三方复现验证。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1. Anchor 1– Precise, responsive, and stable whole-body manipulation. (A) Prec…](assets/auto_pdf_cb3892fb_fig1.webp)
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 ![原论文 p.15 · Figure 9. Autonomous execution of downstream whole-body manipulation tasks. The robo…](assets/auto_pdf_cb3892fb_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 1. 团队定位与 WBI 全身智能技术栈
    [Archon Robotics](../entities/companies/Archon%20Robotics.md)（源策未来）由李弘扬（Hongyang Li）、陈立（Li Chen，论文第一联络人）、李天羽（Tianyu Li）及乔宇（Yu Qiao）等领衔（[arXiv:2611.00193](https://arxiv.org/abs/2611.00193) 另列 VLA 集成团队成员含 [Modi Shi](../entities/people/Modi%20Shi.md)），核心班底具备端到端自动驾驶 UniAD 与华为 ADS 4.0 研发经历。其 Whole-Body Intelligence（WBI）主张用大规模人类全身动作预训练交互先验，再经真机后训练落地，而 Anchor 1 承担底层执行控制器职责——同时支撑前端四类人体设备（光学动捕 Chingmu/Nokov、Xsens 惯性动捕、PN-LINK 与 PICO VR，实测覆盖身高 165–188 cm、体重 50–80 kg 的四名操作员）高良率数采，以及上层 VLA 策略的动作 token 自主控制。
@@ -77,7 +77,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | SONIC v1.1（NVIDIA GEAR Lab） | 机器人空间全关节 R (0.90 s) 或 SMPL 人体输入 (0.18 s) | 无显式物体接触建模 | 700 h 动捕训成，已在 Unitree G1 实机部署并开源 | 通用敏捷运动生态成熟；但在精密操作容限下误差大、需长前瞻窗口 |
 | Weave（清华 IIIS / CUHK） | HOI 接触感知全身+双手 41 DoF 统一策略 | 显式追踪 29 DoF 全身 + 12 主动 DoF Inspire 灵巧手与接触 | 仅仿真（D_train 92.5% / D_test 65.0%），依赖真值里程计 | 补齐手—物接触动力学，但尚未完成纯机载传感的真机迁移 |
 
-### 核心观点
+### 观点
 
 - ==观点==：==Anchor 1 证明了把人形全身控制从「在线 IK 全关节重定向」切回「稀疏关键部位引导 + 误差反馈旁路直连解码器」能大幅抑制全身漂移与遥操废片率==，但它本质上仍是纯运动学位置跟踪器而非力控操作手，其长期价值取决于能否在 2026 年底按期开源权重并成为 VLA 生态的高精度通用下盘（System 0）。
 

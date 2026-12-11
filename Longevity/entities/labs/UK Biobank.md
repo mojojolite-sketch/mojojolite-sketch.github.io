@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：英国生物样本库
+- 定位与说明：英国生物样本库
 - 关联账号与官方入口：
   - Official Site（UK Biobank）：[机构／作者主页](https://www.ukbiobank.ac.uk/) · 登记对象 `digest-publisher-016da0de651df3308cfe3870` — 英国生物样本库
 
@@ -36,7 +36,7 @@
   > Corresponding authors. Tel: +354 570 1900, Email: annah@decode.is (A.H.); Tel: +354 570 1900, Email: kstefans@decode.is (K.S.) — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

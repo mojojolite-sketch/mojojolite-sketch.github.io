@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单
+- 定位与说明：insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单
 - 关联账号与官方入口：
   - Official Website（insitro）：[机构／作者主页](https://www.insitro.com/) · 登记对象 `digest-publisher-0a39279c1f1feeb10d5ef5aa` — 公司官方新闻发布主体
   - Official Website（insitro）：[机构／作者主页](https://www.insitro.com/publications-press/) · 登记对象 `digest-publisher-150f1913f9661d413ab54195` — 收录公司同行评审论文清单
@@ -41,7 +41,7 @@ insitro 是一家位于美国南旧金山的 AI 驱动新药研发公司，由 D
   > platform to identify causal disease biology in both indications and advance AstraZeneca-nominated targets from discovery through to development candidate. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

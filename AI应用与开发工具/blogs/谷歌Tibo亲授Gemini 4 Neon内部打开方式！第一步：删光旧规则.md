@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 [本地原件归档](../../../raw/77581dffb44383ae4a6547f20fe15a54a38226be5f38c0fedca800939afe0788) · 固定材料版本 `digest-material-77581dffb44383ae4a6547f20fe15a54a38226be5f38c0fedca800939afe0788@1` · [一手原站](https://www.philschmid.de/gemini-4-neon-context-engineering) · [触发线索（量子位）](https://mp.weixin.qq.com/s/dslia9P7HNj8rxgELvvPjw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Gemini 4 Neon 上下文工程实践是什么（核心定义）==：面向 1M Token 上下文窗口与四档思考等级的前沿智能体模型 [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)，将编码智能体的上下文管理从叠加静态禁令与冗余工具示例，重构为极简通用安全底线、单一 JSON Schema 与 CLI 接口约束、按需加载技能树、视觉参考验收及跨阶段文件交接的工程方法，以减少指令冲突带来的思考 Token 消耗并规避中间态压缩引发的提示词缓存失效与细节丢失。
+- ==Gemini 4 Neon 上下文工程实践是什么（定义）==：面向 1M Token 上下文窗口与四档思考等级的前沿智能体模型 [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)，将编码智能体的上下文管理从叠加静态禁令与冗余工具示例，重构为极简通用安全底线、单一 JSON Schema 与 CLI 接口约束、按需加载技能树、视觉参考验收及跨阶段文件交接的工程方法，以减少指令冲突带来的思考 Token 消耗并规避中间态压缩引发的提示词缓存失效与细节丢失。
 - 背景与归属：实践方法论由 Google Research Staff Engineer 兼 MTS [Philipp Schmid](https://www.philschmid.de/gemini-4-neon-context-engineering)（前 Hugging Face Technical Lead & Director of Developer Relations）于 2026 年 11 月 25 日在个人站点 philschmid.de 与 X 平台（[5 Habits i changed when working with Gemini 4 Neon](https://x.com/_philschmid/status/2125579472594223340)）同步发布；底座模型公告 [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) 由 Google DeepMind SVP 兼 Google Chief AI Architect Koray Kavukcuoglu 于 2026 年 11 月 18 日署名发布（2026 年 11 月 23 日更新）。
-- 核心实证与边界：Google 官方披露 Gemini 4 Neon 支持 1M Token 上下文，输入定价 \$3 / 百万 Token（缓存输入 \$0.15 / 百万 Token，降幅 95 %），输出定价 \$15 / 百万 Token；在 Vals Index 排名第 2（70.9 %）、Chartography 密集图表阅读达 73.5 %、Agents' Last Exam v1.1 达 75.8 %、Zapier AutomationBench 排名第 1（56.3 %）、Artificial Analysis Intelligence Index（xhigh 思考档）得分 61 排名第 3、Artificial Analysis Coding Agent Index 得分 58.6 排名第 1，SWE-sweep 在 mini-SWE 脚手架下为 12.8 % 而在 Google Antigravity 下升至 39.0 %。实证缺口方面，Philipp Schmid 文中关于删除冲突规则后思考 Token 下降、准确率提升以及 500k Token 自动压缩阈值的判断均属连续数周评测与日常开发后的经验总结，未附带消融评测数据集、Prompt 样本或 Token 账单对比明细；Google 官方公告与作者长文亦均未披露 Gemini API 服务端与 Google Antigravity 客户端各自 Context Compaction 的内部摘要策略或缓存命中率衰减曲线；此外 X 原生网页端依赖客户端动态渲染无法直接抓取完整 HTML，X 原文内容系经 fxtwitter 接口与 philschmid.de 全文交叉核验补全。
+- 实证与边界：Google 官方披露 Gemini 4 Neon 支持 1M Token 上下文，输入定价 \$3 / 百万 Token（缓存输入 \$0.15 / 百万 Token，降幅 95 %），输出定价 \$15 / 百万 Token；在 Vals Index 排名第 2（70.9 %）、Chartography 密集图表阅读达 73.5 %、Agents' Last Exam v1.1 达 75.8 %、Zapier AutomationBench 排名第 1（56.3 %）、Artificial Analysis Intelligence Index（xhigh 思考档）得分 61 排名第 3、Artificial Analysis Coding Agent Index 得分 58.6 排名第 1，SWE-sweep 在 mini-SWE 脚手架下为 12.8 % 而在 Google Antigravity 下升至 39.0 %。实证缺口方面，Philipp Schmid 文中关于删除冲突规则后思考 Token 下降、准确率提升以及 500k Token 自动压缩阈值的判断均属连续数周评测与日常开发后的经验总结，未附带消融评测数据集、Prompt 样本或 Token 账单对比明细；Google 官方公告与作者长文亦均未披露 Gemini API 服务端与 Google Antigravity 客户端各自 Context Compaction 的内部摘要策略或缓存命中率衰减曲线；此外 X 原生网页端依赖客户端动态渲染无法直接抓取完整 HTML，X 原文内容系经 fxtwitter 接口与 philschmid.de 全文交叉核验补全。
 
 > 口径与利益披露：实操方法论作者 Philipp Schmid 就职于 Google Research，底座模型定价、能力排名与脚手架对比数据均源自 Google DeepMind 官方公告及其引用的第三方基准与 Google Antigravity 内部测试，存在明确的品牌与平台绑定立场。
 
@@ -40,11 +40,11 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ![原站图表 · Context retention and phase handoffs](assets/auto_web_77581dff_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 删减冲突规则与代码风格禁令，收敛用户级 GEMINI.md 至单屏
 
-- ==核心机制==：持久化文件（系统指令、仓库规则、工具定义、技能与历史轮次）在每次请求中持续生效，早期为弱模型叠加的刚性禁令会随着时间推移互相矛盾，例如全局禁止写注释的规则会在用户要求为公共函数补写文档时立刻触发冲突。Gemini 4 Neon 遇到指令冲突时，会耗费额外的思考 Token（thinking tokens）去消解矛盾，且常优先执行旧规则并忽略当前请求。
+- ==机制==：持久化文件（系统指令、仓库规则、工具定义、技能与历史轮次）在每次请求中持续生效，早期为弱模型叠加的刚性禁令会随着时间推移互相矛盾，例如全局禁止写注释的规则会在用户要求为公共函数补写文档时立刻触发冲突。Gemini 4 Neon 遇到指令冲突时，会耗费额外的思考 Token（thinking tokens）去消解矛盾，且常优先执行旧规则并忽略当前请求。
 - ==工程改法==：Philipp Schmid 删除了全部刚性代码风格禁令与调试期冗长只读禁令清单，改为给出简短的判断提示（judgment cues），引导模型自行对齐周边代码库的风格、命名与注释密度，将编辑自然约束在任务范围内。改造后其用户级 GEMINI.md 缩减至一屏以内，仅保留跨会话通用安全底线与回复格式偏好，其余任务特定要求全部下沉至技能文件：
   - 在推送代码、部署、发起 PRs 或修改共享文档前，先本地起草并展示 diff 或待执行命令；
   - 所有主张、数字、引文与 URLs 必须对照一手来源或原始输出核验，禁止猜测；
@@ -95,7 +95,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 | 视觉任务输入与验收 | 大段 CSS 规则文字描述 | 参考截图或短录屏输入加 PNG 渲染自检 | 直接捕获文字截断、标签换行与对齐错位 |
 | 长会话内存管理 | 单线程持续堆积并较早触发上下文压缩 | 阶段交接文件新开会话或并行分叉，约 500k Token 再兜底 | 保护 95 % 折价的提示词缓存，避免反复重读文件 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，当底层模型进入 Gemini 4 Neon 这一代（具备跨长会话遵循严格 JSON Schema、低误触发按需加载技能且缓存输入折价 95 % 的成本结构）后，编码智能体的上下文工程重心已经转向精简接口真源与保护提示词缓存生命周期；继续沿用旧模型时代堆砌的防呆禁令、重复工具说明与 few-shot 示例，不仅会额外消耗思考 Token 并诱导规则冲突，也会直接挤压模型在边缘任务上的自主泛化空间。
 

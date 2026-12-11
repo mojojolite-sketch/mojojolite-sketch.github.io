@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：第一作者公开社交账号
+- 定位与说明：第一作者公开社交账号
 - 关联账号与官方入口：
   - X（Vivien Cheng (@viviencheng\_\_)）：[账号主页](https://x.com/viviencheng__) · 登记对象 `digest-publisher-80cabb328c99150504bdb724` — 第一作者公开社交账号
 
@@ -15,7 +15,7 @@
 
 - 这是啥
 
-> 导读核心结论：Plato's Key（核心定义）：斯坦福大学 Hazy Research 实验室提出的一项免训练跨模型表征对齐与事实记忆迁移实证研究（面向用户在推文中询问的「这是啥」：该方法通过闭式求解的正交普罗克鲁斯旋转矩阵（Orthogonal Procrustes）配合单一全局缩放系数，在无需梯度下降、无需微调权重的前提下，将供体（donor）大语言模型在中间层的实体隐藏状态（hidden state）直接映射到受体（recipient）模型的表征空间，使受体模型能够直接读取并执行供…
+> 导读要点：Plato's Key（核心定义）：斯坦福大学 Hazy Research 实验室提出的一项免训练跨模型表征对齐与事实记忆迁移实证研究（面向用户在推文中询问的「这是啥」：该方法通过闭式求解的正交普罗克鲁斯旋转矩阵（Orthogonal Procrustes）配合单一全局缩放系数，在无需梯度下降、无需微调权重的前提下，将供体（donor）大语言模型在中间层的实体隐藏状态（hidden state）直接映射到受体（recipient）模型的表征空间，使受体模型能够直接读取并执行供…
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -34,7 +34,7 @@
   > toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interchangeable. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/acaa19db555aea00f1e60ef0f4505f57ac25838a53b288b26439709d0dc5f8ce) · 固定材料版本 `digest-material-acaa19db555aea00f1e60ef0f4505f57ac25838a53b288b26439709d0dc5f8ce@1` · [一手原站](https://www.sunday.ai/blog/beta) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/5zmiQQj4_bydcpEX6GA5ig)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Sunday Robotics 2026 家庭 Beta（Memo + ACT-2）是什么（核心定义）==：家用机器人公司 Sunday Robotics 将轮式双臂三指手机器人 Memo 与第二代操作模型 ACT-2 首次送入 20 户非受控真实家庭执行自主叠衣与分类任务的全栈部署项目，验证「穿戴式手套零遥操作预训练 + 单一检查点零逐户微调 + 自建产线老化标定」在真实客厅环境的可行性。
 - 背景与归属：发布主体为加州家用机器人公司 Sunday Robotics（CEO Tony Z. Zhao、CTO Cheng Chi，2026 年 3 月完成 Coatue 领投 \$165M B 轮融资、估值 \$1.15B）。本文直接基于公司一手资料写作：[官方 Beta 报告 Bringing Intelligence Home](https://www.sunday.ai/blog/beta)（2026-12-03）、[ACT-2 Preview 技术报告](https://www.sunday.ai/blog/act-2-preview)（2026-07-17）、[B 轮公告](https://www.sunday.ai/blog/series-b)（2026-03-12）、[ACT-1 博文](https://www.sunday.ai/blog/no-robot-data)（2025-11-19）及创始团队 X 工程复盘（[Tony Zhao](https://x.com/tonyzzhao/status/2128958564257677754)、[Cheng Chi](https://x.com/chichengcc/status/2128564074443321830)）。
-- 核心实证与边界：实证指标上，Memo 在 20 户真实家庭数周内完成 121 次叠衣任务、处理 1,860 件衣物，99.8% 运行时间无需遥操作（Autonomy，其余 0.2% 远程接入均值不足 3 分钟），零逐户后训练、零硬件故障；开箱 20 分钟内即可按 App 设定的 20 余类衣物 4 堆偏好工作，语音指令占比从首周 77% 升至 91%，平均每周推送 2 次 OTA 更新。对照 2026 年 7 月 ACT-2 预览基准，未见环境 785 次尝试按件成功率 99.1% ± 0.3%（778 次成功）、5 星质量均分 4.72/5、中位耗时 2 分 13 秒。实证边界上，Beta 任务收敛至叠衣单一品类并取消用户教学（数据由内部 Memory Developers 采集），12 月未公开单件失败数、质量分与单件速度，样机仍临时外挂 LiDAR，且叠后挂衣或入柜尚未打通。
+- 实证与边界：实证指标上，Memo 在 20 户真实家庭数周内完成 121 次叠衣任务、处理 1,860 件衣物，99.8% 运行时间无需遥操作（Autonomy，其余 0.2% 远程接入均值不足 3 分钟），零逐户后训练、零硬件故障；开箱 20 分钟内即可按 App 设定的 20 余类衣物 4 堆偏好工作，语音指令占比从首周 77% 升至 91%，平均每周推送 2 次 OTA 更新。对照 2026 年 7 月 ACT-2 预览基准，未见环境 785 次尝试按件成功率 99.1% ± 0.3%（778 次成功）、5 星质量均分 4.72/5、中位耗时 2 分 13 秒。实证边界上，Beta 任务收敛至叠衣单一品类并取消用户教学（数据由内部 Memory Developers 采集），12 月未公开单件失败数、质量分与单件速度，样机仍临时外挂 LiDAR，且叠后挂衣或入柜尚未打通。
 
 > 口径与利益披露：上述一手报告与帖文均发布于 Sunday Robotics 开放下一批 Founding Beta Family 申请与多岗位（ML、HRI、Eval Ops、Robotics Systems、Mechanical）招聘窗口期；12 月 99.8% 按运行时间计，与 7 月 99.1% 按件计数分母不同。
 
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原站图表 · Skill Capture Glove (left) and Memo's hand (right)](assets/auto_web_acaa19db_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 从「数据瓶颈」到「智能充裕（Abundant Intelligence）」的三重制约
 
@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | Physical Intelligence（π0.7 + MEM / Pi API Beta） | 跨本体遥操作与人类视频混合预训练 + 在线 RL，短期视频配百 Token 文本记忆 | 连续操作推升至 10–15 分钟（厨房清理、装配），推出 Pi API Beta 云端微调 | 聚焦跨本体通用大脑层，不自建消费级整机产线；高频力控需边缘闭环 | 外部本体硬件一致性不受控；产线数据上云存在隐私博弈 |
 | Generalist AI（GEN-1.5 / GEN-1.6） | 百万小时 UMI 与多本体数据预训练（10 PB AV1），71 倍预训练效率 | 留出验证集动作误差 0.006747，长上下文记忆召回 20% 升至 99% | 专注超算预训练基建，强调 1 天重训周期与 3–12 秒单样本适应 | 未披露算法细节、绝对 GPU-hours 及未见真实家庭无监督连续运行测试 |
 
-### 核心观点
+### 观点
 
 - ==观点==：==Sunday Robotics 20 户家庭 Beta 的实质拐点，在于家庭机器人的主约束已从「获取操作数据」迁移至「真机评测置信度、全身控制一致性与硬件出厂可靠性」==；本工作台推断，Memo 以零逐户微调与 99.8% 无遥操作时间占比验证了 Solve 适配成本维度的可行性，但其商业闭环仍取决于 2027 年在撤除临时 LiDAR、扩展至收桌洗碗与衣物归位并维持 99% 以上自主率的同时，能否将产线老化与远程运维成本压入家庭付费意愿区间。
 

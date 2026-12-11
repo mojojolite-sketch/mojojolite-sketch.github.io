@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978) · 固定材料版本 `digest-material-629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978@1` · [一手原站](https://arxiv.org/abs/2612.01503v1)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==DC-Bench 与 DC-Ledger（核心定义）==：==DC-Bench==（Decision-Critical Memory Benchmark）是首个基于反事实轨迹对构建的多步智能体记忆诊断基准，用于严格分离并评测记忆系统在「信息可恢复性（L1）」与「动作决策使用（L2）」两个层面上的真实效能；配套提出的 ==DC-Ledger== 是一种训练无关的上下文内结构化记忆账本方法，通过推理「某个历史字段取不同值时是否正确下一步动作随之改变」来动态筛选需要保留的状态变量。
+- ==DC-Bench 与 DC-Ledger（定义）==：==DC-Bench==（Decision-Critical Memory Benchmark）是首个基于反事实轨迹对构建的多步智能体记忆诊断基准，用于严格分离并评测记忆系统在「信息可恢复性（L1）」与「动作决策使用（L2）」两个层面上的真实效能；配套提出的 ==DC-Ledger== 是一种训练无关的上下文内结构化记忆账本方法，通过推理「某个历史字段取不同值时是否正确下一步动作随之改变」来动态筛选需要保留的状态变量。
 - 背景与归属：论文于 2026 年 12 月 1 日发布于 arXiv（arXiv:2612.01503v1，DOI: 10.48550/arXiv.2612.01503），项目主页与代码仓库分别托管于 dc-bench-memory.github.io 及 GitHub/Hugging Face。第一作者为 Leon Oks（Cal Poly San Luis Obispo）与 Kelvin Li（UC Berkeley / BAIR，并列一作），合作者包括 Wei Lin（Johannes Kepler University Linz）、Dhruv Pendharkar（UC Berkeley）、Leonid Karlinsky（Xero，原 MIT-IBM Watson AI Lab），由 UC Berkeley BAIR 联合主任 Trevor Darrell 与 Roei Herzig 共同指导。==场景与利益披露==：本研究为学术界与工业界研究者联合发表的基础评测方法学预印本，作者团队同时提出基准 DC-Bench 与基线改进方案 DC-Ledger，评测协议（合成受控轨迹、离线固定读写策略及环境规则明示）由作者设计并开源，未涉及商业产品背书或外部赞助，但存在评测框架与自研方法同源设计的利益相关背景。
-- 核心实证与边界：在覆盖 Web、Desktop、Mobile 与 Tool Use 共 8 个子域、420 个任务、800 组反事实轨迹对的测试中，12 种既有记忆方法（涵盖基于规则的历史保留、上下文压缩记忆与外部检索记忆）的最高成对准确率（Paired Accuracy）在 L1 仅为 ==57.5%==（MemGPT），在 L2 仅为 ==27.9%==（Magentic-One）；==DC-Ledger== 在中位 5.7k 决策 Prompt Token 下分别取得 ==64.6%==（L1）与 ==37.5%==（L2），但仍低于完整历史（Full History，17.6k Token）的 ==76.0%== 与 ==41.7%==。==实证边界==：评测基于文本序列化观察（如 Accessibility Tree、UI Element List 与结构化工具返回）与离线固定历史，属于分阶段工作流，尚未等价于真实高噪声桌面或浏览器中的闭环在线探索；此外 L1 固定读取器（Qwen3.5-9B）与 L2 策略模型（Qwen3.8-27B）采用不同模型配置，L1 与 L2 的差距属于诊断性参考指标，需在同模型条件下进一步因果剥离。
+- 实证与边界：在覆盖 Web、Desktop、Mobile 与 Tool Use 共 8 个子域、420 个任务、800 组反事实轨迹对的测试中，12 种既有记忆方法（涵盖基于规则的历史保留、上下文压缩记忆与外部检索记忆）的最高成对准确率（Paired Accuracy）在 L1 仅为 ==57.5%==（MemGPT），在 L2 仅为 ==27.9%==（Magentic-One）；==DC-Ledger== 在中位 5.7k 决策 Prompt Token 下分别取得 ==64.6%==（L1）与 ==37.5%==（L2），但仍低于完整历史（Full History，17.6k Token）的 ==76.0%== 与 ==41.7%==。==实证边界==：评测基于文本序列化观察（如 Accessibility Tree、UI Element List 与结构化工具返回）与离线固定历史，属于分阶段工作流，尚未等价于真实高噪声桌面或浏览器中的闭环在线探索；此外 L1 固定读取器（Qwen3.5-9B）与 L2 策略模型（Qwen3.8-27B）采用不同模型配置，L1 与 L2 的差距属于诊断性参考指标，需在同模型条件下进一步因果剥离。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1: A DC-Bench pair with identical current observations but different correct n…](assets/auto_pdf_62921102_fig1.webp)
@@ -114,7 +114,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 - ==代码、数据与解析扩展（Code, Data, Media）==：接入 alphaXiv 全文结构化讨论、Links to Code Toggle 下的 CatalyzeX Code Finder、DagsHub、GotitPub（Gotit.pub）、Hugging Face（Huggingface）数据集检索及 ScienceCast 音频解读。
 - ==在线演示入口（Demos）==：支持通过 Replicate、Hugging Face Spaces（Spaces Toggle）与 TXYZ.AI 关联外部交互式演示。
 
-### 核心观点
+### 观点
 
 - ==观点==：==（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化。==
 

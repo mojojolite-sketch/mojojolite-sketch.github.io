@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：arXiv 作者索引
+- 定位与说明：arXiv 作者索引
 - 关联账号与官方入口：
   - arXiv（John Schulman）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Schulman%2C+John) · 登记对象 `digest-publisher-77f3aa79073f75a2a7aca14f` — arXiv 作者索引
 
@@ -28,7 +28,7 @@
 
 - MDP强化学习5步
 
-> 导读核心结论：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
+> 导读要点：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -49,7 +49,7 @@
   > Abstract:We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a "surrogate" objective function using stochastic gradient ascent. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

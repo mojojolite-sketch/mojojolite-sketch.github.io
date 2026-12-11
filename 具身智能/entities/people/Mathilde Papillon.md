@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：加州大学圣塔芭芭拉分校（UCSB）Geometric Intelligence Lab（导师Nina Miolane）与Goodfire AI研究者，专注拓扑深度学习与VLA神经几何表征（arXiv:2610.20840共同第一作者）。
+- 定位与说明：加州大学圣塔芭芭拉分校（UCSB）Geometric Intelligence Lab（导师Nina Miolane）与Goodfire AI研究者，专注拓扑深度学习与VLA神经几何表征（arXiv:2610.20840共同第一作者）。
 - 关联账号与官方入口：
   - arXiv作者检索（Mathilde Papillon）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Papillon%2C+Mathilde) · 登记对象 `digest-publisher-053c850f72137250a47b50e5` — 加州大学圣塔芭芭拉分校（UCSB）Geometric Intelligence Lab（导师Nina Miolane）与Goodfire AI研究者，专注拓扑深度学习与VLA神经几何表征（arXiv:2610.20840共同第一作者）。
 
@@ -39,7 +39,7 @@
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
 

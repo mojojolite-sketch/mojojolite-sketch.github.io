@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：对齐库内已登记主体 Tony Z. Zhao
+- 定位与说明：对齐库内已登记主体 Tony Z. Zhao
 - 关联账号与官方入口：
   - X（Tony Z. Zhao）：[账号主页](https://x.com/tonyzzhao) · 登记对象 `digest-publisher-52d52c9858b2989cd88c3c2b` — 对齐库内已登记主体 Tony Z. Zhao
 
@@ -51,7 +51,7 @@
   > \{"code":200,"message":"OK","tweet":\{"url":"https://x.com/tonyzzhao/status/2128958564257677754","id":"2128958564257677754","text":"We almost cancelled Beta back in September… \\n\\nHere is the full story.\\n\\nBeta was a difficult — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

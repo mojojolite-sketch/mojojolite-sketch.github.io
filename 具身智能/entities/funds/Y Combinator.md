@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750`
 
@@ -43,7 +43,7 @@
   > A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

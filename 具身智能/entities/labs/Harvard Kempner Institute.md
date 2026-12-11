@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Artificial Intelligence），聚焦生物神经科学与人工神经网络表征几何交叉研究。
+- 定位与说明：哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Artificial Intelligence），聚焦生物神经科学与人工神经网络表征几何交叉研究。
 - 关联账号与官方入口：
   - 研究机构官网（Harvard Kempner Institute）：[机构／作者主页](https://kempnerinstitute.harvard.edu/) · 登记对象 `digest-publisher-f57112806998042f398f4cb9` — 哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Artificial Intelligence），聚焦生物神经科学与人工神经网络表征几何交叉研究。
 
@@ -33,7 +33,7 @@
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
 

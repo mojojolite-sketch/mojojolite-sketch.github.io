@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：MiniMax 官方 GitHub 开源组织账号
+- 定位与说明：MiniMax 官方 GitHub 开源组织账号
 - 关联账号与官方入口：
   - github（MiniMax-AI）：[账号主页](https://github.com/MiniMax-AI) · 登记对象 `digest-publisher-818631375f9c4b35b5f2a32b` — MiniMax 官方 GitHub 开源组织账号
 
@@ -49,7 +49,7 @@ MiniMax-AI 为大模型公司 MiniMax 的官方 GitHub 开源技术组织（gith
   > Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

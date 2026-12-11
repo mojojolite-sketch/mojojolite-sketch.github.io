@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Embo CTO、VideoGPT 与百万上下文 LWM 作者 Wilson Yan 个人主页与论文汇总
+- 定位与说明：Embo CTO、VideoGPT 与百万上下文 LWM 作者 Wilson Yan 个人主页与论文汇总
 - 关联账号与官方入口：
   - Personal Website（Wilson Yan (wilsonyan.com)）：[机构／作者主页](https://wilsonyan.com/) · 登记对象 `digest-publisher-aa3d0c21a88b8e6f2d6c4f82` — Wilson Yan 个人主页与论文汇总
   - X（Wilson Yan）：[账号主页](https://x.com/wilson1yan) · 登记对象 `digest-publisher-1defe0812e1b802346878763` — Embo CTO、VideoGPT 与百万上下文 LWM 作者
@@ -49,7 +49,7 @@
   > We present VideoGPT: a conceptually simple architecture for scaling likelihood based generative modeling to natural videos. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

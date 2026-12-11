@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：herdrdev/herdr 官网 Herdr 开源组织
+- 定位与说明：herdrdev/herdr 官网 Herdr 开源组织
 - 关联账号与官方入口：
   - GitHub（Herdr (GitHub)）：[账号主页](https://github.com/herdrdev) · 登记对象 `digest-publisher-4c63bee53f14431af2f5c7e4` — Herdr 开源组织
   - Official Site（Herdr）：[机构／作者主页](https://herdr.dev/) · 登记对象 `digest-publisher-f5fffc082ae0b32cd256ce26` — herdrdev/herdr 官网
@@ -33,7 +33,7 @@
   > Herdr: no two look alike No two Herdrs look alike. Herdr is an app for running coding agents that you shape by asking. Every window here is Herdr. Someone imagined it, their agent built it, and they shared it. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
 

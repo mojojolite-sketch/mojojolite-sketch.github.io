@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 > 口径与主体纠正（利益与信源披露）：本导读穿透原触发链接（vertexaisearch 重定向）至真实一手预印本 arXiv:2604.07760（提交日期 2026-04-09），同时纠正上游巡检摘要中的署名错配——*Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels* 的实际作者为 Stephen Gaalema（IC 设计工程师，曾任职 Black Forest Engineering / Luminar Technologies）、Samuel Indyk 与 Clinton Staley（University of Austin / UATX 科学学院院长兼计算机科学教授），而非上游摘要所称「Bargatin 等，宾夕法尼亚大学等」；UPenn 的 Igor Bargatin 团队发表于 2025 年 12 月的另一篇轨道算力论文为系留绳架构 *Tether-Based Architecture for Solar-Powered Orbital AI Data Centers*（arXiv:2512.09044）。本论文属于高校与工程界联合发起的架构探索型预印本，依赖对芯片、光伏与均温板的定制化设计假设（assuming development of custom solutions for all components），天然倾向展示轻量化共集成构型的理论上限。
 
-### 一、核心架构与物理参数拆解（ISCR 共定位集成面板）
+### 一、架构与物理参数拆解（ISCR 共定位集成面板）
 
 ![原论文 p.3 · Figure 1: Efficiency vs. Temperature for three low mass solar cell technologies acros…](assets/auto_pdf_5fc4fdcc_fig1.png)
 
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ⚠️ 轨道算力热设计三大流派横向对比（本工作台核查）：结合库内既有太空散热拆解（[《太空中一颗芯片的热量，要走多远才能离开卫星？》](%E5%A4%AA%E7%A9%BA%E4%B8%AD%E4%B8%80%E9%A2%97%E8%8A%AF%E7%89%87%E7%9A%84%E7%83%AD%E9%87%8F%EF%BC%8C%E8%A6%81%E8%B5%B0%E5%A4%9A%E8%BF%9C%E6%89%8D%E8%83%BD%E7%A6%BB%E5%BC%80%E5%8D%AB%E6%98%9F%EF%BC%9F.md) 与 [《@Greg01000111 (Greg)：He has. Multiple times on X, podcasts and interviews…》](%40Greg01000111%20%28Greg%29%EF%BC%9AHe%20has.%20Multiple%20times%20on%20X%2C%20podcasts%20and%20interviews%E2%80%A6.md)），当前太空散热存在三条截然不同的工程路径：① Gaalema–Indyk–Staley 低温分布式共面派（arXiv:2604.07760）：牺牲面积（2,750 m²/MW，16 MW 展开 44,000 m²）换取 40°C 高能效结温与 106.7 kW/吨轻质结构，但百兆瓦级阵列对 20 m × 2,200 m 柔性展开刚度、微陨石击穿单块均温板及长距离片间光互连延迟极其敏感；② SpaceX StarMind 高温刀锋派（[《纳指大跌后，马斯克最新对话直面数据中心争议……》](%E7%BA%B3%E6%8C%87%E5%A4%A7%E8%B7%8C%E5%90%8E%EF%BC%8C%E9%A9%AC%E6%96%AF%E5%85%8B%E6%9C%80%E6%96%B0%E5%AF%B9%E8%AF%9D%E7%9B%B4%E9%9D%A2%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%BA%89%E8%AE%AE%EF%BC%8C%E5%85%B3%E4%BA%8E%E5%BB%BA%E8%AE%BE%E6%94%BE%E7%BC%93%E3%80%81%E7%94%B5%E5%8A%9B%E7%93%B6%E9%A2%88%E3%80%81%E8%B5%84%E6%9C%AC%E5%9B%9E%E6%8A%A5%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%9B%B4%E5%8A%A0%E9%87%8D%E8%A6%81%E7%9A%84%E5%A4%AA%E7%A9%BA%E8%AE%A1%E5%88%92%E2%80%A6%E2%80%A6.md)）：将太阳翼与辐射翼分离，把辐射面推高至 335–353 K（GPU ~370 K），借 $T^4$ 定律将辐射翼压缩至 ~914 m²/MW（AI1 v1.0 175 kW 配 160 m² 辐射板），却受困于 HBM4 85°C–95°C 漏电/刷新热墙；③ Turyshev JPL 闭合约束派（arXiv:2604.27197）：以传统航电与储能冗余核算给出 34–59 kg/kW（即仅 17–29 kW/吨），对轻量化共面构型提出正面经济性挑战。三方在商业层面的现实检验亦可见于 [《Sources (Alex Heath)：专访 AWS CEO Matt Garman》](Sources%20%28Alex%20Heath%29%EF%BC%9A%E4%B8%93%E8%AE%BF%20AWS%20CEO%20Matt%20Garman%E2%80%94%E2%80%94%E6%AF%8F%2014%20%E7%A7%92%E6%96%B0%E5%A2%9E%201%20%E9%A2%97%20GPU%20%E4%B8%8E%E5%A4%AA%E7%A9%BA%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8F%AF%E8%A1%8C%E6%80%A7%E8%BE%A8%E6%9E%90.md)。
 
-### 核心观点
+### 观点
 - ==观点==：Gaalema 等人提出的 ISCR 面板通过「均温板承力+算力分布式摊薄」在纸面上将整星算力比功率抬升至 >100 kW/吨（16 MW / 150 吨），揭示了==低温（40°C）大面积被动均温是一条可规避 HBM4 高温热墙的替代路线==；但受限于 40°C 辐射黑体通量上限（<500 W/m² 单面）、太阳翼余热耦合及 20 m × 2,200 m 柔性大型阵列的姿态动力学与制造定制成本，该方案在全栈工程闭合前尚不足以推翻航天器质量与发射经济的硬约束。
 
 ---

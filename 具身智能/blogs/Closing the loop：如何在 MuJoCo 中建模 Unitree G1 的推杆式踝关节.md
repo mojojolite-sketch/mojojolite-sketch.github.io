@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 [本地原件归档](../../../raw/1982393b7255196a1038db618be49f436fc6ad05a20e4c9b8a935c2f93460df2) · 固定材料版本 `digest-material-1982393b7255196a1038db618be49f436fc6ad05a20e4c9b8a935c2f93460df2@1` · [一手原站](https://kzakka.com/closing-the-loop/) · [触发线索（human five）](https://mp.weixin.qq.com/s/57cru8YYFZIK1dcK-a7PfQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：Closing the loop 提出一套针对双足人形机器人并联推杆式踝关节的 MuJoCo 闭环建模与稳定仿真方法，通过四条固定肌腱（Fixed Tendon）编码耦合机械限位、通过空间肌腱（Spatial Tendon）或刚体 Connect 等式约束恢复曲柄-推杆传动比与折算惯量，并结合闭式状态重置与 Discrete 积分器解决强化学习大步长仿真中的约束撕裂。
+- ==定义==：Closing the loop 提出一套针对双足人形机器人并联推杆式踝关节的 MuJoCo 闭环建模与稳定仿真方法，通过四条固定肌腱（Fixed Tendon）编码耦合机械限位、通过空间肌腱（Spatial Tendon）或刚体 Connect 等式约束恢复曲柄-推杆传动比与折算惯量，并结合闭式状态重置与 Discrete 积分器解决强化学习大步长仿真中的约束撕裂。
 - 背景与归属：作者为 UC Berkeley BAIR 博士研究员 Kevin Zakka（导师 Pieter Abbeel）与 Qiayuan Liao，于 2026-11-16 发布于个人研究主页 kzakka.com/closing-the-loop/，并按 Apache 2.0 协议开放五套 Unitree G1 踝关节 MuJoCo XML 模型套件（G1 网格源自 Unitree 官方开发资源）。
-- 核心实证与边界：真机手工遍历测量显示 G1 中立 Pitch 下可达 16–18° Roll、极端 Pitch 下 Roll 余量归零，传统串联矩形限位导致 LAFAN1 重定向中 1.5% 支撑脚越界超 1°；闭环仿真测算单电机 ±25 N·m 超限样本占比低于 0.1%，但独立电机 PD 控制（14.25 N·m/rad）使 256 组 6 秒舞蹈失败率由 16% 升至 20%，且 Discrete 积分器在含 4 ms 步长下均稳定闭合。实证边界在于上述超限统计与失败率对比均源自 MuJoCo 逆动力学接触力拟合（摩擦系数 0.6）与仿真评测，尚缺真机推杆应变或相电流同步测量对账。
+- 实证与边界：真机手工遍历测量显示 G1 中立 Pitch 下可达 16–18° Roll、极端 Pitch 下 Roll 余量归零，传统串联矩形限位导致 LAFAN1 重定向中 1.5% 支撑脚越界超 1°；闭环仿真测算单电机 ±25 N·m 超限样本占比低于 0.1%，但独立电机 PD 控制（14.25 N·m/rad）使 256 组 6 秒舞蹈失败率由 16% 升至 20%，且 Discrete 积分器在含 4 ms 步长下均稳定闭合。实证边界在于上述超限统计与失败率对比均源自 MuJoCo 逆动力学接触力拟合（摩擦系数 0.6）与仿真评测，尚缺真机推杆应变或相电流同步测量对账。
 
 > 口径与利益披露：本篇为一手研究博客与开源模型套件（CC BY 4.0 / Apache 2.0），作者同时为 mjlab 与 MuJoCo 开源生态核心维护者，讨论重心偏向如何用 MuJoCo 原生原语（Fixed Tendon、Spatial Tendon、Connect Equality、Discrete Integrator）在训练效率与物理保真间做工程折中，所有实测边界（LAFAN1 重定向统计、256 组 6 s 舞蹈评测）均已在文末细节折叠区披露方法假设。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 硬件限位测量与四组 Fixed Tendon 耦合边界
 
@@ -67,7 +67,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 | Spatial Tendon 闭环（tendon.xml） | +4 自由度 / +4 约束行 | 恢复连杆可达域、电机角度/速度状态及随姿态变化的扭矩、速度与折算惯量 | 真机部署前闭环策略验证；执行器留在 Pitch/Roll 时须用 Discrete 积分器 |
 | Rod-Body Connect 闭环（connect.xml） | +12 自由度 / +12 约束行 | 完整还原推杆质量（0.06 kg）、转动惯量、几何碰撞与杆端关节限位 | 推杆惯量或碰撞不可忽略的精细动力学分析；需开启 diagexact 防质量矩阵缩放失真 |
 
-### 核心观点
+### 观点
 
 - ==观点==：==针对 Unitree G1 等采用并联推杆传动的人形机器人，最经济的工程管线是「用带四面 Fixed Tendon 限位的串联模型做大规模 RL 预训练，再用 Spatial Tendon 闭环模型配合 Discrete 积分器与闭式重置做部署前物理验证」==；本工作台推断，在没有把 G^{-T} 增益映射或闭环限位对齐写进训练与部署接口前，直接把串联模型在极端踝姿或高刚度 PD 下练出的高动态策略下发真机，仍会在边缘姿态因有效 Pitch 刚度翻倍、Roll 刚度缩水而放大跌倒风险。
 

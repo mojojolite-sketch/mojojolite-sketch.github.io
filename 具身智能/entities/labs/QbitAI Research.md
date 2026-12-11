@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：AI 产业媒体与智库研究机构
+- 定位与说明：AI 产业媒体与智库研究机构
 - 关联账号与官方入口：
   - Official Site（QbitAI Research）：[机构／作者主页](https://www.qbitai.com/) · 登记对象 `digest-publisher-bf6d5652fef9bd67d097162b` — AI 产业媒体与智库研究机构
 
@@ -29,7 +29,7 @@ QbitAI Research（量子位 / 量子位智库）为中国本土专注于人工�
   > 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI 苹果空间智能首席科学家告别苹果，杀入空间与物理AI赛道创业。 “单纯的3D建模生成，可能逐渐被大语言模型吞掉。”作为视觉几何的世界级奠基者，看到今年9月发布的GPT-6-Astra所展现出的空间理解和三维重建能力，研究三维视觉近40年的 权龙 很难无动于衷。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

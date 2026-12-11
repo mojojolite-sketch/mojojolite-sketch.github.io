@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI
+- 定位与说明：药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI
 - 关联账号与官方入口：
   - Official Website（Orchestra Bio）：[机构／作者主页](https://orchestra.bio/) · 登记对象 `digest-publisher-da7dc39c4bd1f6458150e115` — 药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI
 
@@ -39,7 +39,7 @@
   > Four years ago, we started Orchestra Bio to help biotech and pharma teams advance their drug development programs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

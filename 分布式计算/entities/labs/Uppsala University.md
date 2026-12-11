@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：瑞典顶尖研究型大学（1477 年创立），其计算机体系结构团队于 2026 年 7 月提出利用 1,000 km 级联多芯光纤（MCF）+ CPO 无源分光向 10,000 颗 AI 加速器循环广播 Llama-3-70B 冻结权重的 Fiber Memory 架构。
+- 定位与说明：瑞典顶尖研究型大学（1477 年创立），其计算机体系结构团队于 2026 年 7 月提出利用 1,000 km 级联多芯光纤（MCF）+ CPO 无源分光向 10,000 颗 AI 加速器循环广播 Llama-3-70B 冻结权重的 Fiber Memory 架构。
 - 关联账号与官方入口：
   - 高校官方主页（Uppsala University）：[机构／作者主页](https://www.uu.se/en) · 登记对象 `digest-publisher-2a90e5feabf0709758947032` — 瑞典顶尖研究型大学（1477 年创立），其计算机体系结构团队于 2026 年 7 月提出利用 1,000 km 级联多芯光纤（MCF）+ CPO 无源分光向 10,000 颗 AI 加速器循环广播 Llama-3-70B 冻结权重的 Fiber Memory 架构。
 
@@ -30,7 +30,7 @@
   > Primary Source Dossier 2: Uppsala University — arXiv:2607.08407 (July 2026) - Title: Who Needs DRAM? We Have Fiber - arXiv Identifier: arXiv:2607.08407 (https://arxiv.org/abs/2607.08407) - Published Date: July 2026 - Authors: — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》
 

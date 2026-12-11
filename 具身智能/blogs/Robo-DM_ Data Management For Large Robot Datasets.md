@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 [本地原件归档](../../../raw/2aed2f448862ad32f2c2b75ba9949a36942c8df04cdbc883077dac72fa9a97d4) · 固定材料版本 `digest-material-2aed2f448862ad32f2c2b75ba9949a36942c8df04cdbc883077dac72fa9a97d4@1` · [一手原站](https://arxiv.org/abs/2505.15558v1)
 
-### 核心定义、背景归属与实证边界
-- ==Robo-DM（核心定义）==：由 UC Berkeley AUTOLab 与 Google DeepMind 联合提出的开源云端机器人数据管理工具包与统一自包含容器格式，基于可扩展二进制元语言（Extensible Binary Meta Language，EBML）与 MKV 封装扩展，将多视角 RGB/深度视频流、语言指令与高频运动学状态/动作序列按相对时间戳复用至单个自包含文件（`.vla`），并通过内存映射（mmap）解码缓存与资源动态负载均衡加速训练期随机读取。
+### 定义、背景归属与实证边界
+- ==Robo-DM（定义）==：由 UC Berkeley AUTOLab 与 Google DeepMind 联合提出的开源云端机器人数据管理工具包与统一自包含容器格式，基于可扩展二进制元语言（Extensible Binary Meta Language，EBML）与 MKV 封装扩展，将多视角 RGB/深度视频流、语言指令与高频运动学状态/动作序列按相对时间戳复用至单个自包含文件（`.vla`），并通过内存映射（mmap）解码缓存与资源动态负载均衡加速训练期随机读取。
 - 背景与归属：第一作者兼通讯作者为 UC Berkeley 博士/博士后研究员 Kaiyuan Chen（此前主导云机器人框架 FogROS2），共同作者包括 Letian Fu、David Huang、Yanxiang Zhang、Lawrence Yunliang Chen、Huang Huang、Kush Hari、系统领域教授 John Kubiatowicz、AUTOLab 主任 Ken Goldberg，以及 Google DeepMind 研究员 Ashwin Balakrishna、Ted Xiao 与 Pannag R Sanketi。该工作发表于 2025 年 5 月 21 日（DOI：10.48550/arXiv.2505.15558），入选 IEEE ICRA 2025 最佳论文决赛圈并获 AUTOLab 标注为 Best Robot Learning Paper Award（当届共 4153 篇投稿）。场景与利益披露：论文致谢部分明确指出该研究获 Google 部分资金捐赠支持，且三位共同作者来自主导 Open X-Embodiment（OXE）与 RT-1 生态的 Google DeepMind；其工程定位围绕现有 VLA 生态（如 Octo、RLDS）与 HuggingFace LeRobot 的存储和解码痛点构建开源基础设施。
-- 核心实证与边界：在存储压缩方面，相比 OXE 原生 RLDS 格式，Robo-DM 有损压缩（AV1 CRF 30）在 Bridge 等数据集上最高节省空间 73x（摘要称最高 70x），无损压缩（FFV1）节省 6x 至 29x（摘要称 3.5x，ICRT 数据集实测 3.41x）；在解码吞吐方面，顺序加载速度比同为有损视频压缩的 LeRobot 快 5x 至 33x（摘要及正文中最高达 50x），小批量微调 Octo 时加载提速 3.0x。在策略精度方面，以 RT-1 数据集微调 25.6M 参数的 Octo-small 时，验证集图像条件 MSE 由无损的 1.86 升至 1.91（增加 2.6%）；在 Franka Emika 真机 ICRT 抓取任务中，以 75.3x 有损压缩数据训练取得了 15/15（100%）的测试成功率。实验边界在于：基准测试仅在单机工作站（Intel i9-13900K CPU、96 GB RAM、NVIDIA 4070 Ti Super GPU、6 TB NVMe SSD）上以纯 CPU PyAV 解码完成，尚未覆盖 NVDEC GPU 硬解与大规模分布式对象存储直读场景；且该架构大量占用物理内存作解码缓存，当单条轨迹体积较大且仅做单帧细粒度采样时，吞吐会随 batch 增大而下滑。
+- 实证与边界：在存储压缩方面，相比 OXE 原生 RLDS 格式，Robo-DM 有损压缩（AV1 CRF 30）在 Bridge 等数据集上最高节省空间 73x（摘要称最高 70x），无损压缩（FFV1）节省 6x 至 29x（摘要称 3.5x，ICRT 数据集实测 3.41x）；在解码吞吐方面，顺序加载速度比同为有损视频压缩的 LeRobot 快 5x 至 33x（摘要及正文中最高达 50x），小批量微调 Octo 时加载提速 3.0x。在策略精度方面，以 RT-1 数据集微调 25.6M 参数的 Octo-small 时，验证集图像条件 MSE 由无损的 1.86 升至 1.91（增加 2.6%）；在 Franka Emika 真机 ICRT 抓取任务中，以 75.3x 有损压缩数据训练取得了 15/15（100%）的测试成功率。实验边界在于：基准测试仅在单机工作站（Intel i9-13900K CPU、96 GB RAM、NVIDIA 4070 Ti Super GPU、6 TB NVMe SSD）上以纯 CPU PyAV 解码完成，尚未覆盖 NVDEC GPU 硬解与大规模分布式对象存储直读场景；且该架构大量占用物理内存作解码缓存，当单条轨迹体积较大且仅做单帧细粒度采样时，吞吐会随 batch 增大而下滑。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1: Robo-DM can streamline robot data collection, management, and learning. (B) R…](assets/auto_pdf_2aed2f44_fig1.webp)
@@ -75,7 +75,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 - ==50x 加速表述差异==：摘要与引言均宣称相比 LeRobot 顺序解码最高快 `50x`，而第 V-A 节 Loading Latency 正文具体列出的实测加速倍数为 `33x`、`20x` 与 `5x`。
 - ==开源许可证元数据冲突==：GitHub 仓库 `BerkeleyAutomation/robodm` 右侧栏及顶部标签显示 `Apache-2.0 license`，而同页 README 底部 License 章节正文则写明 `BSD 3-Clause License`，商业化二次分发前需以仓库 `LICENSE` 文件为准核验。
 
-### 核心观点
+### 观点
 - ==观点==：UC Berkeley AUTOLab 与 Google DeepMind 提出的 Robo-DM 以 EBML 自包含容器与 mmap 动态缓存打通了具身数据「云端低成本分发—本地高吞吐训练」的底层工程链路，证明在高压缩率视频编码（最高超 70x 空间缩减）下下游策略（Octo、ICRT）精度损失可控（验证损失增 2.6%，简单抓放真机 15/15 成功），但在百万级大规模预训练集群中的内存带宽墙、纯 CPU 解码瓶颈（待接入 NVDEC）以及长程精细操控对有损压缩伪影的敏感度仍需进一步工程验证。
 
 ---

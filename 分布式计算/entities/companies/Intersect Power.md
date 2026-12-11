@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Intersect Power 官网主页（Alphabet 收购的清洁能源与数据中心开发平台）
+- 定位与说明：Intersect Power 官网主页（Alphabet 收购的清洁能源与数据中心开发平台）
 - 关联账号与官方入口：
   - website（Intersect Power）：[机构／作者主页](https://www.intersectpower.com/) · 登记对象 `digest-publisher-8665b49fa8b7be03ed101d42` — Intersect Power 官网主页（Alphabet 收购的清洁能源与数据中心开发平台）
 
@@ -61,7 +61,7 @@
   > Compiled: 2026-11-10 Target Article ID: 4fdab661dd1758f4227196e321f8ce3ec6167b60d3ef3b859438529849cf58d6 Title: 《Anthropic 为什么要亲自下场买发电机？》 Primary Sources Verified: 1. Anthropic, PBC Form S-1 & Amendment No. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
 

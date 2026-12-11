@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7) · 固定材料版本 `digest-material-59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7@1` · [一手原站](https://arxiv.org/abs/2611.41502v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/8qyt2kgTsegUDaI6EjZbYw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==SimScale 是什么（核心定义）==：由 UT Austin 与 NVIDIA 联合提出的智能体仿真数据缩放框架，针对机器人策略学习中「仿真资产既要覆盖真实几何多样性、又要保持物理合理性，且每个新资产都需人工重采示范轨迹」的双重瓶颈，仅凭类目描述与单条仿真人类遥操作示范，通过类别级程序化资产生成器（AssetEngine）与跨几何动作迁移引擎（DemoEngine）自动扩增出数百小时训练轨迹，驱动纯 RGB 视觉运动策略零样本迁移至未见真实物体。
+- ==SimScale 是什么（定义）==：由 UT Austin 与 NVIDIA 联合提出的智能体仿真数据缩放框架，针对机器人策略学习中「仿真资产既要覆盖真实几何多样性、又要保持物理合理性，且每个新资产都需人工重采示范轨迹」的双重瓶颈，仅凭类目描述与单条仿真人类遥操作示范，通过类别级程序化资产生成器（AssetEngine）与跨几何动作迁移引擎（DemoEngine）自动扩增出数百小时训练轨迹，驱动纯 RGB 视觉运动策略零样本迁移至未见真实物体。
 - 背景与归属：论文《SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning》（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1)，2026 年 11 月 30 日提交）由 Tianyuan Dai、Kevin Lin 共同一作，Yunfan Jiang、Minghuan Liu、Junhong Xu、Justin Tran、Benjamin Nguyen、Yingrui Huang 参与，Linxi "Jim" Fan（NVIDIA）、Ajay Mandlekar（NVIDIA）与 Yuke Zhu（UT Austin）共同指导；配套提供 [SimScale 项目主页](https://simscale-agentic.github.io/)、MIT 开源仿真基建仓库 [ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale) 与数据集 [simscale-agentic/simscale-datasets](https://huggingface.co/datasets/simscale-agentic/simscale-datasets)。
-- 核心实证与边界：
+- 实证与边界：
   - 量化实证：在 PutPot、HangMug、PutCharger 三项双臂操作任务、每任务 5 组未见真实物体各 20 次测试（跨各对比与消融实验累计超 5,000 次真机试验）中，仅用每任务 1 条示范的 SimScale 零样本真机得分平均领先 60 条真机示范的 Real-Demos 30.0%（DINOv3 + FMT 后端）与 24.3%（GR00T N1.6 后端），领先 120 条人类示范的最强仿真基线 SimFoundry cousins + DexMimicGen 31.7%（DINOv3 + FMT）与 32.9%（GR00T N1.6）；将资产与轨迹从 10 个 / 1,000 条（均值 57.6%，已超全部 40 资产基线）扩展至 160 个 / 16,000 条后，三任务零样本真机得分全部超过 96%。
   - 开源与工程缺口边界：GitHub 仓库 [ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale) 仅开源 Isaac Lab 3.0.0 + Isaac Sim 6.2 仿真环境、DexMimicGen 扩展脚本、YAM 动力学标定及并行评测基建，未包含 AssetEngine 与 DemoEngine 的 LLM 智能体编排源码；Hugging Face 公开的 115 GB 数据集（1,200 个 USD 物体、56,908 条 LeRobot v2.0 轨迹、401.07 小时）基于 Isaac Lab 2 生成，仓库明确提示在 Isaac Lab 3 中重放可能出现动作差异；论文与仓库均未披露 GPT-5.6 编写 20 类生成器所消耗的 API 美元成本与失败重试明细，且相关社交平台原帖因登录墙未获取独立全文。
   - 物理任务边界：真机评测聚焦双臂 6-DoF YAM 机械臂与平行夹爪的刚体及铰接体桌面操作，尚未验证可变形物体、灵巧多指手或接触力/触觉主导的高精装配任务。
@@ -52,7 +52,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.8 · Fig. 11. Our SimScale DemoEngine generates data from one human demonstration on par w…](assets/auto_pdf_59bb63ca_fig11.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 问题形式化与两阶段耦合架构
 真实物体分布 p_real(O | l) 未知，实机采集往往被限制在较窄的训练子集 p_real,train 上。SimScale（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. II-A）不采用真实世界训练数据，仅以物体类别集合 l、可选任务描述和单条在仿真初始物体 O_sim,0 上遥操作采集的人类示范 tau_demo 为输入，由两套耦合引擎生成训练集 D_train：
@@ -79,7 +79,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 #### 4. Sim-to-Real 对齐、数据集统计与策略评测
 - 物理与视觉对齐（App. A.3–A.4）：硬件平台为双臂 6 自由度 YAM 机械臂配平行夹爪（仿真数采支持 JoyLo 与 YAM Leader 遥操作，30 Hz 采样）。动力学标定分三步：实测各连杆质量修正重力补偿模型；将重力补偿缩放因子由厂商默认 [1.0, 1.1, 1.1, 1.2, 1.0, 1.0] 调校至 [1.0, 1.15, 1.2, 1.325, 1.0, 1.0]，在 kp = kd = 0 下验证 10 组姿态悬停后于仿真中关闭机械臂重力；对 6 个关节施加 0.15 rad 振幅、0.3–22 Hz 扫频正弦激励（12 s、100 Hz），通过 Levenberg-Marquardt 频域拟合对齐 PD 刚度与阻尼（实机增益 kp = [80, 120, 120, 60, 10, 10]、kd = [5, 5, 5, 1.5, 1.5, 1.5]）。外观随机化每 30 个控制步重采样一次材质纹理旋转（[0°, 360°]）、平移（[0, 100]）、色彩微调（物体 [0.5, 1.5]，工作台与臂体 [0.9, 1.1]）以及 Poly Haven 室内 HDRI（光照强度 [300, 1200]、色温 [2000, 8000] K、旋转 [0°, 360°]），训练集与评测集严格拆分（43 类/5 组材质 + 210 HDRI 用于训练，17 类/7 组材质 + 10 HDRI 留出评测）。
 - 策略训练与开源基建（[ARISE-Initiative/simscale](https://github.com/ARISE-Initiative/simscale)、[simscale-agentic/simscale-datasets](https://huggingface.co/datasets/simscale-agentic/simscale-datasets)）：评测 GR00T N1.6（微调 40k 步，Real-Demos 基线为防过拟合仅微调 20k 步、batch size 32）与 DINOv3 + FMT（微调 50k 步，160 资产缩放组为 80k 步，global batch size 256，AdamW）两种后端，均以 3 路 320×240 RGB 视角（顶视 + 左右腕视）与 14 维本体状态为输入，预测 50 步相对关节与绝对夹爪动作块。开源仓库在单张 RTX 5090、256 并行环境、三路 320×240 OVRTX quality 渲染下吞吐达 1,679 steps/s。Hugging Face 已发布 115 GB 数据（1,200 个物体、56,908 条轨迹、401.07 小时）：PutPotOnCooktop-v0（Human 80 物体/3,900 条/14.55 h + SimScale 320 物体/14,200 条/65.68 h）、HangMugOnTree-v0（Human 80/4,000/33.25 h + SimScale 320/15,508/133.69 h）、PutChargerInDrawer-v0（Human 80/3,900/25.99 h + SimScale 320/15,400/127.92 h）。
-- 资产与轨迹消融核心结果（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. III-B–III-D、App. B.2–B.8）：
+- 资产与轨迹消融结果（[arXiv:2611.41502v1](https://arxiv.org/abs/2611.41502v1) Sec. III-B–III-D、App. B.2–B.8）：
   - 资产对比：控制同用逐资产人工源示范时，AssetEngine 资产在 sim-to-sim 跨源评测中全线第一（即便在留出 20% 的 RoboCasa 资产上也超过 RoboCasa 原生训练策略）；在零样本真机上以 84.9% 均值显著高于 GPT-6-Astra（43.4%，高出 41.5%）与 Articraft（36.6%，高出 48.3%），在 GR00T N1.6 上领先最强其他资产源 SimFoundry cousins 37.5%。用户盲评与 DINOv3 Vendi score 联合印证：GPT-6-Astra 与 Articraft 的高 Vendi score 来自大量脱离真实分布的畸形样本（如无把手冰箱、悬空桌面、太阳能露营水壶），反而伤害策略表现。
   - 轨迹对比：在未见测试物体上，SimScale 相对 Real-Demos 与 SimFoundry 的优势进一步拉大至 46.0% 与 35.5%。同一 AssetEngine 资产下，仅用 1 条示范的 DemoEngine 在 DINOv3 + FMT 上持平逐资产人工采数，在 GR00T N1.6 上差距在 5% 以内；而直接由 GPT-6-Astra 编写任务程序滚出的数据虽在仿真内取得 >95% 成功率，训练出的真机策略几乎完全失效，原因在于代码轨迹存在非自然停顿、速度突变及腕部相机未对准目标即抓取的盲区行为。
 
@@ -94,7 +94,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | GPT-6-Astra Programs | AssetEngine 资产 | 1 条人类示范 | 任务代码含非自然停顿/变速且常脱离腕部相机视野 | 仿真成功率 >95%，但蒸馏出的真机策略几乎完全失败 |
 | SimScale（AssetEngine + DemoEngine） | 互联网图像锚定类别级参数空间 + 双评审 | 1 条仿真遥操作 | Agent 编排源码未开源；当前仅验证刚体/铰接体桌面双臂任务 | 10 资产即达 57.6% 超全部 40 资产基线；160 资产三任务均超 96% |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，SimScale 的工程增量价值不在「多用了一个 LLM 画 3D 模型」，而在于用「类别级低维可解释参数空间 + 双盲审查机制」替代逐实例提示词生成，从而在数学上把仿真分布 p_sim 锁在真实物理流形附近；同时以「分镜保留人类节奏与视线意图 + CuRobo 跨几何重规划」解耦了资产缩放对人类遥操作的线性依赖。对于具身智能数据基建而言，资产数量与特征方差（Vendi score）本身不自动转化为真机泛化能力，畸形长尾资产与非自然代码轨迹（仿真 >95% 成功却真机失效）恰是当前合成数据管线最隐蔽的陷阱；不过在 LLM 智能体编排代码未开源、API 生成成本未披露及可变形/接触力控任务尚未验证之前，该管线对非刚体工业装配场景的外推仍需实测边界确认。
 

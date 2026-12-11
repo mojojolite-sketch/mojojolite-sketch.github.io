@@ -38,16 +38,16 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 ![原论文 p.16 · Figure 9. RQ5, modeled execution (Part A). (a) Primary completion and (b) 95th perce…](assets/auto_pdf_07c88d9b_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-### 面向低延迟边缘服务编排的 Jev 决策替代架构是什么（核心定义）
+### 面向低延迟边缘服务编排的 Jev 决策替代架构是什么（定义）
 
-- ==Jev 边缘服务准入替代架构是什么（核心定义）==：由 University of Technology Sydney（UTS）研究团队设计并验证的低延迟自然语言服务准入管线，将边缘节点在服务执行前必需的 4–8 字段有界意图解析（`Service`、`Locality`、`Quality floor`、`Urgency` 等）从逐词元自回归解码的 LLM 替换为非生成式并行决策模型（`Jev-1.13.0`、`SemIf-Qwen3.5-4B`、`Laya`），并与共享契约校验器、本地意图缓存及基于预测完成时间 `f_in <= d_i` 的多节点调度器接入同一物理时间轴。
+- ==Jev 边缘服务准入替代架构是什么（定义）==：由 University of Technology Sydney（UTS）研究团队设计并验证的低延迟自然语言服务准入管线，将边缘节点在服务执行前必需的 4–8 字段有界意图解析（`Service`、`Locality`、`Quality floor`、`Urgency` 等）从逐词元自回归解码的 LLM 替换为非生成式并行决策模型（`Jev-1.13.0`、`SemIf-Qwen3.5-4B`、`Laya`），并与共享契约校验器、本地意图缓存及基于预测完成时间 `f_in <= d_i` 的多节点调度器接入同一物理时间轴。
 
 ### 研究背景、发布主体与立场归属
 
 - 背景与主体：论文《Replacing Large Language Models with Jev Decision Models for Low-Latency Edge Service Orchestration》（arXiv:2609.22753v2，2026-09-19 首发、2026-09-26 修订）由 University of Technology Sydney 电子机械与生物医学工程学院 Delong Li、Xu Wang、Haochen Gong、Rui Lang 与 Guangsheng Yu 撰写，源码仓库为 `https://github.com/OniReimu/Edge-Computing-JEV`。
 - 场景与利益披露：研究团队为独立学术边缘计算与网络编排课题组，在真实时间（2026-09-24 至 09-25）并行测试 OpenRouter 托管 `typesafe/jev-1.13`（`jev-1.13-20260917`）、Together/Alibaba 托管轻量化 LLM（`DeepSeek-V4.1-Flash`、`GLM-5.3-Flash`、`Qwen3.8-Flash`）以及自托管在单张 NVIDIA H100 NVL 上的 `SemIf-Qwen3.5-4B`（4B）与 `Laya`（421M），无厂商商业赞助或绑定。作者明确披露 `EdgeIntent v1` 语料由系统外模型（`Gemini-3.8-Flash` 与 `Claude-Opus-5.5`）生成并经盲审过滤，真实服务仅部署三节点（本地边缘、二号边缘 10 ms/100 Mbps、云端 30 ms/50 Mbps）单一 `Tesseract` OCR 业务族，结论严格限定在有界短契约与非缓存新请求场景。
 
-### 核心实证与边界
+### 实证与边界
 
 - 决策延迟降幅 22.7%–64.5% 且对长度/批束/目录高度不敏感：跨 33 组实验条件，`Jev-1.13.0` 中位决策延迟比最快托管 LLM（`DeepSeek-V4.1-Flash`）低 22.7%–64.5%。在标准 4 字段干净请求上，`Jev-1.13.0` 中位延迟 0.273 秒（p95 0.370 秒、IQR 64 ms，超 0.5 秒仅占 0.7%），对比 `DeepSeek-V4.1-Flash` 0.398 秒（p95 0.692 秒、超 0.5 秒 19.0%）、`GLM-5.3-Flash` 0.706 秒（p95 2.940 秒）、`Qwen3.8-Flash` 1.588 秒（p95 3.450 秒）。将无关日志填充至 16,384 tokens 时，`Jev` 仅从 0.274 秒升至 0.418 秒（精确匹配 EM 从 0.940 微降至 0.913）；单消息打包 `k=8` 个请求时，`Jev` 整包延迟仅从 0.272 秒升至 0.290 秒（单请求 0.036 秒），而三款托管 LLM 全部翻倍以上（DeepSeek 0.819 秒、GLM 1.560 秒、Qwen 3.785 秒）。
 - 端到端高并发准入吞吐断层领先，实测 OCR 打满识别器上限：在 4 并发准入槽位与 32 队列容量的端到端建模路径中，负载由 1 升至 16 req/s 时，`Jev-1.13.0` 全程保持 0.907–0.953 精确按期完成率（甚至在 0.5 秒极严死线 D=0.5s 仍达 0.890），而 16 req/s 时 `DeepSeek-V4.1-Flash` 跌至 0.093、`GLM-5.3-Flash` 跌至 0.023、`Qwen3.8-Flash` 跌至 0.003。在基于 `IIIT5K` 场景文本的真实三节点 `Tesseract` OCR 测试床（每条件 240 请求、2 秒死线）中，`Jev` 在稳态与突发流量下均 100% 拒绝全部 60 条不支持请求并取得 0.511 / 0.500 正确完成率（精确等于 `Tesseract` 自身识别上限 92/180 与 90/180），端到端 p95 延迟（0.42–0.52 秒）比三款 LLM 低 0.63–1.42 秒。
@@ -65,7 +65,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
    - 在真实三节点 OCR 实验（SC0 稳态新文本）中，单次 Tesseract 识别加传输耗时仅 0.07–0.08 秒（本地 52/59 ms、二号边缘 76/89 ms、云端 128/137 ms），整条请求 2 秒死线内的大头完全被“决策等待 + 准入排队”吞噬；`Jev` 以低延迟与 64 ms 极低抖动（IQR）避免槽位长期被占满。
    - 同一块 H100 NVL 上，非生成式读出 `SemIf-Qwen3.5-4B` 干净请求能耗 22.5 J/次、`Laya` 仅 6.1 J/次，仅为同权重自回归 JSON 生成 `Qwen3.5-4B-JSON`（123.3 J/次）的 18.2% 与 4.9%（端到端因单卡串行 4 槽位在 `>=2 req/s` 饱和而掉队）。
 
-### 边缘准入解释器核心性能对比
+### 边缘准入解释器性能对比
 
 ![Computer Science \> Distributed…：真实 OCR p95 (稳态新文)对比](assets/auto_07c88d9b_bar.svg)
 
@@ -80,7 +80,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 本工作台核查库内已有文章 [LLM-as-Jev (arXiv:2610.02076)](https://arxiv.org/abs/2610.02076) 与 [VLA 之外真有空位](../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/VLA%20%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%9C%89%E7%A9%BA%E4%BD%8D%EF%BC%81%E5%8F%AA%E5%81%9A%E5%88%A4%E6%96%AD%E7%9A%84Jev%EF%BC%8C%E8%A1%A5%E4%B8%8A%E4%BA%86%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%A5%E4%B8%8D%E5%8F%8A%E6%8E%A8%E7%90%86%E7%9A%84%E7%BC%BA%E5%8F%A3.md)：UTS 这项边缘编排研究与机器人控制回路形成了清晰的跨领域印证——无论在物理无人机/机械臂还是网络边缘网关，`Jev` 真正成立的生态位都在“低自由度（`F <= 4–6`）、高频未缓存新请求、且尾部延迟决定下游准入排队崩盘”的中间控制层；一旦合同扩至 `F=8`、目录超 64 项需高单价读出、或流量高度重复可被规范化缓存命中时，决策模型相对于轻量 Fast-LLM 或精确缓存的性价比优势便会迅速反转。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断，边缘与 Agent 网关的实用形态是「精确缓存拦截重复请求 + `Jev` 承接 4–6 字段低延迟高并发新请求（死线 `< 1 s` 或高到达率）+ 轻量 JSON LLM 兜底 `>= 8` 字段复杂约束与超宽目录」，三者按契约宽度与缓存命中率正交分工。
 

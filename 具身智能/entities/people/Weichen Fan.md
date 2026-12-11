@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Weichen Fan，MMLab@NTU 在读博士生（导师 Ziwei Liu）
+- 定位与说明：Weichen Fan，MMLab@NTU 在读博士生（导师 Ziwei Liu）
 - 关联账号与官方入口：
   - github（Weichen Fan）：[账号主页](https://github.com/WeichenFan) · 登记对象 `digest-publisher-e6b7aadb3012b1a662297528`
   - personal\_site（Weichen Fan）：[机构／作者主页](https://weichenfan.github.io/Weichen/) · 登记对象 `digest-publisher-1391c5ddde818da3a576191b` — Weichen Fan，MMLab@NTU 在读博士生（导师 Ziwei Liu）
@@ -37,7 +37,7 @@
   > LEAP defines all valid actions, picks one, and verifies it before the robot moves. Vision-language-action models, code-as-policy agents and human teleoperators each produce a single trajectory, and whether it was right is found only by running it. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

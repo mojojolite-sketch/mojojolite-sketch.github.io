@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：支撑 DexRoam 真机移动操作平台与联合研究。
+- 定位与说明：支撑 DexRoam 真机移动操作平台与联合研究。
 - 关联账号与官方入口：
   - Official Website（Beijing Academy of Artificial Intelligence (BAAI)）：[机构／作者主页](https://www.baai.ac.cn/) · 登记对象 `digest-publisher-eba4449eddba316eff70bde7` — 支撑 DexRoam 真机移动操作平台与联合研究。
 
@@ -22,7 +22,7 @@
 
 - 这个也有趣
 
-> 导读核心结论：DexRoam 是什么（核心定义）：由香港科技大学（HKUST）与北京智源研究院（BAAI）等机构提出（arXiv:2609.35761，CoRL 2026）的移动双臂灵巧操作学习系统，通过无外部追踪器的第一视角人类数采与三阶段显式对齐，将人类示范直接映射为 56 维全身机器人动作块，使标准 VLA 无需专用动作头即可人机联训。
+> 导读要点：DexRoam 是什么（核心定义）：由香港科技大学（HKUST）与北京智源研究院（BAAI）等机构提出（arXiv:2609.35761，CoRL 2026）的移动双臂灵巧操作学习系统，通过无外部追踪器的第一视角人类数采与三阶段显式对齐，将人类示范直接映射为 56 维全身机器人动作块，使标准 VLA 无需专用动作头即可人机联训。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -43,7 +43,7 @@
   > Mobile bimanual dexterous manipulation requires continuous coordination of locomotion, whole-body motion, and finger-level dexterity within a single trajectory, creating a severe robot demonstration bottleneck. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

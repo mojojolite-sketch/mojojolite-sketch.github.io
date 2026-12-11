@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：美国农业部官方食品成分数据库
+- 定位与说明：美国农业部官方食品成分数据库
 - 关联账号与官方入口：
   - Government Database（USDA FoodData Central）：[机构／作者主页](https://fdc.nal.usda.gov/) · 登记对象 `digest-publisher-6f5ef0601f86cb213cc4e181` — 美国农业部官方食品成分数据库
 
@@ -29,7 +29,7 @@ USDA FoodData Central 是美国农业部农业研究局（ARS）与国家农业�
   > USDA FoodData Central Foundation Foods Nutrient Comparison (per 100 g edible portion) ## Blueberries, raw (FDC ID: 2346411, Data Type: Foundation, Published: 10/28/2022) - Water: 84.19 g - Energy (Atwater General Factors): — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

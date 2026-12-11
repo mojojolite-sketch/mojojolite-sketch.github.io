@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -28,7 +28,7 @@ Honeywell（霍尼韦尔）是全球大型工业自动化与航空航天跨国�
 > Hidden giants have had little incentive to innovate over the past years, given their dominance and high customer switching costs (PI System experienced an average churn of 1.3% per year).
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

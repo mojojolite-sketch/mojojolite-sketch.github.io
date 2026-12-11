@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：全球云存储与内容协作平台（NASDAQ: DBX），自建 Exabyte 级 Magic Pocket 裸金属存储基础设施。
+- 定位与说明：全球云存储与内容协作平台（NASDAQ: DBX），自建 Exabyte 级 Magic Pocket 裸金属存储基础设施。
 - 关联账号与官方入口：
   - Official Site（Dropbox）：[机构／作者主页](https://www.dropbox.com/) · 登记对象 `digest-publisher-8f9fb3599c13b77ecb9483d3` — 全球云存储与内容协作平台（NASDAQ: DBX），自建 Exabyte 级 Magic Pocket 裸金属存储基础设施。
 
@@ -49,7 +49,7 @@
   > Today, Dropbox completed its acquisition of Tigris Data , a globally distributed, S3-compatible object storage platform purpose-built for AI. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元…》
 

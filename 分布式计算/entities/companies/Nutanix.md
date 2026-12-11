@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Broadcom/VMware 涨价的企业客户；FY26 营收 28.54 亿美元、ARR 25.5 亿美元（+16%）、自由现金流 8.41 亿美元。
+- 定位与说明：企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Broadcom/VMware 涨价的企业客户；FY26 营收 28.54 亿美元、ARR 25.5 亿美元（+16%）、自由现金流 8.41 亿美元。
 - 关联账号与官方入口：
   - Official Site（Nutanix）：[机构／作者主页](https://www.nutanix.com/) · 登记对象 `digest-publisher-5b8db3b92e90af722ee8da05` — 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Broadcom/VMware 涨价的企业客户；FY26 营收 28.54 亿美元、ARR 25.5 亿美元（+16%）、自由现金流 8.41 亿美元。
 
@@ -37,7 +37,7 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

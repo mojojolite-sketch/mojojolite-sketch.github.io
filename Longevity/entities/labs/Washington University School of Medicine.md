@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Science 2021 NMN 人体临床试验主导机构
+- 定位与说明：Science 2021 NMN 人体临床试验主导机构
 - 关联账号与官方入口：
   - medicine.wustl.edu（Washington University School of Medicine）：[机构／作者主页](https://medicine.wustl.edu/) · 登记对象 `digest-publisher-d571a04bf8a0a0fea14132fe` — Science 2021 NMN 人体临床试验主导机构
 
@@ -25,7 +25,7 @@
   > Title: Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》
 

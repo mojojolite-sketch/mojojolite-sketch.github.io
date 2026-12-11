@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - X (Twitter)（Jim Fan）：[账号主页](https://x.com/DrJimFan) · 登记对象 `digest-publisher-691ec8cd04cf53a08a13eb2c`
   - arXiv Author Index（Linxi Fan）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Fan%2C+Linxi) · 登记对象 `digest-publisher-3ad87811a4d86a2ab0357f32`
@@ -30,7 +30,7 @@
 > “下来，GR00T 2 不只是一个模型检查点。我们正在模糊 System 1 和 System 2 的边界，我们把这称为“统一认知”。看一个指令的例子：按可回收物、厨余垃圾，以及其他复杂标准，对垃圾进行分类。Astra 理解场景中的语义，并直接在画面上绘制引导信息。我们把这个新接口称为 WAM API。GR00T 原生支持这种视觉引导。这样一来，我们就能把推理部分分离出来。”
 > — 批注：有趣有趣，Jim fan的露面频率越来越高了
 
-> 导读核心结论：GR00T 2 与 NVIDIA GEAR 全栈架构是什么（核心定义）：面向通用机器人的 20 亿参数世界—动作模型（World-Action Model，简称 WAM）及配套开放技术栈，以单一扩散 Transformer 联合预测未来像素画面与动作序列作为本地高频执行的 System 1，再通过 WAM API、WAM Edit 与 ASPIRE 与前沿大模型 Astra（System 2）解耦协同，补齐推理泛化与实时物理控制之间的工程接口缺口。
+> 导读要点：GR00T 2 与 NVIDIA GEAR 全栈架构是什么（核心定义）：面向通用机器人的 20 亿参数世界—动作模型（World-Action Model，简称 WAM）及配套开放技术栈，以单一扩散 Transformer 联合预测未来像素画面与动作序列作为本地高频执行的 System 1，再通过 WAM API、WAM Edit 与 ASPIRE 与前沿大模型 Astra（System 2）解耦协同，补齐推理泛化与实时物理控制之间的工程接口缺口。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -118,7 +118,7 @@
   > 【信源巡检核心摘要】 NVIDIA GEAR Lab 发布通用人形机器人开源基础模型 GR00T N1 与 N1.5 技术报告（https://arxiv.org/abs/2503.14734）及官方代码库 https://github.com/NVIDIA/Isaac-GR00T 与全身控制框架 https://github.com/NVlabs/GR00T-WholeBodyControl 。 — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达 VFlash：Jim Fan宣告“System-1视觉新时代”｜模型…》
 

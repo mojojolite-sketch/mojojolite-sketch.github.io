@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：独立具身智能与机器人工程笔记开源维护者
+- 定位与说明：独立具身智能与机器人工程笔记开源维护者
 - 关联账号与官方入口：
   - GitHub（ImChong）：[账号主页](https://github.com/ImChong) · 登记对象 `digest-publisher-0a41d763828de90272a133cf` — 独立具身智能与机器人工程笔记开源维护者
 
@@ -27,7 +27,7 @@
 
 - 这篇很不错
 
-> 导读核心结论：口径与利益：触发线索为 Robotics\_Notebooks 词条 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 Stanford CS146S 官方门户、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方作业仓库（GitHub）（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 Mihail Eric（@mihail\_e…
+> 导读要点：口径与利益：触发线索为 Robotics\_Notebooks 词条 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 Stanford CS146S 官方门户、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方作业仓库（GitHub）（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 Mihail Eric（@mihail\_e…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -50,7 +50,7 @@
   > \> 核查日期：2026-11-12。对应 Wiki 实体页。 — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

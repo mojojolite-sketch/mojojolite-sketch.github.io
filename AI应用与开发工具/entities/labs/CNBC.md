@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。
+- 定位与说明：• CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。
 - 关联账号与官方入口：
   - CNBC Press Room（CNBC / Squawk on the Street）：[机构／作者主页](https://pressroom.versantmedia.com/cnbc/press-releases) · 登记对象 `digest-publisher-5820198a6fd5409836627db9` — • CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。
 
@@ -25,7 +25,7 @@
   > Following is the unofficial transcript of a CNBC exclusive interview with Prometheus Co-Founders and Co-CEOs Jeff Bezos and Vik Bajaj on "Squawk on the Street" (M-F, 9AM-12PM ET) today, Thursday, June 11. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

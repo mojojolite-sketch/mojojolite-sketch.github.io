@@ -30,11 +30,11 @@ origin_domain: "other"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==SOLIDWORKS 与 Blue Tokens 是什么（核心定义）==：SOLIDWORKS 是达索系统（Dassault Systèmes）旗下服务超 800 万用户的 3D 参数化工程 CAD 软件，而 Blue Tokens（Virtual Companion Units）是其面向连接 3DEXPERIENCE 平台的 AI 虚拟伙伴（AURA、LEO、MARIE）推出的年度消耗信用单元，用租户级预付算力包补足本地桌面订阅无法覆盖的云端 GPU 推理与多步代理工作流变现缺口（单次技能扣除价目表与细分营收暂未公开）。
+- ==SOLIDWORKS 与 Blue Tokens 是什么（定义）==：SOLIDWORKS 是达索系统（Dassault Systèmes）旗下服务超 800 万用户的 3D 参数化工程 CAD 软件，而 Blue Tokens（Virtual Companion Units）是其面向连接 3DEXPERIENCE 平台的 AI 虚拟伙伴（AURA、LEO、MARIE）推出的年度消耗信用单元，用租户级预付算力包补足本地桌面订阅无法覆盖的云端 GPU 推理与多步代理工作流变现缺口（单次技能扣除价目表与细分营收暂未公开）。
 - 背景与归属：全部一手事实来自达索系统（Euronext Paris: FR0014003TT8, DSY.PA；CEO 兼董事长 Pascal Daloz；自建覆盖三大洲的 OUTSCALE 主权云算力设施）、SOLIDWORKS（CEO 兼研发副总裁 Manish Kumar；官方作者 Chris Pagliarini、Mariana St. Germain）官方披露，以及北美认证增值代理商 GoEngineer（AI Solutions Manager Baily Nemerofsky，属于授权分销与实施交付合作伙伴）。
-- 核心实证与边界：官方商店标价 25,000 Blue Tokens 年度订阅包 \$1,250（不含当地税费，折合 \$0.05/Token），12 个月到期作废、默认自动续费且不可退订，按租户共享并面向 25 个指定国家的 Public Cloud 环境开放线上直购；每份 SOLIDWORKS Design 许可附赠一次性 2,000 枚免费入门 Token（外加 3DSwymer 100 枚，合计 2,100 枚且永不续期刷新），使用前置条件为连接 3DEXPERIENCE 的 SOLIDWORKS Design 2026 SP3.0+（R2026x FD03）。工程与财务方面，AURA、LEO、MARIE 于 2026-07-23 携 19 项能力上线，内部多装配体测试中完整执行 LEO 优化建议最高将加载时间缩短 10 倍（10x）；达索系统 Q3 2026（截至 2026-09-30）IFRS 总营收 €1.55 billion（YTD26 €4.62 billion），非 IFRS 恒定汇率总营收与软件收入同比 +5%、ARR +6%、3DEXPERIENCE 软件收入 +25%、云软件 +14%、营业利润率 31.6%（+150 bps）、稀释 EPS €0.32（+8%），并上调 FY26 全年非 IFRS 营收指引至 €6.399 billion–€6.459 billion。商业边界与资料缺口：GoEngineer 截至 2026-09-04 确认 Virtual Companion Skills 仍处 Early Access 测试阶段，传统桌面端内置 AI 功能不消耗 Blue Tokens；官方未公布单次技能调用的精确扣费价目表及 Blue Tokens 独立营收，且 `investor.3ds.com` 详表返回 403 Forbidden、`help.solidworks.com` 为纯前端 JS 壳、`solidworks.com/solution/ai-tokens` 抓取超时导致部分底层细则无法核验。
+- 实证与边界：官方商店标价 25,000 Blue Tokens 年度订阅包 \$1,250（不含当地税费，折合 \$0.05/Token），12 个月到期作废、默认自动续费且不可退订，按租户共享并面向 25 个指定国家的 Public Cloud 环境开放线上直购；每份 SOLIDWORKS Design 许可附赠一次性 2,000 枚免费入门 Token（外加 3DSwymer 100 枚，合计 2,100 枚且永不续期刷新），使用前置条件为连接 3DEXPERIENCE 的 SOLIDWORKS Design 2026 SP3.0+（R2026x FD03）。工程与财务方面，AURA、LEO、MARIE 于 2026-07-23 携 19 项能力上线，内部多装配体测试中完整执行 LEO 优化建议最高将加载时间缩短 10 倍（10x）；达索系统 Q3 2026（截至 2026-09-30）IFRS 总营收 €1.55 billion（YTD26 €4.62 billion），非 IFRS 恒定汇率总营收与软件收入同比 +5%、ARR +6%、3DEXPERIENCE 软件收入 +25%、云软件 +14%、营业利润率 31.6%（+150 bps）、稀释 EPS €0.32（+8%），并上调 FY26 全年非 IFRS 营收指引至 €6.399 billion–€6.459 billion。商业边界与资料缺口：GoEngineer 截至 2026-09-04 确认 Virtual Companion Skills 仍处 Early Access 测试阶段，传统桌面端内置 AI 功能不消耗 Blue Tokens；官方未公布单次技能调用的精确扣费价目表及 Blue Tokens 独立营收，且 `investor.3ds.com` 详表返回 403 Forbidden、`help.solidworks.com` 为纯前端 JS 壳、`solidworks.com/solution/ai-tokens` 抓取超时导致部分底层细则无法核验。
 
 > 口径与利益披露：官方商店条款、产品博客、高管专访及业绩通稿均属达索系统厂商一手商业与投资者关系口径，将按用量收费定义为“按工程成果与节省工时计价”，客观上承担引导存量桌面许可向 3DEXPERIENCE 公有云迁移的商业意图；GoEngineer 为认证增值代理商，其商业激励绑定于软件订阅、Blue Tokens 转售与实施交付服务。
 
@@ -42,7 +42,7 @@ origin_domain: "other"
 ![原站图表 · Virtual Companions \> Dassault Systèmes](assets/auto_web_bbb50933_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 产品定位与 3DEXPERIENCE Agentic 底座
 
@@ -64,7 +64,7 @@ origin_domain: "other"
 - 从预测器转向 ReAct 代理串联：在 [SOLIDWORKS 2027 专访](https://blogs.solidworks.com/products/solidworks/headline-whats-new-in-solidworks-2027-ceo-manish-kumar-on-ai-raising-the-bar-and-the-future-of-cad/) 中，Manish Kumar 将旧代单步预测模型（如 Command Predictor）与新版物理约束思维模型区分开来：LEO 在生成工程图（视图、尺寸与剖面组合存在无限合法解）或处理跨学科提问时，采用 ReAct（Reasoning and Acting：思考—行动—观察—调整）循环，并将多个独立 Skill 顺序串联。例如用户询问“检查装配体中会生锈的零件并计算需要购买多少防护漆”，后台依次调度“识别易锈材料→筛选匹配零件→选中组件→计算总表面积→按每加仑涂覆率折算油漆用量”五个步骤并输出单一结果。
 - 装配体 10 倍加载提速实测：面对工程师常见的大型装配体卡顿与图形滞后问题，LEO 先诊断拖慢性能的具体症结，再自动执行导入紧固件去螺纹化（降低几何复杂度）或为子装配体构建 SpeedPaks 简化重建负载；在官方跨多类装配体测试中，完整采纳 LEO 建议最高实现了 10 倍（10x）加载时间改善。
 - 不抓取客户数据的训练红线与精度 tradeoff：达索系统将客户知识产权与数据保护作为设计前提，明确 AI 模型仅采用自有及合成数据训练，从不抓取客户设计数据进行模型训练。Manish Kumar 在谈及 AI-generated 工程图准确率与各类 AI-related 增强时坦言，这一隐私边界使当前开箱即用的参数化生成与工程图准确度存在上限，未来需通过开放客户用自有历史数据安全微调（fine-tune）才能让准确度大幅跃升。
-- 2027 核心 CAD 与平台体验协同改进：为配合平台连接并响应高频客户诉求，SOLIDWORKS 2027 在平台侧简化应用检索界面、推出允许同一文件映射进多个书签集合的 Content Explorer（突破传统 Windows 文件夹单路径限制），并由 AURA 与 LEO 提供 AI-assisted 随行操作指导；在桌面端引入 Background Drawing Update（后台更新工程图不阻塞建模）、Performance Assistant（综合评估与紧固件简化）、Expanded Command Cancellation、Large Design Review Edit & Save Optimization、Fastener Pattern Assistance、Sheet Metal Stamp on Bend、UV Unwrapping、Sketch Relations for Multiple Entities、重建并增加色彩支持的 E57 大规模点云导入，以及向后兼容两个主版本的 Save to Version。
+- 2027  CAD 与平台体验协同改进：为配合平台连接并响应高频客户诉求，SOLIDWORKS 2027 在平台侧简化应用检索界面、推出允许同一文件映射进多个书签集合的 Content Explorer（突破传统 Windows 文件夹单路径限制），并由 AURA 与 LEO 提供 AI-assisted 随行操作指导；在桌面端引入 Background Drawing Update（后台更新工程图不阻塞建模）、Performance Assistant（综合评估与紧固件简化）、Expanded Command Cancellation、Large Design Review Edit & Save Optimization、Fastener Pattern Assistance、Sheet Metal Stamp on Bend、UV Unwrapping、Sketch Relations for Multiple Entities、重建并增加色彩支持的 E57 大规模点云导入，以及向后兼容两个主版本的 Save to Version。
 
 #### 4. Q3 2026 业绩表现与增长结构
 
@@ -85,7 +85,7 @@ origin_domain: "other"
 | 入门免费配额 | 随许可功能内置使用，无单独额度限制 | 一次性 2,100 枚（SOLIDWORKS Design 2,000 + 3DSwymer 100），不续期 |
 | 当前成熟度与限制 | 已全面商用，功能局限在辅助指令与局部操作 | 仍处 Early Access；严禁抓客户数据训练，开箱高精度依赖后续私域微调 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Blue Tokens 代表工业 CAD 软件在“高算力云端 Agentic 工作流”上的增量货币化实验，属于既有席位订阅之上的双层叠加收费（基础桌面功能维持原许可计费，未改成全量按次计费）；但受制于 12 个月清零与自动续费的刚性条款、单次调用扣费透明度缺失、仅覆盖 25 国公有云的准入限制，以及“禁用客户数据训练”带来的早期参数化生成精度上限，Blue Tokens 短期内的主要商业作用是配合 Content Explorer 等改版牵引 800 万桌面存量客户接入 3DEXPERIENCE 平台（支撑平台软件 +25% 与云软件 +14% 增速），距离成为独立且可预测的营收支柱仍有待单次价目透明化与企业私域微调落地。
 

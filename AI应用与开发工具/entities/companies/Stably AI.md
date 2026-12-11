@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Stably AI GitHub 官方组织 Stably AI 母公司官网（YC W22）
+- 定位与说明：Stably AI GitHub 官方组织 Stably AI 母公司官网（YC W22）
 - 关联账号与官方入口：
   - GitHub（Stably AI (GitHub)）：[账号主页](https://github.com/stablyai) · 登记对象 `digest-publisher-8af5783dc7adeaaa697ed083` — Stably AI GitHub 官方组织
   - Official Site（Stably AI）：[机构／作者主页](https://stably.ai/) · 登记对象 `digest-publisher-5a5db9cea4792126dff544cc` — Stably AI 母公司官网（YC W22）
@@ -59,7 +59,7 @@
   > Chat UI (native chat) — Orca Docs Orca 145k Plugins Download Search docs ⌘ K Start Here What is Orca? — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
 

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/a8da6d726b085704925d10e26163961ac81e961fe062be0ba5972ea9281dfb91) · 固定材料版本 `digest-material-a8da6d726b085704925d10e26163961ac81e961fe062be0ba5972ea9281dfb91@1` · [一手原站](https://www.inspatio.com/blog/introducing-topos)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==InSpatio（影溯）3D 世界模型与空间仿真技术栈是什么（核心定义）==：InSpatio 是一套面向空间智能（Spatial Intelligence）与具身 AI 仿真的三维基础设施（Infrastructure），通过逐帧条件扩散模型（Diffusion Models）与蒸馏框架（InSpatio-WorldFM）、几何与外观双分支解耦的无位姿前馈 3D Gaussian Splatting 框架（QuerySplat）以及可交互与可仿真（Interactive & Simulatable）的对象级世界模拟器（Topos），将单目/多目图像、视频、LiDAR 与无人机航拍数据转化为低延迟、可编辑的三维空间环境，旨在缓解 3D 训练数据稀缺及视频扩散世界模型交互延迟高、长程几何漂移的瓶颈。
+- ==InSpatio（影溯）3D 世界模型与空间仿真技术栈是什么（定义）==：InSpatio 是一套面向空间智能（Spatial Intelligence）与具身 AI 仿真的三维基础设施（Infrastructure），通过逐帧条件扩散模型（Diffusion Models）与蒸馏框架（InSpatio-WorldFM）、几何与外观双分支解耦的无位姿前馈 3D Gaussian Splatting 框架（QuerySplat）以及可交互与可仿真（Interactive & Simulatable）的对象级世界模拟器（Topos），将单目/多目图像、视频、LiDAR 与无人机航拍数据转化为低延迟、可编辑的三维空间环境，旨在缓解 3D 训练数据稀缺及视频扩散世界模型交互延迟高、长程几何漂移的瓶颈。
 - 背景与归属：主体为 InSpatio（影溯），官网强调研发融合 Generative AI、Diffusion Models、Computer Graphics 与 3D 视觉跨学科人才（Interdisciplinary Talent）；创始人章国锋（Guofeng Zhang）为浙江大学（ZJU）CAD&CG 国家重点实验室（State Key Laboratory）教授（Professor）、国家杰青（National Outstanding Youth Scholar）、ISMAR 最佳论文奖（ISMAR Best Paper Award）及全国百篇优博（National Excellent Doctoral Dissertation）获得者，并曾任商汤科技（SenseTime）首席科学家（Chief Scientist），主导 SenseMARS Mixed Reality Platform 研发与百余商业场景部署；联合创始人刘浩敏（Haomin Liu）获 ZJU 博士学位，曾任 SenseTime 研究总监（Research Director），在 Apple ARKit 与 Google ARCore 推出前数年研发出全球首个商用移动 SLAM 方案，并主导商汤 3D 生成基座模型 StarGen。核心研发团队汇集 ZJU CAD&CG、SenseTime 3D 视觉与混合现实团队及来自清华大学（Tsinghua University）、北京大学（Peking University）、牛津大学（Oxford）与剑桥大学（Cambridge）等海内外高校成员，其中 QuerySplat 论文由 InSpatio Research 与北京航空航天大学虚拟现实技术与系统全国重点实验室、ZJU CAD&CG 联合署名。
-- 核心实证与边界：现有实证集中在渲染帧率与新视角合成指标——[InSpatio-WorldFM](https://arxiv.org/abs/2603.11911) 在 512×512 分辨率下经 2 步 DMD 蒸馏后在单张 H 系列 GPU 达约 25 FPS、在消费级 RTX 4090 达 10 FPS；[InSpatio-World 1.0](https://www.inspatio.com/models/world)（1.3B 参数）在 2026 年 7 月 9 日口径的 WorldScore-Dynamic 实时向榜单居首并在单 GPU 达 24 FPS（官网明确说明该分数仅属 1.0，不代表 1.5）；[QuerySplat](https://arxiv.org/abs/2608.01186) 在 DL3DV-Evaluation 基准上无需相机位姿即实现较最优无位姿基线平均 +2.30 dB PSNR 提升，在单张 NVIDIA H200 上 4 视角推理耗时 0.949 秒（峰值显存 9.436 GiB）。技术与商业边界同样明确：InSpatio-WorldFM §4.1 自述存在动态内容薄弱、依赖离线多视角/全景模型导致的在线运动边界、以及无帧间时序约束造成的交互帧抖动；QuerySplat 扩至 300 视角时单次前向推理增至 255.725 秒（40.773 GiB）且受固定查询数量预算限制；[Topos](https://www.inspatio.com/blog/introducing-topos) 仍处 Beta / Early Access 阶段，官网仅展示对象分割与基础碰撞属性规划，公开资料均未披露摩擦系数、可变形阻尼与关节惯量校准验证报告，亦未披露具身数采工厂产能、单位小时成本核算、分级验收标准及真机策略迁移（Sim-to-Real）成功率对比实验。
+- 实证与边界：现有实证集中在渲染帧率与新视角合成指标——[InSpatio-WorldFM](https://arxiv.org/abs/2603.11911) 在 512×512 分辨率下经 2 步 DMD 蒸馏后在单张 H 系列 GPU 达约 25 FPS、在消费级 RTX 4090 达 10 FPS；[InSpatio-World 1.0](https://www.inspatio.com/models/world)（1.3B 参数）在 2026 年 7 月 9 日口径的 WorldScore-Dynamic 实时向榜单居首并在单 GPU 达 24 FPS（官网明确说明该分数仅属 1.0，不代表 1.5）；[QuerySplat](https://arxiv.org/abs/2608.01186) 在 DL3DV-Evaluation 基准上无需相机位姿即实现较最优无位姿基线平均 +2.30 dB PSNR 提升，在单张 NVIDIA H200 上 4 视角推理耗时 0.949 秒（峰值显存 9.436 GiB）。技术与商业边界同样明确：InSpatio-WorldFM §4.1 自述存在动态内容薄弱、依赖离线多视角/全景模型导致的在线运动边界、以及无帧间时序约束造成的交互帧抖动；QuerySplat 扩至 300 视角时单次前向推理增至 255.725 秒（40.773 GiB）且受固定查询数量预算限制；[Topos](https://www.inspatio.com/blog/introducing-topos) 仍处 Beta / Early Access 阶段，官网仅展示对象分割与基础碰撞属性规划，公开资料均未披露摩擦系数、可变形阻尼与关节惯量校准验证报告，亦未披露具身数采工厂产能、单位小时成本核算、分级验收标准及真机策略迁移（Sim-to-Real）成功率对比实验。
 
 > 口径与利益披露：本导读全部事实与数据均核自 [InSpatio 官网](https://www.inspatio.com/)（含 [关于页](https://www.inspatio.com/about)、[Topos 博客](https://www.inspatio.com/blog/introducing-topos)、[InSpatio-World 1.5 说明页](https://www.inspatio.com/models/world)、[Topos-Lite 开源研究页](https://topos-lite.inspatio.com/opensource.html)）及机构团队署名的 arXiv 预印本（[arXiv:2603.11911v3](https://arxiv.org/abs/2603.11911)、[arXiv:2608.01186v1](https://arxiv.org/abs/2608.01186)），属研发主体自披露的技术白皮书、开源代码说明与自测基准结果，尚缺乏独立第三方物理仿真审计与下游机器人本体真机评测对照。
 
@@ -45,7 +45,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.12 · Figure 8: Qualitative results of InSpatio-WorldFM. Across observations at varying vi…](assets/auto_pdf_a8da6d72_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 逐帧生成世界模型架构：[InSpatio-WorldFM](https://arxiv.org/abs/2603.11911)（2026-03-04 发布、2026-05-06 更新 v3）采用逐帧独立推理的 Frame Model 范式替代依赖时间窗口双向注意力的视频扩散模型，以降低交互延迟并抑制长程结构漂移。
    - 三阶段训练管线：Stage I 选用兼顾生成质量与吞吐效率的 PixArt-Sigma（Diffusion Transformer）作图像先验基座；Stage II 中间训练在宽度维度将目标噪声潜变量、目标视角点云投影渲染（显式 3D 锚点）与最近参考帧（隐式神经记忆）直接拼接，全部通过自注意力层交互，并采用 Projected Relative Positional Encoding（PRoPE）将相机投影矩阵直接注入注意力 Query 与 Key/Value 的线性变换（结合 2D 旋转位置编码），论文比较表明其收敛速度与视角控制稳定性优于加性 Plücker 射线嵌入与纯 MLP 参数注入；Stage III 后训练采用 Distribution Matching Distillation（DMD）压缩采样步数。
@@ -71,7 +71,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | [QuerySplat](https://arxiv.org/abs/2608.01186) | 无位姿前馈 3DGS 重建；任意视角未标定图像 | 冻结 VGGT-Omega 先验 + 几何/外观双分支查询解码 + 渐进扩至 8,192 查询 | DL3DV 均值超最优无位姿基线 +2.30 dB；H200 上 4 视角 0.949 秒 / 9.436 GiB | 300 视角聚合耗时 246.115 秒（总 255.725 秒），固定查询数受限超大场景 |
 | [Topos](https://www.inspatio.com/blog/introducing-topos) | 对象级交互 3D 世界模拟器；单/多图、视频、LiDAR、无人机 | 场景重建生成 + 对象单体化分割对齐 + 碰撞/可移动/可接触属性 | 官网提供 Wood/Garden/Plantroom/Cyberpunk 等浏览器端交互演示 | 处 Beta 阶段，缺摩擦系数、柔性形变与关节惯量校准及 Sim-to-Real 实验 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，InSpatio 在「低延迟实时帧渲染（WorldFM 10–25 FPS）」与「无位姿稀疏视角快速 3DGS 重建（QuerySplat 4 视角 0.949 秒）」两项底层视觉能力上已给出清晰且可复现的学术验证，但其当前技术栈的直接产出重心仍是高保真三维场景资产与视觉漫游底座；从视觉级 3D 重建跨越到可替代真机遥操作数采的具身仿真基础设施，中间仍横亘着物理动力学参数校准（接触摩擦、柔性形变与关节惯量）、长程动态交互稳定性（克服 WorldFM 帧抖动与离线记忆边界）以及大场景扩展开销（QuerySplat 百视角聚合瓶颈）三道尚未公开实证的工程关卡，后续判断应锚定 Topos Beta 测试中的物理引擎校验数据与第三方本体厂商的真机迁移对比实验。
 

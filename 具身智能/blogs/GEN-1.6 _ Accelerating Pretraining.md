@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3) · 固定材料版本 `digest-material-472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3@1` · [一手原站](https://generalistai.com/blog/gen-1.6)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==GEN-1.6 是什么（核心定义）==：Generalist AI 发布的最新一代物理基础模型与预训练引擎迭代成果，通过算法与架构协同优化改进物理经验数据的训练动态（Training Dynamics），在保留单次演示上下文学习（One-Shot In-Context Learning）能力的基础上，大幅压缩从零预训练的算力与时间门槛并显著提升多模态长上下文记忆召回率。
+- ==GEN-1.6 是什么（定义）==：Generalist AI 发布的最新一代物理基础模型与预训练引擎迭代成果，通过算法与架构协同优化改进物理经验数据的训练动态（Training Dynamics），在保留单次演示上下文学习（One-Shot In-Context Learning）能力的基础上，大幅压缩从零预训练的算力与时间门槛并显著提升多模态长上下文记忆召回率。
 - 背景与归属：发布主体为具身基础模型公司 Generalist AI（2024 年创立于加州圣马特奥，联合创始人 Pete Florence、Andy Zeng、Andrew J. Barry），本篇原文于 2026-12-08 刊载于官方研究博客 generalistai.com/blog/gen-1.6，目前面向 Early Access Partners 开放并启动 API Waitlist 申请；可对照库内已建档的 GEN-0（2025-11-04）、GEN-1（2026-04-02）、GEN-1.5（2026-08-19）及 Kathleen Brandes 于 Modal Runtime 2026 披露的百万小时数据基建演讲。
-- 核心实证与边界：官方披露 GEN-1.6 达成 71 倍预训练算力效率倍增（71x pretraining compute efficiency multiplier），从零训练仅需 GEN-1.5 约 1.4% 的算力与 1 天壁钟时间（对比此前约 8 个月连续预训练周期）即可在性能上超越 GEN-1.5；在未见物理任务（Unseen Physical Tasks）上平均误差比 GEN-1.5 降低 15%，具备 3.2 倍多模态记忆容量（3.2x more multimodal memory），并在长上下文记忆召回（“needle in a haystack”任务）首次达到 99% 成功率（前代模型仅 20%）。此外，页面内嵌图表脚本（error-plot.js）披露的固定留出验证集下一动作预测误差（Next Action Prediction Error）由 GEN-0 的 0.016211、GEN-1 的 0.012317、GEN-1.5 的 0.009395 降至 GEN-1.6 的 0.006747（较 GEN-1.5 再降 28.2%）。实证边界在于这篇 1 分钟简讯未公开算法/架构修改细节、参数量、绝对 GPU-hours/FLOPs 分母以及“未见物理任务”与“needle in a haystack”的具体评测集构成与失败分布。
+- 实证与边界：官方披露 GEN-1.6 达成 71 倍预训练算力效率倍增（71x pretraining compute efficiency multiplier），从零训练仅需 GEN-1.5 约 1.4% 的算力与 1 天壁钟时间（对比此前约 8 个月连续预训练周期）即可在性能上超越 GEN-1.5；在未见物理任务（Unseen Physical Tasks）上平均误差比 GEN-1.5 降低 15%，具备 3.2 倍多模态记忆容量（3.2x more multimodal memory），并在长上下文记忆召回（“needle in a haystack”任务）首次达到 99% 成功率（前代模型仅 20%）。此外，页面内嵌图表脚本（error-plot.js）披露的固定留出验证集下一动作预测误差（Next Action Prediction Error）由 GEN-0 的 0.016211、GEN-1 的 0.012317、GEN-1.5 的 0.009395 降至 GEN-1.6 的 0.006747（较 GEN-1.5 再降 28.2%）。实证边界在于这篇 1 分钟简讯未公开算法/架构修改细节、参数量、绝对 GPU-hours/FLOPs 分母以及“未见物理任务”与“needle in a haystack”的具体评测集构成与失败分布。
 
 > 口径与利益披露：本材料为 Generalist AI 官网一手官方博客公告（配合 API Waitlist 开放与招聘入口），公司已完成超 \$6.5 亿融资且估值达 \$30 亿，公告正文仅 1 分钟阅读长度，未附带技术报告 PDF、消融实验表或开源权重，属于对外阶段性能力里程碑宣告。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 预训练效率 71 倍跃迁与四代验证集误差曲线（含前端隐藏曲线数据）
 
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | GEN-1.5（2026-08-19） | 0.9395 × 10^-2 | 8 个月近 1,000,000 小时数据预训练（10 PB AV1）；3–12 秒单次演示零梯度 One-Shot；长上下文记忆约 20% | 未披露零梯度提示在透明/柔性物体与盲插公差下的失效边界 |
 | GEN-1.6（2026-10-20 节点 / 2026-12-08 公开） | 0.6747 × 10^-2 | 71 倍预训练效率（1.4% 算力、1 天超 GEN-1.5）；未见任务误差降 15%；3.2 倍多模态记忆、长上下文召回 99% | 未披露具体算法架构改动、绝对 GPU-hours 与记忆评测协议 |
 
-### 核心观点
+### 观点
 
 - ==观点==：==GEN-1.6 的核心信号在于 Generalist AI 的瓶颈正从“如何跨洋搬运 100 PB 视频数据”转向“用预训练算法与架构效率换取天级实验迭代周期，并用长上下文多模态记忆补齐短视域 One-Shot 策略的短板”==；本工作台推断，71 倍算力效率让其在不扩建硬件的前提下把每次重训试错从数月压缩到天级，真正决定其商业护城河能否兑现，仍取决于后续 Early Access Partners 反馈中 99% 长上下文记忆能否稳定转化为真实多工序工业产线成功率（以及官方何时披露可审计的独立基准测试集）。
 

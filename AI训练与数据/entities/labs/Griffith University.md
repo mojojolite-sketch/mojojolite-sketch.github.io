@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBench。
+- 定位与说明：• 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBench。
 - 关联账号与官方入口：
   - 机构官网（Griffith University）：[机构／作者主页](https://www.griffith.edu.au/) · 登记对象 `digest-publisher-a65e54bc5ac356fde1da97e9` — • 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBench。
 
@@ -25,7 +25,7 @@
   > ## H1: Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures Abstract Detectors of alignment failures screen deployed language models and score alignment benchmarks. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

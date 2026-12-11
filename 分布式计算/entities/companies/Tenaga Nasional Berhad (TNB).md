@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：马来西亚国家电网运营商与算力供电核心审批方。
+- 定位与说明：马来西亚国家电网运营商与算力供电核心审批方。
 - 关联账号与官方入口：
   - TNB Official Site（Tenaga Nasional Berhad (TNB)）：[机构／作者主页](https://www.tnb.com.my/) · 登记对象 `digest-publisher-6cda93aa165eeb150e0795ad` — 马来西亚国家电网运营商与算力供电核心审批方。
 
@@ -37,7 +37,7 @@
   > 2. Thailand: BOI Approvals, September 4 Pause on 166 Projects, and Category 9 LNG Cost Internalization - BOI Approval Surge (H1 2026): Thailand's Board of Investment (BOI) approved 88 data centre and cloud projects in H1 2026. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
 

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 [本地原件归档](../../../raw/a7a696529d4ac8807ab806a81c72adf7d6d82be02af7dce97171507461de7170) · 固定材料版本 `digest-material-a7a696529d4ac8807ab806a81c72adf7d6d82be02af7dce97171507461de7170@1` · [一手原站](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai)
 
-- ==物理 AI 三层数据移动架构是什么（核心定义）==：本文把具身智能的系统瓶颈从单一算力 FLOPS 与模型参数转回决定控制生死的「三层数据移动网络」：机器内部每跳受最坏情况延迟、链路纳秒级重传与功能安全（ISO 26262 ASIL / IEC 61508 SIL）约束；机—云间受限于单车每小时 4–5 TB 原始流无法全量回传，需占用端侧算力做低置信度/安全接管筛选并通过 UN R156 / ISO 24089 签名 OTA 下发；AI 工厂内依靠 UALink 200G（3nm）、Ultra Ethernet 与 ESUN 支撑千卡无损同步。
+- ==物理 AI 三层数据移动架构是什么（定义）==：本文把具身智能的系统瓶颈从单一算力 FLOPS 与模型参数转回决定控制生死的「三层数据移动网络」：机器内部每跳受最坏情况延迟、链路纳秒级重传与功能安全（ISO 26262 ASIL / IEC 61508 SIL）约束；机—云间受限于单车每小时 4–5 TB 原始流无法全量回传，需占用端侧算力做低置信度/安全接管筛选并通过 UN R156 / ISO 24089 签名 OTA 下发；AI 工厂内依靠 UALink 200G（3nm）、Ultra Ethernet 与 ESUN 支撑千卡无损同步。
 - 背景与归属：中文稿源自半导体平台 AISilicon（2026-10-28）编译，上游实为 EDA 与接口 IP 厂商 Cadence Design Systems 供稿人 Ray Davtyan 于 2026-10-22 在 Cadence SoC & IP 博客与 Semi IP Hub 同步发表的第一方架构阐述；文章核心商业目的在于将多供应商互连拼装风险归因于系统复杂度，从而推销 Cadence 全栈接口 IP 与 Chiplet 打包方案。
-- 核心实证与边界：文章系统梳理了机内控制实时性、车载边缘数据筛选及千卡互连同步的工程约束，但本工作台核查指出，作为上游 IP 卖方软文，其论述明显服务于商业打包推广——车规级功能安全与 AI 工厂开放互连标准在真实机器人量产部署中，短期内均面临显著的硬件成本溢价与生态割裂边界。
+- 实证与边界：文章系统梳理了机内控制实时性、车载边缘数据筛选及千卡互连同步的工程约束，但本工作台核查指出，作为上游 IP 卖方软文，其论述明显服务于商业打包推广——车规级功能安全与 AI 工厂开放互连标准在真实机器人量产部署中，短期内均面临显著的硬件成本溢价与生态割裂边界。
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 1. 第一张网·机器内部（控制链而非普通数据管）：传感器侧摄像头、雷达、激光雷达经 MIPI CSI-2、汽车级 SerDes 或区域控制器汽车以太网进入计算模块；模块内 CPU、NPU 与内存通过片上互连、LPDDR 以及日渐兴起的 UCIe 小芯片（Chiplet）片间总线通信；外部存储与加速卡走 PCIe（PCI Express）与 CXL（Compute Express Link）；最终由时间敏感网络（TSN）以太网、机器人常见 EtherCAT 或低速 CAN 总线以亚毫秒同步精度驱动人形平台 30–40 个伺服轴。每跳由三项铁律支配：
    - 最坏情况延迟（Worst-case latency）：控制回路不在乎平均延迟，只在乎最慢一帧或制动指令能否在截止时间前到达；TSN 通过统一时钟与时隙预留防止刹车包排队在相机帧之后，PCIe、LPDDR 与 UCIe 亦需有界可预测延迟。
@@ -53,7 +53,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 | 机—云数据回流与 OTA 网 | 端侧置信度/影子筛选、场站 Wi-Fi、USB4 有线口、签名灰度回滚 | 自动驾驶原始流 4–5 TB/小时（对比具身双目 AV1 约 16 GB/小时）；车规强制 UN R156 与 ISO 24089 | 边推理边做 Triage 争夺端侧算力与功耗包络；机器人车队缺强制 OTA 法规倒逼，各厂安全规范参差 |
 | AI 工厂训推集群网 | Scale-up（UALink 200G / ESUN）+ Scale-out（Ultra Ethernet 1.6T）+ SerDes PHY | 3nm UALink 200G 实硅 IP；基于信用流控 + 链路级重试消除集合通信阻塞与头部损耗 | UALink 与 ESUN 仅服务非 NVLink 开放生态或云厂自研芯片；当前多数具身实验室仍租用 NVIDIA H100/B200 集群 |
 
-### 核心观点
+### 观点
 - ==观点==：==Cadence（Ray Davtyan）提出的「机器内最坏延迟决定物理安全、机—云端侧 Triage 决定模型迭代速率、集群无损互连决定大模型训练利用率」三网协同框架，准确抓住了物理 AI 从单机演示迈向千台级车队后的底层半导体瓶颈==；但在具身机器人尚未出现百万台级自研专用 ASIC 之前，Cadence 所推销的车规级 ASIL/SIL 全栈安全接口 IP 与预验证 Chiplet 平台在商业机器人端仍超前于当前客户愿意支付的 BOM 预算（主流仍停留在 Jetson Orin/Thor 等通用模组），短期真实放量支撑主要在智能驾驶 SoC 与非英伟达阵营云端 AI 集群（UALink/1.6T ESUN）。
 
 ---

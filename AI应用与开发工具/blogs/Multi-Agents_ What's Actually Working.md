@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 [本地原件归档](../../../raw/bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088) · 固定材料版本 `digest-material-bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088@1` · [一手原站](https://cognition.com/blog/multi-agents-working)
 
 - 口径与利益：本文为 Cognition 联合创始人 Walden Yan 于 2026-04-22 在 [Cognition 官方博客](https://cognition.com/blog/multi-agents-working) 发表的阶段复盘（距前作 [《Don’t Build Multi-Agents》](Don%E2%80%99t%20Build%20Multi-Agents.md) 约 10 个月），旨在为 Devin、Devin Review、Windsurf 与自研 SWE 模型家族建立多代理工程架构信誉。本工作台穿透核验了文中 14 条关键外链中的 8 篇（8/14）一手原文，包括 Cognition [SWE-1.5](https://cognition.com/blog/swe-1-5) 与 [SWE-1.6](https://cognition.com/blog/swe-1-6) 发布稿、[Anthropic《The advisor strategy》（2026-04-09）](https://claude.com/resources/articles/the-advisor-strategy)、[Anthropic《Building a C compiler》（2026-02-05）](https://www.anthropic.com/research/building-c-compiler)、[Cursor《Scaling long-running autonomous coding》（2026-01-14）](https://cursor.com/blog/scaling-agents) 及 [Chroma《Context Rot》（2025-07-14）](https://www.trychroma.com/research/context-rot)，另有 [Cognition 企业档案](../entities/companies/Cognition.md) 与 [Conductor 导读](Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起干活.md) 提供商业化上下文。
-- 核心判断：==2026 年生产级多 Agent 在工业界收敛为「单线程写入 + 多模型外挂智囊」结构（区别于无中心并发写代码的自由群落 unstructured swarms）：用干净短上下文的 Devin Review 对抗长程 Context Rot，用异构前沿模型（Claude + GPT）或逐步补齐自训练的 SWE-1.6 承担 Smart Friend 路由，并通过内部 MCP 让 Manager Devin 执行严格自上而下的 Map-Reduce 委派==。
+- 判断：==2026 年生产级多 Agent 在工业界收敛为「单线程写入 + 多模型外挂智囊」结构（区别于无中心并发写代码的自由群落 unstructured swarms）：用干净短上下文的 Devin Review 对抗长程 Context Rot，用异构前沿模型（Claude + GPT）或逐步补齐自训练的 SWE-1.6 承担 Smart Friend 路由，并通过内部 MCP 让 Manager Devin 执行严格自上而下的 Map-Reduce 委派==。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig1.webp)
@@ -35,7 +35,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、业务切口与核心机制（从单代理到单线程写入多智囊）
+### 一、业务切口与机制（从单代理到单线程写入多智囊）
 
 1. 过去 10 个月（2025-06 至 2026-04）的供需转折：随着模型原生工具调用与自我上下文提炼能力成熟，大型保守企业客户在 Devin 上的使用量于过去 6 个月增长约 8x。这同时制造了「推力」（海量并发代理令管理、规划与 PR 审查成为人工瓶颈，催生 Devin 管理 Devin 与编码-审查自动循环）与「拉力」（随 Opus-class 与 Mythos 级更大模型推高单任务成本，团队迫切需要高低搭配降本）。文中同时点明：构建 Web 浏览器（200k LOC）、C 编译器（100k LOC）或 LLM 训练脚本优化（10k+ 次迭代）之所以适合大量并发，是因为它们具备单一可自动验证的成功标准，而真实商业软件必须规模化人类品味与一致性决策。
 2. 模式一 · 隔离上下文的代码审查循环（The Code-Review-Loop）：
@@ -62,7 +62,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 | API 原生执行器 + 顾问分层工具 | Anthropic (Claude Advisor Tool / Agent Teams) | 单次请求内由 Sonnet/Haiku 主动调用 Opus 顾问共享策划（400–700 Token） | ✅ SWE-bench Multilingual +2.7 pct、降本 11.9%；⚠️ 16 并发全自动写编译器需 20,000 美元高成本且依赖硬性测试集 |
 | Planners-Workers 无锁并发写入 | Cursor (Anysphere) | 放弃早期的互斥锁与乐观并发（20 代理吞吐跌至 2–3 个），改由 Planners 派单、Workers 集中推进 | ✅ 1 周写出 >100 万行代码浏览器与 266K/-193K 行框架迁移；⚠️ 仅凭 CI 与测试驱动，仍需后期大量人工 Review |
 
-### 核心观点
+### 观点
 - ==观点==：多 Agent 工程在 2026 年的真实收敛点在于把「隔离上下文的验证循环（Devin Review）」与「单请求/MCP 内部的跨智囊升级（Smart Friend / Advisor）」做成低耦合协作层，同时将代码写入主干锁在单线程路径上；决定 Cognition 能否守住技术护城河的关键，在于其专有 SWE 模型能否通过强化学习学会精确校准求助时机并维持低延迟高并发。
 
 ---

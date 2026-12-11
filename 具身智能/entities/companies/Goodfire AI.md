@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.5亿美元），开发Ember模型内部编程与神经几何调试平台，2026年10月连发三篇机器人基础模型神经几何与因果干预论文（arXiv:2610.20840 / 2610.20767 / 2610.20750）。
+- 定位与说明：旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.5亿美元），开发Ember模型内部编程与神经几何调试平台，2026年10月连发三篇机器人基础模型神经几何与因果干预论文（arXiv:2610.20840 / 2610.20767 / 2610.20750）。
 - 关联账号与官方入口：
   - 公司官网（Goodfire AI）：[机构／作者主页](https://www.goodfire.ai/) · 登记对象 `digest-publisher-844f3749fd9635988c760722` — 旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.5亿美元），开发Ember模型内部编程与神经几何调试平台，2026年10月连发三篇机器人基础模型神经几何与因果干预论文（arXiv:2610.20840 / 2610.20767 / 2610.20750）。
 
@@ -43,7 +43,7 @@
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
 

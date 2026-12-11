@@ -26,17 +26,17 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/d80e314b6a6e8d423b190d345983dad5b8842ec7aab5ec1246a423986a9ba9c6) · 固定材料版本 `digest-material-d80e314b6a6e8d423b190d345983dad5b8842ec7aab5ec1246a423986a9ba9c6@1` · [一手原站](https://arxiv.org/pdf/2610.17748v2) · [触发线索（Yunfan Jiang）](https://arxiv.org/abs/2610.17748v2)
 
-### 一、业务切口与核心机制
+### 一、业务切口与机制
 
 ![原论文 p.1 · Fig. 1. I3L combines interactive correction with iterative policy refinement. Left: 1…](assets/auto_pdf_d80e314b_fig1.png)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 ![原论文 p.3 · Fig. 2. JoyLo+ correction interface. Motorized arm leaders track policy targets durin…](assets/auto_pdf_d80e314b_fig2.png)
 
-- ==I3L 与 JoyLo+ 核心定义==：I3L（Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation）是面向长程全身移动操作「最后一公里可靠性缺口」的一体化硬件与交互式模仿学习（IIL）系统。硬件端开源低成本可反驱遥操作主手 JoyLo+（自主执行时由电机实时跟随策略关节目标，操作员轻触铜箔电容电极即触发接管并切换至重力补偿顺应模式，配合 JoyCon 同步控制躯干、移动底盘与夹爪）；学习端采用多轮部署—局部纠偏—聚合重训循环（4 轮 HG-DAgger 过滤），仅将主动纠偏帧与初始示教聚合重训，消除复合误差分布偏移。
+- ==I3L 与 JoyLo+ 定义==：I3L（Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation）是面向长程全身移动操作「最后一公里可靠性缺口」的一体化硬件与交互式模仿学习（IIL）系统。硬件端开源低成本可反驱遥操作主手 JoyLo+（自主执行时由电机实时跟随策略关节目标，操作员轻触铜箔电容电极即触发接管并切换至重力补偿顺应模式，配合 JoyCon 同步控制躯干、移动底盘与夹爪）；学习端采用多轮部署—局部纠偏—聚合重训循环（4 轮 HG-DAgger 过滤），仅将主动纠偏帧与初始示教聚合重训，消除复合误差分布偏移。
 - 背景与归属（场景与利益归属）：论文（arXiv:2610.17748v2，2026-10-29 更新）由 Stanford University 团队主导，共一作者包括 Wensi Ai、Christopher Luey，核心作者涵盖 Karthik Dharmarajan、Evans Han、Yunfan Jiang、Stef Ren，并由 Jiajun Wu、李飞飞（Fei-Fei Li）与 Ruohan Zhang（兼署 Northwestern University）联合指导，Jianwen Xie 隶属 Lambda Inc.。真机主力移动操作平台采用星海图（Galaxea AI）R1 Pro 轮式双臂人形（23 维全身指令空间，运行 π0.5 VLA 底座），定点精操作采用 7-DoF Franka Panda（Diffusion Policy, DP），仿真基于 OmniGibson 运行 BEHAVIOR 场景。本文属高校主导的开源系统与算法实证研究，不涉及商业硬件销售绑定，但硬件 BOM 与 83 秒长程任务表现高度依赖特定机械结构与人工盯屏监管条件。
-- Empirical 核心结果与实证边界：在 3 种机器人本体共 8 项任务（29 个标注子任务：2 项 OmniGibson 仿真 Pick-and-Place Strawberries 与 Open Fridge and Pick Up Radio；2 项 Franka 真机 Mug Hanging 与 Peg Insertion；4 项 R1 Pro 真机长程 BEHAVIOR 任务 Prepare Make-Ahead Breakfast Bowls、Boxing Books up for Storage、Make Microwave Popcorn、Turning on Radio，均长约 83 秒、早餐与装箱接近 2 分钟）上，起始底座平均成功率仅 25.6%，经 4 轮共 100 条纠偏轨迹迭代后，8 项任务全部达到 90% 以上（均值 93.9%，提升 +68.3 个百分点），在相同新增 100 条轨迹预算下较纯新增示范（均值 58.3%）领先 +35.6 个百分点；4 项 R1 Pro 真机任务（每项每条件 25 次评测）从平均 15% 跃升至 92%–100%（领先纯示范 +30 个百分点）。同时，Round 1 到 Round 4 平均单集接管次数下降 63.4%、干预帧占比下降 69.5%、单集干预时长缩短 72.0%。实证边界在于：每轮重训仍需从同一初始权重或预训练检查点重启（DP 200k 步、π0.5 40k 步），且作者明确指出目前仅统计主动接管时长，未计入操作员全程监控执行的人力时间；仿真对比中脚本化 Oracle 使用 cuRobo 规划且 R1 Pro 仿真采用了辅助抓取。
+- Empirical 结果与实证边界：在 3 种机器人本体共 8 项任务（29 个标注子任务：2 项 OmniGibson 仿真 Pick-and-Place Strawberries 与 Open Fridge and Pick Up Radio；2 项 Franka 真机 Mug Hanging 与 Peg Insertion；4 项 R1 Pro 真机长程 BEHAVIOR 任务 Prepare Make-Ahead Breakfast Bowls、Boxing Books up for Storage、Make Microwave Popcorn、Turning on Radio，均长约 83 秒、早餐与装箱接近 2 分钟）上，起始底座平均成功率仅 25.6%，经 4 轮共 100 条纠偏轨迹迭代后，8 项任务全部达到 90% 以上（均值 93.9%，提升 +68.3 个百分点），在相同新增 100 条轨迹预算下较纯新增示范（均值 58.3%）领先 +35.6 个百分点；4 项 R1 Pro 真机任务（每项每条件 25 次评测）从平均 15% 跃升至 92%–100%（领先纯示范 +30 个百分点）。同时，Round 1 到 Round 4 平均单集接管次数下降 63.4%、干预帧占比下降 69.5%、单集干预时长缩短 72.0%。实证边界在于：每轮重训仍需从同一初始权重或预训练检查点重启（DP 200k 步、π0.5 40k 步），且作者明确指出目前仅统计主动接管时长，未计入操作员全程监控执行的人力时间；仿真对比中脚本化 Oracle 使用 cuRobo 规划且 R1 Pro 仿真采用了辅助抓取。
 
 ### 二、核心数据核查、工程边界与机制拆解
 
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 在具身遥操与纠偏硬件演化路径中，ALOHA/2、GELLO、Mobile ALOHA、TeleMoMa、JoyLo 与 UME 主要解决静态初始示范采集，而 CR-DAgger（单臂力控手柄）、HACTS、FACTR、RoboCopilot 与 DexHiL 开始探索在策略运行中顺应接管；I3L 的 JoyLo+ 进一步补齐了「电机目标跟随 + 电容零按键接管 + 底盘躯干 23 维全身联动」的完整硬件拼图，并区别于纯离线 BC-Z / DART 路线及 LazyDAgger / SafeDAgger / ThriftyDAgger / HIL-SERL / RECAP / TRANSIC 等交互式基线（含对比 IWR、FlowCorrect、XR-2、HITL-TAMP 等迭代方案）。对星海图 R1 Pro 这类轮式双臂商业本体而言，该实验揭示：即便采用 π0.5 这类预训练 VLA，离线示范在 2 分钟级家务长程任务上的基线成功率也仅 4%–24%，通过「人在回路 HG-DAgger 迭代 × 可随动低成本硬件」推进纠偏分布收敛，其单位轨迹边际效率显著高于继续堆砌初始离线示范（本工作台推断）。
 
-### 核心观点
+### 观点
 - ==观点==：长程全身移动操作跨过 90% 可靠性门槛的核心杠杆在于「迭代式失败分布纠偏（多轮 HG-DAgger）+ 零对齐摩擦的随动接管硬件」，其单位轨迹效率显著高于盲目追加离线示教；但当前方案仍属重监督人工盯屏与每轮全量重训，距离低人工干预的规模化产线自适应仍有工程距离。
 
 ---

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/99cf9ef36e1e68da7d8c5b49db3399d0f4dfdbdd41a9d7953e035bf810f20d0e) · 固定材料版本 `digest-material-99cf9ef36e1e68da7d8c5b49db3399d0f4dfdbdd41a9d7953e035bf810f20d0e@1` · [一手原站](https://lzyang2000.github.io/morphmimic/)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==MorphMimic（Morphology-Conditioned World Model and Policy Sharing Across Humanoids）是什么（核心定义）==：由 Caltech 与 Georgia Tech 联合提出的跨本体人形机器人全身运动追踪框架（基于可微世界模型系统 [SuperMimic](https://lzyang2000.github.io/morphmimic/) 扩展），通过规范关节与刚体映射（Canonical Joints & Tracked Bodies）、显式物理形态描述符（Morphology Descriptor）以及跨本体潜指令对齐（Latent Command Alignment），使 Unitree G1、AgiBot X2 Ultra 与 Booster T2 三款构型、质量、驱动参数与 IMU 安装位姿不同的人形机器人共用同一个可微世界模型（Shared World Model）与同一套全动作/五点追踪策略。
 - 背景与归属：发布方为 California Institute of Technology（Lizhi Yang、Fengze Xie、Yuyang Wang、Yisong Yue、Aaron D. Ames；通讯作者 lzyang@caltech.edu）与 Georgia Institute of Technology（Lu Gan），项目获 The Dow Chemical Company（项目编号 #227027AW）资助，论文、代码与视频演示发布于 [MorphMimic 项目主页](https://lzyang2000.github.io/morphmimic/)。
-- 核心实证与边界：在三款机器人共同训练集交集的 128,786 个动作片段确定性仿真评测中，4 种共享配置（单机 Specialist、共享世界模型 WM、共享策略 P、全统一 Unified）在 6 组机器人–接口组合上的平均归一化回报与单机 Specialist 差距均不超过 0.02（最大差值 0.018，出现在 G1 五点接口：Unified 0.8626 对比 Specialist 0.8807）；Unified 存活率在 X2 Ultra 与 Booster T2 双接口上均达到 99.9% 量级，且在 X2 双接口和 T2 全动作上高于单机 Specialist，其余 3 组差距在 0.12 个百分点以内；3 张 H100 NVL GPU 完成 40,000 次迭代耗时 5 小时 26 分钟（16.3 GPU-hours，3 个单机 Specialist 合计 13.9 GPU-hours）。单本体零样本迁移对照中，G1 Specialist 直接迁往 X2 Ultra 在目标参数下存活率仅 7.7%（全动作）和 17.2%（五点），保留 G1 参数下为 87.7% 和 76.8%；迁往 T2 在各参数下均低于 2.1%（主因 T2 采用躯干 IMU；将其移至腰部偏航连杆后，G1 Specialist 与 WM actor 在 G1 参数下升至 83.4% / 81.5% 与 75.4% / 74.2%，目标参数下为 64.0% / 79.8% 与 67.6% / 66.4%）。真机边界方面，仅在物理 Unitree G1 上以 40,000 迭代 ONNX 共享权重完成舞蹈、行走与 PICO 遥操作（论文 §IV-E 记载遥操作通过五点接口运行，项目页标注口径与此存在待核验差异），AgiBot X2 Ultra 与 Booster T2 真机部署尚待完成；此外 128,786 片段评测全为共同训练集，未对未见第 4 种人形机器人做留出零样本测试，也缺少单独剥离 FiLM 或对齐损失的消融实验。
+- 实证与边界：在三款机器人共同训练集交集的 128,786 个动作片段确定性仿真评测中，4 种共享配置（单机 Specialist、共享世界模型 WM、共享策略 P、全统一 Unified）在 6 组机器人–接口组合上的平均归一化回报与单机 Specialist 差距均不超过 0.02（最大差值 0.018，出现在 G1 五点接口：Unified 0.8626 对比 Specialist 0.8807）；Unified 存活率在 X2 Ultra 与 Booster T2 双接口上均达到 99.9% 量级，且在 X2 双接口和 T2 全动作上高于单机 Specialist，其余 3 组差距在 0.12 个百分点以内；3 张 H100 NVL GPU 完成 40,000 次迭代耗时 5 小时 26 分钟（16.3 GPU-hours，3 个单机 Specialist 合计 13.9 GPU-hours）。单本体零样本迁移对照中，G1 Specialist 直接迁往 X2 Ultra 在目标参数下存活率仅 7.7%（全动作）和 17.2%（五点），保留 G1 参数下为 87.7% 和 76.8%；迁往 T2 在各参数下均低于 2.1%（主因 T2 采用躯干 IMU；将其移至腰部偏航连杆后，G1 Specialist 与 WM actor 在 G1 参数下升至 83.4% / 81.5% 与 75.4% / 74.2%，目标参数下为 64.0% / 79.8% 与 67.6% / 66.4%）。真机边界方面，仅在物理 Unitree G1 上以 40,000 迭代 ONNX 共享权重完成舞蹈、行走与 PICO 遥操作（论文 §IV-E 记载遥操作通过五点接口运行，项目页标注口径与此存在待核验差异），AgiBot X2 Ultra 与 Booster T2 真机部署尚待完成；此外 128,786 片段评测全为共同训练集，未对未见第 4 种人形机器人做留出零样本测试，也缺少单独剥离 FiLM 或对齐损失的消融实验。
 
 > 口径与利益披露：本工作为 Caltech 与 Georgia Tech 的学术研究产出（受 The Dow Chemical Company #227027AW 资助），作者同步公开了论文、项目页与代码入口；真机验证目前仅覆盖 Unitree G1 单机型，AgiBot X2 Ultra 与 Booster T2 真机尚在后续计划中，仿真对比基于作者自建的共同训练片段集。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.7 · Figure 5. MorphMimic on a real Unitree G1. (a) Dance, (b) walking, and (c) teleoperat…](assets/auto_pdf_99cf9ef3_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 - ==统一机器人表征与无位置目标（Common Robot Representation & Position-Free Goals）==：针对三款仿真器均开放的 29 个策略关节（X2 Ultra 与 T2 在策略外另有 2 个头部关节），Canonical Joints 通过关节置换、正负号与角度偏置将原生关节映射到统一运动学槽位，执行器目标（Actuator Targets）从各自默认姿态出发叠加基于力矩上限与比例增益计算的位移（动作尺度 κ_a = 0.25），使单位动作在各关节产生同比例扭矩变化。Tracked Bodies 覆盖骨盆等价刚体（槽位 0）、双腿各 3 刚体、躯干等价刚体（槽位 7）及双臂各 3 刚体。125 维 Morphology Descriptor 拼接对数化驱动参数（动作尺度、k_p、k_d、最大力矩）与几何质量参数（3 款编译模型总质量分别为 G1 33.3 kg、X2 Ultra 43.5 kg、T2 42.0 kg；大腿/小腿长度分别为 (0.341, 0.300)、(0.327, 0.282)、(0.347, 0.336) m；上臂/前臂长度分别为 (0.185, 0.184)、(0.205, 0.203)、(0.218, 0.212) m），并跨平台归一化至 [-1, 1]。参考动作来自 Bones Studio 的 BONES-SEED 数据集及 NVIDIA SOMA Retargeter（120 Hz 重定向后降至 50 Hz 控制率，按 90% 软关节限位与可行性过滤，从 129,398 条源动作生成 128,981 条 X2 与 129,048 条 T2 片段）。Observations（93 维/帧）与全动作目标（67 维/帧）均取 K-frame 窗口（K = 10，全动作输入 670-D），位置目标定义在参考骨盆朝向帧、朝向相对机器人当前躯干锚点，仅依赖机载关节编码器与 IMU 姿态估计即可部署。
 - ==形态条件共享世界模型与想象策略学习（Shared World Model & Imagined Policy Learning）==：MorphMimic 沿用 SuperMimic 的交替训练循环，每款机器人保留独立仿真进程（各 4,096 环境、控制周期 0.02 s / 50 Hz、执行器延迟随机化 0–40 ms）、独立动作库归一化器、1 步预热 RMS 残差尺度及重放缓冲区，对共享权重执行跨进程梯度平均与 Adam 更新。共享世界模型接收 472 维输入（含 33 维随机化上下文：足底摩擦、编码器偏置、质心偏移，以及 125 维形态描述符），在骨盆局部坐标系下以 Hm-step 自回归（H_m = 8 步）预测状态残差，并配有基于锚点高度误差（阈值 0.25 m）与倾斜误差（阈值 0.8）的单调终止头。策略更新通过 32 步冻结世界模型想象展开（折扣因子 γ = 0.99，单步最大奖励 0.1）将梯度回传至共享运动编码器（输出 32 维潜变量）与共享解码器；解码器除拼接形态描述符外，还通过 FiLM（Feature-wise Linear Modulation，初始调制权重为零）逐层调制隐层特征，而训练期评论家网络（Critic）额外读取相对机器人当前锚点的参考位置并裁剪目标于最大折现回报。
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | Five-point | Shared-WM / Shared-Policy | 99.720% / 0.8681（WM）；99.769% / 0.8781（P） | 99.851% / 0.8788（WM）；99.847% / 0.8855（P） | 99.875% / 0.8979（WM）；99.766% / 0.8976（P） | 共享 WM 下 G1 迁移至 T2 移 IMU 后达 67.6%（目标）/ 74.2%（G1 参数） |
 | Five-point | G1 单机零样本迁移（目标参数 / G1 参数） | – | 17.2% / 0.264；76.8% / 0.401 | 2.6% / 0.047；2.1% / 0.027 | 未见躯干 IMU 与跨本体参数差异导致 T2 零样本失效 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，MorphMimic 验证的关键工程命题是「同源重定向 + 规范关节/局部朝向表征 + 形态条件可微世界模型」能够在多款结构相近的双足人形机器人之间以低于 0.02 的回报代价共享动力学模型与潜在动作空间，但该结果尚不能外推为对未见第 4 本体的零样本泛化能力（128,786 片段全为共同训练集交集，且缺少 FiLM 与对齐损失独立消融）；跨本体部署真正的工程门槛集中在传感器物理安装差异（如 T2 躯干 IMU 导致未共训策略存活率从 81–83% 量级跌至 2.1% 以下）与底层执行器 PD/力矩标定，在 AgiBot X2 Ultra 与 Booster T2 的真机验证落地前，这套统一策略的跨硬件可迁移性仍只完成仿真与 Unitree G1 单机侧的半程检验。
 

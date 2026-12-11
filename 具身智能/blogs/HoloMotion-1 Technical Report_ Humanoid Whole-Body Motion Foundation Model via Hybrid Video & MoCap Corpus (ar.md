@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa) · 固定材料版本 `digest-material-4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa@2` · [一手原站](https://arxiv.org/abs/2605.15336)
 
-### 一、 场景与利益标注及一手技术报告身份穿透
+### 一、场景与利益标注及一手技术报告身份穿透
 
-- ==HoloMotion-1 是什么（核心定义）==：HoloMotion-1 是地平线（Horizon Robotics）推出的人形机器人全身运动控制基座模型，通过混合高精度光学动捕（MoCap）与野外单目人类视频提取的 3D 运动轨迹，经运动学重定向、仿真物理可行性过滤与 Sparse MoE 因果自回归 Transformer 训练，缓解传统全身追踪在“数据规模与端侧推理延迟”之间的容量冲突。
+- ==HoloMotion-1 是什么（定义）==：HoloMotion-1 是地平线（Horizon Robotics）推出的人形机器人全身运动控制基座模型，通过混合高精度光学动捕（MoCap）与野外单目人类视频提取的 3D 运动轨迹，经运动学重定向、仿真物理可行性过滤与 Sparse MoE 因果自回归 Transformer 训练，缓解传统全身追踪在“数据规模与端侧推理延迟”之间的容量冲突。
 - 背景与归属：场景与利益标注：本文由地平线（Horizon Robotics，港股代码 9660.HK，含 Zhihao Sun 等研究者）具身智能团队发布（`arXiv:2605.15336`），并同步在 GitHub 开源 `HorizonRobotics/HoloMotion` 全身运动控制训练框架与 `HorizonRobotics/EmbodiedGen` 生成式 3D 物理仿真资产引擎。作为车载智驾芯片（征程系列）向具身计算平台（地瓜机器人 / RDK 系列）延伸的芯片与算法供应商，地平线开源人形全身运控基座的商业诉求在于降低宇树 Unitree G1 等下游本体厂商的策略开发门槛，确立自身在具身端侧算力与基础模型工具链中的生态卡位。
-- Empirical 核心结果与实证边界：报告在宇树 Unitree G1（29-DoF）等平台汇报了全局跟踪误差降低 41%、100Hz 级实时推理与零样本真机迁移表现，引入野外视频语料后分布外（OOD）动作集追踪存活率由约 56.4% 提升至 91.8%。实证边界在于：单目人类视频 3D 重建存在米级累计漂移与深度尺度歧义，策略高度依赖混合语料清洗过滤率、仿真器特权物理奖励及局部根坐标系对齐（跳过仿真 RL 过滤直接行为克隆将在真机迅速失衡摔倒），且自由空间运动追踪与强接触交互任务存在物理边界差异。本工作台核查（作者团队、开源仓库与实验设置对账）明细如下：
+- Empirical 结果与实证边界：报告在宇树 Unitree G1（29-DoF）等平台汇报了全局跟踪误差降低 41%、100Hz 级实时推理与零样本真机迁移表现，引入野外视频语料后分布外（OOD）动作集追踪存活率由约 56.4% 提升至 91.8%。实证边界在于：单目人类视频 3D 重建存在米级累计漂移与深度尺度歧义，策略高度依赖混合语料清洗过滤率、仿真器特权物理奖励及局部根坐标系对齐（跳过仿真 RL 过滤直接行为克隆将在真机迅速失衡摔倒），且自由空间运动追踪与强接触交互任务存在物理边界差异。本工作台核查（作者团队、开源仓库与实验设置对账）明细如下：
 
   1. 代码与配套工程矩阵（✅ 核查属实）：论文配套开源仓库 `https://github.com/HorizonRobotics/HoloMotion` 提供了基于 IsaacLab / MuJoCo 的训练与跨仿真器评测管线，支持宇树 Unitree G1（29 自由度 29-DoF）全身运动跟踪；同时联动 `https://github.com/HorizonRobotics/EmbodiedGen` 提供带物理属性（刚体质量、摩擦系数、碰撞网格）的 3D 资产生成与场景构建。
   2. 核心问题定义（✅ 核查属实）：传统人形机器人全身运动追踪（Whole-Body Motion Tracking, WBMT）面临严酷的「数据-容量两难」：一方面，光学动捕数据集（如 AMASS、LAFAN1）精度高但规模仅数十小时且动作类型局限；另一方面，当引入数千小时野外单目人类视频（In-the-Wild Videos）提取 3D 动作时，单目姿态估计的深度抖动、脚底打滑与身体穿模噪声会导致常规稠密 MLP 或小容量网络出现梯度冲突与严重的策略欠拟合。
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ---
 
-### 二、 原文三大核心工程机制拆解与原位物理复核
+### 二、原文三大工程机制拆解与原位物理复核
 
 #### 1. 混合运动语料管线（Hybrid Video & MoCap Corpus）：如何驯服野外视频的物理噪声？
 - 原文机制展开：
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：HoloMotion-1 证明了在人形机器人全身运动控制（WBMT）中，「野外单目视频 3D 重建 + 物理仿真强化学习过滤 + Sparse MoE 时序策略」是突破光学 MoCap 数据枯竭瓶颈的高性价比路径；其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件。但该模型目前解决的是「自由空间全身姿态模仿（Motion Imitation）」，尚未打通带外部未知负载力反馈的灵巧操作（Loco-Manipulation）。
 
 ---

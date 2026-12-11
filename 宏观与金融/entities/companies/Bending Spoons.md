@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Website（Bending Spoons）：[机构／作者主页](https://investors.bendingspoons.com/) · 登记对象 `digest-publisher-84ac2e98544314c3a0f7814b`
 
@@ -56,7 +56,7 @@
   > SEC Form 6-K reporting the closing of Bending Spoons S.p.A.'s private placement of 32.5 million ordinary shares at \$40.00 per share for \$1.30 billion in gross proceeds. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

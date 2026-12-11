@@ -26,17 +26,17 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 [本地原件归档](../../../raw/49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573) · 固定材料版本 `digest-material-49ce94c3013d2b2caf88754c516ea9b27e4385563f67a162687a9bba165d0573@1` · [一手原站](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) · [触发线索（罗正宜）](https://www.youtube.com/watch?v=LAG26MUdH3w)
 
-### 一、业务切口与核心机制
+### 一、业务切口与机制
 
 ![原论文 p.2 · Figure 1: SONIC enables diverse humanoid tasks through a universal control policy tha…](assets/auto_pdf_49ce94c3_fig1.png)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 ![原论文 p.4 · Figure 2: Scaling and benchmarking of SONIC for universal motion tracking. (A to C) E…](assets/auto_pdf_49ce94c3_fig2.png)
 
 - ==演讲核心定义（From Motion Tracking to World Action Models for Humanoids）==：将大规模人体动作追踪（Motion Tracking，以 SONIC 为代表）确立为人型机器人全身运控（Humanoid Whole-Body Control）的可缩放预训练底座——类比语言模型通过规模化下一词预测获得通用表征，全身动作追踪先以海量人类动捕数据习得无需任务奖励工程的物理运动先验，再向上承接 VR 遥操作数据采集与世界动作模型（World Action Models, WAMs）的决策输出，把感知预测转化为真机实时全身执行。
 - 背景与归属（场景与利益归属）：演讲人罗正宜（Zhengyi "Zen" Luo）系 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) Research Scientist 兼 Tech Lead（2025-05 加入），持有 University of Pennsylvania（宾夕法尼亚大学）Computer Science 学士（B.S.，曾师从 Kostas Daniilidis）与 Carnegie Mellon University（CMU）Robotics 硕士及博士学位（M.S. / Ph.D.，导师 Prof. Kris Kitani）。本场报告系 2026-11-18 受邀在母校 [UPenn GRASP Lab](../entities/labs/UPenn%20GRASP%20Lab.md) Fall 2026 GRASP SFI 研讨会（Levine 307，3330 Walnut St, Philadelphia, PA 现场与线上混合）所作主旨演讲。学术分享的同时亦代表 NVIDIA 具身基础模型生态立场（推广 SONIC、GR00T/WAM 与 NVIDIA 仿真/合成数据技术栈），相关自测指标需结合独立基准边界审慎采信。
-- Empirical 核心结果与实证边界：基于 [UPenn GRASP SFI 官方讲座页](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) 与罗正宜个人主页串联的 PHC、HOVER、SONIC、CHIP、GRAIL、CHORD 一手论文摘要，该技术路线已在多套实体指标上形成验证：SONIC 将动作追踪网络从 1.2M 扩展至 42M 参数、在 700 小时动捕数据（100M+ 帧）与 21k GPU 小时下建立通用运动先验并支撑 VLA 自主全身移动操作；GRAIL 生成超 20,000 条虚拟人类-物体交互（HOI）序列并在 Unitree G1 上实现 84% 物体拾取与 90% 爬楼梯真机成功率；CHORD 在 4,739 个双手灵巧任务基准的 1,831 项评测中取得 82.12% 平均成功率与 90.77% 全身操作泛化成功率。实证边界在于：YouTube 原视频（LAG26MUdH3w）触发反机器人验证拦截，讲座现场口述细节与未公开发表的端侧 WAM 机载实测数据尚无法从视频逐字稿核验；同时 GRAIL、CHIP、CHORD 的部分指标取自摘要与团队自有硬件测试，仍缺独立第三方实验室统一复现对照。
+- Empirical 结果与实证边界：基于 [UPenn GRASP SFI 官方讲座页](https://www.grasp.upenn.edu/events/fall-2026-grasp-sfi-zhengyi-zen-luo/) 与罗正宜个人主页串联的 PHC、HOVER、SONIC、CHIP、GRAIL、CHORD 一手论文摘要，该技术路线已在多套实体指标上形成验证：SONIC 将动作追踪网络从 1.2M 扩展至 42M 参数、在 700 小时动捕数据（100M+ 帧）与 21k GPU 小时下建立通用运动先验并支撑 VLA 自主全身移动操作；GRAIL 生成超 20,000 条虚拟人类-物体交互（HOI）序列并在 Unitree G1 上实现 84% 物体拾取与 90% 爬楼梯真机成功率；CHORD 在 4,739 个双手灵巧任务基准的 1,831 项评测中取得 82.12% 平均成功率与 90.77% 全身操作泛化成功率。实证边界在于：YouTube 原视频（LAG26MUdH3w）触发反机器人验证拦截，讲座现场口述细节与未公开发表的端侧 WAM 机载实测数据尚无法从视频逐字稿核验；同时 GRAIL、CHIP、CHORD 的部分指标取自摘要与团队自有硬件测试，仍缺独立第三方实验室统一复现对照。
 
 ### 二、核心数据核查、工程边界与系列工作拆解
 
@@ -51,13 +51,13 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 | 5. 世界模型合成数据 GRAIL | [arXiv:2606.05160](https://arxiv.org/abs/2606.05160)（2026-06） | GRAIL（Generating Humanoid Loco-Manipulation from World Models）先设定已知物体几何、相机参数、度量尺度、环境深度与机器人比例虚拟角色，再用视频世界模型合成 HOI 视频并逆向重建 4D 轨迹，训练物体感知与场景感知追踪器 | ✅ 产出 20,000+ 条序列，零真机采集训练出仅靠第一视角视觉的 Unitree G1 策略，真机拾取 84%、爬楼梯 90%；⚠️ 依赖特权已知 3D 资产与仿真器先验，开放非结构化真实家庭场景泛化能力尚待验证 |
 
 - ⚠️ 视频逐字稿缺口标注（本工作台核查）：YouTube 原始链接 LAG26MUdH3w 在采集时遭遇平台反机器人验证拦截（Sign in to confirm you're not a bot），因此讲座中关于「如何在真实人形机器人机载算力上运行 WAMs」的现场硬件配置、推理频率（Hz）与现场问答未能获取逐字稿；上表结论严格限定于 UPenn GRASP SFI 官方摘要与 6 篇一手论文公开文本，不作口述内容外推。
-- ✅ 核心工程桥接逻辑（本工作台推断）：将 SONIC 拆解为「数据采集桥（VR 遥操作）+ 下肢/全身执行电机（Motor System）」后，上层 WAM（如 NVIDIA GEAR Lab 的 GR00T 2 系列）得以专注于从原始传感器预测环境演化与目标意图，再由 SONIC、CHIP（力顺应）与 GRAIL（地形/物体感知追踪）在底层承接动力学稳定与接触力控，构成清晰的分层具身技术栈。
+- ✅ 工程桥接逻辑（本工作台推断）：将 SONIC 拆解为「数据采集桥（VR 遥操作）+ 下肢/全身执行电机（Motor System）」后，上层 WAM（如 NVIDIA GEAR Lab 的 GR00T 2 系列）得以专注于从原始传感器预测环境演化与目标意图，再由 SONIC、CHIP（力顺应）与 GRAIL（地形/物体感知追踪）在底层承接动力学稳定与接触力控，构成清晰的分层具身技术栈。
 
 ### 三、赛道横向对比与工程定位
 
 在人形机器人「大脑-小脑」分层路线中，以 Figure Helix 或纯端到端 VLA 为代表的一体化高频方案倾向于让单一模型直接吐出低层关节指令，数据效率受限于真机遥操吞吐；而罗正宜与 NVIDIA GEAR Lab 主导的「大规模动作追踪底座（SONIC）+ WAM/VLA 高层决策 + 世界模型/力矩引导合成（GRAIL/CHORD）」分层范式，先通过 700 小时人类动捕建立与具体任务解耦的运动学与动力学基座，再用虚拟世界模型（GRAIL）和物理接触引导（CHORD/CHIP）补齐真机场景交互。该路线的工程优势在于复用人类海量动捕与视频先验、降低真机采集门槛；其主要代价在于层间接口契约设计（例如感知视野、末端力顺应参数与高层动作块频率的耦合）以及机载边缘端同时运行 WAM 预测与全身控制器的算力预算分配。
 
-### 核心观点
+### 观点
 - ==观点==：人形机器人通用控制正在从单一运动模仿走向「大规模全身追踪底座（SONIC）× 世界动作模型（WAM）× 接触/物理生成（CHIP/CHORD/GRAIL）」的明确分层栈；动作追踪底座负责把人类运动先验与动力学稳定性固化为可复用执行层，而商业化瓶颈已转移至带地形感知的力顺应控制与机载低延迟 WAM 推理。
 
 ---

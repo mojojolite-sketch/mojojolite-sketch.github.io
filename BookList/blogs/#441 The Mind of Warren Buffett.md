@@ -25,11 +25,11 @@ origin_domain: "podcast"
 
 [本地原件归档](../../../raw/96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004) · 固定材料版本 `digest-material-96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004@1` · [一手原站](https://www.founderspodcast.com/episodes/441-the-mind-of-warren-buffett) · [触发线索（Founders Podcast）](https://traffic.megaphone.fm/DSLLC7214983936.mp3)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：《#441 The Mind of Warren Buffett》是商业传记播客 Founders Podcast 于 2026-12-10 发布的思想汇编特辑（音频时长 45m30s / 2,730 秒），以「Warren Buffett's ideas in his own words」为主线，围绕护城河优先、机会成本筛选、业务船体优于划桨效率、声誉与尾部风险红线、反官僚组织衰败（ABCs）及内在计分卡六大维度组织 17 个时间戳节点，串联 Warren Buffett 跨越近四十年的资本配置与企业经营准则。
+- ==定义==：《#441 The Mind of Warren Buffett》是商业传记播客 Founders Podcast 于 2026-12-10 发布的思想汇编特辑（音频时长 45m30s / 2,730 秒），以「Warren Buffett's ideas in his own words」为主线，围绕护城河优先、机会成本筛选、业务船体优于划桨效率、声誉与尾部风险红线、反官僚组织衰败（ABCs）及内在计分卡六大维度组织 17 个时间戳节点，串联 Warren Buffett 跨越近四十年的资本配置与企业经营准则。
 - 背景与归属：本期节目由 [David Senra](../entities/people/David%20Senra.md) 主理并发布于 [Founders Podcast](../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Founders%20Podcast.md)（本赛道实体页见 [Founders Podcast](../entities/companies/Founders%20Podcast.md)）及官方单集页 [441-the-mind-of-warren-buffett](https://www.founderspodcast.com/episodes/441-the-mind-of-warren-buffett)。口径与利益披露：节目商业赞助商为 Ramp、AppLovin 与 OpenAI（三者仅作贴片赞助出现，均未作为本期引文或思想研究对象）；David Senra 的商业模式核心是将公开发布的音频转化为付费会员库 Founders Notes 与 Ask Sage 订阅收入，因而官网与 RSS 仅开放带时间戳的引文纲要而锁闭全文逐字稿。
-- 核心实证与边界：本工作台核查确认，官方单集页与 Megaphone RSS 实证仅包含节目元数据（发布日 2026-12-10、时长 45m30s / 2,730 秒、三家商业赞助商）与 17 条精确时间戳原话索引（0:00 至 44:45），覆盖 100% 永久所有权测试、80 亿颗弹珠实验、ABCs 衰败模型与 200 亿美元现金垫（2010 年信）等核心命题；第 441 期完整音频逐字稿及 Founders Notes / Ask Sage 笔记受付费门禁阻断，当前文本渠道不可得（unavailable）。边界方面，本工作台严格不在正文补充任何未公开的音频口述内容，仅将节目单中的 17 条逐字引文通过 [Warren Buffett](../entities/people/Warren%20Buffett.md) 与 [Berkshire Hathaway](../entities/companies/Berkshire%20Hathaway.md) 官方档案站（berkshirehathaway.com）逐一核对至 1985–2014 年历年致股东信及 Owner's Manual 一手原文以还原原始决策语境。
+- 实证与边界：本工作台核查确认，官方单集页与 Megaphone RSS 实证仅包含节目元数据（发布日 2026-12-10、时长 45m30s / 2,730 秒、三家商业赞助商）与 17 条精确时间戳原话索引（0:00 至 44:45），覆盖 100% 永久所有权测试、80 亿颗弹珠实验、ABCs 衰败模型与 200 亿美元现金垫（2010 年信）等核心命题；第 441 期完整音频逐字稿及 Founders Notes / Ask Sage 笔记受付费门禁阻断，当前文本渠道不可得（unavailable）。边界方面，本工作台严格不在正文补充任何未公开的音频口述内容，仅将节目单中的 17 条逐字引文通过 [Warren Buffett](../entities/people/Warren%20Buffett.md) 与 [Berkshire Hathaway](../entities/companies/Berkshire%20Hathaway.md) 官方档案站（berkshirehathaway.com）逐一核对至 1985–2014 年历年致股东信及 Owner's Manual 一手原文以还原原始决策语境。
 
 ### 一、17 条时间戳节点与一手原典溯源图谱
 
@@ -62,7 +62,7 @@ origin_domain: "podcast"
 | 风险与杠杆态度 | 绝不拿家庭与朋友所需去赌不需之物；以现金垫换危机进攻权 | 高自主权换取从零建制速度，但须承受人才二次创业流失窗口 | 借助国家政策性低息信贷与船东预付款推行极高杠杆重资产扩张 |
 | 逐字稿与实证覆盖度 | 音频 45m30s，逐字稿受付费墙阻断，靠 17 条时间戳穿透至 Berkshire 历年一手信件 | 母体访谈 82,508 字符官方 ASR 逐字稿公开，含《The Founders》原著出处核验 | 音频 49m32s，逐字稿受付费墙阻断，靠 #117 历史完整提纲与自传交叉印证 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，剔除励志格言外衣后，Founders #441 真正构成决策护城河的是三条相互咬合的硬约束——在入局前先做「选船大于划桨」的行业结构筛查（1985 年信）、在顺境与流动性泛滥时守住「不冒本金与声誉清零风险」的尾部防线（1991/2000 年信）、以及在组织规模膨胀后持续清除傲慢、官僚与自满（2014 年信 ABCs）；对当今重资本扩张的科技与 AI 平台而言，2010 年信「在他人忙于求生时保持进攻能力」与 2005 年信「短期目标冲突时优先拓宽护城河」的平衡点，取决于资产负债表能否在不依赖持续外部融资的前提下挺过周期反转。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：开源 7B VLA 权重与 OFT 微调仓
+- 定位与说明：开源 7B VLA 权重与 OFT 微调仓
 - 关联账号与官方入口：
   - GitHub（openvla）：[账号主页](https://github.com/openvla) · 登记对象 `digest-publisher-ce65e769e02a144d1419ab1e` — 开源 7B VLA 权重与 OFT 微调仓
 
@@ -47,7 +47,7 @@
   > Figure 1: We present OpenVLA, a 7B-parameter open-source vision-language-action model (VLA), trained on 970k robot episodes from the Open X-Embodiment dataset \[1\]. — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

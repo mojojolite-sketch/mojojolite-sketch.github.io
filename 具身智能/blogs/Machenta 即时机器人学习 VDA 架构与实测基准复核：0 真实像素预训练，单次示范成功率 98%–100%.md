@@ -27,9 +27,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d) · 固定材料版本 `digest-material-db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d@1` · [一手原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md)
 
-- ==Machenta VDA 是什么（核心定义）==：Machenta 提出的 Vision-Demo-Action（VDA）即时机器人学习架构，在预训练期完全依靠仿真器构造跨任务与任务内高随机分布学习「如何从示范推断策略」，部署新任务时仅需 1 次真实示范配合连续图像流端到端输出动作，无需触发权重微调即可跨 6 种本体与 4 类示教接口迁移。
+- ==Machenta VDA 是什么（定义）==：Machenta 提出的 Vision-Demo-Action（VDA）即时机器人学习架构，在预训练期完全依靠仿真器构造跨任务与任务内高随机分布学习「如何从示范推断策略」，部署新任务时仅需 1 次真实示范配合连续图像流端到端输出动作，无需触发权重微调即可跨 6 种本体与 4 类示教接口迁移。
 - 背景与归属：本条目依托无利益绑定的第三方开源工程笔记 `ImChong/Robotics_Notebooks`（2026-11-17 更新），并与 Machenta 官方博客（2026-10-27）及直系学术前作 Instant Policy（[arXiv:2411.12633](https://arxiv.org/abs/2411.12633)）三方交叉审计；底层测试成绩来自 Machenta 官方宣传页，ImChong 与本工作台核查均采用工程可验收视角剥离公关包装。
-- Empirical 核心结果与实证边界：本工作台核查确认，VDA 在 3 项自复位刚体基础任务 1 小时连续压测中记录到积木入碗 74/74（100%）、螺丝刀往返交接 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，后者的 2 次失败源于碰撞与运动学受限，说明策略仍缺少全身主动避障边界；此外截至 2026-11-17 官方未公布任何代码、模型权重、网络参数量、控制频率（Hz）及动作空间细节（且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声），现阶段仅适合作纯仿真上下文学习演示案例，尚不具备工业精密产线可复现交付依据。
+- Empirical 结果与实证边界：本工作台核查确认，VDA 在 3 项自复位刚体基础任务 1 小时连续压测中记录到积木入碗 74/74（100%）、螺丝刀往返交接 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，后者的 2 次失败源于碰撞与运动学受限，说明策略仍缺少全身主动避障边界；此外截至 2026-11-17 官方未公布任何代码、模型权重、网络参数量、控制频率（Hz）及动作空间细节（且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声），现阶段仅适合作纯仿真上下文学习演示案例，尚不具备工业精密产线可复现交付依据。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Instant Policy acquires skills instantly after providing demos at test time…](assets/auto_pdf_db6f49d0_fig1.webp)
@@ -41,7 +41,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.9 · Figure 8: Objects used in the generalisation ex- periment (numbers indicate their usa…](assets/auto_pdf_db6f49d0_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 本条目依托第三方技术社区 `ImChong/Robotics_Notebooks` 对 Machenta 发布的工程向审计笔记（[machenta-instant-robot-learning.md](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md)），并与 Machenta 官方首发博文及前序论文 [Instant Policy](https://arxiv.org/abs/2411.12633) 对账，重点剥离公关叙事、还原「可验收指标与黑盒边界」：
 
@@ -71,7 +71,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | Generalist AI GEN-1.5 | 真实物理交互大规模预训练为主（可接仿真示范提示） | 商业部分披露；公开对比基准细节有限 | 主打 3–12 秒单次物理提示、高频接触操作与工业换线效率；两者测试集不同不可直比 |
 | MolmoAct2（Ai2，2026-05） | 3.3M 具身推理 + 720h 双臂 YAM + 过滤版 DROID/SO100 | 全开源（权重、代码、数据集与 FAST 分词器全公开） | LIBERO 平均 97.2%（Think 版 98.1%），CUDA Graph 均摊 55.79 Hz；局限为仅 3 类训练本体零样本可用 |
 
-### 核心观点
+### 观点
 
 - ==观点==：ImChong/Robotics_Notebooks 对 Machenta VDA 的核心价值判断精准成立——VDA 证明了「纯仿真元学习 + 真实单次示范对齐环境」可以在跨本体简单刚体操作上跑出高稳定性（98%–100% 自复位短程压测），大幅压低换线示范门槛；但在官方开源可复现评估管线或公布控制频率、力反馈接口及第三方长程精密装配测评之前，所有「零微调通用化」宣称均只能划定在「刚体抓取与中低公差整理」实验室原型区，不构成工业产线免适配替代依据。
 

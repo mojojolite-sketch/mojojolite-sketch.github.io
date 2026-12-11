@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，主打全代码底座、MCP接入与血缘审查。
+- 定位与说明：• 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，主打全代码底座、MCP接入与血缘审查。
 - 关联账号与官方入口：
   - 机构官网（Hex）：[机构／作者主页](https://hex.tech/) · 登记对象 `digest-publisher-8bef66db9a8b6adc2404a72f` — • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，主打全代码底座、MCP接入与血缘审查。
 
@@ -41,7 +41,7 @@
   > Today, we’re introducing Hex 4.0 to solve exactly this. It’s the next major version of our platform, built to embrace AI agents and code, with the context and controls necessary to make it actually work for your company at scale. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

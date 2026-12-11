@@ -24,15 +24,15 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 
 [本地原件归档](../../../raw/8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77) · 固定材料版本 `digest-material-8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77@1` · [一手原站](https://muchenai.com/) · [触发线索（量子位）](https://mp.weixin.qq.com/s/l4sLnNRbubd6Amj3lto9_w)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：沐晨科技（Muchen AI，工商主体为重庆沐晨人工智能科技有限公司）是一家面向大模型厂商与企业客户的高阶 AI 训练数据工程及模型评测运营服务商（官网定位为 Long-Horizon AI Data Operations），核心通过任务规格定义（Muchen Data）、受控沙盒执行与过程核验（Muchen Expert Studio / Muchen Workbench）以及金字塔式专家准入认证与经验工具化复用（Muchen Journey / Muchen Work），将高复杂度科研计算、跨模块代码修复与企业财务/办公长链路任务封装为可规模化交付、可客观评分的数据集与强化学习环境。
+- ==定义==：沐晨科技（Muchen AI，工商主体为重庆沐晨人工智能科技有限公司）是一家面向大模型厂商与企业客户的高阶 AI 训练数据工程及模型评测运营服务商（官网定位为 Long-Horizon AI Data Operations），核心通过任务规格定义（Muchen Data）、受控沙盒执行与过程核验（Muchen Expert Studio / Muchen Workbench）以及金字塔式专家准入认证与经验工具化复用（Muchen Journey / Muchen Work），将高复杂度科研计算、跨模块代码修复与企业财务/办公长链路任务封装为可规模化交付、可客观评分的数据集与强化学习环境。
 - 背景与归属：本文核心事实经由三处官方一手入口与一条媒体触发线索交叉构建——① 沐晨科技官网（muchenai.com，重庆沐晨人工智能科技有限公司，2024 年 2 月 27 日成立，法定代表人刘宇，注册资本 300 万元人民币，2025 年 4 月由 100 万元增资至 300 万元，高新技术企业与科技型中小企业，截至 2026 年 8 月员工超 1000 人）；② 公开数据集门户 Muchen Data（data.muchenai.com）后端真实数据集列表与样题说明；③ 企业数据资产合作门户（cooperation.muchenai.com）公开采买方向与参考价目；④ 外部公开报道为量子位（QbitAI）2026 年 12 月 3 日获授权刊载的系统架构介绍（内部平台细节与增长口径尚待第三方审计）。
-- 核心实证与边界：在公开可验证层面，Muchen Data 实测上线 94 组数据集卡片（每页 20 条、共 5 页，末页 14 条），代表性科学计算样题 `thermal-ecm-transfer`（参照 Terminal-Bench-Science 结构编制、采用 Harbor 框架）包含 6 组 10°C 至 46°C 电池温度循环、2065 个采样点中隐去约 80%（仅 415 个电压点可见），鲁棒加权 RMS 误差阈值硬编码为 0.0036V，领域专家单题耗时约 10 小时；参考解重复运行 10 次均通过，模型试跑显示 GPT-6 Sol 为 3/3 通过、DeepSeek-v4-pro 为 0/3 通过（5 实例全过计 1 分，否则 0 分）。实证边界方面，该样题调整后工作电压与隐藏实例参考电压含模型生成成分，不宣称与官方 Terminal-Bench-Science 题目具有相同难度或通过率；报道所称“按开票额计 11 月单月业务规模是 1 月约 10 倍”缺绝对金额、客户名单与第三方财务审计，且 Muchen Expert Studio (MES)、Muchen Workbench、Muchen Journey 与 Muchen Work 属内部平台，未提供公开文档或开源仓库供外部独立复现。
+- 实证与边界：在公开可验证层面，Muchen Data 实测上线 94 组数据集卡片（每页 20 条、共 5 页，末页 14 条），代表性科学计算样题 `thermal-ecm-transfer`（参照 Terminal-Bench-Science 结构编制、采用 Harbor 框架）包含 6 组 10°C 至 46°C 电池温度循环、2065 个采样点中隐去约 80%（仅 415 个电压点可见），鲁棒加权 RMS 误差阈值硬编码为 0.0036V，领域专家单题耗时约 10 小时；参考解重复运行 10 次均通过，模型试跑显示 GPT-6 Sol 为 3/3 通过、DeepSeek-v4-pro 为 0/3 通过（5 实例全过计 1 分，否则 0 分）。实证边界方面，该样题调整后工作电压与隐藏实例参考电压含模型生成成分，不宣称与官方 Terminal-Bench-Science 题目具有相同难度或通过率；报道所称“按开票额计 11 月单月业务规模是 1 月约 10 倍”缺绝对金额、客户名单与第三方财务审计，且 Muchen Expert Studio (MES)、Muchen Workbench、Muchen Journey 与 Muchen Work 属内部平台，未提供公开文档或开源仓库供外部独立复现。
 
 > 口径与利益披露：本导读以沐晨科技官网、Muchen Data 公开 API 与企业合作门户等一手产品/工商记录为优先事实底座；媒体报道中关于内部系统机制及“10 倍增长”开票额口径标注为量子位（QbitAI）授权报道来源，尚未经独立财务审计或开源代码核验。
 
-### 核心机制与关键数据
+### 机制与关键数据
 
 1. 题目定义层（Muchen Data 与 Harbor 规格双轨隔离）
 - 门户规模与覆盖：Muchen Data（data.muchenai.com）实测收录 94 组数据集，覆盖文本、表格、代码、音视频、图像与 PDF 等多模态形态，划分为多模态数据交付、高质量数据构建交付、通用模型评测交付、方言语音交付、Benchmark、多语种数据交付与代码推理交付七个专题，并与通用企业数据源形成互补。
@@ -52,7 +52,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 
 - ✅ Muchen Data 数据集规模与电池题包工程结构核查：实测 `data.muchenai.com/api/datasets` 分页返回共 94 组数据集，与报道中“约 94 组数据集卡片”一致；第 96 号产品 `Terminal Bench Science`（`thermal-ecm-transfer`）确采用 Harbor 格式（`task.toml` / `instruction.md` / `tests/`），目标要求与 0.0036V 等约束均有源码级任务包对应。本工作台核查补充：该样题仅工作实例沿用原始 `battery_cycles.mat` 电流曲线与 SOC 锚点，调整后的工作电压与隐藏实例参考电压含模型生成成分，且目前模型试跑仅 GPT-6 Sol（3/3）与 DeepSeek-v4-pro（0/3）有完整评分记录（Claude 尚无可评分试跑）。
 - ⚠️ “10 倍增长”与体量/供给来源边界核查：报道强调“按开票额计 11 月单月业务规模是 1 月约 10 倍”，但官网与合作页面均未披露绝对营收金额、利润率或客户合同分布（已登记 `not_disclosed`）。此外，报道聚焦内部专家金字塔（Muchen Journey / Muchen Work）自主生产，而一手核查 `cooperation.muchenai.com` 显示沐晨科技同时公开以高单价采购企业存量项目源码、财务底稿与工业工艺资料作为真实素材底座（其后台配置说明更出现“价格按 2026-11-24 刘总要求与参照站点保持一致”及公司法律名/备案号占位留空等上线过渡痕迹）。
-- ⚠️ 内部平台可验证性与对标深度核查：Muchen Expert Studio (MES)、Muchen Workbench、Muchen Journey 与 Muchen Work 的完整产品界面与流程目前仅见于量子位授权报道，在 `muchenai.com` 与 `data.muchenai.com` 公开前端代码及 API 中未直接开放对应独立控制台或公开基准技术报告（已登记 `unavailable`）。对比工作区已收录的 Mercor（2026 年 11 月以 \$20B 估值完成 \$750M D 轮融资，由 General Catalyst、Benchmark、Felicis 与 NVIDIA 等参投，开源 Archipelago 多软件 Docker+MCP 执行底座及 APEX-Agents / ACE / OWE-Bench 三篇 arXiv 论文，并收购 Deeptune 与 Sepal AI）与 Handshake AI（依托约 800 名内部全职专家达约 \$1B 年化总收入流水，开源 VIALS / CAREBench / ATLAS-Finance），沐晨科技已与海外头部同步采用 Harbor 任务契约与执行环境+过程 Verifier 范式，但在公开基准影响力、资本规模及外部可审计透明度上仍处于早期阶段。
+- ⚠️ 内部平台可验证性与对标核查：Muchen Expert Studio (MES)、Muchen Workbench、Muchen Journey 与 Muchen Work 的完整产品界面与流程目前仅见于量子位授权报道，在 `muchenai.com` 与 `data.muchenai.com` 公开前端代码及 API 中未直接开放对应独立控制台或公开基准技术报告（已登记 `unavailable`）。对比工作区已收录的 Mercor（2026 年 11 月以 \$20B 估值完成 \$750M D 轮融资，由 General Catalyst、Benchmark、Felicis 与 NVIDIA 等参投，开源 Archipelago 多软件 Docker+MCP 执行底座及 APEX-Agents / ACE / OWE-Bench 三篇 arXiv 论文，并收购 Deeptune 与 Sepal AI）与 Handshake AI（依托约 800 名内部全职专家达约 \$1B 年化总收入流水，开源 VIALS / CAREBench / ATLAS-Finance），沐晨科技已与海外头部同步采用 Harbor 任务契约与执行环境+过程 Verifier 范式，但在公开基准影响力、资本规模及外部可审计透明度上仍处于早期阶段。
 
 ### 横向对比：沐晨科技 vs Mercor vs Handshake AI
 
@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 | 供给与质量闭环 | 金字塔三层协作 + Muchen Journey 双账本认证 + Muchen Work 封装 Skill/插件 + 企业存量数据采买 | 500 万专家池二元全过制 Rubric + 高阶科研/工程基准研发团队（Jason Wei 等领衔） | 全职内部专家主导长程复杂环境构建 + 自动化评分器迭代 |
 | 公开基准与透明度 | Muchen Data 上线 94 组卡片及少数样题说明（如 `thermal-ecm-transfer`），缺系统级论文与开源仓库 | 公开 APEX-Agents（arXiv:2601.14242）、ACE（arXiv:2512.04921）、OWE-Bench（arXiv:2611.30017） | 公开 VIALS（arXiv:2608.21357）、CAREBench（arXiv:2606.29685）与 ATLAS-Finance 榜单 |
 
-### 核心观点
+### 观点
 
 - ==观点==：国内高阶 AI 数据服务商正沿着与 Mercor、Handshake AI 相同的技术路径——从静态众包标注转向基于 Harbor / Docker 的受控执行环境、过程 Verifier 与金字塔专家工程化交付——推进，沐晨科技已跑通公开样题规格、千人交付团队与企业存量资产采买补给，但其真实商业体量、内部平台有效性与前沿基准影响力仍需等待绝对营收口径、开源基准或独立技术论文的进一步披露验证（本工作台推断，基于 Muchen Data 一手样题与官网信息及量子位公开报道交叉核查）。
 

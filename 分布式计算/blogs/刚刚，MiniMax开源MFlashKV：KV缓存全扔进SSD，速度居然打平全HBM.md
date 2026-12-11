@@ -26,18 +26,18 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 
 [本地原件归档](../../../raw/e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba) · 固定材料版本 `digest-material-e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba@1` · [一手原站](https://github.com/MiniMax-AI/MFlashKV) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/iRcUqM8pmK4M2zQzw1HCJg)
 
-### MFlashKV 是什么（核心定义）
+### MFlashKV 是什么（定义）
 
-- ==MFlashKV（核心定义）==：由 MiniMax 联合北京大学与中国科学院大学提出的模型–存储协同稀疏注意力推理引擎，直接取消主机 DRAM KV 缓存层，将完整历史 KV 卸载至分布式 NVMe SSD 共享池，仅在 GPU HBM 保留 14.2 倍压缩的 FP4 索引、固定首尾块与全局 exact-LRU 热缓存池，并通过模型前瞻选块与 GPU/NPU 直驱异步 I/O 隐藏读盘延迟。
+- ==MFlashKV（定义）==：由 MiniMax 联合北京大学与中国科学院大学提出的模型–存储协同稀疏注意力推理引擎，直接取消主机 DRAM KV 缓存层，将完整历史 KV 卸载至分布式 NVMe SSD 共享池，仅在 GPU HBM 保留 14.2 倍压缩的 FP4 索引、固定首尾块与全局 exact-LRU 热缓存池，并通过模型前瞻选块与 GPU/NPU 直驱异步 I/O 隐藏读盘延迟。
 
 ### 研究背景、发布主体与立场归属
 
 - 发布主体与时间：2026 年 12 月 7 日，MiniMax 在 MIT 协议下开源 `MiniMax-AI/MFlashKV` 代码仓库，并同步发布由 MiniMax（Weiqi Xu、通讯作者 Weiwei Chen、Xunhao Lai 等）、北京大学（Jie Zhang）与中国科学院大学（Shengwen Liang）共同署名的 35 页技术报告《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》，依托 68 层 3 万亿参数级模型 MiniMax-M4 验证。
 - 场景与利益披露：本发布属企业旗舰模型推理基础设施的工程披露，核心动因是破解多轮编码智能体在百万 token 上下文与高并发下 HBM（约 \$220/GB）及主机 DRAM（约 \$10–34/GB）的容量与成本瓶颈（转向约 \$1.25/GB 的 NVMe SSD），同时验证其对 NVIDIA Hopper（SM90+）与华为 Ascend 950 算力及 DapuStor、Samsung、Huawei 固态盘的适配能力。
 
-### 核心实证与边界
+### 实证与边界
 
-- 核心实证：在 4 节点 32 块 NVMe SSD 集群回放 429 个 DeepSWE 会话（10 倍复制、51,225 次请求、平均 prompt 114.4K token）时，MFlashKV 在 768 并发达全 HBM 吞吐 99.3%（38.5K 对 38.8K tok/s，中位 TPOT 同为 14.2 ms），在 25 ms 中位 TPOT 边界下于 1,920 并发达到 53.8K tok/s（分别为全 HBM 与 HiCache 峰值的 1.39 倍、MFlashKV DRAM 基线的 1.25 倍、Janus 的 1.5 至 1.8 倍且中位 TPOT 降 48% 至 52%）；经约 420B token 两阶段续训后，SFT 后 DeepSWE 准确率达 43.48%（高于未改造基线 40.22%）。
+- 实证：在 4 节点 32 块 NVMe SSD 集群回放 429 个 DeepSWE 会话（10 倍复制、51,225 次请求、平均 prompt 114.4K token）时，MFlashKV 在 768 并发达全 HBM 吞吐 99.3%（38.5K 对 38.8K tok/s，中位 TPOT 同为 14.2 ms），在 25 ms 中位 TPOT 边界下于 1,920 并发达到 53.8K tok/s（分别为全 HBM 与 HiCache 峰值的 1.39 倍、MFlashKV DRAM 基线的 1.25 倍、Janus 的 1.5 至 1.8 倍且中位 TPOT 降 48% 至 52%）；经约 420B token 两阶段续训后，SFT 后 DeepSWE 准确率达 43.48%（高于未改造基线 40.22%）。
 - 实证与开源边界：第一，MIT 仓库仅开源底层 4 KiB 块 I/O 引擎与 `mflashkv_target.ko` 内核模块，模型侧两层前瞻索引器、Softmax Pool 权重、全局 exact-LRU 规划器与 MiniMax-M4 权重均未公开；第二，全部性能与精度数据均为 MiniMax 内部回放自测，截至 2026 年 12 月 8 日尚无第三方独立复现，第 9 节 NIC 直连 SSD 拓扑亦属未实测硬件提案；第三，MFlashKV 须配合约 420B token 续训改造模型结构，无法免训练挂载到既有黑盒模型权重。
 
 ### 一、问题建模：为什么分布式 SSD 池在黑盒假设下会失速
@@ -82,7 +82,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 - 缓存配额与调度消融（图 14d 与图 15）：在每卡 64 请求、512 步解码消融中，全局 LRU 将每请求每层配额 Q 从 64K token 压低五倍以上至 12K token 时（读取量增 6 倍），单步耗时增幅不超过 1.7%；Q 降至 8K 仅增加 7% 至 8%，而按层固定分区的 HiSparse 在 8K 配额下有 85% 轨迹发生溢出；直到 Q=4K 低于单步所需的 294–311 个独立块时步时才恶化 3.8 至 5.6 倍。调度方式对比显示，在 Q=64K 下 MFlashKV 隐藏了 28 至 31 ms 的选块、规划与读盘开销，仅暴露 2.2 至 2.4 ms（其中 KV 读取仅 0.6 至 0.9 ms），单步中位耗时 77.5 ms；取消前瞻后增至 100.7 ms（1.30 倍，Q=8K 时达 1.59 倍），仅重叠索引而同步读盘为 95.1 ms（1.23 倍），而 Janus（d=1/2）因补读关键路径暴露 25.5 ms（Q=8K 时 33.5–35.9 ms）且并发读干扰计算核（使 MoE 慢 1.3 倍、Attention 慢 1.5 倍），单步耗时分别攀升至 105.9 ms / 105.8 ms（1.37 倍，Q=8K 时 1.64 倍）。
 - 工程限制与落盘条件：第一，两层前瞻与 Softmax Pool 绑定模型内部结构与约 420B token 续训成本，无法像 HiCache 或 LMCache 那样作为黑盒推理引擎插件直接服务闭源或既有开源权重；第二，`mflashkv_target.ko` 接管离线 SSD 后 Linux 失去对应块设备文件系统访问且当前源码仅通过三家企业级 SSD 控制器白名单验证，同时第 9 节理想的 NIC 直连 SSD PCIe 拓扑依赖定制服务器背板；第三，虽然论文在 MiniMax-M4 内部生产集群落地，但截至本次开源释放，外部开发者仅能复现底层 4 KiB I/O 引擎微基准，尚缺完整稀疏注意力与缓存规划端到端脚本。
 
-### 核心观点
+### 观点
 - ==观点==：本工作台推断，MFlashKV 的核心突破在架构层面将稀疏注意力的「何时选块」与「选块粒度」从传统存储系统的被动约束转化为可联合训练的模型变量，以约 420B token 续训和 14.2 倍 Softmax Pool FP4 压缩换取了 1.5 层的确定性异步读盘窗口，从而在多轮长上下文 Agent 场景下首次令分布式 NVMe SSD 池脱离主机 DRAM 缓冲、在 1,920 并发下跑出全 HBM 峰值 1.39 倍的吞吐；但在生态复现层面，其当前 MIT 开源范围仅覆盖底层 CUDA/Ascend 4 KiB 裸盘 I/O 引擎与特定三家 SSD 控制器白名单，上层模型与规划栈尚未随仓释放，短期内仍属「大厂自有旗舰模型+定制硬件白名单」的垂直协同范式。
 
 ---

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
+- 定位与说明：通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
 - 关联账号与官方入口：
   - Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006` — 通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
 
@@ -39,7 +39,7 @@
   > 【信源巡检核心摘要】 Generalist AI 发布 GEN-1.5 基础模型（基于数十万小时真机物理交互预训练的 GEN-1 演进，特定基准成功率达 99%），仅需上下文窗口内单次 3–12 秒演示即可实现零梯度更新的 One-Shot 物理技能泛化（Physical Prompting）；同期 Skild AI 发布 S1 基础模型与 Physical Self-Play 强化学习后训练（2026-08/09），将单条人类演示视频作为上下文 Prompt 直接驱动长达 10 分钟的未见长程操作任务。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

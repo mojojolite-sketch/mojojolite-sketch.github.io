@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：清华大学软件学院博士（导师刘玉申 / Yu-Shen Liu，百度奖学金得主），主要研究 3D 统一表征（Uni3D）与 4D 动态高斯重建（4C4D，CVPR 2026）；在 TensorWorld 拼图中负责从二维/点云观测反演三维空间结构。
+- 定位与说明：清华大学软件学院博士（导师刘玉申 / Yu-Shen Liu，百度奖学金得主），主要研究 3D 统一表征（Uni3D）与 4D 动态高斯重建（4C4D，CVPR 2026）；在 TensorWorld 拼图中负责从二维/点云观测反演三维空间结构。
 - 关联账号与官方入口：
   - arXiv（Junsheng Zhou（周俊昇））：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Junsheng) · 登记对象 `digest-publisher-522aa407db39b3a9a26edb1d` — 清华大学软件学院博士（导师刘玉申 / Yu-Shen Liu，百度奖学金得主），主要研究 3D 统一表征（Uni3D）与 4D 动态高斯重建（4C4D，CVPR 2026）；在 TensorWorld 拼图中负责从二维/点云观测反演三维空间结构。
 
@@ -36,7 +36,7 @@
   > Abstract:Scaling up representations for images or text has been extensively investigated in the past few years and has led to revolutions in learning vision and language. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Anthropic, PBC 官方网站
+- 定位与说明：Anthropic, PBC 官方网站
 - 关联账号与官方入口：
   - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic, PBC 官方网站
 
@@ -86,7 +86,7 @@
   > Do language models’ strengths transfer to robotics, a domain which requires the synthesis of logical skills and precise 3D understanding? — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

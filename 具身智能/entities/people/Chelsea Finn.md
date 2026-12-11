@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - arXiv Author Index（Chelsea Finn）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Finn%2C+Chelsea) · 登记对象 `digest-publisher-7529dc0d95d403ca7ad95e03`
 
@@ -36,7 +36,7 @@
   > 【信源巡检核心摘要】 Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

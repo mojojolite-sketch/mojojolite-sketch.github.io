@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==CoRL 2026 李飞飞 × 苏姿丰专场与 Atlas 世界模型是什么（核心定义）==：在 2026 年第 10 届机器人学习大会（CoRL 2026）奥斯汀全体大会上，World Labs 联合创始人兼 CEO 李飞飞与 AMD 董事长兼 CEO 苏姿丰联合阐释了统一三维空间智能世界模型 Atlas 与"云端多 GW 集群预训练—端侧低功耗异构芯片推理"协同算力栈，旨在系统解决机器人环境状态表征、动作后果推演与长尾真实交互数据稀缺三大工程缺口。
 - 背景与归属：会议主办与发布主体为 [CoRL 2026](https://www.corl.org/program)（10th Annual Conference on Robot Learning，2026-11-09 至 2026-11-12 于美国德克萨斯州奥斯汀举办，双盲同行评审依托 [OpenReview](https://openreview.net/group?id=robot-learning.org/CoRL/2026/Conference) 并归档于 [PMLR](https://proceedings.mlr.press/)）；2026-11-11 第三日全体大会由 UT Austin 教授、CoRL 2026 组织者兼李飞飞在斯坦福大学培养的首位机器人与具身智能博士生 Yuke Zhu 开场介绍，李飞飞（World Labs 联合创始人兼 CEO、斯坦福大学计算机科学红杉讲席教授及 Stanford HAI 联合主任）发表主题演讲，随后与苏姿丰（Advanced Micro Devices / AMD 董事长、总裁兼 CEO）在 UT Austin 与 Sony AI 教授 Peter Stone 主持下展开炉边对谈（Fireside Chat）。资本与商业归属上，AMD（NASDAQ: AMD，SEC CIK 0000002488）此前已通过 AMD Ventures 投资 World Labs（由李飞飞、Justin Johnson、Christoph Lassner、Ben Mildenhall 联合创立）并推进世界模型在 AMD Instinct GPUs 上的训练与推理优化；2026-09-28 双方宣布签署约 \$8.2B 全股票收购最终协议，预计 2026 年底完成监管交割，届时李飞飞将出任 AMD 执行副总裁（Executive Vice President / EVP）兼首席科学家（Chief Scientist）直接向苏姿丰汇报。
-- 核心实证与边界：学术规模与门槛方面，CoRL 2026 共收到 2,094 篇 Active Submissions（接近历史均值 3 倍），录用 687 篇，总体录用率 32.8%（单轨 Oral Spotlights 仍保持高选拔标准），斯坦福学生共有 6 篇论文入选。模型基准方面，[World Labs Atlas](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds)（2026-09-01 发布）可生成 1440p 分辨率、连贯时长超 60 秒的 RGB 视频帧与三维高斯溅射（3DGS）/碰撞网格；在 Rapidata 独立相机控制基准评测（涵盖 19 个前沿视频/世界模型、600 个固定提示词及约 500,000 次人工偏好判断）中，Atlas 获 1469 Elo 排名第一（高于 Google Gemini Omni Flash v1.2 的 1342 Elo 与 v1.1 的 1246 Elo）；实时交互蒸馏版本 Frameboy（Atlas in Real-time）实现 15 FPS（单帧 66.7 ms）。实证与披露边界方面：CoRL 2026 官方尚未公开本次炉边对谈的完整视频录像与逐字英文速记稿；Atlas 技术博客尚未放出完整 arXiv 论文权重及 7 个深度预测数据集 / 6 个 3DGS 重建数据集的逐表数值明细；World Labs 专注空间几何生成与可导出碰撞网格，将摩擦锥、布料自碰撞与执行器阻抗等接触动力学求解交给 Newton、Isaac Lab 与 MuJoCo 等专用物理引擎；AMD 收购案在会期尚待监管交割，Atlas 与 ROCm、Ryzen AI 及 Versal FPGA 在机器人实时控制中间件上的具体软件栈整合时间表与端侧实测功耗延迟参数均未披露。
+- 实证与边界：学术规模与门槛方面，CoRL 2026 共收到 2,094 篇 Active Submissions（接近历史均值 3 倍），录用 687 篇，总体录用率 32.8%（单轨 Oral Spotlights 仍保持高选拔标准），斯坦福学生共有 6 篇论文入选。模型基准方面，[World Labs Atlas](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds)（2026-09-01 发布）可生成 1440p 分辨率、连贯时长超 60 秒的 RGB 视频帧与三维高斯溅射（3DGS）/碰撞网格；在 Rapidata 独立相机控制基准评测（涵盖 19 个前沿视频/世界模型、600 个固定提示词及约 500,000 次人工偏好判断）中，Atlas 获 1469 Elo 排名第一（高于 Google Gemini Omni Flash v1.2 的 1342 Elo 与 v1.1 的 1246 Elo）；实时交互蒸馏版本 Frameboy（Atlas in Real-time）实现 15 FPS（单帧 66.7 ms）。实证与披露边界方面：CoRL 2026 官方尚未公开本次炉边对谈的完整视频录像与逐字英文速记稿；Atlas 技术博客尚未放出完整 arXiv 论文权重及 7 个深度预测数据集 / 6 个 3DGS 重建数据集的逐表数值明细；World Labs 专注空间几何生成与可导出碰撞网格，将摩擦锥、布料自碰撞与执行器阻抗等接触动力学求解交给 Newton、Isaac Lab 与 MuJoCo 等专用物理引擎；AMD 收购案在会期尚待监管交割，Atlas 与 ROCm、Ryzen AI 及 Versal FPGA 在机器人实时控制中间件上的具体软件栈整合时间表与端侧实测功耗延迟参数均未披露。
 
 > 口径与利益披露：依据 [CoRL 2026 官方议程](https://www.corl.org/program)、[World Labs 技术发布](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds) 与 [AMD 官方收购公告](https://ir.amd.com/news-events/press-releases)，本次同台发生于 AMD 宣布约 \$8.2B 收购 World Labs 至交割前的窗口期，双方均具有将前沿三维/四维空间世界模型工作负载绑定 AMD 云边算力体系的商业动机，直接对标 NVIDIA 在 Isaac Sim/Lab、SimFoundry、Cosmos、GR00T 2 与 Jetson Thor/Orin 上的全栈机器人布局。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. CoRL 2026 会议定位、评审机制与规模指标
 
@@ -49,7 +49,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 #### 2. Atlas 与 Marble 的空间智能架构及实证边界
 
-- 三类机器人核心问题映射：李飞飞在题为《Atlas: A Unified World Model for Generation and Reconstruction》的演讲中，将世界模型映射到机器人落地的三项基础需求——环境状态理解与表征（Rendering）、动作后果预测（Planning）以及缓解真实交互长尾数据稀缺（Simulation）。
+- 三类机器人问题映射：李飞飞在题为《Atlas: A Unified World Model for Generation and Reconstruction》的演讲中，将世界模型映射到机器人落地的三项基础需求——环境状态理解与表征（Rendering）、动作后果预测（Planning）以及缓解真实交互长尾数据稀缺（Simulation）。
 - Marble 与 Atlas 架构演进（"Viewpoint is All You Need"）：World Labs 于 2025 年底发布的 [Marble](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds) 可从单张图像、多视角照片或文本提示生成持久、可导航的三维环境，支持同时导出 3D Gaussian Splatting（3DGS）视觉表征与可转入 OpenUSD 的低模 GLB 三角碰撞网格，对接 NVIDIA Isaac Sim 与 MuJoCo 仿真器。2026-09-01 发布的下一代基础模型 Atlas 从零预训练为原生全模态自回归矫正流扩散 Transformer（Multimodal Autoregressive Rectified-Flow Diffusion Transformer），以显式三维相机位姿（3D camera pose）作为条件，接收文本、单图/稀疏/稠密多图、视频、深度图、灰盒布局（greybox layouts）及三维结构信号输入，联合建模空间与时间一致性，输出 1440p RGB 视频帧（连贯时长超 60 秒）并重建 3DGS、点云与碰撞网格。
 - 重建—生成连续谱（Reconstruction-Generation Continuum）实测：演讲以 Stanford Main Quad 地面照片展示模型随输入密度变化的特性——输入 2 张照片时柱廊主要依靠模型生成补全；输入 8 张照片可还原大致庭院布局，但未覆盖视角的 Memorial Church 缺失；输入 33 张涵盖教堂视角的地面照片可完成完整三维重建，并合成航拍俯视视角。现场还演示了 8 张照片公寓重建、单图 3DGS 生成、双场景无缝拼接、灰盒转 RGB 场景合成及 3 部 iPhone 拍摄的动态 4D"子弹时间"重建。
 - 独立相机控制与三维视觉基准：在 Rapidata 独立相机控制基准（19 个视频/世界模型、600 个固定提示词、约 500,000 次人工偏好投票）中，Atlas 取得 1469 Elo 居首，高于 Google Gemini Omni Flash v1.2（1342 Elo）与 v1.1（1246 Elo）。在 7 个深度预测数据集与 6 个 3DGS 重建误差数据集上，Atlas 与 Pi3X、VGGT、Depth Anything、MapAnything 等专用三维视觉基线进行了对比（各数据集逐表分数尚未在公开博客释出）。
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | 端侧部署芯片 | Xilinx/AMD Versal FPGAs、自适应 SoC、嵌入式处理器、Ryzen AI | Jetson Thor / Jetson Orin |
 | 学术与生态立场 | 承诺向高校机器人研究者配额算力（回应 NAIRR 缺口）、强调开放生态与异构分层 | 垂直整合软硬件闭环栈 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，AMD 以约 \$8.2B 全股票收购 World Labs 并在 CoRL 2026 主会共同定位"云端多 GW 训练—端侧 FPGA/Ryzen AI 推理"路线，核心工程意义在于以显式三维几何生成解耦物理动力学引擎、并借助工业自动化存量嵌入式芯片切入 NVIDIA 全栈闭环之外的异构替代路径；后续该路线能否转化为真机部署优势，将取决于 2026 年底交割后 Atlas 与 ROCm 及端侧实时控制中间件的软件栈落地进度，以及 15 FPS（66.7 ms）交互蒸馏模型与高频力控策略之间的接口实测表现。
 

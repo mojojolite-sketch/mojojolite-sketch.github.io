@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Path Robotics联合创始人兼CEO（Andrew Lonsberry），Case Western Reserve University机械工程博士（2021）。
+- 定位与说明：Path Robotics联合创始人兼CEO（Andrew Lonsberry），Case Western Reserve University机械工程博士（2021）。
 - 关联账号与官方入口：
   - Robotics Summit（Andy Lonsberry）：[账号主页](https://www.roboticssummit.com/speaker/andy-lonsberry/) · 登记对象 `digest-publisher-946c02c1f235fb8b8087eb08` — Path Robotics联合创始人兼CEO（Andrew Lonsberry），Case Western Reserve University机械工程博士（2021）。
 
@@ -28,7 +28,7 @@
 > “物理模型足够强的部署第一环，应该是改造现有的工业机械臂，比如ScaleAI的转型，终于找到案例了”
 > — 批注：研究一下这家公司，我之前的思路也是
 
-> 导读核心结论：Path Robotics 是什么（核心定义）：将自研多模态感知栈（Sensor Stack v5）、焊接物理世界模型（Weld World Model）与边缘强化学习智能体（Obsidian）封装进交钥匙自主焊接单元（Intelligent Welding Cells）及移动焊接机器人（Welding Robot Rove），直接在现有成熟工业机械臂底座上实现高混合、低批量、装夹存在公差波动场景下的免编程自主焊接（RaaS / WaaS 交付），解决重工制造结构件非标化与熟…
+> 导读要点：Path Robotics 是什么（核心定义）：将自研多模态感知栈（Sensor Stack v5）、焊接物理世界模型（Weld World Model）与边缘强化学习智能体（Obsidian）封装进交钥匙自主焊接单元（Intelligent Welding Cells）及移动焊接机器人（Welding Robot Rove），直接在现有成熟工业机械臂底座上实现高混合、低批量、装夹存在公差波动场景下的免编程自主焊接（RaaS / WaaS 交付），解决重工制造结构件非标化与熟…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -49,7 +49,7 @@
   > COLUMBUS, Ohio – November 10, 2026 – Path Robotics, the global leader in physical AI for manufacturing, today announced \$300 million in Series E financing at a post-money valuation of \$2.45 billion, led by Georgian, an AI-focused growth equity firm. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

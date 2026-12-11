@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - GitHub（modular (GitHub)）：[账号主页](https://github.com/modular) · 登记对象 `digest-publisher-12e68b9578e34a1501aed958`
   - 机构官网（Modular）：[机构／作者主页](https://www.modular.com/) · 登记对象 `digest-publisher-3ebb2f29af869bcb006daec0`
@@ -52,7 +52,7 @@
   > 【信源巡检核心摘要】 Modular 官方工程博客深度拆解基于 Mojo 语言在 NVIDIA Blackwell B200 GPU 上编写超越 cuBLAS 的矩阵乘法内核与结构化算子框架，并开源 MAX 内核基准套件 https://github.com/modular/modular 。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《高通争夺数据中心推理订单，近存计算能帮客户省钱吗？》
 

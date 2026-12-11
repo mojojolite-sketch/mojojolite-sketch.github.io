@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "project_fin
 
 - 查重与信道勘误：经全库核对，本条目（d0122，Apple Podcasts EP1256，2026-11-11 UTC 发布，时长 57 min）与分布式计算赛道既有导读 [What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi)](What%20the%20Dot-Com%20Crash%20Teaches%20Us%20About%20AI%20Infrastructure%20%28with%20Mike%20Volpi%29.md)（YouTube 视频 ID LI3lxzHfRrU）属于同一期 The a16z Show 播客的跨渠道镜像。Simplecast 官方 RSS（JGE3yC0V，guid 1d628599-d453-4bf2-a3ab-a6391a67ea9f）实测元数据证明，Apple 页面底栏抓取的 Steph Smith 与 Sonal Chokshi 仅为 Simplecast 频道模板默认 Host 占位，本期实际由 Raghu Raghuram（@RaghuRaghuram）与 Guido Appenzeller（@appenz）联合对谈 Mike Volpi（@mavolpi，Hanabi Capital 合伙人、前 Index Ventures 合伙人暨 Cisco 企业发展 SVP）；而 Martin Casado 则是 2026-02-05 同频道单集《Why This Isn't the Dot-Com Bubble》（WSJ Bold Names 专访）的嘉宾。下文避免简单复述既有导读，聚焦补齐光缆供给弹性、CAPEX 折旧分歧及「Martin Casado 早期纯现金巨头论 vs 2026Q3 巨头举债现实」三项增量边界。
 - 口径与利益披露：本集嘉宾 Mike Volpi 曾于 1990 年代泡沫期主导 Cisco 约 70 宗并购，现为聚焦早期 AI 与基础设施的 Hanabi Capital 合伙人（仍管理部分 Index Ventures 遗留组合）；两位主持 Raghu Raghuram 与 Guido Appenzeller 为 a16z 合伙人。三方作为一级市场投资人，具备明显「看多底层算力长期效用、警示重杠杆中间层算力房东出局、论证应用/软件与风投窗口最优」的立场倾向；EP1256 原生 Show Notes 仅提供定性议题清单，完整音频逐字稿受限于无字幕 YouTube 与 Simplecast JS 壳未能直接抓取，部分音频定量细节引用既有导读交叉核验口径与 a16z 官网同步单集一手文本。
-- ==核心结论==：1990 年代末光缆建设周期与本轮 AI Buildout 的根本分野，不在于估值是否过热，而在于供给物理弹性与资产折旧速度的反向耦合——当年波分复用（WDM）令单纤带宽一夜暴涨 40–80 倍制造脉冲式过剩，本轮晶圆与先进封装瓶颈在 3–5 年维度锁死了芯片产能上限；但 EP1256 及 Martin Casado（2026-02）普遍依赖的「超级巨头靠自有巨额现金承建、仅 200 家薄资本 Neocloud 承担出局风险」防线已在 2026 年 Q3 财报中出现裂缝，超大规模云厂本身也开始通过五币种发债、供应商融资与表外算力担保加杠杆。
+- ==结论==：1990 年代末光缆建设周期与本轮 AI Buildout 的根本分野，不在于估值是否过热，而在于供给物理弹性与资产折旧速度的反向耦合——当年波分复用（WDM）令单纤带宽一夜暴涨 40–80 倍制造脉冲式过剩，本轮晶圆与先进封装瓶颈在 3–5 年维度锁死了芯片产能上限；但 EP1256 及 Martin Casado（2026-02）普遍依赖的「超级巨头靠自有巨额现金承建、仅 200 家薄资本 Neocloud 承担出局风险」防线已在 2026 年 Q3 财报中出现裂缝，超大规模云厂本身也开始通过五币种发债、供应商融资与表外算力担保加杠杆。
 
 ---
 
@@ -49,7 +49,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "project_fin
 2. ⚠️ 本工作台核查（信贷市场贴现先行与 H100 经济寿命的电力约束）：与 EP1256「资产留存、薄资本所有者出局」吻合的先行信号已在二级信贷市场显性化——[ING 数据中心债 BWIC 拆解](%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md) 记录 Project Jupiter 银团贷款切片二级报价跌至面值 89–91 美分，[SemiAnalysis 加速器模型导读](Revising%20Down%20Accelerator%20Demand%20and%20Shipment%20Outlook%3B%20Nvidia%20Bears%20the%20Brunt%20%28SemiAnalysis%20Accelerator%20Model%20.md) 记录 CoreWeave 部分无担保债二级收益率触及 ~15%。但本工作台推断，H100 延寿至 5 年以上并非无条件成立：与地下暗光纤「零增量运行电耗」不同，GPU 持续吃满机房最稀缺的 MW 电力配额，当定制芯片（custom silicon）与下一代 Blackwell/Rubin 在相同功耗墙下实现 2–3 倍每瓦 Token 收入时，H100 仍将因电力机会成本而非物理损坏而被提前淘汰出核心主权与一线机房。
 3. ✅ 本工作台核查（定制芯片与确定性光网络替代节奏）：Volpi 与 Raghu Raghuram 在 EP1256 讨论 custom silicon 与数据中心网络重构时指出，大型训练与推理集群流量可预测性远高于互联网网页突发流量。不过在分布式计算场景中，Agentic 编程与多租户推理正快速推高并发短连接与 CPU 沙盒通信比例（参见 [Akamai Q3 2026 10-Q 对账](Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)），因此确定性光电路交换（OCS）将先渗透封闭型超大规模预训练底座，而多租户与 Agent 执行平面在中期仍难以绕开分组交换弹性。
 
-### 核心观点
+### 观点
 - ==观点==：本轮 AI 算力基建周期与 1990 年代末光缆泡沫的核心相似点在于「重杠杆中间融资方率先承压出清、物理算力与电力土地资产留存」，但关键差异在于晶圆制造限制了供给瞬时膨胀，而单卡高功耗叠加巨头负现金流举债扩张使得「旧卡折旧期限」与「巨头纯现金免疫论」同时受制于每瓦算力换代效率与表外担保闭环；库内阅读与后续引用应以既有导读 [What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi)](What%20the%20Dot-Com%20Crash%20Teaches%20Us%20About%20AI%20Infrastructure%20%28with%20Mike%20Volpi%29.md) 为同集主记录。
 
 ---

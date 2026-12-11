@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -31,7 +31,7 @@
 > 二、Agents 的崛起 • Agent 已超越人类成为主要 token 消费者：2025 年 12 月 agentic keys 约占 tokens 和支出的五分之一；到 11 月，agentic keys 发送了 79% 的 tokens（12 月为 19%）、54% 的支出，但只占总请求生成数的 21%。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

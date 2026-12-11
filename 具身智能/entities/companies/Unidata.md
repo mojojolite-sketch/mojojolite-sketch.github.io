@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AI 训练数据与标注服务商，提供 Egocentric Video (4,050h) 与 Robotic Household Activities (1,000h) 商用数据集。
+- 定位与说明：AI 训练数据与标注服务商，提供 Egocentric Video (4,050h) 与 Robotic Household Activities (1,000h) 商用数据集。
 - 关联账号与官方入口：
   - 机构官网（Unidata）：[机构／作者主页](https://unidata.pro/) · 登记对象 `digest-publisher-a356ad013d6a3f0abe41d72c` — AI 训练数据与标注服务商，提供 Egocentric Video (4,050h) 与 Robotic Household Activities (1,000h) 商用数据集。
 
@@ -37,7 +37,7 @@
   > You can put your own recording service on a Pico 4 Ultra and read its cameras, its hand tracking and full-body pose straight off the headset. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

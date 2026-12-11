@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/9862a1bdf3e9ca8056234dc1b871ff47b704fd3411192b93cae3c655bf5ef97f) · 固定材料版本 `digest-material-9862a1bdf3e9ca8056234dc1b871ff47b704fd3411192b93cae3c655bf5ef97f@1` · [一手原站](https://arxiv.org/abs/2610.39385)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==UMI-Live 是什么（核心定义）==：面向野外双臂操作数据采集与策略学习的全栈开源手持系统，通过在双持夹爪上集成全局快门超广角相机、RoboSense Airy 激光雷达-惯性单元（LiDAR-IMU）、Raspberry Pi 5 与可拆卸电池，配合服务端异步 SLAM 重建与 LeRobot 数据集入库流水线，解决实体机器人遥操作难以跨场景扩展、以及传统手持采集方案依赖外部动捕或缺乏自动化后处理的数据制备瓶颈。
+- ==UMI-Live 是什么（定义）==：面向野外双臂操作数据采集与策略学习的全栈开源手持系统，通过在双持夹爪上集成全局快门超广角相机、RoboSense Airy 激光雷达-惯性单元（LiDAR-IMU）、Raspberry Pi 5 与可拆卸电池，配合服务端异步 SLAM 重建与 LeRobot 数据集入库流水线，解决实体机器人遥操作难以跨场景扩展、以及传统手持采集方案依赖外部动捕或缺乏自动化后处理的数据制备瓶颈。
 - 背景与归属：由 Yale University（Govind Velamoor，共同一作）、Carnegie Mellon University（Adrian Lin，共同一作）、AfterQuery（Sam Jung、Spencer Mateega）、University of Pennsylvania（Brandon Y. Yang，共同指导与数据集维护者）及 Harvard University（Amish Sethi，共同指导与通讯作者）联合发布；论文（[arXiv:2610.39385](https://arxiv.org/abs/2610.39385)）于 2026 年 10 月 29 日提交并标注入选 CoRL 2026 UMI Arena Workshop，代码托管于 [AfterQuery-Research/umi-live](https://github.com/AfterQuery-Research/umi-live)，数据集托管于 [brandonyang/umi-live-dataset](https://huggingface.co/datasets/brandonyang/umi-live-dataset)，硬件与搭建指南发布于 [umi-live.github.io](https://umi-live.github.io/)。
-- 核心实证与边界：双 i2RT YAM 机械臂「把 6 个橙子放入碗中」真机评测（每次成功要求将全部 6 个橙子放入碗中）显示，以 90% UMI-Live 数据混合 10% 遥操作数据全量微调 π0.5 取得 10/10 成功率，95% / 5% 混合配比取得 9/10；以 75% / 25% 混合配比对 MolmoAct2（MolmoAct2-BimanualYAM 检查点）微调 LoRA 适配器与动作专家取得 8/10 成功率（未微调原版基线为 0/10）。实验与归档边界如下：真机评测仅覆盖单一任务（放橙子）、每条件仅 10 次试验与 1 个训练随机种子；所有成功组均混合 5%–25% 目标机器人的遥操作数据，未报告 100% 纯 UMI 数据或纯遥操作数据的对照消融；单手整机含电池重 1.42 kg、单次续航 1.5 h，且首次部署前仍需一次性相机内参与夹爪行程标定；已归档的四份一手资料（arXiv 论文、项目官网及硬件指南、GitHub 主仓库、Hugging Face 数据卡）均未包含触觉传感器加装方案或视触觉策略融合消融。
+- 实证与边界：双 i2RT YAM 机械臂「把 6 个橙子放入碗中」真机评测（每次成功要求将全部 6 个橙子放入碗中）显示，以 90% UMI-Live 数据混合 10% 遥操作数据全量微调 π0.5 取得 10/10 成功率，95% / 5% 混合配比取得 9/10；以 75% / 25% 混合配比对 MolmoAct2（MolmoAct2-BimanualYAM 检查点）微调 LoRA 适配器与动作专家取得 8/10 成功率（未微调原版基线为 0/10）。实验与归档边界如下：真机评测仅覆盖单一任务（放橙子）、每条件仅 10 次试验与 1 个训练随机种子；所有成功组均混合 5%–25% 目标机器人的遥操作数据，未报告 100% 纯 UMI 数据或纯遥操作数据的对照消融；单手整机含电池重 1.42 kg、单次续航 1.5 h，且首次部署前仍需一次性相机内参与夹爪行程标定；已归档的四份一手资料（arXiv 论文、项目官网及硬件指南、GitHub 主仓库、Hugging Face 数据卡）均未包含触觉传感器加装方案或视触觉策略融合消融。
 
 > 口径与利益披露：[项目官网](https://umi-live.github.io/)明确标注本研究由 AfterQuery 赞助（Sponsored by AfterQuery），两名来自 AfterQuery 的作者参与研发且开源代码由 AfterQuery-Research 托管；[arXiv 论文](https://arxiv.org/abs/2610.39385)致谢部分另声明工作受美国国家科学基金会研究生研究奖学金（NSF GRFP Grant No. DGE-2630152）资助、未接受其他第三方资金且作者声明无利益冲突。两处资助口径存在差异，且论文尚未对轨迹重建绝对误差、服务端批处理延迟吞吐量及长时采集人机工效进行量化测试。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原论文 p.8 · Figure 7: Handheld collection and physical robot evaluation. (a) Wrist-camera views a…](assets/auto_pdf_9862a1bd_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 硬件架构与安全规范
 
@@ -92,7 +92,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | ActiveUMI / YUBI / HiFi-UMI | 头显+背包算力 / 手指对齐装置 / 头戴双目 | VR 头显、固定/便携架台或头戴双目惯性追踪 | 依赖背包计算机、固定外部支架或头戴设备；UMI-Live 将算力、供电与传感全部集成至双持手柄 |
 | RoboPocket | 手机辅助便携采集 | 手机端便携反馈与远程异步微调 | 侧重手机端即时策略反馈，UMI-Live 侧重双臂自包含采集、亚 5 ms 同步与双 YAM 实机推理部署 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，UMI-Live 的工程贡献集中在「单套 \$1,930 可复现自包含 LiDAR-IMU 双持硬件 + 5 ms 门控并发异步入库流水线 + 统一的腕部鱼眼相对动作空间」，通过消除采集现场的机器人与外部动捕依赖，打通了从野外数采到 LeRobot 发布及双 YAM 部署的工程链条；但从实证边界看，当前所有真机高成功率（9/10 至 10/10）均建立在混合 5%–25% 靶机遥操作数据的前提下，且缺少 100% 纯 UMI 数据与纯遥操作基线的独立消融，因此 UMI-Live 现阶段可验证的角色是显著放大少量靶机遥操作数据杠杆（4x–19x）的低成本数据扩增层，其零遥操作跨本体直接迁移能力仍有待多任务、多种子评测验证。
 

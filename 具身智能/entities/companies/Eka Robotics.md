@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：总部位于美国麻省剑桥的物理 AI 与灵巧操作初创公司。
+- 定位与说明：总部位于美国麻省剑桥的物理 AI 与灵巧操作初创公司。
 - 关联账号与官方入口：
   - Official Website（Eka Robotics）：[机构／作者主页](https://www.ekarobotics.com/) · 登记对象 `digest-publisher-08c0c9f255e1b1d777669848` — 总部位于美国麻省剑桥的物理 AI 与灵巧操作初创公司。
 
@@ -67,7 +67,7 @@
   > good afternoon everyone i'm Pulkit i'm the co-founder and CEO of Echar Robotics MIT professor and previously co-founder of Safelyu and today I'm going to talk to you about robotics and manipulation you know trillions of dollars — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

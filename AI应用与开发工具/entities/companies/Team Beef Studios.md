@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引擎 VR 移植与商业 VR 发行。
+- 定位与说明：2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引擎 VR 移植与商业 VR 发行。
 - 关联账号与官方入口：
   - Official Site（Team Beef Studios）：[机构／作者主页](https://www.teambeefvr.com/) · 登记对象 `digest-publisher-e4ec4307de9ec6d1d723a836` — 2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引擎 VR 移植与商业 VR 发行。
 
@@ -37,7 +37,7 @@
   > WRATH: Aeon of Ruin VR - Brutal Edition Out Now! — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

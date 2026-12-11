@@ -55,7 +55,7 @@
 
 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger)、[arXiv](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本） ar… | [查看档案](people/Ari%20Spiesberger.md) |
 | Aviral Kumar | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kumar%2C+Aviral) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Aviral%20Kumar.md) |
@@ -122,7 +122,7 @@
 
 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
@@ -164,7 +164,7 @@
 
 风险投资机构、产业基金与二级市场投资载体档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fifth Down Capital | [Official Website](https://fifthdown.com/) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | 由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月… | [查看档案](funds/Fifth%20Down%20Capital.md) |
 | Radical Ventures | [Official Site](https://radical.vc/) | [Our Investment in Discovery Loop](https://radical.vc/articles/our-investment-in-discovery-loop/) | 1 | 1 | 2 | AI 专项风险投资基金，由 Layer 6 两位联合创始人创办 | [查看档案](funds/Radical%20Ventures.md) |
@@ -175,7 +175,7 @@
 
 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 1 | Andreessen Horowitz 官方视频播客发布频道 | [查看档案](labs/a16z%20YouTube.md) |
 | Arb Research | [Official Site](https://arbresearch.com/) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | 独立机器学习泛化与 AI 评估研究机构（Gavin Leech、Tomáš Gavenčiak、Juan Vazquez 联合主导），arX… | [查看档案](labs/Arb%20Research.md) |

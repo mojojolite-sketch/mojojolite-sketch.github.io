@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：官方音频播客主页
+- 定位与说明：官方音频播客主页
 - 关联账号与官方入口：
   - Apple Podcasts（The Diary Of A CEO）：[机构／作者主页](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) · 登记对象 `digest-publisher-4bc86a7fe452a3a73d704755` — 官方音频播客主页
 
@@ -38,7 +38,7 @@
   > Episode Description: Are we on the verge of a catastrophic economic recession driven by the AI boom? — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

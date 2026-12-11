@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：全球结直肠癌无创早筛龙头（核心产品Cologuard及二代Cologuard Plus，2026年3月被雅培Abbott并购）；BLUE-C万人试验验证Cologuard Plus对结直肠癌整体灵敏度达93.9%–95%、癌前进展期腺瘤灵敏度达43.4%（远超血液早筛Shield的13.2%）。
+- 定位与说明：全球结直肠癌无创早筛龙头（核心产品Cologuard及二代Cologuard Plus，2026年3月被雅培Abbott并购）；BLUE-C万人试验验证Cologuard Plus对结直肠癌整体灵敏度达93.9%–95%、癌前进展期腺瘤灵敏度达43.4%（远超血液早筛Shield的13.2%）。
 - 关联账号与官方入口：
   - 公司官网（Exact Sciences）：[机构／作者主页](https://www.exactsciences.com/) · 登记对象 `digest-publisher-1bce00e3523d20bd7e417a25` — 全球结直肠癌无创早筛龙头（核心产品Cologuard及二代Cologuard Plus，2026年3月被雅培Abbott并购）；BLUE-C万人试验验证Cologuard Plus对结直肠癌整体灵敏度达93.9%–95%、癌前进展期腺瘤灵敏度达43.4%（远超血液早筛Shield的13.2%）。
 
@@ -42,7 +42,7 @@
   > - Primary Source Title: \*Guardant Health, Inc. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论文通讯作者。
+- 定位与说明：• 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论文通讯作者。
 - 关联账号与官方入口：
   - arXiv Author Index（Zuxuan Wu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Zuxuan) · 登记对象 `digest-publisher-913103314c0416d45a3785d7`
   - arXiv作者检索（Zuxuan Wu）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan) · 登记对象 `digest-publisher-fbb2cf5346a228e471e4be03` — • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论文通讯作者。
@@ -61,7 +61,7 @@
   > 【信源巡检核心摘要】 Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。 — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
 

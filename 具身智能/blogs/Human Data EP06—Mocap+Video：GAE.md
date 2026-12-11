@@ -27,9 +27,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/dbf0c7438df818560638b6daabc82ecce09d4f5ad21649f8f28a70df74da92b6) · 固定材料版本 `digest-material-dbf0c7438df818560638b6daabc82ecce09d4f5ad21649f8f28a70df74da92b6@1` · [一手原站](https://arxiv.org/abs/2609.34233)
 
-- ==GAE 是什么（核心定义）==：GAE（General Action Expert，arXiv:2609.34233）是西湖大学 MiLAB 王东林与一作 [Yuefan Wang](../entities/people/Yuefan%20Wang.md)（王悦凡）团队面向人形机器人全身遥操作与动作追踪提出的通用动作策略模型，通过定制体型代理模型（Humanoid-Proportioned SMPL）几何对齐、两阶段 Generator–Executor 解耦及 RoPE 时延前瞻训练，直接消化多源人类动作中的重定向畸变与通信延迟。
+- ==GAE 是什么（定义）==：GAE（General Action Expert，arXiv:2609.34233）是西湖大学 MiLAB 王东林与一作 [Yuefan Wang](../entities/people/Yuefan%20Wang.md)（王悦凡）团队面向人形机器人全身遥操作与动作追踪提出的通用动作策略模型，通过定制体型代理模型（Humanoid-Proportioned SMPL）几何对齐、两阶段 Generator–Executor 解耦及 RoPE 时延前瞻训练，直接消化多源人类动作中的重定向畸变与通信延迟。
 - 背景与归属：信源为 Human Data EP06 栏目对西湖大学 MiLAB 与西湖机器人研发团队的专访，关联论文 arXiv:2609.34233；访谈发生于团队真机视频曝光后的商业化与融资推进期，观点立场偏重工程规模化与多源数据融合路线。
-- 核心实证与边界：在超 10,000 小时 MoCap 与视频混合的百万级轨迹上，团队指出引入 MoE 等模型架构调整仅带来约 1%–2% 的性能差异，而数据多样性配比、几何对齐重定向与延迟自适应（Anticipation）训练带来 10%–20% 的跃升；但 852M 参数的 MoE Transformer 相比同级 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) SONIC（42M MLP）体量膨胀约 20 倍，且论文在强调无需外置感知的同时未披露机载 Jetson 端到端推理耗时与百次级真实掉线摔机率。
+- 实证与边界：在超 10,000 小时 MoCap 与视频混合的百万级轨迹上，团队指出引入 MoE 等模型架构调整仅带来约 1%–2% 的性能差异，而数据多样性配比、几何对齐重定向与延迟自适应（Anticipation）训练带来 10%–20% 的跃升；但 852M 参数的 MoE Transformer 相比同级 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) SONIC（42M MLP）体量膨胀约 20 倍，且论文在强调无需外置感知的同时未披露机载 Jetson 端到端推理耗时与百次级真实掉线摔机率。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1: Real-time whole-body humanoid teleoperation with GAE. GAE enables humanoid ro…](assets/auto_pdf_dbf0c743_fig1.webp)
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原论文 p.7 · Fig. 5: ”free-style” produced by self-referential control. (a) Cradling sway; (b) Wid…](assets/auto_pdf_dbf0c743_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 这篇发表于 2025-11-07 的 Human Data EP06—Mocap+Video 专访（紧随西湖机器人在 2025 年 9 月底放出的实景搏击/端水一镜到底全身遥操作展示，其正式技术论文于 2026-09-28 发布为 arXiv:2609.34233）正面回答了从 EP01 到 EP05（含 VideoMimic、HUB、TWIST、Hover、GMT 等系列）累积的核心疑问：当人体动作数据源不再局限于单一动捕或单目 RGB 视频，规模放大后该如何消除重定向畸变与遥操作物理延时？
 
@@ -76,7 +76,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | [Weave](Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md) | 人机物体交互（HOI）专项动捕片段 | 全身移动抓取 + 灵巧操作一体追踪 | 聚焦高接触物体操作与协同稳定性 | 覆盖极长尾动态跑跳动作的密度不如 GAE / SONIC 通用库 |
 | [HoloMotion-1 Technical Report](HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md) | 大规模混合 Video + MoCap 基础语料 | 统一运动基础模型架构 | 多接口全身策略兼容遥操与上层规划 | 开源全链路实机基准与延迟压力测试仍有待独立复测 |
 
-### 核心观点
+### 观点
 
 - ==观点==：GAE 把通用全身遥操的瓶颈重心从“单点网络架构（MoE）”成功转移到“千万级多样动作重采样 + 人机几何重配（Humanoid-Proportioned SMPL）+ RoPE 物理前瞻补偿”，证明了无显式在线 IK 求解器的端到端延迟吞吐可支撑 1,300 km 级远程敏捷控制；但 852M 参数的 MoE 代价如果没有配套的蒸馏压缩、机载推理延时白皮书和外置视觉/深度传感器接入，就还只能停留在高配平地演示与数据采集底层工具，无法直接充当家庭/工业移动作业产品的全天候控制器。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：完整转述 Fortune 2026-10-28 对 AJ Jain 与 Marcelle Flowers 的专访细节。
+- 定位与说明：完整转述 Fortune 2026-10-28 对 AJ Jain 与 Marcelle Flowers 的专访细节。
 - 关联账号与官方入口：
   - News Media（Superpower Daily）：[机构／作者主页](https://superpowerdaily.com/) · 登记对象 `digest-publisher-266d68b0619e39a4612b473b` — 完整转述 Fortune 2026-10-28 对 AJ Jain 与 Marcelle Flowers 的专访细节。
 
@@ -25,7 +25,7 @@
   > Khosla Ventures led the round. The startup says its software supports office workers, while acknowledging that some tasks still need human judgment. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

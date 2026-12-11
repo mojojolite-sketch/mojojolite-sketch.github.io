@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站）
+- 定位与说明：New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站）
 - 关联账号与官方入口：
   - official\_site（NEA）：[机构／作者主页](https://www.nea.com/) · 登记对象 `digest-publisher-1e01d0598705d9371bc0a6a1` — New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站）
 
@@ -38,7 +38,7 @@
   > Factory: The Platform for Agent-Native Development Blog Factory: The Platform for Agent-Native Development by Madison Faulkner and Aaron Jacobson | Sep 25, 2025 “The great opportunity is not beating the latest benchmark – it is in building the enterprise abstraction which enables modernization of codebases. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

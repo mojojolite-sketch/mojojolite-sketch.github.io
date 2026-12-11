@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：开源 Motubrain、Motubrain-2.0 与 RealWorldInference 推理控制代码库。
+- 定位与说明：开源 Motubrain、Motubrain-2.0 与 RealWorldInference 推理控制代码库。
 - 关联账号与官方入口：
   - GitHub（ShengShu AI）：[账号主页](https://github.com/shengshu-ai) · 登记对象 `digest-publisher-2c3afa8d5becd7fc80e90341` — 开源 Motubrain、Motubrain-2.0 与 RealWorldInference 推理控制代码库。
 
@@ -27,7 +27,7 @@
   > Motubrain 2.0 is a 20-billion-parameter world–action model (WAM) for language-guided robot manipulation. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

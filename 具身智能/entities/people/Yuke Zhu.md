@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：NVIDIA / UT Austin
+- 定位与说明：NVIDIA / UT Austin
 - 关联账号与官方入口：
   - arXiv Author Index（Yuke Zhu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuke) · 登记对象 `digest-publisher-aea538a5072419423e99fc06` — NVIDIA / UT Austin
 
@@ -106,7 +106,7 @@
   > 【信源巡检核心摘要】 NVIDIA GEAR Lab 发布通用人形机器人开源基础模型 GR00T N1 与 N1.5 技术报告（https://arxiv.org/abs/2503.14734）及官方代码库 https://github.com/NVIDIA/Isaac-GR00T 与全身控制框架 https://github.com/NVlabs/GR00T-WholeBodyControl 。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：麻省理工学院化学工程系Warren K. Lewis教授，微反应工程、连续流化学与模块化自动化药物合成系统权威学者，与Connor Coley等共同推进AI逆合成规划与流化学硬件闭环。
+- 定位与说明：麻省理工学院化学工程系Warren K. Lewis教授，微反应工程、连续流化学与模块化自动化药物合成系统权威学者，与Connor Coley等共同推进AI逆合成规划与流化学硬件闭环。
 - 关联账号与官方入口：
   - MIT教授主页（Klavs F. Jensen）：[机构／作者主页](https://cheme.mit.edu/profile/klavs-f-jensen/) · 登记对象 `digest-publisher-57871aee0f4785001fedfc97` — 麻省理工学院化学工程系Warren K. Lewis教授，微反应工程、连续流化学与模块化自动化药物合成系统权威学者，与Connor Coley等共同推进AI逆合成规划与流化学硬件闭环。
 
@@ -36,7 +36,7 @@
   > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
+- 定位与说明：Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
 - 关联账号与官方入口：
   - Personal Website（Ted Xiao）：[机构／作者主页](https://tedxiao.me/) · 登记对象 `digest-publisher-5cc80247832358dbc2e76482`
   - X（Ted Xiao）：[账号主页](https://x.com/xiao_ted) · 登记对象 `digest-publisher-b3b25b717a25cadc7ee22270` — Ted Xiao 官方 X 账号（@xiao\_ted），发布具身智能、机器人学习与物理 AI 研究观点。
@@ -38,7 +38,7 @@
   > (a) Post-AGI Physical Bottleneck & Amdahl's Law: - Even if digital AGI ("Bits", data-center "country of geniuses") and general-purpose embodied robotics ("Atoms", dexterous manipulation) both achieve full success, physical-world prosperity and technology commercialization will not automatically accelerate proportionally. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

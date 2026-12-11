@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 
 [本地原件归档](../../../raw/c5d2431bca7283ea03f3fcce3c68859cb44a3d9ebf85b09f125291694a80e008) · 固定材料版本 `digest-material-c5d2431bca7283ea03f3fcce3c68859cb44a3d9ebf85b09f125291694a80e008@1` · [一手原站](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Plato 是什么（核心定义）==：Plato（Plato Technologies, Inc.）是一家面向 AI 实验室构建高保真、可重置企业软件仿真工作区与过程级强化学习（RL）验证器（verifier）的训练环境与数据实验室，用于替代高风险的生产系统直连试错，解决代理（agent）在长程复杂工作流中易破坏真实业务数据或利用评测漏洞刷分（reward hacking）的缺口。
+- ==Plato 是什么（定义）==：Plato（Plato Technologies, Inc.）是一家面向 AI 实验室构建高保真、可重置企业软件仿真工作区与过程级强化学习（RL）验证器（verifier）的训练环境与数据实验室，用于替代高风险的生产系统直连试错，解决代理（agent）在长程复杂工作流中易破坏真实业务数据或利用评测漏洞刷分（reward hacking）的缺口。
 - 背景与归属：Plato 成立于 2025 年、总部位于 San Francisco，由 CEO Robert Farlow（Waterloo 毕业，曾于 Yutori 搭建支持 computer-use 模型训练的标注平台）与 CTO Pranav Putta（Georgia Tech 毕业，具备计算机视觉、机器人与 RL 背景，曾于 MultiOn 训练 computer-use 模型）联合创立；公司于 2026-10-28 通过 [PR Newswire 官方新闻稿](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html) 宣布完成 \$1,600 万美元（\$16 million）A 轮融资，由 Nava Ventures 领投（创始人 Freddie Martignetti 加入董事会），种子轮领投方 Gradient Ventures、Transpose Platform 及 Microsoft AI CEO Mustafa Suleyman 个人参投，累计融资额达 \$1,900 万美元。
-- 核心实证与边界：在自研基准 [Computer Work Val v1.0](https://plato.so/research/computer-work-val/)（300 项跨 10 行业、36 岗位的真实工作仿真任务，依托 210 个仿真应用）中，高推理档位（high）下最高平均 pass@1 为 Gemini 4 Argon 的 58.5%，其后为 Claude Opus 5.5（52.5%）、GPT-6 Astra（43.1%）、Grok 4.7（39.9%）与 Muse Wonder（39.6%），且各模型 62% 至 70% 的失败被任务作者评定为会造成实际经济或业务损失（Costly），6% 至 14% 属于严重后果（Severe）；在 [Web Clone Bench](https://plato.so/research/web-clone-bench/)（9 个无源码参考 Web 应用从零复刻任务）中，Claude Opus 5.5 在 xhigh 档位取得最高全量得分 34.2%（单次运行平均耗时 5h 36m、平均成本 \$652.07、10,305 步），约为第二名 GPT-6 Astra max 档位（17.5%、\$207.27、6h 20m、1,290 步）的近两倍。实证边界方面，两套基准的榜单成绩、失败后果分级与防 reward hacking 效果均由 Plato 自研自测发布，尚未见独立第三方实验室盲测复现；使用 Plato 环境进行 RL 后训练相比合成环境的实际性能增益幅度、A 轮估值、客户合约金额、按 trajectory 或订阅的商业定价及专家造题单价均未披露。
+- 实证与边界：在自研基准 [Computer Work Val v1.0](https://plato.so/research/computer-work-val/)（300 项跨 10 行业、36 岗位的真实工作仿真任务，依托 210 个仿真应用）中，高推理档位（high）下最高平均 pass@1 为 Gemini 4 Argon 的 58.5%，其后为 Claude Opus 5.5（52.5%）、GPT-6 Astra（43.1%）、Grok 4.7（39.9%）与 Muse Wonder（39.6%），且各模型 62% 至 70% 的失败被任务作者评定为会造成实际经济或业务损失（Costly），6% 至 14% 属于严重后果（Severe）；在 [Web Clone Bench](https://plato.so/research/web-clone-bench/)（9 个无源码参考 Web 应用从零复刻任务）中，Claude Opus 5.5 在 xhigh 档位取得最高全量得分 34.2%（单次运行平均耗时 5h 36m、平均成本 \$652.07、10,305 步），约为第二名 GPT-6 Astra max 档位（17.5%、\$207.27、6h 20m、1,290 步）的近两倍。实证边界方面，两套基准的榜单成绩、失败后果分级与防 reward hacking 效果均由 Plato 自研自测发布，尚未见独立第三方实验室盲测复现；使用 Plato 环境进行 RL 后训练相比合成环境的实际性能增益幅度、A 轮估值、客户合约金额、按 trajectory 或订阅的商业定价及专家造题单价均未披露。
 
 > 口径与利益披露：核心事实全部取材自 Plato Technologies, Inc. 官方融资新闻稿及 Plato 官网发布的 Computer Work Val v1.0 与 Web Clone Bench 技术研究页，属于融资宣发与自研基准发布口径，Plato 本身即训练环境与数据实验室商业体，所选评测任务与仿真栈服务于展示其环境高保真度与过程验证器壁垒。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 ![融资 1600 万美金，Nava 领投，微软 AI CEO 个…：avg pass@1对比](assets/auto_c5d2431b_bar.svg)
 
@@ -97,7 +97,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 | 评价与验收机制 | 真实从业者出题 + 状态级过程 verifier + 4 维破坏后果分级 | 领域专家用户故事转端到端功能与视觉行为测试 + 防抄袭检测 | 工作区已记录其 2026 年先后并购 Deeptune 与 Sepal AI 强化环境/评估版图 |
 | 核心瓶颈与差距 | 顶尖模型高推理档位平均 pass@1 仅 39.6%–58.5%，大量失败带来资金或客户侧风险 | 最高全分仅 34.2%（耗时 5.6 小时、单次 \$652），多数模型低于 15% | 双方业务细节与 Plato RL 后训练相对合成环境的边际增益对比尚缺公开定量对照 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Plato 的核心竞争壁垒在可重置的 210 应用仿真栈之上，更集中于经过 5 步准入的在职专家将数据埋入真实业务摩擦点并编写防 reward hacking 过程验证器的产能组织能力；在 Computer Work Val 上即便是前沿模型也仅达到 39.6%–58.5% pass@1 且伴随高比例 Costly/Severe 级错误，说明数字白领自动化当前仍受制于跨系统状态对账与约束遵守，而随着 Mercor 等数据平台向高保真环境延伸，Plato 能否证明其环境对模型 RL 后训练的不可替代增益及规模化降本，将决定其估值天花板。
 

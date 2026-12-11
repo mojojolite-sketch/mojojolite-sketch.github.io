@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：对应学者实体 Wanrong Zheng。
+- 定位与说明：对应学者实体 Wanrong Zheng。
 - 关联账号与官方入口：
   - GitHub（ZoeyZheng0 (GitHub)）：[账号主页](https://github.com/ZoeyZheng0) · 登记对象 `digest-publisher-cfdfeee8882dabe5f6ed6dd1` — 对应学者实体 Wanrong Zheng。
 
@@ -31,7 +31,7 @@
   > Zero-shot Vision-and-Language Navigation (VLN) agents powered by multimodal large language models still tend to drift off course, halt prematurely, and achieve low overall success rates. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

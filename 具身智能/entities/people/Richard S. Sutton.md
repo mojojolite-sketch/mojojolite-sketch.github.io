@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：个人学者主页（University of Alberta / Amii）
+- 定位与说明：个人学者主页（University of Alberta / Amii）
 - 关联账号与官方入口：
   - Personal Site（Richard S. Sutton）：[机构／作者主页](http://incompleteideas.net/) · 登记对象 `digest-publisher-6cd5caefadbe6c4f2399ed22` — 个人学者主页（University of Alberta / Amii）
 
@@ -28,7 +28,7 @@
 
 - MDP强化学习5步
 
-> 导读核心结论：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
+> 导读要点：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -49,7 +49,7 @@
   > sources cited in the book (Many thanks to Daniel Plop!) — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

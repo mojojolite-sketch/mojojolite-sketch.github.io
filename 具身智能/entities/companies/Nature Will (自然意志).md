@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Nature Will 官方门户入口 官方 X 发布账号 (@naturewill) 官方真机实验视频频道
+- 定位与说明：Nature Will 官方门户入口 官方 X 发布账号 (@naturewill) 官方真机实验视频频道
 - 📊 深度研究报告（Tearsheet）：[Nature Will (自然意志) · 50B 具身大脑、硬软解耦约束与商业化检验](https://mojojolite-sketch.github.io/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/nature-will/refs/index.html)
 - 关联账号与官方入口：
   - Official Website（Nature Will (自然意志)）：[机构／作者主页](https://www.naturewill.com/) · 登记对象 `digest-publisher-9a68ec978a7a2f8df52d2037` — Nature Will 官方门户入口
@@ -95,7 +95,7 @@
   > Nature Will is a research-driven organization dedicated to building the physical artificial general intelligence. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《HandsOn: A Large-Scale Simulation Benc…》
 

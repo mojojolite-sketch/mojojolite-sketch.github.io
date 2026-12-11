@@ -30,15 +30,15 @@ origin_domain: "youtube"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Coatue 对冲基金函数化架构是什么（核心定义）==：Coatue Management 提出的一套多执行器投研工程流水线，将对冲基金抽象为函数 `fund(c_external, c_internal) -> (selection, size, timing)`，把外部市场信息流与机构内部逾十年的交易决策档案压缩为可审计、可按 North Star 指标逐节点爬坡优化的子函数图，以解决长上下文单体大模型直接做组合决策时不可控与信号失真的问题；当前公开演讲未披露实盘业绩归因与底层模型及数据源配置。
+- ==Coatue 对冲基金函数化架构是什么（定义）==：Coatue Management 提出的一套多执行器投研工程流水线，将对冲基金抽象为函数 `fund(c_external, c_internal) -> (selection, size, timing)`，把外部市场信息流与机构内部逾十年的交易决策档案压缩为可审计、可按 North Star 指标逐节点爬坡优化的子函数图，以解决长上下文单体大模型直接做组合决策时不可控与信号失真的问题；当前公开演讲未披露实盘业绩归因与底层模型及数据源配置。
 - 背景与归属：核心主讲人为 Coatue Management 对冲基金团队 Head of AI & Partner Frank Long（2025 年加入 Coatue，此前曾任 Goldman Sachs Global Institute / Office of Applied Innovation VP 及 Google Product Manager；其个人 LinkedIn、X 与大会讲者目录均未检索到公开索引账号），演讲发表于 [AI Engineer NYC 2026（AIE NYC）](https://www.youtube.com/watch?v=AYFcmnQrZCg) 官方频道 [AI Engineer](https://www.youtube.com/@aiDotEngineer)（2026-11-05 发布，片长 14m04s）；[Coatue Management](https://www.coatue.com/) 由 Philippe Laffont（Tiger Cub）于 1999 年创立，横跨一二级科技市场投资，公开第三方估算其 AUM 处于 \$70B 至 \$90B+ 区间。
-- 核心实证与边界：演讲基于 8 页幻灯片与生产级架构全景图（12:39 展示的屏保级复杂流水线图）拆解工程范式，给出「仅开放 25 % 必要系统登录权限则顶级投资人亦无法发挥能力」的 Screen-to-API Parity 量化类比，以及生产图谱中单节点至少 10 个超参数、每参数至少 20 个有效取值的搜索空间规模边界；实证与商业披露边界明确存在缺口——这场 14 分钟公开演讲未披露 Coatue 内部实盘 PnL 归因、夏普比提升幅度、具体 API Schema、实际选用的模型与 harness 供应商配比，以及私密另类数据源清单。
+- 实证与边界：演讲基于 8 页幻灯片与生产级架构全景图（12:39 展示的屏保级复杂流水线图）拆解工程范式，给出「仅开放 25 % 必要系统登录权限则顶级投资人亦无法发挥能力」的 Screen-to-API Parity 量化类比，以及生产图谱中单节点至少 10 个超参数、每参数至少 20 个有效取值的搜索空间规模边界；实证与商业披露边界明确存在缺口——这场 14 分钟公开演讲未披露 Coatue 内部实盘 PnL 归因、夏普比提升幅度、具体 API Schema、实际选用的模型与 harness 供应商配比，以及私密另类数据源清单。
 
 > 口径与利益披露：本分析完全依据 [AI Engineer NYC 2026 主题演讲原视频](https://www.youtube.com/watch?v=AYFcmnQrZCg) 与 [Coatue 官网](https://www.coatue.com/) 公开信息；Frank Long 作为 Coatue Management 在任合伙人兼 AI 负责人，在行业开发者大会演讲天然带有展示技术壁垒、吸引 AI 工程人才及确立投研自动化方法论话语权的立场激励，关键机密参数与实盘收益均属未披露项。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 顶层函数抽象与 Screen-to-API Parity 原则
 
@@ -87,7 +87,7 @@ Long 明确反对全盘 LLM 化（No "LLM Everything"），强调「为自动化
 | LLMs / AI Agents | 灰色 | 非结构化综合、翻译与结构化抽取、多工具调用规划（GPU 推理） | 不擅长将洞察直接映射为组合仓位变动，受模型/思考深度/harness 超参影响大 |
 | 人类（Humans） | 红色 | 管理层访谈、模糊情境判断、借助确定性检索将洞察转化为组合决策 | 受限于屏幕手工操作带宽，需依赖 Screen-to-API Parity 释放信息处理规模 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Coatue 这套工程体系真正拉开与常规 AI 投研差距的护城河，在于 10 余年沉淀且可被 check 节点实时检索的 `c_internal` 历史交易与放弃交易档案库，配合将组合仓位映射显式留给人类（拒绝全盘 LLM 接管）以及按 North Star 指标做子模块爬坡的工程克制；但鉴于 14 分钟公开演讲未披露实盘 PnL 归因、夏普比提升与实际模型及数据源配比，外部尚无法从公开资料验证该架构对二级市场超额收益的真实边际贡献，后续可跟踪 Coatue 工程团队是否发布基于特定子任务基准的量化消融实验数据或开源 harness 组件。
 

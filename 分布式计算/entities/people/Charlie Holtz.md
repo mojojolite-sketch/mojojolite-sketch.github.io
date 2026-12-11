@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence Labs，与 Alexandr Wang 和 Nat Friedman 合作研发下一代多 Agent 开发者界面。
+- 定位与说明：Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence Labs，与 Alexandr Wang 和 Nat Friedman 合作研发下一代多 Agent 开发者界面。
 - 关联账号与官方入口：
   - X（Charlie Holtz）：[账号主页](https://x.com/charlieholtz) · 登记对象 `digest-publisher-63dacc704fd7f8b4bf6c30ec` — Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence Labs，与 Alexandr Wang 和 Nat Friedman 合作研发下一代多 Agent 开发者界面。
 
@@ -37,7 +37,7 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

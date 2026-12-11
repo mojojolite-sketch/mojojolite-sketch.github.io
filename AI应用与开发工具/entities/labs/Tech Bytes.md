@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：转载 GeekWire 2026-10-21 对 Rosie CEO Mitra Raman 深度专访的科技资讯站。
+- 定位与说明：转载 GeekWire 2026-10-21 对 Rosie CEO Mitra Raman 深度专访的科技资讯站。
 - 关联账号与官方入口：
   - News Media（Tech Bytes）：[机构／作者主页](https://techbytes.app/) · 登记对象 `digest-publisher-aaa5ff16d6959e7872389e06` — 转载 GeekWire 2026-10-21 对 Rosie CEO Mitra Raman 深度专访的科技资讯站。
 
@@ -25,7 +25,7 @@
   > Seattle domestic care startup Rosie raised \$7M from Bling Capital and Reach Capital to expand its subscription home-help platform to Austin and San Francisco. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

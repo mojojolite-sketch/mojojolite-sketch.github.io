@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：产业链一手调研首发入口
+- 定位与说明：产业链一手调研首发入口
 - 关联账号与官方入口：
   - X（Ming-Chi Kuo (@mingchikuo)）：[账号主页](https://x.com/mingchikuo) · 登记对象 `digest-publisher-a7da3afbdcb01e4e0588f285` — 产业链一手调研首发入口
 
@@ -25,7 +25,7 @@
   > 郭明錤｜Ming-Chi Kuo on X: "iOS 27 will bring tighter system-level integration with Apple Intelligence. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

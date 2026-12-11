@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Investor Relations（Zhihu Investor Relations）：[机构／作者主页](https://ir.zhihu.com/) · 登记对象 `digest-publisher-141025faab0a3ea83e55d77c`
   - Official Site（Zhihu）：[机构／作者主页](https://www.zhihu.com/) · 登记对象 `digest-publisher-c98e39a37a27ce32efbcc061`
@@ -44,7 +44,7 @@
   > Zhihu Inc. (NYSE: ZH; HKEX: 02390; SEC CIK: 0001835724) 2026 年 9 月—10 月公告通函（Form 6-K / HKEX Major Transaction Circular）：2026 年 9 月 6 日，知乎披露全资子公司北京智者探索科技有限公司（Beijing Zhizhe Tansuo Technology Co., Ltd.）拟以自有资金人民币 15 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

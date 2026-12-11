@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Ouster, Inc. 官方主体入口
+- 定位与说明：Ouster, Inc. 官方主体入口
 - 关联账号与官方入口：
   - Official Website（Ouster, Inc.）：[机构／作者主页](https://ouster.com/) · 登记对象 `digest-publisher-20d998e3de3500a650b8ef52` — Ouster, Inc. 官方主体入口
 
@@ -62,7 +62,7 @@
   > or the “Company”), a leader in sensing and perception for Physical AI, announced financial results for the three months ended September 30, 2026. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

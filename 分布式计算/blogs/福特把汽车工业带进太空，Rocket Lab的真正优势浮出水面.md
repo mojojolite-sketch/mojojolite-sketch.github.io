@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 [本地原件归档](../../../raw/13490b1ae369ddfd32bfe273b5d89b3346a70739a6dd256a1380747576060843) · 固定材料版本 `digest-material-13490b1ae369ddfd32bfe273b5d89b3346a70739a6dd256a1380747576060843@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) · [触发线索（火箭lab）](https://mp.weixin.qq.com/s/62O76WgIx90HA0XHx8FgoQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==航天器工业化批量制造路径是什么（核心定义）==：面对通信、国防与地球观测星座从单星定制转向数十至数百颗规模化补网的需求，工业化路径旨在通过标准化接口、供应商品控、自动化产线与过程数据控制压缩单星成本并稳定交付节奏。产业内呈现两条互补对照路线：其一是外部制造业赋能（2026 年 11 月 23 日 Ford Motor Company 经旗下 Industrial Platform LLC 对美国航天系统主承包商 Revolution Space 进行少数股权投资，导入汽车工业设计、自动化制造与供应链管理体系）；其二是内部垂直整合（Rocket Lab 经自研 Gauss 霍尔电推进及连续并购 Sinclair Interplanetary、Planetary Systems、SolAero、Advanced Solutions、GEOST、Mynaric 与 Motiv Space Systems，将关键子系统、整星制造与 Launch Services 收归自有体系）。
+- ==航天器工业化批量制造路径是什么（定义）==：面对通信、国防与地球观测星座从单星定制转向数十至数百颗规模化补网的需求，工业化路径旨在通过标准化接口、供应商品控、自动化产线与过程数据控制压缩单星成本并稳定交付节奏。产业内呈现两条互补对照路线：其一是外部制造业赋能（2026 年 11 月 23 日 Ford Motor Company 经旗下 Industrial Platform LLC 对美国航天系统主承包商 Revolution Space 进行少数股权投资，导入汽车工业设计、自动化制造与供应链管理体系）；其二是内部垂直整合（Rocket Lab 经自研 Gauss 霍尔电推进及连续并购 Sinclair Interplanetary、Planetary Systems、SolAero、Advanced Solutions、GEOST、Mynaric 与 Motiv Space Systems，将关键子系统、整星制造与 Launch Services 收归自有体系）。
 - 背景与归属：本条目核心事实依据 Rocket Lab Corporation（NASDAQ: RKLB）2026 年 11 月 9 日向 SEC 提交的 Q3 2026 Form 10-Q（0001819994-26-000074）与 Form 8-K、2025 年 8 月 12 日 GEOST 收购 Form 8-K Exhibit 99.1（0001753926-25-001284）、2026 年 4–5 月 Mynaric/Motiv 收购及 Gauss 产线公开报道，以及 2026 年 11 月 23 日 Ford 与 Revolution Space 官方合作公告摘要（BusinessWire / MGMT Boston）；仅作线索触发的外部公众号已剥离至顶部元数据。
-- 核心实证与边界：依据 Q3 2026 Form 10-Q，Rocket Lab 单季总营收创纪录达 \$267.83M（同比 +72.7%，按四舍五入约 73%），其中 Space Systems 营收 \$214.76M（占比 80.2%，同比 +88.1%），Launch Services 营收 \$53.07M（占比 19.8%，同比 +29.7%，当季完成 6 次 Electron 发射），总积压订单达 \$3.57B（Launch \$1.85B、Space Systems \$1.72B，含 117 次发射与 16 次 Neutron 任务），在制与在研航天器超过 55 艘。实证边界方面：① Ford 对 Revolution Space 的投资金额、持股比例与目标卫星产能均未公开（not_disclosed），且尚待监管与惯例交割审批；② Rocket Lab 未单独披露 Gauss、Mynaric 与 Motiv 的独立盈利与外部订单规模，Neutron 因一级贮箱复材前封头（forward dome）空洞缺陷重制，首飞已推迟至 2027 年，而 Iridium 收购（企业价值约 \$8.0B）仍待 FCC 审批预计 2027 年交割。
+- 实证与边界：依据 Q3 2026 Form 10-Q，Rocket Lab 单季总营收创纪录达 \$267.83M（同比 +72.7%，按四舍五入约 73%），其中 Space Systems 营收 \$214.76M（占比 80.2%，同比 +88.1%），Launch Services 营收 \$53.07M（占比 19.8%，同比 +29.7%，当季完成 6 次 Electron 发射），总积压订单达 \$3.57B（Launch \$1.85B、Space Systems \$1.72B，含 117 次发射与 16 次 Neutron 任务），在制与在研航天器超过 55 艘。实证边界方面：① Ford 对 Revolution Space 的投资金额、持股比例与目标卫星产能均未公开（not_disclosed），且尚待监管与惯例交割审批；② Rocket Lab 未单独披露 Gauss、Mynaric 与 Motiv 的独立盈利与外部订单规模，Neutron 因一级贮箱复材前封头（forward dome）空洞缺陷重制，首飞已推迟至 2027 年，而 Iridium 收购（企业价值约 \$8.0B）仍待 FCC 审批预计 2027 年交割。
 
 > 口径与利益披露：SEC Form 10-Q 与 Form 8-K 为 Rocket Lab 法定监管财务口径，Ford/Revolution Space 公告为交易双方联合声明口径（利益相关方均倾向强调制造协同与工业化叙事，且对关键财务条款保留未披露状态）。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 两条航天制造工业化路径：外部汽车产能输出 vs 内部供应链收编
 
@@ -67,7 +67,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 | 商业规模与财务实证 | 2026-11-23 宣布少数股权投资，金额、产能与商业订单均未披露 | Q3 2026 营收 \$267.83M（+72.7% YoY），Space Systems \$214.76M，总积压 \$3.57B（55+ 在制航天器） | Rocket Lab 已进入规模交付与毛利率爬坡验证期 |
 | 核心制约与待观察变量 | 航天器洁净室与高可靠工艺对汽车产线经验的迁移效率、交易监管审批与首批量产订单 | 33.2% 分部毛利率改善、9M 42% 单一政府客户集中度、2027 年 Neutron 复材封头重制首飞与 Iridium \$8.0B 交割 | 两路线长期均受单位制造成本、批次一致性与准时交付率裁决 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Ford 通过 Industrial Platform LLC 投资 Revolution Space 印证了商业航天从作坊式定制向工业化批产演进的行业共识，但两家主体所处的实证阶段存在代际差异——Rocket Lab 依托 Q3 2026 Space Systems \$214.76M 单季营收（占总营收 80.2%）、\$3.57B 在手积压订单及 Sinclair Interplanetary/SolAero/GEOST/Mynaric/Motiv 垂直整合体系已完成从零到规模订单的验证，其核心矛盾已转变为 55+ 在制航天器交付下的分部毛利率爬坡（当前 33.2%）、9M 2026 达 42% 的政府客户集中度分散，以及 2027 年 Neutron 复材前封头重制后的首飞履约与 Iridium \$8.0B 并购交割后现金消耗控制；相比之下，Ford 与 Revolution Space 尚无披露金额、产线节点或商业合同支撑，短期内不构成对 Rocket Lab 的直接订单替代，中长期仅作为潜在供应链竞争者纳入跟踪。
 

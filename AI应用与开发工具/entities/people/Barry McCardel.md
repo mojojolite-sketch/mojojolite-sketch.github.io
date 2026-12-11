@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传统BI聊天外挂失效本质。
+- 定位与说明：• Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传统BI聊天外挂失效本质。
 - 关联账号与官方入口：
   - X（Barry McCardel）：[账号主页](https://x.com/barrald) · 登记对象 `digest-publisher-c6f06d3066a4f0649d778d37` — • Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传统BI聊天外挂失效本质。
 
@@ -37,7 +37,7 @@
   > Announcing Hex 4.0, and a \$100m fundraise — building toward the agent-native future for analytics. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

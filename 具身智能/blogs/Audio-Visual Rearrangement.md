@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 - ==Audio-Visual Rearrangement (AVR) 与 MAS 架构是什么（核心定义）==：Audio-Visual Rearrangement 将声源定位导航与室内物体重排合并为单轮语音驱动任务（唯一说话人仅在回合起点发声 1 次，移动机械臂须在 5,000 步内同时解出目标物体与交付方位并完成抓取递送）。论文基于 Qwen2.5-Omni-7B 旁路引入 Motion-Aware Spatial (MAS) Audio Encoder，从 16 kHz 双耳音频梅尔谱与耳间相位差提取初始空间声学特征，并利用 Motion Adapter 结合智能体移动相对位姿动态更新声源表征。
 - 背景与归属：口径与利益披露方面，本篇为高校联合学术预印本（arXiv:2611.30171v1），7 位作者中有 5 位来自中国农业大学（Ruohao Guo、Jiatong Ye、Chenwei Dong、Guangyao Li、Zhenbo Li，占 5/7），其余两位分别来自 MBZUAI（Jinxing Zhou）与 UC Berkeley（Dantong Niu）；Triage 自动线索曾误标为 Intel（系字符子串误匹配，正文单位不含 Intel）。项目虽声明即将开源代码与权重，但截至 2026-11-25 尚未正式释放，论文定位是在受控仿真基准中突出自提空间音频模块的增益。
-- Empirical 核心结果与实证边界：在 Habitat 3.0 与 SoundSpaces 2.0 构建的 400 条评测轨迹（200 seen / 200 unseen，涵盖 11 个未见场景、初始测地距离 2–25 m）上，本文全模型取得 Seen OSR 20.5%、Unseen OSR 17.0%（Unseen TSA 47.6%、CDSR 49.3%，平均步数 2,685.5），高于零样本 Qwen2.5-Omni（0.0%）、模块化语言智能体（Unseen 7.0%）及带真值场景图的 LLM Planner（Unseen 11.5%），并明显拉开单声道消融基线（Unseen OSR 3.5%）。实证边界在于，全部 150k 训练样本与评测均依赖 Qwen3-TTS 合成语音及「说话人全程静止」的仿真假设，未在真实物理噪声、复杂混响或移动声源真机上验证，且未见场景绝对任务成功率仍不足 18%。
+- Empirical 结果与实证边界：在 Habitat 3.0 与 SoundSpaces 2.0 构建的 400 条评测轨迹（200 seen / 200 unseen，涵盖 11 个未见场景、初始测地距离 2–25 m）上，本文全模型取得 Seen OSR 20.5%、Unseen OSR 17.0%（Unseen TSA 47.6%、CDSR 49.3%，平均步数 2,685.5），高于零样本 Qwen2.5-Omni（0.0%）、模块化语言智能体（Unseen 7.0%）及带真值场景图的 LLM Planner（Unseen 11.5%），并明显拉开单声道消融基线（Unseen OSR 3.5%）。实证边界在于，全部 150k 训练样本与评测均依赖 Qwen3-TTS 合成语音及「说话人全程静止」的仿真假设，未在真实物理噪声、复杂混响或移动声源真机上验证，且未见场景绝对任务成功率仍不足 18%。
 
 ### 一、任务边界与基准拆解（AVR Benchmark）
 
@@ -48,7 +48,7 @@ Audio-Visual Rearrangement (AVR) 将音频导航与家庭物体重排合并为�
 - 位姿自适应残差更新：假设说话人全程静止，Motion Adapter（bottleneck 128）将当前位姿 Tt 与初始收听位姿 T0 的相对旋转平移编码为 motion embedding m，经 GELU(c+m)-GELU(c) 残差直接从 H0 计算 Ht，再经 MLP spatial projector 映射为 16 个 3584 维空间 token。
 - 三阶段课程与微调代价：Stage 1 在 33/2 场景分割上训练 10 epochs 学习方位/距离预测（Stage 2 验证集折叠方位角 MAE 为 19.41°、水平距离 MAE 为 1.058 m）；Stage 2 在 34/4 场景分割上冻结声学编码器训练 Motion Adapter 40 epochs；Stage 3 在 6 张 A100 GPU 上以 BF16 联合微调 projector 与 LoRA（rank=16、alpha=32、dropout=0.05、lr=1e-5、warmup 3%，有效 batch size 48），对动作名/坐标参数加权 2.0 交叉熵损失，输出 Explore/Navigate/Turn/Pick/Place/Done 六类技能。
 
-### 三、核心实验指标与赛道映射（紧扣具身智能 T1–T4）
+### 三、实验指标与赛道映射（紧扣具身智能 T1–T4）
 
 ![Audio-Visual Rearrangement：Unseen OSR对比](assets/auto_c8e48e37_bar.svg)
 
@@ -70,7 +70,7 @@ Audio-Visual Rearrangement (AVR) 将音频导航与家庭物体重排合并为�
   3. ❌ 抗噪与说话人相对放置是当前架构硬断裂：Table 4 在距说话人至少 2 m、距智能体至少 1 m 处加入单个等功率环境干扰声后，unseen OSR 从 17.0% 跌至 6.5%（跌幅 61.8%），CDSR 从 49.3% 跌至 27.1%；Table 2 中 Spatial Reference Destination（将物体放到离说话人最近支撑面）在 seen/unseen 均仅为 3.3%，且 Geodesic 初始距离超过 10–12 m 后成功率趋近停滞。
 - 本工作台推断：ASR/多模态大模型介入“声学空间感知”的价值在 S2 意图与人机协同定位层（补充 T3 Code-as-Policy 流程编排的被动触发输入），前提是前端麦克风阵列与声源分离独立于主干 VLM，而非由单次双耳录音硬编码静态几何假设；若不引入多轮声学重锚定与 T1/T3 独立视觉-力觉 Verifier，AVR 类端到端技能输出在真实噪杂家庭/厂房场景难以跨过 10% 可用门槛。
 
-### 核心观点
+### 观点
 - ==观点==：arXiv:2611.30171v1 的核心增量在于把“单次口令空间记忆”通过低维相对位姿适配器嵌入 Qwen2.5-Omni，在 S2 高层技能规划上优于盲目的纯文本场景图规划；但因底层依赖理想仿真位姿且单干扰声即致 OSR 腰斩（17.0%→6.5%），现阶段仅属 S2 多模态感知扩展研究，尚不构成 T1/T2 端到端实机操作路径突破。
 
 ---

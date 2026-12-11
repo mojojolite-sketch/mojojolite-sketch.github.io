@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件
+- 定位与说明：主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件
 - 关联账号与官方入口：
   - Official Website（The Washington Post）：[机构／作者主页](https://www.washingtonpost.com/) · 登记对象 `digest-publisher-28a45ad2234d9ba6f8324062` — 主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件
 
@@ -23,7 +23,7 @@
   > Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang 一手发布主体：Shaun Maguire 原始链接：https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/ 发布日期：2026-11-12 归属赛道：AI产业与商业 【信源巡检核心摘要】 Washington Post report covering mid-November 2026 X activity including Shaun Maguire's post defending Nvidia CEO Jensen Huang amid executive leadership turmoil, amplified by Elon Musk. 【分诊与中枢定位】 【AI产业与商业】Shaun Maguire：涉及 Jensen Huang, Elon Musk；含指标 2026 X — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

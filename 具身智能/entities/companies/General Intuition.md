@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 深度时空推理与世界模型前沿实验室，Pim de Witte创办。 • 利用大规模空间交互数据训练动作与世界模型。
+- 定位与说明：• 深度时空推理与世界模型前沿实验室，Pim de Witte创办。 • 利用大规模空间交互数据训练动作与世界模型。
 - 关联账号与官方入口：
   - 机构官网（General Intuition）：[机构／作者主页](https://generalintuition.com/) · 登记对象 `digest-publisher-2adea3662600b0664f737c5f` — • 深度时空推理与世界模型前沿实验室，Pim de Witte创办。 • 利用大规模空间交互数据训练动作与世界模型。
 
@@ -39,7 +39,7 @@
   > Data: Simulation, not human demonstrations, will become the main source of training data for robot foundation models. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Where Physical AI Is Heading》
 

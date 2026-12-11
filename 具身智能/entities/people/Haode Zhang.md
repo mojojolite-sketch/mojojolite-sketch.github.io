@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：上海交通大学本科，2025 年 UMD 暑期实习受 Ruohan Gao 与 Kelin Yu 指导，现为 CMU 机器人硕士生。
+- 定位与说明：上海交通大学本科，2025 年 UMD 暑期实习受 Ruohan Gao 与 Kelin Yu 指导，现为 CMU 机器人硕士生。
 - 关联账号与官方入口：
   - Personal Academic Homepage（Haode Zhang）：[机构／作者主页](https://haodezhang.github.io/) · 登记对象 `digest-publisher-be6b96b05c4276ca2678ac50` — 上海交通大学本科，2025 年 UMD 暑期实习受 Ruohan Gao 与 Kelin Yu 指导，现为 CMU 机器人硕士生。
 
@@ -27,7 +27,7 @@
 
 - 这种鲜明的观点好好，研究一下这篇论文，还有作者的学术背景
 
-> 导读核心结论：OmniTacTune 是什么（核心定义）：一款策略无关（policy-agnostic）的真机残差强化学习微调管线，在保持人类视频或遥操作学得的视觉基策略冻结的前提下，通过两阶段真机在线触觉残差学习与多模态稠密奖励，补齐接触密集型操作最后一公里所需的局部接触力与接触几何闭环修正。
+> 导读要点：OmniTacTune 是什么（核心定义）：一款策略无关（policy-agnostic）的真机残差强化学习微调管线，在保持人类视频或遥操作学得的视觉基策略冻结的前提下，通过两阶段真机在线触觉残差学习与多模态稠密奖励，补齐接触密集型操作最后一公里所需的局部接触力与接触几何闭环修正。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -48,7 +48,7 @@
   > Visual policies learned from human videos, teleoperation, and robot demonstrations offer scalable motion priors, but often fail in contact-rich manipulation, where success significantly depends on local force and contact geometry. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - arXiv Author Index（Olivia Moore）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) · 登记对象 `digest-publisher-7085fd1a04ddaf27ec354580`
 
@@ -45,7 +45,7 @@ Olivia Moore 是 Andreessen Horowitz（a16z）投资团队合伙人（Partner）
   > In our first piece on the B2A economy, we argued that agents will increasingly influence what products we buy, which apps we use, and where we spend money - and tokens. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

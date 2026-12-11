@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：阿省电力与天然气市场独立监管机构
+- 定位与说明：阿省电力与天然气市场独立监管机构
 - 关联账号与官方入口：
   - Official Website（Alberta Market Surveillance Administrator (MSA)）：[机构／作者主页](https://www.albertamsa.ca/) · 登记对象 `digest-publisher-dbb3ee4349e0c9faa2516f6a` — 阿省电力与天然气市场独立监管机构
 
@@ -32,7 +32,7 @@
   > EXECUTIVE SUMMARY ........................................................................................................... — PDF p.2
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

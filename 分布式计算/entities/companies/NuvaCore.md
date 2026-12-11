@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：管理层履历与工程分工一手档案
+- 定位与说明：管理层履历与工程分工一手档案
 - 关联账号与官方入口：
   - Official Site（NuvaCore）：[机构／作者主页](https://nuvacore.ai/) · 登记对象 `digest-publisher-c4f8d7110c74a1014d755b49` — 管理层履历与工程分工一手档案
 
@@ -33,7 +33,7 @@
   > NUVACORE brings together exceptional engineers and experienced leaders from across the semiconductor and computing industries. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

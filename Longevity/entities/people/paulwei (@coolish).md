@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：X 创作者 paulwei（粉丝数 69,541）
+- 定位与说明：X 创作者 paulwei（粉丝数 69,541）
 - 关联账号与官方入口：
   - X（paulwei (@coolish)）：[账号主页](https://x.com/coolish) · 登记对象 `digest-publisher-eaf44b5d7e98ff772134bd55` — X 创作者 paulwei（粉丝数 69,541）
 
@@ -46,7 +46,7 @@ paulwei（X 账号 @coolish，粉丝数 69,541）为活跃于 X（Twitter）平�
   > 第5层：解决骨质骨密度减少，光靠上述营养还不够，还需要高负荷抗阻（力量训练）/冲击性（跑跳）运动刺激。久坐是现代人骨密度减少的最大元凶，影响程度和咖啡摄入不可同日而语。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

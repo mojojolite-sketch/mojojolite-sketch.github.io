@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：蒙特利尔机器人学习系列研讨会
+- 定位与说明：蒙特利尔机器人学习系列研讨会
 - 关联账号与官方入口：
   - Official Site（Montreal Robotics）：[机构／作者主页](https://montrealrobotics.ca/) · 登记对象 `digest-publisher-0921383420fc5644a097b1d6` — 蒙特利尔机器人学习系列研讨会
 
@@ -29,7 +29,7 @@ Montreal Robotics（蒙特利尔机器人学习系列研讨会，montrealrobotic
   > The Robotics and Embodied AI Lab and Mila are hosting the Fall 2026 edition of the Mila Robot Learning Seminar; a set of virtual talks by researchers in this field. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

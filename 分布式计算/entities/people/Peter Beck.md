@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -28,7 +28,7 @@ Sir Peter Beck 为 Rocket Lab 创始人兼首席执行官（CEO），2006 年 6 
 > 11月23日，福特宣布通过旗下 Industrial Platform LLC，对美国航天系统承包商 Revolution Space 进行少数股权投资。福特没有公布投资金额，也没有公布未来要生产多少颗卫星，但它把自己的任务说得很清楚：把汽车工业在复杂产品设计、自动化制造和供应链管理上的经验，带进新一代航天器生产。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

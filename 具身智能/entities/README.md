@@ -172,7 +172,7 @@
 
 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 99% Derisible (Yoni Rechtman) | [Substack](https://99d.substack.com/) | [There is no internet for robots (99% Derisibl…](https://99d.substack.com/p/building-the-robot-corpus) | 1 | 1 | 2 | — | [查看档案](people/99%25%20Derisible%20%28Yoni%20Rechtman%29.md) |
 | Aiden Swann | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Swann%2C+Aiden) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 斯坦福大学（Stanford University）与Goodfire AI研究者，专注机器人基础模型（VLA）神经几何、多维特征提取与因果… | [查看档案](people/Aiden%20Swann.md) |
@@ -440,7 +440,7 @@
 
 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @bfl\_ai | [X (Twitter)](https://x.com/bfl_ai) | [Black Forest Labs acquires @mimicrobotics to …](https://x.com/bfl_ai/status/2130936846410518746) | 1 | 1 | 5 | — | [查看档案](companies/%40bfl_ai.md) |
 | a16z (@a16z) | [X](https://x.com/a16z) | [Investing in Embo](https://a16z.com/announcement/investing-in-embo/) | 1 | 1 | 4 | Andreessen Horowitz 官方社交媒体分发账号。 | [查看档案](companies/a16z%20%28%40a16z%29.md) |
@@ -637,7 +637,7 @@
 
 风险投资机构、产业基金与二级市场投资载体档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a16z | [Web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +3 | 4 | 4 | 10 | — | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +3 | 5 | 4 | 10 | — | [查看档案](funds/a16z%20News.md) |
@@ -662,7 +662,7 @@
 
 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 42HOW Robotics | [tech\_media](https://ai.42how.com/en) | [LimX Dynamics Launches Skill Store to Deploy …](https://ai.42how.com/en/article/limx-oli-robot-skill-store) | 1 | 1 | 2 | 具身智能现场报道渠道 | [查看档案](labs/42HOW%20Robotics.md) |
 | Allen Institute for AI (Ai2) | [Official](https://allenai.org/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) +1 | 2 | 2 | 4 | Ai2 PRIOR / Molmo 团队 | [查看档案](labs/Allen%20Institute%20for%20AI%20%28Ai2%29.md) |

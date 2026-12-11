@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：CMU 周宪（Zhou Xian）与前 Mistral AI 研究员 Théophile Gervet 于 2025 年 3 月创立的全栈物理 AI 公司（巴黎 + San Carlos）。2025-07 获 Eclipse 与 Khosla Ventures 领投 \$105M 种子轮；2026-05 发布 GENE-26.5（采用 Maxinsights 20 万小时第一视角视频并联合测试 MaxGlove）；2026-11-17 获 Premji Invest、Khosla Ventures、Eclipse 联合领投 \$500M A 轮（投后估值 \$3.5B，累计融资 \$605M），NVIDIA 与 AMD Ventures 同台参投。 承载 genesis-world（多物理仿真平台）、quadrants（源于 Taichi 的跨平台 Python-to-GPU 编译器）与 genesis-nyx（实时路径追踪渲染器）。
+- 定位与说明：CMU 周宪（Zhou Xian）与前 Mistral AI 研究员 Théophile Gervet 于 2025 年 3 月创立的全栈物理 AI 公司（巴黎 + San Carlos）。2025-07 获 Eclipse 与 Khosla Ventures 领投 \$105M 种子轮；2026-05 发布 GENE-26.5（采用 Maxinsights 20 万小时第一视角视频并联合测试 MaxGlove）；2026-11-17 获 Premji Invest、Khosla Ventures、Eclipse 联合领投 \$500M A 轮（投后估值 \$3.5B，累计融资 \$605M），NVIDIA 与 AMD Ventures 同台参投。 承载 genesis-world（多物理仿真平台）、quadrants（源于 Taichi 的跨平台 Python-to-GPU 编译器）与 genesis-nyx（实时路径追踪渲染器）。
 - 关联账号与官方入口：
   - github（Genesis AI）：[账号主页](https://github.com/Genesis-Embodied-AI) · 登记对象 `digest-publisher-c82d425c9c06fb472fd13500` — 承载 genesis-world（多物理仿真平台）、quadrants（源于 Taichi 的跨平台 Python-to-GPU 编译器）与 genesis-nyx（实时路径追踪渲染器）。
   - website（Genesis AI）：[机构／作者主页](https://www.genesis.ai/) · 登记对象 `digest-publisher-22c0db15c974c926a4cfb5db` — CMU 周宪（Zhou Xian）与前 Mistral AI 研究员 Théophile Gervet 于 2025 年 3 月创立的全栈物理 AI 公司（巴黎 + San Carlos）。2025-07 获 Eclipse 与 Khosla Ventures 领投 \$105M 种子轮；2026-05 发布 GENE-26.5（采用 Maxinsights 20 万小时第一视角视频并联合测试 MaxGlove）；2026-11-17 获 Premji Invest、Khosla Ventures、Eclipse 联合领投 \$500M A 轮（投后估值 \$3.5B，累计融资 \$605M），NVIDIA 与 AMD Ventures 同台参投。
@@ -65,7 +65,7 @@
 > “Three numbers make that measurable: end-to-end pipeline yield, marginal information gain per delivered hour, and coverage against a declared state taxonomy. Only the first is well-defined today. The second and third are open problems, and whoever defines them first will set the standard the market prices against.”
 > — 摘录（TG#250）
 
-> 导读核心结论：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
+> 导读要点：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -139,7 +139,7 @@
   > Title: Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models Subtitle: Datasets collected across six continents and powered by Maxinsights' engineering-led pipeline are helping train next-generation embodied AI systems, including Genesis AI's newly unveiled GENE-26.5. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

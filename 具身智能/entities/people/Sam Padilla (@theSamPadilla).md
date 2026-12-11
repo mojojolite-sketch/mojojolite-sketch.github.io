@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：同属 X @theSamPadilla 与 By Crux 联合创始人
+- 定位与说明：同属 X @theSamPadilla 与 By Crux 联合创始人
 - 关联账号与官方入口：
   - GitHub（Sam Padilla (@theSamPadilla)）：[账号主页](https://github.com/theSamPadilla) · 登记对象 `digest-publisher-6c30b2986611120580c12f7c` — 同属 X @theSamPadilla 与 By Crux 联合创始人
   - X（Sam Padilla (@theSamPadilla) · X账号）：[账号主页](https://x.com/theSamPadilla) · 登记对象 `digest-publisher-ed79a36e94b6ea3e6138804c`
@@ -29,7 +29,7 @@
 
 - 这是Eidon AI的CEO在破产之后进行大量访谈，汇总的新文章；结合他之前的破产总结文章https://x.com/eidon\_ai/status/2102153839616926175，两者可以看出对于模型能力快速迭代，推进数据类型迭代更新，对中小数采公司的生存挤压，最终回到maxinsight提出的两个基座：1. 如何提高per hour marginal data information; 2. pipeline良率如何把控；同时可以结合我们已经收录的Generalist自采百万小时的那篇文章，是否我们可以稍微窥探到数采行业的真实瓶颈在哪、i.e.哪些环节才是不会被大厂自建替代的
 
-> 导读核心结论：The State of Robotics Data In 2027 是什么（核心定义）：该报告是 2026-11-09 发布的具身智能训练数据市场一线供需与定价复盘，揭示了模型迭代下数据规格快速淘汰造成的供给分层：单目（mono）第一视角视频已全面商品化死去（\$5/h 过剩），双目（stereo）成为新基线但现货几乎售罄，触觉（tactile）成为高报价前沿却尚未解决硬件耐久与跨传感器迁移。
+> 导读要点：The State of Robotics Data In 2027 是什么（核心定义）：该报告是 2026-11-09 发布的具身智能训练数据市场一线供需与定价复盘，揭示了模型迭代下数据规格快速淘汰造成的供给分层：单目（mono）第一视角视频已全面商品化死去（\$5/h 过剩），双目（stereo）成为新基线但现货几乎售罄，触觉（tactile）成为高报价前沿却尚未解决硬件耐久与跨传感器迁移。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -65,7 +65,7 @@
   > Robotics Data is a Broken Business — Post-Mortem on Eidon AI & Practical Guide to Robot Training Data Author: Sam Padilla (@theSamPadilla), Co-founder of By Crux & Co-founder / Head of Product at Eidon AI (Solidic Labs — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

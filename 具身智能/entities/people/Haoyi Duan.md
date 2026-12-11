@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：WorldOracle 动作条件世界模型评测基准（Princeton / UT Austin / NVIDIA / AgiBot 联合发布，arXiv:2610.18826）第一作者，非 TensorWorld 团队成员。
+- 定位与说明：WorldOracle 动作条件世界模型评测基准（Princeton / UT Austin / NVIDIA / AgiBot 联合发布，arXiv:2610.18826）第一作者，非 TensorWorld 团队成员。
 - 关联账号与官方入口：
   - arXiv（Haoyi Duan）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Duan%2C+Haoyi) · 登记对象 `digest-publisher-983c5634c59b6effbb95f71c` — WorldOracle 动作条件世界模型评测基准（Princeton / UT Austin / NVIDIA / AgiBot 联合发布，arXiv:2610.18826）第一作者，非 TensorWorld 团队成员。
 
@@ -36,7 +36,7 @@
   > Recent advances in video generation \[1, 22, 13, 30, 35\] have opened a new path toward learned world simulation for robotic manipulation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
 

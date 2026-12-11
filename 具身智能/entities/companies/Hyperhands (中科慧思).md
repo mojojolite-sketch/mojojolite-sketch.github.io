@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：中科慧思出海品牌官方视频发布入口 官方代码与模型描述仓库入口
+- 定位与说明：中科慧思出海品牌官方视频发布入口 官方代码与模型描述仓库入口
 - 关联账号与官方入口：
   - GitHub（Hyperhands (中科慧思)）：[账号主页](https://github.com/Hyperhands) · 登记对象 `digest-publisher-3b05e6e0d395df434cb9812e` — 官方代码与模型描述仓库入口
   - YouTube（Hyperhands (中科慧思)）：[账号主页](https://www.youtube.com/channel/UCNbFioKyGJeCi7PHju_Kyrg) · 登记对象 `digest-publisher-5c5d2065556d21c7e096f23b` — 中科慧思出海品牌官方视频发布入口
@@ -47,7 +47,7 @@
   > - 500 Hz 双臂空间控制：基于 acados QP（HPIPM），内置重力补偿、关节限位/限速与双臂自碰撞约束（臂间默认停在 20 mm 外）。 - C++20 核心 + Python 接口：核心库与 pybind11 绑定同仓维护，支持 Linux、Windows（MSYS2 UCRT64）与 macOS。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

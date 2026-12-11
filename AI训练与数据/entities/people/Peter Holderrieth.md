@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。
+- 定位与说明：MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。
 - 关联账号与官方入口：
   - arXiv（Peter Holderrieth）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) · 登记对象 `digest-publisher-b65307c4d82623240745d35d` — MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。
 
@@ -39,7 +39,7 @@
   > Authors: Peter Holderrieth, Marton Havasi, Jason Yim, et al. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Discrete Diffusion Models》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：联合自然意志维护 HandsOn 基准仓库与统一榜单流水线
+- 定位与说明：联合自然意志维护 HandsOn 基准仓库与统一榜单流水线
 - 关联账号与官方入口：
   - GitHub（TsinghuaC3I）：[账号主页](https://github.com/TsinghuaC3I) · 登记对象 `digest-publisher-4ab7e58adcadc234bba8dbd1` — 联合自然意志维护 HandsOn 基准仓库与统一榜单流水线
 
@@ -67,7 +67,7 @@
   > The catalog identifies the arm models used in the paper's overview figure and three paper hand families, plus the existing Panda and Allegro descriptions. Ten models are bundled. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《HandsOn: A Large-Scale Simulation Benc…》
 

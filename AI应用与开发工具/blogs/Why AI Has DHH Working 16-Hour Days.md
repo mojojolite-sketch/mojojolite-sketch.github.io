@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 [本地原件归档](../../../raw/ec09de70f42407e3d247277a84cb29cab1dfa79f9fe0d04e3e41ac29ef8a7d88) · 固定材料版本 `digest-material-ec09de70f42407e3d247277a84cb29cab1dfa79f9fe0d04e3e41ac29ef8a7d88@1` · [一手原站](https://www.youtube.com/watch?v=TtOoLanFzGw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Omarchy 与 DHH 的 Agent 工程体系是什么（核心定义）==：Omarchy 是由 David Heinemeier Hansson（DHH）主导构建、非营利组织 Omacom Foundation 运营的 Arch Linux / Hyprland Agent-First 桌面发行版，通过纯文本配置文件、CLI 接口、统一多代理启动器与可共享技能目录把操作系统改造为可用自然语言驱动的“可塑计算机（malleable computer）”，以挑战 macOS 与 Windows 的长期桌面锁定。
+- ==Omarchy 与 DHH 的 Agent 工程体系是什么（定义）==：Omarchy 是由 David Heinemeier Hansson（DHH）主导构建、非营利组织 Omacom Foundation 运营的 Arch Linux / Hyprland Agent-First 桌面发行版，通过纯文本配置文件、CLI 接口、统一多代理启动器与可共享技能目录把操作系统改造为可用自然语言驱动的“可塑计算机（malleable computer）”，以挑战 macOS 与 Windows 的长期桌面锁定。
 - 背景与归属：主讲人 David Heinemeier Hansson（DHH）为 37signals 联合所有者兼 CTO，曾创建 Ruby on Rails、Hotwire、Kamal、Basecamp、HEY 与 Omarchy，并担任 Omacom Foundation 创始人兼主席；对谈首发于 [The a16z Show](https://www.youtube.com/watch?v=TtOoLanFzGw)（2026-11-20），由 a16z General Partners Martin Casado 与 Anish Acharya 参与对话、Erik Torenberg 主持；硬件与算力生态由非营利机构 [Omacom Foundation](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) 承接，持有商标并资助开源上游开发。
-- 核心实证与边界：分发端，Omarchy Quattro 发布后 18 天服务器端完整 ISO 下载达 200,000+ 次（平均每 8 秒 1 次，峰值单小时 1,165 次即每 3 秒 1 次），覆盖 215 个国家和地区（美国占 28%，北欧三国人均下载率超美国两倍），在 1Password 跨 Linux 发行版统计中工作日排第 2（领先 Fedora）、周末升至第 1；工程端，Omarchy 4.5（Quattro RS）在 12 周内由 180+ 贡献者合并 740+ PR，F1 预构建根镜像安装器将约 940 个软件包的安装耗时减半（AMD 笔记本实测 7 秒装机），菜单直连 Hyprland 跳过 60 ms 进程启动延迟，最慢检查由 200 ms 降至 16 ms，终端提示符提前 30 ms 出现。原件边界方面：YouTube 视频（TtOoLanFzGw）字幕接口受反机器人登录校验拦截，且 `a16z.news/s/podcast` 与 Simplecast 未公开发布完整逐字稿文本，节目具体口语细节已通过 Omarchy 官方新闻、AI 手册与 DHH HEY World 一手博文交叉核验；此外，Omacom Foundation 披露的约 \$24M 资助含多年期现金与 Token 承诺（非一次性到账现金），Omarchy 真实 DAU 留存未从 ISO 下载量中拆分公布，37signals 内部团队规模、迁往 Linux 后的测试耗时对比及 AI 生成代码占比亦未公开披露。
+- 实证与边界：分发端，Omarchy Quattro 发布后 18 天服务器端完整 ISO 下载达 200,000+ 次（平均每 8 秒 1 次，峰值单小时 1,165 次即每 3 秒 1 次），覆盖 215 个国家和地区（美国占 28%，北欧三国人均下载率超美国两倍），在 1Password 跨 Linux 发行版统计中工作日排第 2（领先 Fedora）、周末升至第 1；工程端，Omarchy 4.5（Quattro RS）在 12 周内由 180+ 贡献者合并 740+ PR，F1 预构建根镜像安装器将约 940 个软件包的安装耗时减半（AMD 笔记本实测 7 秒装机），菜单直连 Hyprland 跳过 60 ms 进程启动延迟，最慢检查由 200 ms 降至 16 ms，终端提示符提前 30 ms 出现。原件边界方面：YouTube 视频（TtOoLanFzGw）字幕接口受反机器人登录校验拦截，且 `a16z.news/s/podcast` 与 Simplecast 未公开发布完整逐字稿文本，节目具体口语细节已通过 Omarchy 官方新闻、AI 手册与 DHH HEY World 一手博文交叉核验；此外，Omacom Foundation 披露的约 \$24M 资助含多年期现金与 Token 承诺（非一次性到账现金），Omarchy 真实 DAU 留存未从 ISO 下载量中拆分公布，37signals 内部团队规模、迁往 Linux 后的测试耗时对比及 AI 生成代码占比亦未公开披露。
 
 > 口径与利益披露：a16z 在节目说明中明确提示内容仅供参考，不构成法律、商业、税务或投资建议，且 a16z 及其关联方可能持有被讨论公司的投资权益；DHH 同时作为 37signals CTO 与 Omacom Foundation 主席出镜布道，而 Omacom Foundation 接受 OpenAI、Meta Superintelligence Labs、Alibaba Cloud、SpaceXSI、OpenRouter、Fireworks、Greptile、Beelink、1Password 与 37signals 等软硬件及模型厂商的现金或 Token 赞助，其产品路线与资助方生态存在高度利益协同。
 
@@ -40,7 +40,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 ---
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. “可塑计算机”架构与 Agent 时代的 Linux 优势
 
@@ -96,7 +96,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 ---
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，DHH 与 Omacom Foundation 押注的战略锚点在于用“纯文本配置 + CLI + 标准化 Skill + 多账号限额调度”将桌面操作系统重构为跨模型、防供应商锁定的本地 Agent 运行底座，这在开发者与高频多模型用户群中具备明确的工程效率红利（200,000+ ISO 下载与 1Password 周末第 1 排位即体现极客自发拉动）；但约 \$24M 基金池中混合了多年期现金与各家 Token 算力额度，且 Apple Silicon（M4–M6 仍在开发中）、Snapdragon X2 早期驱动粗糙度以及纯 Linux 桌面在非开发人群中的硬件与商业软件生态摩擦，决定其短期内更可能先作为工程师与 AI 重度用户的专用工作站扩散，能否真正撬动大众消费级桌面存量仍取决于后续非开发场景的留存与真机稳定性数据。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Official Website（King Environmental Services (KES)）：[机构／作者主页](https://www.kingenvironmental.co.uk/) · 登记对象 `digest-publisher-13a7059d78b90655f86dc6b7`
 
@@ -37,7 +37,7 @@
   > 2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含 \$1.65 亿预付款）、Vertiv 营收 \$43 亿 (+61%) 并购 KES 扩充 EMEA 流体服务、nVent 积压订单达 \$25 亿 一手发布主体：SEC 10-Q Filings (Vertiv / Modine / — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

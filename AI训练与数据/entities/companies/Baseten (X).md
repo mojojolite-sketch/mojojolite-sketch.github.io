@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：发布推理引擎、RL 训练及开放模型基准动态。
+- 定位与说明：发布推理引擎、RL 训练及开放模型基准动态。
 - 关联账号与官方入口：
   - X（Baseten (X)）：[账号主页](https://x.com/baseten) · 登记对象 `digest-publisher-e3fde3716920dc9700f49378` — 发布推理引擎、RL 训练及开放模型基准动态。
 
@@ -31,7 +31,7 @@
 
 - O'Neill 将 2026-02 在 Baseten 发表的《The Michael Scott Paper Company of AI》推进为更精细的经济分工模型：对任何具经济价值的白领或代码任务，存在一条明确的智能及格线，越过该门槛后，通用智能继续拔高的边际收益迅速递减。在 80% 人类专家质量但成本低 200 倍、耗时数秒即可交付的领域，企业早期会先用闭源前沿模型快速验证 PMF，随后在成熟高频工作流上切回可定制开源模型。
 
-> 导读核心结论：口径与利益披露：本文作者 Charles O'Neill（Charlie O'Neill）于 2026-02-13 在 Baseten 官方博客首次发布该文（2026-11-03 更新，全文 18,306 字符）。O'Neill 曾联合创立专注模型后训练的 Parsed（2025 年底被 Baseten 收购），现任 Baseten 联合研发负责人及旗下 Base Labs 主理人。作为开源模型推理与定制后训练基础设施商业利益方，作者具有明确激励论证「专精化开源模型将在企业高…
+> 导读要点：口径与利益披露：本文作者 Charles O'Neill（Charlie O'Neill）于 2026-02-13 在 Baseten 官方博客首次发布该文（2026-11-03 更新，全文 18,306 字符）。O'Neill 曾联合创立专注模型后训练的 Parsed（2025 年底被 Baseten 收购），现任 Baseten 联合研发负责人及旗下 Base Labs 主理人。作为开源模型推理与定制后训练基础设施商业利益方，作者具有明确激励论证「专精化开源模型将在企业高…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -67,7 +67,7 @@
   > Every model has an intelligence ceiling: the fraction of economically valuable work it can automate at a cost and quality where you'd be irrational not to deploy it. This is a lower bar than human-level performance — a model that's 80% as good as a domain expert but 200x cheaper and runs in seconds has cleared it comfortably for an enormous category of work. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

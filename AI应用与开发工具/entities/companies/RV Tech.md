@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -23,7 +23,7 @@ RV Tech（Rivian and Volkswagen Group Technologies）为 Rivian 与大众集团�
 > 2023年在旧金山成立的AI公司Flow Engineering，提出迭代式开发之后的下一代系统工程范式：Agentic系统工程（Agentic System Engineering，Agentic目前国内没有合适的翻译，译为智能体过于笼统，故保留英文），他们据此提供了对应的平台产品，并获得了Anduril、Rivian、Joby Aviation、RV Tech、Stoke Space等客户。
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

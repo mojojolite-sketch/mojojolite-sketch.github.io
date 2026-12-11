@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11 创立，2026-11 披露 ARR 突破 \$40M、服务 2,200+ 家企业客户。
+- 定位与说明：聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11 创立，2026-11 披露 ARR 突破 \$40M、服务 2,200+ 家企业客户。
 - 关联账号与官方入口：
   - Official Site（GC AI）：[机构／作者主页](https://gc.ai/) · 登记对象 `digest-publisher-3e789bde7edb82df40b8b1c6` — 聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11 创立，2026-11 披露 ARR 突破 \$40M、服务 2,200+ 家企业客户。
 
@@ -56,7 +56,7 @@
   > More than 2,200 companies, including more than 55 of the Forbes Global 2000, now use GC AI. Customers rate it an NPS of 80. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

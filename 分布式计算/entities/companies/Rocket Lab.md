@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：航天发射与太空系统主体官网 发布 GEOST 收购交割公告的官方 IR 渠道 官方代码托管入口。
+- 定位与说明：航天发射与太空系统主体官网 发布 GEOST 收购交割公告的官方 IR 渠道 官方代码托管入口。
 - 关联账号与官方入口：
   - GitHub（Rocket Lab (GitHub)）：[账号主页](https://github.com/rocketlab) · 登记对象 `digest-publisher-10a5234cfb43a8528788607e` — 官方代码托管入口。
   - Investor Relations（Rocket Lab Investor Relations）：[机构／作者主页](https://investors.rocketlabcorp.com/) · 登记对象 `digest-publisher-9b0742af523b6cfe045d2588` — 发布 GEOST 收购交割公告的官方 IR 渠道
@@ -63,7 +63,7 @@
   > The Pentagon's Office of Strategic Capital offered Rocket Lab a \$150M conditional loan to raise Neutron's flight rate. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

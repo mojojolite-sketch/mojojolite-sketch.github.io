@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Simplecast Show Notes 显式列明的本期主持之一。
+- 定位与说明：Simplecast Show Notes 显式列明的本期主持之一。
 - 关联账号与官方入口：
   - X（Guido Appenzeller）：[账号主页](https://x.com/appenz) · 登记对象 `digest-publisher-f44b957675ad781cd607078e` — Simplecast Show Notes 显式列明的本期主持之一。
 
@@ -37,7 +37,7 @@
   > The internet boom built bandwidth. The AI boom is building intelligence. Mike Volpi, who helped shape Cisco’s strategy during the internet buildout, asks what that era can teach us about this one. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

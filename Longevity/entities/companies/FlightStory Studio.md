@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Steven Bartlett 联合创立的媒体制作工作室
+- 定位与说明：Steven Bartlett 联合创立的媒体制作工作室
 - 关联账号与官方入口：
   - 机构官网（FlightStory Studio）：[机构／作者主页](https://flightstory.com/) · 登记对象 `digest-publisher-8247e1f56efb452b639d830e` — Steven Bartlett 联合创立的媒体制作工作室
 
@@ -37,7 +37,7 @@
   > Disclaimer 1: The literature presented here, directly (or as closely as possible), looks at statements made by the guest. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

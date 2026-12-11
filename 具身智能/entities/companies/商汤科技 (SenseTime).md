@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。
+- 定位与说明：大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。
 - 关联账号与官方入口：
   - Official Website（商汤科技 (SenseTime)）：[机构／作者主页](https://www.sensetime.com/) · 登记对象 `digest-publisher-11cdc7eb0ecac365c2aa0c30` — 大晓机器人母公司，联合发布 GPT-6-Astra 具身评测。
 
@@ -38,7 +38,7 @@
   > 商汤实测 GPT-6-Astra 并开源 SenseNova-RoboRSI：具身智能下一步怎么走？ — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

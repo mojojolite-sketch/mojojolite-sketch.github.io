@@ -31,9 +31,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 针对性追查与回应
 
-- ==MDP 与具身强化学习五步闭环是什么（核心定义）==：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 $(S, A, P, R, \gamma)$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 $1/(1-\gamma)$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
+- ==MDP 与具身强化学习五步闭环是什么（定义）==：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 $(S, A, P, R, \gamma)$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 $1/(1-\gamma)$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
 - 背景与归属：触发素材为 ImChong 维护的开源教学笔记 Robotics_Notebooks（无商业路演利益冲突），经由 Sutton & Barto 经典教材第 3 章、John Schulman 等人提出的 PPO 算法（[arXiv:1707.06347](https://arxiv.org/abs/1707.06347)）以及 ETH RSL 与 NVIDIA 联合发表的大规模并行足式运控论文 legged_gym（[arXiv:2109.11978](https://arxiv.org/abs/2109.11978)）交叉核验公式记号与超参数边界。
-- 核心实证与边界：针对「MDP强化学习5步」的追问，具身运控落地对应五步可执行闭环——① 定界并调用 `reset()`（将电机、PD 控制器与 IMU 划归环境侧，策略仅控制动作分布输出）；② `step()` 采样与仿真积分推进；③ 按控制频率校准折扣因子 $\gamma$ 并设计奖励；④ 区分摔倒类真终止 `terminated` 与到达最大时长的超时截断 `truncated`；⑤ 通过 PPO 收集轨迹更新策略与 Critic。实证边界方面，`legged_gym` 在 4096 并行机器人与 20 s 最大回合设定下验证了超时截断必须执行 time-out bootstrapping（用 Critic 延续价值填充 $V(S_T)$），避免价值网络被错误拉向零；该形式化仍以观测满足近似马尔可夫性及仿真动力学与真机偏差可控为适用前提。
+- 实证与边界：针对「MDP强化学习5步」的追问，具身运控落地对应五步可执行闭环——① 定界并调用 `reset()`（将电机、PD 控制器与 IMU 划归环境侧，策略仅控制动作分布输出）；② `step()` 采样与仿真积分推进；③ 按控制频率校准折扣因子 $\gamma$ 并设计奖励；④ 区分摔倒类真终止 `terminated` 与到达最大时长的超时截断 `truncated`；⑤ 通过 PPO 收集轨迹更新策略与 Critic。实证边界方面，`legged_gym` 在 4096 并行机器人与 20 s 最大回合设定下验证了超时截断必须执行 time-out bootstrapping（用 Critic 延续价值填充 $V(S_T)$），避免价值网络被错误拉向零；该形式化仍以观测满足近似马尔可夫性及仿真动力学与真机偏差可控为适用前提。
 
 ### 1. 口径与利益披露
 
@@ -78,12 +78,12 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 本工作台推断：对照库内已入库的具身运控研究，MDP 第 5 步的采样吞吐瓶颈正在被两类路径重塑。其一是在标准 PPO 无模型闭环内做规模化全身动作追踪（如 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) 罗正宜团队的 [SONIC 访谈](专访罗正宜：关于SONIC全身控制框架的访谈.md)，对应 arXiv:2511.07820）；其二是跳出无模型 MDP 采样、改用可微世界模型做短时域解析梯度 BPTT（如 [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 在 arXiv:2610.28480 发布的 SuperMimic，单 GPU 训练 3 小时即超越 128 GPU 训练 7 天的无模型 PPO 基线，算力降超 1,000 倍）。
 
-### 4. 核心概念演进与工程避坑对照
+### 4. 概念演进与工程避坑对照
 
-- ==核心机制==：Sutton & Barto 的 $p(s',r \mid s,a)$ 把状态转移与即时奖励绑定在同一一步动力学中，而 Spinning Up（Part 1 Key Concepts）与工程框架将其拆为 `step()` 返回的 `(obs, reward, terminated, truncated, info)`。
+- ==机制==：Sutton & Barto 的 $p(s',r \mid s,a)$ 把状态转移与即时奖励绑定在同一一步动力学中，而 Spinning Up（Part 1 Key Concepts）与工程框架将其拆为 `step()` 返回的 `(obs, reward, terminated, truncated, info)`。
 - ==工程边界==：Puterman 理论框架下有限表格 MDP 保证 Bellman 最优解唯一且策略改进单调，但深度神经网络函数逼近加部分可观测下并不存在全局单调收敛保证，必须先用 Cartpole 或单臂启发式策略跑通 `reset()`/`step()` 最小闭环再接入神经网络训练。
 
-### 核心观点
+### 观点
 - ==观点==：==具身运控 RL 调参失效多数不是 PPO 算法本身或超参不敏，而是第 1–3 步 MDP 建模接口（执行器模式吞指令、`terminated` 与 `truncated` 混淆、控制频率与 $\gamma$ 物理视野脱节）未先闭合==；在无模型 MDP 范式下，可微世界模型解析梯度正在成为替代纯暴力并行采样的关键降本方向。
 
 ---

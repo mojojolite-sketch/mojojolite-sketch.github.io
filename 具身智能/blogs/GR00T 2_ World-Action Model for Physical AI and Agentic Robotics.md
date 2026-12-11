@@ -30,13 +30,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ![原论文 p.4 · Figure 1: We introduce GR00T 2, a world-action model for general-purpose robots. Top…](assets/auto_pdf_e8b71a3d_fig1.png)
 
-- ==GR00T 2 Keynote 与白皮书复核导读是什么（核心定义）==：本导读聚焦 NVIDIA 在 CoRL 2026 发布的 20 亿参数（2B）世界—动作模型 GR00T 2 / Turbo 与跨本体适配栈 X-Adapt 的现场 1 倍速实机口径、135 页白皮书增量实证、软硬件口径纠偏及全栈开源兑现清单。与库内技术架构拆解 [GR00T 2 Official Technical Release](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402,000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)（Cosmos-Predict2.5-2B 联合流匹配、436,414 小时三源配比、5-Shot 95% 预筛选偏差与 124 ms 时序预算）及新闻存证 [Jim Fan 与 NVIDIA 在 CoRL 2026 发布 GR00T 2](Jim%20Fan%20%E4%B8%8E%20NVIDIA%20%E5%9C%A8%20CoRL%202026%20%E5%8F%91%E5%B8%83%20GR00T%202%20%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E6%A8%A1%E5%9E%8B%EF%BC%88WAM%EF%BC%89%E5%8F%8A%2010%20%E4%B8%87%E5%B0%8F%E6%97%B6%E5%BC%80%E6%BA%90%E7%A4%BA%E8%8C%83%E6%95%B0%E6%8D%AE%E9%9B%86.md) 互补，不重复 N1/DreamZero 架构对照。
+- ==GR00T 2 Keynote 与白皮书复核导读是什么（定义）==：本导读聚焦 NVIDIA 在 CoRL 2026 发布的 20 亿参数（2B）世界—动作模型 GR00T 2 / Turbo 与跨本体适配栈 X-Adapt 的现场 1 倍速实机口径、135 页白皮书增量实证、软硬件口径纠偏及全栈开源兑现清单。与库内技术架构拆解 [GR00T 2 Official Technical Release](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402,000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)（Cosmos-Predict2.5-2B 联合流匹配、436,414 小时三源配比、5-Shot 95% 预筛选偏差与 124 ms 时序预算）及新闻存证 [Jim Fan 与 NVIDIA 在 CoRL 2026 发布 GR00T 2](Jim%20Fan%20%E4%B8%8E%20NVIDIA%20%E5%9C%A8%20CoRL%202026%20%E5%8F%91%E5%B8%83%20GR00T%202%20%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E6%A8%A1%E5%9E%8B%EF%BC%88WAM%EF%BC%89%E5%8F%8A%2010%20%E4%B8%87%E5%B0%8F%E6%97%B6%E5%BC%80%E6%BA%90%E7%A4%BA%E8%8C%83%E6%95%B0%E6%8D%AE%E9%9B%86.md) 互补，不重复 N1/DreamZero 架构对照。
 - 背景与归属：口径与利益披露——底稿源自 [具身纪元](https://mp.weixin.qq.com/s/vFEQRvXIvkXicYfOvDuEOQ) Marilyn Liu 于 2026-11-10 编译整理的 CoRL 2026（Austin）主题演讲《From Dreaming to Doing: World Action Models and Agentic Robotics》（主讲人 Jim Fan，NVIDIA GEAR Lab 联合负责人），并经本工作台逐项交叉核查 [NVIDIA GEAR GR00T 2 项目页](https://research.nvidia.com/labs/gear/gr00t-2/)、135 页白皮书 [gr00t2_whitepaper.pdf](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf)、[SimFoundry 项目页](https://research.nvidia.com/labs/gear/simfoundry/)、[GEAR DexUMI 文档](https://research.nvidia.com/labs/gear/hardware-prototypes/GEAR_DexUMI/index.html) 及 Hugging Face 数据集 [PhysicalAI-Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K)。NVIDIA 处于计算平台与具身全栈生态的卖方位置，演讲中「物理世界 RSI」「Team Green」及派对卖爆米花 ARR 每晚 20 美元的舞台修辞，核心商业目标是将模型训练锁定在云端 GPU，并将机载控制栈绑定在 Jetson Thor 与 Jetson Orin 双芯片之上。
-- Empirical 核心结果与实证边界：上游白皮书与实机测试给出多组关键指标：双臂 Dexter 在 GB300 内存条安装取得 85% 成功率、玩具卡车装配 65%，UPS 门店仅以 1 小时示范微调即完成 1 倍速切撕贴标，X-Adapt 在零目标任务遥操作下迁移化学滤纸铺设（65%）与 UMI 至 YAM 卡车装配（60%）。经核查同时明确两项实证边界：Hugging Face 开源的 100,000 小时仅是内部 402,730 小时人类视频预训练全集的首批子集，且 GEAR DexUMI 外骨骼单手实配 15 个磁编码器与五指法向/切向剪切力传感器（区别于未加区分的笼统 16-DoF 映射），X-Adapt 训练池仍依赖目标机器人其他任务的本体对齐数据。
+- Empirical 结果与实证边界：上游白皮书与实机测试给出多组关键指标：双臂 Dexter 在 GB300 内存条安装取得 85% 成功率、玩具卡车装配 65%，UPS 门店仅以 1 小时示范微调即完成 1 倍速切撕贴标，X-Adapt 在零目标任务遥操作下迁移化学滤纸铺设（65%）与 UMI 至 YAM 卡车装配（60%）。经核查同时明确两项实证边界：Hugging Face 开源的 100,000 小时仅是内部 402,730 小时人类视频预训练全集的首批子集，且 GEAR DexUMI 外骨骼单手实配 15 个磁编码器与五指法向/切向剪切力传感器（区别于未加区分的笼统 16-DoF 映射），X-Adapt 训练池仍依赖目标机器人其他任务的本体对齐数据。
 
 ---
 
-### 二、 CoRL 2026 Keynote 现场叙事与「1x 原速无剪辑」实机细节核查
+### 二、CoRL 2026 Keynote 现场叙事与「1x 原速无剪辑」实机细节核查
 
 ![原论文 p.6 · Figure 2: Cross-embodiment transfer to Dexter with 0, 1, and 5 Dexter episodes. Resul…](assets/auto_pdf_e8b71a3d_fig2.png)
 
@@ -48,7 +48,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ---
 
-### 三、 上游白皮书增量实证：X-Adapt、DexUMI 硬件参数与 Turbo/Agentic 实测边界
+### 三、上游白皮书增量实证：X-Adapt、DexUMI 硬件参数与 Turbo/Agentic 实测边界
 
 1. Cross-Adapt（X-Adapt）四条 Pipeline 与 GEAR DexUMI 实测硬件核验：
    - 人体视频/动捕 -> Dexter（0 条目标任务遥操作）：化学滤纸铺设与润湿 20 次试验成功率达 65%，并支持仓库动态抛掷（Throwing）；但训练池仍依赖目标机器人其他任务的本体对齐数据。
@@ -71,7 +71,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：CoRL 2026 Keynote 的核心战略价值，是用 2B 端侧 WAM（GR00T 2 Turbo）+ 像素级高层接口（WAM API / WAM Edit / ASPIRE）+ 廉价数据闭环（1/125 成本 Flora + DexUMI + SimFoundry）打通了“推理大模型给指令、本地小模型扛高频、仿真和人类视频补规模”的工程范式，但其护城河在于数据与仿真标准，而非未经触觉闭环的 2B 视觉模型本身。
 
 ---

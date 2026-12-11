@@ -33,13 +33,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 - ==Maxinsights《Beyond 1M Hours》是什么（核心定义）==：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour），并通过四道质检门连乘良率（制造定律）与主动状态覆盖引擎，推动采集管线从静态视频仓库升级为面向 1,000 万小时语料的靶向采集与价值分级标注系统。
 - 背景与归属：本文为硅谷/中国具身数据基础设施商 Maxinsights（海宇数维）官方工程博客（2026-09-09），发布于 Peak XV Partners 领投 3,000 万美元种子轮前夕；场景与利益披露（商业激励标注）：文中界定的下一代核心技术难题均精准对应其三大在售商业产品——求解身体与环境三维几何（`B_t`, `E_t`）对应双目硬同步方案 MaxSLAM，将质检良率从 95% 推至 99%（总良率 81% 升至 96%）与按期望价值路由标注对应实时质检引擎 MaxLoop，而攻克高信息密度接触态（`C_t`）则服务于其 2027 年目标 100 万小时力数据的轻标定触觉手套 MaxGlove。
-- 核心实证与边界：针对供应链线索核验，原文一手实锤了 Maxinsights 同时担任 Dyna Robotics 百万小时世界—动作模型 Dyna-2 的最大第一视角人类数据供应商，以及 Genesis AI 灵巧操作基模 GENE-26.5（Genie）200,000 小时第一视角数据供应商与 MaxGlove 触觉手套共研伙伴；单位经济学遵循「录制小时成本 Cost per Recorded Hour → 可用训练小时成本 Cost per Usable Training Hour → 单位新物理信息成本 Cost per Unit of New Physical Information」三级跃迁，并以端到端管线良率、每交付小时边际信息增益与声明状态分类学覆盖率定义行业定价标尺（当前仅端到端管线良率具备清晰度量，后两项仍属开放难题）。与 Eidon AI 停摆复盘《Robotics Data is a Broken Business》交叉对账可见，虽然 MaxSLAM（4.24 mm 误差）与 MaxLoop（降本 80%）帮助其赢下 2025–2027 基模冷启动上半场，但下游买家高度集中（20–30 家前沿团队）及真机车队回流替代纯采买数据的终局商业约束仍存，迫使其向模型评测与现场部署纵深延伸。
+- 实证与边界：针对供应链线索核验，原文一手实锤了 Maxinsights 同时担任 Dyna Robotics 百万小时世界—动作模型 Dyna-2 的最大第一视角人类数据供应商，以及 Genesis AI 灵巧操作基模 GENE-26.5（Genie）200,000 小时第一视角数据供应商与 MaxGlove 触觉手套共研伙伴；单位经济学遵循「录制小时成本 Cost per Recorded Hour → 可用训练小时成本 Cost per Usable Training Hour → 单位新物理信息成本 Cost per Unit of New Physical Information」三级跃迁，并以端到端管线良率、每交付小时边际信息增益与声明状态分类学覆盖率定义行业定价标尺（当前仅端到端管线良率具备清晰度量，后两项仍属开放难题）。与 Eidon AI 停摆复盘《Robotics Data is a Broken Business》交叉对账可见，虽然 MaxSLAM（4.24 mm 误差）与 MaxLoop（降本 80%）帮助其赢下 2025–2027 基模冷启动上半场，但下游买家高度集中（20–30 家前沿团队）及真机车队回流替代纯采买数据的终局商业约束仍存，迫使其向模型评测与现场部署纵深延伸。
 
 ![Maxinsights《Beyond 1M Hours》核心架构：双轴正交矩阵 (Breadth × Depth)、五元物理状态转移与三级制造良率账本](assets/maxinsights_beyond_1m_hours_scaling_matrix.svg)
 
 ---
 
-### 一、 具身数据供应链穿透与主体消歧：起底 Maxinsights，核验 Dyna 与 GENE (Genie) 底座
+### 一、具身数据供应链穿透与主体消歧：起底 Maxinsights，核验 Dyna 与 GENE (Genie) 底座
 
 #### 1. Maxinsights（海宇数维）创始班底、全球产能账本与三件套自研壁垒
 - 公司主体与资本拼图：Maxinsights 总部位于加州硅谷 Santa Clara，中国研发与运营实体为海宇数维，在中、美、印尼设有直属办公室。2026 年 10 月完成 \$30M（3,000 万美元）种子轮融资（参见本库前序归档《[华人物理AI公司完成3000万美元种子轮](%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)》，Business Wire 更正版一手通稿 `digest-material-205fe390…`），由原红杉印度/东南亚 Peak XV Partners（董事总经理 Rohit Agarwal）领投，Tola Capital、South Park Commons、渶策资本（INCE Capital）、Alumni Ventures 参投。
@@ -65,7 +65,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ---
 
-### 二、 《Beyond 1M Hours》全篇七节技术框架与量纲 100% 还原（含用户 5 段精选原句逐层深剖）
+### 二、《Beyond 1M Hours》全篇七节技术框架与量纲 100% 还原（含用户 5 段精选原句逐层深剖）
 
 为完整保留原文干货定义与推导脉络（TG#248: “tech details with clear definition”），以下按原文七个章节逐节还原全部概念、公式、实验消融与本工作台原位物理核查：
 
@@ -97,7 +97,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
      - 本工作台扩展算账（非标众包 vs 工业 SOP 产线）：若散装穿戴众包在标定漂移、时间戳抖动、遮挡丢帧与标签对齐四关的单关合格率仅为 70%，总良率将崩塌至 $0.70^4 = \mathbf{24.01\%}$——表面 \$8/h 的原始录制单价折算为真实可用工时瞬间翻 4.16 倍至 \$33.3/h（尚未计入人工逐条筛废成本）；反之，Maxinsights 借硬件同步 MaxSLAM（99.90% 帧位姿完整率）与采集端当日反馈 MaxLoop 将单门良率锁在 96%–99%，把 200 万小时实采转化为 150 万小时可用交付（实证综合交付率 75%+）。
   3. 第三层 · 模型能力天花板 Cost per Unit of New Physical Information（每单位新增物理信息成本）：在小规模阶段（1,000 → 10,000 hours），时长与多样性自然同步增长；但越过临界点迈向 1,000 万小时后，被动录制的“第 1,000 万个小时”只会高度重复存量库里的常规桌面抓放。只有实施覆盖感知采集（Coverage-Aware Acquisition），主动追踪薄弱环境、稀缺物体与困难构型，才能守住“每新增十倍时长（decade of hours）继续买到模型能力跃升”的缩放斜率。这一点与本工作台在 [狮子山 Lion-ER / Stanford Re-Mix](%E4%B8%8D%E9%9D%A0%E5%A0%86%E7%A0%8C%E6%95%B0%E6%8D%AE%EF%BC%8C%E8%AE%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9C%8B%E6%87%82%E7%9C%9F%E5%AE%9E%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%20_%20%E6%8B%9B%E5%95%86%E5%B1%80%E7%8B%AE%E5%AD%90%E5%B1%B1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%8F%91%E5%B8%83%E3%80%8C%E9%A9%AD%E7%89%A9%E2%84%A2%20Lion-ER-35B-A3B%E3%80%8D%E5%85%B7%E8%BA%AB%E6%8E%A8%E7%90%86%E6%A8%A1%E5%9E%8B.md) 拆解中验证的 梯度霸权（Gradient Dominance）与 Group DRO 重加权（裁剪至 25% 高信息子集保住 97.5% 性能，比均匀采样高 +38%–40%） 在数学本质上完全同源。
 
-#### 第 4 节：Axis II（经验密度）—— 正交广度/深度定义与五元物理状态转移 $S_t$（回应 TG#248）
+#### 第 4 节：Axis II（经验密度）—— 正交广度/定义与五元物理状态转移 $S_t$（回应 TG#248）
 > 原文正交界定原段（TG#248）：“One clarification, since this is where the framework is easiest to attack: Axis I coverage is breadth — more environments, people, and objects across the same kind of recording. Axis II is depth — how much of each interaction the recording preserves. Adding a thousand new kitchens is Axis I; capturing contact and object states inside the kitchens you already have is Axis II.”
 
 - 为什么“1,000 间新厨房 vs 既有厨房内的接触与物体状态”一针见血刺穿行业概念混战：
@@ -130,7 +130,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ---
 
-### 三、 商业模式正反对账与物理边界复核：Maxinsights vs Eidon AI 停摆复盘
+### 三、商业模式正反对账与物理边界复核：Maxinsights vs Eidon AI 停摆复盘
 
 将今日《Beyond 1M Hours》与昨日入库的 Sam Padilla（[Eidon AI 联创](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md)）清盘复盘《[Robotics Data is a Broken Business](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md)》放在同一张资产负债表上审视，可以清晰拆解出已被工业工程攻克的上半场痛点与尚未解除的下半场终局风险：
 
@@ -141,7 +141,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
    - 客户集中度与车队飞轮替代（Built-in Expiration Date 依然有效）：Maxinsights 披露服务 30+ 家客户、签下 8 份长期复购合同，侧面印证了 Sam Padilla 指出的*“全球付得起百万美元级数据年框的前沿具身买家仅 20–30 家”*完全属实。更具警示意义的是，就在三天前（2026-11-09），PitchBook 发表深度报道《*Physical AI's data boom is a race to get out of the data business*》（已被 Maxinsights 官网 Newsroom 主动收录），直指第三方数采商正面临一场“赶在真机车队回流与物理仿真成熟前逃离纯卖数据业务的赛跑”——一旦 Dyna（商用洗衣房车队）、Generalist AI 或 Physical Intelligence 跨过万台商业工位部署拐点，现场真机自动回流的同分布失败恢复轨迹（On-Policy Failure & Recovery Rollouts）在末端控制精度上天然优于跨形态人手数据。这也是为何 Maxinsights 在官网明确写下战略转向：“Our direction is real-world evaluation and deployment”（向真实世界模型评测、仿真闭环与现场部署延伸）。
    - ⚠️ MaxGlove 穿戴触觉与刚体微米装配的物理鸿沟（本工作台推断）：轻量化穿戴传感手套（如 MaxGlove 与 GENE 电子皮肤手套）可高效捕获人手抓取柔性/日常物体时的法向接触压力分布（$F_n$）与接触时序，大幅加速灵巧手日常操作冷启动；但在过盈配合插拔、精密拧紧等工业刚性装配场景中，人手皮肤软组织形变阻尼与刚性金属/工程塑料指尖的接触刚度矩阵存在本质差异，穿戴手套难以替代机载六维力/力矩传感器与微米级视触觉闭环（如本库收录的 [ForceVLA2](https://arxiv.org/abs/2603.15169) 与 [瞬恒智能 SynDexy C1 1 ms 力控闭环](%E6%8A%8A%E5%B7%A5%E4%B8%9A%E7%B2%BE%E5%AF%86%E5%B7%A5%E5%BA%8F%E4%BA%A4%E7%BB%99%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%9A%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BDSynDexy%20C1%20%E5%AE%8C%E6%88%90%E9%A6%96%E6%AC%A1%E5%B0%8F%E6%89%B9%E9%87%8F%E4%BA%A4%E4%BB%98.md)）。
 
-### 核心观点
+### 观点
 - ==观点==：具身智能数据赛道已正式告别“盲目比拼原始录制小时数（Recorded Hours）”的草莽阶段，进入以 Scale (Breadth) × Density (Depth) 乘积与 Cost per Unit of New Physical Information（单位新增物理状态转移信息成本） 定价的工业化精炼时代。在 2025–2027 年基模冷启动窗口期内，以 Maxinsights 为代表、握有硬件级双目同步标定（MaxSLAM 4.24 mm）、自动化质检闭环（MaxLoop 96% 端到端良率）与轻标定触觉采集（MaxGlove）的工业化供应商，确实击败了散户众包模式（Eidon AI）并成为 Dyna-2 与 Genesis AI GENE-26.5 不可或缺的外部燃料库；但从 3–5 年终局看，纯卖离线人类采集小时数仍受制于 20–30 家窄买家池与下游真机车队回流替代，第三方数据商唯有率先定义“边际信息增益”与“物理状态分类学覆盖率”两大行业评测标准并切入真机评测（Eval）与部署运维工具链，才能跨越周期留存软件级估值溢价。
 
 ---

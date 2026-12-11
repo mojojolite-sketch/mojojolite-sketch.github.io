@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：本轮逾 2 亿美元 A 轮融资领投机构
+- 定位与说明：本轮逾 2 亿美元 A 轮融资领投机构
 - 关联账号与官方入口：
   - Official Site（Coatue Management）：[机构／作者主页](https://www.coatue.com/) · 登记对象 `digest-publisher-60c7b0404251c9f3527e4139` — 本轮逾 2 亿美元 A 轮融资领投机构
 
@@ -20,7 +20,7 @@
 
 - coatue真是前沿啊…
 
-> 导读核心结论：Coatue 对冲基金函数化架构是什么（核心定义）：Coatue Management 提出的一套多执行器投研工程流水线，将对冲基金抽象为函数 fund(c\_external, c\_internal) -\> (selection, size, timing)，把外部市场信息流与机构内部逾十年的交易决策档案压缩为可审计、可按 North Star 指标逐节点爬坡优化的子函数图，以解决长上下文单体大模型直接做组合决策时不可控与信号失真的问题；当前公开演讲未披露实盘业绩归因与底层模…
+> 导读要点：Coatue 对冲基金函数化架构是什么（核心定义）：Coatue Management 提出的一套多执行器投研工程流水线，将对冲基金抽象为函数 fund(c\_external, c\_internal) -\> (selection, size, timing)，把外部市场信息流与机构内部逾十年的交易决策档案压缩为可审计、可按 North Star 指标逐节点爬坡优化的子函数图，以解决长上下文单体大模型直接做组合决策时不可控与信号失真的问题；当前公开演讲未披露实盘业绩归因与底层模…
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -41,7 +41,7 @@
   > Primary Source Verification Snapshot (#344) = 1. Talk & Primary Video Metadata -------------------------------- - Title: AI Agents Will Upend Investing Even More Than Coding - Speaker: — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

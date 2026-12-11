@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主导光电融合（IOWN 构想）、铌酸锂（LiNbO3）高速调制器与光子神经形态硬件研发。
+- 定位与说明：日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主导光电融合（IOWN 构想）、铌酸锂（LiNbO3）高速调制器与光子神经形态硬件研发。
 - 关联账号与官方入口：
   - 机构官网（NTT Device Technology Laboratories）：[机构／作者主页](https://www.rd.ntt/e/) · 登记对象 `digest-publisher-04b49937da802c6c7f04dc20` — 日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主导光电融合（IOWN 构想）、铌酸锂（LiNbO3）高速调制器与光子神经形态硬件研发。
 
@@ -25,7 +25,7 @@
   > Primary Source Dossier 1: University of Tokyo & NTT Corporation — Nature Computational Science (2026-11-05) - Article Title: Scalable physical deep learning using optical dynamics with state-skipping training and single-map — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》
 

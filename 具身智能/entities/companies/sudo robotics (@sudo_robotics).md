@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：苏度科技官方 X 账号 苏度科技官方 YouTube 频道
+- 定位与说明：苏度科技官方 X 账号 苏度科技官方 YouTube 频道
 - 关联账号与官方入口：
   - X（sudo robotics (@sudo\_robotics)）：[账号主页](https://x.com/sudo_robotics) · 登记对象 `digest-publisher-9b0f985d3ff1495f71231f78` — 苏度科技官方 X 账号
   - YouTube（SudoRobotics）：[账号主页](https://www.youtube.com/@SudoRobotics) · 登记对象 `digest-publisher-1f5fe070bdcc705d62391a41` — 苏度科技官方 YouTube 频道
@@ -26,7 +26,7 @@
   > 物理世界中的高效执行，绕不开基础技能。松鼠剥开一颗坚果，猫接住从桌边掉落的东西，动作都迅速而准确，而它们既不会算术，也不会说话。人也是如此：拧开一个瓶盖只需两三秒，手指感到打滑便握紧一些，瓶盖一松，力道随之收住，整个过程几乎不经过思考。这类动作背后有一套独立的机制：反应快，代价低，边执行边调整，无需先想清楚再行动。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

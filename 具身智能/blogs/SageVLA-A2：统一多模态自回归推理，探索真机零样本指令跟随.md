@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/6887097a8b261fde1566f152c2e970d41b2c407fb93972bcb2831f67fc88e0c8) · 固定材料版本 `digest-material-6887097a8b261fde1566f152c2e970d41b2c407fb93972bcb2831f67fc88e0c8@1` · [一手原站](https://arxiv.org/abs/2612.06090) · [触发线索（human five）](https://mp.weixin.qq.com/s/39SvA2PpD8A9w9XYzXiIjQ)
 
-### 核心定义、背景归属与实证边界
-- ==SageVLA-A2（核心定义）==：由上海人工智能实验室物理智能团队（Physical Intelligence Team）开源的统一多模态自回归具身操作基座模型，以 Qwen3.5-4B 为自回归视觉语言主干并搭配 825M 参数流匹配（Flow-Matching）动作专家（Mixture-of-Transformers 架构），将最长 32 帧视觉历史、结构化文本推理（Memory、Scene Caption、Subtask）、IBQ 离散未来图像与 FAST 离散动作置于同一词表与因果流中联合训练，旨在解决传统短程动作模仿丢弃长程进度与物理演化的瓶颈。
+### 定义、背景归属与实证边界
+- ==SageVLA-A2（定义）==：由上海人工智能实验室物理智能团队（Physical Intelligence Team）开源的统一多模态自回归具身操作基座模型，以 Qwen3.5-4B 为自回归视觉语言主干并搭配 825M 参数流匹配（Flow-Matching）动作专家（Mixture-of-Transformers 架构），将最长 32 帧视觉历史、结构化文本推理（Memory、Scene Caption、Subtask）、IBQ 离散未来图像与 FAST 离散动作置于同一词表与因果流中联合训练，旨在解决传统短程动作模仿丢弃长程进度与物理演化的瓶颈。
 - 背景与归属：论文于 2026 年 12 月 3 日发布于 arXiv（2612.06090），项目负责人为马浩翔（Haoxiang Ma），通讯作者为姚木（Yao Mu）与张伟楠（Weinan Zhang），并联合沈春华、周东展等学者完成；代码与权重以 CC BY-NC-SA 4.0 协议开源于 GitHub（Sage-PhysicalAI/SageVLA-A-series）与 Hugging Face（InternRobotics）。利益相关声明：发布方为长期推进 InternVLA-A / SageVLA-A 系列与 InternRobotics 开源生态的科研机构团队，真机零样本与微调评测均基于团队自建环境及自采对齐数据完成，开源代码库中的部分仿真评测脚本（RoboDojo、X2Real、WET-OP Bench）在发布初期仍处于待补齐状态。
-- 核心实证与边界：在 18,000 小时机器人示教与 300 万条多模态 VQA 联合预训练后，单一权重在四项真机零样本任务上均分达 80.7%，显著高于同等对齐训练 20 万步的 π0.5（40.9%）与 OpenWAM（16.1%）。但实证存在三项明确边界：其一，==零样本测试平台 ARX-ACONE 与 ARX-LIFT2 均已包含在 InternVLA-real 预训练子集中（600 小时、35,445 条轨迹、占采样权重 12%）==，论文中的零样本界定为面向未见任务、全新自然语言指令、随机场景摆放及绝大多数未见物体的组合泛化，而非跨未见硬件本体的零样本真机控制；其二，面对预训练未见过的 Galbot G1 仅展示了 IDM 未来帧预测的定性推演，未披露闭环真机操作定量成功率，而迁移至未见形态的 Wuji 多指灵巧手仍需任务微调；其三，推理链存在延迟代价，开启文本推理时单张 RTX 5090 每块动作耗时 764.5 ms（其中约 70% 耗时用于自回归生成文本 Token），仅在跳过推理链时降至 128.6 ms。
+- 实证与边界：在 18,000 小时机器人示教与 300 万条多模态 VQA 联合预训练后，单一权重在四项真机零样本任务上均分达 80.7%，显著高于同等对齐训练 20 万步的 π0.5（40.9%）与 OpenWAM（16.1%）。但实证存在三项明确边界：其一，==零样本测试平台 ARX-ACONE 与 ARX-LIFT2 均已包含在 InternVLA-real 预训练子集中（600 小时、35,445 条轨迹、占采样权重 12%）==，论文中的零样本界定为面向未见任务、全新自然语言指令、随机场景摆放及绝大多数未见物体的组合泛化，而非跨未见硬件本体的零样本真机控制；其二，面对预训练未见过的 Galbot G1 仅展示了 IDM 未来帧预测的定性推演，未披露闭环真机操作定量成功率，而迁移至未见形态的 Wuji 多指灵巧手仍需任务微调；其三，推理链存在延迟代价，开启文本推理时单张 RTX 5090 每块动作耗时 764.5 ms（其中约 70% 耗时用于自回归生成文本 Token），仅在跳过推理链时降至 128.6 ms。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Overview of SageVLA-A2. Pre-trained with unified autoregressive reasoning o…](assets/auto_pdf_6887097a_fig1.webp)
@@ -74,7 +74,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | 专项微调迁移 | 数据线解缠 / MOF搭建 / Wuji拧瓶盖 | 80.0% / 70.0% / 100.0% | π0.5: 46.7% / 60.0% / 0.0% | 解缠耗时 152 秒（提速 26%）；MOF 进度 90.0% |
 | 仿真基准微调 | X2Real 移动 / RoboDojo / WET-OP | 76.7% / 26.5% / 26.4% | X2Real 移动 Wall-OSS-preview: 58.3% | 均为对应基准微调后成功率（Hugging Face 卡） |
 
-### 核心观点
+### 观点
 - ==观点==：上海人工智能实验室通过 SageVLA-A2 验证了“长程视觉历史 + 显式文本进度推理 + FDM/IDM 双向未来图像自回归”对单一预训练权重泛化能力的杠杆效应（真机零样本均分由 π0.5 的 40.9% 跃升至 80.7%），且推理期可选跳过文本实现 128.6 ms 低延迟控制；但本工作台研判，其零样本边界目前仍锁定在预训练已见双臂平台（ARX-ACONE/LIFT2）上的任务与物体组合泛化，而 RoboDojo 与 WET-OP 低于 30% 的绝对成功率以及 764.5 ms 的推理链延迟表明，未来在物理世界实现跨未见本体零样本与自适应快慢切换（adaptive horizon switching）仍是核心工程门槛。
 
 ---

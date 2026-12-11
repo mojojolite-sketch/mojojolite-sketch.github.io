@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第一作者，聚焦第一视角人类视频规模化预训练与机器人世界—动作模型（World-Action Models）。
+- 定位与说明：• 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第一作者，聚焦第一视角人类视频规模化预训练与机器人世界—动作模型（World-Action Models）。
 - 关联账号与官方入口：
   - arXiv Author Index（Zhihao Sun）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao) · 登记对象 `digest-publisher-586d948f06bace16c9c6f4b7`
   - 个人主页（Zhihao Sun）：[机构／作者主页](https://sunzhihao18.github.io/) · 登记对象 `digest-publisher-d200d2e32645d3fa60beec60` — • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第一作者，聚焦第一视角人类视频规模化预训练与机器人世界—动作模型（World-Action Models）。
@@ -61,7 +61,7 @@
   > 【信源巡检核心摘要】 Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。 — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
 

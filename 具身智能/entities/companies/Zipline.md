@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。
+- 定位与说明：Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。
 - 关联账号与官方入口：
   - official\_site（Zipline）：[机构／作者主页](https://www.zipline.com/) · 登记对象 `digest-publisher-5f1366af9e0cbf460ade34ec` — Zipline 官方主站与新闻室统一入口，覆盖美国零售餐饮及多国医疗自主空中配送网络。
 
@@ -42,7 +42,7 @@
 
 - 这家也有趣
 
-> 导读核心结论：Zipline 无人配送系统是什么（核心定义）：Zipline 是一套面向长航程医疗补给与城市高频末端履约的全栈自主无人机物流系统，由固定翼长途平台（Platform 1）、高空悬停绳索投递平台（Platform 2 / Delivery Zip）、异步装货箱（Zipline Dropboxes）、机载感知套件（FlightIQ）及声学与空域调度软件（UTM）组成，旨在解决传统 3,000 磅地面机动车配送 5 磅以下小件时受路网拥堵、人工成本高与低空噪声投诉限制的履约效率缺…
+> 导读要点：Zipline 无人配送系统是什么（核心定义）：Zipline 是一套面向长航程医疗补给与城市高频末端履约的全栈自主无人机物流系统，由固定翼长途平台（Platform 1）、高空悬停绳索投递平台（Platform 2 / Delivery Zip）、异步装货箱（Zipline Dropboxes）、机载感知套件（FlightIQ）及声学与空域调度软件（UTM）组成，旨在解决传统 3,000 磅地面机动车配送 5 磅以下小件时受路网拥堵、人工成本高与低空噪声投诉限制的履约效率缺…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -69,7 +69,7 @@
   > Zipline is the world's largest drone delivery service. We have flown nearly 150 million autonomous miles, operate on multiple continents, and safely make a delivery every 15 seconds. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

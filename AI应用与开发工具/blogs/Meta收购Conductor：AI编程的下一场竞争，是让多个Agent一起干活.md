@@ -32,11 +32,11 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Conductor (Melty Labs) 与多 Agent 沙盒基建是什么（核心定义）==：[Conductor](https://conductor.build/) 是由 Melty Labs 开发的本地 macOS 多 Agent 编排客户端，通过为并发编码实例分配独立 `git worktree` 与 APFS 写时复制目录来避免本地文件覆盖冲突；当多 Agent 协同从本地桌面延伸至多租户云端后台执行时，运行底座从目录级调度切换为硬件隔离 MicroVM（KVM / AWS Firecracker）或轻量化 WebAssembly 沙盒，以承接高并发全 CPU 执行与跨用户状态隔离。
 - 背景与归属：本文主线依据 [Conductor (Melty Labs)](https://conductor.build/) 2026-11-04 官方并购与 Conductor Cloud 停服公告、Meta Superintelligence Labs (MSL) 团队并入披露、Meta Muse 安全漏洞报告（CVE-2026-53359 与被动 DNS 会话泄露）、Mercor / Together AI / SpaceX (xAI) / Anthropic 相关并购与合约披露，以及 Nutanix (FY25/FY26)、[Cloudflare](https://www.cloudflare.com/) (2026Q3)、Akamai (2026Q2/8-K)、Fastly (2026Q2)、AMD (Mercury Research 2025Q4–2026Q1) 与私募沙盒公司 E2B、Modal、Daytona 的公开一手档案交叉核查整理。
-- 核心实证与边界：Meta 已确认收购 Conductor 并将联合创始人 Charlie Holtz (CEO) 与 Jackson de Campos (CTO) 团队并入 MSL（向 Alexandr Wang 与 Nat Friedman 汇报），Conductor Cloud 将于 2026-11-20 永久关停；商业与数据边界在于，双方未公开本次收购的现金/股票对价、留任激励（Earn-out）条款及被收购前付费席位数与 MRR，且 Cloudflare（2026Q3 总营收 \$782.5M）与 Akamai（2026Q2 CIS 营收 \$99.3M）财报均未单独拆分披露 Agent Sandbox / Containers 子产品线的独立收入与分项毛利率。
+- 实证与边界：Meta 已确认收购 Conductor 并将联合创始人 Charlie Holtz (CEO) 与 Jackson de Campos (CTO) 团队并入 MSL（向 Alexandr Wang 与 Nat Friedman 汇报），Conductor Cloud 将于 2026-11-20 永久关停；商业与数据边界在于，双方未公开本次收购的现金/股票对价、留任激励（Earn-out）条款及被收购前付费席位数与 MRR，且 Cloudflare（2026Q3 总营收 \$782.5M）与 Akamai（2026Q2 CIS 营收 \$99.3M）财报均未单独拆分披露 Agent Sandbox / Containers 子产品线的独立收入与分项毛利率。
 
 > 口径与利益披露：本档案整合被并购方官方公告、安全披露报告、上市公司财报与投融资公开记录，不构成对单家公司未拆分沙盒业务收入的独立审计；涉及公司商业化收益与资本开支预测均引自各自公开指引与签约公告。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 ![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Conductor 并购时间线与产品架构：本地 `git worktree` 与云端沙盒的分界
 
@@ -68,7 +68,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 #### 3. 虚拟化、MicroVM 沙盒与服务器 CPU 公私募产业版图
 
 - Broadcom (`NASDAQ: AVGO`) / VMware 错失 Agent 沙盒周期的结构原因：一方面存在体量稀释，VMware Cloud Foundation (VCF) 所属基础设施软件板块在 FY2025 营收 \$27.0B（占 Broadcom 总营收 \$63.9B 的约 42%），但随定制 AI ASIC (XPU) 与 Tomahawk 以太网交换芯片收入由 FY25 约 \$20B 升至 FY26E 约 \$58B，软件板块在 Q3 FY26（\$8.75B）占总营收比重降至约 30%，Q4 FY26 指引降至 25% 以下；另一方面存在架构代差，VMware ESXi / vSphere 面向启动耗时 30–120 秒、多 GB 客体镜像、按年按核心锁定的长周期企业虚机（如 Oracle DB、SAP ERP），而自主 Agent 需要启动低于 150 ms、内存分叉 2–10 ms、单实例额外开销低于 5–128 MB、生命周期仅 5 秒至 30 分钟且按毫秒计费的瞬态 MicroVM。
-- 公募市场四大核心受益方向：
+- 公募市场四大受益方向：
   1) 企业虚拟化替代纯标的：
      - Nutanix (`NASDAQ: NTNX`，财年截至 7 月 31 日）：FY2025 ARR 达 \$2.22B（同比 +17%），总营收约 \$2.48B（Q4 FY25 为 \$653.3M，同比 +19%），自由现金流（FCF）\$750.2M（同比 +26%），Rule of 40 为 48；FY2026 ARR 升至 \$2.55B（同比 +16%），全年营收 \$2.854B（同比 +12%，Q4 FY26 创纪录达 \$757.1M），全年 FCF 达 \$841M（利润率约 29.5%），Non-GAAP 毛利率 >85%，Rule of 40 为 42（连续第三年超过 40）。FY26 新增客户超 3,000 家（总客户超 32,000 家），原生 KVM 管理程序 AHV 采用率达 92%，并依托 Cisco 与 Dell 渠道联盟承接 VMware 涨价迁移客户。
      - IBM / Red Hat (`NYSE: IBM`)：通过 Red Hat OpenShift Virtualization (KubeVirt) 承接企业虚机迁移，并通过 `libkrun` 与 Kata Containers 推进超轻量 KVM MicroVM 容器运行时。
@@ -95,7 +95,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 | 云端 MicroVM 沙盒 (E2B / Firecracker / CodeSandbox) | KVM / AWS Firecracker + 内存快照 `vm.fork()` | 冷启动约 150 ms（Daytona <100 ms），开销 <5–128 MB | 独立客体内核与虚拟网卡（需防范如 CVE-2026-53359 的 MMU 逃逸） | E2B（\$21M A 轮）、Daytona（\$1.0B 估值）、Modal（\$15.75B 估值，ARR >\$1B） |
 | 边缘 Wasm / 混合隔离云 (Cloudflare / Akamai / Fastly) | V8 Isolates / Wasmtime / Spin + Firecracker | Isolates <5 ms，Wasm 亚毫秒至微秒级实例化 | 能力受限沙盒 + 边缘高密调度，叠加 SEV-SNP 加密 | NET 26Q3 \$782.5M (+39%)；AKAM 获 Anthropic 7 年 \$11.6B CPU 合约；AMD 服务器份额 46.2% |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，多 Agent 并发编码把「本地多分支调度」与「云端硬件级沙盒执行」撕裂为两层独立市场：Conductor 本地客户端用 `git worktree` 解决的是开发机上的 Git 锁与目录冲突，无法替代云端多租户所需的 MicroVM 与内存加密隔离，这解释了 Meta 为何在收购 Conductor 的同时直接关停其云端产品并把团队并入 MSL；而在资本市场映射上，传统企业虚机底座（Broadcom/VMware）既受 AI 芯片分母稀释（软件占比由 42% 降至 <25%），又受限于数十秒冷启动而难以承接毫秒级瞬态 Agent 算力，并发执行对线程密度与租户隔离的刚性需求正直接流向高核数机密计算 CPU（AMD EPYC Turin SEV-SNP、ARM 定制服务器芯片）以及具备 Firecracker / Wasm 运行时能力的边缘与专用云基建（Cloudflare、Akamai、Modal、E2B、Daytona）。
 

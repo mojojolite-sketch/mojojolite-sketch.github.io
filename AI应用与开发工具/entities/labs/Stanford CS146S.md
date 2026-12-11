@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Stanford University AI 原生软件工程课（CS146S: The Modern Software Developer）总入口，覆盖 10 周大纲（RePPIT/MCP/Skills/AGENTS.md/Hooks/Agentic Code Review/SAST/软件工厂）与嘉宾讲义
+- 定位与说明：Stanford University AI 原生软件工程课（CS146S: The Modern Software Developer）总入口，覆盖 10 周大纲（RePPIT/MCP/Skills/AGENTS.md/Hooks/Agentic Code Review/SAST/软件工厂）与嘉宾讲义
 - 关联账号与官方入口：
   - website（Stanford CS146S）：[机构／作者主页](https://themodernsoftware.dev/) · 登记对象 `digest-publisher-b5e78813f1162fbdd77929e2` — Stanford University AI 原生软件工程课（CS146S: The Modern Software Developer）总入口，覆盖 10 周大纲（RePPIT/MCP/Skills/AGENTS.md/Hooks/Agentic Code Review/SAST/软件工厂）与嘉宾讲义
 
@@ -21,7 +21,7 @@
 
 - 这篇很不错
 
-> 导读核心结论：口径与利益：触发线索为 Robotics\_Notebooks 词条 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 Stanford CS146S 官方门户、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方作业仓库（GitHub）（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 Mihail Eric（@mihail\_e…
+> 导读要点：口径与利益：触发线索为 Robotics\_Notebooks 词条 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 Stanford CS146S 官方门户、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方作业仓库（GitHub）（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 Mihail Eric（@mihail\_e…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -42,7 +42,7 @@
   > ## Fall 2025 vs Fall 2026 & ExploreCourses Comparison - Stanford ExploreCourses / Bulletin summary mentions Cursor, Warp, Coderabbit, Qodo. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

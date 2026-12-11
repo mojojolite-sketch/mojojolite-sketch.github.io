@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：发表 WHOOP COVID-19 呼吸率预测与压力研究
+- 定位与说明：发表 WHOOP COVID-19 呼吸率预测与压力研究
 - 关联账号与官方入口：
   - Journal Publisher（PLOS ONE）：[机构／作者主页](https://journals.plos.org/plosone/) · 登记对象 `digest-publisher-3650193693a8b27df75a9209` — 发表 WHOOP COVID-19 呼吸率预测与压力研究
 
@@ -40,7 +40,7 @@
   > ## Abstract Despite considerable health consequences from preterm births, their incidence remains unchanged over recent decades, due partially to limited screening methods and limited use of extant methods. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

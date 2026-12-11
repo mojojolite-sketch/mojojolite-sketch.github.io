@@ -25,11 +25,11 @@ origin_domain: "official_blog"
 
 [本地原件归档](../../../raw/acdbc955250c4bddcc2c088c19b0d93f7c857966191908ccb2728086bd2d6a4c) · 固定材料版本 `digest-material-acdbc955250c4bddcc2c088c19b0d93f7c857966191908ccb2728086bd2d6a4c@1` · [一手原站](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/ERlooNORkNTtXoDkFr-_4g)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==BeyondMath Physics Factory 是什么（核心定义）==：英国工业物理 AI 公司 BeyondMath 推出的多 Agent 物理代理模型（Physics AI）构建与仿真平台，整合了自动生成及参数化修改工程 CAD 的 AI-based CAD / AI-driven CAD 模块 Cadgen2、以五组自主 Agent（Organise / Analyse / Train / Optimise / Predict）从基础 Physics AI 组件库自动组合训练模型的 Forge，以及秒级交互推理界面 Generative Physics Studio，旨在降低企业从高保真 CFD/FEA 仿真数据到可部署代理模型的研发门槛与周期成本。
+- ==BeyondMath Physics Factory 是什么（定义）==：英国工业物理 AI 公司 BeyondMath 推出的多 Agent 物理代理模型（Physics AI）构建与仿真平台，整合了自动生成及参数化修改工程 CAD 的 AI-based CAD / AI-driven CAD 模块 Cadgen2、以五组自主 Agent（Organise / Analyse / Train / Optimise / Predict）从基础 Physics AI 组件库自动组合训练模型的 Forge，以及秒级交互推理界面 Generative Physics Studio，旨在降低企业从高保真 CFD/FEA 仿真数据到可部署代理模型的研发门槛与周期成本。
 - 背景与归属：BeyondMath 于 2022 年在伦敦由 Alan Patterson（co-founder & CEO）与 Darren Garvey（co-founder & CTO）创立。据 2026 年 2 月 25 日[官方融资新闻稿](https://beyondmath.com/news/seed-round-announcement)，公司完成由 Cambridge Innovation Capital（CIC）领投的 \$10M 种子轮扩展融资，既存投资方 UP.Partners、Insight Partners 与 InMotion Ventures 参投，种子轮累计融资 \$18.5M。商业与生态合作方面，公司与 Honeywell 合作推进总额 \$19M、为期 3 年的 STRATA 航空航天热流体优化项目，服务未具名 Formula 1（F1）车队进行气动与热管理探索，并与 NVIDIA、AWS 建立合作。2026 年 10 月 21 日，[Surrogate Models 编目摘要（BeyondMath opens Physics Factory to everyone）](https://surrogatemodels.com/news/beyondmath-physics-factory)确认 BeyondMath 面向公众开放 Physics Factory（含 Cadgen2、Forge、Studio 三模块，采用注册购买 Credits 模式）。
-- 核心实证与边界：
+- 实证与边界：
   - DrivAerML 汽车外气动基准（[Built Autonomously, Achieves 1st Place on DrivAerML](https://blog.beyondmath.com/posts/20260803-built-autonomously-1st-drivaerml/)）：在 [DrivAerML: High-Fidelity Computational Fluid Dynamics Dataset for Road-Car External Aerodynamics（arXiv:2408.11969）](https://arxiv.org/abs/2408.11969)（500 个 DrivAer notchback 参数化变体、约 1.6 亿网格单元混合 RANS-LES 仿真）数据集上，工程师人工介入低于 30 分钟、零外聘 AI 研究员或顾问（0 AI PhDs or consultants），Forge 五组 Agent 自动搜索构建的组合模型在 5 次随机划分（400 训练 / 50 测试）中位数上取得表面压力相对 L2 误差 3.53%、体积压力相对 L2 误差 3.83%（较次优公开模型 Transolver-3 的 5.72% 低约三分之一）以及阻力系数 Cd R² 0.985（50 个未见几何上 MAE 为 0.0032，约 3 个 drag counts）。边界在于：该模型在速度场相对 L2 误差（4.98% vs Transolver-3 的 4.14%）与升力系数 Cl R²（0.975 vs Transolver-3 的 0.985）上仍落后于 Transolver-3；表内基线直接引用原论文各自数据划分的公开数值（未在相同划分下重跑），且 5 次划分标准差、训练 GPU 耗时与 Forge 基础组件库具体网络结构未披露。
   - Cadgen2 消费电子跌落与 F1 气动实证（[Cadgen2: Generating and Solving a 50-Variant Tablet Study](https://blog.beyondmath.com/posts/20260919-cadgen2-tablet-variant-study/)、[Cadgen2: Real-Time Modification of F1 Aerodynamic Surfaces](https://blog.beyondmath.com/posts/20260919-cadgen2-f1-aero-doe/)）：在 1 小时内从纯文本生成 20 实体平板基线装配体（124.6 × 174.2 × 8.10 mm，257.0 g）并派生 50 个变体（含每件规范、GD&T 记录、BOM 与 STEP 文件），在 OpenRadioss 中完成 1.0 m 角跌落求解（4.9 万节点粗网格、三路并发总计 11 小时 07 分钟，显示模组峰值 von Mises 应力跨越 130 至 1,781 MPa）；在无特征树 Formula 1（F1）赛车表面提取 28 个 DOE 手柄，90,497 三角面片单手柄形变耗时 465–547 ms。边界在于：平板跌落仅采用线性弹性材料本构（不含屈服与载荷重分布），峰值受角部网格应力集中影响，适用于一致网格下的相对排序（不适用于绝对失效强度判定）；F1 形变不增减原始拓扑（B-rep 输入通过拟合 NURBS 极点近似实现）。
   - 商业化与资料缺口：公司未披露商业付费客户数、ARR 收入、Credits 单价表及自助平台独立第三方工程验收 ROI 数据；此外，CEO Alan Patterson 个人 Substack 长文与 2026-10-21 LinkedIn 原贴因访问拦截未能取回全文，开放模式经 Surrogate Models 编目交叉核实。
@@ -45,7 +45,7 @@ origin_domain: "official_blog"
 ![原论文 p.9 · Figure 6: Variation of total pressure coefficient and force coefficients across the d…](assets/auto_pdf_acdbc955_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 平台三模块与 Forge 五组 Agent 自动化构建
 
@@ -80,7 +80,7 @@ origin_domain: "official_blog"
 | AB-UPT（Emmi AI） | 3.82 | 6.08 | 5.93 | 0.963 | 0.975 | 人工设计架构；原论文自有划分公开数值 |
 | Transolver（清华大学 / Tsinghua University） | 4.81 | 7.74 | 6.78 | 未披露 | 未披露 | 人工设计神经算子；原论文自有划分公开数值 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，BeyondMath Physics Factory 的差异化价值在于把工程物理代理模型的瓶颈从单纯拟合求解器结果前移到「约束驱动的参数化/无特征树几何批量生成（Cadgen2）+ 自动化架构搜索与超参调优（Forge）+ 秒级流场推理（Studio）」整条管线，并在 DrivAerML 基准上将精度预算优先分配给直接决定整车气动排序的表面压力与阻力系数（MAE 达 3 个 drag counts）；但鉴于基准对比沿用基线各自划分且商业付费客户数、Credits 定价标准与非线性多物理场真机验证尚属空白，该平台在实际工程研发流程中对传统 CAE 专家审核的替代深度仍有待后续独立第三方验收。
 

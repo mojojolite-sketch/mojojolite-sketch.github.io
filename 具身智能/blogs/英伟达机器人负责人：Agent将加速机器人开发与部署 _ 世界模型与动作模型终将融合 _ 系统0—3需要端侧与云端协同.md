@@ -32,14 +32,14 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==NVIDIA 具身智能计算栈与 System 0-3 架构（核心定义）==：由 NVIDIA Robotics 与 Edge AI 负责人 Deepu Talla 在 The Information AI Deep Dive 访谈中提出，以 Three Computers（DGX 训练集群、Omniverse/Isaac/Newton 物理仿真、Jetson 与 RTX Spark PC 端侧推理）为底座，结合代理式仿真工作流（如 OpenAI Astra 生成 CAD/Blender 资产与 PLC/ERP 胶水代码）、世界动作模型（WAM，融合 Cosmos 世界模型与 GR00T 策略）及 System 0-3 端云分层推理，解决物理 AI 在非结构化工业场景中从 90%-95% 消费级容错跨越至 99.99% 以上工业可靠性的部署瓶颈。
+- ==NVIDIA 具身智能计算栈与 System 0-3 架构（定义）==：由 NVIDIA Robotics 与 Edge AI 负责人 Deepu Talla 在 The Information AI Deep Dive 访谈中提出，以 Three Computers（DGX 训练集群、Omniverse/Isaac/Newton 物理仿真、Jetson 与 RTX Spark PC 端侧推理）为底座，结合代理式仿真工作流（如 OpenAI Astra 生成 CAD/Blender 资产与 PLC/ERP 胶水代码）、世界动作模型（WAM，融合 Cosmos 世界模型与 GR00T 策略）及 System 0-3 端云分层推理，解决物理 AI 在非结构化工业场景中从 90%-95% 消费级容错跨越至 99.99% 以上工业可靠性的部署瓶颈。
 - 背景与归属：一手信源为 [The Information AI Deep Dive 专访视频](https://www.youtube.com/watch?v=rarKwkLN-Bg)（频道 [The Information](https://www.youtube.com/@theinformation)），主持人 Rocket Drew（The Information AI 记者），受访者 Deepu Talla（NVIDIA VP of Robotics and Edge AI），发布于 2026 年 11 月（紧接 2026 年 10 月 21 日 Jensen Huang 在 NVIDIA GTC Berlin 演示开源 Microduck 机器人之后），并对应 Rocket Drew 同名报道《OpenAI's Astra Is a Boon to Robotics, Says Nvidia Robotics Chief Deepu Talla》。针对用户关于 NVIDIA 机器人团队与负责人的追问，一手信源及本工作台本体图谱显示：Deepu Talla 统筹 Robotics and Edge AI 产品与平台商业化落地（涵盖 Jetson、Isaac 与工业集成生态），Jensen Huang 担任共同创始人；研究线方面，工作台已核验记录包括 NVIDIA LPR Lab、Research Lead Jinwei Gu、核心研究员 Johan Bjorck 及 Zhiqi Li，以及曾任职 NVIDIA 现已离任的前成员 Kaushil Kundalia（Early Member, GR00T Team）、Nikita Rudin（Research Scientist）与 Yunhao Ge（NVIDIA Research, VLA-Thinker 合著者，至 2026-03-15）；其余内部子团队具体分工未在本次一手访谈中披露。
-- 核心实证与边界：已核验的工程演示包括 2026 年 10 月 21 日 GTC Berlin 发布的 4 台开源 Microduck 双足机器人（Pollen Robotics 与 Hugging Face 推出，单机高 25 cm、15 自由度电机，由 RTX Spark PC 控制并经 Isaac Sim / Isaac Lab / Newton 训练，代理式工作流将概念到部署压至 1 周以内）；但实证边界存在两项硬约束——其一，YouTube 原视频英文逐字音轨字幕未在本地沙盒完整抓取，当前细节依托 The Information 官方栏目报道、主持人及 GTC Berlin 公开时间线交叉核验；其二，Deepu Talla 提出的 OpenAI Astra 使仿真资产与 PLC/ERP 胶水代码提速 100 倍、1-3 年实现通用机器人 ChatGPT-moment、以及 6-12 个月内模型蒸馏至 10B 以下等量化断言，均未公布独立基准任务分母与可审计产线对照实验数据。
+- 实证与边界：已核验的工程演示包括 2026 年 10 月 21 日 GTC Berlin 发布的 4 台开源 Microduck 双足机器人（Pollen Robotics 与 Hugging Face 推出，单机高 25 cm、15 自由度电机，由 RTX Spark PC 控制并经 Isaac Sim / Isaac Lab / Newton 训练，代理式工作流将概念到部署压至 1 周以内）；但实证边界存在两项硬约束——其一，YouTube 原视频英文逐字音轨字幕未在本地沙盒完整抓取，当前细节依托 The Information 官方栏目报道、主持人及 GTC Berlin 公开时间线交叉核验；其二，Deepu Talla 提出的 OpenAI Astra 使仿真资产与 PLC/ERP 胶水代码提速 100 倍、1-3 年实现通用机器人 ChatGPT-moment、以及 6-12 个月内模型蒸馏至 10B 以下等量化断言，均未公布独立基准任务分母与可审计产线对照实验数据。
 > 口径与利益披露：Deepu Talla 代表 NVIDIA 机器人与边缘计算商业平台线发声，其核心利益在于扩大 DGX 训练算力、Omniverse/Isaac 仿真许可与 Jetson/RTX 端侧硬件装机量；无论上层基础模型由 OpenAI Astra 还是 Physical Intelligence 提供，NVIDIA 均定位为底层三台计算机基础设施的必选底座。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 代理式工作流与 OpenAI Astra 对仿真及产线集成的加速（100x 工程提速宣称）
    - [访谈](https://www.youtube.com/watch?v=rarKwkLN-Bg)中 Deepu Talla 指出，OpenAI 于 2026 年 9 月发布的 Astra 模型（GPT-6 家族成员，具备空间理解与 CAD/Blender 计算机使用能力）正在改写机器人部署周期：合成仿真环境与 CAD/Blender 资产构建时间宣称可提速至 100 倍（从数月压缩至数天），面向老旧工厂 PLC/ERP 系统的对接胶水代码开发同样宣称提速约 100 倍。
@@ -75,7 +75,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | System 3 | 非实时按需调用 | 远端强模型 API（云端） | 异常接管与复杂语义推理 | 举例 Physical Intelligence pi0.5 API，受限于网络时延与可靠性要求 |
 | 消费数字 AI vs 工业物理 AI | 容错门槛跨度 2-5 个数量级 | 云端/PC vs 无人产线（DGX+Isaac+Jetson） | 数字 AI 90%-95%（人兜 5%-10%）vs 工厂 99.99% 至 6-8 个 9 | Microduck 舞台演示容忍 98%-99%，尚未等同无人产线节拍 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，NVIDIA 机器人业务通过 Deepu Talla（Edge AI 与商用平台）、研究线团队（LPR Lab 等）与底座工具链（Isaac/Cosmos/GR00T/Jetson）形成「算力+仿真卖水人」结构，其宣称 OpenAI Astra 带来 100 倍资产与胶水代码提速的真实工程意义，在于用外部多模态代理填补工业长尾数字孪生建模的人力瓶颈，从而把机器人厂的验证周期拉进 Isaac/DGX 生态；但从 Microduck 98%-99% 演示成功率到无人工厂 99.99% 乃至 6-8 个 9 产线节拍之间仍有 2 个以上数量级的长尾可靠性缺口，该缺口决定未来 1-3 年落地仍将由结构化 AMRs 与 6-DOF 工业臂主导，通用人形尚无法靠单次大模型蒸馏直接跨过工业准入线。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：RLinf 具身强化学习训练基建官方主页
+- 定位与说明：RLinf 具身强化学习训练基建官方主页
 - 关联账号与官方入口：
   - website（RLinf）：[机构／作者主页](https://rlinf.org/en/) · 登记对象 `digest-publisher-61ee56ffe8ac32e8fe459fea` — RLinf 具身强化学习训练基建官方主页
 
@@ -27,7 +27,7 @@
   > Abstract:Reinforcement learning (RL) has demonstrated immense potential in advancing artificial general intelligence, agentic intelligence, and embodied intelligence. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

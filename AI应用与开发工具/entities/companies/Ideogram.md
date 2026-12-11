@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-4-fp8 权重
+- 定位与说明：含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-4-fp8 权重
 - 关联账号与官方入口：
   - GitHub（Ideogram）：[账号主页](https://github.com/ideogram-oss) · 登记对象 `digest-publisher-63138c6b3aa98c97faa1f81b` — Apache 2.0 推理代码仓库
   - Hugging Face（Ideogram）：[账号主页](https://huggingface.co/ideogram-ai) · 登记对象 `digest-publisher-678b5cf5671503a31d101990` — 托管 ideogram-4-nf4 与 ideogram-4-fp8 权重
@@ -48,7 +48,7 @@
   > Each generation uses credits by model and settings. When priority credits run out, you keep generating in the slow queue, except for features that need priority credits. MCP usage draws from the same subscription. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,14 +26,14 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "intuitive
 
 [本地原件归档](../../../raw/570606646688fb30e274946f14a66defe942430b647f37b8190e77ce69bf21f9) · 固定材料版本 `digest-material-570606646688fb30e274946f14a66defe942430b647f37b8190e77ce69bf21f9@1` · [一手原站](https://arxiv.org/abs/2610.08966)
 
-- ==核心结论/观点==：Scale AI（SEAL 评测实验室）联合硅谷原生视觉推理初创实验室 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense（HSS，[arXiv:2610.08966](https://arxiv.org/abs/2610.08966)，评测框架 [xingang2/HSS-Eval](https://github.com/xingang2/HSS-Eval)，数据集 [ScaleAI/HSS](https://huggingface.co/datasets/ScaleAI/HSS)）。HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%，含 288 张静态图像与 234 段累计 17.6 小时的无声视频，配 723 条原子评分细则）。对 25 款前沿多模态大模型的系统实测揭示了巨大的「人类第六感鸿沟」：人类受试者平均准确率（Pass@1）达 93.1%，而最强商业模型 GPT-6-astra（最大推理强度）单通得分仅 53.6%，25 款模型中位数低至 30.9%；对 8,573 次失败样本的归因证明 94% 源于视觉感知与潜空间隐式推断失明（仅 5% 为逻辑推理错误），单纯拉长纯文本思维链（Test-Time Compute）在逆向溯因等任务上甚至因「有损视觉摘要上的过度脑补」引发 -14 个百分点的准确率倒退。
+- ==结论/观点==：Scale AI（SEAL 评测实验室）联合硅谷原生视觉推理初创实验室 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense（HSS，[arXiv:2610.08966](https://arxiv.org/abs/2610.08966)，评测框架 [xingang2/HSS-Eval](https://github.com/xingang2/HSS-Eval)，数据集 [ScaleAI/HSS](https://huggingface.co/datasets/ScaleAI/HSS)）。HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%，含 288 张静态图像与 234 段累计 17.6 小时的无声视频，配 723 条原子评分细则）。对 25 款前沿多模态大模型的系统实测揭示了巨大的「人类第六感鸿沟」：人类受试者平均准确率（Pass@1）达 93.1%，而最强商业模型 GPT-6-astra（最大推理强度）单通得分仅 53.6%，25 款模型中位数低至 30.9%；对 8,573 次失败样本的归因证明 94% 源于视觉感知与潜空间隐式推断失明（仅 5% 为逻辑推理错误），单纯拉长纯文本思维链（Test-Time Compute）在逆向溯因等任务上甚至因「有损视觉摘要上的过度脑补」引发 -14 个百分点的准确率倒退。
 - 场景与利益相关标注：本文由两大直接商业利益相关方联合主导——① Scale AI（SEAL 实验室）：曾与 CAIS 联合打造博士级学科基准 Humanity's Last Exam (HLE)，主营业务为向头部基模厂商出售高毛利专家评测集与多模态后训练 RL 环境（文中 15.1% 严苛人工漏斗正是其高端数据产线的能力展示）；② Elorian（[elorian.ai](https://elorian.ai/)）：2026 年 4 月刚以 3 亿美元投后估值完成 5,500 万美元种子轮融资（Striker Venture Partners、Menlo Ventures、Altimeter 领投，NVIDIA 与 Jeff Dean 参投），由前 Apple 多模态负责人 Yinfei Yang、前 xAI 后训练负责人兼 Google Gemini 核心主创 Dustin Tran 与前 Google Gemini 数据负责人 Andrew Dai 创立，其核心商业叙事正是「传统 VLM 将视觉转文本推理存在结构性天花板，必须构建支持动态裁剪、抽帧与代码交互的原生视觉推理（Native Visual Reasoning）模型」。因此，对文中 Agentic 视觉工具循环（Table 2）的收益解读需剥离其产品路线背书效应，独立审视延迟代价与基准半衰期。
 
 ![HSS 直觉视觉与时空推理基准：四级过滤漏斗、25 模型 Pass@1 排行榜与 8,573 次失败归因](assets/hss_benchmark_taxonomy_leaderboard.svg)
 
 ---
 
-### 一、 作者团队血缘与研究定位：从 Humanity's Last Exam（慢思考学科极限）走向 Humanity's Sixth Sense（快思考直觉基座）
+### 一、作者团队血缘与研究定位：从 Humanity's Last Exam（慢思考学科极限）走向 Humanity's Sixth Sense（快思考直觉基座）
 
 1. 核心作者与三方机构分工：
    - 共同第一作者（Equal Contribution）：Xingang Guo*（Scale AI 研究员，开源评测代码库 [xingang2/HSS-Eval](https://github.com/xingang2/HSS-Eval) 主维护者）、Jing Gu*（Elorian 研究员，UC Santa Cruz 多模态方向博士背景）、Brian Jang*（Scale AI 研究员）。
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "intuitive
 
 ---
 
-### 二、 数据集构造、4×11 认知分类学与原子评分协议（全量工程量纲拆解）
+### 二、数据集构造、4×11 认知分类学与原子评分协议（全量工程量纲拆解）
 
 1. 四级过滤漏斗（3,466 → 522 题，端到端通过率 15.1%）：
    - 标注团队最初专门针对隐式视觉推理编写了 3,466 道候选任务，随后执行三轮独立盲审且要求三轮全票通过（Unanimous Approval）：
@@ -68,9 +68,9 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "intuitive
 
 ---
 
-### 三、 25 款前沿多模态模型全量跑分拆解与「纯文本 CoT 失效」机制
+### 三、25 款前沿多模态模型全量跑分拆解与「纯文本 CoT 失效」机制
 
-#### 1. Table 1 单通推理（Single-Pass Inference）核心分层榜单
+#### 1. Table 1 单通推理（Single-Pass Inference）分层榜单
 
 在统一默认抽帧上限（对不支持原生视频流或需帧管理的接口采用均匀采样，全局上限 $N_{\max} = 500$ 帧或取模型自身最大帧配额）下，25 款模型完整得分梯队如下：
 
@@ -109,7 +109,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "intuitive
 
 ---
 
-### 四、 方法论与实验统计原位核查（`/r` 独立复核）
+### 四、方法论与实验统计原位核查（`/r` 独立复核）
 
 1. ✅ 核查 1：开放式全满足原子细则有效压平了传统多模态基准的「猜题泡沫」（本工作台核查）
    - 本工作台核查：过往主流视觉基准（如 MMMU、MMStar、Video-MME）普遍采用四选一多选题（随机猜题下限 25%），模型极易利用选项长度、排他性措辞先验刷出虚高分数。HSS 强制自由文本作答且要求全部原子细则同时命中，使 GPT-6-astra (max) 在剥离媒体后的总体盲猜得分降至 6.6%，522 道题中三次盲测全过的仅有 4 题（0.77%）；配合三家异构裁判 0.914–0.946 的 $\kappa$ 一致性，确认 93.1% vs 53.6% 的能力断层具备扎实的测量效度。
@@ -124,7 +124,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "intuitive
 
 ---
 
-### 五、 与本库世界模型、具身 System-1 解码及后训练数据主线的交叉互证
+### 五、与本库世界模型、具身 System-1 解码及后训练数据主线的交叉互证
 
 HSS 的实验证据将本库在 AI训练与数据 及 具身智能 赛道追踪的三条独立技术脉络严密咬合在同一个第一性原理框架下：
 
@@ -135,7 +135,7 @@ HSS 的实验证据将本库在 AI训练与数据 及 具身智能 赛道追踪�
 3. 重塑 AI训练与数据 赛道的商业价值锚点：
    - 结合本赛道 [Mercor 职业基准映射](90%25%E7%9A%84%E7%BE%8E%E5%9B%BD%E5%B7%A5%E4%BD%9C%EF%BC%8C%E6%B2%A1%E6%9C%89%E4%BB%BB%E4%BD%95AI%E5%9F%BA%E5%87%86%E8%A6%86%E7%9B%96.md)、[Handshake 可交互模拟世界主张](%E3%80%8CHandshake%E5%A4%8D%E7%9B%98%E6%95%B0%E6%8D%AE%E8%A1%8C%E4%B8%9A%E3%80%8D%E6%95%B0%E6%8D%AE%E8%A1%8C%E4%B8%9A%E5%9C%A8%E5%8D%96%E4%BB%BB%E5%8A%A1%EF%BC%8C%E6%B2%A1%E4%BA%BA%E5%9C%A8%E5%BB%BA%E4%B8%96%E7%95%8C.md)与 [Trajectory 持续后训练融资披露](Trajectory%20%E8%8E%B7%20Sequoia%20Capital%20%E9%A2%86%E6%8A%95%E3%80%81NVIDIA%20%E4%B8%8E%20Bessemer%20%E5%8F%82%E6%8A%95%20%244%2C500%20%E4%B8%87%20Series%20A%EF%BC%88%E6%8A%95%E5%90%8E%E4%BC%B0%E5%80%BC%20%243%20%E4%BA%BF%EF%BC%89%EF%BC%9A%E5%88%87%E5%85%A5%E9%A2%86%E5%9F%9F%E4%B8%93%E5%AE%B6%E5%8F%8D%E9%A6%88%E9%A9%B1%E5%8A%A8%E7%9A%84%E6%8C%81%E7%BB%AD%E5%90%8E%E8%AE%AD%E7%BB%83%E9%97%AD%E7%8E%AF.md)可见：静态文本问答与学科刷题数据红利已彻底见顶；下一阶段高溢价数据基础设施正沿两条主线分化——面向企业软件工作流的生产现场专家纠偏闭环（Trajectory），以及面向多模态与物理 AGI 的高密度反事实物理/社交状态推断环境与原生视觉操作轨迹（Scale SEAL / Elorian）。
 
-### 核心观点
+### 观点
 - ==观点==：HSS 以 93.1%（人类）对 53.6%（最强单通模型）及 94% 感知失明归因，证实以「冻结 ViT 离散分块 + 纯文本 CoT 扩展」为核心的现行多模态范式在日常物理、时序因果与无声社会心智直觉上已撞上结构性天花板；依靠 50–70 步 Python 裁剪抽帧的 Agentic 视觉套壳只是高延迟的离线权宜之计，真正的代际突破将取决于引入跨帧连续潜空间预测（如视频 JEPA / 原生三维时空世界模型）作为多模态基座的原生 System-1 感知主干。
 
 ---

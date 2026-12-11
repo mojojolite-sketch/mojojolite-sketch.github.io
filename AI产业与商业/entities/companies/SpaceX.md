@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。 SpaceX 官方公告与任务动态发布账号。
+- 定位与说明：商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。 SpaceX 官方公告与任务动态发布账号。
 - 关联账号与官方入口：
   - X（SpaceX）：[账号主页](https://x.com/SpaceX) · 登记对象 `digest-publisher-843f93122298f76d8ffdfeb2` — SpaceX 官方公告与任务动态发布账号。
   - 官方网站（SpaceX）：[机构／作者主页](https://www.spacex.com/) · 登记对象 `digest-publisher-726772aa9e99f18f3d418d29` — 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。
@@ -45,7 +45,7 @@
   > Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《3.5x May Be Today's 4x》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：AI-Aided Engineering 研究组隶属 LPR Lab
+- 定位与说明：AI-Aided Engineering 研究组隶属 LPR Lab
 - 关联账号与官方入口：
   - Official Website（NVIDIA LPR Lab）：[机构／作者主页](https://research.nvidia.com/labs/lpr/) · 登记对象 `digest-publisher-a5a267cde230d776653ed4a1` — AI-Aided Engineering 研究组隶属 LPR Lab
 
@@ -62,7 +62,7 @@
   > Figure 1: VFlash is a generalist decoding framework for fast, accurate visual planning across Physical AI tasks such as robotics and autonomous driving. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达 VFlash：Jim Fan宣告“System-1视觉新时代”｜模型…》
 

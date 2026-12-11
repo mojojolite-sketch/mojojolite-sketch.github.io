@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Ouster IR 官方入口
+- 定位与说明：Ouster IR 官方入口
 - 关联账号与官方入口：
   - Company IR（Ouster IR）：[机构／作者主页](https://investors.ouster.com/) · 登记对象 `digest-publisher-2b6c531d1b8e572c41c75ef2` — Ouster IR 官方入口
 
@@ -32,7 +32,7 @@
   > The high-performance edge AI series brings up to 2070 TFLOPS of compute, innovative cooling, and native support for up to 8 synchronized GMSL2 cameras for 360° multi-view perception. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

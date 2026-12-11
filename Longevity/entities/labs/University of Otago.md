@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Lancet 2019 碳水化合物质量与膳食纤维研究主导机构
+- 定位与说明：Lancet 2019 碳水化合物质量与膳食纤维研究主导机构
 - 关联账号与官方入口：
   - otago.ac.nz（University of Otago）：[机构／作者主页](https://www.otago.ac.nz/) · 登记对象 `digest-publisher-d2d1b0ac0f280cf36b839f48` — Lancet 2019 碳水化合物质量与膳食纤维研究主导机构
 
@@ -25,7 +25,7 @@
   > Title: Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》
 

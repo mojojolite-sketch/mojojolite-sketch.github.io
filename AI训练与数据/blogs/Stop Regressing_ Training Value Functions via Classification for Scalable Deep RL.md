@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 
 [本地原件归档](../../../raw/6541a8fc0fa3b45b66e93c25c0e5e43c4f5099f6121d7b53b471b069fe637113) · 固定材料版本 `digest-material-6541a8fc0fa3b45b66e93c25c0e5e43c4f5099f6121d7b53b471b069fe637113@1` · [一手原站](https://arxiv.org/abs/2403.03950v1)
 
-## 核心结论
+## 结论
 
 ==把深度强化学习（RL）价值网络训练从均方误差（MSE）回归重写为 HL-Gauss 分类交叉熵损失（Classification），是解锁 ResNet、SoftMoE 与 Transformer 价值函数参数扩展性的低成本 drop-in 替换方案==；论文在单任务 Atari、多任务 Atari、Wordle、无搜索 Chess 与 Q-Transformer 机器人操作上全面击败 MSE 回归与 Two-Hot 编码，且核心收益源自缓解高噪目标过拟合、提升特征表示秩与对抗非平稳目标下的可塑性丧失。
 
@@ -34,13 +34,13 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 
 ---
 
-## 一、论文核心事实与机制拆解
+## 一、论文事实与机制拆解
 
 ### 1. 作者署名与机构核查
 
 ✅ 本工作台核查（arXiv:2403.03950v1 首页署名与 Author Contributions）：论文共 12 位作者，共同一作为 Jesse Farebrother（Google DeepMind / Mila, McGill University）与 Rishabh Agarwal（Equal Contribution & Core Contribution，Google DeepMind / Mila, Université de Montréal），其余作者按原顺序为 Jordi Orbay、Quan Vuong、Adrien Ali Taïga、Yevgen Chebotar、Ted Xiao、Alex Irpan、Sergey Levine（以上均为 Google DeepMind）、Pablo Samuel Castro（Google DeepMind / Mila, Université de Montréal）、Aleksandra Faust、Aviral Kumar（Google DeepMind）。Marc G. Bellemare 与 Max Schwarzer 仅列于致谢，并非本论文署名作者。
 
-### 2. Stop Regressing 核心公式：HL-Gauss 分类替代 MSE 回归
+### 2. Stop Regressing 公式：HL-Gauss 分类替代 MSE 回归
 
 传统 DQN 与 CQL 等价值方法用 MSE 拟合标量 Bellman 目标，在扩大网络容量时普遍遭遇性能平台期甚至退化。论文采用 Classification 范式：将区间 [v_min, v_max] 均分为 m 个宽度为 varsigma = (v_max - v_min)/m 的离散中心 z_1 < ... < z_m，网络输出 m 维 logits 经 softmax 得到概率 p_hat_i(s,a;theta)，期望价值恢复为 Q(s,a;theta) = sum(p_hat_i * z_i)，并以分类交叉熵 TD_CE(theta) = E[-sum(p_i * log p_hat_i)] 训练（Scalable Deep RL）。
 
@@ -86,7 +86,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：HL-Gauss 交叉熵替代 MSE 是目前可扩展价值型 RL（含 ResNet、MoE 与 Transformer Critic）性价比最高的基础损失改进，其本质是通过序数局部平滑与有界交叉熵梯度阻断 TD 非平稳自举引发的可塑性坍塌，而非依赖分布式回报建模本身。
 
 ---

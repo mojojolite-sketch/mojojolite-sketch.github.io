@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/2b182ce9bb5eb0289be141cbe3074accd41fe74fafe682ebafb99178930d632d) · 固定材料版本 `digest-material-2b182ce9bb5eb0289be141cbe3074accd41fe74fafe682ebafb99178930d632d@1` · [一手原站](https://arxiv.org/html/2609.36416v1)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==本组具身智能数据、策略与评测基建是什么（核心定义）==：本条记录汇聚 2026 年 10 月下旬发布的六项具身智能工程与融资一手材料，围绕长程双手操作密集子任务监督（Scale AI 与 Hugging Face 的 FineART 与 FineART-VLA）、世界模型前瞻子目标异步注入（Lumos 的 PRIME W0）、人类第一视角运动到异构灵巧手迁移（AcrossDEX 1.0）、UMI 化零样本云端策略接口（破壳机器人 RoboAPI 与 Poke-Aurora）、4B 轻量级任务进度评测模型（Nua Artificer）以及工业人形机器人少样本溯因学习（Bleu Robotics），核心目标是突破扁平视觉-语言-动作模型（VLA）在长程时序退化、跨本体运动学割裂与真机评测不可复现上的瓶颈。
+- ==本组具身智能数据、策略与评测基建是什么（定义）==：本条记录汇聚 2026 年 10 月下旬发布的六项具身智能工程与融资一手材料，围绕长程双手操作密集子任务监督（Scale AI 与 Hugging Face 的 FineART 与 FineART-VLA）、世界模型前瞻子目标异步注入（Lumos 的 PRIME W0）、人类第一视角运动到异构灵巧手迁移（AcrossDEX 1.0）、UMI 化零样本云端策略接口（破壳机器人 RoboAPI 与 Poke-Aurora）、4B 轻量级任务进度评测模型（Nua Artificer）以及工业人形机器人少样本溯因学习（Bleu Robotics），核心目标是突破扁平视觉-语言-动作模型（VLA）在长程时序退化、跨本体运动学割裂与真机评测不可复现上的瓶颈。
 - 背景与归属：FineART 由 Scale AI（Jade Choghari、Mansi Agarwal、Yusuf Umut Ciftci、Aseem Doriwala、Catherine Weaver、Mouli Sivapurapu、Kai Yang、Jackson Lee、Pragna Mannam；第一作者 Choghari 曾任 Hugging Face LeRobot 创始成员）与 Hugging Face LeRobot 团队（Pepijn Kooijmans、Thomas Wolf）联合发布，依托 Scale AI 数据标注引擎与 Hugging Face 开源生态；PRIME W0 来自 Lumos SZ Lab Team、Lumos Robotics、清华大学、香港中文大学与新加坡国立大学团队（通讯作者 Tengfei Ma，团队负责人 Fagang Jin）；AcrossDEX 1.0 由 Xiaoyu Yang 与 Nan Wu 发布；RoboAPI 与基座模型 Poke-Aurora 由破壳机器人（pokebot，许华哲创立）推出，技术预览期非商用免费开放；Artificer 由初创团队 Nua 发布；Bleu Robotics 于 2025 年在巴黎创立（两名 INRIA 研究员与一名前雷诺制造经理，联合创始人 Benoît Berkoukchi），2026 年 10 月 29 日获 500 万欧元 Pre-Seed 轮融资，由 Contrarian Ventures 与 OVNI Capital 领投，Kvanted、WEPA Ventures、Motier Ventures、Charlie Songhurst 及 Meta 董事会成员参投。
-- 核心实证与边界：FineART 覆盖 40,543 段遥操作轨迹（1,718 小时、185.5M 帧、151 项任务、533,913 条子任务标注），FineART-VLA 经 3,400 次真机评测将空间消歧任务成功率从 32.0% 提至 100.0%，并在仅用 1/10 下游数据时迁移至跨本体 YAM 机械臂，但受限于单一采集平台、仅训练约 10% epoch（300k 步）以及自主长程任务在无人工子任务引导时成功率 0.0%；PRIME W0 在 LIBERO 四套件平均成功率达 99.1%、自建真机套件平均 78.1%，但论文自述仍依赖世界模型生成保真度且缺少腕部力觉/触觉传感；AcrossDEX 1.0 仅在 Genesis 物理仿真中验证开盒与闭合旋转（最高 40.6% 与 100.0% / 93.3%），尚未开展真机实验。关键信息缺口：Sam Altman 在 Cheeky Pint 访谈页面（cheekypint.substack.com/p/why-sam-altman-is-against-a-single）触发 Cloudflare 403 阻断，未能取得访谈原话全文；开发者 Logan Olson 第 5 版抓糖果演示（x.com/jloganolson/status/2115920901791449142）因 X 页面抓取受限，未取得一手原帖与视频；Bleu Robotics 声称的 10 次示范、1 小时内部署与 99%+ 准确率仅源自创始人 EU-Startups 采访口述，RoboAPI 与 Nua Artificer 均缺乏独立第三方的跨场景复现评测报告。
+- 实证与边界：FineART 覆盖 40,543 段遥操作轨迹（1,718 小时、185.5M 帧、151 项任务、533,913 条子任务标注），FineART-VLA 经 3,400 次真机评测将空间消歧任务成功率从 32.0% 提至 100.0%，并在仅用 1/10 下游数据时迁移至跨本体 YAM 机械臂，但受限于单一采集平台、仅训练约 10% epoch（300k 步）以及自主长程任务在无人工子任务引导时成功率 0.0%；PRIME W0 在 LIBERO 四套件平均成功率达 99.1%、自建真机套件平均 78.1%，但论文自述仍依赖世界模型生成保真度且缺少腕部力觉/触觉传感；AcrossDEX 1.0 仅在 Genesis 物理仿真中验证开盒与闭合旋转（最高 40.6% 与 100.0% / 93.3%），尚未开展真机实验。关键信息缺口：Sam Altman 在 Cheeky Pint 访谈页面（cheekypint.substack.com/p/why-sam-altman-is-against-a-single）触发 Cloudflare 403 阻断，未能取得访谈原话全文；开发者 Logan Olson 第 5 版抓糖果演示（x.com/jloganolson/status/2115920901791449142）因 X 页面抓取受限，未取得一手原帖与视频；Bleu Robotics 声称的 10 次示范、1 小时内部署与 99%+ 准确率仅源自创始人 EU-Startups 采访口述，RoboAPI 与 Nua Artificer 均缺乏独立第三方的跨场景复现评测报告。
 
 > 口径与利益披露：FineART 博客与论文由商业数据标注与开源基础设施提供方 Scale AI 与 Hugging Face 发布（含数据标注合作邮箱导流）；RoboAPI 与 Artificer 为各自团队官方产品发布页且基准测试为自建框架；Bleu Robotics 数据出自融资新闻稿中创始人与投资人访谈口径；PRIME W0 与 AcrossDEX 1.0 为尚未经同行评审的 arXiv 预印本。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.11 · Figure 6. FineART-VLA cross-embodiment YAM evaluation. Policies are mid-trained for…](assets/auto_pdf_2b182ce9_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Scale AI & Hugging Face：FineART 数据集与 FineART-VLA 分层策略
 - 数据采集与标注流水线（[Scale Labs](https://labs.scale.com/blog/fineart)，[arXiv:2609.36416v1](https://arxiv.org/html/2609.36416v1)）：
@@ -57,7 +57,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
   - 同本体与跨本体实验（Tables 2–4，累计 3,400 次真机 Rollout）：在 Trossen ALOHA 6 任务套件（各 25 次测试，进度率 PR / 成功率 SR）中，Run 1.1（子任务训练 + KI）综合平均 PR/SR 达 72.6% / 28.0%，高于无 KI 的 Run 1.3（67.6% / 24.7%）、无子任务的 Run 1.2（67.1% / 26.0%）与基线 Run 1.4（59.1% / 17.3%）；剔除 22.8% 长尾数据（Run 2.1，保留 106/151 类任务即 71.0% 有效帧）后，平均成功率从 24.7% 跌至 14.0%。在空间指令消歧任务（左/右/中篮放甜甜圈）上，子任务训练将 SR 从 32%（Run 1.4）提升至 100.0%（Run 1.3）；在长程任务 prepare breakfast 上，自主执行 SR 均为 0.0%（PR 54.9% 与 54.3%），接入人工逐步子任务提示后 Run 1.3 达到 76.0% 对 Run 1.4 的 16.0%。跨本体迁移至构型完全不同的移动双臂 Mobile YAM（微调 5k 步）后，FineART-VLA 在每任务 25 条轨迹（总 125 条）下达到 26.4% 五任务平均 SR，优于无中期训练 pi0.5 在 250 条/任务（总 1,250 条）下的 18.4%，实现 10 倍数据效率提升；在 10 条/任务冷启动时为 14.4%（低于含 YAM 原生数据的 ABC XDOF 24.8% 与 Ai2 MolmoAct2 20.8%，二者零样本 ZS 均为 0.0%），但 FineART-VLA 是唯一随微调数据增加至 1,250 条单调升至 33.6% SR 的模型（ABC 在 250 条达 34.4% 后跌回 24.0%，MolmoAct2 停滞于 24.8%）；在未见线缆入箱干扰物任务上从 36.0% 升至 60.0%（ABC 从 52.0% 跌至 20.0%），并在仅微调 5 个基础任务的 YAM 上零样本完成未见长程任务 prepare breakfast（28.0% SR、78.3% PR）与 sort tools（12.0% SR、60.0% PR）。
 
 #### 2. PRIME W0：异步世界模型前瞻与流形约束控制
-- 核心机制（[arXiv:2610.39528](https://arxiv.org/abs/2610.39528)）：
+- 机制（[arXiv:2610.39528](https://arxiv.org/abs/2610.39528)）：
   - 四阶段训练管线与约 10,000 小时混合语料：Stage 1 通用 VLM 预训练；Stage 2 采用几何感知离散动作编解码器 DAT（Finite Scalar Quantisation，输出固定长度定长动作 token，联合 Smooth L1 位置/夹爪损失、SO(3) 测地线旋转损失、DCT 频域损失、夹爪开合方向二元交叉熵与双臂末端距损失）在约 10,000 小时 20 维双臂末端 SE(3) 语料（遥操作 60% 约 6,000 小时、便携 UMI 第一视角 30% 约 3,000 小时、程序化仿真 10% 约 1,000 小时）上做 NTP 预训练；Stage 3 冻结 VLM 装配 DiT 动作解码器与异步世界模型；Stage 4 端到端联合 SFT。
   - 三大协同架构层：① 逐层 KV 注入：提取 VLM 骨干每一层的 Key/Value 投影供 6 层、512 维动作专家做交叉注意力；② 动力学前瞻条件：基于上一帧观测异步预测当前子目标 RGB 图像（5M–300M 参数时空 VAE + 流匹配生成器），与实时观测并行处理（总延迟为 max(Twm, Tvision) 而非串行叠加），并由冻结 DINOv2 编码器将过去 8 帧历史画面投影至 4096 维语言嵌入空间，避免对历史帧重复运行 VLM；③ 动作动态流形（ADM）与自适应 MoE：每层设置 8 个专家激活 Top-2，路由网络与权重网络解耦并引入历史聚合特征门控，以 100 万条示范动作块离线估计经验协方差并做 Cholesky 分解生成相关噪声（替代各向同性高斯噪声），通过 8 步 Euler ODE 积分输出 16 步动作块并执行前 8 步。
 - 量化表现（Tables 1–4）：
@@ -88,7 +88,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | RoboAPI & Poke-Aurora | 破壳机器人（pokebot） | MRC 视频-动作梯度对齐 + 腕部鱼眼 UMI 构型云端零样本 API | 自建万条指令库三类任务 86.0% / 54.1% / 87.7%（自测高于 Astra/pi0.5） | 单腕视角遮挡明显；英文短原子指令敏感；缺第三方复现评测 |
 | Artificer / Bleu Robotics | Nua / Bleu Robotics | 4B 视频进度评估反馈 / 可解释溯因学习替代端到端大模型 | Artificer 称超越 Opus 5.5 与 GPT-6 Astra；Bleu 融 500 万欧元 | Artificer 原文未列具体分值；Bleu 10 次示范与 99%+ 仅为创始人采访口述 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，具身智能的工程瓶颈正从单段抓取数据堆叠转向「密集时序语义监督、低延迟前瞻动力学与可信跨本体评测」三者的解耦协同——FineART 用 22.8% 长尾数据与 100.0% 子任务时间轴证伪了单纯堆量短轨迹的收益，PRIME W0 与 RoboAPI 分别在模型端和接口端验证了「显式未来视觉锚点 + UMI 末端中心化」对跨构型泛化的杠杆，但当前各类 85%–99% 的高分均集中在实验室或自建单臂/桌面基准，真正决定商业化斜率的是第三方不可调参黑盒真机基准（如 RoboAPI 开放外测与独立 4B 进度裁判）能否消除自测样本与真实长程产线（如工业装配、双灵巧手真机接触）之间的巨大落差。
 

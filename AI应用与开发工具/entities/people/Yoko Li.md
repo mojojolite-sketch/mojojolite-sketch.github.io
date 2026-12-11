@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：a16z Partner，聚焦开发者与创意工具
+- 定位与说明：a16z Partner，聚焦开发者与创意工具
 - 关联账号与官方入口：
   - X（Yoko Li）：[账号主页](https://x.com/stuffyokodraws) · 登记对象 `digest-publisher-6ca47a53b49bd0dcf355d378` — a16z Partner，聚焦开发者与创意工具
 
@@ -36,7 +36,7 @@
   > Yoko Li and Justine Moore speak with Ideogram founder and CEO Mohammad Norouzi about image generation models, design workflows, and the evolving relationship between AI and creative work. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

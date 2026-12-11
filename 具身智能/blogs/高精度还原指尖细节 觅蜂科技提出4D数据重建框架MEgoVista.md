@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/9266aa5607776fc89cfb230a55e2e5d790efda66396e5f8dae704056fa35702e) · 固定材料版本 `digest-material-9266aa5607776fc89cfb230a55e2e5d790efda66396e5f8dae704056fa35702e@1` · [一手原站](https://arxiv.org/abs/2609.16684)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==MEgoVista 是什么（核心定义）==：MEgoVista 是觅蜂科技（Maniformer）提出的离线多视角第一视角 4D 运动重建框架，配套自研头戴采集硬件 [MEgo View](https://www.maniformer.ai/en/mego) 与 GPU 批处理管线 MEgoDeploy，利用标定双目基线初始化物理尺度、广义相机冻结内参约束与三鱼眼虚拟平面立体深度，在无动捕房和桌面预设限制的野外作业场景中，将双臂 MANO 手部轨迹与 6-DoF 头部轨迹联合重建至同一重力对齐的米制世界坐标系，解决单目先验尺度失真、多人场景手部归属混淆与遮挡漂移问题。
+- ==MEgoVista 是什么（定义）==：MEgoVista 是觅蜂科技（Maniformer）提出的离线多视角第一视角 4D 运动重建框架，配套自研头戴采集硬件 [MEgo View](https://www.maniformer.ai/en/mego) 与 GPU 批处理管线 MEgoDeploy，利用标定双目基线初始化物理尺度、广义相机冻结内参约束与三鱼眼虚拟平面立体深度，在无动捕房和桌面预设限制的野外作业场景中，将双臂 MANO 手部轨迹与 6-DoF 头部轨迹联合重建至同一重力对齐的米制世界坐标系，解决单目先验尺度失真、多人场景手部归属混淆与遮挡漂移问题。
 - 背景与归属：由上海觅蜂科技（Shanghai Maniformer Embodied Intelligence Technology Co., Ltd.，创始人兼董事长、CEO 姚卯青，获中国电信、红杉中国、国方创投投资）团队发布于 [arXiv:2609.16684](https://arxiv.org/abs/2609.16684)（v3 标注日期 2026 年 10 月 22 日，版权归属 Maniformer，通讯作者为 Maoqing Yao，Project Leads 为 Li Liu 与 Maoqing Yao，Contributors 含 Jiangong Xiao、Zhiwen Hou 等，Academic Advisors 列为 Weihuang Chen、Hongbin Sun 与 Jinli Suo）；配套硬件 MEgo View 与 MEgo Gripper 参数发布于 [Maniformer MEgo 官方页面](https://www.maniformer.ai/en/mego)。该研究服务于公司自研数采硬件与 Data Marketplace 商业闭环的数据生产基础设施。
-- 核心实证与边界：
+- 实证与边界：
   - 量化实测结果：在 26 相机 120 Hz Chingmu 光学动捕场（60 fps 录制、PTP 硬件时间同步、手部 15 标记点解算、头戴刚性标记簇手眼变换 X_hc 经独立棋盘格验证静态重投影均值 0.62–1.25 px、动态 0.83–2.51 px）双日数据集（Session 1 共 22 段、Session 2 共 20 段，最长片段 104.3 s）上，MEgoVista 头部稳态 ATE RMSE 分别为 2.83 mm（Session 1，全段 2.87 mm）与 0.65 mm（Session 2，全段 0.75 mm），旋转误差 0.160° 与 0.262°，拟合尺度偏差 |s - 1| 均值 0.0120 与 0.0048 且零丢帧；双手检测 Precision / Recall / F1 均为 1.00，指节形态误差 PA-MPJPE-p 降至 4.29 mm，相机系腕部绝对位置误差 CT-p 降至 14.30 mm，2D 端点投影误差 EPE-P 为 9.90 px，时序抖动 Jitter 为 1.11 mm/frame²。在 9 段总长 278.81 s 视频的 10 槽位 RTX 5090 集群评测中，MEgoDeploy 将端到端处理时间由 3094.1 s 降至 220.2 s（加速 14.05×，耗时降幅 92.9%，视频与处理耗时比由 1:11.097 优化为 1:0.790），平均 GPU 利用率由 34.1% 升至 80.3%，385 帧核心前向传递单任务耗时由 10.191 s 压缩至 2.991 s（加速 3.41×）且保持检测 F1 = 1.00。
   - 实验条件与实证边界：① 动捕精度验证仅覆盖室内 30–104.3 s 短片段，且仅评估头戴 3 颗鱼眼相机（MID / LEFT / RIGHT），尚未检验 [MEgo 官方规格页](https://www.maniformer.ai/en/mego) 所列双腕广角相机与头部 7 相机全通道联合重建误差，也未量化室外无回环长距离漂移与下游真机策略训练增益；② Chingmu 手部骨骼真值依赖厂商解算器，虽已用冻结指节低于 0.02 mm/frame（正常 0.2–1.4 mm/frame）、跳变超过 6× 基线、指尖与标记距超过 40 mm（正常 10–20 mm）三项规则剔除离散错误，慢速解算漂移仍计入算法端误差；③ 论文 3.1 与 3.3 节标注 MEgo View 集成 500 Hz IMU，而官网规格页标称为 1000 Hz 车规级 9 轴 IMU（原型与量产版本差异未作说明），且官网未披露 MEgo View / MEgo Gripper 终端售价、MEgoDeploy 单小时云端推理算力折旧成本及代码/模型开源计划。
 
@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.12 · Figure 4: The MEgoVista pipeline with MEgoDeploy production branch. Base MEgoVista (…](assets/auto_pdf_9266aa56_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 多视角采集硬件：MEgo View 与 MEgo Gripper 规格边界
 
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 在 Chingmu 动捕基准上（手眼对齐且尺度固定为 1，不同于 evo 默认相似变换），ORB-SLAM3（经离线全序列 BA 与逐帧重注册精修）去除前 5 s 暂态后 Session 1 ATE RMSE 下降 1.15 mm（由 3.27 mm 降至 2.12 mm），而 MEgoVista 全段 2.87 mm 与稳态 2.83 mm 仅相差 0.04 mm，证明无惯性初始化的离线双目冷启动消除了短片段开头的暂态漂移；Session 2 中 MEgoVista 全段（0.75 mm）与稳态（0.65 mm）均优于精修版 ORB-SLAM3（1.00 mm / 0.92 mm）。同组约 40 s 片段的端到端运行耗时对比中，MEgoVista 单片段平均需 206.0 s，分别比 DROID-W（627.5 s）与 MASt3R-SLAM（715.4 s）快约 3.0× 与 3.5×，且后者在 Session 1 分别出现 4/22 片段严重尺度崩溃（SE(3) ATE 均值 395 mm）与 1/22 片段丢帧、全余集尺度低估至 0.23–0.66×（ATE 121.59 mm）的失效现象。
 
-#### 3. 双手 4D 重建（HANDSTAGE）：佩戴者归属判别、三鱼眼虚拟平面深度与全序列 MANO 优化
+#### 3. 双手 4D 重建（HANDSTAGE）：佩戴者归属判别、三鱼眼虚拟平面与全序列 MANO 优化
 
 针对现有方案（WiLoR、HaMeR、HaWoR、Dyn-HaMR、HaPTIC）依赖单目学习深度（UniDepthV2 / UniK3D）导致尺度仅作为先验而非物理测量、以及无法区分佩戴者与旁观者手部的缺陷，MEgoVista 第 3.2 节构建三阶段流水线：
 - Ego-Aware Hand Detection 与初始化：端到端检测器在定位同时联合预测左右手属性（handedness）与归属（ownership），在美甲交互等多人双手近距离交叠场景中过滤旁观者手部（Dyn-HaMR 因将旁观者误检为佩戴者导致 Precision 降至 0.73、HaPTIC 直接失效），随后用轻量级跟踪器稳定跨帧 ID，并由类 WiLoR / HaMeR 回归器产生每帧相机系 MANO 姿态与形状初值。
@@ -101,7 +101,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 注：HaPTIC 在论文多人采集场景中未能生成有效输出；对比现有数据集路线，ARCTIC 与 Assembly101 受限于固定动捕棚体积，EgoDex（使用 Apple Vision Pro 采集 820 小时双手操作）受限于预设桌面且未对照独立外部动捕验证，Ego4D 缺乏米制 3D 手部标注，MEgoVista 填补了非受控野外场景下带独立动捕审计的米制 4D 标注路径。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，MEgoVista 与 MEgoDeploy 的核心工程价值体现在以标定双目基线锁死物理米制尺度、以广义相机冻结内参抑制旋转主导场景漂移，并以 26 相机动捕参考真值审计与 TensorRT 交错调度将离线科研管线推进至准实时批处理吞吐（0.79 倍视频时长）；但在腕部双广角联合精度、室外长程无回环漂移、端到端云端推理算力折旧成本及下游机器人策略迁移收益尚未公开实测前（当前动捕基准仅覆盖室内 30–104.3 s 头戴三鱼眼片段），该采集体系作为具身基础模型规模化预训练主数据源的真实单位经济性与泛化边际仍有待进一步验证。
 

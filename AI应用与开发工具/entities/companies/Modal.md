@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；2026年10月完成 Accel 领投 7.5 亿美元 D 轮融资，估值 157.5 亿美元，ARR 突破 10 亿美元。
+- 定位与说明：自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；2026年10月完成 Accel 领投 7.5 亿美元 D 轮融资，估值 157.5 亿美元，ARR 突破 10 亿美元。
 - 关联账号与官方入口：
   - Official Site（Modal）：[机构／作者主页](https://modal.com/) · 登记对象 `digest-publisher-a464761d5c69211d439b0c9b` — 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；2026年10月完成 Accel 领投 7.5 亿美元 D 轮融资，估值 157.5 亿美元，ARR 突破 10 亿美元。
 
@@ -38,7 +38,7 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》
 

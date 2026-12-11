@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：NUS Computing 助理教授 / MAGIC Lab 负责人，兼任 NVIDIA Research (ARIEL Singapore) 研究科学家 托管 top10robotlearning2026.github.io 静态前端、papers.json 数据源与 votes.json 投票脚本
+- 定位与说明：NUS Computing 助理教授 / MAGIC Lab 负责人，兼任 NVIDIA Research (ARIEL Singapore) 研究科学家 托管 top10robotlearning2026.github.io 静态前端、papers.json 数据源与 votes.json 投票脚本
 - 关联账号与官方入口：
   - GitHub（Jiafei Duan）：[账号主页](https://github.com/jiafei1224) · 登记对象 `digest-publisher-a042ec35476ab63037f7dd90` — 托管 top10robotlearning2026.github.io 静态前端、papers.json 数据源与 votes.json 投票脚本
   - Official Homepage（Jiafei Duan）：[机构／作者主页](https://jiafei1224.github.io/) · 登记对象 `digest-publisher-ed78aa4f2ef44bbce6a7d049` — NUS Computing 助理教授 / MAGIC Lab 负责人，兼任 NVIDIA Research (ARIEL Singapore) 研究科学家
@@ -39,7 +39,7 @@
   > Each topic opens with its top 10, followed by a picture of the year (every paper drawn as a dot, by arXiv date and by the ranking measure) and the full searchable leaderboard, which sorts by citations, citation rate, GitHub stars, votes or date. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

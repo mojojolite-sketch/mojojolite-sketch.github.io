@@ -31,11 +31,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==DexRoam 是什么（核心定义）==：由香港科技大学（HKUST）与北京智源研究院（BAAI）等机构提出（[arXiv:2609.35761](https://arxiv.org/abs/2609.35761)，CoRL 2026）的移动双臂灵巧操作学习系统，通过无外部追踪器的第一视角人类数采与三阶段显式对齐，将人类示范直接映射为 56 维全身机器人动作块，使标准 VLA 无需专用动作头即可人机联训。
+- ==DexRoam 是什么（定义）==：由香港科技大学（HKUST）与北京智源研究院（BAAI）等机构提出（[arXiv:2609.35761](https://arxiv.org/abs/2609.35761)，CoRL 2026）的移动双臂灵巧操作学习系统，通过无外部追踪器的第一视角人类数采与三阶段显式对齐，将人类示范直接映射为 56 维全身机器人动作块，使标准 VLA 无需专用动作头即可人机联训。
 - 背景与归属：研究出自 HKUST 与 BAAI 团队（一作周睿等，韩斯睿与张尚杭共同通讯，获国家自然科学基金等科研项目资助，无商业硬件赞助披露；代码以 MIT 协议开源于 [DexRoam 采集仓](https://github.com/zhourui9813/DexRoam) 与 [策略训练仓](https://github.com/zhourui9813/DexRoam-Policy-Training)）。口径与利益披露：真机实验全数基于星尘智能 Astribot–XHand 单一平台与室内 5 项任务。
-- 核心实证与边界：在 Astribot–XHand 上对齐人类示范使 `GR00T N1.7` 平均成功率从 29% 升至 56%、`π0.5` 从 32% 升至 57%；配 50 条人类示范时仅需 25 条真机示范即可追平 50 条纯真机基线。实证边界：（1）0 条真机示范时成功率为 0%，至少需约 10 条真机示范；（2）XHand 缺力/触觉反馈导致滑落为主因（失败占比未定量披露）；（3）当前开源数据仅含「推椅子合电脑」单任务 50 条样例（37,422 帧 / 227.3 GiB），其余 4 任务及全量人类示范未开放下载，双足人形迁移未验证。
+- 实证与边界：在 Astribot–XHand 上对齐人类示范使 `GR00T N1.7` 平均成功率从 29% 升至 56%、`π0.5` 从 32% 升至 57%；配 50 条人类示范时仅需 25 条真机示范即可追平 50 条纯真机基线。实证边界：（1）0 条真机示范时成功率为 0%，至少需约 10 条真机示范；（2）XHand 缺力/触觉反馈导致滑落为主因（失败占比未定量披露）；（3）当前开源数据仅含「推椅子合电脑」单任务 50 条样例（37,422 帧 / 227.3 GiB），其余 4 任务及全量人类示范未开放下载，双足人形迁移未验证。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Overview of the DexRoam framework. DexRoam unlocks motion-level human data…](assets/auto_pdf_ab649be1_fig1.webp)
@@ -48,7 +48,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.10 · Fig. 9. Generalization under distribution shift. Evaluation on Pick Chips Can under…](assets/auto_pdf_ab649be1_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 - 完整作者与资助归属备考（`arXiv:2609.35761` / [项目主页](https://dexroam.github.io/)）：共同第一作者为周睿（Rui Zhou，HKUST / BAAI）、Yibo Yuan（北京航空航天大学 / BAAI）与 Junkai Zhao（BAAI），合作作者来自北京大学计算机学院多媒体信息处理全国重点实验室（Fangyuan Zhao、张尚杭 Shanghang Zhang）、中国科学院自动化研究所 CASIA（Xiaoguang Zhao）及 HKUST（韩斯睿 Sirui Han），获国家自然科学基金（T2600237、62476011）、香港 RGC ECS（26601126）、HKUST-DXM（DXM25EG01）及北京市自然科学基金（L252060）资助；Sample 数据仓见 [Hugging Face](https://huggingface.co/datasets/zhourui9813/DexRoam_Realworld_Data)（20.7 分钟样本）。
 
@@ -87,7 +87,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | 消融：去除时间重采样（w/o Temporal） | 44.2%（Pick Chips Can 与 Throw Trash 6 组均值） | 未单独报告 | 相比完整对齐（68.3%）下降 24.1 个百分点 | 人机执行节奏差异导致同等任务进度对应不一致的未来动作块 |
 | 消融：改用绝对位姿（Absolute Action） | 0.00%（全部 3 种范式归零） | 未单独报告 | 自回归预测偏差逐步将本体带离训练分布导致任务彻底失效 | 验证动作语义对齐为跨体型人机统一策略训练的必要前提 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，DexRoam 的核心工程价值在于证明了「消费级 VR + 双目相机无追踪器采集」配合「局部相对动作 + 任务进度时间重采样」的三段显式对齐，能够以极低穿戴成本将移动双臂灵巧操作所需的机器人遥操作数据压缩约一半，且保持连续耦合的 56 维全身动作空间直接喂给主流 VLA 主干；但该范式的现实上限同样清晰——人类示范本质上是需要至少 10 至 25 条真机轨迹才能被激活的「动作分布放大器」（纯人类数据零样本成功率为 0%），且在缺乏灵巧手触觉/力控反馈与全量人类原始库开源验证的前提下，接触密集型抓取鲁棒性与跨任务/跨人形迁移仍待后续实证补齐。
 

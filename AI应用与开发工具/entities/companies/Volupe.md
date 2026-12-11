@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：提供 Simcenter 软件许可与欧洲托管开源 LLM Token 包
+- 定位与说明：提供 Simcenter 软件许可与欧洲托管开源 LLM Token 包
 - 关联账号与官方入口：
   - Official Website（Volupe）：[机构／作者主页](https://volupe.com/) · 登记对象 `digest-publisher-e95d2cd872f1f49dbfb3f30f` — 提供 Simcenter 软件许可与欧洲托管开源 LLM Token 包
 
@@ -31,7 +31,7 @@
   > In the same demonstration it asks for approval before it creates and runs two pressure coefficient reports. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

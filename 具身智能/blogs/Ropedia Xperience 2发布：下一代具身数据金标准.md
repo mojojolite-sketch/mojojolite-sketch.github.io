@@ -27,14 +27,14 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/4868b8ab971fb4a3f92a278744162fbb8054fb9fa2632882c21e7399d72fd0e4) · 固定材料版本 `digest-material-4868b8ab971fb4a3f92a278744162fbb8054fb9fa2632882c21e7399d72fd0e4@1` · [一手原站](https://ropedia.com/xperience/2-research/) · [触发线索（Ropedia）](https://mp.weixin.qq.com/s/FZInKyb7mgFxeuDwlDwjFQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Ropedia Xperience 2 是什么（核心定义）==：由 Ropedia 研究团队推出的两阶段具身多模态数据集与空间配准管线，通过手持 LiDAR 扫描仪（HESAI KOSMO）建立米制 3D 场景几何基准，再以头戴多目设备（HOMIE Gen 2）录制人类第一视角操作并配准至同一米制坐标系，用以解决具身学习中真实环境几何缺失与长程人类行为无法直接复用的数据缺口。
+- ==Ropedia Xperience 2 是什么（定义）==：由 Ropedia 研究团队推出的两阶段具身多模态数据集与空间配准管线，通过手持 LiDAR 扫描仪（HESAI KOSMO）建立米制 3D 场景几何基准，再以头戴多目设备（HOMIE Gen 2）录制人类第一视角操作并配准至同一米制坐标系，用以解决具身学习中真实环境几何缺失与长程人类行为无法直接复用的数据缺口。
 - 背景与归属：论文主体署名 [Ropedia Research Team](https://arxiv.org/abs/2611.17060)，项目负责人为 Hao Li、Zhaoxi Chen、Fangzhou Hong，顾问为 Ziwei Liu，硬件致谢 HESAI 提供 KOSMO 手持三维扫描仪、Ropedia 提供 HOMIE Gen 2 采集系统；项目延续团队先前的 Xperience-10M（约 1,000 万段、10,000 小时第一视角交互切片）。
-- 核心实证与边界：论文发布 1,589 个米制 3D 扫描场景（采集总库存涵盖 596 个地点、74 类任务、4,230 段共计 131 小时第一视角视频），并在 20 个共享评测场景上给出三项基准实测与四条仿真复用演示——空间智能 500 题榜单中 Gemini-2.5-Pro 以 74.2% 居首（HoliWorld-VL-4B 为 67.8%、GPT-5 High 为 65.8%、开源模型最高为 Qwen2.5-VL-72B 的 60.4%），3D 物体检测榜首 Boxer 的 AP25 仅 24.69%、AP50 仅 6.09%，运动重定向在 10.3 分钟演示中实现 0.40–0.55 cm 指尖中位误差与 0 帧越界，长程仿真在家庭 8 子任务实现 30/30 留出起点全通关（均值 2.2 分钟、单轨生成耗时 10–16 分钟）。硬边界在于：[Hugging Face 数据集卡](https://huggingface.org/datasets/ropedia-ai/Ropedia-Xperience-2)首期 Batch 1 仅上线 126 / 1,589 个场景（约 1.07 TB），且首期文件中扫描与录制坐标系尚未预合并；数据集采用 CC BY-NC 4.0 非商用协议（代码仓库为 Apache-2.0），其余约 1,463 个场景上线排期、商业授权报价及基于 Xperience 2 训练真机策略的成功率消融均未公开。
+- 实证与边界：论文发布 1,589 个米制 3D 扫描场景（采集总库存涵盖 596 个地点、74 类任务、4,230 段共计 131 小时第一视角视频），并在 20 个共享评测场景上给出三项基准实测与四条仿真复用演示——空间智能 500 题榜单中 Gemini-2.5-Pro 以 74.2% 居首（HoliWorld-VL-4B 为 67.8%、GPT-5 High 为 65.8%、开源模型最高为 Qwen2.5-VL-72B 的 60.4%），3D 物体检测榜首 Boxer 的 AP25 仅 24.69%、AP50 仅 6.09%，运动重定向在 10.3 分钟演示中实现 0.40–0.55 cm 指尖中位误差与 0 帧越界，长程仿真在家庭 8 子任务实现 30/30 留出起点全通关（均值 2.2 分钟、单轨生成耗时 10–16 分钟）。硬边界在于：[Hugging Face 数据集卡](https://huggingface.org/datasets/ropedia-ai/Ropedia-Xperience-2)首期 Batch 1 仅上线 126 / 1,589 个场景（约 1.07 TB），且首期文件中扫描与录制坐标系尚未预合并；数据集采用 CC BY-NC 4.0 非商用协议（代码仓库为 Apache-2.0），其余约 1,463 个场景上线排期、商业授权报价及基于 Xperience 2 训练真机策略的成功率消融均未公开。
 > 口径与利益披露：本文全部事实与数据取自 [arXiv:2611.17060 论文全文](https://arxiv.org/abs/2611.17060)、[Ropedia 官方研究主页](https://ropedia.com/xperience/2-research/)、[GitHub 官方仓库](https://github.com/Ropedia/Ropedia-Xperience-2) 与 [Hugging Face 数据集卡](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)；Ropedia 作为采集系统 HOMIE Gen 2 与 Xperience 系列数据集研发方及商用授权提供方，论文图 2 中的产出与成本对比条形图为定性五级评分，未给出经过独立统计检验的实测成本表。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 针对 GPT-6 Astra（在 42 任务 RoboDojo 基准均成功率 22.48%，RxR 指令跟随 92%，HM3D 物体搜寻 82%，但跨平台 11 次插头插入 0 成功、23 次导航搜寻仅 9 成功）与 Claude Fable 5.1 等基础模型在长程接触任务上的脆弱性，Ropedia Xperience 2 将采集拆解为单操作员两阶段协议，现场无需真机或外部光学动捕设备：
 
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | Qwen2.5-VL-72B | 开源权重多模态模型（同组最高） | 总准确率 60.40%（高度 92.77%，相对方位 90.36%） | 平移类仅 21.43%，与闭源第一梯队差距主要在度量级空间推理 |
 | Boxer | 2D 开放检测抬升 3D 边界框 | 20 场景 3D 检测榜首：AP25 24.69%，AP50 6.09%，mIoU@0.25 49.48% | 紧致 3D 框（AP50）不足 7%，其余 6 种端到端或 3DGS 语言场均低于 7% AP25 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Ropedia Xperience 2 的核心工程价值在于用单人便携的 KOSMO + HOMIE 采集分工，把昂贵的真机遥操前置成本转化为先采集静态米制空间几何、再按需扩展人类示范与仿真轨迹的算力成本，并借 20 场景三项基准暴露了当前多模态模型在紧致 3D 框（最高 6.09% AP50）与绝对距离推算（最高 33.33%）上的硬瓶颈；但其能否成立为下一代具身预训练数据金标准，仍取决于 Batch 1 之外约 1,463 个场景的按期全量释放、长程录制局部 SLAM 漂移的分段消除，以及用该数据集直接微调真机策略后的实测成功率增益实验能否补齐。
 

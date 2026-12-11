@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：清华交叉信息研究院博士（导师高阳，2026 年 MIT TR China & 红杉 25 Under 25），MIT CSAIL LIS Group 博士后（合作导师 Leslie Pack Kaelbling / Tomás Lozano-Pérez / Yilun Du）；代表作 EfficientZero / EfficientZero V2 / DriftWorld。
+- 定位与说明：清华交叉信息研究院博士（导师高阳，2026 年 MIT TR China & 红杉 25 Under 25），MIT CSAIL LIS Group 博士后（合作导师 Leslie Pack Kaelbling / Tomás Lozano-Pérez / Yilun Du）；代表作 EfficientZero / EfficientZero V2 / DriftWorld。
 - 关联账号与官方入口：
   - arXiv（Weirui Ye（叶葳蕤））：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Weirui) · 登记对象 `digest-publisher-69668c7777899b07ae0ee696` — 清华交叉信息研究院博士（导师高阳，2026 年 MIT TR China & 红杉 25 Under 25），MIT CSAIL LIS Group 博士后（合作导师 Leslie Pack Kaelbling / Tomás Lozano-Pérez / Yilun Du）；代表作 EfficientZero / EfficientZero V2 / DriftWorld。
 
@@ -37,7 +37,7 @@
   > Abstract:Reinforcement learning has achieved great success in many applications. However, sample efficiency remains a key challenge, with prominent methods requiring millions (or even billions) of environment steps to train. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
 

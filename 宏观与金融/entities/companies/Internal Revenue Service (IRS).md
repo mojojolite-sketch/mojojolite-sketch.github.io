@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：IRS 官方税收与退休账户规则入口
+- 定位与说明：IRS 官方税收与退休账户规则入口
 - 关联账号与官方入口：
   - web（Internal Revenue Service (IRS)）：[机构／作者主页](https://www.irs.gov/) · 登记对象 `digest-publisher-fd9d77fc5fc0c347bfc34c2c` — IRS 官方税收与退休账户规则入口
 
@@ -27,7 +27,7 @@
   > Generally, the amounts an individual withdraws from an IRA or retirement plan before reaching age 59½ are called "early" or "premature" distributions. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

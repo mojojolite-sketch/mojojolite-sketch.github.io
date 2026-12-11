@@ -27,19 +27,19 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 
 [本地原件归档](../../../raw/e621901b4dc6c9ae18b0a6cc62200fa708073bb3cc7922b148e200817f39a871) · 固定材料版本 `digest-material-e621901b4dc6c9ae18b0a6cc62200fa708073bb3cc7922b148e200817f39a871@1` · [一手原站](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Proactive AI（主动式 AI 智能体）是什么（核心定义）==：在[Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)（203 页综述）中，主动性（Proactiveness）被界定为智能体在常设目标、预设职责与已授予权限范围内，针对任务执行空间（Execution Space）里未被显式指令（Task Instructions）详尽规定的残余决策空间（Residual Decision Space）行使受托裁量权，无需人类每次发出新请求即可识别有价值目标并发起行动（Self-Initiated Action）的能力；它与推理执行能力（Intelligence）及价值对齐（Alignment）构成互补机制，共同支撑长程任务（Long-Horizon Tasks），并决定人类基于行为可靠性记录授予多少自主权（Autonomy）。
+- ==Proactive AI（主动式 AI 智能体）是什么（定义）==：在[Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)（203 页综述）中，主动性（Proactiveness）被界定为智能体在常设目标、预设职责与已授予权限范围内，针对任务执行空间（Execution Space）里未被显式指令（Task Instructions）详尽规定的残余决策空间（Residual Decision Space）行使受托裁量权，无需人类每次发出新请求即可识别有价值目标并发起行动（Self-Initiated Action）的能力；它与推理执行能力（Intelligence）及价值对齐（Alignment）构成互补机制，共同支撑长程任务（Long-Horizon Tasks），并决定人类基于行为可靠性记录授予多少自主权（Autonomy）。
 - 背景与归属：该综述 PDF 成文于 2026 年 10 月（工作台收录日期 2026-11-03），由伊利诺伊大学厄巴纳-香槟分校（University of Illinois Urbana-Champaign，UIUC）、Google、斯坦福大学（Stanford University）、加州大学伯克利分校（University of California, Berkeley）与卡内基梅隆大学（Carnegie Mellon University，CMU）的 23 位作者联合撰写（含 UIUC 与 Google 双重署名的 Ke Yang，Google 的 Zifeng Wang 与 Chen-Yu Lee，UIUC 的 Jiateng Liu、Jize Jiang、Xuying Ning、Dean Alvarez、Yuji Zhang、Duo Zhou、Miri Liu、Yuhao Cheng、Hanyang Chen、Rui Yang、Hanghang Tong、Jingrui He、Jiawei Han、ChengXiang Zhai，Stanford 的 Chun Zhao，Berkeley 的 Yufan Cao，以及 CMU 的 Shanshan Zhong、Yiyang Du、Ruixuan Liu、Chenyan Xiong），全文发布于 [Google Research 论文页](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) 与 [项目主页](https://empathyang.github.io/Proactive-AI-for-Superintelligent-Agents/)。
-- 核心实证与边界：综述横向对比 13 个应用领域并汇总多组量化实证：在长程记忆侧，LongMemEval 测得跨会话持续交互中准确率下降约 30%；在团队协作侧，团队辅助智能体研究（Hughes et al., 2023）显示系统每 4 个候选干预仅呈递 1 个（其中 15% 被刻意扣留）；在家庭具身操作侧，Figure AI 的 Figure 03 运行 Helix 2.5 于 30 个未见家庭的零样本试验成功率为 56%（无大规模人类视频预训练基线仅 9%），但 2025 年 BEHAVIOR Challenge 冠军在 50 项长程家务中端到端完成率仅 12.4%，LongAct 基准最高仅 16%，NormAct 基准下多模态智能体任务目标达成率达 67.4% 而隐性规范遵守率仅 24.7%；在安全与商业规模侧，Anthropic Project Glasswing 合作方一个月内上报超 10,000 条高危或严重漏洞，Waymo 截至 2026 年 9 月在美 15 城运营超 4,000 辆车、每周付费行程超 50 万次（自报 2.7 亿英里较人类基准减少 82% 致伤事故与 95% 重伤事故），2026 年上半年全球人形机器人出货量约 19,000 至 25,000 台（超 70% 流向工业与商业客户，仍以围栏内固定任务为主）。实证边界方面，全篇属于学术与工程文献综述，未公开 Google 内部或商业实验室闭源主动式 Agent 在真实线上环境中的主动触发误报率（False Trigger Rate）、人工否定率与后台唤醒推理成本统一账本；现有评测仍偏向单轮或对话基准，且离线表现优异的主动策略在接入自适应人类模拟器的闭环评测中可能发生性能塌缩并反增用户负载。
+- 实证与边界：综述横向对比 13 个应用领域并汇总多组量化实证：在长程记忆侧，LongMemEval 测得跨会话持续交互中准确率下降约 30%；在团队协作侧，团队辅助智能体研究（Hughes et al., 2023）显示系统每 4 个候选干预仅呈递 1 个（其中 15% 被刻意扣留）；在家庭具身操作侧，Figure AI 的 Figure 03 运行 Helix 2.5 于 30 个未见家庭的零样本试验成功率为 56%（无大规模人类视频预训练基线仅 9%），但 2025 年 BEHAVIOR Challenge 冠军在 50 项长程家务中端到端完成率仅 12.4%，LongAct 基准最高仅 16%，NormAct 基准下多模态智能体任务目标达成率达 67.4% 而隐性规范遵守率仅 24.7%；在安全与商业规模侧，Anthropic Project Glasswing 合作方一个月内上报超 10,000 条高危或严重漏洞，Waymo 截至 2026 年 9 月在美 15 城运营超 4,000 辆车、每周付费行程超 50 万次（自报 2.7 亿英里较人类基准减少 82% 致伤事故与 95% 重伤事故），2026 年上半年全球人形机器人出货量约 19,000 至 25,000 台（超 70% 流向工业与商业客户，仍以围栏内固定任务为主）。实证边界方面，全篇属于学术与工程文献综述，未公开 Google 内部或商业实验室闭源主动式 Agent 在真实线上环境中的主动触发误报率（False Trigger Rate）、人工否定率与后台唤醒推理成本统一账本；现有评测仍偏向单轮或对话基准，且离线表现优异的主动策略在接入自适应人类模拟器的闭环评测中可能发生性能塌缩并反增用户负载。
 
 > 口径与利益披露：原论文列出 23 位作者及 UIUC、Google、Stanford、UC Berkeley、CMU 五所机构的学术与工业界署名，PDF 正文未单设外部基金或赞助披露专节；Google Research 为主要发布与托管机构之一，且部分自动驾驶安全统计与工业机器人运营指标（如 Waymo 事故降幅、Figure 直播与 Tesla 里程宣称）直接引自厂商自身披露报告，尚未经统一第三方生产遥测账本复核。
 
 ![一手原文原图（PDF p.1, Figure 1）：Proactive AI vs. Reactive AI Agents 核心范式差异](assets/proactive_ai_fig1_vs_reactive.png)
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
-#### 1. 历史谱系与 6A 核心机制闭环
+#### 1. 历史谱系与 6A 机制闭环
 
 综述第三章（pp.9-12）梳理了超越当前大语言模型（LLMs）的六条历史谱系：控制论与自触发调节（Cybernetics，Wiener 1948）、符号规划与 STRIPS 世界模型（Fikes & Nilsson 1971）、信念-愿望-意图代理理论（BDI / Agent Theory，Bratman 1987、Cohen & Levesque 1990、Rao & Georgeff 1995、Wooldridge & Jennings 1995）、泛在情景感知与平静计算（Context-Aware Computing，Schilit et al. 1994、Abowd et al. 1999、Weiser & Brown 1997）、混合主动交互经济学（Mixed-Initiative Interaction，Horvitz 1999 LookOut）以及目标驱动自治与内在动机（Goal-Driven Autonomy，Molineaux et al. 2010、Aha 2018；Intrinsic Motivation，Schmidhuber 2010、Oudeyer et al. 2007、Barto et al. 2004）。基础模型（Foundation Models）的核心作用在于以参数化世界知识在开放域（Open-Ended Scale）重组上述机制。在反应式—主动式连续光谱（Reactivity-Proactivity Spectrum）上，人类角色随残余决策空间交接从操作员（Operator）迁移为协作者（Collaborator）乃至审阅者（Reviewer）。
 
@@ -118,7 +118,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 | Agriculture | Trigger | Gated action | 跨季节协同与预防性干预 | 季节级反馈延迟 |
 | Entertainment | Forecast | Suggestion / action | 跨会话预判式沉浸协同 | 高噪声用户满意度反馈 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，决定主动式 AI 跨行业商业化速度的瓶颈已从基础模型“预测潜在需求”的生成能力转向 Arbitration Gate 校准精度与低成本验证预言机的供给密度。在代码与受限自动驾驶域，编译器、CI 与高保真模拟器使“先主动起草、再有界审查”成为可规模化模式；而在家庭具身、医疗法律与长周期物理实验场景，一旦缺失廉价且低延迟的环境真值回流，提高主动性只会把生产成本转移为人类核查与纠偏负担。
 

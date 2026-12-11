@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：创始人 Lindon Gao、York Yang 与 Jason Ma，主攻商用物理代理部署。
+- 定位与说明：创始人 Lindon Gao、York Yang 与 Jason Ma，主攻商用物理代理部署。
 - 关联账号与官方入口：
   - Official Website（Dyna Robotics）：[机构／作者主页](https://www.dyna.co/) · 登记对象 `digest-publisher-7f2d5cad838890b0689b78d0` — 创始人 Lindon Gao、York Yang 与 Jason Ma，主攻商用物理代理部署。
 
@@ -46,7 +46,7 @@
 > “Three numbers make that measurable: end-to-end pipeline yield, marginal information gain per delivered hour, and coverage against a declared state taxonomy. Only the first is well-defined today. The second and third are open problems, and whoever defines them first will set the standard the market prices against.”
 > — 摘录（TG#250）
 
-> 导读核心结论：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
+> 导读要点：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -137,7 +137,7 @@
   > To be useful, a general-purpose robot needs to take over entire workflows without frequent human intervention. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在Nature Communications（2021）发表PMO全自动快流合成平台。
+- 定位与说明：美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在Nature Communications（2021）发表PMO全自动快流合成平台。
 - 关联账号与官方入口：
   - 公司官网（Sarepta Therapeutics）：[机构／作者主页](https://www.sarepta.com/) · 登记对象 `digest-publisher-3fa89f00a26b6ebf6d7be9cc` — 美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在Nature Communications（2021）发表PMO全自动快流合成平台。
 
@@ -38,7 +38,7 @@
   > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
 

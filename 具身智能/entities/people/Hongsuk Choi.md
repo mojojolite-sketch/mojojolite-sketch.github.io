@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：UC Berkeley 研究员、Amazon FAR 研究者；三维人体动作重建与流匹配机器人控制策略研究者，FPO++（arXiv:2602.02481）共同第一作者。
+- 定位与说明：UC Berkeley 研究员、Amazon FAR 研究者；三维人体动作重建与流匹配机器人控制策略研究者，FPO++（arXiv:2602.02481）共同第一作者。
 - 关联账号与官方入口：
   - arXiv Author Index（Hongsuk Choi）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Choi%2C+Hongsuk) · 登记对象 `digest-publisher-463d5bd00254390d193a1821` — UC Berkeley 研究员、Amazon FAR 研究者；三维人体动作重建与流匹配机器人控制策略研究者，FPO++（arXiv:2602.02481）共同第一作者。
 
@@ -35,7 +35,7 @@
   > 【信源巡检核心摘要】 CoRL 2026 Oral 报告（Amazon FAR 联合 UC Berkeley、Stanford、CMU、HKU，项目与代码公开于 https://github.com/BrentYi/fpo）。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

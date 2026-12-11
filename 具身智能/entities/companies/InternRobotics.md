@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - huggingface（InternRobotics）：[账号主页](https://huggingface.co/InternRobotics) · 登记对象 `digest-publisher-80a1c720f9be5e2276cc2240`
 
@@ -25,7 +25,7 @@
   > InternRobotics 's Collections Collection actions RoboAtom SageVLA-A2 SageVLA-D0 EgoExplorer ІnternW0 InternW0-Δ InternVLA-A1.5 EBench World Model Humanoid Navigation Manipulation SageVLA-A2 updated 3 days — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

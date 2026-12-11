@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 [本地原件归档](../../../raw/d21521541de7a24fb417d5306021618dbc9de6362de6811277307244c536b3f0) · 固定材料版本 `digest-material-d21521541de7a24fb417d5306021618dbc9de6362de6811277307244c536b3f0@1` · [一手原站](https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings) · [触发线索（I/O Fund）](https://io-fund.com/ai-stocks/amazon-trainium-outside-aws-2027-ai-chip-adoption)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析 Amazon（NASDAQ: AMZN）自研 AI 芯片 Trainium 从「仅限 AWS 公有云内部租用」向「2027 年末开放 AWS 外部数据中心商用」的战略转向，及其配套开源 PyTorch 原生后端 TorchNeuron、re:Invent 2026 推出的 Trainium3SR（SRAM 异构解码）与 Trainium4 硬件路线。
+- ==定义==：本篇解析 Amazon（NASDAQ: AMZN）自研 AI 芯片 Trainium 从「仅限 AWS 公有云内部租用」向「2027 年末开放 AWS 外部数据中心商用」的战略转向，及其配套开源 PyTorch 原生后端 TorchNeuron、re:Invent 2026 推出的 Trainium3SR（SRAM 异构解码）与 Trainium4 硬件路线。
 - 背景与归属（口径与利益相关方披露）：本导读直接锚定四份官方一手源——Amazon 2026-10-30 发布的 Q3 财报芯片业务官方实录（CEO Andy Jassy 口径）、AWS What's New 官方发布（2026-10-20）、PyTorch 官方博客与 Annapurna Labs 团队联合技术披露（2026-10-19），以及 Amazon re:Invent 2026 官方发布（2026-12-01）。管理层有明确动机通过强调自研芯片逾 250 亿美元年化营收运行率与外部化路线，证明巨额基建投入的资产回报并削弱市场对单一云锁定的顾虑。
-- 核心实证与边界：2026Q3 AWS 营收同比增长 39.3% 至 460 亿美元（Form 10-Q 精确值 45,984 百万美元），Trainium 与 Graviton 收入承诺均同比增超 20 倍，Q3 单季为客户节省逾 20 亿美元，推理已占 AWS AI 营收半数以上。实证边界在于：2027 年末外部供货的物理交付形态（芯片、服务器或整机柜）、定价及毛利尚未公布；TorchNeuron 仍处 Public Beta 且尚无 GA 日期，2026 年 8 月 PyTorch 上游 15.4 万项测试中存在约 3.9 万项 Neuron 主动跳过（含约 2.2 万项算子未原生下沉）及固定输入尺寸约束。
+- 实证与边界：2026Q3 AWS 营收同比增长 39.3% 至 460 亿美元（Form 10-Q 精确值 45,984 百万美元），Trainium 与 Graviton 收入承诺均同比增超 20 倍，Q3 单季为客户节省逾 20 亿美元，推理已占 AWS AI 营收半数以上。实证边界在于：2027 年末外部供货的物理交付形态（芯片、服务器或整机柜）、定价及毛利尚未公布；TorchNeuron 仍处 Public Beta 且尚无 GA 日期，2026 年 8 月 PyTorch 上游 15.4 万项测试中存在约 3.9 万项 Neuron 主动跳过（含约 2.2 万项算子未原生下沉）及固定输入尺寸约束。
 
 ### 一、战略转向：Trainium 外部供货、250 亿美元芯片运行率与 re:Invent 路线
 
@@ -48,7 +48,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 - 本工作台推断：Trainium 开放至 AWS 外部，首先解决主权合规客户（如欧洲本地化部署）及不愿深度绑定单一云厂的大型企业对「代码可迁移性」的顾虑，并分摊 TSMC 3nm 晶圆、Trainium4 研发及 1,596.4 亿美元设备采购承诺的长期摊销压力；然而，距离 2027 年末外部交付尚有近一年空窗期，企业在此之前迁入 TorchNeuron 仍须部署在 AWS 云内，且 Anthropic / OpenAI 动辄千亿美元级的 10-Q RPO 兑现依然受制于 Trainium3/3SR 在大规模 MoE 与动态 Agent 变长推理下的实测稳定性——若动态形状支持与 2.2 万项算子补齐进度滞后，外部客户更可能将 TorchNeuron 用作多芯片议价工具（同时保留 NVIDIA CUDA 栈为主力生产环境）。
 
-### 核心观点
+### 观点
 
 - ==观点==：Amazon（2026Q3 实录、PyTorch 官方博客及 re:Invent 2026）以「TorchNeuron 消除 PyTorch 迁移重写门槛 + Trainium3SR 补齐片上 SRAM 解码短板 + 2027 年末破壁外售」三箭齐发，已将自研芯片推升至 250 亿美元年化规模并撬动逾 20 倍收入承诺增长；但外售交付形态与定价尚未落地、TorchNeuron 尚无 GA 时间表且首版缺失动态形状与约 2.2 万项算子下沉，决定了 2027 年前 Trainium 仍首先服务于消化 AWS 5,780 亿美元 RPO 内部负载与大客户推理降本，能否在公有云外形成独立于云租约的商业规模仍有待 2027 年外部机柜交付验证。
 

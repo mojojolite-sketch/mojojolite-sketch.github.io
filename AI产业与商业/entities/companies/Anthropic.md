@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Anthropic, PBC 官方网站
+- 定位与说明：Anthropic, PBC 官方网站
 - 关联账号与官方入口：
   - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic, PBC 官方网站
 
@@ -76,7 +76,7 @@
 
 - 哇 leopold的信来了
 
-> 导读核心结论：Situational Awareness LP Letter 5（Q3 2026）是什么（核心定义）：由 Leopold Aschenbrenner 与 Carl Shulman 掌舵的对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向有限合伙人发布的 167 页季度致信，核心机制是以 AI 递归自我改进（RSI，Recursive Self-Improvement）和高持久多智能体（HPMA，Highly Pers…
+> 导读要点：Situational Awareness LP Letter 5（Q3 2026）是什么（核心定义）：由 Leopold Aschenbrenner 与 Carl Shulman 掌舵的对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向有限合伙人发布的 167 页季度致信，核心机制是以 AI 递归自我改进（RSI，Recursive Self-Improvement）和高持久多智能体（HPMA，Highly Pers…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -174,7 +174,7 @@
   > - Issuer & Corporate Form: Anthropic, PBC (a Delaware Public Benefit Corporation). - Proposed Exchange & Ticker: Nasdaq Global Select Market — Symbol: ANT. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 路演纪要全文+PPT》
 

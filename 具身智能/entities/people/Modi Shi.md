@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 论文作者，聚焦免机器人示教与野外移动操作。 • arXiv仅证明同名署名，不合并社交账号。
+- 定位与说明：• 论文作者，聚焦免机器人示教与野外移动操作。 • arXiv仅证明同名署名，不合并社交账号。
 - 关联账号与官方入口：
   - arXiv（Modi Shi）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Shi%2C+M) · 登记对象 `digest-publisher-646a63784071a23c59d7bfbf` — • 论文作者，聚焦免机器人示教与野外移动操作。 • arXiv仅证明同名署名，不合并社交账号。
 
@@ -37,7 +37,7 @@
   > Fig. 1: Introducing EGOHUMANOID, the first investigation on human-to-humanoid transfer for whole-body loco-manipulation. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

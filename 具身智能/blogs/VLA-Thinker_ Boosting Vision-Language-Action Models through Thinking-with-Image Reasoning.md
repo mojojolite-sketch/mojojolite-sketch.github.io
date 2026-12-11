@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/9e4ce44575e91491faec7d6c9261a49bcfd3029ce60aa43650cd8dc89becec5f) · 固定材料版本 `digest-material-9e4ce44575e91491faec7d6c9261a49bcfd3029ce60aa43650cd8dc89becec5f@1` · [一手原站](https://arxiv.org/abs/2603.14523v1)
 
-- ==核心定义==：VLA-Thinker 是一套面向具身操作任务的图像协同推理（Thinking-with-Image Reasoning）框架，将视觉感知建模为推理链中可按需动态调用的显式工具动作（当前实例化为 `ZOOM-IN` 局部放大），通过「视觉思维链冷启动监督微调 + 基于组相对策略优化（GRPO）的轨迹级强化学习」两阶段训练，把传统单次静态视觉编码改写为感知—推理—动作交替闭环的 Multimodal Embodied Chain-of-Thought。
+- ==定义==：VLA-Thinker 是一套面向具身操作任务的图像协同推理（Thinking-with-Image Reasoning）框架，将视觉感知建模为推理链中可按需动态调用的显式工具动作（当前实例化为 `ZOOM-IN` 局部放大），通过「视觉思维链冷启动监督微调 + 基于组相对策略优化（GRPO）的轨迹级强化学习」两阶段训练，把传统单次静态视觉编码改写为感知—推理—动作交替闭环的 Multimodal Embodied Chain-of-Thought。
 - 背景与归属：论文（[arXiv:2603.14523v1](https://arxiv.org/abs/2603.14523v1)，2026-03-15 提交）由中佛罗里达大学（University of Central Florida）[Chaoyang Wang](../entities/people/Chaoyang%20Wang.md)、[Wenrui Bao](../entities/people/Wenrui%20Bao.md)、[Yu Tian](../entities/people/Yu%20Tian.md)、Yogesh S. Rawat 与通讯作者 [Yuzhang Shang](../entities/people/Yuzhang%20Shang.md)，联合维尔茨堡大学 [Sicheng Gao](../entities/people/Sicheng%20Gao.md)、南加州大学（[University of Southern California](../entities/labs/University%20of%20Southern%20California.md)）[Bingxin Xu](../entities/people/Bingxin%20Xu.md) 及 [NVIDIA](../entities/companies/NVIDIA.md) Research [Yunhao Ge](../entities/people/Yunhao%20Ge.md)（按本库时态本体边界：该论文署名机构为 NVIDIA Research，其后续已出任 Dream Labs 联合创始人兼 CTO）共同发表；实验以开源 `OpenVLA-OFT`（基于 `LLaMA2-7B`）为底座并在 8 张 NVIDIA H100 上训练完成。
-- 核心实证与边界：在 `LIBERO` 四套件平均成功率达 97.5%（较单视角无腕部相机复现的 `OpenVLA-OFT` 基线 91.0% 提升 +6.5%，长程套件 `LIBERO-Long` 提升 +10.4% 至 96.9%），在双臂域随机化仿真基准 `RoboTwin 2.0` 的 12 项分层任务上短/中/长程平均成功率分别为 62.3% / 70.7% / 64.6%。实验边界在于：① 全文仅在 `LIBERO` 与 `RoboTwin 2.0` 仿真环境评测，无任何真机机械臂实验与 Sim-to-Real 验证；② 仅验证了单一 `ZOOM-IN` 裁切工具；③ 自回归推理使 H100 单步执行耗时较 `OpenVLA-OFT` 增加 19%；④ 项目主页列出的 GitHub 仓库（`https://github.com/CYWang735/VLAThinker`）截至 2026-12-03 返回 HTTP 404，仅 HuggingFace（[VLA-Thinker Org](https://huggingface.co/VLA-Thinker)）于 2026-03-20 上线了 `VLA-Thinker-SFT`、`VLA-Thinker-7B` 模型与 `Libero-cot`、`Robotwin2.0-cot` 两个数据集。
+- 实证与边界：在 `LIBERO` 四套件平均成功率达 97.5%（较单视角无腕部相机复现的 `OpenVLA-OFT` 基线 91.0% 提升 +6.5%，长程套件 `LIBERO-Long` 提升 +10.4% 至 96.9%），在双臂域随机化仿真基准 `RoboTwin 2.0` 的 12 项分层任务上短/中/长程平均成功率分别为 62.3% / 70.7% / 64.6%。实验边界在于：① 全文仅在 `LIBERO` 与 `RoboTwin 2.0` 仿真环境评测，无任何真机机械臂实验与 Sim-to-Real 验证；② 仅验证了单一 `ZOOM-IN` 裁切工具；③ 自回归推理使 H100 单步执行耗时较 `OpenVLA-OFT` 增加 19%；④ 项目主页列出的 GitHub 仓库（`https://github.com/CYWang735/VLAThinker`）截至 2026-12-03 返回 HTTP 404，仅 HuggingFace（[VLA-Thinker Org](https://huggingface.co/VLA-Thinker)）于 2026-03-20 上线了 `VLA-Thinker-SFT`、`VLA-Thinker-7B` 模型与 `Libero-cot`、`Robotwin2.0-cot` 两个数据集。
 - 口径与利益：本研究属于高校与企业研究院联合发表的学术预印本，无商业融资或硬件销售利益绑定；但论文将主要增益对照对象锁定在作者自建的单视角简化版 `OpenVLA-OFT`（去掉了原版腕部相机输入，且在 `LIBERO` 上剔除了本体感觉状态），读者须结合原版多视角基线指标综合判断。
 
 ### 一、机制拆解：从静态视觉编码到可调用 `ZOOM-IN` 的交错推理
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | SFT 冷启动阶段 | 利用夹爪状态变化识别语义关键帧，由 `Qwen3-VL-30B-A3B-Instruct` 合成含工具调用的视觉 Chain-of-Thought（非关键帧合成纯文本 CoT），经格式校验与时序一致性过滤生成 273,465 条 `LIBERO` 关键帧与 215,784 条 `RoboTwin 2.0` 关键帧；混合注意力掩码下以 batch size 64、lr 1e-5（`AdamW`）训练 100k 步（CoT token 自回归、动作 token 双向监督） | ✅ 本工作台核查：纯靠人工标注 48.9 万条轨迹级推理链不可行，用大模型基于夹爪开合状态自动切分子任务并做 schema 约束，是低成本激活 `<think></think><tool></tool>` 格式先验的实用工程路径 |
 | GRPO 轨迹级强化学习 | 采样一组 $M$ 条轨迹，以稀疏结果奖励 $R(\tau)=\alpha_s I_{\text{success}}+\alpha_f I_{\text{format}}$ 计算组内相对优势（无独立 Critic 价值网络，参考 DeepSeek R1）；mini-batch 128、lr 2e-6、低/高 clip 比率 0.2 / 0.28 并施加对 SFT 参考模型的 KL 惩罚；在 8 张 NVIDIA H100 上全程训练约 3 天，推理采用 greedy decoding | ✅ 本工作台核查：Fig. 3 显示 RL 阶段任务成功率奖励从约 0.82 稳步升至约 0.96，同时平均响应长度下降——说明 GRPO 的核心作用不在增加推理步数，而在裁剪 SFT 阶段学到的冗余工具调用 |
 
-### 二、核心基准数据与消融结果核查
+### 二、基准数据与消融结果核查
 
 ![原论文 p.4 · Figure 2. The upper panel illustrates the main process of our proposed Thinking-with…](assets/auto_pdf_9e4ce445_fig2.png)
 

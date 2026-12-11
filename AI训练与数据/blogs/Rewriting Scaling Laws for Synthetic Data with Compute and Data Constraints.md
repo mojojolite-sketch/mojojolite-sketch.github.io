@@ -34,7 +34,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 - 作者与机构核实：Nicholas Roberts（共同一作，Princeton University / UW-Madison，主要工作完成于 Jane Street 实习期间）、Ahmed Ahmed（共同一作，Stanford University）、Suhas Kotha（Stanford University）、Percy Liang（Stanford University）、Yu Wang、Alex Renda、Nitya Mani（Jane Street）。
 - 场景与利益披露：本研究由高校实验室（Stanford / Princeton）与量化机构（Jane Street）联合发表，无合成数据卖水商业产品绑定，但学术侧天然偏好将复杂工程过程抽象为连续可微缩放律，并以理论 FLOPs 替代真实集群硬件利用率与显存带宽墙；下文按工程实操口径独立复核。
 
-### 二、核心机制：把「造数据算力」正式计入总预算
+### 二、机制：把「造数据算力」正式计入总预算
 
 过往预训练与数据受限缩放律（如 Chinchilla 与 Muennighoff 等人的重复 epoch 模型）通常把合成改写数据视为「零生成成本的免费语料」，忽略了调用强模型把网页原文改写为教材/结构化风格的推理算力账单。本文提出成本感知的 Rewriting Scaling Law，在同一总计算预算下联合建模四个变量预测交叉熵验证损失：
 
@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 
 ==本文最关键的范式转折在于用总 FLOPs 闭环证明「合成数据不是越纯越好，也不是小规模就该用，而是随算力规模内生扩张的配比杠杆」==。
 
-### 三、核心定量边界与原位复核
+### 三、定量边界与原位复核
 
 | 场景与命题 | 论文披露机制与指标 | 本工作台口径核查与复核结论 |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 2. 与真实硬件经济性对账（本工作台推断）：按工程经验，训练阶段属计算密集（Compute-bound，算力利用率 MFU 可达 40%–55%），而自回归逐 token 生成改写数据属访存带宽密集（Memory-bandwidth-bound），若在相同 H100/B200 集群上把推理生成简单按 2ND 名义 FLOPs 计入总预算，其真实耗费的机时与美元账单往往高于按理论 FLOPs 折算的占比（例如大批量离线批处理虽可抬高吞吐，但长上下文 KV Cache 仍挤压并发），实际最优改写比例 R 在按美元成本优化时可能比纯 FLOPs 口径低 5–10 个百分点。
 3. 商业含金量定位：在静态人工题库标注见顶（Handshake / Trajectory 转向模拟环境与专家纠偏流）的背景下，==Stanford 与 Jane Street 给出的「算力预算→最优 R」方程组相当于预训练数据工程的资本配置公式==：在 1e22 FLOPs 级基座竞赛中，盲目 100% 合成或 0% 合成都会造成数千万美元级别的算力错配。
 
-### 核心观点
+### 观点
 - ==观点==：合成改写数据在预训练中既非免费午餐也非必然崩溃毒药，而是随算力规模升至 1e22 FLOPs 时最优占比接近 32% 的高杠杆算力资产，但其增益严格锁死在「已有单模态文本知识重组」边界内，无法替代真实物理/多模态新观测。
 
 ---

@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/227c1724da57a7f3e5888e5d1fa96a76699a53c7809f1e936615c99ae5ab09bd) · 固定材料版本 `digest-material-227c1724da57a7f3e5888e5d1fa96a76699a53c7809f1e936615c99ae5ab09bd@1` · [一手原站](https://www.linkedin.com/pulse/maxinsights-egocentric-data-now-embedded-training-leading-myp4c)
 
-- ==Maxinsights 合作声明是什么（核心定义）==：这篇官宣稿（副标题：Datasets collected across six continents and powered by Maxinsights' engineering-led pipeline are helping train next-generation embodied AI systems）是硅谷具身数据基础设施商 Maxinsights（CEO 袁宇光 Yuguang Yuan）走出隐身模式前夕的首份公开技术合作宣言，首次确认其工程化第一视角人类操作数据集已嵌入湾区主流机器人基础模型预训练管线，并以 Genesis AI 旗舰灵巧操作基模 GENE-26.5 作为首个具名标杆案例。将该 2026-05 首发原件与 2026-09 [Beyond 1M Hours (MI-RSCH-001)](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、2026-10 [3000 万美元种子轮暨 MaxLoop/MaxGlove 发布](%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md) 纵向拉通，可追踪公司在 5 个月内从纯视频供应商向“三维几何 + 接触力”多模态物理状态基础设施商的演进轨迹。
+- ==Maxinsights 合作声明是什么（定义）==：这篇官宣稿（副标题：Datasets collected across six continents and powered by Maxinsights' engineering-led pipeline are helping train next-generation embodied AI systems）是硅谷具身数据基础设施商 Maxinsights（CEO 袁宇光 Yuguang Yuan）走出隐身模式前夕的首份公开技术合作宣言，首次确认其工程化第一视角人类操作数据集已嵌入湾区主流机器人基础模型预训练管线，并以 Genesis AI 旗舰灵巧操作基模 GENE-26.5 作为首个具名标杆案例。将该 2026-05 首发原件与 2026-09 [Beyond 1M Hours (MI-RSCH-001)](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、2026-10 [3000 万美元种子轮暨 MaxLoop/MaxGlove 发布](%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md) 纵向拉通，可追踪公司在 5 个月内从纯视频供应商向“三维几何 + 接触力”多模态物理状态基础设施商的演进轨迹。
 - 背景与归属：场景与利益披露（商业激励标注）：本文于 2026-05-18 由 Maxinsights 官方发布在 LinkedIn Pulse（`https://www.linkedin.com/pulse/maxinsights-egocentric-data-now-embedded-training-leading-myp4c`）并陈列于官网 `maxinsights.ai/research.html`（卡片标签：GENE-26.5 · COLLABORATION），同时披露早期机构股东为 Tola Capital。文章发布时间卡在核心客户 Genesis AI 官宣 GENE-26.5 一周之后，属于典型的供应链反向背书公关（借标杆模型确立湾区“默认数据底座”心智，并为后续 Peak XV 领投的 3,000 万美元种子轮造势）。
-- 核心实证与边界：全文确认了横跨六大洲分布式采集网搭建、Tola Capital 早期投资背书以及与 Genesis AI 围绕 GENE-26.5 合作落地三项核心事实，在 09 大结构化物理模态谱系中尚处于早期“自然场景第一视角高清视频 + 基础质检标准”交付阶段。口径边界在于：文中“支持湾区大多数基模开发者（supports the majority of foundation model developers in the Bay Area）”属定性商业宣称，原文未提供渗透率明细或模型消融增益，须结合后续披露的 30+ 付费客户、8 份经常性年框及前三大客户占 30% 营收等定量账本交叉审视。
+- 实证与边界：全文确认了横跨六大洲分布式采集网搭建、Tola Capital 早期投资背书以及与 Genesis AI 围绕 GENE-26.5 合作落地三项核心事实，在 09 大结构化物理模态谱系中尚处于早期“自然场景第一视角高清视频 + 基础质检标准”交付阶段。口径边界在于：文中“支持湾区大多数基模开发者（supports the majority of foundation model developers in the Bay Area）”属定性商业宣称，原文未提供渗透率明细或模型消融增益，须结合后续披露的 30+ 付费客户、8 份经常性年框及前三大客户占 30% 营收等定量账本交叉审视。
 
 ---
 
-### 一、 首发原文核心事实与 Maxinsights × Genesis AI 五个月演进时间线还原
+### 一、首发原文事实与 Maxinsights × Genesis AI 五个月演进时间线还原
 
-#### 1. 2026-05-18 原文披露的四大核心要素
+#### 1. 2026-05-18 原文披露的四大要素
 1. 瓶颈转移判断（Bottleneck Shift）：明确提出具身智能的核心卡点已从模型架构（model architecture）转向真实物理交互数据（real-world egocentric data）——实验室摆拍环境（curated lab settings）无法支撑模型泛化至复杂长程真实任务。
 2. 全球六大洲分布式采集网（Six-Continent Capture Footprint）：早在 2026 年 5 月，Maxinsights 已搭建横跨 六大洲（北美洲美国/墨西哥、南美洲巴西试点、欧洲/欧亚交界土耳其、亚洲中国/泰国/越南/印尼、非洲南非，外加澳洲/大洋洲早期采样节点） 的工程化采集管线（engineering-led pipeline），通过严格的现场采集标准输出生产级（production-grade）第一视角数据。
 3. 湾区基模渗透与 Genesis AI (GENE-26.5) 首秀实锤：点名确认与 Genesis AI 围绕刚发布的灵巧操作大脑 GENE-26.5 展开深度合作，并宣称其数据已成为硅谷湾区过半机器人基础模型开发团队的基础输入（foundational input），合作版图正从纯机器人扩展至多模态 AI（multimodal AI）实验室。
@@ -52,7 +52,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ---
 
-### 二、 官网底层规格全量拆解：09 大结构化物理模态与三级任务复杂度矩阵
+### 二、官网底层规格全量拆解：09 大结构化物理模态与三级任务复杂度矩阵
 
 本文提到的“工程化管线与严苛采集标准（rigorous capture standards）”，在 maxinsights.ai 官网产品技术规范中被具体拆解为 九大结构化物理模态（09 Structured Physical Modalities） 与 三级真实操作难度分层（Easy / Medium / Hard）。本工作台直接提取官网前端工程包（`app.js`）全部原始技术规格逐项还原如下：
 
@@ -77,13 +77,13 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ---
 
-### 三、 原位物理与系统工程核查（本工作台复核）
+### 三、原位物理与系统工程核查（本工作台复核）
 
 - ✅ 核查 1：六大洲跨文化真实采集对“OOD 视觉与几何长尾”的实际增益：学术界早期的 Ego4D（约 3,670 小时）虽然覆盖多国日常视频，但缺乏硬同步双目米制深度与密集操作过滤；而硅谷多数机器人实验室自采数据高度集中于美式岛台厨房与宜家标准教具。Maxinsights 横跨亚洲、拉美、中东欧与非洲 50,000+ 真实家庭与餐厅采集，使世界模型在预训练期即遍历不同国家电压插头、异形炊具、紧凑杂乱台面与自然光照频闪，这直接解释了为何不仅机器人公司，连多模态视频基模团队（如 PitchBook 提及的 OpenAI 等大模型买方）也大规模采购此类高密度物理交互语料。
 - ⚠️ 核查 2：九大模态并非“每小时全量标配”，存在显著的硬件覆盖与算力路由分层（本工作台推断）：对照官网 09 大模态清单与融资通稿披露的存量资产——目前已沉淀的 150 万小时模型就绪语料主要由双目穿戴相机产出，能够全量覆盖 Video Understanding、Localization (MaxSLAM)、Hand Poses、Segmentation 与双目 Point Cloud；但第 06 项 Tactile Force（触觉力） 必须依赖尚与 Genesis AI 联合测试中的 MaxGlove（官方目标为 2027 年采集 100 万小时），且第 02/05 项 Wholebody / Upper Body Poses 在仅佩戴单点头显、无肩肘惯导传感器时，相机视野外的肩关节与下肢姿态本质上属于基于人体运动学先验的逆解推断而非直接测量。采购方在评估数据集时，必须逐项核实每个模态究竟是传感器直测真值（Sensor Ground Truth）还是模型伪标签（Model Pseudo-label）。
 - ⚠️ 核查 3：27 自由度人手数据向异构机械手迁移的动力学鸿沟：本文强调第一视角人类数据支撑了 GENE-26.5 达到人类级操作，但从控制论视角看，人类五指拥有 27 DoF 与高顺应性软组织皮肤，而下游工业机器人覆盖二指平行夹爪（1 DoF）、三指手与 16–22 DoF 刚性灵巧手。正如 Genesis AI 自身技术路线所揭示的：纯第一视角无手套视频主要贡献跨本体的物理世界状态演化先验（World Dynamics Prior）与高层子任务规划；若要直接提取可零样本映射到全尺寸灵巧手的底层关节力矩动作，仍需叠加 1:1:1 运动学对齐的传感手套与约 <1 小时/任务 的真机在环微调。
 
-### 核心观点
+### 观点
 - ==观点==：Maxinsights 在 2026-05 抢先跑通跨六大洲真实生活与商业场景的工程化第一视角采集，并绑定 Genesis AI (GENE-26.5) 与 Dyna Robotics (Dyna-2) 两大标杆基模，抓住了 2025–2026 具身世界模型冷启动最稀缺的“真实世界物理状态分布广度”；但其官网规划的 09 大物理模态中，真正能构筑长期高毛利护城河的并非大模型即可批量重标的语义与分割伪标签，而是依赖硬件独占的毫米级定位（MaxSLAM）与真实接触力分布（MaxGlove）。
 
 ---

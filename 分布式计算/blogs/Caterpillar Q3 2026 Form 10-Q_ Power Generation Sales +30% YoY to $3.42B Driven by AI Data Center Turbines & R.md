@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840) · 固定材料版本 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm)
 
-- ==核心结论==：Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 \$8.784B 营收（+18% YoY）与 \$2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 \$3.421B，并推动企业级 Order Backlog 飙升至创纪录的 \$78.0B；伴随 Lafayette 往复式机组扩至 4 GW/年 以上及 Solar Turbines 排产排至 2029–2030 年，排产槽位本身已演变为可被 Anthropic（\$3.4B 承接 OnePWR 1.7 GW）等大模型现金霸主直接并购的硬通货。
+- ==结论==：Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 证实 AI 数据中心表后供电已重塑其盈利中枢——Power & Energy 分部以 \$8.784B 营收（+18% YoY）与 \$2.143B 利润（+31% YoY, OPM 24.4%）超越工程机械成为集团第一大板块，核心子项 Power Generation 季度销售额同比暴增 30% 至 \$3.421B，并推动企业级 Order Backlog 飙升至创纪录的 \$78.0B；伴随 Lafayette 往复式机组扩至 4 GW/年 以上及 Solar Turbines 排产排至 2029–2030 年，排产槽位本身已演变为可被 Anthropic（\$3.4B 承接 OnePWR 1.7 GW）等大模型现金霸主直接并购的硬通货。
 - 一手信源：[Caterpillar Inc. Q3 2026 Form 10-Q（SEC Archives, CIK 0000018230, 2026-11-04）](https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm) · [Caterpillar Q3 2026 Earnings Release & Call（2026-10-29）](https://www.caterpillar.com/)
 - 关联主体档案：[Caterpillar](../entities/companies/Caterpillar.md) · [Anthropic](../entities/companies/Anthropic.md) · [OnePWR Solutions](../entities/companies/OnePWR%20Solutions.md) · [Solaris Energy Infrastructure](../entities/companies/Solaris%20Energy%20Infrastructure.md)
 
 ---
 
-### 一、场景与利益标注及 Form 10-Q 核心财务对账
+### 一、场景与利益标注及 Form 10-Q 财务对账
 
 #### 1. 场景与利益标注（Editorial Attribution & Incentives）
 - 信源属性与披露动机：本文底层锚点为 Caterpillar Inc. 向美国证监会提交的法定季度报告 SEC 10-Q / Form 10-Q（2026-11-04 披露） 及 10 月 29 日业绩会实录。法定报表数据具备审计与证券法刚性约束，但管理层在电话会中着重强调 Enterprise Backlog（\$78.0B）与 Data Center 需求能见度至 2030 年，客观上服务于将传统周期性机械估值（P/E）重估为 AI 电力基建成长股的资本市场叙事；同时，Order Backlog 包含代理商与第三方开发商缴纳定金预订的排产位，在信贷收紧期存在部分中间商履约违约或转单洗牌风险。
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ---
 
-### 三、核心观点
+### 三、观点
 - ==观点==：Caterpillar 的 Power & Energy 分部（OPM 24.4%）正在经历从“油气与矿山周期伴生品”向“北美 AI 算力物理供电核心定价层”的估值跃迁；在 GE Vernova 与西门子重型燃机交期延至 2029–2030 年且移动燃机遭遇环评诉讼的夹缝中，Caterpillar 凭借 Lafayette 大型燃气内燃机扩产（4 GW/年 以上）与 Solar Turbines 工业燃机双线供给，将在 2026–2029 年持续攫取表后基荷电源的超额利润率，且 \$78.0B 在手积压订单正在通过 Anthropic 式“Slot Takeover”向最强买方资产负债表自动置换、而非系统性违约清零。
 
 ---

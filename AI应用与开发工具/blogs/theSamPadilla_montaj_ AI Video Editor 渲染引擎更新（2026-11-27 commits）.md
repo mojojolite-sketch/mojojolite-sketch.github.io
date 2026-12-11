@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 口径与利益：本资料源自 GitHub 开源仓库 [theSamPadilla/montaj](https://github.com/theSamPadilla/montaj)（MIT 协议，v5.44.0）主干提交记录、README 技术架构文档与作者主页 [sampadilla.me](https://sampadilla.me/) / [montaj.ag](https://montaj.ag)。作者 Sam Padilla（@theSamPadilla）为 By Crux 联合创始人（曾任 Eidon AI 联合创始人兼产品负责人、Google Cloud Web3 创始团队成员），同时提供免费 Mac 桌面版与开源 CLI 工具，存在推广其应用级 AI 产品矩阵与建立开发者生态的正向动机，但关键工程改动均有独立测试文件与实测数据佐证。
 
-### 一、产品切口与核心机制：面向 Agent 的视频编辑 CLIP 架构
+### 一、产品切口与机制：面向 Agent 的视频编辑 CLIP 架构
 
 与把模型推理和剪辑时间线硬耦合的闭源 AI 视频 SaaS 不同，Montaj 将自身定位为「CLIP（CLI Program for agents）」——一套外挂到 Claude Code、OpenClaw、Cursor 等既有编程 Agent 的开源视频工程工具链，目前在 GitHub 累积 30 stars、13 forks（2026-04-03 创建，最新推送至 2026-11-27T22:31:15Z）。==Montaj 不自带决策智能，而是通过 Python 可执行 Steps（带 JSON Schema）、预设 Workflows、Agent Skills 契约与唯一状态文件 project.json（pending → draft → final 三态流转），把非线性视频编辑拆解成 Agent 可确定性调用、人类可在浏览器 UI（SSE 实时同步）覆核的工程流水线==。
 
@@ -37,7 +37,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 1. 工具层（Steps & Connectors）：覆盖 Inspect（`probe`、`snapshot`、`analyze_media`）、Clean（`cut`、`speech_text`、`speech_edit`）、Edit（`materialize_cut`、`resize`、`extract_audio`、`crop_spec`）、Enrich（`transcribe` 调 `whisper-cpp`、`caption`、`normalize` / `normalize_window`）、Generate（通过 `montaj[connectors]` 接入 Kling v3-omni / video-o1 / 4.0、Gemini 媒体分析与生图、OpenAI 生图、`eval_scene`）、VFX（CPU `onnxruntime` 跑 RVM 去背 `remove_bg`）及 Acquire（`fetch` 调 `yt-dlp`）。
 2. 渲染层（`montaj_assets/render/`）：由 React + headless Chrome（Puppeteer）逐帧渲染字幕与 JSX 叠加层，再通过带 `zscale` HDR 支持的静态 `ffmpeg`/`ffprobe` 与素材合成为 MP4。
 
-### 二、2026-11-27 渲染引擎四项核心提交核查
+### 二、2026-11-27 渲染引擎四项提交核查
 
 围绕 2026-11-27 当日连续落地的 4 个渲染与服务端提交（`b73f1c6`、`4b68948`、`09c2e2b`、`812da84`），本工作台逐项核查代码变更与性能边界如下：
 
@@ -52,7 +52,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 结合本库既有本体档案，Sam Padilla 与 Peter Toth 联合创立的去中心化具身数采公司 Eidon AI 在运行两年（获 Framework Ventures 领投 \$3.5M）后停摆开源 1,270+ 小时数据并发表复盘，随后 Sam Padilla 联合创立 By Crux。本工作台推断：在 `sampadilla.me` 上，Sam Padilla 将 Montaj（AI 视频剪辑 CLI）与 By Crux 机器人数据图谱并列为应用 AI 产品线，显示出同一条工程方法论的跨场景迁移——放弃让模型端到端黑盒吞吐复杂多模态工程状态，转为由确定性程序骨架（`project.json` 三态机、120 帧缓存隔离、亚像素与告警测试门禁）承接高脆弱渲染状态，让通用 Coding Agent 只负责高层工具编排。对比同类开源视频工程方案 Remotion（偏向 React 开发者手写代码驱动）或云端封闭剪辑 Agent，Montaj 用「CLI + 本地 Puppeteer/ffmpeg 引擎 + SSE 人机共审」切入，核心瓶颈在于本地 8-bit `perspective` 编码 2.4x 算力开销与复杂 3D 场景在消费级 Mac 上的内存上限控制。
 
-### 核心观点
+### 观点
 - ==观点==：Montaj 2026-11-27 的四项渲染提交标志着 Agent 原生视频工具从「拼装生成模型 API」进入「确定性渲染管线工程化」深水区——通过将 3D 分块缓存与后置镜头时域滤波解耦、用 `perspective` 亚像素插值消除帧抖、用 `stage-warnings.js` 封堵 fail-open 静默降级，把原本容易在 headless Chrome 渲染中失控的视觉瑕疵转化为可自动化回归验证的工程指标。
 
 ---

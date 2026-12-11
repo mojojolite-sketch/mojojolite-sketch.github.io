@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：完成收购 World Labs 的上市公司官方披露入口
+- 定位与说明：完成收购 World Labs 的上市公司官方披露入口
 - 关联账号与官方入口：
   - web（AMD）：[机构／作者主页](https://www.amd.com/) · 登记对象 `digest-publisher-402b3c74b76212235bffcd36`
   - 官方网站（AMD）：[机构／作者主页](https://ir.amd.com/) · 登记对象 `digest-publisher-b41124d233210609a8a46224` — 完成收购 World Labs 的上市公司官方披露入口
@@ -74,7 +74,7 @@
   > \* Transaction Structure: Definitive agreement for an all-stock acquisition valued at approximately \$8.2 billion. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》
 

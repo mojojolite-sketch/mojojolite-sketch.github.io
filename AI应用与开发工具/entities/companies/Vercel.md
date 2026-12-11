@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。
+- 定位与说明：Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。
 - 关联账号与官方入口：
   - Official Site（Vercel）：[机构／作者主页](https://vercel.com/) · 登记对象 `digest-publisher-843a793e92e9847ea8924cfa` — Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。
 
@@ -51,7 +51,7 @@
   > Today we're announcing eve 1.0 , the open-source framework for building production-ready agents. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

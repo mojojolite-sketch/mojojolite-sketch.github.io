@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Mario Zechner (badlogic) 主导的极简编码 Agent 工具链
+- 定位与说明：Mario Zechner (badlogic) 主导的极简编码 Agent 工具链
 - 关联账号与官方入口：
   - Official Site（Pi (Earendil Inc.)）：[机构／作者主页](https://pi.dev/) · 登记对象 `digest-publisher-fc13252fcf800545b4eccfc7` — Mario Zechner (badlogic) 主导的极简编码 Agent 工具链
 
@@ -32,7 +32,7 @@
   > Pi People of Pi: We've shipped Pi 1.0 with Pi Durable . Go make them yours. There are many agent harnesses but this one is yours Pi is a minimal agent harness. Adapt Pi to your workflows, not the other way around. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
 

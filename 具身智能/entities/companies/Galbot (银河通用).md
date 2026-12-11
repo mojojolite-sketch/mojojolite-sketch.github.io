@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Galaxy General Robotics 官方网站。 GalaxyGeneralRobotics GitHub 组织。
+- 定位与说明：Galaxy General Robotics 官方网站。 GalaxyGeneralRobotics GitHub 组织。
 - 关联账号与官方入口：
   - GitHub（Galbot (银河通用)）：[账号主页](https://github.com/GalaxyGeneralRobotics) · 登记对象 `digest-publisher-6c83be5b12a2843b65a6caf5` — GalaxyGeneralRobotics GitHub 组织。
   - Official Website（Galbot (银河通用)）：[机构／作者主页](https://www.galbot.com/) · 登记对象 `digest-publisher-c8cb62d3d106a7f1c3292fe4` — Galaxy General Robotics 官方网站。
@@ -43,7 +43,7 @@
   > realized trajectories: an action space grounded in what the robot can actually perform. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

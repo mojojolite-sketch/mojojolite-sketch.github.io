@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux MicroVM），2025年7月完成 Insight Partners 领投 2,100 万美元 A 轮，服务 Perplexity、Hugging Face 与 Manus。
+- 定位与说明：开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux MicroVM），2025年7月完成 Insight Partners 领投 2,100 万美元 A 轮，服务 Perplexity、Hugging Face 与 Manus。
 - 关联账号与官方入口：
   - Official Site（E2B）：[机构／作者主页](https://e2b.dev/) · 登记对象 `digest-publisher-7623d5417d4df89663df20a5` — 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux MicroVM），2025年7月完成 Insight Partners 领投 2,100 万美元 A 轮，服务 Perplexity、Hugging Face 与 Manus。
 
@@ -37,7 +37,7 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Meta收购Conductor：AI编程的下一场竞争，是让多个Agent一起…》
 

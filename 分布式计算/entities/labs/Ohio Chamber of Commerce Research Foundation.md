@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：发布俄亥俄州数据中心水资源与基础设施官方研究报告
+- 定位与说明：发布俄亥俄州数据中心水资源与基础设施官方研究报告
 - 关联账号与官方入口：
   - Official Website（Ohio Chamber of Commerce Research Foundation）：[机构／作者主页](https://ohiochamberfoundation.com/) · 登记对象 `digest-publisher-f64a05421aec7256c8c1df7b` — 发布俄亥俄州数据中心水资源与基础设施官方研究报告
 
@@ -31,7 +31,7 @@
   > This study presents a focused analysis of the impact of data centers on water resources in Ohio. It is intended to provide greater clarity on local impacts. — PDF p.3
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777) · 固定材料版本 `digest-material-d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777@1` · [一手原站](https://arxiv.org/pdf/2605.20085) · [触发线索（Yunhao Ge）](https://arxiv.org/abs/2605.20085v2)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析空间提示视觉轨迹预测框架 SP-VTP、伴生第一视角数据集 EgoSPT 及策略基线 SPOT。针对杂乱桌面存在多件相似物体导致语言指令歧义的痛点，SP-VTP 改为在首帧给出物体与目标的 2D 点或边界框静态提示，令模型在不依赖显式目标追踪器下，结合当前帧与 K=4 步历史由流匹配头预测未来 H=16 步 10D 相对 3D 末端执行器轨迹块。
+- ==定义==：本篇解析空间提示视觉轨迹预测框架 SP-VTP、伴生第一视角数据集 EgoSPT 及策略基线 SPOT。针对杂乱桌面存在多件相似物体导致语言指令歧义的痛点，SP-VTP 改为在首帧给出物体与目标的 2D 点或边界框静态提示，令模型在不依赖显式目标追踪器下，结合当前帧与 K=4 步历史由流匹配头预测未来 H=16 步 10D 相对 3D 末端执行器轨迹块。
 - 背景与归属（口径与利益相关方披露）：一手主源为密歇根州立大学（MSU）团队（Yifan Li、Xinyu Zhou 共同一作，Xiaobo Tan、Yu Kong）与 NVIDIA Research 研究员 Yunhao Ge 合作的论文（arXiv:2605.20085v2，已被 WACV 2027 接收，2026-11-04 项目页更新自回归反馈实验，MIT 开源仓 JackYFL/SP-VTP）。Yunhao Ge 现已离职联创 Dream Labs 任 CTO，本研究属其在 NVIDIA Research 期间的纯学术合作成果（与创业公司 Trajectory 无关）。
-- 核心实证与边界：在 3 种子与 10,024 验证窗口上，SPOT（BBox+Visual）相对无提示基线将固定 16 步 FDE 从 17.75±0.39 cm 降至 11.14±0.29 cm、Pos. L2 从 9.39 降至 6.90 cm、S@10 从 39.19% 升至 53.14%（+13.95 pp），但 S@2 仅 3.80% 对比 4.31% 几乎未变；数据集仅覆盖单类动作与物品（5 把叉子配 9 容器、2,841 条轨迹），全部评测为录制视频离线误差，不含真机闭环成功率或跨场景泛化验证。
+- 实证与边界：在 3 种子与 10,024 验证窗口上，SPOT（BBox+Visual）相对无提示基线将固定 16 步 FDE 从 17.75±0.39 cm 降至 11.14±0.29 cm、Pos. L2 从 9.39 降至 6.90 cm、S@10 从 39.19% 升至 53.14%（+13.95 pp），但 S@2 仅 3.80% 对比 4.31% 几乎未变；数据集仅覆盖单类动作与物品（5 把叉子配 9 容器、2,841 条轨迹），全部评测为录制视频离线误差，不含真机闭环成功率或跨场景泛化验证。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Motivation for SP-VTP. Language instructions can be ambiguous when multiple…](assets/auto_pdf_d609a2df_fig1.webp)
@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - 对比视觉思维链与世界动作模型路线（VLA-Thinker / GR00T 2 / DreamZero）：NVIDIA GEAR Lab 的 GR00T 2 与 Dream Labs 的 Dream-1 将大规模人类视频预训练与世界模型用于跨构型泛化，VLA-Thinker（arXiv:2603.14523）通过 ZOOM-IN 视觉思维链在仿真中做局部聚焦；SP-VTP 的切入点更克制且工程直白——不改写通用语义骨干，而是用「首帧 2D 空间点/框」剥离同类物体指代歧义，并与 GR00T N1.6、π0.5、SmolVLA、OpenVLA-OFT 在同套 EgoSPT 适配器下定量对账。
 - 本工作台推断，首帧静态提示的致命边界在于长程遮挡与连续控制精度分裂：一方面 DINOv2 偏平移（11.47 cm）而 SigLIP 偏姿态夹爪（9.58° / 9.21 mm），暗示单一预训练视觉表征难以兼顾粗路径定位与接触精控；另一方面离线 S@2 仅 3.80% 与 Pred/Pred 22.59 cm 终点漂移表明，SP-VTP 更适合作为高层目标路由与条件接口，真机落地仍须叠加高频闭环重规划及视触力反馈。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台核查认为，SP-VTP 的核心价值在于用可控消融证明了「首帧 2D 空间提示」能以低成本消除杂乱场景下的多实例指代歧义并形成阶段分工（物体框定抓取、目标框定放置），但其仅 3.80% 的 S@2 精度与自回归回放 22.59 cm 的累积终点误差划清了边界——静态首帧提示解决的是「去哪里」的粗粒度路由，不能替代高频闭环视觉伺服与真机接触反馈（判断归属：本工作台基于 arXiv:2605.20085v2 与 WACV 2027 一手论文）。
 

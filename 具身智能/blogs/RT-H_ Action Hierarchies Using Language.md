@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/84a5425857072cb7c09545b1a2716d8e3bb67d092b715e8c0132d1e0af551fcc) · 固定材料版本 `digest-material-84a5425857072cb7c09545b1a2716d8e3bb67d092b715e8c0132d1e0af551fcc@1` · [一手原站](https://arxiv.org/abs/2403.01823v2)
 
-- ==RT-H 是什么（核心定义）==：RT-H（Action Hierarchies Using Language）是 Google DeepMind Robotics 与 Stanford University 在扁平自回归 VLA（RT-2，55B PaLI-X）遭遇跨任务泛化与遥操作纠偏瓶颈后提出的分层具身架构（对应 2024→2026 具身智能 S2→S1 演化谱系），通过「中间动作抽象层 + 9 维本体自动标注动词 + 在线语言纠偏」与双层查询分解，将“抓可乐罐”与“倒杯子”等异构高层语义任务压缩进共享的低层运动空间。
+- ==RT-H 是什么（定义）==：RT-H（Action Hierarchies Using Language）是 Google DeepMind Robotics 与 Stanford University 在扁平自回归 VLA（RT-2，55B PaLI-X）遭遇跨任务泛化与遥操作纠偏瓶颈后提出的分层具身架构（对应 2024→2026 具身智能 S2→S1 演化谱系），通过「中间动作抽象层 + 9 维本体自动标注动词 + 在线语言纠偏」与双层查询分解，将“抓可乐罐”与“倒杯子”等异构高层语义任务压缩进共享的低层运动空间。
 - 背景与归属：口径与利益披露：一手来源为 [arXiv:2403.01823v2 (HTML 全文)](https://arxiv.org/html/2403.01823v2) · [arXiv 摘要页](https://arxiv.org/abs/2403.01823v2) · [RT-H 官方项目主页](https://rt-hierarchy.github.io/)；由 Google DeepMind Robotics 与 Stanford University 联合团队（Suneel Belkhale、Tianli Ding、Ted Xiao、Pierre Sermanet、Quan Vuong、Jonathan Tompson、Yevgen Chebotar、Debidatta Dwibedi、Dorsa Sadigh）于 2024-03-04 UTC 提交 v1、2024-06-01 UTC 修订 v2（Mar / Jun 2024；DOI 10.48550/arXiv.2403.01823，DataCite），学科归类为 cs.RO / Robotics 与 cs.AI（Artificial Intelligence）。页面提供 PDF、HTML、TeX 源码与 BibTeX，但 Google DeepMind 未在 Code / Hugging Face Spaces / Replicate / DagsHub / CatalyzeX / ScienceCast 等区域开放模型权重或数据集（引用演化可通过 Litmaps、Connected Papers、Google Scholar、Semantic Scholar、CORE、SciX、Smart Citations Explorer 检索）；作为承接 RT-2（55B PaLI-X）的路线研究，实验全部基于内部专用移动操作器与自有 100K Kitchen+Diverse 数据集，部分图注与定量对比服务于论证「语言动作中间层优于扁平 VLA 与遥操作纠偏」。
-- Empirical 核心结果与实证边界：在 8 项高难度真机操作基准上，RT-H 平均成功率较扁平 RT-2 提升 15 个百分点（40% vs 25%），且每任务仅需 30 条键盘或语音纠偏示范即可将成功率推升至 63%（较暴跌至 13% 的遥操作基线 RT-2-IWR 高出 50 个百分点）；但以 2026 年 WAM / GR00T 2 / π0.7 + MEM 的演进视角审视，其「9 维离散规则动词 + 55B 自回归词表双查询」范式存在工程天花板——语言短语无法传递力矩、速度与多分钟状态记忆，异步单步缓存也难以承接 50–1,000 Hz 的接触密集控制闭环。
+- Empirical 结果与实证边界：在 8 项高难度真机操作基准上，RT-H 平均成功率较扁平 RT-2 提升 15 个百分点（40% vs 25%），且每任务仅需 30 条键盘或语音纠偏示范即可将成功率推升至 63%（较暴跌至 13% 的遥操作基线 RT-2-IWR 高出 50 个百分点）；但以 2026 年 WAM / GR00T 2 / π0.7 + MEM 的演进视角审视，其「9 维离散规则动词 + 55B 自回归词表双查询」范式存在工程天花板——语言短语无法传递力矩、速度与多分钟状态记忆，异步单步缓存也难以承接 50–1,000 Hz 的接触密集控制闭环。
 
 ---
 
-### 一、 演化谱系定位：为什么 2024 年的 RT-H 是 VLA 分层化的关键转折点？
+### 一、演化谱系定位：为什么 2024 年的 RT-H 是 VLA 分层化的关键转折点？
 
 ![原论文 p.1 · Fig. 1: Given a task in language like “close the pistachio jar” and an image of the s…](assets/auto_pdf_84a54258_fig1.png)
 
@@ -48,7 +48,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ---
 
-### 二、 真机定量实证与消融拆解（D+K 100K 数据集，PaLI-X 55B 底座）
+### 二、真机定量实证与消融拆解（D+K 100K 数据集，PaLI-X 55B 底座）
 
 ![原论文 p.4 · Fig. 2: RT-H Overview. Left: Our method leverages language to create an action hierar…](assets/auto_pdf_84a54258_fig2.png)
 
@@ -61,7 +61,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ---
 
-### 三、 时代对比局限：RT-H 放在当代 WAM / GR00T 2 / π0.7 谱系中缺了什么？
+### 三、时代对比局限：RT-H 放在当代 WAM / GR00T 2 / π0.7 谱系中缺了什么？
 
 1. 55B 双查询自回归算力墙与异步预测错位：
    - 为避免在 PaLI-X 55B 上串行跑两次前向导致控制频率腰斩，RT-H 采用「异步查询（Asynchronous Querying）」——用上一帧预测的 z_t 解码 a_t，同时批量预判 z_{t+1}。这一妥协在速度剧变或突发碰撞边界极易产生 1 步语义滞后；当代端侧 System-1 模型（如 GR00T 2 Turbo 2B 在 Jetson Thor 达 124 ms 规划 1.6 s 动作块、VFlash 537M 扩散草稿器并行解码）已将底层控制彻底脱离自回归文本词表。
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 4. 失败模式暴露的底层依赖悖论：
    - 论文 Section V-C 坦承当 π_l 本身在分布外场景过度冲出碗沿或夹爪闭合后状态变化微弱时，会出现 close gripper 死循环或「语言纠偏比遥操作更慢」的退化——换言之，语言层纠偏上限被底层连续动作策略的物理精度硬锁死。
 
-### 核心观点
+### 观点
 - ==观点==：RT-H 的持久历史贡献不在其 55B PaLI-X 模型架构或 256 桶离散动作，而在于它确立了「高层语义—中层可执行原子语言—底层高频连续动作」的分层接口思想，并首次实证在低维可解释接口上做人类纠偏的样本效率碾压底层 VR 遥操作（63% vs 13%）；但在 2026 年的 S2→S1 分工下，S2 与 S1 之间的沟通媒介已经从 RT-H 的以本体为中心的直角坐标文本动词（move arm forward），演进为像素空间提示（WAM API / 轨迹关键点）、潜空间世界模型预测（WAM / MAWAM）与长程文本状态日志（MEM），纯文本运动词汇表本身已成为历史过渡态。
 
 ---

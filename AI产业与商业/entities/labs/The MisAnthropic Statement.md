@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网
+- 定位与说明：反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网
 - 关联账号与官方入口：
   - website（The MisAnthropic Statement）：[机构／作者主页](https://misanthropicstatement.com/) · 登记对象 `digest-publisher-9eba90ac1fa1783d19441674` — 反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网
 
@@ -25,7 +25,7 @@
   > While Anthropic and its rivals are racing to build superintelligence through recursive self-improvement, Anthropic uniquely portrays itself as an AI safety company and leverages that reputation to advance its commercial and political ambitions. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：主导 a16z 基础设施投资。
+- 定位与说明：主导 a16z 基础设施投资。
 - 关联账号与官方入口：
   - X（Martin Casado）：[账号主页](https://x.com/martin_casado) · 登记对象 `digest-publisher-a79e733c868fdabc5ce19f71` — 主导 a16z 基础设施投资。
 
@@ -37,7 +37,7 @@
   > Christopher Mims and Tim Higgins of the Wall Street Journal sit down with a16z General Partner Martin Casado on WSJ’s Bold Names to ask whether the AI spending boom is a bubble waiting to burst. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

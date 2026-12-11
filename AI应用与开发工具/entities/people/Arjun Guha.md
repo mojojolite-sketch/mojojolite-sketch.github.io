@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Arjun Guha, Northeastern University
+- 定位与说明：Arjun Guha, Northeastern University
 - 关联账号与官方入口：
   - arXiv（Arjun Guha）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Guha%2C+A) · 登记对象 `digest-publisher-8a2baa401a950bbdbef41c98` — Arjun Guha, Northeastern University
 
@@ -36,7 +36,7 @@
   > Let’s say you have a software engineer or AI researcher and you pay them \$500,000 a year. We do that all the time. That \$500,000 engineer, at the end of the year, I’m going to ask them, how much did you spend in tokens? — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

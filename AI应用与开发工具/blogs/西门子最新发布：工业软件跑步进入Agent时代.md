@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 [本地原件归档](../../../raw/50bcef29fb4b7d25b31f0c96b5205ec3b6a576d48ede56ae9b9405960cdf5c2c) · 固定材料版本 `digest-material-50bcef29fb4b7d25b31f0c96b5205ec3b6a576d48ede56ae9b9405960cdf5c2c@1` · [一手原站](https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-star-ccm-2612/) · [触发线索（PhysicsAI）](https://mp.weixin.qq.com/s/2sVhOJM6UzHZJJYVuFYdZQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Simcenter STAR-CCM+ 2612 是什么（核心定义）==：[Siemens AG](../entities/companies/Siemens.md) 数字工业软件部门发布的旗舰多物理场 CFD 仿真平台 2026 年 12 月大版本，首次在商业流体求解器中原生内置模型上下文协议（MCP）服务器以对接 Agentic AI 工作流，并同步引入基于几何相似性的 AI 零件自动分类（AI-based Part Classification）与最高 6.4 倍加速的并行表面网格生成引擎，推动工业仿真从「人工前处理与单点辅助」迈向由智能体读写配置与协同迭代的工程工作流。
+- ==Simcenter STAR-CCM+ 2612 是什么（定义）==：[Siemens AG](../entities/companies/Siemens.md) 数字工业软件部门发布的旗舰多物理场 CFD 仿真平台 2026 年 12 月大版本，首次在商业流体求解器中原生内置模型上下文协议（MCP）服务器以对接 Agentic AI 工作流，并同步引入基于几何相似性的 AI 零件自动分类（AI-based Part Classification）与最高 6.4 倍加速的并行表面网格生成引擎，推动工业仿真从「人工前处理与单点辅助」迈向由智能体读写配置与协同迭代的工程工作流。
 - 背景与归属：核心技术与版本特性核自西门子数字工业软件 Simcenter STAR-CCM+ 首席产品经理 Bahaa Haddoukessouni 于 2026-12-02 发布的官方更新说明《[What’s new in Simcenter STAR-CCM+ 2612?](https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-star-ccm-2612/)》与产品经理 Ritesh Bafna 于 2026-11-19 发布的专题博客《[AI-based part classification: because no engineer wants to sort bolts all day](https://blogs.sw.siemens.com/simcenter/ai-based-part-classification-cfd/)》，并交叉核实西门子欧洲授权技术与商业伙伴 [Volupe](../entities/companies/Volupe.md) 针对 2612 版本实测发布的部署架构与定价页《[AI agents for Simcenter STAR-CCM+ via MCP](https://volupe.com/simcenter-ai-agents/)》。口径与利益披露：西门子官方发布用于推广旗舰软件 2612 订阅升级与 Simcenter X 云端扩展（Simcenter AI Agents），Volupe 则借 2612 原生 MCP 接口推广其欧洲托管开源大模型 Token 预付包（€300 起 + VAT），两方均有意强化「开放协议兼容 + 数据不训练承诺」下的商业可行性，但均未披露大规模企业产线采用 Agent 后的端到端工程工时降幅实测统计。
-- 核心实证与边界：官方测试显示 Enhanced Quality Triangles 与 Quad 两种表面网格算法引入并行计算后最高获得 6.4 倍加速比，且并行核数变化不改变网格质量与单元数量（加密尾流区亦无需回退串行）；AI-based Part Classification 落地几何树内部，提供 Find Similar、Classification、Match 与 Match & Classify 四种模式；内置 MCP Server 已支持通过自然语言完成模型读取总结（Describe Simulation）、物理设定纠偏建议（如 65 秒喷气机演示中识别 0 m/s 初始速度与 33 m/s 入口冲突）与经人工确认后自动创建配置报告。实证与商业边界明确：其一，西门子官方主许可并未内置或赠送大模型推理算力，软件本体（STAR-CCM+ 2612）、配套 Agent 应用（归属 Simcenter X SaaS 的 Simcenter AI Agents）与底层 LLM 三者完全拆分解耦（需用户自带 API Key 或向伙伴购买 Token 包）；其二，Volupe 明确指出当前服务架构不支持纯内网离线部署 LLM，Agent 读取的仿真区域（region）与边界命名、物理参数及报告数值会以文本形式出境至外部 SaaS 与模型网关，若命名中包含客户或涉密项目代号将存在数据出境合规风险；其三，6.4 倍网格加速比为特定复杂表面测试的峰值（最高加速比），未披露平均工况分布及大模型审查修改的准确率基准测试。
+- 实证与边界：官方测试显示 Enhanced Quality Triangles 与 Quad 两种表面网格算法引入并行计算后最高获得 6.4 倍加速比，且并行核数变化不改变网格质量与单元数量（加密尾流区亦无需回退串行）；AI-based Part Classification 落地几何树内部，提供 Find Similar、Classification、Match 与 Match & Classify 四种模式；内置 MCP Server 已支持通过自然语言完成模型读取总结（Describe Simulation）、物理设定纠偏建议（如 65 秒喷气机演示中识别 0 m/s 初始速度与 33 m/s 入口冲突）与经人工确认后自动创建配置报告。实证与商业边界明确：其一，西门子官方主许可并未内置或赠送大模型推理算力，软件本体（STAR-CCM+ 2612）、配套 Agent 应用（归属 Simcenter X SaaS 的 Simcenter AI Agents）与底层 LLM 三者完全拆分解耦（需用户自带 API Key 或向伙伴购买 Token 包）；其二，Volupe 明确指出当前服务架构不支持纯内网离线部署 LLM，Agent 读取的仿真区域（region）与边界命名、物理参数及报告数值会以文本形式出境至外部 SaaS 与模型网关，若命名中包含客户或涉密项目代号将存在数据出境合规风险；其三，6.4 倍网格加速比为特定复杂表面测试的峰值（最高加速比），未披露平均工况分布及大模型审查修改的准确率基准测试。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Parallel surface remesher in Simcenter STAR-CCM+ 2612](assets/auto_web_50bcef29_fig1.webp)
@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 ![原站图表 · Thermo-diffusive effects in a hydrogen flame](assets/auto_web_50bcef29_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Smarter Execution（一）：原生 MCP Server 与 Simcenter AI Agents 三段式闭环
 
@@ -51,7 +51,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
   1. 本地仿真端（Simcenter STAR-CCM+ 2612）：软件本体直接内置原生 MCP（Model Context Protocol）Server，向外部合规 AI 应用暴露读取仿真树与修改配置的标准化工具接口。
   2. SaaS 编排应用（Simcenter AI Agents）：西门子作为 Simcenter X 旗下 SaaS 伴生应用提供，内置面向 CFD 工程的 Skills 与工具链，通过调用如 `Describe Simulation` 等 MCP 工具读取模型上下文。
   3. 解耦大模型层（LLM）：西门子把模型选择权完全交还用户与授权渠道伙伴。Volupe 提供以 €300（不含 VAT、无按人头席位费）起售的预付 Token 包，默认路由至瑞典托管的开源权重模型（open-weight model），亦支持切换主流商业大模型 API（要求关闭数据训练条款）或填报企业自有 API Key。
-- Agent 三项核心工程动作（读、查、改）：
+- Agent 三项工程动作（读、查、改）：
   1. 分析与总结（Read）：打开他人交接或历史遗留的复杂仿真算例时，Agent 通过 MCP 拉取物理模型、材料、数值格式与边界条件，生成结构化核查表（findings table），缩短工程师熟悉陌生算例的冷启动时间。
   2. 物理逻辑审查与建议（Check）：在西门子官方 65 秒喷气机演示算例中，Agent 自动标出「计算域初始速度设为 0 m/s，而入口边界条件设为 33 m/s」的设定矛盾，建议增设斜坡过渡（ramp）或按平均来流初始化以降低发散风险。
   3. 带审批的自然语言修改（Change）：工程师用自然语言下达日常设置指令后，Agent 在执行前先弹出明确变更确认提示（如演示中提示「This will modify the active simulation by creating and configuring two reports」），经人工批准后再调用 MCP 工具在当前仿真内生成并配置两项压力系数报告。
@@ -67,7 +67,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 #### 3. Faster Engines 与 Trusted Outcomes：6.4 倍并行表面网格及多物理场底座升级
 
 - 并行表面网格提速 6.4 倍：传统表面网格划分长期受限于串行计算瓶颈，尤其在汽车与航空复杂曲面及尾流加密区（wake regions）拖慢前处理节奏。2612 对 `Enhanced Quality Triangles` 与 `Quad` 两种核心表面网格方法全面引入多核并行计算，峰值加速比达 6.4x，且严格保持确定性输出——改变并行核数不改变最终网格质量与单元数量，加密区亦无需回退串行算法。
-- 核心求解器与多物理场耦合同步加固：
+- 求解器与多物理场耦合同步加固：
   1. 颗粒-流体耦合原生打通：内置 `Simcenter EDEM` 离散元软件与 STAR-CCM+ 求解器的原生耦合（针对流化床反应器、农业机械、谷物处理与制药包衣等大颗粒负荷场景），消除第三方脚本桥接。
   2. 高阶谐波平衡（Harmonic Balance）自动欠松弛：针对叶轮机械高阶叶片通过模态易出现的湍流残差发散问题，由局部时间步长动态驱动自动欠松弛因子。
   3. 区域混合 K-Omega 湍流模型：支持在单一仿真内按区域混合控制 `SST`（保证流动分离与逆压梯度精度）与 `BSL`（一键启用，保障数值不稳定区域收敛鲁棒性）。
@@ -87,7 +87,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 - 本工作台推断：STAR-CCM+ 2612 把 AI 拆分为「局部确定性工具（AI 零件分类 + 6.4x 并行网格）」与「标准协议外部代理（Built-in MCP Server + BYOK LLM）」具有高度务实的防御与进攻双重属性——一方面通过开放 MCP 协议把第三方通用大模型降格为「通过标准接口调用西门子确定性工具的文字驾驶舱」，避免重演纯 SaaS 时代强行捆绑单一模型引发的企业保密抵触；另一方面将推理 Token 计费与算力风险甩给客户及 Volupe 等渠道伙伴，自身专注于巩固几何管理、网格吞吐与多物理场求解壁垒。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Simcenter STAR-CCM+ 2612 标志着主流工业 CAE 巨头已确立「本地确定性求解内核 + 几何树原生 AI 预处理 + 标准化 MCP 对外暴露 + BYOK 模型解耦」的 Agentic Engineering 落地范式：短期内 AI 代理的真实价值不在于替代求解器物理方程，而在于消减千件级装配体分类与陌生算例审查、设置纠偏的工程摩擦；但只要 SaaS 编排层与外部 LLM 仍要求工程边界名称与参数出境且缺乏纯本地私有大模型闭环，军工、航空与核心车企的高密级研发管线全面放开 MCP 写权限仍将面临严格的 IT 合规审慎期。
 

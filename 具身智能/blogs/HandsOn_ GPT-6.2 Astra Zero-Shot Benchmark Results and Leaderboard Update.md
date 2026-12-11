@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 [本地原件归档](../../../raw/dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a) · 固定材料版本 `digest-material-dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a@1` · [一手原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析清华大学 C3I 实验室与自然意志在 [TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md) 公布的 `gpt-6.2-astra` 零样本灵巧操作全量评测及 `1ba76dd` 榜单更新——在不微调与零示范下，通过 `move_eef` 直接输出双掌位姿与最多 40 路指关节目标，测量通用多模态推理在 20-DoF 五指物理操作中的上限与调用预算约束。
+- ==定义==：本篇解析清华大学 C3I 实验室与自然意志在 [TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md) 公布的 `gpt-6.2-astra` 零样本灵巧操作全量评测及 `1ba76dd` 榜单更新——在不微调与零示范下，通过 `move_eef` 直接输出双掌位姿与最多 40 路指关节目标，测量通用多模态推理在 20-DoF 五指物理操作中的上限与调用预算约束。
 - 背景与归属（口径与利益相关方披露）：数据由 HandsOn 基准团队（清华大学 C3I 与 Nature Will）于 2026-11-28 发布并在 11-30（commit `1ba76dd`）升级榜单审计规则，属「HandsOn team」官方实测（团队自研闭源 Natura-1 与 OpenAI API 及开源 VLA/WAM 形成直接路线对照）。
-- 核心实证与边界：在 66 任务各 10 次固定试验、100 次调用封顶（`medium` 推理）下，GPT-6.2 Astra 录得 Core-50 9.20%（46/500，211 次触上限）、Transfer-16 3.13%（5/160，69 次触上限）、All 66 7.73%（51/660，280 次触上限，660 局与 1,980 段视频通过审计）。边界在于等 API 时仿真暂停、全量仅跑 `ROKAE AR5-08 + Wuji Hand 1 + PhysX`，且未披露 token 用量与美元开销。
+- 实证与边界：在 66 任务各 10 次固定试验、100 次调用封顶（`medium` 推理）下，GPT-6.2 Astra 录得 Core-50 9.20%（46/500，211 次触上限）、Transfer-16 3.13%（5/160，69 次触上限）、All 66 7.73%（51/660，280 次触上限，660 局与 1,980 段视频通过审计）。边界在于等 API 时仿真暂停、全量仅跑 `ROKAE AR5-08 + Wuji Hand 1 + PhysX`，且未披露 token 用量与美元开销。
 
-### 核心机制与关键数据
+### 机制与关键数据
 
 1. `gpt-6.2-astra` 零样本控制协议与逐任务成功剖面（核自 `results/gpt62-astra-call100.json`）：
    - 观测与动作接口：模型每步接收三路 RGB 图像、实测机器人状态、任务指令、静态操作指导与执行反馈；控制器保留压缩反馈历史及最近 2 轮图像输入。`move_eef` 接口要求直接规划掌心空间位姿及最多 40 个独立手指关节目标，经 30 Hz 原生执行器执行，单局严格封顶 100 次模型调用（计费不确定的中断请求及同一局重放均消耗该局调用额度，触顶即判失败）。
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 注：OpenWAM、π0.5、DM0.5 与 GPT-6/Fable 5.2 口径摘自 [docs/leaderboard.md](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/leaderboard.md)，GPT-6.2 Astra 摘自 [docs/gpt62-astra-results.md](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md) 及 `results/gpt62-astra-call100.json`。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台核查认为，GPT-6.2 Astra 将零样本直接指关节控制从 GPT-6 的 4.4% 推高至 7.73%（Transfer-16 由 1.9% 升至 3.13%，全榜第一），同时暴露出「高层多模态推理模型直接吐 40 维连续指关节坐标」的结构性低效——42.4%（280/660）的失败直接死于 100 次 API 调用预算耗尽；与 SemiAnalysis GDPx 中 GPT-6 Astra 仅 9.6% pass@1（\$53.99/次）交叉对齐，证明通用推理模型必须下沉为「高阶任务分解与像素/子目标规划器（System 2）」，把高频接触稳定与抓取原语（System 1）让渡给底层物理策略或可验证技能库，才能打通长程灵巧操作。
 

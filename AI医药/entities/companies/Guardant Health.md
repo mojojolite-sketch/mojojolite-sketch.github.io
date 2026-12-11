@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1% YoY），剔除早筛后核心业务全年 FCF 已转正，核心管线涵盖 Guardant360 伴随诊断、Reveal / Reveal Ultra（\<1 ppm WGS MRD）与 Shield 结直肠癌及 MCD 泛癌种血液早筛。
+- 定位与说明：美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1% YoY），剔除早筛后核心业务全年 FCF 已转正，核心管线涵盖 Guardant360 伴随诊断、Reveal / Reveal Ultra（\<1 ppm WGS MRD）与 Shield 结直肠癌及 MCD 泛癌种血液早筛。
 - 关联账号与官方入口：
   - 公司官网（Guardant Health）：[机构／作者主页](https://guardanthealth.com/) · 登记对象 `digest-publisher-eb9417746f785f6a36d2bb7f` — 美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1% YoY），剔除早筛后核心业务全年 FCF 已转正，核心管线涵盖 Guardant360 伴随诊断、Reveal / Reveal Ultra（\<1 ppm WGS MRD）与 Shield 结直肠癌及 MCD 泛癌种血液早筛。
 
@@ -67,7 +67,7 @@
   > 【信源巡检核心摘要】 液体活检与肿瘤早筛公司 Guardant Health 披露 2026Q3 财报及 Form 10-Q：单季总营收 \$361.0M（+36% YoY）。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
 

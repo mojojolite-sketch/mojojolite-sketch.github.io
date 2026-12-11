@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：托管 simscale 仿真基础设施仓库
+- 定位与说明：托管 simscale 仿真基础设施仓库
 - 关联账号与官方入口：
   - GitHub（ARISE Initiative）：[账号主页](https://github.com/ARISE-Initiative) · 登记对象 `digest-publisher-a0a0c73571ab45494c81c318` — 托管 simscale 仿真基础设施仓库
 
@@ -25,7 +25,7 @@
   > This repository is a simulation infrastructure for data collection, data generation, large-scale parallel evaluation, and sim-to-real transfer. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

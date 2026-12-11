@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：美国科技创投报道媒体
+- 定位与说明：美国科技创投报道媒体
 - 关联账号与官方入口：
   - Official Site（TechCrunch）：[机构／作者主页](https://techcrunch.com/) · 登记对象 `digest-publisher-b2f30b8ca0dd850e32cf1fa9` — 美国科技创投报道媒体
 
@@ -53,7 +53,7 @@
   > Ineffable Intelligence, a British AI lab founded a mere few months ago by former DeepMind researcher David Silver, has raised \$1.1 billion in funding at a valuation of \$5.1 billion to join the race for novel AI models that could outperform large language models. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

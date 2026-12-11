@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Stone Tao GitHub 主页
+- 定位与说明：Stone Tao GitHub 主页
 - 关联账号与官方入口：
   - GitHub（Stone Tao）：[账号主页](https://github.com/StoneT2000) · 登记对象 `digest-publisher-ac5fafd7654f5342742cce14` — Stone Tao GitHub 主页
 
@@ -31,7 +31,7 @@
   > URL: https://arxiv.org/abs/2410.00425 \[2410.00425\] ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：State of Markets 系列及 Software Two Paths 原文作者。
+- 定位与说明：State of Markets 系列及 Software Two Paths 原文作者。
 - 关联账号与官方入口：
   - Official Site（David George）：[账号主页](https://a16z.com/author/david-george/) · 登记对象 `digest-publisher-f648508eed900246c3eab07c` — State of Markets 系列及 Software Two Paths 原文作者。
 
@@ -36,7 +36,7 @@
   > Public markets have already repriced the sector, and for good reason. They are telling us software terminal value is not what it used to be. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

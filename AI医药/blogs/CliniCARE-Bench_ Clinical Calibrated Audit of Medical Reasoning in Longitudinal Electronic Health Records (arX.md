@@ -25,9 +25,9 @@ origin_domain: "arxiv"
 
 [本地原件归档](../../../raw/5eab0e1578b9b065576c1b3224c0a65fa7851c91c816911f3f2a01a2e2739b73) · 固定材料版本 `digest-material-5eab0e1578b9b065576c1b3224c0a65fa7851c91c816911f3f2a01a2e2739b73@1` · [一手原站](https://arxiv.org/abs/2608.07796)
 
-- ==核心结论==：穿透 Scale AI Labs 联合斯坦福、埃默里、范德堡与加州大学圣克鲁兹分校发布的纵向电子病历临床医学推理审计基准 CliniCARE-Bench（arXiv:2608.07796），该研究基于真实脱敏重症与住院数据库 MIMIC-IV (v3.1) 构建了横跨 14 个医学专科、25 类临床审计场景的 750 例患者纵向病历（Longitudinal Electronic Health Records, EHR） 与受控可回放工具沙盒；对 16 个前沿及开源医疗智能体系统的实测表明，尽管大模型在静态医考选择题（如 MedQA / USMLE）上得分早已突破 90%，但在真实纵向 EHR 四分类审计（Yes / No / 缺数据拒答 / 医学模糊拒答）中原始准确率骤降至 65.3%–76.1%，且一旦扣除违反临床核查规程的「推理捷径」与无证据断言，无缺陷准确率（Defect-Free Accuracy）进一步暴跌 4.8–14.8 个百分点（高达约 1/5 的表面正确结论实为「歪打正着」），同时全部 16 个受测系统均表现出系统性的拒答不足与过度自信幻觉（Under-Abstention）。
+- ==结论==：穿透 Scale AI Labs 联合斯坦福、埃默里、范德堡与加州大学圣克鲁兹分校发布的纵向电子病历临床医学推理审计基准 CliniCARE-Bench（arXiv:2608.07796），该研究基于真实脱敏重症与住院数据库 MIMIC-IV (v3.1) 构建了横跨 14 个医学专科、25 类临床审计场景的 750 例患者纵向病历（Longitudinal Electronic Health Records, EHR） 与受控可回放工具沙盒；对 16 个前沿及开源医疗智能体系统的实测表明，尽管大模型在静态医考选择题（如 MedQA / USMLE）上得分早已突破 90%，但在真实纵向 EHR 四分类审计（Yes / No / 缺数据拒答 / 医学模糊拒答）中原始准确率骤降至 65.3%–76.1%，且一旦扣除违反临床核查规程的「推理捷径」与无证据断言，无缺陷准确率（Defect-Free Accuracy）进一步暴跌 4.8–14.8 个百分点（高达约 1/5 的表面正确结论实为「歪打正着」），同时全部 16 个受测系统均表现出系统性的拒答不足与过度自信幻觉（Under-Abstention）。
 
-### 一、 场景与利益标注及为什么静态医考基准（MedQA）在真实医院全面失灵？
+### 一、场景与利益标注及为什么静态医考基准（MedQA）在真实医院全面失灵？
 
 ![原论文 p.3 · Figure 1. (A) Clinician-authored scenarios are instantiated as patient-specific MIMIC…](assets/auto_pdf_5eab0e15_fig1.png)
 
@@ -36,7 +36,7 @@ origin_domain: "arxiv"
   1. 静态医考题（MedQA / USMLE）的三大人工失真：在传统医学考试题中，出题人已预先帮模型完成了最难的三件事——① 将跨度长达数月乃至数年的杂乱检验单、护理记录与出院小结浓缩为 200 字干净无噪的病例摘要；② 隐含保证了「题干所给信息一定足以推出唯一标准答案」；③ 将开放式临床行动简化为四选一闭卷静态问答。
   2. 真实纵向 EHR（Longitudinal Electronic Health Records）的信息熵灾难：在真实医院与临床试验回顾性审计（Clinical Calibrated Audit）中，单个患者的记录分散在数百张结构化化验/医嘱表与自由文本病程记录中，充斥着复制粘贴的陈旧病史、缺失的外院检查以及前后矛盾的专科会诊意见。临床医生的核心安全能力恰恰不是「强行猜一个诊断」，而是在证据不完备时识别缺口并安全拒答（Calibrated Abstention）。
 
-### 二、 CliniCARE-Bench 架构拆解：MIMIC-IV 750 例纵向沙盒、四元裁决空间与过程审计量表
+### 二、CliniCARE-Bench 架构拆解：MIMIC-IV 750 例纵向沙盒、四元裁决空间与过程审计量表
 
 ![原论文 p.11 · Figure 2. From scenario specification to patient-specific adjudication. (A) The post…](assets/auto_pdf_5eab0e15_fig2.png)
 
@@ -52,7 +52,7 @@ origin_domain: "arxiv"
      - Indeterminate: Lack of Data（数据缺失型待定）：病历中缺失关键化验、影像或时间窗记录，理论上补充外部资料可消除不确定性；
      - Indeterminate: Medically Ambiguous（医学模糊型待定）：病历记录本身完整，但患者临床表现处于指南交界带或多种竞争性病因无法在现有医学共识下唯一裁定。
 
-### 三、 16 个前沿智能体实测核查：「歪打正着」陷阱（-4.8 至 -14.8 个百分点坍塌）与全员拒答失灵
+### 三、16 个前沿智能体实测核查：「歪打正着」陷阱（-4.8 至 -14.8 个百分点坍塌）与全员拒答失灵
 
 - 本工作台核查（⚠️ 过程级 Defect-Free Accuracy 揭穿高分幻象）：论文对基于主流闭源前沿模型与开源权重模型构建的 16 个医疗智能体系统进行了端到端实测，并由独立多模型陪审团结合临床专家委员会（Clinical Board）校准的病例级加权过程量表（Case-level Weighted Rubric）进行逐条证据核验：
 
@@ -64,7 +64,7 @@ origin_domain: "arxiv"
 
 - 本工作台推断（为什么强化学习推理模型越强，「强行作答」反而越严重？）：当前前沿推理模型（RLVR 范式）在数学、代码与静态多选题上普遍采用「答对给正奖励、不答或弃权给零分」的结果导向奖励函数训练；这种训练先验迁移到纵向 EHR 时，会诱发模型在病历缺失关键实验室指标时，利用统计共现先验（例如看到某类抗生素处方就直接脑补患者存在特定感染确诊证据）跳过必检步骤强行输出 Yes/No。这证明未经显式不确定性拒答惩罚训练（Abstention-aware RL）的通用大模型，严禁直接用于无人复核的临床路径审批、商保理赔拒付（Prior Authorization）或临床试验入排筛选。
 
-### 核心观点
+### 观点
 - ==观点==：本工作台推断，医疗 AI 的技术分水岭已从「医学知识问答（Knowledge Recall）」彻底转向「脏乱纵向病历上的受控取证与校准拒答（Grounded Investigation & Calibrated Abstention）」。CliniCARE-Bench 证明单纯扩大基础模型参数量无法自动消除 4.8–14.8 个百分点的过程推理捷径与全员拒答失灵；在产业落地端，真正具备商业定价权的不是套壳问诊聊天机器人，而是嵌入医院 EHR / 医保审核工作流、强制绑定「结构化原始数值逐项勾选 + 缺数自动转交人类医生（Deferral）」的可审计合规智能体底座。
 
 ---

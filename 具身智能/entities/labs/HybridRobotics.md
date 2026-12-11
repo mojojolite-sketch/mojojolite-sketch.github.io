@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：UC Berkeley Hybrid Robotics Lab 官方 GitHub 组织，托管 supermimic 与 mjlab\_research
+- 定位与说明：UC Berkeley Hybrid Robotics Lab 官方 GitHub 组织，托管 supermimic 与 mjlab\_research
 - 关联账号与官方入口：
   - GitHub（HybridRobotics）：[账号主页](https://github.com/HybridRobotics) · 登记对象 `digest-publisher-22c4a2eb680e8c59d0d5a753` — UC Berkeley Hybrid Robotics Lab 官方 GitHub 组织，托管 supermimic 与 mjlab\_research
 
@@ -39,7 +39,7 @@
   > SuperMimic trains a humanoid whole-body motion tracker with one differentiable world model, built on mjlab. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

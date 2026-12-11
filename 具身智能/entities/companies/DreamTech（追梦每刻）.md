@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：发布 Direct3D-V3 推理代码与 MIT 开源协议实现
+- 定位与说明：发布 Direct3D-V3 推理代码与 MIT 开源协议实现
 - 关联账号与官方入口：
   - GitHub（DreamTech（追梦每刻））：[账号主页](https://github.com/DreamTechAI) · 登记对象 `digest-publisher-65d3aaffc9934e37521fb232` — 发布 Direct3D-V3 推理代码与 MIT 开源协议实现
 
@@ -40,7 +40,7 @@
   > Pass the prepared normal map or white clay image as --image, together with its aligned coarse mesh. For example, use assets/input\_imgs/0\_normal.png as the image path in the inference commands below. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

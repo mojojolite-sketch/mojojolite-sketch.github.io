@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Y Combinator 孵化公司，开发开源项目 Microsandbox
+- 定位与说明：Y Combinator 孵化公司，开发开源项目 Microsandbox
 - 关联账号与官方入口：
   - Official Site（Super Rad Company）：[机构／作者主页](https://superrad.company/) · 登记对象 `digest-publisher-b1b40c2ee7a5ef7eb064029b` — Y Combinator 孵化公司，开发开源项目 Microsandbox
 
@@ -29,7 +29,7 @@ Super Rad Company（原名 Zerocore AI）是一家受 Y Combinator 孵化的 AI 
   > open-source microvm sandboxes for ai agents and untrusted code. a kernel per sandbox. run locally on your own hardware, or in our managed cloud. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

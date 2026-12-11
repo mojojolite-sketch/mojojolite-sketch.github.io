@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 [本地原件归档](../../../raw/c3ecb094d1b2f31e9684a1608205c350d2bccf657ecbdb3990403ec8ba9fe3ba) · 固定材料版本 `digest-material-c3ecb094d1b2f31e9684a1608205c350d2bccf657ecbdb3990403ec8ba9fe3ba@1` · [一手原站](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) · [触发线索（PhysicsAI）](https://mp.weixin.qq.com/s/EuZQ8keJsBg-chNbKBSxCQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==AMD 收购 Robotec.ai（核心定义）==：2026 年 12 月 7 日，AMD 宣布收购总部位于波兰华沙的机器人仿真与数字孪生软件公司 Robotec.ai，旨在将数字孪生、物理高精度仿真及硬件在环（HIL）验证工具链直接耦合至 AMD 的 CPU、GPU、NPU 与 FPGA 异构算力组合，使机器人与自动驾驶开发团队在硬件定型前即可完成算力分区与功耗/时延权衡评估。
+- ==AMD 收购 Robotec.ai（定义）==：2026 年 12 月 7 日，AMD 宣布收购总部位于波兰华沙的机器人仿真与数字孪生软件公司 Robotec.ai，旨在将数字孪生、物理高精度仿真及硬件在环（HIL）验证工具链直接耦合至 AMD 的 CPU、GPU、NPU 与 FPGA 异构算力组合，使机器人与自动驾驶开发团队在硬件定型前即可完成算力分区与功耗/时延权衡评估。
 - 背景与归属：核心发布方为半导体厂商 AMD（自适应与嵌入式计算事业部 AECG 高级副总裁兼总经理 Salil Raje 主导业务阐述）及被收购方 Robotec.ai（联合创始人兼 CEO Michał Niezgoda）。场景与利益披露：本次收购是 AMD 推进 Physical AI 商业生态的关键落子，核心利益在于通过免费或低门槛的开源/商用仿真工具链锁定下游机器人开发流程，进而拉动 Ryzen AI Embedded、Kria AI SOM 与 Instinct GPU 出货；需注意相关软件生态兼容性与硬件性能对比高度依赖厂商自述与官方基准，独立第三方端到端实测尚未充分公开。
-- 核心实证与边界：1）已披露工程实证包括 Robotec.ai 的三大商业平台（RoSi、AIKROS 最高 10,000 倍实时仿真加速与 15,000–35,000 EUR/年订阅定价、SLINGSHOT 7 天现场数字孪生交付），以及双方自 2025 年 10 月起的联合落地（AMD Kria SOM 数字孪生、AMD Silo AI 基于 Instinct/ROCm 的场景重建、联合 Liquid AI 在 Ryzen AI 迷你主机上运行仓储视觉语言模型移动操作臂演示）；2）三周前（2026 年 11 月 16 日）AMD 刚完成对李飞飞联合创立的 World Labs 的收购（全股票交易，估值约 82 亿美元）；3）实证边界在于 Robotec.ai 交易金额、团队并入形式以及其仿真平台与 World Labs 世界模型（Marble/Atlas）的整合时间表均未披露。
+- 实证与边界：1）已披露工程实证包括 Robotec.ai 的三大商业平台（RoSi、AIKROS 最高 10,000 倍实时仿真加速与 15,000–35,000 EUR/年订阅定价、SLINGSHOT 7 天现场数字孪生交付），以及双方自 2025 年 10 月起的联合落地（AMD Kria SOM 数字孪生、AMD Silo AI 基于 Instinct/ROCm 的场景重建、联合 Liquid AI 在 Ryzen AI 迷你主机上运行仓储视觉语言模型移动操作臂演示）；2）三周前（2026 年 11 月 16 日）AMD 刚完成对李飞飞联合创立的 World Labs 的收购（全股票交易，估值约 82 亿美元）；3）实证边界在于 Robotec.ai 交易金额、团队并入形式以及其仿真平台与 World Labs 世界模型（Marble/Atlas）的整合时间表均未披露。
 
 ### 一、标的技术底座：Robotec.ai 的三层仿真矩阵与开源标准卡位
 
@@ -68,7 +68,7 @@ Robotec.ai 成立于 2019 年，总部位于波兰华沙，员工规模约 50 �
 - ==World Labs 交易节点精确校准==（本工作台核查）：依据 AMD 向美国 SEC 提交的 Form 8-K/8-K-A 及 S-3ASR 文件，World Labs 并购协议签署于 2026 年 9 月 26 日、对外官宣于 9 月 28 日、正式完成交割于 11 月 16 日（距 12 月 7 日官宣收购 Robotec.ai 恰好三周）。
 - ==「开放中立」与「硬件导流」的张力==（本工作台推断）：Robotec.ai 商业模式原本高度依赖跨平台兼容性（例如 RoSi 官网明确支持 NVIDIA Isaac Sim 后端，且 AIKROS 为标准 SaaS 订阅产品）。并入 AMD 自适应与嵌入式计算事业部后，AMD 虽重申坚持开放机器人与仿真生态，但如何在「保持多芯片/多仿真器兼容以留住开发者」与「将 HIL 基准优化和合成数据流水线优先倾斜至 Ryzen AI Embedded / Instinct」之间取得平衡，将决定此次收购的实际生态转化率。
 
-### 核心观点
+### 观点
 
 - ==观点==：（本工作台推断）芯片厂商在物理 AI 时代的竞争重心正从单纯的峰值算力延伸至「开发与验证工具链卡位」；AMD 通过 World Labs（82 亿美元补齐 3D 空间世界模型）与 Robotec.ai（补齐物理高精度数字孪生与 HIL 软硬件协同测试），首次在架构拼图上凑齐了对标 NVIDIA「Cosmos + Isaac Sim + Jetson」的全栈雏形，但两者在软件管线层面的实质打通方案与第三方端到端实测数据目前尚未公布。
 

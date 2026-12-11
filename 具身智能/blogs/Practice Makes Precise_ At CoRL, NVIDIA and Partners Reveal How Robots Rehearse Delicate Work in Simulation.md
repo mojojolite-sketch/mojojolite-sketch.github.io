@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 [本地原件归档](../../../raw/400db212fe1ffd16742e2206d6709ed55bf4762c504508bb47c7b3e5b2aa10e7) · 固定材料版本 `digest-material-400db212fe1ffd16742e2206d6709ed55bf4762c504508bb47c7b3e5b2aa10e7@1` · [一手原站](https://blogs.nvidia.com/blog/practice-makes-precise-at-corl-nvidia-and-partners-reveal-how-robots-rehearse-delicate-work-in-simulation/)
 
-- ==Isaac Lab 3.0 与 Newton 仿真全栈是什么（核心定义）==：NVIDIA 在 CoRL 2026 发布的物理仿真与强化学习排练全栈架构，核心是将 Isaac Lab 3.0 的任务接口与底层物理及渲染引擎彻底解耦，并把开源多物理引擎 Newton（含 VBD/MPM 柔体与多指接触求解）及 Skild AI STEEL 等第三方求解器统一接入标准训练管线，使毫米级接触、柔性装配与视频转仿真合成轨迹可在 GPU 集群上并行排练。
+- ==Isaac Lab 3.0 与 Newton 仿真全栈是什么（定义）==：NVIDIA 在 CoRL 2026 发布的物理仿真与强化学习排练全栈架构，核心是将 Isaac Lab 3.0 的任务接口与底层物理及渲染引擎彻底解耦，并把开源多物理引擎 Newton（含 VBD/MPM 柔体与多指接触求解）及 Skild AI STEEL 等第三方求解器统一接入标准训练管线，使毫米级接触、柔性装配与视频转仿真合成轨迹可在 GPU 集群上并行排练。
 - 背景与归属：主源为 NVIDIA CoRL 2026 官方生态主题博客（2026-11-09），配合本工作台对 `isaac-sim/IsaacLab`（`v3.0.0`）与 `newton-physics/newton`（`v1.8.0`）GitHub 仓库的交叉核查，关联 [GR00T 2 官方技术发布拆解](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 与 [NVIDIA 主体档案](../entities/companies/NVIDIA.md)；Newton 由 Disney Research、Google DeepMind 与 NVIDIA 联合发起并托管于 Linux Foundation（Apache-2.0）。商业归属上，两者虽开源并去除了桌面端 Kit 强依赖，但内核层绑定 `NVIDIA Warp` 与 CUDA 13.0 生态，服务于将数据中心 GPU 算力留在自家硬件并向上游策略层（如 GR00T 2 20 亿参数 WAM）输送合成数据。
-- 核心实证与边界：开源工程与性能实测方面，`IsaacLab` `v3.0.0`（8,679 Stars / 4,018 Forks）支持通过 `uv run isaaclab train` 按需组合后端并借助 `ProxyArray` 实现 PyTorch 与 Warp 零拷贝张量视图，`Newton` `v1.8.0`（5,968 Stars / 780 Forks）上线无质量路由肌腱等柔体特性；在视觉灵巧操作基准上，Newton 接入 Isaac Lab 3.0 RL 管线相对旧版 PhysX 实现最高 2.5× 训练吞吐提升，同时推出 AlphaNIST、Video to Data 与 DexBench / VABAR。边界在于计算底座仍受限于 Turing 算力 7.5+ 的 NVIDIA GPU 及 CUDA 13.0 / PyTorch 2.11 栈，且仿真高吞吐能否直接转化为复杂物理接触场景的真机泛化，仍依赖下游策略迁移（Sim-to-Sim / LEAPP）与真实硬件验证。
+- 实证与边界：开源工程与性能实测方面，`IsaacLab` `v3.0.0`（8,679 Stars / 4,018 Forks）支持通过 `uv run isaaclab train` 按需组合后端并借助 `ProxyArray` 实现 PyTorch 与 Warp 零拷贝张量视图，`Newton` `v1.8.0`（5,968 Stars / 780 Forks）上线无质量路由肌腱等柔体特性；在视觉灵巧操作基准上，Newton 接入 Isaac Lab 3.0 RL 管线相对旧版 PhysX 实现最高 2.5× 训练吞吐提升，同时推出 AlphaNIST、Video to Data 与 DexBench / VABAR。边界在于计算底座仍受限于 Turing 算力 7.5+ 的 NVIDIA GPU 及 CUDA 13.0 / PyTorch 2.11 栈，且仿真高吞吐能否直接转化为复杂物理接触场景的真机泛化，仍依赖下游策略迁移（Sim-to-Sim / LEAPP）与真实硬件验证。
 
-### 一、 场景与利益标注及一手穿透边界
+### 一、场景与利益标注及一手穿透边界
 
 - 场景与利益标注：本文主源为 NVIDIA 在 CoRL 2026（2026-11-09）发布的官方生态主题博客，并由本工作台直连 GitHub API 交叉核验 `isaac-sim/IsaacLab`（`v3.0.0`，8,679 Stars / 4,018 Forks）与 `newton-physics/newton`（`v1.8.0`，5,968 Stars / 780 Forks）实时开源工程规格。商业激励必须前置剥离：Isaac Lab 3.0 与 Newton 虽然均采用开源协议且支持 Kit-less 轻量化运行，但两者在 GPU 内核层深度绑定 `NVIDIA Warp`（Turing 架构算力 7.5+ 及 CUDA 13.0 / PyTorch 2.11 生态）；NVIDIA 并不直接售卖通用机器人整机，其开放物理仿真栈与工业基准的商业飞轮，旨在把高频并行 RL 排练与视频转仿真算力留在自家数据中心 GPU 上，并向上游策略层（如 [GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 20 亿参数 World Action Model，简称 WAM）输送高质量合成轨迹。
 
-### 二、 物理仿真与 RL 排练核心技术栈拆解
+### 二、物理仿真与 RL 排练技术栈拆解
 
 #### 1. Isaac Lab 3.0：Agentic 环境编排与多后端解耦架构
 - 架构重构与 Kit-less 脱壳：核查 `isaac-sim/IsaacLab` `v3.0.0`（2026-10-20 发布）源码说明可见，3.0 版本引入基于工厂模式的统一任务 API，将任务逻辑与物理引擎、渲染器及可视化器完全解耦。开发者无需安装庞大臃肿的 Isaac Sim（6.2）桌面套件，仅通过 `uv run isaaclab train` 即可按需切换参数组合（如 `physics=newton_mjwarp` / `ovphysx` / `isaacsim_physx`、`renderer=newton_renderer` / `ovrtx` / `isaacsim_rtx`、`--viz newton_gl` / `viser` / `rerun` / `kit`），在内存层通过 `ProxyArray` 为 PyTorch 与 Warp 提供零拷贝 `.torch` / `.warp` 张量视图并原生支持 CUDA Graph。
@@ -54,7 +54,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 | STEEL（Skild AI + NVIDIA） | 面向接触密集型 RL 的无矩阵投影 Gauss-Seidel 刚体求解器（Newton `SolverSteel`） | 20 项标准 RL 基准几何平均吞吐达 PhysX 的 3.8×，20 任务异构混合批次最高达 13.0×，同批显存占用下降约 62% |
 | 产线早期验证（Foxconn / Siemens） | 工业制造产线与服务器装配真实场景验证 | Foxconn 将仿真与 GR00T 2 栈用于服务器制造自动化，Siemens 联合共建 VABAR 并评估工业制造用例 |
 
-### 三、 原位工程与物理口径复核（本工作台核查与推断）
+### 三、原位工程与物理口径复核（本工作台核查与推断）
 
 1. ✅ 核查一：Isaac Lab 3.0 与 Newton `v1.8.0` 时间线及开源实装口径核查（本工作台核查）
    - 经 GitHub API 实测核验，`isaac-sim/IsaacLab` `v3.0.0` 已于 2026-10-20 正式发布（锁定 Newton 1.6.1 / Warp 1.17 / Isaac Sim 6.2），而 `newton-physics/newton` `v1.8.0` 于 2026-11-11（CoRL 博客发布后第 2 天）正式合入 `SolverSteel`、无质量路由肌腱与 VBD 刚柔表面接触。两项核心代码仓均已达到可复现工程交付状态，并非远期 PPT 预告。
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 3. ⚠️ 核查三：Newton 接管软体与接触动力学对 Sim-to-Real 鸿沟的真实收敛边界（本工作台推断）
    - 在工程实践中，VBD 刚柔接触与无质量路由肌腱显著改善了线束插接、柔性织物抓取等过去在 PhysX 中极易穿透或数值爆炸的场景；但仿真中仍未直接建模真机末端常见的未知摩擦系数值漂移、电机热衰减以及线缆内部微观塑性形变记忆。Foxconn 与 Siemens 现阶段仍处于早期产线验证口径，尚未公布可审计的节拍时间（Cycle Time）、产线良率或连续无故障运行时间（MTBF），==仿真排练吞吐提升并不自动等价于真机零样本免调参上线==。
 
-### 核心观点
+### 观点
 - ==观点==：CoRL 2026 这轮仿真栈更新的实质，是 NVIDIA 借 Isaac Lab 3.0 的多后端解耦接口与 Linux Foundation 托管的 Newton 引擎，把原本各自为战的物理求解器（MuJoCo-Warp、VBD、MPM、Skild AI STEEL）和工业评测标准（DexBench、VABAR）收口为同一套「云端 GPU 仿真排练底座」；对于缺乏百万小时真机遥操作数据的本体团队，Newton + AlphaNIST 式 SGS 训练与 Video to Data 将先在物理接触仿真效率上拉平差距，而最终商业壁垒则取决于产线侧真机力触觉闭环与长程 MTBF 验证。
 
 ---

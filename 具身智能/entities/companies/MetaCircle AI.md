@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：官方代码托管组织入口
+- 定位与说明：官方代码托管组织入口
 - 关联账号与官方入口：
   - GitHub（MetaCircle AI）：[账号主页](https://github.com/MetaCircleAI) · 登记对象 `digest-publisher-316fa1a0bcf9e69bf12ae17d` — 官方代码托管组织入口
 
@@ -37,7 +37,7 @@ MetaCircle AI（中文名：元环智能）是一家聚焦神经网络计算结�
   > How fast can one H100 train a humanoid to track 129,487 human motions? — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

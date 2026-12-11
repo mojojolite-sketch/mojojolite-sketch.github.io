@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。
+- 定位与说明：跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。
 - 关联账号与官方入口：
   - News Media（Road to VR）：[机构／作者主页](https://roadtovr.com/) · 登记对象 `digest-publisher-721db58df2a8c30f6be0d079` — 跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。
 
@@ -23,7 +23,7 @@
   > John Carmack, former Oculus CTO and co-founder of id Software, announced he’s still willing to put up \$1 million of his personal money to help make VR versions of Id’s most famous retro titles—especially now that Microsoft has laid off a bulk of the studio’s employees . — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

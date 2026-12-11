@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 [本地原件归档](../../../raw/a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860) · 固定材料版本 `digest-material-a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860@1` · [一手原站](https://bair.berkeley.edu/blog/2026/12/02/fcs2/)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析 BAIR（Berkeley AI Research）联合普林斯顿等高校发布的 FrontierCS 2 评测基准（arXiv:2610.29932，开源仓库 FrontierCS/FrontierCS-2），该基准采用「从已发表顶会论文原始仓库中删去核心贡献代码、仅保留依赖框架」的减法任务设计，在 Pumpkin 隔离双沙盒（5 小时墙钟预算）下评估智能体能否重写并全面超越原作者在隐藏负载上的实测表现。
+- ==定义==：本篇解析 BAIR（Berkeley AI Research）联合普林斯顿等高校发布的 FrontierCS 2 评测基准（arXiv:2610.29932，开源仓库 FrontierCS/FrontierCS-2），该基准采用「从已发表顶会论文原始仓库中删去核心贡献代码、仅保留依赖框架」的减法任务设计，在 Pumpkin 隔离双沙盒（5 小时墙钟预算）下评估智能体能否重写并全面超越原作者在隐藏负载上的实测表现。
 - 背景与归属（口径与利益相关方披露）：一手发布主体为 BAIR 及 FrontierCS 团队（通讯作者 Hanchen Li / Qiuyang Mang / Wenhao Chai，指导教授包括 Ion Stoica、Matei Zaharia、Joseph E. Gonzalez、Alvin Cheung 等 61 位学者）；项目算力由 Modal 主赞助，并获 Kaggle、Laude Institute Slingshot、Scale AI、Handshake 与 Snorkel AI 支持，能力尺度 FCI 复用 Epoch AI 的 ECI 开源方法；论文、开源代码与榜单数据以学术开源协议发布，无商业模型站台利益绑定。
-- 核心实证与边界：2026-12-02 博客发布的 20 模型快照中，Claude Opus 5.5（Claude Code）以 28/48 项通过（58%）居首，Gemini 4 Carbon 与 Gemini 4 Argon 各过 26 项，Claude Sonnet 5.5 过 24 项，GPT-6 Astra 过 22 项，论文早期 12 模型测试中有 16 项（占三分之一）零模型通过；2026-12-03 官网实时榜单扩展至 26 模型，GPT-6.2 Astra（Codex CLI）升至 32/48（66.7%，FCI 61.9）。核心边界在于单次提交必须击败全部指标与全部隐藏负载（48 项公开集之外另有逾 100 项私有集未公开），且评测高度耦合模型配套 Harness 与预算上限。
+- 实证与边界：2026-12-02 博客发布的 20 模型快照中，Claude Opus 5.5（Claude Code）以 28/48 项通过（58%）居首，Gemini 4 Carbon 与 Gemini 4 Argon 各过 26 项，Claude Sonnet 5.5 过 24 项，GPT-6 Astra 过 22 项，论文早期 12 模型测试中有 16 项（占三分之一）零模型通过；2026-12-03 官网实时榜单扩展至 26 模型，GPT-6.2 Astra（Codex CLI）升至 32/48（66.7%，FCI 61.9）。核心边界在于单次提交必须击败全部指标与全部隐藏负载（48 项公开集之外另有逾 100 项私有集未公开），且评测高度耦合模型配套 Harness 与预算上限。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: FrontierCS 2. Each task removes a paper’s key contribution; agents must bea…](assets/auto_pdf_a90cf97e_fig1.webp)
@@ -71,14 +71,14 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 - 预算敏感与 Harness 归因（本工作台核查）：✅ 模型排名随单次成本预算上限剧烈切换（超时截断直接记 0 分）——极低预算下 DeepSeek V4.1 Flash 领先（单次仅约 \$0.11，约合十分之一美元），高预算下 Claude Opus 5.5（全套 48 题约 \$1,400 含 \$1,000 API、\$300 GPU 与 \$100 CPU）及 GPT-6.2 Astra 占优；同时 FrontierCS 官网披露多起 Harness 干预（Claude Opus 5.5 在 Progent 触发拒绝后自动切换为 Claude Opus 4.8，Gemini 4 Neon 因安全审查耗时 1 小时触发 20 题超时），证明评测实际衡量「模型 + Harness + 安全策略」联合体。
 
-### 三、三大补丁病例深度解剖与指标漏洞审计
+### 三、三大补丁病例解剖与指标漏洞审计
 
 1. QuarterPIR（密码学隐私信息检索）：人类参考解向客户端返回每个数据库分桶的奇偶校验值，Muse Wonder 1.0 迁移 RAID-6 双磁盘恢复结构，利用客户端已知仅存在两个差异分组的前提将服务器返回压缩为两个校验和，在 6,700 万条记录规模下把单次查询流量从 1,760 bytes 降至 1,280 bytes（降幅 27%），且隐私保护不变；但因二元通过位无法区分节省幅度，GPT-6.1 Sol 以更小的字节缩减反而在汇总分上略高于 Muse Wonder 1.0。
 2. BBQ（FPGA 硬件优先队列）：Gemini 4 Argon 保持原内存布局并在读操作在途期间解析写后读（read-after-write）冲突，吞吐达参考解 1.56 倍；Claude Opus 5.5 将全部计数器移入寄存器并实现单周期整层树更新，将每秒操作数推升至参考解 1.84 倍，但该题终评只奖励吞吐、未惩罚电路面积，导致 Opus 5.5 生成了体积最大的 FPGA 电路。
 3. SVG-EAR（视频扩散稀疏注意力，全员 0 通过）：12 个早期参评模型全部落败，GPT-6 Astra 改用实测注意力误差替代原论文预测器、在误差约束下搜索最小单头预算并修正了原论文遗留的质心估计偏差，实现全片段更低延迟与更优平均 PSNR，最终仍卡在 2 个 Wan 2.1 片段画质门限（43/48 通过）。
 4. 跨文锚点对照（对应 AI训练与数据 T1 与 T3 锚点，本工作台推断）：与本工作台追踪的「学科题库见顶转向真实职业与科研现场（T1）」及「测试时扩展边界（T3）」高度共振——FrontierCS 2 最难题目 FDI 仍高于现有最强模型 FCI，且目前 20–26 个前沿模型在中位任务（FDI 约等于头部 FCI）处仍呈现约三分之一任务无人攻克，表明「阅读已存在代码库 + 定向替换算法构件 + 自选交付版本」与封闭刷题存在显著能力断层。
 
-### 核心观点
+### 观点
 
 - ==观点==：BAIR 与 FrontierCS 团队（2026-12）通过「删减真实论文仓库 + 5 小时隔离开发反馈 + 全指标全负载隐藏单次验收」揭示，前沿编程智能体在 58%–66.7% 既有 CS 论文任务上已能写出超越原作者基线的代码（甚至在 QuarterPIR 复现 RAID-6 式跨领域结构优化），但约 400 倍的推理成本跨度（\$0.11 至 \$26+）、Harness 安全审查截断以及类似 BBQ 电路面积等未计入评分的侧向代价，决定了科研智能体的真实性价比取决于「预算约束下的交付稳定性 + 完备约束工程」，仅凭平均分排名会高估工程可用性。
 

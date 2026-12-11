@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：CMU 机器人研究所（RI）助理教授、Amazon FAR 研究者；面向极端动态与非线性系统的安全强化学习、敏捷控制与全身运控专家。 CMU 助理教授石冠亚（LeCAR Lab 负责人）官方 X 账号
+- 定位与说明：CMU 机器人研究所（RI）助理教授、Amazon FAR 研究者；面向极端动态与非线性系统的安全强化学习、敏捷控制与全身运控专家。 CMU 助理教授石冠亚（LeCAR Lab 负责人）官方 X 账号
 - 关联账号与官方入口：
   - arXiv Author Index（Guanya Shi）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Guanya) · 登记对象 `digest-publisher-2ec0e788e27948e4e53b54aa` — CMU 机器人研究所（RI）助理教授、Amazon FAR 研究者；面向极端动态与非线性系统的安全强化学习、敏捷控制与全身运控专家。
   - x（Guanya Shi）：[账号主页](https://x.com/GuanyaShi) · 登记对象 `digest-publisher-fefe47eaa05396cc1ddb495d` — CMU 助理教授石冠亚（LeCAR Lab 负责人）官方 X 账号
@@ -51,7 +51,7 @@
   > 【信源巡检核心摘要】 CoRL 2026 Oral 报告（Amazon FAR 联合 UC Berkeley、Stanford、CMU、HKU，项目与代码公开于 https://github.com/BrentYi/fpo）。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

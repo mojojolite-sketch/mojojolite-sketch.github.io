@@ -26,7 +26,7 @@
 
 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jeff Pu 蒲得宇 (@sssjeffpu) | [X](https://x.com/sssjeffpu) | [iPhone Air 2 and iPhone 18 Rumored to Feature…](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) | 1 | 1 | 1 | — | [查看档案](people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) |
 | Nir Klein | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Nir%20Klein.md) |
@@ -38,7 +38,7 @@
 
 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Airship AI | [Official IR](https://ir.airship.ai/)、[Official Site](https://airship.ai/) | [Airship AI Holdings, Inc. Form 8-K Exhibit 99…](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009547/airsp_ex991.htm) +1 | 1 | 2 | 1 | NASDAQ: AISP官方IR新闻稿发布源 公司主体官网 | [查看档案](companies/Airship%20AI.md) |
 | Apple | [Web](https://www.apple.com/) | [iPhone Air - Technical Specifications (Apple …](https://www.apple.com/iphone-air/specs/) | 1 | 1 | 1 | — | [查看档案](companies/Apple.md) |
@@ -51,7 +51,7 @@
 
 风险投资机构、产业基金与二级市场投资载体档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 <a id="labs"></a>
@@ -59,7 +59,7 @@
 
 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。
 
-| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
+| 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engadget | [Web](https://www.engadget.com/) | [New leaks reveal the iPhone 18e will have a r…](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) | 1 | 1 | 1 | — | [查看档案](labs/Engadget.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [iPhone Air 2 and iPhone 18 Rumored to Feature…](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) | 1 | 1 | 1 | — | [查看档案](labs/MacRumors.md) |

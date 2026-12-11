@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：Blue Owl Capital (NYSE: OWL)
+- 定位与说明：Blue Owl Capital (NYSE: OWL)
 - 关联账号与官方入口：
   - Official Site（Blue Owl Capital）：[机构／作者主页](https://www.blueowl.com/) · 登记对象 `digest-publisher-876611b45efe787c31691b53` — Blue Owl Capital (NYSE: OWL)
 
@@ -25,7 +25,7 @@
   > An auction for \$500M worth of data center debt stumbled out of the gate, and the lender is now at the door of buyers looking to make a deal. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

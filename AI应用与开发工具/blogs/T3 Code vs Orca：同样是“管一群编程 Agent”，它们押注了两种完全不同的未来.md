@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==T3 Code 与 Orca 是什么（核心定义）==：两者均定位为运行在本地或受控远程主机上的多编码代理（Coding Agents）管理层，其中 [T3 Code](https://github.com/pingdotgg/t3code) 是专注“单服务端 + 多客户端（Desktop / Web / iOS / Android）”的低延迟开源控制面（Open-Source Control Plane），通过 Git worktree 与统一权限模型驱动用户已有代理订阅；[Orca](https://orca.dev/docs/agents/native-chat) 是试图整合结构化 Chat UI、原生 CLI 终端、Monaco 编辑器、内置浏览器与任务编排的“代理开发环境”（ADE, Agent Development Environment）。两者在多代理调度链路中均把 [Pi](https://pi.dev/) 作为底层编码代理接入，并与 [Herdr](https://herdr.dev/) 所代表的轻量级终端守护进程路线形成直接对照。
+- ==T3 Code 与 Orca 是什么（定义）==：两者均定位为运行在本地或受控远程主机上的多编码代理（Coding Agents）管理层，其中 [T3 Code](https://github.com/pingdotgg/t3code) 是专注“单服务端 + 多客户端（Desktop / Web / iOS / Android）”的低延迟开源控制面（Open-Source Control Plane），通过 Git worktree 与统一权限模型驱动用户已有代理订阅；[Orca](https://orca.dev/docs/agents/native-chat) 是试图整合结构化 Chat UI、原生 CLI 终端、Monaco 编辑器、内置浏览器与任务编排的“代理开发环境”（ADE, Agent Development Environment）。两者在多代理调度链路中均把 [Pi](https://pi.dev/) 作为底层编码代理接入，并与 [Herdr](https://herdr.dev/) 所代表的轻量级终端守护进程路线形成直接对照。
 - 背景与归属：T3 Code 由 Ping Labs 旗下实体 T3 Tools, Inc. 开发并开源（源代码采用 MIT 协议，但 T3 Code 名称、标识与图标由 TRADEMARK.md 保留商标权），README 明确声明不转售模型 token、不向开发者兜售订阅。Orca 由位于旧金山、获 Y Combinator 投资的 Stably AI 推出，桌面端（macOS / Windows / Linux）免费开源，同时配套 Plugins 生态、Enterprise 企业版及 Android 移动端。对照对象 Herdr 采用 Apache 2.0 协议开源（含 herdr-app、herdr-core 与 Herdr TUI）；Pi 由 Earendil Inc. 与 Mario Zechner 等贡献者以 MIT 协议开源（pi.dev 域名由 exe.dev 捐赠）。
-- 核心实证与边界：一手官方仓库与文档核实了四款工具的协议范围与功能覆盖边界——T3 Code 原生适配 10 个明确列名的编码代理及任意 ACP（Agent Client Protocol）代理，内置 4 档权限模式与桌面端原生模块进程隔离；Orca 的结构化 Chat UI 覆盖 19 类代理（含 Claude Code、Codex、Pi、OMP、Cursor CLI、Antigravity 等），CLI 编排支持嵌套子 worker（Nested worker depth 默认 4 层）与 1 至 60 分钟心跳（默认 5 分钟），但 `Orchestration` 面板与开关文档明确标注处于 Experimental 实验状态且 UI 面板暂不可用，旧版 `orca orchestration run`、`run-stop`、`coordinator-start` 与 `coordinator-stop` 命令已退役无实际效果；Herdr 官网展示画廊已收录 312 个布局与 576 个 mod（来自 533 位用户）；Pi 已发布 Pi 1.0 与 Pi Durable，支持 15 家以上模型提供商与 4 种运行模式。信息披露边界：T3 Tools 与 Stably AI 均未公开月活留存（MAU / DAU）、企业版商业收入或 T3 Connect / 远程中继的带宽运维成本；此外，部分外部讨论中提及的 DEV Community 与 Flavio Copes 博文未附带完整原始链接，本分析全部直接基于上述四方 GitHub 与官网一手文档。
+- 实证与边界：一手官方仓库与文档核实了四款工具的协议范围与功能覆盖边界——T3 Code 原生适配 10 个明确列名的编码代理及任意 ACP（Agent Client Protocol）代理，内置 4 档权限模式与桌面端原生模块进程隔离；Orca 的结构化 Chat UI 覆盖 19 类代理（含 Claude Code、Codex、Pi、OMP、Cursor CLI、Antigravity 等），CLI 编排支持嵌套子 worker（Nested worker depth 默认 4 层）与 1 至 60 分钟心跳（默认 5 分钟），但 `Orchestration` 面板与开关文档明确标注处于 Experimental 实验状态且 UI 面板暂不可用，旧版 `orca orchestration run`、`run-stop`、`coordinator-start` 与 `coordinator-stop` 命令已退役无实际效果；Herdr 官网展示画廊已收录 312 个布局与 576 个 mod（来自 533 位用户）；Pi 已发布 Pi 1.0 与 Pi Durable，支持 15 家以上模型提供商与 4 种运行模式。信息披露边界：T3 Tools 与 Stably AI 均未公开月活留存（MAU / DAU）、企业版商业收入或 T3 Connect / 远程中继的带宽运维成本；此外，部分外部讨论中提及的 DEV Community 与 Flavio Copes 博文未附带完整原始链接，本分析全部直接基于上述四方 GitHub 与官网一手文档。
 
 > 口径与利益披露：T3 Code（Ping Labs / T3 Tools）、Orca（Stably AI）、Herdr 与 Pi 的功能描述及设计主张均来自各自官方开源仓库与产品文档。Ping Labs 强调非 token 转售立场但严格保留商业商标权；Stably AI 作为 Y Combinator 支持的商业公司，在开源 ADE 文档外同步运营 Plugins 与 Enterprise 产品线，对其“100 % 开箱即用”体验与多代理编排成熟度的陈述需结合 Experimental 标注审慎评估。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. T3 Code：事件溯源控制面与极速跨端遥控
 
@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 | 分叉、回滚与编排 | 单文件 `/tree` 分叉与定制 Compaction，无内置多代理 | `hc run --bg` + `hc send` CLI 互调汇报，重启不恢复代理 | 事件溯源 `Orchestrator`/`EventSink` + 协调式隐藏 ref 回滚 | `/fork` 与 `/btw` 分叉、24h 限额自动续跑 + Experimental DAG |
 | 可定制与许可边界 | TS 扩展 + `/reload` 热自改；MIT 开源 | `~/.config/herdr-app/` 全明文供代理改 UI；Apache 2.0 | 强调统一性能与固定控制面；MIT 源码但严格保留商标权 | 内置 Monaco/Browser/Design Mode/Linear/Jira；开源+商业版 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，T3 Code 与 Orca 针对“管一群编程代理”做出了截然相反的架构押注——T3 Code 把自己削薄为确定性的事件溯源控制面，把代码编辑、浏览器与复杂编排留给外部工具链，换取 100 % 一致的多端审批与低帧率损耗体验；Orca 则押注代理开发需要“终端之外的完整工作台”，试图以可逆的 Chat/CLI 双表面与内置编辑器、浏览器、工单流承接所有上下文，但其核心卖点之一的 DAG 多代理编排目前仍处于 Experimental 命令行阶段。对于已经习惯 Pi 的极简内核与 Herdr 的轻终端自定制的用户而言，若痛点集中在“多台机器开 worktree 后需要流畅的桌面/手机统一审批与可回滚检查点”，T3 Code 迁移摩擦最小；若需要的是在同一窗口内用结构化 UI 排队插话、开分支提问并顺手在按 worktree 隔离的浏览器里用 Design Mode 改前端，Orca 才值得引入其更高的界面与配置复杂度。
 

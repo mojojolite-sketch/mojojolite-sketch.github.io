@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：David Senra official website 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者
+- 定位与说明：David Senra official website 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者
 - 关联账号与官方入口：
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口
@@ -62,7 +62,7 @@
   > Vlad Tenev is the co-founder and CEO of Robinhood. He was born in Bulgaria in 1987 and moved to the US at age five, a few years before hyperinflation wiped out his grandparents' savings. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

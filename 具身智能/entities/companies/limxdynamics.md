@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：开源 FluxVLA Engine 与机器人软件栈仓库 开源具身模型与数据集发布入口 真机全自主长时程演示与产品发布频道
+- 定位与说明：开源 FluxVLA Engine 与机器人软件栈仓库 开源具身模型与数据集发布入口 真机全自主长时程演示与产品发布频道
 - 关联账号与官方入口：
   - github（limxdynamics (GitHub)）：[账号主页](https://github.com/limxdynamics) · 登记对象 `digest-publisher-e0944f5918c5ac4d83308f02` — 开源 FluxVLA Engine 与机器人软件栈仓库
   - huggingface（limxdynamics (Hugging Face)）：[账号主页](https://huggingface.co/limxdynamics) · 登记对象 `digest-publisher-7d83e653b1fe3f321f0c9649` — 开源具身模型与数据集发布入口
@@ -31,7 +31,7 @@ LimX Dynamics（逐际动力）成立于 2022 年 1 月、总部位于深圳南�
   > LimX Dynamics is a robotics company advancing Physical AI with general-purpose robots. Our products include the humanoid robots LimX Oli and LimX Luna, as well as the modular-design robot TRON series. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

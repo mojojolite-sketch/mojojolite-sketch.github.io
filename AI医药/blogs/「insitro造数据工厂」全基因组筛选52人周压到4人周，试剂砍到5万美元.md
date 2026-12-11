@@ -25,18 +25,18 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/413502782e9432d29a02c2c4c0025fe871f5a76945932e51ab68dd22bf6f2d1b) · 固定材料版本 `digest-material-413502782e9432d29a02c2c4c0025fe871f5a76945932e51ab68dd22bf6f2d1b@1` · [一手原站](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) · [触发线索（无尽前沿 Endless Frontier）](https://mp.weixin.qq.com/s/zlO9JHCnhvtYnu9cQTBbTg)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==insitro POSH 细胞数据工厂是什么（核心定义）==：AI 制药公司 insitro 自 2018 年搭建的高通量湿实验与自监督视觉数据工厂，基于 Pooled Optical Screening in Human cells（[CellPaint-POSH](https://www.nature.com/articles/s41467-025-66778-6)）将单池混合 CRISPR 基因敲除、原位测序（ISS/SBS）与显微镜高内涵表型绑定，为 `Virtual Human™` 与 `TherML™` 提供因果扰动训练语料。
+- ==insitro POSH 细胞数据工厂是什么（定义）==：AI 制药公司 insitro 自 2018 年搭建的高通量湿实验与自监督视觉数据工厂，基于 Pooled Optical Screening in Human cells（[CellPaint-POSH](https://www.nature.com/articles/s41467-025-66778-6)）将单池混合 CRISPR 基因敲除、原位测序（ISS/SBS）与显微镜高内涵表型绑定，为 `Virtual Human™` 与 `TherML™` 提供因果扰动训练语料。
 - 背景与归属：主源为 insitro 创始人 Daphne Koller 与 Max Salick 在官方专栏 [Deep Phenotype](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) 发布的工程复盘（2026-11-05），辅以团队发表于 [Nature Communications](https://www.nature.com/articles/s41467-025-66778-6)（2025-12-16）的方法学论文、四份 2026 年官方公告及 [Nature Reviews Drug Discovery](https://www.nature.com/articles/s41573-026-01496-2)（2026-08-07）外照摘要；口径与利益披露——insitro 累计融资 \$750M+ 至 ~\$800M、合作收入约 \$140M–\$150M，专栏与新闻稿均服务于研发进展披露与 BD 叙事，NRDD 作者亦披露多起药企顾问/持股关联。
-- 核心实证与边界：可验证产线基准全部测自永生化 `A549-Cas9` 单层细胞——条码效率均值由 34% 经 SPC 稳态提至 47% 再突破 71%，全基因组筛选降至 4 FTE-weeks / 10 块板 / \$50,000（原 52 人周 / \$200,000），`CP-DINO 1640` 在 124 基因验证达 StringDB AU-ROC 0.83。实证边界在于：（1）仍有约 29% A549 细胞未读出，神经长轴突与 3D 肝细胞多层生长尚未解决；（2）iALDE 分割精度缺少测试集规模；（3）临床管线尚未入人体，且 NRDD 全文受订阅付费墙限制仅获摘要与图注（认为 AI 制药临床验证仍有限）。
+- 实证与边界：可验证产线基准全部测自永生化 `A549-Cas9` 单层细胞——条码效率均值由 34% 经 SPC 稳态提至 47% 再突破 71%，全基因组筛选降至 4 FTE-weeks / 10 块板 / \$50,000（原 52 人周 / \$200,000），`CP-DINO 1640` 在 124 基因验证达 StringDB AU-ROC 0.83。实证边界在于：（1）仍有约 29% A549 细胞未读出，神经长轴突与 3D 肝细胞多层生长尚未解决；（2）iALDE 分割精度缺少测试集规模；（3）临床管线尚未入人体，且 NRDD 全文受订阅付费墙限制仅获摘要与图注（认为 AI 制药临床验证仍有限）。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Fig. 1: Overview and development of POSH platform.](assets/auto_web_41350278_fig1.webp)
 ![原站图表 · Fig. 2: Computational pipeline and QC of POSH platform.](assets/auto_web_41350278_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 建库架构、POSH 光学混合筛选流与分子实验栈
 - 因果生物数据缺口：生物学缺少可由第一性原理生成的训练语料，insitro 自 2018 年起构建干湿一体平台，用 POSH 替代高成本单孔阵列筛选（Arrayed）与高通量转录组 Perturb-seq / FACS-based CRISPR（或 MAUDE 类分选）。在混合池中，单细胞（cell）取代培养孔（well）成为独立样本单元（N），单细胞光学成像采集成本较其他高内涵单细胞测序低约 100 倍。
@@ -77,7 +77,7 @@ origin_domain: "journal"
 | 成像采集、分割与质控覆盖 | 商业软件 + Cellpose（6–12 个月标注） | Pyxscope 流式采图（>95% 影像）；Pyxcell 整孔拼接 | iALDE 标注降 >50 倍（约 1 个月）；Agentic QC 覆盖 >80 倍（82% 一致） | iALDE 精度数字缺测试集明细；复杂神经元/3D 肝细胞分割仍难 |
 | 表型表征与迁移能力 | CellStats 手工特征 | ImageNet-DINO 迁移特征 | CP-DINO 1640 + 10 细胞 MIL；PERISCOPE 检出 2,812 扰动（2.5× CellProfiler） | Nat. Commun. 2025，A549 训练集迁移至外部体外培养细胞库 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，insitro 这篇平台复盘的核心工程启示在于把「活细胞变异与光机化学耦合」下的统计过程控制（SPC）与软件流控做成了可复利的基础设施，这构成了单纯购买高通量仪器或套用公开视觉模型难以短时间追平的经验壁垒；然而在投资与科学评估中，必须将「A549 细胞系上的体外数据产能」与「复杂疾病人体临床兑现」严格拆开——当前 71%–78.8% 的条码回收率与 4 人周/\$50,000 的全基因组成本基准均来自永生化 A549 细胞，向 3D 肝细胞和长轴突神经元迁移时的转录本信号衰减、实例分割瓶颈以及约 29% 未读出细胞的潜在偏差仍有待披露，在 AI 制药全行业临床验证仍然单薄的背景下，2026-09 新任 CMO 到位后核心肝病管线于 2027 年初启动的首次人体试验及 AstraZeneca / BMS 合作推进节奏，才是验证 Virtual Human™ 飞轮能否真正提高临床成药率的关键检验点。
 

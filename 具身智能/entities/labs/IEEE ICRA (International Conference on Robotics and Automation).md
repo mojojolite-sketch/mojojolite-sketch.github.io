@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：IEEE-RAS 官方主站入口（复用既有登记对象 digest-publisher-1ddb4126535dae22b2a84620 与主体档案实体）。
+- 定位与说明：IEEE-RAS 官方主站入口（复用既有登记对象 digest-publisher-1ddb4126535dae22b2a84620 与主体档案实体）。
 - 关联账号与官方入口：
   - 机构官网 · 同行评议论文集（IEEE ICRA (International Conference on Robotics and Automation)）：[机构／作者主页](https://www.ieee-ras.org/) · 登记对象 `digest-publisher-1ddb4126535dae22b2a84620` — IEEE-RAS 官方主站入口（复用既有登记对象 digest-publisher-1ddb4126535dae22b2a84620 与主体档案实体）。
 
@@ -23,7 +23,7 @@
   > The paper must be transferred within 270 days of acceptance. Authors may not request any acceleration or delay of the review process based on these time windows. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

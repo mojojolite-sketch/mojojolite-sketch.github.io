@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：UC Berkeley 一作作者检索
+- 定位与说明：UC Berkeley 一作作者检索
 - 关联账号与官方入口：
   - arxiv（Qiuyang Mang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) · 登记对象 `digest-publisher-aa46665b58f7a886848759b1` — UC Berkeley 一作作者检索
 
@@ -23,7 +23,7 @@
   > Can LLM agents make contributions to frontier computer science R&D? We introduce FrontierCS 2, a benchmark of 48 open-ended tasks. We take a paper and the code its authors released and delete the paper's contribution. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

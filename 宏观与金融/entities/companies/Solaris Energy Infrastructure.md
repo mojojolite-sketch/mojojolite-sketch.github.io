@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - 机构官网（Solaris Energy Infrastructure）：[机构／作者主页](https://www.solaris-energy.com/) · 登记对象 `digest-publisher-c0e827302cccd371770a4a4b`
 
@@ -42,7 +42,7 @@
   > Solaris Energy Infrastructure, Inc. Q3 2026 Form 10-Q filed 2026-11-06 for the period ended September 30, 2026, detailing segment results and the closing of its \$1.25B 7.000% Senior Notes due 2032 offering. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

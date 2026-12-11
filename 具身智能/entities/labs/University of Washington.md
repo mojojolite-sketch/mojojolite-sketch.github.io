@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：华盛顿大学联合研究机构
+- 定位与说明：华盛顿大学联合研究机构
 - 关联账号与官方入口：
   - Official Site（University of Washington）：[机构／作者主页](https://www.washington.edu/) · 登记对象 `digest-publisher-8a98feb6a408f9a1383c2aeb` — 华盛顿大学联合研究机构
 
@@ -34,7 +34,7 @@
   > Abstract: Vision-language-action (VLA) models pair a vision-language backbone with an action head, but in closed-loop control the backbone sits on the control-critical path: while it computes, the robot keeps moving, so each executed action is conditioned on an increasingly stale observation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

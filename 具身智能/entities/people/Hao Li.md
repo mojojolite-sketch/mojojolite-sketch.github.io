@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Ropedia Xperience 2 第一作者兼 Project Lead
+- 定位与说明：Ropedia Xperience 2 第一作者兼 Project Lead
 - 关联账号与官方入口：
   - arXiv（Hao Li）：[作者索引](https://arxiv.org/search/?query=Hao+Li&searchtype=author) · 登记对象 `digest-publisher-cc4b64be6e28dad21075966a` — Ropedia Xperience 2 第一作者兼 Project Lead
 
@@ -20,7 +20,7 @@
 
 - 这篇感觉很吊，可以和Maxinsight的工程文做个对比，看看双方的路线定义和取舍
 
-> 导读核心结论：Ropedia Xperience 2 是什么（核心定义）：Ropedia Xperience 2（arXiv:2611.17060）是面向物理 AI 的「环境（Environments） × 行为（Behaviors）联合采集与统一米制坐标系复用」基础设施，利用手持 LiDAR 3D 扫描仪（HESAI KOSMO）与自研头戴全局快门四目相机（HOMIE Gen2）同步采获可配准的三维场景与人类第一视角行为流，并经 Real-to-Sim、Human-Robot Retar…
+> 导读要点：Ropedia Xperience 2 是什么（核心定义）：Ropedia Xperience 2（arXiv:2611.17060）是面向物理 AI 的「环境（Environments） × 行为（Behaviors）联合采集与统一米制坐标系复用」基础设施，利用手持 LiDAR 3D 扫描仪（HESAI KOSMO）与自研头戴全局快门四目相机（HOMIE Gen2）同步采获可配准的三维场景与人类第一视角行为流，并经 Real-to-Sim、Human-Robot Retar…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -56,7 +56,7 @@
   > Large foundation models such as GPT-6 Astra and Claude Fable 5.1 have recently been shown to control robots directly from visual observations. They nevertheless remain brittle on long-horizon, contact-rich tasks in real-world environments. Further progress depends on two complementary resources: demonstrations of human behavior that supervise how tasks are performed, and interactive environments in which policies can be rolled out, evaluated, and improved in closed loop. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

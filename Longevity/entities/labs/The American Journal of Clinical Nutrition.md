@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：美国营养学会官方临床营养学期刊 Peer-reviewed nutrition journal
+- 定位与说明：美国营养学会官方临床营养学期刊 Peer-reviewed nutrition journal
 - 关联账号与官方入口：
   - Official Site（The American Journal of Clinical Nutrition）：[机构／作者主页](https://ajcn.nutrition.org/) · 登记对象 `digest-publisher-19d48127b81d859a7d5ccb33` — 美国营养学会官方临床营养学期刊
   - journal（The American Journal of Clinical Nutrition）：[机构／作者主页](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) · 登记对象 `digest-publisher-b8ecaa775b371ce675ec60f6` — Peer-reviewed nutrition journal
@@ -68,7 +68,7 @@
   > Title: Meta-regression analysis of the effects of dietary cholesterol intake on LDL and HDL cholesterol. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

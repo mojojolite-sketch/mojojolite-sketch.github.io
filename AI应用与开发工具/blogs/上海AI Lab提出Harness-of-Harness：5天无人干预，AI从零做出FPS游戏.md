@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 [本地原件归档](../../../raw/4b5ed331910953c87142a936ddf6ce2e1b9a54579812c92bc2268546262153ed) · 固定材料版本 `digest-material-4b5ed331910953c87142a936ddf6ce2e1b9a54579812c92bc2268546262153ed@1` · [一手原站](https://arxiv.org/abs/2609.01481) · [触发线索（PaperWeekly）](https://mp.weixin.qq.com/s/wsLcCvkGFISGQA-owigZYQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Harness-of-Harness（HoH）是什么（核心定义）==：一种面向长程自主软件开发的元层多 Agent 编排框架，在不修改底层编码 Agent Harness（Codex CLI、OpenCode、Pi Coding Agent）与模型权重的前提下，将开发流程组织为持续迭代的「规划-编码-测试（Project Planner — Developer — QA Tester）」闭环，并在轮次边界显式传递软件工件状态与执行证据状态，以解决多日无人类干预开发中的需求遗忘、功能回归、停滞与过早宣告完成问题。
+- ==Harness-of-Harness（HoH）是什么（定义）==：一种面向长程自主软件开发的元层多 Agent 编排框架，在不修改底层编码 Agent Harness（Codex CLI、OpenCode、Pi Coding Agent）与模型权重的前提下，将开发流程组织为持续迭代的「规划-编码-测试（Project Planner — Developer — QA Tester）」闭环，并在轮次边界显式传递软件工件状态与执行证据状态，以解决多日无人类干预开发中的需求遗忘、功能回归、停滞与过早宣告完成问题。
 
 - 背景与归属：该研究工作由上海人工智能实验室（Shanghai Artificial Intelligence Laboratory）完成，论文《Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement》于 2026 年 9 月 1 日提交至 arXiv（2609.01481），全部 9 位作者署名上海人工智能实验室，闫浩扬（Haoyang Yan，上海人工智能实验室博士生）、Min-Le Su、Hangfan Zhang、Zhanhao Li 为共同第一作者，胡舒悦（Shuyue Hu）等为资深署名作者；官方代码、开发轨迹与演示制品托管于 GitHub（github.com/Flesymeb/HarnessOfHarness）及项目主页（flesymeb.github.io/HarnessOfHarness）。场景与利益相关说明：该成果属于科研机构围绕 Agent Harness 工程协议的基础研究，与同团队此前聚焦修改 Harness 自身规则的 Self-Harness（arXiv:2606.09498）形成路线互补；框架本身保持底座中立，但评测与案例运行依赖外部模型（GPT-5.5、GPT-5.6-Sol、DeepSeek-V4-Pro、MiniMax-M3），Fusepoint 实战额外挂载了 Godot MCP 与美术/UI 技能。
 
-- 核心实证与边界：在 GameCraft-Bench（分层抽样 45 任务）、FrontierSWE（15 任务：4 Implementation、9 Performance、2 Research）与 ProgramBench 三项基准上，HoH@3 相对各自裸 Harness（Vanilla）取得平均 52.25% 的相对提升，单项最高提升 82.86%（Pi + MiniMax-M3 在 FrontierSWE Dominance 上由 35% 升至 64%）；FrontierSWE 10 轮扩展中，Codex + GPT-5.5（high）的 Dominance 从第 3 轮 39.33% 升至第 10 轮 72.67%（第 9 轮峰值 76.00%，Vanilla 基线 27.33%）；受控预算下，HoH@2（5.67M tokens，64.84 分）优于 3 轮 Vanilla Continuation（6.33M tokens，58.24 分）。实证边界方面，基准实验限于 3–10 轮中等周期，论文未对文件系统渐进披露与专用记忆模块做定量对照消融；5 天 70 轮构建 FPS 游戏 Fusepoint 的多日实测以静态冻结的 PRD 为前提，运行期间人工需介入恢复网络与 API 额度中断，截断至第 70 轮时仍有 16 个遗留 issue 未关闭。
+- 实证与边界：在 GameCraft-Bench（分层抽样 45 任务）、FrontierSWE（15 任务：4 Implementation、9 Performance、2 Research）与 ProgramBench 三项基准上，HoH@3 相对各自裸 Harness（Vanilla）取得平均 52.25% 的相对提升，单项最高提升 82.86%（Pi + MiniMax-M3 在 FrontierSWE Dominance 上由 35% 升至 64%）；FrontierSWE 10 轮扩展中，Codex + GPT-5.5（high）的 Dominance 从第 3 轮 39.33% 升至第 10 轮 72.67%（第 9 轮峰值 76.00%，Vanilla 基线 27.33%）；受控预算下，HoH@2（5.67M tokens，64.84 分）优于 3 轮 Vanilla Continuation（6.33M tokens，58.24 分）。实证边界方面，基准实验限于 3–10 轮中等周期，论文未对文件系统渐进披露与专用记忆模块做定量对照消融；5 天 70 轮构建 FPS 游戏 Fusepoint 的多日实测以静态冻结的 PRD 为前提，运行期间人工需介入恢复网络与 API 额度中断，截断至第 70 轮时仍有 16 个遗留 issue 未关闭。
 
 ### 架构机制与五条工程原则
 针对长程开发中的需求遗忘、功能回归、开发停滞与提前宣告完成四类失效，HoH 固定模型与底层 Harness，以确定性 Runtime 在共享工作区上顺序调度三角色并严格隔离权限：
@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 本工作台判断：当底座编码模型跨过基本可用阈值后，长程自主软件开发的最高投入产出比杠杆位于外部组织协议层。HoH@2 以 5.67M tokens 击败 6.33M tokens 的 3 轮 Vanilla 续跑，且 OpenCode 组经编排反超 Codex 裸基线，表明单纯拉长上下文与无约束续跑已触及效率瓶颈，HoH-lite 所代表的「单写者 + 冻结快照 QA + 双状态索引」是工程团队可立即落地的低门槛升级路径。其商业适用边界同样清晰：直接适配具备静态冻结 PRD 与自动化渲染/测试契约的异步绿地项目（游戏原型、独立工具、有完整隐藏测试套的后端模块重建）；对于需求高频变动、依赖跨团队隐性契约且缺乏低误报黑盒探针的企业级存量核心系统，3 轮均耗 8.41M tokens 的成本与多日级周期叠加 21%（17/81）的回归复发率会放大验证失真风险，因此该架构应部署为异步原型与独立子系统生产线。
 
-### 核心观点
+### 观点
 - ==观点==：在基础编码模型跨过可用阈值后，长程自主开发的决定性增量来自外部元编排协议。上海人工智能实验室的 Harness-of-Harness（HoH）在不更改底层 Harness 与模型权重的前提下，通过「单写者开发—冻结快照独立验收—双状态增量规划」在三基准取得 52.25% 平均相对提升，并以更低 Token 消耗击败多轮续跑，确立了元编排协议优先于单纯上下文拉长的工程路线。
 - ==观点==：HoH 的商业落地象限严格限定于「需求静态冻结 + 验收信号自动化可观测」的异步绿地构建（游戏原型、独立应用与有完备测试契约的模块重建），定位为异步原型生产线；在企业级存量研发中，黑盒验收探针构建成本与多轮算力开销（3 轮均耗 8.41M tokens）构成硬约束。
 - 可观测推翻条件：① 若在 FrontierSWE 15 项任务或同类长程工程基准上，下一代单线程模型在同等 <=6M tokens 预算下的无外挂续跑（Vanilla Continuation）10 轮 Dominance 与 GameCraft-Bench 总分追平或反超 HoH@3（分差收窄至 3 个百分点以内），则外部元编排协议的架构杠杆判断被证伪；② 若公开后续实测表明 HoH 在动态变更 PRD 的企业级存量代码库中，无需人工定制新验收探针即可将回归重开率从 Fusepoint 的 20.99%（17/81）压低至 5% 以下且单任务总耗用降至 3M tokens 以内，则其仅限静态绿地场景的商业边界判断须修正。

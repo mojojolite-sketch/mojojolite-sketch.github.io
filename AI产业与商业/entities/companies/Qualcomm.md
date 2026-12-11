@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Qualcomm 官方网站与新闻中心
+- 定位与说明：Qualcomm 官方网站与新闻中心
 - 关联账号与官方入口：
   - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d` — Qualcomm 官方网站与新闻中心
 
@@ -43,7 +43,7 @@
   > Qualcomm Official 6G & Modem-RF Releases (2026) 1. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

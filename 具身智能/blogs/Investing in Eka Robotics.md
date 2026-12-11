@@ -27,15 +27,15 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/72f6e21a179dcdbb9e32e3def7f66cba65c57c0cf232935d8802f4e52a989b81) · 固定材料版本 `digest-material-72f6e21a179dcdbb9e32e3def7f66cba65c57c0cf232935d8802f4e52a989b81@1` · [一手原站](https://a16z.com/investing-in-eka-robotics/)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Eka Robotics 是什么（核心定义）==：Eka Robotics 是一家总部位于美国马萨诸塞州剑桥（Cambridge, Massachusetts）的灵巧物理智能公司，通过将视觉-力-动作（Vision-Force-Action，VFA）模型与定制力感知机械手协同设计（Co-Design），并在物理仿真器中运行大规模强化学习（Reinforcement Learning，RL），专门解决工业制造、电子装配与物流分拣中易碎品抓取、防滑调控及接触密集型插入（Contact-Rich Manipulation）的通用性-性能缺口。
+- ==Eka Robotics 是什么（定义）==：Eka Robotics 是一家总部位于美国马萨诸塞州剑桥（Cambridge, Massachusetts）的灵巧物理智能公司，通过将视觉-力-动作（Vision-Force-Action，VFA）模型与定制力感知机械手协同设计（Co-Design），并在物理仿真器中运行大规模强化学习（Reinforcement Learning，RL），专门解决工业制造、电子装配与物流分拣中易碎品抓取、防滑调控及接触密集型插入（Contact-Rich Manipulation）的通用性-性能缺口。
 - 背景与归属：本文核心材料来自 Andreessen Horowitz（a16z）普通合伙人 Raghu Raghuram 与合伙人 Yoko Li 于 2026-10-20 联合署名的官方投资备忘录 [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/)（同步发布于 [a16z Substack](https://www.a16z.news/p/investing-in-eka-robotics) 9,518 字符全文），并结合 [Eka Robotics 官网](https://www.ekarobotics.com/) 披露快照。Eka Robotics 由 MIT CSAIL 副教授 Pulkit Agrawal（Improbable AI Lab 负责人，专攻传感器运动学习与力感知 sim-to-real 控制）与 UC Berkeley Soft Actor-Critic（SAC）共同提出者、前 Google DeepMind 研究员 Tuomas Haarnoja 联合创立；a16z 在本轮中担任 Series A 领投/联合领投方。
-- 核心实证与边界：在实验室上料（induction）与料箱拣选（bin-picking）基准测试中，Eka Robotics 报告系统最高吞吐达每小时 1,500 次抓取（约人类速度的 2.5 倍），对 1 kg 以内物体的抓取成功率超过 95%（95 % 以上），并演示了对鸡蛋、覆盆子等易碎物体、光滑工业零件及连接器插入任务的操作。边界与待核验缺口如下：（1）1,500 次/小时与 >95% 成功率均来自实验室环境，a16z 在备忘录中明确指出能否在完整工业生产班次中持续维持该性能仍是下一阶段考验；（2）公司尚未公开定制力感知机械手传感器构成、单套硬件 BOM 成本、真实制造与电子装配产线连续 8 小时以上完整生产班次的无故障稼动率与报错率，以及跨 SKU 换型的工程集成周期；（3）a16z Substack 原文仅确认领投 Series A，未披露融资金额与估值；库内快照引述的 TechCrunch 与 PitchBook 等第三方报道所称 F-Prime Capital 联合领投、\$150M A 轮融资、约 \$1.45B 投后估值及此前 Obvious Ventures 与 E14 Fund 参与的约 \$11M 种子轮，仍待公司官方成交公告或 SEC Form D 核验。
+- 实证与边界：在实验室上料（induction）与料箱拣选（bin-picking）基准测试中，Eka Robotics 报告系统最高吞吐达每小时 1,500 次抓取（约人类速度的 2.5 倍），对 1 kg 以内物体的抓取成功率超过 95%（95 % 以上），并演示了对鸡蛋、覆盆子等易碎物体、光滑工业零件及连接器插入任务的操作。边界与待核验缺口如下：（1）1,500 次/小时与 >95% 成功率均来自实验室环境，a16z 在备忘录中明确指出能否在完整工业生产班次中持续维持该性能仍是下一阶段考验；（2）公司尚未公开定制力感知机械手传感器构成、单套硬件 BOM 成本、真实制造与电子装配产线连续 8 小时以上完整生产班次的无故障稼动率与报错率，以及跨 SKU 换型的工程集成周期；（3）a16z Substack 原文仅确认领投 Series A，未披露融资金额与估值；库内快照引述的 TechCrunch 与 PitchBook 等第三方报道所称 F-Prime Capital 联合领投、\$150M A 轮融资、约 \$1.45B 投后估值及此前 Obvious Ventures 与 E14 Fund 参与的约 \$11M 种子轮，仍待公司官方成交公告或 SEC Form D 核验。
 
 > 口径与利益披露：核心技术判断与基准数据源自领投机构 Andreessen Horowitz（a16z）发布的投资备忘录及被投方 Eka Robotics 官网披露，发布方与标的之间存在直接股权投资与利益绑定；a16z 亦在原文末尾声明该通讯仅作信息参考、不构成投资建议且未对第三方链接信息作独立准确性背书。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 纯视觉/语言模型在接触密集操作中的物理瓶颈
 
@@ -73,7 +73,7 @@ Eka Robotics 采用物理仿真器中的大规模强化学习（Reinforcement Le
 | 硬件复杂度取舍 | 软硬协同简化传感驱动，避免复刻数千生物末梢 | 专用夹具与末端执行器，跨件换型需重新集成 | 堆叠高密度仿生指尖传感器会推高布线、成本与故障率 |
 | 当前实证状态 | 实验室上料/拣选达 1,500 次/小时、>95% 成功率（<=1 kg） | 高确定性大批量产线成熟，非结构化物料难以落地 | 部分场景展现任务泛化，长尾纠偏与工业节拍待突破 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Eka Robotics 的核心竞争力在于把定制力感知硬件、VFA 策略模型与物理仿真大规模 RL 的失败恢复训练绑定为统一闭环，直击接触密集操作中纯视觉盲区与遥操作数据缺口；但目前公开性能仍停留在实验室 1,500 次/小时与 >95% 成功率（<=1 kg）阶段，连续 8 小时以上真实产线班次的无故障稼动率、跨 SKU 换型集成周期、硬件 BOM 成本以及 \$150M 融资/\$1.45B 估值的官方成交文件均尚未落地验证，现阶段宜将其归类为「高确定性技术团队主导、工业产线经济性仍待真实班次验证」的触力控仿真 RL 核心样本持续追踪。
 

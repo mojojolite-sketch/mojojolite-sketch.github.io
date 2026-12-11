@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。
+- 定位与说明：由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。
 - 关联账号与官方入口：
   - Official Site（MoonBit）：[机构／作者主页](https://www.moonbitlang.com/) · 登记对象 `digest-publisher-a0eed806fad4007332091d66` — 由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。
 
@@ -42,7 +42,7 @@
   > This repository contains the Office CLI, its integration library, and the document engines they use. Modules have independent package identities; moon.work connects the nine modules for local development. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》
 

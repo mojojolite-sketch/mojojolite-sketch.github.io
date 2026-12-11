@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Anthropic 1.7 GW 燃机排产槽位承接与 AI 算力自建电力架构（核心定义）==：Anthropic 通过直接受让开发商 OnePWR Solutions 在卡特彼勒（Caterpillar）预锁定的 1.7 GW 重型燃气发电设备排产槽位与 EPC 安装权，在不并购开发商实体的前提下绕过 2029–2030 年的设备交付排队与中间商融资瓶颈，与 xAI 分级采购移动/H 级/航改燃机、Alphabet 整平台收购 Intersect Power 共同构成 AI 算力跨越电网并网阻塞的三类表后供电（BTM）资本化路径。
 - 背景与归属：核心一手信源包括 Anthropic, PBC（拟纳斯达克代码 ANT）于 2026-11-02 向美国 SEC 提交的 Form S-1/A 招股说明书（数据截至 2026-09-30）、英国《金融时报》（FT，2026-11-08）关于 34 亿美元交易的披露、Caterpillar Inc.（NYSE: CAT）/ OnePWR Solutions / Vero3 联合新闻稿（2026-03）、SpaceX Form S-1 招股书及 Q3 2026 Form 10-Q、美国联邦贸易委员会（FTC）2026-05 并购早结通知与 Solaris Energy Infrastructure（NYSE: SEI）披露、韩国斗山能源（Doosan Enerbility）2025-10 至 2026-10 官方公告、FTAI Aviation Ltd.（NASDAQ: FTAI）2026-07-22 供货公告与 Q3 2026 财报，以及 Alphabet Inc.（NASDAQ: GOOGL）与 Intersect Power 并购公告（Cleary Gottlieb 任法律顾问）。以上文件分别服务于 IPO 发行、上市公司披露及商业化背书，各披露方均具备凸显产能锁定与订单规模的商业动机。
-- 核心实证与边界：量化层面，Anthropic 斥资 \$3.4B（\$2,000/kW）承接 1.7 GW 卡特彼勒机组，规模约等于 Caterpillar 2026 年 Q3 Power Generation 分部营收的 99%，但仅占 Anthropic 总承诺 \$895.4B 的 0.38%、未来 12 个月现金义务 \$69.8B 的 4.87% 与流动资金池 \$146.6B 的 2.32%；xAI/SpaceX 同步落地 \$2.8B 直接燃机承诺、逾 \$1.008B 收购 New APR Energy LLC（>1.0–1.1 GW）、12 台 380 MW 斗山 DGT6-300H S2（4.56 GW 单循环 / >6.8 GW 联合循环）与 1 GW FTAI Mod-1（约 40 台 × 25 MW）；Alphabet 则以 \$4.75B 现金加承债收购 Intersect Power。实证边界方面：（1）Anthropic 1.7 GW 订单中往复式内燃机（Cat G3520 / CG260）与工业燃气轮机（Solar Turbines Titan 130 / 250 / 350）的精确台数配比、最终州/郡选址及天然气支线供气协议尚未公开；（2）FTAI Aviation 合资公司 J&F Power Systems 的 \$1.465B 主供货协议及超 100 台订单在官方公告中隐去客户实名，xAI 1 GW 份额的批次交付排期与单台租买价格未在 SEC 10-Q 中单列；（3）380 MW 斗山 DGT6-300H S2 在 xAI 下单时尚无商运小时数，且 Oracle Project Jupiter 已出现 17 英里天然气管道审批延期至 2027-02 并引发不可抗力与银行贷款 BWIC 折价抛售。
+- 实证与边界：量化层面，Anthropic 斥资 \$3.4B（\$2,000/kW）承接 1.7 GW 卡特彼勒机组，规模约等于 Caterpillar 2026 年 Q3 Power Generation 分部营收的 99%，但仅占 Anthropic 总承诺 \$895.4B 的 0.38%、未来 12 个月现金义务 \$69.8B 的 4.87% 与流动资金池 \$146.6B 的 2.32%；xAI/SpaceX 同步落地 \$2.8B 直接燃机承诺、逾 \$1.008B 收购 New APR Energy LLC（>1.0–1.1 GW）、12 台 380 MW 斗山 DGT6-300H S2（4.56 GW 单循环 / >6.8 GW 联合循环）与 1 GW FTAI Mod-1（约 40 台 × 25 MW）；Alphabet 则以 \$4.75B 现金加承债收购 Intersect Power。实证边界方面：（1）Anthropic 1.7 GW 订单中往复式内燃机（Cat G3520 / CG260）与工业燃气轮机（Solar Turbines Titan 130 / 250 / 350）的精确台数配比、最终州/郡选址及天然气支线供气协议尚未公开；（2）FTAI Aviation 合资公司 J&F Power Systems 的 \$1.465B 主供货协议及超 100 台订单在官方公告中隐去客户实名，xAI 1 GW 份额的批次交付排期与单台租买价格未在 SEC 10-Q 中单列；（3）380 MW 斗山 DGT6-300H S2 在 xAI 下单时尚无商运小时数，且 Oracle Project Jupiter 已出现 17 英里天然气管道审批延期至 2027-02 并引发不可抗力与银行贷款 BWIC 折价抛售。
 
 > 口径与利益披露：本梳理严格基于 SEC 法定申报文件（Anthropic Form S-1/A、SpaceX Form S-1/10-Q）、FTC 审查通知、FT 商业披露及 Caterpillar、Doosan Enerbility、FTAI Aviation、Alphabet 官方公告；招股书及供应商新闻稿对在手订单与产能爬坡通常采取乐观口径，部分设备明细、交易对手实名及管道许可进度因商业保密未予披露。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Anthropic \$3.4B 槽位承接结构与 Form S-1/A 四层算力承诺
 
@@ -91,7 +91,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 | OpenAI / Oracle / SoftBank | SB Energy 俄亥俄 10 GW 园区 + Oracle × Bloom Energy SOFC | 8 GW-IT 租约配 9.2 GW 规划燃机；Project Jupiter 2.45 GW（1.2 GW 固约）SOFC | 2027–2030 年分阶段并网/离网交付 | Green Chile 17 英里供气管道延至 2027-02 触发不可抗力与 \$500M BWIC 折价抛售 |
 | Crusoe | 采购 ProEnergy 航空发动机翻新燃机（PE6000） | 650 MW（13 台 × 50 MW GE CF6-80C2 核心） | 2027 年交付德州 Abilene Lancium / Stargate 园区 | Neocloud 高杠杆资产负债表对信贷利差收缩敏感 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，AI 实验室直接向下游设备商锁定乃至抢购上游燃气机组排产槽位，本质上是利用自身强流动性资产负债表替代高杠杆开发商承担尾款信用风险，从而把 2029–2030 年的外部供应链排期重新拉回 2026–2028 年交付窗口。当 \$213.8B 的第三方机房承诺因开发商融资受阻而带有高度不确定性、且高杠杆 Neocloud 在 2026 年 11 月市场冲击中融资成本骤升时，Anthropic 以流动性池的 2.32%（\$3.4B）买断 1.7 GW 卡特彼勒既定槽位、xAI 容忍 380 MW 斗山 S2 零商运小时数并采用航空发动机改燃机、Alphabet 全资收编 Intersect Power 并网团队，分别对应“槽位信用替代”“容忍 FOAK 换交付时间”与“重资产团队内化”三种分工选择，但三条路径的最终瓶颈已从设备制造转向天然气支线管道审批（如 Project Jupiter 案例）与跨区电网成本分摊监管（如 AWS Talen 案）。
 

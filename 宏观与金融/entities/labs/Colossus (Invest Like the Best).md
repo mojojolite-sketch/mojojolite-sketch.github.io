@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Colossus 音频研究矩阵
+- 定位与说明：Colossus 音频研究矩阵
 - 关联账号与官方入口：
   - Podcast Site（Colossus (Invest Like the Best)）：[机构／作者主页](https://colossus.com/) · 登记对象 `digest-publisher-b0f65163fe29bd344b71079c` — Colossus 音频研究矩阵
 
@@ -30,7 +30,7 @@
   > Vulcan Materials: Rock On - Colossus Loading Search Podcasts Invest Like the Best Business Breakdowns Founder’s Field Guide Joys of Compounding Founders 50X Magazine Newsletter About Us Sponsors Subscribe Log in Copyright © 2026 Colossus. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

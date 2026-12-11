@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8) · 固定材料版本 `digest-material-e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8@1` · [一手原站](https://arxiv.org/abs/2611.37854v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/kuPzuoctuGFo19P4i87lRg)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==ALV 是什么（核心定义）==：ALV（Action-Language-Vision）是一套面向人形机器人的自底向上全身智能框架，将传统从视觉到动作的策略训练顺序倒置为动作（Action）→ 语言（Language）→ 视觉（Vision），先基于物理跟踪器验证可执行的轨迹构建四流残差量化动作词表，再训练支持流式重规划的语言条件流匹配扩散策略，最后通过门控交叉注意力与少量遥操作数据迁移至视觉条件全身控制。
+- ==ALV 是什么（定义）==：ALV（Action-Language-Vision）是一套面向人形机器人的自底向上全身智能框架，将传统从视觉到动作的策略训练顺序倒置为动作（Action）→ 语言（Language）→ 视觉（Vision），先基于物理跟踪器验证可执行的轨迹构建四流残差量化动作词表，再训练支持流式重规划的语言条件流匹配扩散策略，最后通过门控交叉注意力与少量遥操作数据迁移至视觉条件全身控制。
 - 背景与归属：论文 [arXiv:2611.37854](https://arxiv.org/html/2611.37854v1) 发布于 2026 年 11 月 27 日，由清华大学（Tsinghua University）、北京大学（Peking University）与银河通用（Galbot）联合发表，共 10 位作者（Zhuo Cao、Yingsheng Zhang、Zekun Qi、Xuchuan Chen、Zekai Li、Dairu Liu、Ruixi Yu、Luyang Niu、He Wang、Li Yi，其中 He Wang 与 Li Yi 为末位及通讯作者），配套公开了 [ALV 项目主页](https://galaxygeneralrobotics.github.io/alv/) 与 [GalaxyGeneralRobotics/ALV](https://github.com/GalaxyGeneralRobotics/ALV) 官方仓库。
-- 核心实证与边界：在 Action 阶段，ALV RVQ 在 638 bits / 80 ms 行码率下取得 2.53 × 10⁻³ rad 关节 MAE，在 Noitom 测试集编解码-跟踪闭环回环中执行 MPJPE 为 12.08 mm（因果解码器 ALV RVQ-L3 为 12.78 mm，基准真值直接跟踪为 12.01 mm）。在 Language 阶段，ALV 在 Noitom 测试集取得 FID 0.088 与 R@3 90.4%，在 100 N 随机推力下 5 倍时长开环最大跌倒率为 0.0%，跨越 Humanoid-GPT、SONIC 与 ScaleBFM 三种跟踪器 5 倍时长成功率维持在 98.4%–100.0%（1 倍时长为 99.1%–100 %）；经转换感知后训练的 ALV-L-S 在 SwitchBench 周期性/中断指令切换规则成功率分别为 40.0% / 48.8%（基础版 ALV-L 为 26.6% / 35.8%）。在 Vision 阶段，基于语言阶段运动先验初始化的策略在 HumanoidArena 七项任务总体成功率达 79.0%（随机初始化 62.4%），在 SIMPLE 九任务四难度共 360 个回合中完成 239/360（66.4%，随机初始化 165/360），并在 Unitree G1 真机四项家务单任务各 5 次测试中合计完成 15/20 次（同数据微调的 GR00T N1.7 动作头为 10/20 次）。实验与开放边界方面：其一，[GalaxyGeneralRobotics/ALV](https://github.com/GalaxyGeneralRobotics/ALV) 目前仅以 Apache 2.0 协议开源 Action 分词器与 Language 阶段（ALV-L / ALV-L-S）代码，Vision 阶段后训练管线（HumanoidArena、SIMPLE 与真机家务控制）未随本次发布公开，且自采 2,530 小时人体动捕数据与 11.1 小时物理 Unitree G1 遥操作数据未提供下载；其二，SwitchBench 的指令切换起始响应间隔（周期模式 1.22 s、中断模式 0.80 s）仅在仿真 Humanoid-GPT 时钟下测得，论文 Appendix C.5 明确注明物理 Unitree G1 真机上的切换起始延迟（onset latency）未在该基准中实测；其三，物理 Unitree G1 四项家务（Table S11）均为单任务独立微调且每项仅测试 5 次，未报告跨任务统一策略、未见物体泛化或多随机种子方差。
+- 实证与边界：在 Action 阶段，ALV RVQ 在 638 bits / 80 ms 行码率下取得 2.53 × 10⁻³ rad 关节 MAE，在 Noitom 测试集编解码-跟踪闭环回环中执行 MPJPE 为 12.08 mm（因果解码器 ALV RVQ-L3 为 12.78 mm，基准真值直接跟踪为 12.01 mm）。在 Language 阶段，ALV 在 Noitom 测试集取得 FID 0.088 与 R@3 90.4%，在 100 N 随机推力下 5 倍时长开环最大跌倒率为 0.0%，跨越 Humanoid-GPT、SONIC 与 ScaleBFM 三种跟踪器 5 倍时长成功率维持在 98.4%–100.0%（1 倍时长为 99.1%–100 %）；经转换感知后训练的 ALV-L-S 在 SwitchBench 周期性/中断指令切换规则成功率分别为 40.0% / 48.8%（基础版 ALV-L 为 26.6% / 35.8%）。在 Vision 阶段，基于语言阶段运动先验初始化的策略在 HumanoidArena 七项任务总体成功率达 79.0%（随机初始化 62.4%），在 SIMPLE 九任务四难度共 360 个回合中完成 239/360（66.4%，随机初始化 165/360），并在 Unitree G1 真机四项家务单任务各 5 次测试中合计完成 15/20 次（同数据微调的 GR00T N1.7 动作头为 10/20 次）。实验与开放边界方面：其一，[GalaxyGeneralRobotics/ALV](https://github.com/GalaxyGeneralRobotics/ALV) 目前仅以 Apache 2.0 协议开源 Action 分词器与 Language 阶段（ALV-L / ALV-L-S）代码，Vision 阶段后训练管线（HumanoidArena、SIMPLE 与真机家务控制）未随本次发布公开，且自采 2,530 小时人体动捕数据与 11.1 小时物理 Unitree G1 遥操作数据未提供下载；其二，SwitchBench 的指令切换起始响应间隔（周期模式 1.22 s、中断模式 0.80 s）仅在仿真 Humanoid-GPT 时钟下测得，论文 Appendix C.5 明确注明物理 Unitree G1 真机上的切换起始延迟（onset latency）未在该基准中实测；其三，物理 Unitree G1 四项家务（Table S11）均为单任务独立微调且每项仅测试 5 次，未报告跨任务统一策略、未见物体泛化或多随机种子方差。
 
 > 口径与利益披露：该研究由清华大学、北京大学与商业具身智能企业银河通用（Galbot）联合完成，训练依赖自采 2,530 小时动捕数据与 11.1 小时 Unitree G1 遥操作数据；仿真基准 HumanoidArena 与 SIMPLE 的部分外部基线分数引自对应官方榜单或前人论文，真机测试仅在小样本单任务微调设定下与 GR00T N1.7 动作头做同数据对照。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 三阶段倒置范式与工程动机
 
@@ -80,7 +80,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | Vision 人形控制 (HumanoidArena) | ALV vs 同 VLM 随机初始化 / WB-WAM | 语言-动作 DiT 主干迁移 vs 从零初始化动作头 | 总成功率 79.0% (AFR 3.8%) vs 62.4% (AFR 5.5%)；WB-WAM 为 81.9% |
 | Vision 仿真与真机 (SIMPLE / 物理 G1) | ALV vs 随机初始化 / Ψ0 / GR00T N1.7 head | 运动先验迁移；真机同数据单任务微调各 5 次 | SIMPLE 总计 239/360 vs 随机 165/360（Ψ0 单/多任务 245/360 与 167/360）；真机 15/20 vs GR00T N1.7 动作头 10/20 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，ALV 的核心工程贡献在于将“全身跟踪器物理可执行性”从后验筛选指标前移为动作潜空间的构造约束，并通过四流 RVQ 词表与有界前瞻重规划，在未改变底层全身跟踪器接口的前提下显著压低了长程扰动跌倒率并提升了少样本 VLA 迁移上限（HumanoidArena +16.7 个百分点、SIMPLE +74 个回合）；但在商业与工程落地验证上，该框架仍有三项关键缺口待后续公开数据补齐——Vision 阶段后训练管线及 2,530 小时动捕/11.1 小时遥操作数据尚未开源导致端到端视觉复现受阻，SwitchBench 真机指令切换延迟尚无实测，且物理 G1 仅完成单任务 5 次试运行的窄样本对比，不足以直接外推至跨任务统一视觉策略的泛化能力。
 

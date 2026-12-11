@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 • 联合地平线提出 Ego4WAM，建立第一视角人类操作数据三层金字塔与多维度闭环评测体系。
+- 定位与说明：• 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 • 联合地平线提出 Ego4WAM，建立第一视角人类操作数据三层金字塔与多维度闭环评测体系。
 - 关联账号与官方入口：
   - 机构官网（Fudan Vision and Learning Lab）：[机构／作者主页](https://fudan-vl.github.io/) · 登记对象 `digest-publisher-0e57bd6acb128d563fd76b3b` — • 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 • 联合地平线提出 Ego4WAM，建立第一视角人类操作数据三层金字塔与多维度闭环评测体系。
 
@@ -40,7 +40,7 @@
   > PRIMARY SOURCE ARCHIVAL DOSSIER Paper Title: Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning? — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》
 

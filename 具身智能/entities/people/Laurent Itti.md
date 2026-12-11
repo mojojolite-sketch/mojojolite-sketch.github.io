@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：USC 计算机科学教授，NEI R61EY037527 / NSF 2318101 项目负责人。
+- 定位与说明：USC 计算机科学教授，NEI R61EY037527 / NSF 2318101 项目负责人。
 - 关联账号与官方入口：
   - arXiv Author Index（Laurent Itti）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Itti%2C+Laurent) · 登记对象 `digest-publisher-af734c5f12b82c90d3464e40` — USC 计算机科学教授，NEI R61EY037527 / NSF 2318101 项目负责人。
 
@@ -36,7 +36,7 @@
   > (a) Prior LLM-core planners rely only on the current RGB-D view and textual action history, often misjudging progress and getting distracted by irrelevant objects. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

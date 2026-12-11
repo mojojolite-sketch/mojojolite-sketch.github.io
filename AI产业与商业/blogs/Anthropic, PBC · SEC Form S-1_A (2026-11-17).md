@@ -25,7 +25,7 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/e55e7ded77faa005ae6ba4ab8e3bbd654e41d5431a0afc5a7bef27a6bbfa1615) · 固定材料版本 `digest-material-e55e7ded77faa005ae6ba4ab8e3bbd654e41d5431a0afc5a7bef27a6bbfa1615@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
 
-- ==核心结论==：Anthropic, PBC（CIK 0002130357，File No. 333-299633）于 2026-11-17 提交的 [SEC Form S-1/A Amendment No. 3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 维持 \$70.00–\$78.00/股发行区间（中位数 \$74.00）与 825,000,000 股 Class A 基础发行规模（Nasdaq 代码 ANT），叠加 \$260 亿 Class N 七大芯片及云供应商同步私募，合并预计净募资 \$846 亿（含全额绿鞋 \$937 亿）；文件同时将 9M26 营收 \$332.42 亿、GAAP 营业亏损 -\$12.60 亿（-4%）与 Non-GAAP 经调整营业利润 +\$40.81 亿（12%）的科目错位、约 \$9,009 亿（\$900.9B）表外算力采购与租赁承诺，以及 Class F 单股锁死 50.1% 总投票权、LTBT Class T 选任董事会多数席位的五重股权架构固化为上市定价法定基准。
+- ==结论==：Anthropic, PBC（CIK 0002130357，File No. 333-299633）于 2026-11-17 提交的 [SEC Form S-1/A Amendment No. 3](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) 维持 \$70.00–\$78.00/股发行区间（中位数 \$74.00）与 825,000,000 股 Class A 基础发行规模（Nasdaq 代码 ANT），叠加 \$260 亿 Class N 七大芯片及云供应商同步私募，合并预计净募资 \$846 亿（含全额绿鞋 \$937 亿）；文件同时将 9M26 营收 \$332.42 亿、GAAP 营业亏损 -\$12.60 亿（-4%）与 Non-GAAP 经调整营业利润 +\$40.81 亿（12%）的科目错位、约 \$9,009 亿（\$900.9B）表外算力采购与租赁承诺，以及 Class F 单股锁死 50.1% 总投票权、LTBT Class T 选任董事会多数席位的五重股权架构固化为上市定价法定基准。
 - 口径与利益：本件为 Anthropic, PBC 依据 1933 年《证券法》向 [SEC EDGAR（CIK 0002130357）](https://www.sec.gov/edgar/browse/?CIK=0002130357) 提交的定价前法定注册文件（由 Dario Amodei、Daniela Amodei、CFO Krishna Rao 等签署），属发行人及承销团路演收官阶段的法定披露，具有明确发行护航激励；其中管理层重点展示的 12% Non-GAAP 经调整营业利润率剔除了 \$33 亿股权激励费用及上市调整项，与 9M26 GAAP 营业亏损 -4% 及 -\$1,040.39 亿 GAAP 净亏损（含 -\$943.24 亿可转债/SAFE 公允价值重估）须分口径对照。
 - 本工作台交叉档案：[主体档案：Anthropic](../entities/companies/Anthropic.md) · [主体档案：OpenAI](../entities/companies/OpenAI.md) · [主体档案：Akamai](../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Akamai.md) · [Anthropic IPO 路演纪要与 PPT 拆解](Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md) · [Form S-1/A Amendment No. 2 算力与循环注资拆解](../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/Anthropic%2C%20PBC%20%E5%90%91%20SEC%20%E6%8F%90%E4%BA%A4%20Form%20S-1_A%20%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%88IPO%20%E5%AE%9A%E4%BB%B7%20%2470%E2%80%93%2478%EF%BC%8C%E4%BB%A3%E7%A0%81%20ANT%EF%BC%89.md)
 
@@ -68,7 +68,7 @@ origin_domain: "sec"
 
 → 对照结论：Anthropic 选择用 \$260 亿供应链股权绑定与四芯片可移植调度把算力占比从 653% 压至 56.6%，使其成为全球首家将超大规模算力承诺（\$9,009 亿）与企业按量变现能力完整晒在 SEC 招股书账本上的前沿模型公司；但 56.6% 的全口径算力刚性成本与 PBC 双重受控架构，决定了其公开市场定价无法套用传统轻资产软件估值。
 
-### 核心观点
+### 观点
 - ==观点==：SEC Form S-1/A Amendment No. 3 确认 Anthropic 在路演收官阶段未上调 \$70.00–\$78.00 定价区间，选择以约 13 倍 9M26 年化收入（\$443 亿年化口径；对应 \$9,161 亿–\$1.02 万亿基础市值）的务实估值锁定 \$846 亿净募资与 \$2,127 亿备考现金池。其核心壁垒在于以 \$260 亿上游供应商股权绑定与跨 Trainium/TPU/NVIDIA/AMD 软件调度层持续压缩算力占比，但在按 43% 全口径算力毛利折算的背景下，上市后前 12 个月的核心估值张力在于渠道分成激增（9M26 达 \$55.29 亿）与 \$9,009 亿表外履约义务能否被企业级按量调用放量完全消化。
 
 ---

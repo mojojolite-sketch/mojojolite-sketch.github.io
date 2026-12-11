@@ -31,11 +31,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==VFlash 是什么（核心定义）==：VFlash 是面向具身操作与自动驾驶等物理 AI（Physical AI）任务的通用视觉规划并行解码框架，通过核心算法 Flash Primitive Decoding（FPD）将边界框、变长 2D/3D 轨迹及单帧稠密 3D 点运动作为完整几何原语进行单次前向并行生成并跳过逐 token 一致性核对直接接受，从而打破自回归视觉语言模型（AR VLM）逐坐标串行解码的吞吐与空间精度瓶颈（详细设计见 [VFlash 技术报告与官方项目页](https://research.nvidia.com/labs/lpr/vflash/)）。
+- ==VFlash 是什么（定义）==：VFlash 是面向具身操作与自动驾驶等物理 AI（Physical AI）任务的通用视觉规划并行解码框架，通过核心算法 Flash Primitive Decoding（FPD）将边界框、变长 2D/3D 轨迹及单帧稠密 3D 点运动作为完整几何原语进行单次前向并行生成并跳过逐 token 一致性核对直接接受，从而打破自回归视觉语言模型（AR VLM）逐坐标串行解码的吞吐与空间精度瓶颈（详细设计见 [VFlash 技术报告与官方项目页](https://research.nvidia.com/labs/lpr/vflash/)）。
 - 背景与归属：由 NVIDIA LPR（Learning and Perception Research）与 GEAR 实验室领衔，联合 Johns Hopkins University、Hong Kong Polytechnic University（HKPolyU）、Purdue University 及 The University of Hong Kong（HKU）团队共同发布，核心作者包括 Yu-Cheng Chou、Shihao Wang、Jin Huang、Linxi "Jim" Fan、Jan Kautz、Zhiding Yu 等（Johan Bjorck、Zhiqi Li、Ruijie Zheng 等共同参与）。
-- 核心实证与边界：在 3D 机器人轨迹预测（InternA1、AgiBot、MolmoBot）上相对同底座 4B AR 模型将平均位移误差（ADE）降低 18%–61%，并在 MolmoSpaces 仿真基准上将 Cosmos-Predict2.5 衍生世界动作模型（WAM）平均成功率从原生基线 62.6%（AR 规划为 61.0%）提升至 70.2%；在 Jetson AGX Thor（SM110）与 DGX Spark（GB10，SM121）上实现机器人视觉规划解码阶段 12.0 倍提速、端到端推理流水线 5.1–5.2 倍提速（3,552.7 ms 降至 703.3 ms），自动驾驶（NAVSIM、Waymo）解码阶段实现 19.2–48.8 倍提速、端到端提速 2.6–5.7 倍。边界约束在于：12–49 倍提速仅统计解码子阶段，且评测中声明长度的 Tool-Call JSON 为预置提供、未计入图像 CPU I/O 与反 token 化耗时；在无 AR 回退保护的 Dense200 密集检测上纯并行直接接受会导致 Mean F1 跌落约 20 个百分点（39.09% 对 AR 60.10%）；全部下游控制与驾驶评测均在仿真器（MolmoSpaces、LIBERO-PRO）或离线数据集（NAVSIM、Waymo）完成，尚未开展真实物理机器人接触密集型任务或实车闭环独立验证；且论文标注的 [NVlabs/Eagle Embodied 代码入口](https://github.com/NVlabs/Eagle/tree/main/Embodied) 目前仅含前序工作 LocateAnything（ECCV 2026）及 LocateAnything-3B 权重，VFlash 4B 具身底座权重、537M 扩散草稿器（Drafter）权重与定制修改的 TensorRT-Edge-LLM 0.9.0/0.10.1 C++ 运行时插件均未正式开源。
+- 实证与边界：在 3D 机器人轨迹预测（InternA1、AgiBot、MolmoBot）上相对同底座 4B AR 模型将平均位移误差（ADE）降低 18%–61%，并在 MolmoSpaces 仿真基准上将 Cosmos-Predict2.5 衍生世界动作模型（WAM）平均成功率从原生基线 62.6%（AR 规划为 61.0%）提升至 70.2%；在 Jetson AGX Thor（SM110）与 DGX Spark（GB10，SM121）上实现机器人视觉规划解码阶段 12.0 倍提速、端到端推理流水线 5.1–5.2 倍提速（3,552.7 ms 降至 703.3 ms），自动驾驶（NAVSIM、Waymo）解码阶段实现 19.2–48.8 倍提速、端到端提速 2.6–5.7 倍。边界约束在于：12–49 倍提速仅统计解码子阶段，且评测中声明长度的 Tool-Call JSON 为预置提供、未计入图像 CPU I/O 与反 token 化耗时；在无 AR 回退保护的 Dense200 密集检测上纯并行直接接受会导致 Mean F1 跌落约 20 个百分点（39.09% 对 AR 60.10%）；全部下游控制与驾驶评测均在仿真器（MolmoSpaces、LIBERO-PRO）或离线数据集（NAVSIM、Waymo）完成，尚未开展真实物理机器人接触密集型任务或实车闭环独立验证；且论文标注的 [NVlabs/Eagle Embodied 代码入口](https://github.com/NVlabs/Eagle/tree/main/Embodied) 目前仅含前序工作 LocateAnything（ECCV 2026）及 LocateAnything-3B 权重，VFlash 4B 具身底座权重、537M 扩散草稿器（Drafter）权重与定制修改的 TensorRT-Edge-LLM 0.9.0/0.10.1 C++ 运行时插件均未正式开源。
 
 > 口径与利益披露：本报告与项目页由 NVIDIA 研究团队（LPR 与 GEAR 实验室）及合作高校发布；实测硬件平台（Jetson AGX Thor、DGX Spark、H100 80 GB）及底层推理运行时（[NVIDIA/TensorRT-Edge-LLM](https://github.com/NVIDIA/TensorRT-Edge-LLM)）均属 NVIDIA 自研生态栈，论文致谢 NVIDIA TSE 团队协助 TensorRT 部署，并披露写作与代码开发过程中使用了生成式 AI 辅助工具（所有技术结论与实验数据由作者核验承担）。
 
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.10 · Figure 4: VFlash latency across different downstream tasks on Jetson Thor, DGX Spark…](assets/auto_pdf_eb02a247_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 底座模型与 Flash Primitive Decoding（FPD）架构
 
@@ -82,7 +82,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | Qwen-Drive-1.0 (4B) | Qwen3.5-4B 串行生成文本推理 + 1.04B 流匹配规划头 | 自回归推理模式（贪心解码） | Thor Waymo 总计 1,381.3 ms（解码 749.7 ms）；H100 180.3 ms | NAVSIM RL 90.7 PDMS，Waymo RL 7.91 RFS（代表纯文本推理型驾驶 VLM 上限） |
 | VFlash (FPD，本工作) | 文本用 16-token 块；原语经 Tool Call 声明长度后由 537M 草稿器单次前向并行生成 | 跳过逐 token 目标一致核对，通过结构化几何校验直接接受（边界框叠置信度 guard 回退）+ 1 次缓存/特征前向 | Thor MolmoSpaces 总计 703.3 ms（解码 258.2 ms，12.0×）；Waymo 总计 774.0 ms（解码 78.3 ms，41.6×）；H100 136.6 ms | 3D 轨迹 ADE 降 18%–61%，MolmoSpaces WAM 成功率升至 70.2%，NAVSIM 90.7 PDMS，Waymo 7.86 RFS |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，VFlash 打破具身 VLM 视觉规划延迟与精度天花板的核心原因，在于利用几何原语的先验结构用确定性格式与空间校验取代了与自回归目标的逐 token 一致性核对（类似 Jev 等 System-1 模型将连续决策转为确定性类型化输出的工程范式），使 537M 非因果草稿器能够脱离 AR 的序列漂移直接拟合标注真值，但当前 12–49 倍解码加速仍建立在预置 Tool-Call 边界长度与专用坐标词表之上，在开放长文本混合多目标检测（需回退 AR）以及真实物理机器人接触控制与实车闭环场景中的稳健性仍有待开源代码释放与跨本体真机测试验证。
 

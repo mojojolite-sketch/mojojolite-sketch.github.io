@@ -26,9 +26,9 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/bebd2b5d3c9a62deb8be80e7f5258dccf12de1a8e67a86d9b087f57d2e9e6ee3) · 固定材料版本 `digest-material-bebd2b5d3c9a62deb8be80e7f5258dccf12de1a8e67a86d9b087f57d2e9e6ee3@1` · [一手原站](https://sequoiacap.com/podcast/google-s-ai-infrastructure-chief-amin-vahdat-on-the-physics-economics-of-frontier-ai)
 
-## 核心观点
+## 观点
 - ==观点==：AI基建竞争已转向整座数据中心在真实故障下的goodput交付，长时间Agent正同步推高CPU、存储与网络需求。
-- ==核心定义==：goodput指扣除硬件故障、检查点恢复与等待损耗后，Frontier AI系统真正完成任务的每瓦有效算力产出。
+- ==定义==：goodput指扣除硬件故障、检查点恢复与等待损耗后，Frontier AI系统真正完成任务的每瓦有效算力产出。
 - 背景与归属：场景与利益归属Google Fellow兼AI基础设施CTO Amin Vahdat在Sequoia访谈；利益披露其主导TPU全栈，偏重协同设计叙事。
 
 ## 十万卡集群 goodput 与 TPU 软硬件协同边界

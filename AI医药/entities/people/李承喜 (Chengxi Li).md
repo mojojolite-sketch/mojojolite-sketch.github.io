@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：浙江大学化学工程与生物工程学院「百人计划」研究员、博导，2018-2022年于MIT Bradley L. Pentelute与Stephen L. Buchwald实验室从事博士后研究，杭州肽为生物（Peptway）创始人兼首席科学家。
+- 定位与说明：浙江大学化学工程与生物工程学院「百人计划」研究员、博导，2018-2022年于MIT Bradley L. Pentelute与Stephen L. Buchwald实验室从事博士后研究，杭州肽为生物（Peptway）创始人兼首席科学家。
 - 关联账号与官方入口：
   - 浙江大学个人主页（李承喜 (Chengxi Li)）：[机构／作者主页](https://person.zju.edu.cn/chengxili) · 登记对象 `digest-publisher-35cf5015b6715a976b2f62eb` — 浙江大学化学工程与生物工程学院「百人计划」研究员、博导，2018-2022年于MIT Bradley L. Pentelute与Stephen L. Buchwald实验室从事博士后研究，杭州肽为生物（Peptway）创始人兼首席科学家。
 
@@ -42,7 +42,7 @@
   > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
 

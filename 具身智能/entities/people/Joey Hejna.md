@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 斯坦福大学ILIAD实验室博士研究员（导师Dorsa Sadigh）。 • Re-Mix第一作者、Octo核心贡献者，专注于大规模机器人模仿学习数据配比优化与偏好强化学习（CPL）。
+- 定位与说明：• 斯坦福大学ILIAD实验室博士研究员（导师Dorsa Sadigh）。 • Re-Mix第一作者、Octo核心贡献者，专注于大规模机器人模仿学习数据配比优化与偏好强化学习（CPL）。
 - 关联账号与官方入口：
   - 个人学术主页（Joey Hejna）：[机构／作者主页](https://jhejna.github.io/) · 登记对象 `digest-publisher-f2945a462a53f668b37cf3e7` — • 斯坦福大学ILIAD实验室博士研究员（导师Dorsa Sadigh）。 • Re-Mix第一作者、Octo核心贡献者，专注于大规模机器人模仿学习数据配比优化与偏好强化学习（CPL）。
 
@@ -36,7 +36,7 @@
   > Cross-Referenced Primary Robotics & VLM Data Mixture Papers in Workbench: 1. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《不靠堆砌数据，让机器人看懂真实物理世界 | 招商局狮子山人工智能实验室发布「…》
 

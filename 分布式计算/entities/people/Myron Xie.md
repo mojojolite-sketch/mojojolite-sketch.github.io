@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt》第一作者（合著 Ivan Chiam）。
+- 定位与说明：SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt》第一作者（合著 Ivan Chiam）。
 - 关联账号与官方入口：
   - SemiAnalysis Author（Myron Xie）：[账号主页](https://semianalysis.com/myron-xie/) · 登记对象 `digest-publisher-85f81d27f33f427d87078e7f` — SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt》第一作者（合著 Ivan Chiam）。
 
@@ -28,7 +28,7 @@
 
 - 收录这个
 
-> 导读核心结论：核心结论：SemiAnalysis（Myron Xie、Ivan Chiam，2026-11-13）在《Accelerator Model Update》中全面下修 2027–2030E 全球 AI 加速卡资本开支与新增功耗预测：名义加速卡资本开支在 2027E/2028E/2029E/2030E 分别下修 19% / 28% / 41% / 40%（2028E 由 \$1,054B 降至 \$758B，2030E 由 \$1,531B 降至 \$923B），新增算力功耗 2030E…
+> 导读要点：核心结论：SemiAnalysis（Myron Xie、Ivan Chiam，2026-11-13）在《Accelerator Model Update》中全面下修 2027–2030E 全球 AI 加速卡资本开支与新增功耗预测：名义加速卡资本开支在 2027E/2028E/2029E/2030E 分别下修 19% / 28% / 41% / 40%（2028E 由 \$1,054B 降至 \$758B，2030E 由 \$1,531B 降至 \$923B），新增算力功耗 2030E…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -49,7 +49,7 @@
   > We revise down our forecast of AI chip/server shipments, spend, and power demand across our forecast horizon, with forecasts more significantly impacted from 2028 to 2030. This is via a combination of lower volumes, pricing reductions, and moderating power-per chip assumptions for future accelerator programs in 2029 and 2030. — PDF p.2
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

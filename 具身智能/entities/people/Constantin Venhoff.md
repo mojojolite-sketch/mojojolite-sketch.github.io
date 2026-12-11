@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -23,7 +23,7 @@ Constantin Venhoff 为物理 AI 可解释性研究实验室 World Mechanics 联�
 > When it came to suturing, two things kept appearing together: a needle holder and tissue being closed. Either of these things could help the model label a clip correctly as “suturing” - but if it only learned to recognize the instrument, it could miss the action of suturing with different equipment.
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

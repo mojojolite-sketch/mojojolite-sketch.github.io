@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Machenta VDA（Vision-Demo-Action）是什么（核心定义）==：英国具身智能初创公司 Machenta 发布的即时机器人学习（Instant Robot Learning）基础模型，完全在物理仿真中训练（零真实世界像素训练数据），将视觉图像流与单次任务示范（替代传统自然语言指令）共同作为条件输入，以元学习目标训练端到端闭环动作预测能力，使机器人在未见过的物体、构型与本体上仅凭一次示范即可零微调执行新任务。
 - 背景与归属：核心一手来源为 [Introducing Instant Robot Learning](https://machenta.com/blog/instant-robot-learning)（Machenta 官方博客，2026年10月27日发布）与共同领投方 Creandum 合伙人 Kathi Wilhelm 撰写的 [Backing Machenta: the era of Instant Robot Learning](https://creandum.com/stories/backing-machenta/)（2026年10月26日发布）。Machenta 衍生自帝国理工学院（Imperial College London）Robot Learning Lab（6 年单次/上下文学习研究积淀），由该实验室创始人、前 Dyson 机器人学习负责人 Edward Johns 担任 Co-Founder & CEO（PhD 毕业后曾于伦敦担任词曲作者，后创立帝国理工实验室），其高年级 PhD 学生、Instant Policy 一作 Vitalis Vosylius 担任 Co-Founder & CTO，原实验室几乎全员加入；公司位于伦敦 King's Cross，完成由 Creandum 与 Union Square Ventures（USV）共同领投的 \$40M 种子轮（Seed）融资。
-- 核心实证与边界：官方展示涵盖 6 种不同机器人、不同相机配置及 4 种示教模式（leader-follower 主从遥操作、VR 手柄、拖动示教 kinaesthetic teaching、纯人手 Human Hands）下的单镜未剪辑实机视频，并在 3 机协作装配场景（One-Shot Factory）中实现 2 分钟内完成自动化部署；1 小时连续自复位压力测试中，木块入碗完成 74/74，螺丝刀往返交接完成 78/78，立瓶子完成 97/99（2 次失败发生在 0:46 与 0:52，原因为潜在碰撞与运动学约束）。Creandum 尽调团队（Jakob、Kathi、Fred）自带 Creandum 帽子、纸卷与招财猫等未见物体进行单次示范现场测试亦通过。商业与披露边界方面：商业版 VDA 未公开网络主干架构、参数规模、控制频率（Hz）、动作空间定义，以及是否仍存在前作 Instant Policy（arXiv:2411.12633）中的接触动力学与高精度公差限制；全部演示与 1 小时压力测试均为团队自测（官方明确标注压力测试任务相对简单），尚缺乏与 Rhoda AI、Generalist（GEN-1.5）、Skild AI（S1）等路线的第三方独立同台基准评测。
+- 实证与边界：官方展示涵盖 6 种不同机器人、不同相机配置及 4 种示教模式（leader-follower 主从遥操作、VR 手柄、拖动示教 kinaesthetic teaching、纯人手 Human Hands）下的单镜未剪辑实机视频，并在 3 机协作装配场景（One-Shot Factory）中实现 2 分钟内完成自动化部署；1 小时连续自复位压力测试中，木块入碗完成 74/74，螺丝刀往返交接完成 78/78，立瓶子完成 97/99（2 次失败发生在 0:46 与 0:52，原因为潜在碰撞与运动学约束）。Creandum 尽调团队（Jakob、Kathi、Fred）自带 Creandum 帽子、纸卷与招财猫等未见物体进行单次示范现场测试亦通过。商业与披露边界方面：商业版 VDA 未公开网络主干架构、参数规模、控制频率（Hz）、动作空间定义，以及是否仍存在前作 Instant Policy（arXiv:2411.12633）中的接触动力学与高精度公差限制；全部演示与 1 小时压力测试均为团队自测（官方明确标注压力测试任务相对简单），尚缺乏与 Rhoda AI、Generalist（GEN-1.5）、Skild AI（S1）等路线的第三方独立同台基准评测。
 
 > 口径与利益披露：本文事实与观点完全依据 Machenta 官方技术发布与领投机构 Creandum 的投资人手记；两者分别处于产品发布与融资官宣立场，实验视频与自复位成功率未经过外部独立审计。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 范式切换：从 VLA 后训练转向元学习目标（VDA）与纯仿真数据飞轮
 
@@ -78,7 +78,7 @@ Machenta 强调其展示的「Instant Robot Learning」标准流程为：人员�
 | 核心扩展瓶颈 | 仿真与模型训练算力（Compute-bound） | 真实遥操作与标注人力规模、单任务集成周期 | 真实世界数据采集与存储管线规模（Data-bound） |
 | 已披露边界与验证缺口 | 未披露架构/参数/控制频率/公差能力；缺第三方对比基准 | 跨未知物体与构型零样本泛化弱，高度依赖任务内稠密数据 | 尚无与 VDA 在相同真实任务集上的第三方独立对比实验 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Machenta 的核心变量在于将「Sim-to-Real」从策略执行的迁移难题转化为元学习任务推断的分布覆盖问题——一旦任务学习函数本身可在纯仿真中学会，具身基座的竞争瓶颈就从真实遥操作人力转向仿真器多样性与算力密度；不过，现阶段 1 小时压力测试仍局限于刚体与低接触复杂度操作，商业版 VDA 能否在力控装配、高公差插入及长程可变形物体任务上维持单次示范可靠性，尚待架构细节披露与跨厂商独立基准测试验证。
 

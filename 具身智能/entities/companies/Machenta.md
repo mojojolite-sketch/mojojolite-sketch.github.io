@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Vision-Demo-Action (VDA) 模型发布方 Machenta 官方发布账号
+- 定位与说明：Vision-Demo-Action (VDA) 模型发布方 Machenta 官方发布账号
 - 关联账号与官方入口：
   - Official Website（Machenta）：[机构／作者主页](https://machenta.com/) · 登记对象 `digest-publisher-2e5fbc5eebbb62645c3e507e` — Vision-Demo-Action (VDA) 模型发布方
   - X（Machenta (@Machenta\_)）：[账号主页](https://x.com/Machenta_) · 登记对象 `digest-publisher-03ba3e07635afddfa4d90068` — Machenta 官方发布账号
@@ -34,7 +34,7 @@
 
 - 这篇mechenta的工程文不错哦
 
-> 导读核心结论：Machenta VDA（Vision-Demo-Action）是什么（核心定义）：英国具身智能初创公司 Machenta 发布的即时机器人学习（Instant Robot Learning）基础模型，完全在物理仿真中训练（零真实世界像素训练数据），将视觉图像流与单次任务示范（替代传统自然语言指令）共同作为条件输入，以元学习目标训练端到端闭环动作预测能力，使机器人在未见过的物体、构型与本体上仅凭一次示范即可零微调执行新任务。
+> 导读要点：Machenta VDA（Vision-Demo-Action）是什么（核心定义）：英国具身智能初创公司 Machenta 发布的即时机器人学习（Instant Robot Learning）基础模型，完全在物理仿真中训练（零真实世界像素训练数据），将视觉图像流与单次任务示范（替代传统自然语言指令）共同作为条件输入，以元学习目标训练端到端闭环动作预测能力，使机器人在未见过的物体、构型与本体上仅凭一次示范即可零微调执行新任务。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -98,7 +98,7 @@
   > without a single pixel of real-world training data. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

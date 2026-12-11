@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：独立半导体市场研究机构
+- 定位与说明：独立半导体市场研究机构
 - 关联账号与官方入口：
   - website（TrendForce 集邦咨询）：[机构／作者主页](https://www.trendforce.com/) · 登记对象 `digest-publisher-0717feda953cabb51bbd48ff` — 独立半导体市场研究机构
 
@@ -77,7 +77,7 @@
   > TrendForce’s latest memory industry research indicates that Chinese CSPs have reduced their 2027 memory orders, putting downward pressure on the industry’s price outlook. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

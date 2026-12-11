@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：X 账号 @bearliu
+- 定位与说明：X 账号 @bearliu
 - 关联账号与官方入口：
   - X（Bear Liu (@bearliu)）：[账号主页](https://x.com/bearliu) · 登记对象 `digest-publisher-c85182b0619b5704688a7140` — X 账号 @bearliu
 
@@ -29,7 +29,7 @@ Bear Liu（X 账号 @bearliu）为活跃于 X（Twitter）平台的中文内容�
   > Bear Liu on X: "我刚去做了一个体检，除了一些自己已经知道的毛病之外，有两个现场医生提出的问题我之前没想到。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：MIT 协议独立第三方作者
+- 定位与说明：MIT 协议独立第三方作者
 - 关联账号与官方入口：
   - GitHub（ffroliva）：[账号主页](https://github.com/ffroliva) · 登记对象 `digest-publisher-c9cfcad0b8bc821c5e2af5aa` — MIT 协议独立第三方作者
 
@@ -22,7 +22,7 @@
 
 - 哇，好好整理一下gemini ultra附送的权益才行
 
-> 导读核心结论：Google AI 订阅生态与 Antigravity 工具编排是什么（核心定义）：Google One 将消费级 Gemini 4 模型配额、Google Colab GPU/TPU 算力单元、Google Flow 音视频生成积分与 Google Developer Program（亦称 Google Developer Programme）月度 Cloud 赠金合并打包进统一订阅体系，并借助原生 Antigravity 代理平台及 Colab、Flow、Google W…
+> 导读要点：Google AI 订阅生态与 Antigravity 工具编排是什么（核心定义）：Google One 将消费级 Gemini 4 模型配额、Google Colab GPU/TPU 算力单元、Google Flow 音视频生成积分与 Google Developer Program（亦称 Google Developer Programme）月度 Cloud 赠金合并打包进统一订阅体系，并借助原生 Antigravity 代理平台及 Colab、Flow、Google W…
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -43,7 +43,7 @@
   > \> gflow-cli is an open-source MCP server and command-line tool that automates Google Flow. It generates Veo 3.1 and Omni video and Nano Banana and Imagen images from Claude Code, Claude Desktop, Cursor, Codex, VS Code or your terminal, billed to your own Google account's Flow credits. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

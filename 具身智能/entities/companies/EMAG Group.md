@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：与技术规格页同属 EMAG Group 官网母体
+- 定位与说明：与技术规格页同属 EMAG Group 官网母体
 - 关联账号与官方入口：
   - 公司官网（EMAG Group）：[机构／作者主页](https://www.emag.com/) · 登记对象 `digest-publisher-43f27d73f34abe885e77e5a0` — 与技术规格页同属 EMAG Group 官网母体
 
@@ -39,7 +39,7 @@
   > On June 19, 2023, the symbolic groundbreaking ceremony was held for the EMAG Group's new plant in the San Isidro Business Park in Querétaro, Mexico. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

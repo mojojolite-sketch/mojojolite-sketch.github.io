@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 论文作者，聚焦第一视角视频扩展模仿学习。 • arXiv仅证明同名署名，不合并社交账号。
+- 定位与说明：• 论文作者，聚焦第一视角视频扩展模仿学习。 • arXiv仅证明同名署名，不合并社交账号。
 - 关联账号与官方入口：
   - arXiv（Simar Kareer）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Kareer%2C+S) · 登记对象 `digest-publisher-c616be765cc093df7e6d2445` — • 论文作者，聚焦第一视角视频扩展模仿学习。 • arXiv仅证明同名署名，不合并社交账号。
 
@@ -37,7 +37,7 @@
   > Fig. 1: EgoMimic unlocks human embodiment data—egocentric videos paired with 3D hand tracks—as a new scalable data source for imitation learning. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

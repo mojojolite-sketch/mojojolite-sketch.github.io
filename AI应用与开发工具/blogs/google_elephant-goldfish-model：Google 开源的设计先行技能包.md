@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 [本地原件归档](../../../raw/214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b) · 固定材料版本 `digest-material-214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b@1` · [一手原站](https://github.com/google/elephant-goldfish-model) · [触发线索（段燚的学习笔记）](https://mp.weixin.qq.com/s/FFmKGp08oPyp4WCleE7lHQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==google/elephant-goldfish-model（EGM）是什么（核心定义）==：Google 开源的 Spec-Driven Development（SDD，规格驱动开发）多宿主 AI 编程与文档评审插件（[GitHub 主仓库](https://github.com/google/elephant-goldfish-model)），将负责探索与起草的高上下文“Elephant（大象）”代理和零对话历史隔离评审的“Goldfish（金鱼）”子代理拆分为独立上下文角色，在编码前通过 5 阶段结构化审查暴露隐含假设、上下文污染与过早实现风险。
 - 背景与归属：仓库托管于 Google GitHub 组织下（官网 [egm.dev](https://egm.dev/)，采用 Apache-2.0 协议），架构设计文档 [architecture.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) 署名为 Jim Quinn（`@quinnjim`）、Elise Ewing（`@eewing314`）与 Google 的 Dave Rensin（`@drensin`），主仓库代码贡献以 `n3wth`（132 commits，其余贡献者包括 `dependabot[bot]` 12 commits、`briansuchy` 8 commits、`atrearyan` 6 commits、`YashDayani` 5 commits、`jpettitt` 5 commits、`mohabfekry` 5 commits、`njeunje` 4 commits）为主；方法论源自 Dave Rensin 2026 年提出的概念原型。
-- 核心实证与边界：截至 2026-11-30 归档快照，主仓库累计 24,225 Stars（创建于 2026-09-13）；[harnesses.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md) 披露 Antigravity CLI、Claude Code 与 Codex 已通过自动化安装与端到端工作流测试，Muse 1.4.14 于 2026-10-30 通过含 15 个零上下文评审员的端到端测试（仅通用子代理回退模式），Devin CLI 3000.12.43 于 2026-11-10 通过路由、人工暂停与只读隔离校验（写入被拒绝故未生成终稿）。已知证据边界包括两项：其一，Dave Rensin 发表于 Medium 的概念原文 [Elephants, Goldfish, and the New Golden Age of Software Engineering](https://medium.com/@drensin/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874) 返回 HTTP 403 Forbidden，未能取回全文；其二，[TESTING.md](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md) 与全仓仅含 frontmatter 校验、链接完整性检查与少量隔离探针，未提供对比单线程自审在返工率、缺陷密度或 Token 消耗上的受控消融实验数据。
+- 实证与边界：截至 2026-11-30 归档快照，主仓库累计 24,225 Stars（创建于 2026-09-13）；[harnesses.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md) 披露 Antigravity CLI、Claude Code 与 Codex 已通过自动化安装与端到端工作流测试，Muse 1.4.14 于 2026-10-30 通过含 15 个零上下文评审员的端到端测试（仅通用子代理回退模式），Devin CLI 3000.12.43 于 2026-11-10 通过路由、人工暂停与只读隔离校验（写入被拒绝故未生成终稿）。已知证据边界包括两项：其一，Dave Rensin 发表于 Medium 的概念原文 [Elephants, Goldfish, and the New Golden Age of Software Engineering](https://medium.com/@drensin/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874) 返回 HTTP 403 Forbidden，未能取回全文；其二，[TESTING.md](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md) 与全仓仅含 frontmatter 校验、链接完整性检查与少量隔离探针，未提供对比单线程自审在返工率、缺陷密度或 Token 消耗上的受控消融实验数据。
 
 > 口径与利益披露：上述材料均出自 Google GitHub 开源仓库源码文档与项目官网 [egm.dev](https://egm.dev/)（页脚标注 Copyright 2026 Google LLC 与 Apache-2.0 协议）。仓库首页与官网均明确声明“This is not an officially supported Google product”，属于内部工程实践的开源工具包发布，未附带第三方商业赞助或付费基准评测报告。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 针对对话式 AI 编码中常见的 4 类失效模式——幻觉级联与上下文污染（Hallucination Cascades & Context Pollution）、过早实现（Premature Implementation，文档称为 Weeds Syndrome）、聊天窗口长文倾倒疲劳（Chat Dump Fatigue）与文档漂移（Documentation Drift），EGM 在 [architecture.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) 中设计了由 4 个解耦子系统构成的框架，并由人类 Software Engineer 在关键检查点保留决策所有权（Human Ownership）：
 
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 | Devin CLI / Windsurf (Devin Desktop) | 实验性工作区路由规则直连共享源码 | 宿主只读子代理配置 | Devin CLI 3000.12.43（2026-11-10）通过路由与只读隔离校验，但写文件全被拒绝未出终稿；Devin Desktop IDE 未测试 |
 | Claude Cowork / ChatGPT Work | `claude.ai/plugins` 或 `.agents/plugins`（`@egm`） | 宿主内置或 Work 会话暴露的 spawn/wait 工具 | 具备安装路径，但存在云端调用链路验证缺口（#105、#106） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，EGM 的核心工程价值在于用纯 Markdown 技能与人设契约替代隐式提示词，将“高上下文起草（Elephant）”与“零对话历史对抗审查（Goldfish）”固化为可跨 Agent 宿主复用的开发门禁；但该隔离范式的实际收益仍受限于两条现实约束：其一，多数 CLI 宿主（如 Codex CLI 0.166.0 与 Antigravity CLI）虽能隔离父对话轮次，却仍会把 `AGENTS.md` 或 `GEMINI.md` 等工作区指令注入评审子代理，仅 Claude Code 通过 `omitClaudeMd: true` 实现了更彻底的基线脱敏；其二，全仓尚未给出对比单线程自审在返工率、缺陷密度或 Token 成本上的受控消融评测，团队引入时应结合自身多代理调用开销评估 `egm-review` 全流程（5 阶段）与 `egm-lite` 的适用边界。
 

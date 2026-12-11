@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表
+- 定位与说明：页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表
 - 关联账号与官方入口：
   - official\_website（Robocurve）：[机构／作者主页](https://robocurve.ai/) · 登记对象 `digest-publisher-2c944ba19ef59add92e551f0` — 页面同时链向GitHub inspect-robots与RoboDojo-RC实测得分表
 
@@ -40,7 +40,7 @@
   > We measure and report frontier robotics safety and capabilities to the public. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

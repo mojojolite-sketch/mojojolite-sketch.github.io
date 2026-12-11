@@ -32,7 +32,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "utility_grid
 
 ---
 
-### 一、Tariff Overhaul 核心拆分：两份并行申报的生效时间线与 12 个月并行时钟
+### 一、Tariff Overhaul 拆分：两份并行申报的生效时间线与 12 个月并行时钟
 
 1. 双线申报结构与关键日期校准：
    - Fast Energization（快速通电）费率修订案：PJM 于 2026-11-16 向 FERC 提交 1,067 页改革案卷（Docket ER27-531-000，受理号 20261116-5340），标题为 Proposed Tariff Revisions for Large Loads and Compliance with EL26-67，正式请求 60 天公众评议期、120 天内由 FERC 出具裁定令，并申请于 2027-03-16 生效。
@@ -61,7 +61,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "utility_grid
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：PJM 2026-11-16 提交的 Fast Energization（ER27-531-000）与 >=50 MW LCL 扰动穿越规则标志着北美 AI 算力扩产正式结束「无门槛排队占坑 + 遇扰即切柴油自保」的草莽红利期。12 个月并网评估时钟配合前置保证金与场址控制审核，将系统性出清无资本与土地底座的投机开发商，向手握现金流与长期电力的超大规模云厂集中资源；同时，2026-07-22 北弗吉尼亚 230 kV 故障引发的 3.9 GW 脱网险情已把「电网友好型供配电（BESS 缓冲 + 高耐受 PSU/BBU + SST）」从可选项变为 2027 年后的强制准入门槛。
 
 ---

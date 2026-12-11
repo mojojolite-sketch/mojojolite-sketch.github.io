@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。
+- 定位与说明：加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。
 - 关联账号与官方入口：
   - 高校官网（UC Santa Cruz）：[机构／作者主页](https://www.ucsc.edu/) · 登记对象 `digest-publisher-aebe53b69ae9932a310e8d35` — 加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。
 
@@ -29,7 +29,7 @@
   > 【信源巡检核心摘要】 Scale AI Labs 联合 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense (HSS, https://arxiv.org/abs/2610.08966 ，开源评测集托管于 https://huggingface.co/ScaleAI )。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

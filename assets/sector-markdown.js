@@ -869,7 +869,7 @@ function renderMdSnippet(md, opts = {}) {
         return;
       }
       const labels = {
-        IMPORTANT: '核心要点',
+        IMPORTANT: '要点',
         NOTE: '附注',
         WARNING: '注意',
         TIP: '提示',
@@ -1146,18 +1146,50 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
     }
   }
   let sec2Md = extractedAuditSections.join('\n\n');
-  if (!opts.humanRefined) {
+  const isHumanRefined = Boolean(opts && opts.humanRefined);
+  if (!isHumanRefined) {
     mainMd = mainMd.replace(/(?:^|\n)## (?:深度拆解与复核|针对性追查与回应|拆解与复核)\s*(?=\n|$)/g, '\n');
+    const editorialDeepRe = /深度(?!(?:学习|神经|强化|相机|图|感知|估计|传感|视觉|预测|推理|求索|传感器))/g;
+    const nonTechCoreRe = /(?<![A-Za-z0-9多单双四八芯片计算处理])核心(?!数|网|频率|温度)/g;
+    let inCodeBlock = false;
+    mainMd = mainMd.split(/\r?\n/).map(ln => {
+      const tr = ln.trim();
+      if (tr.startsWith('```')) {
+        inCodeBlock = !inCodeBlock;
+        return ln;
+      }
+      if (inCodeBlock) return ln;
+      if (/^#{1,6}\s+/.test(tr)) {
+        return ln
+          .replace(/（核心定义）/g, '（定义）')
+          .replace(nonTechCoreRe, '')
+          .replace(editorialDeepRe, '')
+          .replace(/^(#{1,6}\s+[一二三四五六七八九十]+、)\s+/, '$1')
+          .replace(/^(#{1,6}\s+)(?:与|及)\s*/, '$1');
+      }
+      const mLbl = ln.match(/^(\s*[-*]\s+)(==)?([^：\n]{1,36}?)(==)?([：:].*)$/);
+      if (mLbl) {
+        let lbl = mLbl[3]
+          .replace(/（核心定义）/g, '（定义）')
+          .replace(nonTechCoreRe, '')
+          .replace(editorialDeepRe, '')
+          .replace(/^(?:与|及)\s*/, '')
+          .trim() || '要点';
+        return mLbl[1] + (mLbl[2] || '') + lbl + (mLbl[4] || '') + mLbl[5];
+      }
+      return ln;
+    }).join('\n');
   }
   const thesisRe = /(?:^|\n)(#{2,3}\s+(?:[一二三四五六七八九十]+、)?(?:核心)?观点(与可反驳条件)?\s*\n[\s\S]*?)(?=\n#{2,3}\s+|\n---\s*(?:\n|$)|$)/;
   const mThesis = mainMd.match(thesisRe);
   if (mThesis) {
     const suffix = mThesis[2] || '';
+    const topThesisHdr = isHumanRefined ? '## 核心观点' : '## 观点';
     const cleanedThesis = mThesis[1].trim()
-      .replace(/^#{2,3}\s+[^\n]+/, '## 核心观点' + suffix)
-      .replace(/^(\s*[-*]\s+)==(?:核心观点|观点|核心判断)==[：:]\s*/gm, '$1')
-      .replace(/^(\s*[-*]\s+)==(?:核心观点|观点|核心判断)[：:]\s*/gm, '$1==')
-      .replace(/^(\s*[-*]\s+)(?:核心观点|观点|核心判断)[：:]\s*/gm, '$1');
+      .replace(/^#{2,3}\s+[^\n]+/, topThesisHdr + suffix)
+      .replace(/^(\s*[-*]\s+)==(?:核心观点|观点|核心判断|判断)==[：:]\s*/gm, '$1')
+      .replace(/^(\s*[-*]\s+)==(?:核心观点|观点|核心判断|判断)[：:]\s*/gm, '$1==')
+      .replace(/^(\s*[-*]\s+)(?:核心观点|观点|核心判断|判断)[：:]\s*/gm, '$1');
     const restMd = (mainMd.slice(0, mThesis.index) + '\n' + mainMd.slice(mThesis.index + mThesis[0].length))
       .replace(/\n{3,}/g, '\n\n')
       .trim();

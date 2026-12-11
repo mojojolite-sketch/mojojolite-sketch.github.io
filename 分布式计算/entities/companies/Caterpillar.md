@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。
+- 定位与说明：• 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。
 - 关联账号与官方入口：
   - 机构官网（Caterpillar）：[机构／作者主页](https://www.caterpillar.com/) · 登记对象 `digest-publisher-4b4b3bc431b4d7e97dbb5da5` — • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。
 
@@ -64,7 +64,7 @@
   > Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to \$3.42B Driven by AI Data Center Turbines & Record \$78B Enterprise Backlog 一手发布主体：Caterpillar Inc. (SEC — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
 

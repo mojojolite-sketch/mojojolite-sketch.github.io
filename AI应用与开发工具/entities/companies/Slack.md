@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -24,7 +24,7 @@
 > 这期访谈中，平台工程负责人 Katelyn Lesse 与主持人 Gergely Orosz，从 API 重写、云端 Agent 谈到审查、招聘和职业发展。她此前在 Betterment 和 Stripe 带过工程团队，亲历了同类项目在 AI 出现前后的不同取舍。
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

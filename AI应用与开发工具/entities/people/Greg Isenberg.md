@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork。 • 频道聚焦创业点子、社区与AI机会。
+- 定位与说明：• Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork。 • 频道聚焦创业点子、社区与AI机会。
 - 关联账号与官方入口：
   - YouTube（Greg Isenberg）：[账号主页](https://www.youtube.com/@GregIsenberg) · 登记对象 `digest-publisher-ab42e48ad8430a0c97cf3d04` — • Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork。 • 频道聚焦创业点子、社区与AI机会。
 
@@ -40,7 +40,7 @@
   > today we're talking with John Nurona co-founder and chief product officer of Gamma and we're going to talk about agent harnesses all the opportunities around it vertical agent harnesses uh I can't wait to dive in and I want to — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

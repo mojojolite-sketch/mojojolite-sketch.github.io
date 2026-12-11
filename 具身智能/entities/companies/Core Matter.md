@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：State of Physical AI 2026 报告出品主体 承载 56 页幻灯片浏览器与行业分节索引的官方报告门户 发布 Michelle Sun 周度深度文章、报告首发说明与追踪器更新
+- 定位与说明：State of Physical AI 2026 报告出品主体 承载 56 页幻灯片浏览器与行业分节索引的官方报告门户 发布 Michelle Sun 周度深度文章、报告首发说明与追踪器更新
 - 关联账号与官方入口：
   - Official Site（Core Matter）：[机构／作者主页](https://corematter.com/) · 登记对象 `digest-publisher-140d67b2bf4c7de56c8fedac` — State of Physical AI 2026 报告出品主体
   - Report Microsite（Core Matter）：[机构入口](https://stateofphysical.ai/) · 登记对象 `digest-publisher-421ddb1f9683bd339af5d8e3` — 承载 56 页幻灯片浏览器与行业分节索引的官方报告门户
@@ -35,7 +35,7 @@ Core Matter 是一家专注于机器人与物理 AI（Physical AI）商业生态
   > Take a guided path, scan the year in six numbers, or go section by section to the findings and the slides behind them. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

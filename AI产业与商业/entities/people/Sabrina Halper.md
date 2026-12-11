@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：科技投资人与播客主持人 Sabrina Halper Sabrina Halper 播客视频官方发布频道
+- 定位与说明：科技投资人与播客主持人 Sabrina Halper Sabrina Halper 播客视频官方发布频道
 - 关联账号与官方入口：
   - website（Sabrina Halper）：[机构／作者主页](https://www.sabrinahalper.com/) · 登记对象 `digest-publisher-1544f8023480ff1cef905b38` — 科技投资人与播客主持人 Sabrina Halper
   - youtube（Sabrina Halper）：[账号主页](https://www.youtube.com/@SabrinaHalper) · 登记对象 `digest-publisher-dc1422b827fb52c207d83648` — Sabrina Halper 播客视频官方发布频道
@@ -30,7 +30,7 @@ Sabrina Halper 为科技投资人及英文播客《Sabrina Halper Show》（标�
   > At 23, Will DePue is one of the most brilliant and interesting people on the internet. He joined OpenAI at 20, was a core contributor to Sora, and left the lab earlier this year. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

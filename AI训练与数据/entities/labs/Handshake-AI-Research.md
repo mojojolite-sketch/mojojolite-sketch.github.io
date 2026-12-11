@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：含 VIALS 开源仓库。
+- 定位与说明：含 VIALS 开源仓库。
 - 关联账号与官方入口：
   - GitHub（Handshake-AI-Research）：[账号主页](https://github.com/Handshake-AI-Research) · 登记对象 `digest-publisher-ba9b602bb390c929611e9478` — 含 VIALS 开源仓库。
 
@@ -27,7 +27,7 @@
   > Abstract:In professional life sciences workflows, scientists routinely interpret visual artifacts (gel blots, microscopy images, plasmid maps, flow cytometry plots, molecular structures, ...) to inform research decisions. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

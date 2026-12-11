@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：张正涛科研依托单位官网
+- 定位与说明：张正涛科研依托单位官网
 - 关联账号与官方入口：
   - official\_website（中国科学院（CAS））：[机构／作者主页](https://ia.cas.cn/) · 登记对象 `digest-publisher-3a22fb01ad917d0fe56f7047` — 张正涛科研依托单位官网
 
@@ -31,7 +31,7 @@
   > \[中文\] \[English\] 研究领域 招生信息 教育背景 工作经历 教授课程 基本信息 张正涛 男 博士生导师 中国科学院自动化研究所电子邮件： zhengtao.zhang@ia.ac.cn通信地址： 中关村东路95号自动化大厦712室邮政编码： — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

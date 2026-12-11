@@ -56,7 +56,7 @@ origin_domain: "press"
 
 - ⚠️ 本工作台推断（乐观叙事下的企业验证落差）：Lütke 以《Cryptonomicon》（Neil Stephenson）预言加密货币、Andy Weir 对照过去 15–20 年《Watchmen》式反乌托邦（对比《Spider-Man》核时代隐喻与 Promethean 盗火受罚神话）、以及 MrBeast（Jimmy）对年轻创业者的示范效应论证「反乌托邦只是 30 年前（比如没有 Wi-Fi 的年代）」，并宣称个人 PDoom 为零（AI 本质只是矩阵乘法与 Floating-point math）、「电脑现在能实现愿望（fulfill wishes）」。然而从企业软件交付角度（T1），AI 辅助个人/中小商户把延续 10,000 年（如 Alps 阿尔卑斯山 6,000 年前携带 2,000 公里商品贸易遗骸）的商贸创业成本压至最低，与「企业多系统长程无差错履约」属于两个维度——前者容忍高试错，后者仍受限于 APEX-Agents Pass^8 <= 13.4% 与 ACE 实时比价 <50% 的校验瓶颈。
 
-### 核心观点
+### 观点
 - ==观点==：Tobi Lütke 这场专访真正具备长期投研定价意义的信号集中在两点结构性约束：其一，Agentic Commerce 初期并不会催生「个人助手抽 2% 交易税」的新暴利层，价值仍集中在拥有干净商品目录与免登录支付令牌的基础设施（Shopify Catalog + Shop Pay / Stripe Link + OpenAI ACP）；其二，高管与企业敏感工作流对「15 年私有日志 + 本地/隔离算力」的刚性需求，正在把生产力 Agent 推向私有机架（Dell GB300 类本地部署）或硬件级隔离云沙盒（T2）。
 
 ---

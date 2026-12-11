@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：AfterQuery-Research联合开源UMI-Live论文共一作者 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
+- 定位与说明：AfterQuery-Research联合开源UMI-Live论文共一作者 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
 - 关联账号与官方入口：
   - arXiv（Govind Velamoor）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Velamoor%2C+Govind) · 登记对象 `digest-publisher-fab45010f8686503709018fd` — AfterQuery-Research联合开源UMI-Live论文共一作者
   - arXiv（Govind Velamoor）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Velamoor%2C+G) · 登记对象 `digest-publisher-7591fd1f2bff924257b70082` — 论文首作者的公开署名索引；非账号主页，可能存在同名署名。
@@ -38,7 +38,7 @@
   > Abstract: Universal Manipulation Interface (UMI) devices allow human experts to demonstrate tasks for robot learning without teleoperating physical robots. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

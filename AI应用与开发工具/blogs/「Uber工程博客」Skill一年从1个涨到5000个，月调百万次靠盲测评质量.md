@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/3242c33cc58f4461d3a7541cd4d02864a64f5d8e2fe05c32554e913e9d7d65f5) · 固定材料版本 `digest-material-3242c33cc58f4461d3a7541cd4d02864a64f5d8e2fe05c32554e913e9d7d65f5@1` · [一手原站](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [触发线索（无尽前沿 Endless Frontier）](https://mp.weixin.qq.com/s/QEk-mVyAdUq_uYo1wLz9KA)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析企业级编码代理生态下的 Agent Skills 工程化治理架构——即以声明式 `SKILL.md` 目录与 Git 分层市场统一多代理技能分发，并以自动化轨迹盲测及脚本化网关控制质量退化与上下文成本。
+- ==定义==：本篇解析企业级编码代理生态下的 Agent Skills 工程化治理架构——即以声明式 `SKILL.md` 目录与 Git 分层市场统一多代理技能分发，并以自动化轨迹盲测及脚本化网关控制质量退化与上下文成本。
 - 背景与归属（口径与利益相关方披露）：一手出处为 Uber Engineering Blog 于 2026 年 11 月 23 日发布的技术长文（作者 Andrew Mager、Jason Varbedian、Uday Kiran Medisetty，汇总 AIFX 等内部团队实践）。该文属企业内部工程平台复盘，带有推广自研工具链的立场，全部数值出自内部遥测与自建评测，未附第三方独立审计。
-- 核心实证与边界：实证层面，Uber 技能市场一年间由 1 个增至逾 5,300 个、单月调用破 100 万次；数仓技能缺失时多发 13% 调用与 6 倍错误、挂载后盲判胜率达 87%，Worker 路由与预跑脚本分别降本 46% 与 32%。边界在于：默认 MCP 5–7 万及宽表 140 万→900 token 属内部估算，部署技能首周降本无效，全公司总 Token 账单与低频高危工作流评测精度未披露。
+- 实证与边界：实证层面，Uber 技能市场一年间由 1 个增至逾 5,300 个、单月调用破 100 万次；数仓技能缺失时多发 13% 调用与 6 倍错误、挂载后盲判胜率达 87%，Worker 路由与预跑脚本分别降本 46% 与 32%。边界在于：默认 MCP 5–7 万及宽表 140 万→900 token 属内部估算，部署技能首周降本无效，全公司总 Token 账单与低频高危工作流评测精度未披露。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Diagram explaining parts of a skill: always loaded, loaded when the skill runs, and load…](assets/auto_web_3242c33c_fig1.webp)
@@ -51,7 +51,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 ![原站图表 · Workflow diagram showing six steps from reporting a papercut to closing a fix, with arro…](assets/auto_web_3242c33c_fig15.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 三段式按需加载、Git 三层治理与 `aifx` 跨宿主分发
 
@@ -99,7 +99,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 | 上下文与成本治理 | 三段式加载 + Code Mode 禁 `.mcp.json` + 廉价 Worker + 加载预跑脚本 | 外环隔离脏上下文，主力绑定高配推理模型（`opus 5.5` `xhigh`） | Elephant/Goldfish 角色隔离上下文，高上下文起草配零历史评审 | 步级压缩 + 磁盘逐调用缓存（仅重算变更上层） | 
 | 自愈与闭环机制 | `log-papercut` 代理自动提单 + `Fawkes` 被拒 PR 反哺评测集 | 人工通过 `/correct` 将历史纠偏写入仓库硬规则 | `egm-drift-report` 比对设计规格与源码漂移 | 事后或实时流检测 reward hacking 与死循环并输出预警事件 | 
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，当企业内部 Agent Skills 跨过千级数量与百万级月调用门槛后，瓶颈已从「能否写出有效提示词」迁移为「跨宿主分发一致性、上下文重复计费与非确定性质量退化」；Uber 的工程解法表明，Agent Skills 不能停留在纯文本文件夹阶段，而必须被当作受版本控制、单次调用成本可归因、且接受消融淘汰的软件资产来运营。具体表现为三条可复用架构规律：其一，用 `spec.md` 编译与 Linter 固化稳定意图，接受旧技能随基础模型升级而「退休」；其二，通过网关脚本（Code Mode）替代默认 `.mcp.json` 预载并剥离主会话轮询，把确定性数据读写移出上下文重算环路；其三，用真实 prompt 轨迹盲判消融（警惕 100% 绿灯幻觉）叠加 `log-papercut` 运行时自报障，使代理集群的试错摩擦直接转化为平台资产。对外部观察者而言，后续验证这套软件工厂经济性的关键锚点在于 Uber 能否公开披露代理工作流全口径 Token 账单占研发总预算比例，以及罕见高风险长尾工作流的轨迹评测准确率。
 

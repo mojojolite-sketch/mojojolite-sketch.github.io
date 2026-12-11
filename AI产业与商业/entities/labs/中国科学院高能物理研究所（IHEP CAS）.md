@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：BEPCII 与 BESIII 实验依托单位官方网站
+- 定位与说明：BEPCII 与 BESIII 实验依托单位官方网站
 - 关联账号与官方入口：
   - IHEP CAS（中国科学院高能物理研究所（IHEP CAS））：[机构／作者主页](https://english.ihep.cas.cn/) · 登记对象 `digest-publisher-795c08b6ce292e74fd31679a` — BEPCII 与 BESIII 实验依托单位官方网站
 
@@ -39,7 +39,7 @@
   > The strong interaction force tightly binds the quarks inside protons and neutrons. Its mediator is called the gluon, just as the photon mediates the electromagnetic interaction. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

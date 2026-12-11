@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：论文第一贡献者，聚焦 4D 手部与头部自我感知运动估计。
+- 定位与说明：论文第一贡献者，聚焦 4D 手部与头部自我感知运动估计。
 - 关联账号与官方入口：
   - arXiv（Jiangong Xiao）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Xiao%2C+J) · 登记对象 `digest-publisher-553e3c3660188dd8364db3f2` — 论文第一贡献者，聚焦 4D 手部与头部自我感知运动估计。
 
@@ -38,7 +38,7 @@
   > Learning manipulation from human video requires high-fidelity hand-motion re- construction in metric units. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

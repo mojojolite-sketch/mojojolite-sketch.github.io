@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：普惠 JT8D-200（12.5%）、PW2000（21.2%）与 IAE V2500（16%）风险收益共担合作伙伴
+- 定位与说明：普惠 JT8D-200（12.5%）、PW2000（21.2%）与 IAE V2500（16%）风险收益共担合作伙伴
 - 关联账号与官方入口：
   - Official Website（MTU Aero Engines）：[机构／作者主页](https://www.mtu.de/) · 登记对象 `digest-publisher-3c53ab05bc2bb5c581bff2ca` — 普惠 JT8D-200（12.5%）、PW2000（21.2%）与 IAE V2500（16%）风险收益共担合作伙伴
 
@@ -27,7 +27,7 @@
   > The IAE V2500 is a two-shaft turbofan engine specially designed for narrowbody aircraft. It is used to power a number of aircraft, including the Airbus A319, A320, and A321. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

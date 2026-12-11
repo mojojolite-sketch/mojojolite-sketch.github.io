@@ -30,17 +30,17 @@ origin_domain: "sec"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Bending Spoons 是什么（核心定义）==：一家总部位于意大利米兰的永久持有型数字业务并购与运营平台（NASDAQ: BSP），通过以“高密度核心团队（Spooners）+ 专有工程与数据基础设施 + AI 原生研发管线”构成的 Platform，收购已具备产品市场契合度的软件与数字业务并实施深度技术与组织重构，旨在持续放大自由现金流并再投资于更大规模并购，从而在不依赖早期产品运气的前提下实现跨品类资本复利。
+- ==Bending Spoons 是什么（定义）==：一家总部位于意大利米兰的永久持有型数字业务并购与运营平台（NASDAQ: BSP），通过以“高密度核心团队（Spooners）+ 专有工程与数据基础设施 + AI 原生研发管线”构成的 Platform，收购已具备产品市场契合度的软件与数字业务并实施深度技术与组织重构，旨在持续放大自由现金流并再投资于更大规模并购，从而在不依赖早期产品运气的前提下实现跨品类资本复利。
 - 背景与归属：核心披露主体为 Bending Spoons S.p.A.（[SEC EDGAR CIK 0002004711](https://www.sec.gov/edgar/browse/?CIK=0002004711)），主要依据包括 2026 年 7 月 1 日生效的 Form 424B4 Prospectus（关联 Form F-1 注册文件）、2026 年 7 月至 10 月多份 Form 6-K 季报与并购融资公告及 Schedule 13G 持股申报。公司由 Chief Executive Officer 兼董事会主席 Luca Ferrari（工作台实体锚点显示其 2010–2012 年曾任 McKinsey & Company 顾问）、Business Acquisitions 负责人兼副主席 Francesco Patarnello、产品负责人兼董事 Matteo Danieli 联合 Luca Querella 与 Tomasz Greber 于 2013 年在丹麦（Denmark）创立。上市后前四位创始人通过每股 5 票的 Class A 股掌握 82.71% 投票权（承销商全额行使超额配售权后为 82.48%）；主要机构股东与关联资本方包括 Berkshire Hathaway（NYSE: BRK.A / BRK.B）、Baillie Gifford Overseas Limited、Durable Capital Partners LP、Cox Investment Holdings, LLC、Galileo Quattordici S.à r.l.、StarTIP S.r.l. 以及工作台本体记录的 T. Rowe Price 与 Intuit。
-- 核心实证与边界：2023 年至 2025 年公司营收由 \$3.87 亿增至 \$13.1 亿（CAGR 84%），2026 年 Q2 单季营收 \$7.042 亿（同比 +126%，内生营收增速 Organic revenue growth 为 3%），GAAP 营业利润 \$2.403 亿（Operating Income Margin 34%）、Adjusted Operating Income \$3.811 亿（Adjusted Operating Income Margin 54%）；Q1 2025 至 Q1 2026 末，AI 独立撰写或协同撰写的 Pull Request（PR）占比由低于 10% 升至超过 90%（其中约 70% 由 AI 独立完成），2026 年 7 月初全员上线的自托管多模型智能体 Alt-Spooner 在前三周处理超 1,000 亿 tokens，人均 FTE Spooner 年化营收从 2023 年 \$112 万升至 2025 年 \$257 万（Q1 2026 单季 \$97 万）。边界与未决缺口如下：
+- 实证与边界：2023 年至 2025 年公司营收由 \$3.87 亿增至 \$13.1 亿（CAGR 84%），2026 年 Q2 单季营收 \$7.042 亿（同比 +126%，内生营收增速 Organic revenue growth 为 3%），GAAP 营业利润 \$2.403 亿（Operating Income Margin 34%）、Adjusted Operating Income \$3.811 亿（Adjusted Operating Income Margin 54%）；Q1 2025 至 Q1 2026 末，AI 独立撰写或协同撰写的 Pull Request（PR）占比由低于 10% 升至超过 90%（其中约 70% 由 AI 独立完成），2026 年 7 月初全员上线的自托管多模型智能体 Alt-Spooner 在前三周处理超 1,000 亿 tokens，人均 FTE Spooner 年化营收从 2023 年 \$112 万升至 2025 年 \$257 万（Q1 2026 单季 \$97 万）。边界与未决缺口如下：
   - 指标口径边界：2026 年 3 月口径的 5 亿+ 月活用户（MAU）与 900 万+ 月付费用户均为各产品口径简单加总，招股书脚注明确说明因缺乏跨产品及跨设备去重手段，同一用户在多产品间存在重复计数；Q2 2026 末 2.4 倍杠杆率所用的 Adjusted EBITDA 包含收购标的 12 个月备考贡献及预期重组降本，且公司当季修订了 Adjusted Net Income 与 Adjusted Earnings per Share 口径以剔除汇兑损益与利率互换公允价值变动。
   - 一手未披露与待核查项：SEC 424B4 与 Form 6-K 未披露内部设计工具 Diagram 的量化使用率，亦未单列 Airtable 与 Miro 交割后的独立分部利润表及净现金流；依据 SEC Regulation S-X 的 Rule 3-05 门槛，除 Vimeo 与 AOL 外其余中小型收购未单独披露历史审计报表；外部视频访谈 [Joys of Compounding (P03kXPJz350)](https://www.youtube.com/watch?v=P03kXPJz350) 完整音频转写尚未归档，其中口头述及的 Evernote 当前 20 人精细编制及 5 年 10 倍收入、3 倍人数的远期推演未见于 SEC 法定申报文件。
 
 > 口径与利益披露：本导读完全依据 Bending Spoons S.p.A. 向美国证券交易委员会（U.S. Securities and Exchange Commission）提交的 Form 424B4 Prospectus、Form 6-K 定期与临时公告及机构股东 Schedule 13G 公开法定披露编写。招股书、致股东信与业绩发布遵循 Private Securities Litigation Reform Act 安全港声明并服务于公司 2026 年 7 月 Nasdaq IPO 定价及上市后债务/股权再融资沟通，其中 Non-GAAP 盈利与备考杠杆指标由管理层按自身经营口径界定并附 GAAP 调节表。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 创始人背景、治理结构与工作台网络交集
 
@@ -48,7 +48,7 @@ origin_domain: "sec"
 - 双重股权控制与公司治理：2026 年 4 月 23 日股东大会批准新版 Bylaws 与 Share Conversion（将 class B、class C 及 class X-1、X-2、X-3 股按 1:1 转为普通股），2026 年 7 月 1 日公司在 Nasdaq Global Select Market 挂牌上市（股票代码 BSP，IPO 发行价 \$29.00/股，共发行 57,971,015 股普通股，总发行规模 \$16.81 亿，其中公司新发 34,398,640 股扣除承销费用后净募资约 \$11.0 亿，Selling Shareholders 出售老股 23,572,375 股）。IPO 后普通股每股 1 票、Class A 股每股 5 票；Luca Ferrari（82,145,490 股 Class A + 644,175 股普通股，Q3 2026 Schedule 13G 合计申报 82,789,665 股）、Matteo Danieli（77,484,445 股 Class A）、Luca Querella（75,925,305 股 Class A）与 Francesco Patarnello（74,685,445 股 Class A）合计控制 82.71% 总投票权（承销商全额行使超额配售权时为 82.48%）。13 位 Directors and Executive Officers 还包括联席 CFO Davide Scarpazza、Enrico Martinelli、Francesco Mancone、Ignacio José Pereira、独立董事 Joshua Motta（通过 To Kalon Trust 持股，工作台锚点显示 2025 年 9 月起任独立董事）、Robert J. Mylod, Jr.（关联 Annox Capital, LLC）、Donald D. O'Neal（关联 The Donald and Sally J. O'Neal Community Property Trust）、Leah Schwartz、Steve Sinwell 与 Paola Tagliavini；公司受美国 Securities Act、Securities Exchange Act 及 SOX（Sarbanes-Oxley Act）境外私人发行人规则约束。
 - 工作台生态与资本网络关联：
   - 运营与资本分配对标：CEO 信函明确列示其商业与资本配置长期研习 Henry Singleton（Teledyne）、Tom Murphy（Capital Cities）以及 Broadcom、Danaher 与 TransDigm；其中 Broadcom 同为本工作台重点跟踪的半导体与 AI 算力投资核心节点。
-  - 核心机构股东与战投：Berkshire Hathaway（NYSE: BRK.A / BRK.B）于 2026 年 7 月 IPO 认购 \$6.00 亿，并在 2026 年 10 月以 \$33.00/股私募增持 1,000 万股普通股再投 \$3.30 亿（10 月 29 日交割），合计出资 \$9.30 亿持有 4% 股权；Baillie Gifford Overseas Limited（通过 Baillie Gifford Co-Invest No. 1/No. 2 Fund、Baillie Gifford Private Companies Fund II、Baillie Gifford European Growth Trust plc 及 The Schiehallion Fund Limited 持股，总部位于 Edinburgh, United Kingdom，IPO 后占普通股 11.2%，2026 年 7 月 31 日 Schedule 13G 报 46,909,983 股）、Durable Capital Partners LP（管理 Durable Capital Master Fund LP 与 Durable Capital Opportunities Fund LP，位于 Bethesda, MD，2026 年 7 月 1 日 Schedule 13G 报 23,586,614 股）、Cox Investment Holdings, LLC（由 Atlanta 家族信托 Cox Family Voting Trust 控制，IPO 后占 8.3%）、Galileo Quattordici S.à r.l.（Luxembourg 实体，高管包括 Mario Marozzi、Claire Pepe、Mattia Scabeni 与 John Howard Burbank III，IPO 后占 6.9%）、StarTIP S.r.l.（Milano 实体，高管为 Giovanni Tamburi、Alessandra Gritti 与 Claudio Berretti，IPO 后占 4.9%）以及低于 5% 的老股减持方 HE Holdco V Limited（London）与 Tiger Iron Old Line SPV, L.P.（Andover, MA）构成主要外部股东；工作台本体亦记录 Pre-IPO 轮领投方 T. Rowe Price（\$7.10 亿轮次）及后续 2026 年 11 月关联 Mailchimp 交易公告的战略入股方 Intuit。
+  - 机构股东与战投：Berkshire Hathaway（NYSE: BRK.A / BRK.B）于 2026 年 7 月 IPO 认购 \$6.00 亿，并在 2026 年 10 月以 \$33.00/股私募增持 1,000 万股普通股再投 \$3.30 亿（10 月 29 日交割），合计出资 \$9.30 亿持有 4% 股权；Baillie Gifford Overseas Limited（通过 Baillie Gifford Co-Invest No. 1/No. 2 Fund、Baillie Gifford Private Companies Fund II、Baillie Gifford European Growth Trust plc 及 The Schiehallion Fund Limited 持股，总部位于 Edinburgh, United Kingdom，IPO 后占普通股 11.2%，2026 年 7 月 31 日 Schedule 13G 报 46,909,983 股）、Durable Capital Partners LP（管理 Durable Capital Master Fund LP 与 Durable Capital Opportunities Fund LP，位于 Bethesda, MD，2026 年 7 月 1 日 Schedule 13G 报 23,586,614 股）、Cox Investment Holdings, LLC（由 Atlanta 家族信托 Cox Family Voting Trust 控制，IPO 后占 8.3%）、Galileo Quattordici S.à r.l.（Luxembourg 实体，高管包括 Mario Marozzi、Claire Pepe、Mattia Scabeni 与 John Howard Burbank III，IPO 后占 6.9%）、StarTIP S.r.l.（Milano 实体，高管为 Giovanni Tamburi、Alessandra Gritti 与 Claudio Berretti，IPO 后占 4.9%）以及低于 5% 的老股减持方 HE Holdco V Limited（London）与 Tiger Iron Old Line SPV, L.P.（Andover, MA）构成主要外部股东；工作台本体亦记录 Pre-IPO 轮领投方 T. Rowe Price（\$7.10 亿轮次）及后续 2026 年 11 月关联 Mailchimp 交易公告的战略入股方 Intuit。
   - 投行与财务顾问网络：IPO 的 Global Leads and Joint Bookrunning Managers 为 Goldman Sachs International、J.P. Morgan 与 Allen & Company LLC（其中 J.P. Morgan 在工作台网络中亦任 FTAI Aviation 循环信贷牵头行及 Zipline 融资参与方），Joint Bookrunning Managers 涵盖 Wells Fargo Securities、BofA Securities、Jefferies、Evercore ISI、BNP Paribas、Mizuho、Societe Generale、Crédit Agricole CIB、IMI — Intesa Sanpaolo、UniCredit 与 Banca Akros — Gruppo Banco BPM（受 FINRA 监管框架覆盖）。
 
 #### 2. Platform 底座：高密度人才漏斗与 AI 工程管线
@@ -82,7 +82,7 @@ origin_domain: "sec"
 | Airtable | 2026-08-04 签约 / 2026-09-04 交割 | EV \$12.85 亿 / 股权约 \$22.5 亿 | 2026-06 ARR 约 \$4.80 亿（+20%+ YoY），50 万+ 组织（80% Fortune 100） | 100% 全现金收购，未计入 Q2 指引，管理层称将重投产品、客服与 GTM |
 | Miro | 2026-09-10 签约 / 2026-10-26 交割 | EV \$13.55 亿 / 股权约 \$17.9 亿 | ARR 约 \$6.00 亿（近 90% 企业/商业客户，750+ 客户 >\$10 万 ARR，近 400 万付费用户） | 全现金交割且原股东将 \$2.95 亿转投约 620 万股 BSP 新股；由 TLB 增发融资支持 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Bending Spoons 的核心竞争优势在于将“低于 0.04% 录用率的核心工程团队（Spooners）+ AI 原生开发与智能体管线（AI 参与 PR 超 90%、Alt-Spooner 处理量破千亿 tokens）+ 25% 无杠杆 / 65% 杠杆 IRR 约束”固化为跨品类的投后重构能力；不过，随着标的重心从轻量消费及工具软件转向 Airtable（ARR \$4.80 亿）与 Miro（ARR \$6.00 亿）等重企业工作流 SaaS，且公司最新 2032 年优先担保票据票息已升至 8.625%–9.625%、存量内生营收增速仅 3%（Remini 与 Splice 下滑），其能否在保持企业级大客户留存与 GTM 扩张的同时兑现过往降本提效曲线，将是决定这台并购机器长期复利上限的关键检验。
 

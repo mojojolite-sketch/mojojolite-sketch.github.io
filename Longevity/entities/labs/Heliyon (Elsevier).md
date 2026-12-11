@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：同行评审开放获取期刊主页
+- 定位与说明：同行评审开放获取期刊主页
 - 关联账号与官方入口：
   - Publisher（Heliyon (Elsevier)）：[机构／作者主页](https://www.sciencedirect.com/journal/heliyon) · 登记对象 `digest-publisher-8dc69c6fb82966b56e7504a7` — 同行评审开放获取期刊主页
 
@@ -29,7 +29,7 @@ Heliyon 是爱思唯尔（Elsevier）旗下于 2015 年创办的全学科开放�
   > = ABSTRACT = Purple-fleshed sweetpotatoes (PFSPs) are considered to be a healthy food and there are many methods to process in family. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

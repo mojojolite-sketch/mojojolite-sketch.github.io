@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：领投 Fal \$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会
+- 定位与说明：领投 Fal \$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会
 - 关联账号与官方入口：
   - VC Official Site（Bessemer Venture Partners）：[机构／作者主页](https://www.bvp.com/) · 登记对象 `digest-publisher-0ddfee448ccbef3c2a4635cf` — 领投 Fal \$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会
 
@@ -40,7 +40,7 @@
   > - Bessemer Venture Partners led Fal's \$1.3 billion Series F round at a \$16 billion valuation, with partner Talia Goldberg joining Fal's board. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

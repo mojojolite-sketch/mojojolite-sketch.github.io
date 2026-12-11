@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Origami Robotics 官方 YouTube 频道
+- 定位与说明：Origami Robotics 官方 YouTube 频道
 - 关联账号与官方入口：
   - YouTube（Origami Robotics）：[账号主页](https://www.youtube.com/@OrigamiRobotics-b5m) · 登记对象 `digest-publisher-ad44077a2c761a05e20d385f` — Origami Robotics 官方 YouTube 频道
 
@@ -37,7 +37,7 @@
   > URL: https://www.youtube.com/watch?v=MGs3DC7nwNM \{"title":"Robotics Experts Discuss Real2Sim2Real and the Future of Robot Learning","author\_name":"Origami — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -24,10 +24,10 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/3c5a2846df0df7176d33e578229422620a4780868cd3d08c3d5a095ace18d85c) · 固定材料版本 `digest-material-3c5a2846df0df7176d33e578229422620a4780868cd3d08c3d5a095ace18d85c@1` · [一手原站](https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment) · [触发线索（机械智心）](https://mp.weixin.qq.com/s/kRyvheNcETZZY3i15Ux9Rg)
 
-### 核心定义、背景归属与实证边界
-- ==TerraFirma 是什么（核心定义）==：一家总部位于美国德州奥斯汀（Buda 基地）的自主施工与土方工程公司，通过在常规挖掘机、推土机与轮式装载机上加装激光雷达（LiDAR）、摄像头、GPS 与计算单元，并由集中式远程调度中心 Mission Control 执行「混合自主（Mixed Autonomy）+ 一控多机」调度，以垂直总承包商身份直接交付场地平整、挖沟与压实等土方工程结果，解决重型建筑业长期面临的熟练机手短缺与设备昼夜稼动率低下问题。
+### 定义、背景归属与实证边界
+- ==TerraFirma 是什么（定义）==：一家总部位于美国德州奥斯汀（Buda 基地）的自主施工与土方工程公司，通过在常规挖掘机、推土机与轮式装载机上加装激光雷达（LiDAR）、摄像头、GPS 与计算单元，并由集中式远程调度中心 Mission Control 执行「混合自主（Mixed Autonomy）+ 一控多机」调度，以垂直总承包商身份直接交付场地平整、挖沟与压实等土方工程结果，解决重型建筑业长期面临的熟练机手短缺与设备昼夜稼动率低下问题。
 - 背景与归属：本文综合四份一手公开材料交叉核对——TerraFirma 官网主站（[terrafirma.inc](https://terrafirma.inc/)）、2026 年 12 月 1 日领投机构 Felicis 合伙人 Graham Littlehale 与 Sundeep Peechu 发布的官方投资备忘录（[Breaking Ground](https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment)）、北美自动化行业协会 A3 Market Intelligence 总监 Aaron Prather 的行业拆解（[A3 Industry Insights](https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots/boa)）以及 SiliconANGLE 现场融资报道（[SiliconANGLE](https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/)）。公司由前 SpaceX 工程师 Noah Schochet（CEO，曾参与 Starship、Starlink 与 Starshield）与 Noah McGuinness（CTO）于 2024 年创办；2026 年 7 月完成 \$115M 融资（含 Kleiner Perkins 领投的 \$100M A 轮），2026 年 12 月 1 日宣布完成由 Felicis 领投的 \$290M B 轮融资，投后估值达 \$2.9B（累计融资约 \$405M），参投方涵盖 Kleiner Perkins、Bain Capital Ventures、Lithos Capital、Trust Ventures、Banner Ventures、Glade Brook Capital Partners、137 Ventures、Saga Ventures、Definition Capital、Ravelin Capital、Riot Ventures 与 Katie Haun。
-- 核心实证与边界：
+- 实证与边界：
   - 量化实证：截至 2026 年 11 月，TerraFirma 团队由 6 月的 53 人扩至 166 人，改装机器人机队自 7 月以来翻倍至 80 台（涵盖挖掘机、推土机与轮式装载机），已在全球三大洲落地 16 至 18+ 个实际工程项目（涵盖北奥斯汀 Andrews 小学、Circuit of The Americas F1 赛道场地、可服务约 1 万户居民的 Kohlenberg 变电站地基、American Housing Corp 保障房及水库等），预计 2026 年来自真实施工项目的营收超过 \$90M。单名远程飞行员（robot pilot）可在德州 Mission Control 中心同时监管 3 至 4 台设备并推行三班倒作业，使合适项目的土方工期最多缩短至传统承包商的三分之一。
   - 实证与披露边界：公司尚未公开经审计的 GAAP 财务报表、项目级毛利率、设备采购与改装 BOM 成本及资产负债表债务结构（预期营收超 \$90M 与盈利声明均来自 CEO 公开表态）；SEC EDGAR 尚未检索到公开 Form D 文件，BusinessWire 原通稿抓取超时且 Forbes 报道原文受访问限制，部分关于单机改装 4 至 8 小时、极端障碍远程接管与电竞背景操机手招募的细节缺乏一手原始文本逐字核验。
 > 口径与利益披露：核心业务叙事与技术架构来自 TerraFirma 官网、领投方 Felicis 合伙人背书文章及客户 Rogers-O'Brien Construction CIO Todd Wynne 证言，各方均对「混合自主 + 垂直总包」路径持正面立场；本文同时引入第三方行业协会 A3 对工时算术归因与 32 倍市销率估值的独立审视进行平衡校对。
@@ -36,7 +36,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 ![原站图表 · Two charts. Left (illustrative): cost versus autonomy rises sharply as autonomy approach…](assets/auto_web_3c5a2846_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 「混合自主 + 远程一控四机」技术栈与成本拐点
 - 三层软件与执行栈：TerraFirma 官网披露其人机在环自主（Human-in-the-loop autonomy）架构由三部分构成——① 施工前规划套件 Mission Planner，负责基于二维图纸自动生成三维地形切填方（Cut/Fill）仿真、项目报价、施工排班与物流编排；② 远程指挥中枢 Mission Control，部署于德州总部，用于跨工地统筹设备作业时序与多机协同；③ 现场执行层 Accelerated Operations，将常规重型工程机械加装摄像头、LiDAR、GPS 与计算单元实现半自主作业，并配备多层自动安全冗余系统探测人员与避障，同时借助 LiDAR 实时核查场地高程（grade check）。
@@ -60,7 +60,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 | 班次与设备稼动率 | 远程中心支持早中晚三班倒，合适工况下工期最多压至传统 1/3 | 依赖客户施工方的现场排班与设备调度体系 | 通常受限于单班每天 8 小时与偏远工地招工难 |
 | 资本开支与估值锚点 | 自持 80 台机队与 166 人团队，2026-12 B 轮 \$290M（估值 \$2.9B，2026E 营收 >\$90M） | 轻资产改装授权模式，2026-10 C 轮 \$600M（估值 \$4.1B） | 重资产低估值倍数，受人力成本与工期磨合拖累 |
 
-### 核心观点
+### 观点
 - ==观点==：TerraFirma 通过「混合自主（放弃 100% 全无人长尾攻坚，用远程一控四机配合三班倒换取稼动率跃升）+ 垂直工程总包（自持设备直接卖工程结果）」，在 2 年内将重型施工机器人拉入 >\$90M 年化创收周期，打破了机器人硬件向薄利传统承包商推销难的死结（综合 Felicis 投资逻辑与 A3 行业拆解）；`本工作台推断` 其 \$2.9B（约 32 倍 2026E 营收）高估值的真正兑现前提在于单台重型机械的资本回报率与跨周期稼动率能显著超越传统承包商均值，后续需重点跟踪其车队从 80 台向百台以上扩容后的自由现金流、项目级毛利率及远程多机并发安全事故记录。
 
 ---

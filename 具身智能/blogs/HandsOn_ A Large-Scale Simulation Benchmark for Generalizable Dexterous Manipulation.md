@@ -36,11 +36,11 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 ![原站图表 · HandsOn paper overview: robot platform, representative tasks, dataset statistics, and Co…](assets/auto_web_67cb95c7_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、业务切口与核心机制
+### 一、业务切口与机制
 
-- ==HandsOn 是什么（核心定义）==：HandsOn（arXiv:2610.26765，2026-10-19）是一套面向高自由度五指灵巧手的开源仿真评测基准与人类遥操数据集——将 66 项需要多指精细配合的桌面任务（50 项带示范训练测试 Core-50 + 16 项零示范泛化迁移 Transfer-16）放入统一物理仿真器（NVIDIA Isaac Sim 5.1 / PhysX），配套 18,000 条人类遥操轨迹（56 小时、3 同步视角）与分阶段失败诊断状态机，用于给 VLA、WAM、DP 与 VLM 策略提供统一的可复现打分尺子（解决既有基准偏重二指夹爪、灵巧手模型成绩无法横向比较的缺口）。
+- ==HandsOn 是什么（定义）==：HandsOn（arXiv:2610.26765，2026-10-19）是一套面向高自由度五指灵巧手的开源仿真评测基准与人类遥操数据集——将 66 项需要多指精细配合的桌面任务（50 项带示范训练测试 Core-50 + 16 项零示范泛化迁移 Transfer-16）放入统一物理仿真器（NVIDIA Isaac Sim 5.1 / PhysX），配套 18,000 条人类遥操轨迹（56 小时、3 同步视角）与分阶段失败诊断状态机，用于给 VLA、WAM、DP 与 VLM 策略提供统一的可复现打分尺子（解决既有基准偏重二指夹爪、灵巧手模型成绩无法横向比较的缺口）。
 - 背景与归属：由清华大学 C3I 实验室（第一作者 Tianwei Luo）、北京自然意志科技有限公司（Nature Will / NatureWill，通讯作者丁宁 `Ning Ding`）、北京邮电大学与北京大学联合发布（联合作者含 `Haozhan Li` 等），开源仓库 [TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn) 同步标注 NatureWill 与 TsinghuaC3I 标识，主实验硬件（ROKAE AR5-08 + Wuji 20-DoF 手）与自然意志同月发布的 [NW-TR-2026-001](行动的意志｜Natura-1%20物理通用基础模型.md) 真机平台同源。
-- Empirical 核心结果与实证边界：
+- Empirical 结果与实证边界：
   - 实测能力上限偏低：在统一仿真下评测 10 种主流策略（5 款 VLA、3 款 WAM、单任务 DP、零微调 GPT-6 Astra），最佳多任务模型 OpenWAM 的 Core-50 成功率仅 29.1%（π0.5 为 24.9%、LingBot-VLA 为 19.7%、无微调 GPT-6 仅 5.2%）；未见任务迁移 Transfer-16 各训练策略接近 0%（最高 DM0.5 0.9%，3 项柔性体任务全员 0.0%）；手持工具使用仅 2.9%、精密插装仅 2.2%，65%–83% 超时局停滞在接触建立与释放保位。
   - 多灵巧手与真机实证边界（核查 4.6 节、Appendix F 与仓库 [docs/robot-assets.md](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md)）：资产目录确已列载多款工业臂与灵巧手（含 Wuji Hand 1、Wuji Hand 2、Sharpa Wave 等），但全文 18,000 条 PhysX 轨迹及全部 Core-50 / Transfer-16 打分实验均仅运行于单一固定配置（ROKAE AR5-08 双臂 + 第一代 20-DoF Wuji Hand + NVIDIA PhysX），其余手型尚未完成控制器适配与评测认证；真机部分（Appendix F）仅为单物理平台少数定性迁移录像，未配对可控基线，亦未报告真机成功率。
 
@@ -105,7 +105,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 本工作台推断：HandsOn 最大的产业价值在于打破了「灵巧手 VLA/WAM 演示视频即通用能力」的乐观滤镜——同一套主流开源 VLA/WAM（π0.5、DM0.5、LingBot-VLA、OpenWAM 等）在统一物理仿真基准下，面对纯视觉 20-DoF 灵巧手的工具使用与精密插装几乎全军覆没（2.2%–2.9%），而缺乏触觉与力反馈的仿真环境恰恰放大了接触建立、防误触与释放保位等真实难点；但从资产可信度审视，若要真正把「跨灵巧手通用基准」做实，团队仍须补齐 Sharpa Wave、Wuji Hand 2 等异构灵巧手的控制器适配与公开打分，否则基准结论仍受限于单一硬件形态。
 
-### 核心观点
+### 观点
 - ==观点==：HandsOn 是目前数据规模（18,000 条人类仿真遥操、56 小时三视角）与基线覆盖面（10 种主流策略含 VLA、WAM、DP 与 GPT-6）最完整的纯仿真灵巧操作基准之一，其 29.1%（Core-50）与 0.4%（Transfer-16）的实测天花板有力证伪了当前开源 VLA/WAM 在高自由度工具操作（2.9%）与精密插装（2.2%）上的泛化成熟度；不过其「支持 5 臂 6 手」当前主要体现为资产与接口目录（`docs/robot-assets.md`），核心评测协议与全部公开分数仍锁定于 ROKAE AR5-08 + Wuji Hand 1 + PhysX 单一配置，且真机缺乏受控定量成功率，跨本体通用性与 Sim-to-Real 闭环增益尚未在本文内完成实证。
 
 ---

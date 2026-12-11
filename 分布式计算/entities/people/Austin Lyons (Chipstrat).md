@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis与Bernstein分析师。
+- 定位与说明：• 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis与Bernstein分析师。
 - 关联账号与官方入口：
   - Substack（Austin Lyons / Chipstrat）：[账号主页](https://newsletter.chipstrat.com/) · 登记对象 `digest-publisher-db55c96b901672bddd20ba52` — • 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis与Bernstein分析师。
 
@@ -36,6 +36,6 @@
   > Financing, bottlenecks, pricing power, Nvidia, GPUs vs XPUs, enterprise AI. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 - 当前收录材料的主张与实验指标均保持 `verification=pending`，尚未发现显式冲突；待结合后续实机部署或独立复核进一步检验。

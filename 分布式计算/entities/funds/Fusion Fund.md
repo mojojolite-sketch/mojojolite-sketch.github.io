@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：• 硅谷知名早期深科技VC（2015年由张璐创立，前身为NewGen Capital），管理规模超5亿美元（2025年Fund IV超募1.9亿美元）。 • 聚焦Enterprise AI、医疗AI与深科技（工业自动化/太空科技）Pre-Seed至A轮投资。 • 拥有由前惠普全球CTO Shane Wall领衔的45+财富500强CTO网络（Fusion CXO Network）。
+- 定位与说明：• 硅谷知名早期深科技VC（2015年由张璐创立，前身为NewGen Capital），管理规模超5亿美元（2025年Fund IV超募1.9亿美元）。 • 聚焦Enterprise AI、医疗AI与深科技（工业自动化/太空科技）Pre-Seed至A轮投资。 • 拥有由前惠普全球CTO Shane Wall领衔的45+财富500强CTO网络（Fusion CXO Network）。
 - 关联账号与官方入口：
   - 机构官网（Fusion Fund）：[机构／作者主页](https://www.fusionfund.com/) · 登记对象 `digest-publisher-c2fd819d3d37e9447dbba18a` — • 硅谷知名早期深科技VC（2015年由张璐创立，前身为NewGen Capital），管理规模超5亿美元（2025年Fund IV超募1.9亿美元）。 • 聚焦Enterprise AI、医疗AI与深科技（工业自动化/太空科技）Pre-Seed至A轮投资。 • 拥有由前惠普全球CTO Shane Wall领衔的45+财富500强CTO网络（Fusion CXO Network）。
 
@@ -25,7 +25,7 @@
   > # Primary Source Dossier: Fusion Fund (Lu Zhang) Investment Methodology, Industry Reports & SpaceX Q3 2026 / IPO Fact-Check Compiled: 2026-11-09 Target Article ID: 2d8b7e14fbce1dd8962b07f9b4cd38d4b744756cd73fb4e816e880a989930d2c Title: 《对话SpaceX投资人张璐：马斯克的5000亿美元增长目标，靠什么支撑？ — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《对话SpaceX投资人张璐：马斯克的5000亿美元增长目标，靠什么支撑？》
 

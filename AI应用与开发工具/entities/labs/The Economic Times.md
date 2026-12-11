@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道
+- 定位与说明：首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道
 - 关联账号与官方入口：
   - web（The Economic Times）：[机构／作者主页](https://economictimes.indiatimes.com/) · 登记对象 `digest-publisher-430e356e809df1c237a55955` — 首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道
 
@@ -25,7 +25,7 @@
   > If completed at the current terms, the round will mark a sharp re-rating for the company less than a year after it raised \$15 million from Salesforce Ventures, Accel and Together Fund at a valuation of around \$60 million. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

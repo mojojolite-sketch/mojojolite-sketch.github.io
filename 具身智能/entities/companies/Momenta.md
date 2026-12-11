@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 2026年7月港股IPO市值超700亿港元。
+- 定位与说明：• 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 2026年7月港股IPO市值超700亿港元。
 - 关联账号与官方入口：
   - 机构官网（Momenta）：[机构／作者主页](https://www.momenta.ai/) · 登记对象 `digest-publisher-e8dea3bd3072a75a6e563c84` — • 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 2026年7月港股IPO市值超700亿港元。
 
@@ -38,7 +38,7 @@
   > \* The vehicle displayed is merely an illustration, instead of a real-world vehicle or a product of our Company. Our Company is principally engaged in providing OEMs with driving automation software solutions. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

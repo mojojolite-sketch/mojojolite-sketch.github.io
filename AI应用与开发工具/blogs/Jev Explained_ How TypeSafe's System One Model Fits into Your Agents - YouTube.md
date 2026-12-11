@@ -40,7 +40,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 ![原站原图](assets/auto_web_fc7e6b30_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、业务切口与核心机制
+### 一、业务切口与机制
 
 立场与利益相关标注：本访谈发布于 @LangChain 官方频道，主持人 Sydney Runkle（LangChain 开源产品经理）代表 Agent 框架与 LangSmith Evals 平台方，有推动多模型集成与 LangSmith 在线评测流量的生态激励；受访人 Sasha Sheng（TypeSafe AI 联合创始人兼 COO）代表模型与数据研发方，在刚完成 A 轮融资阶段具备展示 Jev 速度、成本与零类型错误优势的商业诉求。双方存在联合推广 langchain-typesafe 与 LangSmith 商业生态的共同利益。
 
@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 - 对比轻量级 LLM（Structured Outputs）：以 Jack & Jill 场景为例，Gemini 3.1 Flash Lite 虽然已属极低价生成模型，但在高频筛选流中仍需为输出推理 token 付费且存在序列解码延迟与方差；Jev 凭借免费输出与并行打分具备成本优势，但当下游需要书面审计理由或复杂长程代码生成时，仍需主干 LLM 兜底。
 - 对比自训判别式小模型：企业自训 BERT 类分类器部署成本更低且数据不出域，但每次新增业务维度均需重新标注训练；Jev 通过统一原语降低冷启动门槛，但闭源托管与补贴后毛利可持续性仍待验证。
 
-### 核心观点
+### 观点
 - ==观点==：==System One 决策模型的核心价值在于把 Agent 循环内高频、低自由度的路由、Guardrails 门控与在线评测从自回归文本生成解耦为可校准概率原语，但其真实替代对象是轻量级小模型与规则系统（生产实测约 8x 降本与 2x 提速），而非旗舰推理模型，且强依赖问题原子化拆解与短上下文约束。==
 
 ---

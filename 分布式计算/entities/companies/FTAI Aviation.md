@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体
+- 定位与说明：含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体
 - 关联账号与官方入口：
   - website（FTAI Aviation）：[机构／作者主页](https://www.ftaiaviation.com/) · 登记对象 `digest-publisher-8b59d05de4959850429747c9` — 含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体
 
@@ -76,7 +76,7 @@
   > Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits) 一手发布主体：Solaris Energy Infrastructure & FTAI — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
 

@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/42129386af82268ad1db86e120cd393ad13b888c4f32f6b87a576161865099d1) · 固定材料版本 `digest-material-42129386af82268ad1db86e120cd393ad13b888c4f32f6b87a576161865099d1@1` · [一手原站](https://generalistai.com/blog/gen-1-5)
 
-- ==核心结论/观点==：2026 年下半年，硅谷两大头部具身基模独角兽 Generalist AI（Pete Florence、Andy Zeng 等创立）与 Skild AI（CMU 教授 Deepak Pathak、Abhinav Gupta 创立）同步将具身模型竞争推入 「物理上下文学习（Physical In-Context Learning, ICL）+ 仿真自博弈后训练（Physical Self-Play RL）」 新阶段：① Generalist AI 发布 GEN-1.5：在数十万小时真机物理交互预训练的 GEN-1（特定工业基准成功率达 99%）之上，GEN-1.5 仅需在上下文窗口内输入一段 3–12 秒 的单次动作演示，即可在不更新任何模型权重（零梯度微调）的前提下完成新物理技能的 One-Shot Physical Prompting；② Skild AI 发布 S1 与 Physical Self-Play：将单条人类操作视频直接作为 Prompt 驱动机器人实时执行长达 10 分钟 的未见长程操作，并引入物理自博弈强化学习突破人类遥操作数据天花板。
+- ==结论/观点==：2026 年下半年，硅谷两大头部具身基模独角兽 Generalist AI（Pete Florence、Andy Zeng 等创立）与 Skild AI（CMU 教授 Deepak Pathak、Abhinav Gupta 创立）同步将具身模型竞争推入 「物理上下文学习（Physical In-Context Learning, ICL）+ 仿真自博弈后训练（Physical Self-Play RL）」 新阶段：① Generalist AI 发布 GEN-1.5：在数十万小时真机物理交互预训练的 GEN-1（特定工业基准成功率达 99%）之上，GEN-1.5 仅需在上下文窗口内输入一段 3–12 秒 的单次动作演示，即可在不更新任何模型权重（零梯度微调）的前提下完成新物理技能的 One-Shot Physical Prompting；② Skild AI 发布 S1 与 Physical Self-Play：将单条人类操作视频直接作为 Prompt 驱动机器人实时执行长达 10 分钟 的未见长程操作，并引入物理自博弈强化学习突破人类遥操作数据天花板。
 - 场景与利益相关标注：原始材料来自 Generalist AI 与 Skild AI 官方模型发布博客；两家公司均处于高估值一级市场商业化竞速阶段，官方演示视频与基准测试天然偏向展示成功轨迹，需对其在非结构化干扰及高精度力控公差下的零样本/单样本边界进行独立复核。
 
-### 一、 2026 四大具身基础模型技术路线与新技能适应范式横评
+### 一、2026 四大具身基础模型技术路线与新技能适应范式横评
 
 | 模型与团队 | 预训练数据底座 | 适应新任务的核心机制 | 所需新任务样本量 | 是否需要梯度微调（Fine-tuning） | 长程任务跨度与代表能力 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -38,7 +38,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 | Physical Intelligence π0.7 + MEM | 跨本体真机遥操作 + VLM 互联网先验 | Multi-Scale Embodied Memory (arXiv:2603.03596) + 在线 RL 提取 + Pi API | 数十条演示（经 Pi API 云端微调） | 支持云端托管微调与在线 RL 策略提炼 | 短期视频编码 + 长期文本记忆摘要，支持 10–15 分钟厨房清理等跨工序复合任务 |
 | NVIDIA DreamZero / VFlash | 世界动作模型（WAM）视频生成底座 | 14B 自回归扩散蒸馏 + 推测解码并行验证 | 少量跨形态锚定样本 | 需蒸馏高频动作头 | 解决自回归世界模型推理慢瓶颈，赋予强开放世界物理常识先验 |
 
-### 二、 概念演进与物理机制复盘：为什么「零微调物理上下文提示」是商业化分水岭？
+### 二、概念演进与物理机制复盘：为什么「零微调物理上下文提示」是商业化分水岭？
 
 1. ✅ 产线换型经济学复核：将产线换线停机时间从「数天」压缩至「数秒」
    - 本工作台核查确认，在传统 VLA 范式下，每当工厂产线更换一个新零件 SKU，部署团队就必须采集数百条遥操作轨迹、上传云端跑数小时微调、再下发权重验证——换线停机成本极高；
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 2. ⚠️ 物理边界复核：视觉/运动学 Prompt 无法替代高频接触力反馈（本工作台推断）
    - 本工作台推断，单条 3–12 秒视频或轨迹 Prompt 能传递「运动学轨迹形状与抓握位姿（Kinematics）」，但对于需要毫米级盲插、过盈配合或柔性线束装配的工位，纯视觉上下文提示无法获知接触面的摩擦系数与内应力分布，仍需结合小批量真机力控梯度微调（Generalist AI 亦承认小批量梯度步可进一步显著提分）。
 
-### 核心观点
+### 观点
 - ==观点==：具身基模正形成清晰的「两阶段自适应标准流」——先用 GEN-1.5 / Skild S1 的 One-Shot Physical Prompting 在 10 秒内冷启动新工位（达到 70%–85% 初始成功率），再利用在线强化学习（Online RL / Self-Play）在运行中将成功率推向工业级 >99%。
 
 ---

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - 公司官网（Recursion Pharmaceuticals）：[机构／作者主页](https://www.recursion.com/) · 登记对象 `digest-publisher-e376e977b3acc2329ceb6b8c`
 
@@ -53,7 +53,7 @@
   > •New Phase 2 REC-4881 data presented at CGA-IGC in an expanded adult population aged 18 years and older show deep, durable polyp burden reductions in FAP, with activity throughout the GI tract and in larger, higher-risk polyps. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
 

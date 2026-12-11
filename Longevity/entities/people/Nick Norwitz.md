@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Harvard Medical School 医学博士生 / Oxford 神经代谢博士 Nick Norwitz 官方频道
+- 定位与说明：Harvard Medical School 医学博士生 / Oxford 神经代谢博士 Nick Norwitz 官方频道
 - 关联账号与官方入口：
   - YouTube（Nick Norwitz）：[账号主页](https://www.youtube.com/@nicknorwitzMDPhD) · 登记对象 `digest-publisher-45631011e47d1f6c57f2047f` — Harvard Medical School 医学博士生 / Oxford 神经代谢博士 Nick Norwitz 官方频道
 
@@ -31,7 +31,7 @@
   > Correspondence: nicholas\_norwitz@hms.harvard.edu (N.G.N.); dave@citizensciencefoundation.org (D.F.) — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

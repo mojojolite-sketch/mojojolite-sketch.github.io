@@ -30,7 +30,7 @@ origin_domain: "youtube"
 
 本访谈于 2026-11-12 发布于风险投资人 Sarah Guo（Conviction）与 Elad Gil 主持的《No Priors》播客，受访者 Max Jaderberg 为 Alphabet 分拆子公司 Isomorphic Labs 总裁。==口径与利益披露==：Alphabet 及 Thrive Capital（2025 年领投 6 亿美元外部融资）持有 Isomorphic Labs 股权，嘉宾有明确动机论证闭源药物设计引擎的长期高毛利壁垒，并淡化临床周期长与资金沉淀风险；两名主持人亦长期重仓应用层 AI 赛道，对话默认偏向垂直整合优于纯粹 API 卖水。
 
-## 核心拆解与跨赛道实证核查
+## 拆解与跨赛道实证核查
 
 ### 一、15 年与 15 亿美元药研困局下的工程切入点
 
@@ -52,7 +52,7 @@ Max Jaderberg 明确表示 Isomorphic Labs 绝不对外出售 API 或模型 Toke
 
 - ⚠️ 高毛利管线账的资本前提（本工作台推断）：交叉核对 AI医药 赛道《[Recursion Pharmaceuticals Q3 2026 Form 10-Q](../../AI医药/blogs/Recursion%20Pharmaceuticals%20Q3%202026%20Form%2010-Q_%20Revenue%20Jumps%20to%20%2418.55M%20%28%2410M%20Sanofi%20Milestone%29%20&%20Net%20Loss%20Narro.md)》可见，“不做 API、押注自研管线”极其依赖母体或一级市场巨额耐心资本托底——Recursion 在 2026 前 9 个月研发仍消耗高位现金、营收仅 \$32.69M（靠 Sanofi 单笔 \$10M 里程碑撑起 Q3 的 \$18.55M），最终不得不在 10 月以约 \$3.04/股折价增发 6,150 万股募资 \$1.872 亿续命，甚至曾用 RXRX 股票向卖水人 Tempus AI 抵付数据应收账款。Isomorphic 依靠 Alphabet 算力与 \$600M 外部融资暂时绕开了二级市场折价摊薄，但若其引擎设计的分子无法在人体 Phase 1/2 显著压低毒性失败率，远期里程碑依然无法线性兑现。
 
-### 核心观点
+### 观点
 - ==观点==：==AI 药物设计的基础结构预测能力已在 2026 年随 RFD4-Proteina 与 Boltz-2 快速平权，Isomorphic Labs 拒绝出售 API/Token 而选择闭源垂直整合，能否跑通高毛利商业闭环的唯一试金石不再是分子对接得分，而是其模型对人体临床毒性与 ADMET 成药性的真实预测胜率，以及能否在耗尽 \$600M 融资与药企首付款前拿到首批人体临床概念验证数据==。
 
 ---

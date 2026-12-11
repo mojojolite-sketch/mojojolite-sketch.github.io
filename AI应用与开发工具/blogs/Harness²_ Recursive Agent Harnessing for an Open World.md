@@ -27,10 +27,10 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5) · 固定材料版本 `digest-material-8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5@1` · [一手原站](https://github.com/google-research/harness2) · [触发线索（冰河技术）](https://mp.weixin.qq.com/s/HCt_zSiOiLYSv-yEjrz70A)
 
-## 核心观点
+## 观点
 
 - ==观点==：==锁死模型权重时，以行为对比和经验库进化执行壳==可稳定提分，但主表收益依赖强模型担任外置编辑器。
-- ==核心定义==：Harness² 通过==任务级 Propose-Probe-Compose 与元层经验库==在线修改 8 类运行时文件组件。
+- ==定义==：Harness² 通过==任务级 Propose-Probe-Compose 与元层经验库==在线修改 8 类运行时文件组件。
 - 背景与归属：西北大学与 Google Cloud AI Research 联合发布（arXiv:2610.14224）；场景与利益：Apache 2.0 科研原型，非官方产品。
 
 ## 双层递归机制与八大可编辑组件
@@ -77,7 +77,7 @@ Harness² 将智能体拆分为权重冻结的底层模型 M 与可编辑的执�
 - 关键分域与对比基准：在 WorkBuddy-Bench（测试集 Code 40 / Web 35 / Office 25 题）上，Gemini 3.5 Flash + OpenCode 在 k=5 下取得 Code 80.8（+7.4）、Web 78.3（+8.4）与 Office 83.4（+9.4），分别领先各自固定生产级 Harness（Claude Code、Codex、CodeBuddy）中的最强者 4.6、5.8 与 4.9 分；JobBench 报告 34 题测试集加权得分；LAB 报告 100 题留出集 Partial 通过率（总流含 1,143–1,251 项法律任务）。
 - 帕累托效率与工具可靠性：在计入全部探测与编辑开销的总 Token 曲线（Figure 6）上，Harness² 在 k=1 与 k=5 两档均位于经验帕累托前沿，且 Meta-Harness 的总计算量高于 k=5 的 Harness² 而得分更低；Table 7 显示单步优化将 WorkBuddy-Bench、JobBench 与 LAB 的工具调用错误率分别压降 37.5%（0.8%→0.5%）、36.8%（14.4%→9.1%）与 20.0%（2.0%→1.6%）。
 
-### 核心组件消融与跨任务迁移
+### 组件消融与跨任务迁移
 
 - 机制拆解消融（Table 3，Gemini 3.5 Flash + OpenCode，k=1）：在 WorkBuddy-Bench（77.5）与 JobBench（36.0）上，移除跨任务经验库（w/o library）分别下降 3.1 分与 1.8 分；取消双路视角拆分（w/o scoping）分别下降 2.9 分与 3.7 分；跳过组合改选单路最优（w/o composition）分别下降 1.6 分与 1.9 分。
 - 八类组件贡献消融（Table 6，k=5，基准 80.8）：移除 Skills 在 Code 与 Web 上打击最大（分别掉 3.6 与 6.9 分，三域均值掉 5.3 分）；移除 Scripts 对 Office 影响最大（掉 7.4 分，均值掉 3.7 分）；移除提示词相关组件均值仅掉 1.5 分。在修改分布上，Skills 与 Scripts 合计占据各基准约半数改动。

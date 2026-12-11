@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Stably AI 旗下 Orca 官网
+- 定位与说明：Stably AI 旗下 Orca 官网
 - 关联账号与官方入口：
   - Official Site（Stably AI (Orca)）：[机构／作者主页](https://orca.dev/) · 登记对象 `digest-publisher-dc7b8c854ebe1e89794fe385` — Stably AI 旗下 Orca 官网
 
@@ -58,7 +58,7 @@
   > Orchestration — Orca Docs Orca 145.1k Plugins Download Search docs ⌘ K Start Here What is Orca? — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
 

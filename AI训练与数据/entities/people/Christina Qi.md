@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。 Databento CEO Christina Qi 官方 X 账号主页。
+- 定位与说明：Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。 Databento CEO Christina Qi 官方 X 账号主页。
 - 关联账号与官方入口：
   - Official Website（Christina Qi）：[机构／作者主页](https://www.christinaqi.com/) · 登记对象 `digest-publisher-e140d7df94d9ddb9781c489f` — Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。
   - X（Christina Qi）：[账号主页](https://x.com/christinaqi) · 登记对象 `digest-publisher-03c74f2b0385ef66f1118a2d` — Databento CEO Christina Qi 官方 X 账号主页。
@@ -40,7 +40,7 @@
   > - Databento announced a \$100 million Series C financing round on November 12, 2026, reaching unicorn status at a \$1.1 billion post-money valuation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

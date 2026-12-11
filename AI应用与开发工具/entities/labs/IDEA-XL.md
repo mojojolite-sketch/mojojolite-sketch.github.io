@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：托管 BioKinema 推理代码与基准脚本。
+- 定位与说明：托管 BioKinema 推理代码与基准脚本。
 - 关联账号与官方入口：
   - GitHub（IDEA-XL (GitHub)）：[账号主页](https://github.com/IDEA-XL) · 登记对象 `digest-publisher-442ec204d83743b20feafd6e` — 托管 BioKinema 推理代码与基准脚本。
 
@@ -25,7 +25,7 @@
   > BioKinema is a physically grounded generative model that predicts continuous-time, all-atom biomolecular trajectories at a fraction of the cost of traditional molecular dynamics (MD) simulations. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》
 

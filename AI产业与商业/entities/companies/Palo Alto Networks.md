@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口
+- 定位与说明：全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口
 - 关联账号与官方入口：
   - Investor Relations（Palo Alto Networks）：[机构／作者主页](https://investors.paloaltonetworks.com/) · 登记对象 `digest-publisher-47db8a2cad320e84f9299ae1` — 季度财报、业绩新闻稿与 SEC 申报汇总入口
   - Official Site（Palo Alto Networks）：[机构／作者主页](https://www.paloaltonetworks.com/) · 登记对象 `digest-publisher-a3c31e89a841df37d77d00f1` — 全球网络安全平台产品与 AI 安全方案官方主站
@@ -48,7 +48,7 @@
   > Build what's next with Claude. Secure it with Palo Alto Networks. Discover how. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

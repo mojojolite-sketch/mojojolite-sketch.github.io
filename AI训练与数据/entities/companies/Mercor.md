@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Mercor 主站入口 Mercor 官方 Hugging Face 开源基准与数据集组织入口。
+- 定位与说明：Mercor 主站入口 Mercor 官方 Hugging Face 开源基准与数据集组织入口。
 - 关联账号与官方入口：
   - Hugging Face（Mercor）：[账号主页](https://huggingface.co/mercor) · 登记对象 `digest-publisher-88370e0b565528fc2aea0dc6` — Mercor 官方 Hugging Face 开源基准与数据集组织入口。
   - Official Site（Mercor）：[机构／作者主页](https://www.mercor.com/) · 登记对象 `digest-publisher-609327d9d71d40be6d1d35d2` — Mercor 主站入口
@@ -69,7 +69,7 @@
   > 【信源巡检核心摘要】 AI 专家数据与模型评测平台 Mercor 宣布完成 7.5 亿美元 D 轮融资，投后估值达到 200 亿美元，较 2025 年 10 月 C 轮 100 亿美元估值翻倍；参投方包括 NVIDIA、Salesforce、Benchmark、General Catalyst、Felicis、Zoom 及 Apollo 关联基金。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

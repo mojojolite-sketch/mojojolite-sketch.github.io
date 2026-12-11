@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融资（估值38亿美元），实现~20%零样本全长抗体湿实验命中率并与礼来、辉瑞、诺华达成合作。
+- 定位与说明：由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融资（估值38亿美元），实现~20%零样本全长抗体湿实验命中率并与礼来、辉瑞、诺华达成合作。
 - 关联账号与官方入口：
   - 公司官网（Chai Discovery）：[机构／作者主页](https://www.chaidiscovery.com/) · 登记对象 `digest-publisher-064209fcf91eac9014d57c93` — 由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融资（估值38亿美元），实现~20%零样本全长抗体湿实验命中率并与礼来、辉瑞、诺华达成合作。
 
@@ -43,7 +43,7 @@
   > - Primary Source Title: Advances in computational protein design (Royal Society Croonian Prize Lecture, Nov 3–4, 2026) & Biomolecular design through latent reasoning with RFD4-Proteina (UW IPD / NVIDIA Preprint, Oct 2026) - Principal Investigator: Prof. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

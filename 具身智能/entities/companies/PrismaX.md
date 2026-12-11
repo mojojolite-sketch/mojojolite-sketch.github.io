@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。 PrismaX 官方技术动态发布账号。
+- 定位与说明：由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。 PrismaX 官方技术动态发布账号。
 - 关联账号与官方入口：
   - GitHub（PrismaX）：[账号主页](https://github.com/PrismaXAI) · 登记对象 `digest-publisher-8cbf3ff6c44a43fb681b3f3c`
   - Official（PrismaX）：[机构／作者主页](https://www.prismax.ai/) · 登记对象 `digest-publisher-0be3dc07c09102a7770fe299` — 由 Bayley Wang 联合创立并获 a16z CSX 领投 \$11M 种子轮的具身数据与 VLA 部署基础设施公司。
@@ -43,7 +43,7 @@
   > This is the rollout code for our IROS pi-0.5 demo. Its claim to fame is achieving real-time (80 ms for 3x 224x224 images with 10 denoising steps) performance on a mobile RTX 5090. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）海上网捕及天龙三号首飞等中国可重复使用运载火箭现场节点。
+- 定位与说明：X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）海上网捕及天龙三号首飞等中国可重复使用运载火箭现场节点。
 - 关联账号与官方入口：
   - X（Ace of Razgriz (@raz\_liu) · X账号）：[账号主页](https://x.com/raz_liu) · 登记对象 `digest-publisher-447dc00557a1ac767dd01fdb` — X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）海上网捕及天龙三号首飞等中国可重复使用运载火箭现场节点。
 
@@ -29,7 +29,7 @@
   > Ace of Razgriz (@raz\_liu) — Zhuque-3 Y2 Orbital Launch & First China Land-Based Vertical Booster Recovery Record Primary Open-Source Observation Trigger: https://x.com/raz\_liu/status/2089861699444801785 Observer Account: Ace of — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

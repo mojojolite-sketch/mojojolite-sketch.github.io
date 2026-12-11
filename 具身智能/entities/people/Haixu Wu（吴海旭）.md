@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：TensorWorld（北京物原科技）创始人兼 CEO（1998年生，清华软件学院本博、导师龙明盛、2022年清华特奖；MIT CSAIL 博士后，合作导师 Wojciech Matusik / 何恺明）；代表作 Autoformer、TimesNet、Transolver、GeoPT。
+- 定位与说明：TensorWorld（北京物原科技）创始人兼 CEO（1998年生，清华软件学院本博、导师龙明盛、2022年清华特奖；MIT CSAIL 博士后，合作导师 Wojciech Matusik / 何恺明）；代表作 Autoformer、TimesNet、Transolver、GeoPT。
 - 关联账号与官方入口：
   - arXiv（Haixu Wu（吴海旭））：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Haixu) · 登记对象 `digest-publisher-83fd91b1ccec71a2d5969b14` — TensorWorld（北京物原科技）创始人兼 CEO（1998年生，清华软件学院本博、导师龙明盛、2022年清华特奖；MIT CSAIL 博士后，合作导师 Wojciech Matusik / 何恺明）；代表作 Autoformer、TimesNet、Transolver、GeoPT。
 
@@ -40,7 +40,7 @@
   > Abstract:Deep learning has emerged as a transformative tool for the neural surrogate modeling of partial differential equations (PDEs), known as neural PDE solvers. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Founders Podcast official website Apple Podcasts 频道 ID 1141877104。 Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。 Founders Podcast Megaphone RSS feed
+- 定位与说明：Founders Podcast official website Apple Podcasts 频道 ID 1141877104。 Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。 Founders Podcast Megaphone RSS feed
 - 关联账号与官方入口：
   - Apple Podcasts（Founders Podcast）：[账号主页](https://podcasts.apple.com/us/podcast/founders/id1141877104) · 登记对象 `digest-publisher-25139973fa5e7b2d7c12502f` — Apple Podcasts 频道 ID 1141877104。
   - Spotify（Founders Podcast）：[账号主页](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) · 登记对象 `digest-publisher-654e9d5d43764f0d9a32f642` — Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。
@@ -99,7 +99,7 @@
   > If you can find a way of taking 60% of your costs, which typically live in sales, marketing, and customer support, take them down to 20, you could be a 40% operating margin business. That was my insight. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

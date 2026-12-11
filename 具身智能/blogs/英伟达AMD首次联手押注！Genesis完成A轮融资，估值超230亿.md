@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/53bf5c55620f343d04a95520cb020d04ff6c0d754dba1923cd4dc65cd3dd2594) · 固定材料版本 `digest-material-53bf5c55620f343d04a95520cb020d04ff6c0d754dba1923cd4dc65cd3dd2594@1` · [一手原站](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html) · [触发线索（量子位）](https://mp.weixin.qq.com/s/QM1Y6we_zmgONpXhgc0aSQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Genesis AI 是什么（核心定义）==：一家全栈具身智能（Full-Stack Embodied Native）与通用机器人公司，致力于通往物理通用人工智能（Physical AGI），通过将轮式可折叠双臂本体 Eno、20 自由度（20-DoF）仿生柔顺触觉灵巧手、基于电磁场与高密度触觉手套的 1:1:1 人机动作映射数据引擎、通用操作基础模型 GENE-26.5 以及开源多物理仿真平台 Genesis World 耦合设计，解决通用机器人在长程、富接触灵巧操作与大规模真机验证之间的效率与可靠性缺口（[Genesis AI 官方公告](https://genesis.ai/blog/genesis-raises-500m-series-a-to-fund-its-next-chapter)）。
+- ==Genesis AI 是什么（定义）==：一家全栈具身智能（Full-Stack Embodied Native）与通用机器人公司，致力于通往物理通用人工智能（Physical AGI），通过将轮式可折叠双臂本体 Eno、20 自由度（20-DoF）仿生柔顺触觉灵巧手、基于电磁场与高密度触觉手套的 1:1:1 人机动作映射数据引擎、通用操作基础模型 GENE-26.5 以及开源多物理仿真平台 Genesis World 耦合设计，解决通用机器人在长程、富接触灵巧操作与大规模真机验证之间的效率与可靠性缺口（[Genesis AI 官方公告](https://genesis.ai/blog/genesis-raises-500m-series-a-to-fund-its-next-chapter)）。
 - 背景与归属：由周宪（Zhou Xian，CEO，CMU 机器人学博士）与 Théophile Gervet（President，前 Mistral AI 研究员，CMU PhD）于 2025 年 3 月联合创立，运营横跨美国加州 San Carlos（California）与法国巴黎（Paris）；继 2025 年 7 月由 Eclipse 与 Khosla Ventures 联合领投的 \$105M 种子轮后，公司于 2026 年 11 月 17 日宣布完成 \$500M Series A 融资，投后估值 \$3.5B，累计披露融资额达 \$605M（[PR Newswire 新闻稿](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html)）。本轮由 Premji Invest、Khosla Ventures 与 Eclipse 联合领投，机构与产业战略投资方涵盖 NVIDIA、AMD Ventures、Durable Capital Partners、T. Rowe Price Associates、Bpifrance、HSG、Zoom、Samsung Next 与 Ericsson，个人天使投资人包括 Eric Schmidt、Eric Yuan、Jerry Yang、Xavier Niel 与 Zach Kirkhorn。
-- 核心实证与边界：在模型与仿真侧，2026 年 5 月发布的 GENE-26.5 使用单一共享权重完成单手打蛋、切番茄（超过 20 个子任务）、实验室移液与离心管封口及弹钢琴等长程富接触任务（[GENE-26.5 技术博客](https://genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level)）；Genesis World 自动化生成任务、环境、物体与奖励函数，可将通常需要超过 200 小时连续真机与人工操作员投入的数万次测试压缩至 30 分钟以内，Sim-to-Real 皮尔逊相关性（Sim-to-Real Pearson r）达 0.8996，开源主仓库 [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) 截至 2026 年 11 月 18 日在 GitHub 累计 30,253 Stars 与 2,919 Forks（156 Open Issues）。实证与披露边界方面，各方出资比例与治理席位、GENE-26.5 中外部采购语料（如向 Maxinsights 采购的 20 万小时第一视角人类视频）与自有 EMF 手套及仿真数据的精确配比、r = 0.8996 对应的任务覆盖明细，以及 Eno 的单机 BOM 成本、定价/RaaS 模式、2026 年底工业/物流/实验室首批交付台数与 MTBF 均未公开；受运行环境外网访问白名单限制，PR Newswire 与 Genesis AI 官网完整 HTML 未直连抓取，相关数据基于多源检索交叉核验的一手快照，GitHub 仓库元数据与 README 为官方 API 直采原件。
+- 实证与边界：在模型与仿真侧，2026 年 5 月发布的 GENE-26.5 使用单一共享权重完成单手打蛋、切番茄（超过 20 个子任务）、实验室移液与离心管封口及弹钢琴等长程富接触任务（[GENE-26.5 技术博客](https://genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level)）；Genesis World 自动化生成任务、环境、物体与奖励函数，可将通常需要超过 200 小时连续真机与人工操作员投入的数万次测试压缩至 30 分钟以内，Sim-to-Real 皮尔逊相关性（Sim-to-Real Pearson r）达 0.8996，开源主仓库 [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) 截至 2026 年 11 月 18 日在 GitHub 累计 30,253 Stars 与 2,919 Forks（156 Open Issues）。实证与披露边界方面，各方出资比例与治理席位、GENE-26.5 中外部采购语料（如向 Maxinsights 采购的 20 万小时第一视角人类视频）与自有 EMF 手套及仿真数据的精确配比、r = 0.8996 对应的任务覆盖明细，以及 Eno 的单机 BOM 成本、定价/RaaS 模式、2026 年底工业/物流/实验室首批交付台数与 MTBF 均未公开；受运行环境外网访问白名单限制，PR Newswire 与 Genesis AI 官网完整 HTML 未直连抓取，相关数据基于多源检索交叉核验的一手快照，GitHub 仓库元数据与 README 为官方 API 直采原件。
 
 > 口径与利益披露：本篇基于 Genesis AI 官方 Series A 新闻稿、公司博客、GENE-26.5 技术公告及官方开源仓库 README 整理。融资披露与商业化时间表源自公司及其股东背书口径，Maxinsights 供货关系经 Maxinsights 工程报告（MI-RSCH-001）交叉印证；NVIDIA 与 AMD Ventures 作为战略股东同时对应底层算力生态（CUDA 与 ROCm）合作利益方。
 
@@ -38,7 +38,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原站图表 · Genesis World stack](assets/auto_web_53bf5c55_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 资本结构与商业化路径：\$500M Series A 与 Eno 量产节点
 - 融资与股东结构：2026 年 11 月 17 日公布的 \$500M Series A 投后估值 \$3.5B，联合领投方 Premji Invest、Khosla Ventures 与 Eclipse 延续了资本与产业协同（[PR Newswire 新闻稿](https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html)）。NVIDIA 与 AMD Ventures 同时出现在战略投资方名单中，与公司自研编译器 Quadrants 原生同时支持 NVIDIA CUDA 与 AMD ROCm 形成软件生态对应。
@@ -65,7 +65,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | 策略评估与物理验证 | Genesis World 仿真测试（Quadrants + Nyx + 多物理引擎）对比 真机连续实测 | 将超过 200 小时连续真机与人工操作员测试压缩至 30 分钟以内，Sim-to-Real 皮尔逊相关性 r = 0.8996 | 相关性评测的任务集合明细与跨材料长时漂移误差尚未披露 |
 | 底层算力编译生态 | Quadrants 多后端编译器（CUDA / ROCm / Metal / Vulkan） | 2025 年 6 月基于 Taichi 分支重构，兼容 NVIDIA 与 AMD 双方 GPU 架构并支持自动微分与 GPU Graphs | 商业客户部署侧 NVIDIA 与 AMD 芯片的实际算力占比未披露 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Genesis AI 能够吸引 NVIDIA 与 AMD Ventures 同轮入股并获得 \$3.5B 估值，核心支撑在于其以 Quadrants 编译器与 Genesis World 仿真底座确立了跨芯片后端的物理仿真标准入口，并用非人形轮式 Eno 配合 1:1:1 EMF 触觉映射率先切入工业、物流与实验室等结构化可付费工位；后续估值兑现的关键观测点在于 2026 年底 Eno 首批真实交付规模、r = 0.8996 仿真相关性在长程高接触产线任务中的复现率，以及百万小时级混合语料中触觉实采数据的边际缩放效率。
 

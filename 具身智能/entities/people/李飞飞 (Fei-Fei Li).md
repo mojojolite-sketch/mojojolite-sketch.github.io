@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：复用库内已有李飞飞主体
+- 定位与说明：复用库内已有李飞飞主体
 - 关联账号与官方入口：
   - arXiv Author Index（Li Fei-Fei）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Fei-Fei%2C+Li) · 登记对象 `digest-publisher-c2215bdb9449a5c0b4dcf6ce`
   - 个人学术主页（李飞飞 (Fei-Fei Li)）：[机构／作者主页](https://profiles.stanford.edu/fei-fei-li) · 登记对象 `digest-publisher-edada1473326ad77b5d21e93` — 复用库内已有李飞飞主体
@@ -69,7 +69,7 @@
   > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：British Medical Journal 出版主体
+- 定位与说明：British Medical Journal 出版主体
 - 关联账号与官方入口：
   - Official Site（BMJ）：[机构／作者主页](https://www.bmj.com/) · 登记对象 `digest-publisher-1898ca0bc497672efb38857b` — British Medical Journal 出版主体
 
@@ -31,7 +31,7 @@
   > This is an Open Access article distributed in accordance with the terms of the Creative Commons Attribution (CC BY 4.0) license, which permits others to distribute, remix, adapt and build upon this work, for commercial use, provided the original work is properly cited. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

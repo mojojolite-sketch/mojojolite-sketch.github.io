@@ -31,18 +31,18 @@ origin_domain: "other"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Google AI 订阅生态与 Antigravity 工具编排是什么（核心定义）==：Google One 将消费级 Gemini 4 模型配额、Google Colab GPU/TPU 算力单元、Google Flow 音视频生成积分与 Google Developer Program（亦称 Google Developer Programme）月度 Cloud 赠金合并打包进统一订阅体系，并借助原生 Antigravity 代理平台及 Colab、Flow、Google Workspace 系列 CLI 与 MCP Server 将上述权益直接接入单一终端或对话式工作流。
 - 背景与归属：核心订阅方案、AI Studio 计费与开发者权益由 Google（Google One、Google Cloud、Google Colab、Google Labs、Google Workspace Developers）官方定义与维护；编排接入层涵盖 Google 官方开源的 [google-colab-cli](https://raw.githubusercontent.com/googlecolab/google-colab-cli/main/README.md) 与官方推出的 [Google Workspace CLI (gwscli)](https://developers.google.com/workspace/guides/workspace-cli)，以及独立开发者 Flavio Oliva（`ffroliva`）以 MIT-licensed 协议维护的 [gflow-cli](https://raw.githubusercontent.com/ffroliva/gflow-cli/main/README.md) 和社区 Apache-2.0 开源项目 [googleworkspace/cli (gws)](https://raw.githubusercontent.com/googleworkspace/cli/main/README.md)。
-- 核心实证与边界：Google AI 个人订阅划分为 Plus、Pro（US\$19.99/月）、Ultra 5x（20 TB，\$100 USD 档，月赠 US\$40 Cloud credits 与 1,000 CCUs）与 Ultra 20x（30 TB，\$200 USD 档，月赠 US\$100 Cloud credits 与 2,000 CCUs），且仅限个人 `@gmail.com` Google Accounts 订阅，与 Google Workspace 组织账号互斥。当前一手资料存在三项显式实证边界：（1）[Google One 方案页](https://one.google.com/about/google-ai-plans/) 静态源码未内嵌分地区月费标价（由地区结账接口动态加载），仅 [Google Developer Program 定价页](https://developers.google.com/program/plans-and-pricing) 明确 Pro 为 \$19.99/月、[Google Flow 帮助文档](https://support.google.com/flow/answer/16526234?hl=en) 标明 Ultra \$100 与 \$200 两档；（2）[Colab 官方博客](https://developers.googleblog.com/colab-is-now-part-of-your-google-ai-plan/) 与帮助文档未公布 T4、L4、G4、A100 GPU、H100 或 TPU VM（v5e1/v6e1）的固定每小时 CCU 扣费率（按实例内存配置与负载动态计费），也未单列附赠 CCU 是否按 90 天滚动失效的条款；（3）工程接入侧，`google-colab-cli`（Colab CLI）仅支持 macOS 与 Linux（不支持 Windows），`gflow-cli` 因 `aisandbox-pa.googleapis.com`（Flow API 私有后端）视频上传接口在非 Chrome 环境下返回 HTTP 401 且依赖 reCAPTCHA 而无法纯 HTTP 无头调用（必须启动本地 Chromium 或 Linux Xvfb），`gwscli` 的 Google Chat API 写入操作仅限 Workspace 组织账号且需开启伴生 Google Workspace MCP 服务。
+- 实证与边界：Google AI 个人订阅划分为 Plus、Pro（US\$19.99/月）、Ultra 5x（20 TB，\$100 USD 档，月赠 US\$40 Cloud credits 与 1,000 CCUs）与 Ultra 20x（30 TB，\$200 USD 档，月赠 US\$100 Cloud credits 与 2,000 CCUs），且仅限个人 `@gmail.com` Google Accounts 订阅，与 Google Workspace 组织账号互斥。当前一手资料存在三项显式实证边界：（1）[Google One 方案页](https://one.google.com/about/google-ai-plans/) 静态源码未内嵌分地区月费标价（由地区结账接口动态加载），仅 [Google Developer Program 定价页](https://developers.google.com/program/plans-and-pricing) 明确 Pro 为 \$19.99/月、[Google Flow 帮助文档](https://support.google.com/flow/answer/16526234?hl=en) 标明 Ultra \$100 与 \$200 两档；（2）[Colab 官方博客](https://developers.googleblog.com/colab-is-now-part-of-your-google-ai-plan/) 与帮助文档未公布 T4、L4、G4、A100 GPU、H100 或 TPU VM（v5e1/v6e1）的固定每小时 CCU 扣费率（按实例内存配置与负载动态计费），也未单列附赠 CCU 是否按 90 天滚动失效的条款；（3）工程接入侧，`google-colab-cli`（Colab CLI）仅支持 macOS 与 Linux（不支持 Windows），`gflow-cli` 因 `aisandbox-pa.googleapis.com`（Flow API 私有后端）视频上传接口在非 Chrome 环境下返回 HTTP 401 且依赖 reCAPTCHA 而无法纯 HTTP 无头调用（必须启动本地 Chromium 或 Linux Xvfb），`gwscli` 的 Google Chat API 写入操作仅限 Workspace 组织账号且需开启伴生 Google Workspace MCP 服务。
 > 口径与利益披露：Google One、Google Developer Program、Google AI Studio、Google Flow、Google Antigravity 与 `gwscli` 文档均系 Google 官方商业定价与开发者引导材料，受 Google Privacy Policy、Google Cloud Terms、Gemini API Additional Terms 与 Google APIs Terms 约束，商业动机在于提升 Pro/Ultra 高客单订阅渗透率，并通过月度赠金与 \$5 Prepay 绑定门槛将个人开发者留在 Google Cloud Billing 与 Gemini API 生态内（`gwscli` 默认开启命令元数据 Telemetry）；`gflow-cli` 为独立个人开发者基于浏览器自动化维护的第三方开源工具（通过 GitHub Sponsors 募资承担真机测试消耗的 Google Flow Credits，并专设 `ACCOUNT_SAFETY`、`KNOWN_ISSUES` 与 `DISCLAIMER` 文档提示账号封控风险），`gws` 在其 README 中已明确声明非 Google 官方支持产品。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · AI interface with a prompt bar, agent manager, flight tracker widget, and a hotel websit…](assets/auto_web_c94c7bfe_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Google AI 订阅四档权益矩阵与消费级配额规则
 
@@ -61,7 +61,7 @@ origin_domain: "other"
 - 领取路径与账户绑定限制：赠金仅限主订阅人的同一 `@gmail.com` 个人账号领取（家庭组其他成员及 AI Plus 档位均无资格），且每笔赠金仅可应用至单一具备 `billing.accounts.redeemPromotion` IAM 权限的 Cloud Billing 账户（已入账赠金不可迁移至其他计费账户）。在 AI Studio 左侧菜单点击 Claim Google Cloud Credits（或 Claim free API credits），选用 Default Gemini Project 或已有项目，在 Google Cloud Console（GCP Console）绑定或新建计费账户并勾选 `Always use this billing account`（或 `Auto-apply future Google Developer Program credits`）后，后续月度赠金将自动入账。
 - Prepay \$5 现金门槛与 Postpay 对比：若选择新建 Prepay Cloud Billing 预付账户，用户必须先充值至少 \$5 现金以激活大于 \$0 的付费余额（Paid Balance）；系统在扣费时优先消耗促销赠金再动用 \$5 现金余额，但一旦 Prepay 现金余额耗尽至 \$0，剩余促销赠金会立刻暂停生效，直至账户重新充值。赠金适用范围覆盖 Gemini API、Google AI Studio、Firebase、Gemini Enterprise Agent Platform（支持 Google GenAI 模型及 Imagen、Veo）与 Google Maps Platform（Google Maps API），并受 Google Cloud 标准 Discount Exclusions 约束；已绑定的付费 `GEMINI_API_KEY` 可在 AI Studio Playground、Build mode Code Assistant 及外部生产应用中通用，用户可在 AI Studio Spend 页面配置月度项目预算与 Spend Caps（或申请免绑卡的 Starter Tier 全栈部署试用）。
 
-#### 3. 接入 Antigravity 与 AI 代理的四类核心工具链机制
+#### 3. 接入 Antigravity 与 AI 代理的四类工具链机制
 
 1. Google Antigravity 原生代理开发平台（[Google Antigravity 定价页](https://antigravity.google/pricing)）
    - 运行界面覆盖 Antigravity App 桌面端（Windows / macOS / Linux，仅支持 English 提示词，需 18+）、Antigravity CLI、IDE Extensions 与 Python SDK，内置后台并行代理、subagents、browser use 与定时任务。
@@ -69,7 +69,7 @@ origin_domain: "other"
 
 2. `google-colab-cli` 与 Colab MCP Server（[googlecolab/google-colab-cli README](https://raw.githubusercontent.com/googlecolab/google-colab-cli/main/README.md)）
    - 由 Google Colab 官方开源，支持 macOS 与 Linux（暂不支持 Windows），推荐通过 `uv tool install google-colab-cli` 或 `pip install google-colab-cli` 安装；面向交互式 Jupyter Notebooks 内代理辅助的场景另提供配套的 Colab MCP Server（`github.com/googlecolab/colab-mcp`）。
-   - 核心控制面：直接从本地终端或代理 shell 调度 CPU-based VM、GPU（T4、L4、G4、A100 GPU、H100）及 TPU VM（v5e1、v6e1）运行时。常用命令包括 `colab new [-s NAME] [--gpu GPU] [--tpu TPU] [--high-mem]`（高内存规格仅对支持该规格的硬件生效且要求 Colab Pro/Pro+ 或对应高阶权益，L4 与 TPU 忽略此参数）、`colab sessions`、`colab status`、`colab stop`、`colab restart-kernel`、`colab url --open`；执行侧提供一次性临时作业调度器 `colab run`（自动开机、转发 `ARGS` 跑完脚本、Checkpoint Retrieval 回传文件并自动释放实例，亦支持 `#!/usr/bin/env -S colab run --gpu L4 --keep` shebang 直跑）、免预先上传直连执行的 `colab exec [-s NAME] [-f FILE]`（支持 `.py` 与 `.ipynb`，通过 Jupyter Contents API 传输并可在无 TTY 时配合 IPython `!` 或 `%%bash` 执行远程 shell）、非交互 EOF 管道兼容的 `colab repl`（Python REPL），以及基于 WebSocket 与 OpenSSH `ProxyCommand` 桥接 IDE 远程开发的 `colab ssh -- CMD`（要求本地具备 `ssh` 客户端与密钥）。文件与自动化命令涵盖 `colab ls/upload/download/rm/edit`（支持调用本地 `EDITOR`）、`colab drivemount`（Drive Integration，默认挂载至 `/content/drive`）、`colab install`（优先 `uv`、回退 `pip`）、`colab auth`（注入 BigQuery 与 Google Cloud Storage / GCS 凭证）、`colab usage`（实时查询 CCU 消耗率与余额）、`colab pay` 与 `colab log`（导出 `.ipynb`、Markdown、`.txt` 或 JSONL 格式日志）。鉴权默认走 OAuth2（会话元数据存于 `~/.config/colab-cli/sessions.json` 与 `settings.json`），亦可通过 `--auth adc`（Application Default Credentials）调用 `gcloud auth application-default login` 授权 `cloud-platform` 与 `colaboratory` scope。
+   - 控制面：直接从本地终端或代理 shell 调度 CPU-based VM、GPU（T4、L4、G4、A100 GPU、H100）及 TPU VM（v5e1、v6e1）运行时。常用命令包括 `colab new [-s NAME] [--gpu GPU] [--tpu TPU] [--high-mem]`（高内存规格仅对支持该规格的硬件生效且要求 Colab Pro/Pro+ 或对应高阶权益，L4 与 TPU 忽略此参数）、`colab sessions`、`colab status`、`colab stop`、`colab restart-kernel`、`colab url --open`；执行侧提供一次性临时作业调度器 `colab run`（自动开机、转发 `ARGS` 跑完脚本、Checkpoint Retrieval 回传文件并自动释放实例，亦支持 `#!/usr/bin/env -S colab run --gpu L4 --keep` shebang 直跑）、免预先上传直连执行的 `colab exec [-s NAME] [-f FILE]`（支持 `.py` 与 `.ipynb`，通过 Jupyter Contents API 传输并可在无 TTY 时配合 IPython `!` 或 `%%bash` 执行远程 shell）、非交互 EOF 管道兼容的 `colab repl`（Python REPL），以及基于 WebSocket 与 OpenSSH `ProxyCommand` 桥接 IDE 远程开发的 `colab ssh -- CMD`（要求本地具备 `ssh` 客户端与密钥）。文件与自动化命令涵盖 `colab ls/upload/download/rm/edit`（支持调用本地 `EDITOR`）、`colab drivemount`（Drive Integration，默认挂载至 `/content/drive`）、`colab install`（优先 `uv`、回退 `pip`）、`colab auth`（注入 BigQuery 与 Google Cloud Storage / GCS 凭证）、`colab usage`（实时查询 CCU 消耗率与余额）、`colab pay` 与 `colab log`（导出 `.ipynb`、Markdown、`.txt` 或 JSONL 格式日志）。鉴权默认走 OAuth2（会话元数据存于 `~/.config/colab-cli/sessions.json` 与 `settings.json`），亦可通过 `--auth adc`（Application Default Credentials）调用 `gcloud auth application-default login` 授权 `cloud-platform` 与 `colaboratory` scope。
 
 3. `gflow-cli`：Google Flow 非官方 CLI 与 MCP Server（[ffroliva/gflow-cli README](https://raw.githubusercontent.com/ffroliva/gflow-cli/main/README.md)）
    - 由独立开发者 Flavio Oliva 以 MIT 许可在 PyPI 发布，兼容 Python 3.11+ 与 macOS、Windows、Linux，已收录于官方 MCP Registry（`io.github.ffroliva/gflow-cli`），可直连 Claude Code、Claude Desktop、Cursor、Codex、VS Code 与 Antigravity。其不依赖 Gemini 或 Vertex AI API Key，而是直接驱动用户已登录的个人 Google Flow 会话消耗月度/每日 Flow 积分。
@@ -102,7 +102,7 @@ origin_domain: "other"
 | `gflow-cli` | 独立开发者 Flavio Oliva（MIT） | 70+ CLI 与 29 个 MCP 工具（stdio / HTTP `/mcp` / OpenAI 图像端点）；`--no-spend` 与 `--max-credits` | Playwright 持久化真实 Chrome 会话登录 Flow | 非 Google 官方产品；纯 HTTP 因 401 与 reCAPTCHA 受阻；2026-12-05 前需切离将退役的 3 款旧视频模型 |
 | `gwscli`（对照社区 `gws`） | Google 官方支持（`gws` 为 Apache-2.0 社区过渡项目） | 运行时动态发现 9 大 Workspace 服务、JSON 输出、`skills install`、HITL 审批（`gws` 额外含 Model Armor `--sanitize` 与 Service Account） | GCP 项目同时启用服务 API 与 `*mcp.googleapis.com`；Personal mode OAuth `is_agentic` | `gwscli` Chat 写入不支持个人账号且默认开启元数据 Telemetry；`gws` 未验证测试应用限 ~25 个 scope |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Google AI Pro 与 Ultra 实质上是将消费级存储及音视频会员与开发者算力打包捆绑的分发渠道，其中具备最高工程杠杆的是可通过独立凭证直接挂入自动化代理工作流的四大可编程入口（Antigravity 5 小时刷新代理池、Colab CCU 云端 GPU/TPU、Developer Program 月度 Cloud 赠金与 `gwscli` 工作区连接器），网页端对话限额只是辅助层。但在实际配置时，工程侧必须将「Google One AI Credits 消费池」「Developer Program Cloud 赠金（需先充值 \$5 激活 Prepay 且禁止家庭共享）」「`gflow-cli` 有头浏览器会话积分」三条计费与安全边界严格隔离，并避免在脚本中硬编码 `gwscli` 动态命令签名或依赖将于 2026-12-05 下线的 Veo 3.1 Fast / Quality 与 Omni Flash 1.1 模型。
 

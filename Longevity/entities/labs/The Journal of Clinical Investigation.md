@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：American Society for Clinical Investigation 旗下期刊
+- 定位与说明：American Society for Clinical Investigation 旗下期刊
 - 关联账号与官方入口：
   - 期刊官网（The Journal of Clinical Investigation）：[机构／作者主页](https://www.jci.org/) · 登记对象 `digest-publisher-bb94d4da3b05dc0432b35f95` — American Society for Clinical Investigation 旗下期刊
 
@@ -25,7 +25,7 @@
   > Title: Elevated insulin receptor content in human breast cancer. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

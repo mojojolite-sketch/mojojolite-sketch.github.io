@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：营养学同行评审期刊主页
+- 定位与说明：营养学同行评审期刊主页
 - 关联账号与官方入口：
   - Publisher（European Journal of Nutrition (Springer)）：[机构／作者主页](https://link.springer.com/journal/394) · 登记对象 `digest-publisher-f503aa865e808895e30607a5` — 营养学同行评审期刊主页
 
@@ -29,7 +29,7 @@ European Journal of Nutrition 为施普林格（Springer Nature）出版的营�
   > = ABSTRACT = Acute intervention with wild blueberry (WBB) has previously revealed positive cognitive and mood effects in typically developing children; however, it is unclear whether effects persist after daily supplementation. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

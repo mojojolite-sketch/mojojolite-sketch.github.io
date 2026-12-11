@@ -26,8 +26,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/0ae571b551bb31cf203097d3d7c04b9a424cb96c7ad108a27b1f0839c3bc9fe5) · 固定材料版本 `digest-material-0ae571b551bb31cf203097d3d7c04b9a424cb96c7ad108a27b1f0839c3bc9fe5@1` · [一手原站](https://research.nvidia.com/labs/gear/gr00t-2/) · [触发线索（Jim Fan (@DrJimFan) · X账号）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu27caSqg56faRl00ZGIaVRS7pK8APLC-d18V_CslEqxf0H9V5rJJwdM0A4gqvGW09jZbJix0P3LtW18Trf4PL7PgKo1yWz4vfB-OzMbkKKIG5qti5iISPQNWXlySExs3CeVjkxfRJBcnID9Dba6lOjDm39BasB5kw4g==)
 
-- ==核心定义==：本条目拆解 NVIDIA GEAR Lab 联合负责人 Jim Fan（@DrJimFan）在 2026-11-09 至 11-12 CoRL 2026 期间发布的「System 2 慢思考规划（Astra + WAM API 视觉引导）× System 1 机载 2B World-Action Model 高频实时执行（GR00T 2 Turbo）」端侧闭环架构及其 1.0X 原速无剪辑真机演示口径。
-- 核心实证与边界：对照上游官方发布页与 arXiv 论文，该技术栈由 DreamDojo（44k 小时人类视频）与 DreamZero（14B 模型 7 Hz 闭环）演进至 GR00T 2 / Turbo（基于 Cosmos-Predict2.5-2B 与 436,414 小时混合数据），在单颗机载 Jetson Thor 上报告 124 ms 中位延迟（输出 80 步动作块驱动 Orin 50 Hz SONIC）及 50 项任务 0-Shot 40% / 1-Shot 71% / 5-Shot 95%；实证边界在于 X 平台 1.0X 原速演示属精选官方展示，50 项任务评测经过 >=80% 可学性预筛选，且端到端长程 MTBF 与第三方独立复现数据尚未披露。
+- ==定义==：本条目拆解 NVIDIA GEAR Lab 联合负责人 Jim Fan（@DrJimFan）在 2026-11-09 至 11-12 CoRL 2026 期间发布的「System 2 慢思考规划（Astra + WAM API 视觉引导）× System 1 机载 2B World-Action Model 高频实时执行（GR00T 2 Turbo）」端侧闭环架构及其 1.0X 原速无剪辑真机演示口径。
+- 实证与边界：对照上游官方发布页与 arXiv 论文，该技术栈由 DreamDojo（44k 小时人类视频）与 DreamZero（14B 模型 7 Hz 闭环）演进至 GR00T 2 / Turbo（基于 Cosmos-Predict2.5-2B 与 436,414 小时混合数据），在单颗机载 Jetson Thor 上报告 124 ms 中位延迟（输出 80 步动作块驱动 Orin 50 Hz SONIC）及 50 项任务 0-Shot 40% / 1-Shot 71% / 5-Shot 95%；实证边界在于 X 平台 1.0X 原速演示属精选官方展示，50 项任务评测经过 >=80% 可学性预筛选，且端到端长程 MTBF 与第三方独立复现数据尚未披露。
 - 背景与归属：口径与利益披露（信源归属）：本导读追踪 NVIDIA Director of Robotics 兼 GEAR Lab 联合负责人 Jim Fan（X 账号 [@DrJimFan](https://x.com/DrJimFan)，公开主页标注 605.3K 粉丝、4,286 帖）在 CoRL 2026 期间的社交媒体传播与官方发布，上游一手依据包括 [NVIDIA GEAR Lab GR00T 2 官方发布页](https://research.nvidia.com/labs/gear/gr00t-2/)、[DreamDojo (arXiv:2602.06949)](https://arxiv.org/abs/2602.06949) 与 [DreamZero (arXiv:2602.15922)](https://arxiv.org/abs/2602.15922)，关联库内 [GR00T 2 Official Technical Release](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 与 [现场｜Jim Fan CoRL演讲全文：这不是寒冬，这是机器人的夏天](%E7%8E%B0%E5%9C%BA%EF%BD%9CJim%20Fan%20CoRL%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E5%AF%92%E5%86%AC%EF%BC%8C%E8%BF%99%E6%98%AF%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%A4%8F%E5%A4%A9.md)。作为英伟达具身生态与芯片算力底座的核心布道者，Jim Fan 强调「1.0X 原速、无剪辑、非遥操作」具有明确生态心智占位激励，旨在推动开发者采用其 Human-1M、GR00T 2 权重及机载 Jetson Thor / Orin 参考栈。
 
 ### 一、1.0X 原速无剪辑澄清的行业信号：从「倍速 Demo 竞赛」转向「实时闭环可信度」
@@ -59,7 +59,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - ⚠️ 传播口径与样本分布核查（本工作台推断）：`@DrJimFan` 在 X 上以「1.0X 原速、一刀未剪、自主运行」回应社区对视频加速的质疑，虽然单次拍摄镜头真实性有技术栈支撑，但==「1.0X 未剪辑单段成功」并不等价于「连续生产班次零故障率」==。结合 GR00T 2 白皮书披露，其 50 项任务 5-Shot 95% 成功率出自「5 条演示微调可达 >=80% 成功率」的预筛选可学池，且演讲与推文均未披露化学实验或内存条插拔的连续 10 次成功率分布与 8 小时以上平均故障间隔时间（MTBF）。
 - ⚠️ System 2 / System 1 延迟错配复核（本工作台推断）：虽然 System 1（GR00T 2 Turbo）在机载 Thor 上已压到 124 ms，但只要任务高度依赖云端 System 2（Astra）在每步之间调用 WAM API 绘图或通过 WAM Edit 介入纠偏，端到端长程节拍仍受制于高层 VLM 推理与网络往返延迟（约数百毫秒至数秒级），==纯靠 1.0X 本地视频流无法证明跨复杂异常恢复时的零卡顿能力==。
 
-### 核心观点
+### 观点
 - ==观点==：Jim Fan（`@DrJimFan`）在 CoRL 2026 围绕「1.0X 原速无剪辑」与「System 2 / System 1 统一认知」的传播攻势，实质是将具身模型的竞争基准从静态 VLM 成功率刷榜拉向「World-Action Model 机载实时闭环速率」，依托 DreamDojo（44k 小时）→ DreamZero（14B 7 Hz）→ GR00T 2 Turbo（2B 124 ms）确立了英伟达软硬协同标准；但 1.0X 镜头只能证真单回合策略响应速度，工业落地壁垒仍卡在未筛选工位长尾良率与接触后毫秒级力控。
 
 ---

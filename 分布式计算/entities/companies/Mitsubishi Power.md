@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：三菱重工旗下火力与航改燃气轮机品牌
+- 定位与说明：三菱重工旗下火力与航改燃气轮机品牌
 - 关联账号与官方入口：
   - Official Website（Mitsubishi Power）：[机构／作者主页](https://power.mhi.com/) · 登记对象 `digest-publisher-e819d93850dd9253c2cc21a9` — 三菱重工旗下火力与航改燃气轮机品牌
 
@@ -29,7 +29,7 @@
   > unit is the world's largest-capacity aero-derivative gas turbine power supply package. The unit performs with a simple-cycle efficiency of 41% or higher and rated outputs of 70 to 140 MW. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

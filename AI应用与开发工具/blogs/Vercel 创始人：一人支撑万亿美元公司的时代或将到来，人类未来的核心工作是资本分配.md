@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "serverless_gpu_r
 
 [本地原件归档](../../../raw/fa95bbde0e59181dc3b12d9ace28c71e2be698d6f8754c27bf920476b789b916) · 固定材料版本 `digest-material-fa95bbde0e59181dc3b12d9ace28c71e2be698d6f8754c27bf920476b789b916@1` · [一手原站](https://www.youtube.com/watch?v=W9YfKZaK7KI)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 - ==Vercel Agentic Infrastructure（Agent Stack 与 Fluid Compute）是什么（核心定义）==：一套面向自主智能体（Agent）工作负载的自驱动云运行时与全栈基础设施，通过函数内并发算力（Fluid Compute）、Firecracker microVM 隔离沙盒（Vercel Sandbox）、零加价多模型路由（AI Gateway）、短生命周期细权限令牌（Vercel Connect）以及持久化编排框架（Workflow SDK 与 eve），解决 Agent 异步等待闲置计费高、未审代码执行风险、跨模型与多端接入碎片化以及长效密钥泄露的工程缺口。
 - 背景与归属：综合自两组一手信源，其一为 [Delphi 深度对谈视频完整转录](https://www.youtube.com/watch?v=W9YfKZaK7KI)（时长 56 分钟），受访者为 Vercel 创始人兼 CEO Guillermo Rauch（曾推动 Vercel 从 Next.js 前端云转向 Self-Driving Cloud / Agentic Infrastructure，并个人作为战略天使投资人投资了 GC AI 及若干构建在 Vercel 之上的全自主软件公司），采访方为 12 人规模的 AI 初创团队 Delphi；其二为 Vercel 官方发布的五份产品与工程文档，涵盖 CPO Tom Occhino 署名的 [The Agent Stack](https://vercel.com/blog/agent-stack)（2026 年 6 月 20 日）、[Fluid Compute](https://vercel.com/fluid)、[Vercel Sandbox Documentation](https://vercel.com/docs/sandbox)、[AI Gateway](https://vercel.com/ai-gateway) 及 Andrew Barba、Shar Dara、Casey Gowrie 等 9 位工程师联合发布的 [Introducing eve 1.0](https://vercel.com/blog/eve-is-now-generally-available)（2026 年 11 月 17 日）。
-- 核心实证与边界：
+- 实证与边界：
   - 量化实测：在 [Introducing eve 1.0](https://vercel.com/blog/eve-is-now-generally-available) 公布的 100 轮托管压测中（剥离模型生成耗时，使用即时响应的 mock-model 顺序发送消息），结合 Workflow SDK 5.5 增量状态存储与 Spec 9 单一编排器及 WebSockets 写入后，单轮中位延迟从 2026 年 9 月 1 日 Beta 基线的 3.036s 降至 11 月 15 日 1.0.0 版的 414ms（7.3x 提速；同文图表脚注另写为 3.04s 降至 626ms），p95 延迟从 3.692s 降至 633ms；50 轮 Evo Docs 会话工作流（假设每轮约 2 个模型步骤及 30 天保留期）的预估 Vercel Workflows 成本由 5.4 美分降至 1.3 美分（降幅约 76%）。[Vercel Sandbox](https://vercel.com/docs/sandbox) 在 iad1 区域的 Active CPU 计费示例（1 vCPU / 2 GB 内存）为全天忙碌 \$4.09/天（\$122.69/30 天）、1% 闲置 \$1.05/天（\$31.45/30 天）、停止 \$0.00/天（\$0.00/30 天）。[AI Gateway](https://vercel.com/ai-gateway) 单一端点接入 400+ 模型且执行 0% 平台加价（No markup on tokens），客户 Zo Computer 报告接入后 AI 可靠性提升 20x、新模型接入时间由 1 小时降至 30s、平均调用延迟改善 25%；eve 早期客户 Evisions（工程师 Chris Fleissner）报告迁移后删减 25k 行代码、AI 成本下降 50%、运行耗时改善 66%；Rillet 在三个月内将交付速率提升至 3 倍；Clay 的内部数据 Agent monty 上线两个多月每周覆盖 30–40% 员工；[Fluid Compute](https://vercel.com/fluid) 引用全栈开发主管证言称利用函数内并发可在零代码改动下降低超 50% 成本。
   - 实证与商业披露边界：Delphi 团队在主持人休假期间自 AWS 全量迁至 Vercel 所称的“节省时间与资金”，以及访谈中电商应用提速 200% 即刻带来营收增长的算术推演，均属主机双方口头叙述，未经第三方独立架构审计或财务对照明细核验；“单人支撑万亿美元公司”及 AI 代理自主掌管种子资金的探索被 Guillermo Rauch 明确界定为早期愿景与小规模实验，尚无规模化经审计财务样本；Vercel 尚未公开最新季度 ARR 体量、Fluid Compute / Agent Stack / Sandbox 在总收入中的拆分占比，以及 AI Gateway 0% 加价模式下的整体平台毛利率结构。
 > 口径与利益披露：本组材料由 Vercel CEO 外部访谈与 Vercel 官方产品及工程文档组成。Delphi 主持人团队自身为 Vercel 迁移用户，对平台节省运维人力的体感偏正面；Vercel 官方博客所引客户证言（SERHANT.、FLORA、NanoClaw、Zo Computer、Rillet、Evisions、Clay、Mitchell Hashimoto）均属厂商筛选案例，且 Rauch 本人已直接投资构建于 Vercel 之上的全自主初创公司。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 自驱动云定位与同心圆扩张路径（Delphi 访谈）
 - 从 Self-Driving Infrastructure 到 Agentic Infrastructure：Rauch 在 [Delphi 访谈](https://www.youtube.com/watch?v=W9YfKZaK7KI) 中回顾自己早年从数据中心转向公有云时，面临“拥有十余年工程经验仍需耗费整月配置基础设施工具”的繁琐痛点，因此将 Vercel 最初构想为“云端自动驾驶汽车（Self-Driving Infrastructure）”，如今演化为面向智能体的 Agentic Infrastructure。在平台代际演进上，旧技术（如传真机、电子邮件）不会彻底消失，但新注意力与增量负载会流向新一代平台；Vercel 避开在 20 年前旧应用迁移上与 AWS、Google Cloud 正面消耗，转而卡位企业因开发或使用 Coding Agents 而产生的新增基础设施需求。
@@ -61,7 +61,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "serverless_gpu_r
 | 编排与状态持久化 | 内存队列或全量重跑（Workflow Beta 基线） | [Workflow SDK 5.5](https://vercel.com/blog/eve-is-now-generally-available) + eve 1.0 | Spec 9 单一编排器 + WebSockets + 增量差分存储；百轮中位延迟 3.036s 降至 414ms（7.3x），50 轮成本降约 76%（5.4 美分至 1.3 美分） |
 | 权限与多端投递 | 长效宽权限静态 Token + 逐平台手写适配器 | [Vercel Connect](https://vercel.com/blog/agent-stack) + [Chat SDK](https://vercel.com/blog/agent-stack) | 按单次任务签发短生命周期最小权限令牌并全链路审计；NanoClaw 单套代码库实现 15 个应用跨端延续上下文 |
 
-### 核心观点
+### 观点
 - ==观点==：本工作台推断，Vercel 在 Agent 时代的竞争策略是用“按活跃算力计费、零加价多模型路由与微虚拟机隔离”的默认运行时接管高频异步与未审代码负载，其真正护城河不在单一开源框架或 0% 加价通道本身，而在于 Fluid Compute、Firecracker Sandbox、Workflow SDK 与 Connect 串联形成的运行时状态粘性与审计壁垒；但访谈所描绘的“单人万亿美元公司”与全自主 SaaS 替代叙事目前仍受限于三项硬约束：Agent 端到端验证循环与人类安全审计带宽的匹配极限、零加价网关能否稳定向高毛利算力与沙盒消费导流以覆盖网络成本，以及企业核心系统在持久化合规约束下自研替代成熟 SaaS 的长期维护总成本。
 
 ---

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Partner, Portfolio Finance at a16z
+- 定位与说明：Partner, Portfolio Finance at a16z
 - 关联账号与官方入口：
   - website（David Borecky）：[机构／作者主页](https://a16z.com/author/david-borecky/) · 登记对象 `digest-publisher-b8e6de335fbbf960893f0fb1` — Partner, Portfolio Finance at a16z
 
@@ -37,7 +37,7 @@
   > Two companies with the same paying customers and incoming cash and similar business models can report revenue that’s different by a factor of two or three, or even ten, and both can believe they are right. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

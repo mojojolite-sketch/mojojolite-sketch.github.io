@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。
+- 定位与说明：因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。
 - 关联账号与官方入口：
   - Website（Orbit Alpha）：[机构／作者主页](https://www.orbitalpha.cloud/) · 登记对象 `digest-publisher-4277496f3387f32b48b2d4aa` — 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。
 
@@ -34,7 +34,7 @@
   > The Pentagon's Office of Strategic Capital offered Rocket Lab a \$150M conditional loan to raise Neutron's flight rate. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - 公司官网（Natera）：[机构／作者主页](https://www.natera.com/) · 登记对象 `digest-publisher-bbb130cf0c241f765fbd3cf5`
 
@@ -91,7 +91,7 @@
   > Natera, Inc. Q3 2026 Form 10-Q filed 2026-11-05 covering unaudited condensed consolidated financial statements and MD&A for the three and nine months ended September 30, 2026 (Q3 revenue \$794.0M per search results). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
 

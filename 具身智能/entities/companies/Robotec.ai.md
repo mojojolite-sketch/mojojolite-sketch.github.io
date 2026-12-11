@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - web（Robotec.ai）：[机构／作者主页](https://www.robotec.ai/) · 登记对象 `digest-publisher-6cd3a6f01274c8e490a2dc7e`
 
@@ -34,7 +34,7 @@
   > Robotec.ai is a deep-tech company, building high-fidelity digital twins, physical-based simulation, and synthetic data that power autonomous systems and Physical AI to validate and deploy at scale. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

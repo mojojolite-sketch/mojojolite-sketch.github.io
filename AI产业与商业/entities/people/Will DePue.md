@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants 与 Unemployment Labs 发起人
+- 定位与说明：前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants 与 Unemployment Labs 发起人
 - 关联账号与官方入口：
   - website（Will DePue）：[机构／作者主页](https://willdepue.net/) · 登记对象 `digest-publisher-69678cd92c30da967d876bc2` — 前 OpenAI 研究员，Macrogrants 与 Unemployment Labs 发起人
   - x（Will DePue）：[账号主页](https://x.com/willdepue) · 登记对象 `digest-publisher-851834bfba8f0b1318871ec6` — 前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人
@@ -32,7 +32,7 @@ Will DePue（生于 2003 年，西雅图出生，童年曾在阿根廷布宜诺�
   > I was born in 2003 in Seattle, Washington, where I lived until moving to Buenos Aires, Argentina as a child. I lived in BA for 5 years, having moved there with my family as part of a radical Christian intentional community. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

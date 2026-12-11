@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：联邦后量子密码标准发布机构
+- 定位与说明：联邦后量子密码标准发布机构
 - 关联账号与官方入口：
   - website（NIST）：[机构／作者主页](https://www.nist.gov/) · 登记对象 `digest-publisher-25fd9273483431832311a2c4` — 联邦后量子密码标准发布机构
 
@@ -25,7 +25,7 @@
   > A .gov website belongs to an official government organization in the United States. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

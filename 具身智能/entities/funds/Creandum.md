@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：联合领投 Machenta \$40M 种子轮的欧洲风险投资机构 欧洲早期风险投资机构 Creandum 官方社交媒体
+- 定位与说明：联合领投 Machenta \$40M 种子轮的欧洲风险投资机构 欧洲早期风险投资机构 Creandum 官方社交媒体
 - 关联账号与官方入口：
   - Official Website（Creandum）：[机构／作者主页](https://creandum.com/) · 登记对象 `digest-publisher-c91357310c1bdaeb382e2d06` — 联合领投 Machenta \$40M 种子轮的欧洲风险投资机构
   - X（Creandum (@creandum)）：[账号主页](https://x.com/creandum) · 登记对象 `digest-publisher-b1611b5a132937ee1c37bae5` — 欧洲早期风险投资机构 Creandum 官方社交媒体
@@ -22,7 +22,7 @@
 
 - 这篇mechenta的工程文不错哦
 
-> 导读核心结论：Machenta VDA（Vision-Demo-Action）是什么（核心定义）：英国具身智能初创公司 Machenta 发布的即时机器人学习（Instant Robot Learning）基础模型，完全在物理仿真中训练（零真实世界像素训练数据），将视觉图像流与单次任务示范（替代传统自然语言指令）共同作为条件输入，以元学习目标训练端到端闭环动作预测能力，使机器人在未见过的物体、构型与本体上仅凭一次示范即可零微调执行新任务。
+> 导读要点：Machenta VDA（Vision-Demo-Action）是什么（核心定义）：英国具身智能初创公司 Machenta 发布的即时机器人学习（Instant Robot Learning）基础模型，完全在物理仿真中训练（零真实世界像素训练数据），将视觉图像流与单次任务示范（替代传统自然语言指令）共同作为条件输入，以元学习目标训练端到端闭环动作预测能力，使机器人在未见过的物体、构型与本体上仅凭一次示范即可零微调执行新任务。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -58,7 +58,7 @@
   > We never expected Creandum caps to become a diligence tool. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

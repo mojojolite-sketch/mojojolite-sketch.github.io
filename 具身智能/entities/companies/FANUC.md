@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：确认企业分拆沿革与全球工业机器人产线演进
+- 定位与说明：确认企业分拆沿革与全球工业机器人产线演进
 - 关联账号与官方入口：
   - official\_website（FANUC）：[机构／作者主页](https://www.fanuc.co.jp/) · 登记对象 `digest-publisher-13f056e55146808cf755775b` — 确认企业分拆沿革与全球工业机器人产线演进
 
@@ -40,7 +40,7 @@
   > In 1956, the first NC in Japanese private sector was developed successfully. Since then, FANUC have continued to develop new technology into their products. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

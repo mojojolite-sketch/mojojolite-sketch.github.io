@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - web（GF Securities Co., Ltd.）：[机构／作者主页](https://www.gf.com.cn/) · 登记对象 `digest-publisher-c0988947c36c5d665aa26b35`
 
@@ -31,7 +31,7 @@
   > It has once again been rumored that Apple might revive its chipmaking partnership with Intel, but the chips would be designed by Apple rather than Intel. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

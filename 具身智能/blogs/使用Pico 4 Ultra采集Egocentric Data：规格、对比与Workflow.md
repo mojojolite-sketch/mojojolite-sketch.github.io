@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/11321de331892daf77b4a57c3b843e745f411f0f96235835315444d9de21061c) · 固定材料版本 `digest-material-11321de331892daf77b4a57c3b843e745f411f0f96235835315444d9de21061c@1` · [一手原站](https://unidata.pro/blog/pico-4-ultra-for-egocentric-data-collection/)
 
-- ==Pico 4 Ultra多目数采架构是什么（核心定义）==：该方案是商用数据服务商 [Unidata](../entities/companies/Unidata.md) 基于消费级 XR 头显搭建的具身第一视角规模化数采产线，利用 `Pico 4 Ultra` 开放的后台并行录制权限与全身追踪能力，并可选叠加机载 `NVIDIA Jetson Orin` 与腕部双目相机实现兼顾移动操作与手部细节的低成本采集工作流。
+- ==Pico 4 Ultra多目数采架构是什么（定义）==：该方案是商用数据服务商 [Unidata](../entities/companies/Unidata.md) 基于消费级 XR 头显搭建的具身第一视角规模化数采产线，利用 `Pico 4 Ultra` 开放的后台并行录制权限与全身追踪能力，并可选叠加机载 `NVIDIA Jetson Orin` 与腕部双目相机实现兼顾移动操作与手部细节的低成本采集工作流。
 - 背景与归属：由商用 AI 数据采集与标注外包商 [Unidata](../entities/companies/Unidata.md) 发布（Production Workflow 技术披露），涉及头显硬件与 [Ouster (Stereolabs)](../entities/companies/Stereolabs.md) 工业相机的组合集成；文章带有明确的商业获客属性，用于向具身模型客户推广其现货数据集与外包数采服务。
-- 核心实证与边界：工程实测基于 4,050 小时商业采集成品（含 2,321 小时单头显方案与 1,729 小时多目方案，另附 1,000 小时 Robotic Household Activities Dataset），选型关键在于 `Pico 4 Ultra`（Snapdragon XR2 Gen 2、12 GB 内存、Wi-Fi 7）通过 `PXR_CameraImage` 可达 1280×960 / 89 fps 并支持 24 点全身追踪，避开了 Meta Quest 3（8 GB 内存、`PassthroughCameraAccess` 限 60 Hz）、Apple Vision Pro（受限 `Enterprise API`）与 Project Aria（仅限研究）的商用限制。本工作台核查确认，其腕部加装 `ZED X One GS` 与 `ZED X Mini` 后放弃硬件 genlock，改用每 500 ms 一次 WebSocket NTP 软件同步（典型偏差 2–3 ms、均值警告 6 ms、P95 报错 11 ms、起止漂移限 5 ms 内），且明确不交付世界系相机位姿与逐帧标注，在高速亚秒级抓握闭合瞬间存在时间与尺度折损，更适合充当高性价比原始视听与骨骼流供给（无法替代精密力控真值采集）。
+- 实证与边界：工程实测基于 4,050 小时商业采集成品（含 2,321 小时单头显方案与 1,729 小时多目方案，另附 1,000 小时 Robotic Household Activities Dataset），选型关键在于 `Pico 4 Ultra`（Snapdragon XR2 Gen 2、12 GB 内存、Wi-Fi 7）通过 `PXR_CameraImage` 可达 1280×960 / 89 fps 并支持 24 点全身追踪，避开了 Meta Quest 3（8 GB 内存、`PassthroughCameraAccess` 限 60 Hz）、Apple Vision Pro（受限 `Enterprise API`）与 Project Aria（仅限研究）的商用限制。本工作台核查确认，其腕部加装 `ZED X One GS` 与 `ZED X Mini` 后放弃硬件 genlock，改用每 500 ms 一次 WebSocket NTP 软件同步（典型偏差 2–3 ms、均值警告 6 ms、P95 报错 11 ms、起止漂移限 5 ms 内），且明确不交付世界系相机位姿与逐帧标注，在高速亚秒级抓握闭合瞬间存在时间与尺度折损，更适合充当高性价比原始视听与骨骼流供给（无法替代精密力控真值采集）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1: EgoMimic unlocks human embodiment data—egocentric videos paired with 3D hand…](assets/auto_pdf_11321de3_fig1.webp)
@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | [Maxinsights](../entities/companies/Maxinsights.md) (MaxSLAM + MaxGlove) | 自研硬同步双目头显 + 触觉力手套；当日 MaxLoop 质检 | 4.24 mm 相机 ATE、99.90% 帧完整率，成品模型就绪交付 | 4 关串联良率 96%、商业现货规模最大（200万h+）；重资产直营壁垒高 |
 | Generalist AI (Edge-Zero UMI) | 无源注塑 1-DoF UMI + SD 卡物理快递 | 云端 Airflow 4 离线 6-DoF 解算 + 10 PB AV1 | 端侧极简零同步摩擦、已跑通 100 万h；仅单自由度刚性夹爪，缺全身与触觉 |
 
-### 核心观点
+### 观点
 
 - ==观点==：Unidata 的实践证明消费级 XR 头显（`Pico 4 Ultra` 凭借 12 GB RAM 与开放 `PXR_CameraImage`）配合外挂腕部 `ZED` 与 `Jetson Orin` 已足以支撑千小时级全身移动与中等精度操作采数，是中小研发团队免于从头流片硬件的最快过渡路径；但当具身基模采购标尺从“有视频+骨骼”转向“硬同步毫米级接触真值 + 力/触觉信号”时，纯软件 NTP（11 ms P95 容忍度）与不交付世界系相机轨迹的消费头显组合在精细灵巧操作上的天花板会迅速显现。
 

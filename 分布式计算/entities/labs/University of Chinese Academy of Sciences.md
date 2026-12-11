@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：中国科学院大学官方主页
+- 定位与说明：中国科学院大学官方主页
 - 关联账号与官方入口：
   - Official Site（University of Chinese Academy of Sciences）：[机构／作者主页](https://www.ucas.ac.cn/) · 登记对象 `digest-publisher-367b9a39f53669d278f8c102` — 中国科学院大学官方主页
 
@@ -30,7 +30,7 @@
   > Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

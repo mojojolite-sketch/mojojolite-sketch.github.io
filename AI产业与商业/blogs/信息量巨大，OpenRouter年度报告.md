@@ -26,18 +26,18 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/5b0a51b5e2a12e28eaeed7c3c4f529d057da234a2a2e3b2788f36b0ef70c2fcc) · 固定材料版本 `digest-material-5b0a51b5e2a12e28eaeed7c3c4f529d057da234a2a2e3b2788f36b0ef70c2fcc@1` · [一手原站](https://openrouter.ai/state-of-ai/2026) · [触发线索（2030FY）](https://mp.weixin.qq.com/s/wf8AfTA21IgeHnxfAPcR8w)
 
-### OpenRouter State of AI 2026 是什么（核心定义）
+### OpenRouter State of AI 2026 是什么（定义）
 
-- ==OpenRouter State of AI 2026（核心定义）==：多模型 LLM API 统一路由平台 OpenRouter 发布的年度平台级推理实证报告，基于 2025 年 12 月至 2026 年 11 月 30 日期间跨越 131 家推理供应商、832 个有流量模型（3,073 个模型-供应商端点）的 3.13 千万亿（3.13Q）tokens 与 2,093 亿（209.3B）次请求，量化拆解自主 Agent 接管推理流量、开源与闭源权重份额错配、Prompt 缓存驱动的单位成本塌陷以及实时多目标路由机制。
+- ==OpenRouter State of AI 2026（定义）==：多模型 LLM API 统一路由平台 OpenRouter 发布的年度平台级推理实证报告，基于 2025 年 12 月至 2026 年 11 月 30 日期间跨越 131 家推理供应商、832 个有流量模型（3,073 个模型-供应商端点）的 3.13 千万亿（3.13Q）tokens 与 2,093 亿（209.3B）次请求，量化拆解自主 Agent 接管推理流量、开源与闭源权重份额错配、Prompt 缓存驱动的单位成本塌陷以及实时多目标路由机制。
 
 ### 报告背景、发布主体与立场归属
 
 - 发布主体与历史沿革：OpenRouter 创立于 2023 年初（联合创始人 Alex Atallah、Louis Vichy、Chris Clark），截至 2026 年平台月均处理超 1,000T tokens、服务 1,500 万+ 全球用户。2025 年末 OpenRouter 曾联合 a16z 发布首份 100T Token 年度实证研究《State of AI 2025》；2026 年 5 月 28 日 OpenRouter 完成 CapitalG 领投的 1.13 亿美元 B 轮融资（NVentures、Databricks Ventures、Snowflake Ventures、MongoDB Ventures、ServiceNow Ventures、a16z、Menlo Ventures 参投），2026 年 8 月支付基础设施巨头 Stripe 宣布协议收购 OpenRouter。本次《State of AI 2026》由 OpenRouter 独立署名发布于 2026 年 12 月 8 日（openrouter.ai/state-of-ai/2026）。
 - 场景与利益披露：本报告属于第三方聚合网关的生态监测白皮书，其核心商业主张天然倾向「多模型协同（平均付费账户月用 4.6 个模型）、动态路由优于单一模型锁死、缓存优化与开源竞争持续拉低推理成本」的平台中间层立场。数据层面仅反映通过 OpenRouter API 路由的开发者与企业工作负载，对各模型实验室自营直连订阅（ChatGPT/Claude 个人与企业席位）及自带密钥（BYOK）大客户合同存在样本截断。
 
-### 核心实证与边界
+### 实证与边界
 
-- 核心量化实证：2025-12 至 2026-11 平台总 tokens 从 127.1T 增至 3.13Q（同比 +2,365%，25 倍），请求数从 30.1B 增至 209.3B（+595%），账单总支出增长约 9 倍；11 月最后完整周处理 250T tokens（自 9 月 28 日起每个完整周均超过上一年度全年总和，近半数全年 tokens 集中在最后 8 个完整周）。2026 年 2 月 6 日成为 Agent 每日 Token 用量首次反超人类的拐点，11 月 Agentic API keys 贡献 79% tokens 与 54% 支出（仅占 21% 请求生成次数），11 月 23 日当周 Agent 用量达人类的 8.3 倍。1 月至 11 月付费每百万 tokens 混合均价暴跌 84%（\$0.88 降至 \$0.14），付费 tokens 增 52 倍而付费支出增 8.4 倍。
+- 量化实证：2025-12 至 2026-11 平台总 tokens 从 127.1T 增至 3.13Q（同比 +2,365%，25 倍），请求数从 30.1B 增至 209.3B（+595%），账单总支出增长约 9 倍；11 月最后完整周处理 250T tokens（自 9 月 28 日起每个完整周均超过上一年度全年总和，近半数全年 tokens 集中在最后 8 个完整周）。2026 年 2 月 6 日成为 Agent 每日 Token 用量首次反超人类的拐点，11 月 Agentic API keys 贡献 79% tokens 与 54% 支出（仅占 21% 请求生成次数），11 月 23 日当周 Agent 用量达人类的 8.3 倍。1 月至 11 月付费每百万 tokens 混合均价暴跌 84%（\$0.88 降至 \$0.14），付费 tokens 增 52 倍而付费支出增 8.4 倍。
 - 样本口径与方法论边界（Part VIII Fig. VIII.2）：报告时间窗为 2024-12 至 2026-11-30（Y1 对比 Y2），周度序列截断至最后完整周（11 月 9 日或 11 月 23 日）。Part III 至 Part V 的「付费使用（Paid Usage）」严格限定 Completions API，剔除了免费模型、BYOK（自带密钥）、转售商、内部/封禁账户以及匿名 Stealth 测试模型。Agentic（>=0.5）、Mixed（0.25–0.5）与 Human（<0.25）依据工具调用率、请求间隔、单会话轮次等 7 项行为信号月度打分界定，属于行为聚类（其中被标为 Human 的请求仍有 25% 请求结构化输出，Agentic 仅 5%，表明部分简单自动化脚本仍被计入 Human 分母，实际 Agent 占比可能更高）。
 
 ### Agentic 流量接管与输入输出比结构剧变
@@ -74,10 +74,10 @@ origin_domain: "other"
 ### 跨报告口径核查与工作台既有档案互证
 
 - 2025 版（100T）与 2026 版（3.13Q）演进对照：本工作台核查 OpenRouter 2025 年末与 a16z 合著的 100T 研究（openrouter.ai/state-of-ai），彼时报告曾判断开源权重在 ~30% 份额处达成阶段性均衡；2026 年平台全年体量从 127.1T 放大 25 倍至 3.13Q 后，Agent 长上下文循环与 DeepSeek Flash/Kimi K3 等高性价比模型直接击穿了 30% 均衡线，推动开源 Token 占比冲至 78%，但闭源仍守住近 75% 付费收入，验证商业变现分化进一步拉大。
-- 与 Ramp / Databricks 统计分母差异互证：本工作台核查既有导读《Charts of the Week: There is No Gen Z》（2026-11-20）记录的「Databricks 显示 ~70% 闭源占比、Ramp 显示非头部 1% 企业 AI 支出趋平、OpenRouter 显示开源占优」的三方口径冲突——本次一手报告证实三者分别度量不同样本母体：Databricks 偏重企业托管数据与人工端工作流，Ramp 统计企业信用卡全员人头均摊支出，而 OpenRouter 反映开发者与自动化 Agent 的跨供应商 API 路由（剔除 BYOK 与直连席位），因此 OpenRouter 上「57% 企业 Token 扩容但 31% 支出未增」恰好在微观上解释了 Ramp 曲线后段支出平缓的成因（缓存率 91% 与开源替换稀释了单价）。
-- 与 Anthropic S-1/A 财报交叉印证边界：工作台已归档的《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》显示 Anthropic 9M26 营收达 332.42 亿美元（2026 年 10 月末 ARR 约 810 亿美元、NRR 约 900%、约 80% 为按量 API 计费）。本工作台推断：OpenRouter 报告中 Opus 5.5 凭 \$4/\$20 标价对冲 GPT-6 Astra（\$10/\$50）并维持 Anthropic 42%–54% 闭源前沿周度份额，印证了 Anthropic 在开发者 API 端的价格与编程粘性；然而 OpenRouter 10 月后周支出放缓及 OpenAI 期末跌至 22%，仅反映公开聚合路由侧的边际竞争与价格弹性，无法直接等同于 OpenAI ChatGPT 企业订阅或直连大客户合同的整体营收停滞。
+- Ramp / Databricks 统计分母差异互证：本工作台核查既有导读《Charts of the Week: There is No Gen Z》（2026-11-20）记录的「Databricks 显示 ~70% 闭源占比、Ramp 显示非头部 1% 企业 AI 支出趋平、OpenRouter 显示开源占优」的三方口径冲突——本次一手报告证实三者分别度量不同样本母体：Databricks 偏重企业托管数据与人工端工作流，Ramp 统计企业信用卡全员人头均摊支出，而 OpenRouter 反映开发者与自动化 Agent 的跨供应商 API 路由（剔除 BYOK 与直连席位），因此 OpenRouter 上「57% 企业 Token 扩容但 31% 支出未增」恰好在微观上解释了 Ramp 曲线后段支出平缓的成因（缓存率 91% 与开源替换稀释了单价）。
+- Anthropic S-1/A 财报交叉印证边界：工作台已归档的《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》显示 Anthropic 9M26 营收达 332.42 亿美元（2026 年 10 月末 ARR 约 810 亿美元、NRR 约 900%、约 80% 为按量 API 计费）。本工作台推断：OpenRouter 报告中 Opus 5.5 凭 \$4/\$20 标价对冲 GPT-6 Astra（\$10/\$50）并维持 Anthropic 42%–54% 闭源前沿周度份额，印证了 Anthropic 在开发者 API 端的价格与编程粘性；然而 OpenRouter 10 月后周支出放缓及 OpenAI 期末跌至 22%，仅反映公开聚合路由侧的边际竞争与价格弹性，无法直接等同于 OpenAI ChatGPT 企业订阅或直连大客户合同的整体营收停滞。
 
-### 核心观点
+### 观点
 
 - ==观点==：基于 OpenRouter《State of AI 2026》一手实证与工作台跨档案核查，2026 年大模型产业已切换至「自主 Agent 主导 79% Token 消耗、91% 缓存命中与 78% 开源占比将平台混价压低 84%」的工业化推理周期；多模型路由与「绿区」实时成本竞争正在抹平底层同质化算力的超额溢价，而闭源前沿阵营虽以 22% 流量拿走约 75% 支出（Anthropic 暂居 42%–54% 领先），也已面临开源编码支出追近至 34%（仅差 5 个百分点）与企业预算「增量不增支」（31% 扩量企业费用持平或下降）的直接挤压。
 

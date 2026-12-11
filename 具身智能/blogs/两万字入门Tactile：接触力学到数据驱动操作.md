@@ -27,15 +27,15 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/3ced71472cbfd5b47ded80cc0f3564a396808e5549145494037d759ed3f96631) · 固定材料版本 `digest-material-3ced71472cbfd5b47ded80cc0f3564a396808e5549145494037d759ed3f96631@1` · [一手原站](https://arxiv.org/abs/2610.30438) · [触发线索（human five）](https://mp.weixin.qq.com/s/YDwbaEx6HWJbSvZ9RJXU9Q)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==触觉驱动机器人操作全景框架是什么（核心定义）==：UIUC Wenzhen Yuan 团队在 [arXiv:2610.30438](https://arxiv.org/abs/2610.30438) 提出的机器人触觉操作统一综述框架，将各类触觉硬件抽象为「可变形接触介质 + 换能器」的间接形变测量系统，并沿「力学驱动（Mechanics-Driven：显式接触力学与触觉伺服闭环）」与「数据驱动（Data-Driven：触觉增强模仿学习 IL、强化学习 RL、VLA 与触觉预测模型）」两条路径解析视觉与触觉协同的操作机制与迁移瓶颈。
+- ==触觉驱动机器人操作全景框架是什么（定义）==：UIUC Wenzhen Yuan 团队在 [arXiv:2610.30438](https://arxiv.org/abs/2610.30438) 提出的机器人触觉操作统一综述框架，将各类触觉硬件抽象为「可变形接触介质 + 换能器」的间接形变测量系统，并沿「力学驱动（Mechanics-Driven：显式接触力学与触觉伺服闭环）」与「数据驱动（Data-Driven：触觉增强模仿学习 IL、强化学习 RL、VLA 与触觉预测模型）」两条路径解析视觉与触觉协同的操作机制与迁移瓶颈。
 - 背景与归属：原论文为 Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives，由伊利诺伊大学厄巴纳-香槟分校（University of Illinois Urbana-Champaign，Siebel School of Computing and Data Science）的 Jingyi Xiang、Yixuan Wang 与通讯作者 Wenzhen Yuan（GelSight 视触觉传感核心学者之一）于 2026-10-21 提交至 arXiv。
-- 核心实证与边界：综述系统梳理了五类触觉信号（Normal Force 法向力、Shear Force 剪切力、Torque 力矩、Contact Geometry 接触几何、Vibration 振动与温度/接近感知等 Auxiliary Modalities）、三级传感硬件（单点 3/6 轴 F/T、4 至 100 单元数毫米分辨率 Array-Based Tactile Sensors，以及高空间分辨率的视觉式传感器 GelSight / GelSight Mini / DIGIT / TacTip），以及逾 30 项代表性数据驱动系统（含 Diffusion Policy 触觉改进、VT-Refine、Tactile-VLA、FD-VLA、TA-VLA、T-Rex、AT-VLA、VLA-Touch、FTP-1 跨越 21 种异构传感器约 3,000 小时预训练、LeTac-MPC、RoboPack、VT-WM、OmniVTA 60 Hz 反射控制器、ViTacFormer、DreamTacVLA 与 Dream-Tac）。实证边界方面，本工作台核对原论文 PDF 与 HTML 全文确认：原文为定性机制综述，未编制统一量化跑分对比表，各引文自报成功率绑定特定传感器型号与窄范围单任务；综述 §4.1.5、§4.2.4 与 §5.3 同时指出，更高分辨率触觉信号在多项任务上收益饱和、且全领域迄今尚缺统一可比的通用评测基准。
+- 实证与边界：综述系统梳理了五类触觉信号（Normal Force 法向力、Shear Force 剪切力、Torque 力矩、Contact Geometry 接触几何、Vibration 振动与温度/接近感知等 Auxiliary Modalities）、三级传感硬件（单点 3/6 轴 F/T、4 至 100 单元数毫米分辨率 Array-Based Tactile Sensors，以及高空间分辨率的视觉式传感器 GelSight / GelSight Mini / DIGIT / TacTip），以及逾 30 项代表性数据驱动系统（含 Diffusion Policy 触觉改进、VT-Refine、Tactile-VLA、FD-VLA、TA-VLA、T-Rex、AT-VLA、VLA-Touch、FTP-1 跨越 21 种异构传感器约 3,000 小时预训练、LeTac-MPC、RoboPack、VT-WM、OmniVTA 60 Hz 反射控制器、ViTacFormer、DreamTacVLA 与 Dream-Tac）。实证边界方面，本工作台核对原论文 PDF 与 HTML 全文确认：原文为定性机制综述，未编制统一量化跑分对比表，各引文自报成功率绑定特定传感器型号与窄范围单任务；综述 §4.1.5、§4.2.4 与 §5.3 同时指出，更高分辨率触觉信号在多项任务上收益饱和、且全领域迄今尚缺统一可比的通用评测基准。
 
 > 口径与利益披露：本综述由长期主导 GelSight 视触觉传感研究的 UIUC Wenzhen Yuan 团队撰写，但作者在 §4.1.5、§4.2.4 与 §5.2 中并未一味推崇高分辨率视触觉硬件，反而明确警示「更高分辨率在多种任务上收益饱和」「大量项目最终仅采用二值接触或低维力特征」并呼吁优先改进耐用性、重复性与低延迟，展现出较强的一线实验反思口径。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 触觉感知物理抽象、传感器分级与触觉仿真
 - 物理本质：触觉本质是「可变形接触介质（弹性体或气液填充结构）形变 → 换能器（电阻、电容、磁学、压电或光学）电信号」的间接推断过程，导致算法对传感器物理特性与标定漂移高度敏感。
@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 - 触觉仿真（Closing Sim-to-Real Gaps）：不仅需建接触力学模型，更须模拟介质形变到传感信号的换能映射；现有仿真分为基于物理、数据驱动与混合三类。弥合仿真到现实差距的主流手段为表征降维（二值接触、接触位置与几何抽象）、Domain Randomization（域随机化噪声与物理参数）与 Domain Adaptation（域适应生成对齐）。
 
 #### 2. 力学驱动视角：显式「感知描述符 → 动作」pipeline
-- 七类核心感知描述符：接触力/力矩（支持插销入孔、关节约束门/抽屉低阻方向追踪与人机物体交接判断）、接触几何形状（验证抓取部位）、接触位置（Humanoid 全身触觉皮肤防碰撞与夹爪防边缘脱落）、物体位姿（边缘与角点对齐，支撑线缆/布料操作）、滑移与初始滑移（Incipient Slip：理论上可依据 Coulomb 摩擦定律比对法向力与切向力预测，但实际摩擦系数与精确力难以获取，工程上改用高频振动、微位移或表面拉伸形变特征替代）、外部接触状态（Extrinsic Contact State，推断工具或被抓物体与环境之间的间接碰撞）以及物体属性（质心、硬度、粗糙度、摩擦与非牛顿流体黏度，依赖 Active Touch 交互式感知 Interactive Perception 主动探测）。
+- 七类感知描述符：接触力/力矩（支持插销入孔、关节约束门/抽屉低阻方向追踪与人机物体交接判断）、接触几何形状（验证抓取部位）、接触位置（Humanoid 全身触觉皮肤防碰撞与夹爪防边缘脱落）、物体位姿（边缘与角点对齐，支撑线缆/布料操作）、滑移与初始滑移（Incipient Slip：理论上可依据 Coulomb 摩擦定律比对法向力与切向力预测，但实际摩擦系数与精确力难以获取，工程上改用高频振动、微位移或表面拉伸形变特征替代）、外部接触状态（Extrinsic Contact State，推断工具或被抓物体与环境之间的间接碰撞）以及物体属性（质心、硬度、粗糙度、摩擦与非牛顿流体黏度，依赖 Active Touch 交互式感知 Interactive Perception 主动探测）。
 - 三类动作生成模式：其一，触觉伺服（Tactile Servoing，如 Li 等用阵列传感构建接触位置/方向/法向力误差通过逆运动学闭环）；其二，状态转换触发（滑移触发增力或重抓向质心靠拢，及长程子任务切换）；其三，动态更新底层控制器参数（根据探索估计的杆件动力学、酱料/面糊流变特性或食材表皮硬度调节甩动、倾倒与切割行程）。
 
 #### 3. 数据驱动视角：IL、RL、VLA 与触觉预测模型
@@ -66,7 +66,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 | 触觉增强 VLA | Tactile-VLA、FD-VLA、TA-VLA、T-Rex、AT-VLA、FTP-1 | 平等掩码对齐或 Action Expert / Tactile Expert 隔离接入（FTP-1 用 21 传感器 3000h） | 继承 VLM 语义先验并避免骨干破坏 | 跨传感器异构难复用；当前多停留在单任务窄域评测 |
 | 触觉预测模型 | Tian 等、LeTac-MPC、RoboPack、VT-WM、OmniVTA、Dream-Tac | Predict-Then-Control：MPC / 潜空间世界模型 / 训练期辅助预测头 | 捕获接触尖峰因果，辅助损失零推理开销 | 像素/token 均值指标失真；大模型预测延迟与 60 Hz 接触脱节 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，触觉操作正处于「硬件信号过剩而跨本体表征与基准匮乏」的剪刀差阶段——更高分辨率的光学触觉信号在多数操作任务上已显现边际收益递减，真正决定策略性能跃迁的是两项结构性设计：一是在训练端强制模型学习未来接触演变的因果表征（辅助未来触觉预测或低维接触动力学模型，已由工作区 UVTA 42%→70% 消融实证），二是将大模型的低频语义/世界预测与端侧 60 Hz 轻量级触觉反射控制显式解耦（如 OmniVTA 与 TA-VLA 路线，避免把高维触觉图像直接灌入脆弱的预训练 VLM 骨干）。
 

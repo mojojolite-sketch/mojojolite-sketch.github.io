@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：权龙 VisGraph 实验室与 MVSNet 学术源头所在机构
+- 定位与说明：权龙 VisGraph 实验室与 MVSNet 学术源头所在机构
 - 关联账号与官方入口：
   - Academic Homepage（HKUST VisGraph (Long Quan Group)）：[机构／作者主页](https://cse.hkust.edu.hk/) · 登记对象 `digest-publisher-e25c452c052679c7ecc08aaf` — 权龙 VisGraph 实验室与 MVSNet 学术源头所在机构
 
@@ -25,7 +25,7 @@
   > Abstract: We present an end-to-end deep learning architecture for depth map inference from multi-view images. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

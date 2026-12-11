@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Resident @ Laude Institute，前 MIT CSAIL，Notre Dame 博士，DSPy 核心贡献者 维护 Ziems/tracepress 仓库（Apache-2.0）
+- 定位与说明：Resident @ Laude Institute，前 MIT CSAIL，Notre Dame 博士，DSPy 核心贡献者 维护 Ziems/tracepress 仓库（Apache-2.0）
 - 关联账号与官方入口：
   - GitHub（Noah Ziems）：[账号主页](https://github.com/Ziems) · 登记对象 `digest-publisher-f87daa5f1da5ea87b75180b4` — 维护 Ziems/tracepress 仓库（Apache-2.0）
   - Personal Blog（Noah Ziems）：[机构／作者主页](https://noahziems.com/) · 登记对象 `digest-publisher-faeba77225bf592d5c0d1192` — Resident @ Laude Institute，前 MIT CSAIL，Notre Dame 博士，DSPy 核心贡献者
@@ -38,7 +38,7 @@ Noah Ziems 为 AI 研究员与开源作者，圣母大学（University of Notre 
   > \<p align="center"\> \<picture\> \<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ziems/tracepress/main/assets/tracepress-wide-dark.png"\> \<img alt="TracePress. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

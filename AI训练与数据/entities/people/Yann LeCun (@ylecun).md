@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资10.3亿美元）。 • 长期倡导JEPA（联合嵌入预测架构）与世界模型路线，反对纯自回归LLM规模崇拜。
+- 定位与说明：• 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资10.3亿美元）。 • 长期倡导JEPA（联合嵌入预测架构）与世界模型路线，反对纯自回归LLM规模崇拜。
 - 关联账号与官方入口：
   - X（Yann LeCun (@ylecun)）：[账号主页](https://x.com/ylecun) · 登记对象 `digest-publisher-255b21ab621baed09539282c` — • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资10.3亿美元）。 • 长期倡导JEPA（联合嵌入预测架构）与世界模型路线，反对纯自回归LLM规模崇拜。
 
@@ -39,7 +39,7 @@
   > Everything is read from data/\<name\>, a folder or a symbolic link to an existing copy; docs/data.md gives every download command and the expected layouts. — PDF p.3
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》
 

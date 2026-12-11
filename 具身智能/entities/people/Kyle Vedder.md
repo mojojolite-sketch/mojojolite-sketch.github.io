@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：UPenn GRASP Lab 博士，曾任职 Dyna Robotics 与 Physical Intelligence
+- 定位与说明：UPenn GRASP Lab 博士，曾任职 Dyna Robotics 与 Physical Intelligence
 - 关联账号与官方入口：
   - website（Kyle Vedder）：[机构／作者主页](https://vedder.io/) · 登记对象 `digest-publisher-3230cd13da9785d6e2ae1187` — UPenn GRASP Lab 博士，曾任职 Dyna Robotics 与 Physical Intelligence
 
@@ -46,7 +46,7 @@
   > tbh I suspect most ML research jobs are gone in ~4 years bc of autoresearchthe last premium paying jobs will be for adaptable, high agency ops glue guys who can- get in the trenches- discover and prioritize problems- use global — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

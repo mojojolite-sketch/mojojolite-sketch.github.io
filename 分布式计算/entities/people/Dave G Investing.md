@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。
+- 定位与说明：库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。
 - 关联账号与官方入口：
   - YouTube（Dave G Investing）：[账号主页](https://www.youtube.com/@daveginvesting) · 登记对象 `digest-publisher-fc835d829cea42f8e2112980` — 库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。
 
@@ -36,7 +36,7 @@
   > Rocket Lab revenue rose 73% to a record \$267.8M and backlog grew 52% in the quarter to \$3.57B, while the net loss widened to \$79.7M from \$18.3M. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

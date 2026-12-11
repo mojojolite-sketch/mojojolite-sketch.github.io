@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：David Senra official website 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页 David Senra 官方 YouTube 频道
+- 定位与说明：David Senra official website 主持人兼作者 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 节目可自动采集 RSS 源 Apple Podcasts David Senra 主页 Spotify David Senra 主页 David Senra 官方 YouTube 频道
 - 关联账号与官方入口：
   - X（David Senra）：[账号主页](https://x.com/davidsenra) · 登记对象 `digest-publisher-7d02660ec5d1a464becfeae4` — 主持人兼作者
   - YouTube（David Senra）：[账号主页](https://www.youtube.com/@davidsenra) · 登记对象 `digest-publisher-93bd44f6d9accb13183d1771` — 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口
@@ -113,7 +113,7 @@
   > If you can find a way of taking 60% of your costs, which typically live in sales, marketing, and customer support, take them down to 20, you could be a 40% operating margin business. That was my insight. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

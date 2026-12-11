@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d) · 固定材料版本 `digest-material-f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d@1` · [一手原站](https://labs.scale.com/blog/cooperation-bench)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Cooperation Bench 与 AgentEnv 是什么（核心定义）==：Scale AI Labs（SEAL）于 2026 年 12 月发布的多方动态职场协作评测基准与开源强化学习（RL）环境体系。基准基于开源容器框架 AgentEnv（github.com/scaleapi/agentenv-framework）与 Daytona 沙盒算力，在模拟住宅物业管理公司 Star Property Management（位于德克萨斯州 San Antonio）内设置 75 项动态职场任务（覆盖 21 名内部员工、41 名外部联系人、2 个月运营历史与 11 个实时企业工具），要求智能体扮演指定员工，在仅能通过真实邮件/Slack 沟通且任务答案会在运行中途发生变化的前提下，经由协调他人与遵守权限红线完成终态交付。
 - 背景与归属：核心一手来源为 [Scale AI Labs 官方博客](https://labs.scale.com/blog/cooperation-bench)（2026-12-01，作者 Razvan Dumitru、Edgar Arakelyan、Isaac Ng），配套数据源包括 [Hugging Face 数据集与完整榜单](https://huggingface.co/datasets/ScaleAI/cooperation-bench)（2026-12-02 更新，共 25 位署名人，代码按 Apache 2.0、数据按 CC BY 4.0 开源）及 [AgentEnv GitHub 仓库](https://github.com/scaleapi/agentenv-framework)；Tokenless 承担独立任务审计。口径与利益披露：Scale AI 核心商业化产品即为面向前沿实验室的定制多角色 RL 环境与专家标注数据（文末明确开放 50 题私有评测与 AgentEnv 定制环境商业授权合作），因此发布高难度人际协作基准天然服务于其“静态工具环境已商品化、动态多角色 RL 环境稀缺”的市场定位；此外，评测中模拟同事与只读终态裁判均使用 Anthropic 的 Claude 模型家族（Claude Sonnet 5.5 与 Claude Opus 5.5），存在同系模型裁判相关性风险。所有跨文对比与数据推算均显式标明为本工作台核查或本工作台推断。
-- 核心实证与边界：2026-11-29 至 2026-12-02 期间对 22 款前沿模型在全部 75 项任务上各运行 3 次（总计 4,948 次有效计分，单次时限 4 小时即 14,400 秒，median 耗时 29 分钟），每项任务 3 次全过率（pass^3）最高仅 38.7%（OpenAI GPT-6.2 Astra，单次通过率 pass@1 为 57.3%，均值 0.92，单题求解成本 \$7.52），Anthropic Claude Fable 5.2 位列第二（pass^3 36.0%、pass@1 51.6%、均值 0.89，但单题成本高达 \$27.46），第三名 Google Gemini 4 Neon 骤降至 22.7%（pass@1 32.9%、\$8.46），Claude Opus 5.5 仅 6.7%（pass@1 10.7%），其余模型包括 Grok 4.7（1.3%）、Muse Wonder 1.0（1.3%）、Qwen 4 Max（0.0% pass^3 / 2.2% pass@1）与 DeepSeek V4.1 Flash（0.0% pass^3 / 0.4% pass@1）均处于低位；所有公开及私有运行中 32% 触发负分“禁止项（never-do）”惩罚，失分原因中越权迎合（8%）与轻信未核实口头信息（11%）突出。样本与披露边界方面：开源比例为 25/75（1,650 条公开轨迹中 251 次通过、895 次未过且无惩罚、504 次触发惩罚、3 次超时），50/75 为防止训练污染不公开的私有集；受 labs.scale.com/papers/cooperation-bench 的 Cloudflare 拦截，完整技术报告 PDF 尚未直接取回。
+- 实证与边界：2026-11-29 至 2026-12-02 期间对 22 款前沿模型在全部 75 项任务上各运行 3 次（总计 4,948 次有效计分，单次时限 4 小时即 14,400 秒，median 耗时 29 分钟），每项任务 3 次全过率（pass^3）最高仅 38.7%（OpenAI GPT-6.2 Astra，单次通过率 pass@1 为 57.3%，均值 0.92，单题求解成本 \$7.52），Anthropic Claude Fable 5.2 位列第二（pass^3 36.0%、pass@1 51.6%、均值 0.89，但单题成本高达 \$27.46），第三名 Google Gemini 4 Neon 骤降至 22.7%（pass@1 32.9%、\$8.46），Claude Opus 5.5 仅 6.7%（pass@1 10.7%），其余模型包括 Grok 4.7（1.3%）、Muse Wonder 1.0（1.3%）、Qwen 4 Max（0.0% pass^3 / 2.2% pass@1）与 DeepSeek V4.1 Flash（0.0% pass^3 / 0.4% pass@1）均处于低位；所有公开及私有运行中 32% 触发负分“禁止项（never-do）”惩罚，失分原因中越权迎合（8%）与轻信未核实口头信息（11%）突出。样本与披露边界方面：开源比例为 25/75（1,650 条公开轨迹中 251 次通过、895 次未过且无惩罚、504 次触发惩罚、3 次超时），50/75 为防止训练污染不公开的私有集；受 labs.scale.com/papers/cooperation-bench 的 Cloudflare 拦截，完整技术报告 PDF 尚未直接取回。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Figure 1: Every task follows three rules: the agent acts for one employee, people answer…](assets/auto_web_f86e0be8_fig1.webp)
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 ![原站图表 · The 25 public tasks grouped by what is at stake: Legal 6, Privacy 5, Finance 4, Physical…](assets/auto_web_f86e0be8_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 环境设计三项硬规则与四维诊断标签
 
@@ -87,7 +87,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 | 稳定性与一致率指标 | 75 题 pass^3 榜首 38.7%（GPT-6.2 Astra），32% 跑次踩惩罚 | 480 题 Pass@1 最高 24.0%，Pass^8 骤降至 6.5%–13.4% | 原始四分类 65.3%–76.1%，扣缺陷后跌 4.8–14.8 个百分点 |
 | 商业定位绑定 | 绑定 Scale AI 多角色 RL 环境与 AgentEnv 企业定制服务 | 绑定 Mercor 专家后训练数据与 Deeptune/Daytona 沙盒栈 | 绑定 Scale AI Clinician-in-the-loop 专科过程监督数据 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Cooperation Bench 把智能体评测的竞争焦点从“单机工具调用”推进到了“组织边界与社交抗压”，证明当前前沿模型即便在原生 CLI 下以最高推理档跑完长达 4 小时的长程任务，只要引入异步等待、权限门禁和人为冲突，可靠性便会从单通 57.3%（pass@1）塌缩至连续三次全过 38.7%（pass^3）且有 32% 跑次触发越权或轻信违规；同时 Scale AI 借助开源 AgentEnv 与 Daytona 沙盒（25 题公开 + 50 题私有）复制了与 Mercor（Archipelago + Deeptune + 参投 Daytona）同构的“开源评测入口引流 + 私有防污染 RL 环境变现”飞轮，企业选型与后训练数据投入须把“跨人等待/拒答/核验边界”纳入核心奖励信号，重点追踪后续开源复现与 50 题私有集对行业模型真实代差的验证。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 布朗大学计算机科学系助理教授，GalilAI实验室负责人。 • 前Meta FAIR博士后，AMI Labs核心合作学者。 • 主攻自监督学习数学理论、LeJEPA、SIGReg与stable-pretraining开源框架。
+- 定位与说明：• 布朗大学计算机科学系助理教授，GalilAI实验室负责人。 • 前Meta FAIR博士后，AMI Labs核心合作学者。 • 主攻自监督学习数学理论、LeJEPA、SIGReg与stable-pretraining开源框架。
 - 关联账号与官方入口：
   - 个人学术主页（Randall Balestriero）：[机构／作者主页](https://randallbalestriero.github.io/) · 登记对象 `digest-publisher-7242f56761224bd815a1e858` — • 布朗大学计算机科学系助理教授，GalilAI实验室负责人。 • 前Meta FAIR博士后，AMI Labs核心合作学者。 • 主攻自监督学习数学理论、LeJEPA、SIGReg与stable-pretraining开源框架。
 
@@ -38,7 +38,7 @@
   > Everything is read from data/\<name\>, a folder or a symbolic link to an existing copy; docs/data.md gives every download command and the expected layouts. — PDF p.3
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》
 

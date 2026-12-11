@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 论文合作组，聚合跨机器人数据与RT-X模型。 • 署名含数十家机构与200多位作者。 • 仅作合作署名入口，不推断成员结构。
+- 定位与说明：• 论文合作组，聚合跨机器人数据与RT-X模型。 • 署名含数十家机构与200多位作者。 • 仅作合作署名入口，不推断成员结构。
 - 关联账号与官方入口：
   - arXiv 作者索引（Open X-Embodiment Collaboration）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Open+X-Embodiment+Collaboration) · 登记对象 `digest-publisher-a7c694c0df9f24bbd4f68ea5` — • 论文合作组，聚合跨机器人数据与RT-X模型。 • 署名含数十家机构与200多位作者。 • 仅作合作署名入口，不推断成员结构。
 
@@ -30,7 +30,7 @@
   > Fig. 1: We propose an open, large-scale dataset for robot learning curated from 21 institutions across the globe. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

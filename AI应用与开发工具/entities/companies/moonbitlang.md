@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。
+- 定位与说明：托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。
 - 关联账号与官方入口：
   - GitHub（moonbitlang (GitHub)）：[账号主页](https://github.com/moonbitlang) · 登记对象 `digest-publisher-0f981ff8e80763491048ee70` — 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。
 
@@ -34,7 +34,7 @@
   > \[2602.09447\] SWE-AGI: Benchmarking Specification-Driven Software Construction with MoonBit in the Era of Autonomous Agents Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --\> — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》
 

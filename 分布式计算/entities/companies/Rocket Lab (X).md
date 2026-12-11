@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：发布发射任务实时动态与硬件测试进展。
+- 定位与说明：发布发射任务实时动态与硬件测试进展。
 - 关联账号与官方入口：
   - X（Rocket Lab (X)）：[账号主页](https://x.com/RocketLab) · 登记对象 `digest-publisher-b54c713cdcb1bd5bcf4f1da1` — 发布发射任务实时动态与硬件测试进展。
 
@@ -42,7 +42,7 @@
   > Rocket Lab revenue rose 73% to a record \$267.8M and backlog grew 52% in the quarter to \$3.57B, while the net loss widened to \$79.7M from \$18.3M. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 [本地原件归档](../../../raw/6b9138cf3ae13366f1bee01c5eabf19bdce2b27ac07abbab117885819a09b7a0) · 固定材料版本 `digest-material-6b9138cf3ae13366f1bee01c5eabf19bdce2b27ac07abbab117885819a09b7a0@1` · [一手原站](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Momenta（6880.HK）工程交付体系与 GPT-6 Astra 原生机器人策略对比框架是什么（核心定义）==：本组一手文献分别揭示了自动驾驶量产软件体系的商业工程底座与通用大模型原生控制物理机械臂的实证边界——前者为第三方驾驶自动化软件 Tier-1 供应商 [Momenta Global Limited 全球发售招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf) 披露的「One Flywheel, Two-leg（单飞轮双腿）」数据闭环与 Momenta Mainline 标准化工程平台，通过量产前装软件（Solutions for Mass-produced Vehicles）规模化获取真实长尾行驶数据并反哺 L4（Solutions for Robotaxi Services）；后者为 NVIDIA Seattle Robotics Lab 在 [Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/) 中针对 GPT-6 Astra 的系统实证，测量通用多模态大模型在直接预测、持久化代理脚手架与混合监督三种形态下执行物理操作的性能、延迟与 Token 成本缺口。
 - 背景与归属：① [Momenta 全球发售招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf) 由香港交易所披露易（HKEXnews）于 2026 年 6 月 29 日公开刊发（股票代码 6880.HK，发售价 HK\$295.60/股，全球发售 19,938,300 股，按发售价计隐含市值 HK\$69,625.0 million，预期 2026 年 7 月 8 日上市）；公司采用不同投票权架构（WVR，Class A 每股 1 票、Class B 每股 10 票），创始人、董事长兼 CEO 曹旭东为控股股东及一致行动人核心，联合创始人孙环任执行董事兼高级副总裁；② [Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/) 由 NVIDIA Seattle Robotics Lab 研究人员 Jenai Xuning Yang、Ashna Khetan 与 Shun Zhang 于 2026 年 10 月 14 日发表（CoRL 2026 LBR），评估基准 RoboLab-120 与基线模型 Cosmos3-Nano-Policy 均出自 NVIDIA 研究体系。
-- 核心实证与边界：① Momenta 招股章程显示，2023 年至 2025 年公司总营收分别为 RMB742.7 million、RMB1,324.7 million（+78.4%）与 RMB2,412.5 million（+82.1%），许可服务（Licensing service）收入占比由 3.1% 升至 22.1% 及 40.1%（RMB967.9 million），毛利率由 17.5% 提升至 49.0% 及 71.6%；截至 2025 年 12 月 31 日累计获得 170 款车型定点（68 款已达 SOP），装机量超 680,000 台，合作覆盖 24 家主机厂（含全球前十大 OEM 中的 8 家及中国前十大 OEM 全数，2026 年 2 月底纳入 Ford 后增至全球前十中的 9 家），按截至 2026 年 2 月 28 日止 12 个月销量计全球独立城区 NOA 市场份额为 64.5%（CIC 口径）。商业与信息边界在于：公司 2023–2025 年 IFRS 净亏损达 RMB2,570.3 million、RMB3,205.7 million 与 RMB3,457.9 million（经调整非 IFRS 净亏损为 RMB1,093.0 million、RMB959.2 million 与 RMB302.8 million），Solutions for Robotaxi Services 收入尚不重大；招股章程仅涵盖车载智能驾驶，未披露任何向非标具身机器人集成商复用 Adaptor 工具链的收入或实证，也未披露关联芯片公司新芯航途（XHEART）的持股比例、知识产权切分及单一车型阶梯降价条款。② Astranomy 在 RoboLab-120 零样本 DROID 仿真中测得，GPT-6 Astra 在 Agentic Policy 持久化 Codex 会话形态下取得 74.8% 成功率（完成度分 83.6），高出排行榜基线 Lakeside（51.0% / 65.3）23.8 个百分点，也高于 Orchestrated Policy（66.5% / 79.1）、Direct Policy EEF（66.3% / 76.7）、Cosmos3-Nano-Policy（36.8% / 51.9）与 π0.5（28.0% / 43.4）。实验边界在于：控制频率 15 Hz 但仿真在模型推理期间完全暂停，不检验动态环境实时响应；Direct Policy 平均每次推理耗时 18.56 秒，Agentic Policy 平均 13.37 秒/次（推理等待占全集总时长 97.0%–97.8%），成功单集平均消耗 30,923,298 tokens（估算费用 \$36.40/集，vs Direct Policy 约 160k tokens / \$1.96/集）；每任务仅跑 5 个固定种子回合且仅覆盖常规 pick-and-place 任务，未建立统计显著性，也不涵盖插装、装配等富接触任务。
+- 实证与边界：① Momenta 招股章程显示，2023 年至 2025 年公司总营收分别为 RMB742.7 million、RMB1,324.7 million（+78.4%）与 RMB2,412.5 million（+82.1%），许可服务（Licensing service）收入占比由 3.1% 升至 22.1% 及 40.1%（RMB967.9 million），毛利率由 17.5% 提升至 49.0% 及 71.6%；截至 2025 年 12 月 31 日累计获得 170 款车型定点（68 款已达 SOP），装机量超 680,000 台，合作覆盖 24 家主机厂（含全球前十大 OEM 中的 8 家及中国前十大 OEM 全数，2026 年 2 月底纳入 Ford 后增至全球前十中的 9 家），按截至 2026 年 2 月 28 日止 12 个月销量计全球独立城区 NOA 市场份额为 64.5%（CIC 口径）。商业与信息边界在于：公司 2023–2025 年 IFRS 净亏损达 RMB2,570.3 million、RMB3,205.7 million 与 RMB3,457.9 million（经调整非 IFRS 净亏损为 RMB1,093.0 million、RMB959.2 million 与 RMB302.8 million），Solutions for Robotaxi Services 收入尚不重大；招股章程仅涵盖车载智能驾驶，未披露任何向非标具身机器人集成商复用 Adaptor 工具链的收入或实证，也未披露关联芯片公司新芯航途（XHEART）的持股比例、知识产权切分及单一车型阶梯降价条款。② Astranomy 在 RoboLab-120 零样本 DROID 仿真中测得，GPT-6 Astra 在 Agentic Policy 持久化 Codex 会话形态下取得 74.8% 成功率（完成度分 83.6），高出排行榜基线 Lakeside（51.0% / 65.3）23.8 个百分点，也高于 Orchestrated Policy（66.5% / 79.1）、Direct Policy EEF（66.3% / 76.7）、Cosmos3-Nano-Policy（36.8% / 51.9）与 π0.5（28.0% / 43.4）。实验边界在于：控制频率 15 Hz 但仿真在模型推理期间完全暂停，不检验动态环境实时响应；Direct Policy 平均每次推理耗时 18.56 秒，Agentic Policy 平均 13.37 秒/次（推理等待占全集总时长 97.0%–97.8%），成功单集平均消耗 30,923,298 tokens（估算费用 \$36.40/集，vs Direct Policy 约 160k tokens / \$1.96/集）；每任务仅跑 5 个固定种子回合且仅覆盖常规 pick-and-place 任务，未建立统计显著性，也不涵盖插装、装配等富接触任务。
 
 > 口径与利益披露：Momenta 招股章程属于 IPO 募资法定披露文件，具有向二级市场论证软件 Tier-1 规模效应、R6 强化学习迭代壁垒与盈利路径的商业激励，其中模型安全倍率提升（如 8 倍、4 倍、2.5 倍）均为公司内部测试数据；Astranomy 为 NVIDIA 旗下实验室发表的实证研究，其自研世界动作模型 Cosmos3-Nano-Policy 作为被评估与编排基线之一，且全部实验均在推理暂停的仿真环境中完成。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Momenta 量产工程底座与商业飞轮（招股章程）
 
@@ -61,7 +61,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 | 专用 VLA / WAM 基线：π0.5 / Cosmos3-Nano-Policy / FLUX 3 Action ([Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/)) | 训练期固化动作接口的端到端视觉-语言-动作或世界动作模型 | RoboLab-120 成功率分别为 28.0%、36.8%、42.9% | 中位延迟 46.96 ms / 713.76 ms / 397.74 ms（耗时占比 4.6%–25.6%） | 具备毫秒级端侧实时控制潜力，但零样本泛化与复杂语义理解明显弱于通用大模型 |
 | Momenta R6 + Momenta Mainline ([招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf)) | 车端量产飞轮（68 万+车回传）+ R6 强化学习 + Adaptor/Framework/Box 适配解耦 | 2025 营收 RMB2,412.5M，毛利率 71.6%，170 定点 / 68 SOP，独立城区 NOA 份额 64.5% | 2025 年研发基础设施与云成本 RMB664.8M，算法迭代周期 1–2 天 | 主线适配工具链与商业交付强绑定汽车电子电气架构；向非标具身本体迁移尚无披露实证 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，通用多模态大模型在物理操作上的零样本语义与规划能力已经跨过可用门槛，但距离直接取代 Momenta 类具备工程适配工具链与量产数据飞轮的垂直交付体系仍存在两道硬物理鸿沟——一道是 13.37–18.56 秒的云端推理延迟与 \$36.40/集的 Token 账单难以匹配现实世界 15 Hz 及更高频的连续闭环控制，另一道是现实硬件碎片化所需的标定、安全冗余（ASIL D）与跨本体接口对齐无法由云端文本历史替代；具身智能与自动驾驶大概率沿「通用大模型负责长程语义与异常纠偏 + 轻量专用策略与标准化 Mainline 工具链承接毫秒级端侧执行与产线标定」的分层结构收敛，而 Momenta 在非车端具身场景的真实复用率仍待其上市后披露实际客户交付与交叉硬件协议予以验证。
 

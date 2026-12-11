@@ -33,7 +33,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 
 本文为伊利诺伊大学厄巴纳-香槟分校（UIUC）Tong Zhang 课题组（共同一作 Hao Bai、Chenlu Ye，合著者 Xuanchang Zhang）联合卡内基梅隆大学（CMU）Aviral Kumar 发布的学术预印本（[arXiv:2611.21791v1](https://arxiv.org/abs/2611.21791v1)，2026-11-16），算力由 NSF（OAC-2005572 / OAC-2320345 等 Delta 与 DeltaAI 集群）与 ONR 资助，作者公开了双语项目博客（[biechi.github.io/blog/rsc](https://biechi.github.io/blog/rsc/)）与开源实现（[github.com/BiEchi/rsc](https://github.com/BiEchi/rsc)）。作者在异步 RL 与离策略修正方向存在连续方法线（此前工作含 AsyncWebRL、Proximal KL 与 ALP），本文基线对比主要围绕 SC / SC+TIS（Marek & Ryabinin 2026）、IS-PPOClip、Seq-MIS、IS 与 TIS（CISPO 形式）展开。
 
-## 一、核心机制拆解：为什么 Score Centering 在长程异步场景仍会失效
+## 一、机制拆解：为什么 Score Centering 在长程异步场景仍会失效
 
 ![原论文 p.8 · Figure 2: Weighting and KL shape logit gradients. Curves show the derivative coeffici…](assets/auto_pdf_c4dca0f5_fig2.png)
 
@@ -79,7 +79,7 @@ Score Centering（SC）通过减去行为策略下的条件均值 E_μ[ρ_TIS ψ
 - 相比 IS-PPOClip：IS-PPOClip 一旦触发 [0.8, 1.2] 裁剪即把奖励梯度置零，且需额外维护近端快照 π_prox；RSC 直接锚定行为策略 μ 并保留全 token 得分梯度，在局部异步 Agentic 环境显著优于 IS-PPOClip，但在多样本成本上多了 Monte Carlo（MC）条件均值反传开销（每 token 位置需对 MC32–MC128 辅助词表概率聚合求导）。
 - 本工作台推断：RSC 最有价值的生产落点并非替换温和学习率下的常规数学/代码训练，而是用于大并发异步 Agent 系统（吞吐队列滞后不可控、多机推理精度混合 FP8/BF16、且必须使用较高学习率压缩训练墙钟时间的场景）。
 
-### 核心观点
+### 观点
 - ==观点==：RSC 把「Score Centering 消除基线偏置 + 蒙特卡洛无偏中心 + 行为策略锚定逆向 KL」拼成了一套在理论与多步交互基准上自洽的异步 RL 稳定器，但其 SWE 数据表明该正则在低离策略度场景会压抑上限，实质定位是高并发/高陈旧度 Agent 训练的稳定性保险丝而非全场景最优替换。
 
 ---

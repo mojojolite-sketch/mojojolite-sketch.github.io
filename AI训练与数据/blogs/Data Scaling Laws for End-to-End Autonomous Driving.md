@@ -36,16 +36,16 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 ![原论文 p.7 · Figure 6. Scaling law analysis comparing FDE, ADE and MR2m.](assets/auto_pdf_ef6619f9_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 端到端自动驾驶数据标度律研究是什么（核心定义）
+### 端到端自动驾驶数据标度律研究是什么（定义）
 
-- ==核心定义==：由 NVIDIA Research 联合高校研究者提出的工业级端到端模仿学习标度律实证基准（End-to-End Autonomous Driving Data Scaling Laws）。该方法采用极简单帧三相机 ResNet（18/50）加交叉注意力轨迹回归头直接输出未来 3 秒自车路径，通过基于 H3 空间网格连通分量的地理围栏互斥切分，在 16 小时至 8,192 小时驾驶数据集上量化开环预测误差的幂律收敛特性与闭环仿真瓶颈。
+- ==定义==：由 NVIDIA Research 联合高校研究者提出的工业级端到端模仿学习标度律实证基准（End-to-End Autonomous Driving Data Scaling Laws）。该方法采用极简单帧三相机 ResNet（18/50）加交叉注意力轨迹回归头直接输出未来 3 秒自车路径，通过基于 H3 空间网格连通分量的地理围栏互斥切分，在 16 小时至 8,192 小时驾驶数据集上量化开环预测误差的幂律收敛特性与闭环仿真瓶颈。
 
 ### 背景、发布主体与立场归属
 
 - 论文于 2025 年 4 月提交至 arXiv（2504.04338）并发表于 CVPR 2025 Workshop on Autonomous Driving（WAD，Proceedings pp. 2596–2607），属于 NVIDIA Research 旗下 Autonomous Vehicles 与 Spatial Intelligence（含 Computer Vision、Robotics 等 Research Areas）的 Academic Collaborations 成果；共同第一作者为 Alex Naumann（NVIDIA）、Xunjiang Gu（多伦多大学，UofT）与 Tolga Dimlioglu（纽约大学，NYU），NVIDIA 团队成员含 Mariusz Bojarski、Alperen Degirmenci、Alexander Popov、Devansh Bisla，资深作者为 Marco Pavone（NVIDIA / 斯坦福大学）、Urs Müller 与 Boris Ivanovic（高校一作均于 NVIDIA 实习期间完成）。
 - 场景与利益相关披露：NVIDIA 作为自动驾驶车载计算平台与闭环仿真工具（NVIDIA DRIVE Sim）商业供应方，本研究展示了其内部 A100 训练集群与 DRIVE Sim 验证能力；实验使用的 8,000+ 小时驾驶库为企业专有资产且未开源，外部实验室无法直接复现相同数据成本与绝对基准分。
 
-### 核心实证与边界
+### 实证与边界
 
 - 开环预测标度律：在统一 ODD 测试集上，归一化终点位移误差（FDE）随数据规模呈幂律下降（整体拟合系数 c = -0.396），但边际收益快速递减——在 8,192 小时基线上每再降低 5% 误差需额外约 273,000 小时驾驶数据；将视觉骨干从 ResNet-18（11.2M）扩大至 ResNet-50（24.3M），仅需 3,000 小时即可追平 ResNet-18 在 8,192 小时上的精度（节省 63% 数据）。
 - 闭环平台期与实验边界：模型接入 NVIDIA DRIVE Sim 高速车道保持场景后，失效前平均行驶距离（MDBF）仅增长至 256 小时数据档便停滞于约 1 公里平台期（图像增强与扩大轨迹头均未破除瓶颈）。实验刻意剔除历史帧输入、LiDAR 与 Radar，且未在真实道路开展实车闭环测试。
@@ -88,7 +88,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 - ==闭环仿真平台期（MDBF 停滞）==：研究将不同数据档位训练的模型接入高保真物理仿真器 NVIDIA DRIVE Sim，通过基于规则的控制器将预测轨迹转化为车辆控制指令，在两个低交通交互的高速公路车道保持场景中测量失效前平均行驶距离（MDBF，以驶出可行驶区域为失效）。实测结果显示，尽管开环 FDE/ADE 随数据增至 8,192 小时仍持续改善，但闭环 MDBF 仅随数据量增长至 256 小时档位，随后无论使用 ResNet-18 还是 ResNet-50 均停滞在约 1 公里处；即便引入针对真实到仿真（real-to-sim）视觉差异的图像增强，或将规划头隐藏维度从 256 扩大至 512 与 1,024，依然无法突破该 1 公里平台期。
 - 本工作台推断：闭环 MDBF 在 256 小时即早早饱和，核心症结在于纯开环行为克隆（Behavior Cloning）下的协变量偏移（Covariate Shift）——模型在静态离线测试集上对专家轨迹的微米级/厘米级拟合提升，无法教会智能体在闭环执行偏离车道中心后的纠偏恢复（Recovery）策略。这也解释了 NVIDIA 在 2025 年下半年至 2026 年迅速将技术重心转向 NVIDIA Cosmos 世界模型与 Alpamayo 闭环后训练（Closed-Loop Post-Training）及 DAgger/强化学习轨迹纠偏的研发演进逻辑。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容量扩展（如 ResNet-50 节省 63% 数据）与高价值复杂动作（变道/转弯）的定向采集；另一方面，开环指标持续下降无法直接换取闭环安全里程提升（DRIVE Sim 闭环 MDBF 在 256 小时后停滞于 1 公里），单纯堆砌静态开环数据存在闭环能力上限，端到端自动驾驶的下一阶段突破取决于引入闭环交互训练、世界模型仿真纠偏与恢复轨迹生成（如 DAgger 或闭环 RL）。
 

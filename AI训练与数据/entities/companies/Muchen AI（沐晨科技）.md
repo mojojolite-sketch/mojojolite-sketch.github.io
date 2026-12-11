@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技）
+- 定位与说明：企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技）
 - 关联账号与官方入口：
   - Official Site（Muchen AI（沐晨科技））：[机构／作者主页](https://muchenai.com/) · 登记对象 `digest-publisher-f4c4e0e10355d1cf9b22de94` — 企业官网主站入口
   - Product Portal（Muchen AI（沐晨科技））：[机构／作者主页](https://data.muchenai.com/) · 登记对象 `digest-publisher-ae86ce4122d4207d09c391ac` — 公开数据集子站，聚合于母体 Muchen AI（沐晨科技）
@@ -37,7 +37,7 @@
   > \{"\_说明":"本文件控制前台页面文案。修改后刷新页面即生效，无需重启。price 留空时卡片不显示参考价格（当前价格按 2026-11-24 刘总要求与参照站点保持一致）；company 下的主体名称、备案号、联系邮箱上线前必须由业务和法务确认。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

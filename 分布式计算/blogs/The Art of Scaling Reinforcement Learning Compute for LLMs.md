@@ -59,7 +59,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 ⚠️ 边界核查提示：ScaleRL 实验中的单题推理步长虽已扩至 14k–32k tokens，但仍属于单轮数学/代码可验证任务（RLVR），与 QwenGyre 面对的数百轮、数小时工具沙盒交互（需 CPU/IO 状态回滚）在通信拓扑与滞后容忍度上存在数量级差异，PipelineRL 在分钟级或小时级外置沙盒长尾下能否守住 k 步滞后上限尚待实测。
 
-### 核心观点
+### 观点
 - ==观点==：千卡至万卡级 RL 后训练的资本效率取决于先用 <=16,000–50,000 GPU 小时标定 Sigmoid 上限 A，再用 CISPO + FP32 输出头保住上限、用 PipelineRL 与课程过滤把集群 Goodput 榨干；把低上限配方直接放大到 10 万 GPU 小时无法买到性能突破。
 
 ---

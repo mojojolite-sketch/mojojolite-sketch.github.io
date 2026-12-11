@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。 Grok Bot 与 xAI 产品体系官方域名入口。
+- 定位与说明：商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。 Grok Bot 与 xAI 产品体系官方域名入口。
 - 关联账号与官方入口：
   - SpaceXSI / xAI 官方域（SpaceX）：[机构／作者主页](https://x.ai/) · 登记对象 `digest-publisher-2c762da6c4432ac1c1c07dd5` — Grok Bot 与 xAI 产品体系官方域名入口。
   - 官方网站（SpaceX）：[机构／作者主页](https://www.spacex.com/) · 登记对象 `digest-publisher-726772aa9e99f18f3d418d29` — 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A（1 票）与 Class B（10 票）双层股权架构，2026 年 10 月成立特别委员会评估与 Tesla 潜在合并。
@@ -45,7 +45,7 @@
   > Grok Bot is an agent with a computer. Learn how to stand one up, chain specialists, and run the workflows I actually use. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

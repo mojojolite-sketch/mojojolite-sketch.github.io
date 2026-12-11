@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：G2i 官方研究与样本数据发布入口
+- 定位与说明：G2i 官方研究与样本数据发布入口
 - 关联账号与官方入口：
   - Website（G2i）：[机构／作者主页](https://www.g2i.ai/) · 登记对象 `digest-publisher-d592dec4f43d7b94843bd430` — G2i 官方研究与样本数据发布入口
 
@@ -31,7 +31,7 @@ G2i（g2i.ai）由 Gabe Greenberg 创立，早期主打 React 与前端资深工
   > AI Skills Augmentation: Data Sample Dataset and Findings · G2i.ai Why G2i Solutions Resources Domains For Talent Schedule a Call Menu AI Skills Augmentation: Data Sample Dataset and Findings By G2i AI Team • May 2026 / 6 min. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

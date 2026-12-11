@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：Oaktree Capital Management 官网
+- 定位与说明：Oaktree Capital Management 官网
 - 关联账号与官方入口：
   - web（Oaktree Capital）：[机构／作者主页](https://www.oaktreecapital.com/) · 登记对象 `digest-publisher-5f25cc9a0ed4a72fbce411cf` — Oaktree Capital Management 官网
 
@@ -33,7 +33,7 @@
   > Memo to: Oaktree Clients From: Howard Marks Re: Dare to Be Great II In September 2006, I wrote a memo entitled Dare to Be Great, with suggestions on how institutional investors might approach the goal of achieving superior investment results. — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

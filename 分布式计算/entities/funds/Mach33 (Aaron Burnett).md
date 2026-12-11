@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：• 由 Aaron Burnett 创立的太空经济与商业航天独立投研及资产管理机构。 • 构建了轨道 AI 数据中心（StarMind / AI Compute Keystone）热控、太阳翼比功率与星舰发射经济性量化模型。
+- 定位与说明：• 由 Aaron Burnett 创立的太空经济与商业航天独立投研及资产管理机构。 • 构建了轨道 AI 数据中心（StarMind / AI Compute Keystone）热控、太阳翼比功率与星舰发射经济性量化模型。
 - 关联账号与官方入口：
   - 机构官网（Mach33 (Aaron Burnett)）：[机构／作者主页](https://www.33fg.com/) · 登记对象 `digest-publisher-c2d7ac0ae0d623a89c754a74` — • 由 Aaron Burnett 创立的太空经济与商业航天独立投研及资产管理机构。 • 构建了轨道 AI 数据中心（StarMind / AI Compute Keystone）热控、太阳翼比功率与星舰发射经济性量化模型。
 
@@ -15,7 +15,7 @@
 
 - 听elon画饼还是蛮有趣的
 
-> 导读核心结论：第 33 届巴伦投资大会马斯克访谈及 SpaceX 算力/轨道基建档案是什么（核心定义）：该档案以 2026 年 11 月 6 日巴伦投资大会炉边对话为核心事件，结合 SpaceX 2026Q3 Form 10-Q、联邦《清洁空气法》诉讼裁决、StarMind AI1 热力学技术披露与半导体光刻设备产能约束，对地面数据中心扩建瓶颈、AI 算力 CapEx 回报率、轨道算力散热与 Terafab 晶圆制造主张进行一手工程与财务交叉核验。
+> 导读要点：第 33 届巴伦投资大会马斯克访谈及 SpaceX 算力/轨道基建档案是什么（核心定义）：该档案以 2026 年 11 月 6 日巴伦投资大会炉边对话为核心事件，结合 SpaceX 2026Q3 Form 10-Q、联邦《清洁空气法》诉讼裁决、StarMind AI1 热力学技术披露与半导体光刻设备产能约束，对地面数据中心扩建瓶颈、AI 算力 CapEx 回报率、轨道算力散热与 Terafab 晶圆制造主张进行一手工程与财务交叉核验。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -51,7 +51,7 @@
   > 2. SpaceX StarMind / AI1 Satellite Engineering Specifications (June 2026 Concept vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《@Greg01000111 (Greg)：He has. Multiple …》
 

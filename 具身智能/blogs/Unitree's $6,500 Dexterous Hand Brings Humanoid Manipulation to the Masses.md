@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/1035e6c0fc005c84e88825dd2d9cf19386871fc71a9c99a9facb4128e854da50) · 固定材料版本 `digest-material-1035e6c0fc005c84e88825dd2d9cf19386871fc71a9c99a9facb4128e854da50@1` · [一手原站](https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) 1:1 成人手尺寸五指灵巧手 Unitree Dex5-S 的定价与机械取舍——在 620 g 壳体内集成 22 个全部主动自由度、全关节可反向驱动与极限冲击扭矩保护，以 ¥39,900（约 \$6,500）将多指手单自由度采购门槛压至 ¥1,814，主攻科研与遥操数采生态。
+- ==定义==：本篇解析 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) 1:1 成人手尺寸五指灵巧手 Unitree Dex5-S 的定价与机械取舍——在 620 g 壳体内集成 22 个全部主动自由度、全关节可反向驱动与极限冲击扭矩保护，以 ¥39,900（约 \$6,500）将多指手单自由度采购门槛压至 ¥1,814，主攻科研与遥操数采生态。
 - 背景与归属（口径与利益相关方披露）：综合硬件分析站 [RoboKrunch](https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing)（2026-09-27）与宇树官方 [Dex5-S 规格页](https://www.unitree.com/dex5-s)（2026-09-21）及库内 [Dex5-S 深度拆解](Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md)。RoboKrunch 属第三方拆解专栏；宇树为生态锁定采取标配极简低价策略，高成本触觉阵列与寿命下限未在标准版硬性承诺。
-- 核心实证与边界：公开参数为 22 主动 DoF、620 g、1 kg 持续 / 2 kg 峰值负载、1,000 Hz 控频与无外置飞线掌心相机直连，售价比 Linker Hand L20（¥49,900、21 DoF）低 20%。边界在于峰值负载比 L20（10 kg）少 8 kg、触觉须选配 Pro 版，且针对 `q-thesis-dex5s-microgear-thermal-300k-cycle-tco` 仍未披露任何量化循环次数与 6 小时温升曲线。
+- 实证与边界：公开参数为 22 主动 DoF、620 g、1 kg 持续 / 2 kg 峰值负载、1,000 Hz 控频与无外置飞线掌心相机直连，售价比 Linker Hand L20（¥49,900、21 DoF）低 20%。边界在于峰值负载比 L20（10 kg）少 8 kg、触觉须选配 Pro 版，且针对 `q-thesis-dex5s-microgear-thermal-300k-cycle-tco` 仍未披露任何量化循环次数与 6 小时温升曲线。
 
-### 核心机制与关键数据
+### 机制与关键数据
 
 1. 全 22 关节反向驱动（Backdrivability）与 1,000 Hz 感知闭环：
    - 机械顺应与防撞：1:1 成人手尺寸（1:1 human hand scale，重 620 grams）内集成 22 路全主动直驱关节，施加外力时手指自然让步（类似握手微退）并配合极限冲击扭矩保护（limit impact torque protection），在发生碰桌、到达限位或意外跌倒时防止内部微齿轮直接打齿报废；额定连续工作负载（continuous payload）为 1 kg、峰值负载（max payload）为 2 kg。
@@ -55,7 +55,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 注：Unitree Dex5-S 与 Linker Hand L20 核心数据来自 RoboKrunch 原文及宇树官网；Wuji Hand 2 与 Sharpa Wave 参数引自库内 [Dex5-S 深度横评](Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md) 与 [Where Physical AI Is Heading](Where%20Physical%20AI%20Is%20Heading.md)。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断，Unitree Dex5-S 以 ¥39,900 与全 22 关节反向驱动彻底改写了「多指灵巧手科研数采工作台」的 BOM 门槛，但这把手以牺牲 80% 峰值负载（2 kg vs L20 10 kg）并剥离标配触觉为代价，且因未披露量化循环次数与 6 小时持续热降额曲线，尚无证据推翻「掌内微齿轮直驱受困于 30 万次工业磨损红线（T4）」；在宇树或第三方测出 1 kg 带载百万次级 MTBF 数据前，灵巧手市场仍将沿「科研/数采用掌内直驱（Dex5-S / Wuji）+ 24/7 重载工厂用前臂外置肌腱/专用气动夹爪」双轨分化。
 

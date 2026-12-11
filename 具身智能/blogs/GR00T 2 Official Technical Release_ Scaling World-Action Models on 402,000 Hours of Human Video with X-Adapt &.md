@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654) · 固定材料版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1` · [一手原站](https://research.nvidia.com/labs/gear/gr00t-2/)
 
-- ==GR00T 2 是什么（核心定义）==：英伟达推出的具身基础模型，以 Cosmos-Predict2.5-2B 统一序列世界—动作模型（WAM）取代前代 N1/N1.5 的静态 VLM 特征拼接动作头架构，在 402,730 小时第一视角无标签人类视频（占 92.3%）、23,500 小时真机遥操作与 10,184 小时 UMI 手持数据上联合训练。模型通过动作 Token 定向预测未来帧并在纯视频样本上屏蔽动作流匹配损失，绕开离线逆动力学伪标签误差；端侧版 GR00T 2 Turbo 冻结 Wan 2.2 VAE（4×16×16 压缩）将空间视频 Token 减至 1/4，输出 80 步动作块驱动 50 Hz 全身控制。
+- ==GR00T 2 是什么（定义）==：英伟达推出的具身基础模型，以 Cosmos-Predict2.5-2B 统一序列世界—动作模型（WAM）取代前代 N1/N1.5 的静态 VLM 特征拼接动作头架构，在 402,730 小时第一视角无标签人类视频（占 92.3%）、23,500 小时真机遥操作与 10,184 小时 UMI 手持数据上联合训练。模型通过动作 Token 定向预测未来帧并在纯视频样本上屏蔽动作流匹配损失，绕开离线逆动力学伪标签误差；端侧版 GR00T 2 Turbo 冻结 Wan 2.2 VAE（4×16×16 压缩）将空间视频 Token 减至 1/4，输出 80 步动作块驱动 50 Hz 全身控制。
 - 背景与归属：由 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md)（[NVIDIA](../entities/companies/NVIDIA.md) 旗下，[Jim Fan](../entities/people/Jim%20Fan.md) 与 [Yuke Zhu](../entities/people/Yuke%20Zhu.md) 领衔，骨干含 [Joel Jang](../entities/people/Joel%20Jang.md)、[Seonghyeon Ye](../entities/people/Seonghyeon%20Ye.md)、[Yunhao Ge](../entities/people/Yunhao%20Ge.md)）于 CoRL 2026 发布（项目页 `https://research.nvidia.com/labs/gear/gr00t-2/`，代码主仓 `NVIDIA/Isaac-GR00T`，开源 Human-1M 首批 100,000 小时子集与 Flora-Rewarder-27B，模型权重计划 2026 年 12 月开源）；硬件与生态涉及 [宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md)、[Sharpa](../entities/companies/Sharpa.md) 与 [Physical Intelligence](../entities/companies/Physical%20Intelligence.md)。信源属第一方技术发布，其开源数据、模型与仿真工具链服务于云端 H100/B200 训练集群及端侧 Jetson Thor + Jetson Orin 双芯片参考架构生态绑定。
-- Empirical 核心结果与实证边界：GR00T 2 Turbo 在机载 Jetson Thor 上以 124 ms 中位延迟输出 80 步动作块并联动 Jetson Orin 上的 SONIC（50 Hz）全身控制，X-Adapt 少样本适配在 50 项任务上报告 5-Shot 95% 成功率。实证边界在于该 95% 指标仅统计预筛选 ≥80% 可学任务子集，且基于像素空间预测的世界模型仍存在接触后微米级六维力控盲区，尚未开源的模型权重与高算力门槛亦限制第三方独立复现。
+- Empirical 结果与实证边界：GR00T 2 Turbo 在机载 Jetson Thor 上以 124 ms 中位延迟输出 80 步动作块并联动 Jetson Orin 上的 SONIC（50 Hz）全身控制，X-Adapt 少样本适配在 50 项任务上报告 5-Shot 95% 成功率。实证边界在于该 95% 指标仅统计预筛选 ≥80% 可学任务子集，且基于像素空间预测的世界模型仍存在接触后微米级六维力控盲区，尚未开源的模型权重与高算力门槛亦限制第三方独立复现。
 
-### 一、 场景与利益标注及一手技术白皮书穿透
+### 一、场景与利益标注及一手技术白皮书穿透
 
 - 场景与利益标注：本文穿透核查 NVIDIA GEAR Lab（General Embodied Agent Research，由 Jim Fan（范麟熙） 与 Yuke Zhu（朱玉可） 共同领导，核心研究骨干涵盖 DreamZero 与 GR00T N1 主创 Seonghyeon Ye, Joel Jang, Yunhao Ge 等）在 CoRL 2026 正式发布的官方项目页与技术白皮书《GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation》（`https://research.nvidia.com/labs/gear/gr00t-2/`，开源代码主仓关联 `https://github.com/NVIDIA/Isaac-GR00T`，首批 100,000 小时人类视频子集托管于 Hugging Face nvidia/human-1m-100k-oss，奖励与数据标注模型托管于 Flora-Rewarder-27B）。商业利益相关前置声明：英伟达并不直接售卖通用人形整机，其开放模型权重（计划 2026 年 12 月放出）、Human-1M 数据集、FLORA 本地标注套件与 SimFoundry / Isaac Lab 3.0 仿真的核心商业闭环，是在云端锁死大规模视频世界模型预训练与合成 RL 的 H100 / B200 集群消耗，并在端侧将人形机器人客户绑定至「Jetson Thor（跑 GR00T 2 Turbo）+ Jetson Orin（跑 SONIC 50Hz 全身控制）」的双芯片机载参考架构。阅读官方披露的少样本 95% 成功率与零样本跨本体迁移指标时，必须拆清任务预筛选口径与硬件算力开销。
 
@@ -38,7 +38,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ---
 
-### 二、 核心工程机制与量纲全量拆解（40.27 万小时视频管线 × WAM 演进 × X-Adapt × Thor 闭环）
+### 二、工程机制与量纲全量拆解（40.27 万小时视频管线 × WAM 演进 × X-Adapt × Thor 闭环）
 
 #### 1. 402,730 小时人类视频预训练管线：如何绕开无动作标签视频的逆动力学瓶颈？
 - 三源异构预训练配方（合计 436,414 小时）：
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   2. 跨本体真机遥操作数据（23,500 小时，占 5.38%）：覆盖平行二指夹爪、多自由度五指灵巧手（如 Sharpa、星动纪元灵巧手）及双足人形本体（如 Unitree G1），负责将模型潜空间锚定至真实物理执行器动作空间。
   3. 手持无源夹爪演示数据（10,184 小时，覆盖 2,897 项任务，占 2.33%）：采用 UMI（Universal Manipulation Interface）与 1:1 机械外骨骼 DexUMI 采集，充当连接裸手运动与刚体机械手运动学的中间桥梁。
   4. 低成本本地化清洗与奖励标注引擎（FLORA）：面对超 40 万小时原始视频，调用前沿商业多模态推理模型（如 Astra）做时序切分与过程打标的 API 成本过高；GEAR Lab 训练并开源了专用数据模型套件 FLORA（含时序分割 Flora-TempSeg、细粒度动作描述 Flora-Captioner 及输出稠密过程奖励与结果判定的 Flora-Rewarder-27B），在同等标注精度下将本地部署算力成本压降至调用 Astra 的约 1/125（0.8%）。
-- 核心算法突破：从 GR00T N1 的离线 VQ-VAE IDM 升级为「统一序列打包 + 条件掩码联合流匹配」：
+- 算法突破：从 GR00T N1 的离线 VQ-VAE IDM 升级为「统一序列打包 + 条件掩码联合流匹配」：
   - 在前代 [GR00T N1](GR00T%20N1%20%26%20N1.5_%20An%20Open%20Foundation%20Model%20for%20Generalist%20Humanoid%20Robots%20%28arXiv_2503.14734%29.md) 中，团队训练离线 VQ-VAE 逆动力学模型（IDM）为人类视频强行打离散“潜动作伪标签”；但当人手（27 自由度软体）与机械夹爪拓扑差异巨大或存在相机晃动时，离线伪标签会引入严重量化噪声。
   - GR00T 2 彻底抛弃离线伪动作提取，直接在 Cosmos-Predict2.5-2B 视频扩散 Transformer 内部将多视角历史视频 Token、未来待生成视频潜帧槽位、经轻量级 MLP 投影的机器人本体状态 $q_t$ 以及加噪动作块 $A_t^\tau$ 打包进同一条统一序列，自然语言指令则由冻结的 Cosmos-Reason1 视觉语言模型编码后通过交叉注意力（Cross-Attention）注入。
   - 非对称方向注意力与条件损失掩码：在自注意力掩码设计上，视频 Token 跨越时间与多相机视角互相关注，而动作 Token 被允许直接关注序列中正在同步生成的「未来视频 Token」，迫使预测出的电机指令显式服从模型在像素潜空间“做梦”预演出的未来物理场景变化。训练总目标由未来视频潜变量流匹配损失 $\mathcal{L}_{\text{FM}}^{\text{video}}$ 与连续动作流匹配损失 $\mathcal{L}_{\text{FM}}^{\text{action}}$ 叠加构成：当输入为 23,500h 真机或 10,184h UMI 数据时双损失同时回传；当输入为 402,730h 无动作标签人类视频时，直接将动作流匹配损失项条件掩码归零（Masked Out），仅用纯视频流匹配梯度锤炼骨干网络的接触因果与物体动力学表征。
@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   2. 人类视频/动捕手套迁移（Human Video / Mocap → Dexter 双臂灵巧手）：在配备天机双臂与 [Sharpa](../entities/companies/Sharpa.md) 五指灵巧手的 Dexter 平台上，仅凭人类演示视频/动捕数据（目标机器人针对该任务 0 条遥操作演示），完成高中化学实验“将滤纸折好放入漏斗并润湿倾倒盐水”，取得 65% 成功率，并支持遥操作难以采集的仓库动态抛掷（Throwing）动作。
   3. 1:1 机械外骨骼迁移（DexUMI → 多指灵巧手）：针对多指灵巧手设计具备 1:1 关节机械映射的可穿戴外骨骼 DexUMI（计划开源全部 CAD 图纸与 BOM），利用 GR00T 2 的未来视频联合生成跨越外骨骼与真机灵巧手之间的显著视觉外观鸿沟，自主完成持刀切香蕉与精细手腕扭转。
   4. 物理仿真强化学习迁移（SimFoundry 1.0/2.0 + Isaac Lab 3.0 + Newton → Unitree G1）：沿「人类视频 → 场景与运动 3D 重建 → 集成 Newton 物理引擎的 Isaac Lab 3.0 强化学习训练 → 域随机化合成轨迹 → 微调 GR00T 2 → 真机零样本部署」六步管线，驱动人形机器人完成全身移动清洁与售卖作业。
-- 官方核心评测数据汇总：
+- 官方评测数据汇总：
   - 72 项真机任务人类视频 Scaling 验证：在 72 项真机评估任务上，引入全量 402,730 小时人类第一视角视频预训练后，真机平均任务完成进度/成功率从基线的 50% 提升至 70%（+20 pct）。
   - 50 项未见任务少样本适配曲线：在无该任务特定演示（Zero-Shot）条件下，模型在 50 项任务中的 40 项至少成功完成一次，平均零样本成功率为 40%（40%–41%）；提供 1 条演示（1-Shot） 后平均成功率跃升至 71%；提供 5 条演示（5-Shot，总时长 < 3 分钟 真机数据，在单张桌面级 NVIDIA GeForce RTX 5090 上微调约 30 分钟） 后，平均成功率达到 95%。
   - 横向公开与工业基准：官方披露 GR00T 2 在 RoboCasa365、RoboLab、RoboDojo 与 MolmoSpaces 四大基准上均位列 VLA 与 WAM 模型总榜前三；同时联合 RLWRLD 发布含 4 类工业场景 15 项任务的灵巧基准 DexBench，联合 UC Berkeley 发布含 6 类工业标准化变体任务的 VABAR，并在富士康（Foxconn）、西门子（Siemens）产线场景开展早期验证。
@@ -84,7 +84,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ---
 
-### 三、 原位物理与工程量纲复核（本工作台核查与推断）
+### 三、原位物理与工程量纲复核（本工作台核查与推断）
 
 1. ⚠️ 核查一：5-Shot 95% 成功率背后的「任务池预筛选生存偏差」与评测基准成色（本工作台核查）
    - 媒体传播普遍将“5 条演示、3 分钟数据、RTX 5090 微调 30 分钟即达 95% 成功率”解读为通用产线问题已攻克。但核查白皮书实验方法论脚注可见：这 50 项评测任务是从更大候选池中按「模型在 5 条演示微调后至少能达到 80% 成功率」的标准预先筛选出来的可学任务子集。换言之，凡是在 5 条演示下学不会的高精度卡阻、软体复杂缠绕或强反光透明件任务已被前置剔除出分母，95% 度量的是“可适配象限内的样本收敛效率”，而非未筛选真实工业工序的无偏成功率。同时，RoboCasa365、MolmoSpaces 与 RoboDojo 仍以仿真与标准化桌面短时程回合为主；演讲展示的服务器内存条（RAM）插拔、UPS 1 小时数据训剪刀裁贴快递单、粗盐过滤与整夜拼飞机，尚未披露无剪辑连续运行 >8 小时 的平均故障间隔时间（MTBF）与人工干预接管率。
@@ -97,7 +97,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：GR00T 2 与 GR00T 2 Turbo 的核心产业意义，在于证明了世界—动作模型（WAM）不必停留在 14B 服务器级玩具（DreamZero），通过 2B 骨干 + Wan 2.2 VAE 四倍视觉压缩 + 条件掩码流匹配，既能吃下 40.27 万小时无动作标签人类视频的物理因果红利，又能压进 124 ms 单颗机载 Jetson Thor 跑通端侧闭环。但英伟达真正的护城河并非这颗 2B 模型检查点本身，而是以 Human-1M + FLORA (1/125 标注成本) + SimFoundry/Newton + WAM API + Thor/Orin 双芯 构建的具身全栈标准，迫使下游本体厂在算力选型上深度锁定英伟达生态。
 
 ---

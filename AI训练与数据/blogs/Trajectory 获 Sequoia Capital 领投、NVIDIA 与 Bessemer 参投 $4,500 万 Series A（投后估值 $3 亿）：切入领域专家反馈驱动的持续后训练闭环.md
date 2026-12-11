@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 
 [本地原件归档](../../../raw/6a4f639d9b71a513f543f1d17a2073f1754e73341b0092a252c7c3240e11554d) · 固定材料版本 `digest-material-6a4f639d9b71a513f543f1d17a2073f1754e73341b0092a252c7c3240e11554d@1` · [一手原站](https://www.sequoiacap.com/companies/trajectory/)
 
-- ==核心结论/观点==：由前 Google DeepMind、Apple 与斯坦福校友 Ronak Malde（CEO）、Michael Elabd、Arjun Karanam 创立的旧金山后训练基础设施初创公司 Trajectory 完成 4,500 万美元 Series A 融资（累计融资达 6,000 万美元），投后估值达 3 亿美元，由 Sequoia Capital（红杉资本） 领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投。Trajectory 直击当前企业级大模型落地的核心痛点——「经验断层（Experience Gap）」：无论是闭源还是开源基座模型，在预训练出厂后权重即处于静态冻结，无法从日常生产环境的业务错误与人工修正中自动积累经验；公司通过自研 Continual Grading 与 GS1 持续后训练算法，让医生、律师、金融分析师等非算法背景的领域专家无需内部 ML 团队即可直接构建自定义价值函数（Value Functions），实时驱动万亿参数模型闭环进化。
+- ==结论/观点==：由前 Google DeepMind、Apple 与斯坦福校友 Ronak Malde（CEO）、Michael Elabd、Arjun Karanam 创立的旧金山后训练基础设施初创公司 Trajectory 完成 4,500 万美元 Series A 融资（累计融资达 6,000 万美元），投后估值达 3 亿美元，由 Sequoia Capital（红杉资本） 领投，NVIDIA、Bessemer Venture Partners 与 Bain Capital Ventures 参投。Trajectory 直击当前企业级大模型落地的核心痛点——「经验断层（Experience Gap）」：无论是闭源还是开源基座模型，在预训练出厂后权重即处于静态冻结，无法从日常生产环境的业务错误与人工修正中自动积累经验；公司通过自研 Continual Grading 与 GS1 持续后训练算法，让医生、律师、金融分析师等非算法背景的领域专家无需内部 ML 团队即可直接构建自定义价值函数（Value Functions），实时驱动万亿参数模型闭环进化。
 - 场景与利益相关标注：原始材料来自 Sequoia Capital 与 Trajectory 官方融资披露；作为领投方与被投初创公司，双方有强烈激励将「持续后训练（Continual Post-Training）」塑造为替代传统外包数据标注与 RAG 的下一代基础设施范式，需独立核查其防止模型灾难性遗忘的工程边界。
 
-### 一、 机制拆解与原位复核：从「静态外包刷题」走向「生产流内生持续后训练」
+### 一、机制拆解与原位复核：从「静态外包刷题」走向「生产流内生持续后训练」
 
 1. ✅ 行业痛点复核：为什么传统 RLHF / 静态数据标注在企业垂直场景失效？
    - 本工作台核查确认，传统数据标注供应商（如 Scale AI、Handshake、Mercor 早期模式）依赖外部兼职专家在脱敏沙箱中离线编写 Prompt-Response；但在真实投行建模、临床诊断或复杂法务审阅中，核心私有知识存在于企业内部每日发生的「专家修改痕迹（Diff）与退回批注」里。静态模型上线后，今天犯过的业务口径错误明天依然会重复犯，靠 Prompt Engineering 堆叠上下文既昂贵又会在长程任务中稀释注意力。
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 | 长程推理推理成本 | 固定，但面对新边界频繁出错 | 随规则增多 Token 消耗线性膨胀、注意力退化 | 零额外推理上下文开销，错题一次修正永久生效 |
 | 代表厂商与资本押注 | Scale AI / Surge / Mercor | Mem0 / Letta | Trajectory（Sequoia 领投，NVIDIA / Bessemer / Bain 参投，估值 \$3 亿） |
 
-### 核心观点
+### 观点
 - ==观点==：AI 训练与数据赛道的价值重心正在从「卖离线静态专家工时（人力密集型）」向「嵌入企业生产流的自服务奖励建模与持续后训练工具链（软件高毛利型）」迁移，Trajectory 与已闭合的该赛道未决问题印证了红杉与英伟达对这一基础设施层的重注。
 
 ---

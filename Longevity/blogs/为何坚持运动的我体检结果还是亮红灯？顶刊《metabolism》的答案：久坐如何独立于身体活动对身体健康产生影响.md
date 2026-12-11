@@ -30,15 +30,15 @@ origin_domain: "journal"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==久坐行为与心脏代谢风险（核心定义）==：世界卫生组织（WHO）将久坐行为（Sedentary behaviour）界定为清醒状态下处于坐、斜倚或平躺等低能量消耗的任何时段；Franssen 等（2025）在 *Metabolism-Clinical and Experimental* 综述中将其定位为独立于且相互关联于身体活动不足的心脏代谢健康（cardiometabolic health）与过早死亡危险因素，下肢持续 90 度屈曲不动会直接诱发局部低剪切应力与扰动血流并损伤血管内皮，而久坐向肥胖、2 型糖尿病、心血管疾病（CVD）及癌症等慢性非传染性疾病（NCDs）演进的具体分子通路仍待系统阐明。
+- ==久坐行为与心脏代谢风险（定义）==：世界卫生组织（WHO）将久坐行为（Sedentary behaviour）界定为清醒状态下处于坐、斜倚或平躺等低能量消耗的任何时段；Franssen 等（2025）在 *Metabolism-Clinical and Experimental* 综述中将其定位为独立于且相互关联于身体活动不足的心脏代谢健康（cardiometabolic health）与过早死亡危险因素，下肢持续 90 度屈曲不动会直接诱发局部低剪切应力与扰动血流并损伤血管内皮，而久坐向肥胖、2 型糖尿病、心血管疾病（CVD）及癌症等慢性非传染性疾病（NCDs）演进的具体分子通路仍待系统阐明。
 - 背景与归属：核心综述《Sedentary behaviour and cardiometabolic health: Integrating the potential underlying molecular health aspects》发表于 *Metabolism-Clinical and Experimental*（2025 年 9 月第 170 卷，Article 156320，13 页，DOI: 10.1016/j.metabol.2025.156320，[PubMed PMID 40483777](https://pubmed.ncbi.nlm.nih.gov/40483777/)，[Maastricht University Pure Repository](https://cris.maastrichtuniversity.nl/en/publications/sedentary-behaviour-and-cardiometabolic-health-integrating-the-po/)），由比利时 Hasselt University（BIOMED-Biomedical Research Institute、SMRC-Sports Medicine Research Center、REVAL-Rehabilitation Research Center、University MS Center Hasselt-Pelt [UMSC]，Diepenbeek, Belgium）与荷兰 Maastricht University（NUTRIM School for Nutrition and Translation Research Maastricht、Department of Nutrition and Movement Sciences，Maastricht, Netherlands）团队完成，通讯作者为 Wouter M.A. Franssen，合作者包括 Ine Nieste、Kenneth Verboven 与 Bert O. Eijnde（兼任南非 Stellenbosch University Division of Sport Science 教职）。机制与人群对照同步引据密苏里大学 Restaino 团队两项同行评审人体实验（[Clinical Science 2017, PMID 28385735](https://pubmed.ncbi.nlm.nih.gov/28385735/) 与 [Physiological Reports 2017, PMID 29061865](https://pubmed.ncbi.nlm.nih.gov/29061865/)）及 [WHO Physical activity Fact Sheet](https://www.who.int/news-room/fact-sheets/detail/physical-activity)。
-- 核心实证与边界：人体试验层面，Restaino 等（2017）证实 15 名健康年轻人连续静坐 3 小时可使腘动脉血流介导舒张功能（FMD）由基线 3.8 ± 0.5% 降至 1.5 ± 0.5%（P < 0.05），而坐前 45 分钟下肢骑行（3.8 ± 0.5% 至 3.6 ± 0.7%，P > 0.05）或直接站立 3 小时（4.1 ± 0.4% 至 4.3 ± 0.4%，P > 0.05）均可保住血管舒张功能；Restaino & Walsh（2017）在 12 名健康受试者仰卧 3 小时自身对照实验中隔离出单纯 90 度屈膝屈髋的物理效应，弯曲腿 FMD 由 6.3 ± 1.2% 跌至 2.8 ± 0.91%（P < 0.01），伸直对侧腿无显著损伤（5.6 ± 1.1% 至 7.1 ± 1.2%，P = 0.24）。流行病学层面，WHO 统计身体活动不足者死亡风险升高 20%–30%，全球 31% 成年人（约 18 亿人）未达每周至少 150 分钟中等强度活动标准，2030 年预计升至 35%，11–17 岁青少年中 86% 过去一周未达成每日至少 60 分钟中高强度活动。实证边界与原件缺口在于：其一，*Metabolism*（2025）Vol 170, Article 156320 全文 PDF 受 Elsevier 付费墙限制尚未入库，当前依据 PubMed 摘要与 Maastricht Pure 元数据提取框架，文中五大分子模块的具体实验剂量、动物/人体对照差异与完整参考文献列表需待取得全文 PDF 后补核；其二，Restaino 系列试验样本量为 12–15 名健康年轻人、窗口期为 3 小时急性大动脉 FMD 指标，未直接测量长期慢病终点或系统性炎症因子变化。
+- 实证与边界：人体试验层面，Restaino 等（2017）证实 15 名健康年轻人连续静坐 3 小时可使腘动脉血流介导舒张功能（FMD）由基线 3.8 ± 0.5% 降至 1.5 ± 0.5%（P < 0.05），而坐前 45 分钟下肢骑行（3.8 ± 0.5% 至 3.6 ± 0.7%，P > 0.05）或直接站立 3 小时（4.1 ± 0.4% 至 4.3 ± 0.4%，P > 0.05）均可保住血管舒张功能；Restaino & Walsh（2017）在 12 名健康受试者仰卧 3 小时自身对照实验中隔离出单纯 90 度屈膝屈髋的物理效应，弯曲腿 FMD 由 6.3 ± 1.2% 跌至 2.8 ± 0.91%（P < 0.01），伸直对侧腿无显著损伤（5.6 ± 1.1% 至 7.1 ± 1.2%，P = 0.24）。流行病学层面，WHO 统计身体活动不足者死亡风险升高 20%–30%，全球 31% 成年人（约 18 亿人）未达每周至少 150 分钟中等强度活动标准，2030 年预计升至 35%，11–17 岁青少年中 86% 过去一周未达成每日至少 60 分钟中高强度活动。实证边界与原件缺口在于：其一，*Metabolism*（2025）Vol 170, Article 156320 全文 PDF 受 Elsevier 付费墙限制尚未入库，当前依据 PubMed 摘要与 Maastricht Pure 元数据提取框架，文中五大分子模块的具体实验剂量、动物/人体对照差异与完整参考文献列表需待取得全文 PDF 后补核；其二，Restaino 系列试验样本量为 12–15 名健康年轻人、窗口期为 3 小时急性大动脉 FMD 指标，未直接测量长期慢病终点或系统性炎症因子变化。
 
 > 口径与利益披露：所据文献均为同行评审学术期刊论文（*Metabolism-Clinical and Experimental*、*Clinical Science*、*Physiological Reports*）及世界卫生组织（WHO）公共卫生政策事实表。Maastricht Pure 仓储元数据仅注明出版版权归作者所有（W.B. Saunders / Elsevier 发行），PubMed 摘要与 Pure 页面均未披露项目基金编号或商业资助冲突；Restaino 两项 2017 年 PubMed 摘要同样未附资助来源字段；WHO 事实表代表联合国专门机构的全球公共卫生监测与指南口径。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Metabolism（2025）综述框架：久坐关联 NCDs 的五大分子通路切面
 
@@ -91,7 +91,7 @@ Franssen、Nieste、Verboven 与 Eijnde（2025）在 13 页系统综述（[PMID 
 | Franssen 等（2025, Metabolism Vol 170） | 久坐行为分子机制与打断策略系统综述 | 涵盖糖代谢、脂代谢、氧化应激、炎症与微/大血管功能 5 大模块 | 当前仅核验摘要与 Pure 元数据，全文 13 页具体定量数据待补 PDF |
 | WHO Fact Sheet（2024–2026 监测） | 全球成人（n=5.7M）与青少年（n=3.2M）身体活动与久坐 | 31% 成人与 86% 青少年活动未达标；活动不足者死亡风险 +20%–30% | 指南将「达标运动」与「限制清醒久坐」设为并列干预轴 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，在长寿与代谢健康实践中，单次运动达标与打断连续屈曲久坐属于两条物理机制相异的时间尺度变量，无法互相替代为免死金牌。Restaino（2017）人体实验虽显示坐前 45 分钟骑行能缓冲随后 3 小时静坐对腘动脉 FMD 的急性破坏（维持 3.6 ± 0.7%），但仰卧状态下单纯保持髋膝 90 度弯曲 3 小时即可因动脉成角引发低剪切率与扰动血流，使 FMD 跌至 2.8 ± 0.91%，说明血管内皮对连续静止弯曲时长高度敏感。在尚未获取 *Metabolism*（2025）13 页全文关于糖脂代谢、氧化应激与低度炎症通路上游剂量效应的一手实验数据前，面向全天工作场景的稳健策略应把「达到每周 150 分钟以上中等强度运动」与「通过站立或规律微动打断连续 90 度屈膝静坐」拆分为独立监测与执行的日常指标。
 

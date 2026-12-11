@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：TencentAI4S GitHub 组织主页
+- 定位与说明：TencentAI4S GitHub 组织主页
 - 关联账号与官方入口：
   - GitHub（Tencent AI for Life Sciences Lab）：[账号主页](https://github.com/TencentAI4S) · 登记对象 `digest-publisher-7fdd65cbc4dccb1927ed9a34` — TencentAI4S GitHub 组织主页
 
@@ -37,7 +37,7 @@
   > ORIDTP is a toolkit for de novo dual-target peptide generation, mutation optimization, and protein-peptide affinity prediction. This project includes multiple modules for different tasks. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -29,14 +29,14 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 - 口径与利益披露：本篇论文《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》（arXiv:2611.28202v2，v2 于 2026-11-25 修订）由 UIUC（并列一作 Mark Zhao、Pengcheng Wang、Rui Yang，资深作者 Tong Zhang、Huan Zhang，与同组 Game2Player 团队一脉相承）联合 Georgia Tech 与 Northwestern University 完成，项目主页为 [autopilot-harness.github.io](https://autopilot-harness.github.io/)。研究动机聚焦 Agent Harness（智能体脚手架）设计中被忽视的第三维——「模型输出如何在时间轴上转化为动作」，对比单步视觉脚手架 VISTA 与 Codex / Claude Code 原生接口，完全基于无训练（training-free）推理时调度评测，不涉及卖方模型绑定或自建训练权重宣传。
 
-### 一、核心机制：三模时序委派与 AFK-Bench 双时钟协议
+### 一、机制：三模时序委派与 AFK-Bench 双时钟协议
 
 1. 实时失灵的双重根因：传统单步视觉脚手架（包括具有无损视觉记忆与读像素检查工具的 VISTA）在每次模型调用期间耗费 l_k 秒（GPT-6.1 Sol 低推理模式下中位耗时 6.1 秒），到动作真正落盘时对应画面已陈旧 l_k 秒（敌对弹幕游戏里目标早已被击毁），同时每步耗费一次模型调用使长程任务在有限调用次数内触顶。
 2. AutoPILOT 三种执行模式：AutoPILOT 在保留 VISTA 原有的 act、inspect、read_pixels、history 与笔记工具基础上，允许单次模型调用视局面按需切换三种工具——原语动作 act（发送单步键盘/鼠标或显式等待，并立即中止任何在跑程序）；开环宏 run_macro（下发预设动作序列，例如菜单导航路径，不读屏执行，失败重开即中断）；闭环控制器 python（编写 Python 函数 run(api)，在 1 CPU / 1 GB 内存 / 无网沙箱内最长运行 120 秒，通过 api.observe() 读帧与 api.act() 操盘，每步约 0.4 秒即 0.2 秒动作持续加 0.2 秒截图读态，期间游戏失败自动重开仅递增 reset_epoch 而无需惊动模型）。
 3. 六类安全唤醒机制（Wake Events）：为防脱缰运行，程序执行期间模型工具调用阻塞等待，仅当触发六类信号时带最新画面交还控制权——程序主动发起 handoff（如抵达目标或遇到未编码状况）、run 正常结束或报错返回（return）、宏执行完毕（macro done）、脚手架检测到等待选择的决策界面（decision screen）、屏幕相对 1 秒前发生大幅场景跳变且随后静止（scene change），以及 120 秒超时（timeout）。
 4. AFK-Bench 基准构造：包含 120 款浏览器游戏（均通过 13 项脚本校验，评测只读内部状态计算进度与胜负，Agent 仅见画面与重开/决策界面事件）。论文用 60 秒无操作探针将游戏均分为三组各 40 款：敌对实时（Hostile real-time，如 Praxis Fighter X，不动即扣血或失败）、良性实时（Benign real-time，如 Tiny Truck Racing，不动只耗时间不直接死亡）、回合制（Turn-based，如推箱解谜 Trichromat，不动则时间停滞）。所有游戏均可在「实时（Real-time）」与「暂停时钟（Paused clock，模型思考与程序准备期间冻结游戏）」双协议下运行，统一设定 100 次模型调用、2,000 秒游戏时间、2,000 环境步三重上限（[arXiv:2611.28202v2 §4](https://arxiv.org/abs/2611.28202v2)）。
 
-### 二、核心实验数据、消融分解与工程边界
+### 二、实验数据、消融分解与工程边界
 
 | 模型（低推理） | 脚手架 / 时钟 | 敌对实时胜率 (%) | 良性实时胜率 (%) | 回合制胜率 (%) | 综合胜率 / 平均进度 |
 | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 3. ⚠️ 单种子评测覆盖度与 34 道 GameWorld 基准基线口径核查：Table 2 仅对 GPT-6.1 Sol 跑了 3 个随机种子（360 局），其余 5 个模型均跑 1 种子；另 Appendix F.6 披露外部基准 GameWorld 的 170 个任务中有 34 题（20%）在 60 秒内可通过随机按键或不动直接通关（作者为保持与前作可比而保留），相比之下 AFK-Bench 通过无操作与随机基线（最高仅 5.8%）有效过滤了这类伪任务。
 - 本工作台推断：把 AutoPILOT 与同课题组早一周发布的 Game2Player 放在一起观察，==两条线索共同勾勒出视觉智能体从「静态回合制打标」向「实时异步策略编码」迁移的技术拐点==。在研究评测侧，AFK-Bench 用「暂停 vs 实时」对照证明单看暂停环境分数会系统性掩盖推理延迟带来的崩溃（VISTA 在 GameWorld 虚高 41.2 个百分点），这与 Mercor OWE-Bench 拆穿静态开放测试集的思路异曲同工；在代理系统设计侧，AutoPILOT 展示了一条无需重新微调底层大模型即可靠「Runtime Code-as-Controller + 事件唤醒」绕开 Token 延迟与高昂 API 账单的工程路线——模型退居慢思考「教练/编译器」，由轻量化 Python 闭环代码接管高频控制。
 
-### 核心观点
+### 观点
 - ==观点==：AutoPILOT 通过把模型角色从「每步按一次键」重定位为「在运行时编写闭环控制程序并由事件唤醒接管」，证明交互脚手架的时间抽象（Action-over-Time）带来的实时性能与成本收益（实时胜率翻倍、API 花费降至五分之一）可直接跨越多个代际的模型参数差异，同时揭示当前视觉记忆增强型单步脚手架在真实时序环境下的结构性失灵。
 
 ---

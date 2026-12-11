@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• 生成模型与计算机视觉研究者（巴黎高科桥路学院 ENPC / Inria）。 • 针对本论文指出Recap-DataComp-1B依赖LLaVA看图生成好视角的关键前提约束。
+- 定位与说明：• 生成模型与计算机视觉研究者（巴黎高科桥路学院 ENPC / Inria）。 • 针对本论文指出Recap-DataComp-1B依赖LLaVA看图生成好视角的关键前提约束。
 - 关联账号与官方入口：
   - arXiv（Nicolas Dufour）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Dufour%2C+N) · 登记对象 `digest-publisher-d34e9219925b0461e91ec1f9` — • 生成模型与计算机视觉研究者（巴黎高科桥路学院 ENPC / Inria）。 • 针对本论文指出Recap-DataComp-1B依赖LLaVA看图生成好视角的关键前提约束。
 
@@ -37,7 +37,7 @@
   > Everything is read from data/\<name\>, a folder or a symbolic link to an existing copy; docs/data.md gives every download command and the expected layouts. — PDF p.3
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》
 

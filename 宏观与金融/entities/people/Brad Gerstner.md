@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Brad Gerstner (@altcap)
+- 定位与说明：Brad Gerstner (@altcap)
 - 关联账号与官方入口：
   - x（Brad Gerstner）：[账号主页](https://x.com/altcap) · 登记对象 `digest-publisher-de725e3637e03df88980f905` — Brad Gerstner (@altcap)
 
@@ -37,7 +37,7 @@
   > Gerstner pitches Anthropic’s 10x-oversubscribed IPO as access to “the largest TAM in the history of technology.” — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

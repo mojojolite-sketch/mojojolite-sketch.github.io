@@ -77,7 +77,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 - 本工作台推断：决定生产级 Coding Agent 跨语言成本的核心变量是「预训练语料密度 × 工具链校验确定性 × 止停机制（Early-stop）」，语法表面字节数仅占次要权重。对工业界而言，Rust/OCaml 类强静态类型语言在 Agent 流程中应当采用「Python 先行验证不变量 + 编译器结构化报错引导 + 通过全量单测后强制阻断 `cosmetic refactor` 轮次」的三段式编排，减少目标语言内的盲目试错与冗余抛光。
 
-### 核心观点
+### 观点
 - ==观点==：Coding Agent 在不同编程语言间的 Token 成本差异主要由「非熟悉语言的编译报错拉锯、工具链脚手架困惑（`infra confusion`）与过测后冗余重构」等过程轨迹摩擦驱动（最终代码长度影响有限）；同时评估低资源语言真实工程账单时，必须计入长上下文 Primer 重读与多轮构建导致的 Cache Input 膨胀，否则会低估低资源语言的隐性税负。
 
 ---

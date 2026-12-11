@@ -26,14 +26,14 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/a910bfc982e0d464b5a9e05ffc6c21d8eb05030441d6c34564ebe20cc3c5269b) · 固定材料版本 `digest-material-a910bfc982e0d464b5a9e05ffc6c21d8eb05030441d6c34564ebe20cc3c5269b@1` · [一手原站](https://www.scalevp.com/blog/what-it-will-take-to-win-in-robotics)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==具身部署与应用层（Neo Systems Integrators）是什么（核心定义）==：指处于具身基础模型之上的工程交付与流程集成层，通过将通用视觉动作策略接入具体建筑动线、WMS 仓储系统、安全认证、保险与现场运维体系，把演示级（95% 可靠性）能力爬坡至客户签署多年期全额合同所需的五个九（99.999%）可用度并直接承接算账结果。
 - 背景与归属：本文源自风险投资机构 Scale Venture Partners 合伙人 Siddharth Ramakrishnan 于 2026-10-23 在机构官网发布的行业评论 [What it will take to win in robotics](https://www.scalevp.com/blog/what-it-will-take-to-win-in-robotics)，代表长期关注企业级软件与自动化部署的机构买方视角；文中显式披露 Locus Robotics 为 Scale Venture Partners 投资组合公司。
-- 核心实证与边界：原文引用多组跨厂商与行业公开数据——工业机械臂均价在过去 20 年下降超 80%（2010 年约 \$46,000、2017 年 \$27,000、当前约 \$10,000），Generalist 的 GEN-1.5 零样本未见任务成功率约 60%（补充 5 分钟任务数据后升至 80% 以上）、训练数据在不到一年内从 27 万小时增至超 50 万小时，Ultra 现场装箱机器人在客户场地从约 70% 自主率爬坡至 90% 区间，Locus Robotics 在 DHL 站点将分拣效率从每小时 78 件提升至约 150 件并累计完成 10 亿次拣选。商业边界与披露缺口在于，原文及所举代表案例（Watney、Bedrock、Ultra、Foundry、Locus Robotics）均未披露各部署站点经审计的单小时贡献毛利率、远程人工兜底与机器人托管配比（1:N），以及从试点（pilot）爬坡至多年期全额合同的周期与留存分母。
+- 实证与边界：原文引用多组跨厂商与行业公开数据——工业机械臂均价在过去 20 年下降超 80%（2010 年约 \$46,000、2017 年 \$27,000、当前约 \$10,000），Generalist 的 GEN-1.5 零样本未见任务成功率约 60%（补充 5 分钟任务数据后升至 80% 以上）、训练数据在不到一年内从 27 万小时增至超 50 万小时，Ultra 现场装箱机器人在客户场地从约 70% 自主率爬坡至 90% 区间，Locus Robotics 在 DHL 站点将分拣效率从每小时 78 件提升至约 150 件并累计完成 10 亿次拣选。商业边界与披露缺口在于，原文及所举代表案例（Watney、Bedrock、Ultra、Foundry、Locus Robotics）均未披露各部署站点经审计的单小时贡献毛利率、远程人工兜底与机器人托管配比（1:N），以及从试点（pilot）爬坡至多年期全额合同的周期与留存分母。
 > 口径与利益披露：Scale Venture Partners 在正文中明确标注 Locus Robotics 为其被投企业；对于文中同时提及的其余具身模型实验室、数采公司与垂直部署企业（包括 Generalist、Physical Intelligence、Skild、Watney、Bedrock、Ultra、Foundry 等），原文未逐一列明是否存在机构持股或业务关联，相关事实以原文公开陈述为限。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 采购决策铁律与演示鸿沟（Demo vs. Deployment Gap）
 - 客户购买的是确定性产出指标（每件拣选成本 cost per pick、峰谷吞吐韧性与对 CFO 可辩护的回本周期），试运行演示仅能换取早期试点，多年期合同取决于现场人工兜底能否撤出且全口径账面算平。
@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 | 关键量化实证 | 累计融资超 \$60B；GEN-1.5 零样本 60%、5 分钟数据超 80% | Ultra 现场自主率 70% 升至 90%+；Bedrock 随车 1 年后无人化 | DHL 单小时 78 件升至约 150 件，累计 10 亿次拣选 |
 | 主要商业边界 | 缺乏单一站点 WMS 联调、合规保险与夜间维保能力 | 早期单位经济账未平，需承担重运营与人工兜底成本 | 初期依赖半自动人机协同，受限于既有工艺重构边界 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，具身智能下一阶段的超额利润与估值锚点将从单一基座模型参数竞争迁移至“端到端现场部署密度”，在存量成熟工位上拥有客户接口、WMS 集成与现场维保网络的老牌自动化厂商，其商业化确定性高于脱离工艺流程单独售卖通用大脑或裸臂的纯模型/硬件团队；而新入局者的唯一结构性窗口在于无需兼容旧产线的绿地重构场景。
 

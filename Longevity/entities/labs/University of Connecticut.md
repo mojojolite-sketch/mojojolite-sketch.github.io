@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：康涅狄格大学官方主页
+- 定位与说明：康涅狄格大学官方主页
 - 关联账号与官方入口：
   - Official Site（University of Connecticut）：[机构／作者主页](https://uconn.edu/) · 登记对象 `digest-publisher-c5657f10cb58feac30e47dbe` — 康涅狄格大学官方主页
 
@@ -31,7 +31,7 @@
   > Received 2005 Oct 31; Accepted 2006 Jan 6; Collection date 2006. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

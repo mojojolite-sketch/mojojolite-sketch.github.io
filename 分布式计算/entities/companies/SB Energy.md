@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：软银集团旗下能源与AI数据中心基础设施开发平台
+- 定位与说明：软银集团旗下能源与AI数据中心基础设施开发平台
 - 关联账号与官方入口：
   - 机构官网（SB Energy）：[机构／作者主页](https://sbenergy.com/) · 登记对象 `digest-publisher-62905ed607cd08e08f056ad8` — 软银集团旗下能源与AI数据中心基础设施开发平台
 
@@ -56,7 +56,7 @@
   > 1. Transaction Structure & BWIC Parameters: Dutch banking group ING Groep N.V. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》
 

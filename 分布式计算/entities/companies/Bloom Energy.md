@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW）。 • 受园区天然气管道延误影响面临交付与并网节奏顺延。
+- 定位与说明：• 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW）。 • 受园区天然气管道延误影响面临交付与并网节奏顺延。
 - 关联账号与官方入口：
   - 机构官网（Bloom Energy）：[机构／作者主页](https://www.bloomenergy.com/) · 登记对象 `digest-publisher-ca645655acba1615e2925131` — • 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW）。 • 受园区天然气管道延误影响面临交付与并网节奏顺延。
 
@@ -39,7 +39,7 @@
   > 1. Transaction Structure & BWIC Parameters: Dutch banking group ING Groep N.V. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《软银燃气轮机订单正在违约 & 11.19需要重点关注荷兰银行ING出售的数据…》
 

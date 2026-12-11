@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 
 [本地原件归档](../../../raw/b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca) · 固定材料版本 `digest-material-b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca@1` · [一手原站](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇为 Bernstein 于 2026-12-03 发布的中国半导体行业快评，评估 DeepSeek 在华为昇腾 Ascend 950DT-PC16 UBL128 上的推理优化突破与非 CUDA 算力栈的经济性。报告指出，中国 AI 基建正由早期将 CUDA 模型简单移植至国产芯片，转向围绕本土芯片拓扑、P/D 配比与网络互联的深度软硬协同：DeepSeek 以 DeepInfer 框架、TileLang 编译环境及算子/调度重写配合华为硬件微架构调整，将单卡实际推理产出追至 GB200 的 37%（118 vs 318 元/卡/时），较 20% 纸面 FP8 算力比实现 1.85 倍协同提效；训练端华为依托 8,192 卡 UB-Mesh SuperPoD 推进替代，整体中美代际差由 5 年收窄至约 2 年。
+- ==定义==：本篇为 Bernstein 于 2026-12-03 发布的中国半导体行业快评，评估 DeepSeek 在华为昇腾 Ascend 950DT-PC16 UBL128 上的推理优化突破与非 CUDA 算力栈的经济性。报告指出，中国 AI 基建正由早期将 CUDA 模型简单移植至国产芯片，转向围绕本土芯片拓扑、P/D 配比与网络互联的深度软硬协同：DeepSeek 以 DeepInfer 框架、TileLang 编译环境及算子/调度重写配合华为硬件微架构调整，将单卡实际推理产出追至 GB200 的 37%（118 vs 318 元/卡/时），较 20% 纸面 FP8 算力比实现 1.85 倍协同提效；训练端华为依托 8,192 卡 UB-Mesh SuperPoD 推进替代，整体中美代际差由 5 年收窄至约 2 年。
 - 背景与归属（口径与利益披露）：一手原文由 Bernstein (Societe Generale Group) China Semiconductors 团队（Qingyuan Lin, Ph.D.、Kai Zhang、Francis Ma）撰写（完成于 2026-12-02 17:12 UTC，首次发布 22:00 UTC）。作为卖方研究机构，Bernstein 对覆盖的寒武纪、华虹半导体、澜起科技、中芯国际、中微公司、拓荆科技与北方华创 7 家中国半导体公司全线给予 Outperform 评级，观点明确利好华为 AI 供应链与国产半导体板块。本工作台同步穿透 DeepSeek DeepInfer、TileLang、华为 Connect 2025 演讲与 Atlas 950 规格页、NVIDIA GB200/Vera Rubin 官方页完成一手交叉核验。
-- 核心实证与边界：DeepSeek-V4.1-Flash 线上实测数据采集自北京时间 2026-12-01 16:00–18:00 两小时窗口，采用闲时 API 定价（缓存命中输入 0.02 RMB/百万 token、未命中输入 1.00 RMB/百万 token、输出 4.00 RMB/百万 token，汇率按 6.7 CNY/USD 折算），平均输入长度 98.44K tokens、前缀缓存命中率 97.20%、KV Cache 保留期 >72 小时、P:D 加速卡配比 1.24:1（对比 GB200 的 1:1）、Prefill 利用率 80% 与 Decode 利用率 100%。经济性测算中的中国区 HBM3E 5 倍溢价（\$69/GB vs 全球合约价 \$14/GB）与中国区 GB200 NVL72 3 倍机柜溢价（约 \$11.72M–\$12M/机柜 vs 无溢价 \$3.91M/机柜）源自 Bernstein 未公开渠道调研，系统常态利用率统一假定为 60%，且 8,192 卡 UB-Mesh 训练实效尚待 1H27 DeepSeek 新模型发布兑现。
+- 实证与边界：DeepSeek-V4.1-Flash 线上实测数据采集自北京时间 2026-12-01 16:00–18:00 两小时窗口，采用闲时 API 定价（缓存命中输入 0.02 RMB/百万 token、未命中输入 1.00 RMB/百万 token、输出 4.00 RMB/百万 token，汇率按 6.7 CNY/USD 折算），平均输入长度 98.44K tokens、前缀缓存命中率 97.20%、KV Cache 保留期 >72 小时、P:D 加速卡配比 1.24:1（对比 GB200 的 1:1）、Prefill 利用率 80% 与 Decode 利用率 100%。经济性测算中的中国区 HBM3E 5 倍溢价（\$69/GB vs 全球合约价 \$14/GB）与中国区 GB200 NVL72 3 倍机柜溢价（约 \$11.72M–\$12M/机柜 vs 无溢价 \$3.91M/机柜）源自 Bernstein 未公开渠道调研，系统常态利用率统一假定为 60%，且 8,192 卡 UB-Mesh 训练实效尚待 1H27 DeepSeek 新模型发布兑现。
 
 <!-- primary-visual-gallery:begin -->
 ![Exhibit 1 · 华为 Ascend 950DT-PC16 UBL128 与 NVIDIA GB200 NVL72 推理 ROI 及 GW 级 CapEx 对照](assets/bernstein_ds_hw_exhibit01_roi.webp)
@@ -165,7 +165,7 @@ Exhibit 3 与 Exhibit 4 完整记录了 DeepSeek-V4.1-Flash 于北京时间 2026
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：Bernstein（Qingyuan Lin 团队）以 DeepSeek-V4.1-Flash 线上 2 小时生产指标实证，中国 AI 推理侧的 CUDA 护城河已经结束——当 DeepInfer + TileLang 与 Ascend 950DT 完成算子、P/D 配比及 3FS 长效缓存的深度软硬协同后，实际单卡营收追至 GB200 的 37%（1.85 倍协同提效），叠加中国区 GB200 3 倍整机溢价使华为 UBL128 推理 ROI 达到 105%（回本 11.4 个月）反超 GB200 的 66%（18.1 个月）；但 Exhibit 2 同时揭示无溢价下双方 ROI 仅 1.0 倍，且国内 5 倍 HBM 溢价导致中国推理硬件成本比美国本土高出 2.5 倍（0.4x 格），后续需紧盯 1H27 DeepSeek 新模型能否在 8,192 卡 UB-Mesh Atlas 950 SuperPoD 上跑通前沿训练以及国产 HBM 产能爬坡对 5 倍溢价的消化斜率。
 
 ---

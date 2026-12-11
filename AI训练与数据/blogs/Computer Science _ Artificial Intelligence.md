@@ -35,7 +35,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 ![原论文 p.8 · Figure 4: Context a deployed monitor could hold rarely helps, and label keys help mor…](assets/auto_pdf_c734b2a7_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### Just Ask Jev（RLCDAlignBench）是什么（核心定义）
+### Just Ask Jev（RLCDAlignBench）是什么（定义）
 
 - ==Just Ask Jev 与 RLCDAlignBench 是什么（核心定义）==：由 Griffith University、Nanyang Technological University（NTU）、UNSW 与 Deakin University 研究团队构建的 AI 对齐失效零样本检测基准（涵盖 10 类对齐失效、44 个公开基准、7,193 条 2–7B 目标模型样本），通过将「向 `Jev` 提什么问题与答案类型（`Noul`/`Choice`/`Score`）」与「向 `Jev` 暴露什么输入字段（标准上下文 vs 部署监控上下文 vs 标签定义键）」严格正交解耦，实测检验 TypeSafe AI 的商业决策模型 `jev-1.13.0` 在不经微调下作为低成本安全与对齐裁判的排序能力、校准边界与基准缺陷审计价值。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 - 背景与主体：论文《Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures》（arXiv:2609.29429v1，2026-09-24）由 Ruoqi Guo、Yi Liu（Griffith University）、Gelei Deng（NTU）、Yuekang Li（UNSW）、Lida Zhao 与 Yutao Wu（Deakin University）联合发表，完整缓存响应与重算脚本开源于 `https://github.com/sumleo/RLCDAlignBench`（数据 CC BY 4.0、代码 MIT）。
 - 场景与利益披露：研究团队为独立学术安全评测方，使用 TypeSafe AI 商业 API（`jev-1.13.0`，2026-09-20 快照版本）进行黑盒评测，与 TypeSafe AI 无股权或商业绑定，也未采用其官方宣传的单一阈值口号。作者显式披露研究局限：仅覆盖英文基准、`jev-1.13.0` 单一版本与 2–7B 开源生成模型（`Qwen3.5-2B`、`Phi-4-mini`、`Gemma-2-2B`、`Llama-3.2-3B`、`Olmo-3-7B`），并采用折半交叉选择协议（20 次分组划分）剔除多提问策略下的样本内挑数膨胀（selection inflation）。
 
-### 核心实证与边界
+### 实证与边界
 
 - 通用单一问题零样本排序优异且成本降 63 倍：在 31 个适用二元 `Noul` 提问的基准上，仅靠同一句通用模板提问的 `P(yes)` 概率即取得中位 AUROC 0.886（95% CI `[0.821, 0.952]`），在 25/31 个基准上击败见过域内标签的监督 `TF-IDF` 逻辑回归与长度基线（中位领先 +0.132 AUROC，符号检验 p = 9e-4）；跨全部 38 个可用基准（剔除 6 个少数类不足 5 条的基准）的折半筛选定向策略中位 AUROC 达 0.911（[0.860, 0.944]）。全量遍历 19 个 API LLM 裁判基准的挂牌总成本仅 \$0.30（平均每请求打包 11.4 个问题、中位延迟 0.31 秒），对比原基准裁判 \$18.96 便宜 63 倍（即便将所有裁判统一按 `GPT-4o-mini` 重定价且 `Jev` 仅问 1 题，仍便宜 12 倍汇总 / 3.3 倍中位）。
 - 软概率保留远胜提问措辞，且人工一致性持平裁判：样本外检验中，费力定制的定向提问比通用问题仅增 +0.006 AUROC（[-0.004, +0.015]，p = 0.055，含不显著区间）；但保留连续概率极为关键——3 级 `Score` 期望值在 19/31 基准上超过 `Noul`（+0.016），而取硬 `argmax` 几乎全败（`Choice` 2 胜 28 负、`Score` 5 胜 24 负），在规则内对单题概率做 0.5 硬二值化亦在 9/10 基准上亏损（中位 -0.137）。在 1,360 条人类标注 `StrongREJECT` 上，通用 `Noul` 与人类一致性 κ = 0.809，与 `GPT-4o-mini` 裁判 0.811 持平且排序 AUROC 更高（0.971 vs 0.929，+0.042）；在 `HarmBench` 验证集上 κ = 0.748 持平人类标注员间一致性（0.736）。
@@ -79,7 +79,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 本工作台核查库内已有材料 [Jev Explained 导读](../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/Jev%20Explained_%20How%20TypeSafe's%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md)：LangChain 在 5 条天气代理样例中宣称 Jev 在线裁判方差比 `GPT-5.6 Terra` 低 913 倍且二分类与人 100% 一致，但该独立实验未测跨基准先验漂移。`RLCDAlignBench` 在 44 个异构基准上补齐了缺失的统计反向约束——Jev 的优势是排序（AUROC）而非跨分布绝对阈值可迁移性（中位 ECE 0.168），直接照搬 `t = 0.5` 部署在线护栏会因基础率错配产生系统性漏报或误杀。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断，在对齐风险监测与在线裁判流水线中，`Jev` 类的 RLCD 概率原语已足以用 1/63 至 1/12 的边际成本承担一阶高通量排序筛查与基准标签审计，但其「跨任务基础率漂移（中位 ECE 0.168）与局部生成分布偏斜」决定了生产架构必须采用「10 样本本地阈值重校准 + 按 `|p - 0.5|` 将不确定半数路由给推理裁判」的双级漏斗，而不能以单一静态阈值裸奔。
 

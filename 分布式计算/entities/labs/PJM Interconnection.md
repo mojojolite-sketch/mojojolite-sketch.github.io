@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提交 ER27-531-000 快速通电改革与 50 MW 大负荷扰动穿越标准。
+- 定位与说明：负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提交 ER27-531-000 快速通电改革与 50 MW 大负荷扰动穿越标准。
 - 关联账号与官方入口：
   - website（PJM Interconnection）：[机构／作者主页](https://www.pjm.com/) · 登记对象 `digest-publisher-7fbb83b03670b273ca361063` — 负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提交 ER27-531-000 快速通电改革与 50 MW 大负荷扰动穿越标准。
 
@@ -23,7 +23,7 @@
   > 1. Fast Energization Tariff Overhaul (FERC Docket No. ER27-531-000, Accession No. 20261116-5340) - Filing Date: November 16, 2026. Length: 1,067 pages. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

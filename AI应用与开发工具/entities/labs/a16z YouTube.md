@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Andreessen Horowitz 官方视频播客发布频道
+- 定位与说明：Andreessen Horowitz 官方视频播客发布频道
 - 关联账号与官方入口：
   - YouTube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de` — Andreessen Horowitz 官方视频播客发布频道
 
@@ -35,7 +35,7 @@
   > 【信源巡检核心摘要】 a16z's Anish Acharya and Josh Elman interview Spawn founder Jacob Sansbury on running a lean ~10-person game studio powered by Claude agent swarms for coding, testing, and live game generation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

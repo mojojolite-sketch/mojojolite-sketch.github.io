@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Stanford IPRL 负责人 / Meta FAIR 世界建模团队技术负责人 Stanford CS 副教授
+- 定位与说明：Stanford IPRL 负责人 / Meta FAIR 世界建模团队技术负责人 Stanford CS 副教授
 - 关联账号与官方入口：
   - Official Site（Jeannette Bohg）：[机构／作者主页](https://web.stanford.edu/~bohg/) · 登记对象 `digest-publisher-f04ab68099ea165f97d71982` — Stanford IPRL 负责人 / Meta FAIR 世界建模团队技术负责人
   - arXiv（Jeannette Bohg）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Bohg%2C+J) · 登记对象 `digest-publisher-9605759049023665f99c9cc7` — Stanford CS 副教授
@@ -36,7 +36,7 @@ Jeannette Bohg 为斯坦福大学计算机科学系副教授（交互感知与�
   > Abstract:Dexterous manipulation poses a challenging high-dimensional optimization problem, as useful behaviors require coordinated motion across many hand joints. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,16 +26,16 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/aea592919b3fa1ebf832b34aa1316861cf1f1efa841d2dfe3b4dcd194391b79b) · 固定材料版本 `digest-material-aea592919b3fa1ebf832b34aa1316861cf1f1efa841d2dfe3b4dcd194391b79b@1` · [一手原站](https://usdatacenterprojects.com/ohio/opsb-greenlights-2150-mw-behind-the-meter-gas-generation-for-ohio-data-centers)
 
-### 俄亥俄州表后数据中心离网燃气微网是什么（核心定义）
+### 俄亥俄州表后数据中心离网燃气微网是什么（定义）
 
-- ==俄亥俄州表后数据中心离网燃气微网（核心定义）==：这是由俄亥俄州电力选址委员会（Ohio Power Siting Board，简称 OPSB）核准、与公共输配电网完全物理隔离的园区级专用能源基础设施，通过在超大规模数据中心相邻地块自建天然气发电装置（部分项目同步配建大规模电池储能 BESS）直接向园区供电，从而绕开区域电网并网排队瓶颈与公共电价传导压力。
+- ==俄亥俄州表后数据中心离网燃气微网（定义）==：这是由俄亥俄州电力选址委员会（Ohio Power Siting Board，简称 OPSB）核准、与公共输配电网完全物理隔离的园区级专用能源基础设施，通过在超大规模数据中心相邻地块自建天然气发电装置（部分项目同步配建大规模电池储能 BESS）直接向园区供电，从而绕开区域电网并网排队瓶颈与公共电价传导压力。
 
 ### 背景、发布主体与立场归属
 
 - 发布主体与一手来源：本文核心报道由美国全境数据中心基建与装机追踪平台 US Data Center Projects 记者 Ashish Joshi 于 2026-11-20 从哥伦布（Columbus）现场裁决动态发布，同时本工作台已直接核验并关联开发方 EdgeConneX 官方披露的 Ashville OH Energy Center 项目申报材料（于 2026-05-12 递交 OPSB 受理）。
 - 场景与利益披露：US Data Center Projects 作为面向基础设施投资与工程市场的垂直项目追踪站（追踪全美 50 州逾 2,300 个数据中心与储能管线），其报道聚焦审批节点、容量规模与选址约束；项目开发关联方 EdgeConneX（通过全资电力平台 PowerConneX, Inc. 申报 Ashville 项目，控股母公司为 EQT Infrastructure）与 Vantage Data Centers（由独立电厂开发商 Advanced Power 开发的 Fairfield Energy Center, LLC 配套供电）代表重资产算力基建开发商立场，在官方申报页面着重强调离网天然气方案对本地学区税收与村镇基础设施升级的财政贡献，以对冲基层环保与选址阻力。
 
-### 核心实证与边界
+### 实证与边界
 
 - 核准容量与约束条件实证：2026-11-19 OPSB 批准两项合计 2,150 MW 的表后离网天然气发电项目及 1,040 MW 电池储能系统——（1）皮卡韦县（Pickaway County）Ashville 村项目（Ashville Energy Center）：PowerConneX, Inc. 获批在 State Route 752 沿线、State Route 23 以东的 110 英亩场地建设运营 800 MW 发电设施，OPSB 采纳并修订 PowerConneX、Ashville 村与 OPSB 工作人员协议，附加 41 项建设运营条件并强制 PowerConneX 履行对 Ashville 社区的财务承诺；（2）费尔菲尔德县（Fairfield County）Walnut Township 下辖 Millersport 村项目（Fairfield Energy Center）：Fairfield Energy Center, LLC 获批在 State Route 37 与 State Route 204 交汇处附近的 122 英亩场地建设运营 1,350 MW 发电设施及 1,040 MW 电池储能系统，OPSB 采纳开发方与 OPSB 工作人员协议并附加 36 项约束条件。
 - 监管权限边界与未披露缺口：OPSB 在两起案件中的法定审批权仅限于发电设施本身，对相邻数据中心建筑本体无管辖权；报道与开发商公示页均未披露两座园区所采用的燃气轮机或往复式发动机型号、热耗率（heat rate）、电价与燃料供应合同、Fairfield 项目的具体商业投运节点，以及最终云厂商或 AI 模型租户身份。此外，OPSB 案卷系统中的 41 项与 36 项约束条件全文 PDF 未能通过自动化脚本直接提取，已单独登记来源缺口。
@@ -62,7 +62,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 | 下游供电对象 | 相邻 EdgeConneX 数据中心园区 | 相邻 Vantage Data Centers 园区 |
 | OPSB 约束与后续关口 | 41 项条件（含 Ashville 社区财务承诺）；仍待 Ohio EPA 许可与地方公投摩擦消化 | 36 项条件；仍待 Ohio EPA 空气与排水许可（723.28 万吨潜排争议） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，OPSB 同日放行 2,150 MW 表后离网燃气发电表明，北美中西部算力基建的供电瓶颈正从“州级电网并网排队”切换为“州选址审批 + 地方环评/社区公投”的双重博弈；对不愿等待 PJM 输电扩容的超大规模园区开发商而言，燃气加百兆瓦级 BESS 的表后离网微网正在成为标准配置，但 OPSB 与数据中心及 Ohio EPA 的审批割裂意味着“拿到 OPSB 批文”仍需经过环保许可与设备交付周期检验，不可直接等同于即期通电产能。
 

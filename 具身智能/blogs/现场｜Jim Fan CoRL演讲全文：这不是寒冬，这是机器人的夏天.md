@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==GR00T 2 与 NVIDIA GEAR 全栈架构是什么（核心定义）==：面向通用机器人的 20 亿参数世界—动作模型（World-Action Model，简称 WAM）及配套开放技术栈，以单一扩散 Transformer 联合预测未来像素画面与动作序列作为本地高频执行的 System 1，再通过 WAM API、WAM Edit 与 ASPIRE 与前沿大模型 Astra（System 2）解耦协同，补齐推理泛化与实时物理控制之间的工程接口缺口。
+- ==GR00T 2 与 NVIDIA GEAR 全栈架构是什么（定义）==：面向通用机器人的 20 亿参数世界—动作模型（World-Action Model，简称 WAM）及配套开放技术栈，以单一扩散 Transformer 联合预测未来像素画面与动作序列作为本地高频执行的 System 1，再通过 WAM API、WAM Edit 与 ASPIRE 与前沿大模型 Astra（System 2）解耦协同，补齐推理泛化与实时物理控制之间的工程接口缺口。
 - 背景与归属：核心发布方为 NVIDIA GEAR Lab（由联合负责人 Jim Fan 与 Yuke Zhu 领衔，[NVIDIA GEAR Lab 官方发布页](https://research.nvidia.com/labs/gear/gr00t-2)），核心演进内容出自 Jim Fan 于 2026 年 11 月 10 日发表的 CoRL 2026 Keynote 演讲。全栈组件中的全身运控模块 SONIC（42M 参数）系该实验室既往自研基座。
-- 核心实证与边界：实机演示覆盖单小时示范训练的 UPS 剪贴扫描标签、超 3 至 5 分钟且含 20 余步的粗盐过滤长时程操作、基于 UMI/DexUMI/动捕手套与仿真的 Cross-Adapt 零样本新任务迁移，以及 Jetson Thor（GR00T 2 Turbo 每次处理 80 个动作 token）与 Jetson Orin（SONIC 以 50 Hz 运行）的双芯全身协同控制；本地部署数据标注套件 Flora 在同等性能下成本可降至 Astra 的约 1/125。边界在于，GR00T 2 与 Turbo 在 Cross-Adapt 基准中号称取得两位数提升，但具体测试任务集、分项成功率绝对值及 SimFoundry 2.0 粒子物理求解器参数尚未公布，需待 2026 年 12 月权重与完整技术报告开源后核验；此外 UMI 与人类动捕路径的零样本迁移针对目标机器人的未见任务，建立身体对应关系仍需该机器人的其他任务数据。
+- 实证与边界：实机演示覆盖单小时示范训练的 UPS 剪贴扫描标签、超 3 至 5 分钟且含 20 余步的粗盐过滤长时程操作、基于 UMI/DexUMI/动捕手套与仿真的 Cross-Adapt 零样本新任务迁移，以及 Jetson Thor（GR00T 2 Turbo 每次处理 80 个动作 token）与 Jetson Orin（SONIC 以 50 Hz 运行）的双芯全身协同控制；本地部署数据标注套件 Flora 在同等性能下成本可降至 Astra 的约 1/125。边界在于，GR00T 2 与 Turbo 在 Cross-Adapt 基准中号称取得两位数提升，但具体测试任务集、分项成功率绝对值及 SimFoundry 2.0 粒子物理求解器参数尚未公布，需待 2026 年 12 月权重与完整技术报告开源后核验；此外 UMI 与人类动捕路径的零样本迁移针对目标机器人的未见任务，建立身体对应关系仍需该机器人的其他任务数据。
 
 > 口径与利益披露：本材料基于 NVIDIA GEAR Lab 官方研究站点及 Jim Fan 在 CoRL 2026 学术会议主题演讲的一手发布内容；演讲者在展示商业化与科研生态时带有明确的 NVIDIA 技术栈推广动机，其中将派对爆米花摊收现调侃为约每晚 \$20 营收（ARR）属舞台幽默口径，不构成商业财务披露。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 统一认知：System 1 与 System 2 的接口解耦
 针对前沿推理模型（如 9 月 3 日发布的 Astra 与随后的 jev）抬高机器人任务理解上限却受限于延迟与云端带宽的矛盾，NVIDIA GEAR Lab 将 [GR00T 2](https://research.nvidia.com/labs/gear/gr00t-2) 定位为可在端侧高速运行的物理技能底座，并通过三类接口模糊 System 1 与 System 2 边界：
@@ -75,7 +75,7 @@ Cross-Adapt（论文中称为 X-Adapt）通过联合预测未来视频与动作�
 | Cross-Adapt (X-Adapt) | 跨域经验迁移管线 | UMI / 动捕 / 1:1 DexUMI 外骨骼 / 仿真 RL 域随机化 | 号称相对既往基线取得两位数提升；部分硬件图纸支持车库自制 | 目标机器人新任务零样本仍需同本体其他任务建立对应，跨手型需转换 |
 | Flora / SimFoundry / Human-1M | 数据整理、仿真与训练基建 | 自动标注与奖励评估、粒子/关节化物理 real-to-sim、人类轨迹库 | Flora 本地部署成本约为 Astra 的 1/125；Human-1M 首批开放 10 万小时 | SimFoundry 1.0 已可用，2.0 粒子物理求解细节待 2027 年初公布 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，NVIDIA GEAR Lab 在此次 CoRL 2026 发布中的核心工程动作，是通过 WAM API、WAM Edit 与 ASPIRE 把高昂的云端多模态推理（System 2）与高频本地执行的物理技能模型（System 1）标准化解耦，再用全栈开源（GR00T 2 权重、Human-1M 首批 10 万小时数据、Flora、SimFoundry 及 UMI/DexUMI 硬件图纸）把具身数据采集与策略训练门槛压低至个人开发者可承受范围；在基础模型能力快速商品化的背景下，NVIDIA 正借助开放的软件与数据基础设施加速推进端侧 Jetson Thor/Orin 与数据中心 GPU 算力的双端绑定。
 

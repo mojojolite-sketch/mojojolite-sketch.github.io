@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。 • 德国理工研究型大学，设机器人与AI相关学科。 • 新闻稿宣布RoboGym与NEURA合作。 • 连接学生、研究与产业伙伴。
+- 定位与说明：通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。 • 德国理工研究型大学，设机器人与AI相关学科。 • 新闻稿宣布RoboGym与NEURA合作。 • 连接学生、研究与产业伙伴。
 - 关联账号与官方入口：
   - Official Website（Technical University of Munich (TUM)）：[机构／作者主页](https://www.tum.de/) · 登记对象 `digest-publisher-4b32731410bb950f08b71fb5` — 通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。
   - 机构官网（Technical University of Munich / TUM）：[机构／作者主页](https://www.tum.de/en/) · 登记对象 `digest-publisher-a34aa32b07a6b52b37d1f1f0` — • 德国理工研究型大学，设机器人与AI相关学科。 • 新闻稿宣布RoboGym与NEURA合作。 • 连接学生、研究与产业伙伴。
@@ -31,7 +31,7 @@
   > TUM opens its Convergence Center and TUM RoboGym powered by NEURA at Munich Airport. Students, researchers and industry partners come together to develop tomorrow’s technologies. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

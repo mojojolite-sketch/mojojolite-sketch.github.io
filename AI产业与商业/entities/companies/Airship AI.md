@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：NASDAQ: AISP官方IR新闻稿发布源 公司主体官网
+- 定位与说明：NASDAQ: AISP官方IR新闻稿发布源 公司主体官网
 - 关联账号与官方入口：
   - Official IR（Airship AI）：[机构／作者主页](https://ir.airship.ai/) · 登记对象 `digest-publisher-f5506994f3b82fcaebcd598e` — NASDAQ: AISP官方IR新闻稿发布源
   - Official Site（Airship AI）：[机构／作者主页](https://airship.ai/) · 登记对象 `digest-publisher-af504fef746e646bee41e9b0` — 公司主体官网
@@ -47,7 +47,7 @@
   > New high-margin deployments strengthen expansion velocity across federal and enterprise environments; all installations scheduled for execution over next two fiscal quarters REDMOND, Wash., Oct. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

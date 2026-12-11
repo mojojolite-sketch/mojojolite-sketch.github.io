@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：收录Unimation发展史实查证
+- 定位与说明：收录Unimation发展史实查证
 - 关联账号与官方入口：
   - engineering\_media（IEEE Spectrum）：[机构／作者主页](https://spectrum.ieee.org/) · 登记对象 `digest-publisher-8524ebd35ff0ce0bbab26581` — 收录Unimation发展史实查证
 
@@ -25,7 +25,7 @@
   > When they met at a cocktail party in 1956, George Devol and Joseph Engelberger instantly bonded over their love of science fiction, happily chatting about Isaac Asimov and his theories on robotics. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

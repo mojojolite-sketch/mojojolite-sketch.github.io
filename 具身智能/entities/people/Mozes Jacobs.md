@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：哈佛大学（Harvard University）与Goodfire AI研究者，《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（arXiv:2610.20840）与《Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models》（arXiv:2610.20767）共同第一作者。
+- 定位与说明：哈佛大学（Harvard University）与Goodfire AI研究者，《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（arXiv:2610.20840）与《Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models》（arXiv:2610.20767）共同第一作者。
 - 关联账号与官方入口：
   - arXiv作者检索（Mozes Jacobs）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Jacobs%2C+Mozes) · 登记对象 `digest-publisher-60fb286b27b54fcb7d54c49e` — 哈佛大学（Harvard University）与Goodfire AI研究者，《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（arXiv:2610.20840）与《Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models》（arXiv:2610.20767）共同第一作者。
 
@@ -38,7 +38,7 @@
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
 

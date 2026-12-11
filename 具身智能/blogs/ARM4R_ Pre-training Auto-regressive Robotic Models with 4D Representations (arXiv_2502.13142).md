@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ### 一、场景与利益标注及一手论文身份穿透
 
-- ==ARM4R 是什么（核心定义）==：ARM4R（arXiv:2502.13142）是由 UC Berkeley BAIR 提出的自回归机器人控制预训练模型，将此前 LLARVA 的 2D 像素视觉轨迹中间表征升级为跨时间帧的 3D 空间点云轨迹（4D 时空表征），利用公开第一视角人类视频完成低成本几何运动规律预训练。
+- ==ARM4R 是什么（定义）==：ARM4R（arXiv:2502.13142）是由 UC Berkeley BAIR 提出的自回归机器人控制预训练模型，将此前 LLARVA 的 2D 像素视觉轨迹中间表征升级为跨时间帧的 3D 空间点云轨迹（4D 时空表征），利用公开第一视角人类视频完成低成本几何运动规律预训练。
 - 背景与归属：场景与利益标注：本文由 UC Berkeley BAIR（伯克利人工智能研究实验室）Trevor Darrell 教授团队（Dantong Niu、Yuvan Sharma、Giscard Biamby、Jerome Quenum、Yutong Bai、Baifeng Shi、Roei Herzig、Trevor Darrell）发表，延续该团队前作 LLARVA（`https://github.com/Dantong88/LLARVA`）；立场属于纯学术团队探索路线，旨在论证无需依赖工业巨头（如 Physical Intelligence 或 Google DeepMind）上万小时真机遥操作船队亦可实现高效预训练。
-- Empirical 核心结果与实证边界：本工作台核查显示，ARM4R 仅基于 Epic-Kitchens100 公开无深度人类视频提取 256 个锚点的 4D 轨迹并分三阶段微调，在控制性能上大幅超越 OpenVLA（7B）等纯 2D 预训练 VLA 模型；但该路线的实证边界受限于人类手部 3D 轨迹与机器人状态空间的线性刚体同构假设，以及无深度相机条件下单目深度估计与自我运动消除向真机执行的误差传递。
+- Empirical 结果与实证边界：本工作台核查显示，ARM4R 仅基于 Epic-Kitchens100 公开无深度人类视频提取 256 个锚点的 4D 轨迹并分三阶段微调，在控制性能上大幅超越 OpenVLA（7B）等纯 2D 预训练 VLA 模型；但该路线的实证边界受限于人类手部 3D 轨迹与机器人状态空间的线性刚体同构假设，以及无深度相机条件下单目深度估计与自我运动消除向真机执行的误差传递。
 
   1. 从 LLARVA (2D) 到 ARM4R (4D) 的演进逻辑（✅ 核查属实）：同一团队此前在 LLARVA 中提出让 VLM 先预测末端执行器在图像平面上的 2D 视觉轨迹（2D Visual Traces）作为辅助中间表征，再输出动作；但 2D 像素轨迹受相机透视投影畸变（近大远小）与相机视角变化影响极深，无法表达沿光轴方向（Z 轴）的逼近与接触深度。ARM4R 的核心突破是将中间表征从 2D 像素点升级为 4D 时空表征（4D Representations，即跨时间帧的 3D 空间点云运动轨迹 $P_{1:T} \in \mathbb{R}^{T \times N \times 3}$）。
   2. 核心数学洞见——人手 4D 轨迹与机械臂末端状态的线性同构性（✅ 核查属实）：为什么没有动作标签的人类厨房视频能直接教会机械臂怎么动？论文给出了严格的几何同构分析：在相机坐标系下，被跟踪物体或人手关键点的三维空间坐标 $p_t^{\text{cam}} = [X_t, Y_t, Z_t]^\top$，与机器人在自身基座笛卡尔坐标系（Robot Base Frame）下的末端执行器状态 $s_t^{\text{base}} = [x_t, y_t, z_t]^\top$ 之间，仅相差一个固定的相机外参刚体变换矩阵 $T_{\text{cam}}^{\text{base}} = [R \mid t] \in SE(3)$，即 $s_t^{\text{base}} = R \cdot p_t^{\text{cam}} + t$。这意味着三维点云轨迹在欧氏空间中与机器人笛卡尔控制空间天然共享相同的几何流形（Up to a Linear Transformation），Transformer 在预测人类视频 3D 点云运动时学到的注意力权重，只需极少量的线性适配即可无缝转化为机器人末端控制策略。
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ---
 
-### 二、 原文 4D 表征构造管线、三阶段自回归训练与实验数据逐层拆解
+### 二、原文 4D 表征构造管线、三阶段自回归训练与实验数据逐层拆解
 
 #### 1. 零硬件成本的 4D 时空点云轨迹（3D Point Tracks）提取管线
 - 原文机制展开：为了从海量无深度传感器（RGB-Only）的人类第一视角视频（如 Epic-Kitchens100）中构造 4D 监督信号，ARM4R 设计了全自动三维升维与运动解耦管线：
@@ -70,7 +70,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens 视频预训练即将真机数据效率提升 3.2 倍、在 Kinova Gen3 真机上以 83.1% 成功率大幅击败 OpenVLA（37.2%）与 2D 轨迹基线（58.6%）。它证明了在具身预训练中，「中间几何表征的物理同构性」比单纯堆砌 2D 像素 Token 参数量更为关键。
 
 ---

@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/0f2eb3a6cb8751f67b038f2eae300fe5aec55df8d1489b04b6fc05ac148c7031) · 固定材料版本 `digest-material-0f2eb3a6cb8751f67b038f2eae300fe5aec55df8d1489b04b6fc05ac148c7031@1` · [一手原站](https://arxiv.org/abs/2612.13193) · [触发线索（human five）](https://mp.weixin.qq.com/s/x7pVsOKQ9SHEVNSzlMIheQ)
 
-### Robota-RSI 与 Robota-Harness 是什么（核心定义）
+### Robota-RSI 与 Robota-Harness 是什么（定义）
 
 - ==Robota-RSI 与 Robota-Harness 是什么（核心定义）==：NVIDIA 研究团队于 2026-12-08 提出的 Robot-Use Agents（RUA）外部运行框架（Harness）自动化递归自我改进（RSI）体系；在保持大模型权重完全冻结的前提下，利用 Coding Agent 根据仿真执行反馈持续修订共享策略文本与可执行代码库，经「跨任务 Harness Pre-training → 工具组合编译与验证封装的 Harness Consolidation → 独立任务副本 Harness Post-training」三阶段生成共享接口 `Robota-Harness`，使通用模型能通过简洁的 Native Tools 调用实现跨任务、跨 Backbone 与跨机器人平台迁移。
 
@@ -35,12 +35,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 背景与归属：技术报告《Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents》（[arXiv:2612.13193](https://arxiv.org/abs/2612.13193)，2026-12-08 提交；[项目主页](https://robota-ai.github.io/robota-rsi/)；[GitHub 仓库](https://github.com/robota-ai/robota)）由 NVIDIA 14 位作者联合署名，共同一作为 Yunze Liu、Jing Wang、Jin Cao、Haonan Ge，作者团队涵盖 Wenkun He、Zhuoyang Zhang、Dantong Niu、Yunong Liu、Boyi Li、Zhen Dong、Yuke Zhu、Linxi "Jim" Fan、Song Han，通讯作者为 Han Cai。
 - 场景与利益披露：NVIDIA 同时研发世界动作模型 `GR00T 2` / `Cosmos` 与底层 GPU 运动规划库 `cuRobo`，该研究客观测试以 `Claude Opus 5.5`、`GPT-6.2 Astra`、`Kimi K3.1 Pro` 与 `Qwen3.8-27B-PEAR` 为代表的闭源与开源模型在固定权重条件下通过外部 Harness 进化所能达到的能力上限与工程成本边界。
 
-### 核心实证与边界
+### 实证与边界
 
-- 量化实证核心结果：在经过物理筛选的 34 种 `RoboDojo` 配置（340 个 Episode）上，整合后的 `Robota-Harness` 将 `Opus 5.5` 成功率从不使用 Harness 时的 9.1%（31/340）提升至 49.4%（168/340），在共同成功解决的 101 组布局上将端到端平均时长从 10.12 分钟压低至 6.81 分钟（1.49 倍加速），估计模型成本从 \$1.266 降至 \$0.690（降幅 45.5%）；不经目标模型专用 RSI 直接零样本迁移，将 `PEAR` 成功率从 2.1% 推升至 24.4%、`GPT-6.2 Astra` 从 40.0% 推升至 65.3%、`Kimi K3.1 Pro` 从 5.6% 推升至 25.3%。接入单臂 Panda 的 `LIBERO Adapter` 后，`Opus 5.5` 在 `LIBERO-Long` 未见初始状态上的成功率从 56% 升至 80%，中位模型调用次数从 33 次降至 5 次，单集成本从 \$1.19 降至 \$0.29；基础模型 `Qwen3.8-27B` 在 48 局 `LIBERO-Goal` + `LIBERO-Long` 评测中由 1/48 升至 18/48（38%）。在 10 项 `RoboWild`（`Mobile ALOHA`）任务上，经过 30 轮更新后，从 `Robota-Harness` 初始化的平均最终任务进度达 0.488，高于预训练初始化（0.392）与从零开始（0.293）。
+- 量化实证结果：在经过物理筛选的 34 种 `RoboDojo` 配置（340 个 Episode）上，整合后的 `Robota-Harness` 将 `Opus 5.5` 成功率从不使用 Harness 时的 9.1%（31/340）提升至 49.4%（168/340），在共同成功解决的 101 组布局上将端到端平均时长从 10.12 分钟压低至 6.81 分钟（1.49 倍加速），估计模型成本从 \$1.266 降至 \$0.690（降幅 45.5%）；不经目标模型专用 RSI 直接零样本迁移，将 `PEAR` 成功率从 2.1% 推升至 24.4%、`GPT-6.2 Astra` 从 40.0% 推升至 65.3%、`Kimi K3.1 Pro` 从 5.6% 推升至 25.3%。接入单臂 Panda 的 `LIBERO Adapter` 后，`Opus 5.5` 在 `LIBERO-Long` 未见初始状态上的成功率从 56% 升至 80%，中位模型调用次数从 33 次降至 5 次，单集成本从 \$1.19 降至 \$0.29；基础模型 `Qwen3.8-27B` 在 48 局 `LIBERO-Goal` + `LIBERO-Long` 评测中由 1/48 升至 18/48（38%）。在 10 项 `RoboWild`（`Mobile ALOHA`）任务上，经过 30 轮更新后，从 `Robota-Harness` 初始化的平均最终任务进度达 0.488，高于预训练初始化（0.392）与从零开始（0.293）。
 - 严格实验边界：① `RoboDojo` 原 42 项任务经物理检查剔除了 15 项，仅余 27 项基础任务（其中 17 项仍存物体偏重等次级偏差）；② `Opus 5.5` 的 49.4% 属于开发集布局口径（使用开发阶段见过场景），`PEAR`/`Astra`/`Kimi` 为直接迁移，真正独立未见初态与独立测试集中在 `LIBERO`（50 局）与 `RoboWild`（40 局）；③ `RoboWild` 虽然开发阶段峰值进度达 0.682（开发成功率 47.5%），但在最终独立测试集上原生成功率仅 6/40（15.0%），10 项任务中有 7 项最终原生成功率为 0/4；④ 双臂 `YAM` 真机 `Mahjong Kong` 与 `Logo Assembly` 仅披露了 Real-to-Sim 后训练加真实失败回流仿真的定性演示，未公开真机测试总次数的分母或连续运行 MTBF，且 `robota-ai/robota` 完整源码标注两周后开源。
 
-### 核心机制与三阶段演化闭环
+### 机制与三阶段演化闭环
 
 论文将机器人 Harness 形式化定义为二元组 `H = (P, L)`，其中 `P` 为指导 `Controller` 决策的文本策略，`L` 为可执行工具与封装 `Skills` 的代码库。在多次执行之间，`Episode Memory` 每次重置，而习得的 `P` 与 `L` 持久跨任务积累。整体进化由三个明确分离的阶段组成：
 
@@ -102,7 +102,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 对照库内 [Astranomy](Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md) 与 [PEAR](%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E8%BF%9B%E5%85%A5%E5%90%8E%E8%AE%AD%E7%BB%83%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%B0%81%E6%9D%A5%E4%B8%BA%E6%A8%A1%E5%9E%8B%E5%BB%BA%E9%80%A0%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md) 两条基线可知：`Astranomy` 中开放通用 `Codex` 沙盒仅带来 +2.0 pp 微弱增益却将单集费用推高至 \$36.40，而 `Robota-RSI` 证明当且仅当把高频感知投影（`Depth Anything 3` + `RoMa`）、逆解避障（`cuRobo` Dry Run）与局部重试编译进带明确错误码的 Native Tools 后，大模型才无需消耗输出 Token 重复编写底层脚本，从而以不到五十分之一的推理账单（\$0.690 vs \$36.40）实现跨模型的通用能力放大。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断，`Robota-RSI` 验证了「冻结基础模型权重 + 跨任务编译固化确定性 Native Tools + 单任务轻量策略后训练」是比大模型裸写控制脚本更具经济性的 Robot-Use Agent 工程路径（Consolidation 将 `Opus 5.5` 成本压低 45.5%、`LIBERO-Long` 成本降 75.6% 至 \$0.29 并使 27B 开源模型在 `RoboDojo` 与 `LIBERO` 获得 11 倍以上绝对成功率跃升）；但受限于 `RoboWild` 独立测试 15.0% 原生成功率、`YAM` 真机未披露测试分母及源码尚未开源，当前结论仅支撑「确定性感知与运动原语封装对桌面刚体/半结构化操作极具杠杆」，尚未证明固定工具库能绕开底层灵巧接触策略或闭环物理世界模型的继续补齐。
 

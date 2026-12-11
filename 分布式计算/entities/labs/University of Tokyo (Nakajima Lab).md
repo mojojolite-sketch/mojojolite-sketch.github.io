@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yasuo Kuniyoshi）教授团队，长期聚焦物理储备池计算（Physical Reservoir Computing）、软体/光学非传统计算与具身动力学。
+- 定位与说明：东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yasuo Kuniyoshi）教授团队，长期聚焦物理储备池计算（Physical Reservoir Computing）、软体/光学非传统计算与具身动力学。
 - 关联账号与官方入口：
   - 高校官方主页（University of Tokyo (Nakajima Lab)）：[机构／作者主页](https://www.u-tokyo.ac.jp/en/) · 登记对象 `digest-publisher-6cc24a20fe12f39af8f3985e` — 东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yasuo Kuniyoshi）教授团队，长期聚焦物理储备池计算（Physical Reservoir Computing）、软体/光学非传统计算与具身动力学。
 
@@ -30,7 +30,7 @@
   > Primary Source Dossier 1: University of Tokyo & NTT Corporation — Nature Computational Science (2026-11-05) - Article Title: Scalable physical deep learning using optical dynamics with state-skipping training and single-map — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》
 

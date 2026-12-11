@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：英国格拉斯哥大学化学系Regius教授，提出「Chemputation」概念与通用化学编程语言χDL，创立自动化化学合成独角兽Chemify。
+- 定位与说明：英国格拉斯哥大学化学系Regius教授，提出「Chemputation」概念与通用化学编程语言χDL，创立自动化化学合成独角兽Chemify。
 - 关联账号与官方入口：
   - 格拉斯哥大学课题组主页（Lee Cronin）：[机构／作者主页](https://www.chem.gla.ac.uk/cronin/) · 登记对象 `digest-publisher-1298f0755a58c9438f17afff` — 英国格拉斯哥大学化学系Regius教授，提出「Chemputation」概念与通用化学编程语言χDL，创立自动化化学合成独角兽Chemify。
 
@@ -37,7 +37,7 @@
   > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
 

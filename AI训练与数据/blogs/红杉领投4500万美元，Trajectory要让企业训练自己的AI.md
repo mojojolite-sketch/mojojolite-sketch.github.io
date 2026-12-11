@@ -26,10 +26,10 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/b7819eb4a7303e3a8df0bef16c200331b6e43c902b32991893882cf567382e0a) · 固定材料版本 `digest-material-b7819eb4a7303e3a8df0bef16c200331b6e43c902b32991893882cf567382e0a@1` · [一手原站](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts)
 
-## 核心观点
+## 观点
 
 - ==观点==：Trajectory获4500万美元A轮融资，产品核心在于将生产环境人工纠偏转化为企业专有模型的持续后训练。
-- ==核心定义==：企业级持续学习后训练平台，把开源模型生产轨迹中的修改与接管信号过滤评估后再训练并重新部署。
+- ==定义==：企业级持续学习后训练平台，把开源模型生产轨迹中的修改与接管信号过滤评估后再训练并重新部署。
 - 背景与归属：TechCrunch报道融资消息；利益披露：创始人Ronak Malde陈述商业定位，竞品与模型商挤压属行业结构风险。
 
 ## 融资概况与业务定位：填补通用能力与私有规则的错位

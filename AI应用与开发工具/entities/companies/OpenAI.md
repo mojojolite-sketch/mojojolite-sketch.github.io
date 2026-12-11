@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。
+- 定位与说明：• 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。
 - 关联账号与官方入口：
   - 机构官网（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。
 
@@ -41,7 +41,7 @@
 
 - 有趣的，重点要看原文，二手信息还是差了点味道
 
-> 导读核心结论：《The future of the firm》是什么（核心定义）：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
+> 导读要点：《The future of the firm》是什么（核心定义）：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -77,7 +77,7 @@
   > Today, we’re sharing advances in how OpenAI models help engineers design, simulate, and build physical products. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

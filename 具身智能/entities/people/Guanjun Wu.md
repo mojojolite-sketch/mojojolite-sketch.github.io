@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：First author of 4D Gaussian Splatting (CVPR 2024)
+- 定位与说明：First author of 4D Gaussian Splatting (CVPR 2024)
 - 关联账号与官方入口：
   - arXiv Author Index（Guanjun Wu）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Guanjun) · 登记对象 `digest-publisher-91f5d04aa53952614b4dcfcb` — First author of 4D Gaussian Splatting (CVPR 2024)
 
@@ -25,7 +25,7 @@
   > Abstract:Representing and rendering dynamic scenes has been an important but challenging task. Especially, to accurately model complex motions, high efficiency is usually hard to guarantee. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

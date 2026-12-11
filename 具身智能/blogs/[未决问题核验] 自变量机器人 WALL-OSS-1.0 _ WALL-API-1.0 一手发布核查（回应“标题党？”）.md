@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/19b2c53e3576aef87c59e54c4e5c73c35763caa93fd543f930a561ad0094e84e) · 固定材料版本 `digest-material-19b2c53e3576aef87c59e54c4e5c73c35763caa93fd543f930a561ad0094e84e@1` · [一手原站](https://x2robot.com/en/blog/wall-oss-1) · [触发线索（X Square Robot (自变量机器人)）](https://www.streetinsider.com/Globe+Newswire/X+Square+Robot+Introduces+WALL-OSS-1.0%3A+Understand+More%2C+Act+Better+%E2%80%94+A+Native+Foundation+Model+for+the+Physical+World/27383297.html)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==WALL-OSS-1.0 / WALL-API-1.0 是什么（核心定义）==：自变量机器人（X Square Robot）发布的原生视觉—语言—动作（VLA）基础模型家族及配套推理、智能体与云端接入栈，以 Qwen3.5 为基座将语言、视觉语言与改进型 X-Tokenizer 离散动作纳入统一自回归下一 token 预测预训练，再扩展为流匹配 MoT Action Expert 与实时分块（RTC）连续控制架构，旨在打通开放语义理解与高频物理执行并缓解传统 VLM 后训练接入动作导致的通用能力退化缺口。
 - 背景与归属：研发与发布主体为总部位于深圳的自变量机器人（X Square Robot / GitHub 组织 X-Square-Robot），发布日期为 2026-11-23；工作区知识图谱与技术博客核实创始人兼 CEO 王潜（Qian Wang）担任 Project Lead、CTO 王昊（Hao Wang）担任 Corresponding Author（arXiv:2611.14969 通讯作者）。基准与生态关联方面，RoboDojo 评测通过 XPolicyLab 提交，XR Brain 基于 MIT 协议的 DeepSeek Harness 构建，XInfer 推理栈面向 NVIDIA RTX 5090 / Jetson AGX Thor、华为昇腾 Ascend 950DT 与辉羲 Huixi Rhino RPU（R1）做异构适配。
-- 核心实证与边界：
+- 实证与边界：
   - 通用能力保持（Stage 1）：在 VLA–VLM 八项基准套件等权平均上，完成第一阶段统一预训练的 WALL-OSS-1.0 取得 79.2%，与其 Qwen3.5 基座模型的 79.4% 基本持平。
   - 真机零样本基准（ManipArena 15 项桌面任务，每项 10 次试验）：未做任务微调的 WALL-OSS-1.0 获得 1,101 / 1,500 分，较未微调 WALL-OSS-0.5（722 分）高 52.5%，较多任务微调基线 π0.5（644.5 分）高 70.8%；整体成功率 50.67%（对比 WALL-OSS-0.5 的 19.33% 与 π0.5 的 24.0%），语义任务成功率 78%（对比 20% 与 44%），在 15 项任务中 14 项取得或并列最高分（耳机分类、物体配对与水果挑选入篮三项均达 100%）。
   - 开放式零样本真机评测（312 个独立任务）：由评测者自由选择任务，将 377 次评测按相同指令归并后得到 312 个任务（覆盖 8 个任务族、9 个能力维度、47 个标准任务簇），未微调直接部署均分 6.45 / 10（64.5 / 100），零样本成功率 55.1%（多步骤顺序执行 66.5%、拾放 62.2%、双臂协同 57.7%）。
@@ -40,7 +40,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 > 口径与利益披露：本组资料全部源自 X Square Robot 官方技术发布博客、开发者文档、开源代码库与 Hugging Face 模型卡（辅以 GlobeNewswire 发布摘要交叉核验），属于模型研发方及商业服务提供方的自述口径；ManipArena、312 项开放式真机评测、X2Real 及匿名物流客户分拣均属自测结果，商用稳定性与全量权重开放度仍待第三方独立复现。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 原生 VLA 统一预训练与 Action Modeling 缩放律
 
@@ -83,7 +83,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | WALL-OSS-1.0-Gen / AR | Gen 增加训练期 WAM + Generation Expert；AR 为纯自回归残差解码 + RTC | 灵巧手 ego 视频工具使用/双手拆包演示；架构级推理优化 | 未披露独立量化榜单对比得分 | 处于研发家族成员介绍阶段，代码与权重未释出 |
 | 外部与前代基线（π0.5 / Lingbot-VLA-2.0 / GPT-6-Astra / VPP2 / Awomo-0.5） | π0.5（ManipArena 多任务微调）；GPT-6-Astra（X2Real 未微调）；VPP2（RoboDojo 非智能体） | ManipArena / X2Real / RoboDojo 同口径比较 | WALL-OSS-0.5 ManipArena 722 分（19.33%）；π0.5 ManipArena 644.5 分（24.0%）、X2Real OOD 24.83；Lingbot-VLA-2.0 X2Real 40.94；GPT-6-Astra 纯操作 21.48；RoboDojo VPP2 39.26、Awomo-0.5 35.34、Simate-beta 33.95、Rex-M1 Preview 33.79 | 用于内部与公开基准横向参照（不同基准的微调/零样本协议存在差异） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，自变量机器人此次发布的实质进展在于用系统工程串联起“不破坏多模态基座的原生 VLA 预训练（79.2% 对 79.4%）—Agent 接管纠错数据飞轮—2B Nano 级 XInfer/RTC 高并发推理（20.1 ms 延迟、10 小时物流分拣微调与跨场地 90%+ 保留）”全栈方案，体现出较强的产线部署与异构算力（RTX 5090 / Ascend 950DT / Huixi）工程落地能力；但名称中的 OSS 与对外可复现性当前存在明显落差——旗舰、2B Nano、Gen 与 AR 权重均未释放，唯一开源的 4B Lite 权重仅限仿真 arx_x5 且明示未做真机验证，WALL-API-1.0 仍停留在邮件审核制的受限测试阶段（且量子一号 Pro 全身移动/头部功能未就绪）。现阶段该发布实质上属于“闭源商业化预览与部分工具链开源”（尚非全面开源的通用物理世界基座）；后续验证锚点应聚焦旗舰与 Nano 权重是否实际释出、Jetson AGX Thor / NVFP4 实测补全，以及第三方在非自研本体上的零样本复现表现。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：Berkshire Hathaway Inc. 官方网站
+- 定位与说明：Berkshire Hathaway Inc. 官方网站
 - 关联账号与官方入口：
   - web（Berkshire Hathaway）：[机构／作者主页](https://www.berkshirehathaway.com/) · 登记对象 `digest-publisher-a5a477eba8f04a7e397f2abe` — Berkshire Hathaway Inc. 官方网站
 
@@ -44,7 +44,7 @@
   > Relative Results (1)-(2) 1965 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23.8 10.0 13.8 1966 . . . . . . . . . . . . . — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：University of Austin (UATX) 科学学院院长兼计算机科学教授，arXiv:2604.07760 共同作者。
+- 定位与说明：University of Austin (UATX) 科学学院院长兼计算机科学教授，arXiv:2604.07760 共同作者。
 - 关联账号与官方入口：
   - arXiv（Clinton Staley）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) · 登记对象 `digest-publisher-a5a00dcedc60f1703eeb616d` — University of Austin (UATX) 科学学院院长兼计算机科学教授，arXiv:2604.07760 共同作者。
 
@@ -37,7 +37,7 @@
   > Abstract & Verified Technical Specifications (arXiv:2604.07760): We describe and analyze a distributed compute architecture for sun-synchronous orbit (SSO) computational satellites that can potentially provide \>100 kW compute power per launched metric ton (including deployment and station keeping mass). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

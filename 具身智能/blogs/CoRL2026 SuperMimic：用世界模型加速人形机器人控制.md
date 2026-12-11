@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32) · 固定材料版本 `digest-material-03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32@1` · [一手原站](https://github.com/HybridRobotics/supermimic) · [触发线索（human five）](https://mp.weixin.qq.com/s/bV_nfKU6a_8pcxeGFALI1w)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==SuperMimic 是什么（核心定义）==：一种面向人形机器人全身动作跟踪的在线模型强化学习框架，用单个随策略同步更新的可微 MLP 世界模型替代可微物理引擎或大规模无模型 PPO 采样器，并在短时域想象轨迹上执行 SHAC 解析梯度反向传播，从而将全身控制训练从百卡多日集群压缩至单卡数小时。
+- ==SuperMimic 是什么（定义）==：一种面向人形机器人全身动作跟踪的在线模型强化学习框架，用单个随策略同步更新的可微 MLP 世界模型替代可微物理引擎或大规模无模型 PPO 采样器，并在短时域想象轨迹上执行 SHAC 解析梯度反向传播，从而将全身控制训练从百卡多日集群压缩至单卡数小时。
 - 背景与归属：核心工作由 UC Berkeley BAIR 与 Hybrid Robotics Lab（Qiayuan Liao 一作，Koushil Sreenath、Pieter Abbeel 等联合团队）完成并斩获 CoRL 2026 最佳论文奖（Best Conference Paper Award, Oral O7）；本篇对应 2026-11-11 会议现场报告实录，且实验室组织 HybridRobotics 已于 2026-11-10 在 GitHub 以 Apache-2.0 协议开源完整代码及提交历史（HybridRobotics/supermimic 与 HybridRobotics/mjlab_research），项目主页为 supermimic.github.io。
-- 核心实证与边界：基准性能与预印本完全一致——1 张 NVIDIA H100 训练 3 小时（3 GPU-h）即超越 SONIC（128 张 L40 训 168 小时 / 约 21,000 GPU-h）的 0.90 归一化回报，2 张 H100 训练 9.8 小时在 129,514 段 BONES-SEED（264.56 小时）动作库上达成 0/129,514 失败（vs 3 小时 25/129,514 失败与 SONIC 179/129,514 失败）并完成 Unitree G1 零样本真机部署。现场报告新增实证为论文发布 20 天内引发超 200 项社区跟进、无开源代码条件下的 2.5 小时个人复现、PH1（约 2 小时动捕子集）不到 3 分钟的极速训练，以及浏览器端关闭策略仍可准确预测摔倒的反事实物理检验。实证边界在于 129,514 段零失败评测仅衡量训练集覆盖率（非分布外动作泛化），世界模型训练强依赖仿真特权状态，且 700 肌肉模型、稀疏奖励操作与 100 物体搬运等延伸尚属实验室演示阶段。
+- 实证与边界：基准性能与预印本完全一致——1 张 NVIDIA H100 训练 3 小时（3 GPU-h）即超越 SONIC（128 张 L40 训 168 小时 / 约 21,000 GPU-h）的 0.90 归一化回报，2 张 H100 训练 9.8 小时在 129,514 段 BONES-SEED（264.56 小时）动作库上达成 0/129,514 失败（vs 3 小时 25/129,514 失败与 SONIC 179/129,514 失败）并完成 Unitree G1 零样本真机部署。现场报告新增实证为论文发布 20 天内引发超 200 项社区跟进、无开源代码条件下的 2.5 小时个人复现、PH1（约 2 小时动捕子集）不到 3 分钟的极速训练，以及浏览器端关闭策略仍可准确预测摔倒的反事实物理检验。实证边界在于 129,514 段零失败评测仅衡量训练集覆盖率（非分布外动作泛化），世界模型训练强依赖仿真特权状态，且 700 肌肉模型、稀疏奖励操作与 100 物体搬运等延伸尚属实验室演示阶段。
 
 > 口径与利益披露：本材料为获奖一作 Qiayuan Liao 在 CoRL 2026 最佳论文 Oral 环节的现场技术演讲与开源发布宣讲，天然强调“算力瓶颈已被彻底移除”与社区快速扩散效应；其中未发表的实验室延伸方向（700 肌肉模型、100 种物体灵巧搬运等）与社区跟进统计尚属演讲口述与演示级别，仍需对应后续独立论文与基准验证。
 
@@ -54,7 +54,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ### 二、与库内前序 SuperMimic / MorphMimic 档案的增量对齐（本工作台核查）
 
-- 核心口径完全对齐，不重复记账（本工作台核查）：本篇披露的 1 GPU × 3h（3 GPU-h）vs SONIC 128 GPU × 7 天（约 21,000 GPU-h）、3 小时后失败动作 <30 个（论文精确为 25 个，其中 44 个翻滚失败 1 个、22 个侧滚失败 2 个）、继续训练超十万动作 0 失败（论文为 2 卡 H100 × 9.8h 覆盖 129,514 段，SONIC 失败 179 段）以及 99.9% 成功率在十万级库上仍意味着上百次失败，与站内 2026-10-20《SuperMimic》精读及 2026-10-25《MorphMimic》（Caltech & Georgia Tech，3×H100 NVL 5h26m / 16.3 GPU-h 统一 G1、X2 Ultra 与 Booster T2，共同集 128,786 段）数值完全咬合。本篇的实质信息增量在于补齐代码开源仓（HybridRobotics/supermimic）、工程任务 ID、20 天 200+ 社区跟进与 700 肌肉/无参考操作等新前沿分支。
+- 口径完全对齐，不重复记账（本工作台核查）：本篇披露的 1 GPU × 3h（3 GPU-h）vs SONIC 128 GPU × 7 天（约 21,000 GPU-h）、3 小时后失败动作 <30 个（论文精确为 25 个，其中 44 个翻滚失败 1 个、22 个侧滚失败 2 个）、继续训练超十万动作 0 失败（论文为 2 卡 H100 × 9.8h 覆盖 129,514 段，SONIC 失败 179 段）以及 99.9% 成功率在十万级库上仍意味着上百次失败，与站内 2026-10-20《SuperMimic》精读及 2026-10-25《MorphMimic》（Caltech & Georgia Tech，3×H100 NVL 5h26m / 16.3 GPU-h 统一 G1、X2 Ultra 与 Booster T2，共同集 128,786 段）数值完全咬合。本篇的实质信息增量在于补齐代码开源仓（HybridRobotics/supermimic）、工程任务 ID、20 天 200+ 社区跟进与 700 肌肉/无参考操作等新前沿分支。
 
 ### 横向对比
 
@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | MorphMimic 跟进（2026-10-25） | 三机型共同集 128,786 段；125 维形态描述符 + FiLM | 3×H100 NVL 5h26m（16.3 GPU-h，高于三专模合计 13.9 GPU-h） | 跨 G1 / X2 Ultra / Booster T2 共享策略，真机仅完成 G1 验证 |
 | SuperMimic CoRL Oral 与开源（2026-11-10/11） | HybridRobotics/supermimic（GenCoord/MaxCoord-G1）+ mjlab_research | 20 天 200+ 社区跟进；2.5h 无码复现；PH1（2h）<3 分钟速通 | 代码与完整提交历史开源；延伸至 700 肌肉模型、稀疏奖励操作与 100 物体，真机仍依赖仿真特权态 |
 
-### 核心观点
+### 观点
 
 - ==观点==：==CoRL 2026 现场真正把 SuperMimic 从“单篇高效算法”推成“行业底座原语”的，是它与 mjlab_research 同步开源后将人形运动跟踪实验压入分钟级（PH1 <3 分钟）与个人学生 2.5 小时复现门槛==；本工作台推断，随着计算瓶颈被 MLP 世界模型与短时域 BPTT 解除，人形全身控制下一步的稀缺壁垒将迅速回流到物理接触精细度（如 Unitree G1 推杆踝关节等真实传动约束）、复杂带力物体交互（100 物体灵巧操作）以及如何摆脱对动捕特权状态的依赖。
 

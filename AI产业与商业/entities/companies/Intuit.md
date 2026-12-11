@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：SEC EDGAR 为采集渠道，不登记为公司实体
+- 定位与说明：SEC EDGAR 为采集渠道，不登记为公司实体
 - 关联账号与官方入口：
   - Official IR（Intuit）：[机构／作者主页](https://investors.intuit.com/) · 登记对象 `digest-publisher-af682910e87dce0dd8d4d05a` — SEC EDGAR 为采集渠道，不登记为公司实体
 
@@ -44,7 +44,7 @@
   > , announced financial results for the first quarter of fiscal 2027, which ended October 31, announced guidance for the second-quarter of fiscal 2027 and updated guidance for the full-year. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

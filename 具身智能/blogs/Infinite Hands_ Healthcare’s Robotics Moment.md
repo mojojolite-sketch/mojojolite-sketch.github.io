@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 [本地原件归档](../../../raw/39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628) · 固定材料版本 `digest-material-39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628@1` · [一手原站](https://www.a16z.news/p/infinite-hands-healthcares-robotics)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析 a16z 提出的医疗物理 AI 框架「Infinite Hands」——依托高薪稀缺医师替代经济学、FDA 监管准入与「术前规划—术中带注记视频—术后随访」三层闭环数据，借助通用机器人基础模型与解剖仿真降本，将临床机器人在非侵入及高壁垒术式推向「1 名专家监管多台设备」与垂直服务收费模式。
+- ==定义==：本篇解析 a16z 提出的医疗物理 AI 框架「Infinite Hands」——依托高薪稀缺医师替代经济学、FDA 监管准入与「术前规划—术中带注记视频—术后随访」三层闭环数据，借助通用机器人基础模型与解剖仿真降本，将临床机器人在非侵入及高壁垒术式推向「1 名专家监管多台设备」与垂直服务收费模式。
 - 背景与归属（口径与利益相关方披露）：原文由 Andreessen Horowitz（[a16z](../entities/funds/a16z.md)）团队 Eva Steinman、Daisy Wolf 与 Oliver Hsu 发表于 [a16z News](https://www.a16z.news/p/infinite-hands-healthcares-robotics)（2026-12-03，致谢 Grant Murphy-Herndon）。a16z 已投资具身模型 [Embo](../entities/companies/Embo.md)、力控操作 [Eka Robotics](../entities/companies/Eka%20Robotics.md) 与仓储 [Tutor Intelligence](../entities/companies/Tutor%20Intelligence.md)，且本工作台核实文中点名的自主手术公司 Aleph Surgical 其 \$7.5M pre-seed 轮由 a16z 领投，原文未附组合利益披露清单。
-- 核心实证与边界：文中披露约 1/6 美国膝关节置换已用机器人（含 1 款 FDA-cleared 自主截骨产品）、FDA 新近批准 1 名采血师监管 3 台的自主采血设备，且 2025 年物理 AI 融资约 \$28B（翻倍）、人形超 \$6B（约翻四倍），医疗仅占 7%。边界在于 \$28B/\$6B/7% 缺原始统计口径，Vital Robotics、Faction 与 Aleph Surgical 均未披露临床良率与单例经济账。
+- 实证与边界：文中披露约 1/6 美国膝关节置换已用机器人（含 1 款 FDA-cleared 自主截骨产品）、FDA 新近批准 1 名采血师监管 3 台的自主采血设备，且 2025 年物理 AI 融资约 \$28B（翻倍）、人形超 \$6B（约翻四倍），医疗仅占 7%。边界在于 \$28B/\$6B/7% 缺原始统计口径，Vital Robotics、Faction 与 Aleph Surgical 均未披露临床良率与单例经济账。
 
-### 核心机制与关键数据
+### 机制与关键数据
 
 1. 资本错配与医疗支付意愿（Healthcare's Favorable Economics / ROI）剪刀差：
    - 资金流向失衡：2025 年物理 AI 与机器人初创融资规模翻倍至约 \$28B，人形机器人赛道膨胀至超 \$6B，医疗机器人仅吸纳 7%（按 \$28B 总额的 7% 测算仅约 \$1.96B）。
@@ -55,7 +55,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 注：仓储与数据缩放基准引自本工作台已归档的 [Tutor Intelligence](Investing%20in%20Tutor%20Intelligence.md) 与 [Beyond 1M Hours](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，医疗机器人确实在单位经济账（高薪紧缺临床人力替代）与监管数据壁垒（FDA 周期 + 术前/术中/术后跨月结果闭环）上优于多数工业与家庭机器人场景，2026 年 8 月 Vitestro Aletta 获批「1 人监管 3 台」已验证无创操作监督自治的商业可读性；不过当前从通用基础模型切入高风险侵入式手术（如 Aleph Surgical）仍处于研究预览与早期融资阶段，短中期可兑现收入大概率集中于已具院内硬件装机基础的刚性骨科（如膝关节）及低创标准化环节（采血、超声扫查），且「自营诊疗服务商」模式能否跨过美国各州医院特权、医保报销码（CPT）与医疗责任险壁垒仍缺少实证案例。
 

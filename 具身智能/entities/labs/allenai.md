@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：开源 MolmoAct2 权重、训练代码与三大机器人数据集
+- 定位与说明：开源 MolmoAct2 权重、训练代码与三大机器人数据集
 - 关联账号与官方入口：
   - GitHub（allenai）：[账号主页](https://github.com/allenai) · 登记对象 `digest-publisher-ec6ebf5d62053416112f3951` — 开源 MolmoAct2 权重、训练代码与三大机器人数据集
 
@@ -40,7 +40,7 @@
   > Vision-Language-Action (VLA) models aim to provide a single generalist controller for robots, but today’s systems fall short for real-world deployment. — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

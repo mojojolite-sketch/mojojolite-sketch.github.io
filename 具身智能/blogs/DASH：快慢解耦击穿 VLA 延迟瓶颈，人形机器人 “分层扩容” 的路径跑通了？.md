@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/3887ceb2d7df791cd3fc575310ef50a09bdb31ae4d1f11733cbcbd75d94646e2) · 固定材料版本 `digest-material-3887ceb2d7df791cd3fc575310ef50a09bdb31ae4d1f11733cbcbd75d94646e2@1` · [一手原站](https://arxiv.org/abs/2611.11854) · [触发线索（机器人产业应用 INNOLINK）](https://mp.weixin.qq.com/s/ohrODmivbaebVThu_TYsLw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==DASH 是什么（核心定义）==：DASH（Decoupled Asynchronous System for Humanoids，见 [arXiv:2611.11854v1 HTML 全文](https://arxiv.org/html/2611.11854v1)）是一套面向人形机器人灵巧操作的快慢双系统异步 Vision-Language-Action（VLA）推理与训练框架，将高延迟的视觉语言主干（System 2）移出实时控制关键路径，由独立的 ResNet-152 视觉编码器与 12 层 Flow-Matching DiT 动作头（System 1）按固定高频周期融合过期语义与实时视觉，并通过异步错帧训练与自适应分步时间聚合实现控制频率与 VLM 参数规模的延迟无关解耦（Latency-Agnostic Scaling）。
+- ==DASH 是什么（定义）==：DASH（Decoupled Asynchronous System for Humanoids，见 [arXiv:2611.11854v1 HTML 全文](https://arxiv.org/html/2611.11854v1)）是一套面向人形机器人灵巧操作的快慢双系统异步 Vision-Language-Action（VLA）推理与训练框架，将高延迟的视觉语言主干（System 2）移出实时控制关键路径，由独立的 ResNet-152 视觉编码器与 12 层 Flow-Matching DiT 动作头（System 1）按固定高频周期融合过期语义与实时视觉，并通过异步错帧训练与自适应分步时间聚合实现控制频率与 VLM 参数规模的延迟无关解耦（Latency-Agnostic Scaling）。
 - 背景与归属：论文由 XPENG Robotics（美国加州 Santa Clara）与 University of Washington（西雅图）联合署名发布；通讯作者 Bingzhang Wang 同时隶属 XPENG Robotics 与 University of Washington，其余作者中 Nathan Zhao、Jialeng Ni、Jiayin Zheng（v1 正文作 Jiajin Zheng）、Yin Zhang 与 Jian Yao 均隶属 XPENG Robotics，Kehua Chen 隶属 University of Washington；预印本于 2026-11-09 提交 v1、2026-11-12 更新 v2，元数据与摘要见 [arXiv:2611.11854 摘要页](https://arxiv.org/abs/2611.11854)（DOI 10.48550/arXiv.2611.11854）。
-- 核心实证与边界：在按模拟时间计入推理延迟的异步 RoboTwin（aloha 构型，50 个任务各 5 轮共 250 条测试轨迹，含未见测试任务）基准上，当 VLM 主干从 0.8B 扩至 8B 时，同步基线控制频率由 9.7 Hz 降至 4.1 Hz（单步延迟 103 ms 增至 243 ms），DASH 动作通路延迟恒定在 50 ms（图像预处理 15 ms + 动作头 35 ms，RTX 4090，480×640 分辨率），控制频率稳定在 20 Hz（2.1× 至 4.9× 提速），任务成功率在 0.8B / 2B / 4B / 8B 分别高出同步基线 +1.0 / +2.7 / +5.9 / +3.2 个百分点，并在 4B 取得最高成功率 69.5%（8B 回落至 65.9%）；真机双灵巧手人形桌面语言指令抓放测试（4 类物品，各 24 次试验）中，DASH 搭配自适应时间聚合器取得 23/24（95.8%），同步固定偏移基线为 16/24（66.7%）。实证边界方面，论文未披露真机人形平台具体型号、灵巧手自由度与机载端侧算力配置，未公开代码仓库与项目主页，真机 24 次对比同时更换了异步运行时与自适应聚合器两个变量（缺少单变量对照），且全部实验局限于准静态桌面操作，尚未验证双足动态行走或长程强接触扰动场景。
+- 实证与边界：在按模拟时间计入推理延迟的异步 RoboTwin（aloha 构型，50 个任务各 5 轮共 250 条测试轨迹，含未见测试任务）基准上，当 VLM 主干从 0.8B 扩至 8B 时，同步基线控制频率由 9.7 Hz 降至 4.1 Hz（单步延迟 103 ms 增至 243 ms），DASH 动作通路延迟恒定在 50 ms（图像预处理 15 ms + 动作头 35 ms，RTX 4090，480×640 分辨率），控制频率稳定在 20 Hz（2.1× 至 4.9× 提速），任务成功率在 0.8B / 2B / 4B / 8B 分别高出同步基线 +1.0 / +2.7 / +5.9 / +3.2 个百分点，并在 4B 取得最高成功率 69.5%（8B 回落至 65.9%）；真机双灵巧手人形桌面语言指令抓放测试（4 类物品，各 24 次试验）中，DASH 搭配自适应时间聚合器取得 23/24（95.8%），同步固定偏移基线为 16/24（66.7%）。实证边界方面，论文未披露真机人形平台具体型号、灵巧手自由度与机载端侧算力配置，未公开代码仓库与项目主页，真机 24 次对比同时更换了异步运行时与自适应聚合器两个变量（缺少单变量对照），且全部实验局限于准静态桌面操作，尚未验证双足动态行走或长程强接触扰动场景。
 
 > 口径与利益披露：本文全部事实与实验数据源自 XPENG Robotics 与 University of Washington 联合署名的 arXiv 预印本（2611.11854 v1/v2）；5/7 作者完全隶属企业研发团队 XPENG Robotics，论文在 arXiv 永久非独占许可下公开，正文未披露外部资助基金或硬件供应商赞助，尚未经过同行评审。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.7 · Fig. 8. DASH on the real humanoid: three of the language-conditioned pick-and-place i…](assets/auto_pdf_3887ceb2_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 问题重述：将「执行延迟」转化为可吸收的「语义过期」
 
@@ -76,7 +76,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | 推理时/状态前推异步法（RTC、SmolVLA、VLASH、TTAC） | 通过服务端重叠或动作前缀修复掩盖延迟，VLM 仍常绑定主通路或聚焦动作边界 | VLASH 前推机器人状态；RTC 冻结已提交前缀并补全余段 | 动作块边界修补或固定步进 | [arXiv:2611.11854v1 §II-C](https://arxiv.org/html/2611.11854v1)；主要缓解动作/状态过期，未直接解决慢系统视觉特征过期 |
 | DASH（XPENG Robotics · UW） | 三进程 LCM 异步总线，控制频率由 ResNet-152 + 4 步 DiT 锁定在 20 Hz（50 ms） | 冻结 VLM 25/50/75/100 % 层特征 + 实时 ResNet-152 视觉 + 均匀分布错帧训练 | 实数到达间隔累积小数线性插值 | [arXiv:2611.11854v1 Table I–IV](https://arxiv.org/html/2611.11854v1)；解耦主干规模与延迟，但未验证动态双足全身与 8B 以上持续增益 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，DASH 的工程价值在于把「快慢双系统」从概念拆分推进到训练与时序接口的系统协同——单靠异步进程拆分在对齐训练下反而掉点（Table I 四档规模均未超越同步基线），真正兑现收益的是 ResNet-152 实时视觉旁路、均匀错帧采样以及小数累积插值三者配合；不过在机器人基准从准静态桌面抓放跨入全身动态平衡、且 8B 模型未在冻结配方下跑出高于 4B（69.5% 降至 65.9%）的单调收益之前，「主干参数扩容自动换取更高真机成功率」仍需要更大规模跨场景任务分布与开源实测复现来验证。
 

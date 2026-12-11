@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93) · 固定材料版本 `digest-material-e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93@1` · [一手原站](https://www.youtube.com/watch?v=YRm4UuK-_tY)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==具身智能下一阶段技术与商业化路径（核心定义）==：本场圆桌讨论围绕物理AI从实验室演示走向规模化部署的核心约束展开，对比视觉-语言-动作模型（VLA）、上下文学习（In-Context Learning, ICL）与世界动作模型（WAM）的策略泛化与推理经济性，界定数据多样性、力触觉传感及硬件本体收敛在当前工程落地中的边界条件。
+- ==具身智能下一阶段技术与商业化路径（定义）==：本场圆桌讨论围绕物理AI从实验室演示走向规模化部署的核心约束展开，对比视觉-语言-动作模型（VLA）、上下文学习（In-Context Learning, ICL）与世界动作模型（WAM）的策略泛化与推理经济性，界定数据多样性、力触觉传感及硬件本体收敛在当前工程落地中的边界条件。
 - 背景与归属：本材料为科技媒体《硅谷101》（YouTube频道 @TheValley101）于2026年12月2日发布的Alignment 2026年度线下大会42分钟圆桌实录（视频编号 YRm4UuK-_tY），由Blue River机器人工程师Junwu Zhang主持，受邀嘉宾包括PrismaX联合创始人兼CEO Bayley Wang、Skild AI预训练研究员Jiachen Zhu，以及Amazon FAR成员兼芝加哥大学教职Haozhi Qi。利益相关方面，三位嘉宾的判断与其所在机构的业务及研究定位直接对应：PrismaX运营去中心化遥操作数据采集与机器人真实场景部署网络，故CEO Bayley Wang侧重算力单位经济性、高质量针对性数据与供应链可控性；Skild AI研发跨本体通用机器人基础模型，故Jiachen Zhu强调数据多样性与上下文学习驱动的一脑多体扩展；Amazon FAR与芝加哥大学深耕灵巧操作与视触觉融合，故Haozhi Qi聚焦力觉缺失与触觉预训练。
-- 核心实证与边界：定量指标集中于推理成本与数据覆盖上限，包括图像生成API约每帧1美分、实时视频生成约每10秒20至30美分、大模型驱动弹钢琴约每键10美分、机器人智能体单次抓取耗时达2分钟，以及第一视角视频仅覆盖约20%至30%真实场景（其余70%至80%依赖互联网先验）。边界在于本圆桌属于工程实践与行业趋势对谈，未随附统一基准评测脚本或公开消融实验曲线，部分参数量估算（如GPT-6 Astra约15万亿参数）为嘉宾现场推算值。
+- 实证与边界：定量指标集中于推理成本与数据覆盖上限，包括图像生成API约每帧1美分、实时视频生成约每10秒20至30美分、大模型驱动弹钢琴约每键10美分、机器人智能体单次抓取耗时达2分钟，以及第一视角视频仅覆盖约20%至30%真实场景（其余70%至80%依赖互联网先验）。边界在于本圆桌属于工程实践与行业趋势对谈，未随附统一基准评测脚本或公开消融实验曲线，部分参数量估算（如GPT-6 Astra约15万亿参数）为嘉宾现场推算值。
 
 本工作台核查：原入库分诊摘要将一手发布主体标注为PrismaX；经核验视频页面（YRm4UuK-_tY）与频道归属，该视频由《硅谷101》制作并首发于其官方YouTube频道，PrismaX联合创始人兼CEO Bayley Wang为圆桌三位对谈嘉宾之一。
 
@@ -82,7 +82,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   - 虚时科技 Real-Sim Loop 互参（角色核对：作者为何泳澔 CTO）：针对 Jiachen Zhu「现场工程与数据筛选属于机器人公司」的判断，[具身智能的仿真热潮，又回来了？](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)（作者为虚时科技 CTO 何泳澔，该公司创始人为前亚马逊 Alexa 大模型技术负责人王德駪）提出进一步工程化的六步 Real-Sim Loop——把客户现场故障直接沉淀为仿真回归测试集，把交付排错前移至入场前。
   - QDD 准直驱与 I2RT YAM 双臂收敛证据：据 [I2RT Robotics YAM 官方文档](https://doc.i2rt.com/products/yam) 与 [i2rt-robotics/i2rt 开源仓库](https://github.com/i2rt-robotics/i2rt)，YAM（Yet Another Manipulator）为 6 自由度 CAN 总线（1 Mbit/s）准直驱（QDD，肩部 3× DM4340 + 肘腕 3× DM4310）机械臂，自重约 4.3–5.0 kg、额定负载约 2 kg、臂展约 750–813 mm，官方提供 Python SDK、MuJoCo MJCF/URDF、重力补偿与主从遥操；单臂官网定价为 Standard \$2,999、Pro \$3,499、Ultra \$4,299、Big YAM \$4,999（Leader Arm \$2,999，移动双臂工作站约 \$15,999）。站内多篇一手评测印证桌面双臂研究向 YAM 收敛：如 [Vesta（NVIDIA GEAR Lab）](Vesta_%20A%20Generalist%20Embodied%20Reasoning%20Model.md) 采用 I2RT 双臂 YAM + GR00T-N1.6 完成 60 幕记忆真机评测、[UMI-Live](%E4%BB%8E%E9%9B%B6%E4%BB%B6%E7%BB%84%E8%A3%85%E3%80%81%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E5%88%B0%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%EF%BC%8CUMI-Live%E5%85%A8%E6%B5%81%E7%A8%8B%E5%BC%80%E6%BA%90%EF%BD%9C%E5%8F%AF%E5%8A%A0%E8%A3%85%E8%A7%A6%E8%A7%89.md) 在双 i2RT YAM 上实测 π0.5 与 MolmoAct2；同时低价 DIY 档位出现开源 RobStride QDD 方案，如 [Maker Arm](%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6%E6%88%90%E7%AB%8B%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%20_%20Meta%E8%81%94%E6%89%8B%E5%82%85%E5%88%A9%E5%8F%B6%E5%BC%80%E5%8F%91%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA_%20%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%E5%AE%8C%E6%88%90%E9%A6%96%E6%89%B9%E4%BA%A4%E4%BB%98%20_%20AI%E6%93%8D%E6%8E%A7%E6%9C%BA%E6%A2%B0%E8%87%82%E7%A7%98%E5%AF%86%E9%80%9A%E4%BF%A1.md)（DIY 套件 \$999、双臂工作站 \$2,796）。
 
-### 核心观点
+### 观点
 
 - ==观点==：硅谷101 Alignment 2026圆桌表明，具身智能商业落地的核心约束已由「参数规模不足」转向「推理单位算力成本、优质交互数据获取及供应链可替换性」；以测试时生成全分辨率视频驱动动作的WAM路线在商业经济性与提示可控性上均面临严峻瓶颈，短期行业演进将依托「LLM/VLM高层抽象规划 + 上下文学习/轻量化端侧策略 + 硬件本体收敛」推进，并将于2027年前后迎来触觉增强常规操作能力的公开实证检验。
 

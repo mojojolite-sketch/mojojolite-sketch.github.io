@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CEO Apple Podcasts 频道入口 The Diary Of A CEO 官方 YouTube 频道
+- 定位与说明：Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CEO Apple Podcasts 频道入口 The Diary Of A CEO 官方 YouTube 频道
 - 关联账号与官方入口：
   - Apple Podcasts（The Diary Of A CEO）：[机构／作者主页](https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) · 登记对象 `digest-publisher-af974caad7cfc1ec6b92161a` — The Diary Of A CEO Apple Podcasts 频道入口
   - YouTube（The Diary Of A CEO）：[账号主页](https://www.youtube.com/@TheDiaryOfACEO) · 登记对象 `digest-publisher-d2a4fa2131d1b378c6cd1b0b` — The Diary Of A CEO 官方 YouTube 频道
@@ -42,7 +42,7 @@
   > Dr Benjamin Bikman is a metabolic scientist and Professor of Cell Biology and Physiology. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -27,13 +27,13 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 [本地原件归档](../../../raw/a9d5002900ea060af7ba29d9a9c4c64b0f7a70265ae49dff54c0fef4ba3bbb13) · 固定材料版本 `digest-material-a9d5002900ea060af7ba29d9a9c4c64b0f7a70265ae49dff54c0fef4ba3bbb13@1` · [一手原站](https://cognition.com/blog/dont-build-multi-agents)
 
 - 口径与利益：本文为 Cognition 联合创始人 Walden Yan 于 2025-06-12 在 [Cognition 官方博客](https://cognition.com/blog/dont-build-multi-agents) 发表的工程架构方法论文章，立场直接服务于 Devin 的长程异步单线程沙盒设计哲学，并明确批评 OpenAI Swarm（`github.com/openai/swarm`）与 Microsoft AutoGen（`github.com/microsoft/autogen`）等并行多代理框架；文末附产品试用入口与招聘邮箱 `walden@cognition.ai`。交叉对比同期发布的 [Anthropic《Building effective AI agents》（2024-12-19）](https://www.anthropic.com/research/building-effective-agents) 及 [Cognition 企业档案](../entities/companies/Cognition.md)，原文侧重定性故障归因，未公开内部对照实验数据。
-- 核心判断：==2025 年生产级长程 AI Agent 的第一性约束是 Context Engineering（动态上下文工程）而非角色拆分的并行数量；在跨代理通信协议与状态共享机制成熟前，把写操作收束进单线程线性轨迹 + 专用压缩模型，并仅将子代理限定在只读信息检索，才是控制复合错误（compounding errors）的现实工程解==。
+- 判断：==2025 年生产级长程 AI Agent 的第一性约束是 Context Engineering（动态上下文工程）而非角色拆分的并行数量；在跨代理通信协议与状态共享机制成熟前，把写操作收束进单线程线性轨迹 + 专用压缩模型，并仅将子代理限定在只读信息检索，才是控制复合错误（compounding errors）的现实工程解==。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、业务切口与核心机制（Context Engineering 两条铁律）
+### 一、业务切口与机制（Context Engineering 两条铁律）
 
 1. 从 Prompt Engineering 到 Context Engineering 的定位迁移：Walden Yan 将 2025 年的 Agent 工程比作 1993 年 HTML/CSS 诞生后、2013 年 Facebook 推出 React 之前的探索期——早期开发者只关注静态提示词（Prompt Engineering），但生产级 Building Long-running Agents（如 Devin）在多轮工具调用下极易因上下文失真触发复合错误，核心工程命题转为在动态系统中自动组织全量执行上下文（Context Engineering）。
 2. 两条架构原则（Principles）与典型失效模式：
@@ -55,7 +55,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 | 主代理 + 只读检索子代理 | Anthropic (Claude Code Subagents) | 子代理隔离探索上下文，只返还问题答案，不执行并行代码写入 | ✅ 延长主代理上下文寿命且不破坏写一致性；⚠️ 并行算力仅能加速信息检索，无法并行加速写入交付 |
 | 对等自由协商多代理网络 | OpenAI Swarm / Microsoft AutoGen / MetaGPT | 按角色拆分代理通过消息接力或并行执行后汇总 | ❌ 2025 年中上下文传递损耗大、隐式架构假设频发冲突，跨多代理协调常令复合错误率高于单代理 |
 
-### 核心观点
+### 观点
 - ==观点==：2025 年 AI 编程代理的核心分水岭在于是否严格隔离「只读上下文压缩/检索」与「单线程状态写入」；在模型具备跨实例主动对齐隐式架构假设的能力之前，多代理角色编排框架（Swarm/AutoGen 式）增加的协调失真代价普遍大于并行收益。
 
 ---

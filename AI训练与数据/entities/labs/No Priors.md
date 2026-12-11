@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Sarah Guo 与 Elad Gil 联合主持的 AI 播客主发布频道
+- 定位与说明：Sarah Guo 与 Elad Gil 联合主持的 AI 播客主发布频道
 - 关联账号与官方入口：
   - youtube（No Priors）：[账号主页](https://www.youtube.com/@NoPriorsPodcast) · 登记对象 `digest-publisher-dadd8b32fdd82c8b7817f21f` — Sarah Guo 与 Elad Gil 联合主持的 AI 播客主发布频道
 
@@ -23,7 +23,7 @@
   > Primary Source Verification Snapshot (d0058) Title: Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg Source / Show: No Priors Podcast (hosted by Sarah Guo and Elad Gil) Guest: Max Jaderberg, — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

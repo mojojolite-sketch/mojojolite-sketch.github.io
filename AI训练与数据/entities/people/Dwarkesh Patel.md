@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：同主体视频播客分发主入口
+- 定位与说明：同主体视频播客分发主入口
 - 关联账号与官方入口：
   - web\_search\_only（Dwarkesh Patel）：[机构／作者主页](https://www.dwarkesh.com/) · 登记对象 `digest-publisher-06aa5423549ae7ab03534d6d`
   - youtube（Dwarkesh Patel）：[账号主页](https://www.youtube.com/@DwarkeshPatel) · 登记对象 `digest-publisher-c9ef407e2a16772b9cb4a0ab` — 同主体视频播客分发主入口
@@ -50,7 +50,7 @@
   > Primary Source Verification Snapshot (d0061) Title: The avalanche that hit math is coming for AI development (Why I now expect superintelligence by 2030) Author / Publisher: Dwarkesh Patel (Dwarkesh Podcast / dwarkesh.com) URL: — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

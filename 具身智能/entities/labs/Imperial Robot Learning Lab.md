@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Machenta 学术源头实验室主页
+- 定位与说明：Machenta 学术源头实验室主页
 - 关联账号与官方入口：
   - Official Website（Imperial Robot Learning Lab）：[机构／作者主页](https://www.robot-learning.uk/) · 登记对象 `digest-publisher-36d2496eff13c45be40404de` — Machenta 学术源头实验室主页
 
@@ -29,7 +29,7 @@
   > Following the impressive capabilities of in-context learning with large transformers, In-Context Imitation Learning (ICIL) is a promising opportunity for robotics. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Open-access peer-reviewed nutrition journal
+- 定位与说明：Open-access peer-reviewed nutrition journal
 - 关联账号与官方入口：
   - Frontiers（Frontiers in Nutrition）：[机构／作者主页](https://www.frontiersin.org/journals/nutrition) · 登记对象 `digest-publisher-ae609eb9648d5f8f510a07e7` — Open-access peer-reviewed nutrition journal
 
@@ -53,7 +53,7 @@
   > Ultraprocessed food is established as a metabolic disruptor acting to increase adiposity, reduce mitochondrial efficiency, drive insulin resistance, alter growth, and contribute to human morbidity and mortality. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

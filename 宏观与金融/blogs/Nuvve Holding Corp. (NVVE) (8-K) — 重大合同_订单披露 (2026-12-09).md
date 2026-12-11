@@ -25,11 +25,11 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02) · 固定材料版本 `digest-material-a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：Nuvve Holding Corp.（OTCQB: NVVE）与 E Advance Services LLC 签署的未来营收预售融资协议（Purchase and Sale of Future Receipts Agreement / MCA），实质为企业以折价预售未来特定比例营业收款权益换取即时营运现金的短期融资交易（区别于商业销售订单）。
+- ==定义==：Nuvve Holding Corp.（OTCQB: NVVE）与 E Advance Services LLC 签署的未来营收预售融资协议（Purchase and Sale of Future Receipts Agreement / MCA），实质为企业以折价预售未来特定比例营业收款权益换取即时营运现金的短期融资交易（区别于商业销售订单）。
 - 背景与归属：口径与利益方面，法定披露主体为 Nuvve Holding Corp.（CIK 0001836875，注册于特拉华州、总部加州 San Diego，主营 V2G 双向充放电平台 GIVe）；本公告为公司于 2026-12-09 向 SEC 提交的 Form 8-K（Items 1.01, 2.03, 9.01 及 Exhibit 10.1），由 CEO Gregory Poilasne 代表公司签署并出具个人履约担保（Exhibit A），SEC EDGAR 仅作法定披露管道。
-- 核心实证与边界：
+- 实证与边界：
   - 实证条款：名义 Purchase Price 为 \$500,000，扣减 4%（\$20,000）Initial Fees 后于 2026-12-04 净到账 \$480,000；对应偿付 Purchased Amount 为 \$700,000（名义提取比例 10%），初始每周从 Wells Fargo 账户 ACH 扣划 \$15,220（约 46 周偿清，45 期 × \$15,220 + 末期 \$15,100）。
   - 边界条件：协议按 30 天实际非排除营收运行 Reconciliation 调平机制，并将 Tellus Power Green 校车/学区项目应收款及 Tellus Collection Account 列为 Excluded Receivables 隔离；合同声明为无追索权营收买卖（仅保留收款后 3 个工作日内退本取消权且买方留存 \$20,000 初始费），Exhibit 10.1 中 Average Monthly Sales、Outstanding Balance 与 Weekly Maximum 数值留空。
 
@@ -58,7 +58,7 @@ origin_domain: "sec"
 
 在「宏观与金融」条线的公司信用图谱中，同日归档的两份 SEC Form 8-K 呈现出企业信用阶梯两端的显著分化：投资级软件龙头 Intuit Inc.（2026-06-11 Form 8-K）可在公开债券市场以仅 +70bps 至 +100bps 美债利差发行 5 年及 10 年期合计 \$1.75B 无担保优先票据（票息 4.950%–5.500%）；而处于微盘清洁能源设备尾部的 Nuvve Holding Corp. 则在失去 Nasdaq 挂牌地位与传统银团通道后，只能动用高息无抵押应收款预售（MCA）工具，在既有一顺位供应链债权人（Tellus Power Green）的夹缝中以个人担保换取不足 \$500,000 的短期过桥现金。
 
-### 核心观点
+### 观点
 - ==观点==：本工作台核查确认 Nuvve Holding Corp. 2026-12-09 Form 8-K 披露的 \$500,000 协议属于净到账 \$480,000、偿付 \$700,000 未来营收的高息 MCA 融资（周付 \$15,220，测算简单年化成本约 90.0%、有效年化约 144.0%），且核心 Tellus 学区项目应收款已被第一顺位隔离；叠加 Q3 末 \$37,202 现金、退市 OTCQB 与 22% 裁员背景，该披露构成明确的尾部信用恶化与流动性告警信号。
 
 ---

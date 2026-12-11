@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：视频基础设施公司，让 agents 搜索、剪辑与记忆视频；推出 RoboPeek 浏览器端机器人数据集检视工具。 VideoDB 开源 SDK 与 StreamRAG/Director 等视频基础设施代码仓库。
+- 定位与说明：视频基础设施公司，让 agents 搜索、剪辑与记忆视频；推出 RoboPeek 浏览器端机器人数据集检视工具。 VideoDB 开源 SDK 与 StreamRAG/Director 等视频基础设施代码仓库。
 - 关联账号与官方入口：
   - GitHub（video-db）：[账号主页](https://github.com/video-db) · 登记对象 `digest-publisher-059990f8c7d330da0ce42df6` — VideoDB 开源 SDK 与 StreamRAG/Director 等视频基础设施代码仓库。
   - 机构官网（VideoDB）：[机构／作者主页](https://videodb.io/) · 登记对象 `digest-publisher-47722a25f0a33df81f7d1c03` — 视频基础设施公司，让 agents 搜索、剪辑与记忆视频；推出 RoboPeek 浏览器端机器人数据集检视工具。
@@ -40,7 +40,7 @@
   > connects rows in Parquet files to camera frames in videos. Episode metadata tells us which rows and video segments belong together. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -21,7 +21,7 @@ Josh Elman 为 Andreessen Horowitz（a16z）合伙人（2026 年 6 月加入）�
 > 【信源巡检核心摘要】 a16z's Anish Acharya and Josh Elman interview Spawn founder Jacob Sansbury on running a lean ~10-person game studio powered by Claude agent swarms for coding, testing, and live game generation.
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/53b44df4e6bfdf657ed46de68c64c7020624a2eaaf0e6b1b9e3d50646f43d347) · 固定材料版本 `digest-material-53b44df4e6bfdf657ed46de68c64c7020624a2eaaf0e6b1b9e3d50646f43d347@1` · [一手原站](https://arxiv.org/pdf/2610.39054) · [触发线索（具身信号站）](https://mp.weixin.qq.com/s/No2tS7KcVDPz60LPXiGqHw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Data Inoculation（DI，机器人数据接种）是什么（核心定义）==：一种面向真机遥操作的共享控制（shared-control）数据采集框架。操作员全程维持反应式遥操作指令 a_t，在线异步训练的残差策略 π_θ 同步叠加 L_∞ 有界扰动 αΔ_t（ã_t = a_t + αΔ_t），诱发人手实时纠偏，使单次采集直接封装「近失败状态 + 人类恢复动作」。
 - 背景与归属：主论文 [Robotic Data Inoculation](https://arxiv.org/pdf/2610.39054)（arXiv:2610.39054v1，2026-10-28）与[官方项目主页](https://data-inoculation.github.io)由 UC Berkeley（BAIR / RAIL Lab）Qiyang Li、Zhiyuan Zhou、Charles Xu 与 Sergey Levine 发布（ONR 资助 N00014-25-1-2060，致谢 Seohong Park 命名）。虽 Sergey Levine 同为 Physical Intelligence 联合创始人且文内引用 π0.5 与 π*0.6，本研究属高校实验工作，无商业绑定。
-- 核心实证与边界：在 Franka Emika Panda 单臂（10 Hz、5D 增量空间、SpaceMouse、双腕相机）三项精密任务上，DI 提升下游 BC 与 Q-chunking 离线 RL（N=4）成功率：cable（5 种子×20 轮）离线 RL 由 35% ± 7% 升至 67% ± 6%（BC 37%→66%）；t-cube（9 种子）离线 RL 由 42% ± 6% 升至 59% ± 2%（BC 38%→50%）；keycap（5 种子）离线 RL 达 84% ± 6% 对 Clean 81% ± 6%（Random 跌至 67% ± 9%）。边界在于仅验证单臂 3k–10k 步小样本，残差冷启动初期压低采集成功率且需全程人工遥操作。
+- 实证与边界：在 Franka Emika Panda 单臂（10 Hz、5D 增量空间、SpaceMouse、双腕相机）三项精密任务上，DI 提升下游 BC 与 Q-chunking 离线 RL（N=4）成功率：cable（5 种子×20 轮）离线 RL 由 35% ± 7% 升至 67% ± 6%（BC 37%→66%）；t-cube（9 种子）离线 RL 由 42% ± 6% 升至 59% ± 2%（BC 38%→50%）；keycap（5 种子）离线 RL 达 84% ± 6% 对 Clean 81% ± 6%（Random 跌至 67% ± 9%）。边界在于仅验证单臂 3k–10k 步小样本，残差冷启动初期压低采集成功率且需全程人工遥操作。
 > 口径与利益披露：本研究由 UC Berkeley RAIL Lab / BAIR 在 ONR 资助下完成，作者聚焦真机数据采集方法学实证，无商业软硬件销售利益绑定；Sergey Levine 同为 Physical Intelligence 联合创始人，文中仅引用 π0.5 与 π*0.6 作问题背景参照。
 
 <!-- primary-visual-gallery:begin -->
@@ -41,7 +41,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原论文 p.9 · Figure 4: Amount of human corrective demonstrations over different phases. DI elicits…](assets/auto_pdf_53b44df4_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 ![Sergey Levine：想采更好的机器人数据？竟然也可以用…：采集期累计成功率（成功/总回合）对比](assets/auto_53b44df4_bar.svg)
 
@@ -89,7 +89,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | 倒带回溯与双人对抗数采 | RaC (CMU, T-RO 2026) / ADC (智元·交大·MMLab, arXiv:2503.11646) | RaC 接管后先倒带至分布内状态再纠正；ADC 额外配置第二名捣乱员物理挪动物体或改指令 | ADC 以 20% 数据量超越全量常规采集，RaC 在双臂叠衣/封盒减少 10 倍采样耗时 | ADC 需双倍现场人力且扰动依赖人为直觉；RaC 仍以策略自主跑出故障为前提 |
 | 仿真预训残差副驾 | Residual Copilot (哥伦比亚大学 Yunzhu Li 组, arXiv:2603.17016) | 先以 5 分钟人类数据建行为替身，在仿真中用 RL 训好固定残差副驾再迁移真机辅助 | 提升操作员遥操作成功率（如拧螺母 40%→100%）并显著提高后续扩散策略效率 | 强依赖预先搭建的高保真物理仿真环境，部署期副驾基本冻结不再随真机新数据演进 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，UC Berkeley 这套 Data Inoculation 机制的核心突破是把「误差曝光与恢复示范」从昂贵的多轮部署—失败—人工接管外部循环（DAgger 范式），压缩进了单轮闭环遥操作的每 0.5 秒共享控制步长之内，从而以零额外人力成本同时提升了行为克隆的纠偏覆盖与离线 RL 的价值函数边界质量；但其当前仅在 7-DoF 单臂 5 维动作空间与 3,000–10,000 步单任务中完成验证，对于企业级大规模数据工厂而言，真正决定能否进入主产线的关键在于能否用既有离线数据集预热接种策略以消除冷启动噪音，并验证该残差共驾是否与 π0.5 等高频多视角动作分块 VLA 的高维动作流形兼容。
 

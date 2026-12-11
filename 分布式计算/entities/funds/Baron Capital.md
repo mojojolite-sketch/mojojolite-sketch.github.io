@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：• 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月30日，Baron Partners Fund多头持仓中SpaceX占32.6%、特斯拉占13.4%（合计46%）。 • 每年11月在纽约林肯中心举办年度巴伦投资大会（Baron Investment Conference）。
+- 定位与说明：• 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月30日，Baron Partners Fund多头持仓中SpaceX占32.6%、特斯拉占13.4%（合计46%）。 • 每年11月在纽约林肯中心举办年度巴伦投资大会（Baron Investment Conference）。
 - 关联账号与官方入口：
   - 机构官网（Baron Capital）：[机构／作者主页](https://www.baroncapitalgroup.com/) · 登记对象 `digest-publisher-c3744261263f11cafeeae516` — • 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月30日，Baron Partners Fund多头持仓中SpaceX占32.6%、特斯拉占13.4%（合计46%）。 • 每年11月在纽约林肯中心举办年度巴伦投资大会（Baron Investment Conference）。
 
@@ -20,7 +20,7 @@
 
 - 听elon画饼还是蛮有趣的
 
-> 导读核心结论：第 33 届巴伦投资大会马斯克访谈及 SpaceX 算力/轨道基建档案是什么（核心定义）：该档案以 2026 年 11 月 6 日巴伦投资大会炉边对话为核心事件，结合 SpaceX 2026Q3 Form 10-Q、联邦《清洁空气法》诉讼裁决、StarMind AI1 热力学技术披露与半导体光刻设备产能约束，对地面数据中心扩建瓶颈、AI 算力 CapEx 回报率、轨道算力散热与 Terafab 晶圆制造主张进行一手工程与财务交叉核验。
+> 导读要点：第 33 届巴伦投资大会马斯克访谈及 SpaceX 算力/轨道基建档案是什么（核心定义）：该档案以 2026 年 11 月 6 日巴伦投资大会炉边对话为核心事件，结合 SpaceX 2026Q3 Form 10-Q、联邦《清洁空气法》诉讼裁决、StarMind AI1 热力学技术披露与半导体光刻设备产能约束，对地面数据中心扩建瓶颈、AI 算力 CapEx 回报率、轨道算力散热与 Terafab 晶圆制造主张进行一手工程与财务交叉核验。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -41,7 +41,7 @@
   > 1. Event & Date Verification: - The 33rd Annual Baron Investment Conference took place on Friday, November 6, 2026, at Lincoln Center in New York City, three days after the November 3, 2026 US midterm elections. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

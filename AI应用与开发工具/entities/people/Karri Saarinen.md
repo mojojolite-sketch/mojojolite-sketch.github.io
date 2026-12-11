@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - x（Karri Saarinen）：[账号主页](https://x.com/karrisaarinen) · 登记对象 `digest-publisher-d976b2b38f59787f303e3298`
 
@@ -29,7 +29,7 @@ Karri Saarinen 是来自芬兰的资深产品设计师与连续创业者，现�
   > The following is adapted from a keynote talk I delivered at Config in May 2025. I’ve edited it slightly for clarity, but wanted to share these thoughts on craft, quality, and the choices we make as creators in an age of AI. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

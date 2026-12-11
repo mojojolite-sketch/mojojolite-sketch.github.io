@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：源策未来官网。
+- 定位与说明：源策未来官网。
 - 关联账号与官方入口：
   - Official（Archon Robotics）：[机构／作者主页](https://www.archon.tech/) · 登记对象 `digest-publisher-0e7da4baf8422a0a05f23d52` — 源策未来官网。
 
@@ -42,7 +42,7 @@
   > --- PAGE 1 --- Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation Archon Robotics\* \* For detailed authorship, see Contributions section. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

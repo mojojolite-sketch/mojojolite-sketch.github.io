@@ -25,11 +25,11 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/9f3e67736fada06abc548fa0091ebaa1c2551442d1288e80e1510a906f237672) · 固定材料版本 `digest-material-9f3e67736fada06abc548fa0091ebaa1c2551442d1288e80e1510a906f237672@1` · [一手原站](https://doi.org/10.1038/s41586-026-11338-1) · [触发线索（AIDeepDive）](https://mp.weixin.qq.com/s/44gyhIcArViULkv_t50cQg)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==ORIDTP（双靶点多肽从头设计平台）是什么（核心定义）==：由腾讯 AI for Life Sciences Lab 联合高校及医院合作团队开发的双靶点治疗性多肽从头设计（De Novo）AI 平台（DOI: `10.1038/s41586-026-11338-1`），将单靶点扩散生成知识迁移（`PepDif`）、AlphaZero 式双靶点自博弈强化学习优化（`PepDRL` + 蒙特卡洛树搜索 `MCTS`）与结合亲和力图神经网络打分（`PepDAF`）耦合进少样本湿实验主动学习闭环，解决双靶点多肽研发中两靶点亲和力此消彼长、成药筛选命中率偏低及公开三维复合物数据稀缺的工程难题。
+- ==ORIDTP（双靶点多肽从头设计平台）是什么（定义）==：由腾讯 AI for Life Sciences Lab 联合高校及医院合作团队开发的双靶点治疗性多肽从头设计（De Novo）AI 平台（DOI: `10.1038/s41586-026-11338-1`），将单靶点扩散生成知识迁移（`PepDif`）、AlphaZero 式双靶点自博弈强化学习优化（`PepDRL` + 蒙特卡洛树搜索 `MCTS`）与结合亲和力图神经网络打分（`PepDAF`）耦合进少样本湿实验主动学习闭环，解决双靶点多肽研发中两靶点亲和力此消彼长、成药筛选命中率偏低及公开三维复合物数据稀缺的工程难题。
 - 背景与归属：核心一手成果于 2026 年 11 月 25 日在线发表于 Nature（论文题目：De novo design of high-potency dual-target therapeutic peptides with ORIDTP，PMID: 43086428），由腾讯 AI for Life Sciences Lab（深圳）作为第一完成单位主导，共同第一作者包括 Tianxu Lv（腾讯）、Bing He（腾讯，联系邮箱 hebinghb@gmail.com）与 Lei Guan（深圳理工大学），资深作者为 Jianhua Yao（腾讯），合作机构涵盖成都中医药大学药学院、深圳理工大学药学院、湘雅医院及广州医科大学等；配套代码以 MIT 协议开源于 GitHub 仓库 `TencentAI4S/ori`（`projects/oridtp` 目录），预训练模型权重与受体预处理数据归档于 Zenodo（`10.5281/zenodo.15597537`）。腾讯定位为互联网与计算科研主体，目前未披露自建商业化药厂或独立推进临床管线的规划，工作聚焦算法平台验证与早期临床前先导分子发现。
-- 核心实证与边界：
+- 实证与边界：
   - 一手已核实量化实证（PubMed PMID 43086428 与 `TencentAI4S/ori` 代码仓）：在代谢疾病靶点 GLP-1R 与 GCGR（胰高血糖素受体）上，ORIDTP 经多轮主动学习筛选出 6 条在两个受体上生物活性（Bioactivity）均超越对应天然最强配体的双激动剂；先导分子 `GA-Dual.R5.S3` 在饮食诱导肥胖（DIO）小鼠模型中实现显著减重与血糖改善，并在 2 型糖尿病 `db/db` 小鼠中展现明确抗糖尿病效果，且未在啮齿类行为学测试中诱发恶心或厌恶反应。在跨适应症肿瘤免疫零样本（Zero-shot）迁移测试中，针对结构与信号通路截然不同的免疫检查点 PD-1 与 CTLA-4，单轮设计的 15 条候选肽中有 8 条同时阻断双靶点相互作用（单轮命中率 53%），其中 3 条在人源化免疫检查点敲入荷瘤小鼠中产生体内抗肿瘤药效，先导分子 `IC-Dual.P3` 相对对照组使肿瘤体积缩小 94.2%。代码仓标明推理与微调流程支持单机环境（10 核 CPU、40GB 内存、NVIDIA Tesla P40/V100/A100 GPU）。
   - 待原文复核与临床前外推边界：Nature 正文付费墙内的方法学与补充材料细节（如公开披露口径提及的 `GA-Dual.R5.S3` 1.5 nmol/kg 剂量对比司美格鲁肽及玛仕度肽 15 nmol/kg 的十分之一即 10% 剂量头对头设置、无骨骼肌流失指标、12 层 BERT-base 级 128 维 `PepDif`、8 张 NVIDIA V100 32G GPU 全量训推、4–5 小时生成 5,000 条序列与 2–3 小时理化评估、1,532 对 PDBbind 原始训练数据、17,268 对起步经 Swiss-Prot 与 UniRef30 自蒸馏扩增至 48.3 万对、TPBinder 1:5 负样本集及排除 NEP-24.11 酶切位点等参数）因 Nature 原文受订阅墙限制尚未拉取完整 PDF 逐字校对；同时，与经过脂肪酸酰化长效修饰的司美格鲁肽不同，`GA-Dual.R5.S3` 尚未完成长效化学修饰，人体半衰期预计显著较短，上述小鼠 DIO、`db/db` 及人源化荷瘤数据严格限定为临床前动物概念验证，GLP 毒理、人体 PK/PD 曲线及 IND 申报时间表均未公开。
 
@@ -39,7 +39,7 @@ origin_domain: "journal"
 ![原站图表 · image](assets/auto_web_9f3e6773_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 解耦三模块架构：`PepDif` + `PepDRL` + `PepDAF`
 
@@ -67,7 +67,7 @@ origin_domain: "journal"
 | 杭州肽为生物 (`Peptway` · `CycloBot`/`CycloPepper`) | 聚焦环肽/订书肽/PMO 合成闭环：DAN/PMDA 固载连接子 + SuFEx 100 mM 浓缩 + 70 通道流合成 + 306 条标准化数据集训练的 `CycloPepper` | 环肽自动化合成缩至 20–27 分钟（收率最高 93%、粗纯 >95%）；`CycloPepper` 前瞻性预测一致率 86%；2026-11 完成数千万元天使轮 | 解决“造得出”的合成瓶颈，仍受制于靶点生物学成药性；70 通道商业设备定价、量产交付及客户名单尚未公开 |
 | 晶泰科技 (`XtalPi`, 2228.HK) / 英硅智能 (`Insilico`, 3696.HK) | 晶泰：量子物理 + AI + 200+ 台自动化工作站 R&DaaS；英硅：`PandaOmics` + `Chemistry42` 自研与对外授权管线 | 晶泰 FY2025 营收 RMB 802.6M 首次全年盈利 RMB 134.6M；英硅 H1 2026 营收 \$106.3M 首次半年度盈利 \$35.5M | 重资产 CRO 交付依赖外包景气度（晶泰），或高度绑定管线 BD 首付款与临床推进节奏（英硅） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，ORIDTP 用 8 张 NVIDIA V100（32G）与 1,532 对 PDBbind 核心亲和力数据跑出 GLP-1R/GCGR 与 PD-1/CTLA-4 双适应症临床前先导分子，直接证明在当前生物医药 Scaling Law 尚未跨越临界点（AI 真实研发赋能处于 30%–40% 区间）的阶段，多肽赛道的胜负手是“轻量专家小模型（12 层 BERT-base 级 `PepDif` + `PepDRL` + `PepDAF`）+ 领域成药硬约束（规避 NEP-24.11 酶切位点、TPBinder 1:5 负样本）+ Top 15 少样本湿实验主动学习闭环”；随着开源代码（`TencentAI4S/ori`）与干实验 Benchmark 分数加速商品化，AIDD 平台真正的估值护城河已全面转向能持续沉淀表达量、合成难易度与负样本的专有湿实验闭环数据库，以及将非长效动物先导肽推进至化学修饰、PK/PD 与人体 II/III 期临床验证的转化能力。
 

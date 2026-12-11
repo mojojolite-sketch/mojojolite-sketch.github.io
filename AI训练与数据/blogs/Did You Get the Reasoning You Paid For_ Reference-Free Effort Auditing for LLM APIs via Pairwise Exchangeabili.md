@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 主体纠正：arXiv 作者索引将本文第一作者 Tong Zhang 自动归并至已订阅的 UIUC 教授 Tong Zhang；本工作台核查论文原文（[arXiv:2611.35912v1](https://arxiv.org/abs/2611.35912v1) 第 1 页署名与通讯作者标注）确认，三名作者 Tong Zhang、Ru Zhang（通讯作者）与 Jianyi Liu 均隶属北京邮电大学网络空间安全学院（School of Cyberspace Security, Beijing University of Posts and Telecommunications, China），与 UIUC 教授 Tong Zhang 及清华大学 IIIS 博士生张彤为同名不同人。本文为独立学术安全审计研究（2026-11-26 发布），实测审计的 7 家商业 API 中转站均匿名化为 A–G。
 
-## 一、核心问题与机制：为什么已有模型身份审计抓不到「降级/暗升级推理」
+## 一、问题与机制：为什么已有模型身份审计抓不到「降级/暗升级推理」
 
 主流推理模型开放了 low、medium、high、xhigh、max 等推理力度（reasoning effort）档位，同一模型单位输出 token 单价相同，但高 effort 产生数倍推理 token 与更高账单，使 reasoning effort 成为按量计费的「信用商品（credence good）」。第三方 API 中转站位于用户与上游之间，作者在 4 家主流厂商上游实测确认：中转站静默改写请求中的 effort 参数、删除或伪造响应里的 usage / model / 推理文本字段时，上游 API 均正常返回而不报错，用户无法从响应察觉。
 
@@ -46,7 +46,7 @@ SWAP（Sequential Without-reference effort Auditing via Pairwise exchangeability
 2. 零假设 H0 与 Ville 不等式控制误判：若中转站作弊（对两组请求施加同等处理），两份响应可交换，满足 P(X_i = +1 | F_{i-1}) = P(X_i = -1 | F_{i-1})。审计器采用无参数预设的均匀赌博鞅 e-process：E_n = ∫_0^1 (1+f)^s (1-f)^(d-s) df（其中 d 为非平局对数，s 为 e+ 胜出对数）。在 H0 下 E_n 为非负鞅，由 Ville 不等式保证任意停时下 P_H0(∃ n >= 1 : E_n >= 1/α) <= α。取 α = 0.05，一旦 E_n >= 20 即停止并认证通过，理论期望对数 N_hat ≈ ln(1/α) / (ρ · KL(θ ∥ 1/2))，最大预算 Nmax = max(20, ceil(3 * N_hat))。
 3. 违规方向判别（Eq. 21）：若耗尽 Nmax 仍未达 20（Not certified），将双端汇总均分 S_bar = (1 / 2Nmax) Σ (S_i+ + S_i-) 与在诚实通道标定的中点 (μ+ + μ-) / 2 对比：低于中点判为 Downgrade，高于或等于判为 Upgrade。
 
-## 二、核心实验数据与原位工程核查
+## 二、实验数据与原位工程核查
 
 ### 1. 探针集与 27 个模型覆盖边界（Table 1 / Table 2 / Section 5.2）
 作者基于模型高 effort 消耗额外推理的 4 种行为模式（分步校验、填充输出预算、拓宽候选搜索、低 effort 在长计算中放弃推理），设计 7 类自动评分探针：Nim winning move、Nim winning move with intermediate value、All winning moves、Modular exponentiation（计算 a^b mod m）、Multiple problems per request（单请求 3 道独立子题）、Digit sum（N 位数各位和与某数字出现次数）、Permutation counting。测试覆盖 11 家厂商（Anthropic、OpenAI、Google、DeepSeek、Tencent、Xiaomi、Alibaba、Moonshot AI、Zhipu AI、MiniMax、StepFun）共 27 个模型：
@@ -72,7 +72,7 @@ SWAP（Sequential Without-reference effort Auditing via Pairwise exchangeability
 - 隐藏 token 承诺与长度预测（CoIn / PALACE）：需要服务端配合承诺（CoIn）或受制于中转站改写计费返回字段，且预测误差随问题类型漂移。
 - 本工作台推断：SWAP 填补了黑盒 API 服务合同中「推理预算履约」的审计空白，工程上最适合企业客户接入前做中转站尽调、以及作为定期灰度巡检探针；但要防止中转站识别合成谜题绕过，后续必须把固定模板题升级为贴近真实生产分布（多步代码排错、带约束 JSON 抽取）的同构对照探针。
 
-### 核心观点
+### 观点
 - ==观点==：SWAP 是首个无需官方 API 参考、可抗延迟与 usage 字段伪造的黑盒推理力度审计框架，在非自适应中端推理模型上能以极低成本（低至 0.001–0.2 USD）有效抓出中转站降级与暗升级违规；但其合成数学探针面对选择性绕过与自适应旗舰模型存在结构性盲区。
 
 ---

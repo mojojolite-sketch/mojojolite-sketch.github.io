@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/f17a7d8598a711d597a3078df971f99229bc66bcec6bbddb929da1c674c71efb) · 固定材料版本 `digest-material-f17a7d8598a711d597a3078df971f99229bc66bcec6bbddb929da1c674c71efb@1` · [一手原站](https://arxiv.org/abs/2611.03647)
 
-- ==Pixel-UMI 是什么（核心定义）==：CMU 团队提出的传感人类示范驱动全身移动操作策略管线，通过环境感知重定向（EAR，基于离线 3D 重建几何约束求解无碰撞全身关节与底盘目标）、延迟校准动作分配、重定向误差感知掩码（REAM）及在线 DAgger 纠偏，将传统桌面 UMI 的末端轨迹映射扩展至具备运动学冗余的轮式双臂全身操作。
+- ==Pixel-UMI 是什么（定义）==：CMU 团队提出的传感人类示范驱动全身移动操作策略管线，通过环境感知重定向（EAR，基于离线 3D 重建几何约束求解无碰撞全身关节与底盘目标）、延迟校准动作分配、重定向误差感知掩码（REAM）及在线 DAgger 纠偏，将传统桌面 UMI 的末端轨迹映射扩展至具备运动学冗余的轮式双臂全身操作。
 - 背景与归属：场景与利益披露：论文《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》（arXiv:2611.03647，2026-11 发布，本库索引日期 2026-11-06）由卡内基梅隆大学（CMU）Jason Jingzhou Liu、Tony Tao、Deepak Pathak 与 Ruslan Salakhutdinov 联合发表，与硬件系统论文 Pixel（arXiv:2611.03648）同期开源配套；作为验证「自研硬件 + 传感人类示范」耦合闭环的学术工作，其结论天然锚定在硬件外貌与视角同构的前提之下。
-- Empirical 核心结果与实证边界：在铰接物体、柔性物体、受限空间伸展、全身避障与富接触双臂协同共 5 类任务上，Pixel-UMI 在整机造价低于 \$15,000 的共设计 Pixel 轮式机器人上取得 87.0% 平均任务进度（按子阶段部分得分加权）。实证边界包括三点：其一，EAR 避障依赖离线静态三维重建，现场障碍物发生位移即丧失避障保证；其二，管线仍保留在线 DAgger 人类真机纠偏，说明开环穿戴示范尚不足以独立跨越富接触力学与摩擦边界；其三，策略架构与 Pixel 硬件外貌及传感形态强绑定。
+- Empirical 结果与实证边界：在铰接物体、柔性物体、受限空间伸展、全身避障与富接触双臂协同共 5 类任务上，Pixel-UMI 在整机造价低于 \$15,000 的共设计 Pixel 轮式机器人上取得 87.0% 平均任务进度（按子阶段部分得分加权）。实证边界包括三点：其一，EAR 避障依赖离线静态三维重建，现场障碍物发生位移即丧失避障保证；其二，管线仍保留在线 DAgger 人类真机纠偏，说明开环穿戴示范尚不足以独立跨越富接触力学与摩擦边界；其三，策略架构与 Pixel 硬件外貌及传感形态强绑定。
 
-### 一、 三大核心机制与实机实验拆解
+### 一、三大机制与实机实验拆解
 
 ![原论文 p.1 · Fig. 1. Pixel-UMI overview. (a) Humans collect whole-body mobile manipulation demonst…](assets/auto_pdf_f17a7d85_fig1.png)
 
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 2. 重定向误差感知掩码（REAM）与在线 DAgger 纠偏：由于人类身高、肩宽与轮式机器人 Pixel（官方公开整机造价低于 \$15,000）存在运动学差异，头部与手腕视角不可避免产生残余位姿错配。REAM 在离线重定向阶段记录逐帧残余位姿误差，并在策略训练中对高误差摄像头观测视角施加掩码，防止模型过拟合失配视角。针对开环人类示范难以覆盖的力学摩擦与插拔边界，管线额外引入在线 DAgger 人类纠偏，在真机部署回滚中补充富接触交互修正。
 3. 五类高难任务表现：在铰接物体操作（articulated）、柔性物体处理（deformable）、受限空间伸展（constrained reaching）、全身避障（collision avoidance）与富接触双臂协同（bimanual coordination）共计 5 类任务上，Pixel-UMI 取得 87.0% 平均任务进度（按子阶段部分得分加权统计）。
 
-### 二、 原位物理核查与四路线技术横比
+### 二、原位物理核查与四路线技术横比
 
 ![原论文 p.2 · Fig. 2. Co-designed hardware for Pixel-UMI. The sensorized human interface (left) and…](assets/auto_pdf_f17a7d85_fig2.png)
 
@@ -56,7 +56,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 - ⚠️ 路线张力归纳（本工作台推断）：与 [UMI-Live 开源夹爪](%E4%BB%8E%E9%9B%B6%E4%BB%B6%E7%BB%84%E8%A3%85%E3%80%81%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E5%88%B0%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%EF%BC%8CUMI-Live%E5%85%A8%E6%B5%81%E7%A8%8B%E5%BC%80%E6%BA%90%EF%BD%9C%E5%8F%AF%E5%8A%A0%E8%A3%85%E8%A7%A6%E8%A7%89.md) 仅解决桌面刚性双臂不同，Pixel-UMI 与 [Ropedia Xperience 2](Ropedia%20Xperience%202_%20A%20Gold%20Standard%20for%20Scaling%20Physical%20AI%20Environments%20and%20Behaviors.md) 共同押注「先重建环境几何再重定向全身轨迹」；但相比 Ropedia 为追求跨本体通用性而付出清场+手持扫描的双趟高摩擦（131 小时录制中厨房残缺率高达 81.6%），Pixel-UMI 选择牺牲跨本体泛化、将穿戴传感器与低于 \$15,000 的 Pixel 轮式平台高度耦合，换取更高的端到端实机策略成功率；而与 [Maxinsights 第一视角管线](Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md) 相比，Pixel-UMI 更像是一套精密的「小样本全身控制校准器」，尚待在百万小时级异构家庭场景下验证其 REAM 掩码外推极限。
 
-### 核心观点
+### 观点
 - ==观点==：Pixel-UMI（arXiv:2611.03647）的真正工程价值不在于提出全自动无遥操的全身学习模型，而在于诚实拆解了「人类示范落地全身移动操作」的三道现实门坎——必须用 EAR 补齐三维碰撞约束、用 REAM 屏蔽人机运动学导致的视角失真、并用在线 DAgger 兜底富接触交互；该管线在高度共设计的 Pixel（<\$15,000）平台上跑出 87.0% 任务进度，但其商业复用前提是下游机器人必须接受类似的视觉与夹爪同构硬件约束。
 
 ---

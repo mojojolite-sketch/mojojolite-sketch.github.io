@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/86303046c579baa2c856313033eb30cbc922926d21f7b38de72fcc37b8d75207) · 固定材料版本 `digest-material-86303046c579baa2c856313033eb30cbc922926d21f7b38de72fcc37b8d75207@1` · [一手原站](https://arxiv.org/abs/2610.28480)
 
-- ==SuperMimic 是什么（核心定义）==：SuperMimic 是一套面向人形机器人全身动作模仿的在线基于模型强化学习框架，用单个同步更新的确定性可微世界模型替代黑盒无模型 PPO 采样器，以解决传统全身控制依赖百卡集群试错、算力门槛极高的行业痛点。系统无需物理引擎自身可微，直接在短时域（H=32 步）想象轨迹上执行时间反向传播（BPTT），联合软存活权重与 Critic 自举提取解析一阶策略梯度。
+- ==SuperMimic 是什么（定义）==：SuperMimic 是一套面向人形机器人全身动作模仿的在线基于模型强化学习框架，用单个同步更新的确定性可微世界模型替代黑盒无模型 PPO 采样器，以解决传统全身控制依赖百卡集群试错、算力门槛极高的行业痛点。系统无需物理引擎自身可微，直接在短时域（H=32 步）想象轨迹上执行时间反向传播（BPTT），联合软存活权重与 Critic 自举提取解析一阶策略梯度。
 - 背景与归属：论文（arXiv:2610.28480v3，2026-10-20 提交、2026-11-19 修订）由 UC Berkeley [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)（Qiayuan Liao、Yiyang Shao、Junfeng Long、Kevin Zakka、Roberto Horowitz、[Pieter Abbeel](../entities/people/Pieter%20Abbeel.md)、Koushil Sreenath）发表并获 CoRL 2026 最佳论文奖（Oral O7）；研究受 Komatsu、BAIR 人形中心、Apple、RAI Institute 资助及 Lambda 算力支持（Pieter Abbeel 与 Koushil Sreenath 兼任 Amazon Scholars）。
-- Empirical 核心结果与实证边界：在单张 NVIDIA H100（80 GB SXM5）训练 3 小时（3 GPU-h）即实现超越 SOTA 基线 SONIC（128 张 L40 训练 7 天 / 168 小时、约 21,000 GPU-h）的归一化回报，壁钟时间缩减 >50 倍、GPU 小时算力降幅 >1,000 倍；在 2 张 H100 训练 9.8 小时后，在 129,514 段动捕动作基准达成 0 跟踪失败（SONIC 发布权重失败 179 段），并完成 Unitree G1 真机跳过跳、侧滚翻与原地 360° 后空翻零样本部署。实证边界在于算力以 Lambda 按需 H100 实例口径统计，实验主要覆盖平地动捕复现与单一速度编码器探索，仍待复杂地形及第三方工业硬件长期复测。
+- Empirical 结果与实证边界：在单张 NVIDIA H100（80 GB SXM5）训练 3 小时（3 GPU-h）即实现超越 SOTA 基线 SONIC（128 张 L40 训练 7 天 / 168 小时、约 21,000 GPU-h）的归一化回报，壁钟时间缩减 >50 倍、GPU 小时算力降幅 >1,000 倍；在 2 张 H100 训练 9.8 小时后，在 129,514 段动捕动作基准达成 0 跟踪失败（SONIC 发布权重失败 179 段），并完成 Unitree G1 真机跳过跳、侧滚翻与原地 360° 后空翻零样本部署。实证边界在于算力以 Lambda 按需 H100 实例口径统计，实验主要覆盖平地动捕复现与单一速度编码器探索，仍待复杂地形及第三方工业硬件长期复测。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: A learned differentiable world model trains a humanoid whole-body controlle…](assets/auto_pdf_86303046_fig1.webp)
@@ -40,7 +40,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.9 · Figure 7: The policy with the RL-trained velocity encoder tracks step commands more a…](assets/auto_pdf_86303046_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 1. 为什么传统人形全身控制被锁在百卡集群？
    - 过去规模化动作模仿（如 BeyondMimic、PHC 及 NVIDIA GEAR Lab 的 SONIC）多采用无模型强化学习（PPO）。尽管不同人类动作片段（跑跳、舞蹈、倒地翻滚）均由同一台人形机器人的刚体动力学主导，黑盒 PPO 无法显式建模共用物理规律，只能靠成千上万并行仿真环境反复试错，用极大集群算力（SONIC 耗费约 21,000 GPU-h）暴力拟合动作库。
@@ -75,7 +75,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | MorphMimic（Caltech / Georgia Tech） | 复现 SuperMimic 可微世界模型 + 125 维形态描述符 + FiLM | 3×H100 NVL 训 5h26m（16.3 GPU-h）统一 G1 / X2 Ultra / Booster T2 | 128,786 共同片段回报差均 <=0.02；多加了约 17% 算力换单套权重跨三机，暂仅 G1 上真机 |
 | FPO++（CoRL 2026 Oral，Amazon FAR / BAIR） | 无似然 CFM 损失差 ELBO 代理 + 分样本裁剪 + ASPO 在线 RL | 支持从零训四足/人形运控（G1 / Booster T1）与操作微调 | 在仅给骨盆欠条件控制下相对高斯 PPO 提升至 54.3%（vs 29.8%），擅长表达多峰动作分布 |
 
-### 核心观点
+### 观点
 
 - ==观点==：==SuperMimic 的本质是将人形全身控制从「百卡集群暴力无模型 PPO 采样」拉回到「单卡 H100 数小时可微世界模型一阶梯度优化」，使高校与中小团队首次具备独立测算运动模仿 Scaling Law 的算力门槛==；但确定性世界模型对“非连续碰撞/推搡跳变”与“复杂地形接触”的拟合局限，使其短期内更适合作为平地高动态技能与高频运控小脑底座，而非直接替代带外力感知的全身作业策略。
 

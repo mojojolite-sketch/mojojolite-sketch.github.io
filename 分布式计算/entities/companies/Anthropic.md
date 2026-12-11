@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Anthropic, PBC 官方网站
+- 定位与说明：Anthropic, PBC 官方网站
 - 关联账号与官方入口：
   - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic, PBC 官方网站
 
@@ -121,7 +121,7 @@
   > 【信源巡检核心摘要】 Akamai 发布 2026Q3 财报及 Form 10-Q（截至 2026-09-30）：总营收 \$1.122B（+6% YoY，恒定汇率 +7%），Non-GAAP 营业利润 \$286M（营业利润率 25%，同比因算力前置投入下降 6pct），Adjusted EBITDA \$435M。 — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
 

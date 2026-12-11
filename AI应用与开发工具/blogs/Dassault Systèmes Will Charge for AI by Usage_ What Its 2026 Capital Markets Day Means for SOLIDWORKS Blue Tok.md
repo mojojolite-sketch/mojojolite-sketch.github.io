@@ -25,15 +25,15 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/db0565016ac2617d64c4cc93fa0c08a140ce11831086b7cfac6ba6c36b6815a4) · 固定材料版本 `digest-material-db0565016ac2617d64c4cc93fa0c08a140ce11831086b7cfac6ba6c36b6815a4@1` · [一手原站](https://www.3ds.com/store/blue-tokens) · [触发线索（SolidBoris）](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Dassault Systèmes 用量计费与 Blue Tokens 是什么（核心定义）==：Dassault Systèmes 在 2026 Capital Markets Day 确立的「席位许可 + AI 按用量叠加计费」商业化框架，以及已在 SOLIDWORKS Design 中落地的预付费租户共享计量包机制（通过 AURA、LEO、MARIE 等 Virtual Companions 执行工程技能并产生输出时按任务复杂度扣减，用以将工业 AI 算力与工程交付价值从固定席位费中拆分计量）。
 - 背景与归属：核心商业条款源自 Dassault Systèmes 官方商店页面 [Virtual Companion Units (Blue Tokens) Pricing & FAQ](https://www.3ds.com/store/blue-tokens)，2026-11-17 Capital Markets Day（法国 Vélizy-Villacoublay）战略口径与 SOLIDWORKS 实务细则源自 [SolidBoris 现场解析稿](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing)（发布方为 CADChain 联合创始人 Violetta Bonenkamp，关联商业产品为 BORIS for SOLIDWORKS；另引述授权经销商 GoEngineer 2026-09-04 FAQ 及 SOLIDWORKS 官方 wiki）。
-- 核心实证与边界：官方商店明确 Blue Tokens 年包定价为 25,000 Tokens 每年 \$1,250（不含本地税，折合 \$0.05/Token），12 个月未使用即作废且默认自动续费、不支持下单后撤销退款，公有云直购仅覆盖 25 个国家/地区；2026 CMD 给出 2029 年总营收超 €8B、Non-IFRS 稀释 EPS 达 €1.80（按固定汇率计双位数增长）及 Virtual Companions 在 Q3 2026 装机基数启用率达 12%–14% 的披露。缺口方面，GlobeNewswire 发布的 2026-11-17 CMD 完整新闻稿（返回 403 Forbidden）、3ds.com 对应新闻路径（404）及 2026-11-18 网播回放逐字稿均未取回全文，solidworks.com/solution/ai-tokens 直连超时；同时达索官方尚未公布 CMD 新用量模型覆盖的具体产品清单、正式生效日期及 SOLIDWORKS 各 AI Skill 的精确 Token 消耗价目表。
+- 实证与边界：官方商店明确 Blue Tokens 年包定价为 25,000 Tokens 每年 \$1,250（不含本地税，折合 \$0.05/Token），12 个月未使用即作废且默认自动续费、不支持下单后撤销退款，公有云直购仅覆盖 25 个国家/地区；2026 CMD 给出 2029 年总营收超 €8B、Non-IFRS 稀释 EPS 达 €1.80（按固定汇率计双位数增长）及 Virtual Companions 在 Q3 2026 装机基数启用率达 12%–14% 的披露。缺口方面，GlobeNewswire 发布的 2026-11-17 CMD 完整新闻稿（返回 403 Forbidden）、3ds.com 对应新闻路径（404）及 2026-11-18 网播回放逐字稿均未取回全文，solidworks.com/solution/ai-tokens 直连超时；同时达索官方尚未公布 CMD 新用量模型覆盖的具体产品清单、正式生效日期及 SOLIDWORKS 各 AI Skill 的精确 Token 消耗价目表。
 
 > 口径与利益披露：Blue Tokens 定价与消耗规则采信 Dassault Systèmes 官方商业条款；CMD 战略目标与产品细则来自第三方商业博客 SolidBoris 对官方新闻稿的现场引述，该站点同时向读者推销基于区块链时间戳的 CAD 版权存证插件 BORIS for SOLIDWORKS，其关于云端数据风险与本地存证必要性的建议存在明确商业导流立场。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 - 2026 Capital Markets Day 战略与财务锚点（2026-11-17）：据 [SolidBoris](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing) 引述的达索系统 CMD 新闻稿与 CFO Rouven Bergmann 口径，公司设定 2029 年总营收超过 €8B、Non-IFRS 稀释 EPS 达到 €1.80 的目标，对应固定汇率下的双位数营收与 EPS 增长；当前订阅收入已占经常性收入的 50%，订阅 ARR 增速超过整体 ARR 增速的 2 倍。CEO Pascal Daloz 将 AI 战略锚定在去年推出的 3D UNIV+RSES 与智能体化 3DEXPERIENCE 平台（AI-native Generation 7 方案），并强调工业场景对精确度的刚性要求（"In industry, almost right is wrong"）。管理层在 Q3 2026 财报电话会披露，Virtual Companions 在已安装用户基数中的启用率为 12%–14%，未来将在保留现有席位许可（Seat-based licensing）的基础上叠加按工作量与交付价值计价的用量模型（本次大会未宣布任何 SOLIDWORKS 席位涨价或新产品发布）。
 
@@ -55,7 +55,7 @@ origin_domain: "other"
 | 数据与运行依赖 | 本地运行为主 | 需 2026 SP3.2+ 与 3DEXPERIENCE 连通；高阶技能需数据上云 | 深度绑定云端 3DEXPERIENCE 与智能体化平台 |
 | 公开透明度 | 现行标准合同 | 公开年包单价与 3 档分类；无单次 Skill 明细价目表 | 仅披露 2029 财务目标（>€8B 营收）；产品范围/费率/上线日未披露 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Dassault Systèmes 将 2026 CMD 的增长叙事押注在「席位保留 + 租户级共享 Token 包」的渐进式计量扩张上，商业设计高度偏向卖方锁定（12 个月过期作废、默认自动续费、不可退订且不公布单次 Skill 精确价目表，迫使采购方通过内部试跑自行校准预算）；在技术与采纳路径上，高耗 Token 的复杂生成式技能（大型装配体、完整出图）倒逼设计文件向 3DEXPERIENCE 公有云迁移，工业客户未来 12–24 个月的真实摩擦点将集中在租户共享池权限治理、云端停机窗口影响及「不训练客户数据」口头承诺的合同落地上，同时需持续跟踪其与 Siemens AG（2026-11 战略入股 Xometry 嵌入 NX 实时报价）、PTC 及 Autodesk 在智能体与云端生态上的商业化节奏差异。
 

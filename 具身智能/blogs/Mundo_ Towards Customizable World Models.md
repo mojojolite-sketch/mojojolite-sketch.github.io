@@ -36,18 +36,18 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.8 · Figure 6. Rendering quality improves with reconstruction quality. Each point renders…](assets/auto_pdf_91b8b066_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### Mundo 是什么（核心定义）
+### Mundo 是什么（定义）
 
-- ==核心定义==：Mundo 是由南洋理工大学 [MMLab@NTU（S-Lab）](../entities/labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) 与 [大晓机器人（ACE Robotics）](../entities/companies/%E5%A4%A7%E6%99%93%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88ACE%20Robotics%EF%BC%89.md) 等机构联合推出的可定制世界模型（arXiv:2611.37932，Apache-2.0 开源），通过「可执行 JSON 场景程序 + 语义类别代理帧」两层显式接口，将隐式视频世界模型拆解为「VLM 智能体重建 3D 代理 → MuJoCo 计算刚体物理状态 → 微调视频扩散模型结合参考视角渲染外观」，实现物理参数可控且保持场景外观一致的视频与仿真生成。
+- ==定义==：Mundo 是由南洋理工大学 [MMLab@NTU（S-Lab）](../entities/labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) 与 [大晓机器人（ACE Robotics）](../entities/companies/%E5%A4%A7%E6%99%93%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88ACE%20Robotics%EF%BC%89.md) 等机构联合推出的可定制世界模型（arXiv:2611.37932，Apache-2.0 开源），通过「可执行 JSON 场景程序 + 语义类别代理帧」两层显式接口，将隐式视频世界模型拆解为「VLM 智能体重建 3D 代理 → MuJoCo 计算刚体物理状态 → 微调视频扩散模型结合参考视角渲染外观」，实现物理参数可控且保持场景外观一致的视频与仿真生成。
 
 ### 背景归属与利益披露
 
 - 发布主体与作者归属：论文共 15 位作者，第一作者 [Yihang Luo](../entities/people/Yihang%20Luo.md) 领衔 NTU S-Lab 团队（含 [Xingang Pan](../entities/people/Xingang%20Pan.md)、[Chen Change Loy](../entities/people/Chen%20Change%20Loy.md)），联合帝国理工（Shangchen Zhou）、牛津大学（Yushi Lan）及大晓机器人 7 位研究员（含董事长王晓刚（Xiaogang Wang））。项目于 2026-10-23 发布项目页与 Hugging Face 技术博客，2026-11-30 在 GitHub（Luo-Yihang/Mundo，426 Stars）开源推理代码与权重（依赖 [MiniMax](../entities/companies/MiniMax.md) H3 Ref2VA、Pi3X、SAM 3、Boxer 及 Codex CLI / Claude Code）。
 - 场景与利益披露：大晓机器人正处于商用闭环验证与融资推广窗口，且在其酒店洗衣宣传方案（关联《[大晓机器人酒店洗衣双脑协同方案](../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A5%E7%AE%A1%E9%85%92%E5%BA%97%E6%B4%97%E8%A1%A3%EF%BC%81%E5%8F%8C%E8%84%91%E5%8D%8F%E5%90%8C%2BRSI%EF%BC%8C%E9%A1%B6%E7%BA%A7Astra%E9%A9%BE%E9%A9%B6%E5%91%98%E6%9D%A5%E4%BA%86.md)》）中以 Mundo 作稀疏照片冷启动底座；本工作台对照论文正文 5 张定量表及 Appendix G 原文局限性，严格区分已验证的离线刚体渲染指标与真实机器人部署能力。
 
-### 核心实证与边界
+### 实证与边界
 
-- 核心实证结果（覆盖 5/5 论文定量主表与消融表）：3D 代理重建在 CA-1M（10/10 场景）达 F1@25 51.3±0.6（超越 Boxer 41.0），改用 Pi3X 纯 RGB 估计深度仍达 49.8±0.1；相机控制视频生成在 ScanNet++（10 场景 9 视角）达 PSNR 15.91 / FID 63.3、在 Tanks & Temples（10 场景 8 视角）达 PSNR 15.41 / FID 54.0；物理交互视频在 20/20 自定义场景达轨迹 IoU 0.83（位移误差 12.7 像素，高于 Wan2.2-Fun A14B 的 0.78 与 Code Video Model 的 0.57）。
+- 实证结果（覆盖 5/5 论文定量主表与消融表）：3D 代理重建在 CA-1M（10/10 场景）达 F1@25 51.3±0.6（超越 Boxer 41.0），改用 Pi3X 纯 RGB 估计深度仍达 49.8±0.1；相机控制视频生成在 ScanNet++（10 场景 9 视角）达 PSNR 15.91 / FID 63.3、在 Tanks & Temples（10 场景 8 视角）达 PSNR 15.41 / FID 54.0；物理交互视频在 20/20 自定义场景达轨迹 IoU 0.83（位移误差 12.7 像素，高于 Wan2.2-Fun A14B 的 0.78 与 Code Video Model 的 0.57）。
 - 实验条件与物理边界（Appendix G）：（1）20 个交互场景均由 SAM 2 跟踪与 Qwen3-VL-32B 评判（0/20 场景接入实体机器人真机闭环成功率定量对比）；（2）仅支持刚体仿真，无法建模布料、流体等柔性形变体；（3）质量、摩擦系数与恢复系数由 VLM 代理预设（未从观测视频反演）；（4）无长时记忆机制，且单场景重建需数十分钟、8 张 A100 渲染 124 帧（640x480）约需 2 分钟。
 
 ### 一、两层显式接口与三段式系统流水线
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 2. 代码驱动物理仿真（Code-Driven Physical Simulation）：场景保存为可读 JSON 场景程序（记录类别、定向框、质量、摩擦、恢复系数与时间轴事件如初速度、外力或重力事件，例如 0.3s 切至月球重力、2.0s 切回 -9.81 m/s^2）。仅相机漫游时保持静止框即可；发生物理接触的物体则升级为基元组合、SAM 3D 资产或机器人 URDF（如 Unitree G1 / 四足 / 机械臂），编译为 MuJoCo 刚体模型计算物理轨迹。
 3. 代理帧条件视频渲染（Proxy-Conditioned Video Rendering）：将 MuJoCo 状态按 16 种固定类别调色板（Table 6，不渲染光照与实例区分，如 ground `#707070`、wall `#A9B6C6`、human `#F39442`）光栅化为平涂代理视频。渲染器冻结 MiniMax H3 Ref2VA 主干，在全部 Transformer 块的注意力与 MLP 层训练 rank-128 LoRA（56 张 NVIDIA A100 4 路张量并行、4 步梯度累积、有效 batch 56、AdamW lr=5e-5、流匹配目标训练 3,000 步）。训练集含约 40K 组「真视频 + 代理视频 + 最多 12 个上下文视角 + Qwen3-VL-8B 文本描述」，混合 ARKitScenes、ADT、Argoverse、HOT3D、DexYCB、Objectron、GTA V 与 ProcTHOR 八大来源（124 帧、640x480）。推理阶段 32 步去噪无 CFG，8 张 A100 上生成 124 帧约需 2 分钟；长镜头采用重叠 34 帧、每次推进 90 帧的滑动窗口拼接（演示最长 1,114 帧街道与 574 帧跨室内外长镜头）。
 
-### 二、定量基准、消融实验与核心瓶颈（本工作台核查）
+### 二、定量基准、消融实验与瓶颈（本工作台核查）
 
 本工作台核对论文 Tables 1–5 及 Table 7 全部实验数据：
 
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 对照 Appendix G 与《[大晓机器人酒店洗衣双脑协同方案](../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A5%E7%AE%A1%E9%85%92%E5%BA%97%E6%B4%97%E8%A1%A3%EF%BC%81%E5%8F%8C%E8%84%91%E5%8D%8F%E5%90%8C%2BRSI%EF%BC%8C%E9%A1%B6%E7%BA%A7Astra%E9%A9%BE%E9%A9%B6%E5%91%98%E6%9D%A5%E4%BA%86.md)》可知，当前版本存在三道硬约束：（1）物理建模止步于刚体（Appendix G 明确承认布料与流体尚难建模，无法直接支撑柔性衣物展开/折叠高保真仿真）；（2）小物体重建易留浮点且渲染器在灵巧手精细操作时易幻觉；（3）上游 GPT-6 Astra 重建耗时数十分钟且 8 卡 A100 渲染耗时 2 分钟，仅适合离线仿真资产合成、多具身策略对比与 4D 稠密轨迹数据生成（Fig. 15/17），无法直接用于在线真机高频闭环规划。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Mundo 在技术路线上的核心贡献是验证了「用可读 JSON 场景程序 + 语义代理帧作为窄接口，把 VLM 空间推理、MuJoCo 显式物理与视频扩散外观渲染解耦」的可行性（且证明上游 Agent 从 GPT-5.6 Sol 升级到 GPT-6 Astra 能直接带动下游渲染 PSNR 从 14.70 dB 升至 16.65 dB）；但将其直接等同于可支撑酒店洗衣或工业灵巧装配的在线世界模型存在显著越界——在解决「刚体假设外延至柔性体/可形变物体」、「物理参数从视频反演（替代 VLM 猜值）」以及「分钟级渲染延迟蒸馏至交互级帧率」之前，Mundo 的真实工程定位是高保真离线 Real-to-Sim 合成数据引擎与跨构型（人形/四足/机械臂）预演沙盒。
 

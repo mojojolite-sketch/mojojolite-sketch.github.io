@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083) · 固定材料版本 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083@1` · [一手原站](https://bycrux.com/insights/robotics-data-is-a-broken-business)
 
-- ==Eidon AI 停摆复盘是什么（核心定义）==：去中心化具身数采公司 Eidon AI 在运营两年多后于 2026-09-22 宣布停摆并开源全部资产，其联合创始人 Sam Padilla 的复盘指出纯第三方独立售卖原始具身采集数据难以跑通商业模式。该模式面临三重结构性约束：全球付得起百万美元级数据合同的前沿实验室大客户仅约 20 家、穿戴硬件制造与跨国运维及非标重定向格式定制持续吞噬毛利、客户真机车队商业部署后自动回流高价值同分布长尾数据将替代第三方外包数采。
+- ==Eidon AI 停摆复盘是什么（定义）==：去中心化具身数采公司 Eidon AI 在运营两年多后于 2026-09-22 宣布停摆并开源全部资产，其联合创始人 Sam Padilla 的复盘指出纯第三方独立售卖原始具身采集数据难以跑通商业模式。该模式面临三重结构性约束：全球付得起百万美元级数据合同的前沿实验室大客户仅约 20 家、穿戴硬件制造与跨国运维及非标重定向格式定制持续吞噬毛利、客户真机车队商业部署后自动回流高价值同分布长尾数据将替代第三方外包数采。
 - 背景与归属：场景与利益相关标注：本文作者 Sam Padilla（`@theSamPadilla`，前 Google Cloud Web3 创始团队成员）与前 DeepMind 研究员 Peter Toth（CEO）联合创立 Eidon AI（曾获 Framework Ventures 领投、cyber·Fund 参投 350 万美元种子轮），在 2026-09-22 官号 `@eidon_ai` 关停公司并开源全部数据后撰写本复盘，46 天后发布续篇《[The State of Robotics Data In 2027](The%20State%20of%20Robotics%20Data%20In%202027.md)》，此后转型创立应用级 AI 与数据撮合公司 By Crux（`bycrux.com`）。相比仍在融资路演的在业数采创始人（如 PrismaX 等 DePIN 数采项目），其停摆后复盘脱离了募资吹捧激励，属于可信度极高的「负面证伪一手史料」。
-- 核心实证与边界：Eidon AI 于 2024 年起步多模态数据、2025 年初转向机器人领域（构建全身臂追踪 + 第一视角视频平台及初代 Eidon hand），关停时将全量采集的 1,270+ 小时配对家庭第一视角视频与 7 点上肢 IMU 追踪数据集（`eidon-ai/tracker-pov` 与 `eidon-ai/tracker-pov-imu`）以 CC-BY-4.0 协议开源至 Hugging Face。证据边界在于：该案例直接证伪的是「低精度众包穿戴原始数据掮客」商业路径，仍需与「高精力控工业遥操作硬件/高良率传感同步工具链/中立物理仿真评测体系」的技术壁垒区分开来。
+- 实证与边界：Eidon AI 于 2024 年起步多模态数据、2025 年初转向机器人领域（构建全身臂追踪 + 第一视角视频平台及初代 Eidon hand），关停时将全量采集的 1,270+ 小时配对家庭第一视角视频与 7 点上肢 IMU 追踪数据集（`eidon-ai/tracker-pov` 与 `eidon-ai/tracker-pov-imu`）以 CC-BY-4.0 协议开源至 Hugging Face。证据边界在于：该案例直接证伪的是「低精度众包穿戴原始数据掮客」商业路径，仍需与「高精力控工业遥操作硬件/高良率传感同步工具链/中立物理仿真评测体系」的技术壁垒区分开来。
 
-### 一、 工程与商业账本拆解：为什么 Eidon AI 采了 >1,270 小时真机家庭数据仍选择停摆？
+### 一、工程与商业账本拆解：为什么 Eidon AI 采了 >1,270 小时真机家庭数据仍选择停摆？
 
 1. 硬件与众包采集管线还原（Crowdsourced Capture Pipeline：头戴第一视角 + 7 点上肢 IMU 穿戴套件与初代 Eidon hand）
    - Eidon AI（法人 Solidic Labs Inc.，Co-founder & Head of Product 为 Sam Padilla，CEO 为前 DeepMind 研究员 Peter Toth，Seed Backing 获 Framework Ventures 领投、cyber·Fund 参投 \$3.5M）2025 年初由早期多模态数据转型切入机器人赛道，构建全臂追踪、第一视角视频平台及初代 Eidon hand，试图用去中心化众包激励网络解决具身智能的物理交互数据匮乏：向全球家庭贡献者寄送自研头戴式第一视角相机、追踪手套与 7 点上肢惯性测量单元（7-Point IMU Harness），采集做饭、清洁、叠衣等非结构化家务操作；
@@ -45,7 +45,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | 边际交付成本 | 纯软件分发，一次构建多客复用 | 重物理摩擦（硬件制造、寄送损耗、标定漂移清洗） | 前期重资产自采，后期靠部署车队（Fleet Flywheel）零边际回流 |
 | 终局生命周期 | 随企业持续后训练（Continual Post-Training）长期存在 | 临时拐杖（Safety Drivers），车队起量后即被抛弃 | 数据飞轮随商业工位扩张呈复利正反馈 |
 
-### 核心观点
+### 观点
 - ==观点==：Sam Padilla 与 `@eidon_ai` 对 Eidon AI 关停的复盘精准印证了本工作台「概念历程五步」对早期错误路径的否定——脱离特定执行器闭环与下游部署场景、单纯靠众包卖「非标穿戴原始视频/IMU 小时数」的独立具身数据掮客模式在单位经济模型上不成立；具身数据层的真正生存空间仅存在于两处：一是具备高良率硬件同步壁垒的新一代传感硬件与中立物理评测工具链（参见 [Maxinsights《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 与 [micro1 评测](micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)），二是稀缺商业现场准入网络与绑定高复用末端硬件的闭环部署数据回流。
 
 ---

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Khoury College of Computer Sciences, Northeastern University
+- 定位与说明：Khoury College of Computer Sciences, Northeastern University
 - 关联账号与官方入口：
   - Official Site（Northeastern University Khoury College）：[机构／作者主页](https://www.khoury.northeastern.edu/) · 登记对象 `digest-publisher-0a7d0dfad4d3e238203c7e6b` — Khoury College of Computer Sciences, Northeastern University
 
@@ -23,7 +23,7 @@
   > Let’s say you have a software engineer or AI researcher and you pay them \$500,000 a year. We do that all the time. That \$500,000 engineer, at the end of the year, I’m going to ask them, how much did you spend in tokens? — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,9 +26,9 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/2e0f45025e2305e75d306bca54ad0da80c3cacf5c7aaa64b08f6e7ec18298904) · 固定材料版本 `digest-material-2e0f45025e2305e75d306bca54ad0da80c3cacf5c7aaa64b08f6e7ec18298904@1` · [一手原站](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy)
 
-## 核心观点
+## 观点
 - ==观点==：==Mercor 以 200 亿美元估值完成 7.5 亿美元 D 轮融资，业务重心从人才撮合拓展至企业 Agent 评测、后训练数据与 RL 模拟环境==。
-- ==核心定义==：==高价值人类智能网络指组织律师、医生、工程师等专家输出企业隐性工作流语料，弥补模型落地时的上下文缺口==。
+- ==定义==：==高价值人类智能网络指组织律师、医生、工程师等专家输出企业隐性工作流语料，弥补模型落地时的上下文缺口==。
 - 背景与归属：Mercor 官方博客（CEO Brendan Foody，2026-11-10），利益披露：融资官宣稿存在估值叙事放大与生态资本绑定。
 
 ## 融资结构与战略资本背书

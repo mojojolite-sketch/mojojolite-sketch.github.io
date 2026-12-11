@@ -30,15 +30,15 @@ origin_domain: "sec"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Guardant Health（NASDAQ: GH）及其 Shield / Reveal Ultra 是什么（核心定义）==：Guardant Health 是以循环肿瘤 DNA（ctDNA）液体活检为核心的肿瘤诊断与筛查企业，由 Helmy Eltoukhy 与 AmirAli Talasaz 联合创立（Co-CEOs，SEC CIK 0001576280），业务横跨晚期伴随诊断（Guardant360）、术后微小残留病灶监测（Guardant Reveal / Reveal Ultra MRD）及血液结直肠癌早筛（Shield），其核心物理与生物学约束在于消化道癌前病变尚未穿透上皮基底膜（lamina propria）前向血液释放极少 ctDNA，从而限制了纯血检对癌前病变与 I 期早癌的检出上限。
 - 背景与归属：本文核心事实直接来自 Guardant Health 提交美国证券交易委员会的 [2026Q3 Form 10-Q](https://www.sec.gov/edgar/browse/?CIK=0001576280)（2026 年 11 月 5 日提交）、[2026Q3 财报公告与投资者演示](https://investors.guardanthealth.com/)（2026 年 11 月 4 日）、[ECLIPSE 临床试验论文](https://doi.org/10.1056/NEJMoa2304714)（NEJM 2024，Chung et al.，FDA PMA P230043）以及 [Cologuard Plus BLUE-C 临床试验论文](https://doi.org/10.1056/NEJMoa2310336)（NEJM 2024，Imperiale et al.）。
-- 核心实证与边界：2026Q3 公司总营收 \$360,975k（同比增长 +36.1%，环比 +7.7%），其中 Shield 筛查业务季度检测量达 83,000 例（+246% YoY）、单检 COGS 从 Q2 的 \$410 降至 \$330（-19.5% QoQ），但 GAAP 营业亏损仍达 \$(132,765)k、自由现金流（FCF）为 \$(37,000)k；临床端 ECLIPSE 试验显示 Shield 结直肠癌（CRC）总体灵敏度为 83.1%，但 I 期 CRC 仅 55%–65%，进展期腺瘤（Advanced Adenomas，AA）仅 13.2%（特异性 89.6%，对应 10.4% 假阳性率）。主要未决边界包括：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液 ctDNA 检测（Shield）的具体推荐等级尚未公布，且 Guardant 就 TwinStrand Biosciences 双链测序专利 6% 持续提成判决向联邦巡回上诉法院（Federal Circuit，Case No. 26-2377）提起的上诉尚未落定。
+- 实证与边界：2026Q3 公司总营收 \$360,975k（同比增长 +36.1%，环比 +7.7%），其中 Shield 筛查业务季度检测量达 83,000 例（+246% YoY）、单检 COGS 从 Q2 的 \$410 降至 \$330（-19.5% QoQ），但 GAAP 营业亏损仍达 \$(132,765)k、自由现金流（FCF）为 \$(37,000)k；临床端 ECLIPSE 试验显示 Shield 结直肠癌（CRC）总体灵敏度为 83.1%，但 I 期 CRC 仅 55%–65%，进展期腺瘤（Advanced Adenomas，AA）仅 13.2%（特异性 89.6%，对应 10.4% 假阳性率）。主要未决边界包括：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液 ctDNA 检测（Shield）的具体推荐等级尚未公布，且 Guardant 就 TwinStrand Biosciences 双链测序专利 6% 持续提成判决向联邦巡回上诉法院（Federal Circuit，Case No. 26-2377）提起的上诉尚未落定。
 
 > 口径与利益披露：SEC Form 10-Q 与财报电话会属于上市公司法定披露及管理层投资者关系口径，前瞻指引（如 2027 年筛查分部现金流转正与 2028 年全公司 FCF 转正、2028Q4 单检成本降至 \$200）依赖销量爬坡与医保覆盖假设；ECLIPSE 与 BLUE-C 试验分别由对应产品方资助开展。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 2026Q3 与前九个月（9M2026）财务拆解与自由现金流路径
 
@@ -100,7 +100,7 @@ origin_domain: "sec"
 | FDA 与 CMS 医保状态 | FDA PMA 2024 年 7 月获批；CMS ADLT \$1,495（每 3 年）；USPSTF 待定 | FDA PMA 2024 年 10 月获批；CMS ADLT \$592（旧版 \$509）；USPSTF Grade A | 2026 年 1 月递交 FDA PMA（9 月专家组 7–2）；NHS-Galleri 未达 III–IV 期主要终点；\$949 自费 | ACA 全额覆盖（USPSTF Grade A，每 10 年） |
 | 商业化规模（Q3 2026） | 83,000 例/季（营收 \$67.6M，+180% YoY） | >1.2M 例/季（Abbott 于 2026 年 3 月收购 Exact Sciences；Q3 癌症诊断营收 \$968M） | 累计商业检测 100k+ 例；待 FDA PMA 终审 | 美国年均约 1,500 万例 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Guardant Health 的基本面定价权分化于两条截然不同的临床与财务曲线：Shield 血液早筛受制于癌前病变不上血的生理天花板（AA 灵敏度 13.2%、I 期 55%–65%），其商业天花板取决于 USPSTF 指南能否赋予足够合规增量以覆盖拒绝肠镜/粪检的边际人群，且单检实现 ASP（\$815）能否向 \$1,495 ADLT 靠拢并在 2028 年将 COGS 压至 \$200 以下；而在确定性更高的 MRD 战场，公司通过 Reveal Ultra（<1 ppm WGS）纠正早期组织非依赖路线的灵敏度劣势，但短期仍需消化 MolDx 12–18 个月的医保报销滞后期以及 TwinStrand \$245.2M+ 专利终审判决与 6% 持续提成对现金流与 2028 年 FCF 转正目标的压制。
 

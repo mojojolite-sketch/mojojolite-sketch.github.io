@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==柏拉图表征定理与好视角 LeJEPA（Proving and Improving the Platonic Representation Hypothesis with JEPAs）是什么（核心定义）==：Randall Balestriero 与 Yann LeCun 将柏拉图表征假说（Platonic Representation Hypothesis, PRH）证明为有限世界状态下的数学定理（Platonic Representation Theorem），即多个独立模态的联合嵌入预测架构（JEPA）只要在同一世界状态的两次独立观测（Good Views）上构造正样本对并用各向同性高斯正则（SIGReg）防坍塌，其白化表征必收敛至仅差一个正交旋转（Orthogonal Procrustes Rotation）的同一马尔可夫算子谱特征空间；同时证明自回归 Next-Token Prediction 等价于单文档局部切片（Bad Views）的 JEPA，因特征维度被单模态措辞与句法干扰项（Nuisance）占据而只能靠万亿级 Token 规模缓慢向视觉表征对齐。
 - 背景与归属：一手材料为布朗大学（Brown University）计算机科学助理教授 Randall Balestriero（前 Meta FAIR 博士后）与纽约大学（New York University, NYU）教授、AMI Labs 联合创始人兼执行董事长 Yann LeCun 于 2026 年 10 月 29 日联合发布的预印本论文（[arXiv:2610.39302](https://arxiv.org/abs/2610.39302)）及开源复现仓（[galilai-group/prh-proof](https://github.com/galilai-group/prh-proof)）。全部 345 次训练登记于 `paper/runs.csv`（含抢占重排累计约 5,500 GPU-hours），训练生命周期基于 `stable-pretraining`（revision `ab836bf699a2be712dfcf980a5eb70d36391e876`）。两位作者均隶属于聚焦 JEPA 世界模型路线的商业创企 AMI Labs。
-- 核心实证与边界：在 `UCSC-VLAA/Recap-DataComp-1B`（940M 张网页图像的文本描述，共 4,627 个分片文件、492 GB 文本）上训练的 109M 参数好视角文本 LeJEPA（BERT-B + SIGReg，上下文窗口 64 tokens），在 WIT-1024 上与冻结 DINOv2 ViT-B（CLS）的 10-NN 互近邻（Mutual 10-NN）对齐 3 种子均值达 0.184（seed 0/1/2 分别为 0.191 / 0.181 / 0.179），高于 Qwen2.5-72B（0.154）、Llama-3-70B（0.151）及 CLIP text 编码器；在相同语料上达到同水准对齐仅需 21.6M 样本（2.77B tokens），样本效率为 Next-Token Prediction（900M 样本、38.52B tokens，WIT 0.111）的 42 倍（Token 效率约 14 倍）。仅通过单个正交旋转即可将独立训练的图像与文本编码器组合为图像描述器（COCO CIDEr 达 0.838）；在无配对样本（Pair-Free，采用 Schnaus 等人基于 `pylibmgm 1.1.2` 的方法）ImageNet-100 上零样本 Top-5 准确率达 64 %（对比 8B 参数以内语言模型最高 56 %）。边界与未解缺口包括：（1）940M 规模文本训练的 Good Views 依赖 LLaVA-LLaMA-3 视觉重述（recaption）与 alt-text 配对，在 2.24M 图像文本源消融中，无视觉锚点的纯文本改写（alt-text + Qwen2.5-7B-Instruct 同义改写）WIT 对齐仅得 0.058–0.061（单句遮盖 bad views 为 0.054–0.056），大幅落后于含 LLaVA 视觉描述的三文本混合组（0.095–0.115）；（2）长程文本训练存在显著超参脆弱性，Flickr30k 消融中提高 SIGReg 权重（`lamb` = 0.05 或 0.1）或撤除梯度裁剪（`--clip 1.0`）会引发多组完整坍塌（R@1 跌至 0.000–0.001），且 940M 第 4 组种子因每卡 batch 缩放导致有效 SIGReg 权重翻倍至 0.02，WIT 得分骤降至 0.121（对应 `clip-b` 对齐亦由 0.215 降至 0.145）；（3）模型最大输入长度限于 64 tokens，论文与仓库均未提供通用推理、长上下文或指令遵循评测。
+- 实证与边界：在 `UCSC-VLAA/Recap-DataComp-1B`（940M 张网页图像的文本描述，共 4,627 个分片文件、492 GB 文本）上训练的 109M 参数好视角文本 LeJEPA（BERT-B + SIGReg，上下文窗口 64 tokens），在 WIT-1024 上与冻结 DINOv2 ViT-B（CLS）的 10-NN 互近邻（Mutual 10-NN）对齐 3 种子均值达 0.184（seed 0/1/2 分别为 0.191 / 0.181 / 0.179），高于 Qwen2.5-72B（0.154）、Llama-3-70B（0.151）及 CLIP text 编码器；在相同语料上达到同水准对齐仅需 21.6M 样本（2.77B tokens），样本效率为 Next-Token Prediction（900M 样本、38.52B tokens，WIT 0.111）的 42 倍（Token 效率约 14 倍）。仅通过单个正交旋转即可将独立训练的图像与文本编码器组合为图像描述器（COCO CIDEr 达 0.838）；在无配对样本（Pair-Free，采用 Schnaus 等人基于 `pylibmgm 1.1.2` 的方法）ImageNet-100 上零样本 Top-5 准确率达 64 %（对比 8B 参数以内语言模型最高 56 %）。边界与未解缺口包括：（1）940M 规模文本训练的 Good Views 依赖 LLaVA-LLaMA-3 视觉重述（recaption）与 alt-text 配对，在 2.24M 图像文本源消融中，无视觉锚点的纯文本改写（alt-text + Qwen2.5-7B-Instruct 同义改写）WIT 对齐仅得 0.058–0.061（单句遮盖 bad views 为 0.054–0.056），大幅落后于含 LLaVA 视觉描述的三文本混合组（0.095–0.115）；（2）长程文本训练存在显著超参脆弱性，Flickr30k 消融中提高 SIGReg 权重（`lamb` = 0.05 或 0.1）或撤除梯度裁剪（`--clip 1.0`）会引发多组完整坍塌（R@1 跌至 0.000–0.001），且 940M 第 4 组种子因每卡 batch 缩放导致有效 SIGReg 权重翻倍至 0.02，WIT 得分骤降至 0.121（对应 `clip-b` 对齐亦由 0.215 降至 0.145）；（3）模型最大输入长度限于 64 tokens，论文与仓库均未提供通用推理、长上下文或指令遵循评测。
 
 > 口径与利益披露：本导读事实与数据全部取自 Randall Balestriero 与 Yann LeCun 公开的一手预印本（arXiv:2610.39302）及官方实验代码仓（galilai-group/prh-proof）；Yann LeCun 兼任 AMI Labs 执行董事长，Randall Balestriero 兼任 AMI Labs 研究员，该团队长期主张以 JEPA 非生成式世界表征替代自回归大语言模型路径，读数时需纳入技术路线竞争利益背景。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 数学证明链条：从经验假说到 Platonic Representation Theorem
 
@@ -79,7 +79,7 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 | Qwen2.5-0.5B (NTP) | 0.5B | 18T tokens | 0.102 | 0.318 | 0.135 | 0.100 | 0.240 |
 | CLIP Text Encoder | — | 400M 图文对 (对比学习) | — | — | 0.151 | — | 0.489 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，这篇论文的真正贡献在于用马尔可夫算子谱理论精确拆解了自回归 Next-Token Prediction 在跨模态世界建模中的结构性低效（单文档局部切片将超过半数表示维度浪费在句法与措辞干扰项上，被迫以 42 倍样本量和百倍参数量硬换表征对齐），同时以公开实验代码验证了正样本视角质量决定多模态几何收敛上限；但该方案目前仍未跨过两道工程门槛——其 940M 规模的好视角实质上依赖 LLaVA 视觉重述模型注入的跨模态先验（纯文本改写消融效果接近失效），且受限于 64 tokens 短上下文与对 SIGReg 权重/梯度裁剪的极高坍塌敏感度，短期内尚无法直接取代具备长程推理与指令遵循能力的自回归大模型底座。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：美国众议院金融服务委员会官网
+- 定位与说明：美国众议院金融服务委员会官网
 - 关联账号与官方入口：
   - Official Site（U.S. House Committee on Financial Services）：[机构／作者主页](https://financialservices.house.gov/) · 登记对象 `digest-publisher-9a24fec8b4585711bcfa14fa` — 美国众议院金融服务委员会官网
 
@@ -25,7 +25,7 @@
   > SOURCE: https://democrats-financialservices.house.gov/uploadedfiles/6.22\_hfsc\_gs.report\_hmsmeetbp.irm.nlrf.pdf Table of Contents I. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

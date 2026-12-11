@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Omarchy 官方手册
+- 定位与说明：Omarchy 官方手册
 - 关联账号与官方入口：
   - Official Site（Omarchy）：[机构／作者主页](https://omarchy.org/) · 登记对象 `digest-publisher-e1a2ea2c71abe9c151d4feb5` — Omarchy 官方手册
 
@@ -38,7 +38,7 @@
   > Omarchy includes launchers for the coding agents below without choosing a default for you. Run a command to install its CLI on first use, then authenticate when prompted. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

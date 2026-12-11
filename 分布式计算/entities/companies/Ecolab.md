@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electronics (\$1.8B) 与 CoolIT Systems (\$4.75B)，2026Q3 Global High Tech 有机增长 +63%
+- 定位与说明：旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electronics (\$1.8B) 与 CoolIT Systems (\$4.75B)，2026Q3 Global High Tech 有机增长 +63%
 - 关联账号与官方入口：
   - Official IR / SEC Filings（Ecolab (NYSE: ECL)）：[机构／作者主页](https://www.ecolab.com/investors) · 登记对象 `digest-publisher-dfa93c1360d40fc948260530` — 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electronics (\$1.8B) 与 CoolIT Systems (\$4.75B)，2026Q3 Global High Tech 有机增长 +63%
 
@@ -37,7 +37,7 @@
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
 

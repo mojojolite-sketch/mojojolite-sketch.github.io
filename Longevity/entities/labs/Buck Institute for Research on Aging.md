@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Independent biomedical research institute focused on aging and chronic inflammation
+- 定位与说明：Independent biomedical research institute focused on aging and chronic inflammation
 - 关联账号与官方入口：
   - Official Research Institute（Buck Institute for Research on Aging）：[机构／作者主页](https://www.buckinstitute.org/) · 登记对象 `digest-publisher-7302b6fc9d2fc60137b5e5a9` — Independent biomedical research institute focused on aging and chronic inflammation
 
@@ -45,7 +45,7 @@
   > We wish to acknowledge our colleagues at WHOOP for their feedback and support throughout the development process. — PDF p.3
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

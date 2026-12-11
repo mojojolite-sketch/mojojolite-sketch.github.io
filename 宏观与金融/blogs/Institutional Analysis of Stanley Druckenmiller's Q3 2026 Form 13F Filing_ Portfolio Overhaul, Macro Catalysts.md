@@ -25,15 +25,15 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/e96f51a2a0c2cb60d4d23e4b2add29417cc7607b6e8f3993f591b5d91092533b) · 固定材料版本 `digest-material-e96f51a2a0c2cb60d4d23e4b2add29417cc7607b6e8f3993f591b5d91092533b@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html) · [触发线索（SOPHIE Daddy Quant Blog）](https://www.sophie-ai-finance.com/articles/stanley-druckenmiller-q3-2026-13f-portfolio-overhaul)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Duquesne Family Office LLC 2026 年 Q3 Form 13F-HR 是什么（核心定义）==：美国证监会（SEC EDGAR）体系下的季度法定持仓披露原件（[Form 13F-HR 原件索引](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html)），用于逐行记录 Duquesne Family Office LLC 截至 2026-09-30 在美股公开市场持有的普通股、ADR、ETF 及交易所挂牌看涨/看跌期权名义市值，并作为与 Q2 2026 季末截面（Period Ended 2026-06-30）进行结构对比的直接定量依据。
 - 背景与归属：申报主体为 Duquesne Family Office LLC（CIK 0001536411，Form 13F File Number 028-14660，注册地址 40 West 57th Street, 25th Floor, New York, NY 10019），工作台实体锚点显示其由 Stanley Druckenmiller 创立并担任 Founder & Chairman；本次 Q3 2026 申报文件由 General Counsel Sue Meng 于 2026-11-16 签署并提交（Accession No. 0001536411-26-000011），对比基准 Q2 2026 申报由同主体于 2026-08-14 提交（Accession No. 0001536411-26-000006）。
-- 核心实证与边界：本工作台核查显示，Q3 2026 组合总条目（tableEntryTotal）由 Q2 的 95 笔缩减至 65 笔（覆盖 60 家发行人），Summary Page 总披露市值（tableValueTotal）由 \$5,210,860 thousand（逐行合计 \$5,210,856k）降至 \$4,470,866 thousand（逐行合计 \$4,470,867k，环比下降 \$739,994k 或 14.20%）；其中正股/ADR/ETF（SHARES）市值由 \$4,354,220k 小幅回落至 \$4,148,873k（-4.72%），看涨期权名义市值（Call Notional Value）由 \$856,636k 压缩至 \$321,994k（-62.41%），Put Value 两期均为 \$0k。披露边界方面，SEC Form 13F-HR 法定仅覆盖季末美股多头股票、ADR/ETF 及上市期权名义市值，不披露空头头寸、美债及利率期货、外汇/商品期货、非美本土直持股票、私募股权（如工作台锚点记录的 Stanley Druckenmiller 于 2026-10-29 参与的 Trade[XYZ] 私募股权投资），亦不包含期权行权价、到期日、权利金成本及季内建仓或清仓均价。
+- 实证与边界：本工作台核查显示，Q3 2026 组合总条目（tableEntryTotal）由 Q2 的 95 笔缩减至 65 笔（覆盖 60 家发行人），Summary Page 总披露市值（tableValueTotal）由 \$5,210,860 thousand（逐行合计 \$5,210,856k）降至 \$4,470,866 thousand（逐行合计 \$4,470,867k，环比下降 \$739,994k 或 14.20%）；其中正股/ADR/ETF（SHARES）市值由 \$4,354,220k 小幅回落至 \$4,148,873k（-4.72%），看涨期权名义市值（Call Notional Value）由 \$856,636k 压缩至 \$321,994k（-62.41%），Put Value 两期均为 \$0k。披露边界方面，SEC Form 13F-HR 法定仅覆盖季末美股多头股票、ADR/ETF 及上市期权名义市值，不披露空头头寸、美债及利率期货、外汇/商品期货、非美本土直持股票、私募股权（如工作台锚点记录的 Stanley Druckenmiller 于 2026-10-29 参与的 Trade[XYZ] 私募股权投资），亦不包含期权行权价、到期日、权利金成本及季内建仓或清仓均价。
 
 > 口径与利益披露：本解读唯一依据 SEC EDGAR 公开法定申报原件 Duquesne Family Office LLC Form 13F-HR 及工作台已验证实体关系档案；13F 申报存在季末后最多 45 天滞后（本件截至 2026-09-30、提交于 2026-11-16），仅反映申报机构管理人视角下的美国受监管多头截面，不构成实时净敞口或投资建议。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Q2→Q3 组合收口与看涨期权去杠杆
 
@@ -86,7 +86,7 @@ Q3 2026 全量 65-LINE INFOTABLE（覆盖 60 家发行人，按发行人合并�
 | 地产住宅供应链、工业基建与航天/环保 | 9 | 254,081 | 5.68% | Somnigroup (\$61,712k)、Fluor (\$34,617k)、Champion Homes (\$31,812k)、Cavco (\$31,722k) |
 | 黄金矿业、加密算力与数字资产关联 | 7 | 232,044 | 5.19% | Newmont (\$43,875k)、Barrick (\$42,891k)、Agnico Eagle (\$42,345k)、Bitdeer (\$39,668k) |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Duquesne Family Office LLC 2026 年 Q3 Form 13F-HR 体现为一次显著的衍生品降杠杆与高确定性标的聚焦（总条目从 95 笔降至 65 笔、Call 名义市值压缩 62.41% 并贡献了 72.25% 的总规模降幅，而核心正股底仓仅微调 4.72%，Natera Inc 与生物医药集群合计占公开多头组合 41.45%）；鉴于 13F 法定口径缺失空头、利率、外汇商品期货与私募股权敞口，该文件应作为观察其美股结构重心（医疗检测、存储与电商、拉美/亚洲及硬资产对冲）的季度截面锚点，而不宜直接外推其整体宏观净多空方向。
 

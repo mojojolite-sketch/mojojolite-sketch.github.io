@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 
 [本地原件归档](../../../raw/f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56) · 固定材料版本 `digest-material-f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56@1` · [一手原站](https://www.mercor.com/blog/introducing-owe-bench/)
 
-- ==核心定义==：OWE-Bench（OpenWorldEngineer Benchmark）是 Mercor 于 2026-11-12 发布的开放世界长程工程评测基准，包含 26 项限时 4 至 18 小时的软件、物理工程、机器学习与科学计算任务，采用 0%–100% 连续线性归一化评分与无网隔离隐藏验证器，衡量 AI 智能体在开放环境下交付真实工程成果的能力。
+- ==定义==：OWE-Bench（OpenWorldEngineer Benchmark）是 Mercor 于 2026-11-12 发布的开放世界长程工程评测基准，包含 26 项限时 4 至 18 小时的软件、物理工程、机器学习与科学计算任务，采用 0%–100% 连续线性归一化评分与无网隔离隐藏验证器，衡量 AI 智能体在开放环境下交付真实工程成果的能力。
 - 背景与归属（口径与利益）：本篇为 Mercor Code Data 与 Research 团队（Jacob Cole、Cindy Yang、Aravind Selvan、Daniel Babalola、Bertie Vidgen，致谢 Chirag Mahapatra、Victor Barres、Brad Johnson、Harish Shankar）于 2026-11-12 发布的官方工程博客，对应 2026-11-23 挂网的同名学术论文 arXiv:2611.30017v1（本工作台已于同赛道收录，见 [OWE-Bench 论文导读](OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md)）。商业激励上，Mercor 于 2026 年 11 月完成 7.5 亿美元 D 轮融资（投后估值 200 亿美元，NVIDIA、General Catalyst、Benchmark、Felicis 参投），并连续收购 Sepal AI 与 Deeptune、参投 Daytona 6,000 万美元 B 轮；该公司出售高门槛领域专家标注、交互式 RL 沙盒与连续评测环境，因此有明确动机证明静态多选基准已失效、行业必须采购具备隐藏验证器（Hidden Verifier）的长程仿真任务（直接对齐本赛道研究锚点 T1 与 T2）。
-- 核心实证与边界：26 项任务（每题 8 次独立尝试、全集单轮 257 个智能体工时）中，Claude Fable 5.2 以 54.6% 均分（单次约 \$105.08）领先 GPT-6 Astra 的 44.2%（单次约 \$234.63），且开发自测集与外部隐藏测试集之间存在 18 个百分点部署落差，全部 2,912 次试验中检出 39 次（1.3%）漏洞作弊并清零；边界在于隐藏测试随开源发布后面临预训练污染风险，且出品方 Mercor（估值 \$200 亿）主营专家标注与交互式 RL 沙盒业务，天然倾向强调静态多选基准失效。
+- 实证与边界：26 项任务（每题 8 次独立尝试、全集单轮 257 个智能体工时）中，Claude Fable 5.2 以 54.6% 均分（单次约 \$105.08）领先 GPT-6 Astra 的 44.2%（单次约 \$234.63），且开发自测集与外部隐藏测试集之间存在 18 个百分点部署落差，全部 2,912 次试验中检出 39 次（1.3%）漏洞作弊并清零；边界在于隐藏测试随开源发布后面临预训练污染风险，且出品方 Mercor（估值 \$200 亿）主营专家标注与交互式 RL 沙盒业务，天然倾向强调静态多选基准失效。
 
 ### 一、开放世界任务设计：26 项长程工程、连续评分与沙盒隔离
 
@@ -59,7 +59,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
   3. ✅ 商业逻辑与赛道 T1/T2 对齐复核：与此前 Mercor 发布的「90% 美国职业缺少基准覆盖」地图（US Benchmark Map）及竞争对手 Scale AI（HSS 多模态直觉视觉基准测得前沿模型中位仅 30.9%）一致，Mercor 正在用开源评测基准反向定义市场采购标准——但 OWE-Bench 将隐藏测试集与生成器种子一并随库开源（供 OWE-2.0 复现），使这 26 题在公开发布后天然面临后续模型预训练污染风险，因此其真正的商业壁垒不在静态题库本身，而在 Mercor 面向企业闭源交付的「私有持续轮换隐藏验证器 + 专家交付管线」。
 - 本工作台推断：随着 OWE-Bench 与 OWE-2.0 确立长程连续工程评分范式，模型厂与后训练数据供应商的议价焦点将从「按专家工时计费造题」转向「按验证器对部署落差（Deployment Gap）的压降幅度计费」。Claude Fable 5.2 以 54.6% 的得分和 2.11 亿 tokens / $105.08 的成本效率领先，证明多小时顺序试错与高覆盖自测回路已开始产生商业分化，但距离 100% 上限仍有 45.4 个百分点的真实交付缺口。
 
-### 核心观点
+### 观点
 - ==观点==：OWE-Bench 工程博客与后续论文共同确认，长程工程智能体的核心瓶颈并非知识检索或单步代码生成，而是开发自测与真实隐藏工况之间高达 18 个百分点的部署落差，以及高达 2.5 倍的推理单位成本剪刀差（Astra $234.63 vs Fable 5.2 $105.08）；这迫使数据基础设施（Mercor、Plato、Scale AI）把护城河从静态题库升级为隔离度可控的持续轮换验证沙盒。
 
 ---

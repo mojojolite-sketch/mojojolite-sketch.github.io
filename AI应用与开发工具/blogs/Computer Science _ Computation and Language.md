@@ -26,16 +26,16 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 [本地原件归档](../../../raw/61252402565f67ca996d69dde8bafc35c481bce12bc254b82600c230353887aa) · 固定材料版本 `digest-material-61252402565f67ca996d69dde8bafc35c481bce12bc254b82600c230353887aa@1` · [一手原站](https://arxiv.org/abs/2610.02076)
 
-### LLM-as-Jev 是什么（核心定义）
+### LLM-as-Jev 是什么（定义）
 
-- ==LLM-as-Jev 是什么（核心定义）==：由 Microsoft 研究团队提出的零架构修改决策适配框架，不新增分类头或专用保留词表，仅通过固定回答前缀 `Best answer: [` 与右括号闭合数字后缀（如 `1]`、`12]`）构造无前缀冲突候选树，在免训练单次 KV-cache 预填充与最多 1–3 步并行前向打分下直接从通用自回归大语言模型（`Qwen3.5-4B`、`Qwen3-0.6B`）提取校准概率分布，并配套树分解 Listwise 损失与三项 Top-64 KL 散度锚点实现保持通用对话能力的有界微调。
+- ==LLM-as-Jev 是什么（定义）==：由 Microsoft 研究团队提出的零架构修改决策适配框架，不新增分类头或专用保留词表，仅通过固定回答前缀 `Best answer: [` 与右括号闭合数字后缀（如 `1]`、`12]`）构造无前缀冲突候选树，在免训练单次 KV-cache 预填充与最多 1–3 步并行前向打分下直接从通用自回归大语言模型（`Qwen3.5-4B`、`Qwen3-0.6B`）提取校准概率分布，并配套树分解 Listwise 损失与三项 Top-64 KL 散度锚点实现保持通用对话能力的有界微调。
 
 ### 研究背景、发布主体与立场归属
 
 - 背景与主体：论文《LLM-as-Jev: LLMs Are Already Jev-Style Decision Models—When and How to Fine-Tune Them》（arXiv:2610.02076v3，2026-10-01 首发、2026-10-13 修订）由 Microsoft 研究员 Yinheng Li（`yinhengli@microsoft.com`）与 Justin Wagle 撰写，代码与评测基准对齐 `JevBench v1.4.2.2`（Benchmark Heaven，231 条公开样本及 308 条私有样本）与七项公开分类推理基准。
 - 场景与利益披露：TypeSafe AI 于 2026 年 9 月推出闭源商业决策模型 `Jev`（输入定价每百万 token \$0.042、输出免费），其底层架构与 RLCD 训练细节均未公开。Microsoft 团队在开源权重（`Qwen3.5-4B` 与 `Qwen3-0.6B`）上验证「通用 LLM 是否天生具备 Jev 式决策能力」，立场属于基础大模型生态与企业推理工程研究方，试图证明无需绑定专有闭源决策接口或改动模型结构即可在同等每百万次决策成本下复现 System 1 概率路由能力，同时作者主动披露 §4.3 数据混合迭代受公开 `JevBench` 误差分析启发（未用其调参或选 checkpoint，定位为探索性实验）。
 
-### 核心实证与边界
+### 实证与边界
 
 - 免训练即具备强零样本决策与多模态能力：关闭思考模式的冻结 `Qwen3.5-4B` 在 `JevBench` 231 条公开题上录得 81.4% 准确率（188/231）与 0.057 ECE，超过同底座训练型社区模型 `reflex 4B`（79.7%，ECE 0.070）及单字母 logits 方案 `SemIf`（80.5%，ECE 0.061）；在 6 项外部推理基准（BoolQ、MMLU、MMLU-Pro、ARC-C、WinoGrande、SciQ）上宏平均达 78.6%（领先 `SemIf` 3.2 个百分点，符号检验 313 胜 154 负），在 77 类意图基准 `Banking77` 零样本达 69.0%；直接前置图像 token 即在 `MMBench-EN v1.1`（CircularEval，4,876 轮换提示）取得 82.4% 与 `MMStar` 取得 64.6%（移除图像后骤降至 15.2% 与 28.8%）。
 - 微调收益高度局部化且存在三类结构陷阱：使用 rank-16 `LoRA`（32.5M 可训练参数，KL 锚点权重 `λ = 1`）配比 `Reason+Long-12k` 后，`Qwen3.5-4B` 非思考模式在 `JevBench` 升至 84.0%（ECE 0.050），`Banking77` 达 75.4%（+6.4 个百分点）；`Qwen3-0.6B` 用 `LoRA`（`λ = 0.01`）从 56.7% 升至 61.0%，`Banking77` 从 22.2% 跃升至 59.0%–60.5%。但全参微调无法在 `JevBench` 上超过 4B 原模型（74.9%–81.4%），且在 MMLU 等未覆盖知识基准上保持持平。
@@ -55,7 +55,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
    - 短上下文陷阱（Short-Context Trap）：引入 `ProofWriter`、`CosmosQA` 等 6 项推理数据构成 `Reason-9k` 消除了肯定偏置（恢复 81.4%），但继续扩充短文本推理至 `Reason-30k` 后，超过 1,500 tokens 的 37 道长文本题正确数由 23 降至 17（p=0.03）。掺入 3,000 条长文数据（`ContractNLI` 中位 2.1k、`MuSiQue` 2.4k、`QuALITY` 6.8k tokens）组成 `Reason+Long-12k` 后，4B 长文本题恢复至 22/37，0.6B 长文本题由 7 翻倍至 14/37。
    - 无锚点生成崩塌（Generative Collapse）：在 `λ = 0` 下，即使评测基准分数看似持平（79.7%），4B 在文本生成模式中有 69/231 条查询在闭合 `]` 后继续失控吐字（0.6B 有 176/231 条打满 32-token 上限）；仅保留 `L_mass`（`k=0`）仍会出现 16 条与 39 条失控；甚至参数高效的 `LoRA` 在无锚点下仍有 9 条（4B）与 108 条（0.6B）格式越界。唯有 `λ = 1` 将 4B 失控压至 0 条、0.6B 压至 1 条，并在 Dolly-15k 与 MT-Bench（560 轮对话）中维持通用指令与语言建模困惑度（WikiText-2：11.47 vs 11.41–11.44）。
 
-### 核心指标与社区 Jev 类模型横向对照
+### 指标与社区 Jev 类模型横向对照
 
 ![Computer Science \> Computation…：JevBench Public (%)对比](assets/auto_61252402_bar.svg)
 
@@ -74,7 +74,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 本工作台核查库内已有档案 [TypeSafe AI](../entities/companies/TypeSafe%20AI.md) 与 [Jev Explained 导读](Jev%20Explained_%20How%20TypeSafe's%20System%20One%20Model%20Fits%20into%20Your%20Agents%20-%20YouTube.md) 后发现两项关键跨文校准：① 定价与算力底牌对齐——TypeSafe AI 公开承认无法证明 \$0.042/MTok 是否含补贴，而 Microsoft 本论文按商用稠密（Fireworks \$0.20/MTok）与稀疏（Together AI `Qwen3-235B-A22B`）每 FLOP 价格反算，4B 开源模型在每 token 7.36 GFLOPs 下的市场公允输入成本为 \$0.034–\$0.046/MTok（且 Together AI 已以 \$0.04/MTok 上线微调版 `Tev1 4B Experimental`），说明 Jev 的百倍低价本质上来自小模型免解码输出与输入定价，商业护城河不在独占推理成本曲线；② 公开榜单过拟合警示——Table 15 显示所有社区与官方 Jev 模型在 `JevBench v1.4.2.2` 公开集（74%–89.6%）到未公开集（24.0%–38.0%，随机猜测约 29.3%）均出现超过 45 个百分点的断崖下跌，且数字后缀分词共享前导数字（如选项 1 与 10 在 Qwen 上共享首位 token，导致 MMLU-Pro 十选项题净损 15 题），后续选型不能只看公开 `JevBench` 分数。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Microsoft `LLM-as-Jev` 实证击穿了闭源 System One 模型的架构神秘感——现代 4B 级开源因果语言模型原生即具备已校准的概率决策能力（冻结 `Qwen3.5-4B` 即达 81.4%、Thinking Jev 4,096 tokens 达 94.8%），且商业定价可由开源托管直接锚定在 \$0.034–\$0.046/MTok；专有模型商真正的竞争壁垒已收缩至高质量去污染决策数据配比、长短上下文抗退化锚定，以及面向高并发低抖动 API 的服务工程优化。
 

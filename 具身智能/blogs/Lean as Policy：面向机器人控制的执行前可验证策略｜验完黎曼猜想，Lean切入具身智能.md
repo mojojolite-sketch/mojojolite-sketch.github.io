@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/6a9f0c986eb4634c9275f45627b93ea2a6366872335b78b564f7823f8b7af658) · 固定材料版本 `digest-material-6a9f0c986eb4634c9275f45627b93ea2a6366872335b78b564f7823f8b7af658@1` · [一手原站](https://arxiv.org/abs/2611.36564) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/5MNBdycw_d3VkBheGfKmPw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==LEAP（Lean-as-Policy）是什么（核心定义）==：面向机器人操作任务的执行前可验证控制策略框架（[arXiv:2611.36564v1](https://arxiv.org/abs/2611.36564)），其核心机制是将语言模型从直接生成单一轨迹切换为用 Lean 4 编写受物理定律、任务目标与本体限制约束的可行动作集（action family），再由无模型求解器与精确区间算术验证器在机器人运动前对候选动作执行统一校验，借此填补 VLA、Agent 与 Code-as-Policies（CaP）只能通过实机试错验证动作有效性的缺口。
+- ==LEAP（Lean-as-Policy）是什么（定义）==：面向机器人操作任务的执行前可验证控制策略框架（[arXiv:2611.36564v1](https://arxiv.org/abs/2611.36564)），其核心机制是将语言模型从直接生成单一轨迹切换为用 Lean 4 编写受物理定律、任务目标与本体限制约束的可行动作集（action family），再由无模型求解器与精确区间算术验证器在机器人运动前对候选动作执行统一校验，借此填补 VLA、Agent 与 Code-as-Policies（CaP）只能通过实机试错验证动作有效性的缺口。
 - 背景与归属：论文《LEAP: Lean as Policy for Verifiable Robot Control》于 2026-11-26 提交至 arXiv（CC BY 4.0），由新加坡南洋理工大学 S-Lab（MMLab@NTU）团队发布，作者包括 Weichen Fan、Kairui Hu、Haiwen Diao、Siyuan Hu、Ziyi Wang、Ziqi Huang 与通讯作者 Ziwei Liu，配套站点为 [LEAP Project Page](https://lean-as-policy.github.io/) 与 [WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)。论文与仓库署名仅列 S-Lab, Nanyang Technological University，未披露外部商业资助或合作机构署名。
-- 核心实证与边界：在不依赖任何学习策略（zero learned policy）的条件下，LEAP-Harness 在 LIBERO-PRO 四个置换子集（共 200 个实例）上将同一底层模型 Claude Opus 5.5 的成功率从直接输出末端位姿的 48.0% 提升至单次重规划后的 95.0%（开环 61.5%，高于结合微调 π0.5 的 PyRUA-Lean 87.0%）；在 RoboDojo-Sim（42 项双臂任务）零样本评测中取得 73.8% 成功率，高于最佳零样本基线 Q0-Preview（68.87%）与非零样本基线 COAP（70.24%）；在 RoboCasa365（50 项任务）取得 90.1% 总体成功率；在 AgileX PiPER 真机三项桌面任务上完成 13/15 次执行（直出目标的 GPT-6 Astra 为 5/15），并在 30 条遥操作录屏轨迹的执行前判别任务中达到 30/30 准确率（GPT-6 Astra 为 2/30）。实验边界与信息缺口集中在三方面：其一，[WeichenFan/LEAP](https://github.com/WeichenFan/LEAP) 仓库截至 2026-11-30 仅含 README 与示意素材，LeapLib、LeapRuntime、区间求解器与 LEAP-Harness 源码均标注 Code coming soon，暂无法离线审计全部 26 条定律与 112 条定理；其二，RoboDojo-Sim 73.8% 为单随机种子每任务 10 回合（共 420 回合，弃权计为失败）结果，而基线 COAP 为三随机种子均值，且各排行榜基线均引用公开榜单历史数据未在同一环境重跑，论文亦未系统汇总三套基准上的单回合平均求解耗时、Formalizer Token 消耗与重规划次数分布；其三，第 5.1 节空杯与装水玻璃杯对比（部分抓法与检查后阶段未经端到端认证）及第 5.2 节 TianJi Marvin 双臂人形演示均标注为定性展示，未提供成功率统计，且 Lean 证书仅覆盖已声明定律与已检查离散点，不担保感知信念必然包含真实场景或检查点之间的连续物理接触。
+- 实证与边界：在不依赖任何学习策略（zero learned policy）的条件下，LEAP-Harness 在 LIBERO-PRO 四个置换子集（共 200 个实例）上将同一底层模型 Claude Opus 5.5 的成功率从直接输出末端位姿的 48.0% 提升至单次重规划后的 95.0%（开环 61.5%，高于结合微调 π0.5 的 PyRUA-Lean 87.0%）；在 RoboDojo-Sim（42 项双臂任务）零样本评测中取得 73.8% 成功率，高于最佳零样本基线 Q0-Preview（68.87%）与非零样本基线 COAP（70.24%）；在 RoboCasa365（50 项任务）取得 90.1% 总体成功率；在 AgileX PiPER 真机三项桌面任务上完成 13/15 次执行（直出目标的 GPT-6 Astra 为 5/15），并在 30 条遥操作录屏轨迹的执行前判别任务中达到 30/30 准确率（GPT-6 Astra 为 2/30）。实验边界与信息缺口集中在三方面：其一，[WeichenFan/LEAP](https://github.com/WeichenFan/LEAP) 仓库截至 2026-11-30 仅含 README 与示意素材，LeapLib、LeapRuntime、区间求解器与 LEAP-Harness 源码均标注 Code coming soon，暂无法离线审计全部 26 条定律与 112 条定理；其二，RoboDojo-Sim 73.8% 为单随机种子每任务 10 回合（共 420 回合，弃权计为失败）结果，而基线 COAP 为三随机种子均值，且各排行榜基线均引用公开榜单历史数据未在同一环境重跑，论文亦未系统汇总三套基准上的单回合平均求解耗时、Formalizer Token 消耗与重规划次数分布；其三，第 5.1 节空杯与装水玻璃杯对比（部分抓法与检查后阶段未经端到端认证）及第 5.2 节 TianJi Marvin 双臂人形演示均标注为定性展示，未提供成功率统计，且 Lean 证书仅覆盖已声明定律与已检查离散点，不担保感知信念必然包含真实场景或检查点之间的连续物理接触。
 
 > 口径与利益披露：本导读完全依据论文原文（[arXiv:2611.36564v1](https://arxiv.org/abs/2611.36564)）、官方项目主页（[lean-as-policy.github.io](https://lean-as-policy.github.io/)）及官方代码仓库说明（[WeichenFan/LEAP](https://github.com/WeichenFan/LEAP)）整理；成果归属高校研究实验室 S-Lab（MMLab@NTU），相关基准基线分数取自 2026 年 11 月公开榜单记录且核心源码尚未开源。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.8 · Figure 7. TianJi Marvin humanoid arms. (a) One hand lifts the lid and holds it while…](assets/auto_pdf_6a9f0c98_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 问题重定义：可行动作集置顶与三重约束分离
 
@@ -101,7 +101,7 @@ LEAP 将机器人控制原语层级重构为 `可行集 ℱ ⊇ 语义指令 c �
 | 用户偏好与硬约束分离 | 否 | 否 | 否 | 是（硬约束 ℱ 与目标 J 解耦） |
 | 语言/大模型调用频次 | 每控制步 | 每次工具调用 | 0 至每代码单元 | 每个动作家族一次（局部重规划才再调） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，LEAP 将操作策略从「大模型直猜单条轨迹」改写为「大模型编写带物理单位的可行域规范 + 确定性整数区间求解与认证」，在不引入微调策略权重的前提下有效消除了跨配置记忆失效（LIBERO-PRO 由 48.0% 跃升至 95.0%）并可直接充当异构策略与数据集的离线质检器；但该路线在长程复杂场景中的实际边界受制于三项硬约束——当前 `LeapLib`（26 条定律）对非刚体接触与连续轨迹节点间动态的覆盖有限、诊断回合显示单次 `solve` 需数十秒级搜索（64.5 s / 41,993 次行评估）尚难支撑高频实时伺服，以及 [WeichenFan/LEAP](https://github.com/WeichenFan/LEAP) 源码尚未开放且 RoboDojo-Sim 仅报告单种子成绩，后续代码落地后的三随机种子复现与 Token/延迟成本分布将是验证其工程泛化上限的关键门槛。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。
+- 定位与说明：维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。
 - 关联账号与官方入口：
   - GitHub（RoboDojo Benchmark）：[账号主页](https://github.com/robodojo-benchmark) · 登记对象 `digest-publisher-3c1cd0956e796c9d59b61a7f` — 维护 RoboDojo 42 Sim + 18 Real 公开基准与榜单一手数据。
 
@@ -32,7 +32,7 @@
   > Abstract:Generalist robot manipulation policies have advanced rapidly, yet existing benchmarks remain limited in systematically evaluating their capabilities. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》
 

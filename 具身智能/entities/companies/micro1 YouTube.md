@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：micro1 官方视频与评测演示发布频道。
+- 定位与说明：micro1 官方视频与评测演示发布频道。
 - 关联账号与官方入口：
   - YouTube（micro1 YouTube）：[账号主页](https://www.youtube.com/@micro1_ai) · 登记对象 `digest-publisher-38336d54b0d527f851d3787e` — micro1 官方视频与评测演示发布频道。
 
@@ -31,7 +31,7 @@
   > Picking up a vial is easy. Picking up the right vial, without touching its neighbour, carrying it without letting go and placing it exactly where it belongs is not. Knowing for certain that it worked is harder still. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

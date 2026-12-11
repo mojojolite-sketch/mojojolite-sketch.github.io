@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架构记者主笔，聚焦GPU/NPU/CPU微架构与机架级TCO拆解。
+- 定位与说明：• 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架构记者主笔，聚焦GPU/NPU/CPU微架构与机架级TCO拆解。
 - 关联账号与官方入口：
   - 媒体官网（The Next Platform）：[机构／作者主页](https://www.thenextplatform.com/) · 登记对象 `digest-publisher-41c3a4caad68d456f592cfd5` — • 全球权威超算、AI基础设施与数据中心芯片架构分析媒体。 • 由Timothy Prickett Morgan与Jeff Burt等资深架构记者主笔，聚焦GPU/NPU/CPU微架构与机架级TCO拆解。
 
@@ -25,7 +25,7 @@
   > 2. Silicon Lineage: In-House vs. Acquired IP vs. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《高通争夺数据中心推理订单，近存计算能帮客户省钱吗？》
 

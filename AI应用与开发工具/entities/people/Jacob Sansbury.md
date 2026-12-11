@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Spawn 创始人兼 CEO 个人一手写作与工程记录主站
+- 定位与说明：Spawn 创始人兼 CEO 个人一手写作与工程记录主站
 - 关联账号与官方入口：
   - website（Jacob Sansbury）：[机构／作者主页](https://workbyjacob.com/) · 登记对象 `digest-publisher-aad571475f2e330409ac116e` — Spawn 创始人兼 CEO 个人一手写作与工程记录主站
 
@@ -27,7 +27,7 @@ Jacob Sansbury 为 Spawn 创始人兼 CEO。其早年曾任 Bridgewater Associat
   > For four days our company Slack was mostly three employees assigning each other bugs at four in the morning, and not one of them had a body. No desk, no hands, no face that turned at the sound of its own name. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

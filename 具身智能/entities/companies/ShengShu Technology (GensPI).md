@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：托管 Motubrain 2.0 官方博客、技术报告 PDF 与训练直播回放。
+- 定位与说明：托管 Motubrain 2.0 官方博客、技术报告 PDF 与训练直播回放。
 - 关联账号与官方入口：
   - Official Site（ShengShu Technology (GensPI)）：[机构／作者主页](https://www.motubrain.com/) · 登记对象 `digest-publisher-7c1aabc1ce62af1c8cd20ad3` — 托管 Motubrain 2.0 官方博客、技术报告 PDF 与训练直播回放。
 
@@ -43,7 +43,7 @@
   > Motubrain 2.0 is an embodied intelligence system that combines the 20B-parameter Motubrain 2.0-WAM (World Action Model) with Motubrain-Harness, an editable agent orchestration framework. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

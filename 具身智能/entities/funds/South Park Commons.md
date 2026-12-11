@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - website（South Park Commons）：[机构／作者主页](https://www.southparkcommons.com/) · 登记对象 `digest-publisher-92c49c7617924078e66fcff5`
   - youtube（South Park Commons）：[账号主页](https://www.youtube.com/@southparkcommons) · 登记对象 `digest-publisher-3399509f9cd950ed651df70b`
@@ -30,7 +30,7 @@ South Park Commons（SPC）是一家总部位于美国旧金山与纽约的技�
   > Title: Why the Future of Robotics Starts With Laundry | Tony Zhao, Sunday Robotics Channel: South Park Commons (https://www.youtube.com/@southparkcommons) Video URL: https://www.youtube.com/watch?v=15veevmbVAM Published At: 2026-12-10 Host: Finn Meeks (General Partner, South Park Commons) Guest: Tony Z. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

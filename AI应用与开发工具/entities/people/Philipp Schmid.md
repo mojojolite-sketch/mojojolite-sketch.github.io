@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Philipp Schmid 个人博客与 Context Engineering 一手文章发布站 Philipp Schmid 官方 X 账号
+- 定位与说明：Philipp Schmid 个人博客与 Context Engineering 一手文章发布站 Philipp Schmid 官方 X 账号
 - 关联账号与官方入口：
   - Official Site（Philipp Schmid）：[机构／作者主页](https://www.philschmid.de/) · 登记对象 `digest-publisher-8e705e0ef5c001ff76c3d9bf` — Philipp Schmid 个人博客与 Context Engineering 一手文章发布站
   - X（Philipp Schmid）：[账号主页](https://x.com/_philschmid) · 登记对象 `digest-publisher-f6cf7434a036a24067651c3c` — Philipp Schmid 官方 X 账号
@@ -41,7 +41,7 @@
   > When you use a coding agent every day, your prompt is only a small part of what the model sees. System instructions, tool definitions, skills, and past turns fill the rest of the context window. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

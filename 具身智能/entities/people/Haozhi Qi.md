@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Amazon FAR / University of Chicago
+- 定位与说明：Amazon FAR / University of Chicago
 - 关联账号与官方入口：
   - Personal Homepage（Haozhi Qi）：[机构／作者主页](https://haozhi.io/) · 登记对象 `digest-publisher-75ee6e74a4ee7eb5b7c4b478` — Amazon FAR / University of Chicago
 
@@ -32,7 +32,7 @@
   > Haozhi Qi's Homepage Haozhi Qi Email: haozhi AT uchicago.edu CV & Google Scholar & GitHub & Twitter I am a Member of Technical Staff at Amazon Frontier AI & Robotics (FAR) and an incoming Assistant Professor in the Computer Science Department at the University of Chicago. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

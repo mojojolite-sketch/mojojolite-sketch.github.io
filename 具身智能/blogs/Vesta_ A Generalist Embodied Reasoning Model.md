@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/bb7038e00733b981038ae50c95334e20ee92f6d4db235c85baa4c84aae9b45cc) · 固定材料版本 `digest-material-bb7038e00733b981038ae50c95334e20ee92f6d4db235c85baa4c84aae9b45cc@1` · [一手原站](https://arxiv.org/abs/2606.20905v1)
 
-- ==Vesta 是什么（核心定义）==：Vesta 是 NVIDIA 联合多所高校基于 `Qwen3-VL-8B` 打造的通用具身推理规划基础模型（Embodied Reasoning Model）。该模型以单一通用规划器替代传统的“导航 + 定位 + 推理”多专精模型拼装管线，通过空间感知强偏置的混合微调配方与极简历史帧记忆机制，缓解多模块串联引发的高延迟、显存膨胀与误差级联问题。
+- ==Vesta 是什么（定义）==：Vesta 是 NVIDIA 联合多所高校基于 `Qwen3-VL-8B` 打造的通用具身推理规划基础模型（Embodied Reasoning Model）。该模型以单一通用规划器替代传统的“导航 + 定位 + 推理”多专精模型拼装管线，通过空间感知强偏置的混合微调配方与极简历史帧记忆机制，缓解多模块串联引发的高延迟、显存膨胀与误差级联问题。
 - 背景与归属：口径与利益披露：本论文为一手科研预印本 `arXiv:2606.20905v1`（2026-06-18 提交，版权归 NVIDIA 所有），核心团队由 NVIDIA（Johan Bjorck、Zhiqi Li、Jing Wang、Sifei Liu、Zhiding Yu 及共同导师 Yuke Zhu、Linxi "Jim" Fan、Jan Kautz）联合 UIUC、UCSD、香港理工、JHU（Yu-Cheng Chou）、密歇根大学、NTU 与图宾根大学组成。真机分层架构底层执行器直接搭配 NVIDIA 自家 `GR00T-N1.6`，与同系 [GR00T 2](GR00T%202_%20World-Action%20Model%20for%20Physical%20AI%20and%20Agentic%20Robotics.md) 构成清晰的技术协同线；论文表 1 中部分未发布评测脚本的竞品（marked †）系作者按统一评估代码复测口径。
-- Empirical 核心结果与实证边界：在公开及作者自建评测上，Vesta (8B) 于 10 项具身认知基准取得 68.7 均分、5 项空间定位基准取得 69.9 均分，并在 160 段零样本长程动作规划测试上取得 75.4 时间区间 IoU 均分；在 Habitat `val_unseen` 连续导航切片（1,839 个未见场景）中录得 `SR 55.5 / SPL 50.8 / OS 61.4`，越过通用 VLM 在该项上的零成功率失效点并追平导航专精模型。真机端在 I2RT 双臂桌面平台结合 `GR00T-N1.6` 执行器开展 3 项记忆任务测试（每项 20 次采样），成功率较纯执行器高出 38.3%（>4 sigma，σ < 9.2%），较原版 `Qwen3-VL-8B` 规划器高出 25%。实证边界在于：论文摘要声称超基线“>20% / >10%”在图 1 实际对应百分点数（>20 分与 >10 分，存在百分点数与相对百分比混用）；真机验证仅覆盖桌面平行夹爪操作，尚未验证双足移动操作、多指灵巧手或力触觉耦合，且作者于 Appendix E 明确指出动作粒度细分后当前固定频控抽象假定将失效。
+- Empirical 结果与实证边界：在公开及作者自建评测上，Vesta (8B) 于 10 项具身认知基准取得 68.7 均分、5 项空间定位基准取得 69.9 均分，并在 160 段零样本长程动作规划测试上取得 75.4 时间区间 IoU 均分；在 Habitat `val_unseen` 连续导航切片（1,839 个未见场景）中录得 `SR 55.5 / SPL 50.8 / OS 61.4`，越过通用 VLM 在该项上的零成功率失效点并追平导航专精模型。真机端在 I2RT 双臂桌面平台结合 `GR00T-N1.6` 执行器开展 3 项记忆任务测试（每项 20 次采样），成功率较纯执行器高出 38.3%（>4 sigma，σ < 9.2%），较原版 `Qwen3-VL-8B` 规划器高出 25%。实证边界在于：论文摘要声称超基线“>20% / >10%”在图 1 实际对应百分点数（>20 分与 >10 分，存在百分点数与相对百分比混用）；真机验证仅覆盖桌面平行夹爪操作，尚未验证双足移动操作、多指灵巧手或力触觉耦合，且作者于 Appendix E 明确指出动作粒度细分后当前固定频控抽象假定将失效。
 
 ### 一、技术路线：单一通用规划器（Embodied Reasoning Model）如何吃掉多专精模型拼装
 
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 1. 空间感知强偏置的六元 SFT 配方（图 4）：将超过 69% 的配比倾注于物理空间底座——Spatial Intelligence 占 27.1%、Navigation 占 21.8%、Grounding（指代与接触点预测）占 20.8%，再以 16.2% General VLM 数据保底通用语义能力防止过拟合，最后用 9.8% Embodied Reasoning 与 4.3% Real Robots 真机轨迹完成动作对齐。
 2. 极简多模态记忆框架（Memory Harness）：推理前对每一步生成四段结构化思维链（Observation / Progress / Reasoning / Action），但仅将历史子任务文本 `a_t` 写入文字缓存、并强制保留初始首帧 `o_1` + 按均匀或近因指数权重采样最多 `K` 张历史关键帧。该设计规避了长视频历史爆上下文显存的问题。
 
-### 二、核心基准与真机实验核查
+### 二、基准与真机实验核查
 
 ![原论文 p.2 · Figure 2: Vesta is a generalist embodied model, supporting multimodal inputs and hier…](assets/auto_pdf_bb7038e0_fig2.png)
 
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 - 本工作台推断：把 `Vesta`（2026-06）和 NVIDIA 同团队在 2026 年 11 月发布的 `GR00T 2`（含 WAM API / Agentic 控制）连成一条时间轴，就能看清 NVIDIA GEAR 实验室的真实工程路径——==用 Vesta 证明 8B 统一 VLM 配合空间强偏置 SFT 即可在不发生灾难性遗忘的前提下吞并定位与导航专精模型==；同时把长期操作“失忆”问题简化成外挂式极简文本子任务日志 + 首帧锚定采样。然而，真机最大短板已被作者在 Appendix E 坦诚点出：==高层语义规划跑通后，大量失败主要源于 GR00T-N1.6 执行器动作质量与指令遵循误差==，且固定关键帧采样无法应付跨多轮次居家或仓储的“终身记忆（lifelong memory）”遗忘/重构。
 
-### 核心观点
+### 观点
 - ==观点==：在具身规划端，通过空间与导航强偏置混合 SFT 搭配外挂记忆缓存，单一 8B 通用推理 VLM 完全能够以更低栈复杂度取代多专精模型拼装；具身长程闭环的下一道卡点不在 8B 大脑规划，而在底层 VLA 执行器精准度与跨周期终身记忆学习机制。
 
 ---

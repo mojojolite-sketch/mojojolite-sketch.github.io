@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：含 VLA-Thinker-SFT、VLA-Thinker-7B 与 Libero-cot、Robotwin2.0-cot
+- 定位与说明：含 VLA-Thinker-SFT、VLA-Thinker-7B 与 Libero-cot、Robotwin2.0-cot
 - 关联账号与官方入口：
   - Hugging Face（VLA-Thinker (HuggingFace)）：[机构／作者主页](https://huggingface.co/VLA-Thinker) · 登记对象 `digest-publisher-1f4918701f17af52ff380c3a` — 含 VLA-Thinker-SFT、VLA-Thinker-7B 与 Libero-cot、Robotwin2.0-cot
 
@@ -25,7 +25,7 @@
   > Enabling Vision–Language–Action (VLA) models to “think before acting” via Chain-of-Thought (CoT) reasoning has emerged as a promising direction for improving data efficiency and decision robustness in embodied intelligence. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

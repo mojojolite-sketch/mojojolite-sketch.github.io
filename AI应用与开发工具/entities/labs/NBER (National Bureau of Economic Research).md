@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 美国国家经济研究局（National Bureau of Economic Research），全球顶级经济学工作论文发布机构。 • 2026年2月发布Asirvatham、Mokski与Andrei Shleifer合著的NBER WP 34834《GPT as a Measurement Tool》。
+- 定位与说明：• 美国国家经济研究局（National Bureau of Economic Research），全球顶级经济学工作论文发布机构。 • 2026年2月发布Asirvatham、Mokski与Andrei Shleifer合著的NBER WP 34834《GPT as a Measurement Tool》。
 - 关联账号与官方入口：
   - 机构官网（NBER (National Bureau of Economic Research)）：[机构／作者主页](https://www.nber.org/) · 登记对象 `digest-publisher-a2d75e2b482c4904bb1827c7` — • 美国国家经济研究局（National Bureau of Economic Research），全球顶级经济学工作论文发布机构。 • 2026年2月发布Asirvatham、Mokski与Andrei Shleifer合著的NBER WP 34834《GPT as a Measurement Tool》。
 
@@ -20,7 +20,7 @@
 
 - 有趣的，重点要看原文，二手信息还是差了点味道
 
-> 导读核心结论：《The future of the firm》是什么（核心定义）：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
+> 导读要点：《The future of the firm》是什么（核心定义）：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -41,7 +41,7 @@
   > Document 1: The future of the firm (Full Verbatim Original English Text) Subtitle: How AI might enter the org chart—beneath, beside, and between us. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

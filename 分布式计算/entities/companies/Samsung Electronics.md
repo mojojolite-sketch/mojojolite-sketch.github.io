@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：三星电子官方全球新闻与季度财报发布站
+- 定位与说明：三星电子官方全球新闻与季度财报发布站
 - 关联账号与官方入口：
   - website（Samsung Electronics）：[机构／作者主页](https://news.samsung.com/global/) · 登记对象 `digest-publisher-7a3714a7e828898707224bc0` — 三星电子官方全球新闻与季度财报发布站
 
@@ -37,7 +37,7 @@
   > Samsung Electronics today reported financial results for the third quarter ended Sept. 30, 2026. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

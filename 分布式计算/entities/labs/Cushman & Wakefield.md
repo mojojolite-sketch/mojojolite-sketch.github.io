@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：全球商业地产与数据中心基础设施容量研究机构。
+- 定位与说明：全球商业地产与数据中心基础设施容量研究机构。
 - 关联账号与官方入口：
   - Cushman & Wakefield Official Site（Cushman & Wakefield）：[机构／作者主页](https://www.cushmanwakefield.com/) · 登记对象 `digest-publisher-8d37c9ef521fadd30b574bd7` — 全球商业地产与数据中心基础设施容量研究机构。
 
@@ -25,7 +25,7 @@
   > 2. Thailand: BOI Approvals, September 4 Pause on 166 Projects, and Category 9 LNG Cost Internalization - BOI Approval Surge (H1 2026): Thailand's Board of Investment (BOI) approved 88 data centre and cloud projects in H1 2026. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
 

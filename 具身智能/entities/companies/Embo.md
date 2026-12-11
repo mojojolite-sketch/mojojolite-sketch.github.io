@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：美国旧金山具身世界模型公司 Embo 官网 Embo 官方 X 账号（2025-06-30 注册，Location: San Francisco, CA） Embo 官方 YouTube 频道
+- 定位与说明：美国旧金山具身世界模型公司 Embo 官网 Embo 官方 X 账号（2025-06-30 注册，Location: San Francisco, CA） Embo 官方 YouTube 频道
 - 关联账号与官方入口：
   - Official Website（Embo）：[机构／作者主页](https://embo.com/) · 登记对象 `digest-publisher-1857a081a7129f0abca32a44` — 美国旧金山具身世界模型公司 Embo 官网
   - X（Embo (@EmboAI)）：[账号主页](https://x.com/EmboAI) · 登记对象 `digest-publisher-a738ba8bc9c347903cb802ed` — Embo 官方 X 账号（2025-06-30 注册，Location: San Francisco, CA）
@@ -48,7 +48,7 @@
   > Our mission is to build the general brain for robots to make goods and services abundant and affordable for everyone. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -25,11 +25,11 @@ origin_domain: "journal"
 
 [本地原件归档](../../../raw/d84ac2a3b4c6826ac52a0c2ff40e1c85ce27cf9cd3bd4af2b2c550829cd153b9) · 固定材料版本 `digest-material-d84ac2a3b4c6826ac52a0c2ff40e1c85ce27cf9cd3bd4af2b2c550829cd153b9@1` · [一手原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) · [触发线索（王药师健康说）](https://mp.weixin.qq.com/s/3mn-6f7-sY7Yh0Ek7ERXHA)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==麦角硫因前体组氨酸三甲基内盐（Hercynine，HER）及食用菌提取物（Ab-Pe）是什么（核心定义）==：Ab-Pe（代号 PA1702）是由双孢蘑菇（Agaricus bisporus，Sylvan A15 菌株）与杏鲍菇（Pleurotus eryngii）经多级热水提取浓缩而成的标准化食用菌水提物，HER（L-组氨酸三甲基内盐）是其中 LC-MS/MS 峰面积丰度最高的小分子代谢物（亦为麦角硫因的生物合成前体），该研究验证了二者通过下调保守的胰岛素/PI3K/AKT 信号通路抑制衰老或损伤后肠干细胞（ISC）异常扩增、促进肠内分泌细胞分化并维持肠道稳态，而菌群重塑仅伴随发生（不作为首要因果驱动）。
 - 背景与归属：发表于 Aging Cell（2026 年 11 月 25 日在线发表，2026 年 12 月第 25 卷第 12 期，DOI: 10.1111/acel.70861，[PMCID: PMC13798140](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) / [PMID: 43081641](https://pubmed.ncbi.nlm.nih.gov/43081641/)），以 CC BY 4.0 协议开放获取；第一作者为 Qian Zhang 与 Fang Fu，通讯作者为四川大学华西医院（West China Hospital, Sichuan University）普外科/胃肠外科 Yi Chen 与代谢与衰老实验室 Haiyang Chen，合作单位涵盖厦门大学药学院（Yihong Ke）与江西中医药大学（Yong Lou）。研究受国家自然科学基金（National Natural Science Foundation of China，NSFC 32470879）资助。
-- 核心实证与边界：在黑腹果蝇（Drosophila melanogaster）博来霉素（BLM，Aladdin B107423，25 μg/mL 急性损伤或 5 μg/mL 慢性损伤）及自然衰老（羽化后第 20 天起连续喂养 20 天至第 40 天）模型中，1% Ab-Pe 与 100 μM HER 均在急性损伤恢复第 3 天（Rec-3d）加速 Dl+ ISC 与 pH 3+ 有丝分裂细胞回落至基线（对照组需至 Rec-5d），并在第 40 天衰老中肠中减少 esg-GFP+、Dl+ 祖细胞异常扩增及 TUNEL+ 凋亡信号，提升成熟 Pros+ esg- 肠内分泌细胞（EE）比例、恢复铜细胞区（CCR）酸碱稳态（2% 溴酚蓝测定）、改善 Smurf 屏障完整性（2.5% 亮蓝 FCF 测定）、提高排便与爬行能力并延长雌雄果蝇寿命；在 65–75 岁人类空肠供体来源的小肠类器官中（对比 25–30 岁供体，各 n=4），100 μM HER 显著提升出芽数及隐窝内 SOX9+、Ki67+、MUC2+ 细胞比例并降低 p-AKT/总 AKT 比值，而对年轻果蝇及年轻人类类器官基线影响有限。研究边界在于：迄今未开展任何哺乳动物（小鼠/大鼠）体内给药寿命或药代动力学实验，也未开展人类随机对照临床试验（RCT），Discussion 第 4 节明确指出 HER 的人体肠道生物利用度、药代动力学特征与体内有效剂量范围均未测定；Wiley 线上原文与补充附件（acel70861-sup-0001-Supinfo1.docx / ACEL-25-e70861-s004.docx 及 Table S1–S6 附表 ACEL-25-e70861-s001.xlsx、ACEL-25-e70861-s002.xlsx、ACEL-25-e70861-s003.xlsx、ACEL-25-e70861-s005.xlsx、ACEL-25-e70861-s006.xlsx、ACEL-25-e70861-s007.xlsx，含 Table S3 峰面积明细及 Fig 2m/n、Fig 3n/o 确切中位生存天数）因 HTTP 403 访问拦截未能读取原始附表数值，正文量化细节均以 PMC13798140 XML 核验为准。
+- 实证与边界：在黑腹果蝇（Drosophila melanogaster）博来霉素（BLM，Aladdin B107423，25 μg/mL 急性损伤或 5 μg/mL 慢性损伤）及自然衰老（羽化后第 20 天起连续喂养 20 天至第 40 天）模型中，1% Ab-Pe 与 100 μM HER 均在急性损伤恢复第 3 天（Rec-3d）加速 Dl+ ISC 与 pH 3+ 有丝分裂细胞回落至基线（对照组需至 Rec-5d），并在第 40 天衰老中肠中减少 esg-GFP+、Dl+ 祖细胞异常扩增及 TUNEL+ 凋亡信号，提升成熟 Pros+ esg- 肠内分泌细胞（EE）比例、恢复铜细胞区（CCR）酸碱稳态（2% 溴酚蓝测定）、改善 Smurf 屏障完整性（2.5% 亮蓝 FCF 测定）、提高排便与爬行能力并延长雌雄果蝇寿命；在 65–75 岁人类空肠供体来源的小肠类器官中（对比 25–30 岁供体，各 n=4），100 μM HER 显著提升出芽数及隐窝内 SOX9+、Ki67+、MUC2+ 细胞比例并降低 p-AKT/总 AKT 比值，而对年轻果蝇及年轻人类类器官基线影响有限。研究边界在于：迄今未开展任何哺乳动物（小鼠/大鼠）体内给药寿命或药代动力学实验，也未开展人类随机对照临床试验（RCT），Discussion 第 4 节明确指出 HER 的人体肠道生物利用度、药代动力学特征与体内有效剂量范围均未测定；Wiley 线上原文与补充附件（acel70861-sup-0001-Supinfo1.docx / ACEL-25-e70861-s004.docx 及 Table S1–S6 附表 ACEL-25-e70861-s001.xlsx、ACEL-25-e70861-s002.xlsx、ACEL-25-e70861-s003.xlsx、ACEL-25-e70861-s005.xlsx、ACEL-25-e70861-s006.xlsx、ACEL-25-e70861-s007.xlsx，含 Table S3 峰面积明细及 Fig 2m/n、Fig 3n/o 确切中位生存天数）因 HTTP 403 访问拦截未能读取原始附表数值，正文量化细节均以 PMC13798140 XML 核验为准。
 
 > 口径与利益披露：论文利益冲突声明称作者无利益冲突（Conflicts of Interest: none）；但材料与致谢部分披露，标准化食用菌浓缩汁 PA1702（Ab-Pe 提取物）由四川如珍食用菌有限公司（SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD.）提供，且该公司在致谢中被列为本研究的支持方（商业原料供应方直接参与材料供给与研究支持，但单体实验所用纯品 HER 购自 Sigma SMB00978；果蝇品系致谢 Benjamin Ohlstein 与 BDSC，仪器支持致谢四川大学华西医院 Core Facility）。动物实验获华西医院动物实验伦理委员会批准（20260205017），人类空肠样本取自华西医院胃癌胃切除患者并遵循赫尔辛基宣言（Declaration of Helsinki, 1975），获伦理批件（20231885）及患者书面知情同意。
 
@@ -42,7 +42,7 @@ origin_domain: "journal"
 ![原站图表 · Hercynine selectively improves aged human intestinal organoid growth and attenuates insu…](assets/auto_web_d84ac2a3_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 标准化提取物制备与非靶向代谢组鉴定（Ab-Pe 与 HER 发现）
 
@@ -78,7 +78,7 @@ origin_domain: "journal"
 | InR RNAi / LY294002（通路抑制对照） | 果蝇遗传敲低 / 果蝇及人类类器官 50 μM 药理抑制 | 单用即可复现 HER 保护效应；与 HER 联用无叠加效应 | 不适用（直接靶向细胞内胰岛素/AKT 节点） | 证明通路收敛，但非叠加性尚不能证明 HER 直接结合 InR 或 PI3K/AKT 靶点 |
 | InR-CA（组成型激活对照） | 果蝇 ISC 特异性过表达持续激活受体 | 完全阻断 HER 对衰老 esg-GFP+ 与 Dl+ 细胞扩增的缓解 | 不适用 | 反向遗传学确认胰岛素信号衰减是 HER 发挥衰老 ISC 保护的必要条件 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，这篇 Aging Cell 论文的扎实价值在于用果蝇遗传上位性（InR RNAi / InR-CA）、抗生素清零与粪菌移植对照实验把蘑菇水提物中的丰度第一代谢物 HER 从笼统的“抗氧化或益生元”叙事中剥离出来，给出了“食品小分子通过衰减衰老 ISC 过度激活的胰岛素/AKT 信号而非通过菌群介导来维持上皮稳态”的清晰因果链；但该成果目前仅停留在无脊椎动物（果蝇）与体外人源类器官层面，既缺乏哺乳动物体内口服吸收、组织分布与代谢动力学（PK）参数，也没有建立日常膳食食用菌摄入量与 100 μM 体外/拌食有效浓度之间的剂量换算关系，短期内只能作为胰岛素信号适度抑制延缓肠道干祖细胞衰老的机制先导证据，距离临床抗衰或补剂疗效定论仍有完整的小动物药效学与人体 RCT 鸿沟。
 

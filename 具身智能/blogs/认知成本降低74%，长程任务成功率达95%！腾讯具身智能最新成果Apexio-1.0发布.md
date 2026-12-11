@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5) · 固定材料版本 `digest-material-10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5@1` · [一手原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [触发线索（量子位）](https://mp.weixin.qq.com/s/9IRi4DBDjbGExeH_OBVJZw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Hy-Embodied-Apexio-1.0 是什么（核心定义）==：面向开放环境连续交互运行的分层具身智能体架构与开源模型族（Always-on Perceptual Embodied X-agent for Interactive Operations，简称 Apexio）。核心工程设计是将按需介入（On-Demand）的快慢认知层（Cognition-Sys2 与 Cognition-Sys1）解耦置于 15 Hz 控制环之外，使常驻感知行动核心（PerAction）在同一隐空间混合 Transformer（MoT）主干内同步完成目标盲感知、基于 64 个确定性意图查询的动作生成，以及目标隔离的 1 步物理后果预测，仅在预测偏差超阈值或子目标接近完成时经 Event Trigger 按需唤醒高层认知。
+- ==Hy-Embodied-Apexio-1.0 是什么（定义）==：面向开放环境连续交互运行的分层具身智能体架构与开源模型族（Always-on Perceptual Embodied X-agent for Interactive Operations，简称 Apexio）。核心工程设计是将按需介入（On-Demand）的快慢认知层（Cognition-Sys2 与 Cognition-Sys1）解耦置于 15 Hz 控制环之外，使常驻感知行动核心（PerAction）在同一隐空间混合 Transformer（MoT）主干内同步完成目标盲感知、基于 64 个确定性意图查询的动作生成，以及目标隔离的 1 步物理后果预测，仅在预测偏差超阈值或子目标接近完成时经 Event Trigger 按需唤醒高层认知。
 - 背景与归属：由腾讯旗下 Tencent Robotics X、福田实验室（Futian Laboratory）与腾讯混元团队（Tencent Hy Team）于 2026 年 12 月 3 日联合开源发布，项目总监督为张正友（Zhengyou Zhang），项目负责人为 Weijie Zhou 与 He Zhang，核心贡献者包括 Yuyang Zhang、Zibo Zhang、Chengwei Zhu、Yufei Huang 与 Zeyu Huang。真机参考验证平台采用智元机器人 AgiBot G2 轮式双臂人形本体，代码与 PerAction 权重采用 Apache-2.0 许可，派生自 HY-Embodied-0.5 的 Sys1 权重同时受 Tencent HY Community License 约束。
-- 核心实证与边界：在茶水间真机长程评测 Tea-room-Dynamic 中，标准 4 轮（n = 20）达到 95%（19/20）任务成功率，较每 5 秒轮询基线将 Cognition-Sys2 每分钟输入 token 降低 74%（18,294 vs 71,585）、调用频率降低 74%（2.96 vs 11.32 次/分），待机唤醒准确率达 95%、事件召回率 100%（轮询基线最高 57%）；在 3 次 30 分钟 12 轮不清空记忆连续运行中取得 100%（3/3）全通过（固定轮询 2/3、Harness VLA 1/3）。在 RTX 5090 D v2（bf16、batch 1、4 步去噪）上，nano / s / m 三档纯前向动作延迟分别为 7.8 ms / 17.5 ms / 28.1 ms（含 1 步后果预测闭环为 9.7 ms / 20.6 ms / 34.9 ms）。在 RoboTwin 2.0（50 项双臂任务 clean-only 协议）上，m 档不配 Sys2 即取得 87.4% C2C 与 57.8% C2R（均值 72.6%），叠加开局生成式图像去干扰 Sys2（gemini-nano-banana-2.1）后 C2R 升至 71.3%、均值达 79.4%。边界方面：1) Tea-room-Dynamic 的两条基线采用微调 π0.5 执行底层技能而 Apexio 使用自研 PerAction，任务成功率混杂了执行器差异，且长程导航在进入距目标 0.3 m / 0.5 m 容差后交由脚本对齐接管；2) 独立真机单技能测试中，Apexio 双臂三项操作均值为 83.3%（领先 π0.5 的 66.7% 达 16.6 个百分点），但严格终端公差（平面误差 <= 20 cm、航向 <= 10 度）下的独立导航均值仅 42.5%（Move to home 仅 5.0%），落后于 π0.5（60.0%）与 LaWAM（46.7%）；3) 蓝图中的原生 100 Hz 反射执行层（Execution）与 Reflex Trigger、学习型 Trigger Router、以及预训练阶段的触觉/力觉模态在 1.0 版均未实现。
+- 实证与边界：在茶水间真机长程评测 Tea-room-Dynamic 中，标准 4 轮（n = 20）达到 95%（19/20）任务成功率，较每 5 秒轮询基线将 Cognition-Sys2 每分钟输入 token 降低 74%（18,294 vs 71,585）、调用频率降低 74%（2.96 vs 11.32 次/分），待机唤醒准确率达 95%、事件召回率 100%（轮询基线最高 57%）；在 3 次 30 分钟 12 轮不清空记忆连续运行中取得 100%（3/3）全通过（固定轮询 2/3、Harness VLA 1/3）。在 RTX 5090 D v2（bf16、batch 1、4 步去噪）上，nano / s / m 三档纯前向动作延迟分别为 7.8 ms / 17.5 ms / 28.1 ms（含 1 步后果预测闭环为 9.7 ms / 20.6 ms / 34.9 ms）。在 RoboTwin 2.0（50 项双臂任务 clean-only 协议）上，m 档不配 Sys2 即取得 87.4% C2C 与 57.8% C2R（均值 72.6%），叠加开局生成式图像去干扰 Sys2（gemini-nano-banana-2.1）后 C2R 升至 71.3%、均值达 79.4%。边界方面：1) Tea-room-Dynamic 的两条基线采用微调 π0.5 执行底层技能而 Apexio 使用自研 PerAction，任务成功率混杂了执行器差异，且长程导航在进入距目标 0.3 m / 0.5 m 容差后交由脚本对齐接管；2) 独立真机单技能测试中，Apexio 双臂三项操作均值为 83.3%（领先 π0.5 的 66.7% 达 16.6 个百分点），但严格终端公差（平面误差 <= 20 cm、航向 <= 10 度）下的独立导航均值仅 42.5%（Move to home 仅 5.0%），落后于 π0.5（60.0%）与 LaWAM（46.7%）；3) 蓝图中的原生 100 Hz 反射执行层（Execution）与 Reflex Trigger、学习型 Trigger Router、以及预训练阶段的触觉/力觉模态在 1.0 版均未实现。
 
 > 口径与利益披露：本文全部架构细节、消融对照与实验指标直接核验自官方 34 页技术报告 PDF、GitHub 开源仓库中英文 README 与 Hugging Face 官方模型卡（arXiv 编号与 Tairos 独立技术正文尚待上线）。项目由腾讯研发团队自主发布并开源，连续运行场景仅覆盖单一茶水间且依赖自然异常发生，尚无第三方独立复现报告。
 
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原站图表 · Task success rates on the RoboTwin 2.0 Co-train benchmark: Hy-Embodied-Apexio-1.0 agains…](assets/auto_web_10a84df1_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-### 核心机制与关键数据
+### 机制与关键数据
 
 ![认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成…：任务成功率 (%)对比](assets/auto_10a84df1_bar.svg)
 
@@ -62,7 +62,7 @@ Apexio 在架构蓝图上划分为按需认知层（Cognition）、常驻感知�
 
 *注：上表来自技术报告 Table 5（s 档 10k 小时预训练 PerAction，50 任务 × 25 集，全部变体控制在相同的 17.5 ms 动作延迟与 20.6 ms 完整闭环延迟）。*
 
-#### 2. 目标隔离的 PerAction MoT 核心与意图查询瓶颈
+#### 2. 目标隔离的 PerAction MoT 与意图查询瓶颈
 
 PerAction 核心在单一隐空间 MoT 主干内按 6 段序列块（Ot, Gt, Q, Aτ_t, At, Oτ_{t+H}）组织三个专家（各专家保留独立的 rank-128 adaLN、QKV/输出投影与 SwiGLU FFN，共享多头自注意力；FFN 倍率固定为 4 / 6 / 2 以将算力倾向动作生成）：
 
@@ -118,7 +118,7 @@ PerAction 核心在单一隐空间 MoT 主干内按 6 段序列块（Ot, Gt, Q, 
 | OpenWAM-α / UniWAM (联合世界动作模型) | 共享前缀或双向关注未来视频/潜变量 | 无内部异常触发（多靠外部评估器） | 取决于视频/骨干规模（>6B–7B） | 否（目标条件化预测易向成功偏置） | 干净场景操纵精度强（OpenWAM-α 达 89.4% C2C），但推理重且待机期无定义预测目标 |
 | Harness VLA (技能边界混合基线) | 纯文本子目标驱动底层策略 | 执行期按技能完成触发，待机退回 5 s 轮询 | 取决于底层 VLA（44.0 ms） | 无 | 省去执行期中间轮询，但执行期异常失明且待机期仍保留高额固定轮询开销 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Hy-Embodied-Apexio-1.0 最核心的工程价值在于用目标隔离的隐空间 1 步后果预测充当常驻传感运动循环与慢思考大模型之间的异步中断总线，在 20.6–34.9 ms 的控制周期内实现 95% 准确率的事件过滤并削减 74% 的高层 token 消耗；但从 1.0 原型走向开放物理世界长期部署，当前仍受制于触力觉预训练缺失导致的擦拭接触频繁误唤醒（63/91 次执行期触发）、静态状态机路由以及偏弱的长距独立导航（Move to home 5.0%），后续能否把原生 100 Hz 反射层、触力觉通道与端到端认知协同补齐，将是该分层路线能否取代重型在环 VLA 的关键。
 

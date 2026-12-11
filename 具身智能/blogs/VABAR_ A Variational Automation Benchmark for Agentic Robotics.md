@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 [本地原件归档](../../../raw/00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5) · 固定材料版本 `digest-material-00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5@1` · [一手原站](https://arxiv.org/abs/2611.06881)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：VABAR（Variational Automation Benchmark for Agentic Robotics，arXiv:2611.06881v1）是面向「变体自动化（Variational Automation, VA）」场景的开源仿真操作评测基准，定位介于高度固化但缺乏泛化的传统固定自动化与自由开放式通用具身策略之间——要求机器人在工作单元、传感器与基础构型固定前提下，依靠 LLM/VLM 编码智能体调用可复用技能库与物理接触诊断流水线，持续完成对象几何形状、位姿及排布存在有界结构化变化（SE(3) 分布采样）的工业、医疗与基础设施操作任务。
+- ==定义==：VABAR（Variational Automation Benchmark for Agentic Robotics，arXiv:2611.06881v1）是面向「变体自动化（Variational Automation, VA）」场景的开源仿真操作评测基准，定位介于高度固化但缺乏泛化的传统固定自动化与自由开放式通用具身策略之间——要求机器人在工作单元、传感器与基础构型固定前提下，依靠 LLM/VLM 编码智能体调用可复用技能库与物理接触诊断流水线，持续完成对象几何形状、位姿及排布存在有界结构化变化（SE(3) 分布采样）的工业、医疗与基础设施操作任务。
 - 背景与归属（口径与利益披露）：论文于 2026-11-04 提交至 arXiv（cs.RO），由 UC Berkeley（Shuangyu Xie、Kaiyuan Chen、Uksang Yoo、Xinyue Zhu、Meadow Shen、Jaimyn Drake、Ken Goldberg）、Siemens（Eugen Solowjow）及 NVIDIA（Lionel Gulich、Alexander Millane、Rafael Cathomen、Tuur Stuyck、Sangeeta Subramanian、Yichao Pan、Bruce McGowan、Michael Benedict、Linxi Fan、Yuke Zhu、Spencer Huang）共 19 位作者联合发布，配套项目主页与代码仓库（BerkeleyAutomation/VABAR、RoboSimStudio、open-robot-skills）。口径与利益披露方面，NVIDIA 研发与产品团队深度参与基准构建，底层同时绑定 NVIDIA Newton 物理引擎、NVIDIA Isaac Lab-Arena（ILA）及 NVIDIA L40 GPU 集群，Siemens 则对应工业制造与产线落地场景需求，存在明确的仿真生态推广与基准对齐激励。
-- 核心实证与边界：在 6 类任务 × 2 个难度等级 × 每组 N=30 独立随机种子的 Newton 与 Isaac Lab-Arena 仿真评测中，接入 33 项 MORSL 可复用技能的自主编码基线 Graph-as-Policy（GaP，底层同为 Claude Opus 5）在 12 项条件中的 11 项超越无机器人支架的通用编码代理 Claude Code（例如 Gear Meshing Level 1 取得 70.0% 对 0.0%、Level 2 取得 60.0% 对 0.0%），但全部 12 项条件仍均显著落后于人工编写计算图 GaP（Human w/ Newton，如 Syringe Packing Level 2 12.1% 对 63.0%、Cable Insertion Level 1 36.7% 对 86.7%）；实证边界在于当前全部结果均源于纯 GPU 仿真环境，尚未披露 Franka 与双臂 YAM 真机迁移成功率、实机力触闭环节拍、连续运行 MTBF 及端到端 VLA/WAM 策略同台对照数据。
+- 实证与边界：在 6 类任务 × 2 个难度等级 × 每组 N=30 独立随机种子的 Newton 与 Isaac Lab-Arena 仿真评测中，接入 33 项 MORSL 可复用技能的自主编码基线 Graph-as-Policy（GaP，底层同为 Claude Opus 5）在 12 项条件中的 11 项超越无机器人支架的通用编码代理 Claude Code（例如 Gear Meshing Level 1 取得 70.0% 对 0.0%、Level 2 取得 60.0% 对 0.0%），但全部 12 项条件仍均显著落后于人工编写计算图 GaP（Human w/ Newton，如 Syringe Packing Level 2 12.1% 对 63.0%、Cable Insertion Level 1 36.7% 对 86.7%）；实证边界在于当前全部结果均源于纯 GPU 仿真环境，尚未披露 Franka 与双臂 YAM 真机迁移成功率、实机力触闭环节拍、连续运行 MTBF 及端到端 VLA/WAM 策略同台对照数据。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1: Overview. Inspired by industrial applications, VABAR includes six manipulatio…](assets/auto_pdf_00e65d01_fig1.webp)
@@ -86,7 +86,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 | RoboDojo / ManiSkill / SimplerEnv | 社区与高校多平台 | 通用策略仿真实测对齐或规模化并行操作技能 | 随机化场景配置与大规模遥操作回放轨迹 | 长板：涵盖部分真机评测对齐与大规模 IL 数据；短板：缺少面向代理程序生成与技能参数复用的标准化诊断流 |
 | DexBench (NVIDIA + RLWRLD) | NVIDIA / RLWRLD | 4 类工业场景 15 项灵巧多指手任务 | 面向端侧 WAM / 灵巧操作策略 | 长板：切入多指手灵巧接触（[GR00T 2 导读](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)）；短板：偏向模型策略而非编码智能体程序修复闭环 |
 
-### 核心观点
+### 观点
 
 - ==观点==：UC Berkeley、Siemens 与 NVIDIA 联合发布的 VABAR 用一组干净的对照实验证明：工业变体自动化的瓶颈已分叉为两层——没有领域支架和技能原语的纯通用编码代理在工业装配几乎全面归零（10/12 条件 0.0%），但即便配齐 33 项开源技能并接入 Newton 多物理场仿真，自主建图代理与人类参考图之间仍隔着一倍以上的落差（如 Syringe Packing L2 12.1% 对 63.0%），且紧公差插拔与柔性布线失败有 63%–96% 卡在接触运动执行段；这印证了工业落地无法单靠上层代理写代码通关，必须沿「代码/计算图管流程编排 + 端侧力触/神经原语接管连续接触 + 独立物理 Verifier 兜底」的混合架构收敛。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：硅谷/中国物理AI数据与评测基础设施商（海宇数维，CEO 袁宇光 × CTO 汪堃）；Peak XV 领投 \$30M 种子轮（Tola Capital / SPC / INCE / Alumni 参投），2026 预计 ARR 达 \$250M（前三大客户占 30%）；在 8 国运营 3,500–5,000+ 采集员，累计实采 200 万+ 小时、模型就绪 150 万小时（峰值 45 万小时/月，曾 1.5 周交付 30 万+ 小时）；自研双目硬同步 MaxSLAM（ATE 4.24 mm / 完整率 99.90%）、MaxLoop 当日流式质检（降本 80%）与 MaxGlove 轻标定触觉力手套，为 Dyna Robotics (Dyna-2) 与 Genesis AI (GENE-26.5) 核心第一视角数据供应商，并向 Train→Evaluate→Deploy 全栈延伸。
+- 定位与说明：硅谷/中国物理AI数据与评测基础设施商（海宇数维，CEO 袁宇光 × CTO 汪堃）；Peak XV 领投 \$30M 种子轮（Tola Capital / SPC / INCE / Alumni 参投），2026 预计 ARR 达 \$250M（前三大客户占 30%）；在 8 国运营 3,500–5,000+ 采集员，累计实采 200 万+ 小时、模型就绪 150 万小时（峰值 45 万小时/月，曾 1.5 周交付 30 万+ 小时）；自研双目硬同步 MaxSLAM（ATE 4.24 mm / 完整率 99.90%）、MaxLoop 当日流式质检（降本 80%）与 MaxGlove 轻标定触觉力手套，为 Dyna Robotics (Dyna-2) 与 Genesis AI (GENE-26.5) 核心第一视角数据供应商，并向 Train→Evaluate→Deploy 全栈延伸。
 - 关联账号与官方入口：
   - LinkedIn (Maxinsights)（Maxinsights）：[账号主页](https://www.linkedin.com/company/maxinsights-ai/) · 登记对象 `digest-publisher-539fbfafe05d60808873f77e` — Maxinsights 官方 LinkedIn 专栏与技术动态入口
   - Maxinsights Official Website & Engineering Blog（Maxinsights）：[机构／作者主页](https://www.maxinsights.ai/) · 登记对象 `digest-publisher-0119e3c0582045cad3b4a0e1` — 硅谷/中国物理AI数据与评测基础设施商（海宇数维，CEO 袁宇光 × CTO 汪堃）；Peak XV 领投 \$30M 种子轮（Tola Capital / SPC / INCE / Alumni 参投），2026 预计 ARR 达 \$250M（前三大客户占 30%）；在 8 国运营 3,500–5,000+ 采集员，累计实采 200 万+ 小时、模型就绪 150 万小时（峰值 45 万小时/月，曾 1.5 周交付 30 万+ 小时）；自研双目硬同步 MaxSLAM（ATE 4.24 mm / 完整率 99.90%）、MaxLoop 当日流式质检（降本 80%）与 MaxGlove 轻标定触觉力手套，为 Dyna Robotics (Dyna-2) 与 Genesis AI (GENE-26.5) 核心第一视角数据供应商，并向 Train→Evaluate→Deploy 全栈延伸。
@@ -72,7 +72,7 @@
 > “Three numbers make that measurable: end-to-end pipeline yield, marginal information gain per delivered hour, and coverage against a declared state taxonomy. Only the first is well-defined today. The second and third are open problems, and whoever defines them first will set the standard the market prices against.”
 > — 摘录（TG#250）
 
-> 导读核心结论：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
+> 导读要点：Maxinsights《Beyond 1M Hours》是什么（核心定义）：Maxinsights（海宇数维）发布的物理 AI 数据缩放定律工程白皮书（MI-RSCH-001）提出，跨越 100 万小时门槛后，有效物理经验取决于经验规模广度（Axis I: Experience Scale）与经验密度深度（Axis II: Experience Density）的正交乘积（Effective experience ≈ hours × information per hour）…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -148,7 +148,7 @@
   > ## 2. Nine Structured Physical Modalities (09 Modalities) 01. Video Understanding: Dense multi-level temporal captions from environment and task down to atomic instructions. 02. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

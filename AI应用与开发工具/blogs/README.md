@@ -1,6 +1,6 @@
 # AI应用与开发工具 · 单篇导读与原文存证索引（Blogs）
 
-按数据搬运模块 digest 硬约束自动生成：每篇收录文章独立成篇，展示上游一手信源（Primary Source），原文摘录直接取自原件段落并附证据固定版本、一手论文/报告云端归档（NotebookLM + Google Drive）及深度复核。
+按数据搬运模块 digest 硬约束自动生成：每篇收录文章独立成篇，展示上游一手信源（Primary Source），原文摘录直接取自原件段落并附证据固定版本、一手论文/报告云端归档（NotebookLM + Google Drive）及一手信源复核。
 
 [返回赛道总览](../赛道总览.md) · [主体档案库（个人 / 公司 / 基金 / 机构）](../entities/README.md) · [交互式逻辑演变图谱](https://mojojolite-sketch.github.io/AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html)
 

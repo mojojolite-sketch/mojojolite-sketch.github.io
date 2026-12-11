@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，2026-06 B 轮报道 \$12B/\$41B 估值），目前处于隐身运营状态、无对外公开营销官网，prometheus.co 为公开金融数据库记录域名。
+- 定位与说明：Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，2026-06 B 轮报道 \$12B/\$41B 估值），目前处于隐身运营状态、无对外公开营销官网，prometheus.co 为公开金融数据库记录域名。
 - 关联账号与官方入口：
   - Website（Project Prometheus）：[机构入口](https://prometheus.co/) · 登记对象 `digest-publisher-4c12db0525eaaff668f13606` — Jeff Bezos 与 Vik Bajaj 于 2025-11 创立并任联席 CEO 的物理经济 AI 公司（首轮报道融资 \$6.2B，2026-06 B 轮报道 \$12B/\$41B 估值），目前处于隐身运营状态、无对外公开营销官网，prometheus.co 为公开金融数据库记录域名。
 
@@ -38,7 +38,7 @@
   > (a) Post-AGI Physical Bottleneck & Amdahl's Law: - Even if digital AGI ("Bits", data-center "country of geniuses") and general-purpose embodied robotics ("Atoms", dexterous manipulation) both achieve full success, physical-world prosperity and technology commercialization will not automatically accelerate proportionally. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

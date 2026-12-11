@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。
+- 定位与说明：与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。
 - 关联账号与官方入口：
   - Official Website（The Prompting Company）：[机构／作者主页](https://promptingcompany.com/) · 登记对象 `digest-publisher-a72dbff8374264ad0d1259ff` — 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。
 
@@ -46,7 +46,7 @@
   > Where Grok Bot, Muse, Instinct and Dots send shoppers, which products they pick, and what changes the pick. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：专注具身机器人硬件拆解、扭矩曲线与 BOM 经济性分析
+- 定位与说明：专注具身机器人硬件拆解、扭矩曲线与 BOM 经济性分析
 - 关联账号与官方入口：
   - Official Website（RoboKrunch）：[机构／作者主页](https://robokrunch.com/) · 登记对象 `digest-publisher-45f0d255393e3909ea363e77` — 专注具身机器人硬件拆解、扭矩曲线与 BOM 经济性分析
 
@@ -31,7 +31,7 @@
   > Unitree built the Dex5-S at approximately one-to-one human hand scale, packing 22 degrees of freedom into a shell weighing roughly 620 grams. Every one of those 22 joints is an active degree of freedom — not a passive hinge dressed up in marketing language. The distinction matters. Passive joints follow; active joints decide. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：共同一作 一作官方主页 代码仓库维护者
+- 定位与说明：共同一作 一作官方主页 代码仓库维护者
 - 关联账号与官方入口：
   - GitHub（Yifan Li）：[账号主页](https://github.com/JackYFL) · 登记对象 `digest-publisher-ea5e49847780f875f0b1ac2e` — 代码仓库维护者
   - Official Site（Yifan Li）：[机构／作者主页](https://jackyfl.github.io/) · 登记对象 `digest-publisher-172968f3c481e2181aa880c6` — 一作官方主页
@@ -42,7 +42,7 @@
   > \> TL;DR — A spatial prompt on the first frame specifies which object to pick and where to place it. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -32,11 +32,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Ego4WAM 是什么（核心定义）==：由复旦大学视觉与学习实验室（Fudan V&L Lab）联合地平线机器人实验室（Horizon Robotics）等机构提出的第一视角人类数据缩放规律评测框架与统一世界动作模型（World-Action Model, WAM），基于 [OpenWAM](https://arxiv.org/abs/2609.40341)（Wan-DiT 潜空间流匹配双分支骨干）构建三层 Egocentric Data Pyramid 与 Joint Shared-Attention 跨分支架构，针对现有研究（如 EgoScale、Dyna-2）将人类数据缩放简化为单一总时长标量且依赖开环手部轨迹 MSE 评测的局限，系统解耦 Human-Robot Alignment、Data Duration、Task Diversity 与 Action Supervision 四个维度在闭环机器人操作中的实际收益。
+- ==Ego4WAM 是什么（定义）==：由复旦大学视觉与学习实验室（Fudan V&L Lab）联合地平线机器人实验室（Horizon Robotics）等机构提出的第一视角人类数据缩放规律评测框架与统一世界动作模型（World-Action Model, WAM），基于 [OpenWAM](https://arxiv.org/abs/2609.40341)（Wan-DiT 潜空间流匹配双分支骨干）构建三层 Egocentric Data Pyramid 与 Joint Shared-Attention 跨分支架构，针对现有研究（如 EgoScale、Dyna-2）将人类数据缩放简化为单一总时长标量且依赖开环手部轨迹 MSE 评测的局限，系统解耦 Human-Robot Alignment、Data Duration、Task Diversity 与 Action Supervision 四个维度在闭环机器人操作中的实际收益。
 - 背景与归属：核心作者为一作 Zhihao Sun（孙志浩，复旦大学视觉与学习实验室博士生）与通讯/指导作者 Zuxuan Wu（吴祖煊），合作方包括 Horizon Robotics（Liu Liu、Xinjiang Wang、Xiaosong Jia、Zhizhong Su 等）、华中科技大学（HUST）及浙江工业大学（ZJUT），于 2026 年 9 月 30 日发表于 [arXiv:2609.40341](https://arxiv.org/abs/2609.40341)（[arXiv PDF](https://arxiv.org/pdf/2609.40341)），并同步公开 [项目主页](https://sunzhihao18.github.io/Ego4WAM/) 与 [Hugging Face 模型权重及 RoboDojo 数据包](https://huggingface.co/HorizonRobotics/Ego4WAM)。
-- 核心实证与边界：在双臂 Piper 机器人 6 项真机闭环任务与 RoboDojo 仿真基准上测得关键结果——在 Place into the Basket 任务中，仅用 ID 真机训练时 Object-OOD / Scene-OOD 成功率为 10% / 0%，补充零条 OOD 真机数据的任务对齐人类演示后分别跃升至 60%（6.0x）与 20%；在 Fold Cloth 任务中，真机演示由 300 条压缩 15 倍至 20 条时，叠加 12,000h 多任务 Video-Action 中训与对齐人类演示可将 ID / Object-OOD / Scene-OOD 成功率恢复至 80% / 80% / 60%（缺少中训则崩塌，且真机演示无法降至零）；在 RoboDojo 固定 100h（0.1K 小时）真机后训练预算下，15,000h 无动作纯视频预训练将平均成功率从 3.15%（平均得分 6.39）提升至 9.45%（14.13），启用 Joint Shared-Attention 后总平均成功率达 14.35%（平均得分 20.29）。实验边界在于：真机验证仅覆盖配备平行夹爪的双臂 Piper 桌面场景，纯视频消融从 120,000h 数据池采样 15,000h 并固定单一 Wan-DiT 骨干，尚未涵盖灵巧手高自由度控制（Dexterous Manipulation）、触觉力控反馈或人类仿真合成数据对真机泛化的替代效应。
+- 实证与边界：在双臂 Piper 机器人 6 项真机闭环任务与 RoboDojo 仿真基准上测得关键结果——在 Place into the Basket 任务中，仅用 ID 真机训练时 Object-OOD / Scene-OOD 成功率为 10% / 0%，补充零条 OOD 真机数据的任务对齐人类演示后分别跃升至 60%（6.0x）与 20%；在 Fold Cloth 任务中，真机演示由 300 条压缩 15 倍至 20 条时，叠加 12,000h 多任务 Video-Action 中训与对齐人类演示可将 ID / Object-OOD / Scene-OOD 成功率恢复至 80% / 80% / 60%（缺少中训则崩塌，且真机演示无法降至零）；在 RoboDojo 固定 100h（0.1K 小时）真机后训练预算下，15,000h 无动作纯视频预训练将平均成功率从 3.15%（平均得分 6.39）提升至 9.45%（14.13），启用 Joint Shared-Attention 后总平均成功率达 14.35%（平均得分 20.29）。实验边界在于：真机验证仅覆盖配备平行夹爪的双臂 Piper 桌面场景，纯视频消融从 120,000h 数据池采样 15,000h 并固定单一 Wan-DiT 骨干，尚未涵盖灵巧手高自由度控制（Dexterous Manipulation）、触觉力控反馈或人类仿真合成数据对真机泛化的替代效应。
 
 > 口径与利益披露：本文全部事实、架构细节与定量指标均来自学术论文与开源仓库一手归档（[arXiv:2609.40341](https://arxiv.org/abs/2609.40341) 及 [HorizonRobotics/Ego4WAM](https://huggingface.co/HorizonRobotics/Ego4WAM)）；Horizon Robotics 参与主导 OpenWAM 与 Ego4WAM 生态建设及模型/基准包开源，所有评测结果均在作者选定的 RoboDojo 基准与双臂 Piper 真机设定下测得。
 
@@ -49,7 +49,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.9 · Figure 6: Real-robot evaluation across diverse manipulation tasks.](assets/auto_pdf_2168953c_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 三层第一视角数据金字塔（Egocentric Data Pyramid）与 WAM 架构
 
@@ -104,7 +104,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 - 相对论文引用的同期缩放工作谱系：EgoScale（arXiv:2602.16710，NVIDIA GEAR / Danfei Xu 团队，20,854h 第一视角视频预训练）与 Dyna-2（Dyna Robotics，1-Million-Hour World-Action Model 缩放律报告）主要沿单一时长标量与开环预测误差构建缩放律；Ego4WAM 则与 Fast-WAM（arXiv:2603.16666）、RoboDojo（arXiv:2607.04434）、EgoVerse（RSS 2026）及 EgoWAM（arXiv:2607.08436）共同指向闭环真机评测与非对称数据分层设计。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，在极少真机数据（如 20 条目标任务示范）下投入大规模第一视角人类数据确实能显著拉升域内与域外泛化，但原文实证给出了三条硬边界：第一，极少真机演示必须同时配合大规模多任务 Video-Action 中训与任务对齐人类演示才成立（20 条真机缺少中训即崩塌），且真机演示无法归零，因为动作分支仍依赖少量真实本体感觉与逆动力学校准；第二，盲目堆砌长尾任务多样性会引发精细操作负迁移（12,000h 覆盖 6,000 类任务的泛化率 7.0% 反而不如 4,000h 集中 500 类任务的 7.8%），工程上更有效率的配置是以 Tier 3 无动作纯视频预训练确立前向物理动态，再用高频核心任务密度与 Joint Shared-Attention 提取动作收益；第三，Ego4WAM 全部训练信号均来自真实第一视角人类视频与真机遥操作，并未检验人类仿真合成数据对真机 OOD 泛化的等效性，跨向仿真人类数据仍需独立实证。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Native Foundation Models），尚未发布公司级模型权重、基准评测或真机演示。
+- 定位与说明：北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Native Foundation Models），尚未发布公司级模型权重、基准评测或真机演示。
 - 关联账号与官方入口：
   - Official Website（TensorWorld（物原科技））：[机构／作者主页](https://tensorworld.com/) · 登记对象 `digest-publisher-d6c3d6586d568fb2cff79f7d` — 北京物原科技有限公司（2026-07-01注册）物理基础模型与物理世界模型公司主体；主攻将物理规律内化为模型先验（Physics-Native Foundation Models），尚未发布公司级模型权重、基准评测或真机演示。
 
@@ -38,7 +38,7 @@
   > We create frontier models that faithfully understand, simulate, and interact with the physical world. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《清华博士的7亿种子轮：蚂蚁、美团、红杉、蔚来，一起赌一个“物理直觉”》
 

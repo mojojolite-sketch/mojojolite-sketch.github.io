@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Scale AI Labs 官方博客
+- 定位与说明：Scale AI Labs 官方博客
 - 关联账号与官方入口：
   - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045` — Scale AI Labs 官方博客
 
@@ -53,7 +53,7 @@
   > 【信源巡检核心摘要】 Scale AI Labs 发布面向纵向电子健康档案（EHR）的临床医学推理校准审计基准 CliniCARE-Bench（https://arxiv.org/abs/2608.07796 ）。不同于传统多选题医学测试（如 MedQA），该基准利用真实世界纵向多模态病历结构评测大模型在鉴别诊断、检验开具与风险分层中的置信度校准（Calibration）与证据归因严谨度，量化模型在证据不完备临床场景下的过度自信幻觉率。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

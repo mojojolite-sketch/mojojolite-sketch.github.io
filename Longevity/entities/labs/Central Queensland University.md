@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Dean J. Miller 所在睡眠实验室母体机构
+- 定位与说明：Dean J. Miller 所在睡眠实验室母体机构
 - 关联账号与官方入口：
   - University Portal（Central Queensland University）：[机构／作者主页](https://www.cqu.edu.au/) · 登记对象 `digest-publisher-2769183385e4af1a25cbdc29` — Dean J. Miller 所在睡眠实验室母体机构
 
@@ -52,7 +52,7 @@
   > ## Introduction The novel coronavirus disease (COVID-19) is caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) virus \[1\] and predominantly presents as a lower respiratory tract infection. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

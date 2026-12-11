@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：YouTube Shorts 切片发布频道 Sources 主理人及访谈提问者
+- 定位与说明：YouTube Shorts 切片发布频道 Sources 主理人及访谈提问者
 - 关联账号与官方入口：
   - Substack（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — Sources 主理人及访谈提问者
@@ -172,7 +172,7 @@
   > Salesforce’s CEO says Slack is “up into the right in a way that we haven’t really seen.” — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

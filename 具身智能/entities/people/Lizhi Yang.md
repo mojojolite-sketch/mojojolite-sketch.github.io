@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Caltech 研究员，复用已有主体建档记录。
+- 定位与说明：Caltech 研究员，复用已有主体建档记录。
 - 关联账号与官方入口：
   - GitHub（Lizhi Yang (GitHub)）：[账号主页](https://github.com/lzyang2000) · 登记对象 `digest-publisher-7c055f1085fb45ce5f05f1ff` — Caltech 研究员，复用已有主体建档记录。
 
@@ -37,7 +37,7 @@
   > Abstract—As more humanoid platforms become available, training a separate whole-body motion tracker for each robot becomes costly. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。 Humanoid Hub Conference 会议官网，主办 Ted Xiao 等具身智能一线学者与创始人演讲。
+- 定位与说明：专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。 Humanoid Hub Conference 会议官网，主办 Ted Xiao 等具身智能一线学者与创始人演讲。
 - 关联账号与官方入口：
   - Conference（The Humanoid Hub）：[机构／作者主页](https://humanoidhubconference.com/) · 登记对象 `digest-publisher-2b8b1359929d63efa90ed065` — Humanoid Hub Conference 会议官网，主办 Ted Xiao 等具身智能一线学者与创始人演讲。
   - Website（The Humanoid Hub）：[机构／作者主页](https://www.thehumanoidhub.com/) · 登记对象 `digest-publisher-8541d741b2ba119b58295913` — 专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。
@@ -26,7 +26,7 @@
   > (a) Post-AGI Physical Bottleneck & Amdahl's Law: - Even if digital AGI ("Bits", data-center "country of geniuses") and general-purpose embodied robotics ("Atoms", dexterous manipulation) both achieve full success, physical-world prosperity and technology commercialization will not automatically accelerate proportionally. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

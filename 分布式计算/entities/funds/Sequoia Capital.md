@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：NuvaCore 种子轮孵化与领投方
+- 定位与说明：NuvaCore 种子轮孵化与领投方
 - 关联账号与官方入口：
   - Official Site（Sequoia Capital）：[机构／作者主页](https://sequoiacap.com/) · 登记对象 `digest-publisher-57fa9925748e682159f94d6c` — NuvaCore 种子轮孵化与领投方
 
@@ -56,7 +56,7 @@ Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，�
   > At 100,000-accelerator scale, something fails multiple times an hour, which is why Google's Chief Technologist for AI Infrastructure Amin Vahdat thinks FLOPS is a vanity metric. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

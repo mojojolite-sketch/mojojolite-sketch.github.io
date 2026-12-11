@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6） Generalist AI 官方社交发布渠道
+- 定位与说明：通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6） Generalist AI 官方社交发布渠道
 - 关联账号与官方入口：
   - Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006` — 通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
   - X（Generalist AI）：[账号主页](https://x.com/GeneralistAI) · 登记对象 `digest-publisher-cb4afa94dd14a145c79e6b2e` — Generalist AI 官方社交发布渠道
@@ -57,7 +57,7 @@
   > The WeChat article is a full Chinese translation of the technical conference talk given by Kathleen Brandes (Member of Technical Staff, Generalist AI) at Modal Runtime 2026 (San Francisco, October 1, 2026): "The High-Stakes Infrastructure Problems That Are Defining Robotics". — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

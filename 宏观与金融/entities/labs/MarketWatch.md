@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - web（MarketWatch）：[机构／作者主页](https://www.marketwatch.com/) · 登记对象 `digest-publisher-61c13362079f8a3e15fb8745`
 
@@ -23,7 +23,7 @@
   > 【信源巡检核心摘要】 MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后去杠杆重组至约 100 亿美元管理规模，截至 9 月 30 日年内仍录得 +88.5% 回报，并重申对 Anthropic 及 2027 年 AI 算力基建的看多押注。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

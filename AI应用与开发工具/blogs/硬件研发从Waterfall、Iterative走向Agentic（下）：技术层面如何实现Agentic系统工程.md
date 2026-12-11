@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/1ccff8163f832299d353a768390f0c1f717f6ccaf6c5689e492836db787b5f18) · 固定材料版本 `digest-material-1ccff8163f832299d353a768390f0c1f717f6ccaf6c5689e492836db787b5f18@1` · [一手原站](https://www.flowengineering.com/product/agents) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/7z5xDM2t6YsF1fvU8FP7Gw)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Agentic 系统工程技术栈（Skills / Automations / Agents / Harness）是什么（核心定义）==：由 [Flow Engineering](../entities/companies/Flow%20Engineering.md) 在 Flow v3 平台及《Agentic Systems Engineering Handbook》中提出的复杂硬件研发工程架构，以连接需求、接口、CAD 几何、代码、测试与合规证据的统一系统图谱（Systems Graph）为单一事实源，把组织规范与行业标准编码为可复用 Markdown Skills，经由外部工具事件与分支状态触发的后台 Automations 调度专业化 Agents（辅以沙盒计算与只读检索子代理），并将所有改动严格隔离在独立分支与人工审批护栏之内，解决现代软件定义硬件跨子系统变更频繁、人工审查带宽不足引发的集成冲突与合规追溯缺口。
 - 背景与归属：主线架构、功能细节与安全护栏核自 Flow Engineering 官方技术文档中心（[How Flow uses AI](https://docs.flowengineering.com/core-concepts/ai-automations.md)、[Skills](https://docs.flowengineering.com/ai-automations/skills.md)、[Automations](https://docs.flowengineering.com/ai-automations/automations.md)、[AI, automations, and trust](https://docs.flowengineering.com/ai-automations/ai-automations-and-trust.md)、[Impact analysis](https://docs.flowengineering.com/ai-automations/impact-analysis.md)、[Activity](https://docs.flowengineering.com/ai-automations/activity.md) 与 [The systems graph](https://docs.flowengineering.com/core-concepts/the-systems-graph.md)）、[Flow v3 Agents 产品页](https://www.flowengineering.com/product/agents) 及 CEO [Pari Singh](../entities/people/Pari%20Singh.md) 于 2026 年发布的 [手册官宣文](https://www.flowengineering.com/blog/ai-handbook) 与 [B 轮备忘录](https://www.flowengineering.com/blog/series-b-memo)；部分属于《The Agentic Systems Engineering Handbook》完整版 PDF 内置的方法论细节（如 5 类核心 Agent 分工、测试用例初稿可用率及 Harness 四层与七问成熟度模型），因原版英文 PDF 置于官网工作邮箱表单门禁之后尚未取回（已在文末 `来源缺口` 登记 `unavailable`），正文将官方文档已实证的产品机制与门禁手册尚待复核的概念边界分开标明。口径与利益披露：上述材料均来自商业平台供应商 Flow Engineering 的产品手册与官方文档，核心论述客观上论证「以单一系统图谱和版本化分支为底座」相比外挂聊天助手的不可替代性。
-- 核心实证与边界：官方文档与产品页已直接核实的工程参数包括：Skills 采用纯文本 Markdown 分层作用域（`FLOW.md` 与 `Organizational Skills` 对全项目和后台自动化生效，个人 `My FLOW.md` 严格排除在自动化之外）；Automations 支持 7 类触发器且单个自动化最多挂载 20 个触发器，内部项目变更轮询周期为 5 分钟，合并阻断门禁（Required to merge）仅限确定性 Python Script；对话问答在遭遇人工确认挂起超过 2 分钟后会自动跳过阻塞分支并续跑非依赖任务；客户侧已披露 Rivian 在 7 个月内扩展至 1,500 名工程师且每周产生数百万次 API 调用（另有 Anduril、Joby Aviation、RV Tech、Stoke Space 等采用）。实证缺口在于：（1）英文版手册 PDF 受表单门禁限制（`unavailable`），手册节选提及的测试用例初稿 70% 可用率、30 页以上规范文档及 12 步错误累积经验值尚缺原版 PDF 逐字对照；（2）官方未公开真实产线中的 Agent 误报率、平均检测时间（MTTD）及对照实验周期缩减实测数据（`not_disclosed`）。
+- 实证与边界：官方文档与产品页已直接核实的工程参数包括：Skills 采用纯文本 Markdown 分层作用域（`FLOW.md` 与 `Organizational Skills` 对全项目和后台自动化生效，个人 `My FLOW.md` 严格排除在自动化之外）；Automations 支持 7 类触发器且单个自动化最多挂载 20 个触发器，内部项目变更轮询周期为 5 分钟，合并阻断门禁（Required to merge）仅限确定性 Python Script；对话问答在遭遇人工确认挂起超过 2 分钟后会自动跳过阻塞分支并续跑非依赖任务；客户侧已披露 Rivian 在 7 个月内扩展至 1,500 名工程师且每周产生数百万次 API 调用（另有 Anduril、Joby Aviation、RV Tech、Stoke Space 等采用）。实证缺口在于：（1）英文版手册 PDF 受表单门禁限制（`unavailable`），手册节选提及的测试用例初稿 70% 可用率、30 页以上规范文档及 12 步错误累积经验值尚缺原版 PDF 逐字对照；（2）官方未公开真实产线中的 Agent 误报率、平均检测时间（MTTD）及对照实验周期缩减实测数据（`not_disclosed`）。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Systems Graph：以所有权与跨层关联取代文件树
 
@@ -52,7 +52,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 #### 3. Agents 与沙盒工具链：专业化分工、子代理检索与代码级算术
 
-- 官方产品化核心代理矩阵：在 [Flow v3 Agents 产品页](https://www.flowengineering.com/product/agents) 中，官方展示了三大核心代理及自定义扩展能力（对照门禁手册中归纳的五大工程环节——需求质量检查、测试用例生成、安全与合规差距核查、变更影响分析、需求对齐设计——完整手册中“初稿测试用例约 70% 可用率”及“12 步错误累积”经验口径尚待取回英文 PDF 原件核对）：
+- 官方产品化代理矩阵：在 [Flow v3 Agents 产品页](https://www.flowengineering.com/product/agents) 中，官方展示了三大核心代理及自定义扩展能力（对照门禁手册中归纳的五大工程环节——需求质量检查、测试用例生成、安全与合规差距核查、变更影响分析、需求对齐设计——完整手册中“初稿测试用例约 70% 可用率”及“12 步错误累积”经验口径尚待取回英文 PDF 原件核对）：
   1. Impact Analysis Agent（影响分析代理）：在分支合并前沿 Systems Graph 追踪变更对下游需求、接口、测试与预算的波及树（如将电机峰值扭矩需求由 380 Nm 调升至 420 Nm 时，自动标出子需求与电机壳体冷却水道/定子孔径变更需求），输出 `Severe impact`（需更新）与 `Moderate impact`（知情评估）分级列表；该功能当前处于 Beta 状态，默认关闭需组织管理员显式启用。
   2. Mass, Cost and Power Budget Agent（质量/成本/功耗预算代理）：在电源或部件修订提交后自动核算全系统克数、瓦特与美元余量（例如捕获 180 g 增重导致系统余量跌破预警阈值）。
   3. Safety + Regulatory Compliance Agent（安全与法规合规代理）：加载合规 Skills 逐条核查需求、验证方法与证据缺口，并按安全完整性等级（如最高 ASIL 级别）排出风险优先级，供合规专家优先处理可能导致认证失败的关键缺口（避免淹没在全量人工抽检中）。
@@ -83,7 +83,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 - 对比软件工程领域的 Skill 规模化治理（[Uber Engineering Agent Skills](%E3%80%8CUber%E5%B7%A5%E7%A8%8B%E5%8D%9A%E5%AE%A2%E3%80%8DSkill%E4%B8%80%E5%B9%B4%E4%BB%8E1%E4%B8%AA%E6%B6%A8%E5%88%B05000%E4%B8%AA%EF%BC%8C%E6%9C%88%E8%B0%83%E7%99%BE%E4%B8%87%E6%AC%A1%E9%9D%A0%E7%9B%B2%E6%B5%8B%E8%AF%84%E8%B4%A8%E9%87%8F.md)）：Uber 在软件研发场景一年内将 `SKILL.md` 扩至 5,300 余个、月调用破百万次，依靠 100 token 摘要 / 500 行正文 / 按需脚本的三段加载、aifx Code Mode 脚本封装工具调用及 5%/80%/15% 盲判轨迹评测（锁定 70%–90% 通过率窗口）防退化；而 Flow Engineering 面对的物理研发场景容错率极低且合规受强监管（ISO 26262 / DO-178C），选择以强类型 Systems Graph 替代扁平文件目录作上下文底座，在 `FLOW.md` 与 `My FLOW.md` 间切断个人规则向后台自动化的污染路径，并通过分支隔离与确定性 Python Script 合并门禁替代纯盲判抽检。
 - 对比仿真软件单点嵌入与物理 AI 求解器（[Siemens Simcenter STAR-CCM+ 2612](%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md) 与 [NVIDIA CANTO](NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）：Siemens STAR-CCM+ 2612 在 CFD 求解器内部原生暴露 MCP Server 以供外部 SaaS 读写单算例物理配置，NVIDIA CANTO 直接读取 NURBS 参数化曲面跳过网格划分加速气动仿真；两者均聚焦单物理域/单工具内部加速，而 Flow Engineering 承接 [5 级成熟度模型前篇](%E7%A1%AC%E4%BB%B6%E7%A0%94%E5%8F%91%E4%BB%8EWaterfall%E3%80%81Iterative%E8%B5%B0%E5%90%91Agentic%EF%BC%88%E4%B8%AD%EF%BC%89%EF%BC%9AAgentic%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B5%E7%BA%A7%E6%88%90%E7%86%9F%E5%BA%A6%E6%A8%A1%E5%9E%8B.md) 的上位协调栈，横跨 GitHub/Onshape/需求/测试/法规文档订阅变更事件，承接跨部门「设计变更→影响面判定→分支审批」的 ALM/MBSE 协调工作。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台核查 Flow Engineering 官方文档（`docs.flowengineering.com`）与 Flow v3 产品架构认为，工业级 Agentic 系统工程落地的关键在于「确定性图谱底座 + 受限作用域 Markdown Skills + 分支隔离与脚本硬门禁」的协同约束，尤其将合并阻断权（`Required to merge`）严格限定给确定性 Python Script 而把 AI Agent 限制在分支提案、Findings 告警与沙盒数值校核之内，给出了一套兼具可审计性与工程安全性的落地解法；但该架构的有效性高度依赖 Systems Graph 中人工或自动维护的关联边完整性（缺失连线即形成检测盲区），且官方目前尚未披露生产环境的真实误报率、MTTD 与全流程交付周期对照指标，其大规模替换传统 ALM/PLM 工具链的 ROI 仍待更多产线实证。
 

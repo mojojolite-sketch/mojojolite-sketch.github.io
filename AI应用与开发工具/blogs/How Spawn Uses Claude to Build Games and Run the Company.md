@@ -26,16 +26,16 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f) · 固定材料版本 `digest-material-263ddec682c0be2f16d4ad5253558a65cb9ad7d004fa257d4458c224650ac70f@1` · [一手原站](https://www.youtube.com/watch?v=5SLCzk56hb8)
 
-### Spawn 是什么（核心定义）
+### Spawn 是什么（定义）
 
-- ==核心定义==：Spawn（官网 spawn.co）是由连续创业者 Jacob Sansbury 创立的浏览器原生多人游戏共创平台与 AI 原生软件组织样本；在产品层，创作者在已经在线的多人房间内与内置设计 Agent「Savi」（默认调用 Anthropic Claude Opus 5.5）对话即可实时生成并修改 2D/3D 世界、物理规则与脚本，把「搭建游戏」与「游玩试错」合并为实时试错的同一过程；在公司层，不足 10 人的核心团队以高强度模型算力替代传统部门扩张，将公司决策、客服、财务算力审计与引擎热更新直接交由具备独立生产部署密钥的具名 AI 实体（Gavi、Ravi、Mavi）与全量 Git 文本记忆系统协同运转。
+- ==定义==：Spawn（官网 spawn.co）是由连续创业者 Jacob Sansbury 创立的浏览器原生多人游戏共创平台与 AI 原生软件组织样本；在产品层，创作者在已经在线的多人房间内与内置设计 Agent「Savi」（默认调用 Anthropic Claude Opus 5.5）对话即可实时生成并修改 2D/3D 世界、物理规则与脚本，把「搭建游戏」与「游玩试错」合并为实时试错的同一过程；在公司层，不足 10 人的核心团队以高强度模型算力替代传统部门扩张，将公司决策、客服、财务算力审计与引擎热更新直接交由具备独立生产部署密钥的具名 AI 实体（Gavi、Ravi、Mavi）与全量 Git 文本记忆系统协同运转。
 
 ### 背景、发布主体与立场归属
 
 - 发布主体与参与者：本条目主线索为 Andreessen Horowitz（a16z）官方频道 The a16z Show 第 1276 期节目《How Spawn Uses Claude to Build Games and Run the Company》（YouTube 2026-12-02 发布，音频 RSS 于 2026-12-01 上线，总时长 43 分 58 秒），由 a16z 普通合伙人 Anish Acharya（曾创立 SocialDeck 与 Snowball 并分售予 Google 与 Credit Karma）及合伙人 Josh Elman（2026 年 6 月加入 a16z，前 Apple Intelligence 产品总监、Robinhood 产品副总裁及 Greylock 合伙人）共同对话 Spawn 创始人 Jacob Sansbury（此前创立 Pluto 并出售予 Robinhood，曾任 Robinhood Agentic AI 负责人及 NVIDIA GeForce Now 技术负责人）。
 - 场景与利益披露：本工作台核查并同步穿透了 Spawn 官网产品与工程文档（spawn.co/about 与 spawn.co/llms.txt）以及 Jacob Sansbury 个人站（workbyjacob.com）的署名复盘长文。需明确三点利益归属边界：① The a16z Show 属于顶级风险投资机构品牌媒体，且 Spawn 官网注明已获得未公开轮次融资，节目兼具创始人品牌展示与生态叙事属性；② Spawn 依赖 Anthropic Claude 系列模型作为核心生产底座（包括 Savi 默认使用 Claude Opus 5.5 及早期使用 Fable 5），公开分享自然强化「高 token 密度替代人头」的 AI 原生范式；③ Jacob Sansbury 在个人文稿中同时披露了早期实验失控告警、指标优化陷阱与单模型断供停摆等反面事故，构成了比单一播客更完整的实证约束。
 
-### 核心实证与边界
+### 实证与边界
 
 - 已核实一手量化与工程实证：依据 spawn.co/about 与 workbyjacob.com 一手记录，Spawn 经历约 18 个月早期 alpha 后于 2026 年 2 月进入 beta 阶段，团队人数维持在 10 人以下（2026 年 6 月快照为 6 名人类配 3 个 AI 实体）；自研 Spawn 7 引擎脚本层在同机测试中每毫秒可创建 7,231 个对象，高于 Godot GDScript 的 429 个与 Spawn 6 的 59 个；在 2026 年 6 月的 4 天高强度运转中，Gavi、Ravi 与 Mavi 三个实体合计关闭 634 张工单并在发现自身引入安全漏洞后主动中止部署；在商业激励侧，Spawn 目前为每位创作者每日补贴约 \$1,000 额度的前沿模型与资产生成算力，并设置约 \$500/日示范规模的 Creator Fund 每日分红池及 50% 玩家付费分成。
 - 缺口与商业边界：由于 YouTube 视频自动字幕接口受频控阻断且 Simplecast 单集页未释放文字逐字稿，本期 43 分 58 秒对谈的逐句口语细节尚缺完整逐字稿归档（正文仅采用官方简介与官网/作者已书面确认的硬事实）；此外，Spawn 未披露其融资金额、月度 Anthropic token 采购账单、活跃留存创作者数与单位创作者算力回收周期，每日 \$1,000/人的免费 token 补贴模式仍处于强资本补贴换增长验证期。
@@ -77,7 +77,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 | 组织与算力杠杆 | 10 人以下团队配合具名实体全天候运转；创作者侧每日约 \$1,000 算力补贴 | 传统中大型研发与平台运维团队架构 | 开发者个人或工程团队按席位/用量付费，无平台级算力补贴与内购分成 |
 | 核心风险敞口 | 强绑定单家闭源前沿模型可用性（如 Fable 5 断供事件）及高额 token 补贴可持续性 | 工具链包袱重，非专业创作者流失率高 | 模型平权后易被基础实验室原生工具吸收，垂直留存依赖工程上下文锁定 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Spawn 最具穿透力的样本价值在于用同一套「全量 Git 文本化机构记忆 + 具名实体分权 + 机械式对抗审查」架构同时重写了软件交付与小型组织边界（远超「用 AI 生成小游戏」的表层演示）——正如 Jacob Sansbury 在《Engines Drown》中所论证的，重度脚手架往往只是对当前模型缺陷的临时修补（Engine），而把全部组织状态、财务账单与决策历史暴露为无损可索引结构（Sail）才能持续承接模型代际跃迁的红利；但与此同时，2026 年 6 月 12 日 Fable 5 瞬间关停导致的全面停摆与每日约 \$1,000/创作者的算力补贴也证明，这种极高人效杠杆高度依赖前沿模型供应链稳定与充裕风险资本兜底，尚未经过多模型异构热备与全周期单位经济盈利模型的完整检验。
 

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 [本地原件归档](../../../raw/dfaa878a54052a760ad74655aeb03cd97543eaa6bd42e701b1bf60472f8bcf4c) · 固定材料版本 `digest-material-dfaa878a54052a760ad74655aeb03cd97543eaa6bd42e701b1bf60472f8bcf4c@1` · [一手原站](https://www.youtube.com/watch?v=2JYFxf7A36I)
 
-### 一、业务切口与核心机制
+### 一、业务切口与机制
 
-- ==Foxglove 机器人数据平台架构是什么（核心定义）==：本篇拆解 Foxglove 围绕「机端轻量代理 Foxlet + 开源 MCAP 录制格式 + 独立强类型 Event 控制面」构建的端到端机器人数据流水线，解决具身智能与移动机器人车队在无网离线采样、GB 级多传感器文件低效拖拽（SSH）及跨设备事件定位上的数据基础设施缺口。其商业实质是以免费开源格式和机端轻量代理为入口，把机器人团队带入由 Foxglove 托管索引、事件检索与嵌入视图的数据控制面。
+- ==Foxglove 机器人数据平台架构是什么（定义）==：本篇拆解 Foxglove 围绕「机端轻量代理 Foxlet + 开源 MCAP 录制格式 + 独立强类型 Event 控制面」构建的端到端机器人数据流水线，解决具身智能与移动机器人车队在无网离线采样、GB 级多传感器文件低效拖拽（SSH）及跨设备事件定位上的数据基础设施缺口。其商业实质是以免费开源格式和机端轻量代理为入口，把机器人团队带入由 Foxglove 托管索引、事件检索与嵌入视图的数据控制面。
 - 背景与归属：口径与利益——本篇基于 [Foxglove](https://foxglove.dev/) 官方 YouTube 频道发布的工程实战直播 [《Compose your robotics data platform》](https://www.youtube.com/watch?v=2JYFxf7A36I)（2026-10-15，讲者 Lev Lazinskiy、主持人 Raphael Levy，配套 268 MB 合成演示包与代码），并穿透核验官方 [Foxlet 部署文档](https://docs.foxglove.dev/docs/fleet/foxlet/installation) 与 [Data Platform Events 文档](https://docs.foxglove.dev/docs/data-platform/events)。作为商业化数据平台厂商，Foxglove 在直播中刻意突出「开源格式 + 可插拔云原生组件」以降低团队接入心理门槛。
-- 核心实证与边界：直播以塞纳河 AUV 巡检为例实测验证了离线打点断点续传（单次同步 13 条事件）、Webhook 触发 Lambda 仅抽取 Event 元数据解耦重资产文件，以及结合 Extension Registry、MCP Server 与 Jupyter 的扩展分析能力；官方 Foxlet 默认支持 5 分片并发上传（最低带宽需求约 0.56 Mbit/s）及 AWS IAM Roles Anywhere 短期凭证合规。实证边界在于演示全量采用 268 MB 合成数据（Synthetic data）且问答逐字稿未完整取回；真实人形/移动机器人多相机高频采集流量高出 1–2 个数量级，若开启最高 32 路并发上传会导致机端内存线性膨胀，须在边缘计算板卡实施严格带宽与内存隔离。
+- 实证与边界：直播以塞纳河 AUV 巡检为例实测验证了离线打点断点续传（单次同步 13 条事件）、Webhook 触发 Lambda 仅抽取 Event 元数据解耦重资产文件，以及结合 Extension Registry、MCP Server 与 Jupyter 的扩展分析能力；官方 Foxlet 默认支持 5 分片并发上传（最低带宽需求约 0.56 Mbit/s）及 AWS IAM Roles Anywhere 短期凭证合规。实证边界在于演示全量采用 268 MB 合成数据（Synthetic data）且问答逐字稿未完整取回；真实人形/移动机器人多相机高频采集流量高出 1–2 个数量级，若开启最高 32 路并发上传会导致机端内存线性膨胀，须在边缘计算板卡实施严格带宽与内存隔离。
 
   1. 机端离线打点与断点续传（0:00–10:01）：设备端先发布原始 `foxglove.Event` 消息并由机端守护进程 Foxlet（系统包仍称 foxglove-agent，支持 AMD64/ARM64 的 deb、静态二进制与 Docker 镜像）通过 `fsnotify` 监听 `.bag`/`.mcap` 目录；当自主水下航行器（AUV）在无网环境完成巡检返航联网后，Foxlet 自动将本地录制文件分片上传，并在单次直播实测中自动同步出 13 条事件。
   2. 事件与重资产录制文件解耦（10:01–27:41）：文件落桶后通过 Webhook → 消息队列 → AWS Lambda 触发，调用 Foxglove API 仅拉取其中的事件 topic 并回写强类型（typed）的 Foxglove Event。关键设计在于 Event 元数据独立于原始 MCAP 存储与检索，工程团队点击事件链接即可直接跳转至对应时间轴并横向对比，无需下载整段 GB 级多传感器录制。
@@ -45,7 +45,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 - 对应具身智能主线 T2（PB 级数据 I/O 与索引瓶颈）与 [MCAP/LeRobot/RLDS 对比](../../具身智能/blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)：本工作台推断，具身数据基建正明显分化为「采集格式（MCAP）」与「控制面索引（Event + Manifest）」两层。纯开源工具（如自建 ROS bag + 对象存储）缺乏跨设备事件检索与时间轴切片能力，而训练格式（LeRobot Parquet / RLDS TFRecord）不适合机端断点追加写入。Foxglove 用 Foxlet + `foxglove.Event` 卡住「传感器录制到云端可检索索引」这一中间层，也是后续连接 [Foxglove Datasets 与 Automations](../../具身智能/blogs/Curate%20training%20data%20from%20your%20robot%20logs.md) 的前置管道。
 
-### 核心观点
+### 观点
 - ==观点==：具身车队的数据瓶颈首先不是训练集群算力，而是从机端采集、弱网回传到按事件索引的控制面缺失；Foxglove 以开源 MCAP 为兼容底座、以事件解耦与轻量化 Foxlet 占据采集到云端索引层，卡位清晰。
 
 ---

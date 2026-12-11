@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：斯坦福大学（Stanford University）与Goodfire AI研究者，专注机器人基础模型（VLA）神经几何、多维特征提取与因果分析（arXiv:2610.20840 / 2610.20767 / 2610.20750共同第一作者）。
+- 定位与说明：斯坦福大学（Stanford University）与Goodfire AI研究者，专注机器人基础模型（VLA）神经几何、多维特征提取与因果分析（arXiv:2610.20840 / 2610.20767 / 2610.20750共同第一作者）。
 - 关联账号与官方入口：
   - arXiv作者检索（Aiden Swann）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Swann%2C+Aiden) · 登记对象 `digest-publisher-74b3a05d3aafa0432ed9457a` — 斯坦福大学（Stanford University）与Goodfire AI研究者，专注机器人基础模型（VLA）神经几何、多维特征提取与因果分析（arXiv:2610.20840 / 2610.20767 / 2610.20750共同第一作者）。
 
@@ -38,7 +38,7 @@
   > Robotic manipulation is inherently geometric, involving multi-joint kinematic chains operating in 3D Euclidean and \$SO(3)\$ configuration spaces under physical contact constraints and multi-stage task horizons. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
 

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/da057e9902c2928edc57fc8524ab7eaf470631ca6e16643d355acf8c81d018b0) · 固定材料版本 `digest-material-da057e9902c2928edc57fc8524ab7eaf470631ca6e16643d355acf8c81d018b0@1` · [一手原站](https://metacircleai.github.io/better-world-models/) · [触发线索（human five）](https://mp.weixin.qq.com/s/vANYMFE_1aYbX0wDzliDYA)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==MetaCircle AI 世界模型架构重构实验是什么（核心定义）==：由 MetaCircle AI 联合复旦大学物理系与清华大学 AI 学院研究者发起的一组受控架构消融与基准复现实验，在保持训练数据、损失目标与优化配方不变的条件下，将元模型（meta-model）搜索出的分流交互与时序差分计算图分别替换控制类（SuperMimic）、表征类（V-JEPA）与生成类（DIAMOND）三类世界模型的默认骨干网络（MLP、ViT、U-Net），在更少或同等参数量下实现跨三类任务平均 49.6% 的指标提升。
+- ==MetaCircle AI 世界模型架构重构实验是什么（定义）==：由 MetaCircle AI 联合复旦大学物理系与清华大学 AI 学院研究者发起的一组受控架构消融与基准复现实验，在保持训练数据、损失目标与优化配方不变的条件下，将元模型（meta-model）搜索出的分流交互与时序差分计算图分别替换控制类（SuperMimic）、表征类（V-JEPA）与生成类（DIAMOND）三类世界模型的默认骨干网络（MLP、ViT、U-Net），在更少或同等参数量下实现跨三类任务平均 49.6% 的指标提升。
 - 背景与归属：核心技术路线与数据出自 [MetaCircle AI 官方研究博客](https://metacircleai.github.io/better-world-models/)（2026-11，采用 CC BY 4.0 协议）及开源基准仓库 [MetaCircleAI/supermimic-speedrun](https://github.com/MetaCircleAI/supermimic-speedrun)，第一作者为 Bangzhe Huang（MetaCircle AI、复旦大学物理系 Fudan University），合作作者为 Ziming Liu（MetaCircle AI、清华大学 AI 学院 Tsinghua University）。一手博客与开源仓库均未披露商业赞助或外部资助方；研究团队公开邀请外部提交任务以测试其 meta-model 架构搜索能力。
-- 核心实证与边界：在受控条件下，SuperMimic 策略网络于单卡 A100 相同 45 分钟训练内将 10,000 条分层采样动作的均值回报（return）从 0.897 提升至 0.938（参数量由 9.12M 降至 1.67M）；叠加 CUDA graph 等工程优化后，单卡 H100 80 GB 达到目标回报 0.9363（覆盖 129,487 条 BONES-SEED 动作库）的用时在博客阶段缩短至 26.6 分钟，并在 GitHub 公开榜单进一步推进至 27.57 分钟（Adam）与 16.08 分钟（切换 Muon 优化器，2026-11-26 记录）；V-JEPA 缩减版在 CLEVRER 测试集 1,000 段视频上的碰撞预测平衡准确率（chance 为 50%）由 59.0%（约 59%）升至 85.7%（约 86%），AUC 由 67.0 升至 93.4，参数量维持 19.9M；DIAMOND 在 Atari Krull 512 段测试片段上的 50 帧连续想象 FVD 由 13.62 降至 11.11（降幅 18.4%），LPIPS 由 0.0383 降至 0.0355（降幅 7.4%），参数量由 4.41M 降至 4.19M。实证边界与缺口在于：（1）生成三组结构的 meta-model 本身网络架构、搜索空间定义、试错轮次与搜索阶段 GPU 算力成本均未公开或开源，GitHub 仓库仅覆盖 SuperMimic Speedrun 策略训练与评测；（2）SuperMimic 训练与评测完全在物理仿真器内针对 Unitree G1 模型执行，未包含真机部署验证，V-JEPA 与 DIAMOND 分别基于 128×128 桌面刚体仿真视频 CLEVRER 与 64×64 Atari 游戏帧，尚未验证至更高分辨率真实开放世界视频；（3）另有外链 https://metacircleai.github.io/just-change-the-architecture/ 返回 HTTP 404，全部技术细节以实际可访问的一手英文博客与 GitHub 仓库为准。
+- 实证与边界：在受控条件下，SuperMimic 策略网络于单卡 A100 相同 45 分钟训练内将 10,000 条分层采样动作的均值回报（return）从 0.897 提升至 0.938（参数量由 9.12M 降至 1.67M）；叠加 CUDA graph 等工程优化后，单卡 H100 80 GB 达到目标回报 0.9363（覆盖 129,487 条 BONES-SEED 动作库）的用时在博客阶段缩短至 26.6 分钟，并在 GitHub 公开榜单进一步推进至 27.57 分钟（Adam）与 16.08 分钟（切换 Muon 优化器，2026-11-26 记录）；V-JEPA 缩减版在 CLEVRER 测试集 1,000 段视频上的碰撞预测平衡准确率（chance 为 50%）由 59.0%（约 59%）升至 85.7%（约 86%），AUC 由 67.0 升至 93.4，参数量维持 19.9M；DIAMOND 在 Atari Krull 512 段测试片段上的 50 帧连续想象 FVD 由 13.62 降至 11.11（降幅 18.4%），LPIPS 由 0.0383 降至 0.0355（降幅 7.4%），参数量由 4.41M 降至 4.19M。实证边界与缺口在于：（1）生成三组结构的 meta-model 本身网络架构、搜索空间定义、试错轮次与搜索阶段 GPU 算力成本均未公开或开源，GitHub 仓库仅覆盖 SuperMimic Speedrun 策略训练与评测；（2）SuperMimic 训练与评测完全在物理仿真器内针对 Unitree G1 模型执行，未包含真机部署验证，V-JEPA 与 DIAMOND 分别基于 128×128 桌面刚体仿真视频 CLEVRER 与 64×64 Atari 游戏帧，尚未验证至更高分辨率真实开放世界视频；（3）另有外链 https://metacircleai.github.io/just-change-the-architecture/ 返回 HTTP 404，全部技术细节以实际可访问的一手英文博客与 GitHub 仓库为准。
 
 > 口径与利益披露：本导读全部事实与数据取自 MetaCircle AI 署名博客与开源代码库；作者团队正开发并对外征集任务的闭源 meta-model 工具，当前公开仅覆盖最终产出架构与 SuperMimic 复现代码，搜索阶段的算力开销与失败候选分布未予披露。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原站图表 · Figure 7 The two denoisers. Left: the original DIAMOND architecture, in which the histor…](assets/auto_web_da057e99_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 控制类世界模型：SuperMimic 与 Unitree G1 全身动作追踪
 
@@ -78,7 +78,7 @@ DIAMOND（NeurIPS 2024）通过扩散去噪网络基于过去 4 帧与玩家动�
 | 表征类 | V-JEPA 缩减版（CLEVRER 128×128 3D 物理碰撞推理） | 4 层标准 Transformer 块，需学习率 warmup（19.9M） | 帧差 Δt 时空卷积/时间注意力分支 + 全时空交叉注意力，重复两次，无需 warmup（19.9M） | 碰撞平衡准确率 59.0% → 85.7%；AUC 67.0 → 93.4；强扰动下全对率得分 6.1 → 35.6（保留约 70% 能力） | [研究博客](https://metacircleai.github.io/better-world-models/) |
 | 生成类 | DIAMOND（Atari Krull 64×64 50 帧扩散想象） | 单一 4 层通道拼接 U-Net（4.41M） | 干净历史与 Δt 走 W 形多尺度主干 + 带噪当前帧全分辨率直通分支末端汇合（4.19M） | FVD 13.62 → 11.11（-18.4%）；LPIPS 0.0383 → 0.0355（-7.4%） | [研究博客](https://metacircleai.github.io/better-world-models/) |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，当具身控制、物理表征与扩散世界模型在数据规模与训练目标之外仍普遍沿用通用 MLP、标准 ViT 与单通道拼接 U-Net 时，针对物理信号特性（时序差分 Δt、状态与参考条件解耦、高低频信息分流）的归纳偏置重构能够以更低参数量释放接近半个量级的样本与收敛效率红利；不过在 meta-model 本身的搜索空间、试错算力账本以及高维真实物理场景（真机迁移与高分辨率真实视频）的缩放代价公开之前，当前实证仍属于面向中小型受控模型的结构效率验证，其作为通用自动化架构发现引擎的净投资回报率尚待后续算力明细与真机数据检验。
 

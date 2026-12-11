@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：麻省理工学院化学系Stephen L. Buchwald教授实验室，国际有机合成与过渡金属催化交叉偶联领域核心团队，与Pentelute实验室联合培养李承喜并开发钯介导大分子修饰与流化学偶联方法。
+- 定位与说明：麻省理工学院化学系Stephen L. Buchwald教授实验室，国际有机合成与过渡金属催化交叉偶联领域核心团队，与Pentelute实验室联合培养李承喜并开发钯介导大分子修饰与流化学偶联方法。
 - 关联账号与官方入口：
   - 实验室官网（MIT Buchwald Lab）：[机构／作者主页](https://chemistry-buchwald.mit.edu/) · 登记对象 `digest-publisher-8e016e35d5ec9f7d0f9850a1` — 麻省理工学院化学系Stephen L. Buchwald教授实验室，国际有机合成与过渡金属催化交叉偶联领域核心团队，与Pentelute实验室联合培养李承喜并开发钯介导大分子修饰与流化学偶联方法。
 
@@ -30,7 +30,7 @@
   > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《融资数千万元，MIT归国科学家要让AI从「设计药」变成「造出药」》
 

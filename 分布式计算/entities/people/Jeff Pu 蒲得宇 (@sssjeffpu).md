@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - X（Jeff Pu 蒲得宇 (@sssjeffpu) · X账号）：[账号主页](https://x.com/sssjeffpu) · 登记对象 `digest-publisher-3925dd7dc07e925c22dda574`
 
@@ -35,7 +35,7 @@
   > 【信源巡检核心摘要】 广发证券（GF Securities）海外科技与通信研究主管蒲得宇（Jeff Pu）在黄仁勋辞任 CEO 后将英伟达（NVDA）评级由买入（Buy）下调至持有（Hold），目标价由 235 美元下调 20% 至 188 美元，警示关键人风险（key-man risk）将持续带来不确定性。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

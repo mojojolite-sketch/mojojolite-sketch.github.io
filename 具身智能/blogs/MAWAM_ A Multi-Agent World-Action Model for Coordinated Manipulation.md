@@ -26,13 +26,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/8f1cb39900b03eb9c40d6b280d45b04215ada8fa19eb4759d907fc176ee5b4af) · 固定材料版本 `digest-material-8f1cb39900b03eb9c40d6b280d45b04215ada8fa19eb4759d907fc176ee5b4af@1` · [一手原站](https://arxiv.org/abs/2611.25105v2)
 
-- ==MAWAM 是什么（核心定义）==：MAWAM（Multi-Agent World-Action Model for Coordinated Manipulation）是由 NVIDIA 主导提出的多智能体协同操作世界—动作模型，通过将多台独立机械臂各自的私有相机观测、本体状态与动作块（Action Chunk）放入同一冻结视觉—推理骨干（GR00T 2 / Cosmos-Reason1 + Wan 2.1 视频 VAE）联合去噪，在无共享全局相机、仅靠机载私有视角的条件下实现跨机碰撞规避与动作同步，解决传统单机底座无法直接拼接翻倍动作维度的多臂协同缺口。
+- ==MAWAM 是什么（定义）==：MAWAM（Multi-Agent World-Action Model for Coordinated Manipulation）是由 NVIDIA 主导提出的多智能体协同操作世界—动作模型，通过将多台独立机械臂各自的私有相机观测、本体状态与动作块（Action Chunk）放入同一冻结视觉—推理骨干（GR00T 2 / Cosmos-Reason1 + Wan 2.1 视频 VAE）联合去噪，在无共享全局相机、仅靠机载私有视角的条件下实现跨机碰撞规避与动作同步，解决传统单机底座无法直接拼接翻倍动作维度的多臂协同缺口。
 - 背景与归属：来源包括 [arXiv:2611.25105v2 (HTML 全文)](https://arxiv.org/html/2611.25105v2) · [arXiv 摘要页](https://arxiv.org/abs/2611.25105v2) · [NVIDIA LPR Lab 项目主页](https://research.nvidia.com/labs/lpr/mawam/)。口径与利益披露（归属核实）：尽管该条目由 Linxi "Jim" Fan 线触发且含高校合著者，本工作台核查论文首页与项目主页确认其为 NVIDIA 主导的工业实验室联合成果——13 位作者（Xianzhe Fan、Chi-Pin Huang、Fu-En Yang、Jing Wang、Yecheng Wu、Yu-Cheng Chou、Johan Bjorck、Linxi "Jim" Fan、Jan Kautz、Yu-Chiang Frank Wang、Zhiding Yu、Hengshuang Zhao、Zhiqi Li）中 11 位署名 NVIDIA（横跨 Jan Kautz / Zhiding Yu 领衔的 NVIDIA LPR Lab 与 Jim Fan / Johan Bjorck 所在的 NVIDIA GEAR Lab），仅一作 Xianzhe Fan 兼署 The University of Hong Kong（与 Hengshuang Zhao 同校）、Yecheng Wu 兼署 MIT；论文提交于 2026-11-18 UTC（v2 修订 2026-11-20 UTC），DOI `10.48550/arXiv.2611.25105`（DataCite），学科归类 cs.RO / cs.AI / cs.CV，直接基于 NVIDIA 自研单机模型 GR00T 2（2026 年 11 月发布）与 Cosmos-Reason1 构建。论文处于企业科研公关与技术壁垒展示场景，基准对比（尤对 MA-VLA 的 π0.5 复现）及世界模型协同优势具有天然卖方技术叙事激励；目前 PDF、HTML、TeX 与 BibTeX 已上线，但 Code、Hugging Face Spaces、Replicate、DagsHub、CatalyzeX、ScienceCast 均无公开代码或权重链接，Litmaps、Connected Papers、Google Scholar、Semantic Scholar、CORE、SciX、Smart Citations Explorer 等检索工具暂未披露后续外部复现。
-- Empirical 核心结果与实证边界：在无共享全局相机、纯依赖机载私有视角下，MAWAM 将双机真实协同操作平均成功率推高至 67.8%（比同数据同相机复现的 MA-VLA 高 18.9 个百分点），并在 RoboFactory 2–4 臂仿真取得 90.3% 平均成功率；消融表 Table 8 揭示了真正机理——推理期把未来帧 token 冻结在初始噪声（Frozen future）未显著拉低成功率，而一旦从注意力序列彻底删去未来帧 token（No future tokens），四臂接力立即从 95.0% 归零至 0.0% → 证明多智能体世界—动作模型的核心价值在于训练期通过「队级未来视频监督」把跨机因果碰撞与节奏耦合写入共享中间计算槽位（Future-view tokens），而无需在部署时生成高保真未来像素视频。实证边界在于当前代码与模型权重均未开源，外部独立复现尚未出现，且主要对比基线（MA-VLA 的 π0.5 复现）属作者内部重训口径。
+- Empirical 结果与实证边界：在无共享全局相机、纯依赖机载私有视角下，MAWAM 将双机真实协同操作平均成功率推高至 67.8%（比同数据同相机复现的 MA-VLA 高 18.9 个百分点），并在 RoboFactory 2–4 臂仿真取得 90.3% 平均成功率；消融表 Table 8 揭示了真正机理——推理期把未来帧 token 冻结在初始噪声（Frozen future）未显著拉低成功率，而一旦从注意力序列彻底删去未来帧 token（No future tokens），四臂接力立即从 95.0% 归零至 0.0% → 证明多智能体世界—动作模型的核心价值在于训练期通过「队级未来视频监督」把跨机因果碰撞与节奏耦合写入共享中间计算槽位（Future-view tokens），而无需在部署时生成高保真未来像素视频。实证边界在于当前代码与模型权重均未开源，外部独立复现尚未出现，且主要对比基线（MA-VLA 的 π0.5 复现）属作者内部重训口径。
 
 ---
 
-### 一、 架构机理拆解：如何在不合并控制接口的前提下完成跨机协同？
+### 一、架构机理拆解：如何在不合并控制接口的前提下完成跨机协同？
 
 ![原论文 p.1 · Figure 1: One sample, the whole team’s future. Mawam generates every robot’s future c…](assets/auto_pdf_8f1cb399_fig1.png)
 
@@ -50,7 +50,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ---
 
-### 二、 量化基准、消融机制与反常发现复核
+### 二、量化基准、消融机制与反常发现复核
 
 ![原论文 p.5 · Figure 2: Joint actions, shared consequences. Each robot’s actions change the scene f…](assets/auto_pdf_8f1cb399_fig2.png)
 
@@ -74,13 +74,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ---
 
-### 三、 物理与系统落地边界核查（对标本工作台「S0/S1 端侧与算力墙」锚点）
+### 三、物理与系统落地边界核查（对标本工作台「S0/S1 端侧与算力墙」锚点）
 
 - ⚠️ 集中式 H100 推理延迟与通讯耦合边界（本工作台核查）：依据 Appendix Table 9 与 E.1，MAWAM 真实参数量为 2.76B 可训练参数（2.06B DiT + 0.70B 状态/动作编解码器，冻结 Cosmos-Reason1 与 Wan 2.1 VAE），在单卡 NVIDIA H100（fp32、2 步流匹配、编译后）上执行 1 次联合采样需 0.32 s（输出 24 步、锁步执行 8 步 = 0.53 s 控制周期）；对比 MA-VLA（π0.5，3.35B 参数、10 步流匹配）的 0.065 s 慢约 4.9 倍，且未计入双机图像采集汇总至集中协调器与回传控制器间的网络往返延迟。当仿真场景从 2 臂扩展至 4 臂时，单卡 L40（bf16、4 步未编译）耗时从 0.76 s / 1.40 s 上升至 1.85 s。
 - ⚠️ 硬件自由度阉割与触力觉缺位（本工作台推断）：真实实验将两台 Galaxea R1 Pro 的轮式底盘与 4-DoF 躯干完全锁死（固定俯倾 [25.8°, -43.0°, -48.7°, 0°] 与固定初始臂形），全过程无指尖触觉或腕部六维力矩反馈（延续了 GR00T 2 白皮书第 5 章承认的接触力感知缺口），对洗衣袋拉扯张力与毛巾褶皱摩擦只能靠 224×320 RGB 视觉被动估计——这直接解释了为何真机三项柔性/交接任务最高平均仅 67.8%（最难的洗衣袋装衣仅 53.3%），尚未达到工业产线 99%+ 无人值守门槛。
 - ❌ 代码与异构多机扩展未闭环：论文截至 2026-11-20 v2 版本未释放 GitHub 训练/部署代码与团队权重，且正则单形（4 顶点）与锁步重规划假设团队成员数固定（<= 4 台）、控制频率同构同步；在动态增减机器人、人机混编或异构轮臂+人形协同场景下，当前架构仍未验证。
 
-### 核心观点
+### 观点
 - ==观点==：MAWAM 把单机世界—动作模型（GR00T 2）以极低侵入代价（11 对低频 RoPE 改配 + Action-to-Video 偏置 + 角色嵌入）成功升维为多智能体协同策略，并给出强有力的消融铁证——多机 WAM 真正起作用的不是测试期去噪出来的像素画面，而是训练期「团队联合未来视频预测」逼出的跨机因果注意力隐空间；但在工程部署上，0.32 s 的 H100 集中式推理与锁步通信约束决定了它目前仍是实验室高延迟原型，距离上车端侧芯片（如 Jetson Thor）实现多机去中心化高频力控协作还差「Future-token 蒸馏减半计算 + 触力觉残差补盲」两步跃迁。
 
 ---

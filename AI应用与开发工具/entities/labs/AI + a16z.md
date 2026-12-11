@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Andreessen Horowitz 旗下 AI 主题播客
+- 定位与说明：Andreessen Horowitz 旗下 AI 主题播客
 - 关联账号与官方入口：
   - Apple Podcasts（AI + a16z）：[账号主页](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) · 登记对象 `digest-publisher-fe5bd6f422877c5b59ab8ecb` — Andreessen Horowitz 旗下 AI 主题播客
 
@@ -25,7 +25,7 @@
   > Yoko Li and Justine Moore speak with Ideogram founder and CEO Mohammad Norouzi about image generation models, design workflows, and the evolving relationship between AI and creative work. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

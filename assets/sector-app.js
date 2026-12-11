@@ -676,7 +676,7 @@ function renderEntityDisputesDrawer(sec1Md) {
   if (qCount) parts.push('追问 ' + qCount + ' 条');
   if (gCount) parts.push('缺口与争议 ' + gCount + ' 条');
   const suffix = parts.length ? '（' + parts.join(' · ') + '）' : '';
-  return `<details class="fiveq-drawer audit-drawer entity-disputes-drawer"><summary>核心问题与待核查争议${suffix}</summary><div class="audit-drawer-body">${renderMdSnippet(trimmed)}</div></details>`;
+  return `<details class="fiveq-drawer audit-drawer entity-disputes-drawer"><summary>问题与待核查争议${suffix}</summary><div class="audit-drawer-body">${renderMdSnippet(trimmed)}</div></details>`;
 }
 
 let _orderedReaderBlogsCache = null;
@@ -728,8 +728,8 @@ function stepReaderBlog(delta) {
 
 function enhanceReaderSemanticCallouts(contentEl) {
   if (!contentEl) return;
-  const verdictRe = /^(?:==)?(?:核心观点|观点|核心定义|核心判断|核心结论|本工作台判断|本工作台推断|本工作台核查)/;
-  const boundaryRe = /^(?:==)?(?:核心实证与边界|披露与财务边界|证据与披露边界|证据边界|信息缺口|来源缺口|反方边界|关键边界|反方与风险|风险与证伪条件|已知缺口)/;
+  const verdictRe = /^(?:==)?(?:核心观点|观点|核心定义|定义|核心判断|判断|核心结论|结论|本工作台判断|本工作台推断|本工作台核查)/;
+  const boundaryRe = /^(?:==)?(?:核心实证与边界|实证与边界|披露与财务边界|证据与披露边界|证据边界|信息缺口|来源缺口|反方边界|关键边界|反方与风险|风险与证伪条件|已知缺口)/;
   contentEl.querySelectorAll('p, li').forEach(el => {
     if (el.closest('blockquote, table, details')) return;
     const txt = (el.textContent || '').trim();
@@ -1001,7 +1001,7 @@ function openEntityModal(entityRef, updateHash = true) {
       for (const l of lines.slice(1)) {
         const tl = l.trim();
         if (!tl.startsWith('>')) continue;
-        let q = tl.slice(1).trim().replace(/^【[^】]{2,14}】\s*/, '').replace(/^导读核心结论[:：]\s*/, '').replace(/^为什么重要[:：]\s*/, '');
+        let q = tl.slice(1).trim().replace(/^【[^】]{2,14}】\s*/, '').replace(/^导读(?:核心结论|要点)[:：]\s*/, '').replace(/^为什么重要[:：]\s*/, '');
         if (!q || /^说明[:：]/.test(q) || /^[-—]+$/.test(q) || /^—\s*(?:PDF|原文|批注)/i.test(q)) continue;
         quoteLines.push(q);
       }
@@ -1061,7 +1061,7 @@ function openEntityModal(entityRef, updateHash = true) {
     const expandBtn = rows.length > initialLimit
       ? `<button type="button" class="ent-art-more-btn" data-ent-art-expand>展开其余 ${rows.length - initialLimit} 篇（共 ${rows.length} 篇）</button>`
       : '';
-    return `<div class="ent-art-wrap"><div class="table-wrap"><table class="ent-art-table"><thead><tr><th>日期</th><th>文章与核心要点</th><th>来源</th><th>一手源</th></tr></thead><tbody>${rowsHtml}</tbody></table></div>${expandBtn}</div>`;
+    return `<div class="ent-art-wrap"><div class="table-wrap"><table class="ent-art-table"><thead><tr><th>日期</th><th>文章与要点</th><th>来源</th><th>一手源</th></tr></thead><tbody>${rowsHtml}</tbody></table></div>${expandBtn}</div>`;
   };
 
   const wireEntityModalInteractions = (containerEl) => {
@@ -2065,7 +2065,7 @@ function selectNode(nodeId, fromUserAction = false) {
     if (spotBtn) spotBtn.textContent = '显示全部节点';
   }
   applyNodeHighlight(nodeId);
-  const cat = DATA.categoryMeta[node.category] || { label: '核心节点' };
+  const cat = DATA.categoryMeta[node.category] || { label: '节点' };
   document.getElementById('insp-id').textContent = node.id;
   document.getElementById('insp-cat').textContent = cat.label;
   document.getElementById('insp-hub').innerHTML = node.isHub
@@ -2392,7 +2392,7 @@ function renderArchive() {
     } else if (!q && activeEntitySort === 'weight' && ordered.length > 16) {
       const hubs = ordered.slice(0, 16);
       const rest = ordered.slice(16);
-      bodyHtml = '<div class="ent-subhead">核心枢纽 · Top 16</div>'
+      bodyHtml = '<div class="ent-subhead">主要枢纽 · Top 16</div>'
         + '<div class="ent-hub-grid">' + hubs.map(secEntityHubCardHtml).join('') + '</div>'
         + `<div class="ent-subhead">书末索引 · 其余 ${rest.length} 项</div>`
         + '<div class="ent-book-index">' + rest.map(secEntityIdxItemHtml).join('') + '</div>';
@@ -3088,7 +3088,7 @@ renderArchive();
       const mobileClusters = clusters.map(cl => {
         const names = cl.indices.map(ni => `[${stackModel.nodes[ni].layer.code}] ${shortPatLabel(stackModel.nodes[ni].pattern.patternLabel, 9)}`).join(' + ');
         return `<div class="stack-cluster-card" data-sc-arch="${escHtml(cl.id)}">
-          <div style="display:flex;justify-content:space-between;font-size:12px;"><span>流派 ${escHtml(cl.id)}（${cl.indices.length} 条 · 跨 ${cl.layerSpan} 层）</span><span style="font-family:var(--font-mono);color:var(--accent);">${cl.coreUnits.length} 核心${useBasis === 'blog' ? '文献' : '主体'}</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;"><span>流派 ${escHtml(cl.id)}（${cl.indices.length} 条 · 跨 ${cl.layerSpan} 层）</span><span style="font-family:var(--font-mono);color:var(--accent);">${cl.coreUnits.length} 主要${useBasis === 'blog' ? '文献' : '主体'}</span></div>
           <div style="font-size:11.5px;color:var(--muted);margin-top:3px;">${escHtml(names)}</div>
         </div>`;
       }).join('');
@@ -3454,7 +3454,7 @@ renderArchive();
             <div class="pnp-art-list">
               ${clNodes.map(nd => `<div class="pnp-art-row"><div class="pnp-art-meta"><span class="stack-dot" style="background:${nd.layer.color};vertical-align:0;"></span> ${escHtml(nd.layer.code)} ${escHtml(nd.layer.label)}</div><div class="pnp-art-ttl"><button type="button" class="pnp-row-btn" data-jump-cluster="${escHtml(nd.key)}">${escHtml(nd.pattern.patternLabel)} (${nd.pattern.count}条)</button></div></div>`).join('')}
             </div>
-            ${cl.coreUnits.length ? `<div class="pnp-subhead">高归属核心${useBasis === 'blog' ? '来源' : '主体'}（命中 ≥2 条流派内路线）</div><div class="pnp-edge-chips">${cl.coreUnits.slice(0, 12).map(cu => useBasis === 'blog' ? `<a class="pnp-edge-chip" href="${escHtml(cu.unit.deepHash)}" data-open-blog="${escHtml(cu.unit.blogFile)}">${escHtml(cu.unit.title)} (${cu.hitCount}项)</a>` : `<button type="button" class="pnp-edge-chip" data-jump-entity="${escHtml(cu.unit.entityKey)}">${escHtml(cu.unit.entity)} (${cu.hitCount}/${clNodes.length})</button>`).join('')}</div>` : ''}
+            ${cl.coreUnits.length ? `<div class="pnp-subhead">高归属${useBasis === 'blog' ? '来源' : '主体'}（命中 ≥2 条流派内路线）</div><div class="pnp-edge-chips">${cl.coreUnits.slice(0, 12).map(cu => useBasis === 'blog' ? `<a class="pnp-edge-chip" href="${escHtml(cu.unit.deepHash)}" data-open-blog="${escHtml(cu.unit.blogFile)}">${escHtml(cu.unit.title)} (${cu.hitCount}项)</a>` : `<button type="button" class="pnp-edge-chip" data-jump-entity="${escHtml(cu.unit.entityKey)}">${escHtml(cu.unit.entity)} (${cu.hitCount}/${clNodes.length})</button>`).join('')}</div>` : ''}
             <div class="pnp-subhead">代表切片按时间倒序（共 ${clClaims.length} 条）</div>
             <div class="pnp-art-list">${clClaims.slice(0, 28).map(renderStackClaimCard).join('')}</div>
           </div>`;

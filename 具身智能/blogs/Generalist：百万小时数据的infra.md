@@ -31,17 +31,17 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Generalist AI 百万小时数据基建与 GEN-0 / GEN-1 / GEN-1.5 架构是什么（核心定义）==：这是一套面向物理操控基座模型的端到端具身数据与训练基础设施栈，通过通用操控接口 UMI（Universal Manipulator Interface）注塑成型单自由度无源手持夹爪统一人类采数员与目标机器人的末端执行器物理形态，配合 SD 卡物理物流与 300 槽位高密入云网关（Mega Uploader）、自研高并发调度引擎 Airflow 4、AV1 十倍存储压缩、免落盘按帧字节偏移流式 DataLoader 及俄亥俄至悉尼跨洋 Direct Connect 专线，支撑 8 个月近 1,000,000 小时真实操控数据的连续预训练，从而将下游任务微调数据需求从 GEN-0 的约 1,000 小时压缩至 GEN-1.5 的 1 小时以内（简单任务支持 3–12 秒演示视频零梯度更新 In-Context 推理）。
 
 - 背景与归属：主讲人 Kathleen Brandes 系 Generalist AI 技术团队成员（Member of Technical Staff，MIT B.S.，曾任 Boston Dynamics 与 Optimus Ride 机器人软件与运动规划工程师、Tesla Autopilot Automatic Lane Change 与 Tesla Bot End-to-End Manipulation Engineer、Adagy Robotics 联合创始人，Forbes 30 Under 30 Manufacturing & Industry 2025）。核心材料为 Brandes 于 2026 年 10 月 1 日在旧金山 Modal Runtime 2026 峰会发表的官方技术演讲《[The High-Stakes Infrastructure Problems That Are Defining Robotics](https://www.youtube.com/results?search_query=%22The+High-Stakes+Infrastructure+Problems+That+Are+Defining+Robotics%22+Kathleen+Brandes)》（发布于 [Modal Labs 官方 YouTube 频道](https://www.youtube.com/@ModalLabs) 与 [Modal Runtime 会议主页](https://modal.com/runtime)），并由联合创始人兼 CTO Andrew J. (Andy) Barry（MIT CSAIL 博士，师承 Russ Tedrake，前 Boston Dynamics Senior Roboticist，主导 Spot 机械臂核心研发，个人主页 [abarry.org](https://abarry.org/)）与联合创始人兼 CEO Pete Florence（前 Google DeepMind Senior Staff Research Scientist，Implicit Behavioral Cloning、RT-2 与 PaLM-E 主导作者）及联合创始人 Andy Zeng 等人的官方技术博客（[GEN-0](https://generalistai.com/blog/nov-04-2025-GEN-0)、[GEN-1](https://generalistai.com/blog/gen-1)、[GEN-1.5](https://generalistai.com/blog/gen-1.5) 等）与伴随播客专访构成完整一手档案；按工作区实体关系，Modal 亦为 Generalist AI 的算力基础设施供应方（提供 Serverless 按需 GPU 支撑其微调流水线）。
 
-- 核心实证与边界：一手演讲与技术博客披露的量化结果为，语料规模由 2025 年 11 月的 270,000+ 小时（周增 >10,000 小时）扩展至 2026 年 10 月逼近 1,000,000 小时；单条高清视频文件约 20 GB，原始多视角视频语料约 100 PB，经 AV1 编码与随机帧访问布局优化压缩 10 倍至约 10 PB；Apache Airflow 在约 10,000 并发任务触发控制面瓶颈后由内部 Airflow 4 接管；模型层面，基于 Harmonic Reasoning 架构在约 7B 参数处跨越性能相变阈值（低于 7B 发生 ossification 僵化），特定任务微调数据需求从 GEN-0（约 1,000 小时、约 80% 成功率）降至 GEN-1（约 100 小时、高达 99% 成功率、3 倍执行速度与错误恢复能力），再降至 GEN-1.5（复杂任务约 1 小时或 1–10 步梯度更新，简单任务支持 3–12 秒演示视频 0 梯度步 In-Context Physical Learning）。实证边界方面，Generalist AI 尚未公开 GEN-0、GEN-1 与 GEN-1.5 三代模型横向对比的具体评测任务清单、成功判定标准及失败模式分布，尚无法排除跨代评测任务难度变化带来的分母漂移；同时，内部 Airflow 4 控制面改造细节、Mega Uploader 的 PCIe/USB 硬件拓扑图纸及 AV1 按帧字节偏移 DataLoader 的 GOP 索引实现均未开源或发表白皮书。
+- 实证与边界：一手演讲与技术博客披露的量化结果为，语料规模由 2025 年 11 月的 270,000+ 小时（周增 >10,000 小时）扩展至 2026 年 10 月逼近 1,000,000 小时；单条高清视频文件约 20 GB，原始多视角视频语料约 100 PB，经 AV1 编码与随机帧访问布局优化压缩 10 倍至约 10 PB；Apache Airflow 在约 10,000 并发任务触发控制面瓶颈后由内部 Airflow 4 接管；模型层面，基于 Harmonic Reasoning 架构在约 7B 参数处跨越性能相变阈值（低于 7B 发生 ossification 僵化），特定任务微调数据需求从 GEN-0（约 1,000 小时、约 80% 成功率）降至 GEN-1（约 100 小时、高达 99% 成功率、3 倍执行速度与错误恢复能力），再降至 GEN-1.5（复杂任务约 1 小时或 1–10 步梯度更新，简单任务支持 3–12 秒演示视频 0 梯度步 In-Context Physical Learning）。实证边界方面，Generalist AI 尚未公开 GEN-0、GEN-1 与 GEN-1.5 三代模型横向对比的具体评测任务清单、成功判定标准及失败模式分布，尚无法排除跨代评测任务难度变化带来的分母漂移；同时，内部 Airflow 4 控制面改造细节、Mega Uploader 的 PCIe/USB 硬件拓扑图纸及 AV1 按帧字节偏移 DataLoader 的 GOP 索引实现均未开源或发表白皮书。
 
 > 口径与利益披露：核心演讲发生于算力供应商 Modal Labs 主办的商业技术峰会（Runtime 2026），演讲者 Kathleen Brandes 属 Generalist AI 在职工程师，内容天然突出自研数据飞轮扩展效率与 Modal On-Demand GPUs / Volumes 在当日微调闭环中的协同表现；伴随播客专访亦为创始团队公开路演与融资传播语境（如涉及 \$400M 融资讨论），工程瓶颈描述具备一线实操参考价值，但跨代成功率跃升指标需待独立标准化基准复核。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 一手演讲定位与伴随原声播客清单
 
@@ -94,7 +94,7 @@ Brandes 在演讲中将传统具身数据范式拆解为三类受限路径：仿
 | GEN-1（2026-04） | 扩展多环境 UMI 与多本体机器人联合预训练 | 支撑更大规模跨本体与空间先验收敛 | 约 100 小时微调 -> 高达 99% 成功率、3 倍速度、自主恢复 |
 | GEN-1.5（2026-08/10） | 8 个月近 1,000,000 小时物理交互预训练 + Modal On-Demand GPUs | 日均百级并发微调与跨洋专线流式按帧加载 | 复杂任务 <=1 小时（1–10 步梯度）；简单任务 3–12 秒视频 0 梯度步 In-Context 推理 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Generalist AI 在百万小时级物理数据规模下展现的核心护城河在于「硬件同构（UMI 消除重定向误差）+ 极端成本压降的物流/流式存储/调度全栈基建（将 100 PB 视频压缩并零落盘直喂跨洋集群）」，这使其率先验证了具身基座模型在 7B 参数之上跨越预训练数据规模拐点后向样本内学习（In-Context）收敛的工程可行性；但从 80% 到 99% 乃至单样本的跨代跃升目前仍依赖公司自述与演示，后续需重点跟踪其是否公布跨代统一评测基准、复杂接触任务的工业长程稳定性（MTBF）以及 10 PB 级 AV1 语料持续清洗与去重对边际收益的实际贡献。
 

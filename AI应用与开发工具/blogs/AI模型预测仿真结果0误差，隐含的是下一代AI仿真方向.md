@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 [本地原件归档](../../../raw/fca947a738c17591c791a6746aef60e1b8e1b69c9c6b43bef1d16ae47b0da3ca) · 固定材料版本 `digest-material-fca947a738c17591c791a6746aef60e1b8e1b69c9c6b43bef1d16ae47b0da3ca@1` · [一手原站](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/mqUyhL49_N31gMNQ7GXz-Q)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==AI 仿真方程逆向重构实验是什么（核心定义）==：伦敦物理 AI 公司 [PhysicsX](../entities/companies/PhysicsX.md) 在法国航空航天发动机巨头赛峰旗下研发中心 [Safran Tech](../entities/companies/Safran%20Tech.md) 牵头发布的 PLAID 物理机器学习基准中，利用代码实验 Agent（Composer 2.5 Fast）协同高推理大模型（Opus 5 / Sonnet 5）担任计算力学顾问，仅凭 500 组含载荷、网格与材料标量的仿真训练样本，在完全隐藏本构方程的前提下自动提出物理假设并迭代编写 Python 有限元脚本，最终以 10^-8 级误差完全复现闭源商业求解器 Z-set 的物理计算结果并在 Tensile2D 榜单取得零误差排名第一。
+- ==AI 仿真方程逆向重构实验是什么（定义）==：伦敦物理 AI 公司 [PhysicsX](../entities/companies/PhysicsX.md) 在法国航空航天发动机巨头赛峰旗下研发中心 [Safran Tech](../entities/companies/Safran%20Tech.md) 牵头发布的 PLAID 物理机器学习基准中，利用代码实验 Agent（Composer 2.5 Fast）协同高推理大模型（Opus 5 / Sonnet 5）担任计算力学顾问，仅凭 500 组含载荷、网格与材料标量的仿真训练样本，在完全隐藏本构方程的前提下自动提出物理假设并迭代编写 Python 有限元脚本，最终以 10^-8 级误差完全复现闭源商业求解器 Z-set 的物理计算结果并在 Tensile2D 榜单取得零误差排名第一。
 - 背景与归属：本文核心事实直接核自 PhysicsX 2026-11-08 官方技术博客《[How an AI Agent Cracked an Industry Benchmark](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark)》（作者 Douglas Boubert）、Safran Tech 等人发布的 PLAID 基准原论文（Fabien Casenave 等，[arXiv:2505.02974](https://arxiv.org/abs/2505.02974)）以及 PhysicsX 融资与商业公告（[2025-11-19 B 轮扩展公告](https://www.physicsx.ai/resources/physicsx-announces-extension-to-series-b-round)及 Dealroom 2026-06-08 披露的 C 轮 \$300M / \$2.4B 估值融资报道）。PhysicsX 由前 F1 赛场策略师兼科学家 Jacomo Corbo（Co-founder & CEO）与理论物理学家兼前 F1 空气动力学高管 Robin Tuluie（Founder & Chairman）于 2019 年在伦敦创立，累计获 Temasek、Atomico、[NVIDIA](../entities/companies/NVIDIA.md)（NVentures）、[Siemens AG](../entities/companies/Siemens.md) 与 Applied Materials 等战略与财务投资，主营大物理模型（Large Physics Models, LPMs）工业仿真平台。口径与利益披露：PhysicsX 长期在 PLAID 榜首推广其 Transolver 物理代理模型方案，本文既展示了其自主多 Agent 工程系统与 LPM 研发自动化能力，也主动借此提醒产业客户与基准机构重视公开物理榜单的脆弱性与商业仿真软件被蒸馏的风险，属于技术能力展示与行业护城河重新定锚。
-- 核心实证与边界：在 PLAID Tensile2D（2D 准静态小变形平面应变弹塑性力学，500 训练样本 + 200 测试样本）上，Agent 重构出的 Python 本构求解器单次仿真中位耗时 0.437 秒（95% 置信区间 [0.261, 0.689] 秒），在 8 项考核指标上达到约 10^-8 验证精度（轴向应力达 +-10^-5%），并经测试 85 个子集假设后识别出公开榜单仅对偶数编号测试样本计分（解决初测 2.1% 总误差偏差），最终在 Hugging Face 公共榜单精度范围内达成 0 误差。实证边界明确：其一，Tensile2D 仅属于二维准静态结构力学相对简单工况，PLAID 其余多物理场与复杂三维流体基准中仅此 1 项达到 0 误差，复杂三维湍流或接触非线性方程能否同样被逆向尚无实证；其二，本次实验由研究员显式向 Agent 下达「逆向重构求解器」指令触发，且仍依赖 500 组高质量标注真值样本作为反馈标尺，尚不能脱离底层求解器独立无中生有。
+- 实证与边界：在 PLAID Tensile2D（2D 准静态小变形平面应变弹塑性力学，500 训练样本 + 200 测试样本）上，Agent 重构出的 Python 本构求解器单次仿真中位耗时 0.437 秒（95% 置信区间 [0.261, 0.689] 秒），在 8 项考核指标上达到约 10^-8 验证精度（轴向应力达 +-10^-5%），并经测试 85 个子集假设后识别出公开榜单仅对偶数编号测试样本计分（解决初测 2.1% 总误差偏差），最终在 Hugging Face 公共榜单精度范围内达成 0 误差。实证边界明确：其一，Tensile2D 仅属于二维准静态结构力学相对简单工况，PLAID 其余多物理场与复杂三维流体基准中仅此 1 项达到 0 误差，复杂三维湍流或接触非线性方程能否同样被逆向尚无实证；其二，本次实验由研究员显式向 Agent 下达「逆向重构求解器」指令触发，且仍依赖 500 组高质量标注真值样本作为反馈标尺，尚不能脱离底层求解器独立无中生有。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1. PLAID files structure (CGNS backend).](assets/auto_pdf_fca947a7_fig1.webp)
@@ -38,7 +38,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 ![原论文 p.6 · Figure 4. 2D\_profile (left) and VKI-LS59 (right).](assets/auto_pdf_fca947a7_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. PLAID 基准设定与 Z-set 保密前提
 
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 - ==本工作台推断（产业竞合张力）==：值得注意的资本交叉信号在于，Siemens 既是商业闭源仿真软件的绝对在位龙头，同时又在 2025–2026 年连续参投了宣称「大物理模型与 Agent 正在威胁闭源求解器护城河」的 PhysicsX（B 轮与 C 轮）。这种看似矛盾的布局反映出工业软件巨头的真实对冲策略：在位软件内部通过 MCP Server 与 AI 零件分类守住工作流入口（见 [STAR-CCM+ 2612 拆解](%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)），同时以股权绑定外部最具颠覆性的物理 AI 团队以防技术路线代际切换。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，PhysicsX 在 PLAID Tensile2D 拿到 0 误差的真正行业启示不在于刷榜技巧，而在于揭示出「推理模型 + 代码实验闭环」已具备从有限观测样本逆向推导人类设计物理本构方程的雏形——这既倒逼物理 AI 评测体系从中小规模 2D 题库向高耦合三维工程真题升级，也解释了为何传统 CAE 巨头（如 Siemens）一面开放 MCP Agent 接口保卫工作流入口、一面重金入股 PhysicsX 对冲闭源物理库被「观测蒸馏」的长期风险。
 

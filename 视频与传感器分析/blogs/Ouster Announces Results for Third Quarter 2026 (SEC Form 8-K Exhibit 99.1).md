@@ -23,15 +23,15 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/15481e6390c203458b30ea550e64cc6434ee1db440ad4664dea34643c613286e) · 固定材料版本 `digest-material-15481e6390c203458b30ea550e64cc6434ee1db440ad4664dea34643c613286e@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm)
 
-### Ouster Q3 2026 Form 8-K Exhibit 99.1 是什么（核心定义）
+### Ouster Q3 2026 Form 8-K Exhibit 99.1 是什么（定义）
 
-- ==核心定义==：本文件为总部位于美国加州旧金山（San Francisco, CA）的 Physical AI 感知企业 Ouster, Inc.（SEC 原件披露交易所为 Nasdaq: OUST，CIK 0001816581；库内主体规范键沿用历史名称 Ouster, Inc. (NYSE: OUST)）于 2026 年 11 月 3 日向美国证监会递交的 Form 8-K 附件 Exhibit 99.1（Ouster Announces Results for Third Quarter 2026）业绩公告原件，完整披露截至 2026 年 9 月 30 日第三季度（Three Months Ended September 30, 2026）的未审计合并损益表（Condensed Consolidated Statements of Operations）、资产负债表（Condensed Consolidated Balance Sheets）、9 个月现金流量表（Cash Flows）、Non-GAAP Financial Measures（含 Non-GAAP Gross Profit 与 Non-GAAP Gross Margin 调节表）、Fourth Quarter 2026 Outlook 及 Ouster CEO Angus Pacala 对 Rev8 与 Stereolabs 整合进展的正式声明。
+- ==定义==：本文件为总部位于美国加州旧金山（San Francisco, CA）的 Physical AI 感知企业 Ouster, Inc.（SEC 原件披露交易所为 Nasdaq: OUST，CIK 0001816581；库内主体规范键沿用历史名称 Ouster, Inc. (NYSE: OUST)）于 2026 年 11 月 3 日向美国证监会递交的 Form 8-K 附件 Exhibit 99.1（Ouster Announces Results for Third Quarter 2026）业绩公告原件，完整披露截至 2026 年 9 月 30 日第三季度（Three Months Ended September 30, 2026）的未审计合并损益表（Condensed Consolidated Statements of Operations）、资产负债表（Condensed Consolidated Balance Sheets）、9 个月现金流量表（Cash Flows）、Non-GAAP Financial Measures（含 Non-GAAP Gross Profit 与 Non-GAAP Gross Margin 调节表）、Fourth Quarter 2026 Outlook 及 Ouster CEO Angus Pacala 对 Rev8 与 Stereolabs 整合进展的正式声明。
 
 ### 背景、发布主体与立场归属
 
 - 场景与利益披露：本材料为上市公司法定业绩新闻稿原件（受 1995 年《Private Securities Litigation Reform Act》及 Securities Act / Securities Exchange Act 安全港条款约束），立场代表 Ouster 管理层（Ouster CEO Angus Pacala）面向 Americas、Europe 与 Asia-Pacific 投资者汇报收购 Stereolabs 后的整合表现，并预告 2026-11-18 出席 New York City 的 ROTH Technology Conference 及 2026-12-16 出席 Northland Growth Conference。需要披露三项核心利益与口径背景：第一，Ouster 截至 2026Q3 仍处于 GAAP 净亏损与经营性现金流净流出状态，且 2026 年前 9 个月通过 ATM 市价增发（净募资 \$97,985k）与承销公开发行（净募资 \$191,850k）合计募集权益资金 \$289.84M（叠加 ESPP 员工购股计划 \$1,332k 与期权行权 \$3,789k、以及 RSUs 归属代扣税款 \$1,337k，推高期末加权股本至 71.47M 股，同比增 23.3%）；第二，Non-GAAP Financial Measures（含 Adjusted EBITDA）亦被董事会（Board）与管理层用作薪酬绩效考核指标，管理层在新闻稿高亮「连续第 15 个季度产品营收增长」与「47% Non-GAAP Gross Margin」，并将 2026Q2 的 49% GAAP / 53% Non-GAAP 毛利率基准明确备注为受约 1,000 bps 一次性退税（one-time refund）推高；第三，SEC 公告原文写明 Nasdaq: OUST，与本库历史建档名称中的 NYSE 标注存在交易所后缀差异（不改变 CIK 0001816581 同一法定主体归属）。
 
-### 核心实证与边界
+### 实证与边界
 
 - 量化实证核心结论（直接取自 Form 8-K Exhibit 99.1 原件）：
   1. 营收与出货结构：2026Q3 总营收达 \$59,325k（+50.1% YoY，+8.6% QoQ），其中产品收入 \$56,032k（+41.9% YoY，+6.2% QoQ）、专利授权与特许权使用费（Royalties）\$3,293k（对比 2025Q3 的 \$38k 与 2026Q2 的 \$1,863k）；单季确认收入的传感器总出货量突破 27,000 台套，其中 LiDAR 占约 27%（即约 7,300+ 台），Stereolabs 双目相机占约 73%（即约 19,700+ 台），并给出 2026Q4 营收指引 \$61M–\$64M。
@@ -76,7 +76,7 @@ origin_domain: "sec"
 
 - 行业分化坐标：在西方纯车载前装 LiDAR 玩家经历出清（Luminar 重组、Aeva 产品端低毛利）的背景下，Ouster 通过并购 Stereolabs 构建了「数字 LiDAR（REV7/REV8/DF）+ 双目深度相机（ZED）+ 边缘计算盒（ZED Box 2）+ 空间软件（Gemini / BlueCity）」的多模态全栈，聚焦仓储 AMR、智慧交通、国防与测绘等非车规市场，从而将 2026Q3 营业亏损收窄至 \$(19.26)M、Adjusted EBITDA 亏损收窄至 \$(3.39)M，并依托 \$421M 零负债现金池获得极长的商业化跑道（相对中系龙头禾赛科技与速腾聚创凭借车规 ASIC 规模向机器人单季 9 万–14.5 万台级出货压低 BOM 成本的路径，Ouster 的壁垒在于软件栈、BABA 联邦合规基建准入与多模态融合集成度）。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台基于 Ouster Q3 2026 Form 8-K Exhibit 99.1 原件判断，Ouster 已凭 \$59.33M 营收（+50.1% YoY）、\$-3.39M Adjusted EBITDA 及 \$421M 零负债现金储备确立了西方非车规物理 AI 传感器阵营中最稳健的财务底盘，Q4 2026 指引（\$61M–\$64M）亦验证了成长惯性；但剥离 \$3.29M 高变动性 Royalties 后，2026Q3 纯产品 Non-GAAP 毛利率实为 43.51%（低于 45% 底线），直接实证了 Stereolabs 低单价相机占比升至 73% 后的毛利稀释效应——2027 年估值能否重估取决于 Rev8 原生彩色 LiDAR 放量与 ZED 开发者向 Gemini/BlueCity 软件栈交叉转化的提价速度，否则单纯靠视觉相机走量将长期压制纯产品毛利率上限。
 

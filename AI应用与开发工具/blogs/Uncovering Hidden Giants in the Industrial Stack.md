@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 [本地原件归档](../../../raw/cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97) · 固定材料版本 `digest-material-cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97@1` · [一手原站](https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Agentic Operator（连续流程制造代理式操作员，核心定义）==：面向炼油、化工等 24/7 连续流程制造（Continuous Manufacturing）场景构建的 AI 智能体运行框架（Harness），通过连续读取历史数据库（Historian）、分布式控制系统（DCS）报警日志、化验室数据与管道仪表流程图（P&ID），结合 Aspen HYSYS 等物理过程仿真器开展根因推理，并以开环（Open-loop）方式向人类操作员输出具备物理确定性与可审计推理链的运营建议。
+- ==Agentic Operator（连续流程制造代理式操作员，定义）==：面向炼油、化工等 24/7 连续流程制造（Continuous Manufacturing）场景构建的 AI 智能体运行框架（Harness），通过连续读取历史数据库（Historian）、分布式控制系统（DCS）报警日志、化验室数据与管道仪表流程图（P&ID），结合 Aspen HYSYS 等物理过程仿真器开展根因推理，并以开环（Open-loop）方式向人类操作员输出具备物理确定性与可审计推理链的运营建议。
 - 背景与归属：本文由 Andreessen Horowitz（a16z）企业软件投资团队成员 David Haber、Fabrizio Serafini 与 Julian Marx 于 2026 年 12 月 10 日发表于 a16z 官方通讯（a16z.news）及官网（a16z.com）。场景与利益披露：本文属于风险投资机构面向工业 AI 赛道的投资假设与项目寻源（Sourcing）备忘录，文末明确号召正在构建代理式操作员的创业团队与 a16z 接洽，且附带非投资建议及关联方利益披露声明，立场上天然倾向于发掘 AI-native 挑战者切入传统工业软件生态的窗口期。
-- 核心实证与边界：文章援引的量化依据主要来自宏观产业统计与传统巨头历史经营指标（包括美国制造业年均超 3 万亿美元增加值与超 1200 万就业人口、2026 年 10 月超 50 万个制造岗位空缺与约 380 万名 55 岁以上老龄从业者、PI System 年均客户流失率仅 1.3%、AspenTech 在 2021 年服务目标市场前 20 大企业中的 80% 以上、OSIsoft 在 2020 年服务全球前 40 大油气公司中的 38 家）；所提出的四步代理推理闭环尚属架构蓝图与行业访谈归纳，原文未提供已投产 AI 系统的真实工厂 ROI、误报率或安全性验证基准数据。
+- 实证与边界：文章援引的量化依据主要来自宏观产业统计与传统巨头历史经营指标（包括美国制造业年均超 3 万亿美元增加值与超 1200 万就业人口、2026 年 10 月超 50 万个制造岗位空缺与约 380 万名 55 岁以上老龄从业者、PI System 年均客户流失率仅 1.3%、AspenTech 在 2021 年服务目标市场前 20 大企业中的 80% 以上、OSIsoft 在 2020 年服务全球前 40 大油气公司中的 38 家）；所提出的四步代理推理闭环尚属架构蓝图与行业访谈归纳，原文未提供已投产 AI 系统的真实工厂 ROI、误报率或安全性验证基准数据。
 
 ### 连续流程制造的运营张力与劳动力断层
 
@@ -79,7 +79,7 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 （注：原文开篇通讯导读部分亦顺带索引了同期 a16z 内容动态，包括 Martin Casado 与斯坦福大学 Kayvon Fatahalian 合著的《The Bitter Bill》、Daisy Wolf 晋升为 a16z General Partner、年度 Cosign Awards，以及 Ivan Makarov 与 David Borecky 讨论 AI 时代 Tokens 与 Credits 收入确认的文章和 Sarah Wang、Caroline Goggins 等署名发布的投资动态，均属通讯编辑部索引信息，与工业栈主文相对独立。）
 
-### 核心观点
+### 观点
 
 - ==观点==：据 a16z 团队（David Haber、Fabrizio Serafini、Julian Marx）判断，连续流程制造软件栈已被 Emerson、ABB、Honeywell、AVEVA/Schneider Electric 等「隐形巨头」通过长期并购高度锁定且具备极高转换成本，但巨头间互不兼容的跨厂商割据状态与稳态监控定位，为具备中立跨栈集成能力、采用开环可审计架构并结合物理仿真器（如 HYSYS）的 AI-native 代理式操作员提供了从「控制层」向「推理层」跃迁的结构性切入窗口。
 

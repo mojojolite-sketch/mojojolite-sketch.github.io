@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Monitoring the Situation (MTS) 科技与商业直播访谈频道
+- 定位与说明：Monitoring the Situation (MTS) 科技与商业直播访谈频道
 - 关联账号与官方入口：
   - YouTube（MTS (YouTube)）：[账号主页](https://www.youtube.com/@mtsituation) · 登记对象 `digest-publisher-981d07f38ed37f3d1df9e4b2` — Monitoring the Situation (MTS) 科技与商业直播访谈频道
 
@@ -23,7 +23,7 @@
   > = STRUCTURED EPISODE SUMMARY, METRICS & KEY QUOTES = Key Takeaways Baseten's Charlie O'Neill argues recursive self-improvement under the transformer+RL paradigm will stay weak, since compute and experiment bottlenecks mean AI research automation is harder than assumed and fast takeoff unlikely. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -27,15 +27,15 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/2d58c86bebb4f3c44a99e7695d299c97c06994b66e68fadc99c338ef8344ff89) · 固定材料版本 `digest-material-2d58c86bebb4f3c44a99e7695d299c97c06994b66e68fadc99c338ef8344ff89@1` · [一手原站](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Harvey Frontier Marketing Org 是什么（核心定义）==：Harvey 市场与开发工具团队构建的代理驱动（agent-powered）创意生产体系，通过 MCP（Model Context Protocol）将前沿模型接入 Figma、Figma Motion、Figma Weave、ElevenLabs 与内部代理平台 Spectre，并把品牌规范拆解为类似 AGENTS.md 的层级式组件真源库，将单条人工提示词调优转为可并发执行的发布片与客户定制演示视频管线。
 - 背景与归属：一手信息源自 [Harvey 官方技术博客](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org)（2026 年 10 月 21 日发布），署名为 Harvey 市场负责人 Shawn Farsai 与 Gabe Pereyra；开发工具团队成员 Joey 参与搭建 Spectre 创意代理集成，系统内使用的标准配音音色克隆自团队成员 Ashleigh Whittaker 的公开影像素材。
-- 核心实证与边界：实测吞吐方面，Shawn Farsai 在此前 14 天内跨 Figma、ElevenLabs 与 Figma Weave 累计消耗 15.6B tokens；三通道并行总线单批任务在 69 分钟内产出 36 条账户定制演示视频，触发 Figma 每日调用上限后由夜间代理继续生成后续 97 条视频的脚本与配音。实证边界方面，官方未披露三款工具各自独立的 token 占比、Figma 日调用配额阈值及对应美元 API 账单成本；同时也未公布账户定制视频的销售打开率、PoC 转化增量、客户反馈归因，以及 Spectre 在跨部门场景下的总调用规模与人工审批通过率（文中图表的账户名称与联系人均为虚构占位）。
+- 实证与边界：实测吞吐方面，Shawn Farsai 在此前 14 天内跨 Figma、ElevenLabs 与 Figma Weave 累计消耗 15.6B tokens；三通道并行总线单批任务在 69 分钟内产出 36 条账户定制演示视频，触发 Figma 每日调用上限后由夜间代理继续生成后续 97 条视频的脚本与配音。实证边界方面，官方未披露三款工具各自独立的 token 占比、Figma 日调用配额阈值及对应美元 API 账单成本；同时也未公布账户定制视频的销售打开率、PoC 转化增量、客户反馈归因，以及 Spectre 在跨部门场景下的总调用规模与人工审批通过率（文中图表的账户名称与联系人均为虚构占位）。
 
 > 口径与利益披露：本文全部事实源自 Harvey 官方发布的技术博客，作者在文首声明该文系回应 Figma 关于「Harvey 基于其 MCP server 正在构建什么」的提问；系统栈涉及 Harvey 自研平台与外部商业产品（Figma、Figma Weave、ElevenLabs、Claude、Enterpret MCP），不含独立第三方审计或商业转化归因报告。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 像维护代码库一样构建层级式品牌与产品真源
 
@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 | 视频生产并发能力 | 单条往返调整耗时 15–20 分钟；多代理挤占单文件导致排队 2 分钟超时 | 44 套标准化流程 + 750 行 JS 引擎 + 三通道并行总线，实现 69 分钟产出 36 条成片（日限后夜间续跑 97 条脚本配音） |
 | 跨职能协同入口 | 设计师在单一文件内手动串联评审与修改 | 业务、法务与销售在 Slack 线程通过 Spectre 派发变更，代理直接改图并回传待审清单 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Harvey 案例展示了垂直 AI 应用公司将软件工程治理原语（层级 AGENTS.md、单一真源组件库、并行总线与自动化 contact sheets 门禁）迁移至市场创意管线的可行路径；该架构的复用前提在于先用 Figma 等具备严格网格与组件约束的中间载体补齐结构化状态校验，再通过 MCP 接入 CRM 与通话数据，而 15.6B tokens 消耗对应的单位成片边际成本及实际销售转化回报仍属未披露的关键待证项。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Mundo 第一作者 Yihang Luo 及导师 Xingang Pan、Chen Change Loy 所属实验室。
+- 定位与说明：Mundo 第一作者 Yihang Luo 及导师 Xingang Pan、Chen Change Loy 所属实验室。
 - 关联账号与官方入口：
   - Official Website（MMLab@NTU（S-Lab））：[机构／作者主页](https://www.mmlab-ntu.com/) · 登记对象 `digest-publisher-4d0b50c839cff52ea01467ed` — Mundo 第一作者 Yihang Luo 及导师 Xingang Pan、Chen Change Loy 所属实验室。
 
@@ -67,7 +67,7 @@
   > - \[Primary Asset B\] Kairos & ACE-Brain-0.6 \* Kairos (arXiv:2606.16533, June 2026): "Kairos: A Regret-Aware Native World-Action Model Stack for Physical AI" & Kairos 3.0 serving architecture (arXiv:2605.11381), authored by Fei Wang, ..., Dacheng Tao, Xiaogang Wang. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了》
 

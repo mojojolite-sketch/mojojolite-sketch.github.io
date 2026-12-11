@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：T3 Code 产品主页
+- 定位与说明：T3 Code 产品主页
 - 关联账号与官方入口：
   - Official Site（T3 Code）：[机构／作者主页](https://t3.codes/) · 登记对象 `digest-publisher-92211a03f41d7a8e0da5e498` — T3 Code 产品主页
 
@@ -36,7 +36,7 @@
   > Permission modes control when an agent must ask for your approval before running commands or editing files. Set the mode per thread from the composer (mod+shift+a or the model picker's Permissions menu). — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：• OpenVLA论文作者，聚焦开源VLA模型。 • arXiv仅证明同名署名，不合并社交账号。 Stanford University / NVIDIA
+- 定位与说明：• OpenVLA论文作者，聚焦开源VLA模型。 • arXiv仅证明同名署名，不合并社交账号。 Stanford University / NVIDIA
 - 关联账号与官方入口：
   - arXiv（Moo Jin Kim）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) · 登记对象 `digest-publisher-58938ce3a0430e419405c871` — Stanford University / NVIDIA
   - arXiv 作者索引（Moo Jin Kim）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo+Jin) · 登记对象 `digest-publisher-68bdcca7b24af7347a8d0a7a` — • OpenVLA论文作者，聚焦开源VLA模型。 • arXiv仅证明同名署名，不合并社交账号。
@@ -47,7 +47,7 @@
   > Recent video generation models demonstrate remarkable ability to capture complex physical interactions and scene evolution over time. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

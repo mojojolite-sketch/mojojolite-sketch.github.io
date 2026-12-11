@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/31fe3786aef25500600b150e45fd859be5e92aa2ed180ec5510ff015d0bd1548) · 固定材料版本 `digest-material-31fe3786aef25500600b150e45fd859be5e92aa2ed180ec5510ff015d0bd1548@1` · [一手原站](https://www.flowengineering.com/blog/ai-handbook) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/IrKCwIEpq8V5m5rwOU8vkQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Agentic 系统工程 5 级成熟度模型是什么（核心定义）==：由工业软件公司 Flow Engineering 在《Agentic系统工程手册》及 Flow v3 发布矩阵中提出的复杂硬件研发能力演化框架（属于连接 PLM 上层项目管理与合规取证的 ALM 体系向自主智能体时代的延伸），将物理系统研发与变更验证划分为 0 级手动、1 级 AI 辅助、2 级 AI 原生、3 级 Agents（Skills 编码化）、4 级 Autonomous（事件驱动自治）与 5 级 Harness 工程六个递进阶位，核心机制是用连接需求、CAD、仿真、代码与测试的系统图谱（Systems Graph）及持续对齐流水线取代人工抽检，填补现代软件定义硬件跨子系统依赖爆炸与传统人工审查带宽严重失配的缺口。
+- ==Agentic 系统工程 5 级成熟度模型是什么（定义）==：由工业软件公司 Flow Engineering 在《Agentic系统工程手册》及 Flow v3 发布矩阵中提出的复杂硬件研发能力演化框架（属于连接 PLM 上层项目管理与合规取证的 ALM 体系向自主智能体时代的延伸），将物理系统研发与变更验证划分为 0 级手动、1 级 AI 辅助、2 级 AI 原生、3 级 Agents（Skills 编码化）、4 级 Autonomous（事件驱动自治）与 5 级 Harness 工程六个递进阶位，核心机制是用连接需求、CAD、仿真、代码与测试的系统图谱（Systems Graph）及持续对齐流水线取代人工抽检，填补现代软件定义硬件跨子系统依赖爆炸与传统人工审查带宽严重失配的缺口。
 - 背景与归属：主线范式、工程定位与公司事实核验自 Flow Engineering 创始人兼 CEO Pari Singh 于官网发布的 [手册官宣博文（2026-04-15）](https://www.flowengineering.com/blog/ai-handbook)、[Flow v3 发布全文（2026-06-04）](https://www.flowengineering.com/blog/agents-have-reached-hardware)、[B 轮官方新闻稿（2026-09-30）](https://www.flowengineering.com/blog/series-b-press-release) 及 [Seed 轮公告（2022-12-06）](https://www.flowengineering.com/blog/flow-engineering-raises-8-5-m)；其中涉及手册内部 5 级细则的定量举例与度量定义（因完整版英文 PDF 置于官网邮箱表单门禁后尚未直接取回）结合公众号节选译稿（[AIE 共进社](https://mp.weixin.qq.com/s/IrKCwIEpq8V5m5rwOU8vkQ)）标注来源边界。
-- 核心实证与边界：官网直接核实的数据集中于公司体量与平台采用率——Flow Engineering 累计披露 \$8.5M Seed、\$23M A 轮（Sequoia Capital 领投）与 \$50M B 轮（\$750M 估值，Valor Equity Partners 与 Atreides Management 联合领投），96% 客户源自自然入站，标杆客户 Rivian 在评估 30 款工具后采用 Flow 并在 7 个月内从 40 人扩至 1,500 名工程师、每周产生数百万次 API 调用，另有 Anduril、Joby Aviation、RV Tech、Stoke Space、General Motors PPU、Astranis 等在役客户；官网同时援引 Airbus A380 因两大设计组布线模型失步导致超 2 年延期与数十亿美元损失作为传统体系失灵对照。实证与资料缺口在于：（1）《The Agentic Systems Engineering Handbook》完整 PDF 需提交工作邮箱下载，官网尚未公开全文直链（`unavailable`）；（2）各家客户当前实际处于 Level 2 至 Level 5 的哪一阶段、真实误报率、平均检测时间（MTTD）及真实迭代周期压缩对比数据均未公开（`not_disclosed`）。
+- 实证与边界：官网直接核实的数据集中于公司体量与平台采用率——Flow Engineering 累计披露 \$8.5M Seed、\$23M A 轮（Sequoia Capital 领投）与 \$50M B 轮（\$750M 估值，Valor Equity Partners 与 Atreides Management 联合领投），96% 客户源自自然入站，标杆客户 Rivian 在评估 30 款工具后采用 Flow 并在 7 个月内从 40 人扩至 1,500 名工程师、每周产生数百万次 API 调用，另有 Anduril、Joby Aviation、RV Tech、Stoke Space、General Motors PPU、Astranis 等在役客户；官网同时援引 Airbus A380 因两大设计组布线模型失步导致超 2 年延期与数十亿美元损失作为传统体系失灵对照。实证与资料缺口在于：（1）《The Agentic Systems Engineering Handbook》完整 PDF 需提交工作邮箱下载，官网尚未公开全文直链（`unavailable`）；（2）各家客户当前实际处于 Level 2 至 Level 5 的哪一阶段、真实误报率、平均检测时间（MTTD）及真实迭代周期压缩对比数据均未公开（`not_disclosed`）。
 
 > 口径与利益披露：上述材料主要由商业软件供应商 Flow Engineering 在产品发布（Flow v3）与融资节点（B 轮）对外公布，其论证“跳过前置层级直接部署 Agent 将放大混乱”与“高杠杆工作迁移至 Harness 工程”，客观上服务于验证自身 Systems Graph 底座与持续对齐平台的不可替代性；文中所涉“将迭代周期从数月压缩至数天甚至数小时”属公司方法论愿景与平台目标口径，尚缺第三方工业产线对照实验审计。
 
@@ -61,7 +61,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 ### 二、一手核查与跨源冲突对照
 
-- ✅ 核心范式、角色迁移与客户名单获官网一手全文印证：Flow Engineering 官网 [手册发布文](https://www.flowengineering.com/blog/ai-handbook) 与 [Flow v3 发布文](https://www.flowengineering.com/blog/agents-have-reached-hardware) 明确证实“Waterfall → Iterative → Agentic”三阶段演进、覆盖率瓶颈、系统工程师转任 Systems Architect 与 Harness Engineering 职责，且 [B 轮新闻稿](https://www.flowengineering.com/blog/series-b-press-release) 逐一证实了 Anduril、Rivian、Joby Aviation、RV Tech、Stoke Space 等客户身份。
+- ✅ 范式、角色迁移与客户名单获官网一手全文印证：Flow Engineering 官网 [手册发布文](https://www.flowengineering.com/blog/ai-handbook) 与 [Flow v3 发布文](https://www.flowengineering.com/blog/agents-have-reached-hardware) 明确证实“Waterfall → Iterative → Agentic”三阶段演进、覆盖率瓶颈、系统工程师转任 Systems Architect 与 Harness Engineering 职责，且 [B 轮新闻稿](https://www.flowengineering.com/blog/series-b-press-release) 逐一证实了 Anduril、Rivian、Joby Aviation、RV Tech、Stoke Space 等客户身份。
 - ⚠️ 公司成立年份与发源地口径纠偏（触发稿表述偏简化）：触发节选称 Flow Engineering“2023年在旧金山成立”；本工作台核查官网 [Seed 轮新闻稿](https://www.flowengineering.com/blog/flow-engineering-raises-8-5-m) 与 [官网法律声明](https://www.flowengineering.com/disclaimer) 可知，公司早期以英国法人 TRC Space Ltd.（Flow Engineering）名义运作，早在 2022 年 12 月 6 日即在伦敦宣布由 EQT Ventures 领投 \$8.5M 种子轮融资，2025–2026 年间将运营总部与商业重心扩展至旧金山，并于 2026 年 9 月完成 \$50M B 轮融资（估值 \$750M）。
 - ⚠️ 5 级手册完整 PDF 门禁缺口与实测指标未披露：官网将《The Agentic Systems Engineering Handbook》完整版 PDF 置于企业邮箱表单之后，直接可抓网页仅含第一章引言与前代 [Iterative 五级成熟度概览（2025-12-02）](https://www.flowengineering.com/blog/five-levels-of-iterative-systems-engineering)；因此上述 Level 0 至 Level 5 逐级举例（如 200 vs 10,000 需求、DO-178C 与 ISO 26262 ASIL 技能条款、10% vs 100% 变更覆盖率与 Level 5 四项度量指标）尚待取回官方 PDF 原件后二次逐字校核，且官网公开病例（如 Rivian 1,500 名工程师周级数百万次 API 调用）均未附带误报率或迭代周期对照实证。
 
@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
   - [Project Prometheus](%E5%90%8C%E6%A0%B7%E6%98%AF%E6%90%9E%E5%B7%A5%E4%B8%9AAI%E7%A0%94%E5%8F%91%E6%99%BA%E8%83%BD%E4%BD%93%EF%BC%8C%E8%B4%9D%E7%B4%A2%E6%96%AF%E7%9A%84Prometheus%E5%85%AC%E5%8F%B8%E8%9E%8D%E4%BA%86180%E4%BA%BF%E7%BE%8E%E5%85%83.md)（累计披露融资 \$18.2B、估值 \$41B）聚焦通用物理工程智能体（AGE）与高算力多物理场仿真加速，但截至目前尚未公布商用付费客户或产品上线时间表。
 - 对比传统工业软件龙头：以 [达索系统与 SOLIDWORKS](Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md) 为代表的存量 CAD/PLM 巨头试图在 3DEXPERIENCE 公有云之上叠加 AURA/LEO/MARIE 虚拟伙伴并试行 Blue Tokens（\$1,250/年包 25,000 枚）按用量变现；正如 Flow Engineering 官网所述，若底层数据仍分散在孤立文档与老旧表结构中，外挂聊天层反而会因加速生成未对齐文档而放大同步债。
 
-### 核心观点
+### 观点
 
 - ==观点==：据 Flow Engineering 创始人 Pari Singh 在官网手册导论及 Flow v3 架构阐释，软件定义与自主化硬件的真正瓶颈已从单点计算速度转移至跨子系统变更审查覆盖率（Coverage），未来系统工程师的最高杠杆工作从手工维护文档与单点执行转向构建版本化、可监控、制约 Agents 行为边界的 Harness 元系统，且任何试图绕开“全量文档流经 AI（2 级）”与“规则编码为 Skills（3 级）”而直接上线事件驱动自动化（4 级）的团队都会放大底层数据不一致风险。本工作台核查认为，该 5 级梯度的结构依赖逻辑具备工程说服力，但其商业验证与跨行业迁移仍受制于两大边界：完整版 5 级手册 PDF 尚未无门禁公开且真实客户的误报率、MTTD 与交付周期对照指标均未披露，而下游物理执行的实际瓶颈（如产线工艺重构与物理仿真验证）仍需与 Arda Industries、底层 CAD/仿真工具及现场测试环节协同消化。
 

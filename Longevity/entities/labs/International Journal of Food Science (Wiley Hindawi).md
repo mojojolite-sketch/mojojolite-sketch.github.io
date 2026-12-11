@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：食品科学开放获取期刊主页
+- 定位与说明：食品科学开放获取期刊主页
 - 关联账号与官方入口：
   - Publisher（International Journal of Food Science (Wiley Hindawi)）：[机构／作者主页](https://onlinelibrary.wiley.com/journal/20905297) · 登记对象 `digest-publisher-95fa127c130498742149090c` — 食品科学开放获取期刊主页
 
@@ -29,7 +29,7 @@ International Journal of Food Science 是 Wiley 旗下开放获取食品科学�
   > = ABSTRACT = Purple sweet potato is a source of starch with high potential to be developed as a functional food. It can be boiled and consumed as a snack or processed into intermediate goods such as flour. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

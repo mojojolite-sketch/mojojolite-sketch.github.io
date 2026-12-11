@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：覆盖美国 50 州数据中心建设、并网装机与项目追踪
+- 定位与说明：覆盖美国 50 州数据中心建设、并网装机与项目追踪
 - 关联账号与官方入口：
   - Official Site（US Data Center Projects）：[机构／作者主页](https://usdatacenterprojects.com/) · 登记对象 `digest-publisher-98678c338be53c08e28ed692` — 覆盖美国 50 州数据中心建设、并网装机与项目追踪
 
@@ -29,7 +29,7 @@ US Data Center Projects 是专注美国数据中心建设、电力扩容与资�
   > Behind-the-meter power for data centers advanced in Ohio on Nov. 19, 2026, when the Ohio Power Siting Board (OPSB) approved a pair of natural gas-fired electric generation facilities in Fairfield and Pickaway counties. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

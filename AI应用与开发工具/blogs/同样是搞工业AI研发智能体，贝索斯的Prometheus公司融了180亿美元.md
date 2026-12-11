@@ -25,15 +25,15 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98) · 固定材料版本 `digest-material-c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98@1` · [一手原站](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Project Prometheus 是什么（核心定义）==：由 Jeff Bezos 与 Vik Bajaj 联合创立的物理 AI 通用工程智能体（Artificial General Engineer, AGE）研发公司，致力于构建端到端多物理场仿真与制造工艺协同工具，将复杂实体产品从三维几何设计、物理场验证到可制造性工艺规划压缩进统一 AI 闭环，填补通用大语言模型（LLMs）因缺乏真实物理实验数据与三维时空物理约束而无法胜任硬核工业研发的缺口。
+- ==Project Prometheus 是什么（定义）==：由 Jeff Bezos 与 Vik Bajaj 联合创立的物理 AI 通用工程智能体（Artificial General Engineer, AGE）研发公司，致力于构建端到端多物理场仿真与制造工艺协同工具，将复杂实体产品从三维几何设计、物理场验证到可制造性工艺规划压缩进统一 AI 闭环，填补通用大语言模型（LLMs）因缺乏真实物理实验数据与三维时空物理约束而无法胜任硬核工业研发的缺口。
 - 背景与归属：据 [CNBC《Squawk on the Street》专访文字稿](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)（2026-06-11，主持人 David Faber）、[TechCrunch](https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/)（2026-06-11）、[SiliconANGLE](https://siliconangle.com/2025/11/26/jeff-bezos-project-prometheus-reportedly-acquires-ai-startup-general-agents/)（2025-11-26）及 [Proactive / The Market Reporter](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html)（2026-03-20，摘要自 The Wall Street Journal）四份公开资料，Project Prometheus 由 Jeff Bezos（Amazon 执行董事长兼最大个人股东、Blue Origin 创始人）与 Vik Bajaj（Alphabet Inc. 旗下生命科学部门 Verily 前联合创始人）于 2024 年末启动合作，并于 2025 年 11 月公开亮相，二人共同出任联合创始人兼联席 CEO（Co-Founders & Co-CEOs）。公司目前拥有约 150 名员工，分布于 San Francisco、London 与 Zurich；2025 年 11 月媒体披露其首轮融资为 \$6.2B（Jeff Bezos 承担主要出资），2026 年 6 月完成 \$12B B 轮融资（Series B，投后估值约 \$41B），投资方包括 Bezos 本人以及 JPMorgan Chase、Goldman Sachs 与 BlackRock 等机构。此外，公司已收购桌面操控智能体初创公司 General Agents。在关联交易边界上，Bezos 明确表示 Prometheus 独立运营，与 Amazon 及 AWS 在算力租赁或潜在数据中心工程优化上的往来均遵循公平交易原则（arm's length）。
-- 核心实证与边界：已披露的量化里程碑集中于资本与团队规模——累计披露融资达 \$18.2B（\$6.2B 首轮 + \$12B B 轮），估值约 \$41B，团队由 2025 年 11 月的逾 100 人扩展至 2026 年 6 月的约 150 人；Bezos 称内部已在部分特定仿真基准上跑出显著快于传统工程软件的计算速度，长期目标是面向占全球 GDP 约 60%、体量约 \$70T 的物理经济，将喷气发动机等复杂装备逾 10 年的研发周期缩短至数年至 1 年，并在约 10 年尺度产生显著产业变革（让日常 99.9% 停留在构想阶段的发明具备落地可能）。商业与数据披露边界同样明显：截至目前尚无任何公开付费客户、商用营收、外部可复核仿真基准指标或明确产品发布时间表（Bezos 直言产品上线、IPO 与 C 轮融资均处于过早阶段）；同时存在三项一手核验缺口——① \$6.2B 首轮与 \$12B B 轮融资及 \$41B 估值均未见 SEC Form D 备案或官方书面条款书，CNBC 文字稿亦明确标注为 unofficial transcript；② General Agents 收购对价未披露，Bezos 正在探索设立的 \$100B 独立制造业转型并购基金及 JPMorgan \$10B 经济韧性基金均未完成募资关闭；③ 2024 年末隐身启动与 2025 年 11 月公开亮相之间的法定注册设立日期尚缺工商章程文件印证。
+- 实证与边界：已披露的量化里程碑集中于资本与团队规模——累计披露融资达 \$18.2B（\$6.2B 首轮 + \$12B B 轮），估值约 \$41B，团队由 2025 年 11 月的逾 100 人扩展至 2026 年 6 月的约 150 人；Bezos 称内部已在部分特定仿真基准上跑出显著快于传统工程软件的计算速度，长期目标是面向占全球 GDP 约 60%、体量约 \$70T 的物理经济，将喷气发动机等复杂装备逾 10 年的研发周期缩短至数年至 1 年，并在约 10 年尺度产生显著产业变革（让日常 99.9% 停留在构想阶段的发明具备落地可能）。商业与数据披露边界同样明显：截至目前尚无任何公开付费客户、商用营收、外部可复核仿真基准指标或明确产品发布时间表（Bezos 直言产品上线、IPO 与 C 轮融资均处于过早阶段）；同时存在三项一手核验缺口——① \$6.2B 首轮与 \$12B B 轮融资及 \$41B 估值均未见 SEC Form D 备案或官方书面条款书，CNBC 文字稿亦明确标注为 unofficial transcript；② General Agents 收购对价未披露，Bezos 正在探索设立的 \$100B 独立制造业转型并购基金及 JPMorgan \$10B 经济韧性基金均未完成募资关闭；③ 2024 年末隐身启动与 2025 年 11 月公开亮相之间的法定注册设立日期尚缺工商章程文件印证。
 
 > 口径与利益披露：核心一手材料为 Jeff Bezos 与 Vik Bajaj 在 \$12B B 轮融资收官节点接受 CNBC 的独家电视专访文字稿，受访动机包含澄清外界对「造机器人或世界模型」的误读、向制造业与资本市场阐释「物理 AI 通用工程智能体」路线并对接产业伙伴，对内部仿真进度、产品路线图与实业并购架构均保留战略模糊；其余报道均援引该专访或匿名知情人士，缺乏独立审计与监管披露背书。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 问题定义：面向实体经济「Dream-Build Loop」的端到端工程智能体
 - 突破传统软件工程边界：Vik Bajaj 指出，Prometheus 服务的客户主体是构建船舶、桥梁、土木结构、芯片设备与能源系统的实体工程师，而非单一软件程序员（[CNBC Transcript](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)）。以喷气发动机为例，概念设计、原型制造验证到涵盖数十万道工艺的大规模量产，传统流程需要数千名工程师耗时 10 年以上；类似地，ASML 制造极紫外光刻机（及未来潜在氦离子束等下一代光刻路径）、高密度电池与光伏技术（如自 1970 年代 Jimmy Carter 时期 White House 安装太阳能板以来的漫长演进）均受困于物理原型试错周期。
@@ -57,7 +57,7 @@ origin_domain: "press"
 | Periodic Labs Inc.（自主实验数据工厂，来自一手报道对照） | 媒体披露融资 \$300M | 通过机器人自主实验室直接运行物理/科学实验并采集高保真数据，反哺底层科学模型训练 | 专注实验科学数据闭环构建，未披露面向大型跨行业制造工程软件的商业交付体系 |
 | 通用编程与桌面智能体（OpenAI Codex / Claude Code / Operator） | 依托通用大模型平台生态持续迭代 | 基于公网海量代码与文本语料训练，擅长软件开发与通用界面任务执行 | 缺乏复杂三维装配体、时变物理场与非公开制造工艺失效库，无法直接承担如 Tesla 制造仿真或航空发动机的物理可靠性验证 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Project Prometheus 以 \$18.2B 融资体量与 150 人的高密度研发团队切入物理 AI，核心壁垒在于用巨额资本强行补齐公网缺失的专有物理实验数据集与多物理场算力底座，但其 \$41B 估值及配套探索的 \$100B 实业收购构想同时暴露了商业化路径的约束——纯工业软件订阅难以独自消化如此庞大的资本开支，公司大概率需要通过深度绑定高附加值重资产制造企业或股权级工艺改造来兑现回报；在 10 年尺度端到端 AGE 全面成熟前，像 Xometry 依托真实工厂报价订单流、或 Arda 切入产线工艺规划切片的轻资产路径，在近期现金流验证与工程数据闭环上具备更高的确定性。
 

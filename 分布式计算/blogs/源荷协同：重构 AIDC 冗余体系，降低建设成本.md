@@ -27,17 +27,17 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/bb4328eb3d9f4a23e20f53b033784dc6bf2f66df66a1f41ff022a2422b52243b) · 固定材料版本 `digest-material-bb4328eb3d9f4a23e20f53b033784dc6bf2f66df66a1f41ff022a2422b52243b@1` · [一手原站](https://www.wntenergy.ca/) · [触发线索（加村Energy这些事）](https://mp.weixin.qq.com/s/exslglukrcJZ44YCpEo4UA)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==AIDC 表后燃气供电与建设降本路径（核心定义）==：指面向 AI 数据中心（AIDC）高密度算力负荷，以天然气表后发电（BTM / BYOP / BYOG）绕开多年期电网并网排队，并配合燃料管输锁定与工程成本控制来压低单位瓦特造价的能源基建架构，旨在解决北美电网硬上限、极寒备用裕度不足与 AI 机房造价持续通胀的交付缺口。
+- ==AIDC 表后燃气供电与建设降本路径（定义）==：指面向 AI 数据中心（AIDC）高密度算力负荷，以天然气表后发电（BTM / BYOP / BYOG）绕开多年期电网并网排队，并配合燃料管输锁定与工程成本控制来压低单位瓦特造价的能源基建架构，旨在解决北美电网硬上限、极寒备用裕度不足与 AI 机房造价持续通胀的交付缺口。
 - 背景与归属：核心产业数据与工程模型归属位于加拿大温哥华的能源开发与顾问机构 [WNT Energy Inc.](https://www.wntenergy.ca/)（CTO 为 Tony Hwong，兼任 WNT 研究目录主笔），该公司聚焦阿尔伯塔省与得克萨斯州天然气发电、光伏混合系统及数据中心 BTM 供电，并于 2026-09-15 与东方汽轮机（Dongfang Turbine Co., Ltd.）签署加拿大市场 50 Hz Dongfang G50 燃气轮机推广合作协议（首批机组预计 2027 年交付）。跨市场造价基准与电网可靠性实证分别来自工程咨询机构 [Turner & Townsend](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/)（Paul Barry 主导的《Data Centre Construction Cost Index 2026-27》，2026-10-22 发布）、阿尔伯塔电力系统运营商 [AESO](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/)（2024-01-13 电网告警新闻稿）与阿尔伯塔电力市场监察署 [MSA](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf)（2024-08-06 官方审查报告）。
-- 核心实证与边界：
+- 实证与边界：
   - 量化实证：[Turner & Townsend 2026-27 指数](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/)以 60 MW 典型设计为基准、统计 62 个市场与 500+ 项目及 401 位行业受访者，显示 52% 受访者经历 6% 至 15% 造价通胀，北美与欧洲单位瓦特造价同比上涨 13%，美国均价达 US\$12.08/W，AI-ready 设施溢价约 10%，最先进 AI-specific 机房达 US\$14.00–16.00/W，81% 受访者面临机械电气暖通（MEP）技工短缺。[WNT Energy 2026 年 11 月中期选举专题研究](https://www.wntenergy.ca/)核查 2027–2028 年已申报队列中 616 个项目（合计约 75 GW，占队列 96%），预计 2027–2030 年基准交付约 134 GW（2026-11-03 美国中期选举后削减约 6.9 GW，即 4.9%），电力构成硬上限（上行空间约 10 GW，下行风险约 18 GW），2029–2030 年表后供电名义需求约 25 GW。电网侧，[AESO](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/) 于 2024-01-13 15:30 在约 12,000 MW 系统负荷下预警 100–200 MW 晚高峰缺口，[MSA 报告](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf)复盘证实低于 -40°C 极寒触发创纪录需求、非计划机组跳机与跨区进口受限，阿尔伯塔应急警报在一小时内压降约 350 MW 需求才免于强制限电。
   - 商业与资料边界：阿尔伯塔 50 MW Critical IT 算例的 WBS-00 至 WBS-09 预算属于 Pre-FEED Class 4+（精度带 -20% / +30%）工程经济模型，当前归档资料未披露供应商非公开报价底价与已签约商业项目主体；中国预制设备关税归类须在锁定订单前取得加拿大边境服务局（CBSA）约束性预裁定（Advance Ruling），50 Hz 燃机在线切油时间窗与干式低排放（DLE）免注水能力尚待 OEM 技术协议实测锁定。此外，AUC Proceeding 30261（Greenlight Electricity Centre 1,864 MW 联合循环电厂及邻近 Meta Sturgeon County 园区）、2026-08-17 AUC 驳回 Synapse Olds 园区（1.4 GW 燃气与 600 台/1,800 MW 应急柴油机）裁决原卷，以及阿尔伯塔截至 2026-11-28 仍处拟议状态的 Bill 42（近零冷却水消耗、余热回收与 600 m 住宅退距）与 Bill 12 立法文本，因监管站返回 403 或 SSL 超时未能直拉原件，需待后续补档核验。
 
 > 口径与利益披露：WNT Energy Inc. 与东方汽轮机存在直接商业推广关联（2026-09-15 签署 Dongfang G50 加拿大市场开发协议，主打 2027 年短周期交付），且官网声明相关报告与白皮书属于行业决策参考，不构成设备要约、性能担保或投资建议；Turner & Townsend 成本指数基于工程基准与行业问卷；AESO 与 MSA 报告代表阿尔伯塔电网调度与市场监管官方审查口径。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 全球造价通胀与规模效应失灵（Turner & Townsend 2026-27）
    - 成本结构抬升：[Turner & Townsend 2026-27 指数](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/)指出，过去 12 个月 39% 受访者主要承建 AI-ready 设施，53% 预计未来一年以 AI-dominant 负载为主；74% 受访者对行业抗周期韧性保持信心，但更大体量项目已难以稳定换取规模经济，原因在于熟练技工（尤其随着现场发电普及而加剧的电气工程师与 MEP 技工）与设备产能约束、设计弹性要求以及工期不确定性同步推高风险溢价。
@@ -62,7 +62,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 | 北美 BTM 监管分流 | 得州 BTM（TCEQ 空气许可） vs 并网（ERCOT 大负荷审计） | 设备订单需提前 12–18 个月；BTM 避开并网排队但受制于环评与排放许可 | [WNT 2026-11 报告](https://www.wntenergy.ca/) |
 | 典型造价基准 | 美国均值 vs 美国 AI-specific 机房 vs 东京榜首 | 60 MW 典型基准下，AI 负载带来约 10% 溢价，更大规模不再稳定摊薄单位造价 | [Turner & Townsend 2026-27](https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/) |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，在 AI 机房造价飙升至 US\$14.00–16.00/W 且北美 2029–2030 年面临约 25 GW 表后供电需求、电网又受极寒与并网排队双重挤压的背景下，自备燃气发电与燃料交付确定性（如 NGTL 确定性管输）正成为算力园区可融资与按期交付的真正约束；但现有归档一手信源尚未提供 50 MW 级别源荷协同冗余体系的实测分项造价与未定案监管审批原件，对关联设备推广方给出的 Pre-FEED Class 4+（-20% / +30%）经济模型仍须以 OEM 实测条款、CBSA 关税预裁定与 AUC/环保环评终裁作为硬性验证前置门槛。
 

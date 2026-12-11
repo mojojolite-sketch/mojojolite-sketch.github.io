@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。
+- 定位与说明：2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。
 - 关联账号与官方入口：
   - Official Website（Noematrix (穹彻智能)）：[机构／作者主页](https://www.noematrix.ai/) · 登记对象 `digest-publisher-6ee35edb7c0d40d55491fd62` — 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。
 
@@ -73,7 +73,7 @@
   > Robot demonstrations record what the robot saw and what it did. They do not specify how the 3D world changed in between. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

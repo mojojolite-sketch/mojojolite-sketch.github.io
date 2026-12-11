@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Industry Media（Metrology and Quality News）：[机构／作者主页](https://www.metrology.news/) · 登记对象 `digest-publisher-604767bf1b775b4b956e685a`
 
@@ -25,7 +25,7 @@
   > and its parent company, Interlogic, in a \$675 million transaction designed to strengthen its industrial computing capabilities and accelerate the development of physical artificial intelligence (AI) solutions for manufacturing. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

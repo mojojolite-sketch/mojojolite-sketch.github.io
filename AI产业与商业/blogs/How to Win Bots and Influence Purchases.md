@@ -27,7 +27,7 @@ origin_domain: "other"
 
 - 口径与利益：本篇拆解已全部穿透 [a16z《How to Win Bots and Influence Purchases》原文（2026-11-23）](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)、[The Prompting Company 11,307 次实测报告（2026-11-10）](https://promptingcompany.com/research/how-personal-agents-choose)、[Stripe Link × Meta Muse 官方通稿（2026-11-01）](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link) 与 [OpenAI ChatGPT Wallet 官方发布（2026-11-13）](https://openai.com/index/introducing-chatgpt-wallet/)。作者 Olivia Moore 与 Justine Moore 为 a16z 消费科技团队合伙人，文末声明 a16z 可能持有提及公司权益且未独立审计第三方数据；联合实验方 The Prompting Company 自身向 NVIDIA、Google、Databricks、Cloudflare、Kalshi、Vercel、Snapchat、Exa、Clay 等企业销售面向 Agent 的可见性优化软件，存在推动商家采购 Agent Optimization 工具的明确商业激励。
 
-### 一、核心机制拆解：B2A 购物决策链路与三重控制点收敛（对应 T2）
+### 一、机制拆解：B2A 购物决策链路与三重控制点收敛（对应 T2）
 
 1. 窄候选池趋同与场景「尖峰翻转」
    - 在 Grok Bot、Muse、Instinct 与 Dots 四家个人 Agent 的 11,307 次测试中，一个商品被某 Agent 选中后有 73% 概率被至少另一家选中，近 25% 场次四家榜首完全一致。Muse 是唯一完整暴露检索日志的 Agent，显示其几乎总是先扫 Meta 自有 Commerce Manager 目录抓取最多 50 个选项，即使开启浏览器也平均只查看 3 个商品页，决定排序的核心因子高度集中在价格与评论。
@@ -63,7 +63,7 @@ origin_domain: "other"
 - 主体档案协同：联合实测方 [The Prompting Company 档案](../entities/companies/The%20Prompting%20Company.md) 证明其首批客户涵盖 Vercel 与 Cloudflare 等边缘开发底座，而 Cloudflare 自身却因域名续费定价策略在 Agent 跑分中落后于透明定价的 Porkbun（第 17 vs 第 9），侧面印证即使具备基础设施壁垒的厂商也必须重构机器可读报价；在清算支付端，[Stripe 档案](../entities/companies/Stripe.md)（Link 单次虚拟卡）与 [OpenAI 档案](../entities/companies/OpenAI.md)（ChatGPT Wallet 令牌 + WebMCP）正把支付清算权从传统硬件卡包上移至云端对话审批，直接对标 [a16z 档案](../entities/companies/a16z%20%28@a16z%29.md) 重播访谈中的 Apple Pay 端侧硬件控制点。
 - 本工作台推断：对照库内 [Bending Spoons 档案](../entities/companies/Bending%20Spoons.md)（接盘邮件工具 Mailchimp）与 [Navan 档案](../entities/companies/Navan.md)（商旅直接交付改签结果），B2A 实测揭示了工作流软件与电商分发的同一条淘汰线——当 Agent 仅打开 3 个商品页、跳过 100% 登录墙且惩罚隐形涨价时，缺乏专有库存密度（Expedia）、直连协议权限（Stripe Link / Shop Pay）或端到端履约能力的中间层将被直接跳过，而 [a16z 档案](../entities/companies/a16z%20%28@a16z%29.md) 所追踪的 B2A 优化工具与令牌支付网关正成为新收费站。
 
-### 核心观点
+### 观点
 - ==观点==：个人 Agent 购物并不会带来完全去中心化的长尾 DTC 乌托邦，而是将旧时代「Google 关键词竞价 + 视觉落地页」重塑为两层新控制点：上层是==目录接入与机器可读全包定价标准==（Meta Commerce Manager、Businesses in ChatGPT、Shopify Catalog 与无首年锁价的平坦报价，决定能否挤入仅 3 个页面的短名单），底层是==聚合平台与令牌化支付网关==（Expedia/Booking.com 靠选项密度承接旅游预算，Stripe Link/Shop Pay/ChatGPT Wallet 跨越 100% 登录墙拦截）；对同时承担 Agent 基础设施护城河与自身 SaaS 商业变现的厂商（如 Cloudflare），2027 年增量取决于机器可读 API/MCP 暴露与全周期透明定价改造。
 
 ---

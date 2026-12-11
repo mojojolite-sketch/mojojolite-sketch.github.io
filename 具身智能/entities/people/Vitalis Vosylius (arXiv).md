@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Machenta Co-Founder & CTO
+- 定位与说明：Machenta Co-Founder & CTO
 - 关联账号与官方入口：
   - arXiv（Vitalis Vosylius (arXiv)）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Vosylius%2C+V) · 登记对象 `digest-publisher-89a180cd2b8c322368f66351` — Machenta Co-Founder & CTO
 
@@ -37,7 +37,7 @@
   > Following the impressive capabilities of in-context learning with large transformers, In-Context Imitation Learning (ICIL) is a promising opportunity for robotics. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

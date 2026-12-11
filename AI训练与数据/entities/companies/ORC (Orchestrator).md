@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：G2i 孵化的企业级 Rust 多 Agent 编排平台
+- 定位与说明：G2i 孵化的企业级 Rust 多 Agent 编排平台
 - 关联账号与官方入口：
   - Website（ORC (Orchestrator)）：[机构／作者主页](https://orc.ai/) · 登记对象 `digest-publisher-82f36c33ba5228bee40b4353` — G2i 孵化的企业级 Rust 多 Agent 编排平台
 
@@ -33,7 +33,7 @@
   > ORC AI Menu Features Use Cases Benchmarks About Join waitlist O Stop vibing. Start shipping. The multi-agent coding platform for production quality code. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：头部 AI 原生代码编辑器与云端后台 Agent 平台（Background Agents 基于独立远程虚拟机沙盒并行执行分支任务），2026年Q3被 SpaceX / xAI 以 600 亿美元全股票收购。
+- 定位与说明：头部 AI 原生代码编辑器与云端后台 Agent 平台（Background Agents 基于独立远程虚拟机沙盒并行执行分支任务），2026年Q3被 SpaceX / xAI 以 600 亿美元全股票收购。
 - 关联账号与官方入口：
   - Official Site（Cursor (Anysphere)）：[机构／作者主页](https://www.cursor.com/) · 登记对象 `digest-publisher-abf0e5309a4f0e36db690de1` — 头部 AI 原生代码编辑器与云端后台 Agent 平台（Background Agents 基于独立远程虚拟机沙盒并行执行分支任务），2026年Q3被 SpaceX / xAI 以 600 亿美元全股票收购。
 
@@ -38,7 +38,7 @@
   > # Primary Source Dossier: Meta's Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Architecture (Git Worktree vs. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

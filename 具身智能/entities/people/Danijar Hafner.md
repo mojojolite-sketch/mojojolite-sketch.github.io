@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Embo CEO、Dreamer 系列世界模型创始人 Danijar Hafner 个人主页与论文代码汇总
+- 定位与说明：Embo CEO、Dreamer 系列世界模型创始人 Danijar Hafner 个人主页与论文代码汇总
 - 关联账号与官方入口：
   - Personal Website（Danijar Hafner (danijar.com)）：[机构／作者主页](https://danijar.com/) · 登记对象 `digest-publisher-8ff388f4c383d48db39b03a5` — Danijar Hafner 个人主页与论文代码汇总
   - X（Danijar Hafner）：[账号主页](https://x.com/danijar) · 登记对象 `digest-publisher-b02122f2f517903915298da6` — Embo CEO、Dreamer 系列世界模型创始人
@@ -42,7 +42,7 @@
   > World models learn general knowledge from videos and simulate experience for training behaviors in imagination, offering a path towards intelligent agents. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

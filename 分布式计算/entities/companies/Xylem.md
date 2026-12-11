@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gossett 外循环泵阀，2026Q3 Adjusted EBITDA Margin 创 23.9% 新高
+- 定位与说明：2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gossett 外循环泵阀，2026Q3 Adjusted EBITDA Margin 创 23.9% 新高
 - 关联账号与官方入口：
   - Official IR / SEC Filings（Xylem (NYSE: XYL)）：[机构／作者主页](https://www.xylem.com/en-us/investors/) · 登记对象 `digest-publisher-92aa8f042f299e03fc08d63d` — 2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gossett 外循环泵阀，2026Q3 Adjusted EBITDA Margin 创 23.9% 新高
 
@@ -40,7 +40,7 @@
   > Published by: Infocomm Media Development Authority (IMDA) & Building and Construction Authority (BCA), Republic of Singapore, alongside Cushman & Wakefield Asia Pacific Data Centre Update (H1 2026). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《2026年11月，东南亚数据中心为何集体踩刹车？》
 

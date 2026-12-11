@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：项目页归属账户
+- 定位与说明：项目页归属账户
 - 关联账号与官方入口：
   - GitHub（Flesymeb (Haoyang Yan)）：[账号主页](https://github.com/Flesymeb) · 登记对象 `digest-publisher-e46d9472c0f4c47ed1bffda2` — 项目页归属账户
 
@@ -27,7 +27,7 @@
   > Harness-of-Harness Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement Haoyang Yan † , Min-Le Su † , Hangfan Zhang † , Zhanhao Li † , Chen Zhang, Shao Zhang, Yang Chen, Lei Bai, and Shuyue Hu † Equal contribution. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

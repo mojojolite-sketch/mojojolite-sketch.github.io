@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 
 [本地原件归档](../../../raw/524903d36f995ee40dada201d7c70905eea69e7599fe2b04a23d8ca35c9d172c) · 固定材料版本 `digest-material-524903d36f995ee40dada201d7c70905eea69e7599fe2b04a23d8ca35c9d172c@1` · [一手原站](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
 
-## 深度导读与跨库核查
+## 导读与跨库核查
 
 - 来源：[Heron Power 官方公告：Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
-- ==核心结论==：前 Tesla 高管 Drew Baglino 创立的 Heron Power Electronics 与 Alphabet 旗下清洁能源开发商 Intersect（CEO Sheldon Kimber）签署 1.5 GW 产能预订协议，锁定加州 Morgan Hill 的 Heron Factory One 工厂自 2028 年起交付 5 MW（5.5 MVA）模块化 Heron Link 固态中压转换平台（DC-to-MV 效率 98.6%，直出 34.5 kV）。这标志着 Alphabet 在以 \$4.75B 买断 Intersect 电站开发管线后，正进一步向变电与电力电子制造上游锁单，用碳化硅（SiC）固态变压器直接绕开交期长达 2–4 年的传统 60 Hz 油浸式升压变压器卡脖子环节。
+- ==结论==：前 Tesla 高管 Drew Baglino 创立的 Heron Power Electronics 与 Alphabet 旗下清洁能源开发商 Intersect（CEO Sheldon Kimber）签署 1.5 GW 产能预订协议，锁定加州 Morgan Hill 的 Heron Factory One 工厂自 2028 年起交付 5 MW（5.5 MVA）模块化 Heron Link 固态中压转换平台（DC-to-MV 效率 98.6%，直出 34.5 kV）。这标志着 Alphabet 在以 \$4.75B 买断 Intersect 电站开发管线后，正进一步向变电与电力电子制造上游锁单，用碳化硅（SiC）固态变压器直接绕开交期长达 2–4 年的传统 60 Hz 油浸式升压变压器卡脖子环节。
 
 ### 一、场景与利益标注（Editorial Attribution & Incentives）
 
@@ -49,7 +49,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 - ✅ 本工作台核查（衔接 Alphabet \$4.75B 收购 Intersect Power）：回溯本库已归档的[Anthropic 为什么要亲自下场买发电机？](Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)，Alphabet 于 2025 年 12 月 22 日宣布、2026 年 3 月 10 日正式完成以 \$4.75B 现金加承债收购 Intersect Power 核心开发平台（同时将存量纯公用事业发电资产剥离给 TPG Rise Climate 与 Greenbelt Capital Partners 等原股东），目的就是将德州 Haskell County 等风光储气+数据中心同址（Co-located）园区与并网排队权收入囊中。
 - ⚠️ 本工作台推断（四大算力巨头的电力供应链卡位分化）：在 2026–2027 年燃机与变压器双双排期排至 2029–2030 年的背景下，xAI 选择现货买断移动燃机、韩国斗山 380MW 首台套重型燃机及 FTAI 航改燃机，Anthropic 选择以 \$3.4B 承接 OnePWR 的卡特彼勒排产槽位；而 Alphabet 在通过 Intersect 拿下吉瓦级清洁电源与同址土地后，本次又押注 Heron Power 1.5 GW 固态中压转换平台（2028 年起交付），本质是把“防变压器断供”的前置锁单从电厂开发层向下穿透至核心 SiC 电力电子与产线槽位层。
 
-### 核心观点
+### 观点
 - ==观点==：Intersect 与 Heron Power 签署的 1.5 GW 产能预订验证了大型算力基建商正在用标准化 SiC 固态中压转换器（5 MW、98.6% 效率、直出 34.5 kV）对冲传统油浸式变压器 2–4 年的交付瓶颈；但因 Heron Factory One 直至 2027 年末才启动量产、2028 年才向 Intersect 交付，该协议锁定的核心是 2028 年后 Alphabet 同址清洁能源园区的扩产弹性，对 2026–2027 年北美算力并网缺口并无即时缓解作用。
 
 ---

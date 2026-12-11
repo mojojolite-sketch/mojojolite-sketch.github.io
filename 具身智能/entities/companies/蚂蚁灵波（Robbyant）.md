@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：蚂蚁集团旗下具身智能子公司官方主页
+- 定位与说明：蚂蚁集团旗下具身智能子公司官方主页
 - 关联账号与官方入口：
   - website（蚂蚁灵波（Robbyant））：[机构／作者主页](https://www.robbyant.com/) · 登记对象 `digest-publisher-7c0397d2f1a95baee99189a4` — 蚂蚁集团旗下具身智能子公司官方主页
 
@@ -71,7 +71,7 @@
   > LingBot-Touch bridges heterogeneous tactile sensor signals and real-world dexterous robotic manipulation, enabling tactile experience to transfer across hardware platforms and tasks. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

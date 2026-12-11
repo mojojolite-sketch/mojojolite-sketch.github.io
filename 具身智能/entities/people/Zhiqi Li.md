@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：维护 BEVFormer 官方代码仓库
+- 定位与说明：维护 BEVFormer 官方代码仓库
 - 关联账号与官方入口：
   - GitHub（Zhiqi Li）：[账号主页](https://github.com/zhiqi-li) · 登记对象 `digest-publisher-0ca03dedcfa3270a9b651ab5` — 维护 BEVFormer 官方代码仓库
   - arXiv Author Index（Zhiqi Li）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Li%2C+Zhiqi) · 登记对象 `digest-publisher-3a4e2538a43acfd9c1084cee`
@@ -50,7 +50,7 @@
   > Robots operating in open-world environments must seamlessly integrate localization, spatial reasoning, navigation, and long-horizon planning. While specialist models excel at individual tasks, deploying a multi-model stack is computationally expensive — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

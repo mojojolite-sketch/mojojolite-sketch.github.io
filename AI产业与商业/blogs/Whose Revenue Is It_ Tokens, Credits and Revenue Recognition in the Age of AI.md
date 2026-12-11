@@ -25,13 +25,13 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/42761d543e95d917c7339a61a42d8f4bf0dc868969f82817bfac343f461bfbb9) · 固定材料版本 `digest-material-42761d543e95d917c7339a61a42d8f4bf0dc868969f82817bfac343f461bfbb9@1` · [一手原站](https://www.a16z.news/p/whose-revenue-is-it-tokens-credits)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》是 Andreessen Horowitz (a16z) 投后财务团队基于美国会计准则 ASC 606（及国际准则 IFRS 15）编制的 AI 原生商业收入确认操作框架。该框架将过去在传统 SaaS 阶段被视为纯后端财务合规的问题前移为商业条款与产品计量架构决策，核心解决调用外部基座模型、采用 Token 与 Credit 计费或经由多方云市场分发的 AI 公司在「总额法（Gross / Principal）与净额法（Net / Agent）切换」及「履约确认时点」上的估值口径失真问题。
+- ==定义==：《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》是 Andreessen Horowitz (a16z) 投后财务团队基于美国会计准则 ASC 606（及国际准则 IFRS 15）编制的 AI 原生商业收入确认操作框架。该框架将过去在传统 SaaS 阶段被视为纯后端财务合规的问题前移为商业条款与产品计量架构决策，核心解决调用外部基座模型、采用 Token 与 Credit 计费或经由多方云市场分发的 AI 公司在「总额法（Gross / Principal）与净额法（Net / Agent）切换」及「履约确认时点」上的估值口径失真问题。
 - 背景与归属：本文由 [Andreessen Horowitz (a16z)](../entities/funds/a16z.md) 早期运营团队两位 Portfolio Finance 合伙人 [Ivan Makarov](../entities/people/Ivan%20Makarov.md) 与 [David Borecky](../entities/people/David%20Borecky.md) 于 2026-12-09 联合发表于官方新闻通讯 [a16z News](../entities/funds/a16z%20News.md)（15,295 字符完整原文）。口径与利益：作者系一线风险投资机构投后财务顾问，写作目标在于帮助被投企业在融资、独立审计与 IPO 前通过可审计的合同与计量设计守住估值叙事并避免财务重述；文中明确标注内容属于行业实践整理，会计定性须由独立审计师依据 ASC 606 与 IFRS 15 准则原典裁决。
-- 核心实证与边界：本文整理了多家头部会计师事务所收入专家与 a16z 被投公司财务负责人的实务共识，并给出 1 项公开招股书实证锚点与 3 组关键量化标尺：① 传统软件托管成本低、毛利率约 80% 且交易仅含单一主体，天然按总额法确认；② AI 原生公司因大比例现金回流上游模型商（部分无限量套餐呈负毛利），同一批付费客户与现金流若分别适用总额法（Principal）与净额法（Agent），年营收报表可相差 2x、3x 乃至 10x（对应 \$10M 与 \$100M 年收入的融资阈值）；③ Anthropic S-1 第 F-21 页（2026-11-10 Form S-1/A-2）明确将 AWS/Azure 等云市场分发收入按全额确认，并附带不超过 12 个月订阅摊销与少于 60 天账期披露（本工作台核查 SEC EDGAR 原件印证）。实证边界方面，原文未具名受访会计师事务所及脱敏样本公司明细，监管层短期内亦无专门新准则计划，控制权判例依托既有 FASB [ASU 2016-08（ASC 606-10-55-36 至 55-40）](https://storage.fasb.org/ASU_2016-08.pdf) 框架。
+- 实证与边界：本文整理了多家头部会计师事务所收入专家与 a16z 被投公司财务负责人的实务共识，并给出 1 项公开招股书实证锚点与 3 组关键量化标尺：① 传统软件托管成本低、毛利率约 80% 且交易仅含单一主体，天然按总额法确认；② AI 原生公司因大比例现金回流上游模型商（部分无限量套餐呈负毛利），同一批付费客户与现金流若分别适用总额法（Principal）与净额法（Agent），年营收报表可相差 2x、3x 乃至 10x（对应 \$10M 与 \$100M 年收入的融资阈值）；③ Anthropic S-1 第 F-21 页（2026-11-10 Form S-1/A-2）明确将 AWS/Azure 等云市场分发收入按全额确认，并附带不超过 12 个月订阅摊销与少于 60 天账期披露（本工作台核查 SEC EDGAR 原件印证）。实证边界方面，原文未具名受访会计师事务所及脱敏样本公司明细，监管层短期内亦无专门新准则计划，控制权判例依托既有 FASB [ASU 2016-08（ASC 606-10-55-36 至 55-40）](https://storage.fasb.org/ASU_2016-08.pdf) 框架。
 
-### 一、核心机制拆解：Revenue Recognition 四步判定与产品工程耦合
+### 一、机制拆解：Revenue Recognition 四步判定与产品工程耦合
 
 1. 先定「谁是你的客户」再定 Gross vs Net（渠道与转售边界）：
    - 许多创始人误以为自己面临总额或净额之争，实则混淆了合同意义上的直接客户。经由 AWS Marketplace 或 Azure Marketplace 等云市场销售时，终端买家直接签署软件方条款并按软件方定价付款，云市场仅代收账单并抽取手续费，此时软件方按全额（gross）确认收入，云市场抽成计入费用。
@@ -67,7 +67,7 @@ origin_domain: "other"
 | 垂直 AI 应用与 Agent 平台（[Cognition](../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) / 自有工作流产品） | 封装底层多模型（BYOK 或自带额度），对交付结果负主责并自定 Credit 价格 | 倾向总额法（须验证 ToS 与整合深度） | 固定订阅按期均摊，超额 Credit 按交付消耗确认，须隔离代付算力折扣 |
 | 传统企业级 SaaS（无外部大模型投入） | 自有代码交付，托管成本极低（约 80% 毛利率） | 天然总额法（Principal / Gross） | 年度合同直线法确认，ARR 与 GAAP 营收高度一致 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，a16z 这份指南揭示了 AI 一级市场与即将进入 IPO 队列的企业面临的一轮估值底盘重估——过去 SaaS 时代用「总额营收 × EV/ARR 倍数」的粗糙估值法在 AI 中间层会因 Principal 与 Agent 判定差异产生高达 10 倍的收入虚胖风险；真正决定一家 AI 应用公司能否按总额法确认收入并享有高质量 ARR 乘数的，是在产品架构和法律条款（ToS）双重维度上证明底层模型属于产品内部可替换的成本投入要素（input），并在合同交付与故障响应上承担主责（独立于纯模型转售通道）。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308）
+- 定位与说明：AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308）
 - 关联账号与官方入口：
   - X（Bruce Qin (@qzhxjhj)）：[账号主页](https://x.com/qzhxjhj) · 登记对象 `digest-publisher-b2377c35614861c0164b178b` — AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308）
 
@@ -32,7 +32,7 @@
   > @qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立 Bruce Qin (@qzhxjhj) Sun Nov 22 09:53:56 +0000 2026 X — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

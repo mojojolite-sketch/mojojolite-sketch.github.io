@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：公开发表开源模型经济性、RL 与持续学习观点。
+- 定位与说明：公开发表开源模型经济性、RL 与持续学习观点。
 - 关联账号与官方入口：
   - X（Charlie O'Neill (X)）：[账号主页](https://x.com/oneill_c) · 登记对象 `digest-publisher-87d391bcee4be9bd7ad75ba4` — 公开发表开源模型经济性、RL 与持续学习观点。
 
@@ -38,7 +38,7 @@
   > Every AI agent today is an amnesiac intern. You can teach it an astonishing amount inside one context window. Then the context window ends, a new intern arrives, and all it has are the notes the previous one left behind. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

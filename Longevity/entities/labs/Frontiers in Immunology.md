@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究
+- 定位与说明：发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究
 - 关联账号与官方入口：
   - 学术期刊（Frontiers in Immunology）：[机构／作者主页](https://www.frontiersin.org/journals/immunology) · 登记对象 `digest-publisher-8d61e7e5c679ba9ed28b4e09` — 发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究
 
@@ -23,7 +23,7 @@
   > Frontiers | Adaptive resilience: agarikon mycelium modulates immune responses and provides oxidative stress buffering in human immune cells Frontiers in Immunology About us About us Who we are Mission and values History — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：DASH 论文第一兼通讯作者
+- 定位与说明：DASH 论文第一兼通讯作者
 - 关联账号与官方入口：
   - arXiv（Bingzhang Wang）：[作者索引](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Bingzhang) · 登记对象 `digest-publisher-133a84cb542eb64edeb4f211` — DASH 论文第一兼通讯作者
 
@@ -37,7 +37,7 @@ Bingzhang Wang 为具身智能与机器人学习方向研究者，联合署名�
   > Abstract: Vision-language-action (VLA) models pair a vision-language backbone with an action head, but in closed-loop control the backbone sits on the control-critical path: while it computes, the robot keeps moving, so each executed action is conditioned on an increasingly stale observation. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

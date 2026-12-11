@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：英国伦敦生成式物理与 AI CAE 软件公司（2022 年由 Alan Patterson 与 Darren Garvey 创立），研发 Physics Factory 平台（Cadgen2、Forge、Studio）。 BeyondMath 工程团队发布 DrivAerML 基准与 Cadgen2 案例实证的一手技术通道。 面向工程团队的物理代理模型自动构建、生成式 CAD 与推理平台入口。 BeyondMath 官方社交媒体账号。 BeyondMath 官方企业主页（2026-10-21 官宣 Physics Factory 全面开放）。
+- 定位与说明：英国伦敦生成式物理与 AI CAE 软件公司（2022 年由 Alan Patterson 与 Darren Garvey 创立），研发 Physics Factory 平台（Cadgen2、Forge、Studio）。 BeyondMath 工程团队发布 DrivAerML 基准与 Cadgen2 案例实证的一手技术通道。 面向工程团队的物理代理模型自动构建、生成式 CAD 与推理平台入口。 BeyondMath 官方社交媒体账号。 BeyondMath 官方企业主页（2026-10-21 官宣 Physics Factory 全面开放）。
 - 关联账号与官方入口：
   - Developer Blog（BeyondMath）：[机构／作者主页](https://blog.beyondmath.com/) · 登记对象 `digest-publisher-3dbdecd764aa0032e34c9bf0` — BeyondMath 工程团队发布 DrivAerML 基准与 Cadgen2 案例实证的一手技术通道。
   - LinkedIn（BeyondMath）：[账号主页](https://www.linkedin.com/company/beyondmath/) · 登记对象 `digest-publisher-bd307b027c316da1c7139f30` — BeyondMath 官方企业主页（2026-10-21 官宣 Physics Factory 全面开放）。
@@ -50,7 +50,7 @@
   > Oops! Something went wrong while submitting the form. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

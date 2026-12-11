@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Citizen Science Foundation 官网
+- 定位与说明：Citizen Science Foundation 官网
 - 关联账号与官方入口：
   - Official Site（Citizen Science Foundation）：[机构／作者主页](https://citizensciencefoundation.org/) · 登记对象 `digest-publisher-065719a2c8a377a02d542382` — Citizen Science Foundation 官网
 
@@ -33,7 +33,7 @@
   > Received 2024 Dec 13; Revised 2025 Feb 24; Accepted 2025 Feb 24; Collection date 2025 Jul. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

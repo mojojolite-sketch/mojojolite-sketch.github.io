@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：刊载 IANS 2026-11-08 关于 Musk、Ackman 与 Maguire 声援黄仁勋的完整电讯
+- 定位与说明：刊载 IANS 2026-11-08 关于 Musk、Ackman 与 Maguire 声援黄仁勋的完整电讯
 - 关联账号与官方入口：
   - Official Website（SocialNews.XYZ）：[机构／作者主页](https://www.socialnews.xyz/) · 登记对象 `digest-publisher-9e8a6baa29c390562ce3fed6` — 刊载 IANS 2026-11-08 关于 Musk、Ackman 与 Maguire 声援黄仁勋的完整电讯
 
@@ -23,7 +23,7 @@
   > New Delhi, Nov 9 (SocialNews.XYZ) Tesla CEO Elon Musk and billionaire investor Bill Ackman on Monday backed NVIDIA CEO Jensen Huang amid a controversy, urging people to support the technology leader and his family and endorsing a defence of Huang’s importance to US artificial intelligence leadership. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：J.P. Morgan 资产管理官网
+- 定位与说明：J.P. Morgan 资产管理官网
 - 关联账号与官方入口：
   - web（J.P. Morgan Asset Management）：[机构／作者主页](https://am.jpmorgan.com/) · 登记对象 `digest-publisher-0ca9316b30449b99439737cb` — J.P. Morgan 资产管理官网
 
@@ -31,7 +31,7 @@
   > 3. The retirement equation 4. Life expectancy probabilities 5. Life expectancy probabilities for same- sex couples 6. Managing expectations of ability to work 7. Older Americans in the workforce 8. — PDF p.2
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

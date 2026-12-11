@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：账号简介：From an industry view, the acceleration toward fiscal 2030 — on AI, semis and policy.
+- 定位与说明：账号简介：From an industry view, the acceleration toward fiscal 2030 — on AI, semis and policy.
 - 关联账号与官方入口：
   - X（FY30Turbo (@FY30Turbo)）：[账号主页](https://x.com/FY30Turbo) · 登记对象 `digest-publisher-eea9bcf6f8b4a1e73139d4ea` — 账号简介：From an industry view, the acceleration toward fiscal 2030 — on AI, semis and policy.
 
@@ -31,7 +31,7 @@
   > 最近半个月，我们连续解读了四篇关于机器人的研报，趁着今天机器人板块情绪高涨，来复盘一下这四篇研报的内容。 — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

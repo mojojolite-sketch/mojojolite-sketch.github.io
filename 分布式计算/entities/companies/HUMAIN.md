@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 沙特主权AI全栈旗舰公司（PIF持股51% + 沙特阿美持股49%，CEO Tareq Amin）。 • 统筹沙特GW级AI数据中心（HUMAIN Core）、阿拉伯语大模型（ALLaM）与企业智能体系统（HUMAIN ONE），通过主权资本入股绑定xAI（\$3B / 500MW）与Luma AI（\$900M / 2GW），并采购高通200MW、NVIDIA 500MW、AMD/Cisco 1GW与Groq算力。
+- 定位与说明：• 沙特主权AI全栈旗舰公司（PIF持股51% + 沙特阿美持股49%，CEO Tareq Amin）。 • 统筹沙特GW级AI数据中心（HUMAIN Core）、阿拉伯语大模型（ALLaM）与企业智能体系统（HUMAIN ONE），通过主权资本入股绑定xAI（\$3B / 500MW）与Luma AI（\$900M / 2GW），并采购高通200MW、NVIDIA 500MW、AMD/Cisco 1GW与Groq算力。
 - 关联账号与官方入口：
   - 机构官网（HUMAIN）：[机构／作者主页](https://www.humain.com/) · 登记对象 `digest-publisher-dba86ca91919ee7e4cbe8dd0` — • 沙特主权AI全栈旗舰公司（PIF持股51% + 沙特阿美持股49%，CEO Tareq Amin）。 • 统筹沙特GW级AI数据中心（HUMAIN Core）、阿拉伯语大模型（ALLaM）与企业智能体系统（HUMAIN ONE），通过主权资本入股绑定xAI（\$3B / 500MW）与Luma AI（\$900M / 2GW），并采购高通200MW、NVIDIA 500MW、AMD/Cisco 1GW与Groq算力。
 
@@ -42,7 +42,7 @@
   > 3. Downstream Tenants: Which Model Labs & Workloads Actually Use Saudi Arabia's Data Centers? — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《高通争夺数据中心推理订单，近存计算能帮客户省钱吗？》
 

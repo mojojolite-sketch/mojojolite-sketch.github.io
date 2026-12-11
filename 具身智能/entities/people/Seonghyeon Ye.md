@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：KAIST 博士候选人兼 NVIDIA GEAR Lab 研究实习生（DreamZero 一作）
+- 定位与说明：KAIST 博士候选人兼 NVIDIA GEAR Lab 研究实习生（DreamZero 一作）
 - 关联账号与官方入口：
   - arXiv Author Index（Seonghyeon Ye）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Seonghyeon) · 登记对象 `digest-publisher-ca0ecfad66f3582cfcba348b` — KAIST 博士候选人兼 NVIDIA GEAR Lab 研究实习生（DreamZero 一作）
 
@@ -62,7 +62,7 @@
   > TL;DR: DREAMFREE scales imagination-free WAMs through future representation distil- lation that effectively leverages the predictive priors of pretrained video diffusion models. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

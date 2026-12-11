@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - maastrichtuniversity.nl（Maastricht University CRIS）：[机构／作者主页](https://cris.maastrichtuniversity.nl/) · 登记对象 `digest-publisher-a6617b8e2a10e642ef8d0f08`
 
@@ -27,7 +27,7 @@
   > Sedentary behaviour and cardiometabolic health: Integrating the potential underlying molecular health aspects Wouter M.A. Franssen \* , Ine Nieste , Kenneth Verboven , Bert O. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《为何坚持运动的我体检结果还是亮红灯？顶刊《metabolism》的答案：久坐…》
 

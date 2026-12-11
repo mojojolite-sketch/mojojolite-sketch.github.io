@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：PowerConneX 关联母公司及 Ashville 数据中心园区开发商官网
+- 定位与说明：PowerConneX 关联母公司及 Ashville 数据中心园区开发商官网
 - 关联账号与官方入口：
   - Web（EdgeConneX）：[机构／作者主页](https://www.edgeconnex.com/) · 登记对象 `digest-publisher-8d949431cde4450cc55c8ea1` — PowerConneX 关联母公司及 Ashville 数据中心园区开发商官网
 
@@ -49,7 +49,7 @@
   > We are leading the way toward sustainable growth, specializing in building bespoke, hyperscale data centers for the world. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：含训练、评测与推理脚本
+- 定位与说明：含训练、评测与推理脚本
 - 关联账号与官方入口：
   - GitHub（NVlabs）：[账号主页](https://github.com/NVlabs) · 登记对象 `digest-publisher-5226ca8c51961b39af6867ab` — 含训练、评测与推理脚本
 
@@ -49,7 +49,7 @@
   > Training: \* Generally, it is recommended to have at least 1 node of 8 80GB GPUs. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《英伟达 VFlash：Jim Fan宣告“System-1视觉新时代”｜模型…》
 

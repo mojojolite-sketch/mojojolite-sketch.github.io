@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Silynxcom Ltd. 公司官网
+- 定位与说明：Silynxcom Ltd. 公司官网
 - 关联账号与官方入口：
   - Official Site（Silynxcom Ltd.）：[机构／作者主页](https://silynxcom.com/) · 登记对象 `digest-publisher-849ee77598866714fd3f8fc6` — Silynxcom Ltd. 公司官网
 
@@ -47,7 +47,7 @@
   > EX-99.1 2 ea031389701ex99-1.htm PRESS RELEASE ISSUED BY SILYNXCOM LTD. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

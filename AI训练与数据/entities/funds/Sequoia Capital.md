@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 核心定位与说明：红杉资本官网，对齐库内已有 Sequoia Capital 实体
+- 定位与说明：红杉资本官网，对齐库内已有 Sequoia Capital 实体
 - 关联账号与官方入口：
   - Official Website（Sequoia Capital）：[机构／作者主页](https://www.sequoiacap.com/) · 登记对象 `digest-publisher-a25cb9d20bad2050ae70ce34` — 红杉资本官网，对齐库内已有 Sequoia Capital 实体
 
@@ -52,7 +52,7 @@ Sequoia Capital（红杉资本）是总部位于美国的风险投资机构，�
   > David Silver is racing to build AI’s next chapter with an RL ‘superlearner.’ — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：HKEX: 2590.HK，具身智能与物流 AMR 上市公司。
+- 定位与说明：HKEX: 2590.HK，具身智能与物流 AMR 上市公司。
 - 关联账号与官方入口：
   - Official Website（Geek+ (极智嘉)）：[机构／作者主页](https://www.geekplus.com/) · 登记对象 `digest-publisher-fd98caaa253ab2aef859284e` — HKEX: 2590.HK，具身智能与物流 AMR 上市公司。
 
@@ -48,7 +48,7 @@
   > Geekplus (Stock Code: 2590.HK), the global leader in warehouse robotics, today unveiled its new Robot Arm Picking Station, marking the industry's first end-to-end unmanned picking solution, and a major leap from "partial automation" to "full-process intelligence". — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/df83347263ee4e5117e336a517882164d9fa91351baf803cfc1065de0e8844ac) · 固定材料版本 `digest-material-df83347263ee4e5117e336a517882164d9fa91351baf803cfc1065de0e8844ac@1` · [一手原站](https://www.youtube.com/watch?v=st61aKW8P5A)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Agent Harness（Gamma 创意智能体套件）是什么（核心定义）==：Agent Harness 是围绕大语言模型构建的环境执行层、工具接口与反馈闭环，通过云端沙盒、连接器取数、生成式界面（Generative UI）澄清偏好与视觉质检（Visual QA）多轮返修，解决单次或手工串联 LLM 调用难以交付高主观审美要求的演示文稿、文档与网页等复杂成品的缺口。
 - 背景与归属：本访谈由播客主持人 Greg Isenberg（设计机构 LCA 联合创始人；工作区本体档案显示其曾任 WeWork 产品战略负责人，并曾创立 5by 与 Islands）于 2026 年 10 月 29 日对话 Gamma 联合创始人兼首席产品官（CPO）Jon Noronha（前 A/B 测试平台 Optimizely 从业者）；Gamma 创立于 2020 年、2023 年起高速增长，已重构为创意智能体平台，一手视频发布于 [YouTube 原访谈《\$100M ARR Founder: The Next Big AI Opportunity》](https://www.youtube.com/watch?v=st61aKW8P5A)。
-- 核心实证与边界：Jon Noronha 在访谈中披露 Gamma 平台已达 1 亿美元 ARR（\$100M ARR），单次生成 20 页演示文稿的完整链路会在约 1 分钟内历经 30–40 次（大纲阶段）至近 100 次（初稿阶段）乃至最终约 200 次模型调用、触达约 20 个不同模型（含约 10 个图像模型）；其声称产品效果约 98% 来自提示词与上下文工程、仅 2%–3% 的增量优化或成本压缩依赖微调，团队常态同时运行 10–20 项在线 A/B 实验（美国本土收入占比低于四分之一）。边界与缺失项在于：一手文本为 YouTube 自动语音转写逐字稿，存在多处专名拼写误差（如 Jon Noronha 误作 John Nurona、a16z 误作 A16C、n8n/Zapier 误作 NAN/Zappia、Claude Code 误作 cloud code）；上述 ARR、调用次数、实验频率与地域收入占比均属高管节目自述口径，未经经审计财报核验；此外，Gamma 未公开披露各底层模型厂商（Anthropic、OpenAI、Google）的具体采购金额占比、免费转付费精确转化率，以及内部幻灯片视觉质检模型的参数规模与训练数据集口径。
+- 实证与边界：Jon Noronha 在访谈中披露 Gamma 平台已达 1 亿美元 ARR（\$100M ARR），单次生成 20 页演示文稿的完整链路会在约 1 分钟内历经 30–40 次（大纲阶段）至近 100 次（初稿阶段）乃至最终约 200 次模型调用、触达约 20 个不同模型（含约 10 个图像模型）；其声称产品效果约 98% 来自提示词与上下文工程、仅 2%–3% 的增量优化或成本压缩依赖微调，团队常态同时运行 10–20 项在线 A/B 实验（美国本土收入占比低于四分之一）。边界与缺失项在于：一手文本为 YouTube 自动语音转写逐字稿，存在多处专名拼写误差（如 Jon Noronha 误作 John Nurona、a16z 误作 A16C、n8n/Zapier 误作 NAN/Zappia、Claude Code 误作 cloud code）；上述 ARR、调用次数、实验频率与地域收入占比均属高管节目自述口径，未经经审计财报核验；此外，Gamma 未公开披露各底层模型厂商（Anthropic、OpenAI、Google）的具体采购金额占比、免费转付费精确转化率，以及内部幻灯片视觉质检模型的参数规模与训练数据集口径。
 
 > 口径与利益披露：本期播客由 Claude 开发商 Anthropic 赞助；主持人 Greg Isenberg 自述其联合创立的设计机构 LCA 曾与 Gamma 开展项目合作；受访者 Jon Noronha 为 Gamma 联合创始人兼 CPO，具有明显的平台增长叙事与产品推广激励。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 从手工串联工作流向 Agent Sandbox 与 Visual QA 闭环重构
 
@@ -79,7 +79,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 | 主要验证机制 | 静态硬编码 Evals 与自动化测试基准 | 小时级上线、每日 10–20 项大规模 A/B 实验（关注编辑时长、分享导出、免费转付费与留存） | 采纳率、真实商业交易转化与 Prosumer/B2B 续费率 |
 | 商业壁垒重心 | 模型代码能力与终端工具生态整合 | 多模型 Pareto 路由、1,000 种风格轮换与专有 Visual QA 模型 | 独占历史行为数据、线下/高客单价供应链对接与抗模型吞并的垂直工作流 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，在闭源前沿模型能力间隔缩短至数月且应用层技术栈呈现“宽而浅”多模型路由的格局下，独立 AI 应用的护城河依赖围绕主观质量标准建立“上下文工程 + 专有质检模型 + 小时级在线 A/B 实验”的 Harness 飞轮（用付费转化与留存等硬信号替代单一静态 Eval，并在积累足量真实用量后再切入高价值专有子模型研发）；对 Gamma 而言，中长期估值弹性取决于千种风格轮换系统能否持续消解规模化后的视觉同质化疲劳，以及 Salesforce 等自动化连接器能否把单次演示文稿生成推向高粘性 B2B 工作流。
 

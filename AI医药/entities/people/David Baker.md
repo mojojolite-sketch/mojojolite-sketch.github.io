@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：2024年诺贝尔化学奖得主、华盛顿大学蛋白质设计研究所（UW IPD）所长、HHMI研究员，开创Rosetta、RFdiffusion、ProteinMPNN与RFD4-Proteina从头蛋白质设计学派，联合创立Xaira Therapeutics、Icosavax等20余家生物技术企业。
+- 定位与说明：2024年诺贝尔化学奖得主、华盛顿大学蛋白质设计研究所（UW IPD）所长、HHMI研究员，开创Rosetta、RFdiffusion、ProteinMPNN与RFD4-Proteina从头蛋白质设计学派，联合创立Xaira Therapeutics、Icosavax等20余家生物技术企业。
 - 关联账号与官方入口：
   - Baker Lab 实验室主页（David Baker）：[机构／作者主页](https://www.bakerlab.org/) · 登记对象 `digest-publisher-c5ec9c09713e8e1abb68faaf` — 2024年诺贝尔化学奖得主、华盛顿大学蛋白质设计研究所（UW IPD）所长、HHMI研究员，开创Rosetta、RFdiffusion、ProteinMPNN与RFD4-Proteina从头蛋白质设计学派，联合创立Xaira Therapeutics、Icosavax等20余家生物技术企业。
 
@@ -45,7 +45,7 @@
   > - Primary Source Title: Advances in computational protein design (Royal Society Croonian Prize Lecture, Nov 3–4, 2026) & Biomolecular design through latent reasoning with RFD4-Proteina (UW IPD / NVIDIA Preprint, Oct 2026) - Principal Investigator: Prof. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Schyvens et al. 2025 独立 PSG 验证团队机构
+- 定位与说明：Schyvens et al. 2025 独立 PSG 验证团队机构
 - 关联账号与官方入口：
   - University Portal（University of Antwerp）：[机构／作者主页](https://www.uantwerpen.be/) · 登记对象 `digest-publisher-65a4bc70a80ff6f8dc321d6b` — Schyvens et al. 2025 独立 PSG 验证团队机构
 
@@ -25,7 +25,7 @@
   > ## Methods All procedures contained herein were approved by the Ethics Committee of Antwerp University Hospital on April 3, 2023 (reference number 3126). Written consent was obtained from each participant prior to engagement. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/c9a0741e776758e779354cc88a1fd8559e8046bff55f8b58cd12e7937629373e) · 固定材料版本 `digest-material-c9a0741e776758e779354cc88a1fd8559e8046bff55f8b58cd12e7937629373e@2` · [一手原站](https://arxiv.org/abs/2503.14734)
 
-### 一、 场景与利益标注及一手技术报告身份穿透
+### 一、场景与利益标注及一手技术报告身份穿透
 
-- ==GR00T N1 & N1.5 是什么（核心定义）==：GR00T N1 及其迭代版本 N1.5 是 NVIDIA GEAR Lab 发布的通用人形机器人开源基础模型，采用“慢思考视觉—语言主干 System 2（Eagle-2/2.5 VLM）+ 快思考连续流匹配动作专家 System 1（DiT）”双系统解耦架构，配合跨形态 MLP 状态/动作编解码器与三层异构数据金字塔（互联网/人手视频、仿真合成数据、真机轨迹），在实时端到端延迟约束下实现跨本体连续动作生成。
+- ==GR00T N1 & N1.5 是什么（定义）==：GR00T N1 及其迭代版本 N1.5 是 NVIDIA GEAR Lab 发布的通用人形机器人开源基础模型，采用“慢思考视觉—语言主干 System 2（Eagle-2/2.5 VLM）+ 快思考连续流匹配动作专家 System 1（DiT）”双系统解耦架构，配合跨形态 MLP 状态/动作编解码器与三层异构数据金字塔（互联网/人手视频、仿真合成数据、真机轨迹），在实时端到端延迟约束下实现跨本体连续动作生成。
 - 背景与归属：场景与利益标注：本文系 NVIDIA GEAR Lab（Generalist Embodied Agent Research，由 Jim Fan（范麟熙）与 Yuke Zhu（朱玉可）共同领导，核心共同一作包含 Johan Bjorck、Fernando Castañeda、Nikita Cherniadev、Xingye Da、Runyu Ding、Joel Jang 等）发布的技术报告（`arXiv:2503.14734`）及后续迭代 GR00T N1.5，训练推理代码开源于 `https://github.com/NVIDIA/Isaac-GR00T`，全身运动控制框架开源于 `https://github.com/NVlabs/GR00T-WholeBodyControl`。NVIDIA 的商业模式在于「通过开源基础模型（GR00T）+ 合成数据生成管线（Isaac Lab / DexMimicGen / Cosmos）绑定云端训练算力（H100/B200）与机载边缘计算芯片（Jetson Thor）」，阅读其中仿真增益指标时须严格剥离仿真与真实物理接触环境的迁移损耗。
-- Empirical 核心结果与实证边界：模型总参数量 2.2B（System 2 占 1.34B、System 1 占 0.86B），在单张 L40 GPU 上以 BF16 精度执行 4 步去噪生成 16 步动作块的端到端延迟为 63.9 ms，支撑底层关节以 50Hz–100Hz（最高 120Hz）频率插值控制；报告披露合成数据等效 6,500 小时人类演示并带动成功率提升 35% 以上，N1.5 经主干冻结、adaLN 适配器与 FLARE 潜表征对齐改造后，复杂未见物体零样本泛化成功率再提升约 15%–20%。实证边界在于：合成数据等效小时数高度依赖仿真器接触物理保真度，跨本体真机迁移仍需依赖各形态独立 MLP 编解码头及对应真机后训练微调。本工作台核查（模型参数规模、双系统解耦与 N1→N1.5 演进对账）明细如下：
+- Empirical 结果与实证边界：模型总参数量 2.2B（System 2 占 1.34B、System 1 占 0.86B），在单张 L40 GPU 上以 BF16 精度执行 4 步去噪生成 16 步动作块的端到端延迟为 63.9 ms，支撑底层关节以 50Hz–100Hz（最高 120Hz）频率插值控制；报告披露合成数据等效 6,500 小时人类演示并带动成功率提升 35% 以上，N1.5 经主干冻结、adaLN 适配器与 FLARE 潜表征对齐改造后，复杂未见物体零样本泛化成功率再提升约 15%–20%。实证边界在于：合成数据等效小时数高度依赖仿真器接触物理保真度，跨本体真机迁移仍需依赖各形态独立 MLP 编解码头及对应真机后训练微调。本工作台核查（模型参数规模、双系统解耦与 N1→N1.5 演进对账）明细如下：
 
   1. 参数量与推理延迟精确对账（✅ 核查属实）：GR00T N1-2B 总参数量为 2.2B（22 亿），其中慢思考视觉-语言主干 System 2 (Eagle-2 VLM) 占 1.34B，快思考连续动作生成模块 System 1 (Diffusion Transformer, DiT) 占 0.86B（8.6 亿）。在单张 NVIDIA L40 GPU 上，以 BF16 精度运行 4 步流匹配去噪（$K=4$ Denoising Steps）生成一段 16 步动作块（Action Chunk）的端到端延迟仅为 63.9 ms（其中视觉编码 17 ms、语言与 LLM 前向 19 ms、4 步动作 DiT 去噪合计 27.9 ms），从而支撑底层关节以 50Hz–100Hz（最高 120Hz）频率平滑插值执行。
   2. 从 GR00T N1 到 GR00T N1.5 的四大架构升级（✅ 核查属实）：在后续发布的 N1.5 版本中，GEAR Lab 针对 N1 语言指令跟随脆弱的问题进行了四项关键改造：① 将视觉编码器升级为 SigLIP-2 并结合 SmolLM2 重构 Eagle-2.5 VLM；② 在预训练阶段冻结 VLM 视觉与语言主干以防止动作微调破坏预训练语义；③ 在 VLM 与 DiT 之间引入 4 层带自适应层归一化（adaLN）的 Transformer 适配器；④ 引入 FLARE（Future Latent Representation Alignment） 目标，在流匹配损失之外强制模型预测未来帧的紧凑视觉潜表征，使复杂未见物体的零样本泛化成功率再提升约 15%–20%。
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ---
 
-### 二、 原文核心架构、三层数据金字塔与全量实验数据逐层拆解
+### 二、原文架构、三层数据金字塔与全量实验数据逐层拆解
 
 #### 1. 双系统协同架构（Eagle-2 VLM System 2 + Flow-Matching DiT System 1）
 - 原文机制展开：
@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线。其真正护城河并非模型结构本身，而是 NVIDIA 将 Isaac Lab 仿真器、Cosmos 世界模型与 GR00T 权重深度耦合的数据合成飞轮。
 
 ---

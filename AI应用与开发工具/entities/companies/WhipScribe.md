@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：非原始版权方，仅作第 502 期完整逐字稿文本取证入口
+- 定位与说明：非原始版权方，仅作第 502 期完整逐字稿文本取证入口
 - 关联账号与官方入口：
   - Transcript Archive（WhipScribe）：[机构入口](https://podcasts.whipscribe.com/) · 登记对象 `digest-publisher-256915632f4bc4895ea1dde0` — 非原始版权方，仅作第 502 期完整逐字稿文本取证入口
 
@@ -32,7 +32,7 @@
   > Cognition's Scott Wu explains, with specific numbers, why AI agents are reshaping security, compute costs and how engineers work. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 - ==ModalityNet 与 World Compiler 是什么（核心定义）==：ModalityNet（`modalitynet.com`）与 World Compiler 是诺亦腾机器人（[Noitom Robotics](../entities/companies/Noitom%20Robotics.md)）推进的具身多模态数据基础设施体系。针对纯原始人类视频外包模式（约 200 元/小时毛利见底且易因质量瑕疵导致下游模型 Loss 停滞、成功率停留在 40%）的行业困局，该体系先在百平米及万平米动捕基地验证数据的可学习性（Learnability），再借助人体结构先验将低配便携设备采集的稀疏信号编译成全模态物理真值。
 - 背景与归属：本材料整理自 2026-07-20 对诺亦腾机器人（[Noitom Robotics](../entities/companies/Noitom%20Robotics.md)）创始人戴若犁的深度行业对话，并结合 2026 年 8 月团队官方发布的 Episode 3（`arXiv:2608.16222`）开源进展进行对账。立场上，受访人为商业具身数据基础设施供应商创始人，访谈阐述直接服务于商业客户拓展与生态路线心智建立，须区分可下载的开源数据集实体与前瞻性产能宣讲。
-- 核心实证与边界：2026 年 8 月发布的 Episode 3（`arXiv:2608.16222`）于 Hugging Face 开放 617.5 小时（约 200.1M 帧 @ 90 Hz、132 名演员、215 GB）高精度 HiPHI-MOV 全身动捕及 245.7 小时人机交互（HOI）数据，首次用可下载实体兑现 7 月访谈的开源承诺。商业与物理边界在于：访谈披露的“海外千小时至千万小时级需求暴涨”与“百万人小时规模产能规划”带有强烈的商业路线图宣讲成分，而当前下游大厂普遍缺乏对应体量的训练算力配置，也尚未跑通百万小时级数据的单调正收益。
+- 实证与边界：2026 年 8 月发布的 Episode 3（`arXiv:2608.16222`）于 Hugging Face 开放 617.5 小时（约 200.1M 帧 @ 90 Hz、132 名演员、215 GB）高精度 HiPHI-MOV 全身动捕及 245.7 小时人机交互（HOI）数据，首次用可下载实体兑现 7 月访谈的开源承诺。商业与物理边界在于：访谈披露的“海外千小时至千万小时级需求暴涨”与“百万人小时规模产能规划”带有强烈的商业路线图宣讲成分，而当前下游大厂普遍缺乏对应体量的训练算力配置，也尚未跑通百万小时级数据的单调正收益。
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 本条材料记录了 2026-07-20 对 [Noitom Robotics](../entities/companies/Noitom%20Robotics.md) 创始人戴若犁（配合官网发布的 Episode 1《ModalityNet: The Art of Modalities》与 Episode 2《World Compiler》及最新补档验证的 Episode 3《HiPHI》）进行的深度行业对话（对应 Human Data / EP10 行业一线脉络），完整拆解了商业数据工厂如何解决具身模型的对齐困局：
 
@@ -65,7 +65,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 | [Robotics Data Guide & Eidon AI Post-Mortem](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md) ([By Crux](../entities/companies/By%20Crux.md) / [Sam Padilla](../entities/people/Sam%20Padilla%20%28%40theSamPadilla%29.md)) | 分级：单目低配 vs 双目空间 vs 高保真触觉手部 | 定价锚定：单目约 USD 5/h（已难变现）→ 高保真触觉 USD 100–120/h | 揭示“普通数采商死于下游拒绝为未验真小时数付费”，迫使中小玩家转型或退出 |
 | [使用Pico 4 Ultra采集Egocentric Data](%E4%BD%BF%E7%94%A8Pico%204%20Ultra%E9%87%87%E9%9B%86Egocentric%20Data%EF%BC%9A%E8%A7%84%E6%A0%BC%E3%80%81%E5%AF%B9%E6%AF%94%E4%B8%8EWorkflow.md) / [Danfei Xu EgoScale](%E4%B8%93%E8%AE%BFDanfei%20Xu%EF%BC%9A%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E6%98%AF%E4%BC%AA%E8%A3%85%E6%88%90%E5%8F%A6%E4%B8%80%E7%A7%8D%E5%BD%A2%E5%BC%8F%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE.md) | 现成 VR 头显（Pico 4 Ultra / Aria Gen 2）+ 软件算子提取 | 极低单端硬件成本快速上量（EgoScale 用 2 万小时验证了预训练价值） | 若无后端如 HiPHI 先验或高精 SLAM 标定，裸数据常卡在 40% 成功率上限难以消纳 |
 
-### 核心观点
+### 观点
 - ==观点==：诺亦腾切中了 2026 年具身数据赛道的真矛盾——商业买家采购瓶颈已从“采集不到视频”转向“无法低成本验证哪些小时数真正降低 VLA/WAM 损失并安全映射到异构实体”。依靠万平米光学基地筑造 HiPHI 真值壁垒再向便携头显反向编译的逻辑具备自洽性；但 2026–2027 年能否兑现高毛利“数据编译器”溢价，取决于两个核心验证：其一，World Compiler 能否在独立荒野设备上把误差压住并经大模型商实测；其二，客户预算是否真正为“百万小时”买单，而不像 [The State of Robotics Data In 2027](The%20State%20of%20Robotics%20Data%20In%202027.md) 警示的那样陷入高投入低回报的定制外包陷阱。
 
 ---

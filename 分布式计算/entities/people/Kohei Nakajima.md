@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与 NTT 提出 SS-DFA + Single-map 光电深度学习框架。
+- 定位与说明：东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与 NTT 提出 SS-DFA + Single-map 光电深度学习框架。
 - 关联账号与官方入口：
   - arXiv Author Index（Kohei Nakajima）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Nakajima%2C+Kohei) · 登记对象 `digest-publisher-deac21b6b4e1393d11a8e13e` — 东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与 NTT 提出 SS-DFA + Single-map 光电深度学习框架。
 
@@ -37,7 +37,7 @@
   > Primary Source Dossier 1: University of Tokyo & NTT Corporation — Nature Computational Science (2026-11-05) - Article Title: Scalable physical deep learning using optical dynamics with state-skipping training and single-map — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《算力暴砍90%！东京大学用200米光纤跑通深度学习，硬件缺陷竟让AI更聪明》
 

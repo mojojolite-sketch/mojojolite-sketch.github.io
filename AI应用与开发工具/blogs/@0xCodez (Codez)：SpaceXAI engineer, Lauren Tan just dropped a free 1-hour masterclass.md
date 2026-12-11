@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/24e58e803eb6a5db405fdcb3ef821998c66b8a1a215e436e8f81096010fde1ea) · 固定材料版本 `digest-material-24e58e803eb6a5db405fdcb3ef821998c66b8a1a215e436e8f81096010fde1ea@1` · [一手原站](https://x.ai/bot/guides/grok-bot-101) · [触发线索（X (@0xCodez)）](https://x.com/0xCodez/status/2122089481373421966)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==Grok Bot 与 pstack 是什么（核心定义）==：前者是 SpaceXSI（xAI）推出的持久化云端桌面智能体，通过为 Agent 分配真实云电脑（含桌面、文件系统、终端与已登录应用）并结合 Cursor 生态的 MCP、Plugins 与 Skills，承担外环上下文聚合与日常任务编排；后者是 Lauren Tan（@poteto）开源于 `cursor/plugins` 仓库的工程化 Agent 技能与验证工具集（以 `/poteto-mode` 为统一入口），通过 22 个标准化 playbook、24 条工程原则与多模型对抗审查门禁，约束内环编码 Agent 减少低质冗余代码（slop）并实现可验证的并发开发。
+- ==Grok Bot 与 pstack 是什么（定义）==：前者是 SpaceXSI（xAI）推出的持久化云端桌面智能体，通过为 Agent 分配真实云电脑（含桌面、文件系统、终端与已登录应用）并结合 Cursor 生态的 MCP、Plugins 与 Skills，承担外环上下文聚合与日常任务编排；后者是 Lauren Tan（@poteto）开源于 `cursor/plugins` 仓库的工程化 Agent 技能与验证工具集（以 `/poteto-mode` 为统一入口），通过 22 个标准化 playbook、24 条工程原则与多模型对抗审查门禁，约束内环编码 Agent 减少低质冗余代码（slop）并实现可验证的并发开发。
 - 背景与归属：[Grok Bot 101 官方指南](https://x.ai/bot/guides/grok-bot-101) 于 2026 年 9 月 11 日由 SpaceXSI 开发者关系（DevRel）成员 Matt Palmer 署名发布；[pstack README](https://raw.githubusercontent.com/cursor/plugins/main/pstack/README.md) 由前 Meta、Netflix 与 Cursor Staff 工程师（同时为 React 核心团队成员及 React Compiler 维护者）Lauren Tan（@poteto）署名撰写，以 MIT 协议开源于 Cursor 官方插件仓库 `cursor/plugins`，面向 Cursor 与 Claude Code 双宿主提供跨模型工程护栏。
-- 核心实证与边界：一手技术文档完整披露了 Grok Bot 的单 Bot 快速搭建耗时（10–15 分钟）、个人 CRM 实例规模（抓取约 800–900 个 X 关注账号写入 Notion）与跨系统外环/内环协作架构，以及 pstack 的 22 个 playbook、24 条工程原则与默认模型路由（`opus 5.5` 配 `xhigh` 推理预算、`fable 5.2` 失败回退阈值 2 次、三模型审查面板 `fable 5.2 / opus 5.5 / gemini 4 neon`）。实证边界方面，原帖指向的 [X Article](https://x.com/i/article/2089655442657910784) 与 1 小时访谈原视频受限于登录墙与视频转录限制未能取回原始逐字稿，相关规模化生产吞吐指标暂缺一手原件支撑；同时，已归档官方文档未披露高并发 Agent 循环的日均 Token 消耗、Agent 自动合并后的生产回滚率（revert rate）以及人工最终验收耗时。
+- 实证与边界：一手技术文档完整披露了 Grok Bot 的单 Bot 快速搭建耗时（10–15 分钟）、个人 CRM 实例规模（抓取约 800–900 个 X 关注账号写入 Notion）与跨系统外环/内环协作架构，以及 pstack 的 22 个 playbook、24 条工程原则与默认模型路由（`opus 5.5` 配 `xhigh` 推理预算、`fable 5.2` 失败回退阈值 2 次、三模型审查面板 `fable 5.2 / opus 5.5 / gemini 4 neon`）。实证边界方面，原帖指向的 [X Article](https://x.com/i/article/2089655442657910784) 与 1 小时访谈原视频受限于登录墙与视频转录限制未能取回原始逐字稿，相关规模化生产吞吐指标暂缺一手原件支撑；同时，已归档官方文档未披露高并发 Agent 循环的日均 Token 消耗、Agent 自动合并后的生产回滚率（revert rate）以及人工最终验收耗时。
 
 > 口径与利益披露：两份一手信源分别由 SpaceXSI（xAI）DevRel 团队与 Cursor 插件生态贡献者发布，带有明确的产品布道与工程方法论推广激励；文中所引工作流效果（如减少 Slack 问答打扰、降低自建应用维护成本）均为作者个人日常使用观察，未附带第三方受控对照实验数据。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Grok Bot：持久化云端桌面与外环上下文编排
 
@@ -69,7 +69,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 | 安全与验证机制 | 自然语言权限规则 + 独立 Review Agent + CAPTCHA/2FA 人工交接 | `opus 5.5` (`xhigh`) 主力 + 三模型面板 + `/interrogate` 运行实证 | 保留多模型配置与技能路由，跳过 Cursor 专属的 bugbot 与 automations |
 | 与另一方的接口 | 调用含 `pstack` 在内的 Skills 起草 Prompt，派发 Cursor Cloud Agent | 通过 `/make-bot-ui` 构建 Webhook + Tailscale 面板反向唤醒 Grok Bot | 通过脚本从 `cursor/plugins` 主目录同步生成并受 CI 校验 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Grok Bot 与 `pstack` 的交汇揭示了高并发 Agent 工程的真实瓶颈在于「外环脏上下文隔离」与「内环确定性验证门禁」的分层解耦——当个人云端桌面 Agent 承担跨应用状态采集与提示词组装，而编码 Harness 借助多模型对抗审查、运行时取证与类型/CI 固化守住代码下限时，开发者的核心工作正从手写胶水代码转向设计权限边界、验证准则与可复用的技能路由表。
 

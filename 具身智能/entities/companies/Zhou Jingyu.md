@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Personal Website（Zhou Jingyu）：[机构／作者主页](https://zhoujingyu.com/) · 登记对象 `digest-publisher-b679031bd0697f972313aaa4`
 
@@ -25,7 +25,7 @@
   > Trained unsupervised on single-layer garments, NeDO generalizes without retraining to multi-layer outfits, robotic manipulation, novel energy formulations, volumetric bodies, and topological changes while remaining penetration-free. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：MAWAM 高校联合研发单位。
+- 定位与说明：MAWAM 高校联合研发单位。
 - 关联账号与官方入口：
   - Official Website（The University of Hong Kong）：[机构／作者主页](https://mmlab.hk/) · 登记对象 `digest-publisher-4b8840bcb5a95a637fdcda73` — MAWAM 高校联合研发单位。
 
@@ -33,7 +33,7 @@
   > Every move in a robot team changes the world in which its teammates must act. Coordinated manipulation therefore calls for predicting the team’s actions together with the physical future they jointly create. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

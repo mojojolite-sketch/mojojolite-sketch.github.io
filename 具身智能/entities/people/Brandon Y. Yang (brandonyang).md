@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：提供3,255条示范序列与39.705小时LeRobot v3实测数据集
+- 定位与说明：提供3,255条示范序列与39.705小时LeRobot v3实测数据集
 - 关联账号与官方入口：
   - Hugging Face（Brandon Y. Yang (brandonyang)）：[账号主页](https://huggingface.co/brandonyang) · 登记对象 `digest-publisher-dad884128120c8431986fea8` — 提供3,255条示范序列与39.705小时LeRobot v3实测数据集
 
@@ -36,7 +36,7 @@
   > . Paired time is counted once, not once per wrist camera. All episodes from the four pinned sources are retained without filtering or deduplication. Original datasets are unchanged. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披露。 面向美国家庭服务承包商的垂直 AI Workforce 平台（HQ: San Francisco, CA），前身为 YC W22 Telematica。
+- 定位与说明：• 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披露。 面向美国家庭服务承包商的垂直 AI Workforce 平台（HQ: San Francisco, CA），前身为 YC W22 Telematica。
 - 关联账号与官方入口：
   - FinanceWire / Webdisclosure（分发）（Broccoli）：[机构入口](https://broccoli.com/) · 登记对象 `digest-publisher-1b10759ea092a3c315ecbd9a` — • 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披露。
   - Official Site（Broccoli）：[机构／作者主页](https://www.broccoli.com/) · 登记对象 `digest-publisher-fd531c2acb1186e6f2bd8863` — 面向美国家庭服务承包商的垂直 AI Workforce 平台（HQ: San Francisco, CA），前身为 YC W22 Telematica。
@@ -45,7 +45,7 @@
   > Broccoli AI Broccoli Raises Series B. A letter of thanks to our customers Be the name homeowners trust. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

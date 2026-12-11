@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：通用机器人基础模型公司 openpi 代码与权重发布仓 通用机器人基础模型机构
+- 定位与说明：通用机器人基础模型公司 openpi 代码与权重发布仓 通用机器人基础模型机构
 - 关联账号与官方入口：
   - GitHub（Physical-Intelligence）：[账号主页](https://github.com/Physical-Intelligence) · 登记对象 `digest-publisher-90eb8187d515116249768155` — openpi 代码与权重发布仓
   - Official（Physical Intelligence）：[机构／作者主页](https://www.physicalintelligence.company/) · 登记对象 `digest-publisher-8a07d7056b42fd8a7627f831` — 通用机器人基础模型机构
@@ -149,7 +149,7 @@
   > 【信源巡检核心摘要】 Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Where Physical AI Is Heading》
 

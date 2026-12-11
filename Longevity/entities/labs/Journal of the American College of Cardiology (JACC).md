@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：American College of Cardiology 旗舰期刊
+- 定位与说明：American College of Cardiology 旗舰期刊
 - 关联账号与官方入口：
   - 期刊官网（Journal of the American College of Cardiology (JACC)）：[机构／作者主页](https://www.jacc.org/) · 登记对象 `digest-publisher-05ba904aeec745be2054276f` — American College of Cardiology 旗舰期刊
 
@@ -15,7 +15,7 @@
 
 - 男性睡觉勃起时长 相关高信度论文，以及硅谷富豪的案例
 
-> 导读核心结论：口径与利益披露：本篇核查回应 Telegram 追问「男性睡觉勃起时长 相关高信度论文，以及硅谷富豪的案例」。利益相关方边界需显式标注：Bryan Johnson 及其 Project Blueprint 博客本身面向消费者推广抗衰订阅营养品与关联监测硬件（Adam Health 传感器），具有显著的话题传播与商业转化激励；Peter Attia 主持《The Peter Attia Drive》并运营长寿医疗诊所 Early Medical；临床数据以 PubMed/PMC…
+> 导读要点：口径与利益披露：本篇核查回应 Telegram 追问「男性睡觉勃起时长 相关高信度论文，以及硅谷富豪的案例」。利益相关方边界需显式标注：Bryan Johnson 及其 Project Blueprint 博客本身面向消费者推广抗衰订阅营养品与关联监测硬件（Adam Health 传感器），具有显著的话题传播与商业转化激励；Peter Attia 主持《The Peter Attia Drive》并运营长寿医疗诊所 Early Medical；临床数据以 PubMed/PMC…
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -51,7 +51,7 @@
   > Title: Midlife Cardiorespiratory Fitness and the Long-Term Risk of Mortality: 46 Years of Follow-Up. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

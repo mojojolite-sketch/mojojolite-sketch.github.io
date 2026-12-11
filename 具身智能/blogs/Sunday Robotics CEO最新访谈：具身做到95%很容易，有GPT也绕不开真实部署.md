@@ -27,9 +27,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/aa0e0d1266cb9bb71ae501b145308666cb39878d670d78d55b19cd9f69d7f0aa) · 固定材料版本 `digest-material-aa0e0d1266cb9bb71ae501b145308666cb39878d670d78d55b19cd9f69d7f0aa@1` · [一手原站](https://www.youtube.com/watch?v=15veevmbVAM) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/YCR6EOPjCO_2Lfyl5Nvnfg)
 
-## 核心观点
+## 观点
 - ==观点==：通用家用机器人可先以轮式三指硬件切入刚需家务，==依靠真实部署回流数据跨越长尾可靠性鸿沟==。
-- ==核心定义==：Sunday Robotics 以家用机器人 Memo、ACT-2 策略及自研采数手套构成全栈闭环，==用高保真人类接触数据弥补大模型在毫米级操作上的缺口==。
+- ==定义==：Sunday Robotics 以家用机器人 Memo、ACT-2 策略及自研采数手套构成全栈闭环，==用高保真人类接触数据弥补大模型在毫米级操作上的缺口==。
 - 背景与归属：South Park Commons 2026-12-10 访谈（Finn Meeks 主持），Sunday Robotics CEO Tony Zhao 自述（利益披露：创始方）。
 
 ## 从 NLP 与 ALOHA 到全栈家用机器人路线

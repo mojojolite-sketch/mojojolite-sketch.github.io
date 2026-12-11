@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 悉尼科技大学（UTS）工程研究团队，发布边缘计算低延迟 Jev 替代实证论文。
+- 定位与说明：• 悉尼科技大学（UTS）工程研究团队，发布边缘计算低延迟 Jev 替代实证论文。
 - 关联账号与官方入口：
   - 机构官网（University of Technology Sydney）：[机构／作者主页](https://www.uts.edu.au/) · 登记对象 `digest-publisher-078a84a52845e0ebc0eece0e` — • 悉尼科技大学（UTS）工程研究团队，发布边缘计算低延迟 Jev 替代实证论文。
 
@@ -25,7 +25,7 @@
   > ## H1: Replacing Large Language Models with Jev Decision Models for Low-Latency Edge Service Orchestration Abstract Natural-language service requests can require a language-model decision before execution starts, consuming part of the request’s latency budget. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

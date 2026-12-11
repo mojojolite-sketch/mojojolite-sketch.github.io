@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AutoPILOT 与 AFK-Bench 项目主页
+- 定位与说明：AutoPILOT 与 AFK-Bench 项目主页
 - 关联账号与官方入口：
   - GitHub Pages（AutoPILOT）：[机构／作者主页](https://autopilot-harness.github.io/) · 登记对象 `digest-publisher-4afdacc525152fbd2b9ebae0` — AutoPILOT 与 AFK-Bench 项目主页
 
@@ -29,7 +29,7 @@
   > Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

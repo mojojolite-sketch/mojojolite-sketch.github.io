@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -28,7 +28,7 @@ Mustafa Suleyman 为微软（Microsoft）AI 部门负责人（CEO of Microsoft A
 > 政府本来可以说，不能让私人公司把有巨大破坏力的商品随便摆着卖，也不该让任何愿意月付 20 美元的人都能买到具有进攻能力的网络工具。这样我们就有时间先把防御建好。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

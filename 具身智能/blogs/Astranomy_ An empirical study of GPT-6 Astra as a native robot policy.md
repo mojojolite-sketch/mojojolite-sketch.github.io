@@ -35,16 +35,16 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原站图表 · RoboLab scene for FoodPackingByColor](assets/auto_web_975fa621_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### Astranomy 是什么（核心定义）
+### Astranomy 是什么（定义）
 
-- ==Astranomy 是什么（核心定义）==：由 NVIDIA Seattle Robotics Lab（SRL）在 `RoboLab-120` 仿真基准（120 项 DROID 语言条件拾取放置任务）上开展的系统性实证研究项目，零微调检验 OpenAI 通用多模态推理模型 `GPT-6 Astra` 在 Direct Policy（无状态 API 动作块预测）、Agentic Policy（持久化 `Codex` 会话 + 可选工具）与 Orchestrated Policy（监管并干预 `Cosmos3-Nano-Policy` 提议动作）三种推理时接口下直接充当机器人原生控制策略的能力上限、提示几何敏感度与延迟成本边界。
+- ==Astranomy 是什么（定义）==：由 NVIDIA Seattle Robotics Lab（SRL）在 `RoboLab-120` 仿真基准（120 项 DROID 语言条件拾取放置任务）上开展的系统性实证研究项目，零微调检验 OpenAI 通用多模态推理模型 `GPT-6 Astra` 在 Direct Policy（无状态 API 动作块预测）、Agentic Policy（持久化 `Codex` 会话 + 可选工具）与 Orchestrated Policy（监管并干预 `Cosmos3-Nano-Policy` 提议动作）三种推理时接口下直接充当机器人原生控制策略的能力上限、提示几何敏感度与延迟成本边界。
 
 ### 研究背景、发布主体与立场归属
 
 - 背景与主体：项目《Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy》（2026-10-14 发布，CoRL 2026 Late-Breaking Result，项目主页 `https://research.nvidia.com/labs/srl/projects/astranomy/`，开源策略代码 `https://github.com/NVlabs/RoboLab/tree/main/policies/ai_native`，arXiv 预印本页面标注 `coming soon`）由 NVIDIA Seattle Robotics Lab 研究员 Jenai Xuning Yang（通讯作者）、Ashna Khetan 与 Shun Zhang 撰写。
 - 场景与利益披露：NVIDIA SRL 自身是 `RoboLab` 评测基准与世界动作模型 `Cosmos 3` / `Cosmos3-Nano-Policy` 的研发主体，而测试主对象 `GPT-6 Astra` 与 `Codex` 为 OpenAI 闭源托管大模型。该基准作为 CoRL 2026 学术研究发布，客观呈现 `GPT-6 Astra` 成功率大幅领先自家 `Cosmos3-Nano-Policy` 及第三方 VLA（`π0.5`）的事实，同时也着重解剖其十几秒单步延迟、高 token 账单与精细抓取失效模式——这既提供了跨路线对照基准，也客观服务于 NVIDIA 推动「高层推理模型与高频底层物理模型/仿真基础设施互补」的技术叙事。
 
-### 核心实证与边界
+### 实证与边界
 
 - 零样本成功率大幅领先既有 VLA 与 WAM 基线：在 `RoboLab-120` 全量 120 项任务（每任务 5 个固定种子 `0–4`，共 600 回合/策略，`medium` 推理强度，三视角 `384×216` RGB + 本体状态，15 Hz 控制）上，Direct Policy（绝对末端位姿 EEF）取得 66.3% 成功率（完成分 76.7%），Orchestrated Policy 取得 66.5%（79.1%），Agentic Policy 达到 74.8%（83.6%），高出此前排行榜第一名 `Lakeside`（51.0% / 65.3%）23.8 个百分点，并远超 `FLUX 3 Action`（42.9%）、`HiDream-O1-Embodied`（39.9%）、`Atomic-WAM`（39.6%）、`OASIS WAM`（39.0%）、`Cosmos3-Nano-Policy`（36.8% / 51.9%）与 `π0.5`（28.0% / 43.4%）。
 - 推理延迟与 Token 账单构成真机部署硬制约：Direct Policy EEF 平均每次推理耗时 18.56 秒（Joint positions 20.19 秒、B-spline 21.68 秒），推理等待占估算总墙钟时长的 97.0%–97.4%；Agentic Policy 单次平均 13.37 秒（占总时长 97.8%）；Orchestrated Policy 中 `Astra` 单次 11.50 秒配 `Cosmos` 2.74 秒（合占 94.9%）。相比之下，专用模型在 H200 BF16 下的块推理中位耗时分别为 `π0.5` 46.96 ms（占比 4.6%）、`FLUX 3 Action` 397.74 ms（16.1%）与 `Cosmos3-Nano-Policy` 713.76 ms（25.6%）。Token 账单方面，Agentic Policy 平均每成功回合消耗 30.9M tokens（按定价估算 \$36.40/episode），是 Direct Policy（160k tokens、\$1.96/episode）的 18.6 倍，换取 8.5 个百分点成功率增益。
@@ -66,7 +66,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
    - 在 30 任务 Direct Policy 同条件对比中，`GPT-6 Astra` 72.7%（30 任务均值消融账单 \$2.26）大幅领先 `GPT-6 Sol`（33.3%，\$0.77）、`Claude Opus 5.5`（25.3%）与 `GPT-6 Luna`（2.0%，\$0.03）。将 `Astra` 推理强度从 `medium` 提至 `xhigh` 仅把成功率从 72.7% 推至 74.5%，代价是延迟暴涨 2.6 倍、token 成本翻 2.2 倍。
    - 在 Orchestrated Policy 中，用 `Qwen3.5-35B-A3B` 对 4,254 个连续干预块审计发现：`Astra` 在全部仿真步中仅干预 14.5%，其中 64.4% 用于纠正 `Cosmos3-Nano-Policy` 的抓取失败、20.2% 纠正错误目标或规划、11.4% 纠正放置失误、3.7% 纠正搬运掉落；然而整体成功率（66.5%）并未显著优于直接让 `Astra` 自己控制（66.3%），说明「何时下放、何时接管」的双层监管协议仍远未成熟。
 
-### RoboLab-120 与 30 任务核心对比账本
+### RoboLab-120 与 30 任务对比账本
 
 | 策略配置 / 模型基线 | RoboLab-120 SR / Score (%) | 30 任务消融 SR / Score (%) | 单次推理延迟 | 墙钟推理占比 | 单成功回合 Token / 估算费用 |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -81,7 +81,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 本工作台核查库内已有五指灵巧手零样本评测 [HandsOn: GPT-6.2 Astra](HandsOn_%20GPT-6.2%20Astra%20Zero-Shot%20Benchmark%20Results%20and%20Leaderboard%20Update.md) 与中间层决策实证 [VLA 之外真有空位](VLA%20%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%9C%89%E7%A9%BA%E4%BD%8D%EF%BC%81%E5%8F%AA%E5%81%9A%E5%88%A4%E6%96%AD%E7%9A%84Jev%EF%BC%8C%E8%A1%A5%E4%B8%8A%E4%BA%86%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%A5%E4%B8%8D%E5%8F%8A%E6%8E%A8%E7%90%86%E7%9A%84%E7%BC%BA%E5%8F%A3.md)，形成清晰的物理控制边界对照：当从 DROID 二指夹爪末端位姿控制（`Astranomy` Direct EEF 66.3% / Agentic 74.8%）切换至 20-DoF 五指灵巧手关节直接控制（`HandsOn` 100 步预算下 `GPT-6.2 Astra` 仅 7.73%，42.4% 局耗尽调用预算），且两类实验都依赖「等待 API 时冻结物理时钟」；而在连续动态物理环境（如 `jev-drone` 9 m/s 隧道追车）中，哪怕单次延迟 0.118 秒也已紧贴机体横移物理反应极限，这解释了为何十几秒级的 `GPT-6 Astra` 原生策略只证明了「语义与空间操作常识上限已突破传统 VLA」，而距离工业真机实时控制仍须下沉为异步慢脑或把连续接触原语彻底交给高频底层策略。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断，NVIDIA SRL《Astranomy》证实通用多模态推理模型已具备零样本超越传统微调 VLA/WAM 逾 23 个百分点的机械臂拾取放置语义泛化上限（74.8% vs `Lakeside` 51.0%），但 13.37–18.56 秒级延迟（占总墙钟 97%）、单集 \$36.40 的推理账单以及持续性物理抓取失败证明「大模型直接当高频控制策略」在物理时钟与单位经济性上均不可持续，真正值得投入工程研发的是解决当前 `Orchestrated Policy` 仍停留在 66.5% 的「异步语义监管与低延迟底层原语交接协议」。
 

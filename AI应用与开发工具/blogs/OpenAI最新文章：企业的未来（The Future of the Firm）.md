@@ -30,11 +30,11 @@ origin_domain: "journal"
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==《The future of the firm》是什么（核心定义）==：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
+- ==《The future of the firm》是什么（定义）==：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
 - 背景与归属：本文为 [OpenAI Intelligence Age](https://openai.com/index/the-future-of-the-firm/) 平台《The Next Economy》系列第二篇（Essay II），作者为 OpenAI Economic Research 研究员 Hemanth Asirvatham 与 Elliott Mokski；两位作者同月早些时候发表了系列第一篇 [《The eternal complement》](https://openai.com/index/the-eternal-complement/)（2026 年 10 月 1 日），并与哈佛大学经济学家 Andrei Shleifer 于 2026 年 2 月合著发表 NBER Working Paper No. 34834（[《GPT as a Measurement Tool》](https://www.nber.org/papers/w34834)）及开源测量库 [GABRIEL](https://openai.com/index/gabriel/)。
-- 核心实证与边界：文章本体属理论框架推演，文中 Jace、Sheila、Asha 与 Sarah 均为代表性组织原型案例，官方未披露真实企业客户的组织降本量化审计样本或 GABRIEL 在商业内审场景下的实测误差分布；文章背后的定量实证主要来自作者团队的 NBER WP 34834——该论文在超过 1,000 项人类标注的定性转定量测量任务中验证 GPT 评分与人类评估者在统计上不可区分且对提示词稳健，并基于 37,000 项历史技术数据集测得技术从发明到经济/企业采纳的时滞压缩了 10 倍（从历史约 50 年缩短至现代约 5 年），同时文章明确指出当前针对管理者与高管级长周期编排能力的模型评测体系仍属空白。
+- 实证与边界：文章本体属理论框架推演，文中 Jace、Sheila、Asha 与 Sarah 均为代表性组织原型案例，官方未披露真实企业客户的组织降本量化审计样本或 GABRIEL 在商业内审场景下的实测误差分布；文章背后的定量实证主要来自作者团队的 NBER WP 34834——该论文在超过 1,000 项人类标注的定性转定量测量任务中验证 GPT 评分与人类评估者在统计上不可区分且对提示词稳健，并基于 37,000 项历史技术数据集测得技术从发明到经济/企业采纳的时滞压缩了 10 倍（从历史约 50 年缩短至现代约 5 年），同时文章明确指出当前针对管理者与高管级长周期编排能力的模型评测体系仍属空白。
 
 > 口径与利益披露：原文在 Authors' note 中声明文章仅代表两位作者的独立观点，不代表 OpenAI 或其他同事的官方立场；但作者均任职于 OpenAI Economic Research，文中提及的 ChatGPT 企业知识库解析与开源库 GABRIEL 均归属 OpenAI 技术栈，将「高管直连的 AI 咨询层」与「更大跨度的端到端代理团队」论证为最易被企业采纳的形态，天然契合前沿基础模型厂商向企业核心工作流渗透的商业叙事。
 
@@ -43,7 +43,7 @@ origin_domain: "journal"
 ![原站图表 · The scope of automation expands from task to worker, team, and firm; larger scope is har…](assets/auto_web_98c12360_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 三大组织嵌入拓扑与「范围扶梯」非对称性
 
@@ -70,7 +70,7 @@ origin_domain: "journal"
 | The Interleaving（Beside us） | 人类团队旁并列接入；业务管理者直接委派 | 「范围扶梯」决定团队级代理比单点工具更易被高管采纳；劳动力主动适配企业 | 家具 VP Sheila（授权 AI 营销团队全流程筹备新品发布） | 若能力停留在单点工具级且横插在每人旁，会引发「上千道接缝与交接损耗」 |
 | The Layering（Between us） | 管理与协调中枢（人类—AI—人类）；可由高管自上而下启动 | 无需高管具备技术操作能力；解析 Slack 与代码库并替代粗糙工时指标 | CEO Asha 与远程工程师 Sarah（AI 顾问识别跨组脱节与隐藏贡献） | 信息权力向最高层高度集中；语义监控若被误用，可能演变为更精细的顶层控制 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，OpenAI Economic Research 将「范围更大的端到端 AI 团队」和「直连 CEO 的 AI 顾问」视为穿透企业组织阻力的新通路，逻辑上依赖企业治理摩擦主要来自信息可验证性不足（即 GABRIEL 式语义评估一旦成熟即可消解上下级与供应链不完全契约）；但在真实企业运转中，中层管理、合规签字与外部供应链并购往往承担「法定问责边界与风险兜底」功能，当底层错误无法由 AI 承担法律与资本责任时，管理扁平化与供应链去整合的推进速度将显著慢于模型语义理解能力的提升。
 

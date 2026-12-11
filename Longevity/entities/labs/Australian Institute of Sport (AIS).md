@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：澳大利亚体育学院官方运动营养与补剂分级框架发布主体
+- 定位与说明：澳大利亚体育学院官方运动营养与补剂分级框架发布主体
 - 关联账号与官方入口：
   - Official Site（Australian Institute of Sport (AIS)）：[机构／作者主页](https://www.ausport.gov.au/) · 登记对象 `digest-publisher-087dfdfee7bbb50a524510fb` — 澳大利亚体育学院官方运动营养与补剂分级框架发布主体
 
@@ -25,7 +25,7 @@
   > AIS SPORTS SUPPLEMENT FRAMEWORK SPORTS DRINKS | GROUP A (CARBOHYDRATE-ELECTROLYTE DRINKS) What is it? — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

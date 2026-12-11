@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/77d4ca33f8897fbf966f2d8a369888a82cce396bec5f6c335bcc65a1092502e3) · 固定材料版本 `digest-material-77d4ca33f8897fbf966f2d8a369888a82cce396bec5f6c335bcc65a1092502e3@1` · [一手原站](https://news.pedaily.cn/202611/572356.shtml) · [触发线索（新质动能）](https://mp.weixin.qq.com/s/RuXb7paKjrnqoh96hCiRWA)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==格秩科技（Envision AI）是什么（核心定义）==：由原香港科技大学计算机视觉学者、前苹果（Apple）空间智能首席科学家权龙（Long Quan）二次创业成立的空间与物理基础模型（Spatial & Physical AI）公司（工商主体格秩科技（深圳）有限公司，2026 年 6 月注册，品牌取意量子力学狄拉克符号 `<n|vision>`），通过「空间—物理—泛化」三层递进路线与形式化（Formalization）原生物理表征，叠加逻辑编码、稀疏表征（Sparse Representation）及空间稀疏注意力机制（Spatial Sparse Attention, SSA），面向通用人工智能（AGI）补齐物理世界底座，解决离散 Token 通用大模型依赖外部工具试错导致三维重建与物理推理算力高企、以及传统 3D DiT 模型仅生成静态外观而缺乏力学交互逻辑的行业缺口。
+- ==格秩科技（Envision AI）是什么（定义）==：由原香港科技大学计算机视觉学者、前苹果（Apple）空间智能首席科学家权龙（Long Quan）二次创业成立的空间与物理基础模型（Spatial & Physical AI）公司（工商主体格秩科技（深圳）有限公司，2026 年 6 月注册，品牌取意量子力学狄拉克符号 `<n|vision>`），通过「空间—物理—泛化」三层递进路线与形式化（Formalization）原生物理表征，叠加逻辑编码、稀疏表征（Sparse Representation）及空间稀疏注意力机制（Spatial Sparse Attention, SSA），面向通用人工智能（AGI）补齐物理世界底座，解决离散 Token 通用大模型依赖外部工具试错导致三维重建与物理推理算力高企、以及传统 3D DiT 模型仅生成静态外观而缺乏力学交互逻辑的行业缺口。
 - 背景与归属：依据 [量子位（QbitAI）2026-11-25 首发报道](https://www.qbitai.com/2026/11/512498.html) 与 [投资界 2026-11-25 报道](https://news.pedaily.cn/202611/572356.shtml)，创始人兼董事长权龙早年于法国 INRIA 师从 Roger Mohr，1988 年发表华人学者首篇 ICCV 论文，1995 年提出三视图重建「六点算法」，2001 年创办 Hong Kong University of Science and Technology（HKUST）VisGraph 实验室（Google Scholar 被引超 2.3 万次、IEEE Fellow、曾任 ICCV 与 CVPR 主席，门下走出 AutoX 等多家视觉与 XR 企业及大厂负责人），2015 年联合学生方天（Tian Fang）、姚遥创立三维重建云平台 Altizure，2020 年被苹果收购后出任空间智能首席科学家，主导或参与 ARKit、Apple Vision Pro、Object Capture API 及 Apple Intelligence 研发（成果于 2021 年与 2023 年两度登上 WWDC）。核心联合创始人包括：CEO 张飞虎（Feihu Zhang，Oxford 计算机博士、谷歌学术被引超 4000 次、曾参与创立 [6D.ai](https://arinsider.co/2020/03/31/niantic-acquires-6d-ai/)，2023 年创办 DreamTech 并推出原生 3D 大模型 Direct3D）；前沿探索负责人姚遥（Yao Yao，HKUST 博士、Altizure 创始成员、前苹果高级研究员、现任南京大学副教授，谷歌学术被引破万，主导 [MVSNet](https://arxiv.org/abs/1804.02505) 并任蚂蚁灵波 [LingBot-Map](https://arxiv.org/abs/2604.14141) 共同通讯作者）；工程负责人许景禧（Jingxi Xu，香港中文大学博士，师从华云生教授，原腾讯会议初创成员及视频传输算法负责人，负责 AI Infra 与工程部署）；首席科学家 Philip Torr（牛津大学工程科学终身教授、英国皇家学会及皇家工程院两院院士、1998 年马尔奖得主、张飞虎博士导师）。研发团队以 90 后骨干及数十位海内外高校 00 后博士生为主，目标定位成为物理 AI 领域的 Anthropic 并谋求独立 IPO。
-- 核心实证与边界：
+- 实证与边界：
   - 企业受访自述进展（[量子位](https://www.qbitai.com/2026/11/512498.html)、[投资界](https://news.pedaily.cn/202611/572356.shtml)）：逻辑编码配合稀疏表征与空间稀疏注意力将基座训练效率提升 1 个数量级（10 倍）；沉淀 3000 万+ 空间物理数据资产、4000 万+ 空间物理视频数据与 500 万+ 复杂三维场景；在重工制造厂房漫游及 CAD 级机械传动内部 Demo 中，复杂场景建模成本由对照所述的 \$100 至 \$600 压低至 \$10 以内，推理耗时从数小时缩至分钟级，并已与海内外多家头部科技企业达成商业合作并创收。
   - 关联学术底座实证（[Direct3D-S2](https://arxiv.org/abs/2505.17412)、[Direct3D-V3](https://dreamtechai.github.io/Direct3D-V3/)、[LingBot-Map](https://arxiv.org/abs/2604.14141)）：Spatial Sparse Attention（SSA）在稀疏体素 Diffusion Transformers（DiT）上实现前向 3.9 倍（3.9x）与反向 9.6 倍（9.6x）加速，仅用 8 张 GPU 完成 1024 分辨率训练（传统 256 分辨率体素表示通常需至少 32 张 GPU）；2026-11-19 开源的 Direct3D-V3（ACM Transactions on Graphics / SIGGRAPH Asia 2026, DOI 10.1145/3842524）去除 VAE 瓶颈，直接在原生 SDF 体素域训练最高 1536 分辨率模型；流式三维重建基础模型 LingBot-Map 在 518 x 378 分辨率下以约 20 FPS 稳定推理超过 10,000 帧。
   - 未披露与待核查边界：格秩科技截至 2026-11-26 尚未上线独立官网、技术白皮书或以公司实体名义开源的代码仓库与模型权重；前述「\$10 以内」「分钟级」「10 倍训练效率」「3000 万+ 数据资产 / 500 万+ 场景」及大厂创收规模均属创始团队受访自述口径，缺乏独立第三方评测、审计或合同明细；厂房与刚体传动演示未公开单卡 FPS、碰撞穿模率定量指标及柔性体/流体仿真能力边界；2026 年 11 月报道的数亿元天使轮融资（据称投资方包括元禾原点、君联资本、南山战新投、初心资本、云天使基金、和利资本与 DreamTech 等）具体股权比例与分期交割条款，以及格秩科技与张飞虎此前创办的 DreamTech 之间的知识产权切分或并表关系尚未披露。
@@ -49,7 +49,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.12 · Figure 9. Ablation studies for the three modules of SSA at resolution 5123, where wi…](assets/auto_pdf_77d4ca33_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 形式化空间物理表征与「空间—物理—泛化」三层架构
 
@@ -102,7 +102,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 | GPT-6 Astra (Agentic / Direct) | NVIDIA SRL 实测 OpenAI 模型 | 通用多模态基模直接输出动作（Direct）或挂载持久 Codex 会话（Agentic） | RoboLab-120 成功率：Agentic 74.8%（得分 83.6%）、Direct 66.3%（得分 76.7%）、Orchestrated 66.5%（得分 79.1%） | Direct 18.56 s/call（\$1.96/集），Agentic 13.37 s/call、30.9M tokens / \$36.40/集，推理占墙钟 94.9%–97.8% 且仿真暂停 |
 | 专用 RFM / 潜空间自适应 | NVIDIA / PI / NYU | WAM（Cosmos3-Nano / FLUX 3 Action）、VLA（π0.5）、MPC 闭环自监督测试时适应（AdaJEPA） | Cosmos3-Nano 36.8% SR / 713.76 ms；π0.5 28.0% SR / 46.96 ms；FLUX 3 Action 397.74 ms；AdaJEPA 1 梯度步/重规划 | 专用模型泛化成功率显著低于通用推理模型，冻结潜空间模型遇分布偏移需在线梯度校准 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，格秩科技能否真正兑现「物理 AI 领域的 Anthropic」路线，取决于能否在 2027 年内完成两项工程自证：其一，把团队已经经顶会检验的原生体素生成（Direct3D-S2/V3 的 SSA 与无 VAE 架构）和流式三维重建（MVSNet 与 LingBot-Map 的 GCT）进一步扩展为支持可微动力学、刚柔接触与形式化约束校验的统一基座，并发布可复现的公开基准对比数据，填补当前「训练提效 10 倍」与「单场景低于 \$10」仅停留在内部 Demo 自述的证据缺口；其二，在大模型外挂路线（如 GPT-6 Astra 在 RoboLab-120 以 30.9M tokens、\$36.40/集和 >13 s 推理延迟换取 74.8% 成功率，且移除文本历史即跌至 56.5%）受限于实时闭环成本、而专用 VLA/WAM 模型仍停留在 28.0%–42.9% 成功率的窗口期内，尽快厘清格秩科技与 DreamTech 之间的知识产权归属与商业交付边界，将物理推理帧率推进至端侧实时交互门槛。
 

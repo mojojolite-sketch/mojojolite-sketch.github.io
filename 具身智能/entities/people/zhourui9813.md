@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：DexRoam 策略训练仓库维护者。 DexRoam 数据集发布入口。
+- 定位与说明：DexRoam 策略训练仓库维护者。 DexRoam 数据集发布入口。
 - 关联账号与官方入口：
   - GitHub（zhourui9813）：[账号主页](https://github.com/zhourui9813) · 登记对象 `digest-publisher-3f43a7baf2868ef2b265d7c7` — DexRoam 策略训练仓库维护者。
   - Hugging Face（zhourui9813）：[账号主页](https://huggingface.co/zhourui9813) · 登记对象 `digest-publisher-8331fd1ef78ba07100fd1339` — DexRoam 数据集发布入口。
@@ -22,7 +22,7 @@
 
 - 这个也有趣
 
-> 导读核心结论：DexRoam 是什么（核心定义）：由香港科技大学（HKUST）与北京智源研究院（BAAI）等机构提出（arXiv:2609.35761，CoRL 2026）的移动双臂灵巧操作学习系统，通过无外部追踪器的第一视角人类数采与三阶段显式对齐，将人类示范直接映射为 56 维全身机器人动作块，使标准 VLA 无需专用动作头即可人机联训。
+> 导读要点：DexRoam 是什么（核心定义）：由香港科技大学（HKUST）与北京智源研究院（BAAI）等机构提出（arXiv:2609.35761，CoRL 2026）的移动双臂灵巧操作学习系统，通过无外部追踪器的第一视角人类数采与三阶段显式对齐，将人类示范直接映射为 56 维全身机器人动作块，使标准 VLA 无需专用动作头即可人机联训。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -51,7 +51,7 @@
   > This repository contains real-robot demonstrations of an Astribot robot pushing a chair and then closing a laptop. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -26,9 +26,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/011ae5ad5185ffad30357a307fe8d3ecd7700d214e23442b61e8de11617d7ca7) · 固定材料版本 `digest-material-011ae5ad5185ffad30357a307fe8d3ecd7700d214e23442b61e8de11617d7ca7@1` · [一手原站](https://arxiv.org/abs/2602.02481)
 
-- ==FPO++ 是什么（核心定义）==：FPO++（arXiv:2602.02481）是面向流匹配（Flow Matching）生成式机器人动作策略的无似然在线强化学习算法（Likelihood-Free Online RL），旨在解决传统高斯 PPO 的单峰表达局限与连续归一化流（CNF）求解 ODE 雅可比散度积分（Hutchinson 迹估计噪声及跨步反向传播爆炸）的工程死结。该算法利用条件流匹配（CFM）训练损失差值构造 ELBO 代理密度比，并结合分样本比率裁剪（Per-Sample Ratio Clipping）与非对称信赖域 ASPO（正优势沿用 PPO 裁剪、负优势切换 SPO 二次恢复惩罚），避免 Vanilla FPO 在复杂任务中的梯度方差爆炸与模式坍缩（Mode Collapse）。
+- ==FPO++ 是什么（定义）==：FPO++（arXiv:2602.02481）是面向流匹配（Flow Matching）生成式机器人动作策略的无似然在线强化学习算法（Likelihood-Free Online RL），旨在解决传统高斯 PPO 的单峰表达局限与连续归一化流（CNF）求解 ODE 雅可比散度积分（Hutchinson 迹估计噪声及跨步反向传播爆炸）的工程死结。该算法利用条件流匹配（CFM）训练损失差值构造 ELBO 代理密度比，并结合分样本比率裁剪（Per-Sample Ratio Clipping）与非对称信赖域 ASPO（正优势沿用 PPO 裁剪、负优势切换 SPO 二次恢复惩罚），避免 Vanilla FPO 在复杂任务中的梯度方差爆炸与模式坍缩（Mode Collapse）。
 - 背景与归属：场景与利益标注——论文由 Amazon FAR（Brent Yi、Hongsuk Choi、Himanshu Gaurav Singh、Xiaoyu Huang、Carmelo Sferrazza、Rocky Duan、Pieter Abbeel、Guanya Shi）、UC Berkeley（Angjoo Kanazawa、Yi Ma）、Stanford（Karen Liu、Takara E. Truong）、CMU 与 HKU 联合发表于同行评议顶会 CoRL 2026（Oral 口头报告），并开源代码仓 `github.com/BrentYi/fpo`。研究切入产学界共性痛点，即 VLA 与 Diffusion Policy 在后训练阶段长期被迫退回单峰对角高斯 PPO 或离线筛选。
-- Empirical 核心结果与实证边界：算法实现了四足与人形全身运控（Unitree Go2、Spot、Unitree H1、Unitree G1、Booster T1）的从零在线训练，以及双臂灵巧操作（Robomimic / DexMimicGen）的在线微调（操作任务固定抽取 N=8 对噪声—时间对以稳定抑制多步流策略方差）。实证边界在于当前主要验证于 Isaac Lab / Robosuite / DexMimicGen 仿真与运动控制真机零样本迁移（Unitree G1 / Booster T1），多指灵巧手高接触装配任务的真机闭环在线 RL 收敛耗时尚未在公开指标中披露。
+- Empirical 结果与实证边界：算法实现了四足与人形全身运控（Unitree Go2、Spot、Unitree H1、Unitree G1、Booster T1）的从零在线训练，以及双臂灵巧操作（Robomimic / DexMimicGen）的在线微调（操作任务固定抽取 N=8 对噪声—时间对以稳定抑制多步流策略方差）。实证边界在于当前主要验证于 Isaac Lab / Robosuite / DexMimicGen 仿真与运动控制真机零样本迁移（Unitree G1 / Booster T1），多指灵巧手高接触装配任务的真机闭环在线 RL 收敛耗时尚未在公开指标中披露。
 
 ### 一、第一性数学瓶颈：为什么 Flow Matching 策略不能直接跑标准 PPO？
 
@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
    - 相对地，Flow Matching 与扩散策略通过沿学习速度场 $v_\theta$ 对高斯噪声做多步积分（如 10 步采样），天然能够表征多峰、高度非凸且跨时间步强相关的连续动作块（Action Chunk）。但要按连续归一化流（CNF）公式计算精确对数似然，必须沿整条 ODE 积分路径累计散度（Divergence）积分；工程上只能依赖 Hutchinson 迹估计器近似或穿透多步求解器反向传播，不仅带来高昂算力开销与高方差估计噪声，还极易在多步长程控制中引发梯度爆炸。
    - ✅ 物理与系统复核（本工作台核查）：本工作台核查确认，VLA / WAM 主流基座（如 [GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 的 Cosmos-Predict2.5-2B 动作头与 π0.5/π0.7 流匹配动作专家）普遍采用 5–10 步离散流积分输出高频动作块；若强行在 RL 阶段做全 ODE 雅可比迹求解，单步更新显存与耗时将成倍放大，无法匹配 Isaac Lab 万级并行环境或真机快速后训练节奏。
 
-### 二、FPO++ 核心机制拆解：无似然 ELBO 代理、分样本裁剪与 ASPO 非对称信赖域
+### 二、FPO++ 机制拆解：无似然 ELBO 代理、分样本裁剪与 ASPO 非对称信赖域
 
 1. 用 CFM 损失差值替代精确密度比（Likelihood-Free Proxy）
    - 基于扩散模型变分下界（ELBO，Kingma & Gao, 2023）与流匹配目标的等价联系，FPO / Flow Policy Optimization 放弃计算精确 $\log \pi_\theta(a|s)$，改为针对同一条采样动作轨迹与状态，分别评估新策略 $\theta$ 与旧策略 $\hat{\theta}$ 的条件流匹配（Conditional Flow Matching, CFM）回归误差 $\mathcal{L}_{\text{CFM}}$，并以指数化损失差构造密度比代理 $\hat{r}_{\theta,\hat{\theta}}$。这一步将原本耦合在多步 ODE 积分路径上的似然求导，彻底降维成无须穿透采样求解器的单步向量场回归对比。
@@ -72,7 +72,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
    - 本工作台推断：在具身智能分层架构中，FPO++ 既可作为 S0 全身运控小脑（对标或升级 SONIC / BeyondMimic）的无似然多峰 RL 引擎，也能直接嵌入 S1 / S2 跨本体动作专家（如 GR00T 2 / X-Adapt / Ego4WAM 的流匹配解码头），把离线行为克隆或人类视频预训练后的“最后一公里真机/高保真仿真纠偏”变成低方差在线 RL 闭环。
 
-### 核心观点
+### 观点
 - ==观点==：FPO++ 通过「CFM 损失差 ELBO 代理 + 分样本比率裁剪 + ASPO 非对称信赖域」把连续动作空间的在线强化学习从单峰高斯分布解放至多峰流匹配策略，将成为 S0 欠条件全身运控小脑与 VLA/WAM 流匹配动作头后训练的标准优化原语；其实际工业上限取决于能否与高保真接触物理仿真（或真机安全重置管线）耦合，解决复杂灵巧装配的样本重置成本。
 
 ---

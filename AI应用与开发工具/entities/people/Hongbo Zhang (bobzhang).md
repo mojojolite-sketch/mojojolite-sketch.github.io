@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：IDEA 研究院基础软件中心首席科学家、MoonBit 项目负责人。
+- 定位与说明：IDEA 研究院基础软件中心首席科学家、MoonBit 项目负责人。
 - 关联账号与官方入口：
   - GitHub（Hongbo Zhang (bobzhang)）：[账号主页](https://github.com/bobzhang) · 登记对象 `digest-publisher-8a1ee4e1cf3e0d912c7abb51` — IDEA 研究院基础软件中心首席科学家、MoonBit 项目负责人。
 
@@ -42,7 +42,7 @@
   > This covers 6 trials: rust-t\{1,2,3\} and moonbit-t\{1,2,3\}. Each trial ran 9 milestones with Claude Opus 5.5 (effort high), using moon 0.1.20260920 (native target) and cargo 1.89 on an Apple M2 Ultra. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《沈向洋刚讲了好多AI非共识啊》
 

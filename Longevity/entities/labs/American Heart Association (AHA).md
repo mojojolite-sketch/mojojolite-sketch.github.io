@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：美国心脏协会官方网站
+- 定位与说明：美国心脏协会官方网站
 - 关联账号与官方入口：
   - Official Site（American Heart Association (AHA)）：[机构／作者主页](https://www.heart.org/) · 登记对象 `digest-publisher-6a8a7644caf3b46439516188` — 美国心脏协会官方网站
 
@@ -31,7 +31,7 @@
   > Title: Dietary Cholesterol and Cardiovascular Risk: A Science Advisory From the American Heart Association. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一天吃24个鸡蛋！医学生把自己当小白鼠，为鸡蛋平反》
 

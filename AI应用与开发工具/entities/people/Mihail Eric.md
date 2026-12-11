@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Stanford CS146S 主讲人、Monaco Head of AI、前 Storia AI 联合创始人及 Amazon Alexa AI 科学家，发布 coding agent 与 B2B Agent 架构思考 同步发布 Stanford CS146S 课程更新、AI 编程工具链观察与行业嘉宾交流一线动态 维护 CS146S Fall 2026 Week 1–5 官方作业与环境依赖仓库
+- 定位与说明：Stanford CS146S 主讲人、Monaco Head of AI、前 Storia AI 联合创始人及 Amazon Alexa AI 科学家，发布 coding agent 与 B2B Agent 架构思考 同步发布 Stanford CS146S 课程更新、AI 编程工具链观察与行业嘉宾交流一线动态 维护 CS146S Fall 2026 Week 1–5 官方作业与环境依赖仓库
 - 关联账号与官方入口：
   - github（Mihail Eric）：[账号主页](https://github.com/mihail911) · 登记对象 `digest-publisher-3ce7852b2587aa30bdb99bcf` — 维护 CS146S Fall 2026 Week 1–5 官方作业与环境依赖仓库
   - website（Mihail Eric）：[机构／作者主页](https://www.mihaileric.com/) · 登记对象 `digest-publisher-76879b6c9d325361be070b96` — Stanford CS146S 主讲人、Monaco Head of AI、前 Storia AI 联合创始人及 Amazon Alexa AI 科学家，发布 coding agent 与 B2B Agent 架构思考
@@ -29,7 +29,7 @@
 
 - 这篇很不错
 
-> 导读核心结论：口径与利益：触发线索为 Robotics\_Notebooks 词条 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 Stanford CS146S 官方门户、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方作业仓库（GitHub）（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 Mihail Eric（@mihail\_e…
+> 导读要点：口径与利益：触发线索为 Robotics\_Notebooks 词条 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 Stanford CS146S 官方门户、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方作业仓库（GitHub）（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 Mihail Eric（@mihail\_e…
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -50,7 +50,7 @@
   > This is the home of the assignments for CS146S: The Modern Software Developer, taught at Stanford University fall 2026. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

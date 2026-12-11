@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/40c9215721a303a76c1e466ca6b7e6b671413260f1d89fccf180cd56e107a9a2) · 固定材料版本 `digest-material-40c9215721a303a76c1e466ca6b7e6b671413260f1d89fccf180cd56e107a9a2@1` · [一手原站](https://arxiv.org/abs/2610.30991)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==UniFlowWAM 是什么（核心定义）==：由上海交通大学 MVIG 实验室、上海创智学院与穹彻智能（Noematrix）联合提出的统一世界动作模型（Unified World-Action Model），在扩散变换器（MMDiT）中为场景级 3D 流设置独立专家分支，通过联合自注意力与十目标角色网格训练，将视觉语义（DINOv3 未来特征）与 4D 几何位移（点图与 3D 场景流）统一纳入策略学习，在推理阶段无需提取场景流即可直接输出动作块（[arXiv:2610.30991](https://arxiv.org/abs/2610.30991)）。
+- ==UniFlowWAM 是什么（定义）==：由上海交通大学 MVIG 实验室、上海创智学院与穹彻智能（Noematrix）联合提出的统一世界动作模型（Unified World-Action Model），在扩散变换器（MMDiT）中为场景级 3D 流设置独立专家分支，通过联合自注意力与十目标角色网格训练，将视觉语义（DINOv3 未来特征）与 4D 几何位移（点图与 3D 场景流）统一纳入策略学习，在推理阶段无需提取场景流即可直接输出动作块（[arXiv:2610.30991](https://arxiv.org/abs/2610.30991)）。
 - 背景与归属：论文第一作者为 Jialin Tian（上海交大 MVIG、上海创智学院）与 Zhuofan Li（上海交大 MVIG、穹彻智能），共同作者包括 Xinkai Wang、Bokai Lin、Chenyi Wang、Xinyu Zhan、Cewu Lu（卢策吾）与通讯作者 Lixin Yang（杨立辛），署名机构覆盖 MVIG@SJTU、Shanghai Innovation Institute 与 Noematrix（穹彻智能），项目主页公开于 [UniFlowWAM Project Page](https://kksham111.github.io/UniFlowWAM_ProjectPage/)。
-- 核心实证与边界：在仿真基准上，UniFlowWAM 将无流底座模型 LDA 在 RoboCasa-GR1 桌面 24 项任务（11 个随机种子均值）上的成功率由 52.11%（论文摘要四舍五入口径为 52.1%）提升至 56.38%（摘要口径 56.4%，最佳种子达 58.9%），在 LIBERO 上保持 98.05%（表 3 计作 98.1%，同区间主流基线在 97% 至 99%）的分布内成功率，并在 7 维扰动基准 LIBERO-Plus 上零样本达到 87.65%（表 3 计作 87.7%），其中相机视角扰动达 96.9%（最强基线 Track4Action 为 76.6%）；在 AgileX Cobot Magic（ALOHA 构型双 6-DoF PiPER 臂）四项真机双臂任务上，平均成功率达 87.0%（过程里程碑得分 92.3），高于对比基线 π0.5 的 68.5%（过程分 77.0）、DreamZero 的 30.0%（过程分 34.5）与复现 LDA 的 15.5%（过程分 17.8）。实验边界方面，3D 流中训规模约 1,200 小时，小于底座模型 LDA 的 EI-30k 预训练语料；训练伪标签依赖 Track4World 离线单目提取并辅以 SAM 前景分割，存在孤立帧间流向反转噪声；ALOHA 真机测试采用每任务独立采集 50 条演示、分任务单独后训练并在预设固定初始条件（均处于演示覆盖域内）下评测 50 次，跨任务统一权重、演示域外泛化与力控紧配合场景尚未验证。
+- 实证与边界：在仿真基准上，UniFlowWAM 将无流底座模型 LDA 在 RoboCasa-GR1 桌面 24 项任务（11 个随机种子均值）上的成功率由 52.11%（论文摘要四舍五入口径为 52.1%）提升至 56.38%（摘要口径 56.4%，最佳种子达 58.9%），在 LIBERO 上保持 98.05%（表 3 计作 98.1%，同区间主流基线在 97% 至 99%）的分布内成功率，并在 7 维扰动基准 LIBERO-Plus 上零样本达到 87.65%（表 3 计作 87.7%），其中相机视角扰动达 96.9%（最强基线 Track4Action 为 76.6%）；在 AgileX Cobot Magic（ALOHA 构型双 6-DoF PiPER 臂）四项真机双臂任务上，平均成功率达 87.0%（过程里程碑得分 92.3），高于对比基线 π0.5 的 68.5%（过程分 77.0）、DreamZero 的 30.0%（过程分 34.5）与复现 LDA 的 15.5%（过程分 17.8）。实验边界方面，3D 流中训规模约 1,200 小时，小于底座模型 LDA 的 EI-30k 预训练语料；训练伪标签依赖 Track4World 离线单目提取并辅以 SAM 前景分割，存在孤立帧间流向反转噪声；ALOHA 真机测试采用每任务独立采集 50 条演示、分任务单独后训练并在预设固定初始条件（均处于演示覆盖域内）下评测 50 次，跨任务统一权重、演示域外泛化与力控紧配合场景尚未验证。
 
 > 口径与利益披露：本导读依据作者团队于 2026 年 10 月 22 日在 [arXiv:2610.30991](https://arxiv.org/abs/2610.30991) 公开的原始研究论文编写；论文署名含商业具身智能公司 Noematrix（穹彻智能），全文未披露外部商业赞助限制，实测对比覆盖同源底座 LDA 及外部基线 π0.5、DreamZero、OpenWAM-α 等，真机演示由作者实验室自采。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.10 · Figure 5. Demonstration coverage on two real-robot tasks. Left: chili transfer, with…](assets/auto_pdf_40c92157_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 - ==三模态平等架构（Three-Expert MM-DiT）==：UniFlowWAM 以公开的 [LDA-1B](https://arxiv.org/abs/2610.30991) 视觉-动作预训练权重为底座，在 16 层 MM-DiT 中保留视觉专家与动作专家权重，新增从头训练的 3D 流专家。三种模态（动作块 a、3D 流隐变量 m、未来视觉特征 v）各自维护独立的归一化层、Q/K/V 投影、前馈网络与 AdaLN 调制参数，仅在联合自注意力（joint self-attention）中经 QK-Norm 交互；语言指令与当前观测由冻结的 Qwen3-VL-4B 编码后通过交叉注意力注入各专家。位置编码同时保留底座绝对位置嵌入与共享 (t, h, w) 三维坐标系下的 MM-RoPE（动作与状态 Token 置于网格原点 (0, 0)，流补丁化器每 2 个隐帧合并为 1 个 Token）；消融实验表明，在 LIBERO-Plus 上移除 MM-RoPE 会使各检查点下降 1.1 至 2.8 个百分点（最佳检查点降 2.5 个百分点，集中于机器人初始状态扰动），移除绝对位置嵌入则损失 1.5 至 4.4 个百分点。
 - ==离线 3D 流编码与失败架构取舍==：针对时间窗 [t, t+H] 的单目 RGB 视频，先用冻结的 Track4World 估计逐像素 3D 点图 P 与帧间 3D 位移 F，再用 SAM 分割剥离背景以抑制追踪噪声，随后由冻结的 MotionCrafter 4D VAE 分别编码位置与位移序列并在通道维拼接为隐变量 m（推理时无需深度传感器或流提取器）。论文第 4.5 节记录了两项被淘汰的工程设计：
@@ -69,7 +69,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 注：表中数据均摘自 [arXiv:2610.30991](https://arxiv.org/abs/2610.30991) 表 2、表 3 及图 4；– 表示原论文该基准未报告对应数值。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，UniFlowWAM 的核心工程贡献在于验证了「将 4D 几何位移作为与视觉语义平等的内部扩散模态，可在不增加部署端传感器或推理流计算的前提下，显著压低视角漂移与演示边界样本的策略失效率」，其关键前提是使用专为 4D 几何-运动设计的隐空间（MotionCrafter 4D VAE）替代图像 VAE 以避免生成坍缩；受限于当前仅约 1,200 小时的 3D 流中训规模、Track4World 单目伪标签的时序噪声以及 ALOHA 单任务独立后训练的评测口径，该方案跨本体多任务统一权重表现与接触密集型装配泛化仍待更大规模流预训练与多任务真机评测检验。
 

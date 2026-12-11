@@ -38,17 +38,17 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.9 · Figure 7. Policies trained on our generated assets achieve better zero-shot sim-to-re…](assets/auto_pdf_4f543ac5_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
-### RoboCodeVerse 是什么（核心定义）
+### RoboCodeVerse 是什么（定义）
 
-- ==核心定义==：RoboCodeVerse 是由耶鲁大学（Yale University）、南加州大学（USC）等机构联合提出的仿真验证闭环 3D 编码资产生成框架（arXiv:2612.10470v1），针对传统 3D 资产「视觉逼真但关节卡死/不可抓取」的可操作性鸿沟（operability gap），通过 Planner LLM 与 Coding LLM 将单句产品描述编译为 Blender 几何代码、URDF 运动学树与物理属性声明，并在每轮修改后接入 MuJoCo 物理引擎执行 5 项定量接触测试与结构守卫（structure guard）返修，从而以低单件成本规模化产出可交互关节物体（articulated assets）并为点云策略及 VLA 模型提供监督信号。
+- ==定义==：RoboCodeVerse 是由耶鲁大学（Yale University）、南加州大学（USC）等机构联合提出的仿真验证闭环 3D 编码资产生成框架（arXiv:2612.10470v1），针对传统 3D 资产「视觉逼真但关节卡死/不可抓取」的可操作性鸿沟（operability gap），通过 Planner LLM 与 Coding LLM 将单句产品描述编译为 Blender 几何代码、URDF 运动学树与物理属性声明，并在每轮修改后接入 MuJoCo 物理引擎执行 5 项定量接触测试与结构守卫（structure guard）返修，从而以低单件成本规模化产出可交互关节物体（articulated assets）并为点云策略及 VLA 模型提供监督信号。
 
 ### 背景、发布主体与立场归属
 
 - 场景与利益披露：本篇研究出自学术与产业联合研究团队（第一作者兼 Project Lead 为 Yale 的 Ziyao Zeng，共同一作包含 USC 的 Xinlei Yu 与 Yipeng Gao，通讯与资深作者包含 USC 的 Heather Culbertson、Yunhao Ge 及 Yale 的 Daniel Rakita，合著者来自 Google DeepMind、NVIDIA、Meta Reality Labs 与 2077AI）。需注意两重归属边界：第一，合作作者 Yunhao Ge 在本论文中按其博士训练归属署名 University of Southern California（库内图谱同步记录其曾任 NVIDIA GEAR Lab 研究科学家，现任 Dream Labs Co-Founder & CTO）；第二，论文正文与 LLM Usage Statement 明确披露资产规划、代码生成与裁判环节深度依赖 Google Gemini API（2026 年 10 至 11 月调用 Gemini 3.8 Flash、Gemini 4 Argon、Gemini 4 Hydrogen、Gemini 4 Carbon 及 Gemini 3.1 Pro Preview），且生成与分析代码亦在作者指导下使用 LLM coding agents 协助编写。作者已于 GitHub（Adonis-galaxy/RoboCodeVerse，Apache 2.0 许可）与 Hugging Face 开源代码、19,849 个生成资产及训练权重。
 
-### 核心实证与边界
+### 实证与边界
 
-- 量化实证核心结论：
+- 量化实证结论：
   1. 仿真闭环对资产可操作性的决定性增益：在 200 条厨房产品描述的受控对照实验中，将 MuJoCo 物理验证、定量诊断反馈与结构守卫从生成环路移除后，交付资产的独立验证通过率从 51.0% 暴跌至 7.5%（下降 43.5 个百分点，95% CI [36.5, 51.0]），可操作率（operable）从 56.5% 降至 26.0%，结构合理率（plausible）从 81.0% 降至 23.5%；静态几何检查与视觉语言裁判（Gemini 4 Argon 审图）合计漏检 40.9%（95% CI [37.7, 44.3]）被 MuJoCo 捕获的物理失败（在 Gemini 4 Argon 与 Gemini 3.8 Flash 生成的资产失败中，仅由仿真器发现的比例分别为 39.7% 与 41.5%）。
   2. 资产规模缩放与既有资产库对照（点云策略）：基于 FlowBot3D 架构的 DGCNN 点云策略在固定 156,300 梯度步预算下，随生成训练资产从 10 扩增至 10,000 个，399 项留出任务总成功率从 15.3% 升至 55.8%（+40.5 个百分点，95% CI [+36.5, +44.4]）；其中 RoboCasa 279 项厨房夹具任务从 20.5% 升至 58.1%（超越 RoboCasa 原生非测试夹具的 48.1%），PartNet-Mobility 120 项跨品类任务从 3.1% 升至 50.6%。在 300 个资产等量对齐下，厨房测试集达 51.6%，超越 Articraft（41.7%）与 PartNet-Mobility（34.6%）。
   3. VLA（π0.5）微调与真机零样本迁移：以程序化关节与任务区域经 MimicGen 合成示教并 LoRA 微调 π0.5（RoboCasa365 8 项任务、56 个留出夹具），每任务资产由 10 增至 30 再增至 100 时，成功率由未微调的 0.3% 升至 15.8%、26.5% 与 45.4%（RoboCasa 原生训练夹具同分布参考值为 63.4%）。在真实 Franka 机械臂加单目 RealSense D435 深度的微波炉开门盲测（各 10 次交错试验、无真机训练数据）中，3,000 个生成资产训练的模型成功 9/10 次，300 个资产模型成功 6/10 次，同量级下优于 Articraft 厨房子类（5/10）、Articraft 全品类（0/10）与 PartNet-Mobility（0/10）。
@@ -102,7 +102,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
    - 既有资产库的可产出率短板：在 300 个抽样资产中，PartNet-Mobility 仅 159–171 个、Articraft 仅 223–260 个能真正产出训练数据（其余缺少可开合门/抽屉或重力下塌/卡死），且厨房类总量分别只有 771 与 1,157 个；RoboCodeVerse 厨房抽样 900 个中仅 3 个无法产数据，且能按目标产品类型词表无限扩展至 10,000 量级。
    - 跨模型与跨策略协同：对于 VLA 路线（π0.5），RoboCodeVerse 提供了低成本的「仿真环境资产扩增器」，将未微调 0.3% 的成功率通过 100 资产/任务拉升至 45.4%（95% CI [40.9, 50.2]），不过同预算等步数对比下 100 资产/任务从 15.6% 升至 37.2%，且仍依赖 RoboCasa 原有人类示教作为种子轨迹。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台判断 RoboCodeVerse 为具身仿真数据管线确立了一条清晰的工程范式——用「可读可改的 3D 程序源码 + 物理引擎定量失败回执 + 防删改结构守卫」把静态 3D 资产生成升级为可规模化产出的物理可操作资产流水线（验证通过率从 7.5% 升至 51.0%，单件成本压至 \$9.49），并在 300 资产以内的刚体单关节开启任务与单机真机微波炉盲测（9/10）上验证了超越手工库与既有代码生成库的数据缩放收益；但其对 10,000 以上规模的边际收益递减、单关节无臂验证边界及软体触觉缺口表明，该管线更适合作为具身基座模型与 VLA（如 π0.5、GR00T 系列）预训练/微调阶段低成本扩充几何与运动学长尾覆盖的「刚体交互底座」，无法单独替代真机多指灵巧接触与力控数据采集。
 

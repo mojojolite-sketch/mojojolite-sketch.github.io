@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - deakin.edu.au（Deakin University IPAN）：[机构／作者主页](https://www.deakin.edu.au/ipan) · 登记对象 `digest-publisher-9fc56f3cf3f2b9153668fb16`
 
@@ -31,7 +31,7 @@
   > Title: High-dose vitamin C supplementation increases skeletal muscle vitamin C concentration and SVCT2 transporter expression but does not alter redox status in healthy males. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《临床研究|每日1000mg维生素C，连续4月，糖尿病患者胰岛素敏感性提升20…》
 

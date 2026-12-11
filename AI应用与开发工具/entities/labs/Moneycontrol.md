@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：报道 Emergent \$100M ARR 口径拆解与投资方访谈
+- 定位与说明：报道 Emergent \$100M ARR 口径拆解与投资方访谈
 - 关联账号与官方入口：
   - web（Moneycontrol）：[机构／作者主页](https://www.moneycontrol.com/) · 登记对象 `digest-publisher-0404d6306e1c6e0d11e80168` — 报道 Emergent \$100M ARR 口径拆解与投资方访谈
 
@@ -27,7 +27,7 @@
   > Emergent, a Bengaluru and San Francisco-based Artificial Intelligence (AI) startup, has found itself at the centre of a widening debate on how artificial intelligence companies report revenue. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

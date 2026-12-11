@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：南亚科技股份有限公司（TWSE: 2408）官方投资者页面
+- 定位与说明：南亚科技股份有限公司（TWSE: 2408）官方投资者页面
 - 关联账号与官方入口：
   - website（Nanya Technology）：[机构／作者主页](https://www.nanya.com/) · 登记对象 `digest-publisher-eb398a9d2093473816736bf0` — 南亚科技股份有限公司（TWSE: 2408）官方投资者页面
 
@@ -32,7 +32,7 @@
   > October 12, 2026 – Nanya Technology Corporation ("NTC”, TWSE: 2408), today announced its results of operations for the third quarter, ended September 30, 2026. — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

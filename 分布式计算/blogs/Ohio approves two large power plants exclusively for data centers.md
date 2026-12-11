@@ -26,11 +26,11 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb) · 固定材料版本 `digest-material-117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb@1` · [一手原站](https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==俄亥俄州表后数据中心专属燃气供电审批（核心定义）==：2026 年 11 月 19 日，俄亥俄州电力选址委员会（Ohio Power Siting Board，简称 OPSB）正式批复两座完全脱离公共电网、采用表后（Behind-the-Meter）离网直连架构的天然气发电项目，分别为 PowerConneX 申报的 800 MW Ashville Energy Center（案号 26-196-EL-BGN）与 Fairfield Energy Center, LLC（由 Advanced Power 开发）申报的 1,350 MW 燃气发电配套 1,040 MW 电池储能项目（案号 26-160-EL-BGN），专用于向相邻超大规模数据中心园区供电，规避 PJM 跨州电网并网排队与公共电价传导压力。
+- ==俄亥俄州表后数据中心专属燃气供电审批（定义）==：2026 年 11 月 19 日，俄亥俄州电力选址委员会（Ohio Power Siting Board，简称 OPSB）正式批复两座完全脱离公共电网、采用表后（Behind-the-Meter）离网直连架构的天然气发电项目，分别为 PowerConneX 申报的 800 MW Ashville Energy Center（案号 26-196-EL-BGN）与 Fairfield Energy Center, LLC（由 Advanced Power 开发）申报的 1,350 MW 燃气发电配套 1,040 MW 电池储能项目（案号 26-160-EL-BGN），专用于向相邻超大规模数据中心园区供电，规避 PJM 跨州电网并网排队与公共电价传导压力。
 - 背景与归属：核心信息源为俄亥俄州非营利本地新闻机构 Signal Cleveland 记者 Jake Zuckerman 于 2026 年 11 月 20 日发布的报道（整合了 Millersport 听证会现场采访与选区公投记录），并经本工作台核查对齐 OPSB 于 2026 年 11 月 19 日发布的官方裁决公告及 EdgeConneX 项目公示文件。场景与利益披露方面，地方政府、经济发展机构及工会建筑工人支持项目落地以获取税收与施工就业增量，开发方 EdgeConneX（母公司 EQT Infrastructure）、PowerConneX、Advanced Power（母公司 ArcLight Capital Partners）与 Vantage Data Centers 依托州级财税豁免推动重资产扩张；周边居民反对集中于排放、噪音及社区协商透明度，且报道发布时 EdgeConneX 与 Vantage 均未回应置评。
-- 核心实证与边界：OPSB 此次批准合计 2,150 MW 专属燃气装机及 1,040 MW 储能容量，分别附加 41 项（Ashville）与 36 项（Fairfield）建设和运营约束条件。实证边界在于：OPSB 法定管辖权仅覆盖发电设施选址，对相邻数据中心本体无审批权限；此外，获批 OPSB 选址证书后，两座电站仍需取得俄亥俄州环保局（Ohio EPA）针对排水、空气排放及备用柴油发电机的专项环境许可，且 Ashville 社区逾 80% 选民公投推翻村庄开发协议后的法律与建设协调摩擦尚未完全消除。
+- 实证与边界：OPSB 此次批准合计 2,150 MW 专属燃气装机及 1,040 MW 储能容量，分别附加 41 项（Ashville）与 36 项（Fairfield）建设和运营约束条件。实证边界在于：OPSB 法定管辖权仅覆盖发电设施选址，对相邻数据中心本体无审批权限；此外，获批 OPSB 选址证书后，两座电站仍需取得俄亥俄州环保局（Ohio EPA）针对排水、空气排放及备用柴油发电机的专项环境许可，且 Ashville 社区逾 80% 选民公投推翻村庄开发协议后的法律与建设协调摩擦尚未完全消除。
 
 ### 一、两大表后燃气供电项目拆解与审批条件
 
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 2. 碳排放与环保许可后续关口：《Nature Sustainability》近期研究指出，俄亥俄州数据中心每年产生约 290 万公吨二氧化碳排放，规模居全美第三。本工作台核查 Ohio EPA 公开听证记录，Fairfield Energy Center 草案空气许可中列示的潜在年温室气体排放量达 723.28 万吨、其他污染物逾 2,000 吨，因开发商拆分为约 40 台燃气轮机与柴油机组申报而触发环保组织关于是否绕开最佳可行控制技术（BAT）的争议。OPSB 批复本身无法替代 Ohio EPA 的水排放、空气质量及备用柴油机组许可。
 3. 本工作台核查（跨源数据口径校验）：Signal Cleveland 报道提及 Fairfield Energy Center 占地约 120 英亩，而 OPSB 2026 年 11 月 19 日官方裁决公告精确记载为 122 英亩（早期 7 月听证会公告曾写作 100 英亩、1,300 MW 发电配 1,000 MW 储能），最终生效产能以 OPSB 正式批复的 1,350 MW 燃气发电及 1,040 MW 电池储能为准。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，俄亥俄州批复 2,150 MW 表后离网燃气项目表明，在区域输电网排队与居民电价敏感度双高约束下，超大规模数据中心开发商正将电力基础设施建设从「电网扩容等待」转向「园区自建燃气+储能微网」；但社区公投否决与州级环保/选址审批权分离所引发的政治和二次许可摩擦，正成为美国中西部算力基建交付周期的新变量。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -21,7 +21,7 @@
 
 - 男性睡觉勃起时长 相关高信度论文，以及硅谷富豪的案例
 
-> 导读核心结论：口径与利益披露：本篇核查回应 Telegram 追问「男性睡觉勃起时长 相关高信度论文，以及硅谷富豪的案例」。利益相关方边界需显式标注：Bryan Johnson 及其 Project Blueprint 博客本身面向消费者推广抗衰订阅营养品与关联监测硬件（Adam Health 传感器），具有显著的话题传播与商业转化激励；Peter Attia 主持《The Peter Attia Drive》并运营长寿医疗诊所 Early Medical；临床数据以 PubMed/PMC…
+> 导读要点：口径与利益披露：本篇核查回应 Telegram 追问「男性睡觉勃起时长 相关高信度论文，以及硅谷富豪的案例」。利益相关方边界需显式标注：Bryan Johnson 及其 Project Blueprint 博客本身面向消费者推广抗衰订阅营养品与关联监测硬件（Adam Health 传感器），具有显著的话题传播与商业转化激励；Peter Attia 主持《The Peter Attia Drive》并运营长寿医疗诊所 Early Medical；临床数据以 PubMed/PMC…
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -37,7 +37,7 @@
 > Erections keep the tissue healthy by bringing in oxygen-rich blood - the more they last, the better.
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

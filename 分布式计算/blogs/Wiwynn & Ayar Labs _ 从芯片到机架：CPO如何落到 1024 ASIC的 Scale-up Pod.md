@@ -27,10 +27,10 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "cpo_optica
 
 [本地原件归档](../../../raw/c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327) · 固定材料版本 `digest-material-c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327@1` · [一手原站](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026)
 
-## 核心观点
+## 观点
 
 - ==观点==：单级1024 ASIC CPO Scale-up Pod较32 ASIC配置提升约10倍性能，落地难点集中在机架布线与热管理。
-- ==核心定义==：Co-Packaged Optics（CPO）将8个光引擎合封入多芯片封装，配合ELSFP外置激光器支撑跨机架光互连。
+- ==定义==：Co-Packaged Optics（CPO）将8个光引擎合封入多芯片封装，配合ELSFP外置激光器支撑跨机架光互连。
 - 背景与归属：OCP Global Summit 2026技术发布；利益披露：Wiwynn、Ayar Labs与GUC联合展示生态方案。
 
 ## 四层系统架构：从集群拓扑到多芯片封装

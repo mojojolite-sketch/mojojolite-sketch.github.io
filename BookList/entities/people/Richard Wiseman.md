@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：英国赫特福德大学公众心理学教授，《The Luck Factor》第一作者 Quirkology 官方实验演示与公众心理学频道 个人公开研究动态与心理学实验发布入口
+- 定位与说明：英国赫特福德大学公众心理学教授，《The Luck Factor》第一作者 Quirkology 官方实验演示与公众心理学频道 个人公开研究动态与心理学实验发布入口
 - 关联账号与官方入口：
   - Official Website（Richard Wiseman）：[机构／作者主页](https://richardwiseman.wordpress.com/) · 登记对象 `digest-publisher-43e46f6cabecc7dc18c480fe` — 英国赫特福德大学公众心理学教授，《The Luck Factor》第一作者
   - X（Richard Wiseman）：[账号主页](https://x.com/RichardWiseman) · 登记对象 `digest-publisher-5dcd25ee72a964b80a886e38` — 个人公开研究动态与心理学实验发布入口
@@ -39,7 +39,7 @@
   > A ten-year scientific study into the nature of luck has revealed that, to a large ex- tent, people make their own good and bad fortune. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

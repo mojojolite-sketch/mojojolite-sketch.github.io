@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：官方公司与模型发布入口
+- 定位与说明：官方公司与模型发布入口
 - 关联账号与官方入口：
   - Official Website（Skild AI）：[机构／作者主页](https://www.skild.ai/) · 登记对象 `digest-publisher-9a718759ea04e911036385b8` — 官方公司与模型发布入口
 
@@ -39,7 +39,7 @@
   > The evolution of language modeling provides a blueprint for turning capable models into useful general-purpose tools. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

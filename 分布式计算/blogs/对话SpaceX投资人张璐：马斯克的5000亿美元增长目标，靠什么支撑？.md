@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Fusion Fund 方法论与 SpaceX 算力扩表逻辑是什么（核心定义）==：Fusion Fund 是以硅谷企业级 CTO 需求验证网络为核心、串联高校前沿实验室与行业工程专家的早期深科技风投架构，而 SpaceX（NASDAQ: SPCX）上市后的增长叙事依托合并 xAI 与 Cursor 形成的地面 AI 算力出租及星链现金流支撑；两者分别对应==下游工程痛点反推技术定价==与==地面 GPU 重资产先行、轨道算力远期外推==的两类底层机制，核心缺口在于完整版研究报告与 SPV 持仓细节未公开，且马斯克 2027 年 5000 亿美元年化营收目标缺少在手合同积压与空间散热工程验证。
 - 背景与归属：方法论部分源自 [Fusion Fund 官网](https://www.fusionfund.com/)、[生态网络页面](https://www.fusionfund.com/network) 与 [Insights 研究门户](https://www.fusionfund.com/insights)，由管理合伙人 Lu Zhang（张璐，Stanford University 材料科学与工程硕士，2012 年曾以约 \$10M 出售无创糖尿病呼气丙酮检测公司 Acetone Inc）与合伙人兼 CXO 网络主席 Shane Wall（前 HP Inc 全球 CTO、HP Labs 主任、Intel VP 及美国总统科学技术顾问委员会 PCAST 成员）主导，核心团队包括合伙人 David Gerster（Enterprise AI & Data Science）、Ivneet Bhullar（Healthcare AI & Digital Biology）及顾问合伙人 Prof. Zhenan Bao（鲍哲南，Stanford 化学工程教授）。SpaceX 财务与商业事件部分交叉核验自 NASDAQ: SPCX 招股披露、2026Q3 Form 10-Q（2026 年 10 月 20 日提交）、第 33 届 Annual Baron Investment Conference（2026 年 11 月 6 日）及 Seraphim SpaceTech Investment Tracker（Q3 2026 报告）。
-- 核心实证与边界：Fusion Fund 截至 2025–2026 年总管理规模 AUM 突破 \$500M（覆盖美加约 90 家组合公司），其中 2025 年 3 月超募关闭的 Fund IV 达 \$190M（耗时不足 6 个月，机构 LP 占比 >70%），并已有 Voyage AI（2025 年 2 月被 MongoDB 以约 \$220M 收购）、Lepton AI（2025 年被 NVIDIA 收购整合为 DGX Cloud Lepton）及 Nexusflow 创始团队（2025 年中并入 NVIDIA）等退出记录；SpaceX 2026Q3 合并营收 \$14.575B（+161% YoY，年化约 \$58.3B）、GAAP 净利润 \$4.404B，其中 Super Intelligence 营收 \$7.560B（占比 51.9%，+830% YoY，营业利润率 5.7%）、Connectivity（Starlink）营收 \$5.248B（占比 36.0%，+69% YoY，营业利润率 45.1%）、Space 营收 \$1.767B（占比 12.1%），单季总 CapEx 达 \$19.593B（83.9% 即 \$16.440B 投向地面 AI 算力）。实证边界方面，Fusion Fund 每季度 40–50 页完整版行业报告 PDF 仅定向分发给 LP 与 CXO 网络（官网 Insights 仅公开精简框架与摘要），2017 年参与 SpaceX Series H（约 \$350M 轮次、估值约 \$21B）的出资额、底层 SPV 费率及 2026 年 IPO 解禁后持仓留存比例均未对外披露；同时，马斯克关于 2027 年 12 月年化营收突破 \$500B（较 2026Q3 年化 \$58.3B 需在 14 个月内放大约 8.5 倍，且含约 2% 概率达 \$1T 尾部预期）及 2027Q3 发射与 NVIDIA 联合设计的轨道超级计算机星座属于个人远期推演，尚无在手 Backlog 或热辐射与在轨维护验证。
+- 实证与边界：Fusion Fund 截至 2025–2026 年总管理规模 AUM 突破 \$500M（覆盖美加约 90 家组合公司），其中 2025 年 3 月超募关闭的 Fund IV 达 \$190M（耗时不足 6 个月，机构 LP 占比 >70%），并已有 Voyage AI（2025 年 2 月被 MongoDB 以约 \$220M 收购）、Lepton AI（2025 年被 NVIDIA 收购整合为 DGX Cloud Lepton）及 Nexusflow 创始团队（2025 年中并入 NVIDIA）等退出记录；SpaceX 2026Q3 合并营收 \$14.575B（+161% YoY，年化约 \$58.3B）、GAAP 净利润 \$4.404B，其中 Super Intelligence 营收 \$7.560B（占比 51.9%，+830% YoY，营业利润率 5.7%）、Connectivity（Starlink）营收 \$5.248B（占比 36.0%，+69% YoY，营业利润率 45.1%）、Space 营收 \$1.767B（占比 12.1%），单季总 CapEx 达 \$19.593B（83.9% 即 \$16.440B 投向地面 AI 算力）。实证边界方面，Fusion Fund 每季度 40–50 页完整版行业报告 PDF 仅定向分发给 LP 与 CXO 网络（官网 Insights 仅公开精简框架与摘要），2017 年参与 SpaceX Series H（约 \$350M 轮次、估值约 \$21B）的出资额、底层 SPV 费率及 2026 年 IPO 解禁后持仓留存比例均未对外披露；同时，马斯克关于 2027 年 12 月年化营收突破 \$500B（较 2026Q3 年化 \$58.3B 需在 14 个月内放大约 8.5 倍，且含约 2% 概率达 \$1T 尾部预期）及 2027Q3 发射与 NVIDIA 联合设计的轨道超级计算机星座属于个人远期推演，尚无在手 Backlog 或热辐射与在轨维护验证。
 
 > 口径与利益披露：Fusion Fund 官网研究摘要、Tri-Network 生态陈述及组合案例由管理人自身发布，服务于 LP 募资、早期项目源竞争与被投企业 GTM 导流（Fusion Fund 于 2017 年作为后期增长/SPV 参与者投资 SpaceX）；SpaceX 分部财务与 Google 租约源于 SEC 法定申报，而 2027 年 5000 亿美元目标出自创始人及重要股东 Ron Baron 主办的年度投资峰会炉边谈话口径，含明确远期商业叙事激励。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. Fusion Fund 三层网络架构与四份季度研究体系
 
@@ -82,7 +82,7 @@ SpaceX 于 2026 年 6 月 12 日在 Nasdaq Global Select Market（NASDAQ: SPCX�
 | Connectivity (Starlink) | \$5.248B (36.0%) | +69% | \$2.367B (45.1%) | 超 10,000 颗在轨卫星与 1,360 万个人用户；贡献全公司核心营业利润与自由现金流底座，配合 EchoStar \$17B 频谱推进 Direct-to-Cell。 |
 | Space (火箭发射与航天器) | \$1.767B (12.1%) | 未单列 | 未单列 | Starship Flight 14 部署 26 颗 Starlink V3 卫星；占合并营收比重最小，承担重型运力与轨道基础设施底座角色。 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Fusion Fund 的差异化护城河在于用 45–60+ 位 Fortune 500 CTO 构成的 CXO Network 将技术尽调前置为可验证的企业采购预算与 PoC 加速通道（在 4 份季度行业报告中均体现出从基础模型向合规层、互连校准层与下游工作流下沉的统一选股纪律）；而 SpaceX 当下的商业现实是地面 GPU 重资产出租拉动了 51.9% 的表观营收增长、由 45.1% 利润率的星链现金牛反哺每季 \$16.440B 算力资本开支，2027 年 5000 亿美元营收目标是以重资产地面算力桥接 2027Q3 轨道数据中心构想的远期资本故事，其可验证锚点在于 Google 租约之外的新增第三方长期算力合同以及轨道端热辐射与在轨算力发射经济性的实质落地。
 

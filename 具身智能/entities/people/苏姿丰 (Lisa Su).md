@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收购赛灵思（Xilinx）与 World Labs（\$8.2B）的异构 AI 算力布局。
+- 定位与说明：AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收购赛灵思（Xilinx）与 World Labs（\$8.2B）的异构 AI 算力布局。
 - 关联账号与官方入口：
   - X（苏姿丰 (Lisa Su)）：[账号主页](https://x.com/LisaSu) · 登记对象 `digest-publisher-9ea9e7265eb3c2db8f2dec1f` — AMD 董事长兼 CEO（MIT 电气工程博士、前 IBM Fellow），主导 EPYC / Instinct / Ryzen AI 及收购赛灵思（Xilinx）与 World Labs（\$8.2B）的异构 AI 算力布局。
 
@@ -37,7 +37,7 @@
   > - Dates & Location: November 9–12, 2026 (Main Conference: Nov 9–11; Workshops: Nov 12), Austin, Texas (Hilton Austin, Bass Concert Hall at UT Austin, JW Marriott Austin). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《现场｜CoRL现场李飞飞 × 苏姿丰：世界模型、算力与机器人的下一步》
 

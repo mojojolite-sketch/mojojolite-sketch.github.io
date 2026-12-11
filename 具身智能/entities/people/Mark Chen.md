@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -28,7 +28,7 @@ Mark Chen 现任 OpenAI 首席研究官（Chief Research Officer），统筹 Ope
 > 头部 frontier AI labs 在做什么，始终是理解下一阶段模型能力演进的重要参考系，对于创业公司而言，当算力、技术和人才积累最强的团队进入自己的领域时，理解 Top Labs 的真实思路，也更有机会找到适合的切入点和生存空间。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

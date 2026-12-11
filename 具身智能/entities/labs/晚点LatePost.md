@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：与库内既有晚点LatePost主体对齐
+- 定位与说明：与库内既有晚点LatePost主体对齐
 - 关联账号与官方入口：
   - 官方网站（晚点LatePost）：[机构／作者主页](https://www.latepost.com/) · 登记对象 `digest-publisher-ee9d2a6ee8f488b1ccf35719` — 与库内既有晚点LatePost主体对齐
 
@@ -25,7 +25,7 @@
   > GPT-6 Astra 发布后，一位具身智能公司的创始人对千寻智能联合创始人高阳说：“哎呀，现在还在这做啥？Astra 太厉害了，我们试了一下，好像啥都能干。” — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

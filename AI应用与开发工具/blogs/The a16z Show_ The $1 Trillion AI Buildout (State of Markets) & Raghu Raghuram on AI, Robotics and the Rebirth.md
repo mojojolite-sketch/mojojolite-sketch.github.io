@@ -47,7 +47,7 @@ origin_domain: "other"
      - 路径一（+10+ pct 增速重构）：用净新增 AI 产品取代传统按人头席位计费，转向 Token、用量与结果计费（典型如 ServiceNow AI ACV 破 $1B、Agent 部署量 9 个月增 9 倍；Chime 借 Decagon 连续 4 年每年降本 >10%；Shopify Sidekick 推动新商户 15 天内达 5 单比例升 8%）。
      - 路径二（40%–50%+ 真实含 SBC 营业利润率）：若无望再加速，就必须效仿 Broadcom CEO Hock Tan 重组 VMware（精简产品栈转订阅制、2024 财年调整后 EBITDA 利润率指引达 61%），大幅压缩中层管理与稀释成本（这也反向成就了本库已建档的 [Nutanix](../entities/companies/Nutanix.md) 凭 AHV 承接 VMware 涨价流失客户）。同时在推理成本端，Databricks 智能路由降本 35%、Hebbia 缓存降本 10 倍、EliseAI 小模型微调降本 60%，验证「应用层毛利取决于单任务求解成本，而非盲目调用最贵模型」。
 
-### 二、核心量化指标原位核查、口径纠偏与周期张力（✅ / ⚠️）
+### 二、量化指标原位核查、口径纠偏与周期张力（✅ / ⚠️）
 
 | 观测维度 | 公开宣称或摘要数字 | 上游一手信源与本工作台核查结论（✅ / ⚠️） |
 | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ origin_domain: "other"
 
 - ⚠️ 本工作台推断（宏观 CapEx 与微观交付剪刀差）：将「五大云厂年化 CapEx 跨过 $1T」与「仅 2% S&P 500 真正追踪 AI 指标」并置，恰恰暴露出本轮周期最核心的估值锚矛盾——上游算力资产（[NVIDIA](../entities/companies/NVIDIA.md) 芯片、内存与电力基建）按 100% 远期 Agent 并发负载提前落子重资产，而下游 98% 的传统企业常规工作流仍卡在「[Mercor](Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md) APEX-Agents 揭示的长程 Pass^8 <=13.4% 不可靠、权限隔离与合规审计缺失」的交付深水区；如果 2027–2028 年间那 98% 的浅层试用未能跨过可度量 ROI 门槛，一级市场零折价（二级市场 58% 员工要约参与率反映的高信仰）与云厂 2028 年 FCF 回正假设将同步面临重估压力。
 
-### 核心观点
+### 观点
 - ==观点==：==a16z《State of Markets (Sep 2026)》揭示的并非简单的「AI 万亿算力狂热」，而是一场由盈利支撑但高度分化（69% 浅层部署 vs 2% 持续追踪、重度用户 20x+ 支出、公共软件被迫在「+10 pct AI 加速」与「Broadcom 式 61% EBITDA 缩表」间二选一）的结构性清洗==；2026–2028 年超额回报将集中于能把单人 Copilot 升级为多人协同（Multiplayer）Agent 沙盒编排与模型路由降本（-35% 至 -60%）的基础设施商，以及能撬动剩余 98% 未追踪企业流程的垂直执行引擎。
 
 ---

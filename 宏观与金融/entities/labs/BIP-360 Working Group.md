@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Hunter Beast 等作者维护的 P2MR 专项文档站
+- 定位与说明：Hunter Beast 等作者维护的 P2MR 专项文档站
 - 关联账号与官方入口：
   - website（BIP-360 Working Group）：[机构／作者主页](https://bip360.org/) · 登记对象 `digest-publisher-b649a962d959b3685f9d80b2` — Hunter Beast 等作者维护的 P2MR 专项文档站
 
@@ -25,7 +25,7 @@
   > BIP 360 proposes a new output type for Bitcoin: Pay-to-Merkle-Root (P2MR). P2MR outputs operate with nearly the same functionality as P2TR (Pay-to-Taproot) outputs, but with the quantum-vulnerable keypath spend removed. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

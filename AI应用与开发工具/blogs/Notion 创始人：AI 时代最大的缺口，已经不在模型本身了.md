@@ -27,10 +27,10 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "parallel_readonl
 
 [本地原件归档](../../../raw/4f054fd0dfb9335009e152dc4175e0619b65297fb778621d347b2b1de43890f7) · 固定材料版本 `digest-material-4f054fd0dfb9335009e152dc4175e0619b65297fb778621d347b2b1de43890f7@1` · [一手原站](https://www.notion.com/blog/the-next-era-of-notion) · [触发线索（深思圈）](https://mp.weixin.qq.com/s/Rd9Nn05TCbLBFqjS0ABygg)
 
-### 核心定义、背景归属与实证边界
-- ==Notion 第四章与企业级 Agent 上下文层（核心定义）==：Notion 于 2026 年 11 月正式确立创立十三年来的第四阶段战略定位，即从面向人类协作的文档与通用数据库工作台，演进为连接外部多方 Agent（如 Claude Code、Codex、ChatGPT、Claude）与自研 Custom Agents 的==模型中立企业级共享上下文系统（Context System）与权限控制层==，通过双向 MCP 连接与按工作量计费的 Notion Credits，解决基础模型推理能力与企业分散业务上下文脱节的结构性缺口。
+### 定义、背景归属与实证边界
+- ==Notion 第四章与企业级 Agent 上下文层（定义）==：Notion 于 2026 年 11 月正式确立创立十三年来的第四阶段战略定位，即从面向人类协作的文档与通用数据库工作台，演进为连接外部多方 Agent（如 Claude Code、Codex、ChatGPT、Claude）与自研 Custom Agents 的==模型中立企业级共享上下文系统（Context System）与权限控制层==，通过双向 MCP 连接与按工作量计费的 Notion Credits，解决基础模型推理能力与企业分散业务上下文脱节的结构性缺口。
 - 背景与归属：本导读直接基于 Notion 联合创始人兼 CEO Ivan Zhao 于 2026 年 11 月 5 日发表的纲领文章《The Next Era of Notion》，并交叉核对 Notion 任命新任 CTO Max Schoening 的官方公告（2026 年 9 月 24 日）、Ivan Zhao 年末长文《Steam, Steel, and Infinite Minds》（2025 年 12 月）、Notion 3.3 与 3.8 产品发布日志，以及 Meta（2026 年 4 月）、Stripe（2026 年 7 月）与 Uber（2026 年 8 月）工程团队的一手实践。==场景与利益披露==：Ivan Zhao 作为估值 110 亿美元且现金流为正的企业掌舵人，在 2026 年完成老股回购并推进产研、市场与财务全线重构之际发布该文，具有明确的生态卡位意图（确立 Notion 作为外部 Agent 通用上下文底座的行业标准，进而拉动席位留存与 Credits 消耗）；Meta、Stripe 与 Uber 的工程博文亦均代表各家内部平台团队的技术披露，侧重展示落地收益而较少公开失败样本。
-- 核心实证与边界：Notion 披露目前每日新建页面约半数由 AI agent 自动生成，过去一年内部 AI 用量增长 ==9 倍==，而外部 AI 工具通过 MCP 读写 Notion 数据的调用量暴涨 ==60 倍==；自 2026 年 10 月起，Notion 已通过 MCP 预置连接超 150 个外部工具，前期公测阶段客户共创建逾 21,000 个 Custom Agents（其中 Ramp 部署超 300 个，Remote 靠派单 Agent 每周节省 ==20 小时== 并替代原 IT 服务台）。横向基准中，Meta 调度 50 余个 AI agent 遍历 4 个仓库、3 种语言及超 4,100 个文件，提炼 59 份约 1,000 Token 的导航文件使单任务工具调用减少约 40%；Stripe 知识平台 Kai 全员周活达 ==83%==，日均支撑超 5,000 次数据分析会话；Uber 超 70% 的 PR 关联本地或云端 Agent，沉淀超 3,600 项技能且日均执行超 3 万次。==实证边界==：Notion 未披露 2026 年最新经审计 ARR 与毛利率（公开基准为 2025 年下半年跨过 5 亿至 6 亿美元区间，且逾半数 ARR 来自启用 AI 客户）；Meta 的 40% 工具调用降幅源于 6 项初步测试且限定于模型预训练未覆盖的专有配置代码；Uber 的 70% PR 口径包含人类审核与升级接管闭环。
+- 实证与边界：Notion 披露目前每日新建页面约半数由 AI agent 自动生成，过去一年内部 AI 用量增长 ==9 倍==，而外部 AI 工具通过 MCP 读写 Notion 数据的调用量暴涨 ==60 倍==；自 2026 年 10 月起，Notion 已通过 MCP 预置连接超 150 个外部工具，前期公测阶段客户共创建逾 21,000 个 Custom Agents（其中 Ramp 部署超 300 个，Remote 靠派单 Agent 每周节省 ==20 小时== 并替代原 IT 服务台）。横向基准中，Meta 调度 50 余个 AI agent 遍历 4 个仓库、3 种语言及超 4,100 个文件，提炼 59 份约 1,000 Token 的导航文件使单任务工具调用减少约 40%；Stripe 知识平台 Kai 全员周活达 ==83%==，日均支撑超 5,000 次数据分析会话；Uber 超 70% 的 PR 关联本地或云端 Agent，沉淀超 3,600 项技能且日均执行超 3 万次。==实证边界==：Notion 未披露 2026 年最新经审计 ARR 与毛利率（公开基准为 2025 年下半年跨过 5 亿至 6 亿美元区间，且逾半数 ARR 来自启用 AI 客户）；Meta 的 40% 工具调用降幅源于 6 项初步测试且限定于模型预训练未覆盖的专有配置代码；Uber 的 70% PR 口径包含人类审核与升级接管闭环。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · The most popular form of AI today look like Google search of the past. To quote Marshall…](assets/auto_web_4f054fd0_fig1.webp)
@@ -79,7 +79,7 @@ Ivan Zhao 借其偏爱的歌手 David Bowie（出道第十三年迁往柏林开�
 2. ==席位费与 Credits 的预算左手倒右手==：客户在发现数十个 Custom Agents 可替代部分岗位日常协调工作后，可能压缩按人头购买的 SaaS 席位，将既有 IT 预算转投按量计费的 Credits，如何在不侵蚀毛利率的前提下完成收入结构平滑过渡，是新任 CFO 的核心考题。
 3. ==交互入口旁落与管道化风险==：若用户日常交互高度停留在 Claude、ChatGPT 或 Slack 等外部入口，仅将 Notion 视作后台 MCP 存储库，Notion 长期面临界面存在感与定价权被稀释的风险，因此其自研 Custom Agents（如 24 小时自主运行与跨工具调度能力）必须维持足够的不可替代性，方能将核心工作流留驻在自有工作台内。
 
-### 核心观点
+### 观点
 - ==观点==：Notion 第四章的核心战略价值在于率先将“多方 Agent 共享的结构化上下文层与权限控制面”确立为继基础模型之后的企业级刚需基础设施（由外部 MCP 调用量 60 倍的爆发增速所印证），并通过合并产研设计、拆分市场与高频化 Tokenomics 财务评审率先重构组织骨架构以匹配 Agent 时代；然而该模式能否从中小团队顺利穿透至头部大企业，最终取决于其 MCP 跨系统安全治理能力、混合计费下的毛利稳态，以及防止自身沦为纯后台存储管道的产品粘性。
 
 ---

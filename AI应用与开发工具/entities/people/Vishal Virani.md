@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -28,7 +28,7 @@ Vishal Virani 为印度 AI 应用生成平台 Rocket（前身 DhiWise）联合�
 > 把时间往回拨十四个月，Rocket 当时还是印度 AI 圈最风光的一张名片。2025 年 9 月，它在产品公测仅仅三个月后，就拿到了 Salesforce Ventures 领投、Accel 和 Together Fund 跟投的 1500 万美元种子轮，估值约 6000 万美元。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

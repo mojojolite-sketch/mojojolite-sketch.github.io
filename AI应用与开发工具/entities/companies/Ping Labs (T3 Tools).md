@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：pingdotgg GitHub 组织
+- 定位与说明：pingdotgg GitHub 组织
 - 关联账号与官方入口：
   - GitHub（Ping Labs (T3 Tools)）：[账号主页](https://github.com/pingdotgg) · 登记对象 `digest-publisher-fc6f5a1b86c38ce4c168f04b` — pingdotgg GitHub 组织
 
@@ -42,7 +42,7 @@
   > T3 Code keeps execution in the environment that owns the workspace. Web, desktop, and mobile clients control it over authenticated RPC. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
 

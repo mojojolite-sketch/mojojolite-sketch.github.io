@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：发布 FSD (Supervised) v15 推送说明
+- 定位与说明：发布 FSD (Supervised) v15 推送说明
 - 关联账号与官方入口：
   - Official Site（Tesla）：[机构／作者主页](https://www.tesla.com/) · 登记对象 `digest-publisher-596d5f8ba4114e6c6c07da9e`
   - X（Tesla）：[账号主页](https://x.com/Tesla) · 登记对象 `digest-publisher-fe320388a2ff2310b363ae08` — 发布 FSD (Supervised) v15 推送说明
@@ -31,7 +31,7 @@
 
 - 这篇文章好好
 
-> 导读核心结论：Tesla FSD V15 世界模型技术拆解是什么（核心定义）：该长文针对 Tesla FSD V15（软件版本 2026.38.6.11，2026-11-21 起向早期 HW4 / AI4 车队推送）推出的车机端实景渲染界面 Reality View 进行工程解构，把外界常混为一谈的视觉模块明确拆分为四套目标各自独立的系统：负责三维重建的 Generative 3DGS、负责未来推演的 Neural World Simulator、直接输出驾驶决策的 End-to-End …
+> 导读要点：Tesla FSD V15 世界模型技术拆解是什么（核心定义）：该长文针对 Tesla FSD V15（软件版本 2026.38.6.11，2026-11-21 起向早期 HW4 / AI4 车队推送）推出的车机端实景渲染界面 Reality View 进行工程解构，把外界常混为一谈的视觉模块明确拆分为四套目标各自独立的系统：负责三维重建的 Generative 3DGS、负责未来推演的 Neural World Simulator、直接输出驾驶决策的 End-to-End …
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -103,7 +103,7 @@
   > We’ve had a ~pixel-perfect world model since last year, which is critical for synthetic data generation. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

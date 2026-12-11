@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/67f2fa935195a16e5c94011ab4725501f78d42d6438377a308a1e67019492a70) · 固定材料版本 `digest-material-67f2fa935195a16e5c94011ab4725501f78d42d6438377a308a1e67019492a70@1` · [一手原站](https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Robot Policies（从 Imitation Learning 到 Token VLA）是什么（核心定义）==：指机器人控制策略从早期克服协变量偏移的在线模仿学习（DAgger / HG-DAgger）与动作分块序列生成（ACT / AMP），演进至将视觉语言模型（Vision-Language Models, VLMs）联合微调为闭环控制策略的视觉-语言-动作模型（Vision-Language-Action, RT-2 VLA），再通过频域动作分词（FAST）、并行连续回归（OpenVLA-OFT）与空间推理中间态（MolmoAct）解决高频灵巧控制延迟与空间泛化缺口的技术谱系。
 - 背景与归属：本专题综合 8 篇 arXiv 一手原始论文（标注各篇完整英文标题、arXiv 学科分类 `cs.RO` / `cs.LG` / `cs.AI` / `cs.GR` / `cs.CV` / `stat.ML`、提交修订日期与完整作者署名）：
@@ -38,7 +38,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
   - FAST（[arXiv:2501.09747](https://arxiv.org/abs/2501.09747)，Submitted 16 Jan 2025，Physical Intelligence）：FAST: Efficient Action Tokenization for Vision-Language-Action Models，作者 Karl Pertsch、Kyle Stachowicz、Brian Ichter、Danny Driess、Suraj Nair、Quan Vuong、Oier Mees、Chelsea Finn、Sergey Levine。
   - OpenVLA-OFT（[arXiv:2502.19645](https://arxiv.org/abs/2502.19645)，Submitted 27 Feb 2025，last revised 28 Apr 2025，Stanford University，RSS 2025）：Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success，作者 Moo Jin Kim、Chelsea Finn、Percy Liang。
   - MolmoAct（[arXiv:2508.07917](https://arxiv.org/abs/2508.07917)，Submitted 11 Aug 2025，last revised 18 Sep 2025，Allen Institute for AI (Ai2)）：MolmoAct: Action Reasoning Models that can Reason in Space，作者 Jason Lee、Jiafei Duan、Haoquan Fang、Yuquan Deng、Shuo Liu、Boyang Li、Bohan Fang、Jieyu Zhang、Yi Ru Wang、Sangho Lee、Winson Han、Wilbert Pumacay、Angelica Wu、Rose Hendrix、Karen Farley、Eli VanderBilt、Ali Farhadi、Dieter Fox、Ranjay Krishna。
-- 核心实证与边界：仅 RT-2 本地归档了完整 26 页 PDF 全文（82,146 字符），其余 7 篇论文当前仅归档 arXiv 摘要与元数据页（完整 PDF 消融表、训练超参数附录及外部课程幻灯片/多机协作演示日志未归档）。在可核实实证上：ACT 在 6 项真实双手精细操作上仅用 10 分钟示范达到 80%–90% 成功率；RT-2 在约 6,000 次真机评测（Evaluations）中实现 91%–93% 已见任务成功率与 62% 未见场景平均成功率（约 2 倍于 RT-1 与 MOO、约 6 倍于 VC-1 与 R3M），但 55B 参数版本无法在机载桌面 GPUs 上运行，依赖多 TPU 云端服务且控制频率仅 1–3 Hz，同时受限于机器人 Action Data 分布而无法习得新物理动作且依赖闭源 VLM 微调 APIs；FAST+ 基于 100 万条轨迹训练，配合 π0 扩展至 10k 小时数据时将训练时间压缩最高 5 倍；OpenVLA-OFT 将 LIBERO 平均成功率由 76.5% 提升至 97.1%、吞吐提升 26 倍，并在 ALOHA 真机上最高领先默认微调的 π0、RDT-1B 及 Diffusion Policy/ACT 达 15% 绝对成功率；MolmoAct-7B-D 在 SimplerEnv Visual Matching 取得 70.5% 零样本准确率，LIBERO 达 86.6%，并在真机微调任务进度上分别超出 Pi-0-FAST 10%（单臂）与 22.7%（双臂）。
+- 实证与边界：仅 RT-2 本地归档了完整 26 页 PDF 全文（82,146 字符），其余 7 篇论文当前仅归档 arXiv 摘要与元数据页（完整 PDF 消融表、训练超参数附录及外部课程幻灯片/多机协作演示日志未归档）。在可核实实证上：ACT 在 6 项真实双手精细操作上仅用 10 分钟示范达到 80%–90% 成功率；RT-2 在约 6,000 次真机评测（Evaluations）中实现 91%–93% 已见任务成功率与 62% 未见场景平均成功率（约 2 倍于 RT-1 与 MOO、约 6 倍于 VC-1 与 R3M），但 55B 参数版本无法在机载桌面 GPUs 上运行，依赖多 TPU 云端服务且控制频率仅 1–3 Hz，同时受限于机器人 Action Data 分布而无法习得新物理动作且依赖闭源 VLM 微调 APIs；FAST+ 基于 100 万条轨迹训练，配合 π0 扩展至 10k 小时数据时将训练时间压缩最高 5 倍；OpenVLA-OFT 将 LIBERO 平均成功率由 76.5% 提升至 97.1%、吞吐提升 26 倍，并在 ALOHA 真机上最高领先默认微调的 π0、RDT-1B 及 Diffusion Policy/ACT 达 15% 绝对成功率；MolmoAct-7B-D 在 SimplerEnv Visual Matching 取得 70.5% 零样本准确率，LIBERO 达 86.6%，并在真机微调任务进度上分别超出 Pi-0-FAST 10%（单臂）与 22.7%（双臂）。
 
 > 口径与利益披露：8 篇一手信源均来自高校实验室与具身基础模型研发机构公开论文；其中 Google DeepMind 保留 RT-2（© 2023 Google DeepMind）全部版权并在内部多 TPU 云架构上部署评测（论文末尾致谢 Fred Alcober、Jodi Lynn Andres、Carolina Parada、Joseph Dabis、Rochelle Dela Cruz、Jessica Gomez、Gavin Gonzalez、John Guilyard、Tomas Jackson、Jie Tan、Scott Lehrer、Dee M、Utsav Malla、Sarah Nguyen、Jane Park、Emily Perez、Elio Prado、Jornell Quiambao、Clayton Tan、Jodexty Therlonge、Eleanor Tomlinson、Wenxuan Zhou 等团队成员），Physical Intelligence 同时研发闭源基础策略 π0 并公开发布 FAST+ 分词器，Stanford University、CMU、BAIR 与 Ai2 则以学术研究与开源权重/数据集（OpenVLA-OFT、MolmoAct）发布为主。
 
@@ -50,7 +50,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 ![原论文 p.10 · Fig. 8: (a) We augment two baselines with action chunking, with different values of…](assets/auto_pdf_67f2fa93_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 1. 序列模仿学习与人类在环纠偏：DAgger 与 HG-DAgger
 
@@ -92,7 +92,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 | OpenVLA-OFT | Stanford (2025) | 并行解码 + Action Chunking + 连续表示 + L1 回归头 | LIBERO 76.5% → 97.1%，吞吐 26 倍；ALOHA 真机最高超基线 15% | 面向新本体微调优化，非零样本即插即用（仅摘要归档） |
 | MolmoAct-7B-D | Ai2 (2025) | 深度感知 token → 可编辑空间轨迹 → 动作 token（三阶段 ARM） | SimplerEnv 70.5%；LIBERO 86.6%；真机进度超 Pi-0-FAST 10% / 22.7%；OOD +23.3% | 引入中层空间规划阶段的计算编排开销（仅摘要归档） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，从模仿学习到 Token VLA 的演进主线围绕「动作表示带宽与推理控制频率的工程平衡」展开——RT-2 用 55B 参数与 50%–66% 联合微调配比证明了 Web 语义可无需新增架构参数直接迁移至底层控制（未见泛化翻倍），但其 1–3 Hz 云端延迟与无法突破已有物理动作分布的缺陷决定了单纯自回归离散分箱无法胜任高频灵巧操作；FAST（DCT+BPE 将训练提速 5 倍）与 OpenVLA-OFT（并行解码与连续 L1 回归将吞吐推高 26 倍且在真机反超扩散策略）揭示了下游收敛方向：以紧凑动作表征保留 VLM 语义主干，同时在输出端解除逐 token 自回归瓶颈，而 MolmoAct 引入的深度与空间轨迹中间态则代表了向可编辑、可干预物理规划层演进的另一条开放路径。
 

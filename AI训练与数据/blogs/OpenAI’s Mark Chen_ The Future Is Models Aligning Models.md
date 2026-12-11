@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 
 [本地原件归档](../../../raw/28ec79881495d4822a6e7b66ae2e41241fc8ca186541c2982b30cf1617bd3d35) · 固定材料版本 `digest-material-28ec79881495d4822a6e7b66ae2e41241fc8ca186541c2982b30cf1617bd3d35@1` · [一手原站](https://www.youtube.com/shorts/5OszlMNUZD0)
 
-## 核心结论
+## 结论
 
 ![原论文 p.3 · Figure 1: Long serial chains of cognition must pass through the chain of thought. We…](assets/auto_pdf_28ec7988_fig1.png)
 
@@ -45,11 +45,11 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 ### 1. 视频文字简介与 a16z RSS 官方节目单核实事实
 
 经核查 `yt_short.html` 官方 shortDescription 与 `a16z_rss.xml` 第 1262 期（Can AI Learn to Improve Itself? | Recursive Self-Improvement）原文，已证实的一手信息如下：
-- 核心议题定位：Mark Chen（Chief Research Officer, OpenAI）指出未来方向在于模型参与对齐其他模型（The Future Is Models Aligning Models），并表示 OpenAI 内部已经构建了用于辅助人类研究员跑实验、写代码与快速测试想法的「AI research interns」。
+- 议题定位：Mark Chen（Chief Research Officer, OpenAI）指出未来方向在于模型参与对齐其他模型（The Future Is Models Aligning Models），并表示 OpenAI 内部已经构建了用于辅助人类研究员跑实验、写代码与快速测试想法的「AI research interns」。
 - 节目讨论范围：Sarah Wang（a16z）与 Mark Chen、John Schulman（OpenAI 联合创始人、Thinking Machines Lab 联合创始人兼首席科学家）共同探讨 RSI 的现实定义、为何「研究品味（research taste）」难以向模型传授，以及为何 AI 本身可能是解决对齐难题的最佳工具之一。
 - 官方显式引用桥梁：YouTube Short 简介明确将 Mark Chen 的观点锚定至其在 2025-07 共同署名的立场论文 Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety（由 OpenAI、Google DeepMind、Anthropic 等机构研究人员联合签署）。
 
-### 2. 伴随立场论文（arXiv:2507.11473）核心技术框架
+### 2. 伴随立场论文（arXiv:2507.11473）技术框架
 
 ✅ 本工作台核查（arXiv:2507.11473v2 作者阵容与核心机制）：该论文共同一作为 Tomek Korbak（UK AI Security Institute）与 Mikita Balesni（Apollo Research），共同资深作者为 Bowen Baker（OpenAI）、Rohin Shah（Google DeepMind）与 Vlad Mikulik（Anthropic）；Mark Chen 与 Wojciech Zaremba、Jakub Pachocki、Aleksander Mądry、David Farhi（OpenAI），Allan Dafoe、Anca Dragan、Scott Emmons、Neel Nanda、Shane Legg（Google DeepMind），Evan Hubinger、Ethan Perez、Fabien Roger（Anthropic），Yoshua Bengio、Dan Hendrycks 等 40 余位学者共同署名，并获 Samuel R. Bowman、John Schulman、Geoffrey Hinton 与 Ilya Sutskever 4 位专家背书。
 
@@ -71,7 +71,7 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 
 ---
 
-### 核心观点
+### 观点
 - ==观点==：OpenAI 推进「模型对齐模型」与「AI 研究实习生」加速了安全与研发闭环，但只要该闭环将对齐监控结果直接回灌为对推理过程的负向训练压力，就不可避免地侵蚀《Thought Monitorability》所依赖的自然语言外化安全红利，迫使实验室在「更高对齐自动化率」与「保留可审计原始 CoT」之间做显式架构隔离。
 
 ---

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Roberto Martín-Martín 与 Aleksander Mądry 团队合作研究
+- 定位与说明：Roberto Martín-Martín 与 Aleksander Mądry 团队合作研究
 - 关联账号与官方入口：
   - arXiv（UT Austin & MIT）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Dass%2C+Shivin) · 登记对象 `digest-publisher-66d2238b36747f17fda7bcb7` — Roberto Martín-Martín 与 Aleksander Mądry 团队合作研究
 
@@ -25,7 +25,7 @@
   > Abstract:Recently, the robotics community has amassed ever larger and more diverse datasets to train generalist policies. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

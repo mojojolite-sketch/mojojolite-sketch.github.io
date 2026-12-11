@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站
+- 定位与说明：Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站
 - 关联账号与官方入口：
   - website（Import AI (Jack Clark)）：[机构／作者主页](https://jack-clark.net/) · 登记对象 `digest-publisher-f2acda99123c4a093aeedea4` — Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站
 
@@ -32,7 +32,7 @@
   > Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 

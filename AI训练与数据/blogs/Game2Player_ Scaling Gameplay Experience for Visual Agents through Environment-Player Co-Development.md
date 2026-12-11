@@ -28,14 +28,14 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 - 口径与利益披露：本篇论文《Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development》（arXiv:2611.24154v1，2026-11-18 提交）由 UIUC（并列一作 Xirui Jiang、Yuxi Chen、项目负责人 Rui Yang，资深作者 Tong Zhang、Huan Zhang）联合 UC Santa Barbara（并列一作 Feng Luo、Shiyu Chang）、Georgia Tech、Northwestern University 与 IBM 完成，项目主页公布于 [game2player.github.io](https://game2player.github.io/) 并声明开放代码（github.com/game2player/Game2Player）与模型（huggingface.co/game2player）。激励与方法论立场上，作者团队着力解决「人工采集游戏轨迹成本高、纯视频学习缺乏动作标签且既有交互环境覆盖面窄」的数据基建瓶颈；由于团队自身并未直接发布通用大模型产品，评测重点集中在开源小参数 VLM（4B/9B）的轨迹蒸馏增益与跨基准迁移。
 
-### 一、核心机制：Builder 与双玩家协同演化闭环
+### 一、机制：Builder 与双玩家协同演化闭环
 
 1. 双接口状态抽象（State API）：Game2Player 将离线单机网页游戏包装为可复现沙盒（决策时自动暂停），同一 State API 向下拆出两条严格隔离的视图——专供评测用的状态探针（state probe）读取游戏内部变量以计算连续进度 p_t in [0,1] 与二元通关谓词 g_t，从而彻底免除人工或裁判模型打分；专供代码策略读取的玩家观测（player observation）仅暴露屏幕可见物体坐标等人类可感知字段，严禁透传暗牌等隐藏状态。
 2. 协同开发四阶段闭环（Co-Development Loop）：Builder 依托 Unity WebGL、Flash、Godot、PICO-8 等七大引擎技能库完成游戏适配与冻结任务计划，随后同时交由 VLM Player（纯看截图、在暂停窗口推理并附带一句动作理由 note）和 Coding Player（编写仅读 player observation 的实时 Python 策略）试玩全部任务。玩家遇阻时向 Builder 提交两类结构化报告——功能缺陷报告（defect report，如按键无效、进度条锁死或提前误判通关）与观测请求（observation request，仅限 Coding Player 请求补充屏幕可见但未暴露的字段）；Builder 先回放录像与状态轨迹核实，证伪则驳回、属实则修复代码或接口后再重测，直至所有报告清零并通过防作弊脚本门控才准予入库（[arXiv:2611.24154v1 §3.2](https://arxiv.org/abs/2611.24154v1)）。
 3. 双玩家互补采集与成本剪刀差：从 itch.io、Newgrounds 等门户共计建成 568 个已验收网页游戏环境、3,436 个任务（覆盖超 25 个游戏品类），留出 50 款游戏（287 个任务）作为独立测试集 PlayerBench，其余 518 款用于录制 15.7K 条轨迹（306.58 小时有效游玩时长，不含模型推理暂停时间）。其中 Coding Player 贡献 12.9K 条轨迹（217.69 小时、任务成功率 96.5%），经重采样后占全部 1,563.6K 训练样本的 87.7%（1,372.1K 条）；VLM Player（主由 Claude Haiku 5.5 贡献 72.53 小时，辅以 DeepSeek-V4.1-Flash、GPT-6 Luna、MiniMax-M3.1）贡献 2.9K 条轨迹（88.89 小时、成功率 21.8%），占样本 12.3%（191.5K 条），保留了人类式文本推理注记（169.1K 含 note、22.5K 含原生 thinking）并覆盖代码策略无法攻克的关卡。
 4. 进度加权监督微调（Progress-weighted SFT）：针对游戏轨迹中大量等待或试错步的问题，管线先把连续键鼠流按 26 档时长（0.05 至 7.8 秒）切分对齐，在 2,088.5K 候选步中剔除 13.6K 无效动作与 20.8K 零权重步，再按公式 w_t propto rho_t * max(1, c_t) 对推动进度实质上升前几步赋以信用乘数 c_t，对超时、失败结尾与无效重复按键施以惩罚 rho_t 并做游戏级体量均衡，经随机整数重采样输出 1.56M 条样本（1,164.9K 动作 + 398.8K 显式等待），以冻结视觉编码器与对齐器的全参微调配方（BF16、学习率 1e-5、单轮 9,237 步、8 张 80GB GPU）训练出 Game2Player-4B 与 Game2Player-9B。
 
-### 二、核心实验数据、消融对比与工程边界
+### 二、实验数据、消融对比与工程边界
 
 | 对比基准 / 模型 | PlayerBench 进度 (%) | PlayerBench 成功率 (%) | GameWorld 进度 (%) | GameWorld 成功率 (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 3. ⚠️ 跨基准与架构边界核查：Table 3 显示 Game2Player-9B 在 GameWorld（53.1%）上接近 Claude Sonnet 5.5（54.7%），但在更贴近真实野生网页生态的 PlayerBench（31.2%）仍明显落后于闭源前沿模型（GPT-6.1 Sol 62.7%、Claude Opus 5.5 中推理 62.0%），且 Game2Player 全部训练与测试均处于「决策暂停时钟」的理想回合制封装中（该局限直接促成了同课题组下一篇实时间脚手架 AutoPILOT）。
 - 本工作台推断：把 Game2Player 置入「AI训练与数据」既有的环境基建版图（Mercor 收购 Deeptune 克隆企业软件并开源 Archipelago、ScaleAI/HSS、Skild/Generalist 视频动作模型），==其真正的方法论贡献不在于把小模型刷上某张游戏榜，而在于验证了「自动环境生成 + 代码/视觉双智能体协同验收 + 零推理成本代码策略扩增」这一低成本数据飞轮的可行性==。与依赖百万级高价人力标注或直接从无动作标签 YouTube 视频逆推隐式动作相比，将可运行软件/网页游戏代码库反向改造成带有精确状态探针的可验证环境，把边际轨迹采集成本压低至 \$0.13/小时（400 倍以上降本），同时借助 Coding Player 的时序精度反哺视觉模型的连续控制时长学习；如果这一「环境封装 Agent + 领域脚本策略 + VLM 异常兜底」的协同范式进一步与 AutoPILOT 的实时闭环控制器打通，游戏沙盒积累的时序控制与状态追踪训练信号有望低成本外溢至真实计算机操作（Computer-Use）与工业交互界面代理训练中。
 
-### 核心观点
+### 观点
 - ==观点==：Game2Player 证明基于现有软件/网页游戏代码的「Builder + 双玩家协同除错」管线能在极低人工介入下规模化产出于状态层面可验证的交互轨迹，并把边际采集成本由 VLM 在线推演的 \$54.7/小时压降至代码策略重放的 \$0.13/小时；其价值锚点在于用低成本可编程交互沙盒替代高成本人类演示与无标签视频反演，但当前仍强依赖强闭源模型担任环境构建者且尚未跨越实时无暂停控制门槛。
 
 ---

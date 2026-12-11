@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "high_radix
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Turbalance HotI 2026 大基数交换机研究是什么（核心定义）==：这是 Turbalance（运营品牌 Turba Labs）与劳伦斯伯克利国家实验室（LBNL）在 IEEE Hot Interconnects 33（[HotI 2026](https://hoti.org/)，2026 年 8 月）发表的仿真研究，评估以单颗约 1 Pbps（5,120 条 200G SerDes 通道、约 10 倍于现有交换芯片基数）的假想大基数交换 ASIC 构建全对等单跳扁平网络，用于突破前沿万亿级 MoE 训练在跨机架 All-to-All 通信中遭遇的“网络墙（Network Wall）”与多跳 CLOS 拓扑的“基数墙（Radix Wall）”。
 - 背景与归属：论文标题为 Breaking Through the Network Wall: Petabit-Class Switching for Single-Hop MoE Training at Scale，作者为 Philipp Berdesinski、Laurent Montigny（Turbalance，位于加州 Palo Alto 与德国 Heidelberg）以及 John Shalf、George Michelogiannakis（Lawrence Berkeley National Laboratory / Berkeley National Laboratory）。Turbalance 定位为 AI-infrastructure 性能仿真与路由优化平台（校准数字孪生、GPU 吞吐与通信路由优化），属于软件与系统性能分析机构（未涉足交换机芯片制造），论文中的 1 Pbps 单芯片仅作为前瞻架构仿真设想。
-- 核心实证与边界：受工作区网络策略限制，[hoti.org](https://hoti.org/)、turbalance.com 与论文 PDF/slides 直连请求均返回 HTTP 403 拒绝访问，当前一手信源档案由指向 hoti.org 议程摘要的公开检索交叉印证与行业公开标准/厂商规格汇编而成，论文全文及演示幻灯片尚未取得。已获会议摘要交叉证实的结果为：在面向约 20T 参数、数千专家规模的 MoE 训练对比（多层 CLOS 对比单跳扁平网络，涵盖纯网络压力与混合并行两类情景）中，1 Pbps 单跳方案（5,120 × 200G 通道、单跳全二分带宽与一致延迟）可减少约 80 % 的交换机数量，并将 GPU 利用率从 64 % 提升至 88 %。档案另收录一组待原件核验的精细仿真参数与分项数值（见下文待核实清单），在用户补齐 HotI 2026 论文 PDF 原件前均维持待核实状态；同时 1 Pbps 单颗 ASIC 属于远超当前量产芯片（Broadcom Tomahawk 6 为 102.4 Tbps、Cisco Silicon One G300 为 102.4 Tbps）10 倍规模的假想设计点，其硅片封装、供电与散热可行性未在摘要级信息中给出物理验证。
+- 实证与边界：受工作区网络策略限制，[hoti.org](https://hoti.org/)、turbalance.com 与论文 PDF/slides 直连请求均返回 HTTP 403 拒绝访问，当前一手信源档案由指向 hoti.org 议程摘要的公开检索交叉印证与行业公开标准/厂商规格汇编而成，论文全文及演示幻灯片尚未取得。已获会议摘要交叉证实的结果为：在面向约 20T 参数、数千专家规模的 MoE 训练对比（多层 CLOS 对比单跳扁平网络，涵盖纯网络压力与混合并行两类情景）中，1 Pbps 单跳方案（5,120 × 200G 通道、单跳全二分带宽与一致延迟）可减少约 80 % 的交换机数量，并将 GPU 利用率从 64 % 提升至 88 %。档案另收录一组待原件核验的精细仿真参数与分项数值（见下文待核实清单），在用户补齐 HotI 2026 论文 PDF 原件前均维持待核实状态；同时 1 Pbps 单颗 ASIC 属于远超当前量产芯片（Broadcom Tomahawk 6 为 102.4 Tbps、Cisco Silicon One G300 为 102.4 Tbps）10 倍规模的假想设计点，其硅片封装、供电与散热可行性未在摘要级信息中给出物理验证。
 
 > 口径与利益披露：Turbalance（Turba Labs）主营业务为校准数字孪生与 AI 集群通信/路由优化平台，把“现有交换机基数受限导致 GPU 利用率停留在 64 %”论证为前沿 MoE 训练的刚性瓶颈，与自身优化大规模互联与集群调度的商业叙事高度一致；LBNL 合作方侧重超算与科学计算系统互联前沿评估。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 问题机制：Network Wall、Radix Wall 与 MoE All-to-All 通信
 
@@ -86,7 +86,7 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "high_radix
 | Spectrum-X Photonics SN6800 | NVIDIA | 409.6 Tbps（4 × Spectrum-6 ASICs） | 512 × 800G 端口 | 4 芯片协同 CPO，整机液冷 | 已发布光互连系统 |
 | 1 Pbps Petabit-Class Switch | Turbalance × LBNL（HotI 2026） | 约 1 Pbps（单 ASIC 设想） | 5,120 × 200G lanes（约 10× 现有基数） | 假想单跳全二分域，尚未披露物理封装/散热设计 | 仿真概念设计（待 PDF 复核） |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，在 IEEE P802.3dj（200G/lane）刚刚步入量产、OIF CEI-448G（400G/lane）受限于 90 GHz 信道插损与 DSP/FEC 功耗的现实周期内，单颗 ASIC 集成 5,120 条 200G 通道的 1 Pbps 交换机在 2028–2029 年前难以单片落地，行业更现实的演进路径是“4 芯片级 CPO + 液冷系统封装（如 SN6800 409.6 Tbps 模式）”配合多轨道拓扑调优；Turbalance 与 LBNL 的仿真价值在于量化高基数扁平域对超大规模 MoE 通信尾延迟的理论收益上限，同时凸显其真实商业诉求聚焦于数字孪生与集群路由优化软件（未涉足自研交换硅片）——当务之急是在补入 HotI 2026 PDF 原文后，先核验 4.50× All-to-All 加速是否剥离了 28.8 Tbps 带宽扩容的纯物理贡献。
 

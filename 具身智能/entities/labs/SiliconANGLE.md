@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Enterprise and robotics news outlet
+- 定位与说明：Enterprise and robotics news outlet
 - 关联账号与官方入口：
   - website（SiliconANGLE）：[机构／作者主页](https://siliconangle.com/) · 登记对象 `digest-publisher-8a21eabdf4469ef2070b3994` — Enterprise and robotics news outlet
 
@@ -25,7 +25,7 @@
   > Robotic construction startup TerraFirma Inc. today announced that it has raised \$290 million in new funding on a \$2.9 billion valuation, less than five months after its last raise. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

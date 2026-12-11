@@ -25,11 +25,11 @@ origin_domain: "arxiv"
 
 [本地原件归档](../../../raw/deabeaa6585d5c7b7c628e093dbdb1940ead91d5a8456c0bed39906f87b92c4f) · 固定材料版本 `digest-material-deabeaa6585d5c7b7c628e093dbdb1940ead91d5a8456c0bed39906f87b92c4f@1` · [一手原站](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/) · [触发线索（BAIR）](https://bair.berkeley.edu/blog/2026/11/09/corl/)
 
-- ==BAIR at CoRL 2026 研究议程是什么（核心定义）==：本导读对伯克利人工智能研究院（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)）在 CoRL 2026 的全部入选学术成果做系统清点与结构聚类，归纳出其「产学双栖协同」与三大技术收敛脉络：可微世界模型与无似然流策略压低人形全身运控门槛、大规模第一视角人类视频与视触觉补齐灵巧操作数据底座，以及多尺度记忆与图程序将推理智能体接入真机自改进。
+- ==BAIR at CoRL 2026 研究议程是什么（定义）==：本导读对伯克利人工智能研究院（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)）在 CoRL 2026 的全部入选学术成果做系统清点与结构聚类，归纳出其「产学双栖协同」与三大技术收敛脉络：可微世界模型与无似然流策略压低人形全身运控门槛、大规模第一视角人类视频与视触觉补齐灵巧操作数据底座，以及多尺度记忆与图程序将推理智能体接入真机自改进。
 - 背景与归属：发布方为 UC Berkeley 旗下 [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md)，官方议程于 2026 年 11 月 9 日刊出（对应 2026 年 11 月 9–12 日奥斯汀会议，截止 2026-11-08 更新），涵盖获大会最佳论文奖（Best Conference Paper Award）的 SuperMimic（[BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 口头报告 O7）、Negar Mehr 教授的 Early Career Keynote，以及 BAIR 与 NVIDIA、Amazon FAR 等机构联合推进的跨界研究生态。
-- 核心实证与边界：本届 BAIR 共入选 33 篇主会论文（含 3 篇 Oral 与 7 篇 Spotlight 共 10 项高光报告）、4 篇 Late-Breaking Results（LBR）海报及多场周四 Workshop，集中分布于人形运控、流策略在线 RL、人类视频与触觉、长程记忆智能体四条主线。实证边界在于官方博客议程统计不含主会 Demo 赛道表现，且各条主线的算力代价、真机泛化上限与工程可用性须回溯单篇论文的独立基准数据逐项核验。
+- 实证与边界：本届 BAIR 共入选 33 篇主会论文（含 3 篇 Oral 与 7 篇 Spotlight 共 10 项高光报告）、4 篇 Late-Breaking Results（LBR）海报及多场周四 Workshop，集中分布于人形运控、流策略在线 RL、人类视频与触觉、长程记忆智能体四条主线。实证边界在于官方博客议程统计不含主会 Demo 赛道表现，且各条主线的算力代价、真机泛化上限与工程可用性须回溯单篇论文的独立基准数据逐项核验。
 
-#### 一、业务切口与核心机制
+#### 一、业务切口与机制
 
 1. 议程结构与四类前沿问题簇（33 篇主会 + 4 篇 LBR）
    - 官方博客（实际有效地址 bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/，截止 2026-11-08 更新，不含主会 Demo 赛道）按日期排布为：11 月 9 日周一 10 篇主会论文 + 3 篇 LBR 海报、11 月 10 日周二 11 篇主会论文 + 1 篇 LBR 海报、11 月 11 日周三 12 篇主会论文（合计 33 篇），11 月 12 日周四为专题 Workshop 与邀请报告。
@@ -65,7 +65,7 @@ origin_domain: "arxiv"
 | Physical Intelligence | 长程多尺度具身记忆与云端 API 微调交付 | MEM（CoRL Spotlight）、π0.7 / Pi API Beta | 重点攻克 10–15 分钟长视野任务语义记忆与跨本体真机微调效率 |
 | Amazon FAR | 通用流匹配策略在线 RL 与人形/跨地形全身移动操作 | FPO++（CoRL Oral O4）、VLK、LadderMan、RPL | 将高频全身运动控制与仿真/真机在线策略梯度打通 |
 
-### 核心观点
+### 观点
 - ==观点==：==BAIR at CoRL 2026 的 33 篇主会论文清单标志着具身智能学术主航道已从「堆砌静态行为克隆 VLA」全面转向「可微动力学/世界模型降算力 + 流匹配在线 RL + 视触觉与长期记忆」==，但高光成果高度依赖 Amazon FAR、NVIDIA 与 Physical Intelligence 的算力及真机工程底座，单独依靠高校实验室算力难以直接完成从论文基准到工业连续产线交付的最后一跃。
 
 ---

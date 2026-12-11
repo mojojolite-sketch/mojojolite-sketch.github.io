@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Intercontinental Exchange official site
+- 定位与说明：Intercontinental Exchange official site
 - 关联账号与官方入口：
   - Official Site（Intercontinental Exchange (ICE)）：[机构／作者主页](https://www.ice.com/) · 登记对象 `digest-publisher-68481b77c54d570bb2a51529` — Intercontinental Exchange official site
 
@@ -30,7 +30,7 @@
 
 - review一下，最近druckenmiller好像还投了Hyperliquid
 
-> 导读核心结论：!ZeroHedge Duquesne Family Office Q3 2026 13F Tearsheet
+> 导读要点：!ZeroHedge Duquesne Family Office Q3 2026 13F Tearsheet
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -51,7 +51,7 @@
   > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered: (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

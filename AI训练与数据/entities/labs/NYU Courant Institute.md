@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：• 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann LeCun长期任教基地，深度学习、能量模型（EBM）与JEPA研究重镇。
+- 定位与说明：• 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann LeCun长期任教基地，深度学习、能量模型（EBM）与JEPA研究重镇。
 - 关联账号与官方入口：
   - 机构官网（NYU Courant Institute）：[机构／作者主页](https://cims.nyu.edu/) · 登记对象 `digest-publisher-d601b3354fc7e5a9a1b19f06` — • 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann LeCun长期任教基地，深度学习、能量模型（EBM）与JEPA研究重镇。
 
@@ -30,7 +30,7 @@
   > Everything is read from data/\<name\>, a folder or a symbolic link to an existing copy; docs/data.md gives every download command and the expected layouts. — PDF p.3
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Yann LeCun新论文，1.09亿JEPA在图文对齐上赢了720亿Qwe…》
 

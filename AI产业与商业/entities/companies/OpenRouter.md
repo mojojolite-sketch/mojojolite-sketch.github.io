@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Multi-model LLM gateway and token marketplace; publisher of State of AI 2026
+- 定位与说明：Multi-model LLM gateway and token marketplace; publisher of State of AI 2026
 - 关联账号与官方入口：
   - website（OpenRouter）：[机构／作者主页](https://openrouter.ai/) · 登记对象 `digest-publisher-6dba8b525a6dbd9e0e91e5ce` — Multi-model LLM gateway and token marketplace; publisher of State of AI 2026
 
@@ -32,7 +32,7 @@
   > OpenRouter · December 2026. Published December 2026. Data through 2026-11-30. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 [本地原件归档](../../../raw/465fda530b1949e01628a38620bfe13f740f2b6350063e0f08c05d36e2098412) · 固定材料版本 `digest-material-465fda530b1949e01628a38620bfe13f740f2b6350063e0f08c05d36e2098412@1` · [一手原站](https://labs.ycombinator.com/qm/) · [触发线索（Y Combinator）](https://www.youtube.com/watch?v=2e0fJekCBxk)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：本篇解析 YC Labs 开源的自托管团队级多人协作代理编排框架 QM（Quartermaster，仓库 yc-software/qm，MIT 协议）。其将员工私密工作区、共享频道（Slack 与 Web/Desktop）及定时/Webhook 任务绑定至独立作用域（Scope），以 Postgres 持久化会话与队列，并将工具执行下沉至按 Scope 隔离的持久化云端计算机（Per-scope Sandbox，支持 Docker、Fly、AWS、E2B、Modal、Agent37 等），解决个人本地代理难以集中权限治理与多端协作的痛点。
+- ==定义==：本篇解析 YC Labs 开源的自托管团队级多人协作代理编排框架 QM（Quartermaster，仓库 yc-software/qm，MIT 协议）。其将员工私密工作区、共享频道（Slack 与 Web/Desktop）及定时/Webhook 任务绑定至独立作用域（Scope），以 Postgres 持久化会话与队列，并将工具执行下沉至按 Scope 隔离的持久化云端计算机（Per-scope Sandbox，支持 Docker、Fly、AWS、E2B、Modal、Agent37 等），解决个人本地代理难以集中权限治理与多端协作的痛点。
 - 背景与归属（口径与利益相关方披露）：一手主源为 Y Combinator 旗下 YC Labs 工程师 Josh France（Head of YC Labs）与 Regan Bell（Member of Technical Staff）2026-11-28 发布的 Full Stack 视频、官方文档站（labs.ycombinator.com/qm）及 GitHub 仓库。发布方兼任孵化器与开源维护者，兼顾开发者生态与自托管推广（文档推荐第三方托管商 Agent37）。视频字幕因机器人校验受阻，技术事实均核验自官方全量文档（agents.txt）、源码配置与 SECURITY.md。
-- 核心实证与边界：截至 2026-12-04 仓库获 16,211 stars 与 2,017 forks（服务端 v0.1.20、桌面端 0.1.7）。YC 在内部托管 50+ 个 OpenClaw 风格代理遇治理瓶颈后自研 QM；但文档仅披露设计上限（单 Swarm 默认 16 代理、单轮 900,000 ms）与威胁模型限制（默认命令策略空规则且可绕过、沙盒运行态凭证为明文），未公开内部实测延迟、吞吐或外部客户留存。
+- 实证与边界：截至 2026-12-04 仓库获 16,211 stars 与 2,017 forks（服务端 v0.1.20、桌面端 0.1.7）。YC 在内部托管 50+ 个 OpenClaw 风格代理遇治理瓶颈后自研 QM；但文档仅披露设计上限（单 Swarm 默认 16 代理、单轮 900,000 ms）与威胁模型限制（默认命令策略空规则且可绕过、沙盒运行态凭证为明文），未公开内部实测延迟、吞吐或外部客户留存。
 
 ### 架构拆解与工程控制点（核验自一手文档与源码）
 
@@ -57,7 +57,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 - 对比本地桌面多 Agent 编排器（Conductor / Melty Labs）：Conductor 通过 macOS 本地 git worktree 与 APFS 写时复制解决单机多分支并行编码冲突（其云端版本 Conductor Cloud 已于 2026-11-20 随 Meta 收购关停）；QM 则将战线前移至团队持久化基础设施，以 Postgres + 云端 MicroVM/容器把个人助手与频道协作统一起来，但也因此引入云主机运维与凭证托管复杂度。
 - 对比单人常驻代理（OpenClaw / Hermes）与云端 MicroVM 原生厂商（E2B / Modal）：OpenClaw 面向单用户且在团队规模化托管时（YC 自身测试 50+ 实例）引发配置与权限碎片化；E2B 与 Modal 提供底层 150 ms 级 MicroVM/无服务器容器算力底座（E2B 亦直接为 QM 维护 qm-sandbox 与 qm-core 模板），而 QM 占据的是其上层的组织身份映射、预算网关与 Slack/Web 会话状态控制面。本工作台推断，当企业同时使用多家模型网关与多类沙盒供应商时，类似 QM 的轻量控制面与网关归因层将决定可审计性与成本上限，但其自身安全仍重度依赖底层容器强隔离与外部网络策略。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台核查认为，YC Labs 开源 QM 的产业信号不在于又推出一款聊天机器人前端，而在于验证了「50 人以上团队运行常驻 Agent 必须从单机本地工具转向 Postgres 状态层 + 按 Scope 隔离的持久化沙盒 + Portal 硬隔离审批墙」的工程收敛路径；但其 SECURITY.md 揭示的明文凭证、浏览器旁路与可绕过命令策略表明，开源多租户 Agent 框架目前仅适合组织内部受控团队自托管，尚不具备对外公开多租户安全边界（判断归属：本工作台基于 yc-software/qm 一手文档与源码）。
 

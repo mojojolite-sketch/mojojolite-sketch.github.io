@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：WHOOP 房颤通知 WARN 研究合作医疗中心
+- 定位与说明：WHOOP 房颤通知 WARN 研究合作医疗中心
 - 关联账号与官方入口：
   - University Portal（Yale School of Medicine）：[机构／作者主页](https://medicine.yale.edu/) · 登记对象 `digest-publisher-392dea0fa0b2f7a26faa114e` — WHOOP 房颤通知 WARN 研究合作医疗中心
 
@@ -30,7 +30,7 @@
   > ## Abstract Screening for atrial fibrillation (AF) in the general population may help identify individuals at risk, enabling further assessment of risk factors and institution of appropriate treatment. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

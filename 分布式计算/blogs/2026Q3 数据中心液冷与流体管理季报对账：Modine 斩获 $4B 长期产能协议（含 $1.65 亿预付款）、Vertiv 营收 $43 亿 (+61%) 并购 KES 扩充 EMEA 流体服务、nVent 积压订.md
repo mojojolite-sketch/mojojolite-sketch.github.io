@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "thermal_cooling_facility", "pattern_id": "direct_to
 
 [本地原件归档](../../../raw/896a63b3514afdbc8455f7a90a528c42f369224902f910d0382fcb5b0e3f746c) · 固定材料版本 `digest-material-896a63b3514afdbc8455f7a90a528c42f369224902f910d0382fcb5b0e3f746c@1` · [一手原站](https://investors.modine.com/news-releases/2026-11-q2-fy27-results)
 
-- ==核心结论/观点==：与本工作台此前深度拆解的 Ecolab（NYSE: ECL，39.25 亿美元并购 CoolIT 切入液冷 CDU） 和 Xylem（NYSE: XYL，超纯水与流体管网） 形成完整产业链闭环，美股三大温控与液冷设备龙头 Modine（NYSE: MOD）、Vertiv（NYSE: VRT） 与 nVent（NYSE: NVT） 最新披露的 2026Q3（及 FY27Q2）季报共同印证两大硬核趋势：① 单柜功率跃升（60–160kW+）引发超大规模云厂以「预付现金锁定多年产能」：Modine 数据中心板块单季暴增 +95% YoY 至 4.397 亿美元，并斩获直达 2029 年的 40 亿美元 Airedale 长期产能协议（LTA，含 1.65 亿美元现金预付款）；② 液冷竞争焦点从单一硬件制造转向「流体化学冲洗 + 现场调试验收（Commissioning）」全生命周期服务：Vertiv 在 26Q3 营收猛增 +61% YoY 至 43 亿美元（有机订单 +100% YoY）的同时，继收购北美 PurgeRite 后于 2026 年 9 月再并购英国 King Environmental Services（KES），与 Ecolab 形成正面交锋。
+- ==结论/观点==：与本工作台此前深度拆解的 Ecolab（NYSE: ECL，39.25 亿美元并购 CoolIT 切入液冷 CDU） 和 Xylem（NYSE: XYL，超纯水与流体管网） 形成完整产业链闭环，美股三大温控与液冷设备龙头 Modine（NYSE: MOD）、Vertiv（NYSE: VRT） 与 nVent（NYSE: NVT） 最新披露的 2026Q3（及 FY27Q2）季报共同印证两大硬核趋势：① 单柜功率跃升（60–160kW+）引发超大规模云厂以「预付现金锁定多年产能」：Modine 数据中心板块单季暴增 +95% YoY 至 4.397 亿美元，并斩获直达 2029 年的 40 亿美元 Airedale 长期产能协议（LTA，含 1.65 亿美元现金预付款）；② 液冷竞争焦点从单一硬件制造转向「流体化学冲洗 + 现场调试验收（Commissioning）」全生命周期服务：Vertiv 在 26Q3 营收猛增 +61% YoY 至 43 亿美元（有机订单 +100% YoY）的同时，继收购北美 PurgeRite 后于 2026 年 9 月再并购英国 King Environmental Services（KES），与 Ecolab 形成正面交锋。
 - 场景与利益相关标注：原始材料来自 Modine、Vertiv 与 nVent 官方 SEC 10-Q 季报及业绩发布公告；管理层在财报电话会中天然倾向于强调在手积压订单（Backlog）与长期框架协议（LTA）规模，需对其预付款约束力与毛利率兑现节奏进行财务原位复核。
 
-### 一、 美股三大液冷与流体管理龙头 2026Q3 核心经营指标对账与原位复核
+### 一、美股三大液冷与流体管理龙头 2026Q3 经营指标对账与原位复核
 
 | 公司与代码 | 最新财季口径 | 合并营收与同比增速 | 数据中心/液冷核心爆发指标 | 在手积压订单与长期产能协议（LTA） | 2026 关键并购与产能动作 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ stack_claims: [{"layer_id": "thermal_cooling_facility", "pattern_id": "direct_to
 | Vertiv Holdings (NYSE: VRT) | 2026Q3（截至 2026-09-30） | \$43.0 亿（+61% YoY） | 有机订单同比暴增 +100% YoY，高密液冷与供电整机柜同步放量 | 订单出货比（Book-to-Bill）持续高位，积压订单覆盖 2027 全年交付 | 继并购 CoolTera（CDU）与 PurgeRite（北美流体冲洗）后，2026-09 收购英国 KES 补齐欧洲液冷流体维护 |
 | nVent Electric (NYSE: NVT) | 2026Q3（截至 2026-09-30） | \$15.1 亿（+43.7% YoY） | 机柜级液冷歧管（Manifold）、机架 CDU 与高密配电高速增长 | 在手积压订单（Backlog）达 \$25 亿美元 | 扩建明尼苏达州 Blaine 16 万平方英尺液冷制造基地，推出面向下一代 GPU 机架的 800 VDC 架构 |
 
-### 二、 与 Ecolab (NYSE: ECL) / Xylem (NYSE: XYL) 的产业链交叉验证
+### 二、与 Ecolab (NYSE: ECL) / Xylem (NYSE: XYL) 的产业链交叉验证
 
 1. ✅ 物理机制复核：为什么 Vertiv 连续收购 PurgeRite 与英国 KES？印证「液冷最怕微米级生物膜与腐蚀堵死微通道」
    - 本工作台核查确认，Blackwell / Rubin 级 GPU 冷板微通道宽度仅数十至数百微米，安装调试阶段的焊渣颗粒、乙二醇/丙二醇冷却液降解酸化或微生物滋生会直接导致芯片局部过热烧毁；
@@ -45,7 +45,7 @@ stack_claims: [{"layer_id": "thermal_cooling_facility", "pattern_id": "direct_to
 2. ⚠️ 产能与预付款条款复核（本工作台推断）
    - 本工作台推断，超大规模云厂愿意向 Modine 直接支付 1.65 亿美元无息现金预付款以扩建不锈钢扩展冷水机组（Chillers）与橇装 CDU 产线，证明 2026–2028 年高密数据中心的热交换器与 CDU 组装产能仍是硬物理瓶颈；但需警惕 2028 年后四大厂商（Vertiv、Modine、nVent、Ecolab/CoolIT）扩产集中释放带来的标准化 CDU 价格战。
 
-### 核心观点
+### 观点
 - ==观点==：数据中心液冷的价值捕获正从单纯的「钣金/管路组装」向两端分化——前端锁定云厂数年 CapEx 的 定制化冷水机组 + 橇装 CDU 产能（Modine / Vertiv），以及后端高毛利、高粘性的 流体化学冲洗、调试验收与水质运维服务（Vertiv KES/PurgeRite vs. Ecolab CoolIT）。
 
 ---

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：JRSM Open 2017 锌含片与 Cochrane 2013 维C综述通讯作者单位
+- 定位与说明：JRSM Open 2017 锌含片与 Cochrane 2013 维C综述通讯作者单位
 - 关联账号与官方入口：
   - helsinki.fi（University of Helsinki）：[机构／作者主页](https://www.helsinki.fi/) · 登记对象 `digest-publisher-2d50c646f8fbfbd80d95f291` — JRSM Open 2017 锌含片与 Cochrane 2013 维C综述通讯作者单位
 
@@ -25,7 +25,7 @@
   > Title: Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《40岁后到底哪些补剂能真正抗衰 —— 第七篇：免疫与代谢篇》
 

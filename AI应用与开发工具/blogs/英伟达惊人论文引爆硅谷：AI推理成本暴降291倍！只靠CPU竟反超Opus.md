@@ -31,11 +31,11 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==CPU-ARC 是什么（核心定义）==：NVIDIA LPR Lab 提出的混合式系统级缓存（SLC）方法 [CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse](https://arxiv.org/abs/2611.09891)，将前沿大模型（Source 模型）的离线推理轨迹编译为以自然语言描述与示例检索绑定的 Python 语义函数（Semantic Functions）网络，把「求解搜索」与「方案执行」解耦；上线调用阶段仅依靠本地 CPU（向量检索或静态编译后的 O(1) Python 函数执行）与 1B 参数小模型（Target 模型）完成参数抽取及轻量语义子任务，填补传统单体 KV 缓存对改写脆弱与模块化蒸馏无法保障可验证执行之间的缺口。
+- ==CPU-ARC 是什么（定义）==：NVIDIA LPR Lab 提出的混合式系统级缓存（SLC）方法 [CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse](https://arxiv.org/abs/2611.09891)，将前沿大模型（Source 模型）的离线推理轨迹编译为以自然语言描述与示例检索绑定的 Python 语义函数（Semantic Functions）网络，把「求解搜索」与「方案执行」解耦；上线调用阶段仅依靠本地 CPU（向量检索或静态编译后的 O(1) Python 函数执行）与 1B 参数小模型（Target 模型）完成参数抽取及轻量语义子任务，填补传统单体 KV 缓存对改写脆弱与模块化蒸馏无法保障可验证执行之间的缺口。
 - 背景与归属：论文 [arXiv:2611.09891](https://arxiv.org/abs/2611.09891) 于 2026 年 11 月 6 日发布，作者为 NVIDIA Research 旗下 NVIDIA LPR Lab 的 Peter Belcak、Greg Heinrich、Saurav Muralidharan、Shizhe Diao 与 Pavlo Molchanov。该项目隶属于 Peter Belcak 与 Saurav Muralidharan 领衔的 [Project Moonshot: Local Frontier Intelligence (LFI)](https://research.nvidia.com/labs/lpr/lfi/) 长期研究计划，目标是打造售价低于 \$1,000、持续功耗约 40 瓦（美国家庭人均日均用电 10 kWh 的 10% 以下）、吞吐达 15 tokens/s 以上的端侧本地智能系统。工作区实体记录显示，NVIDIA LPR Lab 隶属 NVIDIA，同时 NVIDIA 与 Anthropic 存在 100 亿美元级投资关系（本文实验源模型与基线对照组采用 Anthropic 的 Claude Opus 4.5 与 Claude Haiku 4.5）。
-- 核心实证与边界：针对「结论是否属实及前提限制」，论文确有完整定量结果，但高度依赖严格前提。以开启 4,096 tokens 扩展思考的 Claude Opus 4.5 作为 Source 与 Builder，以微调后的 Llama 3.2 1B 作为 Target，配合约 300M 参数的 Embedding Gemma（768 维向量 + CPU FAISS 平面索引）在 8 项数学与科学基准评测中：缓存准确率（C Acc）在 7 项基准持平或高于 Source（S Acc），其中 AIME '25 从 83.3% 升至 93.3%、AIME '26 从 90.0% 升至 96.7%、SciBench 从 85.2% 升至 88.2%，仅 GSM8K 略低（98.0% 对 98.5%）；按 2026 年 3 月云 API 零售价折算，单次调用成本为 \$0.0004–\$0.0019/样本，较 Source 降低 16.3x–291.1x（AIME '25 最高达 291.1x）；在句法改写、参数替换与联合扰动下通过率为 90.8%–99.3%（除 AIME '25/'26 的 Fidelity 为 90.0% 外，其余 6 项超 98%，最高 100.0%）。关键前提与未披露缺口如下：
+- 实证与边界：针对「结论是否属实及前提限制」，论文确有完整定量结果，但高度依赖严格前提。以开启 4,096 tokens 扩展思考的 Claude Opus 4.5 作为 Source 与 Builder，以微调后的 Llama 3.2 1B 作为 Target，配合约 300M 参数的 Embedding Gemma（768 维向量 + CPU FAISS 平面索引）在 8 项数学与科学基准评测中：缓存准确率（C Acc）在 7 项基准持平或高于 Source（S Acc），其中 AIME '25 从 83.3% 升至 93.3%、AIME '26 从 90.0% 升至 96.7%、SciBench 从 85.2% 升至 88.2%，仅 GSM8K 略低（98.0% 对 98.5%）；按 2026 年 3 月云 API 零售价折算，单次调用成本为 \$0.0004–\$0.0019/样本，较 Source 降低 16.3x–291.1x（AIME '25 最高达 291.1x）；在句法改写、参数替换与联合扰动下通过率为 90.8%–99.3%（除 AIME '25/'26 的 Fidelity 为 90.0% 外，其余 6 项超 98%，最高 100.0%）。关键前提与未披露缺口如下：
   1. 离线构建成本高且强依赖前沿模型与黄金标签：单条缓存构建（Builder Cost）消耗 Source 单次成本的 12.1x–83.7x（\$0.8481–\$1.7781/样本，依赖 Prompt Caching 读取价降本），需约 13 次（AIME）至 90 次（GSM8K）同邻域重复调用方可回本；AIME 准确率高于 Opus 4.5 的原因在于 Builder 本身由 Opus 4.5 配合黄金标签与裁判委员会迭代修错，将原模型思路对、末步算错的样本固化为确定性 Python 代码。
   2. 1B 目标模型须经过同源合成数据微调：实验先以 Claude Haiku 4.5、Gemini 3.0 Flash Lite 与 GPT 5.4 Nano 验证可用性，再收集基准测试 20% 的真实调用日志，由 Claude Opus 4.5 合成扩增 10 倍数据后对 Llama 3.2 1B 做监督微调（SFT）。
   3. 缺少端侧 CPU 实测耗时与 40 瓦硬件验证：Table 2 成本按云端 API 单价（Llama 3.2 1B 输入 \$0.023/M、输出 \$0.194/M tokens）核算，复杂科学题如 GPQA Diamond 单次调用仍需消耗约 1.82 万输入 tokens 与合计超 6,600 输出 tokens，论文与 LFI 主页均未披露本地 CPU 端到端延迟及低于 \$1,000、40 瓦硬件的实测功耗与吞吐。
@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 > 口径与利益披露：本文全部事实与指标均来自 NVIDIA LPR Lab 的预印本 [arXiv:2611.09891](https://arxiv.org/abs/2611.09891) 及母项目主页 [Project Moonshot: LFI](https://research.nvidia.com/labs/lpr/lfi/)；研究团队隶属计算硬件与系统厂商 NVIDIA，其「以本地小模型 + 确定性代码替代云端大模型重复推理（neuralware）」主张契合端侧算力部署叙事，且所有成本对比均为基于 2026 年 3 月 API 零售价的口径折算，未包含端侧实机延迟实测。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 ![英伟达惊人论文引爆硅谷：AI推理成本暴降291倍！只靠CPU竟…：S Acc对比](assets/auto_be551686_bar.svg)
 
@@ -89,7 +89,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 | 可解释性与事后纠偏 | 完整文本可审计，但隐状态 KV 不可读 | 提供部分逻辑步骤洞见，难以在命中时锁定确定性结果 | 全代码存储并附带 `narrate()` 轨迹，支持人工或裁判异步审查纠错 |
 | 构建与运行成本结构 | 构建低廉、运行高内存/高带宽开销 | 构建与运行计算开销均较高 | 离线构建需 12.1x–83.7x 源成本；调用期降至 1/291.1–1/16.3，可在 13–90 次调用后回本 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，CPU-ARC 的工程本质是把传统「针对单条提示词的 KV 缓存」升级为「针对同构业务流程的 LLM 离线编译为代码（Trace-to-Code Compiler）」，其真正适用边界落在高频重复、强结构化、具备明确验证真值且调用次数远超 13–90 次回本阈值的企业 Agent 端点（如固定工单提取、合规核对、量化计算流水线），对于开放式创造或每轮工具环境剧烈变化的长程任务尚不适用；由于当前 291.1x 降本仅停留在云 API 零售价折算与单模型裁判测试阶段，只有当后续开源实现并在低于 \$1,000、40 瓦端侧硬件上跑出 GPQA 级别复杂负载的实测端到端延迟与真实多轮生产工具命中率时，Project Moonshot「本地取代云端日常执行」的路线才具备商业可迁移性。
 

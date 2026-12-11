@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Jacob Sansbury 创立的 AI 原生多人游戏共创平台官网
+- 定位与说明：Jacob Sansbury 创立的 AI 原生多人游戏共创平台官网
 - 关联账号与官方入口：
   - website（Spawn）：[机构／作者主页](https://spawn.co/) · 登记对象 `digest-publisher-9dd83a1b4742b193274a5ab3` — Jacob Sansbury 创立的 AI 原生多人游戏共创平台官网
 
@@ -27,7 +27,7 @@ Spawn（官网 spawn.co）是由连续创业者 Jacob Sansbury 创立的浏览�
   > The Tome API reference is read by section: the docs door with ?section=\<heading\> answers that one section in tomeApi with every heading in sections; with no section named it answers the opening and the headings. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

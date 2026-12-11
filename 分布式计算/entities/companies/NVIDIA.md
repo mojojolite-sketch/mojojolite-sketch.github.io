@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：
   - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
 
@@ -145,7 +145,7 @@
 > 11 月，Gerard Williams III 在 Bloomberg 的访谈里回忆，离开苹果后第一次做芯片公司，他发现工程图纸之外还有一长串事要做：融资、签芯片设计软件协议、招人，再让不同专业的工程师围绕同一款产品工作。2019 年，他离开苹果创办 Nuvia；不到两年后，高通宣布以约 14 亿美元收购这家公司。如今，Williams 又在搭一支芯片团队，这次的目标是为 AI 数据中心做通用 CPU。
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：The Pragmatic Engineer 创始人兼播客主持人
+- 定位与说明：The Pragmatic Engineer 创始人兼播客主持人
 - 关联账号与官方入口：
   - YouTube（Gergely Orosz）：[账号主页](https://www.youtube.com/@pragmaticengineer) · 登记对象 `digest-publisher-c334b959489c7e11e329fa53` — The Pragmatic Engineer 创始人兼播客主持人
 
@@ -35,7 +35,7 @@
   > Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

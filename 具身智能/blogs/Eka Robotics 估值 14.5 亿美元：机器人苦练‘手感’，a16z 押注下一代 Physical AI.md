@@ -26,15 +26,15 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 [本地原件归档](../../../raw/d535506b9883b2f01e9ef759c05fdf2cd64fb5fee0fe9ee01cb64b6c85e4419d) · 固定材料版本 `digest-material-d535506b9883b2f01e9ef759c05fdf2cd64fb5fee0fe9ee01cb64b6c85e4419d@1` · [一手原站](https://www.ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Eka Robotics 与 Vision-Force-Action (VFA) 是什么（核心定义）==：Eka Robotics 是一家专注于通用物理操作（dexterous manipulation）的具身智能公司，通过将视觉感知与机械手接触力反馈耦合的 Vision-Force-Action（VFA）软硬协同模型，结合物理仿真中的大规模强化学习（Reinforcement Learning），解决制造业、电子装配、物流与食品加工中兼顾高速度与跨任务泛化的灵巧操作缺口。
 - 背景与归属：本篇拆解基于 2026-10-20 发布的两份一手文本——[a16z 官方投资备忘录《Investing in Eka Robotics》](https://www.a16z.news/p/investing-in-eka-robotics)（作者为 Andreessen Horowitz General Partner Raghu Raghuram 与 Partner Yoko Li）与[Eka Robotics 官方公告《Eka Robotics Raises \$150M to Build Superhuman Intelligence for the Physical World》](https://www.ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world)。公司由 MIT CSAIL Improbable AI Lab 创始人 Pulkit Agrawal 与前 Berkeley Soft Actor-Critic (SAC) 算法共同提出者、前 Google DeepMind 研究员 Tuomas Haarnoja 联合创立，团队汇聚了来自 MIT、Berkeley、DeepMind、Boston Dynamics、Microsoft、CMU、UPenn、Harvard、Northeastern、Caltech 与 Oxford 的研发人员；\$150M A 轮融资由 Andreessen Horowitz (a16z) 与 FMR LLC（Fidelity Investments 母公司）旗下风投基金 F-Prime 联合领投，种子轮领投方 Obvious Ventures（Partner Kahini Shah）与 E14 Fund（Founding Managing Partner Habib Haddad）继续跟投，其他参投方包括 MFV Partners、Bison Ventures、Glasswing Ventures、Fine Structure Ventures（Managing Director Shyam Kamadolli）、Samsung Next 及多家 Fortune-500 产业战略方。
-- 核心实证与边界：实测基线方面，两份一手文本披露 Eka Robotics 在实验室料箱分拣与导入（induction and bin-picking）测试中，面对训练集分布外（out-of-distribution）多类物体时操作速度最高达 1,500 次/小时（1,500 operations/picks per hour），约为人类基线（约 600 次/小时）的 2.5 倍，同一系统并演示了拧灯泡（screwing in a light bulb）、电线与连接器插接（inserting wires / connectors），以及处理草莓/树莓等易碎品和光滑工业零件的能力；Eka 公告亦引述 WIRED（2026-04-29）对其早期模型机械爪的评价（称其接近物理世界的 ChatGPT 时刻）。实证边界与未披露缺口包括：① 产线耐力尚待验证——a16z 备忘录与 Eka 公告均明确指出将实验室速度转化为完整工业生产班次（full production shifts）中的持续可靠表现是下一阶段核心测试，目前未公开连续多班次无故障稼动率（uptime）、报错率与跨 SKU 换型集成工时；② 实验分母与硬件细节缺口——官方未披露 1,500 次/小时测试所覆盖的物体 SKU 数量分母、单次成功率与测试负载上限、失败恢复耗时占比，以及定制力感知机械手的传感模态构成与量产 BOM 成本拆分；③ 估值与早期轮次披露边界——两份一手全文均未披露投后估值、前期种子轮融资金额及 SEC Form D 备案（仅 Eka 博客底部延伸阅读栏附有一条标题提及 \$1.45B 估值的 TechCrunch 2026-10-20 报道链接，该第三方全文未在一手材料中归档核验）。
+- 实证与边界：实测基线方面，两份一手文本披露 Eka Robotics 在实验室料箱分拣与导入（induction and bin-picking）测试中，面对训练集分布外（out-of-distribution）多类物体时操作速度最高达 1,500 次/小时（1,500 operations/picks per hour），约为人类基线（约 600 次/小时）的 2.5 倍，同一系统并演示了拧灯泡（screwing in a light bulb）、电线与连接器插接（inserting wires / connectors），以及处理草莓/树莓等易碎品和光滑工业零件的能力；Eka 公告亦引述 WIRED（2026-04-29）对其早期模型机械爪的评价（称其接近物理世界的 ChatGPT 时刻）。实证边界与未披露缺口包括：① 产线耐力尚待验证——a16z 备忘录与 Eka 公告均明确指出将实验室速度转化为完整工业生产班次（full production shifts）中的持续可靠表现是下一阶段核心测试，目前未公开连续多班次无故障稼动率（uptime）、报错率与跨 SKU 换型集成工时；② 实验分母与硬件细节缺口——官方未披露 1,500 次/小时测试所覆盖的物体 SKU 数量分母、单次成功率与测试负载上限、失败恢复耗时占比，以及定制力感知机械手的传感模态构成与量产 BOM 成本拆分；③ 估值与早期轮次披露边界——两份一手全文均未披露投后估值、前期种子轮融资金额及 SEC Form D 备案（仅 Eka 博客底部延伸阅读栏附有一条标题提及 \$1.45B 估值的 TechCrunch 2026-10-20 报道链接，该第三方全文未在一手材料中归档核验）。
 
 > 口径与利益披露：上述两份一手材料分别发布于本轮领投机构 a16z 通讯平台（文末声明仅作信息参考、不构成投资或法律建议）及融资方 Eka Robotics 官网博客（内含多家既有股东与本轮投资人引语），均服务于 A 轮融资官宣、客户拓展与人才招募，存在明确商业激励；性能数据均属公司实验室受控测试自述口径，尚未附带第三方客户现场验收报告。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 现实变异性与「通用性—性能」剪刀差（Generality-Performance Gap）
 
@@ -68,7 +68,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 | 速度与泛化表现 | 高速高稼动率，但跨 SKU 通用性极低 | 具备一定跨物体泛化，但商用节拍与精度不足 | 实验室分布外分拣达 1,500 次/小时（2.5 倍人工），产线班次待验 |
 | 主要工程卡点 | 长尾与多品种工序无法摊销集成成本 | 接触后卡滞/打滑仅靠视觉难实时纠偏 | 接触动力学 sim-to-real 误差与连续生产班次稼动率 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Eka Robotics 的核心工程命题在于用「视觉-力觉耦合输入 + 简化硬件协同 + 物理仿真强化学习」同时避开人类遥操示范的产能瓶颈与高自由度仿人五指手的硬件复杂度成本；其实验室 1,500 次/小时（2.5 倍人工）分布外分拣成绩已初步证明 sim-to-real 在短时节拍上的可行性，但在官方补充传感模态与 BOM 拆分、连续多班次无故障稼动率及客户现场验收数据前，该路线仍处于从实验室高吞吐样机向工业级产线可靠性跨越的早期验证阶段。
 

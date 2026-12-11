@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：日本主要企业信用调查与倒产统计一手机构（TSR）
+- 定位与说明：日本主要企业信用调查与倒产统计一手机构（TSR）
 - 关联账号与官方入口：
   - Official Site（Tokyo Shoko Research）：[机构／作者主页](https://www.tsr-net.co.jp/) · 登记对象 `digest-publisher-6a253f8529ba5e3684f3c6fd` — 日本主要企业信用调查与倒产统计一手机构（TSR）
 
@@ -36,7 +36,7 @@
   > 采集说明：沙箱无直连外网权限，本文件为基于 search\_web 多次检索核验汇总的官方公开数据摘要（TSR 原始网页全文 HTML 暂未本地归档）。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

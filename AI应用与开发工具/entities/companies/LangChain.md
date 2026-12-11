@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：LangChain 官方 YouTube 频道 LangChain 官网
+- 定位与说明：LangChain 官方 YouTube 频道 LangChain 官网
 - 关联账号与官方入口：
   - web（LangChain）：[机构／作者主页](https://www.langchain.com/) · 登记对象 `digest-publisher-43e98c38a6c67f47395ec5af` — LangChain 官网
   - youtube（LangChain）：[账号主页](https://www.youtube.com/@LangChain) · 登记对象 `digest-publisher-5bbbb8003c2841113f8418bd` — LangChain 官方 YouTube 频道
@@ -34,7 +34,7 @@ LangChain 是专注于 AI Agent 开发框架与可观测工程平台的软件公
   > Would you notice if your agent got worse in production? Tell us in our annual survey for the chance to win LangChain swag. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

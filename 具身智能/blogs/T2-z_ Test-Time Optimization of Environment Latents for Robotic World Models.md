@@ -26,10 +26,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/c747f26053ff694fcd3d53d78a77edd189da0310b7d52ccf7c0de9daac0fc6e3) · 固定材料版本 `digest-material-c747f26053ff694fcd3d53d78a77edd189da0310b7d52ccf7c0de9daac0fc6e3@1` · [一手原站](https://arxiv.org/abs/2610.22364v1)
 
-### 核心定义、背景归属与实证边界
-- ==T2-z（核心定义）==：由 Stanford University、CMU、Toyota Research Institute（TRI）与 University of Southern California（USC）联合提出的一种面向机器人动作条件世界模型（Robotic World Models）的==测试时环境潜变量优化（Test-Time Optimization of Environment Latents）框架==（论文摘要亦写作 T2-Z）。该框架在基于 Wan2.2-TI2V-5B 与 Boundless World Model（BWM）的视频扩散世界模型中引入无监督 32 维可学习环境潜变量 z_e，通过「固定潜变量训练共享动力学」与「冻结世界模型反向优化潜变量」的慢-快交替流匹配训练，使模型在测试时冻结主干权重，仅借助 1 至 2 条交互轨迹进行 40 步梯度优化即可自适应未知物理属性（摩擦、质量、重力、弹簧锁刚度）及人工交互规则。
+### 定义、背景归属与实证边界
+- ==T2-z（定义）==：由 Stanford University、CMU、Toyota Research Institute（TRI）与 University of Southern California（USC）联合提出的一种面向机器人动作条件世界模型（Robotic World Models）的==测试时环境潜变量优化（Test-Time Optimization of Environment Latents）框架==（论文摘要亦写作 T2-Z）。该框架在基于 Wan2.2-TI2V-5B 与 Boundless World Model（BWM）的视频扩散世界模型中引入无监督 32 维可学习环境潜变量 z_e，通过「固定潜变量训练共享动力学」与「冻结世界模型反向优化潜变量」的慢-快交替流匹配训练，使模型在测试时冻结主干权重，仅借助 1 至 2 条交互轨迹进行 40 步梯度优化即可自适应未知物理属性（摩擦、质量、重力、弹簧锁刚度）及人工交互规则。
 - 背景与归属：本论文发布于 arXiv（Robotics cs.RO、Artificial Intelligence cs.AI、Computer Vision and Pattern Recognition cs.CV，DOI:10.48550/arXiv.2610.22364，v1 提交于 2026-10-15），共同一作为 Chenyuan Zhou（上海交通大学 ACM 班、Stanford CS 实习生）与 Yining Hong（Stanford CS 博士后），共同二作为 Huang Huang、Yunfan Jiang 与 Wenlong Huang，指导作者包括 David Held、Vitor Campagnolo Guizilini（TRI）、Yue Wang（USC）、Li Fei-Fei、Jiajun Wu、Leonidas Guibas 与 Yejin Choi，代码（GitHub，Apache-2.0）与数据集（Hugging Face）均已开源。==场景与利益披露==：本研究属于学术机构与企业研究院（TRI）联合产出的基础算法预印本（CC BY 4.0），研究团队本身也是方法提出方与评测数据集构建方；实验任务以自定义单臂桌面操作为主，尚未经过独立第三方闭环产线或双臂长程基准的复核，存在任务设计偏向展示隐藏物理参数辨识增益的固有视角局限。
-- 核心实证与边界：跨 7 项仿真设置与 4 项真机机器人任务（共 11 项任务），T2-z 将目标物理预测误差均值由 15.20 降至 7.00，动作选择成功率由 33.73% 提升至 72.96%（仿真均值误差由 12.86 降至 4.80、成功率由 37.9% 升至 74.2%；真机均值误差由 19.30 降至 10.85 像素、最终帧误差由 38.24 降至 16.66 像素、成功率由 26.47% 升至 70.80%）。实证边界体现在三方面：其一，测试时需先执行 1 至 2 条随机动作探测轨迹并耗时约 18.09 秒（单张 NVIDIA H200 GPU）完成潜变量优化，难以直接用于毫秒级高频实时力控；其二，全部分支实验均基于 Franka Panda 固定单视角 RGB（仿真 224x224、真机 Intel RealSense D435i 640x480）与 14 通道动作空间，未验证跨本体迁移与安全探测约束；其三，在真机 Soft Pull 等形变任务上，T2-z 的视觉感知距离（LPIPS 0.07580）与平均像素误差（18.71）略逊于部分基线，仅终态误差与动作成功率（81.82%）占优。
+- 实证与边界：跨 7 项仿真设置与 4 项真机机器人任务（共 11 项任务），T2-z 将目标物理预测误差均值由 15.20 降至 7.00，动作选择成功率由 33.73% 提升至 72.96%（仿真均值误差由 12.86 降至 4.80、成功率由 37.9% 升至 74.2%；真机均值误差由 19.30 降至 10.85 像素、最终帧误差由 38.24 降至 16.66 像素、成功率由 26.47% 升至 70.80%）。实证边界体现在三方面：其一，测试时需先执行 1 至 2 条随机动作探测轨迹并耗时约 18.09 秒（单张 NVIDIA H200 GPU）完成潜变量优化，难以直接用于毫秒级高频实时力控；其二，全部分支实验均基于 Franka Panda 固定单视角 RGB（仿真 224x224、真机 Intel RealSense D435i 640x480）与 14 通道动作空间，未验证跨本体迁移与安全探测约束；其三，在真机 Soft Pull 等形变任务上，T2-z 的视觉感知距离（LPIPS 0.07580）与平均像素误差（18.71）略逊于部分基线，仅终态误差与动作成功率（81.82%）占优。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: T2-Z for Test-Time Environment Latent Optimization. (a) Given the same obse…](assets/auto_pdf_c747f260_fig1.webp)
@@ -76,7 +76,7 @@ T2-z 将环境辨识转化为「生成即推断（Analysis by Synthesis）」的
 - ==本工作台核查==：第一，论文摘要披露的跨 11 项任务总均分（物体预测误差 15.20 -> 7.00，动作成功率 33.73% -> 72.96%）与表 1 仿真 7 项均值（12.8575 -> 4.7971；37.9% -> 74.2%）及真机 4 项均值（19.30 -> 10.85；26.47% -> 70.80%）按任务数加权完全吻合，无样本量或分母选择偏差。第二，Soft Pull 任务证明感知相似度（LPIPS/PSNR）与物理决策有效性（动作成功率）存在背离，评价具身世界模型时需将下游闭环动作成功率置于纯像素画质指标之前。第三，尽管 18.09 秒的单卡推理已明显压缩了适配器微调开销，但仍属先试探再规划的慢速外环开销，尚未解决危险环境下的无损伤探测问题。第四，核查 arXiv:2610.22364v1 原始发布页元数据与开放基础设施状态：该预印本由 DataCite 签发 DOI，支持 PDF、实验性 HTML、TeX Source、Audio Summary 与 BibTeX 引用导出，页面公式渲染依赖 MathJax；其页面集成的 Bibliographic and Citation Tools 及 arXivLabs 生态连接器（含 Bibliographic Explorer、Connected Papers、Litmaps、scite.ai、SciX、Google Scholar、Semantic Scholar、alphaXiv、Links to Code Toggle 对应的 CatalyzeX、DagsHub、GotitPub、Hugging Face Spaces、ScienceCast、Replicate、TXYZ.AI、Influence Flower 与 CORE Recommender）已提供标准文献与代码发现入口，而官方完整训练推理代码及数据权重主要托管于 GitHub 仓库与 Hugging Face 页面，第三方在线演示平台暂未见独立托管实例。
 - ==本工作台推断==：结合论文二作 Yunfan Jiang（Stanford SVL / NVIDIA GEAR Lab）团队近期在仿真数采与策略泛化方向的技术布局，T2-z 的核心行业价值在于验证了「无需预定义物理参数表、仅靠 32 维低维上下文向量的测试时梯度对齐」即可让通用视频世界模型充当自适应物理仿真器；未来若将该测试时环境潜变量作为快慢分层策略（VLA + WAM）的上下文输入，有望在不重训大模型权重的前提下显著提升机器人跨材质、跨刚度工位的首日部署泛化效率。
 
-### 核心观点
+### 观点
 - ==观点==：T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级 LoRA/TTT 微调更具交互效率与物理表征保真度，但其 18.09 秒单轨迹适应延迟与随机动作探测前置条件决定了该路径目前更适合低频高层规划推演，距离工业高频闭环控制仍有工程距离。
 
 ---

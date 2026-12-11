@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/1a952196f48588f1d82c4f6b5a763a96d51eab758e87afc410e9e41c24a715bb) · 固定材料版本 `digest-material-1a952196f48588f1d82c4f6b5a763a96d51eab758e87afc410e9e41c24a715bb@1` · [一手原站](https://www.youtube.com/watch?v=rz5eV70xtvM) · [触发线索（罗博脉动 RoboVibe）](https://mp.weixin.qq.com/s/CRSbVewI4-pj5y-Cg-634A)
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：SimToolReal、Play2Perfect 与 EigenDEXplore 是斯坦福大学 Jeannette Bohg 团队针对 22 自由度多指灵巧手与 7 自由度机械臂构建的仿真到现实强化学习控制体系，通过物体 6-DoF 目标位姿统一表述、玩耍预训练叠加稀疏奖励精密微调及人手 PCA 协同探索偏置，解决灵巧手遥操作采集难与固定抓取无法手内重定向的吞吐量瓶颈。
+- ==定义==：SimToolReal、Play2Perfect 与 EigenDEXplore 是斯坦福大学 Jeannette Bohg 团队针对 22 自由度多指灵巧手与 7 自由度机械臂构建的仿真到现实强化学习控制体系，通过物体 6-DoF 目标位姿统一表述、玩耍预训练叠加稀疏奖励精密微调及人手 PCA 协同探索偏置，解决灵巧手遥操作采集难与固定抓取无法手内重定向的吞吐量瓶颈。
 - 背景与归属：演讲者 Jeannette Bohg 为斯坦福大学（Stanford University）计算机科学系副教授（IPRL 实验室负责人，KTH 博士，曾任马普所研究组负责人，获 2019 IEEE RAS 青年研究者奖、2020 RSS 青年研究者奖与 2023 斯隆研究奖），同时担任 Meta FAIR 世界建模团队技术负责人（Tech Lead）；本讲座于 2026-12-03 在 [Montreal Robotics 研讨会](https://montrealrobotics.ca/robotlearningseries/)发表（完整录像见 [YouTube](https://www.youtube.com/watch?v=rz5eV70xtvM)），技术主线对应三篇公开发表的一手论文：[SimToolReal（arXiv:2602.16863，RSS 2026）](https://arxiv.org/abs/2602.16863)、[Play2Perfect（arXiv:2606.26428）](https://arxiv.org/abs/2606.26428) 与 [EigenDEXplore（arXiv:2610.07681）](https://arxiv.org/abs/2610.07681)。
-- 核心实证与边界：定量实验结果显示，（1）SimToolReal 在仿真 1200 亿环境步后，于 120 次真机零样本评测（6 类工具、12 个实例、24 项任务）中超越固定抓取与运动学重定向基线 37%，并持平专用 RL 策略；（2）Play2Perfect 用 1000 个物体与 1 cm 容差完成玩耍预训练后微调 2 至 5 小时（4.1 小时），样本效率较从零训练稠密奖励（135 小时）提高约 33 倍（从零稀疏奖励训练 24 小时仍为 0%），在 0.5 mm 间隙插装达 60% 成功率、长程多部件装配与旋拧超 50%、外力扰动下保持超 80% 成功率；（3）EigenDEXplore 用 9 个 PCA 主方向覆盖 90% 人手方差引导探索，在相同迭代步下将真实工具任务平均进度由 32% 升至 82%，已跨 6 种手（含 Allegro、Sharpa、无极手 Wuji Hand）与 Isaac Lab / MJLab 仿真器验证。实验边界包括：（1）部署强依赖 30 Hz 或 60 Hz 外部 FoundationPose 视觉位姿跟踪与 SAM 分割，SimToolReal 失败构成中位姿跟踪失败占 44%、物体跌落占 35%、旋转未完成占 18%、抓取失败占 4%（原图合计 101%），Play2Perfect 被迫将微零件放大为彩色 3D 打印件以维持视觉跟踪；（2）价值 80,000 美元（8 万美元）的机械手虽装配触觉传感器，三项主实验均未接入触觉反馈；（3）Play2Perfect 微调后退化为任务专用策略且演示切换由人工硬编码，形状泛化、杂乱桌面（如 EPIC-KITCHENS）与可变形物体尚未解决，演讲末尾提及的视觉 DAgger 蒸馏+RL 微调与低维世界模型工作当时仍待投稿。
+- 实证与边界：定量实验结果显示，（1）SimToolReal 在仿真 1200 亿环境步后，于 120 次真机零样本评测（6 类工具、12 个实例、24 项任务）中超越固定抓取与运动学重定向基线 37%，并持平专用 RL 策略；（2）Play2Perfect 用 1000 个物体与 1 cm 容差完成玩耍预训练后微调 2 至 5 小时（4.1 小时），样本效率较从零训练稠密奖励（135 小时）提高约 33 倍（从零稀疏奖励训练 24 小时仍为 0%），在 0.5 mm 间隙插装达 60% 成功率、长程多部件装配与旋拧超 50%、外力扰动下保持超 80% 成功率；（3）EigenDEXplore 用 9 个 PCA 主方向覆盖 90% 人手方差引导探索，在相同迭代步下将真实工具任务平均进度由 32% 升至 82%，已跨 6 种手（含 Allegro、Sharpa、无极手 Wuji Hand）与 Isaac Lab / MJLab 仿真器验证。实验边界包括：（1）部署强依赖 30 Hz 或 60 Hz 外部 FoundationPose 视觉位姿跟踪与 SAM 分割，SimToolReal 失败构成中位姿跟踪失败占 44%、物体跌落占 35%、旋转未完成占 18%、抓取失败占 4%（原图合计 101%），Play2Perfect 被迫将微零件放大为彩色 3D 打印件以维持视觉跟踪；（2）价值 80,000 美元（8 万美元）的机械手虽装配触觉传感器，三项主实验均未接入触觉反馈；（3）Play2Perfect 微调后退化为任务专用策略且演示切换由人工硬编码，形状泛化、杂乱桌面（如 EPIC-KITCHENS）与可变形物体尚未解决，演讲末尾提及的视觉 DAgger 蒸馏+RL 微调与低维世界模型工作当时仍待投稿。
 
 > 口径与利益披露：Jeannette Bohg 在学术讲座现场明确以基础研究视角阐述仿人多指手的高自由度控制难题（现场亦提及不认为机器人手必须仿人形态，并半开玩笑质疑只依赖云端思考或强制仿人形的路线，同时为 Meta FAIR AIM 项目招收学生），实验全部依托高校自研仿真器与有限实验室样件完成，未涉及商业化产线 MTBF、传感器耐用度或硬件量产成本披露。
 
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.8 · Fig. 8: Ablation of RL Training Components. We compare the training reward across env…](assets/auto_pdf_1a952196_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 为何两指夹爪已足够强，仍要多指灵巧手：吞吐量与可控子空间
 - 两指夹爪的能力上界：讲座引用 Generalist 双臂与 DeepMind 在 ICRA 展示的齿轮皮带装配视频指出，简单两指夹爪在无触觉感知下也能完成相当精细的操作。
@@ -54,7 +54,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 可控子空间机理：引用 Yao、Sternad 与 Billard（2020《生物控制论》、2021《神经生理学杂志》）关于瑞士钟表匠的研究——初学者须双手扶稳微型螺丝刀，而 2–3 年熟手只用单手小指抵住工具，利用手指接触建立与解除构建出更易控制的低维稳定子空间，降低对另一只手的依赖。
 
 #### 2. SimToolReal：以物体目标位姿取代人手模仿的单一通用策略
-- 核心抽象：跳过痛点极高的遥操作与容易丢失接触力信息的运动学重定向，在仿真里随机生成几何基元工具和随机 6-DoF 目标位姿，以「物体到达目标位姿」作为唯一奖励信号，让策略自行摸索手指接触方式。
+- 抽象：跳过痛点极高的遥操作与容易丢失接触力信息的运动学重定向，在仿真里随机生成几何基元工具和随机 6-DoF 目标位姿，以「物体到达目标位姿」作为唯一奖励信号，让策略自行摸索手指接触方式。
 - 网络与控制流：输入为本体感知、物体当前位姿、目标位姿序列（推理时由人类演示视频通过 SAM 与 FoundationPose 提取）及把手可供性边界框（避免握住刷毛），送入轻量 LSTM 网络以 60 Hz 实时输出 22+7 关节目标位置；仿真训练通过感知噪声、延迟随机化与物理参数域随机化实现零样本迁移，但也伴随随机策略特有的微抖动。
 
 #### 3. Play2Perfect：先玩耍再微调精密装配的四项消融规律
@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | EigenDEXplore (arXiv:2610) | 9 维人手 PCA 主方向（90% 方差）作探索噪声偏置；完整 22+7 DoF 输出 | 大幅减少 RL 与轨迹优化迭代步数，兼容 6 种手与双仿真器 | 真实工具任务相同迭代下平均进度由 32% 升至 82% | 仍依赖状态观测/仿真环境，未覆盖杂乱环境与可变形物 |
 | 视觉蒸馏与低维世界模型（待投稿） | 外部/腕部 RGB + VLM 语言转奖励；毫秒级低维状态未来预测 | DAgger 蒸馏 + 关键失败状态重置视觉 RL 微调 | 真机完成扫入簸箕等环境交互与毫秒级重规划 | 论文尚未正式公开消融；可变形物仿真差距仍大 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Jeannette Bohg 团队用 SimToolReal、Play2Perfect 与 EigenDEXplore 三项递进工作证明了「物体中心目标抽象 + 玩耍预训练 + 保留全维自由度的结构化人手先验探索」已能跑通 22+7 自由度灵巧手在 60 Hz 下的零样本手内重定向与 0.5 mm 精密装配，使灵巧手从只能抓取演示真正跨入高吞吐工具操作门槛；但该路线的真实瓶颈正集中于手内遮挡导致的纯视觉位姿跟踪崩塌（44% 失败占比与被迫放大零件尺寸），未来灵巧手超越两指夹爪的决胜点在于以端侧高频触觉传感及视觉-触觉闭环策略替代对外部 6-DoF 位姿跟踪器的依赖。
 

@@ -31,11 +31,11 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
-- ==核心定义==：一篇围绕 2026 年下半年 Minecraft 社区「用大模型将 Java 模块或完整客户端重写为 C++/Rust」风潮的毒舌技术长文，以 CoreSwap（区块生成原生重写 Mod）与 Horizon（Minecraft 26.3 纯 Rust 重写版）为靶子，剖析「唯语言论」性能迷信、跨边界序列化反模式与 JVM 即时编译（JIT）在碎片化游戏逻辑中的结构性优势。
+- ==定义==：一篇围绕 2026 年下半年 Minecraft 社区「用大模型将 Java 模块或完整客户端重写为 C++/Rust」风潮的毒舌技术长文，以 CoreSwap（区块生成原生重写 Mod）与 Horizon（Minecraft 26.3 纯 Rust 重写版）为靶子，剖析「唯语言论」性能迷信、跨边界序列化反模式与 JVM 即时编译（JIT）在碎片化游戏逻辑中的结构性优势。
 - 背景与归属：原文由独立开发者与逆向工程师 cubk（GitHub @cubk1）于 2026-11-27 发布于个人站点 cubk.cn（阅读量 2,525 次），经开发者 tuxzz 指正 C/Fortran 示例后于文中增补勘误；2026-12-09 由 @Pisone_eroVer 在 X 平台截图转发后走红（单条推文 237,847 次浏览、1,321 次点赞、110 次转发、544 次收藏）。文章点名解剖的两个开源项目分别为 unknowbug 维护的 CoreSwap（GitHub 28 stars）与 Ludovic Marie 发起的 Horizon（horizon-rust/horizon，GitHub 11,938 stars）。
-- 核心实证与边界：核查一手仓库可知，CoreSwap 早期在 B 站宣发声称「C++ 重写带来 10-20 倍性能提升」，而其 2026-08-30 改写为 Rust 后的 v1.0.28 README 实测显示，在 16,129 个区块全量预生成测试中耗时由原版 Java 的 190 秒降至 151 秒（约 1.26 倍），4,225 区块由 47-50 秒降至 36-38 秒（约 1.3 倍）；Horizon 官方宣称在 Ryzen 7 9800X3D 与 RTX 5080 环境下比 Java + Sodium + Lithium + FerriteCore 组合高出 38% 帧率、启动快 3.5 倍，但 cubk 在「天坑乱斗」挂机场景下的实测图显示 Horizon（Vulkan）帧率低于 Fabric 26.3 + Sodium JIT（Vulkan）。当前 X 原推下的 56 条回复与 24 条引用帖及 B 站早期视频受平台登录与媒体流限制未能抓取全文，已在缺口中标注 unavailable。
+- 实证与边界：核查一手仓库可知，CoreSwap 早期在 B 站宣发声称「C++ 重写带来 10-20 倍性能提升」，而其 2026-08-30 改写为 Rust 后的 v1.0.28 README 实测显示，在 16,129 个区块全量预生成测试中耗时由原版 Java 的 190 秒降至 151 秒（约 1.26 倍），4,225 区块由 47-50 秒降至 36-38 秒（约 1.3 倍）；Horizon 官方宣称在 Ryzen 7 9800X3D 与 RTX 5080 环境下比 Java + Sodium + Lithium + FerriteCore 组合高出 38% 帧率、启动快 3.5 倍，但 cubk 在「天坑乱斗」挂机场景下的实测图显示 Horizon（Vulkan）帧率低于 Fabric 26.3 + Sodium JIT（Vulkan）。当前 X 原推下的 56 条回复与 24 条引用帖及 B 站早期视频受平台登录与媒体流限制未能抓取全文，已在缺口中标注 unavailable。
 
 ### 一、事件前言后语：从 CoreSwap 炒作到 Horizon 走红的重写链条
 
@@ -73,7 +73,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 | Mod 生态兼容 | 完整兼容现有 Java .jar 模组与整合包 | 保留 Java 层但频发反射失效与自定义维度破损 | 不兼容 Java .jar Mod，需使用独立 Rust Mod API |
 | 暴露的核心痛点 | 内存占用较高、原生平台能力依赖 LWJGL | 磁盘 JSON 传参、MB 级 int[][] 跨 JNI 拷贝、崩溃/兼容 Issue 多 | 脱离既有大型整合包生态，重投入复刻原版长尾行为 |
 
-### 核心观点
+### 观点
 
 - ==观点==：cubk 与本工作台核查认为，当大语言模型把「跨语言重写代码」的边际生成成本压至接近零时，工程瓶颈会从语法翻译转移到运行时内存模型、跨边界序列化税与存量生态兼容性上；在 Minecraft 这类由十年期 Java Mod 生态与 HotSpot JIT 共同定义的复杂系统中，脱离核心生态盲目用 LLM 批产 Rust/C++ 重写，往往只能把原本可由 JIT 内联优化的逻辑换成高维护成本的胶水代码，而难以带来真实用户体验的量级跃迁。
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -25,7 +25,7 @@
 > Today, investment is surging: in 2025, robotics and physical AI startups raised roughly \$28B, double the year before, and funding for humanoid robotics alone roughly quadrupled to over \$6B. Medical and healthcare robotics drew just 7% of the total, less than a third of what humanoids attracted.
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

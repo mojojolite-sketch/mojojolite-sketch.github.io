@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：论文第一作者（Stanford University），负责模型训练与真机实验。
+- 定位与说明：论文第一作者（Stanford University），负责模型训练与真机实验。
 - 关联账号与官方入口：
   - arXiv（Zhanyi Sun）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhanyi) · 登记对象 `digest-publisher-ee7181e87f40f96bb3e5b107` — 论文第一作者（Stanford University），负责模型训练与真机实验。
 
@@ -37,7 +37,7 @@
   > In modern robot learning, generative robot policies are first pretrained through su- pervised learning from demonstrations, then refined through reinforcement learn- ing, supervised finetuning, or other forms of posttraining. — PDF p.1
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

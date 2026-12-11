@@ -31,15 +31,15 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "cow_storage_fork", "
 
 ## 针对性追查与回应
 
-### 核心定义、背景归属与实证边界
+### 定义、背景归属与实证边界
 
 - ==Tigris Data 与 DBX Agent Cloud 是什么（核心定义）==：Tigris Data（t3.storage.dev）是面向多云 AI-native 负载的全球分布式 S3 兼容对象存储平台（S3-compatible Object Storage），通过 FoundationDB 有序键值元数据引擎、极小对象内联/键合并（key coalescing）与 LSM-backed 磁盘缓存，以及基于不可变写前日志（Write-Ahead Log）的 O(1) Git-like 零拷贝桶级分叉（Zero-Copy Bucket Forking），在消除跨云出口流量费（Zero Egress Fees）的同时解决高频小文件读写与多 Agent 隔离回滚缺口；Dropbox（NASDAQ: DBX）在 2026 年 11 月以约 \$350M 全现金收购 Tigris Data 后，将其作为底层存储底座并入面向自主代理与多模态应用的 DBX Agent Cloud 三层平台。
 - 背景与归属：Tigris Data（Tigris Data, LLC / Inc.）创立于 2021 年，三位联合创始人 Ovais Tariq（Co-Founder & CEO）、Himank Chaudhary（Co-Founder & CTO）与 Yevgeniy Firsov（Co-Founder & Chief Architect）均曾担任 Uber 全球存储与数据库平台工程负责人；早期获 Andreessen Horowitz（a16z）与 Basis Set Ventures 种子轮投资，2025-10 完成 Spark Capital 领投（a16z、Basis Set Ventures 跟投）的 \$25M Series A，累计披露融资约 \$25M–\$32M。2026-11-05 Dropbox 与 Tigris 宣布达成约 \$350M 全现金收购协议（Dropbox 联席 CEO Ashraf Alkarmi 联合发表声明，交易作价约为 Series A 融资金额的 14 倍，创 Dropbox 历史最大收购），并于 2026-11-17 正式完成交割。本文实证均取自 Dropbox 与 Tigris 官方并购公告、Dropbox 2026Q3 财报披露、Tigris 工程团队（Himank Chaudhary、Xe Iaso、Katie Schilling）Bucket Forking 深潜文、Ovais Tariq 发布的 YCSB 基准报告，以及 Tigris 与 Cloudflare R2 官方公开定价页。
-- 核心实证与边界：在 Oracle Cloud（us-sanjose-1，VM.Standard.A1.Flex 实例，32 vCPU、32 GiB 内存、32 Gbps 网络）1,000 万个 1 KB 小对象加载与 100 万次 80% 读/20% 写混合负载 YCSB 基准测试中，Tigris（全局 `auto` 模式对齐 `sjc` 区域）加载耗时 6,710.7 秒（1,490.2 ops/sec，P50 16.799 ms，P90 35.871 ms），混合读 P50 5.399 ms、P90 7.867 ms（3,309.8 ops/sec），写 P50 12.855 ms、P90 16.543 ms（828.1 ops/sec）；桶快照与分叉维持 99.999999999% 持久性与 99.99% 可用性 SLA。披露与架构边界如下：（1）Dropbox 截至交割尚未公布 Tigris 独立 ARR（Annual Recurring Revenue）、净留存率及 DBX Agent Cloud 对公司当前 80.6% GAAP 毛利率的初期稀释幅度（管理层称将于 2027 年 2 月财报窗口首次披露）；（2）YCSB 1,000 万小文件实测与 Fal（fal.ai）降本案例均为 Tigris 官方自测或联合发布口径，缺少独立第三方长期多云审计；（3）Bucket Forking 当前要求新建启用快照的桶并迁移存量数据（不支持对既有桶直接开启），仅限 Standard 存储层，暂不支持存储分层生命周期转换或对象 TTL 自动删除，且 64 位无符号纳秒时间戳编码可用上限约为 2550 年。
+- 实证与边界：在 Oracle Cloud（us-sanjose-1，VM.Standard.A1.Flex 实例，32 vCPU、32 GiB 内存、32 Gbps 网络）1,000 万个 1 KB 小对象加载与 100 万次 80% 读/20% 写混合负载 YCSB 基准测试中，Tigris（全局 `auto` 模式对齐 `sjc` 区域）加载耗时 6,710.7 秒（1,490.2 ops/sec，P50 16.799 ms，P90 35.871 ms），混合读 P50 5.399 ms、P90 7.867 ms（3,309.8 ops/sec），写 P50 12.855 ms、P90 16.543 ms（828.1 ops/sec）；桶快照与分叉维持 99.999999999% 持久性与 99.99% 可用性 SLA。披露与架构边界如下：（1）Dropbox 截至交割尚未公布 Tigris 独立 ARR（Annual Recurring Revenue）、净留存率及 DBX Agent Cloud 对公司当前 80.6% GAAP 毛利率的初期稀释幅度（管理层称将于 2027 年 2 月财报窗口首次披露）；（2）YCSB 1,000 万小文件实测与 Fal（fal.ai）降本案例均为 Tigris 官方自测或联合发布口径，缺少独立第三方长期多云审计；（3）Bucket Forking 当前要求新建启用快照的桶并迁移存量数据（不支持对既有桶直接开启），仅限 Standard 存储层，暂不支持存储分层生命周期转换或对象 TTL 自动删除，且 64 位无符号纳秒时间戳编码可用上限约为 2550 年。
 
 > 口径与利益披露：并购战略叙事、YCSB 基准脚本（`ycsb-benchmarks`）与架构深潜主要由收购方 Dropbox 与被收购方 Tigris Data 官方发布，天然倾向突出多云零出口费与小文件读延迟优势；对比方 AWS S3 与 Cloudflare R2 并未参与同场独立调优复测。
 
-### 一、核心机制与关键数据
+### 一、机制与关键数据
 
 #### 1. 并购财务底座与 DBX Agent Cloud 三层商业化楔子
 根据 [Dropbox 收购 Tigris 暨 2026Q3 财报汇编](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/)、[Dropbox 交割完成公告](https://blog.dropbox.com/topics/company/dropbox-completes-acquisition-of-tigris-data) 与 [Tigris 并购声明](https://www.tigrisdata.com/blog/dropbox-plans-acquire-tigris/)，Dropbox 2026Q3（截至 2026-09-30）核心业务呈现高现金流、低增速特征：单季营收 \$637.3M（同比 +0.5%），Total ARR \$2.555B（同比 +0.8%），付费用户 1,820 万，ARPU \$138.76；依托近二十年自建的 Exabyte-scale 裸金属存储系统 Magic Pocket，Dropbox 实现 80.6% GAAP 毛利率与 42.2% Non-GAAP 营业利润率，单季经营现金流 \$259.2M、自由现金流超 \$300M，期末现金及短期投资达 \$1.142B。
@@ -91,7 +91,7 @@ Tigris 采用「Compute moves, storage stays constant（算力流动、存储恒
 | 1KB 小对象 YCSB 读/写 P90 | 读 P90 7.867 ms（3,309.8 ops/sec）；写 P90 16.543 ms（828.1 ops/sec） | 读 P90 正文 >199 ms（约 170 ops/sec）；写 P90 680.959 ms（42.6 ops/sec） | AWS S3 读 P90 42.047 ms（891.5 ops/sec）；写 P90 41.215 ms（223.6 ops/sec） |
 | 快照与分支隔离原语 | 原生 O(1) 零拷贝 Bucket Forking（FoundationDB 倒排时间戳 WAL + 递归父桶查找），不另收功能费 | 无原生零拷贝整桶分叉原语（偏重分析目录 Basin Catalog） | 仅支持单对象粒度版本控制，整桶回滚需逐对象处理 |
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Dropbox 以 \$350M 全现金收购累计融资仅 \$25M–\$32M 的 Tigris Data，核心商业算账在于以自身低增速高现金流（单季自由现金流超 \$300M）与 Exabyte 级 Magic Pocket 裸金属基础设施成本优势，换取 AI 原生开发者的多云数据入口与状态隔离原语；纯对象存储在算力和大模型时代已趋近于低毛利获客楔子，Tigris 真正难以被传统公有云快速复制的护城河在于「Storage Follows Compute 零出口费分发 + FoundationDB 倒排时间戳 WAL 实现的 O(1) 零拷贝 Bucket Forking」，只有当 DBX Agent Cloud 成功将这批客户向上转化至有状态 Agent 文件系统与多模态内容权限治理时，这笔并购才能避免拉低 Dropbox 80.6% 的整体毛利基线并打开第二增长曲线。
 

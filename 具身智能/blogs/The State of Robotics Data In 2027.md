@@ -33,9 +33,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 - ==The State of Robotics Data In 2027 是什么（核心定义）==：该报告是 2026-11-09 发布的具身智能训练数据市场一线供需与定价复盘，揭示了模型迭代下数据规格快速淘汰造成的供给分层：单目（mono）第一视角视频已全面商品化死去（\$5/h 过剩），双目（stereo）成为新基线但现货几乎售罄，触觉（tactile）成为高报价前沿却尚未解决硬件耐久与跨传感器迁移。
 - 背景与归属：场景与利益标注（主体纠正与立场校准）——先纠正角色混淆，Eidon AI（Solidic Labs Inc.）法定 CEO 为前 DeepMind 研究员 Peter Toth，作者 Sam Padilla（`@theSamPadilla`）实为联合创始人兼前 Head of Product；其在关停 Eidon AI 后历时 46 天完成 180 场访谈并审查 47 家供应商规格，随后联合创立具身数据撮合与顾问平台 By Crux（`ByCrux` / `data.bycrux.com`）并与 Varun Nair 共建 `roboticsmap.org`。文中「仅存两道护城河为硬件与关系（aggregation/relationships）」直接契合 By Crux 的数据掮客撮合定位，且 \$5–\$120/h 报价源自双边私下询价估算（作者明确标注市场价格高度不透明），须剥离其看空中游纯采集与质检软件层的偏置。
-- 核心实证与边界：结合前作 [Robotics Data is a Broken Business](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md) 与本库收录的 [Maxinsights《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、[Generalist AI 百万小时基建](Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md) 可见，模型能力迭代引发的数据淘汰正沿 Maxinsights 提出的两大基座挤压中小数采商——单位小时边际信息增益决定溢价上限、管线良率决定工厂盈亏底线，而大厂自建仍无法替代的环节收缩在「专用传感硬件共研、非住宅商业现场准入网络、中立真机评测基建」三处。实盘数据方面，47 家供应商中仅约四分之一具备双目能力且仅 2 家有共计约 1,750h 现货，触觉报价虽达 \$100–\$120/h 但硬件部署与跨传感泛化仍未收敛，且价格口径受限于非公开双边样本。
+- 实证与边界：结合前作 [Robotics Data is a Broken Business](Robotics%20Data%20is%20a%20Broken%20Business%20%26%20Robot%20Training%20Data%20Guide_%20Eidon%20AI%20Post-Mortem%20and%201%2C270%2B%20Hours%20Open%20Ego.md) 与本库收录的 [Maxinsights《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)、[Generalist AI 百万小时基建](Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md) 可见，模型能力迭代引发的数据淘汰正沿 Maxinsights 提出的两大基座挤压中小数采商——单位小时边际信息增益决定溢价上限、管线良率决定工厂盈亏底线，而大厂自建仍无法替代的环节收缩在「专用传感硬件共研、非住宅商业现场准入网络、中立真机评测基建」三处。实盘数据方面，47 家供应商中仅约四分之一具备双目能力且仅 2 家有共计约 1,750h 现货，触觉报价虽达 \$100–\$120/h 但硬件部署与跨传感泛化仍未收敛，且价格口径受限于非公开双边样本。
 
-### 一、 2027 具身数据市场全景：五维定价、模态迁移与 47 家供应商实盘
+### 一、2027 具身数据市场全景：五维定价、模态迁移与 47 家供应商实盘
 
 1. 单位小时定价五因子（How Much is 1 Hour Worth?）：单小时具身训练数据报价横跨约 \$5/h 至 \$120/h，由五个核心变量决定：
    - Modality / Sensor Stack（模态与传感器栈，决定价格区间主轴）：底层为单目（mono）头戴视频；中层（middle）为双目（stereo）、腕部相机（wrist cams）、手持夹爪（UMI）、全身运动学（full-body kinematics，即 Eidon 曾采路线）与遥操作（teleop）；顶端为触觉（tactile）与多维接触力信号。
@@ -53,7 +53,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
    - 传统 AI/LLM 数据与非机器人巨头大举跨界：Defined.ai 于 2026 年 1 月 CES 宣布切入物理 AI 数据（并随后代理销售 Eidon 身体动捕库）；DoorDash 于 3 月推出 Tasks 应用，付钱给外卖员录制叠衣等家务视频；Micro1（最大 LLM 数据商之一）披露其机器人数据业务年化运行率（run rate）已超 \$100M，持有超 100,000 小时第一视角视频并在 Malibu 建设真机硬件安全评测实验室；Polyshares 通过与 Amelia Robotics 合作（付给美国企业 \$10/h、推荐经纪人 \$1/h）把 CAD/运营数据经纪网络切入美国商业工位采集。
    - 后段大额融资拉高门槛：XDOF 于 6 月完成 \$70M 融资并据报道接洽 \$1.2B 估值新轮次；Mecka AI 于 10 月完成 Sequoia 领投 \$60M B 轮；Data services 已成为 `roboticsmap.org` 行业图谱中仅次于本体制造商与部署商的第三大板块。
 
-### 二、 回答用户追问（1）：模型快速迭代如何迫使数据类型升级，并挤压至 Maxinsights 两大基座？
+### 二、回答用户追问（1）：模型快速迭代如何迫使数据类型升级，并挤压至 Maxinsights 两大基座？
 
 将 Sam Padilla 的 2026-09 停摆复盘、2026-11 市场调研与本库归档的 [Maxinsights《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 对账，可见基模能力跃迁如何直接淘汰旧数据类型，并将中小数采商逼入「单位小时边际信息」与「管线良率」双基座：
 
@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 3. 回归 Maxinsights 第二基座 —— 管线良率决定工厂生死线（$Y_{\text{e2e}} = \prod_{i=1}^4 y_i$）：
    - ⚠️ 口径纠偏（本工作台核查）：Sam Padilla 在文中将「processing, QC, ops, annotation, sim tooling」归为不构成独立护城河的 table stakes（标配），这一判断对纯卖 QC 工具软件给买方成立，但对数采供应商自身的单位经济模型却构成误导性轻描淡写。在 Maxinsights 的制造定律下，标定、同步、标注、质检四关串联良率哪怕各从 99% 掉到 95%，总良率即从 96% 跌至 81%；若像 Eidon 散户家庭众包在 IMU 漂移、白墙 SLAM 丢帧与人工复核中单关跌至 ~70%，总良率将坍塌至 $(0.70)^4 = 24\%$（使名义 \$10/h 采集成本暴涨 4.16 倍至 >\$41/h 尚不含损耗）。Maxinsights 之所以能在一年内从近 \$0 冲至 \$250M 预计运行率（1.5 周交付 30 万+ 小时），正是靠 MaxSLAM（99.90% 帧完整率）+ MaxLoop 当日反馈（砍掉 90% 人工审校团队、降本 80%）先把工厂内部良率拉到 96%，才接得住下游 4–12x 规格升级与独占交付账期。
 
-### 三、 回答用户追问（2）：结合 Generalist 百万小时自建 Infra，数采行业真实瓶颈在哪？哪些环节不会被大厂自建替代？
+### 三、回答用户追问（2）：结合 Generalist 百万小时自建 Infra，数采行业真实瓶颈在哪？哪些环节不会被大厂自建替代？
 
 将 Generalist AI 自建百万小时（100 PB）体系（[《Generalist：百万小时数据的infra》](Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)）与 Eidon AI / Maxinsights / micro1 交叉对照，可把整条具身数据价值链拆成「必然被大厂自建吞并的环节」与「大厂难以替代的真实瓶颈」两张清单（本工作台推断）：
 
@@ -78,7 +78,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 - ⚠️ 行业真瓶颈总判（本工作台推断）：具身数据行业真正的瓶颈从来不是「找人戴相机录视频」（单目已在 \$5/h 过剩），而是物理交互的最后 1 厘米不可观测性（接触力 $C_t$ 与毫米级相对位姿）、异构商业场景的合规现场准入，以及在规格快速更迭下把端到端良率锁死在 95%+ 的重资产硬件周转能力。对于无硬件差异化、无 B2B 现场准入壁垒的中小数采作坊，Eidon AI 的停摆不是个案，而是行业出清的基准剧本。
 
-### 核心观点
+### 观点
 - ==观点==：2027 年具身数据市场已完成从「按原始时长（Recorded Hours）计价」向「按硬件传感密度（Stereo/Tactile）、B2B 现场稀缺性与端到端良率（MaxLoop 级 96% 交付）计价」的残酷切换。Sam Padilla 归纳的「硬件与关系双护城河」准确命中了外部定价表象，但唯有叠加 Maxinsights 的「高良率工业化交付底座」与 Generalist AI 的「高耦合规格自建替代边界」才能看清终局——中小外包商将被模型快速淘汰单目、重资产硬件 CapEx 门槛（\$50k 双目至 \$800k 触觉）以及头部实验室在标准化纯视觉场景的自建/车队回流彻底夹杀；独立第三方长期不被替代的生态位，最终仅收敛至高壁垒专用传感硬件（触觉/精密双目）、跨行业商业现场准入网络与中立真机评测基准三大环节。
 
 ---

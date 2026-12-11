@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AEP 旗下俄亥俄配电公用事业主体，服务中部与南部俄亥俄数据中心走廊
+- 定位与说明：AEP 旗下俄亥俄配电公用事业主体，服务中部与南部俄亥俄数据中心走廊
 - 关联账号与官方入口：
   - Official Website（AEP Ohio）：[机构／作者主页](https://www.aepohio.com/) · 登记对象 `digest-publisher-b65bc319ceceb405b396990b` — AEP 旗下俄亥俄配电公用事业主体，服务中部与南部俄亥俄数据中心走廊
 
@@ -38,7 +38,7 @@
   > at the Public Utilities Commission of Ohio (PUCO) showing that its Data Center Tariff is working as designed to ensure new infrastructure investments are right-sized and all costs are allocated to data centers, protecting residential, commercial and industrial customers across Ohio. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

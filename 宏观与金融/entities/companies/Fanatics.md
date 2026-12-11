@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：Fanatics Commerce、Collectibles 与 Betting 主入口
+- 定位与说明：Fanatics Commerce、Collectibles 与 Betting 主入口
 - 关联账号与官方入口：
   - Official Site（Fanatics）：[机构／作者主页](https://www.fanatics.com/) · 登记对象 `digest-publisher-d2f5cc0bb2192d7fcf019e7c` — Fanatics Commerce、Collectibles 与 Betting 主入口
 
@@ -23,7 +23,7 @@
   > Michael Rubin is the founder and CEO of Fanatics. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

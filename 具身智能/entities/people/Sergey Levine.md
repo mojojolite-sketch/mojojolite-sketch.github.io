@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：UC Berkeley EECS/BAIR 教授，Physical Intelligence 联合创始人
+- 定位与说明：UC Berkeley EECS/BAIR 教授，Physical Intelligence 联合创始人
 - 关联账号与官方入口：
   - arXiv Author Index（Sergey Levine）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Levine%2C+Sergey) · 登记对象 `digest-publisher-cfc6f0de62a38e7255f1c21a` — UC Berkeley EECS/BAIR 教授，Physical Intelligence 联合创始人
 
@@ -56,7 +56,7 @@
   > 【信源巡检核心摘要】 Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。 — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

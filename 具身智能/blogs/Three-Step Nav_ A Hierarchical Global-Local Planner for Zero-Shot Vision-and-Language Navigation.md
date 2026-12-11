@@ -32,18 +32,18 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.4 · Figure 3: One successful example in the R2R-CE dataset. (a) Look now. Display the cur…](assets/auto_pdf_798da790_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
-### Three-Step Nav 是什么（核心定义）
+### Three-Step Nav 是什么（定义）
 
-- ==核心定义==：Three-Step Nav 是针对连续环境零样本视觉语言导航（VLN-CE）的免训练分层全局—局部规划器（AISTATS 2026，arXiv:2604.26946v2），通过在候选航点预测器之上运行「前瞻拆解（Look Forward）→ 局部对齐（Look Now）→ 回溯审计（Look Backward）」三视图提示协议与四项元技能（continue / stay / backtrack / look-around），在不更新模型权重的前提下抑制冻结多模态大模型在长程空间中的漂移与早停。
+- ==定义==：Three-Step Nav 是针对连续环境零样本视觉语言导航（VLN-CE）的免训练分层全局—局部规划器（AISTATS 2026，arXiv:2604.26946v2），通过在候选航点预测器之上运行「前瞻拆解（Look Forward）→ 局部对齐（Look Now）→ 回溯审计（Look Backward）」三视图提示协议与四项元技能（continue / stay / backtrack / look-around），在不更新模型权重的前提下抑制冻结多模态大模型在长程空间中的漂移与早停。
 
 ### 背景归属与利益披露
 
 - 发布主体与作者归属：论文由 [University of Southern California](../entities/labs/University%20of%20Southern%20California.md)（南加州大学）的 [Wanrong Zheng](../entities/people/Wanrong%20Zheng.md)（第一作者，GitHub 账号 [ZoeyZheng0](../entities/people/ZoeyZheng0.md)）与 [Laurent Itti](../entities/people/Laurent%20Itti.md) 教授，联合 [Yunhao Ge](../entities/people/Yunhao%20Ge.md) 完成（论文发表时 Yunhao Ge 署名 NVIDIA Research，此后已离任并担任 Dream Labs 联合创始人兼 CTO）。研究获美国国家眼科研究所（NEI R61EY037527）与 NSF（2318101）资助，正式收录于 AISTATS 2026（PMLR Vol. 300, pp. 4645–4653）。
 - 场景与利益披露：属于资助视觉辅助与基础科研的纯学术免微调算法工作，无特定整机商业绑定；代码以 MIT 协议开源（github.com/ZoeyZheng0/ThreeStepNav），但论文核心实验完全依赖闭源商业 API（gpt-5-2025-08-07），本工作台对其样本覆盖分母、闭源骨干依赖及真机可行性作边界核查。
 
-### 核心实证与边界
+### 实证与边界
 
-- 核心实证结果（覆盖 2/2 VLN-CE 仿真基准子集）：在 R2R-CE val-unseen 的 100/100 采样回合（沿用 Open-Nav 100 回合子集，Habitat 仿真）上，Three-Step Nav（GPT-5）取得 SR 34%、SPL 29.12%、NE 5.87 m、nDTW 57.70，较此前最强零样本基线（SmartWay SR 29% / SPL 22.46%、Open-Nav NE 6.70 m）分别提升 5 个百分点 SR、6.66 个百分点 SPL 并降低 12.4% NE；在更长程的 RxR-CE 英文 val-unseen 的 100/100 随机采样回合取得 SR 22.0%、SPL 16.1%、nDTW 45.7、NE 9.21 m。
+- 实证结果（覆盖 2/2 VLN-CE 仿真基准子集）：在 R2R-CE val-unseen 的 100/100 采样回合（沿用 Open-Nav 100 回合子集，Habitat 仿真）上，Three-Step Nav（GPT-5）取得 SR 34%、SPL 29.12%、NE 5.87 m、nDTW 57.70，较此前最强零样本基线（SmartWay SR 29% / SPL 22.46%、Open-Nav NE 6.70 m）分别提升 5 个百分点 SR、6.66 个百分点 SPL 并降低 12.4% NE；在更长程的 RxR-CE 英文 val-unseen 的 100/100 随机采样回合取得 SR 22.0%、SPL 16.1%、nDTW 45.7、NE 9.21 m。
 - 实验条件与工程边界：（1）测试局限在 2/2 基准的各 100 回合子集（非全量验证集）与静态 Matterport3D 室内场景，完成 0/2 基准的实体机器人真机与动态障碍物测试；（2）底层仍依赖 Open-Nav 的预训练 TRM 航点预测器与 DDPPO 深度编码器（config 设 MAX_EPISODE_STEPS=8、判定阈值 3.0 m），未实现连续速度直出；（3）骨干敏感性测试覆盖 3/3 闭源 GPT 型号（GPT-5 34% → GPT-4o 28% → GPT-4v 26%），而对仓库列出的 0/4 本地开源模型（如 qwen3-vl:32b、llama3.2-vision:90b）均未报告定量成绩，且未披露单回合 API 耗时与 Token 消耗。
 
 ### 一、工程链路拆解：三视图协议与 Open-Nav 底层栈
@@ -74,7 +74,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 2. 路径谨慎但覆盖率偏低（OSR 仅 39%）：在 R2R-CE 上，Three-Step Nav 的轨迹到达目标点总比率（OSR=39%）明显低于 SmartWay（51%）和 CA-Nav（48%），说明回溯审计虽大幅提升了停机准确率与路径效率（SPL=29.12%、TL=9.18 m 短于 SmartWay 的 13.09 m），但也伴随着更保守的探索半径；且在长指令更严苛的 RxR-CE 上，SR（22.0%）并未超过 AO-Planner（22.4%），与有监督方法 ETPNav（SR 54.8%、SPL 44.9%）仍存在逾 30 个百分点的代差。
 3. 高度依赖前沿闭源推理底座：Table 4 显示将骨干从 GPT-5 换成 GPT-4o 与 GPT-4v 后，R2R-CE SR 依次跌至 28%（NE 6.70）与 26%（NE 6.94）；而现实室内机器人通常受限于端侧算力与隐私/断网要求（与行业端侧闭环约束一致），论文未给出 Ollama 下 Qwen3-VL-32B 等可本地部署模型的测试精度与单步多视图重询的墙钟延迟。
 
-### 核心观点
+### 观点
 
 - ==观点==：本工作台推断，Three-Step Nav 证明了在冻结前沿闭源大模型（GPT-5）上通过「前瞻拆解 + 局部对齐 + 轨迹回放审计」的结构化提示协议，即可把零样本室内连续导航 SR 从 20% 拉升至 34% 并显著压低无效绕路（SPL 29.12%），说明当前零样本 VLN 的主要瓶颈之一是缺乏显式进度核验（不仅限于缺少微调数据）；但其对 GPT-5 高精度推理的强依赖、仅限于静态 Matterport3D 航点预测器框架以及未披露的多轮回溯延迟与 Token 成本，使其短期内仍属于学术基线与云端 S2 任务审计范式，尚需蒸馏至端侧小模型并在真实动态环境中验证实时避障闭环。
 

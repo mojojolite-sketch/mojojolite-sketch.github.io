@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：2003 年 Vol. 27 No. 3 首发 Richard Wiseman《The Luck Factor》一文
+- 定位与说明：2003 年 Vol. 27 No. 3 首发 Richard Wiseman《The Luck Factor》一文
 - 关联账号与官方入口：
   - Journal（Skeptical Inquirer (CSI)）：[机构／作者主页](https://skepticalinquirer.org/) · 登记对象 `digest-publisher-191882b87ec52bca8dbce66b` — 2003 年 Vol. 27 No. 3 首发 Richard Wiseman《The Luck Factor》一文
 
@@ -32,7 +32,7 @@
   > A ten-year scientific study into the nature of luck has revealed that, to a large ex- tent, people make their own good and bad fortune. — PDF p.1
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

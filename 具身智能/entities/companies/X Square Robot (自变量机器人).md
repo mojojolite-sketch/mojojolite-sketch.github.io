@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：提供量子一号 Pro SDK、仿真与 WALL-API-1.0 接入规范 开源 XInfer 高性能 VLA 推理服务引擎 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重
+- 定位与说明：提供量子一号 Pro SDK、仿真与 WALL-API-1.0 接入规范 开源 XInfer 高性能 VLA 推理服务引擎 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重
 - 关联账号与官方入口：
   - GitHub（X-Square-Robot）：[账号主页](https://github.com/X-Square-Robot) · 登记对象 `digest-publisher-f40ff195170f77c1f60e28af` — 开源 XInfer 高性能 VLA 推理服务引擎
   - Hugging Face（x-square-robot）：[账号主页](https://huggingface.co/x-square-robot) · 登记对象 `digest-publisher-23c96e4a42f4cfe8c19c1bcc` — 发布 WALL-OSS-0.5、wall-oss-1.0-lite-robodojo 与 wall-wm-2.0-robodojo 等权重
@@ -70,7 +70,7 @@
   > A Qwen3.5-based vision-language-action (VLA) policy from the WALL-OSS family, fine-tuned on RoboDojo demonstrations and released for evaluation on the RoboDojo benchmark through XPolicyLab. — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》
 

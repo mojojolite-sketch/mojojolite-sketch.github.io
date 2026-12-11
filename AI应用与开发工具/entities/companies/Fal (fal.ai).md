@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：AI 生成式媒体推理基础设施与 Serverless 云平台
+- 定位与说明：AI 生成式媒体推理基础设施与 Serverless 云平台
 - 关联账号与官方入口：
   - Company Official Site（Fal (fal.ai)）：[机构／作者主页](https://fal.ai/) · 登记对象 `digest-publisher-d3ae446d670315f3d2013097` — AI 生成式媒体推理基础设施与 Serverless 云平台
 
@@ -46,7 +46,7 @@
   > Dropbox \$350M Acquisition of Tigris Data, DBX Agent Cloud Launch & Q3 2026 Financial Results Primary Source Dossier Dropbox, Inc. / Tigris Data, Inc. — 原文提取
 
 
-## 4. 核心研究问题与待核查争议（Questions & Open Debates）
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《一家只融了 2500 万美元的公司，为什么被 Dropbox 3.5 亿美元…》
 

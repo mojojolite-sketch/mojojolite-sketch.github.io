@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 核心定位与说明：Lancet 2019 资助与指南制定机构
+- 定位与说明：Lancet 2019 资助与指南制定机构
 - 关联账号与官方入口：
   - who.int（World Health Organization）：[机构／作者主页](https://www.who.int/) · 登记对象 `digest-publisher-7ebd5eb146705ea5b943340a` — Lancet 2019 资助与指南制定机构
 
@@ -40,7 +40,7 @@
   > Title: Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《为何坚持运动的我体检结果还是亮红灯？顶刊《metabolism》的答案：久坐…》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：• AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合作在 HotI 2026 发表 petabit 级单跳交换对 MoE 训练影响的仿真研究；公司定位来自官网检索摘要，待直连核对。
+- 定位与说明：• AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合作在 HotI 2026 发表 petabit 级单跳交换对 MoE 训练影响的仿真研究；公司定位来自官网检索摘要，待直连核对。
 - 关联账号与官方入口：
   - 机构官网（Turbalance）：[机构／作者主页](https://www.turbalabs.com/) · 登记对象 `digest-publisher-d2e4093fb58f5f6bff74bf1a` — • AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合作在 HotI 2026 发表 petabit 级单跳交换对 MoE 训练影响的仿真研究；公司定位来自官网检索摘要，待直连核对。
 
@@ -37,7 +37,7 @@
   > Venue: IEEE Hot Interconnects 33 (HotI 2026), symposium held August 2026 (virtual). — 原文提取
 
 
-## 3. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 💬 追问与核查：《Turbalance：通过大基数交换机突破"网络墙"》
 

@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：—
+- 定位与说明：—
 - 关联账号与官方入口：—
 
 <!-- curated-profile:begin -->
@@ -23,7 +23,7 @@ Alexandr Wang 为美国 AI 数据与基础设施公司 Scale AI 联合创始人�
 > 具体到 Instinct，每个用户有十个邀请名额，一辈子就这十个，可以给别人。Instinct 上超过 90% 的用户都是经别人邀请进来的，经亲近的朋友、家人。
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
