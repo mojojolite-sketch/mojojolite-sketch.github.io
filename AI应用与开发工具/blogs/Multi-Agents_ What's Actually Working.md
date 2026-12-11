@@ -31,25 +31,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig1.webp)
-![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig2.webp)
-![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig3.webp)
-![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig4.webp)
-![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig5.webp)
-![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig6.webp)
-![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig7.webp)
-![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig8.webp)
-![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig9.webp)
-![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig10.webp)
-![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig11.webp)
-![原站原图](assets/auto_web_bde0c646_fig12.webp)
-![原站原图](assets/auto_web_bde0c646_fig13.webp)
-![原站原图](assets/auto_web_bde0c646_fig14.webp)
-![原站原图](assets/auto_web_bde0c646_fig15.webp)
-![原站图表 · The multi-agent architecture in action: user queries flow through a lead agent that crea…](assets/auto_web_bde0c646_fig16.webp)
-![原站图表 · Process diagram showing the complete workflow of our multi-agent Research system. When a…](assets/auto_web_bde0c646_fig17.webp)
-![原站图表 · A Clio embedding plot showing the most common ways people are using the Research feature…](assets/auto_web_bde0c646_fig18.webp)
-![原站图表 · Pull request showing Solid to React migration](assets/auto_web_bde0c646_fig19.webp)
-![原站图表 · Claude Sonnet 4, GPT-4.1, Qwen3-32B, and Gemini 2.5 Flash on Repeated Words Task](assets/auto_web_bde0c646_fig20.webp)
+![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig2.webp)
+![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制（从单代理到单线程写入多智囊）
@@ -72,8 +55,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 - 本工作台推断：Cognition 在 2026 年 4 月把「独立 Devins 嵌套委派 + 强强模型互调」跑通后，才得以在 2026 年 9–11 月进一步升级为 [Devin Fusion（任务成本 1.35 美元较高配模型降约 60%）与常驻式 Devin Bots](快速冲击%20750%20亿美元估值，Cognition凭什么？.md)；但原厂 Anthropic 已将 Smart Friend 直接产品化为 API 内置原语 `advisor_20260301`，纯应用层多模型路由若缺少企业代码库上下文与审阅门禁，长期议价空间将被基座模型商压缩。
 
 ### 三、赛道横向对比（2026 年三大工业级多 Agent 编排路线）
-
-![机制横向对比：单线程写入 + 独立验证 + 层级委派 vs API 原生执行器 + 顾问分层工具 vs Planners-Workers 无锁并发写入](assets/auto_bde0c646_matrix.svg)
 
 | 编排路线 | 代表厂商与架构 | 写权限与上下文策略 | 适用场景与核心瓶颈（已核验一手文献） |
 | :--- | :--- | :--- | :--- |

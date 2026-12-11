@@ -72,8 +72,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 ### 横向对比
 
-![机制横向对比：编程类 Harness vs 创意视觉类 Harness vs 个人协作与垂直物理 Harness](assets/auto_df833472_matrix.svg)
-
 | 维度 | 编程类 Harness（如 Claude Code） | 创意视觉类 Harness（如 Gamma） | 个人协作与垂直物理 Harness（未完全攻克方向） |
 | --- | --- | --- | --- |
 | 质量判定属性 | 客观可验证（编译通过、单元测试、Plan Mode 与 GitHub 操作） | 高度主观（美学品味、品牌调性、排斥单一 AI 味） | 高度个性化与物理约束（个人语气还原、68 英寸 vs 58 英寸尺寸精度） |

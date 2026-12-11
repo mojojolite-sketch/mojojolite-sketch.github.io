@@ -28,9 +28,12 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 - 口径与利益：本文为东北大学（Northeastern University：Zixuan Wu、Arjun Guha）与韦尔斯利学院（Wellesley College：Carolyn Jane Anderson）联合发表的实证研究论文《The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages》（arXiv:2607.22807，v1 提交于 2026-07-24、v2 修订于 2026-10-21）。作者无特定语言商业推广利益，但需锁定两项实验边界：第一，采用单一轻量脚手架 `mini-swe-agent` 与 100 道竞赛算法题（MiniLCB，单文件或小目录、可见全量单测），不等同于十万行级多文件工程仓库；第二，成本口径仅计量 Output Tokens（含闭源模型的隐藏推理 Token，不统计启用 Prefix Caching 后的 Input Tokens 账单）。
 
-### 一、实验设计与跨语言 Output Token 惩罚全表
+<!-- primary-visual-gallery:begin -->
+![原论文 p.4 · Figure 1: Accuracy versus median output token usage for each model and programming la…](assets/auto_pdf_c0731531_fig1.webp)
+![原论文 p.6 · Figure 2: We test every solution that the agent writes to the solution file, which al…](assets/auto_pdf_c0731531_fig2.webp)
+<!-- primary-visual-gallery:end -->
 
-![原论文 p.4 · Figure 1: Accuracy versus median output token usage for each model and programming la…](assets/auto_pdf_c0731531_fig1.png)
+### 一、实验设计与跨语言 Output Token 惩罚全表
 
 论文从 LiveCodeBench v6 共 880 题中筛出 499 道语言无关（标准 I/O 评测）题目并随机抽样 100 题构成 MiniLCB（每题 2–45 个测试用例，中位数 22 个，单用例超时 10 秒），在 Ubuntu 24.04（256MB 内存上限、最多 40 轮与 600 秒）容器内测试 5 个开启推理的模型 × 4 种编程语言，共收集 2,000 条 Agent 轨迹；按 2026 年 7 月 API 标准费率，400 题/模型复现开销约为 GPT-5.5 \$100、Sonnet \$150、GLM \$25，本地 H100 运行 Gemma 约 28 GPU 小时、Qwen 约 19 GPU 小时。
 
@@ -64,8 +67,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 - ⚠️ 本工作台核查（对「只计 Output Tokens」与库内 MoonBit 基准的口径纠偏）：对比本工作台已入库的 [沈向洋第六届 IDEA 大会与 MoonBit vs Rust minisql 基准导读](%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md) 可见一处关键方法论差异。arXiv:2607.22807 在 Appendix E 明确只计量 Output Tokens，理由是存在 Prefix Caching 时 Input Tokens 更便宜；但 `minisql` 在多轮长程工程（9 里程碑、489 测例）中实证显示，低资源语言不仅增加 13.0% 编译失败重试，还需外挂 11.7k Token Primer（Rust 仅 2.9k），使单轮重读的 Cached Input Tokens 高出 9%（2,359 万 vs 2,172 万），直接抹平语法简短省下的 12% Output 优势（总 API 成本 MoonBit/Rust 均值 0.94x、中位数 1.12x）。==在长上下文多文件工程下，只看 Output Tokens 倍率会系统性低估低资源语言的真实缓存重读税与构建脚手架摩擦==。
 
 ### 三、赛道横向对照：算法单题评测 vs 仓库级多语言工程
-
-![机制横向对比：arXiv:2607.22807 (MiniLCB) vs MoonBit vs Rust (minisql 基准) vs SWE-AGI (arXiv:2…](assets/auto_c0731531_matrix.svg)
 
 | 对比维度 | arXiv:2607.22807 (MiniLCB) | MoonBit vs Rust (`minisql` 基准) | SWE-AGI (arXiv:2602.09447) |
 | :--- | :--- | :--- | :--- |

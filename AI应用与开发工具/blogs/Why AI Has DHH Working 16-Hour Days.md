@@ -87,8 +87,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 ### 横向对比
 
-![机制横向对比：传统桌面 OS vs IDE 内联助手 vs Omarchy Agent-First OS + Basecamp…](assets/auto_ec09de70_matrix.svg)
-
 | 维度 | 传统桌面 OS（macOS / Windows） | IDE 内联助手（早期 Copilot / Cursor） | Omarchy Agent-First OS + Basecamp CLI/Skill |
 | --- | --- | --- | --- |
 | 人机与代理控制面 | 图形界面与封闭系统配置为主，API 碎片化 | 局限于编辑器光标处单行或局部代码块补全 | 纯文本 dotfiles、CLI、`systemd-coredump` 日志与系统 Skill 目录打通系统全层 |

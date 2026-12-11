@@ -2009,9 +2009,9 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding-right: 10px;
-  margin-right: 2px;
-  border-right: 1px solid var(--rule);
+  padding-left: 12px;
+  margin-left: 2px;
+  border-left: 1px solid var(--rule);
 }
 .reader-seq-pos {
   font-family: var(--font-mono);

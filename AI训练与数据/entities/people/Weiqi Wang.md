@@ -21,9 +21,9 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [一次跑数小时的智能体，怎么进强化学习循环](../../blogs/%E4%B8%80%E6%AC%A1%E8%B7%91%E6%95%B0%E5%B0%8F%E6%97%B6%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%EF%BC%8C%E6%80%8E%E4%B9%88%E8%BF%9B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%BE%AA%E7%8E%AF.md)
+### [QwenGyre: An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents（超长程智能体弹性RL框架）](../../blogs/%E4%B8%80%E6%AC%A1%E8%B7%91%E6%95%B0%E5%B0%8F%E6%97%B6%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%EF%BC%8C%E6%80%8E%E4%B9%88%E8%BF%9B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%BE%AA%E7%8E%AF.md)
 
-2026-10-13 · 来源：arXiv:2609.33848 · QwenGyre 论文 · 状态：已整理
+2026-09-27 · 来源：arXiv:2609.33848 · Alibaba Token Hub (QwenGyre) · 状态：已整理
 
 [单篇导读（blogs/）](../../blogs/%E4%B8%80%E6%AC%A1%E8%B7%91%E6%95%B0%E5%B0%8F%E6%97%B6%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%EF%BC%8C%E6%80%8E%E4%B9%88%E8%BF%9B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%BE%AA%E7%8E%AF.md) · [微信原件](../../../../raw/3731e8debd0d6aed7a1926fd4d989ea07cab8216d07f2cd84442d15e1845e575) · 固定版本 `digest-material-3731e8debd0d6aed7a1926fd4d989ea07cab8216d07f2cd84442d15e1845e575@1`
 

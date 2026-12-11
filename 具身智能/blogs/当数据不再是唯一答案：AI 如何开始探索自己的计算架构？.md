@@ -72,8 +72,6 @@ DIAMOND（NeurIPS 2024）通过扩散去噪网络基于过去 4 帧与玩家动�
 
 ### 横向对比
 
-![机制横向对比：控制类 vs 表征类 vs 生成类](assets/auto_da057e99_matrix.svg)
-
 | 世界模型类别 | 基线代表与任务 | 原默认架构与参数量 | 重构后核心机制与参数量 | 受控实验关键量化结果 | 对应一手来源 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 控制类 | SuperMimic（Unitree G1 动作追踪，BONES-SEED 129,487 动作库） | 4 层 MLP 先将 10 帧参考压至 32 维再解码（9.12M） | 20 token 独立投影联合注意力 + 分组 SwiGLU（1.67M） | A100 45 分钟均值回报 0.897 → 0.938；H100 达 0.9363 耗时由约 65 分钟工程基线缩至 26.6 / 27.57 分钟（Muon 进一步至 16.08 分钟） | [研究博客](https://metacircleai.github.io/better-world-models/) / [Speedrun 仓库](https://github.com/MetaCircleAI/supermimic-speedrun) |

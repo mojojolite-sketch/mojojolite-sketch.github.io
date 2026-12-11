@@ -41,8 +41,6 @@ origin_domain: "podcast"
 
 ### 横向对比
 
-![机制横向对比：Founders Podcast 公开音频与目录层 vs Founders Notes 与 Ask Sage 知识库层](assets/auto_b75af5a1_matrix.svg)
-
 | 维度 | Founders Podcast 公开音频与目录层 | Founders Notes 与 Ask Sage 知识库层 |
 | --- | --- | --- |
 | 官方入口 | [founderspodcast.com](https://www.founderspodcast.com/) 与 Megaphone RSS | [founderspodcast.com/sage](https://www.founderspodcast.com/sage) |

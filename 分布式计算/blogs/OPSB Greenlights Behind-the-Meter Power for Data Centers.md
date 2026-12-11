@@ -54,8 +54,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ### 横向对比
 
-![机制横向对比：Ashville Energy Center vs Fairfield Energy Center](assets/auto_aea59291_matrix.svg)
-
 | 维度 | Ashville Energy Center（26-196-EL-BGN） | Fairfield Energy Center（26-160-EL-BGN） |
 | --- | --- | --- |
 | 申报与开发主体 | PowerConneX, Inc.（EdgeConneX / EQT 旗下） | Fairfield Energy Center, LLC（Advanced Power / ArcLight 开发） |

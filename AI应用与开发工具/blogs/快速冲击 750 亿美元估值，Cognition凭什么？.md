@@ -40,15 +40,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 ![原站图表 · An Early Preview of SWE-1.6 and Research Update](assets/auto_web_169ee463_fig2.webp)
 ![原站图表 · Sidekick architecture: a frontier main agent and a small sidekick agent running in paral…](assets/auto_web_169ee463_fig3.webp)
 ![原站图表 · Devin Review: AI to Stop Slop](assets/auto_web_169ee463_fig4.webp)
-![原站图表 · Devin Review: AI to Stop Slop](assets/auto_web_169ee463_fig5.webp)
-![原站图表 · Devin Review: AI to Stop Slop](assets/auto_web_169ee463_fig6.webp)
-![原站图表 · Devin Review: AI to Stop Slop](assets/auto_web_169ee463_fig7.webp)
-![原站图表 · Devin Review: AI to Stop Slop](assets/auto_web_169ee463_fig8.webp)
-![原站图表 · Devin Review: AI to Stop Slop](assets/auto_web_169ee463_fig9.webp)
-![原站图表 · How Eight Sleep Uses Devin as a Data Analyst](assets/auto_web_169ee463_fig10.webp)
-![原站图表 · How Eight Sleep Uses Devin as a Data Analyst](assets/auto_web_169ee463_fig11.webp)
-![原站图表 · How Eight Sleep Uses Devin as a Data Analyst](assets/auto_web_169ee463_fig12.webp)
-![原站图表 · How Eight Sleep Uses Devin as a Data Analyst](assets/auto_web_169ee463_fig13.webp)
+![原站图表 · How Eight Sleep Uses Devin as a Data Analyst](assets/auto_web_169ee463_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
 ---

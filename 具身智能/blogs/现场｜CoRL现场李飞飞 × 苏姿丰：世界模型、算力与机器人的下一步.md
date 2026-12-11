@@ -64,8 +64,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ### 横向对比
 
-![机制横向对比：World Labs + AMD 协同路线 vs NVIDIA 机器人全栈生态](assets/auto_fcb359fd_matrix.svg)
-
 | 维度 | World Labs + AMD 协同路线 | NVIDIA 机器人全栈生态（对标参考） |
 | --- | --- | --- |
 | 世界模型与策略层 | Marble（3DGS/GLB/OpenUSD 导出）+ Atlas（1440p 自回归矫正流扩散）+ Frameboy（15 FPS / 66.7 ms） | Cosmos 世界基础模型 + GR00T 2 / GR00T N1.5 |

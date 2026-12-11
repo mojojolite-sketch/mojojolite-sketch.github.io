@@ -61,8 +61,6 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ### 横向对比
 
-![机制横向对比：传统固定工位工业机器人 vs 主流人类示范模仿学习 / 纯视觉路线 vs Eka Robotics VFA + 物理仿真 RL](assets/auto_d535506b_matrix.svg)
-
 | 维度 | 传统固定工位工业机器人 | 主流人类示范模仿学习 / 纯视觉路线 | Eka Robotics VFA + 物理仿真 RL |
 | --- | --- | --- | --- |
 | 感知与软硬架构 | 预编程轨迹 + 刚性夹具约束 | 视觉感知主驱动 + 独立控制器 | Vision-Force-Action 一体协同，接触力直驱轨迹修正 |

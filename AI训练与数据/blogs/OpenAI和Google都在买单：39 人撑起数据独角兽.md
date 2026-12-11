@@ -58,8 +58,6 @@ origin_domain: "official_blog"
 
 ### 横向对比
 
-![机制横向对比：底层捕获与行情解析 vs 公网客户端分发网关 vs 存储编码与分析导出](assets/auto_f5b0941c_matrix.svg)
-
 | 架构与格式维度 | 代表组件 | 核心机制与工程取舍 | 实测指标与边界 | 依据来源 |
 | :--- | :--- | :--- | :--- | :--- |
 | 底层捕获与行情解析 | Napatech 100G FPGA（NT200A02）+ DPDK + C++23 Feed Handler | 硬件大缓存与内核旁路吸收微突发，C++23 实现循环外缓冲复用、零引用计数视图与模板协议去重 | 承接 OPRA 96 通道 40 Gbps 至 50 Gbps 突发与日均超 2000 亿更新；对比 10 Gbps 与常规内核栈减少丢包 | [OPRA 工程博客](https://databento.com/blog/beyond-40-gbps-processing-opra-in-real-time)、[C++23 vs Rust 博客](https://databento.com/blog/why-we-didnt-rewrite-our-feed-handler-in-rust) |

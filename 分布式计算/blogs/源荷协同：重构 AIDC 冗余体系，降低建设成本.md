@@ -54,8 +54,6 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ### 横向对比
 
-![机制横向对比：物理路径 / 市场口径 vs 关键约束与适用条件 vs 一手数据锚点](assets/auto_bb4328eb_matrix.svg)
-
 | 维度 | 物理路径 / 市场口径 | 关键约束与适用条件 | 一手数据锚点 |
 | :--- | :--- | :--- | :--- |
 | 阿尔伯塔物理供气路径 | 本地燃气公用事业（Local Gas Utility） | 适合城镇边缘起步，初期接口简化，受配气网络容量限制 | [WNT-WP-GAS-2026-01](https://www.wntenergy.ca/) |

@@ -60,8 +60,6 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 ### 横向对比
 
-![机制横向对比：编码代理直接读 JSON vs LOTUS / DocETL / Quail vs tracepress](assets/auto_fab00eec_matrix.svg)
-
 | 方案 / 系统 | 核心处理范式 | 上下文与覆盖方式 | 实时流与缓存机制 | 主要局限 / 边界 |
 |---|---|---|---|---|
 | 编码代理直接读 JSON（Claude / Codex） | 单体代理主动检索 | 按需执行正则与 grep 跳读，易漏掉隐藏异常步 | 无跨作业结构化缓存，重跑全量消耗推理 tokens | 上下文窗口受限，长轨迹排查召回率与费用均不可控 |

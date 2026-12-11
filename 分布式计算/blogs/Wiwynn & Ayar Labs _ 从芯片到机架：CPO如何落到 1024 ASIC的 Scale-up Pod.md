@@ -1,14 +1,15 @@
 ---
-title: "Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod"
+title: "Open Rack-Scale Optical Infrastructure for AI Scale-Up with Co-Packaged Optics（Wiwynn × Ayar Labs 1024-ASIC CPO 机架架构）"
 type: blog_digest
 sector: "分布式计算"
-source: "Wiwynn & Ayar Labs (OCP 2026)"
-published_at: "2026-11-04"
+source: "Wiwynn / Ayar Labs (OCP Global Summit 2026)"
+published_at: "2026-10-13"
 raw_sha256: "c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327"
 material_version: "digest-material-c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327@1"
 origin_url: "https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026"
 trigger_source: "光芯纪"
 trigger_url: ""
+trigger_title: "Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
@@ -20,11 +21,52 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "cpo_optica
 ---
 
 <a id="digest-c7c238b9948643d2"></a>
-# Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC的 Scale-up Pod
+# Open Rack-Scale Optical Infrastructure for AI Scale-Up with Co-Packaged Optics（Wiwynn × Ayar Labs 1024-ASIC CPO 机架架构）
 
-2026-11-04 · Wiwynn & Ayar Labs (OCP 2026) · 有来源缺口
+2026-10-13 · Wiwynn / Ayar Labs (OCP Global Summit 2026) · 有来源缺口
 
 [本地原件归档](../../../raw/c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327) · 固定材料版本 `digest-material-c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327@1` · [一手原站](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026)
+
+## 核心观点
+
+- ==观点==：单级1024 ASIC CPO Scale-up Pod较32 ASIC配置提升约10倍性能，落地难点集中在机架布线与热管理。
+- ==核心定义==：Co-Packaged Optics（CPO）将8个光引擎合封入多芯片封装，配合ELSFP外置激光器支撑跨机架光互连。
+- 背景与归属：OCP Global Summit 2026技术发布；利益披露：Wiwynn、Ayar Labs与GUC联合展示生态方案。
+
+## 四层系统架构：从集群拓扑到多芯片封装
+
+在OCP Global Summit 2026上，Wiwynn（Kinny Chen）与Ayar Labs（Vishal Chandrasekar）发表Open Rack-Scale Optical Infrastructure for AI Scale-Up with Co-Packaged Optics方案，并与GUC共同完成实时遥测演示。架构按四个物理层级拆解1024 ASIC Scale-up Pod的工程落地：
+
+### Level 1：集群拓扑与光口收敛
+
+- 核心指标围绕每集群每秒token输出（tokens/sec/cluster），1024 ASIC的Scale-up Pod相比最小评估配置（32 ASIC）可带来约10倍系统性能提升。
+- 拓扑采用单级Scale-up结构（ASIC-交换机-ASIC）。核心工程约束在于：Scale-up交换机必须在与计算节点完全一致的光I/O规格内提供1024个双向信号，使计算侧与交换侧共用同一光I/O标准，避免接口规格分裂。
+
+### Level 2：机架与光纤路由拓扑
+
+- 交换侧机架配置32个1OU Scale-up交换机托盘及1个shuffle box；计算侧机架同样配置32个1OU计算托盘及对应shuffle box。
+- 全互连路由通过机架内收敛：各托盘内ASIC与交换机的光纤先汇聚至本机架shuffle box，再通过双方shuffle box输出端实现跨机架直连，将全互连复杂度隔离在机架内部。
+
+### Level 3：托盘级机电热与光路集成
+
+- 单托盘集成部件涵盖冷板与内部歧管、ELSFP外置激光器板、12V转3.3V配电板、OCP 3.0 NIC SFF网卡、CPU板、DC-SCM中介层与DC-SCM安全控制模块、2块CPO ASIC板，以及机箱内光纤线缆与导向部件。
+
+### Level 4：多芯片封装与热串扰边界
+
+- 在加速器多芯片封装内部集成8个光引擎，用于承接跨机架高基数、低时延与低能耗Scale-up通信；同时带来近芯片散热及模块不可独立更换的可维修性负担。
+- 针对高功耗ASIC邻近光引擎的发热质疑，团队在环境温度25 °C、界面导热材料5.2 W/mK、流量4.5 LPM与对流式（impingement）冷板条件下完成热仿真，结论显示热串扰对光引擎工作的影响可忽略。
+
+## 同业技术路线与产业分工对照
+
+同期OCP平台呈现多条光互连路径分化：Ayar Labs与Wiwynn、GUC主推CPO与ELSFP分离式外置光源路线（配合Lumentum外置激光器及Genuine Optics全栈互连进展），而阿里云、华为与纳真科技等方案亦在推进NPO（Near-Packaged Optics）作为可插拔光模块向全共封演进的过渡方案。
+
+## 交叉核查与口径边界
+
+本工作台核查指出，10倍系统性能增益基于32 ASIC基线的通信受限场景评估得出，而热串扰可忽略属于特定冷板流量（4.5 LPM）与TIM（5.2 W/mK）下的仿真结论。本工作台推断，Wiwynn与Ayar Labs将该方案工程化至量产的关键障碍，已从光学链路稳定性转向shuffle box盲插光纤可维护性、跨封装良率责任划分及L10托盘在标准机柜公差内的长期流道可靠性。
+
+---
+
+## 原文摘录与一手信源存证
 
 > 光电共封装（CPO）过去几年已经从实验室逐步走进算力集群应用，但真正把它装进机架、跑起训练集群的工程验证仍是少数。
 > — 原文摘录，PDF p.1；证据 `digest-material-c7c238b9948643d2780fbe54aeb566d13d84ba2b0e9f0386866455dc7efb0327-excerpt-1@1`

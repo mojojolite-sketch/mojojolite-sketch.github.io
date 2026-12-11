@@ -56,8 +56,6 @@ origin_domain: "press"
 
 ### 横向对比
 
-![机制横向对比：Amazon vs Shopify vs 外部 AI Agents](assets/auto_e7985e1b_matrix.svg)
-
 | 维度 | Amazon（聚合平台/百货模式） | Shopify（商户侧商业基础设施） | 外部 AI Agents（Muse / Instinct / GrokBot） |
 | --- | --- | --- | --- |
 | 核心站位 | 三边撮合平台，优先优化买家端可观测数据与库存深度 | 双边基建全栈站队商户（从午休副业到十亿美元级品牌） | 代表终端消费者执行跨站规划、比价与项目式下单 |

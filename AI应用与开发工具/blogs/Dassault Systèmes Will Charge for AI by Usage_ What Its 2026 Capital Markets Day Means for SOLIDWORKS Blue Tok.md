@@ -48,8 +48,6 @@ origin_domain: "other"
 
 ### 横向对比
 
-![机制横向对比：SOLIDWORKS 传统席位与本地 AI vs SOLIDWORKS Virtual Companions (Bl… vs 2026 CMD 长期用量模型…](assets/auto_db056501_matrix.svg)
-
 | 维度 | SOLIDWORKS 传统席位与本地 AI | SOLIDWORKS Virtual Companions (Blue Tokens) | 2026 CMD 长期用量模型方向 |
 | --- | --- | --- | --- |
 | 计费方式 | 固定席位许可（Seat-based） | 席位许可 + 预付费共享 Token 包（\$1,250/25,000/年） | 席位许可 + 按工作量/价值计量的广泛用量计费 |

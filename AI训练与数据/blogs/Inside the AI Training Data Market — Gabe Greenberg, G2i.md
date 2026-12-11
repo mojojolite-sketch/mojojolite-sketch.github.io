@@ -34,13 +34,6 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 > 口径与利益披露：本集为 Latent Space（Shawn Wang / swyx 主持）于 AI Engineer CODE 2026 现场录制的 32:22 专访；需先标注利益关联——[G2i 官网](https://www.g2i.ai/)不仅为大会联合主办方，亦直接赞助了本集节目。访谈中涉及的 \$15M→\$100M 营收跃迁、客户数与未来三倍增长预期均为创始人单方面未审计陈述，已于下文与官方资料交叉核验。
 
-<!-- primary-visual-gallery:begin -->
-![原站原图](assets/auto_web_d26083b8_fig1.webp)
-![原站原图](assets/auto_web_d26083b8_fig2.webp)
-![原站原图](assets/auto_web_d26083b8_fig3.webp)
-![原站原图](assets/auto_web_d26083b8_fig4.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、业务切口与核心机制
 
 1. 从「6,000 人众包标注」转向「Staff 级工程师 + 可验证 RL 环境」：Gabe Greenberg 指出，2023–2024 年早期 RLHF 项目动辄招募 6,000 名中级工程师（或发展中国家低薪众包）做偏好了然的文本二选一（导致模型高频输出 delve 等模板词）；2025–2026 年前沿实验室采购对象已切换为具备 10+ 年经验的 Staff 级软件/基础设施/安全工程师，交付物不再是静态问答，而是包含真实种子数据（Seed Data）、工作环境与数百条自动化评分细则（Rubrics）及验证器（Verifiers）的强化学习环境（RL Environments）。

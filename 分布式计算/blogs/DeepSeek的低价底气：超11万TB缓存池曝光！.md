@@ -37,8 +37,6 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggreg
 ![原站图表 · EP8 vs. EP64 decode throughput](assets/auto_web_5b035682_fig2.webp)
 ![原站图表 · Prefill: non-cached input throughput vs. latency](assets/auto_web_5b035682_fig3.webp)
 ![原站图表 · Decode: output throughput vs. per-user speed](assets/auto_web_5b035682_fig4.webp)
-![原站图表 · Prefill: non-cached input throughput vs. latency](assets/auto_web_5b035682_fig5.webp)
-![原站图表 · Decode: output throughput vs. per-user speed](assets/auto_web_5b035682_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、百 PiB 级 3FS 缓存池与存储服务器硬件拓扑

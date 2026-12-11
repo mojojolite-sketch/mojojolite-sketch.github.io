@@ -42,7 +42,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig1.webp)
-![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、核心机制与关键数据

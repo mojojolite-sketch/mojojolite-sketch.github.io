@@ -51,8 +51,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ### 横向对比
 
-![机制横向对比：朱雀三号遥二 (ZQ-3 Y2) vs 长征十号乙 (CZ-10B) vs 天龙三号遥一 (Tianlong-3 Y1)](assets/auto_f2bd57f7_matrix.svg)
-
 | 维度 | 朱雀三号遥二 (ZQ-3 Y2) | 长征十号乙 (CZ-10B) | 天龙三号遥一 (Tianlong-3 Y1) |
 | --- | --- | --- | --- |
 | 研制主体 | 蓝箭航天 (LandSpace) | 航天科技集团一院 (CASC CALT) | 天兵科技 (Space Pioneer) |

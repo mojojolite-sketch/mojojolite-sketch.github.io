@@ -32,10 +32,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 - 背景与归属（口径与利益相关方披露）：本导读在已归档前序研判 [DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)](DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md) 基础上，穿透补采 TrendForce 2026-11-27 官方新闻稿、Micron 2026-09-30 FY26 Q4 财报及 FY26 Form 10-K（2026-10-09）、SK Hynix 2026-10-28 Q3 官方财报新闻稿，并对照消费硬件媒体 Windows Latest（2026-11-30，作者 Abhijith M B）整理的 Windows 11 26H2 与 OEM 降配案例。立场上，存储原厂在创纪录毛利率（Micron 86.8%、SK Hynix 营业利润率 80%）下倾向于通过锁单与长缺口叙事引导客户签订长期照付不议协议；PC OEM（如 Acer）则迫切期望降价以修复终端销量。
 - 核心实证与边界：TrendForce 11-27 明确传统 DRAM 合约价将于 2027 下半年持平、2028Q1 全品类转跌（悲观情景提前至 2027Q4），而 Micron FY26Q4 营收飙升至 542.29 亿美元、SK Hynix Q3 营收首破 100 万亿韩元并签下覆盖 2027–2028 年逾 50% 产能的 5 年期 LTA。边界在于：Micron 电话会「2027 年超 75% 产能已锁单、未见供需平衡点」及 SK Hynix「2029 年前售罄」部分出自高管口头问答与媒体转述，且原厂 LTA 实则内嵌随市价浮动的上下限价格带机制。
 
-<!-- primary-visual-gallery:begin -->
-![原站原图](assets/auto_web_4332d9dc_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、增量信源对照：TrendForce 11-27 预警与广发证券三情景再校
 
 对照库内前作 [广发证券（Jeff Pu）/ TrendForce 11-25 导读](DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md)，本次补抓的 TrendForce 2026-11-27 官方新闻稿补充了价格反转的三项全新宏观与产业催化变量：

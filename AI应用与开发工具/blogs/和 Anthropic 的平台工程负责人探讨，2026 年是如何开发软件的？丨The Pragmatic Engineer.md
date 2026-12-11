@@ -91,8 +91,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ### 横向对比
 
-![机制横向对比：Anthropic vs Cognition](assets/auto_ec57e74b_matrix.svg)
-
 #### 表 1：Anthropic 两大核心平台重构项目的架构切分与量化收益对比（来源：The Pragmatic Engineer 访谈及 Anthropic 官方工程博客）
 
 | 重构项目 | 原有瓶颈与耦合形态 | 重构选型与核心机制 | 耗时与团队 | 已披露量化效果与边界 |

@@ -63,8 +63,6 @@ origin_domain: "sec"
 
 ### 横向对比
 
-![机制横向对比：Saxo Bank 期权简报 vs Anthropic S-1/A-3 vs Gerstner vs Druckenmiller](assets/auto_e033cb0f_matrix.svg)
-
 | 观察维度 | Saxo Bank 期权简报（2026-11-23） | Anthropic S-1/A-3（2026-11-17） | Gerstner vs Druckenmiller（TomorrowX） |
 | :--- | :--- | :--- | :--- |
 | 核心事实锚点 | VIX 收 35.89（盘中 40）、VVIX 138.03、VIX3M/VIX 0.86；S&P 500 跌 3.70%、NVIDIA 跌 14.01%、SMH 跌 10.60% | 9M26 营收 \$33.242B（Q3 +1,127%）、10 月末 Run-Rate \$81B；Non-GAAP 营业利润 +\$4.081B、OCF +\$6.569B | Gerstner：2 GW 仅 26%（500 MW）服务付费客户，拟下最大单；Druckenmiller：股票净敞口归零，转做空铜 |

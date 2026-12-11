@@ -107,8 +107,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ### 4. 具身智能演化核心维度横向对比表
 
-![机制横向对比：行业传统共识 vs 旧金山一线访谈与非共识洞察](assets/auto_ff82e5b9_matrix.svg)
-
 | 核心观察维度 | 行业传统共识（Early Consensus） | 旧金山一线访谈与非共识洞察（Alex Zheng / SF Frontier） | 一手实证支持与定量依据 |
 | :--- | :--- | :--- | :--- |
 | 数据生产范式 | 依赖人海战术真机遥操作、第一视角人手视频及触觉手套演示 | 合成仿真与 Agent 自生成数据成为绝对主导；Code-as-Policy 闭环纠偏替代人类在环 | • 单目人手追踪误差 25–31 mm（EgoExo4D），重定向至灵巧手在指尖再增 1–14 mm（T-800/Teleopit）<br/>• NVIDIA FLORA 以 Astra 1/125 成本打稠密进度奖励<br/>• Ai2 MolmoBot 纯仿真零样本抓取反超真机数据训练的 $\pi_{0.5}$；Eka 纯仿真 RL 训练 VFA |

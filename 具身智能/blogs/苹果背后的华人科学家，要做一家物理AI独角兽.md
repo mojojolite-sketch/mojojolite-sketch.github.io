@@ -39,13 +39,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Mesh generation results from our method on different input images. Our meth…](assets/auto_pdf_77d4ca33_fig1.webp)
-![原站图表 · RoboLab scene for ReorientJug](assets/auto_web_77d4ca33_fig1.webp)
 ![原论文 p.4 · Figure 2. The framework of our Direct3D-S2. We propose a fully end-to-end sparse SDF…](assets/auto_pdf_77d4ca33_fig2.webp)
-![原站图表 · RoboLab scene for Stack3RubiksCube](assets/auto_web_77d4ca33_fig2.webp)
 ![原论文 p.5 · Figure 3. The framework of our Spatial Sparse Attention (SSA). We partition the input…](assets/auto_pdf_77d4ca33_fig3.webp)
-![原站图表 · RoboLab scene for TakeSpatulaOffShelf](assets/auto_web_77d4ca33_fig3.webp)
 ![原论文 p.8 · Figure 4. Qualitative comparisons between other image-to-3D methods and our approach.](assets/auto_pdf_77d4ca33_fig4.webp)
-![原站图表 · RoboLab scene for FoodPackingByColor](assets/auto_web_77d4ca33_fig4.webp)
 ![原论文 p.9 · Figure 5. User Study for Image-to-3D Generation.](assets/auto_pdf_77d4ca33_fig5.webp)
 ![原论文 p.10 · Figure 6. Qualitative comparisons of VAE reconstruction results. Note that we used a…](assets/auto_pdf_77d4ca33_fig6.webp)
 ![原论文 p.11 · Figure 7. Comparison of the forward and backward time of our SSA and FlashAttention…](assets/auto_pdf_77d4ca33_fig7.webp)

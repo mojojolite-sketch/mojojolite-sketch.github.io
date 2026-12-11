@@ -37,15 +37,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 - 背景与归属：原文由独立开发者与逆向工程师 cubk（GitHub @cubk1）于 2026-11-27 发布于个人站点 cubk.cn（阅读量 2,525 次），经开发者 tuxzz 指正 C/Fortran 示例后于文中增补勘误；2026-12-09 由 @Pisone_eroVer 在 X 平台截图转发后走红（单条推文 237,847 次浏览、1,321 次点赞、110 次转发、544 次收藏）。文章点名解剖的两个开源项目分别为 unknowbug 维护的 CoreSwap（GitHub 28 stars）与 Ludovic Marie 发起的 Horizon（horizon-rust/horizon，GitHub 11,938 stars）。
 - 核心实证与边界：核查一手仓库可知，CoreSwap 早期在 B 站宣发声称「C++ 重写带来 10-20 倍性能提升」，而其 2026-08-30 改写为 Rust 后的 v1.0.28 README 实测显示，在 16,129 个区块全量预生成测试中耗时由原版 Java 的 190 秒降至 151 秒（约 1.26 倍），4,225 区块由 47-50 秒降至 36-38 秒（约 1.3 倍）；Horizon 官方宣称在 Ryzen 7 9800X3D 与 RTX 5080 环境下比 Java + Sodium + Lithium + FerriteCore 组合高出 38% 帧率、启动快 3.5 倍，但 cubk 在「天坑乱斗」挂机场景下的实测图显示 Horizon（Vulkan）帧率低于 Fabric 26.3 + Sodium JIT（Vulkan）。当前 X 原推下的 56 条回复与 24 条引用帖及 B 站早期视频受平台登录与媒体流限制未能抓取全文，已在缺口中标注 unavailable。
 
-<!-- primary-visual-gallery:begin -->
-![原站图表 · alt text](assets/auto_web_831d8f7a_fig1.webp)
-![原站图表 · alt text](assets/auto_web_831d8f7a_fig2.webp)
-![原站图表 · alt text](assets/auto_web_831d8f7a_fig3.webp)
-![原站图表 · alt text](assets/auto_web_831d8f7a_fig4.webp)
-![原站图表 · alt text](assets/auto_web_831d8f7a_fig5.webp)
-![原站图表 · alt text](assets/auto_web_831d8f7a_fig6.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、事件前言后语：从 CoreSwap 炒作到 Horizon 走红的重写链条
 
 这场争论跨越了 2026 年 8 月至 12 月的四个关键节点，把「AI 辅助编程降低重写门槛」与「遗留大生态的性能现实」推到了同一张台面上：

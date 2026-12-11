@@ -776,16 +776,6 @@ function openEntityModal(entityRef, updateHash = true) {
     }
   }
 
-  const srcLink = document.getElementById('rd-source-link');
-  if (ent.accounts && ent.accounts[0]?.url) {
-    srcLink.href = ent.accounts[0].url;
-    srcLink.textContent = ent.accounts[0].platform + ' ↗';
-    srcLink.style.display = 'inline-block';
-  } else {
-    srcLink.removeAttribute('href');
-    srcLink.style.display = 'none';
-  }
-
   const accHtml = (ent.accounts || []).map(a => `<a href="${escHtml(a.url)}" target="_blank" rel="noopener" class="reader-action-pill" style="margin-right:10px;margin-bottom:4px;display:inline-block;border-bottom:1px dotted var(--rule-strong);">${escHtml(a.platform)}（${escHtml(a.display)}）↗</a>`).join('');
   const cleanPos = String(ent.positioning || '').trim();
   const hasPos = Boolean(cleanPos && !/^[-—–]+$/.test(cleanPos));
@@ -1644,18 +1634,21 @@ function openBlogModal(blogRef, updateHash = true) {
   }
   const bcType = document.getElementById('rd-breadcrumb-type');
   if (bcType) bcType.textContent = '单篇导读 · ' + (b.source || '一手信源');
-  document.getElementById('rd-badge').textContent = ['单篇导读', b.date, '信源：' + b.source].filter(Boolean).join(' · ');
-  document.getElementById('rd-title').textContent = b.title;
-  const srcLink = document.getElementById('rd-source-link');
-  if (b.originUrl && /^https?:\/\//.test(b.originUrl)) {
-    srcLink.href = b.originUrl;
-    srcLink.textContent = '原站 ↗';
-    srcLink.title = '一手原站（' + getSourceLabel(b.originUrl).replace(' ↗', '') + '）';
-    srcLink.style.display = 'inline-block';
-  } else {
-    srcLink.removeAttribute('href');
-    srcLink.style.display = 'none';
+  const badgeEl = document.getElementById('rd-badge');
+  if (badgeEl) {
+    const badgeParts = ['单篇导读', b.date].filter(Boolean).map(escHtml);
+    if (b.originUrl && /^https?:\/\//.test(b.originUrl)) {
+      const originLabel = getSourceLabel(b.originUrl).replace(' ↗', '');
+      const srcLabel = b.source || originLabel;
+      badgeParts.push(
+        '信源：<a class="reader-source-link" href="' + escHtml(b.originUrl) + '" target="_blank" rel="noopener" title="' + escHtml('一手原站（' + originLabel + '）') + '">' + escHtml(srcLabel) + ' ↗</a>'
+      );
+    } else if (b.source) {
+      badgeParts.push('信源：' + escHtml(b.source));
+    }
+    badgeEl.innerHTML = badgeParts.join(' · ');
   }
+  document.getElementById('rd-title').textContent = b.title;
   const metaStripEl = document.getElementById('rd-meta-strip');
   const syncCrossRefJumpStrip = () => {};
   if (metaStripEl) {

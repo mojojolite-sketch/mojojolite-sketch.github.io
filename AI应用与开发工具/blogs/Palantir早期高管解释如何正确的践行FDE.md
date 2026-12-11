@@ -58,8 +58,6 @@ origin_domain: "youtube"
 
 ### 横向对比
 
-![机制横向对比：传统水平 SaaS vs Palantir / AI Agent FDE 模式 vs 退化陷阱](assets/auto_e131d69d_matrix.svg)
-
 | 维度 | 传统水平 SaaS（PMF 后标准路径） | Palantir / AI Agent FDE 模式 | 退化陷阱（纯定制咨询/外包） |
 | :--- | :--- | :--- | :--- |
 | 市场成熟度与前提 | 市场边界清晰，存在可替代的现有软件标品 | 无现成标品或业务高度异质（跨多细分 segment） | 承接客户既有 IT 体系的零散外包需求 |

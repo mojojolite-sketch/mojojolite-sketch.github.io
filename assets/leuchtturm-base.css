@@ -730,14 +730,6 @@ dialog.reader-dialog::backdrop {
   gap: 10px 16px;
   flex-wrap: wrap;
 }
-.reader-topbar .rw-omnibox:not(.is-open) {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
-  opacity: 0;
-  pointer-events: none;
-}
 .reader-topbar .rw-omnibox-bar {
   height: 28px;
   width: min(178px, calc(100vw - 140px));
@@ -955,6 +947,16 @@ dialog.reader-dialog::backdrop {
   color: var(--accent);
   font-weight: 400;
   letter-spacing: 0.03em;
+}
+.reader-kicker .reader-source-link {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+  padding-bottom: 1px;
+}
+.reader-kicker .reader-source-link:hover {
+  border-bottom-style: solid;
+  opacity: 0.82;
 }
 .reader-title {
   font-family: var(--font-serif);

@@ -38,8 +38,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ![原站图表 · Legacy vs lean Gemini 4 Neon stack](assets/auto_web_77581dff_fig1.webp)
 ![原站图表 · On-demand skill and tool loading](assets/auto_web_77581dff_fig2.webp)
 ![原站图表 · Context retention and phase handoffs](assets/auto_web_77581dff_fig3.webp)
-![原站图表 · a benchmark table](assets/auto_web_77581dff_fig4.webp)
-![原站图表 · a chart showing AA Index v5.01 cost per task](assets/auto_web_77581dff_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、核心机制与关键数据

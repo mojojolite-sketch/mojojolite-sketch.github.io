@@ -34,17 +34,6 @@ origin_domain: "podcast"
 
 > 口径与利益披露：Huberman Lab 单集时间戳包含商业赞助商时段（Eight Sleep、Our Place、AG1、Joovv、Function）及官方信息流入口（Daily Blueprint、Neural Network Newsletter、NSDR），且 Show Notes 资源栏直接附带 Paul Stamets 旗下商业产品链接（Host Defense Agarikon、Host Defense Turkey Tail、Host Defense BrainPower Stack）；Saxe et al. (2026) 的试验用药 FoTv 与惰性有机糙米安慰剂均由 Fungi Perfecti, LLC 按 cGMP 标准研制提供，且该司 3 名研发人员（Zolton J. Bair、Chase Beathard、Renee A. Davis）担任共同作者；Doar et al. (2026) 全部 5 名作者（含 Paul Stamets）均隶属于 Fungi Perfecti, LLC R&D 部门，受试原料直接采用商业产品 Host Defense Agarikon 粉末。
 
-<!-- primary-visual-gallery:begin -->
-![原站图表 · Fig. 2](assets/auto_web_4b3f65eb_fig1.webp)
-![原站图表 · Fig. 3](assets/auto_web_4b3f65eb_fig2.webp)
-![原站图表 · Fig. 4](assets/auto_web_4b3f65eb_fig3.webp)
-![原站图表 · Percent cell viability of human peripheral blood mononuclear cells (PBMCs) treated with…](assets/auto_web_4b3f65eb_fig4.webp)
-![原站图表 · Panel A shows a PCA plot comparing agarikon and vehicle groups, with clear separation by…](assets/auto_web_4b3f65eb_fig5.webp)
-![原站图表 · (A) Antioxidant capacity of agarikon over time in water and (B) ethanol as evaluated by…](assets/auto_web_4b3f65eb_fig6.webp)
-![原站图表 · Figure with three bar charts showing experimental results. Panel A: IL-1RA concentration…](assets/auto_web_4b3f65eb_fig7.webp)
-![原站图表 · Bar chart titled “Influenza A Selectivity Index for Agarikon” compares selectivity index…](assets/auto_web_4b3f65eb_fig8.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、核心机制与关键数据
 
 #### 1. 疫苗辅助临床试验机制与定量边界（Saxe et al., BMC Immunology 2026）

@@ -32,15 +32,6 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 - 背景与归属（口径与利益相关方披露）：本导读直接锚定四份官方一手源——Amazon 2026-10-30 发布的 Q3 财报芯片业务官方实录（CEO Andy Jassy 口径）、AWS What's New 官方发布（2026-10-20）、PyTorch 官方博客与 Annapurna Labs 团队联合技术披露（2026-10-19），以及 Amazon re:Invent 2026 官方发布（2026-12-01）。管理层有明确动机通过强调自研芯片逾 250 亿美元年化营收运行率与外部化路线，证明巨额基建投入的资产回报并削弱市场对单一云锁定的顾虑。
 - 核心实证与边界：2026Q3 AWS 营收同比增长 39.3% 至 460 亿美元（Form 10-Q 精确值 45,984 百万美元），Trainium 与 Graviton 收入承诺均同比增超 20 倍，Q3 单季为客户节省逾 20 亿美元，推理已占 AWS AI 营收半数以上。实证边界在于：2027 年末外部供货的物理交付形态（芯片、服务器或整机柜）、定价及毛利尚未公布；TorchNeuron 仍处 Public Beta 且尚无 GA 日期，2026 年 8 月 PyTorch 上游 15.4 万项测试中存在约 3.9 万项 Neuron 主动跳过（含约 2.2 万项算子未原生下沉）及固定输入尺寸约束。
 
-<!-- primary-visual-gallery:begin -->
-![原站原图](assets/auto_web_d2152154_fig1.webp)
-![原站原图](assets/auto_web_d2152154_fig2.webp)
-![原站原图](assets/auto_web_d2152154_fig3.webp)
-![原站原图](assets/auto_web_d2152154_fig4.webp)
-![原站原图](assets/auto_web_d2152154_fig5.webp)
-![原站原图](assets/auto_web_d2152154_fig6.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、战略转向：Trainium 外部供货、250 亿美元芯片运行率与 re:Invent 路线
 
 1. 商业口径与外部化触发：2026-10-29 Q3 财报电话会及 10-30 官方实录中，Amazon CEO Andy Jassy 确认「由于 Trainium 需求极为强劲，客户持续呼吁将其开放至 AWS 之外，公司计划于 2027 年末实现外部部署」。Amazon 自研硅组合（Trainium、Graviton、Nitro）已在 2026Q2 突破 250 亿美元年化运行率并于 Q3 保持三位数同比增速；老一代 Trainium 短期容量溢价高于 2026 上半年，Graviton5 发布后前代 Graviton 积压订单仍环比翻倍（累计为客户节省约 118 亿美元，Graviton 较替代方案具 30%–40% 性价比优势）。

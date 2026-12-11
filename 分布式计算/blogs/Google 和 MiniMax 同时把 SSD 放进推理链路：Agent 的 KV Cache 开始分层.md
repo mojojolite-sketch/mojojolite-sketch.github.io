@@ -32,10 +32,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "inline_pr
 - 核心实证与边界：Google 公布自 11 月 29 日以来全球缓存未命中约减半、多数场景命中率提升 10% 以上，Gemini 4 SSD 缓存最长保留 12 小时并保持 95% 折扣（按原价 5% 计费），但采用尽力而为（best-effort）策略且排除零数据保留（ZDR）例外项目。MiniMax 在 4 节点 32 块 SSD 集群上回放 429 个 DeepSWE 会话（51,225 次请求，平均 prompt 114.4K token）显示，768 并发时达到全 HBM 方案吞吐的 99.3%（38.5K 对 38.8K token/s，读取停顿 1.7%），在 25 ms 中位 TPOT 目标下达到 53.8K token/s（全 HBM 的 1.39 倍）；实证边界在于上述数值均为 MiniMax 内部回放自测，尚无第三方独立复现，且 MFlashKV 需要模型-存储协同训练，开源仓库目前未包含索引器与 M4 模型权重。
 
 <!-- primary-visual-gallery:begin -->
-![原站图表 · MiniMax M4 benchmark overview](assets/auto_web_1cd13a9a_fig1.webp)
-![原站图表 · M4 throughput on Huawei 950DT vs NVIDIA GB300](assets/auto_web_1cd13a9a_fig2.webp)
-![原站图表 · Model Pricing (USD)](assets/auto_web_1cd13a9a_fig3.webp)
-![原站图表 · MiniMax-M4 agentic benchmark results and decoding throughput](assets/auto_web_1cd13a9a_fig4.webp)
+![原站图表 · MiniMax-M4 agentic benchmark results and decoding throughput](assets/auto_web_1cd13a9a_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、Google Gemini 4：请求级 RAM 与加密 SSD 双层隐式缓存

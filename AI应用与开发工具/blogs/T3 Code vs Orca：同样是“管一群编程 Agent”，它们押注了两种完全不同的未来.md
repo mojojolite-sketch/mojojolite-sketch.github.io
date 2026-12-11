@@ -39,10 +39,6 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 > 口径与利益披露：T3 Code（Ping Labs / T3 Tools）、Orca（Stably AI）、Herdr 与 Pi 的功能描述及设计主张均来自各自官方开源仓库与产品文档。Ping Labs 强调非 token 转售立场但严格保留商业商标权；Stably AI 作为 Y Combinator 支持的商业公司，在开源 ADE 文档外同步运营 Plugins 与 Enterprise 产品线，对其“100 % 开箱即用”体验与多代理编排成熟度的陈述需结合 Experimental 标注审慎评估。
 
-<!-- primary-visual-gallery:begin -->
-![原站图表 · Herdr on an unfolded Android foldable: the sidebar and a Claude Code terminal side by si…](assets/auto_web_47159f08_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、核心机制与关键数据
 
 #### 1. T3 Code：事件溯源控制面与极速跨端遥控

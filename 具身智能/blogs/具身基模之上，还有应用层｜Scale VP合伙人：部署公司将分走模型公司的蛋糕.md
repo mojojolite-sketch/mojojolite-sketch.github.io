@@ -56,8 +56,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 
 ### 横向对比
 
-![机制横向对比：阵营一：模型与数采方 vs 阵营二：全栈垂直部署方 vs 阵营三：古典自动化升级方](assets/auto_a910bfc9_matrix.svg)
-
 | 维度 | 阵营一：模型与数采方 | 阵营二：全栈垂直部署方 | 阵营三：古典自动化升级方 |
 | --- | --- | --- | --- |
 | 代表主体 | Physical Intelligence、Skild、Generalist；Mecka、XDOF、Micro1、Mercor、Scale AI | Watney、Bedrock、Ultra、Foundry | Locus Robotics（Scale VP 组合） |

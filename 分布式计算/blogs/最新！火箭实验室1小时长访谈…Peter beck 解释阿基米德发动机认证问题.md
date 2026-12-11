@@ -61,8 +61,6 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ### 横向对比
 
-![机制横向对比：Rocket Lab vs Stoke Space](assets/auto_beec6a72_matrix.svg)
-
 | 对比维度 | Rocket Lab（Neutron OSC 承诺） | Stoke Space（Cape Canaveral 二号台） | 参照口径 / 备注 |
 | :--- | :--- | :--- | :--- |
 | 宣布时间与机构 | 2026-11-09 · Department of War OSC | 2026-10-26 · Department of War OSC | 均为 OSC Credit Program 有条件贷款承诺 |

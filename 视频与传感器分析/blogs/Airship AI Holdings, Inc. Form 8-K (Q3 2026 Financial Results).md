@@ -53,8 +53,6 @@ origin_domain: "sec"
 
 ### 横向对比
 
-![机制横向对比：Airship AI vs Ouster + Stereolabs](assets/auto_dc20c13a_matrix.svg)
-
 在「视频与传感器分析」赛道（锚点 F1/F2）中，将 Airship AI（Form 8-K）与同赛道刚入库的 [Ouster Q3 2026 Form 10-Q](Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md) 进行同季横向对比：
 
 | 对比维度 | Airship AI（NASDAQ: AISP · 2026 Q3 8-K） | Ouster + Stereolabs（NASDAQ: OUST · 2026 Q3 10-Q） |

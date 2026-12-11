@@ -31,13 +31,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig1.webp)
-![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig2.webp)
-![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig3.webp)
-![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig4.webp)
-![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig5.webp)
-![原站图表 · The augmented LLM](assets/auto_web_a9d50029_fig6.webp)
-![原站图表 · The prompt chaining workflow](assets/auto_web_a9d50029_fig7.webp)
-![原站图表 · The routing workflow](assets/auto_web_a9d50029_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、业务切口与核心机制（Context Engineering 两条铁律）
@@ -55,8 +48,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 - 本工作台推断：Walden Yan 这篇 2025 年 6 月文章的关键预判在「并行写手冲突」与「人类级低熵沟通尚待单代理能力成熟」；但其「暂不建议构建多代理」的结论高度受限于 2025 年中期的模型上下文遵循能力与只读/写入解耦缺失，10 个月后 Cognition 自身即在 2026-04-22 发文（参见同期收录的 Multi-Agents 演进复盘）以及通过 [Devin Review 与嵌套管理架构](快速冲击%20750%20亿美元估值，Cognition凭什么？.md) 对这一边界进行了条件修正。
 
 ### 三、赛道横向对比（2025 年中三种 Agent 协作范式）
-
-![机制横向对比：单线程线性 + 专用历史压缩 vs 主代理 + 只读检索子代理 vs 对等自由协商多代理网络](assets/auto_a9d50029_matrix.svg)
 
 | 架构范式 | 代表实现 | 上下文共享与写入权限 | 工程可靠性与主要瓶颈（2025-06 口径） |
 | :--- | :--- | :--- | :--- |

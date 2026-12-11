@@ -20,9 +20,9 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [SemiAnalysis × 伯恩斯坦深度对话：AI最缺的可能不是电力，当下该如何审视英伟达？](../../blogs/SemiAnalysis%20%C3%97%20%E4%BC%AF%E6%81%A9%E6%96%AF%E5%9D%A6%E6%B7%B1%E5%BA%A6%E5%AF%B9%E8%AF%9D%EF%BC%9AAI%E6%9C%80%E7%BC%BA%E7%9A%84%E5%8F%AF%E8%83%BD%E4%B8%8D%E6%98%AF%E7%94%B5%E5%8A%9B%EF%BC%8C%E5%BD%93%E4%B8%8B%E8%AF%A5%E5%A6%82%E4%BD%95%E5%AE%A1%E8%A7%86%E8%8B%B1%E4%BC%9F%E8%BE%BE%EF%BC%9F.md)
+### [My Conversation with Dylan Patel and Stacy Rasgon（CASPA 2026半导体展望：载板与光器件瓶颈、存储涨价及NVIDIA定价权）](../../blogs/SemiAnalysis%20%C3%97%20%E4%BC%AF%E6%81%A9%E6%96%AF%E5%9D%A6%E6%B7%B1%E5%BA%A6%E5%AF%B9%E8%AF%9D%EF%BC%9AAI%E6%9C%80%E7%BC%BA%E7%9A%84%E5%8F%AF%E8%83%BD%E4%B8%8D%E6%98%AF%E7%94%B5%E5%8A%9B%EF%BC%8C%E5%BD%93%E4%B8%8B%E8%AF%A5%E5%A6%82%E4%BD%95%E5%AE%A1%E8%A7%86%E8%8B%B1%E4%BC%9F%E8%BE%BE%EF%BC%9F.md)
 
-2026-10-26 · 来源：Dylan Patel × Stacy Rasgon (Chipstrat) · 状态：已整理
+2026-10-24 · 来源：Chipstrat · Austin Lyons (Dylan Patel & Stacy Rasgon) · 状态：已整理
 
 [单篇导读（blogs/）](../../blogs/SemiAnalysis%20%C3%97%20%E4%BC%AF%E6%81%A9%E6%96%AF%E5%9D%A6%E6%B7%B1%E5%BA%A6%E5%AF%B9%E8%AF%9D%EF%BC%9AAI%E6%9C%80%E7%BC%BA%E7%9A%84%E5%8F%AF%E8%83%BD%E4%B8%8D%E6%98%AF%E7%94%B5%E5%8A%9B%EF%BC%8C%E5%BD%93%E4%B8%8B%E8%AF%A5%E5%A6%82%E4%BD%95%E5%AE%A1%E8%A7%86%E8%8B%B1%E4%BC%9F%E8%BE%BE%EF%BC%9F.md) · [微信原件](../../../../raw/88f5d08d5f9af0954aefd03eed328c275d3e32d33ab01b1b9c2588229ce50813) · 固定版本 `digest-material-88f5d08d5f9af0954aefd03eed328c275d3e32d33ab01b1b9c2588229ce50813@1`
 

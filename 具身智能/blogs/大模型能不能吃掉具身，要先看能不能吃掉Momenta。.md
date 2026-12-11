@@ -34,13 +34,6 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 > 口径与利益披露：Momenta 招股章程属于 IPO 募资法定披露文件，具有向二级市场论证软件 Tier-1 规模效应、R6 强化学习迭代壁垒与盈利路径的商业激励，其中模型安全倍率提升（如 8 倍、4 倍、2.5 倍）均为公司内部测试数据；Astranomy 为 NVIDIA 旗下实验室发表的实证研究，其自研世界动作模型 Cosmos3-Nano-Policy 作为被评估与编排基线之一，且全部实验均在推理暂停的仿真环境中完成。
 
-<!-- primary-visual-gallery:begin -->
-![原站图表 · RoboLab scene for ReorientJug](assets/auto_web_6b9138cf_fig1.webp)
-![原站图表 · RoboLab scene for Stack3RubiksCube](assets/auto_web_6b9138cf_fig2.webp)
-![原站图表 · RoboLab scene for TakeSpatulaOffShelf](assets/auto_web_6b9138cf_fig3.webp)
-![原站图表 · RoboLab scene for FoodPackingByColor](assets/auto_web_6b9138cf_fig4.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、核心机制与关键数据
 
 #### 1. Momenta 量产工程底座与商业飞轮（招股章程）

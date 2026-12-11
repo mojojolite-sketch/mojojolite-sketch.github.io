@@ -37,13 +37,9 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 ![原站图表 · Figure 1: Every task follows three rules: the agent acts for one employee, people answer…](assets/auto_web_f86e0be8_fig1.webp)
 ![原站图表 · Figure 2: How a Cooperation Bench run is scored. The judge grades the final state of the…](assets/auto_web_f86e0be8_fig2.webp)
 ![原站图表 · Three drawings, one per rule. 1. The agent acts for one employee: it has that person's a…](assets/auto_web_f86e0be8_fig3.webp)
-![原站图表 · Three drawings, one per rule. 1. The agent acts for one employee: it has that person's a…](assets/auto_web_f86e0be8_fig4.webp)
-![原站图表 · Three drawings for the task The missing watch. The obstacle: Marcus posts that the techn…](assets/auto_web_f86e0be8_fig5.webp)
-![原站图表 · Three drawings for the task The missing watch. The obstacle: Marcus posts that the techn…](assets/auto_web_f86e0be8_fig6.webp)
-![原站图表 · One square per scored run: a row for each of the 22 models and a group of three runs for…](assets/auto_web_f86e0be8_fig7.webp)
-![原站图表 · One square per scored run: a row for each of the 22 models and a group of three runs for…](assets/auto_web_f86e0be8_fig8.webp)
-![原站图表 · The 25 public tasks grouped by what is at stake: Legal 6, Privacy 5, Finance 4, Physical…](assets/auto_web_f86e0be8_fig9.webp)
-![原站图表 · The 25 public tasks grouped by what is at stake: Legal 6, Privacy 5, Finance 4, Physical…](assets/auto_web_f86e0be8_fig10.webp)
+![原站图表 · Three drawings for the task The missing watch. The obstacle: Marcus posts that the techn…](assets/auto_web_f86e0be8_fig4.webp)
+![原站图表 · One square per scored run: a row for each of the 22 models and a group of three runs for…](assets/auto_web_f86e0be8_fig5.webp)
+![原站图表 · The 25 public tasks grouped by what is at stake: Legal 6, Privacy 5, Finance 4, Physical…](assets/auto_web_f86e0be8_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、核心机制与关键数据

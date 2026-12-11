@@ -34,10 +34,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 > 口径与利益披露：上述材料均出自 Google GitHub 开源仓库源码文档与项目官网 [egm.dev](https://egm.dev/)（页脚标注 Copyright 2026 Google LLC 与 Apache-2.0 协议）。仓库首页与官网均明确声明“This is not an officially supported Google product”，属于内部工程实践的开源工具包发布，未附带第三方商业赞助或付费基准评测报告。
 
-<!-- primary-visual-gallery:begin -->
-![原站原图](assets/auto_web_214ae8fa_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ### 一、核心机制与关键数据
 
 针对对话式 AI 编码中常见的 4 类失效模式——幻觉级联与上下文污染（Hallucination Cascades & Context Pollution）、过早实现（Premature Implementation，文档称为 Weeds Syndrome）、聊天窗口长文倾倒疲劳（Chat Dump Fatigue）与文档漂移（Documentation Drift），EGM 在 [architecture.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) 中设计了由 4 个解耦子系统构成的框架，并由人类 Software Engineer 在关键检查点保留决策所有权（Human Ownership）：
