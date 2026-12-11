@@ -6,6 +6,8 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | 聊完 50 位一线从业者，他发现机器人数据公司更像早期 Uber | Yoni Rechtman / 99% Derisible (Slow Ventures) | 1 | 有来源缺口 | [查看导读](%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md) |
+| 2026-12-11 | 四家上市公司超亿元押注，打造机器人“物理 Claude Code” | 逻辑起源 (LogicOrigin) · 有新Newin（原创报道） | 3 | 有来源缺口 | [查看导读](%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md) |
 | 2026-12-10 | 机器人零部件公司大乱斗进入四强赛了？ | Robot001 (Cybertron001 原创评述 · 交叉核查 Tesla SEC / 斯凯孚-绿的 / 上银 / 北特 / 科达利一手披露) | 7 | 有来源缺口 | [查看导读](%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%B9%B1%E6%96%97%E8%BF%9B%E5%85%A5%E5%9B%9B%E5%BC%BA%E8%B5%9B%E4%BA%86%EF%BC%9F.md) |
 | 2026-12-10 | @bfl\_ai (Black Forest Labs)：Black Forest Labs has … | Black Forest Labs | 1 | 有来源缺口 | [查看导读](%40bfl_ai%20%28Black%20Forest%20Labs%29%EF%BC%9ABlack%20Forest%20Labs%20has%20acquired%20%40mimicrobotics%2C%20the%20full-stack%20roboti.md) |
 | 2026-12-09 | 聚焦｜走进20户家庭后，Sunday的难题从数据换成了评测、硬件与控制 | Sunday Robotics | 6 | 有来源缺口 | [查看导读](%E8%81%9A%E7%84%A6%EF%BD%9C%E8%B5%B0%E8%BF%9B20%E6%88%B7%E5%AE%B6%E5%BA%AD%E5%90%8E%EF%BC%8CSunday%E7%9A%84%E9%9A%BE%E9%A2%98%E4%BB%8E%E6%95%B0%E6%8D%AE%E6%8D%A2%E6%88%90%E4%BA%86%E8%AF%84%E6%B5%8B%E3%80%81%E7%A1%AC%E4%BB%B6%E4%B8%8E%E6%8E%A7%E5%88%B6.md) |

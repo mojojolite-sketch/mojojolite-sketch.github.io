@@ -19,6 +19,7 @@
 
 - ← [北京通用人工智能研究院](../labs/%E5%8C%97%E4%BA%AC%E9%80%9A%E7%94%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%A0%94%E7%A9%B6%E9%99%A2.md) · 合作 / 联合研发 · UVTA (arXiv:2609.34182) · joint\_research（rule_verified/verified）
 - ← [Siyuan Huang](../people/Siyuan%20Huang.md) · UVTA 穿戴式视触觉外骨骼合作（human_certified/verified）
+- ← 逻辑起源 · 合作 / 联合研发 [2026-12-10..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

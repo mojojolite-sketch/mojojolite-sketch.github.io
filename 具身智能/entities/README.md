@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 251 | 151 | 115 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 186 | 307 | 142 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 253 | 152 | 117 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 189 | 309 | 144 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 15 | 18 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 90 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 134 | 91 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -155,7 +155,7 @@
 | 千寻智能 (Spirit AI) | [GitHub](https://github.com/Spirit-AI-Tech) | [查看档案](companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
 | 地瓜机器人（D-Robotics） | [Official Website](https://www.d-robotics.cc/) | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88D-Robotics%EF%BC%89.md) |
-| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [wechat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 无际科技 (Wuji Tech) | [GitHub](https://github.com/wuji-technology) | [查看档案](companies/%E6%97%A0%E9%99%85%E7%A7%91%E6%8A%80%20%28Wuji%20Tech%29.md) |
 | 柏川数据（ByteTree.AI） | [ByteTree.AI Official Website](https://www.bytetree-ai.com/) | [查看档案](companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) |
 | 科达利 (Kedali) | [Official Site](https://www.kedali.com/) | [查看档案](companies/%E7%A7%91%E8%BE%BE%E5%88%A9%20%28Kedali%29.md) |
@@ -369,6 +369,7 @@
 | Yihuai Gao | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Yihuai%20Gao.md) |
 | Yipeng Gao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Yipeng) | [RoboCodeVerse: Scaling Sim-Verified Articulat…](https://arxiv.org/abs/2612.10470v1) +1 | 1 | 2 | 1 | RoboCodeVerse 共同第一作者（University of Southern California） | [查看档案](people/Yipeng%20Gao.md) |
 | Yoko Li | [Substack](https://substack.com/@stuffyokodraws) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) | 2 | 1 | 4 | — | [查看档案](people/Yoko%20Li.md) |
+| Yoni Rechtman | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Yoni%20Rechtman.md) |
 | Yu Kong | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kong%2C+Yu) | [Spatially Prompted Visual Trajectory Predicti…](https://arxiv.org/abs/2605.20085v2) | 1 | 1 | 1 | — | [查看档案](people/Yu%20Kong.md) |
 | Yu Tian | [arXiv](https://arxiv.org/search/?searchtype=author&query=Tian%2C+Yu) | [VLA-Thinker: Boosting Vision-Language-Action …](https://arxiv.org/html/2603.14523v1) | 1 | 1 | 2 | VLA-Thinker 合著者 | [查看档案](people/Yu%20Tian.md) |
 | Yu-Cheng Chou | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Chou%2C+Y) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) | 1 | 1 | 3 | • 约翰斯·霍普金斯大学博士生，NVIDIA实习研究员。 • 师从Alan Yuille，VFlash论文共同第一作者。 • arXiv仅证… | [查看档案](people/Yu-Cheng%20Chou.md) |
@@ -400,9 +401,10 @@
 | Zuxuan Wu (吴祖煊) | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Wu%2C+Zuxuan) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) | 1 | 1 | 1 | • 复旦大学计算机科学技术学院教授、博士生导师，马里兰大学博士。 • 长期从事视频理解、多模态生成与具身智能世界模型研究，Ego4WAM 论… | [查看档案](people/Zuxuan%20Wu%20%28%E5%90%B4%E7%A5%96%E7%85%8A%29.md) |
 | 丁宁 (Ning Ding) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md) |
 | 何泳澔 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E4%BD%95%E6%B3%B3%E6%BE%94.md) |
+| 余凯 | — | 待补 | 1 | 0 | 8 | — | [查看档案](people/%E4%BD%99%E5%87%AF.md) |
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 姜旭 (Roger Jiang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) |
-| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) | 1 | 1 | 2 | — | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [wechat](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) +1 | 2 | 2 | 10 | — | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
 | 张正涛 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%BC%A0%E6%AD%A3%E6%B6%9B.md) |
@@ -472,7 +474,7 @@
 | Goodfire AI | [公司官网](https://www.goodfire.ai/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.… | [查看档案](companies/Goodfire%20AI.md) |
 | Google | [website](https://developers.googleblog.com/) | [Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | 1 | 1 | 2 | 覆盖 Gemini 机器人控制与 Real2Sim 官方工程披露 | [查看档案](companies/Google.md) |
 | HII (Huntington Ingalls Industries) | [公司官网](https://www.hii.com/) | [HII Signs Performance-based Production Agreem…](https://www.hii.com/news/hii-signs-performance-based-production-agreements-with-path-robotics-and-graymatter-robotics) | 1 | 1 | 2 | 美国最大军用造船企业（NYSE: HII），HYPR高产能生产机器人项目主导方。 | [查看档案](companies/HII%20%28Huntington%20Ingalls%20Industries%29.md) |
-| Horizon Robotics | [机构官网](https://www.horizon.auto/)、[GitHub](https://github.com/HorizonRobotics) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | — | [查看档案](companies/Horizon%20Robotics.md) |
+| Horizon Robotics | [web](https://www.horizon.auto/)、[GitHub](https://github.com/HorizonRobotics) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +2 | 3 | 3 | 9 | — | [查看档案](companies/Horizon%20Robotics.md) |
 | Huawei | [机构官网](https://www.huawei.com/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | — | [查看档案](companies/Huawei.md) |
 | huggingface | [GitHub](https://github.com/huggingface) | [SmolVLA: A vision-language-action model for a…](https://arxiv.org/abs/2506.01844) | 1 | 1 | 1 | 发布 SmolVLA 与 LeRobot 社区数据集生态 | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [Physical Intelligence wants a \$20 billion val…](https://www.humanoidmegahub.com/news/physical-intelligence-wants-a-20-billion-valuation-and-has-zero-revenue-heres-th) | 1 | 1 | 2 | 汇总追踪 Bloomberg 融资报道及部署伙伴公开信息 | [查看档案](companies/HumanoidMegaHub.md) |
@@ -511,7 +513,7 @@
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
 | OMRON | [机构官网](https://www.omron.com/global/en/) | [Omron signs agreement to acquire OnLogic](https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic) | 1 | 1 | 2 | • 日本工业自动化公司，覆盖工厂与边缘计算。 • 文章披露收购OnLogic补边缘算力。 • 全球入口本机Akamai拒绝，人工入口待复核。 | [查看档案](companies/OMRON.md) |
-| OpenAI | [机构官网](https://openai.com/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 4 | 1 | 11 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [机构官网](https://openai.com/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 5 | 1 | 16 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | OpenRoboto | [Web](https://openroboto.ai/) | [Jev robot control: Jev vs GPT-6 Astra vs GPT-…](https://github.com/openroboto-ai/jev-robot-control) | 1 | 1 | 4 | — | [查看档案](companies/OpenRoboto.md) |
 | openroboto-ai | [GitHub](https://github.com/openroboto-ai) | [Jev robot control: Jev vs GPT-6 Astra vs GPT-…](https://github.com/openroboto-ai/jev-robot-control) | 1 | 1 | 4 | — | [查看档案](companies/openroboto-ai.md) |
 | openvla | [GitHub](https://github.com/openvla) | [OpenVLA: An Open-Source Vision-Language-Actio…](https://arxiv.org/abs/2406.09246) +1 | 2 | 2 | 3 | 开源 7B VLA 权重与 OFT 微调仓 | [查看档案](companies/openvla.md) |
@@ -589,6 +591,7 @@
 | 地瓜机器人 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
 | 地瓜机器人（D-Robotics） | [Official Website](https://www.d-robotics.cc/) | [面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践－Q…](https://qcon.infoq.cn/2026/beijing/presentation/6983) | 1 | 1 | 3 | — | [查看档案](companies/%E5%9C%B0%E7%93%9C%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88D-Robotics%EF%BC%89.md) |
 | 大晓机器人（ACE Robotics） | [Official Website](https://www.acerobotics.com/) | [ACE Robotics (大晓机器人) 酒店洗衣双脑协同披露 (2026-11-10) …](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) +1 | 2 | 2 | 5 | 联合研发与工程算力提供方。 | [查看档案](companies/%E5%A4%A7%E6%99%93%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88ACE%20Robotics%EF%BC%89.md) |
+| 天机 | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/%E5%A4%A9%E6%9C%BA.md) |
 | 奥比中光 (Orbbec) | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E5%A5%A5%E6%AF%94%E4%B8%AD%E5%85%89%20%28Orbbec%29.md) |
 | 宇树科技 (Unitree Robotics) | [Official Website](https://www.unitree.com/) | [Unitree Dex5-S 1:1 Human-Scale Five-Finger De…](https://www.unitree.com/dex5-s) +2 | 4 | 3 | 7 | A 股科创板股票代码 688836.SH。 | [查看档案](companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) |
 | 心言机器人 | [Official Website](https://www.xyrobot.com/) | [心言机器人基于Bubbo OS打造伙伴式交互 首次应用于具身家庭智能体“巴布”](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html) +1 | 1 | 2 | 2 | — | [查看档案](companies/%E5%BF%83%E8%A8%80%E6%9C%BA%E5%99%A8%E4%BA%BA.md) |
@@ -606,6 +609,8 @@
 | 瞬恒智能 | [机构官网](https://sh-robots.com/) | [瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) | 1 | 1 | 2 | • 具身智能灵巧操作创企，北京成立。 • 自研视触觉传感器与SynDexy C1机器人。 • 2026年10月完成精密装配首次小批量交付。 | [查看档案](companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD.md) |
 | 瞬恒智能 (SynDexy) | [official\_website](https://syndexy.tech/) | [首批交付｜瞬恒智能自研灵巧操作人形机器人SynDexy C1小批量交付](https://syndexy.tech/news/sycdexcyc1) +3 | 2 | 4 | 5 | 官方页面确认10月30日交付通稿与0.02N等核心规格 | [查看档案](companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md) |
 | 破壳机器人（pokebot） | [official\_website](https://pokebot.com/) | [pokebot \| 破壳机器人](https://pokebot.com/ai) | 1 | 1 | 3 | 页面未标明精确Web发布日期 | [查看档案](companies/%E7%A0%B4%E5%A3%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%88pokebot%EF%BC%89.md) |
+| 禾赛科技 | — | 待补 | 1 | 0 | 8 | — | [查看档案](companies/%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80.md) |
+| 禾赛科技官网 | [web](https://www.hesaitech.com/) | [禾赛科技2026年Q3未经审计财务业绩及Kosmo三维世界数据引擎发布资料](https://www.hesaitech.com/) | 1 | 1 | 8 | — | [查看档案](companies/%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80%E5%AE%98%E7%BD%91.md) |
 | 科达利 (Kedali) | [Official Site](https://www.kedali.com/) | [科达利：拟在泰国设控股子公司并投建谐波减速机生产基地](https://www.stcn.com/article/detail/3964876.html) | 1 | 1 | 3 | — | [查看档案](companies/%E7%A7%91%E8%BE%BE%E5%88%A9%20%28Kedali%29.md) |
 | 绿的谐波 (Leaderdrive) | [Official Site](https://www.leaderdrive.com/) | [斯凯孚与绿的谐波成立合资公司，聚焦人形机器人精密部件](https://www.skf.com/cn/news-and-events/news/2026/2026-Jul-02-skf-and-leaderdrive-form-a-venture-for-precision-components-in-humanoids) | 1 | 1 | 3 | — | [查看档案](companies/%E7%BB%BF%E7%9A%84%E8%B0%90%E6%B3%A2%20%28Leaderdrive%29.md) |
 | 腾讯 | [huggingface](https://huggingface.co/tencent) | [Hy-Embodied-Apexio-1.0: Always-On Perceptual …](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) +1 | 1 | 2 | 3 | 腾讯官方 Hugging Face 模型发布主入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
@@ -697,7 +702,7 @@
 | Northwestern University | [Official University Site](https://www.northwestern.edu/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Northwestern University 官网 | [查看档案](labs/Northwestern%20University.md) |
 | NVIDIA GEAR Lab | [NVIDIA Research](https://research.nvidia.com/labs/gear/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +11 | 16 | 12 | 40 | — | [查看档案](labs/NVIDIA%20GEAR%20Lab.md) |
 | NVIDIA LPR Lab | [Official Website](https://research.nvidia.com/labs/lpr/) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) +2 | 2 | 3 | 5 | AI-Aided Engineering 研究组隶属 LPR Lab | [查看档案](labs/NVIDIA%20LPR%20Lab.md) |
-| NVIDIA Seattle Robotics Lab | [Official Website](https://research.nvidia.com/labs/srl/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 4 | 1 | 11 | • NVIDIA 西雅图机器人实验室（SRL），发布 RoboLab 与 Astranomy 实证研究。 | [查看档案](labs/NVIDIA%20Seattle%20Robotics%20Lab.md) |
+| NVIDIA Seattle Robotics Lab | [NVIDIA Research](https://research.nvidia.com/labs/srl/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 5 | 1 | 16 | — | [查看档案](labs/NVIDIA%20Seattle%20Robotics%20Lab.md) |
 | NVlabs | [GitHub](https://github.com/NVlabs) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) +2 | 2 | 3 | 5 | 含训练、评测与推理脚本 | [查看档案](labs/NVlabs.md) |
 | NYU Agentic Learning AI Lab | [Research Lab](https://agenticlearning.ai/) | [AdaJEPA: An Adaptive Latent World Model (arXi…](https://arxiv.org/abs/2606.32026) | 1 | 1 | 4 | AdaJEPA 第一/通讯作者所属实验室 | [查看档案](labs/NYU%20Agentic%20Learning%20AI%20Lab.md) |
 | Octo Model Team | [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Octo+Model+Team) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | • 论文团队署名，训练开源通用机器人策略Octo。 • 基于80万轨迹Open X-Embodiment数据。 • 仅作合作署名入口，不推断… | [查看档案](labs/Octo%20Model%20Team.md) |

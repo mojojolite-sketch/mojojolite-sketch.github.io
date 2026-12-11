@@ -2,1018 +2,247 @@
   RWCommon.initThemeSwitcher();
 
   const DATA = JSON.parse(document.getElementById('factory-data').textContent);
-  const svgEl = document.getElementById('factory-svg');
-  const drawerEl = document.getElementById('factory-drawer');
-  const tickerEl = document.getElementById('wb-ticker');
-  const routePillsEl = document.getElementById('wb-route-pills');
-  const articleSelectEl = document.getElementById('wb-article-select');
-  const runSelectEl = document.getElementById('wb-run-select');
-  const routeBarEl = document.getElementById('wb-route-bar');
-  const stageBarEl = document.getElementById('wb-stage-bar');
-  const stagePillsEl = document.getElementById('wb-stage-pills');
-  const kpiStripEl = document.getElementById('wb-kpi-strip');
-  const articleCookingEl = document.getElementById('wb-article-cooking');
-  const playBtn = document.getElementById('wb-play-btn');
-  const stepBtn = document.getElementById('wb-step-btn');
-  const speedBtn = document.getElementById('wb-speed-btn');
-  const resetBtn = document.getElementById('wb-reset-btn');
   const ontoToolbarEl = document.getElementById('wb-onto-toolbar');
   const kgSvgEl = document.getElementById('wb-kg-svg');
   const kgLegendEl = document.getElementById('wb-kg-legend');
   const kgDrawerEl = document.getElementById('wb-kg-drawer');
-  const leftTabsEl = document.getElementById('wb-left-tabs');
   const calSvgEl = document.getElementById('wb-cal-svg');
   const calGridWrapEl = document.getElementById('wb-cal-grid-wrap');
   const calTooltipEl = document.getElementById('wb-cal-tooltip');
   const calDetailEl = document.getElementById('wb-cal-detail');
-  const calRangeTabsEl = document.getElementById('wb-cal-range-tabs');
 
-  const stationById = new Map((DATA.stations || []).map(s => [s.id, s]));
-  const edgeById = new Map((DATA.edges || []).map(e => [e.id, e]));
-  const routeById = new Map((DATA.routes || []).map(r => [r.id, r]));
-  const hasArticleSamples = Array.isArray(DATA.article_cooking) && DATA.article_cooking.length > 0;
   const calMeta = DATA.activity_calendar || {};
   const calDays = calMeta.days || {};
 
   const state = {
-    mode: hasArticleSamples ? 'article' : 'route',
-    leftTab: hasArticleSamples ? 'cooking' : 'drawer',
-    articleIndex: 0,
-    routeId: (DATA.routes && DATA.routes[0] && DATA.routes[0].id) || 'tg_capture',
-    runIndex: 0,
-    stepIdx: 0,
-    playing: true,
-    speed: 1,
-    progress: 0,
-    selectedStationId: null,
-    selectedCookingItem: null,
-    inspectStageIdx: null,
     ontoTab: 'tension',
     kgFocus: null,
-    calRange: '26w',
     calDate: calMeta.default_date || calMeta.end_date || null,
   };
 
-  function setLeftTab(nextTab) {
-    const canCooking = state.mode === 'article' && hasArticleSamples;
-    const resolved = (nextTab === 'cooking' && canCooking) ? 'cooking' : 'drawer';
-    state.leftTab = resolved;
-    const tabCooking = document.getElementById('wb-ltab-cooking');
-    const tabDrawer = document.getElementById('wb-ltab-drawer');
-    if (tabCooking) {
-      tabCooking.disabled = !canCooking;
-      tabCooking.classList.toggle('is-active', resolved === 'cooking');
-      tabCooking.setAttribute('aria-selected', resolved === 'cooking' ? 'true' : 'false');
-    }
-    if (tabDrawer) {
-      tabDrawer.classList.toggle('is-active', resolved === 'drawer');
-      tabDrawer.setAttribute('aria-selected', resolved === 'drawer' ? 'true' : 'false');
-    }
-    if (articleCookingEl) {
-      articleCookingEl.style.display = (resolved === 'cooking' && canCooking) ? 'block' : 'none';
-    }
-    if (drawerEl) {
-      drawerEl.style.display = resolved === 'drawer' ? 'flex' : 'none';
-    }
-    if (resolved === 'cooking' && canCooking) {
-      renderArticleCookingSection();
-      requestAnimationFrame(() => {
-        layoutCookingBridge();
-        syncCookingFrameVisuals();
-      });
-    } else {
-      renderDrawer();
-    }
-  }
-
   const escHtml = RWCommon.escHtml;
 
-  function tierAccent(tier) {
-    if (tier === 'decision1') return 'var(--ink-blue)';
-    if (tier === 'policy_md') return 'var(--ink-blue)';
-    if (tier === 'storage') return '#8f4310';
-    if (tier === 'llm') return 'var(--accent)';
-    if (tier === 'human') return '#4c5652';
-    return 'var(--ink)';
-  }
+  function initSkillTree() {
+    const cvEl = document.getElementById('wb-cv');
+    const stWrapEl = document.getElementById('wb-st-wrap');
+    const stSvgEl = document.getElementById('wb-st-svg');
+    if (!cvEl || !stWrapEl || !stSvgEl) return;
 
-  function edgePathD(e) {
-    const a = stationById.get(e.from);
-    const b = stationById.get(e.to);
-    if (!a || !b) return '';
-    if (e.kind === 'feedback') {
-      const x1 = a.x + a.w * 0.5;
-      const y1 = a.y + a.h;
-      const x2 = b.x + b.w * 0.5;
-      const y2 = b.y;
-      return `M ${x1} ${y1} C ${x1} 596, ${x2} 596, ${x2} 154 L ${x2} ${y2}`;
-    }
-    const ax = a.x + a.w;
-    const ay = a.y + a.h * 0.5;
-    const bx = b.x;
-    const by = b.y + b.h * 0.5;
-    if (Math.abs(a.x - b.x) < 20) {
-      const cx = a.x + a.w * 0.5;
-      const yStart = a.y < b.y ? a.y + a.h : a.y;
-      const yEnd = a.y < b.y ? b.y : b.y + b.h;
-      return `M ${cx} ${yStart} L ${cx} ${yEnd}`;
-    }
-    if (bx < ax) {
-      const mx = (a.x + b.x + b.w) * 0.5;
-      return `M ${a.x} ${ay} C ${mx} ${ay}, ${mx} ${by}, ${b.x + b.w} ${by}`;
-    }
-    const mx = (ax + bx) * 0.5;
-    return `M ${ax} ${ay} C ${mx} ${ay}, ${mx} ${by}, ${bx} ${by}`;
-  }
+    const eraBtns = Array.from(stWrapEl.querySelectorAll('.wb-st-era-btn'));
+    const bloomBtns = Array.from(stWrapEl.querySelectorAll('.wb-st-bloom'));
+    const nodeBtns = Array.from(stWrapEl.querySelectorAll('.wb-st-node'));
 
-  const edgeSvgRefs = new Map();
-  const stationSvgRefs = new Map();
-  let mojoChefEl = null;
-
-  function buildBlueprintSvg() {
-    const NS = 'http://www.w3.org/2000/svg';
-    svgEl.innerHTML = '';
-
-    const defs = document.createElementNS(NS, 'defs');
-    const marker = document.createElementNS(NS, 'marker');
-    marker.setAttribute('id', 'wb-arrow');
-    marker.setAttribute('viewBox', '0 0 8 8');
-    marker.setAttribute('refX', '6');
-    marker.setAttribute('refY', '4');
-    marker.setAttribute('markerWidth', '5');
-    marker.setAttribute('markerHeight', '5');
-    marker.setAttribute('orient', 'auto-start-reverse');
-    const mp = document.createElementNS(NS, 'path');
-    mp.setAttribute('d', 'M 0 1 L 7 4 L 0 7 z');
-    mp.setAttribute('fill', 'var(--muted)');
-    marker.appendChild(mp);
-    defs.appendChild(marker);
-    svgEl.appendChild(defs);
-
-    const wsLayer = document.createElementNS(NS, 'g');
-    (DATA.workshops || []).forEach(ws => {
-      const rect = document.createElementNS(NS, 'rect');
-      rect.setAttribute('x', String(ws.x));
-      rect.setAttribute('y', String(ws.y));
-      rect.setAttribute('width', String(ws.w));
-      rect.setAttribute('height', String(ws.h));
-      rect.setAttribute('rx', '3');
-      rect.setAttribute('fill', ws.id === 'bus' ? 'var(--paper-alt)' : 'transparent');
-      rect.setAttribute('stroke', 'var(--rule)');
-      rect.setAttribute('stroke-dasharray', ws.id === 'bus' ? 'none' : '4 4');
-      wsLayer.appendChild(rect);
-
-      const lbl = document.createElementNS(NS, 'text');
-      lbl.setAttribute('x', String(ws.x + 10));
-      lbl.setAttribute('y', String(ws.y + 18));
-      lbl.setAttribute('font-size', '11');
-      lbl.setAttribute('font-family', 'var(--font-mono)');
-      lbl.setAttribute('fill', 'var(--muted)');
-      lbl.textContent = `${ws.code} ${ws.label}`;
-      wsLayer.appendChild(lbl);
-    });
-    svgEl.appendChild(wsLayer);
-
-    const edgeLayer = document.createElementNS(NS, 'g');
-    edgeSvgRefs.clear();
-    (DATA.edges || []).forEach(e => {
-      const d = edgePathD(e);
-      if (!d) return;
-      const p = document.createElementNS(NS, 'path');
-      p.setAttribute('d', d);
-      p.setAttribute('class', 'wb-edge-path' + (e.kind === 'store' ? ' is-store' : ''));
-      p.setAttribute('marker-end', 'url(#wb-arrow)');
-      edgeLayer.appendChild(p);
-      edgeSvgRefs.set(e.id, p);
-    });
-    svgEl.appendChild(edgeLayer);
-
-    const stLayer = document.createElementNS(NS, 'g');
-    stationSvgRefs.clear();
-    (DATA.stations || []).forEach(st => {
-      const g = document.createElementNS(NS, 'g');
-      g.setAttribute('class', 'wb-station-g');
-      g.setAttribute('data-sid', st.id);
-
-      const rect = document.createElementNS(NS, 'rect');
-      rect.setAttribute('class', 'wb-station-box');
-      rect.setAttribute('x', String(st.x));
-      rect.setAttribute('y', String(st.y));
-      rect.setAttribute('width', String(st.w));
-      rect.setAttribute('height', String(st.h));
-      rect.setAttribute('rx', '3');
-      g.appendChild(rect);
-
-      const stripe = document.createElementNS(NS, 'rect');
-      stripe.setAttribute('x', String(st.x));
-      stripe.setAttribute('y', String(st.y));
-      stripe.setAttribute('width', '4');
-      stripe.setAttribute('height', String(st.h));
-      stripe.setAttribute('rx', '1');
-      stripe.setAttribute('fill', tierAccent(st.tier));
-      g.appendChild(stripe);
-
-      const t1 = document.createElementNS(NS, 'text');
-      t1.setAttribute('x', String(st.x + 12));
-      t1.setAttribute('y', String(st.y + 23));
-      t1.setAttribute('font-size', '12.5');
-      t1.setAttribute('font-family', 'var(--font-serif)');
-      t1.setAttribute('fill', 'var(--ink)');
-      t1.textContent = st.title;
-      g.appendChild(t1);
-
-      const t2 = document.createElementNS(NS, 'text');
-      t2.setAttribute('x', String(st.x + 12));
-      t2.setAttribute('y', String(st.y + 42));
-      t2.setAttribute('font-size', '10.5');
-      t2.setAttribute('font-family', 'var(--font-mono)');
-      t2.setAttribute('fill', 'var(--muted)');
-      t2.textContent = st.subtitle;
-      g.appendChild(t2);
-
-      const t3 = document.createElementNS(NS, 'text');
-      t3.setAttribute('x', String(st.x + 12));
-      t3.setAttribute('y', String(st.y + st.h - 10));
-      t3.setAttribute('font-size', '10.5');
-      t3.setAttribute('fill', tierAccent(st.tier));
-      t3.textContent = `${st.tierLabel} · ${(st.files || []).length} 项`;
-      g.appendChild(t3);
-
-      g.addEventListener('click', () => selectStation(st.id));
-      stLayer.appendChild(g);
-      stationSvgRefs.set(st.id, g);
-    });
-    svgEl.appendChild(stLayer);
-
-    const tokenLayer = document.createElementNS(NS, 'g');
-    mojoChefEl = document.createElementNS(NS, 'g');
-    mojoChefEl.setAttribute('id', 'wb-mojo-chef');
-    mojoChefEl.setAttribute('aria-hidden', 'true');
-    mojoChefEl.style.display = 'none';
-    mojoChefEl.style.pointerEvents = 'none';
-
-    function addEl(tag, attrs) {
-      const el = document.createElementNS(NS, tag);
-      for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
-      mojoChefEl.appendChild(el);
-      return el;
-    }
-    // Warm-paper medallion halo so Chef Mojo reads cleanly over any track or box
-    addEl('circle', { cx: 0, cy: 0, r: 19, fill: 'var(--paper)', 'fill-opacity': '0.94', stroke: 'var(--accent)', 'stroke-width': '1.4' });
-    // Tiny purple cape collar
-    addEl('path', { d: 'M -9 10 Q 0 15 9 10 L 7 15 Q 0 17 -7 15 Z', fill: '#6b4ca5', stroke: '#1b1f1c', 'stroke-width': '1' });
-    // Monkey round ears
-    addEl('circle', { cx: -10.5, cy: 2, r: 3.6, fill: '#7db86a', stroke: '#1b1f1c', 'stroke-width': '1.1' });
-    addEl('circle', { cx: -10.5, cy: 2, r: 1.7, fill: '#b8dfaa' });
-    addEl('circle', { cx: 10.5, cy: 2, r: 3.6, fill: '#7db86a', stroke: '#1b1f1c', 'stroke-width': '1.1' });
-    addEl('circle', { cx: 10.5, cy: 2, r: 1.7, fill: '#b8dfaa' });
-    // Face base (green Mojo Jojo skin + tan lower snout)
-    addEl('ellipse', { cx: 0, cy: 2.5, rx: 9.5, ry: 8.5, fill: '#7db86a', stroke: '#1b1f1c', 'stroke-width': '1.15' });
-    addEl('ellipse', { cx: 0, cy: 6.2, rx: 6.8, ry: 4.1, fill: '#d8ceb2', stroke: '#1b1f1c', 'stroke-width': '0.9' });
-    // Cheeky grin
-    addEl('path', { d: 'M -3.5 6.8 Q 0 9.6 3.5 6.8', fill: 'none', stroke: '#1b1f1c', 'stroke-width': '1.1', 'stroke-linecap': 'round' });
-    // Expressive eyes + furrowed V-brow
-    addEl('circle', { cx: -3.5, cy: 1.6, r: 2.7, fill: '#ffffff', stroke: '#1b1f1c', 'stroke-width': '0.95' });
-    addEl('circle', { cx: 3.5, cy: 1.6, r: 2.7, fill: '#ffffff', stroke: '#1b1f1c', 'stroke-width': '0.95' });
-    addEl('circle', { cx: -3.2, cy: 1.8, r: 1.2, fill: '#c93b5b' });
-    addEl('circle', { cx: 3.2, cy: 1.8, r: 1.2, fill: '#c93b5b' });
-    addEl('path', { d: 'M -6.8 -1.2 L 0 0.9 L 6.8 -1.2', fill: 'none', stroke: '#1b1f1c', 'stroke-width': '1.5', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
-    // Puffy pleated white Chef Toque hat + purple Mojo headband
-    addEl('path', { d: 'M -8 -7 C -13 -11, -10 -19, -4 -17.5 C -2 -22, 2 -22, 4 -17.5 C 10 -19, 13 -11, 8 -7 Z', fill: '#ffffff', stroke: '#1b1f1c', 'stroke-width': '1.15', 'stroke-linejoin': 'round' });
-    addEl('path', { d: 'M -3.5 -15 L -3.2 -8 M 3.5 -15 L 3.2 -8', fill: 'none', stroke: '#b8b4a8', 'stroke-width': '0.9', 'stroke-linecap': 'round' });
-    addEl('rect', { x: -8.5, y: -7.5, width: 17, height: 4.2, rx: '1.2', fill: '#6b4ca5', stroke: '#1b1f1c', 'stroke-width': '1.05' });
-    addEl('rect', { x: -4.2, y: -7.1, width: 8.4, height: 1.6, fill: '#ffffff', 'fill-opacity': '0.9' });
-
-    tokenLayer.appendChild(mojoChefEl);
-    svgEl.appendChild(tokenLayer);
-  }
-
-  function currentArticle() {
-    const arr = DATA.article_cooking || [];
-    return arr[state.articleIndex] || arr[0] || null;
-  }
-
-  function currentSequence() {
-    if (state.mode === 'article') {
-      const art = currentArticle();
-      const stages = (art && art.stages) || [];
-      const seq = stages.map(st => ({
-        station: st.station,
-        edge: st.edge || null,
-        extra_stations: st.extra_stations || [],
-        governance: st.governance || [],
-        action: `${st.title} · ${st.transform}`,
-        duration_ms: 0,
-      }));
-      return {
-        title: art ? `${art.sector} · ${truncStr(art.material?.title || '', 34)}` : '单篇入库联动',
-        tag: art ? `${art.entry_label} · sha256 ${art.material?.sha256 || ''}` : '',
-        summary: art ? `${art.primary_topic} (${((art.topic_confidence || 0) * 100).toFixed(0)}%)` : '',
-        governance: stages.length ? (stages[state.stepIdx % stages.length]?.governance || []) : ['gov_rules', 'gov_schemas'],
-        steps: seq,
-      };
-    }
-    if (state.mode === 'replay') {
-      const run = (DATA.runs || [])[state.runIndex] || (DATA.runs || [])[0];
-      const steps = (run && run.steps) || [];
-      const seq = [];
-      for (let i = 0; i < steps.length; i += 1) {
-        const cur = steps[i];
-        const prev = i > 0 ? steps[i - 1] : null;
-        let edgeId = null;
-        if (prev && prev.station !== cur.station) {
-          const match = (DATA.edges || []).find(e => e.from === prev.station && e.to === cur.station);
-          if (match) edgeId = match.id;
-        }
-        seq.push({
-          station: cur.station,
-          edge: edgeId,
-          action: `${cur.step} · ${cur.summary_text || ''}`,
-          duration_ms: cur.duration_ms || 0,
-        });
-      }
-      return {
-        title: run ? `${run.trigger} (${run.timestamp || ''})` : '运行回放',
-        tag: run ? `${run.status} · ${run.total_ms} ms` : '',
-        summary: run && run.counts ? `导读 ${run.counts.blogs ?? '-'} · 主体 ${run.counts.entities ?? '-'}` : '',
-        governance: ['gov_schemas', 'gov_decision1'],
-        steps: seq,
-      };
-    }
-    const r = routeById.get(state.routeId) || (DATA.routes || [])[0];
-    return {
-      title: r ? r.label : '',
-      tag: r ? r.tag : '',
-      summary: r ? r.summary : '',
-      governance: (r && r.governance) || [],
-      steps: (r && r.steps) || [],
+    const toneColors = {
+      accent: 'var(--era-accent, #22543d)',
+      ochre: 'var(--era-ochre, #8f5616)',
+      terracotta: 'var(--era-terracotta, #9c4638)',
+      violet: 'var(--era-violet, #4b5678)',
+      cobalt: 'var(--era-cobalt, #2c587c)',
     };
-  }
+    const toneColor = tone => toneColors[tone] || toneColors.accent;
 
-  function refreshSceneVisuals() {
-    const seqObj = currentSequence();
-    const steps = seqObj.steps || [];
-    const activeStations = new Set();
-    steps.forEach(s => {
-      if (s.station) activeStations.add(s.station);
-      (s.extra_stations || []).forEach(es => activeStations.add(es));
-    });
-    const activeEdges = new Set(steps.map(s => s.edge).filter(Boolean));
-    const curStep = steps.length ? steps[state.stepIdx % steps.length] : null;
-    const curGov = (curStep && curStep.governance) ? curStep.governance : (seqObj.governance || []);
-    const govSet = new Set(curGov);
-    const curExtra = new Set((curStep && curStep.extra_stations) || []);
-    const isOverview = state.mode === 'route' && state.routeId === 'overview';
+    let lockedFocus = null;
+    let hoverFocus = null;
 
-    stationSvgRefs.forEach((g, sid) => {
-      const isGov = govSet.has(sid);
-      const isCur = Boolean(curStep && (curStep.station === sid || curExtra.has(sid)));
-      const isInRoute = activeStations.has(sid);
-      g.classList.toggle('is-selected', state.selectedStationId === sid);
-      g.classList.toggle('is-on', isCur);
-      g.classList.toggle('is-gov-on', isGov);
-      g.classList.toggle('is-dim', !isOverview && steps.length > 0 && !isInRoute && !isGov && state.selectedStationId !== sid);
-    });
-
-    edgeSvgRefs.forEach((p, eid) => {
-      const on = isOverview || activeEdges.has(eid);
-      p.classList.toggle('is-active', Boolean(curStep && curStep.edge === eid));
-      p.classList.toggle('is-dim', !on);
-    });
-
-    if (curStep) {
-      const st = stationById.get(curStep.station);
-      const durTxt = curStep.duration_ms ? ` · ${curStep.duration_ms} ms` : '';
-      tickerEl.innerHTML = `
-        <div><span class="wb-ticker-step">[${(state.stepIdx % steps.length) + 1}/${steps.length}] ${escHtml(seqObj.title)}</span> · ${escHtml(st ? st.title : curStep.station)}：${escHtml(curStep.action)}${escHtml(durTxt)}</div>
-        <div class="muted" style="font-size:12px;">${escHtml(seqObj.tag)}</div>`;
-    } else {
-      tickerEl.innerHTML = `
-        <div><span class="wb-ticker-step">${escHtml(seqObj.title)}</span> · ${escHtml(seqObj.summary)}</div>
-        <div class="muted" style="font-size:12px;">${escHtml(seqObj.tag)}</div>`;
+    function parseRoots(el) {
+      return String(el.getAttribute('data-roots') || '')
+        .split(',')
+        .map(s => s.trim())
+        .filter(Boolean);
     }
 
-    if (state.mode === 'article') {
-      renderStageBar();
-      renderArticleCookingSection();
-      if (!state.selectedCookingItem && state.inspectStageIdx === null) {
-        renderDrawer();
-      }
-    }
-  }
+    function drawCurves(pairs) {
+      const NS = 'http://www.w3.org/2000/svg';
+      const wrapRect = stWrapEl.getBoundingClientRect();
+      const w = Math.max(100, Math.round(wrapRect.width));
+      const h = Math.max(100, Math.round(wrapRect.height));
+      stSvgEl.setAttribute('viewBox', `0 0 ${w} ${h}`);
+      stSvgEl.innerHTML = '';
+      if (!pairs.length) return;
 
-  function openInspectStage(stIdx) {
-    state.stepIdx = Number(stIdx || 0);
-    state.progress = 0;
-    state.playing = false;
-    playBtn.textContent = '播放';
-    state.selectedStationId = null;
-    state.selectedCookingItem = null;
-    state.inspectStageIdx = state.stepIdx;
-    setLeftTab('drawer');
-    refreshSceneVisuals();
-  }
+      const defs = document.createElementNS(NS, 'defs');
+      const frag = document.createDocumentFragment();
 
-  function stationToCookingStage(sid) {
-    if (['in_tg', 'in_skills', 'in_cron', 'proc_fetch', 'proc_triage'].includes(sid)) return 0;
-    if (sid === 'proc_resolve') return state.stepIdx === 2 ? 2 : 1;
-    if (sid === 'store_sqlite') return state.stepIdx === 3 ? 3 : 4;
-    if (['store_ingest', 'build_charts', 'build_render', 'build_sector', 'build_portal', 'gate_workspace', 'gate_policy', 'ship_publish'].includes(sid)) return 5;
-    return state.stepIdx;
-  }
+      pairs.forEach((pair, idx) => {
+        const bRect = pair.bloom.getBoundingClientRect();
+        const nRect = pair.node.getBoundingClientRect();
+        const bx = (bRect.left + bRect.width * 0.5) - wrapRect.left;
+        const by = bRect.bottom - wrapRect.top;
+        const nx = (nRect.left + nRect.width * 0.5) - wrapRect.left;
+        const ny = nRect.top - wrapRect.top;
+        const dy = Math.max(18, ny - by);
 
-  function selectStation(sid) {
-    state.selectedStationId = sid;
-    state.inspectStageIdx = null;
-    if (state.mode === 'article' && sid) {
-      const mapped = stationToCookingStage(sid);
-      state.stepIdx = mapped;
-      state.progress = 0;
-      state.playing = false;
-      playBtn.textContent = '播放';
-      state.selectedCookingItem = null;
-      setLeftTab('drawer');
-    } else {
-      renderDrawer();
-    }
-    refreshSceneVisuals();
-  }
+        const gradId = `wb-st-grad-${idx}`;
+        const grad = document.createElementNS(NS, 'linearGradient');
+        grad.setAttribute('id', gradId);
+        grad.setAttribute('gradientUnits', 'userSpaceOnUse');
+        grad.setAttribute('x1', bx.toFixed(1));
+        grad.setAttribute('y1', by.toFixed(1));
+        grad.setAttribute('x2', nx.toFixed(1));
+        grad.setAttribute('y2', ny.toFixed(1));
+        const s1 = document.createElementNS(NS, 'stop');
+        s1.setAttribute('offset', '0%');
+        s1.setAttribute('stop-color', toneColor(pair.bloom.getAttribute('data-tone')));
+        const s2 = document.createElementNS(NS, 'stop');
+        s2.setAttribute('offset', '100%');
+        s2.setAttribute('stop-color', toneColor(pair.node.getAttribute('data-tone')));
+        grad.appendChild(s1);
+        grad.appendChild(s2);
+        defs.appendChild(grad);
 
-  function resolveCookingItem(art, itemSpec) {
-    if (!art || !itemSpec) return null;
-    const k = itemSpec.kind;
-    const i = itemSpec.idx;
-    if (k === 'material') return { kind: 'material', rec: art.material };
-    if (k === 'lineage') return { kind: 'lineage', rec: (art.lineage_rels || [])[i] };
-    if (k === 'evidence') return { kind: 'evidence', rec: (art.evidences || [])[i] };
-    if (k === 'entity') return { kind: 'entity', rec: (art.entities || [])[i] };
-    if (k === 'observation') return { kind: 'observation', rec: (art.observations || [])[i] };
-    if (k === 'relationship') return { kind: 'relationship', rec: (art.relationships || [])[i] };
-    if (k === 'stack_claim') return { kind: 'stack_claim', rec: (art.stack_claims || [])[i] };
-    if (k === 'question') return { kind: 'question', rec: (art.questions || [])[i] };
-    return null;
-  }
+        const d = `M ${bx.toFixed(1)} ${by.toFixed(1)} C ${bx.toFixed(1)} ${(by + dy * 0.52).toFixed(1)}, ${nx.toFixed(1)} ${(ny - dy * 0.48).toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`;
+        const path = document.createElementNS(NS, 'path');
+        path.setAttribute('class', 'wb-st-link-path');
+        path.setAttribute('d', d);
+        path.setAttribute('stroke', `url(#${gradId})`);
+        frag.appendChild(path);
 
-  function renderKvRows(entries) {
-    return `<div class="wb-kv-grid">${entries.filter(([, v]) => v !== undefined && v !== null && String(v) !== '').map(([k, v]) => `
-      <div class="wb-kv-k">${escHtml(k)}</div>
-      <div class="wb-kv-v">${escHtml(typeof v === 'object' ? JSON.stringify(v) : v)}</div>
-    `).join('')}</div>`;
-  }
+        const dot = document.createElementNS(NS, 'circle');
+        dot.setAttribute('cx', nx.toFixed(1));
+        dot.setAttribute('cy', ny.toFixed(1));
+        dot.setAttribute('r', '2.5');
+        dot.setAttribute('fill', toneColor(pair.node.getAttribute('data-tone')));
+        frag.appendChild(dot);
+      });
 
-  function renderStationDrawer(st, inArticleMode, stageLabel) {
-    if (!st) {
-      const latestRun = (DATA.runs || [])[0];
-      const topRuns = (DATA.runs || []).slice(0, 6).map((r, i) => `
-        <div class="wb-file-row">
-          <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-jump-run="${i}">${escHtml(r.trigger)} · ${escHtml(r.status)} (${r.total_ms} ms)</button></div>
-          <div class="wb-file-meta">${escHtml(r.timestamp)} · ${(r.steps || []).length} 工步</div>
-        </div>`).join('');
-      const astRows = (DATA.ast_edges || []).slice(0, 8).map(ae => `
-        <button type="button" class="wb-chip-btn" data-jump-station="${escHtml(ae.to)}">${escHtml((stationById.get(ae.from)||{}).title || ae.from)} → ${escHtml((stationById.get(ae.to)||{}).title || ae.to)}</button>
-      `).join('');
-      const canCrossToArticle = hasArticleSamples && state.mode === 'route' && ['tg_capture', 'chat_c', 'daily_0840'].includes(state.routeId);
-      drawerEl.innerHTML = `
-        <div class="wb-drawer-head">
-          <div>
-            <h3 class="wb-drawer-title">全厂运行快照与工位索引</h3>
-            <div class="wb-drawer-sub">${DATA.stations.length} 个工位 · ${DATA.ast_edges.length} 条自动扫描模块调用链</div>
-          </div>
-          ${canCrossToArticle ? '<button type="button" class="wb-drawer-tab" id="wb-switch-article-btn">单篇入库实景 →</button>' : ''}
-        </div>
-        <div class="wb-drawer-scroll">
-          ${latestRun ? `<div class="wb-subhead">最近一次出厂流水（${escHtml(latestRun.timestamp)}）</div>
-          <div class="wb-file-row"><div class="wb-file-path">${escHtml(latestRun.trigger)} · ${escHtml(latestRun.status)} · ${latestRun.total_ms} ms</div>
-          <div class="wb-file-meta">含 ${(latestRun.steps || []).length} 个工步记录</div></div>` : ''}
-          <div class="wb-subhead">最近运行历史</div>
-          ${topRuns}
-          ${astRows ? `<div class="wb-subhead">AST 自动扫描模块依赖样本</div><div class="wb-chip-wrap">${astRows}</div>` : ''}
-        </div>`;
-      bindDrawerActions();
-      return;
+      stSvgEl.appendChild(defs);
+      stSvgEl.appendChild(frag);
     }
 
-    const upEdges = (DATA.edges || []).filter(e => e.to === st.id);
-    const downEdges = (DATA.edges || []).filter(e => e.from === st.id);
-    const filesHtml = (st.files || []).map(f => `
-      <div class="wb-file-row">
-        <div class="wb-file-path">${escHtml(f.path)}</div>
-        <div class="wb-file-meta">${escHtml(f.kindLabel)}${f.lines ? ` · ${f.lines} 行` : ''}${f.mtime ? ` · 更新 ${escHtml(f.mtime)}` : ''}</div>
-        ${f.summary ? `<div class="wb-file-meta">${escHtml(f.summary)}</div>` : ''}
-        ${(f.commands && f.commands.length) ? `<div class="wb-file-meta">CLI：${escHtml(f.commands.join(', '))}</div>` : ''}
-      </div>`).join('');
+    function applyFocus() {
+      const active = hoverFocus || lockedFocus;
+      eraBtns.forEach(c => {
+        c.classList.remove('is-selected');
+        c.classList.remove('is-lit');
+      });
+      bloomBtns.forEach(b => b.classList.remove('is-lit'));
+      nodeBtns.forEach(n => n.classList.remove('is-lit'));
 
-    const upHtml = upEdges.map(e => `<button type="button" class="wb-chip-btn" data-jump-station="${escHtml(e.from)}">← ${escHtml((stationById.get(e.from)||{}).title || e.from)} (${escHtml(e.label)})</button>`).join('');
-    const downHtml = downEdges.map(e => `<button type="button" class="wb-chip-btn" data-jump-station="${escHtml(e.to)}">${escHtml((stationById.get(e.to)||{}).title || e.to)} → (${escHtml(e.label)})</button>`).join('');
-
-    const runHistory = (DATA.runs || []).slice(0, 5).flatMap(r =>
-      (r.steps || []).filter(s => s.station === st.id).map(s => `
-        <div class="wb-file-row">
-          <div class="wb-file-path">${escHtml(s.step)} · ${s.duration_ms} ms</div>
-          <div class="wb-file-meta">${escHtml(r.timestamp)} · ${escHtml(s.summary_text)}</div>
-        </div>`)
-    ).join('');
-
-    const headTabs = inArticleMode
-      ? `<button type="button" class="btn-secondary" id="wb-drawer-back-cooking">← 返回单篇增量</button>`
-      : `<button type="button" class="btn-secondary" id="wb-drawer-back">← 总览</button>`;
-
-    drawerEl.innerHTML = `
-      <div class="wb-drawer-head">
-        <div>
-          <h3 class="wb-drawer-title">${escHtml(st.title)}</h3>
-          <div class="wb-drawer-sub">${escHtml(st.tierLabel)} · ${escHtml(st.subtitle)}</div>
-        </div>
-        ${headTabs}
-      </div>
-      <div class="wb-drawer-scroll">
-        <div class="wb-file-row">
-          <div class="wb-file-path">${escHtml(st.role)}</div>
-          <div class="wb-file-meta">${escHtml(st.io)}</div>
-        </div>
-        ${upHtml || downHtml ? `<div class="wb-subhead">上下游连接</div><div class="wb-chip-wrap">${upHtml}${downHtml}</div>` : ''}
-        <div class="wb-subhead">管辖代码 / 规则 .md / 状态文件（${(st.files || []).length}）</div>
-        ${filesHtml || '<div class="wb-file-meta">暂无扫描文件</div>'}
-        ${runHistory ? `<div class="wb-subhead">最近实测耗时与产出</div>${runHistory}` : ''}
-      </div>`;
-    bindDrawerActions();
-  }
-
-  function renderDrawer() {
-    if (state.mode !== 'article' || !hasArticleSamples) {
-      const st = state.selectedStationId ? stationById.get(state.selectedStationId) : null;
-      renderStationDrawer(st, false);
-      return;
-    }
-
-    const art = currentArticle();
-    const stages = (art && art.stages) || [];
-    const sIdx = stages.length ? (state.stepIdx % stages.length) : 0;
-    const curStage = stages[sIdx] || { id: 1, title: '01 · 原件摄入', station: 'proc_fetch', transform: '' };
-
-    const resolved = resolveCookingItem(art, state.selectedCookingItem);
-    if (!resolved || !resolved.rec) {
-      if (state.inspectStageIdx !== null) {
-        const inspIdx = stages.length ? (state.inspectStageIdx % stages.length) : 0;
-        const inspStage = stages[inspIdx] || curStage;
-        let listHtml = '';
-        if (inspIdx === 0) {
-          listHtml = `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="0" data-ac-kind="material" data-ac-idx="0">${escHtml(art.material.record_id)}@1</button></div>
-              <div class="wb-file-meta">sha256: ${escHtml(art.material.sha256)} · 发布 ${escHtml(art.material.published_at || '—')}</div>
-            </div>` + (art.lineage_rels || []).map((lr, idx) => `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="0" data-ac-kind="lineage" data-ac-idx="${idx}">血缘 · ${escHtml(lr.relation)} → ${escHtml(lr.target_title)}</button></div>
-              <div class="wb-file-meta">${escHtml(lr.record_id)}</div>
-            </div>`).join('');
-        } else if (inspIdx === 1) {
-          listHtml = (art.evidences || []).map((ev, idx) => `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="1" data-ac-kind="evidence" data-ac-idx="${idx}">${escHtml(ev.record_id)}</button></div>
-              <div class="wb-file-meta">${escHtml(truncStr(ev.excerpt, 120))}</div>
-            </div>`).join('');
-        } else if (inspIdx === 2) {
-          listHtml = `<div class="wb-chip-wrap">` + (art.entities || []).map((e, idx) =>
-            `<button type="button" class="wb-chip-btn" data-ac-stage="2" data-ac-kind="entity" data-ac-idx="${idx}">${escHtml(e.title)} (${escHtml(e.entity_type)})</button>`
-          ).join('') + `</div>`;
-        } else if (inspIdx === 3) {
-          listHtml = (art.observations || []).map((o, idx) => `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="3" data-ac-kind="observation" data-ac-idx="${idx}">${escHtml(o.title)}</button></div>
-              <div class="wb-file-meta">${o.value === null || o.value === undefined ? '未披露缺口 (value=null)' : `${escHtml(o.value)} ${escHtml(o.unit)}`} · ${escHtml(o.verification)}</div>
-            </div>`).join('');
-        } else if (inspIdx === 4) {
-          listHtml = (art.relationships || []).map((r, idx) => `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="4" data-ac-kind="relationship" data-ac-idx="${idx}">${escHtml(r.from_name)} → ${escHtml(r.to_name)}</button></div>
-              <div class="wb-file-meta">${escHtml(r.relation)} · ${escHtml(r.certification)}</div>
-            </div>`).join('');
-        } else {
-          const scHtml = (art.stack_claims || []).map((sc, idx) => `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="5" data-ac-kind="stack_claim" data-ac-idx="${idx}">${escHtml(sc.layer_label)} · ${escHtml(sc.system)}</button></div>
-              <div class="wb-file-meta">${escHtml(truncStr(sc.metric_or_tradeoff || sc.mechanism, 110))}</div>
-            </div>`).join('');
-          const qHtml = (art.questions || []).map((q, idx) => `
-            <div class="wb-file-row">
-              <div class="wb-file-path"><button type="button" class="pnp-row-btn" data-ac-stage="5" data-ac-kind="question" data-ac-idx="${idx}">[${escHtml(q.question_class)}] ${escHtml(q.title)}</button></div>
-              <div class="wb-file-meta">${escHtml(truncStr(q.text, 100))}</div>
-            </div>`).join('');
-          listHtml = scHtml + qHtml;
-        }
-        drawerEl.innerHTML = `
-          <div class="wb-drawer-head">
-            <div>
-              <h3 class="wb-drawer-title">${escHtml(inspStage.title)}</h3>
-              <div class="wb-drawer-sub">${escHtml(art.sector)} · 按需核验本步 SQLite 记录（点击条目查看字段）</div>
-            </div>
-            <button type="button" class="wb-chip-btn" id="wb-clear-inspect">← 返回工位代码</button>
-          </div>
-          <div class="wb-drawer-scroll">
-            <div class="wb-file-row">
-              <div class="wb-file-path">${escHtml(inspStage.transform)}</div>
-              <div class="wb-file-meta"><a href="${escHtml(art.blog_href)}">查看已发布导读全文 ↗</a> · <a href="${escHtml(art.material.origin_url)}" target="_blank" rel="noopener">一手原件直链 ↗</a></div>
-            </div>
-            ${listHtml || '<div class="wb-file-meta">本篇文章在该阶段无新增记录</div>'}
-          </div>`;
-        bindDrawerActions();
+      if (!active) {
+        stWrapEl.classList.remove('has-focus');
+        drawCurves([]);
         return;
       }
-      const activeSt = stationById.get(state.selectedStationId || curStage.station);
-      renderStationDrawer(activeSt, true, `当前工步 · ${curStage.short || ''}`);
-      return;
-    }
 
-    const r = resolved.rec;
-    let kv = [];
-    if (resolved.kind === 'material') {
-      kv = [
-        ['record_id', r.record_id],
-        ['title', r.title],
-        ['published_at', r.published_at],
-        ['display_source', r.display_source],
-        ['origin_url', r.origin_url],
-        ['sha256', r.sha256],
-      ];
-    } else if (resolved.kind === 'lineage') {
-      kv = [
-        ['record_id', r.record_id],
-        ['relation', r.relation],
-        ['target_id', r.target_id],
-        ['target_title', r.target_title],
-      ];
-    } else if (resolved.kind === 'evidence') {
-      kv = [
-        ['record_id', r.record_id],
-        ['title', r.title],
-        ['location', r.location || 'article'],
-        ['excerpt', r.excerpt],
-      ];
-    } else if (resolved.kind === 'entity') {
-      kv = [
-        ['record_id', r.record_id],
-        ['title', r.title],
-        ['entity_type', r.entity_type],
-      ];
-    } else if (resolved.kind === 'observation') {
-      kv = [
-        ['record_id', r.record_id],
-        ['title', r.title],
-        ['metric', r.metric],
-        ['value', r.value === null || r.value === undefined ? 'null（未披露缺口）' : r.value],
-        ['unit', r.unit],
-        ['period', r.period],
-        ['verification', r.verification],
-        ['note', r.note],
-      ];
-    } else if (resolved.kind === 'relationship') {
-      kv = [
-        ['record_id', r.record_id],
-        ['from_name', r.from_name],
-        ['relation', r.relation],
-        ['to_name', r.to_name],
-        ['certification', r.certification],
-        ['verification', r.verification],
-        ['decision1_scores', r.scores && Object.keys(r.scores).length ? r.scores : '—'],
-      ];
-    } else if (resolved.kind === 'stack_claim') {
-      kv = [
-        ['layer', `${r.layer_label} (${r.layer_id})`],
-        ['pattern_id', r.pattern_id],
-        ['system', r.system],
-        ['entity', r.entity],
-        ['mechanism', r.mechanism],
-        ['tradeoff', r.metric_or_tradeoff],
-      ];
-    } else if (resolved.kind === 'question') {
-      kv = [
-        ['record_id', r.record_id],
-        ['title', r.title],
-        ['question_class', r.question_class],
-        ['gap_type', r.gap_type],
-        ['status', r.status],
-        ['text', r.text],
-      ];
-    }
+      stWrapEl.classList.add('has-focus');
+      const litEras = new Set();
+      const pairs = [];
 
-    drawerEl.innerHTML = `
-      <div class="wb-drawer-head">
-        <div>
-          <h3 class="wb-drawer-title">${escHtml(curStage.title)}</h3>
-          <div class="wb-drawer-sub">${escHtml(art.sector)} · 命中数据库记录 ${escHtml(resolved.kind)}</div>
-        </div>
-        <button type="button" class="wb-chip-btn" id="wb-clear-ac-item">${state.inspectStageIdx !== null ? '← 返回记录列表' : '← 返回工位代码'}</button>
-      </div>
-      <div class="wb-drawer-scroll">
-        <div class="wb-file-row">
-          <div class="wb-file-path">${escHtml(curStage.transform)}</div>
-          <div class="wb-file-meta"><a href="${escHtml(art.blog_href)}">查看已发布导读全文 ↗</a> · <a href="${escHtml(art.material.origin_url)}" target="_blank" rel="noopener">一手原件直链 ↗</a></div>
-        </div>
-        ${renderKvRows(kv)}
-      </div>`;
-    bindDrawerActions();
-  }
-
-  function renderStageBar() {
-    if (!stageBarEl || !stagePillsEl || !kpiStripEl) return;
-    if (state.mode !== 'article' || !hasArticleSamples) {
-      stageBarEl.style.display = 'none';
-      return;
-    }
-    const art = currentArticle();
-    const stages = (art && art.stages) || [];
-    const curIdx = stages.length ? (state.stepIdx % stages.length) : 0;
-    const c = (art && art.counts) || {};
-    stageBarEl.style.display = 'flex';
-    stagePillsEl.innerHTML = stages.map((st, idx) => `
-      <button type="button" class="wb-route-btn${idx === curIdx ? ' is-active' : ''}" data-stidx="${idx}">${escHtml(st.short)}${idx === curIdx ? '<span class="wb-stage-prog" aria-hidden="true"></span>' : ''}</button>
-    `).join('');
-    stagePillsEl.querySelectorAll('[data-stidx]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        state.stepIdx = Number(btn.getAttribute('data-stidx') || '0');
-        state.progress = 0;
-        state.playing = false;
-        playBtn.textContent = '播放';
-        state.selectedStationId = null;
-        state.selectedCookingItem = null;
-        state.inspectStageIdx = null;
-        renderDrawer();
-        refreshSceneVisuals();
-      });
-    });
-
-    const stepNum = curIdx + 1;
-    const kpis = [
-      { sIdx: 0, lbl: '01 不可变原件', val: stepNum >= 1 ? `${c.materials || 1} (+${c.lineage || 0}血缘)` : '0', lit: stepNum === 1 },
-      { sIdx: 1, lbl: '02 证据摘录', val: stepNum >= 2 ? (c.evidences || 0) : 0, lit: stepNum === 2 },
-      { sIdx: 2, lbl: '03 归一实体', val: stepNum >= 3 ? (c.entities || 0) : 0, lit: stepNum === 3 },
-      { sIdx: 3, lbl: '04 量化观测', val: stepNum >= 4 ? (c.observations || 0) : 0, lit: stepNum === 4 },
-      { sIdx: 4, lbl: '05 有向本体边', val: stepNum >= 5 ? (c.relationships || 0) : 0, lit: stepNum === 5 },
-      { sIdx: 5, lbl: '06 工程栈 / 命题', val: stepNum >= 6 ? `${c.stack_claims || 0} / ${c.questions || 0}` : '0 / 0', lit: stepNum === 6 },
-    ];
-    kpiStripEl.innerHTML = kpis.map(k => `
-      <button type="button" class="wb-kpi-box${k.lit ? ' is-lit' : ''}" data-inspect-stage="${k.sIdx}" title="点击在右侧抽屉核验本步数据库记录">
-        <div class="wb-kpi-lbl">${escHtml(k.lbl)}</div>
-        <div class="wb-kpi-val">${escHtml(k.val)}</div>
-      </button>
-    `).join('');
-    kpiStripEl.querySelectorAll('[data-inspect-stage]').forEach(btn => {
-      btn.addEventListener('click', () => openInspectStage(Number(btn.getAttribute('data-inspect-stage') || '0')));
-    });
-  }
-
-  function layoutCookingBridge() {
-    const commitWrap = document.getElementById('wb-db-commit-wrap');
-    const commitSvg = document.getElementById('wb-db-commit-svg');
-    const ontoCard = document.getElementById('wb-delta-ontology');
-    const latCard = document.getElementById('wb-delta-latent');
-    if (!commitWrap || !commitSvg) return;
-    const cRect = commitWrap.getBoundingClientRect();
-    if (cRect.width < 40 || cRect.height < 20) return;
-    const cw = Math.round(cRect.width);
-    const ch = Math.round(cRect.height);
-    commitSvg.setAttribute('viewBox', `0 0 ${cw} ${ch}`);
-    const sx = cw * 0.5;
-    let ox = cw * 0.25;
-    let lx = cw * 0.75;
-    if (ontoCard && latCard) {
-      const or = ontoCard.getBoundingClientRect();
-      const lr = latCard.getBoundingClientRect();
-      const stackedSingleCol = Math.abs((or.left + or.width * 0.5) - (lr.left + lr.width * 0.5)) < 40;
-      if (stackedSingleCol) {
-        ox = cw * 0.27;
-        lx = cw * 0.73;
-      } else {
-        if (or.width > 0) ox = (or.left + or.width * 0.5) - cRect.left;
-        if (lr.width > 0) lx = (lr.left + lr.width * 0.5) - cRect.left;
-      }
-    }
-    const ontoP = commitSvg.querySelector('[data-commit-pipe="ontology"]');
-    const latP = commitSvg.querySelector('[data-commit-pipe="latent"]');
-    if (ontoP) ontoP.setAttribute('d', `M ${sx.toFixed(1)} 0 C ${sx.toFixed(1)} ${(ch * 0.48).toFixed(1)}, ${ox.toFixed(1)} ${(ch * 0.52).toFixed(1)}, ${ox.toFixed(1)} ${ch}`);
-    if (latP) latP.setAttribute('d', `M ${sx.toFixed(1)} 0 C ${sx.toFixed(1)} ${(ch * 0.48).toFixed(1)}, ${lx.toFixed(1)} ${(ch * 0.52).toFixed(1)}, ${lx.toFixed(1)} ${ch}`);
-    const ontoPill = document.getElementById('wb-commit-pill-onto');
-    const latPill = document.getElementById('wb-commit-pill-lat');
-    if (ontoPill) ontoPill.style.left = `${((sx + ox) * 0.5).toFixed(1)}px`;
-    if (latPill) latPill.style.left = `${((sx + lx) * 0.5).toFixed(1)}px`;
-  }
-
-  function syncCookingFrameVisuals() {
-    if (state.mode !== 'article') return;
-    const pct = Math.min(1, Math.max(0, state.progress));
-    const progEl = document.querySelector('#wb-stage-pills .wb-route-btn.is-active .wb-stage-prog');
-    if (progEl) {
-      progEl.style.width = `${(pct * 100).toFixed(1)}%`;
-    }
-    const commitSvg = document.getElementById('wb-db-commit-svg');
-    if (commitSvg) {
-      ['ontology', 'latent'].forEach(target => {
-        const cp = commitSvg.querySelector(`[data-commit-pipe="${target}"]`);
-        const isAct = cp && cp.classList.contains('is-active');
-        const dots = commitSvg.querySelectorAll(`.wb-commit-dot[data-commit-for="${target}"]`);
-        if (isAct && cp.getTotalLength) {
-          const cLen = cp.getTotalLength();
-          const offsets = [0.05, 0.55];
-          dots.forEach((dot, idx) => {
-            const t = (pct + offsets[idx % offsets.length]) % 1;
-            const dPt = cp.getPointAtLength(cLen * t);
-            dot.setAttribute('cx', dPt.x.toFixed(1));
-            dot.setAttribute('cy', dPt.y.toFixed(1));
-            dot.classList.add('is-on');
+      if (active.kind === 'bloom') {
+        const bloom = bloomBtns.find(b => b.getAttribute('data-bloom-id') === active.id);
+        if (bloom) {
+          bloom.classList.add('is-lit');
+          litEras.add(bloom.getAttribute('data-era'));
+          const rootSet = new Set(parseRoots(bloom));
+          nodeBtns.forEach(nd => {
+            if (rootSet.has(nd.getAttribute('data-node-id'))) {
+              nd.classList.add('is-lit');
+              litEras.add(nd.getAttribute('data-era'));
+              pairs.push({ bloom, node: nd });
+            }
           });
-        } else {
-          dots.forEach(dot => dot.classList.remove('is-on'));
         }
-      });
-    }
-  }
-
-  function renderArticleCookingSection() {
-    if (!articleCookingEl) return;
-    if (state.mode !== 'article' || !hasArticleSamples) {
-      articleCookingEl.style.display = 'none';
-      return;
-    }
-    const art = currentArticle();
-    if (!art) {
-      articleCookingEl.style.display = 'none';
-      return;
-    }
-    articleCookingEl.style.display = state.leftTab === 'cooking' ? 'block' : 'none';
-    const stages = art.stages || [];
-    const curIdx = stages.length ? (state.stepIdx % stages.length) : 0;
-
-    const delta = art.db_delta || {};
-    const ontoD = delta.ontology || {};
-    const latD = delta.latent_space || {};
-    const entLit = curIdx >= 2;
-    const obsLit = curIdx >= 3;
-    const edgeLit = curIdx >= 4;
-    const nbrLit = curIdx >= 2;
-    const ontoPipeCls = (curIdx >= 2 && curIdx <= 4) ? 'wb-commit-pipe is-active' : (curIdx > 4 ? 'wb-commit-pipe is-done' : 'wb-commit-pipe');
-    const latPipeCls = (curIdx === 2 || curIdx === 5) ? 'wb-commit-pipe is-latent is-active' : (curIdx > 5 ? 'wb-commit-pipe is-latent is-done' : 'wb-commit-pipe is-latent');
-    const ontoPillAct = (curIdx >= 2 && curIdx <= 4) ? ' is-active' : '';
-    const latPillAct = (curIdx === 2 || curIdx === 5) ? ' is-active' : '';
-
-    const hits = ontoD.ontology_hits || {};
-    const jumpChips = [
-      ...(hits.stars || []).map(st => `<button type="button" class="wb-delta-chip is-onto-jump" data-jump-onto="products|product_star|${escHtml(st.id)}">产物星团 · ${escHtml(st.name)} (${st.total_entities}链)</button>`),
-      ...(hits.dual_bindings || []).map(db => `<button type="button" class="wb-delta-chip is-onto-jump" data-jump-onto="tension|dual_bind|${escHtml(db.id)}">双重绑定 · ${escHtml(db.label)}</button>`),
-      ...(hits.competing_bridges || []).map(cb => `<button type="button" class="wb-delta-chip is-onto-jump" data-jump-onto="tension|comp_bridge|${escHtml(cb.id)}">跨竞品桥 · ${escHtml(cb.name)} (${cb.pair_count}对)</button>`),
-      ...(hits.role_hubs || []).map(rh => `<button type="button" class="wb-delta-chip is-onto-jump" data-jump-onto="tension|entity_role|${escHtml(rh.id)}">多角色枢纽 · ${escHtml(rh.name)} (${rh.active_dims}维)</button>`),
-    ];
-
-    const newEntChips = (ontoD.new_entities || []).map(ne =>
-      `<span class="wb-delta-chip is-new">+ ${escHtml(ne.title)} (${escHtml(ne.entity_type)})</span>`
-    ).join('');
-    const growHubChips = (ontoD.enriched_hubs || []).map(gh =>
-      `<span class="wb-delta-chip is-grow">${escHtml(gh.title)} (${gh.deg_before}→${gh.deg_after}边)</span>`
-    ).join('');
-    const predChips = (ontoD.predicate_deltas || []).map(pd =>
-      `<span class="wb-delta-chip${pd.in_shadow ? ' is-shadow' : ''}">${escHtml(pd.relation)} ×${pd.count}${pd.in_shadow ? ' [观察池]' : ''}</span>`
-    ).join('');
-
-    const convRows = (latD.converges_on || []).map(le => `
-      <div class="wb-latent-row is-converge">
-        <div class="wb-latent-meta">同向收敛 · ${escHtml(le.layer_label)} · ${escHtml(le.self_pattern || '')}</div>
-        <div>${escHtml(le.self_system)} ∥ <a href="${escHtml(le.peer_href)}">${escHtml(le.peer_system)}</a>（${escHtml(le.peer_title)} ↗）</div>
-      </div>`).join('');
-    const contRows = (latD.contrasts_with || []).map(le => `
-      <div class="wb-latent-row is-contrast">
-        <div class="wb-latent-meta">路线分歧 · ${escHtml(le.layer_label)} · ${escHtml(le.self_pattern)} vs ${escHtml(le.peer_pattern)}</div>
-        <div>${escHtml(le.self_system)} vs <a href="${escHtml(le.peer_href)}">${escHtml(le.peer_system)}</a>（${escHtml(le.peer_title)} ↗）</div>
-      </div>`).join('');
-    const nbrRows = (latD.co_mentioned_articles || []).map(nb => `
-      <div class="wb-latent-row is-neighbor">
-        <div class="wb-latent-meta">共现 ${nb.shared_count} 实体 · ${escHtml(nb.sector)} · ${escHtml((nb.shared_entities || []).join(' / '))}</div>
-        <div><a href="${escHtml(nb.blog_href)}">${escHtml(nb.title)} ↗</a></div>
-      </div>`).join('');
-
-    articleCookingEl.innerHTML = `
-      <div class="wb-ac-head">
-        <h3 class="wb-ac-title"><a href="${escHtml(art.blog_href)}">${escHtml(art.material.title)} ↗</a></h3>
-        <div class="wb-ac-meta">
-          <span>${escHtml(art.sector)}</span>
-          <span>· ${escHtml(art.entry_label)}</span>
-          <span>· ${escHtml(art.material.published_at || '—')}</span>
-          <span>· sha256:${escHtml(art.material.sha256)}</span>
-          <span>· <a href="${escHtml(art.material.origin_url)}" target="_blank" rel="noopener">一手原件直链 ↗</a></span>
-        </div>
-      </div>
-      <div class="wb-db-commit-wrap" id="wb-db-commit-wrap" aria-hidden="true">
-        <svg id="wb-db-commit-svg" viewBox="0 0 800 52">
-          <path class="${ontoPipeCls}" data-commit-pipe="ontology" d="M 400 0 C 400 24, 200 28, 200 52"></path>
-          <path class="${latPipeCls}" data-commit-pipe="latent" d="M 400 0 C 400 24, 600 28, 600 52"></path>
-          <circle class="wb-commit-dot" data-commit-for="ontology" cx="200" cy="26" r="4"></circle>
-          <circle class="wb-commit-dot" data-commit-for="ontology" cx="200" cy="26" r="3.2" opacity="0.75"></circle>
-          <circle class="wb-commit-dot is-latent" data-commit-for="latent" cx="600" cy="26" r="4"></circle>
-          <circle class="wb-commit-dot is-latent" data-commit-for="latent" cx="600" cy="26" r="3.2" opacity="0.75"></circle>
-        </svg>
-        <span class="wb-commit-pill${ontoPillAct}" id="wb-commit-pill-onto">ONTOLOGY MAP</span>
-        <span class="wb-commit-pill is-latent${latPillAct}" id="wb-commit-pill-lat">LATENT SPACE</span>
-      </div>
-      <div class="wb-db-delta-grid">
-        <section class="wb-delta-card${entLit ? ' is-visible' : ''}${(curIdx >= 2 && curIdx <= 4) ? ' is-active' : ''}" id="wb-delta-ontology" aria-label="Ontology Map 增量">
-          <div class="wb-delta-head">
-            <span class="wb-delta-title">Ontology Map 增量</span>
-            <span class="wb-delta-badge">+${ontoD.new_entities_count || 0} 新建 · ${ontoD.enriched_entities_count || 0} 枢纽增边 · +${ontoD.added_edges || 0} 有向边</span>
-          </div>
-          <div class="wb-delta-metrics">
-            <button type="button" class="wb-delta-metric${entLit ? ' is-lit' : ''}" data-inspect-stage="2" title="点击在右侧抽屉查看归一实体明细">
-              <div class="wb-delta-mlbl">台账实体</div>
-              <div class="wb-delta-mval">${entLit ? `${ontoD.entities_before || 0} → ${ontoD.entities_after || 0} <span class="wb-delta-mplus">+${ontoD.new_entities_count || 0}新/${ontoD.enriched_entities_count || 0}丰</span>` : `${ontoD.entities_before || 0} (基线)`}</div>
-            </button>
-            <button type="button" class="wb-delta-metric${edgeLit ? ' is-lit' : ''}" data-inspect-stage="4" title="点击在右侧抽屉查看本体有向边明细">
-              <div class="wb-delta-mlbl">有向本体边</div>
-              <div class="wb-delta-mval">${edgeLit ? `${ontoD.edges_before || 0} → ${ontoD.edges_after || 0} <span class="wb-delta-mplus">+${ontoD.added_edges || 0}</span>` : `${ontoD.edges_before || 0} (基线)`}</div>
-            </button>
-            <button type="button" class="wb-delta-metric${obsLit ? ' is-lit' : ''}" data-inspect-stage="3" title="点击在右侧抽屉查看量化观测与缺口">
-              <div class="wb-delta-mlbl">量化观测</div>
-              <div class="wb-delta-mval">${obsLit ? `${ontoD.observations_before || 0} → ${ontoD.observations_after || 0} <span class="wb-delta-mplus">+${ontoD.added_observations || 0}</span>` : `${ontoD.observations_before || 0} (基线)`}</div>
-            </button>
-          </div>
-          ${newEntChips ? `<div class="wb-delta-sub">本篇新建孤立/首见实体（${ontoD.new_entities_count || 0}）</div><div class="wb-delta-chips">${newEntChips}</div>` : ''}
-          ${growHubChips ? `<div class="wb-delta-sub">既有台账实体度数增长（${ontoD.enriched_entities_count || 0}）</div><div class="wb-delta-chips">${growHubChips}</div>` : ''}
-          ${predChips ? `<div class="wb-delta-sub">写入谓词分布</div><div class="wb-delta-chips">${predChips}</div>` : ''}
-          ${jumpChips.length ? `<div class="wb-delta-sub">击中「02 本体结构」（点击在下方定位）</div><div class="wb-delta-chips">${jumpChips.join('')}</div>` : ''}
-        </section>
-        <section class="wb-delta-card is-latent${nbrLit ? ' is-visible' : ''}${(curIdx === 2 || curIdx === 5) ? ' is-active' : ''}" id="wb-delta-latent" aria-label="Latent Space 增量">
-          <div class="wb-delta-head">
-            <span class="wb-delta-title">Latent Space 增量</span>
-            <span class="wb-delta-badge">${(latD.layers_touched || []).length} 工程层 · ${(latD.converges_on || []).length} 收敛 · ${(latD.contrasts_with || []).length} 分歧 · ${(latD.co_mentioned_articles || []).length} 邻域文</span>
-          </div>
-          ${convRows || contRows ? `${convRows ? `<div class="wb-delta-sub">工程潜边 · 同向收敛（${latD.converges_on.length}）</div><div class="wb-latent-list">${convRows}</div>` : ''}${contRows ? `<div class="wb-delta-sub">工程潜边 · 路线分歧（${latD.contrasts_with.length}）</div><div class="wb-latent-list">${contRows}</div>` : ''}` : '<div class="wb-file-meta">本赛道暂无工程技术栈潜边（以下展示跨篇共享实体语义邻域）</div>'}
-          ${nbrRows ? `<div class="wb-delta-sub">实体共现语义邻域（跨文关联扩展 Top ${(latD.co_mentioned_articles || []).length}）</div><div class="wb-latent-list">${nbrRows}</div>` : ''}
-        </section>
-      </div>`;
-
-    layoutCookingBridge();
-    syncCookingFrameVisuals();
-
-    articleCookingEl.querySelectorAll('[data-inspect-stage]').forEach(btn => {
-      btn.addEventListener('click', () => openInspectStage(Number(btn.getAttribute('data-inspect-stage') || '0')));
-    });
-    articleCookingEl.querySelectorAll('[data-jump-onto]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const parts = (btn.getAttribute('data-jump-onto') || '').split('|');
-        if (parts.length >= 3) {
-          state.ontoTab = parts[0] || 'tension';
-          state.kgFocus = { type: parts[1], key: parts.slice(2).join('|') };
-          renderKnowledgeView();
-          document.getElementById('knowledge-growth')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else if (active.kind === 'node') {
+        const node = nodeBtns.find(n => n.getAttribute('data-node-id') === active.id);
+        if (node) {
+          node.classList.add('is-lit');
+          litEras.add(node.getAttribute('data-era'));
+          bloomBtns.forEach(b => {
+            if (parseRoots(b).includes(active.id)) {
+              b.classList.add('is-lit');
+              litEras.add(b.getAttribute('data-era'));
+              pairs.push({ bloom: b, node });
+            }
+          });
         }
-      });
-    });
-  }
+      } else if (active.kind === 'era') {
+        litEras.add(active.id);
+        eraBtns.forEach(c => {
+          if (c.getAttribute('data-era') === active.id) c.classList.add('is-selected');
+        });
+        bloomBtns.forEach(b => {
+          if (b.getAttribute('data-era') === active.id) b.classList.add('is-lit');
+        });
+        nodeBtns.forEach(n => {
+          if (n.getAttribute('data-era') === active.id) n.classList.add('is-lit');
+        });
+      }
 
-  function bindDrawerActions() {
-    document.getElementById('wb-drawer-back')?.addEventListener('click', () => selectStation(null));
-    document.getElementById('wb-drawer-back-cooking')?.addEventListener('click', () => {
-      state.selectedStationId = null;
-      state.inspectStageIdx = null;
-      state.selectedCookingItem = null;
-      setLeftTab('cooking');
-      refreshSceneVisuals();
-    });
-    document.getElementById('wb-clear-inspect')?.addEventListener('click', () => {
-      state.inspectStageIdx = null;
-      state.selectedCookingItem = null;
-      setLeftTab('cooking');
-      refreshSceneVisuals();
-    });
-    document.getElementById('wb-clear-ac-item')?.addEventListener('click', () => {
-      state.selectedCookingItem = null;
-      renderDrawer();
-      refreshSceneVisuals();
-    });
-    document.getElementById('wb-switch-article-btn')?.addEventListener('click', () => {
-      const stIdx = state.selectedStationId ? stationToCookingStage(state.selectedStationId) : 0;
-      setMode('article', undefined, stIdx);
-    });
-    drawerEl.querySelectorAll('[data-ac-kind]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const stIdx = Number(btn.getAttribute('data-ac-stage') || '0');
-        const kind = btn.getAttribute('data-ac-kind');
-        const idx = Number(btn.getAttribute('data-ac-idx') || '0');
-        state.stepIdx = stIdx;
-        state.progress = 0;
-        state.playing = false;
-        playBtn.textContent = '播放';
-        state.selectedStationId = null;
-        state.selectedCookingItem = { stageIdx: stIdx, kind, idx };
-        renderDrawer();
-        refreshSceneVisuals();
+      eraBtns.forEach(h => {
+        if (litEras.has(h.getAttribute('data-era'))) h.classList.add('is-lit');
+      });
+      drawCurves(pairs);
+    }
+
+    function toggleLock(spec) {
+      const same = lockedFocus && lockedFocus.kind === spec.kind && lockedFocus.id === spec.id;
+      lockedFocus = same ? null : spec;
+      hoverFocus = null;
+      applyFocus();
+    }
+
+    bloomBtns.forEach(b => {
+      const id = b.getAttribute('data-bloom-id');
+      b.addEventListener('mouseenter', () => {
+        if (lockedFocus) return;
+        hoverFocus = { kind: 'bloom', id };
+        applyFocus();
+      });
+      b.addEventListener('mouseleave', () => {
+        if (lockedFocus) return;
+        hoverFocus = null;
+        applyFocus();
+      });
+      b.addEventListener('click', ev => {
+        ev.stopPropagation();
+        toggleLock({ kind: 'bloom', id });
       });
     });
-    drawerEl.querySelectorAll('[data-jump-station]').forEach(btn => {
-      btn.addEventListener('click', () => selectStation(btn.getAttribute('data-jump-station')));
-    });
-    drawerEl.querySelectorAll('[data-jump-run]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const idx = Number(btn.getAttribute('data-jump-run') || '0');
-        setMode('replay', idx);
+
+    nodeBtns.forEach(n => {
+      const id = n.getAttribute('data-node-id');
+      n.addEventListener('mouseenter', () => {
+        if (lockedFocus) return;
+        hoverFocus = { kind: 'node', id };
+        applyFocus();
       });
+      n.addEventListener('mouseleave', () => {
+        if (lockedFocus) return;
+        hoverFocus = null;
+        applyFocus();
+      });
+      n.addEventListener('click', ev => {
+        ev.stopPropagation();
+        toggleLock({ kind: 'node', id });
+      });
+    });
+
+    eraBtns.forEach(c => {
+      const id = c.getAttribute('data-era');
+      c.addEventListener('click', ev => {
+        ev.stopPropagation();
+        toggleLock({ kind: 'era', id });
+      });
+    });
+
+    cvEl.addEventListener('click', () => {
+      if (lockedFocus || hoverFocus) {
+        lockedFocus = null;
+        hoverFocus = null;
+        applyFocus();
+      }
+    });
+
+    document.addEventListener('keydown', ev => {
+      if (ev.key === 'Escape' && (lockedFocus || hoverFocus)) {
+        lockedFocus = null;
+        hoverFocus = null;
+        applyFocus();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (lockedFocus || hoverFocus) applyFocus();
     });
   }
 
@@ -1692,92 +921,6 @@
     renderKgDrawer();
   }
 
-  function populateRouteAndRunControls() {
-    if (articleSelectEl) {
-      articleSelectEl.innerHTML = (DATA.article_cooking || []).map((art, i) =>
-        `<option value="${i}">[${escHtml(art.sector)}] ${escHtml(truncStr(art.material?.title || '', 44))} (${escHtml(art.material?.published_at || '')})</option>`
-      ).join('');
-      articleSelectEl.addEventListener('change', () => {
-        state.articleIndex = Number(articleSelectEl.value || '0');
-        state.stepIdx = 0;
-        state.progress = 0;
-        state.selectedStationId = null;
-        state.selectedCookingItem = null;
-        state.inspectStageIdx = null;
-        state.playing = true;
-        playBtn.textContent = '暂停';
-        renderDrawer();
-        refreshSceneVisuals();
-      });
-    }
-
-    routePillsEl.innerHTML = (DATA.routes || []).map(r =>
-      `<button type="button" class="wb-route-btn${r.id === state.routeId ? ' is-active' : ''}" data-rid="${escHtml(r.id)}">${escHtml(r.label)}</button>`
-    ).join('');
-    routePillsEl.querySelectorAll('[data-rid]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        state.routeId = btn.getAttribute('data-rid');
-        state.stepIdx = 0;
-        state.progress = 0;
-        state.playing = state.routeId !== 'overview';
-        playBtn.textContent = state.playing ? '暂停' : '播放';
-        routePillsEl.querySelectorAll('[data-rid]').forEach(b => b.classList.toggle('is-active', b.getAttribute('data-rid') === state.routeId));
-        renderDrawer();
-        refreshSceneVisuals();
-      });
-    });
-
-    runSelectEl.innerHTML = (DATA.runs || []).map((r, i) =>
-      `<option value="${i}">${escHtml(r.timestamp)} · ${escHtml(r.trigger)} (${r.total_ms} ms)</option>`
-    ).join('');
-    runSelectEl.addEventListener('change', () => {
-      state.runIndex = Number(runSelectEl.value || '0');
-      state.stepIdx = 0;
-      state.progress = 0;
-      state.playing = true;
-      playBtn.textContent = '暂停';
-      refreshSceneVisuals();
-    });
-  }
-
-  function setMode(nextMode, runIdx, initStepIdx) {
-    if (nextMode === 'article' && !hasArticleSamples) nextMode = 'route';
-    state.mode = nextMode;
-    if (typeof runIdx === 'number') state.runIndex = runIdx;
-    state.stepIdx = typeof initStepIdx === 'number' ? initStepIdx : 0;
-    state.progress = 0;
-    state.selectedStationId = null;
-    state.selectedCookingItem = null;
-    state.inspectStageIdx = null;
-    state.playing = nextMode !== 'route' || state.routeId !== 'overview';
-    playBtn.textContent = state.playing ? '暂停' : '播放';
-    const mArt = document.getElementById('mode-article-btn');
-    const mRte = document.getElementById('mode-route-btn');
-    const mRep = document.getElementById('mode-replay-btn');
-    mArt?.classList.toggle('is-active', state.mode === 'article');
-    mArt?.setAttribute('aria-selected', state.mode === 'article' ? 'true' : 'false');
-    mRte?.classList.toggle('is-active', state.mode === 'route');
-    mRte?.setAttribute('aria-selected', state.mode === 'route' ? 'true' : 'false');
-    mRep?.classList.toggle('is-active', state.mode === 'replay');
-    mRep?.setAttribute('aria-selected', state.mode === 'replay' ? 'true' : 'false');
-    if (articleSelectEl) {
-      articleSelectEl.style.display = state.mode === 'article' ? 'inline-block' : 'none';
-      if (state.mode === 'article') articleSelectEl.value = String(state.articleIndex);
-    }
-    routeBarEl.style.display = state.mode === 'route' ? 'flex' : 'none';
-    runSelectEl.style.display = state.mode === 'replay' ? 'inline-block' : 'none';
-    if (state.mode === 'replay') runSelectEl.value = String(state.runIndex);
-    if (stageBarEl) stageBarEl.style.display = state.mode === 'article' ? 'flex' : 'none';
-    setLeftTab(state.mode === 'article' ? 'cooking' : 'drawer');
-    refreshSceneVisuals();
-  }
-
-  leftTabsEl?.querySelectorAll('[data-left-tab]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      setLeftTab(btn.getAttribute('data-left-tab') || 'drawer');
-    });
-  });
-
   function isoDateOffset(isoStr, daysDelta) {
     const parts = String(isoStr || '').split('-').map(Number);
     if (parts.length !== 3) return isoStr;
@@ -1799,53 +942,33 @@
       calDetailEl.innerHTML = `
         <div class="wb-cal-det-head">
           <div class="wb-cal-det-date">${escHtml(dateStr || '暂无选中日期')}</div>
-          <div class="wb-cal-det-meta"><span>当日无新增归档记录</span></div>
-        </div>
-        <p class="wb-cal-det-sum">选择左侧任意深松绿方格，回溯该日的概念主题、方法演进与精选导读。</p>`;
+          <div class="wb-cal-det-meta"><span>当日无新增归档</span></div>
+        </div>`;
       return;
     }
-    const c = info.counts || {};
-    const countPills = [
-      c.digests ? `日报信号 ${c.digests}` : '',
-      c.materials ? `原件 +${c.materials}` : '',
-      c.entities ? `实体 +${c.entities}` : '',
-      c.relationships ? `关系 +${c.relationships}` : '',
-      c.questions ? `追问 +${c.questions}` : '',
-      c.reviews ? `复核 ${c.reviews}` : '',
-    ].filter(Boolean).map(t => `<span class="wb-cal-det-pill">${escHtml(t)}</span>`).join('');
 
-    const milestonesHtml = (info.milestones || []).length
-      ? `<div class="wb-cal-det-sub">概念与方法演化</div><ul class="wb-cal-det-list">${
-          info.milestones.map(ms => `<li class="wb-cal-det-item">${escHtml(ms)}</li>`).join('')
-        }</ul>`
-      : '';
-
-    const highlightsHtml = (info.highlights || []).length
-      ? `<div class="wb-cal-det-sub">当日研究脉络 (${info.highlights.length})</div><ul class="wb-cal-det-list">${
-          info.highlights.map(hl => {
-            const ttlHtml = hl.href
-              ? `<a href="${escHtml(hl.href)}">${escHtml(hl.title)} ↗</a>`
-              : escHtml(hl.title);
-            return `<li class="wb-cal-det-item">
-              <div><span class="wb-cal-det-sec">[${escHtml(hl.sector || '研究')}]</span>${ttlHtml}</div>
-              ${hl.takeaway ? `<div class="wb-cal-det-take">${escHtml(hl.takeaway)}</div>` : ''}
-            </li>`;
-          }).join('')
-        }</ul>`
-      : '';
+    const msItems = (info.milestones || []).slice(0, 2).map(ms =>
+      `<li class="wb-cal-det-item" title="${escHtml(ms)}">${escHtml(ms)}</li>`
+    );
+    const hlItems = msItems.length
+      ? []
+      : (info.highlights || []).slice(0, 2).map(hl => {
+          const ttlHtml = hl.href
+            ? `<a href="${escHtml(hl.href)}">${escHtml(hl.title)} ↗</a>`
+            : escHtml(hl.title);
+          return `<li class="wb-cal-det-item"><span class="wb-cal-det-sec">[${escHtml(hl.sector || '研究')}]</span>${ttlHtml}</li>`;
+        });
+    const listItems = msItems.length ? msItems : hlItems;
 
     calDetailEl.innerHTML = `
       <div class="wb-cal-det-head">
         <div class="wb-cal-det-date">${escHtml(info.date)}${info.weekday ? ` · ${escHtml(info.weekday)}` : ''}</div>
         <div class="wb-cal-det-meta">
-          ${(info.sectors || []).slice(0, 3).map(s => `<span>${escHtml(s)}</span>`).join('')}
-          ${info.daily_href ? `<a href="${escHtml(info.daily_href)}">完整日报 ↗</a>` : ''}
+          ${info.daily_href ? `<a href="${escHtml(info.daily_href)}">日报 ↗</a>` : ''}
         </div>
       </div>
       <div class="wb-cal-det-sum">${escHtml(info.summary || '研究记录增量')}</div>
-      ${countPills ? `<div class="wb-cal-det-counts">${countPills}</div>` : ''}
-      ${milestonesHtml}
-      ${highlightsHtml}`;
+      ${listItems.length ? `<ul class="wb-cal-det-list">${listItems.join('')}</ul>` : ''}`;
   }
 
   function renderActivityCalendar() {
@@ -1856,10 +979,8 @@
 
     const endSunOffset = 6 - isoWeekdayMon0(endDate);
     const gridEnd = isoDateOffset(endDate, endSunOffset);
-    let gridStart = state.calRange === '26w' ? isoDateOffset(gridEnd, -(26 * 7 - 1)) : earliestDate;
-    if (gridStart > earliestDate && state.calRange === 'all') {
-      gridStart = earliestDate;
-    }
+    const minStart = isoDateOffset(gridEnd, -(14 * 7 - 1));
+    let gridStart = earliestDate < minStart ? earliestDate : minStart;
     gridStart = isoDateOffset(gridStart, -isoWeekdayMon0(gridStart));
 
     const cells = [];
@@ -1867,15 +988,17 @@
       cells.push(d);
     }
     const weekCount = Math.max(1, Math.ceil(cells.length / 7));
-    const cellSz = 12;
-    const gap = 3.5;
+    const cellSz = 11;
+    const gap = 3;
     const step = cellSz + gap;
-    const padL = 24;
-    const padT = 18;
+    const padL = 20;
+    const padT = 15;
     const w = padL + weekCount * step + 4;
     const h = padT + 7 * step + 2;
 
     const NS = 'http://www.w3.org/2000/svg';
+    calSvgEl.setAttribute('width', String(w));
+    calSvgEl.setAttribute('height', String(h));
     calSvgEl.setAttribute('viewBox', `0 0 ${w} ${h}`);
     calSvgEl.setAttribute('tabindex', '0');
     calSvgEl.innerHTML = '';
@@ -1884,7 +1007,7 @@
       const lbl = ['一', '', '三', '', '五', '', ''][wd];
       const ty = padT + wd * step + cellSz - 2;
       calSvgEl.appendChild(makeSvgEl(NS, 'text', {
-        x: 0, y: ty, 'font-size': 10, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
+        x: 0, y: ty, 'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
       }, lbl));
     });
 
@@ -1897,7 +1020,7 @@
         lastMonth = mon;
         const monNum = Number(dWeek.slice(5, 7));
         calSvgEl.appendChild(makeSvgEl(NS, 'text', {
-          x: padL + wk * step, y: 11, 'font-size': 10, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
+          x: padL + wk * step, y: 10, 'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
         }, `${monNum}月`));
       }
     }
@@ -1919,7 +1042,7 @@
         fill: levelColor(lvl),
         'data-cal-date': dstr,
       });
-      rect.addEventListener('mouseenter', ev => {
+      rect.addEventListener('mouseenter', () => {
         if (!calTooltipEl || !calGridWrapEl) return;
         const wrapRect = calGridWrapEl.getBoundingClientRect();
         const rRect = rect.getBoundingClientRect();
@@ -1951,15 +1074,6 @@
 
   function initActivityCalendar() {
     if (!calSvgEl) return;
-    calRangeTabsEl?.querySelectorAll('[data-cal-range]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        state.calRange = btn.getAttribute('data-cal-range') || '26w';
-        calRangeTabsEl.querySelectorAll('[data-cal-range]').forEach(b => {
-          b.classList.toggle('is-active', b === btn);
-        });
-        renderActivityCalendar();
-      });
-    });
     calSvgEl.addEventListener('keydown', ev => {
       if (!state.calDate) return;
       const stepMap = { ArrowLeft: -7, ArrowRight: 7, ArrowUp: -1, ArrowDown: 1 };
@@ -1977,90 +1091,7 @@
     renderActivityCalendar();
   }
 
-  document.getElementById('mode-article-btn')?.addEventListener('click', () => setMode('article'));
-  document.getElementById('mode-route-btn')?.addEventListener('click', () => setMode('route'));
-  document.getElementById('mode-replay-btn')?.addEventListener('click', () => setMode('replay', state.runIndex));
-  playBtn?.addEventListener('click', () => {
-    state.playing = !state.playing;
-    playBtn.textContent = state.playing ? '暂停' : '播放';
-  });
-  stepBtn?.addEventListener('click', () => {
-    const steps = currentSequence().steps || [];
-    if (!steps.length) return;
-    state.playing = false;
-    playBtn.textContent = '播放';
-    state.stepIdx = (state.stepIdx + 1) % steps.length;
-    state.progress = 0;
-    state.selectedCookingItem = null;
-    state.inspectStageIdx = null;
-    renderDrawer();
-    refreshSceneVisuals();
-  });
-  speedBtn?.addEventListener('click', () => {
-    state.speed = state.speed === 1 ? 2 : 1;
-    speedBtn.textContent = `${state.speed}x`;
-  });
-  resetBtn?.addEventListener('click', () => {
-    state.stepIdx = 0;
-    state.progress = 0;
-    state.selectedStationId = null;
-    state.selectedCookingItem = null;
-    state.inspectStageIdx = null;
-    state.playing = state.mode !== 'route' || state.routeId !== 'overview';
-    playBtn.textContent = state.playing ? '暂停' : '播放';
-    renderDrawer();
-    refreshSceneVisuals();
-  });
-
-  let lastTs = 0;
-  function animateFrame(ts) {
-    if (!lastTs) lastTs = ts;
-    const dtSec = Math.min(0.1, (ts - lastTs) / 1000);
-    lastTs = ts;
-
-    const seqObj = currentSequence();
-    const steps = seqObj.steps || [];
-    if (steps.length) {
-      if (state.playing) {
-        state.progress += dtSec * (state.mode === 'article' ? 0.52 : 0.72) * state.speed;
-        if (state.progress >= 1) {
-          state.progress = 0;
-          state.stepIdx = (state.stepIdx + 1) % steps.length;
-          refreshSceneVisuals();
-        }
-      }
-      const cur = steps[state.stepIdx % steps.length];
-      const ep = cur.edge ? edgeSvgRefs.get(cur.edge) : null;
-      const bob = state.playing ? Math.sin(ts / 140) * 1.8 : 0;
-      if (ep && ep.getTotalLength) {
-        const len = ep.getTotalLength();
-        const pt = ep.getPointAtLength(len * Math.min(1, Math.max(0, state.progress)));
-        mojoChefEl.setAttribute('transform', `translate(${pt.x.toFixed(1)}, ${(pt.y + bob).toFixed(1)})`);
-        mojoChefEl.style.display = 'block';
-      } else {
-        const st = stationById.get(cur.station);
-        if (st) {
-          const cx = st.x + st.w * 0.5;
-          const cy = st.y + st.h * 0.5 + bob;
-          mojoChefEl.setAttribute('transform', `translate(${cx.toFixed(1)}, ${cy.toFixed(1)})`);
-          mojoChefEl.style.display = 'block';
-        }
-      }
-      syncCookingFrameVisuals();
-    } else {
-      mojoChefEl.style.display = 'none';
-    }
-    requestAnimationFrame(animateFrame);
-  }
-
-  buildBlueprintSvg();
-  populateRouteAndRunControls();
+  initSkillTree();
   initActivityCalendar();
   renderKnowledgeView();
-  setMode(state.mode);
-  window.addEventListener('resize', () => {
-    layoutCookingBridge();
-    syncCookingFrameVisuals();
-  });
-  requestAnimationFrame(animateFrame);
 })();

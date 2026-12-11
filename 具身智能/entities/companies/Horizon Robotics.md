@@ -6,7 +6,7 @@
 - 核心定位与说明：—
 - 关联账号与官方入口：
   - GitHub（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1`
-  - 机构官网（Horizon Robotics）：[机构／作者主页](https://www.horizon.auto/) · 登记对象 `digest-publisher-e83ce7bc5a68294c63f220d5`
+  - web（Horizon Robotics）：[机构／作者主页](https://www.horizon.auto/) · 登记对象 `digest-publisher-e83ce7bc5a68294c63f220d5`
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案
@@ -20,6 +20,7 @@
 - ← [Zuxuan Wu](../people/Zuxuan%20Wu.md) · 产学研联培 (HoloMotion-1)（human_certified/verified）
 - ← [Zhihao Sun](../people/Zhihao%20Sun.md) · 合作 / 联合研发 · Ego4WAM joint research [2026-10-09..至今]（rule_verified/verified）
 - ← Liu Liu · 任职 / 隶属（decision1_verified/verified）
+- → 逻辑起源 · 投资 / 领投 [2026-12-10..至今]（rule_verified/verified）
 - ← Xinjiang Wang · 任职 / 隶属（decision1_verified/verified）
 
 
@@ -33,6 +34,21 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [四家上市公司超亿元押注，打造机器人“物理 Claude Code”](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)
+
+2026-12-11 · 来源：逻辑起源 (LogicOrigin) · 有新Newin（原创报道） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md) · [微信原件](../../../../raw/02292e29bf38e01100181bb736f2c6577ce6a4269b892bb58d65d2fa00ba0355) · 固定版本 `digest-material-02292e29bf38e01100181bb736f2c6577ce6a4269b892bb58d65d2fa00ba0355@1`
+
+> 凭借这一产品路径，「逻辑起源」近期完成超亿元天使轮融资，由禾赛科技领投，地平线、 阳光电源产业基金仁发投资和华测导航参投。
+
+> 「逻辑起源」想把单台机器人在真实工位摸索出的操作经验沉淀为可复用软件，压低后续客户的现场部署与二次调试成本。
+
+关联一手材料：
+
+- Epona: Autoregressive Diffusion World Model for Autonomous Driving（Horizon Robotics (arXiv)）· [原站](https://arxiv.org/abs/2506.24113) · [本地原件](../../../../raw/173fa9332578b2cdd6b3fecc2e3aa05463ac0ef5d423410e4770edcfb9786497) · 版本 `digest-material-173fa9332578b2cdd6b3fecc2e3aa05463ac0ef5d423410e4770edcfb9786497@1`
+  > Abstract:Diffusion models have demonstrated exceptional visual quality in video generation, making them promising for autonomous driving world modeling. — 原文提取
 
 ### [Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)
 
@@ -73,5 +89,17 @@
 
 > 追查结论摘要：Ego4WAM 是什么（核心定义）：由复旦大学视觉与学习实验室（Fudan V&L Lab）联合地平线机器人实验室（Horizon Robotics）等机构提出的第一视角人类数据缩放规律评测框架与统一世界动作模型（World-Action Model, WAM），基于 OpenWAM（Wan-DiT 潜空间流匹配双分支骨干）构建三层 Egocentric Data Pyramid 与 Joint Shared-Attention 跨分支架构，针对现有研究（如 EgoScale…
 
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：逻辑起源本轮天使轮的具体融资金额、投后估值、四家产业方各自出资份额，以及切换工业工位后工程师人数与调试天数的量化缩减对比数据均未公开披露。（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `not_disclosed`：逻辑起源于RoboDojo榜单提交的Logic-S0.5目前仅有42项仿真任务成绩（48.40分 / 42.35%成功率），对应的18项真机评测任务（RoboDojo-RealEval）实测成绩尚未公布。 [线索](https://robodojo-benchmark.com/)（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unavailable`：一手获取失败：LogicOrigin 逻辑起源官方网站（产品路线与公司主页） (ValueError) [线索](https://logicorigin.com/)（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unavailable`：一手获取失败：RoboDojo: A Unified Sim-and-Real Benchmark (Logic-S0.5 Leaderboard Submission) (ValueError) [线索](https://robodojo-benchmark.com/)（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unverified_claim`：实体关系入库跳过 (尹炜 --founded--\> 逻辑起源)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unverified_claim`：实体关系入库跳过 (郭晓阳 --founded--\> 逻辑起源)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unverified_claim`：实体关系入库跳过 (余凯 --founded--\> Horizon Robotics)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unverified_claim`：实体关系入库跳过 (禾赛科技 --supplies--\> Sharpa)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+
+- [《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)：已交叉核查逻辑起源（上海灵知机器人有限公司）2026年12月10日超亿元天使轮融资及System 1.5+System 0.5架构公开披露、RoboDojo基准榜单Logic-S0.5成绩、禾赛科技2026年Q3财报与Kosmo发布会官网信息、地平线Epona（arXiv:2506.24113）论文及余凯Wintel战略表态、阳光电源2024年12月深交所GDR问询回复及华测导航光伏放样方案，并补齐禾赛科技与余凯实体背景档案。
 - [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。
 - [《HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)》](../../blogs/HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md)：Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。采用稀疏混合专家（Sparse MoE Transformer）骨干网络，结合海量野外人类视频三维重建轨迹与…

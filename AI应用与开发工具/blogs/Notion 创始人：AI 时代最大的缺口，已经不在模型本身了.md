@@ -34,6 +34,17 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "parallel_readonl
 - 背景与归属：本导读直接基于 Notion 联合创始人兼 CEO Ivan Zhao 于 2026 年 11 月 5 日发表的纲领文章《The Next Era of Notion》，并交叉核对 Notion 任命新任 CTO Max Schoening 的官方公告（2026 年 9 月 24 日）、Ivan Zhao 年末长文《Steam, Steel, and Infinite Minds》（2025 年 12 月）、Notion 3.3 与 3.8 产品发布日志，以及 Meta（2026 年 4 月）、Stripe（2026 年 7 月）与 Uber（2026 年 8 月）工程团队的一手实践。==场景与利益披露==：Ivan Zhao 作为估值 110 亿美元且现金流为正的企业掌舵人，在 2026 年完成老股回购并推进产研、市场与财务全线重构之际发布该文，具有明确的生态卡位意图（确立 Notion 作为外部 Agent 通用上下文底座的行业标准，进而拉动席位留存与 Credits 消耗）；Meta、Stripe 与 Uber 的工程博文亦均代表各家内部平台团队的技术披露，侧重展示落地收益而较少公开失败样本。
 - 核心实证与边界：Notion 披露目前每日新建页面约半数由 AI agent 自动生成，过去一年内部 AI 用量增长 ==9 倍==，而外部 AI 工具通过 MCP 读写 Notion 数据的调用量暴涨 ==60 倍==；自 2026 年 10 月起，Notion 已通过 MCP 预置连接超 150 个外部工具，前期公测阶段客户共创建逾 21,000 个 Custom Agents（其中 Ramp 部署超 300 个，Remote 靠派单 Agent 每周节省 ==20 小时== 并替代原 IT 服务台）。横向基准中，Meta 调度 50 余个 AI agent 遍历 4 个仓库、3 种语言及超 4,100 个文件，提炼 59 份约 1,000 Token 的导航文件使单任务工具调用减少约 40%；Stripe 知识平台 Kai 全员周活达 ==83%==，日均支撑超 5,000 次数据分析会话；Uber 超 70% 的 PR 关联本地或云端 Agent，沉淀超 3,600 项技能且日均执行超 3 万次。==实证边界==：Notion 未披露 2026 年最新经审计 ARR 与毛利率（公开基准为 2025 年下半年跨过 5 亿至 6 亿美元区间，且逾半数 ARR 来自启用 AI 客户）；Meta 的 40% 工具调用降幅源于 6 项初步测试且限定于模型预训练未覆盖的专有配置代码；Uber 的 70% PR 口径包含人类审核与升级接管闭环。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · The most popular form of AI today look like Google search of the past. To quote Marshall…](assets/auto_web_4f054fd0_fig1.webp)
+![原站图表 · A 1970s Scientific American study on locomotion efficiency inspired Steve Jobs's famous…](assets/auto_web_4f054fd0_fig2.webp)
+![原站图表 · Organizational chart for the New York and Erie Railroad, 1855. The modern corporation an…](assets/auto_web_4f054fd0_fig3.webp)
+![原站图表 · Write a skill once. Use it with every agent.](assets/auto_web_4f054fd0_fig4.webp)
+![原站图表 · See every change by every person and agent](assets/auto_web_4f054fd0_fig5.webp)
+![原站图表 · Don’t pay twice.](assets/auto_web_4f054fd0_fig6.webp)
+![原站图表 · Column permissions in databases](assets/auto_web_4f054fd0_fig7.webp)
+![原站图表 · Reintroducing synced databases](assets/auto_web_4f054fd0_fig8.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、十三年四章演进与“上下文缺口”的显现
 Ivan Zhao 借其偏爱的歌手 David Bowie（出道第十三年迁往柏林开启创作巅峰，次年发布 Ivan 婚礼曲目《Sound and Vision》）隐喻 Notion 第十三年的自我重塑，将公司历程划分为四个约四年一轮的章节：
 - ==第一章（2013–2018 年）：从个人计算理想折戟到京都重启==。团队最初立意让非程序员也能塑造自己的思维工具，先后废弃了一款可视化编程软件与一款效率工具，甚至在旧金山转租公寓、迁往日本京都从头重写代码，直至推出 Notion 1.0 才得以存活。
