@@ -9,7 +9,6 @@
   const calSvgEl = document.getElementById('wb-cal-svg');
   const calGridWrapEl = document.getElementById('wb-cal-grid-wrap');
   const calTooltipEl = document.getElementById('wb-cal-tooltip');
-  const calDetailEl = document.getElementById('wb-cal-detail');
 
   const calMeta = DATA.activity_calendar || {};
   const calDays = calMeta.days || {};
@@ -18,6 +17,7 @@
     ontoTab: 'tension',
     kgFocus: null,
     calDate: calMeta.default_date || calMeta.end_date || null,
+    calLockedDate: null,
   };
 
   const escHtml = RWCommon.escHtml;
@@ -935,40 +935,60 @@
     return (d.getUTCDay() + 6) % 7; // Mon=0 .. Sun=6
   }
 
-  function renderCalendarDetail(dateStr) {
-    if (!calDetailEl) return;
-    const info = dateStr ? calDays[dateStr] : null;
-    if (!info) {
-      calDetailEl.innerHTML = `
-        <div class="wb-cal-det-head">
-          <div class="wb-cal-det-date">${escHtml(dateStr || '暂无选中日期')}</div>
-          <div class="wb-cal-det-meta"><span>当日无新增归档</span></div>
-        </div>`;
-      return;
+  function showCalPopover(dstr, anchorEl, locked) {
+    if (!calTooltipEl || !calGridWrapEl) return;
+    const info = dstr ? calDays[dstr] : null;
+    if (locked) {
+      const ms = (info && info.milestones) || [];
+      const hl = (info && info.highlights) || [];
+      const lines = ms.length
+        ? ms.slice(0, 2).map(m => `<li class="wb-cal-pop-item">${escHtml(m)}</li>`).join('')
+        : hl.slice(0, 2).map(h => `<li class="wb-cal-pop-item">${h.href ? `<a href="${escHtml(h.href)}">${escHtml(h.title)} ↗</a>` : escHtml(h.title)}</li>`).join('');
+      const headDate = info ? `${info.date}${info.weekday ? ' · ' + info.weekday : ''}` : dstr;
+      const sumText = info ? (info.summary || '研究记录增量') : '当日无新增归档';
+      const dailyLink = info && info.daily_href ? `<a class="wb-cal-pop-link" href="${escHtml(info.daily_href)}">日报 ↗</a>` : '';
+      calTooltipEl.classList.add('is-locked');
+      calTooltipEl.setAttribute('aria-hidden', 'false');
+      calTooltipEl.innerHTML = `
+        <div class="wb-cal-pop-head">
+          <span class="wb-cal-pop-date">${escHtml(headDate)}</span>
+          <span class="wb-cal-pop-acts">${dailyLink}<button type="button" class="wb-cal-pop-close" id="wb-cal-pop-close" aria-label="关闭">×</button></span>
+        </div>
+        <div class="wb-cal-pop-sum">${escHtml(sumText)}</div>
+        ${lines ? `<ul class="wb-cal-pop-list">${lines}</ul>` : ''}`;
+      document.getElementById('wb-cal-pop-close')?.addEventListener('click', ev => {
+        ev.stopPropagation();
+        hideCalPopover(true);
+      });
+    } else {
+      calTooltipEl.classList.remove('is-locked');
+      calTooltipEl.setAttribute('aria-hidden', 'false');
+      const tipText = info
+        ? `${dstr}${info.weekday ? ' · ' + info.weekday : ''}\n${info.summary}`
+        : `${dstr} · 无新增归档`;
+      calTooltipEl.textContent = tipText;
     }
 
-    const msItems = (info.milestones || []).slice(0, 2).map(ms =>
-      `<li class="wb-cal-det-item" title="${escHtml(ms)}">${escHtml(ms)}</li>`
-    );
-    const hlItems = msItems.length
-      ? []
-      : (info.highlights || []).slice(0, 2).map(hl => {
-          const ttlHtml = hl.href
-            ? `<a href="${escHtml(hl.href)}">${escHtml(hl.title)} ↗</a>`
-            : escHtml(hl.title);
-          return `<li class="wb-cal-det-item"><span class="wb-cal-det-sec">[${escHtml(hl.sector || '研究')}]</span>${ttlHtml}</li>`;
-        });
-    const listItems = msItems.length ? msItems : hlItems;
+    calTooltipEl.style.display = 'block';
+    const wrapRect = calGridWrapEl.getBoundingClientRect();
+    const rRect = anchorEl.getBoundingClientRect();
+    const popW = locked ? 290 : 250;
+    const popH = calTooltipEl.offsetHeight || (locked ? 110 : 48);
+    let leftPx = (rRect.left - wrapRect.left) + (rRect.width * 0.5) - (popW * 0.35);
+    leftPx = Math.max(4, Math.min(Math.max(4, wrapRect.width - popW - 4), leftPx));
+    let topPx = (rRect.top - wrapRect.top) - popH - 8;
+    if (topPx < 4) topPx = (rRect.bottom - wrapRect.top) + 8;
+    calTooltipEl.style.left = `${leftPx.toFixed(0)}px`;
+    calTooltipEl.style.top = `${topPx.toFixed(0)}px`;
+  }
 
-    calDetailEl.innerHTML = `
-      <div class="wb-cal-det-head">
-        <div class="wb-cal-det-date">${escHtml(info.date)}${info.weekday ? ` · ${escHtml(info.weekday)}` : ''}</div>
-        <div class="wb-cal-det-meta">
-          ${info.daily_href ? `<a href="${escHtml(info.daily_href)}">日报 ↗</a>` : ''}
-        </div>
-      </div>
-      <div class="wb-cal-det-sum">${escHtml(info.summary || '研究记录增量')}</div>
-      ${listItems.length ? `<ul class="wb-cal-det-list">${listItems.join('')}</ul>` : ''}`;
+  function hideCalPopover(forceUnlock) {
+    if (forceUnlock) state.calLockedDate = null;
+    if (state.calLockedDate) return;
+    if (!calTooltipEl) return;
+    calTooltipEl.classList.remove('is-locked');
+    calTooltipEl.style.display = 'none';
+    calTooltipEl.setAttribute('aria-hidden', 'true');
   }
 
   function renderActivityCalendar() {
@@ -979,7 +999,7 @@
 
     const endSunOffset = 6 - isoWeekdayMon0(endDate);
     const gridEnd = isoDateOffset(endDate, endSunOffset);
-    const minStart = isoDateOffset(gridEnd, -(14 * 7 - 1));
+    const minStart = isoDateOffset(gridEnd, -(24 * 7 - 1));
     let gridStart = earliestDate < minStart ? earliestDate : minStart;
     gridStart = isoDateOffset(gridStart, -isoWeekdayMon0(gridStart));
 
@@ -988,13 +1008,28 @@
       cells.push(d);
     }
     const weekCount = Math.max(1, Math.ceil(cells.length / 7));
-    const cellSz = 11;
-    const gap = 3;
-    const step = cellSz + gap;
+
+    // Strict 1:1 uniform pixel mosaic grid (Background + Calendar + Wok + Flames + 28x27 Mojo Jojo)
+    const u = 10.5;
+    const gap = 1.8;
+    const px = u - gap; // 8.7
+    const rx = 1.5;
     const padL = 20;
-    const padT = 15;
-    const w = padL + weekCount * step + 4;
-    const h = padT + 7 * step + 2;
+    const padT = 0;
+    const calCol0 = 3;
+    const calRow0 = 6;
+    const calCols = weekCount;
+    const wokL = 1;
+    const wokR = calCol0 + calCols + 2;
+    const sprite = DATA.mojo_sprite || {};
+    const mojoW = Number(sprite.w || 28);
+    const mojoH = Number(sprite.h || 27);
+    const mojoCol0 = wokR + 4;
+    const mojoRow0 = 0;
+    const totalCols = mojoCol0 + mojoW + 1;
+    const totalRows = Math.max(27, mojoRow0 + mojoH);
+    const w = Math.ceil(padL + totalCols * u - gap);
+    const h = Math.ceil(padT + totalRows * u - gap);
 
     const NS = 'http://www.w3.org/2000/svg';
     calSvgEl.setAttribute('width', String(w));
@@ -1003,28 +1038,134 @@
     calSvgEl.setAttribute('tabindex', '0');
     calSvgEl.innerHTML = '';
 
+    // Layer 0: Shared background pixel matrix pattern
+    const defs = document.createElementNS(NS, 'defs');
+    const pat = makeSvgEl(NS, 'pattern', {
+      id: 'wb-px-grid', x: padL, y: padT, width: u, height: u, patternUnits: 'userSpaceOnUse',
+    });
+    pat.appendChild(makeSvgEl(NS, 'rect', {
+      x: 0, y: 0, width: px.toFixed(1), height: px.toFixed(1), rx, fill: 'var(--cal-0)', opacity: '0.32',
+    }));
+    defs.appendChild(pat);
+    calSvgEl.appendChild(defs);
+    calSvgEl.appendChild(makeSvgEl(NS, 'rect', {
+      x: padL,
+      y: padT,
+      width: (totalCols * u - gap).toFixed(1),
+      height: (totalRows * u - gap).toFixed(1),
+      fill: 'url(#wb-px-grid)',
+      'pointer-events': 'none',
+    }));
+
+    const pxRect = (parent, col, row, fill, cls) => {
+      const attrs = {
+        x: (padL + col * u).toFixed(1),
+        y: (padT + row * u).toFixed(1),
+        width: px.toFixed(1),
+        height: px.toFixed(1),
+        rx,
+        fill,
+      };
+      if (cls) attrs.class = cls;
+      parent.appendChild(makeSvgEl(NS, 'rect', attrs));
+    };
+
+    // Axis labels anchored cleanly to 1u grid rows/cols
     [0, 2, 4].forEach(wd => {
       const lbl = ['一', '', '三', '', '五', '', ''][wd];
-      const ty = padT + wd * step + cellSz - 2;
+      const ty = padT + (calRow0 + wd) * u + px * 0.85;
       calSvgEl.appendChild(makeSvgEl(NS, 'text', {
-        x: 0, y: ty, 'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
+        x: 2, y: ty.toFixed(1), 'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--faint)',
       }, lbl));
     });
 
+    const monthY = padT + (calRow0 - 1) * u + 3;
     let lastMonth = '';
+    let lastLabelWk = -99;
     for (let wk = 0; wk < weekCount; wk += 1) {
       const dWeek = cells[wk * 7];
       if (!dWeek) continue;
       const mon = dWeek.slice(0, 7);
       if (mon !== lastMonth) {
         lastMonth = mon;
+        if (wk - lastLabelWk < 3) continue;
+        lastLabelWk = wk;
         const monNum = Number(dWeek.slice(5, 7));
         calSvgEl.appendChild(makeSvgEl(NS, 'text', {
-          x: padL + wk * step, y: 10, 'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
+          x: (padL + (calCol0 + wk) * u).toFixed(1), y: monthY.toFixed(1),
+          'font-size': 9.5, 'font-family': 'var(--font-mono)', fill: 'var(--muted)',
         }, `${monNum}月`));
       }
     }
 
+    const decorG = makeSvgEl(NS, 'g', { class: 'wb-cal-wok-decor', 'pointer-events': 'none', 'aria-hidden': 'true' });
+
+    // Layer 1: Pixel-art roaring flames underneath the wok belly (rows 21..26)
+    const fStart = wokL + 6;
+    const fEnd = wokR - 6;
+    const fCenter = (fStart + fEnd) * 0.5;
+    for (let c = fStart; c <= fEnd; c += 1) {
+      const norm = Math.abs(c - fCenter) / Math.max(1, (fEnd - fStart) * 0.5);
+      const lick = ((c * 7) % 3 === 0 ? 1 : 0) + ((c % 4 === 1) ? 1 : 0);
+      const topR = Math.min(24, 21 + Math.floor(norm * 2) + lick);
+      for (let r = topR; r <= 26; r += 1) {
+        let color = '#e55925';
+        if (r === topR && (c % 2 === 0 || norm > 0.72)) color = '#1b1f1c';
+        else if (r >= 23 && norm < 0.72) color = (r >= 25 && norm < 0.42) ? '#fff3b0' : '#f6c945';
+        pxRect(decorG, c, r, color);
+      }
+    }
+
+    // Layer 2: Pixel-art cast-iron wok cradling the calendar (rows 15..20) + handle into Mojo's fist
+    pxRect(decorG, wokL - 1, 15, '#1b1f1c');
+    pxRect(decorG, wokL - 1, 16, '#1b1f1c');
+    // Wok handle connecting right side of wok (wokR, row 18) smoothly down-right into Mojo's fist
+    const fistAbsCol = mojoCol0 + Number(sprite.fist_col || 5);
+    const fistAbsRow = mojoRow0 + Number(sprite.fist_row || 22);
+    for (let c = wokR; c <= fistAbsCol; c += 1) {
+      const t = (c - wokR) / Math.max(1, fistAbsCol - wokR);
+      const hr = Math.round(18 + t * ((fistAbsRow - 1) - 18));
+      pxRect(decorG, c, hr, '#1b1f1c');
+      pxRect(decorG, c, hr + 1, '#343a40');
+    }
+    for (let r = 15; r <= 20; r += 1) {
+      const inset = r <= 15 ? 0 : (r - 15);
+      const c0 = wokL + Math.max(0, inset - 1);
+      const c1 = wokR - Math.max(0, inset - 1);
+      for (let c = c0; c <= c1; c += 1) {
+        let fill = '#343a40';
+        if (r === 15) {
+          fill = (c === c0 || c === c1) ? '#1b1f1c' : '#68737d';
+        } else if (r === 20 || c === c0 || c === c1) {
+          fill = '#1b1f1c';
+        }
+        pxRect(decorG, c, r, fill);
+      }
+    }
+
+    // Sizzling green pixel ingredients tumbling into wok & popping near Mojo's spatula
+    [
+      [calCol0 + 4, 13, 'var(--cal-2)'],
+      [calCol0 + 10, 14, 'var(--cal-3)'],
+      [calCol0 + 16, 13, 'var(--cal-4)'],
+      [calCol0 + 21, 14, 'var(--cal-2)'],
+      [wokR + 1, 5, 'var(--cal-2)'],
+      [wokR + 3, 7, 'var(--cal-3)'],
+      [wokR + 2, 10, 'var(--cal-1)'],
+    ].forEach(([sc, sr, sf]) => pxRect(decorG, sc, sr, sf));
+
+    // Layer 4: 1998 PPG Mojo Jojo pixel-art sprite rendered directly on the shared 1u matrix
+    const mojoPal = sprite.palette || {};
+    (sprite.rows || []).forEach((rowStr, rIdx) => {
+      for (let cIdx = 0; cIdx < rowStr.length; cIdx += 1) {
+        const ch = rowStr[cIdx];
+        if (ch === '.' || !mojoPal[ch]) continue;
+        pxRect(decorG, mojoCol0 + cIdx, mojoRow0 + rIdx, mojoPal[ch]);
+      }
+    });
+    calSvgEl.appendChild(decorG);
+
+    // Layer 3: Interactive 1x1 green calendar day squares (exact same px x px and rx as all pixels)
     const levelColor = lvl => `var(--cal-${Math.max(0, Math.min(4, Number(lvl || 0)))})`;
     cells.forEach((dstr, idx) => {
       if (dstr > endDate) return;
@@ -1032,49 +1173,46 @@
       const wd = idx % 7;
       const info = calDays[dstr];
       const lvl = info ? (info.level || 1) : 0;
+      const cx = padL + (calCol0 + wk) * u;
+      const cy = padT + (calRow0 + wd) * u;
       const rect = makeSvgEl(NS, 'rect', {
         class: `wb-cal-cell${state.calDate === dstr ? ' is-selected' : ''}`,
-        x: (padL + wk * step).toFixed(1),
-        y: (padT + wd * step).toFixed(1),
-        width: cellSz,
-        height: cellSz,
-        rx: 2,
+        x: cx.toFixed(1),
+        y: cy.toFixed(1),
+        width: px.toFixed(1),
+        height: px.toFixed(1),
+        rx: String(rx),
         fill: levelColor(lvl),
         'data-cal-date': dstr,
       });
       rect.addEventListener('mouseenter', () => {
-        if (!calTooltipEl || !calGridWrapEl) return;
-        const wrapRect = calGridWrapEl.getBoundingClientRect();
-        const rRect = rect.getBoundingClientRect();
-        const tipText = info
-          ? `${dstr}${info.weekday ? ' · ' + info.weekday : ''}\n${info.summary}`
-          : `${dstr} · 无新增归档`;
-        calTooltipEl.textContent = tipText;
-        calTooltipEl.style.whiteSpace = 'pre-line';
-        calTooltipEl.style.display = 'block';
-        const leftPx = Math.max(4, Math.min(wrapRect.width - 260, rRect.left - wrapRect.left - 20));
-        const topPx = Math.max(4, rRect.top - wrapRect.top - 48);
-        calTooltipEl.style.left = `${leftPx.toFixed(0)}px`;
-        calTooltipEl.style.top = `${topPx.toFixed(0)}px`;
+        if (!state.calLockedDate) showCalPopover(dstr, rect, false);
       });
       rect.addEventListener('mouseleave', () => {
-        if (calTooltipEl) calTooltipEl.style.display = 'none';
+        hideCalPopover(false);
       });
-      rect.addEventListener('click', () => {
+      rect.addEventListener('click', ev => {
+        ev.stopPropagation();
+        const sameLocked = state.calLockedDate === dstr;
         state.calDate = dstr;
+        state.calLockedDate = sameLocked ? null : dstr;
         calSvgEl.querySelectorAll('.wb-cal-cell').forEach(c => {
           c.classList.toggle('is-selected', c.getAttribute('data-cal-date') === dstr);
         });
-        renderCalendarDetail(dstr);
+        if (state.calLockedDate) showCalPopover(dstr, rect, true);
+        else hideCalPopover(true);
       });
       calSvgEl.appendChild(rect);
     });
-    renderCalendarDetail(state.calDate);
   }
 
   function initActivityCalendar() {
     if (!calSvgEl) return;
     calSvgEl.addEventListener('keydown', ev => {
+      if (ev.key === 'Escape') {
+        hideCalPopover(true);
+        return;
+      }
       if (!state.calDate) return;
       const stepMap = { ArrowLeft: -7, ArrowRight: 7, ArrowUp: -1, ArrowDown: 1 };
       const delta = stepMap[ev.key];
@@ -1085,8 +1223,19 @@
       const maxD = calMeta.end_date || cand;
       if (cand >= minD && cand <= maxD) {
         state.calDate = cand;
+        state.calLockedDate = cand;
         renderActivityCalendar();
+        const targetCell = calSvgEl.querySelector(`.wb-cal-cell[data-cal-date="${cand}"]`);
+        if (targetCell) showCalPopover(cand, targetCell, true);
       }
+    });
+    document.addEventListener('click', ev => {
+      if (!state.calLockedDate) return;
+      if (calTooltipEl && calTooltipEl.contains(ev.target)) return;
+      hideCalPopover(true);
+    });
+    document.addEventListener('keydown', ev => {
+      if (ev.key === 'Escape' && state.calLockedDate) hideCalPopover(true);
     });
     renderActivityCalendar();
   }

@@ -43,6 +43,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "parallel_readonl
 ![原站图表 · Don’t pay twice.](assets/auto_web_4f054fd0_fig6.webp)
 ![原站图表 · Column permissions in databases](assets/auto_web_4f054fd0_fig7.webp)
 ![原站图表 · Reintroducing synced databases](assets/auto_web_4f054fd0_fig8.webp)
+![原站原图](assets/auto_web_4f054fd0_fig9.webp)
+![原站原图](assets/auto_web_4f054fd0_fig10.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、十三年四章演进与“上下文缺口”的显现
