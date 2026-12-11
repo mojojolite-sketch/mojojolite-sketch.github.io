@@ -45,6 +45,16 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "parallel_readonl
 ![原站图表 · Reintroducing synced databases](assets/auto_web_4f054fd0_fig8.webp)
 ![原站原图](assets/auto_web_4f054fd0_fig9.webp)
 ![原站原图](assets/auto_web_4f054fd0_fig10.webp)
+![原站图表 · Weekly active users and agent requests rose sharply from February to August 2026; costs…](assets/auto_web_4f054fd0_fig11.webp)
+![原站图表 · Unit costs for 2026: cost per 1,000 requests drops 34%, cost per session drops 52% from…](assets/auto_web_4f054fd0_fig12.webp)
+![原站图表 · Dashboard categorizing agent types for code generation, validation, deployment, observat…](assets/auto_web_4f054fd0_fig13.webp)
+![原站图表 · Formula for total spend: users × sessions/user × turns/session × requests/turn × tokens/…](assets/auto_web_4f054fd0_fig14.webp)
+![原站图表 · Scatter plot comparing cost per review and F1 score for 10 model configurations, highlig…](assets/auto_web_4f054fd0_fig15.webp)
+![原站图表 · Comparison of 5-minute and 1-hour TTL caching costs for main thread and subagent scenari…](assets/auto_web_4f054fd0_fig16.webp)
+![原站图表 · Comparison of token usage: installing each server uses ~50-70,000 tokens, tool search pl…](assets/auto_web_4f054fd0_fig17.webp)
+![原站图表 · Comparison of MCP tool use and code-mode workflows, highlighting model turns, token usag…](assets/auto_web_4f054fd0_fig18.webp)
+![原站图表 · Single shell command accesses multiple SaaS tools via MCP Gateway, including workspace…](assets/auto_web_4f054fd0_fig19.webp)
+![原站图表 · Query with the graph took 38s and was correct; without the graph took 20m 09s and was wr…](assets/auto_web_4f054fd0_fig20.webp)
 <!-- primary-visual-gallery:end -->
 
 ### 一、十三年四章演进与“上下文缺口”的显现

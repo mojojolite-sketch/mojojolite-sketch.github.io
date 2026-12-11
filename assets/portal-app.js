@@ -207,7 +207,6 @@ const escHtml = RWCommon.escHtml;
     const stats = [(s.metricCount ?? s.nodes) + ' ' + (s.metricUnit || '节点')];
     if (s.entities > 0) stats.push(s.entities + ' 主体');
     if (s.blogs > 0) stats.push(s.blogs + ' 篇');
-    if (s.latestDate) stats.push(s.latestDate);
     const tlBuckets = (s.topicLandscape && s.topicLandscape.buckets) || [];
     let diagHtml = '';
     if (s.svgMarkup || s.svgSrc) {

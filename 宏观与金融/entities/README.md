@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 12 | 6 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 40 | 50 | 29 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 15 | 7 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 41 | 52 | 30 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 9 | 18 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 24 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -29,6 +29,7 @@
 | HSBC | [Official Site](https://www.hsbc.com/) | [查看档案](companies/HSBC.md) |
 | iConnections | [website](https://www.iconnections.io/) | [查看档案](companies/iConnections.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
+| Internal Revenue Service (IRS) | [web](https://www.irs.gov/) | [查看档案](companies/Internal%20Revenue%20Service%20%28IRS%29.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | Localhost Research | [website](https://lclhost.org/) | [查看档案](labs/Localhost%20Research.md) |
 | Morningstar | [web](https://www.morningstar.com/) | [查看档案](companies/Morningstar.md) |
@@ -58,10 +59,13 @@
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
 | David Senra | [website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra official website 发布 Why Great Founders Obsess Over Every D… | [查看档案](people/David%20Senra.md) |
 | Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
+| Hendrik Bessembinder | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Hendrik%20Bessembinder.md) |
+| Howard Marks | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Howard%20Marks.md) |
 | Jacob Hirshman | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Jacob%20Hirshman.md) |
 | Leopold Aschenbrenner | — | 待补 | 1 | 0 | 7 | — | [查看档案](people/Leopold%20Aschenbrenner.md) |
 | Michael Saylor | [X](https://x.com/saylor) | [Michael Saylor (@saylor) X Post on Bitcoin Qu…](https://x.com/saylor/status/2128846447642812588) +1 | 1 | 2 | 2 | — | [查看档案](people/Michael%20Saylor.md) |
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
+| Noah (@antibearthesis) | [x](https://x.com/antibearthesis) | [How to master the game of money](https://x.com/antibearthesis/status/2130369758831034744) | 1 | 1 | 2 | 个人股票研究与投资作者 Noah (@antibearthesis) | [查看档案](people/Noah%20%28%40antibearthesis%29.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
 | Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
@@ -93,8 +97,9 @@
 | Hyperliquid | [Official Site](https://hyperliquid.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Hyperliquid Layer-1 protocol official site | [查看档案](companies/Hyperliquid.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections)、[website](https://www.iconnections.io/) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | TomorrowX Summit 官方频道 LP-GP 资本对接平台与 TomorrowX Summit 主办方 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
+| Internal Revenue Service (IRS) | [web](https://www.irs.gov/) | [IRS Topic No. 505: Interest Expense](https://www.irs.gov/taxtopics/tc505) +1 | 1 | 2 | 2 | IRS 官方税收与退休账户规则入口 | [查看档案](companies/Internal%20Revenue%20Service%20%28IRS%29.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) +3 | 2 | 4 | 2 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
-| Morningstar | [web](https://www.morningstar.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 1 | 1 | 7 | — | [查看档案](companies/Morningstar.md) |
+| Morningstar | [web](https://www.morningstar.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 2 | 1 | 9 | — | [查看档案](companies/Morningstar.md) |
 | Nuvve Holding Corp. | [Official IR](https://investors.nuvve.com/) | [Nuvve Holding Corp. Form 8-K Exhibit 10.1: Pu…](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm) +1 | 1 | 2 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Nuvve%20Holding%20Corp..md) |
 | Personalis | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Personalis.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [Robinhood Markets, Inc. Form 10-Q (Q3 2026, P…](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) +5 | 1 | 6 | 3 | Robinhood 官方 IR 入口 | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
@@ -122,10 +127,13 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Altimeter Capital | [website](https://www.altimeter.com/) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Altimeter Capital 官方网站 | [查看档案](funds/Altimeter%20Capital.md) |
+| Berkshire Hathaway | [web](https://www.berkshirehathaway.com/) | [Berkshire Hathaway 2025 Annual Shareholder Le…](https://www.berkshirehathaway.com/letters/2025ltr.pdf) +4 | 1 | 5 | 2 | Berkshire Hathaway Inc. 官方网站 | [查看档案](funds/Berkshire%20Hathaway.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Dorilton Capital | [Official Site](https://www.doriltoncapital.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | — | [查看档案](funds/Dorilton%20Capital.md) |
 | Duquesne Family Office | [X](https://x.com/standuquesne) | [Duquesne Family Office LLC — SEC Form 13F-HR …](https://www.sec.gov/edgar/browse/?CIK=0001536411) +5 | 5 | 6 | 11 | 与 SEC CIK 0001536411 申报主体关联 | [查看档案](funds/Duquesne%20Family%20Office.md) |
 | ING Groep N.V. | [Official Site](https://www.ing.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | ING Groep N.V. (NYSE: ING) | [查看档案](funds/ING%20Groep%20N.V..md) |
+| J.P. Morgan Asset Management | [web](https://am.jpmorgan.com/) | [Guide to Retirement (U.S.)](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/retirement-insights/guide-to-retirement-us.pdf) | 1 | 1 | 2 | J.P. Morgan 资产管理官网 | [查看档案](funds/J.P.%20Morgan%20Asset%20Management.md) |
+| Oaktree Capital | [web](https://www.oaktreecapital.com/) | [Risk Revisited](https://www.oaktreecapital.com/docs/default-source/memos/2014-09-03-risk-revisited.pdf) +1 | 1 | 2 | 2 | Oaktree Capital Management 官网 | [查看档案](funds/Oaktree%20Capital.md) |
 | Situational Awareness LP | [web](https://situational-awareness.ai/) | [Situational Awareness LP · Letter 5 (Q3 2026,…](https://situational-awareness.ai/) | 1 | 1 | 7 | — | [查看档案](funds/Situational%20Awareness%20LP.md) |
 
 <a id="labs"></a>

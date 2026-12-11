@@ -43,6 +43,7 @@
 
     let lockedFocus = null;
     let hoverFocus = null;
+    let curveRafId = null;
 
     function parseRoots(el) {
       return String(el.getAttribute('data-roots') || '')
@@ -53,6 +54,10 @@
 
     function drawCurves(pairs) {
       const NS = 'http://www.w3.org/2000/svg';
+      if (curveRafId !== null) {
+        cancelAnimationFrame(curveRafId);
+        curveRafId = null;
+      }
       const wrapRect = stWrapEl.getBoundingClientRect();
       const w = Math.max(100, Math.round(wrapRect.width));
       const h = Math.max(100, Math.round(wrapRect.height));
@@ -60,17 +65,32 @@
       stSvgEl.innerHTML = '';
       if (!pairs.length) return;
 
+      const reducedMotion = Boolean(
+        window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      );
+      const bloomCounts = new Map();
+      pairs.forEach(pair => {
+        bloomCounts.set(pair.bloom, (bloomCounts.get(pair.bloom) || 0) + 1);
+      });
+      const bloomSeen = new Map();
+
       const defs = document.createElementNS(NS, 'defs');
       const frag = document.createDocumentFragment();
+      const drawnItems = [];
 
       pairs.forEach((pair, idx) => {
         const bRect = pair.bloom.getBoundingClientRect();
         const nRect = pair.node.getBoundingClientRect();
-        const bx = (bRect.left + bRect.width * 0.5) - wrapRect.left;
+        const countInBloom = bloomCounts.get(pair.bloom) || 1;
+        const idxInBloom = bloomSeen.get(pair.bloom) || 0;
+        bloomSeen.set(pair.bloom, idxInBloom + 1);
+        const spread = (idxInBloom - (countInBloom - 1) * 0.5) * 6;
+        const bx = (bRect.left + bRect.width * 0.5) - wrapRect.left + spread;
         const by = bRect.bottom - wrapRect.top;
         const nx = (nRect.left + nRect.width * 0.5) - wrapRect.left;
         const ny = nRect.top - wrapRect.top;
         const dy = Math.max(18, ny - by);
+        const nodeTone = toneColor(pair.node.getAttribute('data-tone'));
 
         const gradId = `wb-st-grad-${idx}`;
         const grad = document.createElementNS(NS, 'linearGradient');
@@ -85,7 +105,7 @@
         s1.setAttribute('stop-color', toneColor(pair.bloom.getAttribute('data-tone')));
         const s2 = document.createElementNS(NS, 'stop');
         s2.setAttribute('offset', '100%');
-        s2.setAttribute('stop-color', toneColor(pair.node.getAttribute('data-tone')));
+        s2.setAttribute('stop-color', nodeTone);
         grad.appendChild(s1);
         grad.appendChild(s2);
         defs.appendChild(grad);
@@ -98,15 +118,54 @@
         frag.appendChild(path);
 
         const dot = document.createElementNS(NS, 'circle');
+        dot.setAttribute('class', 'wb-st-link-dot');
         dot.setAttribute('cx', nx.toFixed(1));
         dot.setAttribute('cy', ny.toFixed(1));
-        dot.setAttribute('r', '2.5');
-        dot.setAttribute('fill', toneColor(pair.node.getAttribute('data-tone')));
+        dot.setAttribute('r', '2.0');
+        dot.setAttribute('fill', 'var(--paper)');
+        dot.setAttribute('stroke', nodeTone);
+        dot.setAttribute('stroke-width', '1.1');
         frag.appendChild(dot);
+
+        drawnItems.push({ path, dot, idx });
       });
 
       stSvgEl.appendChild(defs);
       stSvgEl.appendChild(frag);
+
+      if (reducedMotion) {
+        drawnItems.forEach(({ dot }) => {
+          dot.classList.add('is-drawn');
+        });
+        return;
+      }
+
+      drawnItems.forEach(({ path }) => {
+        path.style.transition = 'none';
+        const len = typeof path.getTotalLength === 'function' ? path.getTotalLength() : 0;
+        if (len > 0) {
+          const lenStr = len.toFixed(2);
+          path.style.strokeDasharray = lenStr;
+          path.style.strokeDashoffset = lenStr;
+        }
+      });
+
+      stSvgEl.getBoundingClientRect();
+
+      drawnItems.forEach(({ path }) => {
+        path.style.transition = '';
+      });
+
+      curveRafId = requestAnimationFrame(() => {
+        curveRafId = null;
+        drawnItems.forEach(({ path, dot, idx }) => {
+          const delay = idx * 35;
+          path.style.transitionDelay = `${delay}ms`;
+          path.style.strokeDashoffset = '0';
+          dot.style.transitionDelay = `${320 + delay}ms`;
+          dot.classList.add('is-drawn');
+        });
+      });
     }
 
     function applyFocus() {
