@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#f8f7f2" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-12-11：AI医药 · AI应用与开发工具 · 具身智能 · 宏观与金融 · Longevity · AI训练与数据 · AI产业与商业 · 分布式计算（1 篇主动收录 · 9 篇信源推荐：Valkai、Andreessen Horowitz (a16z)、Bending Spoons Investor Relations、AJCN (Carter et al.) · Nick Norwitz (N=1)）" />
+  <meta property="og:title" content="研究日报 · 2026-12-11 | ResearchWorkbench" />
+  <meta property="og:description" content="AI医药 · AI应用与开发工具 · 具身智能 · 宏观与金融 · Longevity · AI训练与数据 · AI产业与商业 · 分布式计算（1 篇主动收录 · 9 篇信源推荐：Valkai、Andreessen Horowitz (a16z)、Bending Spoons Investor Relations、AJCN (Carter et al.) · Nick Norwitz (N=1)）" />
+  <title>研究日报 · 2026-12-11 | ResearchWorkbench</title>
+  <script>
+  (function(){
+    var valid={pine:'#f8f7f2',cobalt:'#fafaf8',slate:'#f8fafb',leuchtturm:'#faf7f0'};
+    try{
+      var t=localStorage.getItem('rw-theme');
+      if(!t||!valid[t]) t='pine';
+      document.documentElement.setAttribute('data-theme',t);
+      var m=document.querySelector('meta[name="theme-color"]');
+      if(m) m.setAttribute('content',valid[t]);
+    }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
+  })();
+  </script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210b" />
+  <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
+  <script defer src="../assets/workbench-common.js?v=20261210b"></script>
+  <script defer src="../assets/annotate.js?v=20261207e"></script>
+  <style>
+    a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
+    a:hover { color: var(--accent); text-decoration: underline; }
+    .site-topbar .topbar-brand, .site-topbar a.topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+    .panel { margin-bottom: 36px; }
+    .sig-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-bottom: 10px;
+      padding-bottom: 4px;
+    }
+    .sig-pill {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 2px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: color 140ms ease, background 140ms ease;
+    }
+    .sig-pill:hover { color: var(--ink); }
+    .sig-pill.is-active {
+      background: var(--paper-alt);
+      color: var(--ink);
+      box-shadow: inset 0 -1.5px 0 var(--accent);
+    }
+    .signal-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .signal-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .signal-item.has-plate { padding: 26px 0; }
+    .signal-item:last-child { border-bottom: 0; }
+    .signal-item[hidden] { display: none; }
+    .signal-meta {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .signal-idx {
+      font-family: var(--font-mono);
+      color: var(--accent);
+    }
+    .signal-sec {
+      color: var(--ink-blue);
+    }
+    .signal-sep { color: var(--faint); }
+    .signal-src a { color: var(--ink-blue); }
+    .signal-hub {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .signal-spread {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(420px, 48%);
+      gap: 36px;
+      align-items: start;
+      margin-top: 8px;
+    }
+    .signal-copy, .signal-media { min-width: 0; }
+    .signal-media .living-plate {
+      float: none;
+      width: 100%;
+      margin: 0;
+    }
+    .signal-media .living-frame {
+      height: 290px;
+      padding: 6px;
+    }
+    .signal-ledger {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 8px 36px;
+      align-items: start;
+    }
+    .signal-rail {
+      padding-right: 22px;
+      border-right: 1px solid var(--rule);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .signal-rail-head {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .signal-rail-src a { color: var(--ink-blue); }
+    .signal-rail-hub {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: var(--faint);
+    }
+    .signal-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      color: var(--ink);
+      margin: 0 0 10px;
+      line-height: 1.38;
+      max-width: 68ch;
+    }
+    .signal-item.is-ledger .signal-title {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+    .signal-takeaway {
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      line-height: 1.66;
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .signal-actions {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: baseline;
+    }
+    .sig-act-primary {
+      color: var(--accent);
+      font-size: 13px;
+    }
+    .sig-act-primary:hover { text-decoration: underline; }
+    .sig-act-ext {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .sig-act-ext:hover { color: var(--accent); }
+    .signal-empty {
+      padding: 18px 0;
+      border-bottom: 1px dashed var(--rule-strong);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-top: 1px solid var(--rule-strong);
+      background: transparent;
+    }
+    table { width: 100%; border-collapse: collapse; table-layout: auto; font-size: 14px; }
+    th, td { border-bottom: 1px dashed var(--rule); padding: 10px 14px 10px 0; text-align: left; vertical-align: top; word-break: normal; overflow-wrap: break-word; hyphens: none; }
+    tr:last-child td { border-bottom: 0; }
+    th { border-bottom: 1px solid var(--rule-strong); font-size: 13px; color: var(--muted); white-space: nowrap; word-break: keep-all; }
+    .col-sec { min-width: 112px; color: var(--ink-blue); white-space: nowrap; }
+    .col-src { min-width: 150px; font-family: var(--font-mono); font-size: 12.5px; color: var(--accent); word-break: normal; overflow-wrap: break-word; }
+    .rec-caption { font-size: 13px; color: var(--muted); margin: -4px 0 12px; line-height: 1.6; max-width: 72ch; }
+    .rec-table { table-layout: auto; width: 100%; }
+    .rec-table th, .rec-table td { overflow-wrap: break-word; word-break: normal; hyphens: none; padding: 11px 14px 11px 0; }
+    .col-rec-subj { min-width: 170px; width: 22%; }
+    .col-rec-chan { min-width: 140px; width: 19%; font-size: 13px; }
+    .col-rec-chan a, .col-rec-ev a { color: var(--ink-blue); text-decoration: none; overflow-wrap: anywhere; }
+    .col-rec-chan a:hover, .col-rec-ev a:hover { text-decoration: underline; }
+    .col-rec-ev { min-width: 260px; width: 41%; font-size: 13.5px; line-height: 1.58; }
+    .col-rec-score { min-width: 136px; width: 18%; white-space: nowrap; }
+    .rec-name { color: var(--ink); text-decoration: none; font-size: 14.5px; }
+    a.rec-name:hover { color: var(--accent); text-decoration: underline; }
+    .rec-sub { font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
+    .rec-mono { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+    .rec-score { font-family: var(--font-mono); font-size: 14.5px; color: var(--accent); }
+    .rec-act { font-size: 12.5px; color: var(--ink-blue); margin-top: 3px; }
+    .rec-accent { font-size: 12.5px; color: var(--accent); margin-top: 3px; }
+    .bw-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      padding: 12px 16px;
+      margin: -4px 0 14px;
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+    }
+    .bw-stat {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .bw-stat-lbl {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .bw-stat-val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .bw-table { table-layout: auto; width: 100%; }
+    .col-bw-date { min-width: 102px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+    .col-bw-subj { min-width: 180px; width: 24%; }
+    .col-bw-cap { min-width: 145px; width: 18%; font-size: 13px; }
+    .col-bw-mech { min-width: 240px; width: 38%; font-size: 13.5px; line-height: 1.55; }
+    .col-bw-src { min-width: 112px; font-size: 13px; white-space: nowrap; }
+    .col-bw-src a { color: var(--ink-blue); }
+    .bw-co { font-size: 14.5px; color: var(--ink); }
+    .bw-status { color: var(--accent); }
+    .muted { color: var(--muted); }
+    @media (max-width: 960px) {
+      .signal-spread { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .signal-media .living-frame { height: 240px; }
+    }
+    @media (max-width: 820px) {
+      .signal-ledger { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .signal-rail { padding-right: 0; border-right: 0; border-bottom: 1px dotted var(--rule); padding-bottom: 8px; }
+    }
+    @media (max-width: 760px) {
+      .signal-item { padding: 14px 0; }
+      .signal-hub { margin-left: 0; width: 100%; }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-media .living-frame { height: 210px; }
+      .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
+      .bw-table, .bw-table tbody, .bw-table tr, .bw-table td {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        white-space: normal;
+      }
+      .rec-table thead, .bw-table thead { display: none; }
+      .rec-table tr, .bw-table tr {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+      .rec-table th, .rec-table td,
+      .bw-table th, .bw-table td {
+        min-width: 0;
+        width: 100%;
+        white-space: normal;
+        border-bottom: 0;
+        padding: 3px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+  <main class="notebook-sheet" id="main-content">
+    <header class="site-topbar">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">← 首页</a>
+        <span class="topbar-sep" aria-hidden="true">/</span>
+        <svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="2" y="2.2" width="14" height="13.6" rx="1.5" stroke="currentColor" stroke-width="1.35"/><line x1="6.4" y1="2.2" x2="6.4" y2="15.8" stroke="currentColor" stroke-width="1.35"/><circle cx="11.4" cy="9" r="2.1" fill="var(--accent)"/></svg>
+        <a class="topbar-meta" href="index.html">日报归档</a>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-datum"><span class="topbar-datum-lbl">Datum / Date</span><span class="topbar-datum-val">2026-12-11（周五）</span></span>
+      </div>
+    </header>
+
+    <div class="folio-datum-bar">
+      <div class="folio-mast-left">
+        <h1>研究日报</h1>
+        <span class="folio-epigraph">AI医药 · AI应用与开发工具 · 具身智能 · 宏观与金融 · Longevity · AI训练与数据 · AI产业与商业 · 分布式计算（1 篇主动收录 · 9 篇信源推荐：Valkai、Andreessen Horowitz (a16z)、Bending Spoons Investor Relations、AJCN (Carter et al.) · Nick Norwitz (N=1)）</span>
+        <span class="folio-stats">10 篇（主动 1 · 推荐 9） · 8 赛道 · 6 候选</span>
+      </div>
+      <div class="folio-datum-right">
+        <nav class="topbar-nav" aria-label="日报内导航">
+          <a href="#signals">当日更新 (10)</a>
+          <a href="#observations">量化读数</a>
+          <a href="#source-recs">候选信源 (6)</a>
+          <a href="#bubble-watch">泡沫追踪 (7)</a>
+          <a href="../研究工具与信源/信源库.md">信源库</a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="panel" id="signals">
+      <div class="ed-sec-head">
+        <h2><span class="sec-no">01</span>当日更新</h2>
+        <span class="sec-aside">10 篇</span>
+      </div>
+      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (10)</button><button type="button" class="sig-pill" data-sec-filter="AI医药" aria-pressed="false">AI医药 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (1)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button></div>
+      <div class="signal-list" id="daily-signal-list">
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>1 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="AI医药">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI医药</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.valkai.com/" target="_blank" rel="noopener">Valkai ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md">红杉资本、a16z、Index 抢着投，Valkai 估值 15 亿美元：AI 找到新药之后，谁来让它更快上市？</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Valkai 获得 15 亿美元估值与顶级风投连续加注，标志着 AI 制药的资本叙事正从“分子生成与靶点发现”向“临床开发、证据整理与监管申报运营底座”扩散；在药企数据高度孤岛化且专利保护期倒计时直接决定净现值的约束下，能够无缝嵌入现有系统、提供逐行溯源与审计日志且打通跨部门上下文的垂直 Agent 平台具备极强的单客户扩展空间，但其 15 亿美元估值能否站稳，最终取决于企业级部署在严苛质量与合规门禁下可复现的周期缩短证据…</p>
+                  <div class="signal-actions"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.valkai.com/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Valkai) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>9 篇</span></div>
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">01</span>
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial" target="_blank" rel="noopener">Andreessen Horowitz (a16z) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md">Uncovering Hidden Giants in the Industrial Stack</a></h3>
+                  <p class="signal-takeaway">据 a16z 团队（David Haber、Fabrizio Serafini、Julian Marx）判断，连续流程制造软件栈已被 Emerson、ABB、Honeywell、AVEVA/Schneider Electric 等「隐形巨头」通过长期并购高度锁定且具备极高转换成本，但巨头间互不兼容的跨厂商割据状态与稳态监控定位…</p>
+                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial" target="_blank" rel="noopener" class="sig-act-ext">原件 (Andreessen Horowitz (a16z)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="具身智能">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">02</span>
+                    <span class="signal-sec">具身智能</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/investing-in-world-mechanics" target="_blank" rel="noopener">Andreessen Horowitz (a16z) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20World%20Mechanics.md">Investing in World Mechanics</a></h3>
+                  <p class="signal-takeaway">（源自 a16z 投资团队并经本工作台结构化核查）随着物理 AI 从演示阶段迈向高安全责任场景，单纯依靠端到端预测准确率与黑盒仿真无法排除虚假视觉关联带来的部署风险，内部表征可解释性正从学术研究转向物理模型研发与采购审计的基础设施层；不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证</p>
+                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20World%20Mechanics.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/investing-in-world-mechanics" target="_blank" rel="noopener" class="sig-act-ext">原件 (Andreessen Horowitz (a16z)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">03</span>
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm" target="_blank" rel="noopener">Bending Spoons Investor Relations ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md">Bending Spoons S.p.A. Form 6-K (Private Placement Closing)</a></h3>
+                  <p class="signal-takeaway">本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…</p>
+                  <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm" target="_blank" rel="noopener" class="sig-act-ext">原件 (Bending Spoons Investor Relations) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="Longevity">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">04</span>
+                    <span class="signal-sec">Longevity</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://pubmed.ncbi.nlm.nih.gov/40339906/" target="_blank" rel="noopener">AJCN (Carter et al.) · Nick Norwitz (N=1) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../Longevity/index.html#blog=Egg%20Experiment%20Reveals%20Eating%20Eggs%20Lowers%20LDL%20Cholesterol%21.md">Egg Experiment Reveals Eating Eggs Lowers LDL Cholesterol!</a></h3>
+                  <p class="signal-takeaway">膳食胆固醇已失去作为普通人群心血管风险核心驱动因子的实证支撑，营养干预的主靶点应明确锁定为彻底剔除工业反式脂肪、控制饱和脂肪供能比例以及压低精制碳水化合物。在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）</p>
+                  <div class="signal-actions"><a href="../Longevity/index.html#blog=Egg%20Experiment%20Reveals%20Eating%20Eggs%20Lowers%20LDL%20Cholesterol%21.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://pubmed.ncbi.nlm.nih.gov/40339906/" target="_blank" rel="noopener" class="sig-act-ext">原件 (AJCN (Carter et al.) · Nick Norwitz (N=1)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="AI训练与数据">
+                  <div class="signal-meta">
+                    <span class="signal-idx">05</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving" target="_blank" rel="noopener">NVIDIA Research ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md">Data Scaling Laws for End-to-End Autonomous Driving</a></h3>
+                      <p class="signal-takeaway">本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容量扩展（如 ResNet-50 节省 63% 数据）与高价值复杂动作（变道/转弯）的定向采集；另一方面…</p>
+                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving" target="_blank" rel="noopener" class="sig-act-ext">原件 (NVIDIA Research) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ef6619f9_fig1.webp" alt="Data Scaling Laws for End-to-End Autonomous Driving" width="505" height="441" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-idx">06</span>
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2610.22364v1" target="_blank" rel="noopener">arXiv ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=T2-z_%20Test-Time%20Optimization%20of%20Environment%20Latents%20for%20Robotic%20World%20Models.md">T2-z: Test-Time Optimization of Environment Latents for Robotic World Models</a></h3>
+                      <p class="signal-takeaway">T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级 LoRA/TTT 微调更具交互效率与物理表征保真度，但其 18.09 秒单轨迹适应延迟与随机动作探测前置条件决定了该路径目前更适合低频高层规划推演，距离工业高频闭环控制仍有工程距离</p>
+                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=T2-z_%20Test-Time%20Optimization%20of%20Environment%20Latents%20for%20Robotic%20World%20Models.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2610.22364v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:6" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c747f260_fig1.webp" alt="T2-z: Test-Time Optimization of Environment Latents for Robotic World Models" width="825" height="699" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+                <article class="signal-item has-plate" data-sector="AI训练与数据">
+                  <div class="signal-meta">
+                    <span class="signal-idx">07</span>
+                    <span class="signal-sec">AI训练与数据</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2612.01503v1" target="_blank" rel="noopener">arXiv ↗</a></span>
+                    <span class="signal-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md">DC-Bench: Does Agent Memory Keep What Decisions Depend On?</a></h3>
+                      <p class="signal-takeaway">（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化</p>
+                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2612.01503v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv) ↗</a></div>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_62921102_fig1.webp" alt="DC-Bench: Does Agent Memory Keep What Decisions Depend On?" width="941" height="622" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">08</span>
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md">Instinct’s Noah Shinn on releasing an app and partnering with Google</a></h3>
+                  <p class="signal-takeaway">Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…</p>
+                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="分布式计算">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-idx">09</span>
+                    <span class="signal-sec">分布式计算</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://x.com/mingchikuo/status/2070545159620809003" target="_blank" rel="noopener">Ming-Chi Kuo (郭明錤) · 定焦数码 ↗</a></div>
+                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Apple%27s%20iPhone%2018%20and%20iPhone%2018e%20tipped%20to%20share%20A20%20chip%20and%209%20GB%20of%20RAM.md">Apple&#x27;s iPhone 18 and iPhone 18e tipped to share A20 chip and 9 GB of RAM</a></h3>
+                  <p class="signal-takeaway">综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5 GB x 6 die）非对称内存，本质上是用最低边际 BOM 增量（+1 GB）守住 iOS 27 基础端侧 Apple Intelligence 的体验底线…</p>
+                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Apple%27s%20iPhone%2018%20and%20iPhone%2018e%20tipped%20to%20share%20A20%20chip%20and%209%20GB%20of%20RAM.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://x.com/mingchikuo/status/2070545159620809003" target="_blank" rel="noopener" class="sig-act-ext">原件 (Ming-Chi Kuo (郭明錤) · 定焦数码) ↗</a></div>
+                </div>
+              </div>
+            </article>
+            </div>
+      </div>
+    </section>
+
+    <section class="panel" id="observations">
+      <div class="ed-sec-head">
+        <h2><span class="sec-no">02</span>量化读数</h2>
+        <span class="sec-aside">12 条</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="col-sec">AI医药</td>
+              <td class="col-src">Valkai</td>
+              <td>本工作台推断，Valkai 获得 15 亿美元估值与顶级风投连续加注，标志着 AI 制药的资本叙事正从“分子生成与靶点发现”向“临床开发、证据整理与监管申报运营底座”扩散</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI医药</td>
+              <td class="col-src">Valkai</td>
+              <td>在药企数据高度孤岛化且专利保护期倒计时直接决定净现值的约束下，能够无缝嵌入现有系统、提供逐行溯源与审计日志且打通跨部门上下文的垂直 Agent 平台具备极强的单客户扩展空间，但其 15 亿美元估值能否站稳，最终取决于企业级部署在严苛质量与合规门禁下可复现的…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">The a16z Show (a16z Podcast)</td>
+              <td>不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">宏观与金融</td>
+              <td class="col-src">Bending Spoons Investor Relations</td>
+              <td>本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">宏观与金融</td>
+              <td class="col-src">Bending Spoons Investor Relations</td>
+              <td>但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">Longevity</td>
+              <td class="col-src">The People&#x27;s Pharmacy</td>
+              <td>在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">NVIDIA</td>
+              <td>本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">具身智能</td>
+              <td class="col-src">Yunfan Jiang</td>
+              <td>T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI训练与数据</td>
+              <td class="col-src">Roei Herzig</td>
+              <td>（本工作台研判）DC-Bench…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI产业与商业</td>
+              <td class="col-src">Sources (Alex Heath)</td>
+              <td>Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">AI产业与商业</td>
+              <td class="col-src">Sources (Alex Heath)</td>
+              <td>但该 100亿美元估值叙事的长期兑现…</td>
+            </tr>
+            
+            <tr>
+              <td class="col-sec">分布式计算</td>
+              <td class="col-src">Jeff Pu 蒲得宇 (@sssjeffpu) · X账号</td>
+              <td>综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5…</td>
+            </tr>
+            </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="source-recs">
+      <div class="ed-sec-head">
+        <h2><span class="sec-no">03</span>候选信源</h2>
+        <span class="sec-aside">6 条</span>
+      </div>
+      <p class="rec-caption">试用观察与一至两跳关联来源（0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge &gt;= 3 · 同主体去重 + 赛道均衡））。视角型信源须经人工确认后升入信源库。</p>
+      <div class="table-wrap">
+        <table class="rec-table">
+          <thead><tr><th>主体与定位</th><th>可采集通道</th><th>关联路径与代表作</th><th>评估与建议</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Jiang%2C+Yunfan" target="_blank" rel="noopener" class="rec-name">Yunfan Jiang ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
+              <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Jiang%2C+Yunfan" target="_blank" rel="noopener">arXiv [Jiang, Yunfan] ↗</a><div class="rec-sub">作者检索</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Yunfan Jiang ─引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2607.15275" target="_blank" rel="noopener">RoboTTT: Context Scaling for Robot Policies — 8,000-Timestep Test-Ti ↗</a> <span class="rec-mono">(1.3/1.8/0.0)</span></div><div class="rec-accent">当日巡检直接命中</div></td>
+              <td class="col-rec-score"><div class="rec-score">0.81</div><div class="rec-sub">先验 0.85 · 品味 0.76 (n=6) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
+              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a> <span class="rec-mono">(1.2/1.4/1.3)</span></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 6 边</div><div class="rec-act">建议转正接入</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://research.nvidia.com/person/marco-pavone" target="_blank" rel="noopener" class="rec-name">Marco Pavone ↗</a><div class="rec-sub">试用转正 · AI产业与商业 · 个人</div></td>
+              <td class="col-rec-chan"><a href="https://research.nvidia.com/person/marco-pavone" target="_blank" rel="noopener">官网 (research.nvidia.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Marco Pavone ─任职→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)</div></td>
+              <td class="col-rec-score"><div class="rec-score">0.73</div><div class="rec-sub">先验 0.85 · 品味 0.85 (n=0) · 关系网 3 边</div><div class="rec-act">建议继续验证/转正</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://www.amd.com/" target="_blank" rel="noopener" class="rec-name">AMD ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号 · 利益标注：厂商</div></td>
+              <td class="col-rec-chan"><a href="https://www.amd.com/" target="_blank" rel="noopener">官网 (amd.com) ↗</a><br><a href="https://ir.amd.com/" target="_blank" rel="noopener">官网 (ir.amd.com) ↗</a><br><a href="https://www.worldlabs.ai/" target="_blank" rel="noopener">官网 (worldlabs.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>AMD ─合著/同一主体→ AMD ─投资→ Anthropic, PBC ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://conductor.build/" target="_blank" rel="noopener">Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch ↗</a> <span class="rec-mono">(1.7/0.9/1.1)</span></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.55</div><div class="rec-sub">先验 0.60 · 品味 0.60 (n=8) · 关系网 16 边</div><div class="rec-act">建议接入试用</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener" class="rec-name">Dwarkesh Podcast · YouTube频道 ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号</div></td>
+              <td class="col-rec-chan"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener">YouTube @DwarkeshPatel ↗</a><br><a href="https://substack.com/@dwarkesh" target="_blank" rel="noopener">Substack RSS ↗</a><br><a href="https://twitter.com/dwarkesh_sp" target="_blank" rel="noopener">X @dwarkesh_sp ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://x.com/elonmusk/status/2013676764099199156" target="_blank" rel="noopener">SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato ↗</a> <span class="rec-mono">(1.8/1.4/0.7)</span></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.43 · 品味 0.53 (n=22) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://github.com/xingang2" target="_blank" rel="noopener" class="rec-name">Xingang Guo ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号</div></td>
+              <td class="col-rec-chan"><a href="https://github.com/xingang2" target="_blank" rel="noopener">GitHub @xingang2 ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Xingang Guo ─同一主体→ Xingang Guo ─任职→ Scale AI Labs ─合著/同一主体/引用→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a> <span class="rec-mono">(1.3/1.5/0.0)</span></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.52</div><div class="rec-sub">先验 0.43 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+            </tr>
+            </tbody>
+        </table>
+      </div>
+      <p class="rec-caption">低信噪比降级观察：海伦子Hellen · YouTube频道（30d 采纳 0 / 忽略 54，SNR 0.02）</p>
+    </section>
+
+    <section class="panel" id="bubble-watch">
+      <div class="ed-sec-head">
+        <h2><span class="sec-no">04</span>泡沫消散追踪</h2>
+        <span class="sec-aside">1 家/30天 · 累计 7 家</span>
+      </div>
+      <p class="rec-caption">追踪高估值或明星 AI 公司倒闭、清算与折价退场案例，量化周期冷却速率与资本消耗轨迹。</p>
+      <div class="bw-metrics" aria-label="泡沫消散滚动指标"><div class="bw-stat"><span class="bw-stat-lbl">近 30 天</span><span class="bw-stat-val">1 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">近 90 天</span><span class="bw-stat-val">2 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计收录</span><span class="bw-stat-val">7 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计融资耗散</span><span class="bw-stat-val">$3.2B</span></div></div>
+      <div class="table-wrap">
+        <table class="bw-table">
+          <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="col-bw-date">2026-11-29</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Rocket (Rocket.new / DhiWise)</div>
+                <div class="rec-sub"><span class="bw-status">关服清算</span> · AI应用与开发工具 · 投资方：Salesforce Ventures、Accel、Together Fund</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 $25.2M</div>
+                <div class="rec-sub">峰值 约 $60M 实收估值（曾按 $500M 洽谈 B 轮）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服</div>
+                <div class="rec-sub">冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">一手报道 ↗</a> · <a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md">导读</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2026-10-13</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Character.AI</div>
+                <div class="rec-sub"><span class="bw-status">破产重整</span> · AI产业与商业</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 $150M+ 股权融资</div>
+                <div class="rec-sub">峰值 $2.7B（2024 Google 交易口径；2022 独角兽）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney</div>
+                <div class="rec-sub">核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2025-05-20</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Builder.ai (Engineer.ai)</div>
+                <div class="rec-sub"><span class="bw-status">破产重整</span> · AI应用与开发工具 · 投资方：Qatar Investment Authority、Microsoft、Insight Partners</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $450M</div>
+                <div class="rec-sub">峰值 逾 $1B（约 $1.5B）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零</div>
+                <div class="rec-sub">多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2025-02-18</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Humane</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Sam Altman、Tiger Global、SoftBank</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $230M</div>
+                <div class="rec-sub">峰值 未公开披露</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服</div>
+                <div class="rec-sub">无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-11-13</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Forward (Forward Health)</div>
+                <div class="rec-sub"><span class="bw-status">关服清算</span> · AI医药 · 投资方：Khosla Ventures、Founders Fund、SoftBank</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $400M（报道口径约 $657M）</div>
+                <div class="rec-sub">峰值 $1B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人</div>
+                <div class="rec-sub">脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本</div>
+              </td>
+              <td class="col-bw-src"><a href="https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-06-28</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Adept AI</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI应用与开发工具 · 投资方：NVIDIA、Microsoft、Atlassian</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $415M</div>
+                <div class="rec-sub">峰值 约 $1B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型</div>
+                <div class="rec-sub">同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-03-21</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Inflection AI</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Microsoft、Reid Hoffman、Greylock</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 约 $1.525B</div>
+                <div class="rec-sub">峰值 约 $4B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室</div>
+                <div class="rec-sub">面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="folio-foot">
+      <div class="folio-foot-left">
+        <span class="folio-page-corner">12.11</span>
+        <span class="folio-foot-note">RESEARCH WORKBENCH · 2026-12-11（周五） · 经 TG 裁决收录</span>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="纸面配色切换">
+        <button type="button" class="theme-swatch" data-set-theme="pine" title="浅岩纸 × 深松绿" aria-label="切换为浅岩纸配深松绿" aria-pressed="true"><span class="theme-swatch-dot"></span></button>
+        <button type="button" class="theme-swatch" data-set-theme="cobalt" title="美术纸 × 钴蓝" aria-label="切换为美术纸配钴蓝" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+        <button type="button" class="theme-swatch" data-set-theme="slate" title="灰蓝纸 × 石板青" aria-label="切换为灰蓝纸配石板青" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+        <button type="button" class="theme-swatch" data-set-theme="leuchtturm" title="暖羊皮 × 火漆红" aria-label="切换为暖羊皮配火漆红" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+      </div>
+    </footer>
+  </main>
+
+  <dialog id="chart-lightbox" class="chart-lightbox" aria-labelledby="lb-title">
+    <div class="lb-head">
+      <h3 class="lb-title" id="lb-title"></h3>
+      <div class="lb-actions">
+        <a class="btn-secondary" id="lb-read-link" href="index.html">阅读导读</a>
+        <button type="button" class="btn-secondary" id="lb-close">关闭 (ESC)</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lb-stage">
+      <img id="lb-img" alt="">
+    </div>
+    <div class="lb-foot">
+      <span id="lb-caption"></span>
+      <div class="living-nav" id="lb-nav">
+        <button type="button" class="living-step" id="lb-prev" aria-label="上一张">‹</button>
+        <span id="lb-counter">1/1</span>
+        <button type="button" class="living-step" id="lb-next" aria-label="下一张">›</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="application/json" id="daily-charts-data">{"d:5": {"title": "Data Scaling Laws for End-to-End Autonomous Driving", "sector": "AI训练与数据", "source": "NVIDIA Research", "date": "2026-12-11", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ef6619f9_fig1.webp", "isDark": false, "w": 505, "h": 441}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ef6619f9_fig2.webp", "isDark": false, "w": 505, "h": 364}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ef6619f9_fig3.webp", "isDark": false, "w": 509, "h": 339}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_ef6619f9_fig4.webp", "isDark": false, "w": 505, "h": 532}]}, "d:6": {"title": "T2-z: Test-Time Optimization of Environment Latents for Robotic World Models", "sector": "具身智能", "source": "arXiv", "date": "2026-12-11", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=T2-z_%20Test-Time%20Optimization%20of%20Environment%20Latents%20for%20Robotic%20World%20Models.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c747f260_fig1.webp", "isDark": false, "w": 825, "h": 699}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c747f260_fig2.webp", "isDark": false, "w": 872, "h": 391}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c747f260_fig3.webp", "isDark": false, "w": 847, "h": 559}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_c747f260_fig4.webp", "isDark": false, "w": 825, "h": 454}]}, "d:7": {"title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?", "sector": "AI训练与数据", "source": "arXiv", "date": "2026-12-11", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_62921102_fig1.webp", "isDark": false, "w": 941, "h": 622}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_62921102_fig2.webp", "isDark": false, "w": 472, "h": 479}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_62921102_fig3.webp", "isDark": false, "w": 469, "h": 479}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_62921102_bar.svg", "isDark": false, "w": 960, "h": 688}]}}</script>
+  <script>
+  (function initThemeSwitcher() {
+    const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
+    const btns = [...document.querySelectorAll('[data-set-theme]')];
+    function applyTheme(t, persist) {
+      const next = THEME_BG[t] ? t : 'pine';
+      document.documentElement.setAttribute('data-theme', next);
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', THEME_BG[next]);
+      btns.forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-set-theme') === next ? 'true' : 'false'));
+      if (persist) {
+        try { localStorage.setItem('rw-theme', next); } catch (_e) {}
+      }
+    }
+    applyTheme(document.documentElement.getAttribute('data-theme') || 'pine', false);
+    btns.forEach(b => b.addEventListener('click', () => applyTheme(b.getAttribute('data-set-theme'), true)));
+  })();
+
+  (function initSectorFilter() {
+    const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
+    const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
+    if (!pills.length || !items.length) return;
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const target = pill.getAttribute('data-sec-filter');
+        pills.forEach(p => {
+          const act = p === pill;
+          p.classList.toggle('is-active', act);
+          p.setAttribute('aria-pressed', act ? 'true' : 'false');
+        });
+        items.forEach(el => {
+          const match = target === 'all' || el.getAttribute('data-sector') === target;
+          if (match) el.removeAttribute('hidden');
+          else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
+        });
+      });
+    });
+  })();
+
+  (function initDailyLivingCharts() {
+    const rawEl = document.getElementById('daily-charts-data');
+    if (!rawEl) return;
+    let CHARTS = {};
+    try { CHARTS = JSON.parse(rawEl.textContent || '{}'); } catch (_e) { return; }
+    const lbDialog = document.getElementById('chart-lightbox');
+    const lbTitle = document.getElementById('lb-title');
+    const lbReadLink = document.getElementById('lb-read-link');
+    const lbStage = document.getElementById('lb-stage');
+    const lbImg = document.getElementById('lb-img');
+    const lbCaption = document.getElementById('lb-caption');
+    const lbCounter = document.getElementById('lb-counter');
+    const lbPrev = document.getElementById('lb-prev');
+    const lbNext = document.getElementById('lb-next');
+    let lbState = null;
+
+    function syncLb() {
+      if (!lbState || !lbState.frames.length) return;
+      const idx = ((lbState.idx % lbState.frames.length) + lbState.frames.length) % lbState.frames.length;
+      lbState.idx = idx;
+      const fr = lbState.frames[idx];
+      lbStage.classList.toggle('is-dark', Boolean(fr.isDark));
+      lbImg.src = fr.src;
+      lbImg.alt = lbState.title;
+      lbCounter.textContent = (idx + 1) + '/' + lbState.frames.length;
+      const nav = document.getElementById('lb-nav');
+      if (nav) nav.style.display = lbState.frames.length > 1 ? 'inline-flex' : 'none';
+    }
+    document.getElementById('lb-close')?.addEventListener('click', () => lbDialog?.close());
+    lbDialog?.addEventListener('click', ev => { if (ev.target === lbDialog) lbDialog.close(); });
+    lbPrev?.addEventListener('click', () => { if (lbState) { lbState.idx -= 1; syncLb(); } });
+    lbNext?.addEventListener('click', () => { if (lbState) { lbState.idx += 1; syncLb(); } });
+
+    function setFrame(plateEl, nextIdx) {
+      const ch = CHARTS[plateEl.getAttribute('data-living-key')];
+      if (!ch || !ch.frames || !ch.frames.length) return;
+      const idx = ((nextIdx % ch.frames.length) + ch.frames.length) % ch.frames.length;
+      const fr = ch.frames[idx];
+      plateEl.setAttribute('data-cur', String(idx));
+      plateEl.classList.toggle('is-dark', Boolean(fr.isDark));
+      const img = plateEl.querySelector('img');
+      if (img && img.getAttribute('src') !== fr.src) {
+        img.style.opacity = '0.35';
+        img.setAttribute('src', fr.src);
+        requestAnimationFrame(() => { img.style.opacity = '1'; });
+      }
+      const idxEl = plateEl.querySelector('[data-lp-idx]');
+      if (idxEl) idxEl.textContent = (idx + 1) + '/' + ch.frames.length;
+    }
+
+    document.addEventListener('click', ev => {
+      const prevBtn = ev.target.closest('[data-lp-prev]');
+      if (prevBtn) {
+        ev.preventDefault();
+        const plate = prevBtn.closest('.living-plate');
+        if (plate) setFrame(plate, Number(plate.getAttribute('data-cur') || 0) - 1);
+        return;
+      }
+      const nextBtn = ev.target.closest('[data-lp-next]');
+      if (nextBtn) {
+        ev.preventDefault();
+        const plate = nextBtn.closest('.living-plate');
+        if (plate) setFrame(plate, Number(plate.getAttribute('data-cur') || 0) + 1);
+        return;
+      }
+      const openBtn = ev.target.closest('[data-lp-open]');
+      if (openBtn && lbDialog) {
+        ev.preventDefault();
+        const plate = openBtn.closest('.living-plate');
+        if (!plate) return;
+        const ch = CHARTS[plate.getAttribute('data-living-key')];
+        if (!ch || !ch.frames || !ch.frames.length) return;
+        lbState = { ...ch, idx: Number(plate.getAttribute('data-cur') || 0) };
+        lbTitle.textContent = ch.title;
+        lbReadLink.href = ch.blogUrl || 'index.html';
+        lbCaption.textContent = [ch.sector, ch.source, ch.date].filter(Boolean).join(' · ');
+        syncLb();
+        if (!lbDialog.open) lbDialog.showModal();
+      }
+    });
+  })();
+
+  (function initScrollSpy() {
+    const navLinks = Array.from(document.querySelectorAll('.topbar-nav a[href^="#"]'));
+    if (!navLinks.length) return;
+    const pairs = navLinks.map(a => ({ a, sec: document.querySelector(a.getAttribute('href')) })).filter(p => p.sec);
+    if (!pairs.length) return;
+    const setCurrent = (activeHref) => {
+      for (const p of pairs) {
+        const hit = p.a.getAttribute('href') === activeHref;
+        p.a.classList.toggle('is-current', hit);
+        if (hit) p.a.setAttribute('aria-current', 'location');
+        else p.a.removeAttribute('aria-current');
+      }
+    };
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const probe = window.scrollY + 130;
+      let cur = pairs[0].a.getAttribute('href');
+      for (const p of pairs) {
+        if (p.sec.offsetTop <= probe) cur = p.a.getAttribute('href');
+      }
+      setCurrent(cur);
+    };
+    setCurrent(pairs[0].a.getAttribute('href'));
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    }, { passive: true });
+  })();
+  </script>
+</body>
+</html>

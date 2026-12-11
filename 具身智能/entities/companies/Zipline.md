@@ -26,7 +26,7 @@
 - ← J.P. Morgan · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
 - ← [Uber](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Uber.md) · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-08-17..至今]（decision1_verified/verified）
 - ← Paradigm · 投资 / 领投 · co-lead · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
-- → Walmart · 合作 / 联合研发 · multi-year national agreement, +300 additional drone delivery sites [2026-11-05..至今]（decision1_verified/verified）
+- → [Walmart](../companies/Walmart.md) · 合作 / 联合研发 · multi-year national agreement, +300 additional drone delivery sites [2026-11-05..至今]（decision1_verified/verified）
 - ← Fidelity Management & Research Company · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
 - ← Tiger Global · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）
 - ← ARK Invest · 投资 / 领投 · participant · 2026-11 \$1.5B [2026-11-05..至今]（decision1_verified/verified）

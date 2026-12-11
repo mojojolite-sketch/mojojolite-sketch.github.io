@@ -13,7 +13,7 @@ Pangram Labs（产品名 Pangram）是一家总部位于美国纽约布鲁克林
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Andreessen Horowitz (a16z) · 投资 / 领投 [2026-12-03..至今]（rule_verified/verified）
+- ← [Andreessen Horowitz (a16z)](../../../AI%E5%8C%BB%E8%8D%AF/entities/people/Andreessen%20Horowitz%20%28a16z%29.md) · 投资 / 领投 [2026-12-03..至今]（rule_verified/verified）
 - ← [Olivia Moore](../people/Olivia%20Moore.md) · 任职 / 隶属 [2026-12-03..至今]（rule_verified/verified）
 - ← NewsGuard · 合作 / 联合研发（rule_verified/verified）
 

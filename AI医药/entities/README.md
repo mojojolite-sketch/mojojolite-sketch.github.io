@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 8 | 5 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 28 | 25 | 14 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 4 | 2 | 2 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 9 | 6 | 5 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 29 | 26 | 15 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 4 | 3 | 3 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 5 | 5 | 3 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -27,6 +27,7 @@
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
 | Tencent AI for Life Sciences Lab | [GitHub](https://github.com/TencentAI4S) | [查看档案](labs/Tencent%20AI%20for%20Life%20Sciences%20Lab.md) |
+| Valkai | [web](https://www.valkai.com/) | [查看档案](companies/Valkai.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -37,6 +38,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @ashokaraj\_ (X) | [X](https://x.com/ashokaraj_) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +1 | 1 | 2 | 3 | — | [查看档案](people/%40ashokaraj_%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) | 1 | 1 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
+| Andreessen Horowitz (a16z) | [substack](https://a16z.news/) | [Investing in Valkai](https://a16z.news/p/investing-in-valkai) | 1 | 1 | 0 | a16z 投资官宣与深度研究内容分发主站 | [查看档案](people/Andreessen%20Horowitz%20%28a16z%29.md) |
 | Connor W. Coley | [MIT课题组主页](https://coley.mit.edu/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学工程系与电气工程及计算机科学系副教授，开源逆合成路线规划与反应条件预测系统ASKCOS核心开发者。 | [查看档案](people/Connor%20W.%20Coley.md) |
 | Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) | 1 | 1 | 3 | insitro 创始人兼 CEO | [查看档案](people/Daphne%20Koller.md) |
 | David Baker | [Baker Lab 实验室主页](https://www.bakerlab.org/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 2024年诺贝尔化学奖得主、华盛顿大学蛋白质设计研究所（UW IPD）所长、HHMI研究员，开创Rosetta、RFdiffusion、Pr… | [查看档案](people/David%20Baker.md) |
@@ -74,6 +76,7 @@
 | Sarepta Therapeutics | [公司官网](https://www.sarepta.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在N… | [查看档案](companies/Sarepta%20Therapeutics.md) |
 | Scale AI Labs | [official\_blog](https://labs.scale.com/) | [CliniCARE-Bench: Clinical Calibrated Audit of…](https://arxiv.org/abs/2608.07796) | 1 | 1 | 1 | Scale AI Labs 官方博客 | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Tempus AI | [公司官网](https://www.tempus.com/)、[website](https://investors.tempus.com/) | [Tempus AI, Inc. (NASDAQ: TEM) Q3 2026 Form 10…](https://www.sec.gov/edgar/browse/?CIK=0001717115) | 1 | 1 | 2 | SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI | [查看档案](companies/Tempus%20AI.md) |
+| Valkai | [web](https://www.valkai.com/) | [Introducing Valkai & How It Works - Agent Sys…](https://www.valkai.com/how-it-works) | 1 | 1 | 0 | 官方产品说明、新闻稿与安全合规中心唯一一手站点 | [查看档案](companies/Valkai.md) |
 | Xaira Therapeutics | [公司官网](https://www.xaira.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由David Baker与前基因泰克CSO Marc Tessier-Lavigne于2024年4月联合创立的AI制药旗舰公司，首轮融资超1… | [查看档案](companies/Xaira%20Therapeutics.md) |
 | 晶泰科技 (XtalPi) | [公司官网](https://www.xtalpi.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 晶泰控股（2228.HK），由MIT博士后团队创立的量子物理+AI+机器人自动化湿实验平台公司；2025全年营收8.026亿元人民币（+20… | [查看档案](companies/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%20%28XtalPi%29.md) |
 | 肽为生物 (Peptway) | [公司官网](https://www.peptway.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 杭州肽为生物科技有限公司（Hangzhou Peptway Biotechnology Co., Ltd.），2024年11月25日成立于杭… | [查看档案](companies/%E8%82%BD%E4%B8%BA%E7%94%9F%E7%89%A9%20%28Peptway%29.md) |
@@ -87,7 +90,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) | 1 | 1 | 3 | — | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Official Website](https://a16z.com/) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +1 | 2 | 2 | 3 | 收录 Justine Moore、Christine Cheng 与 Martin Casado 团队主页及投资组合披露。 | [查看档案](funds/a16z.md) |
 | 上海天使会 | [机构官网](https://www.angelcoinvest.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 长三角早期科技成果转化与联合天使投资平台，参与肽为生物2026年11月数千万元天使轮联合投资。 | [查看档案](funds/%E4%B8%8A%E6%B5%B7%E5%A4%A9%E4%BD%BF%E4%BC%9A.md) |
 | 道生资本 (Daocin Capital) | [机构官网](http://www.daocin.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 由唯品会联合创始人吴彬于2015年创立的早期风险投资机构（杭州道生灵境等主体），独家投资肽为生物数百万元种子轮。 | [查看档案](funds/%E9%81%93%E7%94%9F%E8%B5%84%E6%9C%AC%20%28Daocin%20Capital%29.md) |
 | 风物资本 (FineWill Capital) | [机构官网](http://finewillcap.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 聚焦合成生物学、生物制造、医疗健康与硬科技早中期投资的风险投资机构，2026年11月领投肽为生物数千万元天使轮融资，合伙人李巍出任肽为生物董… | [查看档案](funds/%E9%A3%8E%E7%89%A9%E8%B5%84%E6%9C%AC%20%28FineWill%20Capital%29.md) |

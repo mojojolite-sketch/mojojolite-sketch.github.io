@@ -15,6 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← Yue Wang · 任职 / 隶属（rule_verified/verified）
 - ← [Wanrong Zheng](../people/Wanrong%20Zheng.md) · 任职 / 隶属 · First Author (Three-Step Nav)（rule_verified/verified）
 - ← [Laurent Itti](../people/Laurent%20Itti.md) · 任职 / 隶属 · Professor & Senior Author（rule_verified/verified）
 - ← [Yipeng Gao](../people/Yipeng%20Gao.md) · 任职 / 隶属 · Co-First Author (RoboCodeVerse)（rule_verified/verified）

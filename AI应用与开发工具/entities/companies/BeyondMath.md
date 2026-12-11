@@ -21,7 +21,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← Cambridge Innovation Capital · 投资 / 领投 · \$10M · Seed Extension [2026-02-25..至今]（rule_verified/verified）
-- → Honeywell · 合作 / 联合研发 [2026-01-05..至今]（rule_verified/verified）
+- → [Honeywell](../companies/Honeywell.md) · 合作 / 联合研发 [2026-01-05..至今]（rule_verified/verified）
 - ← Alan Patterson · 创立 · co-founder & CEO（rule_verified/verified）
 - ← Darren Garvey · 创立 · co-founder & CTO（rule_verified/verified）
 

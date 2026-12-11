@@ -13,7 +13,7 @@ Olivia Moore 是 Andreessen Horowitz（a16z）投资团队合伙人（Partner）
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Andreessen Horowitz (a16z) · 任职 / 隶属（rule_verified/verified）
+- → [Andreessen Horowitz (a16z)](../../../AI%E5%8C%BB%E8%8D%AF/entities/people/Andreessen%20Horowitz%20%28a16z%29.md) · 任职 / 隶属（rule_verified/verified）
 - → [Pangram Labs](../companies/Pangram%20Labs.md) · 任职 / 隶属 [2026-12-03..至今]（rule_verified/verified）
 
 

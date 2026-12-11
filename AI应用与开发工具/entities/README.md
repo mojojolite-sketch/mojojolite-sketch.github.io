@@ -7,8 +7,8 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 65 | 54 | 40 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 98 | 198 | 59 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 7 | 14 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 100 | 198 | 60 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 7 | 15 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 30 | 39 | 25 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -89,7 +89,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| Alex Heath | [podcast](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +3 | 5 | 4 | 10 | 完整访谈逐字稿归档原站 YouTube Shorts 切片发布频道 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [Substack](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +3 | 5 | 4 | 10 | YouTube Shorts 切片发布频道 | [查看档案](people/Alex%20Heath.md) |
 | Andrew Mager | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Andrew%20Mager.md) |
 | Anish Acharya | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Anish%20Acharya.md) |
 | Arjun Guha | [arXiv](https://arxiv.org/search/?searchtype=author&query=Guha%2C+A) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Arjun Guha, Northeastern University | [查看档案](people/Arjun%20Guha.md) |
@@ -167,7 +167,7 @@
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
 | Anthropic | [website](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +7 | 4 | 8 | 9 | Anthropic, PBC 官方网站 Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
-| Bending Spoons | [Official IR](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K Ex-99.1: Compl…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000013/bsp_ex99-1.htm) +1 | 1 | 2 | 1 | SEC CIK 0002004711 / NASDAQ: BSP | [查看档案](companies/Bending%20Spoons.md) |
+| Bending Spoons | [Website](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K Ex-99.1: Compl…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000013/bsp_ex99-1.htm) +1 | 1 | 2 | 1 | — | [查看档案](companies/Bending%20Spoons.md) |
 | Betterment | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Betterment.md) |
 | BeyondMath | [Official Website](https://beyondmath.com/)、[Developer Blog](https://blog.beyondmath.com/)、[Physics Factory Platform](https://physicsfactory.beyondmath.com/)、[X (Twitter)](https://x.com/BeyondMathLtd)、[LinkedIn](https://www.linkedin.com/company/beyondmath/) | [Cadgen2: Generating and Solving a 50-Variant …](https://blog.beyondmath.com/posts/20260919-cadgen2-tablet-variant-study/) +3 | 1 | 4 | 3 | 英国伦敦生成式物理与 AI CAE 软件公司（2022 年由 Alan Patterson 与 Darren Garvey 创立），研发 P… | [查看档案](companies/BeyondMath.md) |
 | Broccoli | [FinanceWire / Webdisclosure（分发）](https://broccoli.com/)、[Official Site](https://www.broccoli.com/) | [Broccoli Raises \$52M Led by Khosla Ventures t…](https://www.webdisclosure.com/press-release/broccoli-raises-52m-led-by-khosla-ventures-to-help-home-services-businesses-book-more-jobs-and-keep-customers-So2mNmsdWQy) +1 | 1 | 2 | 3 | • 家庭服务商AI语音接待与预约代理。 • 覆盖HVAC、屋顶、光伏、清洁等场景。 • 新闻稿称1500+企业使用；融资\$52m，估值未披… | [查看档案](companies/Broccoli.md) |
@@ -185,6 +185,7 @@
 | DCVC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/DCVC.md) |
 | Dropbox | [Official Site](https://www.dropbox.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 1 | 2 | 8 | 全球云存储与内容协作平台（NASDAQ: DBX），自建 Exabyte 级 Magic Pocket 裸金属存储基础设施。 | [查看档案](companies/Dropbox.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
+| Emerson | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Emerson.md) |
 | Emmi AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Emmi%20AI.md) |
 | Factory | [official\_site](https://factory.com/) | [Factory \| Agent-Native Software Development](https://factory.com/) +8 | 1 | 9 | 3 | — | [查看档案](companies/Factory.md) |
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | AI 生成式媒体推理基础设施与 Serverless 云平台 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
@@ -197,6 +198,7 @@
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
 | Herdr | [Official Site](https://herdr.dev/)、[GitHub](https://github.com/herdrdev) | [Herdr Official Site: Terminal Runtime & Self-…](https://herdr.dev/) | 1 | 1 | 3 | herdrdev/herdr 官网 Herdr 开源组织 | [查看档案](companies/Herdr.md) |
 | Hex | [机构官网](https://hex.tech/) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) +1 | 1 | 2 | 2 | • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，… | [查看档案](companies/Hex.md) |
+| Honeywell | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Honeywell.md) |
 | Horizon (horizon-rust) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Horizon%20%28horizon-rust%29.md) |
 | Horizon Team | [github](https://github.com/horizon-rust) | [Horizon: Minecraft 26.3 rewritten in Rust](https://github.com/horizon-rust/horizon) | 1 | 1 | 3 | 由 Ludovic Marie 发起的 Rust 重写 Minecraft 26.3 项目团队 | [查看档案](companies/Horizon%20Team.md) |
 | Hyperagent | [机构官网](https://hyperagent.com/) | [Hyperagent Official Site: Agents that ship re…](https://hyperagent.com/) | 1 | 1 | 2 | Hyperagent 官方产品与平台主页 | [查看档案](companies/Hyperagent.md) |
@@ -217,7 +219,7 @@
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [MoonBit vs Rust: AI Agent Token Efficiency on…](https://github.com/bobzhang/minisql-moonbit-vs-rust) +5 | 1 | 6 | 3 | 由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。 | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
-| NVIDIA | [GitHub](https://github.com/NVIDIA)、[Official Website](https://www.nvidia.com/) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +4 | 3 | 5 | 12 | 母体研发代码主页 母体公司规范主体 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [GitHub](https://github.com/NVIDIA)、[Official Website](https://www.nvidia.com/) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +4 | 3 | 5 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
 | OpenAI | [机构官网](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +1 | 2 | 2 | 3 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
@@ -267,8 +269,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +8 | 5 | 9 | 13 | Andreessen Horowitz official website | [查看档案](funds/a16z.md) |
-| a16z News | [Substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | a16z News Substack publication | [查看档案](funds/a16z%20News.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +9 | 6 | 10 | 16 | 收录 Justine Moore、Christine Cheng 与 Martin Casado 团队主页及投资组合披露。 | [查看档案](funds/a16z.md) |
+| a16z News | [Substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 2 | 2 | 11 | Andreessen Horowitz 官方文章分发站点，同步发布于 a16z.com。 | [查看档案](funds/a16z%20News.md) |
 | Basis Set Ventures | [机构官网](https://www.basisset.ventures/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 专注于AI、自动化与开发者基础设施的早期风投基金。 • 早期投资Tigris Data并参与其2500万美元Series A轮融资。 | [查看档案](funds/Basis%20Set%20Ventures.md) |
 | David George | [Official Site](https://a16z.com/author/david-george/) | [There are only two paths left for software](https://a16z.com/there-are-only-two-paths-left-for-software/) | 1 | 1 | 2 | State of Markets 系列及 Software Two Paths 原文作者。 | [查看档案](funds/David%20George.md) |
 | NEA | [official\_site](https://www.nea.com/) | [Factory: The Platform for Agent-Native Develo…](https://www.nea.com/blog/factory-the-platform-for-agent-native-development) | 1 | 1 | 3 | New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站） | [查看档案](funds/NEA.md) |

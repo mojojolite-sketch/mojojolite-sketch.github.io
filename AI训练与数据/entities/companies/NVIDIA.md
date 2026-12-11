@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 核心定位与说明：母体公司规范主体
+- 核心定位与说明：共同一作实习所在单位及资深作者归属机构。
 - 关联账号与官方入口：
-  - NVIDIA Research（NVIDIA）：[机构／作者主页](https://research.nvidia.com/) · 登记对象 `digest-publisher-ecad5c7a37dbc96da62c7f96`
-  - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0` — 母体公司规范主体
+  - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
+  - web（NVIDIA）：[机构／作者主页](https://research.nvidia.com/) · 登记对象 `digest-publisher-ecad5c7a37dbc96da62c7f96` — 共同一作实习所在单位及资深作者归属机构。
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）
@@ -49,8 +49,10 @@
 - ← [NVIDIA LPR Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20LPR%20Lab.md) · 任职 / 隶属 · Research（rule_verified/verified）
 - ← [Johan Bjorck](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Johan%20Bjorck.md) · 任职 / 隶属 · 核心研究员（rule_verified/verified）
 - → [Factory](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Factory.md) · 投资 / 领投 [2025-09-25..至今]（rule_verified/verified）
+- → New York University · 合作 / 联合研发 [2025-04-06..至今]（rule_verified/verified）
 - ← [光轮智能（Lightwheel）](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) · 联合推进 Isaac Lab / RoboFinals 与 Newton 物理仿真生态（decision1_verified/verified）
 - → [Anthropic](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Anthropic.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
+- → [University of Toronto](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/University%20of%20Toronto.md) · 合作 / 联合研发 [2025-04-06..至今]（rule_verified/verified）
 - → [星动纪元](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83.md) · 合作 / 联合研发 · Dexterous hand / humanoid demo hardware（decision1_verified/verified）
 - ← [Zhiqi Li](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Zhiqi%20Li.md) · 任职 / 隶属（rule_verified/verified）
 - → [SB Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SB%20Energy.md) · 合作 / 联合研发 · Pike County 园区租赁残值担保（rule_verified/verified）
@@ -61,10 +63,13 @@
 - ← Harvey C. Jones · 任职 / 隶属 · Chair of the Board (since 2026-11-11); Director since 1993 [1993-01-01..至今]（rule_verified/verified）
 - ← [Shuang Wu](../people/Shuang%20Wu.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [NVIDIA Seattle Robotics Lab](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/NVIDIA%20Seattle%20Robotics%20Lab.md) · 任职 / 隶属 · Research Lab（rule_verified/verified）
+- ← Devansh Bisla · 任职 / 隶属（rule_verified/verified）
 - ← [Neil Ashton](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Neil%20Ashton.md) · 任职 / 隶属 · Distinguished Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Stanford University](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Stanford%20University.md) · 合作 / 联合研发 · Cosmos Policy · joint\_research [2026-01-22..至今]（rule_verified/verified）
+- ← Alexander Popov · 任职 / 隶属（rule_verified/verified）
 - ← [The Prompting Company](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/The%20Prompting%20Company.md) · 供应 / 服务（rule_verified/verified）
 - ← Michigan State University · 合作 / 联合研发 · SP-VTP / EgoSPT / SPOT · joint\_research（rule_verified/verified）
+- ← Mariusz Bojarski · 任职 / 隶属（rule_verified/verified）
 - → Disney Research · 合作 / 联合研发 · Newton联合发起（decision1_verified/verified）
 - ← [Grace Lam](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Grace%20Lam.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Hongyuan Yuan](../people/Hongyuan%20Yuan.md) · 任职 / 隶属 · Researcher / Corresponding Author（rule_verified/verified）
@@ -74,21 +79,25 @@
 - ← [Deming Li](../people/Deming%20Li.md) · 任职 / 隶属 · Research Intern (PhySpark)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Skild AI](../companies/Skild%20AI.md) · 合作 / 联合研发 · GPU-accelerated simulation solvers / Newton · Physical AI / Cosmos / Isaac Lab / Newton GPU solvers / Foxconn Blackwell assembly（rule_verified/verified）
 - ← [Nikita Rudin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Nikita%20Rudin.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
+- ← Alperen Degirmenci · 任职 / 隶属（rule_verified/verified）
 - ← NVentures · 任职 / 隶属 · Corporate Venture Arm（rule_verified/verified）
 - → [Trajectory](../companies/Trajectory.md) · 投资 / 领投 · participant · Series A [2026-10-15..至今]（rule_verified/verified）
 - → [Mercor](../companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - ← [Jensen Huang](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Jensen%20Huang.md) · 任职 / 隶属 · President, CEO & Board Director [1993-04-05..至今]（rule_verified/verified）
 - ← Linxi "Jim" Fan · 任职 / 隶属 · 共同导师（rule_verified/verified）
+- ← Urs Muller · 任职 / 隶属（rule_verified/verified）
 - ← Colette M. Kress · 任职 / 隶属 · EVP & CFO (Interim CEO 2026-11-11..2026-11-22) [2013-09-01..至今]（rule_verified/verified）
 - ← [Jiafei Duan](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Jiafei%20Duan.md) · 任职 / 隶属 · Research Scientist, Agentic Robot Intelligence Laboratory (ARIEL), Singapore（rule_verified/verified）
 - ← [Kaushil Kundalia](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kaushil%20Kundalia.md) · 任职 / 隶属 · Early Member, GR00T Team（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Yilun Du](../people/Yilun%20Du.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← Boris Ivanovic · 任职 / 隶属（rule_verified/verified）
 - ← [Ming-Yu Liu (刘明宇)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Ming-Yu%20Liu.md) · 任职 / 隶属 · VP of Research（rule_verified/verified）
 - ← [UT Austin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/UT%20Austin.md) · 合作 / 联合研发 · SimScale · joint\_research（rule_verified/verified）
 - → UCSD · 合作 / 联合研发 · Vesta（rule_verified/verified）
 - → UIUC · 合作 / 联合研发 · Vesta（rule_verified/verified）
 - ← UC Berkeley · 合作 / 联合研发 · VABAR · joint\_research（rule_verified/verified）
 - → [Elorian](../companies/Elorian.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
+- ← [Marco Pavone](../people/Marco%20Pavone.md) · 任职 / 隶属（rule_verified/verified）
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
 - ← Spencer Huang · 任职 / 隶属 · Director of Product Management, Robotics（rule_verified/verified）
 
@@ -110,6 +119,23 @@
 - PhySpark: Physics-Aligned Post-Training for Video World Models (Full Paper HTML)（NVIDIA · UT Austin · JHU · Harvard）· [原站](https://arxiv.org/html/2612.08573v1) · [本地原件](../../../../raw/240824eca0fa19a1ebd6ce47a05d8a120b631984aa7ccaef01f75c9da4be781f) · 版本 `digest-material-240824eca0fa19a1ebd6ce47a05d8a120b631984aa7ccaef01f75c9da4be781f@1`
   > While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. — 原文提取
 
+### [Data Scaling Laws for End-to-End Autonomous Driving](../../blogs/Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md)
+
+2026-11-06 · 来源：NVIDIA Research · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md) · [微信原件](../../../../raw/ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34) · 固定版本 `digest-material-ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34@1`
+
+> In this work, we evaluate the performance of a simple end-to-end driving architecture on internal driving datasets ranging in size from 16 to 8192 hours with both open-loop metrics and closed-loop simulations.
+
+> Specifically, we investigate how much additional training data is needed to achieve a target performance gain, eg, a 5% improvement in motion prediction accuracy.
+
+关联一手材料：
+
+- Data Scaling Laws for End-to-End Autonomous Driving（NVIDIA）· [原站](https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving) · [本地原件](../../../../raw/ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34) · 版本 `digest-material-ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34@1`
+  > In this work, we evaluate the performance of a simple end-to-end driving architecture on internal driving datasets ranging in size from 16 to 8192 hours with both open-loop metrics and closed-loop simulations. — 原文提取
+- \[2504.04338\] Data Scaling Laws for End-to-End Autonomous Driving（arXiv (NVIDIA / University of Toronto / New York University / Stanford University)）· [原站](https://arxiv.org/abs/2504.04338) · [本地原件](../../../../raw/1b32fecdbf18f3366c902a01658dd5a73f3376627187d0df0a2b0cc254f036e8) · 版本 `digest-material-1b32fecdbf18f3366c902a01658dd5a73f3376627187d0df0a2b0cc254f036e8@1`
+  > Abstract:Autonomous vehicle (AV) stacks have traditionally relied on decomposed approaches, with separate modules handling perception, prediction, and planning. — 原文提取
+
 ### [@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)
 
 2026-04-27 · 来源：Ineffable Intelligence · Sequoia Capital · UK Sovereign AI · 状态：有来源缺口
@@ -129,10 +155,14 @@
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `not_disclosed`：论文尚未公开开源代码仓库链接与 11.29 小时 Isaac Sim / PhysX 合成物理数据集地址，且未披露 2D–3D 协同微调的具体 GPU 卡时与显存开销；跨类别非刚体测试（Physics-IQ Fluid / Magnetism / Optics / Thermodynamics）存在明显负迁移。 [线索](https://arxiv.org/html/2612.08573v1)（关联：[《PhySpark: Physics-Aligned Post-Training for Video World Models》](../../blogs/PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md)）
+- `not_disclosed`：研究使用的超 8,000 小时、超 400,000 公里跨国驾驶数据集属于 NVIDIA 内部专有数据，原始传感录像、采集硬件选型细节及不同 ODD 子集的信息密度分布未公开披露。（关联：[《Data Scaling Laws for End-to-End Autonomous Driving》](../../blogs/Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md)）
+- `unavailable`：论文明确指出由于真实车辆大规模路测工程代价过高，未开展实车闭环路测（real-vehicle testing），闭环评估仅限于 NVIDIA DRIVE Sim 仿真器中的两个少交通交互高速公路场景。（关联：[《Data Scaling Laws for End-to-End Autonomous Driving》](../../blogs/Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md)）
+- `pending_verification`：实验仅覆盖不含历史帧与 LiDAR/雷达的单轨迹极简模仿学习模型，相关标度律参数向 UniAD、PARA-Drive 或带推理能力的视觉语言动作（VLA）模型外推的有效性尚待后续实证验证。（关联：[《Data Scaling Laws for End-to-End Autonomous Driving》](../../blogs/Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md)）
 - `unavailable`：Goodwin 律所新闻稿（Goodwin Advises Lightspeed Venture Partners on Co-Leading \$1.1B Seed）返回 HTTP 403 反爬拦截，未能直读完整律师行公告正文，仅通过公开索引摘要确认 Lightspeed Venture Partners 联合领投身份。 [线索](https://www.goodwinlaw.com/en/news-and-events/press-releases/2026/04/goodwin-advises-lightspeed-venture-partners-on-co-leading-1-point-1-billion)（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `unavailable`：英国公司注册处 Companies House 检索接口返回 HTTP 502 Bad Gateway，未能拉取 INEFFABLE INTELLIGENCE LTD 的工商注册号、董事备案日期及 SH01 配股明细。 [线索](https://find-and-update.company-information.service.gov.uk/search/companies?q=INEFFABLE+INTELLIGENCE)（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `not_disclosed`：Ineffable Intelligence 官网、Sequoia Capital 投资公告（2026-04-27）与英国 DSIT Sovereign AI 公告（2026-04-27）均未披露 \$1.1B 融资金额与 \$5.1B 投后估值数字；GOV.UK 注明 Sovereign AI 典型股权投资约 £1M–£10M 且具体出资额属商业机密；\$1.1B / \$5.1B 口径来自 Wired 与 TechCrunch 等二级科技媒体报道。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `not_disclosed`：Ineffable Intelligence 截至目前未公开任何模型权重、技术论文基准分数、Simulated Universes 仿真器架构规范，以及 Grace Blackwell / Vera Rubin 算力采购卡数与交付时间表。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 
 - [《PhySpark: Physics-Aligned Post-Training for Video World Models》](../../blogs/PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md)：基于 arXiv:2612.08573v1 完整 HTML 正文与附录 A–G 及 PDF 首页隶属核验完成拆解：PhySpark 以 11.29 小时 Isaac Sim / PhysX 刚体仿真和 4D 几何 VAE + 共享 DiT 定向注意力实现推理零 3D 分支物理对齐，使 16B Cosmos 3 Nano 在 Physics-IQ Solid Mechanics 追平 64B Cosmos 3 Super（58.24 vs 57.74），并使冻结骨干 RoboTwin 2.0 七任务均值提升 8.6 个百分点；同时完整记录流体/光学/热学负迁移与开源/算力缺口。
+- [《Data Scaling Laws for End-to-End Autonomous Driving》](../../blogs/Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md)：已穿透核查 NVIDIA Research 出版物主页及对应的 IEEE/CVF CVPR 2025 Workshop on Autonomous Driving (WAD) 与 arXiv:2504.04338 一手全文（15 页、11 图、4 表），完整补齐了 10 位作者与机构归属、研究领域分类、16–8192 小时数据构建、ResNet-18/50 骨干网与 Cross-Attention 架构、M1–M4 标度律拟合参数、外推数据需求测算及 NVIDIA DRIVE Sim 闭环 MDBF 实验细节，并核实了未覆盖主体 Marco Pavone 的学术与产业履历。
 - [《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)：已从二次触发线索 @wallstengine (Wall St Engine) 推文穿透至六项上游一手/权威信源：Ineffable Intelligence 官网宣言与 David Silver 2026-01-15 创始人备忘录、Sequoia Capital 领投官宣（2026-04-27）、英国科学创新与技术部（DSIT）Sovereign AI 与 British Business Bank 联合投资公告（2026-04-27）、Ineffable 与 NVIDIA 联合工程合作公告（2026-05-13）、David Silver 与 Richard S. Sutton《Welcome to the Era of Experience》PDF 全文，以及 TechCrunch 转引 Wired 的交易金额报道。Goodwin 律所稿（403）与英国 Companies House（502）不可直读，已在 gaps 如实记录。

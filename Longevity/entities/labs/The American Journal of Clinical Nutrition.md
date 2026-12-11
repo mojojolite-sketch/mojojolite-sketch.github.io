@@ -64,12 +64,8 @@
 
 关联一手材料：
 
-- Impact of dietary cholesterol from eggs and saturated fat on LDL cholesterol levels: a randomized cross-over study (Carter et al., AJCN 2025)（The American Journal of Clinical Nutrition）· [原站](https://pubmed.ncbi.nlm.nih.gov/40339906/) · [本地原件](../../../../raw/239f032c38c34ba3beb0f9ada16daa0bc6e85ddb07dab9da5f697d4e7a4caa42) · 版本 `digest-material-239f032c38c34ba3beb0f9ada16daa0bc6e85ddb07dab9da5f697d4e7a4caa42@1`
-  > Title: Impact of dietary cholesterol from eggs and saturated fat on LDL cholesterol levels: a randomized cross-over study. — 原文提取
 - Meta-regression analysis of the effects of dietary cholesterol intake on LDL and HDL cholesterol (Vincent et al., AJCN 2019)（The American Journal of Clinical Nutrition）· [原站](https://pubmed.ncbi.nlm.nih.gov/30596814/) · [本地原件](../../../../raw/28f79558472a0153bb3e0c231a78551596c7078679080678fcf61f0893e7e426) · 版本 `digest-material-28f79558472a0153bb3e0c231a78551596c7078679080678fcf61f0893e7e426@1`
   > Title: Meta-regression analysis of the effects of dietary cholesterol intake on LDL and HDL cholesterol. — 原文提取
-- Associations of egg and cholesterol intakes with carotid intima-media thickness and risk of incident coronary artery disease according to apolipoprotein E phenotype in men (Virtanen et al., AJCN 2016)（The American Journal of Clinical Nutrition）· [原站](https://pubmed.ncbi.nlm.nih.gov/26864369/) · [本地原件](../../../../raw/c42fc8a6622bc60fb877fd276306cf8ce2ece0446e25862de922faa5f13bc822) · 版本 `digest-material-c42fc8a6622bc60fb877fd276306cf8ce2ece0446e25862de922faa5f13bc822@1`
-  > Title: Associations of egg and cholesterol intakes with carotid intima-media thickness and risk of incident coronary artery disease according to apolipoprotein E phenotype in men: the Kuopio Ischaemic Heart Disease Risk Factor Study. — 原文提取
 
 
 ## 3. 核心研究问题与待核查争议（Questions & Open Debates）

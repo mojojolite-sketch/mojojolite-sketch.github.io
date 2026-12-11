@@ -7,6 +7,7 @@
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-09 | Nuvve Holding Corp. (NVVE) (8-K) — 重大合同/订单披露 (2026… | Nuvve Holding Corp. (SEC Form 8-K) | 2 | 有来源缺口 | [查看导读](Nuvve%20Holding%20Corp.%20%28NVVE%29%20%288-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-09%29.md) |
+| 2026-12-07 | Bending Spoons S.p.A. Form 6-K (Private Placement … | Bending Spoons Investor Relations | 1 | 有来源缺口 | [查看导读](Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md) |
 | 2026-12-04 | 如何量化美联储？开源一个鹰鸽指数 | 宏观边际 MacroMargin · 美联储公开追踪数据库 | 3 | 有来源缺口 | [查看导读](%E5%A6%82%E4%BD%95%E9%87%8F%E5%8C%96%E7%BE%8E%E8%81%94%E5%82%A8%EF%BC%9F%E5%BC%80%E6%BA%90%E4%B8%80%E4%B8%AA%E9%B9%B0%E9%B8%BD%E6%8C%87%E6%95%B0.md) |
 | 2026-12-04 | Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.… | Amazon.com, Inc. (SEC Form 8-K / Ex-4.1 · Ex-99.2) | 2 | 有来源缺口 | [查看导读](Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md) |
 | 2026-12-03 | Bernstein：Bitcoin & post-quantum cryptography: Our… | Bernstein (Societe Generale Group) · Global Digital Assets (2026-12-03 PDF) | 10 | 有来源缺口 | [查看导读](Bernstein%EF%BC%9ABitcoin%20%26%20post-quantum%20cryptography_%20Our%20thoughts....md) |

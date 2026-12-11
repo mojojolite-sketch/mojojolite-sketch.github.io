@@ -16,6 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← [Kelvin Li](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Kelvin%20Li.md) · 师承（rule_verified/verified）
 - ← [Junyi Zhang](../people/Junyi%20Zhang.md) · 师承（decision1_verified/verified）
 - → University of California, Berkeley · 任职 / 隶属 · faculty（rule_verified/verified）
 - → [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · BAIR 联合主任 (ARM4R/VideoMimic)（human_certified/verified）

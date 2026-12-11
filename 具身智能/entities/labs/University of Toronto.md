@@ -13,7 +13,12 @@
 - 近期关联：通过研究成员 Jacky Li 参与 UC Berkeley BAIR 主导的 HeadLight（arXiv:2611.33963）世界动作模型功能头稀疏适配研究。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- ← [NVIDIA](../companies/NVIDIA.md) · 合作 / 联合研发 [2025-04-06..至今]（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [Targeted Adaptation of World-Action Models via Interaction and Motion Heads](../../blogs/Targeted%20Adaptation%20of%20World-Action%20Models%20via%20Interaction%20and%20Motion%20Heads.md)
 
@@ -31,7 +36,7 @@
   > World-Action Models (WAMs) are a promising new paradigm of robot manipulation policies that jointly generate future video and actions. — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

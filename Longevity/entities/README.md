@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 18 | 13 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 19 | 42 | 12 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 62 | 88 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 63 | 88 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -85,6 +85,7 @@
 | PubMed / NCBI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/PubMed%20_%20NCBI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
 | SICHUAN RUZHEN EDIBLE MUSHROOM CO. LTD. | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/SICHUAN%20RUZHEN%20EDIBLE%20MUSHROOM%20CO.%20LTD..md) |
+| TIME | — | 待补 | 1 | 0 | 8 | — | [查看档案](companies/TIME.md) |
 | Twitter | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Twitter.md) |
 | USDA FoodData Central | [Government Database](https://fdc.nal.usda.gov/) | [USDA FoodData Central Foundation Foods: Blueb…](https://fdc.nal.usda.gov/) | 1 | 1 | 4 | 美国农业部官方食品成分数据库 | [查看档案](companies/USDA%20FoodData%20Central.md) |
 | WHOOP Inc. | [Official Website](https://www.whoop.com/) | [Observational study protocol for an arrhythmi…](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149124/) +10 | 2 | 11 | 4 | 可穿戴设备与 Performance Science / Data Science 研究团队母体 | [查看档案](companies/WHOOP%20Inc..md) |
@@ -99,7 +100,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 核心定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[website](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | Andreessen Horowitz official website | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Official Website](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | 收录 Justine Moore、Christine Cheng 与 Martin Casado 团队主页及投资组合披露。 | [查看档案](funds/a16z.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -113,6 +114,7 @@
 | American Heart Association (AHA) | [Official Site](https://www.heart.org/) | [Dietary Cholesterol and Cardiovascular Risk: …](https://pubmed.ncbi.nlm.nih.gov/31838890/) | 1 | 1 | 4 | 美国心脏协会官方网站 | [查看档案](labs/American%20Heart%20Association%20%28AHA%29.md) |
 | American Journal of Psychiatry | [web](https://psychiatryonline.org/journal/ajp) | [Sleep-related penile tumescence as a function…](https://pubmed.ncbi.nlm.nih.gov/168790/) | 1 | 1 | 3 | 发表 Karacan 1975 跨全年龄段 NPT 奠基研究 | [查看档案](labs/American%20Journal%20of%20Psychiatry.md) |
 | American Physiological Society | [Society Publisher](https://journals.physiology.org/) | [Accurate comparison of wearables requires con…](https://pmc.ncbi.nlm.nih.gov/articles/PMC12701519/) +2 | 2 | 3 | 4 | Journal of Applied Physiology 与 AJP Heart 出版商 | [查看档案](labs/American%20Physiological%20Society.md) |
+| American Society for Nutrition / AJCN | [web](https://nutrition.org/) | [Impact of dietary cholesterol from eggs and s…](https://pubmed.ncbi.nlm.nih.gov/40339906/) +1 | 2 | 2 | 12 | — | [查看档案](labs/American%20Society%20for%20Nutrition%20_%20AJCN.md) |
 | Asia Pacific Journal of Clinical Nutrition | [Academic Journal](https://apjcn.nhri.org.tw/) | [Increases in plasma lycopene concentration af…](https://pubmed.ncbi.nlm.nih.gov/15927929/) | 1 | 1 | 2 | — | [查看档案](labs/Asia%20Pacific%20Journal%20of%20Clinical%20Nutrition.md) |
 | Asian Journal of Andrology | [web](https://journals.lww.com/ajandrology/) | [Consecutive nightly measurements are needed f…](https://pmc.ncbi.nlm.nih.gov/articles/PMC6958982/) | 1 | 1 | 3 | 发表 105 人连续两夜 RigiScan NPTR 首夜效应定量研究 | [查看档案](labs/Asian%20Journal%20of%20Andrology.md) |
 | Australian Institute of Sport (AIS) | [Official Site](https://www.ausport.gov.au/) | [AIS Sports Supplement Framework: Sports Drink…](https://www.ausport.gov.au/ais/nutrition/supplements/group_a) | 1 | 1 | 2 | 澳大利亚体育学院官方运动营养与补剂分级框架发布主体 | [查看档案](labs/Australian%20Institute%20of%20Sport%20%28AIS%29.md) |
@@ -150,7 +152,7 @@
 | PLOS Medicine | [PLOS Medicine](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | PLOS 医学旗舰开放获取期刊，发表 Luo et al. (2026) UK Biobank 腕部加速度计睡眠分期研究 | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 3 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
 | Queen Mary University of London | [qmul.ac.uk](https://www.qmul.ac.uk/) | [Vitamin D supplementation to prevent acute re…](https://pubmed.ncbi.nlm.nih.gov/39993397/) +1 | 1 | 2 | 3 | BMJ 2017 个体数据汇总主导机构 | [查看档案](labs/Queen%20Mary%20University%20of%20London.md) |
-| The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +4 | 3 | 5 | 8 | 美国营养学会官方临床营养学期刊 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
+| The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +2 | 3 | 3 | 8 | 美国营养学会官方临床营养学期刊 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Diary Of A CEO | [podcast\_rss](https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn)、[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644)、[YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) +1 | 1 | 2 | 3 | Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CE… | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Journal of Clinical Investigation | [期刊官网](https://www.jci.org/) | [Elevated insulin receptor content in human br…](https://pubmed.ncbi.nlm.nih.gov/2243127/) | 1 | 1 | 3 | American Society for Clinical Investigation 旗下期刊 | [查看档案](labs/The%20Journal%20of%20Clinical%20Investigation.md) |
 | The Journal of Sexual Medicine | [web](https://academic.oup.com/jsm) | [Erectile Dysfunction Predicts Cardiovascular …](https://pubmed.ncbi.nlm.nih.gov/31104857/) +1 | 1 | 2 | 3 | 发表 Loprinzi & Nooe 2015 NHANES 死亡率研究 | [查看档案](labs/The%20Journal%20of%20Sexual%20Medicine.md) |

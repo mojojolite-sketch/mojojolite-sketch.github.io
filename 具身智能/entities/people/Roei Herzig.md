@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：复用库内已有 Roei Herzig 主体
+- 核心定位与说明：—
 - 关联账号与官方入口：
-  - arXiv Author Index（Roei Herzig）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Herzig%2C+Roei) · 登记对象 `digest-publisher-af43bbad1597cb609db15ac8` — 复用库内已有 Roei Herzig 主体
+  - arXiv Author Index（Roei Herzig）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Herzig%2C+Roei) · 登记对象 `digest-publisher-af43bbad1597cb609db15ac8`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

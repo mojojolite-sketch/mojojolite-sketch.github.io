@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 12 | 6 | 9 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 39 | 49 | 28 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 40 | 50 | 29 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 6 | 10 | 8 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 24 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -78,6 +78,7 @@
 | Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Ares Capital Corporation | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ares%20Capital%20Corporation.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
+| Bending Spoons | [Website](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K (Private Place…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm) | 1 | 1 | 2 | — | [查看档案](companies/Bending%20Spoons.md) |
 | Blockstream | [github](https://github.com/BlockstreamResearch) | [Hash-based Signature Schemes for Bitcoin (SHR…](https://eprint.iacr.org/2025/2203) | 1 | 1 | 4 | SHRINCS 论文与 shrincs-cpp 实现所属机构 | [查看档案](companies/Blockstream.md) |
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
 | Citadel Securities | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Citadel%20Securities.md) |

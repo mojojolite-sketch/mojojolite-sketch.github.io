@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 核心定位与说明：完整访谈逐字稿归档原站 YouTube Shorts 切片发布频道 Sources 主理人及访谈提问者
+- 核心定位与说明：YouTube Shorts 切片发布频道 Sources 主理人及访谈提问者
 - 关联账号与官方入口：
+  - Substack（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — Sources 主理人及访谈提问者
   - YouTube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — YouTube Shorts 切片发布频道
-  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — 完整访谈逐字稿归档原站
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -24,6 +24,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Instinct’s Noah Shinn on releasing an app and partnering with Google](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)
+
+2026-12-10 · 来源：Sources (Alex Heath) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md) · [微信原件](../../../../raw/d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08) · 固定版本 `digest-material-d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08@1`
+
+> Instinct has reached millions of users in a few months while staying invite-only. Now, the buzzy startup is releasing a mobile app for iOS and Android and announcing distribution partnerships with Google, Telegram, and Signal.
+
+关联一手材料：
+
+- Instinct’s Noah Shinn on releasing an app and partnering with Google（Sources (Alex Heath)）· [原站](https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs) · [本地原件](../../../../raw/d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08) · 版本 `digest-material-d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08@1`
+  > Instinct has reached millions of users in a few months while staying invite-only. Now, the buzzy startup is releasing a mobile app for iOS and Android and announcing distribution partnerships with Google, Telegram, and Signal. — 原文提取
 
 ### [Can another AI startup repeat Anthropic’s rise?](../../blogs/Can%20another%20AI%20startup%20repeat%20Anthropic%E2%80%99s%20rise_.md)
 
@@ -163,6 +176,10 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：sources.news 原文页面（https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs）将完整 1小时02分50秒播客音频与订阅通讯全文置于免费订阅登录墙之后，入库 full\_text 仅捕获付费墙前导语与近期节目列表；核心访谈内容已通过 Apple Podcasts 节目简介、BigGo Finance 同日访谈详录及 Bloomberg、TechCrunch、Engadget 同期报道补充核验。 [线索](https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs)（关联：[《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)）
+- `not_disclosed`：Instinct 未公开独立审计的精确月活跃用户数（仅称数百万）、公司实际净营收与毛利率、单任务云端虚拟机与推理算力美元成本明细，亦未说明「年化逾 10亿美元平台交易额」与「每 3个月服务成本降 10倍」的具体统计与核算口径。（关联：[《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)）
+- `not_disclosed`：Noah Shinn 提及 Instinct 的需求侧品牌竞价撮合市场尚需 2至3年建设期（约 2029年前后成熟），目前尚未披露该竞价机制在防作弊、防止高佣金权重倾斜及商户准入标准上的细则。（关联：[《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)）
+- `unverified_claim`：实体关系入库跳过 (Noah Shinn --founded--\> Instinct)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)）
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/8o2k23FXeVQ）受 YouTube 反爬认证限制（Sign in to confirm you’re not a bot），无法直接拉取切片视频字幕逐字稿；核心问答原话已通过母节目《Sources》官方 Substack 完整逐字稿（https://sources.news/p/sequoia-alfred-lin-ai-investing，00:12:13–00:17:44 与 00:54:22–01:00:59）核验。 [线索](https://www.youtube.com/shorts/8o2k23FXeVQ)（关联：[《Can another AI startup repeat Anthropic’s rise?》](../../blogs/Can%20another%20AI%20startup%20repeat%20Anthropic%E2%80%99s%20rise_.md)）
 - `not_disclosed`：Alfred Lin 未披露 Sequoia 在 Anthropic Series G（\$380B 估值）、Series H（\$965B 估值、投入 \$2.5B）与约 \$1.5T IPO 阶段的获配股数与最终持股比例，亦未披露 Sound Ventures 早期投资 Anthropic 的入场轮次、估值与投资金额。 [线索](https://sources.news/p/sequoia-alfred-lin-ai-investing)（关联：[《Can another AI startup repeat Anthropic’s rise?》](../../blogs/Can%20another%20AI%20startup%20repeat%20Anthropic%E2%80%99s%20rise_.md)）
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/5yCDe6W4dPo）受 YouTube 反爬与 IP 封锁限制（RequestBlocked），无法直接拉取切片视频逐字稿边界；核心问答原话已通过母节目官方 Substack VTT 逐字稿（https://sources.news/p/tobi-lutke-shopify-ai-agents，00:36:45–00:44:30 与 00:54:08）完整核验 [线索](https://www.youtube.com/shorts/5yCDe6W4dPo)（关联：[《Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”》](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)）
@@ -180,6 +197,7 @@
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/yxndxNh5Rek）与完整访谈视频（https://www.youtube.com/watch?v=wOkZQD\_2wTY）受 YouTube 反爬/IP 限制无法直接提取字幕逐字稿，且 Sources 原站（https://sources.news/p/marc-benioff-ai-boom-saaspocalypse）全文逐字稿位于 Substack 付费订阅墙后；当前已抓取原站免费亮点全文并结合公开播客章节索引（含 00:41:28 TIME 段落）交叉核验 [线索](https://www.youtube.com/shorts/yxndxNh5Rek)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 - `not_disclosed`：Marc Benioff 未披露 TIME 杂志每日 AI 代理读取次数与人类独立访客的精确绝对值、代理读取广告的 CPM 计费标准或广告主 ROI 归因，亦未披露 Salesforce 所持 Anthropic 股权在最新一轮下的账面公允价值 [线索](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 
+- [《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)：已确认 origin\_url 即为 Sources 官网一手访谈发布页（2026年12月10日刊出，含 1小时02分50秒视频播客与导读通讯）。因正文与完整音视频设有免费订阅登录墙，本工作台通过公开导语、Apple Podcasts 节目摘要、同日完整访谈要点复盘及 Bloomberg、TechCrunch、Engadget、Android Authority 同期报道完成交叉核验，并特别核实作者 Alex Heath 所在机构 Sound Ventures 为 Instinct 投资方的利益关联，以及 Meta 自 12月14日起在多数国家限制 WhatsApp 接入的渠道背景。
 - [《Can another AI startup repeat Anthropic’s rise?》](../../blogs/Can%20another%20AI%20startup%20repeat%20Anthropic%E2%80%99s%20rise_.md)：已穿透 YouTube Short (8o2k23FXeVQ) 对应《Sources》母节目官网完整逐字稿（sources.news/p/sequoia-alfred-lin-ai-investing，2026-12-04），完整核实 00:12:13–00:17:44 与 00:54:22–01:00:59 原话并联动库内 Anthropic S-1/A 财务数据进行边界核查；YouTube Short 原页面受反爬认证拦截无法直接拉取切片字幕，保留 unavailable 缺口。
 - [《Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”》](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)：已穿透 YouTube Short (5yCDe6W4dPo) 对应母节目《Tobi Lütke on the AI agent revolution and future of Shopify》（sources.news，2026-10-28），经官方 96,737 字符 Substack VTT 逐字稿核实 Lütke 对 Mark Zuckerberg 创始人治权、Llama 开源规范、Meta 70,000 人规模对比、2% 美国家庭 AI 付费率及 Shopify 内部 Reflexive AI 与 Dell GB300 本地化部署细节，并与库内既有同源拆解完成交叉区隔。
 - [《Sequoia’s Alfred Lin on the possibility of \$30 trillion companies》](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md)：已穿透 YouTube Short (g64ujmUW7PM) 对应母节目《Sequoia’s Alfred Lin on the state of AI investing》（sources.news，2026-12-04），取回官方页面笔记与 1h09m41s 完整 Substack VTT 逐字稿，核实 Alfred Lin 对未来十年 \$30T–\$60T 公司标尺、OpenAI/Anthropic 双押注决策、Sequoia of Tomorrow 精简与关停 London/Scouts 计划、Jensen Huang 复任请愿及 Noam Brown 扑克策略类比。

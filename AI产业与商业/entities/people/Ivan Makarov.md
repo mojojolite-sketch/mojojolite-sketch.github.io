@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Andreessen Horowitz (a16z) · 任职 / 隶属 · Partner, Portfolio Finance（rule_verified/verified）
+- → [Andreessen Horowitz (a16z)](../../../AI%E5%8C%BB%E8%8D%AF/entities/people/Andreessen%20Horowitz%20%28a16z%29.md) · 任职 / 隶属 · Partner, Portfolio Finance（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -1,0 +1,1114 @@
+{
+  "date": "2026-12-11",
+  "weekday": "周五",
+  "generated_at": "2026-12-11T01:58:55+00:00",
+  "headline": "AI医药 · AI应用与开发工具 · 具身智能 · 宏观与金融 · Longevity · AI训练与数据 · AI产业与商业 · 分布式计算（1 篇主动收录 · 9 篇信源推荐：Valkai、Andreessen Horowitz (a16z)、Bending Spoons Investor Relations、AJCN (Carter et al.) · Nick Norwitz (N=1)）",
+  "counts": {
+    "discovered_total": 10,
+    "approved_updates": 9,
+    "direct_updates": 1,
+    "total_updates": 10,
+    "pending_tg": 0,
+    "skipped_tg": 1,
+    "approved_sources": 144,
+    "probation_sources": 63,
+    "recommended_sources": 6,
+    "open_questions": 246,
+    "casualties_30d": 1,
+    "casualties_total": 7
+  },
+  "direct_signals": [
+    {
+      "id": "direct:a715d227cf",
+      "origin_group": "direct",
+      "sector": "AI医药",
+      "title": "红杉资本、a16z、Index 抢着投，Valkai 估值 15 亿美元：AI 找到新药之后，谁来让它更快上市？",
+      "source": "Valkai",
+      "origin_url": "https://www.valkai.com/",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+      "takeaway": "本工作台推断，Valkai 获得 15 亿美元估值与顶级风投连续加注，标志着 AI 制药的资本叙事正从“分子生成与靶点发现”向“临床开发、证据整理与监管申报运营底座”扩散；在药企数据高度孤岛化且专利保护期倒计时直接决定净现值的约束下，能够无缝嵌入现有系统、提供逐行溯源与审计日志且打通跨部门上下文的垂直 Agent 平台具备极强的单客户扩展空间，但其 15 亿美元估值能否站稳，最终取决于企业级部署在严苛质量与合规门禁下可复现的周期缩短证据…",
+      "action_label": "主动收录 · Site 导读",
+      "triage_score": null,
+      "discovered_at": "2026-12-11T09:32:01+08:00"
+    }
+  ],
+  "top_signals": [
+    {
+      "id": "d0256",
+      "origin_group": "radar",
+      "sector": "AI应用与开发工具",
+      "title": "Uncovering Hidden Giants in the Industrial Stack",
+      "source": "Andreessen Horowitz (a16z)",
+      "origin_url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "据 a16z 团队（David Haber、Fabrizio Serafini、Julian Marx）判断，连续流程制造软件栈已被 Emerson、ABB、Honeywell、AVEVA/Schneider Electric 等「隐形巨头」通过长期并购高度锁定且具备极高转换成本，但巨头间互不兼容的跨厂商割据状态与稳态监控定位…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.94
+    },
+    {
+      "id": "d0257",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "Investing in World Mechanics",
+      "source": "Andreessen Horowitz (a16z)",
+      "origin_url": "https://www.a16z.news/p/investing-in-world-mechanics",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20World%20Mechanics.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "（源自 a16z 投资团队并经本工作台结构化核查）随着物理 AI 从演示阶段迈向高安全责任场景，单纯依靠端到端预测准确率与黑盒仿真无法排除虚假视觉关联带来的部署风险，内部表征可解释性正从学术研究转向物理模型研发与采购审计的基础设施层；不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.9
+    },
+    {
+      "id": "d0260",
+      "origin_group": "radar",
+      "sector": "宏观与金融",
+      "title": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing)",
+      "source": "Bending Spoons Investor Relations",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm",
+      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.88
+    },
+    {
+      "id": "d0261",
+      "origin_group": "radar",
+      "sector": "Longevity",
+      "title": "Egg Experiment Reveals Eating Eggs Lowers LDL Cholesterol!",
+      "source": "AJCN (Carter et al.) · Nick Norwitz (N=1)",
+      "origin_url": "https://pubmed.ncbi.nlm.nih.gov/40339906/",
+      "blog_rel_url": "../Longevity/index.html#blog=Egg%20Experiment%20Reveals%20Eating%20Eggs%20Lowers%20LDL%20Cholesterol%21.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "膳食胆固醇已失去作为普通人群心血管风险核心驱动因子的实证支撑，营养干预的主靶点应明确锁定为彻底剔除工业反式脂肪、控制饱和脂肪供能比例以及压低精制碳水化合物。在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.88
+    },
+    {
+      "id": "d0262",
+      "origin_group": "radar",
+      "sector": "AI训练与数据",
+      "title": "Data Scaling Laws for End-to-End Autonomous Driving",
+      "source": "NVIDIA Research",
+      "origin_url": "https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容量扩展（如 ResNet-50 节省 63% 数据）与高价值复杂动作（变道/转弯）的定向采集；另一方面…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.87
+    },
+    {
+      "id": "d0263",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "T2-z: Test-Time Optimization of Environment Latents for Robotic World Models",
+      "source": "arXiv",
+      "origin_url": "https://arxiv.org/abs/2610.22364v1",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=T2-z_%20Test-Time%20Optimization%20of%20Environment%20Latents%20for%20Robotic%20World%20Models.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级 LoRA/TTT 微调更具交互效率与物理表征保真度，但其 18.09 秒单轨迹适应延迟与随机动作探测前置条件决定了该路径目前更适合低频高层规划推演，距离工业高频闭环控制仍有工程距离",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.82
+    },
+    {
+      "id": "d0264",
+      "origin_group": "radar",
+      "sector": "AI训练与数据",
+      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "source": "arXiv",
+      "origin_url": "https://arxiv.org/abs/2612.01503v1",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md",
+      "has_blog": true,
+      "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+      "takeaway": "（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.81
+    },
+    {
+      "id": "d0258",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "Instinct’s Noah Shinn on releasing an app and partnering with Google",
+      "source": "Sources (Alex Heath)",
+      "origin_url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs",
+      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.67
+    },
+    {
+      "id": "d0265",
+      "origin_group": "radar",
+      "sector": "分布式计算",
+      "title": "Apple's iPhone 18 and iPhone 18e tipped to share A20 chip and 9 GB of RAM",
+      "source": "Ming-Chi Kuo (郭明錤) · 定焦数码",
+      "origin_url": "https://x.com/mingchikuo/status/2070545159620809003",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Apple%27s%20iPhone%2018%20and%20iPhone%2018e%20tipped%20to%20share%20A20%20chip%20and%209%20GB%20of%20RAM.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5 GB x 6 die）非对称内存，本质上是用最低边际 BOM 增量（+1 GB）守住 iOS 27 基础端侧 Apple Intelligence 的体验底线…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.65
+    }
+  ],
+  "pending_cards": [],
+  "quant_observations": [
+    {
+      "sector": "AI医药",
+      "source": "Valkai",
+      "metric_text": "本工作台推断，Valkai 获得 15 亿美元估值与顶级风投连续加注，标志着 AI 制药的资本叙事正从“分子生成与靶点发现”向“临床开发、证据整理与监管申报运营底座”扩散",
+      "url": "https://www.valkai.com/"
+    },
+    {
+      "sector": "AI医药",
+      "source": "Valkai",
+      "metric_text": "在药企数据高度孤岛化且专利保护期倒计时直接决定净现值的约束下，能够无缝嵌入现有系统、提供逐行溯源与审计日志且打通跨部门上下文的垂直 Agent 平台具备极强的单客户扩展空间，但其 15 亿美元估值能否站稳，最终取决于企业级部署在严苛质量与合规门禁下可复现的…",
+      "url": "https://www.valkai.com/"
+    },
+    {
+      "sector": "具身智能",
+      "source": "The a16z Show (a16z Podcast)",
+      "metric_text": "不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证",
+      "url": "https://www.a16z.news/p/investing-in-world-mechanics"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Bending Spoons Investor Relations",
+      "metric_text": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消…",
+      "url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Bending Spoons Investor Relations",
+      "metric_text": "但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
+      "url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm"
+    },
+    {
+      "sector": "Longevity",
+      "source": "The People's Pharmacy",
+      "metric_text": "在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）",
+      "url": "https://www.peoplespharmacy.com/articles/egg-experiment-med-student-eats-720-eggs-in-30-days-and-lowers-ldl-cholesterol"
+    },
+    {
+      "sector": "AI训练与数据",
+      "source": "NVIDIA",
+      "metric_text": "本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容…",
+      "url": "https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving"
+    },
+    {
+      "sector": "具身智能",
+      "source": "Yunfan Jiang",
+      "metric_text": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级…",
+      "url": "https://arxiv.org/abs/2610.22364v1"
+    },
+    {
+      "sector": "AI训练与数据",
+      "source": "Roei Herzig",
+      "metric_text": "（本工作台研判）DC-Bench…",
+      "url": "https://arxiv.org/abs/2612.01503v1"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "Sources (Alex Heath)",
+      "metric_text": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每…",
+      "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "Sources (Alex Heath)",
+      "metric_text": "但该 100亿美元估值叙事的长期兑现…",
+      "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
+      "metric_text": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5…",
+      "url": "https://macdailynews.com/2026/12/01/apples-iphone-18-and-iphone-18e-tipped-to-share-a20-chip-and-9-gb-of-ram/"
+    }
+  ],
+  "sector_increments": {
+    "具身智能": [
+      {
+        "id": "d0257",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "Investing in World Mechanics",
+        "source": "Andreessen Horowitz (a16z)",
+        "origin_url": "https://www.a16z.news/p/investing-in-world-mechanics",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20World%20Mechanics.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "（源自 a16z 投资团队并经本工作台结构化核查）随着物理 AI 从演示阶段迈向高安全责任场景，单纯依靠端到端预测准确率与黑盒仿真无法排除虚假视觉关联带来的部署风险，内部表征可解释性正从学术研究转向物理模型研发与采购审计的基础设施层；不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.9
+      },
+      {
+        "id": "d0263",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "T2-z: Test-Time Optimization of Environment Latents for Robotic World Models",
+        "source": "arXiv",
+        "origin_url": "https://arxiv.org/abs/2610.22364v1",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=T2-z_%20Test-Time%20Optimization%20of%20Environment%20Latents%20for%20Robotic%20World%20Models.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级 LoRA/TTT 微调更具交互效率与物理表征保真度，但其 18.09 秒单轨迹适应延迟与随机动作探测前置条件决定了该路径目前更适合低频高层规划推演，距离工业高频闭环控制仍有工程距离",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.82
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "d0256",
+        "origin_group": "radar",
+        "sector": "AI应用与开发工具",
+        "title": "Uncovering Hidden Giants in the Industrial Stack",
+        "source": "Andreessen Horowitz (a16z)",
+        "origin_url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "据 a16z 团队（David Haber、Fabrizio Serafini、Julian Marx）判断，连续流程制造软件栈已被 Emerson、ABB、Honeywell、AVEVA/Schneider Electric 等「隐形巨头」通过长期并购高度锁定且具备极高转换成本，但巨头间互不兼容的跨厂商割据状态与稳态监控定位…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.94
+      }
+    ],
+    "分布式计算": [
+      {
+        "id": "d0265",
+        "origin_group": "radar",
+        "sector": "分布式计算",
+        "title": "Apple's iPhone 18 and iPhone 18e tipped to share A20 chip and 9 GB of RAM",
+        "source": "Ming-Chi Kuo (郭明錤) · 定焦数码",
+        "origin_url": "https://x.com/mingchikuo/status/2070545159620809003",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Apple%27s%20iPhone%2018%20and%20iPhone%2018e%20tipped%20to%20share%20A20%20chip%20and%209%20GB%20of%20RAM.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5 GB x 6 die）非对称内存，本质上是用最低边际 BOM 增量（+1 GB）守住 iOS 27 基础端侧 Apple Intelligence 的体验底线…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.65
+      }
+    ],
+    "AI训练与数据": [
+      {
+        "id": "d0262",
+        "origin_group": "radar",
+        "sector": "AI训练与数据",
+        "title": "Data Scaling Laws for End-to-End Autonomous Driving",
+        "source": "NVIDIA Research",
+        "origin_url": "https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Data%20Scaling%20Laws%20for%20End-to-End%20Autonomous%20Driving.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容量扩展（如 ResNet-50 节省 63% 数据）与高价值复杂动作（变道/转弯）的定向采集；另一方面…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.87
+      },
+      {
+        "id": "d0264",
+        "origin_group": "radar",
+        "sector": "AI训练与数据",
+        "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+        "source": "arXiv",
+        "origin_url": "https://arxiv.org/abs/2612.01503v1",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md",
+        "has_blog": true,
+        "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
+        "takeaway": "（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.81
+      }
+    ],
+    "AI产业与商业": [
+      {
+        "id": "d0258",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "Instinct’s Noah Shinn on releasing an app and partnering with Google",
+        "source": "Sources (Alex Heath)",
+        "origin_url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs",
+        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.67
+      }
+    ],
+    "宏观与金融": [
+      {
+        "id": "d0260",
+        "origin_group": "radar",
+        "sector": "宏观与金融",
+        "title": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing)",
+        "source": "Bending Spoons Investor Relations",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm",
+        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.88
+      }
+    ],
+    "AI医药": [
+      {
+        "id": "direct:a715d227cf",
+        "origin_group": "direct",
+        "sector": "AI医药",
+        "title": "红杉资本、a16z、Index 抢着投，Valkai 估值 15 亿美元：AI 找到新药之后，谁来让它更快上市？",
+        "source": "Valkai",
+        "origin_url": "https://www.valkai.com/",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
+        "takeaway": "本工作台推断，Valkai 获得 15 亿美元估值与顶级风投连续加注，标志着 AI 制药的资本叙事正从“分子生成与靶点发现”向“临床开发、证据整理与监管申报运营底座”扩散；在药企数据高度孤岛化且专利保护期倒计时直接决定净现值的约束下，能够无缝嵌入现有系统、提供逐行溯源与审计日志且打通跨部门上下文的垂直 Agent 平台具备极强的单客户扩展空间，但其 15 亿美元估值能否站稳，最终取决于企业级部署在严苛质量与合规门禁下可复现的周期缩短证据…",
+        "action_label": "主动收录 · Site 导读",
+        "triage_score": null,
+        "discovered_at": "2026-12-11T09:32:01+08:00"
+      }
+    ],
+    "Longevity": [
+      {
+        "id": "d0261",
+        "origin_group": "radar",
+        "sector": "Longevity",
+        "title": "Egg Experiment Reveals Eating Eggs Lowers LDL Cholesterol!",
+        "source": "AJCN (Carter et al.) · Nick Norwitz (N=1)",
+        "origin_url": "https://pubmed.ncbi.nlm.nih.gov/40339906/",
+        "blog_rel_url": "../Longevity/index.html#blog=Egg%20Experiment%20Reveals%20Eating%20Eggs%20Lowers%20LDL%20Cholesterol%21.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "膳食胆固醇已失去作为普通人群心血管风险核心驱动因子的实证支撑，营养干预的主靶点应明确锁定为彻底剔除工业反式脂肪、控制饱和脂肪供能比例以及压低精制碳水化合物。在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.88
+      }
+    ]
+  },
+  "source_recommendations": [
+    {
+      "entity_ref": "digest-publisher-b0dcc20744db44cb4a834e78",
+      "source_id": "src-digest-publisher-b0dcc20744db44cb4a834e78",
+      "name": "Yunfan Jiang",
+      "entity_kind": "个人",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "arXiv [Jiang, Yunfan]",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Yunfan",
+          "type": "arxiv_author"
+        }
+      ],
+      "channel_tier": "作者检索",
+      "channel_score": 0.55,
+      "primary_url": "https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Yunfan",
+      "provenance_path": "Yunfan Jiang ─引用→ NVIDIA GEAR Lab",
+      "hub_hit": "",
+      "fresh_exposed": true,
+      "top_work": {
+        "title": "RoboTTT: Context Scaling for Robot Policies — 8,000-Timestep Test-Ti",
+        "url": "https://arxiv.org/abs/2607.15275",
+        "principles_str": "1.3/1.8/0.0"
+      },
+      "rec_score": 0.8103,
+      "graph_prior": 0.85,
+      "best_posterior": 0.76,
+      "n_items": 6,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.76",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-3ad87811a4d86a2ab0357f32",
+      "source_id": "src-digest-publisher-3ad87811a4d86a2ab0357f32",
+      "name": "Linxi Fan",
+      "entity_kind": "个人",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "X @DrJimFan",
+          "url": "https://x.com/DrJimFan",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/DrJimFan",
+      "provenance_path": "Linxi Fan ─引用→ NVIDIA GEAR Lab",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+        "url": "https://research.nvidia.com/labs/lpr/vflash/",
+        "principles_str": "1.2/1.4/1.3"
+      },
+      "rec_score": 0.7864,
+      "graph_prior": 0.85,
+      "best_posterior": 0.67,
+      "n_items": 8,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.67",
+      "entity_edge_count": 6,
+      "entity_edge_neighbors": 6,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "entity-person-marco-pavone",
+      "source_id": "src-entity-person-marco-pavone",
+      "name": "Marco Pavone",
+      "entity_kind": "个人",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "AI产业与商业",
+      "channels": [
+        {
+          "label": "官网 (research.nvidia.com)",
+          "url": "https://research.nvidia.com/person/marco-pavone",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "官网跟踪",
+      "channel_score": 0.7,
+      "primary_url": "https://research.nvidia.com/person/marco-pavone",
+      "provenance_path": "Marco Pavone ─任职→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": null,
+      "rec_score": 0.73,
+      "graph_prior": 0.85,
+      "best_posterior": 0.85,
+      "n_items": 0,
+      "incentive_flags": [],
+      "suggested_action": "建议继续验证/转正",
+      "suggested_code": "pn",
+      "why_reason": "收缩品味 0.00 偏低",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-402b3c74b76212235bffcd36",
+      "source_id": "src-digest-publisher-402b3c74b76212235bffcd36",
+      "name": "AMD",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "官网 (amd.com)",
+          "url": "https://www.amd.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (ir.amd.com)",
+          "url": "https://ir.amd.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (worldlabs.ai)",
+          "url": "https://www.worldlabs.ai/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "官网跟踪",
+      "channel_score": 0.7,
+      "primary_url": "https://www.amd.com/",
+      "provenance_path": "AMD ─合著/同一主体→ AMD ─投资→ Anthropic, PBC ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch",
+        "url": "https://conductor.build/",
+        "principles_str": "1.7/0.9/1.1"
+      },
+      "rec_score": 0.5457,
+      "graph_prior": 0.6,
+      "best_posterior": 0.6,
+      "n_items": 8,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "有利益标注，默认试用期由结果说话",
+      "entity_edge_count": 16,
+      "entity_edge_neighbors": 16,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "competes_with",
+        "founded",
+        "invested_in",
+        "produces",
+        "supplies",
+        "uses_artifact"
+      ]
+    },
+    {
+      "entity_ref": "account-youtube-dwarkesh",
+      "source_id": "src-account-youtube-dwarkesh",
+      "name": "Dwarkesh Podcast · YouTube频道",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "YouTube @DwarkeshPatel",
+          "url": "https://www.youtube.com/@DwarkeshPatel",
+          "type": "youtube_rss"
+        },
+        {
+          "label": "Substack RSS",
+          "url": "https://substack.com/@dwarkesh",
+          "type": "rss"
+        },
+        {
+          "label": "X @dwarkesh_sp",
+          "url": "https://twitter.com/dwarkesh_sp",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.youtube.com/@DwarkeshPatel",
+      "provenance_path": "Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato",
+        "url": "https://x.com/elonmusk/status/2013676764099199156",
+        "principles_str": "1.8/1.4/0.7"
+      },
+      "rec_score": 0.5273,
+      "graph_prior": 0.43,
+      "best_posterior": 0.53,
+      "n_items": 22,
+      "incentive_flags": [],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "收缩品味 0.53，样本少",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "partners_with"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-d4d07700eb2d869306643fab",
+      "source_id": "src-digest-publisher-d4d07700eb2d869306643fab",
+      "name": "Xingang Guo",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI训练与数据",
+      "channels": [
+        {
+          "label": "GitHub @xingang2",
+          "url": "https://github.com/xingang2",
+          "type": "github_release"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/xingang2",
+      "provenance_path": "Xingang Guo ─同一主体→ Xingang Guo ─任职→ Scale AI Labs ─合著/同一主体/引用→ Scale AI Labs",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp",
+        "url": "https://arxiv.org/abs/2610.08966",
+        "principles_str": "1.3/1.5/0.0"
+      },
+      "rec_score": 0.5169,
+      "graph_prior": 0.43,
+      "best_posterior": 0.49,
+      "n_items": 1,
+      "incentive_flags": [],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "收缩品味 0.49，样本少",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    }
+  ],
+  "source_rec_formula": "0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge >= 3 · 同主体去重 + 赛道均衡）",
+  "low_snr_alerts": [
+    {
+      "entity_ref": "account-youtube-hailunzihellen",
+      "source_id": "src-account-youtube-hailunzihellen",
+      "name": "海伦子Hellen · YouTube频道",
+      "status": "approved",
+      "hits_30d": 0,
+      "skips_30d": 54,
+      "empirical_snr": 0.018
+    }
+  ],
+  "bubble_watch": {
+    "total_cases": 7,
+    "cases_last_30d": 1,
+    "cases_last_90d": 2,
+    "total_funding_burned_usd": 3195200000.0,
+    "total_funding_burned_label": "$3.2B",
+    "recent_30d_funding_usd": 25200000.0,
+    "recent_30d_funding_label": "$25.2M",
+    "cases": [
+      {
+        "id": "rocket_2026_11",
+        "company": "Rocket (Rocket.new / DhiWise)",
+        "sector": "AI应用与开发工具",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2026-11-29",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "约 $60M 实收估值（曾按 $500M 洽谈 B 轮）",
+        "total_funding_usd": 25200000.0,
+        "total_funding_label": "$25.2M",
+        "lead_investors": [
+          "Salesforce Ventures",
+          "Accel",
+          "Together Fund"
+        ],
+        "exit_outcome": "2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服",
+        "failure_mechanism": "冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）",
+        "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "blog_id": "055e1c2aaa4c0f9e9694374d6a3ea9557041b6d431a9852e1d1d2cb410669f93",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md"
+      },
+      {
+        "id": "character_ai_2026_10",
+        "company": "Character.AI",
+        "sector": "AI产业与商业",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2026-10-13",
+        "peak_valuation_usd": 2700000000.0,
+        "peak_valuation_label": "$2.7B（2024 Google 交易口径；2022 独角兽）",
+        "total_funding_usd": 150000000.0,
+        "total_funding_label": "$150M+ 股权融资",
+        "lead_investors": [],
+        "exit_outcome": "2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney",
+        "failure_mechanism": "核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压",
+        "primary_url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "builder_ai_2025_05",
+        "company": "Builder.ai (Engineer.ai)",
+        "sector": "AI应用与开发工具",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2025-05-20",
+        "peak_valuation_usd": 1500000000.0,
+        "peak_valuation_label": "逾 $1B（约 $1.5B）",
+        "total_funding_usd": 450000000.0,
+        "total_funding_label": "逾 $450M",
+        "lead_investors": [
+          "Qatar Investment Authority",
+          "Microsoft",
+          "Insight Partners"
+        ],
+        "exit_outcome": "2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零",
+        "failure_mechanism": "多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付",
+        "primary_url": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "humane_2025_02",
+        "company": "Humane",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2025-02-18",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "未公开披露",
+        "total_funding_usd": 230000000.0,
+        "total_funding_label": "逾 $230M",
+        "lead_investors": [
+          "Sam Altman",
+          "Tiger Global",
+          "SoftBank"
+        ],
+        "exit_outcome": "2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服",
+        "failure_mechanism": "无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半",
+        "primary_url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "forward_health_2024_11",
+        "company": "Forward (Forward Health)",
+        "sector": "AI医药",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2024-11-13",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "$1B",
+        "total_funding_usd": 400000000.0,
+        "total_funding_label": "逾 $400M（报道口径约 $657M）",
+        "lead_investors": [
+          "Khosla Ventures",
+          "Founders Fund",
+          "SoftBank"
+        ],
+        "exit_outcome": "2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人",
+        "failure_mechanism": "脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本",
+        "primary_url": "https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "adept_ai_2024_06",
+        "company": "Adept AI",
+        "sector": "AI应用与开发工具",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-06-28",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "约 $1B",
+        "total_funding_usd": 415000000.0,
+        "total_funding_label": "逾 $415M",
+        "lead_investors": [
+          "NVIDIA",
+          "Microsoft",
+          "Atlassian",
+          "Workday"
+        ],
+        "exit_outcome": "2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型",
+        "failure_mechanism": "同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛",
+        "primary_url": "https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "inflection_ai_2024_03",
+        "company": "Inflection AI",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-03-21",
+        "peak_valuation_usd": 4000000000.0,
+        "peak_valuation_label": "约 $4B",
+        "total_funding_usd": 1525000000.0,
+        "total_funding_label": "约 $1.525B",
+        "lead_investors": [
+          "Microsoft",
+          "Reid Hoffman",
+          "Greylock"
+        ],
+        "exit_outcome": "2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室",
+        "failure_mechanism": "面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金",
+        "primary_url": "https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      }
+    ]
+  },
+  "health": {
+    "active_sources": 207,
+    "healthy": 163,
+    "failing": 12,
+    "unchecked": 32,
+    "failing_list": [
+      {
+        "source_id": "src-digest-publisher-350bf020b3671ac159d15bdb",
+        "name": "Siemens",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 27,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f1179d2ba56d960557974221",
+        "name": "Lawrence Berkeley National Laboratory",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 12,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4157a09baf5cc55ea9a8684",
+        "name": "Yoko Li",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 12,
+        "hits_30d": 2
+      },
+      {
+        "source_id": "src-entity-company-siemens",
+        "name": "Siemens AG",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-x-sssjeffpu",
+        "name": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-02T00:42:12+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 7
+      },
+      {
+        "source_id": "src-veolia",
+        "name": "Veolia Environnement S.A. (EPA: VIE)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-17T05:28:42+00:00",
+        "consecutive_failures": 10,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-source-58a2ce1b50d12822cd129c5a",
+        "name": "SEC 10-Q Filings (Vertiv / Modine / nVent)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 12,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cfacb57643f589f8d29f8085",
+        "name": "Tola Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-09T00:48:15+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-7aa1e856b7cbdffff912f205",
+        "name": "Deepu Talla",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 10,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-ankur-handa",
+        "name": "Ankur Handa",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 10,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-dieter-fox",
+        "name": "Dieter Fox",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 10,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 10,
+        "hits_30d": null
+      }
+    ],
+    "healthy_sample": [
+      {
+        "source_id": "src-account-youtube-a16z",
+        "name": "a16z · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:41:54+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 1
+      },
+      {
+        "source_id": "src-account-youtube-hailunzihellen",
+        "name": "海伦子Hellen · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:41:54+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-airship-ai",
+        "name": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-11T00:41:58+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-akamai",
+        "name": "Akamai Technologies, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-11T00:42:00+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-anthropic",
+        "name": "Anthropic, PBC",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-11T00:42:14+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 34
+      },
+      {
+        "source_id": "src-digest-publisher-0119e3c0582045cad3b4a0e1",
+        "name": "Maxinsights",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:42:21+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 14
+      },
+      {
+        "source_id": "src-digest-publisher-04d39e8bd5d50dd5367f9de9",
+        "name": "OpenAI",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:42:36+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 39
+      },
+      {
+        "source_id": "src-digest-publisher-0e331aeed9369ce29fe2c231",
+        "name": "Yuefan Wang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:42:38+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-11ab626d68d50461e40c8045",
+        "name": "Scale AI Labs",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:42:44+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 21
+      },
+      {
+        "source_id": "src-digest-publisher-2117f23fb1458a432298746f",
+        "name": "Railway",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:42:56+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2adea3662600b0664f737c5f",
+        "name": "General Intuition",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:43:03+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2b3bfddb6ab82a83142c031d",
+        "name": "Zhiding Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:43:03+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-3cf11b73405ca65371f6f47c",
+        "name": "中科星图",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-11T00:43:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-3ebb2f29af869bcb006daec0",
+        "name": "Modular",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:43:35+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 25
+      },
+      {
+        "source_id": "src-digest-publisher-41a4277f72420d8601ffbc0b",
+        "name": "Spark Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-11T00:43:38+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      }
+    ]
+  }
+}

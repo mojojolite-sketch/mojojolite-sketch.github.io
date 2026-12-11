@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | Instinct’s Noah Shinn on releasing an app and part… | Sources (Alex Heath) | 1 | 有来源缺口 | [查看导读](Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md) |
 | 2026-12-09 | 这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了 | QbitAI · MEET2027 智能未来大会组委会 | 2 | 有来源缺口 | [查看导读](%E8%BF%99%EF%BC%8C%E5%B0%B1%E6%98%AF2026%E4%B8%AD%E5%9B%BDAI%E7%9A%84%E9%A3%8E%E5%90%91%E6%A0%87%EF%BC%81%E6%9C%80%E5%80%BC%E5%BE%97%E5%85%B3%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E3%80%81%E4%BA%A7%E5%93%81%E3%80%81%E4%BA%BA%E7%89%A9%E5%92%8C%E6%96%B9%E6%A1%88%EF%BC%8C%E9%83%BD%E5%9C%A8%E8%BF%99%E9%87%8C%E4%BA%86.md) |
 | 2026-12-09 | 信息量巨大，OpenRouter年度报告 | OpenRouter · State of AI 2026 | 1 | 有来源缺口 | [查看导读](%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md) |
 | 2026-12-09 | Whose Revenue Is It? Tokens, Credits and Revenue R… | a16z News (Ivan Makarov & David Borecky) | 2 | 有来源缺口 | [查看导读](Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md) |

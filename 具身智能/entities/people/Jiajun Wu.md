@@ -13,7 +13,12 @@
 - 代表工作：长期与李飞飞、Ruohan Zhang 合作推动 BEHAVIOR 基准、物理仿真与真机交互式模仿学习，担任 I3L（arXiv:2610.17748）共同指导教授。
 <!-- curated-profile:end -->
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- → [Stanford University](../labs/Stanford%20University.md) · 任职 / 隶属（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation](../../blogs/I3L_%20Iterative%20Interactive%20Imitation%20Learning%20for%20Whole-Body%20Mobile%20Manipulation.md)
 
@@ -31,7 +36,7 @@
   > Equal advising. Correspondence: Wensi Ai (wsai@stanford.edu). — 原文提取
 
 
-## 2. 核心研究问题与待核查争议（Questions & Open Debates）
+## 3. 核心研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

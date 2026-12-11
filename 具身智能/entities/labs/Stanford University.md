@@ -16,12 +16,15 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Stanford CS146S](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/Stanford%20CS146S.md) · 任职 / 隶属（decision1_verified/verified）
+- ← [Marco Pavone](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Marco%20Pavone.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Yunfan Jiang](../people/Yunfan%20Jiang.md) · 任职 / 隶属 · PhD student (SVL)（rule_verified/verified）
 - ← [Goodfire AI](../companies/Goodfire%20AI.md) · 联合发表 VLA 神经几何与因果干预研究 [2026-10-16..至今]（rule_verified/verified）
+- ← Yejin Choi · 任职 / 隶属（rule_verified/verified）
 - → [Amazon FAR](../labs/Amazon%20FAR.md) · 合作 / 联合研发 · FPO++（rule_verified/verified）
 - ← [Shuran Song](../people/Shuran%20Song.md) · 任职 / 隶属 · Associate Professor（rule_verified/verified）
 - ← [Karen Liu](../people/Karen%20Liu.md) · 任职 / 隶属 · Professor of Computer Science, Director of The Movement Lab（rule_verified/verified）
 - ← [Yanjie Ze](../people/Yanjie%20Ze.md) · 任职 / 隶属 · Ph.D. student（rule_verified/verified）
+- ← Leonidas Guibas · 任职 / 隶属（rule_verified/verified）
 - ← [Mengdi Xu](../people/Mengdi%20Xu.md) · 任职 / 隶属 · Postdoctoral Researcher (SVL)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Ronak Malde](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ronak%20Malde.md) · 任职 / 隶属 · MS Computer Science（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Suhas Kotha · 任职 / 隶属 · Researcher（rule_verified/verified）
@@ -42,6 +45,8 @@
 - ← [Joao Pedro Araujo](../people/Joao%20Pedro%20Araujo.md) · 任职 / 隶属 · PhD, The Movement Lab（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Wensi Ai](../people/Wensi%20Ai.md) · 任职 / 隶属 · Co-first Author / Correspondence（rule_verified/verified）
 - ← Suneel Belkhale · 任职 / 隶属（rule_verified/verified）
+- ← Yining Hong · 任职 / 隶属（rule_verified/verified）
+- ← [Jiajun Wu](../people/Jiajun%20Wu.md) · 任职 / 隶属（rule_verified/verified）
 - → [Jane Street](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Jane%20Street.md) · 合作 / 联合研发 · Rewriting Scaling Laws (arXiv:2610.31867)（rule_verified/verified）
 - ← [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - ← [Scale AI Labs](../companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）

@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | 红杉资本、a16z、Index 抢着投，Valkai 估值 15 亿美元：AI 找到新药之后，谁来让… | Valkai | 2 | 已整理 | [查看导读](%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md) |
 | 2026-11-30 | 不做药的腾讯做出了比司美格鲁肽更强的多肽，为什么值得每一个AIDD从业者反思？ | Nature · Tencent AI for Life Sciences Lab (ORIDTP) | 3 | 有来源缺口 | [查看导读](%E4%B8%8D%E5%81%9A%E8%8D%AF%E7%9A%84%E8%85%BE%E8%AE%AF%E5%81%9A%E5%87%BA%E4%BA%86%E6%AF%94%E5%8F%B8%E7%BE%8E%E6%A0%BC%E9%B2%81%E8%82%BD%E6%9B%B4%E5%BC%BA%E7%9A%84%E5%A4%9A%E8%82%BD%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%80%BC%E5%BE%97%E6%AF%8F%E4%B8%80%E4%B8%AAAIDD%E4%BB%8E%E4%B8%9A%E8%80%85%E5%8F%8D%E6%80%9D%EF%BC%9F.md) |
 | 2026-11-26 | 「insitro造数据工厂」全基因组筛选52人周压到4人周，试剂砍到5万美元 | insitro · Deep Phenotype (Daphne Koller) & Nature Communications | 7 | 有来源缺口 | [查看导读](%E3%80%8Cinsitro%E9%80%A0%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%8E%82%E3%80%8D%E5%85%A8%E5%9F%BA%E5%9B%A0%E7%BB%84%E7%AD%9B%E9%80%8952%E4%BA%BA%E5%91%A8%E5%8E%8B%E5%88%B04%E4%BA%BA%E5%91%A8%EF%BC%8C%E8%AF%95%E5%89%82%E7%A0%8D%E5%88%B05%E4%B8%87%E7%BE%8E%E5%85%83.md) |
 | 2026-11-23 | Why OpenAI Acquired a Biotech Startup | The a16z Show (a16z Podcast) · OpenAI & Orchestra Bio | 6 | 有来源缺口 | [查看导读](Why%20OpenAI%20Acquired%20a%20Biotech%20Startup.md) |
