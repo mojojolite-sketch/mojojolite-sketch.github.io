@@ -14,10 +14,16 @@
   };
   syncThemeBtns(root.dataset.theme);
 
+  const THEME_ORDER = ['pine', 'cobalt', 'slate', 'leuchtturm'];
   document.addEventListener('click', ev => {
     const btn = ev.target.closest('.theme-switcher [data-set-theme]');
     if (!btn) return;
-    const t = btn.getAttribute('data-set-theme') || 'pine';
+    const cur = root.dataset.theme || 'pine';
+    let t = btn.getAttribute('data-set-theme') || 'pine';
+    if (btn.getAttribute('aria-pressed') === 'true') {
+      const idx = THEME_ORDER.indexOf(cur);
+      t = THEME_ORDER[(idx + 1) % THEME_ORDER.length];
+    }
     root.dataset.theme = t;
     try { localStorage.setItem('rw-theme', t); } catch {}
     syncThemeBtns(t);
@@ -30,7 +36,7 @@
   const tocList = document.getElementById('ts-toc-list');
   const contentEl = document.querySelector('.md-render');
   if (tocList && contentEl) {
-    const headings = Array.from(contentEl.querySelectorAll('h2, h3'));
+    const headings = Array.from(contentEl.querySelectorAll('h2'));
     tocList.innerHTML = headings.map((h, idx) => {
       if (!h.id) h.id = 'ts-sec-' + idx;
       const isH3 = h.tagName.toLowerCase() === 'h3';

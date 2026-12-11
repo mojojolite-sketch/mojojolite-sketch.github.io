@@ -970,7 +970,6 @@ function openEntityModal(entityRef, updateHash = true) {
       <div class="ent-onto-viz">
         <div class="ent-onto-viz-head">
           <div class="ent-onto-legend">${legendHtml}</div>
-          <span class="ent-onto-caption" id="ent-onto-caption">共 ${parsed.length} 条已验证关系 · 点击节点跳转档案</span>
         </div>
         <svg class="ent-onto-svg" viewBox="0 0 ${svgW} ${svgH}" role="img" aria-label="${escHtml(ent.name)} 关联实体关系网络图">${edgesSvg.join('')}${nodesSvg.join('')}${centerSvg}</svg>
       </div>
@@ -1596,15 +1595,12 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
     }
     const href = item.peerHref || p.deepHash || ('#blog=' + encodeURIComponent(p.rawFile || ''));
     const openBlogAttr = item.sameSector !== false ? ` data-open-blog="${escHtml(p.rawFile || '')}"` : '';
+    const primaryTag = citeSpan || latBadges[0] || sectorSpan || topicTag;
     return `<div class="blog-lineage-row${uniqueLatent.length ? ' has-latent' : ''}${item.citeKind ? ' has-cite' : ''}">
       <div class="blog-lineage-top">
-        ${citeSpan}
-        ${sectorSpan}
-        ${latBadges.join('')}
-        ${dirSpan}
         ${dateSpan}
+        ${primaryTag}
         <a class="blog-lineage-title" href="${escHtml(href)}"${openBlogAttr}>${escHtml(p.title || p.rawFile || '')}</a>
-        <span class="blog-lineage-entities">${entTags}${topicTag}</span>
       </div>
       ${detailHtml}
     </div>`;
@@ -1614,19 +1610,9 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
   const extra = restRows.length > 0
     ? `<details class="blog-lineage-more"><summary>展开其余 ${restRows.length} 篇关联导读（含同主体 / 同话题）</summary><div class="blog-lineage-list" style="margin-top:7px;">${restRows.map(renderRow).join('')}</div></details>`
     : '';
-  const subParts = [];
-  if (fwdCnt + bwdCnt > 0) subParts.push(`显式互链（引用 ${fwdCnt} · 被引 ${bwdCnt}）`);
-  if (latentEdges.length > 0) subParts.push(`工程对照 ${latentEdges.length} 条`);
-  if (sharedNames.size > 0) subParts.push(`重合主体 ${sharedNames.size} 个`);
-  if (topicOnlyCount > 0) subParts.push(`同话题 ${topicOnlyCount} 篇`);
-  if (restRows.length > 0 && visibleCount > 0) {
-    subParts.push(model.highSignalCount > 0 ? '默认摊开高信号对照，其余折叠' : `默认展示前 ${visibleCount} 篇，其余折叠`);
-  }
-  const subText = (subParts.length ? subParts.join(' · ') : '关联脉络') + ' · 旧篇正文保持事件快照不篡改';
   return `<section class="blog-lineage-block blog-crossref-block" id="rd-crossref-section" data-crossref-count="${rows.length}" data-latent-count="${latentEdges.length}" aria-label="同主体脉络与工程对照">
     <div class="blog-lineage-head">
       <h3>互引网络、同主体脉络与工程对照（${rows.length} 篇关联导读）</h3>
-      <span class="blog-lineage-sub">${escHtml(subText)}</span>
     </div>
     <div class="blog-lineage-list">${visible}</div>
     ${extra}
@@ -1671,27 +1657,9 @@ function openBlogModal(blogRef, updateHash = true) {
     srcLink.style.display = 'none';
   }
   const metaStripEl = document.getElementById('rd-meta-strip');
-  const syncCrossRefJumpStrip = (peers) => {
-    const jumpHost = document.getElementById('rd-crossref-jump');
-    if (!jumpHost) return;
-    const stripHtml = renderBlogCrossRefJumpStrip(b, peers);
-    jumpHost.innerHTML = stripHtml;
-    jumpHost.style.display = stripHtml ? 'block' : 'none';
-    const jumpBtn = jumpHost.querySelector('[data-jump-crossref]');
-    if (jumpBtn) {
-      jumpBtn.addEventListener('click', () => {
-        document.getElementById('rd-crossref-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-    }
-  };
+  const syncCrossRefJumpStrip = () => {};
   if (metaStripEl) {
-    const archiveRow = b.rawSha
-      ? `<div style="margin-top:8px;font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
-           <span class="raw-ref-badge" title="本地原始归档 SHA256: ${escHtml(b.rawSha)}">本地原件归档 (${escHtml(b.rawSha.slice(0, 8))})</span>
-           ${b.originUrl ? `<a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener" style="color:var(--ink-blue);">一手信源直链：${escHtml(b.source)} ↗</a>` : `<span>一手信源：${escHtml(b.source)}</span>`}
-         </div>`
-      : '';
-    metaStripEl.innerHTML = `${archiveRow}<div id="rd-crossref-jump" style="display:none;"></div>`;
+    metaStripEl.innerHTML = '';
   }
   const contentEl = document.getElementById('rd-content');
   const blogEntities = DATA.allEntities
@@ -2205,6 +2173,8 @@ const defaultArchiveCat = document.querySelector('#archive-pills .pill-btn[data-
 let activeArchiveCat = defaultArchiveCat;
 let archiveChartsOnly = false;
 let activeTopicFilter = '';
+let activePriorityTopic = '';
+let topicBubblesCtrl = null;
 let archiveShowAll = false;
 let activeEntityRole = 'all';
 let activeEntitySort = 'weight';
@@ -2338,14 +2308,14 @@ function renderUnifiedArchiveCard(item, chartKeys) {
   let plateHtml = '';
   if (f0 && key) {
     const darkCls = f0.isDark ? ' is-dark' : '';
-    const multiCtrl = frames.length > 1
-      ? `<div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div>`
-      : '<span>1/1</span>';
+    const controlsHtml = frames.length > 1
+      ? `<div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div>`
+      : '';
     plateHtml = `<div class="living-plate${darkCls}" data-living-key="${escHtml(key)}" data-cur="0">` +
       `<div class="living-stage" data-lp-open title="点击放大阅图">` +
       `<div class="living-frame" style="height:160px;"><img src="${escHtml(f0.src)}" alt="${escHtml(b.displayTitle || b.title || '')}" width="${Number(f0.w) || 1200}" height="${Number(f0.h) || 675}" loading="lazy"></div>` +
       `</div>` +
-      `<div class="living-controls">${multiCtrl}<button type="button" class="living-zoom" data-lp-open>放大</button></div>` +
+      controlsHtml +
       `</div>`;
   }
   const dateLabel = b.validDate ? b.rawDate : (b.addedDate || b.date || '');
@@ -2354,12 +2324,15 @@ function renderUnifiedArchiveCard(item, chartKeys) {
   const upgradeBadge = upTsList.length > 0
     ? `<a class="archive-upgrade-chip" href="${escHtml(upTsList[0].href)}" target="_blank" rel="noopener" title="${escHtml(upTsList[0].entityName)} 已升格为 /w 深度研究">${escHtml(upTsList[0].entityName)} /w ↗</a>`
     : '';
-  const textTag = plateHtml ? '' : '<span class="archive-text-tag">纯文</span>';
-  const chipsHtml = (topicBadge || upgradeBadge || textTag)
-    ? `<span class="archive-card-chips">${textTag}${topicBadge}${upgradeBadge}</span>`
+  const chipsHtml = (topicBadge || upgradeBadge)
+    ? `<span class="archive-card-chips">${topicBadge}${upgradeBadge}</span>`
     : '';
   const excerpt = b.cleanExcerpt || b.summary || b.title || '';
-  const cardCls = plateHtml ? 'dispatch-article has-plate' : 'dispatch-article is-text-only';
+  const isPriorityHit = Boolean(
+    activePriorityTopic &&
+    (b.primaryTopic === activePriorityTopic || (Array.isArray(b.secondaryTopics) && b.secondaryTopics.includes(activePriorityTopic)))
+  );
+  const cardCls = (plateHtml ? 'dispatch-article has-plate' : 'dispatch-article is-text-only') + (isPriorityHit ? ' is-topic-priority' : '');
   const bodyP = plateHtml
     ? `<p>${escHtml(excerpt)}</p>`
     : `<p class="archive-excerpt-clamp">${escHtml(excerpt)}</p>`;
@@ -2367,7 +2340,7 @@ function renderUnifiedArchiveCard(item, chartKeys) {
     `<div class="dispatch-meta"><span>${escHtml(b.source || DATA.sector || '')}</span><span>${escHtml(dateLabel)}</span></div>` +
     `<h3 class="dispatch-title"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.displayTitle || b.title || '')}</a>${chipsHtml}</h3>` +
     `<div class="dispatch-body">${plateHtml}${bodyP}</div>` +
-    `<div class="dispatch-foot"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">阅读导读</a>${b.originUrl ? `<a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a>` : '<span></span>'}</div>` +
+    (b.originUrl ? `<div class="dispatch-foot"><a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a></div>` : '') +
     `</article>`;
 }
 
@@ -2422,12 +2395,7 @@ function renderArchive() {
       + '<div class="ent-subpills">'
       + `<button type="button" class="ent-role-btn${activeEntitySort === 'weight' ? ' is-active' : ''}" data-esort="weight">按权重</button>`
       + `<button type="button" class="ent-role-btn${activeEntitySort === 'alpha' ? ' is-active' : ''}" data-esort="alpha">A–Z</button>`
-      + '<div class="ent-legend">'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="companies"></span>公司</span>'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="people"></span>个人</span>'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="funds"></span>基金</span>'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="labs"></span>机构</span>'
-      + '</div></div></div>';
+      + '</div></div>';
 
     let bodyHtml = '';
     if (!ordered.length) {
@@ -2467,7 +2435,16 @@ function renderArchive() {
   if (archiveEntitiesView) archiveEntitiesView.style.display = 'none';
 
   const effDateOf = b => (b.validDate ? b.rawDate : (b.addedDate || b.date || ''));
+  const priRank = b => {
+    if (!activePriorityTopic) return 0;
+    if (b.primaryTopic === activePriorityTopic) return 2;
+    if (Array.isArray(b.secondaryTopics) && b.secondaryTopics.includes(activePriorityTopic)) return 1;
+    return 0;
+  };
   const sortedBlogs = [...(DATA.allBlogs || [])].sort((a, b) => {
+    const ra = priRank(a);
+    const rb = priRank(b);
+    if (ra !== rb) return rb - ra;
     const da = effDateOf(a);
     const db = effDateOf(b);
     if (da !== db) return db.localeCompare(da);
@@ -2477,14 +2454,31 @@ function renderArchive() {
     return String(a.title || '').localeCompare(String(b.title || ''));
   });
 
+  const bannerEl = document.getElementById('archive-topic-banner');
+  if (bannerEl) {
+    if (activePriorityTopic && !isEntitiesView) {
+      const hitCnt = sortedBlogs.filter(b => priRank(b) > 0).length;
+      bannerEl.innerHTML = `<span class="archive-topic-chip">气泡置顶：${escHtml(activePriorityTopic)}（${hitCnt} 篇已排在最前）<button type="button" class="archive-topic-clear" id="archive-priority-clear" aria-label="取消气泡置顶">×</button></span>`;
+      bannerEl.hidden = false;
+      document.getElementById('archive-priority-clear')?.addEventListener('click', () => {
+        activePriorityTopic = '';
+        if (topicBubblesCtrl && typeof topicBubblesCtrl.clear === 'function') topicBubblesCtrl.clear();
+        else renderArchive();
+      });
+    } else {
+      bannerEl.innerHTML = '';
+      bannerEl.hidden = true;
+    }
+  }
+
   if (archiveChartsGallery) {
     if (archiveTable) archiveTable.style.display = 'none';
     const matched = [];
-    if (!activeTopicFilter && !archiveChartsOnly) {
+    if (q && !activeTopicFilter && !archiveChartsOnly) {
       for (const ts of (DATA.sectorTearsheets || [])) {
         if (!inWeekRange(ts.addedDate || ts.date)) continue;
         const hay = `${ts.title || ''} ${ts.summary || ''} ${ts.badge || ''} ${ts.date || ''}`.toLowerCase();
-        if (!q || hay.includes(q)) {
+        if (hay.includes(q)) {
           matched.push({ kind: 'tearsheet', data: ts });
         }
       }
@@ -2542,7 +2536,7 @@ function renderArchive() {
   if (archiveTable) archiveTable.style.display = '';
 
   const rows = [];
-  const showTearsheets = !activeTopicFilter && activeArchiveCat === 'blogs';
+  const showTearsheets = Boolean(q) && !activeTopicFilter && activeArchiveCat === 'blogs';
   const showEntities = false;
   const showBlogs = !activeArchiveCat || activeArchiveCat === 'blogs';
 
@@ -2730,6 +2724,8 @@ archiveCollapse?.addEventListener('click', () => {
   activeArchiveCat = defaultArchiveCat;
   archiveChartsOnly = false;
   activeTopicFilter = '';
+  activePriorityTopic = '';
+  if (topicBubblesCtrl && typeof topicBubblesCtrl.clear === 'function') topicBubblesCtrl.clear();
   activeWeekIdx = -1;
   archiveShowAll = false;
   activeEntityRole = 'all';
@@ -3054,6 +3050,15 @@ renderArchive();
       const hasOpt = [...entSel.options].some(o => o.value === stackState.lockedEntityKey);
       entSel.value = hasOpt ? stackState.lockedEntityKey : '';
     }
+    const stackResetBtn = document.getElementById('stack-reset-btn');
+    if (stackResetBtn) {
+      const hasStackSel = Boolean(
+        stackState.lockedEntityKey || stackState.lockedLayerId || stackState.lockedClusterKey ||
+        stackState.lockedClaimId || stackState.lockedPair || stackState.lockedArchetypeId ||
+        stackState.couplingSort !== 'cluster'
+      );
+      stackResetBtn.style.display = hasStackSel ? 'inline-block' : 'none';
+    }
   }
 
   function formatPairReadout(ndA, ndB, cell, useBasis) {
@@ -3235,29 +3240,14 @@ renderArchive();
     });
     svg += `</svg>`;
 
-    const bridges = stackModel.multiEntities.slice(0, 5);
-    const defaultReadout = clusters.length
-      ? `行与列同序（按 L1→L${stackModel.layers.length} 排列）；悬停任意格会同步加亮左右相交的两条路线并给出白话解读。`
-      : '下三角矩阵中，绿色数字格表示同一主体（或同篇文献）跨越不同工程层同时采用的次数；悬停或点击看明细。';
-
     stackCanvasEl.innerHTML = `
       ${ctrlHtml}
       <div class="stack-svg-stage">${svg}</div>
-      <div class="stack-hover-readout" id="stack-hover-readout">
-        <span>${escHtml(defaultReadout)}</span>
-      </div>
       <div class="stack-read-key" id="stack-read-key">
-        <span><span class="stack-swatch" style="background:#e9e5db;border-color:#ccc6b8;"></span>灰底数字=单路线总条数</span>
-        <span><span class="stack-swatch" style="background:#22543d;"></span>绿底数字=共现主体数(底色越深绑定φ越强)</span>
-        <span><span class="stack-swatch" style="background:#faf9f5;border-color:#9eb3a7;"></span>浅点=仅1家偶发</span>
-        <span><span class="stack-swatch" style="background:#f1efe8;"></span>斜纹灰=同层不计耦合</span>
+        <span><span class="stack-swatch" style="background:#e9e5db;border-color:#ccc6b8;"></span>灰底=单路线总条数</span>
+        <span><span class="stack-swatch" style="background:#22543d;"></span>绿底=跨层共现主体数</span>
         <span><span class="stack-swatch" style="background:rgba(143,67,16,0.12);border-color:#8f4310;"></span>赭色 ×=各自常见但0共现</span>
-        <span><span class="stack-swatch" style="background:transparent;border:1.5px solid #22543d;"></span>绿框=自动流派(块内L1→L${stackModel.layers.length})</span>
       </div>
-      ${bridges.length ? `<div class="stack-bridge-strip">
-        <span>跨流派桥接主体：</span>
-        ${bridges.map(e => `<button type="button" class="pill-btn${stackState.lockedEntityKey === e.entityKey ? ' active' : ''}" data-sc-ent="${escHtml(e.entityKey)}" style="padding:1px 7px;font-size:11px;">${escHtml(e.entity)} (${e.layersCount}层)</button>`).join('')}
-      </div>` : ''}
     `;
 
     bindCouplingDomEvents(ctx, { labelW, topH, cellSize, matW, P });
@@ -3576,13 +3566,10 @@ renderArchive();
       <div class="drawer-head">
         <div>
           <h3 class="drawer-title">跨层耦合流派导读</h3>
-          <div class="drawer-sub">${stackModel.layers.length} 个工程层 · ${stackData.blogCount} 篇来源 · ${stackData.totalClaims} 条切片 · ${stats.multiCount} 跨层${useBasis === 'blog' ? '文献' : '主体'}</div>
+          <div class="drawer-sub">${stackModel.layers.length} 个工程层 · ${stackData.blogCount} 篇来源 · ${stackData.totalClaims} 条切片</div>
         </div>
       </div>
       <div class="drawer-scroll">
-        <div class="stack-guide-box">
-          这张下三角矩阵只画了一半格子，每个绿格直接标出跨层共现数、底色越深绑定越强。算法先把强协同路线归进对角绿框流派，再按 L1→L${stackModel.layers.length} 由上到下排好，顺着看就是一套完整技术栈。
-        </div>
         ${clusters.length ? `<div class="pnp-subhead">算法自动聚出的架构流派（${clusters.length} 个 · 点击看档案）</div>
           ${clusters.map(cl => {
             const routeList = cl.indices.map(ni => `[${stackModel.nodes[ni].layer.code}] ${shortPatLabel(stackModel.nodes[ni].pattern.patternLabel, 10)}`).join(' → ');
@@ -3776,7 +3763,7 @@ renderArchive();
   // 1. Topic Bubbles (shared component code/tools/assets/topic-bubbles.js)
   const bubbleSvgEl = document.getElementById('topic-bubbles-svg');
   if (window.TopicBubbles && bubbleSvgEl && DATA.topicLandscape && (DATA.topicLandscape.buckets || []).length > 0) {
-    window.TopicBubbles.mount({
+    topicBubblesCtrl = window.TopicBubbles.mount({
       mode: 'sector',
       sidePanel: true,
       topicLandscape: DATA.topicLandscape,
@@ -3786,6 +3773,14 @@ renderArchive();
       drawerEl: document.getElementById('topic-detail-drawer'),
       tooltipEl: document.getElementById('topic-tooltip'),
       onOpenBlog: rawFile => openBlogModal(rawFile, true),
+      onSelectTopic: sel => {
+        activePriorityTopic = sel && sel.label ? sel.label : '';
+        if (activePriorityTopic && activeArchiveCat !== 'blogs') {
+          activeArchiveCat = 'blogs';
+        }
+        archiveShowAll = false;
+        renderArchive();
+      },
     });
   }
 
@@ -4114,6 +4109,11 @@ renderArchive();
     renderEdgeVerbTags(incident.length > 0 && incident.length <= 8 ? incident : [], 0.62);
     const node = netData.nodes.find(n => n.id === selectedNetNodeId) || null;
     renderEntityNetDrawer(node);
+    const netResetBtn = document.getElementById('net-reset-btn');
+    if (netResetBtn) {
+      const hasNetSel = Boolean(selectedNetNodeId || activeNetGroup !== 'all' || activeNetRigor !== 'all' || showLatentEdges);
+      netResetBtn.style.display = hasNetSel ? 'inline-block' : 'none';
+    }
   }
 
   function buildEntityNetwork() {
@@ -4399,9 +4399,16 @@ renderArchive();
   });
   document.querySelectorAll('#net-rigor-pills .pill-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      activeNetRigor = btn.getAttribute('data-nrigor') || 'all';
-      document.querySelectorAll('#net-rigor-pills .pill-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+      const targetRigor = btn.getAttribute('data-nrigor') || 'hard';
+      if (targetRigor === 'hard' && document.querySelectorAll('#net-rigor-pills .pill-btn').length === 1) {
+        activeNetRigor = activeNetRigor === 'hard' ? 'all' : 'hard';
+        btn.classList.toggle('active', activeNetRigor === 'hard');
+        btn.setAttribute('aria-pressed', activeNetRigor === 'hard' ? 'true' : 'false');
+      } else {
+        activeNetRigor = targetRigor;
+        document.querySelectorAll('#net-rigor-pills .pill-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
       selectNetNode(selectedNetNodeId);
     });
   });
@@ -4409,7 +4416,10 @@ renderArchive();
     activeNetGroup = 'all';
     activeNetRigor = 'all';
     document.querySelectorAll('#net-filter-pills .pill-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-ngroup') === 'all'));
-    document.querySelectorAll('#net-rigor-pills .pill-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-nrigor') === 'all'));
+    document.querySelectorAll('#net-rigor-pills .pill-btn').forEach(b => {
+      b.classList.toggle('active', b.getAttribute('data-nrigor') === 'all');
+      b.setAttribute('aria-pressed', 'false');
+    });
     showLatentEdges = false;
     if (latentToggleBtn) {
       latentToggleBtn.classList.remove('active');
@@ -4525,8 +4535,13 @@ function handleHashDeepLink() {
     }
   } else if (h === '#ontology' || h === '#sec-focus') {
     if (readerDialog && readerDialog.open) readerDialog.close();
-    if (typeof window.__activateLandscapeTab === 'function') window.__activateLandscapeTab('focus');
-    document.getElementById('sec-focus')?.scrollIntoView({ behavior: 'smooth' });
+    const focusEl = document.getElementById('sec-focus');
+    if (focusEl) {
+      if (typeof window.__activateLandscapeTab === 'function') window.__activateLandscapeTab('focus');
+      focusEl.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      document.getElementById('sec-landscape')?.scrollIntoView({ behavior: 'smooth' });
+    }
   } else if (h === '#entities' || h === '#blogs' || h === '#blogs-anchor' || h === '#charts' || h === '#sec-charts') {
     if (readerDialog && readerDialog.open) readerDialog.close();
     const wantCharts = (h === '#charts' || h === '#sec-charts');

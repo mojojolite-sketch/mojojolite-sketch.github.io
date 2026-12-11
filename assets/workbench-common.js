@@ -18,6 +18,8 @@
     });
   }
 
+  const THEME_ORDER = ['pine', 'cobalt', 'slate', 'leuchtturm'];
+
   function initThemeSwitcher() {
     const btns = Array.from(document.querySelectorAll('[data-set-theme]'));
     function applyTheme(t, persist) {
@@ -38,7 +40,14 @@
     applyTheme(document.documentElement.getAttribute('data-theme') || 'pine', false);
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
-        applyTheme(b.getAttribute('data-set-theme'), true);
+        const picked = b.getAttribute('data-set-theme') || 'pine';
+        const cur = document.documentElement.getAttribute('data-theme') || 'pine';
+        if (b.getAttribute('aria-pressed') === 'true') {
+          const idx = THEME_ORDER.indexOf(cur);
+          applyTheme(THEME_ORDER[(idx + 1) % THEME_ORDER.length], true);
+        } else {
+          applyTheme(picked, true);
+        }
       });
     });
     return applyTheme;
@@ -297,7 +306,7 @@
     const hardCnt = (counts.filing || 0) + (counts.paper || 0) + (counts.engineering || 0);
     const hardPct = Math.round((hardCnt / total) * 100);
     return '<div class="epistemic-box">'
-      + '<div class="epistemic-box-head"><span>证据体裁构成（点击切分）</span><span>硬证据 ' + hardPct + '% (' + hardCnt + '/' + total + ')</span></div>'
+      + '<div class="epistemic-box-head"><span>证据体裁构成</span><span>硬证据 ' + hardPct + '% (' + hardCnt + '/' + total + ')</span></div>'
       + '<div class="epistemic-bar">' + segs + '</div>'
       + '<div class="epistemic-legend">' + legend
       + (activeKind ? '<button type="button" class="epistemic-chip" data-ep-kind="" style="margin-left:auto;color:var(--accent);">全部</button>' : '')
@@ -344,10 +353,6 @@
       const nNews = Number(kindCounts.news || 0);
       if (nNews >= 2 && (nFiling + nEng + nPaper) === 0) {
         gapText = '盲区提示：当前关联偏市场动态（' + nNews + ' 篇），缺一手披露与工程/论文实证，建议纳入下轮 /w 核查。';
-      } else if (nFiling === 0 && (nEng + nPaper) >= 2) {
-        gapText = '实证结构：技术与论文依据充足，缺法定财务或商业订单披露（披露 0）。';
-      } else if (nFiling >= 1 && nEng === 0 && nPaper === 0) {
-        gapText = '实证结构：以法定财务披露为主，可按需补充一线工程或学术基准验证。';
       }
     }
 
@@ -384,7 +389,7 @@
           : ('跨赛道视角延伸（覆盖 ' + secs.length + ' 个赛道：' + escHtml(secs.join(' / ')) + '）');
         crossHtml = '<div class="ent-cross-box">'
           + '<div class="pnp-subhead">' + subHead + '</div>'
-          + (nonEmptyLensCount > 1 ? '<div class="ent-lens-tabs">' + lensTabs.join('') + '</div>' : '')
+          + (sourceBlogs.length > 6 && nonEmptyLensCount > 1 ? '<div class="ent-lens-tabs">' + lensTabs.join('') + '</div>' : '')
           + '<div class="pnp-art-list">' + rows + '</div>'
           + '</div>';
       }
@@ -498,22 +503,23 @@
       wrap.className = 'rw-omnibox';
       wrap.id = boxId;
       const scopeHtml = curSector
-        ? '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
-          '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>'
-        : '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>';
+        ? '<div class="rw-search-scopes">' +
+          '<button type="button" class="rw-scope-pill is-active" data-rw-scope="all">全站</button>' +
+          '<button type="button" class="rw-scope-pill" data-rw-scope="sector">仅 ' + escHtml(curSector) + '</button>' +
+          '</div>'
+        : '';
       wrap.innerHTML =
         '<div class="rw-omnibox-bar">' +
           '<svg class="rw-omnibox-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
             '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
             '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
           '</svg>' +
-          '<input type="search" id="rw-omnibox-input' + suffix + '" class="rw-omnibox-input" placeholder="检索全站…" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop' + suffix + '" />' +
+          '<input type="search" id="rw-omnibox-input' + suffix + '" class="rw-omnibox-input" placeholder="检索全站 ⌘K" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop' + suffix + '" />' +
           '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear' + suffix + '" aria-label="清空检索" hidden>×</button>' +
-          '<kbd class="rw-omnibox-kbd" id="rw-omnibox-kbd' + suffix + '">⌘K</kbd>' +
         '</div>' +
         '<div class="rw-omnibox-drop" id="rw-omnibox-drop' + suffix + '" hidden>' +
           '<div class="rw-omnibox-drop-head">' +
-            '<div class="rw-search-scopes">' + scopeHtml + '</div>' +
+            scopeHtml +
             '<span class="rw-search-status" id="rw-omnibox-status' + suffix + '">加载索引中…</span>' +
           '</div>' +
           '<div class="rw-search-list" id="rw-omnibox-list' + suffix + '" role="listbox"></div>' +

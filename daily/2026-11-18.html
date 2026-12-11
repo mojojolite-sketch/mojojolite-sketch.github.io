@@ -21,10 +21,10 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210b" />
-  <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
-  <script defer src="../assets/workbench-common.js?v=20261210b"></script>
-  <script defer src="../assets/annotate.js?v=20261207e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261211e" />
+  <link rel="stylesheet" href="../assets/annotate.css?v=20261211e" />
+  <script defer src="../assets/workbench-common.js?v=20261211e"></script>
+  <script defer src="../assets/annotate.js?v=20261211e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -261,6 +261,56 @@
       color: var(--ink);
     }
     .bw-table { table-layout: auto; width: 100%; }
+    .daily-pager {
+      display: inline-flex;
+      gap: 14px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .daily-pager a { color: var(--muted); }
+    .daily-pager a:hover { color: var(--accent); }
+    .signal-direct-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      border-radius: 2px;
+      background: var(--accent-soft, rgba(16, 185, 129, 0.1));
+      color: var(--accent);
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .daily-drawer {
+      border-top: 1px solid var(--rule);
+      padding-top: 10px;
+    }
+    .daily-drawer summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      color: var(--ink);
+      padding: 4px 0 8px;
+    }
+    .daily-drawer summary::-webkit-details-marker { display: none; }
+    .daily-drawer summary::before {
+      content: "›";
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--muted);
+      transition: transform 140ms ease;
+    }
+    .daily-drawer[open] summary::before {
+      transform: rotate(90deg);
+    }
+    .daily-drawer-cnt {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
     .col-bw-date { min-width: 102px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
     .col-bw-subj { min-width: 180px; width: 24%; }
     .col-bw-cap { min-width: 145px; width: 18%; font-size: 13px; }
@@ -317,52 +367,34 @@
       <div class="topbar-left">
         <a class="topbar-brand" href="../index.html">← 首页</a>
         <span class="topbar-sep" aria-hidden="true">/</span>
-        <svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="2" y="2.2" width="14" height="13.6" rx="1.5" stroke="currentColor" stroke-width="1.35"/><line x1="6.4" y1="2.2" x2="6.4" y2="15.8" stroke="currentColor" stroke-width="1.35"/><circle cx="11.4" cy="9" r="2.1" fill="var(--accent)"/></svg>
         <a class="topbar-meta" href="index.html">日报归档</a>
       </div>
       <div class="topbar-right">
-        <span class="topbar-datum"><span class="topbar-datum-lbl">Datum / Date</span><span class="topbar-datum-val">2026-11-18（周三）</span></span>
+        <span class="daily-pager"><a href="2026-11-17.html">‹ 上一期</a><a href="2026-11-19.html">下一期 ›</a></span>
       </div>
     </header>
 
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
-        <h1>研究日报</h1>
-        <span class="folio-epigraph">具身智能 · AI应用与开发工具 · AI训练与数据（4 篇主动收录：Genesis AI、Richard S. Sutton &amp; Andrew G. Barto、Stanford CS146S (themodernsoftware.dev)、Databento 官方博客 (Series C)）</span>
-        <span class="folio-stats">4 篇（主动 4） · 3 赛道 · 6 候选</span>
-      </div>
-      <div class="folio-datum-right">
-        <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (4)</a>
-          <a href="#observations">量化读数</a>
-          <a href="#source-recs">候选信源 (6)</a>
-          <a href="#bubble-watch">泡沫追踪 (0)</a>
-          <a href="../研究工具与信源/信源库.md">信源库</a>
-        </nav>
+        <h1>2026-11-18（周三） 研究日报</h1>
+        <span class="folio-stats">4 篇</span>
       </div>
     </div>
 
     <section class="panel" id="signals">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">4 篇</span>
-      </div>
-      <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (4)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (1)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (1)</button></div>
+      
       <div class="signal-list" id="daily-signal-list">
-        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>4 篇</span></div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录</h3><span>4 篇</span></div>
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">01</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html" target="_blank" rel="noopener">Genesis AI ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md">英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿</a></h3>
                       <p class="signal-takeaway">本工作台推断，Genesis AI 能够吸引 NVIDIA 与 AMD Ventures 同轮入股并获得 \$3.5B 估值，核心支撑在于其以 Quadrants 编译器与 Genesis World 仿真底座确立了跨芯片后端的物理仿真标准入口，并用非人形轮式 Eno 配合 1:1:1 EMF 触觉映射率先切入工业、物流与实验室等结构化可付费工位…</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-35b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302307849.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Genesis AI) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_53bf5c55_fig1.webp" alt="英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿" width="1600" height="601" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -372,17 +404,14 @@
                 
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">02</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="http://incompleteideas.net/book/the-book-2nd.html" target="_blank" rel="noopener">Richard S. Sutton &amp; Andrew G. Barto ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Markov%20Decision%20Process%20%28MDP%29%20%E2%80%94%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%85%B7%E8%BA%AB%E8%BF%90%E6%8E%A7%E4%BA%94%E6%AD%A5%E9%97%AD%E7%8E%AF.md">Markov Decision Process (MDP) — 强化学习数学建模与具身运控五步闭环</a></h3>
                       <p class="signal-takeaway">具身运控 RL 调参失效多数实为（区别于 PPO 算法本身或超参不敏）第 1–3 步 MDP 建模接口（执行器模式吞指令、terminated 与 truncated 混淆、控制频率与 $\gamma$ 物理视野脱节）未先闭合；在无模型 MDP 范式下，可微世界模型解析梯度正在成为替代纯暴力并行采样的关键降本方向</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Markov%20Decision%20Process%20%28MDP%29%20%E2%80%94%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%85%B7%E8%BA%AB%E8%BF%90%E6%8E%A7%E4%BA%94%E6%AD%A5%E9%97%AD%E7%8E%AF.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="http://incompleteideas.net/book/the-book-2nd.html" target="_blank" rel="noopener" class="sig-act-ext">原件 (Richard S. Sutton &amp; Andrew G. Barto) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_770ec999_fig1.png" alt="Markov Decision Process (MDP) — 强化学习数学建模与具身运控五步闭环" width="944" height="396" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -394,33 +423,27 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">03</span>
                     <span class="signal-sec">AI应用与开发工具</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://themodernsoftware.dev/" target="_blank" rel="noopener">Stanford CS146S (themodernsoftware.dev) ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md">斯坦福 CS146S：现代软件开发者 / The Modern Software Developer</a></h3>
                   <p class="signal-takeaway">CS146S 的核心价值不在于教授特定 AI 编码工具，而在于将“RePPIT 规格留痕 + FastMCP 工具契约 + Hooks 确定性门禁 + 分层 Agentic Code Review + Git worktree/沙盒隔离”确立为 Agent 时代 CI/CD 之前的仓库必修基建；但其公开作业仍止步于 Week 5，尚未涵盖 386 所揭示的大仓预测性测试选择与确定性仿真层</p>
-                  <div class="signal-actions"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://themodernsoftware.dev/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Stanford CS146S (themodernsoftware.dev)) ↗</a></div>
                 </div>
               </div>
             </article>
             
                 <article class="signal-item has-plate" data-sector="AI训练与数据">
                   <div class="signal-meta">
-                    <span class="signal-idx">04</span>
                     <span class="signal-sec">AI训练与数据</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation" target="_blank" rel="noopener">Databento 官方博客 (Series C) ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md">OpenAI和Google都在买单：39 人撑起数据独角兽</a></h3>
                       <p class="signal-takeaway">本工作台推断，Databento 以 39 人团队跨越 \$1.1B 估值并覆盖前六大前沿 AI 实验室中的 5 家，核心支撑在于将高频交易机房里的 100G FPGA 旁路、C++23 与 Rust 隔离管线及零拷贝 DBN 格式封装为按 \$0.50/GB 起步的自助基础设施，把原本分散在买方机构内部的百人级行情基建重资产转化为跨量化交易与 AI 训练数据管线复用的公共底座…</p>
-                      <div class="signal-actions"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OpenAI%E5%92%8CGoogle%E9%83%BD%E5%9C%A8%E4%B9%B0%E5%8D%95%EF%BC%9A39%20%E4%BA%BA%E6%92%91%E8%B5%B7%E6%95%B0%E6%8D%AE%E7%8B%AC%E8%A7%92%E5%85%BD.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation" target="_blank" rel="noopener" class="sig-act-ext">原件 (Databento 官方博客 (Series C)) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="u:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_f5b0941c_fig1.webp" alt="OpenAI和Google都在买单：39 人撑起数据独角兽" width="1600" height="900" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -431,108 +454,74 @@
       </div>
     </section>
 
-    <section class="panel" id="observations">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">2 条</span>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
-          <tbody>
-            <tr>
-              <td class="col-sec">具身智能</td>
-              <td class="col-src">Genesis AI</td>
-              <td>本工作台推断，Genesis AI 能够吸引 NVIDIA 与 AMD Ventures 同轮入股并获得 \$3.5B 估值，核心支撑在于其以 Quadrants 编译器与 Genesis World 仿真底座确立了跨芯片后端的物理仿真标准入口，并用非人形…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI训练与数据</td>
-              <td class="col-src">Databento 官方博客 (Series C)</td>
-              <td>本工作台推断，Databento 以 39 人团队跨越 \$1.1B 估值并覆盖前六大前沿 AI 实验室中的 5 家，核心支撑在于将高频交易机房里的 100G FPGA 旁路、C++23 与 Rust 隔离管线及零拷贝 DBN 格式封装为按 \$0.50/…</td>
-            </tr>
-            </tbody>
-        </table>
-      </div>
-    </section>
-
     <section class="panel" id="source-recs">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">03</span>候选信源</h2>
-        <span class="sec-aside">6 条</span>
-      </div>
-      <p class="rec-caption">试用观察与一至两跳关联来源（0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（同主体去重 + 赛道均衡））。视角型信源须经人工确认后升入信源库。</p>
-      <div class="table-wrap">
-        <table class="rec-table">
-          <thead><tr><th>主体与定位</th><th>可采集通道</th><th>关联路径与代表作</th><th>评估与建议</th></tr></thead>
-          <tbody>
+      <details class="daily-drawer">
+        <summary>候选信源 <span class="daily-drawer-cnt">6 条</span></summary>
+        <div class="table-wrap">
+          <table class="rec-table">
+            <thead><tr><th>主体与定位</th><th>可采集通道</th><th>关联路径与代表作</th><th>评估与建议</th></tr></thead>
+            <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://substack.com/@raghuraghuram1" target="_blank" rel="noopener" class="rec-name">Raghu Raghuram ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 个人</div></td>
               <td class="col-rec-chan"><a href="https://substack.com/@raghuraghuram1" target="_blank" rel="noopener">Substack RSS ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Raghu Raghuram ─同一主体/引用→ Raghu Raghuram ─任职/合著→ Yoko Li</div><div><span class="muted">代表作：</span><a href="https://www.a16z.news/p/investing-in-tutor-intelligence" target="_blank" rel="noopener">Investing in Tutor Intelligence ↗</a> <span class="rec-mono">(1.7/1.2/0.0)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Raghu Raghuram ─同一主体/引用→ Raghu Raghuram ─任职/合著→ Yoko Li</div><div><span class="muted">代表作：</span><a href="https://www.a16z.news/p/investing-in-tutor-intelligence" target="_blank" rel="noopener">Investing in Tutor Intelligence ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.81</div><div class="rec-sub">先验 0.85 · 品味 0.80 (n=4)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.junyi42.com/" target="_blank" rel="noopener" class="rec-name">Junyi Zhang ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
               <td class="col-rec-chan"><a href="https://www.junyi42.com/" target="_blank" rel="noopener">官网 (junyi42.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Junyi Zhang ─合著→ Trevor Darrell</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2505.03729" target="_blank" rel="noopener">Visual Imitation Enables Contextual Humanoid Control ↗</a> <span class="rec-mono">(1.2/1.6/1.0)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Junyi Zhang ─合著→ Trevor Darrell</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2505.03729" target="_blank" rel="noopener">Visual Imitation Enables Contextual Humanoid Control ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.82 (n=1)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
               <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><br><a href="https://jimfan.me" target="_blank" rel="noopener">官网 (jimfan.me) ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a> <span class="rec-mono">(1.2/1.4/1.3)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=7)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
               <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><br><a href="https://jimfan.me" target="_blank" rel="noopener">官网 (jimfan.me) ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─合著/引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a> <span class="rec-mono">(1.2/1.4/1.3)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─合著/引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=7)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://research.google/" target="_blank" rel="noopener" class="rec-name">Google Research ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 专栏/账号</div></td>
               <td class="col-rec-chan"><a href="https://research.google/" target="_blank" rel="noopener">官网 (research.google) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Google Research ─任职→ Sam Padilla (@theSamPadilla) · X账号</div><div><span class="muted">代表作：</span><a href="https://research.google/pubs/proactive-ai-for-superintelligent-agents/" target="_blank" rel="noopener">Proactive AI for Superintelligent Agents ↗</a> <span class="rec-mono">(1.0/1.2/1.0)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Google Research ─任职→ Sam Padilla (@theSamPadilla) · X账号</div><div><span class="muted">代表作：</span><a href="https://research.google/pubs/proactive-ai-for-superintelligent-agents/" target="_blank" rel="noopener">Proactive AI for Superintelligent Agents ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.75</div><div class="rec-sub">先验 0.79 · 品味 0.74 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener" class="rec-name">Bertie Vidgen ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 个人</div></td>
               <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener">arXiv [Vidgen, Bertie] ↗</a><div class="rec-sub">作者检索</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Bertie Vidgen ─合著/引用→ Mercor</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a> <span class="rec-mono">(1.3/1.8/0.0)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Bertie Vidgen ─合著/引用→ Mercor</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.74</div><div class="rec-sub">先验 0.85 · 品味 0.74 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             </tbody>
-        </table>
-      </div>
-      <p class="rec-caption">低信噪比降级观察：海伦子Hellen · YouTube频道（30d 采纳 0 / 忽略 41，SNR 0.02）</p>
+          </table>
+        </div>
+      </details>
     </section>
 
     <section class="panel" id="bubble-watch">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">04</span>泡沫消散追踪</h2>
-        <span class="sec-aside">0 家/30天 · 累计 0 家</span>
-      </div>
-      <p class="rec-caption">追踪高估值或明星 AI 公司倒闭、清算与折价退场案例，量化周期冷却速率与资本消耗轨迹。</p>
-      <div class="bw-metrics" aria-label="泡沫消散滚动指标"><div class="bw-stat"><span class="bw-stat-lbl">近 30 天</span><span class="bw-stat-val">0 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">近 90 天</span><span class="bw-stat-val">0 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计收录</span><span class="bw-stat-val">0 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计融资耗散</span><span class="bw-stat-val">$0</span></div></div>
-      <div class="table-wrap">
-        <table class="bw-table">
-          <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
-          <tbody><tr><td colspan="5" class="muted">暂无已登记 AI 高估值倒闭/清算案例</td></tr></tbody>
-        </table>
-      </div>
+      <details class="daily-drawer">
+        <summary>泡沫消散追踪 <span class="daily-drawer-cnt">0 家</span></summary>
+        <div class="table-wrap">
+          <table class="bw-table">
+            <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
+            <tbody><tr><td colspan="5" class="muted">暂无已登记 AI 高估值倒闭/清算案例</td></tr></tbody>
+          </table>
+        </div>
+      </details>
     </section>
 
     <footer class="folio-foot">
-      <div class="folio-foot-left">
-        <span class="folio-page-corner">11.18</span>
-        <span class="folio-foot-note">RESEARCH WORKBENCH · 2026-11-18（周三） · 经 TG 裁决收录</span>
-      </div>
+      <div class="folio-foot-left"></div>
       <div class="theme-switcher" role="group" aria-label="纸面配色切换">
         <button type="button" class="theme-swatch" data-set-theme="pine" title="浅岩纸 × 深松绿" aria-label="切换为浅岩纸配深松绿" aria-pressed="true"><span class="theme-swatch-dot"></span></button>
         <button type="button" class="theme-swatch" data-set-theme="cobalt" title="美术纸 × 钴蓝" aria-label="切换为美术纸配钴蓝" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
@@ -547,7 +536,7 @@
       <h3 class="lb-title" id="lb-title"></h3>
       <div class="lb-actions">
         <a class="btn-secondary" id="lb-read-link" href="index.html">阅读导读</a>
-        <button type="button" class="btn-secondary" id="lb-close">关闭 (ESC)</button>
+        <button type="button" class="btn-secondary" id="lb-close">关闭</button>
       </div>
     </div>
     <div class="lb-stage" id="lb-stage">
@@ -567,6 +556,7 @@
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
+    const ORDER = ['pine', 'cobalt', 'slate', 'leuchtturm'];
     const btns = [...document.querySelectorAll('[data-set-theme]')];
     function applyTheme(t, persist) {
       const next = THEME_BG[t] ? t : 'pine';
@@ -579,7 +569,12 @@
       }
     }
     applyTheme(document.documentElement.getAttribute('data-theme') || 'pine', false);
-    btns.forEach(b => b.addEventListener('click', () => applyTheme(b.getAttribute('data-set-theme'), true)));
+    btns.forEach(b => b.addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') || 'pine';
+      const idx = ORDER.indexOf(cur);
+      const next = ORDER[(idx + 1) % ORDER.length];
+      applyTheme(next, true);
+    }));
   })();
 
   (function initSectorFilter() {
@@ -689,38 +684,6 @@
         if (!lbDialog.open) lbDialog.showModal();
       }
     });
-  })();
-
-  (function initScrollSpy() {
-    const navLinks = Array.from(document.querySelectorAll('.topbar-nav a[href^="#"]'));
-    if (!navLinks.length) return;
-    const pairs = navLinks.map(a => ({ a, sec: document.querySelector(a.getAttribute('href')) })).filter(p => p.sec);
-    if (!pairs.length) return;
-    const setCurrent = (activeHref) => {
-      for (const p of pairs) {
-        const hit = p.a.getAttribute('href') === activeHref;
-        p.a.classList.toggle('is-current', hit);
-        if (hit) p.a.setAttribute('aria-current', 'location');
-        else p.a.removeAttribute('aria-current');
-      }
-    };
-    let ticking = false;
-    const update = () => {
-      ticking = false;
-      const probe = window.scrollY + 130;
-      let cur = pairs[0].a.getAttribute('href');
-      for (const p of pairs) {
-        if (p.sec.offsetTop <= probe) cur = p.a.getAttribute('href');
-      }
-      setCurrent(cur);
-    };
-    setCurrent(pairs[0].a.getAttribute('href'));
-    window.addEventListener('scroll', () => {
-      if (!ticking) {
-        ticking = true;
-        requestAnimationFrame(update);
-      }
-    }, { passive: true });
   })();
   </script>
 </body>

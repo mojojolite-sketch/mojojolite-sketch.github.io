@@ -705,8 +705,6 @@ function renderVisualDeckHtml(rawLines, opts = {}) {
   if (slides.length === 1) {
     const s = slides[0];
     return '<section class="visual-deck visual-deck-single" data-visual-deck="1" data-total="1" data-idx="0">' +
-      '<div class="vd-head"><span class="vd-kicker">一手原图速览</span>' +
-      '<button type="button" class="vd-zoom-hint" data-vd-zoom="0" aria-label="放大查看原图">放大查看 ↗</button></div>' +
       '<div class="vd-stage"><figure class="vd-slide is-active" data-vd-slide="0" data-cap="' + escHtml(s.alt) + '">' +
       '<img src="' + escHtml(s.src) + '" alt="' + escHtml(s.alt) + '" referrerpolicy="no-referrer" loading="lazy">' +
       '</figure></div>' +
@@ -869,11 +867,11 @@ function renderMdSnippet(md, opts = {}) {
         return;
       }
       const labels = {
-        IMPORTANT: '核心要点 · IMPORTANT',
-        NOTE: '附注 · NOTE',
-        WARNING: '注意 · WARNING',
-        TIP: '提示 · TIP',
-        CAUTION: '警示 · CAUTION',
+        IMPORTANT: '核心要点',
+        NOTE: '附注',
+        WARNING: '注意',
+        TIP: '提示',
+        CAUTION: '警示',
       };
       const bodyLines = [];
       if (restFirst) bodyLines.push(inlineFmt(restFirst));
@@ -1086,12 +1084,10 @@ function extractFullTextAppendix(md) {
 
 function renderFullTextBoxHtml(ft, opts) {
   if (!ft || !ft.bodyMd) return '';
-  const charLabel = ft.plainLen ? ('约 ' + ft.plainLen.toLocaleString('en-US') + ' 字 · 窗口内滚动阅读') : '窗口内滚动阅读';
   return '<section class="blog-fulltext-box" data-fulltext-box>' +
     '<div class="blog-fulltext-head">' +
       '<h2 class="blog-fulltext-title">' + escHtml(ft.headingText) + '</h2>' +
       '<div class="blog-fulltext-controls">' +
-        '<span class="blog-fulltext-meta">' + escHtml(charLabel) + '</span>' +
         '<button type="button" class="blog-fulltext-toggle" data-fulltext-toggle aria-expanded="false">展开全文</button>' +
       '</div>' +
     '</div>' +
@@ -1238,9 +1234,6 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
   }
   if (fulltextData) {
     html += renderFullTextBoxHtml(fulltextData, opts);
-  }
-  if (navFooterMd) {
-    html += '<div class="blog-nav-foot">' + renderMdSnippet(navFooterMd, opts) + '</div>';
   }
   return html;
 }

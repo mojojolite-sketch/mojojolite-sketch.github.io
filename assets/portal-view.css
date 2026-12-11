@@ -404,8 +404,8 @@ a:hover {
 }
 .feed-row {
   display: grid;
-  grid-template-columns: 28px minmax(0, 1fr);
-  gap: 10px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
   padding: 11px 0;
   border-bottom: 1px dashed var(--rule);
   align-items: baseline;

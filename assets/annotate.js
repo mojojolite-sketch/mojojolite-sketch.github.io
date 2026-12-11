@@ -691,24 +691,28 @@
     mountChrome() {
       const host = this.host();
       if (this.toolbar.parentNode !== host) host.appendChild(this.toolbar);
-      this.toolbar.style.display = isDesktop() ? 'flex' : 'none';
+      const n = this.live().length;
+      const orphanN = (this.orphans || []).length;
+      this.toolbar.style.display = (isDesktop() && (n > 0 || orphanN > 0)) ? 'flex' : 'none';
     }
 
     setStatus(s) { this.status = s; this.updateToolbar(); }
 
     updateToolbar() {
-      const n = this.live().length;
+      const liveList = this.live();
+      const n = liveList.length;
       const orphanN = (this.orphans || []).length;
       const baseLabel = { idle: '', syncing: '同步中', synced: this.adapter.kind === 'local' ? '本地' : '已同步', offline: '离线', conflict: '冲突' }[this.status] || '';
       const errDetail = (this.status === 'offline' || this.status === 'conflict') && this.lastError ? ` (${this.lastError})` : '';
-      const label = baseLabel + errDetail;
-      this.toolbar.innerHTML = `<span class="rw-annot-count">批注 ${n}</span>
-        <span class="rw-annot-status is-${esc(this.status)}" title="${esc(label)}">${esc(baseLabel)}${errDetail ? ` ${esc(errDetail)}` : ''}</span>
-        <button type="button" data-act="expand-all" title="展开全部">展开</button>
-        <button type="button" data-act="collapse-all" title="折叠全部">折叠</button>
+      const label = (baseLabel + errDetail) || '批注设置 (Alt+Shift+A)';
+      const anyCollapsed = liveList.some(a => this.collapsed.has(a.id));
+      const foldAct = anyCollapsed ? 'expand-all' : 'collapse-all';
+      const foldLabel = anyCollapsed ? '展开' : '折叠';
+      this.toolbar.style.display = (isDesktop() && (n > 0 || orphanN > 0)) ? 'flex' : 'none';
+      this.toolbar.innerHTML = `<button type="button" class="rw-annot-status-btn" data-act="settings" title="${esc(label)}"><span class="rw-annot-status is-${esc(this.status)}" aria-hidden="true"></span>批注 ${n}</button>
+        <button type="button" data-act="${foldAct}">${foldLabel}</button>
         <button type="button" data-act="toggle-hide">${this.hidden ? '显示' : '隐藏'}</button>
-        ${orphanN ? `<button type="button" data-act="orphans" class="is-warn">失锚 ${orphanN}</button>` : ''}
-        <button type="button" data-act="settings" title="设置">⚙</button>`;
+        ${orphanN ? `<button type="button" data-act="orphans" class="is-warn">失锚 ${orphanN}</button>` : ''}`;
     }
 
     showOrphans() {

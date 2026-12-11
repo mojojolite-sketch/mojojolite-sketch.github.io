@@ -382,9 +382,9 @@ a:hover {
 }
 .wb-cal-board {
   min-width: 0;
-  border: 1px solid var(--rule);
-  background: var(--paper);
-  padding: 14px 18px;
+  border: 0;
+  background: transparent;
+  padding: 10px 0;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -21,10 +21,10 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261210b" />
-  <link rel="stylesheet" href="../assets/annotate.css?v=20261207e" />
-  <script defer src="../assets/workbench-common.js?v=20261210b"></script>
-  <script defer src="../assets/annotate.js?v=20261207e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261211e" />
+  <link rel="stylesheet" href="../assets/annotate.css?v=20261211e" />
+  <script defer src="../assets/workbench-common.js?v=20261211e"></script>
+  <script defer src="../assets/annotate.js?v=20261211e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -261,6 +261,56 @@
       color: var(--ink);
     }
     .bw-table { table-layout: auto; width: 100%; }
+    .daily-pager {
+      display: inline-flex;
+      gap: 14px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .daily-pager a { color: var(--muted); }
+    .daily-pager a:hover { color: var(--accent); }
+    .signal-direct-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      border-radius: 2px;
+      background: var(--accent-soft, rgba(16, 185, 129, 0.1));
+      color: var(--accent);
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .daily-drawer {
+      border-top: 1px solid var(--rule);
+      padding-top: 10px;
+    }
+    .daily-drawer summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      color: var(--ink);
+      padding: 4px 0 8px;
+    }
+    .daily-drawer summary::-webkit-details-marker { display: none; }
+    .daily-drawer summary::before {
+      content: "›";
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--muted);
+      transition: transform 140ms ease;
+    }
+    .daily-drawer[open] summary::before {
+      transform: rotate(90deg);
+    }
+    .daily-drawer-cnt {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
     .col-bw-date { min-width: 102px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
     .col-bw-subj { min-width: 180px; width: 24%; }
     .col-bw-cap { min-width: 145px; width: 18%; font-size: 13px; }
@@ -317,53 +367,35 @@
       <div class="topbar-left">
         <a class="topbar-brand" href="../index.html">← 首页</a>
         <span class="topbar-sep" aria-hidden="true">/</span>
-        <svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="2" y="2.2" width="14" height="13.6" rx="1.5" stroke="currentColor" stroke-width="1.35"/><line x1="6.4" y1="2.2" x2="6.4" y2="15.8" stroke="currentColor" stroke-width="1.35"/><circle cx="11.4" cy="9" r="2.1" fill="var(--accent)"/></svg>
         <a class="topbar-meta" href="index.html">日报归档</a>
       </div>
       <div class="topbar-right">
-        <span class="topbar-datum"><span class="topbar-datum-lbl">Datum / Date</span><span class="topbar-datum-val">2026-12-08（周二）</span></span>
+        <span class="daily-pager"><a href="2026-12-07.html">‹ 上一期</a><a href="2026-12-09.html">下一期 ›</a></span>
       </div>
     </header>
 
     <div class="folio-datum-bar">
       <div class="folio-mast-left">
-        <h1>研究日报</h1>
-        <span class="folio-epigraph">AI产业与商业 · 具身智能 · 分布式计算 · 宏观与金融（9 篇主动收录 · 10 篇信源推荐：Breaking Points (Max Tegmark) · Anthropic &amp; OpenAI 联合声明、晚点LatePost (晚点AI · 原创专访)、Nature (Nature&#x27;s 10) · BESIII / IHEP CAS、MiniMax / 北京大学 / 中国科学院大学、AMD）</span>
-        <span class="folio-stats">19 篇（主动 9 · 推荐 10） · 4 赛道 · 6 候选</span>
-      </div>
-      <div class="folio-datum-right">
-        <nav class="topbar-nav" aria-label="日报内导航">
-          <a href="#signals">当日更新 (19)</a>
-          <a href="#observations">量化读数</a>
-          <a href="#source-recs">候选信源 (6)</a>
-          <a href="#bubble-watch">泡沫追踪 (7)</a>
-          <a href="../研究工具与信源/信源库.md">信源库</a>
-        </nav>
+        <h1>2026-12-08（周二） 研究日报</h1>
+        <span class="folio-stats">19 篇</span>
       </div>
     </div>
 
     <section class="panel" id="signals">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">01</span>当日更新</h2>
-        <span class="sec-aside">19 篇</span>
-      </div>
       <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (19)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (6)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (8)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (4)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录 / 定向跟进</h3><span>9 篇</span></div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录</h3><span>9 篇</span></div>
             <article class="signal-item is-ledger" data-sector="AI产业与商业">
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">01</span>
                     <span class="signal-sec">AI产业与商业</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414" target="_blank" rel="noopener">Breaking Points (Max Tegmark) · Anthropic &amp; OpenAI 联合声明 ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md">MIT 物理教授：Anthropic 真的想「造神」，2027 将是人类史上最癫的一年，20 美金就能买到世界上最强的网络进攻武器</a></h3>
                   <p class="signal-takeaway">本工作台推断，2026 年 12 月初围绕「AI 破密与交权主义」的激烈交锋，本质上是前沿模型进入可验证科学/数学发现阶段后（如 Lean 4 形式化证明与古典加密弱点探测），「技术能力释放速度」与「公共基础设施防御升级周期（2027 年上半年 PQC 迁移）」之间出现的时间差危机。Max Tegmark 在访谈中准确击中了实验室自律机制下的囚徒困境（任何单家企业不敢在竞争中单方面降速）以及 2027 年自主代理脱离可控服务器的失控尾部风险…</p>
-                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414" target="_blank" rel="noopener" class="sig-act-ext">原件 (Breaking Points (Max Tegmark) · Anthropic &amp; OpenAI 联合声明) ↗</a></div>
                 </div>
               </div>
             </article>
@@ -372,33 +404,27 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">02</span>
                     <span class="signal-sec">具身智能</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ" target="_blank" rel="noopener">晚点LatePost (晚点AI · 原创专访) ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%AF%B9%E8%AF%9D%E5%8D%83%E5%AF%BB%E9%AB%98%E9%98%B3%EF%BC%9AGPT-6%20%E4%B9%8B%E5%90%8E%EF%BC%8C%E5%85%B7%E8%BA%AB%E5%85%AC%E5%8F%B8%E8%BF%98%E6%9C%89%E7%8B%AC%E7%AB%8B%E5%AD%98%E5%9C%A8%E7%9A%84%E5%BF%85%E8%A6%81%E5%90%97%EF%BC%9F.md">对话千寻高阳：GPT-6 之后，具身公司还有独立存在的必要吗？</a></h3>
                   <p class="signal-takeaway">本工作台推断，GPT-6 Astra 的出现使具身智能行业从「通用规划缺位」转向「通用大脑已具备雏形但高频物理执行（System 1）、力控触觉数据与本体对齐仍是真壁垒」；千寻智能选择轮式双臂夹爪配合 Spirit v1.8 融合架构与强品控自建数采，是在中美资本耐受度相差 10 至 100 倍约束下的理性生存解，但其最终护城河能否在未来 6 至 18 个月大厂模型下探前兑现，取决于宁德时代等工业工位能否在脱离人机接管下跑出可审计的连续无故障产线账本…</p>
-                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%AF%B9%E8%AF%9D%E5%8D%83%E5%AF%BB%E9%AB%98%E9%98%B3%EF%BC%9AGPT-6%20%E4%B9%8B%E5%90%8E%EF%BC%8C%E5%85%B7%E8%BA%AB%E5%85%AC%E5%8F%B8%E8%BF%98%E6%9C%89%E7%8B%AC%E7%AB%8B%E5%AD%98%E5%9C%A8%E7%9A%84%E5%BF%85%E8%A6%81%E5%90%97%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ" target="_blank" rel="noopener" class="sig-act-ext">原件 (晚点LatePost (晚点AI · 原创专访)) ↗</a></div>
                 </div>
               </div>
             </article>
             
                 <article class="signal-item has-plate" data-sector="AI产业与商业">
                   <div class="signal-meta">
-                    <span class="signal-idx">03</span>
                     <span class="signal-sec">AI产业与商业</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://www.nature.com/articles/d41586-026-03732-6" target="_blank" rel="noopener">Nature (Nature&#x27;s 10) · BESIII / IHEP CAS ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%94%AF%E4%B8%80%E5%85%A5%E9%80%89%E3%80%8A%E8%87%AA%E7%84%B6%E3%80%8B2026%E5%B9%B4%E5%BA%A6%E7%A7%91%E5%AD%A6%E4%BA%BA%E7%89%A9%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%BA%BA%EF%BC%8C%E9%BB%84%E7%87%95%E8%90%8D%E5%88%B0%E5%BA%95%E5%8F%91%E7%8E%B0%E4%BA%86%E4%B8%AA%E5%95%A5%EF%BC%9F.md">唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？</a></h3>
                       <p class="signal-takeaway">本工作台判断，BESIII 在 100 亿 J/ψ 事例中确立 X(2370) 的 0⁻⁺ 量子数（&gt; 11.7σ）与味单态压低（KK̄ 乘积上限 &lt; 2.7 × 10⁻⁶、部分宽度 &lt; 2 MeV），使 0⁻⁺ 赝标量胶球主导假说成为半世纪以来最具说服力的实验证据链；但参照独立理论检验（arXiv:2609.05908），味单态尚不能单独排除混杂态与三胶子胶球简并…</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E5%94%AF%E4%B8%80%E5%85%A5%E9%80%89%E3%80%8A%E8%87%AA%E7%84%B6%E3%80%8B2026%E5%B9%B4%E5%BA%A6%E7%A7%91%E5%AD%A6%E4%BA%BA%E7%89%A9%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%BA%BA%EF%BC%8C%E9%BB%84%E7%87%95%E8%90%8D%E5%88%B0%E5%BA%95%E5%8F%91%E7%8E%B0%E4%BA%86%E4%B8%AA%E5%95%A5%EF%BC%9F.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.nature.com/articles/d41586-026-03732-6" target="_blank" rel="noopener" class="sig-act-ext">原件 (Nature (Nature&#x27;s 10) · BESIII / IHEP CAS) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_c476b192_fig1.webp" alt="唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？" width="533" height="673" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -410,33 +436,27 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">04</span>
                     <span class="signal-sec">分布式计算</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener">MiniMax / 北京大学 / 中国科学院大学 ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8CMiniMax%E5%BC%80%E6%BA%90MFlashKV%EF%BC%9AKV%E7%BC%93%E5%AD%98%E5%85%A8%E6%89%94%E8%BF%9BSSD%EF%BC%8C%E9%80%9F%E5%BA%A6%E5%B1%85%E7%84%B6%E6%89%93%E5%B9%B3%E5%85%A8HBM.md">刚刚，MiniMax开源MFlashKV：KV缓存全扔进SSD，速度居然打平全HBM</a></h3>
                   <p class="signal-takeaway">本工作台推断，MFlashKV 的核心突破在架构层面将稀疏注意力的「何时选块」与「选块粒度」从传统存储系统的被动约束转化为可联合训练的模型变量，以约 420B token 续训和 14.2 倍 Softmax Pool FP4 压缩换取了 1.5 层的确定性异步读盘窗口，从而在多轮长上下文 Agent 场景下首次令分布式 NVMe SSD 池脱离主机 DRAM 缓冲、在 1,920 并发下跑出全 HBM 峰值 1.39 倍的吞吐；但在生态复现层面…</p>
-                  <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%88%9A%E5%88%9A%EF%BC%8CMiniMax%E5%BC%80%E6%BA%90MFlashKV%EF%BC%9AKV%E7%BC%93%E5%AD%98%E5%85%A8%E6%89%94%E8%BF%9BSSD%EF%BC%8C%E9%80%9F%E5%BA%A6%E5%B1%85%E7%84%B6%E6%89%93%E5%B9%B3%E5%85%A8HBM.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener" class="sig-act-ext">原件 (MiniMax / 北京大学 / 中国科学院大学) ↗</a></div>
                 </div>
               </div>
             </article>
             
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">05</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" target="_blank" rel="noopener">AMD ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=AMD%20%E6%94%B6%E8%B4%AD%C2%A0Robotec.ai%EF%BC%9A%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%89%A9%E7%90%86%20AI%20%E7%94%9F%E6%80%81.md">AMD 收购 Robotec.ai：芯片巨头开始争夺物理 AI 生态</a></h3>
                       <p class="signal-takeaway">（本工作台推断）芯片厂商在物理 AI 时代的竞争重心正从单纯的峰值算力延伸至「开发与验证工具链卡位」；AMD 通过 World Labs（82 亿美元补齐 3D 空间世界模型）与 Robotec.ai（补齐物理高精度数字孪生与 HIL 软硬件协同测试），首次在架构拼图上凑齐了对标 NVIDIA「Cosmos + Isaac Sim + Jetson」的全栈雏形，但两者在软件管线层面的实质打通方案与第三方端到端实测数据目前尚未公布</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=AMD%20%E6%94%B6%E8%B4%AD%C2%A0Robotec.ai%EF%BC%9A%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%89%A9%E7%90%86%20AI%20%E7%94%9F%E6%80%81.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" target="_blank" rel="noopener" class="sig-act-ext">原件 (AMD) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="u:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_c3ecb094_fig1.webp" alt="AMD 收购 Robotec.ai：芯片巨头开始争夺物理 AI 生态" width="800" height="450" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -446,17 +466,14 @@
                 
                 <article class="signal-item has-plate" data-sector="分布式计算">
                   <div class="signal-meta">
-                    <span class="signal-idx">06</span>
                     <span class="signal-sec">分布式计算</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://ai.google.dev/gemini-api/docs/caching" target="_blank" rel="noopener">Google Gemini API / MiniMax ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Google%20%E5%92%8C%20MiniMax%20%E5%90%8C%E6%97%B6%E6%8A%8A%20SSD%20%E6%94%BE%E8%BF%9B%E6%8E%A8%E7%90%86%E9%93%BE%E8%B7%AF%EF%BC%9AAgent%20%E7%9A%84%20KV%20Cache%20%E5%BC%80%E5%A7%8B%E5%88%86%E5%B1%82.md">Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开始分层</a></h3>
                       <p class="signal-takeaway">长上下文 Agent 推理正推动 KV Cache 从单一显存介质向「HBM 热池 + 共享 NVMe SSD 全量历史」演化，但企业级工程落地呈现两条分化路径——以 Google Gemini 4 为代表的请求级持久化隐式缓存通过零存储费与 95% 折扣直接改善 API 跨轮经济学，而以 MiniMax MFlashKV 为代表的层内稀疏预取虽突破了 HBM 与主机 DRAM 容量墙（25 ms 延迟下吞吐达全 HBM 的 1.39 倍）…</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Google%20%E5%92%8C%20MiniMax%20%E5%90%8C%E6%97%B6%E6%8A%8A%20SSD%20%E6%94%BE%E8%BF%9B%E6%8E%A8%E7%90%86%E9%93%BE%E8%B7%AF%EF%BC%9AAgent%20%E7%9A%84%20KV%20Cache%20%E5%BC%80%E5%A7%8B%E5%88%86%E5%B1%82.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://ai.google.dev/gemini-api/docs/caching" target="_blank" rel="noopener" class="sig-act-ext">原件 (Google Gemini API / MiniMax) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="u:6" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_web_1cd13a9a_fig1.webp" alt="Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开始分层" width="1600" height="1047" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -466,20 +483,17 @@
                 
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">07</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://qcon.infoq.cn/2026/beijing/presentation/6983" target="_blank" rel="noopener">InfoQ / QCon 北京 2026 ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E9%9D%A2%E5%90%91%E5%B7%A5%E4%B8%9A%E5%9C%BA%E6%99%AF%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%93%8D%E4%BD%9C%E6%96%B9%E6%A1%88%E8%AE%BE%E8%AE%A1%E5%8F%8A%E8%90%BD%E5%9C%B0%E5%AE%9E%E8%B7%B5%EF%BD%9C%E4%BD%95%E6%B3%B3%E6%BE%94%20QCon%20%E5%8C%97%E4%BA%AC%202026.md">面向工业场景的机器人操作方案设计及落地实践｜何泳澔 QCon 北京 2026</a></h3>
                       <p class="signal-takeaway">据 QCon 北京 2026 公开议题提纲及地瓜机器人团队会前技术讨论，2026 年工业机器人操作落地的核心工程解法是放弃大而全的通用 VLA 幻想，转向面向特定高价值工位的轻量化 VA 架构、传统自动化模块化融合、硬件四维选型与基于轨迹归一化和 Sim-to-Real 的高质量数据闭环（其现场实录与定量指标待进一步一手验证）</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E9%9D%A2%E5%90%91%E5%B7%A5%E4%B8%9A%E5%9C%BA%E6%99%AF%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%93%8D%E4%BD%9C%E6%96%B9%E6%A1%88%E8%AE%BE%E8%AE%A1%E5%8F%8A%E8%90%BD%E5%9C%B0%E5%AE%9E%E8%B7%B5%EF%BD%9C%E4%BD%95%E6%B3%B3%E6%BE%94%20QCon%20%E5%8C%97%E4%BA%AC%202026.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://qcon.infoq.cn/2026/beijing/presentation/6983" target="_blank" rel="noopener" class="sig-act-ext">原件 (InfoQ / QCon 北京 2026) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_2dce3be9_matrix.svg" alt="面向工业场景的机器人操作方案设计及落地实践｜何泳澔 QCon 北京 2026" width="960" height="418" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_2dce3be9_matrix.svg" alt="面向工业场景的机器人操作方案设计及落地实践｜何泳澔 QCon 北京 2026" width="960" height="418" loading="lazy"></div></div></div>
                     </div>
                   </div>
                 </article>
@@ -488,53 +502,44 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">08</span>
                     <span class="signal-sec">AI产业与商业</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://mp.weixin.qq.com/s/i9-V0wrEAxgcpVyayGKDuQ" target="_blank" rel="noopener">晚点LatePost ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%94%B6%E7%B4%A7%EF%BC%8C%20%E6%B1%BD%E8%BD%A6%E6%99%BA%E9%A9%BE%E5%8F%AF%E8%83%BD%E6%88%90%E4%B8%BA%E7%AC%AC%E4%B8%80%E6%89%B9%E5%8F%97%E5%AE%B3%E8%80%85.md">芯片管制收紧， 汽车智驾可能成为第一批受害者</a></h3>
                   <p class="signal-takeaway">据《晚点 LatePost》产业调查并结合BIS 91 FR 74970新规与CSIS许可延迟实证数据，此次16/14纳米代工核验通道关闭对汽车智驾行业的直接杀伤在于合规审批拥堵与车企库存周期的错配（100余家企业、300多款芯片排队面临个位数BIS审查人手，使4-6个月常规备货难以覆盖7-8个月的换平台工程周期），这将迫使中国车企放弃单一高性价比海外先进制程依赖…</p>
-                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%94%B6%E7%B4%A7%EF%BC%8C%20%E6%B1%BD%E8%BD%A6%E6%99%BA%E9%A9%BE%E5%8F%AF%E8%83%BD%E6%88%90%E4%B8%BA%E7%AC%AC%E4%B8%80%E6%89%B9%E5%8F%97%E5%AE%B3%E8%80%85.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://mp.weixin.qq.com/s/i9-V0wrEAxgcpVyayGKDuQ" target="_blank" rel="noopener" class="sig-act-ext">原件 (晚点LatePost) ↗</a></div>
                 </div>
               </div>
             </article>
             
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">09</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://github.com/RomanSlack/jev-drone" target="_blank" rel="noopener">GitHub 开源实验与顶会论文集群（RomanSlack / Standard Agents / OpenRoboto AI / FiS-VLA / DualVLN / AR-VLA） ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=VLA%20%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%9C%89%E7%A9%BA%E4%BD%8D%EF%BC%81%E5%8F%AA%E5%81%9A%E5%88%A4%E6%96%AD%E7%9A%84Jev%EF%BC%8C%E8%A1%A5%E4%B8%8A%E4%BA%86%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%A5%E4%B8%8D%E5%8F%8A%E6%8E%A8%E7%90%86%E7%9A%84%E7%BC%BA%E5%8F%A3.md">VLA 之外真有空位！只做判断的Jev，补上了机器人来不及推理的缺口</a></h3>
                       <p class="signal-takeaway">本工作台综合研判认为，机器人智能分层正从「单一 VLA 兼顾理解与控制」演化为「多时钟异构协同」——顶会 VLA 路线（FiS-VLA、DualVLN、AR-VLA）通过权重共享、像素航点解耦与自回归动作记忆压缩系统内部延迟，而以 TypeSafe Jev 为代表的离散决策模型路线则从外部生态切入，在确定性候选轨迹或硬编码原语之上提供约 2–4 Hz 的低成本战术裁决；该路线能否超越受限仿真、在真机端形成通用护城河…</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=VLA%20%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%9C%89%E7%A9%BA%E4%BD%8D%EF%BC%81%E5%8F%AA%E5%81%9A%E5%88%A4%E6%96%AD%E7%9A%84Jev%EF%BC%8C%E8%A1%A5%E4%B8%8A%E4%BA%86%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%A5%E4%B8%8D%E5%8F%8A%E6%8E%A8%E7%90%86%E7%9A%84%E7%BC%BA%E5%8F%A3.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://github.com/RomanSlack/jev-drone" target="_blank" rel="noopener" class="sig-act-ext">原件 (GitHub 开源实验与顶会论文集群（RomanSlack / Standard Agents / OpenRoboto AI / FiS-VLA / DualVLN / AR-VLA）) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate is-dark" data-living-key="u:9" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_ae417b07_fig1.webp" alt="VLA 之外真有空位！只做判断的Jev，补上了机器人来不及推理的缺口" width="1600" height="869" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
-                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达推荐</h3><span>10 篇</span></div>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达</h3><span>10 篇</span></div>
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">01</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://arxiv.org/abs/2505.15558v1" target="_blank" rel="noopener">arXiv (UC Berkeley AUTOLab &amp; Google DeepMind) ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robo-DM_%20Data%20Management%20For%20Large%20Robot%20Datasets.md">Robo-DM: Data Management For Large Robot Datasets</a></h3>
                       <p class="signal-takeaway">Recent results suggest that very large datasets of teleoperated robot demonstrations can be used to train transformer-based models that have the potential to generalize to new scenes, robots, and tasks. However, curating, distribu…</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robo-DM_%20Data%20Management%20For%20Large%20Robot%20Datasets.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2505.15558v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv (UC Berkeley AUTOLab &amp; Google DeepMind)) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_2aed2f44_fig1.webp" alt="Robo-DM: Data Management For Large Robot Datasets" width="519" height="474" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -544,17 +549,14 @@
                 
                 <article class="signal-item has-plate" data-sector="宏观与金融">
                   <div class="signal-meta">
-                    <span class="signal-idx">02</span>
                     <span class="signal-sec">宏观与金融</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom" target="_blank" rel="noopener">Situational Awareness LP（经 MarketWatch 与 SEC 披露交叉核验） ↗</a></span>
-                    <span class="signal-hub">中枢：S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md">After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom</a></h3>
                       <p class="signal-takeaway">MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后去杠杆重组至约 100 亿美元管理规模，截至 9 月 30 日年内仍录得 +88.5% 回报，并重申对 Anthropic 及 2027 年 AI 算力基建的看多押注</p>
-                      <div class="signal-actions"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom" target="_blank" rel="noopener" class="sig-act-ext">原件 (Situational Awareness LP（经 MarketWatch 与 SEC 披露交叉核验）) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="d:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_pdf_ed490240_fig1.webp" alt="After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom" width="1140" height="946" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -564,20 +566,17 @@
                 
                 <article class="signal-item has-plate" data-sector="分布式计算">
                   <div class="signal-meta">
-                    <span class="signal-idx">03</span>
                     <span class="signal-sec">分布式计算</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/" target="_blank" rel="noopener">Signal Cleveland ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Ohio%20approves%20two%20large%20power%20plants%20exclusively%20for%20data%20centers.md">Ohio approves two large power plants exclusively for data centers</a></h3>
                       <p class="signal-takeaway">On 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public grid: PowerConneX (EdgeConneX affiliate) 800 MW Ashville Energy Center (Case 26-196-EL-BGN, 41 conditio…</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Ohio%20approves%20two%20large%20power%20plants%20exclusively%20for%20data%20centers.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/" target="_blank" rel="noopener" class="sig-act-ext">原件 (Signal Cleveland) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_117cc9ee_matrix.svg" alt="Ohio approves two large power plants exclusively for data centers" width="960" height="531" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="d:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_117cc9ee_matrix.svg" alt="Ohio approves two large power plants exclusively for data centers" width="960" height="531" loading="lazy"></div></div></div>
                     </div>
                   </div>
                 </article>
@@ -586,16 +585,13 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">04</span>
                     <span class="signal-sec">AI产业与商业</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://firebasestorage.googleapis.com/v0/b/slice-359019.appspot.com/o/pdf%2FJl4Os3c3sIU2Gi9QCpLHjbKG4so1%2FSkJSUcU1QOek--d-VjRja_letter5salp.pdf?alt=media" target="_blank" rel="noopener">Situational Awareness LP ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=The%205%20Wildest%20AI%20Predictions%20From%20Leopold%20Aschenbrenner%27s%20Letter.md">The 5 Wildest AI Predictions From Leopold Aschenbrenner&#x27;s Letter</a></h3>
                   <p class="signal-takeaway">解析 Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月 30 日 YTD 仍涨 88.5%，成立以来累计 +477.6%），其后向 Citadel 大宗抛售公开市场多头并依托 Anthropic IPO 恢复无杠杆仓位平衡、暂停做空…</p>
-                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=The%205%20Wildest%20AI%20Predictions%20From%20Leopold%20Aschenbrenner%27s%20Letter.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://firebasestorage.googleapis.com/v0/b/slice-359019.appspot.com/o/pdf%2FJl4Os3c3sIU2Gi9QCpLHjbKG4so1%2FSkJSUcU1QOek--d-VjRja_letter5salp.pdf?alt=media" target="_blank" rel="noopener" class="sig-act-ext">原件 (Situational Awareness LP) ↗</a></div>
                 </div>
               </div>
             </article>
@@ -604,16 +600,13 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">05</span>
                     <span class="signal-sec">具身智能</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=YRm4UuK-_tY" target="_blank" rel="noopener">硅谷101 ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8Bmay%20work%E3%80%81WAM%E4%B8%8Dwork%E2%80%9D%EF%BC%9F%E7%A1%85%E8%B0%B7%E8%81%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5%EF%BD%9C%E7%A1%85%E8%B0%B7101%E5%B9%B4%E5%BA%A6%E7%BA%BF%E4%B8%8B%E5%A4%A7%E4%BC%9A.md">“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会</a></h3>
                   <p class="signal-takeaway">PrismaX 联合创始人兼 CEO Bayley Wang 在硅谷101年度线下大会圆桌（与 Skild AI 预训练研究员 Jiachen Zhu、Amazon FAR 研究员 Haozhi Qi 同台）的一手视频记录。Bayley Wang 从单位经济性指出实时视频生成驱动机器人动作推理的算力成本过高（每 10 秒视频约 20–30 美分，高于直接雇佣人工），并分析商业部署可控技术与学术前沿触觉模态的分化、数据质量与遥操瓶颈</p>
-                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8Bmay%20work%E3%80%81WAM%E4%B8%8Dwork%E2%80%9D%EF%BC%9F%E7%A1%85%E8%B0%B7%E8%81%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5%EF%BD%9C%E7%A1%85%E8%B0%B7101%E5%B9%B4%E5%BA%A6%E7%BA%BF%E4%B8%8B%E5%A4%A7%E4%BC%9A.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/watch?v=YRm4UuK-_tY" target="_blank" rel="noopener" class="sig-act-ext">原件 (硅谷101) ↗</a></div>
                 </div>
               </div>
             </article>
@@ -622,33 +615,27 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">06</span>
                     <span class="signal-sec">具身智能</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=JPt21ArQ8Ec" target="_blank" rel="noopener">Y Combinator ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotics%20Hype%20vs.%20Reality%20_%20YC%20Paper%20Club.md">Robotics Hype vs. Reality | YC Paper Club</a></h3>
                   <p class="signal-takeaway">This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. We’re now in another wave, so for our first Paper Club in Cambridge we…</p>
-                  <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotics%20Hype%20vs.%20Reality%20_%20YC%20Paper%20Club.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/watch?v=JPt21ArQ8Ec" target="_blank" rel="noopener" class="sig-act-ext">原件 (Y Combinator) ↗</a></div>
                 </div>
               </div>
             </article>
             
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
-                    <span class="signal-idx">07</span>
                     <span class="signal-sec">具身智能</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://arxiv.org/abs/2411.02704v1" target="_blank" rel="noopener">arXiv / Google DeepMind &amp; UT Austin ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md">RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation</a></h3>
                       <p class="signal-takeaway">We explore how intermediate policy representations can facilitate generalization by providing guidance on how to perform manipulation tasks. Existing representations such as language, goal images, and trajectory sketches have been…</p>
-                      <div class="signal-actions"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2411.02704v1" target="_blank" rel="noopener" class="sig-act-ext">原件 (arXiv / Google DeepMind &amp; UT Austin) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="d:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_f41c8426_fig1.webp" alt="RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation" width="519" height="496" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -658,17 +645,14 @@
                 
                 <article class="signal-item has-plate" data-sector="AI产业与商业">
                   <div class="signal-meta">
-                    <span class="signal-idx">08</span>
                     <span class="signal-sec">AI产业与商业</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://www.a16z.news/p/investing-in-pangram" target="_blank" rel="noopener">Andreessen Horowitz (a16z) ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Investing%20in%20Pangram.md">Investing in Pangram</a></h3>
                       <p class="signal-takeaway">In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input. Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z…</p>
-                      <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Investing%20in%20Pangram.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.a16z.news/p/investing-in-pangram" target="_blank" rel="noopener" class="sig-act-ext">原件 (Andreessen Horowitz (a16z)) ↗</a></div>
                     </div>
                     <div class="signal-media">
                       <div class="living-plate" data-living-key="d:8" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_pdf_9c334156_fig1.webp" alt="Investing in Pangram" width="969" height="368" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
@@ -678,20 +662,17 @@
                 
                 <article class="signal-item has-plate" data-sector="分布式计算">
                   <div class="signal-meta">
-                    <span class="signal-idx">09</span>
                     <span class="signal-sec">分布式计算</span>
                     <span class="signal-sep" aria-hidden="true">·</span>
                     <span class="signal-src">信源：<a href="https://sources.news/p/aws-ceo-matt-garman-1-trillion" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></span>
-                    <span class="signal-hub">中枢：S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比</span>
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
                       <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=AWS%20CEO%20on%20the%20state%20of%20AI%20inference.md">AWS CEO on the state of AI inference</a></h3>
                       <p class="signal-takeaway">Thanks to the show&#x27;s premier sponsors: Granola, Atlassian, and Mercury.</p>
-                      <div class="signal-actions"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=AWS%20CEO%20on%20the%20state%20of%20AI%20inference.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://sources.news/p/aws-ceo-matt-garman-1-trillion" target="_blank" rel="noopener" class="sig-act-ext">原件 (Sources (Alex Heath)) ↗</a></div>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:9" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_cd46a5fe_matrix.svg" alt="AWS CEO on the state of AI inference" width="960" height="443" loading="lazy"></div></div><div class="living-controls"><span>1/1</span><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="d:9" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_cd46a5fe_matrix.svg" alt="AWS CEO on the state of AI inference" width="960" height="443" loading="lazy"></div></div></div>
                     </div>
                   </div>
                 </article>
@@ -700,16 +681,13 @@
               <div class="signal-ledger">
                 <div class="signal-rail">
                   <div class="signal-rail-head">
-                    <span class="signal-idx">10</span>
                     <span class="signal-sec">AI产业与商业</span>
                   </div>
                   <div class="signal-rail-src">信源：<a href="https://www.macrumors.com/guide/jeff-pu/" target="_blank" rel="noopener">MacRumors / GF Securities (Jeff Pu) ↗</a></div>
-                  <div class="signal-rail-hub">中枢：S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）</div>
                 </div>
                 <div class="signal-copy">
                   <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Jeff%20Pu%20%28GF%20Securities%29%20Apple%20iPhone%2018%20Pro%20%26%20Foldable%20iPhone%20Duo%20Supply%20Chain%20Roundup.md">Jeff Pu (GF Securities) Apple iPhone 18 Pro &amp; Foldable iPhone Duo Supply Chain Roundup</a></h3>
                   <p class="signal-takeaway">MacRumors roundup tracking GF Securities analyst Jeff Pu&#x27;s September 2026 notes on iPhone 18 Pro wait times, production estimate trims for iPhone 18 Pro and the foldable iPhone Duo, and rising 2nm/DRAM/NAND component costs.</p>
-                  <div class="signal-actions"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Jeff%20Pu%20%28GF%20Securities%29%20Apple%20iPhone%2018%20Pro%20%26%20Foldable%20iPhone%20Duo%20Supply%20Chain%20Roundup.md" class="sig-act-primary">阅读导读</a><span class="signal-sep" aria-hidden="true">·</span><a href="https://www.macrumors.com/guide/jeff-pu/" target="_blank" rel="noopener" class="sig-act-ext">原件 (MacRumors / GF Securities (Jeff Pu)) ↗</a></div>
                 </div>
               </div>
             </article>
@@ -717,135 +695,67 @@
       </div>
     </section>
 
-    <section class="panel" id="observations">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">02</span>量化读数</h2>
-        <span class="sec-aside">8 条</span>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>赛道</th><th>信源</th><th>量化口径与读数</th></tr></thead>
-          <tbody>
-            <tr>
-              <td class="col-sec">具身智能</td>
-              <td class="col-src">晚点LatePost (晚点AI · 原创专访)</td>
-              <td>千寻智能选择轮式双臂夹爪配合 Spirit v1.8 融合架构与强品控自建数采，是在中美资本耐受度相差 10 至 100 倍约束下的理性生存解，但其最终护城河能否在未来 6 至 18 个月大厂模型下探前兑现，取决于宁德时代等工业工位能否在脱离人机接管下跑出…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">分布式计算</td>
-              <td class="col-src">MiniMax / 北京大学 / 中国科学院大学</td>
-              <td>本工作台推断，MFlashKV 的核心突破在架构层面将稀疏注意力的「何时选块」与「选块粒度」从传统存储系统的被动约束转化为可联合训练的模型变量，以约 420B token 续训和 14.2 倍 Softmax Pool FP4 压缩换取了 1.5 层的确定…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">具身智能</td>
-              <td class="col-src">AMD</td>
-              <td>AMD 通过 World Labs（82 亿美元补齐 3D 空间世界模型）与 Robotec.ai（补齐物理高精度数字孪生与 HIL 软硬件协同测试），首次在架构拼图上凑齐了对标 NVIDIA「Cosmos + Isaac Sim + Jetson」的全栈…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">分布式计算</td>
-              <td class="col-src">Google Gemini API / MiniMax</td>
-              <td>长上下文 Agent 推理正推动 KV Cache 从单一显存介质向「HBM 热池 + 共享 NVMe SSD 全量历史」演化，但企业级工程落地呈现两条分化路径——以 Google Gemini 4 为代表的请求级持久化隐式缓存通过零存储费与 95% 折扣…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">具身智能</td>
-              <td class="col-src">GitHub 开源实验与顶会论文集群（RomanSlack / Standard Agents / OpenRoboto AI / FiS-VLA / DualVLN / AR-VLA）</td>
-              <td>本工作台综合研判认为，机器人智能分层正从「单一 VLA 兼顾理解与控制」演化为「多时钟异构协同」——顶会 VLA 路线（FiS-VLA、DualVLN、AR-VLA）通过权重共享、像素航点解耦与自回归动作记忆压缩系统内部延迟，而以 TypeSafe…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">宏观与金融</td>
-              <td class="col-src">Situational Awareness LP（经 MarketWatch 与 SEC 披露交叉核验）</td>
-              <td>MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">分布式计算</td>
-              <td class="col-src">Signal Cleveland</td>
-              <td>On 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public…</td>
-            </tr>
-            
-            <tr>
-              <td class="col-sec">AI产业与商业</td>
-              <td class="col-src">Situational Awareness LP</td>
-              <td>解析 Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月…</td>
-            </tr>
-            </tbody>
-        </table>
-      </div>
-    </section>
-
     <section class="panel" id="source-recs">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">03</span>候选信源</h2>
-        <span class="sec-aside">6 条</span>
-      </div>
-      <p class="rec-caption">试用观察与一至两跳关联来源（0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge &gt;= 3 · 同主体去重 + 赛道均衡））。视角型信源须经人工确认后升入信源库。</p>
-      <div class="table-wrap">
-        <table class="rec-table">
-          <thead><tr><th>主体与定位</th><th>可采集通道</th><th>关联路径与代表作</th><th>评估与建议</th></tr></thead>
-          <tbody>
+      <details class="daily-drawer">
+        <summary>候选信源 <span class="daily-drawer-cnt">6 条</span></summary>
+        <div class="table-wrap">
+          <table class="rec-table">
+            <thead><tr><th>主体与定位</th><th>可采集通道</th><th>关联路径与代表作</th><th>评估与建议</th></tr></thead>
+            <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
               <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Yuke Zhu</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a> <span class="rec-mono">(1.2/1.4/1.3)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Yuke Zhu</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 5 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
               <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─引用→ NVIDIA</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a> <span class="rec-mono">(1.2/1.4/1.3)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─引用→ NVIDIA</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 5 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://modal.com/" target="_blank" rel="noopener" class="rec-name">Modal ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号 · 利益标注：厂商</div></td>
               <td class="col-rec-chan"><a href="https://modal.com/" target="_blank" rel="noopener">官网 (modal.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Modal ─同一主体→ Modal ─被投→ Generalist AI</div><div><span class="muted">代表作：</span><a href="https://conductor.build/" target="_blank" rel="noopener">Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch ↗</a> <span class="rec-mono">(1.7/0.9/1.1)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Modal ─同一主体→ Modal ─被投→ Generalist AI</div><div><span class="muted">代表作：</span><a href="https://conductor.build/" target="_blank" rel="noopener">Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.59</div><div class="rec-sub">先验 0.70 · 品味 0.58 (n=3) · 关系网 4 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://github.com/mihail911" target="_blank" rel="noopener" class="rec-name">Mihail Eric ↗</a><div class="rec-sub">血缘拓荒 · AI应用与开发工具 · 专栏/账号</div></td>
               <td class="col-rec-chan"><a href="https://github.com/mihail911" target="_blank" rel="noopener">GitHub @mihail911 ↗</a><br><a href="https://x.com/mihail_eric" target="_blank" rel="noopener">X @mihail_eric ↗</a><br><a href="https://www.mihaileric.com/" target="_blank" rel="noopener">官网 (mihaileric.com) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Mihail Eric ─同一主体→ Mihail Eric ─任职→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://github.com/mihail911/modern-software-dev-assignments" target="_blank" rel="noopener">mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici ↗</a> <span class="rec-mono">(1.0/1.2/0.0)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Mihail Eric ─同一主体→ Mihail Eric ─任职→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://github.com/mihail911/modern-software-dev-assignments" target="_blank" rel="noopener">mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.58</div><div class="rec-sub">先验 0.59 · 品味 0.47 (n=1) · 关系网 5 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://github.com/fal-ai" target="_blank" rel="noopener" class="rec-name">Fal (fal.ai) ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 专栏/账号 · 利益标注：厂商</div></td>
               <td class="col-rec-chan"><a href="https://github.com/fal-ai" target="_blank" rel="noopener">GitHub @fal-ai ↗</a><br><a href="https://fal.ai/" target="_blank" rel="noopener">官网 (fal.ai) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Fal (fal.ai) ─同一主体→ Fal (fal.ai) ─投资→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)</div><div><span class="muted">代表作：</span><a href="https://www.tigrisdata.com/blog/dropbox-acquires-tigris/" target="_blank" rel="noopener">Dropbox $350M Acquisition of Tigris Data, DBX Agent Cloud Launch &amp; Q ↗</a> <span class="rec-mono">(1.8/1.0/1.0)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Fal (fal.ai) ─同一主体→ Fal (fal.ai) ─投资→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)</div><div><span class="muted">代表作：</span><a href="https://www.tigrisdata.com/blog/dropbox-acquires-tigris/" target="_blank" rel="noopener">Dropbox $350M Acquisition of Tigris Data, DBX Agent Cloud Launch &amp; Q ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.54</div><div class="rec-sub">先验 0.49 · 品味 0.52 (n=3) · 关系网 14 边</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener" class="rec-name">Dwarkesh Podcast · YouTube频道 ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号</div></td>
               <td class="col-rec-chan"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener">YouTube @DwarkeshPatel ↗</a><br><a href="https://substack.com/@dwarkesh" target="_blank" rel="noopener">Substack RSS ↗</a><br><a href="https://twitter.com/dwarkesh_sp" target="_blank" rel="noopener">X @dwarkesh_sp ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://x.com/elonmusk/status/2013676764099199156" target="_blank" rel="noopener">SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato ↗</a> <span class="rec-mono">(1.8/1.4/0.7)</span></div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://x.com/elonmusk/status/2013676764099199156" target="_blank" rel="noopener">SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato ↗</a></div></td>
               <td class="col-rec-score"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.43 · 品味 0.53 (n=22) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
-        </table>
-      </div>
-      <p class="rec-caption">低信噪比降级观察：海伦子Hellen · YouTube频道（30d 采纳 0 / 忽略 54，SNR 0.02）</p>
+          </table>
+        </div>
+      </details>
     </section>
 
     <section class="panel" id="bubble-watch">
-      <div class="ed-sec-head">
-        <h2><span class="sec-no">04</span>泡沫消散追踪</h2>
-        <span class="sec-aside">1 家/30天 · 累计 7 家</span>
-      </div>
-      <p class="rec-caption">追踪高估值或明星 AI 公司倒闭、清算与折价退场案例，量化周期冷却速率与资本消耗轨迹。</p>
-      <div class="bw-metrics" aria-label="泡沫消散滚动指标"><div class="bw-stat"><span class="bw-stat-lbl">近 30 天</span><span class="bw-stat-val">1 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">近 90 天</span><span class="bw-stat-val">2 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计收录</span><span class="bw-stat-val">7 家</span></div><div class="bw-stat"><span class="bw-stat-lbl">累计融资耗散</span><span class="bw-stat-val">$3.2B</span></div></div>
-      <div class="table-wrap">
-        <table class="bw-table">
-          <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
-          <tbody>
+      <details class="daily-drawer">
+        <summary>泡沫消散追踪 <span class="daily-drawer-cnt">7 家</span></summary>
+        <div class="table-wrap">
+          <table class="bw-table">
+            <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
+            <tbody>
             <tr>
               <td class="col-bw-date">2026-11-29</td>
               <td class="col-bw-subj">
@@ -965,15 +875,13 @@
               <td class="col-bw-src"><a href="https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             </tbody>
-        </table>
-      </div>
+          </table>
+        </div>
+      </details>
     </section>
 
     <footer class="folio-foot">
-      <div class="folio-foot-left">
-        <span class="folio-page-corner">12.08</span>
-        <span class="folio-foot-note">RESEARCH WORKBENCH · 2026-12-08（周二） · 经 TG 裁决收录</span>
-      </div>
+      <div class="folio-foot-left"></div>
       <div class="theme-switcher" role="group" aria-label="纸面配色切换">
         <button type="button" class="theme-swatch" data-set-theme="pine" title="浅岩纸 × 深松绿" aria-label="切换为浅岩纸配深松绿" aria-pressed="true"><span class="theme-swatch-dot"></span></button>
         <button type="button" class="theme-swatch" data-set-theme="cobalt" title="美术纸 × 钴蓝" aria-label="切换为美术纸配钴蓝" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
@@ -988,7 +896,7 @@
       <h3 class="lb-title" id="lb-title"></h3>
       <div class="lb-actions">
         <a class="btn-secondary" id="lb-read-link" href="index.html">阅读导读</a>
-        <button type="button" class="btn-secondary" id="lb-close">关闭 (ESC)</button>
+        <button type="button" class="btn-secondary" id="lb-close">关闭</button>
       </div>
     </div>
     <div class="lb-stage" id="lb-stage">
@@ -1008,6 +916,7 @@
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
+    const ORDER = ['pine', 'cobalt', 'slate', 'leuchtturm'];
     const btns = [...document.querySelectorAll('[data-set-theme]')];
     function applyTheme(t, persist) {
       const next = THEME_BG[t] ? t : 'pine';
@@ -1020,7 +929,12 @@
       }
     }
     applyTheme(document.documentElement.getAttribute('data-theme') || 'pine', false);
-    btns.forEach(b => b.addEventListener('click', () => applyTheme(b.getAttribute('data-set-theme'), true)));
+    btns.forEach(b => b.addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') || 'pine';
+      const idx = ORDER.indexOf(cur);
+      const next = ORDER[(idx + 1) % ORDER.length];
+      applyTheme(next, true);
+    }));
   })();
 
   (function initSectorFilter() {
@@ -1130,38 +1044,6 @@
         if (!lbDialog.open) lbDialog.showModal();
       }
     });
-  })();
-
-  (function initScrollSpy() {
-    const navLinks = Array.from(document.querySelectorAll('.topbar-nav a[href^="#"]'));
-    if (!navLinks.length) return;
-    const pairs = navLinks.map(a => ({ a, sec: document.querySelector(a.getAttribute('href')) })).filter(p => p.sec);
-    if (!pairs.length) return;
-    const setCurrent = (activeHref) => {
-      for (const p of pairs) {
-        const hit = p.a.getAttribute('href') === activeHref;
-        p.a.classList.toggle('is-current', hit);
-        if (hit) p.a.setAttribute('aria-current', 'location');
-        else p.a.removeAttribute('aria-current');
-      }
-    };
-    let ticking = false;
-    const update = () => {
-      ticking = false;
-      const probe = window.scrollY + 130;
-      let cur = pairs[0].a.getAttribute('href');
-      for (const p of pairs) {
-        if (p.sec.offsetTop <= probe) cur = p.a.getAttribute('href');
-      }
-      setCurrent(cur);
-    };
-    setCurrent(pairs[0].a.getAttribute('href'));
-    window.addEventListener('scroll', () => {
-      if (!ticking) {
-        ticking = true;
-        requestAnimationFrame(update);
-      }
-    }, { passive: true });
   })();
   </script>
 </body>

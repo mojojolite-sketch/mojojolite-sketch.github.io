@@ -239,17 +239,11 @@ const escHtml = RWCommon.escHtml;
         + '</div></div>'
         + '<div class="plate-specimen">'
         + '<div class="topic-legend-bar" style="padding:0;gap:4px 12px;">'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-hard"></span>硬证据</span>'
+        + '<span class="topic-legend-item"><span class="topic-legend-dot is-hard"></span>硬证据（披露/论文/工程）</span>'
         + '<span class="topic-legend-item"><span class="topic-legend-dot is-secondary"></span>访谈/研报</span>'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-news"></span>动态</span>'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-fresh"></span>近7天</span>'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-bridge"></span>跨题</span>'
-        + '<span class="topic-legend-item"><span class="topic-legend-line"></span>共现/互引</span>'
+        + '<span class="topic-legend-item"><span class="topic-legend-dot is-news"></span>市场动态</span>'
         + '</div>'
-        + '<div class="stage-ctrl-group">'
-        + '<span>' + escHtml(stats.join(' · ')) + '</span>'
-        + '<a href="' + escHtml(s.mapUrl) + '">关系网与完整图谱 ↗</a>'
-        + '</div></div>'
+        + '</div>'
         + '</div>'
         + '</div>';
     } else {
@@ -298,11 +292,11 @@ function fmtSummary(s, maxLen = 96) {
   return str.length > maxLen ? str.slice(0, maxLen) + '…' : str;
 }
 
-function rowHtml(item, summary) {
+function rowHtml(item, summary, showSec = true) {
   return `
     <tr>
       <td class="r-badge">${escHtml(item.badge)}</td>
-      <td class="r-sec">${escHtml(item.sector)}</td>
+      ${showSec ? `<td class="r-sec">${escHtml(item.sector)}</td>` : ''}
       <td>
         <a class="r-title" href="${escHtml(item.url)}">${escHtml(item.title)}</a>
         ${summary ? '<span class="r-sum">' + escHtml(summary) + '</span>' : ''}
@@ -348,22 +342,22 @@ function renderPortalLivingPlate(c) {
   if (!frames.length) return '';
   const f0 = frames[0];
   const darkCls = f0.isDark ? ' is-dark' : '';
-  const multiCtrl = frames.length > 1
-    ? `<div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div>`
-    : '<span>1/1</span>';
+  const controlsHtml = frames.length > 1
+    ? `<div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div>`
+    : '';
   return `<div class="living-plate${darkCls}" data-living-key="${escHtml(c.key)}" data-cur="0">`
     + `<div class="living-stage" data-lp-open title="点击放大阅图">`
     + `<div class="living-frame" style="height:160px;"><img src="${escHtml(f0.src)}" alt="${escHtml(c.title)}" width="${Number(f0.w) || 1200}" height="${Number(f0.h) || 675}" loading="lazy"></div>`
     + `</div>`
-    + `<div class="living-controls">${multiCtrl}<button type="button" class="living-zoom" data-lp-open>放大</button></div>`
+    + controlsHtml
     + `</div>`;
 }
 
 function renderArchive() {
-  const q = qInput.value.trim().toLowerCase();
+  const q = qInput ? qInput.value.trim().toLowerCase() : '';
   if (!q && activeKind === 'recommended') {
     clearBtn.style.display = 'none';
-    resultsEl.innerHTML = '<table class="res-table"><tbody>' + RECS.map(item => rowHtml(item, item.summary)).join('') + '</tbody></table>';
+    resultsEl.innerHTML = '<table class="res-table"><tbody>' + RECS.map(item => rowHtml(item, item.summary, false)).join('') + '</tbody></table>';
     return;
   }
   clearBtn.style.display = 'inline-block';
@@ -396,9 +390,8 @@ function renderArchive() {
         + `<div class="dispatch-meta"><span>${escHtml(c.sector)} · ${escHtml(c.source)}</span><span>${escHtml(c.date)}</span></div>`
         + `<h3 class="dispatch-title"><a href="${escHtml(c.blogUrl)}">${escHtml(c.title)}</a></h3>`
         + `<div class="dispatch-body">${renderPortalLivingPlate(c)}<p>${escHtml(fmtSummary(c.summary, 180))}</p></div>`
-        + `<div class="dispatch-foot"><a href="${escHtml(c.blogUrl)}">阅读导读</a>`
-        + (c.originUrl ? `<a href="${escHtml(c.originUrl)}" target="_blank" rel="noopener">原件 ↗</a>` : '<span></span>')
-        + `</div></article>`
+        + (c.originUrl ? `<div class="dispatch-foot"><a href="${escHtml(c.originUrl)}" target="_blank" rel="noopener">原件 ↗</a></div>` : '')
+        + `</article>`
       ).join('');
       const moreHtml = filtered.length > shown.length
         ? `<div class="charts-more-bar"><button type="button" class="ent-role-btn" id="charts-load-more">展开更多专题附图（剩余 ${filtered.length - shown.length} 篇） ↓</button></div>`
@@ -446,15 +439,10 @@ function renderArchive() {
       + `<button type="button" class="ent-role-btn${activeEntityRole === 'people' ? ' is-active' : ''}" data-erole="people">人物 (${rCounts.people})</button>`
       + `<button type="button" class="ent-role-btn${activeEntityRole === 'org' ? ' is-active' : ''}" data-erole="org">基金与实验室 (${rCounts.org})</button>`
       + '</div>'
-      + '<div class="ent-subpills">'
+      + `<div class="ent-subpills">`
       + `<button type="button" class="ent-role-btn${activeEntitySort === 'weight' ? ' is-active' : ''}" data-esort="weight">按权重</button>`
       + `<button type="button" class="ent-role-btn${activeEntitySort === 'alpha' ? ' is-active' : ''}" data-esort="alpha">A–Z</button>`
-      + '<div class="ent-legend">'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="companies"></span>公司</span>'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="people"></span>人物</span>'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="funds"></span>基金</span>'
-      + '<span class="ent-legend-item"><span class="ent-dot" data-ecat="labs"></span>实验室</span>'
-      + '</div></div></div>';
+      + '</div></div>';
 
     let bodyHtml = '';
     if (!ordered.length) {
@@ -504,7 +492,7 @@ function renderArchive() {
     + (filtered.length > cap ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>` : '');
 }
 
-qInput.addEventListener('input', renderArchive);
+qInput?.addEventListener('input', renderArchive);
 for (const btn of document.querySelectorAll('#archive-pills button[data-kind]')) {
   btn.addEventListener('click', () => {
     const k = btn.getAttribute('data-kind');
@@ -514,7 +502,7 @@ for (const btn of document.querySelectorAll('#archive-pills button[data-kind]'))
       activeEntitySort = 'weight';
       activeChartSector = 'all';
       chartsPageSize = 12;
-      qInput.value = '';
+      if (qInput) qInput.value = '';
       document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'recommended'));
       renderArchive();
       return;
@@ -551,15 +539,18 @@ RWCommon.initLivingCharts({
   function renderPage(nextPage) {
     page = ((nextPage % totalPages) + totalPages) % totalPages;
     const slice = entries.slice(page * pageSize, (page + 1) * pageSize);
-    listEl.innerHTML = slice.map(item =>
-      '<li class="feed-row">'
-      + '<span class="feed-no">' + escHtml(item.no) + '</span>'
-      + '<div class="feed-content">'
-      + '<span class="feed-sec">' + escHtml(item.sector) + '</span>'
-      + '<a class="feed-ttl" href="' + escHtml(item.href) + '" title="' + escHtml(item.title) + '">' + escHtml(item.title) + '</a>'
-      + '</div>'
-      + '</li>'
-    ).join('');
+    let prevSec = '';
+    listEl.innerHTML = slice.map(item => {
+      const sec = item.sector || '';
+      const secTag = sec !== prevSec ? '<span class="feed-sec">' + escHtml(sec) + '</span>' : '';
+      prevSec = sec;
+      return '<li class="feed-row">'
+        + '<div class="feed-content">'
+        + secTag
+        + '<a class="feed-ttl" href="' + escHtml(item.href) + '" title="' + escHtml(item.title) + '">' + escHtml(item.title) + '</a>'
+        + '</div>'
+        + '</li>';
+    }).join('');
     if (idxEl) idxEl.textContent = (page + 1) + '/' + totalPages;
   }
   prevBtn?.addEventListener('click', () => renderPage(page - 1));

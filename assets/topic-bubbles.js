@@ -31,6 +31,7 @@
     var sectorUrl = String(cfg.sectorUrl || '').replace(/#.*$/, '');
     var onOpenBlog = typeof cfg.onOpenBlog === 'function' ? cfg.onOpenBlog : null;
     var onInspectChange = typeof cfg.onInspectChange === 'function' ? cfg.onInspectChange : null;
+    var onSelectTopic = typeof cfg.onSelectTopic === 'function' ? cfg.onSelectTopic : null;
     var recentFeed = (cfg.recentFeed && Array.isArray(cfg.recentFeed.items) && cfg.recentFeed.items.length > 0) ? cfg.recentFeed : null;
     var showBridgeOverview = false;
 
@@ -222,20 +223,31 @@
           if (curBk) renderTopicDrawer(curBk);
         });
       });
+      topicDrawer.querySelectorAll('[data-jump-archive-topic]').forEach(function (a) {
+        a.addEventListener('click', function (ev) {
+          var el = document.getElementById('sec-archive');
+          if (el) {
+            ev.preventDefault();
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
       wireArticleClicks(topicDrawer);
     }
 
     function renderSidePanelOverview() {
       if (!topicDrawer || !sidePanel) return;
       if (recentFeed && !showBridgeOverview) {
+        var prevFeedTopic = '';
         var feedRowsHtml = recentFeed.items.map(function (it) {
-          var kickerParts = [];
-          if (it.topic) kickerParts.push(it.topic);
-          if (it.date) kickerParts.push(it.date);
+          var tp = it.topic || '';
+          var secLabel = '';
+          if (tp && tp !== prevFeedTopic) secLabel = tp + (it.date ? ' · ' + it.date : '');
+          else if (!tp && it.date) secLabel = it.date;
+          prevFeedTopic = tp;
           return '<li class="feed-row">'
-            + '<span class="feed-no">' + escHtml(it.no || '') + '</span>'
             + '<div class="feed-content">'
-            + (kickerParts.length ? '<span class="feed-sec">' + escHtml(kickerParts.join(' · ')) + '</span>' : '')
+            + (secLabel ? '<span class="feed-sec">' + escHtml(secLabel) + '</span>' : '')
             + '<a class="feed-ttl" ' + articleLinkAttrs(it) + ' title="' + escHtml(it.title || '') + '">' + escHtml(it.title || '') + '</a>'
             + (it.source ? '<span class="feed-src">' + escHtml(it.source) + '</span>' : '')
             + '</div>'
@@ -243,16 +255,13 @@
         }).join('');
         topicDrawer.innerHTML =
           '<div class="rail-head">'
-          + '<span class="rail-kicker"><span class="pulse-dot"></span>' + escHtml(recentFeed.label || '最近更新') + '</span>'
-          + '<span class="rail-cnt">' + escHtml(String(recentFeed.count || recentFeed.items.length)) + ' 篇</span>'
+          + '<span class="rail-kicker">' + escHtml((recentFeed.label || '最近更新') + ' · ' + String(recentFeed.count || recentFeed.items.length) + ' 篇') + '</span>'
           + '</div>'
           + '<div class="drawer-scroll">'
           + '<ol class="feed-list">' + feedRowsHtml + '</ol>'
           + '</div>'
           + '<div class="rail-actions">'
-          + '<a href="' + escHtml(recentFeed.archiveHref || '#sec-archive') + '">全部归档 ↓</a>'
           + '<button type="button" class="rail-switch-btn" data-toggle-bridges="1">跨主题桥梁</button>'
-          + '<a href="' + escHtml(recentFeed.dailyHref || '../daily/index.html') + '">简报归档</a>'
           + '</div>';
         topicDrawer.classList.add('open');
         wireSideDrawerControls();
@@ -308,31 +317,35 @@
         : '';
       var epHtml = renderEpistemicStrip(bk.blogs || []);
       var shownBlogs = filterBucketBlogs(bk.blogs || []);
-      var artsHtml = shownBlogs.map(function (b) {
-        var secTags = (b.secondaryTopics || []).map(function (st) {
-          return '<span class="topic-sec-chip">+ ' + escHtml(st) + '</span>';
-        }).join('');
-        var dkTag = b.docKindLabel ? '<span class="signal-kind-tag" style="margin-right:6px;">' + escHtml(b.docKindLabel) + '</span>' : '';
-        return '<div class="pnp-art-row">'
-          + '<div class="pnp-art-meta">' + dkTag + escHtml(b.date) + (b.source ? ' · ' + escHtml(b.source) : '') + '</div>'
-          + '<div class="pnp-art-ttl"><a ' + articleLinkAttrs(b) + '>' + escHtml(b.title) + '</a>' + secTags + '</div>'
-          + (b.summary ? '<div class="pnp-art-sum">' + escHtml(b.summary) + '</div>' : '')
-          + '</div>';
-      }).join('') || '<p class="pnp-det-body">暂无匹配该体裁的文章</p>';
+      var archiveArticlesBody = onSelectTopic
+        ? '<div class="pnp-art-row" style="padding:10px 0;">'
+          + '<a href="#sec-archive" class="btn-secondary" style="display:inline-flex;align-items:center;gap:6px;" data-jump-archive-topic="1">'
+          + '↓ 下方归档已优先置顶该主题（' + shownBlogs.length + ' 篇）'
+          + '</a></div>'
+        : (function () {
+            var artsHtml = shownBlogs.map(function (b) {
+              var dkTag = b.docKindLabel ? '<span class="signal-kind-tag" style="margin-right:6px;">' + escHtml(b.docKindLabel) + '</span>' : '';
+              return '<div class="pnp-art-row">'
+                + '<div class="pnp-art-meta">' + dkTag + escHtml(b.date) + (b.source ? ' · ' + escHtml(b.source) : '') + '</div>'
+                + '<div class="pnp-art-ttl"><a ' + articleLinkAttrs(b) + '>' + escHtml(b.title) + '</a></div>'
+                + (b.summary ? '<div class="pnp-art-sum">' + escHtml(b.summary) + '</div>' : '')
+                + '</div>';
+            }).join('') || '<p class="pnp-det-body">暂无匹配该体裁的文章</p>';
+            return '<div class="pnp-subhead">相关导读（' + shownBlogs.length + (selectedBucketKindFilter ? ' / ' + bk.blogs.length : '') + '）</div>'
+              + '<div class="pnp-art-list">' + artsHtml + '</div>';
+          })();
 
       topicDrawer.innerHTML =
         '<div class="drawer-head">'
         + '<div>'
         + '<h3 class="drawer-title">' + escHtml(bk.label) + '（' + bk.count + ' 篇 · ' + bk.pct + '%）</h3>'
-        + (bk.criteria ? '<div class="drawer-sub">' + escHtml(bk.criteria) + '</div>' : '')
         + '</div>'
         + '<button type="button" class="btn-secondary" id="topic-drawer-close">' + (recentFeed ? '← 返回最新更新' : '← 返回概览') + '</button>'
         + '</div>'
         + '<div class="drawer-scroll">'
         + epHtml
         + incHtml
-        + '<div class="pnp-subhead">相关导读（' + shownBlogs.length + (selectedBucketKindFilter ? ' / ' + bk.blogs.length : '') + '）</div>'
-        + '<div class="pnp-art-list">' + artsHtml + '</div>'
+        + archiveArticlesBody
         + '</div>';
     }
 
@@ -584,6 +597,7 @@
       applyLandscapeHighlight();
       var bk = buckets.find(function (x) { return x.id === selectedTopicId; }) || null;
       renderTopicDrawer(bk);
+      if (onSelectTopic) onSelectTopic(bk ? { id: bk.id, label: bk.label, count: bk.count } : null);
     }
 
     function selectTopicEdge(edgeId) {
@@ -592,6 +606,7 @@
       applyLandscapeHighlight();
       var edgeObj = selectedTopicEdgeId ? (topicEdgeById.get(selectedTopicEdgeId) || null) : null;
       renderTopicEdgeDrawer(edgeObj);
+      if (onSelectTopic) onSelectTopic(null);
     }
 
     function clearSelection() {
@@ -599,6 +614,7 @@
       selectedTopicEdgeId = null;
       applyLandscapeHighlight();
       renderTopicDrawer(null);
+      if (onSelectTopic) onSelectTopic(null);
     }
 
     var ordered = buckets.slice().sort(function (a, b) {

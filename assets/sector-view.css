@@ -837,11 +837,39 @@ svg {
 }
 .landscape-drawer-pane .feed-row {
   display: grid;
-  grid-template-columns: 26px minmax(0, 1fr);
-  gap: 10px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
   padding: 10px 0;
   border-bottom: 1px dashed var(--rule);
   align-items: baseline;
+}
+.archive-topic-banner {
+  margin-top: 8px;
+}
+.archive-topic-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border: 1px solid rgba(34, 84, 61, 0.32);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  border-radius: 2px;
+}
+.archive-topic-clear {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0 2px;
+}
+.dispatch-article.is-topic-priority {
+  border-left: 2.5px solid var(--accent);
+  padding-left: 12px;
 }
 .landscape-drawer-pane .feed-row:last-child { border-bottom: 0; }
 .landscape-drawer-pane .feed-no {

@@ -229,10 +229,7 @@ summary:focus-visible {
   gap: 6px;
 }
 .topbar-datum-lbl {
-  text-transform: uppercase;
-  color: var(--faint);
-  font-size: 11.5px;
-  letter-spacing: 0.07em;
+  display: none;
 }
 .topbar-datum-val {
   color: var(--ink);
@@ -288,6 +285,16 @@ summary:focus-visible {
   height: 1.5px;
   background: var(--accent);
 }
+.topbar-nav a.topbar-home-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 2px;
+  line-height: 1;
+}
+.topbar-nav a.topbar-home-link svg {
+  display: block;
+}
 
 /* 4-Palette Theme Switcher (lives in bottom colophon footer to keep topbar minimum) */
 .theme-switcher {
@@ -315,6 +322,9 @@ summary:focus-visible {
   justify-content: center;
   cursor: pointer;
   transition: border-color 140ms ease, transform 140ms ease;
+}
+.theme-switcher .theme-swatch:not([aria-pressed="true"]) {
+  display: none;
 }
 .theme-swatch:hover {
   border-color: var(--rule-strong);
@@ -719,6 +729,14 @@ dialog.reader-dialog::backdrop {
   align-items: center;
   gap: 10px 16px;
   flex-wrap: wrap;
+}
+.reader-topbar .rw-omnibox:not(.is-open) {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
 }
 .reader-topbar .rw-omnibox-bar {
   height: 28px;
@@ -1488,74 +1506,6 @@ mark,
   .lt-wk-src { max-width: 100%; min-width: 0; text-align: left; }
 }
 
-/* Interactive Ontology Views (G6 v5 + ECharts 5 lazy-loaded panel) */
-.oviz-tabs {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 4px;
-  border: 1px solid var(--rule);
-  border-radius: 6px;
-  padding: 2px;
-  background: var(--paper-alt);
-}
-.oviz-tab-btn {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: var(--muted);
-  font: inherit;
-  font-size: 12.5px;
-  font-weight: 400;
-  padding: 5px 10px;
-  border-radius: 4px;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.oviz-tab-btn:hover { color: var(--ink); }
-.oviz-tab-btn.active { background: var(--ink); color: var(--paper); }
-.oviz-host { margin-top: 12px; margin-bottom: 14px; min-width: 0; max-width: 100%; }
-.oviz-shell { border: 1px solid var(--rule); border-radius: 6px; background: #ffffff; overflow: hidden; min-width: 0; }
-.oviz-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 9px 12px; background: var(--paper); border-bottom: 1px solid var(--rule); min-width: 0; }
-.oviz-btn-group { display: inline-flex; flex-wrap: wrap; max-width: 100%; border: 1px solid var(--rule); border-radius: 5px; overflow: hidden; background: var(--paper-alt); }
-.oviz-btn { appearance: none; border: 0; background: transparent; color: var(--ink); padding: 5px 10px; font: inherit; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
-.oviz-btn:hover { background: var(--paper-hover); }
-.oviz-btn.active { background: var(--ink); color: var(--paper); }
-.oviz-btn-accent { background: var(--accent); color: var(--paper); border-radius: 4px; font-size: 12px; padding: 4px 9px; }
-.oviz-btn-accent:hover { opacity: 0.9; background: var(--accent); }
-.oviz-filter-pills { display: flex; flex-wrap: wrap; gap: 4px; }
-.oviz-pill { appearance: none; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
-.oviz-pill.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.oviz-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; margin-right: 4px; vertical-align: middle; }
-.oviz-select, .oviz-search { border: 1px solid var(--rule); background: #ffffff; color: var(--ink); border-radius: 5px; padding: 4px 8px; font: inherit; font-size: 12.5px; max-width: 100%; }
-.oviz-search { width: 145px; }
-.oviz-check { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; color: var(--ink); cursor: pointer; user-select: none; }
-.oviz-err { background: #fff1f0; color: #9f1239; border-bottom: 1px solid #fecdd3; padding: 8px 12px; font-size: 12.5px; }
-.oviz-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 290px; min-width: 0; }
-.oviz-stage-card { display: flex; flex-direction: column; min-width: 0; position: relative; border-right: 1px solid var(--rule); }
-.oviz-stage { width: 100%; height: 540px; min-height: 460px; position: relative; }
-.oviz-loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--paper); opacity: 0.92; font-size: 13px; color: var(--muted); z-index: 4; }
-.oviz-host[hidden], .oviz-loading[hidden], .oviz-err[hidden] { display: none; }
-.oviz-footer { border-top: 1px solid var(--rule); background: var(--paper); padding: 6px 12px; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
-.oviz-inspector { padding: 12px; background: var(--paper); display: flex; flex-direction: column; gap: 8px; max-height: 576px; overflow-y: auto; min-width: 0; font-size: 12.5px; }
-.oviz-insp-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-.oviz-insp-subhead { font-weight: 400; color: var(--ink); margin-top: 2px; }
-.oviz-muted { color: var(--muted); font-size: 12px; }
-.oviz-tag-row { display: flex; flex-wrap: wrap; gap: 5px; }
-.oviz-tag { display: inline-block; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--rule); background: #ffffff; color: var(--ink); font-size: 12px; white-space: nowrap; }
-.oviz-fact-box { padding: 8px; border: 1px solid var(--rule); border-radius: 5px; background: #ffffff; line-height: 1.45; }
-.oviz-rel-list { display: flex; flex-direction: column; gap: 6px; }
-.oviz-rel-card { padding: 7px 9px; border: 1px solid var(--rule); border-radius: 5px; background: #ffffff; cursor: pointer; }
-.oviz-rel-card:hover { border-color: var(--ink); }
-.oviz-rel-title { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-weight: 400; }
-.oviz-rel-sub { color: var(--muted); font-size: 12px; margin-top: 2px; }
-
-@media (max-width: 960px) {
-  .oviz-workspace { grid-template-columns: minmax(0, 1fr); }
-  .oviz-stage-card { border-right: 0; border-bottom: 1px solid var(--rule); }
-  .oviz-stage { height: 420px; min-height: 360px; }
-  .oviz-inspector { max-height: 340px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .living-frame img { animation: none !important; }
   *, *::before, *::after {
@@ -2002,14 +1952,12 @@ body.reader-page .reader-action-pill:hover {
 body.in-iframe .reader-topbar { display: none; }
 body.in-iframe .reader-page-grid { padding-top: 18px; }
 
-.raw-ref-badge {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--muted);
-  border: 1px solid var(--rule);
-  padding: 1px 7px;
-  border-radius: 2px;
+.reader-breadcrumb,
+.raw-ref-badge,
+body.reader-page .reader-topbar-right .reader-action-pill,
+body.reader-page .ts-foot .theme-switcher,
+body.reader-page .sec-code {
+  display: none !important;
 }
 details.fiveq-drawer {
   margin-top: 18px;
@@ -2467,25 +2415,24 @@ dialog.visual-lightbox #vlb-img {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 30px;
-  width: min(204px, calc(100vw - 140px));
-  padding: 0 9px 0 10px;
-  border: 1px solid var(--rule-strong);
-  border-radius: 999px;
-  background: var(--paper-alt);
+  height: 28px;
+  width: min(192px, calc(100vw - 140px));
+  padding: 0 4px 0 2px;
+  border: 0;
+  border-bottom: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: transparent;
   color: var(--ink);
-  transition: width 160ms ease, border-color 140ms ease, background 140ms ease, box-shadow 140ms ease;
+  transition: width 160ms ease, border-color 140ms ease;
 }
 .rw-omnibox-bar:hover {
-  border-color: var(--accent);
-  background: var(--paper);
+  border-bottom-color: var(--accent);
 }
 .rw-omnibox.is-open .rw-omnibox-bar,
 .rw-omnibox-bar:focus-within {
-  width: min(330px, calc(100vw - 32px));
-  background: var(--paper);
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px var(--accent-soft);
+  width: min(320px, calc(100vw - 32px));
+  background: transparent;
+  border-bottom-color: var(--accent);
 }
 .rw-omnibox-icon {
   color: var(--muted);
@@ -2534,6 +2481,11 @@ dialog.visual-lightbox #vlb-img {
   flex-shrink: 0;
   pointer-events: none;
 }
+.ent-kind-pill.is-zero,
+.ent-kind-cell.is-zero,
+.ent-legend {
+  display: none !important;
+}
 .rw-omnibox-drop {
   position: absolute;
   top: calc(100% + 6px);
@@ -2541,7 +2493,7 @@ dialog.visual-lightbox #vlb-img {
   width: min(540px, calc(100vw - 24px));
   background: var(--paper);
   border: 1px solid var(--rule-strong);
-  border-radius: 8px;
+  border-radius: 3px;
   box-shadow: 0 10px 28px rgba(18, 22, 20, 0.14);
   z-index: 60;
   overflow: hidden;

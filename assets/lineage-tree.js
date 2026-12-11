@@ -393,7 +393,6 @@
       '<span class="ltt-stage-dot" aria-hidden="true"></span>' +
       '<div class="ltt-stage-label">' +
       '<span class="ltt-stage-title">' + topTitle + '</span>' +
-      '<span class="ltt-stage-meta">' + topMeta + '</span>' +
       '</div>';
 
     var gridEl = document.createElement('div');
@@ -416,7 +415,6 @@
         '</div>' +
         '<div style="display:flex;align-items:center;gap:4px;">' +
         '<span class="ltt-rel-tag" data-rel-label></span>' +
-        '<span class="ltt-counts">' + escHtml(countsStr) + '</span>' +
         '</div>' +
         '</div>' +
         '<div class="ltt-thesis-title">' + escHtml(t.title) + '</div>' +
@@ -452,7 +450,6 @@
         '<span class="ltt-stage-dot" aria-hidden="true"></span>' +
         '<div class="ltt-stage-label">' +
         '<span class="ltt-stage-title">' + escHtml(stLabel) + '</span>' +
-        (stMeta ? '<span class="ltt-stage-meta">' + escHtml(stMeta) + '</span>' : '') +
         '</div>';
 
       var wrap = document.createElement('div');
@@ -501,7 +498,7 @@
       '<div class="ltt-dlg-bullets" data-ltt-dlg-bullets></div>' +
       '<div class="ltt-dlg-actions">' +
       '<div style="flex:1;min-width:220px;">' +
-      '<div class="ltt-stage-meta" style="margin-bottom:4px;">ASSOCIATED · 关联判断（点击切换锁定）</div>' +
+      '<div class="ltt-stage-meta" style="margin-bottom:4px;">关联判断（点击切换锁定）</div>' +
       '<div class="ltt-dlg-theses" data-ltt-dlg-theses></div>' +
       '</div>' +
       '<button type="button" class="ltt-dlg-open-btn" data-ltt-dlg-open style="display:none;">打开完整档案 ↗</button>' +
