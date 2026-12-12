@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：共同一作实习所在单位及资深作者归属机构。 母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。 Robota-RSI 项目代码与开源演示组织主页
+- 定位与说明：母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。 Robota-RSI 项目代码与开源演示组织主页
 - 关联账号与官方入口：
   - GitHub（NVIDIA）：[账号主页](https://github.com/NVIDIA) · 登记对象 `digest-publisher-65ef5c23b84176ec543431db` — 母体研发代码主页
   - GitHub (robota-ai)（NVIDIA）：[账号主页](https://github.com/robota-ai) · 登记对象 `digest-publisher-2a4d697b338a6be2e38f92a0` — Robota-RSI 项目代码与开源演示组织主页
@@ -11,7 +11,6 @@
   - Official Research（NVIDIA）：[机构／作者主页](https://www.nvidia.com/en-us/research/) · 登记对象 `digest-publisher-06bf3aa080c58962a981a138` — NVIDIA Research 统一机构入口
   - Official Robotics Blog（NVIDIA）：[机构／作者主页](https://blogs.nvidia.com/blog/category/robotics/) · 登记对象 `digest-publisher-b580468712a3eaca824463c8` — NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
   - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
-  - web（NVIDIA）：[机构／作者主页](https://research.nvidia.com/) · 登记对象 `digest-publisher-ecad5c7a37dbc96da62c7f96` — 共同一作实习所在单位及资深作者归属机构。
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）
@@ -239,8 +238,6 @@
 
 关联一手材料：
 
-- GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation (Technical Whitepaper, 135 pages)（NVIDIA GEAR Lab）· [原站](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · [本地原件](../../../../raw/a7316845d53aa61db023de15ca4f4fad422ed071f256d9fa7e8801aa7376dd50) · 版本 `digest-material-a7316845d53aa61db023de15ca4f4fad422ed071f256d9fa7e8801aa7376dd50@1`
-  > 3 GR00T 2 Capabilities 6 3.1 Fast Adaptation: Zero-Shot Generalization and Few-Shot Mastery . . . . . . . . . . . . . . . . 6 3.2 X-Adaptability: Cross-Embodiment Skill Transfer . — PDF p.1
 - nvidia/PhysicalAI-Human-1M-100K (Open 100K Hours Egocentric Human Video Dataset)（NVIDIA）· [原站](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K) · [本地原件](../../../../raw/bd1a468524e7ffe1837c78a141b0b23b55c0b4d3d92938fa5584fcd5f5db05b2) · 版本 `digest-material-bd1a468524e7ffe1837c78a141b0b23b55c0b4d3d92938fa5584fcd5f5db05b2@1`
   > The worker repeatedly sews white lace fabric with a sewing machine after trimming loose threads. — 原文提取
 
@@ -299,8 +296,6 @@
 
 关联一手材料：
 
-- GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation (Technical Whitepaper, 135 pages)（NVIDIA GEAR Lab）· [原站](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · [本地原件](../../../../raw/a7316845d53aa61db023de15ca4f4fad422ed071f256d9fa7e8801aa7376dd50) · 版本 `digest-material-a7316845d53aa61db023de15ca4f4fad422ed071f256d9fa7e8801aa7376dd50@1`
-  > 3 GR00T 2 Capabilities 6 3.1 Fast Adaptation: Zero-Shot Generalization and Few-Shot Mastery . . . . . . . . . . . . . . . . 6 3.2 X-Adaptability: Cross-Embodiment Skill Transfer . — PDF p.1
 - nvidia/PhysicalAI-Human-1M-100K (Open 100K Hours Egocentric Human Video Dataset)（NVIDIA）· [原站](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K) · [本地原件](../../../../raw/bd1a468524e7ffe1837c78a141b0b23b55c0b4d3d92938fa5584fcd5f5db05b2) · 版本 `digest-material-bd1a468524e7ffe1837c78a141b0b23b55c0b4d3d92938fa5584fcd5f5db05b2@1`
   > The worker repeatedly sews white lace fabric with a sewing machine after trimming loose threads. — 原文提取
 

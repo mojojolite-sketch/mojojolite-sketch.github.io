@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 265 | 165 | 122 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 189 | 311 | 146 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 266 | 166 | 123 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 189 | 311 | 147 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 20 | 20 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 97 | 140 | 92 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 98 | 142 | 94 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -90,7 +90,6 @@
 | Nature Will (自然意志) | [YouTube](https://www.youtube.com/channel/UC862ODFOVARM3ezMXHFDDfw) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | Nature Will (自然意志) | [X](https://x.com/naturewill) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | NVIDIA | [GitHub (robota-ai)](https://github.com/robota-ai) | [查看档案](companies/NVIDIA.md) |
-| NVIDIA | [web](https://research.nvidia.com/) | [查看档案](companies/NVIDIA.md) |
 | NVIDIA | [Official Research](https://www.nvidia.com/en-us/research/) | [查看档案](companies/NVIDIA.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [查看档案](companies/octo-models.md) |
 | openroboto-ai | [GitHub](https://github.com/openroboto-ai) | [查看档案](companies/openroboto-ai.md) |
@@ -401,6 +400,7 @@
 | Yunze Man | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Man%2C+Yunze) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) | 1 | 1 | 1 | — | [查看档案](people/Yunze%20Man.md) |
 | Yunzhu Li | [Personal Homepage](https://yunzhuli.github.io/) | [Yunzhu Li's Homepage (Columbia RoboPIL / Worl…](https://yunzhuli.github.io/) | 1 | 1 | 3 | World Labs / Columbia University | [查看档案](people/Yunzhu%20Li.md) |
 | Yusen Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Yusen) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | Yusen Luo arXiv 作者索引 | [查看档案](people/Yusen%20Luo.md) |
+| Yusen Xie · Blog | [Personal Blog](https://yusenthebot.github.io/blog/) | [Agentic Robot 这一年：从规则拼接到后训练与编排闭环](https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/) | 1 | 1 | 4 | — | [查看档案](people/Yusen%20Xie%20%C2%B7%20Blog.md) |
 | Yuvan Sharma | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Sharma%2C+Yuvan) | [ARM4R: Pre-training Auto-regressive Robotic M…](https://arxiv.org/abs/2502.13142) | 1 | 1 | 0 | — | [查看档案](people/Yuvan%20Sharma.md) |
 | Yuze Zhu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuze) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | Yuze Zhu arXiv 作者索引 | [查看档案](people/Yuze%20Zhu.md) |
 | Yuzhang Shang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Shang%2C+Yuzhang) | [VLA-Thinker: Boosting Vision-Language-Action …](https://arxiv.org/html/2603.14523v1) | 1 | 1 | 2 | VLA-Thinker 通讯作者 | [查看档案](people/Yuzhang%20Shang.md) |
@@ -460,7 +460,7 @@
 | Ambi Robotics | — | 待补 | 1 | 0 | 6 | — | [查看档案](companies/Ambi%20Robotics.md) |
 | AMD | [官方网站](https://ir.amd.com/)、[web](https://www.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +2 | 3 | 3 | 10 | 完成收购 World Labs 的上市公司官方披露入口 | [查看档案](companies/AMD.md) |
 | AMD Newsroom | [web](https://newsroom.amd.com/) | [AMD Acquires Robotec.ai to Advance Physical A…](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) | 1 | 1 | 3 | — | [查看档案](companies/AMD%20Newsroom.md) |
-| Anthropic | [website](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) | 1 | 1 | 8 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [Company Website](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) +1 | 2 | 2 | 12 | — | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
 | Black Forest Labs | [Official Website](https://bfl.ai/) | [Black Forest Labs acquires @mimicrobotics to …](https://x.com/bfl_ai/status/2130936846410518746) | 1 | 1 | 5 | — | [查看档案](companies/Black%20Forest%20Labs.md) |
@@ -528,7 +528,7 @@
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [Episode 2. The World Compiler: A Noitom Robot…](https://noitomrobotics.com/world-compiler/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
 | Nua AI, Inc. | [official\_blog](https://usenua.com/) | [Artificer by Nua: Frontier robotics task eval…](https://usenua.com/blog/artificer) | 1 | 1 | 3 | 此次补充提取了完整基准对比明细表共3,185字符 | [查看档案](companies/Nua%20AI%2C%20Inc..md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[web](https://research.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/)、[GitHub (robota-ai)](https://github.com/robota-ai) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +15 | 19 | 16 | 47 | 共同一作实习所在单位及资深作者归属机构。 母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotic… | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/)、[GitHub (robota-ai)](https://github.com/robota-ai) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +14 | 19 | 15 | 47 | 母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.… | [查看档案](companies/NVIDIA.md) |
 | NVIDIA Official Blog | [Official Blog](https://blogs.nvidia.com/) | [Practice Makes Precise: At CoRL, NVIDIA and P…](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) | 1 | 1 | 2 | 同主体 NVIDIA 官网新闻发布入口。 | [查看档案](companies/NVIDIA%20Official%20Blog.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
@@ -720,6 +720,7 @@
 | MMLab@NTU（S-Lab） | [Official Website](https://www.mmlab-ntu.com/) | [ACE Robotics (大晓机器人) 酒店洗衣双脑协同披露 (2026-11-10) …](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) +3 | 3 | 4 | 8 | Mundo 第一作者 Yihang Luo 及导师 Xingang Pan、Chen Change Loy 所属实验室。 | [查看档案](labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [Montreal Robotics Robot Learning Series: Jean…](https://montrealrobotics.ca/robotlearningseries/) | 1 | 1 | 6 | 蒙特利尔机器人学习系列研讨会 | [查看档案](labs/Montreal%20Robotics.md) |
 | Northwestern University | [Official Website](https://www.northwestern.edu/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | 共同作者所属高校主体 | [查看档案](labs/Northwestern%20University.md) |
+| NVIDIA | [Research Website](https://research.nvidia.com/) | [GR00T 2: Scaling Robot Foundation Models for …](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) +1 | 3 | 2 | 10 | — | [查看档案](labs/NVIDIA.md) |
 | NVIDIA GEAR Lab | [NVIDIA Research](https://research.nvidia.com/labs/gear/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +11 | 16 | 12 | 40 | — | [查看档案](labs/NVIDIA%20GEAR%20Lab.md) |
 | NVIDIA LPR Lab | [Official Website](https://research.nvidia.com/labs/lpr/) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) +2 | 2 | 3 | 5 | AI-Aided Engineering 研究组隶属 LPR Lab | [查看档案](labs/NVIDIA%20LPR%20Lab.md) |
 | NVIDIA Seattle Robotics Lab | [NVIDIA Research](https://research.nvidia.com/labs/srl/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 5 | 1 | 13 | — | [查看档案](labs/NVIDIA%20Seattle%20Robotics%20Lab.md) |

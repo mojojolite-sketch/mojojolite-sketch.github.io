@@ -180,7 +180,7 @@
 | Akamai | [Official Website](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 8 | — | [查看档案](companies/Akamai.md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/AMD.md) |
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
-| Anthropic | [website](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +7 | 4 | 8 | 9 | Anthropic, PBC 官方网站 Claude 官方入口 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [Company Website](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +7 | 4 | 8 | 9 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | AspenTech | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AspenTech.md) |
 | AVEVA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AVEVA.md) |

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Anthropic, PBC 官方网站
+- 定位与说明：—
 - 关联账号与官方入口：
-  - website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — Anthropic, PBC 官方网站
+  - Company Website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -70,6 +70,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [Agentic Robot 这一年：从规则拼接到后训练与编排闭环](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md)
+
+2026-12-11 · 来源：Yusen Xie (yusenthebot) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md) · [微信原件](../../../../raw/f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7) · 固定版本 `digest-material-f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7@1`
+
+> 站到年底回头看，这一年之所以会从“没人碰 Agentic Robot”一路反转到今天 RUA 突然爆火，背后是旧范式撞墙、通用模型跨过两个能力分水岭，以及开源小模型后训练把延迟压下来的共同结果。
+
+> 把今年各条线最核心的实测结果摆在一张表里，也能一眼看清这套拼图里每一块目前真实走到了哪里（所有数字均取自对应论文原文或公开评测页，仿真与真机口径分开标明）：
+
+关联一手材料：
+
+- Introducing Claude Opus 4.6（Anthropic）· [原站](https://www.anthropic.com/news/claude-opus-4-6) · [本地原件](../../../../raw/d37adcd619e32170a718d423553b1346feb32c2f9b86d192efb222fb87c6f70c) · 版本 `digest-material-d37adcd619e32170a718d423553b1346feb32c2f9b86d192efb222fb87c6f70c@1`
+  > The new Claude Opus 4.6 improves on its predecessor’s coding skills. — 原文提取
+
 ### [Anthropic 和 OpenAI 是怎么做 Robotics 的？](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)
 
 2026-12-03 · 来源：Anthropic · Fortune · Humanoids Daily（附海外独角兽领英一手盘点） · 状态：有来源缺口
@@ -90,6 +105,10 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `conflict`：原文将 RoboDojo 双臂任务（48% vs 26%、修正 14.4% 步）与 RoboLab 10 项单臂任务（49/50 vs 46/50）的 GPT-6 Astra 对照归因于 NVIDIA Research 的 Astranomy；核查确认该组数据实出自独立报告《GPT 6 Astra as an Embodied Policy》(Su et al., 2026-09)，Astranomy (Yang et al., 2026-10) 实测基准为 RoboLab-120。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/index.html)（关联：[《Agentic Robot 这一年：从规则拼接到后训练与编排闭环》](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md)）
+- `not_disclosed`：Waddle Labs 在 YC Paper Club 分享中的 Rollout Context 蓝笔抓放与预测编码 OOD 特征误差检测，目前缺少公开同行评审论文与大规模真机误报/漏报阈值校准数据。 [线索](https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=1117s)（关联：[《Agentic Robot 这一年：从规则拼接到后训练与编排闭环》](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md)）
+- `unavailable`：待收录原文直链在在线浏览工具中返回抓取受限，正文事实依据入库 full\_text、作者博客首页目录及对应上游论文页面完成交叉确认。 [线索](https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/)（关联：[《Agentic Robot 这一年：从规则拼接到后训练与编排闭环》](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md)）
+- `unverified_claim`：实体关系入库跳过 (Yusen Xie --affiliated\_with--\> ZENO AI)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Agentic Robot 这一年：从规则拼接到后训练与编排闭环》](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md)）
 - `unavailable`：Model Hardware Standard (MHS) 与 Claude Fable 5.2 原始 System Card：原文详述了 Arco Bast 与 Alek Kemeny 开发的 MHS 硬件调用规范及 Fable 5.2 RoboDojo Sim 评测结果，但未附官方博客或 System Card 直链，需后续按需补抓归档。（关联：[《Anthropic 和 OpenAI 是怎么做 Robotics 的？》](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)）
 - `unavailable`：2026-11-27 OpenAI/Anthropic 官网岗位与 LinkedIn 人员全量快照：原文统计的 OpenAI 38 名在职成员、17 个在招岗位、8 名离职人员、21 份外包操作员履历与 Anthropic 25 名具身背景员工均源于动态 LinkedIn 检索（登录墙阻断）及官网实时招聘页，未归档原始快照。（关联：[《Anthropic 和 OpenAI 是怎么做 Robotics 的？》](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)）
 - `not_disclosed`：管理层访谈及司法文书原件（Dwarkesh Patel 访谈、Caitlin Kalinowski 访谈、OpenAI vs Apple 反诉书）：原文引用 Dario Amodei 2 月访谈、Caitlin Kalinowski 2025 年 6 月访谈及 11 月 27 日 OpenAI 反诉苹果文书，但未提供原始音视频逐字稿或法院文件编号链接。（关联：[《Anthropic 和 OpenAI 是怎么做 Robotics 的？》](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)）
@@ -99,4 +118,5 @@
 - `unverified_claim`：实体关系入库跳过 (Rami Al-Rfou --affiliated\_with--\> OpenAI)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《Anthropic 和 OpenAI 是怎么做 Robotics 的？》](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)）
 - `unverified_claim`：实体关系入库跳过 (Anthropic --produces--\> Model Hardware Standard (MHS))：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《Anthropic 和 OpenAI 是怎么做 Robotics 的？》](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)）
 
+- [《Agentic Robot 这一年：从规则拼接到后训练与编排闭环》](../../blogs/Agentic%20Robot%20%E8%BF%99%E4%B8%80%E5%B9%B4%EF%BC%9A%E4%BB%8E%E8%A7%84%E5%88%99%E6%8B%BC%E6%8E%A5%E5%88%B0%E5%90%8E%E8%AE%AD%E7%BB%83%E4%B8%8E%E7%BC%96%E6%8E%92%E9%97%AD%E7%8E%AF.md)：已通过博客索引与多篇一手论文（arXiv、NVIDIA Research、Anthropic 官方发布页）完成交叉核查。原帖直链在抓取端受限，正文以入库全文为准；交叉核查发现原帖将独立评测报告《GPT 6 Astra as an Embodied Policy》(Su et al., 2026) 的 RoboDojo/RoboLab 数据误归于 NVIDIA Research 的 Astranomy (Yang et al., 2026)，已在文末「交叉核查与口径边界」单列厘清。
 - [《Anthropic 和 OpenAI 是怎么做 Robotics 的？》](../../blogs/Anthropic%20%E5%92%8C%20OpenAI%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%20Robotics%20%E7%9A%84%EF%BC%9F.md)：已对齐 OpenAI（Mark Chen / 团队重组 / 旧金山及 Richmond 数采实验室）与 Anthropic（Claude Plays Robotics / Fable 5.2 RoboDojo Sim / MHS）的公开一手信源，并补充 Mark Chen 实体档案及关键组织关系边；LinkedIn 统计快照与非公开访谈原件已登记缺口。

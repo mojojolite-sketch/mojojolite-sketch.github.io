@@ -80,7 +80,7 @@
 | Acquiom Agency Services LLC | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Acquiom%20Agency%20Services%20LLC.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K: Completion of \$13.…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) +1 | 1 | 2 | 1 | Amazon.com, Inc. 官方定价公告 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
-| Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [Company Website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | — | [查看档案](companies/Anthropic.md) |
 | Ares Capital Corporation | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ares%20Capital%20Corporation.md) |
 | AV Securities, Inc. | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/AV%20Securities%2C%20Inc..md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |

@@ -104,11 +104,11 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 一手材料：
 
-- Data Scaling Laws for End-to-End Autonomous Driving · NVIDIA · [原站](https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34)
+- Data Scaling Laws for End-to-End Autonomous Driving · NVIDIA · [原站](https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving) · [主体档案：NVIDIA](../entities/labs/NVIDIA.md) · [本地原件](../../../raw/ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34)
   材料版本 `digest-material-ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34@1`；获取方式 `tg_approved_full_text`。
   > In this work, we evaluate the performance of a simple end-to-end driving architecture on internal driving datasets ranging in size from 16 to 8192 hours with both open-loop metrics and closed-loop simulations. — 原文提取
   > Specifically, we investigate how much additional training data is needed to achieve a target performance gain, eg, a 5% improvement in motion prediction accuracy. — 原文提取
-- \[2504.04338\] Data Scaling Laws for End-to-End Autonomous Driving · arXiv (NVIDIA / University of Toronto / New York University / Stanford University) · [原站](https://arxiv.org/abs/2504.04338) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/1b32fecdbf18f3366c902a01658dd5a73f3376627187d0df0a2b0cc254f036e8)
+- \[2504.04338\] Data Scaling Laws for End-to-End Autonomous Driving · arXiv (NVIDIA / University of Toronto / New York University / Stanford University) · [原站](https://arxiv.org/abs/2504.04338) · [主体档案：NVIDIA](../entities/labs/NVIDIA.md) · [本地原件](../../../raw/1b32fecdbf18f3366c902a01658dd5a73f3376627187d0df0a2b0cc254f036e8)
   材料版本 `digest-material-1b32fecdbf18f3366c902a01658dd5a73f3376627187d0df0a2b0cc254f036e8@1`；获取方式 `http_full_text`。
   > Abstract:Autonomous vehicle (AV) stacks have traditionally relied on decomposed approaches, with separate modules handling perception, prediction, and planning. — 原文提取
   > arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. — 原文提取

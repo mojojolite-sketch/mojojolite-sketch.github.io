@@ -96,7 +96,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 
 一手材料：
 
-- PhySpark: Physics-Aligned Post-Training for Video World Models (Full Paper HTML) · NVIDIA · UT Austin · JHU · Harvard · [原站](https://arxiv.org/html/2612.08573v1) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) / [主体档案：Yuke Zhu](../entities/people/Yuke%20Zhu.md) · [本地原件](../../../raw/240824eca0fa19a1ebd6ce47a05d8a120b631984aa7ccaef01f75c9da4be781f)
+- PhySpark: Physics-Aligned Post-Training for Video World Models (Full Paper HTML) · NVIDIA · UT Austin · JHU · Harvard · [原站](https://arxiv.org/html/2612.08573v1) · [主体档案：NVIDIA](../entities/labs/NVIDIA.md) / [主体档案：Yuke Zhu](../entities/people/Yuke%20Zhu.md) · [本地原件](../../../raw/240824eca0fa19a1ebd6ce47a05d8a120b631984aa7ccaef01f75c9da4be781f)
   材料版本 `digest-material-240824eca0fa19a1ebd6ce47a05d8a120b631984aa7ccaef01f75c9da4be781f@1`；获取方式 `http_full_text`。
   > While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. — 原文提取
   > Figure 1 : We present PhySpark, a post-training framework that improves the physical understanding of video world models. — 原文提取
