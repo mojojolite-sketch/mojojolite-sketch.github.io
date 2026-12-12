@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 定位与说明：日本唯一中央银行官网入口
 - 关联账号与官方入口：
-  - Central Bank Official Site（日本銀行 (Bank of Japan)）：[机构／作者主页](https://www.boj.or.jp/) · 登记对象 `digest-publisher-9b9f2fe82c9a06dbb2312516`
+  - Official Website（日本銀行 (Bank of Japan)）：[机构／作者主页](https://www.boj.or.jp/) · 登记对象 `digest-publisher-9b9f2fe82c9a06dbb2312516` — 日本唯一中央银行官网入口
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -20,6 +20,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Services Producer Price Index (Preliminary Figures for October 2026)](../../blogs/Services%20Producer%20Price%20Index%20%28Preliminary%20Figures%20for%20October%202026%29.md)
+
+2026-11-25 · 来源：日本銀行 (Bank of Japan) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Services%20Producer%20Price%20Index%20%28Preliminary%20Figures%20for%20October%202026%29.md) · [微信原件](../../../../raw/49ccf3c1a1bd6096bacac4d46086cc7a730643be037bae8e959fe3c7f7cfd913) · 固定版本 `digest-material-49ccf3c1a1bd6096bacac4d46086cc7a730643be037bae8e959fe3c7f7cfd913@1`
+
+> The Services Producer Price Index (All items) rose 4.2 percent from the previous year. The Services Producer Price Index (All items \<excluding International transportation\>) rose 3.2 percent from the previous year.
+
+关联一手材料：
+
+- Services Producer Price Index (Preliminary Figures for October 2026)（日本銀行 (Bank of Japan)）· [原站](https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf) · [本地原件](../../../../raw/49ccf3c1a1bd6096bacac4d46086cc7a730643be037bae8e959fe3c7f7cfd913) · 版本 `digest-material-49ccf3c1a1bd6096bacac4d46086cc7a730643be037bae8e959fe3c7f7cfd913@1`
+  > The Services Producer Price Index (All items) rose 4.2 percent from the previous year. The Services Producer Price Index (All items \<excluding International transportation\>) rose 3.2 percent from the previous year. — PDF p.1
 
 ### [日本銀行《金融システムレポート（2026年10月号）》：加息周期下银行拨备缓冲与住宅贷款风险压力评估](../../blogs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%80%8A%E9%87%91%E8%9E%8D%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%882026%E5%B9%B410%E6%9C%88%E5%8F%B7%EF%BC%89%E3%80%8B%EF%BC%9A%E5%8A%A0%E6%81%AF%E5%91%A8%E6%9C%9F%E4%B8%8B%E9%93%B6%E8%A1%8C%E6%8B%A8%E5%A4%87%E7%BC%93%E5%86%B2%E4%B8%8E%E4%BD%8F%E5%AE%85%E8%B4%B7%E6%AC%BE%E9%A3%8E%E9%99%A9%E5%8E%8B%E5%8A%9B%E8%AF%84%E4%BC%B0.md)
 
@@ -43,7 +56,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：sppi2610.pdf 为 2026 年 10 月初值（Preliminary Figures），终值修正定于 2026-12-24 发布，且高/低人工成本比重指数仅披露汇总值，未列出具体子行业成分权重清单。 [线索](https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf)（关联：[《Services Producer Price Index (Preliminary Figures for October 2026)》](../../blogs/Services%20Producer%20Price%20Index%20%28Preliminary%20Figures%20for%20October%202026%29.md)）
 - `not_disclosed`：日本银行《金融系统报告（2026年10月号）》统计截止至 2026 年 9 月末且采用全行业汇总口径（10 家大型行、95 家地方行、247 家信用金库），未披露单个商业银行、地方银行或商户支付机构于 2026 年 10 月 30 日季报中录得的实际信用成本、不良拨备计提与回收明细；住房贷款风险与信用成本实证仅可与已入库全国保証（7164）中期财报交叉比对，单行拨备仍待追查各行季报。（关联：[《日本銀行《金融システムレポート（2026年10月号）》：加息周期下银行拨备缓冲与住宅贷款风险压力评估》](../../blogs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%80%8A%E9%87%91%E8%9E%8D%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%882026%E5%B9%B410%E6%9C%88%E5%8F%B7%EF%BC%89%E3%80%8B%EF%BC%9A%E5%8A%A0%E6%81%AF%E5%91%A8%E6%9C%9F%E4%B8%8B%E9%93%B6%E8%A1%8C%E6%8B%A8%E5%A4%87%E7%BC%93%E5%86%B2%E4%B8%8E%E4%BD%8F%E5%AE%85%E8%B4%B7%E6%AC%BE%E9%A3%8E%E9%99%A9%E5%8E%8B%E5%8A%9B%E8%AF%84%E4%BC%B0.md)）
 - `unavailable`：报告英文发布页附带的宏观测压情景经济变量表（Scenario Tables XLSX）及日文版全文 PDF（7,918KB）未单独作为独立原件下载，本次仅完整归档 96 页英文官方全本 PDF（fsr261023a.pdf）及日/英文官网发布页全文。 [线索](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm)（关联：[《日本銀行《金融システムレポート（2026年10月号）》：加息周期下银行拨备缓冲与住宅贷款风险压力评估》](../../blogs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%80%8A%E9%87%91%E8%9E%8D%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%882026%E5%B9%B410%E6%9C%88%E5%8F%B7%EF%BC%89%E3%80%8B%EF%BC%9A%E5%8A%A0%E6%81%AF%E5%91%A8%E6%9C%9F%E4%B8%8B%E9%93%B6%E8%A1%8C%E6%8B%A8%E5%A4%87%E7%BC%93%E5%86%B2%E4%B8%8E%E4%BD%8F%E5%AE%85%E8%B4%B7%E6%AC%BE%E9%A3%8E%E9%99%A9%E5%8E%8B%E5%8A%9B%E8%AF%84%E4%BC%B0.md)）
 
+- [《Services Producer Price Index (Preliminary Figures for October 2026)》](../../blogs/Services%20Producer%20Price%20Index%20%28Preliminary%20Figures%20for%20October%202026%29.md)：基于已完整归档的日本银行（Bank of Japan）统计局 6 页官方 PDF 原件（sppi2610.pdf，2026-11-25 发布）完成全表拆解：全项目指数 116.9（YoY +4.2%，MoM +1.1%）、剔除国际运输指数 115.6（YoY +3.2%，MoM +1.0%），并拆解 7 大分项贡献度、高低人工成本比重服务指数剪刀差（2.7% vs 5.9%）、IP 授权及 Q3 批发/企业研发参考指数，与库内 BOJ FSR（2026 年 10 月号）及 TSR FY2026 H1 最低工资与倒产数据交叉核查；初值尚待 12 月 24 日终值修正，且不含单家企业或银行业微观传导明细。
 - [《日本銀行《金融システムレポート（2026年10月号）》：加息周期下银行拨备缓冲与住宅贷款风险压力评估》](../../blogs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%80%8A%E9%87%91%E8%9E%8D%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%882026%E5%B9%B410%E6%9C%88%E5%8F%B7%EF%BC%89%E3%80%8B%EF%BC%9A%E5%8A%A0%E6%81%AF%E5%91%A8%E6%9C%9F%E4%B8%8B%E9%93%B6%E8%A1%8C%E6%8B%A8%E5%A4%87%E7%BC%93%E5%86%B2%E4%B8%8E%E4%BD%8F%E5%AE%85%E8%B4%B7%E6%AC%BE%E9%A3%8E%E9%99%A9%E5%8E%8B%E5%8A%9B%E8%AF%84%E4%BC%B0.md)：穿透替换原 vertexaisearch 重定向，直接从日本银行官网（boj.or.jp）抓回并归档 96 页《Financial System Report (October 2026)》官方完整 PDF（fsr261023a.pdf）及日/英文发布页正文。完整拆解 10 家大型行、95 家地方行与 247 家信用金库宏观压力测试全参数（基准情景 vs 金融压力情景 vs 外国利率上升+情景：WTI \$180/桶峰值、美日长端 +1.5%pts、AI 盈利重估与海外 NBFI 减仓将美 BBB 信用利差额外推宽 600 bps 至 +1,100 bps）、日资银行向海外 NBFI 投融资自 8 万亿升至 126 万亿日元的跨境通道、Box 1 浮动房贷累计加息 0.65%pts 下 5 年/125% 规则的还款递延与 \>35 年超长期房贷占比过半的结构隐患，并与库内全国保証（7164）2027 年 3 月期 Q2 财报交叉互证；10 月 30 日个股银行与支付机构实际拨备回收明细保留来源缺口。

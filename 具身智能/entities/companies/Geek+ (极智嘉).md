@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Schneider Electric · 供应 / 服务（rule_verified/verified）
+- → [Schneider Electric](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Schneider%20Electric.md) · 供应 / 服务（rule_verified/verified）
 - ← 郑勇 (Yong Zheng) · 创立 · Founder, Chairman & CEO（rule_verified/verified）
 
 

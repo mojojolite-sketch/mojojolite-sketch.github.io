@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#f8f7f2" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-12-12：具身智能 · AI应用与开发工具 · AI训练与数据 · 宏观与金融 · AI产业与商业（3 篇主动收录 · 9 篇信源推荐：UC Berkeley Specialist (Qiayuan Liao &amp; Yufeng Chi) · KIWI (Lingfeng Sun)、Hercules · BigGo Finance、Google DeepMind、CMU · arXiv:2607.18695、近畿産業信用組合）" />
+  <meta property="og:title" content="研究日报 · 2026-12-12 | ResearchWorkbench" />
+  <meta property="og:description" content="具身智能 · AI应用与开发工具 · AI训练与数据 · 宏观与金融 · AI产业与商业（3 篇主动收录 · 9 篇信源推荐：UC Berkeley Specialist (Qiayuan Liao &amp; Yufeng Chi) · KIWI (Lingfeng Sun)、Hercules · BigGo Finance、Google DeepMind、CMU · arXiv:2607.18695、近畿産業信用組合）" />
+  <title>研究日报 · 2026-12-12 | ResearchWorkbench</title>
+  <script>
+  (function(){
+    var valid={pine:'#f8f7f2',cobalt:'#fafaf8',slate:'#f8fafb',leuchtturm:'#faf7f0'};
+    try{
+      var t=localStorage.getItem('rw-theme');
+      if(!t||!valid[t]) t='pine';
+      document.documentElement.setAttribute('data-theme',t);
+      var m=document.querySelector('meta[name="theme-color"]');
+      if(m) m.setAttribute('content',valid[t]);
+    }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
+  })();
+  </script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261211e" />
+  <link rel="stylesheet" href="../assets/annotate.css?v=20261211e" />
+  <script defer src="../assets/workbench-common.js?v=20261211e"></script>
+  <script defer src="../assets/annotate.js?v=20261211e"></script>
+  <style>
+    a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
+    a:hover { color: var(--accent); text-decoration: underline; }
+    .site-topbar .topbar-brand, .site-topbar a.topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+    .panel { margin-bottom: 36px; }
+    .sig-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-bottom: 10px;
+      padding-bottom: 4px;
+    }
+    .sig-pill {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 2px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: color 140ms ease, background 140ms ease;
+    }
+    .sig-pill:hover { color: var(--ink); }
+    .sig-pill.is-active {
+      background: var(--paper-alt);
+      color: var(--ink);
+      box-shadow: inset 0 -1.5px 0 var(--accent);
+    }
+    .signal-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .signal-group {
+      margin-top: 4px;
+    }
+    .signal-group + .signal-group {
+      margin-top: 22px;
+    }
+    .signal-group[hidden] {
+      display: none;
+    }
+    .signal-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .signal-group-head h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .signal-group-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .signal-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .signal-item.has-plate { padding: 26px 0; }
+    .signal-item:last-child { border-bottom: 0; }
+    .signal-item[hidden] { display: none; }
+    .signal-meta {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .signal-idx {
+      font-family: var(--font-mono);
+      color: var(--accent);
+    }
+    .signal-sec {
+      color: var(--ink-blue);
+    }
+    .signal-sep { color: var(--faint); }
+    .signal-src a { color: var(--ink-blue); }
+    .signal-hub {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .signal-spread {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(420px, 48%);
+      gap: 36px;
+      align-items: start;
+      margin-top: 8px;
+    }
+    .signal-copy, .signal-media { min-width: 0; }
+    .signal-media .living-plate {
+      float: none;
+      width: 100%;
+      margin: 0;
+    }
+    .signal-media .living-frame {
+      height: 290px;
+      padding: 6px;
+    }
+    .signal-ledger {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 8px 36px;
+      align-items: start;
+    }
+    .signal-rail {
+      padding-right: 22px;
+      border-right: 1px solid var(--rule);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .signal-rail-head {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .signal-rail-src a { color: var(--ink-blue); }
+    .signal-rail-hub {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: var(--faint);
+    }
+    .signal-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      color: var(--ink);
+      margin: 0 0 10px;
+      line-height: 1.38;
+      max-width: 68ch;
+    }
+    .signal-item.is-ledger .signal-title {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+    .signal-takeaway {
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      line-height: 1.66;
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .signal-actions {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: baseline;
+    }
+    .sig-act-primary {
+      color: var(--accent);
+      font-size: 13px;
+    }
+    .sig-act-primary:hover { text-decoration: underline; }
+    .sig-act-ext {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .sig-act-ext:hover { color: var(--accent); }
+    .signal-empty {
+      padding: 18px 0;
+      border-bottom: 1px dashed var(--rule-strong);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-top: 1px solid var(--rule-strong);
+      background: transparent;
+    }
+    table { width: 100%; border-collapse: collapse; table-layout: auto; font-size: 14px; }
+    th, td { border-bottom: 1px dashed var(--rule); padding: 10px 14px 10px 0; text-align: left; vertical-align: top; word-break: normal; overflow-wrap: break-word; hyphens: none; }
+    tr:last-child td { border-bottom: 0; }
+    th { border-bottom: 1px solid var(--rule-strong); font-size: 13px; color: var(--muted); white-space: nowrap; word-break: keep-all; }
+    .col-sec { min-width: 112px; color: var(--ink-blue); white-space: nowrap; }
+    .col-src { min-width: 150px; font-family: var(--font-mono); font-size: 12.5px; color: var(--accent); word-break: normal; overflow-wrap: break-word; }
+    .rec-caption { font-size: 13px; color: var(--muted); margin: -4px 0 12px; line-height: 1.6; max-width: 72ch; }
+    .rec-table { table-layout: auto; width: 100%; }
+    .rec-table th, .rec-table td { overflow-wrap: break-word; word-break: normal; hyphens: none; padding: 11px 14px 11px 0; }
+    .col-rec-subj { min-width: 170px; width: 22%; }
+    .col-rec-chan { min-width: 140px; width: 19%; font-size: 13px; }
+    .col-rec-chan a, .col-rec-ev a { color: var(--ink-blue); text-decoration: none; overflow-wrap: anywhere; }
+    .col-rec-chan a:hover, .col-rec-ev a:hover { text-decoration: underline; }
+    .col-rec-ev { min-width: 260px; width: 41%; font-size: 13.5px; line-height: 1.58; }
+    .col-rec-score { min-width: 136px; width: 18%; white-space: nowrap; }
+    .rec-name { color: var(--ink); text-decoration: none; font-size: 14.5px; }
+    a.rec-name:hover { color: var(--accent); text-decoration: underline; }
+    .rec-sub { font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
+    .rec-mono { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+    .rec-score { font-family: var(--font-mono); font-size: 14.5px; color: var(--accent); }
+    .rec-act { font-size: 12.5px; color: var(--ink-blue); margin-top: 3px; }
+    .rec-accent { font-size: 12.5px; color: var(--accent); margin-top: 3px; }
+    .bw-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      padding: 12px 16px;
+      margin: -4px 0 14px;
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+    }
+    .bw-stat {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .bw-stat-lbl {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .bw-stat-val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .bw-table { table-layout: auto; width: 100%; }
+    .daily-pager {
+      display: inline-flex;
+      gap: 14px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .daily-pager a { color: var(--muted); }
+    .daily-pager a:hover { color: var(--accent); }
+    .signal-direct-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      border-radius: 2px;
+      background: var(--accent-soft, rgba(16, 185, 129, 0.1));
+      color: var(--accent);
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .daily-drawer {
+      border-top: 1px solid var(--rule);
+      padding-top: 10px;
+    }
+    .daily-drawer summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      color: var(--ink);
+      padding: 4px 0 8px;
+    }
+    .daily-drawer summary::-webkit-details-marker { display: none; }
+    .daily-drawer summary::before {
+      content: "›";
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--muted);
+      transition: transform 140ms ease;
+    }
+    .daily-drawer[open] summary::before {
+      transform: rotate(90deg);
+    }
+    .daily-drawer-cnt {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .col-bw-date { min-width: 102px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+    .col-bw-subj { min-width: 180px; width: 24%; }
+    .col-bw-cap { min-width: 145px; width: 18%; font-size: 13px; }
+    .col-bw-mech { min-width: 240px; width: 38%; font-size: 13.5px; line-height: 1.55; }
+    .col-bw-src { min-width: 112px; font-size: 13px; white-space: nowrap; }
+    .col-bw-src a { color: var(--ink-blue); }
+    .bw-co { font-size: 14.5px; color: var(--ink); }
+    .bw-status { color: var(--accent); }
+    .muted { color: var(--muted); }
+    @media (max-width: 960px) {
+      .signal-spread { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .signal-media .living-frame { height: 240px; }
+    }
+    @media (max-width: 820px) {
+      .signal-ledger { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .signal-rail { padding-right: 0; border-right: 0; border-bottom: 1px dotted var(--rule); padding-bottom: 8px; }
+    }
+    @media (max-width: 760px) {
+      .signal-item { padding: 14px 0; }
+      .signal-hub { margin-left: 0; width: 100%; }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-media .living-frame { height: 210px; }
+      .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
+      .bw-table, .bw-table tbody, .bw-table tr, .bw-table td {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        white-space: normal;
+      }
+      .rec-table thead, .bw-table thead { display: none; }
+      .rec-table tr, .bw-table tr {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+      .rec-table th, .rec-table td,
+      .bw-table th, .bw-table td {
+        min-width: 0;
+        width: 100%;
+        white-space: normal;
+        border-bottom: 0;
+        padding: 3px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+  <main class="notebook-sheet" id="main-content">
+    <header class="site-topbar">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="../index.html">← 首页</a>
+        <span class="topbar-sep" aria-hidden="true">/</span>
+        <a class="topbar-meta" href="index.html">日报归档</a>
+      </div>
+      <div class="topbar-right">
+        <span class="daily-pager"><a href="2026-12-11.html">‹ 上一期</a></span>
+      </div>
+    </header>
+
+    <div class="folio-datum-bar">
+      <div class="folio-mast-left">
+        <h1>2026-12-12（周六） 研究日报</h1>
+        <span class="folio-stats">12 篇</span>
+      </div>
+    </div>
+
+    <section class="panel" id="signals">
+      
+      <div class="signal-list" id="daily-signal-list">
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录</h3><span>3 篇</span></div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://github.com/specialist-ai/specialist" target="_blank" rel="noopener">UC Berkeley Specialist (Qiayuan Liao &amp; Yufeng Chi) · KIWI (Lingfeng Sun) ↗</a></span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md">Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）</a></h3>
+                      <p class="signal-takeaway">双镜头全景相机配离线音频同步与刚性几何复用，已将 UMI 类手持数采成本压至 320 USD 并支撑真机零重定向部署</p>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="u:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_903b0c7e_fig1.webp" alt="Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）" width="1084" height="1037" loading="eager"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://hercules.app/blog/series-a" target="_blank" rel="noopener">Hercules · BigGo Finance ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Hercules%20raises%20%2441M%20Series%20A%20led%20by%20General%20Catalyst.md">Hercules raises $41M Series A led by General Catalyst</a></h3>
+                  <p class="signal-takeaway">本工作台推断，Hercules以自建底层基础设施与自动安全审计切入存量中小企业ERP与CRM替代，商业留存取决于生产级运维可靠性与实际业务贴合度</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI训练与数据">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">AI训练与数据</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2612.07908" target="_blank" rel="noopener">Google DeepMind ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md">AI Agents Can Self-Govern（Google DeepMind 智能体集群自主治理实证）</a></h3>
+                  <p class="signal-takeaway">同伴陪审可压制非串通 75% 作弊者，遇 50% 夺权或 75% 串通必被俘获，须独立陪审与身份绑定托底</p>
+                </div>
+              </div>
+            </article>
+            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达</h3><span>9 篇</span></div>
+                <article class="signal-item has-plate" data-sector="AI训练与数据">
+                  <div class="signal-meta">
+                    <span class="signal-sec">AI训练与数据</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2607.18695v2" target="_blank" rel="noopener">CMU · arXiv:2607.18695 ↗</a></span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Attributes%20Should%20Come%20from%20Images%2C%20Not%20Class%20Names_%20Distribution-Conditioned%20Attribute%20Selection%20for%20Vision-L.md">Attributes Should Come from Images, Not Class Names: Distribution-Conditioned Attribute Selection for Vision-Language Models</a></h3>
+                      <p class="signal-takeaway">LLM 描述符脱离类名后准确率由 59.5% 跌至 15.5%，原方法实为提示词集成，按图像分布选词方成立</p>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_2eb664b5_fig1.webp" alt="Attributes Should Come from Images, Not Class Names: Distribution-Conditioned Attribute Selection for Vision-Language Models" width="725" height="500" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.kinsan.co.jp/company/disclose/pdf/disclose2026_half.pdf" target="_blank" rel="noopener">近畿産業信用組合 ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E8%BF%91%E7%95%BF%E7%94%A3%E6%A5%AD%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88%202026%E5%B9%B49%E6%9C%88%E6%9C%9F%E4%B8%AD%E9%96%93%E6%B1%BA%E7%AE%97%EF%BC%88%E9%81%8E%E5%8E%BB%E6%9C%80%E9%AB%98%E7%9B%8A%E3%83%BB%E9%A0%90%E8%B2%B8%E5%92%8C3%E5%85%86%E5%86%86%EF%BC%89.md">近畿産業信用組合 2026年9月期中間決算（過去最高益・預貸和3兆円）</a></h3>
+                  <p class="signal-takeaway">近畿産業以 129.95 亿日元证券兑现全额对冲 124.54 亿日元全東信引当，半年净利仍创新高且浮盈余 486 亿日元</p>
+                </div>
+              </div>
+            </article>
+            
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
+                    <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2611.29913v1" target="_blank" rel="noopener">arXiv:2611.29913 · CMU (MoMa-NMP) ↗</a></span>
+                  </div>
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MoMa-NMP_%20Scene-Scale%20Neural%20Motion%20Planning%20for%20Mobile%20Manipulators.md">MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators</a></h3>
+                      <p class="signal-takeaway">在部分观测移动操作规划上，神经运动规划首次于真实未见场景大幅反超传统规划器（真机 77.5% vs cuRobo 28.8%）</p>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_56516ec8_fig1.webp" alt="MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators" width="1041" height="636" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-20261207.htm" target="_blank" rel="noopener">FTC Solar, Inc. ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=FTC%20Solar%2C%20Inc.%20%28FTCI%29%20%288-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-11%29.md">FTC Solar, Inc. (FTCI) (8-K) — 重大合同/订单披露 (2026-12-11)</a></h3>
+                  <p class="signal-takeaway">本份 8-K 实为 FTC Solar 报表逾期违约后的有限豁免与 214 万美元过桥提款，二期 3,750 万额度被永久削减</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">宏观与金融</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf" target="_blank" rel="noopener">日本銀行 (Bank of Japan) ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Services%20Producer%20Price%20Index%20%28Preliminary%20Figures%20for%20October%202026%29.md">Services Producer Price Index (Preliminary Figures for October 2026)</a></h3>
+                  <p class="signal-takeaway">10 月日本 SPPI 跳升至 4.2% 主因国际海运（+120.4%）与电视广告反弹，高人工成本服务仍温和锁定在 2.7%</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://a16z.com/podcast/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me/" target="_blank" rel="noopener">a16z (The a16z Show) ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Databricks%20CEO%20Ali%20Ghodsi_%20%E2%80%9CAI%20Kind%20of%20Manages%20Me%E2%80%9D.md">Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”</a></h3>
+                  <p class="signal-takeaway">企业级 AI 的瓶颈在组织上下文与权限治理，传统大企业流程现代化需 5 至 10 年</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=kVrbqGu1NQM" target="_blank" rel="noopener">Y Combinator ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Ollama_%20How%20A%2016%20Person%20Team%20Serves%2010%20Million%20Developers.md">Ollama: How A 16 Person Team Serves 10 Million Developers</a></h3>
+                  <p class="signal-takeaway">Ollama 的壁垒在于早于流片期协同原厂适配 llama.cpp 与统一内存，16 人团队靠先自动化再招人</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">AI产业与商业</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://x.com/ID_AA_Carmack/status/2130364067005251907" target="_blank" rel="noopener">John Carmack (@ID_AA_Carmack) ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=John%20Carmack%20%28%40ID_AA_Carmack%29%20post%20on%20motivations%20behind%20the%20anti-AI%20movement.md">John Carmack (@ID_AA_Carmack) post on motivations behind the anti-AI movement</a></h3>
+                  <p class="signal-takeaway">Carmack 将反 AI 抵制归因于群体放大与工具排斥；工作台判断工具禁用论站不住脚，但其摄影类比绕开了版权归因与企业 ROI 摩擦</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
+                    <span class="signal-sec">AI应用与开发工具</span>
+                  </div>
+                  <div class="signal-rail-src">信源：<a href="https://sources.news/p/basetens-ceo-every-company-own-ai" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Baseten%20CEO%20on%20why%20AI%20agents%20will%20go%20mainstream.md">Baseten CEO on why AI agents will go mainstream</a></h3>
+                  <p class="signal-takeaway">智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险</p>
+                </div>
+              </div>
+            </article>
+            </div>
+      </div>
+    </section>
+
+    <section class="panel" id="source-recs">
+      <details class="daily-drawer">
+        <summary>候选信源 <span class="daily-drawer-cnt">6 条</span></summary>
+        <div class="table-wrap">
+          <table class="rec-table">
+            <thead><tr><th>主体与定位</th><th>可采集通道</th><th>关联路径与代表作</th><th>评估与建议</th></tr></thead>
+            <tbody>
+            <tr>
+              <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
+              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Li Fei-Fei</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 6 边</div><div class="rec-act">建议转正接入</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
+              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─引用→ NVIDIA</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 6 边</div><div class="rec-act">建议转正接入</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://www.amd.com/" target="_blank" rel="noopener" class="rec-name">AMD ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号 · 利益标注：厂商</div></td>
+              <td class="col-rec-chan"><a href="https://www.amd.com/" target="_blank" rel="noopener">官网 (amd.com) ↗</a><br><a href="https://ir.amd.com/" target="_blank" rel="noopener">官网 (ir.amd.com) ↗</a><br><a href="https://www.worldlabs.ai/" target="_blank" rel="noopener">官网 (worldlabs.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>AMD ─合著/同一主体→ AMD ─投资→ Anthropic, PBC ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://conductor.build/" target="_blank" rel="noopener">Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch ↗</a></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.55</div><div class="rec-sub">先验 0.59 · 品味 0.60 (n=8) · 关系网 16 边</div><div class="rec-act">建议接入试用</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://github.com/fal-ai" target="_blank" rel="noopener" class="rec-name">Fal (fal.ai) ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 专栏/账号 · 利益标注：厂商</div></td>
+              <td class="col-rec-chan"><a href="https://github.com/fal-ai" target="_blank" rel="noopener">GitHub @fal-ai ↗</a><br><a href="https://fal.ai/" target="_blank" rel="noopener">官网 (fal.ai) ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Fal (fal.ai) ─同一主体→ Fal (fal.ai) ─投资→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)</div><div><span class="muted">代表作：</span><a href="https://www.tigrisdata.com/blog/dropbox-acquires-tigris/" target="_blank" rel="noopener">Dropbox $350M Acquisition of Tigris Data, DBX Agent Cloud Launch &amp; Q ↗</a></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.54</div><div class="rec-sub">先验 0.49 · 品味 0.52 (n=3) · 关系网 14 边</div><div class="rec-act">建议继续验证/转正</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener" class="rec-name">Dwarkesh Podcast · YouTube频道 ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号</div></td>
+              <td class="col-rec-chan"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener">YouTube @DwarkeshPatel ↗</a><br><a href="https://substack.com/@dwarkesh" target="_blank" rel="noopener">Substack RSS ↗</a><br><a href="https://twitter.com/dwarkesh_sp" target="_blank" rel="noopener">X @dwarkesh_sp ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://x.com/elonmusk/status/2013676764099199156" target="_blank" rel="noopener">SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato ↗</a></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.43 · 品味 0.53 (n=22) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+            </tr>
+            
+            <tr>
+              <td class="col-rec-subj"><a href="https://github.com/xingang2" target="_blank" rel="noopener" class="rec-name">Xingang Guo ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号</div></td>
+              <td class="col-rec-chan"><a href="https://github.com/xingang2" target="_blank" rel="noopener">GitHub @xingang2 ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Xingang Guo ─同一主体→ Xingang Guo ─任职→ Scale AI Labs ─合著/同一主体/引用→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
+              <td class="col-rec-score"><div class="rec-score">0.52</div><div class="rec-sub">先验 0.43 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section class="panel" id="bubble-watch">
+      <details class="daily-drawer">
+        <summary>泡沫消散追踪 <span class="daily-drawer-cnt">7 家</span></summary>
+        <div class="table-wrap">
+          <table class="bw-table">
+            <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
+            <tbody>
+            <tr>
+              <td class="col-bw-date">2026-11-29</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Rocket (Rocket.new / DhiWise)</div>
+                <div class="rec-sub"><span class="bw-status">关服清算</span> · AI应用与开发工具 · 投资方：Salesforce Ventures、Accel、Together Fund</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 $25.2M</div>
+                <div class="rec-sub">峰值 约 $60M 实收估值（曾按 $500M 洽谈 B 轮）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服</div>
+                <div class="rec-sub">冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">一手报道 ↗</a> · <a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md">导读</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2026-10-13</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Character.AI</div>
+                <div class="rec-sub"><span class="bw-status">破产重整</span> · AI产业与商业</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 $150M+ 股权融资</div>
+                <div class="rec-sub">峰值 $2.7B（2024 Google 交易口径；2022 独角兽）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney</div>
+                <div class="rec-sub">核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2025-05-20</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Builder.ai (Engineer.ai)</div>
+                <div class="rec-sub"><span class="bw-status">破产重整</span> · AI应用与开发工具 · 投资方：Qatar Investment Authority、Microsoft、Insight Partners</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $450M</div>
+                <div class="rec-sub">峰值 逾 $1B（约 $1.5B）</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零</div>
+                <div class="rec-sub">多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2025-02-18</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Humane</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Sam Altman、Tiger Global、SoftBank</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $230M</div>
+                <div class="rec-sub">峰值 未公开披露</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服</div>
+                <div class="rec-sub">无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-11-13</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Forward (Forward Health)</div>
+                <div class="rec-sub"><span class="bw-status">关服清算</span> · AI医药 · 投资方：Khosla Ventures、Founders Fund、SoftBank</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $400M（报道口径约 $657M）</div>
+                <div class="rec-sub">峰值 $1B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人</div>
+                <div class="rec-sub">脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本</div>
+              </td>
+              <td class="col-bw-src"><a href="https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-06-28</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Adept AI</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI应用与开发工具 · 投资方：NVIDIA、Microsoft、Atlassian</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 逾 $415M</div>
+                <div class="rec-sub">峰值 约 $1B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型</div>
+                <div class="rec-sub">同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            
+            <tr>
+              <td class="col-bw-date">2024-03-21</td>
+              <td class="col-bw-subj">
+                <div class="bw-co">Inflection AI</div>
+                <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Microsoft、Reid Hoffman、Greylock</div>
+              </td>
+              <td class="col-bw-cap">
+                <div>融资 约 $1.525B</div>
+                <div class="rec-sub">峰值 约 $4B</div>
+              </td>
+              <td class="col-bw-mech">
+                <div>2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室</div>
+                <div class="rec-sub">面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金</div>
+              </td>
+              <td class="col-bw-src"><a href="https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <footer class="folio-foot">
+      <div class="folio-foot-left"></div>
+      <div class="theme-switcher" role="group" aria-label="纸面配色切换">
+        <button type="button" class="theme-swatch" data-set-theme="pine" title="浅岩纸 × 深松绿" aria-label="切换为浅岩纸配深松绿" aria-pressed="true"><span class="theme-swatch-dot"></span></button>
+        <button type="button" class="theme-swatch" data-set-theme="cobalt" title="美术纸 × 钴蓝" aria-label="切换为美术纸配钴蓝" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+        <button type="button" class="theme-swatch" data-set-theme="slate" title="灰蓝纸 × 石板青" aria-label="切换为灰蓝纸配石板青" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+        <button type="button" class="theme-swatch" data-set-theme="leuchtturm" title="暖羊皮 × 火漆红" aria-label="切换为暖羊皮配火漆红" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+      </div>
+    </footer>
+  </main>
+
+  <dialog id="chart-lightbox" class="chart-lightbox" aria-labelledby="lb-title">
+    <div class="lb-head">
+      <h3 class="lb-title" id="lb-title"></h3>
+      <div class="lb-actions">
+        <a class="btn-secondary" id="lb-read-link" href="index.html">阅读导读</a>
+        <button type="button" class="btn-secondary" id="lb-close">关闭</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lb-stage">
+      <img id="lb-img" alt="">
+    </div>
+    <div class="lb-foot">
+      <span id="lb-caption"></span>
+      <div class="living-nav" id="lb-nav">
+        <button type="button" class="living-step" id="lb-prev" aria-label="上一张">‹</button>
+        <span id="lb-counter">1/1</span>
+        <button type="button" class="living-step" id="lb-next" aria-label="下一张">›</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）", "sector": "具身智能", "source": "UC Berkeley Specialist (Qiayuan Liao & Yufeng Chi) · KIWI (Lingfeng Sun)", "date": "2026-12-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_903b0c7e_fig1.webp", "isDark": false, "w": 1084, "h": 1037}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_903b0c7e_fig2.webp", "isDark": false, "w": 505, "h": 674}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_903b0c7e_fig3.webp", "isDark": false, "w": 505, "h": 377}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_903b0c7e_fig4.webp", "isDark": false, "w": 1094, "h": 689}]}, "d:1": {"title": "Attributes Should Come from Images, Not Class Names: Distribution-Conditioned Attribute Selection for Vision-Language Models", "sector": "AI训练与数据", "source": "CMU · arXiv:2607.18695", "date": "2026-12-12", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Attributes%20Should%20Come%20from%20Images%2C%20Not%20Class%20Names_%20Distribution-Conditioned%20Attribute%20Selection%20for%20Vision-L.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_2eb664b5_fig1.webp", "isDark": false, "w": 725, "h": 500}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_2eb664b5_fig2.webp", "isDark": false, "w": 732, "h": 642}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_2eb664b5_fig3.webp", "isDark": false, "w": 725, "h": 419}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_2eb664b5_fig4.webp", "isDark": false, "w": 725, "h": 392}]}, "d:3": {"title": "MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators", "sector": "具身智能", "source": "arXiv:2611.29913 · CMU (MoMa-NMP)", "date": "2026-12-12", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=MoMa-NMP_%20Scene-Scale%20Neural%20Motion%20Planning%20for%20Mobile%20Manipulators.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_56516ec8_fig1.webp", "isDark": false, "w": 1041, "h": 636}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_56516ec8_fig2.webp", "isDark": false, "w": 518, "h": 452}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_56516ec8_fig3.webp", "isDark": false, "w": 1040, "h": 586}]}}</script>
+  <script>
+  (function initThemeSwitcher() {
+    const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };
+    const ORDER = ['pine', 'cobalt', 'slate', 'leuchtturm'];
+    const btns = [...document.querySelectorAll('[data-set-theme]')];
+    function applyTheme(t, persist) {
+      const next = THEME_BG[t] ? t : 'pine';
+      document.documentElement.setAttribute('data-theme', next);
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', THEME_BG[next]);
+      btns.forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-set-theme') === next ? 'true' : 'false'));
+      if (persist) {
+        try { localStorage.setItem('rw-theme', next); } catch (_e) {}
+      }
+    }
+    applyTheme(document.documentElement.getAttribute('data-theme') || 'pine', false);
+    btns.forEach(b => b.addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') || 'pine';
+      const idx = ORDER.indexOf(cur);
+      const next = ORDER[(idx + 1) % ORDER.length];
+      applyTheme(next, true);
+    }));
+  })();
+
+  (function initSectorFilter() {
+    const pills = [...document.querySelectorAll('.sig-pill[data-sec-filter]')];
+    const items = [...document.querySelectorAll('#daily-signal-list .signal-item')];
+    const groups = [...document.querySelectorAll('#daily-signal-list .signal-group')];
+    if (!pills.length || !items.length) return;
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const target = pill.getAttribute('data-sec-filter');
+        pills.forEach(p => {
+          const act = p === pill;
+          p.classList.toggle('is-active', act);
+          p.setAttribute('aria-pressed', act ? 'true' : 'false');
+        });
+        items.forEach(el => {
+          const match = target === 'all' || el.getAttribute('data-sector') === target;
+          if (match) el.removeAttribute('hidden');
+          else el.setAttribute('hidden', '');
+        });
+        groups.forEach(g => {
+          const hasVisible = g.querySelector('.signal-item:not([hidden])');
+          if (hasVisible) g.removeAttribute('hidden');
+          else g.setAttribute('hidden', '');
+        });
+      });
+    });
+  })();
+
+  (function initDailyLivingCharts() {
+    const rawEl = document.getElementById('daily-charts-data');
+    if (!rawEl) return;
+    let CHARTS = {};
+    try { CHARTS = JSON.parse(rawEl.textContent || '{}'); } catch (_e) { return; }
+    const lbDialog = document.getElementById('chart-lightbox');
+    const lbTitle = document.getElementById('lb-title');
+    const lbReadLink = document.getElementById('lb-read-link');
+    const lbStage = document.getElementById('lb-stage');
+    const lbImg = document.getElementById('lb-img');
+    const lbCaption = document.getElementById('lb-caption');
+    const lbCounter = document.getElementById('lb-counter');
+    const lbPrev = document.getElementById('lb-prev');
+    const lbNext = document.getElementById('lb-next');
+    let lbState = null;
+
+    function syncLb() {
+      if (!lbState || !lbState.frames.length) return;
+      const idx = ((lbState.idx % lbState.frames.length) + lbState.frames.length) % lbState.frames.length;
+      lbState.idx = idx;
+      const fr = lbState.frames[idx];
+      lbStage.classList.toggle('is-dark', Boolean(fr.isDark));
+      lbImg.src = fr.src;
+      lbImg.alt = lbState.title;
+      lbCounter.textContent = (idx + 1) + '/' + lbState.frames.length;
+      const nav = document.getElementById('lb-nav');
+      if (nav) nav.style.display = lbState.frames.length > 1 ? 'inline-flex' : 'none';
+    }
+    document.getElementById('lb-close')?.addEventListener('click', () => lbDialog?.close());
+    lbDialog?.addEventListener('click', ev => { if (ev.target === lbDialog) lbDialog.close(); });
+    lbPrev?.addEventListener('click', () => { if (lbState) { lbState.idx -= 1; syncLb(); } });
+    lbNext?.addEventListener('click', () => { if (lbState) { lbState.idx += 1; syncLb(); } });
+
+    function setFrame(plateEl, nextIdx) {
+      const ch = CHARTS[plateEl.getAttribute('data-living-key')];
+      if (!ch || !ch.frames || !ch.frames.length) return;
+      const idx = ((nextIdx % ch.frames.length) + ch.frames.length) % ch.frames.length;
+      const fr = ch.frames[idx];
+      plateEl.setAttribute('data-cur', String(idx));
+      plateEl.classList.toggle('is-dark', Boolean(fr.isDark));
+      const img = plateEl.querySelector('img');
+      if (img && img.getAttribute('src') !== fr.src) {
+        img.style.opacity = '0.35';
+        img.setAttribute('src', fr.src);
+        requestAnimationFrame(() => { img.style.opacity = '1'; });
+      }
+      const idxEl = plateEl.querySelector('[data-lp-idx]');
+      if (idxEl) idxEl.textContent = (idx + 1) + '/' + ch.frames.length;
+    }
+
+    document.addEventListener('click', ev => {
+      const prevBtn = ev.target.closest('[data-lp-prev]');
+      if (prevBtn) {
+        ev.preventDefault();
+        const plate = prevBtn.closest('.living-plate');
+        if (plate) setFrame(plate, Number(plate.getAttribute('data-cur') || 0) - 1);
+        return;
+      }
+      const nextBtn = ev.target.closest('[data-lp-next]');
+      if (nextBtn) {
+        ev.preventDefault();
+        const plate = nextBtn.closest('.living-plate');
+        if (plate) setFrame(plate, Number(plate.getAttribute('data-cur') || 0) + 1);
+        return;
+      }
+      const openBtn = ev.target.closest('[data-lp-open]');
+      if (openBtn && lbDialog) {
+        ev.preventDefault();
+        const plate = openBtn.closest('.living-plate');
+        if (!plate) return;
+        const ch = CHARTS[plate.getAttribute('data-living-key')];
+        if (!ch || !ch.frames || !ch.frames.length) return;
+        lbState = { ...ch, idx: Number(plate.getAttribute('data-cur') || 0) };
+        lbTitle.textContent = ch.title;
+        lbReadLink.href = ch.blogUrl || 'index.html';
+        lbCaption.textContent = [ch.sector, ch.source, ch.date].filter(Boolean).join(' · ');
+        syncLb();
+        if (!lbDialog.open) lbDialog.showModal();
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

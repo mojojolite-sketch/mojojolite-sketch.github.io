@@ -39,7 +39,7 @@
 | Turner & Townsend | [Official Website](https://www.turnerandtownsend.com/) | [查看档案](companies/Turner%20%26%20Townsend.md) |
 | US Data Center Projects | [Official Site](https://usdatacenterprojects.com/) | [查看档案](companies/US%20Data%20Center%20Projects.md) |
 | Vertiv Holdings | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Holdings%2C+Vertiv) | [查看档案](people/Vertiv%20Holdings.md) |
-| 宁南山 | [wechat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
 
 <a id="people"></a>
@@ -52,7 +52,7 @@
 | Abdul Dakkak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dakkak%2C+Abdul) | [Matrix Multiplication on Blackwell & Structur…](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1) | 1 | 1 | 0 | — | [查看档案](people/Abdul%20Dakkak.md) |
 | Ace of Razgriz (@raz\_liu) | [X](https://x.com/raz_liu) | [Ace of Razgriz (@raz\_liu) 追踪朱雀三号遥二（Zhuque-3 Y…](https://x.com/raz_liu/status/2089861699444801785) | 1 | 1 | 2 | X 平台航天发射追踪与开源观测账号（@raz\_liu），持续记录蓝箭航天朱雀三号遥二（Zhuque-3 Y2）、长征十号乙（CZ-10B）… | [查看档案](people/Ace%20of%20Razgriz%20%28%40raz_liu%29.md) |
 | Alex Haro | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alex%20Haro.md) |
-| Alex Heath | [Substack](https://sources.news/)、[X](https://x.com/alexeheath)、[YouTube](https://www.youtube.com/@sourcespod) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +1 | 3 | 2 | 7 | Sources 主理人及访谈提问者 YouTube Shorts 切片发布频道 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [Official Website](https://sources.news/)、[X](https://x.com/alexeheath)、[YouTube](https://www.youtube.com/@sourcespod) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) +1 | 3 | 2 | 7 | Alex Heath 创办的科技通讯与播客主站 Sources 主理人及访谈提问者 YouTube Shorts 切片发布频道 | [查看档案](people/Alex%20Heath.md) |
 | Austin Lyons (Chipstrat) | [Substack](https://newsletter.chipstrat.com/) | [My Conversation with Dylan Patel and Stacy Ra…](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel) | 1 | 1 | 0 | • 独立半导体/AI战略分析师，全职运营Chipstrat。 • 订阅超1.3万，读者为科技领袖与投资人。 • 访谈SemiAnalysis… | [查看档案](people/Austin%20Lyons%20%28Chipstrat%29.md) |
 | Ben Wild | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ben%20Wild.md) |
 | Charlie Holtz | [X](https://x.com/charlieholtz) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence… | [查看档案](people/Charlie%20Holtz.md) |
@@ -68,7 +68,7 @@
 | Jeff Pu 蒲得宇 (@sssjeffpu) | [X](https://x.com/sssjeffpu) | [Nvidia attempts to rebound after Huang's resi…](https://seekingalpha.com/news/4534731-nvidia-attempts-to-rebound-after-huangs-resignation-gf-joins-the-downgrade-parade) | 1 | 1 | 0 | — | [查看档案](people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) |
 | Jiawei Jing | [ResearchGate](https://www.researchgate.net/search/publication?q=Jiawei+Jing+Makuhari+Development+Corporation) | [Running orbital AI data centers hot: chip lea…](https://www.researchgate.net/publication/406874564) | 1 | 1 | 2 | 围绕轨道 AI 数据中心热物理、太空碎片避让（DOI 10.21203/rs.3.rs-11500348/v1）及发射生命周期评估发表多项预… | [查看档案](people/Jiawei%20Jing.md) |
 | John Bruno | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/John%20Bruno.md) |
-| John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack & Elon Musk X Technical Thread o…](https://www.techspot.com/news/111952-john-carmack-proposes-fiber-optic-loops-high-speed.html) +1 | 2 | 2 | 4 | — | [查看档案](people/John%20Carmack.md) |
+| John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack & Elon Musk X Technical Thread o…](https://www.techspot.com/news/111952-john-carmack-proposes-fiber-optic-loops-high-speed.html) +1 | 2 | 2 | 4 | Keen Technologies 创始人，前 Oculus VR CTO、Meta Consulting CTO 及 id Softwar… | [查看档案](people/John%20Carmack.md) |
 | Kohei Nakajima | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Nakajima%2C+Kohei) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学信息理工学系研究科副教授，物理储备池计算与直接反馈对齐（DFA）光学硬件训练核心学者，联合博士生张永博（Yongbo Zhang）与… | [查看档案](people/Kohei%20Nakajima.md) |
 | Martin Casado | [X](https://x.com/martin_casado) | [Why This Isn't the Dot-Com Bubble \| Martin Ca…](https://a16z.com/podcast/why-this-isnt-the-dot-com-bubble-martin-casado-on-wsjs-bold-names/) | 1 | 1 | 2 | 主导 a16z 基础设施投资。 | [查看档案](people/Martin%20Casado.md) |
 | Matt Garman | [LinkedIn](https://www.linkedin.com/in/matt-garman) | [Amazon AWS CEO: AI boom is just getting start…](https://sources.news/p/aws-ceo-matt-garman-1-trillion) | 3 | 1 | 7 | 2024 年 6 月出任 AWS CEO；2005 年加入 Amazon，曾任 EC2 首位产品经理、计算业务副总裁及全球销售与营销高级副总… | [查看档案](people/Matt%20Garman.md) |
@@ -92,7 +92,7 @@
 | Vertiv Holdings | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Holdings%2C+Vertiv) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](people/Vertiv%20Holdings.md) |
 | Vince is Bullish | [YouTube](https://www.youtube.com/@vinceisbullish) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 社区型航天投资观察者，与 Dave G、Scott O、Matt 联合制作 Rocket Lab Weekly。 | [查看档案](people/Vince%20is%20Bullish.md) |
 | WNT Energy Research Catalog | [Research Portal](https://research.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +1 | 2 | 2 | 5 | 非商业研究目录门户 | [查看档案](people/WNT%20Energy%20Research%20Catalog.md) |
-| 宁南山 | [wechat](https://mp.weixin.qq.com/) | [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw) | 1 | 1 | 3 | MosenTECH机器人创新观察 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw) | 1 | 1 | 3 | 现场实物对比观察快照归档 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -216,7 +216,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Web](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | 播客 Show Notes 与文章官方发布站 The a16z Show 播客矩阵入口 Simplecast 官方音频流宿主 | [查看档案](funds/a16z.md) |
 | Baron Capital | [机构官网](https://www.baroncapitalgroup.com/) | [33rd Annual Baron Investment Conference: Elon…](https://www.baroncapitalgroup.com/) | 1 | 1 | 2 | • 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月3… | [查看档案](funds/Baron%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) | 1 | 1 | 3 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
@@ -226,7 +226,7 @@
 | Sequoia Capital | [Official Site](https://sequoiacap.com/) | [Google's AI Infrastructure Chief, Amin Vahdat…](https://sequoiacap.com/podcast/google-s-ai-infrastructure-chief-amin-vahdat-on-the-physics-economics-of-frontier-ai) +1 | 2 | 2 | 3 | NuvaCore 种子轮孵化与领投方 | [查看档案](funds/Sequoia%20Capital.md) |
 | Seraphim Space | [机构官网](https://seraphim.vc/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) | 1 | 1 | 3 | • 全球领先的太空科技（SpaceTech）专项风险投资基金与行业研究机构。 • 每季度发布权威《Seraphim SpaceTech In… | [查看档案](funds/Seraphim%20Space.md) |
 | SoftBank Group Corp. | [Official Website](https://group.softbank/) | [SoftBank Group Corp.: SB Energy Announces Pub…](https://group.softbank/en/news/press/20260902) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
-| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | — | [查看档案](funds/Y%20Combinator.md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | Startup School Taipei 对谈官方视频发布频道 | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -235,7 +235,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) +1 | 2 | 2 | 4 | Andreessen Horowitz 官方视频播客发布频道 | [查看档案](labs/a16z%20YouTube.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) +1 | 2 | 2 | 4 | — | [查看档案](labs/a16z%20YouTube.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [China AI: DeepSeek + Huawei - Is there any CU…](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03) | 1 | 1 | 4 | Global Digital Assets 研报发布机构主体 | [查看档案](labs/Bernstein.md) |
 | Bloomberg | [Official Site](https://www.bloomberg.com/) | [Weekend Listen: Apple’s Former Chief Chip Arc…](https://podcasts.apple.com/gb/podcast/weekend-listen-apples-former-chief-chip-architect-on/id1611767434?i=1000801895131) | 1 | 1 | 3 | Power On / Bloomberg Tech 节目发布方 | [查看档案](labs/Bloomberg.md) |
 | Cushman & Wakefield | [Cushman & Wakefield Official Site](https://www.cushmanwakefield.com/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 全球商业地产与数据中心基础设施容量研究机构。 | [查看档案](labs/Cushman%20%26%20Wakefield.md) |

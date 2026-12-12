@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 定位与说明：CVF 历史标杆案例 Fivetran 原始披露
+- 定位与说明：领投方及 Quentin Clark 所属机构
 - 关联账号与官方入口：
-  - Official Site（General Catalyst）：[机构／作者主页](https://www.generalcatalyst.com/) · 登记对象 `digest-publisher-0a5da8d33076254efc3753ab` — CVF 历史标杆案例 Fivetran 原始披露
+  - Official Site（General Catalyst）：[机构／作者主页](https://www.generalcatalyst.com/) · 登记对象 `digest-publisher-0a5da8d33076254efc3753ab` — 领投方及 Quentin Clark 所属机构
 
 <!-- curated-profile:begin -->
 - 基本信息：总部位于美国硅谷与波士顿的全球风险投资与转型资本机构，旗下设 Seed、Grow、Create 及专门提供非稀释性风险资本的 Customer Value Fund（CVF）。
@@ -15,6 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- → [Hercules](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Hercules.md) · 投资 / 领投 · 4100万美元 · Series A Lead [2026-12-09..至今]（decision1_verified/verified）
 - → [Chai Discovery](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Chai%20Discovery.md) · 投资 / 领投 · Series C (\$400M, \$3.8B valuation)（rule_verified/verified）
 - → [Mercor](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Mercor.md) · 投资 / 领投 · Series D [2026-11-10..至今]（rule_verified/verified）
 - → [Aries Global](../companies/Aries%20Global.md) · 投资 / 领投 · \$500M [2026-12-01..至今]（decision1_verified/verified）

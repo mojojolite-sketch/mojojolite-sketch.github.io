@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 59 | 27 | 31 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 68 | 29 | 33 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 34 | 51 | 27 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 3 | 4 | 4 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 20 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 20 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -23,8 +23,10 @@
 | Baseten | [GitHub](https://github.com/basetenlabs) | [查看档案](companies/Baseten.md) |
 | Baseten (X) | [X](https://x.com/baseten) | [查看档案](companies/Baseten%20%28X%29.md) |
 | Charlie O'Neill (arXiv) | [arXiv](https://arxiv.org/search/?query=Charles+O%27Neill&searchtype=author) | [查看档案](people/Charlie%20O%27Neill%20%28arXiv%29.md) |
+| Davide Paglieri | [arXiv](https://arxiv.org/search/?searchtype=author&query=Paglieri%2C+D) | [查看档案](people/Davide%20Paglieri.md) |
 | DC-Bench Project | [GitHub Pages](https://dc-bench-memory.github.io/) | [查看档案](companies/DC-Bench%20Project.md) |
 | dc-bench-memory | [Hugging Face](https://huggingface.co/dc-bench-memory) | [查看档案](companies/dc-bench-memory.md) |
+| Deva Ramanan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) | [查看档案](people/Deva%20Ramanan.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/) | [查看档案](companies/Discovery%20Loop.md) |
 | Discovery Loop | [X](https://x.com/DiscoLoopAI) | [查看档案](companies/Discovery%20Loop.md) |
 | Ezra Erives | [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) | [查看档案](people/Ezra%20Erives.md) |
@@ -32,9 +34,12 @@
 | FrontierCS | [website](https://frontier-cs.org/) | [查看档案](companies/FrontierCS.md) |
 | FrontierCS | [github](https://github.com/FrontierCS) | [查看档案](companies/FrontierCS.md) |
 | Game2Player | [GitHub Pages](https://game2player.github.io/) | [查看档案](companies/Game2Player.md) |
+| Gautam Rajendrakumar Gare | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Gare%2C+Gautam) | [查看档案](people/Gautam%20Rajendrakumar%20Gare.md) |
 | Huan Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Huan) | [查看档案](people/Huan%20Zhang.md) |
 | Ineffable Intelligence | [Official Website](https://www.ineffable.ai/) | [查看档案](companies/Ineffable%20Intelligence.md) |
 | Ineffable Intelligence | [X](https://x.com/IneffableLabs) | [查看档案](companies/Ineffable%20Intelligence.md) |
+| Jia Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Jia) | [查看档案](people/Jia%20Shi.md) |
+| John Galeotti | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Galeotti%2C+John) | [查看档案](people/John%20Galeotti.md) |
 | Jonas Mueller | [Hugging Face](https://huggingface.co/jonasmueller) | [查看档案](people/Jonas%20Mueller.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [查看档案](companies/Mercor%20Intelligence.md) |
 | Muchen AI（沐晨科技） | [Product Portal](https://cooperation.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
@@ -49,6 +54,7 @@
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |
 | UniPat AI | [GitHub](https://github.com/UniPat-AI) | [查看档案](companies/UniPat%20AI.md) |
+| Zhiqiu Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Zhiqiu) | [查看档案](people/Zhiqiu%20Lin.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -57,6 +63,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alexander Sasha Vezhnevets | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alexander%20Sasha%20Vezhnevets.md) |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger)、[arXiv](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本） ar… | [查看档案](people/Ari%20Spiesberger.md) |
 | Aviral Kumar | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kumar%2C+Aviral) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Aviral%20Kumar.md) |
 | Bertie Vidgen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Bertie%20Vidgen.md) |
@@ -66,20 +73,27 @@
 | Chenlu Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Chenlu) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Chenlu%20Ye.md) |
 | Christina Qi | [Official Website](https://www.christinaqi.com/)、[X](https://x.com/christinaqi) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。… | [查看档案](people/Christina%20Qi.md) |
 | David Silver | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/David%20Silver.md) |
+| Davide Paglieri | [arXiv](https://arxiv.org/search/?searchtype=author&query=Paglieri%2C+D) | [AI Agents Can Self-Govern](https://arxiv.org/abs/2612.07908) | 1 | 1 | 1 | Google DeepMind Research Scientist，专攻大规模多智能体协作与自主科学发现 | [查看档案](people/Davide%20Paglieri.md) |
+| Deepak Pathak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+Deepak) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 副教授 / Skild AI CEO | [查看档案](people/Deepak%20Pathak.md) |
 | Deming Li | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Deming%20Li.md) |
+| Deva Ramanan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 教授 | [查看档案](people/Deva%20Ramanan.md) |
 | Dwarkesh Patel | [web\_search\_only](https://www.dwarkesh.com/)、[youtube](https://www.youtube.com/@DwarkeshPatel) | [The avalanche that hit math is coming for AI …](https://www.dwarkesh.com/p/the-avalanche-that-hit-math-is-coming-for-ai-development) +1 | 2 | 2 | 3 | 同主体视频播客分发主入口 | [查看档案](people/Dwarkesh%20Patel.md) |
 | Edward Hu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Hu%2C+Edward) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Edward%20Hu.md) |
 | Ezra Erives | [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) | 1 | 1 | 2 | MIT 6.S184 Flow Matching and Diffusion Models 讲义共同作者。 | [查看档案](people/Ezra%20Erives.md) |
 | Feng Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Feng%20Luo.md) |
 | Gabe Greenberg | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gabe%20Greenberg.md) |
+| Gautam Rajendrakumar Gare | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Gare%2C+Gautam) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 第一作者 | [查看档案](people/Gautam%20Rajendrakumar%20Gare.md) |
 | Hao Bai | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Bai%2C+Hao) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | 项目主页 biechi.github.io/blog/rsc/，GitHub 开源仓库 BiEchi/rsc | [查看档案](people/Hao%20Bai.md) |
 | Hongyuan Yuan | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Hongyuan%20Yuan.md) |
 | Huan Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Huan) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | UIUC 教授，论文资深作者 | [查看档案](people/Huan%20Zhang.md) |
 | Jacob Cole | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Cole%2C+Jacob) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Jacob%20Cole.md) |
 | Jean-Rémi King (@JeanRemiKing) | [X](https://x.com/JeanRemiKing) | [@JeanRemiKing (Jean-Rémi King)：We're very hap…](https://x.com/JeanRemiKing/status/2130621090518974743) | 1 | 1 | 3 | — | [查看档案](people/Jean-R%C3%A9mi%20King%20%28%40JeanRemiKing%29.md) |
 | Jeff Dean | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jeff%20Dean.md) |
+| Jia Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Jia) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/Jia%20Shi.md) |
 | Jianyi Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Jianyi) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | — | [查看档案](people/Jianyi%20Liu.md) |
 | Jiarui Yao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yao%2C+Jiarui) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | — | [查看档案](people/Jiarui%20Yao.md) |
+| Joel Z. Leibo | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Joel%20Z.%20Leibo.md) |
+| John Galeotti | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Galeotti%2C+John) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/John%20Galeotti.md) |
 | Jonas Mueller | [Hugging Face](https://huggingface.co/jonasmueller) | [VIALS: A Benchmark for Visual Interpretation …](https://arxiv.org/abs/2608.21357) | 1 | 1 | 2 | Handshake AI 前沿评测负责人，AutoML 与数据策展研究者。 | [查看档案](people/Jonas%20Mueller.md) |
 | Kelvin Li | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Kelvin%20Li.md) |
 | Leonid Karlinsky | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Leonid%20Karlinsky.md) |
@@ -114,6 +128,7 @@
 | Yilun Du | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Yilun%20Du.md) |
 | Yuke Zhu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuke) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) | 1 | 1 | 1 | NVIDIA / UT Austin | [查看档案](people/Yuke%20Zhu.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
+| Zhiqiu Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Zhiqiu) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/Zhiqiu%20Lin.md) |
 | 刘宇 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%88%98%E5%AE%87.md) |
 | 吴睿睿 | — | 待补 | 2 | 0 | 4 | — | [查看档案](people/%E5%90%B4%E7%9D%BF%E7%9D%BF.md) |
 
@@ -177,13 +192,14 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 1 | Andreessen Horowitz 官方视频播客发布频道 | [查看档案](labs/a16z%20YouTube.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 1 | — | [查看档案](labs/a16z%20YouTube.md) |
 | Arb Research | [Official Site](https://arbresearch.com/) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | 独立机器学习泛化与 AI 评估研究机构（Gavin Leech、Tomáš Gavenčiak、Juan Vazquez 联合主导），arX… | [查看档案](labs/Arb%20Research.md) |
 | BAIR (Berkeley AI Research) | [Website](https://bair.berkeley.edu/) | [Delete the Paper, Beat the Authors: Introduci…](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | 1 | 1 | 1 | UC Berkeley AI Research 官方站点 | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
 | Brown University Computer Science | [机构官网](https://cs.brown.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 美国常春藤盟校布朗大学计算机科学系。 • 在自监督表征学习数学理论、计算机视觉与机器人领域拥有深厚积累。 | [查看档案](labs/Brown%20University%20Computer%20Science.md) |
+| Carnegie Mellon University (CMU) | [Official Website](https://www.cmu.edu/) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | 论文归属高校 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
 | facebookresearch | [GitHub](https://github.com/facebookresearch) | [facebookresearch/universal-brain: Universal B…](https://github.com/facebookresearch/universal-brain) | 1 | 1 | 3 | — | [查看档案](labs/facebookresearch.md) |
 | GalilAI Group | [GitHub](https://github.com/galilai-group) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 布朗大学Randall Balestriero团队官方GitHub开源组织。 • 托管prh-proof（柏拉图表征定理证明与345组实… | [查看档案](labs/GalilAI%20Group.md) |
-| Google DeepMind | [Web](https://deepmind.google/) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) +1 | 2 | 2 | 4 | — | [查看档案](labs/Google%20DeepMind.md) |
+| Google DeepMind | [Web](https://deepmind.google/) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) +2 | 3 | 3 | 5 | Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md） | [查看档案](labs/Google%20DeepMind.md) |
 | Griffith University | [机构官网](https://www.griffith.edu.au/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBen… | [查看档案](labs/Griffith%20University.md) |
 | Handshake-AI-Research | [GitHub](https://github.com/Handshake-AI-Research) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +1 | 1 | 2 | 2 | 含 VIALS 开源仓库。 | [查看档案](labs/Handshake-AI-Research.md) |
 | Hazy Research | [Web](https://hazyresearch.stanford.edu/) | [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 1 | 1 | 2 | 一手研究博文发布机构官网 | [查看档案](labs/Hazy%20Research.md) |

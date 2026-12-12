@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Andreessen Horowitz 官方视频播客发布频道
+- 定位与说明：—
 - 关联账号与官方入口：
-  - YouTube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de` — Andreessen Horowitz 官方视频播客发布频道
+  - YouTube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [a16z](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
+- → [a16z](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/funds/a16z.md) · 任职 / 隶属 · official\_youtube\_channel（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

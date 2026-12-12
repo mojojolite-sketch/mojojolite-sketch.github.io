@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：💰 基金与投资机构 (Funds)
-- 定位与说明：—
+- 定位与说明：Startup School Taipei 对谈官方视频发布频道
 - 关联账号与官方入口：
-  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750`
+  - YouTube（Y Combinator）：[账号主页](https://www.youtube.com/@ycombinator) · 登记对象 `digest-publisher-89ae4c0d23a1fadf3df98750` — Startup School Taipei 对谈官方视频发布频道
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

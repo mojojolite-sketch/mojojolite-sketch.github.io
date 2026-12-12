@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：RT-2 发布主体
+- 定位与说明：Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md） RT-2 发布主体
 - 关联账号与官方入口：
   - GitHub（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — RT-2 发布主体
-  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
+  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md）
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -20,13 +20,16 @@
 - ← [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
+- ← [Joel Z. Leibo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Joel%20Z.%20Leibo.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - → [Northwestern University](../labs/Northwestern%20University.md) · 合作 / 联合研发 [2026-10-09..至今]（rule_verified/verified）
+- ← [Davide Paglieri](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Davide%20Paglieri.md) · 任职 / 隶属 · Research Scientist / First & Corresponding Author（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
 - ← Chen-Yu Lee · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../people/Open%20X-Embodiment%20Collaboration%20%28arXiv%29.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← [Dorsa Sadigh](../people/Dorsa%20Sadigh.md) · 任职 / 隶属（rule_verified/verified）
+- ← [Alexander Sasha Vezhnevets](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Alexander%20Sasha%20Vezhnevets.md) · 任职 / 隶属 · Research Scientist / Corresponding Author（rule_verified/verified）
 - ← [Pete Florence](../people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← [Peter Toth](../people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）

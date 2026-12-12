@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="580" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · AI训练与数据</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">ImageNet（%）</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">相同词池对照与无上限缩放 · N=7</text>
+  <rect x="34" y="94" width="892" height="436" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <line x1="296.0" y1="108" x2="296.0" y2="496" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="296.0" y="514.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>
+  <line x1="370.1" y1="108" x2="370.1" y2="496" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="370.1" y="514.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">17.5%</text>
+  <line x1="444.2" y1="108" x2="444.2" y2="496" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="444.2" y="514.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">35%</text>
+  <line x1="517.8" y1="108" x2="517.8" y2="496" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="517.8" y="514.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">52.4%</text>
+  <line x1="592.0" y1="108" x2="592.0" y2="496" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="592.0" y="514.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">69.92%</text>
+  <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">含类名：仅类名零样本 CLIP</text>
+  <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="123" width="234.1" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="135.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">55.31% · -V2: 49.39%</text>
+  <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">含类名：LLM 描述符</text>
+  <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="177" width="251.8" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="189.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">59.47% · -V2: 52.84%</text>
+  <line x1="50" y1="216" x2="910" y2="216" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="244.0" fill="#1F2421" font-size="12.4" font-weight="600">含类名：图像选择 top-100</text>
+  <rect x="296" y="231" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="231" width="257.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="243.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">60.80% · -V2: 53.95%</text>
+  <line x1="50" y1="270" x2="910" y2="270" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">去类名：LLM 描述符</text>
+  <rect x="296" y="285" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="285" width="65.6" height="16" rx="3" fill="#5A554C"/>
+  <text x="610.0" y="297.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">15.50% · -V2: 14.00%</text>
+  <line x1="50" y1="324" x2="910" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="352.0" fill="#1F2421" font-size="12.4" font-weight="600">去类名：同 GPT-3 词池图像重选 (top-5)</text>
+  <rect x="296" y="339" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="339" width="82.1" height="16" rx="3" fill="#A63A20"/>
+  <text x="610.0" y="351.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">19.40% · -V2: 17.00%</text>
+  <line x1="50" y1="378" x2="910" y2="378" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="406.0" fill="#1F2421" font-size="12.4" font-weight="600">去类名：VAW+LSA 词池图像选择 (top-5)</text>
+  <rect x="296" y="393" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="393" width="100.8" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="405.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">23.80% · -V2: 20.80%</text>
+  <line x1="50" y1="432" x2="910" y2="432" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="460.0" fill="#1F2421" font-size="12.4" font-weight="600">去类名：VAW+LSA 全池加权 (16 张/类)</text>
+  <rect x="296" y="447" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="447" width="192.7" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="459.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">45.53% · -V2: 37.50%</text>
+  <text x="34.0" y="554.0" fill="#5A554C" font-size="12.2" font-weight="400">来源：Attributes Should Come from Images, Not Class Names: Distribution-Co…</text>
+</svg>

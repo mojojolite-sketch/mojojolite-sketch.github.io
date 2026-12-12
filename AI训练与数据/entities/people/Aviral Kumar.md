@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Carnegie Mellon University (CMU)](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 任职 / 隶属 · Assistant Professor (CSD & MLD)（rule_verified/verified）
+- → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 任职 / 隶属 · Assistant Professor (CSD & MLD)（rule_verified/verified）
 - → [Google Research](../labs/Google%20DeepMind.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 
 

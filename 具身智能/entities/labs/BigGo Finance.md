@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 定位与说明：已登记新闻媒体机构
 - 关联账号与官方入口：
-  - Official Site（BigGo Finance）：[机构／作者主页](https://finance.biggo.com/) · 登记对象 `digest-publisher-2a6051892dd9842f616803e1`
+  - Official Site（BigGo Finance）：[机构／作者主页](https://finance.biggo.com/) · 登记对象 `digest-publisher-2a6051892dd9842f616803e1` — 已登记新闻媒体机构
 
 ## 1. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 

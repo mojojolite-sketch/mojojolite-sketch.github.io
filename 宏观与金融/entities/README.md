@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 15 | 7 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 41 | 52 | 30 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 57 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 9 | 18 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 24 | 12 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 25 | 13 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -45,7 +45,7 @@
 | 全国保証株式会社 | [Company Official Site](https://www.zenkoku.co.jp/) | [查看档案](companies/%E5%85%A8%E5%9B%BD%E4%BF%9D%E8%A8%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE.md) |
 | 宏观边际 MacroMargin | [website](https://ocmacro.com/) | [查看档案](companies/%E5%AE%8F%E8%A7%82%E8%BE%B9%E9%99%85%20MacroMargin.md) |
 | 株式会社高知銀行 (8416.T) | [Company IR Website](https://www.kochi-bank.co.jp/) | [查看档案](companies/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AB%98%E7%9F%A5%E9%8A%80%E8%A1%8C%20%288416.T%29.md) |
-| 近畿産業信用組合 | [official\_site](https://www.kinsan.co.jp/) | [查看档案](companies/%E8%BF%91%E7%95%BF%E7%94%A3%E6%A5%AD%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88.md) |
+| 近畿産業信用組合 | [Official Website](https://www.kinsan.co.jp/) | [查看档案](companies/%E8%BF%91%E7%95%BF%E7%94%A3%E6%A5%AD%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -77,10 +77,12 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acquiom Agency Services LLC | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Acquiom%20Agency%20Services%20LLC.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K: Completion of \$13.…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) +1 | 1 | 2 | 1 | Amazon.com, Inc. 官方定价公告 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | Anthropic | [website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | Anthropic, PBC 官方网站 | [查看档案](companies/Anthropic.md) |
 | Ares Capital Corporation | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ares%20Capital%20Corporation.md) |
+| AV Securities, Inc. | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/AV%20Securities%2C%20Inc..md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
 | Bending Spoons | [Website](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K (Private Place…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm) | 1 | 1 | 2 | — | [查看档案](companies/Bending%20Spoons.md) |
 | Blockstream | [github](https://github.com/BlockstreamResearch) | [Hash-based Signature Schemes for Bitcoin (SHR…](https://eprint.iacr.org/2025/2203) | 1 | 1 | 4 | SHRINCS 论文与 shrincs-cpp 实现所属机构 | [查看档案](companies/Blockstream.md) |
@@ -91,6 +93,7 @@
 | Erebor | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Erebor.md) |
 | Fanatics | [Official Site](https://www.fanatics.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | Fanatics Commerce、Collectibles 与 Betting 主入口 | [查看档案](companies/Fanatics.md) |
 | Founders Podcast | [website](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | Founders Podcast official website | [查看档案](companies/Founders%20Podcast.md) |
+| FTC Solar, Inc. | [Official Website](https://www.ftcsolar.com/) | [FTC Solar, Inc. Exhibit 10.1: Fourth Amendmen…](https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10_1.htm) +3 | 1 | 4 | 1 | 上市公司官网 | [查看档案](companies/FTC%20Solar%2C%20Inc..md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/G-Research.md) |
 | GameStop | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GameStop.md) |
 | HSBC | [Official Site](https://www.hsbc.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | HSBC Holdings plc | [查看档案](companies/HSBC.md) |
@@ -117,7 +120,7 @@
 | 宏观边际 MacroMargin | [website](https://ocmacro.com/) | [美联储鹰鸽指数公开 JSON 数据接口 (macromargin.fed-hawk-dov…](https://ocmacro.com/data/fed-hawk-dove.json) +2 | 1 | 3 | 3 | 与 JSON 接口同步更新的公开表格导出源 | [查看档案](companies/%E5%AE%8F%E8%A7%82%E8%BE%B9%E9%99%85%20MacroMargin.md) |
 | 株式会社高知銀行 (8416.T) | [Company IR Website](https://www.kochi-bank.co.jp/) | [高知銀行 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）及決算概要（I…](https://www.kochi-bank.co.jp/ir/kessan.html) | 1 | 1 | 2 | 日本高知县地方银行（第二地方银行协会成员），证券代码 8416。 | [查看档案](companies/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AB%98%E7%9F%A5%E9%8A%80%E8%A1%8C%20%288416.T%29.md) |
 | 美联储公开市场委员会 (FOMC) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E7%BE%8E%E8%81%94%E5%82%A8%E5%85%AC%E5%BC%80%E5%B8%82%E5%9C%BA%E5%A7%94%E5%91%98%E4%BC%9A%20%28FOMC%29.md) |
-| 近畿産業信用組合 | [official\_site](https://www.kinsan.co.jp/) | [近畿産業信用組合 2026年9月期（令和8年度中間期）仮決算速報・《きんさん新聞》第418…](https://www.kinsan.co.jp/) | 1 | 1 | 2 | 总部位于大阪市的日本大型地域信用组合（理事长：大本崇博），2026年9月末预贷和首次突破 3 兆日元。 | [查看档案](companies/%E8%BF%91%E7%95%BF%E7%94%A3%E6%A5%AD%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88.md) |
+| 近畿産業信用組合 | [Official Website](https://www.kinsan.co.jp/) | [近畿産業信用組合 2026年9月期（令和8年度中間期）仮決算速報・《きんさん新聞》第418…](https://www.kinsan.co.jp/) +1 | 2 | 2 | 4 | 官网主入口 | [查看档案](companies/%E8%BF%91%E7%95%BF%E7%94%A3%E6%A5%AD%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88.md) |
 
 <a id="funds"></a>
 ## 💰 基金与投资机构 (Funds)
@@ -161,7 +164,7 @@
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | 2003-01-03 首发《The Luck Factor》出版日专访 | [查看档案](labs/The%20Guardian.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](labs/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
-| 日本銀行 (Bank of Japan) | [Central Bank Official Site](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +2 | 1 | 3 | 2 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
+| 日本銀行 (Bank of Japan) | [Official Website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +3 | 2 | 4 | 3 | 日本唯一中央银行官网入口 | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 
 待补账号入口：SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.。

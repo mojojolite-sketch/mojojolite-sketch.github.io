@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：UC Berkeley BAIR 核心博士研究员（SuperMimic / BeyondMimic 一作） UC Berkeley BAIR 博士研究员（SuperMimic / BeyondMimic / mjlab 核心作者）
+- 定位与说明：UC Berkeley BAIR 核心博士研究员（SuperMimic / BeyondMimic 一作） UC Berkeley BAIR / HybridRobotics 博士研究员
 - 关联账号与官方入口：
-  - Website（Qiayuan Liao）：[机构／作者主页](https://qiayuanl.github.io/) · 登记对象 `digest-publisher-35fabb33cde3850d991e96e5` — UC Berkeley BAIR 博士研究员（SuperMimic / BeyondMimic / mjlab 核心作者）
+  - Website（Qiayuan Liao）：[机构／作者主页](https://qiayuanl.github.io/) · 登记对象 `digest-publisher-35fabb33cde3850d991e96e5` — UC Berkeley BAIR / HybridRobotics 博士研究员
   - arXiv（Qiayuan Liao）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) · 登记对象 `digest-publisher-c9eed9779fc7753a996b9f9f` — UC Berkeley BAIR 核心博士研究员（SuperMimic / BeyondMimic 一作）
 
 <!-- curated-profile:begin -->
@@ -17,6 +17,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← [Yufeng Chi](../people/Yufeng%20Chi.md) · 合作 / 联合研发 · Specialist · joint\_research [2026-11-06..至今]（rule_verified/verified）
 - → [HybridRobotics](../labs/HybridRobotics.md) · 任职 / 隶属 · PhD Researcher（rule_verified/verified）
 - → [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
 
@@ -53,6 +54,21 @@
 - HybridRobotics/supermimic: Official Open-Source Code Repository（BAIR (UC Berkeley) · HybridRobotics）· [原站](https://github.com/HybridRobotics/supermimic) · [本地原件](../../../../raw/25a0989d24e0bc70a9eabd927a67682b3e9a94d5f4a239a41f3670c571fad709) · 版本 `digest-material-25a0989d24e0bc70a9eabd927a67682b3e9a94d5f4a239a41f3670c571fad709@1`
   > SuperMimic trains a humanoid whole-body motion tracker with one differentiable world model, built on mjlab. — 原文提取
 
+### [Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）](../../blogs/Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md)
+
+2026-11-06 · 来源：UC Berkeley Specialist (Qiayuan Liao & Yufeng Chi) · KIWI (Lingfeng Sun) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md) · [微信原件](../../../../raw/903b0c7e3c7a633ad8be5713c94515fdfe4edfb5cbb1e393668c839a72e2a4df) · 固定版本 `digest-material-903b0c7e3c7a633ad8be5713c94515fdfe4edfb5cbb1e393668c839a72e2a4df@1`
+
+> 手持版用的是 Insta360 X3，包含相机重 315 克，单个成本约 320 美元。六个打印件，打印约五小时、装配约六分钟。电动版用 Feetech STS3215 舵机驱动开合，重 480 克，单个约 380 美元。
+
+> 团队用动作捕捉做了对照，在 11 次采集、19,716 帧上测得中位跟踪误差 3.0 毫米，90 分位误差 6.6 毫米，97.3% 的帧在 10 毫米以内。
+
+关联一手材料：
+
+- specialist-ai/specialist: 6DoF tracking of gripper-mounted Insta360 dual-fisheye + IMU cameras in an AprilTag wall-anchor frame（UC Berkeley Specialist (Qiayuan Liao & Yufeng Chi)）· [原站](https://github.com/specialist-ai/specialist) · [本地原件](../../../../raw/8e2eaf400d9e4324bfb0412d3f1d1922be633e8878aeb94313dea11b2bd6c365) · 版本 `digest-material-8e2eaf400d9e4324bfb0412d3f1d1922be633e8878aeb94313dea11b2bd6c365@1`
+  > AprilTag wall-anchor frame, for human fingertip data collection. — 原文提取
+
 ### [SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍](../../blogs/SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md)
 
 2026-10-20 · 来源：BAIR (UC Berkeley) · SuperMimic (arXiv:2610.28480) · 状态：有来源缺口
@@ -76,8 +92,11 @@
 - `pending_verification`：文中对电机 ±25 N·m 扭矩余量（LAFAN1 合法样本 \<0.1% 超限）与 256 组 6 秒舞蹈回放失败率（16% vs 20%）均基于 MuJoCo 逆动力学接触力拟合（摩擦系数 0.6）与仿真验证，尚未披露在真实 Unitree G1 硬件上同步采集的推杆应变或电机相电流对账日志。 [线索](https://kzakka.com/closing-the-loop/)（关联：[《Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节》](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)）
 - `unavailable`：CoRL 2026 Oral O7 现场演讲原声视频尚未直接提取英文字幕逐字稿，演讲现场的‘20 天内 200+ 社区跟进’、2.5 小时无码复现与实验室未发表延伸方向（700 肌肉模型、100 种物体灵巧搬运等）以现场实录转写为线索，具体指标待对应单篇论文发布后逐一核验。 [线索](https://supermimic.github.io/)（关联：[《CoRL2026 SuperMimic：用世界模型加速人形机器人控制》](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)）
 - `pending_verification`：HybridRobotics/supermimic 已于 2026-11-10 开源完整代码与提交历史（关闭此前代码未开源缺口），但 129,514 段零失败仍为训练集确定性仿真覆盖评测，未见动作泛化率与多随机种子真机连续稳定性日志仍待第三方复现验证。 [线索](https://github.com/HybridRobotics/supermimic)（关联：[《CoRL2026 SuperMimic：用世界模型加速人形机器人控制》](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)）
+- `not_disclosed`：Specialist 项目官网目前仍标注论文即将发布（Coming soon），尚未公开学术论文全文以供核查策略网络训练超参、失败案例归因（Table IV 15 段采集仅解算 13 段）及与 UMI 的严格对照消融协议。 [线索](https://specialist-ai.github.io/)（关联：[《Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）》](../../blogs/Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md)）
+- `not_disclosed`：Generalist AI 从未公开其内部注塑 UMI 夹爪硬件图纸、指尖材料型号、绿色定位点用途及相机/同步软件细节，将其工程实现对应至 Specialist 或 KIWI 尚无官方硬件白皮书证实。 [线索](https://generalistai.com/)（关联：[《Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）》](../../blogs/Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md)）
 - `pending_verification`：129,514 段动作（BONES-SEED 264.56 小时）上对比 SONIC 的 0 失败（vs 179 失败）测试均为两者的训练集动作且锁定了确定性仿真环境（摩擦 1.0、无观测噪声与域随机化），仅证明动作库记忆覆盖能力而非未见动作泛化能力；另官方尚未开放可复现的完整训练代码仓与多随机种子真机连续稳定性日志。 [线索](https://arxiv.org/abs/2610.28480)（关联：[《SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍》](../../blogs/SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md)）
 
 - [《Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节》](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)：已穿透抓取 kzakka.com/closing-the-loop/ 一手全文与嵌入式 KaTeX 数学源码及可下载模型套件 g1\_ankle\_models.zip（serial.xml / tendon.xml / tendon\_motors.xml / connect.xml / connect\_motors.xml），补全微信转写丢失的 ±15°、16–18°、±25 N·m、±50 N·m、28.5 N·m/rad、14.25 N·m/rad 等全部定量参数与公式，并挂接 Kevin Zakka、Qiayuan Liao、mjlab 与 MuJoCo 本体关系。
 - [《CoRL2026 SuperMimic：用世界模型加速人形机器人控制》](../../blogs/CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md)：已定位 CoRL 2026 Oral O7 演讲关联的官方项目主页 supermimic.github.io 与同步开源仓库 HybridRobotics/supermimic（2026-11-10 创建，Apache-2.0，依赖 HybridRobotics/mjlab\_research）；与站内 2026-10-20 SuperMimic 精读及 2026-10-25 MorphMimic 精读逐项校对算力（1×H100 3h / 2×H100 9.8h vs SONIC 128×L40 168h）与失败率（179/25/0），聚焦开源任务配置与 20 天社区/实验室新进展并更新代码开源状态。
+- [《Specialist: Yet Another Universal Manipulator Interface（UC Berkeley 开源 Insta360 手持数采与部署全栈）》](../../blogs/Specialist_%20Yet%20Another%20Universal%20Manipulator%20Interface%EF%BC%88UC%20Berkeley%20%E5%BC%80%E6%BA%90%20Insta360%20%E6%89%8B%E6%8C%81%E6%95%B0%E9%87%87%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%85%A8%E6%A0%88%EF%BC%89.md)：已穿透抓取 UC Berkeley Specialist 主代码库（github.com/specialist-ai/specialist）、文档站（specialist-ai.github.io/specialist-docs/ 与 handheld/）、项目页源码（app.js）、低延迟驱动（insta360\_driver）及 KIWI 论文全文（arXiv:2609.22809v1），并保留具身纪元 UMI Arena 现场实物对比观察快照；全部量化指标已对照一手数据核验并标注官网隐藏 solved 列及 Generalist AI 未公开硬件图纸等边界。
 - [《SuperMimic（BAIR / CoRL 2026 最佳论文）：单个可微世界模型将人形全身控制算力降低超 1,000 倍》](../../blogs/SuperMimic%EF%BC%88BAIR%20_%20CoRL%202026%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%89%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%8F%AF%E5%BE%AE%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%BA%BA%E5%BD%A2%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E7%AE%97%E5%8A%9B%E9%99%8D%E4%BD%8E%E8%B6%85%201%2C000%20%E5%80%8D.md)：已抓取并归档 SuperMimic 19 页 arXiv:2610.28480v3 论文 PDF 全文及官方项目页 supermimic.github.io；穿透核查 SONIC（128 张 L40 GPU 训练 168 小时、约 21,000 GPU-h、611 小时数据）与 SuperMimic（1 张 H100 训练 3 小时超越 0.90 归一化回报，2 张 H100 训练 9.8 小时在 129,514 段 BONES-SEED 264.56 小时动作实现 0 失败）的硬件与数据口径折算，拆解 0.007–0.011 动力学误差稳定性、\>10 倍至 62 倍想象吞吐加速与 ~64 倍步数降幅，并标注仅平地无地形物体交互、129,514 片段仅测训练集覆盖率与省略外力冲击扰动等边界。

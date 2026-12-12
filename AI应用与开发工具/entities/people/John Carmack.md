@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：—
+- 定位与说明：Keen Technologies 创始人，前 Oculus VR CTO、Meta Consulting CTO 及 id Software 联合创始人
 - 关联账号与官方入口：
-  - X（John Carmack）：[账号主页](https://x.com/ID_AA_Carmack) · 登记对象 `digest-publisher-98f6f9ff2c3af0eca83cb297`
+  - X（John Carmack）：[账号主页](https://x.com/ID_AA_Carmack) · 登记对象 `digest-publisher-98f6f9ff2c3af0eca83cb297` — Keen Technologies 创始人，前 Oculus VR CTO、Meta Consulting CTO 及 id Software 联合创始人
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

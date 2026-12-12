@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 定位与说明：Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md）
 - 关联账号与官方入口：
-  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
+  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md）
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -19,13 +19,16 @@
 - ← [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · V-PTR（rule_verified/verified）
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
+- ← [Joel Z. Leibo](../people/Joel%20Z.%20Leibo.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
 - → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - → [Northwestern University](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Northwestern%20University.md) · 合作 / 联合研发 [2026-10-09..至今]（rule_verified/verified）
+- ← [Davide Paglieri](../people/Davide%20Paglieri.md) · 任职 / 隶属 · Research Scientist / First & Corresponding Author（rule_verified/verified）
 - ← Debidatta Dwibedi · 任职 / 隶属（rule_verified/verified）
 - ← Chen-Yu Lee · 任职 / 隶属 · Researcher (Google Cloud AI Research)（rule_verified/verified）
 - ← [Open X-Embodiment Collaboration](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/Open%20X-Embodiment%20Collaboration.md) · 合作 / 联合研发 · lead coordinator（rule_verified/verified）
 - ← [Dorsa Sadigh](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Dorsa%20Sadigh.md) · 任职 / 隶属（rule_verified/verified）
+- ← [Alexander Sasha Vezhnevets](../people/Alexander%20Sasha%20Vezhnevets.md) · 任职 / 隶属 · Research Scientist / Corresponding Author（rule_verified/verified）
 - ← [Pete Florence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pete%20Florence.md) · Google Brain 机器人核心学者（曾任） [已离任/曾任]（human_certified/pending）
 - ← [Peter Toth](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Peter%20Toth.md) · 前 DeepMind 研究员 (Hamiltonian Gen. Net.) [已离任/曾任]（human_certified/verified）
 - ← [Aviral Kumar](../people/Aviral%20Kumar.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
@@ -42,6 +45,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [AI Agents Can Self-Govern（Google DeepMind 智能体集群自主治理实证）](../../blogs/AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md)
+
+2026-12-04 · 来源：Google DeepMind · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md) · [微信原件](../../../../raw/4d255e368a3a54ce945bf4b732b1da885c3aeca6b5a1405c78caa6bf46346052) · 固定版本 `digest-material-4d255e368a3a54ce945bf4b732b1da885c3aeca6b5a1405c78caa6bf46346052@1`
+
+> 都知道最近一阵数学界被AI冲击得够呛，尤其是面对越来越多AI产出的数学成果，人类在验证这件事上，多少已经有点力不从心了。
+
+> 研究人员把100个AI放在一起搞数学研究，并在其中安插了5个作弊分子，专门钻系统漏洞、提交虚假的数学证明。
+
+关联一手材料：
+
+- AI Agents Can Self-Govern（Google DeepMind）· [原站](https://arxiv.org/abs/2612.07908) · [本地原件](../../../../raw/dc633de5c2bc5d59d61d721c5f2ae11d11a04a37f4bc6f7406529eedc3eb1646) · 版本 `digest-material-dc633de5c2bc5d59d61d721c5f2ae11d11a04a37f4bc6f7406529eedc3eb1646@1`
+  > Abstract:AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. — 原文提取
 
 ### [@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)
 
@@ -74,10 +92,12 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：arXiv:2612.07908v1 论文未随附 100 智能体 Lean 4 仿真环境、MCP 治理服务器与 213 场完整运行日志的公开代码仓库，亦未在公开基准上验证跨厂商异构大模型混编集群的治理迁移效果。（关联：[《AI Agents Can Self-Govern（Google DeepMind 智能体集群自主治理实证）》](../../blogs/AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md)）
 - `unavailable`：Goodwin 律所新闻稿（Goodwin Advises Lightspeed Venture Partners on Co-Leading \$1.1B Seed）返回 HTTP 403 反爬拦截，未能直读完整律师行公告正文，仅通过公开索引摘要确认 Lightspeed Venture Partners 联合领投身份。 [线索](https://www.goodwinlaw.com/en/news-and-events/press-releases/2026/04/goodwin-advises-lightspeed-venture-partners-on-co-leading-1-point-1-billion)（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `unavailable`：英国公司注册处 Companies House 检索接口返回 HTTP 502 Bad Gateway，未能拉取 INEFFABLE INTELLIGENCE LTD 的工商注册号、董事备案日期及 SH01 配股明细。 [线索](https://find-and-update.company-information.service.gov.uk/search/companies?q=INEFFABLE+INTELLIGENCE)（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `not_disclosed`：Ineffable Intelligence 官网、Sequoia Capital 投资公告（2026-04-27）与英国 DSIT Sovereign AI 公告（2026-04-27）均未披露 \$1.1B 融资金额与 \$5.1B 投后估值数字；GOV.UK 注明 Sovereign AI 典型股权投资约 £1M–£10M 且具体出资额属商业机密；\$1.1B / \$5.1B 口径来自 Wired 与 TechCrunch 等二级科技媒体报道。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `not_disclosed`：Ineffable Intelligence 截至目前未公开任何模型权重、技术论文基准分数、Simulated Universes 仿真器架构规范，以及 Grace Blackwell / Vera Rubin 算力采购卡数与交付时间表。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 
+- [《AI Agents Can Self-Govern（Google DeepMind 智能体集群自主治理实证）》](../../blogs/AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md)：已穿透定位至 Google DeepMind 官方原始论文《AI Agents Can Self-Govern》（arXiv:2612.07908v1，2026-12-04 提交，共 43 页含 12 张附表及完整 Prompt/审计附录），基于 PDF 原文逐节核验 37 组设定 213 场 4 小时 Lean 4 百智体实验数据并补齐作者与模型本体关系及档案；同时显式标注仅自测 Gemini 4 Hydrogen/Argon、API 限流样本剔除规则与 Lean 封闭沙箱的外部泛化边界。
 - [《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)：已从二次触发线索 @wallstengine (Wall St Engine) 推文穿透至六项上游一手/权威信源：Ineffable Intelligence 官网宣言与 David Silver 2026-01-15 创始人备忘录、Sequoia Capital 领投官宣（2026-04-27）、英国科学创新与技术部（DSIT）Sovereign AI 与 British Business Bank 联合投资公告（2026-04-27）、Ineffable 与 NVIDIA 联合工程合作公告（2026-05-13）、David Silver 与 Richard S. Sutton《Welcome to the Era of Experience》PDF 全文，以及 TechCrunch 转引 Wired 的交易金额报道。Goodwin 律所稿（403）与英国 Companies House（502）不可直读，已在 gaps 如实记录。
 - [《Stop Regressing: Training Value Functions via Classification for Scalable Deep RL》](../../blogs/Stop%20Regressing_%20Training%20Value%20Functions%20via%20Classification%20for%20Scalable%20Deep%20RL.md)：已读取 arXiv:2403.03950v1 完整论文文本，核对 12 位署名作者与机构、HL-Gauss 公式及误差函数实现、Atari/SoftMoE/IMPALA ResNet/Wordle/Chess/Q-Transformer 全量实验数据及 §5 消融诊断；并校正了外部对作者名单与 DMC 基准的常见误引。
