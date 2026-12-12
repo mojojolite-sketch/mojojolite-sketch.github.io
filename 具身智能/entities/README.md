@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 266 | 166 | 123 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 189 | 311 | 147 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 270 | 170 | 124 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 191 | 314 | 148 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 20 | 20 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 98 | 142 | 94 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 99 | 143 | 95 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -60,6 +60,9 @@
 | Huabin Peng | [arXiv](https://arxiv.org/search/?searchtype=author&query=Peng%2C+Huabin) | [查看档案](people/Huabin%20Peng.md) |
 | huggingface | [GitHub](https://github.com/huggingface) | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [查看档案](companies/HumanoidMegaHub.md) |
+| Humyn Labs | [huggingface](https://huggingface.co/humyn-labs) | [查看档案](companies/Humyn%20Labs.md) |
+| Humyn Labs | [official\_website](https://humynlabs.ai/) | [查看档案](companies/Humyn%20Labs.md) |
+| Humyn Labs | [x](https://x.com/humynlabs) | [查看档案](companies/Humyn%20Labs.md) |
 | Hyperhands (中科慧思) | [GitHub](https://github.com/Hyperhands) | [查看档案](companies/Hyperhands%20%28%E4%B8%AD%E7%A7%91%E6%85%A7%E6%80%9D%29.md) |
 | Hyperhands (中科慧思) | [YouTube](https://www.youtube.com/channel/UCNbFioKyGJeCi7PHju_Kyrg) | [查看档案](companies/Hyperhands%20%28%E4%B8%AD%E7%A7%91%E6%85%A7%E6%80%9D%29.md) |
 | Jacky Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Jacky) | [查看档案](people/Jacky%20Li.md) |
@@ -69,6 +72,7 @@
 | Jiajun Wu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Jiajun) | [查看档案](people/Jiajun%20Wu.md) |
 | Jian Gao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Jian) | [查看档案](people/Jian%20Gao.md) |
 | Jianwen Xie | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xie%2C+Jianwen) | [查看档案](people/Jianwen%20Xie.md) |
+| Jinglei Zhang | [arxiv](https://arxiv.org/search/?query=Zhang%2C+Jinglei&searchtype=author) | [查看档案](people/Jinglei%20Zhang.md) |
 | Junsheng Zhou（周俊昇） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Junsheng) | [查看档案](people/Junsheng%20Zhou%EF%BC%88%E5%91%A8%E4%BF%8A%E6%98%87%EF%BC%89.md) |
 | Karthik Dharmarajan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dharmarajan%2C+Karthik) | [查看档案](people/Karthik%20Dharmarajan.md) |
 | Kathleen Brandes | [web](https://www.linkedin.com/in/kathleen-brandes/) | [查看档案](people/Kathleen%20Brandes.md) |
@@ -158,6 +162,7 @@
 | Ziwei Liu | [arXiv](https://arxiv.org/search/?query=Ziwei+Liu&searchtype=author) | [查看档案](people/Ziwei%20Liu.md) |
 | Ziyao Zeng | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zeng%2C+Ziyao) | [查看档案](people/Ziyao%20Zeng.md) |
 | 一目科技 (YIMU Technology) | [Official Website](https://www.yimu.ai/) | [查看档案](companies/%E4%B8%80%E7%9B%AE%E7%A7%91%E6%8A%80%20%28YIMU%20Technology%29.md) |
+| 光轮智能（Lightwheel） | [huggingface](https://huggingface.co/LightwheelAI) | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
 | 光轮智能（Lightwheel） | [x](https://x.com/LightwheelAI) | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
 | 千寻智能 (Spirit AI) | [GitHub](https://github.com/Spirit-AI-Tech) | [查看档案](companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) |
 | 商汤科技 (SenseTime) | [Official Website](https://www.sensetime.com/) | [查看档案](companies/%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80%20%28SenseTime%29.md) |
@@ -206,6 +211,7 @@
 | Cheng Chi | [X](https://x.com/chichengcc) | [Cheng Chi (@chichengcc): Full-stack roboticis…](https://x.com/chichengcc/status/2128564074443321830) | 2 | 1 | 7 | CTO 一手工程与全栈观点发布账号 | [查看档案](people/Cheng%20Chi.md) |
 | Chenwei Dong | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dong%2C+Chenwei) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Chenwei%20Dong.md) |
 | Chenyuan Zhou | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Chenyuan%20Zhou.md) |
+| Christen Millerdurai | [huggingface](https://huggingface.co/chris10) | [EgoForce: Forearm-Guided Camera-Space 3D Hand…](https://arxiv.org/abs/2605.12498) | 1 | 1 | 1 | EgoForce 作者 Hugging Face | [查看档案](people/Christen%20Millerdurai.md) |
 | Christopher Luey | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luey%2C+Christopher) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Christopher Luey arXiv 作者索引 | [查看档案](people/Christopher%20Luey.md) |
 | Cody Poh (@0xhopydoc) | [X](https://x.com/0xhopydoc) | [@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长…](https://x.com/0xhopydoc/status/2126359696009241078) | 1 | 1 | 2 | Pantera Capital 投资分析师（前麦肯锡顾问），合著 Pantera 机器人研报《Machines Have Entered T… | [查看档案](people/Cody%20Poh%20%28%400xhopydoc%29.md) |
 | ColinYu1 | [GitHub](https://github.com/ColinYu1) | [OmniTacTune: Policy-Agnostic Real-World RL fo…](https://arxiv.org/abs/2607.03723) | 1 | 1 | 2 | Kelin Yu 官方代码托管入口。 | [查看档案](people/ColinYu1.md) |
@@ -257,6 +263,7 @@
 | Jiatong Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Jiatong) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Jiatong%20Ye.md) |
 | Jim Fan | [X (Twitter)](https://x.com/DrJimFan)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fan%2C+Linxi) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) +4 | 6 | 5 | 8 | — | [查看档案](people/Jim%20Fan.md) |
 | Jing Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Jing) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) | 1 | 1 | 1 | — | [查看档案](people/Jing%20Wang.md) |
+| Jinglei Zhang | [arxiv](https://arxiv.org/search/?query=Zhang%2C+Jinglei&searchtype=author) | [HaWoR: World-Space Hand Motion Reconstruction…](https://arxiv.org/abs/2501.02973) | 1 | 1 | 1 | HaWoR 第一作者索引 | [查看档案](people/Jinglei%20Zhang.md) |
 | Jinwei Gu | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jinwei%20Gu.md) |
 | Jinxing Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Jinxing) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Jinxing%20Zhou.md) |
 | Joao Pedro Araujo | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Araujo%2C+J+P) | [Retargeting Matters: General Motion Retargeti…](https://arxiv.org/abs/2510.02252) | 1 | 1 | 4 | • 论文作者，聚焦人形机器人通用运动重定向。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Joao%20Pedro%20Araujo.md) |
@@ -323,6 +330,7 @@
 | Richard S. Sutton | [Personal Site](http://incompleteideas.net/) | [Reinforcement Learning: An Introduction (2nd …](http://incompleteideas.net/book/the-book-2nd.html) | 1 | 1 | 2 | 个人学者主页（University of Alberta / Amii） | [查看档案](people/Richard%20S.%20Sutton.md) |
 | Roei Herzig | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Herzig%2C+Roei) | [ARM4R: Pre-training Auto-regressive Robotic M…](https://arxiv.org/abs/2502.13142) +1 | 2 | 2 | 5 | — | [查看档案](people/Roei%20Herzig.md) |
 | rokbenko | [GitHub](https://github.com/rokbenko) | [Roboglot (rokbenko/quackd): Communication lay…](https://github.com/rokbenko/quackd) | 1 | 1 | 4 | — | [查看档案](people/rokbenko.md) |
+| Rolandos Alexandros Potamias | [github](https://github.com/rolpotamias) | [WiLoR: End-to-end 3D Hand Localization and Re…](https://arxiv.org/abs/2409.12259) | 1 | 1 | 1 | WiLoR 官方代码发布者 | [查看档案](people/Rolandos%20Alexandros%20Potamias.md) |
 | RomanSlack | [GitHub](https://github.com/RomanSlack) | [jev-drone: Camera-only autonomous drone in Mu…](https://github.com/RomanSlack/jev-drone) | 1 | 1 | 4 | MIT 开源个人项目 | [查看档案](people/RomanSlack.md) |
 | Rui Zhou | [Personal Academic Homepage](https://zhourui9813.github.io/) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) | 1 | 1 | 2 | 香港科技大学博士生，师从 Sirui Han 与 Yike Guo；武汉大学 2026 届工学学士（GPA 3.95/4.00），曾任清华 … | [查看档案](people/Rui%20Zhou.md) |
 | Rui Zhou (arXiv) | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Zhou%2C+R) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) | 1 | 1 | 2 | Rui Zhou arXiv 论文署名索引。 | [查看档案](people/Rui%20Zhou%20%28arXiv%29.md) |
@@ -407,6 +415,7 @@
 | Zeqing Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Zeqing) | [RoboCodeVerse: Scaling Sim-Verified Articulat…](https://arxiv.org/abs/2612.10470v1) +1 | 1 | 2 | 1 | RoboCodeVerse 合作作者（University of Southern California） | [查看档案](people/Zeqing%20Wang.md) |
 | Zhanyi Sun | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhanyi) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) | 1 | 1 | 1 | 论文第一作者（Stanford University），负责模型训练与真机实验。 | [查看档案](people/Zhanyi%20Sun.md) |
 | Zhaoxi Chen | [arXiv](https://arxiv.org/search/?query=Zhaoxi+Chen&searchtype=author) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) | 2 | 1 | 5 | Ropedia Xperience 2 核心作者兼 Project Lead | [查看档案](people/Zhaoxi%20Chen.md) |
+| Zhengdi Yu | [github](https://github.com/ZhengdiYu) | [Dyn-HaMR: Recovering 4D Interacting Hand Moti…](https://arxiv.org/abs/2412.12861) | 1 | 1 | 1 | Dyn-HaMR 第一作者 GitHub | [查看档案](people/Zhengdi%20Yu.md) |
 | Zhiding Yu | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+Z) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) | 1 | 1 | 3 | • 英伟达LPR实验室首席研究科学家，CMU博士。 • 主攻多模态视觉语言模型、自动驾驶与物理AI规划。 • VFlash通讯作者与项目负责… | [查看档案](people/Zhiding%20Yu.md) |
 | Zhihao Sun | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao)、[个人主页](https://sunzhihao18.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +1 | 2 | 2 | 1 | • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第… | [查看档案](people/Zhihao%20Sun.md) |
 | Zhiqi Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Zhiqi)、[GitHub](https://github.com/zhiqi-li) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) +1 | 2 | 2 | 9 | 维护 BEVFormer 官方代码仓库 | [查看档案](people/Zhiqi%20Li.md) |
@@ -479,6 +488,7 @@
 | Eka Robotics | [Official Website](https://www.ekarobotics.com/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) +2 | 3 | 3 | 6 | 总部位于美国麻省剑桥的物理 AI 与灵巧操作初创公司。 | [查看档案](companies/Eka%20Robotics.md) |
 | EMAG Group | [公司官网](https://www.emag.com/) | [Precision components for humanoid robots – Ge…](https://www.emag.com/industries-solutions/workpieces/robotics/) +1 | 1 | 2 | 2 | 与技术规格页同属 EMAG Group 官网母体 | [查看档案](companies/EMAG%20Group.md) |
 | Embo | [Official Website](https://embo.com/)、[X](https://x.com/EmboAI)、[YouTube](https://youtube.com/@Embo_AI) | [Introducing Embo](https://embo.com/introducing-embo) +1 | 1 | 2 | 4 | 美国旧金山具身世界模型公司 Embo 官网 Embo 官方 X 账号（2025-06-30 注册，Location: San Francis… | [查看档案](companies/Embo.md) |
+| facebookresearch | [github](https://github.com/facebookresearch) | [HOT3D: Hand and Object Tracking in 3D from Eg…](https://arxiv.org/abs/2411.19167) | 1 | 1 | 1 | Meta Research 官方 GitHub | [查看档案](companies/facebookresearch.md) |
 | Faction | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Faction.md) |
 | FANUC | [official\_website](https://www.fanuc.co.jp/) | [FANUC History](https://www.fanuc.co.jp/en/profile/history) | 1 | 1 | 3 | 确认企业分拆沿革与全球工业机器人产线演进 | [查看档案](companies/FANUC.md) |
 | Figure AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Figure%20AI.md) |
@@ -498,6 +508,7 @@
 | Huawei | [机构官网](https://www.huawei.com/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | — | [查看档案](companies/Huawei.md) |
 | huggingface | [GitHub](https://github.com/huggingface) | [SmolVLA: A vision-language-action model for a…](https://arxiv.org/abs/2506.01844) | 1 | 1 | 1 | 发布 SmolVLA 与 LeRobot 社区数据集生态 | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [Physical Intelligence wants a \$20 billion val…](https://www.humanoidmegahub.com/news/physical-intelligence-wants-a-20-billion-valuation-and-has-zero-revenue-heres-th) | 1 | 1 | 2 | 汇总追踪 Bloomberg 融资报道及部署伙伴公开信息 | [查看档案](companies/HumanoidMegaHub.md) |
+| Humyn Labs | [official\_website](https://humynlabs.ai/)、[x](https://x.com/humynlabs)、[huggingface](https://huggingface.co/humyn-labs) | [Why Hand Tracking Models Break on Real Egocen…](https://humynlabs.ai/blog/why-hand-tracking-models-break-on-real-egocentric-video) | 1 | 1 | 1 | 官网主页 官方 X 账号 官方 Hugging Face 主页 | [查看档案](companies/Humyn%20Labs.md) |
 | Hyperhands (中科慧思) | [YouTube](https://www.youtube.com/channel/UCNbFioKyGJeCi7PHju_Kyrg)、[GitHub](https://github.com/Hyperhands) | [Hyperhands F1 — Pin-Free, Tendon-Driven, 37 D…](https://www.youtube.com/watch?v=VYe1Wp2VUko) +1 | 1 | 2 | 3 | 中科慧思出海品牌官方视频发布入口 官方代码与模型描述仓库入口 | [查看档案](companies/Hyperhands%20%28%E4%B8%AD%E7%A7%91%E6%85%A7%E6%80%9D%29.md) |
 | InSpatio (影溯) | [Official Website](https://www.inspatio.com/) | [InSpatio](https://www.inspatio.com/) +6 | 1 | 7 | 2 | 创始人章国锋（浙大 CAD&CG）、联创刘浩敏（前商汤 StarGen 负责人）。 | [查看档案](companies/InSpatio%20%28%E5%BD%B1%E6%BA%AF%29.md) |
 | InternRobotics | [huggingface](https://huggingface.co/InternRobotics) | [SageVLA-A2 - InternRobotics Collection](https://huggingface.co/collections/InternRobotics/sagevla-a2) | 1 | 1 | 3 | — | [查看档案](companies/InternRobotics.md) |
@@ -603,7 +614,7 @@
 | 乐聚机器人 (Leju Robotics) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28Leju%20Robotics%29.md) |
 | 优必选 (UBTECH Robotics) | [Official Website](https://www.ubtrobot.com/) | [UBTECH ROBOTICS CORP LTD Interim Results Anno…](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf) +1 | 2 | 2 | 5 | 港股代码 09880.HK。 | [查看档案](companies/%E4%BC%98%E5%BF%85%E9%80%89%20%28UBTECH%20Robotics%29.md) |
 | 傅利叶（Fourier） | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E5%82%85%E5%88%A9%E5%8F%B6%EF%BC%88Fourier%EF%BC%89.md) |
-| 光轮智能（Lightwheel） | [website](https://lightwheel.ai/)、[x](https://x.com/LightwheelAI) | [Lightwheel (光轮智能): Calibrated Deformable Simu…](https://lightwheel.ai/) +2 | 3 | 3 | 9 | 光轮智能官网入口 Data and Simulation Infrastructure for Physical AI（@Lightwhee… | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
+| 光轮智能（Lightwheel） | [website](https://lightwheel.ai/)、[x](https://x.com/LightwheelAI)、[huggingface](https://huggingface.co/LightwheelAI) | [Lightwheel (光轮智能): Calibrated Deformable Simu…](https://lightwheel.ai/) +3 | 4 | 4 | 10 | 光轮智能官网入口 Data and Simulation Infrastructure for Physical AI（@Lightwhee… | [查看档案](companies/%E5%85%89%E8%BD%AE%E6%99%BA%E8%83%BD%EF%BC%88Lightwheel%EF%BC%89.md) |
 | 北特科技 (Beite) | [Official Site](https://www.beite.com.cn/) | [上海北特科技集团股份有限公司 2026年半年度报告](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603009&id=12531828) | 1 | 1 | 3 | — | [查看档案](companies/%E5%8C%97%E7%89%B9%E7%A7%91%E6%8A%80%20%28Beite%29.md) |
 | 千寻智能 (Spirit AI) | [Official Website](https://www.spirit-ai.com/)、[GitHub](https://github.com/Spirit-AI-Tech)、[Hugging Face](https://huggingface.co/Spirit-AI-robotics) | [Spirit-AI-Tech/spirit-v1.8 Official Implement…](https://github.com/Spirit-AI-Tech/spirit-v1.8) +1 | 1 | 2 | 4 | 千寻智能母体官方主站 Spirit v1.8 代码发布组织 Spirit v1.5 / v1.8 权重发布主页 | [查看档案](companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) |
 | 华测导航 | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/%E5%8D%8E%E6%B5%8B%E5%AF%BC%E8%88%AA.md) |
@@ -689,6 +700,7 @@
 | CASIA | [Official Site](http://www.ia.cas.cn/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | NLPR 实验室为 DynVLA 第一署名学术机构 | [查看档案](labs/CASIA.md) |
 | Computer History Museum | [museum\_archive](https://www.computerhistory.org/) | [MH-1 (Handyman)](https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/292/1271) | 1 | 1 | 3 | 保存MH-1等早期计算机控臂史料 | [查看档案](labs/Computer%20History%20Museum.md) |
 | CoRL (Conference on Robot Learning) | [Official Conference Site](https://www.corl.org/) | [CoRL 2026 - Early Career Keynotes (Prof. Nega…](https://www.corl.org/program/early-career-keynotes) | 1 | 1 | 2 | 发布大会 Keynote 与主会日程。 | [查看档案](labs/CoRL%20%28Conference%20on%20Robot%20Learning%29.md) |
+| DFKI Augmented Vision | [github](https://github.com/dfki-av) | [EgoForce: Forearm-Guided Camera-Space 3D Hand…](https://arxiv.org/abs/2605.12498) | 1 | 1 | 1 | DFKI Augmented Vision 官方 GitHub | [查看档案](labs/DFKI%20Augmented%20Vision.md) |
 | Dream Labs | [Official Website](https://dreamlabs.ai/) | [Zero-Shot to New Robots: Introducing Dream-1](https://dreamlabs.ai/research/dream-1/) +1 | 1 | 2 | 2 | — | [查看档案](labs/Dream%20Labs.md) |
 | Electrek | [科技媒体官网](https://electrek.co/) | [Tesla quietly sets up a company at German mac…](https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/) | 1 | 1 | 2 | 新能源车与自动驾驶/机器人垂直科技媒体 | [查看档案](labs/Electrek.md) |
 | ETH Robotic Systems Lab (RSL) | [Official Site](https://rsl.ethz.ch/) | [Learning to Walk in Minutes Using Massively P…](https://arxiv.org/abs/2109.11978) | 1 | 1 | 2 | 高校机器人系统实验室 | [查看档案](labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md) |

@@ -2,10 +2,10 @@
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
-- 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 主体类别：🏢 公司与产业主体 (Companies)
+- 定位与说明：Meta Research 官方 GitHub
 - 关联账号与官方入口：
-  - GitHub（facebookresearch）：[账号主页](https://github.com/facebookresearch) · 登记对象 `digest-publisher-2b5d09a38348684816e55e56`
+  - github（facebookresearch）：[账号主页](https://github.com/facebookresearch) · 登记对象 `digest-publisher-2b5d09a38348684816e55e56` — Meta Research 官方 GitHub
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

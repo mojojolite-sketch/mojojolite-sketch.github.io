@@ -72,7 +72,7 @@ Meta FAIR将2026年5月发布的EEG基准NeuralBench扩展至五类设备（Neur
 
 一手材料：
 
-- facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS · Meta FAIR (facebookresearch) · [原站](https://github.com/facebookresearch/universal-brain) · [主体档案：facebookresearch](../entities/labs/facebookresearch.md) · [本地原件](../../../raw/9fb5ed9afc8e77d346515e34aa0dcf432afe8ad9702fca1eac4c3cb73dd97153)
+- facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS · Meta FAIR (facebookresearch) · [原站](https://github.com/facebookresearch/universal-brain) · [主体档案：facebookresearch](../entities/companies/facebookresearch.md) · [本地原件](../../../raw/9fb5ed9afc8e77d346515e34aa0dcf432afe8ad9702fca1eac4c3cb73dd97153)
   材料版本 `digest-material-9fb5ed9afc8e77d346515e34aa0dcf432afe8ad9702fca1eac4c3cb73dd97153@1`；获取方式 `http_full_text`。
   > One model for every device: recordings of the human brain from EEG, MEG, iEEG, fMRI and fNIRS (pretraining hours per device) are cut into tokens that one model reads, then adapted to the 74 tasks of NeuralBench, grouped by domain. — 原文提取
   > EEG, MEG, intracranial EEG, fMRI and fNIRS, each read through its own input layer. — 原文提取
