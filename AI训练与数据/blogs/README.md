@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | Google may have paused its work with data labeling… | TechCrunch | 7 | 有来源缺口 | [查看导读](Google%20Pauses%20Work%20With%20AI%20Data%20Labeler%20Mercor%EF%BC%88%E8%B0%B7%E6%AD%8C%E6%9A%82%E5%81%9C%E4%B8%8E%20AI%20%E6%95%B0%E6%8D%AE%E6%A0%87%E6%B3%A8%E5%95%86%20Mercor%20%E5%90%88%E4%BD%9C%EF%BC%89.md) |
 | 2026-12-09 | @JeanRemiKing (Jean-Rémi King)：We're very happy to… | Meta FAIR | 3 | 有来源缺口 | [查看导读](%40JeanRemiKing%20%28Jean-R%C3%A9mi%20King%29%EF%BC%9AWe%27re%20very%20happy%20to%20release%20Universal%20Brain%20Model%20%F0%9F%A7%A0.md) |
 | 2026-12-05 | PhySpark: Physics-Aligned Post-Training for Video … | NVIDIA · UT Austin · JHU · Harvard (arXiv:2612.08573) | 1 | 有来源缺口 | [查看导读](PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md) |
 | 2026-12-04 | AI Agents Can Self-Govern（Google DeepMind 智能体集群自主治… | Google DeepMind | 1 | 有来源缺口 | [查看导读](AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md) |

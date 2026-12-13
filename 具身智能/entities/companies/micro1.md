@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：前沿模型数据实验室与 agent 评测公司；服务 AI labs，提供专家数据与 RL 环境。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（micro1）：[机构／作者主页](https://www.micro1.ai/) · 登记对象 `digest-publisher-3101364b0c6df0b3072661bd` — 前沿模型数据实验室与 agent 评测公司；服务 AI labs，提供专家数据与 RL 环境。
+  - web（micro1）：[机构／作者主页](https://www.micro1.ai/) · 登记对象 `digest-publisher-3101364b0c6df0b3072661bd`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Ali Ansari · 创立 · Founder & CEO（rule_verified/verified）
+- ← [Ali Ansari](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Ali%20Ansari.md) · 创立 · Founder & CEO（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

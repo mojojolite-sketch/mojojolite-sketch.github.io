@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Fortune 商业财经媒体官网
+- 定位与说明：—
 - 关联账号与官方入口：
-  - website（Fortune）：[机构／作者主页](https://fortune.com/) · 登记对象 `digest-publisher-30a439890460fa1a8c672497` — Fortune 商业财经媒体官网
+  - web（Fortune）：[机构／作者主页](https://fortune.com/) · 登记对象 `digest-publisher-30a439890460fa1a8c672497`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

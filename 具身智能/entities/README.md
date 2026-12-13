@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 270 | 170 | 124 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 191 | 314 | 148 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 271 | 170 | 125 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 195 | 322 | 149 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 20 | 20 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 99 | 143 | 95 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 100 | 144 | 96 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -36,6 +36,8 @@
 | Core Matter | [Substack](https://read.corematter.com/) | [查看档案](companies/Core%20Matter.md) |
 | Core Matter | [Report Microsite](https://stateofphysical.ai/) | [查看档案](companies/Core%20Matter.md) |
 | Cylingo (心言集团) | [Hugging Face](https://huggingface.co/Cylingo) | [查看档案](companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) |
+| Dealroom | [web](https://dealroom.co/) | [查看档案](companies/Dealroom.md) |
+| Deutsche Telekom | [web](https://www.telekom.com/) | [查看档案](companies/Deutsche%20Telekom.md) |
 | Dream Labs | [GitHub](https://github.com/dreamlabs-co) | [查看档案](companies/Dream%20Labs.md) |
 | DreamTech（追梦每刻） | [GitHub](https://github.com/DreamTechAI) | [查看档案](companies/DreamTech%EF%BC%88%E8%BF%BD%E6%A2%A6%E6%AF%8F%E5%88%BB%EF%BC%89.md) |
 | DualVLN Project | [Web](https://dualvln.github.io/) | [查看档案](companies/DualVLN%20Project.md) |
@@ -88,6 +90,7 @@
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
+| microagi | [web](https://www.microagi.ai/) | [查看档案](companies/microagi.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
 | Nature Will (自然意志) | [Official Website](https://www.naturewill.com/) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
@@ -198,6 +201,7 @@
 | Bangzhe Huang | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bangzhe%20Huang.md) |
 | Bayley Wang | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bayley%20Wang.md) |
 | Ben Mildenhall | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mildenhall%2C+Ben) | [NeRF: Representing Scenes as Neural Radiance …](https://arxiv.org/abs/2003.08934) | 1 | 1 | 1 | First author of NeRF (ECCV 2020) and later co-founder of World Labs | [查看档案](people/Ben%20Mildenhall.md) |
+| Bercan Kilic | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Bercan%20Kilic.md) |
 | Bernhard Kerbl | [arXiv Author Index](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) | [3D Gaussian Splatting for Real-Time Radiance …](https://arxiv.org/abs/2308.04079) | 2 | 1 | 3 | First author of 3D Gaussian Splatting (SIGGRAPH 2023) | [查看档案](people/Bernhard%20Kerbl.md) |
 | Bingxin Xu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Bingxin) | [VLA-Thinker: Boosting Vision-Language-Action …](https://arxiv.org/html/2603.14523v1) | 1 | 1 | 2 | VLA-Thinker 合著者 | [查看档案](people/Bingxin%20Xu.md) |
 | Bingzhang Wang | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Bingzhang) | [Decoupled Asynchronous System for Humanoids (…](https://arxiv.org/html/2611.11854v1) +1 | 1 | 2 | 2 | DASH 论文第一兼通讯作者 | [查看档案](people/Bingzhang%20Wang.md) |
@@ -477,6 +481,8 @@
 | Cadence Design Systems | [Official Website](https://www.cadence.com/) | [Data Movement Enabling Physical AI](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) | 1 | 1 | 2 | 全球 EDA 与半导体接口 IP（MIPI/PCIe/CXL/UCIe/TSN/1.6T Ethernet/UALink 200G）核心供应… | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Core Matter | [Official Site](https://corematter.com/)、[Report Microsite](https://stateofphysical.ai/)、[Substack](https://read.corematter.com/) | [State of Physical AI 2026 \| Core Matter](https://stateofphysical.ai/) +2 | 1 | 3 | 3 | State of Physical AI 2026 报告出品主体 承载 56 页幻灯片浏览器与行业分节索引的官方报告门户 发布 Michel… | [查看档案](companies/Core%20Matter.md) |
 | Cylingo (心言集团) | [Hugging Face](https://huggingface.co/Cylingo) | [Cylingo/Xinyuan-LLM-14B-0428 模型卡](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428) +1 | 1 | 2 | 2 | — | [查看档案](companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) |
+| Dealroom | [web](https://dealroom.co/) | [Microagi seeks \$100M+ at \$1.1B valuation mont…](https://dealroom.co/news/180431-microagi-seeks-100m-at-1-1b-valuation-months-after-record-seed/) | 1 | 1 | 5 | Venture capital intelligence and news platform | [查看档案](companies/Dealroom.md) |
+| Deutsche Telekom | [web](https://www.telekom.com/) | [microagi trains robots for European industry …](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/microagi-trains-ai-robots-at-iaic) | 1 | 1 | 5 | Parent group corporate newsroom | [查看档案](companies/Deutsche%20Telekom.md) |
 | Dream Labs | [GitHub](https://github.com/dreamlabs-co) | [dreamlabs-co/dreamlabs: Python client for Dre…](https://github.com/dreamlabs-co/dreamlabs) | 1 | 1 | 2 | — | [查看档案](companies/Dream%20Labs.md) |
 | Dream Machines | [Official Website](https://dream-machines.eu/) | [Empirical results fine-tuning π0.5 on a real …](https://dream-machines.eu/blog/pi05-fine-tuning) | 1 | 1 | 6 | 源自 ETH Zurich 的欧洲工业具身智能部署初创公司 | [查看档案](companies/Dream%20Machines.md) |
 | DreamTech（追梦每刻） | [GitHub](https://github.com/DreamTechAI) | [Direct3D-V3: Latent-Free Diffusion Transforme…](https://dreamtechai.github.io/Direct3D-V3/) +1 | 1 | 2 | 4 | 发布 Direct3D-V3 推理代码与 MIT 开源协议实现 | [查看档案](companies/DreamTech%EF%BC%88%E8%BF%BD%E6%A2%A6%E6%AF%8F%E5%88%BB%EF%BC%89.md) |
@@ -526,8 +532,9 @@
 | Maxinsights | [Maxinsights Official Website & Engineering Blog](https://www.maxinsights.ai/)、[X / Twitter (@MaxinsightsAI)](https://x.com/MaxinsightsAI)、[LinkedIn (Maxinsights)](https://www.linkedin.com/company/maxinsights-ai/) | [CORRECTING and REPLACING Waymo, Google and Mi…](https://www.businesswire.com/news/home/20261022672609/en/) +5 | 4 | 6 | 6 | 硅谷/中国物理AI数据与评测基础设施商（海宇数维，CEO 袁宇光 × CTO 汪堃）；Peak XV 领投 \$30M 种子轮（Tola C… | [查看档案](companies/Maxinsights.md) |
 | Mecka | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mecka.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
-| micro1 | [机构官网](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | 前沿模型数据实验室与 agent 评测公司；服务 AI labs，提供专家数据与 RL 环境。 | [查看档案](companies/micro1.md) |
+| micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
+| microagi | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/microagi.md) |
 | mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |
@@ -544,7 +551,7 @@
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
 | OMRON | [机构官网](https://www.omron.com/global/en/) | [Omron signs agreement to acquire OnLogic](https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic) | 1 | 1 | 2 | • 日本工业自动化公司，覆盖工厂与边缘计算。 • 文章披露收购OnLogic补边缘算力。 • 全球入口本机Akamai拒绝，人工入口待复核。 | [查看档案](companies/OMRON.md) |
-| OpenAI | [机构官网](https://openai.com/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 5 | 1 | 13 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [web](https://openai.com/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) | 5 | 1 | 13 | — | [查看档案](companies/OpenAI.md) |
 | OpenRoboto | [Web](https://openroboto.ai/) | [Jev robot control: Jev vs GPT-6 Astra vs GPT-…](https://github.com/openroboto-ai/jev-robot-control) | 1 | 1 | 4 | — | [查看档案](companies/OpenRoboto.md) |
 | openroboto-ai | [GitHub](https://github.com/openroboto-ai) | [Jev robot control: Jev vs GPT-6 Astra vs GPT-…](https://github.com/openroboto-ai/jev-robot-control) | 1 | 1 | 4 | — | [查看档案](companies/openroboto-ai.md) |
 | openvla | [GitHub](https://github.com/openvla) | [OpenVLA: An Open-Source Vision-Language-Actio…](https://arxiv.org/abs/2406.09246) +1 | 2 | 2 | 3 | 开源 7B VLA 权重与 OFT 微调仓 | [查看档案](companies/openvla.md) |
@@ -578,6 +585,7 @@
 | Stereolabs | [Official Website](https://www.stereolabs.com/) | [Stereolabs Launches ZED Box 2 Series for Phys…](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision) +1 | 1 | 2 | 2 | 同主体官网入口。 | [查看档案](companies/Stereolabs.md) |
 | sudo robotics (@sudo\_robotics) | [X](https://x.com/sudo_robotics)、[YouTube](https://www.youtube.com/@SudoRobotics) | [基础技能：通用物理智能的基础设施 — sudo robotics](https://www.sudo.ai/blog/sudo-skill-foundation-model) | 1 | 1 | 2 | 苏度科技官方 X 账号 苏度科技官方 YouTube 频道 | [查看档案](companies/sudo%20robotics%20%28%40sudo_robotics%29.md) |
 | Sunday Robotics | [website](https://www.sunday.ai/)、[youtube](https://www.youtube.com/@SundayRobotics) | [Bringing Intelligence Home: The Full Stack Be…](https://www.sunday.ai/blog/beta) +4 | 2 | 5 | 7 | — | [查看档案](companies/Sunday%20Robotics.md) |
+| T-Systems | [web](https://www.t-systems.com/) | [microagi trains robots for European industry …](https://www.t-systems.com/de/en/insights/newsroom/news/microagi-trains-robots-at-industrial-ai-cloud-1247268) | 1 | 1 | 5 | Industrial AI Cloud infrastructure operator | [查看档案](companies/T-Systems.md) |
 | T2-z Project Page | [GitHub Pages](https://t2-z-latent-optimization.github.io/) | [T2-z: Test-Time Optimization of Environment L…](https://arxiv.org/abs/2610.22364v1) | 1 | 1 | 3 | — | [查看档案](companies/T2-z%20Project%20Page.md) |
 | T2-z-latent-optimization | [GitHub](https://github.com/T2-z-latent-optimization) | [T2-z: Test-Time Optimization of Environment L…](https://github.com/T2-z-latent-optimization/T2-z) | 1 | 1 | 3 | — | [查看档案](companies/T2-z-latent-optimization.md) |
 | Tencent Robotics X | [github](https://github.com/Tencent-Hunyuan)、[official\_site](https://tairos.tencent.com/) | [Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) +1 | 1 | 2 | 3 | 腾讯混元与 Robotics X 联合开源主入口 腾讯具身智能开放平台主入口 | [查看档案](companies/Tencent%20Robotics%20X.md) |
@@ -659,7 +667,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +3 | 4 | 4 | 10 | 播客 Show Notes 与文章官方发布站 Simplecast 官方音频流宿主 | [查看档案](funds/a16z.md) |
+| a16z | [web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +3 | 4 | 4 | 10 | Simplecast 官方音频流宿主 | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +3 | 5 | 4 | 10 | — | [查看档案](funds/a16z%20News.md) |
 | Creandum | [Official Website](https://creandum.com/)、[X](https://x.com/creandum) | [Backing Machenta: the era of Instant Robot Le…](https://creandum.com/stories/backing-machenta/) | 2 | 1 | 3 | 联合领投 Machenta \$40M 种子轮的欧洲风险投资机构 欧洲早期风险投资机构 Creandum 官方社交媒体 | [查看档案](funds/Creandum.md) |
 | cyber·Fund | [Official Website](https://cyber.fund/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) | 1 | 1 | 1 | — | [查看档案](funds/cyber%C2%B7Fund.md) |
@@ -705,7 +713,7 @@
 | Electrek | [科技媒体官网](https://electrek.co/) | [Tesla quietly sets up a company at German mac…](https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/) | 1 | 1 | 2 | 新能源车与自动驾驶/机器人垂直科技媒体 | [查看档案](labs/Electrek.md) |
 | ETH Robotic Systems Lab (RSL) | [Official Site](https://rsl.ethz.ch/) | [Learning to Walk in Minutes Using Massively P…](https://arxiv.org/abs/2109.11978) | 1 | 1 | 2 | 高校机器人系统实验室 | [查看档案](labs/ETH%20Robotic%20Systems%20Lab%20%28RSL%29.md) |
 | EU-Startups | [web](https://www.eu-startups.com/) | [French startup Bleu Robotics secures €5 milli…](https://www.eu-startups.com/2026/10/french-startup-bleu-robotics-secures-e5-million-to-teach-humanoid-robots-new-tasks-with-fewer-demonstrations/) | 1 | 1 | 3 | 同时汇总2026欧洲机器人融资背景数据 | [查看档案](labs/EU-Startups.md) |
-| Fortune | [website](https://fortune.com/) | [OpenAI disbands robotics team as its general …](https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/) | 1 | 1 | 8 | Fortune 商业财经媒体官网 | [查看档案](labs/Fortune.md) |
+| Fortune | [web](https://fortune.com/) | [OpenAI disbands robotics team as its general …](https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/) | 1 | 1 | 8 | — | [查看档案](labs/Fortune.md) |
 | Fudan Vision and Learning Lab | [机构官网](https://fudan-vl.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) | 1 | 1 | 1 | • 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 •… | [查看档案](labs/Fudan%20Vision%20and%20Learning%20Lab.md) |
 | Gasgoo Auto News | [Official Website](https://autonews.gasgoo.com/) | [Seeds \| PHYMI Closes Nearly \$100 Million Seed…](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) | 1 | 1 | 2 | 刊载 PHYMI 种子轮融资与技术栈披露 | [查看档案](labs/Gasgoo%20Auto%20News.md) |
 | GITEX GLOBAL | [official\_website](https://www.gitex.com/) | [GITEX GLOBAL 2026 官方演讲者名录与主舞台议程（张正涛、詹亮飞）](https://www.gitex.com/speakers-2026) | 1 | 1 | 3 | 迪拜展会主舞台与演讲者信息权威源 | [查看档案](labs/GITEX%20GLOBAL.md) |
@@ -749,6 +757,7 @@
 | Ropedia | [Official Website](https://ropedia.com/) | [Ropedia Xperience 2: A Gold Standard for Scal…](https://arxiv.org/abs/2611.17060) +1 | 2 | 2 | 5 | Ropedia Research Team 主体。 | [查看档案](labs/Ropedia.md) |
 | RSS (Robotics Science and Systems) | [机构官网 · 同行评议论文集](https://roboticsconference.org/) | [Call for Papers · Robotics: Science and Syste…](https://roboticsconference.org/information/cfp/) | 1 | 1 | 0 | Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文… | [查看档案](labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) |
 | Sage-PhysicalAI | [github\_pages](https://sage-physicalai.github.io/) | [SageVLA-A2: Zero-Shot Instruction Following w…](https://sage-physicalai.github.io/sagevla-a2/) | 1 | 1 | 3 | — | [查看档案](labs/Sage-PhysicalAI.md) |
+| Semafor | [web](https://www.semafor.com/) | [Robot-data startup Microagi raises largest se…](https://www.semafor.com/article/07/16/2026/robot-data-startup-microagi-raises-largest-seed-round-ever-in-germany) | 1 | 1 | 5 | Global news publisher | [查看档案](labs/Semafor.md) |
 | Shanghai AI Lab (上海人工智能实验室) | [Official Website](https://www.shlab.org.cn/) | [BEVFormer: Learning Bird's-Eye-View Represent…](https://arxiv.org/abs/2203.17270) +1 | 2 | 2 | 11 | 机构主页 | [查看档案](labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) |
 | SiliconANGLE | [website](https://siliconangle.com/) | [TerraFirma raises \$290M at a \$2.9B valuation …](https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/) | 1 | 1 | 3 | Enterprise and robotics news outlet | [查看档案](labs/SiliconANGLE.md) |
 | Specialist AI | [GitHub](https://github.com/specialist-ai)、[Website](https://specialist-ai.github.io/) | [specialist-ai/specialist: 6DoF tracking of gr…](https://github.com/specialist-ai/specialist) +5 | 1 | 6 | 2 | insta360\_driver 所属官方组织 Specialist 评测与硬件参数官方数据来源 | [查看档案](labs/Specialist%20AI.md) |
@@ -756,7 +765,7 @@
 | Stanford University | [Official Website](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +7 | 5 | 8 | 19 | Stanford University 具身学习研究主体 | [查看档案](labs/Stanford%20University.md) |
 | Stuttgarter Zeitung | [新闻媒体官网](https://www.stuttgarter-zeitung.de/) | [Übernahme beim Kartellamt beantragt: Nun ist …](https://www.stuttgarter-zeitung.de/lokales/goeppingen/uebernahme-beim-kartellamt-beantragt-nun-ist-es-offiziell-tesla-uebernimmt-salacher-emag-79790858.html) | 1 | 1 | 2 | 覆盖 Göppingen 与 Salach 工业带本地报道 | [查看档案](labs/Stuttgarter%20Zeitung.md) |
 | T-Rex Project | [GitHub Pages](https://tactile-reactive-dexterous.github.io/) | [T-Rex: Tactile-Reactive Dexterous Manipulatio…](https://arxiv.org/abs/2606.17055) | 1 | 1 | 3 | UC Berkeley 等联合发布的 T-Rex 触觉反应式灵巧操作项目页 | [查看档案](labs/T-Rex%20Project.md) |
-| TechCrunch | [Official Site](https://techcrunch.com/) | [Zipline hits \$21.5B valuation as Walmart expa…](https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/) | 1 | 1 | 5 | 美国科技创投报道媒体 | [查看档案](labs/TechCrunch.md) |
+| TechCrunch | [web](https://techcrunch.com/) | [Zipline hits \$21.5B valuation as Walmart expa…](https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/) | 1 | 1 | 5 | — | [查看档案](labs/TechCrunch.md) |
 | Technical University of Munich (TUM) | [Official Website](https://www.tum.de/)、[机构官网](https://www.tum.de/en/) | [TUM opens Convergence Center and TUM RoboGym …](https://www.tum.de/en/news-and-events/all-news/press-releases/details/tum-eroeffnet-convergence-center-und-tum-robogym-powered-by-neura) | 1 | 1 | 2 | 通过 MIRMI 研究所与 NEURA 合作建设慕尼黑机场 RoboGym。 • 德国理工研究型大学，设机器人与AI相关学科。 • 新闻稿宣… | [查看档案](labs/Technical%20University%20of%20Munich%20%28TUM%29.md) |
 | The Humanoid Hub | [Website](https://www.thehumanoidhub.com/)、[Conference](https://humanoidhubconference.com/) | [What Does a Post-AGI Physical World Look Like…](https://humanoidhubconference.com/) | 1 | 1 | 2 | 专注于人形机器人产业索引、技术追踪与 Humanoid Hub Conference 的行业研究与媒体平台。 Humanoid Hub Co… | [查看档案](labs/The%20Humanoid%20Hub.md) |
 | The Information | [YouTube](https://www.youtube.com/@theinformation) | [The Information AI Deep Dive: Deepu Talla (NV…](https://www.youtube.com/watch?v=rarKwkLN-Bg) | 1 | 1 | 3 | The Information 官方视频频道，制作 AI Deep Dive 深度技术访谈栏目 | [查看档案](labs/The%20Information.md) |
