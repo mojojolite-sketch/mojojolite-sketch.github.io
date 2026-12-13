@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 18 | 13 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 21 | 13 | 11 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 63 | 88 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 64 | 91 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -63,7 +63,10 @@
 | Steven Bartlett | [个人官网](https://stevenbartlett.com/) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) | 1 | 1 | 3 | 节目创始人、主持人及 FlightStory Studio 联合创始人 | [查看档案](people/Steven%20Bartlett.md) |
 | Yan Wang | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Yan%20Wang.md) |
 | Yiguo Wang | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Yiguo%20Wang.md) |
+| 孙自锁 | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E5%AD%99%E8%87%AA%E9%94%81.md) |
+| 杨万水 | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E6%9D%A8%E4%B8%87%E6%B0%B4.md) |
 | 陈海阳 (Haiyang Chen) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E9%99%88%E6%B5%B7%E9%98%B3%20%28Haiyang%20Chen%29.md) |
+| 项永兵 | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%A1%B9%E6%B0%B8%E5%85%B5.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -152,7 +155,7 @@
 | PLOS Medicine | [PLOS Medicine](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | PLOS 医学旗舰开放获取期刊，发表 Luo et al. (2026) UK Biobank 腕部加速度计睡眠分期研究 | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 3 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
 | Queen Mary University of London | [qmul.ac.uk](https://www.qmul.ac.uk/) | [Vitamin D supplementation to prevent acute re…](https://pubmed.ncbi.nlm.nih.gov/39993397/) +1 | 1 | 2 | 3 | BMJ 2017 个体数据汇总主导机构 | [查看档案](labs/Queen%20Mary%20University%20of%20London.md) |
-| The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +2 | 3 | 3 | 8 | 美国营养学会官方临床营养学期刊 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
+| The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +4 | 4 | 5 | 9 | PMID 43103468 原始发表期刊官网 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Diary Of A CEO | [podcast\_rss](https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn)、[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644)、[YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) +1 | 1 | 2 | 3 | Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CE… | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Journal of Clinical Investigation | [期刊官网](https://www.jci.org/) | [Elevated insulin receptor content in human br…](https://pubmed.ncbi.nlm.nih.gov/2243127/) | 1 | 1 | 3 | American Society for Clinical Investigation 旗下期刊 | [查看档案](labs/The%20Journal%20of%20Clinical%20Investigation.md) |
 | The Journal of Sexual Medicine | [web](https://academic.oup.com/jsm) | [Erectile Dysfunction Predicts Cardiovascular …](https://pubmed.ncbi.nlm.nih.gov/31104857/) +1 | 1 | 2 | 3 | 发表 Loprinzi & Nooe 2015 NHANES 死亡率研究 | [查看档案](labs/The%20Journal%20of%20Sexual%20Medicine.md) |
@@ -172,3 +175,4 @@
 | World Health Organization | [who.int](https://www.who.int/) | [Physical activity & sedentary behaviour recom…](https://www.who.int/news-room/fact-sheets/detail/physical-activity) +1 | 2 | 2 | 6 | Lancet 2019 资助与指南制定机构 | [查看档案](labs/World%20Health%20Organization.md) |
 | Yale School of Medicine | [University Portal](https://medicine.yale.edu/) | [Observational study protocol for an arrhythmi…](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149124/) | 1 | 1 | 2 | WHOOP 房颤通知 WARN 研究合作医疗中心 | [查看档案](labs/Yale%20School%20of%20Medicine.md) |
 | 四川大学华西医院 (West China Hospital, Sichuan University) | [Official Website](https://www.wchscu.cn/) | [Dietary Hercynine Protects Intestinal Stem Ce…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) +1 | 1 | 2 | 2 | 四川大学华西医院。 | [查看档案](labs/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%8E%E8%A5%BF%E5%8C%BB%E9%99%A2%20%28West%20China%20Hospital%2C%20Sichuan%20University%29.md) |
+| 安徽医科大学公共卫生学院 | [Official Site](https://ggws.ahmu.edu.cn/) | [安徽医科大学公共卫生学院：杨万水团队在《美国临床营养学杂志》发表 MASLD 精准营养预防…](https://ggws.ahmu.edu.cn/2026/1130/c1049a207544/page.htm) | 1 | 1 | 1 | 第一完成单位与通讯作者杨万水团队所属学院官网 | [查看档案](labs/%E5%AE%89%E5%BE%BD%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E5%8D%AB%E7%94%9F%E5%AD%A6%E9%99%A2.md) |
