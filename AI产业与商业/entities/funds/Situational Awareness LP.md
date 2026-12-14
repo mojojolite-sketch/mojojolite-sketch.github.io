@@ -15,7 +15,7 @@ Situational Awareness LP（简称 SALP，SEC CIK 0002045724）是由 Leopold Asc
 
 - ← [Leopold Aschenbrenner](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/people/Leopold%20Aschenbrenner.md) · 创立 · founder（human_certified/verified）
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（rule_verified/verified）
-- → Siemens Energy · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
+- → [Siemens Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Siemens%20Energy.md) · 投资 / 领投（曾任） [已离任/曾任 · 截止 2026-01-01]（rule_verified/verified）
 - → [SK Hynix](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SK%20Hynix.md) · 投资 / 领投 [2024-11-01..至今]（rule_verified/verified）
 - → Fluidstack · 投资 / 领投（rule_verified/verified）
 - → [Physical Intelligence](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Physical%20Intelligence.md) · 投资 / 领投 [2026-04-01..至今]（rule_verified/verified）

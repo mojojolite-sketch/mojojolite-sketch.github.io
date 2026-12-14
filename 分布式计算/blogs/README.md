@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | 西门子能源 SRA 退槽风波：跨界新人的“能源学费”与北美 AIDC 电力硬约束 | Siemens Energy FY2026 年报 · WNT Energy Research (Tony Hwong) | 9 | 有来源缺口 | [查看导读](%E8%A5%BF%E9%97%A8%E5%AD%90%E8%83%BD%E6%BA%90%20SRA%20%E9%80%80%E6%A7%BD%E9%A3%8E%E6%B3%A2%EF%BC%9A%E8%B7%A8%E7%95%8C%E6%96%B0%E4%BA%BA%E7%9A%84%E2%80%9C%E8%83%BD%E6%BA%90%E5%AD%A6%E8%B4%B9%E2%80%9D%E4%B8%8E%E5%8C%97%E7%BE%8E%20AIDC%20%E7%94%B5%E5%8A%9B%E7%A1%AC%E7%BA%A6%E6%9D%9F.md) |
 | 2026-12-08 | Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开… | Google Gemini API / MiniMax | 4 | 有来源缺口 | [查看导读](Google%20%E5%92%8C%20MiniMax%20%E5%90%8C%E6%97%B6%E6%8A%8A%20SSD%20%E6%94%BE%E8%BF%9B%E6%8E%A8%E7%90%86%E9%93%BE%E8%B7%AF%EF%BC%9AAgent%20%E7%9A%84%20KV%20Cache%20%E5%BC%80%E5%A7%8B%E5%88%86%E5%B1%82.md) |
 | 2026-12-07 | 刚刚，MiniMax开源MFlashKV：KV缓存全扔进SSD，速度居然打平全HBM | MiniMax / 北京大学 / 中国科学院大学 | 2 | 有来源缺口 | [查看导读](%E5%88%9A%E5%88%9A%EF%BC%8CMiniMax%E5%BC%80%E6%BA%90MFlashKV%EF%BC%9AKV%E7%BC%93%E5%AD%98%E5%85%A8%E6%89%94%E8%BF%9BSSD%EF%BC%8C%E9%80%9F%E5%BA%A6%E5%B1%85%E7%84%B6%E6%89%93%E5%B9%B3%E5%85%A8HBM.md) |
 | 2026-12-07 | DeepSeek的低价底气：超11万TB缓存池曝光！ | DeepSeek-AI | 4 | 有来源缺口 | [查看导读](DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md) |

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体
+- 定位与说明：FTAI Aviation 官网入口
 - 关联账号与官方入口：
-  - website（FTAI Aviation）：[机构／作者主页](https://www.ftaiaviation.com/) · 登记对象 `digest-publisher-8b59d05de4959850429747c9` — 含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体
+  - website（FTAI Aviation）：[机构／作者主页](https://www.ftaiaviation.com/) · 登记对象 `digest-publisher-8b59d05de4959850429747c9` — FTAI Aviation 官网入口
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -31,6 +31,21 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [西门子能源 SRA 退槽风波：跨界新人的“能源学费”与北美 AIDC 电力硬约束](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E8%83%BD%E6%BA%90%20SRA%20%E9%80%80%E6%A7%BD%E9%A3%8E%E6%B3%A2%EF%BC%9A%E8%B7%A8%E7%95%8C%E6%96%B0%E4%BA%BA%E7%9A%84%E2%80%9C%E8%83%BD%E6%BA%90%E5%AD%A6%E8%B4%B9%E2%80%9D%E4%B8%8E%E5%8C%97%E7%BE%8E%20AIDC%20%E7%94%B5%E5%8A%9B%E7%A1%AC%E7%BA%A6%E6%9D%9F.md)
+
+2026-12-14 · 来源：Siemens Energy FY2026 年报 · WNT Energy Research (Tony Hwong) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E8%83%BD%E6%BA%90%20SRA%20%E9%80%80%E6%A7%BD%E9%A3%8E%E6%B3%A2%EF%BC%9A%E8%B7%A8%E7%95%8C%E6%96%B0%E4%BA%BA%E7%9A%84%E2%80%9C%E8%83%BD%E6%BA%90%E5%AD%A6%E8%B4%B9%E2%80%9D%E4%B8%8E%E5%8C%97%E7%BE%8E%20AIDC%20%E7%94%B5%E5%8A%9B%E7%A1%AC%E7%BA%A6%E6%9D%9F.md) · [微信原件](../../../../raw/1d0ae3b7a6f10aaf122215b9ce7d4fe72d85064afbf1c23134b46ef1553584ae) · 固定版本 `digest-material-1d0ae3b7a6f10aaf122215b9ce7d4fe72d85064afbf1c23134b46ef1553584ae@1`
+
+> 2026 年 12 月 10 日，刚刚在月初启用全新商业品牌Omterra 的西门子能源（法律主体仍为 Siemens Energy AG，股票代码 ENR.DE），交出了一份创纪录的 FY2026 年报。集团全年订单 €68,102m，税前自由现金流 €8,799m，天然气服务（GS）新签订单 €32,847m，集团在手积压冲上 €164bn（GS 板块占 €74bn）。
+
+> 股价却在 12 月 10 日至 11 日连续走低。ENR.DE从 12 月 10 日开盘 €128.34 回落至收盘 €125.34，11 日盘中一度下探 €117.80（较10 日开盘最大回撤 8.2%），尾盘收在 €123.02。
+
+关联一手材料：
+
+- FTAI Aviation Ltd. Q3 2026 Form 10-Q (FTAI Power & \$234M Affiliate Contract Liabilities)（FTAI Aviation）· [原站](https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm) · [本地原件](../../../../raw/f8eeeaf021558b850964add3dd165b2555c456ebe7e3ca31a562b0b31243f18a) · 版本 `digest-material-f8eeeaf021558b850964add3dd165b2555c456ebe7e3ca31a562b0b31243f18a@1`
+  > Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). — 原文提取
 
 ### [Anthropic 为什么要亲自下场买发电机？](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
@@ -88,10 +103,13 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：西门子能源 FY2026 年报 Note 31 对 2026 年 11 月退槽没收客户实施保密，未公开客户名称、项目地点或 GW 容量（摩根大通/花旗及软银 Q2 FY26 财报交叉指向 SoftBank / Silver Bands 7 LLC，尚缺 2027 年 2 月下期季报或法定合同级确认）；WNT DCView（v4.7–v4.12 / ACC-11）北美 503.26 GW Gross 队列漏斗与技工工资底表属商业未公开数据库。（关联：[《西门子能源 SRA 退槽风波：跨界新人的“能源学费”与北美 AIDC 电力硬约束》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E8%83%BD%E6%BA%90%20SRA%20%E9%80%80%E6%A7%BD%E9%A3%8E%E6%B3%A2%EF%BC%9A%E8%B7%A8%E7%95%8C%E6%96%B0%E4%BA%BA%E7%9A%84%E2%80%9C%E8%83%BD%E6%BA%90%E5%AD%A6%E8%B4%B9%E2%80%9D%E4%B8%8E%E5%8C%97%E7%BE%8E%20AIDC%20%E7%94%B5%E5%8A%9B%E7%A1%AC%E7%BA%A6%E6%9D%9F.md)）
+- `unavailable`：德州 ERCOT Batch Zero 资格审计报告（清退 18 项 / 11.2 GW）门户返回 HTTP 403，加拿大阿尔伯塔 AESO 2026-12-11 大负荷门槛新政（75 MW 降至 20 MW）、新墨西哥州 NMED NSR 10732/10883 档案、德州 TCEQ 179979 许可、俄亥俄 OPSB 26-0746-EL-BGN 全卷及 Howmet/Doncasters/PCC 细分数据因门户反爬或付费研报权限未能直接抓取原件，核心数据已通过检索与公司季报交叉核对。 [线索](https://www.ercot.com/)（关联：[《西门子能源 SRA 退槽风波：跨界新人的“能源学费”与北美 AIDC 电力硬约束》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E8%83%BD%E6%BA%90%20SRA%20%E9%80%80%E6%A7%BD%E9%A3%8E%E6%B3%A2%EF%BC%9A%E8%B7%A8%E7%95%8C%E6%96%B0%E4%BA%BA%E7%9A%84%E2%80%9C%E8%83%BD%E6%BA%90%E5%AD%A6%E8%B4%B9%E2%80%9D%E4%B8%8E%E5%8C%97%E7%BE%8E%20AIDC%20%E7%94%B5%E5%8A%9B%E7%A1%AC%E7%BA%A6%E6%9D%9F.md)）
 - `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
 - `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
 - `not_disclosed`：沙盒内未直接下载 Exhibit 4.1 Indenture 完整文本，2029-11-15 之后各年度递减赎回价格表（Call Schedule）、本次赎回后 2028 年 5.50% 票据剩余余额及交割当日循环信贷清偿明细未在公开摘要中逐项列出 [线索](https://www.sec.gov/Archives/edgar/data/1590364/000114036126042548/form8-k.htm)（关联：[《FTAI Aviation Ltd. Form 8-K (Closing of \$1.0B 7.125% Senior Notes due 2034 & Subsidiary Guarantors)》](../../blogs/FTAI%20Aviation%20Ltd.%20Form%208-K%20%28Closing%20of%20%241.0B%207.125%25%20Senior%20Notes%20due%202034%20%26%20Subsidiary%20Guarantors%29.md)）
 
+- [《西门子能源 SRA 退槽风波：跨界新人的“能源学费”与北美 AIDC 电力硬约束》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E8%83%BD%E6%BA%90%20SRA%20%E9%80%80%E6%A7%BD%E9%A3%8E%E6%B3%A2%EF%BC%9A%E8%B7%A8%E7%95%8C%E6%96%B0%E4%BA%BA%E7%9A%84%E2%80%9C%E8%83%BD%E6%BA%90%E5%AD%A6%E8%B4%B9%E2%80%9D%E4%B8%8E%E5%8C%97%E7%BE%8E%20AIDC%20%E7%94%B5%E5%8A%9B%E7%A1%AC%E7%BA%A6%E6%9D%9F.md)：已通过西门子能源 FY2026 Annual Report PDF（2026-12-10）、Q4 FY26 Analyst Presentation & Shareholder Letter & Pre-Close Transcript、软银集团 Q2 FY2026 财报（Silver Bands 7 LLC）、SEC Form 10-Q（FTAI Aviation / Fermi Inc. / GE Vernova）及 WNT GT-Radar 完成一手核验，并与站内 Solaris/FTAI、Caterpillar、俄亥俄 BTM 及软银违约既有导读交叉对账；ERCOT Batch Zero（HTTP 403）、NMED/TCEQ/OPSB 许可底表与 DCView 商业数据库记入 gaps。
 - [《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。
 - [《FTAI Aviation Ltd. Form 8-K (Closing of \$1.0B 7.125% Senior Notes due 2034 & Subsidiary Guarantors)》](../../blogs/FTAI%20Aviation%20Ltd.%20Form%208-K%20%28Closing%20of%20%241.0B%207.125%25%20Senior%20Notes%20due%202034%20%26%20Subsidiary%20Guarantors%29.md)：已核对 SEC Form 8-K（Accession 0001140361-26-042548，事件日 2026-11-06、公告日 2026-11-09）及 11 月 2 日定价、10 月 27 日 \$500M ASR 回购公告，并与同赛道 Solaris & FTAI 2026Q3 10-Q 审计及 Anthropic 买发电机导读交叉对账。
 - [《Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits)》](../../blogs/Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md)：北美 AI 表后移动/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季营收 \$341.09M（+104.5% YoY），Solaris Power Solutions 占 \$284.2M（83%），Adjusted EBITDA \$136.1M，Q3 CapEx \$547.2M，在运约 1 GW、签约 3.2 GW（含 15 年 900 MW 合约）、Backlog \>\$16B，背负 \$2.40B 债务并于 10 月增发 \$1.25B 7.000% 优先票据，且 Stateline/Southaven 园区面临清洁空气法环评博弈；（2）FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）单季营收 \$977.7M（+46.6% YoY），Q3 生产 311 个 CFM56 模块，通过 J&F Power Systems 将退役波音/空客 CFM56 核心机改造为 25MW Mod-1 航改燃机，在手锁单超 100 台（\>2.5 GW，含 xAI 1 GW 份额），当季实收 \$234.0M 客户预付款以轻资本对冲备货爬坡。

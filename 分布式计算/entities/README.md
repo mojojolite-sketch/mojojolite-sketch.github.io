@@ -7,8 +7,8 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 44 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 107 | 93 | 49 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 11 | 15 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 110 | 101 | 50 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 17 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -23,6 +23,7 @@
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [查看档案](labs/Bernstein.md) |
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [查看档案](people/Clinton%20Staley.md) |
 | DeepSeek（深度求索） | [GitHub](https://github.com/deepseek-ai) | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| Fermi America | [website](https://investor.fermiamerica.com/) | [查看档案](companies/Fermi%20America.md) |
 | Martin Casado | [X](https://x.com/martin_casado) | [查看档案](people/Martin%20Casado.md) |
 | MiniMax | [web](https://www.minimax.io/) | [查看档案](companies/MiniMax.md) |
 | MiniMax-AI | [github](https://github.com/MiniMax-AI) | [查看档案](companies/MiniMax-AI.md) |
@@ -34,6 +35,7 @@
 | Raghu Raghuram | [X](https://x.com/RaghuRaghuram) | [查看档案](people/Raghu%20Raghuram.md) |
 | Samsung Electronics | [website](https://news.samsung.com/global/) | [查看档案](companies/Samsung%20Electronics.md) |
 | Samuel Indyk | [arXiv](https://arxiv.org/search/?searchtype=author&query=Indyk%2C+Samuel) | [查看档案](people/Samuel%20Indyk.md) |
+| Siemens Energy / Omterra Official Website | [website](https://www.omterra.com/global/en/home.html) | [查看档案](companies/Siemens%20Energy%20_%20Omterra%20Official%20Website.md) |
 | Slava G. Turyshev | [arXiv](https://arxiv.org/search/?searchtype=author&query=Turyshev%2C+Slava+G) | [查看档案](people/Slava%20G.%20Turyshev.md) |
 | Stephen Gaalema | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gaalema%2C+Stephen) | [查看档案](people/Stephen%20Gaalema.md) |
 | Turner & Townsend | [Official Website](https://www.turnerandtownsend.com/) | [查看档案](companies/Turner%20%26%20Townsend.md) |
@@ -133,11 +135,12 @@
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Ecolab | [Official IR / SEC Filings](https://www.ecolab.com/investors) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electro… | [查看档案](companies/Ecolab.md) |
 | EdgeConneX | [Web](https://www.edgeconnex.com/) | [PowerConneX Ashville Energy Center Project In…](https://www.edgeconnex.com/ashville-oh-energy-center/) | 2 | 1 | 7 | PowerConneX 关联母公司及 Ashville 数据中心园区开发商官网 | [查看档案](companies/EdgeConneX.md) |
+| Fermi America | [website](https://investor.fermiamerica.com/) | [Fermi Inc. Q3 2026 Form 10-Q (Project Matador…](https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm) | 1 | 1 | 2 | Fermi America 投资者关系入口 | [查看档案](companies/Fermi%20America.md) |
 | Ford From the Road Newsroom | [Official Website](https://www.fromtheroad.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 发布本次战略投资原始通稿的官方新闻平台 | [查看档案](companies/Ford%20From%20the%20Road%20Newsroom.md) |
 | Ford Motor Company | [Official Website](https://www.ford.com/) | [Ford takes stake in spacecraft maker Revoluti…](https://www.automotiveworld.com/news/ford-takes-stake-in-spacecraft-maker-revolution-space/) | 1 | 1 | 3 | 汽车工业制造能力输出方母体 | [查看档案](companies/Ford%20Motor%20Company.md) |
-| FTAI Aviation | [website](https://www.ftaiaviation.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 4 | 含航空发动机售后 MRO 与 FTAI Power 航改燃机披露主体 | [查看档案](companies/FTAI%20Aviation.md) |
+| FTAI Aviation | [website](https://www.ftaiaviation.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +3 | 4 | 4 | 6 | FTAI Aviation 官网入口 | [查看档案](companies/FTAI%20Aviation.md) |
 | GE Aerospace | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/GE%20Aerospace.md) |
-| GE Vernova | [Official Website](https://www.gevernova.com/) | [GE Vernova LM6000 Aeroderivative Gas Turbine …](https://www.gevernova.com/gas-power/products/gas-turbines/lm6000) | 1 | 1 | 2 | GE 拆分后的发电与电网设备集团，生产 LM2500/LM6000/TM2500 航改燃机 | [查看档案](companies/GE%20Vernova.md) |
+| GE Vernova | [website](https://www.gevernova.com/) | [GE Vernova LM6000 Aeroderivative Gas Turbine …](https://www.gevernova.com/gas-power/products/gas-turbines/lm6000) +1 | 2 | 2 | 4 | GE Vernova 官网入口 | [查看档案](companies/GE%20Vernova.md) |
 | GEOST | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GEOST.md) |
 | Heron Power | [website](https://www.heronpower.com/) | [Intersect Reserves 1.5 GW of Heron Link Manuf…](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar) | 1 | 1 | 2 | Heron Power Electronics 官网主页（前 Tesla 高管 Drew Baglino 创立） | [查看档案](companies/Heron%20Power.md) |
 | Hua Hong Semiconductor | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Hua%20Hong%20Semiconductor.md) |
@@ -186,6 +189,8 @@
 | Samsung Electronics | [website](https://news.samsung.com/global/) | [Samsung Electronics Announces Third Quarter 2…](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) | 1 | 1 | 2 | 三星电子官方全球新闻与季度财报发布站 | [查看档案](companies/Samsung%20Electronics.md) |
 | SB Energy | [机构官网](https://sbenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +1 | 2 | 2 | 4 | 软银集团旗下能源与AI数据中心基础设施开发平台 | [查看档案](companies/SB%20Energy.md) |
 | SemiAnalysis | [website](https://semianalysis.com/) | [Nvidia and the World Without Jensen](https://semianalysis.com/p/nvidia-and-the-world-without-jensen) +1 | 2 | 2 | 4 | 半导体与 AI 基础设施研究机构 SemiAnalysis 主站 | [查看档案](companies/SemiAnalysis.md) |
+| Siemens Energy | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Siemens%20Energy.md) |
+| Siemens Energy / Omterra Official Website | [website](https://www.omterra.com/global/en/home.html) | [Siemens Energy Annual Report 2026 (Note 31 Su…](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf) +3 | 1 | 4 | 2 | 同主体统一官网入口 | [查看档案](companies/Siemens%20Energy%20_%20Omterra%20Official%20Website.md) |
 | SK Hynix | [website](https://news.skhynix.com/) | [SK hynix Announces 3Q26 Financial Results](https://news.skhynix.com/en/q3-2026-business-results/) | 1 | 1 | 1 | 官方季度业绩与产能公告站点 | [查看档案](companies/SK%20Hynix.md) |
 | SMIC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/SMIC.md) |
 | Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
@@ -200,7 +205,7 @@
 | Veolia | [Official IR](https://www.veolia.com/en/veolia-group/finance) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025… | [查看档案](companies/Veolia.md) |
 | Vertiv Holdings | [Investor Relations](https://investors.vertiv.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/Vertiv%20Holdings.md) |
 | Winbond Electronics | [website](https://www.winbond.com/) | [Winbond Announces Q3 2026 Business Results](https://www.winbond.com/hq/about-winbond/news-and-events/news/news00593.html?__locale=en) | 1 | 1 | 2 | 华邦电子股份有限公司官方投资者与新闻发布站 | [查看档案](companies/Winbond%20Electronics.md) |
-| WNT Energy Inc. | [Official Website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +1 | 3 | 2 | 7 | CTO Tony Hwong（Tony老师傅）所属能源开发与工程咨询主体 | [查看档案](companies/WNT%20Energy%20Inc..md) |
+| WNT Energy Inc. | [website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +2 | 4 | 3 | 9 | WNT Energy Inc. 官网入口 | [查看档案](companies/WNT%20Energy%20Inc..md) |
 | Xylem | [Official IR / SEC Filings](https://www.xylem.com/en-us/investors/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gosse… | [查看档案](companies/Xylem.md) |
 | YMTC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/YMTC.md) |
 | 中科星图 | [机构官网](https://www.geovis.com.cn/) | [中科星图股份有限公司关于拟与关联方共同投资设立参股公司暨关联交易的公告](http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/688568_20261016_SZAU.pdf) | 1 | 1 | 3 | • 数字地球与空天信息软件企业，科创板上市。 • 业务覆盖特种领域、智慧政府、气象生态及云服务。 • 市值约200亿元（2026年口径），未… | [查看档案](companies/%E4%B8%AD%E7%A7%91%E6%98%9F%E5%9B%BE.md) |
@@ -226,6 +231,7 @@
 | Sequoia Capital | [web](https://sequoiacap.com/) | [Google's AI Infrastructure Chief, Amin Vahdat…](https://sequoiacap.com/podcast/google-s-ai-infrastructure-chief-amin-vahdat-on-the-physics-economics-of-frontier-ai) +1 | 2 | 2 | 3 | — | [查看档案](funds/Sequoia%20Capital.md) |
 | Seraphim Space | [机构官网](https://seraphim.vc/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) | 1 | 1 | 3 | • 全球领先的太空科技（SpaceTech）专项风险投资基金与行业研究机构。 • 每季度发布权威《Seraphim SpaceTech In… | [查看档案](funds/Seraphim%20Space.md) |
 | SoftBank Group Corp. | [Official Website](https://group.softbank/) | [SoftBank Group Corp.: SB Energy Announces Pub…](https://group.softbank/en/news/press/20260902) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
+| SoftBank Group Corp. Official Website | [website](https://group.softbank/en/) | [SoftBank Group Corp. Financial Report Q2 FY20…](https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf) | 1 | 1 | 2 | 软银集团官网入口 | [查看档案](funds/SoftBank%20Group%20Corp.%20Official%20Website.md) |
 | Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | Startup School Taipei 对谈官方视频发布频道 | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
