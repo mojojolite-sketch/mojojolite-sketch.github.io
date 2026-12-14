@@ -285,14 +285,16 @@ summary:focus-visible {
   height: 1.5px;
   background: var(--accent);
 }
-.topbar-nav a.topbar-home-link {
+.topbar-nav a.topbar-home-link,
+.topbar-nav a:has(> svg) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 4px 2px;
   line-height: 1;
 }
-.topbar-nav a.topbar-home-link svg {
+.topbar-nav a.topbar-home-link svg,
+.topbar-nav a > svg {
   display: block;
 }
 
