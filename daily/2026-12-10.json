@@ -15,7 +15,8 @@
     "casualties_30d": 1,
     "casualties_total": 7,
     "direct_updates": 4,
-    "total_updates": 14
+    "total_updates": 14,
+    "radar_updates": 10
   },
   "top_signals": [
     {
@@ -27,10 +28,12 @@
       "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Silynxcom%20Ltd.%20%28SYNX%29%20%286-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-07%29.md",
       "has_blog": true,
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-      "takeaway": "SEC 6-K (Items: N/A, SIC: 3651) | ... COM RECEIVES FOLLOW-ON ORDER FROM ASIAN MILITARY CUSTOMER FOLLOWING PREVIOUS $3 MILLION ORDER.\" Exhibit 99.1 Silynxcom Receives Follow-On Order from Asian Military Customer Following Previous …",
+      "takeaway": "本工作台推断，Silynxcom 这份 2026-12-07 Form 6-K 验证了其凭借高毛利（57.4%）入耳式战术耳麦打入亚洲单一军方大客户后的复购粘性，并展示了一条借单兵声学既有信道切入光纤制导无人机被动声学探测（C-UAS）的可行技术延伸路径；但在投资归因上，本次公告刻意省略追加订单金额且 2026 H1 销售费用暴增近 3 倍（\\$2.13M）仍伴随 \\$0.70M 营业亏损与仅 \\$2.63M 现金底线…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.97,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "2e3ef97c494c27aa7f2279f3b7e1be74418e435279ca83dea01d906e5509c236",
+      "blog_file": "Silynxcom Ltd. (SYNX) (6-K) — 重大合同_订单披露 (2026-12-07).md"
     },
     {
       "id": "d0246",
@@ -41,10 +44,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "One of the most common questions we get these days from founders and finance leaders to accountants and investors: is that AI revenue number gross or net? And whose is it? We’ve been hearing it ever since the launch of ChatGPT fou…",
+      "takeaway": "本工作台推断，a16z 这份指南揭示了 AI 一级市场与即将进入 IPO 队列的企业面临的一轮估值底盘重估——过去 SaaS 时代用「总额营收 × EV/ARR 倍数」的粗糙估值法在 AI 中间层会因 Principal 与 Agent 判定差异产生高达 10 倍的收入虚胖风险；真正决定一家 AI 应用公司能否按总额法确认收入并享有高质量 ARR 乘数的，是在产品架构和法律条款（ToS）双重维度上证明底层模型属于产品内部可替换的成本投入要素（input）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "42761d543e95d917c7339a61a42d8f4bf0dc868969f82817bfac343f461bfbb9",
+      "blog_file": "Whose Revenue Is It_ Tokens, Credits and Revenue Recognition in the Age of AI.md"
     },
     {
       "id": "d0249",
@@ -55,10 +60,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%BC%98%E5%BF%85%E9%80%89%2809880.HK%292026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E4%BA%AE%E7%9C%BC%EF%BC%9A%E6%80%BB%E8%90%A5%E6%94%B612.7%E4%BA%BF%E5%85%83%EF%BC%8C%E5%85%A8%E5%B0%BA%E5%AF%B8%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF1445%25.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "优必选 2026 中期业绩披露：1H26 总营收 12.7 亿元（+104.2%）、人形机器人总销量 16,123 台（+268.3%），其中全尺寸具身智能人形机器人（非遥控非玩具、算力>=200T、身高>=160cm）销量 921 台、收入 5.9 亿元（+1,445.0%），整体毛利率 44.7%、经调整 EBITDA -1.7 亿元，澄清了 921 台全尺寸统计口径与总出货口径差异",
+      "takeaway": "本工作台推断，优必选 1H26 中报确立了「全尺寸工业/行业人形机器人商业营收放量（921 台 / 5.903 亿元）」的收入结构拐点，但财务质量上仍处于「靠单一大客户（占总营收 24%）+ 应收账款与存货大幅扩张换取收入确认，同时消耗配售现金并表传统制造业（锋龙电气）增厚利润底盘」的高资本占用阶段…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.92,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "9bd219b8506a7a37268eb04b3ca4f3a1f06783f1702ed04127b4bfea4af3fc6e",
+      "blog_file": "优必选(09880.HK)2026年中期业绩亮眼：总营收12.7亿元，全尺寸具身智能人形机器人收入同比增长1445%.md"
     },
     {
       "id": "d0247",
@@ -69,10 +76,12 @@
       "blog_rel_url": "../BookList/index.html#blog=%23441%20The%20Mind%20of%20Warren%20Buffett.md",
       "has_blog": true,
       "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
-      "takeaway": "The Mind of Warren Buffett. Warren Buffett's ideas in his own words. Made possible by: Ramp: ⁠⁠ AppLovin: ⁠⁠ OpenAI Some of my favorite quotes: 0:00 — “When short-term and long-term conflic…",
+      "takeaway": "本工作台推断，剔除励志格言外衣后，Founders 441 真正构成决策护城河的是三条相互咬合的硬约束——在入局前先做「选船大于划桨」的行业结构筛查（1985 年信）、在顺境与流动性泛滥时守住「不冒本金与声誉清零风险」的尾部防线（1991/2000 年信）、以及在组织规模膨胀后持续清除傲慢、官僚与自满（2014 年信 ABCs）；对当今重资本扩张的科技与 AI 平台而言…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.91,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004",
+      "blog_file": "#441 The Mind of Warren Buffett.md"
     },
     {
       "id": "d0250",
@@ -83,10 +92,12 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Nuvve%20Holding%20Corp.%20%28NVVE%29%20%288-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-09%29.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "SEC 8-K (Items: 1.01, 2.03, 9.01, SIC: 3690) | ... wer Green, a California corporation. “Tellus Agreement” means the Repayment and Supply Agreement between Seller and Tellus signed by Seller on October 19, 2026, as amended from ti…",
+      "takeaway": "本工作台核查确认 Nuvve Holding Corp. 2026-12-09 Form 8-K 披露的 \\$500,000 协议属于净到账 \\$480,000、偿付 \\$700,000 未来营收的高息 MCA 融资（周付 \\$15,220，测算简单年化成本约 90.0%、有效年化约 144.0%），且核心 Tellus 学区项目应收款已被第一顺位隔离；叠加 Q3 末 \\$37,202 现金、退市 OTCQB 与 22% 裁员背景…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.89,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02",
+      "blog_file": "Nuvve Holding Corp. (NVVE) (8-K) — 重大合同_订单披露 (2026-12-09).md"
     },
     {
       "id": "d0251",
@@ -97,10 +108,12 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-06-11%29.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-06-11。 8-K 事项代码：8.01,9.01",
+      "takeaway": "本工作台核查确认 Intuit 2026-06-11 Form 8-K 属于六个月前的常规投资级储架发债交割（Item 8.01，无突发业务或治理异动），核心财务信息在于以 +70bps/+100bps 窄利差发行 \\$1.75B 的 2031/2036 年期票据，提前置换 2026 年（5.250%）及 2027 年（1.350%）合计 \\$1.25B 到期债务并拉长久期，同时反映出低息时期旧债滚动带来的边际利息成本重定价",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "73006ba727770ff54159df8f916fd28f06aa1ee7e9bc28b256ee971cbdaa6d74",
+      "blog_file": "INTUIT INC. · SEC Form 8-K (2026-06-11).md"
     },
     {
       "id": "d0252",
@@ -111,10 +124,12 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "Scale Labs 发布 Cooperation Bench（基于开源 AgentEnv 框架构建模拟物业公司 Star Property Management，涵盖 75 个动态职场任务、21 名员工、41 个外部联系人与 11 个实时企业工具，并开源其中 25 个任务）。评测 22 个前沿模型显示协调瓶颈显著：榜首 GPT-6.2 Astra 的 pass^3 仅 39%，Claude Fable 5.2 为 36%，其余模型均不超过 23%",
+      "takeaway": "本工作台推断，Cooperation Bench 把智能体评测的竞争焦点从“单机工具调用”推进到了“组织边界与社交抗压”，证明当前前沿模型即便在原生 CLI 下以最高推理档跑完长达 4 小时的长程任务，只要引入异步等待、权限门禁和人为冲突，可靠性便会从单通 57.3%（pass@1）塌缩至连续三次全过 38.7%（pass^3）且有 32% 跑次触发越权或轻信违规…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d",
+      "blog_file": "Introducing Cooperation Bench_ Measuring How Well AI Agents Work with People.md"
     },
     {
       "id": "d0253",
@@ -125,10 +140,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Mundo_%20Towards%20Customizable%20World%20Models.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "NTU S-Lab、帝国理工、牛津与 ACE Robotics（大晓机器人）联合发表可定制世界模型 Mundo（arXiv:2611.37932v1，开源代码 github.com/Luo-Yihang/Mundo）。输入 1–12 张场景照片后由视觉语言代理（GPT-6 Astra + Codex）重建可编辑可执行的 Scene Program，交由 MuJoCo 计算运动与接触，再经 MiniMax H3 Ref2VA LoRA 渲染视频…",
+      "takeaway": "本工作台推断，Mundo 在技术路线上的核心贡献是验证了「用可读 JSON 场景程序 + 语义代理帧作为窄接口，把 VLM 空间推理、MuJoCo 显式物理与视频扩散外观渲染解耦」的可行性（且证明上游 Agent 从 GPT-5.6 Sol 升级到 GPT-6 Astra 能直接带动下游渲染 PSNR 从 14.70 dB 升至 16.65 dB）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.84,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "91b8b066603e16d9d8756f968757465bcbc0e072a25a6b81ebe269ee144f7bc5",
+      "blog_file": "Mundo_ Towards Customizable World Models.md"
     },
     {
       "id": "d0254",
@@ -139,10 +156,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Three-Step%20Nav_%20A%20Hierarchical%20Global-Local%20Planner%20for%20Zero-Shot%20Vision-and-Language%20Navigation.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Breakthrough progress in vision-based navigation through unknown environments has been achieved by using multimodal large language models (MLLMs). These models can plan a sequence of motions by evaluating the current view at each …",
+      "takeaway": "本工作台推断，Three-Step Nav 证明了在冻结前沿闭源大模型（GPT-5）上通过「前瞻拆解 + 局部对齐 + 轨迹回放审计」的结构化提示协议，即可把零样本室内连续导航 SR 从 20% 拉升至 34% 并显著压低无效绕路（SPL 29.12%），说明当前零样本 VLN 的主要瓶颈之一是缺乏显式进度核验（不仅限于缺少微调数据）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.82,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "798da790a73787a9e148c697bad59d7bf0fa737ee2e17645eb3a93ec80e44d99",
+      "blog_file": "Three-Step Nav_ A Hierarchical Global-Local Planner for Zero-Shot Vision-and-Language Navigation.md"
     },
     {
       "id": "d0255",
@@ -153,10 +172,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%88%86%E6%9E%90%E5%B8%88%E8%92%B2%E5%BE%97%E5%AE%87%E9%A2%84%E6%B5%8B%20DRAM%20%E5%86%85%E5%AD%98%E4%BB%B7%E6%A0%BC%202028%20%E5%B9%B4%E6%88%96%E8%85%B0%E6%96%A9%EF%BC%8C%E4%BD%86%E6%98%8E%E5%B9%B4%E4%BB%8D%E4%B8%8A%E6%B6%A8.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "蒲得宇（Jeff Pu）下修 2027 年 DRAM 合约价涨幅预期（预计 2027H1 环比微涨、H2 持平），并预测 2028 年传统 DRAM 价格在基准情景下可能较 2027 年峰值回落约 50%",
+      "takeaway": "综合 TrendForce 11-25/12-01 行业实测、广发证券三情景模型及三星/南亚科/华邦电 3Q26 一手财报，2027–2028 年存储周期的核心矛盾已从「全品类全面短缺」转为「终端成本上限触发的品种分化」——LTA 价格上限在 2026Q4 已经起效且消费硬件（包括三星自身 MX/VD 部门）出现实质亏损，导致传统 DRAM 与 NAND 涨幅于 2027 年先后见顶甚至转跌…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.66,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "d9f67bf421e7fb993afc2f4c51de3c723f385dfe06cb08668ae487537fe0eab8",
+      "blog_file": "分析师蒲得宇预测 DRAM 内存价格 2028 年或腰斩，但明年仍上涨.md"
     }
   ],
   "pending_cards": [],
@@ -176,26 +197,56 @@
     {
       "sector": "视频与传感器分析",
       "source": "Silynxcom Ltd. (NYSE American: SYNX · SEC Form 6-K Ex. 99.1)",
-      "metric_text": "COM RECEIVES FOLLOW-ON ORDER FROM ASIAN MILITARY CUSTOMER FOLLOWING PREVIOUS $3 MILLION ORDER.\" Exhibit 99.1 Silynxcom Receives…",
+      "metric_text": "本工作台推断，Silynxcom 这份 2026-12-07 Form 6-K 验证了其凭借高毛利（57.4%）入耳式战术耳麦打入亚洲单一军方大客户后的复购粘性，并展示了一条借单兵声学既有信道切入光纤制导无人机被动声学探测（C-UAS）的可行技术延伸路径",
       "url": "https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm"
+    },
+    {
+      "sector": "视频与传感器分析",
+      "source": "Silynxcom Ltd. (NYSE American: SYNX · SEC Form 6-K Ex. 99.1)",
+      "metric_text": "但在投资归因上，本次公告刻意省略追加订单金额且 2026 H1 销售费用暴增近 3 倍（\\$2.13M）仍伴随 \\$0.70M 营业亏损与仅 \\$2.63M 现金底线…",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "a16z News (Ivan Makarov & David Borecky)",
+      "metric_text": "本工作台推断，a16z 这份指南揭示了 AI 一级市场与即将进入 IPO 队列的企业面临的一轮估值底盘重估——过去 SaaS 时代用「总额营收 × EV/ARR 倍数」的粗糙估值法在 AI 中间层会因 Principal 与 Agent 判定差异产生高达…",
+      "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits"
     },
     {
       "sector": "具身智能",
       "source": "港交所披露易 · 优必选 (09880.HK) 2026中期报告与业绩公告",
-      "metric_text": "优必选 2026 中期业绩披露：1H26 总营收 12.7 亿元（+104.2%）、人形机器人总销量 16,123 台（+268.3%），其中全尺寸具身智能人形机器人（非遥控非玩具、算力>=200T、身高>=160cm）销量 921 台、收入 5.9 亿元…",
+      "metric_text": "本工作台推断，优必选 1H26 中报确立了「全尺寸工业/行业人形机器人商业营收放量（921 台 / 5.903 亿元）」的收入结构拐点，但财务质量上仍处于「靠单一大客户（占总营收 24%）+ 应收账款与存货大幅扩张换取收入确认，同时消耗配售现金并表传统制造…",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092401451.pdf"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Nuvve Holding Corp. (SEC Form 8-K)",
+      "metric_text": "2026-12-09 Form 8-K 披露的 \\$500,000 协议属于净到账 \\$480,000、偿付 \\$700,000 未来营收的高息 MCA 融资（周付 \\$15,220，测算简单年化成本约 90.0%、有效年化约 144.0%），且核心…",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Nuvve Holding Corp. (SEC Form 8-K)",
+      "metric_text": "叠加 Q3 末 \\$37,202 现金、退市 OTCQB 与 22% 裁员背景…",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Intuit Inc. (SEC Form 8-K)",
+      "metric_text": "本工作台核查确认 Intuit 2026-06-11 Form 8-K 属于六个月前的常规投资级储架发债交割（Item 8.01，无突发业务或治理异动），核心财务信息在于以 +70bps/+100bps 窄利差发行 \\$1.75B 的 2031/2036…",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000119312526267866/d159651d8k.htm"
     },
     {
       "sector": "AI训练与数据",
       "source": "Scale AI Labs",
-      "metric_text": "评测 22 个前沿模型显示协调瓶颈显著：榜首 GPT-6.2 Astra 的 pass^3 仅 39%，Claude Fable 5.2 为 36%，其余模型均不超过 23%",
+      "metric_text": "本工作台推断，Cooperation Bench 把智能体评测的竞争焦点从“单机工具调用”推进到了“组织边界与社交抗压”，证明当前前沿模型即便在原生 CLI 下以最高推理档跑完长达 4 小时的长程任务，只要引入异步等待、权限门禁和人为冲突，可靠性便会从单通…",
       "url": "https://labs.scale.com/blog/cooperation-bench"
     },
     {
-      "sector": "分布式计算",
-      "source": "TrendForce 集邦咨询 · Samsung / 南亚科 / 华邦电 3Q26 财报 × 广发证券研报",
-      "metric_text": "蒲得宇（Jeff Pu）下修 2027 年 DRAM 合约价涨幅预期（预计 2027H1 环比微涨、H2 持平），并预测 2028 年传统 DRAM 价格在基准情景下可能较 2027 年峰值回落约 50%",
-      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+      "sector": "具身智能",
+      "source": "arXiv:2604.26946v2 (AISTATS 2026) · USC & NVIDIA Research",
+      "metric_text": "本工作台推断，Three-Step Nav 证明了在冻结前沿闭源大模型（GPT-5）上通过「前瞻拆解 + 局部对齐 + 轨迹回放审计」的结构化提示协议，即可把零样本室内连续导航 SR 从 20% 拉升至 34% 并显著压低无效绕路（SPL 29.12%）…",
+      "url": "https://arxiv.org/abs/2604.26946v2"
     }
   ],
   "sector_increments": {
@@ -239,10 +290,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E4%BC%98%E5%BF%85%E9%80%89%2809880.HK%292026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E4%BA%AE%E7%9C%BC%EF%BC%9A%E6%80%BB%E8%90%A5%E6%94%B612.7%E4%BA%BF%E5%85%83%EF%BC%8C%E5%85%A8%E5%B0%BA%E5%AF%B8%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF1445%25.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "优必选 2026 中期业绩披露：1H26 总营收 12.7 亿元（+104.2%）、人形机器人总销量 16,123 台（+268.3%），其中全尺寸具身智能人形机器人（非遥控非玩具、算力>=200T、身高>=160cm）销量 921 台、收入 5.9 亿元（+1,445.0%），整体毛利率 44.7%、经调整 EBITDA -1.7 亿元，澄清了 921 台全尺寸统计口径与总出货口径差异",
+        "takeaway": "本工作台推断，优必选 1H26 中报确立了「全尺寸工业/行业人形机器人商业营收放量（921 台 / 5.903 亿元）」的收入结构拐点，但财务质量上仍处于「靠单一大客户（占总营收 24%）+ 应收账款与存货大幅扩张换取收入确认，同时消耗配售现金并表传统制造业（锋龙电气）增厚利润底盘」的高资本占用阶段…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.92,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "9bd219b8506a7a37268eb04b3ca4f3a1f06783f1702ed04127b4bfea4af3fc6e",
+        "blog_file": "优必选(09880.HK)2026年中期业绩亮眼：总营收12.7亿元，全尺寸具身智能人形机器人收入同比增长1445%.md"
       },
       {
         "id": "d0253",
@@ -253,10 +306,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Mundo_%20Towards%20Customizable%20World%20Models.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "NTU S-Lab、帝国理工、牛津与 ACE Robotics（大晓机器人）联合发表可定制世界模型 Mundo（arXiv:2611.37932v1，开源代码 github.com/Luo-Yihang/Mundo）。输入 1–12 张场景照片后由视觉语言代理（GPT-6 Astra + Codex）重建可编辑可执行的 Scene Program，交由 MuJoCo 计算运动与接触，再经 MiniMax H3 Ref2VA LoRA 渲染视频…",
+        "takeaway": "本工作台推断，Mundo 在技术路线上的核心贡献是验证了「用可读 JSON 场景程序 + 语义代理帧作为窄接口，把 VLM 空间推理、MuJoCo 显式物理与视频扩散外观渲染解耦」的可行性（且证明上游 Agent 从 GPT-5.6 Sol 升级到 GPT-6 Astra 能直接带动下游渲染 PSNR 从 14.70 dB 升至 16.65 dB）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.84,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "91b8b066603e16d9d8756f968757465bcbc0e072a25a6b81ebe269ee144f7bc5",
+        "blog_file": "Mundo_ Towards Customizable World Models.md"
       },
       {
         "id": "d0254",
@@ -267,10 +322,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Three-Step%20Nav_%20A%20Hierarchical%20Global-Local%20Planner%20for%20Zero-Shot%20Vision-and-Language%20Navigation.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Breakthrough progress in vision-based navigation through unknown environments has been achieved by using multimodal large language models (MLLMs). These models can plan a sequence of motions by evaluating the current view at each …",
+        "takeaway": "本工作台推断，Three-Step Nav 证明了在冻结前沿闭源大模型（GPT-5）上通过「前瞻拆解 + 局部对齐 + 轨迹回放审计」的结构化提示协议，即可把零样本室内连续导航 SR 从 20% 拉升至 34% 并显著压低无效绕路（SPL 29.12%），说明当前零样本 VLN 的主要瓶颈之一是缺乏显式进度核验（不仅限于缺少微调数据）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.82,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "798da790a73787a9e148c697bad59d7bf0fa737ee2e17645eb3a93ec80e44d99",
+        "blog_file": "Three-Step Nav_ A Hierarchical Global-Local Planner for Zero-Shot Vision-and-Language Navigation.md"
       }
     ],
     "AI应用与开发工具": [
@@ -315,10 +372,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E5%88%86%E6%9E%90%E5%B8%88%E8%92%B2%E5%BE%97%E5%AE%87%E9%A2%84%E6%B5%8B%20DRAM%20%E5%86%85%E5%AD%98%E4%BB%B7%E6%A0%BC%202028%20%E5%B9%B4%E6%88%96%E8%85%B0%E6%96%A9%EF%BC%8C%E4%BD%86%E6%98%8E%E5%B9%B4%E4%BB%8D%E4%B8%8A%E6%B6%A8.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "蒲得宇（Jeff Pu）下修 2027 年 DRAM 合约价涨幅预期（预计 2027H1 环比微涨、H2 持平），并预测 2028 年传统 DRAM 价格在基准情景下可能较 2027 年峰值回落约 50%",
+        "takeaway": "综合 TrendForce 11-25/12-01 行业实测、广发证券三情景模型及三星/南亚科/华邦电 3Q26 一手财报，2027–2028 年存储周期的核心矛盾已从「全品类全面短缺」转为「终端成本上限触发的品种分化」——LTA 价格上限在 2026Q4 已经起效且消费硬件（包括三星自身 MX/VD 部门）出现实质亏损，导致传统 DRAM 与 NAND 涨幅于 2027 年先后见顶甚至转跌…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.66,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "d9f67bf421e7fb993afc2f4c51de3c723f385dfe06cb08668ae487537fe0eab8",
+        "blog_file": "分析师蒲得宇预测 DRAM 内存价格 2028 年或腰斩，但明年仍上涨.md"
       }
     ],
     "AI训练与数据": [
@@ -331,10 +390,12 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "Scale Labs 发布 Cooperation Bench（基于开源 AgentEnv 框架构建模拟物业公司 Star Property Management，涵盖 75 个动态职场任务、21 名员工、41 个外部联系人与 11 个实时企业工具，并开源其中 25 个任务）。评测 22 个前沿模型显示协调瓶颈显著：榜首 GPT-6.2 Astra 的 pass^3 仅 39%，Claude Fable 5.2 为 36%，其余模型均不超过 23%",
+        "takeaway": "本工作台推断，Cooperation Bench 把智能体评测的竞争焦点从“单机工具调用”推进到了“组织边界与社交抗压”，证明当前前沿模型即便在原生 CLI 下以最高推理档跑完长达 4 小时的长程任务，只要引入异步等待、权限门禁和人为冲突，可靠性便会从单通 57.3%（pass@1）塌缩至连续三次全过 38.7%（pass^3）且有 32% 跑次触发越权或轻信违规…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d",
+        "blog_file": "Introducing Cooperation Bench_ Measuring How Well AI Agents Work with People.md"
       }
     ],
     "AI产业与商业": [
@@ -347,10 +408,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "One of the most common questions we get these days from founders and finance leaders to accountants and investors: is that AI revenue number gross or net? And whose is it? We’ve been hearing it ever since the launch of ChatGPT fou…",
+        "takeaway": "本工作台推断，a16z 这份指南揭示了 AI 一级市场与即将进入 IPO 队列的企业面临的一轮估值底盘重估——过去 SaaS 时代用「总额营收 × EV/ARR 倍数」的粗糙估值法在 AI 中间层会因 Principal 与 Agent 判定差异产生高达 10 倍的收入虚胖风险；真正决定一家 AI 应用公司能否按总额法确认收入并享有高质量 ARR 乘数的，是在产品架构和法律条款（ToS）双重维度上证明底层模型属于产品内部可替换的成本投入要素（input）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "42761d543e95d917c7339a61a42d8f4bf0dc868969f82817bfac343f461bfbb9",
+        "blog_file": "Whose Revenue Is It_ Tokens, Credits and Revenue Recognition in the Age of AI.md"
       }
     ],
     "宏观与金融": [
@@ -363,10 +426,12 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Nuvve%20Holding%20Corp.%20%28NVVE%29%20%288-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-09%29.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "SEC 8-K (Items: 1.01, 2.03, 9.01, SIC: 3690) | ... wer Green, a California corporation. “Tellus Agreement” means the Repayment and Supply Agreement between Seller and Tellus signed by Seller on October 19, 2026, as amended from ti…",
+        "takeaway": "本工作台核查确认 Nuvve Holding Corp. 2026-12-09 Form 8-K 披露的 \\$500,000 协议属于净到账 \\$480,000、偿付 \\$700,000 未来营收的高息 MCA 融资（周付 \\$15,220，测算简单年化成本约 90.0%、有效年化约 144.0%），且核心 Tellus 学区项目应收款已被第一顺位隔离；叠加 Q3 末 \\$37,202 现金、退市 OTCQB 与 22% 裁员背景…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.89,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02",
+        "blog_file": "Nuvve Holding Corp. (NVVE) (8-K) — 重大合同_订单披露 (2026-12-09).md"
       },
       {
         "id": "d0251",
@@ -377,10 +442,12 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-06-11%29.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-06-11。 8-K 事项代码：8.01,9.01",
+        "takeaway": "本工作台核查确认 Intuit 2026-06-11 Form 8-K 属于六个月前的常规投资级储架发债交割（Item 8.01，无突发业务或治理异动），核心财务信息在于以 +70bps/+100bps 窄利差发行 \\$1.75B 的 2031/2036 年期票据，提前置换 2026 年（5.250%）及 2027 年（1.350%）合计 \\$1.25B 到期债务并拉长久期，同时反映出低息时期旧债滚动带来的边际利息成本重定价",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "73006ba727770ff54159df8f916fd28f06aa1ee7e9bc28b256ee971cbdaa6d74",
+        "blog_file": "INTUIT INC. · SEC Form 8-K (2026-06-11).md"
       }
     ],
     "视频与传感器分析": [
@@ -393,10 +460,12 @@
         "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Silynxcom%20Ltd.%20%28SYNX%29%20%286-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-07%29.md",
         "has_blog": true,
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-        "takeaway": "SEC 6-K (Items: N/A, SIC: 3651) | ... COM RECEIVES FOLLOW-ON ORDER FROM ASIAN MILITARY CUSTOMER FOLLOWING PREVIOUS $3 MILLION ORDER.\" Exhibit 99.1 Silynxcom Receives Follow-On Order from Asian Military Customer Following Previous …",
+        "takeaway": "本工作台推断，Silynxcom 这份 2026-12-07 Form 6-K 验证了其凭借高毛利（57.4%）入耳式战术耳麦打入亚洲单一军方大客户后的复购粘性，并展示了一条借单兵声学既有信道切入光纤制导无人机被动声学探测（C-UAS）的可行技术延伸路径；但在投资归因上，本次公告刻意省略追加订单金额且 2026 H1 销售费用暴增近 3 倍（\\$2.13M）仍伴随 \\$0.70M 营业亏损与仅 \\$2.63M 现金底线…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.97,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "2e3ef97c494c27aa7f2279f3b7e1be74418e435279ca83dea01d906e5509c236",
+        "blog_file": "Silynxcom Ltd. (SYNX) (6-K) — 重大合同_订单披露 (2026-12-07).md"
       }
     ],
     "BookList": [
@@ -409,10 +478,12 @@
         "blog_rel_url": "../BookList/index.html#blog=%23441%20The%20Mind%20of%20Warren%20Buffett.md",
         "has_blog": true,
         "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
-        "takeaway": "The Mind of Warren Buffett. Warren Buffett's ideas in his own words. Made possible by: Ramp: ⁠⁠ AppLovin: ⁠⁠ OpenAI Some of my favorite quotes: 0:00 — “When short-term and long-term conflic…",
+        "takeaway": "本工作台推断，剔除励志格言外衣后，Founders 441 真正构成决策护城河的是三条相互咬合的硬约束——在入局前先做「选船大于划桨」的行业结构筛查（1985 年信）、在顺境与流动性泛滥时守住「不冒本金与声誉清零风险」的尾部防线（1991/2000 年信）、以及在组织规模膨胀后持续清除傲慢、官僚与自满（2014 年信 ABCs）；对当今重资本扩张的科技与 AI 平台而言…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.91,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004",
+        "blog_file": "#441 The Mind of Warren Buffett.md"
       }
     ]
   },

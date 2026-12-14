@@ -15,7 +15,8 @@
     "casualties_30d": 1,
     "casualties_total": 7,
     "direct_updates": 9,
-    "total_updates": 19
+    "total_updates": 19,
+    "radar_updates": 10
   },
   "top_signals": [
     {
@@ -27,10 +28,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robo-DM_%20Data%20Management%20For%20Large%20Robot%20Datasets.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Recent results suggest that very large datasets of teleoperated robot demonstrations can be used to train transformer-based models that have the potential to generalize to new scenes, robots, and tasks. However, curating, distribu…",
+      "takeaway": "UC Berkeley AUTOLab 与 Google DeepMind 提出的 Robo-DM 以 EBML 自包含容器与 mmap 动态缓存打通了具身数据「云端低成本分发—本地高吞吐训练」的底层工程链路，证明在高压缩率视频编码（最高超 70x 空间缩减）下下游策略（Octo、ICRT）精度损失可控（验证损失增 2.6%，简单抓放真机 15/15 成功）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.95,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "2aed2f448862ad32f2c2b75ba9949a36942c8df04cdbc883077dac72fa9a97d4",
+      "blog_file": "Robo-DM_ Data Management For Large Robot Datasets.md"
     },
     {
       "id": "d0231",
@@ -41,10 +44,12 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后去杠杆重组至约 100 亿美元管理规模，截至 9 月 30 日年内仍录得 +88.5% 回报，并重申对 Anthropic 及 2027 年 AI 算力基建的看多押注",
+      "takeaway": "本工作台认为，Situational Awareness LP 第 5 号致投资者信清晰展示了当前顶级 AI 对冲基金的仓位共识与极端风险教训——7 月去杠杆危机印证了高波动赛道中杠杆与流动性错配的致命性，而将 Anthropic 内部算力消耗的快速增长、高带宽内存/大容量 NAND 紧缺与「2027 年 AI 实验室营收迈向万亿美元、传统企业护城河全面贬值」画上等号，则包含明显的模型外推跳跃与持仓利益偏差…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.93,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "ed49024071a139f7cfe67f7bea711f73c7752da5b29e06c69b70d9418cac9540",
+      "blog_file": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for.md"
     },
     {
       "id": "d0232",
@@ -55,10 +60,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Ohio%20approves%20two%20large%20power%20plants%20exclusively%20for%20data%20centers.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "On 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public grid: PowerConneX (EdgeConneX affiliate) 800 MW Ashville Energy Center (Case 26-196-EL-BGN, 41 conditio…",
+      "takeaway": "本工作台推断，俄亥俄州批复 2,150 MW 表后离网燃气项目表明，在区域输电网排队与居民电价敏感度双高约束下，超大规模数据中心开发商正将电力基础设施建设从「电网扩容等待」转向「园区自建燃气+储能微网」；但社区公投否决与州级环保/选址审批权分离所引发的政治和二次许可摩擦，正成为美国中西部算力基建交付周期的新变量",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.93,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb",
+      "blog_file": "Ohio approves two large power plants exclusively for data centers.md"
     },
     {
       "id": "d0233",
@@ -69,10 +76,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=The%205%20Wildest%20AI%20Predictions%20From%20Leopold%20Aschenbrenner%27s%20Letter.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "解析 Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月 30 日 YTD 仍涨 88.5%，成立以来累计 +477.6%），其后向 Citadel 大宗抛售公开市场多头并依托 Anthropic IPO 恢复无杠杆仓位平衡、暂停做空…",
+      "takeaway": "本工作台核查认为，Letter 5 的核心投研价值在于汇总了前沿 AI 实验室内部智能体渗透率与算力货币化的真实早期坐标（Anthropic 10 月年化营收 810 亿美元、METR 测算能力增速 1.9 倍、长程强化学习受限于 HBM 与上下文带宽），将其作为「RSI 加速与存储/现货算力短久期瓶颈」的跟踪框架具备高度参考意义；但信函同时具有极强的重仓辩护属性与 7 月爆仓后的路演色彩…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.92,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "7e288a35f0ef44f153d116a1ddee66e3d57045acc5f3d15b2f36ba4a093d1862",
+      "blog_file": "The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter.md"
     },
     {
       "id": "d0226",
@@ -83,10 +92,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8Bmay%20work%E3%80%81WAM%E4%B8%8Dwork%E2%80%9D%EF%BC%9F%E7%A1%85%E8%B0%B7%E8%81%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5%EF%BD%9C%E7%A1%85%E8%B0%B7101%E5%B9%B4%E5%BA%A6%E7%BA%BF%E4%B8%8B%E5%A4%A7%E4%BC%9A.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "PrismaX 联合创始人兼 CEO Bayley Wang 在硅谷101年度线下大会圆桌（与 Skild AI 预训练研究员 Jiachen Zhu、Amazon FAR 研究员 Haozhi Qi 同台）的一手视频记录。Bayley Wang 从单位经济性指出实时视频生成驱动机器人动作推理的算力成本过高（每 10 秒视频约 20–30 美分，高于直接雇佣人工），并分析商业部署可控技术与学术前沿触觉模态的分化、数据质量与遥操瓶颈",
+      "takeaway": "硅谷101 Alignment 2026圆桌表明，具身智能商业落地的核心约束已由「参数规模不足」转向「推理单位算力成本、优质交互数据获取及供应链可替换性」；以测试时生成全分辨率视频驱动动作的WAM路线在商业经济性与提示可控性上均面临严峻瓶颈，短期行业演进将依托「LLM/VLM高层抽象规划 + 上下文学习/轻量化端侧策略 + 硬件本体收敛」推进，并将于2027年前后迎来触觉增强常规操作能力的公开实证检验",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.85,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93",
+      "blog_file": "“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会.md"
     },
     {
       "id": "d0227",
@@ -97,10 +108,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotics%20Hype%20vs.%20Reality%20_%20YC%20Paper%20Club.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. We’re now in another wave, so for our first Paper Club in Cambridge we…",
+      "takeaway": "本场 YC Paper Club 传递出清晰的工程共识——前沿大模型正从「每步高频推理的直接控制器」退位为「系统编排层」，无论是 RAX 将探索经验编译为静态代码、Waddle Labs 用不确定性量化触发快慢热切换，还是 Tutor Intelligence 让大模型驱动物理仿真并蒸馏出高速策略 TI-0.1，决定商业落地成败的已不再是单点算法展示，而是将通用语义先验压缩进人类节拍、低延迟且可随算力或遥测复利演进的闭环系统",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.84,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "a64913401d33312dafcdaa104ea98299f5ef478729b8186bf164ccb778837638",
+      "blog_file": "Robotics Hype vs. Reality _ YC Paper Club.md"
     },
     {
       "id": "d0234",
@@ -111,10 +124,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "We explore how intermediate policy representations can facilitate generalization by providing guidance on how to perform manipulation tasks. Existing representations such as language, goal images, and trajectory sketches have been…",
+      "takeaway": "将「末端关键位姿像素投影」作为 VLA 策略的显式中间接口，在真机桌面操作中成功将单臂未见任务综合成功率从 RT-2 的 15% 提升至 69%，并证明仅用 3 小时采集标注 750 张静态图像即可替代昂贵的新任务遥操作示范；但该范式的泛化增益严格受限于「已知相机标定+已有底层运动原语」前提，在无标定移动平台、非刚体动态操作与全新技能习得场景下，仍需引入闭环重规划、力触觉反馈与更大样本真机基准来确立工程边界",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.84,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a",
+      "blog_file": "RT-Affordance_ Affordances are Versatile Intermediate Representations for Robot Manipulation.md"
     },
     {
       "id": "d0228",
@@ -125,10 +140,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Investing%20in%20Pangram.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input. Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z…",
+      "takeaway": "基于 a16z 备忘录与本工作台核查，Pangram 凭借「万分之一」级超低误报率与负样本镜像训练壁垒，在 AI 文本检测赛道建立了显著的机构级口碑与多平台分发网络，并借由 5000 万美元 Series A 估值跃升至 2.5 亿美元；但其商业护城河正面临前沿模型文风泛化、未训练改写器（50%–70% 检出率）的持续对抗，以及出版教育场景下「检测分数误用」引发的行业反弹，长期留存将取决于其向图像/视频多模态与企业工作流合规定价的成功延伸",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.82,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "9c3341562f8108ec93862c0be25fde71279b87621cca7bcd0c90caf3366d09f4",
+      "blog_file": "Investing in Pangram.md"
     },
     {
       "id": "d0229",
@@ -139,10 +156,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=AWS%20CEO%20on%20the%20state%20of%20AI%20inference.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+      "takeaway": "本工作台判断，AWS 在 2026 年底展现出的核心护城河已经从单纯的规模领先转向「推理工作负载对本地存量 IT 系统的云端虹吸效应」与「阶梯式基建期权纪律」的双重耦合。短期内，外部芯片销售（Trainium）、第一方模型追赶（Nova）与多方算力保供之间的产能硬约束仍将持续考验其分配艺术；长期而言，决定企业级推理天花板能否如 Garman 所言突破当前不足 1% 瓶颈的关键…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.59,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "cd46a5fea7b43c9a32f101f5c3e03fdee8c5053b0dcf95966090b01140e4a806",
+      "blog_file": "AWS CEO on the state of AI inference.md"
     },
     {
       "id": "d0235",
@@ -153,10 +172,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Jeff%20Pu%20%28GF%20Securities%29%20Apple%20iPhone%2018%20Pro%20%26%20Foldable%20iPhone%20Duo%20Supply%20Chain%20Roundup.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "MacRumors roundup tracking GF Securities analyst Jeff Pu's September 2026 notes on iPhone 18 Pro wait times, production estimate trims for iPhone 18 Pro and the foldable iPhone Duo, and rising 2nm/DRAM/NAND component costs.",
+      "takeaway": "Jeff Pu（GF Securities）系列追踪揭示的真正产业主线在于 AI 数据中心对 2 nm 晶圆与 DRAM/NAND 产能的结构性挤占，正迫使 Apple 通过 WMCM 晶圆级封装降本省空间、春季基础款全面升至 9 GB / 12 GB 内存以维持端侧 AI 门槛，并借助小幅提价（100 美元）与 1,999 美元起的折叠屏 iPhone Duo 上探单机毛利…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.46,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "8c64b3579cf6799ec7dd6611ba7a87ab583717fd750ecc776bcd637c5e3fc9cb",
+      "blog_file": "Jeff Pu (GF Securities) Apple iPhone 18 Pro & Foldable iPhone Duo Supply Chain Roundup.md"
     }
   ],
   "pending_cards": [],
@@ -192,22 +213,52 @@
       "url": "https://github.com/RomanSlack/jev-drone"
     },
     {
-      "sector": "宏观与金融",
-      "source": "Situational Awareness LP（经 MarketWatch 与 SEC 披露交叉核验）",
-      "metric_text": "MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后…",
-      "url": "https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom"
+      "sector": "具身智能",
+      "source": "arXiv (UC Berkeley AUTOLab & Google DeepMind)",
+      "metric_text": "UC Berkeley AUTOLab 与 Google DeepMind 提出的 Robo-DM 以 EBML 自包含容器与 mmap 动态缓存打通了具身数据「云端低成本分发—本地高吞吐训练」的底层工程链路，证明在高压缩率视频编码（最高超 70x 空间缩…",
+      "url": "https://arxiv.org/abs/2505.15558v1"
     },
     {
       "sector": "分布式计算",
       "source": "Signal Cleveland",
-      "metric_text": "On 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public…",
+      "metric_text": "本工作台推断，俄亥俄州批复 2,150 MW 表后离网燃气项目表明，在区域输电网排队与居民电价敏感度双高约束下，超大规模数据中心开发商正将电力基础设施建设从「电网扩容等待」转向「园区自建燃气+储能微网」",
       "url": "https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/"
     },
     {
       "sector": "AI产业与商业",
       "source": "Situational Awareness LP",
-      "metric_text": "解析 Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月…",
+      "metric_text": "本工作台核查认为，Letter 5 的核心投研价值在于汇总了前沿 AI 实验室内部智能体渗透率与算力货币化的真实早期坐标（Anthropic 10 月年化营收 810 亿美元、METR 测算能力增速 1.9 倍、长程强化学习受限于 HBM 与上下文带宽）…",
       "url": "https://firebasestorage.googleapis.com/v0/b/slice-359019.appspot.com/o/pdf%2FJl4Os3c3sIU2Gi9QCpLHjbKG4so1%2FSkJSUcU1QOek--d-VjRja_letter5salp.pdf?alt=media"
+    },
+    {
+      "sector": "具身智能",
+      "source": "arXiv / Google DeepMind & UT Austin",
+      "metric_text": "将「末端关键位姿像素投影」作为 VLA 策略的显式中间接口，在真机桌面操作中成功将单臂未见任务综合成功率从 RT-2 的 15% 提升至 69%，并证明仅用 3 小时采集标注 750 张静态图像即可替代昂贵的新任务遥操作示范",
+      "url": "https://arxiv.org/abs/2411.02704v1"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "Andreessen Horowitz (a16z)",
+      "metric_text": "基于 a16z 备忘录与本工作台核查，Pangram 凭借「万分之一」级超低误报率与负样本镜像训练壁垒，在 AI 文本检测赛道建立了显著的机构级口碑与多平台分发网络，并借由 5000 万美元 Series A 估值跃升至 2.5 亿美元",
+      "url": "https://www.a16z.news/p/investing-in-pangram"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "Andreessen Horowitz (a16z)",
+      "metric_text": "但其商业护城河正面临前沿模型文风泛化、未训练改写器（50%–70% 检出率）的持续对抗，以及出版教育场景下「检测分数误用」引发的行业反弹，长期留存将取决于其向图像/视频多模态与企业工作流合规定价的成功延伸",
+      "url": "https://www.a16z.news/p/investing-in-pangram"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Sources (Alex Heath)",
+      "metric_text": "长期而言，决定企业级推理天花板能否如 Garman 所言突破当前不足 1% 瓶颈的关键…",
+      "url": "https://sources.news/p/aws-ceo-matt-garman-1-trillion"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "MacRumors / GF Securities (Jeff Pu)",
+      "metric_text": "Jeff Pu（GF Securities）系列追踪揭示的真正产业主线在于 AI 数据中心对 2 nm 晶圆与 DRAM/NAND 产能的结构性挤占，正迫使 Apple 通过 WMCM 晶圆级封装降本省空间、春季基础款全面升至 9 GB / 12 GB 内…",
+      "url": "https://www.macrumors.com/guide/jeff-pu/"
     }
   ],
   "sector_increments": {
@@ -281,10 +332,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robo-DM_%20Data%20Management%20For%20Large%20Robot%20Datasets.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Recent results suggest that very large datasets of teleoperated robot demonstrations can be used to train transformer-based models that have the potential to generalize to new scenes, robots, and tasks. However, curating, distribu…",
+        "takeaway": "UC Berkeley AUTOLab 与 Google DeepMind 提出的 Robo-DM 以 EBML 自包含容器与 mmap 动态缓存打通了具身数据「云端低成本分发—本地高吞吐训练」的底层工程链路，证明在高压缩率视频编码（最高超 70x 空间缩减）下下游策略（Octo、ICRT）精度损失可控（验证损失增 2.6%，简单抓放真机 15/15 成功）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.95,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "2aed2f448862ad32f2c2b75ba9949a36942c8df04cdbc883077dac72fa9a97d4",
+        "blog_file": "Robo-DM_ Data Management For Large Robot Datasets.md"
       },
       {
         "id": "d0226",
@@ -295,10 +348,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E2%80%9C%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8Bmay%20work%E3%80%81WAM%E4%B8%8Dwork%E2%80%9D%EF%BC%9F%E7%A1%85%E8%B0%B7%E8%81%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5%EF%BD%9C%E7%A1%85%E8%B0%B7101%E5%B9%B4%E5%BA%A6%E7%BA%BF%E4%B8%8B%E5%A4%A7%E4%BC%9A.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "PrismaX 联合创始人兼 CEO Bayley Wang 在硅谷101年度线下大会圆桌（与 Skild AI 预训练研究员 Jiachen Zhu、Amazon FAR 研究员 Haozhi Qi 同台）的一手视频记录。Bayley Wang 从单位经济性指出实时视频生成驱动机器人动作推理的算力成本过高（每 10 秒视频约 20–30 美分，高于直接雇佣人工），并分析商业部署可控技术与学术前沿触觉模态的分化、数据质量与遥操瓶颈",
+        "takeaway": "硅谷101 Alignment 2026圆桌表明，具身智能商业落地的核心约束已由「参数规模不足」转向「推理单位算力成本、优质交互数据获取及供应链可替换性」；以测试时生成全分辨率视频驱动动作的WAM路线在商业经济性与提示可控性上均面临严峻瓶颈，短期行业演进将依托「LLM/VLM高层抽象规划 + 上下文学习/轻量化端侧策略 + 硬件本体收敛」推进，并将于2027年前后迎来触觉增强常规操作能力的公开实证检验",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.85,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "e55d2bf3a23ddc87608a61b95b36084d48e0006bef80b0787bc513d2f0f5bd93",
+        "blog_file": "“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会.md"
       },
       {
         "id": "d0227",
@@ -309,10 +364,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robotics%20Hype%20vs.%20Reality%20_%20YC%20Paper%20Club.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. We’re now in another wave, so for our first Paper Club in Cambridge we…",
+        "takeaway": "本场 YC Paper Club 传递出清晰的工程共识——前沿大模型正从「每步高频推理的直接控制器」退位为「系统编排层」，无论是 RAX 将探索经验编译为静态代码、Waddle Labs 用不确定性量化触发快慢热切换，还是 Tutor Intelligence 让大模型驱动物理仿真并蒸馏出高速策略 TI-0.1，决定商业落地成败的已不再是单点算法展示，而是将通用语义先验压缩进人类节拍、低延迟且可随算力或遥测复利演进的闭环系统",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.84,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "a64913401d33312dafcdaa104ea98299f5ef478729b8186bf164ccb778837638",
+        "blog_file": "Robotics Hype vs. Reality _ YC Paper Club.md"
       },
       {
         "id": "d0234",
@@ -323,10 +380,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "We explore how intermediate policy representations can facilitate generalization by providing guidance on how to perform manipulation tasks. Existing representations such as language, goal images, and trajectory sketches have been…",
+        "takeaway": "将「末端关键位姿像素投影」作为 VLA 策略的显式中间接口，在真机桌面操作中成功将单臂未见任务综合成功率从 RT-2 的 15% 提升至 69%，并证明仅用 3 小时采集标注 750 张静态图像即可替代昂贵的新任务遥操作示范；但该范式的泛化增益严格受限于「已知相机标定+已有底层运动原语」前提，在无标定移动平台、非刚体动态操作与全新技能习得场景下，仍需引入闭环重规划、力触觉反馈与更大样本真机基准来确立工程边界",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.84,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "f41c842636245810b4a9397f82d1d8f9a4dcaa644bc9cc2e01966c63fc56c18a",
+        "blog_file": "RT-Affordance_ Affordances are Versatile Intermediate Representations for Robot Manipulation.md"
       }
     ],
     "分布式计算": [
@@ -369,10 +428,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Ohio%20approves%20two%20large%20power%20plants%20exclusively%20for%20data%20centers.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "On 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public grid: PowerConneX (EdgeConneX affiliate) 800 MW Ashville Energy Center (Case 26-196-EL-BGN, 41 conditio…",
+        "takeaway": "本工作台推断，俄亥俄州批复 2,150 MW 表后离网燃气项目表明，在区域输电网排队与居民电价敏感度双高约束下，超大规模数据中心开发商正将电力基础设施建设从「电网扩容等待」转向「园区自建燃气+储能微网」；但社区公投否决与州级环保/选址审批权分离所引发的政治和二次许可摩擦，正成为美国中西部算力基建交付周期的新变量",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.93,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb",
+        "blog_file": "Ohio approves two large power plants exclusively for data centers.md"
       },
       {
         "id": "d0229",
@@ -383,10 +444,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=AWS%20CEO%20on%20the%20state%20of%20AI%20inference.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+        "takeaway": "本工作台判断，AWS 在 2026 年底展现出的核心护城河已经从单纯的规模领先转向「推理工作负载对本地存量 IT 系统的云端虹吸效应」与「阶梯式基建期权纪律」的双重耦合。短期内，外部芯片销售（Trainium）、第一方模型追赶（Nova）与多方算力保供之间的产能硬约束仍将持续考验其分配艺术；长期而言，决定企业级推理天花板能否如 Garman 所言突破当前不足 1% 瓶颈的关键…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.59,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "cd46a5fea7b43c9a32f101f5c3e03fdee8c5053b0dcf95966090b01140e4a806",
+        "blog_file": "AWS CEO on the state of AI inference.md"
       }
     ],
     "AI产业与商业": [
@@ -444,10 +507,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=The%205%20Wildest%20AI%20Predictions%20From%20Leopold%20Aschenbrenner%27s%20Letter.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "解析 Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月 30 日 YTD 仍涨 88.5%，成立以来累计 +477.6%），其后向 Citadel 大宗抛售公开市场多头并依托 Anthropic IPO 恢复无杠杆仓位平衡、暂停做空…",
+        "takeaway": "本工作台核查认为，Letter 5 的核心投研价值在于汇总了前沿 AI 实验室内部智能体渗透率与算力货币化的真实早期坐标（Anthropic 10 月年化营收 810 亿美元、METR 测算能力增速 1.9 倍、长程强化学习受限于 HBM 与上下文带宽），将其作为「RSI 加速与存储/现货算力短久期瓶颈」的跟踪框架具备高度参考意义；但信函同时具有极强的重仓辩护属性与 7 月爆仓后的路演色彩…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.92,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "7e288a35f0ef44f153d116a1ddee66e3d57045acc5f3d15b2f36ba4a093d1862",
+        "blog_file": "The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter.md"
       },
       {
         "id": "d0228",
@@ -458,10 +523,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Investing%20in%20Pangram.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input. Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z…",
+        "takeaway": "基于 a16z 备忘录与本工作台核查，Pangram 凭借「万分之一」级超低误报率与负样本镜像训练壁垒，在 AI 文本检测赛道建立了显著的机构级口碑与多平台分发网络，并借由 5000 万美元 Series A 估值跃升至 2.5 亿美元；但其商业护城河正面临前沿模型文风泛化、未训练改写器（50%–70% 检出率）的持续对抗，以及出版教育场景下「检测分数误用」引发的行业反弹，长期留存将取决于其向图像/视频多模态与企业工作流合规定价的成功延伸",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.82,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "9c3341562f8108ec93862c0be25fde71279b87621cca7bcd0c90caf3366d09f4",
+        "blog_file": "Investing in Pangram.md"
       },
       {
         "id": "d0235",
@@ -472,10 +539,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Jeff%20Pu%20%28GF%20Securities%29%20Apple%20iPhone%2018%20Pro%20%26%20Foldable%20iPhone%20Duo%20Supply%20Chain%20Roundup.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "MacRumors roundup tracking GF Securities analyst Jeff Pu's September 2026 notes on iPhone 18 Pro wait times, production estimate trims for iPhone 18 Pro and the foldable iPhone Duo, and rising 2nm/DRAM/NAND component costs.",
+        "takeaway": "Jeff Pu（GF Securities）系列追踪揭示的真正产业主线在于 AI 数据中心对 2 nm 晶圆与 DRAM/NAND 产能的结构性挤占，正迫使 Apple 通过 WMCM 晶圆级封装降本省空间、春季基础款全面升至 9 GB / 12 GB 内存以维持端侧 AI 门槛，并借助小幅提价（100 美元）与 1,999 美元起的折叠屏 iPhone Duo 上探单机毛利…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.46,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "8c64b3579cf6799ec7dd6611ba7a87ab583717fd750ecc776bcd637c5e3fc9cb",
+        "blog_file": "Jeff Pu (GF Securities) Apple iPhone 18 Pro & Foldable iPhone Duo Supply Chain Roundup.md"
       }
     ],
     "宏观与金融": [
@@ -488,10 +557,12 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后去杠杆重组至约 100 亿美元管理规模，截至 9 月 30 日年内仍录得 +88.5% 回报，并重申对 Anthropic 及 2027 年 AI 算力基建的看多押注",
+        "takeaway": "本工作台认为，Situational Awareness LP 第 5 号致投资者信清晰展示了当前顶级 AI 对冲基金的仓位共识与极端风险教训——7 月去杠杆危机印证了高波动赛道中杠杆与流动性错配的致命性，而将 Anthropic 内部算力消耗的快速增长、高带宽内存/大容量 NAND 紧缺与「2027 年 AI 实验室营收迈向万亿美元、传统企业护城河全面贬值」画上等号，则包含明显的模型外推跳跃与持仓利益偏差…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.93,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "ed49024071a139f7cfe67f7bea711f73c7752da5b29e06c69b70d9418cac9540",
+        "blog_file": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for.md"
       }
     ]
   },

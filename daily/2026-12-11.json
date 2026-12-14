@@ -15,7 +15,8 @@
     "recommended_sources": 6,
     "open_questions": 246,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "radar_updates": 9
   },
   "direct_signals": [
     {
@@ -41,13 +42,15 @@
       "sector": "AI应用与开发工具",
       "title": "Uncovering Hidden Giants in the Industrial Stack",
       "source": "Andreessen Horowitz (a16z)",
-      "origin_url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "origin_url": "https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/",
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "据 a16z 团队（David Haber、Fabrizio Serafini、Julian Marx）判断，连续流程制造软件栈已被 Emerson、ABB、Honeywell、AVEVA/Schneider Electric 等「隐形巨头」通过长期并购高度锁定且具备极高转换成本，但巨头间互不兼容的跨厂商割据状态与稳态监控定位…",
+      "takeaway": "AI 代理以跨厂商集成与开环可审计推理接管连续制造推理层，绕开高迁移壁垒控制层，切入巨头生态缝隙",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.94
+      "triage_score": 0.94,
+      "item_id": "cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97",
+      "blog_file": "Uncovering Hidden Giants in the Industrial Stack.md"
     },
     {
       "id": "d0257",
@@ -59,9 +62,11 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20World%20Mechanics.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "（源自 a16z 投资团队并经本工作台结构化核查）随着物理 AI 从演示阶段迈向高安全责任场景，单纯依靠端到端预测准确率与黑盒仿真无法排除虚假视觉关联带来的部署风险，内部表征可解释性正从学术研究转向物理模型研发与采购审计的基础设施层；不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证",
+      "takeaway": "物理 AI 的规模化落地瓶颈正从行为黑盒测试转向内部机理可解释性，白盒归因是验证世界模型真实泛化边界的必要前提",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.9
+      "triage_score": 0.9,
+      "item_id": "0620c47da20f85f61f634c87731dd8c1b1029c507dac9682b9e1f4cb37b88ef9",
+      "blog_file": "Investing in World Mechanics.md"
     },
     {
       "id": "d0260",
@@ -75,7 +80,9 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "item_id": "186b5a35d0d59ea17e2440d0263f11572ded78ad90c2aed244bd666bc69b1e17",
+      "blog_file": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing).md"
     },
     {
       "id": "d0261",
@@ -89,7 +96,9 @@
       "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
       "takeaway": "膳食胆固醇已失去作为普通人群心血管风险核心驱动因子的实证支撑，营养干预的主靶点应明确锁定为彻底剔除工业反式脂肪、控制饱和脂肪供能比例以及压低精制碳水化合物。在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "item_id": "c4f08403adc03a22bca503247562a1defc57f7c090022cca2a3bd2ee0cfed5ce",
+      "blog_file": "Egg Experiment Reveals Eating Eggs Lowers LDL Cholesterol!.md"
     },
     {
       "id": "d0262",
@@ -103,7 +112,9 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容量扩展（如 ResNet-50 节省 63% 数据）与高价值复杂动作（变道/转弯）的定向采集；另一方面…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.87
+      "triage_score": 0.87,
+      "item_id": "ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34",
+      "blog_file": "Data Scaling Laws for End-to-End Autonomous Driving.md"
     },
     {
       "id": "d0263",
@@ -117,7 +128,9 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级 LoRA/TTT 微调更具交互效率与物理表征保真度，但其 18.09 秒单轨迹适应延迟与随机动作探测前置条件决定了该路径目前更适合低频高层规划推演，距离工业高频闭环控制仍有工程距离",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.82,
+      "item_id": "c747f26053ff694fcd3d53d78a77edd189da0310b7d52ccf7c0de9daac0fc6e3",
+      "blog_file": "T2-z_ Test-Time Optimization of Environment Latents for Robotic World Models.md"
     },
     {
       "id": "d0264",
@@ -131,7 +144,9 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.81,
+      "item_id": "629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978",
+      "blog_file": "DC-Bench_ Does Agent Memory Keep What Decisions Depend On_.md"
     },
     {
       "id": "d0258",
@@ -145,7 +160,9 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.67
+      "triage_score": 0.67,
+      "item_id": "d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08",
+      "blog_file": "Instinct’s Noah Shinn on releasing an app and partnering with Google.md"
     },
     {
       "id": "d0265",
@@ -159,7 +176,9 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5 GB x 6 die）非对称内存，本质上是用最低边际 BOM 增量（+1 GB）守住 iOS 27 基础端侧 Apple Intelligence 的体验底线…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.65
+      "triage_score": 0.65,
+      "item_id": "195688e505120d222e403be8586f9cc5da058a7ed815fad3f8026c384cecf046",
+      "blog_file": "Apple's iPhone 18 and iPhone 18e tipped to share A20 chip and 9 GB of RAM.md"
     }
   ],
   "pending_cards": [],
@@ -177,12 +196,6 @@
       "url": "https://www.valkai.com/"
     },
     {
-      "sector": "具身智能",
-      "source": "The a16z Show (a16z Podcast)",
-      "metric_text": "不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证",
-      "url": "https://www.a16z.news/p/investing-in-world-mechanics"
-    },
-    {
       "sector": "宏观与金融",
       "source": "Bending Spoons Investor Relations",
       "metric_text": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消…",
@@ -196,25 +209,25 @@
     },
     {
       "sector": "Longevity",
-      "source": "The People's Pharmacy",
+      "source": "AJCN (Carter et al.) · Nick Norwitz (N=1)",
       "metric_text": "在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）",
-      "url": "https://www.peoplespharmacy.com/articles/egg-experiment-med-student-eats-720-eggs-in-30-days-and-lowers-ldl-cholesterol"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40339906/"
     },
     {
       "sector": "AI训练与数据",
-      "source": "NVIDIA",
+      "source": "NVIDIA Research",
       "metric_text": "本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容…",
       "url": "https://research.nvidia.com/publication/2025-06_data-scaling-laws-end-end-autonomous-driving"
     },
     {
       "sector": "具身智能",
-      "source": "Yunfan Jiang",
+      "source": "arXiv",
       "metric_text": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级…",
       "url": "https://arxiv.org/abs/2610.22364v1"
     },
     {
       "sector": "AI训练与数据",
-      "source": "Roei Herzig",
+      "source": "arXiv",
       "metric_text": "（本工作台研判）DC-Bench…",
       "url": "https://arxiv.org/abs/2612.01503v1"
     },
@@ -232,9 +245,9 @@
     },
     {
       "sector": "分布式计算",
-      "source": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
+      "source": "Ming-Chi Kuo (郭明錤) · 定焦数码",
       "metric_text": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5…",
-      "url": "https://macdailynews.com/2026/12/01/apples-iphone-18-and-iphone-18e-tipped-to-share-a20-chip-and-9-gb-of-ram/"
+      "url": "https://x.com/mingchikuo/status/2070545159620809003"
     }
   ],
   "sector_increments": {
@@ -249,9 +262,11 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20World%20Mechanics.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "（源自 a16z 投资团队并经本工作台结构化核查）随着物理 AI 从演示阶段迈向高安全责任场景，单纯依靠端到端预测准确率与黑盒仿真无法排除虚假视觉关联带来的部署风险，内部表征可解释性正从学术研究转向物理模型研发与采购审计的基础设施层；不过 World Mechanics 当前仍处于 3000 万美元 Pre-Seed 研究孵化期，其 BSF 分解（R² ≈ 0.646）到跨模态闭环训练改善的工程普适性仍需后续规模化真机与临床验证",
+        "takeaway": "物理 AI 的规模化落地瓶颈正从行为黑盒测试转向内部机理可解释性，白盒归因是验证世界模型真实泛化边界的必要前提",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.9
+        "triage_score": 0.9,
+        "item_id": "0620c47da20f85f61f634c87731dd8c1b1029c507dac9682b9e1f4cb37b88ef9",
+        "blog_file": "Investing in World Mechanics.md"
       },
       {
         "id": "d0263",
@@ -265,7 +280,9 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级 LoRA/TTT 微调更具交互效率与物理表征保真度，但其 18.09 秒单轨迹适应延迟与随机动作探测前置条件决定了该路径目前更适合低频高层规划推演，距离工业高频闭环控制仍有工程距离",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "item_id": "c747f26053ff694fcd3d53d78a77edd189da0310b7d52ccf7c0de9daac0fc6e3",
+        "blog_file": "T2-z_ Test-Time Optimization of Environment Latents for Robotic World Models.md"
       }
     ],
     "AI应用与开发工具": [
@@ -275,13 +292,15 @@
         "sector": "AI应用与开发工具",
         "title": "Uncovering Hidden Giants in the Industrial Stack",
         "source": "Andreessen Horowitz (a16z)",
-        "origin_url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+        "origin_url": "https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/",
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "据 a16z 团队（David Haber、Fabrizio Serafini、Julian Marx）判断，连续流程制造软件栈已被 Emerson、ABB、Honeywell、AVEVA/Schneider Electric 等「隐形巨头」通过长期并购高度锁定且具备极高转换成本，但巨头间互不兼容的跨厂商割据状态与稳态监控定位…",
+        "takeaway": "AI 代理以跨厂商集成与开环可审计推理接管连续制造推理层，绕开高迁移壁垒控制层，切入巨头生态缝隙",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.94
+        "triage_score": 0.94,
+        "item_id": "cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97",
+        "blog_file": "Uncovering Hidden Giants in the Industrial Stack.md"
       }
     ],
     "分布式计算": [
@@ -297,7 +316,9 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5 GB x 6 die）非对称内存，本质上是用最低边际 BOM 增量（+1 GB）守住 iOS 27 基础端侧 Apple Intelligence 的体验底线…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.65
+        "triage_score": 0.65,
+        "item_id": "195688e505120d222e403be8586f9cc5da058a7ed815fad3f8026c384cecf046",
+        "blog_file": "Apple's iPhone 18 and iPhone 18e tipped to share A20 chip and 9 GB of RAM.md"
       }
     ],
     "AI训练与数据": [
@@ -313,7 +334,9 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "本工作台核查确认，该论文通过工业级 8,192 小时实测首次量化了纯模仿学习端到端自动驾驶的双重边界——一方面，开环预测精度严格遵循幂律缩放，但突破 8,192 小时后每提升 5% FDE 需额外付出约 273,000 小时数据的指数级成本，必须配合模型容量扩展（如 ResNet-50 节省 63% 数据）与高价值复杂动作（变道/转弯）的定向采集；另一方面…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.87
+        "triage_score": 0.87,
+        "item_id": "ef6619f9c44c5405904d9ced6513f3a7732679ac96fefad6dad06197e3a26a34",
+        "blog_file": "Data Scaling Laws for End-to-End Autonomous Driving.md"
       },
       {
         "id": "d0264",
@@ -327,7 +350,9 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
+        "triage_score": 0.81,
+        "item_id": "629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978",
+        "blog_file": "DC-Bench_ Does Agent Memory Keep What Decisions Depend On_.md"
       }
     ],
     "AI产业与商业": [
@@ -343,7 +368,9 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.67
+        "triage_score": 0.67,
+        "item_id": "d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08",
+        "blog_file": "Instinct’s Noah Shinn on releasing an app and partnering with Google.md"
       }
     ],
     "宏观与金融": [
@@ -359,7 +386,9 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "item_id": "186b5a35d0d59ea17e2440d0263f11572ded78ad90c2aed244bd666bc69b1e17",
+        "blog_file": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing).md"
       }
     ],
     "AI医药": [
@@ -392,7 +421,9 @@
         "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
         "takeaway": "膳食胆固醇已失去作为普通人群心血管风险核心驱动因子的实证支撑，营养干预的主靶点应明确锁定为彻底剔除工业反式脂肪、控制饱和脂肪供能比例以及压低精制碳水化合物。在低饱和脂肪（约 6% 供能）与无工业反式脂肪的膳食框架下，每日摄入 1–2 枚鸡蛋对总 LDL-C 与长期冠心病风险呈中性至保护性效应（涵盖 ApoE4 遗传易感携带者）",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "item_id": "c4f08403adc03a22bca503247562a1defc57f7c090022cca2a3bd2ee0cfed5ce",
+        "blog_file": "Egg Experiment Reveals Eating Eggs Lowers LDL Cholesterol!.md"
       }
     ]
   },

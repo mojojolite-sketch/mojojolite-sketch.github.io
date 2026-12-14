@@ -15,7 +15,8 @@
     "casualties_30d": 1,
     "casualties_total": 7,
     "direct_updates": 17,
-    "total_updates": 26
+    "total_updates": 26,
+    "radar_updates": 9
   },
   "top_signals": [
     {
@@ -27,10 +28,12 @@
       "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Airship%20AI%20Holdings%2C%20Inc.%20Form%208-K%20%28Q3%202026%20Financial%20Results%29.md",
       "has_blog": true,
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-      "takeaway": "Form 8-K (Item 2.02) furnishing Airship AI's Q3 2026 financial results press release for the period ended September 30, 2026 ($6.23M revenue, 56.2% gross margin, $28.3M firm-fixed-price backlog).",
+      "takeaway": "本工作台推断，在「视频与传感器分析」赛道从后端监控向 Physical AI 多模态感知演进的过程中，Airship AI 这份 Q3 Form 8-K 验证了一种“存量视频传感器叠加 Agentic 软件层”的轻资产替代切口——不强求客户更换既有前端相机（规避基础设施资本开支阻力），依托 56.2% 毛利率与转正的经营现金流（9M26 +\\$963K）稳住现金流安全垫…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 1.0,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "dc20c13a7c8069e4a81fcdcc527ade35c6adce4558302f6cf758f004f4039414",
+      "blog_file": "Airship AI Holdings, Inc. Form 8-K (Q3 2026 Financial Results).md"
     },
     {
       "id": "d0221",
@@ -41,10 +44,12 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Closing%20of%20%242.5B%201.00%25%20Convertible%20Senior%20Notes%29.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "SEC Form 8-K reporting the closing of Akamai's private offering of $2.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2028 and 2031 (including full initial purchasers' option), to fund debt maturities an…",
+      "takeaway": "Akamai 2026-11-12 Form 8-K 确认 25 亿美元（含全额 3 亿美元绿鞋）1.00% 可转债顺利交割、扣除 2.844 亿美元净对冲成本后落袋 21.753 亿美元流动性，实质是以约 4.7% 含对冲等效年化资金成本置换掉了 2027 年 11.5 亿美元到期债与 CIS 内存/服务器重资产开支的燃眉之急…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.99,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "cb173a3693b8ec1a22f4212c2ed3d7874796878d7b0458316da45ca873647ba0",
+      "blog_file": "Akamai Technologies, Inc. Form 8-K (Closing of $2.5B 1.00% Convertible Senior Notes).md"
     },
     {
       "id": "d0222",
@@ -55,10 +60,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "SEC Form 8-K disclosing Project Plans 2 and 3 under a Master Services Agreement with Anthropic, PBC to supply dedicated cloud computing capacity and managed support services valued at approximately $11.6 billion over a seven-year …",
+      "takeaway": "这份 2026-09-24 Form 8-K（0001193125-26-401048）证明 Akamai 与 Anthropic 的 \\$11.6B 合作在法律风控层面设计得高度偏向卖方资本纪律——认股权证强制 \\$111.33/股现金行权且把后 3% 股权锁死在“每新增 \\$3B 扩单至 \\$20B”里程碑上，而 Jabil \\$1.7B 内存采用“Akamai 先付现金 + 寄售受托（bailee）”物权隔离避开了代工厂信用风险…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.95,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "18a225b93d4b5f585a20114e68895b91c851726ba253da6274318a39cfc9b20d",
+      "blog_file": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans).md"
     },
     {
       "id": "d0216",
@@ -69,10 +76,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Inside%20The%20Startup%20Connecting%20Bluetooth%20To%20Space.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a te…",
+      "takeaway": "Hubble Network 的商业价值在于用 Life360/Samsara 地面 100M+ 网关网络先行跑通 \\$10M 级资产追踪营收，再以“2027 年 4 dBm MuSat XL 相控阵卫星”接力补齐全球 85% 无蜂窝盲区，使其能在不改终端硬件的前提下将单点追踪 BOM 压低至 \\$0.50 美元以下；但当前 \\$1.6B 估值（隐含约 160x 静态 PS）已充分透支 2027 年 MuSat XL 发射与 60 颗星座顺利成网预期…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.93,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213",
+      "blog_file": "Inside The Startup Connecting Bluetooth To Space.md"
     },
     {
       "id": "d0217",
@@ -83,10 +92,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Building%20Rockets%20to%20Industrialize%20Space.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured $3.8B in launch reservations. The founders met studying aerospace engineering in Germany…",
+      "takeaway": "RATLOG（YC F26）拿到了欧洲商业航天与主权机构（SPRIND）对抗发射供给集中度的真实需求信号——4 人团队仅凭不足 \\$30K 的首台点火即吸引 8 家客户给出 \\$3.8B 远期有条件预订，从需求侧面印证了赛道 T4 关于“轨道星座与未来太空算力产能仍受入轨发射排期卡脖子”的判断；但工程与商业兑现均处于极早期（TRL 低位）：取消涡轮泵在 20 吨级可复用重型火箭上的比冲与结构质量代价尚未公开实测…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80",
+      "blog_file": "Building Rockets to Industrialize Space.md"
     },
     {
       "id": "d0223",
@@ -97,10 +108,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=VABAR_%20A%20Variational%20Automation%20Benchmark%20for%20Agentic%20Robotics.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Open-source benchmark built on Newton and Isaac Lab-Arena (UC Berkeley, Siemens, NVIDIA) evaluating Variational Automation across six industrial/medical manipulation task classes (tool sorting, tool hanging, gear meshing, syringe …",
+      "takeaway": "UC Berkeley、Siemens 与 NVIDIA 联合发布的 VABAR 用一组干净的对照实验证明：工业变体自动化的瓶颈已分叉为两层——没有领域支架和技能原语的纯通用编码代理在工业装配几乎全面归零（10/12 条件 0.0%），但即便配齐 33 项开源技能并接入 Newton 多物理场仿真，自主建图代理与人类参考图之间仍隔着一倍以上的落差（如 Syringe Packing L2 12.1% 对 63.0%）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.85,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5",
+      "blog_file": "VABAR_ A Variational Automation Benchmark for Agentic Robotics.md"
     },
     {
       "id": "d0218",
@@ -111,10 +124,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+      "takeaway": "本工作台推断，Alfred Lin 这场专访真正需要重点定价的信号在于顶级风投「双极化」的彻底摊牌：一方面，Sequoia 不惜打破“只投一家基础模型”的传统纪律，在 \\$380B 至 \\$1.5T 估值区间逆势重仓补齐 Anthropic 敞口（承认为错过早期重仓买单），本质上是把前沿闭源模型视作新一代底层操作系统的“反周期入场券”；另一方面，Sequoia 主动砍掉 Scouts 与冗余团队退回 7 名 GP 的高浓度结构…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.7,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0",
+      "blog_file": "Sequoia’s Alfred Lin on the possibility of $30 trillion companies.md"
     },
     {
       "id": "d0225",
@@ -125,10 +140,12 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "2026-12-03，Sequoia Capital 合伙人 Shaun Maguire 在 X 发文批评科技界处理近期后量子密码学（PQC）与 AI 风险披露的方式，指出负责任披露与推动加密标准加速升级值得肯定，但模糊表态引发市场恐慌（比特币一度下跌逾 15% 至约 5.1 万美元）损害公众对 AI 的信任",
+      "takeaway": "2026 年 12 月初加密市场由「PQC 联合声明与高管模糊简报」触发的 15%+ 急跌，本质上是一次信息披露失范引爆的情绪与流动性踩踏，目前在已披露的一手文件（Anthropic 九巨头联合声明、BNB Chain BEP-713 技术方案与 Michael Saylor 澄清帖）中均无任何针对椭圆曲线或哈希原语的实测破译证据；但 Saylor 在 48 小时内被迫撤回「丢失币退出流通」表态恰恰证明…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.61,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980",
+      "blog_file": "'No need to panic'_ CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles.md"
     },
     {
       "id": "d0219",
@@ -139,10 +156,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
+      "takeaway": "本工作台推断，Tobi Lütke 评价 Mark Zuckerberg 的切片背后真正值得跟踪的投资信号不在名人赞誉，而在「创始人治权对 AI 时代资产定价的重构」与「开源/代理生态的双重利益张力」：第一，面对技术范式半年一变的节奏，Zuckerberg（Meta）、Huang（NVIDIA）与 Lütke（Shopify）这类保有“Founder Slot”道德权威的领导者能够直接重写考核规则（Reflexive AI）或推翻既定研发路线（Llama …",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.6,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02",
+      "blog_file": "Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”.md"
     }
   ],
   "pending_cards": [],
@@ -216,37 +235,61 @@
     {
       "sector": "视频与传感器分析",
       "source": "Airship AI Holdings, Inc. (NASDAQ: AISP · SEC Form 8-K)",
-      "metric_text": "Form 8-K (Item 2.02) furnishing Airship AI's Q3 2026 financial results press release for the period ended September 30, 2026…",
+      "metric_text": "本工作台推断，在「视频与传感器分析」赛道从后端监控向 Physical AI 多模态感知演进的过程中，Airship AI 这份 Q3 Form 8-K 验证了一种“存量视频传感器叠加 Agentic 软件层”的轻资产替代切口——不强求客户更换既有前端相机…",
       "url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426009547/airsp_8k.htm"
     },
     {
       "sector": "宏观与金融",
       "source": "Akamai Technologies, Inc. (SEC Form 8-K · 2026-11-12)",
-      "metric_text": "SEC Form 8-K reporting the closing of Akamai's private offering of $2.5 billion aggregate principal amount of 1.00% Convertible…",
+      "metric_text": "Akamai 2026-11-12 Form 8-K 确认 25 亿美元（含全额 3 亿美元绿鞋）1.00% 可转债顺利交割、扣除 2.844 亿美元净对冲成本后落袋 21.753 亿美元流动性，实质是以约 4.7% 含对冲等效年化资金成本置换掉了…",
       "url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm"
     },
     {
       "sector": "分布式计算",
       "source": "Akamai Technologies, Inc. (SEC Form 8-K)",
-      "metric_text": "SEC Form 8-K disclosing Project Plans 2 and 3 under a Master Services Agreement with Anthropic, PBC to supply dedicated cloud…",
+      "metric_text": "这份 2026-09-24 Form 8-K（0001193125-26-401048）证明 Akamai 与 Anthropic 的 \\$11.6B 合作在法律风控层面设计得高度偏向卖方资本纪律——认股权证强制 \\$111.33/股现金行权且把后 3%…",
       "url": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm"
     },
     {
       "sector": "分布式计算",
       "source": "Y Combinator (Built to a Billion) · Hubble Network 官方披露",
-      "metric_text": "But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away…",
+      "metric_text": "Hubble Network 的商业价值在于用 Life360/Samsara 地面 100M+ 网关网络先行跑通 \\$10M 级资产追踪营收，再以“2027 年 4 dBm MuSat XL 相控阵卫星”接力补齐全球 85% 无蜂窝盲区，使其能在不改终端…",
+      "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "Y Combinator (Built to a Billion) · Hubble Network 官方披露",
+      "metric_text": "但当前 \\$1.6B 估值（隐含约 160x 静态 PS）已充分透支 2027 年 MuSat XL 发射与 60 颗星座顺利成网预期…",
       "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4"
     },
     {
       "sector": "分布式计算",
       "source": "Y Combinator (Shorts) · RATLOG 官方披露",
-      "metric_text": "During the batch, they secured $3.8B in launch reservations.",
+      "metric_text": "RATLOG（YC F26）拿到了欧洲商业航天与主权机构（SPRIND）对抗发射供给集中度的真实需求信号——4 人团队仅凭不足 \\$30K 的首台点火即吸引 8 家客户给出 \\$3.8B 远期有条件预订，从需求侧面印证了赛道 T4 关于“轨道星座与未来太空…",
       "url": "https://www.youtube.com/shorts/FZcj_5EorEU"
+    },
+    {
+      "sector": "具身智能",
+      "source": "UC Berkeley · Siemens · NVIDIA (arXiv:2611.06881)",
+      "metric_text": "UC Berkeley、Siemens 与 NVIDIA 联合发布的 VABAR 用一组干净的对照实验证明：工业变体自动化的瓶颈已分叉为两层——没有领域支架和技能原语的纯通用编码代理在工业装配几乎全面归零（10/12 条件 0.0%），但即便配齐 33 项…",
+      "url": "https://arxiv.org/abs/2611.06881"
+    },
+    {
+      "sector": "AI产业与商业",
+      "source": "Sources (Alex Heath)",
+      "metric_text": "本工作台推断，Alfred Lin 这场专访真正需要重点定价的信号在于顶级风投「双极化」的彻底摊牌：一方面，Sequoia 不惜打破“只投一家基础模型”的传统纪律，在 \\$380B 至 \\$1.5T 估值区间逆势重仓补齐 Anthropic 敞口（承认为错…",
+      "url": "https://sources.news/p/sequoia-alfred-lin-ai-investing"
     },
     {
       "sector": "宏观与金融",
       "source": "Shaun Maguire (@shaunmmaguire) · Michael Saylor (@saylor) · BNB Chain · Anthropic PQC Joint Statement",
-      "metric_text": "2026-12-03，Sequoia Capital 合伙人 Shaun Maguire 在 X 发文批评科技界处理近期后量子密码学（PQC）与 AI 风险披露的方式，指出负责任披露与推动加密标准加速升级值得肯定，但模糊表态引发市场恐慌（比特币一度下跌逾…",
+      "metric_text": "2026 年 12 月初加密市场由「PQC 联合声明与高管模糊简报」触发的 15%+ 急跌，本质上是一次信息披露失范引爆的情绪与流动性踩踏，目前在已披露的一手文件（Anthropic 九巨头联合声明、BNB Chain BEP-713 技术方案与…",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Shaun Maguire (@shaunmmaguire) · Michael Saylor (@saylor) · BNB Chain · Anthropic PQC Joint Statement",
+      "metric_text": "但 Saylor 在 48 小时内被迫撤回「丢失币退出流通」表态恰恰证明…",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
     }
   ],
@@ -351,10 +394,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=VABAR_%20A%20Variational%20Automation%20Benchmark%20for%20Agentic%20Robotics.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Open-source benchmark built on Newton and Isaac Lab-Arena (UC Berkeley, Siemens, NVIDIA) evaluating Variational Automation across six industrial/medical manipulation task classes (tool sorting, tool hanging, gear meshing, syringe …",
+        "takeaway": "UC Berkeley、Siemens 与 NVIDIA 联合发布的 VABAR 用一组干净的对照实验证明：工业变体自动化的瓶颈已分叉为两层——没有领域支架和技能原语的纯通用编码代理在工业装配几乎全面归零（10/12 条件 0.0%），但即便配齐 33 项开源技能并接入 Newton 多物理场仿真，自主建图代理与人类参考图之间仍隔着一倍以上的落差（如 Syringe Packing L2 12.1% 对 63.0%）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.85,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5",
+        "blog_file": "VABAR_ A Variational Automation Benchmark for Agentic Robotics.md"
       }
     ],
     "AI应用与开发工具": [
@@ -459,10 +504,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "SEC Form 8-K disclosing Project Plans 2 and 3 under a Master Services Agreement with Anthropic, PBC to supply dedicated cloud computing capacity and managed support services valued at approximately $11.6 billion over a seven-year …",
+        "takeaway": "这份 2026-09-24 Form 8-K（0001193125-26-401048）证明 Akamai 与 Anthropic 的 \\$11.6B 合作在法律风控层面设计得高度偏向卖方资本纪律——认股权证强制 \\$111.33/股现金行权且把后 3% 股权锁死在“每新增 \\$3B 扩单至 \\$20B”里程碑上，而 Jabil \\$1.7B 内存采用“Akamai 先付现金 + 寄售受托（bailee）”物权隔离避开了代工厂信用风险…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.95,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "18a225b93d4b5f585a20114e68895b91c851726ba253da6274318a39cfc9b20d",
+        "blog_file": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans).md"
       },
       {
         "id": "d0216",
@@ -473,10 +520,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Inside%20The%20Startup%20Connecting%20Bluetooth%20To%20Space.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a te…",
+        "takeaway": "Hubble Network 的商业价值在于用 Life360/Samsara 地面 100M+ 网关网络先行跑通 \\$10M 级资产追踪营收，再以“2027 年 4 dBm MuSat XL 相控阵卫星”接力补齐全球 85% 无蜂窝盲区，使其能在不改终端硬件的前提下将单点追踪 BOM 压低至 \\$0.50 美元以下；但当前 \\$1.6B 估值（隐含约 160x 静态 PS）已充分透支 2027 年 MuSat XL 发射与 60 颗星座顺利成网预期…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.93,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213",
+        "blog_file": "Inside The Startup Connecting Bluetooth To Space.md"
       },
       {
         "id": "d0217",
@@ -487,10 +536,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Building%20Rockets%20to%20Industrialize%20Space.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured $3.8B in launch reservations. The founders met studying aerospace engineering in Germany…",
+        "takeaway": "RATLOG（YC F26）拿到了欧洲商业航天与主权机构（SPRIND）对抗发射供给集中度的真实需求信号——4 人团队仅凭不足 \\$30K 的首台点火即吸引 8 家客户给出 \\$3.8B 远期有条件预订，从需求侧面印证了赛道 T4 关于“轨道星座与未来太空算力产能仍受入轨发射排期卡脖子”的判断；但工程与商业兑现均处于极早期（TRL 低位）：取消涡轮泵在 20 吨级可复用重型火箭上的比冲与结构质量代价尚未公开实测…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "2d74292bcb388d1d4c751f075b932d8dfdf21dd185b47a36498a3580a5f64b80",
+        "blog_file": "Building Rockets to Industrialize Space.md"
       }
     ],
     "AI产业与商业": [
@@ -548,10 +599,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+        "takeaway": "本工作台推断，Alfred Lin 这场专访真正需要重点定价的信号在于顶级风投「双极化」的彻底摊牌：一方面，Sequoia 不惜打破“只投一家基础模型”的传统纪律，在 \\$380B 至 \\$1.5T 估值区间逆势重仓补齐 Anthropic 敞口（承认为错过早期重仓买单），本质上是把前沿闭源模型视作新一代底层操作系统的“反周期入场券”；另一方面，Sequoia 主动砍掉 Scouts 与冗余团队退回 7 名 GP 的高浓度结构…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.7,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "7f787f56718de616a6a452086b0ef70b9cd602f7490077d5061c571dcce8ade0",
+        "blog_file": "Sequoia’s Alfred Lin on the possibility of $30 trillion companies.md"
       },
       {
         "id": "d0219",
@@ -562,10 +615,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
+        "takeaway": "本工作台推断，Tobi Lütke 评价 Mark Zuckerberg 的切片背后真正值得跟踪的投资信号不在名人赞誉，而在「创始人治权对 AI 时代资产定价的重构」与「开源/代理生态的双重利益张力」：第一，面对技术范式半年一变的节奏，Zuckerberg（Meta）、Huang（NVIDIA）与 Lütke（Shopify）这类保有“Founder Slot”道德权威的领导者能够直接重写考核规则（Reflexive AI）或推翻既定研发路线（Llama …",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.6,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02",
+        "blog_file": "Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”.md"
       }
     ],
     "宏观与金融": [
@@ -578,10 +633,12 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Closing%20of%20%242.5B%201.00%25%20Convertible%20Senior%20Notes%29.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "SEC Form 8-K reporting the closing of Akamai's private offering of $2.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2028 and 2031 (including full initial purchasers' option), to fund debt maturities an…",
+        "takeaway": "Akamai 2026-11-12 Form 8-K 确认 25 亿美元（含全额 3 亿美元绿鞋）1.00% 可转债顺利交割、扣除 2.844 亿美元净对冲成本后落袋 21.753 亿美元流动性，实质是以约 4.7% 含对冲等效年化资金成本置换掉了 2027 年 11.5 亿美元到期债与 CIS 内存/服务器重资产开支的燃眉之急…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.99,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "cb173a3693b8ec1a22f4212c2ed3d7874796878d7b0458316da45ca873647ba0",
+        "blog_file": "Akamai Technologies, Inc. Form 8-K (Closing of $2.5B 1.00% Convertible Senior Notes).md"
       },
       {
         "id": "d0225",
@@ -592,10 +649,12 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "2026-12-03，Sequoia Capital 合伙人 Shaun Maguire 在 X 发文批评科技界处理近期后量子密码学（PQC）与 AI 风险披露的方式，指出负责任披露与推动加密标准加速升级值得肯定，但模糊表态引发市场恐慌（比特币一度下跌逾 15% 至约 5.1 万美元）损害公众对 AI 的信任",
+        "takeaway": "2026 年 12 月初加密市场由「PQC 联合声明与高管模糊简报」触发的 15%+ 急跌，本质上是一次信息披露失范引爆的情绪与流动性踩踏，目前在已披露的一手文件（Anthropic 九巨头联合声明、BNB Chain BEP-713 技术方案与 Michael Saylor 澄清帖）中均无任何针对椭圆曲线或哈希原语的实测破译证据；但 Saylor 在 48 小时内被迫撤回「丢失币退出流通」表态恰恰证明…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.61,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980",
+        "blog_file": "'No need to panic'_ CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles.md"
       }
     ],
     "视频与传感器分析": [
@@ -608,10 +667,12 @@
         "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Airship%20AI%20Holdings%2C%20Inc.%20Form%208-K%20%28Q3%202026%20Financial%20Results%29.md",
         "has_blog": true,
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-        "takeaway": "Form 8-K (Item 2.02) furnishing Airship AI's Q3 2026 financial results press release for the period ended September 30, 2026 ($6.23M revenue, 56.2% gross margin, $28.3M firm-fixed-price backlog).",
+        "takeaway": "本工作台推断，在「视频与传感器分析」赛道从后端监控向 Physical AI 多模态感知演进的过程中，Airship AI 这份 Q3 Form 8-K 验证了一种“存量视频传感器叠加 Agentic 软件层”的轻资产替代切口——不强求客户更换既有前端相机（规避基础设施资本开支阻力），依托 56.2% 毛利率与转正的经营现金流（9M26 +\\$963K）稳住现金流安全垫…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 1.0,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "dc20c13a7c8069e4a81fcdcc527ade35c6adce4558302f6cf758f004f4039414",
+        "blog_file": "Airship AI Holdings, Inc. Form 8-K (Q3 2026 Financial Results).md"
       }
     ],
     "AI医药": [

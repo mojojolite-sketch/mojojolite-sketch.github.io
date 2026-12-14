@@ -15,7 +15,8 @@
     "recommended_sources": 6,
     "open_questions": 247,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "radar_updates": 9
   },
   "direct_signals": [
     {
@@ -77,7 +78,9 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "LLM 描述符脱离类名后准确率由 59.5% 跌至 15.5%，原方法实为提示词集成，按图像分布选词方成立",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.96
+      "triage_score": 0.96,
+      "item_id": "2eb664b5b25ba16f59beb1f18f64ad4d38dd2a65cd65bdab49a702bcf3cde8a5",
+      "blog_file": "Attributes Should Come from Images, Not Class Names_ Distribution-Conditioned Attribute Selection for Vision-L.md"
     },
     {
       "id": "d0270",
@@ -91,7 +94,9 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "近畿産業以 129.95 亿日元证券兑现全额对冲 124.54 亿日元全東信引当，半年净利仍创新高且浮盈余 486 亿日元",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.93
+      "triage_score": 0.93,
+      "item_id": "f7ef324478c60e59bbdfbe1e05f23a7220083e68d2b477c9afa52da8edf57720",
+      "blog_file": "近畿産業信用組合 2026年9月期中間決算（過去最高益・預貸和3兆円）.md"
     },
     {
       "id": "d0271",
@@ -105,7 +110,9 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "在部分观测移动操作规划上，神经运动规划首次于真实未见场景大幅反超传统规划器（真机 77.5% vs cuRobo 28.8%）",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.92
+      "triage_score": 0.92,
+      "item_id": "56516ec8569ee622c507dca60b5d09bc272b990c1ad7b12e6dda94a096788cc4",
+      "blog_file": "MoMa-NMP_ Scene-Scale Neural Motion Planning for Mobile Manipulators.md"
     },
     {
       "id": "d0272",
@@ -119,7 +126,9 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "本份 8-K 实为 FTC Solar 报表逾期违约后的有限豁免与 214 万美元过桥提款，二期 3,750 万额度被永久削减",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.88,
+      "item_id": "9afe7ff7fea0efef8fd0fe33601de98b29b2c71a0f7c191fd4ae8dfde3185153",
+      "blog_file": "FTC Solar, Inc. (FTCI) (8-K) — 重大合同_订单披露 (2026-12-11).md"
     },
     {
       "id": "d0274",
@@ -133,7 +142,9 @@
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "10 月日本 SPPI 跳升至 4.2% 主因国际海运（+120.4%）与电视广告反弹，高人工成本服务仍温和锁定在 2.7%",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.86
+      "triage_score": 0.86,
+      "item_id": "49ccf3c1a1bd6096bacac4d46086cc7a730643be037bae8e959fe3c7f7cfd913",
+      "blog_file": "Services Producer Price Index (Preliminary Figures for October 2026).md"
     },
     {
       "id": "d0266",
@@ -147,7 +158,9 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "企业级 AI 的瓶颈在组织上下文与权限治理，传统大企业流程现代化需 5 至 10 年",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.82,
+      "item_id": "cd30efc8361f53710d6619051f5adff65f35beb2d6c55718d10159623a973be7",
+      "blog_file": "Databricks CEO Ali Ghodsi_ “AI Kind of Manages Me”.md"
     },
     {
       "id": "d0267",
@@ -161,7 +174,9 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Ollama 的壁垒在于早于流片期协同原厂适配 llama.cpp 与统一内存，16 人团队靠先自动化再招人",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.82,
+      "item_id": "e8625466bc2bcb150d6ddef1e7ba85feb106f560ff27877c447d4363e45afb0b",
+      "blog_file": "Ollama_ How A 16 Person Team Serves 10 Million Developers.md"
     },
     {
       "id": "d0275",
@@ -175,7 +190,9 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Carmack 将反 AI 抵制归因于群体放大与工具排斥；工作台判断工具禁用论站不住脚，但其摄影类比绕开了版权归因与企业 ROI 摩擦",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.68
+      "triage_score": 0.68,
+      "item_id": "4c6e8f23b46df7de4449b503ba45ce3c5b11d9bc57e2a885bbc86ed04470ef45",
+      "blog_file": "John Carmack (@ID_AA_Carmack) post on motivations behind the anti-AI movement.md"
     },
     {
       "id": "d0268",
@@ -189,7 +206,9 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.6
+      "triage_score": 0.6,
+      "item_id": "9f5971a02eb46600d975bf9f92b28b2f64e8f3eb47eb326b8097c9b4936fec6f",
+      "blog_file": "Baseten CEO on why AI agents will go mainstream.md"
     }
   ],
   "pending_cards": [],
@@ -202,21 +221,21 @@
     },
     {
       "sector": "AI训练与数据",
-      "source": "Deepak Pathak",
+      "source": "CMU · arXiv:2607.18695",
       "metric_text": "LLM 描述符脱离类名后准确率由 59.5% 跌至 15.5%，原方法实为提示词集成，按图像分布选词方成立",
       "url": "https://arxiv.org/abs/2607.18695v2"
     },
     {
       "sector": "具身智能",
-      "source": "Deepak Pathak",
+      "source": "arXiv:2611.29913 · CMU (MoMa-NMP)",
       "metric_text": "在部分观测移动操作规划上，神经运动规划首次于真实未见场景大幅反超传统规划器（真机 77.5% vs cuRobo 28.8%）",
       "url": "https://arxiv.org/abs/2611.29913v1"
     },
     {
       "sector": "宏观与金融",
-      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+      "source": "FTC Solar, Inc.",
       "metric_text": "本份 8-K 实为 FTC Solar 报表逾期违约后的有限豁免与 214 万美元过桥提款，二期 3,750 万额度被永久削减",
-      "url": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-20261207.htm"
     },
     {
       "sector": "宏观与金融",
@@ -228,7 +247,7 @@
       "sector": "AI应用与开发工具",
       "source": "Sources (Alex Heath)",
       "metric_text": "智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险",
-      "url": "https://www.youtube.com/shorts/OqkdcoOfSJg"
+      "url": "https://sources.news/p/basetens-ceo-every-company-own-ai"
     }
   ],
   "sector_increments": {
@@ -260,7 +279,9 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "在部分观测移动操作规划上，神经运动规划首次于真实未见场景大幅反超传统规划器（真机 77.5% vs cuRobo 28.8%）",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.92
+        "triage_score": 0.92,
+        "item_id": "56516ec8569ee622c507dca60b5d09bc272b990c1ad7b12e6dda94a096788cc4",
+        "blog_file": "MoMa-NMP_ Scene-Scale Neural Motion Planning for Mobile Manipulators.md"
       }
     ],
     "AI应用与开发工具": [
@@ -291,7 +312,9 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "企业级 AI 的瓶颈在组织上下文与权限治理，传统大企业流程现代化需 5 至 10 年",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "item_id": "cd30efc8361f53710d6619051f5adff65f35beb2d6c55718d10159623a973be7",
+        "blog_file": "Databricks CEO Ali Ghodsi_ “AI Kind of Manages Me”.md"
       },
       {
         "id": "d0267",
@@ -305,7 +328,9 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Ollama 的壁垒在于早于流片期协同原厂适配 llama.cpp 与统一内存，16 人团队靠先自动化再招人",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "item_id": "e8625466bc2bcb150d6ddef1e7ba85feb106f560ff27877c447d4363e45afb0b",
+        "blog_file": "Ollama_ How A 16 Person Team Serves 10 Million Developers.md"
       },
       {
         "id": "d0268",
@@ -319,7 +344,9 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.6
+        "triage_score": 0.6,
+        "item_id": "9f5971a02eb46600d975bf9f92b28b2f64e8f3eb47eb326b8097c9b4936fec6f",
+        "blog_file": "Baseten CEO on why AI agents will go mainstream.md"
       }
     ],
     "AI训练与数据": [
@@ -350,7 +377,9 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "LLM 描述符脱离类名后准确率由 59.5% 跌至 15.5%，原方法实为提示词集成，按图像分布选词方成立",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.96
+        "triage_score": 0.96,
+        "item_id": "2eb664b5b25ba16f59beb1f18f64ad4d38dd2a65cd65bdab49a702bcf3cde8a5",
+        "blog_file": "Attributes Should Come from Images, Not Class Names_ Distribution-Conditioned Attribute Selection for Vision-L.md"
       }
     ],
     "AI产业与商业": [
@@ -366,7 +395,9 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Carmack 将反 AI 抵制归因于群体放大与工具排斥；工作台判断工具禁用论站不住脚，但其摄影类比绕开了版权归因与企业 ROI 摩擦",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.68
+        "triage_score": 0.68,
+        "item_id": "4c6e8f23b46df7de4449b503ba45ce3c5b11d9bc57e2a885bbc86ed04470ef45",
+        "blog_file": "John Carmack (@ID_AA_Carmack) post on motivations behind the anti-AI movement.md"
       }
     ],
     "宏观与金融": [
@@ -382,7 +413,9 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "近畿産業以 129.95 亿日元证券兑现全额对冲 124.54 亿日元全東信引当，半年净利仍创新高且浮盈余 486 亿日元",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.93
+        "triage_score": 0.93,
+        "item_id": "f7ef324478c60e59bbdfbe1e05f23a7220083e68d2b477c9afa52da8edf57720",
+        "blog_file": "近畿産業信用組合 2026年9月期中間決算（過去最高益・預貸和3兆円）.md"
       },
       {
         "id": "d0272",
@@ -396,7 +429,9 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "本份 8-K 实为 FTC Solar 报表逾期违约后的有限豁免与 214 万美元过桥提款，二期 3,750 万额度被永久削减",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
+        "triage_score": 0.88,
+        "item_id": "9afe7ff7fea0efef8fd0fe33601de98b29b2c71a0f7c191fd4ae8dfde3185153",
+        "blog_file": "FTC Solar, Inc. (FTCI) (8-K) — 重大合同_订单披露 (2026-12-11).md"
       },
       {
         "id": "d0274",
@@ -410,7 +445,9 @@
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "10 月日本 SPPI 跳升至 4.2% 主因国际海运（+120.4%）与电视广告反弹，高人工成本服务仍温和锁定在 2.7%",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.86
+        "triage_score": 0.86,
+        "item_id": "49ccf3c1a1bd6096bacac4d46086cc7a730643be037bae8e959fe3c7f7cfd913",
+        "blog_file": "Services Producer Price Index (Preliminary Figures for October 2026).md"
       }
     ]
   },

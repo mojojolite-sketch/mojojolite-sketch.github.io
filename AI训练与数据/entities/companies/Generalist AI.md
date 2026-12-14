@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
+- 定位与说明：—
 - 关联账号与官方入口：
-  - Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006` — 通用物理基础模型研发商（GEN-0 / GEN-1 / GEN-1.5 / GEN-1.6）
+  - Official Website（Generalist AI）：[机构／作者主页](https://generalistai.com/) · 登记对象 `digest-publisher-47a7e7541d469a629aaa1006`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
