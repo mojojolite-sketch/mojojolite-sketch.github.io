@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Massachusetts Medical Society 旗下临床医学期刊
+- 定位与说明：NEJM 主站
 - 关联账号与官方入口：
-  - 期刊官网（The New England Journal of Medicine）：[机构／作者主页](https://www.nejm.org/) · 登记对象 `digest-publisher-d810e9b5910f11483238f443` — Massachusetts Medical Society 旗下临床医学期刊
+  - Academic Journal（The New England Journal of Medicine）：[机构／作者主页](https://www.nejm.org/) · 登记对象 `digest-publisher-d810e9b5910f11483238f443` — NEJM 主站
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

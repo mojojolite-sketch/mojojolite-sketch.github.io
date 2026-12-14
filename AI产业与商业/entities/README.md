@@ -42,7 +42,7 @@
 | Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
-| Nature | [Nature](https://www.nature.com/) | [查看档案](companies/Nature.md) |
+| Nature | [Academic Journal](https://www.nature.com/) | [查看档案](companies/Nature.md) |
 | Noah Shinn | [GitHub](https://github.com/noahshinn) | [查看档案](people/Noah%20Shinn.md) |
 | Noah Shinn | [Official Website](https://noahshinn.com/) | [查看档案](people/Noah%20Shinn.md) |
 | Noah Shinn | [X](https://x.com/noahrshinn) | [查看档案](people/Noah%20Shinn.md) |
@@ -168,7 +168,7 @@
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
-| Nature | [Nature](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Springer Nature 旗下国际科学期刊主站 | [查看档案](companies/Nature.md) |
+| Nature | [Academic Journal](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Nature 主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 1 | — | [查看档案](companies/Navan.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
@@ -204,7 +204,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | Simplecast 官方音频流宿主 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | a16z 主站 Simplecast 官方音频流宿主 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 12 | — | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |

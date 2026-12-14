@@ -33,7 +33,7 @@
 | MDPI | [Publisher](https://www.mdpi.com/) | [查看档案](companies/MDPI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
 | The Journal of Urology | [web](https://www.auajournals.org/journal/juro) | [查看档案](labs/The%20Journal%20of%20Urology.md) |
-| The New England Journal of Medicine | [期刊官网](https://www.nejm.org/) | [查看档案](labs/The%20New%20England%20Journal%20of%20Medicine.md) |
+| The New England Journal of Medicine | [Academic Journal](https://www.nejm.org/) | [查看档案](labs/The%20New%20England%20Journal%20of%20Medicine.md) |
 | Translational Andrology and Urology | [web](https://tau.amegroups.org/) | [查看档案](labs/Translational%20Andrology%20and%20Urology.md) |
 | USDA FoodData Central | [Government Database](https://fdc.nal.usda.gov/) | [查看档案](companies/USDA%20FoodData%20Central.md) |
 | WHOOP Inc. | [Official Website](https://www.whoop.com/) | [查看档案](companies/WHOOP%20Inc..md) |
@@ -103,7 +103,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[web](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | Simplecast 官方音频流宿主 | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Official Website](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | Simplecast 官方音频流宿主 a16z 主站 | [查看档案](funds/a16z.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -160,7 +160,7 @@
 | The Journal of Clinical Investigation | [期刊官网](https://www.jci.org/) | [Elevated insulin receptor content in human br…](https://pubmed.ncbi.nlm.nih.gov/2243127/) | 1 | 1 | 3 | American Society for Clinical Investigation 旗下期刊 | [查看档案](labs/The%20Journal%20of%20Clinical%20Investigation.md) |
 | The Journal of Sexual Medicine | [web](https://academic.oup.com/jsm) | [Erectile Dysfunction Predicts Cardiovascular …](https://pubmed.ncbi.nlm.nih.gov/31104857/) +1 | 1 | 2 | 3 | 发表 Loprinzi & Nooe 2015 NHANES 死亡率研究 | [查看档案](labs/The%20Journal%20of%20Sexual%20Medicine.md) |
 | The Journal of Urology | [web](https://www.auajournals.org/journal/juro) | [Nocturnal penile tumescence and rigidity moni…](https://pubmed.ncbi.nlm.nih.gov/9598488/) | 1 | 1 | 3 | 确立 RigiScan 硬度与时长临床诊断基准 | [查看档案](labs/The%20Journal%20of%20Urology.md) |
-| The New England Journal of Medicine | [期刊官网](https://www.nejm.org/) | [Absence of an effect of liposuction on insuli…](https://pubmed.ncbi.nlm.nih.gov/15201411/) | 1 | 1 | 3 | Massachusetts Medical Society 旗下临床医学期刊 | [查看档案](labs/The%20New%20England%20Journal%20of%20Medicine.md) |
+| The New England Journal of Medicine | [Academic Journal](https://www.nejm.org/) | [Absence of an effect of liposuction on insuli…](https://pubmed.ncbi.nlm.nih.gov/15201411/) | 1 | 1 | 3 | NEJM 主站 | [查看档案](labs/The%20New%20England%20Journal%20of%20Medicine.md) |
 | The Ohio State University | [University Portal](https://www.osu.edu/) | [Validation of nocturnal resting heart rate an…](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367097/) | 1 | 1 | 2 | Dial et al. 2025 独立 ECG RHR/HRV 验证机构 | [查看档案](labs/The%20Ohio%20State%20University.md) |
 | Translational Andrology and Urology | [web](https://tau.amegroups.org/) | [Wearable penile devices: the TechRing (Saffat…](https://pubmed.ncbi.nlm.nih.gov/39974806/) | 1 | 1 | 3 | 发表 2025 年穿戴式阴茎勃起监测设备述评 | [查看档案](labs/Translational%20Andrology%20and%20Urology.md) |
 | Tsinghua University | [Official Website](https://www.tsinghua.edu.cn/) | [A gut-derived hormone regulates cholesterol m…](https://pubmed.ncbi.nlm.nih.gov/38503280/) | 1 | 1 | 4 | 全库产出 356 篇、6 篇入选 Top 50 | [查看档案](labs/Tsinghua%20University.md) |

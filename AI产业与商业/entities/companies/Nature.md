@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Springer Nature 旗下国际科学期刊主站
+- 定位与说明：Nature 主站
 - 关联账号与官方入口：
-  - Nature（Nature）：[机构／作者主页](https://www.nature.com/) · 登记对象 `digest-publisher-76ad6e98c47f6ff5e59891df` — Springer Nature 旗下国际科学期刊主站
+  - Academic Journal（Nature）：[机构／作者主页](https://www.nature.com/) · 登记对象 `digest-publisher-76ad6e98c47f6ff5e59891df` — Nature 主站
 
 <!-- curated-profile:begin -->
 ## 期刊定位与报道口径

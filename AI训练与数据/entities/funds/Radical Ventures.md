@@ -15,6 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- → [Kaon](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Kaon.md) · 投资 / 领投 [2026-12-09..至今]（decision1_verified/verified）
 - → [Discovery Loop](../companies/Discovery%20Loop.md) · 投资 / 领投 · Co-lead · \$1.2B (co-lead) · Seed [2026-12-02..至今]（rule_verified/verified）
 
 

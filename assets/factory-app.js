@@ -1565,6 +1565,48 @@
     renderActivityCalendar();
   }
 
+  function initEmailCopy() {
+    document.querySelectorAll('[data-copy-email]').forEach(btn => {
+      const origLabel = btn.textContent || 'Email';
+      let resetTimer = null;
+      btn.addEventListener('click', () => {
+        const addr = btn.getAttribute('data-copy-email') || '';
+        if (!addr) return;
+        const finish = () => {
+          btn.textContent = '已复制邮箱';
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(() => {
+            btn.textContent = origLabel;
+          }, 1600);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr).then(finish, () => {
+            const ta = document.createElement('textarea');
+            ta.value = addr;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (_e) {}
+            document.body.removeChild(ta);
+            finish();
+          });
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = addr;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (_e) {}
+          document.body.removeChild(ta);
+          finish();
+        }
+      });
+    });
+  }
+
+  initEmailCopy();
   initSkillTree();
   initActivityCalendar();
   renderKnowledgeView();
