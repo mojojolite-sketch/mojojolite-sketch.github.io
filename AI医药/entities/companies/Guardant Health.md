@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1% YoY），剔除早筛后核心业务全年 FCF 已转正，核心管线涵盖 Guardant360 伴随诊断、Reveal / Reveal Ultra（\<1 ppm WGS MRD）与 Shield 结直肠癌及 MCD 泛癌种血液早筛。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 公司官网（Guardant Health）：[机构／作者主页](https://guardanthealth.com/) · 登记对象 `digest-publisher-eb9417746f785f6a36d2bb7f` — 美国肿瘤液体活检与血液早筛龙头（NASDAQ: GH，CIK 0001576280）；2026Q3 总营收 \$360.975M（+36.1% YoY），剔除早筛后核心业务全年 FCF 已转正，核心管线涵盖 Guardant360 伴随诊断、Reveal / Reveal Ultra（\<1 ppm WGS MRD）与 Shield 结直肠癌及 MCD 泛癌种血液早筛。
+  - 公司官网（Guardant Health）：[机构／作者主页](https://guardanthealth.com/) · 登记对象 `digest-publisher-eb9417746f785f6a36d2bb7f`
 
 <!-- curated-profile:begin -->
 ## 0. 核心财务/临床指标与竞争画像（Curated Dossier）
@@ -37,6 +37,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development
+
+2026-12-03 · 来源：Guardant Health 26Q3 10-Q & NEJM ECLIPSE · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) · [本地原件](../../../../raw/5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a) · 固定版本 `digest-material-5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a@1`
+
+> 【信源巡检核心摘要】 Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。
+
+关联一手材料：
+
+- Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health）· [原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) · [本地原件](../../../../raw/5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a) · 版本 `digest-material-5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a@1`
+  > 【信源巡检核心摘要】 Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。 — 原文提取
 
 ### [Guardant|癌症早筛好啊，得做啊](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
@@ -82,5 +95,6 @@
 - `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
 - `not_disclosed`：联邦巡回上诉法院（Case No. 26-2377）对 TwinStrand 双链测序专利 \$245.2M 赔偿及 6% 持续提成终审判决的二审裁定结果，以及现行改版 Guardant360 / Reveal / Shield 能否在法律执行层面豁免 6% 提成尚未最终落定。（关联：[《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)）
 
+- 《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development》：Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。
 - [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
 - [《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)：一手核查锚定 Guardant Health, Inc. (NASDAQ: GH, SEC CIK 0001576280) 2026Q3 Form 10-Q 法定报表（Note 2 收入分部、Note 7 可转债、Note 8/9 诉讼或有负债）及 2026-11-04/05 官方财报与电话会实录；全量法定财务指标已登记入 work/registry.sqlite3（verification=pending）。

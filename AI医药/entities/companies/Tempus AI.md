@@ -5,8 +5,8 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI
 - 关联账号与官方入口：
+  - website（Tempus AI）：[机构／作者主页](https://www.tempus.com/) · 登记对象 `digest-publisher-a6625643cb6c0bce844602cc`
   - website（Tempus AI Investor Relations）：[机构／作者主页](https://investors.tempus.com/) · 登记对象 `digest-publisher-369a157ee6596d23bc9c72fc` — SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI
-  - 公司官网（Tempus AI）：[机构／作者主页](https://www.tempus.com/) · 登记对象 `digest-publisher-a6625643cb6c0bce844602cc`
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
@@ -31,6 +31,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Tempus Announces Five-Year Extension of Strategic Oncology Collaboration with AstraZeneca
+
+2026-11-25 · 来源：Tempus AI, Inc. · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.tempus.com/news/pr/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astra-zeneca/) · [本地原件](../../../../raw/b5d6bedc5d2753edcd79c995f06a6c3ce3d850065b757d092399ec7c24c26243) · 固定版本 `digest-material-b5d6bedc5d2753edcd79c995f06a6c3ce3d850065b757d092399ec7c24c26243@1`
+
+> Tempus Announces Five-Year Extension of Strategic Oncology Collaboration with AstraZeneca 一手发布主体：Tempus AI,
+
+> AI announced a five-year extension (Jan 1, 2027 through Dec 31, 2031) of its strategic oncology collaboration with AstraZeneca leveraging Tempus multimodal data, AI tools, and clinical trial network (underlying agreement filed on
+
+关联一手材料：
+
+- Tempus Announces Five-Year Extension of Strategic Oncology Collaboration with AstraZeneca（Tempus AI, Inc.）· [原站](https://www.tempus.com/news/pr/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astra-zeneca/) · [本地原件](../../../../raw/b5d6bedc5d2753edcd79c995f06a6c3ce3d850065b757d092399ec7c24c26243) · 版本 `digest-material-b5d6bedc5d2753edcd79c995f06a6c3ce3d850065b757d092399ec7c24c26243@1`
+  > Tempus Announces Five-Year Extension of Strategic Oncology Collaboration with AstraZeneca 一手发布主体：Tempus AI, — 原文提取
+
 ### [Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)
 
 2026-11-02 · 来源：Tempus AI, Inc. (SEC 10-Q) · 状态：有来源缺口
@@ -52,4 +67,5 @@
 - `pending_verification`：拟收购 Personalis (NASDAQ: PSNL) 的股东表决大会定于 2026 年 11 月 30 日举行，并表后商誉摊销与利润拖累影响尚未反映在 Q3 财报中 [线索](https://www.sec.gov/edgar/browse/?CIK=0001717115)（关联：[《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)）
 - `not_disclosed`：Note 15 明确披露收到 Recursion (RXRX) 股票充抵应收账款、Note 16 披露 Pathos AI 1,750 万美元 D 轮优先股对价，但未按单季分列历史上各自确认为 Data 营收的具体美元数额 [线索](https://www.sec.gov/edgar/browse/?CIK=0001717115)（关联：[《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)）
 
+- 《Tempus Announces Five-Year Extension of Strategic Oncology Collaboration with AstraZeneca》：Tempus AI announced a five-year extension (Jan 1, 2027 through Dec 31, 2031) of its strategic oncology collaboration with AstraZeneca leveraging Tempus multimodal data, AI tools, and clinical trial network (underlying agreement filed on Form 8-K on Nov 16, 202…
 - [《Tempus AI Q3 2026 Form 10-Q: Record Revenue \$411.5M (+23% YoY), Oncology Volume +32%, Data Applications +33% & \$590.5M Cash》](../../blogs/Tempus%20AI%20Q3%202026%20Form%2010-Q_%20Record%20Revenue%20%24411.5M%20%28%2B23%25%20YoY%29%2C%20Oncology%20Volume%20%2B32%25%2C%20Data%20Applications%20%2B33%25%20%26.md)：已用 TEM Q3 2026 Form 10-Q 与 Ex-99.1 原文替换占位文本：完整还原 4.115 亿美元营收（肿瘤量 +32%、数据 +33%）、5.14 亿美元 RPO、13.5 亿美元可转债与现金流改善，并穿透揭露 4,280 万美元未实现浮盈掩护及 RXRX 抵账 / Pathos AI 关联方股权对价链路。

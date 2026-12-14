@@ -169,6 +169,26 @@
       return s.entity_ref || s.id;
     }
 
+    var rawByKey = {};
+    rawSources.forEach(function (src) {
+      rawByKey[sourceKey(src)] = src;
+    });
+    var prunedLocal = false;
+    Object.keys(state.calibrations).forEach(function (key) {
+      var src = rawByKey[key];
+      var ov = state.calibrations[key];
+      if (src && src.calibrated && src.calibrated_at) {
+        var localTs = ov && ov.updated_at ? String(ov.updated_at) : '';
+        if (!localTs || localTs <= String(src.calibrated_at)) {
+          delete state.calibrations[key];
+          prunedLocal = true;
+        }
+      }
+    });
+    if (prunedLocal) {
+      saveLocalCalibrations(state.calibrations);
+    }
+
     function isDefaultParams() {
       var p = state.params;
       return Math.abs(p.secondPeakBonus - defaultParams.secondPeakBonus) < 1e-4 &&
@@ -381,11 +401,12 @@
     }
 
     function updateChromeCounts() {
-      var calCount = Object.keys(state.calibrations).length;
+      var draftCount = Object.keys(state.calibrations).length;
+      var totalCalCount = computedSources.filter(function (s) { return s.calibrated; }).length;
       var cntEl = document.getElementById('sc-cal-count');
       var clearBtn = document.getElementById('sc-clear-cal');
-      if (cntEl) cntEl.textContent = String(calCount);
-      if (clearBtn) clearBtn.hidden = calCount === 0;
+      if (cntEl) cntEl.textContent = String(totalCalCount);
+      if (clearBtn) clearBtn.hidden = draftCount === 0;
 
       var narAll = 0, narAct = 0, catAll = 0, catAct = 0;
       var scopeCounts = { active: 0, alpha: 0, approved: 0, probation: 0, candidate: 0, all: 0 };
@@ -1187,6 +1208,29 @@
       }
     }
 
+    function buildExportOverrides() {
+      var merged = {};
+      rawSources.forEach(function (src) {
+        if (!src.calibrated) return;
+        var key = sourceKey(src);
+        var entry = {};
+        if (src.pin_tier) entry.pin_tier = src.pin_tier;
+        if (src.track_override) entry.track = src.track_override;
+        if (src.human_note) entry.note = src.human_note;
+        if (src.calibrated_at) entry.updated_at = src.calibrated_at;
+        if (Object.keys(entry).length) {
+          merged[key] = entry;
+        }
+      });
+      Object.keys(state.calibrations).forEach(function (key) {
+        var ov = state.calibrations[key];
+        if (ov && typeof ov === 'object') {
+          merged[key] = Object.assign({}, merged[key] || {}, ov);
+        }
+      });
+      return merged;
+    }
+
     function renderExportBox() {
       var drawer = document.getElementById('sc-export-drawer');
       var pre = document.getElementById('sc-export-pre');
@@ -1194,7 +1238,7 @@
       var out = {
         schema_version: 1,
         updated_at: new Date().toISOString().slice(0, 19) + 'Z',
-        overrides: state.calibrations
+        overrides: buildExportOverrides()
       };
       pre.textContent = JSON.stringify(out, null, 2);
     }
@@ -1330,7 +1374,7 @@
         var out = {
           schema_version: 1,
           updated_at: new Date().toISOString().slice(0, 19) + 'Z',
-          overrides: state.calibrations
+          overrides: buildExportOverrides()
         };
         var blob = new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' });
         var a = document.createElement('a');

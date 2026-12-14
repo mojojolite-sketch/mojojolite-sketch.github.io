@@ -1609,6 +1609,29 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
   </section>`;
 }
 
+function blogFeedbackKey(b) {
+  if (!b) return '';
+  return b.rawSha ? ('item:' + b.rawSha) : ('blog:' + (DATA.sector || '') + '/' + (b.rawFile || ''));
+}
+
+function isBlogFeedbackSkipped(b) {
+  const fb = window.RWCommon && window.RWCommon.Feedback;
+  if (!fb) return false;
+  return fb.getVerdict(blogFeedbackKey(b)) === 'skip';
+}
+
+function renderBlogFeedbackHostHtml(b, compact = true) {
+  const key = blogFeedbackKey(b);
+  if (!key) return '';
+  return `<span class="rw-fb-host" data-fb-compact="${compact ? '1' : '0'}" data-fb-key="${escHtml(key)}" data-fb-kind="blog" data-item-id="${escHtml(b.rawSha || '')}" data-sector="${escHtml(DATA.sector || '')}" data-blog-file="${escHtml(b.rawFile || '')}" data-title="${escHtml(b.displayTitle || b.title || '')}" data-source-name="${escHtml(b.source || '')}" data-origin-url="${escHtml(b.originUrl || '')}"></span>`;
+}
+
+function renderTearsheetFeedbackHostHtml(ts) {
+  const key = 'tearsheet:' + (ts.href || ts.title || '');
+  if (!ts || !key) return '';
+  return `<span class="rw-fb-host" data-fb-compact="1" data-fb-key="${escHtml(key)}" data-fb-kind="tearsheet" data-sector="${escHtml(DATA.sector || '')}" data-title="${escHtml(ts.title || '')}" data-source-name="${escHtml(ts.badge || '专题报告')}" data-origin-url="${escHtml(ts.href || '')}"></span>`;
+}
+
 function openBlogModal(blogRef, updateHash = true) {
   const b = findBlog(blogRef);
   if (!b) return;
@@ -1653,6 +1676,26 @@ function openBlogModal(blogRef, updateHash = true) {
   const syncCrossRefJumpStrip = () => {};
   if (metaStripEl) {
     metaStripEl.innerHTML = '';
+    const fb = window.RWCommon && window.RWCommon.Feedback;
+    if (fb) {
+      const slot = document.createElement('div');
+      slot.className = 'rw-fb-slot';
+      metaStripEl.appendChild(slot);
+      fb.mount(
+        slot,
+        {
+          target_key: blogFeedbackKey(b),
+          kind: 'blog',
+          item_id: b.rawSha || '',
+          sector: DATA.sector || '',
+          blog_file: b.rawFile || '',
+          title: b.displayTitle || b.title || '',
+          source_name: b.source || '',
+          origin_url: b.originUrl || '',
+        },
+        { onVerdictChange: function () { renderArchive(); } }
+      );
+    }
   }
   const contentEl = document.getElementById('rd-content');
   const blogEntities = DATA.allEntities
@@ -1731,7 +1774,16 @@ function openBlogModal(blogRef, updateHash = true) {
         renderedHtml += crossRefHtml;
       }
     }
+    const endFbHtml = `<div class="rw-fb-article-end"><span class="rw-fb-end-label">单篇反馈</span>${renderBlogFeedbackHostHtml(b, false)}</div>`;
+    if (renderedHtml.includes('<div class="blog-nav-foot">')) {
+      renderedHtml = renderedHtml.replace('<div class="blog-nav-foot">', endFbHtml + '<div class="blog-nav-foot">');
+    } else {
+      renderedHtml += endFbHtml;
+    }
     contentEl.innerHTML = renderedHtml;
+    if (window.RWCommon && window.RWCommon.Feedback && typeof window.RWCommon.Feedback.autoMountHosts === 'function') {
+      window.RWCommon.Feedback.autoMountHosts(contentEl);
+    }
     enhanceReaderSemanticCallouts(contentEl);
     syncCrossRefJumpStrip(lineagePeers);
     populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers, buildBlogCitePeers(b), { blog: b });
@@ -2283,11 +2335,14 @@ function getChartKeyByFile() {
 function renderUnifiedArchiveCard(item, chartKeys) {
   if (item.kind === 'tearsheet') {
     const ts = item.data;
-    return `<article class="dispatch-article is-text-only">` +
+    const fbApi = window.RWCommon && window.RWCommon.Feedback;
+    const tsKey = 'tearsheet:' + (ts.href || ts.title || '');
+    const tsSkipped = fbApi && fbApi.getVerdict(tsKey) === 'skip';
+    return `<article class="dispatch-article is-text-only${tsSkipped ? ' is-fb-skipped' : ''}">` +
       `<div class="dispatch-meta"><span>${escHtml(ts.badge || '专题报告')}</span><span>${escHtml(ts.date || '')}</span></div>` +
       `<h3 class="dispatch-title"><a href="${escHtml(ts.href)}">${escHtml(ts.title)}</a></h3>` +
       `<div class="dispatch-body"><p class="archive-excerpt-clamp">${escHtml(ts.summary || '')}</p></div>` +
-      `<div class="dispatch-foot"><a href="${escHtml(ts.href)}">阅读专题报告 ↗</a><span></span></div>` +
+      `<div class="dispatch-foot"><a href="${escHtml(ts.href)}">阅读专题报告 ↗</a>${renderTearsheetFeedbackHostHtml(ts)}</div>` +
       `</article>`;
   }
   const b = item.data;
@@ -2313,15 +2368,17 @@ function renderUnifiedArchiveCard(item, chartKeys) {
   const upgradeBadge = upTsList.length > 0
     ? `<a class="archive-upgrade-chip" href="${escHtml(upTsList[0].href)}" target="_blank" rel="noopener" title="${escHtml(upTsList[0].entityName)} 已升格为 /w 深度研究">${escHtml(upTsList[0].entityName)} /w ↗</a>`
     : '';
-  const chipsHtml = (topicBadge || upgradeBadge)
-    ? `<span class="archive-card-chips">${topicBadge}${upgradeBadge}</span>`
+  const skipped = isBlogFeedbackSkipped(b);
+  const skipBadge = skipped ? '<span class="rw-fb-skipped-badge">已标记归档</span>' : '';
+  const chipsHtml = (topicBadge || upgradeBadge || skipBadge)
+    ? `<span class="archive-card-chips">${topicBadge}${upgradeBadge}${skipBadge}</span>`
     : '';
   const excerpt = b.cleanExcerpt || b.summary || b.title || '';
   const isPriorityHit = Boolean(
     activePriorityTopic &&
     (b.primaryTopic === activePriorityTopic || (Array.isArray(b.secondaryTopics) && b.secondaryTopics.includes(activePriorityTopic)))
   );
-  const cardCls = (plateHtml ? 'dispatch-article has-plate' : 'dispatch-article is-text-only') + (isPriorityHit ? ' is-topic-priority' : '');
+  const cardCls = (plateHtml ? 'dispatch-article has-plate' : 'dispatch-article is-text-only') + (isPriorityHit ? ' is-topic-priority' : '') + (skipped ? ' is-fb-skipped' : '');
   const bodyP = plateHtml
     ? `<p>${escHtml(excerpt)}</p>`
     : `<p class="archive-excerpt-clamp">${escHtml(excerpt)}</p>`;
@@ -2329,7 +2386,7 @@ function renderUnifiedArchiveCard(item, chartKeys) {
     `<div class="dispatch-meta"><span>${escHtml(b.source || DATA.sector || '')}</span><span>${escHtml(dateLabel)}</span></div>` +
     `<h3 class="dispatch-title"><a href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.displayTitle || b.title || '')}</a>${chipsHtml}</h3>` +
     `<div class="dispatch-body">${plateHtml}${bodyP}</div>` +
-    (b.originUrl ? `<div class="dispatch-foot"><a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a></div>` : '') +
+    `<div class="dispatch-foot">${b.originUrl ? `<a href="${escHtml(b.originUrl)}" target="_blank" rel="noopener">原件 ↗</a>` : '<span></span>'}${renderBlogFeedbackHostHtml(b, true)}</div>` +
     `</article>`;
 }
 
@@ -2508,6 +2565,9 @@ function renderArchive() {
     archiveChartsGallery.innerHTML = visible.length
       ? visible.map(it => renderUnifiedArchiveCard(it, chartKeys)).join('')
       : '<p class="muted" style="padding:12px 0;">没有匹配的导读或专题图表，可尝试清空筛选条件。</p>';
+    if (window.RWCommon && window.RWCommon.Feedback && typeof window.RWCommon.Feedback.autoMountHosts === 'function') {
+      window.RWCommon.Feedback.autoMountHosts(archiveChartsGallery);
+    }
 
     const totalIllustrated = sortedBlogs.filter(b => Array.isArray(b.charts) && b.charts.length > 0).length;
     if (isDefaultFeed) {
@@ -2530,16 +2590,19 @@ function renderArchive() {
   const showBlogs = !activeArchiveCat || activeArchiveCat === 'blogs';
 
   if (showTearsheets) {
+    const fbApi = window.RWCommon && window.RWCommon.Feedback;
     for (const ts of (DATA.sectorTearsheets || [])) {
       if (!inWeekRange(ts.addedDate || ts.date)) continue;
       const hay = (ts.title + ' ' + ts.summary + ' ' + ts.badge + ' ' + ts.date).toLowerCase();
       if (!q || hay.includes(q)) {
+        const tsSkipped = fbApi && fbApi.getVerdict('tearsheet:' + (ts.href || ts.title || '')) === 'skip';
         rows.push(`
-          <tr>
+          <tr class="${tsSkipped ? 'is-fb-skipped' : ''}">
             <td class="mono-col">${escHtml(ts.date)}</td>
             <td>
               <a class="row-link" href="${escHtml(ts.href)}">${escHtml(ts.title)}</a>
-              <div class="muted" style="margin-top:2px;">${escHtml(ts.summary)}</div>
+              ${ts.summary ? '<div class="muted" style="margin-top:2px;">' + escHtml(ts.summary) + '</div>' : ''}
+              <div style="margin-top:6px;">${renderTearsheetFeedbackHostHtml(ts)}</div>
             </td>
             <td class="muted src-col">${escHtml(ts.badge)}</td>
           </tr>
@@ -2594,12 +2657,15 @@ function renderArchive() {
         const upgradeBadge = upTsList.length > 0
           ? `<a class="archive-upgrade-chip" href="${escHtml(upTsList[0].href)}" target="_blank" rel="noopener" title="${escHtml(upTsList[0].entityName)} 已升格为 /w 深度研究">${escHtml(upTsList[0].entityName)} /w ↗</a>`
           : '';
+        const skipped = isBlogFeedbackSkipped(b);
+        const skipBadge = skipped ? '<span class="rw-fb-skipped-badge">已标记归档</span>' : '';
         rows.push(`
-          <tr>
+          <tr class="${skipped ? 'is-fb-skipped' : ''}">
             <td class="mono-col">${escHtml(b.date)}</td>
             <td>
-              <a class="row-link" href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.title)}</a>${topicBadge}${chartBadge}${upgradeBadge}
+              <a class="row-link" href="${escHtml(b.deepHash)}" data-open-blog="${escHtml(b.rawFile)}">${escHtml(b.title)}</a>${topicBadge}${chartBadge}${upgradeBadge}${skipBadge}
               ${b.summary ? '<div class="muted" style="margin-top:2px;">' + escHtml(b.summary) + '</div>' : ''}
+              <div style="margin-top:6px;">${renderBlogFeedbackHostHtml(b, true)}</div>
             </td>
             <td class="muted src-col" title="${escHtml(b.source)}">${escHtml(b.source)}</td>
           </tr>
@@ -2632,6 +2698,9 @@ function renderArchive() {
     if (archiveMoreBar) archiveMoreBar.style.display = 'none';
     archiveStatus.textContent = `${rows.length} 条记录`;
     archiveTbody.innerHTML = rows.slice(0, 200).join('');
+  }
+  if (window.RWCommon && window.RWCommon.Feedback && typeof window.RWCommon.Feedback.autoMountHosts === 'function') {
+    window.RWCommon.Feedback.autoMountHosts(archiveTbody);
   }
   updateWeekBarUi();
 }
@@ -4584,6 +4653,7 @@ window.addEventListener('popstate', handleHashDeepLink);
   } else {
     bootSectorLineageTree();
   }
+  window.addEventListener('rw-feedback-sync', () => renderArchive());
 })();
 
 RWCommon.initScrollSpy({ offset: 130 });

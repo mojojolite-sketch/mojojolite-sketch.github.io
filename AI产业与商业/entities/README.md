@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 50 | 43 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 65 | 71 | 43 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 67 | 73 | 45 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 17 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -165,6 +165,7 @@
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 1.01): Agreement t…](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) +2 | 1 | 3 | 3 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
+| Maxinsights | [Maxinsights Official Website & Engineering Blog](https://www.maxinsights.ai/) | [Maxinsights Ai Maxinsights Has Grown From 200…](https://www.linkedin.com/posts/maxinsights-ai_maxinsights-has-grown-from-200-hours-to-2-activity-7537236147001896961-ML-6) | 1 | 1 | 0 | — | [查看档案](companies/Maxinsights.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
@@ -187,6 +188,7 @@
 | SpaceX | [官方网站](https://www.spacex.com/)、[X](https://x.com/SpaceX) | [Space Exploration Technologies Corp. Form 10-…](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) | 1 | 1 | 4 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
 | Stripe | [Official Website](https://stripe.com/) | [Stripe helps Muse, Meta's new personal AI age…](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link) | 1 | 1 | 2 | 官方新闻室承载与 Meta Muse 的集成披露。 | [查看档案](companies/Stripe.md) |
 | Substack | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Substack.md) |
+| Tempus AI | [website](https://www.tempus.com/) | [Tempus AI, Inc. Form 8-K Exhibit 99.1 (Comple…](https://www.sec.gov/Archives/edgar/data/1717115/000119312526308469/d124162dex991.htm) | 1 | 1 | 0 | — | [查看档案](companies/Tempus%20AI.md) |
 | Tesla | [Official Site](https://www.tesla.com/) | [Tesla, Inc. Form 10-Q (Q3 2026, Period Ended …](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | 2 | 1 | 10 | — | [查看档案](companies/Tesla.md) |
 | The Prompting Company | [Official Website](https://promptingcompany.com/) | [How personal agents choose](https://promptingcompany.com/research/how-personal-agents-choose) | 1 | 1 | 2 | 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。 | [查看档案](companies/The%20Prompting%20Company.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [Aries Global Acquires Work 365](https://www.aries.global/newsroom/aries-global-acquires-work-365) | 1 | 1 | 3 | 面向微软 CSP 经销商与 MSP 的计费及订阅营收平台 | [查看档案](companies/Work%20365.md) |
@@ -204,7 +206,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | a16z 主站 Simplecast 官方音频流宿主 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | a16z 主站 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 12 | — | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |

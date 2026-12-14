@@ -859,9 +859,345 @@
     };
   }
 
+  const Feedback = (function () {
+    const STORAGE_KEY = 'rw-site-feedback-v1';
+    const TOKEN_KEY = 'rw-feedback-token';
+    const LEGACY_TOKEN_KEY = 'rw-annot-token';
+    const REPO_KEY = 'rw-feedback-repo';
+    const LEGACY_REPO_KEY = 'rw-annot-repo';
+    const DEFAULT_REPO = 'mojojolite-sketch/research-annotations';
+    const LEDGER_PATH = 'feedback/ledger.json';
+    let pullPromise = null;
+    let syncQueue = Promise.resolve();
+
+    function lsGet(k, fb) {
+      try { const v = localStorage.getItem(k); return v === null ? fb : v; } catch (_e) { return fb; }
+    }
+    function lsSet(k, v) {
+      try { if (v === null || v === undefined) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (_e) {}
+    }
+    function loadLedger() {
+      try {
+        const parsed = JSON.parse(lsGet(STORAGE_KEY, '') || '{}');
+        if (parsed && typeof parsed === 'object' && parsed.items && typeof parsed.items === 'object') {
+          return parsed;
+        }
+      } catch (_e) {}
+      return { schema: 1, items: {} };
+    }
+    function saveLedger(doc) {
+      lsSet(STORAGE_KEY, JSON.stringify(doc));
+    }
+    function mergeLedgers(localDoc, remoteDoc) {
+      const merged = { schema: 1, items: {} };
+      const allDocs = [remoteDoc, localDoc];
+      for (let d = 0; d < allDocs.length; d += 1) {
+        const items = allDocs[d] && allDocs[d].items;
+        if (!items || typeof items !== 'object') continue;
+        Object.keys(items).forEach(function (k) {
+          const entry = items[k];
+          if (!entry || typeof entry !== 'object') return;
+          const prev = merged.items[k];
+          if (!prev || String(entry.updated_at || '') >= String(prev.updated_at || '')) {
+            merged.items[k] = entry;
+          }
+        });
+      }
+      return merged;
+    }
+    function getToken() {
+      return (lsGet(TOKEN_KEY, '') || lsGet(LEGACY_TOKEN_KEY, '') || '').trim();
+    }
+    function getRepo() {
+      return (lsGet(REPO_KEY, '') || lsGet(LEGACY_REPO_KEY, '') || DEFAULT_REPO).trim() || DEFAULT_REPO;
+    }
+    function getVerdict(targetKey) {
+      if (!targetKey) return '';
+      const doc = loadLedger();
+      const it = doc.items && doc.items[targetKey];
+      const v = it && it.verdict ? String(it.verdict) : '';
+      return (v === 'recommend' || v === 'skip') ? v : '';
+    }
+    function b64EncodeUtf8(s) {
+      const bytes = new TextEncoder().encode(s);
+      let bin = '';
+      for (let i = 0; i < bytes.length; i += 0x8000) {
+        bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+      }
+      return btoa(bin);
+    }
+    function b64DecodeUtf8(b64) {
+      const bin = atob(String(b64 || '').replace(/\s+/g, ''));
+      const arr = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i += 1) arr[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(arr);
+    }
+    async function remoteGet(repo, token) {
+      const url = 'https://api.github.com/repos/' + repo + '/contents/' + LEDGER_PATH + '?ref=main&t=' + Date.now();
+      const r = await fetch(url, {
+        headers: {
+          Authorization: 'Bearer ' + token,
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
+        },
+        cache: 'no-store',
+      });
+      if (r.status === 404) return { doc: { schema: 1, items: {} }, sha: null };
+      if (!r.ok) throw new Error('GET ' + r.status);
+      const j = await r.json();
+      return { doc: JSON.parse(b64DecodeUtf8(j.content || '') || '{}'), sha: j.sha || null };
+    }
+    async function syncFromRemote() {
+      const token = getToken();
+      if (!token) return loadLedger();
+      if (pullPromise) return pullPromise;
+      pullPromise = (async function () {
+        try {
+          const repo = getRepo();
+          const res = await remoteGet(repo, token);
+          const merged = mergeLedgers(loadLedger(), res.doc);
+          saveLedger(merged);
+          if (typeof global.dispatchEvent === 'function') {
+            global.dispatchEvent(new CustomEvent('rw-feedback-sync', { detail: merged }));
+          }
+          return merged;
+        } catch (_e) {
+          return loadLedger();
+        }
+      })();
+      return pullPromise;
+    }
+    function pushToRemote() {
+      const token = getToken();
+      if (!token) return Promise.resolve('local');
+      syncQueue = syncQueue.then(async function () {
+        const repo = getRepo();
+        for (let attempt = 0; attempt < 3; attempt += 1) {
+          const res = await remoteGet(repo, token);
+          const merged = mergeLedgers(loadLedger(), res.doc);
+          saveLedger(merged);
+          const body = {
+            message: 'feedback: sync site ledger',
+            content: b64EncodeUtf8(JSON.stringify(merged, null, 2) + '\n'),
+            branch: 'main',
+          };
+          if (res.sha) body.sha = res.sha;
+          const r = await fetch('https://api.github.com/repos/' + repo + '/contents/' + LEDGER_PATH, {
+            method: 'PUT',
+            headers: {
+              Authorization: 'Bearer ' + token,
+              Accept: 'application/vnd.github+json',
+              'X-GitHub-Api-Version': '2022-11-28',
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(body),
+          });
+          if (r.ok) return 'synced';
+          if (r.status !== 409 && r.status !== 422) throw new Error('PUT ' + r.status);
+        }
+        throw new Error('conflict');
+      }).catch(function () { return 'error'; });
+      return syncQueue;
+    }
+    function setVerdict(meta, nextVerdict) {
+      const key = String((meta && meta.target_key) || '');
+      if (!key) return { verdict: '' };
+      const doc = loadLedger();
+      const entry = {
+        target_key: key,
+        kind: (meta && meta.kind) || 'blog',
+        verdict: (nextVerdict === 'recommend' || nextVerdict === 'skip') ? nextVerdict : 'clear',
+        item_id: (meta && meta.item_id) || '',
+        card_id: (meta && meta.card_id) || '',
+        entity_ref: (meta && meta.entity_ref) || '',
+        sector: (meta && meta.sector) || '',
+        blog_file: (meta && meta.blog_file) || '',
+        title: (meta && meta.title) || '',
+        source_name: (meta && meta.source_name) || '',
+        origin_url: (meta && meta.origin_url) || '',
+        updated_at: new Date().toISOString().slice(0, 19) + 'Z',
+      };
+      doc.items[key] = entry;
+      saveLedger(doc);
+      if (typeof global.dispatchEvent === 'function') {
+        global.dispatchEvent(new CustomEvent('rw-feedback-change', { detail: entry }));
+      }
+      const syncPromise = pushToRemote();
+      return { verdict: entry.verdict === 'clear' ? '' : entry.verdict, entry: entry, syncPromise: syncPromise };
+    }
+    function isLocalOrigin() {
+      try {
+        const h = global.location && global.location.hostname;
+        return h === '127.0.0.1' || h === 'localhost';
+      } catch (_e) { return false; }
+    }
+    function mount(container, meta, opts) {
+      if (!container || !meta || !meta.target_key) return;
+      const options = opts || {};
+      const key = String(meta.target_key);
+      const isCompact = Boolean(options.compact);
+      container.innerHTML = '';
+      const bar = document.createElement('div');
+      bar.className = 'rw-fb-bar' + (isCompact ? ' is-compact' : '');
+      bar.setAttribute('data-fb-key', key);
+
+      const recBtn = document.createElement('button');
+      recBtn.type = 'button';
+      recBtn.className = 'rw-fb-btn is-recommend';
+      recBtn.setAttribute('data-fb-act', 'recommend');
+      recBtn.textContent = '★ Recommend';
+
+      const skipBtn = document.createElement('button');
+      skipBtn.type = 'button';
+      skipBtn.className = 'rw-fb-btn is-skip';
+      skipBtn.setAttribute('data-fb-act', 'skip');
+      skipBtn.textContent = '✕ Skip';
+
+      const statusEl = document.createElement('span');
+      statusEl.className = 'rw-fb-status';
+
+      let tokenRow = null;
+      function refresh(syncSuffix, notifyChange) {
+        const v = getVerdict(key);
+        recBtn.classList.toggle('is-active', v === 'recommend');
+        recBtn.setAttribute('aria-pressed', v === 'recommend' ? 'true' : 'false');
+        skipBtn.classList.toggle('is-active', v === 'skip');
+        skipBtn.setAttribute('aria-pressed', v === 'skip' ? 'true' : 'false');
+        if (isCompact) {
+          if (syncSuffix === '待重试') statusEl.textContent = '待重试';
+          else if (v === 'skip') statusEl.textContent = '已归档';
+          else statusEl.textContent = '';
+        } else if (v === 'recommend') {
+          statusEl.textContent = syncSuffix ? ('已 Recommend · ' + syncSuffix) : '已 Recommend';
+        } else if (v === 'skip') {
+          statusEl.textContent = '已标记归档（下次构建移除，再次点击可撤销）' + (syncSuffix ? ' · ' + syncSuffix : '');
+        } else {
+          statusEl.textContent = syncSuffix || '';
+        }
+        if (notifyChange && typeof options.onVerdictChange === 'function') {
+          options.onVerdictChange(v);
+        }
+      }
+      function ensureTokenPrompt() {
+        if (getToken() || isLocalOrigin() || tokenRow) return;
+        tokenRow = document.createElement('div');
+        tokenRow.className = 'rw-fb-token-row';
+        const inp = document.createElement('input');
+        inp.type = 'password';
+        inp.placeholder = 'GitHub Token（用于跨端同步，已暂存本机）';
+        inp.className = 'rw-fb-token-input';
+        const saveBtn = document.createElement('button');
+        saveBtn.type = 'button';
+        saveBtn.className = 'rw-fb-btn';
+        saveBtn.textContent = '保存并同步';
+        saveBtn.addEventListener('click', function () {
+          const tk = (inp.value || '').trim();
+          if (!tk) return;
+          lsSet(TOKEN_KEY, tk);
+          tokenRow.remove();
+          tokenRow = null;
+          refresh('同步中…', false);
+          pushToRemote().then(function (st) { refresh(st === 'synced' ? '已同步' : '本地已存', false); });
+        });
+        tokenRow.appendChild(inp);
+        tokenRow.appendChild(saveBtn);
+        container.appendChild(tokenRow);
+      }
+      function handleClick(act) {
+        const cur = getVerdict(key);
+        const targetV = cur === act ? 'clear' : act;
+        const out = setVerdict(meta, targetV);
+        if (!getToken() && !isLocalOrigin()) {
+          refresh('仅存本机', true);
+          ensureTokenPrompt();
+          return;
+        }
+        refresh(getToken() ? '同步中…' : '已存本机', true);
+        out.syncPromise.then(function (st) {
+          if (st === 'synced') refresh('已同步', false);
+          else if (st === 'error') refresh('待重试', false);
+        });
+      }
+
+      recBtn.addEventListener('click', function (ev) { ev.stopPropagation(); handleClick('recommend'); });
+      skipBtn.addEventListener('click', function (ev) { ev.stopPropagation(); handleClick('skip'); });
+      bar.appendChild(recBtn);
+      bar.appendChild(skipBtn);
+      bar.appendChild(statusEl);
+      container.appendChild(bar);
+      refresh('', false);
+
+      function onSync() {
+        if (!bar.isConnected) {
+          global.removeEventListener('rw-feedback-sync', onSync);
+          return;
+        }
+        refresh('', true);
+      }
+      function onPeerChange(ev) {
+        if (!bar.isConnected) {
+          global.removeEventListener('rw-feedback-change', onPeerChange);
+          return;
+        }
+        if (ev && ev.detail && ev.detail.target_key === key) {
+          refresh('', false);
+        }
+      }
+      global.addEventListener('rw-feedback-sync', onSync);
+      global.addEventListener('rw-feedback-change', onPeerChange);
+      syncFromRemote();
+    }
+    function autoMountHosts(rootEl) {
+      const scope = rootEl || document;
+      const hosts = scope.querySelectorAll('.rw-fb-host[data-fb-key]');
+      hosts.forEach(function (host) {
+        if (host.getAttribute('data-fb-mounted') === '1') return;
+        host.setAttribute('data-fb-mounted', '1');
+        const meta = {
+          target_key: host.getAttribute('data-fb-key') || '',
+          kind: host.getAttribute('data-fb-kind') || 'blog',
+          item_id: host.getAttribute('data-item-id') || '',
+          card_id: host.getAttribute('data-card-id') || '',
+          entity_ref: host.getAttribute('data-entity-ref') || '',
+          sector: host.getAttribute('data-sector') || '',
+          blog_file: host.getAttribute('data-blog-file') || '',
+          title: host.getAttribute('data-title') || '',
+          source_name: host.getAttribute('data-source-name') || '',
+          origin_url: host.getAttribute('data-origin-url') || '',
+        };
+        const parentCard = host.closest('.signal-item, article, tr');
+        const isCompact = host.getAttribute('data-fb-compact') === '1';
+        if (parentCard) parentCard.classList.toggle('is-fb-skipped', getVerdict(meta.target_key) === 'skip');
+        mount(host, meta, {
+          compact: isCompact,
+          onVerdictChange: function (v) {
+            if (parentCard) parentCard.classList.toggle('is-fb-skipped', v === 'skip');
+          },
+        });
+      });
+    }
+    return {
+      STORAGE_KEY: STORAGE_KEY,
+      loadLedger: loadLedger,
+      getVerdict: getVerdict,
+      setVerdict: setVerdict,
+      syncFromRemote: syncFromRemote,
+      mount: mount,
+      autoMountHosts: autoMountHosts,
+    };
+  })();
+
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function () { Feedback.autoMountHosts(); });
+    } else {
+      Feedback.autoMountHosts();
+    }
+  }
+
   initGlobalSearch();
 
-  global.RWCommon = {
+  const api = {
     THEME_BG: THEME_BG,
     DOC_KINDS: DOC_KINDS,
     RESEARCH_LENSES: RESEARCH_LENSES,
@@ -876,5 +1212,8 @@
     renderEntityCoverageHtml: renderEntityCoverageHtml,
     renderEntityHubCardHtml: renderEntityHubCardHtml,
     renderEntityIdxItemHtml: renderEntityIdxItemHtml,
+    Feedback: Feedback,
   };
+  global.RWCommon = api;
+  global.RW = Object.assign(global.RW || {}, api);
 })(typeof window !== 'undefined' ? window : globalThis);

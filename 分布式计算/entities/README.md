@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 44 | 29 | 32 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 110 | 101 | 50 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 111 | 102 | 51 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 17 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -119,6 +119,7 @@
 | Arm | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Arm.md) |
 | Ayar Labs | [机构官网](https://ayarlabs.com/) | [Wiwynn, Ayar Labs, and GUC Advance Co-Package…](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026) | 1 | 1 | 2 | • 硅光子与光学I/O芯片企业，主研TeraPHY与SuperNova。 • 专注AI算力集群Scale-up域超低功耗高密度光互连。 • … | [查看档案](companies/Ayar%20Labs.md) |
 | Bloom Energy | [机构官网](https://www.bloomenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW… | [查看档案](companies/Bloom%20Energy.md) |
+| Cadence Design Systems | [Official Site](https://community.cadence.com/) | [Scale-Up Ethernet Ecosystem Ramps Up: Cadence…](https://community.cadence.com/cadence_blogs_8/b/ip/posts/scale-up-ethernet-ecosystem-ramps-up-cadence-esun-controller-ip-available) | 1 | 1 | 0 | — | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Cambricon | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Cambricon.md) |
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
 | Cerebras Systems Inc. | [website](https://cerebras.ai/)、[website](https://investors.cerebras.ai/) | [Cerebras Systems Q3 2026 Earnings Release (SE…](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm) +1 | 1 | 2 | 2 | 晶圆级 AI 算力公司官网 CIK 0002021728 财报归属主体 | [查看档案](companies/Cerebras%20Systems%20Inc..md) |
@@ -221,7 +222,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | a16z 主站 The a16z Show 播客矩阵入口 Simplecast 官方音频流宿主 | [查看档案](funds/a16z.md) |
+| a16z | [Official Website](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [What the Dot-Com Crash Teaches Us About AI In…](https://www.youtube.com/watch?v=LI3lxzHfRrU) +5 | 4 | 6 | 7 | a16z 主站 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | Baron Capital | [机构官网](https://www.baroncapitalgroup.com/) | [33rd Annual Baron Investment Conference: Elon…](https://www.baroncapitalgroup.com/) | 1 | 1 | 2 | • 美国知名长线成长型投资机构（1982年由Ron Baron创立），特斯拉与SpaceX最大的机构多头股东之一。 • 截至2026年9月3… | [查看档案](funds/Baron%20Capital.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) | 1 | 1 | 3 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |

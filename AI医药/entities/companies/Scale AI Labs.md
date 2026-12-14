@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Scale AI Labs 官方博客
+- 定位与说明：—
 - 关联账号与官方入口：
-  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045` — Scale AI Labs 官方博客
+  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
 
 <!-- curated-profile:begin -->
 ## 0. 核心研究定位与基准实证画像（Curated Dossier）

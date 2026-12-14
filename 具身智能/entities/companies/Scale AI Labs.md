@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Scale AI Labs 官方博客 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
+- 定位与说明：通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
 - 关联账号与官方入口：
-  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045` — Scale AI Labs 官方博客
+  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
   - 公司官网（Scale AI）：[机构／作者主页](https://scale.com/) · 登记对象 `digest-publisher-07988b08822af96329575969` — 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
 
 <!-- curated-profile:begin -->

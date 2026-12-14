@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 15 | 7 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 44 | 57 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 9 | 18 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 25 | 13 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 26 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -164,7 +164,7 @@
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | 2003-01-03 首发《The Luck Factor》出版日专访 | [查看档案](labs/The%20Guardian.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](labs/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
-| 日本銀行 (Bank of Japan) | [Official Website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +3 | 2 | 4 | 3 | 日本唯一中央银行官网入口 | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
+| 日本銀行 (Bank of Japan) | [Official Website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +4 | 3 | 5 | 3 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 
 待补账号入口：SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.。

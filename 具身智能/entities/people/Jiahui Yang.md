@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：CMU 硕士毕业、现华盛顿大学博士生
+- 定位与说明：—
 - 关联账号与官方入口：
-  - arXiv Author Index（Jiahui Yang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Jiahui) · 登记对象 `digest-publisher-93268088a49a05d53aa53e0f` — CMU 硕士毕业、现华盛顿大学博士生
+  - arXiv Author Index（Jiahui Yang）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Jiahui) · 登记对象 `digest-publisher-93268088a49a05d53aa53e0f`
 
 <!-- curated-profile:begin -->
 ## 背景与学术定位
@@ -36,6 +36,19 @@
 - MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators (arXiv:2611.29913v1)（Carnegie Mellon University (CMU)）· [原站](https://arxiv.org/abs/2611.29913v1) · [本地原件](../../../../raw/28315bc7f340c8d898612da0475cd4444396bdbd1a3fd2fb235b21e243025e3c) · 版本 `digest-material-28315bc7f340c8d898612da0475cd4444396bdbd1a3fd2fb235b21e243025e3c@1`
   > Abstract— Mobile manipulators operating in homes and other complex environments must coordinate their base and arm over long horizons, navigating around obstacles, through narrow passages, and between constrained workspaces. — PDF p.1
 
+### COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation
+
+2026-10-20 · 来源：arXiv:2610.28948 · COWBOY · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2610.28948v1) · [本地原件](../../../../raw/fce1df3acecb047297c38a0051d272871d6bd930f176a7da6ffd220d6365ed5e) · 固定版本 `digest-material-fce1df3acecb047297c38a0051d272871d6bd930f176a7da6ffd220d6365ed5e@1`
+
+> 【信源巡检核心摘要】 Mobile manipulators must adapt not only to objects, but also to the spatial context in which they appear: where to position the base, how to manipulate, and where to look while navigating surrounding scene geometry.
+
+关联一手材料：
+
+- COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation（Deepak Pathak）· [原站](https://arxiv.org/abs/2610.28948v1) · [本地原件](../../../../raw/fce1df3acecb047297c38a0051d272871d6bd930f176a7da6ffd220d6365ed5e) · 版本 `digest-material-fce1df3acecb047297c38a0051d272871d6bd930f176a7da6ffd220d6365ed5e@1`
+  > 【信源巡检核心摘要】 Mobile manipulators must adapt not only to objects, but also to the spatial context in which they appear: where to position the base, how to manipulate, and where to look while navigating surrounding scene geometry. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -45,3 +58,4 @@
 - `not_disclosed`：9,937 题仿真主基准明确不计机器人连杆自碰撞（robot link-link self-collision is not scored），且真机 80 次试验仅覆盖 LEAP Hand 固定姿态下的 10-DoF 底盘+机械臂到达任务，未包含接触式抓放与动态障碍物。 [线索](https://arxiv.org/abs/2611.29913v1)（关联：[《MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators》](../../blogs/MoMa-NMP_%20Scene-Scale%20Neural%20Motion%20Planning%20for%20Mobile%20Manipulators.md)）
 
 - [《MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators》](../../blogs/MoMa-NMP_%20Scene-Scale%20Neural%20Motion%20Planning%20for%20Mobile%20Manipulators.md)：已获取并核验 arXiv:2611.29913v1 官方 17 页完整论文 PDF（含正文、Tables I-XVIII 及 Appendix A-E）与官方项目主页 adamhkan.com/moma-nmp/。完整拆解 MoMa-DemoSmith 两阶段数据管线（cuRobo 宽松全局路径发现 + Geometric Fabrics 60 Hz 五步动作块局部避障标注，共 6,658,695 条轨迹）、MoMa-NMP 8.70M 参数 PointNet++ 与 Transformer 架构（SE(3) 左右乘相对目标表征 + BC + 16,384 并行环境特权在策略蒸馏）、9,937 题仿真评测（87.0% vs RRTConnect 85.3% / cuRobo 46.9% / M2Diffuser 23.2%）及 10 个未见真机场景 80 次试验（77.5% vs cuRobo 28.8% / RRTConnect 21.3%）；显式登记开源代码与数据集尚未公开及基准不计自碰撞等来源边界。
+- 《COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation》：Mobile manipulators must adapt not only to objects, but also to the spatial context in which they appear: where to position the base, how to manipulate, and where to look while navigating surrounding scene geometry. To address this, we present COWBOY, a scalab…

@@ -21,10 +21,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261211e" />
-  <link rel="stylesheet" href="../assets/annotate.css?v=20261211e" />
-  <script defer src="../assets/workbench-common.js?v=20261211e"></script>
-  <script defer src="../assets/annotate.js?v=20261211e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261214e" />
+  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -368,6 +366,7 @@
         <a class="topbar-brand" href="../index.html">← 首页</a>
         <span class="topbar-sep" aria-hidden="true">/</span>
         <a class="topbar-meta" href="index.html">日报归档</a>
+        
       </div>
       <div class="topbar-right">
         <span class="daily-pager"><a href="2026-11-26.html">‹ 上一期</a><a href="2026-11-28.html">下一期 ›</a></span>
@@ -414,7 +413,7 @@
                       <p class="signal-takeaway">多 Agent 工程在 2026 年的真实收敛点在于把「隔离上下文的验证循环（Devin Review）」与「单请求/MCP 内部的跨智囊升级（Smart Friend / Advisor）」做成低耦合协作层，同时将代码写入主干锁在单线程路径上；决定 Cognition 能否守住技术护城河的关键，在于其专有 SWE 模型能否通过强化学习学会精确校准求助时机并维持低延迟高并发</p>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig1.webp" alt="Multi-Agents: What&#x27;s Actually Working" width="1600" height="1063" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="u:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig1.webp" alt="Multi-Agents: What&#x27;s Actually Working" width="1600" height="1063" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -431,7 +430,7 @@
                       <p class="signal-takeaway">2025 年 AI 编程代理的核心分水岭在于是否严格隔离「只读上下文压缩/检索」与「单线程状态写入」；在模型具备跨实例主动对齐隐式架构假设的能力之前，多代理角色编排框架（Swarm/AutoGen 式）增加的协调失真代价普遍大于并行收益</p>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig1.webp" alt="Don’t Build Multi-Agents" width="1404" height="1228" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig1.webp" alt="Don’t Build Multi-Agents" width="1404" height="1228" loading="lazy"></div></div></div>
                     </div>
                   </div>
                 </article>
@@ -529,96 +528,86 @@
                       <p class="signal-takeaway">2026 年 7 月发表的一手实证论文（arXiv:2607.22807）系统拆解不同编程语言导致 Coding Agent Token 消耗差异的原因：控制题目难度后，OCaml 比 Python 多消耗 1.28x–1.69x Token，Rust 与 Java 亦因模型不同产生额外开销；关键发现是高耗原因并非最终代码长度（OCaml 中位解长度排第二短）…</p>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.png" alt="The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)" width="469" height="441" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.webp" alt="The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)" width="468" height="441" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
                 
-                <article class="signal-item has-plate" data-sector="宏观与金融">
-                  <div class="signal-meta">
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
                     <span class="signal-sec">宏观与金融</span>
-                    <span class="signal-sep" aria-hidden="true">·</span>
-                    <span class="signal-src">信源：<a href="https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers" target="_blank" rel="noopener">Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20) ↗</a></span>
                   </div>
-                  <div class="signal-spread">
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md">$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers</a></h3>
-                      <p class="signal-takeaway">跟进 open_question 中 2026-11-19 ING 5 亿美元数据中心贷款 BWIC 进展：据彭博及 Bisnow 报道，ING 打包出售约 12 笔数据中心贷款（含与 OpenAI/Oracle 新墨西哥州 Project Jupiter 挂钩的 2500 万美元债权及 Vantage、CyrusOne 相关敞口）因出价过低且买家需求冷淡而流拍，ING 已放弃整体 BWIC 并转向逐笔双边洽谈…</p>
-                    </div>
-                    <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:2" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_575847fa_matrix.svg" alt="$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers" width="960" height="542" loading="lazy"></div></div></div>
-                    </div>
-                  </div>
-                </article>
-                
-                <article class="signal-item has-plate" data-sector="AI产业与商业">
-                  <div class="signal-meta">
+                  <div class="signal-rail-src">信源：<a href="https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers" target="_blank" rel="noopener">Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20) ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md">$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers</a></h3>
+                  <p class="signal-takeaway">跟进 open_question 中 2026-11-19 ING 5 亿美元数据中心贷款 BWIC 进展：据彭博及 Bisnow 报道，ING 打包出售约 12 笔数据中心贷款（含与 OpenAI/Oracle 新墨西哥州 Project Jupiter 挂钩的 2500 万美元债权及 Vantage、CyrusOne 相关敞口）因出价过低且买家需求冷淡而流拍，ING 已放弃整体 BWIC 并转向逐笔双边洽谈…</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI产业与商业">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
                     <span class="signal-sec">AI产业与商业</span>
-                    <span class="signal-sep" aria-hidden="true">·</span>
-                    <span class="signal-src">信源：<a href="https://www.founderspodcast.com/" target="_blank" rel="noopener">Founders Podcast (David Senra) · founderspodcast.com &amp; Ask Sage ↗</a></span>
                   </div>
-                  <div class="signal-spread">
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md">[未决问题核验] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客</a></h3>
-                      <p class="signal-takeaway">一手溯源核验：微信文章《这档“一人播客”，让贝佐斯等亿万富翁争相追更》系Fortune于2026-07-06发表的David Senra及《Founders》播客人物特写（Fortune China 2026-11-22编译， Bezos、Daniel Ek、Tobi Lütke、Brian Arm…</p>
-                    </div>
-                    <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_b75af5a1_matrix.svg" alt="[未决问题核验] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客" width="960" height="418" loading="lazy"></div></div></div>
-                    </div>
-                  </div>
-                </article>
-                
-                <article class="signal-item has-plate" data-sector="宏观与金融">
-                  <div class="signal-meta">
+                  <div class="signal-rail-src">信源：<a href="https://www.founderspodcast.com/" target="_blank" rel="noopener">Founders Podcast (David Senra) · founderspodcast.com &amp; Ask Sage ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md">[未决问题核验] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客</a></h3>
+                  <p class="signal-takeaway">一手溯源核验：微信文章《这档“一人播客”，让贝佐斯等亿万富翁争相追更》系Fortune于2026-07-06发表的David Senra及《Founders》播客人物特写（Fortune China 2026-11-22编译， Bezos、Daniel Ek、Tobi Lütke、Brian Arm…</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
                     <span class="signal-sec">宏观与金融</span>
-                    <span class="signal-sep" aria-hidden="true">·</span>
-                    <span class="signal-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm" target="_blank" rel="noopener">Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q ↗</a></span>
                   </div>
-                  <div class="signal-spread">
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md">Caterpillar Financial Services Corporation Form 8-K: $1B Medium-Term Notes Series L Issuance</a></h3>
-                      <p class="signal-takeaway">Caterpillar Financial Services Corporation 提交 Form 8-K 非经常性融资公告，披露于 2026-11-13 发行 Series L 中期票据共 10 亿美元（2026-11-09 定价），包括 4 亿美元 2028 年到期浮动利率票据与 6 亿美元 2028 年到期 4.950% 固定利率票据</p>
-                    </div>
-                    <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:4" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_68325e7a_matrix.svg" alt="Caterpillar Financial Services Corporation Form 8-K: $1B Medium-Term Notes Series L Issuance" width="960" height="475" loading="lazy"></div></div></div>
-                    </div>
-                  </div>
-                </article>
-                
-                <article class="signal-item has-plate" data-sector="AI应用与开发工具">
-                  <div class="signal-meta">
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm" target="_blank" rel="noopener">Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md">Caterpillar Financial Services Corporation Form 8-K: $1B Medium-Term Notes Series L Issuance</a></h3>
+                  <p class="signal-takeaway">Caterpillar Financial Services Corporation 提交 Form 8-K 非经常性融资公告，披露于 2026-11-13 发行 Series L 中期票据共 10 亿美元（2026-11-09 定价），包括 4 亿美元 2028 年到期浮动利率票据与 6 亿美元 2028 年到期 4.950% 固定利率票据</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="AI应用与开发工具">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
                     <span class="signal-sec">AI应用与开发工具</span>
-                    <span class="signal-sep" aria-hidden="true">·</span>
-                    <span class="signal-src">信源：<a href="https://www.3ds.com/store/blue-tokens" target="_blank" rel="noopener">Dassault Systèmes · 2026 Capital Markets Day &amp; Blue Tokens ↗</a></span>
                   </div>
-                  <div class="signal-spread">
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md">Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data</a></h3>
-                      <p class="signal-takeaway">拆解达索系统 2026 资本市场日与 SOLIDWORKS AI 助手（AURA 与 LEO）Blue Tokens 按结果计费规则：合格商业席位一次性获赠 2,100 Blue Tokens，增购包定价 25,000 tokens/1,250 美元/年（12 个月到期、企业租户共享池），仅在 AI 技能成功交付设计/分析结果时扣费</p>
-                    </div>
-                    <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:5" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_db056501_matrix.svg" alt="Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data" width="960" height="475" loading="lazy"></div></div></div>
-                    </div>
-                  </div>
-                </article>
-                
-                <article class="signal-item has-plate" data-sector="宏观与金融">
-                  <div class="signal-meta">
+                  <div class="signal-rail-src">信源：<a href="https://www.3ds.com/store/blue-tokens" target="_blank" rel="noopener">Dassault Systèmes · 2026 Capital Markets Day &amp; Blue Tokens ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md">Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data</a></h3>
+                  <p class="signal-takeaway">拆解达索系统 2026 资本市场日与 SOLIDWORKS AI 助手（AURA 与 LEO）Blue Tokens 按结果计费规则：合格商业席位一次性获赠 2,100 Blue Tokens，增购包定价 25,000 tokens/1,250 美元/年（12 个月到期、企业租户共享池），仅在 AI 技能成功交付设计/分析结果时扣费</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="signal-item is-ledger" data-sector="宏观与金融">
+              <div class="signal-ledger">
+                <div class="signal-rail">
+                  <div class="signal-rail-head">
                     <span class="signal-sec">宏观与金融</span>
-                    <span class="signal-sep" aria-hidden="true">·</span>
-                    <span class="signal-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm" target="_blank" rel="noopener">Xometry, Inc. · SEC Form 8-K / Form 10-Q ↗</a></span>
                   </div>
-                  <div class="signal-spread">
-                    <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md">Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027</a></h3>
-                      <p class="signal-takeaway">Xometry向SEC提交非经常性Form 8-K（Item 8.01）公告，于2026年11月5日发出赎回通知，计划在2026年11月20日赎回全部未转股的约8,500万美元2027年到期1.00%可转换优先票据（按100%本金加应计未付利息现金兑付）</p>
-                    </div>
-                    <div class="signal-media">
-                      <div class="living-plate" data-living-key="d:6" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_8bb2857f_matrix.svg" alt="Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027" width="960" height="439" loading="lazy"></div></div></div>
-                    </div>
-                  </div>
-                </article>
-                
+                  <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm" target="_blank" rel="noopener">Xometry, Inc. · SEC Form 8-K / Form 10-Q ↗</a></div>
+                </div>
+                <div class="signal-copy">
+                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md">Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027</a></h3>
+                  <p class="signal-takeaway">Xometry向SEC提交非经常性Form 8-K（Item 8.01）公告，于2026年11月5日发出赎回通知，计划在2026年11月20日赎回全部未转股的约8,500万美元2027年到期1.00%可转换优先票据（按100%本金加应计未付利息现金兑付）</p>
+                </div>
+              </div>
+            </article>
+            
             <article class="signal-item is-ledger" data-sector="Longevity">
               <div class="signal-ledger">
                 <div class="signal-rail">
@@ -646,7 +635,7 @@
                       <p class="signal-takeaway">David Heinemeier Hansson thinks the agent era is reopening a window in computing that has been closed for decades: the chance to build a new operating system people actually want to use. DHH joins a16z General Partners Martin Casa…</p>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate is-dark" data-living-key="d:8" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_ec09de70_fig1.webp" alt="Why AI Has DHH Working 16-Hour Days" width="770" height="1186" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/2</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate is-dark" data-living-key="d:8" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_ec09de70_fig1.webp" alt="Why AI Has DHH Working 16-Hour Days" width="770" height="1186" loading="lazy"></div></div></div>
                     </div>
                   </div>
                 </article>
@@ -784,7 +773,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利", "sector": "AI应用与开发工具", "source": "Google · Google Cloud · Google Developers", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_c94c7bfe_fig1.webp", "isDark": false, "w": 1240, "h": 960}]}, "u:2": {"title": "Multi-Agents: What's Actually Working", "sector": "AI应用与开发工具", "source": "Cognition · Anthropic · Cursor (Anysphere) · Chroma", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Multi-Agents_%20What%27s%20Actually%20Working.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig1.webp", "isDark": false, "w": 1600, "h": 1063}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig2.webp", "isDark": false, "w": 768, "h": 593}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig3.webp", "isDark": true, "w": 1060, "h": 872}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig4.webp", "isDark": false, "w": 686, "h": 564}]}, "u:3": {"title": "Don’t Build Multi-Agents", "sector": "AI应用与开发工具", "source": "Cognition", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Don%E2%80%99t%20Build%20Multi-Agents.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig1.webp", "isDark": false, "w": 1404, "h": 1228}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig2.webp", "isDark": false, "w": 1408, "h": 1232}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig3.webp", "isDark": false, "w": 1404, "h": 1230}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig4.webp", "isDark": false, "w": 1394, "h": 1218}]}, "u:4": {"title": "快速冲击 750 亿美元估值，Cognition凭什么？", "sector": "AI应用与开发工具", "source": "Cognition · Devin · Cognizant · Fortune", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig1.webp", "isDark": false, "w": 1600, "h": 1202}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig2.webp", "isDark": true, "w": 640, "h": 360}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig3.webp", "isDark": false, "w": 1600, "h": 1121}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig4.webp", "isDark": false, "w": 926, "h": 768}]}, "u:7": {"title": "调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品", "sector": "AI应用与开发工具", "source": "KeyBanc Capital Markets (17th AI x Software Benchmark) · SaaStr · ICONIQ Growth", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig1.webp", "isDark": false, "w": 924, "h": 1000}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig2.webp", "isDark": false, "w": 994, "h": 650}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig3.webp", "isDark": false, "w": 1000, "h": 625}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig4.webp", "isDark": false, "w": 996, "h": 608}]}, "u:8": {"title": "你提供仿真数据和目标，AI自动构建最好的代理模型：BeyondMath Physics Factory", "sector": "AI应用与开发工具", "source": "BeyondMath (Physics Factory / Developer Blog)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E4%BD%A0%E6%8F%90%E4%BE%9B%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E5%92%8C%E7%9B%AE%E6%A0%87%EF%BC%8CAI%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA%E6%9C%80%E5%A5%BD%E7%9A%84%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%EF%BC%9ABeyondMath%20Physics%20Factory.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig2.webp", "isDark": false, "w": 825, "h": 497}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig3.webp", "isDark": false, "w": 825, "h": 310}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig4.webp", "isDark": false, "w": 746, "h": 369}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig5.webp", "isDark": false, "w": 825, "h": 694}]}, "d:1": {"title": "The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)", "sector": "AI应用与开发工具", "source": "arXiv:2607.22807 · Northeastern University & Wellesley College (Wu, Anderson, Guha)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20Best%20Programming%20Language%20for%20Tokenmaxxing_%20An%20Investigation%20of%20Coding%20Agent%20Behavior%20Across%20Programming%20L.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.png", "isDark": false, "w": 469, "h": 441}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_c0731531_matrix.svg", "isDark": false, "w": 960, "h": 491}]}, "d:2": {"title": "$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers", "sector": "宏观与金融", "source": "Bisnow (Matt Wasielewski) · 转引 Bloomberg (2026-11-20)", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_575847fa_matrix.svg", "isDark": false, "w": 960, "h": 542}]}, "d:3": {"title": "[未决问题核验] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客", "sector": "AI产业与商业", "source": "Founders Podcast (David Senra) · founderspodcast.com & Ask Sage", "date": "2026-11-27", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E3%80%8A%E4%B8%80%E4%BA%BA%E6%92%AD%E5%AE%A2%E8%AE%A9%E8%B4%9D%E4%BD%90%E6%96%AF%E8%BF%BD%E6%9B%B4%E3%80%8B%E5%AF%B9%E5%BA%94%E4%BF%A1%E6%BA%90%E7%A1%AE%E8%AE%A4%E4%B8%BA%20David%20Senra%E3%80%8AFounders%E3%80%8B%E6%92%AD%E5%AE%A2.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_b75af5a1_matrix.svg", "isDark": false, "w": 960, "h": 418}]}, "d:4": {"title": "Caterpillar Financial Services Corporation Form 8-K: $1B Medium-Term Notes Series L Issuance", "sector": "宏观与金融", "source": "Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_68325e7a_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:5": {"title": "Dassault Systèmes Will Charge for AI by Usage: What Its 2026 Capital Markets Day Means for SOLIDWORKS Blue Tokens, Licences and Design Data", "sector": "AI应用与开发工具", "source": "Dassault Systèmes · 2026 Capital Markets Day & Blue Tokens", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Dassault%20Syst%C3%A8mes%20Will%20Charge%20for%20AI%20by%20Usage_%20What%20Its%202026%20Capital%20Markets%20Day%20Means%20for%20SOLIDWORKS%20Blue%20Tok.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_db056501_matrix.svg", "isDark": false, "w": 960, "h": 475}]}, "d:6": {"title": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027", "sector": "宏观与金融", "source": "Xometry, Inc. · SEC Form 8-K / Form 10-Q", "date": "2026-11-27", "blogUrl": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md", "frames": [{"src": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/blogs/assets/auto_8bb2857f_matrix.svg", "isDark": false, "w": 960, "h": 439}]}, "d:8": {"title": "Why AI Has DHH Working 16-Hour Days", "sector": "AI应用与开发工具", "source": "The a16z Show (a16z Podcast)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_ec09de70_fig1.webp", "isDark": true, "w": 770, "h": 1186}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_ec09de70_matrix.svg", "isDark": false, "w": 960, "h": 507}]}, "d:10": {"title": "iPhone Air 2 and iPhone 18 Rumored to Feature Thicker Cameras", "sector": "视频与传感器分析", "source": "Engadget (Filipe Espósito CAD 原始披露) · Apple iPhone Air 官方规格基准 (附 Jeff Pu 口径)", "date": "2026-11-27", "blogUrl": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=iPhone%20Air%202%20and%20iPhone%2018%20Rumored%20to%20Feature%20Thicker%20Cameras.md", "frames": [{"src": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/blogs/assets/auto_5c67aafb_matrix.svg", "isDark": false, "w": 960, "h": 546}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "别让白送的A100显卡和100美元过期，把这4个工具接进Antigravity，一个对话框榨干Google会员隐藏福利", "sector": "AI应用与开发工具", "source": "Google · Google Cloud · Google Developers", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%88%AB%E8%AE%A9%E7%99%BD%E9%80%81%E7%9A%84A100%E6%98%BE%E5%8D%A1%E5%92%8C100%E7%BE%8E%E5%85%83%E8%BF%87%E6%9C%9F%EF%BC%8C%E6%8A%8A%E8%BF%994%E4%B8%AA%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9BAntigravity%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%AF%9D%E6%A1%86%E6%A6%A8%E5%B9%B2Google%E4%BC%9A%E5%91%98%E9%9A%90%E8%97%8F%E7%A6%8F%E5%88%A9.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_c94c7bfe_fig1.webp", "isDark": false, "w": 1240, "h": 960}]}, "u:2": {"title": "Multi-Agents: What's Actually Working", "sector": "AI应用与开发工具", "source": "Cognition · Anthropic · Cursor (Anysphere) · Chroma", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Multi-Agents_%20What%27s%20Actually%20Working.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig1.webp", "isDark": false, "w": 1600, "h": 1063}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig2.webp", "isDark": false, "w": 1600, "h": 941}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_bde0c646_fig3.webp", "isDark": false, "w": 900, "h": 448}]}, "u:3": {"title": "Don’t Build Multi-Agents", "sector": "AI应用与开发工具", "source": "Cognition", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Don%E2%80%99t%20Build%20Multi-Agents.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_a9d50029_fig1.webp", "isDark": false, "w": 1404, "h": 1228}]}, "u:4": {"title": "快速冲击 750 亿美元估值，Cognition凭什么？", "sector": "AI应用与开发工具", "source": "Cognition · Devin · Cognizant · Fortune", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%BF%AB%E9%80%9F%E5%86%B2%E5%87%BB%20750%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%EF%BC%8CCognition%E5%87%AD%E4%BB%80%E4%B9%88%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig1.webp", "isDark": false, "w": 1600, "h": 1202}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig2.webp", "isDark": true, "w": 640, "h": 360}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig3.webp", "isDark": false, "w": 1600, "h": 1121}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_169ee463_fig4.webp", "isDark": false, "w": 926, "h": 768}]}, "u:7": {"title": "调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品", "sector": "AI应用与开发工具", "source": "KeyBanc Capital Markets (17th AI x Software Benchmark) · SaaStr · ICONIQ Growth", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%B0%83%E7%A0%94%E4%BA%86%2081%20%E5%AE%B6%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%EF%BC%8C43%25%20%E7%9A%84%E8%80%81%E6%9D%BF%E6%AD%A3%E7%9C%BC%E7%9D%81%E7%9D%81%E7%9C%8B%E7%9D%80%E5%AE%A2%E6%88%B7%E7%94%A8%20AI%20%E9%87%8D%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%A7%E5%93%81.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig1.webp", "isDark": false, "w": 924, "h": 1000}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig2.webp", "isDark": false, "w": 994, "h": 650}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig3.webp", "isDark": false, "w": 1000, "h": 625}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_b008ca56_fig4.webp", "isDark": false, "w": 996, "h": 608}]}, "u:8": {"title": "你提供仿真数据和目标，AI自动构建最好的代理模型：BeyondMath Physics Factory", "sector": "AI应用与开发工具", "source": "BeyondMath (Physics Factory / Developer Blog)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E4%BD%A0%E6%8F%90%E4%BE%9B%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E5%92%8C%E7%9B%AE%E6%A0%87%EF%BC%8CAI%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA%E6%9C%80%E5%A5%BD%E7%9A%84%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%EF%BC%9ABeyondMath%20Physics%20Factory.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig2.webp", "isDark": false, "w": 825, "h": 497}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig3.webp", "isDark": false, "w": 825, "h": 310}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig4.webp", "isDark": false, "w": 746, "h": 369}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_acdbc955_fig5.webp", "isDark": false, "w": 825, "h": 694}]}, "d:1": {"title": "The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)", "sector": "AI应用与开发工具", "source": "arXiv:2607.22807 · Northeastern University & Wellesley College (Wu, Anderson, Guha)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20Best%20Programming%20Language%20for%20Tokenmaxxing_%20An%20Investigation%20of%20Coding%20Agent%20Behavior%20Across%20Programming%20L.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig1.webp", "isDark": false, "w": 468, "h": 441}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_c0731531_fig2.webp", "isDark": false, "w": 941, "h": 797}]}, "d:8": {"title": "Why AI Has DHH Working 16-Hour Days", "sector": "AI应用与开发工具", "source": "The a16z Show (a16z Podcast)", "date": "2026-11-27", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_ec09de70_fig1.webp", "isDark": true, "w": 770, "h": 1186}]}, "d:10": {"title": "iPhone Air 2 and iPhone 18 Rumored to Feature Thicker Cameras", "sector": "视频与传感器分析", "source": "Engadget (Filipe Espósito CAD 原始披露) · Apple iPhone Air 官方规格基准 (附 Jeff Pu 口径)", "date": "2026-11-27", "blogUrl": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=iPhone%20Air%202%20and%20iPhone%2018%20Rumored%20to%20Feature%20Thicker%20Cameras.md", "frames": [{"src": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/blogs/assets/auto_5c67aafb_matrix.svg", "isDark": false, "w": 960, "h": 546}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };

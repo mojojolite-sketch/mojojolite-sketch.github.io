@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-14 | AI医药 · 分布式计算 · AI产业与商业 · AI训练与数据 · AI应用与开发工具 · 具身智能 · 宏观与金融（2 篇主动收录 · 16 篇信源推荐：Kaon · a16z · UCSF Chang Lab · NEJM / Nature / Science、Siemens Energy FY2026 年报 · WNT Energy Research (Tony Hwong)、SEC EDGAR (Tempus AI, Inc.)、DeepSeek（深度求索）、Scale AI Labs） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-14.html) · [Markdown](2026-12-14.md) |
 | 2026-12-12 | 具身智能 · AI应用与开发工具 · AI训练与数据 · 宏观与金融 · AI产业与商业（3 篇主动收录 · 9 篇信源推荐：UC Berkeley Specialist (Qiayuan Liao & Yufeng Chi) · KIWI (Lingfeng Sun)、Hercules · BigGo Finance、Google DeepMind、CMU · arXiv:2607.18695、近畿産業信用組合） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-12.html) · [Markdown](2026-12-12.md) |
 | 2026-12-11 | AI医药 · AI应用与开发工具 · 具身智能 · 宏观与金融 · Longevity · AI训练与数据 · AI产业与商业 · 分布式计算（1 篇主动收录 · 9 篇信源推荐：Valkai、Andreessen Horowitz (a16z)、Bending Spoons Investor Relations、AJCN (Carter et al.) · Nick Norwitz (N=1)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-11.html) · [Markdown](2026-12-11.md) |
 | 2026-12-10 | AI应用与开发工具 · 具身智能 · 视频与传感器分析 · AI产业与商业 · BookList · 宏观与金融 · AI训练与数据 · 分布式计算（4 篇主动收录 · 10 篇信源推荐：Flow Engineering 官方文档与产品架构（flowengineering.com）、NVIDIA (arXiv:2612.13193)、Robot001 (Cybertron001 原创评述 · 交叉核查 Tesla SEC / 斯凯孚-绿的 / 上银 / 北特 / 科达利一手披露)、MIT LAMM (arXiv:2611.41809)、Silynxcom Ltd. (NYSE American: SYNX · SEC Form 6-K Ex. 99.1)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-10.html) · [Markdown](2026-12-10.md) |
