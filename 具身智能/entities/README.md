@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 274 | 171 | 126 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 275 | 171 | 127 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 195 | 325 | 150 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 20 | 20 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 103 | 147 | 98 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 105 | 148 | 98 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -222,7 +222,7 @@
 | Chenyuan Zhou | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Chenyuan%20Zhou.md) |
 | Christen Millerdurai | [huggingface](https://huggingface.co/chris10) | [EgoForce: Forearm-Guided Camera-Space 3D Hand…](https://arxiv.org/abs/2605.12498) | 1 | 1 | 1 | EgoForce 作者 Hugging Face | [查看档案](people/Christen%20Millerdurai.md) |
 | Christopher Luey | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luey%2C+Christopher) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Christopher Luey arXiv 作者索引 | [查看档案](people/Christopher%20Luey.md) |
-| Cody Poh (@0xhopydoc) | [X](https://x.com/0xhopydoc) | [@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长…](https://x.com/0xhopydoc/status/2126359696009241078) | 1 | 1 | 2 | Pantera Capital 投资分析师（前麦肯锡顾问），合著 Pantera 机器人研报《Machines Have Entered T… | [查看档案](people/Cody%20Poh%20%28%400xhopydoc%29.md) |
+| Cody Poh (@0xhopydoc) | [X (Twitter)](https://x.com/0xhopydoc) | [@0xhopydoc (Cody Poh)：最近花了很多时间思考机器人数据采集这个行业会长…](https://x.com/0xhopydoc/status/2126359696009241078) | 1 | 1 | 2 | Pantera Capital 投资分析师，前 McKinsey 顾问 | [查看档案](people/Cody%20Poh%20%28%400xhopydoc%29.md) |
 | ColinYu1 | [GitHub](https://github.com/ColinYu1) | [OmniTacTune: Policy-Agnostic Real-World RL fo…](https://arxiv.org/abs/2607.03723) | 1 | 1 | 2 | Kelin Yu 官方代码托管入口。 | [查看档案](people/ColinYu1.md) |
 | Constantin Venhoff | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Constantin%20Venhoff.md) |
 | Daisy Wolf | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Daisy%20Wolf.md) |
@@ -444,6 +444,7 @@
 | 励民 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%8A%B1%E6%B0%91.md) |
 | 姜旭 (Roger Jiang) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%A7%9C%E6%97%AD%20%28Roger%20Jiang%29.md) |
 | 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [具身智能的仿真热潮，又回来了？](https://mp.weixin.qq.com/s/gNVvXsQNGKKCptMgt7YzQg) +3 | 3 | 4 | 8 | 现场实物对比观察快照归档 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 尹炜 | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/%E5%B0%B9%E7%82%9C.md) |
 | 弋力 (Li Yi) | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%8B%E5%8A%9B%20%28Li%20Yi%29.md) |
 | 张巍 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%BC%A0%E5%B7%8D.md) |
 | 张正涛 | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/%E5%BC%A0%E6%AD%A3%E6%B6%9B.md) |
@@ -700,6 +701,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 42HOW Robotics | [tech\_media](https://ai.42how.com/en) | [LimX Dynamics Launches Skill Store to Deploy …](https://ai.42how.com/en/article/limx-oli-robot-skill-store) | 1 | 1 | 2 | 具身智能现场报道渠道 | [查看档案](labs/42HOW%20Robotics.md) |
+| AI科技评论（雷峰网） | [web](https://www.leiphone.com/) | [独家\| 地平线世界模型负责人尹炜创业，获超亿元天使轮融资](https://finance.sina.com.cn/wm/2026-12-10/doc-inkcqzns9737679.shtml) | 1 | 1 | 5 | — | [查看档案](labs/AI%E7%A7%91%E6%8A%80%E8%AF%84%E8%AE%BA%EF%BC%88%E9%9B%B7%E5%B3%B0%E7%BD%91%EF%BC%89.md) |
 | Allen Institute for AI (Ai2) | [Official](https://allenai.org/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) +1 | 2 | 2 | 4 | Ai2 PRIOR / Molmo 团队 | [查看档案](labs/Allen%20Institute%20for%20AI%20%28Ai2%29.md) |
 | allenai | [GitHub](https://github.com/allenai) | [MolmoAct2](https://arxiv.org/abs/2605.02881) +1 | 2 | 2 | 3 | 开源 MolmoAct2 权重、训练代码与三大机器人数据集 | [查看档案](labs/allenai.md) |
 | Amazon FAR | [Official Website](https://www.amazon.science/) | [Haozhi Qi's Homepage](https://haozhi.io/) | 1 | 1 | 3 | Amazon FAR 科研归属 | [查看档案](labs/Amazon%20FAR.md) |
@@ -796,12 +798,13 @@
 | 投资界 (PEDaily) | [Official Site](https://news.pedaily.cn/) | [港科大教授权龙二次创业，成立Envision AI押注空间与物理AI（投资界 2026-1…](https://news.pedaily.cn/202611/572356.shtml) | 1 | 1 | 4 | 首发格秩科技成立报道 | [查看档案](labs/%E6%8A%95%E8%B5%84%E7%95%8C%20%28PEDaily%29.md) |
 | 招商局狮子山人工智能实验室 (LionRock AI Lab) | [Hugging Face](https://huggingface.co/cmriat) | [cmriat/lion-ER-35B-A3B (驭物™ Lion-ER-35B-A3B —…](https://huggingface.co/cmriat/lion-ER-35B-A3B) | 1 | 1 | 3 | • 招商局先进技术研究院（CMRIAT）下属狮子山人工智能实验室官方开源平台。 • 聚焦具身智能推理大模型（驭物™ Lion-ER-35B-… | [查看档案](labs/%E6%8B%9B%E5%95%86%E5%B1%80%E7%8B%AE%E5%AD%90%E5%B1%B1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%20%28LionRock%20AI%20Lab%29.md) |
 | 搜狐科技 | [Official Website](https://www.sohu.com/) | [PHYMI 费莫一科技发布首款 Physical Agent 产品 Sagi（萨其玛）](https://www.sohu.com/a/1095313579_120419281) | 1 | 1 | 2 | 刊载 2026-10-28 Sagi 新品发布专访报道 | [查看档案](labs/%E6%90%9C%E7%8B%90%E7%A7%91%E6%8A%80.md) |
-| 新浪科技 (TechWeb) | [web](https://finance.sina.com.cn/) | [瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) | 1 | 1 | 2 | 重新按UTF-8清洗抓取，修复前序乱码风险 | [查看档案](labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) |
+| 新浪科技 (TechWeb) | [web](https://finance.sina.com.cn/) | [瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) +1 | 2 | 2 | 7 | — | [查看档案](labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) |
 | 晚点LatePost | [官方网站](https://www.latepost.com/) | [对话千寻高阳：GPT-6 之后，具身公司还有独立存在的必要吗？](https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ) | 1 | 1 | 4 | 与库内既有晚点LatePost主体对齐 | [查看档案](labs/%E6%99%9A%E7%82%B9LatePost.md) |
 | 界面新闻 | [Official Website](https://www.jiemian.com/) | [费莫一科技完成近亿美元种子轮融资](https://www.jiemian.com/article/15072607.html) | 1 | 1 | 2 | 刊发 PHYMI 近亿美元种子轮融资快讯 | [查看档案](labs/%E7%95%8C%E9%9D%A2%E6%96%B0%E9%97%BB.md) |
 | 硅谷101 | [YouTube](https://www.youtube.com/@TheValley101) | [“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大…](https://www.youtube.com/watch?v=YRm4UuK-_tY) | 1 | 1 | 2 | 硅谷101主频道，发布Alignment 2026大会现场视频。 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
 | 西湖大学 | [official\_website](https://www.westlake.edu.cn/) | [三年前布局，今年爆火丨西湖大学成立新中心](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) | 1 | 1 | 3 | 西湖世界模型研究中心主办高校官方发布源 | [查看档案](labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) |
-| 证券之星 (Stockstar) | [Official Site](https://wap.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 0 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F%20%28Stockstar%29.md) |
+| 证券之星 | [web](https://www.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 5 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F.md) |
+| 证券之星 (Stockstar) | [Official Site](https://wap.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 5 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F%20%28Stockstar%29.md) |
 
 
 待补账号入口：36氪创投平台、Carnegie Mellon University (CMU)、DRONELIFE、Eidon AI (@eidon\_ai)、KAIST、NVIDIA、NVIDIA & Skild AI、NVIDIA GEAR Lab、NVIDIA Research、NVIDIA Research · Stanford、Newton Physics、Shenyuan Gao, Linxi "Jim" Fan et al. (NVIDIA / UC Berkeley / Stanford / UT Austin)、UAV Coach、UC Berkeley BAIR & Google DeepMind、UC Berkeley BAIR (Qiyang Li, Zhiyuan Zhou, Charles Xu, Sergey Levine)、UCSD、Unmanned Safety Institute (FlyUSI)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)、丰翼无人机 (SF Express)、柏川数据官方新闻稿（具身之家全文刊载）、界面新闻、财联社 / 科创板日报、速新闻（宿迁日报社官方媒体）。

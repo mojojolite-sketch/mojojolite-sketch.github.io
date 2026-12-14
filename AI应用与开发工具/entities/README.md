@@ -94,7 +94,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @benedictevans (X) | [X](https://x.com/benedictevans) | [The Missing Layer Between AI Models and Real …](https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ) | 1 | 1 | 0 | — | [查看档案](people/%40benedictevans%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +1 | 2 | 2 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| Alex Heath | [Official Website](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +5 | 6 | 6 | 11 | Alex Heath 创办的科技通讯与播客主站 YouTube Shorts 切片发布频道 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [website](https://sources.news/)、[youtube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +5 | 6 | 6 | 11 | Alex Heath 创办的科技报道与播客平台首页 发布完整访谈视频与短视频切片 | [查看档案](people/Alex%20Heath.md) |
 | Ali Ghodsi | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ali%20Ghodsi.md) |
 | Andrew Mager | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Andrew%20Mager.md) |
 | Anish Acharya | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Anish%20Acharya.md) |

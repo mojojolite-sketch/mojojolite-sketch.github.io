@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 52 | 43 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 68 | 73 | 45 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 50 | 41 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 66 | 74 | 45 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 17 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -53,6 +53,7 @@
 | Palo Alto Networks | [Investor Relations](https://investors.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/) | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Pangram Labs | [Official Website](https://www.pangram.com/) | [查看档案](companies/Pangram%20Labs.md) |
+| Robinhood | [website](https://robinhood.com/) | [查看档案](companies/Robinhood.md) |
 | Sabrina Halper | [website](https://www.sabrinahalper.com/) | [查看档案](people/Sabrina%20Halper.md) |
 | Sabrina Halper | [youtube](https://www.youtube.com/@SabrinaHalper) | [查看档案](people/Sabrina%20Halper.md) |
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam) | [查看档案](people/Sam%20Altman.md) |
@@ -76,8 +77,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @brianmcc (X) | [X](https://x.com/brianmcc) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) | 1 | 1 | 1 | Brian McCullough（《How the Internet Happened》作者） | [查看档案](people/%40brianmcc%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +2 | 3 | 3 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| Alex Davis | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alex%20Davis.md) |
-| Alex Heath | [Official Website](https://sources.news/)、[YouTube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +15 | 10 | 16 | 20 | Alex Heath 创办的科技通讯与播客主站 YouTube Shorts 切片发布频道 Sources 主理人及访谈提问者 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [website](https://sources.news/)、[youtube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath)、[youtube](https://www.youtube.com/@alexeheath) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +13 | 10 | 14 | 23 | Alex Heath 创办的科技报道与播客平台首页 发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources … | [查看档案](people/Alex%20Heath.md) |
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
@@ -112,14 +112,13 @@
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
 | Sean Rad (@seanrad) | [X](https://x.com/seanrad) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Sean Rad 官方 X 账号 | [查看档案](people/Sean%20Rad%20%28%40seanrad%29.md) |
 | Shaun Maguire | [X](https://x.com/shaunmmaguire) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) +1 | 1 | 2 | 3 | — | [查看档案](people/Shaun%20Maguire.md) |
-| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +6 | 7 | 7 | 12 | — | [查看档案](people/Sources%20Podcast.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [TIME magazine owner Marc Benioff says more AI…](https://www.youtube.com/shorts/yxndxNh5Rek) +4 | 5 | 5 | 10 | — | [查看档案](people/Sources%20Podcast.md) |
 | Thibaut Ceyrolle | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Thibaut%20Ceyrolle.md) |
 | Tim Pool | — | 待补 | 1 | 0 | 6 | — | [查看档案](people/Tim%20Pool.md) |
 | Tobi Lütke | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Tobi%20L%C3%BCtke.md) |
 | Tom Brown | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Tom%20Brown.md) |
 | Tomasz Tunguz | [Official Site](https://tomtunguz.com/) | [The 10x Wall](https://tomtunguz.com/the-10x-wall/) | 1 | 1 | 1 | — | [查看档案](people/Tomasz%20Tunguz.md) |
 | Victor Huang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Huang%2C+Victor) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Victor%20Huang.md) |
-| Vlad Tenev | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Vlad%20Tenev.md) |
 | Will DePue | [x](https://x.com/willdepue)、[website](https://willdepue.net/) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) +1 | 1 | 2 | 5 | 前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants … | [查看档案](people/Will%20DePue.md) |
 | Will Manidis | [作者独立网站](https://willmanidis.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力… | [查看档案](people/Will%20Manidis.md) |
 | Yuguang (YG) Yuan | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Yuguang%20%28YG%29%20Yuan.md) |
@@ -153,7 +152,6 @@
 | Chronosphere | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Chronosphere.md) |
 | CyberArk | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/CyberArk.md) |
 | DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
-| Disruptive | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Disruptive.md) |
 | Eventbrite | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Eventbrite.md) |
 | Facebook | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Facebook.md) |
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/)、[GitHub](https://github.com/fal-ai) | [The work and the people behind the build](https://fal.ai/blog/the-work-and-the-people-behind-the-build) | 1 | 1 | 2 | AI 生成式媒体推理基础设施与 Serverless 云平台 开源 FlashPack 等推理基础设施代码库 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
@@ -163,8 +161,6 @@
 | GF Securities | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/GF%20Securities.md) |
 | GF Securities Co., Ltd. | [web](https://www.gf.com.cn/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](companies/GF%20Securities%20Co.%2C%20Ltd..md) |
 | Google | [Official Site](https://blog.google/) | [Sundar Pichai on what's next for Google Gemin…](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets) | 1 | 1 | 2 | Google 官方发布与产品进展信源 | [查看档案](companies/Google.md) |
-| Granola | — | 待补 | 2 | 0 | 2 | — | [查看档案](companies/Granola.md) |
-| Groq | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Groq.md) |
 | IDC | [Official Site](https://www.idc.com/) | [IDC：半年出货 2.5 万台，同比增长432.1%：全球人形机器人商业化探索持续升温](https://www.idc.com/resource-center/blog/%E5%8D%8A%E5%B9%B4%E5%87%BA%E8%B4%A7-2-5-%E4%B8%87%E5%8F%B0%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF432-1%EF%BC%9A%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A/) | 1 | 1 | 2 | 市场研究与咨询机构 | [查看档案](companies/IDC.md) |
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 1.01): Agreement t…](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) +2 | 1 | 3 | 3 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
@@ -183,7 +179,8 @@
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Pangram Labs | [Official Website](https://www.pangram.com/) | [Technical Report on the Pangram AI-Generated …](https://arxiv.org/abs/2402.14873) | 1 | 1 | 8 | — | [查看档案](companies/Pangram%20Labs.md) |
 | Qualcomm | [机构官网](https://www.qualcomm.com/) | [Qualcomm Official 6G Trajectory, 3GPP Release…](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa) | 1 | 1 | 2 | Qualcomm 官方网站与新闻中心 | [查看档案](companies/Qualcomm.md) |
-| Robinhood | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Robinhood.md) |
+| Reflection AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Reflection%20AI.md) |
+| Robinhood | [website](https://robinhood.com/) | [Robinhood’s CEO on letting AI trade your mone…](https://sources.news/p/robinhood-ceo-ai-trading) | 1 | 1 | 3 | Robinhood Markets 官方网站 | [查看档案](companies/Robinhood.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 2 | 1 | 4 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
 | Silver Lake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Silver%20Lake.md) |
 | Snapchat | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/Snapchat.md) |
