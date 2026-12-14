@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 12 | 7 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 38 | 39 | 19 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 40 | 41 | 19 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 7 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 10 | 12 | 5 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -21,6 +21,7 @@
 | @JorgeCondeBio (X) | [X](https://x.com/JorgeCondeBio) | [查看档案](companies/%40JorgeCondeBio%20%28X%29.md) |
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [查看档案](companies/%40OpenAI%20%28X%29.md) |
 | a16z YouTube | [youtube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
+| D3 Bio | [Web](https://www.d3bio.com/) | [查看档案](companies/D3%20Bio.md) |
 | Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [查看档案](people/Daphne%20Koller.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/) | [查看档案](companies/insitro.md) |
 | insitro | [Official Website](https://www.insitro.com/) | [查看档案](companies/insitro.md) |
@@ -71,14 +72,16 @@
 | @JorgeCondeBio (X) | [X](https://x.com/JorgeCondeBio) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) | 1 | 1 | 3 | — | [查看档案](companies/%40JorgeCondeBio%20%28X%29.md) |
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) | 1 | 1 | 3 | OpenAI 官方 X 账号 | [查看档案](companies/%40OpenAI%20%28X%29.md) |
 | AlphaFold | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AlphaFold.md) |
+| AstraZeneca | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/AstraZeneca.md) |
 | Chai Discovery | [公司官网](https://www.chaidiscovery.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融… | [查看档案](companies/Chai%20Discovery.md) |
 | Chemify | [公司官网](https://www.chemify.io/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 英国格拉斯哥自动化化学合成公司，通过χDL化学编程语言驱动工业级Chemifarm无人反应堆，2025-2026年完成超5,000万美元B轮… | [查看档案](companies/Chemify.md) |
 | Cradle | [公司官网](https://www.cradle.bio/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 欧洲生成式AI蛋白质优化SaaS龙头，累计融资超1亿美元（IVP领投7,300万美元B轮），向诺和诺德（Novo Nordisk）、强生（J… | [查看档案](companies/Cradle.md) |
+| D3 Bio | [Web](https://www.d3bio.com/) | [Guardant Health Announces Strategic Partnersh…](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) +2 | 1 | 3 | 2 | — | [查看档案](companies/D3%20Bio.md) |
 | Emerald Cloud Lab | [公司官网](https://www.emeraldcloudlab.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 远程云实验室先驱，开发SLL符号实验室语言接入200+台仪器；因重资产自建实验室高折旧与低满载率于2024年关闭南旧金山实验室，转向为药企输… | [查看档案](companies/Emerald%20Cloud%20Lab.md) |
 | Exact Sciences | [公司官网](https://www.exactsciences.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) | 1 | 1 | 2 | 全球结直肠癌无创早筛龙头（核心产品Cologuard及二代Cologuard Plus，2026年3月被雅培Abbott并购）；BLUE-C… | [查看档案](companies/Exact%20Sciences.md) |
 | Generate Biomedicines | [公司官网](https://generatebiomedicines.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司… | [查看档案](companies/Generate%20Biomedicines.md) |
 | GRAIL | [公司官网](https://grail.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +1 | 2 | 2 | 2 | — | [查看档案](companies/GRAIL.md) |
-| Guardant Health | [公司官网](https://guardanthealth.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +2 | 3 | 3 | 3 | — | [查看档案](companies/Guardant%20Health.md) |
+| Guardant Health | [Web](https://guardanthealth.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +2 | 3 | 3 | 5 | — | [查看档案](companies/Guardant%20Health.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/)、[Official Website](https://www.insitro.com/)、[Official Website](https://www.insitro.com/publications-press/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) +5 | 1 | 6 | 3 | insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单 | [查看档案](companies/insitro.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [A pooled Cell Painting CRISPR screening platf…](https://www.nature.com/articles/s41467-025-66778-6) +1 | 1 | 2 | 3 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | Kaon | [Official Website](https://kaon.bio/)、[X](https://x.com/KaonBrain) | [Kaon Official Site — Deciphering the Neural C…](https://kaon.bio/) | 1 | 1 | 3 | Kaon 官网 Kaon 官方 X 账号 | [查看档案](companies/Kaon.md) |
@@ -90,14 +93,14 @@
 | Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [Artificial intelligence in drug discovery — w…](https://www.nature.com/articles/s41573-026-01496-2) | 1 | 1 | 3 | 药学综述同行评审期刊 | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
 | Neuralink | [Official Website](https://neuralink.com/) | [Clinical Trials (PRIME & VOICE) — Neuralink](https://neuralink.com/trials/) +1 | 1 | 2 | 3 | Neuralink 主站 | [查看档案](companies/Neuralink.md) |
 | Novo Nordisk | [公司官网](https://www.novonordisk.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 全球GLP-1与多肽药物巨头诺和诺德，与MIT Pentelute实验室及Broad研究所在口服多肽、自动化大分子合成及靶向递送领域开展长期… | [查看档案](companies/Novo%20Nordisk.md) |
-| OpenAI | [web](https://openai.com/) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) +5 | 2 | 6 | 7 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [机构官网](https://openai.com/) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) +5 | 2 | 6 | 7 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | Orchestra Bio | [Official Website](https://orchestra.bio/) | [Orchestra Bio is joining OpenAI (Official Hom…](https://orchestra.bio/) | 1 | 1 | 3 | 药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI | [查看档案](companies/Orchestra%20Bio.md) |
 | Paradromics | [Official Website](https://paradromics.com/) | [Connexus BCI & Connect-One Clinical Study — P…](https://paradromics.com/) +1 | 1 | 2 | 3 | Paradromics 主站 | [查看档案](companies/Paradromics.md) |
 | Recursion Pharmaceuticals | [公司官网](https://www.recursion.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) +1 | 2 | 2 | 3 | — | [查看档案](companies/Recursion%20Pharmaceuticals.md) |
 | Sarepta Therapeutics | [公司官网](https://www.sarepta.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在N… | [查看档案](companies/Sarepta%20Therapeutics.md) |
-| Scale AI Labs | [official\_blog](https://labs.scale.com/) | [CliniCARE-Bench: Clinical Calibrated Audit of…](https://arxiv.org/abs/2608.07796) | 1 | 1 | 1 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
+| Scale AI Labs | [web](https://labs.scale.com/) | [CliniCARE-Bench: Clinical Calibrated Audit of…](https://arxiv.org/abs/2608.07796) | 1 | 1 | 1 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Tacit Labs | [web](https://www.tacitlabs.co/)、[x](https://x.com/tacitlabsco) | [Announcing Tacit Labs' Series A & Company Blo…](https://www.tacitlabs.co/) +1 | 1 | 2 | 4 | — | [查看档案](companies/Tacit%20Labs.md) |
-| Tempus AI | [website](https://www.tempus.com/)、[website](https://investors.tempus.com/) | [Tempus AI, Inc. (NASDAQ: TEM) Q3 2026 Form 10…](https://www.sec.gov/edgar/browse/?CIK=0001717115) +1 | 2 | 2 | 2 | SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI | [查看档案](companies/Tempus%20AI.md) |
+| Tempus AI | [website](https://www.tempus.com/)、[website](https://investors.tempus.com/) | [Tempus AI, Inc. (NASDAQ: TEM) Q3 2026 Form 10…](https://www.sec.gov/edgar/browse/?CIK=0001717115) +1 | 2 | 2 | 5 | SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI | [查看档案](companies/Tempus%20AI.md) |
 | Valkai | [web](https://www.valkai.com/) | [Introducing Valkai & How It Works - Agent Sys…](https://www.valkai.com/how-it-works) | 1 | 1 | 0 | 官方产品说明、新闻稿与安全合规中心唯一一手站点 | [查看档案](companies/Valkai.md) |
 | Verily | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Verily.md) |
 | Xaira Therapeutics | [公司官网](https://www.xaira.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由David Baker与前基因泰克CSO Marc Tessier-Lavigne于2024年4月联合创立的AI制药旗舰公司，首轮融资超1… | [查看档案](companies/Xaira%20Therapeutics.md) |
@@ -113,7 +116,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +4 | 4 | 5 | 10 | a16z 主站 | [查看档案](funds/a16z.md) |
+| a16z | [website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +4 | 4 | 5 | 10 | — | [查看档案](funds/a16z.md) |
 | Sequoia Capital | [web](https://sequoiacap.com/) | [Partnering with Tacit Labs: Advancing the Sci…](https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier) | 1 | 1 | 4 | — | [查看档案](funds/Sequoia%20Capital.md) |
 | 上海天使会 | [机构官网](https://www.angelcoinvest.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 长三角早期科技成果转化与联合天使投资平台，参与肽为生物2026年11月数千万元天使轮联合投资。 | [查看档案](funds/%E4%B8%8A%E6%B5%B7%E5%A4%A9%E4%BD%BF%E4%BC%9A.md) |
 | 道生资本 (Daocin Capital) | [机构官网](http://www.daocin.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 由唯品会联合创始人吴彬于2015年创立的早期风险投资机构（杭州道生灵境等主体），独家投资肽为生物数百万元种子轮。 | [查看档案](funds/%E9%81%93%E7%94%9F%E8%B5%84%E6%9C%AC%20%28Daocin%20Capital%29.md) |

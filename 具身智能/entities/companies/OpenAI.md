@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：• 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。
 - 关联账号与官方入口：
-  - web（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9`
+  - 机构官网（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -35,15 +35,15 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [聊完 50 位一线从业者，他发现机器人数据公司更像早期 Uber](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)
+### [There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)
 
-2026-12-11 · 来源：Yoni Rechtman / 99% Derisible (Slow Ventures) · 状态：有来源缺口
+2026-12-10 · 来源：Yoni Rechtman / 99% Derisible (Slow Ventures) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md) · [微信原件](../../../../raw/e9d96eee5cc8cfea7f5b8022cfaa09b041940c541d0dbff1900f4aa92e96800d) · 固定版本 `digest-material-e9d96eee5cc8cfea7f5b8022cfaa09b041940c541d0dbff1900f4aa92e96800d@1`
 
-> 机器人没有免费语料，所有训练数据都得靠人在现实世界一小时一小时硬造出来。也正因为这个看似笨重的起点，机器人数据公司很难一直只当卖数据的外包商，最后跑出来的赢家，大概率都会长成帮工厂把机器人真正用起来的部署公司。
+> 机器人没有免费语料，所有训练数据都得靠人在现实世界一小时一小时硬造出来。
 
-> 他们在 120 个多步抓取任务的评测集 RoboLab-120 上做了一次正面对比，把通用大模型 GPT-6 Astra 直接拿来当机器人策略，不经额外的机器人数据微调。
+> 单纯卖训练数据，现金流可以很漂亮，但终局价值很低。
 
 关联一手材料：
 
@@ -115,8 +115,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Yoni Rechtman 一手长文嵌入幻灯片引用 Science Robotics 测算提及机器人训练数据规模落后 2020 年 GPT-3 约 8,000 倍、单小时采集成本区间 1 至 200 USD，但全文正文及伴随链接未披露该 Science Robotics 文献的具体卷期及跨模态折算口径（视频小时数与文本 token 的换算基准）。（关联：[《聊完 50 位一线从业者，他发现机器人数据公司更像早期 Uber》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
-- `not_disclosed`：一手资料未披露早期机器人部署公司（Deployco）采用遥操作兜底时的具体人机配比、单工位硬件回本周期及不同制造行业场景下的实际毛利率区间。（关联：[《聊完 50 位一线从业者，他发现机器人数据公司更像早期 Uber》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
+- `unavailable`：Yoni Rechtman 原文附带的 Slide Deck 未在归档正文中展开，其中引用 Science Robotics 对比 GPT-3 约 8000 倍数据规模差距的具体换算口径未能直接核验。（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
+- `not_disclosed`：Astranomy 评测在模型推理期间暂停 RoboLab-120 仿真，且未披露 GPT-6 Astra 服务端内部推理架构或隐藏工具细节，强接触装配与动态产线实时响应表现尚未验证。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
+- `unverified_claim`：实体关系入库跳过 (Yoni Rechtman --controls\_account--\> 99% Derisible)：谓词 'controls\_account' 不允许 to 实体类型 'product'（仅允许 \['account'\]）（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
 - `not_disclosed`：格秩科技（Envision AI）截至 2026-11-26 尚未上线独立官方网站、技术白皮书或以公司实体名义开源的代码仓库与模型权重；文章与同期媒体所称“单场景建模成本从 100-600 美元压低至 10 美元以内”“推理耗时从小时级降至分钟级”“3000 万份空间物理数据资产及 500 万复杂场景”“数亿元天使轮具体金额及多家海内外大厂商业创收规模”均无独立第三方评测、审计或合同明细公开披露。（关联：[《苹果背后的华人科学家，要做一家物理AI独角兽》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
 - `pending_verification`：工商信息披露该公司主体为格秩科技（深圳）有限公司（2026 年 6 月注册，注册资本约 126.697 万元人民币），媒体报道的 2026 年 11 月数亿元融资投资方包括元禾原点、君联资本、南山战新投、初心资本、云天使基金、和利资本与 DreamTech（追梦每刻）等，具体工商股权比例变更与分期交割条款尚待进一步核实；张飞虎在 6D.ai 官网/新闻稿中的确切联合创始人头衔亦待牛津/Niantic 原始档案复核。（关联：[《苹果背后的华人科学家，要做一家物理AI独角兽》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
 - `not_disclosed`：格秩科技在重工制造厂房与刚体机械传动（凸轮、槽轮、液压杆）演示中未披露单卡推理帧率（FPS）、几何碰撞穿模率定量指标、可变形/流体/柔性布料接触仿真能力边界，以及其与张飞虎此前创办的 DreamTech（2023 年成立，2026-11-19 刚刚开源 Direct3D-V3）之间的知识产权切分或并表关系。（关联：[《苹果背后的华人科学家，要做一家物理AI独角兽》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)）
@@ -129,7 +130,7 @@
 - `pending_verification`：实验在等待大模型 API 期间暂停物理仿真时钟、仅覆盖 DROID 拾取放置任务且每任务仅测 5 个固定种子（0–4），缺少动态连续物理环境、接触富集装配与真机闭环部署实测；Astranomy 正式 arXiv 预印本页面当前仍标注 coming soon。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 - `not_disclosed`：闭源托管模型（GPT-6 Astra / Codex）服务端内部是否启用未公开系统工具或推理加速策略未予披露，无法将底层模型原生能力与服务端脚手架完全剥离。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 
-- [《聊完 50 位一线从业者，他发现机器人数据公司更像早期 Uber》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)：已直接抓取并完整归档一手英文全文：Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在个人 Substack《99% Derisible》发布的《There is no internet for robots》（https://99d.substack.com/p/building-the-robot-corpus ，正文 3,899 词 / 23,855 字符，含 11 个完整章节、12 张嵌入式演示幻灯片、伴随 DocSend 演示稿 https://docsend.com/view/ep78qivf4anzyr4w ，以及《Data to deployment》《The Task Factory》《Spiritual Salvation Through AI》站内超链接），并结合 NVIDIA Seattle Robotics Lab 的 CoRL 2026 LBR 实证报告《Astranomy》（https://research.nvidia.com/labs/srl/projects/astranomy/）与硬件执行层「天机」（广东天机智能系统有限公司）核查及《Incidental Producers》跨文章推演完成全量改写；已合并同源 X 长文镜像 https://x.com/yrechtman/status/2131042026183434657 （@yrechtman，X 版 DocSend 链接 https://docsend.com/view/853rehdptchfh9se ）
+- [《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)：已穿透至两份上游一手原件：1) Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在 Substack 专栏 99% Derisible 发布的原文；2) NVIDIA Seattle Robotics Lab 于 2026-10-14 发布的 CoRL 2026 LBR 研究 Astranomy（评测 GPT-6 Astra 在 RoboLab-120 上的表现）。已完成两份一手材料的数据对齐、成本与失效边界核查。
 - [《苹果背后的华人科学家，要做一家物理AI独角兽》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)：微信原文（新质动能，2026-11-26）系对 2026-11-25 多家科技媒体同日首发通稿的二次改写。本工作台穿透抓取了首发专访报道（量子位、投资界）、团队前期已发表的算法谱系原件（HKUST/Altizure MVSNet arXiv:1804.02505；DreamTech Direct3D-S2 arXiv:2505.17412；SIGGRAPH Asia 2026 / ACM TOG Direct3D-V3；蚂蚁灵波 LingBot-Map arXiv:2604.14141 与 LingBot-World 2.0 arXiv:2607.07534）、NVIDIA Seattle Robotics Lab 的 RoboLab-120 实测报告（Astranomy）、NYU AdaJEPA（arXiv:2606.32026）及 2020 年 Niantic 收购 6D.ai 原始报道。逐项核实了团队谱系与 74.8% 基准的隐藏前提（仿真推理期间暂停物理时钟且单集开销 36.40 美元），同时纠正原文将 6D.ai 买方误写为谷歌的事实偏差，并将格秩科技未公开的模型权重、客户合同与单场景 10 美元建模基准显式隔离为 not\_disclosed / pending\_verification 缺口。
 - [《大模型能不能吃掉具身，要先看能不能吃掉Momenta。》](../../blogs/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%BD%E4%B8%8D%E8%83%BD%E5%90%83%E6%8E%89%E5%85%B7%E8%BA%AB%EF%BC%8C%E8%A6%81%E5%85%88%E7%9C%8B%E8%83%BD%E4%B8%8D%E8%83%BD%E5%90%83%E6%8E%89Momenta%E3%80%82.md)：保留归档Momenta港交所法定全球发售招股章程PDF原件（6880.HK），逐项核对2023-2025年技术开发服务与许可服务收入、营业成本平缓带来的毛利率跃升（17.5%-\>71.6%）、研发与云/训练开支（6.65亿）及Momenta Adaptor 80%-90%主线复现率；本轮新增抓取NVIDIA Seattle Robotics Lab的Astranomy项目全文，实证核对GPT-6 Astra 18.56秒延迟与36.40美元/episode成本及其“推理期间仿真暂停”实验前提；同时纠偏文章所谓“10月底Momenta发自研芯片”实为兄弟独立芯片企业新芯航途（XHEART）发布X7 Ultra协同Momenta R7 Ultra，招股书外芯片股权边界与具身Adaptor推演仍保留缺口。
 - [《原来世界模型并不受资本欢迎》](../../blogs/%E5%8E%9F%E6%9D%A5%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%B8%8D%E5%8F%97%E8%B5%84%E6%9C%AC%E6%AC%A2%E8%BF%8E.md)：已穿透原文（高工人形机器人 Ivy，2026-11-01）所引行业数字并抓回五份一手公告与科研报告：优必选（09880.HK）港交所 2026 中期业绩 PDF（全尺寸人形销量 921 台、+1,946.7% YoY、营收 5.903 亿元，但同期净亏 3.388 亿元）、宇树科技科创板 IPO 审核意见落实函回复 PDF（2025 年营收 16.99 亿元，2026 Q1 营收增速回落至 68.49%、扣非净利降 52.55%）、智元官网 Counterpoint 公告（2026 H1 约 9,700 台 / \>43% 份额 vs 报道所引 IDC \>8,600 台 / 35% 份额）、NVIDIA Seattle Robotics Lab《Astranomy》（RoboLab-120 Direct 66.3% / Agentic 74.8% vs π0.5 28.0%，但推理耗时 13.37–18.56 s/call、单回合 \$36.40）与商汤联合大晓机器人评测报告（10 倍步数下 RoboDojo 81.9%，但叠碗 131 分钟/\$19、插笔 263 分钟/\$55）；GGII 20 家世界模型融资明细及上纬新材启元营收占比保留缺口。

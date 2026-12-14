@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Maxinsights 官方社交媒体发布通道 Maxinsights 官方 LinkedIn 专栏与技术动态入口
+- 定位与说明：Maxinsights 官方社交媒体发布通道
 - 关联账号与官方入口：
-  - LinkedIn (Maxinsights)（Maxinsights）：[账号主页](https://www.linkedin.com/company/maxinsights-ai/) · 登记对象 `digest-publisher-539fbfafe05d60808873f77e` — Maxinsights 官方 LinkedIn 专栏与技术动态入口
-  - Maxinsights Official Website & Engineering Blog（Maxinsights）：[机构／作者主页](https://www.maxinsights.ai/) · 登记对象 `digest-publisher-0119e3c0582045cad3b4a0e1`
   - X / Twitter (@MaxinsightsAI)（Maxinsights）：[账号主页](https://x.com/MaxinsightsAI) · 登记对象 `digest-publisher-861590d67bba620e17e4051d` — Maxinsights 官方社交媒体发布通道
+  - linkedin（Maxinsights）：[账号主页](https://www.linkedin.com/company/maxinsights-ai/) · 登记对象 `digest-publisher-539fbfafe05d60808873f77e`
+  - web（Maxinsights）：[机构／作者主页](https://www.maxinsights.ai/) · 登记对象 `digest-publisher-0119e3c0582045cad3b4a0e1`
 
 <!-- curated-profile:begin -->
 ## 0. 核心商业模式、经营账本与官方文献目录（Curated Dossier）
@@ -43,10 +43,10 @@
 - → [Eidon AI](../companies/Eidon%20AI.md) · 竞争 / 对标 [2026-04-02..至今]（human_certified/verified）
 - → [Dyna Robotics](../companies/Dyna%20Robotics.md) · 供应百万小时级第一视角数据 (Dyna-2 WAM)（human_certified/verified）
 - → [Genesis AI](../companies/Genesis%20AI.md) · 供应 200,000h 数据 & 共测 MaxGlove (GENE-26.5)（human_certified/verified）
-- ← Yuguang (YG) Yuan（袁宇光） · 任职 / 隶属 · CEO（decision1_verified/verified）
+- ← [Yuguang (YG) Yuan（袁宇光）](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Yuguang%20%28YG%29%20Yuan.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
 - ← [柏川数据（ByteTree.AI）](../companies/%E6%9F%8F%E5%B7%9D%E6%95%B0%E6%8D%AE%EF%BC%88ByteTree.AI%EF%BC%89.md) · S1 对照：国内实训场外协 vs 全球硬件同步真值（decision1_verified/verified）
 - ← [Peak XV Partners](../funds/Peak%20XV%20Partners.md) · 领投 \$30M 种子轮 (具身良率数采管线)（human_certified/verified）
-- ← Yuguang (YG) Yuan（袁宇光） · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
+- ← [Yuguang (YG) Yuan（袁宇光）](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Yuguang%20%28YG%29%20Yuan.md) · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

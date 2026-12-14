@@ -22,16 +22,17 @@
 - ← [Kelin Yu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kelin%20Yu.md) · 任职 / 隶属（rule_verified/verified）
 - → [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 投资 / 领投（rule_verified/verified）
 - ← [Pieter Abbeel](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pieter%20Abbeel.md) · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
-- ← Computershare Trust Company, National Association · 供应 / 服务 · Trustee for \$13.0B 0.75% Convertible Senior Notes due 2030 [2026-12-04..至今]（rule_verified/verified）
+- ← [Computershare Trust Company, National Association](../companies/Computershare%20Trust%20Company%2C%20National%20Association.md) · 供应 / 服务 · Trustee for \$13.0B 0.75% Convertible Senior Notes due 2030 [2026-12-04..至今]（rule_verified/verified）
+- ← Antonio Masone · 任职 / 隶属 [2026-12-04..至今]（rule_verified/verified）
 - ← [Duquesne Family Office](../funds/Duquesne%20Family%20Office.md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
 - ← Mitra Raman · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.75% Convertible Senior Notes Offering due 2030](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)
+### [Amazon.com, Inc. Form 8-K: Completion of USD 13.0B 0.75% Convertible Senior Notes Offering due 2030（亚马逊完成130亿美元0.75%2030年可转债发行）](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)
 
-2026-12-04 · 来源：Amazon.com, Inc. (SEC Form 8-K / Ex-4.1 · Ex-99.2) · 状态：有来源缺口
+2026-12-04 · 来源：Amazon.com, Inc. · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md) · [微信原件](../../../../raw/dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6) · 固定版本 `digest-material-dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6@1`
 
@@ -51,6 +52,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Form 8-K 与 Exhibit 99.2 未拆解扣除 \$1,385M Capped Call 后约 \$11.575B 剩余净募资在偿债、并购、营运资金及资本开支之间的具体分配比例，亦未披露 13 天 \$2.0B 超额配售期权最终是否获行使及期权对手方投行名单。 [线索](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm)（关联：[《Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.75% Convertible Senior Notes Offering due 2030》](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)）
+- `not_disclosed`：Form 8-K 与 Exhibit 99.2 未披露初始承销商（initial purchasers）及封顶看涨期权交易对手方具体名单，也未披露扣除期权成本后约 115.75 亿美元净募资在还债、并购、资本开支间的具体分配比例。（关联：[《Amazon.com, Inc. Form 8-K: Completion of USD 13.0B 0.75% Convertible Senior Notes Offering due 2030（亚马逊完成130亿美元0.75%2030年可转债发行）》](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)）
+- `pending_verification`：初始承销商自 2026-12-04 起 13 天内可行使的最高 20 亿美元超额配售选择权是否行权尚未见后续 Form 8-K 披露。（关联：[《Amazon.com, Inc. Form 8-K: Completion of USD 13.0B 0.75% Convertible Senior Notes Offering due 2030（亚马逊完成130亿美元0.75%2030年可转债发行）》](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)）
 
-- [《Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.75% Convertible Senior Notes Offering due 2030》](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)：已从 SEC EDGAR 完整抓取并核验 Amazon.com, Inc. 2026-12-04 Form 8-K、Exhibit 99.1/99.2 及 Exhibit 4.1 Indenture 原件：精确锁定 0.75% 票息（年付 \$97.5M）、2030-01-15 到期、\$341.23 初始转股价（+30% 溢价，2.9306 股/千美元）、2029-10-15 前高达 150% 转股触发线、本金强制现金结算、\$1,385M Capped Call（初始上限 \$524.96 对应 +100% 溢价）及无担保母公司层级受偿顺位。
+- [《Amazon.com, Inc. Form 8-K: Completion of USD 13.0B 0.75% Convertible Senior Notes Offering due 2030（亚马逊完成130亿美元0.75%2030年可转债发行）》](../../blogs/Amazon.com%2C%20Inc.%20Form%208-K_%20Completion%20of%20%2413.0B%200.75%25%20Convertible%20Senior%20Notes%20Offering%20due%202030.md)：已直接核验 SEC EDGAR Form 8-K 主文（Accession No. 0001104659-26-134848，2026-12-04 归档）及附件 Exhibit 99.2 官方定价新闻稿（2026-12-01），确认发行主体为母公司 Amazon.com, Inc.、受托人为 Computershare Trust Company, National Association，并核对转股价、封顶期权成本及存量直债票息口径。

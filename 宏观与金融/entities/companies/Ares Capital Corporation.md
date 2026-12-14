@@ -14,7 +14,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Tempus AI](../companies/Tempus%20AI.md) · 供应 / 服务 [2026-11-25..至今]（rule_verified/verified）
+- → [Tempus AI](../companies/Tempus%20AI.md) · 供应 / 服务 [2026-11-30..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 50 | 43 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 67 | 73 | 45 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 52 | 43 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 68 | 73 | 45 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 7 | 17 | 12 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -26,6 +26,7 @@
 | AppXite | [Official Site](https://www.appxite.com/) | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [查看档案](companies/Atea.md) |
+| Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [查看档案](people/BESIII%20Collaboration.md) |
 | Bessemer Venture Partners | [VC Official Site](https://www.bvp.com/) | [查看档案](companies/Bessemer%20Venture%20Partners.md) |
 | Bureau of Industry and Security | [美国政府官网](https://www.bis.gov/) | [查看档案](companies/Bureau%20of%20Industry%20and%20Security.md) |
@@ -80,6 +81,7 @@
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
+| Audrow Nash | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Audrow%20Nash.md) |
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) +1 | 1 | 2 | 1 | Phys. Rev. Lett. 132, 181901 同源预印本归档 | [查看档案](people/BESIII%20Collaboration.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
 | Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
@@ -120,6 +122,7 @@
 | Vlad Tenev | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Vlad%20Tenev.md) |
 | Will DePue | [x](https://x.com/willdepue)、[website](https://willdepue.net/) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) +1 | 1 | 2 | 5 | 前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants … | [查看档案](people/Will%20DePue.md) |
 | Will Manidis | [作者独立网站](https://willmanidis.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力… | [查看档案](people/Will%20Manidis.md) |
+| Yuguang (YG) Yuan | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Yuguang%20%28YG%29%20Yuan.md) |
 | 今何在 | [微博 (Weibo)](https://weibo.com/) | [今何在（猴子）：关于AI风险、劳动者替代与有产无产分配矛盾的发言（2026-11-26 微…](https://mp.weixin.qq.com/s/GeOTHRLc2GYwUvrLY0SQ6A) | 1 | 1 | 1 | 中国作家曾雨，网名今何在、昵称猴子，《悟空传》作者 | [查看档案](people/%E4%BB%8A%E4%BD%95%E5%9C%A8.md) |
 | 金山（Shan Jin） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%87%91%E5%B1%B1%EF%BC%88Shan%20Jin%EF%BC%89.md) |
 | 黄燕萍（Yanping Huang） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%BB%84%E7%87%95%E8%90%8D%EF%BC%88Yanping%20Huang%EF%BC%89.md) |
@@ -143,12 +146,13 @@
 | AppXite | [Official Site](https://www.appxite.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | 多层级 IT 渠道市场管理、CPQ 与订阅/用量计费 SaaS 平台 | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) | 1 | 1 | 3 | 英国伦敦总部人工智能并购与转型平台官网 | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | AppXite 原控股股东与核心商业伙伴 | [查看档案](companies/Atea.md) |
+| Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | — | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | Bending Spoons | [Official IR](https://bendingspoons.com/investors)、[Website](https://investors.bendingspoons.com/)、[Official IR](https://bendingspoons.com/) | [Bending Spoons S.p.A. (NASDAQ: BSP) SEC Form …](https://www.sec.gov/edgar/browse/?CIK=0002004711) +2 | 2 | 3 | 6 | SEC CIK 0002004711 / NASDAQ: BSP | [查看档案](companies/Bending%20Spoons.md) |
 | Bessemer Venture Partners | [VC Official Site](https://www.bvp.com/) | [Investing in fal: the generative media compan…](https://www.bvp.com/atlas/investing-in-fal-the-generative-media-company) | 1 | 1 | 2 | 领投 Fal \$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会 | [查看档案](companies/Bessemer%20Venture%20Partners.md) |
 | Bureau of Industry and Security | [美国政府官网](https://www.bis.gov/) | [Addressing Remote Access to Advanced Semicond…](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) | 1 | 1 | 3 | — | [查看档案](companies/Bureau%20of%20Industry%20and%20Security.md) |
 | Chronosphere | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Chronosphere.md) |
 | CyberArk | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/CyberArk.md) |
-| DeepSeek（深度求索） | [机构官网](https://www.deepseek.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Disruptive | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Disruptive.md) |
 | Eventbrite | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Eventbrite.md) |
 | Facebook | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Facebook.md) |
@@ -165,7 +169,7 @@
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 1.01): Agreement t…](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) +2 | 1 | 3 | 3 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
-| Maxinsights | [Maxinsights Official Website & Engineering Blog](https://www.maxinsights.ai/) | [Maxinsights Ai Maxinsights Has Grown From 200…](https://www.linkedin.com/posts/maxinsights-ai_maxinsights-has-grown-from-200-hours-to-2-activity-7537236147001896961-ML-6) | 1 | 1 | 0 | — | [查看档案](companies/Maxinsights.md) |
+| Maxinsights | [web](https://www.maxinsights.ai/)、[linkedin](https://www.linkedin.com/company/maxinsights-ai/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | — | [查看档案](companies/Maxinsights.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
@@ -174,7 +178,7 @@
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
-| OpenAI | [web](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [机构官网](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | OpenRouter | [website](https://openrouter.ai/) | [State of AI 2026](https://openrouter.ai/state-of-ai/2026) | 1 | 1 | 3 | Multi-model LLM gateway and token marketplace; publisher of State of A… | [查看档案](companies/OpenRouter.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
 | Pangram Labs | [Official Website](https://www.pangram.com/) | [Technical Report on the Pangram AI-Generated …](https://arxiv.org/abs/2402.14873) | 1 | 1 | 8 | — | [查看档案](companies/Pangram%20Labs.md) |
@@ -188,7 +192,7 @@
 | SpaceX | [官方网站](https://www.spacex.com/)、[X](https://x.com/SpaceX) | [Space Exploration Technologies Corp. Form 10-…](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) | 1 | 1 | 4 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
 | Stripe | [Official Website](https://stripe.com/) | [Stripe helps Muse, Meta's new personal AI age…](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link) | 1 | 1 | 2 | 官方新闻室承载与 Meta Muse 的集成披露。 | [查看档案](companies/Stripe.md) |
 | Substack | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Substack.md) |
-| Tempus AI | [website](https://www.tempus.com/) | [Tempus AI, Inc. Form 8-K Exhibit 99.1 (Comple…](https://www.sec.gov/Archives/edgar/data/1717115/000119312526308469/d124162dex991.htm) | 1 | 1 | 0 | — | [查看档案](companies/Tempus%20AI.md) |
+| Tempus AI | [website](https://www.tempus.com/) | [Tempus AI, Inc. Form 8-K Exhibit 99.1 (Comple…](https://www.sec.gov/Archives/edgar/data/1717115/000119312526308469/d124162dex991.htm) | 1 | 1 | 5 | — | [查看档案](companies/Tempus%20AI.md) |
 | Tesla | [Official Site](https://www.tesla.com/) | [Tesla, Inc. Form 10-Q (Q3 2026, Period Ended …](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | 2 | 1 | 10 | — | [查看档案](companies/Tesla.md) |
 | The Prompting Company | [Official Website](https://promptingcompany.com/) | [How personal agents choose](https://promptingcompany.com/research/how-personal-agents-choose) | 1 | 1 | 2 | 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。 | [查看档案](companies/The%20Prompting%20Company.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [Aries Global Acquires Work 365](https://www.aries.global/newsroom/aries-global-acquires-work-365) | 1 | 1 | 3 | 面向微软 CSP 经销商与 MSP 的计费及订阅营收平台 | [查看档案](companies/Work%20365.md) |
@@ -206,7 +210,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Official Website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | a16z 主站 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Podcast](https://a16z.com/podcasts/a16z-podcast/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +10 | 8 | 11 | 17 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 12 | — | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |

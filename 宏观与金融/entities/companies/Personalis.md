@@ -14,7 +14,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Tempus AI](../companies/Tempus%20AI.md) · 并购 / 接盘（rule_verified/verified）
+- ← [Tempus AI](../companies/Tempus%20AI.md) · 并购 / 接盘 [2026-11-30..至今]（rule_verified/verified）
 - ← [Tempus AI](../companies/Tempus%20AI.md) · 投资 / 领投（rule_verified/verified）
 
 

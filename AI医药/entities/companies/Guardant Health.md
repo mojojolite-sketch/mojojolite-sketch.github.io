@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - 公司官网（Guardant Health）：[机构／作者主页](https://guardanthealth.com/) · 登记对象 `digest-publisher-eb9417746f785f6a36d2bb7f`
+  - Web（Guardant Health）：[机构／作者主页](https://guardanthealth.com/) · 登记对象 `digest-publisher-eb9417746f785f6a36d2bb7f`
 
 <!-- curated-profile:begin -->
 ## 0. 核心财务/临床指标与竞争画像（Curated Dossier）
@@ -33,23 +33,24 @@
 - → [GRAIL](../companies/GRAIL.md) · 液体活检 cfDNA 甲基化早筛路线竞合 (单癌种 Shield vs 泛癌种 Galleri)（human_certified/verified）
 - → [Natera](../companies/Natera.md) · 监管 / 诉讼 · 专利交叉诉讼（rule_verified/verified）
 - → [Exact Sciences](../companies/Exact%20Sciences.md) · 结直肠癌早筛正面交锋 (血液 Shield 83.1% vs 粪便 Cologuard Plus 95%)（human_certified/verified）
+- → [D3 Bio](../companies/D3%20Bio.md) · 合作 / 联合研发 [2026-12-03..至今]（decision1_verified/verified）
 - ← TwinStrand Biosciences · 监管 / 诉讼 · 双链测序专利诉讼 (\$245.2M+ 及 6% 提成)（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development
+### [Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)
 
-2026-12-03 · 来源：Guardant Health 26Q3 10-Q & NEJM ECLIPSE · 状态：已整理
+2026-12-03 · 来源：Guardant Health · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) · [本地原件](../../../../raw/5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a) · 固定版本 `digest-material-5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a@1`
+[单篇导读（blogs/）](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md) · [微信原件](../../../../raw/5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a) · 固定版本 `digest-material-5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a@1`
 
-> 【信源巡检核心摘要】 Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。
+> Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。
 
 关联一手材料：
 
-- Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health）· [原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) · [本地原件](../../../../raw/5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a) · 版本 `digest-material-5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a@1`
-  > 【信源巡检核心摘要】 Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。 — 原文提取
+- Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health）· [原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) · [本地原件](../../../../raw/2a3b4ea6a65de2574f21040ca75d20549a389ea3f20bd3a08b425d980d7ba14a) · 版本 `digest-material-2a3b4ea6a65de2574f21040ca75d20549a389ea3f20bd3a08b425d980d7ba14a@1`
+  > PALO ALTO, Calif., Dec. 3, 2026 /PRNewswire/ -- Guardant Health (Nasdaq: GH), a leading precision oncology company, and D3 Bio, Inc. — 原文提取
 
 ### [Guardant|癌症早筛好啊，得做啊](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
@@ -92,9 +93,11 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：三年期战略合作的财务条款（预付款、里程碑付款及样本检测单价）未公开披露。 [线索](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html)（关联：[《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）》](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)）
+- `not_disclosed`：公告未具名锁定具体商业化检测产品型号（如 Guardant360 或 GuardantINFINITY），也未公布潜在伴随诊断（CDx）对应的具体临床试验编号与监管申报计划。 [线索](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html)（关联：[《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）》](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)）
 - `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
 - `not_disclosed`：联邦巡回上诉法院（Case No. 26-2377）对 TwinStrand 双链测序专利 \$245.2M 赔偿及 6% 持续提成终审判决的二审裁定结果，以及现行改版 Guardant360 / Reveal / Shield 能否在法律执行层面豁免 6% 提成尚未最终落定。（关联：[《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)）
 
-- 《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development》：Guardant Health 与临床阶段生物技术公司 D3 Bio 宣布达成三年期战略合作，借助 Guardant 的液体活检与肿瘤生物标志物平台支持 D3 Bio 肿瘤管线的生物标志物策略制定、分子反应监测及耐药分析。
+- [《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）》](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)：已穿透核实 Guardant Health 与 D3 Bio 于 2026 年 12 月 2 日（美通社北美稿）/ 12 月 3 日（美通社亚太稿）联合发布的一手合作新闻稿，并交叉核验 D3 Bio 于 2026 年 AACR 与 ASCO 公布的 elisrasib（D3S-001）及 D3S-003 临床数据与融资背景，以及 Guardant Health 2026 年 Q3 财报口径。
 - [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
 - [《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)：一手核查锚定 Guardant Health, Inc. (NASDAQ: GH, SEC CIK 0001576280) 2026Q3 Form 10-Q 法定报表（Note 2 收入分部、Note 7 可转债、Note 8/9 诉讼或有负债）及 2026-11-04/05 官方财报与电话会实录；全量法定财务指标已登记入 work/registry.sqlite3（verification=pending）。

@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 15 | 7 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 57 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 46 | 57 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 9 | 18 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 26 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 27 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -79,7 +79,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Acquiom Agency Services LLC | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Acquiom%20Agency%20Services%20LLC.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
-| Amazon.com, Inc. | [website](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K: Completion of \$13.…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) +1 | 1 | 2 | 1 | Amazon.com, Inc. 官方定价公告 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
+| Amazon Press Center | [web](https://press.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K Exhibit 99.2: Prici…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm) | 1 | 1 | 2 | — | [查看档案](companies/Amazon%20Press%20Center.md) |
+| Amazon.com, Inc. | [website](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K: Completion of \$13.…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) +1 | 1 | 2 | 2 | Amazon.com, Inc. 官方定价公告 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | Anthropic | [Company Website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | — | [查看档案](companies/Anthropic.md) |
 | Ares Capital Corporation | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ares%20Capital%20Corporation.md) |
 | AV Securities, Inc. | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/AV%20Securities%2C%20Inc..md) |
@@ -89,6 +90,7 @@
 | Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
 | Citadel Securities | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Citadel%20Securities.md) |
 | Coinbase | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Coinbase.md) |
+| Computershare Trust Company, National Association | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Computershare%20Trust%20Company%2C%20National%20Association.md) |
 | CyrusOne | [Official Site](https://www.cyrusone.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | CyrusOne | [查看档案](companies/CyrusOne.md) |
 | Erebor | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Erebor.md) |
 | Fanatics | [Official Site](https://www.fanatics.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | Fanatics Commerce、Collectibles 与 Betting 主入口 | [查看档案](companies/Fanatics.md) |
@@ -164,7 +166,7 @@
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | 2003-01-03 首发《The Luck Factor》出版日专访 | [查看档案](labs/The%20Guardian.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](labs/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
-| 日本銀行 (Bank of Japan) | [Official Website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +4 | 3 | 5 | 3 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
+| 日本銀行 (Bank of Japan) | [official\_website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +5 | 3 | 6 | 4 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 
 待补账号入口：SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.。

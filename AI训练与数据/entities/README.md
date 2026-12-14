@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 78 | 35 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 38 | 54 | 28 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 79 | 35 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 40 | 55 | 28 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 4 | 5 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 26 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -28,6 +28,7 @@
 | Davide Paglieri | [arXiv](https://arxiv.org/search/?searchtype=author&query=Paglieri%2C+D) | [查看档案](people/Davide%20Paglieri.md) |
 | DC-Bench Project | [GitHub Pages](https://dc-bench-memory.github.io/) | [查看档案](companies/DC-Bench%20Project.md) |
 | dc-bench-memory | [Hugging Face](https://huggingface.co/dc-bench-memory) | [查看档案](companies/dc-bench-memory.md) |
+| deepseek-ai | [Hugging Face](https://huggingface.co/deepseek-ai) | [查看档案](companies/deepseek-ai.md) |
 | Deva Ramanan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) | [查看档案](people/Deva%20Ramanan.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/) | [查看档案](companies/Discovery%20Loop.md) |
 | Discovery Loop | [X](https://x.com/DiscoLoopAI) | [查看档案](companies/Discovery%20Loop.md) |
@@ -56,6 +57,7 @@
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
+| The a16z Show | [podcast](https://a16z.simplecast.com/) | [查看档案](companies/The%20a16z%20Show.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |
 | UniPat AI | [GitHub](https://github.com/UniPat-AI) | [查看档案](companies/UniPat%20AI.md) |
 | Zheyang Qin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Qin%2C+Zheyang) | [查看档案](people/Zheyang%20Qin.md) |
@@ -68,8 +70,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 0 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| @Tim\_Roughgarden (X) | [X](https://x.com/Tim_Roughgarden) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 0 | — | [查看档案](people/%40Tim_Roughgarden%20%28X%29.md) |
+| @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
+| @Tim\_Roughgarden (X) | [X](https://x.com/Tim_Roughgarden) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/%40Tim_Roughgarden%20%28X%29.md) |
 | Alexander Sasha Vezhnevets | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alexander%20Sasha%20Vezhnevets.md) |
 | Alexandr Wang | [x](https://x.com/alexandr_wang) | [Alexandr Wang post quoting Forbes scoop on Go…](https://x.com/alexandr_wang/status/2131616741126193171) +1 | 1 | 2 | 4 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Ali Ansari | [x](https://x.com/aliansarinik) | [Ali Ansari response to Brendan Foody on expor…](https://x.com/aliansarinik/status/2127985140710473853) | 1 | 1 | 4 | — | [查看档案](people/Ali%20Ansari.md) |
@@ -130,6 +132,7 @@
 | Shantanu Jaiswal | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jaiswal%2C+Shantanu) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Shantanu%20Jaiswal.md) |
 | Shuang Wu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Shuang%20Wu.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [Simple and Effective Masked Diffusion Languag…](https://arxiv.org/abs/2406.07524) | 1 | 1 | 2 | Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。 | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
+| Tim Roughgarden | [website](https://timroughgarden.org/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/Tim%20Roughgarden.md) |
 | Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +2 | 3 | 3 | 5 | — | [查看档案](people/Tong%20Zhang.md) |
 | Tong Zhang (BUPT) | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | 同单位合著者：Ru Zhang（通讯作者）、Jianyi Liu | [查看档案](people/Tong%20Zhang%20%28BUPT%29.md) |
 | Victor Barres | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Barres%2C+Victor) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Victor%20Barres.md) |
@@ -154,14 +157,15 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| @smc90 (X) | [X](https://x.com/smc90) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 0 | — | [查看档案](companies/%40smc90%20%28X%29.md) |
+| @smc90 (X) | [X](https://x.com/smc90) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](companies/%40smc90%20%28X%29.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
 | Baseten (X) | [X](https://x.com/baseten) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) | 2 | 1 | 4 | 发布推理引擎、RL 训练及开放模型基准动态。 | [查看档案](companies/Baseten%20%28X%29.md) |
 | Databento | [Official Website](https://databento.com/)、[GitHub](https://github.com/databento) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) +5 | 1 | 6 | 3 | 金融与 AI 基础设施实时及历史市场数据平台，在 Equinix NY4/FR2、CyrusOne Aurora 自建共置抓包节点，提供零加… | [查看档案](companies/Databento.md) |
 | DC-Bench Project | [GitHub Pages](https://dc-bench-memory.github.io/) | [DC-Bench: Does Agent Memory Keep What Decisio…](https://arxiv.org/abs/2612.01503v1) | 1 | 1 | 2 | — | [查看档案](companies/DC-Bench%20Project.md) |
 | dc-bench-memory | [Hugging Face](https://huggingface.co/dc-bench-memory) | [DC-Bench: Does Agent Memory Keep What Decisio…](https://arxiv.org/abs/2612.01503v1) | 1 | 1 | 2 | — | [查看档案](companies/dc-bench-memory.md) |
-| DeepSeek（深度求索） | [机构官网](https://www.deepseek.com/) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) | 1 | 1 | 0 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| deepseek-ai | [Hugging Face](https://huggingface.co/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) | 1 | 1 | 1 | — | [查看档案](companies/deepseek-ai.md) |
+| DeepSeek（深度求索） | [GitHub](https://github.com/deepseek-ai)、[Official Website](https://www.deepseek.com/) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) +1 | 1 | 2 | 1 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/)、[X](https://x.com/DiscoLoopAI) | [Our Seed Round — Discovery Loop](https://www.discoveryloop.com/blog/our-seed-round/) +2 | 1 | 3 | 2 | Continuous Exploration Discovery Loop 官方 X 账号 | [查看档案](companies/Discovery%20Loop.md) |
 | Elorian | [机构官网](https://elorian.ai/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | Palo Alto 原生视觉推理 AI 实验室，由前 Apple AFM Multimodal 负责人 Yinfei Yang、前 xAI … | [查看档案](companies/Elorian.md) |
 | facebook (AI at Meta) | [Hugging Face](https://huggingface.co/facebook) | [facebook/universal-brain-base](https://huggingface.co/facebook/universal-brain-base) | 1 | 1 | 3 | — | [查看档案](companies/facebook%20%28AI%20at%20Meta%29.md) |
@@ -180,15 +184,16 @@
 | micro1 | [web](https://www.micro1.ai/) | [Protecting the American data moat](https://www.micro1.ai/blog/protecting-the-american-data-moat) +1 | 1 | 2 | 4 | — | [查看档案](companies/micro1.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) | 1 | 1 | 4 | — | [查看档案](companies/NVIDIA.md) |
-| OpenAI | [web](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 1 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [机构官网](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 1 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 4 | G2i 孵化的企业级 Rust 多 Agent 编排平台 | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Safe Superintelligence | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Safe%20Superintelligence.md) |
-| Scale AI Labs | [official\_blog](https://labs.scale.com/)、[Hugging Face](https://huggingface.co/ScaleAI)、[GitHub](https://github.com/scaleapi) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) +3 | 2 | 4 | 4 | Scale AI 官方 Hugging Face 账号 Scale AI 官方 GitHub 组织 | [查看档案](companies/Scale%20AI%20Labs.md) |
+| Scale AI Labs | [web](https://labs.scale.com/)、[huggingface](https://huggingface.co/ScaleAI)、[github](https://github.com/scaleapi) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) +3 | 2 | 4 | 4 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Skild AI | [Official Website](https://www.skild.ai/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | 官方公司与模型发布入口 | [查看档案](companies/Skild%20AI.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 承载一手长篇文字实录与音频节目。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 对应库内既有主体档案 Substrate Magazine（Cat Tang）登记之 YouTube 入口。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
 | Surge AI | [Official Website](https://surgehq.ai/) | [Surge AI Official Website — Human Intelligenc…](https://surgehq.ai/) | 2 | 1 | 4 | 美国头部 RLHF 与专家数据服务商 | [查看档案](companies/Surge%20AI.md) |
+| The a16z Show | [podcast](https://a16z.simplecast.com/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](companies/The%20a16z%20Show.md) |
 | Trajectory | [Official Website](https://trajectory.ai/) | [Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bess…](https://www.sequoiacap.com/companies/trajectory/) | 1 | 1 | 1 | — | [查看档案](companies/Trajectory.md) |
 | UniPat AI | [Official Website](https://unipat.ai/)、[GitHub](https://github.com/UniPat-AI) | [Blog · UniPat AI — Benchmarks, Research & Uni…](https://unipat.ai/blog) | 1 | 1 | 2 | AI 训练数据合成、RL 环境与评测基准公司 UniPat AI 托管 BabyVision、SWE-Vision、UniScientist… | [查看档案](companies/UniPat%20AI.md) |
 | 腾讯 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
@@ -200,7 +205,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 0 | — | [查看档案](funds/a16z.md) |
+| a16z | [website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](funds/a16z.md) |
 | Fifth Down Capital | [Official Website](https://fifthdown.com/) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | 由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月… | [查看档案](funds/Fifth%20Down%20Capital.md) |
 | Radical Ventures | [Official Site](https://radical.vc/) | [Our Investment in Discovery Loop](https://radical.vc/articles/our-investment-in-discovery-loop/) | 1 | 1 | 2 | AI 专项风险投资基金，由 Layer 6 两位联合创始人创办 | [查看档案](funds/Radical%20Ventures.md) |
 | Sequoia Capital | [Official Website](https://www.sequoiacap.com/) | [Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bess…](https://www.sequoiacap.com/companies/trajectory/) +1 | 2 | 2 | 5 | 红杉资本官网，对齐库内已有 Sequoia Capital 实体 | [查看档案](funds/Sequoia%20Capital.md) |

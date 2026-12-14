@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
-  - 公司官网（Scale AI）：[机构／作者主页](https://scale.com/) · 登记对象 `digest-publisher-07988b08822af96329575969` — 通过Physical AI Data Engine与UR AI Trainer嵌入工业协作臂数据采集，同时定位水平模型训练基础设施。
+  - web（Scale AI）：[机构／作者主页](https://scale.com/) · 登记对象 `digest-publisher-07988b08822af96329575969`
+  - web（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
 
 <!-- curated-profile:begin -->
 ## 0. 核心研究定位与基准实证画像（Curated Dossier）
@@ -26,6 +26,7 @@
 - → [Universal Robots](../companies/Universal%20Robots.md) · 联合发布 UR AI Trainer（依托 100,000+ 存量协作臂主从遥操数采） [2026-03-16..至今]（decision1_verified/verified）
 - ← Sahil Bhaiwala · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Razvan-Gabriel Dumitru · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← Chaithanya Bandi · 任职 / 隶属（rule_verified/verified）
 - → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
 - ← [Xingang Guo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
 - ← Edgar Arakelyan · 任职 / 隶属 · Researcher（rule_verified/verified）

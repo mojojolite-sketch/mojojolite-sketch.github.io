@@ -23,7 +23,8 @@
 - ← [Kelin Yu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kelin%20Yu.md) · 任职 / 隶属（rule_verified/verified）
 - → [Cerebras Systems Inc.](../companies/Cerebras%20Systems%20Inc..md) · 投资 / 领投（rule_verified/verified）
 - ← [Pieter Abbeel](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Pieter%20Abbeel.md) · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
-- ← Computershare Trust Company, National Association · 供应 / 服务 · Trustee for \$13.0B 0.75% Convertible Senior Notes due 2030 [2026-12-04..至今]（rule_verified/verified）
+- ← [Computershare Trust Company, National Association](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/companies/Computershare%20Trust%20Company%2C%20National%20Association.md) · 供应 / 服务 · Trustee for \$13.0B 0.75% Convertible Senior Notes due 2030 [2026-12-04..至今]（rule_verified/verified）
+- ← Antonio Masone · 任职 / 隶属 [2026-12-04..至今]（rule_verified/verified）
 - ← [Duquesne Family Office](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Duquesne%20Family%20Office.md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
 - ← Mitra Raman · 任职 / 隶属 · Software Engineer（曾任） [已离任/曾任]（rule_verified/verified）
 

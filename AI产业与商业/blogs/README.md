@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | Two Million Hours of Human Data for Robots: Maxins… | Audrow Nash Podcast | 1 | 有来源缺口 | [查看导读](Two%20Million%20Hours%20of%20Human%20Data%20for%20Robots_%20Maxinsights%27%20YG%20Yuan%EF%BC%88%E4%BB%8E%20200%20%E5%B0%8F%E6%97%B6%E5%88%B0%20200%20%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%9AMaxinsights%20%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E7%A1%AC%E4%BB%B6%E3%80%81%E8%BD%A6%E9%98%9F%E4%B8%8E%E7%AE%A1%E7%BA%BF%E5%A4%8D%E7%9B%98%EF%BC%89.md) |
 | 2026-12-10 | Instinct’s Noah Shinn on releasing an app and part… | Sources (Alex Heath) | 1 | 有来源缺口 | [查看导读](Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md) |
 | 2026-12-09 | 这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了 | QbitAI · MEET2027 智能未来大会组委会 | 2 | 有来源缺口 | [查看导读](%E8%BF%99%EF%BC%8C%E5%B0%B1%E6%98%AF2026%E4%B8%AD%E5%9B%BDAI%E7%9A%84%E9%A3%8E%E5%90%91%E6%A0%87%EF%BC%81%E6%9C%80%E5%80%BC%E5%BE%97%E5%85%B3%E6%B3%A8%E7%9A%84%E5%85%AC%E5%8F%B8%E3%80%81%E4%BA%A7%E5%93%81%E3%80%81%E4%BA%BA%E7%89%A9%E5%92%8C%E6%96%B9%E6%A1%88%EF%BC%8C%E9%83%BD%E5%9C%A8%E8%BF%99%E9%87%8C%E4%BA%86.md) |
 | 2026-12-09 | 信息量巨大，OpenRouter年度报告 | OpenRouter · State of AI 2026 | 1 | 有来源缺口 | [查看导读](%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md) |
@@ -24,6 +25,7 @@
 | 2026-12-02 | Qualcomm CEO on what 6G will unlock | Sources (Alex Heath) · Cristiano Amon 完整专访 + Qualcomm 6G / X105 / 3GPP Rel-21 官方发布 | 2 | 有来源缺口 | [查看导读](Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md) |
 | 2026-12-02 | AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件 | Aries Global & TechCrunch (via General Catalyst CVF) | 7 | 有来源缺口 | [查看导读](AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md) |
 | 2026-12-01 | Why Great Founders Obsess Over Every Dollar | David Senra (Founders Podcast) · Carl Pei 母访谈完整逐字稿 | 2 | 有来源缺口 | [查看导读](Why%20Great%20Founders%20Obsess%20Over%20Every%20Dollar.md) |
+| 2026-12-01 | Tempus AI, Inc. Form 8-K (Completion of Personalis… | SEC EDGAR (Tempus AI, Inc.) | 1 | 有来源缺口 | [查看导读](Tempus%20AI%2C%20Inc.%20Form%208-K%20%28Completion%20of%20Personalis%20Acquisition%20_%20%E5%AE%8C%E6%88%90%E6%94%B6%E8%B4%AD%20Personalis%20%E4%BA%A4%E5%89%B2%E6%8A%AB%E9%9C%B2%29.md) |
 | 2026-11-30 | AI investor: “I don’t want an AI culture” | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md) |
 | 2026-11-29 | Taking On Apple & Building a Cult Following \| Carl… | David Senra (Founders Podcast) | 1 | 有来源缺口 | [查看导读](Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md) |
 | 2026-11-29 | Shopify CEO on what MrBeast teaches kids about bus… | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md) |

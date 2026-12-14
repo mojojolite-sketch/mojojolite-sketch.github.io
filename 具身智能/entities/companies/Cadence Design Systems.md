@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：全球 EDA 与半导体接口 IP（MIPI/PCIe/CXL/UCIe/TSN/1.6T Ethernet/UALink 200G）核心供应商。
+- 定位与说明：硅 IP 与 EDA 厂商官方域名根目录
 - 关联账号与官方入口：
-  - Official Website（Cadence Design Systems）：[机构／作者主页](https://www.cadence.com/) · 登记对象 `digest-publisher-9147379edce13e52e2f1e878` — 全球 EDA 与半导体接口 IP（MIPI/PCIe/CXL/UCIe/TSN/1.6T Ethernet/UALink 200G）核心供应商。
+  - web（Cadence Design Systems）：[机构／作者主页](https://www.cadence.com/) · 登记对象 `digest-publisher-9147379edce13e52e2f1e878` — 硅 IP 与 EDA 厂商官方域名根目录
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

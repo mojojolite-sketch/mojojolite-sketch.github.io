@@ -16,10 +16,11 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Ares Capital Corporation](../companies/Ares%20Capital%20Corporation.md) · 供应 / 服务 [2026-11-25..至今]（rule_verified/verified）
+- ← [Ares Capital Corporation](../companies/Ares%20Capital%20Corporation.md) · 供应 / 服务 [2026-11-30..至今]（rule_verified/verified）
 - ← Eric Lefkofsky · 创立 · 创始人兼 CEO（rule_verified/verified）
 - → Moderna · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
-- → [Personalis](../companies/Personalis.md) · 并购 / 接盘（rule_verified/verified）
+- → [AstraZeneca](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/AstraZeneca.md) · 合作 / 联合研发 [2021-11-17..2031-12-31]（decision1_verified/verified）
+- → [Personalis](../companies/Personalis.md) · 并购 / 接盘 [2026-11-30..至今]（rule_verified/verified）
 - → Merck · 合作 / 联合研发 · 数据应用合作（rule_verified/verified）
 - ← Eric Lefkofsky · 任职 / 隶属 · CEO（rule_verified/verified）
 - ← [Recursion Pharmaceuticals](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Recursion%20Pharmaceuticals.md) · 合作 / 联合研发（rule_verified/verified）

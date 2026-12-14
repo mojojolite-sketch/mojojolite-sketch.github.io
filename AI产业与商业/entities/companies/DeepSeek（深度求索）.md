@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（DeepSeek（深度求索））：[机构／作者主页](https://www.deepseek.com/) · 登记对象 `digest-publisher-bd62c0962c92f5aec74eaff6`
+  - Official Website（DeepSeek（深度求索））：[机构／作者主页](https://www.deepseek.com/) · 登记对象 `digest-publisher-bd62c0962c92f5aec74eaff6`
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案

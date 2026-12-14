@@ -5,7 +5,10 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - official\_blog（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
+  - github（Scale AI Labs）：[账号主页](https://github.com/scaleapi) · 登记对象 `digest-publisher-56928904d8bd5b7425e416bf`
+  - huggingface（ScaleAI (Hugging Face)）：[账号主页](https://huggingface.co/ScaleAI) · 登记对象 `digest-publisher-ab5ec3c3c0cebbf67d459ce1`
+  - web（Scale AI）：[机构／作者主页](https://scale.com/) · 登记对象 `digest-publisher-07988b08822af96329575969`
+  - web（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
 
 <!-- curated-profile:begin -->
 ## 0. 核心研究定位与基准实证画像（Curated Dossier）
@@ -25,6 +28,7 @@
 - → [Universal Robots](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Universal%20Robots.md) · 联合发布 UR AI Trainer（依托 100,000+ 存量协作臂主从遥操数采） [2026-03-16..至今]（decision1_verified/verified）
 - ← Sahil Bhaiwala · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← Razvan-Gabriel Dumitru · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← Chaithanya Bandi · 任职 / 隶属（rule_verified/verified）
 - → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
 - ← [Xingang Guo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
 - ← Edgar Arakelyan · 任职 / 隶属 · Researcher（rule_verified/verified）
@@ -39,19 +43,31 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### scaleapi/mcp-atlas — MCP Atlas
+### [scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)
 
-2026-12-09 · 来源：Scale AI Labs · 状态：已整理
+2026-12-09 · 来源：Scale AI Labs · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/scaleapi/mcp-atlas) · [本地原件](../../../../raw/e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9) · 固定版本 `digest-material-e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9@1`
+[单篇导读（blogs/）](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md) · [微信原件](../../../../raw/e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9) · 固定版本 `digest-material-e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9@1`
+
+> GitHub 仓库更新：MCP Atlas (Stars: 167, Language: Python)
 
 关联一手材料：
 
-- scaleapi/mcp-atlas — MCP Atlas（Scale AI Labs）· [原站](https://github.com/scaleapi/mcp-atlas) · [本地原件](../../../../raw/e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9) · 版本 `digest-material-e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9@1`
+- scaleapi/mcp-atlas — MCP Atlas（Scale AI Labs）· [原站](https://github.com/scaleapi/mcp-atlas) · [本地原件](../../../../raw/3797fe93eff7b264a69480400c66a18c2899e1163c4d8bfc64af0d0aea0992cd) · 版本 `digest-material-3797fe93eff7b264a69480400c66a18c2899e1163c4d8bfc64af0d0aea0992cd@1`
+  > MCP-Atlas evaluates how well AI agents use tools to complete real-world tasks, across 36 Model Context Protocol (MCP) servers in a reproducible Docker sandbox, scored with an LLM-as-judge. — 原文提取
+- MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers（Scale AI Labs (Chaithanya Bandi, Razvan-Gabriel Dumitru et al.)）· [原站](https://arxiv.org/abs/2602.00933) · [本地原件](../../../../raw/f828a95384089456c3e609ca3dcb4a47b11c6b8cf7cff0ad6c6a0cf347481147) · 版本 `digest-material-f828a95384089456c3e609ca3dcb4a47b11c6b8cf7cff0ad6c6a0cf347481147@1`
+  > Abstract:The Model Context Protocol (MCP) is emerging as a standard interface through which large language model (LLM) agents discover and invoke external tools. — 原文提取
+- MCP Atlas - Scale Labs Leaderboard（Scale AI Labs）· [原站](https://labs.scale.com/leaderboard/mcp_atlas) · [本地原件](../../../../raw/69ec0e9453586226ee3fc556353cf2671662f1f36f2d1265e9f155bfcbc39389) · 版本 `digest-material-69ec0e9453586226ee3fc556353cf2671662f1f36f2d1265e9f155bfcbc39389@1`
+  > In April 2026, Scale updated the MCP-Atlas evaluation, upgrading the scoring judge and adding retry handling for transient tool errors. — 原文提取
+- ScaleAI/MCP-Atlas Dataset（Scale AI）· [原站](https://huggingface.co/datasets/ScaleAI/MCP-Atlas) · [本地原件](../../../../raw/0234f4ed9d4659f44acee5bebd86bdb97da383b70b386754c210e8022870cf4f) · 版本 `digest-material-0234f4ed9d4659f44acee5bebd86bdb97da383b70b386754c210e8022870cf4f@1`
+  > \["fetch\_fetch","whois\_whois\_domain","github\_search\_repositories","github\_search\_code","github\_search\_users","github\_get\_issue","github\_list\_issues","github\_search\_issues","github\_get\_issue\_comments","github\_get\_repository","github\_get\_commit","github\_list\_commits","github\_get\_file\_contents","github\_list\_branches","mcp-... — 原文提取
 
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 📌 归属范围与核验边界
+### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- 《scaleapi/mcp-atlas — MCP Atlas》：GitHub 仓库更新：MCP Atlas (Stars: 167, Language: Python)
+- `not_disclosed`：基准全集 1,000 项任务中保留 500 项私有集用于防泄露与榜单完整性校验，未对外公开任务内容。 [线索](https://arxiv.org/abs/2602.00933)（关联：[《scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）》](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)）
+- `unavailable`：36 个 MCP 服务器中有 11 个需自备第三方 API 密钥、5 个需额外业务数据导入，无密钥环境仅默认启用 20 个服务器。 [线索](https://github.com/scaleapi/mcp-atlas)（关联：[《scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）》](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)）
+
+- [《scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）》](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)：已穿透核验 scaleapi/mcp-atlas GitHub 仓库（MIT 协议、v2.0.0 TypeScript Harness、Docker 镜像 1.2.8）、arXiv 论文 2602.00933v3（2026-05-19 修订，Chaithanya Bandi 与 Razvan-Gabriel Dumitru 等 23 位作者）、Scale Labs 官方榜单（2026 年底更新至 April 2026 重评协议）及 Hugging Face 公开数据集（ScaleAI/MCP-Atlas，CC-BY-4.0）。

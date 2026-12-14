@@ -10,6 +10,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Adam Kan](../people/Adam%20Kan.md) · 任职 / 隶属 · Undergraduate Researcher / First Author（rule_verified/verified）
+- ← [Ray Muxin Liu](../people/Ray%20Muxin%20Liu.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Deepak Pathak](../people/Deepak%20Pathak.md) · 任职 / 隶属 · 教授/作者（rule_verified/verified）
 - ← [Gautam Rajendrakumar Gare](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Gautam%20Rajendrakumar%20Gare.md) · 任职 / 隶属 · 论文第一作者 / Researcher [2026-07-21..至今]（rule_verified/verified）
 - ← [Haode Zhang](../people/Haode%20Zhang.md) · 任职 / 隶属（rule_verified/verified）
@@ -22,7 +23,7 @@
 - → [Amazon FAR](../labs/Amazon%20FAR.md) · 合作 / 联合研发 · FPO++（rule_verified/verified）
 - ← [Jason Jingzhou Liu](../people/Jason%20Jingzhou%20Liu.md) · 任职 / 隶属 · 论文作者（rule_verified/verified）
 - ← [Mengdi Xu](../people/Mengdi%20Xu.md) · 任职 / 隶属 · Ph.D. graduate（曾任） [已离任/曾任]（rule_verified/verified）
-- ← [Jiahui Yang](../people/Jiahui%20Yang.md) · 任职 / 隶属 · M.S. in Robotics（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Jiahui Yang](../people/Jiahui%20Yang.md) · 任职 / 隶属 · M.S. in Robotics（rule_verified/verified）
 - ← [Stanford University](../labs/Stanford%20University.md) · 合作 / 联合研发 · Beyond Validation Loss (arXiv:2611.01565) · joint\_research（rule_verified/verified）
 - ← [罗正宜](../people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) · 任职 / 隶属 · 博士（曾任） [已离任/曾任]（decision1_verified/verified）
 - ← [Tony Tao](../people/Tony%20Tao.md) · 任职 / 隶属 · 论文作者（rule_verified/verified）
