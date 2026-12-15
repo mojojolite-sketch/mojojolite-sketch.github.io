@@ -5,7 +5,7 @@
 - 主体类别：👤 个人与学者 (People)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - web\_search\_only（Dwarkesh Patel）：[机构／作者主页](https://www.dwarkesh.com/) · 登记对象 `digest-publisher-06aa5423549ae7ab03534d6d`
+  - Substack / Website（Dwarkesh Patel）：[机构／作者主页](https://www.dwarkesh.com/) · 登记对象 `digest-publisher-06aa5423549ae7ab03534d6d`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

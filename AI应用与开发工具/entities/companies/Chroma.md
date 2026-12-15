@@ -24,7 +24,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Multi-Agents: What's Actually Working](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)
+### [Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)
 
 2026-04-22 · 来源：Cognition · Anthropic · Cursor (Anysphere) · Chroma · 状态：有来源缺口
 
@@ -44,7 +44,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Cognition 未披露 Devin Review「平均每个 PR 检出 2 个缺陷且约 58% 为严重缺陷」背后的 PR 抽样总量（分母）、仓库覆盖分布及多轮生成器-验证器对抗循环增加的单任务耗时与推理成本；亦未披露 SWE-1.5 / SWE-1.6 与 Sonnet 4.5 / Opus-4.5 搭配 Smart Friend 时的具体基准得分差值。 [线索](https://cognition.com/blog/multi-agents-working)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
-- `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
+- `not_disclosed`：Cognition 未披露 Devin Review「平均每个 PR 检出 2 个缺陷且约 58% 为严重缺陷」背后的 PR 抽样总量（分母）、仓库覆盖分布及多轮生成器-验证器对抗循环增加的单任务耗时与推理成本；亦未披露 SWE-1.5 / SWE-1.6 与 Sonnet 4.5 / Opus-4.5 搭配 Smart Friend 时的具体基准得分差值。 [线索](https://cognition.com/blog/multi-agents-working)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
+- `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 
-- [《Multi-Agents: What's Actually Working》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。
+- [《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。

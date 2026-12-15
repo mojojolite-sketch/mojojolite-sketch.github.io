@@ -13,7 +13,8 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← [Bending Spoons](../companies/Bending%20Spoons.md) · 并购 / 接盘 [2026-10-26..至今]（rule_verified/verified）
+- ← [Bending Spoons](../companies/Bending%20Spoons.md) · 并购 / 接盘 [2026-09-10..至今]（rule_verified/verified）
+- ← Andrey Khusid · 创立（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

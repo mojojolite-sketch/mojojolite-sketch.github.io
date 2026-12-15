@@ -5,6 +5,7 @@
 - 主体类别：👤 个人与学者 (People)
 - 定位与说明：a16z Partner，聚焦开发者与创意工具
 - 关联账号与官方入口：
+  - Substack（Yoko Li）：[账号主页](https://substack.com/@stuffyokodraws) · 登记对象 `digest-publisher-f4157a09baf5cc55ea9a8684`
   - X（Yoko Li）：[账号主页](https://x.com/stuffyokodraws) · 登记对象 `digest-publisher-6ca47a53b49bd0dcf355d378` — a16z Partner，聚焦开发者与创意工具
 
 <!-- curated-profile:begin -->
@@ -19,6 +20,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Building AI for Creators | Luma & Phota Labs
+
+2026-06-30 · 来源：Yoko Li · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://a16z.com/podcast/building-ai-for-creators-luma-phota-labs/) · [本地原件](../../../../raw/a3e8c4e2ddbe8a45a1bcd3e11b799ed77ed54d08850fb099e71b6578f6cb49fe) · 固定版本 `digest-material-a3e8c4e2ddbe8a45a1bcd3e11b799ed77ed54d08850fb099e71b6578f6cb49fe@1`
+
+> 【信源巡检核心摘要】 The a16z Show podcast episode hosted by Yoko Li with Luma's Matt Tancik and Phota Labs' Zach Xia discussing how generative AI and agentic design tools are transforming creative and photography workflows.
+
+关联一手材料：
+
+- Building AI for Creators | Luma & Phota Labs（Yoko Li）· [原站](https://a16z.com/podcast/building-ai-for-creators-luma-phota-labs/) · [本地原件](../../../../raw/a3e8c4e2ddbe8a45a1bcd3e11b799ed77ed54d08850fb099e71b6578f6cb49fe) · 版本 `digest-material-a3e8c4e2ddbe8a45a1bcd3e11b799ed77ed54d08850fb099e71b6578f6cb49fe@1`
+  > 【信源巡检核心摘要】 The a16z Show podcast episode hosted by Yoko Li with Luma's Matt Tancik and Phota Labs' Zach Xia discussing how generative AI and agentic design tools are transforming creative and photography workflows. — 原文提取
 
 ### [Ideogram’s Open-Weights Image Model and the Future of Design](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)
 
@@ -44,4 +58,5 @@
 - `unavailable`：Hugging Face 模型权重仓（ideogram-ai/ideogram-4-fp8 与 ideogram-4-nf4）启用 Gated 许可门禁并返回 HTTP 401，未直接拉取 HF Model Card 完整量化评测对比表。 [线索](https://huggingface.co/ideogram-ai/ideogram-4-nf4)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
 - `not_disclosed`：Ideogram 官方未披露 Ideogram 4.0 训练集群卡数、训练语料规模、自托管商业授权付费客户数及最新 ARR 与毛利率；亦未公开 4.5/4.6 迭代型号的具体参数规模。 [线索](https://ideogram.ai/blog/ideogram-4.0/)（关联：[《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)）
 
+- 《Building AI for Creators | Luma & Phota Labs》：The a16z Show podcast episode hosted by Yoko Li with Luma's Matt Tancik and Phota Labs' Zach Xia discussing how generative AI and agentic design tools are transforming creative and photography workflows.
 - [《Ideogram’s Open-Weights Image Model and the Future of Design》](../../blogs/Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md)：AI + a16z 第 101 期播客（2026-06-15）由 Yoko Li 与 Justine Moore 对话 Ideogram 创始人兼 CEO Mohammad Norouzi；已穿透核验 Ideogram 4.0 官方技术博客（2026-06-03）、GitHub 推理仓（ideogram-oss/ideogram4）、非商用与自托管商业授权条款及托管 API 定价页。播客 42:56 音频全文逐字稿因官方未公布且 YouTube 受人机校验阻断保留 unavailable 缺口。

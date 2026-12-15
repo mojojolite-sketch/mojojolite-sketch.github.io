@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（Solaris Energy Infrastructure）：[机构／作者主页](https://www.solaris-energy.com/) · 登记对象 `digest-publisher-c0e827302cccd371770a4a4b`
+  - Official Website（Solaris Energy Infrastructure）：[机构／作者主页](https://www.solaris-energy.com/) · 登记对象 `digest-publisher-c0e827302cccd371770a4a4b`
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像
@@ -18,12 +18,17 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → xAI · 合资 Stateline Power (\>900MW 移动燃机)（human_certified/verified）
+- ← Sean G. Johnson · 任职 / 隶属 [2024-09-11..至今]（rule_verified/verified）
 - → Global Energy Services Alliance (GESA) · 以 \$263.1M 收购全周期发电运维商 GESA (\>1 GW) [2026-07-01..至今]（rule_verified/verified）
 - → Omega Foundation Services · 以 \$275.2M 收购重型土建与变电站 EPC 商 Omega [2026-09-01..至今]（rule_verified/verified）
 - → Stateline · 合作 / 联合研发 · Joint venture VIE（rule_verified/verified）
 - ← SELC · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
+- → Mobile Energy Rentals LLC · 并购 / 接盘 [2024-09-11..至今]（rule_verified/verified）
+- ← C. Ross Bartley · 任职 / 隶属 [2024-09-11..至今]（rule_verified/verified）
+- → Focus Genco Cayman Ltd. · 并购 / 接盘 [2026-03-16..至今]（rule_verified/verified）
 - → xAI · 供应 / 服务 · 车载移动燃机直供电力（rule_verified/verified）
 - ← NAACP · 监管 / 诉讼 · 清洁空气法环评诉讼（rule_verified/verified）
+- → Baker Hughes Energy Services LLC · 合作 / 联合研发 [2026-03-16..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

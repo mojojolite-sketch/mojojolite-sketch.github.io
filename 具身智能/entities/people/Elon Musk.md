@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：发布 FSD v15 Reality View 与 UVE 架构细节
+- 定位与说明：—
 - 关联账号与官方入口：
-  - X（Elon Musk）：[账号主页](https://x.com/elonmusk) · 登记对象 `digest-publisher-68fb56627384188aa08eb5b2` — 发布 FSD v15 Reality View 与 UVE 架构细节
+  - X（Elon Musk）：[账号主页](https://x.com/elonmusk) · 登记对象 `digest-publisher-68fb56627384188aa08eb5b2`
 
 <!-- curated-profile:begin -->
 ## 0. 人物核心画像
@@ -23,13 +23,13 @@
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成…》（1 条）
+### 🖍️ 摘录与批注：《Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解》（1 条）
 
-关联文章：[《🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)
+关联文章：[《Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)
 
 - 这篇文章好好
 
-> 导读要点：Tesla FSD V15 世界模型技术拆解是什么（核心定义）：该长文针对 Tesla FSD V15（软件版本 2026.38.6.11，2026-11-21 起向早期 HW4 / AI4 车队推送）推出的车机端实景渲染界面 Reality View 进行工程解构，把外界常混为一谈的视觉模块明确拆分为四套目标各自独立的系统：负责三维重建的 Generative 3DGS、负责未来推演的 Neural World Simulator、直接输出驾驶决策的 End-to-End …
+> 导读要点：观点：Tesla FSD V15 的 Reality View 属于以 UVE 特征为条件的车端扩散视频生成，与 2025 年公开的生成式高斯泼溅（GGS）及神经世界模拟器分属不同技术管线。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -49,28 +49,28 @@
 - Elon Musk on FSD v15 Reality View, Universal Vision Encoder & Conditional Mean-Flow Diffusion Architecture（Elon Musk (@elonmusk) / Tesla）· [原站](https://x.com/elonmusk/status/2124458557525397780) · [本地原件](../../../../raw/36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec) · 版本 `digest-material-36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec@1`
   > We’ve had a ~pixel-perfect world model since last year, which is critical for synthetic data generation. — 原文提取
 
-### [🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)
+### [Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)
 
-2026-11-23 · 来源：@David\_yc607（X 原创深度拆解 · 穿透核查 Tesla AI / 3DGS 一手披露） · 状态：有来源缺口
+2026-11-23 · 来源：David Chang (@David\_yc607) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md) · [微信原件](../../../../raw/a6b129b09caef4aebedcfbcde8c1a924bb8f040bac1dcc7bdba8bb8bb3879879) · 固定版本 `digest-material-a6b129b09caef4aebedcfbcde8c1a924bb8f040bac1dcc7bdba8bb8bb3879879@1`
 
-> 早在 2025 年，Tesla 就公开展示了 Generative Gaussian Splatting（生成式高斯泼溅）和 Neural World Simulator（神经世界模拟器）。见下图
+> 视觉编码器先从真实摄像头画面中提取特征，再由生成模型利用这些特征，直接合成连续的可视化视频。
 
-> 传统 3DGS 的“实时”，首先是 Rendering 实时，而不是必然能够 Reconstruction 实时。
+> 生成式模型可以补全一个看起来合理的世界，但它补全的内容未必是真实世界。
 
 关联一手材料：
 
 - Elon Musk on FSD v15 Reality View, Universal Vision Encoder & Conditional Mean-Flow Diffusion Architecture（Elon Musk (@elonmusk) / Tesla）· [原站](https://x.com/elonmusk/status/2124458557525397780) · [本地原件](../../../../raw/36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec) · 版本 `digest-material-36e2e2e676a9a17426de0627c6f341ce52ca197d499c786161828af061d11fec@1`
   > We’ve had a ~pixel-perfect world model since last year, which is critical for synthetic data generation. — 原文提取
 
-### [Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)
+### [Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View（特斯拉启动 FSD v15 推送、宣称 25 倍安全改善并上线 Reality View）](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)
 
-2026-11-21 · 来源：Tesla (@Tesla) · 状态：有来源缺口
+2026-11-21 · 来源：Tesla · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md) · [微信原件](../../../../raw/6be4a7b323bbf96f602060a0721bcad901d0b3ffcfca09a0308225d912bb06f6) · 固定版本 `digest-material-6be4a7b323bbf96f602060a0721bcad901d0b3ffcfca09a0308225d912bb06f6@1`
 
-> 【信源巡检核心摘要】 Tesla 官方在 X 宣布 FSD v15 启动首批推送，升级端到端驾驶网络与共享视觉编码器（宣称安全关键接管场景改善 25 倍），并上线实时生成式可视化界面 Tesla Reality View 替代传统几何线框渲染。
+> Tesla 官方在 X 宣布 FSD v15 启动首批推送，升级端到端驾驶网络与共享视觉编码器（宣称安全关键接管场景改善 25 倍），并上线实时生成式可视化界面 Tesla Reality View 替代传统几何线框渲染。
 
 关联一手材料：
 
@@ -90,11 +90,13 @@
 - `unverified_claim`：实体关系入库跳过 (Yinwang Intelligent Technology --affiliated\_with--\> Huawei)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)）
 - `unverified_claim`：实体关系入库跳过 (Li Auto --produces--\> MindVLA-o1)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)）
 - `unverified_claim`：实体关系入库跳过 (Zhiqi Li --produces--\> BEVFormer)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)）
-- `not_disclosed`：Tesla 未公开 Generative Gaussian Splatting（~220 ms）与 Neural World Simulator 的完整网络结构、损失函数及权重共享比例，亦未披露 FSD v15.0.1（2026.38.6.11）宣称关键接管率提升 25x 的测试总里程、对比基准子版本及 Reality View 车端实测几何一致性/幻觉率基准。（关联：[《🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
-- `unavailable`：原帖作者 @David\_yc607（David Chang）自述的自动驾驶/机器人研发履历、自制 iPhone 3DGS 小样工程细节，以及文首提及的「第一篇Post」及末尾独立链接 https://x.com/i/article/2124785181194391552（需登录态且返回空壳）缺乏可独立核查的一手记录。（关联：[《🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
-- `not_disclosed`：Tesla 官方原帖（2124222447855743019）、Phil Duan（@pduan）补充说明及 FSD v15.0.1（2026.38.6.11）发行说明均未披露“25x 关键安全接管改善”的绝对基准值与分母细节：包括 FSD v14 车队基线关键接管里程（miles per critical intervention）、“safety critical cases / critical intervention”的精确判定阈值、v15 统计样本总里程及是否包含内部测试或影子模式权重。 [线索](https://x.com/Tesla/status/2124222447855743019)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
-- `not_disclosed`：Tesla Vehicle Safety Report 当前公开北美数据周期（截止 2026 年 10 月滚动 12 个月，600.62 万英里/重大碰撞）尚未单独拆分 v15 碰撞率，且 Reality View 车端实测几何幻觉率与端到端延迟分布（除 Elon Musk 提及当前偏高、拟通过 DiT 层间交错削减约 35% 外）未公布实测基准。 [线索](https://www.tesla.com/fsd/safety)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
+- `not_disclosed`：Tesla 未公开 FSD v15 Reality View 约 1B 扩散模型的端到端实测延迟毫秒数、35% 延迟优化方案的落地时间，以及其内部是否包含显式三维几何约束。 [线索](https://x.com/elonmusk/status/2124458557525397780)（关联：[《Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
+- `not_disclosed`：ICCV 2025 披露的 Generative Gaussian Splatting 约 220 ms 单次生成耗时未说明对应硬件配置、流水线并行度与车端部署边界。 [线索](https://x.com/aelluswamy/article/1981644831790379245)（关联：[《Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
+- `unavailable`：一手获取失败：2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？ (ValueError) [线索](https://x.com/David_yc607/status/2124806306762563629)（关联：[《Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
+- `not_disclosed`：Tesla 宣称 FSD v15 较 v14 在安全关键接管率（critical intervention rate）改善 25 倍，但未披露 v14 与 v15 的绝对接管里程基线、聚合样本总里程及安全关键接管的统计界定标准。 [线索](https://x.com/Tesla/status/2124222447855743019)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View（特斯拉启动 FSD v15 推送、宣称 25 倍安全改善并上线 Reality View）》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
+- `not_disclosed`：Tesla 未公开 Universal Vision Encoder（UVE）的具体参数量与数百万条互联网视频预训练集的构建口径，亦未说明 3B 驾驶动作模型与此前大参数模型路线之间的对应关系。 [线索](https://x.com/elonmusk/status/2124458557525397780)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View（特斯拉启动 FSD v15 推送、宣称 25 倍安全改善并上线 Reality View）》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
+- `not_disclosed`：Elon Musk 承认 Reality View 当前端侧渲染延迟偏高并提出可降约 35% 延迟的优化方向，但未披露当前毫秒级延迟实测值以及 AI4/HW4 之外旧款硬件（如 HW3）的适配安排。 [线索](https://x.com/elonmusk/status/2124458557525397780)（关联：[《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View（特斯拉启动 FSD v15 推送、宣称 25 倍安全改善并上线 Reality View）》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)）
 
 - [《番外篇：从 BEV 到 UVE：重新理解 Tesla FSD V15 与下一代自动驾驶的技术竞争》](../../blogs/%E7%95%AA%E5%A4%96%E7%AF%87%EF%BC%9A%E4%BB%8E%20BEV%20%E5%88%B0%20UVE%EF%BC%9A%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%20Tesla%20FSD%20V15%20%E4%B8%8E%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%9A%84%E6%8A%80%E6%9C%AF%E7%AB%9E%E4%BA%89.md)：已完成 @David\_yc607 2026-12-02 番外篇长文与全部引用技术路线的一手论文/官方披露穿透核查：（1）核验 BEVFormer（arXiv:2203.17270）、UniAD（arXiv:2212.10156）、Tesla FSD v15（status/2124222447855743019 及 Musk status/2124458557525397780）、DriveLaW（arXiv:2512.23421 / CVPR 2026）、Xiaomi Auto World Model 2.0（arXiv:2611.01677）、X-Foresight（arXiv:2605.24892）、X-Mind（arXiv:2606.28758）与 DynVLA（arXiv:2603.11041 / ICML 2026）；（2）纠正原帖对 DynVLA 机构归属的笼统表述（论文第一完成单位为中科院自动化所 NLPR，企业合作方为深圳引望智能技术有限公司 Yinwang Intelligent Technology Co. Ltd.，对应华为车BU独立新主体）；（3）补全各家论文公开量化指标（X-Mind 12 帧压缩至 96 Token 带来 1.1x 推理开销 vs 3DGS 19.0x 与图像 22.0x；DriveLaW NAVSIM PDMS 89.1；Xiaomi WM 2.0 12.6M 片段与 WorldRec 2.0 深度精度 96.3%）并单列理想 MindVLA-o1 缺纸质论文/公开评测的证据边界。
-- [《🚨 2)Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)：完成 @David\_yc607 原创 X 长文《Tesla FSD V15 ,不仅仅是画质升级：从 3DGS 到生成式世界模型，Tesla 究竟在做什么？》的深度核查与一级信源建档：（1）如实将该长文定性为 @David\_yc607 原创技术评述并保持 display\_source / display\_url / 正文开篇完全一致，同时穿透抓取并存证其引用的全部三份一手材料——Elon Musk 2026-11-22 X 原帖（status/2124458557525397780）、Ashok Elluswamy 2025-10-24 ICCV 2025 长文（article/1981644831790379245）及 Kerbl et al. SIGGRAPH 2023 3DGS 论文（arXiv:2308.04079），配齐 Elon Musk、Tesla、Ashok Elluswamy、Bernhard Kerbl 与 Inria 账户/机构级入口及本体关系；（2）正面回应「这篇文章好好」：肯定其准确切分 Generative 3DGS（重建）、Neural World Simulator（预测）、End-to-End Driving（行动）与 Reality View（视觉呈现），并抓住 Rendering 实时 ≠ Reconstruction 实时与感知真实感 ≠ 几何准确性的核心边界；（3）补全原文遗漏的 Musk 一手车端算力与参数账本（云端 ~pixel-perfect 世界模型、车端 1B 条件均值流扩散模型、3B 驾驶模型共享 UVE、8 帧 @ 36 fps、1/2 颗 AI4 TRIP 引擎 18 Hz 分 4 周期、DiT 层交错降延迟 ~35%），并纠偏历史车机使用 Godot / Unreal 而非「类似网页端可视化」的事实偏差。
-- [《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)：补全 @Tesla 官方 X 首发原帖（status/2124222447855743019）及 46.5 秒官方实车演示视频画面字幕核验，并与库内既有 @David\_yc607 第三方架构拆解形成增量分工：重点穿透核查 FSD v15.0.1（2026.38.6.11）车端发行说明、@pduan 车队统计分母口径（对标 v14 而非人类基线）、Tesla Vehicle Safety Report 历史碰撞分母以及 Tesla Reality View 在 L2 Supervised 监管边界下的产品化实质。
+- [《Tesla FSD V15：从 3DGS 到生成式世界模型的技术路径拆解》](../../blogs/%F0%9F%9A%A8%202%29Tesla%20FSD%20V15%20%2C%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%94%BB%E8%B4%A8%E5%8D%87%E7%BA%A7%EF%BC%9A%E4%BB%8E%203DGS%20%E5%88%B0%E7%94%9F%E6%88%90%E5%BC%8F%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%EF%BC%8CTesla%20%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F.md)：已读取入库原文及三份上游一手材料（Elon Musk 2026-11-22 Reality View 架构说明、Ashok Elluswamy ICCV 2025 配套长文、Bernhard Kerbl 等人 SIGGRAPH 2023 3DGS 论文），补齐 1B/3B 分叉、18 Hz UVE、1/2 TRIP 引擎、36 fps/8 帧视频块、35% 延迟优化、20 亿输入 token 与 500 年/日车队数据等关键量化口径，并完成跨口径边界核查。
+- [《Tesla on X: FSD (Supervised) v15 rollout, 25x safety improvement and Tesla Reality View（特斯拉启动 FSD v15 推送、宣称 25 倍安全改善并上线 Reality View）》](../../blogs/Tesla%20on%20X_%20FSD%20%28Supervised%29%20v15%20rollout%2C%2025x%20safety%20improvement%20and%20Tesla%20Reality%20View.md)：已核验 Tesla 官方 X 原帖与 46.5s 4K 演示视频、FSD (Supervised) v15.0.1（2026.38.6.11）车端发行说明、Ashok Elluswamy 与 Phil Duan 同日补述，以及 Elon Musk 2026-11-22 披露的 Universal Vision Encoder 与 1B 条件均值流扩散模型工程细节；已完成 25 倍安全宣称缺少绝对基线及渲染与动作分支解耦口径的交叉核查。

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：UC Berkeley AI Research 官方站点
+- 定位与说明：同主体统一归入 BAIR 实体。
 - 关联账号与官方入口：
-  - Website（BAIR (Berkeley AI Research)）：[机构／作者主页](https://bair.berkeley.edu/) · 登记对象 `digest-publisher-9d9768d843fcee3c11b4f1fd` — UC Berkeley AI Research 官方站点
+  - Official Research Lab（BAIR (Berkeley AI Research)）：[机构／作者主页](https://bair.berkeley.edu/) · 登记对象 `digest-publisher-9d9768d843fcee3c11b4f1fd` — 同主体统一归入 BAIR 实体。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

@@ -5,7 +5,7 @@
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - youtube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de`
+  - YouTube（a16z YouTube）：[账号主页](https://www.youtube.com/@a16z) · 登记对象 `digest-publisher-fe597fad6654c52754ea34de`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

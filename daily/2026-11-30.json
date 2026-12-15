@@ -15,7 +15,8 @@
     "casualties_30d": 1,
     "casualties_total": 7,
     "direct_updates": 16,
-    "total_updates": 26
+    "total_updates": 26,
+    "radar_updates": 10
   },
   "top_signals": [
     {
@@ -30,7 +31,9 @@
       "takeaway": "Michael Rubin is the founder and CEO of Fanatics . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. At 16, after a winte…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.97,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "f8f6dab1edb62ea56ff835e5022dcbd389a789cdf0c7d1b9d914de6023c759c9",
+      "blog_file": "What It Means to Be a “Real” Entrepreneur _ Michael Rubin, Fanatics.md"
     },
     {
       "id": "d0167",
@@ -41,10 +44,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their …",
+      "takeaway": "Carl Pei 凭「品牌宗教感降融资成本 + 创始人口碑内容不对称战」帮助 Nothing 走通了 0 到 2,000 万台的硬件冷启动，但在 AI 算力虹吸导致内存成本暴涨 8 倍的硬约束下，单纯的外观差异化与地缘中立代工卡位不足以替代 OS 分发控制点，Nothing 的下一阶段估值锚取决于 CMF 印度本土规模放量与系统级 AI 交互产品能否实质兑现毛利扩张",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "043b70ffcccb47a73c4f4c281d4e8fa43310fdef5068e5c5507b27f919f6debb",
+      "blog_file": "Taking On Apple & Building a Cult Following _ Carl Pei, Nothing.md"
     },
     {
       "id": "d0172",
@@ -55,10 +60,12 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Exis…",
+      "takeaway": "Game2Player 证明基于现有软件/网页游戏代码的「Builder + 双玩家协同除错」管线能在极低人工介入下规模化产出于状态层面可验证的交互轨迹，并把边际采集成本由 VLM 在线推演的 \\$54.7/小时压降至代码策略重放的 \\$0.13/小时；其价值锚点在于用低成本可编程交互沙盒替代高成本人类演示与无标签视频反演，但当前仍强依赖强闭源模型担任环境构建者且尚未跨越实时无暂停控制门槛",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10",
+      "blog_file": "Game2Player_ Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development.md"
     },
     {
       "id": "d0173",
@@ -69,16 +76,18 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, an…",
+      "takeaway": "AutoPILOT 通过把模型角色从「每步按一次键」重定位为「在运行时编写闭环控制程序并由事件唤醒接管」，证明交互脚手架的时间抽象（Action-over-Time）带来的实时性能与成本收益（实时胜率翻倍、API 花费降至五分之一）可直接跨越多个代际的模型参数差异，同时揭示当前视觉记忆增强型单步脚手架在真实时序环境下的结构性失灵",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca",
+      "blog_file": "AutoPILOT_ A Visual Agent Harness for Real-Time Gameplay.md"
     },
     {
       "id": "d0174",
       "sector": "宏观与金融",
       "title": "INTUIT INC. · SEC Form 8-K (2026-11-19)",
-      "source": "Intuit Inc. (SEC Form 8-K)",
+      "source": "Intuit Inc. (SEC EDGAR)",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm",
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md",
       "has_blog": true,
@@ -86,7 +95,9 @@
       "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-11-19。 8-K 事项代码：8.01",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "c278a1362d002c560f1195fa9fde27e6dac215a813805a400b5083e1ef7db199",
+      "blog_file": "INTUIT INC. · SEC Form 8-K (2026-11-19).md"
     },
     {
       "id": "d0168",
@@ -97,10 +108,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Compose%20your%20robotics%20data%20platform.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Most robotics teams still review field data by hand: SSH into the robot, pull the files, copy them to a shared drive, then tell a colleague which minute to scrub to. In this livestream, Lev Lazinskiy and host Raphael Levy automate…",
+      "takeaway": "具身车队的数据瓶颈首先实为（区别于训练集群算力）从机端采集、弱网回传到按事件索引的控制面缺失；Foxglove 以开源 MCAP 为兼容底座、以事件解耦与轻量化 Foxlet 占据采集到云端索引层，卡位清晰",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.72,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "dfaa878a54052a760ad74655aeb03cd97543eaa6bd42e701b1bf60472f8bcf4c",
+      "blog_file": "Compose your robotics data platform.md"
     },
     {
       "id": "d0169",
@@ -111,16 +124,18 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Curate%20training%20data%20from%20your%20robot%20logs.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Turn hours of robot logs into training data you can trust. Lev and Raphael demo Foxglove Datasets and Automations on a laundry robot, then engineer Mike explains how Datasets was built and takes questions from the chat. Chapters 3…",
+      "takeaway": "具身数据基建的核心竞争正从「谁能存更多视频」转向「谁能低成本从混杂真机日志中筛出高纯度失败样本并锁定模型-数据版本血缘」；Foxglove 用零拷贝 Datasets 接通训练端、用脚本加视觉复核的 Automations 接通清洗端，是当前少数打通采集到微调闭环的工具链",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.71,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "9ccc988d828857737b86a2de39c49d16d43b276c4c35eadd368f1c4a369c8503",
+      "blog_file": "Curate training data from your robot logs.md"
     },
     {
       "id": "d0175",
       "sector": "AI应用与开发工具",
       "title": "theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）",
-      "source": "GitHub / Sam Padilla (@theSamPadilla)",
+      "source": "Sam Padilla (GitHub · theSamPadilla/montaj)",
       "origin_url": "https://github.com/theSamPadilla/montaj",
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md",
       "has_blog": true,
@@ -128,7 +143,9 @@
       "takeaway": "Sam Padilla（@theSamPadilla）于 2026-11-27 在开源 AI 视频编辑器 Montaj 仓库推送多次提交，重点完善 3D 分段滤镜继承逻辑与图像/视频关键帧推拉摇移平滑插值；其近期同步在 By Crux 推进应用 AI 与机器人数据业务",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.7,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "e6d94c8f557f18e137e10b76a07b7d5126f5a27dd5c3a10c2dfb81fe360eb14e",
+      "blog_file": "theSamPadilla_montaj_ AI Video Editor 渲染引擎更新（2026-11-27 commits）.md"
     },
     {
       "id": "d0170",
@@ -139,10 +156,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
+      "takeaway": "本工作台推断，Benioff 将“AI 代理读取 TIME 超过人类”与“Slack 成为企业代理及自适应界面”并置阐述，指向同一底层趋势——信息读取与软件交互的入口正从人类手动点击迁移至代理中介调用；但在付费墙后完整逐字稿与代理读取绝对次数、广告 CPM 转化数据补充前，TIME 代理流量反超尚属管理层定性口述，其可验证商业价值显著弱于 Salesforce 借由 Anthropic 股权与 Claudeforce 实现的 B2B 工作流深度锁定",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.6,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505",
+      "blog_file": "TIME magazine owner Marc Benioff says more AI agents are reading it than humans.md"
     },
     {
       "id": "d0171",
@@ -153,10 +172,12 @@
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+      "takeaway": "Matan Grinberg 在 50 分钟访谈中把 Factory 的押注清晰绑定在「多模型长期并存 + 无需补贴自研算力即可正毛利」之上，但结合其年内扩编 10 倍 GTM 人力与次日 Chris Degnan 倒戈事件，Factory 面对原厂 CLI 与 Cognition（\\$48B）时的真实壁垒实为（区别于模型价差路由（易被 Prompt Cache 击穿与基模降价侵蚀））气隙企业合规部署、Droid Computers 持久化状态沙盒与企业大…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.59,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "14c56442fc9a8c3056c22a0b1e2db4abf9e66140d0ca5c90bee9ba51a64e7033",
+      "blog_file": "AI coding CEO isn't sure _engineering_ will exist in the future.md"
     }
   ],
   "pending_cards": [],
@@ -254,8 +275,20 @@
     {
       "sector": "AI产业与商业",
       "source": "David Senra (Founders Podcast)",
-      "metric_text": "At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees.",
+      "metric_text": "Carl Pei 凭「品牌宗教感降融资成本 + 创始人口碑内容不对称战」帮助 Nothing 走通了 0 到 2,000 万台的硬件冷启动，但在 AI 算力虹吸导致内存成本暴涨 8 倍的硬约束下，单纯的外观差异化与地缘中立代工卡位不足以替代 OS 分发控制…",
       "url": "https://www.davidsenra.com/episode/carl-pei"
+    },
+    {
+      "sector": "AI训练与数据",
+      "source": "UIUC & UCSB (Tong Zhang / Huan Zhang Lab) · arXiv:2611.24154",
+      "metric_text": "Game2Player 证明基于现有软件/网页游戏代码的「Builder + 双玩家协同除错」管线能在极低人工介入下规模化产出于状态层面可验证的交互轨迹，并把边际采集成本由 VLM 在线推演的 \\$54.7/小时压降至代码策略重放的 \\$0.13/小时",
+      "url": "https://arxiv.org/abs/2611.24154v1"
+    },
+    {
+      "sector": "AI应用与开发工具",
+      "source": "Sources (Alex Heath) · Factory",
+      "metric_text": "Matan Grinberg 在 50 分钟访谈中把 Factory 的押注清晰绑定在「多模型长期并存 + 无需补贴自研算力即可正毛利」之上，但结合其年内扩编 10 倍 GTM 人力与次日 Chris Degnan 倒戈事件，Factory 面对原厂…",
+      "url": "https://sources.news/p/factory-ceo-agi-is-already"
     }
   ],
   "sector_increments": {
@@ -314,10 +347,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Compose%20your%20robotics%20data%20platform.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Most robotics teams still review field data by hand: SSH into the robot, pull the files, copy them to a shared drive, then tell a colleague which minute to scrub to. In this livestream, Lev Lazinskiy and host Raphael Levy automate…",
+        "takeaway": "具身车队的数据瓶颈首先实为（区别于训练集群算力）从机端采集、弱网回传到按事件索引的控制面缺失；Foxglove 以开源 MCAP 为兼容底座、以事件解耦与轻量化 Foxlet 占据采集到云端索引层，卡位清晰",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.72,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "dfaa878a54052a760ad74655aeb03cd97543eaa6bd42e701b1bf60472f8bcf4c",
+        "blog_file": "Compose your robotics data platform.md"
       },
       {
         "id": "d0169",
@@ -328,10 +363,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Curate%20training%20data%20from%20your%20robot%20logs.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Turn hours of robot logs into training data you can trust. Lev and Raphael demo Foxglove Datasets and Automations on a laundry robot, then engineer Mike explains how Datasets was built and takes questions from the chat. Chapters 3…",
+        "takeaway": "具身数据基建的核心竞争正从「谁能存更多视频」转向「谁能低成本从混杂真机日志中筛出高纯度失败样本并锁定模型-数据版本血缘」；Foxglove 用零拷贝 Datasets 接通训练端、用脚本加视觉复核的 Automations 接通清洗端，是当前少数打通采集到微调闭环的工具链",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.71,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "9ccc988d828857737b86a2de39c49d16d43b276c4c35eadd368f1c4a369c8503",
+        "blog_file": "Curate training data from your robot logs.md"
       }
     ],
     "AI应用与开发工具": [
@@ -399,7 +436,7 @@
         "id": "d0175",
         "sector": "AI应用与开发工具",
         "title": "theSamPadilla/montaj: AI Video Editor 渲染引擎更新（2026-11-27 commits）",
-        "source": "GitHub / Sam Padilla (@theSamPadilla)",
+        "source": "Sam Padilla (GitHub · theSamPadilla/montaj)",
         "origin_url": "https://github.com/theSamPadilla/montaj",
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=theSamPadilla_montaj_%20AI%20Video%20Editor%20%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E6%9B%B4%E6%96%B0%EF%BC%882026-11-27%20commits%EF%BC%89.md",
         "has_blog": true,
@@ -407,7 +444,9 @@
         "takeaway": "Sam Padilla（@theSamPadilla）于 2026-11-27 在开源 AI 视频编辑器 Montaj 仓库推送多次提交，重点完善 3D 分段滤镜继承逻辑与图像/视频关键帧推拉摇移平滑插值；其近期同步在 By Crux 推进应用 AI 与机器人数据业务",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.7,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "e6d94c8f557f18e137e10b76a07b7d5126f5a27dd5c3a10c2dfb81fe360eb14e",
+        "blog_file": "theSamPadilla_montaj_ AI Video Editor 渲染引擎更新（2026-11-27 commits）.md"
       },
       {
         "id": "d0171",
@@ -418,10 +457,12 @@
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
+        "takeaway": "Matan Grinberg 在 50 分钟访谈中把 Factory 的押注清晰绑定在「多模型长期并存 + 无需补贴自研算力即可正毛利」之上，但结合其年内扩编 10 倍 GTM 人力与次日 Chris Degnan 倒戈事件，Factory 面对原厂 CLI 与 Cognition（\\$48B）时的真实壁垒实为（区别于模型价差路由（易被 Prompt Cache 击穿与基模降价侵蚀））气隙企业合规部署、Droid Computers 持久化状态沙盒与企业大…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.59,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "14c56442fc9a8c3056c22a0b1e2db4abf9e66140d0ca5c90bee9ba51a64e7033",
+        "blog_file": "AI coding CEO isn't sure _engineering_ will exist in the future.md"
       }
     ],
     "AI训练与数据": [
@@ -449,10 +490,12 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Exis…",
+        "takeaway": "Game2Player 证明基于现有软件/网页游戏代码的「Builder + 双玩家协同除错」管线能在极低人工介入下规模化产出于状态层面可验证的交互轨迹，并把边际采集成本由 VLM 在线推演的 \\$54.7/小时压降至代码策略重放的 \\$0.13/小时；其价值锚点在于用低成本可编程交互沙盒替代高成本人类演示与无标签视频反演，但当前仍强依赖强闭源模型担任环境构建者且尚未跨越实时无暂停控制门槛",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "872cf1b4ef28f7aa17cffa10ccb1571174ade1178f693e2d515c44d136ad7c10",
+        "blog_file": "Game2Player_ Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development.md"
       },
       {
         "id": "d0173",
@@ -463,10 +506,12 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, an…",
+        "takeaway": "AutoPILOT 通过把模型角色从「每步按一次键」重定位为「在运行时编写闭环控制程序并由事件唤醒接管」，证明交互脚手架的时间抽象（Action-over-Time）带来的实时性能与成本收益（实时胜率翻倍、API 花费降至五分之一）可直接跨越多个代际的模型参数差异，同时揭示当前视觉记忆增强型单步脚手架在真实时序环境下的结构性失灵",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "001ae372e9cf0733a1e6f6f2a4e258c15b2292ad075ffe828ce9c62b7f3f2eca",
+        "blog_file": "AutoPILOT_ A Visual Agent Harness for Real-Time Gameplay.md"
       }
     ],
     "AI产业与商业": [
@@ -479,10 +524,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Taking%20On%20Apple%20%26%20Building%20a%20Cult%20Following%20_%20Carl%20Pei%2C%20Nothing.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Carl Pei is the co-founder and CEO of Nothing . At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their …",
+        "takeaway": "Carl Pei 凭「品牌宗教感降融资成本 + 创始人口碑内容不对称战」帮助 Nothing 走通了 0 到 2,000 万台的硬件冷启动，但在 AI 算力虹吸导致内存成本暴涨 8 倍的硬约束下，单纯的外观差异化与地缘中立代工卡位不足以替代 OS 分发控制点，Nothing 的下一阶段估值锚取决于 CMF 印度本土规模放量与系统级 AI 交互产品能否实质兑现毛利扩张",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "043b70ffcccb47a73c4f4c281d4e8fa43310fdef5068e5c5507b27f919f6debb",
+        "blog_file": "Taking On Apple & Building a Cult Following _ Carl Pei, Nothing.md"
       },
       {
         "id": "d0170",
@@ -493,10 +540,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
+        "takeaway": "本工作台推断，Benioff 将“AI 代理读取 TIME 超过人类”与“Slack 成为企业代理及自适应界面”并置阐述，指向同一底层趋势——信息读取与软件交互的入口正从人类手动点击迁移至代理中介调用；但在付费墙后完整逐字稿与代理读取绝对次数、广告 CPM 转化数据补充前，TIME 代理流量反超尚属管理层定性口述，其可验证商业价值显著弱于 Salesforce 借由 Anthropic 股权与 Claudeforce 实现的 B2B 工作流深度锁定",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.6,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "0c89fdf25cb39129003fb06216edaf5404e7eef31c4ee7eaab2f83f9fd47c505",
+        "blog_file": "TIME magazine owner Marc Benioff says more AI agents are reading it than humans.md"
       }
     ],
     "宏观与金融": [
@@ -542,13 +591,15 @@
         "takeaway": "Michael Rubin is the founder and CEO of Fanatics . He grew up outside Philadelphia, started tuning skis at 12, opened a ski shop in his parents' basement at 13, and had a storefront in a shopping center by 14. At 16, after a winte…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.97,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "f8f6dab1edb62ea56ff835e5022dcbd389a789cdf0c7d1b9d914de6023c759c9",
+        "blog_file": "What It Means to Be a “Real” Entrepreneur _ Michael Rubin, Fanatics.md"
       },
       {
         "id": "d0174",
         "sector": "宏观与金融",
         "title": "INTUIT INC. · SEC Form 8-K (2026-11-19)",
-        "source": "Intuit Inc. (SEC Form 8-K)",
+        "source": "Intuit Inc. (SEC EDGAR)",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm",
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md",
         "has_blog": true,
@@ -556,7 +607,9 @@
         "takeaway": "法定披露主体：INTUIT INC. (CIK 0000896878)；表格：8-K；披露日期：2026-11-19。 8-K 事项代码：8.01",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "c278a1362d002c560f1195fa9fde27e6dac215a813805a400b5083e1ef7db199",
+        "blog_file": "INTUIT INC. · SEC Form 8-K (2026-11-19).md"
       }
     ],
     "AI医药": [

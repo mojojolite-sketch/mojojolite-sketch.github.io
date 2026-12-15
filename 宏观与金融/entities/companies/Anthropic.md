@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Company Website（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - Web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -40,9 +40,10 @@
 - ← Fluidstack · 供应 / 服务（rule_verified/verified）
 - ← [Google](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Google.md) · 投资 / 领投 · \$10B Class N private placement（rule_verified/verified）
 - ← [Katelyn Lesse](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/people/Katelyn%20Lesse.md) · 任职 / 隶属 · Head of Engineering, Claude Platform（rule_verified/verified）
-- ← [METR](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/labs/METR.md) · 合作 / 联合研发 · independent\_rd\_acceleration\_audit（rule_verified/verified）
+- ← [METR](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/labs/METR.md) · 合作 / 联合研发 · independent\_rd\_acceleration\_audit（rule_verified/verified）
 - ← Alphabet · 投资 / 领投 · 100 亿美元 Class N 战略私募（rule_verified/verified）
 - ← Micron Technology · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
+- ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
 - ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
 - ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）

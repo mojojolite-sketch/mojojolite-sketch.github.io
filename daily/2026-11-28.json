@@ -13,7 +13,8 @@
     "recommended_sources": 6,
     "open_questions": 194,
     "direct_updates": 8,
-    "total_updates": 18
+    "total_updates": 18,
+    "radar_updates": 10
   },
   "top_signals": [
     {
@@ -25,10 +26,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million quarterly revenue (+40% YoY), alongside next-gen Workcenter and TradeCentric eProcurement updates.",
+      "takeaway": "Xometry 2026Q3 Form 8-K 证明其「AI 实时报价 + 非标履约网络 + 企业 CAD/eProcurement 嵌入式分发」已跨过 10 亿美元年化营收与单季 GAAP 营业利润转正（\\$57k）的临界点，是 T2（独占工业工作流控制点）在物理制造端跑通规模效应的稀缺样本…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 1.0,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "3a7642c34fc647b80cef1b81393d05f5dd325132341adb0c9b7b92f7b892e6b9",
+      "blog_file": "Xometry Form 8-K (Item 2.02 _ Ex. 99.1)_ Q3 2026 Financial Results.md"
     },
     {
       "id": "d0159",
@@ -42,7 +45,9 @@
       "takeaway": "Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2,647,059 Class A common shares at $85.00/share (~$225M) led by J.P. Morgan and Goldman Sachs.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 1.0,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "90a7402ba95f90973a592f1098e03c8cfb7025b5d56fa909528a2a7723543ed8",
+      "blog_file": "Xometry S-3 & Form 8-K_ $225M Public Offering of Class A Common Stock.md"
     },
     {
       "id": "d0160",
@@ -56,7 +61,9 @@
       "takeaway": "Official Tutor Intelligence announcement post detailing its robot-by-the-hour warehouse model (starting around $14/hour with Sonny and Cassie robots), Data Factory training, and frontier robot foundation model scaling around its $…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9",
+      "blog_file": "Tutor Intelligence and the Next Age of Machines.md"
     },
     {
       "id": "d0161",
@@ -67,10 +74,12 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展",
+      "takeaway": "OWE-Bench 工程博客与后续论文共同确认，长程工程智能体的核心瓶颈实为（区别于知识检索或单步代码生成）开发自测与真实隐藏工况之间高达 18 个百分点的部署落差，以及高达 2.5 倍的推理单位成本剪刀差（Astra $234.63 vs Fable 5.2 $105.08）；这迫使数据基础设施（Mercor、Plato、Scale AI）把护城河从静态题库升级为隔离度可控的持续轮换验证沙盒",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56",
+      "blog_file": "Introducing OWE-Bench for Long-Horizon Engineering Projects.md"
     },
     {
       "id": "d0162",
@@ -81,10 +90,12 @@
       "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md",
       "has_blog": true,
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-      "takeaway": "Ouster 宣布纳什维尔交通局（NDOT）及合作伙伴 Southern Lighting & Traffic Systems 选定 Ouster BlueCity 智慧交通方案进行第二期数百万美元扩建，在原有基础上新增 100 个路口（当地签约总规模超 200 个路口），由美国交通部 1000 万美元 SMART 二期拨款支持，首次在该项目引入具备原生色彩探测与最远 500 英尺量程的新一代 Rev8 OS1 Max 3D 数字激光雷达与边缘 AI",
+      "takeaway": "纳什维尔二期 100 路口订单的实质意义不在于单笔数百万美元收入（仅对应约 100–200 台 OS1 Max，约占单季 LiDAR 出货 1.5%–3%），而在于首次验证了「REV8 原生彩色长距降传感器密度 + BABA 55% 本土合规解锁 USDOT 联邦资金池 + 3 小时免开挖安装 + BlueCity 边缘 SaaS 订阅」这一整套智慧交通项目从 8 点试点→100+ 路口→200+ 路口的复购飞轮…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.87,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "aacfab87b88a6c0b5f2dc3890b4bf8ca60d4a613cecc50ea0614411786914e51",
+      "blog_file": "Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville.md"
     },
     {
       "id": "d0156",
@@ -95,10 +106,12 @@
       "blog_rel_url": "../Longevity/index.html#blog=Mushrooms%20for%20the%20Mind%20%26%20Immune%20System%20_%20Paul%20Stamets.md",
       "has_blog": true,
       "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
-      "takeaway": "Huberman Lab guest episode with mycologist Paul Stamets discussing functional and psychedelic mushrooms (including lion's mane and psilocybin), neurogenesis, and immune system modulation.",
+      "takeaway": "本工作台推断，围绕 Paul Stamets 展开的真菌研究在证据强度上存在明显的分层断层——以固体发酵多孔菌菌丝体（FoTv 与 Agarikon）为载体的免疫调节线已具备可供审视的一手实验与早期临床轮廓，显示出低毒性、抗氧化缓冲及在无既往抗原暴露疫苗接种者中缓解短期反应原性的初步信号，而神经认知补充剂（猴头菇/Stamets Stack）与口服新冠治疗试验在本档案中尚缺乏可穿透核验的一手全文…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.83,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "4b3f65ebe4011ff1351df809d88bd804bf2981095101110cfe13b2fbd01c33b2",
+      "blog_file": "Mushrooms for the Mind & Immune System _ Paul Stamets.md"
     },
     {
       "id": "d0157",
@@ -109,10 +122,12 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s 1 dating …",
+      "takeaway": "本篇 2024 年 a16z Speedrun 存档重播对 2026 年 AI 产业基本面增量为零，其核心价值仅在于提供一个对照基准——Tinder 式的「局部密度引爆 + 移动原生 Swipe 交互」属于双边社交消费品的专属冷启动范式，而 AI 时代的持久分发护城河正转向嵌入存量高价值工作流与系统交易闭环，单纯依赖 UI 交互微创新已无法在模型能力外溢下形成独立壁垒",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.81,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341",
+      "blog_file": "Replay_ From Swipe to Scale_ How Tinder Became #1 (2024).md"
     },
     {
       "id": "d0163",
@@ -126,27 +141,31 @@
       "takeaway": "Author guidelines for the IEEE Transactions on Robot Learning (T-RL), enabling paper presentation pathways to flagship conferences including ICRA, IROS, CASE, and CoRL.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.75,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "824719dbb828d47bd58eef90d4ef2395931b92656671e29b28238b1d985086dd",
+      "blog_file": "IEEE Transactions on Robot Learning (T-RL) - Information for Authors.md"
     },
     {
       "id": "d0164",
       "sector": "分布式计算",
       "title": "DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)",
-      "source": "Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)",
-      "origin_url": "https://x.com/sssjeffpu",
+      "source": "TrendForce 集邦咨询 · Longbridge（广发证券研报纪要）",
+      "origin_url": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer capacity diversion, then correct ~50% YoY in 2028 from $16/GB to $8/GB in the base case ($12/GB optimisti…",
+      "takeaway": "广发证券 2027–2028 年存储模型的核心增量不在「2028 年价格必然均值回归」，而在揭示 AI 基础设施内部正在发生的品种与区域剪刀差——中国 CSP 因 GPU 受限与消费电子降 BOM 率先打穿 NAND（eSSD）与 DDR4 价格，而北美 CSP 吸纳了服务器 DRAM 缺口且 HBM 毛利率在 2028 年基准情景仍守住 73%，因此 2027 年 NAND 与传统 DRAM 的下行速度将显著快于 HBM",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.74,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "d97f3deb1b8dba7914f990cc0d57a9968b0319b09f3db5455d4c3c02703560e1",
+      "blog_file": "DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu _ GF Securities).md"
     },
     {
       "id": "d0165",
       "sector": "具身智能",
       "title": "Call for Papers · Robotics: Science and Systems (RSS 2027)",
-      "source": "RSS (Robotics Science and Systems)",
+      "source": "Robotics: Science and Systems (RSS)",
       "origin_url": "https://roboticsconference.org/information/cfp/",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md",
       "has_blog": true,
@@ -154,7 +173,9 @@
       "takeaway": "RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.73,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef",
+      "blog_file": "Call for Papers · Robotics_ Science and Systems (RSS 2027).md"
     }
   ],
   "pending_cards": [],
@@ -180,7 +201,7 @@
     {
       "sector": "AI产业与商业",
       "source": "Xometry, Inc. (SEC Form 8-K Ex. 99.1)",
-      "metric_text": "Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million…",
+      "metric_text": "Xometry 2026Q3 Form 8-K 证明其「AI 实时报价 + 非标履约网络 + 企业 CAD/eProcurement 嵌入式分发」已跨过 10 亿美元年化营收与单季 GAAP 营业利润转正（\\$57k）的临界点，是 T2（独占工业工作流控制…",
       "url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm"
     },
     {
@@ -198,20 +219,20 @@
     {
       "sector": "AI训练与数据",
       "source": "Mercor (OpenWorldEngineer / OWE-Bench)",
-      "metric_text": "Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试…",
+      "metric_text": "OWE-Bench 工程博客与后续论文共同确认，长程工程智能体的核心瓶颈实为（区别于知识检索或单步代码生成）开发自测与真实隐藏工况之间高达 18 个百分点的部署落差，以及高达 2.5 倍的推理单位成本剪刀差（Astra $234.63 vs Fable…",
       "url": "https://www.mercor.com/blog/introducing-owe-bench/"
     },
     {
       "sector": "视频与传感器分析",
       "source": "Ouster, Inc.",
-      "metric_text": "Ouster 宣布纳什维尔交通局（NDOT）及合作伙伴 Southern Lighting & Traffic Systems 选定 Ouster BlueCity 智慧交通方案进行第二期数百万美元扩建，在原有基础上新增 100 个路口（当地签约总规模超…",
+      "metric_text": "纳什维尔二期 100 路口订单的实质意义不在于单笔数百万美元收入（仅对应约 100–200 台 OS1 Max，约占单季 LiDAR 出货 1.5%–3%），而在于首次验证了「REV8 原生彩色长距降传感器密度 + BABA 55% 本土合规解锁…",
       "url": "https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic"
     },
     {
       "sector": "分布式计算",
-      "source": "Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)",
-      "metric_text": "GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer…",
-      "url": "https://x.com/sssjeffpu"
+      "source": "TrendForce 集邦咨询 · Longbridge（广发证券研报纪要）",
+      "metric_text": "广发证券 2027–2028 年存储模型的核心增量不在「2028 年价格必然均值回归」，而在揭示 AI 基础设施内部正在发生的品种与区域剪刀差——中国 CSP 因 GPU 受限与消费电子降 BOM 率先打穿 NAND（eSSD）与 DDR4 价格，而北美…",
+      "url": "https://www.trendforce.com/presscenter/news/20261125-13321.html"
     }
   ],
   "sector_increments": {
@@ -258,7 +279,9 @@
         "takeaway": "Official Tutor Intelligence announcement post detailing its robot-by-the-hour warehouse model (starting around $14/hour with Sonny and Cassie robots), Data Factory training, and frontier robot foundation model scaling around its $…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9",
+        "blog_file": "Tutor Intelligence and the Next Age of Machines.md"
       },
       {
         "id": "d0163",
@@ -272,13 +295,15 @@
         "takeaway": "Author guidelines for the IEEE Transactions on Robot Learning (T-RL), enabling paper presentation pathways to flagship conferences including ICRA, IROS, CASE, and CoRL.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.75,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "824719dbb828d47bd58eef90d4ef2395931b92656671e29b28238b1d985086dd",
+        "blog_file": "IEEE Transactions on Robot Learning (T-RL) - Information for Authors.md"
       },
       {
         "id": "d0165",
         "sector": "具身智能",
         "title": "Call for Papers · Robotics: Science and Systems (RSS 2027)",
-        "source": "RSS (Robotics Science and Systems)",
+        "source": "Robotics: Science and Systems (RSS)",
         "origin_url": "https://roboticsconference.org/information/cfp/",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md",
         "has_blog": true,
@@ -286,7 +311,9 @@
         "takeaway": "RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.73,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef",
+        "blog_file": "Call for Papers · Robotics_ Science and Systems (RSS 2027).md"
       }
     ],
     "AI应用与开发工具": [
@@ -341,15 +368,17 @@
         "id": "d0164",
         "sector": "分布式计算",
         "title": "DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)",
-        "source": "Jeff Pu 蒲得宇 (@sssjeffpu) / 广发证券 (GF Securities)",
-        "origin_url": "https://x.com/sssjeffpu",
+        "source": "TrendForce 集邦咨询 · Longbridge（广发证券研报纪要）",
+        "origin_url": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DRAM%20Prices%20To%20Fall%20By%20As%20Much%20As%2050%25%20In%202028%2C%20Analyst%20Predicts%20%28Jeff%20Pu%20_%20GF%20Securities%29.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "GF Securities analyst Jeff Pu projects conventional DRAM contract prices will rise ~9% cumulatively in 2027 due to HBM wafer capacity diversion, then correct ~50% YoY in 2028 from $16/GB to $8/GB in the base case ($12/GB optimisti…",
+        "takeaway": "广发证券 2027–2028 年存储模型的核心增量不在「2028 年价格必然均值回归」，而在揭示 AI 基础设施内部正在发生的品种与区域剪刀差——中国 CSP 因 GPU 受限与消费电子降 BOM 率先打穿 NAND（eSSD）与 DDR4 价格，而北美 CSP 吸纳了服务器 DRAM 缺口且 HBM 毛利率在 2028 年基准情景仍守住 73%，因此 2027 年 NAND 与传统 DRAM 的下行速度将显著快于 HBM",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.74,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "d97f3deb1b8dba7914f990cc0d57a9968b0319b09f3db5455d4c3c02703560e1",
+        "blog_file": "DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu _ GF Securities).md"
       }
     ],
     "AI训练与数据": [
@@ -362,10 +391,12 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Introducing%20OWE-Bench%20for%20Long-Horizon%20Engineering%20Projects.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "Mercor 发布面向长程真实工程任务的开源评测基准 OpenWorldEngineer（OWE-Bench），涵盖软件工程、物理工程、机器学习与科学计算共 26 项连续评分任务，显示 Claude Fable 5.2 以 54.6% 领跑（平均每任务尝试消耗 2.11 亿 tokens），GPT-6 Astra 为 44.2%（8900 万 tokens），体现 Mercor 将专家任务定义与连续评测环境向工程研发领域产品化的最新进展",
+        "takeaway": "OWE-Bench 工程博客与后续论文共同确认，长程工程智能体的核心瓶颈实为（区别于知识检索或单步代码生成）开发自测与真实隐藏工况之间高达 18 个百分点的部署落差，以及高达 2.5 倍的推理单位成本剪刀差（Astra $234.63 vs Fable 5.2 $105.08）；这迫使数据基础设施（Mercor、Plato、Scale AI）把护城河从静态题库升级为隔离度可控的持续轮换验证沙盒",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "f7eb76ac04a0872aedcb053f5d6920b9dddf5d77a79bfdbe50da8c4566ec8b56",
+        "blog_file": "Introducing OWE-Bench for Long-Horizon Engineering Projects.md"
       }
     ],
     "AI产业与商业": [
@@ -408,10 +439,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Form 8-K filing for Q3 2026 ended Sept 30, 2026: Xometry crossed a $1 billion annualized revenue run rate with $252 million quarterly revenue (+40% YoY), alongside next-gen Workcenter and TradeCentric eProcurement updates.",
+        "takeaway": "Xometry 2026Q3 Form 8-K 证明其「AI 实时报价 + 非标履约网络 + 企业 CAD/eProcurement 嵌入式分发」已跨过 10 亿美元年化营收与单季 GAAP 营业利润转正（\\$57k）的临界点，是 T2（独占工业工作流控制点）在物理制造端跑通规模效应的稀缺样本…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 1.0,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "3a7642c34fc647b80cef1b81393d05f5dd325132341adb0c9b7b92f7b892e6b9",
+        "blog_file": "Xometry Form 8-K (Item 2.02 _ Ex. 99.1)_ Q3 2026 Financial Results.md"
       },
       {
         "id": "d0157",
@@ -422,10 +455,12 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s 1 dating …",
+        "takeaway": "本篇 2024 年 a16z Speedrun 存档重播对 2026 年 AI 产业基本面增量为零，其核心价值仅在于提供一个对照基准——Tinder 式的「局部密度引爆 + 移动原生 Swipe 交互」属于双边社交消费品的专属冷启动范式，而 AI 时代的持久分发护城河正转向嵌入存量高价值工作流与系统交易闭环，单纯依赖 UI 交互微创新已无法在模型能力外溢下形成独立壁垒",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.81,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "134b044efae3c843bedcec9e327170e1b4717145bf5be2070dc890d0c3f28341",
+        "blog_file": "Replay_ From Swipe to Scale_ How Tinder Became #1 (2024).md"
       }
     ],
     "宏观与金融": [
@@ -441,7 +476,9 @@
         "takeaway": "Xometry filed an S-3 registration statement (June 1, 2026) and Form 8-K (June 2, 2026) for an underwritten public offering of 2,647,059 Class A common shares at $85.00/share (~$225M) led by J.P. Morgan and Goldman Sachs.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 1.0,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "90a7402ba95f90973a592f1098e03c8cfb7025b5d56fa909528a2a7723543ed8",
+        "blog_file": "Xometry S-3 & Form 8-K_ $225M Public Offering of Class A Common Stock.md"
       }
     ],
     "视频与传感器分析": [
@@ -454,10 +491,12 @@
         "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20BlueCity%20with%20REV8%20Selected%20for%20Second%20Multimillion-Dollar%20Traffic%20and%20Safety%20Expansion%20in%20Nashville.md",
         "has_blog": true,
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-        "takeaway": "Ouster 宣布纳什维尔交通局（NDOT）及合作伙伴 Southern Lighting & Traffic Systems 选定 Ouster BlueCity 智慧交通方案进行第二期数百万美元扩建，在原有基础上新增 100 个路口（当地签约总规模超 200 个路口），由美国交通部 1000 万美元 SMART 二期拨款支持，首次在该项目引入具备原生色彩探测与最远 500 英尺量程的新一代 Rev8 OS1 Max 3D 数字激光雷达与边缘 AI",
+        "takeaway": "纳什维尔二期 100 路口订单的实质意义不在于单笔数百万美元收入（仅对应约 100–200 台 OS1 Max，约占单季 LiDAR 出货 1.5%–3%），而在于首次验证了「REV8 原生彩色长距降传感器密度 + BABA 55% 本土合规解锁 USDOT 联邦资金池 + 3 小时免开挖安装 + BlueCity 边缘 SaaS 订阅」这一整套智慧交通项目从 8 点试点→100+ 路口→200+ 路口的复购飞轮…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.87,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "aacfab87b88a6c0b5f2dc3890b4bf8ca60d4a613cecc50ea0614411786914e51",
+        "blog_file": "Ouster BlueCity with REV8 Selected for Second Multimillion-Dollar Traffic and Safety Expansion in Nashville.md"
       }
     ],
     "Longevity": [
@@ -485,10 +524,12 @@
         "blog_rel_url": "../Longevity/index.html#blog=Mushrooms%20for%20the%20Mind%20%26%20Immune%20System%20_%20Paul%20Stamets.md",
         "has_blog": true,
         "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
-        "takeaway": "Huberman Lab guest episode with mycologist Paul Stamets discussing functional and psychedelic mushrooms (including lion's mane and psilocybin), neurogenesis, and immune system modulation.",
+        "takeaway": "本工作台推断，围绕 Paul Stamets 展开的真菌研究在证据强度上存在明显的分层断层——以固体发酵多孔菌菌丝体（FoTv 与 Agarikon）为载体的免疫调节线已具备可供审视的一手实验与早期临床轮廓，显示出低毒性、抗氧化缓冲及在无既往抗原暴露疫苗接种者中缓解短期反应原性的初步信号，而神经认知补充剂（猴头菇/Stamets Stack）与口服新冠治疗试验在本档案中尚缺乏可穿透核验的一手全文…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.83,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "4b3f65ebe4011ff1351df809d88bd804bf2981095101110cfe13b2fbd01c33b2",
+        "blog_file": "Mushrooms for the Mind & Immune System _ Paul Stamets.md"
       }
     ]
   },

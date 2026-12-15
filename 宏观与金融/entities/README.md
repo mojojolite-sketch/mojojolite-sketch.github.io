@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 15 | 7 | 10 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 46 | 57 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 16 | 7 | 11 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 47 | 53 | 30 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 9 | 18 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 19 | 27 | 14 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -30,7 +30,6 @@
 | iConnections | [website](https://www.iconnections.io/) | [查看档案](companies/iConnections.md) |
 | iConnections | [youtube](https://www.youtube.com/@iconnections) | [查看档案](companies/iConnections.md) |
 | Internal Revenue Service (IRS) | [web](https://www.irs.gov/) | [查看档案](companies/Internal%20Revenue%20Service%20%28IRS%29.md) |
-| Intuit | [Official IR](https://investors.intuit.com/) | [查看档案](companies/Intuit.md) |
 | Localhost Research | [website](https://lclhost.org/) | [查看档案](labs/Localhost%20Research.md) |
 | Morningstar | [web](https://www.morningstar.com/) | [查看档案](companies/Morningstar.md) |
 | Nuvve Holding Corp. | [Official IR](https://investors.nuvve.com/) | [查看档案](companies/Nuvve%20Holding%20Corp..md) |
@@ -67,6 +66,7 @@
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Noah (@antibearthesis) | [x](https://x.com/antibearthesis) | [How to master the game of money](https://x.com/antibearthesis/status/2130369758831034744) | 1 | 1 | 2 | 个人股票研究与投资作者 Noah (@antibearthesis) | [查看档案](people/Noah%20%28%40antibearthesis%29.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
+| Sandeep S. Aujla | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sandeep%20S.%20Aujla.md) |
 | Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
 
@@ -81,13 +81,15 @@
 | Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
 | Amazon Press Center | [web](https://press.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K Exhibit 99.2: Prici…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm) | 1 | 1 | 2 | — | [查看档案](companies/Amazon%20Press%20Center.md) |
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K: Completion of \$13.…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) +1 | 1 | 2 | 2 | Amazon.com, Inc. 官方定价公告 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
-| Anthropic | [Company Website](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [Web](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | — | [查看档案](companies/Anthropic.md) |
 | Ares Capital Corporation | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ares%20Capital%20Corporation.md) |
 | AV Securities, Inc. | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/AV%20Securities%2C%20Inc..md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
-| Bending Spoons | [Website](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K (Private Place…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm) | 1 | 1 | 2 | — | [查看档案](companies/Bending%20Spoons.md) |
+| Bending Spoons | [web](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. Form 6-K (Private Place…](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm) | 1 | 1 | 2 | — | [查看档案](companies/Bending%20Spoons.md) |
 | Blockstream | [github](https://github.com/BlockstreamResearch) | [Hash-based Signature Schemes for Bitcoin (SHR…](https://eprint.iacr.org/2025/2203) | 1 | 1 | 4 | SHRINCS 论文与 shrincs-cpp 实现所属机构 | [查看档案](companies/Blockstream.md) |
-| Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 1 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
+| BofA Securities | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/BofA%20Securities.md) |
+| Caterpillar | [机构官网](https://www.caterpillar.com/) | [Caterpillar Financial Services Corporation Fo…](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) +1 | 1 | 2 | 3 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
+| Caterpillar Financial Services Corporation | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Caterpillar%20Financial%20Services%20Corporation.md) |
 | Citadel Securities | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Citadel%20Securities.md) |
 | Coinbase | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Coinbase.md) |
 | Computershare Trust Company, National Association | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Computershare%20Trust%20Company%2C%20National%20Association.md) |
@@ -103,13 +105,12 @@
 | iConnections | [youtube](https://www.youtube.com/@iconnections)、[website](https://www.iconnections.io/) | [Stan Druckenmiller: Why He's "Not Playing" Ri…](https://www.youtube.com/watch?v=6r3D-CMJkuI) +1 | 2 | 2 | 6 | TomorrowX Summit 官方频道 LP-GP 资本对接平台与 TomorrowX Summit 主办方 | [查看档案](companies/iConnections.md) |
 | Intercontinental Exchange (ICE) | [Official Site](https://www.ice.com/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Intercontinental Exchange official site | [查看档案](companies/Intercontinental%20Exchange%20%28ICE%29.md) |
 | Internal Revenue Service (IRS) | [web](https://www.irs.gov/) | [IRS Topic No. 505: Interest Expense](https://www.irs.gov/taxtopics/tc505) +1 | 1 | 2 | 2 | IRS 官方税收与退休账户规则入口 | [查看档案](companies/Internal%20Revenue%20Service%20%28IRS%29.md) |
-| Intuit | [Official IR](https://investors.intuit.com/) | [Intuit Inc. Form 8-K (Item 8.01 & Exhibit 99.…](https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm) +3 | 2 | 4 | 2 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Intuit.md) |
 | Morningstar | [web](https://www.morningstar.com/) | [After nearly going bust in the summer, this A…](https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom) | 2 | 1 | 9 | — | [查看档案](companies/Morningstar.md) |
 | Nuvve Holding Corp. | [Official IR](https://investors.nuvve.com/) | [Nuvve Holding Corp. Form 8-K Exhibit 10.1: Pu…](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm) +1 | 1 | 2 | 1 | SEC EDGAR 为采集渠道，不登记为公司实体 | [查看档案](companies/Nuvve%20Holding%20Corp..md) |
 | Personalis | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Personalis.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [Robinhood Markets, Inc. Form 10-Q (Q3 2026, P…](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) +5 | 1 | 6 | 3 | Robinhood 官方 IR 入口 | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [Capitulation touched, not confirmed - Options…](https://www.home.saxo/en-sg/content/articles/options/capitulation-touched-not-confirmed---options-brief---23-november-2026-23112026) | 1 | 1 | 3 | 盛宝银行（Saxo Bank）官方网站 | [查看档案](companies/Saxo%20Bank.md) |
-| Solaris Energy Infrastructure | [机构官网](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
+| Solaris Energy Infrastructure | [Official Website](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | Strategy | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Strategy.md) |
 | Tempus AI | [website](https://investors.tempus.com/) | [Tempus AI, Inc. Form 8-K: Entry into Senior S…](https://www.sec.gov/Archives/edgar/data/1717115/000119312526478564/d51820d8k.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI | [查看档案](companies/Tempus%20AI.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [Financial Crash Expert: Biggest Money Mistake…](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) | 1 | 1 | 1 | 官方音频播客主页 | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |

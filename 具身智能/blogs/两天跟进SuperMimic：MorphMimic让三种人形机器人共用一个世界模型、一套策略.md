@@ -34,6 +34,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 > 口径与利益披露：本工作为 Caltech 与 Georgia Tech 的学术研究产出（受 The Dow Chemical Company #227027AW 资助），作者同步公开了论文、项目页与代码入口；真机验证目前仅覆盖 Unitree G1 单机型，AgiBot X2 Ultra 与 Booster T2 真机尚在后续计划中，仿真对比基于作者自建的共同训练片段集。
 
+
+
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. One world model and one policy shared across humanoids. Full- motion latent…](assets/auto_pdf_99cf9ef3_fig1.webp)
 ![原论文 p.2 · Figure 2. Shared policy and command interfaces. Robot-specific normalizers feed a sha…](assets/auto_pdf_99cf9ef3_fig2.webp)

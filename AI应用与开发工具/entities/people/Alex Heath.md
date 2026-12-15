@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：Alex Heath 创办的科技报道与播客平台首页 发布完整访谈视频与短视频切片
+- 定位与说明：发布完整访谈视频与短视频切片
 - 关联账号与官方入口：
-  - website（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Alex Heath 创办的科技报道与播客平台首页
+  - arXiv Author Index（Alex Heath）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) · 登记对象 `digest-publisher-f6c2db554a40d4fc64131c58`
+  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
   - youtube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — 发布完整访谈视频与短视频切片
 
 <!-- curated-profile:begin -->
@@ -106,6 +107,19 @@
 - Tobi Lütke on the AI agent revolution and future of Shopify（Sources (Alex Heath)）· [原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [本地原件](../../../../raw/da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1) · 版本 `digest-material-da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1@1`
   > # Tobi Lütke on the AI agent revolution and future of Shopify Canonical URL: https://sources.news/p/tobi-lutke-shopify-ai-agents Published: 2026-10-28T15:52:12.817Z Subtitle: Shopify’s CEO on where agent commerce is headed, sci-fi becoming reality, and his GPU wine cellar. — 原文提取
 
+### What comes after the AI coding boom
+
+2026-03-11 · 来源：Sources (Alex Heath) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/watch?v=aqhn7NuW7WQ) · [本地原件](../../../../raw/31d7db8b092376a538cfe1208fba70447061bdc1c61b9f04c843051ccc58379d) · 固定版本 `digest-material-31d7db8b092376a538cfe1208fba70447061bdc1c61b9f04c843051ccc58379d@1`
+
+> 【信源巡检核心摘要】 Jonathan Siddharth, CEO of Turing, predicts that evaluating and training AI models will become one of the most common jobs in the world — a part-time role for millions of people across every industry.
+
+关联一手材料：
+
+- What comes after the AI coding boom（Sources (Alex Heath)）· [原站](https://www.youtube.com/watch?v=aqhn7NuW7WQ) · [本地原件](../../../../raw/31d7db8b092376a538cfe1208fba70447061bdc1c61b9f04c843051ccc58379d) · 版本 `digest-material-31d7db8b092376a538cfe1208fba70447061bdc1c61b9f04c843051ccc58379d@1`
+  > 【信源巡检核心摘要】 Jonathan Siddharth, CEO of Turing, predicts that evaluating and training AI models will become one of the most common jobs in the world — a part-time role for millions of people across every industry. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -129,3 +143,4 @@
 - [《Why Airtable’s founder is betting on teams of AI agents》](../../blogs/Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md)：已完整抓取 Sources 原文网页及 58m22s 播客英文字幕逐字稿（en.vtt，共计 6.3 万余字符并保存纯净副本 snap\_d0128.txt），并穿透调取 Bending Spoons (NASDAQ: BSP) 于 2026-08-04 与 2026-09-04 向 SEC 提交的 Form 6-K Exhibit 99.1 一手公告，交叉核验 Airtable 并购对价、ARR 与 Hyperagent 分拆事实。
 - [《We are so early》](../../blogs/We%20are%20so%20early.md)：已转任 Guy Oseary 旗下 Sound Ventures 合伙人的前 The Verge 资深记者 Alex Heath 于 2026-11-14 在 Sources 发文指出，旧金山（Cerebral Valley 峰会、KPMG Tech M&A 会议）与纽约创投圈的 AI Agent 热潮严重脱离大众消费现实：2026Q3 财报季披露 Uber 万圣节周约 3.2 亿次总行程与外卖订单中第三方 AI Agent 仅完成 500 单 Uber Eats 外卖与 4 单打车，DoorDash 仅几百单，Expedia CEO Ariane Gorin 定性代理流量“迄今极小”；同时产业界预期 Nvidia 激进的初创生态投资节奏将明显放缓。本轮升级将叙事重排为商业阶段与分化机制先行，交叉引述 Mercor ACE 与 Shopify 访谈实证并补充 Alex Heath、Sound Ventures、The Verge、Guy Oseary、Ariane Gorin、Expedia 等本体关系边。
 - [《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)：已穿透 Sources 官方网页及 1h24m20s 完整播客逐字稿（Substack VTT 96,737 字符 + 5,858 字符节目摘要，规范 URL 为 sources.news/p/tobi-lutke-shopify-ai-agents；库内原登记 slug tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404）；本轮补全行内 sources.news、OpenAI（Instant Checkout / ACP / ChatGPT Wallet）、Stripe（ACP / Link）与 The Prompting Company / a16z 一手超链，严格区隔本期 2026-10-28 Alex Heath 多伦多总部专访与库内 2026-11-22 David Senra Ep.57 访谈，并建立 Shopify 与 Meta / OpenAI / Stripe / Amazon 的结构化实体关系边。
+- 《What comes after the AI coding boom》：Jonathan Siddharth, CEO of Turing, predicts that evaluating and training AI models will become one of the most common jobs in the world — a part-time role for millions of people across every industry. In this conversation from Davos, we discuss why coding AI t…

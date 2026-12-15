@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Website（Bending Spoons）：[机构／作者主页](https://investors.bendingspoons.com/) · 登记对象 `digest-publisher-84ac2e98544314c3a0f7814b`
+  - web（Bending Spoons）：[机构／作者主页](https://investors.bendingspoons.com/) · 登记对象 `digest-publisher-84ac2e98544314c3a0f7814b`
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像
@@ -17,27 +17,35 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- → Harvest · 并购 / 接盘（rule_verified/verified）
 - → Vimeo · 并购 / 接盘（rule_verified/verified）
 - ← Matteo Danieli · 创立 · Co-Founder, Director & Head of Product [2013-01-01..至今]（rule_verified/verified）
 - → Evernote · 并购 / 接盘（rule_verified/verified）
 - ← Baillie Gifford · 投资 / 领投 [2026-08-03..至今]（rule_verified/verified）
+- ← Intesa Sanpaolo · 合作 / 联合研发 [2026-07-28..至今]（rule_verified/verified）
 - ← [Berkshire Hathaway](../funds/Berkshire%20Hathaway.md) · 投资 / 领投 · \$930M [2026-07-01..至今]（rule_verified/verified）
 - ← Joshua Motta · 任职 / 隶属 · Independent Director [2025-09-01..至今]（rule_verified/verified）
 - ← Luca Ferrari · 创立 · Co-Founder & CEO [2013-01-01..至今]（rule_verified/verified）
 - → [Airtable](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Airtable.md) · 并购 / 接盘 [2026-09-04..至今]（rule_verified/verified）
+- → Tractive · 并购 / 接盘 [2026-05-01..至今]（rule_verified/verified）
 - → WeTransfer · 并购 / 接盘（rule_verified/verified）
 - → AOL · 并购 / 接盘 [2026-01-01..至今]（rule_verified/verified）
-- → [Miro](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Miro.md) · 并购 / 接盘 [2026-10-26..至今]（rule_verified/verified）
+- → MileIQ · 并购 / 接盘（rule_verified/verified）
+- → [Miro](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Miro.md) · 并购 / 接盘 [2026-09-10..至今]（rule_verified/verified）
 - → Meetup · 并购 / 接盘（rule_verified/verified）
+- ← HSBC Continental Europe · 合作 / 联合研发 [2026-07-28..至今]（rule_verified/verified）
 - → [Eventbrite](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Eventbrite.md) · 并购 / 接盘 [2026-03-01..至今]（rule_verified/verified）
-- ← [Intuit](../companies/Intuit.md) · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
+- ← J.P. Morgan · 合作 / 联合研发 [2026-10-02..至今]（rule_verified/verified）
+- ← Intuit · 投资 / 领投 [2026-11-19..至今]（rule_verified/verified）
 - ← T. Rowe Price · 投资 / 领投 · Pre-IPO \$710M Lead（rule_verified/verified）
 - ← Luca Querella · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
 - ← Francesco Patarnello · 创立 · Co-Founder, Vice Chair & Head of M&A [2013-01-01..至今]（rule_verified/verified）
+- ← BPER Banca · 合作 / 联合研发 [2026-07-28..至今]（rule_verified/verified）
 - ← Tomasz Greber · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
 - → Brightcove · 并购 / 接盘（rule_verified/verified）
 - ← Durable Capital Partners · 投资 / 领投 [2026-07-09..至今]（rule_verified/verified）
 - → Mailchimp · 并购 / 接盘 [2026-11-19..至今]（rule_verified/verified）
+- ← SACE · 合作 / 联合研发 [2026-07-28..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

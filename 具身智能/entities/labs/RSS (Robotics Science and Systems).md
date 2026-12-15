@@ -3,19 +3,25 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文件名一致）。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网 · 同行评议论文集（RSS (Robotics Science and Systems)）：[机构／作者主页](https://roboticsconference.org/) · 登记对象 `digest-publisher-106bfcc9117b8115c9565a8f` — Robotics: Science and Systems 官方会议主页（对齐本体 entity-org-rss，名称去除冒号以保证与实体文件名一致）。
+  - Official Website（RSS (Robotics Science and Systems)）：[机构／作者主页](https://roboticsconference.org/) · 登记对象 `digest-publisher-106bfcc9117b8115c9565a8f`
 
-## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 1. 关联实体网络（Verified Entity Ontology）
 
-### [Call for Papers · Robotics: Science and Systems (RSS 2027)](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)
+- ← Matei Ciocarlie · 任职 / 隶属（rule_verified/verified）
+- ← Amanda Prorok · 任职 / 隶属（rule_verified/verified）
 
-2026-11-28 · 来源：RSS (Robotics Science and Systems) · 状态：已整理
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Call for Papers · Robotics: Science and Systems (RSS 2027)（RSS 2027 征稿启事）](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)
+
+2026-11-28 · 来源：Robotics: Science and Systems (RSS) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md) · [微信原件](../../../../raw/ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef) · 固定版本 `digest-material-ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef@1`
 
-> 【信源巡检核心摘要】 RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.
+> RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.
 
 关联一手材料：
 
@@ -23,8 +29,10 @@
   > welcomes Science and Systems papers that report on novel scientific and systems contributions. As always, we solicit your best work. This year, we are introducing new elements to the review and publication process. — 原文提取
 
 
-## 2. 研究问题与待核查争议（Questions & Open Debates）
+## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 📌 归属范围与核验边界
+### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- [《Call for Papers · Robotics: Science and Systems (RSS 2027)》](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)：已抓取 roboticsconference.org/information/cfp/ 完整一手征稿正文（11,845 字符），完整还原 RSS 2027（雅典，2027-07-06 至 07-11）两阶段导师制审稿（Stage 1 扩展摘要 2026-12-04 截稿 → Extension Charter 2027-02-26 签发 → Stage 2 终稿 2027-04-16 截稿）、Signed Reviews、阴性结果容忍、作者匿名与幻觉引用自动化桌拒等细则，并与聚焦可复现基准与独立验证（T3/T4）的研究框架完成对齐。
+- `not_disclosed`：RSS 2027 尚未公布 Stage 1 扩展摘要初筛晋级比例、Stage 2 最终录用率具体数值，以及 2027 年 2 月 Rebuttal 模板细则。 [线索](https://roboticsconference.org/information/cfp/)（关联：[《Call for Papers · Robotics: Science and Systems (RSS 2027)（RSS 2027 征稿启事）》](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)）
+
+- [《Call for Papers · Robotics: Science and Systems (RSS 2027)（RSS 2027 征稿启事）》](../../blogs/Call%20for%20Papers%20%C2%B7%20Robotics_%20Science%20and%20Systems%20%28RSS%202027%29.md)：已核验 roboticsconference.org/information/cfp/ 一手征稿全文、RSS 2027 组委会名单（General Chair Matei Ciocarlie、Program Chair Amanda Prorok）及官方 Bluesky 账号在 Stage 1 截稿后披露的 4,190 篇投稿量与个位数录用率预警。

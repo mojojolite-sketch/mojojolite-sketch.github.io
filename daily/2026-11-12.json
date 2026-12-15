@@ -13,42 +13,47 @@
     "recommended_sources": 6,
     "open_questions": 116,
     "direct_updates": 5,
-    "total_updates": 13
+    "total_updates": 13,
+    "radar_updates": 8
   },
   "top_signals": [
     {
       "id": "d0013",
       "sector": "具身智能",
       "title": "GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo",
-      "source": "NVIDIA GEAR Lab",
+      "source": "NVIDIA GEAR Lab · GR00T 2 Technical Release",
       "origin_url": "https://research.nvidia.com/labs/gear/gr00t-2/",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "GR00T 2 将英伟达具身基础模型从前代 N1/N1.5 的“静态 VLM 特征拼接动作头”推进至基于 Cosmos-Predict2.5-2B 的统一序列世界—动作模型（WAM），在 402,730 小时第一视角无标签人类视频（占总时长 92.3%）、23,500 小时真机遥操作与 10,184 小时手持 UMI 数据上通过「动作 Token 定向读取预测未来视频帧 + 纯视频样本条件屏蔽动作流匹配损失」绕开离线逆动力学伪标签误差…",
+      "takeaway": "GR00T 2 与 GR00T 2 Turbo 的核心产业意义，在于证明了世界—动作模型（WAM）不必停留在 14B 服务器级玩具（DreamZero），通过 2B 骨干 + Wan 2.2 VAE 四倍视觉压缩 + 条件掩码流匹配，既能吃下 40.27 万小时无动作标签人类视频的物理因果红利，又能压进 124 ms 单颗机载 Jetson Thor 跑通端侧闭环…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 1.0,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654",
+      "blog_file": "GR00T 2 Official Technical Release_ Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt &.md"
     },
     {
       "id": "d0014",
       "sector": "AI医药",
       "title": "Guardant Health Q3 2026 Form 10-Q: Total Revenue $361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (>$800 ASP)",
-      "source": "Guardant Health, Inc. (SEC 10-Q & IR)",
+      "source": "Guardant Health (SEC 10-Q · IR)",
       "origin_url": "https://investors.guardanthealth.com/press-releases/press-releases-details/2026/Guardant-Health-Reports-Third-Quarter-2026-Financial-Results/",
       "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md",
       "has_blog": true,
       "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
-      "takeaway": "穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 $360.975M（+36.1% YoY），法定四大收入分部完整闭合为临床肿瘤 Oncology $231.264M（117,000 Tests +58% YoY…",
+      "takeaway": "穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 \\$360.975M（+36.1% YoY），法定四大收入分部完整闭合为临床肿瘤 Oncology \\$231.264M（117,000 Tests +58% YoY…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 1.0,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "2bceb7052fc5df4e6e9a4dbaa03969c3e5e3ee15eaf5c8b9fb55d188a9327d1e",
+      "blog_file": "Guardant Health Q3 2026 Form 10-Q_ Total Revenue $361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% t.md"
     },
     {
       "id": "d0015",
       "sector": "AI训练与数据",
       "title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)",
-      "source": "Scale AI Labs",
+      "source": "Scale AI SEAL × Elorian × UCSC (Guo et al.) · arXiv:2610.08966",
       "origin_url": "https://arxiv.org/abs/2610.08966",
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md",
       "has_blog": true,
@@ -56,69 +61,79 @@
       "takeaway": "Scale AI（SEAL 评测实验室）联合硅谷原生视觉推理初创实验室 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense（HSS，arXiv:2610.08966，评测框架 xingang2/HSS-Eval，数据集 ScaleAI/HSS）。HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.84,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "570606646688fb30e274946f14a66defe942430b647f37b8190e77ce69bf21f9",
+      "blog_file": "Humanity's Sixth Sense (HSS)_ Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models .md"
     },
     {
       "id": "d0016",
       "sector": "分布式计算",
       "title": "Akamai Q3 2026 Form 10-Q & Financial Results: CIS Compute +34% YoY ($108.8M), $14B+ Multi-Year Cloud Commitments ($11.6B Anthropic) & $2.45B–$2.65B Q4 CapEx Surge",
-      "source": "Akamai Technologies, Inc. (SEC 10-Q & IR)",
+      "source": "Akamai Technologies (2026Q3 10-Q · Earnings)",
       "origin_url": "https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results",
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 $2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本。订单侧，2026 年内累计新签逾 $14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 $11.6B 纯 CPU 专用集群与上半年逾 $2.8B 机器人/AI 云合同）…",
+      "takeaway": "Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 \\$2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本。订单侧，2026 年内累计新签逾 \\$14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 \\$11.6B 纯 CPU 专用集群与上半年逾 \\$2.8B 机器人/AI 云合同）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.79,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "6324dc80b405193cee7b9563d9e7ac7da7b1e3b2420838919ecedb6d6ce07ff7",
+      "blog_file": "Akamai Q3 2026 Form 10-Q & Financial Results_ CIS Compute +34% YoY ($108.8M), $14B+ Multi-Year Cloud Commitmen.md"
     },
     {
       "id": "d0017",
       "sector": "AI应用与开发工具",
       "title": "Mercor APEX-Agents & AI Consumer Index (ACE): Enterprise Multi-App Simulated Worlds vs Consumer Web-Grounding Benchmarks (arXiv:2601.14242 & arXiv:2512.04921)",
-      "source": "Mercor",
+      "source": "Mercor Research · arXiv:2601.14242 & 2512.04921",
       "origin_url": "https://arxiv.org/abs/2601.14242",
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "Mercor 连续开源企业级跨软件长程基准 APEX-Agents（arXiv:2601.14242）与消费级实时联网核查基准 AI Consumer Index / ACE（arXiv:2512.04921），表面是学术公益评测，实质是支撑其 $200 亿美元 Series D 估值的核心商业获客与毛利率改造飞轮——用高区分度公开基准精准刺破前沿模型在「企业多软件协同（最高 Pass@1 仅 24.0%、Pass^8 连续稳定率 ≤13.4%）」与「实时…",
+      "takeaway": "本工作台推断，APEX-Agents 与 ACE 共同揭示了当前前沿智能体距离高可靠商业交付的两道硬门槛：封闭企业环境中单次 Pass@1 尚徘徊在 24.0% 且 8 次全过一致性跌至 13.4%（顶尖得分还伴随单次 531.5 万 tokens 的暴力试错成本与偶发未授权删档），开放联网消费场景中只要叠加坡度更高的实时库存核查与幻觉负向罚则，所有前沿模型在 Shopping 均跌破 50%；对于 Mercor 而言…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.78,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "0db679609c98e9b4fd15d137f9c00e899847eaa8434973de9a187d86ef38cbae",
+      "blog_file": "Mercor APEX-Agents & AI Consumer Index (ACE)_ Enterprise Multi-App Simulated Worlds vs Consumer Web-Grounding .md"
     },
     {
       "id": "d0018",
       "sector": "AI医药",
       "title": "Natera Q3 2026 Financial Results & Form 10-Q: Revenue $794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~$1,290 ASP)",
-      "source": "Natera, Inc. (SEC 10-Q & IR)",
+      "source": "Natera, Inc. (SEC 10-Q · IR)",
       "origin_url": "https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/",
       "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md",
       "has_blog": true,
       "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
-      "takeaway": "穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY），其中肿瘤板块总检测 339,500 例（+60.9% YoY）、核心肿瘤知情 Signatera Clinical MRD Volume 达 316,000 Units（+56% YoY…",
+      "takeaway": "穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 \\$794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.73,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "f8b7d3b34ef7e40a4f2c3f3a39f81c9c92cda1b16ccd53e37ebfcec6258b1b1b",
+      "blog_file": "Natera Q3 2026 Financial Results & Form 10-Q_ Revenue $794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56%.md"
     },
     {
       "id": "d0019",
       "sector": "具身智能",
       "title": "Unitree Dex5-S 1:1 Human-Scale Five-Finger Dexterous Hand Release: 22 Active DoF, 620g Weight & RMB 39,900 ($6,500) Pricing for G1/H1",
-      "source": "宇树科技 (Unitree Robotics)",
+      "source": "宇树科技 (Unitree Robotics) · Dex5-S 官方规格",
       "origin_url": "https://www.unitree.com/dex5-s",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "宇树科技 Dex5-S 以 ¥39,900（海外约 $6,500，单主动自由度成本仅 ¥1,814）首次将「1:1 成人手尺寸、620 g 自重、22 Active DoF 全直驱反向驱动五指灵巧手」拉入万美元以内，其工程减法是将前代 1.1 kg 的 Dex5-1P 大幅瘦身并剥离 94 点触觉阵列归入高配 Pro 版、同时将峰值握持负载从 3.5–4.5 kg 下调至持续 1 kg / 峰值 2 kg（指尖力 ~10 N）…",
+      "takeaway": "宇树 Dex5-S 用「剥离标配触觉阵列 + 掌指模块化微减速器全直驱 + 负载折让至持续 1 kg」的精准刀法，将 22 主动自由度 1:1 五指灵巧手单价首次击穿至 ¥39,900（¥1,814/DoF）。但它本质上是一款面向 VLA/WAM 算法研发、遥操作数采与轻载服务演示的“高性价比科研标准件”…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.6,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "4ac349de2158600222d0aa31727cd8746443d1b9128859ad25e6bc9e7bf10183",
+      "blog_file": "Unitree Dex5-S 1_1 Human-Scale Five-Finger Dexterous Hand Release_ 22 Active DoF, 620g Weight & RMB 39,900 ($6.md"
     },
     {
       "id": "d0020",
       "sector": "AI医药",
       "title": "CliniCARE-Bench: Clinical Calibrated Audit of Medical Reasoning in Longitudinal Electronic Health Records (arXiv:2608.07796)",
-      "source": "Scale AI Labs",
+      "source": "Scale AI Labs · arXiv:2608.07796",
       "origin_url": "https://arxiv.org/abs/2608.07796",
       "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=CliniCARE-Bench_%20Clinical%20Calibrated%20Audit%20of%20Medical%20Reasoning%20in%20Longitudinal%20Electronic%20Health%20Records%20%28arX.md",
       "has_blog": true,
@@ -126,7 +141,9 @@
       "takeaway": "穿透 Scale AI Labs 联合斯坦福、埃默里、范德堡与加州大学圣克鲁兹分校发布的纵向电子病历临床医学推理审计基准 CliniCARE-Bench（arXiv:2608.07796），该研究基于真实脱敏重症与住院数据库 MIMIC-IV (v3.1) 构建了横跨 14 个医学专科、25 类临床审计场景的 750 例患者纵向病历（Longitudinal Electronic Health Records, EHR） 与受控可回放工具沙盒…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.53,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "5eab0e1578b9b065576c1b3224c0a65fa7851c91c816911f3f2a01a2e2739b73",
+      "blog_file": "CliniCARE-Bench_ Clinical Calibrated Audit of Medical Reasoning in Longitudinal Electronic Health Records (arX.md"
     }
   ],
   "pending_cards": [],
@@ -150,52 +167,40 @@
       "url": "https://www.corl.org/program"
     },
     {
-      "sector": "具身智能",
-      "source": "NVIDIA GEAR Lab",
-      "metric_text": "GR00T 2 将英伟达具身基础模型从前代 N1/N1.5 的“静态 VLM 特征拼接动作头”推进至基于 Cosmos-Predict2.5-2B 的统一序列世界—动作模型（WAM），在 402,730 小时第一视角无标签人类视频（占总时长 92.3%）…",
-      "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
-    },
-    {
       "sector": "AI医药",
-      "source": "Guardant Health, Inc. (SEC 10-Q & IR)",
-      "metric_text": "穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 $360.975M（+36.1% YoY），法定四大收入分部完整闭合…",
+      "source": "Guardant Health (SEC 10-Q · IR)",
+      "metric_text": "穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 \\$360.975M（+36.1% YoY），法定四大收入分部完整闭…",
       "url": "https://investors.guardanthealth.com/press-releases/press-releases-details/2026/Guardant-Health-Reports-Third-Quarter-2026-Financial-Results/"
     },
     {
       "sector": "AI训练与数据",
-      "source": "Scale AI Labs",
+      "source": "Scale AI SEAL × Elorian × UCSC (Guo et al.) · arXiv:2610.08966",
       "metric_text": "HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%…",
       "url": "https://arxiv.org/abs/2610.08966"
     },
     {
       "sector": "分布式计算",
-      "source": "Akamai Technologies, Inc. (SEC 10-Q & IR)",
-      "metric_text": "Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 $2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本",
+      "source": "Akamai Technologies (2026Q3 10-Q · Earnings)",
+      "metric_text": "Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 \\$2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本",
       "url": "https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results"
     },
     {
       "sector": "分布式计算",
-      "source": "Akamai Technologies, Inc. (SEC 10-Q & IR)",
-      "metric_text": "订单侧，2026 年内累计新签逾 $14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 $11.6B 纯 CPU 专用集群与上半年逾 $2.8B 机器人/AI 云合同）…",
+      "source": "Akamai Technologies (2026Q3 10-Q · Earnings)",
+      "metric_text": "订单侧，2026 年内累计新签逾 \\$14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 \\$11.6B 纯 CPU 专用集群与上半年逾 \\$2.8B 机器人/AI 云合同）…",
       "url": "https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results"
     },
     {
       "sector": "AI应用与开发工具",
-      "source": "Mercor",
-      "metric_text": "Mercor 连续开源企业级跨软件长程基准 APEX-Agents（arXiv:2601.14242）与消费级实时联网核查基准 AI Consumer Index / ACE（arXiv:2512.04921），表面是学术公益评测，实质是支撑其 $200…",
+      "source": "Mercor Research · arXiv:2601.14242 & 2512.04921",
+      "metric_text": "本工作台推断，APEX-Agents 与 ACE 共同揭示了当前前沿智能体距离高可靠商业交付的两道硬门槛：封闭企业环境中单次 Pass@1 尚徘徊在 24.0% 且 8 次全过一致性跌至 13.4%（顶尖得分还伴随单次 531.5 万 tokens 的暴力…",
       "url": "https://arxiv.org/abs/2601.14242"
     },
     {
       "sector": "AI医药",
-      "source": "Natera, Inc. (SEC 10-Q & IR)",
-      "metric_text": "穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100…",
+      "source": "Natera, Inc. (SEC 10-Q · IR)",
+      "metric_text": "穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 \\$794.0M（+34.1% YoY），总检测量 1,093,100 例（+…",
       "url": "https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/"
-    },
-    {
-      "sector": "具身智能",
-      "source": "宇树科技 (Unitree Robotics)",
-      "metric_text": "宇树科技 Dex5-S 以 ¥39,900（海外约 $6,500，单主动自由度成本仅 ¥1,814）首次将「1:1 成人手尺寸、620 g 自重、22 Active DoF 全直驱反向驱动五指灵巧手」拉入万美元以内，其工程减法是将前代 1.1 kg 的…",
-      "url": "https://www.unitree.com/dex5-s"
     }
   ],
   "sector_increments": {
@@ -264,29 +269,33 @@
         "id": "d0013",
         "sector": "具身智能",
         "title": "GR00T 2 Official Technical Release: Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt & Jetson Thor 2B Turbo",
-        "source": "NVIDIA GEAR Lab",
+        "source": "NVIDIA GEAR Lab · GR00T 2 Technical Release",
         "origin_url": "https://research.nvidia.com/labs/gear/gr00t-2/",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "GR00T 2 将英伟达具身基础模型从前代 N1/N1.5 的“静态 VLM 特征拼接动作头”推进至基于 Cosmos-Predict2.5-2B 的统一序列世界—动作模型（WAM），在 402,730 小时第一视角无标签人类视频（占总时长 92.3%）、23,500 小时真机遥操作与 10,184 小时手持 UMI 数据上通过「动作 Token 定向读取预测未来视频帧 + 纯视频样本条件屏蔽动作流匹配损失」绕开离线逆动力学伪标签误差…",
+        "takeaway": "GR00T 2 与 GR00T 2 Turbo 的核心产业意义，在于证明了世界—动作模型（WAM）不必停留在 14B 服务器级玩具（DreamZero），通过 2B 骨干 + Wan 2.2 VAE 四倍视觉压缩 + 条件掩码流匹配，既能吃下 40.27 万小时无动作标签人类视频的物理因果红利，又能压进 124 ms 单颗机载 Jetson Thor 跑通端侧闭环…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 1.0,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654",
+        "blog_file": "GR00T 2 Official Technical Release_ Scaling World-Action Models on 402,000 Hours of Human Video with X-Adapt &.md"
       },
       {
         "id": "d0019",
         "sector": "具身智能",
         "title": "Unitree Dex5-S 1:1 Human-Scale Five-Finger Dexterous Hand Release: 22 Active DoF, 620g Weight & RMB 39,900 ($6,500) Pricing for G1/H1",
-        "source": "宇树科技 (Unitree Robotics)",
+        "source": "宇树科技 (Unitree Robotics) · Dex5-S 官方规格",
         "origin_url": "https://www.unitree.com/dex5-s",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "宇树科技 Dex5-S 以 ¥39,900（海外约 $6,500，单主动自由度成本仅 ¥1,814）首次将「1:1 成人手尺寸、620 g 自重、22 Active DoF 全直驱反向驱动五指灵巧手」拉入万美元以内，其工程减法是将前代 1.1 kg 的 Dex5-1P 大幅瘦身并剥离 94 点触觉阵列归入高配 Pro 版、同时将峰值握持负载从 3.5–4.5 kg 下调至持续 1 kg / 峰值 2 kg（指尖力 ~10 N）…",
+        "takeaway": "宇树 Dex5-S 用「剥离标配触觉阵列 + 掌指模块化微减速器全直驱 + 负载折让至持续 1 kg」的精准刀法，将 22 主动自由度 1:1 五指灵巧手单价首次击穿至 ¥39,900（¥1,814/DoF）。但它本质上是一款面向 VLA/WAM 算法研发、遥操作数采与轻载服务演示的“高性价比科研标准件”…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.6,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "4ac349de2158600222d0aa31727cd8746443d1b9128859ad25e6bc9e7bf10183",
+        "blog_file": "Unitree Dex5-S 1_1 Human-Scale Five-Finger Dexterous Hand Release_ 22 Active DoF, 620g Weight & RMB 39,900 ($6.md"
       }
     ],
     "AI应用与开发工具": [
@@ -294,15 +303,17 @@
         "id": "d0017",
         "sector": "AI应用与开发工具",
         "title": "Mercor APEX-Agents & AI Consumer Index (ACE): Enterprise Multi-App Simulated Worlds vs Consumer Web-Grounding Benchmarks (arXiv:2601.14242 & arXiv:2512.04921)",
-        "source": "Mercor",
+        "source": "Mercor Research · arXiv:2601.14242 & 2512.04921",
         "origin_url": "https://arxiv.org/abs/2601.14242",
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "Mercor 连续开源企业级跨软件长程基准 APEX-Agents（arXiv:2601.14242）与消费级实时联网核查基准 AI Consumer Index / ACE（arXiv:2512.04921），表面是学术公益评测，实质是支撑其 $200 亿美元 Series D 估值的核心商业获客与毛利率改造飞轮——用高区分度公开基准精准刺破前沿模型在「企业多软件协同（最高 Pass@1 仅 24.0%、Pass^8 连续稳定率 ≤13.4%）」与「实时…",
+        "takeaway": "本工作台推断，APEX-Agents 与 ACE 共同揭示了当前前沿智能体距离高可靠商业交付的两道硬门槛：封闭企业环境中单次 Pass@1 尚徘徊在 24.0% 且 8 次全过一致性跌至 13.4%（顶尖得分还伴随单次 531.5 万 tokens 的暴力试错成本与偶发未授权删档），开放联网消费场景中只要叠加坡度更高的实时库存核查与幻觉负向罚则，所有前沿模型在 Shopping 均跌破 50%；对于 Mercor 而言…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.78,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "0db679609c98e9b4fd15d137f9c00e899847eaa8434973de9a187d86ef38cbae",
+        "blog_file": "Mercor APEX-Agents & AI Consumer Index (ACE)_ Enterprise Multi-App Simulated Worlds vs Consumer Web-Grounding .md"
       }
     ],
     "分布式计算": [
@@ -325,15 +336,17 @@
         "id": "d0016",
         "sector": "分布式计算",
         "title": "Akamai Q3 2026 Form 10-Q & Financial Results: CIS Compute +34% YoY ($108.8M), $14B+ Multi-Year Cloud Commitments ($11.6B Anthropic) & $2.45B–$2.65B Q4 CapEx Surge",
-        "source": "Akamai Technologies, Inc. (SEC 10-Q & IR)",
+        "source": "Akamai Technologies (2026Q3 10-Q · Earnings)",
         "origin_url": "https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results",
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 $2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本。订单侧，2026 年内累计新签逾 $14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 $11.6B 纯 CPU 专用集群与上半年逾 $2.8B 机器人/AI 云合同）…",
+        "takeaway": "Akamai 2026Q3 Form 10-Q 与财报后第 4 天紧急落地的 \\$2.2B 可转债融资，完整摊开了传统边缘 CDN/安全现金牛向重资产 AI 算力基建转型的双面账本。订单侧，2026 年内累计新签逾 \\$14B 多年期 CIS 云基础设施承诺（含 Anthropic 7 年 \\$11.6B 纯 CPU 专用集群与上半年逾 \\$2.8B 机器人/AI 云合同）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.79,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "6324dc80b405193cee7b9563d9e7ac7da7b1e3b2420838919ecedb6d6ce07ff7",
+        "blog_file": "Akamai Q3 2026 Form 10-Q & Financial Results_ CIS Compute +34% YoY ($108.8M), $14B+ Multi-Year Cloud Commitmen.md"
       }
     ],
     "AI训练与数据": [
@@ -341,7 +354,7 @@
         "id": "d0015",
         "sector": "AI训练与数据",
         "title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)",
-        "source": "Scale AI Labs",
+        "source": "Scale AI SEAL × Elorian × UCSC (Guo et al.) · arXiv:2610.08966",
         "origin_url": "https://arxiv.org/abs/2610.08966",
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md",
         "has_blog": true,
@@ -349,7 +362,9 @@
         "takeaway": "Scale AI（SEAL 评测实验室）联合硅谷原生视觉推理初创实验室 Elorian 与 UC Santa Cruz 发布直觉视觉与时空推理基准 Humanity's Sixth Sense（HSS，arXiv:2610.08966，评测框架 xingang2/HSS-Eval，数据集 ScaleAI/HSS）。HSS 从 3,466 道人工原创命题中经三轮独立全票审查筛出 522 道开放式任务（录取率 15.1%…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.84,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "570606646688fb30e274946f14a66defe942430b647f37b8190e77ce69bf21f9",
+        "blog_file": "Humanity's Sixth Sense (HSS)_ Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models .md"
       }
     ],
     "AI医药": [
@@ -357,35 +372,39 @@
         "id": "d0014",
         "sector": "AI医药",
         "title": "Guardant Health Q3 2026 Form 10-Q: Total Revenue $361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (>$800 ASP)",
-        "source": "Guardant Health, Inc. (SEC 10-Q & IR)",
+        "source": "Guardant Health (SEC 10-Q · IR)",
         "origin_url": "https://investors.guardanthealth.com/press-releases/press-releases-details/2026/Guardant-Health-Reports-Third-Quarter-2026-Financial-Results/",
         "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md",
         "has_blog": true,
         "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
-        "takeaway": "穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 $360.975M（+36.1% YoY），法定四大收入分部完整闭合为临床肿瘤 Oncology $231.264M（117,000 Tests +58% YoY…",
+        "takeaway": "穿透 Guardant Health（NASDAQ: GH，CIK 0001576280）2026Q3 SEC 10-Q 法定报表与电话会增量，单季总营收（Total Revenue）达 \\$360.975M（+36.1% YoY），法定四大收入分部完整闭合为临床肿瘤 Oncology \\$231.264M（117,000 Tests +58% YoY…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 1.0,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "2bceb7052fc5df4e6e9a4dbaa03969c3e5e3ee15eaf5c8b9fb55d188a9327d1e",
+        "blog_file": "Guardant Health Q3 2026 Form 10-Q_ Total Revenue $361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% t.md"
       },
       {
         "id": "d0018",
         "sector": "AI医药",
         "title": "Natera Q3 2026 Financial Results & Form 10-Q: Revenue $794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~$1,290 ASP)",
-        "source": "Natera, Inc. (SEC 10-Q & IR)",
+        "source": "Natera, Inc. (SEC 10-Q · IR)",
         "origin_url": "https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/",
         "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md",
         "has_blog": true,
         "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
-        "takeaway": "穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 $794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY），其中肿瘤板块总检测 339,500 例（+60.9% YoY）、核心肿瘤知情 Signatera Clinical MRD Volume 达 316,000 Units（+56% YoY…",
+        "takeaway": "穿透 Natera, Inc.（NASDAQ: NTRA，CIK 0001604821）2026Q3 SEC 10-Q 法定报表与电话会实录，公司单季总营收（Revenue）达 \\$794.0M（+34.1% YoY），总检测量 1,093,100 例（+22% YoY）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.73,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "f8b7d3b34ef7e40a4f2c3f3a39f81c9c92cda1b16ccd53e37ebfcec6258b1b1b",
+        "blog_file": "Natera Q3 2026 Financial Results & Form 10-Q_ Revenue $794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56%.md"
       },
       {
         "id": "d0020",
         "sector": "AI医药",
         "title": "CliniCARE-Bench: Clinical Calibrated Audit of Medical Reasoning in Longitudinal Electronic Health Records (arXiv:2608.07796)",
-        "source": "Scale AI Labs",
+        "source": "Scale AI Labs · arXiv:2608.07796",
         "origin_url": "https://arxiv.org/abs/2608.07796",
         "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=CliniCARE-Bench_%20Clinical%20Calibrated%20Audit%20of%20Medical%20Reasoning%20in%20Longitudinal%20Electronic%20Health%20Records%20%28arX.md",
         "has_blog": true,
@@ -393,7 +412,9 @@
         "takeaway": "穿透 Scale AI Labs 联合斯坦福、埃默里、范德堡与加州大学圣克鲁兹分校发布的纵向电子病历临床医学推理审计基准 CliniCARE-Bench（arXiv:2608.07796），该研究基于真实脱敏重症与住院数据库 MIMIC-IV (v3.1) 构建了横跨 14 个医学专科、25 类临床审计场景的 750 例患者纵向病历（Longitudinal Electronic Health Records, EHR） 与受控可回放工具沙盒…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.53,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "5eab0e1578b9b065576c1b3224c0a65fa7851c91c816911f3f2a01a2e2739b73",
+        "blog_file": "CliniCARE-Bench_ Clinical Calibrated Audit of Medical Reasoning in Longitudinal Electronic Health Records (arX.md"
       }
     ]
   },

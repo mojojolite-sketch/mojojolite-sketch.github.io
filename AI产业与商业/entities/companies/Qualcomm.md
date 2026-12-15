@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Qualcomm 官方网站与新闻中心
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d` — Qualcomm 官方网站与新闻中心
+  - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -42,6 +42,26 @@
 - Qualcomm Official 6G Trajectory, 3GPP Release 21 Milestones & X105 Modem-RF Releases (2026)（Qualcomm）· [原站](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa) · [本地原件](../../../../raw/0e36e16dbb4ea009d6b53807ec2d04f7c4fff37faeca8113c892cfdb5b0c897b) · 版本 `digest-material-0e36e16dbb4ea009d6b53807ec2d04f7c4fff37faeca8113c892cfdb5b0c897b@1`
   > Qualcomm Official 6G & Modem-RF Releases (2026) 1. — 原文提取
 
+### Modular: ModCon 2026: Open source, open cloud, open silicon
+
+2026-08-18 · 来源：Qualcomm HBC 实硅公告 · FY26 10-K · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.modular.com/blog/modcon-announcements) · [本地原件](../../../../raw/1c45246cb973f6f4ed8002f6980301466c9f8e52d969dc503369397e0b65813f) · 固定版本 `digest-material-1c45246cb973f6f4ed8002f6980301466c9f8e52d969dc503369397e0b65813f@1`
+
+关联一手材料：
+
+- Modular: ModCon 2026: Open source, open cloud, open silicon（Qualcomm）· [原站](https://www.modular.com/blog/modcon-announcements) · [本地原件](../../../../raw/1c45246cb973f6f4ed8002f6980301466c9f8e52d969dc503369397e0b65813f) · 版本 `digest-material-1c45246cb973f6f4ed8002f6980301466c9f8e52d969dc503369397e0b65813f@1`
+
+### Modular: Qualcomm Completes Acquisition of Modular
+
+2026-07-29 · 来源：Qualcomm HBC 实硅公告 · FY26 10-K · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular) · [本地原件](../../../../raw/cb9fa525fa8f8f0d5f973ba46839d65bc34b64cd952b1f48970751686b66a03b) · 固定版本 `digest-material-cb9fa525fa8f8f0d5f973ba46839d65bc34b64cd952b1f48970751686b66a03b@1`
+
+关联一手材料：
+
+- Modular: Qualcomm Completes Acquisition of Modular（Qualcomm）· [原站](https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular) · [本地原件](../../../../raw/cb9fa525fa8f8f0d5f973ba46839d65bc34b64cd952b1f48970751686b66a03b) · 版本 `digest-material-cb9fa525fa8f8f0d5f973ba46839d65bc34b64cd952b1f48970751686b66a03b@1`
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -51,3 +71,5 @@
 - `pending_verification`：6G 原型与首颗硅片预计 2028 年洛杉矶奥运会演示、2029–2030 年早期商用，目前尚无全覆盖高清视频上行并发、射频雷达式感知精度、基站改造成本或智能眼镜终端功耗续航的外场商用实测；访谈中关于存储涨价 5x–6x 致当年手机市场下滑 20% 与 2028 年端侧 100B 模型需求亦缺乏第三方出货明细佐证。 [线索](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa)（关联：[《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)）
 
 - [《Qualcomm CEO on what 6G will unlock》](../../blogs/Qualcomm%20CEO%20on%20what%206G%20will%20unlock.md)：已针对 YouTube Short 切片 sOUWv2y38yQ 完成上游穿透：定位并抓取 Sources (Alex Heath) 2026-10-08 完整专访页面与 43,132 字符 Substack 英文逐字稿（Qualcomm's CEO on the coming AI phone supercycle，于夏威夷 Snapdragon Summit 现场录制），并交叉核对高通官网 2026-03 MWC 6G 商业化路线图、2026-06 3GPP Release 21 里程碑及 Qualcomm X105 5G Modem-RF 官方发布。YouTube Short 原页反爬限制已显式保留 unavailable 缺口，6G 现网感知吞吐与能耗实测留待 2028–2029 验证。
+- 《Modular: ModCon 2026: Open source, open cloud, open silicon》：ModCon 2026: Open source, open cloud, open silicon
+- 《Modular: Qualcomm Completes Acquisition of Modular》：Qualcomm Completes Acquisition of Modular

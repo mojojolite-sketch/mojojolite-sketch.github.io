@@ -14,18 +14,18 @@ UniPat AI（Universe of Patterns，官网 unipat.ai）为 2025 年末成立的�
 
 ## 1. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《数据公司一个个都太神了》（1 条）
+### 🖍️ 摘录与批注：《AI 后训练数据商商业图谱：UniPat 25 亿美元估值背后的交付机制与产…》（1 条）
 
-关联文章：[《数据公司一个个都太神了》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)
+关联文章：[《AI 后训练数据商商业图谱：UniPat 25 亿美元估值背后的交付机制与产业生态》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)
 
 - ； ；这两篇文章可以结合来看
 
-> 导读要点：核心定义：本文拆解 2026 年成立不满一年即冲刺 3 亿–25 亿美元高估值的头部 AI 数据公司（以 UniPat AI 为代表），揭示其表层“Neo Lab / RL 环境”叙事之下，本质仍高度依赖模厂高层私交、信息差囤货（Bench-as-Marketing）、分批验收年框合同与合规体外代理的 ToB 生意结构。
+> 导读要点：观点：随预训练算力与算法边际收益递减，AI 数据商正凭借专家轨迹采集与强化学习环境搭建实现估值跃升，但在技术叙事之下，该赛道高度依赖模厂研究员圈层关系与合规隔离分包。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [数据公司一个个都太神了](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)
+### [AI 后训练数据商商业图谱：UniPat 25 亿美元估值背后的交付机制与产业生态](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)
 
 2026-09-30 · 来源：elsewhere (@吴睿睿) · 状态：有来源缺口
 
@@ -45,7 +45,7 @@ UniPat AI（Universe of Patterns，官网 unipat.ai）为 2025 年末成立的�
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：UniPat AI 尚未在官网（unipat.ai）发布经审计财务报表或正式融资新闻稿；其“3 亿美元融资、投前估值 25 亿美元（投后约 28 亿美元），阿里巴巴领投，腾讯、红杉中国（HSG）等参投”及创始人李宽（前阿里通义实验室实习生/WebSailor 项目负责人）、汪涉洋（前字节 Seed 数据架构负责人）背景均系来自 36Kr、Dealroom / Multiples.vc 等多方报道交叉拼图，实际营收与毛利率未披露。 [线索](https://unipat.ai/blog)（关联：[《数据公司一个个都太神了》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)）
-- `not_disclosed`：原文提及的“若干估值 3–8 亿美元初创数商”“二线数商月入 400 万美元”“字节跳动年度数据预算十多亿美元（阿里、腾讯次之）”以及数商代跑蒸馏/代爬合规缓冲结构均未具名或缺乏公开合同与财报验证。 [线索](https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow)（关联：[《数据公司一个个都太神了》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)）
+- `not_disclosed`：UniPat AI 尚未在官网（unipat.ai）发布经审计财务报表或正式融资新闻稿；其“3 亿美元融资、投前估值 25 亿美元（投后约 28 亿美元），阿里巴巴领投，腾讯、红杉中国（HSG）等参投”及创始人李宽（前阿里通义实验室实习生/WebSailor 项目负责人）、汪涉洋（前字节 Seed 数据架构负责人）背景均系来自 36Kr、Dealroom / Multiples.vc 等多方报道交叉拼图，实际营收与毛利率未披露。 [线索](https://unipat.ai/blog)（关联：[《AI 后训练数据商商业图谱：UniPat 25 亿美元估值背后的交付机制与产业生态》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)）
+- `not_disclosed`：原文提及的“若干估值 3–8 亿美元初创数商”“二线数商月入 400 万美元”“字节跳动年度数据预算十多亿美元（阿里、腾讯次之）”以及数商代跑蒸馏/代爬合规缓冲结构均未具名或缺乏公开合同与财报验证。 [线索](https://mp.weixin.qq.com/s/LJG5WFHpbZca0tr_XU2Wow)（关联：[《AI 后训练数据商商业图谱：UniPat 25 亿美元估值背后的交付机制与产业生态》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)）
 
-- [《数据公司一个个都太神了》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)：原文为吴睿睿（elsewhere别处发生，2026-09-30）对高估值 AI 数据赛道的一级市场观察，系《一个小人物在数据江湖》的上篇。本工作台已通过 UniPat AI 官网（unipat.ai/blog）、GitHub 组织主页（github.com/UniPat-AI）与 Surge AI 官网（surgehq.ai）穿透核验其基准体系、Off-the-Shelf Data 产品入口与 UniPat Fellows 1,500 万美元科研投入，并交叉检索 UniPat 3 亿美元融资（投前估值 25 亿美元，阿里领投、腾讯及红杉中国等参投）与 Scale AI / Surge AI 公开估值口径；非公开二线数商月入 400 万美元、字节十亿美元级年度数据预算及部分高校圈层社交传闻因缺乏审计与公开财报保留 not\_disclosed 缺口。
+- [《AI 后训练数据商商业图谱：UniPat 25 亿美元估值背后的交付机制与产业生态》](../../blogs/%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E4%B8%80%E4%B8%AA%E4%B8%AA%E9%83%BD%E5%A4%AA%E7%A5%9E%E4%BA%86.md)：原文为吴睿睿（elsewhere别处发生，2026-09-30）对高估值 AI 数据赛道的一级市场观察，系《一个小人物在数据江湖》的上篇。本工作台已通过 UniPat AI 官网（unipat.ai/blog）、GitHub 组织主页（github.com/UniPat-AI）与 Surge AI 官网（surgehq.ai）穿透核验其基准体系、Off-the-Shelf Data 产品入口与 UniPat Fellows 1,500 万美元科研投入，并交叉检索 UniPat 3 亿美元融资（投前估值 25 亿美元，阿里领投、腾讯及红杉中国等参投）与 Scale AI / Surge AI 公开估值口径；非公开二线数商月入 400 万美元、字节十亿美元级年度数据预算及部分高校圈层社交传闻因缺乏审计与公开财报保留 not\_disclosed 缺口。

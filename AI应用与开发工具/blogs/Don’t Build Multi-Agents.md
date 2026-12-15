@@ -26,37 +26,34 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 
 [本地原件归档](../../../raw/a9d5002900ea060af7ba29d9a9c4c64b0f7a70265ae49dff54c0fef4ba3bbb13) · 固定材料版本 `digest-material-a9d5002900ea060af7ba29d9a9c4c64b0f7a70265ae49dff54c0fef4ba3bbb13@1` · [一手原站](https://cognition.com/blog/dont-build-multi-agents)
 
-- 口径与利益：本文为 Cognition 联合创始人 Walden Yan 于 2025-06-12 在 [Cognition 官方博客](https://cognition.com/blog/dont-build-multi-agents) 发表的工程架构方法论文章，立场直接服务于 Devin 的长程异步单线程沙盒设计哲学，并明确批评 OpenAI Swarm（`github.com/openai/swarm`）与 Microsoft AutoGen（`github.com/microsoft/autogen`）等并行多代理框架；文末附产品试用入口与招聘邮箱 `walden@cognition.ai`。交叉对比同期发布的 [Anthropic《Building effective AI agents》（2024-12-19）](https://www.anthropic.com/research/building-effective-agents) 及 [Cognition 企业档案](../entities/companies/Cognition.md)，原文侧重定性故障归因，未公开内部对照实验数据。
-- 判断：==2025 年生产级长程 AI Agent 的第一性约束是 Context Engineering（动态上下文工程）而非角色拆分的并行数量；在跨代理通信协议与状态共享机制成熟前，把写操作收束进单线程线性轨迹 + 专用压缩模型，并仅将子代理限定在只读信息检索，才是控制复合错误（compounding errors）的现实工程解==。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、业务切口与机制（Context Engineering 两条铁律）
+## 观点
+- 观点：长时运行生产级智能体的可靠性取决于上下文工程，并行多智能体因决策分散与轨迹割裂极易引发级联错误，单线程线性架构配合专用压缩模型更为稳妥。
+- 定义：Cognition 联合创始人 Walden Yan 提出的智能体上下文工程两项设计原则，界定动作隐含决策与完整轨迹共享的架构边界。
+- 背景与归属：Cognition 联合创始人 Walden Yan 发表，场景与利益：服务于 Devin 编码智能体架构实践，对 OpenAI Swarm 与 Microsoft AutoGen 等多智能体框架提出架构批判。
 
-1. 从 Prompt Engineering 到 Context Engineering 的定位迁移：Walden Yan 将 2025 年的 Agent 工程比作 1993 年 HTML/CSS 诞生后、2013 年 Facebook 推出 React 之前的探索期——早期开发者只关注静态提示词（Prompt Engineering），但生产级 Building Long-running Agents（如 Devin）在多轮工具调用下极易因上下文失真触发复合错误，核心工程命题转为在动态系统中自动组织全量执行上下文（Context Engineering）。
-2. 两条架构原则（Principles）与典型失效模式：
-   - Principle 1（共享全量轨迹而非单条指令）：并行拆分子任务（Subtask 1/2）时，即便复制了原始用户目标，多轮工具调用中隐含的中间决策若不传递，子代理仍会各自误解需求（原文以克隆 Flappy Bird 为例：Subtask 1 误建成 Super Mario Bros 背景，Subtask 2 造出不匹配风格的飞鸟素材，汇总代理无法无损缝合）。因此必须共享完整 Agent 行动轨迹（traces），而非仅传摘要消息。
-   - Principle 2（动作携带隐式决策）：即使彼此看到前置上下文，两个并行写代码的子代理仍会在代码风格、边界异常处理与架构假设上做出互不兼容的隐式选择（Actions carry implicit decisions），导致冲突且不可合并的产出。
-3. 符合两条原则的工程替代路线：最稳妥的基线架构是单线程线性 Agent（Single-threaded linear agent），让每一次动作都能看见完整前序决策；当超长程任务逼近上下文窗口上限时，Cognition 引入了微调后的小型专用 LLM，专门将冗长的历史动作与对话压缩为关键事件、状态细节与已做决策，再回填给主模型继续执行。
+## 上下文工程的两项架构原则
+- 类比演进：Web 开发自 1993 年 HTML 诞生到 2013 年 Facebook 推出 React 后才确立响应式与模块化范式；2025 年的大语言模型（LLM）与 AI 智能体开发仍处于早期拼装阶段，提示词工程正升级为动态系统的上下文工程（Context Engineering）。
+- 原则一（共享完整轨迹）：必须共享完整智能体轨迹（traces），仅传递单条指令消息远远不够。以构建 Flappy Bird 克隆游戏为例，主控若将任务拆分为背景与小鸟两个子任务，子智能体可能分别误解为 Super Mario Bros 风格背景与非游戏素材小鸟，导致最终汇总失败；多轮对话与工具调用产生海量隐性语境，单纯复制原始提示词仍无法消除歧义。
+- 原则二（动作携带隐含决策）：智能体的每一步动作都包含未预先规定的隐含假设，并行子智能体彼此不可见其执行过程，会基于冲突假设输出视觉风格割裂的模块。由于 2025 年模型尚不具备人类工程师解决代码合并冲突般的高效长上下文主动协商能力，强行并行协作只会导致决策分散与系统脆弱。
 
-### 二、核心数据核查、口径纠偏与工程边界
+## 单线程主线与行业架构实证
+- 单线程线性与压缩模型：最可靠的实现方式是采用单线程线性智能体以保持上下文连续。面对超长任务导致的上下文窗口溢出，Cognition 在内部实践中引入专用 LLM（甚至微调小型模型）将历史动作与对话压缩为关键细节、事件与决策，以延长有效执行跨度。
+- 工程实践对照：截至 2025 年 6 月，Claude Code 虽然会派生子任务（Subagents），但坚持串行执行且仅让子智能体回答明确问题、不直接修改代码，从而避免并行冲突并防止调查过程占用主智能体上下文；在 2024 年流行的「编辑应用模型」（Edit Apply Models，包括 Devin 早期方案）中，大模型输出 Markdown 修改说明、小模型重写整份文件的双模型链路常因微小歧义出错，如今已回归单模型在单次动作中完成决策与代码编辑。
+- 辅助信源对照（Anthropic《Building effective AI agents》）：Anthropic 的 Erik S. 与 Barry Zhang 同样主张保持架构简洁、避免重型框架抽象遮蔽底层提示词，并将系统划分为预定义代码路径的「工作流」（Workflows）与模型自主决策的「智能体」（Agents）；其工作流中的并行化（分段 Sectioning 与投票 Voting）及编排者-工作者（Orchestrator-workers）模式适用于评估或护栏等独立子任务，而 SWE-bench 编码与计算机使用（computer use）等开放式强耦合任务仍采用单智能体工具循环，并通过防呆（Poka-yoke）设计及强制绝对路径优化智能体-计算机接口（ACI）。
 
-- ✅ 行业框架对齐核查（Claude Code 与 Edit Apply Models）：本工作台对照 [Anthropic《Building effective AI agents》](https://www.anthropic.com/research/building-effective-agents) 核实，截至 2025 年 6 月，Anthropic 的 Claude Code Subagents 确如文中所言采取克制策略——子代理不与主代理并行写代码，仅用于执行只读问题检索，目的是把繁杂的探索过程隔离在子代理独立窗口内、延长主代理有效上下文寿命。同时 2024 年诸多 IDEs 与 Devin 曾流行「大 LLM 输出 Markdown 修改说明 + 小型 Edit Apply Models 重写整文件」的两段式架构，该模式因小模型误读细微指令而故障频发，2025 年随基座代码编辑能力跃升已回归单模型一步完成决策与写入。
-- ⚠️ 量纲与实证边界核查（0/10 定量对照披露）：全篇 10,653 字符仅涵盖 2 篇行业指南（脚注 [1][2]）与 2 篇多代理早期研究（Generative Agents `arXiv:2304.03442` 与 MetaGPT 脚注 [3][4]），未给出任何定量基准数字（如 Devin 内部上下文压缩模型的参数规模、Token 压缩率、压缩前后任务通过率变化，或并行多代理 vs 单线程代理的具体故障率对比）。Flappy Bird 案例属于作者构造的直觉模型，不能替代生产级回归测试。
-- 本工作台推断：Walden Yan 这篇 2025 年 6 月文章的关键预判在「并行写手冲突」与「人类级低熵沟通尚待单代理能力成熟」；但其「暂不建议构建多代理」的结论高度受限于 2025 年中期的模型上下文遵循能力与只读/写入解耦缺失，10 个月后 Cognition 自身即在 2026-04-22 发文（参见同期收录的 Multi-Agents 演进复盘）以及通过 [Devin Review 与嵌套管理架构](快速冲击%20750%20亿美元估值，Cognition凭什么？.md) 对这一边界进行了条件修正。
+## 交叉核查与口径边界
+本工作台核查：主信源与 Anthropic 辅助信源对并行机制的适用范围存在口径分工，需按任务耦合度区分：
 
-### 三、赛道横向对比（2025 年中三种 Agent 协作范式）
-
-| 架构范式 | 代表实现 | 上下文共享与写入权限 | 工程可靠性与主要瓶颈（2025-06 口径） |
-| :--- | :--- | :--- | :--- |
-| 单线程线性 + 专用历史压缩 | Cognition (Devin) | 完整共享执行轨迹，单点连续写入；微调小模型做历史状态压缩 | ✅ 避免隐式决策冲突；⚠️ 仍受长上下文窗口绝对上限与压缩模型信息损耗约束 |
-| 主代理 + 只读检索子代理 | Anthropic (Claude Code Subagents) | 子代理隔离探索上下文，只返还问题答案，不执行并行代码写入 | ✅ 延长主代理上下文寿命且不破坏写一致性；⚠️ 并行算力仅能加速信息检索，无法并行加速写入交付 |
-| 对等自由协商多代理网络 | OpenAI Swarm / Microsoft AutoGen / MetaGPT | 按角色拆分代理通过消息接力或并行执行后汇总 | ❌ 2025 年中上下文传递损耗大、隐式架构假设频发冲突，跨多代理协调常令复合错误率高于单代理 |
-
-### 观点
-- ==观点==：2025 年 AI 编程代理的核心分水岭在于是否严格隔离「只读上下文压缩/检索」与「单线程状态写入」；在模型具备跨实例主动对齐隐式架构假设的能力之前，多代理角色编排框架（Swarm/AutoGen 式）增加的协调失真代价普遍大于并行收益。
+| 核查项 | Cognition 主信源口径 | Anthropic 辅助信源边界 |
+|---|---|---|
+| 并行多智能体 | 明确反对在强耦合生成任务中并行分派，动作隐含假设冲突会导致系统脆弱 | 仅在护栏筛查、多维评估等无状态独立子任务中使用并行分段或投票工作流 |
+| 编码任务架构 | 主张单线程线性执行配合上下文压缩，并指出双模型编辑应用链路已逐步淘汰 | SWE-bench 编码采用单模型工具循环，把工程重心放在工具文档与绝对路径防呆 |
+| 框架抽象态度 | 认为 OpenAI Swarm 与 Microsoft AutoGen 推广了错误的多智能体抽象 | 建议直接基于 LLM API 构建基础模式，警惕框架抽象掩盖底层提示词与响应 |
 
 ---
 

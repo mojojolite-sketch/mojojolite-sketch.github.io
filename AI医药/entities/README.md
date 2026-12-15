@@ -20,7 +20,7 @@
 | @JayRughani (X) | [X](https://x.com/JayRughani) | [查看档案](companies/%40JayRughani%20%28X%29.md) |
 | @JorgeCondeBio (X) | [X](https://x.com/JorgeCondeBio) | [查看档案](companies/%40JorgeCondeBio%20%28X%29.md) |
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [查看档案](companies/%40OpenAI%20%28X%29.md) |
-| a16z YouTube | [youtube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
 | D3 Bio | [Web](https://www.d3bio.com/) | [查看档案](companies/D3%20Bio.md) |
 | Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [查看档案](people/Daphne%20Koller.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/) | [查看档案](companies/insitro.md) |
@@ -93,7 +93,7 @@
 | Nature Reviews Drug Discovery | [Nature Portfolio](https://www.nature.com/nrd/) | [Artificial intelligence in drug discovery — w…](https://www.nature.com/articles/s41573-026-01496-2) | 1 | 1 | 3 | 药学综述同行评审期刊 | [查看档案](companies/Nature%20Reviews%20Drug%20Discovery.md) |
 | Neuralink | [Official Website](https://neuralink.com/) | [Clinical Trials (PRIME & VOICE) — Neuralink](https://neuralink.com/trials/) +1 | 1 | 2 | 3 | Neuralink 主站 | [查看档案](companies/Neuralink.md) |
 | Novo Nordisk | [公司官网](https://www.novonordisk.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 全球GLP-1与多肽药物巨头诺和诺德，与MIT Pentelute实验室及Broad研究所在口服多肽、自动化大分子合成及靶向递送领域开展长期… | [查看档案](companies/Novo%20Nordisk.md) |
-| OpenAI | [机构官网](https://openai.com/) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) +5 | 2 | 6 | 7 | • 开发 GPT-6 Astra、GPT-6 Sol/Luna 与 Codex，为本实证报告核心被测对象。 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Web](https://openai.com/) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) +5 | 2 | 6 | 7 | — | [查看档案](companies/OpenAI.md) |
 | Orchestra Bio | [Official Website](https://orchestra.bio/) | [Orchestra Bio is joining OpenAI (Official Hom…](https://orchestra.bio/) | 1 | 1 | 3 | 药物研发多智能体协同平台开发商，2026-10-20 宣布并入 OpenAI | [查看档案](companies/Orchestra%20Bio.md) |
 | Paradromics | [Official Website](https://paradromics.com/) | [Connexus BCI & Connect-One Clinical Study — P…](https://paradromics.com/) +1 | 1 | 2 | 3 | Paradromics 主站 | [查看档案](companies/Paradromics.md) |
 | Recursion Pharmaceuticals | [公司官网](https://www.recursion.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) +1 | 2 | 2 | 3 | — | [查看档案](companies/Recursion%20Pharmaceuticals.md) |
@@ -116,7 +116,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [website](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +4 | 4 | 5 | 10 | — | [查看档案](funds/a16z.md) |
+| a16z | [Web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +4 | 4 | 5 | 10 | — | [查看档案](funds/a16z.md) |
 | Sequoia Capital | [web](https://sequoiacap.com/) | [Partnering with Tacit Labs: Advancing the Sci…](https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier) | 1 | 1 | 4 | — | [查看档案](funds/Sequoia%20Capital.md) |
 | 上海天使会 | [机构官网](https://www.angelcoinvest.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 长三角早期科技成果转化与联合天使投资平台，参与肽为生物2026年11月数千万元天使轮联合投资。 | [查看档案](funds/%E4%B8%8A%E6%B5%B7%E5%A4%A9%E4%BD%BF%E4%BC%9A.md) |
 | 道生资本 (Daocin Capital) | [机构官网](http://www.daocin.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 由唯品会联合创始人吴彬于2015年创立的早期风险投资机构（杭州道生灵境等主体），独家投资肽为生物数百万元种子轮。 | [查看档案](funds/%E9%81%93%E7%94%9F%E8%B5%84%E6%9C%AC%20%28Daocin%20Capital%29.md) |
@@ -129,7 +129,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z YouTube | [youtube](https://www.youtube.com/@a16z) | [Why AI Labs Could Become Drug Companies (The …](https://www.youtube.com/watch?v=MlasZDbo5YQ) | 1 | 1 | 4 | — | [查看档案](labs/a16z%20YouTube.md) |
+| a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [Why AI Labs Could Become Drug Companies (The …](https://www.youtube.com/watch?v=MlasZDbo5YQ) | 1 | 1 | 4 | — | [查看档案](labs/a16z%20YouTube.md) |
 | Fortune | [web](https://fortune.com/) | [Exclusive: Tacit Labs lands \$48 million Serie…](https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/) | 1 | 1 | 4 | — | [查看档案](labs/Fortune.md) |
 | MIT Buchwald Lab | [实验室官网](https://chemistry-buchwald.mit.edu/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学系Stephen L. Buchwald教授实验室，国际有机合成与过渡金属催化交叉偶联领域核心团队，与Pentelute实验… | [查看档案](labs/MIT%20Buchwald%20Lab.md) |
 | MIT Pentelute Lab | [实验室官网](https://pentelutelabmit.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 麻省理工学院化学系Bradley L. Pentelute教授实验室，开创自动快流多肽/蛋白合成（AFPS）与反义PMO寡核苷酸高温流化学合… | [查看档案](labs/MIT%20Pentelute%20Lab.md) |

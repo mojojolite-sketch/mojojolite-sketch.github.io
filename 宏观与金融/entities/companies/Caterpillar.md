@@ -24,13 +24,13 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)
+### [Caterpillar Financial Services Corporation Form 8-K: USD 1B Medium-Term Notes Series L Issuance（卡特彼勒金融服务公司 10 亿美元 L 系列中期票据发行）](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)
 
-2026-11-13 · 来源：Caterpillar Financial Services Corp. · SEC Form 8-K / 424B3 / 10-Q · 状态：有来源缺口
+2026-11-13 · 来源：Caterpillar Financial Services Corporation (SEC EDGAR) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md) · [微信原件](../../../../raw/68325e7ac170e30d4fab4e874251314c060bc6a4f1b585e862eeec2e1808efd3) · 固定版本 `digest-material-68325e7ac170e30d4fab4e874251314c060bc6a4f1b585e862eeec2e1808efd3@1`
 
-> 【信源巡检核心摘要】 Caterpillar Financial Services Corporation 提交 Form 8-K 非经常性融资公告，披露于 2026-11-13 发行 Series L 中期票据共 10 亿美元（2026-11-09 定价），包括 4 亿美元 2028 年到期浮动利率票据与 6 亿美元 2028 年到期 4.950% 固定利率票据。
+> Caterpillar Financial Services Corporation 提交 Form 8-K 非经常性融资公告，披露于 2026-11-13 发行 Series L 中期票据共 10 亿美元（2026-11-09 定价），包括 4 亿美元 2028 年到期浮动利率票据与 6 亿美元 2028 年到期 4.950% 固定利率票据。
 
 关联一手材料：
 
@@ -44,6 +44,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Form 8-K 及 Pricing Supplements No. 8/9 未披露本次 Series L 票据 \$998.374M 净募资在偿还商业票据（Q3 末 \$4,717M）与新增零售/批发设备融资贷款之间的精确分配比例，亦未披露一二级认购机构分配名单及是否配套利率互换（IRS）对冲操作。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm)（关联：[《Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)）
+- `not_disclosed`：Form 8-K 与第 8、9 号定价补充文件未披露本次 10 亿美元净募资额在偿还商业票据、补充营运资金或特定设备融资投放之间的具体分配比例。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm)（关联：[《Caterpillar Financial Services Corporation Form 8-K: USD 1B Medium-Term Notes Series L Issuance（卡特彼勒金融服务公司 10 亿美元 L 系列中期票据发行）》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)）
+- `not_disclosed`：Q3 2026 Form 10-Q 仅披露 Fitch 与 Moody's 为 high-A 区间、S&P 为 mid-A 区间，未在财报正文列明各评级机构对应的具体子级符号及本次单笔票据的独立评级。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000076476426000030/cfsc-20260930.htm)（关联：[《Caterpillar Financial Services Corporation Form 8-K: USD 1B Medium-Term Notes Series L Issuance（卡特彼勒金融服务公司 10 亿美元 L 系列中期票据发行）》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)）
+- `unverified_claim`：实体关系入库跳过 (Caterpillar Financial Services Corporation --affiliated\_with--\> Caterpillar Inc.)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《Caterpillar Financial Services Corporation Form 8-K: USD 1B Medium-Term Notes Series L Issuance（卡特彼勒金融服务公司 10 亿美元 L 系列中期票据发行）》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)）
 
-- [《Caterpillar Financial Services Corporation Form 8-K: \$1B Medium-Term Notes Series L Issuance》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)：完成 Caterpillar Financial Services Corporation Series L \$1.0B 中期票据 Form 8-K、Pricing Supplements No. 8/9（Rule 424B3）及 Q3 2026 Form 10-Q 取证并与母公司 Caterpillar Inc. 26Q3 10-Q 交叉核查；核实 2 年期浮息（SOFR+51.0bps）与固息（4.950% 票息 / 4.961% YTM）定价及 \$998.374M 净募资，识别出在母公司 Power Generation +30% YoY 与 CFSC 批发贷款 +76.9% YTD 扩张背后，CFSC Q3 信用损失拨备同比翻倍至 \$68M 的信用分化信号。
+- [《Caterpillar Financial Services Corporation Form 8-K: USD 1B Medium-Term Notes Series L Issuance（卡特彼勒金融服务公司 10 亿美元 L 系列中期票据发行）》](../../blogs/Caterpillar%20Financial%20Services%20Corporation%20Form%208-K_%20%241B%20Medium-Term%20Notes%20Series%20L%20Issuance.md)：已读取 SEC EDGAR 一手 Form 8-K（CIK 0000764764，2026-11-13）、Pricing Supplement No. 8 与 No. 9（2026-11-09 定价）、Exhibit 5.1（Sidley Austin LLP 法律意见书）及辅助源 Q3 2026 Form 10-Q（截至 2026-09-30），核实票面定价、承销份额、到期墙结构、授信额度与信用评级口径。

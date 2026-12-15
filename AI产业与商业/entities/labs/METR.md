@@ -3,9 +3,13 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：独立非营利前沿 AI 能力与失控风险评估机构，发布 AECI/时间视野基准及实验室内部 R&D 加速审计。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（METR）：[机构／作者主页](https://metr.org/) · 登记对象 `digest-publisher-45370a515353415251e08663` — 独立非营利前沿 AI 能力与失控风险评估机构，发布 AECI/时间视野基准及实验室内部 R&D 加速审计。
+  - Website（METR）：[机构／作者主页](https://metr.org/) · 登记对象 `digest-publisher-45370a515353415251e08663`
+
+<!-- curated-profile:begin -->
+METR（Model Evaluation and Threat Research，官网 metr.org）是位于美国加州伯克利的独立 501(c)(3) 非营利 AI 安全与模型评估机构。该机构由前 OpenAI 对齐研究员 Beth Barnes 于 2022 年创立，最初作为 Paul Christiano 旗下 Alignment Research Center 的评估部门（ARC Evals）运作，2023 年 12 月正式分拆为独立机构并更名为 METR。METR 专注于前沿大模型的自主能力、危险能力与部署前第三方独立评估，代表性工作包括衡量 AI 代理执行研究工程与加速 AI 研发能力的 RE-Bench 基准、追踪 AI 代理可完成任务时长翻倍周期的 Time Horizon 系列研究（2026 年 1 月发布的 1.1 版估计 2023 年后翻倍周期缩短至约 130.8 天），以及受前沿实验室邀请开展的深度安全与研发增速审计（如 2026 年 8 月至 10 月驻场 Anthropic 11 周评估其内部 AI 研发加速效应）。
+<!-- curated-profile:end -->
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 

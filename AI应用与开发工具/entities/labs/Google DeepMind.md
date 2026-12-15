@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md）
+- 定位与说明：—
 - 关联账号与官方入口：
-  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方网站（沿用并锚定库内既有主体档案 labs/Google DeepMind.md）
+  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 

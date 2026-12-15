@@ -25,44 +25,34 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/824719dbb828d47bd58eef90d4ef2395931b92656671e29b28238b1d985086dd) · 固定材料版本 `digest-material-824719dbb828d47bd58eef90d4ef2395931b92656671e29b28238b1d985086dd@1` · [一手原站](https://www.ieee-ras.org/publications/t-rl/information-for-authors/)
 
-- ==IEEE T-RL 投稿规范是什么（定义）==：《IEEE Transactions on Robot Learning (T-RL) - Information for Authors》是 IEEE 旗下聚焦机器人与自动化系统物理约束及 AI 驱动方法交叉方向的旗舰期刊（Transactions）官方投稿与审稿规则，旨在规范 AI 论文量产背景下的真机物理验证标准、双盲评审纪律及顶会联动秩序。
-- 背景与归属：场景与利益披露：本文件为 IEEE Robotics and Automation Society（IEEE RAS / IEEE-RAS）出版管理委员会（Publication Activities Board）发布的一手制度规则文本（2026-03-05 收录版，Role=Data，非商业公司路演）。
-- 实证与边界：规则将真实硬件实验验证列为仿真评测之外的常态硬性预期，录用常规论文可在 270 天内择一申请在 ICRA、IROS、CASE 或 CoRL 专属环节宣讲；同时自 2025 年 1 月起全面执行双盲匿名评审并取消演化论文（evolved papers）类别，绑定作者审稿互惠义务且限制正文篇幅为 12 页双栏，但具体录用率与各年度特刊执行尺度仍受编委会三方会签及独立审稿意见约束。
+## 观点
+- 观点：IEEE Transactions on Robot Learning（T-RL）通过双盲评审、270 天旗舰会议转投通道与混合开放获取机制，打通机器人学习长文向顶会展示的投稿链路。
+- 定义：IEEE Robotics and Automation Society（IEEE-RAS）旗下机器人学习期刊投稿与审稿操作规范，涵盖收稿边界、匿名规则、会议宣讲与出版费用。
+- 背景与归属：IEEE-RAS 官方发布，场景与利益：用于规范 T-RL 投稿者、审稿人及编辑部的出版合规模板与收费标准。
 
-### 一、期刊定位、真机门槛与「期刊→四大顶会」转投机制
+## 期刊定位与双盲审稿机制
+- 收稿范畴：T-RL 聚焦面向机器人与自动化系统的 AI 方法，重点解决数据稀缺、泛化能力受限、学习时间尺度慢及物理部署鲁棒性低等挑战，同时纳入安全可靠控制、人机协作行为预测及可解释 AI 决策。论文需具备理论或工程实证价值，应用类研究除仿真外通常需提供真实硬件实验验证。
+- 双盲与审稿义务：T-RL 采用双盲同行评审（至少 2 名独立审稿人），初审 PDF 严禁出现作者姓名与机构，引用本人既往工作须使用第三人称客观表述（如「近期研究提出」）。每篇进入完整外审的稿件由编委会争取 3 份评审意见，投稿人及其合著者需承担最多 3 篇 T-RL 稿件的同行评议义务。
+- 历史类型调整：自 2025 年 1 月起，为严格执行双盲制度，期刊取消演化论文（evolved papers）投稿类别；且严禁一稿多投至任何会议或其他出版物，违规稿件将直接退回不予送审。
 
-1. 收录范围与物理硬件导向（本工作台梳理）：T-RL（IEEE TRANSACTIONS ON ROBOT LEARNING）聚焦针对机器人与自动化系统物理约束的 Artificial Intelligence（AI-based / AI-driven）基础方法突破，重点解决已有数据稀缺（limited pre-existing data）、跨平台泛化差、学习时间尺度慢及物理部署鲁棒性低等瓶颈，并明确要求涵盖安全与可靠性保证、人机协作及可解释控制。==制度文本明确写入「除仿真评测外，预期提交真实硬件实验验证（Applications in real hardware in addition or to complement evaluation in simulation are expected）」==，将真机基准与可复现对比置为常态硬门槛。
-2. 四大会议宣讲通道与严格时间窗（本工作台核查）：T-RL Regular Papers 录用后可在 PaperCept 工作区收到邀请，于 IEEE RAS 主办或协办的 ICRA、IROS、CASE 及 CoRL（Conference on Robot Learning）专属环节（special session）宣讲，但每篇仅限择一会议且须在录用后 270 天内申请转投（不可因窗口期要求加速或延迟审稿）。官方窗口设定如下（均须早于对应 Steering Committee 会议前至少一个月关闭）：
-   - ICRA 2026：2025-04-01 至 2025-12-31
-   - IROS 2026：2025-08-01 至 2026-04-30
-   - CASE 2026：2025-08-01 至 2026-04-30
-   - CoRL2026：2026-04-16 至 2026-09-01
-3. 废除「演化论文」与双盲匿名铁律（本工作台核查）：自 2025 年 1 月起，因全面推行 Double-Anonymous Review Process，T-RL 正式取消 evolved papers 类别。论文不得处于其他会议或期刊同步在审状态（违规即退稿），且严禁出现「in our previous work」等暴露身份的引述，须改写为第三人称客观引用。同时启用审稿互惠绑定：每篇送审稿件目标配齐 3 份评审（至少 2 名独立审稿人），所有作者及共同作者投稿即默认承诺为 T-RL 承担最多 3 篇其他稿件的评审任务，且须将 PaperCept PINs 绑定至 ORCID（Contributor ID）。
+## 稿件规格、裁决周期与补充材料
+- 篇幅与前置审批：常规论文（Regular papers）与综述论文（Survey papers）上限均为 12 页（IEEEtran 双栏 10 pt 格式，含图、表、参考文献及不超过 100 词的作者简介，不接受分篇连载稿件）。综述投稿前须向主编（EiC）提交单一 PDF 提案（含选题必要性、作者资质及拟定参考文献），获高级编委会批准后方可正式投稿。
+- 裁决时限与修改规范：期刊裁决分为直接拒稿、修改重投（RR）、有条件录用（CR/CC）与录用。有条件录用常规稿件须在 60 天内完成修订（专刊稿件为 30 天），最终录用定稿须在通知后 30 天内提交（自投稿起超 180 天未完成定稿将被撤稿）。编辑部初筛（Prescreening）缺乏技术贡献的摘要拒稿须至少 3 名编辑一致同意，且在投稿后 3 周内发出。
+- 补充材料与 AI 披露：单篇补充材料上限 60 MB（含视频、数据集与代码），须附带 ASCII 文本格式的 ReadMe.txt（注明软件版本与联系人）及不超过 5 句话的 Summary.txt。若正文中包含 AI 生成的文本、图像或代码，须在致谢部分披露所用 AI 系统及具体生成范围（常规语法润色除外）。
 
-### 二、裁决机制、版式工程约束与合规边界
+## 旗舰会议转投通道（270 天窗口）
+录用后的 T-RL 常规论文可在录用起 270 天内申请在指定旗舰会议进行单次宣讲（作者在 PaperCept 后台获取邀请，且不可借会议窗口要求加速或延迟审稿）。本工作台核查：原件所列 2026 年度四大会议转投窗口存在跨期分布，其中 ICRA 2026 窗口（2025-04-01 至 2025-12-31）早于本指南归档日期（2026-03-05），实际可操作窗口集中于后续三项会议。
 
-1. 四级审稿裁决与三编辑会签制（依据 IEEE Publication Services and Products Board Operations Manual）：
-   - Editorial (Summary) Rejections：针对不完整或明显不合刊范围的初筛退稿（prescreening），若涉及「技术贡献不足（criterion 3.e）」，必须由 Editor-in-Chief（EiC）、Senior Editor（SE）与 Associate Editor（AE）三方一致同意方可在投稿后三周内签发；只要三方存在分歧即必须送外审。
-   - Revise and Resubmit（RR）与 Conditionally Accepted（CR/CC）：RR 须附带高亮修改版与不超过 10 页的逐条回复，并应避免连续两次 RR 或两次 CR/CC；CC 常规稿件修改期 60 天（Special Issue 特刊 30 天），终稿（Accepted Manuscripts）须在通知后 30 天内提交且超 180 天未达标将视同撤稿。Survey Papers 投稿前须先向 EiC 提交含作者资质与文献评述框架的独立 PDF 提案。
-2. 出版格式、CJK 字体与多媒体封装规范：
-   - 篇幅与模板：Regular 与 Survey 均限 12 页双栏 `\documentclass[journal]{IEEEtran}`（10 pt 字体，含图表、参考文献及每名作者不超过 100 词的简介；图形摘要 graphical abstract 视为正式技术内容参与评审）。支持在英文作者名旁加注 Chinese、Japanese、Korean（CJK）母语姓名，并强制提醒远东（Far East）作者在 `ras.papercept.net/journals/trl` 测试 PDF 字体嵌入（最低 PDF 1.4），防 Western 审稿端乱码。
-   - 补充材料与多媒体：上限 60 MB 压缩包，须与正文严格解耦（论文须独立可读），每份上传文件（`UploadedFile.xyz`）须配同名 `.txt` 说明，视频/数据集压缩包内必须附 ASCII 格式 `ReadMe.txt` 与不超过 5 句的 `Summary.txt`。
-   - 预印本、OA 费率与 Generative AI 披露：允许在 ArXiv 或 TechRxiv 发布 Preprints，录用后须替换为已接收版本（非 IEEE 排版终版）并加注 IEEE Xplore 与 DOI 链接；2026-01-01 起 Open Access（OA）APC 调至 USD \$2,800（IEEE Members 享 5% 折扣、IEEE Society Members 享 20% 折扣，不可叠加且不适用学生会员，另有 Lower-middle Income Country Program 减免）。AI-generated 内容必须在致谢中明确标出所用系统与对应章节（语法润色除外），并遵守 RAS Generative AI Guidelines。
+| 合作会议 | 2026 年度转投窗口 | 通道属性 |
+|---|---|---|
+| ICRA 2026 | 2025-04-01 至 2025-12-31 | IEEE-RAS 主办/合办常规宣讲 |
+| IROS 2026 | 2025-08-01 至 2026-04-30 | IEEE-RAS 主办/合办常规宣讲 |
+| CASE 2026 | 2025-08-01 至 2026-04-30 | IEEE-RAS 主办/合办常规宣讲 |
+| CoRL 2026 | 2026-04-16 至 2026-09-01 | 精选常规论文特别专场（Special Session） |
 
-### 三、原位口径核查与赛道制度对照（T-RL vs CoRL vs RSS）
-
-- ✅ 期刊—顶会联合宣讲机制的真实权重（本工作台核查）：不同于传统期刊「发完就沉底」或会议「一锤子买卖」，T-RL 把 12 页深度的期刊审稿与 CoRL2026 / ICRA / IROS / CASE 现场曝光打通（270 天窗口 + CoRL 专属席位），在 `Beyond 1M Hours` 等真机基准与长程系统论文需要详尽消融实验时，提供比 8 页顶会更充裕的论证篇幅。
-- ⚠️ 双盲与预印本扩散的实际脆弱点（本工作台推断）：尽管 T-RL 废除 evolved papers 并强制双盲，但指南同时允许 ArXiv / TechRxiv 预印本提前占位；在具身智能大模型高频刷榜周期下，顶会/头部实验室往往在投稿同期于 X 与 GitHub 公开项目主页与视频，审稿人极易通过开源视频风格或基准名称反推作者身份，「形式双盲 + 事实明牌」的张力短期难以根除。
-- ✅ 对比 CoRL 与 RSS 2027（本工作台核查）：对照本库 [BAIR at CoRL 2026 拆解](BAIR%20at%20CoRL%202026%EF%BC%9A33%20%E7%AF%87%E4%B8%BB%E4%BC%9A%E8%AE%BA%E6%96%87%E3%80%8110%20%E9%A1%B9%20Oral_Spotlight%20%E4%B8%8E%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%A5%96%E5%85%A8%E8%A7%88.md) 与同期收录的 RSS 2027 Call for Papers，T-RL 走的是「12 页期刊深审 + 270 天顶会转投宣讲」的慢变量稳态通路，而 RSS 2027 则激进转向「6 页扩展摘要 + Extension Charter 两阶段孵化」；两者共同指向同一痛点——传统单一截稿死线已难以承受 LLM 时代的投稿洪峰与真机实验验证周期。
-
-| 对比维度 | IEEE T-RL（本文） | CoRL（常规年刊会议） | RSS 2027（两阶段新规） |
-| :--- | :--- | :--- | :--- |
-| 出版载体与篇幅 | IEEE 期刊（Regular/Survey 最高 12 页双栏） | OpenReview + PMLR 会议论文集 | 两阶段（Stage 1 6 页摘要 → Stage 2 8 页正文） |
-| 审稿与匿名机制 | 强制双盲、废除 evolved papers、每投一篇绑最多 3 篇互评 | OpenReview 公开/双盲评审 | 双盲评审 + 录用后 Signed Reviews 实名公开 |
-| 顶会联动与实验门槛 | 明确要求真机或真实硬件补足仿真；录用 270 天内转投 ICRA/IROS/CASE/CoRL | 年中截稿、秋季一次性现场发布 | 签发 Extension Charter 契约，明确接纳严谨阴性结果 |
-
-### 观点
-- ==观点==：IEEE T-RL 通过「取消 evolved papers + 强制真机硬件预期 + 打通 ICRA/IROS/CASE/CoRL 270 天宣讲窗口」，正在成为机器人学习领域对抗短平快灌水的核心制度压舱石；对涉及真实物理系统标定、数据基建与长周期基准的研究，T-RL 提供的 12 页篇幅与多轮审稿修复机制优于传统 8 页会议一轮博弈。
+## 开放获取定价与预印本合规
+- 混合出版与 APC 费率：T-RL 采用混合开放获取（Hybrid OA）模式，传统订阅出版免费（超页费等常规费用除外），审稿质量与是否选择 OA 无关。自 2026 年 1 月 1 日起，OA 文章处理费（APC）标准为 \$2,800（USD），IEEE 会员享 5% 折扣，IEEE 学会会员享 20% 折扣（两项折扣不可叠加，且本科生与研究生不适用）。
+- 预印本与账号绑定：所有作者须绑定 ORCID 账号（关联 PaperCept PIN 码），PDF 最低版本要求为 1.4（需通过 PaperCept 检测工具核验中日韩字体嵌入）。作者可在个人主页或 ArXiv、TechRxiv 发布预印本，但论文录用后须替换为已接收版本（Accepted version，严禁上传 IEEE 排版后的出版终稿），并附上 IEEE 版权声明及 IEEE Xplore 链接与 DOI。
 
 ---
 

@@ -13,14 +13,15 @@
     "recommended_sources": 6,
     "open_questions": 235,
     "direct_updates": 11,
-    "total_updates": 17
+    "total_updates": 17,
+    "radar_updates": 6
   },
   "top_signals": [
     {
       "id": "d0001",
       "sector": "具身智能",
       "title": "HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)",
-      "source": "Horizon Robotics",
+      "source": "arXiv:2605.15336 · HoloMotion-1 Technical Report",
       "origin_url": "https://arxiv.org/abs/2605.15336",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md",
       "has_blog": true,
@@ -28,7 +29,9 @@
       "takeaway": "HoloMotion-1 证明了在人形机器人全身运动控制（WBMT）中，「野外单目视频 3D 重建 + 物理仿真强化学习过滤 + Sparse MoE 时序策略」是突破光学 MoCap 数据枯竭瓶颈的高性价比路径；其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件。但该模型目前解决的是「自由空间全身姿态模仿（Motion Imitation）」…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa",
+      "blog_file": "HoloMotion-1 Technical Report_ Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (ar.md"
     },
     {
       "id": "d0002",
@@ -42,27 +45,31 @@
       "takeaway": "Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.95,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "57ac0242d83bff68ca3735fae715f2b8c645bab64204ce32a7c52fb20d2a5b0a",
+      "blog_file": "Matrix Multiplication on Blackwell & Structured Mojo GPU Kernels_ Surpassing cuBLAS via TMA, TMEM and 2xSM MMA.md"
     },
     {
       "id": "d0003",
       "sector": "具身智能",
       "title": "GR00T N1 & N1.5: An Open Foundation Model for Generalist Humanoid Robots (arXiv:2503.14734)",
-      "source": "NVIDIA GEAR Lab",
+      "source": "arXiv:2503.14734 · GR00T N1 & N1.5",
       "origin_url": "https://arxiv.org/abs/2503.14734",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%20N1%20%26%20N1.5_%20An%20Open%20Foundation%20Model%20for%20Generalist%20Humanoid%20Robots%20%28arXiv_2503.14734%29.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线。其真正护城河并非模型结构本身…",
+      "takeaway": "GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "c9a0741e776758e779354cc88a1fd8559e8046bff55f8b58cd12e7937629373e",
+      "blog_file": "GR00T N1 & N1.5_ An Open Foundation Model for Generalist Humanoid Robots (arXiv_2503.14734).md"
     },
     {
       "id": "d0004",
       "sector": "具身智能",
       "title": "ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv:2502.13142)",
-      "source": "Trevor Darrell",
+      "source": "arXiv:2502.13142 · ARM4R",
       "origin_url": "https://arxiv.org/abs/2502.13142",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=ARM4R_%20Pre-training%20Auto-regressive%20Robotic%20Models%20with%204D%20Representations%20%28arXiv_2502.13142%29.md",
       "has_blog": true,
@@ -70,27 +77,31 @@
       "takeaway": "ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens 视频预训练即将真机数据效率提升 3.2 倍、在 Kinova Gen3 真机上以 83.1% 成功率大幅击败 OpenVLA（37.2%）与 2D 轨迹基线（58.6%）。它证明了在具身预训练中…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "a7a8db26ba80e8694422edea9a914657a614686601c9f65e22e71451af5c67cd",
+      "blog_file": "ARM4R_ Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv_2502.13142).md"
     },
     {
       "id": "d0005",
       "sector": "AI产业与商业",
       "title": "Airship AI Q3 2026 Form 10-Q & $29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record $30.6M",
-      "source": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
-      "origin_url": "https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results",
+      "source": "Airship AI Holdings, Inc. (NASDAQ: AISP · Q3 10-Q & DHS Award)",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm",
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC 上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog 的高兑现率…",
+      "takeaway": "Airship AI (NASDAQ: AISP) 披露 2026Q3 财报与 SEC Form 10-Q：Q3 单季营收同比增长 429% 至 $6.23M（前三季度累计 $16.71M），毛利率提升至 56.2%，季末现金 $12.74M…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.77,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "03e2d4b2cccd967fa7b18b09b229f8c5604f8fd29296155343aaca80df8aa522",
+      "blog_file": "Airship AI Q3 2026 Form 10-Q & $29.0M DHS Firm-Fixed-Price Award_ Validated Backlog Reaches Record $30.6M.md"
     },
     {
       "id": "d0006",
       "sector": "具身智能",
       "title": "π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)",
-      "source": "Physical Intelligence",
+      "source": "arXiv:2504.16054 · π0.5 (pi0.5)",
       "origin_url": "https://arxiv.org/abs/2504.16054",
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md",
       "has_blog": true,
@@ -98,7 +109,9 @@
       "takeaway": "$\\pi_{0.5}$ 是具身智能 VLA 从「特定实验台复现动作」走向「开放世界未见家庭长程泛化」的分水岭之作。它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行异构协同训练，即可抹平未见家庭与训练家庭的泛化鸿沟（长程完成率 82% vs 83%）…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.74,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "05c9b3f37c5fc39fb8a42a6abcd17c019fa8786b21fe196369dec1da31ae2fc4",
+      "blog_file": "π0.5 (pi0.5)_ A Vision-Language-Action Model with Open-World Generalization (arXiv_2504.16054).md"
     }
   ],
   "pending_cards": [],
@@ -141,25 +154,25 @@
     },
     {
       "sector": "具身智能",
-      "source": "Horizon Robotics",
+      "source": "arXiv:2605.15336 · HoloMotion-1 Technical Report",
       "metric_text": "其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件",
       "url": "https://arxiv.org/abs/2605.15336"
     },
     {
       "sector": "具身智能",
-      "source": "Trevor Darrell",
+      "source": "arXiv:2502.13142 · ARM4R",
       "metric_text": "ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens…",
       "url": "https://arxiv.org/abs/2502.13142"
     },
     {
       "sector": "AI产业与商业",
-      "source": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
-      "metric_text": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC 上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog…",
-      "url": "https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results"
+      "source": "Airship AI Holdings, Inc. (NASDAQ: AISP · Q3 10-Q & DHS Award)",
+      "metric_text": "Airship AI (NASDAQ: AISP) 披露 2026Q3 财报与 SEC Form 10-Q：Q3 单季营收同比增长 429% 至 $6.23M（前三季度累计 $16.71M），毛利率提升至 56.2%，季末现金 $12.74M…",
+      "url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm"
     },
     {
       "sector": "具身智能",
-      "source": "Physical Intelligence",
+      "source": "arXiv:2504.16054 · π0.5 (pi0.5)",
       "metric_text": "它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行异构协同训练，即可抹平未…",
       "url": "https://arxiv.org/abs/2504.16054"
     }
@@ -185,7 +198,7 @@
         "id": "d0001",
         "sector": "具身智能",
         "title": "HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)",
-        "source": "Horizon Robotics",
+        "source": "arXiv:2605.15336 · HoloMotion-1 Technical Report",
         "origin_url": "https://arxiv.org/abs/2605.15336",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md",
         "has_blog": true,
@@ -193,27 +206,31 @@
         "takeaway": "HoloMotion-1 证明了在人形机器人全身运动控制（WBMT）中，「野外单目视频 3D 重建 + 物理仿真强化学习过滤 + Sparse MoE 时序策略」是突破光学 MoCap 数据枯竭瓶颈的高性价比路径；其 KV-Cache 增量推理机制使大容量 Transformer 策略首次在不牺牲 100Hz 高频力矩闭环响应的前提下落地 Unitree G1 端侧硬件。但该模型目前解决的是「自由空间全身姿态模仿（Motion Imitation）」…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa",
+        "blog_file": "HoloMotion-1 Technical Report_ Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (ar.md"
       },
       {
         "id": "d0003",
         "sector": "具身智能",
         "title": "GR00T N1 & N1.5: An Open Foundation Model for Generalist Humanoid Robots (arXiv:2503.14734)",
-        "source": "NVIDIA GEAR Lab",
+        "source": "arXiv:2503.14734 · GR00T N1 & N1.5",
         "origin_url": "https://arxiv.org/abs/2503.14734",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=GR00T%20N1%20%26%20N1.5_%20An%20Open%20Foundation%20Model%20for%20Generalist%20Humanoid%20Robots%20%28arXiv_2503.14734%29.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线。其真正护城河并非模型结构本身…",
+        "takeaway": "GR00T N1 & N1.5 确立了开源人形机器人 VLA 的标准工业参考架构——以轻量级 2.2B 双系统（Eagle VLM 1.34B 截取中间层特征 + Flow-Matching DiT 0.86B 4 步去噪）将单次推理延迟压进 63.9 ms，并通过 VQ-VAE 逆动力学潜动作把无标签人类视频、Cosmos 神经生成视频与 DexMimicGen 78 万条仿真轨迹拧成同一套协同预训练管线…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "c9a0741e776758e779354cc88a1fd8559e8046bff55f8b58cd12e7937629373e",
+        "blog_file": "GR00T N1 & N1.5_ An Open Foundation Model for Generalist Humanoid Robots (arXiv_2503.14734).md"
       },
       {
         "id": "d0004",
         "sector": "具身智能",
         "title": "ARM4R: Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv:2502.13142)",
-        "source": "Trevor Darrell",
+        "source": "arXiv:2502.13142 · ARM4R",
         "origin_url": "https://arxiv.org/abs/2502.13142",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=ARM4R_%20Pre-training%20Auto-regressive%20Robotic%20Models%20with%204D%20Representations%20%28arXiv_2502.13142%29.md",
         "has_blog": true,
@@ -221,13 +238,15 @@
         "takeaway": "ARM4R 为缺乏海量真机遥操作硬件的中小团队与学术实验室提供了一条经过数学与真机双重验证的突围路径——通过将第一视角人类视频升维为 4D 时空点云轨迹，利用其与机器人末端笛卡尔空间天然的 $SE(3)$ 线性同构性，仅靠公开 Epic-Kitchens 视频预训练即将真机数据效率提升 3.2 倍、在 Kinova Gen3 真机上以 83.1% 成功率大幅击败 OpenVLA（37.2%）与 2D 轨迹基线（58.6%）。它证明了在具身预训练中…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "a7a8db26ba80e8694422edea9a914657a614686601c9f65e22e71451af5c67cd",
+        "blog_file": "ARM4R_ Pre-training Auto-regressive Robotic Models with 4D Representations (arXiv_2502.13142).md"
       },
       {
         "id": "d0006",
         "sector": "具身智能",
         "title": "π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)",
-        "source": "Physical Intelligence",
+        "source": "arXiv:2504.16054 · π0.5 (pi0.5)",
         "origin_url": "https://arxiv.org/abs/2504.16054",
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md",
         "has_blog": true,
@@ -235,7 +254,9 @@
         "takeaway": "$\\pi_{0.5}$ 是具身智能 VLA 从「特定实验台复现动作」走向「开放世界未见家庭长程泛化」的分水岭之作。它在工程上回答了两个最核心的产业问题：① 数据怎么配——仅需约 400 小时（占权重 2.4%）覆盖 ~100 个真实家庭的目标移动机器人数据，配合 > 10,000 小时跨本体机械臂数据（占 97.6%）与互联网 VLM 数据进行异构协同训练，即可抹平未见家庭与训练家庭的泛化鸿沟（长程完成率 82% vs 83%）…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.74,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "05c9b3f37c5fc39fb8a42a6abcd17c019fa8786b21fe196369dec1da31ae2fc4",
+        "blog_file": "π0.5 (pi0.5)_ A Vision-Language-Action Model with Open-World Generalization (arXiv_2504.16054).md"
       }
     ],
     "AI应用与开发工具": [
@@ -358,7 +379,9 @@
         "takeaway": "Modular 在 Blackwell B200 上的矩阵乘法实践证明，随着 GPU 微架构演进至「异步 TMA + 专用张量内存 TMEM + 双 SM 协同 tcgen05 + 硬件级 CLC 调度」的深度异步状态机时代，传统 CUDA C++ 模板元编程的心智负担已逼近工程维护极限；Mojo 通过 TileIO / TilePipeline / TileOp 将硬件同步契约提升为语言级编译期结构…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.95,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "57ac0242d83bff68ca3735fae715f2b8c645bab64204ce32a7c52fb20d2a5b0a",
+        "blog_file": "Matrix Multiplication on Blackwell & Structured Mojo GPU Kernels_ Surpassing cuBLAS via TMA, TMEM and 2xSM MMA.md"
       }
     ],
     "AI产业与商业": [
@@ -366,15 +389,17 @@
         "id": "d0005",
         "sector": "AI产业与商业",
         "title": "Airship AI Q3 2026 Form 10-Q & $29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record $30.6M",
-        "source": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
-        "origin_url": "https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results",
+        "source": "Airship AI Holdings, Inc. (NASDAQ: AISP · Q3 10-Q & DHS Award)",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm",
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Airship AI (NASDAQ: AISP) 的 2026Q3 财报与 $29.0M DHS 固定总价合同构成了公司自 2023 年底 SPAC 上市以来最重要的基本面拐点——它不仅以 Q3 $6.23M 实绩验证了前期 $6.9M Backlog 的高兑现率…",
+        "takeaway": "Airship AI (NASDAQ: AISP) 披露 2026Q3 财报与 SEC Form 10-Q：Q3 单季营收同比增长 429% 至 $6.23M（前三季度累计 $16.71M），毛利率提升至 56.2%，季末现金 $12.74M…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.77,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "03e2d4b2cccd967fa7b18b09b229f8c5604f8fd29296155343aaca80df8aa522",
+        "blog_file": "Airship AI Q3 2026 Form 10-Q & $29.0M DHS Firm-Fixed-Price Award_ Validated Backlog Reaches Record $30.6M.md"
       }
     ],
     "AI医药": [

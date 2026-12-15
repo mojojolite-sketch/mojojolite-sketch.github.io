@@ -16,26 +16,26 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)
+### [a16z Podcast: How the Internet Happened (互联网如何诞生：2018 年原版对话与 2026 年重播)](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)
 
-2026-11-22 · 来源：The a16z Show (a16z Podcast) · 状态：有来源缺口
+2018-12-24 · 来源：Andreessen Horowitz (a16z) — The a16z Show · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md) · [微信原件](../../../../raw/5eda73f16b07518941b64be273b7553e036b36ae94943f5cffd984875d5ee91c) · 固定版本 `digest-material-5eda73f16b07518941b64be273b7553e036b36ae94943f5cffd984875d5ee91c@1`
 
-> Why do technologies that look like bad ideas in one era become enormous companies in the next?
+> Why do technologies that look like bad ideas in one era become enormous companies in the next? Originally recorded in 2018, Brian McCullough and Chris Dixon trace the companies, failures, and accidents that built the modern internet.
 
 > They revisit the battle between the open web and more centralized visions of the “information superhighway,” why eBay helped establish trust between strangers online, what Napster understood about digital media, and how Google found a business model for search.
 
 关联一手材料：
 
 - Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)（The a16z Show (a16z Podcast)）· [原站](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) · [本地原件](../../../../raw/5eda73f16b07518941b64be273b7553e036b36ae94943f5cffd984875d5ee91c) · 版本 `digest-material-5eda73f16b07518941b64be273b7553e036b36ae94943f5cffd984875d5ee91c@1`
-  > Why do technologies that look like bad ideas in one era become enormous companies in the next? — 原文提取
+  > Why do technologies that look like bad ideas in one era become enormous companies in the next? Originally recorded in 2018, Brian McCullough and Chris Dixon trace the companies, failures, and accidents that built the modern internet. — 原文提取
 
 
 ## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：Simplecast 2026-11-22 REPLAY 页面（47m54s 音频，Hosted by Simplecast / AdsWizz）与 a16z.com 2018-12-24 首播原页（46m16s 音频）均仅公开节目摘要与音频流，未发布官方英文逐字稿；文中细节经第三方英文索引选段（OnTape）与中文机器转写笔记（Aftercasting，存在个别 ASR 年份/单位误差）交叉提取，节目口述提及但未附原始引文表的 Google 搜索框实验对照数据及 1999 年唱片业/宠物电商分项统计尚无法直接核验原文出处。 [线索](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt)（关联：[《Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)）
+- `unavailable`：a16z 官网与 Simplecast 仅提供该期播客音频流与简短节目介绍，未公开官方完整文字逐字稿；正文中涉及的详细历史案例与论点已通过 2019 年与 2026 年公开节目纪要及原书内容交叉核实。 [线索](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/)（关联：[《a16z Podcast: How the Internet Happened (互联网如何诞生：2018 年原版对话与 2026 年重播)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)）
 
-- [《Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)：已查重确认 work/views/AI产业与商业/blogs/ 仅存本条目既有日推占位稿；穿透核验 Simplecast 2026-11-22 REPLAY（Ep 1267，47m54s）、2022-03-10 重播（Ep 649，47m01s）及 a16z.com 2018-12-24 原期首播页（Ep 421，46m16s）。因 Simplecast 与 a16z 官网均未附官方英文逐字稿，gaps 如实保留 unavailable；另结合第三方英文索引选段（OnTape）与中文机器转写笔记（Aftercasting，标明非官方且存在 ASR 偏差）提取全部机制与时间线，围绕 T1–T3 锚点与库内同赛道主体完成跨周期商业控制点对照。
+- [《a16z Podcast: How the Internet Happened (互联网如何诞生：2018 年原版对话与 2026 年重播)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)：已核实上游原版为 a16z Podcast 于 2018-12-24 首播的第 421 期节目（00:46:16），2022-03-10 重播（第 649 期，00:47:01），2026-11-22 于 Simplecast 重播（第 1267 期，00:47:54）。官方页面仅提供节目简介与音频流，未附公开逐字稿；已通过 2019 与 2026 年公开节目纪要及原书《How the Internet Happened》核实对谈要点，并补全 Chris Dixon、Brian McCullough、eBay 与 NeXT 的实体档案。

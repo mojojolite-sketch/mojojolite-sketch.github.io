@@ -1,14 +1,15 @@
 ---
-title: "斯坦福 CS146S：现代软件开发者 / The Modern Software Developer"
+title: "Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）"
 type: blog_digest
 sector: "AI应用与开发工具"
-source: "Stanford CS146S (themodernsoftware.dev)"
-published_at: "2026-11-15"
+source: "Stanford University (CS146S)"
+published_at: "2026-09-22"
 raw_sha256: "0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2"
 material_version: "digest-material-0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2@1"
 origin_url: "https://themodernsoftware.dev/"
 trigger_source: "Robotics_Notebooks (ImChong)"
 trigger_url: "https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-cs146s-modern-software-developer"
+trigger_title: "斯坦福 CS146S：现代软件开发者 / The Modern Software Developer"
 user_comments: "这篇很不错"
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
@@ -16,13 +17,13 @@ topic_confidence: 0.9221
 doc_kind: "research"
 research_lens: "tech_arch"
 origin_domain: "other"
-stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "Stanford CS146S Agentic Review (L11)", "entity": "Stanford University", "mechanism": "按安全、架构、质量与性能风险分层部署专门审查器并汇总判定，强制调取完整上下文在可执行环境校验而非仅看Diff，结合历史缺陷PR与回滚记录建评测基线", "metric_or_tradeoff": "仅在公开讲义L11（16页）提出架构规范，Week 6至10对应CI与SAST作业源码未公开验证", "source_url": "https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-cs146s-modern-software-developer"}, {"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineage", "system": "CS146S AGENTS.md & Hooks Guardrails", "entity": "Stanford University", "mechanism": "以低于300行的可执行AGENTS.md/CLAUDE.md固化仓库地图与build/test/lint命令，配合PreToolUse、PostToolUse与PreCompact Hooks将仓库规范转化为确定性脚本拦截", "metric_or_tradeoff": "解决单仓Agent可视性与拦截纪律，但无法替代千人超大单仓所需的预测性测试选择与确定性仿真测试", "source_url": "https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-cs146s-modern-software-developer"}, {"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktree", "system": "CS146S Week 5 Multi-Agent Isolation", "entity": "Stanford University", "mechanism": "在多任务后台Agent并发场景下使用Git worktree隔离代码分支目录，并以Factory Droid对8大工程维度量化评估代码库Agent-Ready成熟度", "metric_or_tradeoff": "明确指出单靠Git worktree仅隔离文件目录，无法解决数据库、端口等共享运行时状态冲突", "source_url": "https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-cs146s-modern-software-developer"}]
+stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_context", "system": "Coding Agent Harness (RePPIT & Code Mode)", "entity": "Stanford CS146S", "mechanism": "通过 RePPIT 五阶段规格流与按需 search/execute Code Mode 替代全量工具 schema 注入，并结合子智能体隔离与渐进披露控制上下文退化。", "metric_or_tradeoff": "讲义经验建议将上下文控制在 1/2 至 3/4 区间以避开 dumb zone，并引述 Code Mode 宣称可降 90% 以上 token（未见独立复现）。", "source_url": "https://themodernsoftware.dev/"}, {"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "AGENTS.md + Lifecycle Hooks + MCP Gate", "entity": "Stanford CS146S", "mechanism": "在 PreToolUse/PostToolUse/PreCompact 等生命周期挂接确定性 Hooks 拦截危险操作，配合 MCP schema 强约束、dry_run 写保护与协议级测试。", "metric_or_tradeoff": "将约束从非确定性提示词下沉至确定性门禁与仓库配置（经验建议 AGENTS.md 少于 300 行），降低上下文成本与误写风险。", "source_url": "https://github.com/mihail911/modern-software-dev-assignments"}, {"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "Risk-Tiered Agentic Code Review", "entity": "Stanford CS146S", "mechanism": "按安全、架构、质量与性能维度拆分专门审查 Agent 并汇总判定，结合可执行环境验证与历史缺陷 PR 评测，替代单一模型仅凭 diff 推断。", "metric_or_tradeoff": "分层审查与按任务路由不同推理成本模型可提升风险覆盖，但存在误报治理开销，且任意仓库上的净收益缺乏通用实验保证。", "source_url": "https://themodernsoftware.dev/"}]
 ---
 
 <a id="digest-0853edc6ca59cac0"></a>
-# 斯坦福 CS146S：现代软件开发者 / The Modern Software Developer
+# Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）
 
-2026-11-15 · Stanford CS146S (themodernsoftware.dev) · 有来源缺口
+2026-09-22 · Stanford University (CS146S) · 有来源缺口
 
 [本地原件归档](../../../raw/0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2) · 固定材料版本 `digest-material-0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2@1` · [一手原站](https://themodernsoftware.dev/) · [触发线索（Robotics\_Notebooks (ImChong)）](https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-cs146s-modern-software-developer)
 
@@ -31,67 +32,79 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 ## 针对性追查与回应
 
-- 口径与利益：触发线索为 [Robotics_Notebooks 词条](https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-cs146s-modern-software-developer) 与用户在 #386 后留下的追查批注「这篇很不错」。本篇已穿透核对 [Stanford CS146S 官方门户](https://themodernsoftware.dev/)、[Stanford Bulletin 2274401](https://bulletin.stanford.edu/courses/2274401)、主讲人 [Mihail Eric 官方作业仓库（GitHub）](https://github.com/mihail911/modern-software-dev-assignments)（README + Week 1–5 模板）及 Fall 2026 前 8 套 127 页公开讲义；课程由斯坦福讲师兼 Monaco AI 负责人 [Mihail Eric](https://www.mihaileric.com/)（[@mihail_eric](https://x.com/mihail_eric)）联合 Anthropic、Vercel、Factory、Semgrep、Graphite 嘉宾讲授，课件中「10x」「2x+」「90%+」属课程目标或引述口径而非受控实验证据，下文先拆解课程五周机制与 #386 互补架构，再呈现核查对比与可反驳条件。
+## 观点
 
-### 一、从 #386 CI/CD 验证瓶颈到 CS146S 全链路课程机制（Week 1–10 拆解）
+- 观点：斯坦福 CS146S（Fall 2026）将 AI 编程推进至可观察、可约束、可评估的 Harness 工程闭环，以实证轨迹与协议门禁替代主观评价。
+- 定义：3 学分 AI 原生软件工程课，围绕 Coding Agent、MCP、Skills 与软件工厂构建可验证工作流，公开范围含前五周作业与 8 套讲义。
+- 背景与归属：Stanford 讲师 Mihail Eric 主讲，利益披露为高校教学与开源工具实践，无商业代工绑定。
 
-用户在 #386 后回复“这篇很不错”，直指 AI 软件工程最核心的转移：当多 Agent 并发写代码使 Diff 边际成本趋近于零，#386 通过 Google TAP/Blaze、Meta Predictive Test Selection（arXiv:1810.05286）与 Buck2、Uber SubmitQueue（arXiv:1812.06200）、Antithesis 确定性仿真测试以及 arXiv:2601.15195（33,414 个 Agent PR 合入率 71.48%，失败集中于大 Diff 与 CI/CD 挂掉）和 Meta ACH（arXiv:2501.12862）证明，1:20 的 LLM 推理与 CPU 编译测试剪刀差正在压垮验证闸门。斯坦福 [CS146S](https://bulletin.stanford.edu/courses/2274401)（3 学分，先修 CS111/CS161，推荐 CS221/CS229，共 10 周 20 讲）从教学与仓库侧给出前置解法：==把 Agent 的可观测性、工具接口契约与确定性 Hooks 护栏直接建在代码仓库与工作流内部==。
+## 课程架构与 Harness 工程闭环
 
-1. 可观测 Agent Loop、RePPIT 规范与工具契约（Week 1–3 / L01–L05）：
-   - Week 1（[作业原文](https://github.com/mihail911/modern-software-dev-assignments/blob/master/week1/assignment.md)）与 L01–L02 拒绝黑盒“vibe coding”。学生在临时仓库配置 `.claude/settings.json` 中的 `ANTHROPIC_BASE_URL` 并通过 `mitmproxy` 反向代理（本机 58888 端口）截获 Claude Code 发出的真实 `POST /v1/messages` 请求，逐项剖析 `system`、`tools`（如 `Read_file`、`List_dir`、`Edit_file`）、`messages`、`<system-reminder>` 与错误恢复序列，强制要求 `week1/writeup.md` 严格隔离 `[OBSERVED]` 与 `[INFERRED]`；L02 拆解完整 Agent Harness（system prompt、配置文件、tool list、plan mode、subagents、skills、hooks、compaction），L03 提出 RePPIT（Research → Propose → Plan → Implement → Test）并与 Superpowers、OpenSpec 对照，警示上下文逼近上限时的 “dumb zone”（经验建议控制在 1/2–3/4 区间）。
-   - Week 2（[作业原文](https://github.com/mihail911/modern-software-dev-assignments/blob/master/week2/assignment.md)）与 Week 3（[作业原文](https://github.com/mihail911/modern-software-dev-assignments/blob/master/week3/assignment.md)）聚焦协议与分支决策封装：Week 2 要求用 `FastMCP` 为真实 OAuth 2.0 API（如 GitHub、Linear、Notion、Slack）设计至少 3 个可组合工具与 1 个写工具（含授权码交换、静默刷新、最小 scopes、`Literal` schema 硬约束、结构化错误区分可否重试、`readOnlyHint` 与写操作 `dry_run` 刹车），强制通过 MCP 协议层（Host → MCP Client → MCP Server → Tool，`tools/list`，`stdio` 与 Streamable HTTP）测试；L04 对照按任务结果封装工具与按需 `search`/`execute` 的 Code Mode（明确指出课件提及的“90%+ token reduction”属外部引述论断）；Week 3/L05 用 `SKILL.md` 做渐进披露，须实测 3 条命中提示、1 条近似不触发（near-miss）边界与 1 次端到端执行。
-2. 仓库护栏、沙盒隔离与 CI/CD 分层审查（Week 4–9 / L07–L15）：
-   - Week 4（[作业原文](https://github.com/mihail911/modern-software-dev-assignments/blob/master/week4/assignment.md)）与 L07 构建可执行上下文与 Hooks 门禁：为陌生 OSS 仓库（如 `htmx`、`dayjs`、`yt-dlp`、`vue`、`react`）编写可执行 `AGENTS.md` / `CLAUDE.md`（经验建议小于 300 行，记录仓库地图与精确 `build`/`test`/`lint` 命令并实跑两项任务验证），并以 Hooks（`PreToolUse`、`PostToolUse`、`UserPromptSubmit`、`PreCompact`）将规范转化为确定性脚本拦截。
-   - Week 5（[作业原文](https://github.com/mihail911/modern-software-dev-assignments/blob/master/week5/assignment.md)）与 L09 量化 Agent-Ready 与多任务隔离：使用 Factory Droid `/readiness-report` 对 3 个异构代码库评估 8 大维度（Style & Validation、Build System、Testing、Documentation、Dev Environment、Code Quality、Observability、Security & Governance），明确单靠 Git worktree 仅能隔离代码目录，并发后台 Agent 仍须解决数据库、端口等共享状态冲突。
-   - Week 6–9 延伸至软件工厂闭环：L11（10/27，16 页）系统提出==按风险分层的多智能体代码审查==（安全、架构、质量、性能专门审查器再汇总判定），强调审查器必须调取完整上下文并在可执行环境校验而非仅看 Diff 猜测，同时以历史缺陷 PR 与回滚记录建评测基线；官网大纲第 6–10 周进一步覆盖 SAST/SCA 误报治理、Slack/Linear/GitHub 异步 issue-to-PR 后台 Agent、权限受控 MCP Portal 与 LLM Gateways。
-- ✅ 本工作台推断：CS146S 与 #386 构成明显的上下游互补。CS146S 解决单个代码仓和开发工作流层面“Agent 能否看得清、调得准、被拦住”的纪律问题——与 [Cursor pstack `/poteto-mode`](%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md) 倡导“先把人工纠偏写进类型/Lint/CI 规则，再并发扩 PR”及 Vercel 从框架转向端到端集成校验高度一致；但在 #386 探讨的数千人超大单仓层面，仅靠单仓 `AGENTS.md` 与轻量 Hooks 仍不足以替代预测性测试选择（PTS）、投机合并队列和确定性仿真测试（DST）。
+CS146S（The Modern Software Developer）由 Stanford University 开设，共 10 周 20 讲（L01–L20），要求具备 CS111/CS161 编程基础（推荐 CS221/CS229），交付涵盖每周动手作业、开源贡献与期末项目。从已核读的 8 套 127 页官方 HTML 讲义（L01–L05、L07、L09、L11）看，课程以可迁移工程原则串联完整 Agent Loop 与 Harness 体系：
 
-### 二、一手核查对照与行业工具链关联（✅ / ⚠️ / ❌）
+- L01–L02（模型与 Harness 分层）：最小 Coding Agent 在客户端执行外部工具（如 Read_file、List_dir、Edit_file）并将真实结果回传上下文；完整 Harness 统筹 system prompt、配置文件、tool list、plan mode、Hooks、Subagents 与上下文 compaction，强调用更少且更强的工具降低上下文负担。
+- L03（RePPIT 规格工程）：提出 Research、Propose、Plan、Implement、Test 五阶段流程，要求提交规格前人工审阅并留存决策记录，同时对照 Superpowers 与 OpenSpec 强调规格归档；课件将上下文逼近上限导致的理解退化称为 dumb zone，给出 1/2–3/4 占用区间的教学经验。
+- L04–L05（MCP 协议与 Agent Skills）：以 M×N 集成难题切入 MCP（Host → Client → Server → Tool，支持 stdio 与 Streamable HTTP，通过 tools/list 暴露 JSON schema），倡导围绕任务结果设计工具，并在海量工具场景下采用按需 Search 与 Execute 的 Code Mode；Agent Skills 聚焦单一职责与 progressive disclosure，通过 SKILL.md 将反复纠正的决策逻辑沉淀为可复用能力包，区别于普通 API 或脚本别名。
+- L07、L09 与 L11（仓库就绪度与审查闭环）：AGENTS.md / CLAUDE.md 需提供真实目录地图、构建测试命令与禁改边界（教学建议少于 300 行）；Hooks 在 PreToolUse、PostToolUse、UserPromptSubmit、PreCompact 等节点执行确定性拦截；后台并发 Agent 依赖可复现构建与环境隔离（Git worktree 隔离目录但数据库与端口仍存冲突）；Agentic Code Review 按安全、架构、质量与性能拆分多维审查器，结合可执行验证与历史缺陷 PR 评测。
 
-| 核查维度 | Robotics_Notebooks 笔记（Trigger） | Stanford CS146S 官方一手信息 | 本工作台核查与差异结论 |
-| :--- | :--- | :--- | :--- |
-| 课程身份与师资 | 标注 Stanford 2026 秋、引用 Bulletin 2274401 | [themodernsoftware.dev](https://themodernsoftware.dev/) 与 [Bulletin 2274401](https://bulletin.stanford.edu/courses/2274401)，3 学分，主讲 [Mihail Eric](https://www.mihaileric.com/)（Monaco AI / 前 Storia AI 与 Amazon Alexa AI），合作授课 V. Daita、T. Hua | ✅ 核查：课程身份、3 学分与先修要求完全一致；笔记未展开 Mihail Eric 业界履历与完整嘉宾谱系 |
-| 工具栈与年度演进 | 仅基于 Fall 2026，提示不混入 2025 版讲义 | Bulletin 仍列 Cursor、Warp、Coderabbit、Qodo；[mihail911 作业仓](https://github.com/mihail911/modern-software-dev-assignments)（Python 3.12、Conda、Poetry、`poetry install --no-interaction`）实操 Claude Code、FastMCP、Factory Droid | ⚠️ 口径：官方简介与 Fall 2026 作业工具栈存在跨学年演进，以 GitHub 仓库及当期讲义为准 |
-| 公开讲义与作业覆盖 | 逐页核读 8 套 127 页（L01–L05、L07、L09、L11）及 Week 1–5 作业 | 2026 秋共 20 讲（11-12 前 15 讲，L16–L20 排至 12-03）；GitHub 顶层仅含 week1–week5 `assignment.md` 与 `writeup.md` | ✅ 核查：8 套页数（15+17+18+17+15+14+15+16=127 页）与公开作业目录完全吻合，未夸大覆盖率 |
-| 后半程 CI/安全/嘉宾 | 仅列出 L06 PDF 缺失、L08/L10/L12/L14 嘉宾及 L13/L15 未得全文 | 核实 Week 6–10 覆盖 SAST、PR 审查、后台 Agent、MCP Portal；嘉宾含 Boris Cherney（Anthropic Claude Code）、Gaspar Garcia（Vercel AI 研究负责人）、Lee Robinson（[L06 录像](https://www.youtube.com/watch?v=L1OBRtfPS34)）、Martin Casado（a16z）及 Semgrep/Graphite/Cognition/Warp | ❌ 复核：Week 6–10 作业评分标准与 L06 PDF/L08/L10/L12–L20 文本未公开，后半程 CI 实操缺乏公开源码验证 |
+## Week 1–5 实操体系与验收标准
 
-### 观点
-- ==观点==：==CS146S 的核心价值不在于教授特定 AI 编码工具，而在于将“RePPIT 规格留痕 + FastMCP 工具契约 + Hooks 确定性门禁 + 分层 Agentic Code Review + Git worktree/沙盒隔离”确立为 Agent 时代 CI/CD 之前的仓库必修基建；但其公开作业仍止步于 Week 5，尚未涵盖 #386 所揭示的大仓预测性测试选择与确定性仿真层。==
+教师公开作业仓库采用 Python 3.12、Conda 与 Poetry（根目录执行 poetry install --no-interaction，预置 FastAPI、SQLite、pytest、ruff、black 等依赖），但仅公开作业说明与 writeup.md 模板，未附完整参考实现。前五周实操按「观测 → 封装 → 沉淀 → 配置 → 评测」逐层递进，满分均按 100 分制量化验收：
+
+| 周次 | 实践任务与工具链 | 关键工程约束与验收依据 |
+|---|---|---|
+| Week 1 | mitmproxy 反向代理（127.0.0.1:58888）截获 Claude Code POST /v1/messages | 多文件改动、至少一次错误恢复与显式计划；启用 ENABLE_TOOL_SEARCH；逐条标注 [OBSERVED] 或 [INFERRED]，拆解 <system-reminder> 与工具清单，严格脱敏密钥 |
+| Week 2 | FastMCP 封装真实 OAuth 2.0 第三方 API（GitHub、Google、Linear、Slack 等） | 至少 3 个可组合工具加 1 个写工具；枚举约束写入 schema，输出裁剪、结构化可重试/不可重试错误；写工具配 readOnlyHint 与 dry_run 或预览确认；完整授权码缓存与静默刷新，至少 1 项 MCP 协议级测试 |
+| Week 3 | 为陌生 OSS 仓库（htmx、dayjs、pixijs、yt-dlp 等）编写 SKILL.md | 具备真实决策分支并先手动跑通；描述需精准触发，正文精简并外置参考文件；提交 3 条应触发与 1 条近似不触发的对照测试及端到端运行记录 |
+| Week 4 | 为非本人编写的开源仓库撰写 AGENTS.md 或 CLAUDE.md | 覆盖项目定位、目录入口、精确可复制的 build/test/lint 命令、代码约定与防误改护栏；以 2 项真实小任务验证遵循度并给出 1 项修订 |
+| Week 5 | 使用 Factory Droid CLI（Command-Line Interface）执行 /readiness-report | 跨语言/规模/维护模式的 3 个开源仓库对比 8 大维度（Style & Validation、Build System、Testing、Documentation、Dev Environment、Code Quality、Observability、Security & Governance）60+ 项指标与 5 级成熟度，给出高杠杆低成本修复项与框架局限 |
+
+## 嘉宾生态、范式演进与横向参照
+
+课程后半程（Week 6–10）延伸至安全分诊、后台异步 Agent 集群（Slack/Linear/GitHub issue 到 PR 触发）、部署后 MCP 门户与 LLM 网关治理，以及面向团队协作的 Software Factory。行业嘉宾覆盖 Claude Code 作者 Boris Cherney（Anthropic）、Vercel AI 研究负责人 Gaspar Garcia、Lee Robinson（L06）、a16z 合伙人 Martin Casado，以及 Cognition、Warp、Semgrep 与 Graphite 的一线工程师。
+
+本工作台核查显示，课程自身在一年内经历了显著的工具栈迁移：Stanford Bulletin 课程目录仍沿用 Cursor、Warp、Coderabbit、Qodo 等工具表述，而 Fall 2026 真实作业仓库已全面转向 CLI Coding Agent（Claude Code）、FastMCP 协议栈、Agent Skills 标准与 Factory Droid 自动化审计。与哈佛 CS2680（偏重 LLM Serving 与底层系统优化）相比，CS146S 聚焦应用侧软件生命周期的可验证契约建设；其 Week 3–4 的 AGENTS.md 与 SKILL.md 方法亦具备向 ROS 2 等复杂工程仓库迁移的实操参考价值（属工程应用推演，无官方机器人实验背书）。
+
+## 交叉核查与口径边界
+
+| 核查项 | 原文口径 | 一手实证/边界 |
+|---|---|---|
+| 资料覆盖边界 | 涵盖 Fall 2026 完整 10 周课纲与作业 | 本工作台核查：仅 8 套/127 页讲义与 Week 1–5 模板公开，L06 PDF、L08/L10/L12–L20 及 Week 6–10 作业未公开全文 |
+| 效率量化宣称 | 课件提及 10x 目标、90+% token 降幅与 2x+ 效率 | 本工作台核查：均属讲师观点、引述宣称或行业趋势叙述，课程未提供独立对照实验复现数据 |
+| 工具栈版本漂移 | Bulletin 列出 Cursor/Warp/Coderabbit/Qodo | 本工作台核查：Fall 2026 公开作业实际采用 Claude Code、FastMCP 与 Factory Droid，以官网与仓库为准 |
+| 上下文经验阈值 | L03 提出 1/2–3/4 区间，L07 建议 300 行以内 | 本工作台推断：属工程写作与防退化经验法则，无平台统一硬性上限；Week 5 三仓库样本亦不可直接外推全行业 |
 
 ---
 
 ## 原文摘录与一手信源存证
 
-> ## 一句话定义 \*\*CS146S: The Modern Software Developer\*\* 是 Stanford University 的 AI 原生软件工程课程；2026 秋季版本以 coding agent、MCP、Agent Skills、规范驱动开发和软件工厂为主线，让开发者在真实仓库上练习\*\*可观察、可约束、可评估\*\*的人机协作，而不只是让模型生成代码。
-> — 原文摘录，文字段落 1；证据 `digest-material-0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2-excerpt-1@3`
+> 工程学习的关键变化是：以请求轨迹、可执行测试和真实任务记录替代“模型似乎做对了”的主观评价；将工具契约、仓库上下文和安全边界作为系统的一部分设计。
+> — 原文摘录，文字段落 1；证据 `digest-material-0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2-excerpt-1@4`
 
-> ### 五项关键判断 1. \*\*观测与推断分开：\*\* Week 1 要基于实际 HTTP 请求和工具调用编号，把行为结论标成 \`\[OBSERVED\]\` 或 \`\[INFERRED\]\`。 2. \*\*工具接口先于提示词：\*\* Week 2 要把参数约束写入 schema、裁剪返回值，并通过 MCP 协议测试可调用性；对不可逆写操作增加 \`dry\_run\` 或预览确认。 3. \*\*Skill 不等于脚本别名：\*\* Week 3 要包含需要判断的分支，且验证“应该触发”和“近似但不应该触发”两类输入。 4. \*\*仓库上下文必须可执行：\*\* Week 4 的 AGENTS.md / CLAUDE.md 需要真实的目录结构、构建测试命令、约定及禁改范围，而不是通用口号。 5. \*\*评估证据不能过度外推：\*\* Week 5 对三个不同仓库比较成熟度、八大维度和具体失败项，明确小样本的适用边界。
-> — 原文摘录，文字段落 2；证据 `digest-material-0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2-excerpt-2@2`
+> 官方作业仓库目前公开的是作业文本和环境依赖；Week 1–5 目录中未见完整的可运行参考 MCP 服务、Skill 或软件工厂实现。
+> — 原文摘录，文字段落 2；证据 `digest-material-0853edc6ca59cac0b31296eddd40587a0b28fe39d65ab7391b6ce3fc2b205ae2-excerpt-2@3`
 
 一手材料：
 
-- Stanford Bulletin: CS 146S The Modern Software Developer · Stanford University · [原站](https://bulletin.stanford.edu/courses/2274401) · [主体档案：Stanford CS146S](../entities/labs/Stanford%20CS146S.md) · [本地原件](../../../raw/fb1f6bbccedbc6e58d056b5d9f14c1732a47d1e89115add6a4cf0917226191eb)
-  材料版本 `digest-material-fb1f6bbccedbc6e58d056b5d9f14c1732a47d1e89115add6a4cf0917226191eb@6`；获取方式 `notebooklm_indexed_text`。
-  > ## Fall 2025 vs Fall 2026 & ExploreCourses Comparison - Stanford ExploreCourses / Bulletin summary mentions Cursor, Warp, Coderabbit, Qodo. — 原文提取
+- CS146S: The Modern Software Developer (Fall 2026) · Stanford University · [原站](https://themodernsoftware.dev/) · [主体档案：Stanford CS146S](../entities/labs/Stanford%20CS146S.md) / [主体档案：Mihail Eric](../entities/people/Mihail%20Eric.md) · [本地原件](../../../raw/548fc9b1e6b065bcbbf73f7b7cb43dcdcc191e69b42c39cb71d6f4fae3cceb83)
+  材料版本 `digest-material-548fc9b1e6b065bcbbf73f7b7cb43dcdcc191e69b42c39cb71d6f4fae3cceb83@1`；获取方式 `http_full_text`。
+  > AI coding strategies that work delivered to your inbox. — 原文提取
+  > Large language models have changed software development from a primarily manual coding process into one where developers collaborate with increasingly capable coding agents. — 原文提取
 - mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Official Assignments) · Mihail Eric / Stanford CS146S · [原站](https://github.com/mihail911/modern-software-dev-assignments) · [主体档案：Mihail Eric](../entities/people/Mihail%20Eric.md) · [本地原件](../../../raw/270265b91a21a6b1f87405c77ba7b0807914269a30956974243ed4668493b9ab)
   材料版本 `digest-material-270265b91a21a6b1f87405c77ba7b0807914269a30956974243ed4668493b9ab@1`；获取方式 `notebooklm_indexed_text`。
   > This is the home of the assignments for \[CS146S: The Modern Software Developer\](https://themodernsoftware.dev), taught at Stanford University fall 2026. — 原文提取
   > ## Repo Setup These steps work with Python 3.12. — 原文提取
-- Stanford CS146S Fall 2026 公开讲义逐页阅读记录（8 套 127 页 htmlpresent） · Stanford CS146S Slides (via Robotics\_Notebooks 索引) · [原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/sources/courses/cs146s-2026-lecture-slides-reading.md) · [主体档案：ImChong](../entities/people/ImChong.md) · [本地原件](../../../raw/91b137525fae2d8b81a01d6226b9787894940e1590a90cb516e761d0c12b7aa4)
-  材料版本 `digest-material-91b137525fae2d8b81a01d6226b9787894940e1590a90cb516e761d0c12b7aa4@1`；获取方式 `notebooklm_indexed_text`。
-  > \> 阅读日期：2026-11-12；仅针对\*\*2026 秋季版\*\*。这是教师原始课件的阅读笔记，不将社区转述、2025 年旧版幻灯片或未取得的课堂实录混写成当期一手资料。 — 原文提取
-  > - \*\*主来源：\*\* \<https://themodernsoftware.dev/\>（Fall 2026，Syllabus） - \*\*核对范围：\*\* 已从官方课程页面关联的 Google Slides 原始链接，通过 Google 提供的 \`/htmlpresent\` 只读视图，逐页读取第 1、2、3、4、5、7、9、11 讲，共 \*\*8 套、127 页\*\*的公开文本、页标题和可见图表标签；各讲日期、页数和链接见下表。 — 原文提取
-- Stanford CS146S 课程与前五周作业一手核读（Robotics\_Notebooks 补全对照） · Robotics\_Notebooks (ImChong) · [原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/sources/courses/cs146s-modern-software-developer.md) · [主体档案：ImChong](../entities/people/ImChong.md) · [本地原件](../../../raw/0c1cd5265310614f86547f3d7d20f076607dc04589ac9afb80cc5676effe1368)
-  材料版本 `digest-material-0c1cd5265310614f86547f3d7d20f076607dc04589ac9afb80cc5676effe1368@1`；获取方式 `notebooklm_indexed_text`。
-  > \> 核查日期：2026-11-12。对应 \[Wiki 实体页\](https://github.com/ImChong/Robotics\_Notebooks/blob/main/wiki/entities/cs146s-modern-software-developer.md)。 — 原文提取
-  > 官网 2026 秋季版将课程定位为 AI-native software development：MCP、agent skills、spec-driven development、loop engineering、software factory，以及面向 coding agent 的上下文、能力组织和可验证的迭代工作流。 — 原文提取
+- Stanford Bulletin: CS 146S The Modern Software Developer · Stanford University · [原站](https://bulletin.stanford.edu/courses/2274401) · [主体档案：Stanford Bulletin](../entities/labs/Stanford%20Bulletin.md) / [主体档案：Stanford CS146S](../entities/labs/Stanford%20CS146S.md) · [本地原件](../../../raw/fb1f6bbccedbc6e58d056b5d9f14c1732a47d1e89115add6a4cf0917226191eb)
+  材料版本 `digest-material-fb1f6bbccedbc6e58d056b5d9f14c1732a47d1e89115add6a4cf0917226191eb@6`；获取方式 `notebooklm_indexed_text`。
+  > ## Fall 2025 vs Fall 2026 & ExploreCourses Comparison - Stanford ExploreCourses / Bulletin summary mentions Cursor, Warp, Coderabbit, Qodo. — 原文提取
 
-归属与范围：由 Robotics\_Notebooks 词条触发，穿透核验 Stanford CS146S 官方门户（themodernsoftware.dev）、Stanford Bulletin 2274401、主讲人 Mihail Eric 官方主页/X 及官方 GitHub 作业仓库（README + week1–5/assignment.md），对照 Fall 2026 前 8 套 127 页公开讲义并补充第 4 个一手条目（cs146s-modern-software-developer.md）的 GitHub publisher\_accounts 及 Mihail Eric、Stanford University、Boris Cherney、Gaspar Garcia、Martin Casado 等本体关系边；同时重排正文为机制与 Week 1–5 架构先行，显式标注 Week 6–10 及未公开讲次缺口。
+归属与范围：已穿透并核验 Stanford CS146S Fall 2026 官方课程主页、Stanford Bulletin 课程条目（CS 146S，3 units）、教师维护的官方作业仓库（README、pyproject.toml 及 Week 1-5 assignment.md 与 writeup.md 模板），以及 8 套可公开读取的 Google Slides htmlpresent 原始讲义（L01-L05、L07、L09、L11，共 127 页）。未公开的 L06 PDF 全文、L08/L10/L12-L20 讲义与 Week 6-10 作业已如实记入 gaps。
 
 来源缺口：
 
-- `unavailable`：Stanford CS146S Fall 2026 L06（10-08 Lee Robinson 嘉宾讲）Google Drive PDF 仅返回预览框架，未直采全文（已有 YouTube 课堂录像 L1OBRtfPS34 验证存在）。 [线索](https://drive.google.com/file/d/1b8WiBk_lcB3ue-jZMLijSUMLj6SDiF6Z/view?usp=drive_link)
-- `not_disclosed`：官方作业仓库 mihail911/modern-software-dev-assignments 仅开放 Week 1–5 说明与模板，Week 6–10（含后半程 CI/CD 流水线、SAST 安全与异步后台 Agent）作业与评分细则未公开。 [线索](https://github.com/mihail911/modern-software-dev-assignments)
-- `not_disclosed`：Fall 2026 共 20 讲中，L08/L10/L12/L14 嘉宾讲、L13（安全）、L15（后台 Agent）及 L16–L20 讲义与校内 Canvas 录播未提供公开全文入口。 [线索](https://themodernsoftware.dev/)
+- `unavailable`：官方作业仓库目前仅公开 Week 1–5 作业说明与 writeup 模板，未公开 Week 6–10 作业、评分细则及完整可运行参考实现。 [线索](https://github.com/mihail911/modern-software-dev-assignments)
+- `unavailable`：Fall 2026 共 20 讲中仅 8 套（L01–L05、L07、L09、L11，共 127 页）可通过 htmlpresent 公开读取文本；L06 Lee Robinson PDF 讲义无法直接提取全文，L08、L10、L12–L20 讲义与完整课堂录像尚未公开。 [线索](https://themodernsoftware.dev/)
+- `not_disclosed`：课件中提及的 10x 生产力目标、L04 引述的 90+% token 降幅及 L09 展示的 2x+ 效率趋势未披露独立受控实验与复现基准。 [线索](https://themodernsoftware.dev/)
+- `unverified_claim`：实体关系入库跳过 (Stanford University --produces--\> Stanford CS146S)：谓词 'produces' 不允许 to 实体类型 'organization'（仅允许 \['product'\]）
 
 [返回赛道总览](../赛道总览.md#digest-0853edc6ca59cac0) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

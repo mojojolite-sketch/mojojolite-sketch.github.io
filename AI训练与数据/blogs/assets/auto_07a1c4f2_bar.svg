@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="960" height="418" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="418" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · AI训练与数据</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">参数量（M）</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">样本效率与跨模态对齐基准实证 · N=4</text>
+  <rect x="34" y="94" width="892" height="274" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <line x1="296.0" y1="108" x2="296.0" y2="334" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="296.0" y="352.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0M</text>
+  <line x1="369.9" y1="108" x2="369.9" y2="334" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="369.9" y="352.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">31.3M</text>
+  <line x1="444.1" y1="108" x2="444.1" y2="334" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="444.1" y="352.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">62.7M</text>
+  <line x1="518.0" y1="108" x2="518.0" y2="334" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="518.0" y="352.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">94M</text>
+  <line x1="592.0" y1="108" x2="592.0" y2="334" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="592.0" y="352.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">125.35M</text>
+  <text x="50.0" y="127.0" fill="#1F2421" font-size="12.4" font-weight="600">好视角文本 JEPA（同图不同描述配对，940M</text>
+  <text x="50.0" y="143.0" fill="#1F2421" font-size="12.4" font-weight="600">规模）</text>
+  <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="123" width="257.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="135.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">109M（1.09 亿）</text>
+  <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">好视角文本 JEPA（5000 万网络图片文本）</text>
+  <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="177" width="77.9" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="189.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">33M（3300 万）</text>
+  <line x1="50" y1="216" x2="910" y2="216" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="235.0" fill="#1F2421" font-size="12.4" font-weight="600">下一 token 预测（Next-Token Prediction</text>
+  <text x="50.0" y="251.0" fill="#1F2421" font-size="12.4" font-weight="600">）</text>
+  <rect x="296" y="231" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="231" width="257.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="243.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">109M</text>
+  <line x1="50" y1="270" x2="910" y2="270" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">坏视角文本 JEPA（单句遮盖不同片段配对）</text>
+  <rect x="296" y="285" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="285" width="257.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="297.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">109M</text>
+  <text x="34.0" y="392.0" fill="#5A554C" font-size="12.2" font-weight="400">来源：Proving and Improving the Platonic Representation Hypothesis with JE…</text>
+</svg>

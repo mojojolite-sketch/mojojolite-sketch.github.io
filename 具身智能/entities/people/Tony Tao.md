@@ -5,6 +5,7 @@
 - 主体类别：👤 个人与学者 (People)
 - 定位与说明：CMU 具身机器人研究员，共同发布 Pixel 与 Pixel-UMI 系统。
 - 关联账号与官方入口：
+  - arXiv Author Index（Tony Tao）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Tao%2C+Tony) · 登记对象 `digest-publisher-c69518282cc22f95fdfccd43`
   - 个人学术主页（Tony Tao）：[账号主页](https://tony-tao.com/) · 登记对象 `digest-publisher-5fd637b9e2c11ccb2e5c64bb` — CMU 具身机器人研究员，共同发布 Pixel 与 Pixel-UMI 系统。
 
 <!-- curated-profile:begin -->
@@ -34,6 +35,19 @@
 - Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations（CMU (Jason Jingzhou Liu, Tony Tao, Deepak Pathak, Ruslan Salakhutdinov)）· [原站](https://arxiv.org/abs/2611.03647) · [本地原件](../../../../raw/4d69cb9cdff3f2c0c103dda14de565be8b914eb974180845c32d47fc019aa636) · 版本 `digest-material-4d69cb9cdff3f2c0c103dda14de565be8b914eb974180845c32d47fc019aa636@1`
   > 2. Three Core Algorithmic Modules: - Environment-Aware Retargeting (EAR): Combines offline 3D scene geometry reconstructed from human-worn depth/camera recordings with demonstrated human head and gripper trajectories. — 原文提取
 
+### DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies
+
+2025-05-12 · 来源：arXiv:2505.07813 · DexWild · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2505.07813v2) · [本地原件](../../../../raw/2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb) · 固定版本 `digest-material-2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb@1`
+
+> 【信源巡检核心摘要】 Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges.
+
+关联一手材料：
+
+- DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies（Jason Jingzhou Liu）· [原站](https://arxiv.org/abs/2505.07813v2) · [本地原件](../../../../raw/2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb) · 版本 `digest-material-2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb@1`
+  > 【信源巡检核心摘要】 Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -43,3 +57,4 @@
 - `not_disclosed`：当前公开摘要与技术拆解未披露在线 DAgger 阶段人类实时干预步数占比与单任务平均纠偏工时，尚无法量化核算相对于纯真机遥操作的端到端采集降本倍率。 [线索](https://arxiv.org/abs/2611.03647)（关联：[《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)）
 
 - [《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)：已通过 search\_web 核验 arXiv:2611.03647《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》核心机制（EAR、延迟校准动作分配、REAM 与在线 DAgger）、5 类任务 87.0% 平均任务进度及伴随平台 Pixel（arXiv:2611.03648，\<\$15,000 轮式双臂硬件），并与库内 Ropedia Xperience 2（arXiv:2611.17060）、Maxinsights 与 UMI-Live（arXiv:2610.39385）完成四方路线横比。
+- 《DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies》：Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. While teleoperation provides high-fidelity datasets,…

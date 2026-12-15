@@ -1,16 +1,17 @@
 ---
-title: "Call for Papers · Robotics: Science and Systems (RSS 2027)"
+title: "Call for Papers · Robotics: Science and Systems (RSS 2027)（RSS 2027 征稿启事）"
 type: blog_digest
 sector: "具身智能"
-source: "RSS (Robotics Science and Systems)"
+source: "Robotics: Science and Systems (RSS)"
 published_at: "2026-11-28"
 raw_sha256: "ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef"
 material_version: "digest-material-ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef@1"
 origin_url: "https://roboticsconference.org/information/cfp/"
 trigger_source: "RSS"
 trigger_url: "https://roboticsconference.org/information/cfp/"
+trigger_title: "Call for Papers · Robotics: Science and Systems (RSS 2027)"
 user_comments: ""
-status: "processed"
+status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 topic_confidence: 0.87
 doc_kind: "paper"
@@ -19,56 +20,88 @@ origin_domain: "journal"
 ---
 
 <a id="digest-ca7210b4c51c26ed"></a>
-# Call for Papers · Robotics: Science and Systems (RSS 2027)
+# Call for Papers · Robotics: Science and Systems (RSS 2027)（RSS 2027 征稿启事）
 
-2026-11-28 · RSS (Robotics Science and Systems) · 已整理
+2026-11-28 · Robotics: Science and Systems (RSS) · 有来源缺口
 
 [本地原件归档](../../../raw/ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef) · 固定材料版本 `digest-material-ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef@1` · [一手原站](https://roboticsconference.org/information/cfp/)
 
-- ==RSS 2027 CfP是什么（定义）==：RSS 2027 官方征稿章程首次推行「两阶段导师制（Two-Stage Shepherding）」与契约式实验评审，将方法论立项与最终实验补充拆分并引入 Extension Charter，旨在应对大模型普及引发的投稿洪峰及单轮截稿下「重刷榜、轻实验设计」的行业通病。
-- 背景与归属：场景与利益披露：本文为 Robotics: Science and Systems（RSS 2027，将于 2027 年 7 月 6–11 日在希腊雅典 Athens, Greece 举办）Program Committee 与 Organizing Committee 发布的官方 Call for Papers（Role=Data）。作为与 CoRL 并列具身智能与机器人系统领域审稿门槛最高的顶会，本规则体现官方应对投稿过载与学术诚信风险的治理立场。
-- 实证与边界：制度规定 Stage 1 扩展摘要于 2026 年 12 月 4 日 AoE 截稿（限 5 页正文与 1 页参考文献），2027 年 2 月 26 日由审稿人与领域主席签发 Extension Charter 锁定补充实验契约，Stage 2 终稿于 2027 年 4 月 16 日 AoE 截稿（正文上限 8 页）；同时明确严谨证伪假设所得的阴性结果免于单纯拒稿，录用论文随文公开审稿人与领域主席署名（Signed Reviews），自动化校验发现虚假参考文献即直接桌拒（Desk Rejection）。执行边界在于盲审阶段禁止一切外部链接并原则锁定 Stage 1 作者名单，新注册无机构邮箱账号须经历最长 2 周人工审核。
+## 观点
 
-### 一、两阶段导师制（Two-Stage Shepherding Process）与时间轴拆解
+- 观点：RSS 2027 启用 Two-Stage Shepherding Process 两阶段引导评审，通过 6 页扩展摘要前置筛除与录用后公开审稿人署名，应对大语言模型普及下的投稿激增并守住单轨制学术密度。
+- 定义：本次 Call for Papers 面向 2027 年 7 月雅典第 23 届机器人顶会，将单次截稿重构为「方法论初审 + 契约化实验补全」双周期机制。
+- 背景与归属：RSS 2027 组委会官方章程；利益披露：旨在应对投稿激增并维护单轨会议审稿质量。
 
-1. 级联过滤与契约式实验设计（本工作台梳理）：RSS 2027 废除传统的「一次性交齐全部实验 + 单轮 Rebuttal」模式，改用两阶段开发周期（two-stage development cycle），将「方法论立项评审」与「终局实验验证」拆分：
-   - Stage 1（Extended Abstract，2026-12-04 11:59pm AoE 截稿）：严格限长 6 pages（最多 5 页正文 + 1 页参考文献，不收附录、网站或任何补充材料）。稿件被明确允许处于「半成品」状态——问题定义、核心假设（hypotheses）与方法论须完整成型，但允许实验或实证验证缺失或仅具初步结果；Related Work 仅需引用与中心问题直接相关的文献，不考察综述全面性。
-   - Shepherding、Metareview 与 Extension Charter（2027-02-05 至 02-26）：2027-02-05 AoE 公布 Stage 1 裁决（拒稿或进入 Rebuttal）；作者于 02-05 至 02-12 AoE 提交 Rebuttal；Reviewers 与 Area Chairs（ACs）据此在 2027-02-26 AoE 签发定稿版《Extension Charter》，逐项写明终稿必须补充的澄清、评测与方法扩展。
-   - Stage 2（Final Submissions，2027-04-16 AoE 截稿）：正文扩展至最多 8 pages（不含参考文献），2027-04-19 AoE 截止提交 Supplementary Material（`.zip` 上限 100 MB），04-30 发出录用通知，05-14 提交 Camera-ready。Program Committee 终审核心检查稿件是否严格履约 Extension Charter 并产出有科学价值的洞察。
-2. 严谨阴性结果免拒稿机制（本工作台核查）：==CfP 白纸黑字规定「不会仅因实验得出阴性结果（negative experimental results）而拒稿；只要作者提炼出有价值的科学洞察，严谨地证伪一个假设同样被视为重要科学贡献」==。在学术界长期存在选择性汇报与事后改写指标（p-hacking）的背景下，这相当于把实验评价从「结果是否漂亮」部分迁移到「验证设计是否经得起事先锁定」。
+## 两阶段引导评审与关键节点
 
-### 二、实名审稿、AI 幻觉桌拒与工程合规硬边界
+RSS 2027（于 2027 年 7 月 6 日至 11 日在希腊 Athens 举行）取消传统的单次全文截稿与常规反驳流程，改采 Two-Stage Shepherding Process。程序委员会希望借此在允许使用大语言模型（LLMs）的背景下保留人类学者的深度参与，并利用多阶段级联过滤机制消化潜在的爆发式投稿量。
 
-1. Signed Reviews（录用论文公开审稿人姓名）：所有最终被录用的论文，其 Reviewer 与 Area Chair 姓名将随论文一并公开，旨在强化评审责任感并为高质量同行评议提供学术归属激励；未录用稿件不在此列。
-2. 严格 Author Anonymity 与作者锁定（CoIs 防控）：
-   - 盲审禁用一切外部链接（含匿名化 YouTube/GitHub/机构页，仅 Camera-ready 阶段开放），禁止出现如「The University of XYZ's Robby the Robot」等可反推实验室的器材描述及图片 Logo，自引须与他引完全不可区分；允许提交此前发在 arXiv 的技术报告（且无需在盲审稿中引用），但明确警示预印本传播有去匿名化风险。
-   - Stage 1 提交的作者名单原则上锁定，以防止审稿期间人为变动 Conflicts of Interest（CoIs）；Stage 1 至 Stage 2 之间若确需增删或调整作者顺序，必须向 Program Chairs 申请批准且须与 Extension Charter 新增工作直接相关。
-3. AI 辅助规则与自动化防伪检查（Desk Rejection 红线）：允许作者与审稿人使用 LLMs（鼓励自愿披露但不强制），但对「幻觉引文/虚假参考文献（hallucinated citations or references）」实施自动化脚本校验，一旦查实立即 Desk Rejection；抄袭与学术不端由 Program Chair 按 IEEE Section 8.2.4 Allegations of Misconduct 处置。
-4. OpenReview 账号与 PDF 字体合规：所有投稿与审稿在 OpenReview 进行，无机构邮箱的新账号须经历最高长达 2 周的人工审核；LaTeX 或 Word 模板严禁微调字号、页边距与行距，禁加 Draft/页码标记，并明确要求提交前用 Acrobat Reader 的 Document Properties 核验全文仅含 Type-1 或嵌入式 True Type 字体（Embedded True Type）。
+### Stage 1（初稿与方法论审查）
 
-### 三、围绕 REPLAY 与可复现评测链路的制度意义
+- 篇幅与定位：作者须提交最多 6 页的 Extended Abstract（最多 5 页正文 + 1 页参考文献），属于半成品论文，问题定义、科学假设与研究方法必须完整清晰，实验与实证部分允许缺失或仅为初步结果。
+- 文献与附件限制：相关工作部分仅需引用与论文中心问题及创新点直接相关的文献，审稿人按直接相关性打分；超过 6 页的外部网站、附录或补充材料均不纳入评审。
 
-- ✅ 对可复现性与「先立契约再跑真机」（REPLAY / T3 独立验证）的回应（本工作台核查）：结合本库重点追踪的具身策略回放与评测可信度问题（如仿真自检误报与真实硬件长程验证难题），RSS 2027 的「6 页立项 + Extension Charter + 容忍阴性结果」本质上是一套学术界的预注册验证协议（pre-registered evaluation contract）——审稿人在不知晓最终刷榜数字前先锁死评测协议与消融矩阵，压低了「先射箭再画靶」的空间，也让实证失败的基线对比得以保留在公共文献中。
-- ⚠️ 4.5 个月长链条对系统类研究与小团队的现实摩擦（本工作台推断）：Stage 1（12-04）到 Stage 2（04-16）横跨逾四个月且仅有 2 月下旬至 4 月中旬约 7 周窗口来执行 Extension Charter；对依赖大规模真机集群或 100 MB 级日志/视频补充材料的系统工程团队，若 Charter 要求新增跨本体真机测试，7 周极易引发仓促补实验与算力资源向大实验室进一步倾斜，同时 OpenReview 2 周无机构邮箱审核对独立研究者形成实际时间壁垒。
-- ✅ Signed Reviews 对审稿保守度的潜在双刃剑（本工作台推断）：录用后公开 Reviewer 与 Chair 姓名虽能遏制敷衍评审、提升建设性意见质量，但也可能使审稿人对有争议或非共识创新架构更趋谨慎，或在拒绝高风险跨界论文时倾向依赖更安全但平庸的基线完备度评分。
+### 引导评审与契约确立（Shepherding & Metareview）
 
-### 观点
-- ==观点==：RSS 2027 引入的 Two-Stage Shepherding Process 与 Extension Charter，标志着顶会评审从「单点结果筛选」转向「两阶段实验契约与可证伪性审计」，有望显著抑制 LLM 辅助量产论文下的表面刷榜与阴性结果隐匿；但 7 周 Charter 执行窗口与 Signed Reviews 机制也将抬高无大集群支撑团队的履约摩擦。
+- 审稿人与领域主席（Area Chairs, ACs）先围绕假设与方法论打分，获邀进入下一阶段的稿件将收到一份 Metareview，列明终稿必须补充的澄清、评估与方法扩展项。
+- 作者在 2027 年 2 月 5 日至 2 月 12 日期间提交反驳意见（Rebuttal），ACs 据此在 2 月 26 日下发最终版 Extension Charter（扩展契约）。
+
+### Stage 2（终稿执行与负结果保护）
+
+- 终稿扩充至最多 8 页（不含参考文献），须补全完整的相关工作与最终实验，并于 4 月 16 日提交；补充材料（仅限 zip 格式，上限 100MB）截止日期为 4 月 19 日。
+- 程序委员会重点核查作者是否按 Extension Charter 履约并产出有效科学洞见。章程明确规定，严谨证伪假设的负向实验结果不会导致拒稿，前提是作者能从中提炼出有价值的科学结论。
+
+| 关键节点 | 截止时间（11:59pm AoE） | 阶段说明 |
+|---|---|---|
+| Stage 1 扩展摘要截稿 | 2026-12-04 | 6 页 PDF，不收补充材料 |
+| Stage 1 初审决定 | 2027-02-05 | 拒稿或邀请进入 Rebuttal |
+| Rebuttal 截稿 | 2027-02-12 | 响应 Metareview 修改建议 |
+| Stage 2 决定与契约下发 | 2027-02-26 | 拒稿或发放 Extension Charter |
+| Stage 2 终稿截稿 | 2027-04-16 | 8 页正文（不含参考文献） |
+| 补充材料截稿 | 2027-04-19 | zip 压缩包，最大 100MB |
+| 录用通知 | 2027-04-30 | 最终接收决定 |
+| 终版出版稿（Camera-ready） | 2027-05-14 | 解除匿名并可附外部链接 |
+| 会议召开 | 2027-07-06 至 2027-07-11 | 希腊 Athens 单轨制线下会议 |
+
+## 评审透明化、匿名规范与作者变更规则
+
+- 公开审稿署名（Signed Reviews）：所有获录用论文对应的审稿人与领域主席姓名将对外公开，以此强化社区联结并公开表彰高质量审稿工作。
+- 严格双盲匿名（Author Anonymity）：评审期严禁在标题、正文、致谢、资助信息或文件元数据中暴露作者及机构身份，禁止在盲审稿中放入 YouTube、GitHub 或机构主页等外部链接（即便匿名链接亦建议移除），实验配图须隐藏实验室标志，自引须以第三人称「In previous work」等与他引无差异的方式呈现。违反匿名规定将直接作桌面拒稿（desk rejection）。
+- 预印本边界：允许提交已在 arXiv 等平台发布的预印本，审稿人被要求不主动检索去匿名版本，但组委会明确提示该条款无法绝对强制执行，若作者希望严格保密身份则应避免在评审期公开或宣传预印本。
+- 作者名单锁定（Authorship Changes）：为防止利益冲突（Conflicts of Interest, CoIs）动态漂移，Stage 1 提交的作者列表原则上即视为最终名单；Stage 1 与 Stage 2 之间的增删作者或排序调整须报 Program Chairs 审批，且新增作者必须直接对应 Extension Charter 要求的新增工作。
+
+## 大模型使用边界、排版格式与学术诚信
+
+- AI 文本与引用幻觉红线：章程允许作者与审稿人使用 LLMs，鼓励但未强制要求披露使用情况。与此同时，系统将运行自动化核查，凡包含「幻觉引用（hallucinated citations）」或虚构参考文献的稿件将直接 desk-rejected，作者对抄袭、伦理与结果可复现性承担全部责任。
+- 排版与字体硬要求：须严格使用官方 LaTeX 或 Word 模板，禁止修改字号、页边距与行距，页面不得出现页码或「Draft」「To appear in」字样；主稿仅接受 PDF，且须通过 Acrobat Reader 核验仅含 Type-1 字体（Word 制稿须内嵌 True Type 字体）。
+- 投稿系统与一稿多投禁令：全程通过 OpenReview 运行，所有作者均需注册账号，使用非机构邮箱新建账号需经历最长两周的人工审核。严禁与其它有正式论文集的会议一稿多投（无正式出版论文集或仅出版摘要的研讨会，以及 arXiv 技术报告除外）；涉嫌抄袭案件依据 IEEE Section 8.2.4 Allegations of Misconduct 处理。
+
+## 交叉核查与口径边界
+
+| 核查项 | 原文口径 | 一手实证/边界 |
+|---|---|---|
+| Stage 1 投稿规模 | 预判可能面临前所未有的投稿量 | 本工作台核查：RSS 官方 Bluesky 于 2026 年 12 月披露共收到 4,190 篇扩展摘要，同比约增 4 倍 |
+| 最终录用率预期 | 强调多阶段级联过滤以维持单轨体量 | 本工作台核查：官方已预警最终录用率将跌入个位数；对照 RSS 2026（RSS XXII）共录用 210 篇论文 |
+| 当前阶段时效 | 文本归档于 11 月末，指向 12 月 4 日截稿 | 本工作台核查：Stage 1 截稿已结束，当前焦点转入 2027 年 2 月 5 日初审放榜与后续契约执行 |
 
 ---
 
 ## 原文摘录与一手信源存证
 
-> 【信源巡检核心摘要】 RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.
-> — 原文摘录，文字段落 1；证据 `digest-material-ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef-excerpt-1@1`
+> RSS 2027 (July 6-11, 2027, Athens) Call for Papers introducing a Two-Stage Shepherding Process with a Stage 1 Extended Abstract deadline of December 4, 2026.
+> — 原文摘录，文字段落 1；证据 `digest-material-ca7210b4c51c26edb708f495a41535b76e032c470e0266887e212b5869eee7ef-excerpt-1@2`
 
 一手材料：
 
-- Call for Papers · Robotics: Science and Systems (RSS 2027) · RSS (Robotics Science and Systems) · [原站](https://roboticsconference.org/information/cfp/) · [主体档案：RSS (Robotics Science and Systems)](../entities/labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) · [本地原件](../../../raw/f8aea12a9ede49287e36c3b73474e122b18521b4fc83ebe0daec78811446325e)
+- Call for Papers · Robotics: Science and Systems (RSS 2027) · RSS (Robotics Science and Systems) · [原站](https://roboticsconference.org/information/cfp/) · [主体档案：Robotics: Science and Systems (@roboticsscisys.bsky.social)](../entities/labs/Robotics_%20Science%20and%20Systems%20%28%40roboticsscisys.bsky.social%29.md) / [主体档案：RSS (Robotics Science and Systems)](../entities/labs/RSS%20%28Robotics%20Science%20and%20Systems%29.md) · [本地原件](../../../raw/f8aea12a9ede49287e36c3b73474e122b18521b4fc83ebe0daec78811446325e)
   材料版本 `digest-material-f8aea12a9ede49287e36c3b73474e122b18521b4fc83ebe0daec78811446325e@1`；获取方式 `http_full_text`。
   > welcomes Science and Systems papers that report on novel scientific and systems contributions. As always, we solicit your best work. This year, we are introducing new elements to the review and publication process. — 原文提取
   > RSS 2027 replaces the traditional single-deadline submission and rebuttal process with a two-stage development cycle to encourage engaged research shaping. — 原文提取
 
-归属与范围：已抓取 roboticsconference.org/information/cfp/ 完整一手征稿正文（11,845 字符），完整还原 RSS 2027（雅典，2027-07-06 至 07-11）两阶段导师制审稿（Stage 1 扩展摘要 2026-12-04 截稿 → Extension Charter 2027-02-26 签发 → Stage 2 终稿 2027-04-16 截稿）、Signed Reviews、阴性结果容忍、作者匿名与幻觉引用自动化桌拒等细则，并与聚焦可复现基准与独立验证（T3/T4）的研究框架完成对齐。
+归属与范围：已核验 roboticsconference.org/information/cfp/ 一手征稿全文、RSS 2027 组委会名单（General Chair Matei Ciocarlie、Program Chair Amanda Prorok）及官方 Bluesky 账号在 Stage 1 截稿后披露的 4,190 篇投稿量与个位数录用率预警。
+
+来源缺口：
+
+- `not_disclosed`：RSS 2027 尚未公布 Stage 1 扩展摘要初筛晋级比例、Stage 2 最终录用率具体数值，以及 2027 年 2 月 Rebuttal 模板细则。 [线索](https://roboticsconference.org/information/cfp/)
 
 [返回赛道总览](../赛道总览.md#digest-ca7210b4c51c26ed) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

@@ -15,14 +15,15 @@
     "casualties_30d": 1,
     "casualties_total": 7,
     "direct_updates": 10,
-    "total_updates": 18
+    "total_updates": 18,
+    "radar_updates": 8
   },
   "top_signals": [
     {
       "id": "d0176",
       "sector": "AI产业与商业",
       "title": "How to Win Deals & Grow a $250B Business | Nikesh Arora, Palo Alto Networks",
-      "source": "Founders Podcast",
+      "source": "David Senra (Founders Podcast) · Palo Alto Networks SEC Filings",
       "origin_url": "https://www.davidsenra.com/episode/nikesh-arora",
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md",
       "has_blog": true,
@@ -30,13 +31,15 @@
       "takeaway": "Nikesh Arora is the chairman and CEO of Palo Alto Networks , one of the world's largest cybersecurity companies. He spent 10 years at Google, where he ran Google Europe and later became chief business officer, as the company grew …",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3",
+      "blog_file": "How to Win Deals & Grow a $250B Business _ Nikesh Arora, Palo Alto Networks.md"
     },
     {
       "id": "d0177",
       "sector": "宏观与金融",
       "title": "Building Robinhood, Surviving GameStop & A $500 Million Phone Call | Vlad Tenev",
-      "source": "Founders Podcast",
+      "source": "David Senra (Founders Podcast) · Robinhood SEC 10-K/10-Q/424B4 · SEC & HCFS 调查报告",
       "origin_url": "https://www.davidsenra.com/episode/vlad-tenev",
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Building%20Robinhood%2C%20Surviving%20GameStop%20%26%20A%20%24500%20Million%20Phone%20Call%20_%20Vlad%20Tenev.md",
       "has_blog": true,
@@ -44,91 +47,105 @@
       "takeaway": "Vlad Tenev is the co-founder and CEO of Robinhood . He was born in Bulgaria in 1987 and moved to the US at age five, a few years before hyperinflation wiped out his grandparents' savings. His parents kept the family afloat on a gr…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb",
+      "blog_file": "Building Robinhood, Surviving GameStop & A $500 Million Phone Call _ Vlad Tenev.md"
     },
     {
       "id": "d0183",
       "sector": "AI训练与数据",
       "title": "Regularized Score Centering",
-      "source": "arXiv:2611.21791 · Regularized Score Centering",
+      "source": "UIUC & CMU · arXiv:2611.21791v1",
       "origin_url": "https://arxiv.org/abs/2611.21791v1",
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Regularized%20Score%20Centering.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "Asynchronous reinforcement learning increases training throughput, but data from stale policies and numerical mismatch between training and inference can destabilize learning. To stabilize off-policy learning, score centering (SC)…",
+      "takeaway": "RSC 把「Score Centering 消除基线偏置 + 蒙特卡洛无偏中心 + 行为策略锚定逆向 KL」拼成了一套在理论与多步交互基准上自洽的异步 RL 稳定器，但其 SWE 数据表明该正则在低离策略度场景会压抑上限，实质定位是高并发/高陈旧度 Agent 训练的稳定性保险丝而非全场景最优替换",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.9,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "c4dca0f58acb4916523dbe5f76acb74ed37d877553626cbbc8591e01377dda35",
+      "blog_file": "Regularized Score Centering.md"
     },
     {
       "id": "d0184",
       "sector": "AI训练与数据",
       "title": "Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability",
-      "source": "arXiv:2611.35912 · Did You Get the Reasoning You",
+      "source": "BUPT · arXiv:2611.35912v1",
       "origin_url": "https://arxiv.org/abs/2611.35912v1",
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "Reasoning effort is a metered service term in LLM APIs. Higher effort increases reasoning token counts and charges. When requests pass through a third-party API relay, the relay can rewrite the effort parameter and alter usage fie…",
+      "takeaway": "SWAP 是首个无需官方 API 参考、可抗延迟与 usage 字段伪造的黑盒推理力度审计框架，在非自适应中端推理模型上能以极低成本（低至 0.001–0.2 USD）有效抓出中转站降级与暗升级违规；但其合成数学探针面对选择性绕过与自适应旗舰模型存在结构性盲区",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "51f72244cc2e6b244af63b8fffb211d384acf15c2b4bb002a10b3c23ce2da979",
+      "blog_file": "Did You Get the Reasoning You Paid For_ Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeabili.md"
     },
     {
       "id": "d0180",
       "sector": "AI产业与商业",
       "title": "AI investor: “I don’t want an AI culture”",
       "source": "Sources (Alex Heath)",
-      "origin_url": "https://www.youtube.com/shorts/WJc4B5VD88Q",
+      "origin_url": "https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet",
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.59,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528",
+      "blog_file": "AI investor_ “I don’t want an AI culture”.md"
     },
     {
       "id": "d0181",
       "sector": "AI产业与商业",
       "title": "Robinhood CEO was surprised by how good the DMV is",
       "source": "Sources (Alex Heath)",
-      "origin_url": "https://www.youtube.com/shorts/2fjGSFJ60xo",
+      "origin_url": "https://sources.news/p/robinhood-ceo-ai-trading",
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show’s sponsors: Atlassian, Granola, Mercury, and Framer.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.59,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4",
+      "blog_file": "Robinhood CEO was surprised by how good the DMV is.md"
     },
     {
       "id": "d0185",
       "sector": "AI产业与商业",
       "title": "Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang",
-      "source": "Shaun Maguire",
+      "source": "The Washington Post · The Midas Project · NVIDIA SEC 8-K",
       "origin_url": "https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/",
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Washington Post report covering mid-November 2026 X activity including Shaun Maguire's post defending Nvidia CEO Jensen Huang amid executive leadership turmoil, amplified by Elon Musk.",
+      "takeaway": "本工作台推断，2026 年 11 月围绕 Jensen Huang 的危机本质上是“关键技术创始人个人风险”与“中美算力出口管制政治”的一次正面碰撞：以 Shaun Maguire 为代表的硅谷一线资本通过把 Huang 绑定为“美国 AI 领导力不可替代资产”，在舆论场上为董事会回撤辞任决定铺设了产业正当性…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.53,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db",
+      "blog_file": "Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang.md"
     },
     {
       "id": "d0182",
       "sector": "AI应用与开发工具",
       "title": "Ideogram’s Open-Weights Image Model and the Future of Design",
-      "source": "Yoko Li",
-      "origin_url": "https://podcasts.apple.com/us/podcast/ideograms-open-weights-image-model-and-the-future/id1740178076?i=1000772827282",
+      "source": "AI + a16z · Ideogram",
+      "origin_url": "https://a16z.com/podcast/ai-design-and-the-power-of-open-models/",
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "AI + a16z 播客第 1125 期，Yoko Li 与 Justine Moore 对话 Ideogram 创始人兼 CEO Mohammad Norouzi，探讨开源权重图像模型、图像内文字生成约束与设计工作流定制化前沿",
+      "takeaway": "Ideogram 4.0 验证了「小参数专用 DiT + 冻结 VLM 多层特征 + 结构化 JSON 中间层」在商业平面设计与文字渲染赛道上可正面匹敌甚至局部超越超大参数通用模型；但受制于 Gated 非商用权重协议、生产级 Magic Prompt 闭源留存以及 4.5/4.6 闭源迭代节奏，其开源动作的实质是面向开发者生态与企业私有化授权的商业漏斗，而非彻底的开源平权",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.49,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "4a936f69db25e7087dac582923b10db7c968564d6c182bdfc3e019a299b38b98",
+      "blog_file": "Ideogram’s Open-Weights Image Model and the Future of Design.md"
     }
   ],
   "pending_cards": [],
@@ -271,15 +288,17 @@
         "id": "d0182",
         "sector": "AI应用与开发工具",
         "title": "Ideogram’s Open-Weights Image Model and the Future of Design",
-        "source": "Yoko Li",
-        "origin_url": "https://podcasts.apple.com/us/podcast/ideograms-open-weights-image-model-and-the-future/id1740178076?i=1000772827282",
+        "source": "AI + a16z · Ideogram",
+        "origin_url": "https://a16z.com/podcast/ai-design-and-the-power-of-open-models/",
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Ideogram%E2%80%99s%20Open-Weights%20Image%20Model%20and%20the%20Future%20of%20Design.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "AI + a16z 播客第 1125 期，Yoko Li 与 Justine Moore 对话 Ideogram 创始人兼 CEO Mohammad Norouzi，探讨开源权重图像模型、图像内文字生成约束与设计工作流定制化前沿",
+        "takeaway": "Ideogram 4.0 验证了「小参数专用 DiT + 冻结 VLM 多层特征 + 结构化 JSON 中间层」在商业平面设计与文字渲染赛道上可正面匹敌甚至局部超越超大参数通用模型；但受制于 Gated 非商用权重协议、生产级 Magic Prompt 闭源留存以及 4.5/4.6 闭源迭代节奏，其开源动作的实质是面向开发者生态与企业私有化授权的商业漏斗，而非彻底的开源平权",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.49,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "4a936f69db25e7087dac582923b10db7c968564d6c182bdfc3e019a299b38b98",
+        "blog_file": "Ideogram’s Open-Weights Image Model and the Future of Design.md"
       }
     ],
     "AI训练与数据": [
@@ -287,29 +306,33 @@
         "id": "d0183",
         "sector": "AI训练与数据",
         "title": "Regularized Score Centering",
-        "source": "arXiv:2611.21791 · Regularized Score Centering",
+        "source": "UIUC & CMU · arXiv:2611.21791v1",
         "origin_url": "https://arxiv.org/abs/2611.21791v1",
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Regularized%20Score%20Centering.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "Asynchronous reinforcement learning increases training throughput, but data from stale policies and numerical mismatch between training and inference can destabilize learning. To stabilize off-policy learning, score centering (SC)…",
+        "takeaway": "RSC 把「Score Centering 消除基线偏置 + 蒙特卡洛无偏中心 + 行为策略锚定逆向 KL」拼成了一套在理论与多步交互基准上自洽的异步 RL 稳定器，但其 SWE 数据表明该正则在低离策略度场景会压抑上限，实质定位是高并发/高陈旧度 Agent 训练的稳定性保险丝而非全场景最优替换",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.9,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "c4dca0f58acb4916523dbe5f76acb74ed37d877553626cbbc8591e01377dda35",
+        "blog_file": "Regularized Score Centering.md"
       },
       {
         "id": "d0184",
         "sector": "AI训练与数据",
         "title": "Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability",
-        "source": "arXiv:2611.35912 · Did You Get the Reasoning You",
+        "source": "BUPT · arXiv:2611.35912v1",
         "origin_url": "https://arxiv.org/abs/2611.35912v1",
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Did%20You%20Get%20the%20Reasoning%20You%20Paid%20For_%20Reference-Free%20Effort%20Auditing%20for%20LLM%20APIs%20via%20Pairwise%20Exchangeabili.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "Reasoning effort is a metered service term in LLM APIs. Higher effort increases reasoning token counts and charges. When requests pass through a third-party API relay, the relay can rewrite the effort parameter and alter usage fie…",
+        "takeaway": "SWAP 是首个无需官方 API 参考、可抗延迟与 usage 字段伪造的黑盒推理力度审计框架，在非自适应中端推理模型上能以极低成本（低至 0.001–0.2 USD）有效抓出中转站降级与暗升级违规；但其合成数学探针面对选择性绕过与自适应旗舰模型存在结构性盲区",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "51f72244cc2e6b244af63b8fffb211d384acf15c2b4bb002a10b3c23ce2da979",
+        "blog_file": "Did You Get the Reasoning You Paid For_ Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeabili.md"
       }
     ],
     "AI产业与商业": [
@@ -332,7 +355,7 @@
         "id": "d0176",
         "sector": "AI产业与商业",
         "title": "How to Win Deals & Grow a $250B Business | Nikesh Arora, Palo Alto Networks",
-        "source": "Founders Podcast",
+        "source": "David Senra (Founders Podcast) · Palo Alto Networks SEC Filings",
         "origin_url": "https://www.davidsenra.com/episode/nikesh-arora",
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=How%20to%20Win%20Deals%20%26%20Grow%20a%20%24250B%20Business%20_%20Nikesh%20Arora%2C%20Palo%20Alto%20Networks.md",
         "has_blog": true,
@@ -340,49 +363,57 @@
         "takeaway": "Nikesh Arora is the chairman and CEO of Palo Alto Networks , one of the world's largest cybersecurity companies. He spent 10 years at Google, where he ran Google Europe and later became chief business officer, as the company grew …",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "8a6128c04128062f24bc71c622b31f0c6ab665cb61084e8026fd0bcbb6d83fa3",
+        "blog_file": "How to Win Deals & Grow a $250B Business _ Nikesh Arora, Palo Alto Networks.md"
       },
       {
         "id": "d0180",
         "sector": "AI产业与商业",
         "title": "AI investor: “I don’t want an AI culture”",
         "source": "Sources (Alex Heath)",
-        "origin_url": "https://www.youtube.com/shorts/WJc4B5VD88Q",
+        "origin_url": "https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet",
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.59,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "af14dd760f4ffa9a95b789a47e74dfa9e5bed67dfaef18952854d6ada421b528",
+        "blog_file": "AI investor_ “I don’t want an AI culture”.md"
       },
       {
         "id": "d0181",
         "sector": "AI产业与商业",
         "title": "Robinhood CEO was surprised by how good the DMV is",
         "source": "Sources (Alex Heath)",
-        "origin_url": "https://www.youtube.com/shorts/2fjGSFJ60xo",
+        "origin_url": "https://sources.news/p/robinhood-ceo-ai-trading",
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show’s sponsors: Atlassian, Granola, Mercury, and Framer.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.59,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "5fcb9d2bfa63dd0b9b4b4619e3391e836949943d44566f059e085df3a46b94e4",
+        "blog_file": "Robinhood CEO was surprised by how good the DMV is.md"
       },
       {
         "id": "d0185",
         "sector": "AI产业与商业",
         "title": "Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang",
-        "source": "Shaun Maguire",
+        "source": "The Washington Post · The Midas Project · NVIDIA SEC 8-K",
         "origin_url": "https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/",
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Washington Post report covering mid-November 2026 X activity including Shaun Maguire's post defending Nvidia CEO Jensen Huang amid executive leadership turmoil, amplified by Elon Musk.",
+        "takeaway": "本工作台推断，2026 年 11 月围绕 Jensen Huang 的危机本质上是“关键技术创始人个人风险”与“中美算力出口管制政治”的一次正面碰撞：以 Shaun Maguire 为代表的硅谷一线资本通过把 Huang 绑定为“美国 AI 领导力不可替代资产”，在舆论场上为董事会回撤辞任决定铺设了产业正当性…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.53,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "16ccabe889c6bf8220fff2c1b83bb66da5786d8616d51df721ecdfc8cbfe10db",
+        "blog_file": "Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang.md"
       }
     ],
     "宏观与金融": [
@@ -390,7 +421,7 @@
         "id": "d0177",
         "sector": "宏观与金融",
         "title": "Building Robinhood, Surviving GameStop & A $500 Million Phone Call | Vlad Tenev",
-        "source": "Founders Podcast",
+        "source": "David Senra (Founders Podcast) · Robinhood SEC 10-K/10-Q/424B4 · SEC & HCFS 调查报告",
         "origin_url": "https://www.davidsenra.com/episode/vlad-tenev",
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Building%20Robinhood%2C%20Surviving%20GameStop%20%26%20A%20%24500%20Million%20Phone%20Call%20_%20Vlad%20Tenev.md",
         "has_blog": true,
@@ -398,7 +429,9 @@
         "takeaway": "Vlad Tenev is the co-founder and CEO of Robinhood . He was born in Bulgaria in 1987 and moved to the US at age five, a few years before hyperinflation wiped out his grandparents' savings. His parents kept the family afloat on a gr…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "81a7a2f812fc62e02788dbcfc97d1cbd033867b4500207de3f59324cc0d1f5eb",
+        "blog_file": "Building Robinhood, Surviving GameStop & A $500 Million Phone Call _ Vlad Tenev.md"
       }
     ],
     "Longevity": [

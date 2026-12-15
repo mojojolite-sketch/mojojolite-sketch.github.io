@@ -31,60 +31,58 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 针对性追查与回应
 
-- ==MDP 与具身强化学习五步闭环是什么（定义）==：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 $(S, A, P, R, \gamma)$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 $1/(1-\gamma)$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
-- 背景与归属：触发素材为 ImChong 维护的开源教学笔记 Robotics_Notebooks（无商业路演利益冲突），经由 Sutton & Barto 经典教材第 3 章、John Schulman 等人提出的 PPO 算法（[arXiv:1707.06347](https://arxiv.org/abs/1707.06347)）以及 ETH RSL 与 NVIDIA 联合发表的大规模并行足式运控论文 legged_gym（[arXiv:2109.11978](https://arxiv.org/abs/2109.11978)）交叉核验公式记号与超参数边界。
-- 实证与边界：针对「MDP强化学习5步」的追问，具身运控落地对应五步可执行闭环——① 定界并调用 `reset()`（将电机、PD 控制器与 IMU 划归环境侧，策略仅控制动作分布输出）；② `step()` 采样与仿真积分推进；③ 按控制频率校准折扣因子 $\gamma$ 并设计奖励；④ 区分摔倒类真终止 `terminated` 与到达最大时长的超时截断 `truncated`；⑤ 通过 PPO 收集轨迹更新策略与 Critic。实证边界方面，`legged_gym` 在 4096 并行机器人与 20 s 最大回合设定下验证了超时截断必须执行 time-out bootstrapping（用 Critic 延续价值填充 $V(S_T)$），避免价值网络被错误拉向零；该形式化仍以观测满足近似马尔可夫性及仿真动力学与真机偏差可控为适用前提。
 
-### 1. 口径与利益披露
+<!-- primary-visual-gallery:begin -->
+![原论文 p.3 · Figure 1: Plots showing one term (i.e., a single timestep) of the surrogate function…](assets/auto_pdf_770ec999_fig1.webp)
+![原论文 p.4 · Figure 2: Surrogate objectives, as we interpolate between the initial policy paramete…](assets/auto_pdf_770ec999_fig2.webp)
+![原论文 p.7 · Figure 3: Comparison of several algorithms on several MuJoCo environments, training f…](assets/auto_pdf_770ec999_fig3.webp)
+![原论文 p.7 · Figure 4: Learning curves from PPO on 3D humanoid control tasks, using Roboschool.](assets/auto_pdf_770ec999_fig4.webp)
+![原论文 p.8 · Figure 5: Still frames of the policy learned from RoboschoolHumanoidFlagrun. In the ﬁ…](assets/auto_pdf_770ec999_fig5.webp)
+<!-- primary-visual-gallery:end -->
 
-![原论文 p.3 · Figure 1: Plots showing one term (i.e., a single timestep) of the surrogate function…](assets/auto_pdf_770ec999_fig1.png)
+## 观点
 
-触发材料为 ImChong 维护的开源教学笔记 Robotics_Notebooks（`wiki/formalizations/mdp.md` 与 `wiki/concepts/embodied-rl-minimal-closed-loop.md`，无商业路演利益冲突）。本工作台穿透至 Richard S. Sutton & Andrew G. Barto 标准教材 Chapter 3（incompleteideas.net）、John Schulman et al. PPO 论文（[arXiv:1707.06347](https://arxiv.org/abs/1707.06347)）以及 ETH RSL / NVIDIA 大规模并行足式运控论文（[arXiv:2109.11978](https://arxiv.org/abs/2109.11978)，legged_gym），对公式记号、超参数与工程边界逐项核实。
+- 观点：马尔可夫决策过程（MDP）将具身运控形式化为五元组序贯优化，大规模并行训练需同步调整步长窗口、超时自举与折扣频率耦合才能收敛。
+- 定义：MDP 以状态、动作、转移、奖励与折扣描述序贯决策，并通过 Bellman 方程与 PPO 近似求解实现真机部署。
+- 背景与归属：场景与利益：综合 Sutton & Barto 教材第 3 章与 OpenAI、ETH RSL/NVIDIA 公开论文，无商业利益冲突。
 
-### 2. 回应「MDP 强化学习 5 步」：静态五元组与可执行 5 步闭环
+## 五元组形式化与 Bellman 最优性
 
-![原论文 p.4 · Figure 2: Surrogate objectives, as we interpolate between the initial policy paramete…](assets/auto_pdf_770ec999_fig2.png)
+依据 Sutton & Barto《Reinforcement Learning: An Introduction》（2nd ed. 第 3 章 Finite MDPs）与 Puterman 理论体系，有限 MDP 在离散时间步 t=0,1,2,... 上构成轨迹 S_0, A_0, R_1, S_1, A_1, R_2, ...，可用五元组 M=(S, A, P, R, gamma) 或四参数动力学函数 p(s', r | s, a) = Pr(S_t=s', R_t=r | S_{t-1}=s, A_{t-1}=a) 等价描述（对每个 (s, a) 满足对所有 (s', r) 求和为 1）：
 
-理解具身强化学习（Reinforcement Learning, RL），需要把==静态建模五元组==（$S, A, P, R, \gamma$）与==工程训练 5 步闭环==打通对应，否则调参只会在错误接口上空转梯度：
+- 状态空间 S 与马尔可夫性：马尔可夫性是对状态信息的完备性要求；人形与四足运控中状态通常包含关节角与角速度 (q, q_dot)、基座位置与速度 (r, r_dot)、质心 c、角速度 omega、IMU（惯性测量单元）重力投影及局部地形高程采样。传感器噪声或遮挡破坏完备性时，需引入部分可观测马尔可夫决策过程（POMDP）维护潜在状态信念分布或堆叠历史观测 H_t。
+- 动作空间 A 与系统边界：Sutton & Barto 界定智能体与环境的边界为智能体可任意改变的范围，因此电机执行器模型、PD 控制器、连杆动力学与奖励计算均划归环境一侧，策略仅输出关节目标位置或力矩。
+- 转移动力学 P(s' | s, a) 与仿真内核：高维连续空间下解析模型难以精确获得，工程上由 MuJoCo（Multi-Joint dynamics with Contact）或 NVIDIA IsaacGym 等刚体接触仿真器隐式采样转移。
+- 奖励函数 R(s, a, s') 与累积回报：标量奖励编码控制目标；引入只转移到自身且奖励恒为 0 的吸收状态，可将有限步 episodic 与无限步 continuing 统一为折扣回报 G_t = sum_{k=0}^{inf} gamma^k R_{t+k+1}（gamma 在 [0, 1] 区间）。
+- 值函数与 Bellman 递归：状态值函数 V^pi(s) = E_pi[G_t | S_t=s] 与动作值函数 Q^pi(s, a) = E_pi[G_t | S_t=s, A_t=a] 满足唯一解递归方程 V^pi(s) = sum_a pi(a | s) sum_{s'} P(s' | s, a)(R(s, a, s') + gamma V^pi(s'))；最优策略 pi* 共享同一最优值函数 V*(s) = max_a sum_{s'} P(s' | s, a)(R(s, a, s') + gamma V*(s'))。
 
-1. 第 1 步：定界与五元组建图（`reset()` 与智能体—环境边界）
-   - 理论形式化（[Sutton & Barto Ch.3 §3.1](http://incompleteideas.net/book/the-book-2nd.html)）：有限 MDP（Finite MDPs / Markov Decision Process）的完整动力学由四参数函数 $p(s', r \mid s, a) \doteq \Pr\{S_t=s', R_t=r \mid S_{t-1}=s, A_{t-1}=a\}$ 定义，满足 $\sum_{s',r} p(s',r \mid s,a)=1$，与教学五元组 $(S, A, P, R, \gamma)$ 数学等价（由 $p$ 可导出转移概率 $P(s' \mid s,a)$ 与期望奖励）。状态必须满足马尔可夫性，即包含过去交互中影响未来转移的全部信息。
-   - 边界划定与 `reset()`：Sutton & Barto 明确指出智能体—环境边界是「智能体能任意改变的范围」，而非机器人的物理外壳；策略 $\pi(a \mid s)$ 之外的电机、连杆、PD 控制器、IMU（Inertial Measurement Unit）硬件与奖励计算均属环境。在 PyBullet、MuJoCo（Multi-Joint dynamics with Contact）或 Isaac / IsaacGym 中，`reset()` 必须将关节角、速度、基座姿态重置回合法初始分布（如 Gym / Gymnasium Cartpole 初始状态在 $(-0.05, 0.05)$ 均匀采样）。
+## 策略求解路径与超参数耦合
 
-2. 第 2 步：策略采样与仿真步进（`step()` 闭环与真终止 vs 超时截断）
-   - 轨迹推进：按教材轨迹下标约定 $S_0, A_0, R_1, S_1, A_1, R_2, \dots, A_{T-1}, S_T$，随机策略 $\pi: S \to \text{Prob}(A)$ 采样动作写入执行器（如 PyBullet 需注意 `setJointMotorControl2` 默认启用速度电机，力矩控制须先置零默认力；经 `stepSimulation()` 积分接触物理后由 `getLinkState` 读回状态）。
-   - ✅ 核查确认（[arXiv:2109.11978 §2.2.2](https://arxiv.org/abs/2109.11978)）：Rudin et al. 在 4096 并行机器人中显式区分真终止 `terminated`（如摔倒失败，目标价值置零并施加惩罚）与超时截断 `truncated`（达到最大回合时长 20 s 触发重置）。==超时截断必须做 time-out bootstrapping==，用 Critic 预测的延续价值填充 $V(S_T)$，否则价值网络会被错误拉向零并摧毁无限时域估计；教材 §3.4 则用「只转移到自身且奖励恒为 0 的吸收状态」在数学上统一回合（episodic）与持续（continuing）任务。
+直接精确求解 Bellman 最优方程要求动力学已知、算力充足（例如西洋双陆棋约 10^20 个状态已超出遍历算力）且状态严格满足马尔可夫性。现实运控通常采用模型未知的近似求解路径：已知模型时采用 Dynamic Programming（Policy Iteration / Value Iteration），未知模型时采用 Q-learning、Actor-Critic 与 Policy Gradient（包括无需经由 Bellman 最优方程推导的直接策略梯度方法）。
 
-3. 第 3 步：奖励函数设计（Reward Design）与控制频率耦合折扣校准
-   - 奖励功能与反例：Sutton & Barto §3.2 提出「奖励假设」，强调 Reward Function 必须区分快慢与约束（教材练习 3.7 迷宫仅在终点给 +1 且不折扣时无法区分路径快慢）；运控任务通常将线速度/角速度跟踪、足端腾空时间、关节能耗与碰撞惩罚加权（若已知示教反推 $R$ 则属于 Inverse Reinforcement Learning）。
-   - ⚠️ 量纲与口径核查（控制频率与 $\gamma$ 耦合）：累积折扣回报 $G_t = \sum_{k=0}^{\infty} \gamma^k R_{t+k+1}$ 的有效视野约为 $1/(1-\gamma)$ ==步==而非秒。✅ 复核确认（[arXiv:2109.11978](https://arxiv.org/abs/2109.11978)）：legged_gym 策略控制频率为 50 Hz（步长 0.02 s），底层 PD 与物理仿真为 200 Hz（步长 0.005 s，decimation 为 4）。在 $\gamma=0.99$ 下，有效视野 100 步于 50 Hz 对应 2.0 s；若将策略升频至 200 Hz 而保留 $\gamma=0.99$，真实视野会缩水为 0.5 s，必须同步上调 $\gamma$ 才能维持同等物理预瞄时长（RobotsHub 与论文一致）。
+折扣因子 gamma 决定有效视野 1/(1 - gamma)，该指标以控制步数而非物理秒数计量：在 50 Hz 控制频率下 gamma = 0.99 对应约 2 s 视野（100 步），若频率升至 200 Hz 而 gamma 不变则视野缩短至约 0.5 s。
 
-4. 第 4 步：Bellman 备份与 GAE 优势估计
-   - 值函数与 Bellman 方程（Sutton & Barto §3.5–§3.6）：状态值函数 $V^\pi(s)$ 与动作值函数 $Q^\pi(s,a)$ 满足 Bellman 期望方程且 $V^\pi$ 为唯一解；最优值函数满足 Bellman 最优方程，已知完整动力学时可用 Dynamic Programming（Value Iteration / Policy Iteration）精确求解，未知模型时则由 Q-learning、SARSA、Actor-Critic 等做近似求解（教材 §3.7 指出直接求解受限于动力学未知、马尔可夫性破缺及如双陆棋 $10^{20}$ 状态的算力瓶颈；另外 Policy Gradient 类方法按第 13 章直接对策略目标求导，不经 Bellman 最优方程推导）。
-   - 工程优势估计：现代连续运控通常采用带 GAE（$\lambda$）的 Actor-Critic 计算时序差分残差与优势 $A_t$，在偏差与方差之间权衡。
+| 求解范式/基准 | 关键机制与控制频率 | 批大小与采样配置 | 折扣与优化参数 |
+|---|---|---|---|
+| 标准 PPO（OpenAI MuJoCo 1M 基准） | 截断代理目标函数 + Actor-Critic 多轮小批量更新 | Horizon T=2048，Minibatch 64，10 epochs | gamma=0.99，GAE lambda=0.95，Clip epsilon=0.2，学习率 3e-4 |
+| 大规模并行 PPO（ETH RSL / NVIDIA） | 50 Hz 策略步（内含 4 个 0.005 s 仿真步），单卡 GPU 端到端数据采集与更新 | 4096 机器人 x 24 步 = 98304（Minibatch 24576，5 epochs） | gamma=0.99，GAE lambda=0.95，Clip epsilon=0.2，目标 KL 0.01 自适应学习率 |
 
-5. 第 5 步：PPO 裁剪策略更新与真机 POMDP / CMDP 边界外推
-   - 算法分工与更新：相比最大熵 off-policy 算法（如灵巧手常用的 SAC），PPO（Proximal Policy Optimization）通过重要性采样比率裁剪稳定多轮小批量更新，天然适配 IsaacGym 大规模 GPU 并行采样；若需满足关节力矩与安全硬约束则需扩至 CMDP，若与传统确定性最优控制（Optimal Control / OCP / MPC）对比，MDP/RL 优化的是随机动态下的长期期望回报。
-   - 真机部署偏移：真机因传感延迟、遮挡与执行器误差无法观测全状态，严格意义上属于 POMDP（Partially Observable MDP，Sutton & Barto §17.3），工程上通过历史观测堆叠、循环网络或特权信息蒸馏弥补，而非直接照搬 Cartpole 等理想完全可观测假设。
+## 大规模并行仿真与真机部署闭环
 
-### 3. 一手文献超参数与库内研究对照
+ETH RSL 与 NVIDIA（arXiv:2109.11978）在单张 NVIDIA RTX A6000 GPU 与 i9-11900K CPU 工作站上，通过 IsaacGym 实现 4096 个机器人并行训练 1500 次策略更新，消除 CPU-GPU 间 PCIe 传输瓶颈（PCIe 传输耗时可达纯 GPU 计算的 50 倍）：
 
-| 文献或工程系统 | 策略频率 / 仿真频率 | 并行环境 / 回合配置 | 折扣与优势超参 | 本工作台核查结论 |
-|---|---|---|---|---|
-| Sutton & Barto Ch.3 (RLbook2020) | 离散步 $t=0,1,2,\dots$ | 理论有限 MDP / 吸收状态统一 | $0 \le \gamma \le 1$（持续任务 $<1$） | ✅ 核查确认：确立 $p(s',r \mid s,a)$ 与机器硬件归属环境一侧 |
-| Schulman et al. (arXiv:1707.06347 Table 3) | 连续控制步（MuJoCo 1M 基准） | Horizon $T=2048$，minibatch 64，epochs 10，lr 3e-4 | $\gamma=0.99$，$\lambda=0.95$，clip 0.2 | ✅ 核查确认：注意 Roboschool Humanoid 表为 $T=512$、4096 minibatch，切勿混用 |
-| Rudin et al. (arXiv:2109.11978 Table 3) | 策略 50 Hz / 物理与 PD 200 Hz | 4096 并行，batch 98304，超时 20 s | $\gamma=0.99$，$\lambda=0.95$，KL 目标 0.01 | ✅ 核查确认：显式 time-out bootstrapping，平地 $<4$ 分钟、崎岖地形 20 分钟收敛 |
-| 社区笔记经验值（`mdp.md` 原文提及） | 高频运控猜测口径 | 未披露测试平台与控制步长 | $\gamma=0.995$（未核对经验值） | ⚠️ 核查提示：未附频率与消融实验时，不得脱离 $\Delta t$ 直接照抄 0.995 |
+- 训练吞吐与显存边界：并行规模在 4000 个机器人以内呈近似线性加速，平坦地形训练耗时低于 4 分钟，复杂地形低于 20 分钟（相较此前 12 至 120 小时方案提升多个数量级）。4096 机器人无图形渲染占用约 6 Gb 显存（开启渲染约 9 Gb，平坦地形对应 5 Gb 与 7 Gb）。
+- 极短步长窗口下界：批大小 B = n_robots * n_steps 固定时，并行数过高会压缩单机步数 n_steps；因 GAE 依赖多步时序奖励，单次更新步数低于 25 步（对应 0.5 s 仿真时间，论文测试配置为 24 步）会损害收敛，而过少机器人则导致采样样本高度相关、偏离独立同分布假设。2048 至 4096 机器人配合约 100k 至 200k 批大小处于收敛与耗时最优区间。
+- 超时截断自举（Time-out Bootstrapping）：20 s 最大回合时长横跨多次 24 步批次采集；真摔倒终止不需自举，而 20 s 超时截断必须用 Critic 预测值自举未来折扣回报，该处理可降低 Critic 损失并使平坦与崎岖地形总回报提升约 10% 至 20%。
+- 游戏化自动课程与跨域泛化：在 8 m x 8 m 拼接网格上生成平地、斜坡（0 deg 升至 25 deg）、随机粗糙（0.1 m 起伏）、离散障碍（+/- 0.2 m）与楼梯（宽 0.3 m、高 5 cm 升至 20 cm）。ANYmal C 仿真爬梯成功率接近 100%，并在 ANYmal B、加装机械臂增重约 20% 的 ANYmal C、重量减为四分之一的 Unitree A1 及双足机器人 Cassie 上验证泛化；真机部署时因激光雷达高程图存在建图误差，将最大线速度指令从仿真 0.75 m/s 下调至 0.6 m/s。
 
-本工作台推断：对照库内已入库的具身运控研究，MDP 第 5 步的采样吞吐瓶颈正在被两类路径重塑。其一是在标准 PPO 无模型闭环内做规模化全身动作追踪（如 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) 罗正宜团队的 [SONIC 访谈](专访罗正宜：关于SONIC全身控制框架的访谈.md)，对应 arXiv:2511.07820）；其二是跳出无模型 MDP 采样、改用可微世界模型做短时域解析梯度 BPTT（如 [BAIR](../entities/labs/BAIR%20%28Berkeley%20AI%20Research%29.md) 在 arXiv:2610.28480 发布的 SuperMimic，单 GPU 训练 3 小时即超越 128 GPU 训练 7 天的无模型 PPO 基线，算力降超 1,000 倍）。
+## 交叉核查与口径边界
 
-### 4. 概念演进与工程避坑对照
-
-- ==机制==：Sutton & Barto 的 $p(s',r \mid s,a)$ 把状态转移与即时奖励绑定在同一一步动力学中，而 Spinning Up（Part 1 Key Concepts）与工程框架将其拆为 `step()` 返回的 `(obs, reward, terminated, truncated, info)`。
-- ==工程边界==：Puterman 理论框架下有限表格 MDP 保证 Bellman 最优解唯一且策略改进单调，但深度神经网络函数逼近加部分可观测下并不存在全局单调收敛保证，必须先用 Cartpole 或单臂启发式策略跑通 `reset()`/`step()` 最小闭环再接入神经网络训练。
-
-### 观点
-- ==观点==：==具身运控 RL 调参失效多数不是 PPO 算法本身或超参不敏，而是第 1–3 步 MDP 建模接口（执行器模式吞指令、`terminated` 与 `truncated` 混淆、控制频率与 $\gamma$ 物理视野脱节）未先闭合==；在无模型 MDP 范式下，可微世界模型解析梯度正在成为替代纯暴力并行采样的关键降本方向。
+| 核查项 | 归档笔记口径 | 一手实证与边界 |
+|---|---|---|
+| 步长窗口下界数值 | 未区分单次更新步长与回合超时 | 本工作台核查：arXiv:2109.11978 正文指出低于 25 步（0.5 s）时 GAE 收敛变差，附录 Table 3 实际测试超参采用 4096 x 24 = 98304 步配置。 |
+| 折扣因子 gamma=0.995 来源 | 标注 0.995 为社区经验取值 | 本工作台核查：PPO 原始论文（arXiv:1707.06347）MuJoCo 基准与 IsaacGym 运控论文均采用 gamma=0.99，0.995 未出现在两篇一手文献实验配置中。 |
+| 单标量奖励与安全约束 | Cartpole 对照与 CMDP 扩展提及约束 | 本工作台推断：多目标与硬安全约束需引入 CMDP（带约束 MDP）或模仿与逆强化学习（Inverse Reinforcement Learning），单纯调整 9 项加权惩罚难以消除真机高动态冲击风险。 |
 
 ---
 

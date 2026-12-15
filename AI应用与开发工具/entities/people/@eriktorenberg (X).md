@@ -25,6 +25,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Reid Hoffman on How AI Will Reach the Rest of the Economy
+
+2026-12-14 · 来源：The a16z Show (a16z Podcast) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/watch?v=-UcrbIE1Mu0) · [本地原件](../../../../raw/6c6d6642ab9f10f0fb7f77867195839348f2446c06681bf48983b7a9b92febc1) · 固定版本 `digest-material-6c6d6642ab9f10f0fb7f77867195839348f2446c06681bf48983b7a9b92febc1@1`
+
+> 【信源巡检核心摘要】 AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once.
+
+关联一手材料：
+
+- Reid Hoffman on How AI Will Reach the Rest of the Economy（The a16z Show (a16z Podcast)）· [原站](https://www.youtube.com/watch?v=-UcrbIE1Mu0) · [本地原件](../../../../raw/6c6d6642ab9f10f0fb7f77867195839348f2446c06681bf48983b7a9b92febc1) · 版本 `digest-material-6c6d6642ab9f10f0fb7f77867195839348f2446c06681bf48983b7a9b92febc1@1`
+  > 【信源巡检核心摘要】 AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. — 原文提取
+
 ### The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky
 
 2026-12-11 · 来源：The a16z Show (a16z Podcast) · 状态：已整理
@@ -61,5 +74,6 @@
 - `unavailable`：YouTube 视频（TtOoLanFzGw）字幕接口受反机器人登录校验拦截，且 a16z.news/s/podcast 与 Simplecast（Why the Agent Era Needs a New Operating System | DHH，MP3 约 51.3 MB）未公开发布完整逐字稿文本，故节目中部分口语细节与社区复刻 Lightroom 等段落未能核对逐字句级时间戳，已通过 Omarchy 官方新闻、AI 手册与 DHH HEY World 一手博文交叉核验。 [线索](https://a16z.simplecast.com/episodes/why-the-agent-era-needs-a-new-operating-system-dhh-aj7iuAnL)（关联：[《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)）
 - `not_disclosed`：37signals 未公开披露内部员工总数、工程人员规模及技术团队从 MacBook 迁往 Framework/Beelink 与 Omarchy 后的 Rails 测试耗时对比、人均产出或 AI 生成代码占比统计；Omacom Foundation 披露的约 \$24M 资助含多年期现金与 Token 承诺，Omarchy 实际留存日活（DAU）亦未从 ISO 下载量（200,000+）中拆分公布。 [线索](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/)（关联：[《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)）
 
+- 《Reid Hoffman on How AI Will Reach the Rest of the Economy》：AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. Erik Torenberg and Josh Elman sit down with Hoffman to revisit what changed in AI ove…
 - 《The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky》：AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and S…
 - [《Why AI Has DHH Working 16-Hour Days》](../../blogs/Why%20AI%20Has%20DHH%20Working%2016-Hour%20Days.md)：已完成对 The a16z Show《Why AI Has DHH Working 16-Hour Days》（Simplecast 标题《Why the Agent Era Needs a New Operating System | DHH》）的一手信息交叉穿透，补齐并归档 Omacom Foundation 资助清单（~\$24M 承诺、12 名 \$1M 个人赞助人与 Meta/Alibaba Cloud/SpaceXSI/DigitalOcean/OpenAI/Fireworks 等企业及 Token 赞助方）、Omarchy 4.5 与 Quattro 分发数据（单周 100,000 下载/~1 PB 流量、18 天 200,000 ISO、740+ PR）及 DHH 在 HEY World 的三篇一手长文（Over my dead pencil、Promoting AI agents、Basecamp becomes agent accessible）；保留 YouTube/Simplecast 完整逐字稿未公开及 37signals 内部迁移前后端效率对比未披露两项明确来源缺口，并建立 DHH、37signals、Omacom Foundation、Omarchy 与合作/竞争主体图谱边。

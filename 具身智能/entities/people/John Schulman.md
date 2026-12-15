@@ -18,6 +18,7 @@
 
 - → Thinking Machines Lab · 任职 / 隶属 · Chief Scientist（decision1_verified/verified）
 - → [OpenAI](../companies/OpenAI.md) · 创立 · Co-founder（decision1_verified/verified）
+- → Thinking Machines Lab · 创立 · Co-founder（rule_verified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
@@ -28,7 +29,7 @@
 
 - MDP强化学习5步
 
-> 导读要点：MDP 与具身强化学习五步闭环是什么（核心定义）：将马尔可夫决策过程（Markov Decision Process, MDP）数学五元组 \$(S, A, P, R, \\gamma)\$ 映射为四足与人形机器人可执行训练流程的工程建模框架，通过对齐智能体—环境边界、控制频率耦合的有效视野 \$1/(1-\\gamma)\$ 以及超时截断自举，解决理论公式与仿真/真机控制接口脱节导致的训练失效问题。
+> 导读要点：观点：马尔可夫决策过程（MDP）将具身运控形式化为五元组序贯优化，大规模并行训练需同步调整步长窗口、超时自举与折扣频率耦合才能收敛。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

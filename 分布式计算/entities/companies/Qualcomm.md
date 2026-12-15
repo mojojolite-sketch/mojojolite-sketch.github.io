@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Qualcomm 官方网站与新闻中心
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d` — Qualcomm 官方网站与新闻中心
+  - 机构官网（Qualcomm）：[机构／作者主页](https://www.qualcomm.com/) · 登记对象 `digest-publisher-79b2997f5c0472c8d3a9690d`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

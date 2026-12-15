@@ -15,7 +15,8 @@
     "casualties_30d": 1,
     "casualties_total": 7,
     "direct_updates": 10,
-    "total_updates": 20
+    "total_updates": 20,
+    "radar_updates": 10
   },
   "top_signals": [
     {
@@ -27,10 +28,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HandsOn_%20GPT-6.2%20Astra%20Zero-Shot%20Benchmark%20Results%20and%20Leaderboard%20Update.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "HandsOn 仓库于 2026-11-28 发布 GPT-6.2 Astra 在 zero-shot move_eef 协议（每任务 10 次固定试验、100 次调用预算）下的评测结果，并在 2026-11-30 提交（1ba76dd）中更新了重置失败候选跳过与排行榜提交校验规则：GPT-6.2 Astra 取得 Core-50 9.20%（46/500）、Transfer-16 3.13%（5/160）、All 66 7.73%（51/660）…",
+      "takeaway": "本工作台核查认为，GPT-6.2 Astra 将零样本直接指关节控制从 GPT-6 的 4.4% 推高至 7.73%（Transfer-16 由 1.9% 升至 3.13%，全榜第一），同时暴露出「高层多模态推理模型直接吐 40 维连续指关节坐标」的结构性低效——42.4%（280/660）的失败直接死于 100 次 API 调用预算耗尽…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.99,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a",
+      "blog_file": "HandsOn_ GPT-6.2 Astra Zero-Shot Benchmark Results and Leaderboard Update.md"
     },
     {
       "id": "d0209",
@@ -41,10 +44,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Amazon%20Trainium%20Outside%20AWS%20in%202027_%20Impact%20on%20AI%20Chip%20Adoption.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "2026-11-12 分析指出：Amazon 于 2026-10-29 Q3 财报电话会确认计划自 2027 年底起向 AWS 外部数据中心供应 Trainium 芯片（Trainium 与 Graviton 收入承诺均同比增超 20 倍，AWS Q3 营收增 39.3% 至 460 亿美元，客户单季节省超 20 亿美元）。但在软件栈成熟度上…",
+      "takeaway": "Amazon（2026Q3 实录、PyTorch 官方博客及 re:Invent 2026）以「TorchNeuron 消除 PyTorch 迁移重写门槛 + Trainium3SR 补齐片上 SRAM 解码短板 + 2027 年末破壁外售」三箭齐发，已将自研芯片推升至 250 亿美元年化规模并撬动逾 20 倍收入承诺增长；但外售交付形态与定价尚未落地、TorchNeuron 尚无 GA 时间表且首版缺失动态形状与约 2.2 万项算子下沉…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.95,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "d21521541de7a24fb417d5306021618dbc9de6362de6811277307244c536b3f0",
+      "blog_file": "Amazon Trainium Outside AWS in 2027_ Impact on AI Chip Adoption.md"
     },
     {
       "id": "d0210",
@@ -55,10 +60,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Cerebras%20Lifts%20Q4%20Guidance%20Above%20Street%20as%20Management%20Sees%202027%20Revenue%20Tripling.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "汇总 Cerebras Q3 财报后的产能与客户增量信号：管理层将 2026 全年 Core 收入指引中值上调至约 9.5–9.6 亿美元，并披露 2026 年 10 月与微软签署云推理协议（继 AWS、Oracle 后第三家超大规模云客户）；2027 年底前规划交付约 700 MW 数据中心产能（超 75% 位于美国境外）并引入 Flex 与 Sanmina 扩产。大客户与三大云厂集中签约进一步加剧中小客户在 CS-4 爬坡期面临产能挤出的验证压力",
+      "takeaway": "Cerebras Systems（2026Q3 Form 8-K 与 Form 10-Q）已凭借 261 亿美元 RPO、OpenAI 750 MW（至多 2.0 GW）MRA 及 AWS/OCI/第三家超大规模云厂合作完成晶圆级极速推理的商业破局，Q4 指引上调至 3.10–3.30 亿美元验证短期斜率…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.95,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "95c5b1f8b236c0cbbd7cd4e188078967bf7cd6793e76709ae22da9b0a0fc0e7d",
+      "blog_file": "Cerebras Lifts Q4 Guidance Above Street as Management Sees 2027 Revenue Tripling.md"
     },
     {
       "id": "d0206",
@@ -69,10 +76,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Infinite%20Hands_%20Healthcare%E2%80%99s%20Robotics%20Moment.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands . You can feel a lump…",
+      "takeaway": "本工作台推断，医疗机器人确实在单位经济账（高薪紧缺临床人力替代）与监管数据壁垒（FDA 周期 + 术前/术中/术后跨月结果闭环）上优于多数工业与家庭机器人场景，2026 年 8 月 Vitestro Aletta 获批「1 人监管 3 台」已验证无创操作监督自治的商业可读性；不过当前从通用基础模型切入高风险侵入式手术（如 Aleph Surgical）仍处于研究预览与早期融资阶段…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628",
+      "blog_file": "Infinite Hands_ Healthcare’s Robotics Moment.md"
     },
     {
       "id": "d0211",
@@ -83,10 +92,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%27s%20%246%2C500%20Dexterous%20Hand%20Brings%20Humanoid%20Manipulation%20to%20the%20Masses.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "分析宇树 Dex5-S 22 自由度仿生灵巧手（¥39,900 / 约 $6,500）的技术架构：全 22 关节采用直驱电机配合双编码器与全反向驱动（backdrivable）设计，外力冲击时可顺应卸力以保护内部微齿轮箱免受打齿磨损，并与标称 ≥30 万次空载抓握寿命的 Wuji Hand 等直驱/微传动方案形成量产可靠性对比",
+      "takeaway": "本工作台判断，Unitree Dex5-S 以 ¥39,900 与全 22 关节反向驱动彻底改写了「多指灵巧手科研数采工作台」的 BOM 门槛，但这把手以牺牲 80% 峰值负载（2 kg vs L20 10 kg）并剥离标配触觉为代价，且因未披露量化循环次数与 6 小时持续热降额曲线，尚无证据推翻「掌内微齿轮直驱受困于 30 万次工业磨损红线（T4）」；在宇树或第三方测出 1 kg 带载百万次级 MTBF 数据前…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "1035e6c0fc005c84e88825dd2d9cf19386871fc71a9c99a9facb4128e854da50",
+      "blog_file": "Unitree's $6,500 Dexterous Hand Brings Humanoid Manipulation to the Masses.md"
     },
     {
       "id": "d0212",
@@ -97,10 +108,12 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Delete%20the%20Paper%2C%20Beat%20the%20Authors_%20Introducing%20FrontierCS%202.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "BAIR introduces FrontierCS 2, a benchmark of 48 open-ended R&D tasks across 13 CS domains constructed by removing each published paper's key contribution from its repository. Agents get 5 hours with a development workload judge an…",
+      "takeaway": "BAIR 与 FrontierCS 团队（2026-12）通过「删减真实论文仓库 + 5 小时隔离开发反馈 + 全指标全负载隐藏单次验收」揭示，前沿编程智能体在 58%–66.7% 既有 CS 论文任务上已能写出超越原作者基线的代码（甚至在 QuarterPIR 复现 RAID-6 式跨领域结构优化），但约 400 倍的推理成本跨度（\\$0.11 至 \\$26+）、Harness 安全审查截断以及类似 BBQ 电路面积等未计入评分的侧向代价…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860",
+      "blog_file": "Delete the Paper, Beat the Authors_ Introducing FrontierCS 2.md"
     },
     {
       "id": "d0213",
@@ -111,10 +124,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Future%20Representation%20Distillation%20for%20Imagination-free%20World%20Action%20Models.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "World Action Models (WAMs) use the predictive knowledge of pretrained video diffusion models for robot control through future video prediction. However, iterative video denoising is costly, and inaccurate visual predictions can co…",
+      "takeaway": "本工作台认为，DreamFree 用同一组核心作者（Seonghyeon Ye）对自家前作 DreamZero 完成了一次关键范式修正——证实「预测未来像素」对部署端控制属于计算冗余（甚至在柔体形变时变成错误传播源），真正不可替代的是视频扩散教师中间层的时空表征几何…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.87,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "400ba208b55732b4bc6e5f5406aca75f6b48ae96930b6c5762746fb57e3d915c",
+      "blog_file": "Future Representation Distillation for Imagination-free World Action Models.md"
     },
     {
       "id": "d0214",
@@ -125,10 +140,12 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Spatially%20Prompted%20Visual%20Trajectory%20Prediction%20for%20Egocentric%20Manipulation.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Language instructions offer a flexible way to specify task semantics but can become ambiguous in cluttered scenes containing multiple visually similar objects and candidate targets. We study Spatially Prompted Visual Trajectory Pr…",
+      "takeaway": "本工作台核查认为，SP-VTP 的核心价值在于用可控消融证明了「首帧 2D 空间提示」能以低成本消除杂乱场景下的多实例指代歧义并形成阶段分工（物体框定抓取、目标框定放置），但其仅 3.80% 的 S@2 精度与自回归回放 22.59 cm 的累积终点误差划清了边界——静态首帧提示解决的是「去哪里」的粗粒度路由，不能替代高频闭环视觉伺服与真机接触反馈（判断归属：本工作台基于 arXiv:2605.20085v2 与 WACV 2027 一手论文）",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.84,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777",
+      "blog_file": "Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation.md"
     },
     {
       "id": "d0207",
@@ -139,10 +156,12 @@
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=We%20Built%20An%20AI%20Coworker%20At%20YC%20That%20You%20Can%20Use%20For%20Free.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness. Try QM here: Apply to Y Combinator:",
+      "takeaway": "本工作台核查认为，YC Labs 开源 QM 的产业信号不在于又推出一款聊天机器人前端，而在于验证了「50 人以上团队运行常驻 Agent 必须从单机本地工具转向 Postgres 状态层 + 按 Scope 隔离的持久化沙盒 + Portal 硬隔离审批墙」的工程收敛路径；但其 SECURITY.md 揭示的明文凭证、浏览器旁路与可绕过命令策略表明，开源多租户 Agent 框架目前仅适合组织内部受控团队自托管…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.83,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "465fda530b1949e01628a38620bfe13f740f2b6350063e0f08c05d36e2098412",
+      "blog_file": "We Built An AI Coworker At YC That You Can Use For Free.md"
     },
     {
       "id": "d0215",
@@ -153,10 +172,12 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "Reports GF Securities analyst Jeff Pu's late-November X post revising 2027 conventional DRAM contract price QoQ growth down from +10%/+7%/+5%/+3% to +6% in Q1, +3% in Q2, and 0% in Q3–Q4 2027. Against an estimated $16/GB 2027 base…",
+      "takeaway": "综合 Micron（FY26 10-K / Q4 财报）、SK Hynix（26Q3 财报）与 TrendForce（11-27 新闻稿），2027–2028 年存储市场「原厂警告长期短缺 vs 机构预测 2028 年合约价腰斩」的真实交集在于「量紧价回与品种脱钩」——原厂 LTA 靠照付不议锁死了过半产出（不锁定 80%–90% 的周期顶点毛利），随着 2027 年中起新晶圆厂爬坡且 PC 出货因存储成本占比冲至 40% 而大跌 20%…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.8,
-      "origin_group": "radar"
+      "origin_group": "radar",
+      "item_id": "4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19",
+      "blog_file": "RAM prices could be cut in half in 2028 and even hit _pre-AI pricing,_ analysts say, but Micron and SK Hynix w.md"
     }
   ],
   "pending_cards": [],
@@ -194,43 +215,43 @@
     {
       "sector": "具身智能",
       "source": "TsinghuaC3I/HandsOn · GitHub",
-      "metric_text": "HandsOn 仓库于 2026-11-28 发布 GPT-6.2 Astra 在 zero-shot move_eef 协议（每任务 10 次固定试验、100 次调用预算）下的评测结果，并在 2026-11-30 提交（1ba76dd）中更新了重置失败候…",
+      "metric_text": "本工作台核查认为，GPT-6.2 Astra 将零样本直接指关节控制从 GPT-6 的 4.4% 推高至 7.73%（Transfer-16 由 1.9% 升至 3.13%，全榜第一），同时暴露出「高层多模态推理模型直接吐 40 维连续指关节坐标」的结构性…",
       "url": "https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md"
     },
     {
       "sector": "分布式计算",
       "source": "Amazon Q3 2026 & re:Invent 官方发布 · PyTorch (TorchNeuron)",
-      "metric_text": "2026-11-12 分析指出：Amazon 于 2026-10-29 Q3 财报电话会确认计划自 2027 年底起向 AWS 外部数据中心供应 Trainium 芯片（Trainium 与 Graviton 收入承诺均同比增超 20 倍，AWS Q3 营…",
+      "metric_text": "Amazon（2026Q3 实录、PyTorch 官方博客及 re:Invent 2026）以「TorchNeuron 消除 PyTorch 迁移重写门槛 + Trainium3SR 补齐片上 SRAM 解码短板 + 2027 年末破壁外售」三箭齐发，已将…",
       "url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings"
     },
     {
       "sector": "分布式计算",
       "source": "Cerebras Systems 26Q3 Form 8-K / 10-Q",
-      "metric_text": "汇总 Cerebras Q3 财报后的产能与客户增量信号：管理层将 2026 全年 Core 收入指引中值上调至约 9.5–9.6 亿美元，并披露 2026 年 10 月与微软签署云推理协议（继 AWS、Oracle 后第三家超大规模云客户）",
-      "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"
-    },
-    {
-      "sector": "分布式计算",
-      "source": "Cerebras Systems 26Q3 Form 8-K / 10-Q",
-      "metric_text": "2027 年底前规划交付约 700 MW 数据中心产能（超 75% 位于美国境外）并引入 Flex 与 Sanmina 扩产",
+      "metric_text": "Cerebras Systems（2026Q3 Form 8-K 与 Form 10-Q）已凭借 261 亿美元 RPO、OpenAI 750 MW（至多 2.0 GW）MRA 及 AWS/OCI/第三家超大规模云厂合作完成晶圆级极速推理的商业破局，Q4…",
       "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"
     },
     {
       "sector": "具身智能",
       "source": "RoboKrunch · Unitree Dex5-S 官网规格",
-      "metric_text": "分析宇树 Dex5-S 22 自由度仿生灵巧手（¥39,900 / 约 $6,500）的技术架构：全 22 关节采用直驱电机配合双编码器与全反向驱动（backdrivable）设计，外力冲击时可顺应卸力以保护内部微齿轮箱免受打齿磨损，并与标称 ≥30 万次…",
+      "metric_text": "本工作台判断，Unitree Dex5-S 以 ¥39,900 与全 22 关节反向驱动彻底改写了「多指灵巧手科研数采工作台」的 BOM 门槛，但这把手以牺牲 80% 峰值负载（2 kg vs L20 10 kg）并剥离标配触觉为代价，且因未披露量化循环次…",
       "url": "https://robokrunch.com/post/unitree-dex5-s-dexterous-hand-pricing"
     },
     {
-      "sector": "分布式计算",
-      "source": "Micron FY26Q4 & SK Hynix 26Q3 财报 × TrendForce",
-      "metric_text": "Reports GF Securities analyst Jeff Pu's late-November X post revising 2027 conventional DRAM contract price QoQ growth down…",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/"
+      "sector": "AI训练与数据",
+      "source": "BAIR (Berkeley AI Research) · FrontierCS 2",
+      "metric_text": "BAIR 与 FrontierCS 团队（2026-12）通过「删减真实论文仓库 + 5 小时隔离开发反馈 + 全指标全负载隐藏单次验收」揭示，前沿编程智能体在 58%–66.7% 既有 CS 论文任务上已能写出超越原作者基线的代码（甚至在…",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+    },
+    {
+      "sector": "具身智能",
+      "source": "MSU · NVIDIA Research (WACV 2027 / arXiv:2605.20085)",
+      "metric_text": "本工作台核查认为，SP-VTP 的核心价值在于用可控消融证明了「首帧 2D 空间提示」能以低成本消除杂乱场景下的多实例指代歧义并形成阶段分工（物体框定抓取、目标框定放置），但其仅 3.80% 的 S@2 精度与自回归回放 22.59 cm 的累积终点误差划…",
+      "url": "https://arxiv.org/pdf/2605.20085"
     },
     {
       "sector": "分布式计算",
       "source": "Micron FY26Q4 & SK Hynix 26Q3 财报 × TrendForce",
-      "metric_text": "Against an estimated $16/GB 2027 base…",
+      "metric_text": "综合 Micron（FY26 10-K / Q4 财报）、SK Hynix（26Q3 财报）与 TrendForce（11-27 新闻稿），2027–2028 年存储市场「原厂警告长期短缺 vs 机构预测 2028 年合约价腰斩」的真实交集在于「量紧价回与…",
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/"
     }
   ],
@@ -290,10 +311,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HandsOn_%20GPT-6.2%20Astra%20Zero-Shot%20Benchmark%20Results%20and%20Leaderboard%20Update.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "HandsOn 仓库于 2026-11-28 发布 GPT-6.2 Astra 在 zero-shot move_eef 协议（每任务 10 次固定试验、100 次调用预算）下的评测结果，并在 2026-11-30 提交（1ba76dd）中更新了重置失败候选跳过与排行榜提交校验规则：GPT-6.2 Astra 取得 Core-50 9.20%（46/500）、Transfer-16 3.13%（5/160）、All 66 7.73%（51/660）…",
+        "takeaway": "本工作台核查认为，GPT-6.2 Astra 将零样本直接指关节控制从 GPT-6 的 4.4% 推高至 7.73%（Transfer-16 由 1.9% 升至 3.13%，全榜第一），同时暴露出「高层多模态推理模型直接吐 40 维连续指关节坐标」的结构性低效——42.4%（280/660）的失败直接死于 100 次 API 调用预算耗尽…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.99,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a",
+        "blog_file": "HandsOn_ GPT-6.2 Astra Zero-Shot Benchmark Results and Leaderboard Update.md"
       },
       {
         "id": "d0206",
@@ -304,10 +327,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Infinite%20Hands_%20Healthcare%E2%80%99s%20Robotics%20Moment.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck: human hands . You can feel a lump…",
+        "takeaway": "本工作台推断，医疗机器人确实在单位经济账（高薪紧缺临床人力替代）与监管数据壁垒（FDA 周期 + 术前/术中/术后跨月结果闭环）上优于多数工业与家庭机器人场景，2026 年 8 月 Vitestro Aletta 获批「1 人监管 3 台」已验证无创操作监督自治的商业可读性；不过当前从通用基础模型切入高风险侵入式手术（如 Aleph Surgical）仍处于研究预览与早期融资阶段…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628",
+        "blog_file": "Infinite Hands_ Healthcare’s Robotics Moment.md"
       },
       {
         "id": "d0211",
@@ -318,10 +343,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Unitree%27s%20%246%2C500%20Dexterous%20Hand%20Brings%20Humanoid%20Manipulation%20to%20the%20Masses.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "分析宇树 Dex5-S 22 自由度仿生灵巧手（¥39,900 / 约 $6,500）的技术架构：全 22 关节采用直驱电机配合双编码器与全反向驱动（backdrivable）设计，外力冲击时可顺应卸力以保护内部微齿轮箱免受打齿磨损，并与标称 ≥30 万次空载抓握寿命的 Wuji Hand 等直驱/微传动方案形成量产可靠性对比",
+        "takeaway": "本工作台判断，Unitree Dex5-S 以 ¥39,900 与全 22 关节反向驱动彻底改写了「多指灵巧手科研数采工作台」的 BOM 门槛，但这把手以牺牲 80% 峰值负载（2 kg vs L20 10 kg）并剥离标配触觉为代价，且因未披露量化循环次数与 6 小时持续热降额曲线，尚无证据推翻「掌内微齿轮直驱受困于 30 万次工业磨损红线（T4）」；在宇树或第三方测出 1 kg 带载百万次级 MTBF 数据前…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "1035e6c0fc005c84e88825dd2d9cf19386871fc71a9c99a9facb4128e854da50",
+        "blog_file": "Unitree's $6,500 Dexterous Hand Brings Humanoid Manipulation to the Masses.md"
       },
       {
         "id": "d0213",
@@ -332,10 +359,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Future%20Representation%20Distillation%20for%20Imagination-free%20World%20Action%20Models.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "World Action Models (WAMs) use the predictive knowledge of pretrained video diffusion models for robot control through future video prediction. However, iterative video denoising is costly, and inaccurate visual predictions can co…",
+        "takeaway": "本工作台认为，DreamFree 用同一组核心作者（Seonghyeon Ye）对自家前作 DreamZero 完成了一次关键范式修正——证实「预测未来像素」对部署端控制属于计算冗余（甚至在柔体形变时变成错误传播源），真正不可替代的是视频扩散教师中间层的时空表征几何…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.87,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "400ba208b55732b4bc6e5f5406aca75f6b48ae96930b6c5762746fb57e3d915c",
+        "blog_file": "Future Representation Distillation for Imagination-free World Action Models.md"
       },
       {
         "id": "d0214",
@@ -346,10 +375,12 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Spatially%20Prompted%20Visual%20Trajectory%20Prediction%20for%20Egocentric%20Manipulation.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Language instructions offer a flexible way to specify task semantics but can become ambiguous in cluttered scenes containing multiple visually similar objects and candidate targets. We study Spatially Prompted Visual Trajectory Pr…",
+        "takeaway": "本工作台核查认为，SP-VTP 的核心价值在于用可控消融证明了「首帧 2D 空间提示」能以低成本消除杂乱场景下的多实例指代歧义并形成阶段分工（物体框定抓取、目标框定放置），但其仅 3.80% 的 S@2 精度与自回归回放 22.59 cm 的累积终点误差划清了边界——静态首帧提示解决的是「去哪里」的粗粒度路由，不能替代高频闭环视觉伺服与真机接触反馈（判断归属：本工作台基于 arXiv:2605.20085v2 与 WACV 2027 一手论文）",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.84,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "d609a2dfbe32e77d583a8ad8c932d0da9a2f03c955c8bc3b571875c9bb5d5777",
+        "blog_file": "Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation.md"
       }
     ],
     "AI应用与开发工具": [
@@ -377,10 +408,12 @@
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=We%20Built%20An%20AI%20Coworker%20At%20YC%20That%20You%20Can%20Use%20For%20Free.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness. Try QM here: Apply to Y Combinator:",
+        "takeaway": "本工作台核查认为，YC Labs 开源 QM 的产业信号不在于又推出一款聊天机器人前端，而在于验证了「50 人以上团队运行常驻 Agent 必须从单机本地工具转向 Postgres 状态层 + 按 Scope 隔离的持久化沙盒 + Portal 硬隔离审批墙」的工程收敛路径；但其 SECURITY.md 揭示的明文凭证、浏览器旁路与可绕过命令策略表明，开源多租户 Agent 框架目前仅适合组织内部受控团队自托管…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.83,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "465fda530b1949e01628a38620bfe13f740f2b6350063e0f08c05d36e2098412",
+        "blog_file": "We Built An AI Coworker At YC That You Can Use For Free.md"
       }
     ],
     "分布式计算": [
@@ -438,10 +471,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Amazon%20Trainium%20Outside%20AWS%20in%202027_%20Impact%20on%20AI%20Chip%20Adoption.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "2026-11-12 分析指出：Amazon 于 2026-10-29 Q3 财报电话会确认计划自 2027 年底起向 AWS 外部数据中心供应 Trainium 芯片（Trainium 与 Graviton 收入承诺均同比增超 20 倍，AWS Q3 营收增 39.3% 至 460 亿美元，客户单季节省超 20 亿美元）。但在软件栈成熟度上…",
+        "takeaway": "Amazon（2026Q3 实录、PyTorch 官方博客及 re:Invent 2026）以「TorchNeuron 消除 PyTorch 迁移重写门槛 + Trainium3SR 补齐片上 SRAM 解码短板 + 2027 年末破壁外售」三箭齐发，已将自研芯片推升至 250 亿美元年化规模并撬动逾 20 倍收入承诺增长；但外售交付形态与定价尚未落地、TorchNeuron 尚无 GA 时间表且首版缺失动态形状与约 2.2 万项算子下沉…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.95,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "d21521541de7a24fb417d5306021618dbc9de6362de6811277307244c536b3f0",
+        "blog_file": "Amazon Trainium Outside AWS in 2027_ Impact on AI Chip Adoption.md"
       },
       {
         "id": "d0210",
@@ -452,10 +487,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Cerebras%20Lifts%20Q4%20Guidance%20Above%20Street%20as%20Management%20Sees%202027%20Revenue%20Tripling.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "汇总 Cerebras Q3 财报后的产能与客户增量信号：管理层将 2026 全年 Core 收入指引中值上调至约 9.5–9.6 亿美元，并披露 2026 年 10 月与微软签署云推理协议（继 AWS、Oracle 后第三家超大规模云客户）；2027 年底前规划交付约 700 MW 数据中心产能（超 75% 位于美国境外）并引入 Flex 与 Sanmina 扩产。大客户与三大云厂集中签约进一步加剧中小客户在 CS-4 爬坡期面临产能挤出的验证压力",
+        "takeaway": "Cerebras Systems（2026Q3 Form 8-K 与 Form 10-Q）已凭借 261 亿美元 RPO、OpenAI 750 MW（至多 2.0 GW）MRA 及 AWS/OCI/第三家超大规模云厂合作完成晶圆级极速推理的商业破局，Q4 指引上调至 3.10–3.30 亿美元验证短期斜率…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.95,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "95c5b1f8b236c0cbbd7cd4e188078967bf7cd6793e76709ae22da9b0a0fc0e7d",
+        "blog_file": "Cerebras Lifts Q4 Guidance Above Street as Management Sees 2027 Revenue Tripling.md"
       },
       {
         "id": "d0215",
@@ -466,10 +503,12 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=RAM%20prices%20could%20be%20cut%20in%20half%20in%202028%20and%20even%20hit%20_pre-AI%20pricing%2C_%20analysts%20say%2C%20but%20Micron%20and%20SK%20Hynix%20w.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "Reports GF Securities analyst Jeff Pu's late-November X post revising 2027 conventional DRAM contract price QoQ growth down from +10%/+7%/+5%/+3% to +6% in Q1, +3% in Q2, and 0% in Q3–Q4 2027. Against an estimated $16/GB 2027 base…",
+        "takeaway": "综合 Micron（FY26 10-K / Q4 财报）、SK Hynix（26Q3 财报）与 TrendForce（11-27 新闻稿），2027–2028 年存储市场「原厂警告长期短缺 vs 机构预测 2028 年合约价腰斩」的真实交集在于「量紧价回与品种脱钩」——原厂 LTA 靠照付不议锁死了过半产出（不锁定 80%–90% 的周期顶点毛利），随着 2027 年中起新晶圆厂爬坡且 PC 出货因存储成本占比冲至 40% 而大跌 20%…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.8,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19",
+        "blog_file": "RAM prices could be cut in half in 2028 and even hit _pre-AI pricing,_ analysts say, but Micron and SK Hynix w.md"
       }
     ],
     "AI训练与数据": [
@@ -497,10 +536,12 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Delete%20the%20Paper%2C%20Beat%20the%20Authors_%20Introducing%20FrontierCS%202.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "BAIR introduces FrontierCS 2, a benchmark of 48 open-ended R&D tasks across 13 CS domains constructed by removing each published paper's key contribution from its repository. Agents get 5 hours with a development workload judge an…",
+        "takeaway": "BAIR 与 FrontierCS 团队（2026-12）通过「删减真实论文仓库 + 5 小时隔离开发反馈 + 全指标全负载隐藏单次验收」揭示，前沿编程智能体在 58%–66.7% 既有 CS 论文任务上已能写出超越原作者基线的代码（甚至在 QuarterPIR 复现 RAID-6 式跨领域结构优化），但约 400 倍的推理成本跨度（\\$0.11 至 \\$26+）、Harness 安全审查截断以及类似 BBQ 电路面积等未计入评分的侧向代价…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
-        "origin_group": "radar"
+        "origin_group": "radar",
+        "item_id": "a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860",
+        "blog_file": "Delete the Paper, Beat the Authors_ Introducing FrontierCS 2.md"
       }
     ],
     "宏观与金融": [

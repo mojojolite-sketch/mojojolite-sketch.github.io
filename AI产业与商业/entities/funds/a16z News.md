@@ -5,7 +5,7 @@
 - 主体类别：💰 基金与投资机构 (Funds)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Substack（a16z News）：[账号主页](https://www.a16z.news/) · 登记对象 `digest-publisher-177a7194f3c0c1dd86913eff`
+  - Substack（a16z News）：[机构／作者主页](https://www.a16z.news/) · 登记对象 `digest-publisher-177a7194f3c0c1dd86913eff`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
@@ -54,9 +54,9 @@
 - How to Win Bots and Influence Purchases（The a16z Show (a16z Podcast)）· [原站](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) · [本地原件](../../../../raw/e2060220af905db8cba6c40c3966b1759fc6b901426bc6401144aa0e01ed67e9) · 版本 `digest-material-e2060220af905db8cba6c40c3966b1759fc6b901426bc6401144aa0e01ed67e9@1`
   > In our first piece on the B2A economy, we argued that agents will increasingly influence what products we buy, which apps we use, and where we spend money - and tokens. — 原文提取
 
-### [Charts of the Week: There is No Gen Z](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)
+### [Charts of the Week: There is No Gen Z（每周图表：不存在统一的 Z 世代）](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)
 
-2026-11-20 · 来源：a16z News · Charts of the Week (Moses Sternstein) · 状态：有来源缺口
+2026-11-20 · 来源：a16z News (Moses Sternstein) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md) · [微信原件](../../../../raw/4fdeffbfb4ffb84bc6034d3358edd6b911fb71bbc929ef2ad78cac26c315cb99) · 固定版本 `digest-material-4fdeffbfb4ffb84bc6034d3358edd6b911fb71bbc929ef2ad78cac26c315cb99@1`
 
@@ -83,9 +83,10 @@
 - `unverified_claim`：实体关系入库跳过 (Substack --partners\_with--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
 - `not_disclosed`：YipitData 银行卡消费面板（截至 2026-11-11）的样本总金额、Top 50 商家完整 50 席明细（原网页以图表图片嵌入）、Muse 与 Instinct 各自独立交易份额，以及剔除 Amazon 后造成的渠道集中度高估幅度均未披露。 [线索](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 - `not_disclosed`：Meta Commerce Manager、Walmart A2A 通道、Shopify Catalog 与 OpenAI Businesses in ChatGPT 等商业目录合作对各家 Agent 推荐排序的具体加权权重，以及测试中到达结账表单（81%）之后的真实支付成功转化率未公开量化。 [线索](https://promptingcompany.com/research/how-personal-agents-choose)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
-- `unavailable`：a16z 原文中引用的 BofA 基金经理调查图表、Ramp 与 Databricks 对比曲线、OpenRouter 份额图以及 Electric Twin《Gen Z is Unbound》完整 PDF 附录未随静态网页 HTML 快照暴露底层 CSV 原始明细表。 [线索](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen)（关联：[《Charts of the Week: There is No Gen Z》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)）
+- `unavailable`：Electric Twin 完整报告《Gen Z is Unbound》PDF（含逐国附录与全部原始图表）需通过官网下载入口获取，本次未读取完整 PDF 附录；a16z News 归档正文中后半段图表细目存在截断。 [线索](https://www.electrictwin.com/research/gen-z-unbound)（关联：[《Charts of the Week: There is No Gen Z（每周图表：不存在统一的 Z 世代）》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)）
+- `not_disclosed`：Electric Twin 合成受众平台的商业定价、单次仿真成本及客户合同金额未公开披露；Pew Research Center 2026 年分平台新闻获取统计的完整抽样误差未在 a16z News 正文列出。 [线索](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen)（关联：[《Charts of the Week: There is No Gen Z（每周图表：不存在统一的 Z 世代）》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)）
 
 - [《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》](../../blogs/Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md)：Andreessen Horowitz (a16z) 早期投后财务合伙人 Ivan Makarov 与 David Borecky 于 2026-12-09 在 a16z News 发布《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》，基于与多家头部会计师事务所收入专家及被投公司财务负责人的访谈，给出 AI 原生公司在 ASC 606 与 IFRS 15 框架下界定委托人/代理人（Gross vs Net）、Token 与 Credit 会计处理、确认时点与董事会分拆口径的四步框架，并引用 Anthropic S-1 第 F-21 页云市场收入确认政策作为实证锚点。
 - [《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)：已通过原文链接及外部权威报道、技术论文完成交叉核查：确认 a16z.news 为 Andreessen Horowitz 官方 Substack 渠道首发原文（2026-12-03），并与 Business Wire 通稿、Bloomberg 估值报道、arXiv:2402.14873 技术报告及 Fast Company/TechCrunch 采访核对边界条件。
 - [《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)：已完整核验 a16z《How to Win Bots and Influence Purchases》（2026-11-23，Olivia Moore & Justine Moore）原文 16,242 字符，并穿透抓取联合实验方 The Prompting Company 原始实测报告《How personal agents choose》（2026-11-10，16,320 字符）以及 Stripe Link × Meta Muse 与 OpenAI ChatGPT Wallet 官方一手发布稿。同时厘清两套核心口径：The Prompting Company 测试 1,270 条提示、11,307 次完成运行（2026-10-22 至 2026-11-08），YipitData 信用卡/借记卡面板（截至 2026-11-11）统计「由个人 Agent 促成（facilitated by）」的交易且剔除 Amazon、未拆分 Muse 与 Instinct。文章正文所称按 Agent 消费额排名的 Top 50 商家榜单在原网页以嵌入式图片图表展示，未附可检索纯文本全表，故 Top 50 完整明细与各家最终成交转化漏斗保留为规范缺口。
-- [《Charts of the Week: There is No Gen Z》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)：a16z Moses Sternstein（2026-11-20）《Charts of the Week: There is No Gen Z》汇总三组一手信号：1) Electric Twin 四国 51,929 份样本实证 Gen Z 政治—国籍分类仅 29%（Boomers ~42%）、100 人同温房精确匹配仅 6.7–9.6%（Boomers 19.8%/~15–20%），伴随 Pew 显示 TikTok 新闻来源从 2020 年 ~20% 升至 2026 年 \>50%；2) Navan 在 FAA 地面停飞期间酒店租车预订翻倍、AI 客服 Ava 对话激增近 5 倍仍守住 ~80% 解决率；3) Gavin Baker TomorrowX 大会上 Stanley Druckenmiller 直言 12 个月可见度史上最低且不参与多空博弈，BofA 调查 38% 基金经理认为企业过度投资、Databricks（~70% 闭源）与 OpenRouter/Ramp 企业 AI 口径剧烈背离。
+- [《Charts of the Week: There is No Gen Z（每周图表：不存在统一的 Z 世代）》](../../blogs/Charts%20of%20the%20Week_%20There%20is%20No%20Gen%20Z.md)：已核验一手主文 a16z News 专栏文章（Moses Sternstein，2026-11-20）与上游研究方 Electric Twin 报告页《Gen Z is Unbound / The Great Unbundling》（Dr Ben Warner、Prof. Michael Muthukrishna、Y. Peneva，51,929 份四国样本），并补充核查 Electric Twin 2026 年 2 月 1,400 万美元累计融资中 Marc Andreessen 的参投关系及 Reddit（NYSE: RDDT）主体背景档案；本轮已将 primary\_sources\[0\].publisher\_accounts\[1\] 的 entry\_kind 修正为 account。

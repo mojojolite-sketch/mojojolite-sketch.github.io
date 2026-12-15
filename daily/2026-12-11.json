@@ -142,7 +142,7 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化",
+      "takeaway": "LLM agents performing multi-step tasks often need earlier observations or action outcomes that are no longer available in the current observation. We call this information decision-critical when changing its value changes the corr…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.81,
       "item_id": "629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978",
@@ -224,12 +224,6 @@
       "source": "arXiv",
       "metric_text": "T2-z 通过 32 维无监督环境潜变量的慢-快交替流匹配训练与测试时冻结主干优化，在不依赖预设物理标签或历史编码器的前提下将 11 项仿真与真机任务平均动作成功率从 33.73% 提升至 72.96%，证明「轻量环境上下文梯度对齐」比参数级…",
       "url": "https://arxiv.org/abs/2610.22364v1"
-    },
-    {
-      "sector": "AI训练与数据",
-      "source": "arXiv",
-      "metric_text": "（本工作台研判）DC-Bench…",
-      "url": "https://arxiv.org/abs/2612.01503v1"
     },
     {
       "sector": "AI产业与商业",
@@ -348,7 +342,7 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DC-Bench_%20Does%20Agent%20Memory%20Keep%20What%20Decisions%20Depend%20On_.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "（本工作台研判）DC-Bench 通过「固定当前观察、单点扰动历史、成对计分」的反事实评测范式，戳破了单轨迹记忆评估中高达数十个百分点的默认动作虚高，并实证揭示「记忆已存住事实（L1）」与「策略真正按事实决策（L2）」之间存在近六成的断层（DC-Ledger 59.4%）；未来 Agent Memory 工程与训练的瓶颈已从单纯的存储召回转向面向动作约束的状态接口设计与决策对比优化",
+        "takeaway": "LLM agents performing multi-step tasks often need earlier observations or action outcomes that are no longer available in the current observation. We call this information decision-critical when changing its value changes the corr…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.81,
         "item_id": "629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978",

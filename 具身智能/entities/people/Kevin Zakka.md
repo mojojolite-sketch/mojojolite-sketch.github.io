@@ -15,7 +15,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)
+### [Closing the loop: How to model the Unitree G1's push-rod ankle in MuJoCo（闭环重建：如何在 MuJoCo 中建模宇树 G1 的推杆式踝关节）](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)
 
 2026-11-17 · 来源：Kevin Zakka & Qiayuan Liao (UC Berkeley BAIR) · 状态：有来源缺口
 
@@ -35,6 +35,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `pending_verification`：文中对电机 ±25 N·m 扭矩余量（LAFAN1 合法样本 \<0.1% 超限）与 256 组 6 秒舞蹈回放失败率（16% vs 20%）均基于 MuJoCo 逆动力学接触力拟合（摩擦系数 0.6）与仿真验证，尚未披露在真实 Unitree G1 硬件上同步采集的推杆应变或电机相电流对账日志。 [线索](https://kzakka.com/closing-the-loop/)（关联：[《Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节》](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)）
+- `pending_verification`：文中对电机 ±25 N·m 扭矩余量（LAFAN1 合法样本 \<0.1% 超限）与 256 组 6 秒舞蹈回放失败率（16% vs 20%）均基于 MuJoCo 逆动力学接触力拟合（摩擦系数 0.6）与仿真验证，尚未披露在真实 Unitree G1 硬件上同步采集的推杆应变或电机相电流对账日志。 [线索](https://kzakka.com/closing-the-loop/)（关联：[《Closing the loop: How to model the Unitree G1's push-rod ankle in MuJoCo（闭环重建：如何在 MuJoCo 中建模宇树 G1 的推杆式踝关节）》](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)）
 
-- [《Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节》](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)：已穿透抓取 kzakka.com/closing-the-loop/ 一手全文与嵌入式 KaTeX 数学源码及可下载模型套件 g1\_ankle\_models.zip（serial.xml / tendon.xml / tendon\_motors.xml / connect.xml / connect\_motors.xml），补全微信转写丢失的 ±15°、16–18°、±25 N·m、±50 N·m、28.5 N·m/rad、14.25 N·m/rad 等全部定量参数与公式，并挂接 Kevin Zakka、Qiayuan Liao、mjlab 与 MuJoCo 本体关系。
+- [《Closing the loop: How to model the Unitree G1's push-rod ankle in MuJoCo（闭环重建：如何在 MuJoCo 中建模宇树 G1 的推杆式踝关节）》](../../blogs/Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md)：已穿透抓取 kzakka.com/closing-the-loop/ 一手全文与嵌入式 KaTeX 数学源码及可下载模型套件 g1\_ankle\_models.zip（serial.xml / tendon.xml / tendon\_motors.xml / connect.xml / connect\_motors.xml），补全微信转写丢失的 ±15°、16–18°、±25 N·m、±50 N·m、28.5 N·m/rad、14.25 N·m/rad 等全部定量参数与公式，并挂接 Kevin Zakka、Qiayuan Liao、mjlab 与 MuJoCo 本体关系。

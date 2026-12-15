@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：Alex Heath 创办的科技报道与播客平台首页 发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources 创始人
+- 定位与说明：发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources 创始人
 - 关联账号与官方入口：
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — Silicon Valley 科技记者与 Sources 创始人
-  - website（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd` — Alex Heath 创办的科技报道与播客平台首页
+  - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
   - youtube（Alex Heath）：[账号主页](https://www.youtube.com/@alexeheath) · 登记对象 `digest-publisher-278390a5e8cb32b6394f6818`
   - youtube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — 发布完整访谈视频与短视频切片
 

@@ -1,0 +1,30 @@
+# Pratik Poudel
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：👤 个人与学者 (People)
+- 定位与说明：—
+- 关联账号与官方入口：
+  - arXiv Author Index（Pratik Poudel）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Poudel%2C+Pratik) · 登记对象 `digest-publisher-d704e92c93c636bb68707b17`
+
+## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Detecting and Mitigating Query-Based System Prompt Leakage Attacks
+
+2026-10-26 · 来源：arXiv:2610.36295 · Detecting and Mitigating · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2610.36295v1) · [本地原件](../../../../raw/cf2cdb6e963aa59147eb5139936c0a22e2164364957705d6565439721aab22ba) · 固定版本 `digest-material-cf2cdb6e963aa59147eb5139936c0a22e2164364957705d6565439721aab22ba@1`
+
+> 【信源巡检核心摘要】 Large Language Models (LLMs) rely on proprietary system prompts to enforce task directives, safety policies, and access controls.
+
+关联一手材料：
+
+- Detecting and Mitigating Query-Based System Prompt Leakage Attacks（Jason Jingzhou Liu）· [原站](https://arxiv.org/abs/2610.36295v1) · [本地原件](../../../../raw/cf2cdb6e963aa59147eb5139936c0a22e2164364957705d6565439721aab22ba) · 版本 `digest-material-cf2cdb6e963aa59147eb5139936c0a22e2164364957705d6565439721aab22ba@1`
+  > 【信源巡检核心摘要】 Large Language Models (LLMs) rely on proprietary system prompts to enforce task directives, safety policies, and access controls. — 原文提取
+
+
+## 2. 研究问题与待核查争议（Questions & Open Debates）
+
+### 📌 归属范围与核验边界
+
+- 《Detecting and Mitigating Query-Based System Prompt Leakage Attacks》：Large Language Models (LLMs) rely on proprietary system prompts to enforce task directives, safety policies, and access controls. These prompts are vulnerable to query-based leakage attacks, where black-box adversaries extract confidential instructions through…

@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 21 | 13 | 11 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 23 | 13 | 12 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 64 | 91 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -55,11 +55,13 @@
 | Bryan Johnson | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Bryan%20Johnson.md) |
 | David Feldman | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/David%20Feldman.md) |
 | Huberman Lab Podcast RSS | [播客 RSS](https://feeds.megaphone.fm/hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 播客音频与单集元数据官方分发源 | [查看档案](people/Huberman%20Lab%20Podcast%20RSS.md) |
+| Jingsong Luo | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jingsong%20Luo.md) |
 | Matthew Budoff | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Matthew%20Budoff.md) |
 | Nick Norwitz | [YouTube](https://www.youtube.com/@nicknorwitzMDPhD) | [The Lipid Energy Model: Reimagining Lipoprote…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9147253/) | 1 | 1 | 4 | Harvard Medical School 医学博士生 / Oxford 神经代谢博士 Nick Norwitz 官方频道 | [查看档案](people/Nick%20Norwitz.md) |
 | Paul Stamets | [个人官网](https://paulstamets.com/) | [Polypore mushroom mycelia as an adjunct to CO…](https://bmcimmunol.biomedcentral.com/articles/10.1186/s12865-026-00809-9) | 1 | 1 | 2 | 关联 Fungi Perfecti, LLC（https://fungi.com/）与 Host Defense 商业线 | [查看档案](people/Paul%20Stamets.md) |
 | paulwei (@coolish) | [X](https://x.com/coolish) | [@coolish (paulwei)：我练肌肉到第19年（2024）](https://x.com/coolish/status/2109113369131180386) +2 | 2 | 3 | 4 | X 创作者 paulwei（粉丝数 69,541） | [查看档案](people/paulwei%20%28%40coolish%29.md) |
 | Peter Attia | [official\_site](https://peterattiamd.com/) | [Erectile dysfunction as an indicator of cardi…](https://peterattiamd.com/erectile-dysfunction-and-cardiovascular-health/) | 1 | 1 | 3 | Medicine 3.0 预防医学与心血管风险管理代表人物 | [查看档案](people/Peter%20Attia.md) |
+| Rui Chen | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Rui%20Chen.md) |
 | Steven Bartlett | [个人官网](https://stevenbartlett.com/) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) | 1 | 1 | 3 | 节目创始人、主持人及 FlightStory Studio 联合创始人 | [查看档案](people/Steven%20Bartlett.md) |
 | Yan Wang | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Yan%20Wang.md) |
 | Yiguo Wang | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Yiguo%20Wang.md) |
@@ -103,7 +105,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[website](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | — | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[Web](https://a16z.com/) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) +1 | 1 | 2 | 2 | — | [查看档案](funds/a16z.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)
@@ -126,7 +128,7 @@
 | BMJ | [Official Site](https://www.bmj.com/) | [Egg consumption and risk of cardiovascular di…](https://pmc.ncbi.nlm.nih.gov/articles/PMC7190072/) | 1 | 1 | 4 | British Medical Journal 出版主体 | [查看档案](labs/BMJ.md) |
 | Brigham Young University | [高校官网](https://www.byu.edu/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 杨百翰大学（细胞生物学与生理学系） | [查看档案](labs/Brigham%20Young%20University.md) |
 | Buck Institute for Research on Aging | [Official Research Institute](https://www.buckinstitute.org/) | [The WHOOP Healthspan Feature: Advancing Perso…](https://assets.ctfassets.net/rbzqg6pelgqa/3ONehqJslbqxI7CQlwGjfT/36429d6f66940e1fd866a772ed5bfc93/WHOOP_2025_White_Paper_Healthspan__6_.pdf) +1 | 2 | 2 | 6 | Independent biomedical research institute focused on aging and chronic… | [查看档案](labs/Buck%20Institute%20for%20Research%20on%20Aging.md) |
-| Capital Medical University | [Capital Medical University](https://www.ccmu.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | 首都医科大学公共卫生学院及环境与衰老北京市重点实验室，Rui Chen 团队主导本项 UK Biobank 研究 | [查看档案](labs/Capital%20Medical%20University.md) |
+| Capital Medical University | [web](https://www.ccmu.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 2 | — | [查看档案](labs/Capital%20Medical%20University.md) |
 | Cell | [Official Site](https://www.cell.com/) | [Ketogenic Diets Alter the Gut Microbiome Resu…](https://pubmed.ncbi.nlm.nih.gov/32437658/) +2 | 2 | 3 | 7 | Cell Press 生命科学期刊集群 | [查看档案](labs/Cell.md) |
 | Central Queensland University | [University Portal](https://www.cqu.edu.au/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +4 | 2 | 5 | 4 | Dean J. Miller 所在睡眠实验室母体机构 | [查看档案](labs/Central%20Queensland%20University.md) |
 | Citizen Science Foundation | [Official Site](https://citizensciencefoundation.org/) | [Carbohydrate Restriction-Induced Elevations i…](https://pmc.ncbi.nlm.nih.gov/articles/PMC11450898/) +1 | 1 | 2 | 4 | Citizen Science Foundation 官网 | [查看档案](labs/Citizen%20Science%20Foundation.md) |
@@ -151,9 +153,9 @@
 | Maastricht University CRIS | [maastrichtuniversity.nl](https://cris.maastrichtuniversity.nl/) | [Sedentary behaviour and cardiometabolic healt…](https://pubmed.ncbi.nlm.nih.gov/40483777/) +1 | 1 | 2 | 3 | — | [查看档案](labs/Maastricht%20University%20CRIS.md) |
 | Metabolic Syndrome and Related Disorders | [期刊官网](https://home.liebertpub.com/publications/metabolic-syndrome-and-related-disorders/167) | [Prevalence of Optimal Metabolic Health in Ame…](https://pubmed.ncbi.nlm.nih.gov/30484738/) | 1 | 1 | 3 | Mary Ann Liebert 旗下代谢综合征研究期刊 | [查看档案](labs/Metabolic%20Syndrome%20and%20Related%20Disorders.md) |
 | Nutrition Reviews | [Oxford Academic](https://academic.oup.com/nutritionreviews) | [Dietary Patterns Associated With Anti-inflamm…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13161761/) | 1 | 1 | 4 | Peer-reviewed nutrition review journal published by Oxford University … | [查看档案](labs/Nutrition%20Reviews.md) |
-| Peking University | [Official Site](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) +1 | 2 | 2 | 5 | 北京大学官方主页 | [查看档案](labs/Peking%20University.md) |
-| PLOS Medicine | [PLOS Medicine](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 1 | PLOS 医学旗舰开放获取期刊，发表 Luo et al. (2026) UK Biobank 腕部加速度计睡眠分期研究 | [查看档案](labs/PLOS%20Medicine.md) |
-| PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 3 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
+| Peking University | [Peking University](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) +1 | 2 | 2 | 6 | 北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构 | [查看档案](labs/Peking%20University.md) |
+| PLOS Medicine | [web](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 2 | — | [查看档案](labs/PLOS%20Medicine.md) |
+| PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 4 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
 | Queen Mary University of London | [qmul.ac.uk](https://www.qmul.ac.uk/) | [Vitamin D supplementation to prevent acute re…](https://pubmed.ncbi.nlm.nih.gov/39993397/) +1 | 1 | 2 | 3 | BMJ 2017 个体数据汇总主导机构 | [查看档案](labs/Queen%20Mary%20University%20of%20London.md) |
 | The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +4 | 4 | 5 | 9 | PMID 43103468 原始发表期刊官网 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Diary Of A CEO | [podcast\_rss](https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn)、[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644)、[YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) +1 | 1 | 2 | 3 | Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CE… | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
@@ -165,7 +167,7 @@
 | Translational Andrology and Urology | [web](https://tau.amegroups.org/) | [Wearable penile devices: the TechRing (Saffat…](https://pubmed.ncbi.nlm.nih.gov/39974806/) | 1 | 1 | 3 | 发表 2025 年穿戴式阴茎勃起监测设备述评 | [查看档案](labs/Translational%20Andrology%20and%20Urology.md) |
 | Tsinghua University | [Official Website](https://www.tsinghua.edu.cn/) | [A gut-derived hormone regulates cholesterol m…](https://pubmed.ncbi.nlm.nih.gov/38503280/) | 1 | 1 | 4 | 全库产出 356 篇、6 篇入选 Top 50 | [查看档案](labs/Tsinghua%20University.md) |
 | Tufts Food is Medicine Institute | [Official Site](https://tuftsfoodismedicine.org/) | [Medically tailored meals receipt and healthca…](https://pubmed.ncbi.nlm.nih.gov/42230753/) +1 | 1 | 2 | 2 | Tufts Food is Medicine Institute | [查看档案](labs/Tufts%20Food%20is%20Medicine%20Institute.md) |
-| UK Biobank | [Official Site](https://www.ukbiobank.ac.uk/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) +1 | 2 | 2 | 5 | 英国生物样本库 | [查看档案](labs/UK%20Biobank.md) |
+| UK Biobank | [UK Biobank](https://www.ukbiobank.ac.uk/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) +1 | 2 | 2 | 6 | 英国生物样本库，覆盖 502,129 名基线参与者及 95,559 名完整 7 天加速度计佩戴子队列 | [查看档案](labs/UK%20Biobank.md) |
 | University of Antwerp | [University Portal](https://www.uantwerpen.be/) | [A performance validation of six commercial wr…](https://pmc.ncbi.nlm.nih.gov/articles/PMC12038347/) | 1 | 1 | 2 | Schyvens et al. 2025 独立 PSG 验证团队机构 | [查看档案](labs/University%20of%20Antwerp.md) |
 | University of Connecticut | [Official Site](https://uconn.edu/) | [Plasma LDL and HDL characteristics and carote…](https://pmc.ncbi.nlm.nih.gov/articles/PMC1386675/) | 1 | 1 | 4 | 康涅狄格大学官方主页 | [查看档案](labs/University%20of%20Connecticut.md) |
 | University of Helsinki | [helsinki.fi](https://www.helsinki.fi/) | [Zinc lozenges and the common cold: a meta-ana…](https://pubmed.ncbi.nlm.nih.gov/28515951/) | 1 | 1 | 3 | JRSM Open 2017 锌含片与 Cochrane 2013 维C综述通讯作者单位 | [查看档案](labs/University%20of%20Helsinki.md) |
