@@ -9,7 +9,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)
+### [SageVLA-A2：统一多模态自回归与真机零样本操作实证](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)
 
 2026-12-07 · 来源：Shanghai AI Laboratory (Physical Intelligence Team) · 状态：有来源缺口
 
@@ -29,8 +29,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：论文与开源仓库未披露 260,000 步（全局批次 1,600）预训练所使用的具体 GPU 卡数、集群总训练小时数及算力 FLOPs 消耗。（关联：[《SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)）
-- `not_disclosed`：对预训练未见本体 Galbot G1 仅在项目主页展示了零样本 IDM 未来帧预测的交互式推演，未披露闭环真机操作定量成功率测试结果。（关联：[《SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)）
-- `unavailable`：截至收录核查时，GitHub 仓库中的 RoboDojo、X2Real 与 WET-OP Bench 专项微调脚本及评测入口在 README TODO 列表中仍标注为即将发布（coming soon）。 [线索](https://github.com/Sage-PhysicalAI/SageVLA-A-series)（关联：[《SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)）
+- `not_disclosed`：论文与开源仓库未披露 260,000 步（全局批次 1,600）预训练所使用的具体 GPU 卡数、集群总训练小时数及算力 FLOPs 消耗。（关联：[《SageVLA-A2：统一多模态自回归与真机零样本操作实证》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)）
+- `not_disclosed`：对预训练未见本体 Galbot G1 仅在项目主页展示了零样本 IDM 未来帧预测的交互式推演，未披露闭环真机操作定量成功率测试结果。（关联：[《SageVLA-A2：统一多模态自回归与真机零样本操作实证》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)）
+- `unavailable`：截至收录核查时，GitHub 仓库中的 RoboDojo、X2Real 与 WET-OP Bench 专项微调脚本及评测入口在 README TODO 列表中仍标注为即将发布（coming soon）。 [线索](https://github.com/Sage-PhysicalAI/SageVLA-A-series)（关联：[《SageVLA-A2：统一多模态自回归与真机零样本操作实证》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)）
 
-- [《SageVLA-A2：统一多模态自回归推理，探索真机零样本指令跟随》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)：已定位并穿透读取上游一手文献与开源仓库：arXiv 论文 2612.06090v1（2026-12-03 提交）、官方项目主页 sage-physicalai.github.io/sagevla-a2/、GitHub 代码仓 Sage-PhysicalAI/SageVLA-A-series 及 Hugging Face 模型集合 InternRobotics/SageVLA-A2-base 等，核实了网络架构、训练超参、数据配比、真机零样本前提条件及仿真基准数据。
+- [《SageVLA-A2：统一多模态自回归与真机零样本操作实证》](../../blogs/SageVLA-A2%EF%BC%9A%E7%BB%9F%E4%B8%80%E5%A4%9A%E6%A8%A1%E6%80%81%E8%87%AA%E5%9B%9E%E5%BD%92%E6%8E%A8%E7%90%86%EF%BC%8C%E6%8E%A2%E7%B4%A2%E7%9C%9F%E6%9C%BA%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%8C%87%E4%BB%A4%E8%B7%9F%E9%9A%8F.md)：已定位并穿透读取上游一手文献与开源仓库：arXiv 论文 2612.06090v1（2026-12-03 提交）、官方项目主页 sage-physicalai.github.io/sagevla-a2/、GitHub 代码仓 Sage-PhysicalAI/SageVLA-A-series 及 Hugging Face 模型集合 InternRobotics/SageVLA-A2-base 等，核实了网络架构、训练超参、数据配比、真机零样本前提条件及仿真基准数据。

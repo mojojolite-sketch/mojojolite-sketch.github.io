@@ -9,7 +9,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [DeepSeek的低价底气：超11万TB缓存池曝光！](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)
+### [DeepSeek V4.1 Flash 推理架构与百 PiB 级 3FS 缓存池工程拆解](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)
 
 2026-12-07 · 来源：DeepSeek-AI · 状态：有来源缺口
 
@@ -31,7 +31,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：DeepInfer 开源仓库明确未包含生产级 3FS kvcache-store 管理系统、VE/P/D 跨节点分离调度器及副本负载均衡器源码，官方说明该部分与内部基础设施深度耦合，外部开发者无法仅凭开源仓库直接复现完整线上服务。 [线索](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md)（关联：[《DeepSeek的低价底气：超11万TB缓存池曝光！》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)）
-- `not_disclosed`：官方未披露 100 PiB 3FS 缓存池对应的确切在线 GPU 总卡数、存储集群硬件采购 CapEx 与折旧摊销占比，亦未公开多硬件集群之间（SM100 与昇腾 950DT）各自的日均 Token 流量分布。 [线索](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md)（关联：[《DeepSeek的低价底气：超11万TB缓存池曝光！》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)）
+- `not_disclosed`：DeepInfer 开源仓库明确未包含生产级 3FS kvcache-store 管理系统、VE/P/D 跨节点分离调度器及副本负载均衡器源码，官方说明该部分与内部基础设施深度耦合，外部开发者无法仅凭开源仓库直接复现完整线上服务。 [线索](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md)（关联：[《DeepSeek V4.1 Flash 推理架构与百 PiB 级 3FS 缓存池工程拆解》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)）
+- `not_disclosed`：官方未披露 100 PiB 3FS 缓存池对应的确切在线 GPU 总卡数、存储集群硬件采购 CapEx 与折旧摊销占比，亦未公开多硬件集群之间（SM100 与昇腾 950DT）各自的日均 Token 流量分布。 [线索](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md)（关联：[《DeepSeek V4.1 Flash 推理架构与百 PiB 级 3FS 缓存池工程拆解》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)）
 
-- [《DeepSeek的低价底气：超11万TB缓存池曝光！》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)：已穿透定位并读取上游一手信源：GitHub 官方仓库 deepseek-ai/DeepInfer 中的《DeepSeek V4.1 Flash Inference Deployment Q&A》全文（含 2026 年 11 月末昇腾 950DT 与 SM100 指标更新）、DeepInfer README，以及 DeepSeek 官方 API 文档中的 Models & Pricing 与 Context Caching 规范。经核查，外部报道中的 11 万 TB 对应官方披露的约 100 PiB（按十进制 TB 折算约 11.26 万 TB）3FS SSD 缓存池，50 倍缓存命中价差与 8.5 倍示例账单降幅均可在官方公开定价与部署问答中复核，同时已识别闭源组件与未披露物理冗余成本边界。
+- [《DeepSeek V4.1 Flash 推理架构与百 PiB 级 3FS 缓存池工程拆解》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)：已穿透定位并读取上游一手信源：GitHub 官方仓库 deepseek-ai/DeepInfer 中的《DeepSeek V4.1 Flash Inference Deployment Q&A》全文（含 2026 年 11 月末昇腾 950DT 与 SM100 指标更新）、DeepInfer README，以及 DeepSeek 官方 API 文档中的 Models & Pricing 与 Context Caching 规范。经核查，外部报道中的 11 万 TB 对应官方披露的约 100 PiB（按十进制 TB 折算约 11.26 万 TB）3FS SSD 缓存池，50 倍缓存命中价差与 8.5 倍示例账单降幅均可在官方公开定价与部署问答中复核，同时已识别闭源组件与未披露物理冗余成本边界。

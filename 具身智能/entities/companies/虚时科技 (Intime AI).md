@@ -13,7 +13,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [具身智能的仿真热潮，又回来了？](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)
+### [虚时科技何泳澔：具身仿真升温与 Real-Sim Loop 工程闭环](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)
 
 2026-12-07 · 来源：智见RoboWeek（特约作者：虚时科技CTO 何泳澔） · 状态：有来源缺口
 
@@ -33,7 +33,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：原文未披露所指近两个月涌现的学术论文清单、基模厂具身仿真招聘具体对象，以及任何真机与仿真训练对比的定量实验指标与客户交付样本。（关联：[《具身智能的仿真热潮，又回来了？》](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
-- `pending_verification`：原文声称仿真数据「完全支持模型的零样本真机泛化」，但未提供零样本迁移消融数据，且与后文「真机现场失误仍需反查仿真漏掉的真实条件」存在张力，零样本泛化边界待独立真机基准验证。（关联：[《具身智能的仿真热潮，又回来了？》](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
+- `not_disclosed`：原文未披露所指近两个月涌现的学术论文清单、基模厂具身仿真招聘具体对象，以及任何真机与仿真训练对比的定量实验指标与客户交付样本。（关联：[《虚时科技何泳澔：具身仿真升温与 Real-Sim Loop 工程闭环》](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
+- `pending_verification`：原文声称仿真数据「完全支持模型的零样本真机泛化」，但未提供零样本迁移消融数据，且与后文「真机现场失误仍需反查仿真漏掉的真实条件」存在张力，零样本泛化边界待独立真机基准验证。（关联：[《虚时科技何泳澔：具身仿真升温与 Real-Sim Loop 工程闭环》](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)）
 
-- [《具身智能的仿真热潮，又回来了？》](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)：已核查确认本文为虚时科技（Intime AI）CTO何泳澔应智见RoboWeek邀请撰写的中文原创署名特约专栏，而非海外文献编译转述。同时通过外部检索核实了虚时科技的公司主体、融资进度、核心产品线（Code-to-Space、AnySceneGen、IntimeVerse）及何泳澔从地瓜机器人离职并出任虚时科技CTO的背景与产业立场。
+- [《虚时科技何泳澔：具身仿真升温与 Real-Sim Loop 工程闭环》](../../blogs/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E4%BB%BF%E7%9C%9F%E7%83%AD%E6%BD%AE%EF%BC%8C%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%EF%BC%9F.md)：已核查确认本文为虚时科技（Intime AI）CTO何泳澔应智见RoboWeek邀请撰写的中文原创署名特约专栏，而非海外文献编译转述。同时通过外部检索核实了虚时科技的公司主体、融资进度、核心产品线（Code-to-Space、AnySceneGen、IntimeVerse）及何泳澔从地瓜机器人离职并出任虚时科技CTO的背景与产业立场。

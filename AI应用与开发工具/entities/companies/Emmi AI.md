@@ -14,7 +14,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)
+### [NVIDIA CANTO：原生 NURBS 几何 Transformer 神经算子与可微 CAD 逆向气动优化](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)
 
 2026-12-09 · 来源：NVIDIA Research AI-Aided Engineering (arXiv:2609.36806) · 状态：有来源缺口
 
@@ -29,7 +29,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：arXiv:2609.36806 与 NVIDIA Research CANTO 项目页尚未开源模型推理代码、预训练权重及 NURBS boundary-first untrimming 脚本，外部暂无法直接复现 Table 1 与 Table 11 耗时。 [线索](https://arxiv.org/abs/2609.36806)（关联：[《NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）
-- `pending_verification`：CANTO 仅在汽车与飞机外气动定常 CFD 基准完成评测，尚未在三维结构力学、流固耦合及无参数树旧工业装配体上验证去裁剪与梯度逆向设计的工程可用性。 [线索](https://research.nvidia.com/labs/aie/canto/)（关联：[《NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）
+- `not_disclosed`：arXiv:2609.36806 与 NVIDIA Research CANTO 项目页尚未开源模型推理代码、预训练权重及 NURBS boundary-first untrimming 脚本，外部暂无法直接复现 Table 1 与 Table 11 耗时。 [线索](https://arxiv.org/abs/2609.36806)（关联：[《NVIDIA CANTO：原生 NURBS 几何 Transformer 神经算子与可微 CAD 逆向气动优化》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）
+- `pending_verification`：CANTO 仅在汽车与飞机外气动定常 CFD 基准完成评测，尚未在三维结构力学、流固耦合及无参数树旧工业装配体上验证去裁剪与梯度逆向设计的工程可用性。 [线索](https://research.nvidia.com/labs/aie/canto/)（关联：[《NVIDIA CANTO：原生 NURBS 几何 Transformer 神经算子与可微 CAD 逆向气动优化》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)）
 
-- [《NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)：已穿透 NVIDIA Research CANTO 官方项目页与 arXiv:2609.36806 全文（HTML 25 页 15 表），核对四数据集相对 L2 误差表、推理显存分块与 NURBS 去裁剪端到端管线耗时权衡，显式标注与同批 PhysicsX/Siemens 导读及库内 BeyondMath/OpenAI 导读的交叉引用；微信触发稿退居 trigger\_source。
+- [《NVIDIA CANTO：原生 NURBS 几何 Transformer 神经算子与可微 CAD 逆向气动优化》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)：已穿透 NVIDIA Research CANTO 官方项目页与 arXiv:2609.36806 全文（HTML 25 页 15 表），核对四数据集相对 L2 误差表、推理显存分块与 NURBS 去裁剪端到端管线耗时权衡，显式标注与同批 PhysicsX/Siemens 导读及库内 BeyondMath/OpenAI 导读的交叉引用；微信触发稿退居 trigger\_source。

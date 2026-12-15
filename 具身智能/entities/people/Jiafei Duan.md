@@ -23,7 +23,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [2026 年具身智能领域引用量最高的 50 篇论文](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)
+### [2026 年机器人学习 arXiv 论文计量与高引 Top 50 拆解](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)
 
 2026-12-07 · 来源：Top 10 in Robot Learning 2026 (Jiafei Duan / NUS MAGIC Lab) · Top 3 Verified arXiv Papers · 状态：有来源缺口
 
@@ -43,6 +43,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Robot Learning 2026 榜单未纳入无公开 API 的 Google Scholar 引用数，且 Top 50 中第 4 至第 50 名除此前工作台已单独收录篇目外，其余 40 余篇仅基于 papers.json 元数据核验引用/机构/Stars，未逐篇穿透全文 PDF 验证真机消融边界。 [线索](https://jiafei1224.github.io/top10robotlearning2026.github.io/)（关联：[《2026 年具身智能领域引用量最高的 50 篇论文》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)）
+- `not_disclosed`：Robot Learning 2026 榜单未纳入无公开 API 的 Google Scholar 引用数，且 Top 50 中第 4 至第 50 名除此前工作台已单独收录篇目外，其余 40 余篇仅基于 papers.json 元数据核验引用/机构/Stars，未逐篇穿透全文 PDF 验证真机消融边界。 [线索](https://jiafei1224.github.io/top10robotlearning2026.github.io/)（关联：[《2026 年机器人学习 arXiv 论文计量与高引 Top 50 拆解》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)）
 
-- [《2026 年具身智能领域引用量最高的 50 篇论文》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)：已穿透定位上游项目 Top 10 in Robot Learning 2026（Jiafei Duan 维护），拉取 README.md 方法论与 papers.json 全量 10,308 篇原始记录校验 Top 50、国别/机构分布、Citations/day 及 GitHub Stars，并核查前 3 名高引论文 arXiv 原文摘要；微信触发稿（human five）退居 trigger\_source。
+- [《2026 年机器人学习 arXiv 论文计量与高引 Top 50 拆解》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)：已穿透定位上游项目 Top 10 in Robot Learning 2026（Jiafei Duan 维护），拉取 README.md 方法论与 papers.json 全量 10,308 篇原始记录校验 Top 50、国别/机构分布、Citations/day 及 GitHub Stars，并核查前 3 名高引论文 arXiv 原文摘要；微信触发稿（human five）退居 trigger\_source。

@@ -1,5 +1,5 @@
 ---
-title: "Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开始分层"
+title: "Google Gemini 4 持久化隐式缓存与 MiniMax MFlashKV：长上下文 Agent 的 SSD KV 分层实证"
 type: blog_digest
 sector: "分布式计算"
 source: "Google Gemini API / MiniMax"
@@ -9,6 +9,7 @@ material_version: "digest-material-1cd13a9af6885f59d67d2ef2398ad77c71bca19276742
 origin_url: "https://ai.google.dev/gemini-api/docs/caching"
 trigger_source: "NeuralTalk"
 trigger_url: "https://mp.weixin.qq.com/s/nCwSQ2YdWurYejTGFGr0bw"
+trigger_title: "Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开始分层"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
@@ -20,65 +21,43 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "inline_pr
 ---
 
 <a id="digest-1cd13a9af6885f59"></a>
-# Google 和 MiniMax 同时把 SSD 放进推理链路：Agent 的 KV Cache 开始分层
+# Google Gemini 4 持久化隐式缓存与 MiniMax MFlashKV：长上下文 Agent 的 SSD KV 分层实证
 
 2026-12-08 · Google Gemini API / MiniMax · 有来源缺口
 
 [本地原件归档](../../../raw/1cd13a9af6885f59d67d2ef2398ad77c71bca19276742cfdd93c2e83f0851f67) · 固定材料版本 `digest-material-1cd13a9af6885f59d67d2ef2398ad77c71bca19276742cfdd93c2e83f0851f67@1` · [一手原站](https://ai.google.dev/gemini-api/docs/caching) · [触发线索（NeuralTalk）](https://mp.weixin.qq.com/s/nCwSQ2YdWurYejTGFGr0bw)
 
-### 定义、背景归属与实证边界
-- ==长上下文推理 SSD KV 分层存储（定义）==：在大模型多轮 Agent 与超长上下文推理链路中，将 KV Cache 从高成本但容量受限的 HBM 与主机 DRAM 延伸至企业级 NVMe SSD，通过请求级前缀持久化（Google Gemini 4）或层间两步前瞻稀疏预取与页对齐异步 I/O（MiniMax MFlashKV）降低显存占用并维持解码吞吐。
-- 背景与归属：两项一手进展均于 2026 年 12 月 7 日前后对外披露。Google Gemini API 团队工程师 Patrick Loeber 与官方 Context Caching 文档公布了 Gemini 4 系列模型的持久化隐式缓存升级；MiniMax 联合北京大学与中国科学院大学团队在 MIT 协议下开源 MiniMax-AI/MFlashKV 仓库并发布技术报告《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》，同步披露其面向 MiniMax M4（MiniMax-M4）的推理底座。利益披露与立场方面，Google 侧旨在优化 Gemini API 多轮 Agent 用户的缓存命中率与推理经济性；MiniMax 侧则围绕自主旗舰模型在 HBM 受限与国产算力（如华为 Ascend 950DT / 950 AIV）环境下的大规模强化学习与并发推理降本增效。
-- 实证与边界：Google 公布自 11 月 29 日以来全球缓存未命中约减半、多数场景命中率提升 10% 以上，Gemini 4 SSD 缓存最长保留 12 小时并保持 95% 折扣（按原价 5% 计费），但采用尽力而为（best-effort）策略且排除零数据保留（ZDR）例外项目。MiniMax 在 4 节点 32 块 SSD 集群上回放 429 个 DeepSWE 会话（51,225 次请求，平均 prompt 114.4K token）显示，768 并发时达到全 HBM 方案吞吐的 99.3%（38.5K 对 38.8K token/s，读取停顿 1.7%），在 25 ms 中位 TPOT 目标下达到 53.8K token/s（全 HBM 的 1.39 倍）；实证边界在于上述数值均为 MiniMax 内部回放自测，尚无第三方独立复现，且 MFlashKV 需要模型-存储协同训练，开源仓库目前未包含索引器与 M4 模型权重。
+## 观点
+
+- 观点：长上下文 Agent 推理正推动 KV Cache 由单一 HBM 向「HBM 热池 + 共享 NVMe SSD 全量历史」演化；Google Gemini 4 靠零存储费与 95% 折扣直接改善跨轮 API 经济性，而 MiniMax MFlashKV 虽在 25 ms 延迟下将吞吐推至全 HBM 的 1.39 倍，其复用仍高度受制于模型-存储协同训练与裸盘驱动白名单。
+- 定义：将多轮 Agent 推理 KV Cache 延伸至 NVMe SSD 的两条工程路径——请求级前缀持久化（Gemini 4）与层间两步前瞻稀疏预取加 4 KiB 异步直读（MFlashKV）。
+- 背景与归属：2026-12-07 前后由 Google Gemini API 团队（Patrick Loeber 及官方文档）与 MiniMax 联合北大/国科大开源仓库及报告披露；利益披露：Google 服务商业 API 留存，MiniMax 面向自主 M4 模型在 HBM 受限及国产算力下降本增效。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · MiniMax-M4 agentic benchmark results and decoding throughput](assets/auto_web_1cd13a9a_fig1.webp)
+![原论文 p.35 · MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Perfor](assets/auto_pdf_1cd13a9a_p35.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、Google Gemini 4：请求级 RAM 与加密 SSD 双层隐式缓存
+## 双路径机制拆解
 
-Google 在 Gemini 4 全系模型（含 Gemini 4 Neon、Carbon、Hydrogen 与 Argon）与 Interactions API 中仅保留隐式缓存（Implicit Caching），移除手动 `cachedContents` 生命周期管理。多轮 Agent 会话重复提交系统提示、工具定义与历史记录时，服务端对 token 化请求执行从首个 token 开始的最长前缀匹配，最低触发门槛为 4096 token。
+- Google Gemini 4 请求级双层隐式缓存：全系移除手动 `cachedContents`，统一走隐式最长前缀匹配（门槛 4096 token）；内存逐出前缀转入项目隔离加密 SSD 最长保留 12 小时（RAM 24 小时），零存储费且同享 95% 折扣（按 5% 计费）。
+- 请求严格按「模型配置（`thinking_level` 置顶，中途改即 100% 失效）、 工具声明、`system_instruction`、历史轮次」四段序列化，每次强制以原价重算上一轮末至少 2050 token；11-29 以来全球未命中减半、多数场景命中率升 >10%，但属 best-effort 且排除 ZDR 例外项目。
+- MiniMax MFlashKV 层间稀疏预取与 4 KiB 对齐：面向 MiniMax M4（2.74T 总参/66B 激活、1M 上下文、68 层 MSA2），DeepSWE 单会话历史 KV 中位 5.48 GB，NVMe SSD 单位成本（\$1.25/GB）较 HBM（\$220/GB）低 99.4%（176 倍）。
+- 系统以两层前瞻（第 L-2 层预选第 L 层 Top-128 块与第 L-1 层计算重叠）、Softmax Pool + FP4 索引（体积压 14.2 倍至 288 字节常驻 HBM，经 420B token 续训与 KL 蒸馏将 RULER-32K 检索由 32.8% 恢复至 99.8%）、MQA FP8 16-token 精准 4 KiB 页对齐、跨层 exact-LRU 池（命中率 81.6% 升至 90.5%，SSD 读降 25%）及 `mflashkv_target.ko` 裸盘异步 I/O（支持 CUDA SM90+ 与 Ascend 950 AIV）隐藏读取延迟。
 
-根据 Gemini API 官方文档，Gemini 4 在原有最高 24 小时 best-effort RAM 缓存之外新增持久化层：被内存逐出的前缀会转入按项目隔离的加密 SSD，自创建起最长保留 12 小时（内存逐出不重置计时器）。SSD 缓存不额外收取存储费，命中后与 RAM 命中同样享受 95% 的输入单价折扣（即命中部分仅按普通输入单价的 5% 计费）。在隐私与数据治理上，SSD 持久层适用 Google 默认加密且不用于付费服务模型训练；即使在 Interactions API 设置 `store=False` 关闭服务端对话存储，仍可使用包含 SSD 持久层在内的隐式缓存，但已获批 ZDR 例外的项目继续限制为 RAM-only 路径。
+## 横向对比
 
-为保证前缀复用，Gemini 4 将每个请求严格按四段顺序序列化：
-- 第一段为模型配置与内置服务端工具，首项即 `thinking_level`（会话中途修改将使 100% 缓存失效），随后是 JSON 模式通用指令及 `code_execution`、`google_search`、`url_context` 等服务端工具；
-- 第二段为工具与函数声明（序列化位置先于 `system_instruction`），依次为内置工具、按名称字母排序的 `tool_search` 与 `defer_loading: true` 延迟工具、非延迟自定义函数及 MCP 工具；
-- 第三段为开发者静态 `system_instruction`；
-- 第四段为按时间正序排列的历史对话轮次、最新用户 turn 前由服务端注入的 JSON Schema 与 grounding 上下文，以及末尾包含时间戳与请求 ID 的动态输入。
+| 维度 | Google Gemini 4 持久化隐式缓存 | MiniMax MFlashKV（配合 MSA2 / M4） |
+|---|---|---|
+| 优化位置与介质 | 请求入口跨轮前缀复用；RAM 24h + 加密 SSD 12h | 层间活跃会话读取；HBM 热池 + 共享 NVMe SSD 池 |
+| 模型改造要求 | 服务端无感，开发者稳定 Prompt 顺序即可 | 须模型-存储 Co-Design 与约 420B token 恢复训练 |
+| 实测关键指标 | 命中率 +10%+，全球未命中减半，95% 折扣 | 768 并发达全 HBM 99.3%（38.5K tok/s，14.2 ms TPOT）；1152 并发 47.6K（全 HBM 骤降至 2.1K）；25 ms 下 1920 并发达 53.8K（全 HBM/HiCache 1.39 倍、Janus 1.5–1.8 倍） |
+| 开放与可用性 | 商业闭源 API | MIT 开源 4 KiB I/O 引擎；索引器与 M4 权重未释放 |
 
-在计费与多轮重算规则上，Gemini 4 对每次请求强制以标准输入价格重算上一轮末尾至少 2050 token 的尾部窗口。当新一轮追加内容（含思考 token、工具调用与返回结果）达到或超过 2050 token 时，上一轮全部前缀均可被缓存命中；若新增不足 2050 token，缓存查找会回退并重算上一轮末 2050 token。
+## 交叉核查与口径边界
 
-### 二、MiniMax MFlashKV：活跃会话层间稀疏预取与 4 KiB 异步直读
-
-MiniMax M4 采用原生多模态 MoE 架构，总参数 2.74T、激活参数 66B，支持 1M token 上下文与 68 层 MSA2（MiniMax Sparse Attention 2）稀疏注意力。针对多轮编码 Agent 场景（DeepSWE 生产轨迹中单会话历史 KV 中位数达 5.48 GB），大量等待工具调用的暂停会话会使双节点集群（4 TB 主机 DRAM）迅速溢出。MiniMax 估算 HBM 单位容量成本约 220 美元/GB，企业级 NVMe SSD 约 1.25 美元/GB（相差 176 倍，单 GB 成本下降 99.4%）。MFlashKV 将完整历史 KV 放入共享 SSD 池，仅在 HBM 保留压缩索引、sink/local 固定块、热点 KV 池与接收缓冲区。
-
-MFlashKV 的核心工程机制拆解为五部分：
-- ==两层前瞻选择（Lookahead）==：为把 SSD 读取延迟隐藏在计算内，系统在第 L-2 层 MoE 计算前提取残差隐藏状态，经目标第 L 层的 RMSNorm（训练时对早期状态执行 stop-gradient）与索引投影，提前运行第 L 层索引器（16 个查询头、1 个共享 128 维键头），选出分数最高的 Top-k（k=128）历史块。索引扫描与第 L-2 层 MoE 重叠，KV 传输与完整第 L-1 层计算重叠，目标第 L 层直接消费就绪块，无漏块补读。
-- ==Softmax Pool 与 FP4 索引压缩==：针对长历史扫描开销，每 4 个连续索引键构成一个窗口，由每层可学习探针计算 Softmax 权重聚合为 1 个池化键并量化为 FP4（每个池化键含尺度占 72 字节）。每个 16-token 块由 4096 字节（FP16）压缩至 288 字节（即 18 字节/token/层），体积缩小 14.2 倍，使完整索引得以常驻 HBM。本工作台核查论文披露细节显示，若对未适配模型直接启用两层前瞻与 4 倍 Softmax Pool，RULER-32K 多键检索准确率会由 81.8% 跌至 32.8%，MiniMax 通过约 420B token 继续训练结合窗口级 KL 蒸馏将多键检索恢复至 99.8%。
-- ==4 KiB 页对齐共享 KV 布局==：主分支采用共享 KV 的 MQA 结构，128 个查询头共享每 token 1 个 256 维向量（前 64 维施加 RoPE 作 Key，后 192 维复用为 Value）。按 FP8 存储时，16 个 token 恰占 4096 字节（4 KiB），使逻辑选块、HBM 缓存槽位与 NVMe SSD 物理页实现 1:1 对齐，单次未命中对应一次精准 4 KiB 读取。
-- ==跨层共享 exact-LRU HBM 池==：每颗 GPU 维护跨层、跨请求共享的 exact-LRU 池，按去重后的 Top-k 块编号分配槽位。Prefill 结束时利用末尾最多 512 token 选中的历史块预热 decode 缓存，据报告将单请求平均缓存命中率从 81.6% 提至 90.5%，解码阶段 SSD 读取量降低 25%。
-- ==异步双阶段 GPU 驱动 I/O==：开源引擎通过 `mflashkv_target.ko` 内核模块接管离线 NVMe 控制器并暴露 4 KiB 块接口，消除逐次 CPU 提交与 GPU 轮询开销。在 NVIDIA CUDA SM90+ 上由 GPU warp 通过 DOCA GPUNetIO 驱动 RoCEv2 RDMA 队列；在 Ascend 950 AIV 上通过 UDMA 访问本地 CPU URMA 端点。
-
-### 三、高并发实测表现、横向对比与工程限制
-
-在 429 个 DeepSWE 会话、51,225 次请求（10 倍复制回放，平均 prompt 114.4K token，含历史约 113.8K、新输入约 0.65K、输出约 0.77K）及 4 节点 32 块低延迟 NVMe SSD 的测试中，MFlashKV 与全 HBM、节点本地 DRAM、SGLang HiCache 及预测式预取系统 Janus 的表现如下：
-
-| 对比维度 | Google Gemini 4 持久化隐式缓存 | MiniMax MFlashKV（配合 MSA2 / M4） |
-| :--- | :--- | :--- | 
-| 优化位置 | 请求入口处（跨请求/跨轮次前缀复用） | 模型层计算间（活跃会话逐层历史读取） |
-| 存储层级 | RAM（最长 24h）+ 加密 SSD（最长 12h） | HBM（压缩索引与热块）+ 共享 NVMe SSD 池 |
-| 核心机制 | 最长前缀匹配、4096 门槛、2050 尾部重算 | 两层前瞻、Softmax Pool FP4 索引、4 KiB 页对齐 |
-| 模型改造要求 | 服务端无感，开发者仅需稳定 Prompt 顺序 | 需模型-存储 Co-Design 与约 420B token 恢复训练 |
-| 实测关键指标 | 命中率提升超 10%，全球未命中减半，95% 折扣 | 768 并发达全 HBM 99.3%；25 ms 延迟下 53.8K tok/s（1.39 倍） |
-| 开放与可用性 | Gemini API 商业闭源服务 | MIT 开源底层 4 KiB I/O 引擎；索引器与 M4 权重未随仓释放 |
-
-具体并发拐点数据表明：在 768 并发会话（KV 仍可装入 HBM）时，MFlashKV 输出吞吐为 38.5K token/s（全 HBM 为 38.8K token/s，占比 99.3%），中位 TPOT 保持 14.2 ms，读取停顿仅占 decode 时间的 1.7%（Janus 为 23.4%）。当并发升至 1152 会话（KV 溢出 HBM 与主机 DRAM）时，全 HBM 因频繁驱逐重算骤降至 2.1K token/s，HiCache 为 38.6K token/s，节点本地 DRAM 为 42.9K token/s（19.5 ms TPOT），而共享池架构的 MFlashKV 达到 47.6K token/s，中位 TPOT 为 17.1 ms，读取停顿降至 0.8%。按中位 TPOT 不超过 25 ms 的服务边界比较，MFlashKV 在 1920 并发下达到 53.8K token/s，分别相当于全 HBM 与 HiCache 上限的 1.39 倍、DRAM 方案的 1.25 倍，以及 Janus 的 1.5 至 1.8 倍（中位延迟降低 48% 至 52%）。
-
-本工作台核查开源代码与工程文档后识别出三项实操限制：第一，MFlashKV 属于模型与存储深度协同设计，无法作为免训练插件直接加速现成开源模型权重；第二，`mflashkv_target.ko` 会解绑 Linux 原生 `nvme` 驱动并直接对 namespace 1 执行裸 4 KiB 块写操作，当前源码级 PCI 厂商白名单仅涵盖 DapuStor、Samsung 与 Huawei 控制器；第三，MIT 开源仓库当前交付 CUDA SM90+ 与 Ascend 950 AIV 的块读写引擎，模型侧索引器、缓存规划器与 MiniMax-M4 模型权重仍有待后续发布。
-
-### 观点
-- ==观点==：长上下文 Agent 推理正推动 KV Cache 从单一显存介质向「HBM 热池 + 共享 NVMe SSD 全量历史」演化，但企业级工程落地呈现两条分化路径——以 Google Gemini 4 为代表的请求级持久化隐式缓存通过零存储费与 95% 折扣直接改善 API 跨轮经济学，而以 MiniMax MFlashKV 为代表的层内稀疏预取虽突破了 HBM 与主机 DRAM 容量墙（25 ms 延迟下吞吐达全 HBM 的 1.39 倍），其可复用性仍高度受制于模型端 Co-Design 训练投入与裸盘驱动生态。
+- 本工作台核查（回放自测与插件边界）：MFlashKV 实测基于 4 节点 32 SSD 回放 429 个 DeepSWE 会话（51,225 请求，均长 114.4K），属内部自测无第三方复现；因未适配模型直开两层前瞻检索率会由 81.8% 跌至 32.8%，无法作免训练插件直接加速现成开源模型。
+- 本工作台核查（裸盘白名单与开源缺口）：`mflashkv_target.ko` 会解绑原生 `nvme` 驱动直写裸盘，源码 PCI 白名单目前仅含 DapuStor、Samsung 与 Huawei 控制器，且开源仓未附索引器、缓存规划器与 M4 权重。
 
 ---
 
@@ -96,8 +75,10 @@ MFlashKV 的核心工程机制拆解为五部分：
   材料版本 `digest-material-a62b466f42c91e80f9cca0832a8fdbc849dae3f53f9dd783319afb849eab1887@1`；获取方式 `http_full_text`。
   > MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. — 原文提取
   > A GPU warp drives a RoCEv2 RC queue pair through DOCA GPUNetIO. — 原文提取
-- MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving · MiniMax · [原站](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) · [主体档案：MiniMax-AI](../entities/companies/MiniMax-AI.md) · [本地原件](../../../raw/023e8a974a84edf9a61f1d329aaee9f93d3d26ff7bff3c240b466fac84569266)
-  材料版本 `digest-material-023e8a974a84edf9a61f1d329aaee9f93d3d26ff7bff3c240b466fac84569266@1`；获取方式 `http_full_text`。
+- MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving · MiniMax / 北京大学 / 中国科学院大学 · [原站](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) · [主体档案：MiniMax-AI](../entities/companies/MiniMax-AI.md) / [主体档案：Peking University](../entities/labs/Peking%20University.md) / [主体档案：University of Chinese Academy of Sciences](../entities/labs/University%20of%20Chinese%20Academy%20of%20Sciences.md) · [本地原件](../../../raw/294c3d5abba986c48e8318b8e4dc74e76677ad5f91efaff486263e66b1cf7359)
+  材料版本 `digest-material-294c3d5abba986c48e8318b8e4dc74e76677ad5f91efaff486263e66b1cf7359@1`；获取方式 `http_pdf`。
+  > Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. — PDF p.1
+  > We present MFlashKV, a model–storage co-design for serving sparse attention from an HBM–SSD hierarchy, saving the cost of additional host DRAM. Its key insight is to make KV selection timing a model design choice. — PDF p.1
 - MiniMax M4: The Intelligence Frontier Under Compute Constraints · MiniMax · [原站](https://www.minimax.io/blog/m4) · [主体档案：MiniMax](../entities/companies/MiniMax.md) · [本地原件](../../../raw/f3a8880675db2ba5145b154033ad4b44b319573a9539ed2c5e1739aa5a388c90)
   材料版本 `digest-material-f3a8880675db2ba5145b154033ad4b44b319573a9539ed2c5e1739aa5a388c90@1`；获取方式 `http_full_text`。
   > Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained. — 原文提取

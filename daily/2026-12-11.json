@@ -78,7 +78,7 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
+      "takeaway": "SEC Form 6-K reporting the closing of Bending Spoons S.p.A.'s private placement of 32.5 million ordinary shares at $40.00 per share for $1.30 billion in gross proceeds.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.88,
       "item_id": "186b5a35d0d59ea17e2440d0263f11572ded78ad90c2aed244bd666bc69b1e17",
@@ -198,13 +198,7 @@
     {
       "sector": "宏观与金融",
       "source": "Bending Spoons Investor Relations",
-      "metric_text": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消…",
-      "url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm"
-    },
-    {
-      "sector": "宏观与金融",
-      "source": "Bending Spoons Investor Relations",
-      "metric_text": "但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
+      "metric_text": "SEC Form 6-K reporting the closing of Bending Spoons S.p.A.'s private placement of 32.5 million ordinary shares at $40.00 per…",
       "url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm"
     },
     {
@@ -366,7 +360,7 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "本工作台综合监管披露与认购协议全文研判，Bending Spoons 于 2026 年 12 月 4 日以每股 40.00 美元顺利交割 13.0 亿美元机构私募股权融资，验证了其在 2026 年 7 月 IPO 后仍具备以溢价股权融资对冲大规模并购现金消耗的二级市场承接力，且未附带折价或对赌反稀释条款；但在无合同锁定期（待满足 Rule 144 或 F-3 资格即可解锁潜在抛压）叠加 9.625% 美元高息优先债与数十亿美元新增定期贷款的扩张结构下…",
+        "takeaway": "SEC Form 6-K reporting the closing of Bending Spoons S.p.A.'s private placement of 32.5 million ordinary shares at $40.00 per share for $1.30 billion in gross proceeds.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.88,
         "item_id": "186b5a35d0d59ea17e2440d0263f11572ded78ad90c2aed244bd666bc69b1e17",

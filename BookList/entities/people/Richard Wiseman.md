@@ -23,7 +23,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [用「运气」做可迭代的现实实验！](../../blogs/%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md)
+### [Richard Wiseman《The Luck Factor》实证拆解：注意力窄化、果园采样与行为干预边界](../../blogs/%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md)
 
 2026-12-07 · 来源：Richard Wiseman · 《The Luck Factor》(Skeptical Inquirer / UHRA) · 状态：有来源缺口
 
@@ -43,6 +43,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：《The Luck Factor》（2003 年 Century / Talk Books 专著完整全书）未公开发布完整开源全文，仅部分衍生实验细节见于二次书摘（如 BBC 728 人英国国家彩票实测、咖啡馆 5 英镑隐藏实验与金属解环 60% vs 30% 放弃率）；本导读正文实证仅采信可全文核验的《Skeptical Inquirer》2003 年论文与《The Guardian》出版日专访。 [线索](https://uhra.herts.ac.uk/id/eprint/2319/)（关联：[《用「运气」做可迭代的现实实验！》](../../blogs/%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md)）
+- `unavailable`：《The Luck Factor》（2003 年 Century / Talk Books 专著完整全书）未公开发布完整开源全文，仅部分衍生实验细节见于二次书摘（如 BBC 728 人英国国家彩票实测、咖啡馆 5 英镑隐藏实验与金属解环 60% vs 30% 放弃率）；本导读正文实证仅采信可全文核验的《Skeptical Inquirer》2003 年论文与《The Guardian》出版日专访。 [线索](https://uhra.herts.ac.uk/id/eprint/2319/)（关联：[《Richard Wiseman《The Luck Factor》实证拆解：注意力窄化、果园采样与行为干预边界》](../../blogs/%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md)）
 
-- [《用「运气」做可迭代的现实实验！》](../../blogs/%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md)：已穿透上游一手学术归档与同期出版专访：Richard Wiseman《The Luck Factor》（Skeptical Inquirer Vol. 27, No. 3, May/June 2003, pp. 26–30，University of Hertfordshire Research Archive eprint 2319 完整 5 页 PDF）及《The Guardian》出版日专访（Donald MacLeod，2003-01-03）。原书完整专著（Century / Talk Books, 2003）未公开全文，仅见于二次书摘的实验数据在文中显式划定口径边界；已建档 Richard Wiseman、University of Hertfordshire 与 Skeptical Inquirer (CSI) 主体档案及任职关系。
+- [《Richard Wiseman《The Luck Factor》实证拆解：注意力窄化、果园采样与行为干预边界》](../../blogs/%E7%94%A8%E3%80%8C%E8%BF%90%E6%B0%94%E3%80%8D%E5%81%9A%E5%8F%AF%E8%BF%AD%E4%BB%A3%E7%9A%84%E7%8E%B0%E5%AE%9E%E5%AE%9E%E9%AA%8C%EF%BC%81.md)：已穿透上游一手学术归档与同期出版专访：Richard Wiseman《The Luck Factor》（Skeptical Inquirer Vol. 27, No. 3, May/June 2003, pp. 26–30，University of Hertfordshire Research Archive eprint 2319 完整 5 页 PDF）及《The Guardian》出版日专访（Donald MacLeod，2003-01-03）。原书完整专著（Century / Talk Books, 2003）未公开全文，仅见于二次书摘的实验数据在文中显式划定口径边界；已建档 Richard Wiseman、University of Hertfordshire 与 Skeptical Inquirer (CSI) 主体档案及任职关系。

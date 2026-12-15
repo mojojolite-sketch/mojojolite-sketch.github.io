@@ -28,45 +28,20 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 [本地原件归档](../../../raw/472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3) · 固定材料版本 `digest-material-472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3@1` · [一手原站](https://generalistai.com/blog/gen-1.6)
 
 ## 观点
-- 观点：GEN-1.6 展示了具身基础模型预训练算力效率的显著跃升与多模态长上下文记忆突破，但目前仅披露离线验证集指标，真机闭环收益仍待实证。
-- 定义：GEN-1.6 是 Generalist AI 发布的具身基础模型，通过算法与架构改进加速从零预训练并扩展多模态记忆，尚未公开论文与真机成功率。
-- 背景与归属：Generalist AI 官方博客发布；利益披露：自宣研发进展并招募早期合作与候补名单。
 
-## 研究对象与算力效率实证
+- 观点：GEN-1.6 展示了具身基础模型预训练算力效率 71 倍跃升与多模态长上下文 99% 召回突破，但目前仅披露内部离线验证集指标，真机闭环收益仍待实证。
+- 定义：Generalist AI 于 2026-12-08 发布的具身基础模型，通过算法与架构改进将从零预训练周期由 8 个月压缩至 1 天。
+- 背景与归属：Generalist AI 官方博客发布；利益披露：自宣研发进展并开放 Early Access Partners 与 API waitlist。
 
-Generalist Team 于 2026 年 12 月 8 日发布 Pretraining 进展简报，介绍新一代具身基础模型 GEN-1.6。团队围绕物理交互大模型的训练动态（training dynamics）及海量物理经验上的优化规律，叠加多项算法与架构改进，在从零预训练（train from scratch）效率上给出如下实证结果：
+## 效率跃升、记忆突破与代际演进
 
-- 训练成本与周期压缩：GEN-1.6 实现 71x 预训练算力效率倍增，仅消耗 GEN-1.5 所需算力的 1.4%，训练时长由 8 个月缩短至 1 天，即可在验证集表现上超越前代 GEN-1.5。
-- 研发飞轮意义：单次从零预训练周期从跨季度压缩至日级，使团队能够在持续扩张的物理数据引擎（growing data engine）上高频开展预训练科学消融与实验迭代，加快大规模机器人学习的方法论收敛。
-
-## 泛化误差与多模态长上下文记忆
-
-在算力大幅压缩的同时，GEN-1.6 基础模型在预测精度与长程记忆两项能力轴上均给出量化跃升：
-
-- 未见任务泛化：在未见过的物理任务（unseen physical tasks）上，GEN-1.6 平均预测误差较 GEN-1.5 降低 15%；Figure 1 显示，在留出验证集（held-out validation set）的下一步动作预测误差（next action prediction error）上，GEN-1.6 持续低于 GEN-0、GEN-1 与 GEN-1.5。
-- 多模态长上下文记忆突破：模型具备 3.2x 多模态记忆容量，保留了单次上下文学习（one-shot in-context learning）能力，并成为该系列首个在长上下文召回任务（needle in a haystack）中达到 99% 成功率的模型类别，而此前历代模型仅能达到 20%。
-
-## GEN 系列演进与商业准入现状
-
-本工作台核查 Generalist AI Blog 历史发布记录，GEN 系列在 13 个月内连续完成四代里程碑推进：
-
-| 模型版本 | 发布日期 | 公开主轴 | 公开代表指标（各代官方博客自报） |
-| --- | --- | --- | --- |
-| GEN-0 | 2025-11-04 | 物理交互规模定律 | 验证多模态物理交互预训练可随数据扩展 |
-| GEN-1 | 2026-04-02 | 简单物理任务精通 | 跨末端执行器泛化，迈过简单任务高可靠阈值 |
-| GEN-1.5 | 2026-08-19 | 单次上下文学习 | 连续训练 8 个月，10 任务 one-shot 物理提示平均成功率 59% |
-| GEN-1.6 | 2026-12-08 | 预训练算力加速与记忆 | 1.4% 算力、1 天超越 GEN-1.5，未见误差降 15%，长上下文召回 99% |
-
-商业化与引用信息方面，GEN-1.6 目前已向 Early Access Partners 开放，外部开发者可通过官方 API waitlist 申请接入，团队同步开放大规模物理 AI 系统研发岗位招聘，并提供标准 BibTeX 引用条目（Generalist Team, Dec 2026, Generalist AI Blog）。
+- 算力与周期压缩：GEN-1.6 实现 71x 预训练算力效率倍增，仅耗 GEN-1.5 算力的 1.4%、训练 1 天即在留出验证集超越 8 个月训练的 GEN-1.5，使预训练消融迭代进入日级飞轮。
+- 泛化与长上下文记忆：未见物理任务平均预测误差较 GEN-1.5 降 15%；多模态记忆容量扩至 3.2x，保留单次上下文学习（one-shot），长上下文召回（needle in a haystack）由历代 20% 跃升至 99%。
+- 代际节奏：GEN-0（2025-11 规模定律）、 GEN-1（2026-04 跨末端泛化）、 GEN-1.5（2026-08 连续训练 8 月，10 任务 one-shot 成功率 59%）、 GEN-1.6（2026-12 加速预训练与记忆）。
 
 ## 交叉核查与口径边界
 
-| 核查项 | 原文口径 | 一手实证/边界 |
-| --- | --- | --- |
-| 评测口径 | 未见物理任务平均误差降 15%，验证集误差低于前代 | 本工作台核查：仅为内部 held-out 离线动作预测误差，未给真机成功率（GEN-1.5 曾报 one-shot 59%） |
-| 算力基线 | 1.4% 算力、1 天超越 8 个月训练的 GEN-1.5，达 71x | 本工作台推断：1/0.0141 对应 71x，但未披露两代 GPU 规模、单卡型号或总 FLOPs，无法独立折算成本 |
-| 架构透明度 | 归因于算法与架构组合改进及训练动态研究 | 本工作台核查：1 分钟简报无技术论文、代码、参数量与消融实验，改进来源属黑箱 |
-| 记忆基准 | 长上下文召回（needle in a haystack）由 20% 升至 99% | 本工作台核查：未公布上下文窗口时长与任务定义，外部无法复现对比 |
+- 本工作台核查（黑箱与离线口径）：15% 误差降幅仅属内部 held-out 离线动作预测，未给真机成功率；1 分钟简报无技术论文、参数量、GPU 规模、总 FLOPs 或长上下文窗口定义，71x 折算与 99% 召回均无法独立复现。
 
 ---
 
@@ -92,7 +67,7 @@ Generalist Team 于 2026 年 12 月 8 日发布 Pretraining 进展简报，介�
 - `not_disclosed`：未披露 71x 算力效率提升对应的具体算法与架构改动、模型参数规模、训练集群硬件规格及绝对 FLOPs 消耗。 [线索](https://generalistai.com/blog/gen-1.6)
 - `not_disclosed`：未提供真实机器人闭环执行成功率与失败案例分布，仅报告内部 held-out 验证集的下一步动作预测误差与多模态记忆召回率。 [线索](https://generalistai.com/blog/gen-1.6)
 - `not_disclosed`：未公开多模态长上下文 needle-in-a-haystack 评测的具体上下文窗口时长、测试任务清单及第三方可复现基准。 [线索](https://generalistai.com/blog/gen-1.6)
-- `unverified_claim`：实体关系入库跳过 (Generalist AI --produces--\> GEN-1.5)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
-- `unverified_claim`：实体关系入库跳过 (Generalist AI --produces--\> GEN-1)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
+- `pending_verification`：实体关系入库跳过 (Generalist AI --produces--\> GEN-1.5)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
+- `pending_verification`：实体关系入库跳过 (Generalist AI --produces--\> GEN-1)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
 
 [返回赛道总览](../赛道总览.md#digest-472c43516c3f9e1d) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)
