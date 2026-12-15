@@ -28,6 +28,11 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 
 [本地原件归档](../../../raw/fc7e6b30921b46da0c282de86d4741f3b28af96f8d89522b77ed4474e5d8b97a) · 固定材料版本 `digest-material-fc7e6b30921b46da0c282de86d4741f3b28af96f8d89522b77ed4474e5d8b97a@1` · [一手原站](https://www.youtube.com/watch?v=0vz5slHWAp8)
 
+## 观点
+
+- 观点：TypeSafe AI 的 Jev 通过放弃文本生成、专攻并行化类型化概率决策，成为智能体路由、在线护栏与评估的低延迟基础设施组件。
+- 定义：System One 模型是一类针对结构化程序状态并行求解原子类型化问题并输出校准概率与置信度的判别式前沿模型。
+- 背景与归属：LangChain 产品经理 Sydney Runkle 与 TypeSafe AI 联合创始人 Sasha Sheng 对谈并附双方技术实测；利益披露：TypeSafe AI 与 LangChain 为生态集成伙伴，基准与案例多由双方发布。
 
 <!-- primary-visual-gallery:begin -->
 ![原站原图](assets/auto_web_fc7e6b30_fig1.webp)
@@ -40,12 +45,6 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 ![原站原图](assets/auto_web_fc7e6b30_fig8.webp)
 ![原站原图](assets/auto_web_fc7e6b30_fig9.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-
-- 观点：TypeSafe AI 的 Jev 通过放弃文本生成、专攻并行化类型化概率决策，成为智能体路由、在线护栏与评估的低延迟基础设施组件。
-- 定义：System One 模型是一类针对结构化程序状态并行求解原子类型化问题并输出校准概率与置信度的判别式前沿模型。
-- 背景与归属：LangChain 产品经理 Sydney Runkle 与 TypeSafe AI 联合创始人 Sasha Sheng 对谈并附双方技术实测；利益披露：TypeSafe AI 与 LangChain 为生态集成伙伴，基准与案例多由双方发布。
 
 ## 范式定位：System One 模型与类型原语架构
 

@@ -28,6 +28,10 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 [本地原件归档](../../../raw/fce1df3acecb047297c38a0051d272871d6bd930f176a7da6ffd220d6365ed5e) · 固定材料版本 `digest-material-fce1df3acecb047297c38a0051d272871d6bd930f176a7da6ffd220d6365ed5e@1` · [一手原站](https://arxiv.org/abs/2610.28948v1)
 
+## 观点
+- 观点：COWBOY 通过解耦全局避障趋近与局部接触操作并蒸馏至单一点云策略，实现 32 自由度移动灵巧手在 24 个未见真机场景 91% 零样本抓取。
+- 定义：CMU 提出的 Sim-to-Real Framework，将几何织物 WBC 与局部 PPO 专家组合后经 DAgger 蒸馏为统一策略。
+- 背景与归属：CMU（Pathak 与 Salakhutdinov 指导，CoRL 2026）发布，利益披露为 Pathak 任 Skild AI CEO。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: COWBOY enables learning whole-body manipulation in simulation across thousa…](assets/auto_pdf_fce1df3a_fig1.webp)
@@ -36,11 +40,6 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 ![原论文 p.6 · Figure 4: We use a point-cloud conditioned transformer for the student policy, archit…](assets/auto_pdf_fce1df3a_fig4.webp)
 ![原论文 p.7 · Figure 5: COWBOY achieves 91% grasp success across 24 in-the-wild scenes and 100 obje…](assets/auto_pdf_fce1df3a_fig5.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：COWBOY 通过解耦全局避障趋近与局部接触操作并蒸馏至单一点云策略，实现 32 自由度移动灵巧手在 24 个未见真机场景 91% 零样本抓取。
-- 定义：CMU 提出的 Sim-to-Real Framework，将几何织物 WBC 与局部 PPO 专家组合后经 DAgger 蒸馏为统一策略。
-- 背景与归属：CMU（Pathak 与 Salakhutdinov 指导，CoRL 2026）发布，利益披露为 Pathak 任 Skild AI CEO。
 
 ## 32 自由度全向移动灵巧操作平台与感知配置
 论文全题为 COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation，由 Jiahui Yang、Jason Jingzhou Liu、Ray Muxin Liu（共同第一作者）与 Andrew E. Wang、Kenneth Shaw、Deepak Pathak、Ruslan Salakhutdinov 合作完成。系统旨在解决移动操作机器人在非结构化环境中的情境自适应难题，同步协调底盘站位、机械臂轨迹、多指抓取方式与主动相机视角。

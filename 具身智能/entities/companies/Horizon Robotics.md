@@ -27,13 +27,13 @@
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》（1 条）
+### 🖍️ 摘录与批注：《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 …》（1 条）
 
-关联文章：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)
+关联文章：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)
 
 - 和我们之前讨论的jev as system 1.5一个思路
 
-> 导读要点：观点：逻辑起源与 TypeSafe Jev 同源跳过传统端到端中间动作层，但工程流向相反；Jev 把快速非生成分类器嵌入确定性脚本，逻辑起源则将显式分支代码留在 System 1.5 并把连续多模态伺服推入端侧 System 0.5。
+> 导读要点：观点：逻辑起源以端侧实时闭环代码生成打通非标现场机器人部署，依托四家产业链上市公司构建感知、算力、定位到施工场景的协同生态。
 
 ### 🖍️ 摘录与批注：《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scali…》（1 条）
 
@@ -44,7 +44,7 @@
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [四家上市公司超亿元押注，打造机器人“物理 Claude Code”](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)
+### [逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)
 
 2026-12-11 · 来源：逻辑起源 (LogicOrigin) · 有新Newin（原创报道） · 状态：有来源缺口
 
@@ -115,13 +115,13 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：逻辑起源本轮天使轮的具体融资金额、投后估值、四家产业方各自出资份额，以及切换工业工位后工程师人数与调试天数的量化缩减对比数据均未公开披露。（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
-- `not_disclosed`：逻辑起源于RoboDojo榜单提交的Logic-S0.5目前仅有42项仿真任务成绩（48.40分 / 42.35%成功率），对应的18项真机评测任务（RoboDojo-RealEval）实测成绩尚未公布。 [线索](https://robodojo-benchmark.com/)（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
-- `unavailable`：一手获取失败：LogicOrigin 逻辑起源官方网站（产品路线与公司主页） (ValueError) [线索](https://logicorigin.com/)（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
-- `unavailable`：一手获取失败：RoboDojo: A Unified Sim-and-Real Benchmark (Logic-S0.5 Leaderboard Submission) (ValueError) [线索](https://robodojo-benchmark.com/)（关联：[《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `not_disclosed`：逻辑起源本轮天使轮的具体融资金额、投后估值、四家产业方各自出资份额，以及切换工业工位后工程师人数与调试天数的量化缩减对比数据均未公开披露。（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `not_disclosed`：逻辑起源于RoboDojo榜单提交的Logic-S0.5目前仅有42项仿真任务成绩（48.40分 / 42.35%成功率），对应的18项真机评测任务（RoboDojo-RealEval）实测成绩尚未公布。 [线索](https://robodojo-benchmark.com/)（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unavailable`：一手获取失败：LogicOrigin 逻辑起源官方网站（产品路线与公司主页） (ValueError) [线索](https://logicorigin.com/)（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
+- `unavailable`：一手获取失败：RoboDojo: A Unified Sim-and-Real Benchmark (Logic-S0.5 Leaderboard Submission) (ValueError) [线索](https://robodojo-benchmark.com/)（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
 - `not_disclosed`：GitHub 仓库未公开 2026-10-22 当次更新的结构化 Release Notes，亦未披露更长程铰接/柔性体任务路线图及大规模合成数据的算力成本。（关联：[《HorizonRobotics/RoboOrchardSim（地平线 RoboOrchard 具身仿真套件与 InstructMove 基准开源库）》](../../blogs/HorizonRobotics_RoboOrchardSim%EF%BC%88%E5%9C%B0%E5%B9%B3%E7%BA%BF%20RoboOrchard%20%E5%85%B7%E8%BA%AB%E4%BB%BF%E7%9C%9F%E5%A5%97%E4%BB%B6%E4%B8%8E%20InstructMove%20%E5%9F%BA%E5%87%86%E5%BC%80%E6%BA%90%E5%BA%93%EF%BC%89.md)）
 
-- [《四家上市公司超亿元押注，打造机器人“物理 Claude Code”》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)：已交叉核查逻辑起源（上海灵知机器人有限公司）2026年12月10日超亿元天使轮融资及System 1.5+System 0.5架构公开披露、RoboDojo基准榜单Logic-S0.5成绩、禾赛科技2026年Q3财报与Kosmo发布会官网信息、地平线Epona（arXiv:2506.24113）论文及余凯Wintel战略表态、阳光电源2024年12月深交所GDR问询回复与华测导航光伏放样方案，补充合并14位地平线系核心人才创业、InfiniSplat v2/v3对标Atlas、OLATverse入围CVPR 2026最佳论文候选与System 0.5状态回传机制，并完成LogicOrigin System 1.5与库内TypeSafe Jev的跨文档对照。
+- [《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)：已交叉核查逻辑起源（上海灵知机器人有限公司）2026年12月10日超亿元天使轮融资及System 1.5+System 0.5架构公开披露、RoboDojo基准榜单Logic-S0.5成绩、禾赛科技2026年Q3财报与Kosmo发布会官网信息、地平线Epona（arXiv:2506.24113）论文及余凯Wintel战略表态、阳光电源2024年12月深交所GDR问询回复与华测导航光伏放样方案，补充合并14位地平线系核心人才创业、InfiniSplat v2/v3对标Atlas、OLATverse入围CVPR 2026最佳论文候选与System 0.5状态回传机制，并完成LogicOrigin System 1.5与库内TypeSafe Jev的跨文档对照。
 - [《HorizonRobotics/RoboOrchardSim（地平线 RoboOrchard 具身仿真套件与 InstructMove 基准开源库）》](../../blogs/HorizonRobotics_RoboOrchardSim%EF%BC%88%E5%9C%B0%E5%B9%B3%E7%BA%BF%20RoboOrchard%20%E5%85%B7%E8%BA%AB%E4%BB%BF%E7%9C%9F%E5%A5%97%E4%BB%B6%E4%B8%8E%20InstructMove%20%E5%9F%BA%E5%87%86%E5%BC%80%E6%BA%90%E5%BA%93%EF%BC%89.md)：已穿透核查 GitHub 上游仓库 HorizonRobotics/RoboOrchardSim、Hugging Face 资产数据集 HorizonRobotics/robo\_orchard\_sim\_assets、上游 arXiv 论文（2608.22990，2026-08-24 提交）及地平线官方技术解读（2026-09-23），确认该仓库以 Apache-2.0 协议开源，采用 Python 3.11 + Isaac Sim 5.1.0 + Isaac Lab + cuRobo v0.7.6 技术栈，承载 InstructMove 指令跟随评测基准与 MCAP 专家轨迹合成管线。
 - [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。
 - [《HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)》](../../blogs/HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md)：Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。采用稀疏混合专家（Sparse MoE Transformer）骨干网络，结合海量野外人类视频三维重建轨迹与…

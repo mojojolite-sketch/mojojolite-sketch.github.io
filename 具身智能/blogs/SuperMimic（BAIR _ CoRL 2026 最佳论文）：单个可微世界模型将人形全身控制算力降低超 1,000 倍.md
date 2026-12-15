@@ -27,6 +27,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/86303046c579baa2c856313033eb30cbc922926d21f7b38de72fcc37b8d75207) · 固定材料版本 `digest-material-86303046c579baa2c856313033eb30cbc922926d21f7b38de72fcc37b8d75207@1` · [一手原站](https://arxiv.org/abs/2610.28480)
 
+## 观点
+
+- 观点：UC Berkeley BAIR 提出的 SuperMimic 用单个可微世界模型摊销共享刚体动力学，在单张 NVIDIA H100 上训练 3 小时即超越 128 张 L40 训练 7 天的 SONIC，将训练算力压低超 1,000 倍（实测约 7,200 倍）。
+- 定义：SuperMimic 是面向人形机器人的基于模型强化学习（MBRL）全身动作跟踪框架，通过对短时域想象轨迹执行时间反向传播（BPTT）获取解析梯度，替代高方差无模型 PPO 采样。
+- 背景与归属：UC Berkeley BAIR（Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等）发表于 CoRL 2026。利益披露：本研究获 Komatsu、Apple、RAI Institute 资助及 Lambda 算力赞助，通讯作者兼任 Amazon Scholar（论文声明与 Amazon 无关）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: A learned differentiable world model trains a humanoid whole-body controlle…](assets/auto_pdf_86303046_fig1.webp)
@@ -37,12 +42,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.9 · Figure 6: One general motion tracker, trained through the learned world model, transf…](assets/auto_pdf_86303046_fig6.webp)
 ![原论文 p.9 · Figure 7: The policy with the RL-trained velocity encoder tracks step commands more a…](assets/auto_pdf_86303046_fig7.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-
-- 观点：UC Berkeley BAIR 提出的 SuperMimic 用单个可微世界模型摊销共享刚体动力学，在单张 NVIDIA H100 上训练 3 小时即超越 128 张 L40 训练 7 天的 SONIC，将训练算力压低超 1,000 倍（实测约 7,200 倍）。
-- 定义：SuperMimic 是面向人形机器人的基于模型强化学习（MBRL）全身动作跟踪框架，通过对短时域想象轨迹执行时间反向传播（BPTT）获取解析梯度，替代高方差无模型 PPO 采样。
-- 背景与归属：UC Berkeley BAIR（Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等）发表于 CoRL 2026。利益披露：本研究获 Komatsu、Apple、RAI Institute 资助及 Lambda 算力赞助，通讯作者兼任 Amazon Scholar（论文声明与 Amazon 无关）。
 
 ## Dyna 风格闭环与短时域解析梯度架构
 

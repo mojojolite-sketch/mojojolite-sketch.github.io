@@ -30,8 +30,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 > [!IMPORTANT]
 > 用户关注点（TG）：这篇文章好好
 
-## 针对性追查与回应
+## 观点
 
+- 观点：Tesla FSD V15 的 Reality View 属于以 UVE 特征为条件的车端扩散视频生成，与 2025 年公开的生成式高斯泼溅（GGS）及神经世界模拟器分属不同技术管线。
+- 定义：Universal Vision Encoder（UVE）面向 FSD、Robotaxi 与 Optimus 共享时空特征，分叉驱动 3B 驾驶决策与 1B 车端可视化，尚缺遮挡区几何物理校验标准。
+- 背景与归属：自动驾驶从业者 David Chang（@David_yc607）于 X 撰文拆解，综合 Elon Musk 与 Ashok Elluswamy 一手披露及 SIGGRAPH 2023 论文，场景与利益属第三方技术观察。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1. Our method achieves real-time rendering of radiance fields with quality that…](assets/auto_pdf_a6b129b0_fig1.webp)
@@ -47,12 +50,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.11 · Fig. 11. Comparison of failure artifacts: Mip-NeRF360 has “floaters” and grainy appe…](assets/auto_pdf_a6b129b0_fig11.webp)
 ![原论文 p.11 · Fig. 12. In views that have little overlap with those seen during training, our meth…](assets/auto_pdf_a6b129b0_fig12.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-
-- 观点：Tesla FSD V15 的 Reality View 属于以 UVE 特征为条件的车端扩散视频生成，与 2025 年公开的生成式高斯泼溅（GGS）及神经世界模拟器分属不同技术管线。
-- 定义：Universal Vision Encoder（UVE）面向 FSD、Robotaxi 与 Optimus 共享时空特征，分叉驱动 3B 驾驶决策与 1B 车端可视化，尚缺遮挡区几何物理校验标准。
-- 背景与归属：自动驾驶从业者 David Chang（@David_yc607）于 X 撰文拆解，综合 Elon Musk 与 Ashok Elluswamy 一手披露及 SIGGRAPH 2023 论文，场景与利益属第三方技术观察。
 
 ## V15 架构分叉：共享 UVE 底座与 1B 扩散可视化
 

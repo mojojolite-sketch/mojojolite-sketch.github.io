@@ -26,17 +26,16 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 [本地原件归档](../../../raw/cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97) · 固定材料版本 `digest-material-cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97@1` · [一手原站](https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/) · [触发线索（The a16z Show (a16z Podcast)）](https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial)
 
-
-<!-- primary-visual-gallery:begin -->
-![原站原图](assets/auto_web_cdcbde12_fig1.webp)
-![原站原图](assets/auto_web_cdcbde12_fig2.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 观点
 
 - ==观点==：==AI 代理以跨厂商集成与开环可审计推理接管连续制造推理层==，绕开高迁移壁垒控制层，切入巨头生态缝隙。
 - ==定义==：==面向 24/7 连续流工厂的代理框架（Harness）==，融合 Historian、DCS、P&ID 与 HYSYS 物理仿真做根因推理。
 - 背景与归属：a16z David Haber、Fabrizio Serafini、Julian Marx（2026-12-10）；VC 寻源备忘录（场景与利益：寻源创业团队）。
+
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_cdcbde12_fig1.webp)
+![原站原图](assets/auto_web_cdcbde12_fig2.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 连续流程制造的运营张力与老兵断层
 

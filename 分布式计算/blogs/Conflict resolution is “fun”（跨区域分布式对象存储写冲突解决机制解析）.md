@@ -31,6 +31,15 @@ origin_domain: "other"
 - 定义：Tigris Data 工程团队披露基于各区域独立 FoundationDB 集群的跨区域写冲突仲裁逻辑（单区域 0 冲突、多区域 0.025 USD/GB/月）。
 - 背景与归属：场景与利益：发布方为 Tigris Data 官方工程博客（作者 Xe Iaso，该主体于 2026 年 11 月并入 Dropbox）。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · FIG 01 the single-region write path](assets/auto_web_c2395dd3_fig1.webp)
+![原站图表 · FIG 02 compare() decides which version of an object wins](assets/auto_web_c2395dd3_fig2.webp)
+![原站图表 · FIG 03 sharding FoundationDB clusters into replicasets](assets/auto_web_c2395dd3_fig6.webp)
+![原站图表 · FIG 04 a clock-skew race resurrects a deleted object](assets/auto_web_c2395dd3_fig3.webp)
+![原站图表 · FIG 05 a multi-region write with one follower down](assets/auto_web_c2395dd3_fig4.webp)
+![原站图表 · FIG 06 the failed write that succeeds anyway](assets/auto_web_c2395dd3_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 架构与数据维度对比
 | 实体/桶类型 | 事件与同步机制 | 量化口径与成本 | 边界与局限 |
 |---|---|---|---|

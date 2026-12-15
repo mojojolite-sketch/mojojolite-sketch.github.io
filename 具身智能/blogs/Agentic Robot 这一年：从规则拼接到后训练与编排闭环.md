@@ -26,6 +26,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7) · 固定材料版本 `digest-material-f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7@1` · [一手原站](https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/)
 
+## 观点
+- ==观点==：2026 年具身智能演进从脆弱的 VLM 规则拼接转向==通用大模型编排与开源小模型后训练闭环==，在保持泛化同时将控制延迟压进亚秒级。
+- ==定义==：Robot-Use Agent（RUA）通过终端、3D 工具或动作队列驱动机械臂，以仿真强化学习与轻量 OOD 热交接补齐延迟与长程鲁棒性缺口。
+- 背景与归属：作者 Yusen Xie（ZENO AI 合伙人）结合一线工程与论文综述，具分层编排立场，利益披露明确。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Overview of robot-use reinforcement learning (RURL). Like a computer-use ag…](assets/auto_pdf_f6122b3c_fig1.webp)
@@ -38,11 +42,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.9 · Figure 8. General benchmarks before and after RL. The final model against the base mo…](assets/auto_pdf_f6122b3c_fig8.webp)
 ![原论文 p.9 · Figure 9. Reasoning effort and inference speed. (a, b) Thinking tokens per round and…](assets/auto_pdf_f6122b3c_fig9.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- ==观点==：2026 年具身智能演进从脆弱的 VLM 规则拼接转向==通用大模型编排与开源小模型后训练闭环==，在保持泛化同时将控制延迟压进亚秒级。
-- ==定义==：Robot-Use Agent（RUA）通过终端、3D 工具或动作队列驱动机械臂，以仿真强化学习与轻量 OOD 热交接补齐延迟与长程鲁棒性缺口。
-- 背景与归属：作者 Yusen Xie（ZENO AI 合伙人）结合一线工程与论文综述，具分层编排立场，利益披露明确。
 
 ## 从规则拼接到 Skill Graph 粒度墙（2025.12–2026.05）
 - 早期规则拼接与三条死胡同：2025 年底至 2026 年初，VLM 具身推理薄弱，工程上只能靠硬编码规则调度细粒度原语，物体位姿或光照微调即导致链路中断。年初行业三条 LLM 控机尝试普遍遇阻，包括让 Agent 写 VLA 训练代码却缺乏真机自动采数与复位、生成状态机在运行时脆断，以及多 Agent 协作抓取导航原语缺乏稳定性。

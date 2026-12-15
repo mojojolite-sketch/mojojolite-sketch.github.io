@@ -26,18 +26,17 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/56516ec8569ee622c507dca60b5d09bc272b990c1ad7b12e6dda94a096788cc4) · 固定材料版本 `digest-material-56516ec8569ee622c507dca60b5d09bc272b990c1ad7b12e6dda94a096788cc4@1` · [一手原站](https://arxiv.org/abs/2611.29913v1)
 
+## 观点
+
+- ==观点==：==在部分观测移动操作规划上，神经运动规划首次于真实未见场景大幅反超传统规划器==（真机 77.5% vs cuRobo 28.8%）。
+- ==定义==：==MoMa-NMP 是 PointNet++ 与 Transformer 驱动的 12 Hz 运动规划器==，由 DemoSmith 合成 666 万条轨迹训练。
+- 背景与归属：CMU Adam Kan、Deepak Pathak 2026-11-23 发布（场景与利益：学术预印本，无商业绑定）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Fig. 1. MoMa-DemoSmith demonstration generation. (1) We generate diverse scenes with…](assets/auto_pdf_56516ec8_fig1.webp)
 ![原论文 p.4 · Fig. 2. MoMa-NMP combines point-cloud representations with the current robot state an…](assets/auto_pdf_56516ec8_fig2.webp)
 ![原论文 p.6 · Fig. 3. MoMa-NMP plans collision-free trajectories between compartments in large scen…](assets/auto_pdf_56516ec8_fig3.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-
-- ==观点==：==在部分观测移动操作规划上，神经运动规划首次于真实未见场景大幅反超传统规划器==（真机 77.5% vs cuRobo 28.8%）。
-- ==定义==：==MoMa-NMP 是 PointNet++ 与 Transformer 驱动的 12 Hz 运动规划器==，由 DemoSmith 合成 666 万条轨迹训练。
-- 背景与归属：CMU Adam Kan、Deepak Pathak 2026-11-23 发布（场景与利益：学术预印本，无商业绑定）。
 
 ## 两段式数据管线：MoMa-DemoSmith 如何解决房间尺度轨迹合成难题
 

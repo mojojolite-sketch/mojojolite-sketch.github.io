@@ -27,17 +27,16 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 [本地原件归档](../../../raw/d9486a9f6448ef83a779604d6c9157162cb6316d81b1fdd60fb201bc72a47f71) · 固定材料版本 `digest-material-d9486a9f6448ef83a779604d6c9157162cb6316d81b1fdd60fb201bc72a47f71@1` · [一手原站](https://github.com/HorizonRobotics/RoboOrchardSim)
 
-
-<!-- primary-visual-gallery:begin -->
-![原论文 p.4 · Figure 2: Overview of the InstructMove benchmark instantiation pipeline. The benchmar…](assets/auto_pdf_d9486a9f_fig2.webp)
-![原论文 p.8 · Figure 3: Qualitative examples in simulated and real evaluation cases.](assets/auto_pdf_d9486a9f_fig3.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 观点
 
 - 观点：Horizon Robotics 开源的 RoboOrchardSim 以 多候选干扰与分阶段指标暴露 VLA 视觉捷径，将语言理解与底层抓取控制解耦评测。
 - 定义：基于 Isaac Sim 5.1.0 与 Isaac Lab 的具身操作仿真底座，承载 InstructMove 评测基准与 MCAP 轨迹合成管线。
 - 背景与归属：地平线机器人实验室开源发布，场景与利益指向其 RoboOrchard 与 HoloBrain 生态推广。
+
+<!-- primary-visual-gallery:begin -->
+![原论文 p.4 · Figure 2: Overview of the InstructMove benchmark instantiation pipeline. The benchmar…](assets/auto_pdf_d9486a9f_fig2.webp)
+![原论文 p.8 · Figure 3: Qualitative examples in simulated and real evaluation cases.](assets/auto_pdf_d9486a9f_fig3.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 技术栈与仓库工程架构
 

@@ -131,7 +131,6 @@ section { margin-top: 34px; }
   font-size: 13.5px;
   line-height: 1.64;
   color: var(--muted);
-  max-width: 70ch;
 }
 .focus-list li:last-child { border-bottom: 0; }
 .focus-label {
@@ -271,7 +270,6 @@ details.audit-drawer {
   font-size: 13.5px;
   line-height: 1.64;
   color: var(--muted);
-  max-width: 70ch;
 }
 .fiveq-qtitle { color: var(--ink); }
 
@@ -1998,12 +1996,18 @@ svg {
   text-underline-offset: 2px;
 }
 
-/* Editorial Reader Polish: Optimal Measure, Semantic Callouts, Sequential Nav */
+/* Editorial Reader Polish: Full-Column Prose/Table Alignment, Semantic Callouts, Sequential Nav */
 #rd-content.md-render > p,
 #rd-content.md-render > ul,
 #rd-content.md-render > ol,
 #rd-content.md-render > blockquote {
-  max-width: 68ch;
+  max-width: none;
+}
+#rd-content.md-render p,
+#rd-content.md-render ul.md-ul li,
+#rd-content.md-render ol.md-ol li {
+  text-align: justify;
+  text-justify: inter-ideograph;
 }
 .reader-seq-nav {
   display: inline-flex;

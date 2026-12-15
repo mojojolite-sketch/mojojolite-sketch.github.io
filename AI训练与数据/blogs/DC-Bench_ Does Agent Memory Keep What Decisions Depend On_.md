@@ -27,17 +27,16 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 [本地原件归档](../../../raw/629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978) · 固定材料版本 `digest-material-629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978@1` · [一手原站](https://arxiv.org/abs/2612.01503v1)
 
+## 观点
+- 观点：现有 LLM 智能体记忆方法在真实因果决策验证下存在显著短板，针对决策依赖反事实推理的 DC-Ledger 将配对决策准确率从 27.9% 提升至 37.5%。
+- 定义：Decision-Critical Memory Benchmark（DC-Bench）是以因果敏感轨迹对评估智能体记忆信息可恢复性与决策可用性的评测基准。
+- 背景与归属：利益披露：加州大学伯克利分校（UC Berkeley / BAIR）、加州理工州立大学圣路易斯奥比斯波分校及 MIT-IBM Watson AI Lab 研究团队于 arXiv（cs.AI）发布学术预印本，旨在确立智能体记忆评测标准，无商业赞助披露。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1: A DC-Bench pair with identical current observations but different correct n…](assets/auto_pdf_62921102_fig1.webp)
 ![原论文 p.7 · Figure 2: L2 paired accuracy against median decision- prompt length. DC-Ledger achiev…](assets/auto_pdf_62921102_fig2.webp)
 ![原论文 p.8 · Figure 3: L2 paired accuracy by recall distance, mea- sured in steps between the hist…](assets/auto_pdf_62921102_fig3.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：现有 LLM 智能体记忆方法在真实因果决策验证下存在显著短板，针对决策依赖反事实推理的 DC-Ledger 将配对决策准确率从 27.9% 提升至 37.5%。
-- 定义：Decision-Critical Memory Benchmark（DC-Bench）是以因果敏感轨迹对评估智能体记忆信息可恢复性与决策可用性的评测基准。
-- 背景与归属：利益披露：加州大学伯克利分校（UC Berkeley / BAIR）、加州理工州立大学圣路易斯奥比斯波分校及 MIT-IBM Watson AI Lab 研究团队于 arXiv（cs.AI）发布学术预印本，旨在确立智能体记忆评测标准，无商业赞助披露。
 
 ## 问题界定与评测机制
 多步任务中的 LLM 智能体常需调用早期观测或动作结果，而这些信息在当前观测窗口中已不可见。论文将满足以下因果敏感条件的信息定义为决策关键信息（decision-critical information）：在任务目标与当前观测保持不变的前提下，改变该早期信息的取值会导致下一步正确动作发生变化。

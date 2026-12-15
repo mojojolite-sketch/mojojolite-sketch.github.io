@@ -29,8 +29,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 > [!IMPORTANT]
 > 用户关注点（TG）：MDP强化学习5步
 
-## 针对性追查与回应
+## 观点
 
+- 观点：马尔可夫决策过程（MDP）将具身运控形式化为五元组序贯优化，大规模并行训练需同步调整步长窗口、超时自举与折扣频率耦合才能收敛。
+- 定义：MDP 以状态、动作、转移、奖励与折扣描述序贯决策，并通过 Bellman 方程与 PPO 近似求解实现真机部署。
+- 背景与归属：场景与利益：综合 Sutton & Barto 教材第 3 章与 OpenAI、ETH RSL/NVIDIA 公开论文，无商业利益冲突。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1: Plots showing one term (i.e., a single timestep) of the surrogate function…](assets/auto_pdf_770ec999_fig1.webp)
@@ -39,12 +42,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.7 · Figure 4: Learning curves from PPO on 3D humanoid control tasks, using Roboschool.](assets/auto_pdf_770ec999_fig4.webp)
 ![原论文 p.8 · Figure 5: Still frames of the policy learned from RoboschoolHumanoidFlagrun. In the ﬁ…](assets/auto_pdf_770ec999_fig5.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-
-- 观点：马尔可夫决策过程（MDP）将具身运控形式化为五元组序贯优化，大规模并行训练需同步调整步长窗口、超时自举与折扣频率耦合才能收敛。
-- 定义：MDP 以状态、动作、转移、奖励与折扣描述序贯决策，并通过 Bellman 方程与 PPO 近似求解实现真机部署。
-- 背景与归属：场景与利益：综合 Sutton & Barto 教材第 3 章与 OpenAI、ETH RSL/NVIDIA 公开论文，无商业利益冲突。
 
 ## 五元组形式化与 Bellman 最优性
 

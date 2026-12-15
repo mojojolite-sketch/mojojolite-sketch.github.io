@@ -26,17 +26,16 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/f3b167bce2e979516d873eda85dff9a30d03602690a45e7fe8851b6722a91ae6) · 固定材料版本 `digest-material-f3b167bce2e979516d873eda85dff9a30d03602690a45e7fe8851b6722a91ae6@1` · [一手原站](https://tomtunguz.com/the-10x-wall/)
 
-
-<!-- primary-visual-gallery:begin -->
-![原站图表 · Anthropic & SpaceX forward multiple vs growth scatter with 24 mega caps](assets/auto_web_f3b167bc_fig1.webp)
-![原站图表 · Trailing P/E multiples for trillion-dollar hyperscalers vs sub-\$500b software](assets/auto_web_f3b167bc_fig2.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 观点
 
 - 观点：万亿美元企业价值之上，公开市场停止为营收增速支付溢价，远期市销率被锁死在 10x 上限，定价锚点切换至 20x–26x 盈利倍数。
 - 定义：The 10x Wall 指超万亿美元科技巨头受成熟净利率与盈利倍数约束，远期 EV/营收倍数难以突破 10x 的公开市场估值天花板。
 - 背景与归属：Theory Ventures 合伙人 Tomasz Tunguz 个人博客首发，利益披露为 AI 赛道风投研究视角。
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Anthropic & SpaceX forward multiple vs growth scatter with 24 mega caps](assets/auto_web_f3b167bc_fig1.webp)
+![原站图表 · Trailing P/E multiples for trillion-dollar hyperscalers vs sub-\$500b software](assets/auto_web_f3b167bc_fig2.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 史上最大两宗 IPO 的双生估值
 

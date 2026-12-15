@@ -30,8 +30,6 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 > [!IMPORTANT]
 > 用户关注点（TG）：这篇论文在说啥？ 用/r看看和微信公众号的总结是不是对的
 
-## 针对性追查与回应
-
 ## 观点
 
 - 观点：单模态模型实现跨模态表征趋同的关键在于配对训练样本是否源自同一世界场景（好视角），而非单纯扩大模型参数量。
@@ -39,6 +37,12 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 - 背景与归属：Brown University、NYU 与 AMI Labs（Randall Balestriero、Yann LeCun）于 2026 年 10 月 29 日发布；场景与利益：作者系 LeJEPA 提出者及 AMI Labs 联合创始人，研究旨在论证世界模型路径相对自回归大模型的表征效率优势。
 
 ## 柏拉图表征定理与好视角机制
+
+![Theorem 1 · Good Views 使独立图像与文本 JEPA 在一次正交旋转内收敛，对比 Bad Views 局部损坏](assets/prh_jepa_wx_fig1_good_views_thm1.webp)
+
+![视角分类图解 · 同场景 Good Views vs. 弱/强 Bad Views 与自回归 Next-Token Prediction 对比](assets/prh_jepa_wx_fig2_views_taxonomy.webp)
+
+![零样本图像描述演示 · 冻结视觉与文本 JEPA 经正交旋转识别 Phillip Isola 的猫 Moxie](assets/prh_jepa_wx_fig3_moxie_demo.webp)
 
 2024 年 Isola 等人提出的柏拉图表征假说（Platonic Representation Hypothesis, PRH）指出，视觉与语言模型规模增大后会趋向相似的语义空间几何结构。Randall Balestriero 与 Yann LeCun 在 arXiv:2610.39302 中给出了数学证明（Theorem 1 至 Theorem 4）与可复现架构（基于 LeJEPA 与 SIGReg 抗坍缩正则化，累计 345 组实验约 5,500 GPU 小时）：
 
@@ -48,7 +52,13 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 ## 样本效率与跨模态对齐基准实证
 
-![Proving and Improving the Plato…：参数量对比](assets/auto_07a1c4f2_bar.svg)
+![Flickr30k 训练曲线 · Good-View JEPA vs. Bad-View JEPA 与 Next-Token 的 Mutual 10-NN 与 R@1/R@5](assets/prh_jepa_wx_fig4_flickr_curves.webp)
+
+![样本效率对比 · 109M 好视角 Text JEPA 以 42 倍更少样本实现与 70B/72B 模型相当对齐度（0.184）](assets/prh_jepa_wx_fig5_sample_efficiency.webp)
+
+![规模化对比三联图 · WIT-1024 PRH 协议（50M–940M）、Flickr R@1 单旋转检索与多视觉编码器兼容度](assets/prh_jepa_wx_fig6_scaling_panels.webp)
+
+![论文 Table 3 · 规模化基准测试（WIT DINOv2-B 10-NN 0.184 vs. Qwen2.5-72B 0.154 / Llama-3-70B 0.151）](assets/prh_jepa_wx_fig7_table3.webp)
 
 在严格控制编码器架构（BERT-S / BERT-B）、训练语料与样本量的对照实验中，正样本配对方式对跨模态对齐（WIT-1024 基准与冻结 DINOv2 的 mutual 10-NN 指标）及样本效率产生显著影响：
 
@@ -62,6 +72,8 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 本工作台核查：论文官方评测表（llm_scale.csv 与 vision_families.csv）显示，109M 好视角文本 JEPA 在 940M 网络图片文本上训练后，与 DINOv2 ViT-B/14 对齐得分为 0.191（unbiased CKA 达 0.518），在 COCO-5k 上 mutual-kNN 达 0.169（高于 Qwen2.5-72B 的 0.108）；在无配对 ImageNet-100 零样本分类中取得 64% Top-5 准确率，高于 8B 以下语言模型的最高 56%。
 
 ## 基准数据集规模与工程复现边界
+
+![论文 Table 7 · 视角与文本数据源双消融（2.24M/50M 图配对下 LLaVA 重述 0.107 vs. 纯文本改写 0.060）](assets/prh_jepa_wx_fig8_table7_data_ablation.webp)
 
 官方代码库（galilai-group/prh-proof）覆盖多模态与无配对评测基准，存储开销与工程边界如下：
 

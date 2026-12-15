@@ -32,6 +32,19 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 - 定义：Tigris Data工程师Xe Iaso于2026-09-15发布objgit自定义分片Packfile格式，以分离索引与zstd压缩消除对象存储随机读放大。
 - 背景与归属：发布方Tigris Data（2026年11月并入Dropbox）；场景与利益：官方工程博客兼开源组件推广。
 
+<!-- primary-visual-gallery:begin -->
+![原站图表 · FIG 01 A sea of objects, and a few names into it](assets/auto_web_b42a3cf5_fig1.webp)
+![原站图表 · FIG 02 Eleven million objects, one packfile, one index](assets/auto_web_b42a3cf5_fig2.webp)
+![原站图表 · FIG 03 One ranged GET, 366 bytes out of the middle of 128 MiB](assets/auto_web_b42a3cf5_fig3.webp)
+![原站图表 · FIG 04 A CD cue sheet and an objgit cue sheet solve the same problem](assets/auto_web_b42a3cf5_fig4.webp)
+![原站图表 · FIG 05 objects.cue on the wire: one header, then fixed-width records](assets/auto_web_b42a3cf5_fig5.webp)
+![原站图表 · FIG 06 Racing the beam: four ranged GETs while the container is 2 MiB in](assets/auto_web_b42a3cf5_fig6.webp)
+![原站图表 · FIG 07 S3 requests to push, before and after the format change (log scale)](assets/auto_web_b42a3cf5_fig7.webp)
+![原站图表 · FIG 08 Wall time to push, log scale, speedup on the right](assets/auto_web_b42a3cf5_fig8.webp)
+![原站图表 · FIG 09 S3 requests to clone, before and after the format change (log scale)](assets/auto_web_b42a3cf5_fig9.webp)
+![原站图表 · FIG 10 Wall time to clone, log scale, speedup on the right](assets/auto_web_b42a3cf5_fig10.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 工程机制与量化对比
 标准 Git Packfile 针对本地磁盘与 mmap 内存映射设计（本地文件系统读取约 10 纳秒级，对象存储单次网络往返至少 10 毫秒，延迟相差百万倍），且标准 .idx 索引缺少精确的压缩与解压边界元数据，在对象存储上执行 HTTP Range 读取易引发整包重复下载与读放大。本工作台核查：objgit 采用仿 CD 光盘 .bin 与 .cue 分离架构，将对象按最高 128MiB 切分为独立数据块并改用 zstd 压缩（替代传统 zlib），同时把 delta 增量对象与基础对象分离存储，在独立的二进制 .cue 索引中记录精确字节偏移与压缩/解压后大小，使客户端无需本地磁盘或 git 二进制即可通过单次精确 Range 请求拉取任意对象。
 

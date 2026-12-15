@@ -27,6 +27,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 [本地原件归档](../../../raw/03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32) · 固定材料版本 `digest-material-03109bfc4a15336de3ce34b4d023b54bd8b97819b21f87a293c1a83e1f8bda32@1` · [一手原站](https://supermimic.github.io/) · [触发线索（human five）](https://mp.weixin.qq.com/s/bV_nfKU6a_8pcxeGFALI1w)
 
+## 观点
+- 观点：SuperMimic 用单一可微 MLP 世界模型复用人形共享动力学，将通用全身动作跟踪训练算力压低超 1000 倍，单张 H100 三小时超越 128 卡集群基线。
+- 定义：UC Berkeley 发布的模型辅助强化学习框架，以 SHAC 穿过可微世界模型反向传播，跳过可微仿真器与师生蒸馏瓶颈。
+- 背景与归属：利益披露为 UC Berkeley HybridRobotics 学术开源（Qiayuan Liao 等，CoRL 2026 Oral），属具身控制基础研究。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: A learned differentiable world model trains a humanoid whole-body controlle…](assets/auto_pdf_03109bfc_fig1.webp)
@@ -37,11 +41,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.9 · Figure 6: One general motion tracker, trained through the learned world model, transf…](assets/auto_pdf_03109bfc_fig6.webp)
 ![原论文 p.9 · Figure 7: The policy with the RL-trained velocity encoder tracks step commands more a…](assets/auto_pdf_03109bfc_fig7.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：SuperMimic 用单一可微 MLP 世界模型复用人形共享动力学，将通用全身动作跟踪训练算力压低超 1000 倍，单张 H100 三小时超越 128 卡集群基线。
-- 定义：UC Berkeley 发布的模型辅助强化学习框架，以 SHAC 穿过可微世界模型反向传播，跳过可微仿真器与师生蒸馏瓶颈。
-- 背景与归属：利益披露为 UC Berkeley HybridRobotics 学术开源（Qiayuan Liao 等，CoRL 2026 Oral），属具身控制基础研究。
 
 ## 架构机制：单一可微世界模型与 SHAC 闭环
 

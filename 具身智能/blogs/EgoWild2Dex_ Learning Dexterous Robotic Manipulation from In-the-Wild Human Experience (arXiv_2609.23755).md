@@ -27,6 +27,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/1a08b7db54608532a05cdb9bd16c0b77cdb0d252520180a0a50ebcf96c5c1028) · 固定材料版本 `digest-material-1a08b7db54608532a05cdb9bd16c0b77cdb0d252520180a0a50ebcf96c5c1028@1` · [一手原站](https://arxiv.org/abs/2609.23755)
 
+## 观点
+- 观点：香港大学（HKU）与 Kinetix AI 提出 EgoWild2Dex，结合野外第一视角语料与轻量单应性视角对齐，使双臂多指灵巧手在单任务不足 1 小时真机示教下达到 96.7% 平均成功率。
+- 定义：EgoWild2Dex 是面向双臂灵巧手视觉-语言-动作（VLA）策略的三阶段训练框架，通过可微几何变换器 GeoFormer 校正头戴相机视角偏移并统一动作空间。
+- 背景与归属：arXiv 预印本（2026-09-28），由 HKU（Ping Luo 课题组、Kunyang Lin）与 Kinetix AI 联合发布；利益披露：作者团队同步开源数据集与模型以推动其技术路线落地。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1. We introduce EGOWILD2DEX, a framework for learning dexterous robot manipulati…](assets/auto_pdf_1a08b7db_fig1.webp)
@@ -35,11 +39,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.6 · Fig. 4. Human-to-Robot learning and human-data scaling. (a) Evaluation loss across ac…](assets/auto_pdf_1a08b7db_fig4.webp)
 ![原论文 p.6 · Fig. 5. Distributional alignment between retargeted ego-human and real- robot actions…](assets/auto_pdf_1a08b7db_fig5.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：香港大学（HKU）与 Kinetix AI 提出 EgoWild2Dex，结合野外第一视角语料与轻量单应性视角对齐，使双臂多指灵巧手在单任务不足 1 小时真机示教下达到 96.7% 平均成功率。
-- 定义：EgoWild2Dex 是面向双臂灵巧手视觉-语言-动作（VLA）策略的三阶段训练框架，通过可微几何变换器 GeoFormer 校正头戴相机视角偏移并统一动作空间。
-- 背景与归属：arXiv 预印本（2026-09-28），由 HKU（Ping Luo 课题组、Kunyang Lin）与 Kinetix AI 联合发布；利益披露：作者团队同步开源数据集与模型以推动其技术路线落地。
 
 ## 野外语料规模与动作空间对齐
 1. EgoWild 数据集覆盖家庭、工厂、药店、超市、驿站与办公室等真实非脚本日常场景，累计 538.9 小时（58.2M 帧、30 Hz），包含 179,049 个片段、125,961 条任务描述、1,282 类物体与 273 个动作词元。

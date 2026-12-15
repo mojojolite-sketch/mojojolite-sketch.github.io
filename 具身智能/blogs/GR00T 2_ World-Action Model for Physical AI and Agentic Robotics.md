@@ -26,6 +26,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/e8b71a3de7c7aa50d6c424f4d6c54b0560e7f6855fd52d651c51aab56435f417) · 固定材料版本 `digest-material-e8b71a3de7c7aa50d6c424f4d6c54b0560e7f6855fd52d651c51aab56435f417@1` · [一手原站](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · [触发线索（NVIDIA GEAR Lab / Jim Fan）](https://research.nvidia.com/labs/gear/gr00t-2)
 
+## 观点
+- 观点：GR00T 2 将世界视频预测与机器人动作解码耦合为同一扩散骨干，实现跨本体零样本迁移与推理智能体闭环编排。
+- 定义：NVIDIA GEAR 实验室发布的 20 亿参数世界—动作模型（WAM），在单次流匹配扩散中联合预测多视角未来帧与动作块，打通人类视频、可穿戴外骨骼及仿真向真机的技能迁移。
+- 背景与归属：NVIDIA GEAR 实验室（Jim Fan 团队）CoRL 2026 主题演讲及 135 页白皮书；利益披露：发布方同步开源权重、数据集与硬件方案以推广其 Jetson 与 GPU 具身生态。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.4 · Figure 1: We introduce GR00T 2, a world-action model for general-purpose robots. Top…](assets/auto_pdf_e8b71a3d_fig1.webp)
@@ -39,11 +43,6 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.13 · Figure 9: Three-level stack for whole-body loco-manipulation. An optional reasoning…](assets/auto_pdf_e8b71a3d_fig9.webp)
 ![原论文 p.15 · Figure 10: Scaling human video in pretraining. Human-1M data pre-training (0%, 1%, 1…](assets/auto_pdf_e8b71a3d_fig10.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：GR00T 2 将世界视频预测与机器人动作解码耦合为同一扩散骨干，实现跨本体零样本迁移与推理智能体闭环编排。
-- 定义：NVIDIA GEAR 实验室发布的 20 亿参数世界—动作模型（WAM），在单次流匹配扩散中联合预测多视角未来帧与动作块，打通人类视频、可穿戴外骨骼及仿真向真机的技能迁移。
-- 背景与归属：NVIDIA GEAR 实验室（Jim Fan 团队）CoRL 2026 主题演讲及 135 页白皮书；利益披露：发布方同步开源权重、数据集与硬件方案以推广其 Jetson 与 GPU 具身生态。
 
 ## 统一架构与 Turbo 推理加速
 GR00T 2 基于视频世界模型 Cosmos-Predict2.5-2B 构建，将 0.8 秒历史画面（最多 4 路视角、5 fps、224×320 分辨率）、本体感知状态及 Cosmos-Reason1 编码的语言指令映射至同一 20 亿参数 Transformer 序列。模型采用流匹配（Flow Matching）同时监督未来视频潜变量与动作序列，使动作解码能直接读取模型想象的未来物理画面。

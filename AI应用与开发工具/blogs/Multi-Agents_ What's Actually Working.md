@@ -27,17 +27,16 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 
 [本地原件归档](../../../raw/bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088) · 固定材料版本 `digest-material-bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088@1` · [一手原站](https://cognition.com/blog/multi-agents-working)
 
+## 观点
+- 观点：单线程写入+多线程贡献智能是当前生产级多智能体落地的有效范式，去中心化并行写入集群仍易陷入隐式决策冲突与通信失灵。
+- 定义：以上下文工程控制写入权限，通过洁净上下文审查闭环、能力路由式智能顾问（Smart Friend）及分层委派协同推进复杂软件工程。
+- 背景与归属：Cognition 联合创始人 Walden Yan 于 2026-04-22 发布的工程复盘，利益披露：作者为 Devin 与 Windsurf 开发方，文中产品实测与模型选型包含自家商业产品路线视角。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig1.webp)
 ![原站图表 · Introducing SWE-1.5: Our Fast Agent Model](assets/auto_web_bde0c646_fig2.webp)
 ![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig3.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：单线程写入+多线程贡献智能是当前生产级多智能体落地的有效范式，去中心化并行写入集群仍易陷入隐式决策冲突与通信失灵。
-- 定义：以上下文工程控制写入权限，通过洁净上下文审查闭环、能力路由式智能顾问（Smart Friend）及分层委派协同推进复杂软件工程。
-- 背景与归属：Cognition 联合创始人 Walden Yan 于 2026-04-22 发布的工程复盘，利益披露：作者为 Devin 与 Windsurf 开发方，文中产品实测与模型选型包含自家商业产品路线视角。
 
 ## 范式演进：从并行写入禁忌到单线程写入协同
 十个月前 Cognition 曾提出「Don't Build Multi-Agents」，指出并行智能体会在代码风格、边界处理与设计模式上各自做出隐式决策，导致系统碎片化；早期多数生产系统因此局限于网页检索或 Devin 调用 DeepWiki 等只读子智能体。

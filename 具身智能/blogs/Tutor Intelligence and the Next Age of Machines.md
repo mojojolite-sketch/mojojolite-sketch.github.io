@@ -27,16 +27,15 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9) · 固定材料版本 `digest-material-6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9@1` · [一手原站](https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines)
 
-
-<!-- primary-visual-gallery:begin -->
-![原站图表 · Modern machine learning methods learn to model probability density functions over a trai…](assets/auto_web_6688bc2a_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 观点
 
 - 观点：Tutor Intelligence 主张先以远程人类导师驱动机器人商业部署，再借真实作业数据反哺基础模型，用全栈闭环绕开早期自主智能瓶颈。
 - 定义：面向仓储与制造的机器人研发及部署平台，通过远程人类遥操作连接 Cassie 与 Sonny 硬件，边交付计费劳动边积累多模态训练数据。
 - 背景与归属：Tutor Intelligence 联合创始人兼 CEO Josh Gruenstein 署名官方博客；利益披露：公司自身硬件、数据飞轮与融资叙事宣介。
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Modern machine learning methods learn to model probability density functions over a trai…](assets/auto_web_6688bc2a_fig1.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 实体物理瓶颈与远程导师缘起
 

@@ -28,6 +28,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/6d666eac7528dd2ed6dae7890b5bc278765594caf94cd3a57186ab436b08b2b9) · 固定材料版本 `digest-material-6d666eac7528dd2ed6dae7890b5bc278765594caf94cd3a57186ab436b08b2b9@1` · [一手原站](https://humynlabs.ai/blog/why-hand-tracking-models-break-on-real-egocentric-video) · [触发线索（human five）](https://mp.weixin.qq.com/s/dqp_xeP9CSbDclTEm-oUWQ)
 
+## 观点
+- ==观点==：开源 3D 手部追踪在真实 Ego 作业中集中失灵，根源在==前端检测与左右手判定崩溃==，运动补全反而注入幻觉信号。
+- ==定义==：Humyn Labs 基于双目实拍对四款开源模型零微调压测，并提出自研 Humyn-HART 21（尚缺多工况量化指标）。
+- 背景与归属：Humyn Labs（Abir Sinha）技术报告，利益披露：论证自研 HART 21 立项依据。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. We propose WiLoR, a full-stack in-the-Wild Localization and 3D hand Reconst…](assets/auto_pdf_6d666eac_fig1.webp)
@@ -37,11 +41,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.6 · Figure 5. Qualitative Evaluation of the proposed hand detec- tion network on in-the-w…](assets/auto_pdf_6d666eac_fig5.webp)
 ![原论文 p.8 · Figure 6. Qualitative Evaluation of proposed and the baseline methods on FreiHAND dat…](assets/auto_pdf_6d666eac_fig6.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- ==观点==：开源 3D 手部追踪在真实 Ego 作业中集中失灵，根源在==前端检测与左右手判定崩溃==，运动补全反而注入幻觉信号。
-- ==定义==：Humyn Labs 基于双目实拍对四款开源模型零微调压测，并提出自研 Humyn-HART 21（尚缺多工况量化指标）。
-- 背景与归属：Humyn Labs（Abir Sinha）技术报告，利益披露：论证自研 HART 21 立项依据。
 
 ## 基准表现与真实作业场景对比
 

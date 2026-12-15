@@ -26,15 +26,14 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compr
 
 [本地原件归档](../../../raw/a9d5002900ea060af7ba29d9a9c4c64b0f7a70265ae49dff54c0fef4ba3bbb13) · 固定材料版本 `digest-material-a9d5002900ea060af7ba29d9a9c4c64b0f7a70265ae49dff54c0fef4ba3bbb13@1` · [一手原站](https://cognition.com/blog/dont-build-multi-agents)
 
-
-<!-- primary-visual-gallery:begin -->
-![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 观点
 - 观点：长时运行生产级智能体的可靠性取决于上下文工程，并行多智能体因决策分散与轨迹割裂极易引发级联错误，单线程线性架构配合专用压缩模型更为稳妥。
 - 定义：Cognition 联合创始人 Walden Yan 提出的智能体上下文工程两项设计原则，界定动作隐含决策与完整轨迹共享的架构边界。
 - 背景与归属：Cognition 联合创始人 Walden Yan 发表，场景与利益：服务于 Devin 编码智能体架构实践，对 OpenAI Swarm 与 Microsoft AutoGen 等多智能体框架提出架构批判。
+
+<!-- primary-visual-gallery:begin -->
+![原站图表 · Don’t Build Multi-Agents](assets/auto_web_a9d50029_fig1.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 上下文工程的两项架构原则
 - 类比演进：Web 开发自 1993 年 HTML 诞生到 2013 年 Facebook 推出 React 后才确立响应式与模块化范式；2025 年的大语言模型（LLM）与 AI 智能体开发仍处于早期拼装阶段，提示词工程正升级为动态系统的上下文工程（Context Engineering）。

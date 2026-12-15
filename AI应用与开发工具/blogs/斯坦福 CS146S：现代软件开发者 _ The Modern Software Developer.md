@@ -30,8 +30,6 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 > [!IMPORTANT]
 > 用户关注点（TG）：这篇很不错
 
-## 针对性追查与回应
-
 ## 观点
 
 - 观点：斯坦福 CS146S（Fall 2026）将 AI 编程推进至可观察、可约束、可评估的 Harness 工程闭环，以实证轨迹与协议门禁替代主观评价。

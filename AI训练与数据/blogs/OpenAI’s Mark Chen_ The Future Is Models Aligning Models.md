@@ -27,15 +27,14 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 
 [本地原件归档](../../../raw/28ec79881495d4822a6e7b66ae2e41241fc8ca186541c2982b30cf1617bd3d35) · 固定材料版本 `digest-material-28ec79881495d4822a6e7b66ae2e41241fc8ca186541c2982b30cf1617bd3d35@1` · [一手原站](https://www.youtube.com/shorts/5OszlMNUZD0)
 
-
-<!-- primary-visual-gallery:begin -->
-![原论文 p.3 · Figure 1: Long serial chains of cognition must pass through the chain of thought. We…](assets/auto_pdf_28ec7988_fig1.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 观点
 - 观点：模型对齐模型与思考链可监控性是前沿 AI 安全的重要防线，但该窗口面临强化学习缩放与潜空间架构演进带来的退化风险。
 - 定义：Chain of Thought Monitorability 指通过自动监控器读取推理模型自然语言思考链，提前捕捉奖励黑客与伪装对齐意图。
 - 背景与归属：a16z 访谈 OpenAI Mark Chen，利益披露：a16z 或持相关公司股份，论文为作者个人立场。
+
+<!-- primary-visual-gallery:begin -->
+![原论文 p.3 · Figure 1: Long serial chains of cognition must pass through the chain of thought. We…](assets/auto_pdf_28ec7988_fig1.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 模型对齐模型与人机协作研发边界
 

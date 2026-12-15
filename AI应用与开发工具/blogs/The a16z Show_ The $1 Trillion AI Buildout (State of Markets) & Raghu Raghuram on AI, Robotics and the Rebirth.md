@@ -25,6 +25,10 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/e78fd425cbe6b7f13e7c1ce42bcacf06f46236b51908735364feb0aba0e63100) · 固定材料版本 `digest-material-e78fd425cbe6b7f13e7c1ce42bcacf06f46236b51908735364feb0aba0e63100@2` · [一手原站](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) · [触发线索（The a16z Show）](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets)
 
+## 观点
+- 观点：超大规模 AI 资本开支逼近每年 \$1 Trillion，硬件供应链与电力基建正在接管市场超额收益，软件企业须在 AI 原生增速跃升与高利润率重整之间二选一。
+- 定义：本篇综合 Andreessen Horowitz（a16z）2026 年 9 月 30 日《State of Markets》88 页报告与基础设施架构访谈，剖析算力 CapEx 向企业 ARR、Agent 沙盒及具身物理基建的传导。
+- 背景与归属：发布主体为 Andreessen Horowitz（a16z Growth 与 Infra 团队，作者 David George、Sarah Wang、Alex Immerman、Santiago Rodriguez、Raghu Raghuram 与 Martin Casado）；利益披露：a16z 持有相关 AI、机器人与基础设施赛道被投股权，材料仅作市场研究参考。
 
 <!-- primary-visual-gallery:begin -->
 ![原站原图](assets/auto_web_e78fd425_fig1.webp)
@@ -32,11 +36,6 @@ origin_domain: "other"
 ![原站原图](assets/auto_web_e78fd425_fig3.webp)
 ![原站原图](assets/auto_web_e78fd425_fig4.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- 观点：超大规模 AI 资本开支逼近每年 \$1 Trillion，硬件供应链与电力基建正在接管市场超额收益，软件企业须在 AI 原生增速跃升与高利润率重整之间二选一。
-- 定义：本篇综合 Andreessen Horowitz（a16z）2026 年 9 月 30 日《State of Markets》88 页报告与基础设施架构访谈，剖析算力 CapEx 向企业 ARR、Agent 沙盒及具身物理基建的传导。
-- 背景与归属：发布主体为 Andreessen Horowitz（a16z Growth 与 Infra 团队，作者 David George、Sarah Wang、Alex Immerman、Santiago Rodriguez、Raghu Raghuram 与 Martin Casado）；利益披露：a16z 持有相关 AI、机器人与基础设施赛道被投股权，材料仅作市场研究参考。
 
 ## 万亿美元 CapEx 周期与算力债务融资
 - 市场驱动结构转向盈利兑现：2026 年科技板块整体上涨超 20%，但估值倍数较 5 年均值压缩约 20%，S&P 500 中 94% 的公司达到或超出 EPS 预期，行情由利润增长支撑。

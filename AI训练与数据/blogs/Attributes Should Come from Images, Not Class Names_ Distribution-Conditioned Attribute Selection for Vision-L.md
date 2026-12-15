@@ -26,6 +26,10 @@ origin_domain: "arxiv"
 
 [本地原件归档](../../../raw/2eb664b5b25ba16f59beb1f18f64ad4d38dd2a65cd65bdab49a702bcf3cde8a5) · 固定材料版本 `digest-material-2eb664b5b25ba16f59beb1f18f64ad4d38dd2a65cd65bdab49a702bcf3cde8a5@1` · [一手原站](https://arxiv.org/abs/2607.18695v2)
 
+## 观点
+- ==观点==：==LLM 描述符脱离类名后准确率由 59.5% 跌至 15.5%==，原方法实为提示词集成，按图像分布选词方成立。
+- ==定义==：==分布条件化属性选择==用冻结 CLIP 图像集排序属性词池，兼顾极低样本与可读词表（受限于词库容量）。
+- 背景与归属：CMU（Gare、Pathak 等）ECCV 2026 论文；场景与利益：学术开源评测，无商业冲突。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Fig. 1: Class-name-conditioned descriptors fail under distribution shift; image-condi…](assets/auto_pdf_2eb664b5_fig1.webp)
@@ -36,11 +40,6 @@ origin_domain: "arxiv"
 ![原论文 p.13 · Fig. 6: CLIP zero-shot predictions latch onto color. On color-variant fruit im- ages…](assets/auto_pdf_2eb664b5_fig6.webp)
 ![原论文 p.14 · Fig. 7: Class-name-free localization from selected attributes. We remove the at- ten…](assets/auto_pdf_2eb664b5_fig7.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-- ==观点==：==LLM 描述符脱离类名后准确率由 59.5% 跌至 15.5%==，原方法实为提示词集成，按图像分布选词方成立。
-- ==定义==：==分布条件化属性选择==用冻结 CLIP 图像集排序属性词池，兼顾极低样本与可读词表（受限于词库容量）。
-- 背景与归属：CMU（Gare、Pathak 等）ECCV 2026 论文；场景与利益：学术开源评测，无商业冲突。
 
 ## 类名混淆实验与归因诊断
 

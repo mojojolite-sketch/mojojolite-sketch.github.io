@@ -27,6 +27,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 [本地原件归档](../../../raw/903b0c7e3c7a633ad8be5713c94515fdfe4edfb5cbb1e393668c839a72e2a4df) · 固定材料版本 `digest-material-903b0c7e3c7a633ad8be5713c94515fdfe4edfb5cbb1e393668c839a72e2a4df@1` · [一手原站](https://github.com/specialist-ai/specialist) · [触发线索（具身纪元 (Marilyn Liu)）](https://mp.weixin.qq.com/s/LoIlcnEX-1n7kusluMJR2w)
 
+## 观点
+
+- ==观点==：==双镜头全景相机配离线音频同步与刚性几何复用==，已将 UMI 类手持数采成本压至 320 USD 并支撑真机零重定向部署。
+- ==定义==：UC Berkeley 开源系统 Specialist 与 KIWI 代表两条消费级 360 度相机双臂数采路线，分别靠墙面 AprilTag 与后摄全屋建图锚定尺度。
+- 背景与归属：UC Berkeley（Yufeng Chi、Qiayuan Liao 等）与 Autel US（Lingfeng Sun 等）公开发布开源与论文，无商业硬件售卖（场景与利益：学术开源，标注受 Generalist AI 启发）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: KIWI overview. Camera-only wearable capture of bimanual demonstrations. (A)…](assets/auto_pdf_903b0c7e_fig1.webp)
@@ -39,12 +44,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原论文 p.8 · Figure 8: Task and workspace diversity across six configura- tions. Images are auxili…](assets/auto_pdf_903b0c7e_fig8.webp)
 ![原论文 p.9 · Figure 9: Held-out 3DGS renders. Recorded images (left) and held-out 3DGS renders (ri…](assets/auto_pdf_903b0c7e_fig9.webp)
 <!-- primary-visual-gallery:end -->
-
-## 观点
-
-- ==观点==：==双镜头全景相机配离线音频同步与刚性几何复用==，已将 UMI 类手持数采成本压至 320 USD 并支撑真机零重定向部署。
-- ==定义==：UC Berkeley 开源系统 Specialist 与 KIWI 代表两条消费级 360 度相机双臂数采路线，分别靠墙面 AprilTag 与后摄全屋建图锚定尺度。
-- 背景与归属：UC Berkeley（Yufeng Chi、Qiayuan Liao 等）与 Autel US（Lingfeng Sun 等）公开发布开源与论文，无商业硬件售卖（场景与利益：学术开源，标注受 Generalist AI 启发）。
 
 ## 硬件同构与柔性指尖设计
 
