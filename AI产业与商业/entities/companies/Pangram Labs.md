@@ -20,7 +20,7 @@ Pangram Labs（产品名 Pangram）是一家总部位于美国纽约布鲁克林
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Investing in Pangram](../../blogs/Investing%20in%20Pangram.md)
+### [a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界](../../blogs/Investing%20in%20Pangram.md)
 
 2026-12-03 · 来源：Andreessen Horowitz (a16z) · 状态：有来源缺口
 
@@ -40,13 +40,13 @@ Pangram Labs（产品名 Pangram）是一家总部位于美国纽约布鲁克林
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：a16z 备忘录未披露 Pangram 5000 万美元 Series A 的投后估值（Bloomberg 报道为 2.5 亿美元）、历史营收/ARR 及客户付费转化率等核心财务指标。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `not_disclosed`：备忘录引用的「作文竞赛投稿量同比上升 53%」与「求职申请量上升 43%」未注明统计来源、样本范围与时间口径。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `not_disclosed`：备忘录提及 Pangram 已扩展至图像与视频检测，但未披露图像与视频模态在公开基准测试下的准确率与误报率数据。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `conflict`：备忘录突出 99.6% 检测准确率与万分之一误报率，但 CEO Max Spero 在外部采访中披露面对未针对性训练的 humanizer 改写工具检出率降至 50%–70%，且短文本（50 词以下）及多语种检测精度存在明显下降边界。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Max Spero --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Bradley Emi --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Menlo Ventures --invested\_in--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Substack --partners\_with--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
+- `not_disclosed`：a16z 备忘录未披露 Pangram 5000 万美元 Series A 的投后估值（Bloomberg 报道为 2.5 亿美元）、历史营收/ARR 及客户付费转化率等核心财务指标。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `not_disclosed`：备忘录引用的「作文竞赛投稿量同比上升 53%」与「求职申请量上升 43%」未注明统计来源、样本范围与时间口径。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `not_disclosed`：备忘录提及 Pangram 已扩展至图像与视频检测，但未披露图像与视频模态在公开基准测试下的准确率与误报率数据。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `conflict`：备忘录突出 99.6% 检测准确率与万分之一误报率，但 CEO Max Spero 在外部采访中披露面对未针对性训练的 humanizer 改写工具检出率降至 50%–70%，且短文本（50 词以下）及多语种检测精度存在明显下降边界。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Max Spero --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Bradley Emi --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Menlo Ventures --invested\_in--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Substack --partners\_with--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
 
-- [《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)：已通过原文链接及外部权威报道、技术论文完成交叉核查：确认 a16z.news 为 Andreessen Horowitz 官方 Substack 渠道首发原文（2026-12-03），并与 Business Wire 通稿、Bloomberg 估值报道、arXiv:2402.14873 技术报告及 Fast Company/TechCrunch 采访核对边界条件。
+- [《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)：已通过原文链接及外部权威报道、技术论文完成交叉核查：确认 a16z.news 为 Andreessen Horowitz 官方 Substack 渠道首发原文（2026-12-03），并与 Business Wire 通稿、Bloomberg 估值报道、arXiv:2402.14873 技术报告及 Fast Company/TechCrunch 采访核对边界条件。

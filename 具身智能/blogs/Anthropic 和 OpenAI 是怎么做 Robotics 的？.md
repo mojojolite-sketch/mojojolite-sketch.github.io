@@ -1,5 +1,5 @@
 ---
-title: "Anthropic 和 OpenAI 是怎么做 Robotics 的？"
+title: "OpenAI 与 Anthropic 具身智能路线拆解：全栈硬件重资产 vs 通用接口闭环"
 type: blog_digest
 sector: "具身智能"
 source: "Anthropic · Fortune · Humanoids Daily（附海外独角兽领英一手盘点）"
@@ -9,6 +9,7 @@ material_version: "digest-material-68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0a
 origin_url: "https://www.anthropic.com/research/claude-plays-robotics"
 trigger_source: "海外独角兽"
 trigger_url: "https://mp.weixin.qq.com/s/K7bBLTtdsvVmSkBCYAHfjw"
+trigger_title: "Anthropic 和 OpenAI 是怎么做 Robotics 的？"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
@@ -20,19 +21,17 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ---
 
 <a id="digest-68f59e6084c3a6b5"></a>
-# Anthropic 和 OpenAI 是怎么做 Robotics 的？
+# OpenAI 与 Anthropic 具身智能路线拆解：全栈硬件重资产 vs 通用接口闭环
 
 2026-12-03 · Anthropic · Fortune · Humanoids Daily（附海外独角兽领英一手盘点） · 有来源缺口
 
 [本地原件归档](../../../raw/68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c) · 固定材料版本 `digest-material-68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c@1` · [一手原站](https://www.anthropic.com/research/claude-plays-robotics) · [触发线索（海外独角兽）](https://mp.weixin.qq.com/s/K7bBLTtdsvVmSkBCYAHfjw)
 
-### 定义、背景归属与实证边界
-
-- ==OpenAI 与 Anthropic 具身智能路线分化（全栈软硬一体 vs 通用接口与环境闭环）是什么（核心定义）==：两大前沿实验室均押注以通用大语言模型（LLM）直接驱动物理世界操作，但呈现截然不同的工程与商业边界——OpenAI 走类 Tesla Optimus 路线，自建电机、执行器与灵巧手硬件并规模化重资产采集真机遥操作数据，于 2026 年 11 月中旬将独立机器人团队并入核心基模主研究团队以图软硬协同；Anthropic 走轻资产通用底座与生态连接路线，将具身人才编入 Claude 预训练与 Computer Use 团队，借 Model Hardware Standard（MHS）调用客户存量实验及工业设备，并以仿真闭环评测驱动模型演进。
-- 背景与归属：核心实证综合自海外独角兽（Haozhen、Siqi）截至 2026 年 11 月 27 日对两家公司官网招聘、LinkedIn 履历与 X 公开帖的统计盘点，以及 Anthropic《Claude Plays Robotics》研究博客、Humanoids Daily 对 Fable 5.2 在 RoboDojo Sim 评测的报道、Fortune 对 OpenAI 11 月组织重组的报道和 Business Insider 对 OpenAI 旧金山数采实验室的调查。该盘点依托公开滞后的人事与招聘信号推演战略，实际内部研发进度与保密项目可能超前于公开履历。
-- 实证与边界：OpenAI 方面，公开可查在职机器人相关成员 38 名（今年新增或转全职 26 人中硬件 5 人、研究 3 人；官网在招 17 个岗位含 5 个电机或执行器岗），但同期已有至少 8 名相关成员（含 3 名团队负责人）离职；旧金山实验室约 100 名采集员（跨部门合计逾 200 名操作员），由 Apex Systems 招聘三班倒作业，早中班时薪 \$24、夜班 \$27（每周 40 小时折算年薪约 \$5 万，相当于官网工程师及工程经理年基本薪酬的 10% 至 25%）。Anthropic 方面，至少拥有 25 名具身背景员工且今年直接加入 9 名研究者（公开去向 4 人进入 Claude 预训练），在 RoboDojo Sim 上 Fable 5.2 平均任务得分达到 64.9%（显著高于 Fable 5.1 的 27.6%），但官网目前仅 5 个硬件相关岗位且其中 4 个服务于算力与数据中心，无专职真机数采或本体制造岗。
-
-> 口径与利益披露：人员数量、离职名单与岗位分布统计截至 2026 年 11 月 27 日，受限于 LinkedIn 更新滞后与未公开隐秘团队；64.9% 对比 27.6% 仅代表 RoboDojo Sim 双臂仿真基准得分，不直接等同真机产线零样本可靠性。
+## 观点
+- 观点：OpenAI 与 Anthropic 虽均押注通用大模型驱动物理世界，但战略已彻底分道扬镳——OpenAI 走类 Tesla Optimus 的全栈软硬一体重资产路线（自研灵巧手/执行器、百人三班倒数采并将团队并入主研究线），Anthropic 走轻资产通用底座路线（把具身人才编入 Claude 预训练、借 MHS 标准接管存量实验与工业设备，以仿真闭环驱动模型演进）。
+- 定义：本篇通过人事履历、岗位结构、数采工厂与仿真评测一手信号，拆解两大前沿实验室在具身智能上的组织形态、商业切入点与创业生态位。
+- 背景与归属：综合海外独角兽（Haozhen、Siqi）截至 2026-11-27 的官网招聘与 LinkedIn 盘点、Anthropic《Claude Plays Robotics》博客、Humanoids Daily 对 Fable 5.2（RoboDojo Sim）的报道、Fortune 对 OpenAI 11 月重组报道及 Business Insider 数采实验室调查。
+- 利益披露：基于公开滞后招聘与履历信号推演，内部保密进度可能超前；仿真基准得分不等同真机产线零样本可靠性。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Six bar graphs showing different AI models' classic control performance on various tasks…](assets/auto_web_68f59e60_fig1.webp)
@@ -57,32 +56,26 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原站图表 · Three bar charts showing various models' performance on LIBERO-40 under three context tr…](assets/auto_web_68f59e60_fig20.webp)
 <!-- primary-visual-gallery:end -->
 
-### 机制与关键数据
+## 终局目标、组织演进与人才流动
+- OpenAI 的三次转向与重资产中后台：Sam Altman（9 月）与首席研究官 Mark Chen（7 月 ICML）先后提出先用机器人建数据中心、终局人人一台个人机器人，目标 2027 年公开演示自研人形本体；并从 Meta、Apple 引入财务与法务中后台。
+- 继 2020 年放弃魔方项目、2024-02 联手 Figure 后于 2025-02 分手、经 Aditya Ramesh 世界仿真线演化为内部硬件组后，2026-11 因 GPT-6 Astra 已可直接完成部分操作任务，团队并入 Mark Chen 主研究线。
+- OpenAI 的人员规模与高层流失：公开在职相关成员 38 名（今年新增/转正 26 人，在招 17 岗含 5 个电机/执行器岗），但今年已有至少 8 人离职，包括 3 位负责人——1 月 Rami Al-Rfou 回 Google、3 月硬件负责人 Caitlin Kalinowski 辞职、8 月供应链负责人 Morgan Teachworth 离开，另有王若宸回国创业。
+- Anthropic 的预训练融入与并购：11 月招股书明确将机器人、先进制造与物流列为潜市；7 月 Jan Leike 转牵头机器人，且年内直接引入 9 名具身研究者（总计至少 25 人，公开去向 4 人进 Claude 预训练，含 Carlos Florensa、Sedrick Keh、Alexander Sax，以及 Andrej Karpathy 加速预训练）。
+- 2 月收购桌面操作团队 Vercept 与 Runhouse，Dario Amodei 押注从 Computer Use 向物理操作泛化；春季曾与 Physical Intelligence 初步洽购未推进。
 
-#### 1. 终局目标与商业切入点分歧
-
-- OpenAI（数据中心先行 + 个人机器人终局）：Sam Altman 于 9 月提出让机器人率先建设数据中心（“build data centers or even build more robots”），长期愿景为人人拥有一台个人机器人（personal robot）；首席研究官 Mark Chen 在 7 月 ICML 亦把加速数据中心与 AI 基建列为核心用例，目标 2027 年完成自研人形机器人首次公开演示。组织上已参照工业机器人标准配置合规与财务法务中后台（2025 年 12 月从 Meta 引入消费硬件与机器人财务负责人 Andrew Girgis，2026 年 10 月从 Apple 引入 Robotics Legal 负责人 Natasha C.，并由 Taylor Knaack 与 Daniel Longoria 负责硬件与电气计算板招聘）。
-- Anthropic（招股书明示潜市 + 存量设备通用控制）：11 月递交的招股书将机器人、先进制造与物流列为 Claude 潜在市场，目前在伦敦及面向物理 AI 初创企业招募应用与客户工程师，聚焦两条路径：一是把机器人作为检验 Claude 控制能力的基准（Claude Plays Robotics 与 Fable 5.2）；二是依托由 HHMI 博士后 Arco Bast 与 Anthropic 的 Alek Kemeny 共同推进的 Model Hardware Standard（MHS）统一驱动接口，让 Claude 直接操作实验室现有显微镜、机械臂、移液工作站及半导体、航空航天制造设备。
-
-#### 2. 组织演进、人才流动与领导层结构
-
-- OpenAI 的三次转向与高层震荡：2020 年团队曾在机械手单手还原魔方后因训练数据匮乏撤掉项目（负责人 Wojciech Zaremba 于 2021 年 6 月坦言其他富数据领域更具优势）；2024 年 2 月与 Brett Adcock 的 Figure 合作重启，8 月引入 Waymo 背景的 Rami Al-Rfou 组建 8 人机器人 ML 小组；2025 年 2 月合作终止后，由 Aditya Ramesh 带领的 world simulation 项目逐步演变为内部机器人团队，5 月 Sam Altman 明确模型与硬件协同设计；2026 年 11 月中旬因发现 GPT-6 Astra（GPT-Astra）已能直接完成部分机器人任务（据 Scott Cory 与 Michelle Fradin 披露），团队并入 Mark Chen 统筹的主研究团队。然而今年已有 8 人离职：1 月 Rami Al-Rfou 回 Google 任 Principal Scientist、3 月硬件负责人 Caitlin Kalinowski 辞职（8 月曾传加入 Anthropic，现 LinkedIn 标明为创业公司顾问）、8 月运营与供应链负责人 Morgan Teachworth 离职，另有硬件与产品成员 Ethan Stark（6 月）、Ashley Kemper（9 月）、Kevin Kemper（10 月）、Dylan Moore（9 月岗位取消）离开，以及参与 Omni 模型训练的王若宸离职回国加入任少卿创业公司。
-- Anthropic 的预训练融入与并购策略：7 月由 Jan Leike 从 Alignment 转向牵头机器人项目，但公司更早就将具身研究者嵌入 Claude 主干，例如今年引入的 Carlos Florensa（前 Covariant 与 OpenAI，负责视觉预训练）、Sedrick Keh（前丰田研究院，加入 Claude 预训练）、Alexander Sax（前 Meta SAM 3D Objects，加入预训练）以及 Andrej Karpathy（以 Claude 加速预训练研究）。同时于 2 月收购桌面操作助手 Vy 团队 Vercept（Kiana Ehsani、Luca Weihs、Ross Girshick）与 Runhouse；Dario Amodei 在 2 月 Dwarkesh Patel 访谈中提出经由 Computer Use（控制电脑屏幕）与多环境训练向机器人操作泛化的假说。此外，7 月媒体披露 Anthropic 春季曾与 Physical Intelligence 进行初步收购谈判但未推进。
-
-#### 3. 仿真定位、自研硬件栈与遥操作工厂对比
-
+## 硬件、仿真与数采产线横向对比
 | 维度 | OpenAI Robotics | Anthropic |
 | --- | --- | --- |
-| 仿真核心用途 | 服务 Sim-to-Real 动作迁移与硬件选型（例如前硬件负责人 Caitlin Kalinowski 6 月与 Maryanna Saenko 访谈强调减少真机试错；11 月工程师 Grace Lam 展示用 Codex 搭建仿真做有限元分析；控制系统岗要求强化学习策略在模拟器与真机间调试） | 作为通用模型物理能力的闭环评测场（类似 Bio 路线），重点评估跨代模型控制增益（如前 Google Brax 开发者 Daniel Freeman 与 Shmuel Berman 在 MuJoCo 模拟宇树 Go2：Opus 4.6 直接发关节指令可站立平衡但无法起身，转而写奖励规则训练小模型起身；Fei Xia 称 Fable 5.2 在 RoboDojo Sim 胜过 Gemini Robotics-ER 等专用模型代表通用模型优势） |
-| 本体与核心器件 | 自研五指灵巧手、电机与关节执行器并筹备电机小批量试制及实验室与代工厂同标准电路板验收（引入 Tesla Optimus 灵巧手负责人 Michael Leddy 与结构工程师 Niharika Shukla，Meta 执行器工程师 David Kurniawan、工程管理者 Jeff Lai，Foundation 执行器工程师 Sina Allen 与 Matt Balisky；且与 Apple 于 11 月 27 日因挖角与供应链限制产生反诉纠纷） | 暂不制造机器人本体或核心零部件；5 个含 hardware/silicon/mechanical 字样在招岗中 4 个面向算力数据中心，1 个负责硬件采购合同 |
-| 训练数据获取 | 重资产自建加外包并重：旧金山实验室约 100 名操作员用 3D 打印 GELLO 控制器（论文作者 Xingyu Lin 于 2024 年 8 月加入）遥操作 Franka 机械臂，三班倒按 good hours 考核叠衣物、烤面包机放面包等任务，由 JV Hong 与数据采集 PM 盯吞吐与良率，并于 3 月在加州 Richmond 租下 20 万平方英尺工业仓库 | 暂无专职真机遥操作数采岗位，核心押注多环境预训练、Computer Use 迁移与 MHS 接驳真实仪器获取交互反馈 |
+| 仿真定位 | 服务 Sim-to-Real 迁移、Codex 有限元分析与 RL 真机调试 | 通用模型闭环评测场：MuJoCo 宇树 Go2（Opus 4.6 写奖励训小模型起身）；RoboDojo Sim Fable 5.2 达 64.9%（vs Fable 5.1 27.6%，胜 Gemini Robotics-ER） |
+| 本体与器件 | 自研五指灵巧手、电机与执行器（挖来 Tesla Optimus、Meta、Foundation 骨干，11-27 遭 Apple 反诉纠纷） | 不造本体；5 个硬件相关在招岗中 4 个面向算力数据中心，1 个为采购合同 |
+| 训练数据与接口 | 旧金山 ~100 名（跨部门 >200 名）Apex Systems 三班倒操作员（早中 \$24/h、夜班 \$27/h，约工程师薪资 10%–25%）用 GELLO 遥操作 Franka 叠衣放面包，3 月租下 Richmond 20 万平方英尺仓库 | 无专职真机数采岗；依托 Arco Bast 与 Alek Kemeny 推进 Model Hardware Standard（MHS）直连实验室显微镜、移液站与半导体/航空既有设备 |
 
-- 创业公司生态位与竞争边界（原文框架推演）：若一年后通用 API 趋同，独立机器人创业公司仍有三类切口与两重重做成本考验。三类可售产品包括：一、通用灵巧手与高精度硬件（如 Wuji）；二、与硬件深度耦合的高频底层控制小脑 System 1（如 Sunday）；三、大模型难以低成本自建的物理接触精细操作数据与闭环评测环境（如芯片与机器人 RL 环境商，但面临客户集中度与巨头自建天花板）。而跨客户部署时，无论是类 LLM 时代的现场集成 FDE（将随 MHS 与软件复用增强而减弱），还是深耕高节拍工厂工位抑或容错率极低的家庭场景，创业公司均需权衡避免在通用能力上与基模实验室正面烧钱的同时防止过度定制化沦为未来升级包袱。
-- 本工作台核查认为，OpenAI 在旧金山实验室采集叠衣服等家务动作与其高管宣称的“优先建造数据中心”存在表观错位，除为积累跨形态基础操作元技能外，亦反映其内部仍在通用家庭交互与工业刚性落地之间探索最小可行闭环；而 Anthropic 通过 MHS 切入高价值实验室仪器与半导体产线，短期避开了人形本体制造与重度遥操作人力管理，将竞争拉回自己最擅长的模型评测与工具生态战。
+## 创业公司生态位与策略张力
+- 三类剩余切口：若通用 API 趋同，独立创业公司可聚焦通用灵巧手/高精硬件（如 Wuji）、硬件强耦合高频小脑 System 1（如 Sunday）以及精细接触操作数据与 RL 环境；但须规避在通用能力上与巨头正面烧钱，亦防过度定制（FDE）沦为升级包袱。
 
-### 观点
-
-- ==观点==：（海外独角兽及本工作台核查）OpenAI 与 Anthropic 的战略分水岭在于“全栈重资产控制物理闭环”与“轻资产接口抽象控制存量设备”——OpenAI 赌的是基模团队吸收机器人组后通过自研灵巧手、执行器与十万小时级遥操作产线解决长尾物理耦合；Anthropic 赌的是将具身研究化作预训练与 Computer Use 的多环境延伸，用 MHS 标准与仿真评测让前沿模型像调用软件一样接管既有硬件，两者将在 2027 年真机演示与实验室规模部署中迎来首轮交叉验证。
+## 交叉核查与口径边界
+- 本工作台核查：OpenAI 实验室主采叠衣、烤面包等家务动作与其高管宣称「优先建数据中心」存在表观错位，既为积累通用操作元技能，也反映其在家庭与工业落地间的摇摆；Anthropic 借 MHS 切入高价值存量仪器则成功避开本体制造与重度人力管理。
+- 本工作台推断：两条路线将于 2027 年迎来首次交叉验证——检验 OpenAI 自研人形真机演示与 Anthropic 实验室/产线 MHS 规模部署谁先跑通正向单位经济性。
 
 ---
 
@@ -117,9 +110,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - `unavailable`：2026-11-27 OpenAI/Anthropic 官网岗位与 LinkedIn 人员全量快照：原文统计的 OpenAI 38 名在职成员、17 个在招岗位、8 名离职人员、21 份外包操作员履历与 Anthropic 25 名具身背景员工均源于动态 LinkedIn 检索（登录墙阻断）及官网实时招聘页，未归档原始快照。
 - `not_disclosed`：管理层访谈及司法文书原件（Dwarkesh Patel 访谈、Caitlin Kalinowski 访谈、OpenAI vs Apple 反诉书）：原文引用 Dario Amodei 2 月访谈、Caitlin Kalinowski 2025 年 6 月访谈及 11 月 27 日 OpenAI 反诉苹果文书，但未提供原始音视频逐字稿或法院文件编号链接。
 - `unavailable`：Business Insider 报道全文受付费/反爬门禁阻断（正文字节仅 62 字符）：https://www.businessinsider.com/open-ai-robotics-lab-humanoid-robots-2026-1
-- `unverified_claim`：实体关系入库跳过 (Jan Leike --affiliated\_with--\> Anthropic)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Caitlin Kalinowski --affiliated\_with--\> OpenAI)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Rami Al-Rfou --affiliated\_with--\> OpenAI)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
-- `unverified_claim`：实体关系入库跳过 (Anthropic --produces--\> Model Hardware Standard (MHS))：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
+- `pending_verification`：实体关系入库跳过 (Jan Leike --affiliated\_with--\> Anthropic)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
+- `pending_verification`：实体关系入库跳过 (Caitlin Kalinowski --affiliated\_with--\> OpenAI)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
+- `pending_verification`：实体关系入库跳过 (Rami Al-Rfou --affiliated\_with--\> OpenAI)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
+- `pending_verification`：实体关系入库跳过 (Anthropic --produces--\> Model Hardware Standard (MHS))：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
 
 [返回赛道总览](../赛道总览.md#digest-68f59e6084c3a6b5) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

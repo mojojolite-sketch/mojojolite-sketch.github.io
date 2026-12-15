@@ -22,7 +22,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [解读｜对话亮源，当代码驱动仿真成为通用导航的新变量](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)
+### [亮源新创 LightNav-0.5 与程序化世界引擎：代码驱动仿真突破通用导航边界](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)
 
 2026-12-04 · 来源：Light Origins 官方技术报告 · GitHub · 状态：有来源缺口
 
@@ -48,7 +48,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：INSIGHT-Bench v2 与 LightWorld-Bench 运行于亮源内部独立评测平台，GitHub 开源仓库仅含 VLN-CE、ObjectNav、HM3D-OVON 与 EVT-Bench 评测脚本，外部尚无法端到端复现自建基准得分。 [线索](https://github.com/lightorigins/LightNav-0.5)（关联：[《解读｜对话亮源，当代码驱动仿真成为通用导航的新变量》](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)）
-- `not_disclosed`：LightNav-0.5 端侧蒸馏版 LightNav-0.5 Flash（最小 0.8B 参数）截至 2026-12-03 尚未公开发布权重，且真机户外长程及水上/空中测试未披露分场景定量成功率、端侧推理延迟与百卡仿真算力成本明细。 [线索](https://www.lightorigins.com/blog/lightnav-0.5)（关联：[《解读｜对话亮源，当代码驱动仿真成为通用导航的新变量》](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)）
+- `not_disclosed`：INSIGHT-Bench v2 与 LightWorld-Bench 运行于亮源内部独立评测平台，GitHub 开源仓库仅含 VLN-CE、ObjectNav、HM3D-OVON 与 EVT-Bench 评测脚本，外部尚无法端到端复现自建基准得分。 [线索](https://github.com/lightorigins/LightNav-0.5)（关联：[《亮源新创 LightNav-0.5 与程序化世界引擎：代码驱动仿真突破通用导航边界》](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)）
+- `not_disclosed`：LightNav-0.5 端侧蒸馏版 LightNav-0.5 Flash（最小 0.8B 参数）截至 2026-12-03 尚未公开发布权重，且真机户外长程及水上/空中测试未披露分场景定量成功率、端侧推理延迟与百卡仿真算力成本明细。 [线索](https://www.lightorigins.com/blog/lightnav-0.5)（关联：[《亮源新创 LightNav-0.5 与程序化世界引擎：代码驱动仿真突破通用导航边界》](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)）
 
-- [《解读｜对话亮源，当代码驱动仿真成为通用导航的新变量》](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)：主线依据 Light Origins 官方中文技术报告（lightorigins.com/blog/lightnav-0.5）、GitHub 仓库（lightorigins/LightNav-0.5）、Hugging Face 权重配置（LightOriginsHQ/LightNav-0.5）、LightNav-0 论文（arXiv:2608.30935）及官网团队页写作与核验；Three.js/WebGL 轻量化渲染取舍、百卡异步 RL 调度及 0.8B Flash OPD 蒸馏等工程细节补充采信 CTO 范廷翔与导航模型负责人王绍安在《具身纪元》专访披露；原公众号链接保留为触发线索（trigger\_source）。
+- [《亮源新创 LightNav-0.5 与程序化世界引擎：代码驱动仿真突破通用导航边界》](../../blogs/%E8%A7%A3%E8%AF%BB%EF%BD%9C%E5%AF%B9%E8%AF%9D%E4%BA%AE%E6%BA%90%EF%BC%8C%E5%BD%93%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E4%BB%BF%E7%9C%9F%E6%88%90%E4%B8%BA%E9%80%9A%E7%94%A8%E5%AF%BC%E8%88%AA%E7%9A%84%E6%96%B0%E5%8F%98%E9%87%8F.md)：主线依据 Light Origins 官方中文技术报告（lightorigins.com/blog/lightnav-0.5）、GitHub 仓库（lightorigins/LightNav-0.5）、Hugging Face 权重配置（LightOriginsHQ/LightNav-0.5）、LightNav-0 论文（arXiv:2608.30935）及官网团队页写作与核验；Three.js/WebGL 轻量化渲染取舍、百卡异步 RL 调度及 0.8B Flash OPD 蒸馏等工程细节补充采信 CTO 范廷翔与导航模型负责人王绍安在《具身纪元》专访披露；原公众号链接保留为触发线索（trigger\_source）。

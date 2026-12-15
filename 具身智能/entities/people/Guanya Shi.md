@@ -22,7 +22,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [深度｜被低估的仿真为什么“卷土重来”](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)
+### [具身仿真范式回归：Sim2Real 4.0、物理可计算性与 RL 后训练沙盒](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)
 
 2026-12-03 · 来源：具身纪元 · 原创访谈（附石冠亚 / Kyle Vedder / GS-Playground / RLinf） · 状态：有来源缺口
 
@@ -55,10 +55,10 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Cléo、Astra 与 LiberAI × Kimi 原始一手报告链接缺失：原访谈文提及 Cléo（air hockey / 颠乒乓球 / 六臂叠杯子）、Astra、LiberAI × Kimi（Liber-0 成功率 45% 升至 95%）及 Kimi K3.1 Pro（36 处肩部肌肉力臂错误），但未提供对应论文、代码库或官方博客直链。（关联：[《深度｜被低估的仿真为什么“卷土重来”》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
-- `unavailable`：受访者闭门交流原始逐字稿：NVIDIA 章正宇、Genesis AI 乔怿凌、清华大学贾宇飞及光轮、物原科技、亮源团队的一手访谈内容仅通过具身纪元成稿披露，未单独公开发布逐字稿。（关联：[《深度｜被低估的仿真为什么“卷土重来”》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
-- `unverified_claim`：实体关系入库跳过 (光轮智能（Lightwheel） --produces--\> RoboFinals RL Environments)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《深度｜被低估的仿真为什么“卷土重来”》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
-- `unverified_claim`：实体关系入库跳过 (Genesis AI --produces--\> Eden)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《深度｜被低估的仿真为什么“卷土重来”》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
+- `not_disclosed`：Cléo、Astra 与 LiberAI × Kimi 原始一手报告链接缺失：原访谈文提及 Cléo（air hockey / 颠乒乓球 / 六臂叠杯子）、Astra、LiberAI × Kimi（Liber-0 成功率 45% 升至 95%）及 Kimi K3.1 Pro（36 处肩部肌肉力臂错误），但未提供对应论文、代码库或官方博客直链。（关联：[《具身仿真范式回归：Sim2Real 4.0、物理可计算性与 RL 后训练沙盒》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
+- `unavailable`：受访者闭门交流原始逐字稿：NVIDIA 章正宇、Genesis AI 乔怿凌、清华大学贾宇飞及光轮、物原科技、亮源团队的一手访谈内容仅通过具身纪元成稿披露，未单独公开发布逐字稿。（关联：[《具身仿真范式回归：Sim2Real 4.0、物理可计算性与 RL 后训练沙盒》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
+- `pending_verification`：实体关系入库跳过 (光轮智能（Lightwheel） --produces--\> RoboFinals RL Environments)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《具身仿真范式回归：Sim2Real 4.0、物理可计算性与 RL 后训练沙盒》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
+- `pending_verification`：实体关系入库跳过 (Genesis AI --produces--\> Eden)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《具身仿真范式回归：Sim2Real 4.0、物理可计算性与 RL 后训练沙盒》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)）
 
-- [《深度｜被低估的仿真为什么“卷土重来”》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)：已完成对具身纪元原创深度访谈及可触达上游一手出处（石冠亚 X 原帖、Kyle Vedder 博客、GS-Playground 与 RLinf 论文）的核验与建档；未附直链的 Cléo 与 LiberAI × Kimi 细节已显式登记缺口。
+- [《具身仿真范式回归：Sim2Real 4.0、物理可计算性与 RL 后训练沙盒》](../../blogs/%E6%B7%B1%E5%BA%A6%EF%BD%9C%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%BB%BF%E7%9C%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E5%8D%B7%E5%9C%9F%E9%87%8D%E6%9D%A5%E2%80%9D.md)：已完成对具身纪元原创深度访谈及可触达上游一手出处（石冠亚 X 原帖、Kyle Vedder 博客、GS-Playground 与 RLinf 论文）的核验与建档；未附直链的 Cléo 与 LiberAI × Kimi 细节已显式登记缺口。
 - [《Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid & Manipulation Policies (CoRL 2026 Oral · arXiv:2602.02481)》](../../blogs/Flow%20Policy%20Gradients%20for%20Robot%20Control%20%28FPO%2B%2B%29_%20Likelihood-Free%20Online%20RL%20for%20Expressive%20Humanoid%20%26%20Manipulat.md)：CoRL 2026 Oral（arXiv:2602.02481，Amazon FAR × UC Berkeley × Stanford × CMU × HKU）提出 FPO++（Flow Policy Optimization），以条件流匹配（CFM）损失差值的 ELBO 代理绕开 Continuous Normalizing Flows 昂贵的 ODE 散度积分，结合分样本比率裁剪（N=8）与非对称信赖域 ASPO（负优势采用 SPO 惩罚）在保持探索熵的同时抑制多步采样策略坍缩，在欠条件人形全身追踪中将成功率由高斯 PPO 的 29.8% 提升至 54.3%，并在 Robomimic/DexMimicGen 微调与 Unitree G1 / Booster T1 10 步真机零样本迁移上超过 DPPO 与 ReinFlow。

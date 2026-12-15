@@ -19,7 +19,7 @@ Olivia Moore 是 Andreessen Horowitz（a16z）投资团队合伙人（Partner）
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Investing in Pangram](../../blogs/Investing%20in%20Pangram.md)
+### [a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界](../../blogs/Investing%20in%20Pangram.md)
 
 2026-12-03 · 来源：Andreessen Horowitz (a16z) · 状态：有来源缺口
 
@@ -49,16 +49,16 @@ Olivia Moore 是 Andreessen Horowitz（a16z）投资团队合伙人（Partner）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：a16z 备忘录未披露 Pangram 5000 万美元 Series A 的投后估值（Bloomberg 报道为 2.5 亿美元）、历史营收/ARR 及客户付费转化率等核心财务指标。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `not_disclosed`：备忘录引用的「作文竞赛投稿量同比上升 53%」与「求职申请量上升 43%」未注明统计来源、样本范围与时间口径。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `not_disclosed`：备忘录提及 Pangram 已扩展至图像与视频检测，但未披露图像与视频模态在公开基准测试下的准确率与误报率数据。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `conflict`：备忘录突出 99.6% 检测准确率与万分之一误报率，但 CEO Max Spero 在外部采访中披露面对未针对性训练的 humanizer 改写工具检出率降至 50%–70%，且短文本（50 词以下）及多语种检测精度存在明显下降边界。（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Max Spero --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Bradley Emi --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Menlo Ventures --invested\_in--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
-- `unverified_claim`：实体关系入库跳过 (Substack --partners\_with--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)）
+- `not_disclosed`：a16z 备忘录未披露 Pangram 5000 万美元 Series A 的投后估值（Bloomberg 报道为 2.5 亿美元）、历史营收/ARR 及客户付费转化率等核心财务指标。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `not_disclosed`：备忘录引用的「作文竞赛投稿量同比上升 53%」与「求职申请量上升 43%」未注明统计来源、样本范围与时间口径。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `not_disclosed`：备忘录提及 Pangram 已扩展至图像与视频检测，但未披露图像与视频模态在公开基准测试下的准确率与误报率数据。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `conflict`：备忘录突出 99.6% 检测准确率与万分之一误报率，但 CEO Max Spero 在外部采访中披露面对未针对性训练的 humanizer 改写工具检出率降至 50%–70%，且短文本（50 词以下）及多语种检测精度存在明显下降边界。（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Max Spero --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Bradley Emi --founded--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Menlo Ventures --invested\_in--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
+- `pending_verification`：实体关系入库跳过 (Substack --partners\_with--\> Pangram Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)）
 - `not_disclosed`：YipitData 银行卡消费面板（截至 2026-11-11）的样本总金额、Top 50 商家完整 50 席明细（原网页以图表图片嵌入）、Muse 与 Instinct 各自独立交易份额，以及剔除 Amazon 后造成的渠道集中度高估幅度均未披露。 [线索](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 - `not_disclosed`：Meta Commerce Manager、Walmart A2A 通道、Shopify Catalog 与 OpenAI Businesses in ChatGPT 等商业目录合作对各家 Agent 推荐排序的具体加权权重，以及测试中到达结账表单（81%）之后的真实支付成功转化率未公开量化。 [线索](https://promptingcompany.com/research/how-personal-agents-choose)（关联：[《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)）
 
-- [《Investing in Pangram》](../../blogs/Investing%20in%20Pangram.md)：已通过原文链接及外部权威报道、技术论文完成交叉核查：确认 a16z.news 为 Andreessen Horowitz 官方 Substack 渠道首发原文（2026-12-03），并与 Business Wire 通稿、Bloomberg 估值报道、arXiv:2402.14873 技术报告及 Fast Company/TechCrunch 采访核对边界条件。
+- [《a16z 领投 Pangram 5,000 万美元 A 轮：超低误报 AI 检测与对抗边界》](../../blogs/Investing%20in%20Pangram.md)：已通过原文链接及外部权威报道、技术论文完成交叉核查：确认 a16z.news 为 Andreessen Horowitz 官方 Substack 渠道首发原文（2026-12-03），并与 Business Wire 通稿、Bloomberg 估值报道、arXiv:2402.14873 技术报告及 Fast Company/TechCrunch 采访核对边界条件。
 - [《How to Win Bots and Influence Purchases》](../../blogs/How%20to%20Win%20Bots%20and%20Influence%20Purchases.md)：已完整核验 a16z《How to Win Bots and Influence Purchases》（2026-11-23，Olivia Moore & Justine Moore）原文 16,242 字符，并穿透抓取联合实验方 The Prompting Company 原始实测报告《How personal agents choose》（2026-11-10，16,320 字符）以及 Stripe Link × Meta Muse 与 OpenAI ChatGPT Wallet 官方一手发布稿。同时厘清两套核心口径：The Prompting Company 测试 1,270 条提示、11,307 次完成运行（2026-10-22 至 2026-11-08），YipitData 信用卡/借记卡面板（截至 2026-11-11）统计「由个人 Agent 促成（facilitated by）」的交易且剔除 Amazon、未拆分 Muse 与 Instinct。文章正文所称按 Agent 消费额排名的 Top 50 商家榜单在原网页以嵌入式图片图表展示，未附可检索纯文本全表，故 Top 50 完整明细与各家最终成交转化漏斗保留为规范缺口。

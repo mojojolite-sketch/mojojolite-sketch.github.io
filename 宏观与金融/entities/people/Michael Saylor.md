@@ -15,7 +15,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### ['No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)
+### [后量子密码恐慌与加密治理回应：九巨头声明、BNB 路线图与 Saylor 立场反转](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)
 
 2026-12-03 · 来源：Shaun Maguire (@shaunmmaguire) · Michael Saylor (@saylor) · BNB Chain · Anthropic PQC Joint Statement · 状态：有来源缺口
 
@@ -35,7 +35,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：原线索网页 The Block（theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700）在当前环境受 Cloudflare 人机挑战拦截（HTTP 403），未取得该新闻全文；Shaun Maguire（@shaunmmaguire）、CZ（@cz\_binance）与 Matthew Prince（@eastdakota）的 X 原帖直链状态 ID 未在无头环境直接抓回，核心逐字引语已通过 Techmeme / Kaohoon / CryptoBriefing / OfficeChai 报道及 BNB Chain 官方博客交叉核实。 [线索](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)（关联：[《'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles》](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)）
-- `not_disclosed`：NSA 2026-12 加速迁移指引所依据的 AI 密码分析具体技术发现、数学参数边界及各科技企业闭门简报细节均未向公众披露。（关联：[《'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles》](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)）
+- `unavailable`：原线索网页 The Block（theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700）在当前环境受 Cloudflare 人机挑战拦截（HTTP 403），未取得该新闻全文；Shaun Maguire（@shaunmmaguire）、CZ（@cz\_binance）与 Matthew Prince（@eastdakota）的 X 原帖直链状态 ID 未在无头环境直接抓回，核心逐字引语已通过 Techmeme / Kaohoon / CryptoBriefing / OfficeChai 报道及 BNB Chain 官方博客交叉核实。 [线索](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)（关联：[《后量子密码恐慌与加密治理回应：九巨头声明、BNB 路线图与 Saylor 立场反转》](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)）
+- `not_disclosed`：NSA 2026-12 加速迁移指引所依据的 AI 密码分析具体技术发现、数学参数边界及各科技企业闭门简报细节均未向公众披露。（关联：[《后量子密码恐慌与加密治理回应：九巨头声明、BNB 路线图与 Saylor 立场反转》](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)）
 
-- [《'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles》](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)：已绕开受 Cloudflare 拦截的 The Block 二道报道页面，直接抓回并归档 Anthropic 九巨头 2026-12-02 PQC 联合声明、BNB Chain 2026-12-03 BEP-713/BEP-736 官方路线图博客，以及 Michael Saylor 2026-12-04 与 2026-12-06 两篇一手 X 原文；Shaun Maguire 与 CZ 核心原话经公开多源交叉核实，The Block 全文与 NSA 闭门简报技术细节已登记 unavailable / not\_disclosed 缺口。
+- [《后量子密码恐慌与加密治理回应：九巨头声明、BNB 路线图与 Saylor 立场反转》](../../blogs/%27No%20need%20to%20panic%27_%20CZ%2C%20Saylor%20and%20crypto%20leaders%20push%20back%20against%20post-quantum%20fears%20as%20bitcoin%20tumbles.md)：已绕开受 Cloudflare 拦截的 The Block 二道报道页面，直接抓回并归档 Anthropic 九巨头 2026-12-02 PQC 联合声明、BNB Chain 2026-12-03 BEP-713/BEP-736 官方路线图博客，以及 Michael Saylor 2026-12-04 与 2026-12-06 两篇一手 X 原文；Shaun Maguire 与 CZ 核心原话经公开多源交叉核实，The Block 全文与 NSA 闭门简报技术细节已登记 unavailable / not\_disclosed 缺口。

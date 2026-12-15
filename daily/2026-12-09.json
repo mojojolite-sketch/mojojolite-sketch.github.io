@@ -60,7 +60,7 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "本工作台判断，PhySpark 验证了“小体量高保真合成物理仿真（11.29 小时）+ 守恒律辅助分支后训练”可以作为独立于互联网大规模视频预训练的杠杆——它证明视频世界模型欠缺刚体动力学主要是表征未被物理状态锚定，因此仅用 16B 模型即可在刚体物理基准上追平 64B 旗舰并把表征增益直接传导至冻结骨干的机器人策略（+8.6 个百分点）；但同时暴露出刚体单域后训练会损害流体与光学等跨类物理先验…",
+      "takeaway": "While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. To address this limitation, we propose PhySpark, a novel post-training framewor…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.97,
       "origin_group": "radar",
@@ -267,12 +267,6 @@
       "source": "Amazon.com, Inc.",
       "metric_text": "filed Form 8-K reporting completion of a $13.0 billion private offering of 0.75% Convertible Senior Notes due 2030 (~$12.960B…",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
-    },
-    {
-      "sector": "AI训练与数据",
-      "source": "NVIDIA · UT Austin · JHU · Harvard (arXiv:2612.08573)",
-      "metric_text": "本工作台判断，PhySpark 验证了“小体量高保真合成物理仿真（11.29 小时）+ 守恒律辅助分支后训练”可以作为独立于互联网大规模视频预训练的杠杆——它证明视频世界模型欠缺刚体动力学主要是表征未被物理状态锚定，因此仅用 16B 模型即可在刚体物理基准…",
-      "url": "https://arxiv.org/html/2612.08573v1"
     },
     {
       "sector": "具身智能",
@@ -610,7 +604,7 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "本工作台判断，PhySpark 验证了“小体量高保真合成物理仿真（11.29 小时）+ 守恒律辅助分支后训练”可以作为独立于互联网大规模视频预训练的杠杆——它证明视频世界模型欠缺刚体动力学主要是表征未被物理状态锚定，因此仅用 16B 模型即可在刚体物理基准上追平 64B 旗舰并把表征增益直接传导至冻结骨干的机器人策略（+8.6 个百分点）；但同时暴露出刚体单域后训练会损害流体与光学等跨类物理先验…",
+        "takeaway": "While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. To address this limitation, we propose PhySpark, a novel post-training framewor…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.97,
         "origin_group": "radar",
