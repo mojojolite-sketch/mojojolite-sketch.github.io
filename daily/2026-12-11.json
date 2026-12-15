@@ -46,7 +46,7 @@
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "AI 代理以跨厂商集成与开环可审计推理接管连续制造推理层，绕开高迁移壁垒控制层，切入巨头生态缝隙",
+      "takeaway": "Three things before we get into today’s article: a16z’s Martin Casado writes \"The Bitter Bill\", along with Stanford’s Kayvon Fatahalian; read it here . Congratulations to Daisy Wolf on her promotion to General Partner at a16z! Fin…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.94,
       "item_id": "cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97",
@@ -158,7 +158,7 @@
       "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md",
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…",
+      "takeaway": "Instinct has reached millions of users in a few months while staying invite-only. Now, the buzzy startup is releasing a mobile app for iOS and Android and announcing distribution partnerships with Google, Telegram, and Signal. CEO…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.67,
       "item_id": "d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08",
@@ -226,18 +226,6 @@
       "url": "https://arxiv.org/abs/2610.22364v1"
     },
     {
-      "sector": "AI产业与商业",
-      "source": "Sources (Alex Heath)",
-      "metric_text": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每…",
-      "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs"
-    },
-    {
-      "sector": "AI产业与商业",
-      "source": "Sources (Alex Heath)",
-      "metric_text": "但该 100亿美元估值叙事的长期兑现…",
-      "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs"
-    },
-    {
       "sector": "分布式计算",
       "source": "Ming-Chi Kuo (郭明錤) · 定焦数码",
       "metric_text": "综合 Ming-Chi Kuo、Fixed Focus Digital 与 Jeff Pu 的供应链交叉信息，Apple 在存储涨价周期下为 2027 年春季 iPhone 18 与 iPhone 18e 选择 2 nm A20 搭配 9 GB（1.5…",
@@ -290,7 +278,7 @@
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "AI 代理以跨厂商集成与开环可审计推理接管连续制造推理层，绕开高迁移壁垒控制层，切入巨头生态缝隙",
+        "takeaway": "Three things before we get into today’s article: a16z’s Martin Casado writes \"The Bitter Bill\", along with Stanford’s Kayvon Fatahalian; read it here . Congratulations to Daisy Wolf on her promotion to General Partner at a16z! Fin…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.94,
         "item_id": "cdcbde1200993a6f01e1b833aa9d062999c949a1a954370fc778d46b1759af97",
@@ -360,7 +348,7 @@
         "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md",
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "Instinct 在保持「0美元买量、限量邀请制」的同时，以 Google Messages RCS、Telegram、Signal 与独立应用构建跨端分发矩阵，试图在 12月14日 WhatsApp 断流窗口前锁定双端手机默认短信入口，并以「自研小模型每季度 10倍降本 + 商户侧 20%至30% 交易抽成与撮合市场」支撑消费者端永久免费；但该 100亿美元估值叙事的长期兑现…",
+        "takeaway": "Instinct has reached millions of users in a few months while staying invite-only. Now, the buzzy startup is releasing a mobile app for iOS and Android and announcing distribution partnerships with Google, Telegram, and Signal. CEO…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.67,
         "item_id": "d519c9eafb4079caa355921e1b6ab3cb24ca33ee3d53321de58edfe1d9992e08",

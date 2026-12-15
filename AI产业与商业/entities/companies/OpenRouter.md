@@ -16,7 +16,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [信息量巨大，OpenRouter年度报告](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)
+### [OpenRouter State of AI 2026：3.13Q Token 路由实证、Agentic 流量接管与 84% 均价塌陷](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)
 
 2026-12-09 · 来源：OpenRouter · State of AI 2026 · 状态：有来源缺口
 
@@ -36,8 +36,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：OpenRouter《State of AI 2026》全篇披露比例、增速倍数（25x tokens、9x spend）与加权单价，但未公布平台绝对美元计费总额、抽成/毛利率及各模型实验室在平台上的绝对美元收入。（关联：[《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
-- `not_disclosed`：方法论明确限定统计仅覆盖 OpenRouter 路由流量，且 Part III 付费口径排除免费模型、自带密钥（BYOK）、转售商、内部/封禁账户及 Stealth 匿名测试模型，未涵盖 ChatGPT/Claude 官方直连订阅与企业私有协议盘子。（关联：[《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
-- `unavailable`：报告官网未提供可离线下载的完整 PDF 文档或全量底层 CSV 明细表，Part VIII 中 Fig. VIII.1 与 Fig. VIII.2 仅在交互端及结构化 state-of-ai-2026.json 中暴露完整字段。（关联：[《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
+- `not_disclosed`：OpenRouter《State of AI 2026》全篇披露比例、增速倍数（25x tokens、9x spend）与加权单价，但未公布平台绝对美元计费总额、抽成/毛利率及各模型实验室在平台上的绝对美元收入。（关联：[《OpenRouter State of AI 2026：3.13Q Token 路由实证、Agentic 流量接管与 84% 均价塌陷》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
+- `not_disclosed`：方法论明确限定统计仅覆盖 OpenRouter 路由流量，且 Part III 付费口径排除免费模型、自带密钥（BYOK）、转售商、内部/封禁账户及 Stealth 匿名测试模型，未涵盖 ChatGPT/Claude 官方直连订阅与企业私有协议盘子。（关联：[《OpenRouter State of AI 2026：3.13Q Token 路由实证、Agentic 流量接管与 84% 均价塌陷》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
+- `unavailable`：报告官网未提供可离线下载的完整 PDF 文档或全量底层 CSV 明细表，Part VIII 中 Fig. VIII.1 与 Fig. VIII.2 仅在交互端及结构化 state-of-ai-2026.json 中暴露完整字段。（关联：[《OpenRouter State of AI 2026：3.13Q Token 路由实证、Agentic 流量接管与 84% 均价塌陷》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)）
 
-- [《信息量巨大，OpenRouter年度报告》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)：已穿透至 OpenRouter 官方报告原站（https://openrouter.ai/state-of-ai/2026）及 JSON-LD 声明的官方 Markdown 原文（state-of-ai-2026.md）与结构化数据（state-of-ai-2026.json），并交叉核对 OpenRouter 2025 版 100T 报告、Series B 与 Stripe 收购公告及工作台已有 Anthropic S-1/A、Charts of the Week 档案；原微信触发链接已退居 trigger\_source，绝对美元营收规模与 BYOK/直连端数据等未披露口径已显式登记缺口。
+- [《OpenRouter State of AI 2026：3.13Q Token 路由实证、Agentic 流量接管与 84% 均价塌陷》](../../blogs/%E4%BF%A1%E6%81%AF%E9%87%8F%E5%B7%A8%E5%A4%A7%EF%BC%8COpenRouter%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.md)：已穿透至 OpenRouter 官方报告原站（https://openrouter.ai/state-of-ai/2026）及 JSON-LD 声明的官方 Markdown 原文（state-of-ai-2026.md）与结构化数据（state-of-ai-2026.json），并交叉核对 OpenRouter 2025 版 100T 报告、Series B 与 Stripe 收购公告及工作台已有 Anthropic S-1/A、Charts of the Week 档案；原微信触发链接已退居 trigger\_source，绝对美元营收规模与 BYOK/直连端数据等未披露口径已显式登记缺口。

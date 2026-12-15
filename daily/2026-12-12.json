@@ -204,7 +204,7 @@
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Baseten%20CEO%20on%20why%20AI%20agents%20will%20go%20mainstream.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险",
+      "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.6,
       "item_id": "9f5971a02eb46600d975bf9f92b28b2f64e8f3eb47eb326b8097c9b4936fec6f",
@@ -242,12 +242,6 @@
       "source": "日本銀行 (Bank of Japan)",
       "metric_text": "10 月日本 SPPI 跳升至 4.2% 主因国际海运（+120.4%）与电视广告反弹，高人工成本服务仍温和锁定在 2.7%",
       "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf"
-    },
-    {
-      "sector": "AI应用与开发工具",
-      "source": "Sources (Alex Heath)",
-      "metric_text": "智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险",
-      "url": "https://sources.news/p/basetens-ceo-every-company-own-ai"
     }
   ],
   "sector_increments": {
@@ -342,7 +336,7 @@
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Baseten%20CEO%20on%20why%20AI%20agents%20will%20go%20mainstream.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "智能体运行虚拟机将把推理需求推高 100 至 1000 倍，Baseten 以持续学习循环与沙盒对冲转售风险",
+        "takeaway": "Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.6,
         "item_id": "9f5971a02eb46600d975bf9f92b28b2f64e8f3eb47eb326b8097c9b4936fec6f",

@@ -18,7 +18,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [红杉资本、a16z、Index 抢着投，Valkai 估值 15 亿美元：AI 找到新药之后，谁来让它更快上市？](../../blogs/%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md)
+### [Valkai 15 亿美元估值与生命科学 Agent 编排系统：临床开发与合规申报底座](../../blogs/%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md)
 
 2026-12-10 · 来源：Valkai · 状态：已整理
 
@@ -38,4 +38,4 @@
 
 ### 📌 归属范围与核验边界
 
-- [《红杉资本、a16z、Index 抢着投，Valkai 估值 15 亿美元：AI 找到新药之后，谁来让它更快上市？》](../../blogs/%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md)：已穿透核查并读取 Valkai 官网与官方发布《Introducing Valkai》（2026-12-07）、平台架构与安全合规页面（How It Works / Security）、Andreessen Horowitz 投资专文《Investing in Valkai》（2026-12-09）、Index Ventures 投资专文《Investing in Valkai: Agent Systems for Life Sciences》（2026-12-09）、AbbVie 官方合作新闻稿（2026-09-29）及 Y Combinator W25 企业档案，并交叉检索了 Sequoia Capital《Partnering with Valkai》与 Forbes/TechCrunch/Reuters 公开报道。已完成多源口径核对，识别出 Series B 与 Series C 轮次归属差异及 ARR、第三方临床审计数据缺口。
+- [《Valkai 15 亿美元估值与生命科学 Agent 编排系统：临床开发与合规申报底座》](../../blogs/%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md)：已穿透核查并读取 Valkai 官网与官方发布《Introducing Valkai》（2026-12-07）、平台架构与安全合规页面（How It Works / Security）、Andreessen Horowitz 投资专文《Investing in Valkai》（2026-12-09）、Index Ventures 投资专文《Investing in Valkai: Agent Systems for Life Sciences》（2026-12-09）、AbbVie 官方合作新闻稿（2026-09-29）及 Y Combinator W25 企业档案，并交叉检索了 Sequoia Capital《Partnering with Valkai》与 Forbes/TechCrunch/Reuters 公开报道。已完成多源口径核对，识别出 Series B 与 Series C 轮次归属差异及 ARR、第三方临床审计数据缺口。

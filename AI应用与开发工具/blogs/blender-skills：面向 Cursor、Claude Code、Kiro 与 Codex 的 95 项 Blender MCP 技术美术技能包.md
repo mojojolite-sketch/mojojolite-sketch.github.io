@@ -27,48 +27,44 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 ## 观点
 
-- ==观点==：==blender-skills 向三维软件外延的提效本质是技术美术 SOP 预编码==，压缩建模耗时但受限于单桥接与二维截图验收。
-- ==定义==：==含 95 项 SKILL.md 与 175+ 规范、经 BlenderMCP 驱动 Blender 3.0+ 的跨宿主技能包==。
-- 背景与归属：Arjun Shukla（@arjun988）开源仓库；利益披露：合入 Meshy 官方贡献付费 API 技能。
+- 观点：==blender-skills 向三维软件外延的提效本质是技术美术 SOP 预编码==，沙盒实测压缩建模耗时 37%，但受限于单桥接与二维截图验收。
+- 定义：含 95 项 SKILL.md 与 175+ 规范文档、经 BlenderMCP 驱动 Blender 3.0+ 的跨宿主技术美术技能包。
+- 背景与归属：Arjun Shukla（@arjun988）MIT 开源仓库（7.9k Stars）；利益披露：合入 Meshy 官方贡献付费 API 技能 `meshy-3d`。
 
-## 1+94 技能拓扑与跨宿主声明式分发
+## 一、1+94 技能拓扑与跨宿主声明式分发
 
-[arjun988/blender-skills](https://github.com/arjun988/blender-skills) 创建于 2026-07-05（前身为 `aaa-blender-skills`，2026-07-10 发布 v1.3.0，MIT 协议，受 `jeffallan/claude-skills` 启发），截至 2026-12-15 累计获 7.9k Stars 与 669 Forks。该项目将通用编程 Agent 改造为面向 Blender 的技术美术（Technical Art）执行编队，主要产物是 `.claude/skills/` 下的 95 个技能目录与 175 余份参考规范文档（同时在 `.cursor/skills/` 维护同步镜像）：
+arjun988/blender-skills 创建于 2026-07-05（前身 `aaa-blender-skills`，2026-07-10 发布 v1.3.0，受 `jeffallan/claude-skills` 启发），截至 2026-12-15 获 7.9k Stars、669 Forks，在 `.claude/skills/` 与 `.cursor/skills/` 维护 95 项技能与 175+ 规范：
 
-- 顶层编排层（1 项）：`blender-director` 担任总控路由，先解析用户自然语言需求或参考图，锁定游戏品类可读性、美术风格与面数预算，再自动串联下游专业技能，禁止直接向用户输出手工 UI 点击教程。
-- 生产与管线骨干层（39 项）：横跨四大工程工序——Modeling（10 项，含 `blender-modeler`、`hard-surface`、`prop-artist`、`vehicle-artist`、`environment-artist`、`vegetation-artist`、`character-artist`、`creature-artist`、`character-archetypes` 及外部 API 生成技能 `meshy-3d`）、Production（8 项，含 `sculpting`、`retopology`、`uv-workflow`、`materials`、`texture-workflow`、`hair-groom`、`cloth-sim`、`lookdev`）、Technical（9 项，含 `geometry-nodes`、`lighting`、`camera-cinematography`、`rendering`、`compositing`、`animation`、`rigging`、`vfx-fx`、`physics-sim`）与 Pipeline（12 项，含 `procedural-modeling`、`scene-assembly`、`set-dressing`、`asset-optimization`、`lod-pipeline`、`collision-proxy`、`export-pipeline`、`unity-export`、`unreal-export`、`godot-export`、`qa-review`、`archviz`）。
-- 风格、世界观与品类约束层（55 项）：涵盖 Core Styles（8 项，如 `psx-horror-style`、`lowpoly-style`、`voxel-style`、`isometric-style`）、Extended Styles（15 项，如 `hd-2d-style`、`pixel-art-style`、`frutiger-aero-style`、`stop-motion-craft-style`）、Horror Packs（8 项，如 `liminal-space-style`、`analog-found-footage-horror`）、Worlds 与 Moods（各 5 项，如 `sci-fi-punk-worlds`、`brutalist-mood`）、Gameplay Genre（13 项，如 `genre-soulslike`、`genre-shooter`、`genre-metroidvania-roguelike`）以及主机年代视觉包 `visual-console-eras`（PS1–PS5、CRT、VHS 胶片颗粒）。长尾子类型统一收拢在各技能的 `references/` 目录内，避免裂变为数百个微型技能。
-- 共享工业命名与预算标准：`.claude/skills/references/` 强制注入统一前缀契约（集合 `COL_`、静态网格 `SM_`、材质 `MAT_`、贴图 `T_`、动画 `AN_`、骨骼 `ARM_`、几何节点 `GN_`、相机 `CAM_`、灯光 `LGT_`、Unreal 凸包碰撞体 `UCX_`、特效 `FX_`）及 `polycount-budgets.md` 面数红线。
+- 顶层编排（1 项）：`blender-director` 解析需求或参考图，锁定品类可读性、美术风格与面数预算并路由下游技能，禁止输出手工 UI 点击教程。
+- 生产骨干（39 项）：Modeling 10 项（`blender-modeler`、`hard-surface`、`vehicle-artist`、`character-artist`、`meshy-3d` 等）、Production 8 项（`sculpting`、`retopology`、`uv-workflow`、`materials`、`lookdev`）。
+  - 技术与导出：Technical 9 项（`geometry-nodes`、`lighting`、`rendering`、`rigging`、`animation`、`vfx-fx`）与 Pipeline 12 项（`lod-pipeline`、`collision-proxy`、`unity-export`、`unreal-export`、`godot-export`、`qa-review`）。
+- 风格与品类约束（55 项）：Core Styles 8 项（`psx-horror-style`、`lowpoly-style`）、Extended Styles 15 项（`hd-2d-style`、`pixel-art-style`）、Horror 8 项、Worlds/Moods 各 5 项、Gameplay Genre 13 项及主机年代包（PS1–PS5），长尾收拢于 `references/`。
+- 工业命名与跨宿主适配：强制前缀契约（`COL_`、`SM_`、`MAT_`、`T_`、`AN_`、`ARM_`、`GN_`、`CAM_`、`LGT_`、`UCX_`、`FX_`）与 `polycount-budgets.md`；零改写适配 Claude Code（`.mcp.json`）、Cursor（`.cursor/mcp.json`）、AWS Kiro 与 OpenAI Codex。
 
-在跨宿主安装上，同一套 `SKILL.md` 文件夹零改写适配四类主流编码代理：Claude Code 读取 `.claude/skills/` 与根目录 `.mcp.json`（仓库已附 `.claude-plugin/` 插件清单，Anthropic Marketplace 上架审核期间通过 GitHub 克隆直装）；Cursor 读取 `.cursor/skills/` 与 `.cursor/mcp.json`；AWS Kiro 与 OpenAI Codex 则通过复制或软链 `.claude/skills/*` 至各自宿主技能目录并重启生效。
+## 二、BlenderMCP 桥接与参考图视觉闭环
 
-## BlenderMCP 执行桥接与参考图视觉闭环
+项目自身不含 MCP 服务端或插件代码，底层完全依赖社区开源桥接器 `BlenderMCP`（`ahujasid/mcp-for-blender`，38.8k Stars）：
 
-根据官方 [SKILLS_GUIDE.md](https://github.com/arjun988/blender-skills/blob/main/SKILLS_GUIDE.md) 与 [docs/BLENDER_MCP_SETUP.md](https://github.com/arjun988/blender-skills/blob/main/docs/BLENDER_MCP_SETUP.md)，`blender-skills` 自身不包含任何 MCP 服务端或 Blender 插件实现，底层控制通道完全建立在社区开源桥接器 `BlenderMCP`（[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)，38.8k Stars）之上：
+- 本地通信链路：需 Blender 3.0+、Python 3.11 与 `uv`；Blender 启用 `addon.py` 监听 `localhost:9876`（`BLENDER_HOST`/`BLENDER_PORT`）→ 宿主以 `uvx --python 3.11 blender-mcp` 调取场景检查、截图与 `bpy` 执行，可选挂 Sketchfab、Poly Haven、Hyper3D、Hunyuan3D 或 `MESHY_API_KEY`。
+- 管线与参考图闭环：内置 12 条管线（载具经 `vehicle-artist`、`lod-pipeline`、`collision-proxy`、`materials` 至 `unreal-export`/`qa-review`）；参考图任务强制「透视与几何分层 → 截图循环比对 → ==双清单验收（`visual-match-checklist.md` 与 `validation-checklist.md`）==」。
+- 运行与安全红线：`localhost:9876` 仅支持单一 MCP 客户端独占（并发易冲突，冷启动偶发超时）；`execute_blender_code` 在宿主机无沙盒执行任意 Python，操作前须备份 `.blend`。
 
-- 本地进程通信链路：运行环境要求 Blender 3.0+、Python 3.10+（推荐并在配置中锁定 Python 3.11）及 `uv` 包管理器。用户需在运行中的 Blender GUI 内安装 `addon.py` 并在 N 侧栏点击 Connect to Claude，使插件监听本地 TCP 套接字 `localhost:9876`（环境变量 `BLENDER_HOST` 与 `BLENDER_PORT`）；宿主侧通过 `uvx --python 3.11 blender-mcp` 启动 MCP Server，调用场景检查、物体创建、材质赋予、视口截图与任意 `bpy` 代码执行工具，并可选挂载 Sketchfab、Poly Haven、Hyper3D、Hunyuan3D 或 `MESHY_API_KEY`（生成/重贴图 GLB 后导回 Blender 并衔接 `asset-optimization`）。
-- 12 条标准化生产串联管线：以硬表面道具与游戏载具为例，`blender-director` 自动编排 `vehicle-artist` → `lod-pipeline` → `collision-proxy` → `materials` → `unreal-export` 或 `unity-export` → `qa-review`；游戏角色管线则串联 `character-archetypes` → `character-artist` → `sculpting` → `retopology` → `hair-groom` → `cloth-sim` → `uv-workflow` → `texture-workflow` → `rigging` → `animation` → `export-pipeline`。
-- 参考图对齐闭环（Reference Image Match）：当用户附带概念图或实拍照片时，`blender-director` 强制先读取 `reference-image-match.md` 并填写 `reference-analysis-template.md`，按「相机透视对齐（Camera match）→ 几何层级搭建（Geometry tiers）→ 材质与灯光 → 视口截图循环比对（Screenshot compare loop）→ `visual-match-checklist.md` → `validation-checklist.md`」闭环迭代，明确将「跳过截图比对直接交付参考图任务」与「未跑 `asset-optimization` / `qa-review` 即导出」列为硬性反模式。
-- 运行与安全红线：`BLENDER_MCP_SETUP.md` 明确提示两项工程约束——其一，`localhost:9876` 套接字仅允许单一 MCP 客户端独占连接（同时开启 Cursor 与 Claude Desktop 会触发端口冲突，且首次冷启动调用偶发超时需重试）；其二，`execute_blender_code` 工具直接在宿主机 Blender 进程内无沙盒执行任意 Python 代码，操作前须备份 `.blend` 工程文件。
+## 横向对比
+
+| 评估维度 | blender-skills | mcp-for-blender | Uber Agent Skills (aifx) | RoboCodeVerse (arXiv:2612.10470) |
+| --- | --- | --- | --- | --- |
+| 架构层级 | 上层技术美术 Playbook（95 `SKILL.md` + 175+ 规范） | 底层 Blender TCP Socket 与 MCP 桥接（38.8k Stars） | 企业级 5,300+ 技能跨宿主市场与盲测消融平台 | 具身仿真验证闭环 3D 编码资产管线（19,849 资产） |
+| 上下文治理 | 文件夹全量复制 + `.mcp.json` 常驻 | 单 MCP Server 暴露读写与 `execute_blender_code` | 三段按需加载 + Code Mode 禁 `.mcp.json`（省 50k–70k Token） | 无头 CPU 集群批处理 `model.py` 与 `robot.urdf` |
+| 质量验收 | 二维视口截图循环 + Markdown 清单 | 交由 LLM 自查截图与日志 | 5/80/15 轨迹评测 + 洁净室盲判 + `log-papercut` | MuJoCo 五重物理测试（碰撞、关节、oracle 可执行性） |
+| 实测成本 | 沙盒单场景 7.8 分钟 / \$1.10（5/5 分） | 沙盒单场景 6.1 分钟 / \$0.54（5/5 分） | 数仓技能盲判胜率 87%，月均超 100 万次调用 | 物理可交互保证，直接用于 VLA 策略后训练 |
+
+本工作台推断：95 技能平铺叠加 `.mcp.json` 易在长会话引发上下文膨胀，且 55 风格包停留在提示词先验；工业级演进需引入按需路由与 Blender 无头几何 Linter，并将验收从二维截图升级至目标引擎（Unreal/Unity/MuJoCo）物理回归门禁。
 
 ## 交叉核查与口径边界
 
-| 核查项 | 仓库表观口径 | 一手实证与口径边界 |
-| :--- | :--- | :--- |
-| 技能数量（94 vs 95） | GitHub 顶部 About 简介写 94 项，正文写 95 项 | 本工作台核查：v1.3.0 初始为 1+93=94 项；2026-12-11 合入 `@ericli-meshy` 提交的 PR #14 新增 `meshy-3d` 后升至 95 项，About 摘要未同步修改 |
-| 代码语言（TypeScript 97%） | GitHub 语言统计栏显示 TypeScript 97%、CSS 2.7% | 分母错觉：TypeScript 全数来自 `site/` 文档站源码，技能包本体 100% 为纯 Markdown 规范文件，零自研 MCP 代码 |
-| 沙盒提效与准确率上限 | 宣称将编码代理变为资深技术美术团队 | [Agent Skills Hub](https://github.com/zhuyansen/awesome-3d-skills) Linux 沙盒实测（Claude Opus 5.5 建 Morning Loaf 场景）：裸写 `bpy` 耗时 12.3 分钟（\$0.87）已全对；挂载 `blender-skills` 缩至 7.8 分钟（\$1.10，观感 5/5），增益在于提速 37% 与风格标准化 |
-
-## 横向对比：跨宿主技能治理与三维资产验证演进
-
-| 评估维度 | blender-skills（Arjun Shukla） | mcp-for-blender（Siddharth Ahuja） | Uber Agent Skills（aifx / Skill Workshop） | RoboCodeVerse（arXiv:2612.10470） |
-| :--- | :--- | :--- | :--- | :--- |
-| 架构层级定位 | 上层声明式技术美术 Playbook（95 项 `SKILL.md` + 175+ 参考规范） | 底层 Blender TCP Socket 插件与 MCP 工具桥接器（38.8k Stars） | 企业级 5,300+ 技能跨宿主市场、生命周期编译与盲测消融平台 | 具身操作仿真验证闭环 3D 编码关节资产合成管线（19,849 个资产） |
-| 宿主与上下文治理 | 文件夹全量复制至 `.claude/skills` 与 `.cursor/skills` 并启用 `.mcp.json` | 单一 MCP Server 暴露场景读写、外部资产下载与 `execute_blender_code` | 三段式按需加载 + Code Mode 明令禁用 `.mcp.json`（消除 50k–70k Token 预载） | 无头 CPU 集群批处理生成 `model.py`（Blender）与 `robot.urdf` |
-| 质量验收机制 | 二维视口截图比对循环 + Markdown 静态清单（`qa-review`） | 交由调用方 LLM 自行检查视口截图或返回日志 | 5/80/15 真实轨迹评测 + 洁净室盲判消融 + `log-papercut` 自动报障 | MuJoCo 五重物理测试（凸包碰撞、关节运动范围、oracle 可执行性） |
-| 实测成本与适用边界 | 沙盒单场景 7.8 分钟 / \$1.10（5/5 分），适配人工在环游戏美术快制 | 沙盒单场景 6.1 分钟 / \$0.54（5/5 分），轻量单场景交互入口 | 数仓技能盲判胜率 87%，支撑月均超 100 万次企业研发调用 | 单资产 API 成本低且具备物理可交互保证，直接用于 VLA 策略后训练 |
-
-本工作台推断：对照库内 Uber Agent Skills 的上下文成本审计与 RoboCodeVerse 的物理仿真闭环，`blender-skills` 验证了「通用编码代理 + 领域 SOP 技能包 + 软件 MCP 桥接」向非代码创意工业（DCC）横向迁移的可行性，尤其在命名规范（`SM_`/`UCX_`）与风格词表对齐上降低了人工返工；但当前 95 个技能平铺驻留叠加 `.mcp.json` 常驻工具描述容易在小窗口或长会话中引发上下文膨胀，且 55 个风格与情绪子包停留在提示词先验层。面向工业级 3D 生产与物理 AI 资产交付，下一阶段演进需走通两步：一是引入类似 `aifx` 的按需路由与脚本化几何 Linter（在 Blender 无头模式下确定性校验非流形边、法线翻转、UV 重叠率与面数上限），二是将验收信号从二维视口截图升级为目标引擎（Unreal/Unity/MuJoCo）内的无头导入与物理碰撞回归门禁。
+- 技能数量差（本工作台核查）：GitHub About 写 94 项、正文写 95 项，系 2026-12-11 合入 `@ericli-meshy` PR #14 新增 `meshy-3d` 后 About 未同步。
+- 语言统计错觉（本工作台核查）：TypeScript 97% 与 CSS 2.7% 全来自 `site/` 文档站，技能包本体 100% 为纯 Markdown，零自研 MCP 代码。
+- 沙盒实测上限（本工作台核查）：Agent Skills Hub（Claude Opus 5.5 建 Morning Loaf）裸写 `bpy` 12.3 分钟（\$0.87）已全对；挂 `blender-skills` 缩至 7.8 分钟（\$1.10，5/5 分），增益在于提速 37% 与风格标准化。
 
 ---
 

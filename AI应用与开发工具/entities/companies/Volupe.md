@@ -15,7 +15,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [西门子最新发布：工业软件跑步进入Agent时代](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)
+### [Siemens Simcenter STAR-CCM+ 2612：原生内置 MCP Server、AI 零件分类与 6.4 倍并行表面网格](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)
 
 2026-12-09 · 来源：Siemens Digital Industries Software (Simcenter) · 状态：有来源缺口
 
@@ -35,7 +35,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：西门子未公开 Simcenter STAR-CCM+ 2612 在大型整车或航空企业真实产线中启用 AI 零件分类与 MCP Agent 后的端到端工时缩减统计，亦未公布 6.4 倍表面网格加速的测试几何样本量与核数基线。 [线索](https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-star-ccm-2612/)（关联：[《西门子最新发布：工业软件跑步进入Agent时代》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)）
-- `not_disclosed`：Volupe 未公开其欧洲网关默认调用的具体开源权重模型名称及各主流商业模型 Token 折算单价表，同时明确当前服务架构暂不支持用户全内网隔离托管 LLM。 [线索](https://volupe.com/simcenter-ai-agents/)（关联：[《西门子最新发布：工业软件跑步进入Agent时代》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)）
+- `not_disclosed`：西门子未公开 Simcenter STAR-CCM+ 2612 在大型整车或航空企业真实产线中启用 AI 零件分类与 MCP Agent 后的端到端工时缩减统计，亦未公布 6.4 倍表面网格加速的测试几何样本量与核数基线。 [线索](https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-star-ccm-2612/)（关联：[《Siemens Simcenter STAR-CCM+ 2612：原生内置 MCP Server、AI 零件分类与 6.4 倍并行表面网格》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)）
+- `not_disclosed`：Volupe 未公开其欧洲网关默认调用的具体开源权重模型名称及各主流商业模型 Token 折算单价表，同时明确当前服务架构暂不支持用户全内网隔离托管 LLM。 [线索](https://volupe.com/simcenter-ai-agents/)（关联：[《Siemens Simcenter STAR-CCM+ 2612：原生内置 MCP Server、AI 零件分类与 6.4 倍并行表面网格》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)）
 
-- [《西门子最新发布：工业软件跑步进入Agent时代》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)：已穿透 Siemens Simcenter STAR-CCM+ 2612 官方发布博客（2026-12-02）、AI-based Part Classification 专题（2026-11-19）及授权伙伴 Volupe 的 MCP Agent 部署与定价实测页，核实三段式工具解耦架构、数据出境合规边界与 6.4x 并行网格细节，并交叉引用同批 CANTO/PhysicsX 导读；微信触发稿退居 trigger\_source。
+- [《Siemens Simcenter STAR-CCM+ 2612：原生内置 MCP Server、AI 零件分类与 6.4 倍并行表面网格》](../../blogs/%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md)：已穿透 Siemens Simcenter STAR-CCM+ 2612 官方发布博客（2026-12-02）、AI-based Part Classification 专题（2026-11-19）及授权伙伴 Volupe 的 MCP Agent 部署与定价实测页，核实三段式工具解耦架构、数据出境合规边界与 6.4x 并行网格细节，并交叉引用同批 CANTO/PhysicsX 导读；微信触发稿退居 trigger\_source。
