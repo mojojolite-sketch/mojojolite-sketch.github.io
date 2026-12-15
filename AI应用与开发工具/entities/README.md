@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 86 | 64 | 52 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 115 | 216 | 65 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 87 | 65 | 53 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 117 | 219 | 66 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 45 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -48,6 +48,9 @@
 | Google | [GitHub](https://github.com/googleworkspace) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://one.google.com/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://support.google.com/) | [查看档案](companies/Google.md) |
+| Hatchery (Clavia, Inc.) | [github](https://github.com/clavia-labs) | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
+| Hatchery (Clavia, Inc.) | [website](https://hatchery.build/) | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
+| Hatchery (Clavia, Inc.) | [website](https://tardigrade.sh/) | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
 | Herdr | [GitHub](https://github.com/herdrdev) | [查看档案](companies/Herdr.md) |
 | Herdr | [Official Site](https://herdr.dev/) | [查看档案](companies/Herdr.md) |
 | Horizon Team | [github](https://github.com/horizon-rust) | [查看档案](companies/Horizon%20Team.md) |
@@ -108,6 +111,7 @@
 | Andrew Mager | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Andrew%20Mager.md) |
 | Anish Acharya | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Anish%20Acharya.md) |
 | Arjun Guha | [arXiv](https://arxiv.org/search/?searchtype=author&query=Guha%2C+A) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Arjun Guha, Northeastern University | [查看档案](people/Arjun%20Guha.md) |
+| Arjun Kumar | [x](https://x.com/arjunkmrm) | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | 1 | 1 | 1 | 作者 X 主页 | [查看档案](people/Arjun%20Kumar.md) |
 | Arjun Shukla | [GitHub](https://github.com/arjun988) | [arjun988/blender-skills: 95 Specialized Skill…](https://github.com/arjun988/blender-skills) +2 | 1 | 3 | 1 | 开源 3D 技术美术技能包 blender-skills 与决策引擎 Kev 作者 | [查看档案](people/Arjun%20Shukla.md) |
 | Barry McCardel | [X](https://x.com/barrald) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) | 1 | 1 | 2 | • Hex联合创始人兼CEO，前Palantir前线部署工程师。 • 主导推翻6年架构重写4.0，提出一切皆代码。 • 指出AI数据散乱与传… | [查看档案](people/Barry%20McCardel.md) |
 | Benedict Evans | — | 待补 | 1 | 0 | 0 | — | [查看档案](people/Benedict%20Evans.md) |
@@ -235,6 +239,8 @@
 | GoEngineer | [Official Website](https://www.goengineer.com/) | [SOLIDWORKS AI Blue Tokens - FAQ (GoEngineer)](https://www.goengineer.com/blog/solidworks-ai-blue-tokens-faq) | 1 | 1 | 3 | 负责企业级 SOLIDWORKS 许可与 Blue Tokens 线下/企业租户交付。 | [查看档案](companies/GoEngineer.md) |
 | Google | [Official Site](https://one.google.com/)、[Official Site](https://support.google.com/)、[Official Site](https://developers.google.com/)、[Official Site](https://aistudio.google.com/)、[Official Site](https://antigravity.google/)、[website](https://developers.googleblog.com/)、[GitHub](https://github.com/googlecolab)、[GitHub](https://github.com/googleworkspace)、[Official Site](https://blog.google/)、[GitHub](https://github.com/google)、[Official Site](https://egm.dev/) | [Google AI plans with cloud storage](https://one.google.com/about/google-ai-plans/) +17 | 3 | 18 | 7 | Google One 订阅服务入口 Google Help Center 官方帮助支持站 Google Workspace CLI 官方开发… | [查看档案](companies/Google.md) |
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
+| Hatchery | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Hatchery.md) |
+| Hatchery (Clavia, Inc.) | [website](https://hatchery.build/)、[github](https://github.com/clavia-labs)、[website](https://tardigrade.sh/) | [clavia-labs/agent-memory-benchmarks](https://github.com/clavia-labs/agent-memory-benchmarks) +2 | 1 | 3 | 1 | 官网主页 GitHub 官方组织 框架文档站 | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
 | Hercules | [Official Site](https://hercules.app/) | [Hercules raises \$41M Series A led by General …](https://hercules.app/blog/series-a) +5 | 1 | 6 | 2 | 企业官网主入口 | [查看档案](companies/Hercules.md) |
 | Herdr | [Official Site](https://herdr.dev/)、[GitHub](https://github.com/herdrdev) | [Herdr Official Site: Terminal Runtime & Self-…](https://herdr.dev/) | 1 | 1 | 3 | herdrdev/herdr 官网 Herdr 开源组织 | [查看档案](companies/Herdr.md) |
 | Hex | [机构官网](https://hex.tech/) | [A new era for Hex, and data](https://hex.tech/blog/hex-new-era/) +1 | 1 | 2 | 2 | • 协作式数据分析与AI数据应用平台，创办于2019。 • 获Peak XV/137领投1亿美元D轮，估值12亿美元。 • 推倒重写4.0，… | [查看档案](companies/Hex.md) |
