@@ -1045,6 +1045,37 @@ mark,
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+.md-logic-pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.90em;
+  font-weight: 400;
+  line-height: 1.22;
+  color: var(--accent);
+  background: linear-gradient(transparent 10%, var(--highlight) 10%, var(--highlight) 90%, transparent 90%);
+  border-bottom: 1.5px solid var(--accent-border);
+  border-radius: 3px;
+  padding: 0 0.28em;
+  margin: 0 0.14em;
+  vertical-align: baseline;
+}
+.md-logic-pill.md-logic-vs {
+  font-size: 0.82em;
+  letter-spacing: 0.03em;
+  color: var(--ink-blue);
+  background: var(--ink-blue-soft);
+  border-bottom-color: var(--accent-border);
+}
+.md-logic-tag {
+  background: linear-gradient(transparent 14%, var(--highlight) 14%, var(--highlight) 90%, transparent 90%);
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent-border);
+  padding: 0 0.22em;
+  border-radius: 2px;
+  font-weight: 400;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
 .md-render blockquote {
   margin: 14px 0;
   padding: 6px 0 6px 16px;

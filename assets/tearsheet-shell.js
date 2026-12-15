@@ -51,4 +51,65 @@
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }
+
+  if (contentEl && typeof document.createTreeWalker === 'function') {
+    const LOGIC_RE = /(→|⇒|⟶|↔|⇄|⇔)|(\s)(->|=>)(\s)|(\s)(vs\.?)(?=\s)|((?:推翻条件(?:\s*\d+)?|反驳条件(?:\s*\d+)?|失效边界|边界条件|关键分水岭|分水岭|核心瓶颈|瓶颈|权衡|取舍|拐点|本工作台(?:核查|推断|测算|复核)))([：:])/gi;
+    const SKIP_SELECTOR = 'code, pre, a, mark, math, script, style, button, summary, h1, h2, h3, h4, h5, h6, th, .md-logic-pill, .md-logic-tag';
+    const walker = document.createTreeWalker(contentEl, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p || p.closest(SKIP_SELECTOR)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    const textNodes = [];
+    let curNode;
+    while ((curNode = walker.nextNode())) {
+      LOGIC_RE.lastIndex = 0;
+      if (LOGIC_RE.test(curNode.nodeValue)) textNodes.push(curNode);
+    }
+    textNodes.forEach(node => {
+      const txt = node.nodeValue;
+      const frag = document.createDocumentFragment();
+      let lastIdx = 0;
+      LOGIC_RE.lastIndex = 0;
+      let m;
+      while ((m = LOGIC_RE.exec(txt)) !== null) {
+        if (m.index > lastIdx) {
+          frag.appendChild(document.createTextNode(txt.slice(lastIdx, m.index)));
+        }
+        if (m[1]) {
+          const sp = document.createElement('span');
+          sp.className = 'md-logic-pill';
+          sp.textContent = m[1];
+          frag.appendChild(sp);
+        } else if (m[3]) {
+          frag.appendChild(document.createTextNode(m[2]));
+          const sp = document.createElement('span');
+          sp.className = 'md-logic-pill';
+          sp.textContent = m[3];
+          frag.appendChild(sp);
+          frag.appendChild(document.createTextNode(m[4]));
+        } else if (m[6]) {
+          frag.appendChild(document.createTextNode(m[5]));
+          const sp = document.createElement('span');
+          sp.className = 'md-logic-pill md-logic-vs';
+          sp.textContent = m[6];
+          frag.appendChild(sp);
+        } else if (m[7]) {
+          const sp = document.createElement('span');
+          sp.className = 'md-logic-tag';
+          sp.textContent = m[7];
+          frag.appendChild(sp);
+          frag.appendChild(document.createTextNode(m[8]));
+        }
+        lastIdx = LOGIC_RE.lastIndex;
+      }
+      if (lastIdx < txt.length) {
+        frag.appendChild(document.createTextNode(txt.slice(lastIdx)));
+      }
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
 })();

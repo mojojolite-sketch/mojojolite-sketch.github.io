@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：Ziwei Liu（刘子纬），NTU Associate Professor (Provost's Chair in AI) Ropedia Xperience 2 指导作者（Advisor），主导 Holi-World 与 SpatialBench 空间智能研究脉络
+- 定位与说明：Ropedia Xperience 2 指导作者（Advisor），主导 Holi-World 与 SpatialBench 空间智能研究脉络 Ziwei Liu（刘子纬），NTU Associate Professor (Provost's Chair in AI)
 - 关联账号与官方入口：
   - arXiv（Ziwei Liu）：[作者索引](https://arxiv.org/search/?query=Ziwei+Liu&searchtype=author) · 登记对象 `digest-publisher-0f6a98e2c53d051c808d8a68` — Ropedia Xperience 2 指导作者（Advisor），主导 Holi-World 与 SpatialBench 空间智能研究脉络
   - personal\_site（Ziwei Liu）：[机构／作者主页](https://liuziwei7.github.io/) · 登记对象 `digest-publisher-49719b0b553c710bfc137a5b` — Ziwei Liu（刘子纬），NTU Associate Professor (Provost's Chair in AI)

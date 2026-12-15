@@ -1,4 +1,4 @@
-# Latent Space
+# Latent Space (@LatentSpacePod)
 
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 

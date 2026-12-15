@@ -486,6 +486,24 @@ function compressTocLabel(rawLabel, isH3 = false) {
   return (trimmed || s.slice(0, limit)) + '…';
 }
 
+function highlightLogicalTransitions(escapedHtml) {
+  if (!escapedHtml) return '';
+  return String(escapedHtml)
+    .split(/(<mark\b[^>]*>[\s\S]*?<\/mark>|<[^>]+>)/g)
+    .map((part, idx) => {
+      if (idx % 2 === 1 || !part) return part;
+      return part
+        .replace(/(?:→|⇒|⟶|↔|⇄|⇔)/g, '<span class="md-logic-pill">$&</span>')
+        .replace(/(\s)(-&gt;|=&gt;)(\s)/g, '$1<span class="md-logic-pill">$2</span>$3')
+        .replace(/(\s)(vs\.?)(?=\s)/gi, '$1<span class="md-logic-pill md-logic-vs">$2</span>')
+        .replace(
+          /(推翻条件(?:\s*\d+)?|反驳条件(?:\s*\d+)?|失效边界|边界条件|关键分水岭|分水岭|核心瓶颈|瓶颈|权衡|取舍|拐点|本工作台(?:核查|推断|测算|复核))([：:])/g,
+          '<span class="md-logic-tag">$1</span>$2'
+        );
+    })
+    .join('');
+}
+
 function renderInlineMd(str, opts = {}) {
   const TOK_A = String.fromCharCode(0xE000);
   const TOK_B = String.fromCharCode(0xE001);
@@ -686,6 +704,9 @@ function renderInlineMd(str, opts = {}) {
     return pushTok('<a href="' + escHtml(href) + '">' + labelHtml + '</a>');
   });
   let res = formatPlainTextStyles(s);
+  if (!opts.noLogicHighlight) {
+    res = highlightLogicalTransitions(res);
+  }
   res = res.replace(tokRegex, (_, tid) => tokStore[Number(tid)] ?? '');
   res = res.replace(tokRegex, (_, tid) => tokStore[Number(tid)] ?? '');
   return res;
@@ -747,6 +768,7 @@ function renderMdSnippet(md, opts = {}) {
     .replace(/[（(]\s*[）)]/g, '');
   const lines = cleanedMd.split(/\r?\n/);
   const inlineFmt = str => renderInlineMd(str, opts);
+  const inlineFmtPlain = str => renderInlineMd(str, { ...opts, noLogicHighlight: true });
 
   let html = '';
   let inCode = false;
@@ -836,7 +858,7 @@ function renderMdSnippet(md, opts = {}) {
       tbl += '<thead><tr>' + parsedRows[0].map((c, ci) => {
         const cls = colClasses[ci] ? ' class="' + colClasses[ci] + '"' : '';
         const align = alignments[ci] ? ' style="text-align:' + alignments[ci] + ';"' : '';
-        return '<th' + cls + align + '>' + inlineFmt(c) + '</th>';
+        return '<th' + cls + align + '>' + inlineFmtPlain(c) + '</th>';
       }).join('') + '</tr></thead>';
     }
     if (parsedRows.length > bodyStartIdx) {
@@ -1043,17 +1065,17 @@ function renderMdSnippet(md, opts = {}) {
       } else if (/^!\[([^\]]*)\]\(([^)]+)\)$/.test(t)) {
         html += inlineFmt(t);
       } else if (t.startsWith('###### ')) {
-        html += '<h6>' + inlineFmt(t.slice(7)) + '</h6>';
+        html += '<h6>' + inlineFmtPlain(t.slice(7)) + '</h6>';
       } else if (t.startsWith('##### ')) {
-        html += '<h5>' + inlineFmt(t.slice(6)) + '</h5>';
+        html += '<h5>' + inlineFmtPlain(t.slice(6)) + '</h5>';
       } else if (t.startsWith('#### ')) {
-        html += '<h4>' + inlineFmt(t.slice(5)) + '</h4>';
+        html += '<h4>' + inlineFmtPlain(t.slice(5)) + '</h4>';
       } else if (t.startsWith('### ')) {
-        html += '<h3>' + inlineFmt(t.slice(4)) + '</h3>';
+        html += '<h3>' + inlineFmtPlain(t.slice(4)) + '</h3>';
       } else if (t.startsWith('## ')) {
-        html += '<h2>' + inlineFmt(t.slice(3)) + '</h2>';
+        html += '<h2>' + inlineFmtPlain(t.slice(3)) + '</h2>';
       } else if (t.startsWith('# ')) {
-        html += '<h2>' + inlineFmt(t.slice(2)) + '</h2>';
+        html += '<h2>' + inlineFmtPlain(t.slice(2)) + '</h2>';
       } else {
         html += '<p>' + inlineFmt(t) + '</p>';
       }
@@ -1299,6 +1321,7 @@ if (typeof module !== 'undefined' && module.exports) {
     renderTexToMathML,
     classifyTableCols,
     compressTocLabel,
+    highlightLogicalTransitions,
     renderInlineMd,
     renderVisualDeckHtml,
     renderMdSnippet,

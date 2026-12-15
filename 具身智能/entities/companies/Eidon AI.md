@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：CC-BY-4.0 开源硬件与采集数据仓库 Solidic Labs Inc. 旗下具身数采项目官方社交主页
+- 定位与说明：Solidic Labs Inc. 旗下具身数采项目官方社交主页 CC-BY-4.0 开源硬件与采集数据仓库
 - 关联账号与官方入口：
   - Hugging Face（Eidon AI (Solidic Labs Inc.)）：[账号主页](https://huggingface.co/eidon-ai) · 登记对象 `digest-publisher-283603380c819cf15251def0` — CC-BY-4.0 开源硬件与采集数据仓库
   - X（Eidon AI）：[账号主页](https://x.com/eidon_ai) · 登记对象 `digest-publisher-ea3fe659462484c7c99892da` — Solidic Labs Inc. 旗下具身数采项目官方社交主页

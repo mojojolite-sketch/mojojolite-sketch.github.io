@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：光轮智能官网入口 Data and Simulation Infrastructure for Physical AI（@LightwheelAI） 光轮智能官方 Hugging Face
+- 定位与说明：光轮智能官方 Hugging Face 光轮智能官网入口 Data and Simulation Infrastructure for Physical AI（@LightwheelAI）
 - 关联账号与官方入口：
   - huggingface（光轮智能（Lightwheel））：[账号主页](https://huggingface.co/LightwheelAI) · 登记对象 `digest-publisher-599ffb78bc180084694430e1` — 光轮智能官方 Hugging Face
   - website（光轮智能（Lightwheel））：[机构／作者主页](https://lightwheel.ai/) · 登记对象 `digest-publisher-3c7108770660b3b3da543799` — 光轮智能官网入口

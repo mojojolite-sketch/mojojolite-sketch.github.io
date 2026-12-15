@@ -107,7 +107,7 @@ G2i 同期公开的两份一手技术材料为访谈中的工程方法论提供�
 
 一手材料：
 
-- Inside the AI Training Data Market — Gabe Greenberg, G2i (Latent Space Official Transcript) · Latent Space · [原站](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i) · [主体档案：Latent Space](../entities/companies/Latent%20Space.md) / [主体档案：Latent Space](../entities/labs/Latent%20Space.md) · [本地原件](../../../raw/d26083b8ad32bca23500b7aa6efadfd57ef6a03f616bc36f9efcab1ea51d26b2)
+- Inside the AI Training Data Market — Gabe Greenberg, G2i (Latent Space Official Transcript) · Latent Space · [原站](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i) · [主体档案：Latent Space](../entities/companies/Latent%20Space.md) / [主体档案：Latent Space (@LatentSpacePod)](../entities/labs/Latent%20Space%20%28%40LatentSpacePod%29.md) · [本地原件](../../../raw/d26083b8ad32bca23500b7aa6efadfd57ef6a03f616bc36f9efcab1ea51d26b2)
   材料版本 `digest-material-d26083b8ad32bca23500b7aa6efadfd57ef6a03f616bc36f9efcab1ea51d26b2@2`；获取方式 `beehiiv_official_transcript`。
   > So you need to make them just hard enough that they're a few steps away from what the model can do today, so they're trainable, and efficiently trainable. — 原文提取
   > Quality data is now way more important than an, a 20% price savings. — 原文提取

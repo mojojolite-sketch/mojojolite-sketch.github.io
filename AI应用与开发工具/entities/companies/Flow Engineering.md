@@ -3,7 +3,7 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：官方产品与客户案例主页 集中发布《Agentic Systems Engineering Handbook》导论、Flow v3 发布与融资备忘录 官方同步产品发布与技术文章动态 官方公司资料与融资公告分发入口 集中记录 Systems Graph、FLOW.md Skills、Automations API、Branching 与信任护栏
+- 定位与说明：官方产品与客户案例主页 集中记录 Systems Graph、FLOW.md Skills、Automations API、Branching 与信任护栏 集中发布《Agentic Systems Engineering Handbook》导论、Flow v3 发布与融资备忘录 官方同步产品发布与技术文章动态 官方公司资料与融资公告分发入口
 - 关联账号与官方入口：
   - LinkedIn（Flow Engineering）：[账号主页](https://www.linkedin.com/company/flowengineer/) · 登记对象 `digest-publisher-787adf707215b25d35eb989a` — 官方公司资料与融资公告分发入口
   - Official Blog（Flow Engineering）：[机构／作者主页](https://www.flowengineering.com/blog) · 登记对象 `digest-publisher-e1600988c8d87643739c2b10` — 集中发布《Agentic Systems Engineering Handbook》导论、Flow v3 发布与融资备忘录
