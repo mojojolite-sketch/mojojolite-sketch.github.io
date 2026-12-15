@@ -39,6 +39,13 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 > 口径与利益披露：本梳理严格基于 SEC 法定申报文件（Anthropic Form S-1/A、SpaceX Form S-1/10-Q）、FTC 审查通知、FT 商业披露及 Caterpillar、Doosan Enerbility、FTAI Aviation、Alphabet 官方公告；招股书及供应商新闻稿对在手订单与产能爬坡通常采取乐观口径，部分设备明细、交易对手实名及管道许可进度因商业保密未予披露。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_4fdab661_fig1.webp)
+![触发稿配图](assets/auto_web_4fdab661_fig2.webp)
+![触发稿配图](assets/auto_web_4fdab661_fig3.webp)
+![触发稿配图](assets/auto_web_4fdab661_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. Anthropic \$3.4B 槽位承接结构与 Form S-1/A 四层算力承诺

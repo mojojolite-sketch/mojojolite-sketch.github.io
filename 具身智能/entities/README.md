@@ -84,7 +84,7 @@
 | Kathleen Brandes | [web](https://www.linkedin.com/in/kathleen-brandes/) | [查看档案](people/Kathleen%20Brandes.md) |
 | Ken Jiankun Zheng | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zheng%2C+Ken+Jiankun) | [查看档案](people/Ken%20Jiankun%20Zheng.md) |
 | Kenneth Shaw | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shaw%2C+Kenneth) | [查看档案](people/Kenneth%20Shaw.md) |
-| Lambda Inc. | [Company Official Site](https://lambda.ai/) | [查看档案](companies/Lambda%20Inc..md) |
+| Lambda Inc. | [official\_site](https://lambda.ai/) | [查看档案](companies/Lambda%20Inc..md) |
 | Laurent Itti | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Itti%2C+Laurent) | [查看档案](people/Laurent%20Itti.md) |
 | Li Chen | [arXiv](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Li) | [查看档案](people/Li%20Chen.md) |
 | Light Origins (亮源新创) | [Hugging Face](https://huggingface.co/LightOriginsHQ) | [查看档案](companies/Light%20Origins%20%28%E4%BA%AE%E6%BA%90%E6%96%B0%E5%88%9B%29.md) |
@@ -534,7 +534,7 @@
 | InternRobotics | [huggingface](https://huggingface.co/InternRobotics) | [SageVLA-A2 - InternRobotics Collection](https://huggingface.co/collections/InternRobotics/sagevla-a2) | 1 | 1 | 3 | — | [查看档案](companies/InternRobotics.md) |
 | Kathleen Brandes | [youtube](https://www.youtube.com/@ModalLabs) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | MIT 毕业，前 Boston Dynamics、Optimus Ride、Tesla Autopilot & Tesla Bot 工程师，… | [查看档案](companies/Kathleen%20Brandes.md) |
 | KUKA | [official\_website](https://www.kuka.com/) | [KUKA: Home of Robotik - Robotikgeschichte](https://www.kuka.com/en-de/company/iimagazine/2023/12/homeofrobotik-robotikgeschichte) | 1 | 1 | 3 | 记录1973年KR FAMULUS及2019 QUANTEC等里程碑 | [查看档案](companies/KUKA.md) |
-| Lambda Inc. | [Company Official Site](https://lambda.ai/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Lambda Inc. 官网 | [查看档案](companies/Lambda%20Inc..md) |
+| Lambda Inc. | [official\_site](https://lambda.ai/) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | — | [查看档案](companies/Lambda%20Inc..md) |
 | Li Auto | — | 待补 | 1 | 0 | 8 | — | [查看档案](companies/Li%20Auto.md) |
 | Light Origins (亮源新创) | [Official Website](https://www.lightorigins.com/)、[GitHub](https://github.com/lightorigins)、[Hugging Face](https://huggingface.co/LightOriginsHQ) | [LightNav-0.5：以“世界即程序”规模化 Real2Sim2Real，迈向开放世界…](https://www.lightorigins.com/blog/lightnav-0.5) +3 | 1 | 4 | 2 | 官网关于我们与团队页 开源代码仓库与评测脚本主入口 开源模型权重发布入口 | [查看档案](companies/Light%20Origins%20%28%E4%BA%AE%E6%BA%90%E6%96%B0%E5%88%9B%29.md) |
 | LimX Dynamics (X) | [x](https://x.com/LimX_Dynamics) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) | 1 | 1 | 2 | 官方动态发布渠道 | [查看档案](companies/LimX%20Dynamics%20%28X%29.md) |
@@ -560,7 +560,7 @@
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [Episode 2. The World Compiler: A Noitom Robot…](https://noitomrobotics.com/world-compiler/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
 | Nua AI, Inc. | [official\_blog](https://usenua.com/) | [Artificer by Nua: Frontier robotics task eval…](https://usenua.com/blog/artificer) | 1 | 1 | 3 | 此次补充提取了完整基准对比明细表共3,185字符 | [查看档案](companies/Nua%20AI%2C%20Inc..md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Hugging Face](https://huggingface.co/nvidia)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/)、[GitHub (robota-ai)](https://github.com/robota-ai) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +14 | 19 | 15 | 47 | 母体研发代码主页 NVIDIA Research 统一机构入口 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.… | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA)、[Official Research](https://www.nvidia.com/en-us/research/)、[Hugging Face](https://huggingface.co/nvidia)、[GitHub (robota-ai)](https://github.com/robota-ai)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +14 | 19 | 15 | 47 | 母体研发代码主页 NVIDIA Research 统一机构入口 Robota-RSI 项目代码与开源演示组织主页 NVIDIA 官方 Rob… | [查看档案](companies/NVIDIA.md) |
 | NVIDIA Official Blog | [Official Blog](https://blogs.nvidia.com/) | [Practice Makes Precise: At CoRL, NVIDIA and P…](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) | 1 | 1 | 2 | 同主体 NVIDIA 官网新闻发布入口。 | [查看档案](companies/NVIDIA%20Official%20Blog.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
@@ -682,7 +682,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +3 | 4 | 4 | 10 | — | [查看档案](funds/a16z.md) |
+| a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +3 | 4 | 4 | 10 | — | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +3 | 5 | 4 | 10 | — | [查看档案](funds/a16z%20News.md) |
 | Creandum | [Official Website](https://creandum.com/)、[X](https://x.com/creandum) | [Backing Machenta: the era of Instant Robot Le…](https://creandum.com/stories/backing-machenta/) | 2 | 1 | 3 | 联合领投 Machenta \$40M 种子轮的欧洲风险投资机构 欧洲早期风险投资机构 Creandum 官方社交媒体 | [查看档案](funds/Creandum.md) |
 | cyber·Fund | [Official Website](https://cyber.fund/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) | 1 | 1 | 1 | — | [查看档案](funds/cyber%C2%B7Fund.md) |

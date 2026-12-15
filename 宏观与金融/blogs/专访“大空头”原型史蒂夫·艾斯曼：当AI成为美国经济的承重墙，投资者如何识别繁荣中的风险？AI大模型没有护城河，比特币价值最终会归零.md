@@ -33,6 +33,10 @@ origin_domain: "youtube"
 
 > 口径与利益披露：本访谈为播客媒体独立对话，Apple Podcasts 官方章节显示 00:39:39 处插播商业广告（Ads），节目开篇主持人亦呼吁听众点击订阅以提升算法分发权重；受访者 Steve Eisman 独立运营金融播客及投资者教育业务，节目内容不构成持牌投顾建议，亦未披露特定上市公司的付费赞助关系。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_86c93fff_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 1. 激励结构先于道德的周期框架（Incentives vs. Ethics Framework）：在 [The Diary Of A CEO 访谈纪要与逐字稿](https://www.youtube.com/watch?v=GegpGb8a6Pw) 中，Eisman 提出评估任何行业的首要步骤是绘制激励链条、再审视资产质量。他以 2002–2007 年美国次贷周期为例（对应 Apple Podcasts 章节 00:09:36《How Steve Eisman's Big Short Bet Actually Worked》）：贷款发放机构按放款规模（volume）获取报酬且无需为贷款质量（quality）负责，导致承销标准逐年放松，次级抵押贷款年发放量从 \$75 billion 飙升至 \$600 billion，而信用违约损失总是在奖金兑现多年后才集中显现。Eisman 在本次访谈赚取约 \$1 billion 的做空背景之外，还首次将这段经历与其 35 岁时的家庭变故直接关联——其长子 Max 出生时完全健康，24 天后却在凌晨 7 点被育婴护士发现意外窒息身亡，该创伤令其长期处于极度愤怒与不安全感中，并促使他在 2008 年危机期间将华尔街高管视为追责目标。

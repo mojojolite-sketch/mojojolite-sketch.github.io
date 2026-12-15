@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 80 | 35 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 42 | 58 | 28 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 76 | 35 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 59 | 29 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 28 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -19,7 +19,6 @@
 | --- | --- | --- |
 | @smc90 (X) | [X](https://x.com/smc90) | [查看档案](companies/%40smc90%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
-| Amir Zadeh | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zadeh%2C+Amir) | [查看档案](people/Amir%20Zadeh.md) |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger) | [查看档案](people/Ari%20Spiesberger.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [GitHub](https://github.com/basetenlabs) | [查看档案](companies/Baseten.md) |
@@ -28,6 +27,7 @@
 | Davide Paglieri | [arXiv](https://arxiv.org/search/?searchtype=author&query=Paglieri%2C+D) | [查看档案](people/Davide%20Paglieri.md) |
 | DC-Bench Project | [GitHub Pages](https://dc-bench-memory.github.io/) | [查看档案](companies/DC-Bench%20Project.md) |
 | dc-bench-memory | [Hugging Face](https://huggingface.co/dc-bench-memory) | [查看档案](companies/dc-bench-memory.md) |
+| Deepak Pathak (arXiv Author Index) | [arXiv](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+D) | [查看档案](people/Deepak%20Pathak%20%28arXiv%20Author%20Index%29.md) |
 | deepseek-ai | [Hugging Face](https://huggingface.co/deepseek-ai) | [查看档案](companies/deepseek-ai.md) |
 | Deva Ramanan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) | [查看档案](people/Deva%20Ramanan.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/) | [查看档案](companies/Discovery%20Loop.md) |
@@ -44,23 +44,21 @@
 | Jia Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Jia) | [查看档案](people/Jia%20Shi.md) |
 | John Galeotti | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Galeotti%2C+John) | [查看档案](people/John%20Galeotti.md) |
 | Jonas Mueller | [Hugging Face](https://huggingface.co/jonasmueller) | [查看档案](people/Jonas%20Mueller.md) |
+| Lambda Inc. | [official\_site](https://lambda.ai/) | [查看档案](companies/Lambda%20Inc..md) |
 | Latent Space | [Beehiiv](https://lspace.beehiiv.com/) | [查看档案](companies/Latent%20Space.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [查看档案](companies/Mercor%20Intelligence.md) |
-| Mihir Prabhudesai | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Prabhudesai%2C+Mihir) | [查看档案](people/Mihir%20Prabhudesai.md) |
 | Muchen AI（沐晨科技） | [Product Portal](https://cooperation.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | Muchen AI（沐晨科技） | [Product Portal](https://data.muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/) | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
-| Nikash Bhardwaj | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Bhardwaj%2C+Nikash) | [查看档案](people/Nikash%20Bhardwaj.md) |
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [查看档案](people/Peter%20Holderrieth.md) |
 | Qiuyang Mang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) | [查看档案](people/Qiuyang%20Mang.md) |
-| Shantanu Jaiswal | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jaiswal%2C+Shantanu) | [查看档案](people/Shantanu%20Jaiswal.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
 | The a16z Show | [Simplecast](https://a16z.simplecast.com/) | [查看档案](companies/The%20a16z%20Show.md) |
+| TTS-Eval-VisGen | [official\_site](https://tts-eval-visgen.github.io/) | [查看档案](labs/TTS-Eval-VisGen.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |
 | UniPat AI | [GitHub](https://github.com/UniPat-AI) | [查看档案](companies/UniPat%20AI.md) |
-| Zheyang Qin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Qin%2C+Zheyang) | [查看档案](people/Zheyang%20Qin.md) |
 | Zhiqiu Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Zhiqiu) | [查看档案](people/Zhiqiu%20Lin.md) |
 
 <a id="people"></a>
@@ -75,7 +73,6 @@
 | Alexander Sasha Vezhnevets | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Alexander%20Sasha%20Vezhnevets.md) |
 | Alexandr Wang | [x](https://x.com/alexandr_wang) | [Alexandr Wang post quoting Forbes scoop on Go…](https://x.com/alexandr_wang/status/2131616741126193171) +1 | 1 | 2 | 4 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Ali Ansari | [x](https://x.com/aliansarinik) | [Ali Ansari response to Brendan Foody on expor…](https://x.com/aliansarinik/status/2127985140710473853) | 1 | 1 | 4 | — | [查看档案](people/Ali%20Ansari.md) |
-| Amir Zadeh | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zadeh%2C+Amir) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Amir%20Zadeh.md) |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger)、[arXiv](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本） ar… | [查看档案](people/Ari%20Spiesberger.md) |
 | Aviral Kumar | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kumar%2C+Aviral) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Aviral%20Kumar.md) |
 | Bertie Vidgen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Bertie%20Vidgen.md) |
@@ -87,7 +84,8 @@
 | Christina Qi | [Official Website](https://www.christinaqi.com/)、[X](https://x.com/christinaqi) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。… | [查看档案](people/Christina%20Qi.md) |
 | David Silver | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/David%20Silver.md) |
 | Davide Paglieri | [arXiv](https://arxiv.org/search/?searchtype=author&query=Paglieri%2C+D) | [AI Agents Can Self-Govern](https://arxiv.org/abs/2612.07908) | 1 | 1 | 1 | Google DeepMind Research Scientist，专攻大规模多智能体协作与自主科学发现 | [查看档案](people/Davide%20Paglieri.md) |
-| Deepak Pathak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+Deepak) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) +1 | 2 | 2 | 0 | — | [查看档案](people/Deepak%20Pathak.md) |
+| Deepak Pathak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+Deepak) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | — | [查看档案](people/Deepak%20Pathak.md) |
+| Deepak Pathak (arXiv Author Index) | [arXiv](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+D) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Deepak%20Pathak%20%28arXiv%20Author%20Index%29.md) |
 | Deming Li | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Deming%20Li.md) |
 | Deva Ramanan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 教授 | [查看档案](people/Deva%20Ramanan.md) |
 | Dwarkesh Patel | [Substack / Website](https://www.dwarkesh.com/) | [Responding to objections to recursive self-im…](https://www.dwarkesh.com/p/rsiobjections) +1 | 2 | 2 | 3 | — | [查看档案](people/Dwarkesh%20Patel.md) |
@@ -113,9 +111,7 @@
 | Mark Zhao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhao%2C+Mark) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | — | [查看档案](people/Mark%20Zhao.md) |
 | Martin Dimakis | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dimakis%2C+Martin) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Martin%20Dimakis.md) |
 | Max Jaderberg | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Max%20Jaderberg.md) |
-| Mihir Prabhudesai | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Prabhudesai%2C+Mihir) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Mihir%20Prabhudesai.md) |
 | Nicolas Dufour | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Dufour%2C+N) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 生成模型与计算机视觉研究者（巴黎高科桥路学院 ENPC / Inria）。 • 针对本论文指出Recap-DataComp-1B依赖LL… | [查看档案](people/Nicolas%20Dufour.md) |
-| Nikash Bhardwaj | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Bhardwaj%2C+Nikash) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Nikash%20Bhardwaj.md) |
 | Oriol Vinyals | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Oriol%20Vinyals.md) |
 | Pengcheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Pengcheng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Pengcheng%20Wang.md) |
 | Percy Liang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Liang%2C+Percy) | [Rewriting Scaling Laws for Synthetic Data wit…](https://arxiv.org/abs/2610.31867) | 1 | 1 | 2 | Stanford University / CRFM（arXiv 作者索引） | [查看档案](people/Percy%20Liang.md) |
@@ -130,7 +126,6 @@
 | Rui Yang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Rui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Rui%20Yang.md) |
 | Sanjay Ghemawat | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Sanjay%20Ghemawat.md) |
 | Sarah Guo | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Sarah%20Guo.md) |
-| Shantanu Jaiswal | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jaiswal%2C+Shantanu) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Shantanu%20Jaiswal.md) |
 | Shuang Wu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Shuang%20Wu.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [Simple and Effective Masked Diffusion Languag…](https://arxiv.org/abs/2406.07524) | 1 | 1 | 2 | Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。 | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Tim Roughgarden | [website](https://timroughgarden.org/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/Tim%20Roughgarden.md) |
@@ -146,7 +141,6 @@
 | Yilun Du | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Yilun%20Du.md) |
 | Yuke Zhu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuke) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) | 1 | 1 | 1 | NVIDIA / UT Austin | [查看档案](people/Yuke%20Zhu.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
-| Zheyang Qin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Qin%2C+Zheyang) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Zheyang%20Qin.md) |
 | Zhiqiu Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Zhiqiu) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/Zhiqiu%20Lin.md) |
 | 刘宇 | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/%E5%88%98%E5%AE%87.md) |
 | 吴睿睿 | — | 待补 | 2 | 0 | 4 | — | [查看档案](people/%E5%90%B4%E7%9D%BF%E7%9D%BF.md) |
@@ -180,6 +174,7 @@
 | Handshake AI | [Official Website](https://joinhandshake.com/) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +3 | 1 | 4 | 2 | 涵盖 9 个行业与 20 余种金融分析方法。 | [查看档案](companies/Handshake%20AI.md) |
 | Ineffable Intelligence | [Official Website](https://www.ineffable.ai/)、[X](https://x.com/IneffableLabs) | [Ineffable Intelligence — Mission, Beliefs & A…](https://www.ineffable.ai/) +1 | 1 | 2 | 4 | Ineffable Intelligence 官方博客 官网页脚关联官方 X 账号 | [查看档案](companies/Ineffable%20Intelligence.md) |
 | Isomorphic Labs | [website](https://www.isomorphiclabs.com/) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) +1 | 1 | 2 | 5 | — | [查看档案](companies/Isomorphic%20Labs.md) |
+| Lambda Inc. | [official\_site](https://lambda.ai/) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](companies/Lambda%20Inc..md) |
 | Latent Space | [Beehiiv](https://lspace.beehiiv.com/) | [Inside the AI Training Data Market — Gabe Gre…](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i) | 1 | 1 | 3 | — | [查看档案](companies/Latent%20Space.md) |
 | Mercor | [Official Site](https://www.mercor.com/)、[Hugging Face](https://huggingface.co/mercor)、[web](https://mercor.com/) | [Organizing human intelligence for the entire …](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy) +2 | 3 | 3 | 5 | Mercor 主站入口 Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | GitHub 官方组织入口 | [查看档案](companies/Mercor%20Intelligence.md) |
@@ -197,6 +192,7 @@
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 对应库内既有主体档案 Substrate Magazine（Cat Tang）登记之 YouTube 入口。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
 | Surge AI | [Official Website](https://surgehq.ai/) | [Surge AI Official Website — Human Intelligenc…](https://surgehq.ai/) | 2 | 1 | 4 | 美国头部 RLHF 与专家数据服务商 | [查看档案](companies/Surge%20AI.md) |
 | The a16z Show | [Simplecast](https://a16z.simplecast.com/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) +1 | 2 | 2 | 3 | — | [查看档案](companies/The%20a16z%20Show.md) |
+| Thinking Machines Lab | — | 待补 | 1 | 0 | 0 | — | [查看档案](companies/Thinking%20Machines%20Lab.md) |
 | Trajectory | [Official Website](https://trajectory.ai/) | [Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bess…](https://www.sequoiacap.com/companies/trajectory/) | 1 | 1 | 1 | — | [查看档案](companies/Trajectory.md) |
 | UniPat AI | [Official Website](https://unipat.ai/)、[GitHub](https://github.com/UniPat-AI) | [Blog · UniPat AI — Benchmarks, Research & Uni…](https://unipat.ai/blog) | 1 | 1 | 2 | AI 训练数据合成、RL 环境与评测基准公司 UniPat AI 托管 BabyVision、SWE-Vision、UniScientist… | [查看档案](companies/UniPat%20AI.md) |
 | 腾讯 | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |
@@ -208,7 +204,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) +2 | 2 | 3 | 3 | — | [查看档案](funds/a16z.md) |
+| a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) +2 | 2 | 3 | 3 | — | [查看档案](funds/a16z.md) |
 | Conviction | [website](https://www.conviction.com/) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 5 | — | [查看档案](funds/Conviction.md) |
 | Fifth Down Capital | [Official Website](https://fifthdown.com/) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | 由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月… | [查看档案](funds/Fifth%20Down%20Capital.md) |
 | Radical Ventures | [Official Site](https://radical.vc/) | [Our Investment in Discovery Loop](https://radical.vc/articles/our-investment-in-discovery-loop/) | 1 | 1 | 2 | AI 专项风险投资基金，由 Layer 6 两位联合创始人创办 | [查看档案](funds/Radical%20Ventures.md) |
@@ -241,6 +237,7 @@
 | NVIDIA | [Research Website](https://research.nvidia.com/) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) +2 | 2 | 3 | 4 | — | [查看档案](labs/NVIDIA.md) |
 | NYU Courant Institute | [机构官网](https://cims.nyu.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann Le… | [查看档案](labs/NYU%20Courant%20Institute.md) |
 | TechCrunch | [web](https://techcrunch.com/) | [Trajectory raises \$45M to make AI model train…](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts) +3 | 4 | 4 | 13 | — | [查看档案](labs/TechCrunch.md) |
+| TTS-Eval-VisGen | [official\_site](https://tts-eval-visgen.github.io/) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](labs/TTS-Eval-VisGen.md) |
 | UC Santa Cruz | [高校官网](https://www.ucsc.edu/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | 加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。 | [查看档案](labs/UC%20Santa%20Cruz.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [UK backs company building breakthrough AI tha…](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge) | 1 | 1 | 4 | 英国科学、创新与技术部（DSIT）官方发布入口 | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |
 

@@ -39,6 +39,19 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 > 口径与利益披露：依据 [CoRL 2026 官方议程](https://www.corl.org/program)、[World Labs 技术发布](https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds) 与 [AMD 官方收购公告](https://ir.amd.com/news-events/press-releases)，本次同台发生于 AMD 宣布约 \$8.2B 收购 World Labs 至交割前的窗口期，双方均具有将前沿三维/四维空间世界模型工作负载绑定 AMD 云边算力体系的商业动机，直接对标 NVIDIA 在 Isaac Sim/Lab、SimFoundry、Cosmos、GR00T 2 与 Jetson Thor/Orin 上的全栈机器人布局。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_fcb359fd_fig1.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig2.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig3.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig4.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig5.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig6.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig7.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig8.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig9.webp)
+![触发稿配图](assets/auto_web_fcb359fd_fig10.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. CoRL 2026 会议定位、评审机制与规模指标

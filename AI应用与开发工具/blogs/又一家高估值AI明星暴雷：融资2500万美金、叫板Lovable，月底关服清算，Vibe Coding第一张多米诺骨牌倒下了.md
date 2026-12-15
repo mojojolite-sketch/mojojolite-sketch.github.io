@@ -39,6 +39,10 @@ origin_domain: "press"
 
 > 口径与利益披露：Rocket 产品指标、150 万用户、毛利率与融资愿景均出自公司 CEO Vishal Virani 及早期股东（Accel、Salesforce Ventures）的对外披露；EY 尽调异常细节来自 Moneycontrol 采访的 7 位匿名融资知情人士，存在交易终止后的匿名信源立场；Rocket 发言人回应承担维护治理声誉与控制清算秩序的公关立场；TechCrunch 页面底部附有常规电商联盟返佣声明（与本文标的无直接利益关联）。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · Rocket 1.0 主打的“麦肯锡风”产品战略与竞品咨询报告界面，来源：Rocket / TechCrunch](assets/auto_web_055e1c2a_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 1. Vibe Solutioning 三模块与企业合规设计

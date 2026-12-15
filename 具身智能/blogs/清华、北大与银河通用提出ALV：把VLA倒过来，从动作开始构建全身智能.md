@@ -34,6 +34,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 > 口径与利益披露：该研究由清华大学、北京大学与商业具身智能企业银河通用（Galbot）联合完成，训练依赖自采 2,530 小时动捕数据与 11.1 小时 Unitree G1 遥操作数据；仿真基准 HumanoidArena 与 SIMPLE 的部分外部基线分数引自对应官方榜单或前人论文，真机测试仅在小样本单任务微调设定下与 GR00T N1.7 动作头做同数据对照。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · 图 2：先学怎样动，再学做什么、在哪里行动；三类公开数据规模依次减少（团队估计）](assets/auto_web_e265cf8a_fig1.webp)
+![触发稿配图 · 图 3：ALV 的动作、语言与视觉三阶段训练结构及实际使用的数据量](assets/auto_web_e265cf8a_fig2.webp)
+![触发稿配图 · 动态演示](assets/auto_web_e265cf8a_fig3.webp)
+![触发稿配图 · 图 4：滚动计划保留已经确定要执行的动作，再随新指令更新后续运动](assets/auto_web_e265cf8a_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 三阶段倒置范式与工程动机

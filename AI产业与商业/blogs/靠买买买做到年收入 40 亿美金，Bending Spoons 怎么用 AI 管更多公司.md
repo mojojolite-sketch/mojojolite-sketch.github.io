@@ -40,6 +40,10 @@ origin_domain: "sec"
 
 > 口径与利益披露：本导读完全依据 Bending Spoons S.p.A. 向美国证券交易委员会（U.S. Securities and Exchange Commission）提交的 Form 424B4 Prospectus、Form 6-K 定期与临时公告及机构股东 Schedule 13G 公开法定披露编写。招股书、致股东信与业绩发布遵循 Private Securities Litigation Reform Act 安全港声明并服务于公司 2026 年 7 月 Nasdaq IPO 定价及上市后债务/股权再融资沟通，其中 Non-GAAP 盈利与备考杠杆指标由管理层按自身经营口径界定并附 GAAP 调节表。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · Bending Spoons 官网上的数字：旗下产品注册用户超过 10 亿，月活超过 4 亿。图片来自 Bending Spoons 官网](assets/auto_web_2a3bf53a_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 创始人背景、治理结构与工作台网络交集

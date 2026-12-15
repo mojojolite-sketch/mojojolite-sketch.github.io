@@ -11,7 +11,7 @@
 
 - ← [Adam Kan](../people/Adam%20Kan.md) · 任职 / 隶属 · Undergraduate Researcher / First Author（rule_verified/verified）
 - ← [Ray Muxin Liu](../people/Ray%20Muxin%20Liu.md) · 任职 / 隶属（rule_verified/verified）
-- ← [Deepak Pathak](../people/Deepak%20Pathak.md) · 任职 / 隶属 · 教授/作者（rule_verified/verified）
+- ← [Deepak Pathak](../people/Deepak%20Pathak.md) · 任职 / 隶属 · Faculty（rule_verified/verified）
 - ← [Gautam Rajendrakumar Gare](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Gautam%20Rajendrakumar%20Gare.md) · 任职 / 隶属 · 论文第一作者 / Researcher [2026-07-21..至今]（rule_verified/verified）
 - ← [Haode Zhang](../people/Haode%20Zhang.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Guanya Shi](../people/Guanya%20Shi.md) · 任职 / 隶属 · Assistant Professor（rule_verified/verified）

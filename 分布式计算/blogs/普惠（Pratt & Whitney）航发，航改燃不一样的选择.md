@@ -32,6 +32,19 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 - 背景与归属（口径与利益相关方披露）：原文为 WNT Energy Inc. CTO Tony Hwong（Tony老师傅）于公众号「加村Energy这些事」发布的中文原创行业分析，结合 Grok+AGY 评估矩阵及 WNT 模型测算；WNT Energy 曾与东方汽轮机签 50 Hz G50 推广协议，文中带工程选型立场，核心参数经 Mitsubishi Power Aero、MTU 及 GE Vernova 官方规格交叉核验。
 - 实证与边界：官方手册核实 FT8 MOBILEPAC 60 Hz 出力 30,941 kW（36.7%）、FT4000 SWIFTPAC 70 为 71,928 kW（41.5%），冷启均 10 分钟、热端检查 25,000 小时；但原文“FT4000 无自由动力透平、热端直驱”与官方规格冲突（实为自由动力透平并省去减速齿轮箱）。航改交期 9–14 个月快于新机 26–36 个月，但 LCOE（\$57.7/MWh）高于 LM6000（\$51.3/MWh）。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_f207d952_fig1.webp)
+![触发稿配图](assets/auto_web_f207d952_fig2.webp)
+![触发稿配图](assets/auto_web_f207d952_fig3.webp)
+![触发稿配图](assets/auto_web_f207d952_fig4.webp)
+![触发稿配图](assets/auto_web_f207d952_fig5.webp)
+![触发稿配图](assets/auto_web_f207d952_fig6.webp)
+![触发稿配图](assets/auto_web_f207d952_fig7.webp)
+![触发稿配图](assets/auto_web_f207d952_fig8.webp)
+![触发稿配图](assets/auto_web_f207d952_fig9.webp)
+![触发稿配图](assets/auto_web_f207d952_fig10.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 普惠百年航发谱系与四大候选机热力学对比

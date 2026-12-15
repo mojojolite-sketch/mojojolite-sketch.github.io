@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Lambda Inc. 官网
+- 定位与说明：—
 - 关联账号与官方入口：
-  - Company Official Site（Lambda Inc.）：[机构／作者主页](https://lambda.ai/) · 登记对象 `digest-publisher-0ce535c0c383be94a56f7bd2` — Lambda Inc. 官网
+  - official\_site（Lambda Inc.）：[机构／作者主页](https://lambda.ai/) · 登记对象 `digest-publisher-0ce535c0c383be94a56f7bd2`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -16,6 +16,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Jianwen Xie](../people/Jianwen%20Xie.md) · 任职 / 隶属 · Researcher（rule_verified/verified）
+- ← [Deepak Pathak](../people/Deepak%20Pathak.md) · 任职 / 隶属（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

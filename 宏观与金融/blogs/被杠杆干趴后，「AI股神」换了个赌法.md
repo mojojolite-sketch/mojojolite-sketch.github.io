@@ -37,6 +37,11 @@ origin_domain: "sec"
 - 实证与边界：基于 Q1 2026（截至 2026-03-31）、Q2 2026（截至 2026-06-30，2026-08-14 提交）与 Q3 2026（截至 2026-09-30，2026-11-16 提交）三期 [Form 13F-HR](https://www.sec.gov/edgar/browse/?CIK=0002045724) 及 2026-09-17 Schedule 13D/A，基金美股 13F 申报总市值从 Q1 的 \$13.68B（42 项）升至 Q2 的 \$20.24B（26 项，现货占比 99.6%），随后在 Q3 骤降至 \$1.58B（环比下降 92.2%，浓缩至 9 项，前五大持仓占 94.2%）；实证边界在于 Form 13F-HR 存在 47 天季度末披露滞后，且不披露主经纪商实际融资余额（Margin Debt）与利率、Q3 四笔看涨期权（名义市值 \$1.045B–\$1.047B）的具体行权价/到期日/实际权利金投入、空头头寸、非美本土直持股份（如 SK Hynix）、表外 Anthropic 与 CoreWeave 等私募股权估值及 2026-09-30 之后的 Q4 实时交易。
 > 口径与利益披露：核心持仓数据源自 Situational Awareness LP 向美国 SEC 提交的法定季度持仓与受益所有权申报文件（Form 13F-HR 及 Schedule 13D/A），7 月主经纪商强平、Citadel Wellington 接盘及 Q4 截至 2026-11-17 的标的股价走势源自市场事件核验档案；基金作为主动管理人持有标的证券，其申报文件仅反映季度末法定多头快照，不代表投资建议。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_dea83f08_fig1.webp)
+![触发稿配图](assets/auto_web_dea83f08_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 1. Q1 至 Q3 2026 持仓结构的三次切换（Form 13F-HR 追踪）

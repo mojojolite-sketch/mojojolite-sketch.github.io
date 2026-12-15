@@ -34,6 +34,17 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - 实证与边界：论文发布 1,589 个米制 3D 扫描场景（采集总库存涵盖 596 个地点、74 类任务、4,230 段共计 131 小时第一视角视频），并在 20 个共享评测场景上给出三项基准实测与四条仿真复用演示——空间智能 500 题榜单中 Gemini-2.5-Pro 以 74.2% 居首（HoliWorld-VL-4B 为 67.8%、GPT-5 High 为 65.8%、开源模型最高为 Qwen2.5-VL-72B 的 60.4%），3D 物体检测榜首 Boxer 的 AP25 仅 24.69%、AP50 仅 6.09%，运动重定向在 10.3 分钟演示中实现 0.40–0.55 cm 指尖中位误差与 0 帧越界，长程仿真在家庭 8 子任务实现 30/30 留出起点全通关（均值 2.2 分钟、单轨生成耗时 10–16 分钟）。硬边界在于：[Hugging Face 数据集卡](https://huggingface.org/datasets/ropedia-ai/Ropedia-Xperience-2)首期 Batch 1 仅上线 126 / 1,589 个场景（约 1.07 TB），且首期文件中扫描与录制坐标系尚未预合并；数据集采用 CC BY-NC 4.0 非商用协议（代码仓库为 Apache-2.0），其余约 1,463 个场景上线排期、商业授权报价及基于 Xperience 2 训练真机策略的成功率消融均未公开。
 > 口径与利益披露：本文全部事实与数据取自 [arXiv:2611.17060 论文全文](https://arxiv.org/abs/2611.17060)、[Ropedia 官方研究主页](https://ropedia.com/xperience/2-research/)、[GitHub 官方仓库](https://github.com/Ropedia/Ropedia-Xperience-2) 与 [Hugging Face 数据集卡](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)；Ropedia 作为采集系统 HOMIE Gen 2 与 Xperience 系列数据集研发方及商用授权提供方，论文图 2 中的产出与成本对比条形图为定性五级评分，未给出经过独立统计检验的实测成本表。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_4868b8ab_fig1.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig2.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig3.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig4.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig5.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig6.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig7.webp)
+![触发稿配图](assets/auto_web_4868b8ab_fig8.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 针对 GPT-6 Astra（在 42 任务 RoboDojo 基准均成功率 22.48%，RxR 指令跟随 92%，HM3D 物体搜寻 82%，但跨平台 11 次插头插入 0 成功、23 次导航搜寻仅 9 成功）与 Claude Fable 5.1 等基础模型在长程接触任务上的脆弱性，Ropedia Xperience 2 将采集拆解为单操作员两阶段协议，现场无需真机或外部光学动捕设备：

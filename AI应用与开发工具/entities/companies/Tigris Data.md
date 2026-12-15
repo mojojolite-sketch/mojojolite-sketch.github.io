@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Official Website & Engineering Blog（Tigris Data）：[机构／作者主页](https://www.tigrisdata.com/) · 登记对象 `digest-publisher-91f87b653ae63af53c94bd3b`
+  - official\_site（Tigris Data）：[机构／作者主页](https://www.tigrisdata.com/) · 登记对象 `digest-publisher-91f87b653ae63af53c94bd3b`
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案

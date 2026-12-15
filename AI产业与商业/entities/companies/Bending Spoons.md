@@ -6,8 +6,8 @@
 - 定位与说明：SEC CIK 0002004711 / NASDAQ: BSP
 - 关联账号与官方入口：
   - Official IR（Bending Spoons Investor Relations）：[机构／作者主页](https://bendingspoons.com/investors) · 登记对象 `digest-publisher-aca8174b387b4a92dfb69d66` — SEC CIK 0002004711 / NASDAQ: BSP
-  - web（Bending Spoons）：[机构／作者主页](https://investors.bendingspoons.com/) · 登记对象 `digest-publisher-84ac2e98544314c3a0f7814b`
   - web（Bending Spoons）：[机构／作者主页](https://bendingspoons.com/) · 登记对象 `digest-publisher-6c141a360e3bead87c726757`
+  - web（Bending Spoons）：[机构／作者主页](https://investors.bendingspoons.com/) · 登记对象 `digest-publisher-84ac2e98544314c3a0f7814b`
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像

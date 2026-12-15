@@ -38,6 +38,17 @@ origin_domain: "youtube"
 
 > 口径与利益披露：本分析完全依据 [AI Engineer NYC 2026 主题演讲原视频](https://www.youtube.com/watch?v=AYFcmnQrZCg) 与 [Coatue 官网](https://www.coatue.com/) 公开信息；Frank Long 作为 Coatue Management 在任合伙人兼 AI 负责人，在行业开发者大会演讲天然带有展示技术壁垒、吸引 AI 工程人才及确立投研自动化方法论话语权的立场激励，关键机密参数与实盘收益均属未披露项。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_ee6d4594_fig1.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig2.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig3.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig4.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig5.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig6.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig7.webp)
+![触发稿配图](assets/auto_web_ee6d4594_fig8.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 顶层函数抽象与 Screen-to-API Parity 原则

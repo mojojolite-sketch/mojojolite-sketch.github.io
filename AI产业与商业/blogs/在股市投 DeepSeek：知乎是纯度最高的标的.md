@@ -39,6 +39,14 @@ origin_domain: "sec"
 
 > 口径与利益披露：知乎 SEC/HKEX 通函属上市公司交易法定披露，管理层（周源团队）在通函中援引 AI 搜索「知乎直答」与专业数据业务「SoTALab」生态协同以论证交易合理性；A 股协同 LP（利通电子、完美世界等）受交易所信披规则约束，仅披露出资总额与实缴进度；投中网/36 氪报道为独立商业媒体基于工商与市场访谈的调查，无已知资金关联，其中“35.5 亿元浙江资本”统计混合了 LP 基金认缴额与直投金额。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_3fb6186b_fig1.webp)
+![触发稿配图](assets/auto_web_3fb6186b_fig2.webp)
+![触发稿配图](assets/auto_web_3fb6186b_fig3.webp)
+![触发稿配图](assets/auto_web_3fb6186b_fig4.webp)
+![触发稿配图](assets/auto_web_3fb6186b_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 知乎交易结构、资产负债表与股本分母（SEC / HKEX 02390）

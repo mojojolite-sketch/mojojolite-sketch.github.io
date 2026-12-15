@@ -39,6 +39,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 > 口径与利益披露：本材料基于 NVIDIA GEAR Lab 官方研究站点及 Jim Fan 在 CoRL 2026 学术会议主题演讲的一手发布内容；演讲者在展示商业化与科研生态时带有明确的 NVIDIA 技术栈推广动机，其中将派对爆米花摊收现调侃为约每晚 \$20 营收（ARR）属舞台幽默口径，不构成商业财务披露。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · GR00T 2 联合视频—动作架构（NVIDIA 官方项目页静态图；官方资料补充）](assets/auto_web_dcf1a61c_fig1.webp)
+![触发稿配图 · 推理智能体与 GR00T 2 的运行时架构（NVIDIA 白皮书图 6；裁取原图）](assets/auto_web_dcf1a61c_fig3.webp)
+![触发稿配图 · Turbo 与 SONIC 的三级控制结构（NVIDIA 白皮书图 9；裁取原图）](assets/auto_web_dcf1a61c_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 统一认知：System 1 与 System 2 的接口解耦

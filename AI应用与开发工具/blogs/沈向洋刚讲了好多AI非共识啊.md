@@ -39,6 +39,23 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 > 口径与利益披露：核心对比基准 `minisql`、工具链论文与 ADE/形式验证文档均由 MoonBit 团队（IDEA 研究院基础软件中心）主导设计与发布，评估者同时是语言创建方，已公开全部 6 次试验源码、日志与归因脚本供第三方复现；`EgoTwin` 技术页属视启未来商业产品宣介。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_36ff1fc5_fig1.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig2.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig3.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig4.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig5.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig6.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig7.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig8.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig9.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig10.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig11.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig12.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig13.webp)
+![触发稿配图](assets/auto_web_36ff1fc5_fig14.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 回答追问：为什么编程语言的差异会改变智能体 Token 消耗（正向节省 vs 反向税负）

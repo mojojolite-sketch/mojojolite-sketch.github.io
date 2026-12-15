@@ -16,9 +16,9 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Thinking Machines Lab · 任职 / 隶属 · Chief Scientist（decision1_verified/verified）
+- → [Thinking Machines Lab](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Thinking%20Machines%20Lab.md) · 任职 / 隶属 · Chief Scientist（decision1_verified/verified）
 - → [OpenAI](../companies/OpenAI.md) · 创立 · Co-founder（decision1_verified/verified）
-- → Thinking Machines Lab · 创立 · Co-founder（rule_verified/verified）
+- → [Thinking Machines Lab](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Thinking%20Machines%20Lab.md) · 创立 · Co-founder（rule_verified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

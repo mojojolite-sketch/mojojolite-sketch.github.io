@@ -87,19 +87,6 @@
 - The Most Expensive ClickHouse Query Is the Restore（Tigris Data）· [原站](https://www.tigrisdata.com/blog/clickhouse-zero-egress/) · [本地原件](../../../../raw/b8ad54030dd808534d483da45905a16833674dfaf76391e4625512ed607b7e8e) · 版本 `digest-material-b8ad54030dd808534d483da45905a16833674dfaf76391e4625512ed607b7e8e@1`
   > anything. A full restore of a 500 TB backup costs about \$45,000 at list price. — 原文提取
 
-### Presigned URLs are technically a security vuln
-
-2026-07-14 · 来源：Dropbox & Tigris 官方博客 · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://www.tigrisdata.com/blog/presigned-urls-security-vuln/) · [本地原件](../../../../raw/5689cc683ae7e8c1402bf00e1ab9a5ca6627d252cb62f898455e87adff4dc9cd) · 固定版本 `digest-material-5689cc683ae7e8c1402bf00e1ab9a5ca6627d252cb62f898455e87adff4dc9cd@1`
-
-> 【信源巡检核心摘要】 A presigned URL is a replay attack you did on purpose.
-
-关联一手材料：
-
-- Presigned URLs are technically a security vuln（Dropbox）· [原站](https://www.tigrisdata.com/blog/presigned-urls-security-vuln/) · [本地原件](../../../../raw/5689cc683ae7e8c1402bf00e1ab9a5ca6627d252cb62f898455e87adff4dc9cd) · 版本 `digest-material-5689cc683ae7e8c1402bf00e1ab9a5ca6627d252cb62f898455e87adff4dc9cd@1`
-  > 【信源巡检核心摘要】 A presigned URL is a replay attack you did on purpose. — 原文提取
-
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -115,4 +102,3 @@
 - 《Extending immutability: deletion without losing data》：Tigris has a pretty advanced replication scheme for writes. What happens when you actually need to delete things? Turns out deleting things is hard in distributed systems. Especially when you have a geo-replicated active-active database like Tigris does. We ca…
 - 《SigV4 authentication is surprisingly complicated》：Tigris is a drop-in replacement for AWS S3 (or GCS, anything S3API compatible). As such, we need to be fully compatible with both the mechanisms and semantics of S3 including the SigV4 authentication protocol . This is the lingua franca of authentication in th…
 - [《The Most Expensive ClickHouse Query Is the Restore（最昂贵的 ClickHouse 查询是数据恢复）》](../../blogs/The%20Most%20Expensive%20ClickHouse%20Query%20Is%20the%20Restore%EF%BC%88%E6%9C%80%E6%98%82%E8%B4%B5%E7%9A%84%20ClickHouse%20%E6%9F%A5%E8%AF%A2%E6%98%AF%E6%95%B0%E6%8D%AE%E6%81%A2%E5%A4%8D%EF%BC%89.md)：已穿透并核实 Tigris Data 官方工程博客原文（2026-07-16，作者 David Myriel）。核查发现两项关键背景与边界：1）文章实际发布主体为对象存储公司 Tigris Data（后续于 2026-11-05 获 Dropbox 以 \$350M 现金收购并整合入 DBX Agent Cloud），原文未提及 Meta 或 Microag；2）原文明确限定该方案适用于单机冷数据分层与全量/增量备份恢复，不可替代 ClickHouse Cloud 专有的 SharedMergeTree 共享元数据多副本引擎。
-- 《Presigned URLs are technically a security vuln》：A presigned URL is a replay attack you did on purpose. Replayable auth tokens are the textbook way to create vulnerable systems, but Tigris ships them as a first-class feature with presigned URLs and so does every other object storage system on the planet. How…

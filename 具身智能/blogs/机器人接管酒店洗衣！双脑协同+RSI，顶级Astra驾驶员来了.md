@@ -40,6 +40,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 > 口径与利益披露：大晓机器人 2026-11-10 酒店洗衣披露属于企业媒体通稿与专访宣传口径，董事长王晓刚在专访中明确表示选择酒店洗衣“也有一部分秀肌肉的考量”，并同步面向 B2B 即时零售前置仓客户推介轮式双臂 W1“晓满”方案；蚂蚁集团同时领投大晓机器人 2026年2月天使轮与光轮智能 2026年5月融资；World Labs、光轮智能与 Dyna-2.1 的一手资料均源于各公司官方产品与研究发布。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · f56a27f6-0302-4b41-a30b-b0e52e983175.png](assets/auto_web_efe724a4_fig1.webp)
+![触发稿配图](assets/auto_web_efe724a4_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. Mundo 定制世界模型与大晓具身基座栈

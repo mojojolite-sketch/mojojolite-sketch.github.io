@@ -39,6 +39,14 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "high_radix
 
 > 口径与利益披露：Turbalance（Turba Labs）主营业务为校准数字孪生与 AI 集群通信/路由优化平台，把“现有交换机基数受限导致 GPU 利用率停留在 64 %”论证为前沿 MoE 训练的刚性瓶颈，与自身优化大规模互联与集群调度的商业叙事高度一致；LBNL 合作方侧重超算与科学计算系统互联前沿评估。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_b7fc26f5_fig1.webp)
+![触发稿配图](assets/auto_web_b7fc26f5_fig2.webp)
+![触发稿配图](assets/auto_web_b7fc26f5_fig3.webp)
+![触发稿配图](assets/auto_web_b7fc26f5_fig4.webp)
+![触发稿配图](assets/auto_web_b7fc26f5_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 问题机制：Network Wall、Radix Wall 与 MoE All-to-All 通信

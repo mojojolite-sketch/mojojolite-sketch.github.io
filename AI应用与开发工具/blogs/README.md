@@ -6,6 +6,8 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | blender-skills：面向 Cursor、Claude Code、Kiro 与 Codex … | Arjun Shukla (@arjun988) · blender-skills (GitHub) | 3 | 有来源缺口 | [查看导读](blender-skills%EF%BC%9A%E9%9D%A2%E5%90%91%20Cursor%E3%80%81Claude%20Code%E3%80%81Kiro%20%E4%B8%8E%20Codex%20%E7%9A%84%2095%20%E9%A1%B9%20Blender%20MCP%20%E6%8A%80%E6%9C%AF%E7%BE%8E%E6%9C%AF%E6%8A%80%E8%83%BD%E5%8C%85.md) |
+| 2026-12-11 | The Missing Layer Between AI Models and Real Work … | The a16z Show · Benedict Evans & Steven Sinofsky | 1 | 已整理 | [查看导读](The%20Missing%20Layer%20Between%20AI%20Models%20and%20Real%20Work%20_%20Benedict%20Evans%20%26%20Steven%20Sinofsky%EF%BC%88AI%20%E5%9F%BA%E6%A8%A1%E4%B8%8E%E7%9C%9F%E5%AE%9E%E5%B7%A5%E4%BD%9C%E4%B9%8B%E9%97%B4%E7%9A%84%E7%BC%BA%E5%A4%B1%E5%BA%94%E7%94%A8%E5%B1%82%EF%BC%89.md) |
 | 2026-12-11 | Notion 创始人：AI 时代最大的缺口，已经不在模型本身了 | Notion | 8 | 有来源缺口 | [查看导读](Notion%20%E5%88%9B%E5%A7%8B%E4%BA%BA%EF%BC%9AAI%20%E6%97%B6%E4%BB%A3%E6%9C%80%E5%A4%A7%E7%9A%84%E7%BC%BA%E5%8F%A3%EF%BC%8C%E5%B7%B2%E7%BB%8F%E4%B8%8D%E5%9C%A8%E6%A8%A1%E5%9E%8B%E6%9C%AC%E8%BA%AB%E4%BA%86.md) |
 | 2026-12-11 | Baseten CEO on why AI agents will go mainstream | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](Baseten%20CEO%20on%20why%20AI%20agents%20will%20go%20mainstream.md) |
 | 2026-12-10 | 硬件研发从Waterfall、Iterative走向Agentic（下）：技术层面如何实现Agent… | Flow Engineering 官方文档与产品架构（flowengineering.com） | 9 | 有来源缺口 | [查看导读](%E7%A1%AC%E4%BB%B6%E7%A0%94%E5%8F%91%E4%BB%8EWaterfall%E3%80%81Iterative%E8%B5%B0%E5%90%91Agentic%EF%BC%88%E4%B8%8B%EF%BC%89%EF%BC%9A%E6%8A%80%E6%9C%AF%E5%B1%82%E9%9D%A2%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0Agentic%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B.md) |

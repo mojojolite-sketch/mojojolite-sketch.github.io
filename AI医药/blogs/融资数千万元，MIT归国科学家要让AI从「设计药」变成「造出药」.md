@@ -38,6 +38,10 @@ origin_domain: "journal"
 
 > 口径与利益披露：本导读基于同行评审学术论文（JACS / Nature Communications / ACS Central Science）、中国发明专利公开信息、工商登记与资本市场财报汇编整理；杭州肽为生物及投资方存在推进自有平台融资与商业化推广的立场倾向，相关硬件吞吐量与化学收率表现须结合具体序列类型与未公开商业合同条款独立审视。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_88479e97_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 化学硬件协同底座：DAN/PMDA 连接子、SuFEx 浓缩与 CycloBot 自动化流合成

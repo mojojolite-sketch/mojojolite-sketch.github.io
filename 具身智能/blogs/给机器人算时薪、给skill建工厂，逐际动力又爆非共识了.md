@@ -34,6 +34,15 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 背景与归属：报告主体为深圳具身智能公司 LimX Dynamics（2022 年 1 月由南方科技大学教授张巍创立，2026 年 2 月及 7 月先后完成 B 轮 2 亿美元与 Pre-IPO 近 2 亿美元融资，半年累计融资 4 亿美元）。演讲与发布立场聚焦于解决机器人上岗后陪护人力过高、新技能开发周期过长导致商业化停滞的痛点；产品与融资时间线核对自逐际动力官网（limxdynamics.com）及 Figure AI 官方公告。
 - 实证与边界：官方及现场公开量化数据包括运动类技能训练周期从 1 个月压缩至 20 分钟（效率提升 1,000 倍）、VLA 类技能效率提升近 100 倍、自动标注平台成本降至人工 1/50、模型选型与适配成本降至行业平均 1/10、ShowMe 舞蹈动作还原用时 5–10 分钟（此前需两周）、Skill Store 下发递水技能耗时低于 30 秒。实证边界方面，官网新闻中心截至 2026-12-05 尚未发布当日技术白皮书，上述提效倍数为企业自报工坊数据且缺泛化成功率基准，RNV 示例算账显式未计入本体采购（如 Oli 起售价 15.8 万元）、折旧与日常运维成本。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_ce794381_fig1.webp)
+![触发稿配图](assets/auto_web_ce794381_fig2.webp)
+![触发稿配图](assets/auto_web_ce794381_fig3.webp)
+![触发稿配图](assets/auto_web_ce794381_fig4.webp)
+![触发稿配图](assets/auto_web_ce794381_fig5.webp)
+![触发稿配图](assets/auto_web_ce794381_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 机制与关键数据
 
 #### 1. 机器人净值（RNV）标尺与正负转换路径

@@ -34,7 +34,7 @@
 - ← Scott Wu · 任职 / 隶属（decision1_verified/verified）
 - ← [CoreWeave](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/CoreWeave.md) · 供应 / 服务（rule_verified/verified）
 - ← Walden Yan · 任职 / 隶属（rule_verified/verified）
-- ← Thinking Machines Lab · 供应 / 服务（rule_verified/verified）
+- ← [Thinking Machines Lab](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Thinking%20Machines%20Lab.md) · 供应 / 服务（rule_verified/verified）
 - → Ramp · 供应 / 服务（rule_verified/verified）
 - ← Fireworks AI · 供应 / 服务（rule_verified/verified）
 - ← [Palantir](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Palantir.md) · 合作 / 联合研发（rule_verified/verified）

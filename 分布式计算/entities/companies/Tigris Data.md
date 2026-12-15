@@ -5,8 +5,8 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Official Website & Engineering Blog（Tigris Data）：[机构／作者主页](https://www.tigrisdata.com/) · 登记对象 `digest-publisher-91f87b653ae63af53c94bd3b`
-  - github（tigrisdata）：[账号主页](https://github.com/tigrisdata) · 登记对象 `digest-publisher-6b7f2ecab53b07eb433e4640`
+  - GitHub（tigrisdata）：[账号主页](https://github.com/tigrisdata) · 登记对象 `digest-publisher-6b7f2ecab53b07eb433e4640`
+  - official\_site（Tigris Data）：[机构／作者主页](https://www.tigrisdata.com/) · 登记对象 `digest-publisher-91f87b653ae63af53c94bd3b`
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案
@@ -65,6 +65,19 @@
 - The Most Expensive ClickHouse Query Is the Restore（Tigris Data）· [原站](https://www.tigrisdata.com/blog/clickhouse-zero-egress/) · [本地原件](../../../../raw/b8ad54030dd808534d483da45905a16833674dfaf76391e4625512ed607b7e8e) · 版本 `digest-material-b8ad54030dd808534d483da45905a16833674dfaf76391e4625512ed607b7e8e@1`
   > anything. A full restore of a 500 TB backup costs about \$45,000 at list price. — 原文提取
 
+### [Presigned URLs are technically a security vuln（Tigris 对象存储：预签名 URL 的无状态时钟鉴权与能力令牌边界）](../../blogs/Presigned%20URLs%20are%20technically%20a%20security%20vuln%EF%BC%88Tigris%20%E5%AF%B9%E8%B1%A1%E5%AD%98%E5%82%A8%EF%BC%9A%E9%A2%84%E7%AD%BE%E5%90%8D%20URL%20%E7%9A%84%E6%97%A0%E7%8A%B6%E6%80%81%E6%97%B6%E9%92%9F%E9%89%B4%E6%9D%83%E4%B8%8E%E8%83%BD%E5%8A%9B%E4%BB%A4%E7%89%8C%E8%BE%B9%E7%95%8C%EF%BC%89.md)
+
+2026-07-14 · 来源：Tigris Data Engineering Blog (Xe Iaso) · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/Presigned%20URLs%20are%20technically%20a%20security%20vuln%EF%BC%88Tigris%20%E5%AF%B9%E8%B1%A1%E5%AD%98%E5%82%A8%EF%BC%9A%E9%A2%84%E7%AD%BE%E5%90%8D%20URL%20%E7%9A%84%E6%97%A0%E7%8A%B6%E6%80%81%E6%97%B6%E9%92%9F%E9%89%B4%E6%9D%83%E4%B8%8E%E8%83%BD%E5%8A%9B%E4%BB%A4%E7%89%8C%E8%BE%B9%E7%95%8C%EF%BC%89.md) · [微信原件](../../../../raw/5689cc683ae7e8c1402bf00e1ab9a5ca6627d252cb62f898455e87adff4dc9cd) · 固定版本 `digest-material-5689cc683ae7e8c1402bf00e1ab9a5ca6627d252cb62f898455e87adff4dc9cd@1`
+
+> 【信源巡检核心摘要】 A presigned URL is a replay attack you did on purpose.
+
+关联一手材料：
+
+- Presigned URLs are technically a security vuln（Tigris Data）· [原站](https://www.tigrisdata.com/blog/presigned-urls-security-vuln/) · [本地原件](../../../../raw/6bab2bd15b8f65b6f28cf25c8e222810ec94b1daa2ad135683c6b2b0df35683f) · 版本 `digest-material-6bab2bd15b8f65b6f28cf25c8e222810ec94b1daa2ad135683c6b2b0df35683f@1`
+  > A presigned URL is a replay attack you did on purpose. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -78,3 +91,4 @@
 - [《You can run git on object storage if you re-make packfiles（重构 Packfile 格式实现对象存储原生运行 Git）》](../../blogs/You%20can%20run%20git%20on%20object%20storage%20if%20you%20re-make%20packfiles%EF%BC%88%E9%87%8D%E6%9E%84%20Packfile%20%E6%A0%BC%E5%BC%8F%E5%AE%9E%E7%8E%B0%E5%AF%B9%E8%B1%A1%E5%AD%98%E5%82%A8%E5%8E%9F%E7%94%9F%E8%BF%90%E8%A1%8C%20Git%EF%BC%89.md)：已穿透核实上游一手原文（Tigris Data 官方工程博客，作者 Xe Iaso，发布于 2026-09-15，开源仓库 github.com/tigrisdata/objgit），并交叉核实后续于 2026-11-05 宣布、2026-11-17 完成的 Dropbox 以 3.5 亿美元全现金收购 Tigris Data 构建 DBX Agent Cloud 之背景。原件分诊摘要中提及的 METR 与 Marc 属入库图谱宽泛关联噪声，本文实际核心主体为 Tigris Data（现归属 Dropbox）、作者 Xe Iaso 与开源项目 objgit。
 - [《Conflict resolution is “fun”（跨区域分布式对象存储写冲突解决机制解析）》](../../blogs/Conflict%20resolution%20is%20%E2%80%9Cfun%E2%80%9D%EF%BC%88%E8%B7%A8%E5%8C%BA%E5%9F%9F%E5%88%86%E5%B8%83%E5%BC%8F%E5%AF%B9%E8%B1%A1%E5%AD%98%E5%82%A8%E5%86%99%E5%86%B2%E7%AA%81%E8%A7%A3%E5%86%B3%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90%EF%BC%89.md)：已核实一手工程博客原文（Tigris Data，作者 Xe Iaso，刊发于 2026-09-01，13 分钟阅读）及后续并购动态（2026-11-05 宣布、2026-11-17 完成由 Dropbox 以约 3.5 亿美元全现金收购），梳理单区域、多区域、双区域与全局桶的冲突仲裁与时钟同步边界。
 - [《The Most Expensive ClickHouse Query Is the Restore（最昂贵的 ClickHouse 查询是数据恢复）》](../../blogs/The%20Most%20Expensive%20ClickHouse%20Query%20Is%20the%20Restore%EF%BC%88%E6%9C%80%E6%98%82%E8%B4%B5%E7%9A%84%20ClickHouse%20%E6%9F%A5%E8%AF%A2%E6%98%AF%E6%95%B0%E6%8D%AE%E6%81%A2%E5%A4%8D%EF%BC%89.md)：已穿透并核实 Tigris Data 官方工程博客原文（2026-07-16，作者 David Myriel）。核查发现两项关键背景与边界：1）文章实际发布主体为对象存储公司 Tigris Data（后续于 2026-11-05 获 Dropbox 以 \$350M 现金收购并整合入 DBX Agent Cloud），原文未提及 Meta 或 Microag；2）原文明确限定该方案适用于单机冷数据分层与全量/增量备份恢复，不可替代 ClickHouse Cloud 专有的 SharedMergeTree 共享元数据多副本引擎。
+- [《Presigned URLs are technically a security vuln（Tigris 对象存储：预签名 URL 的无状态时钟鉴权与能力令牌边界）》](../../blogs/Presigned%20URLs%20are%20technically%20a%20security%20vuln%EF%BC%88Tigris%20%E5%AF%B9%E8%B1%A1%E5%AD%98%E5%82%A8%EF%BC%9A%E9%A2%84%E7%AD%BE%E5%90%8D%20URL%20%E7%9A%84%E6%97%A0%E7%8A%B6%E6%80%81%E6%97%B6%E9%92%9F%E9%89%B4%E6%9D%83%E4%B8%8E%E8%83%BD%E5%8A%9B%E4%BB%A4%E7%89%8C%E8%BE%B9%E7%95%8C%EF%BC%89.md)：已完整抓取 Tigris Data 官方工程博客原文（9,204 字符，作者 Xe Iaso，2026-07-14），按 Catalyst V3 极限压缩契约（600–1,400 字）提炼分布式 Nonce 同步开销、SigV4 参数构造与单链不可吊销边界，并锚定库内 Dropbox 并购图谱。

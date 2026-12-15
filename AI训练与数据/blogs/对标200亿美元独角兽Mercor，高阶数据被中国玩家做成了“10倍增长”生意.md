@@ -32,6 +32,15 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 
 > 口径与利益披露：本导读以沐晨科技官网、Muchen Data 公开 API 与企业合作门户等一手产品/工商记录为优先事实底座；媒体报道中关于内部系统机制及“10 倍增长”开票额口径标注为量子位（QbitAI）授权报道来源，尚未经独立财务审计或开源代码核验。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_8e3c6465_fig1.webp)
+![触发稿配图](assets/auto_web_8e3c6465_fig2.webp)
+![触发稿配图](assets/auto_web_8e3c6465_fig3.webp)
+![触发稿配图](assets/auto_web_8e3c6465_fig4.webp)
+![触发稿配图](assets/auto_web_8e3c6465_fig5.webp)
+![触发稿配图](assets/auto_web_8e3c6465_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 机制与关键数据
 
 1. 题目定义层（Muchen Data 与 Harbor 规格双轨隔离）

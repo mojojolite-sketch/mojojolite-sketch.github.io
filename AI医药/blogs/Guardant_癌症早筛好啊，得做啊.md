@@ -38,6 +38,20 @@ origin_domain: "sec"
 
 > 口径与利益披露：SEC Form 10-Q 与财报电话会属于上市公司法定披露及管理层投资者关系口径，前瞻指引（如 2027 年筛查分部现金流转正与 2028 年全公司 FCF 转正、2028Q4 单检成本降至 \$200）依赖销量爬坡与医保覆盖假设；ECLIPSE 与 BLUE-C 试验分别由对应产品方资助开展。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_78ffa4c9_fig1.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig2.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig3.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig4.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig5.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig6.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig7.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig8.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig9.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig10.webp)
+![触发稿配图](assets/auto_web_78ffa4c9_fig11.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 2026Q3 与前九个月（9M2026）财务拆解与自由现金流路径

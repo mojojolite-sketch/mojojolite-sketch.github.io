@@ -2,7 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
-| 2026-12-15 | AI应用与开发工具 · 具身智能 · AI产业与商业 · 分布式计算（56 篇一手研究更新：The a16z Show (a16z Podcast)、arXiv:2505.07813 · DexWild、MarketBeat、Foxglove、Sources (Alex Heath)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-15.html) · [Markdown](2026-12-15.md) |
+| 2026-12-15 | AI应用与开发工具 · 具身智能 · AI产业与商业 · 分布式计算（55 篇一手研究更新：The a16z Show (a16z Podcast)、arXiv:2505.07813 · DexWild、MarketBeat、Foxglove、Sources (Alex Heath)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-15.html) · [Markdown](2026-12-15.md) |
 | 2026-12-14 | AI医药 · 分布式计算 · AI产业与商业 · AI训练与数据 · AI应用与开发工具 · 具身智能 · 宏观与金融（2 篇主动收录 · 16 篇信源推荐：Kaon · a16z · UCSF Chang Lab · NEJM / Nature / Science、Siemens Energy FY2026 年报 · WNT Energy Research (Tony Hwong)、SEC EDGAR (Tempus AI, Inc.)、DeepSeek（深度求索）、Scale AI Labs） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-14.html) · [Markdown](2026-12-14.md) |
 | 2026-12-12 | 具身智能 · AI应用与开发工具 · AI训练与数据 · 宏观与金融 · AI产业与商业（3 篇主动收录 · 9 篇信源推荐：UC Berkeley Specialist (Qiayuan Liao & Yufeng Chi) · KIWI (Lingfeng Sun)、Hercules · BigGo Finance、Google DeepMind、CMU · arXiv:2607.18695、近畿産業信用組合） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-12.html) · [Markdown](2026-12-12.md) |
 | 2026-12-11 | AI医药 · AI应用与开发工具 · 具身智能 · 宏观与金融 · Longevity · AI训练与数据 · AI产业与商业 · 分布式计算（1 篇主动收录 · 9 篇信源推荐：Valkai、Andreessen Horowitz (a16z)、Bending Spoons Investor Relations、AJCN (Carter et al.) · Nick Norwitz (N=1)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-11.html) · [Markdown](2026-12-11.md) |

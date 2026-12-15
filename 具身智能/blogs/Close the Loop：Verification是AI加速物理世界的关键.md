@@ -34,6 +34,25 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 
 > 口径与利益披露：演讲代表 Project Prometheus 核心技术成员的工程研判，其核心主张（强调分散在制造现场的专有工况数据与产线验证器的稀缺性）与该公司嵌入物理经济制造流程的业务方向高度一致；该大会演讲本身未披露外部商业赞助，客户现场定量收益因隐身阶段保密而未公开。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_7a3afa8d_fig1.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig2.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig3.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig4.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig5.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig6.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig7.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig8.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig9.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig10.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig11.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig12.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig13.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig14.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig15.webp)
+![触发稿配图](assets/auto_web_7a3afa8d_fig16.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 - ==Amdahl 定律与物理商业化双障碍==：即使数据中心内的数字端 AGI（Bits）与具备灵巧操作能力的通用具身机器人（Atoms）同时成功，物理世界的经济产出与技术商业化也无法按比例同步提速。按演讲将 Amdahl 定律应用于「设计—工程—原型试制—量产前测试与认证—产能爬坡—规模化」链条的测算，当未加速的串行环节占总时长 50% 时，整体加速上限仅为 2 倍；按演讲原述口径，实现 10 倍或 100 倍整体加速需要被加速占比 p 分别趋近 99% 与 99.9%。阻碍 p 趋近 100% 的两项根因在于：（1）物理测试周期不可压缩且实验可复现性偏低（1.5 年以上电池循环测试、10 年以上 Phase III 临床试验、Amgen 约 11% 临床前研究复现率）；（2）工业专有隐性知识碎片化沉淀在各家企业内部，缺乏类似软件行业 GitHub 的集中式代码与测试底座。

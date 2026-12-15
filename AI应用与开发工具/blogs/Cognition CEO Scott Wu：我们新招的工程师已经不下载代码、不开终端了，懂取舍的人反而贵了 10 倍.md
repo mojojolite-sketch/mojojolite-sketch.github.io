@@ -35,6 +35,12 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 > 口径与利益披露：Scott Wu 在投资人播客访谈期间同步上线 SWE-2.1 与 Devin Security（并宣布投入数亿美元规模的 Devin Credits 提供免费前沿安全扫描与新客户修复额度），其增长陈述、客户回报估算与对标 Snowflake「三年跨过十亿美元」的高管招募叙事均服务于企业获客、人才吸引与算力融资诉求，相关经营倍数未经独立第三方审计。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_ecfd1679_fig1.webp)
+![触发稿配图](assets/auto_web_ecfd1679_fig2.webp)
+![触发稿配图](assets/auto_web_ecfd1679_fig3.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 无终端开发流、90% 自动会话与工程师「10 倍取舍溢价」

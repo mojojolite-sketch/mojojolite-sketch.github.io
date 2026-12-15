@@ -41,6 +41,14 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 > 口径与利益披露：核心演讲发生于算力供应商 Modal Labs 主办的商业技术峰会（Runtime 2026），演讲者 Kathleen Brandes 属 Generalist AI 在职工程师，内容天然突出自研数据飞轮扩展效率与 Modal On-Demand GPUs / Volumes 在当日微调闭环中的协同表现；伴随播客专访亦为创始团队公开路演与融资传播语境（如涉及 \$400M 融资讨论），工程瓶颈描述具备一线实操参考价值，但跨代成功率跃升指标需待独立标准化基准复核。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_9c16ea28_fig1.webp)
+![触发稿配图](assets/auto_web_9c16ea28_fig2.webp)
+![触发稿配图](assets/auto_web_9c16ea28_fig3.webp)
+![触发稿配图](assets/auto_web_9c16ea28_fig4.webp)
+![触发稿配图](assets/auto_web_9c16ea28_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 一手演讲定位与伴随原声播客清单

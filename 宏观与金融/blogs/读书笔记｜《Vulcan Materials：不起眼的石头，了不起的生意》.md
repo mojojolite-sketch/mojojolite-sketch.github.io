@@ -34,6 +34,12 @@ origin_domain: "podcast"
 
 > 口径与利益披露：Colossus《Business Breakdowns》第 151 期节目页标注由私募联合投资平台 10 East 赞助，嘉宾 Rob Hansen 为公开市场买方机构 Vontobel Asset Management 分析师；公司经营、储量、单位经济性与法律仲裁数据均以经审计/审阅的 SEC 法定申报文件（Form 10-K 与 Form 10-Q）为唯一实证口径。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_d41cf256_fig1.webp)
+![触发稿配图](assets/auto_web_d41cf256_fig2.webp)
+![触发稿配图](assets/auto_web_d41cf256_fig3.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 #### 1. 行业物理约束、开采许可壁垒与需求底座

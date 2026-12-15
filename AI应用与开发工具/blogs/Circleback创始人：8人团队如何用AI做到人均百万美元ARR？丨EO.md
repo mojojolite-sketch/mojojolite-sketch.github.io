@@ -34,6 +34,10 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 > 口径与利益披露：本导读主线严格基于 Circleback 官方博客、工程技术文档、公开定价页及 Y Combinator 官方档案。上述一手信源均出自公司自身或投资方披露通道，带有商业推广与产品招募属性；涉及团队人数（8 人）、种子轮金额（\$2.5M）与工程架构参数均有一手原文互证，未归档视频中的经营与代码占比数字在未获审计依据前仅作待核验口径处理。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · 创始人手绘传播路径：纪要先在一家公司内部被分享，再通过跨公司会议带到下一家公司。](assets/auto_web_0bdbf4eb_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、机制与关键数据
 
 1. 桌面端免 Bot 录音引擎重构与跨端状态桥接
