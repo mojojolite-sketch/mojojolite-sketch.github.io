@@ -33,6 +33,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 定义：物理 AI 数据供应链需通过人工采集、DAgger 纠偏与仿真闭环创造训练语料，并沿 System 2 大脑加 System 1 技能架构向产线交付演进。
 - 背景与归属：Slow Ventures 合伙人 Yoni Rechtman 撰写（含风投利益披露），基于 50 位一线访谈。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图 · 今天机器人拥有的训练数据规模仍远不及 2020 年的 GPT-3，与主流大模型相差约 8000 倍，来源：Yoni Rechtman / Science Robotics](assets/auto_web_e9d96eee_fig1.webp)
+![触发稿配图 · 大模型数据与机器人数据供应链核心差异对比](assets/auto_web_e9d96eee_fig2.webp)
+![触发稿配图 · 机器人“双层大脑”架构：通用大模型负责慢思考规划，小模型负责快反应技能执行，来源：Yoni Rechtman](assets/auto_web_e9d96eee_fig3.webp)
+![触发稿配图 · 机器人数据公司的终局演化路径：从卖数据过渡到部署公司（Deployco）](assets/auto_web_e9d96eee_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 供应链起点：无现成互联网与重运营履约
 
 大语言模型起步阶段以近零成本抓取公开网页、书籍与代码，ChatGPT 上线后又依靠数亿用户回传交互日志，直至公开语料耗尽才向企业采购现成数据库导出文件。机器人领域缺少可打包分发的 CSV 历史语料与大规模在岗机群，实验室在预训练阶段即需付费定制生产数据。

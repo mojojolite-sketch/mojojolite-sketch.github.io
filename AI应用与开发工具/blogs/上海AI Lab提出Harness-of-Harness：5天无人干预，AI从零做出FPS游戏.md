@@ -34,6 +34,13 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 - 实证与边界：在 GameCraft-Bench（分层抽样 45 任务）、FrontierSWE（15 任务：4 Implementation、9 Performance、2 Research）与 ProgramBench 三项基准上，HoH@3 相对各自裸 Harness（Vanilla）取得平均 52.25% 的相对提升，单项最高提升 82.86%（Pi + MiniMax-M3 在 FrontierSWE Dominance 上由 35% 升至 64%）；FrontierSWE 10 轮扩展中，Codex + GPT-5.5（high）的 Dominance 从第 3 轮 39.33% 升至第 10 轮 72.67%（第 9 轮峰值 76.00%，Vanilla 基线 27.33%）；受控预算下，HoH@2（5.67M tokens，64.84 分）优于 3 轮 Vanilla Continuation（6.33M tokens，58.24 分）。实证边界方面，基准实验限于 3–10 轮中等周期，论文未对文件系统渐进披露与专用记忆模块做定量对照消融；5 天 70 轮构建 FPS 游戏 Fusepoint 的多日实测以静态冻结的 PRD 为前提，运行期间人工需介入恢复网络与 API 额度中断，截断至第 70 轮时仍有 16 个遗留 issue 未关闭。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_4b5ed331_fig1.webp)
+![触发稿配图](assets/auto_web_4b5ed331_fig2.webp)
+![触发稿配图](assets/auto_web_4b5ed331_fig3.webp)
+![触发稿配图](assets/auto_web_4b5ed331_fig4.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 架构机制与五条工程原则
 针对长程开发中的需求遗忘、功能回归、开发停滞与提前宣告完成四类失效，HoH 固定模型与底层 Harness，以确定性 Runtime 在共享工作区上顺序调度三角色并严格隔离权限：
 - Project Planner（只读）：读取固定 PRD、上一轮执行证据与工件上下文，输出本轮开发文档，明确待修回归、小增量目标及可观测验收条件。

@@ -33,6 +33,18 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 - 定义：本文针对宇树科技 G1 双足机器人推杆并联踝关节在 MuJoCo 仿真中的失真问题，给出从硬件限位拟合、闭环传动建模到数值稳定初始化的完整工程方案。
 - 背景与归属：场景与利益：开源仿真工具生态推广（作者 Kevin Zakka 与 Qiayuan Liao 为 mjlab 核心开发者，于 2026 年 11 月 16 日联合发布技术博客并开源 Apache 2.0 协议模型代码，意在完善 G1 在 MuJoCo/mjlab 下的高保真验证闭环，与宇树官方无商业利益披露）。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_1982393b_fig1.webp)
+![触发稿配图](assets/auto_web_1982393b_fig2.webp)
+![触发稿配图](assets/auto_web_1982393b_fig3.webp)
+![触发稿配图](assets/auto_web_1982393b_fig4.webp)
+![触发稿配图](assets/auto_web_1982393b_fig5.webp)
+![触发稿配图](assets/auto_web_1982393b_fig6.webp)
+![触发稿配图](assets/auto_web_1982393b_fig7.webp)
+![触发稿配图](assets/auto_web_1982393b_fig8.webp)
+![触发稿配图](assets/auto_web_1982393b_fig9.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 硬件实测与机械限位编码
 
 传统串联模型将踝关节简化为独立驱动的 Pitch 与 Roll 铰链（Hinge Joint），在 Pitch–Roll 平面形成矩形可达域，并忽略小腿（Shank）双电机经曲柄（Crank）与推杆（Push Rod）构成的并联传动机构。作者实测 G1 硬件发现，中立 Pitch 附近足部 Roll 可达 16°–18°（略超串联模型 ±15° 上限），但在极限 Pitch 姿态下可用 Roll 急剧收窄，导致矩形四角被物理限位裁切；若沿用矩形限位做 LAFAN1 动作重定向，1.5 % 的承重足部姿态会超出真实边界 1° 以上（最大拟合偏差约 2°）。

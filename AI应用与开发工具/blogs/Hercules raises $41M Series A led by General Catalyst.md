@@ -34,6 +34,11 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 - ==定义==：==Hercules是Zeus AI Labs推出的企业软件AI构建与托管平台==，用自然语言生成并运行含认证、数据库、支付与自动审计的业务系统。
 - 背景与归属：据Hercules官方公告（Brendan Falk，2026-12-09）及财经报道；融资方披露ARR未获独立审计（利益披露）。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_e5a1e62a_fig1.webp)
+![触发稿配图](assets/auto_web_e5a1e62a_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 一、融资结构、创始脉络与市场定位
 
 - 融资与治理结构：2026年12月9日，美国旧金山AI企业软件平台Hercules（注册实体Zeus AI Labs, Inc.）宣布完成4,100万美元A轮融资，由General Catalyst领投，Andreessen Horowitz（a16z）、Square Peg、Skip Capital、Athletic Ventures及来自OpenAI、Anthropic、SpaceX与Google的天使投资人参与跟投。此前a16z已于2025年向公司投入500万美元未公开种子轮，累计融资达4,600万美元；本轮后前SAP与Dropbox首席技术官（CTO）、现任General Catalyst董事总经理Quentin Clark加入Hercules董事会。

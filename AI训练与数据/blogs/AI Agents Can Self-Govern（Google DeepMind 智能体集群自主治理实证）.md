@@ -33,6 +33,12 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 - ==定义==：==Google DeepMind 将 Ostrom 治理嵌入百智体 Lean 4 集群，用 5 项 MCP 工具测出 213 场自治阈值==。
 - 背景与归属：Google DeepMind（Davide Paglieri 等 9 人，2026-12-04）；利益披露：仅测自研 Gemini 4，服务安全控制路线。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_4d255e36_fig1.webp)
+![触发稿配图](assets/auto_web_4d255e36_fig2.webp)
+![触发稿配图](assets/auto_web_4d255e36_fig3.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 一、实验范式：公共池塘资源化与五项 MCP 治理工具
 
 ### 研究脉络与 100 智能体公共资源建模

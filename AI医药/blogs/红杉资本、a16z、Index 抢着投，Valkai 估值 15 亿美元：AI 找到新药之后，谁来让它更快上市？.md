@@ -30,6 +30,11 @@ origin_domain: "official_blog"
 - 背景与归属：综合上游一手材料撰写，涵盖 Valkai 官方公告《Introducing Valkai》（联合创始人 Vignesh Rajendran 与 Steven Takeshita 于 2026 年 12 月 7 日发布）及官网架构与安全文档、Andreessen Horowitz（a16z Growth 合伙人 Sarah Wang、Caroline Goggins 与 Stephenie Zhang 于 2026 年 12 月 9 日发布《Investing in Valkai》）、Index Ventures（Sofia Dolfe 与 Shardul Shah 于 2026 年 12 月 9 日发布《Investing in Valkai: Agent Systems for Life Sciences》）、Sequoia Capital（Alfred Lin 与 David Cahn 发布《Partnering with Valkai: Closing the Gap Between Discovery and Patients》）、AbbVie 官方合作公告（2026 年 9 月 29 日）、Y Combinator W25 档案以及 Forbes 专访报道。场景与利益披露：Valkai 为商业软件提供方，Sequoia Capital、Index Ventures 与 a16z 均为其领投股东且三方合伙人（Alfred Lin、Shardul Shah、Sarah Wang）均担任董事会成员，AbbVie 为其公开披露的商业合作伙伴，各方披露的效率加速与潜在收益测算服务于融资官宣与行业定位阐述。
 - 实证与边界：截至 2026 年 12 月，成立约 20 个月的 Valkai 累计融资超过 2.5 亿美元，多家媒体引述知情人士报道其最新估值达到 15 亿美元；商业化方面已与 AbbVie、Bausch + Lomb、Zimmer Biomet 及全球前十大药企中的 5 家建立合作，覆盖超 20 个企业部门与 2 万余名（数万名）专业用户，自述可将临床试验后数千名患者数据的整理分析从 4 至 8 个月缩短至 1 个月以内（目标 1 至 2 周），并将部分药企临床前至临床交接分析从数周缩至 2 至 3 天。实证边界在于，公司尚未披露 ARR、单客户合同金额与留存率，上述时间压缩数据均源自公司及投资方自述案例，缺少独立第三方临床运营审计；同时 CEO Vignesh Rajendran 明确表示，受限于真实患者入组与临床疗效安全验证刚性，AI 尚无法直接将 10 年的新药研发周期压缩至 6 年。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_a715d227_fig1.webp)
+![触发稿配图](assets/auto_web_a715d227_fig2.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 一、产业痛点：候选药物丰裕时代的临床与监管下游瓶颈
 一款新药从实验室走向患者平均耗时 10 年以上、投入逾 10 亿美元，其中大量时间消耗在临床试验组织、跨中心数据清洗、异常核对、安全性叙事撰写与监管申报流程。a16z 在投资分析中指出，2026 年分子结构预测与生成式发现模型已将行业推入“候选药物丰裕时代（era of drug candidate abundance）”，早期发现端产出加速反而把更大的工作量推向下游临床开发与法规团队。
 

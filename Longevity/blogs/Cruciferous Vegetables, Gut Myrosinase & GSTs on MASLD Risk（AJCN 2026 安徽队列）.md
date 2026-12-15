@@ -31,6 +31,14 @@ origin_domain: "other"
 - ==定义==：基于安徽 ALDS 队列（n = 1,451）的前瞻性多组学研究，因 Elsevier 全文受订阅墙阻断，部分分项量纲待补原文表格。
 - 背景与归属：安徽医科大学杨万水团队联合上海交大仁济医院等发表于 AJCN；获国自然等公共基金资助，作者声明无利益冲突（利益披露明确）。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_14e747b7_fig1.webp)
+![触发稿配图](assets/auto_web_14e747b7_fig2.webp)
+![触发稿配图](assets/auto_web_14e747b7_fig3.webp)
+![触发稿配图](assets/auto_web_14e747b7_fig4.webp)
+![触发稿配图](assets/auto_web_14e747b7_fig5.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 研究队列与多组学验证设计
 
 安徽医科大学公共卫生学院、第二附属医院营养科及人口健康跨生命周期教育部重点实验室（孙自锁、杨万水、张庄等）联合上海交通大学医学院附属仁济医院上海市肿瘤研究所（项永兵等）、澳门大学、耶鲁大学及哈佛大学公共卫生学院团队，于 2026 年 11 月 24 日获接收、11 月 27 日在线发表于 The American Journal of Clinical Nutrition（DOI 10.1016/j.ajcnut.2026.101661，PMID 43103468）。

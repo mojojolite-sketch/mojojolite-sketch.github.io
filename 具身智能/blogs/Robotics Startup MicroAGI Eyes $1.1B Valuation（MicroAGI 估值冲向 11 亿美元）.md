@@ -32,6 +32,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 - ==定义==：德国具身智能公司，用Shift采集第一视角人工作业视频变现，并用Atlas面向工厂微调、仿真及租赁第三方机器人。
 - 背景与归属：MicroAGI、Telekom/T-Systems公告及Semafor、Dealroom报道（BI与TNW受阻），含利益披露。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_70b0e860_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 融资节奏与F1背景团队的工程定位
 
 当地时间2026年12月9日，据Dealroom汇总及Business Insider披露（BI全文受付费墙限制待补原件），慕尼黑机器人部署与数据初创公司MicroAGI正洽谈新一轮融资，拟筹集超过1亿美元，投前估值超过11亿美元，但本轮尚未交割、条款仍存变数，MicroAGI未对置评请求作出回应。本轮融资紧邻其2027年第一季度向欧洲制造业客户启动首批全自主商业部署的时间窗口。

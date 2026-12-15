@@ -27,6 +27,11 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5) · 固定材料版本 `digest-material-8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5@1` · [一手原站](https://github.com/google-research/harness2) · [触发线索（冰河技术）](https://mp.weixin.qq.com/s/HCt_zSiOiLYSv-yEjrz70A)
 
+
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_8339b1f6_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 观点
 
 - ==观点==：==锁死模型权重时，以行为对比和经验库进化执行壳==可稳定提分，但主表收益依赖强模型担任外置编辑器。

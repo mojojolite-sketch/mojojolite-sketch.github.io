@@ -35,7 +35,7 @@
 | 2026-11-28 | 3.5x May Be Today's 4x | Tesla & SpaceX SEC Form 10-Q / 424B4 / DEF 14A（基于 @TeslaBoomerMama 推文穿透核查） | 4 | 有来源缺口 | [查看导读](3.5x%20May%20Be%20Today%27s%204x.md) |
 | 2026-11-27 | Replay: From Swipe to Scale: How Tinder Became #1 … | The a16z Show (a16z Podcast) | 2 | 有来源缺口 | [查看导读](Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md) |
 | 2026-11-27 | How Google's CEO uses AI | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](How%20Google%27s%20CEO%20uses%20AI.md) |
-| 2026-11-26 | 生产力越发达越穷困？今何在：问题不在科技，是地主和工人 | 今何在（新浪微博 / 新浪网收录） | 0 | 待补一手材料 | [查看导读](%E5%B8%8C%E6%9C%9B%E5%A4%A7%E5%AE%B6%E9%83%BD%E7%9C%8B%E7%9C%8B%E7%8C%B4%E5%AD%90%E5%AF%B9AI%E8%BF%99%E6%AE%B5%E5%8F%91%E8%A8%80.md) |
+| 2026-11-26 | 生产力越发达越穷困？今何在：问题不在科技，是地主和工人 | 今何在（微博公共评论线索 · 原图待补） | 0 | 有来源缺口 | [查看导读](%E5%B8%8C%E6%9C%9B%E5%A4%A7%E5%AE%B6%E9%83%BD%E7%9C%8B%E7%9C%8B%E7%8C%B4%E5%AD%90%E5%AF%B9AI%E8%BF%99%E6%AE%B5%E5%8F%91%E8%A8%80.md) |
 | 2026-11-25 | TIME magazine owner Marc Benioff says more AI agen… | Sources (Alex Heath) | 2 | 有来源缺口 | [查看导读](TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md) |
 | 2026-11-25 | OpenAI begins testing Private Inference for busine… | OpenAI (Sam Altman · Private Intelligence 官方文档) | 3 | 有来源缺口 | [查看导读](OpenAI%20begins%20testing%20Private%20Inference%20for%20business%20customers.md) |
 | 2026-11-25 | LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会 | XVC（XVC和朋友们） | 1 | 有来源缺口 | [查看导读](LLM%E4%BC%9A%E5%90%9E%E5%99%AC%E4%B8%80%E5%88%87%E5%90%97%EF%BC%9A%E8%B0%88%E8%B0%88%E6%88%91%E8%AE%A4%E4%B8%BA%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84AI%E6%8A%95%E8%B5%84%E6%9C%BA%E4%BC%9A.md) |

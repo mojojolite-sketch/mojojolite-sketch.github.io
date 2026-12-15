@@ -32,6 +32,12 @@ origin_domain: "journal"
 - ==定义==：Kaon 为 Eddie Chang 与 Peng Cong 创立的==全植入无线脑机接口公司==（融资 \$265M），电极贴附皮层表面，通道未披露。
 - 背景与归属：据 Kaon、a16z 与 UCSF 论文；利益披露：a16z 与 UC Investments 联合领投，Chang 为 UCSF 神经外科主任。
 
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_4eca98e4_fig1.webp)
+![触发稿配图](assets/auto_web_4eca98e4_fig2.webp)
+![触发稿配图](assets/auto_web_4eca98e4_fig3.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 融资结构、创始班底与双阶段神经模型路线
 
 - 融资与资本背书：2026-12-09 Kaon 正式结束隐身模式，披露累计融资 \$265M，由 Andreessen Horowitz（a16z）与 UC Investments（首席投资官 Jagdeep Singh Bachher 代表出面背书）联合领投，Cerberus、Radical Ventures、Blue Owl Healthcare Opportunities 及英特尔 CEO 陈立武（Lip-Bu Tan）等参投。该轮最早由前 a16z 合伙人 Vijay Pande 牵线推进，Bio + Health 团队 Jorge Conde、Zak Doric 与 Becky Pferdehirt 主导完成投资（a16z 2026-12-09 公告）。
