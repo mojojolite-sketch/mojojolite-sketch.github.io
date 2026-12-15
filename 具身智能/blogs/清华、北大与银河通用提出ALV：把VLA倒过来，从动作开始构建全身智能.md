@@ -1,5 +1,5 @@
 ---
-title: "清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能"
+title: "ALV（Action-Language-Vision）：清华、北大与银河通用倒置 VLA 范式的三阶段人形全身智能框架"
 type: blog_digest
 sector: "具身智能"
 source: "Tsinghua University · Peking University · Galbot (arXiv:2611.37854)"
@@ -9,6 +9,7 @@ material_version: "digest-material-e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d
 origin_url: "https://arxiv.org/abs/2611.37854v1"
 trigger_source: "SourceMind"
 trigger_url: "https://mp.weixin.qq.com/s/kuPzuoctuGFo19P4i87lRg"
+trigger_title: "清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
@@ -20,19 +21,17 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ---
 
 <a id="digest-e265cf8aa968a2a1"></a>
-# 清华、北大与银河通用提出ALV：把VLA倒过来，从动作开始构建全身智能
+# ALV（Action-Language-Vision）：清华、北大与银河通用倒置 VLA 范式的三阶段人形全身智能框架
 
 2026-12-01 · Tsinghua University · Peking University · Galbot (arXiv:2611.37854) · 有来源缺口
 
 [本地原件归档](../../../raw/e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8) · 固定材料版本 `digest-material-e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8@1` · [一手原站](https://arxiv.org/abs/2611.37854v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/kuPzuoctuGFo19P4i87lRg)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==ALV 是什么（定义）==：ALV（Action-Language-Vision）是一套面向人形机器人的自底向上全身智能框架，将传统从视觉到动作的策略训练顺序倒置为动作（Action）→ 语言（Language）→ 视觉（Vision），先基于物理跟踪器验证可执行的轨迹构建四流残差量化动作词表，再训练支持流式重规划的语言条件流匹配扩散策略，最后通过门控交叉注意力与少量遥操作数据迁移至视觉条件全身控制。
-- 背景与归属：论文 [arXiv:2611.37854](https://arxiv.org/html/2611.37854v1) 发布于 2026 年 11 月 27 日，由清华大学（Tsinghua University）、北京大学（Peking University）与银河通用（Galbot）联合发表，共 10 位作者（Zhuo Cao、Yingsheng Zhang、Zekun Qi、Xuchuan Chen、Zekai Li、Dairu Liu、Ruixi Yu、Luyang Niu、He Wang、Li Yi，其中 He Wang 与 Li Yi 为末位及通讯作者），配套公开了 [ALV 项目主页](https://galaxygeneralrobotics.github.io/alv/) 与 [GalaxyGeneralRobotics/ALV](https://github.com/GalaxyGeneralRobotics/ALV) 官方仓库。
-- 实证与边界：在 Action 阶段，ALV RVQ 在 638 bits / 80 ms 行码率下取得 2.53 × 10⁻³ rad 关节 MAE，在 Noitom 测试集编解码-跟踪闭环回环中执行 MPJPE 为 12.08 mm（因果解码器 ALV RVQ-L3 为 12.78 mm，基准真值直接跟踪为 12.01 mm）。在 Language 阶段，ALV 在 Noitom 测试集取得 FID 0.088 与 R@3 90.4%，在 100 N 随机推力下 5 倍时长开环最大跌倒率为 0.0%，跨越 Humanoid-GPT、SONIC 与 ScaleBFM 三种跟踪器 5 倍时长成功率维持在 98.4%–100.0%（1 倍时长为 99.1%–100 %）；经转换感知后训练的 ALV-L-S 在 SwitchBench 周期性/中断指令切换规则成功率分别为 40.0% / 48.8%（基础版 ALV-L 为 26.6% / 35.8%）。在 Vision 阶段，基于语言阶段运动先验初始化的策略在 HumanoidArena 七项任务总体成功率达 79.0%（随机初始化 62.4%），在 SIMPLE 九任务四难度共 360 个回合中完成 239/360（66.4%，随机初始化 165/360），并在 Unitree G1 真机四项家务单任务各 5 次测试中合计完成 15/20 次（同数据微调的 GR00T N1.7 动作头为 10/20 次）。实验与开放边界方面：其一，[GalaxyGeneralRobotics/ALV](https://github.com/GalaxyGeneralRobotics/ALV) 目前仅以 Apache 2.0 协议开源 Action 分词器与 Language 阶段（ALV-L / ALV-L-S）代码，Vision 阶段后训练管线（HumanoidArena、SIMPLE 与真机家务控制）未随本次发布公开，且自采 2,530 小时人体动捕数据与 11.1 小时物理 Unitree G1 遥操作数据未提供下载；其二，SwitchBench 的指令切换起始响应间隔（周期模式 1.22 s、中断模式 0.80 s）仅在仿真 Humanoid-GPT 时钟下测得，论文 Appendix C.5 明确注明物理 Unitree G1 真机上的切换起始延迟（onset latency）未在该基准中实测；其三，物理 Unitree G1 四项家务（Table S11）均为单任务独立微调且每项仅测试 5 次，未报告跨任务统一策略、未见物体泛化或多随机种子方差。
-
-> 口径与利益披露：该研究由清华大学、北京大学与商业具身智能企业银河通用（Galbot）联合完成，训练依赖自采 2,530 小时动捕数据与 11.1 小时 Unitree G1 遥操作数据；仿真基准 HumanoidArena 与 SIMPLE 的部分外部基线分数引自对应官方榜单或前人论文，真机测试仅在小样本单任务微调设定下与 GR00T N1.7 动作头做同数据对照。
+- 观点：ALV 将全身跟踪器物理可执行性前移为四流 RVQ 动作潜空间的构造约束，按 Action、Language、Vision 倒序预训练显著压低跌倒率并抬升少样本 VLA 迁移上限，但视觉后训练代码与数据尚未开源。
+- 定义：ALV（[arXiv:2611.37854](https://arxiv.org/html/2611.37854v1)）是面向人形机器人的自底向上全身智能框架，先学可执行动作词表，再学语言条件流式重规划策略，最后迁移至视觉条件全身控制。
+- 背景与归属：清华大学、北京大学与商业具身企业银河通用（Galbot）2026-11-27 联合发布（通讯作者 He Wang、Li Yi），开源了 Action 分词器与 Language 阶段代码（Apache 2.0）。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图 · 图 2：先学怎样动，再学做什么、在哪里行动；三类公开数据规模依次减少（团队估计）](assets/auto_web_e265cf8a_fig1.webp)
@@ -41,55 +40,32 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![触发稿配图 · 图 4：滚动计划保留已经确定要执行的动作，再随新指令更新后续运动](assets/auto_web_e265cf8a_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 三阶段倒置范式与四流可执行 RVQ 词表
 
-#### 1. 三阶段倒置范式与工程动机
+传统 VLA 与世界动作模型先继承视觉语言先验，再靠稀缺机器人示教同时学感知与双足全身平衡，微小重心误差易致跌倒。ALV 按数据可得性梯度（纯动作最多、动作-语言次之、带视觉遥操作最少）倒置训练流程：
 
-传统视觉-语言-动作（VLAs）与世界动作模型（WAMs）通常先继承视觉语言或视频预训练先验，再从稀缺的机器人示教中同步学习感知定位与全身运动控制。对于双足人形机器人，全身示教采集成本高，且微小平衡、足底接触或重心误差极易累积为跌倒。[arXiv:2611.37854](https://arxiv.org/html/2611.37854v1) 根据社区数据可得性梯度（纯动作最多、动作-语言配对次之、含第一视角视觉的遥操作最少），将学习次序倒置为三阶段：
+- Action 阶段（怎么动）：将 2,530 小时自采人体动捕数据重定向至 Unitree G1（50 Hz），在 MuJoCo 中由冻结全身跟踪器 Humanoid-GPT 执行，仅保留稳定达标的真实执行轨迹训练四流 RVQ 动作词表。
+- Language 阶段（做什么）：在 1,175 小时文本标注动作数据（自采加 OMG、MotionMillion 子集）上训练语言条件流匹配扩散策略，习得全身语义动作与在线切换。
+- Vision 阶段（去哪做）：迁移 Language 阶段主干，接入头部与腕部相机观测，在少量遥操作数据上微调视觉全身控制。
 
-- Action（怎么动）：用 2,530 小时自采人体动捕数据通过 GMR 重定向到 Unitree G1（50 Hz 重采样），在 MuJoCo 中由冻结的全身跟踪器 Humanoid-GPT 执行，仅保留稳定且跟踪误差满足阈值条件的真实执行轨迹（而非原始运动学参考），训练执行落地的运动词表。
-- Language（做什么）：在 1,175 小时带文本标注动作数据（自采数据与 OMG、MotionMillion 子集）上训练语言条件流匹配（FM）策略，学习无需视觉输入的广泛全身语义动作与在线指令切换能力。
-- Vision（去哪做）：迁移 Language 阶段的生成主干与文本细化器，接入头部与腕部图像观测及目标本体状态/动作投影层，在少量遥操作数据上做端到端视觉条件后训练。
+Action 词表将轨迹拆为根节点（64 维）、下肢（96 维）、上肢（128 维）与足底接触（16 维）四条码本流，拼为每 80 ms 一行的 304 维潜向量（65 离散码、638 bits）；为满足在线控制，团队将 7 行上下文解码器（560 ms 前瞻）蒸馏为 3 行因果解码器 ALV RVQ-L3（240 ms 前瞻）。在 TK-test（15.5 小时）上，ALV RVQ 关节 MAE 仅 2.53×10⁻³ rad、接触 F1 0.9993、死码率 0%，通过 46/47 项门禁（同码率 FSQ 死码率达 35%）。在仅给初始根锚点的编解码-跟踪闭环中，ALV RVQ 在 Noitom、LAFAN1-G1 与 OmniRetarget 上执行 MPJPE 分别为 12.08 / 71.55 / 37.38 mm，贴近真值直接跟踪（12.01 / 72.84 / 33.08 mm），明显优于延迟 1,000–2,133 ms 的 SONIC tokens 与 MotionBricks；直接预测原始 71 维状态的跃度则是 ALV 隐空间的 53–87 倍、足底滑移为 11–21 倍。
 
-#### 2. Action 阶段：四流 RVQ 词表与有界前瞻解码
+## 流式重规划、跨跟踪器鲁棒性与视觉迁移实测
 
-在编码层，编码器与残差向量量化器（RVQ）将通过跟踪器验证的轨迹映射为四个独立码本流——根节点（64 维）、下肢（96 维）、上肢（128 维）与足底接触（16 维），拼接形成每 80 ms 一行、总计 304 维的潜向量（65 个离散码，638 bits）。连续流匹配生成的潜变量通过码本投影算子映射后由共享时序解码器还原全身动作。为满足在线低延迟控制，作者将 7 行上下文感知解码器（560 ms 前瞻）蒸馏为 3 行有界前瞻的因果解码器 ALV RVQ-L3（240 ms 前瞻）。
+Language 阶段采用冻结 Qwen3-VL-2B-Instruct 前 16 层语言层配 32 层 DiT 流匹配动作头（32 步 Euler 积分）。在 Noitom test 达 FID 0.088、R@3 90.4%；在 100 N 水平随机推力下，5 倍时长开环与闭环最低成功率分别为 98.8% 与 98.6%，最大跌倒率 0.0%（基线跌倒率 2.2%–63.2%）。同一策略切换至 Humanoid-GPT、SONIC 与 ScaleBFM 三套跟踪器，5 倍时长成功率稳定在 98.4%–100.0%；在 300 N 强推力下仍维持 95.6%–99.9%。部署端每 0.56 s 重规划一个 3.2 s 窗口并保留前 0.96 s 已提交前缀（RTX 4090 全链路延迟约 494.5 ms）；经 3 万步切换链与自预测 roll-in 后训练（零增参）得到的 ALV-L-S，在 SwitchBench 周期/中断切换规则成功率由 26.6%/35.8% 升至 40.0%/48.8%。
 
-- 量化保真度（Table 1a，TK-test 1,696 段 / 15.5 小时，638 bits / 80 ms）：ALV RVQ 关节 MAE 为 2.53 × 10⁻³ rad、关键点误差 1.44 mm、根位移漂移 0.052 m、根偏航角误差 0.102°、接触 F1 0.9993、死码率 0%，通过 47 项静态/动态/一致性门禁中的 46 项；同码率下 Product VQ 关节 MAE 为 3.93（43/47 项），FSQ 与 Residual FSQ 关节 MAE 分别为 15.79 与 14.54、死码率达 35% 与 54%。
-- 编解码-跟踪器闭环回环（Table 1b，Codec-to-tracker round trip）：在仅提供初始锚点（MotionBricks 与 SONIC tokens 均接收真值根轨迹输入）的条件下，ALV RVQ 在 Noitom test、未见动态数据集 LAFAN1-G1（1,024 段）与物体交互数据集 OmniRetarget（327 段）上的执行 MPJPE 分别为 12.08 mm、71.55 mm 与 37.38 mm，与基准真值直接跟踪（12.01 mm / 72.84 mm / 33.08 mm）接近；因果解码器 ALV RVQ-L3 为 12.78 mm / 75.37 mm / 40.61 mm，而 MotionBricks（延迟 2,133 ms）为 22.29 mm / 95.00 mm / 50.46 mm，SONIC tokens（延迟 1,000 ms）为 43.70 mm / 143.81 mm / 110.73 mm。
-- 学习动作空间对生成的价值（Table S6）：在相同数据与调度下，直接预测原始 71 维状态帧的策略在 Noitom、OMG 与 ReactiveBFM 上的跃度（Jerk）为 ALV 学习隐空间的 53–87 倍、足底滑移（Foot sliding）为 11–21 倍。
+Vision 阶段迁移 ALV-L 权重后：在 HumanoidArena（7 任务 × 60 回合）上总成功率由随机初始化的 62.4% 升至 79.0%（+16.7 pp，跌倒率 5.5% 降至 3.8%），领先 HuGe-GR00T（66.7%）与 π0.5（51.2%），仅次于 WB-WAM（81.9%）；在 SIMPLE（360 回合）完成 239/360（66.4%，随机初始化 165/360）；在物理 Unitree G1 11.1 小时遥操作数据的 4 项家务单任务测试（各 5 次）中完成 15/20 次（同数据 GR00T N1.7 动作头为 10/20 次），40 次运行零跌倒。
 
-#### 3. Language 阶段：流式滚动重规划与跨跟踪器鲁棒性
-
-语言阶段使用冻结的 Qwen3-VL-2B-Instruct 前 16 层语言层（关闭图像输入）提取指令特征，配合 4 层文本细化器与 32 层 DiT（宽度 1,536，每 4 层含文本与图像交叉注意力）作为流匹配动作头，输入包含指令、4 帧相对最新根姿态的 71 维本体状态以及已提交的动作前缀（推理采用 32 步 Euler 积分，离线文本到动作 CFG 引导系数为 3.0，流式推理为 1.5）。
-
-- 语义对齐与细粒度规则遵循（Table 2a）：在 Noitom test 上，ALV 取得 FID 0.088、R@3 90.4%；在 OMG 独立评估器（OMG test）上取得 FID 0.157、R@3 85.0%；在 1,024 条未见密封规则测试集上，主要指令遵循均值达 63.4%（手势 84.8%、左右侧方位 68.0%、时序顺序 37.5%、移动 75.0%）。
-- 强扰动与跨跟踪器迁移（Table 2b、Table 3、Table S7）：在 100 N 水平随机推力下，ALV 在 5 倍时长开环与闭环测试中的最低成功率分别为 98.8% 与 98.6%，最大跌倒率为 0.0%（基线最大跌倒率在 2.2%–63.2% 之间）。将同一生成策略切换给 Humanoid-GPT、SONIC 与 ScaleBFM 三套不同全身跟踪器执行时，1 倍时长全部 9 项评估成功率均在 99.1%–100%，5 倍时长在 98.4%–100.0%；在 300 N 强推力（Table S7）下，跨 Humanoid-GPT 与 SONIC 的 1 倍与 5 倍时长成功率仍维持在 95.6%–99.9%。
-- 滚动重规划与转换感知后训练（ALV-L → ALV-L-S，Table 4、Table S8–S10）：部署时策略每 P = 7 行（0.56 s）预测一个 W = 40 行（3.2 s）窗口，保留前 C = 12 行（0.96 s）已提交动作，以覆盖规划延迟 d = 7 行（RTX 4090 上 32 步批引导 P95 推理耗时 442 ms，加解码 32.5 ms 与传输 20 ms 合计约 494.5 ms）与解码器前瞻 ℓ = 3 行（d + ℓ = 10 ≤ C）。为解决中途改指令时已提交前缀与新意图冲突，作者引入三类采样（完整片段 0.35、短续写窗口 0.40、三步指令切换链 0.25）及自生成前缀 roll-in 训练 3 万步（8 卡约 3.2 小时，零新增参数），使 SwitchBench（253 回合、752 次切换）周期/中断规则成功率从 ALV-L 的 26.6% / 35.8% 提升至 40.0% / 48.8%，旧指令残留（Residue）从 34.4% / 24.8% 降至 26.6% / 18.0%。
-
-#### 4. Vision 阶段：视觉条件迁移与真机家务表现
-
-视觉阶段解除图像通路屏蔽，将头部与腕部相机输入经 Qwen3-VL-based 主干注入 DiT，主干权重由 ALV-L 初始化，并新增适配目标机器人自由度与灵巧手的投影头（HumanoidArena：64 维状态 / 40 维动作；物理 Unitree G1：48 维状态 / 51 维动作，每次预测 20 步动作块）。
-
-- HumanoidArena（Table 5，7 任务 × 60 回合，SONIC 执行）：在完全相同的 VLM 主干、100 条示教/任务与训练配方下，ALV 运动先验初始化将总成功率从随机初始化的 62.4% 提升至 79.0%（+16.7 个百分点，所有 7 项任务均正提升，其中 P&PBox 提升 +38.3 个百分点、Football 提升 +26.7 个百分点），平均跌倒率（AFR）由 5.5% 降至 3.8%；在官方榜单对比中领先 HuGe-GR00T（66.7%）、DP（60.0%）、π0.5（51.2%）与 ACT（47.6%），仅次于基于视频预测的世界动作模型 WB-WAM（81.9%）。
-- SIMPLE 仿真基准（Table 6，9 任务 × 4 难度，共 360 回合）：ALV 总体成功 239/360 回合（66.4%），比同配方随机初始化（165/360，45.8%）多完成 74 个回合；其中 5 项核心任务 L0–L2 均值为 63.3%（低于部分单任务专用策略如 λ0 的 91.3% 与 Ψ0 单任务版的 91.3%），4 项额外任务 L0–L2 均值达 80.8%（与 StarVLA QwenPI 并列，优于 Ψ0 多任务版的 66.7% 与 Ψ0 单任务版的 56.7%）。
-- 物理 Unitree G1 真机家务（Table S11）：在 11.1 小时自采双目/腕部遥操作数据上对 4 项家务分别做单任务微调并各测试 5 次，ALV 总体完成 15/20 次（扔垃圾入箱 4/5、拉椅子 4/5、拉窗帘 5/5、衣柜取衣 2/5），同数据微调的 GR00T N1.7 动作头完成 10/20 次（3/5、2/5、4/5、1/5）；两侧单步推理中位耗时均在 69–85 ms 之间，全部 40 次试运行中骨盆高度均维持在 0.74 m 以上（无跌倒）。
-
-### 横向对比
-
-| 阶段 / 评估维度 | 代表模型 / 基线 | 核心机制或初始化差异 | 一手实测关键指标 |
+| 阶段/基准 | ALV 表现 | 主要对照基线 | 关键差距与边界 |
 | --- | --- | --- | --- |
-| Action 编解码闭环 (Noitom / LAFAN1 / Omni) | ALV RVQ (560 ms) / ALV RVQ-L3 (240 ms) | 跟踪器过滤轨迹 + 四流 RVQ；仅给初始根锚点 | Noitom Exec. MPJPE 12.08 / 12.78 mm；LAFAN1 71.55 / 75.37 mm；Omni 37.38 / 40.61 mm |
-| Action 编解码闭环对比 | MotionBricks / SONIC tokens | 原始动捕或通用 FSQ 词表；需输入真值根轨迹 | Noitom Exec. MPJPE 22.29 / 43.70 mm；延迟 2,133 / 1,000 ms |
-| Language 控制与鲁棒性 (Table 2–3) | ALV | 可执行四流潜空间 + 流匹配 DiT | Noitom FID 0.088、R@3 90.4%；密封套件 63.4%；100 N 推力 5× 开环跌倒率 0.0%；三跟踪器 5× 成功率 98.4%–100.0% |
-| Language 文本到动作基线 | ARDY-G1 / Kimodo-G1 / OMG-500M / TextOp | 运动学参考生成 + 下游跟踪器解耦执行 | Noitom R@3 70.3% / 82.2% / 41.7% / 31.2%；100 N 推力 5× 最大跌倒率 2.2% / 63.2% / 9.2% / 5.8% |
-| 流式指令切换 (SwitchBench) | ALV-L-S vs ALV-L / ARDY-G1 / TextOp | 增设切换链与自预测 roll-in 后训练（零增参） | 周期规则成功率 40.0% vs 26.6% / 25.1% / 23.9%；ALV-L-S 中断模式 48.8% |
-| Vision 人形控制 (HumanoidArena) | ALV vs 同 VLM 随机初始化 / WB-WAM | 语言-动作 DiT 主干迁移 vs 从零初始化动作头 | 总成功率 79.0% (AFR 3.8%) vs 62.4% (AFR 5.5%)；WB-WAM 为 81.9% |
-| Vision 仿真与真机 (SIMPLE / 物理 G1) | ALV vs 随机初始化 / Ψ0 / GR00T N1.7 head | 运动先验迁移；真机同数据单任务微调各 5 次 | SIMPLE 总计 239/360 vs 随机 165/360（Ψ0 单/多任务 245/360 与 167/360）；真机 15/20 vs GR00T N1.7 动作头 10/20 |
+| Action 闭环 (Noitom) | Exec. MPJPE 12.08 mm（因果 L3 12.78 mm） | MotionBricks 22.29 mm / SONIC 43.70 mm | 仅给初始根锚点，240–560 ms 延迟显著更低 |
+| Language 100 N 推力 5× | 开/闭环 98.8%/98.6%，跌倒率 0.0% | ARDY-G1/Kimodo/OMG 跌倒 2.2%–63.2% | 跨三套跟踪器 5× 成功率 98.4%–100.0% |
+| SwitchBench 指令切换 | ALV-L-S 周期 40.0% / 中断 48.8% | ALV-L 26.6% / 35.8% | 切换响应间隔仅在仿真测得，真机未测 |
+| Vision（HumanoidArena / G1） | 79.0% / 真机 15/20 次 | 随机初始化 62.4% / GR00T N1.7 10/20 次 | 真机为单任务独立微调、每项仅 5 次 |
 
-### 观点
+## 交叉核查与口径边界
 
-- ==观点==：本工作台推断，ALV 的核心工程贡献在于将“全身跟踪器物理可执行性”从后验筛选指标前移为动作潜空间的构造约束，并通过四流 RVQ 词表与有界前瞻重规划，在未改变底层全身跟踪器接口的前提下显著压低了长程扰动跌倒率并提升了少样本 VLA 迁移上限（HumanoidArena +16.7 个百分点、SIMPLE +74 个回合）；但在商业与工程落地验证上，该框架仍有三项关键缺口待后续公开数据补齐——Vision 阶段后训练管线及 2,530 小时动捕/11.1 小时遥操作数据尚未开源导致端到端视觉复现受阻，SwitchBench 真机指令切换延迟尚无实测，且物理 G1 仅完成单任务 5 次试运行的窄样本对比，不足以直接外推至跨任务统一视觉策略的泛化能力。
+本工作台核查显示三项开放与实证边界：其一，GitHub 仅开源 Action 与 Language 代码，Vision 后训练管线、2,530 小时动捕与 11.1 小时真机遥操作数据未开放；其二，SwitchBench 切换延迟（1.22 s / 0.80 s）仅在仿真时钟下测得，附录明确注明物理 G1 未实测；其三，物理 G1 家务为单任务各 5 次窄样本测试，缺跨任务统一策略与未见物体泛化证据。
 
 ---
 

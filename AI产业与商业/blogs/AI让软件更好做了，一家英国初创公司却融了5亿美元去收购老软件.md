@@ -1,5 +1,5 @@
 ---
-title: "AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件"
+title: "Aries Global 获 General Catalyst CVF 5 亿美元非稀释融资：B2B 老软件并购改造与微软 CSP 用量计费底座"
 type: blog_digest
 sector: "AI产业与商业"
 source: "Aries Global & TechCrunch (via General Catalyst CVF)"
@@ -9,6 +9,7 @@ material_version: "digest-material-24d2f4e9350cf532fd6652efc89657e466b921763ab0c
 origin_url: "https://www.aries.global/newsroom/aries-global-general-catalyst"
 trigger_source: "有新Newin"
 trigger_url: "https://mp.weixin.qq.com/s/hG2r1hqBYcaGMjK95LY4Fg"
+trigger_title: "AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI并购运营与企业转型"
@@ -19,53 +20,47 @@ origin_domain: "press"
 ---
 
 <a id="digest-24d2f4e9350cf532"></a>
-# AI让软件更好做了，一家英国初创公司却融了5亿美元去收购老软件
+# Aries Global 获 General Catalyst CVF 5 亿美元非稀释融资：B2B 老软件并购改造与微软 CSP 用量计费底座
 
 2026-12-02 · Aries Global & TechCrunch (via General Catalyst CVF) · 有来源缺口
 
 [本地原件归档](../../../raw/24d2f4e9350cf532fd6652efc89657e466b921763ab0c2afbb3fca1919fe9236) · 固定材料版本 `digest-material-24d2f4e9350cf532fd6652efc89657e466b921763ab0c2afbb3fca1919fe9236@1` · [一手原站](https://www.aries.global/newsroom/aries-global-general-catalyst) · [触发线索（有新Newin）](https://mp.weixin.qq.com/s/hG2r1hqBYcaGMjK95LY4Fg)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Aries Global 是什么（定义）==：注册于英国伦敦的永久持有型 B2B SaaS 与企业软件并购转型平台（法律实体 ARIES GLOBAL SOFTWARE LIMITED，成立于 2024 年），通过引入 General Catalyst 旗下 Customer Value Fund（CVF）的非稀释收益分成资金收购已建立客户壁垒的垂直软件企业，将其从独立软件产品转化为 AI-native 平台，并依托自研 AI-enabled 操作系统 AriesOne 与前置部署 AI 工程师团队将其重构为 Agentic 工作流以放大长期营收增长。
-- 背景与归属：Aries Global 由 Michael Mitterlehner（联合创始人兼 CEO，曾任私募机构 L Catterton 合伙人，并于高盛 Goldman Sachs 及 Lazada 从事投融资与运营逾 10 年）与 Thibaut Ceyrolle（联合创始人，曾创建 Snowflake 的 EMEA 业务并从零拓展至 21 国直至 IPO，亦曾任 Atomico 合伙人）创立；公司总部设于伦敦，在纽约和柏林设有办公室，核心团队成员来自 Google、Meta、高盛及麦肯锡（McKinsey）。2026 年 12 月 1 日宣布的 \$5 亿美元融资由 General Catalyst 旗下 CVF 领投（合伙人 Harry Elliott 与 Zeynep Yavuz-Willson 牵头）。
-- 实证与边界：成立两年来，Aries Global 已完成逾 10 笔并购（过往标的年经常性收入 ARR 集中于 \$1,500 万至 \$2,000 万美元，目前正洽谈一笔 ARR 达 \$2.5 亿美元的收购），集团规模扩展至 400 余名员工与 6,000 余家客户，业务覆盖 EMEA 与北美共 14 个国家，聚焦医疗健康（Healthcare）、公共部门（Public Sector）与金融服务（Financial Services）三大行业及网络安全、财务运营（Financial Operations）、数据与分析三大软件领域。已披露子公司指标包括拉脱维亚通道电商平台 AppXite（管理约 10 亿欧元第三方流水）、法国混合身份安全商 IS Decisions（覆盖 120 余国 3,000 余家政企机构）及美国微软 CSP 计费平台 Work 365（服务逾 25 国渠道商，客户 TSG 在未增编财务人员前提下扩展至 15,000 余份订阅）。核心边界与证据缺口在于：（1）融资双方未公开本次 \$5 亿美元 CVF 协议的收益分成比例、回报封顶倍数与分期提款条件，亦未披露旗下子公司的并表营收、利润率与前置工程部署成本；（2）Atea 官方新闻页及 2025 年报（返回 HTTP 403）与 Work 365 客户案例页（返回 Cloudflare HTTP 520）暂不可直读，相关股权作价细节与细分客户增速指标尚未完成一手核验。
+- 观点：Aries Global 用 General Catalyst CVF 收益分成非稀释买下 B2B 软件存量客户关系，并在微软 CSP 切换至「席位+用量」AI 计费节点卡位渠道交易流。
+- 定义：注册于英国伦敦的永久持有型 B2B 软件并购平台（2024 年成立），依托自研 AI 系统 AriesOne 与驻场 AI 工程师将垂直老软件重构为 Agentic 工作流。
+- 背景与归属：依据 Aries Global 融资与并购公告、General Catalyst 案例、TechCrunch 专访及微软 Partner Center 文档整理；CVF 分成条款与子公司财务明细未公开。
 
-> 口径与利益披露：本导读依据 Aries Global 官方新闻稿、General Catalyst 官方案例、TechCrunch 独家专访及微软 Partner Center 技术文档整理。Aries Global 与 General Catalyst 材料属融资方与资金方第一人称披露，TechCrunch 报道附编辑独立性声明（含联盟佣金提示），微软 Partner Center 文档注明部分用量计费 API 语法在正式发布（GA）前仍可能调整。
+## 交易假设与 CVF 收益分成变形
 
-### 一、机制与关键数据
+Aries Global 由前 L Catterton 合伙人 Michael Mitterlehner（CEO，曾任职高盛与 Lazada）与前 Snowflake EMEA 业务开创者 Thibaut Ceyrolle（曾任 Atomico 合伙人）创立，总部位于伦敦并在纽约与柏林设办公室。公司押注「AI 压低软件开发成本，但 B2B 客户信任与获客成本走高」，引用 BCG 2026 年 7 月对 152 位大型企业 CEO 调查指出：近九成受访者反馈 AI 带来局部收益，但仅 26% 将 AI 嵌入广泛转型、仅 14% 明确了 AI 对损益表的影响。
 
-#### 1. 商业命题与融资结构：收益分成购置客户关系与前置工程改造
+2026 年 12 月 1 日宣布的 \$5 亿美元融资由 General Catalyst 旗下 Customer Value Fund（CVF）领投。CVF 此前多用于资助 Lemonade、Musely、Grammarly 与 Fivetran 的前置营销获客（如 Fivetran 接入前季度 S&M 支出 \$3,000 万–\$4,000 万，接入后获客 IRR 由超 75% 升至高三位数、现金增超 \$6,000 万），仅按新增客户群组收入分成至封顶回报且无传统债务追索权。本次 CVF 将结构调整为直接资助 Aries Global 并购交易，换取被收购企业营收分成。改造端则由 AriesOne 自动化线索外呼、客户成功与研发，配合前置部署 AI 工程师驻场重构产品，以营收加速区别于 Bending Spoons 等同行侧重降本的路径。
 
-- ==交易假设==：Aries Global 认为 AI 显著降低了软件产品开发边际成本，而 B2B 客户获取与信任建立成本持续走高，因此收购已掌握关键客户关系的任务关键型（mission-critical）B2B 软件资产并永久持有，在客户关系基础盘之上叠嵌 AI 能力以扩大净留存与新客管线。公司引用 BCG 2026 年 7 月对 152 位年营收至少 \$5 亿美元企业 CEO 的全球调查指出，近九成受访者反馈 AI 在局部环节带来成本或收入收益，但仅 26% 将 AI 嵌入更广泛的业务转型，仅 14% 明确界定了所有 AI 举措对损益表（P&L）的财务影响（[Aries Global 融资公告](https://www.aries.global/newsroom/aries-global-general-catalyst)）。
-- ==CVF 非稀释资金变形==：General Catalyst 旗下 Customer Value Fund（CVF）此前曾与公开上市公司 Lemonade（NYSE: LMND）、护肤品牌 Musely 及 Grammarly（已更名为 Superhuman）合作，传统上用于资助高增长企业的销售与营销（S&M）前置投入，仅由该笔资金所获新增客户群组产生的收入按比例偿付至收益封顶（capped return），此后客户终身价值（LTV）全归企业所有且不设传统债务式追索权；在 Cloud 100 企业 Fivetran（曾获 \$5.65 亿美元 D 轮融资，此前每季度 S&M 支出 \$3,000 万至 \$4,000 万美元）案例中，CVF 介入前其获客引擎 IRR 已超 75%，介入后升至高三位数，现金余额增长逾 \$6,000 万美元（对比未采用 CVF 时预计烧钱逾 \$1 亿美元）且营收近乎翻倍（[General Catalyst Fivetran 案例](https://www.generalcatalyst.com/stories/how-fivetran-scaled-its-growth-while-generating-excess-cash)）。在本次合作中，CVF 将该结构由资助 S&M 调整为直接资助 Aries Global 的并购交易，以换取被收购企业所产生收入的约定分成（[TechCrunch 专访](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/)）。
-- ==运营改造底座（AriesOne + 前置工程团队）==：Aries Global 通过自研 AI 操作系统 AriesOne 自动化销售（Agent 驱动外呼线索开拓）、客户成功（Agentic 客户成功提升净留存率）与产品研发流程，同时派遣前置部署 AI 工程师（deployed AI engineers）驻场将原有软件重构为 Agentic 架构（定位为长期的 AI-native 合作伙伴）；Michael Mitterlehner 表示该路径将现金流改善锚定在营收加速增长（区别于 Bending Spoons 等同行的成本削减模式）。
+## 并购组合：微软 CSP 渠道计费与混合身份安全
 
-#### 2. 已披露并购组合：微软 CSP 渠道计费与混合企业身份安全
+成立两年来，Aries Global 已完成逾 10 笔并购，集团扩展至 400 余名员工、6,000 余家客户，覆盖 EMEA 与北美 14 国，聚焦医疗、公共部门与金融服务三大行业及网络安全、财务运营与数据分析三大领域。过往标的 ARR 多在 \$1,500 万–\$2,000 万美元，目前正洽谈一笔 ARR 达 \$2.5 亿美元的收购。已披露的三家代表子公司形成围绕微软生态的组合：
 
-- ==渠道商业与微软 CSP 计费双柱（AppXite + Work 365）==：
-  - 2026 年 1 月 13 日，Aries Global 宣布收购拉脱维亚里加公司 AppXite（成立于 2017 年，CEO 为 Nicolas Albana）的控股权，原股东、北欧及波罗的海 IT 基础设施分销商 Atea（总部位于挪威，COO 为 Carl-Johan Hultenheim）保留大额少数股权及战略合作地位。AppXite 为分销商、电信运营商、MSP 与 ISV 提供数字市场、配置报价（CPQ）、订阅与用量计费及多级分成平台，原生对接微软 CSP（Cloud Solution Provider）及超大规模云市场，服务 Atea、Lenovo、ScanSource 与 Copaco 等客户，管理约 10 亿欧元第三方流水（[Aries Global 收购 AppXite 公告](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce)）。
-  - 2026 年 11 月 30 日（伦敦发布日期为 12 月 1 日），Aries Global 宣布全资并购美国弗吉尼亚州 Reston 平台 Work 365（CEO Ismail Nalwala 留任），覆盖逾 25 国 IT 经销商与托管服务商（MSP）。Work 365 集成采购配置、报价、计费、对账与客户自助端 Engen 及 AI-powered 收入智能层 RevEye（用于识别续约风险、利润率泄漏与增购机会），实证案例显示客户 TSG 在未增加财务人力的情况下将订阅管理规模扩至 15,000 余份；接入 AriesOne 后，Work 365 规划推出依托实时账单与微软数据的 Smart Quoting（报价时即时显现毛利）、数周内上线的 AI-assisted 入驻流程（Live in weeks）、面向 Copilot 和 AI Agent 转售计费的 Agentic billing，以及适配欧洲合规的电子发票（e-invoicing）（[Aries Global 收购 Work 365 公告](https://www.aries.global/newsroom/aries-global-acquires-work-365)）。
-- ==混合企业身份安全基座（IS Decisions）==：2026 年 2 月 16 日，Aries Global 宣布收购法国比亚里茨（Biarritz）26 年老牌安全厂商 IS Decisions（成立于 2000 年，创始人 François Amigorena，由 Chris Bunn 出任 CEO）的控股权。其核心产品 UserLock 与 FileAudit 直接部署于 Windows 服务器并与微软 Active Directory 集成，提供基于规则的上下文感知认证、多因素认证（MFA）、会话管理与实时文件审计，在 Gartner 评测平台位居前列并服务 120 余国逾 3,000 家政府、国防、银行、医疗及制造业机构；并入 Aries 后将加速推进面向混合网络的自适应 MFA、用户行为分析（user behaviour analytics）与 Entra ID 深度整合，构建自适应、AI-driven 的企业级零信任身份控制层（[Aries Global 收购 IS Decisions 公告](https://www.aries.global/newsroom/aries-global-acquires-is-decisions)）。
+- AppXite（2026-01 控股收购，拉脱维亚）：提供数字市场、CPQ 报价、订阅与用量计费及多级分成平台，原生对接微软 CSP 与超大规模云市场，服务 Atea（保留大额少数股权）、Lenovo、ScanSource 等，管理约 10 亿欧元第三方流水。
+- Work 365（2026-11/12 全资收购，美国）：覆盖逾 25 国 IT 经销商与 MSP，集采购配置、计费对账、自助端 Engen 与收入智能层 RevEye 于一体；客户 TSG 在未增编财务人力下扩至 15,000 余份订阅，接入 AriesOne 后规划推出实时毛利报价 Smart Quoting 与面向 Copilot/Agent 转售的 Agentic billing。
+- IS Decisions（2026-02 控股收购，法国）：26 年老牌安全商，产品 UserLock 与 FileAudit 深度集成 Windows 服务器与微软 Active Directory，服务 120 余国 3,000 余家政企，并入后将推进自适应 MFA、用户行为分析与 Entra ID 整合。
 
-#### 3. 微软官方技术底座验证：Copilot 用量计费默认开启如何推高渠道系统复杂度
+## 微软 CSP 用量计费变局的技术验证
 
-- 微软 Partner Center 2026 年 10 月 12 日更新的官方技术文档印证了 Work 365 与 AppXite 所处赛道的工程复杂度变化：通过 CSP（直签伙伴、二级经销商/分销商及 Partner Center API）采购的商用版 Microsoft 365 Copilot Business（B-SKU，如产品 ID CFQ7TTC0MM8R / SKU 001P 及搭售 Business Premium、Business Standard、Business Basic 的组合 SKU，单租户支持 1 至 300 席位，不含企业版、教育、非营利及 GCC 政府云）已默认启用用量计费（UBB），用于支撑 Copilot Cowork、Work IQ APIs 与 GitHub Copilot Harness 等按消耗计费的 AI 体验（[Microsoft Partner Center UBB 文档](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot)）。
-- 文档指出，CSP 渠道约四分之三（three out of four）的 Copilot Business 客户此前并无 Azure 账户资产；过去伙伴需手动申请 Azure Plan、发起 GDAP 授权并登录 Microsoft Admin Center（MAC）配置成本策略，新机制在 Add Subscription 目录与 Review Order 界面提示披露，并在下单结账时由 Partner Center 异步自动创建对应 Reseller (MPNID) 的 Azure Plan、Azure 订阅、资源组与租户级默认消费策略（默认租户月度上限 1,200,000 credits、单用户月度上限 4,000 credits；多策略共存时遵循最宽松策略优先 least-restrictive policy wins；一旦配置无法直接关闭 UBB，仅能通过将限额设为零或删除策略终止后续计费）。
-- 在系统管理与集成接口上，伙伴可在 Partner Center 的 Consumption > Manage usage-based billing 界面及对等 API 中查看 Active Spending Policy 视图与 Usage metrics 视图（按用户、全租户或具体工作负载设定月度限额），高阶策略需通过 MAC 的 Copilot > Cost management 管理；目录接口 getSKU 新增 requiresUsageBasedBilling 布尔字段（区别于原有 hasConsumption 字段，响应中亦包含 includesUsageBasedBilledServices 字段），且异步资源配置失败不会阻断席位订阅成交（订单进入可重试 pending 状态）；计费结算端则通过现有 Azure 未出账（unbilled）与已出账（billed usage）对账文件按 Product ID、SKU ID 与 Meter ID 追踪消耗，并与席位订阅费用分列开票。这一按席位与按消耗混跑、多策略并行且需跨租户对账的底层变动，构成了渠道计费平台由静态记账向实时毛利监控与 Agentic 计费演进的直接技术动因。
+微软 Partner Center 2026 年 10 月 12 日更新的官方文档印证了渠道计费复杂度的陡增：通过 CSP 采购的商用版 Microsoft 365 Copilot Business（B-SKU，单租户 1–300 席位，含多种组合 SKU）已默认启用用量计费（UBB），支撑 Copilot Cowork、Work IQ APIs 与 GitHub Copilot Harness 等按消耗计费的 AI 功能。
 
-### 横向对比
+文档指出，CSP 渠道约四分之三的 Copilot Business 客户此前并无 Azure 账户；新机制在结账时异步自动创建对应经销商的 Azure Plan、订阅、资源组与默认消费策略（租户月上限 1,200,000 credits、单用户月上限 4,000 credits，多策略按最宽松优先，配置后无法直接关闭 UBB 仅能限额清零或删策略）。系统侧 getSKU 接口新增 requiresUsageBasedBilling 布尔字段，结算端则通过 Azure 未出账与已出账对账文件按 Product/SKU/Meter ID 追踪消耗并与席位费分列开票。这种「席位+消耗」混跑与跨租户对账需求，直接推高了渠道商对 AppXite 与 Work 365 等平台的依赖。
 
-| 机构 / 模式 | 资金结构与持有期限 | 核心价值创造路径 | 披露规模与代表标的 |
-| :--- | :--- | :--- | :--- |
-| Aries Global（CVF 并购模式） | \$5 亿美元 General Catalyst CVF 非稀释收益分成融资，永久持有（permanent hold） | 依托 AriesOne 平台与前置部署 AI 工程师，围绕营收加速与 Agentic 产品改造提升留存与新客管线 | 成立 2 年收购逾 10 家，过往标的 ARR \$1,500 万–\$2,000 万美元，正洽谈 \$2.5 亿美元 ARR 标的；含 AppXite、IS Decisions、Work 365 |
-| Bending Spoons | 公开市场股权平台（2026 年 7 月上市），长期持有（buy, fix, and hold） | TechCrunch 报道指出其及同类机构常以成本削减改善被投企业盈利能力 | 旗下持有 AOL、Airtable、Eventbrite、Miro |
-| Beacon Software | 风险投资股权融资（2026 年 6 月由 General Catalyst 与 HarbourVest 领投 \$2.25 亿美元 C 轮） | 与 Aries 类似的 AI 并购整合（AI rollup）策略 | 公开融资 \$2.25 亿美元 |
-| General Catalyst CVF 标准 GTM 模式（Fivetran 案例） | 定向资助前置 S&M 获客支出，仅从对应新客群组收入分成至封顶回报 | 不增加债务追索权与股权稀释下放大高 ROI 获客规模 | Fivetran（D 轮 \$5.65 亿美元后接入 CVF，获客 IRR 由 >75% 升至高三位数，现金增超 \$6,000 万美元） |
+| 机构/模式 | 资金结构与持有期 | 价值创造路径 | 代表标的与规模 |
+| --- | --- | --- | --- |
+| Aries Global | \$5 亿 GC CVF 非稀释收益分成，永久持有 | AriesOne + 驻场 AI 工程师，侧重营收加速 | 逾 10 笔并购，400+ 人、6,000+ 客户，洽谈 \$2.5 亿 ARR 标的 |
+| Bending Spoons | 公开股权平台（2026-07 上市），长期持有 | 报道指其常以成本削减改善盈利 | AOL、Airtable、Eventbrite、Miro |
+| Beacon Software | 股权 VC（2026-06 \$2.25 亿 C 轮，GC 参投） | 同类 AI 软件并购整合（AI rollup） | 公开融资 \$2.25 亿美元 |
 
-### 观点
+## 交叉核查与口径边界
 
-- ==观点==：本工作台推断，Aries Global 的核心壁垒建立在结构化资金与微软企业生态卡位两项非对称要素之上：用 CVF 收益分成替代高稀释股权与硬约束杠杆来购买软件存量客户关系，并在微软 CSP 全面切换至“席位+用量”混合 AI 计费与 Active Directory 混合身份治理的关键节点连续控股 AppXite、Work 365 与 IS Decisions，使集团掌握了跨多级渠道的真实交易流与权限控制面；但该模式能否在 \$2.5 亿美元 ARR 量级标的上跑通，仍取决于未公开的 CVF 分成封顶条款以及前置 AI 工程师驻场改造成本是否低于其带来的净留存率增量。
+本工作台核查显示，本次 \$5 亿美元 CVF 协议的收益分成比例、回报封顶倍数与分期提款条件，以及子公司并表营收、利润率与驻场工程改造成本均未公开；Atea 官方新闻页与 2025 年报（HTTP 403）及 Work 365 案例页（HTTP 520）暂不可直读，股权作价与细分增速尚未完成一手核验。微软文档亦注明部分用量计费 API 在 GA 前仍可能调整。
 
 ---
 

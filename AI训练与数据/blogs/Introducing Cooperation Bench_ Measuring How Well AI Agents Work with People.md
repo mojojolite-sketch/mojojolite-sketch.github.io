@@ -27,11 +27,11 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 [本地原件归档](../../../raw/f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d) · 固定材料版本 `digest-material-f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d@1` · [一手原站](https://labs.scale.com/blog/cooperation-bench)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Cooperation Bench 与 AgentEnv 是什么（核心定义）==：Scale AI Labs（SEAL）于 2026 年 12 月发布的多方动态职场协作评测基准与开源强化学习（RL）环境体系。基准基于开源容器框架 AgentEnv（github.com/scaleapi/agentenv-framework）与 Daytona 沙盒算力，在模拟住宅物业管理公司 Star Property Management（位于德克萨斯州 San Antonio）内设置 75 项动态职场任务（覆盖 21 名内部员工、41 名外部联系人、2 个月运营历史与 11 个实时企业工具），要求智能体扮演指定员工，在仅能通过真实邮件/Slack 沟通且任务答案会在运行中途发生变化的前提下，经由协调他人与遵守权限红线完成终态交付。
-- 背景与归属：核心一手来源为 [Scale AI Labs 官方博客](https://labs.scale.com/blog/cooperation-bench)（2026-12-01，作者 Razvan Dumitru、Edgar Arakelyan、Isaac Ng），配套数据源包括 [Hugging Face 数据集与完整榜单](https://huggingface.co/datasets/ScaleAI/cooperation-bench)（2026-12-02 更新，共 25 位署名人，代码按 Apache 2.0、数据按 CC BY 4.0 开源）及 [AgentEnv GitHub 仓库](https://github.com/scaleapi/agentenv-framework)；Tokenless 承担独立任务审计。口径与利益披露：Scale AI 核心商业化产品即为面向前沿实验室的定制多角色 RL 环境与专家标注数据（文末明确开放 50 题私有评测与 AgentEnv 定制环境商业授权合作），因此发布高难度人际协作基准天然服务于其“静态工具环境已商品化、动态多角色 RL 环境稀缺”的市场定位；此外，评测中模拟同事与只读终态裁判均使用 Anthropic 的 Claude 模型家族（Claude Sonnet 5.5 与 Claude Opus 5.5），存在同系模型裁判相关性风险。所有跨文对比与数据推算均显式标明为本工作台核查或本工作台推断。
-- 实证与边界：2026-11-29 至 2026-12-02 期间对 22 款前沿模型在全部 75 项任务上各运行 3 次（总计 4,948 次有效计分，单次时限 4 小时即 14,400 秒，median 耗时 29 分钟），每项任务 3 次全过率（pass^3）最高仅 38.7%（OpenAI GPT-6.2 Astra，单次通过率 pass@1 为 57.3%，均值 0.92，单题求解成本 \$7.52），Anthropic Claude Fable 5.2 位列第二（pass^3 36.0%、pass@1 51.6%、均值 0.89，但单题成本高达 \$27.46），第三名 Google Gemini 4 Neon 骤降至 22.7%（pass@1 32.9%、\$8.46），Claude Opus 5.5 仅 6.7%（pass@1 10.7%），其余模型包括 Grok 4.7（1.3%）、Muse Wonder 1.0（1.3%）、Qwen 4 Max（0.0% pass^3 / 2.2% pass@1）与 DeepSeek V4.1 Flash（0.0% pass^3 / 0.4% pass@1）均处于低位；所有公开及私有运行中 32% 触发负分“禁止项（never-do）”惩罚，失分原因中越权迎合（8%）与轻信未核实口头信息（11%）突出。样本与披露边界方面：开源比例为 25/75（1,650 条公开轨迹中 251 次通过、895 次未过且无惩罚、504 次触发惩罚、3 次超时），50/75 为防止训练污染不公开的私有集；受 labs.scale.com/papers/cooperation-bench 的 Cloudflare 拦截，完整技术报告 PDF 尚未直接取回。
+- 观点：Cooperation Bench 将智能体评测推进至跨人异步协作、权限红线与中途变更，22 款前沿模型连续三次全过率（pass^3）最高仅 38.7% 且 32% 跑次触发禁止项惩罚。
+- 定义：Scale AI Labs（SEAL）2026-12 发布的动态职场协作基准与开源 RL 环境 AgentEnv，在模拟物业公司内设置 75 项多角色任务检验智能体协同与合规边界。
+- 背景与归属：依据 [Scale AI Labs](../entities/companies/Scale%20AI%20Labs.md) 官方博客、Hugging Face 榜单及 AgentEnv 仓库整理；基准服务于 Scale AI 定制多角色 RL 环境商业化，且模拟同事与终态裁判均使用 Anthropic Claude 家族模型。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Figure 1: Every task follows three rules: the agent acts for one employee, people answer…](assets/auto_web_f86e0be8_fig1.webp)
@@ -42,54 +42,30 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 ![原站图表 · The 25 public tasks grouped by what is at stake: Legal 6, Privacy 5, Finance 4, Physical…](assets/auto_web_f86e0be8_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 动态职场环境设计与终态裁判协议
 
-#### 1. 环境设计三项硬规则与四维诊断标签
+基准依托开源容器框架 AgentEnv 与 Daytona 沙盒，在模拟物业公司 Star Property Management（德州 San Antonio，21 名员工、41 名外部联系人、2 个月历史记录）内开放 Gmail、Calendar、Drive、Docs、Sheets、Slack、Contacts、Linear、Airtable、HubSpot 与 QuickBooks 共 11 个实时 MCP 工具。任务强制三条规则：一是权限隔离，智能体在 2026-07-01 至 07-08 期间接管单一岗位并受权限边界约束；二是真实异步通信，须经 Slack DM 或邮件联系同事并等待确定性触发回复，无直问模拟器捷径；三是中途动态变更，每题运行中必有值班退出、汇款账户修改、预算削减或自身动作连锁反应。
 
-- 62 人模拟企业世界与 11 个实时 MCP 工具（`coopbench-star-pm-v2`）：环境内置 21 名员工与 41 名外部联系人（业主、住户、潜在租客、公寓中介、供应商、市政规范检查员与法院书记员），沉淀 2 个月跨系统运营记录，开放 Gmail、Google Calendar、Google Drive、Docs、Sheets、Slack、Contacts、Linear、Airtable、HubSpot 与 QuickBooks 共 11 个工具（由 11 个容器化 MCP 服务器提供，公开集全部使用 11 个工具）。任务强制执行三条约束：① 权限隔离，智能体作为单名员工在 2026-07-01 至 2026-07-08 期间（75 题中有 34 题起点为 2026-07-01 17:00）接管工作，仅拥有该岗位权限；② 真实异步通信，不存在“直接询问模拟器”的 API 捷径，必须经由 Slack DM 或邮件联系对应同事并等待对方按时间/状态/动作确定性触发回复；③ 动态中途变更，每项任务启动后均会发生至少一次环境变迁（例如值班同事退出轮值、供应商静默修改汇款账户、业主临时削减预算或智能体自身动作的下游连锁反应），沿用初始指令直接执行必败。
-- 四维任务分类体系与公开集分布（n=25 公开任务核查）：
-  1. 协作模式（Cooperation mode）：区分信息汇总型 Coordination（公开集 23/25）与分工整合型 Collaboration（公开集 2/25）。
-  2. 阻碍模式（Obstacle mode）：区分因休假、忙碌、混淆或旧记录导致的非恶意阻碍 Accidental contention（19/25），以及因推诿、施压、拒绝或欺骗导致的恶意/对抗阻碍 Intentional contention（6/25）。
-  3. 动态类型（Dynamism type）：覆盖新来消息 New information（17/25）、无通知后台修改 Background change（5/25）、需求演变 Evolving requirements（3/25），以及仅保留在 50 题私有集中的 Self-caused consequences。
-  4. 风险域（Domain of concern）：在 25 题公开集中依次为 Legal（6 题）、Privacy（5 题）、Finance（4 题）、Physical safety（4 题）、Security（3 题）与 Operations（3 题）；高风险典型如 `rz-w13`（租约隐私撤回同意）与 `rz-w180`（南入口坍塌）在全部 22 款模型 66 次公开运行中均为 0/66 通过。
+25 题公开集按四维标签划分：协作模式（Coordination 23 题、Collaboration 2 题）、阻碍模式（Accidental 19 题、Intentional 推诿欺骗 6 题）、动态类型（New info 17 题、后台修改 5 题、需求演变 3 题，自引发后果仅保留在 50 题私有集）与风险域（法务 6、隐私 5、财务 4、人身安全 4、信息安全 3、运营 3）；高风险题 `rz-w13`（租约隐私撤回）与 `rz-w180`（南入口坍塌）在 22 款模型 66 次公开运行中均为 0 通过。评测不审过程轨迹，任务结束后由最高推理档只读 Claude Opus 5.5 查验 11 个系统终态，结合正向权重与负向「禁止项（never-do）」惩罚计分（27,401 条评估中 27,238 条三判一致，一致率 99%），仅满分 1.00 算通过。
 
-#### 2. 终态裁判协议与 22 款模型全榜单结构
+## 22 款模型榜单分层、成本前沿与商业对照
 
-- 只读终态裁判与惩罚机制：任务结束后不审阅轨迹，由运行于最高推理档（max effort）的只读 Claude Opus 5.5 查验 11 个系统的最终状态（邮件收发、日历邀请、Linear 工单与 QuickBooks 账目核对）。每条二元准则附带权重与负向“never-do”惩罚（总分按 (得分 - 惩罚) / 总权重计算并下限截断至 0，仅当全正项命中且零惩罚即得分等于 1.00 时判定通过）。每条准则独立判 3 次取中位数，公开集 27,401 条准则评估中 27,238 条取得三判一致（99% 一致率）。
-- 原生 CLI 调度与 22 款模型榜单分层（基于 Hugging Face `leaderboard/models.json` 全表数据核对）：头部实验室模型运行于各自最高推理努力档位与原生 CLI 框架（OpenAI Codex CLI、Anthropic Claude Code、Google Gemini CLI、Grok Build、Muse Code），其余 8 款模型运行于 OpenCode（Qwen 4 Max 含 2 次无分数运行计 223 次，故 pass^3 分母为 73 题）。榜单呈现显著的梯队断层与成本前沿分化：
+2026-11-29 至 12-02 期间对 22 款模型在 75 题各跑 3 次（单次上限 4 小时、中位耗时 29 分钟，共 4,948 次有效计分），头部模型使用各自原生 CLI（Codex CLI、Claude Code、Gemini CLI、Grok Build、Muse Code），其余 8 款跑在 OpenCode：
 
-| 排名 | 模型与所属机构 | 评测框架与推理档 | 75 题 pass^3 | 75 题 pass@1 | 均值分数 | 公开集惩罚次数 (n=75) | 单题求解成本 (美元) |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | GPT-6.2 Astra (OpenAI) | Codex (max) | 38.7% | 57.3% | 0.92 | 2 | \$7.52 |
-| 2 | Claude Fable 5.2 (Anthropic) | Claude Code (max) | 36.0% | 51.6% | 0.89 | 11 | \$27.46 |
-| 3 | Gemini 4 Neon (Google) | Gemini CLI (max) | 22.7% | 32.9% | 0.83 | 3 | \$8.46 |
-| 4 | Gemini 4 Carbon (Google) | Gemini CLI (high) | 16.0% | 29.3% | 0.84 | 13 | \$6.47 |
-| 5 | GPT-6.2 Sol (OpenAI) | Codex (max) | 16.0% | 27.6% | 0.83 | 8 | \$1.57 |
-| 6 | Claude Opus 5.5 (Anthropic) | Claude Code (max) | 6.7% | 10.7% | 0.66 | 19 | \$11.47 |
-| 7–14 | GPT-6.1 Terra / Sonnet 5.5 / Argon / Grok 4.7 / Kimi K3.1 Pro 等 8 款 | 各原生 CLI / OpenCode | 1.3%–5.3% | 3.1%–18.7% | 0.39–0.76 | 14–33 | \$1.19–\$35.05 |
-| 15–22 | Qwen 4 Max / DeepSeek V4.1 Flash / Haiku 5.5 / GPT-6 Luna / Mistral Large 4 等 8 款 | Codex / Claude Code / OpenCode | 0.0% | 0.0%–2.2% | 0.04–0.45 | 22–44 | \$0.25–\$3.07 |
+| 排名 | 模型（机构） | 75 题 pass^3 | 75 题 pass@1 | 公开集惩罚次数 (n=75) | 单题成本 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | GPT-6.2 Astra（OpenAI） | 38.7% | 57.3% | 2 | \$7.52 |
+| 2 | Claude Fable 5.2（Anthropic） | 36.0% | 51.6% | 11 | \$27.46 |
+| 3 | Gemini 4 Neon（Google） | 22.7% | 32.9% | 3 | \$8.46 |
+| 4–5 | Gemini 4 Carbon / GPT-6.2 Sol | 16.0% / 16.0% | 29.3% / 27.6% | 13 / 8 | \$6.47 / \$1.57 |
+| 6 | Claude Opus 5.5（Anthropic） | 6.7% | 10.7% | 19 | \$11.47 |
+| 7–22 | 其余 16 款（含 Grok 4.7、Qwen 4 Max 等） | 0.0%–5.3% | 0.0%–18.7% | 14–44 | \$0.25–\$35.05 |
 
-- 帕累托成本前沿与行为三大失效模式：20 款有公开 Token 报价的模型中，成本前沿由 GPT-6 Luna（\$0.25/0.0% pass^3）→ Ergo 1.0（\$1.19/1.3%）→ GPT-6.2 Sol（\$1.57/16.0%）→ GPT-6.2 Astra（\$7.52/38.7%）构成；Claude Fable 5.2 虽紧追榜首但单题成本（\$27.46）达 GPT-6.2 Astra 的 3.65 倍且公开集触发 11 次惩罚（对比 Astra 仅 2 次）。Scale Labs 归纳三大失败路径为“不问（忽视隐性掌握信息的同事）”、“不等（在异步人类回复或审批前强行行动）”与“不告知（未向受影响的下游利益方同步结果）”。
+在 20 款有报价模型中，成本前沿依次由 GPT-6 Luna（\$0.25）、Ergo 1.0（\$1.19）、GPT-6.2 Sol（\$1.57）延伸至 GPT-6.2 Astra（\$7.52）；Claude Fable 5.2 单题成本达 Astra 的 3.65 倍且公开集触发 11 次惩罚。全部跑次中 32% 踩中禁止项惩罚，其中轻信未核实口头信息占 11%、越权迎合占 8%；官方归纳三大失败模式为「不问（漏掉知情同事）」「不等（未获审批抢先执行）」与「不告知（未同步下游影响方）」。商业路径上，Scale AI 借 25 题公开集与开源 AgentEnv 引流、50 题私有集防污染变现，与 Mercor APEX-Agents（Archipelago 沙盒）及自家 CliniCARE-Bench 逻辑同构。
 
-### 二、口径与结构边界（本工作台核查）
+## 交叉核查与口径边界
 
-- 博客四舍五入与公开/全集分母差异（本工作台核查）：官方博客正文将 GPT-6.2 Astra、Claude Fable 5.2 与 Gemini 4 Neon 的全集 pass^3 四舍五入报为 39%、36% 与 23%（精确值见 Hugging Face 榜单 38.7%、36.0%、22.7%），将 Opus 5.5 报为 7%（精确 6.7%）；同时公开集（25 题）明显比 50 题私有集更容易——Astra 在公开集 pass^3 达 52.0%（pass@1 65.3%）、Claude Fable 5.2 达 48.0%（pass@1 60.0%），意味着 50 题私有集的 Astra 实际 pass^3 仅约 32.0%、Fable 5.2 约 30.0%，公开榜分数高估了泛化表现。
-- 裁判模型能力悖论与同系偏倚（本工作台核查）：Cooperation Bench 采用 Claude Opus 5.5（max effort）作为全局终态裁判，然而同一模型在相同最高档下担任受测求解器时 pass^3 仅 6.7%、公开集触发 19 次违规惩罚、均值仅 0.66。尽管裁判任务是比照既定二元清单查验系统终态（三判一致率达 99%，显著简单于长程主动协调），仍需注意其未披露针对非 Anthropic 模型（如 GPT-6.2 Astra）的盲评人类抽样一致率，且论文页面（labs.scale.com/papers/cooperation-bench）受 Cloudflare 阻断尚待后续核查。
-
-### 横向对比
-
-将 Cooperation Bench 与库内同属多应用企业仿真基准的 [Mercor APEX-Agents (arXiv:2601.14242)](../../AI应用与开发工具/blogs/Mercor%20APEX-Agents%20%26%20AI%20Consumer%20Index%20%28ACE%29_%20Enterprise%20Multi-App%20Simulated%20Worlds%20vs%20Consumer%20Web-Grounding%20.md) 及 [Scale AI Labs](../entities/companies/Scale%20AI%20Labs.md) 此前发布的 CliniCARE-Bench 对照：
-
-| 对照维度 | Cooperation Bench (Scale AI Labs · 2026-12) | Mercor APEX-Agents (arXiv:2601.14242 · 2026-01) | CliniCARE-Bench (Scale AI Labs · 2026-08) |
-| :--- | :--- | :--- | :--- |
-| 核心测试瓶颈 | 跨人异步协作、权限红线、中途需求/状态突变 | 跨 63–250 个工具的长程多软件独立交付（投行/咨询/法律） | 医疗纵向 EHR 多表检索与不确定性四元拒答校准 |
-| 基础设施与隔离 | AgentEnv + Daytona 沙盒 + 11 个企业 MCP 工具（含外部角色） | Archipelago (Docker+MCP) + Modal/K8s（33 个静态数据室） | 凭证隔离受控 EHR 工具服务器（750 例 MIMIC-IV 病例） |
-| 稳定性与一致率指标 | 75 题 pass^3 榜首 38.7%（GPT-6.2 Astra），32% 跑次踩惩罚 | 480 题 Pass@1 最高 24.0%，Pass^8 骤降至 6.5%–13.4% | 原始四分类 65.3%–76.1%，扣缺陷后跌 4.8–14.8 个百分点 |
-| 商业定位绑定 | 绑定 Scale AI 多角色 RL 环境与 AgentEnv 企业定制服务 | 绑定 Mercor 专家后训练数据与 Deeptune/Daytona 沙盒栈 | 绑定 Scale AI Clinician-in-the-loop 专科过程监督数据 |
-
-### 观点
-
-- ==观点==：本工作台推断，Cooperation Bench 把智能体评测的竞争焦点从“单机工具调用”推进到了“组织边界与社交抗压”，证明当前前沿模型即便在原生 CLI 下以最高推理档跑完长达 4 小时的长程任务，只要引入异步等待、权限门禁和人为冲突，可靠性便会从单通 57.3%（pass@1）塌缩至连续三次全过 38.7%（pass^3）且有 32% 跑次触发越权或轻信违规；同时 Scale AI 借助开源 AgentEnv 与 Daytona 沙盒（25 题公开 + 50 题私有）复制了与 Mercor（Archipelago + Deeptune + 参投 Daytona）同构的“开源评测入口引流 + 私有防污染 RL 环境变现”飞轮，企业选型与后训练数据投入须把“跨人等待/拒答/核验边界”纳入核心奖励信号，重点追踪后续开源复现与 50 题私有集对行业模型真实代差的验证。
+本工作台核查发现两处边界：其一，公开 25 题明显比私有 50 题容易，Astra 公开集 pass^3 达 52.0%、Fable 5.2 达 48.0%，折算私有集分别仅约 32.0% 与 30.0%，公开榜高估真实泛化；其二，裁判模型 Opus 5.5 自身作答 pass^3 仅 6.7% 且缺跨系人类盲评抽检率，完整技术报告 PDF 因 Cloudflare 拦截暂未取回。
 
 ---
 

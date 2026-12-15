@@ -44,7 +44,7 @@
       "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md",
       "has_blog": true,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "本工作台认为，Situational Awareness LP 第 5 号致投资者信清晰展示了当前顶级 AI 对冲基金的仓位共识与极端风险教训——7 月去杠杆危机印证了高波动赛道中杠杆与流动性错配的致命性，而将 Anthropic 内部算力消耗的快速增长、高带宽内存/大容量 NAND 紧缺与「2027 年 AI 实验室营收迈向万亿美元、传统企业护城河全面贬值」画上等号，则包含明显的模型外推跳跃与持仓利益偏差…",
+      "takeaway": "MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后去杠杆重组至约 100 亿美元管理规模，截至 9 月 30 日年内仍录得 +88.5% 回报，并重申对 Anthropic 及 2027 年 AI 算力基建的看多押注",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.93,
       "origin_group": "radar",
@@ -217,6 +217,12 @@
       "source": "arXiv (UC Berkeley AUTOLab & Google DeepMind)",
       "metric_text": "UC Berkeley AUTOLab 与 Google DeepMind 提出的 Robo-DM 以 EBML 自包含容器与 mmap 动态缓存打通了具身数据「云端低成本分发—本地高吞吐训练」的底层工程链路，证明在高压缩率视频编码（最高超 70x 空间缩…",
       "url": "https://arxiv.org/abs/2505.15558v1"
+    },
+    {
+      "sector": "宏观与金融",
+      "source": "Situational Awareness LP（经 MarketWatch 与 SEC 披露交叉核验）",
+      "metric_text": "MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后…",
+      "url": "https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom"
     },
     {
       "sector": "分布式计算",
@@ -539,7 +545,7 @@
         "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md",
         "has_blog": true,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "本工作台认为，Situational Awareness LP 第 5 号致投资者信清晰展示了当前顶级 AI 对冲基金的仓位共识与极端风险教训——7 月去杠杆危机印证了高波动赛道中杠杆与流动性错配的致命性，而将 Anthropic 内部算力消耗的快速增长、高带宽内存/大容量 NAND 紧缺与「2027 年 AI 实验室营收迈向万亿美元、传统企业护城河全面贬值」画上等号，则包含明显的模型外推跳跃与持仓利益偏差…",
+        "takeaway": "MarketWatch/Morningstar 报道 Leopold Aschenbrenner 旗下 Situational Awareness LP 的 2026 年 Q3 致投资者信：基金在 2026 年 7 月遭遇杠杆回撤（Q3 净亏损 65%）后去杠杆重组至约 100 亿美元管理规模，截至 9 月 30 日年内仍录得 +88.5% 回报，并重申对 Anthropic 及 2027 年 AI 算力基建的看多押注",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.93,
         "origin_group": "radar",

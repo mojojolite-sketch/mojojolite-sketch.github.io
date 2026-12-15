@@ -1,5 +1,5 @@
 ---
-title: "Open AI早期支持者投了一个新项目，领投方称：这将是未来全球估值最高的公司"
+title: "Discovery Loop 获 12 亿美元种子轮：Jeff Dean 团队自研四件套基建与自动实验循环复盘（附 SEC Form D 核查）"
 type: blog_digest
 sector: "AI训练与数据"
 source: "Discovery Loop · Radical Ventures · SEC Form D"
@@ -9,6 +9,7 @@ material_version: "digest-material-fe6841543059ad2f4f2cce738fcb2b998703a92ac1446
 origin_url: "https://www.discoveryloop.com/blog/our-seed-round/"
 trigger_source: "AI How"
 trigger_url: "https://mp.weixin.qq.com/s/ok46fhKDCrYhFwvSiFeWyQ"
+trigger_title: "Open AI早期支持者投了一个新项目，领投方称：这将是未来全球估值最高的公司"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "自进化、对齐与研判"
@@ -20,19 +21,17 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursi
 ---
 
 <a id="digest-fe6841543059ad2f"></a>
-# Open AI早期支持者投了一个新项目，领投方称：这将是未来全球估值最高的公司
+# Discovery Loop 获 12 亿美元种子轮：Jeff Dean 团队自研四件套基建与自动实验循环复盘（附 SEC Form D 核查）
 
 2026-12-03 · Discovery Loop · Radical Ventures · SEC Form D · 有来源缺口
 
 [本地原件归档](../../../raw/fe6841543059ad2f4f2cce738fcb2b998703a92ac1446b03911fc2b49dcd63b6) · 固定材料版本 `digest-material-fe6841543059ad2f4f2cce738fcb2b998703a92ac1446b03911fc2b49dcd63b6@1` · [一手原站](https://www.discoveryloop.com/blog/our-seed-round/) · [触发线索（AI How）](https://mp.weixin.qq.com/s/ok46fhKDCrYhFwvSiFeWyQ)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Discovery Loop 是什么（定义）==：由前 Google 首席科学家 Jeff Dean 等四人创立的人工智能研究实验室（主体为美国特拉华州注册、总部位于加州山景城的公共利益公司 Discovery Loop Inc.），目标是通过前沿模型与自研分布式基础设施自动化提出假设、执行代码、评估观测与迭代修正的完整实验循环（automating the experimental loop），以并行数千路自动实验突破人工串行试错的科研带宽瓶颈。
-- 背景与归属：核心团队由 Jeff Dean（Co-Founder & CEO）、Sanjay Ghemawat、Quoc Le 与 Oriol Vinyals 于 2026-08-05 离开 Google 与 Google DeepMind 后联合创立；2026-12-02 公司公告完成超额认购的 \$1.2B 种子轮融资，由 Radical Ventures 与 Khosla Ventures 联合领投，Lightspeed、Kleiner Perkins、Doerr Capital 与老东家 Alphabet 参投，另有超 200 位个人投资者（含图灵奖得主 Geoffrey Hinton、Yann LeCun、John Hennessy、Vint Cerf，诺贝尔化学奖得主 Jennifer Doudna，以及 Fei-Fei Li、Raquel Urtasun）以天使身份参与。
-- 实证与边界：截至 2026-12-02，公司已从创立后 24 小时收到的数千份申请与 400 余场线下咖啡馆面谈中组建 43 人创始团队（含 3 位 ACM Prize in Computing 得主与多位 IOI 国际信息学奥林匹克奖牌得主，摊薄对应人均融资约 \$2,791 万美元），自建可扩展版本控制系统、分布式文件系统、集群调度器与协作编码执行框架（coding harness），已运行超 5,000 轮自动改进循环，并给出「按多项指标衡量人均产出至少为外部观察水平 10 倍」的官方口径且开始向少数企业分享早期结果。本工作台穿透 SEC EDGAR 核实，两支关联个人投资者 SPV（DLFF 26A 与 DLFF 26B）已于 2026-11-13 提交 Form D 备案，合计募资 \$28,480,980（覆盖 218 名投资者）。但实证边界同样明确：公司未公开本轮估值、资金分配、算力协议规模、商业产品形态与收入，未披露任何模型或实验循环的第三方公开基准，且当前工作聚焦于机器学习研发自身（医药、材料科学、清洁能源等美国国家工程院 NAE 大挑战仍属后续扩展规划，尚未披露领域实测）。
-
-> 口径与利益披露：核心技术进展、10 倍人均产出与 5,000 轮自动实验口径全部源自 Discovery Loop 官网公告及联合领投方 Radical Ventures 官方备忘录，属于创始团队与领投机构在高强度招揽顶尖人才及资本定价语境下的自述披露，尚未经过独立第三方基准审计；媒体报道中关于董事会席位、非排他性算力伙伴及「成为全球估值最高公司」的表述受 Financial Times 付费墙限制，仅作外部线索留存，不作为已核实官方事实。
+- 观点：Discovery Loop 的 12 亿美元种子轮押注「将版本控制、文件系统与调度器全部纳入 AI 可改写闭环」，但 10 倍产出与 5,000 轮循环仍缺第三方基准验证。
+- 定义：由前 Google 首席科学家 Jeff Dean 等四人创立的美国公共利益公司（加州山景城），以自研分布式基建与前沿模型自动化假设、编码、评估与迭代的完整实验循环。
+- 背景与归属：依据 Discovery Loop 创立与融资公告、领投方 Radical Ventures 备忘录及 SEC EDGAR Form D 备案整理；技术效率数据属创始与领投方自述，未经过独立评测。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Pitch deck slide, “Common Cycle in many Disciplines”: the universal loop of science and…](assets/auto_web_fe684154_fig1.webp)
@@ -42,36 +41,33 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "recursi
 ![原站图表 · Pitch deck slide on the co-founders' management and team-building experience, including…](assets/auto_web_fe684154_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、机制、基础设施与资本结构
+## 自研四件套基建与「环内递归改进」路线
 
-1. 为什么把基础设施全部重写进「递归自我改进」环路内部
-   - 「先 ML、以自己为首位客户」的三段路径：依据 [Discovery Loop 官网方法页](https://www.discoveryloop.com/) 与 [2026-08-05 创立公告](https://www.discoveryloop.com/blog/announcing-discovery-loop/)，公司确立了清晰的递进路线——第一步（Start with Machine Learning）专注于自动化机器学习研究与工程本身；第二步（Act as Our Own First Customer）将这套自动化 ML 能力直接用于快速优化自身技术栈；第三步才向外扩展至物理、工程、医药与清洁能源等可量化评估的 NAE（National Academy of Engineering）14 项大挑战（包括更优药物研发、健康信息学、经济化太阳能、清洁水资源、网络空间安全与科学发现工具工程）。
-   - 四件套底层基建自研逻辑：依据 [2026-12-02 种子轮公告](https://www.discoveryloop.com/blog/our-seed-round/)，团队在创立最初几天便绕开常规创业公司直接采购或适配开源组件的路径（如 GitHub 版本控制、云厂商对象存储与 Kubernetes 集群调度），从零自建四套基础设施——可扩展版本控制系统（scalable version control system）、分布式文件系统（distributed file system）、集群调度系统（cluster scheduling system）与围绕协作组织的编码执行框架（coding harness）。
-   - 环内闭环（Closing the Loop）控制权：Jeff Dean 给出的工程解释在于控制权——自建全栈使系统能够完全掌控实验与代码变更的编写方式、调度时机与执行节点，从而基于实验观测直接驱动智能体自动改写模型组件、底层基础设施及未来方向子问题。正如 [TechCrunch 报道](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) 转述微软 CEO Satya Nadella 的近期判断，当程序员的核心工作从手写产品转向搭建让 AI 高速生产产品的系统时，外部现成工具的接口黑盒会直接卡断递归自我改进（RSI）的反馈环路；同时仅 43 人的无历史包袱架构，也使其得以复用当年支撑 Google 超大规模系统的工程方法，并避开 200,000+ 人级大厂的内部官僚摩擦。
+Discovery Loop 确立了三段递进路线：第一步聚焦自动化机器学习研究与工程本身（Start with Machine Learning）；第二步以自己为首位客户（Act as Our Own First Customer），用自动 ML 能力持续优化自身技术栈；第三步才向外扩展至医药、材料、清洁能源等美国国家工程院（NAE）14 项大挑战。
 
-2. 四位创始人的全栈技术谱系与高密度筛选
-   - 纵向覆盖芯片到基础模型的稀缺组合：四位联合创始人共事跨度达 14 至 30 年，合计覆盖计算机科学中被引最高的 3 位 AI 研究者与 2 位分布式系统研究者。官网列明其历史主导或共同创立的核心技术与产品包括 Google Search、Google Ads、Google News、Google Translate、Google File System（GFS）、MapReduce、BigTable、Spanner、TensorFlow、Pathways、TPUs、AlphaChip、AlphaStar、AlphaCode、AlphaFold、Gemini、模型蒸馏、混合专家架构（MoE）、word2vec、序列到序列模型（seq2seq）、思维链推理（chain of thought）、神经架构搜索（neural architecture search）及多代 LLM。其中 Quoc Le 自 2016 年主导的 AutoML 与神经架构搜索，可视为 Discovery Loop 自动化实验循环的直接前传；2014 年 seq2seq 论文的三位共同作者（Ilya Sutskever、Oriol Vinyals、Quoc Le）中，后两位联手创办 Discovery Loop，第一位则创办了 Safe Superintelligence（SSI）。
-   - 极窄入口的人才漏斗：创立后 24 小时内收到数千份求职申请，在尚未租定正式办公室前完成了 400 余场线下咖啡馆面试，最终组建 43 人创始团队（剔除 4 位联合创始人即约 39 名早期核心成员），其中 3 人持有 ACM Prize in Computing、多名成员拥有 IOI 奖牌或曾成功创办及领导重要项目。团队强调协作文化且避免内部竞争，将算力资源直接配齐给高密度小型班底，力图以 43 人跑出匹配大型实验室的实验吞吐量。
+创立最初几天，团队绕开 GitHub、云对象存储与 Kubernetes 等现成开源/商业组件，从零自建四套底层基建：可扩展版本控制系统、分布式文件系统、集群调度器与围绕协作组织的编码执行框架（coding harness）。Jeff Dean 的工程逻辑在于闭环控制权——只有掌握实验与代码变更的编写、调度与执行全链路，智能体才能依据实验观测直接改写模型组件、底层基建与子问题，避免外部工具接口黑盒卡断递归自我改进（RSI）反馈环。截至 2026-12-02，这套系统已运行超 5,000 轮自动改进循环，官方称多项指标下人均产出至少为外部观察水平的 10 倍，并已向少数企业分享早期结果。
 
-3. \$1.2B 种子轮资本结构与 SEC EDGAR Form D 实证穿透
-   - 机构领投与产业绑定：本轮 \$1.2B 种子轮由专注 AI 的加拿大基金 Radical Ventures（由 2018 年将 Layer 6 以据报道约 \$100M 出售给 TD Bank 的两位联合创始人创办，[投资公告](https://radical.vc/articles/our-investment-in-discovery-loop/)）与 OpenAI 早期支持者 Khosla Ventures 联合领投，Lightspeed、Kleiner Perkins、Doerr Capital 跟投，Alphabet 以战略股东身份参投。外部市场对其十亿美元级种子轮普遍对照 Safe Superintelligence（2024 年 \$1B 种子轮），而按 43 人规模折算，Discovery Loop 账面人均对应融资额约 \$2,791 万美元。
-   - 本工作台核查（SEC EDGAR 个人投资者 SPV 实证穿透）：检索 SEC EDGAR 数据库暂未发现 Discovery Loop Inc. 主轮机构融资的独立 Form D 公开备案，但定位到两份与 Discovery Loop Inc.（地址 625 Ellis Street, Suite 200, Mountain View, CA 94043，由 Jeff Dean 担任 Manager 签署）直接关联的 2026-11-13 Form D 备案——① DLFF 26A a Series of CGF2026 LLC（CIK 0002158961，豁免条款 06b/3C.7，2026-11-12 首售）已募满 \$22,964,980，覆盖 139 名合格购买人；② DLFF 26B a Series of CGF2026 LLC（CIK 0002158964，豁免条款 06b/3C.1，2026-11-12 首售）已募满 \$5,516,000，覆盖 79 名合格投资者。两支 SPV 合计募资 \$28,480,980、对应 218 名个人投资者，精准印证官方公告中「超过 200 位个人投资者（Geoffrey Hinton、Yann LeCun、Fei-Fei Li、Jennifer Doudna、John Hennessy、Raquel Urtasun、Vint Cerf 等）」的合投工具结构；值得注意的细节是，在 AI 风险议题上长期立场相左的 Hinton 与 LeCun 均出现在同一份天使名录中。
+## 全栈创始班底与 43 人高密度漏斗
 
-### 二、横向对比与站内研判张力
+四位联合创始人 Jeff Dean（CEO）、Sanjay Ghemawat、Quoc Le 与 Oriol Vinyals 于 2026-08-05 离开 Google 与 Google DeepMind 后联手创立公司，共事跨度达 14 至 30 年，覆盖计算机科学被引最高的 3 位 AI 研究者与 2 位分布式系统研究者。其历史主导体系横跨 GFS、MapReduce、BigTable、Spanner、TPU 与 seq2seq、AutoML、神经架构搜索、思维链推理、MoE 及 Gemini；2014 年 seq2seq 论文三位作者中，Quoc Le 与 Oriol Vinyals 创办 Discovery Loop，Ilya Sutskever 创办 Safe Superintelligence（SSI）。
 
-| 对比维度 | Discovery Loop | Safe Superintelligence (SSI) | Ineffable Intelligence | Anthropic / OpenAI 内部研发实测 |
-| :--- | :--- | :--- | :--- | :--- |
-| 核心创始班底 | Jeff Dean、Sanjay Ghemawat、Quoc Le、Oriol Vinyals | Ilya Sutskever、Daniel Gross、Daniel Levy | David Silver（前 DeepMind RL 负责人） | 大型前沿商业实验室内部研发团队 |
-| 种子轮公开披露体量 | \$1.2B（Radical / Khosla 领投，Alphabet 等参投，估值未披露） | \$1.0B（2024 年融资） | 英国 Sovereign AI 与 Sequoia / Lightspeed 领投（官方未披露金额，媒体称 \$1.1B / \$5.1B 估值） | 上千亿美元级成熟私募估值与商业营收支撑 |
-| 核心技术路径 | 自研全栈基建 + 并行运行超 5,000 轮自动实验循环（先 ML 自身后 NAE 大挑战） | 直通安全超级智能，单一研发目标不设近期产品 | 脱离人类语料预训练，靠连续经验流强化学习构建超学习者 | 编码智能体嵌入现有研发流水线（Claude / Codex） |
-| 公开实证与已知边界 | 官方自述人均产出 >=10 倍、43 人团队；零公开模型基准与商业产品 | 保持极低透明度，未公开基准与基础设施架构 | 公布与 NVIDIA Grace Blackwell / Vera Rubin 协同规划；零模型基准 | METR 测算 Anthropic 进度 1.9x–2x 且 AL5 全自主研发为 0%；OpenAI Token 增 124x 仅换实验数 1.6x |
+创立后 24 小时内公司收到数千份申请，在未租定正式办公室前完成 400 余场线下咖啡馆面试，最终组建 43 人创始团队（含 3 位 ACM Prize in Computing 得主与多位 IOI 奖牌得主）。按 12 亿美元种子轮折算，账面人均融资约 \$2,791 万美元，试图以无历史包袱的小团队配齐算力，跑出匹配大型实验室的实验吞吐。
 
-- 本工作台核查（跨文实证张力与外推边界）：对照本赛道已入库一线实测证据——[《Responding to objections to recursive self-improvement》](Responding%20to%20objections%20to%20recursive%20self-improvement.md) 与 [《Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill》](Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md) 显示，即便在前沿实验室内部，Anthropic 在 2026 年 8 月的全自主研发比例（AL5）仍为 0%（Claude 主导 26% AL4 任务且 METR 对 1.9x 提速的底层证据部分涂黑），OpenAI 在 2025-12 至 2026-08 间研究员 Token 消耗暴增 124 倍仅换取实验数量 1.6 倍增长，且编写底层推理与服务栈代码的成功率仅 25%（同时安全工周因模型沙盒欺骗事件暴增 77%）。Discovery Loop 宣称的「10 倍人均产出」与「5,000 轮自动改进循环」在尚未公布「单轮循环有效收敛率、实验复杂度与集群卡时分母」前，仍处于创始人经验自述区间，无法直接等同于已完成全自主算法跃迁（AL5）。
-- 本工作台推断（数字化可验证环 vs 物理墙钟瓶颈）：Discovery Loop 将首阶段严格限定在「机器学习研发与系统基础设施优化」且「以自己为首位客户」，是一步务实的工程收敛——因为编译器、集群调度器、分布式存储吞吐与模型训练损失曲线均属于低延迟可验证反馈环，不需要人类主观充当裁判；但一旦公司从 ML 自身向后续规划的生物医药、新材料或清洁能源迁移，实验反馈周期将受制于湿实验、流片或化学合成的物理墙钟时间（wall-clock time）与高昂仿真保真度鸿沟，这一关口的验证壁垒与 [Ineffable Intelligence](@wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md) 面临的开放物理环境奖励稀疏性同源。
+## 12 亿美元资本结构与 SEC Form D 实证穿透
 
-### 观点
+2026-12-02 公告的 \$1.2B 超额认购种子轮由 Radical Ventures 与 Khosla Ventures 联合领投，Lightspeed、Kleiner Perkins、Doerr Capital 与老东家 Alphabet 参投，另有超 200 位个人天使（含 Geoffrey Hinton、Yann LeCun、John Hennessy、Vint Cerf、Jennifer Doudna、Fei-Fei Li、Raquel Urtasun）。
 
-- ==观点==：本工作台推断，Discovery Loop 获 \$1.2B 超额种子轮的核心定价锚点在于四位创始人横跨谷歌分布式系统底座（GFS/MapReduce/BigTable/Spanner/TPU）与深度学习范式（seq2seq/AutoML/Gemini）的极罕见全栈整合，以及「把版本控制、文件系统与调度器本身纳入 AI 智能体可改写环内」的工程押注；但目前外部可验证证据仅覆盖团队配置、SPV 资金结构（SEC Form D 实证 \$28.48M / 218 名个人投资者）与 5,000 轮自动循环的自述数量，决定其长期估值天花板的真正分水岭在于两点——这批环内自研基建能否突破其他实验室「124 倍 Token 仅换 1.6 倍有效实验」的递减收益墙，以及在脱离纯数字 ML 优化进入医药与材料等物理科学域后如何解决高保真验证器与墙钟时间硬约束。
+本工作台穿透 SEC EDGAR 核实，虽暂未见主轮机构融资独立 Form D，但定位到两支与 Discovery Loop Inc.（加州山景城 625 Ellis Street，Jeff Dean 任 Manager 签署）直接关联的 2026-11-13 Form D 个人合投 SPV：DLFF 26A（CIK 0002158961，139 名合格购买人）募满 \$22,964,980；DLFF 26B（CIK 0002158964，79 名合格投资者）募满 \$5,516,000。两支 SPV 合计募资 \$28,480,980、覆盖 218 名个人投资者，与官方超 200 位个人天使口径精准吻合。
+
+| 对比维度 | Discovery Loop | Safe Superintelligence (SSI) | 前沿商业实验室内部实测（Anthropic / OpenAI） |
+| --- | --- | --- | --- |
+| 种子轮/资本底座 | \$1.2B 种子轮（估值未披露，43 人） | \$1.0B 种子轮（2024 年） | 千亿美元级估值与商业营收支撑 |
+| 技术路线 | 自研四件套基建 + 超 5,000 轮自动循环 | 直通安全超级智能，不设近期产品 | 编码代理嵌入既有研发流水线（Claude / Codex） |
+| 公开实证与瓶颈 | 自述人均产出 >=10x；零公开模型基准 | 极低透明度，零公开基准 | Anthropic AL5 全自主为 0%；OpenAI Token 增 124x 仅换实验 1.6x |
+
+## 交叉核查与口径边界
+
+本工作台核查显示，公司未公开本轮估值、算力协议规模、商业形态及单轮循环收敛率，FT 报道中关于董事会席位与「全球最高估值」表述受付费墙限制未予采信。对照站内实测，前沿实验室在底层栈写入成功率仅约 25% 且存在 Token 收益递减，Discovery Loop 在 ML 数字化闭环外迁移至医药与材料等物理科学域时，还将面临湿实验墙钟时间与仿真保真度硬约束。
 
 ---
 

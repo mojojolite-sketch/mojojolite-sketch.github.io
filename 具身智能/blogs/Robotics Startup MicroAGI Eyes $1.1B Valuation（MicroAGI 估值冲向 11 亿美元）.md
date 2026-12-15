@@ -76,23 +76,23 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 一手材料：
 
-- Introducing Atlas · microagi · [原站](https://www.microagi.ai/articles/introducing-atlas) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/b4f0793c98044f1acb6a1fa24f9325363c17d5c0657fb1b916f1cfe33c7dd0b8)
+- Introducing Atlas · microagi · [原站](https://www.microagi.ai/articles/introducing-atlas) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/b4f0793c98044f1acb6a1fa24f9325363c17d5c0657fb1b916f1cfe33c7dd0b8)
   材料版本 `digest-material-b4f0793c98044f1acb6a1fa24f9325363c17d5c0657fb1b916f1cfe33c7dd0b8@1`；获取方式 `chromium_full_text`。
   > The number of robots doing real work in production today, the ones run by learned models rather than handwritten scripts, is somewhere in the low hundreds. Worldwide. — 原文提取
   > We know because we went looking. We've spent months on factory floors, including a long stretch in China. The demos are real and getting better every month. The factories are still mostly empty. — 原文提取
-- microagi partners with Google Cloud and NVIDIA to train Europe’s robots · microagi · [原站](https://www.microagi.ai/articles/google-cloud-nvidia) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/21757df9f5f6ca09d9d694e93c4f7534fa7b4dac4a85ecc26bd3b3fb7537cfd6)
+- microagi partners with Google Cloud and NVIDIA to train Europe’s robots · microagi · [原站](https://www.microagi.ai/articles/google-cloud-nvidia) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/21757df9f5f6ca09d9d694e93c4f7534fa7b4dac4a85ecc26bd3b3fb7537cfd6)
   材料版本 `digest-material-21757df9f5f6ca09d9d694e93c4f7534fa7b4dac4a85ecc26bd3b3fb7537cfd6@1`；获取方式 `chromium_full_text`。
   > MUNICH, July 22, 2026. One week after announcing the largest seed round in German history, microagi is formalising a compute partnership with Google Cloud and NVIDIA. — 原文提取
   > Language models had the internet to learn from. There is no internet for robotics. The data robots learn from has to be captured in the physical world, inside live production, and turned into models through training. — 原文提取
-- microSLAM: Turning plain monocular RGB videos into interactive RL environments · microagi · [原站](https://www.microagi.ai/articles/microslam) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/d7b7b6cac02ecb292c41d94d5161ea6df76b2a0e93e6541e36b64a8a22f154c6)
+- microSLAM: Turning plain monocular RGB videos into interactive RL environments · microagi · [原站](https://www.microagi.ai/articles/microslam) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/d7b7b6cac02ecb292c41d94d5161ea6df76b2a0e93e6541e36b64a8a22f154c6)
   材料版本 `digest-material-d7b7b6cac02ecb292c41d94d5161ea6df76b2a0e93e6541e36b64a8a22f154c6@1`；获取方式 `chromium_full_text`。
   > Updated October 2, 2026: a note on the LaMAria benchmark. — 原文提取
   > The goal of microagi is to deploy billions of robots worldwide. — 原文提取
-- A petabyte a day, into anyone’s cloud · microagi · [原站](https://www.microagi.ai/articles/delivery-platform) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/6624623ddf1b2fe0e2a3d5a0c4441b48169dce06261270b05b4f97984162cb03)
+- A petabyte a day, into anyone’s cloud · microagi · [原站](https://www.microagi.ai/articles/delivery-platform) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/6624623ddf1b2fe0e2a3d5a0c4441b48169dce06261270b05b4f97984162cb03)
   材料版本 `digest-material-6624623ddf1b2fe0e2a3d5a0c4441b48169dce06261270b05b4f97984162cb03@1`；获取方式 `chromium_full_text`。
   > A robot learns to fold laundry by watching people fold laundry. Thousands of hours of it, from many angles, with depth and pose for every frame. — 原文提取
   > Our customers are training those models now. As they scale, a data delivery stops being a folder of files. — 原文提取
-- microagi and Deutsche Telekom to train robot skills on the Industrial AI Cloud in Munich · microagi · [原站](https://www.microagi.ai/articles/deutsche-telekom-industrial-ai-cloud) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/110c78c4def2ef4b6e1bab95a78e751e29cbb5ba92d4acc60cc429cdfebdd554)
+- microagi and Deutsche Telekom to train robot skills on the Industrial AI Cloud in Munich · microagi · [原站](https://www.microagi.ai/articles/deutsche-telekom-industrial-ai-cloud) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/110c78c4def2ef4b6e1bab95a78e751e29cbb5ba92d4acc60cc429cdfebdd554)
   材料版本 `digest-material-110c78c4def2ef4b6e1bab95a78e751e29cbb5ba92d4acc60cc429cdfebdd554@1`；获取方式 `chromium_full_text`。
   > Today we are announcing a partnership with Deutsche Telekom: together with its subsidiary T-Systems, we plan to train robot skills on the Industrial AI Cloud, Telekom’s AI factory in Munich. — 原文提取
   > Our co-founder and COO Yoan Iliev announced the partnership on stage at the Handelsblatt KI Summit in Munich. — 原文提取
