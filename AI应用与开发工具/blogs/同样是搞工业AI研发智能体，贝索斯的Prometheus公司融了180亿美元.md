@@ -25,43 +25,35 @@ origin_domain: "press"
 
 [本地原件归档](../../../raw/c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98) · 固定材料版本 `digest-material-c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98@1` · [一手原站](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Project Prometheus 是什么（定义）==：由 Jeff Bezos 与 Vik Bajaj 联合创立的物理 AI 通用工程智能体（Artificial General Engineer, AGE）研发公司，致力于构建端到端多物理场仿真与制造工艺协同工具，将复杂实体产品从三维几何设计、物理场验证到可制造性工艺规划压缩进统一 AI 闭环，填补通用大语言模型（LLMs）因缺乏真实物理实验数据与三维时空物理约束而无法胜任硬核工业研发的缺口。
-- 背景与归属：据 [CNBC《Squawk on the Street》专访文字稿](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)（2026-06-11，主持人 David Faber）、[TechCrunch](https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/)（2026-06-11）、[SiliconANGLE](https://siliconangle.com/2025/11/26/jeff-bezos-project-prometheus-reportedly-acquires-ai-startup-general-agents/)（2025-11-26）及 [Proactive / The Market Reporter](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html)（2026-03-20，摘要自 The Wall Street Journal）四份公开资料，Project Prometheus 由 Jeff Bezos（Amazon 执行董事长兼最大个人股东、Blue Origin 创始人）与 Vik Bajaj（Alphabet Inc. 旗下生命科学部门 Verily 前联合创始人）于 2024 年末启动合作，并于 2025 年 11 月公开亮相，二人共同出任联合创始人兼联席 CEO（Co-Founders & Co-CEOs）。公司目前拥有约 150 名员工，分布于 San Francisco、London 与 Zurich；2025 年 11 月媒体披露其首轮融资为 \$6.2B（Jeff Bezos 承担主要出资），2026 年 6 月完成 \$12B B 轮融资（Series B，投后估值约 \$41B），投资方包括 Bezos 本人以及 JPMorgan Chase、Goldman Sachs 与 BlackRock 等机构。此外，公司已收购桌面操控智能体初创公司 General Agents。在关联交易边界上，Bezos 明确表示 Prometheus 独立运营，与 Amazon 及 AWS 在算力租赁或潜在数据中心工程优化上的往来均遵循公平交易原则（arm's length）。
-- 实证与边界：已披露的量化里程碑集中于资本与团队规模——累计披露融资达 \$18.2B（\$6.2B 首轮 + \$12B B 轮），估值约 \$41B，团队由 2025 年 11 月的逾 100 人扩展至 2026 年 6 月的约 150 人；Bezos 称内部已在部分特定仿真基准上跑出显著快于传统工程软件的计算速度，长期目标是面向占全球 GDP 约 60%、体量约 \$70T 的物理经济，将喷气发动机等复杂装备逾 10 年的研发周期缩短至数年至 1 年，并在约 10 年尺度产生显著产业变革（让日常 99.9% 停留在构想阶段的发明具备落地可能）。商业与数据披露边界同样明显：截至目前尚无任何公开付费客户、商用营收、外部可复核仿真基准指标或明确产品发布时间表（Bezos 直言产品上线、IPO 与 C 轮融资均处于过早阶段）；同时存在三项一手核验缺口——① \$6.2B 首轮与 \$12B B 轮融资及 \$41B 估值均未见 SEC Form D 备案或官方书面条款书，CNBC 文字稿亦明确标注为 unofficial transcript；② General Agents 收购对价未披露，Bezos 正在探索设立的 \$100B 独立制造业转型并购基金及 JPMorgan \$10B 经济韧性基金均未完成募资关闭；③ 2024 年末隐身启动与 2025 年 11 月公开亮相之间的法定注册设立日期尚缺工商章程文件印证。
-
-> 口径与利益披露：核心一手材料为 Jeff Bezos 与 Vik Bajaj 在 \$12B B 轮融资收官节点接受 CNBC 的独家电视专访文字稿，受访动机包含澄清外界对「造机器人或世界模型」的误读、向制造业与资本市场阐释「物理 AI 通用工程智能体」路线并对接产业伙伴，对内部仿真进度、产品路线图与实业并购架构均保留战略模糊；其余报道均援引该专访或匿名知情人士，缺乏独立审计与监管披露背书。
-
-### 一、机制与关键数据
-
-1. 问题定义：面向实体经济「Dream-Build Loop」的端到端工程智能体
-- 突破传统软件工程边界：Vik Bajaj 指出，Prometheus 服务的客户主体是构建船舶、桥梁、土木结构、芯片设备与能源系统的实体工程师，而非单一软件程序员（[CNBC Transcript](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)）。以喷气发动机为例，概念设计、原型制造验证到涵盖数十万道工艺的大规模量产，传统流程需要数千名工程师耗时 10 年以上；类似地，ASML 制造极紫外光刻机（及未来潜在氦离子束等下一代光刻路径）、高密度电池与光伏技术（如自 1970 年代 Jimmy Carter 时期 White House 安装太阳能板以来的漫长演进）均受困于物理原型试错周期。
-- 全制造工艺面与 CAD 定位演进：Bezos 与 Bajaj 强调，即便是日常消费电子产品（如 iPhone），其供应链也汇聚了数千种制造工艺——从可追溯至青铜时代（Bronze Age）的铸造工艺，到数百种焊接、冲压、锻造、3D 打印、CNC 数控铣削与现代光刻。Prometheus 试图在计算机内部完整模拟三维几何形状、装配体关系以及随时间演化的三维力与物理场（three-dimensional forces and fields），并在设计起点即嵌入可建造性与可制造性约束。针对 AutoCAD 等传统计算机辅助设计软件是否会被取代，Bajaj 表示 CAD 在飞机与喷气发动机领域仍将作为记录系统（system of record）存在，但行业需要重写从草图设计、计算机仿真预测到制造落地的端到端交互方式。
-
-2. 技术壁垒：专有物理实验数据自建、大算力投入与 VLA 桌面操控并购
-- 为何通用大语言模型难以直接跨界：面对主持人以 OpenAI Codex、Claude Code、Mythos 等高速演进的编程与推理模型作为对照，Bezos 用「阅读一千本关于体操的书仍无法成为体操运动员」作比，指出 ChatGPT 及现有 LLMs 依赖互联网既有人类文本与代码语料，长于知识工作（knowledge work），而实体工程需要截然不同的三维物理与工艺经验数据。Prometheus 的核心资本投向之一（占 \$18.2B 巨额融资的相当比重）正是高成本自建并获取公网无法抓取的专有数据集，并采购大规模 GPUs 算力集群支撑多物理场模型训练与仿真。
-- 收购 General Agents 补齐操作层与 VLA 架构：据 [SiliconANGLE](https://siliconangle.com/2025/11/26/jeff-bezos-project-prometheus-reportedly-acquires-ai-startup-general-agents/) 转引 Wired 与 The New York Times 的报道，Project Prometheus 已于 2025 年 6 月左右收购低调的计算机操控智能体初创公司 General Agents（联合创始人包括前 Google DeepMind 研究员 Sherjil Ozair 与前 OpenAI Group PBC 研究员 William Guss，二人连同数名核心成员一并加入）。General Agents 此前开发了桌面操作智能体 Ace（基于自研基础模型 ace-control-small 与 ace-control-medium，可自主完成视频剪辑、跨软件复制数据与预订行程等操作，并自称部分任务表现优于 OpenAI Operator）；其招聘披露底层采用机器人领域常见的 VLA（Video-Language-Action，视频—语言—动作）架构，既可赋予 AI 操控现有工业软件界面（如 CAD/CAE 工具链）的能力，也指向工业机器人制造执行端的算法复用。The New York Times 亦提及 Prometheus 规划了类似 Periodic Labs Inc.（此前融资 \$300M 建设机器人自主科学实验室以生成训练数据）的实验数据采集路径。
-
-3. 组织结构、算力采购与独立制造并购设想
-- 联席 CEO 机制与高密度小团队：Bezos（自卸任 Amazon CEO 后首次重返一线运营岗位，将大部分工作时间投入 Prometheus，其余精力分配给 Blue Origin 的 New Glenn 火箭恢复发射与 Amazon AI 事务）与 Bajaj 不设业务割裂，每日多次高频沟通并共同参与所有重大决策。公司借助 AI 工具杠杆维持约 150 人的精干配置，团队跨越 AI 研究员与具备真实物理制造经验的一线工程师，后者负责定义关键工业问题并校准结果评审标准。
-- 多元算力采购与潜在实业收购联动：面对全球算力紧缺，Bezos 与 Bajaj 确认 Prometheus 从包括 AWS 在内的多家供应商获取算力，并提出超大规模云厂商建设数据中心本身即是一种制造过程，未来亦是 Prometheus 工具的潜在应用领域。针对外界关注的「私募式实业收购」传闻，Bezos 在 CNBC 专访中承认可能参股或收购部分制造企业以部署自研技术并改造生产流程，但称计划仍在推进；[Proactive / The Market Reporter](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html) 摘要的 The Wall Street Journal 报道进一步指出，Bezos 正在探索设立一只独立于 Prometheus 的约 \$100B「制造业转型（manufacturing transformation）」基金，拟收购芯片制造、航空航天与国防企业，并已接洽大型资管机构及 Middle East、Singapore 主权财富基金，而 JPMorgan Chase 亦初步讨论以其 \$10B 经济韧性基金参与支持（Financial Times 与 Reuters 亦曾报道 Prometheus 在全球多地密集招募 AI 人才）。
-
-### 横向对比
-
-| 机构 / 技术路线 | 资金与商业化锚点 | 技术机制与数据入口 | 验证状态与主要边界 |
-| --- | --- | --- | --- |
-| Project Prometheus（重资产端到端 AGE） | 累计披露融资 \$18.2B（\$6.2B + \$12B），投后估值约 \$41B；约 150 人 | 自建物理实验数据集 + 大规模算力仿真，结合 General Agents（Ace / VLA 架构）操控工程软件并规划自动化实验采样 | 仅见内部仿真加速口头表述；尚无公开客户、商用产品或 Form D 备案，\$100B 独立制造并购基金仍在接洽中 |
-| Arda Industries（设计至产线工艺规划，来自工作台对照图谱） | 媒体披露融资 \$230M，估值 \$1.5B | 跳过底层整机多物理场重仿真，提供「设计图 → 可产工艺规划」四步制造 AI 助手，维护产线单一真相源 | 已在防务制造企业 Anduril 部署并自述实现 5–10 倍工程规划效率；尚属单点高客单验证，缺乏独立审计泛化评估 |
-| Xometry（NASDAQ: XMTR，制造报价与撮合平台，来自工作台对照图谱） | 上市公司；2026Q3 营收 \$252.4M（+40% YoY），单季首次实现 GAAP 盈利 \$1.9M，获西门子 \$50M 入股 | 图神经网络 DFM 实时报价连接 9.38 万买家与 4,200+ 工厂，并原生嵌入西门子 NX / Solid Edge | 真实交易订单流驱动的数据飞轮已通过财务盈利验证；聚焦制造报价与产能匹配，不涉足上游整机物理架构研发 |
-| Periodic Labs Inc.（自主实验数据工厂，来自一手报道对照） | 媒体披露融资 \$300M | 通过机器人自主实验室直接运行物理/科学实验并采集高保真数据，反哺底层科学模型训练 | 专注实验科学数据闭环构建，未披露面向大型跨行业制造工程软件的商业交付体系 |
-| 通用编程与桌面智能体（OpenAI Codex / Claude Code / Operator） | 依托通用大模型平台生态持续迭代 | 基于公网海量代码与文本语料训练，擅长软件开发与通用界面任务执行 | 缺乏复杂三维装配体、时变物理场与非公开制造工艺失效库，无法直接承担如 Tesla 制造仿真或航空发动机的物理可靠性验证 |
-
-### 观点
-
-- ==观点==：本工作台推断，Project Prometheus 以 \$18.2B 融资体量与 150 人的高密度研发团队切入物理 AI，核心壁垒在于用巨额资本强行补齐公网缺失的专有物理实验数据集与多物理场算力底座，但其 \$41B 估值及配套探索的 \$100B 实业收购构想同时暴露了商业化路径的约束——纯工业软件订阅难以独自消化如此庞大的资本开支，公司大概率需要通过深度绑定高附加值重资产制造企业或股权级工艺改造来兑现回报；在 10 年尺度端到端 AGE 全面成熟前，像 Xometry 依托真实工厂报价订单流、或 Arda 切入产线工艺规划切片的轻资产路径，在近期现金流验证与工程数据闭环上具备更高的确定性。
+- 观点：Jeff Bezos 与 Vik Bajaj 创立的 Project Prometheus 以累计 \$18.2B 融资与约 \$41B 估值切入物理 AI 通用工程智能体（AGE），试图自建公网缺失的物理实验数据与多物理场底座；但纯软件订阅难消化巨额投入，配套探索 \$100B 实业并购基金折射出重资产改造诉求。
+- 定义：Project Prometheus 研发端到端多物理场仿真与制造工艺协同工具（Artificial General Engineer, AGE），将复杂实体装备从三维几何设计、时变物理场验证到可制造性规划压缩进统一 AI 闭环。
+- 背景与归属：综合 CNBC 2026-06-11 独家专访文字稿、TechCrunch、SiliconANGLE 与 WSJ 摘要报道；联席 CEO 为 Jeff Bezos（Amazon 董事长、Blue Origin 创始人）与 Vik Bajaj（前 Verily 联合创始人），团队分布于旧金山、伦敦与苏黎世。
 
 ![物理 AI 与工业智能体三条商业路径对比：Prometheus（\$18.2B）vs Arda Industries vs Xometry（\$252.4M Q3 营收）](assets/prometheus_vs_industrial_ai_peers.svg)
+
+## 巨额融资、Dream-Build Loop 与技术路线
+
+- 资本规模与组织架构：2024 年末隐身启动、2025 年 11 月亮相，首轮融资 \$6.2B（Bezos 主出资），2026 年 6 月完成 \$12B Series B（投后约 \$41B，参投方含 JPMorgan Chase、Goldman Sachs、BlackRock）。
+- 两位联席 CEO 共同决策，靠 AI 工具将团队保持在约 150 人高密度配置（AI 研究员与一线制造工程师混编），与 Amazon/AWS 算力往来遵循公平交易原则（arm's length）。
+- 面向 \$70T 物理经济的 Dream-Build Loop：针对占全球 GDP 约 60% 的实体经济，解决喷气发动机、ASML 光刻机与高密度电池逾 10 年的物理试错瓶颈（连 iPhone 都汇聚数千种铸造、焊接、CNC 与光刻工艺）；在计算机内模拟三维装配与时变力/物理场并前置可制造性约束，定位 AutoCAD 等传统 CAD 继续充当记录系统，重写从设计到制造的交互闭环。
+- 自建实验数据与收购 General Agents：Bezos 以“读千本体操书成不了体操运动员”点出通用 LLM（Codex、Claude Code）缺乏真实三维物理与失效工艺数据的短板，故将重金投向自建专有物理实验数据集与大规模 GPU 集群，并规划类似 Periodic Labs（融资 \$300M）的自动化实验采样。
+- 同时于 2025 年 6 月左右收购由前 DeepMind 与 OpenAI 研究员创立的 General Agents（开发桌面操作模型 Ace，采用机器人 VLA 架构，自称部分任务优于 OpenAI Operator），以操控现有 CAD/CAE 工业软件并复用于执行端。
+
+## \$100B 实业并购构想与工业 AI 三路径对照
+
+- 实业改造资本联动：Bezos 承认可能参股或收购制造企业部署自研技术，WSJ 披露其正探索设立独立于 Prometheus 的约 \$100B 制造业转型基金（接洽中东与新加坡主权基金及 JPMorgan \$10B 韧性基金），瞄准芯片、航宇与国防制造资产。
+- 三条工业 AI 路径横评：Prometheus 押注重资产端到端 AGE（\$18.2B 融资，尚无公开客户或营收，瞄准 10 年周期）；Arda Industries（融资 \$230M，估值 \$1.5B）跳过重物理仿真直切“设计图到产线工艺规划”，已在 Anduril 跑出 5–10 倍规划提效。
+- 上市公司 Xometry（NASDAQ: XMTR，26Q3 营收 \$252.4M +40%，首次 GAAP 盈利 \$1.9M，获西门子 \$50M 入股）则靠图神经网络报价与真实订单流跑通现金流飞轮。
+- 创立脉络与技术缺口定位：二人于 2024 年末启动合作并于 2025 年 11 月公开亮相，在 2026-06-11 CNBC《Squawk on the Street》接受 David Faber 专访时明确指出，通用大语言模型（LLMs）缺乏真实物理实验数据与三维时空物理约束，难以胜任硬核工业研发。
+- 并购与资本布局对照：据 TechCrunch（2026-06-11）、SiliconANGLE（2025-11-26）与 WSJ 摘要报道，公司一方面在完成 \$12B 新一轮融资的同时据报收购 AI 初创 General Agents，另一方面配套探索千亿美元级 AI 驱动制造收购基金以撬动实业变现闭环。
+
+## 交叉核查与口径边界
+
+- 本工作台核查四份公开报道：\$6.2B 首轮、\$12B B 轮与 \$41B 估值均未见 SEC Form D 备案，CNBC 稿标注为 unofficial transcript，General Agents 收购价与法定注册日期均未披露。
+- 截至 2026 年 6 月无任何公开付费客户、商用营收、外部可复核仿真基准或产品上线时间表，\$100B 制造基金亦未关账。
+- 本工作台推断：天量融资换来了自建物理实验数据的入场券，但在外部基准与标杆工厂落地前，估值高度透支远期实业改造预期。
 
 ---
 

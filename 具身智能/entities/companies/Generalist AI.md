@@ -41,7 +41,7 @@
 - GEN-1.6 / Accelerating Pretraining（Generalist AI）· [原站](https://generalistai.com/blog/gen-1.6) · [本地原件](../../../../raw/7e829333d5864299ac1d85f097c66becb1f1e567fa91259c16d20d57136f26a8) · 版本 `digest-material-7e829333d5864299ac1d85f097c66becb1f1e567fa91259c16d20d57136f26a8@1`
   > We’ve been improving our pretraining engine to produce more capable models faster. The result is GEN-1.6: a new class of models that outperform GEN-1.51 with 1.4% of the compute in 1 day, instead of 8 months. — 原文提取
 
-### [Generalist：百万小时数据的infra](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)
+### [Generalist AI 百万小时具身数据基建：UMI 同构硬件、流式存储与 GEN-1.5 相变](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)
 
 2026-11-09 · 来源：Modal Runtime 2026 · Generalist AI · 状态：有来源缺口
 
@@ -66,8 +66,8 @@
 - `not_disclosed`：未公开多模态长上下文 needle-in-a-haystack 评测的具体上下文窗口时长、测试任务清单及第三方可复现基准。 [线索](https://generalistai.com/blog/gen-1.6)（关联：[《GEN-1.6 / Accelerating Pretraining（GEN-1.6：加速具身预训练）》](../../blogs/GEN-1.6%20_%20Accelerating%20Pretraining.md)）
 - `pending_verification`：实体关系入库跳过 (Generalist AI --produces--\> GEN-1.5)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《GEN-1.6 / Accelerating Pretraining（GEN-1.6：加速具身预训练）》](../../blogs/GEN-1.6%20_%20Accelerating%20Pretraining.md)）
 - `pending_verification`：实体关系入库跳过 (Generalist AI --produces--\> GEN-1)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《GEN-1.6 / Accelerating Pretraining（GEN-1.6：加速具身预训练）》](../../blogs/GEN-1.6%20_%20Accelerating%20Pretraining.md)）
-- `not_disclosed`：Generalist AI 未公开 GEN-0（1,000h 微调，80%）、GEN-1（100h，99%）与 GEN-1.5（\<1h / 3–12s One-Shot）三代模型对比所使用的具体评测任务清单、成功判定标准及失败模式分布，尚无法排除跨代评测任务难度变化导致的分母漂移。（关联：[《Generalist：百万小时数据的infra》](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)）
-- `not_disclosed`：内部扩展版 Airflow 4 的控制面改造细节、Mega Uploader 的 PCIe/USB 拓扑图纸及 AV1 按帧字节偏移 DataLoader 的 GOP 索引实现均未开源或发表技术白皮书。（关联：[《Generalist：百万小时数据的infra》](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)）
+- `not_disclosed`：Generalist AI 未公开 GEN-0（1,000h 微调，80%）、GEN-1（100h，99%）与 GEN-1.5（\<1h / 3–12s One-Shot）三代模型对比所使用的具体评测任务清单、成功判定标准及失败模式分布，尚无法排除跨代评测任务难度变化导致的分母漂移。（关联：[《Generalist AI 百万小时具身数据基建：UMI 同构硬件、流式存储与 GEN-1.5 相变》](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)）
+- `not_disclosed`：内部扩展版 Airflow 4 的控制面改造细节、Mega Uploader 的 PCIe/USB 拓扑图纸及 AV1 按帧字节偏移 DataLoader 的 GOP 索引实现均未开源或发表技术白皮书。（关联：[《Generalist AI 百万小时具身数据基建：UMI 同构硬件、流式存储与 GEN-1.5 相变》](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)）
 
 - [《GEN-1.6 / Accelerating Pretraining（GEN-1.6：加速具身预训练）》](../../blogs/GEN-1.6%20_%20Accelerating%20Pretraining.md)：已核验 Generalist AI 官网一手全文（2026-12-08）及同源官方博客系列（GEN-0/GEN-1/GEN-1.5）。原文为约 1 分钟阅读的简报，未附技术论文、真机闭环成功率与具体算法变更。上下文自动提取的 NeXT 实为章节标题 Next Steps 的误匹配，与 NeXT 公司无关，故 entity\_profiles 返回空数组。
-- [《Generalist：百万小时数据的infra》](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)：已定位微信文章《Generalist：百万小时数据的infra》的直接上游一手原片（Modal Runtime 2026 峰会演讲：Kathleen Brandes《The High-Stakes Infrastructure Problems That Are Defining Robotics》，2026-10-01）及三位联创（Pete Florence、Andrew J. Barry、Andy Zeng）配套的 4 期一手音频/视频播客与 GEN-0/1/1.5 官方技术博客；逐层保留五层数据基础设施工程细节并嵌入物理/系统量纲复核与可反驳条件。
+- [《Generalist AI 百万小时具身数据基建：UMI 同构硬件、流式存储与 GEN-1.5 相变》](../../blogs/Generalist%EF%BC%9A%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%E6%95%B0%E6%8D%AE%E7%9A%84infra.md)：已定位微信文章《Generalist：百万小时数据的infra》的直接上游一手原片（Modal Runtime 2026 峰会演讲：Kathleen Brandes《The High-Stakes Infrastructure Problems That Are Defining Robotics》，2026-10-01）及三位联创（Pete Florence、Andrew J. Barry、Andy Zeng）配套的 4 期一手音频/视频播客与 GEN-0/1/1.5 官方技术博客；逐层保留五层数据基础设施工程细节并嵌入物理/系统量纲复核与可反驳条件。

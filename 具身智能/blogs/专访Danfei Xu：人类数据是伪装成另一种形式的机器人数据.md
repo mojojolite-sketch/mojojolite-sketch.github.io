@@ -27,13 +27,10 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 [本地原件归档](../../../raw/6b994c422a6b5ed6332abda16ec1d5b63ec609df2cc1b637063d998161f90937) · 固定材料版本 `digest-material-6b994c422a6b5ed6332abda16ec1d5b63ec609df2cc1b637063d998161f90937@1` · [一手原站](https://arxiv.org/abs/2602.16710)
 
-### 定义、背景归属与实证边界
-
-- ==EgoScale 是什么（定义）==：由 NVIDIA GEAR 团队联合 University of California, Berkeley 与 University of Maryland 提出的跨具身灵巧操作（Dexterous Manipulation）迁移框架，将 20,854 小时第一视角人类操作视频（Diverse Egocentric Human Data）统一映射至相对腕部 SE(3) 运动与 22-DoF Sharpa 灵巧手关节动作空间，通过「大规模人类视频预训练 + 轻量人机对齐中训（Human-Robot Mid-Training Data）」把人类日常行为转化为可预测缩放的机器人运动先验，以此突破高自由度灵巧手遥操作样本匮乏的瓶颈。
-- 背景与归属：已归档一手原文为研究论文 [EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data](https://arxiv.org/abs/2602.16710)（[NVIDIA 项目主页](https://research.nvidia.com/labs/gear/egoscale/)，2026 年 2 月 18 日提交 arXiv）；共同第一作者为 Ruijie Zheng、Dantong Niu（NVIDIA、UC Berkeley）与 Yuqi Xie（NVIDIA），项目负责人（Project Lead）为 Yuke Zhu、Danfei Xu 与 Linxi Fan（均隶属 NVIDIA），合作作者包含 Trevor Darrell、Letian Fu（UC Berkeley）、Jing Wang、Mengda Xu、Yunfan Jiang、Fernando Castañeda、Fengyuan Hu、You Liang Tan 及 Furong Huang（University of Maryland）。
-- 实证与边界：在 Galaxea R1Pro 双 7-DoF 机械臂配 22-DoF Sharpa Wave 灵巧手的五项高灵巧任务（Highly Dexterous Tasks）上，Human Pretrain + Midtrain 取得 0.83 平均任务完成分（Task Completion Score）与 56% 平均绝对成功率，较无预训练基线（0.24 / 2%）分别绝对提升 59 个百分点（论文正文中表述为超 55%）与 54 个百分点；在仅 1 条真机示教（辅以每物体 100 条对齐人类示教）的 1-shot 泛化（One-Shot Generalization）设定下，折衬衫（Fold Shirt）与拧瓶盖分别实现 88% 与 55% 成功率；跨构型迁移至配备 7-DoF 三指手的 Unitree G1 两项任务时，绝对成功率均比无人类预训练基线高出超 30%。实证边界包括：① Scaling 曲线仅观测至 20k 小时且依赖 256 块 GB200 GPUs 预训练与 50 小时对齐人机中训（单独人类预训练在五项任务上的平均成功率为 38%，低于叠加中训后的 56%）；② 1-shot 适应仍额外使用每物体 100 条对齐人类轨迹，尚非纯无额外示教的零样本迁移；③ R1Pro 真机评测固定了底盘与躯干并采用图像叠加（image-overlay）辅助初始摆位，每个方法训练 2 个随机种子、多数任务每检查点测 10 次（拧瓶盖按 4 种瓶型测试，第 3.1 节记为每瓶 4 次共 16 次、附录 B 记为 12 次），暂未验证移动全身长程及强接触工业装配场景；④ Danfei Xu 于 2026 年 2 月 26 日在 X 平台发布的长文受登录墙阻断未归档开放全文，工作区亦未收录独立专访逐字原件，本拆解严格依据已归档论文原文展开。
-
-> 口径与利益披露：该研究署名与版权归属 NVIDIA，架构沿用团队自研的 GR00T N1 路线并在 NVIDIA GB200 集群完成大规模训练，发布方具有验证自家硬件算力需求与基础模型技术路线的第一方激励；文中全部量化结果均出自作者自建真机评测集，尚未经第三方独立实验室在低算力条件下的复现审计。
+## 观点
+- 观点：英伟达 GEAR 团队以 20,854 小时人类第一视角视频与对齐操作数据训练 GR00T N1 灵巧手 VLA，验证人类操作数据规模遵循对数线性缩放律，可将 22 自由度真实灵巧手五项任务平均完成度由 0.24 推升至 0.83，但 1-shot 迁移仍依赖每个物体 100 条对齐人类演示与 256 张 GB200 算力门槛。
+- 定义：EgoScale（arXiv:2602.16710，2026-02-18）是面向灵巧手操作的大规模第一视角人类数据预训练与人机对齐中期训练框架，以相对手腕 SE(3) 位姿与 22 自由度重定向关节角作为统一动作空间。
+- 背景与归属：一作 Ruijie Zheng、Dantong Niu（NVIDIA/UC Berkeley）与 Yuqi Xie，负责人 Yuke Zhu、Danfei Xu、Linxi Fan（NVIDIA GEAR）及 Trevor Darrell、Furong Huang；出处见 arXiv（https://arxiv.org/abs/2602.16710）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1: EgoScale: Two-stage human-to-robot learning framework. A flow-based Vision…](assets/auto_pdf_6b994c42_fig1.webp)
@@ -47,40 +44,29 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.13 · Figure 9: Visualization of the robot system setups on the Galaxea R1 Pro and Unitree…](assets/auto_pdf_6b994c42_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 数据金字塔与统一动作表征
+- 阶段一预训练数据汇总 20,854 小时 30 FPS 第一视角人类操作视频，覆盖 9,869 个场景、6,015 项任务与 43,237 个物体，行业分布涵盖零售 20.1%、服装 11.8%、维修 11.5%、餐饮 11.5%、家庭 9.5% 与建筑 7.7%，并叠加 829 小时 Apple Vision Pro 采集的 EgoDex 数据（194 项任务）。
+- 阶段二引入对齐玩耍数据，覆盖 344 项桌面任务，每项任务采集约 30 条人类轨迹与 5 条机器人遥操轨迹，合计约 50 小时人类数据与 4 小时机器人数据，用以弥合人手与机械手之间的形态与观测分布差距。
+- 硬件采集采用同构传感方案，包含 OAK-D-Wide 头部相机、双路 OAK-1-Wide 手腕相机、Vive 空间追踪器与 Manus 数据手套（25 个手部关节），在采集端尽量对齐真实机器人视角与腕部视野。
+- 动作空间设计结合相对手腕 SE(3) 增量位姿与经 CasADi 及 IPOPT 求解重定向后的 22 自由度 Sharpa 关节角；三项任务消融显示完整表征得分为 0.74、0.79、0.76，显著优于仅手腕方案（0.24、0.56、0.26）与仅指尖方案（0.17、0.55、0.61）。
 
-#### 1. 两阶段数据解耦：20,854 小时在野覆盖与 54 小时物理对齐
+## 模型架构、三阶段训练与缩放律验证
+- 模型基于 GR00T N1 流匹配 VLA 架构，由视觉语言骨干、DiT 动作专家与 MLP 手部适配器组成，全部训练在 256 张英伟达 GB200 GPU 集群上完成。
+- 训练分为三个阶段：阶段一以 8,192 批大小和 5e-5 学习率训练 10 万步；阶段二冻结视觉语言骨干并以 2,048 批大小和 3e-5 学习率训练 5 万步；阶段三针对下游任务以 512 批大小微调 1 万步。
+- 在 1,000 至 20,000 小时人类视频规模区间内，验证损失与数据量呈高度吻合的对数线性缩放律 L = 0.024 - 0.003 * ln(D)（决定系数 R² 达 0.9983），五项基准任务平均完成度随数据扩容从 0.30 依次跃升至 0.45、0.48、0.57 与 0.71。
 
-- Stage I 大规模第一视角人类预训练数据（Egocentric Human Pretraining Data）：汇总 20,854 小时（20,854 Hours Human Videos）30 FPS 第一视角 RGB 人类操作视频（规模超此前人机迁移研究 20 倍以上），主体为覆盖家庭、工业、零售与教育等场景的在野（in-the-wild）录像，累计涵盖 9,869 个场景、6,015 项任务与 43,237 类物体。附录 C.2 对超 50 小时类别的分布统计显示，零售与消费品（Retail and Consumer Goods）占比 20.1%、时尚（Fashion）11.8%、维修服务（Repair Services）11.5%、食品与饮料（Food and Beverage）11.5%、家居（Home）9.5%、建筑与五金（Construction and Hardware）7.7%、食品加工 6.7%、印刷与设计 4.4%，高频动作包括叠衣、擦鞋、种植物、熨烫、装盒与插花。视频经现成 SLAM 与手部姿态估计流水线提取相机位姿与手部轨迹；为对冲在野感知噪声，额外混入 829 小时使用 Apple Vision Pro 采集的高精度 [EgoDex](https://arxiv.org/abs/2505.11709) 数据（含 194 项桌面日常操作任务）。
-- Stage II 轻量人机对齐中训数据（Aligned Play Data）：针对预训练数据与机器人传感器/运动学失配问题，构建包含 344 项桌面操作任务的对齐数据集——每项任务约 30 条人类轨迹与 5 条遥操作机器人轨迹，合计仅约 50 小时人类数据与 4 小时机器人数据。人类示教与 Galaxea R1Pro 机器人采用同构数据采集栈（Egocentric Human Data Collection）：1 颗头戴 OAK-D-Wide 相机提供第一视角、2 颗安装于双腕内侧面向掌心的 OAK-1-Wide 相机捕捉近距手物交互，并同步使用遥操作同款 Vive 腕部追踪器与 Manus 手套（记录 25 个手部关节变换）以实现感知与动作空间直接对齐。
+## 真机灵巧手评测与跨本体迁移表现
+- 主评测平台为 Galaxea R1Pro 双臂机器人，配备双 7 自由度机械臂与 22 自由度 Sharpa Wave 灵巧手，测试卷衬衫、分拣卡片、夹子移水果、拧瓶盖与注射器移液五项高灵巧度任务。
+- 消融结果量化了各阶段增益：无预训练方案平均完成度 0.24（成功率 2%），仅中期训练 0.53（28%），仅人类预训练 0.71（38%），完整人类预训练叠加中期训练达 0.83（56%），较基线提升 59 个百分点完成度与 54 个百分点成功率。
+- 少样本泛化测试中，仅提供 1 条机器人遥操演示并辅以每个新物体 100 条对齐人类轨迹，折衬衫成功率达 88%，拧水瓶盖达 55%；跨本体迁移至配备 7 自由度三指手与 Homie 下肢控制的宇树 G1 时，笔入盒与递盘两项任务绝对成功率均提升超过 30 个百分点。
+- 本工作台推断，该架构将昂贵的真机遥操需求压缩为相对廉价的同构手套采集，但大规模数据闭环仍高度绑定头部算力与专用硬件生态，中小团队短期难以按同等规模复现。
+- 动作表征与对齐数据机制（Action Representation & Aligned Play）：论文在 Action Space Design 中采用相对手腕位姿加 22-DoF 关节角（搭配双 7-DoF 机械臂）。
+- 在 Aligned Play Data 阶段以 344 项桌面任务对齐人手与机械手动作分布，并通过 Action Adaptation 适配宇树 G1 的 7-DoF 三指手与 Galaxea R1Pro 灵巧手，显著缓解跨形态迁移退化。
+- 数据资产与场景广度补充：阶段一视频横跨零售、服装、维修、餐饮、家庭与建筑等六大高频真实场景，配合 829 小时 Apple Vision Pro 采集的 EgoDex 数据，共同构成跨场景灵巧操作预训练底座。
 
-#### 2. 动作空间设计、GR00T N1 架构与三阶段训练配方
-
-- 统一相对腕部运动（Wrist-level Arm Motion）与 22-DoF 关节重定向（Hand Articulation / Action Representation）：为消除头戴相机全局位移的影响，团队将相机至世界坐标系变换 T^t_{w←c} ∈ SE(3) 与腕部关键点变换 H^t_{c,1} 合成世界系腕部轨迹 W^t_w，并定义为动作块内的相对末端执行器（EEF）增量 ΔW_t = (W^0_w)^(-1) W^t_w。手指控制层面，通过基于 URDF 正向运动学与关节限位的非线性规划（CasADi + IPOPT 求解，前一帧热启动并辅以一阶指数滤波降抖）将 21 个人手关键点（表示成 25 个带三维位置与四元数姿态的关键点）重定向至 Sharpa 22-DoF 灵巧手关节空间。
-- 手部动作空间设计消融（Hand Action Space Design，第 3.6 节图 8）：对比 Wrist Only（仅腕部运动）、Fingertip（预测腕部与指尖 SE(3) 轨迹后经 MLP 映射至机器人关节）与 Full（Retargeted Joints，22-DoF 重定向关节空间），在 Card Sorting、Tong Fruit Transfer 与 Bottle Cap Unscrewing 三项任务的 Completion Score 上，Full 分别达到 0.74、0.79、0.76，全面领先 Wrist Only（0.24、0.56、0.26）与 Fingertip（0.17、0.55、0.61）。论文指出，丢失手指动作会导致过早闭合或抓取力不足，而指尖 SE(3) 的微小位姿误差经映射后会放大为非物理关节构型，导致高接触敏感任务丢手。
-- Flow-based VLA 架构与三阶段训练配方（EgoScale Model Architecture / Effective Human-to-Robot Transfer Recipe）：模型遵循 [GR00T N1](https://arxiv.org/abs/2503.14734) 架构，以预训练 VLM 编码图文观测，由 DiT Action Expert 通过 Flow Matching 目标预测未来动作块；人类数据缺失本体状态 q_t 时以可学习占位符 Token 填充，跨构型手部动作适配（Hand Action Adaptation）则在输入/输出接口挂载轻量 MLP 适配器。训练全程分三步：Stage I 在 20K 小时数据上用 256 块 GB200 GPUs 训练 100K 步（全局 Batch Size 8,192、学习率 5×10^-5，全参数解冻）；Stage II 在对齐数据集训练 50K 步（Batch Size 2,048、学习率 3×10^-5，冻结 VLM 骨干、仅更新视觉编码器与 DiT 动作专家）；Stage III 针对下游任务微调 10K 步（Batch Size 512、学习率 3×10^-5，若前置已执行中训则继续冻结视觉编码器）。
-
-#### 3. 实验结果（Experimental Results）：对数线性 Scaling Law、One-Shot 适应与 Unitree G1 迁移
-
-- 人类数据规模对数线性律（Data Pretraining Scaling Laws）：隔离 Stage II 中训、将 Data Amount 为 1k、2k、4k、10k、20k 小时的预训练检查点直接微调后，2,000 条留出人类视频验证集的动作 MSE 损失（Human Validation Loss）与数据小时数 D 呈近乎完美的对数线性关系：L = 0.024 - 0.003 · ln(D)（R² = 0.9983）；1k–2k 小时在训练后期出现早期过拟合，而 10k–20k 小时单调收敛。该离线损失直接映射真机表现——五项灵巧任务平均 Completion Score 从 1k 小时的 0.30 单调升至 2k 的 0.45、4k 的 0.48、10k 的 0.57 与 20k 的 0.71，在已测区间内未见饱和。
-- One-Shot 泛化与跨构型（Cross-Embodiment）迁移：在未出现于中训数据的 Fold Shirt 与 Unscrewing Water Bottles（3 种不同几何规格水瓶）任务上，仅提供 1 条真机示教及每物体 100 条对齐人类示教，Pretrain + Midtrain 分别取得 88% 与 55% 成功率，而省略预训练或中训的对照模型均无法完成该 1-shot 迁移。在运动学差异巨大的 Unitree G1（臂展更短、配 7-DoF 三指手，下肢由 [Homie](https://arxiv.org/abs/2502.13013) 策略控制平衡）上评估 Pen in Bin 与 Dish Handover in Rack 两项任务，混入少量 G1 对齐玩耍数据中训后，人类预训练模型在两项任务上均比仅使用同批 G1 数据从头训练的模型取得超 30% 的绝对成功率提升。
-
-### 横向对比
-
-下表汇总 Galaxea R1Pro（7-DoF 双臂 + 22-DoF Sharpa Wave 灵巧手）在五项高精度操作任务上的对比数据（数据源自论文 Figure 4；其中 Shirt Rolling 用 20 条真机示教，其余四项各用 100 条真机示教；括号外为 Task Completion Score，括号内为任务绝对成功率）：
-
-| 评估任务 / 指标 | No Pretrain（从头训练） | Midtrain Only（仅 50h 人+4h 机中训） | Human Pretrain（20,854h 裸人类预训练） | Human Pretrain + Midtrain（完整 EgoScale） |
-| :--- | :--- | :--- | :--- | :--- |
-| Task I: Shirt Rolling（折叠卷衣入篮） | 0.40（5%） | 0.55（20%） | 0.83（40%） | 0.90（50%） |
-| Task II: Card Sorting（单张搓牌分色插槽） | 0.14（0%） | 0.54（50%） | 0.74（70%） | 0.87（65%） |
-| Task III: Tong Fruit Transfer（取夹子夹水果入篮） | 0.35（5%） | 0.85（60%） | 0.79（45%） | 0.87（65%） |
-| Task IV: Bottle Cap Unscrewing（多尺寸瓶盖连续拧开） | 0.18（0%） | 0.51（10%） | 0.63（21%） | 0.82（59%） |
-| Task V: Syringe Liquid Transfer（注射器抽液注入丢弃） | 0.16（0%） | 0.23（0%） | 0.53（17%） | 0.70（42%） |
-| 五项任务平均值（Average） | 0.24（2%） | 0.53（28%） | 0.71（38%） | 0.83（56%） |
-
-### 观点
-
-- ==观点==：本工作台推断，EgoScale 用实测曲线确立了「大规模第一视角人类视频 + 轻量对齐中训」在灵巧操作上的工程可行性——人类数据作为可扩展的运动先验（20,854 小时确立手物交互结构）与 54 小时对齐数据（完成传感与执行器锚定）形成强互补，使 7-DoF 三指手等异构平台也能共享同源表征；但当前 56% 的平均真机成功率、256 块 GB200 GPUs 的预训练门槛以及 1-shot 任务对百条对齐人类视频的依赖，说明该范式距离无需特定任务数据即可稳定交付高节拍工业产线仍有明显间隙，后续突破点在于降低对齐数据依赖并将触觉/力控信号纳入统一表征。
+## 交叉核查与口径边界
+- 本工作台核查确认，核心数据来自英伟达第一方预印本（arXiv:2602.16710），尚无独立第三方复现；论文 1-shot 设定实为 1 条真机轨迹叠加 100 条同构人类轨迹，并非零额外数据泛化。
+- 真机评测均为固定底座且依赖图像叠加辅助初始化，尚未覆盖移动操作；作者 Danfei Xu 的 X 原帖受登录墙限制，本稿已以 arXiv 论文原文为准。
 
 ---
 

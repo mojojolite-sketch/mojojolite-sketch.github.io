@@ -1,5 +1,5 @@
 ---
-title: "抢滩家庭机器人｜心言机器人说：PK的不是运动，“理解”是第一能力"
+title: "心言机器人发布巴布 Bubbo 1 与开源 Xinyuan 模型：家庭陪伴的端侧理解路径与留存考题"
 type: blog_digest
 sector: "具身智能"
 source: "心言机器人 (Bubbo 1 发布会 · 中国日报网 / Hugging Face Cylingo)"
@@ -9,6 +9,7 @@ material_version: "digest-material-08e1374adef044440089220525e3c595d638a43a8c204
 origin_url: "https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html"
 trigger_source: "十字路口Crossing"
 trigger_url: ""
+trigger_title: "抢滩家庭机器人｜心言机器人说：PK的不是运动，“理解”是第一能力"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
@@ -21,56 +22,42 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ---
 
 <a id="digest-08e1374adef04444"></a>
-# 抢滩家庭机器人｜心言机器人说：PK的不是运动，“理解”是第一能力
+# 心言机器人发布巴布 Bubbo 1 与开源 Xinyuan 模型：家庭陪伴的端侧理解路径与留存考题
 
 2026-11-04 · 心言机器人 (Bubbo 1 发布会 · 中国日报网 / Hugging Face Cylingo) · 有来源缺口
 
 [本地原件归档](../../../raw/08e1374adef044440089220525e3c595d638a43a8c20465e79c176fecf9d05cb) · 固定材料版本 `digest-material-08e1374adef044440089220525e3c595d638a43a8c20465e79c176fecf9d05cb@1` · [一手原站](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html)
 
-### 定义、背景归属与实证边界
+## 观点
+- 观点：心言集团孵化的心言机器人推出定价 9,499 元（首发 7,999 元）的 65 厘米轮式陪伴机器人巴布（Bubbo 1），并开源 14B 语言与 2B 视觉模型；2B 模型在 12/18 项基准超越基座，但算力规格与家庭留存尚缺实测。
+- 定义：Bubbo 1 是搭载 13 类 26 个传感器、6 自由度机构与双动态表情屏的消费级家庭陪伴体，以 Bubbo OS 从外部视角构建识别多成员身份与关系的“Family Agent”主动感知体系。
+- 背景与归属：本文基于 2026 年 10 月 30 日中国日报网发布会报道、心言机器人官网及 Hugging Face Cylingo 官方模型卡（Xinyuan-LLM-14B-0428 / Xinyuan-VL-2B）交叉核查整理，归属具身智能赛道。
 
-- ==巴布（Bubbo 1）是什么（定义）==：北京心言机器人科技有限公司推出的消费级具身家庭陪伴智能体，搭载自研 Bubbo OS 与多模态情感交互栈，通过 13 类 26 个传感器、6 自由度机构及双动态表情屏构建“Family Agent”主动感知体系，旨在填补传统屏幕端 AI 依赖显式唤醒、缺乏家庭成员关系记忆与情绪共情能力的场景缺口。
-- 背景与归属：心言机器人成立于 2025 年，由心言集团（Cylingo Group，测测母公司）孵化，创始人兼 Bubbo 1 首席设计师为任永亮，联合创始人张新华负责生态合作；开源基座与端侧视觉语言模型由 Cylingo Group 在 Hugging Face 公开发布（含基于 Qwen/Qwen3-14B-Base 微调的 Xinyuan-LLM-14B-0428 与基于 Qwen/Qwen2-VL-2B-Instruct 微调的 Xinyuan-VL-2B，均采用 Apache-2.0 协议）。
-- 实证与边界：硬件与商业层面，巴布（Bubbo 1）身高约 65 厘米，首台量产机于 2026 年 8 月中旬下线，10 月 29 日在京东等官方渠道正式发售，定价 9499 元（前 1000 名订购优惠价 7999 元）；模型实证层面，Xinyuan-VL-2B 在 VLMEvalKit 的 18 项公开视觉语言基准中有 12 项高于基座模型 Qwen2-VL-2B（如 HallusionBench 从 42.4 升至 55.00、MMB-EN 从 74.3 升至 78.9、POPE 从 86.82 升至 89.42），但在 OCRBench（782 对 794）、TextVQA（77.6 对 79.7）、AI2D（74.2 对 74.7）、MMMU（40.9 对 41.1）、BLINK（42.98 对 43.92）和 MME（1854.9 对 1872.0）上略低于基座。实证边界在于：Bubbo OS 系统架构白皮书、端侧算力芯片与传感器 BOM 规格、端侧响应时延及误触发率、非医疗级摄像头心率监测精度、长周期家庭留存数据均未见公开技术文档或第三方实测复核，且开源模型卡仅验证通用文本与图文能力，未包含真机多模态情感交互实测指标。
-> 口径与利益披露：核心产品参数、定价、生态签约与高管观点引自 [中国日报网发布会通稿](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html) 及 [心言机器人官网](https://www.xyrobot.com/)，属于厂商官方发布口径；模型权重与基准评测得分引自心言集团官方 [Xinyuan-LLM-14B-0428 模型卡](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428) 与 [Xinyuan-VL-2B 模型卡](https://huggingface.co/Cylingo/Xinyuan-VL-2B)，由 Cylingo Group 自行微调并提交评测。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · 抢滩家庭机器人｜心言机器人说：PK的不是运动，“理解”是第一能](assets/auto_pdf_08e1374a_p1.webp)
+![原论文 p.2 · 测，创始人任永亮说，那次内测结束后，有的员工家小孩舍不得巴布离开，甚至哭着想让它回来。](assets/auto_pdf_08e1374a_p2.webp)
+![原论文 p.4 · 第二，不需要唤醒词，它是一个你身边的24h陪伴机器人。](assets/auto_pdf_08e1374a_p4.webp)
+![原论文 p.5 · 互动的接受程度如何，任何一项不满足，门控都会关闭，保持安静。](assets/auto_pdf_08e1374a_p5.webp)
+![原论文 p.7 · Bubbo OS的架构设计，本质上，是把家庭机器人的需求进行工程化落地。](assets/auto_pdf_08e1374a_p7.webp)
+![原论文 p.8 · 在儿童场景，心言能带来什么独特价值？](assets/auto_pdf_08e1374a_p8.webp)
+![原论文 p.9 · 一台真正具有“理解力”的机器人，在儿童场景里应该具备怎样的能力？巴布能满足这些需求吗？](assets/auto_pdf_08e1374a_p9.webp)
+![原论文 p.10 · 培养孩子的自驱力。](assets/auto_pdf_08e1374a_p10.webp)
+![原论文 p.11 · 据华泰证券研报测算，日本 GROOVE X 公司开发的情感陪伴型机器人 LOVOT 三年用户留](assets/auto_pdf_08e1374a_p11.webp)
+<!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 硬件配置、Bubbo OS 与渠道生态
+- 轻量化感知本体：巴布（Bubbo 1）高约 65 厘米，配备 13 类 26 个传感器、6 自由度与两块动态表情屏，内置摄像头非医疗级心率检测并打通测测智能戒指跨端情绪数据，同时兼任家庭智能摄影师。
+- 主动伙伴交互策略：创始人任永亮将 Bubbo OS 拆解为独立主体、自主移动、实时多模态感知与语义事件四特征，支持双语与适龄分级对话，并在语音回复引入“延迟感”“呼吸感”“边界感”防止过度依赖；哈工大教授赵妍妍与原国家统计局副局长贾楠均强调长期记忆与居家养老情感交互门槛。
+- 量产定价与生态签约：历经两年研发于 2026 年 8 月中旬首台量产下线，10 月 29 日登陆京东等渠道，标准价 9,499 元（前 1,000 名 7,999 元）；联合创始人张新华与瑞迅电子、京东零售、英迈中国、首程机器人、鹰巢科技及波士奔驰签约打通制造与零售。
 
-1. 硬件本体与在场感知配置
-- 根据 [心言机器人官网](https://www.xyrobot.com/) 与 [中国日报网报道](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html)，巴布（Bubbo 1）采用约 65 厘米身高的圆润奶油杏外观，机身集成 13 类共 26 个传感器，运动与表达输出配置为 6 个自由度及两块动态表情屏，结合触摸信号与当下情境通过眼神变化传达反馈。
-- 生理与跨端情绪联动方面，机身内置基于摄像头的非医疗级心率检测功能用于提示对象心率波动，并与测测智能戒指实现跨设备数据共享，持续补充用户情绪状态输入；功能形态上亦承担家庭“智能摄影师”角色，用于记录家庭互动影像。
+## 开源模型基座与 18 项视觉基准核查
+- 心理垂类语言基座：Xinyuan-LLM-14B-0428 基于 Qwen/Qwen3-14B-Base 以数百万条心理健康与家庭育儿语料微调开源，兼容 sglang、vllm、Ollama 与 llama.cpp，暂不含混合 Thinking 模式，建议推理参数 Temperature 0.8 / TopP 0.8 / TopK 20，且提示静态 YaRN 仅在 65,536 tokens 等长上下文按需开启。
+- 2B 端侧多模态防幻觉跃升：Xinyuan-VL-2B 基于 Qwen2-VL-2B-Instruct 以超 500 万条多模态语料微调，在 VLMEvalKit 18 项基准中 12 项领先基座，其中 HallusionBench 由 42.4 升至 55.00、POPE 升至 89.42、MMB-EN 升至 78.9、MMStar 升至 51.87。
+- 密集文本与通用推理小幅回落：同组评测中，OCR 与密集视觉问答出现轻微退让，OCRBench 为 782 对 794、TextVQA 为 77.6 对 79.7、AI2D 为 74.2 对 74.7、MMMU 为 40.9 对 41.1、BLINK 为 42.98 对 43.92、MME 为 1854.9 对 1872.0。
 
-2. Bubbo OS 伙伴式交互与对话机制
-- 在 [发布会现场](https://cn.chinadaily.com.cn/a/202610/30/WS6ae48b54e4b09a165c792b4d.html)，任永亮将巴布的伙伴式交互拆解为四项特征：独立主体、自主移动、实时多模态感知、语义事件。系统通过 Bubbo OS 从外部视角构建 Family Agent，重点识别家庭不同成员的身份、历史发言及成员间关系，使交互从被动工具应答转为主动走近与回应。
-- 对话策略与适龄适配方面，巴布默认提供双语能力，并在语音回复中引入“延迟感”“呼吸感”和“边界感”以防止用户产生过度依赖；同时内置分级对话机制，依据用户的理解与接受能力输出相应深度的回复。哈尔滨工业大学计算学部长聘教授赵妍妍在现场对谈中指出，情感理解需依次跨越情感感知、情感认知与情感交互三层，依赖丰富多模态信号、充足上下文、主动跟随移动感知以及长期用户记忆功能；全国政协常委、国家统计局原副局长贾楠则提出需重点打磨适配独居与居家养老场景的多方位情感交流能力。
-
-3. Cylingo 开源底层模型基座与评测表现
-- 泛心理与家庭陪伴语言基座 [Cylingo/Xinyuan-LLM-14B-0428](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428) 同步发布于 Hugging Face 与 ModelScope，基于 Alibaba Cloud 的 Qwen/Qwen3-14B-Base 在数百万条心理健康与家庭育儿场景数据上微调并按 Apache-2.0 协议开源，定位于全天候场景心理支持（All-Scenario Mental Health Support）与个性化心理画像构建（Personalized Psychological Profiles），支持 sglang（0.4.6.post1 及以上）、vllm（0.8.5 及以上）搭建 OpenAI 兼容接口以及 Ollama、LMStudio、MLX-LM、llama.cpp、KTransformers 本地部署。模型卡明确指出其暂不包含 Qwen3 风格的混合 Thinking 模式，Best Practices 建议标准推理采用 Temperature 0.8、TopP 0.8、TopK 20、MinP 0 参数；同时提醒静态 YaRN 的 rope_scaling 缩放因子在短文本输入下保持恒定可能影响短文本性能，仅建议在处理长上下文时按需启用（如 65536 tokens 场景设 factor 为 2.0）。
-- 端侧多模态模型 [Cylingo/Xinyuan-VL-2B](https://huggingface.co/Cylingo/Xinyuan-VL-2B) 基于 Qwen/Qwen2-VL-2B-Instruct，使用超 500 万条多模态数据与少量纯文本数据微调并按 Apache-2.0 协议开源，推理接口与 Qwen2-VL-2B-Instruct 一致（在 transformers 中通过 Qwen2VLForConditionalGeneration、AutoProcessor、AutoTokenizer 及 qwen_vl_utils 的 process_vision_info 加载视觉输入）。在 VLMEvalKit 框架及 opencompass/open_vlm_leaderboard 下的 18 项基准中，幻觉控制与中英文综合视觉理解提升显著（HallusionBench 达到 55.00，POPE 达到 89.42，MMStar 达到 51.87），文档 OCR 与高密度文本问答则小幅回落于基座模型之下。
-
-4. 量产节奏、定价与渠道生态签约
-- 巴布（Bubbo 1）经过两年研发后于 2026 年 8 月中旬实现首台量产下线，10 月 29 日通过京东等官方渠道发售，标准售价 9499 元，前 1000 名订购优惠价 7999 元。
-- 发布会现场由联合创始人张新华与陕西瑞迅电子、京东零售智能机器人事业部、英迈（中国）、北京首程机器人公司、北京鹰巢科技、波士投资-波士奔驰等伙伴签署战略合作，覆盖供应链制造、零售渠道及场景生态协同。
-
-### 横向对比
-
-以下为 [Cylingo/Xinyuan-VL-2B 模型卡](https://huggingface.co/Cylingo/Xinyuan-VL-2B) 披露的 2B 级别端侧开源多模态模型在 VLMEvalKit 公开基准上的量化对比：
-
-| 评测基准 | MiniCPM-2B | InternVL-2B | Qwen2-VL-2B | Xinyuan-VL-2B |
-| :--- | :--- | :--- | :--- | :--- |
-| MMB-EN / MMB-CN | 69.1 / 66.5 | 74.4 / 71.2 | 74.3 / 73.8 | 78.9 / 76.12 |
-| MMB-EN-V11-Test / MMB-CN-V11-Test | 65.8 / 64.5 | 70.2 / 68.9 | 73.2 / 71.2 | 76.5 / 74.3 |
-| HallusionBench | 36.2 | 36.2 | 42.4 | 55.00 |
-| POPE | 86.3 | 86.3 | 86.82 | 89.42 |
-| MMStar | 39.1 | 49.8 | 47.5 | 51.87 |
-| RealWorld / SEEDBench_IMG | 55.8 / 67.1 | 57.3 / 70.9 | 62.9 / 72.86 | 63.9 / 73.4 |
-| CCBench / MMT-Bench / SEEDBench2_Plus | 45.3 / 53.5 / 51.9 | 74.7 / 50.8 / 59.9 | 53.7 / 54.5 / 62.23 | 55.5 / 55.2 / 62.98 |
-| AI2D / MMMU / BLINK | 56.3 / 38.2 / 41.2 | 74.1 / 36.3 / 42.8 | 74.7 / 41.1 / 43.92 | 74.2 / 40.9 / 42.98 |
-| MME / OCRBench / TextVQA | 1808.6 / 605 / 74.1 | 1876.8 / 781 / 73.4 | 1872.0 / 794 / 79.7 | 1854.9 / 782 / 77.6 |
-
-### 观点
-
-- ==观点==：本工作台推断，心言机器人选择避开双足运动控制的高功耗与高 BOM 赛道，以约 65 厘米轮式桌面交互形态切入 7999 至 9499 元消费级价位，依托测测母公司 Cylingo Group 积累的心理垂类语料（Xinyuan-LLM-14B-0428）与 2B 端侧多模态防幻觉微调（Xinyuan-VL-2B），在软件侧确立了清晰的差异化定位；但消费级家庭陪伴机器人的商业化核心瓶颈在于长周期新鲜感消退后的留存率以及真实客厅噪声下的主动唤醒准确率，目前 Bubbo OS 尚未公开端侧算力配置、误触发率及第三方家庭长测留存数据，其“主动感知与记忆陪伴”能否兑现为高留存产品仍待量产交付后的真实用户反馈检验。
+## 交叉核查与口径边界
+- 硬件与真机数据缺口：本工作台核查确认，产品参数与签约均属厂商通稿口径，模型分数来自 Cylingo 自测模型卡；Bubbo OS 架构白皮书、端侧算力芯片与传感器 BOM、客厅噪声下误触发率及摄像头心率精度均未披露。
+- 商业留存考验：本工作台推断，凭借测测垂类心理数据与防幻觉端侧微调切入 8,000 元级消费市场具备差异化，但消费级陪伴硬件的生死线在于新鲜感消退后的 90 天复频与真实家庭长测留存。
 
 ---
 

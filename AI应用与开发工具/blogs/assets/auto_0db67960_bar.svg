@@ -2,7 +2,7 @@
   <rect x="0" y="0" width="960" height="634" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · AI应用与开发工具</text>
   <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Pass@1 (95% CI)</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">横向对比 · N=8</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">表 1：APEX-Agents 八款受测模型实测表现与资源消耗（n=480 任务 × 8 次运行，源自 Tables 3–5） · N=8</text>
   <rect x="34" y="94" width="892" height="490" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <line x1="296.0" y1="108" x2="296.0" y2="550" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
   <text x="296.0" y="568.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>

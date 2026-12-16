@@ -29,8 +29,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/6d666eac7528dd2ed6dae7890b5bc278765594caf94cd3a57186ab436b08b2b9) · 固定材料版本 `digest-material-6d666eac7528dd2ed6dae7890b5bc278765594caf94cd3a57186ab436b08b2b9@1` · [一手原站](https://humynlabs.ai/blog/why-hand-tracking-models-break-on-real-egocentric-video) · [触发线索（human five）](https://mp.weixin.qq.com/s/dqp_xeP9CSbDclTEm-oUWQ)
 
 ## 观点
-- ==观点==：开源 3D 手部追踪在真实 Ego 作业中集中失灵，根源在==前端检测与左右手判定崩溃==，运动补全反而注入幻觉信号。
-- ==定义==：Humyn Labs 基于双目实拍对四款开源模型零微调压测，并提出自研 Humyn-HART 21（尚缺多工况量化指标）。
+- 观点：开源 3D 手部追踪在真实 Ego 作业中集中失灵，根源在前端检测与左右手判定崩溃，运动补全反而注入幻觉信号。
+- 定义：Humyn Labs 基于双目实拍对四款开源模型零微调压测，并提出自研 Humyn-HART 21（尚缺多工况量化指标）。
 - 背景与归属：Humyn Labs（Abir Sinha）技术报告，利益披露：论证自研 HART 21 立项依据。
 
 <!-- primary-visual-gallery:begin -->
@@ -73,9 +73,10 @@ Humyn Labs 未对已发布模型权重做任何微调，直接运行 WiLoR、HaW
 
 ## 交叉核查与口径边界
 
-- 跨模型非严格齐射声明：报告原文提示 Table 1 中 HaWoR 与 Dyn-HaMR 评测于不同的 EgoStandard 片段；Table 2 百分比以模型检测到双手的帧为分母，各模型自身漏检率差异未折算进分母，且 EgoForce 与 Dyn-HaMR 未跑仓库片段、WiLoR 未跑洗碗片段。
-- 开源基线论文机制对照：本工作台核查四款模型的原始论文（WiLoR arXiv:2409.12259、HaWoR arXiv:2501.02973、EgoForce arXiv:2605.12498、Dyn-HaMR arXiv:2412.12861）确认，EgoForce 已引入可微前臂表征缓解单目尺度模糊，HaWoR 结合 SLAM 相机轨迹做世界坐标重建，但在极端窄 FOV（54°）与强拖影条件下的前端手框召回仍受限于训练分布与阈值截断。
-- 自研模型实证缺口：Humyn-HART 21 目前仅披露单一分拣工位 6 分钟身份切换零失误结果，尚未公布其在弱光、快速模糊、边缘遮挡下的定量错误率与 3D 关节误差（MPJPE），有待后续独立 Benchmark 释放复核。
+- 跨模型非严格齐射声明：报告原文提示 Table 1 中 HaWoR 与 Dyn-HaMR 评测于不同的 EgoStandard 片段；Table 2 百分比以模型检测到双手的帧为分母，漏检率差异未折算进分母， EgoForce 与 Dyn-HaMR 未跑仓库片段、WiLoR 未跑洗碗片段。
+- 开源基线论文机制对照：本工作台核查四款模型的原始论文（WiLoR arXiv:2409.12259、HaWoR arXiv:2501.02973、EgoForce arXiv:2605.12498、Dyn-HaMR arXiv:2412.12861）确认，EgoForce 已引入可微前臂表征缓解单目尺度模糊，HaWoR 结合 SLAM 相机轨迹做世界坐标重建。
+- 续前：但在极端窄 FOV（54°）与强拖影条件下的前端手框召回仍受限于训练分布与阈值截断。
+- 自研模型实证缺口：Humyn-HART 21 目前仅披露单一分拣工位 6 分钟身份切换零失误结果，尚未公布其在弱光、快速模糊、边缘遮挡下的定量错误率与 3D 关节误差（MPJPE），待独立 Benchmark 复核。
 
 ---
 

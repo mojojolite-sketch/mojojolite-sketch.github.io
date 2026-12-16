@@ -19,7 +19,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [解读 | 不亲眼看看具身预训练过程，不知道会有这么多坑要踩](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)
+### [生数科技 Motubrain 2.0 预训练复盘：20B 四流架构、160k 步过采样塌缩与 Harness RSI](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)
 
 2026-11-06 · 来源：ShengShu Technology (GensPI) · Motubrain 2.0 · 状态：有来源缺口
 
@@ -34,7 +34,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：官方技术报告与博客未披露 20B 预训练集群具体 GPU 型号与总卡时开销，亦未发布 10 月 23/25 日夹爪极性定义遗漏及脏数据混入导致约 200 万元重训损耗的官方账单明细；同时 1,000 小时 Astribot S1 开源数据集截至目前仍在准备交付阶段。（关联：[《解读 | 不亲眼看看具身预训练过程，不知道会有这么多坑要踩》](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)）
-- `pending_verification`：Motubrain 2.0 在六大仿真基准、Astribot S1 / AgileX PiPER 真机实测、4 步蒸馏时延（331.2 ms）及 Harness RSI（44%→63%）指标均来自生数科技自有测试环境与自报快照，尚待第三方独立实验室基于开源权重与 RealWorldInference 复现。（关联：[《解读 | 不亲眼看看具身预训练过程，不知道会有这么多坑要踩》](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)）
+- `not_disclosed`：官方技术报告与博客未披露 20B 预训练集群具体 GPU 型号与总卡时开销，亦未发布 10 月 23/25 日夹爪极性定义遗漏及脏数据混入导致约 200 万元重训损耗的官方账单明细；同时 1,000 小时 Astribot S1 开源数据集截至目前仍在准备交付阶段。（关联：[《生数科技 Motubrain 2.0 预训练复盘：20B 四流架构、160k 步过采样塌缩与 Harness RSI》](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)）
+- `pending_verification`：Motubrain 2.0 在六大仿真基准、Astribot S1 / AgileX PiPER 真机实测、4 步蒸馏时延（331.2 ms）及 Harness RSI（44%→63%）指标均来自生数科技自有测试环境与自报快照，尚待第三方独立实验室基于开源权重与 RealWorldInference 复现。（关联：[《生数科技 Motubrain 2.0 预训练复盘：20B 四流架构、160k 步过采样塌缩与 Harness RSI》](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)）
 
-- [《解读 | 不亲眼看看具身预训练过程，不知道会有这么多坑要踩》](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)：已穿透定位并本地下载解析 Motubrain 2.0 官方 55 页技术报告 PDF（304,699 字符）、官方技术博客（motubrain.cn/en/blog/motubrain-2/）与开源部署仓库（github.com/shengshu-ai/Motubrain-2.0），并结合训练直播页面与项目负责人谭恒楷、王泽远公开访谈的排障量纲（10 月 23/25 日极性事故重训与 ACC256/rollout MSE 指标）交叉核验归档。
+- [《生数科技 Motubrain 2.0 预训练复盘：20B 四流架构、160k 步过采样塌缩与 Harness RSI》](../../blogs/%E8%A7%A3%E8%AF%BB%20_%20%E4%B8%8D%E4%BA%B2%E7%9C%BC%E7%9C%8B%E7%9C%8B%E5%85%B7%E8%BA%AB%E9%A2%84%E8%AE%AD%E7%BB%83%E8%BF%87%E7%A8%8B%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BC%9A%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E5%9D%91%E8%A6%81%E8%B8%A9.md)：已穿透定位并本地下载解析 Motubrain 2.0 官方 55 页技术报告 PDF（304,699 字符）、官方技术博客（motubrain.cn/en/blog/motubrain-2/）与开源部署仓库（github.com/shengshu-ai/Motubrain-2.0），并结合训练直播页面与项目负责人谭恒楷、王泽远公开访谈的排障量纲（10 月 23/25 日极性事故重训与 ACC256/rollout MSE 指标）交叉核验归档。

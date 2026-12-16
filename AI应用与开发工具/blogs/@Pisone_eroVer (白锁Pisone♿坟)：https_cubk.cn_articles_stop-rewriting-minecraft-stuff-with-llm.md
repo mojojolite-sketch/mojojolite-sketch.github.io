@@ -29,53 +29,26 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 > [!IMPORTANT]
 > 用户关注点（TG）：这个好好笑，多拉取一些相关讨论的前言后语
 
-## 针对性追查与回应
+## 观点
+- 观点：独立开发者 cubk 以 Minecraft 社区两大 Rust/C++ 重写项目 CoreSwap 与 Horizon 为靶子，戳破“换用原生语言必快十倍”的 AI 编程迷信，指出跨进程磁盘 JSON 序列化、生态兼容裂缝与 JVM 即时编译优势使脱离真实 Mod 生态的跑分沦为空城基准。
+- 定义：本文是对 2026 年下半年大模型降低重写门槛后兴起的“LLM 驱动 Minecraft Java 转 Rust/C++ 风潮”的工程批判与实证拆解。
+- 背景与归属：独立开发者兼逆向工程师 cubk（GitHub @cubk1）于 2026-11-27 发布在 cubk.cn（阅读 2,525 次，后经 tuxzz 指正增补 C/Fortran 勘误），2026-12-09 经 @Pisone_eroVer 在 X 转发破圈（23.78 万浏览、1,321 赞）；本工作台同步核查 CoreSwap（28 stars）与 Horizon（11,938 stars）开源仓库。
 
-### 定义、背景归属与实证边界
+## 从 CoreSwap 炒作到 Horizon 走红的重写链条
+- 2026-08-04，unknowbug 创建 CoreSwap，在 B 站宣称用 C++ 重写 Minecraft 区块生成可“逐位一致且提速 10–20 倍”，同时贬低 Paper 治标不治本、Cuberite 毁掉 Mod 生态。
+- 2026-08-30，CoreSwap 改用 Rust 重写为单一 worldgen.dll，至 2026-09-11 的 v1.0.28 版本，其官方 README 实测加速比已回落至约 1.26–1.3 倍（16,129 区块由 190 秒降至 151 秒，4,225 区块由 47–50 秒降至 36–38 秒）。
+- 2026-10-03，Ludovic Marie（@ludovic111）发起 horizon-rust/horizon（playhorizon.dev），借助大量 Claude 会话与差分测试用 Rust 从零重写 Minecraft 26.3。
+- 迅速斩获 11,938 Stars，宣称在 9800X3D + RTX 5080 下比 Java + Sodium + Lithium + FerriteCore 帧率高 38%、启动快 3.5 倍。
 
-- ==定义==：一篇围绕 2026 年下半年 Minecraft 社区「用大模型将 Java 模块或完整客户端重写为 C++/Rust」风潮的毒舌技术长文，以 CoreSwap（区块生成原生重写 Mod）与 Horizon（Minecraft 26.3 纯 Rust 重写版）为靶子，剖析「唯语言论」性能迷信、跨边界序列化反模式与 JVM 即时编译（JIT）在碎片化游戏逻辑中的结构性优势。
-- 背景与归属：原文由独立开发者与逆向工程师 cubk（GitHub @cubk1）于 2026-11-27 发布于个人站点 cubk.cn（阅读量 2,525 次），经开发者 tuxzz 指正 C/Fortran 示例后于文中增补勘误；2026-12-09 由 @Pisone_eroVer 在 X 平台截图转发后走红（单条推文 237,847 次浏览、1,321 次点赞、110 次转发、544 次收藏）。文章点名解剖的两个开源项目分别为 unknowbug 维护的 CoreSwap（GitHub 28 stars）与 Ludovic Marie 发起的 Horizon（horizon-rust/horizon，GitHub 11,938 stars）。
-- 实证与边界：核查一手仓库可知，CoreSwap 早期在 B 站宣发声称「C++ 重写带来 10-20 倍性能提升」，而其 2026-08-30 改写为 Rust 后的 v1.0.28 README 实测显示，在 16,129 个区块全量预生成测试中耗时由原版 Java 的 190 秒降至 151 秒（约 1.26 倍），4,225 区块由 47-50 秒降至 36-38 秒（约 1.3 倍）；Horizon 官方宣称在 Ryzen 7 9800X3D 与 RTX 5080 环境下比 Java + Sodium + Lithium + FerriteCore 组合高出 38% 帧率、启动快 3.5 倍，但 cubk 在「天坑乱斗」挂机场景下的实测图显示 Horizon（Vulkan）帧率低于 Fabric 26.3 + Sodium JIT（Vulkan）。当前 X 原推下的 56 条回复与 24 条引用帖及 B 站早期视频受平台登录与媒体流限制未能抓取全文，已在缺口中标注 unavailable。
+## 一线仓库架构荒诞与“空城基准”实证
+- 同进程内磁盘 JSON 通信反模式：区块生成 Mod 本与游戏同处一个 JVM 进程，本可直接通过 JNI 传内存数组，CoreSwap 早期却将地形数据、世界高度与方块映射（blocks.json）序列化为磁盘 JSON 再交给 Native 解析，并在热路径经 JNI 频繁搬运 3–10 MB 的 int[][] 二维数组。
+- 公开仓库 Issue 暴露密集兼容裂缝与机翻笑料：仓库目录曾因浏览器整页机翻闹出荒诞译名并在 Issue #15/#19/#20 引发互怼；真实生态故障涵盖 Issue #25（反射失败致地形塑形静默缺失）、Issue #24（自定义维度变裸石）、Issue #18（热路径无条件 STDOUT 刷屏）、Issue #17（下界缺层）与 Issue #16（msvcp140.dll 空指针致 JVM 崩溃）。
+- Horizon 虽避开 JNI 桥接，却彻底抛弃 JVM 生态导致海量 Forge/Fabric .jar 整合包无法运行；在 cubk 实测的“天坑乱斗”56 秒挂机采样中，Horizon（Vulkan）全程帧率反低于 Fabric 26.3 + Sodium JIT（Vulkan），印证 JVM JIT 在碎片化游戏逻辑中的深厚优化壁垒。
+- 本工作台推断，大模型虽大幅压低了“写出可编译重写版”的前期成本，却放大了开发者对架构瓶颈、跨边界拷贝与长尾生态兼容性的误判，性能工程仍须以剖析器数据而非语言标签为锚。
 
-### 一、事件前言后语：从 CoreSwap 炒作到 Horizon 走红的重写链条
-
-这场争论跨越了 2026 年 8 月至 12 月的四个关键节点，把「AI 辅助编程降低重写门槛」与「遗留大生态的性能现实」推到了同一张台面上：
-
-1. 2026-08-04，开发者 unknowbug 创建 GitHub 仓库 CoreSwap，最初在 B 站以视频形式宣传「把 Minecraft 区块生成用 C++ 重写，逐位一致 + 10-20 倍性能」，并列出对比表格点名 Paper「还是 Java、治标不治本」、Cuberite「Mod 生态全灭」、基岩版「吃版本漂移」，试图主打「保留 Java Mod 生态 + 底层 Native 替换」。
-2. 2026-08-30，CoreSwap 宣布将核心由 C++ 全面重写为 Rust（合并为单一 worldgen.dll），至 2026-09-11 的 v1.0.28 版本，其官方 README 中的实测加速比已从最初宣传的 10-20 倍回落到约 1.26-1.3 倍。
-3. 2026-10-03，Ludovic Marie（@ludovic111）创立 horizon-rust/horizon（官网 playhorizon.dev），使用大量 Claude 协同会话与自动化差分测试从零用 Rust 重写 Minecraft 26.3，迅速积累 11,938 个 GitHub Stars，并在 Reddit 与 Medium 引发「Claude 驱动原生引擎替代 Java 版」的热议。
-4. 2026-11-27，cubk 在 cubk.cn 发表《别他妈使用 Rust 重写 Minecraft 的东西了》，将 CoreSwap 与 Horizon 并称为 2026 年社区的「别样大炼钢」；随后根据 tuxzz 反馈修正了 C 与 Fortran 基准示例的归因表述；2026-12-09 经 @Pisone_eroVer 转发至中文 X 圈层后二次破圈。
-
-### 二、笑点拆解与一线仓库实证：Vibe Coding 的架构荒诞处
-
-推文与原文之所以在中文开发者圈层引发集中笑声，核心在于作者把高情绪密度的吐槽直接锚定在了可核验的仓库目录、IPC 设计与公开 Issue 记录上：
-
-- 机翻目录名与 Issue 对线名场面：原文贴出的目录树出现「抓哇-核心」「源/主要/抓哇/外挂」「操逼逼桥」「读我。妈的」等诡异译名，实为浏览器整页机翻 java-core、src/main/java/plugin、cpp-bridge 与 README.md 的结果（CoreSwap 仓库顶层至今保留 java-core 与 worldgen-core 目录）。这一细节甚至在 CoreSwap 自家 GitHub Issues 里留下了公开续集：用户 HelloMoon-1 曾开出 Issue #15 吐槽维护者 ID「unknowbug」存在拼写错误，随后又开出 Issue #19 调侃维护者用老电脑配 Edge 浏览器机翻并借助豆包 AI 回复后气急败坏将 Issue #15 关闭；另有 Issue #20 标题直接写作「你的脑子存在 bug」。
-- 同进程内的「传话太监」式 JSON 磁盘通信：cubk 指出，加速区块生成的 Mod 与 Minecraft 本就运行在同一个 JVM 进程中，可以直接通过 JNI 调用传递内存对象或原生数组；但 CoreSwap 早期代码选择把地形数据、世界高度甚至全部方块映射（blocks.json）序列化为磁盘 JSON 文件再交给 Native 层解析，并在热路径上通过 JNI 频繁搬运 3-10 MB 量级的 int[][] 二维数组，形成「同进程内先写盘序列化再跨边界反序列化」的荒诞瓶颈。
-- 真实世界的兼容裂口与静默失效：核查 CoreSwap 仓库近期公开的 Issues 可见大量真实生态裂缝，例如 Issue #25（生产环境 feedBeardifier 反射获取 pieceIterator 失败导致结构地形塑形静默缺失）、Issue #24（跳过自定义维度 surface_rule 导致其他 Mod 的自定义维度变成裸石）、Issue #18（每个区块生成无条件向 STDOUT 打印日志刷屏并拖慢热路径）、Issue #17（早期版本下界区块缺少层状结构）以及 Issue #16（1.0.18 版本 msvcp140.dll 空指针触发 JVM 原生崩溃）。这些现场缺陷印证了原文对「AI 为了冒烟测试堆砌补丁、忽视跨 Mod 边界」的批评。
-- Horizon 的「空城基准」困境：相比 CoreSwap 的局部替换，Horizon 选择彻底抛弃 JVM 并自建 Rust Mod API，导致现有海量 Java .jar 生态（Forge / Fabric 整合包）无法直接运行。cubk 由此质疑其测试场景的有效性：在剔除整合包与 Mod 生态后，只剩原版挂机对比，而在其展示的「天坑乱斗」56 秒时序采样图中，Horizon（Vulkan）全程帧率曲线落后于 Fabric 26.3 + Sodium JIT（Vulkan）。
-
-### 三、多方争论与勘误：JIT 与 AOT 之争、生态壁垒与 AI 编程边界
-
-围绕这次事件，支持重写派、JVM 优化派与工程观察者形成了三组针锋相对的论点，同时包含一处作者公开接受的技术勘误：
-
-- 正方（Horizon 团队与支持重写派，源自 GitHub README 与 Reddit 讨论）：Horizon 支持者认为重写具备独立工程价值，包括摆脱 JVM 内存开销与 GC 停顿、基于 Vulkan/wgpu 实现高达 1,024 区块的远景地形渲染、多端启动速度提升 3.5 倍，以及依靠数百套自动化差分测试与 Claude 大规模并发提交，快速逼近原版 26.3 的世界生成、红石与实体行为一致率。
-- 反方（cubk 与传统 Mod 工程派）：主张编程语言只决定「能力上限」（如调用 LWJGL、OpenAL 等系统原生接口确实需要 Native），决定不了「运行下限」。在 Minecraft 这类充斥大量细碎动态路径的场景中，Java HotSpot 虚拟机凭借运行时 Profiling 与 JIT 编译，无需手写 PGO 就能将热点代码编译为高效机器码；反观缺乏整体架构约束的 LLM 生成 Rust/C++ 代码，不仅未必能击败 JIT 充分预热后的 Sodium + Lithium 栈，一旦脱离原有 Mod 生态就会沦为无场景的演示品。
-- 公开勘误（tuxzz 对 Benj Dicken 基准图的指正）：cubk 初版文章曾引用 Benj Dicken（@BenjDicken）发布的 Levenshtein Distance 语言天梯图，误用「Fortran 跑赢 C」来类比编译器优化差异。经开发者 tuxzz 指正并补充 Roope Kangas 2025-02-16 博文溯源后，cubk 在正文顶部增补勘误，明确 Fortran 在该测试中获胜的原因是实现中存储了更少字符，随即把核心论点收敛至「Minecraft 碎片化热路径中 JIT 相对无 PGO AOT 的工程优势」。
-
-### 四、横向对比
-
-| 维度 | Java 原版 + Fabric / Sodium / Lithium | CoreSwap (unknowbug/CoreSwap) | Horizon (horizon-rust/horizon) |
-|---|---|---|---|
-| 架构路线 | JVM + JIT 运行时优化 + 局部图形/算法替换 | Java 上层 + JNI 桥接 C++/Rust 原生世界生成 | 纯 Rust 从零重写客户端与服务端（Vulkan/wgpu） |
-| AI 参与形态 | 传统社区长期人工迭代优化 | 高频 AI 辅助补丁，早期含大量序列化/JNI 胶水代码 | Ludovic Marie 主导，数千次提交由 Claude 协同生成 |
-| 实测/宣称表现 | 基准高帧率生态底座（Fabric 26.3 + Sodium 实测高于 Horizon 天坑乱斗曲线） | 早期宣传 10-20 倍，v1.0.28 README 实测全区块生成约 1.26-1.3 倍 | 官方宣称帧率高出 Sodium 组合 38%、启动快 3.5 倍；cubk 实测不敌 Sodium JIT |
-| Mod 生态兼容 | 完整兼容现有 Java .jar 模组与整合包 | 保留 Java 层但频发反射失效与自定义维度破损 | 不兼容 Java .jar Mod，需使用独立 Rust Mod API |
-| 暴露的核心痛点 | 内存占用较高、原生平台能力依赖 LWJGL | 磁盘 JSON 传参、MB 级 int[][] 跨 JNI 拷贝、崩溃/兼容 Issue 多 | 脱离既有大型整合包生态，重投入复刻原版长尾行为 |
-
-### 观点
-
-- ==观点==：cubk 与本工作台核查认为，当大语言模型把「跨语言重写代码」的边际生成成本压至接近零时，工程瓶颈会从语法翻译转移到运行时内存模型、跨边界序列化税与存量生态兼容性上；在 Minecraft 这类由十年期 Java Mod 生态与 HotSpot JIT 共同定义的复杂系统中，脱离核心生态盲目用 LLM 批产 Rust/C++ 重写，往往只能把原本可由 JIT 内联优化的逻辑换成高维护成本的胶水代码，而难以带来真实用户体验的量级跃迁。
+## 交叉核查与口径边界
+- 本工作台核查 CoreSwap v1.0.28 README、公开 Issues（#15–#25）与 Horizon 仓库元数据均印证上述加速比回落与生态故障；cubk 原文亦采纳 tuxzz 反馈修正了 C/Fortran 示例归因。
+- X 原推下的 56 条回复、24 条引用帖及 B 站早期宣发视频受登录与媒体流限制未能抓取全文，相关上下文暂记为不可得。
 
 ---
 
@@ -108,6 +81,6 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 - `unavailable`：X 推文（Pisone\_eroVer/status/2130544551471513781）评论区 56 条回复与 24 条引用帖受 X 登录墙限制无法直接抓取全文。 [线索](https://x.com/Pisone_eroVer/status/2130544551471513781)
 - `unavailable`：CoreSwap 早期 B 站宣发视频原片与 cubk.cn 页面下挂 GitHub Discussions 评论区受动态登录与媒体流限制未能取回正文。 [线索](https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm)
-- `unverified_claim`：实体关系入库跳过 (Ludovic Marie --founded--\> Horizon (horizon-rust))：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）
+- `pending_verification`：实体关系入库跳过 (Ludovic Marie --founded--\> Horizon (horizon-rust))：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）
 
 [返回赛道总览](../赛道总览.md#digest-831d8f7a00587d5e) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

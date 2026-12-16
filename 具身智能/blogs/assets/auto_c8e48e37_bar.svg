@@ -2,7 +2,7 @@
   <rect x="0" y="0" width="960" height="688" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · 具身智能</text>
   <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">Unseen OSR（%）</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">三、核心实验指标与赛道映射（紧扣具身智能 T1–T4） · N=9</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">三、关键实验指标与赛道映射（紧扣具身智能 T1–T4） · N=9</text>
   <rect x="34" y="94" width="892" height="544" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <line x1="296.0" y1="108" x2="296.0" y2="604" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
   <text x="296.0" y="622.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>

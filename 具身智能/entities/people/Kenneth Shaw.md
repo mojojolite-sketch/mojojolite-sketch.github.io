@@ -62,6 +62,19 @@
 - DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies（Jason Jingzhou Liu）· [原站](https://arxiv.org/abs/2505.07813v2) · [本地原件](../../../../raw/2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb) · 版本 `digest-material-2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb@1`
   > 【信源巡检核心摘要】 Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. — 原文提取
 
+### FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning
+
+2025-02-24 · 来源：arXiv:2502.17432 · FACTR · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2502.17432v2) · [本地原件](../../../../raw/7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c) · 固定版本 `digest-material-7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c@1`
+
+> 【信源巡检核心摘要】 Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution.
+
+关联一手材料：
+
+- FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning（Jason Jingzhou Liu）· [原站](https://arxiv.org/abs/2502.17432v2) · [本地原件](../../../../raw/7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c) · 版本 `digest-material-7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c@1`
+  > 【信源巡检核心摘要】 Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -75,3 +88,4 @@
 - [《MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators》](../../blogs/MoMa-NMP_%20Scene-Scale%20Neural%20Motion%20Planning%20for%20Mobile%20Manipulators.md)：已获取并核验 arXiv:2611.29913v1 官方 17 页完整论文 PDF（含正文、Tables I-XVIII 及 Appendix A-E）与官方项目主页 adamhkan.com/moma-nmp/。完整拆解 MoMa-DemoSmith 两阶段数据管线（cuRobo 宽松全局路径发现 + Geometric Fabrics 60 Hz 五步动作块局部避障标注，共 6,658,695 条轨迹）、MoMa-NMP 8.70M 参数 PointNet++ 与 Transformer 架构（SE(3) 左右乘相对目标表征 + BC + 16,384 并行环境特权在策略蒸馏）、9,937 题仿真评测（87.0% vs RRTConnect 85.3% / cuRobo 46.9% / M2Diffuser 23.2%）及 10 个未见真机场景 80 次试验（77.5% vs cuRobo 28.8% / RRTConnect 21.3%）；显式登记开源代码与数据集尚未公开及基准不计自碰撞等来源边界。
 - [《COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation（情境化全身移动操作可扩展仿真迁移框架）》](../../blogs/COWBOY_%20A%20Scalable%20Sim-to-Real%20Framework%20for%20Learning%20Contextual%20Whole-Body%20Manipulation%EF%BC%88%E6%83%85%E5%A2%83%E5%8C%96%E5%85%A8%E8%BA%AB%E7%A7%BB%E5%8A%A8%E6%93%8D%E4%BD%9C%E5%8F%AF%E6%89%A9%E5%B1%95%E4%BB%BF%E7%9C%9F%E8%BF%81%E7%A7%BB%E6%A1%86%E6%9E%B6%EF%BC%89.md)：已直接核验 arXiv 2610.28948v1 HTML 正文与官方项目主页 cowboy-manip.com，确认论文由卡内基梅隆大学 Jiahui Yang、Jason Jingzhou Liu、Ray Muxin Liu（共同一作）及 Deepak Pathak、Ruslan Salakhutdinov（共同指导）完成并被 CoRL 2026 录用，提取了 32 自由度硬件配置、三阶段蒸馏机制及仿真与真机实验数据。
 - 《DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies》：Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. While teleoperation provides high-fidelity datasets,…
+- 《FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning》：Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. However, this force information, which is readily available in most robot arms, is not commonly used in teleoperation and policy learnin…

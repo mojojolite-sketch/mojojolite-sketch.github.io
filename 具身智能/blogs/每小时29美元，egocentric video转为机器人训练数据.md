@@ -1,5 +1,5 @@
 ---
-title: "每小时29美元，egocentric video转为机器人训练数据"
+title: "Perceptron Egocentric 1.0 拆解：每小时 29 美元的第一视角标注与无标定尺度边界"
 type: blog_digest
 sector: "具身智能"
 source: "Perceptron Inc. · Egocentric 1.0"
@@ -9,6 +9,7 @@ material_version: "digest-material-05032fcf70d9374308f50313ccb8d2332cfe3d1b1d546
 origin_url: "https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0"
 trigger_source: "human five"
 trigger_url: ""
+trigger_title: "每小时29美元，egocentric video转为机器人训练数据"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
@@ -20,54 +21,40 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ---
 
 <a id="digest-05032fcf70d93743"></a>
-# 每小时29美元，egocentric video转为机器人训练数据
+# Perceptron Egocentric 1.0 拆解：每小时 29 美元的第一视角标注与无标定尺度边界
 
 2026-11-05 · Perceptron Inc. · Egocentric 1.0 · 有来源缺口
 
 [本地原件归档](../../../raw/05032fcf70d9374308f50313ccb8d2332cfe3d1b1d546a488fb2362c9f278093) · 固定材料版本 `digest-material-05032fcf70d9374308f50313ccb8d2332cfe3d1b1d546a488fb2362c9f278093@1` · [一手原站](https://perceptron.inc/blog/introducing-perceptron-egocentric-1-0)
 
-- ==Perceptron Egocentric 1.0 是什么（定义）==：[Perceptron](../entities/companies/Perceptron.md) 于 2026-11-04 发布的自助式异步批处理 API，可将第一视角人手与双臂机器人视频（示例含 Galaxea Open-World 与 Build AI Egocentric-10K）转化为亚秒级子任务时间线、单手/夹爪独立活动标签及无需预先相机标定的 3D 手部网格，以降低具身视频数据的后处理与标注门槛。
-- 背景与归属：主源出自商业 API 供应商 Perceptron 官方发布博客，商业目的明确指向向具身模型实验室销售异步标注接口及定制合同；全套功能捆绑标价 \$29/视频小时（基础 4 fps 子任务切分 \$9/小时，3D 手部重建加收 \$14/小时，单手时间线加收 \$6/小时），同任务定价约为 GPT-6 Astra（\$76/小时）的八分之一，且所有评测指标均来自厂商自测或引用第三方表格（含自建基准 EgoHome）。
-- 实证与边界：本工作台核查确认，Perceptron 在局部手部形状指标 PA-MPJPE 上于 HOT3D（5.21 mm）与 ARCTIC（6.61 mm）较 ACE-Ego-Hand 降低 12%–25%；但在惩罚全局朝向与空间尺度偏差的手腕对齐姿态指标 wrist-aligned MPJPE 上，Perceptron（15.29–15.65 mm）在 HOT3D 标定/未标定及 ARCTIC 标定三项均落后于 ACE-Ego-Hand（12.89–15.26 mm），且在 EgoHome <0.5 s 极短片段上（4 fps 得 0.559）仍略低于 1 fps GPT-6 Astra（0.595）与 NVIDIA FLORA（0.579）。实证边界表明，纯软件无标定后处理虽压低了语义切分与局部手指形态的标注单价，仍无法替代双目硬同步或显式标定提供的物理空间尺度（且机器人夹爪不输出手部关键点或网格）；随着后端打标价格快速下探，上游高良率传感硬件与稀缺现场数据的议价权反而进一步集中。
+## 观点
+- 观点：Perceptron 推出的自助异步批处理 API（Egocentric 1.0）将第一视角人手与双臂机器人视频转为亚秒级子任务时间线、单手标签与无标定 3D 手部网格，全套标价 \$29/视频小时（基础切分 \$9/小时，约 GPT-6 Astra 同任务的八分之一）；实测局部手部形态误差领先 12%–25%，但保留全局朝向与尺度的手腕对齐指标仍落后于 ACE-Ego-Hand，证明纯软件无标定后处理尚无法替代物理标定。
+- 定义：PA-MPJPE 指消除全局平移、旋转与尺度后的局部手部关节误差；wrist-aligned MPJPE 则保留绝对朝向与空间尺度惩罚，直接决定机器人下游重定向可用性。
+- 背景与归属：本文基于 Perceptron Inc. 2026 年 11 月 4 日官方发布博客及评测表（含自建基准 EgoHome、WGO-Bench、HOT3D 与 ARCTIC）复核整理，归属具身智能数据基建赛道。
 
-#### 一、业务切口与机制
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · 每小时29美元，egocentric video转为机器人训练数据](assets/auto_pdf_05032fcf_p1.webp)
+![原论文 p.2 · 制造业：装箱](assets/auto_pdf_05032fcf_p2.webp)
+![原论文 p.9 · 图 4 ： Perceptron Egocentric 生成的单手活动标签：（a ）图 3 中的徒手洗碗片段，以半](assets/auto_pdf_05032fcf_p9.webp)
+![原论文 p.5 · † 由相关团队自行报告，我们未复现。](assets/auto_pdf_05032fcf_p5.webp)
+![原论文 p.10 · 图 5 ： Perceptron 控制台中的一个批次，展示按输出类型划分的标注费用，包括子任务时](assets/auto_pdf_05032fcf_p10.webp)
+![原论文 p.8 · † 数据来自 ACE-Ego-Hand 论文的表 1 ，我们未复现。该论文仅报告了 HaMeR 、WiLoR](assets/auto_pdf_05032fcf_p8.webp)
+<!-- primary-visual-gallery:end -->
 
-1. 产品形态与 7 端点异步批处理接口
-   Perceptron 将早先 7 月抢先体验版升级为免商务对接的自助 API（`https://api.perceptron.inc/v1/egocentric/`），提供 7 个标准接口：`POST /v1/egocentric/batches`（单请求最多提交 1,000 个视频 URL 并支持 `Idempotency-Key` 幂等键整批校验）、`GET /v1/egocentric/batches`、`GET /v1/egocentric/batches/{batch_id}`、`GET /v1/egocentric/batches/{batch_id}/jobs`、`GET /v1/egocentric/jobs`、`GET /v1/egocentric/jobs/{job_id}` 以及下载 JSON 结果的 `GET /v1/egocentric/jobs/{job_id}/result`。控制台按视频小时预扣额度，仅在作业成功后正式扣费（不足 1 分钟按 1 分钟计费；官方示例批次含 240 个作业、172.8 计费视频小时）。
-2. 三层结构化输出与模块化计价
-   - 子任务时间线（Subtask timeline，必选基础项）：\$9/视频小时（默认 4 fps；8 fps 选项因模型算力开销放大 1.7 倍估价约 \$15/视频小时），专门切分抓取、松开或旋转物体等不足 1 秒的短时动作。
-   - 2D / 3D 手部追踪（二选一附加项）：2D 手部关键点加收 \$12/视频小时；基于自研模型 Mk1.5 的 3D 手部网格与关节角重建加收 \$14/视频小时，API 自动估计相机焦距与图像中心，无需预先相机标定。
-   - 单手/夹爪独立活动时间线（Per-hand activity labels，附加项）：加收 \$6/视频小时，为左手、右手或双臂机器人的左右夹爪分别生成并行时间线及 Action / Object / Contact / Visibility 结构化字段（注意官方播放器显式标注机器人夹爪不输出手部关键点或网格，即 No hand keypoints or mesh for grippers）。全选子任务 + 3D 手部重建 + 单手标签合计 \$9 + \$14 + \$6 = \$29/视频小时。
+## 模块化计价与 7 端点异步接口
+- 批处理架构：升级为免商务对接的自助 REST API（`/v1/egocentric/` 含 7 个端点），单次最多提交 1,000 个视频 URL 并支持 `Idempotency-Key` 幂等校验，按作业成功后的视频小时扣费（不足 1 分钟按 1 分钟计，官方示例批次含 240 作业、172.8 计费小时）。
+- 三层模块化定价：必选 4 fps 子任务时间线 \$9/小时（8 fps 约 \$15/小时）；2D 手部关键点加收 \$12/小时，基于自研 Mk1.5 的无标定 3D 手部网格加收 \$14/小时；单手/夹爪独立活动时间线（含 Action/Object/Contact/Visibility 字段）加收 \$6/小时，全套合计 \$29/小时。
+- 夹爪能力限定：官方播放器显式注明机器人夹爪不输出手部关键点或 3D 网格（仅输出并行活动时间线），示例涵盖 Galaxea Open-World 与 Build AI Egocentric-10K。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+## 基准对账与物理口径剪刀差
+- WGO-Bench 定位与语义：在 100 段视频的 WGO-Bench 上，Perceptron Segment F1 达 0.583、Semantic F1 达 0.474，领先 GPT-6 Astra 的 0.394，仅次于 Midcentury Optimized Argus 的 0.502。
+- EgoHome 成本与极短片段短板：自建 EgoHome（137 片段）上，4 fps 得 0.787（\$9/h）、8 fps 得 0.798（约 \$15/h），低于 Astra（\$76/h）与 FLORA（\$35.39/h），但 <0.5 s 极短片段（0.559）略逊于 1 fps Astra（0.595）与 FLORA（0.579）。
+- 局部形态领先：本工作台核查确认，Perceptron 在 HOT3D（5.21 mm）与 ARCTIC（6.61 mm）的 PA-MPJPE 确较 ACE-Ego-Hand（6.44–6.77 / 7.47–8.76 mm）降错 12%–25%。
+- 全局尺度反超失利：切换至不消除朝向与尺度的 wrist-aligned MPJPE 后，Perceptron（15.29–15.65 mm）在 HOT3D 标定/未标定及 ARCTIC 标定三项均落后于 ACE-Ego-Hand（12.89–15.26 mm），仅在 ARCTIC 未标定占优。
 
-场景与利益披露：原文出自商业 API 供应商 [Perceptron](../entities/companies/Perceptron.md) 官方发布博客，核心商业目标是向具身模型实验室销售异步标注 API 并吸引企业定制合同；所有指标均为厂商自行测评或引用第三方论文表格（标 `†` 为未经独立复现的外部自报数据），其中 EgoHome 为 Perceptron 为突出亚秒级切分优势而自建的新基准。
-
-| 评测基准与核心指标 | Perceptron (默认 / 8 fps) | GPT-6 Astra | NVIDIA FLORA | ACE-Ego-Hand † | 口径核查与工程含义 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| WGO-Bench (100 视频) Segment F1 ↑ | 0.583 | — | 0.503 ‡ | — | 汇总 F1 仅考时间定位（IoU ≥ 0.75）；FLORA 协议不同不可直比 |
-| WGO-Bench Semantic F1 ↑ | 0.474 | 0.394 † | ‡（省略） | — | Midcentury Optimized Argus 达 0.502 †，Perceptron 居第二 |
-| EgoHome (137 片段) 总分 ↑ | 0.787 (4fps) / 0.798 (8fps) | 0.797 (4fps) / 0.775 (1fps) | 0.747 | — | 含 24 段 <0.5 s、60 段 0.5–1 s；采用自研 permissible subsegment Jaccard |
-| EgoHome <0.5 s / 0.5–1 s 子分 ↑ | 0.559 / 0.615 (4fps) | 0.595 (1fps) / 0.649 (4fps) | 0.579 / 0.615 | — | <0.5 s 极短片段 1 fps Astra 与 FLORA 反超默认 4 fps Perceptron |
-| EgoHome 时间线成本 ($/h) ↓ | \$9 (4fps) / ≈ \$15 (8fps) | ≈ \$76 (4fps) / ≈ \$20 (1fps) | \$35.39 (GPU) | — | Gemini 3.8 Flash (≈ \$1.3) 得 0.663；Glimpse (≈ \$2.8) 得 0.689 |
-| HOT3D / ARCTIC PA-MPJPE (mm) ↓ | 5.21 / 6.61（标定与未标定同分） | — | — | 6.44–6.77 / 7.47–8.76 | 对齐平移旋转尺度，较 ACE-Ego-Hand 降错 12%–25% |
-| HOT3D / ARCTIC 手腕对齐 MPJPE (mm) ↓ | 15.62–15.63 / 15.65–15.29 | — | — | 12.89–13.54 / 15.26–16.62 | 保留朝向与尺度惩罚，Perceptron 4 项中 3 项落后 ACE-Ego-Hand |
-
-1. ✅ 本工作台核查（PA-MPJPE 与手腕对齐 MPJPE 的物理口径剪刀差）：官方正文着重宣传 HOT3D 上 PA-MPJPE 达到 5.21 mm、较最强基线 ACE-Ego-Hand 领先 12%–25%（核验算式：(6.44−5.21)/6.44 = 19.1%、(6.77−5.21)/6.77 = 23.0%、(7.47−6.61)/7.47 = 11.5%、(8.76−6.61)/8.76 = 24.5%，确与 12%–25% 表述相符 ✅）。但本工作台核查 Table 3 发现，一旦切换到不消除全局朝向和尺度的 wrist-aligned MPJPE，Perceptron 在 HOT3D 已标定（15.62 mm vs 12.89 mm）、HOT3D 未标定（15.63 mm vs 13.54 mm）及 ARCTIC 已标定（15.65 mm vs 15.26 mm）三项均弱于 ACE-Ego-Hand，仅在 ARCTIC 未标定（15.29 mm vs 16.62 mm）占优。原因在于 Mk1.5 的核心强项是单帧/序列局部手指关节形态回归（去除尺度与刚体位姿后误差极低），但从单目无标定像素推断相机到指尖绝对物理尺度时，仍存在约 15 mm 级的方向与尺度误差——而且该表尚未纳入跨帧世界坐标系相机轨迹误差（对比 EgoMimic 与 VideoDex 下游重定向所需的绝对空间位移）。
-2. ⚠️ 本工作台核查（EgoHome 基准与评估协议边界）：第一，EgoHome 虽由 Gemini 3.5 Flash 统一评判且训练集剔除了 EgoHome 片段，但 Perceptron 自己跑了 2–3 次取均值、竞品仅跑 1 次；第二，Pantheon Argus 在 EgoHome 上仅得 0.315–0.367，官方脚注自承原因是 Argus 输出物体状态标签（如“马克杯已放入上层碗架”）而被倾向动作描述的评判器判为不匹配，该分数不能直接解读为 Argus 的真实分割失效；第三，Table 3 中 ACE-Ego-Hand、WiLoR、HaMeR 与 ViDiHand 均来自外部论文表 1（其 244/302 片段切分名单未公开），属于非同片对齐对比。
-3. ⚠️ 本工作台推断（机器人下游信号覆盖缺口）：对机器人操作而言，Perceptron 输出的“子任务动词短语 + 2D/3D MANO 网格 + 单手接触布尔标签”能大幅压缩粗清洗与语义分割成本，但它不输出机器人所需的世界系 6-DoF 头部 SLAM 位姿、不输出双目稠密深度、对机器人夹爪也不输出关键点（仅输出文本动作标签）。在 [NVIDIA](../entities/companies/NVIDIA.md) FLORA（arXiv:2610.31779）已将开源标注算力成本压至 \$35.39/h 并发出模型权重、Perceptron 再用闭源 API 把同级语义分割压到 \$9/h 之后，纯“视频打标签”环节的毛利天花板已被压平；买方真正稀缺的是源头视频本身是否具备物理可还原的毫米级位姿与触觉信号。
-
-#### 三、赛道横向对比与定位
-
-| 方案与主体 | 核心定位 | 关键精度 / 指标 | 单小时成本 / 商业模式 | 物理边界与瓶颈 |
-| :--- | :--- | :--- | :--- | :--- |
-| Perceptron Egocentric 1.0 | 无标定单目第一视角云端标注 API | EgoHome 0.787；HOT3D PA-MPJPE 5.21 mm；腕对齐 15.63 mm | \$9（时间线）–\$29/h（全套 3D），自助按量计费 | 缺全局世界系 SLAM 轨迹与触觉信号；绝对尺度误差 ~15 mm 级 |
-| NVIDIA FLORA / Pantheon Argus | 开源机器人数据引擎套件 / 标注脚手架 | EgoHome 0.747 (FLORA)；WGO Semantic F1 0.502 (Optimized Argus) | 自托管 GPU 算力 \$35.39/h (FLORA) 或调闭源 LLM API | 需工程团队自建调度与部署，且缺少一体化免标定 3D 手部网格 |
-| 觅蜂科技 MEgoVista (arXiv:2609.16684) | 标定多目硬件 + 离线 4D 重建管线 | PA-MPJPE-p 4.29 mm；非对齐 CT-p 14.30 mm；头部 ATE 0.65–2.83 mm | 绑定 MEgo View 硬件 + MEgoDeploy GPU 集群（14.05× 加速） | 依赖专用多目鱼眼硬件，非通用手机视频自助 API |
-| [Maxinsights](../entities/companies/Maxinsights.md) (MaxSLAM + MaxLoop) | 硬同步双目+IMU 采集端与全球供货网 | 相机 ATE 4.24 mm、完整率 99.90%；MaxLoop 良率 96% | 按模型就绪小时打包交付（前三大客户占 30%） | 重资产硬件部署与跨国合规运营门槛极高 |
-
-### 观点
-- ==观点==：Perceptron Egocentric 1.0 将亚秒级子任务分割与局部 3D 手部形态标注压缩至 \$9–\$29/h 自助 API，加速了第一视角视频后处理工具的平权化与去毛利化；然而因其基于无标定单目视频且腕对齐 MPJPE 停留在 15 mm 以上、亦无世界系头部轨迹与触觉输出，它只能充当既有单目库存视频的“廉价语义与手形编译层”，无法替代前端硬同步多目/触觉数采硬件在精密操作数据供应链中的核心定价权。
+## 交叉核查与口径边界
+- 厂商自测边界：本工作台核查指出，EgoHome 为厂商自建基准，第三方对比数据含未独立复现的引用值，且表格尚未覆盖跨帧世界坐标系相机轨迹误差。
+- 产业链议价推演：本工作台推断，后端语义切分与局部手型标注迅速商品化后，上游具备双目硬同步与精准空间标定的稀缺传感硬件与真实场景数据将掌握更高议价权。
 
 ---
 

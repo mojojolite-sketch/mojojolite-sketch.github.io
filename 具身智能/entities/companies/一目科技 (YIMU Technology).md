@@ -21,7 +21,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [百亿具身独角兽破壁，玩家集体涌向它的牌桌](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)
+### [一目科技（YIMU）R-AGI 架构拆解：SENTRA T0 视触觉、World Action Model 与四城五地基建](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)
 
 2026-11-26 · 来源：一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra) · 状态：有来源缺口
 
@@ -45,7 +45,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：量子位转述的一目科技创始人李智强《十周年全员信》（2026-11-26）原文全文，以及 YIMU xEco / YIMU xHand / YIMU xStudio / YIMU xWorld 四层产品的独立白皮书、SDK 仓库与自由度/负载工程规格书尚未在官网（yimu.ai）或公开渠道上线，当前技术与生态对照以官网 R-AGI / Sentra T0 / World Action Model / Dextra 文档为准。 [线索](https://www.yimu.ai/zh-cn/ecosystem)（关联：[《百亿具身独角兽破壁，玩家集体涌向它的牌桌》](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)）
-- `not_disclosed`：2026 年 7 月超 10 亿元人民币 E 轮融资完整投资方明细与估值条款、Sentra T0 批量单价及单颗 BOM 成本、弹性体接触面带剪切滑移摩擦的工业更换周期、以及医疗实验室与汽车/家电产线客户交付收入占比均未对外公开披露。 [线索](https://www.yimu.ai/zh-cn/sensing)（关联：[《百亿具身独角兽破壁，玩家集体涌向它的牌桌》](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)）
+- `unavailable`：量子位转述的一目科技创始人李智强《十周年全员信》（2026-11-26）原文全文，以及 YIMU xEco / YIMU xHand / YIMU xStudio / YIMU xWorld 四层产品的独立白皮书、SDK 仓库与自由度/负载工程规格书尚未在官网（yimu.ai）或公开渠道上线，当前技术与生态对照以官网 R-AGI / Sentra T0 / World Action Model / Dextra 文档为准。 [线索](https://www.yimu.ai/zh-cn/ecosystem)（关联：[《一目科技（YIMU）R-AGI 架构拆解：SENTRA T0 视触觉、World Action Model 与四城五地基建》](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)）
+- `not_disclosed`：2026 年 7 月超 10 亿元人民币 E 轮融资完整投资方明细与估值条款、Sentra T0 批量单价及单颗 BOM 成本、弹性体接触面带剪切滑移摩擦的工业更换周期、以及医疗实验室与汽车/家电产线客户交付收入占比均未对外公开披露。 [线索](https://www.yimu.ai/zh-cn/sensing)（关联：[《一目科技（YIMU）R-AGI 架构拆解：SENTRA T0 视触觉、World Action Model 与四城五地基建》](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)）
 
-- [《百亿具身独角兽破壁，玩家集体涌向它的牌桌》](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)：已穿透量子位二手转述稿（2026-11-26）并抓取一目科技官方网站（yimu.ai/zh-cn/ecosystem、/sensing、/models、/about）一手文档，完成 Sentra T0 超薄视触觉指标（3 mm 以内厚度、5 mN 三维力分辨率、8 ms 响应、IP65、超百万次按压）、World Action Model 三层架构及五地研发制造数采基地核验，横向比对帕西尼感知、千觉机器人、他山科技、墨现科技与库内 Sharpa / Unitree Dex5-S / 瞬恒智能 SynDexy C1；李智强十周年全员信原文及 YIMU xHand 规格定价缺口已如实登记。
+- [《一目科技（YIMU）R-AGI 架构拆解：SENTRA T0 视触觉、World Action Model 与四城五地基建》](../../blogs/%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md)：已穿透量子位二手转述稿（2026-11-26）并抓取一目科技官方网站（yimu.ai/zh-cn/ecosystem、/sensing、/models、/about）一手文档，完成 Sentra T0 超薄视触觉指标（3 mm 以内厚度、5 mN 三维力分辨率、8 ms 响应、IP65、超百万次按压）、World Action Model 三层架构及五地研发制造数采基地核验，横向比对帕西尼感知、千觉机器人、他山科技、墨现科技与库内 Sharpa / Unitree Dex5-S / 瞬恒智能 SynDexy C1；李智强十周年全员信原文及 YIMU xHand 规格定价缺口已如实登记。

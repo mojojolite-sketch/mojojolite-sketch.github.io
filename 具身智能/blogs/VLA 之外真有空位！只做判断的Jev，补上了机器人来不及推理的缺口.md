@@ -26,10 +26,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 [本地原件归档](../../../raw/ae417b072bad8d8943b067155969597ac25b25c843fe4644d784fe8b6010d06a) · 固定材料版本 `digest-material-ae417b072bad8d8943b067155969597ac25b25c843fe4644d784fe8b6010d06a@1` · [一手原站](https://github.com/RomanSlack/jev-drone) · [触发线索（深蓝具身智能）](https://mp.weixin.qq.com/s/35PKHokdmGpSMTn26YMMzw)
 
-### 定义、背景归属与实证边界
-- ==Jev 具身中间层决策范式（定义）==：将 TypeSafe AI 发布的 System One 离散决策模型 Jev（仅接收结构化 JSON 状态并输出带概率分布的 Choice、Score 或布尔 Noul，不生成自由文本、图像或连续关节力矩）置于高层慢速语义规划（VLM/LLM）与底层高频运动控制（50 Hz 至 500 Hz 几何飞控、逆运动学或扩散动作策略）之间，在几十至数百毫秒时间尺度上承担战术意图选择与状态门控职能，从而绕开大模型完整前向推理阻塞实时控制的瓶颈。
-- 背景与归属：本组一手实证由多方独立开源项目与顶会论文共同构成，涵盖社区开发者实验（RomanSlack 的 `jev-drone`、Fazal Ali 的 `jev-robotics-demo`、Rok Benko 的 `quackd`、Tarun Tomar 的 `jev-askable-arm`）、模型相关方演示（Standard Agents 的 `JevPilot`，Andrew Boyd 为 Standard Agents 创始人并深度参与 TypeSafe AI / Jev 生态推广，存在明确产品展示的利益相关属性）、去中心化机器人评测网络（OpenRoboto AI 的 `jev-robot-control`，隶属 Bittensor 80 号子网生态，同样存在特定算力与评测生态的场景与利益关联），以及学术界 VLA 双系统与流式动作研究（NeurIPS 2025 `Fast-in-Slow`、ICLR 2026 `DualVLN`、RSS 2026 `AR-VLA`）。各方发布语境横跨产品技术验证与同行评审论文，结论适用范围存在显著分化。
-- 实证与边界：在仿真对比中，`jev-drone` 单次 65 秒运行借助 Jev（约 2.5 Hz，中位延迟 0.11 秒，80 次调用）飞越全部 77.5 米五关障碍（无 Jev 基线在 3 个种子下均止步于 17.7 米）；`jev-robotics-demo` 的 Franka 堆叠方块单次记录中 Jev 耗时 19.1 秒、成本 0.0006 美元（对比 Claude Opus 5 含重试耗时 158.8 秒、成本 0.75 美元）；`jev-robot-control` 的 xArm7 抓取苹果单次种子 0 对比中，Jev 1.13 耗时 181.847 秒、API 成本 0.018825 美元完成放置（GPT-6 Astra 低推理模式成本 5.933624 美元，GPT-4.1 mini 达 160 周期上限未完成）。但实证边界极为严格：所有 Jev 机器人抓放与无人机控制均为 MuJoCo 或 ManiSkill 仿真结果，依赖单次运行或单种子记录（`jev-drone` 在早期 3 种子简单场景中 Jev 与基线均通过 0/3），且机械臂项目普遍使用仿真特权几何状态（`xyz` 与接触反馈）或前端经典视觉（`numpy` 深度分割）先行转为文本 JSON，尚无 Jev 端到端闭环控制真实物理机器人的公开验证。
+## 观点
+
+- 观点：TypeSafe AI 推出的离散 JSON 决策模型 Jev 将低延迟策略路由压进百毫秒区间，并在多组开源仿真中展现出远低于通用大模型的延迟与成本，但目前全部机器人验证仍停留在单次仿真与人工特征提取阶段，与双系统 VLA 路线在真机泛化上存在本质分工。
+- 定义：Jev 是 TypeSafe AI 研发的 System One 离散决策模型，不输出自由文本、像素或底层力矩，仅返回结构化 Choice、Score 与 Noul；本文同时横评 FiS-VLA、DualVLN 与 AR-VLA 三条双系统 VLA 学术路线。
+- 背景与归属：围绕 `RomanSlack/jev-drone`、`standardagents/jevpilot`、`jev-robotics-demo`、`jev-robot-control`、`jev-askable-arm` 与 `rokbenko/quackd` 等社区开源实验展开，并对照 NeurIPS 2025、ICLR 2026 与 RSS 2026 收录的具身双系统论文。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · climbing over a barrier](assets/auto_web_ae417b07_fig1.webp)
@@ -40,35 +41,32 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原站图表 · The roboglot ui page in a browser. A sidebar shows the working folder and that nothing i…](assets/auto_web_ae417b07_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-### 多时间尺度控制拆解：从无人机、自动驾驶到机械臂的四种接入实验
-上游开源仓库展示了 Jev 在不同具身平台中的统一接口设计：底层代码负责感知提取、可行动作空间生成、运动学求解与安全兜底，Jev 在中间层对有限候选集执行快速概率裁决。
+## Jev 开源仿真实验矩阵
 
-- ==Skydio X2 无人机四层异步架构（RomanSlack/jev-drone）==：在 MuJoCo 环境中构建纯机载相机四旋翼障碍赛（共 5 关：绕柱 Slalom、须翻越的低横梁 Low beam、摆动旋转门 Turnstiles、3.2 米横向滑动门 Sliding gate 与密集柱群 Cluster）。系统按时间尺度拆分为四层：500 Hz 几何飞控（Geometric flight controller）管理姿态与推力优先混控；50 Hz 导航与安全反射层（Safety reflex）保留最终一票否决权（当障碍物高度超出飞行器爬升上限时拒绝 Jev 的 `climb` 提议）；15 Hz 经典计算机视觉脚本将深度图与分割缓冲提取为 5 个前向距离扇区、障碍物顶部高度及目标丢失状态；Jev 仅以约 2.5 Hz 回答三项类型化问题——机动选择（`hold_course` / `gap_left` / `gap_right` / `climb` / `brake` / `reacquire`）、碰撞风险评分（Score）以及目标是否真正丢失（Noul）。实测中，禁用 Jev 的贪婪避障基线在 3 个种子中均卡死在 17.7 米的第 2 关（低横梁无法水平绕行），目标在视野内占比约 19%，65%–71% 时间处于安全反射触发状态；开启 Jev 的单次 65 秒运行在约 47 秒内以最高 3.6 米/秒速度完成 77.5 米全程，目标视野保留率达 82%，安全反射触发占比降至 9%，零碰撞，消耗 96k tokens。项目在另一项无安全反射的 620 米封闭隧道追车实验（`tunnel.py`）中录得 Jev 0.118 秒中位延迟（p90 为 0.164 秒），流水线并发可达 21 次决策/秒（单线程上限 7.4 Hz），约 2000 次调用零错误，但在 9 米/秒航速下，机体横移 2 米的物理响应需 0.70 秒（占总反应预算 80%，模型仅占 13%），飞行器仍会因过度转向撞墙，作者将其明确标注为部分成功结果（partial result）。
-- ==Three.js 自动驾驶模拟（standardagents/jevpilot）==：在 Interstate 08 模拟道路中，本地后台线程实时采样满足道路边界、前车距离与限速约束的前向、倒车与变道候选轨迹并计算碰撞预测，Jev 以 1.5 Hz（畅通直路）至 4 Hz（路口与复杂车流）从候选路径表中选取执行轨迹（距停止线 2.5 米内才开放急停选项，提前 0.5 米渐进刹停，偏离路线超过 30 米且持续 6 秒才传输路网重规划）。单答案选项在本地直接消解以节省调用。
-- ==Franka 与 xArm7 机械臂操纵对比（jev-robotics-demo / jev-robot-control / jev-askable-arm）==：三个独立机械臂实验均采用程序预置动作或小步增量、Jev 做离散选择的模式，但对比参照与状态输入各有侧重：
+- 无人机避障分层（`RomanSlack/jev-drone`）：在 MuJoCo Skydio X2 77.5m 五障碍赛道中，构建 500 Hz 几何飞控、50 Hz 安全反射否决、15 Hz 经典 numpy 深度视觉与 ~2.5 Hz Jev 决策四层架构。
+- 避障实测数据：Jev 中位延迟 0.11s，单趟 80 次调用消耗 96k tokens，在 3.6 m/s 巡航下约 47s/65s 完赛，目标可见度 82%、反射接管 9%；无 Jev 基线在 3 组随机种子中均卡死于 17.7m 低横梁处。
+- 高速隧道压力测试：620m `tunnel.py` 基准下 Jev 中位延迟 0.118s、p90 为 0.164s，并发吞吐达 21 dec/s，连续 2000 次调用 0 报错；但在 9 m/s 下因 0.70s 机身惯性占去 80% 反应预算而撞毁，属部分成功。
+- 驾驶轨迹择优（`standardagents/jevpilot`）：由利益相关方 Andrew Boyd 在 Three.js Interstate 08 场景下以 1.5–4 Hz 频率从候选轨迹中做离散选择，验证轻量化语义路由。
+- 机械臂成本与时延对比：Fazal Ali 的 `jev-robotics-demo`（MuJoCo Franka + Allegro）中 Jev 耗时 19.1s、花费 \$0.0006，而带重试的 Claude Opus 5 耗时 158.8s、花费 \$0.75。
+- xArm7 抓取基准（`jev-robot-control`）：OpenRoboto AI（Bittensor subnet 80）在 MuJoCo xArm7 苹果入盘 seed 0 测试中，Jev 1.13 耗时 181.847s（113 周期、226 次调用、\$0.018825）。
+- 同场景大模型对照：同实验下 GPT-6 Astra low 需 106 周期、耗时 707.274s、花费 \$5.933624；GPT-4.1 mini 则在 160 周期、消耗 \$0.288512 后任务失败。
+- 原语调度与硬件适配：Tarun Tomar 的 `jev-askable-arm` 在 ManiSkill Franka 约 30 个硬编码原语上于 seed 0 以 3/7/4 步完成（约 1s/call）；`rokbenko/quackd` 提供 10 个适配器，但仅 SO-101 与 Microduck 接入真机且默认 `--decision-mode shadow`。
 
-| 实验项目 | 仿真平台与本体 | 状态输入形式 | 动作接口与控制粒度 | 单次对比结果与公开账本 |
-| :--- | :--- | :--- | :--- | :--- |
-| `jev-robotics-demo`（Fazal Ali） | MuJoCo / Franka 臂 + 4 指 Allegro 灵巧手 | 代码前向物理试算多种微移动候选后的状态 | Jev 择优移动、抓取、释放与完成判定；底层 IK 执行 | 堆叠蓝红方块：Jev 19.1 秒 / 0.0006 美元；Claude Opus 5 含重试 158.8 秒 / 0.75 美元（无重试约 55 秒 / 0.19 美元） |
-| `jev-robot-control`（OpenRoboto AI） | MuJoCo / UFACTORY xArm7（苹果放盘子） | 结构化几何坐标、对齐误差与接触反馈（无相机图像） | 每周期 2 次调用：意图（8 选 1）与 X/Y/Z 方向及夹爪开合；共享执行器按 18/4/2 mm 步长及 0.32 秒步进 | 种子 0 单次：Jev 1.13（113 周期 / 226 次调用 / 0.018825 美元 / 181.847 秒壁钟 / 36.16 秒仿真）；GPT-6 Astra low（106 周期 / 5.933624 美元 / 707.274 秒壁钟）；GPT-4.1 mini（达 160 周期上限未成功 / 0.288512 美元） |
-| `jev-askable-arm`（Tarun Tomar） | ManiSkill（PickCube-v1 / ResetButton-v7）/ Franka Panda | 仿真特权坐标（`xyz`、夹爪状态、目标距离） | 从约 30 个互斥硬编码原语（如 `hover_over`、`descend_onto`）中逐拍单选，PD 控制器执行 | 种子 0：抓取方块 3 步完成，放置绿色目标 7 步完成，顺序按蓝红按钮 4 步完成；每次 Jev 选择约 1 秒 |
+## 并行双系统 VLA 学术路线
 
-### 机器人架构演进的并行验证：Fast-in-Slow、DualVLN 与 AR-VLA
-与社区将 Jev 嵌入控制回路并行，主流具身智能学术界在 2025 至 2026 年集中转向把单一端到端 VLA 拆解为不同时间尺度的异构系统，以解决视觉语言大模型前向推理过慢导致物理动作滞后的结构矛盾。
+- FiS-VLA（NeurIPS 2025）：北大、港中文、智平方与智源研究院联合提出，将 7B Prismatic VLM 末层切分为 1:4 异步 System 1，控制频率达 21.9 Hz（chunk=8 时等效 117.7 Hz），Agilex 真机成功率 68% 对照 π0 的 59%。
+- DualVLN（ICLR 2026）：上海人工智能实验室、港大、浙大与清华提出，采用 2 Hz 7B VLM 搭配 30 Hz Diffusion Transformer，在 VLN-CE 取得 64.3% SR 与 58.5% SPL，并实现 Unitree H1 零样本部署，但 Social-VLN 场景掉点约 27%。
+- AR-VLA（RSS 2026）：INSAIT 与鲁汶大学（KU Leuven）提出自回归动作专家与重锚定机制（re-anchoring），在遮挡三物体堆叠任务中实现 81.2% 成功率。
+- 路线本质分水岭：Jev 走“外部确定性感知提取 + 离散高层决策路由 + 经典底层控制器”解耦路径，工程部署极轻；双系统 VLA 则追求端到端视觉—语言—连续动作表征融合，直接攻克非结构化真机操作。
 
-- ==Fast-in-Slow / FiS-VLA（Chen 等，NeurIPS 2025，北京大学 / 港中文 / 智平方 / 智源研究院）==：针对传统双系统 VLA 将 System 1 与 System 2 设为完全独立模型导致动作头无法充分继承 VLM 预训练常识的问题，FiS-VLA 将 7B 规模 Prismatic VLM（SigLIP + DINOv2 + LLaMA2-7B）的末端 Transformer 层直接复用作高频执行模块 System 1，完整 VLM 作为低频 System 2，并以 1:4 异步频率比协同运行（System 2 低频处理 2D 图像与语言指令，System 1 高频融合 3D 点云、2D 图像与本体状态并经扩散去噪与自回归双目标联合训练）。论文报告在不使用 action chunking 时控制频率达到 21.9 Hz（高于 CogACT 的 9.8 Hz），在 action chunk 设为 8 时推理吞吐达 117.7 Hz；仿真与 Agilex、AlphaBot 真机双臂测试平均成功率分别超过此前 SOTA 方法 8% 与 11%（Agilex 平台 68% 对比 π0 的 59%）。
-- ==DualVLN（Wei 等，ICLR 2026，上海人工智能实验室 / 港大 / 浙大 / 清华）==：以「Ground Slow, Move Fast」为核心范式，将通用视觉语言导航拆分为约 2 Hz 运行的 7B VLM 全局规划器（System 2，负责图像锚定推理并预测中期像素航点与潜在特征）以及约 30 Hz 运行的轻量级扩散 Transformer 策略（System 1，结合高频 RGB 输入生成平滑短时避障轨迹）。在 VLN-CE 未见场景中取得 64.3% 成功率（SR）与 58.5% 路径加权成功率（SPL），并在 Unitree H1 等真机上完成零样本迁移；不过在团队自建的动态行人交互基准 Social-VLN 中，DualVLN 与 StreamVLN 的成功率均较静态基准下降约 27% 与 26%，暴露出动态避障的残留难度。
-- ==AR-VLA（Hu 等，RSS 2026，INSAIT / KU Leuven）==：指出现有 VLA 与扩散策略普遍采用的「观察一帧 → 预测一段动作块（action chunk） → 执行后重置上下文」快照循环会造成块间轨迹微抖动与跨阶段「失忆」。AR-VLA 保留视觉语言主干作为可异步刷新前缀，并将动作块头替换为独立的因果自回归动作专家（Autoregressive Action Expert），在推理时通过重锚定机制（re-anchoring）数学补偿感知陈旧度，同时保留自身长程动作历史记忆。在需要记忆遮挡物体状态的真机三物体堆叠（杯下藏电池）任务中，AR-VLA 平均完成率达 81.2%，而快照式基线在目标离开视野后出现明显失效。
+- 无人机避障基线对照细节：在 77.5m 五障碍赛道中，无 Jev 贪婪避障基线在 3 个种子中目标视野保留率仅约 19%，且 65%–71% 时间处于安全反射接管状态，最终均卡死于 17.7m 低横梁；开启 Jev 后在 3.6 m/s 下反射占比压低至 9%。
+- 高速与真机闭环限制：在 620m 高速隧道与 10 适配器开源仓 `quackd` 中，Jev 虽保持 100% 接口无报错响应（2000 次调用 0 错），但真机端仅 SO-101 与 Microduck 接入且默认运行于 shadow 影子模式，尚未放开全自主物理控制。
 
-### 工程集成与独立核查：quackd 影子模式、状态设计规律与证据边界
-本工作台核查认为，将 Jev 放入机器人控制回路的可行路径与主要陷阱已在上述开源工程日志中充分显现，以下三项工程细节值得在评估中重点校准：
+## 交叉核查与口径边界
 
-- ==影子模式渐进接管（rokbenko/quackd / Roboglot）==：由 Rok Benko 开发的跨机器人通信层目前已接入 10 类机器人适配器（含 Microduck、SO-101 机械臂、ROS 2 工业臂及多种仿真本体，但仅 SO-101 与 Microduck 接入过真机，其余 9 类目前仍运行在 Mock 测试替身上）。框架允许为每个机器人挂载 `--decision-llm jev`，并提供 `--decision-mode shadow` 影子模式：由原 LLM pilot 实际驱动机器人，同时在旁同步记录 Jev 面对同一状态和动词菜单时的选择结果，从而先验证决策一致率再决定是否移交控制权。
-- ==⚠️ 独立核查纠偏一：「Camera-only」不等于模型直接看像素==：虽然 `jev-drone` 标题标注为 Camera-only，但其 README 明确说明 Jev 本身是纯文本/JSON 决策接口，无法直接读取图像像素；所有视觉感知均由前端确定性 `numpy` 代码从相机深度与分割缓冲中提取为结构化字段后才输入 Jev。同理，`jev-robot-control` 与 `jev-askable-arm` 直接读取仿真器特权坐标，未经过任何视觉感知管线。这意味着 Jev 依赖外部确定性感知与状态工程——正如 `jev-drone` 作者披露，初期未在 JSON 中加入障碍物顶部高度和机体爬升上限时，Jev 拒绝选择 `climb`（概率为 0），补齐垂直信息后其选择概率升至 0.93。
-- ==⚠️ 独立核查纠偏二：单次演示样本偏差与概率不可跨模型比较==：`jev-robot-control` 明确标注表中 Jev 1.13、GPT-6 Astra 与 GPT-4.1 mini 的数据仅对应 `seed 0` 单次运行，不能作为成功率统计估计，且 Jev 返回的原生概率条与 GPT 自报 JSON 置信度分属不同校准体系，不可直接横向比较；`jev-drone` 的 77.5 米通关列亦为单次 65 秒运行记录，在更早期的 3 种子对齐测试中 Jev 与基线曾同为 0/3。本工作台推断，当前 Jev 具身项目的核心价值在于证明「有限菜单下的高频概率路由」能够填补 2 Hz 慢推理与 50–500 Hz 硬控制之间的语义空白，但距离复杂非结构化物理场景的真机部署，仍受限于前端感知特征工程的完备性以及约 110–380 ms 网络往返延迟与机体惯性之间的物理时间预算。
-
-### 观点
-- ==观点==：本工作台综合研判认为，机器人智能分层正从「单一 VLA 兼顾理解与控制」演化为「多时钟异构协同」——顶会 VLA 路线（FiS-VLA、DualVLN、AR-VLA）通过权重共享、像素航点解耦与自回归动作记忆压缩系统内部延迟，而以 TypeSafe Jev 为代表的离散决策模型路线则从外部生态切入，在确定性候选轨迹或硬编码原语之上提供约 2–4 Hz 的低成本战术裁决；该路线能否超越受限仿真、在真机端形成通用护城河，取决于前端非视觉/视觉特征抽象能否低损覆盖长尾物理状态，以及影子模式评估下对误判安全边界的硬隔离能力。
+- 本工作台核查各 GitHub 仓库与实验记录，Jev 全部机器人案例均为仿真单次或单 seed 运行（早期无人机 3-seed 测试为 0/3），且 `jevpilot` 作者为利益相关方。
+- 所谓“纯视觉”避障仍依赖确定性 numpy 规则提取障碍 JSON，此前缺失障碍高度字段时爬升率为 0%，补全后才升至 0.93；同时 Jev 输出概率与 GPT 置信度不可直接横比。
+- 本工作台推断：Jev 适合作为经典控制栈之上的低成本离散策略层，但要进入非结构化灵巧操作，仍需跨越感知抽象瓶颈与多 seed 真机闭环验证。
 
 ---
 

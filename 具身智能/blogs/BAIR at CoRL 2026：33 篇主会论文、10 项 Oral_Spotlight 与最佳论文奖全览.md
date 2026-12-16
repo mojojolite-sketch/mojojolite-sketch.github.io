@@ -35,25 +35,30 @@ origin_domain: "arxiv"
 ## 主会 Oral 报告与人形全身控制突破
 
 - 3 项 Oral 报告全部聚焦高维物理动作生成与数据扩展：
-  - 人形全身控制（Oral O7）：由 Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等人发表的《SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model》，利用单一可微世界模型扩展人形机器人全身控制能力。
-  - 灵巧操作数据扩展（Oral O5）：由 Ruijie Zheng、Trevor Darrell、Linxi Fan 等人合作的《EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data》，利用大规模第一视角人类操作视频扩展灵巧手操作策略。
-  - 策略优化方法（Oral O4）：由 Brent Yi、Pieter Abbeel、Angjoo Kanazawa 等人提出的《Flow Policy Gradients for Robot Control》，将流模型策略梯度引入机器人控制。
+- 人形全身控制（Oral O7）：由 Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等人发表的《SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model》，利用单一可微世界模型扩展人形机器人全身控制能力。
+- 灵巧操作数据扩展（Oral O5）：由 Ruijie Zheng、Trevor Darrell、Linxi Fan 等人合作的《EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data》，利用大规模第一视角人类操作视频扩展灵巧手操作策略。
+- 策略优化方法（Oral O4）：由 Brent Yi、Pieter Abbeel、Angjoo Kanazawa 等人提出的《Flow Policy Gradients for Robot Control》，将流模型策略梯度引入机器人控制。
 - 围绕人形全身运动与安全边界，BAIR 在 Spotlight S7 及海报环节推出多项配套工作，包括阶梯感知攀爬（LadderMan）、基于残差强化学习的安全过滤（ResSafe）、杂乱环境导航全身 VLA 模型（TANGO）、复杂地形感知运动（RPL），以及反事实视频生成（Counterfactual Video Generation）与重建场景合成交互（VLK）。
 
 ## 多尺度具身记忆、触觉感知与智能体机器人
 
-- 记忆机制与泛化策略（Spotlight S1）：Sergey Levine、Chelsea Finn、Kyle Vedder、Brian Ichter、Quan Vuong 等人合作发表《MEM: Multi-Scale Embodied Memory for Vision Language Action Models》，为视觉-语言-动作模型引入多尺度具身记忆；同期还展出异步边缘导航模型 AsyncVLA、在线链式目标导航记忆分解框架 GLST，以及探讨动作分块（Action Chunking）机理与流反转引导的通用策略研究。
-- 多智能体自动化与真机自进化（Spotlight S6 及海报）：Ken Goldberg、Trevor Darrell 团队展出可玩式智能体机器人学习（Playful Agentic Robot Learning）与面向变体自动化任务的图即策略多智能体自学习框架 GaP；真机自进化方向则推出 ENPIRE 及多项 Late-Breaking Results（LBR #15 在线探索扩展、LBR #19 引导式自我改进、LBR #54 自主翻转及 LBR #26 快速 Real2Sim 工具包 RoboSimStudio）。
+- 记忆机制与泛化策略（Spotlight S1）：Sergey Levine、Chelsea Finn、Kyle Vedder、Brian Ichter、Quan Vuong 等人合作发表《MEM: Multi-Scale Embodied Memory for Vision Language Action Models》，为视觉-语言-动作模型引入多尺度具身记忆；
+- 续前：同期还展出异步边缘导航模型 AsyncVLA、在线链式目标导航记忆分解框架 GLST，以及探讨动作分块（Action Chunking）机理与流反转引导的通用策略研究。
+- 多智能体自动化与真机自进化（Spotlight S6 及海报）：Ken Goldberg、Trevor Darrell 团队展出可玩式智能体机器人学习（Playful Agentic Robot Learning）与面向变体自动化任务的图即策略多智能体自学习框架 GaP；
+- 续前：真机自进化方向则推出 ENPIRE 及多项 Late-Breaking Results（LBR #15 在线探索扩展、LBR #19 引导式自我改进、LBR #54 自主翻转及 LBR #26 快速 Real2Sim 工具包 RoboSimStudio）。
 - 跨传感器触觉操作：BAIR 联合多所高校展出跨触觉传感器通用基础策略 FTP-1、仿真到现实特权触觉潜变量蒸馏 PTLD、触觉反应灵巧操作 T-Rex 及触觉好奇心驱动交互工作，并在 11 月 12 日研讨会发布涵盖 500 小时人类视觉与触觉数据的 TouchScale。
 
 ## 主题演讲与 11 月 12 日研讨会学术布局
 
-- Early Career Keynote（11 月 9 日 14:00–14:30 CST）：UC Berkeley 机械工程系助理教授、ICON 实验室主任 Negar Mehr 发表题为《How Can Robots Learn to Interact and Coordinate with Others?》的演讲（Ken Goldberg 主持），探讨多智能体强化学习信用分配、交互演示模仿学习，以及将多智能体共识优化形式化引入单机持续学习以平衡新技能获取与旧记忆保留；同场早期职业主旨演讲还包括 UT Austin 助理教授 Roberto Martín-Martín 与清华大学助理教授 Hang Zhao。
-- 研讨会组织与特邀演讲（11 月 12 日）：BAIR 成员主导或联合组织四场专题研讨会，包括《Do Robots Need World Models?》（Lasse Peters）、《Sim-to-Real-to-Field》（S. Shankar Sastry、Claire Tomlin 主旨演讲）、《“Oops, I Erred”》（Sergey Levine 任顾问，Zhiyuan “Paul” Zhou 组织）及《Dexterous Manipulation》（Jitendra Malik 组织并作特邀报告），此外 Jitendra Malik、Ken Goldberg 与 Zhiyuan “Paul” Zhou 亦在多个专场发表特邀演讲。
+- Early Career Keynote（11 月 9 日 14:00–14:30 CST）：UC Berkeley 机械工程系助理教授、ICON 实验室主任 Negar Mehr 发表题为《How Can Robots Learn to Interact and Coordinate with Others?》的演讲（Ken Goldberg 主持），探讨多智能体强化学习信用分配、交互演示模仿学习。
+- 续前：以及将多智能体共识优化形式化引入单机持续学习以平衡新技能获取与旧记忆保留；同场早期职业主旨演讲还包括 UT Austin 助理教授 Roberto Martín-Martín 与清华大学助理教授 Hang Zhao。
+- 研讨会组织与特邀演讲（11 月 12 日）：BAIR 成员主导或联合组织四场专题研讨会，包括《Do Robots Need World Models?》（Lasse Peters）、《Sim-to-Real-to-Field》（S. Shankar Sastry、Claire Tomlin 主旨演讲）、《“Oops, I Erred”》（Sergey Levine 任顾问。
+- 续前：Zhiyuan “Paul” Zhou 组织）及《Dexterous Manipulation》（Jitendra Malik 组织并作特邀报告），此外 Jitendra Malik、Ken Goldberg 与 Zhiyuan “Paul” Zhou 亦在多个专场发表特邀演讲。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查：摘要提及《SuperMimic》斩获「大会最佳论文奖（Best Conference Paper Award）」，但核查 BAIR 官方博文全文（2026 年 11 月 9 日发布，作者归属更新至 11 月 6 日、LBR 更新至 11 月 8 日）与 CoRL 2026 公开议程后，原文仅将其列为 Tuesday Oral O7 报告及 Poster 217，未见任何最佳论文奖授奖记载，该奖项表述缺乏一手文献支撑。
+- 本工作台核查：摘要提及《SuperMimic》斩获「大会最佳论文奖（Best Conference Paper Award）」，但核查 BAIR 官方博文全文（2026 年 11 月 9 日发布，作者归属更新至 11 月 6 日、LBR 更新至 11 月 8 日）与 CoRL 2026 公开议程后，原文仅将其列为 Tuesday Oral O7 报告及 Poster 217，未见任何最佳论文奖授奖记载。
+- 续前：该奖项表述缺乏一手文献支撑。
 - 本工作台核查：BAIR 博文统计的 33 篇主会论文、10 项 Oral/Spotlight（3 Oral + 7 Spotlight）与 4 篇 Late-Breaking Results 海报，收录口径为「至少一位作者隶属 UC Berkeley（含联合署名）」，且明确声明未计入主会演示赛道（Demo Track），不能等同于 UC Berkeley 独立第一单位产出总量。
 
 ---

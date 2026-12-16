@@ -1,5 +1,5 @@
 ---
-title: "Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar"
+title: "Intersect 预订 Heron Power 1.5 GW 固态变压器拆解：Alphabet 穿透变电制造上游与 2028 年交付窗口"
 type: blog_digest
 sector: "分布式计算"
 source: "Heron Power · Intersect Power"
@@ -9,6 +9,7 @@ material_version: "digest-material-524903d36f995ee40dada201d7c70905eea69e7599fe2
 origin_url: "https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar"
 trigger_source: "Intersect Power"
 trigger_url: "https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar"
+trigger_title: "Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "供电、燃机与并网基建"
@@ -20,37 +21,31 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 ---
 
 <a id="digest-524903d36f995ee4"></a>
-# Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar
+# Intersect 预订 Heron Power 1.5 GW 固态变压器拆解：Alphabet 穿透变电制造上游与 2028 年交付窗口
 
 2026-11-12 · Heron Power · Intersect Power · 有来源缺口
 
 [本地原件归档](../../../raw/524903d36f995ee40dada201d7c70905eea69e7599fe2b04a23d8ca35c9d172c) · 固定材料版本 `digest-material-524903d36f995ee40dada201d7c70905eea69e7599fe2b04a23d8ca35c9d172c@1` · [一手原站](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
 
-## 导读与跨库核查
+## 观点
 
-- 来源：[Heron Power 官方公告：Intersect Reserves 1.5 GW of Heron Link Manufacturing Capacity for Solar](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar)
-- ==结论==：前 Tesla 高管 Drew Baglino 创立的 Heron Power Electronics 与 Alphabet 旗下清洁能源开发商 Intersect（CEO Sheldon Kimber）签署 1.5 GW 产能预订协议，锁定加州 Morgan Hill 的 Heron Factory One 工厂自 2028 年起交付 5 MW（5.5 MVA）模块化 Heron Link 固态中压转换平台（DC-to-MV 效率 98.6%，直出 34.5 kV）。这标志着 Alphabet 在以 \$4.75B 买断 Intersect 电站开发管线后，正进一步向变电与电力电子制造上游锁单，用碳化硅（SiC）固态变压器直接绕开交期长达 2–4 年的传统 60 Hz 油浸式升压变压器卡脖子环节。
+- 观点：Alphabet 旗下 Intersect 与 Heron Power 签署 1.5 GW 产能预订（2028 年交付 5 MW 固态平台 Heron Link，效率 98.6%、直出 34.5 kV），算力巨头向变电上游锁单以绕开变压器 2–4 年交期，但无解 2026–2027 即时缺电。
+- 定义：以高频碳化硅（SiC）功率半导体将 700–1,500 V 直流直接升压转为 34.5 kV 中压交流的工厂预制固态变电平台，取代低压逆变器加 60 Hz 油浸式升压变多级链路。
+- 背景与归属：Heron Power 与 Intersect（CEO Sheldon Kimber）联合公告；Heron Power 2025-05 融 \$38M A 轮、2026-02 由 Andreessen Horowitz 与 Breakthrough Energy Ventures 领投 \$140M B 轮，具为首座工厂锁定灯塔客户背书动机。
 
-### 一、场景与利益标注（Editorial Attribution & Incentives）
+## Heron Link 物理架构与算力巨头电力卡位对照
 
-- 发布立场与双向商业诉求：本公告由尚未大规模商用量产的电力电子初创 Heron Power 主导发布。该公司由在 Tesla 任职 18 年的前动力总成与能源高级副总裁 Drew Baglino 创立，于 2025 年 5 月完成 \$38M A 轮融资、2026 年 2 月完成由 Andreessen Horowitz（American Dynamism 基金）与 Breakthrough Energy Ventures 领投的 \$140M B 轮融资，当前核心任务是为占地 286,000 sq ft 的 Heron Factory One（2027 年末启动量产、远期规划 40 GW 年产能）锁定首批重量级基石客户背书。而 Intersect 历时 18 个月作为首家“灯塔客户（lighthouse customer）”深度参与共研并在 2028 年签下 1.5 GW 预订，则服务于母公司 Alphabet 的“Power-First”数据中心供电战略，但双方均未披露绑定排他性及单瓦报价与预付款比例，阅读时须将“产能预订意向”与“具约束力无条件照付不议采购”做区分。
+Heron Link 将传统多级光伏/储能并网链路合为单一 5 MW（5.5 MVA）预制模块，1.5 GW 预订对应约 300 台，占加州 Morgan Hill 占地 286,000 sq ft 的 Heron Factory One 远期 40 GW 年产能的 3.75%。高频 SiC 拓扑大幅缩小磁芯与铜绕组并省去绝缘油箱与防爆集油池，直击北美大型油浸式变压器因取向硅钢片（GOES）与手工绕线紧缺拉长至 18–36+ 个月的交付卡点。
 
-### 二、Heron Link 物理架构拆解与「绕开油浸式变压器」机制核查
+| 工程与战略维度 | Heron Link（固态中压平台） | 传统油浸式升压方案与跨库核查结论 |
+| --- | --- | --- |
+| 转换架构与效率 | 单台 5 MW，700–1,500 V DC 直转 34.5 kV MV，效率 98.6% | 省去工频油变与防爆土建，提升软件可编程并网响应 |
+| 产能与交付窗口 | 2027 年末量产、2028 年交付（远期 40 GW/年） | 无法解渴 2026–2027 年算力缺电窗口，且 34.5 kV 高压 SiC 野外长周期可靠性待验 |
+| 巨头电力锁单分化 | Alphabet \$4.75B 买 Intersect 后再锁 1.5 GW 固态变 | 对比 xAI 现货买断燃机、Anthropic \$3.4B 锁卡特彼勒槽位，Alphabet 穿透至 SiC 电力电子层 |
 
-| 工程与商业维度 | Heron Link（固态中压转换平台） | 传统方案（低压逆变器 + 60 Hz 油浸式升压变压器） & 核查结论 |
-| :--- | :--- | :--- |
-| 功率模块与电压接口 | 单台模块化 5 MW（5.5 MVA）；支持 700–1,500 V DC 直转 34.5 kV 中压（MV）交流 | ✅ 本工作台核查：将光伏/BESS 传统的“低压逆变器 + 低压汇流 + 重型油浸式工频升压变”多级链路合并为单一工厂预制 SKU，1.5 GW 订单对应约 300 台 5 MW 模块 |
-| 核心器件与转换效率 | 高频碳化硅（SiC / Silicon Carbide）功率半导体；DC-to-MV 转换效率达 98.6% | ✅ 本工作台核查：高频开关拓扑大幅缩小磁芯与铜绕组体积，省去传统绝缘油箱与防爆集油池基建，降低电站现场土建与吊装复杂度，并提升软件可编程并网响应速度 |
-| 交付瓶颈突破逻辑 | Heron Factory One（Morgan Hill, California）2027 年末量产、2028 年交付，远期规划 40 GW/年（约 10,000 台/年） | ⚠️ 本工作台核查：传统大型油浸式电力变压器受制于取向硅钢片（GOES）与手工绕线产能，当前北美交期普遍拉长至 18–36+ 个月（2–4 年）；Heron Link 若按期良率爬坡，可将电站变电侧“重资产长交期工程”转化为“标准化半导体功率模块化制造” |
-| 产能占比与首台套风险 | 1.5 GW 占 Heron Factory One 远期 40 GW 年产能的 3.75% | ⚠️ 本工作台推断：首期量产线直至 2027 年末才投产、2028 年方对 Intersect 交付，期间仍面临高压 34.5 kV SiC 模块长期野外热循环可靠性与规模化良率验证，且无法解渴 2026–2027 年即时算力缺电窗口 |
+## 交叉核查与口径边界
 
-### 三、跨库互证：Alphabet × Intersect 买断后向电力设备纵深延伸
-
-- ✅ 本工作台核查（衔接 Alphabet \$4.75B 收购 Intersect Power）：回溯本库已归档的[Anthropic 为什么要亲自下场买发电机？](Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)，Alphabet 于 2025 年 12 月 22 日宣布、2026 年 3 月 10 日正式完成以 \$4.75B 现金加承债收购 Intersect Power 核心开发平台（同时将存量纯公用事业发电资产剥离给 TPG Rise Climate 与 Greenbelt Capital Partners 等原股东），目的就是将德州 Haskell County 等风光储气+数据中心同址（Co-located）园区与并网排队权收入囊中。
-- ⚠️ 本工作台推断（四大算力巨头的电力供应链卡位分化）：在 2026–2027 年燃机与变压器双双排期排至 2029–2030 年的背景下，xAI 选择现货买断移动燃机、韩国斗山 380MW 首台套重型燃机及 FTAI 航改燃机，Anthropic 选择以 \$3.4B 承接 OnePWR 的卡特彼勒排产槽位；而 Alphabet 在通过 Intersect 拿下吉瓦级清洁电源与同址土地后，本次又押注 Heron Power 1.5 GW 固态中压转换平台（2028 年起交付），本质是把“防变压器断供”的前置锁单从电厂开发层向下穿透至核心 SiC 电力电子与产线槽位层。
-
-### 观点
-- ==观点==：Intersect 与 Heron Power 签署的 1.5 GW 产能预订验证了大型算力基建商正在用标准化 SiC 固态中压转换器（5 MW、98.6% 效率、直出 34.5 kV）对冲传统油浸式变压器 2–4 年的交付瓶颈；但因 Heron Factory One 直至 2027 年末才启动量产、2028 年才向 Intersect 交付，该协议锁定的核心是 2028 年后 Alphabet 同址清洁能源园区的扩产弹性，对 2026–2027 年北美算力并网缺口并无即时缓解作用。
+本工作台核查确认 Alphabet 已于 2026-03-10 完成 \$4.75B 收购 Intersect 开发平台（剥离存量纯公用事业资产予 TPG Rise Climate 等）；但本公告未披露 1.5 GW 预订的排他性、单瓦报价、预付款比例及是否具无条件照付不议约束力。本工作台推断，该协议核心锁定的是 2028 年后 Alphabet 同址清洁能源园区的扩产弹性，需持续跟踪 2027 年末产线良率。
 
 ---
 

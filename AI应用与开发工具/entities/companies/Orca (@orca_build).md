@@ -16,7 +16,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)
+### [Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)
 
 2026-11-24 · 来源：Stably AI (Orca) · GitHub · Y Combinator · 状态：有来源缺口
 
@@ -36,7 +36,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：X 用户 @Hank\_agli 将 Orca Bot 与 Grok Bot、Muse 及所谓 Claude Due t（疑似 Claude Duet）对比的原始推文，以及梁津晶在播客访谈中提及个人积累超 400 个 worktree（其中超 200 个用于自动化流程）的完整逐字稿未取得可归档一手全文。 [线索](https://x.com/orca_build)（关联：[《刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
-- `not_disclosed`：Stably AI 未公开披露 Orca Enterprise 付费客户数量、ARR、移动端留存指标，以及 Orca Cloud 消息中继服务的运营成本结构。 [线索](https://orca.dev/bots)（关联：[《刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
+- `unavailable`：X 用户 @Hank\_agli 将 Orca Bot 与 Grok Bot、Muse 及所谓 Claude Due t（疑似 Claude Duet）对比的原始推文，以及梁津晶在播客访谈中提及个人积累超 400 个 worktree（其中超 200 个用于自动化流程）的完整逐字稿未取得可归档一手全文。 [线索](https://x.com/orca_build)（关联：[《Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
+- `not_disclosed`：Stably AI 未公开披露 Orca Enterprise 付费客户数量、ARR、移动端留存指标，以及 Orca Cloud 消息中继服务的运营成本结构。 [线索](https://orca.dev/bots)（关联：[《Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
 
-- [《刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)：已穿透核验 stablyai/orca GitHub 仓库及 v1.4.265–v1.4.272 发布日志、orca.dev/bots 全套官方产品与安全文档、Stably AI 官网与 Y Combinator W22 创始人档案；补充核查其 142,508 Stars 实时体量、Conductor Cloud 关停迁移窗口定位，以及梁津晶访谈 400 worktree 口径与 X 社区对比帖的一手文本缺失边界。
+- [《Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)：已穿透核验 stablyai/orca GitHub 仓库及 v1.4.265–v1.4.272 发布日志、orca.dev/bots 全套官方产品与安全文档、Stably AI 官网与 Y Combinator W22 创始人档案；补充核查其 142,508 Stars 实时体量、Conductor Cloud 关停迁移窗口定位，以及梁津晶访谈 400 worktree 口径与 X 社区对比帖的一手文本缺失边界。

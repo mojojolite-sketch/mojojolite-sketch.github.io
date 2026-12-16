@@ -24,7 +24,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Arista Networks Q3 2026 Form 10-Q: Revenue \$3.66B (+58.5% YoY), Q4 Guide \$3.90B–\$4.00B & FY27 ~\$18.5B Outlook (AI Fabrics ~\$7B)](../../blogs/Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md)
+### [Arista Networks 2026 Q3 10-Q：营收飙升 58.5% 至 36.6 亿美元与 114 亿采购承诺对账](../../blogs/Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md)
 
 2026-11-04 · 来源：Arista Networks, Inc. (SEC 10-Q) · 状态：有来源缺口
 
@@ -44,6 +44,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：FY27 全年约 185 亿美元营收展望（+38%–40%）与其中 AI Fabrics 约 70 亿美元口径来自 Q3 2026 业绩电话会管理层发言，Form 10-Q 与 Form 8-K Ex-99.1 书面正文并未收录，尚缺正式财报电话会文字实录（Transcript）一手快照 [线索](https://investors.arista.com/)（关联：[《Arista Networks Q3 2026 Form 10-Q: Revenue \$3.66B (+58.5% YoY), Q4 Guide \$3.90B–\$4.00B & FY27 ~\$18.5B Outlook (AI Fabrics ~\$7B)》](../../blogs/Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md)）
+- `not_disclosed`：FY27 全年约 185 亿美元营收展望（+38%–40%）与其中 AI Fabrics 约 70 亿美元口径来自 Q3 2026 业绩电话会管理层发言，Form 10-Q 与 Form 8-K Ex-99.1 书面正文并未收录，尚缺正式财报电话会文字实录（Transcript）一手快照 [线索](https://investors.arista.com/)（关联：[《Arista Networks 2026 Q3 10-Q：营收飙升 58.5% 至 36.6 亿美元与 114 亿采购承诺对账》](../../blogs/Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md)）
 
-- [《Arista Networks Q3 2026 Form 10-Q: Revenue \$3.66B (+58.5% YoY), Q4 Guide \$3.90B–\$4.00B & FY27 ~\$18.5B Outlook (AI Fabrics ~\$7B)》](../../blogs/Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md)：已用 ANET Q3 2026 Form 10-Q 与 8-K Ex-99.1 一手完整原文替换占位文本：核实 3,657.6M 美元单季营收（+58.5%）、6,839.5M 递延收入、114 亿美元账外采购承诺、16%/26% 大客户集中度及 Etherlink SU-144/7800 AI Spine，并将 FY27 185 亿与 AI Fabrics 70 亿明确区分为电话会口径（gap 已登记）。
+- [《Arista Networks 2026 Q3 10-Q：营收飙升 58.5% 至 36.6 亿美元与 114 亿采购承诺对账》](../../blogs/Arista%20Networks%20Q3%202026%20Form%2010-Q_%20Revenue%20%243.66B%20%28%2B58.5%25%20YoY%29%2C%20Q4%20Guide%20%243.90B%E2%80%93%244.00B%20%26%20FY27%20~%2418.5B%20Outlook%20.md)：已用 ANET Q3 2026 Form 10-Q 与 8-K Ex-99.1 一手完整原文替换占位文本：核实 3,657.6M 美元单季营收（+58.5%）、6,839.5M 递延收入、114 亿美元账外采购承诺、16%/26% 大客户集中度及 Etherlink SU-144/7800 AI Spine，并将 FY27 185 亿与 AI Fabrics 70 亿明确区分为电话会口径（gap 已登记）。

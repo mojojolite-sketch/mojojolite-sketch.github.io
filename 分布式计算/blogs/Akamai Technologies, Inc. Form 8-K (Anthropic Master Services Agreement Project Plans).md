@@ -26,13 +26,28 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 [本地原件归档](../../../raw/18a225b93d4b5f585a20114e68895b91c851726ba253da6274318a39cfc9b20d) · 固定材料版本 `digest-material-18a225b93d4b5f585a20114e68895b91c851726ba253da6274318a39cfc9b20d@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) · [触发线索（Akamai Technologies, Inc.）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000091/akam-20260918.htm)
 
+## 观点
+- 观点：这份 2026-09-24 Form 8-K（0001193125-26-401048）证明 Akamai 与 Anthropic 的 \$11.6B 合作在法律风控层面设计得高度偏向卖方资本纪律——认股权证强制 \$111.33/股现金行权且把后 3% 股权锁死在“每新增 \$3B 扩单至 \$20B”里程碑上。
+- 续前：而 Jabil \$1.7B 内存采用“Akamai 先付现金 + 寄售受托（bailee）”物权隔离避开了代工厂信用风险。
+- 续前：但商业风险高度不对称地压在交付端：Akamai 须先行承担 \$5.5B 总 CapEx 与 2026 年即期 \$1.7B 内存备货现金流压力，同时背负着“重大停机终止权”与未消耗专用库存持有损耗，其最终净现值取决于 2027 年起第三方托管机房能否按期交付验收并触发首批 40% 权证对应的正式收款。
+- 定义：研究对象为《Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
+- 背景与归属：本条目法定出处为 Akamai 于 2026-09-24 向美国 SEC 提交的 Form 8-K 重大事件报告（事件最早报告日 2026-09-18，SEC Accession 0001193125-26-401048，主文件 `d288154d8k.htm`，由执行副总裁兼总法律顾问 Aaron S. Ahola 签署）。
+- 续前：随附 Exhibit 3.1（Series B 优先股指定证书）、Exhibit 4.1（认股权证协议）及 Exhibit 99.1（2026-09-24 官方新闻稿）。
+- 续前：（注：本工作台核查修正原采集链接 `000108622226000091/akam-20260918.htm` 在 SEC EDGAR 返回 404 的索引偏差，已对齐至上述实际存档文件；
+- 续前：场景与利益披露：Form 8-K 属美国证券法 Item 1.01/3.02/5.03/7.01 强制重大合同与股权发行披露，Exhibit 99.1 为同日管理层面对资本市场的预期沟通口径。
+- 续前：而下游 2026Q3 财报对账与 11-09 \$2.2B 可转债融资已另见于本库。
+- 续前：[Akamai 2026Q3 Form 10-Q 深度拆解](Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)。）
+
 ### 定义、背景归属与实证边界
 
-- ==Akamai–Anthropic 7 年 \$11.6B 专用 CPU 算力协议与供应链备货架构（核心定义）==：指 Akamai Technologies, Inc.（NASDAQ: AKAM）依据 2026-05-05 主服务协议（Anthropic MSA），于 2026-09-18 与 Anthropic, PBC 签署 Project Plan 2 与 Project Plan 3（Akamai Dedicated Compute Regions），约定由 Akamai 在 7 年初始服务期内交付大规模专用云计算容量与托管支持服务（合同总额约 \$11.6B 美元），并同步以高达 5% 股本比例的可转换优先股认股权证、Lenovo 7 年硬件采购 SOW 及 Jabil \$1.7B 美元内存寄售代采协议锁定硬件交付与商业绑定。
-- 背景与归属：本条目法定出处为 Akamai 于 2026-09-24 向美国 SEC 提交的 Form 8-K 重大事件报告（事件最早报告日 2026-09-18，SEC Accession 0001193125-26-401048，主文件 `d288154d8k.htm`，由执行副总裁兼总法律顾问 Aaron S. Ahola 签署），随附 Exhibit 3.1（Series B 优先股指定证书）、Exhibit 4.1（认股权证协议）及 Exhibit 99.1（2026-09-24 官方新闻稿）。（注：本工作台核查修正原采集链接 `000108622226000091/akam-20260918.htm` 在 SEC EDGAR 返回 404 的索引偏差，已对齐至上述实际存档文件；场景与利益披露：Form 8-K 属美国证券法 Item 1.01/3.02/5.03/7.01 强制重大合同与股权发行披露，Exhibit 99.1 为同日管理层面对资本市场的预期沟通口径，而下游 2026Q3 财报对账与 11-09 \$2.2B 可转债融资已另见于本库 [Akamai 2026Q3 Form 10-Q 深度拆解](Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)。）
-- 实证与边界：
-  - 合同与资本开支量化锚点：Project Plan 2 & 3 合计锁定约 \$11.6B 美元（各从其服务启动日起计 7 年），使 2026-05-05 签署的 Anthropic MSA 正式触发 Item 1.01 重大合同披露门槛；Exhibit 99.1 进一步披露潜在扩展空间高达额外 \$9B 美元（总潜在承诺约 \$20B 美元），全项目相关总 CapEx 预计约 \$5.5B 美元，其中 2026 年 CapEx 即刻增投约 \$1.7B 美元用于预采内存等长交期供应链组件，且当年营收指引维持不变。
-  - 法定文件保留边界：Exhibit 4.1 对“Akamai 竞争对手（Competitor of the Corporation）”具体名单作了合规商业脱敏（`[***]`），而 Anthropic MSA、Lenovo MPSA/SOW 与 Jabil Build Request 完整正文依规延后至 2026Q3 Form 10-Q 提交，故具体数据中心单点选址、SLA 重大停机定义红线及未消耗库存处置费率不在本 8-K 直接披露范围内。
+- Akamai–Anthropic 7 年 \$11.6B 专用 CPU 算力协议与供应链备货架构（定义）：指 Akamai Technologies, Inc.（NASDAQ: AKAM）依据 2026-05-05 主服务协议（Anthropic MSA）。
+- 续前：于 2026-09-18 与 Anthropic, PBC 签署 Project Plan 2 与 Project Plan 3（Akamai Dedicated Compute Regions），约定由 Akamai 在 7 年初始服务期内交付大规模专用云计算容量与托管支持服务（合同总额约 \$11.6B 美元）。
+- 续前：并同步以高达 5% 股本比例的可转换优先股认股权证、Lenovo 7 年硬件采购 SOW 及 Jabil \$1.7B 美元内存寄售代采协议锁定硬件交付与商业绑定。
+- 关键实证与边界：
+- 合同与资本开支量化锚点：Project Plan 2 & 3 合计锁定约 \$11.6B 美元（各从其服务启动日起计 7 年），使 2026-05-05 签署的 Anthropic MSA 正式触发 Item 1.01 重大合同披露门槛；
+- 续前：Exhibit 99.1 进一步披露潜在扩展空间高达额外 \$9B 美元（总潜在承诺约 \$20B 美元），全项目相关总 CapEx 预计约 \$5.5B 美元，其中 2026 年 CapEx 即刻增投约 \$1.7B 美元用于预采内存等长交期供应链组件，且当年营收指引维持不变。
+- 法定文件保留边界：Exhibit 4.1 对“Akamai 竞争对手（Competitor of the Corporation）”具体名单作了合规商业脱敏（`[*]`），而 Anthropic MSA、Lenovo MPSA/SOW 与 Jabil Build Request 完整正文依规延后至 2026Q3 Form 10-Q 提交。
+- 续前：故具体数据中心单点选址、SLA 重大停机定义红线及未消耗库存处置费率不在本 8-K 直接披露范围内。
 
 ---
 
@@ -50,13 +65,13 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 ### 二、与赛道锚点（T1 CPU/GPU 剪刀差 & T2 交付上限）及库内档案互证
 
-- 印证 T1（纯 CPU 负载剥离）：Exhibit 99.1 明确本交易旨在支撑 Anthropic “accelerating CPU workload demands”（对应 [Anthropic 主体档案](../entities/companies/Anthropic.md) 中 Claude Code、Claude Cowork 与 Managed Agents 爆发产生的隔离代码沙盒与工具调用集群需求），使贵价 GPU/TPU 集群不必在秒级/分钟级 CPU 工具阻塞期间空转。
-- 印证 T2（重资产前置垫资与履约上限）：Exhibit 99.1 估算 \$11.6B 营收承诺对应约 \$5.5B 美元总 CapEx（资本密度 ~47.4%，单年 2026 即先行垫付 \$1.7B 内存预采）。结合库内 11 月后续披露的 [Akamai 2026Q3 Form 10-Q 深度拆解](Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)（Q4 CapEx 拉升至 \$2.445B–\$2.645B 迫使公司 11-09 紧急增发 \$2.2B 可转债并把银团杠杆上限豁免至 6.25x），本 9-24 Form 8-K 正是 Akamai 资产负债表从轻资产边缘安全现金牛转向重资产定制云建仓的法律起点。
+- 印证 T1（纯 CPU 负载剥离）：Exhibit 99.1 明确本交易旨在支撑 Anthropic “accelerating CPU workload demands”（对应 [Anthropic 主体档案](../entities/companies/Anthropic.md) 中 Claude Code。
+- 续前：Claude Cowork 与 Managed Agents 爆发产生的隔离代码沙盒与工具调用集群需求），使贵价 GPU/TPU 集群不必在秒级/分钟级 CPU 工具阻塞期间空转。
+- 印证 T2（重资产前置垫资与履约上限）：Exhibit 99.1 估算 \$11.6B 营收承诺对应约 \$5.5B 美元总 CapEx（资本密度 ~47.4%，单年 2026 即先行垫付 \$1.7B 内存预采）。
+
+结合库内 11 月后续披露的 [Akamai 2026Q3 Form 10-Q 深度拆解](Akamai%20Q3%202026%20Form%2010-Q%20%26%20Financial%20Results_%20CIS%20Compute%20%2B34%25%20YoY%20%28%24108.8M%29%2C%20%2414B%2B%20Multi-Year%20Cloud%20Commitmen.md)（Q4 CapEx 拉升至 \$2.445B–\$2.645B 迫使公司 11-09 紧急增发 \$2.2B 可转债并把银团杠杆上限豁免至 6.25x），本 9-24 Form 8-K 正是 Akamai 资产负债表从轻资产边缘安全现金牛转向重资产定制云建仓的法律起点。
 
 ---
-
-### 观点
-- ==观点==：这份 2026-09-24 Form 8-K（0001193125-26-401048）证明 Akamai 与 Anthropic 的 \$11.6B 合作在法律风控层面设计得高度偏向卖方资本纪律——认股权证强制 \$111.33/股现金行权且把后 3% 股权锁死在“每新增 \$3B 扩单至 \$20B”里程碑上，而 Jabil \$1.7B 内存采用“Akamai 先付现金 + 寄售受托（bailee）”物权隔离避开了代工厂信用风险。但商业风险高度不对称地压在交付端：Akamai 须先行承担 \$5.5B 总 CapEx 与 2026 年即期 \$1.7B 内存备货现金流压力，同时背负着“重大停机终止权”与未消耗专用库存持有损耗，其最终净现值取决于 2027 年起第三方托管机房能否按期交付验收并触发首批 40% 权证对应的正式收款。
 
 ---
 

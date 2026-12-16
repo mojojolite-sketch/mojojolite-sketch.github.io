@@ -26,13 +26,32 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 [本地原件归档](../../../raw/2ddf7493c342156f9c48f4f735c8bfc85072b83235b225bb2e2ef2dd6e9c8c31) · 固定材料版本 `digest-material-2ddf7493c342156f9c48f4f735c8bfc85072b83235b225bb2e2ef2dd6e9c8c31@1` · [一手原站](https://arxiv.org/abs/2607.15275)
 
-- ==RoboTTT 是什么（定义）==：RoboTTT（arXiv:2607.15275）是面向视觉-语言-动作（VLA）具身策略的测试时训练长上下文架构，针对传统 VLA 仅依赖单步或数帧短历史、以及引入长历史后 KV-Cache 延迟随序列线性膨胀的瓶颈，在流匹配骨干模型 GR00T-N1.7 的全部 16 层 DiT 中植入测试时训练（Test-Time Training, TTT）两层 MLP 快权重（Fast Weights），以固定推理状态大小将视觉运动上下文扩展 3 个数量级至 8,000 时间步（约 5 分钟 @ 30 Hz）且保持推理耗时恒定。
-- 背景与归属：由 NVIDIA GEAR Lab（Yunfan Jiang、Yevgen Chebotar、Ruijie Zheng、Scott Reed、Linxi "Jim" Fan 等）联合 Stanford（Li Fei-Fei）与 UT Austin（Yuke Zhu）发布，入选 CoRL 2026（Austin）Best Paper Finalist；论文基于 16 张 NVIDIA GB200 训练栈与 RTX 5090 端侧推理栈完成验证，服务于 NVIDIA 端云一体具身全栈生态。
-- Empirical 结果与实证边界：真机闭环测试显示预训练上下文长度与成功率呈正相关（1K 的 43.9% 跃升至 8K 的 71.5%，相对提升 62%–63%），RTX 5090 端侧维持 30 Hz 实时闭环，并解锁跨片段人类视频一次性模仿与单幕内自主纠错恢复；三项 YAM 双臂长程装配主评测综合完成分达 79%，在 5 分钟十阶段 Gear Bot 任务上成为唯一获得 2/10 完全成功的模型（其余基线 0/10），但桌面双臂预训练即耗用 16 张 GB200 且超长程绝对成功率仍低。
+## 观点
+- 观点：RoboTTT 用测试时训练快权重将上下文推至 8K 步（5 分钟），与工作台同期追踪的 Physical Intelligence π0.7 多尺度具身记忆（MEM）构成两条对称路径——前者通过在线梯度把历史压缩进局部权重且恒定 30 Hz 延迟，更有利于单卡端侧低延迟部署与上下文人类视频一次性模仿。
+- 定义：RoboTTT（arXiv:2607.15275）是面向视觉-语言-动作（VLA）具身策略的测试时训练长上下文架构，针对传统 VLA 仅依赖单步或数帧短历史、以及引入长历史后 KV-Cache 延迟随序列线性膨胀的瓶颈，在流匹配骨干模型 GR00T-N1.7 的全部 16 层 DiT 中植入测试时训练（Test-Time Training, TTT）两层 MLP 快权重（Fast Weights）。
+- 续前：以固定推理状态大小将视觉运动上下文扩展 3 个数量级至 8,000 时间步（约 5 分钟 @ 30 Hz）且保持推理耗时恒定。
+- 背景与归属：由 NVIDIA GEAR Lab（Yunfan Jiang、Yevgen Chebotar、Ruijie Zheng、Scott Reed、Linxi "Jim" Fan 等）联合 Stanford（Li Fei-Fei）与 UT Austin（Yuke Zhu）发布，入选 CoRL 2026（Austin）Best Paper Finalist；
+- 续前：论文基于 16 张 NVIDIA GB200 训练栈与 RTX 5090 端侧推理栈完成验证，服务于 NVIDIA 端云一体具身全栈生态。
+
+- Empirical 关键结果与实证边界：真机闭环测试显示预训练上下文长度与成功率呈正相关（1K 的 43.9% 跃升至 8K 的 71.5%，相对提升 62%–63%），RTX 5090 端侧维持 30 Hz 实时闭环，并解锁跨片段人类视频一次性模仿与单幕内自主纠错恢复；
+- 续前：三项 YAM 双臂长程装配主评测综合完成分达 79%，在 5 分钟十阶段 Gear Bot 任务上成为唯一获得 2/10 完全成功的模型（其余基线 0/10），但桌面双臂预训练即耗用 16 张 GB200 且超长程绝对成功率仍低。
+
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1: RoboTTT, a long-context visuomotor policy that integrates Test-Time Trainin…](assets/auto_pdf_2ddf7493_fig1.webp)
+![原论文 p.4 · Figure 2: RoboTTT model architecture, training, and inference. TTT layers are added a…](assets/auto_pdf_2ddf7493_fig2.webp)
+![原论文 p.4 · Figure 3: Computation flow with tanh gat- ing. The TTT output is weighted by the lear…](assets/auto_pdf_2ddf7493_fig3.webp)
+![原论文 p.5 · Figure 4: TBPTT. Gradients are truncated at segment boundaries; fast weights carry ov…](assets/auto_pdf_2ddf7493_fig4.webp)
+![原论文 p.6 · Figure 5: Evaluation tasks. Three long-horizon assembly tasks on a YAM bimanual setup…](assets/auto_pdf_2ddf7493_fig5.webp)
+![原论文 p.6 · Figure 6: DAgger Distillation. During se- quence training, all executed actions updat…](assets/auto_pdf_2ddf7493_fig6.webp)
+![原论文 p.7 · Figure 7: Main evaluation: task completion scores on three assembly tasks. Scores are…](assets/auto_pdf_2ddf7493_fig7.webp)
+![原论文 p.8 · Figure 8: Closed-loop performance scales with pretraining context length. Average tas…](assets/auto_pdf_2ddf7493_fig8.webp)
+![原论文 p.9 · Figure 9: One-shot imitation from an in-context human video. Continuous footage: a hu…](assets/auto_pdf_2ddf7493_fig9.webp)
+![原论文 p.10 · Figure 10: DAgger Distillation results on Pup Go Car. Task completion after fine-tun…](assets/auto_pdf_2ddf7493_fig10.webp)
+![原论文 p.10 · Figure 11: On-the-fly recovery learned through DAgger Distillation. While tightening…](assets/auto_pdf_2ddf7493_fig11.webp)
+![原论文 p.11 · Figure 12: Ablation results on the Pup Go Car task. We ablate sequence action forcin…](assets/auto_pdf_2ddf7493_fig12.webp)
+<!-- primary-visual-gallery:end -->
 
 ### 一、架构机制与真机量化基准全览（Table 1 / 2 / 3 一手实证）
-
-![原论文 p.1 · Figure 1: RoboTTT, a long-context visuomotor policy that integrates Test-Time Trainin…](assets/auto_pdf_2ddf7493_fig1.png)
 
 | 评估任务 / 指标 | RoboTTT（8K TTT 快权重） | GDN（线性递归 Gated DeltaNet） | GR00T-N1.7 Hist.（短历史帧） | GR00T-N1.7（单步上下文） |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,22 +66,21 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ### 二、为什么 TTT 快权重击败线性 RNN（GDN）且改写 DAgger 范式？
 
-![原论文 p.4 · Figure 2: RoboTTT model architecture, training, and inference. TTT layers are added a…](assets/auto_pdf_2ddf7493_fig2.png)
-
-1. 非线性梯度压缩 vs 线性关联记忆：RoboTTT 与 Gated DeltaNet（GDN）都维持固定大小隐状态且不随上下文变长而导致延迟膨胀（Latency Inflation），但图 8 上下文长度消融（128 到 8K）显示，RoboTTT 随长度稳步攀升并在 8K 达到 71.5%（比 1K 的 43.9% 高出 63%，未见饱和），而 GDN 在长程稠密重复机器人视频流中并无正收益。作者归因于测试时梯度下降更新的两层 MLP 快权重由外循环 meta-learning 共同塑形初始化权重，能够按当前任务结构非线性检索并覆写状态（如 Circuit 一次性人类视频模仿拿取正确零件）。
-2. DAgger Distillation 的范式翻转（图 10）：使用相同 100 条 DAgger 纠错轨迹池微调时，传统仅在人类纠错段上计算损失的 DAgger 平均仅提升 9%（序列模型提升 13%）；而 RoboTTT 引入的 DAgger Distillation 保留机器人犯错全过程作为历史上下文输入、仅对纠错动作计算损失，从而把“失误→重对准”轨迹直接蒸馏进快权重适应律，平均暴增 33%（RoboTTT 单项提升 36%）。
+- 非线性梯度压缩 vs 线性关联记忆：RoboTTT 与 Gated DeltaNet（GDN）都维持固定大小隐状态且不随上下文变长而导致延迟膨胀（Latency Inflation），但图 8 上下文长度消融（128 到 8K）显示，RoboTTT 随长度稳步攀升并在 8K 达到 71.5%（比 1K 的 43.9% 高出 63%，未见饱和），而 GDN 在长程稠密重复机器人视频流中并无正收益。
+- 续前：作者归因于测试时梯度下降更新的两层 MLP 快权重由外循环 meta-learning 共同塑形初始化权重，能够按当前任务结构非线性检索并覆写状态（如 Circuit 一次性人类视频模仿拿取正确零件）。
+- DAgger Distillation 的范式翻转（图 10）：使用相同 100 条 DAgger 纠错轨迹池微调时，传统仅在人类纠错段上计算损失的 DAgger 平均仅提升 9%（序列模型提升 13%）；
+- 续前：而 RoboTTT 引入的 DAgger Distillation 保留机器人犯错全过程作为历史上下文输入、仅对纠错动作计算损失，从而把“失误→重对准”轨迹直接蒸馏进快权重适应律，平均暴增 33%（RoboTTT 单项提升 36%）。
 
 ### 三、口径与利益披露（本工作台核查）
 
-1. 激励与机构标注：NVIDIA GEAR Lab 团队联合 Stanford（Li Fei-Fei）与 UT Austin（Yuke Zhu）共同发布，训练算力基于 16 张 NVIDIA GB200 与 RTX 5090 推理栈，天然展现 NVIDIA 端云一体具身全栈生态（结合库内 NVIDIA GR00T 2 与 Physical Intelligence π0.7 MEM 记忆模型形成直接技术路线对标）。
-2. ==性能瓶颈与算力成本核查（本工作台复核）==：
-   - ⚠️ 1K vs 8K 比例口径细微差异：论文摘要称 8K 比 1K 预训练模型高 62%（实际数值 71.5% vs 43.9%，相对增幅 62.87%，正文图 8 叙事写为 63%），属于相对百分比四舍五入口径（非百分点差 +27.6 pp），阅读时需严防混淆。
-   - ⚠️ 8K 实测尚未封顶但算力极昂贵：桌面双臂单卡预训练即动用 16 张 GB200 跑 30K 步，且最难的 5 分钟十阶段 Gear Bot 完整成功率也仅 2/10（说明在极长视野与毫米级齿轮啮合下，长记忆只是必要非充分条件）。
-   - ✅ 数据对比清晰可靠：Table 1、2、3 全部运行在同一 YAM 硬件、相同下游后训练数据预算（Pup Go Car 8 小时 / Circuit 6 小时 / Gear Bot 5 小时）与盲测规则评分之下，胜率优势实证充分。
+- 激励与机构标注：NVIDIA GEAR Lab 团队联合 Stanford（Li Fei-Fei）与 UT Austin（Yuke Zhu）共同发布，训练算力基于 16 张 NVIDIA GB200 与 RTX 5090 推理栈，天然展现 NVIDIA 端云一体具身全栈生态（结合库内 NVIDIA GR00T 2 与 Physical Intelligence π0.7 MEM 记忆模型形成直接技术路线对标）。
+### 性能瓶颈与算力成本核查（本工作台复核）
+- ⚠️ 1K vs 8K 比例口径细微差异：论文摘要称 8K 比 1K 预训练模型高 62%（实际数值 71.5% vs 43.9%，相对增幅 62.87%，正文图 8 叙事写为 63%），属于相对百分比四舍五入口径（非百分点差 +27.6 pp），阅读时需严防混淆。
+- ⚠️ 8K 实测尚未封顶但算力极昂贵：桌面双臂单卡预训练即动用 16 张 GB200 跑 30K 步，且最难的 5 分钟十阶段 Gear Bot 完整成功率也仅 2/10（说明在极长视野与毫米级齿轮啮合下，长记忆只是必要非充分条件）。
+- ✅ 数据对比清晰可靠：Table 1、2、3 全部运行在同一 YAM 硬件、相同下游后训练数据预算（Pup Go Car 8 小时 / Circuit 6 小时 / Gear Bot 5 小时）与盲测规则评分之下，胜率优势实证充分。
 
 ### 观点
-1. ① “无延迟膨胀的长历史快权重”正与“多尺度显式外置记忆”争夺未来 5–15 分钟长程具身架构的主导权
-- ==观点==：RoboTTT 用测试时训练快权重将上下文推至 8K 步（5 分钟），与工作台同期追踪的 Physical Intelligence π0.7 多尺度具身记忆（MEM）构成两条对称路径——前者通过在线梯度把历史压缩进局部权重且恒定 30 Hz 延迟，更有利于单卡端侧低延迟部署与上下文人类视频一次性模仿。
+- ① “无延迟膨胀的长历史快权重”正与“多尺度显式外置记忆”争夺未来 5–15 分钟长程具身架构的主导权
 
 ---
 

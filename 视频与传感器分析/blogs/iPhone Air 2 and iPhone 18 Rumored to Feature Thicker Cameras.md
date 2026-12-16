@@ -23,15 +23,30 @@ origin_domain: "other"
 
 [本地原件归档](../../../raw/5c67aafbdacf304c570efcd3865d3dacb2c387e5e27fe7e66873d7641eda10fa) · 固定材料版本 `digest-material-5c67aafbdacf304c570efcd3865d3dacb2c387e5e27fe7e66873d7641eda10fa@1` · [一手原站](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) · [触发线索（MacRumors (传闻汇总 · 触发线索)）](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/)
 
-- ==结论==：直接穿透至本次传闻链条的上游原始披露 [Engadget 2026-11-23 供应链 CAD 独家报道](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) 并对照 [Apple 官方一代 iPhone Air 技术规格](https://www.apple.com/iphone-air/specs/)（Model A3260）可知，触发线索 [MacRumors 2026-11-24 报道](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) （属二手汇总）是将 Engadget 披露的 CAD 厚度变化（iPhone Air 2 与标准版 iPhone 18 相机凸台由 3.45mm 增至 3.8mm、增幅 10.1%；Air 2 主机身维持约 5.6mm）、Sonny Dickson 展示的水平双摄物理机模，与广发证券（GF Securities）分析师 Jeff Pu 蒲得宇关于 4800 万像素（48MP）超广角、台积电 2nm A20 Pro 芯片、Apple C2 基带、N2 无线芯片、12GB（12 GB）内存及 18MP Center Stage 前摄的预测拼合而成。值得注意的是，Engadget 原文点明标准版 iPhone 自 iPhone 15 起连续沿用 Sony IMX904 48MP 主摄传感器，本次标准版 iPhone 18 同样把凸台从 3.45mm 拉升至 3.8mm，指向 2027 春季模组级升级信号；但全部 2027 机型规格均属未获 Apple 官方证实的供应链传闻。
+## 观点
+- 观点：对视频与传感器产业链而言，iPhone Air 2 与 iPhone 18 传闻的核心观察点不止于“Air 2 多了一颗 4800 万像素超广角”，，更在于 5.6mm 超薄机身下的 Z 向光学物理边界与标准版 Sony IMX904 换代信号——即便结合堆栈式 CIS 与低功耗 2nm SoC 传闻，广角光学总长仍倒逼凸台由 3.45mm 上探至 3.8mm；
+- 续前：同时必须区分 Apple 官方已量产参数与供应链未定型传闻，避免把早期 CAD 当作 2027 量产终稿。
+- 定义：研究对象为《iPhone Air 2 and iPhone 18 Rumored to Feature Thicker Cameras》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
+- 背景与归属：一手来源为 Engadget (Filipe Espósito CAD 原始披露) · Apple iPhone Air 官方规格基准 (附 Jeff Pu 口径)；口径、样本与利益相关方披露见正文核查。
+
+- 主要结论：直接穿透至本次传闻链条的上游原始披露 [Engadget 2026-11-23 供应链 CAD 独家报道](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) 并对照。
+- 续前：[Apple 官方一代 iPhone Air 技术规格](https://www.apple.com/iphone-air/specs/)（Model A3260）可知。
+- 续前：触发线索 [MacRumors 2026-11-24 报道](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) （属二手汇总）是将 Engadget 披露的 CAD 厚度变化（iPhone Air 2 与标准版 iPhone 18 相机凸台由 3.45mm 增至 3.8mm、增幅 10.1%；
+- 续前：Air 2 主机身维持约 5.6mm）、Sonny Dickson 展示的水平双摄物理机模，与广发证券（GF Securities）分析师 Jeff Pu 蒲得宇关于 4800 万像素（48MP）超广角、台积电 2nm A20 Pro 芯片、Apple C2 基带、N2 无线芯片、12GB（12 GB）内存及 18MP Center Stage 前摄的预测拼合而成。
+- 续前：值得注意的是，Engadget 原文点明标准版 iPhone 自 iPhone 15 起连续沿用 Sony IMX904 48MP 主摄传感器，本次标准版 iPhone 18 同样把凸台从 3.45mm 拉升至 3.8mm，指向 2027 春季模组级升级信号；但全部 2027 机型规格均属未获 Apple 官方证实的供应链传闻。
 - 本工作台交叉档案：[主体档案：Jeff Pu 蒲得宇 (@sssjeffpu)](../entities/people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md)
 
-#### 1. 口径与利益披露及传闻/官宣边界
+### 1. 口径与利益披露及传闻/官宣边界
 
-- 信息来源链路与激励标注：本次巡检由 MacRumors（2026-11-24）文章触发，已向上游穿透核验两条独立原始依据与一条官方物理基准——（1）机械 CAD 原始披露方：[Engadget（Filipe Espósito，2026-11-23）](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) 首次公布源自配件/供应链渠道的 CAD 尺寸，显示 iPhone Air 2 与标准版 iPhone 18 凸台均由 3.45mm（0.14 英寸）增至 3.8mm（0.15 英寸），且同期披露 iPhone 18e 改用约 28mm × 35mm 方形相机凸台；（2）官方硬件基准：[Apple 一代 iPhone Air 技术规格页](https://www.apple.com/iphone-air/specs/)（Model A3260）确认量产机身厚度 5.64mm、165g、6.5 英寸 2736×1260 OLED、A19 Pro、48MP Fusion（26mm f/1.6 传感器位移防抖）、18MP Center Stage 前摄与 C1X/N1 芯片；（3）卖方研报与机模线索：广发证券分析师 Jeff Pu 蒲得宇面向二级市场发布的供应链配置预期，以及 Sonny Dickson 展示的水平双摄物理机模。
-- 本工作台核查（严格区分官方量产基准与未证实传闻）：✅ 一代 iPhone Air 的 5.64mm 钛金属机身、单颗 48MP Fusion 主摄、A19 Pro、C1X 与 N1 属 Apple 官网可核验量产参数；⚠️ 而 iPhone Air 2 与 iPhone 18 的 3.8mm 凸台、48MP 超广角、Sony IMX904 换代、A20 Pro、C2、N2、12GB 内存与 2027 春季发布窗口均为未经 Apple 官方证实的供应链传闻，早期配件厂 CAD 公差亦可能存在量产前修订。
+- 信息来源链路与激励标注：本次巡检由 MacRumors（2026-11-24）文章触发。
+- 续前：已向上游穿透核验两条独立原始依据与一条官方物理基准——（1）机械 CAD 原始披露方：[Engadget（Filipe Espósito，2026-11-23）](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) 首次公布源自配件/供应链渠道的。
+- 续前：CAD 尺寸，显示 iPhone Air 2 与标准版 iPhone 18 凸台均由 3.45mm（0.14 英寸）增至 3.8mm（0.15 英寸），且同期披露 iPhone 18e 改用约 28mm × 35mm 方形相机凸台；
+- 续前：（2）官方硬件基准：[Apple 一代 iPhone Air 技术规格页](https://www.apple.com/iphone-air/specs/)（Model A3260）确认量产机身厚度 5.64mm、165g、6.5 英寸 2736×1260 OLED、A19 Pro、48MP Fusion（26mm f/1.6 传感器位移防抖）。
+- 续前：18MP Center Stage 前摄与 C1X/N1 芯片；（3）卖方研报与机模线索：广发证券分析师 Jeff Pu 蒲得宇面向二级市场发布的供应链配置预期，以及 Sonny Dickson 展示的水平双摄物理机模。
+- 本工作台核查（严格区分官方量产基准与未证实传闻）：✅ 一代 iPhone Air 的 5.64mm 钛金属机身、单颗 48MP Fusion 主摄、A19 Pro、C1X 与 N1 属 Apple 官网可核验量产参数；
+- 续前：⚠️ 而 iPhone Air 2 与 iPhone 18 的 3.8mm 凸台、48MP 超广角、Sony IMX904 换代、A20 Pro、C2、N2、12GB 内存与 2027 春季发布窗口均为未经 Apple 官方证实的供应链传闻，早期配件厂 CAD 公差亦可能存在量产前修订。
 
-#### 2. 一代量产基准 vs 2027 春季传闻参数对照表
+### 2. 一代量产基准 vs 2027 春季传闻参数对照表
 
 | 对比维度 | 一代 iPhone Air（Apple 官方规格基准） | iPhone Air 2（Engadget CAD + Jeff Pu 口径） | 标准版 iPhone 18（Engadget CAD 传闻口径） |
 | --- | --- | --- | --- |
@@ -41,7 +56,7 @@ origin_domain: "other"
 | 前置与显示面板 | 6.5 英寸 Super Retina XDR（2736×1260）；18MP Center Stage | 保留 6.5 英寸屏与 18MP Center Stage 前摄与灵动岛 | 保留现款灵动岛尺寸，传闻 2027 春季与 Air 2 / 18e 同档期发布 |
 | 核心芯片与内存架构 | A19 Pro（6核 CPU / 5核 GPU）+ Apple C1X + N1 | Jeff Pu 口径：TSMC 2nm A20 Pro + Apple C2 + N2 + 12GB 内存 | CAD 未披露 SoC 与内存明细（18e 另有 28mm × 35mm 方形凸台） |
 
-#### 3. 传感器/CIS 叠层封装、48MP 超广角光学厚度与 A20 Pro/C2/N2 物理可行性核查
+### 3. 传感器/CIS 叠层封装、48MP 超广角光学厚度与 A20 Pro/C2/N2 物理可行性核查
 
 | 工程约束维度 | 物理瓶颈与供应链真实约束 | 本工作台可行性测算与核查结论 |
 | --- | --- | --- |
@@ -51,7 +66,6 @@ origin_domain: "other"
 | A20 Pro（2nm）+ C2 + N2 功耗热预算耦合 | 双 48MP ISP 并行读取、12GB 内存与超薄机身电池体积上限之间存在直接功耗张力。 | ✅ 本工作台核查：若如 Jeff Pu 口径将 SoC 推进至 2nm A20 Pro 并由一代 C1X/N1 升级至 C2 基带与 N2 无线芯片，可在同成像吞吐下压低动态功耗与散热负担，是 5.6mm 机身承载双 48MP 影像管线与 12GB 内存的必要硅片底座。 |
 
 ### 观点
-- ==观点==：对视频与传感器产业链而言，iPhone Air 2 与 iPhone 18 传闻的核心观察点不是“Air 2 多了一颗 4800 万像素超广角”，而是 5.6mm 超薄机身下的 Z 向光学物理边界与标准版 Sony IMX904 换代信号——即便结合堆栈式 CIS 与低功耗 2nm SoC 传闻，广角光学总长仍倒逼凸台由 3.45mm 上探至 3.8mm；同时必须区分 Apple 官方已量产参数与供应链未定型传闻，避免把早期 CAD 当作 2027 量产终稿。
 
 ![机制横向对比：一代 iPhone Air vs iPhone Air 2 vs 标准版 iPhone 18](assets/auto_5c67aafb_matrix.svg)
 

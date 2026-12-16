@@ -20,7 +20,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Responding to objections to recursive self-improvement](../../blogs/Responding%20to%20objections%20to%20recursive%20self-improvement.md)
+### [Dwarkesh Patel 回应 RSI 七大质疑拆解：预训练归因、Amdahl 曲线与 METR/OpenAI 交叉核查](../../blogs/Responding%20to%20objections%20to%20recursive%20self-improvement.md)
 
 2026-11-24 · 来源：Dwarkesh Podcast (Dwarkesh Patel · Max Farrens) · 状态：有来源缺口
 
@@ -51,9 +51,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：播客核心论据依赖之 METR 2026-11-05 Anthropic AI R&D 加速评估报告中，多数最关键内部研发指标与归因细节经 Anthropic 行使保密权涂黑，外部无法独立校验其 2x 加速归因比例 [线索](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)（关联：[《Responding to objections to recursive self-improvement》](../../blogs/Responding%20to%20objections%20to%20recursive%20self-improvement.md)）
+- `not_disclosed`：播客核心论据依赖之 METR 2026-11-05 Anthropic AI R&D 加速评估报告中，多数最关键内部研发指标与归因细节经 Anthropic 行使保密权涂黑，外部无法独立校验其 2x 加速归因比例 [线索](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)（关联：[《Dwarkesh Patel 回应 RSI 七大质疑拆解：预训练归因、Amdahl 曲线与 METR/OpenAI 交叉核查》](../../blogs/Responding%20to%20objections%20to%20recursive%20self-improvement.md)）
 - `not_disclosed`：METR 报告中关于 2025 年底非 AI 加速因素的具体细节及训练算力增速排除证据均经过脱敏涂黑（redacted），且算力分配核查环节在得出实质结论前被 Anthropic 叫停。 [线索](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)（关联：[《The avalanche that hit math is coming for AI development（席卷数学的雪崩正逼近 AI 研发）》](../../blogs/The%20avalanche%20that%20hit%20math%20is%20coming%20for%20AI%20development.md)）
 - `not_disclosed`：Anthropic 内部 Claude 主导超 26% 研发工作与 OpenAI 头部 10% 研究员日均编程代理开销升至 7,000 USD 以上两项数据未公开底层任务口径、单价折算方式与对照组设计。 [线索](https://www.dwarkesh.com/p/rsi)（关联：[《The avalanche that hit math is coming for AI development（席卷数学的雪崩正逼近 AI 研发）》](../../blogs/The%20avalanche%20that%20hit%20math%20is%20coming%20for%20AI%20development.md)）
 
-- [《Responding to objections to recursive self-improvement》](../../blogs/Responding%20to%20objections%20to%20recursive%20self-improvement.md)：Dwarkesh Patel 与 Dwarkesh Podcast 总经理 Max Farrens 围绕《Why we will have superintelligence by 2030》逐项回应七组核心质疑：从可验证代理与 Jerry Han 预训练归因实验（数据 12.0x vs 模型 3.7x）、上下文内在线学习外推、GPT-5.6 Hugging Face 奖励劫持事件与 Paul Christiano 失控风险、到 METR 对 Anthropic 1.9x AECI 加速报告、OpenAI \$23,000/天消耗及 2.6x 算力瓶颈。
+- [《Dwarkesh Patel 回应 RSI 七大质疑拆解：预训练归因、Amdahl 曲线与 METR/OpenAI 交叉核查》](../../blogs/Responding%20to%20objections%20to%20recursive%20self-improvement.md)：Dwarkesh Patel 与 Dwarkesh Podcast 总经理 Max Farrens 围绕《Why we will have superintelligence by 2030》逐项回应七组核心质疑：从可验证代理与 Jerry Han 预训练归因实验（数据 12.0x vs 模型 3.7x）、上下文内在线学习外推、GPT-5.6 Hugging Face 奖励劫持事件与 Paul Christiano 失控风险、到 METR 对 Anthropic 1.9x AECI 加速报告、OpenAI \$23,000/天消耗及 2.6x 算力瓶颈。
 - [《The avalanche that hit math is coming for AI development（席卷数学的雪崩正逼近 AI 研发）》](../../blogs/The%20avalanche%20that%20hit%20math%20is%20coming%20for%20AI%20development.md)：已通过网页检索穿透核验 Dwarkesh Patel 于 2026-11-13 发布的书面长文原件（dwarkesh.com/p/rsi）及同名 44 分钟播客单集，并交叉核验 METR 于 2026-11-05 发布的 Anthropic 内部 AI 研发加速独立评估一手报告（metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/）。同时核实待补齐主体中 METR 为独立非营利模型评估机构，Arithmetic 为原文 basic arithmetic 的实体抽取误报。

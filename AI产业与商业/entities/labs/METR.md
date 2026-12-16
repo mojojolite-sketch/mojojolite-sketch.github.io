@@ -18,18 +18,18 @@ METR（Model Evaluation and Threat Research，官网 metr.org）是位于美国�
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《Leopold三季度投资者信》（1 条）
+### 🖍️ 摘录与批注：《Situational Awareness LP Q3 2026 投资者信（…》（1 条）
 
-关联文章：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
+关联文章：[《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
 
 - 哇 leopold的信来了
 
-> 导读要点：Situational Awareness LP Letter 5（Q3 2026）是什么（核心定义）：由 Leopold Aschenbrenner 与 Carl Shulman 掌舵的对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向有限合伙人发布的 167 页季度致信，核心机制是以 AI 递归自我改进（RSI，Recursive Self-Improvement）和高持久多智能体（HPMA，Highly Pers…
+> 导读要点：观点：SALP 在经历 2026 年 7 月 67% 强平回撤后，已从高杠杆多空对冲转向“零融资杠杆 + 全额预付看涨期权 + 极短现金回本期（存储/现货算力）”的极端久期压缩策略，但信中“Anthropic 高盈利”与“12x 内部提速”叙事明显超前于 S-1/A-3 与 METR 实测。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Leopold三季度投资者信](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
+### [Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
 
 2026-11-28 · 来源：Situational Awareness LP · Letter 5 Q3 2026 · 状态：有来源缺口
 
@@ -49,7 +49,7 @@ METR（Model Evaluation and Threat Research，官网 metr.org）是位于美国�
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
-- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
 
-- [《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。
+- [《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。

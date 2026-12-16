@@ -29,15 +29,11 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 > [!IMPORTANT]
 > 用户关注点（TG）：看不懂...
 
-## 针对性追查与回应
+## 观点
 
-### 定义、背景归属与实证边界
-
-- ==VLA 内部物理几何与表征介入（Realized Geometry）是什么（核心定义）==：由 Goodfire AI 联合高校研究团队在 [arXiv:2610.20840](https://arxiv.org/abs/2610.20840) 中提出的机械可解释性测绘与因果介入框架，通过在激活空间中刻画视觉-语言-动作（VLA）模型对 7 项核心控制变量所形成的流形形状、曲率与拓扑结构，解决以往线性探针仅证明信息存在、却无法区分「感知状态信念（State Belief）」与「电机动作指令（Action Command）」的机制盲区。
-- 背景与归属：论文主体来自 AI 可解释性公司 Goodfire AI（联合创始人兼首席科学家 Thomas McGrath 曾任 Google DeepMind Interpretability Lead）与 Harvard University（Kempner Institute 等，Mozes Jacobs、Fenil R. Doshi、Usha Bhalla、Demba Ba、Ekdeep Singh Lubana、Thomas Fel 等）、Stanford University（Aiden Swann、Thomas Icard）、UC Santa Barbara（UCSB Geometric Intelligence Lab，Mathilde Papillon、Nina Miolane）及 UC San Diego（Leon Bergen）；Mozes Jacobs、Aiden Swann 与 Mathilde Papillon 为共同第一作者，Matthew Kowal 与 Thomas Fel 为共同资深作者。该工作于 2026-10-14 提交 v1 并于 2026-11-02 更新 v3（共 41 页，含 8 张主图与 Appendices A–D），同时配套发表了聚焦多维特征器精细引导与数据塑形的 [arXiv:2610.20767](https://arxiv.org/abs/2610.20767)（Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models）及因果层剪枝提效的 [arXiv:2610.20750](https://arxiv.org/abs/2610.20750)（Causal Analysis of Robot Foundation Models Enables Efficiency Gains）。
-- 实证与边界：在 MolmoSpaces 仿真环境中对 Ai2 的 MolmoBot（VLM + Flow Matching Action Expert，arXiv:2603.16861）测绘全部 7 项变量，并在真实机器人轨迹数据集 DROID 上跨 MolmoBot、Physical Intelligence 的 π0.5（arXiv:2504.16054）与 Ai2 的 MolmoAct2 完成跨架构对齐验证（夹爪指令 Procrustes 相似度 0.82–0.93，末端位置 0.71–0.73，抓取距离 0.60–0.77，显著高于置乱空基线 Null Baseline 的 0.00–0.18）。实验边界在于当前仅在 MolmoSpaces 仿真器与离线 DROID 轨迹上完成了表征测绘与开环/仿真闭环干预，尚未披露在真实物理机械臂硬件（如 Franka 或 UR5）上实时注入拉回引导向量（Pullback Action Steering）或进行状态信念编辑时的闭环控制频率开销、端到端抓取成功率变化与碰撞安全边界数据。
-
-> 口径与利益披露：本导读依据一手英文论文 [arXiv:2610.20840v3](https://arxiv.org/abs/2610.20840)（[PDF 原文](https://arxiv.org/pdf/2610.20840)）整理。Goodfire AI 主导核心可解释性工具链与同系列配套论文，研究团队横跨 Goodfire AI 与多所高校实验室，原文未披露外部机器人本体厂商或商业赞助绑定，所评测策略模型均来自 Ai2 与 Physical Intelligence 的公开权重。
+- 观点：Goodfire AI 与 Harvard、Stanford 等机构通过 Realized Geometry 框架证实，主流 VLA（MolmoBot、MolmoAct2、π0.5）已在内部收敛出跨架构一致的低维三维空间流形与双尺度距离标尺，但也同时暴露了“无时序记忆引发运动冻结错觉”与“单维引导导致 200%–350% 跨关节泄漏”两项部署级安全隐患。
+- 定义：Realized Geometry（实现几何）是一种面向机器人基础模型的机械可解释性与因果介入框架，通过在激活空间测绘控制变量的流形形状、曲率与拓扑，区分感知层的状态信念（State Belief）与执行层的动作指令（Action Command）。
+- 背景与归属：论文为 `arXiv:2610.20840v3`（2026-10-14 提交、11-02 更新），由 Goodfire AI（Thomas McGrath 等）、Harvard、Stanford、UCSB 与 UCSD 联合发布，共同一作 Mozes Jacobs、Aiden Swann、Mathilde Papillon，配套发表多维引导（2610.20767）与层剪枝（2610.20750）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Control variables realize distinct geometries in a VLA policy. MolmoBot (De…](assets/auto_pdf_7a8f3047_fig1.webp)
@@ -50,56 +46,25 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 ![原论文 p.9 · Figure 8: The geometry recovered in MolmoBot largely reappears in π0.5 and MolmoAct2…](assets/auto_pdf_7a8f3047_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 空间感知与任务结构的内部几何
 
-针对「线性可读性（(F, ε)-Realization）仅证明信息存在、未揭示几何形态与因果方向」的问题，作者在第 2 节提出实现几何（Realized Geometry）的形式化定义：在固定其余上下文变量 z_{-c} 的条件下单独扫描单一概念 z_c = v ∈ V_c，其条件期望激活映射 φ_{c, z_{-c}}(v) = E[f(x)] 在激活空间中张成的流形 M_{c, z_{-c}} 及参数化映射本身即构成该概念的实现几何。以下按「VLM 空间感知 → 任务结构 → Action Expert 动作控制」三层拆解 MolmoBot 的 7 项核心控制变量。
+- 纯视觉三维空间重构：在 MolmoSpaces 未见测试房屋中，无本体感觉输入的 MolmoBot 在 VLM 第 20–21 层自发建构出秩 r=3 的等距三维子空间；末端位置（EE Position）R² 达 0.92、三维 MAE 为 6.3 cm（小于 8.8 cm 夹爪宽度），目标物体位置 R² 达 0.75、单轴 MAE 均低于夹爪宽度，三维直线轨迹路径曲率仅 33°–42°（随机投影约 85°）。
+- 正交双尺度距离标尺（Dual-Scale Rulers）：VLM 第 21 层将一维抓取距离拆分为两条近乎正交（余弦相似度 0.04）的线性方向形成 L 形流形，帕累托拐点在 15 cm——远距“米尺探针”（15–70 cm，R²=0.81）与近距“厘米尺探针”（0–15 cm，R²=0.70）经迭代零空间擦除验证相互独立。
+- 接触状态与因果瞬移验证：VLM 第 24 层对自然轨迹接触状态的 LDA 解码准确率达 91.3%；在分布外因果瞬移测试（Causal Teleportation Test）中，提前强行接触（Early Touch）解码率 85.3%、强行脱手（Induced Slip）达 75.0%，证实其追踪真实视觉接触而非时间进度代理。
+- 运动冻结错觉（Motion-Freeze Illusion）：Action Expert 第 24 层虽可将轨迹聚为 reach/grasp/transport/place 四簇，但因标准 VLA 缺乏跨动作块显式记忆，只能靠瞬时速度推断阶段；在 reach 中途人为冻结机械臂会令夹爪闭合指令飙升 +43 个百分点（半空提前合爪），在 place 冻结则骤降 -68 个百分点（中途松手掉物）。
 
-1. 空间几何（VLM 骨干网第 20–21 层：无本体感觉输入、纯靠视觉像素推演）
+## 状态信念、动作指令与跨架构收敛
 
-- 末端执行器位置（EE Position，VLM Layer 20）与目标物体位置（Target Object Position，VLM Layer 21）：
-  - 在 MolmoSpaces 未见过的测试房屋（held-out houses）上拟合降秩岭回归探针，结果显示秩 r=3 既是必要也是充分维度（Dimensionality）。EE Position 的测试集 R² 从 r=1 的 0.40 升至 r=2 的 0.76，在 r=3 达到 0.92，三个奇异值占比均衡为 0.39、0.37、0.24；平均绝对误差（Mean Absolute Error，MAE）为 x 轴 2.7 cm、y 轴 4.0 cm、z 轴 2.7 cm、三维综合误差 6.3 cm，全部严格低于物理夹爪宽度（约 8.8 cm）。
-  - Target Object Position 在 r=3 时 R² 达到 0.75（r=1 为 0.35，r=2 为 0.64），奇异值占比为 0.41、0.36、0.23；单轴 MAE 为 x 轴 4.4 cm、y 轴 6.8 cm、z 轴 4.2 cm（同样低于夹爪宽度），三维 MAE 为 10.5 cm。
-  - 度量保持性验证：三维欧氏空间（Euclidean）位移 Δp ∈ ℝ³ 与激活位移 Δh 的正交 Procrustes 对齐残差在 VLM 第 18–24 层降至谷底（EE Position 一般线性残差约 0.23 / 正交 Procrustes 约 0.31；Target Object Position 约 0.47 / 0.50，无线性关系基线为 1.0）；三维直线轨迹在 VLM 3D 子空间中的路径曲率仅约 33°–42°（随机 3D 投影约 85°），表明 VLM 纯靠相机像素重建了近乎等距的三维空间地图。
+- 腕部圆弧拓扑与反向补偿：受关节限位 [-173°, +173°] 且未做周期包裹影响，Action Expert 第 9 层将腕部滚转角编码为开放圆弧（Arc Topology），物理相距仅 14° 的两端在激活空间相距最远。
+- 补充细项：对其施加状态信念编辑（Belief Editing）会触发闭环负反馈反向补偿（Reverse Compensation），每写入 +1° 单步反向转 -0.3°，持续注入累积达 -1.0x 至 -1.3x。
+- 拉回动作引导与跨关节泄漏：为绕过反向补偿，作者在 Action Expert 第 32 层反传求解 768 维拉回引导向量（Pullback Action Steering）；虽然 δ-PC1 一维即解释 70% 方差（R²≈0.86），但仅用 k=1 引导会引发相当于全维 200%–350% 的其余关节意外运动泄漏，需保留 k=16–64 主成分方可压回基线。
+- DROID 跨架构普适验证：在真实机器人数据集 DROID 上跨 MolmoBot、MolmoAct2 与 Physical Intelligence 的 π0.5 验证显示，三者两两 Procrustes 相似度在夹爪指令达 0.82–0.93、末端位置 0.71–0.73、抓取距离 0.60–0.77，远高于置乱空基线（0.00–0.18）。
 
-- 到目标物体的距离（Distance to Target Object，VLM Layer 21——正交双尺度标尺 Dual-Scale Rulers）：
-  - 物理距离 d = ||p_EE - p_target||₂ 本质上是 1D 标量，但模型将其拆分为两条近乎正交的线性方向，在二维投影平面上构成鲜明的 L 形流形。原因是神经网络激活信噪比有限，单一方向无法同时兼顾远距粗定位（15–70 cm）与近距毫米级抓取精度（小于 15 cm）。
-  - 跨 [3, 55] cm 切分阈值扫描显示，帕累托最优拐点位于 c = 15 cm。在 15 cm 以下截断的「米尺探针（Meter Ruler）」在 [15, 70] cm 远距段实现 R² = 0.81；在 15 cm 以上截断的「厘米尺探针（Centimeter Ruler）」在 [0, 15] cm 近距段实现 R² = 0.70。两条探针的余弦相似度仅 0.04（接近 90° 垂直，远低于同轴分半上限 0.18–0.23 及合成 1D 基线 0.92–0.95）。
-  - 迭代零空间擦除实验证实两把标尺相互独立：擦除 k=32 个远距探针方向后，远距 R² 从 0.84 跌至约 0.02，而近距 R² 仍维持 0.71；反之擦除 32 个近距方向后，近距 R² 从 0.71 跌至约 0.05，远距 R² 仍保持 0.84。
+## 交叉核查与口径边界
 
-2. 任务结构（VLM Layer 24 与 Action Expert Layer 24）
-
-- 物体接触状态（Object Contact，VLM Layer 24）：
-  - 自然轨迹激活的无监督主成分分析（PCA）在前 3 个主成分即可清晰分离 contact 与 no contact（PC1 解释方差 9.1%，PC2 为 7.6%）；线性判别分析（Linear Discriminant Analysis，LDA）在自然轨迹上的解码准确率达到 91.3%（张开预抓取阶段 0.860，闭合抓取阶段 0.919）。
-  - 分布外因果瞬移测试（Causal Teleportation Test）：在机械臂接近途中把目标物体直接瞬移进张开的夹爪制造强制接触（Early Touch），探针解码准确率达 85.3%（随机基线 50%）；在抓取途中把物体从闭合夹爪中瞬移移出制造强制失联（Induced Slip），解码准确率达 75.0%（随机基线 50%），证实 VLM Layer 24 追踪的是真实视觉接触事件（单纯时间进度代理信号无法通过瞬移测试）。
-
-- 任务阶段与「运动冻结错觉」（Task Phase & Motion-Freeze Illusion，Action Expert Layer 24）：
-  - 多分类 LDA 将 Action Expert（AE）第 24 层激活聚为 4 个离散阶段簇：reach、grasp、transport、place（PC1 解释 17%，PC2 解释 8%）。
-  - 由于标准 VLA 跨动作块缺乏显式循环状态或动作历史记忆，模型只能依赖瞬时速度与运动变化推断当前阶段（人类示范中机械臂停顿往往对应合爪或松爪节点）。当研究者在 reach 阶段人为冻结机械臂（Arm Mid-Trajectory Freeze）时，阶段识别准确率从约 97% 降至 50% reach / 50% grasp，策略将夹爪闭合指令拉高 +43 个百分点（+0.43），导致机器人在半空中提前合爪；在 place 阶段冻结机械臂时，夹爪闭合指令骤降 -68 个百分点（-0.68），导致中途提前松爪掉落物体。
-
-3. 动作几何与「状态信念 vs. 动作指令」（Action Expert Layer 9 与 Layer 32）
-
-- 腕部朝向（Wrist Orientation，Action Expert Layer 9——开放圆弧拓扑 Arc Topology 与反向补偿 Reverse Compensation）：
-  - 尽管手腕滚转角 θ ∈ SO(2) 在物理上具有周期性，硬件关节限位却将其限制在 [-173°, +173°]（346° 摆幅）。Action Expert 直接接收未做周期包裹的原始关节角度，在 64 个仿真房屋中扫描 [-173°, +173°] 后，激活轨迹形成一条开放圆弧（PC1 解释 79% 方差，PC2 解释 18% 方差）。弧线两端点 -173° 与 +173° 在物理三维空间和相机视野里仅相差 14°，在 Action Expert 激活空间中却相距最远；仿真取消关节限位跑满 360° 时，VLM 激活闭合成环，而 Action Expert 激活仍未回到原点。
-  - 状态信念编辑（Belief Editing）引发反向补偿：训练轻量级 MLP 自编码器将开放圆弧映射为单位圆 S¹ 后，在 Action Expert Layer 9 施加流形一致的角度编辑 Δθ ∈ {±20°, ±40°}，改写的是策略对当前腕角的「状态信念（State Belief）」并触发闭环负反馈。单步内向信念每写入 +1°，解码出的电机动作会向相反方向旋转 -0.3°；跨动作块持续注入会累积出 -1.0x 至 -1.3x 的反向旋转（写入 +40° 到第 31 步时实际反向转动约 -50°）。
-
-- 夹爪开合度（Gripper Aperture，Action Expert Layer 32——拉回动作引导 Pullback Action Steering 与跨关节泄漏）：
-  - 为直接改写电机动作指令而避开反向补偿，作者在 Action Expert Layer 32 通过动作输出梯度反传求解拉回引导向量 δ ∈ ℝ⁷⁶⁸：最大化翻转夹爪指令（open 与 close 互换），同时惩罚其余 7 个机械臂关节的变化。
-  - 一维主导性与多维泄漏抑制的权衡：拉回向量的第一主成分 δ-PC1（stable rank = 1.43）解释了 70% 方差，单靠这一维即可解码夹爪指令（R² ≈ 0.86，全 768 维约 1.00）。但若仅沿 δ-PC1 单维方向（k=1）实施引导，会向其余臂关节产生相当于全 768 维拉回向量 200%（张开）至 350%（闭合）的意外运动泄漏；只有保留 k = 16 至 64 个 δ-PCA 主成分，才能将跨关节运动泄漏抑制回约 100% 基线水平。
-
-### 横向对比
-
-在真实世界机器人数据集 DROID 上跨 MolmoAct2、π0.5 与 MolmoBot 测试 4 项可观测控制变量，验证了上述实现几何跨架构普适存在（置乱空基线 Null Baseline 仅为 0.00–0.18）：
-
-| 控制变量 | 跨模型两两 Procrustes 相似度 | 置乱空基线 | 各模型关键层与读出表现（R² / 方差解释） |
-| :--- | :--- | :--- | :--- |
-| 夹爪指令（Gripper Command） | MolmoAct2–MolmoBot：0.93；MolmoAct2–π0.5：0.84；π0.5–MolmoBot：0.82 | 0.00–0.02 | MolmoAct2（AE L35）：δ-PC1 31%，δ-PC2 9%；π0.5（AE L17）：δ-PC1 59%，δ-PC2 7%；MolmoBot（AE L35）：δ-PC1 55%，δ-PC2 6% |
-| 腕部朝向（Wrist Orientation） | MolmoAct2–MolmoBot：0.55；MolmoAct2–π0.5：0.48；π0.5–MolmoBot：0.60 | 0.11–0.18 | MolmoAct2（AE L16）：R² = 0.52；π0.5（VLM L7）：R² = 0.68；MolmoBot（AE L16）：R² = 0.69 |
-| 末端位置（EE Position，ℝ³） | MolmoAct2–MolmoBot：0.73；MolmoAct2–π0.5：0.71；π0.5–MolmoBot：0.72 | 0.11–0.18 | MolmoAct2（AE L16）：R² = 0.78；π0.5（VLM L7）：R² = 0.79；MolmoBot（AE L16）：R² = 0.92 |
-| 抓取距离（Distance to Grasp，双标尺 m / cm） | MolmoAct2–π0.5：0.77；π0.5–MolmoBot：0.64；MolmoAct2–MolmoBot：0.60 | 0.00–0.02 | MolmoAct2（VLM L25）：R² = 0.65 (m) / 0.54 (cm)；π0.5（VLM L14）：R² = 0.71 (m) / 0.62 (cm)；MolmoBot（VLM L25，零样本 sim-to-real 分布外）：R² = 0.39 (m) / 0.44 (cm) |
-
-### 观点
-
-- ==观点==：本工作台推断，VLA 内部物理几何已呈现跨架构收敛趋势（MolmoBot、MolmoAct2 与 π0.5 在 DROID 实机轨迹上形成一致的低维几何流形与双尺度标尺），但当前端到端 VLA 架构在部署端暴露出两项明确工程瓶颈：一是缺乏跨动作块的显式状态记忆，使策略依赖瞬时速度推断阶段并在意外停顿时触发「运动冻结错觉」误开合夹爪；二是状态信念编辑与动作控制信号耦合较深，单维特征引导会引发 200%–350% 的跨关节动作泄漏。后续提升 VLA 真机安全性的有效路径在于引入周期连续的关节角表征（S¹）、显式时序记忆与多维正交拉回护栏（k = 16–64），并在 Franka/UR5 等真实机械臂闭环中补齐控制延迟与碰撞安全边界测试。
+- 本工作台核查 arXiv:2610.20840v3 原文：评测权重均来自 Ai2 与 Physical Intelligence 公开模型，无机器人本体厂商商业赞助绑定。
+- 全部因果干预与测绘仅完成于 MolmoSpaces 仿真器及离线 DROID 轨迹，尚未披露在 Franka 或 UR5 等真实物理机械臂上实时注入拉回引导时的控制频率开销、抓取成功率变化与碰撞安全边界。
+- 本工作台推断：未来 VLA 工程演进需引入周期连续关节表征（S¹）、显式时序记忆与多维正交拉回护栏（k=16–64），以堵住停顿误动作漏洞。
 
 ---
 

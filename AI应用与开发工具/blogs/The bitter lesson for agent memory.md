@@ -28,8 +28,8 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 [本地原件归档](../../../raw/344d57d644ba35253ed9daf9824f7d141710889420313ea45abfee5fd33134b5) · 固定材料版本 `digest-material-344d57d644ba35253ed9daf9824f7d141710889420313ea45abfee5fd33134b5@1` · [一手原站](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [触发线索（NeuralTalk）](https://mp.weixin.qq.com/s/Ih_4h7PZdg5YUWCZByEf4A)
 
 ## 观点
-- ==观点==：==Agent 记忆应将信息压缩推迟至查询时，强模型直接用 SQL 与 FTS5 搜索不可变原始日志即可超越专门记忆系统==，后台做梦整理在强模型上无额外增益。
-- ==定义==：记忆是在写入期保存历史并在查询期通过 ==闭环 Agentic Search 对 SQLite 原始事件日志做只读检索==，以降低未来任务不确定性的系统。
+- 观点：Agent 记忆应将信息压缩推迟至查询时，强模型直接用 SQL 与 FTS5 搜索不可变原始日志即可超越专门记忆系统，后台做梦整理在强模型上无额外增益。
+- 定义：记忆是在写入期保存历史并在查询期通过 闭环 Agentic Search 对 SQLite 原始事件日志做只读检索，以降低未来任务不确定性的系统。
 - 背景与归属：Hatchery（Clavia, Inc.）Arjun Kumar 发布（2026-12-02）；利益相关：团队同为 Tardigrade 开发方。
 
 <!-- primary-visual-gallery:begin -->
@@ -87,7 +87,8 @@ Hatchery 基于信息论与认知神经科学将 Agent Memory 拆解为编码（
 
 实验覆盖五项回忆（recall）与迁移（transfer）基准：DolphinBench（600 任务、约 500K token、约 3,400 会话，含 2023 年随口偏好决定 2026 年 `place_order` 选店等跨年用例）、LongMemEval V1（S 约 115K / M 约 1.5M token，各 500 题）、LongMemEval V2（Small 451 题含截图）、BEAM（100K、500K、1M、10M token 长对话）及 Continual Learning Bench（40 个有状态 SQL `database_exploration` 回合，含中途表结构迁移）。
 
-- DolphinBench（GPT-5.6 Luna 高推理强度、GPT-5.6 Sol 裁判、\$0 写入成本）：Raw logs（Tardigrade）取得 85.7% 通过率与 \$4.73 总成本，优于 Graphon V1（84.0%、\$11.84）、Supermemory（83.0%、\$71.18）、Mem0（70.7%、\$96.21）、Hindsight（69.5%、\$84.65）、Honcho（68.5%、\$142.85）与 Built-in（65.7%、\$61.48）；相比 Mem0 成本约为二十分之一。
+- DolphinBench（GPT-5.6 Luna 高推理强度、GPT-5.6 Sol 裁判、\$0 写入成本）：Raw logs（Tardigrade）取得 85.7% 通过率与 \$4.73 总成本。
+- 续前：优于 Graphon V1（84.0%、\$11.84）、Supermemory（83.0%、\$71.18）、Mem0（70.7%、\$96.21）、Hindsight（69.5%、\$84.65）、Honcho（68.5%、\$142.85）与 Built-in（65.7%、\$61.48）；相比 Mem0 成本约为二十分之一。
 - LongMemEval 与 BEAM：Raw logs 在 LongMemEval V1 取得 S 集 94.6%、M 集 92.2%，并在 BEAM 四个上下文档位（100K 至 10M token）全面领先；LongMemEval V2 得 79.8%，仅次于同样在原始对话记录上使用 `grep` 做智能体搜索的 AgentRunbook-C（81.2%）。
 
 ## 三、模型缩放与做梦消融：强模型无需预整理脚手架
@@ -112,8 +113,8 @@ Hatchery 基于信息论与认知神经科学将 Agent Memory 拆解为编码（
 
 Letta 睡眠时间计算研究同样显示，仅当未来查询可预测时离线预计算最有效；查询不可预测时，Stateful GSM-Symbolic 与 Agentic SWE-Features 上提高测试时计算预算直接压过预计算存储。Hatchery 进一步以主动推断（Active inference）中的认知觅食与认知价值（epistemic value）重定义记忆系统：重点从猜测未来转向降低不可变日志的搜索跳数。
 
-1. 物化缓存：对高频事实（如用户所在城市与时区 Europe/Lisbon，溯源至事件 1042 与 1187）建立零跳物化视图，并在新事件冲突时立即失效与重链；类比 Kimi K3 混合线性注意力提速、全注意力保精确回忆的分工。
-2. 信息气味索引（Information scent）：用 FTS5 片段、表名与分层摘要索引（如 Codex 根摘要链向会话文件）充当局部线索，避免 Agent 在 8 跳无线索漫游后过早放弃。
+- 物化缓存：对高频事实（如用户所在城市与时区 Europe/Lisbon，溯源至事件 1042 与 1187）建立零跳物化视图，并在新事件冲突时立即失效与重链；类比 Kimi K3 混合线性注意力提速、全注意力保精确回忆的分工。
+- 信息气味索引（Information scent）：用 FTS5 片段、表名与分层摘要索引（如 Codex 根摘要链向会话文件）充当局部线索，避免 Agent 在 8 跳无线索漫游后过早放弃。
 
 基于计算机无限日志存储与生物感官瞬逝的约束差异，作者提出模仿 CPU 缓存—内存—磁盘的三层派生架构（原文未作实现与性能评测）：
 
@@ -159,6 +160,6 @@ Letta 睡眠时间计算研究同样显示，仅当未来查询可预测时离�
 
 来源缺口：
 
-- `unverified_claim`：实体关系入库跳过 (Hatchery --produces--\> Tardigrade)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
+- `pending_verification`：实体关系入库跳过 (Hatchery --produces--\> Tardigrade)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）
 
 [返回赛道总览](../赛道总览.md#digest-344d57d644ba3525) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

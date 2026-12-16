@@ -26,7 +26,7 @@
       "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md",
       "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "本工作台推断，自变量机器人此次发布的实质进展在于用系统工程串联起“不破坏多模态基座的原生 VLA 预训练（79.2% 对 79.4%）—Agent 接管纠错数据飞轮—2B Nano 级 XInfer/RTC 高并发推理（20.1 ms 延迟、10 小时物流分拣微调与跨场地 90%+ 保留）”全栈方案，体现出较强的产线部署与异构算力（RTX 5090 / Ascend 950DT / Huixi）工程落地能力…",
+      "takeaway": "一手核验结论（半标题党）：量子位2026-11-24推文《具身行业，终于等来了自己的通用智能时刻》对应自变量机器人2026-11-23 GlobeNewswire一手公告——发布基于Qwen3.5原生联合预训练的VLA模型WALL-OSS-1.0、XR Harness智能体框架及WALL-API-1.0…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.96,
       "origin_group": "radar",
@@ -90,7 +90,7 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "arXiv:2602.12413v2 证实当前大模型主流 n-gram（10–20-gram）、MinHash 与代码查重管线对语义级软污染的拦截率不足 11%（MBPP 仅 0.57%），在万分之四自然污染密度下即可将保留测试集得分虚增 9.9–11.4 pp；因此任何仅凭公开静态基准与常规字符串去重报告的「推理能力跃升」，在缺乏语义过滤审计与同域高基线对照基准之前均不构成真实 OOD 泛化证据",
+      "takeaway": "研究系统揭示传统 n-gram 去重无法拦截语义等价但字面改写的“软污染”（Soft Contamination）：对 OLMo 3 语料审计发现 CodeForces 存在 76%–78%、MBPP 存在 100% 语义重复，ZebraLogic 存在 50% 精确重复。基于 OLMo 与 Qwen 的受控消融显示，按真实污染率混入语义重复即可令保留测试集准确率虚增 10–11 个百分点（极值达 +22 pp）且无法迁移至同类概念测试集…",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.67,
       "origin_group": "radar",
@@ -106,7 +106,7 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "在当前 Transformer + 预训练 + RL 范式下，递归自我改进只会出现依赖高昂人工 RL 环境工程与长周期墙钟验证的“弱形态”（15%–20% 预训练余量与 124x Token 仅换 1.6x 实验即为征兆），短期内不会触发 2027–2028 年间无人监督的算法爆炸；因此产业超额价值不会向“等待单一大模型自我迭代替代一切”收敛…",
+      "takeaway": "Charles O'Neill（Baseten Base Labs 负责人）在 MTS 访谈中论证 AI 研发难以触发爆炸式递归自我改进（fast takeoff），只能形成弱递归改进：在当前 Transformer + RL 范式下，进一步压低预训练损失与自动化 ML 研发面临算力/token 边际收益陡降以及真实 RL 仿真环境构建瓶颈，与前述基于专有工作流环境的渐进式专业化分工论点一致",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.58,
       "origin_group": "radar",
@@ -122,7 +122,7 @@
       "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md",
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "Tobi Lütke 这场专访真正具备长期投研定价意义的信号集中在两点结构性约束：其一，Agentic Commerce 初期并不会催生「个人助手抽 2% 交易税」的新暴利层，价值仍集中在拥有干净商品目录与免登录支付令牌的基础设施（Shopify Catalog + Shop Pay / Stripe Link + OpenAI ACP）；其二，高管与企业敏感工作流对「15 年私有日志 + 本地/隔离算力」的刚性需求…",
+      "takeaway": "Sources podcast interview with Shopify CEO Tobi Lütke discussing agentic commerce, retail tech shifts driven by AI agents, running AI models locally, and his home wine-cellar GPU server setup.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.45,
       "origin_group": "radar",
@@ -195,12 +195,6 @@
       "url": "https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage"
     },
     {
-      "sector": "具身智能",
-      "source": "X Square Robot (自变量机器人) · WALL-OSS-1.0 / WALL-API-1.0",
-      "metric_text": "本工作台推断，自变量机器人此次发布的实质进展在于用系统工程串联起“不破坏多模态基座的原生 VLA 预训练（79.2% 对 79.4%）—Agent 接管纠错数据飞轮—2B Nano 级 XInfer/RTC 高并发推理（20.1 ms 延迟、10 小时物流…",
-      "url": "https://x2robot.com/en/blog/wall-oss-1"
-    },
-    {
       "sector": "AI产业与商业",
       "source": "Tomasz Tunguz",
       "metric_text": "Tomasz Tunguz 在 Anthropic 上市次日对比 Anthropic 与 SpaceX 公开市场定价：截至 2026-11-20，Anthropic 股价约 86 美元，对应市值 1.56 万亿美元、扣除 2540 亿美元净现金后 EV…",
@@ -209,20 +203,8 @@
     {
       "sector": "AI训练与数据",
       "source": "Arb Research (Spiesberger et al.) · arXiv:2602.12413",
-      "metric_text": "arXiv:2602.12413v2 证实当前大模型主流 n-gram（10–20-gram）、MinHash 与代码查重管线对语义级软污染的拦截率不足 11%（MBPP 仅 0.57%），在万分之四自然污染密度下即可将保留测试集得分虚增…",
+      "metric_text": "研究系统揭示传统 n-gram 去重无法拦截语义等价但字面改写的“软污染”（Soft Contamination）：对 OLMo 3 语料审计发现 CodeForces 存在 76%–78%、MBPP 存在 100% 语义重复，ZebraLogic 存在…",
       "url": "https://arxiv.org/abs/2602.12413"
-    },
-    {
-      "sector": "AI训练与数据",
-      "source": "MTS (Monitoring the Situation) · Charlie O'Neill (Baseten / Base Labs)",
-      "metric_text": "在当前 Transformer + 预训练 + RL 范式下，递归自我改进只会出现依赖高昂人工 RL 环境工程与长周期墙钟验证的“弱形态”（15%–20% 预训练余量与 124x Token 仅换 1.6x 实验即为征兆），短期内不会触发…",
-      "url": "https://www.youtube.com/watch?v=xE3ZtaomcxI"
-    },
-    {
-      "sector": "AI应用与开发工具",
-      "source": "Sources (Alex Heath)",
-      "metric_text": "Tobi Lütke 这场专访真正具备长期投研定价意义的信号集中在两点结构性约束：其一，Agentic Commerce 初期并不会催生「个人助手抽 2% 交易税」的新暴利层，价值仍集中在拥有干净商品目录与免登录支付令牌的基础设施（Shopify…",
-      "url": "https://sources.news/p/tobi-lutke-shopify-ai-agents"
     },
     {
       "sector": "具身智能",
@@ -272,7 +254,7 @@
         "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md",
         "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "本工作台推断，自变量机器人此次发布的实质进展在于用系统工程串联起“不破坏多模态基座的原生 VLA 预训练（79.2% 对 79.4%）—Agent 接管纠错数据飞轮—2B Nano 级 XInfer/RTC 高并发推理（20.1 ms 延迟、10 小时物流分拣微调与跨场地 90%+ 保留）”全栈方案，体现出较强的产线部署与异构算力（RTX 5090 / Ascend 950DT / Huixi）工程落地能力…",
+        "takeaway": "一手核验结论（半标题党）：量子位2026-11-24推文《具身行业，终于等来了自己的通用智能时刻》对应自变量机器人2026-11-23 GlobeNewswire一手公告——发布基于Qwen3.5原生联合预训练的VLA模型WALL-OSS-1.0、XR Harness智能体框架及WALL-API-1.0…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.96,
         "origin_group": "radar",
@@ -336,7 +318,7 @@
         "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md",
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "Tobi Lütke 这场专访真正具备长期投研定价意义的信号集中在两点结构性约束：其一，Agentic Commerce 初期并不会催生「个人助手抽 2% 交易税」的新暴利层，价值仍集中在拥有干净商品目录与免登录支付令牌的基础设施（Shopify Catalog + Shop Pay / Stripe Link + OpenAI ACP）；其二，高管与企业敏感工作流对「15 年私有日志 + 本地/隔离算力」的刚性需求…",
+        "takeaway": "Sources podcast interview with Shopify CEO Tobi Lütke discussing agentic commerce, retail tech shifts driven by AI agents, running AI models locally, and his home wine-cellar GPU server setup.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.45,
         "origin_group": "radar",
@@ -354,7 +336,7 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "arXiv:2602.12413v2 证实当前大模型主流 n-gram（10–20-gram）、MinHash 与代码查重管线对语义级软污染的拦截率不足 11%（MBPP 仅 0.57%），在万分之四自然污染密度下即可将保留测试集得分虚增 9.9–11.4 pp；因此任何仅凭公开静态基准与常规字符串去重报告的「推理能力跃升」，在缺乏语义过滤审计与同域高基线对照基准之前均不构成真实 OOD 泛化证据",
+        "takeaway": "研究系统揭示传统 n-gram 去重无法拦截语义等价但字面改写的“软污染”（Soft Contamination）：对 OLMo 3 语料审计发现 CodeForces 存在 76%–78%、MBPP 存在 100% 语义重复，ZebraLogic 存在 50% 精确重复。基于 OLMo 与 Qwen 的受控消融显示，按真实污染率混入语义重复即可令保留测试集准确率虚增 10–11 个百分点（极值达 +22 pp）且无法迁移至同类概念测试集…",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.67,
         "origin_group": "radar",
@@ -370,7 +352,7 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "在当前 Transformer + 预训练 + RL 范式下，递归自我改进只会出现依赖高昂人工 RL 环境工程与长周期墙钟验证的“弱形态”（15%–20% 预训练余量与 124x Token 仅换 1.6x 实验即为征兆），短期内不会触发 2027–2028 年间无人监督的算法爆炸；因此产业超额价值不会向“等待单一大模型自我迭代替代一切”收敛…",
+        "takeaway": "Charles O'Neill（Baseten Base Labs 负责人）在 MTS 访谈中论证 AI 研发难以触发爆炸式递归自我改进（fast takeoff），只能形成弱递归改进：在当前 Transformer + RL 范式下，进一步压低预训练损失与自动化 ML 研发面临算力/token 边际收益陡降以及真实 RL 仿真环境构建瓶颈，与前述基于专有工作流环境的渐进式专业化分工论点一致",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.58,
         "origin_group": "radar",

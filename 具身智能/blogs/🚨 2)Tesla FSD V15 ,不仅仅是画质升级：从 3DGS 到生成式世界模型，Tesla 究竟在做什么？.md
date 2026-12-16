@@ -34,7 +34,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 - 观点：Tesla FSD V15 的 Reality View 属于以 UVE 特征为条件的车端扩散视频生成，与 2025 年公开的生成式高斯泼溅（GGS）及神经世界模拟器分属不同技术管线。
 - 定义：Universal Vision Encoder（UVE）面向 FSD、Robotaxi 与 Optimus 共享时空特征，分叉驱动 3B 驾驶决策与 1B 车端可视化，尚缺遮挡区几何物理校验标准。
-- 背景与归属：自动驾驶从业者 David Chang（@David_yc607）于 X 撰文拆解，综合 Elon Musk 与 Ashok Elluswamy 一手披露及 SIGGRAPH 2023 论文，场景与利益属第三方技术观察。
+- 背景与归属：自动驾驶从业者 David Chang（@David_yc607）于 X 撰文拆解，综合 Elon Musk 与 Ashok Elluswamy 一手披露及 SIGGRAPH 2023 论文，属第三方技术观察。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1. Our method achieves real-time rendering of radiance fields with quality that…](assets/auto_pdf_a6b129b0_fig1.webp)
@@ -53,39 +53,32 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## V15 架构分叉：共享 UVE 底座与 1B 扩散可视化
 
-2026 年 11 月（November 2026）推送的 Tesla FSD V15 引入两项结构调整，使车机画面呈现类似 GTA 的实时俯视视角（Novel View Synthesis，新视角合成），覆盖全屏、地图与分屏界面。
+2026 年 11 月（November 2026）推送的 Tesla FSD V15 引入两项结构调整，使车机画面呈现类似 GTA 的实时俯视视角（Novel View Synthesis，新视角合成），覆盖全屏、地图与分屏界面：
 
-- 共享视觉底座 UVE：升级版 Universal Vision Encoder（通用视觉编码器）面向 FSD、Robotaxi 与 Optimus 共用，从连续车载视频中提取物体外观、空间关系、运动变化与场景上下文特征，向下游提供统一表征（三类产品完整网络权重与部署架构仍各自独立）。
-- 车端条件扩散路径：早期车机可视化依赖感知输出驱动轻量化图形管线并调用预置三维素材；V15 Reality View 改由端到端生成视频直接呈现。依据 Elon Musk 披露，车端复用输入约 3B 驾驶动作模型的同一段近期 UVE 特征序列，分叉接入约 1B 条件 mean-flow 扩散模型（云端自 2025 年运行近像素级世界模型用于合成数据，车端为其轻量蒸馏版本）。
-- 算力与帧率约束：该 1B 扩散模型对上一帧 Reality View 生成结果加噪并去噪，输出 UI 屏幕分辨率的 8 帧、36 fps 视频块；每个 18 Hz UVE 帧占用 1/2 颗 TRIP 引擎并分摊至 4 个周期执行。受车端算力限制当前延迟偏高，沿 diffusion transformer 层交错注入更新的 UVE 特征预计可削减约 35% 延迟。
+- 共享视觉底座 UVE：升级版 Universal Vision Encoder 面向 FSD、Robotaxi 与 Optimus 共用，从连续车载视频中提取物体外观、空间关系、运动变化与场景上下文特征（三类产品完整网络权重与部署架构仍各自独立）。
+- 车端条件扩散路径：早期车机可视化依赖感知输出驱动轻量化图形管线并调用预置三维素材；V15 Reality View 改由端到端生成视频直接呈现。依据 Elon Musk 披露，车端复用输入约 3B 驾驶动作模型的近期 UVE 特征序列，分叉接入约 1B 条件 mean-flow 扩散模型（云端 2025 年级世界模型的轻量蒸馏版）。
+- 算力与帧率约束：该 1B 扩散模型对上一帧 Reality View 结果加噪去噪，输出 8 帧、36 fps 视频块；每个 18 Hz UVE 帧占 1/2 颗 TRIP 引擎并分摊 4 周期执行。受算力限制当前延迟偏高，沿 diffusion transformer 层交错注入更新的 UVE 特征预计可降延迟约 35%。
 
 ## 四套世界技术分工：重建、预测、行动与呈现
 
-结合 2025 年 10 月 24 日 Tesla AI 负责人 Ashok Elluswamy 在 ICCV 2025 发布的《Tesla's approach to Autonomy》与 2026 年 11 月 Musk 的最新说明，Tesla 公开的四套物理世界（Physical AI）技术各自承担独立目标，现有公开材料尚未证明其共用同一三维表示或模型权重。
+结合 2025-10-24 Ashok Elluswamy 在 ICCV 2025 的《Tesla's approach to Autonomy》与 2026-11 Musk 最新说明，Tesla 四套 Physical AI 技术各司其职，现有公开材料尚未证明其共用同一三维表示或权重：
 
 | 技术模块 | 目标定位 | 关键机制与一手量化指标 | 边界与区分 |
 | --- | --- | --- | --- |
-| Generative 3DGS（GGS） | Reconstruct the World | 神经网络从量产车多相机画面前馈预测三维高斯空间表示，单次生成约 220 ms，可与驾驶模型联合训练 | 面向三维重建与新视角渲染，显式输出 Gaussian Scene |
-| Neural World Simulator | Predict the World | 输入当前状态与动作因果推演未来传感器画面；ICCV 2025 实演超 6 分钟、8 相机 24 fps 实时生成，已迁移至 Optimus 工厂导航 | 服务合成数据、对抗评测与闭环 RL，24 fps 与车机显示帧率无关 |
-| End-to-End Driving Model | Act in the World | 约 3B 模型消费 7 相机 36 fps 5MP 30 秒历史（5×5 patch）、导航、100 Hz 运动学与 48 kHz 音频共约 20 亿输入 token，输出转向与加减速 2 个动作 token | 依托每日等效 500 年车队数据训练，FSD v14.x 已运行轻量自然语言推理 |
-| Reality View | Visualize the World | 基于 18 Hz UVE 特征分叉运行约 1B 扩散模型，生成 8 帧 36 fps 车机俯视画面 | 属条件视频生成路径，缺乏公开证据表明其先构建显式 Gaussian 再执行 Splatting |
+| Generative 3DGS（GGS） | Reconstruct the World | 神经网络从量产车多相机画面前馈预测三维高斯，单次约 220 ms，可与驾驶模型联合训练 | 面向三维重建与新视角渲染，显式输出 Gaussian Scene |
+| Neural World Simulator | Predict the World | 输入状态与动作因果推演未来画面；ICCV 2025 实演超 6 分钟、8 相机 24 fps 实时生成，已迁移 Optimus | 服务合成数据、对抗评测与闭环 RL，与车机帧率无关 |
+| End-to-End Driving Model | Act in the World | 约 3B 模型消费 7 相机 36 fps 5MP 30 秒历史（5×5 patch）、导航、100 Hz 运动学与 48 kHz 音频共约 20 亿输入 token | 依托每日等效 500 年车队数据训练，输出转向与加减速 2 动作 token |
+| Reality View | Visualize the World | 基于 18 Hz UVE 特征分叉运行约 1B 扩散模型，生成 8 帧 36 fps 车机俯视画面 | 属条件视频生成路径，无证据表明先构建显式 Gaussian 再执行 Splatting |
 
 ## 从传统 3DGS 到 Tesla GGS：220 ms 前馈重建与安全边界
 
-2023 年 Bernhard Kerbl、Georgios Kopanas、Thomas Leimkühler 与 George Drettakis（Inria GraphDeco）在 SIGGRAPH 2023（ACM TOG 42(4)）发表《3D Gaussian Splatting for Real-Time Radiance Field Rendering》，以大量半透明三维椭球体（Position、各向异性 Covariance、视角相关 Color 与 Opacity）替代传统三角形 Mesh 与高开销 NeRF 光线查询，通过 GPU 并行可见性感知泼溅实现无界场景 1080p、30 fps 以上实时渲染。
+2023 年 Kerbl 等（Inria GraphDeco）在 SIGGRAPH 2023（ACM TOG 42(4)）发表 3DGS，以三维椭球体（Position、各向异性 Covariance、Color 与 Opacity）实现 1080p、30 fps+ 实时渲染，但单场景重建仍需多图标定与分钟级迭代优化，难以应对直行弱视差、动态交通与遮挡。
 
-- 传统 3DGS 的车载瓶颈：3DGS 的实时性针对渲染阶段（Rendering），单场景重建（Reconstruction）仍需多图标定与反复迭代优化，耗时达数分钟至数十分钟。真实驾驶面临四重约束：车辆直线行驶导致远处物体视差极小；行人、自行车与社会车辆持续动态变化；遮挡区域缺乏有效观测；行车过程无法等待离线优化。
-- GGS 的前馈范式与算术陷阱：Ashok 在 ICCV 2025 展示的 Tesla GGS 将逐场景迭代求解转为海量多相机时序数据训练后的前向推理，免去每场景初始化并支持动态物体建模，单次生成耗时约 220 ms。简单换算 1 ÷ 0.22 约合每秒 4.5 次，但受流水线、并行度、时间窗与未披露硬件边界影响，该指标等同于完整三维世界 4.5 Hz 实时更新缺乏依据。
-- 感知真实感与物理准确性权衡：前馈生成式重建借助道路连续性、建筑立面与车辆形状等空间先验补全弱视差区，但在计算效率、泛化能力与几何精度之间存在取舍。当货车遮挡后方路面时，生成模型可能依据统计先验补全出自然平整的空旷路面而遗漏隐藏行人，Perceptual Realism（感知真实感）与 Geometric / Physical Accuracy（几何与物理准确性）存在安全鸿沟，未来仍需与几何约束、时间一致性及安全评测体系并行。
+Ashok 展示的 Tesla GGS 将逐场景迭代转为前向推理（单次约 220 ms），免去逐场景初始化并支持动态建模；但简单换算 1 ÷ 0.22 ≈ 4.5 Hz 忽略了流水线与硬件边界。更关键的是感知真实感（Perceptual Realism）与几何物理准确性（Geometric / Physical Accuracy）存在安全鸿沟：当货车遮挡后方路面时，前馈生成模型可能按统计先验补全出平整空旷路面而遗漏隐藏行人。
 
 ## 交叉核查与口径边界
 
-| 核查项 | 原文口径 | 一手实证/边界 |
-| --- | --- | --- |
-| Reality View 算力与架构 | 仅称 Musk 披露 UVE 条件生成视频路径，未列具体算力与帧率 | 本工作台核查：Musk 2026-11-22 一手帖确认约 1B mean-flow 扩散模型，占 1/2 TRIP 引擎分 4 周期输出 8 帧 36 fps，交错注入特征可降延迟约 35% |
-| 驾驶与可视化耦合关系 | 指出驾驶网络与 Reality View 共享 UVE 特征，未明确参数规模 | 本工作台核查：Musk 披露 UVE 分别馈入约 3B 驾驶模型与约 1B 扩散可视化分支，屏幕生成像素不构成决策链路可审计感知信号 |
-| 220 ms 与 24 fps 归属 | 提醒 220 ms 属 GGS、24 fps 属世界模拟器，勿与 V15 显示混淆 | 本工作台核查：Ashok ICCV 2025 原文确认两者分属前馈重建与 8 相机闭环仿真，均未公开与车机 Reality View 共享同一管线 |
-| 早期车机渲染引擎基线 | 称 Tesla 早期以类网页轻量化可视化替代 Unity 等商业引擎 | 本工作台核查：工作区既有记录显示早期可视化与 AMD Ryzen MCU3 固件曾涉及 Godot 与 Unreal Engine，历史版本口径存在演进差异 |
+本工作台核查确认 Musk 2026-11-22 一手帖坐实约 1B mean-flow 扩散（1/2 TRIP 引擎分 4 周期、交错注入降延迟约 35%）与 3B 驾驶模型分叉结构，屏幕像素不构成可审计感知信号；Ashok ICCV 2025 确认 220 ms（GGS）与 24 fps（世界模拟器）分属独立管线；另工作区记录显示早期 MCU3 可视化曾涉及 Godot/Unreal Engine，历史演进口径存在差异。
 
 ---
 

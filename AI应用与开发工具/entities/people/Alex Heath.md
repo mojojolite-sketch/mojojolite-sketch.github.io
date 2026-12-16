@@ -25,6 +25,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### AI CEO says agents can do the work of 10 extra hires
+
+2026-12-15 · 来源：Sources (Alex Heath) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/shorts/vHfFV46xFJQ) · [本地原件](../../../../raw/10124e99d5d1bc8d2a680cbe867f8c56d50e6981bd24c72cdc9732208ef3b161) · 固定版本 `digest-material-10124e99d5d1bc8d2a680cbe867f8c56d50e6981bd24c72cdc9732208ef3b161@1`
+
+> 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.
+
+关联一手材料：
+
+- AI CEO says agents can do the work of 10 extra hires（Sources (Alex Heath)）· [原站](https://www.youtube.com/shorts/vHfFV46xFJQ) · [本地原件](../../../../raw/10124e99d5d1bc8d2a680cbe867f8c56d50e6981bd24c72cdc9732208ef3b161) · 版本 `digest-material-10124e99d5d1bc8d2a680cbe867f8c56d50e6981bd24c72cdc9732208ef3b161@1`
+  > 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury. — 原文提取
+
 ### [Baseten CEO on why AI agents will go mainstream](../../blogs/Baseten%20CEO%20on%20why%20AI%20agents%20will%20go%20mainstream.md)
 
 2026-12-11 · 来源：Sources (Alex Heath) · 状态：有来源缺口
@@ -79,7 +92,7 @@
 - Why Airtable’s founder is betting on teams of AI agents（Sources (Alex Heath)）· [原站](https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons) · [本地原件](../../../../raw/5228bc1435c383e9149ce1b13caca0c42b475e98fa2f88f050c919282cadf957) · 版本 `digest-material-5228bc1435c383e9149ce1b13caca0c42b475e98fa2f88f050c919282cadf957@1`
   > = Article & Episode Highlights = Howie Liu says Airtable was approaching \$500 million in revenue and still growing when he decided to sell it to Bending Spoons. — 原文提取
 
-### [We are so early](../../blogs/We%20are%20so%20early.md)
+### [Alex Heath《We are so early》拆解：Uber 3.2 亿单仅 504 单 Agent 交易与 B2B/B2C 容错剪刀差](../../blogs/We%20are%20so%20early.md)
 
 2026-11-14 · 来源：Sources (Alex Heath) · 状态：有来源缺口
 
@@ -94,7 +107,7 @@
 - We are so early（Sources (Alex Heath)）· [原站](https://sources.news/p/we-are-so-early) · [本地原件](../../../../raw/7f2a5b9b2d03730a80d5fdfef26f2554920b2b500f17e30e09a8b10558295074) · 版本 `digest-material-7f2a5b9b2d03730a80d5fdfef26f2554920b2b500f17e30e09a8b10558295074@1`
   > 3. San Francisco vs. New York Sentiment, Tech M&A & Nvidia Deal-Making Slowdown - SF/NY bubble vs. — 原文提取
 
-### [Tobi Lütke on the AI agent revolution and future of Shopify](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)
+### [Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)
 
 2026-10-28 · 来源：Sources (Alex Heath) · 状态：有来源缺口
 
@@ -132,15 +145,16 @@
 - `unavailable`：YouTube Short 原页面（https://www.youtube.com/shorts/Xk3xBPL7Zk8）因 YouTube 反爬限制（yt-dlp 抓取报错）未能单独提取独立字幕逐字稿，RSS 仅含赞助商提要；已通过穿透 2026-11-17 完整母访谈 58m22s 逐字稿（sources.news/p/howie-liu-airtable-hyperagent-bending-spoons）及 Hyperagent 官网完成全量语义补齐。 [线索](https://www.youtube.com/shorts/Xk3xBPL7Zk8)（关联：[《How small businesses can hire a team of AI agents》](../../blogs/How%20small%20businesses%20can%20hire%20a%20team%20of%20AI%20agents.md)）
 - `not_disclosed`：Hyperagent 2.0 正式上线时间表、订阅或按用量定价方案、SMB 真实客户留存率、人工介入返工率及端到端推理毛利率均未公开披露；Airtable 出售交割后员工普通股净派现比例及 Hyperagent 分拆轮次的具体估值与投资人名单亦未公布。 [线索](https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons)（关联：[《How small businesses can hire a team of AI agents》](../../blogs/How%20small%20businesses%20can%20hire%20a%20team%20of%20AI%20agents.md)）
 - `not_disclosed`：Howie Liu 在专访中仅披露 Hyperagent 分拆后由老股东主导完成数千万美元（many tens of millions of dollars）融资、未正式对外公告具体估值与投资人名单；此外 Bending Spoons Form 6-K 未拆解 Airtable 优先股清算金额与普通股实际净派现比例 [线索](https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons)（关联：[《Why Airtable’s founder is betting on teams of AI agents》](../../blogs/Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md)）
-- `unavailable`：sources.news/p/we-are-so-early 原文 HTML 完整文本在沙箱环境下未直接抓回全文，部分段落细节通过 search\_web 对 sources.news、newcomer.co、techcrunch.com 与 fortune.com 的多源检索还原。 [线索](https://sources.news/p/we-are-so-early)（关联：[《We are so early》](../../blogs/We%20are%20so%20early.md)）
-- `not_disclosed`：检索得到的公开摘要未披露 KPMG Tech M&A 会议具体的匿名并购交易金额清单，以及 Nvidia 未来几个季度初创投资放缓的定量预算缩减幅度。 [线索](https://sources.news/p/we-are-so-early)（关联：[《We are so early》](../../blogs/We%20are%20so%20early.md)）
-- `unavailable`：原卡片记录链接 https://sources.news/p/tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404，经检索 Sources RSS 与归档定位真实规范 URL 为 https://sources.news/p/tobi-lutke-shopify-ai-agents 并已抓取完整网页摘要及 96,737 字符 Substack VTT 逐字稿。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
-- `not_disclosed`：访谈未披露 Shopify 当前由外部 AI Agent（Muse / Instinct / GrokBot）带来的具体 GMV 占比、Shop Pay 与 Stripe Link 的结账分流比例，亦未公布 Tobi Lütke 个人酒窖 Dell GB300 机架的具体卡数配置、购置金额与本地模型参数量。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
+- `unavailable`：sources.news/p/we-are-so-early 原文 HTML 完整文本在沙箱环境下未直接抓回全文，部分段落细节通过 search\_web 对 sources.news、newcomer.co、techcrunch.com 与 fortune.com 的多源检索还原。 [线索](https://sources.news/p/we-are-so-early)（关联：[《Alex Heath《We are so early》拆解：Uber 3.2 亿单仅 504 单 Agent 交易与 B2B/B2C 容错剪刀差》](../../blogs/We%20are%20so%20early.md)）
+- `not_disclosed`：检索得到的公开摘要未披露 KPMG Tech M&A 会议具体的匿名并购交易金额清单，以及 Nvidia 未来几个季度初创投资放缓的定量预算缩减幅度。 [线索](https://sources.news/p/we-are-so-early)（关联：[《Alex Heath《We are so early》拆解：Uber 3.2 亿单仅 504 单 Agent 交易与 B2B/B2C 容错剪刀差》](../../blogs/We%20are%20so%20early.md)）
+- `unavailable`：原卡片记录链接 https://sources.news/p/tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404，经检索 Sources RSS 与归档定位真实规范 URL 为 https://sources.news/p/tobi-lutke-shopify-ai-agents 并已抓取完整网页摘要及 96,737 字符 Substack VTT 逐字稿。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
+- `not_disclosed`：访谈未披露 Shopify 当前由外部 AI Agent（Muse / Instinct / GrokBot）带来的具体 GMV 占比、Shop Pay 与 Stripe Link 的结账分流比例，亦未公布 Tobi Lütke 个人酒窖 Dell GB300 机架的具体卡数配置、购置金额与本地模型参数量。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
 
+- 《AI CEO says agents can do the work of 10 extra hires》：Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.
 - [《Baseten CEO on why AI agents will go mainstream》](../../blogs/Baseten%20CEO%20on%20why%20AI%20agents%20will%20go%20mainstream.md)：已针对 YouTube Short 切片 OqkdcoOfSJg（2026-12-11）完成上游穿透：核实其剪辑自 Alex Heath《Sources》第 3 期 48m16s 完整专访（2026-09-15，sources.news/p/basetens-ceo-every-company-own-ai），并补齐官方完整逐字稿与切片原声文本；拆解 Baseten 三层技术栈（20 云/9 区域异构算力、高可靠推理运行时、RL 后训练与 Blaxel 沙盒）、40 倍年增 Token 量（日均 40–50 万亿 Token）与 10 倍年增营收口径。
 - [《AI coding CEO isn't sure "engineering" will exist in the future》](../../blogs/AI%20coding%20CEO%20isn%27t%20sure%20_engineering_%20will%20exist%20in%20the%20future.md)：已完成 Canonical 导读就地实证复核：补齐 Factory 创立与 5 轮融资背景（Seed \$5M → \$50M@\$300M → \$150M@\$1.5B → \$200M@\$5B）、Code Review 13 模型 F1/成本基准（GPT-5.2 60.5% @ \$1.25/PR vs MiniMax M2.7 45.6% @ \$0.15/PR vs GPT-5.5 47.9% @ \$5.63/PR）、Terminal-Bench 4 对比、Sound Ventures 于 2026-09-15 参投即先于 09-29 访谈的利益关联，以及次日（09-30）前顾问 Chris Degnan 离任转投 Cognition 任 CRO 风波。
 - [《How small businesses can hire a team of AI agents》](../../blogs/How%20small%20businesses%20can%20hire%20a%20team%20of%20AI%20agents.md)：已针对 YouTube Short 切片 Xk3xBPL7Zk8 完成上游穿透：确认该片段剪辑自 Sources (Alex Heath) 于 2026-11-17 发布的 58m22s 完整专访《Why Airtable’s founder is betting on teams of AI agents》（已归档于同赛道同名导读并保存 63,693 字符逐字稿），同时采集 Hyperagent 官网（hyperagent.com）产品架构说明并交叉关联 Bending Spoons Form 6-K 交割文件；YouTube Short 原页面直接字幕抓取受反爬限制已显式保留 unavailable 缺口，Hyperagent 2.0 定价与留存基准未公开已记入 not\_disclosed。
 - [《Why Airtable’s founder is betting on teams of AI agents》](../../blogs/Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md)：已完整抓取 Sources 原文网页及 58m22s 播客英文字幕逐字稿（en.vtt，共计 6.3 万余字符并保存纯净副本 snap\_d0128.txt），并穿透调取 Bending Spoons (NASDAQ: BSP) 于 2026-08-04 与 2026-09-04 向 SEC 提交的 Form 6-K Exhibit 99.1 一手公告，交叉核验 Airtable 并购对价、ARR 与 Hyperagent 分拆事实。
-- [《We are so early》](../../blogs/We%20are%20so%20early.md)：已转任 Guy Oseary 旗下 Sound Ventures 合伙人的前 The Verge 资深记者 Alex Heath 于 2026-11-14 在 Sources 发文指出，旧金山（Cerebral Valley 峰会、KPMG Tech M&A 会议）与纽约创投圈的 AI Agent 热潮严重脱离大众消费现实：2026Q3 财报季披露 Uber 万圣节周约 3.2 亿次总行程与外卖订单中第三方 AI Agent 仅完成 500 单 Uber Eats 外卖与 4 单打车，DoorDash 仅几百单，Expedia CEO Ariane Gorin 定性代理流量“迄今极小”；同时产业界预期 Nvidia 激进的初创生态投资节奏将明显放缓。本轮升级将叙事重排为商业阶段与分化机制先行，交叉引述 Mercor ACE 与 Shopify 访谈实证并补充 Alex Heath、Sound Ventures、The Verge、Guy Oseary、Ariane Gorin、Expedia 等本体关系边。
-- [《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)：已穿透 Sources 官方网页及 1h24m20s 完整播客逐字稿（Substack VTT 96,737 字符 + 5,858 字符节目摘要，规范 URL 为 sources.news/p/tobi-lutke-shopify-ai-agents；库内原登记 slug tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404）；本轮补全行内 sources.news、OpenAI（Instant Checkout / ACP / ChatGPT Wallet）、Stripe（ACP / Link）与 The Prompting Company / a16z 一手超链，严格区隔本期 2026-10-28 Alex Heath 多伦多总部专访与库内 2026-11-22 David Senra Ep.57 访谈，并建立 Shopify 与 Meta / OpenAI / Stripe / Amazon 的结构化实体关系边。
+- [《Alex Heath《We are so early》拆解：Uber 3.2 亿单仅 504 单 Agent 交易与 B2B/B2C 容错剪刀差》](../../blogs/We%20are%20so%20early.md)：已转任 Guy Oseary 旗下 Sound Ventures 合伙人的前 The Verge 资深记者 Alex Heath 于 2026-11-14 在 Sources 发文指出，旧金山（Cerebral Valley 峰会、KPMG Tech M&A 会议）与纽约创投圈的 AI Agent 热潮严重脱离大众消费现实：2026Q3 财报季披露 Uber 万圣节周约 3.2 亿次总行程与外卖订单中第三方 AI Agent 仅完成 500 单 Uber Eats 外卖与 4 单打车，DoorDash 仅几百单，Expedia CEO Ariane Gorin 定性代理流量“迄今极小”；同时产业界预期 Nvidia 激进的初创生态投资节奏将明显放缓。本轮升级将叙事重排为商业阶段与分化机制先行，交叉引述 Mercor ACE 与 Shopify 访谈实证并补充 Alex Heath、Sound Ventures、The Verge、Guy Oseary、Ariane Gorin、Expedia 等本体关系边。
+- [《Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)：已穿透 Sources 官方网页及 1h24m20s 完整播客逐字稿（Substack VTT 96,737 字符 + 5,858 字符节目摘要，规范 URL 为 sources.news/p/tobi-lutke-shopify-ai-agents；库内原登记 slug tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404）；本轮补全行内 sources.news、OpenAI（Instant Checkout / ACP / ChatGPT Wallet）、Stripe（ACP / Link）与 The Prompting Company / a16z 一手超链，严格区隔本期 2026-10-28 Alex Heath 多伦多总部专访与库内 2026-11-22 David Senra Ep.57 访谈，并建立 Shopify 与 Meta / OpenAI / Stripe / Amazon 的结构化实体关系边。
 - 《What comes after the AI coding boom》：Jonathan Siddharth, CEO of Turing, predicts that evaluating and training AI models will become one of the most common jobs in the world — a part-time role for millions of people across every industry. In this conversation from Davos, we discuss why coding AI t…

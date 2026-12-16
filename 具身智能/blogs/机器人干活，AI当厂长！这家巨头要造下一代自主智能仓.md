@@ -1,5 +1,5 @@
 ---
-title: "机器人干活，AI当厂长！这家巨头要造下一代自主智能仓"
+title: "极智嘉（2590.HK）24/7 自主智能仓战略：Gravity 4D 世界模型与 Warehouse Brain 调度栈核查"
 type: blog_digest
 sector: "具身智能"
 source: "Geek+ Official Newsroom (2590.HK)"
@@ -9,6 +9,7 @@ material_version: "digest-material-ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc48
 origin_url: "https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation"
 trigger_source: "量子位"
 trigger_url: ""
+trigger_title: "机器人干活，AI当厂长！这家巨头要造下一代自主智能仓"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
@@ -20,62 +21,60 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ---
 
 <a id="digest-ea430487281ae8b1"></a>
-# 机器人干活，AI当厂长！这家巨头要造下一代自主智能仓
+# 极智嘉（2590.HK）24/7 自主智能仓战略：Gravity 4D 世界模型与 Warehouse Brain 调度栈核查
 
 2026-11-03 · Geek+ Official Newsroom (2590.HK) · 有来源缺口
 
 [本地原件归档](../../../raw/ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc4879486d91b806de87e56) · 固定材料版本 `digest-material-ea430487281ae8b136bc7d8cfdab5c5fc8448ec49fc4879486d91b806de87e56@1` · [一手原站](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Geek+ 24/7 Warehouse Autonomy Plan 是什么（核心定义）==：极智嘉（Geek+，HKEX: 2590.HK）于 2026-11-06 发布的下一代全天候自主智能仓战略路线图，通过将 End-to-End Robotics（含 AMR 车队与搭载 Geek+ Brain / Gravity 4D 具身世界模型的 Robot Arm Picking Station、Gino 1 人形机器人）与 Geek+ Warehouse Brain（由 Robot Management System 即 RMS、Warehouse Execution System 即 WES、Intelligent Operations Platform 即 IOP 组成的多智能体软件中枢）结合，解决仓储自动化在长尾 SKU 拣选与夜间异常恢复阶段仍依赖人工介入的断点问题。
-- 背景与归属：全部事实均来自 Geek+ 官方新闻室与博客共 6 篇一手发布，核心发言人为 Geek+ 创始人兼 CEO Yong Zheng（郑勇）、EMEA 战略增长副总裁 Marie Peterson、北欧销售总监 Simon Houghton（媒体联络 Bernice Zhang、Andrés Espuelas）；研究路线横跨 2025-12-09 机械臂拣选站发布、2026-03 德国 Stuttgart Trade Fair Centre LogiMAT 2026 展会、2026-05-19 RBR50 Innovation Award 获奖（与 ABB、Amazon、Boston Dynamics、Nvidia 同列该届榜单，并为其第 5 次入选）、2026-05-22 下一代 Intelligent Operations Platform（IOP）发布、2026-07-17 中国上海 World Artificial Intelligence Conference（WAIC 2026）Gravity 发布及 2026-11-06 24/7 Warehouse Autonomy Plan。
-- 实证与边界：在商业客户试点方面，[RBR50 Innovation Award 公告](https://www.geekplus.com/resources/news/geekwins-2026-rbr50-innovation-award-for-robot-arm-picking-station)披露 Schneider Electric 上海物流中心依托 All-in-One 统一软件架构部署 Robot Arm Picking Station 后，拣选效率达到人工基线（150–300 pieces/hour，波动）的 2x，准确率 ≥99.99%（测试阶段 100%），48 小时内上线，支持零样本（Zero-shot）跨 SKU 拣选且数据全量本地留存（On-premise）；在公开基准方面，[WAIC 2026 Gravity 发布稿](https://www.geekplus.com/resources/news/geek-debuts-gravity-and-its-one-core-dual-engine-strategy-at-waic-2026-accelerating-the-next-era-of-embodied-ai)披露在 LIBERO-Plus 零样本测试中引入 4D 表征将主版本成功率由 73.73% 提升至 78.62%（最优变体达 79.25%）。实证边界方面，官方未披露施耐德上海仓试点的 SKU 总数、异形或软包破损拦截率、连续无故障运行天数与夜间人工清障频率；LIBERO-Plus 评测脚本与权重未开源验证，Gravity 4D 模型参数量与具体端侧推理毫秒数亦未公布；商业口径上，2026-03 LogiMAT 披露覆盖 Europe、Americas 与 Asia Pacific 累计部署超 66,000 台机器人、服务 950+ 客户（含 80+ Forbes Global 500 企业，客户复购率超 80%），2026-05 IOP 与 2026-11 自主仓计划将客户口径更新为 1,000+ 全球行业领先企业（注：WAIC 2026 文末通用公司简介仍沿用 850+ 旧口径），2026-11 公告未更新累计机器人部署台数，且未披露 IOP 订阅定价、ARPU 与软件毛利率（缺少 2590.HK 定期财报数据交叉核验）。
+- 观点：极智嘉（Geek+，2590.HK）将叙事从单点 AMR 硬件交付升级为“Gravity 4D 具身执行 + Warehouse Brain 软件中枢”双引擎耦合，借施耐德上海仓等棕色地带 48 小时嵌入方案抢占熄灯仓入口，但软件订阅占比与高混合 SKU 无故障时长尚未披露。
+- 定义：本篇交叉梳理 Geek+ 2025 年底至 2026 年 11 月发布的六篇官方通稿，拆解 24/7 Warehouse Autonomy Plan、Robot Arm Picking Station、Gravity 4D 模型与云原生 IOP 平台的架构及实证边界。
+- 背景与归属：素材综合极智嘉官网新闻室与博客（含创始人兼 CEO Yong Zheng 郑勇、EMEA 副总裁 Marie Peterson 及北欧总监 Simon Houghton 发言），涵盖 LogiMAT 2026、RBR50 Innovation Award 与 WAIC 2026 发布，经本工作台交叉核查。
 
-> 口径与利益披露：本文全部技术参数、商业客户名单与基准测试数据均源自 Geek+（HKEX: 2590.HK）官方发布的新闻稿与产品博客，属于企业市场沟通与路线图宣发口径；其中 RBR50 奖项由 The Robot Report 颁发，但试点对比表与 LIBERO-Plus 自测数据均由 Geek+ 单方披露，存在选样偏倚与商业推广激励。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · 机器人干活，AI当厂长！这家巨头要造下一代自主智能仓](assets/auto_pdf_ea430487_p1.webp)
+![原论文 p.3 · 强化智能闭环：让AI从发现问题走向自主决策、动态调整，推动整座仓库越干](assets/auto_pdf_ea430487_p3.webp)
+![原论文 p.4 · 其自研的Gravity统一具身智能框架与Gravity 4D具身世界模型，瞄准的正是机器人在](assets/auto_pdf_ea430487_p4.webp)
+![原论文 p.5 · 此外，基于多模态感知、长程任务推理、4D物理建模与动作规划等能力，机器人如今](assets/auto_pdf_ea430487_p5.webp)
+![原论文 p.6 · 极智嘉系统平台部副总裁谭文哲在媒体采访中，也谈到了这个长期困扰行业的问题](assets/auto_pdf_ea430487_p6.webp)
+![原论文 p.7 · 而真正让这套系统变得更聪明的，是极智嘉在此基础上构建的全仓智能，通过AI](assets/auto_pdf_ea430487_p7.webp)
+![原论文 p.8 · 在效率上，调度层面的调整甚至可以在几分钟内进行，涉及整体运营策略时，则会结](assets/auto_pdf_ea430487_p8.webp)
+![原论文 p.9 · 把资深仓管人员积累多年的隐性经验，逐步变成仓库里「常驻」的智能。](assets/auto_pdf_ea430487_p9.webp)
+<!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 全天候自主仓路线与施耐德上海仓实测
 
-#### 1. 整体战略：双引擎驱动与三阶段全天候自主路线
+- 三大支柱与三步走策略：2026 年 11 月 6 日发布的 24/7 Warehouse Autonomy Plan 将熄灯仓拆为 End-to-End Robotics（AMR 车队、Robot Arm Picking Station 与 Gino 1 人形机器人）、Geek+ Warehouse Brain（RMS、WES、IOP）与本地化服务网络三支柱。
+- 三大支柱与三步走补充：沿 Complete the Flow、Strengthen the Intelligence Loop 与 Scale Autonomy 推进，依托超 40 国、1,700+ 项目与日均数千万订单向订阅制延伸。
+- 无人拣选站与施耐德上海仓画像：2025 年 12 月发布的 Robot Arm Picking Station（获 2026 RBR50 创新奖）搭载 Geek+ Brain，支持数万 SKU 零样本抓取、Double Pick 双抓检测、48 小时上线及全量 On-premise 本地推理。
+- 无人拣选站与施耐延伸：在施耐德电气 22,000 平方米上海旗舰智能分拨中心（服务超千家工业客户），拣选效率达人工基线（150–300 pieces/hour）的 2 倍，准确率不低于 99.99%（测试期 100%）。
+- 欧洲与区域客户落地：2026 年 3 月 LogiMAT 2026 披露极智嘉累计部署超 66,000 台机器人、服务 950+ 客户（含 80+ 全球 500 强、复购率超 80%，5 月后客户口径更新为 1,000+）。
+- 欧洲与区域客户落补充：并在北欧与德国联合 STL 落地 Textile Logistics（PopPick 料箱托盘同区拣选）及 Med24 Phase 2（PopPick Lite 使医药履约产能翻倍），同步演示 RoboShuttle V4.0 + RS Air 与 SkyCube。
 
-- ==24/7 Warehouse Autonomy Plan 三大支柱与三步走==：据 [24/7 Warehouse Autonomy Plan](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation)（2026-11-06），Geek+ 将全天候熄灯运营拆解为“End-to-End Robotics（物理执行层）+ Geek+ Warehouse Brain（仓储决策中枢）+ 全球本地化服务网络”三项基础，并设定三项推进重点：
-  1. Complete the Flow：将 Physical AI 持续落地至拣选（Picking）、操作（Manipulation）与异常恢复，打通料箱（Tote-to-Person）、托盘（Pallet-to-Person）与货架（Shelf-to-Person）全流程断点；
-  2. Strengthen the Intelligence Loop：在 Warehouse Brain 上加深“感知—分析—决策—执行—反馈—学习”回路，推动 Operational Intelligence 从故障检测与优化建议演进至自主调度与故障恢复；
-  3. Scale Autonomy：依托超 40 个国家、1,700+ 项目的部署积累（涵盖 Walmart、Adidas、Siemens、BMW 等品牌，覆盖电商、鞋服、生鲜、3PL、FMCG 与汽车行业，日处理数千万订单），推进研发、供应链与制造的本地化复制，同时通过基于 IOP 的 AI 订阅式运营服务在上线后持续优化客户系统表现。
+## Gravity 4D 世界动作模型与 GINO ECO 生态
 
-#### 2. 物理执行与具身大脑：Geek+ Brain、Gravity 4D 与 GINO ECO
+- 双脑混合架构与 4D 蒸馏：2026 年 7 月 WAIC 2026 发布的 Gravity 采用 Mixture-of-Transformers 双脑设计，以 AR Transformer 任认知参谋拆解长程指令、Diffusion Transformer 任前线执行器生成连续动作。
+- 双脑混合架构与 延伸：借 Gravity 4D-VAE 蒸馏未来 RGB、Pointmaps 与 Scene flow 至世界动作模型（WAM），训练期融合视觉触觉力觉、推理期自动剪枝加速。
+- LIBERO-Plus 基准与消融结果：零样本测试中引入 4D 表征将主版本成功率由 73.73% 提至 78.62%（最优变体 79.25%），增益集中于视角变化、传感器噪声与光照扰动场景；消融证实 Pointmap-only 表现突出，而单纯叠加深度预测反而掉点。
+- 数据飞轮与 GINO ECO 开放生态：公司依托单仓超 5,000 台 Multi-Robot Orchestration 经验与双轨安全边界隔离模型迭代与产线稳定，推出 GINO ECO 向 AI 公司与高校开放硬件平台，并推进仓储通用人形机器人 Gino 1。
 
-- ==Robot Arm Picking Station 产线化落地==：2025-12-09 首次发布（[Robot Arm Picking Station 发布稿](https://www.geekplus.com/resources/news/geekplus-unveils-new-robot-arm-picking-station-ushering-in-an-era-of-fully-unmanned-warehouses)），并在 2026-03 [LogiMAT 2026](https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026) 完成 EMEA 首秀（依托 Integrated Robotics Platform 架构）。该工位以 Geekplus Brain（即 Geek+ Brain）驱动，具备三项工程特性：
-  - Plug-and-Play Agility（零样本通用抓取）：预训练于大规模真实仓储数据，支持对数万种 SKU（含不规则及软包装商品）免重训直接抓取，兼容单件拣选与波次拣选；
-  - Ultra Efficiency（轻量化毫秒级推理与复核）：配备 Double Pick 双抓检测与扫码模块，支持 48 小时快速部署与 24/7 连续运行；
-  - Data Security by Design（本地化数据安全）：全部模型推理与业务数据均在现场（On-premise）完成，不上传云端。Yong Zheng 同时指出，机械臂打包（Packing）技术正在研发中。
-- 本工作台核查（施耐德电气上海仓场景画像）：据施耐德电气 EcoStruxure 上海旗舰智能分拨中心公开案例披露及 [Geek+ 2026 RBR50 获奖公告](https://www.geekplus.com/resources/news/geekwins-2026-rbr50-innovation-award-for-robot-arm-picking-station)，施耐德电气上海物流中心为施耐德在华自营旗舰智能分拨枢纽（面积 22,000 平方米，接入 EcoStruxure 工业自动化与能源管理系统，服务全国超 1,000 家工业客户，属于工业电气制造企业的自建分拨中心，有别于通用电商第三方物流 3PL）。仓内 SKU 高度混杂且涵盖多规格工业元器件与异形包装，传统刚性夹具极难覆盖长尾拆零拣选，构成极智嘉 Robot Arm Picking Station 以 48 小时棕色地带嵌入切入并获 2026 RBR50 创新奖的典型高价值工况。
-- ==Gravity“One Core, Dual Engine”架构与 4D 世界模型==：2026-07-17 在中国（China）上海 WAIC 2026 发布的 [Gravity 具身智能框架与 Gravity 4D 模型](https://www.geekplus.com/resources/news/geek-debuts-gravity-and-its-one-core-dual-engine-strategy-at-waic-2026-accelerating-the-next-era-of-embodied-ai) 采用 Mixture-of-Transformers（MoT）双脑（Dual-Brain）设计：
-  - Cognitive Brain（AR Transformer，“参谋部 / Staff Headquarters”）：解析人类指令、理解场景语义并将长程（Long-horizon）任务拆解为可执行子步骤；
-  - Action Brain（Diffusion Transformer，“前线指挥官 / Frontline Commander”，Gravity 4D 核心）：在动作输出前进行物理推演，生成连续安全动作序列；
-  - 4D 隐空间监督与“训练做加法、执行做减法”：通过 Gravity 4D-VAE 提取 4D 隐表征作为教师监督，把 4D 先验蒸馏进 WAM（World Action Model），同时学习未来 RGB 外观、Pointmaps（物体空间位置）与 Scene flow（物体 3D 运动流），无需显式点云监督或独立 3D 管线。训练期融合视觉、触觉与力反馈信号（Deep Cognition），推理期自动剪枝冗余推理分支以极低延迟输出动作（Fast Action）；未来规划纳入质量、摩擦、形变与接触力表征及强化学习自演化。
-  - 基准测试与消融结论：在 LIBERO-Plus 零样本基准上，引入 4D 表征使主版本成功率从 73.73% 升至 78.62%，最优变体达 79.25%，增益主要出现在视角变化（Camera viewpoint shifts）、传感器噪声（Sensor noise）与光照变化（Lighting variations）三类“外观改变但物理规律不变”的场景；消融实验显示 Pointmap-only 变体表现突出，而单纯叠加深度预测反而导致性能下降。
-- ==数据飞轮与 GINO ECO 生态==：Geek+ 将仓储 Bin-Picking 定义为具备 High-Frequency（全球仓库每日数亿次真实拣选、覆盖数百万 SKU）、Real-World（真实材质/重量/形变）、Clear Feedback（明确成败与节拍奖励信号）、Transferability（迁移至制造、零售补货、医药履约）及 Commercial Closed-Loop 五大特征的 Physical AI 训练场，依托 Application-Specific Model Optimization、Cross-Domain Generalization 与单仓超 5,000 台机器人的 Multi-Robot Orchestration（多机器人协同调度）经验，并以双轨安全边界（Dual-Track Safety Boundaries）隔离模型迭代与产线稳定性。同时推出开放生态 GINO ECO（Ecosystem Engine），向 AI 模型公司与高校开放高性价比具身硬件平台，协同行业龙头与硬件伙伴推动商业落地，并同步推进仓储通用人形机器人 Gino 1（覆盖拣选、打包、搬箱、质检）。
+## Warehouse Brain 软件中枢与云原生 IOP
 
-#### 3. 仓储智能中枢：Warehouse Brain（RMS / WES / IOP）与硬件协同
+- 双智能调度与合规底座：Warehouse Brain 整合 RMS、WES 与多租户云原生 IOP，兼顾 Orchestration Intelligence（动态路径与车队管控）及 Operational Intelligence（AI-powered 运维诊断），支持公有云、私有云与本地一键开仓，适配不足 100 台至超 1,000 台集群，通过 MLPS 2.0、ISO 27001 与 SOC 2 审计。
+- 四大运维模块与标杆案例：IOP 提供 Operations Analytics（BI/DW 与 KPI 剖析）、Device Analytics、24/7 Monitoring and Alerting 及无代码 Customizable Data Dashboards，已落地欧洲餐饮供应链 Nisbets 及跨境快时尚客户，后续计划深度集成 AI Agent 以拓展订阅式运维营收。
 
-- ==Orchestration Intelligence 与 Operational Intelligence 双智能==：据 [24/7 Warehouse Autonomy Plan](https://www.geekplus.com/resources/news/geek-unveils-24/7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation) 与 [IOP 平台发布博客](https://www.geekplus.com/resources/robotics-blogs/geek-launches-next-generation-intelligent-operation-platform-iop)（2026-05-22），Geek+ 整合软件套件包含 RMS（Robot Management System）、WES（Warehouse Execution System）与 IOP（Intelligent Operation Platform / Intelligent Operations Platform）：
-  - Orchestration Intelligence：基于 RMS、WES 与多机器人调度算法，统筹任务分配、路径规划、车队交通管制、资源分配与跨设备流程协同，并引入 AI-driven 动态重分配以响应订单优先级与产能波动；
-  - Operational Intelligence（以云原生 IOP 为载体）：采用多租户（Multi-tenant）架构与 AI-powered 数据智能，支持公有云、私有云及本地（On-premises）“一键开仓”部署，覆盖从不足 100 台机器人的精益仓到超过 1,000 台机器人的超大型履约中心，满足 MLPS 2.0、ISO 27001 与 SOC 2 合规审计（含传输与存储加密、多因素认证 MFA、细粒度权限控制）；
-  - IOP 四大功能模块：Operations Analytics（基于 BI/DW 即 Business Intelligence and Data Warehouse 与 KPI 体系分析货架/料箱/托盘/混合仓效率与瓶颈）、Device Analytics（实时监测故障、告警、运行时长、里程、任务执行与充电状态）、Monitoring and Alerting（24/7 全天候监控与自动预警）、Customizable Data Dashboards（无代码拖拽配置，通过 APIs 对接内部数据库与外部服务）。标杆客户包括欧洲餐饮供应链企业 Nisbets、APAC 电商、跨境服装与欧洲快时尚零售商；后续规划将 AI Agent 深度集成至 IOP，并通过 AI-enabled 订阅式服务支持自主诊断、优化与故障恢复，加速向 Autonomous Operations 演进。
-- ==既有客户集群与区域落地==：除 Schneider Electric 上海仓外，LogiMAT 2026 披露 Geek+ 与 STL 在北欧（Nordics）及德国（Germany）市场的扩展合作，包括 Textile Logistics（PopPick 工位实现同一占地面积内料箱与托盘同步拣选）与 Med24 Phase 2（医药履约，引入接驳输送线的 PopPick Lite 工位使既有产能翻倍），并现场演示了 RoboShuttle V4.0 + RS Air、SkyCube 等软硬协同方案（Geek+ 曾于 2025 年上市 2590.HK 并获 IFOY Award for Integrated Customer Solution）。
-
-### 横向对比
-
-| 核心系统 / 模块 | 定位与核心架构 | 关键实测 / 工程参数 | 数据与商业化边界 |
+| 模块系统 | 架构定位 | 关键实测与规格 | 披露与商业边界 |
 | :--- | :--- | :--- | :--- |
-| Robot Arm Picking Station（Geek+ Brain） | 集成于现有 AMR 系统的端到端无人拣选工作站 | 效率为人工（150–300 pieces/hour）的 2x；准确率 ≥99.99%（测试 100%）；48 小时上线；On-premise 本地推理 | 仅披露 Schneider Electric 上海仓试点，未公布 SKU 总数、破损率与夜间人工清障频次 |
-| Gravity / Gravity 4D | MoT 双脑架构（AR Transformer 认知 + Diffusion Transformer 动作）；4D-VAE 蒸馏 RGB / Pointmaps / Scene flow 至 WAM | LIBERO-Plus 零样本成功率 73.73% → 78.62%（最优 79.25%）；支持单仓 >5,000 台车队协同与 GINO ECO 生态 | 仅见官方自测公告，脚本与权重未开源；质量/摩擦/形变表征及 Gino 1 量产商业参数未披露 |
-| Geek+ Warehouse Brain（RMS / WES / IOP） | Orchestration（调度）+ Operational（AI Agent 运维）双智能；云原生多租户 IOP | 适配 <100 至 >1,000 台规模；支持公有云/私有云/本地部署；符合 MLPS 2.0、ISO 27001、SOC 2；1,000+ 企业采用 | 定位向 AI 订阅式运营服务延伸，但未披露订阅定价、续费率与软件收入/毛利占比 |
+| Picking Station | Geek+ Brain 端到端无人拣选站 | 效率 2x 人工、准确率 >=99.99%、48 小时上线、On-premise | 未披露施耐德仓 SKU 总数、软包破损率与清障频次 |
+| Gravity 4D | MoT 双脑 + 4D-VAE 蒸馏 WAM | LIBERO-Plus 73.73% 升至 78.62%（最优 79.25%） | 自测未开源权重与脚本，未公布参数量与端侧毫秒时延 |
+| Warehouse Brain | RMS / WES / 多租户云原生 IOP | 适配 <100 至 >1,000 台、1,000+ 企业采用、三项安全合规 | 未披露 IOP 订阅定价、ARPU 与软件独立毛利率 |
 
-### 观点
+## 交叉核查与口径边界
 
-- ==观点==：本工作台推断，Geek+ 将 2026 年的技术叙事从“单点 AMR 硬件交付”升级为“Gravity 4D 物理执行 + Warehouse Brain（RMS/WES/IOP）全局调度”的双智能耦合，其真实商业壁垒在于先发累积的 1,700+ 现场工作流、超 80% 客户复购率与本地化交付网络，使 24/7 自主仓能够沿现有棕色地带的局部工位改造（如 48 小时嵌入 Schneider Electric 现有产线）渐进渗透，而无需客户推翻重来；但全天候熄灯运营能否真正兑现为 SaaS 化的 IOP 经常性收入与跨行业泛化能力，仍取决于未来披露的三项硬指标：高混合 SKU 下的长期无人运行故障间隔（MTBF）与人工介入率、IOP 软件订阅在总营收中的独立占比与毛利率，以及 Gravity 4D 针对非标软包与复杂物理接触的开源/第三方实测复现。
+- 信源属性与统计口径偏差：本工作台核查确认，全部参数均出自极智嘉第一方新闻稿与博客，缺少 2590.HK 定期财报软件收入分部印证；各通稿间客户数存在 850+、950+ 与 1,000+ 版本并存，且 11 月公告未更新总出货台数。
+- 商业变现检验门槛：本工作台推断，1,700+ 现场工作流与超 80% 复购率使棕色地带渐进改造具强可行性，但熄灯仓能否兑现 SaaS 估值，仍待高混合 SKU 长期无故障时长（MTBF）及软件订阅占比的独立披露。
 
 ---
 

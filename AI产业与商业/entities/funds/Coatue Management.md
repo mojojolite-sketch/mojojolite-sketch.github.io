@@ -14,18 +14,18 @@
 
 ## 1. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《Coatue：用 AI 做投资，把一个对冲基金写成一个函数》（1 条）
+### 🖍️ 摘录与批注：《Coatue AI 负责人 Frank Long：百亿美元对冲基金的投研操作…》（1 条）
 
-关联文章：[《Coatue：用 AI 做投资，把一个对冲基金写成一个函数》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)
+关联文章：[《Coatue AI 负责人 Frank Long：百亿美元对冲基金的投研操作系统与四色执行器架构》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)
 
 - coatue真是前沿啊…
 
-> 导读要点：Coatue 对冲基金函数化架构是什么（核心定义）：Coatue Management 提出的一套多执行器投研工程流水线，将对冲基金抽象为函数 fund(c\_external, c\_internal) -\> (selection, size, timing)，把外部市场信息流与机构内部逾十年的交易决策档案压缩为可审计、可按 North Star 指标逐节点爬坡优化的子函数图，以解决长上下文单体大模型直接做组合决策时不可控与信号失真的问题；当前公开演讲未披露实盘业绩归因与底层模…
+> 导读要点：观点：Coatue 将千亿级对冲基金投研抽象为 fund(c\_external, c\_internal) -\> (selection, size, timing) 函数，反对盲目“全链路 LLM 化”，主张用确定性代码、传统机器学习、大模型与人类四类执行器分层路由，并围绕北极星指标对生产图谱持续爬坡优化。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Coatue：用 AI 做投资，把一个对冲基金写成一个函数](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)
+### [Coatue AI 负责人 Frank Long：百亿美元对冲基金的投研操作系统与四色执行器架构](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)
 
 2026-11-09 · 来源：Coatue Management · AI Engineer NYC 2026 · 状态：有来源缺口
 
@@ -45,7 +45,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：这场 14 分钟大会公开演讲未披露 Coatue 内部实盘 PnL 归因、夏普比提升、具体 API Schema、实际选用的模型与 harness 供应商配比，以及私密另类数据源清单。 [线索](https://www.youtube.com/watch?v=AYFcmnQrZCg)（关联：[《Coatue：用 AI 做投资，把一个对冲基金写成一个函数》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)）
-- `unavailable`：经多次公开检索，LinkedIn、X 与 AI Engineer 讲者目录均未公开索引 Frank Long 个人官方社交账号 URL（仅核实其 2025 年加入 Coatue 任 Head of AI & Partner，此前任 Goldman Sachs Global Institute VP 及 Google Product Manager），故未在实体入口中凭空构造个人社交链接。 [线索](https://www.coatue.com/)（关联：[《Coatue：用 AI 做投资，把一个对冲基金写成一个函数》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)）
+- `not_disclosed`：这场 14 分钟大会公开演讲未披露 Coatue 内部实盘 PnL 归因、夏普比提升、具体 API Schema、实际选用的模型与 harness 供应商配比，以及私密另类数据源清单。 [线索](https://www.youtube.com/watch?v=AYFcmnQrZCg)（关联：[《Coatue AI 负责人 Frank Long：百亿美元对冲基金的投研操作系统与四色执行器架构》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)）
+- `unavailable`：经多次公开检索，LinkedIn、X 与 AI Engineer 讲者目录均未公开索引 Frank Long 个人官方社交账号 URL（仅核实其 2025 年加入 Coatue 任 Head of AI & Partner，此前任 Goldman Sachs Global Institute VP 及 Google Product Manager），故未在实体入口中凭空构造个人社交链接。 [线索](https://www.coatue.com/)（关联：[《Coatue AI 负责人 Frank Long：百亿美元对冲基金的投研操作系统与四色执行器架构》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)）
 
-- [《Coatue：用 AI 做投资，把一个对冲基金写成一个函数》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)：已穿透至 AI Engineer NYC 2026 原演讲 https://www.youtube.com/watch?v=AYFcmnQrZCg（2026-11-05，14 分 04 秒），并核实讲者 Frank Long（Coatue Management Head of AI & Partner，2025 年加入，此前任 Goldman Sachs Global Institute VP 与 Google Product Manager）及 Philippe Laffont 创立的 Coatue 一二级科技投研平台背景；微信公众号「大声思考ThinkingAloud」全文中译稿退居 trigger\_source 触发线索，正文重排为状态压缩函数架构先行并补齐本体关系边。
+- [《Coatue AI 负责人 Frank Long：百亿美元对冲基金的投研操作系统与四色执行器架构》](../../blogs/Coatue%EF%BC%9A%E7%94%A8%20AI%20%E5%81%9A%E6%8A%95%E8%B5%84%EF%BC%8C%E6%8A%8A%E4%B8%80%E4%B8%AA%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%86%99%E6%88%90%E4%B8%80%E4%B8%AA%E5%87%BD%E6%95%B0.md)：已穿透至 AI Engineer NYC 2026 原演讲 https://www.youtube.com/watch?v=AYFcmnQrZCg（2026-11-05，14 分 04 秒），并核实讲者 Frank Long（Coatue Management Head of AI & Partner，2025 年加入，此前任 Goldman Sachs Global Institute VP 与 Google Product Manager）及 Philippe Laffont 创立的 Coatue 一二级科技投研平台背景；微信公众号「大声思考ThinkingAloud」全文中译稿退居 trigger\_source 触发线索，正文重排为状态压缩函数架构先行并补齐本体关系边。

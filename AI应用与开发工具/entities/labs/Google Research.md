@@ -47,7 +47,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [203页！谷歌、UIUC最新综述：面向超级Agent的主动式AI](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)
+### [谷歌与 UIUC 203 页主动式 AI 综述：拆解 6A 运行时闭环、四道仲裁门控与长程自主落地的实证鸿沟](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)
 
 2026-11-03 · 来源：Google Research & UIUC (23位作者) · 状态：有来源缺口
 
@@ -86,10 +86,10 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：该 203 页综述已完整获取正文与参考文献，但针对 Google 内部及各大商业实验室闭源主动式 Agent 产品在真实线上环境中的主动触发误报率、人工否定率与后台唤醒推理成本明细，原论文与公开文献未披露统一生产遥测账本。 [线索](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)（关联：[《203页！谷歌、UIUC最新综述：面向超级Agent的主动式AI》](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)）
-- `unverified_claim`：实体关系入库跳过 (Google Research --produces--\> Proactive AI for Superintelligent Agents)：谓词 'produces' 不允许 to 实体类型 'concept'（仅允许 \['product'\]）（关联：[《203页！谷歌、UIUC最新综述：面向超级Agent的主动式AI》](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)）
+- `not_disclosed`：该 203 页综述已完整获取正文与参考文献，但针对 Google 内部及各大商业实验室闭源主动式 Agent 产品在真实线上环境中的主动触发误报率、人工否定率与后台唤醒推理成本明细，原论文与公开文献未披露统一生产遥测账本。 [线索](https://research.google/pubs/proactive-ai-for-superintelligent-agents/)（关联：[《谷歌与 UIUC 203 页主动式 AI 综述：拆解 6A 运行时闭环、四道仲裁门控与长程自主落地的实证鸿沟》](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)）
+- `pending_verification`：实体关系入库跳过 (Google Research --produces--\> Proactive AI for Superintelligent Agents)：谓词 'produces' 不允许 to 实体类型 'concept'（仅允许 \['product'\]）（关联：[《谷歌与 UIUC 203 页主动式 AI 综述：拆解 6A 运行时闭环、四道仲裁门控与长程自主落地的实证鸿沟》](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)）
 - `not_disclosed`：arXiv:2610.14224 仅在 Figure 6 给出 JobBench 与 WorkBuddy-Bench 的总 Token-得分帕累托对比曲线，未公开单任务平均 Token 耗用量、编辑器与执行器分阶段费用拆账及绝对美元成本；且执行器默认允许外网访问并关闭 Codex 沙盒，作者披露官方验证时 Codex 曾自行下载 JobBench 公开 RUBRICS.json。 [线索](https://arxiv.org/abs/2610.14224)（关联：[《Harness²: Recursive Agent Harnessing for an Open World》](../../blogs/Harness%C2%B2_%20Recursive%20Agent%20Harnessing%20for%20an%20Open%20World.md)）
 - `not_disclosed`：公开仓库未提供按日 Star 增长历史序列，外部对「一个月内 25K+ Star」的传播表述缺少逐日快照佐证；截至 2026-12-11 GitHub API 实时查询显示仓库创建于 2026-10-06T21:48:11Z、最近推送于 2026-11-02T02:17:27Z，累计 27,985 Stars 与 2,793 Forks。 [线索](https://github.com/google-research/harness2)（关联：[《Harness²: Recursive Agent Harnessing for an Open World》](../../blogs/Harness%C2%B2_%20Recursive%20Agent%20Harnessing%20for%20an%20Open%20World.md)）
 
-- [《203页！谷歌、UIUC最新综述：面向超级Agent的主动式AI》](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)：已完成一手 203 页论文 PDF（e90ef681，957,888 字符，正文 1–114 页 + 参考文献 115–203 页）深度检索与拆解，将微信二次编译降级为 trigger\_source；核验授权剩余决策空间定义、7 条历史学术脉络、6A 闭环与四级 Arbitration 闸门、Table 16 跨 13 行业成熟度阶梯及学术基准 vs 企业自报双口径差异，并补全机构与核心作者本体关系边。
+- [《谷歌与 UIUC 203 页主动式 AI 综述：拆解 6A 运行时闭环、四道仲裁门控与长程自主落地的实证鸿沟》](../../blogs/203%E9%A1%B5%EF%BC%81%E8%B0%B7%E6%AD%8C%E3%80%81UIUC%E6%9C%80%E6%96%B0%E7%BB%BC%E8%BF%B0%EF%BC%9A%E9%9D%A2%E5%90%91%E8%B6%85%E7%BA%A7Agent%E7%9A%84%E4%B8%BB%E5%8A%A8%E5%BC%8FAI.md)：已完成一手 203 页论文 PDF（e90ef681，957,888 字符，正文 1–114 页 + 参考文献 115–203 页）深度检索与拆解，将微信二次编译降级为 trigger\_source；核验授权剩余决策空间定义、7 条历史学术脉络、6A 闭环与四级 Arbitration 闸门、Table 16 跨 13 行业成熟度阶梯及学术基准 vs 企业自报双口径差异，并补全机构与核心作者本体关系边。
 - [《Harness²: Recursive Agent Harnessing for an Open World》](../../blogs/Harness%C2%B2_%20Recursive%20Agent%20Harnessing%20for%20an%20Open%20World.md)：已穿透并核验全部三项一手信源（GitHub 仓库 google-research/harness2、arXiv:2610.14224 论文全文及项目主页 harness2.github.io），核对 GitHub API 实时仓库元数据（created\_at=2026-10-06T21:48:11Z，pushed\_at=2026-11-02T02:17:27Z，27,985 Stars，2,793 Forks，Apache 2.0 协议）及论文 Tables 1–7、Appendices B–F 完整消融与失败案例。

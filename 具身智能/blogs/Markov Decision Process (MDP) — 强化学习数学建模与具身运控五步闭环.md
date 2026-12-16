@@ -51,7 +51,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 - 动作空间 A 与系统边界：Sutton & Barto 界定智能体与环境的边界为智能体可任意改变的范围，因此电机执行器模型、PD 控制器、连杆动力学与奖励计算均划归环境一侧，策略仅输出关节目标位置或力矩。
 - 转移动力学 P(s' | s, a) 与仿真内核：高维连续空间下解析模型难以精确获得，工程上由 MuJoCo（Multi-Joint dynamics with Contact）或 NVIDIA IsaacGym 等刚体接触仿真器隐式采样转移。
 - 奖励函数 R(s, a, s') 与累积回报：标量奖励编码控制目标；引入只转移到自身且奖励恒为 0 的吸收状态，可将有限步 episodic 与无限步 continuing 统一为折扣回报 G_t = sum_{k=0}^{inf} gamma^k R_{t+k+1}（gamma 在 [0, 1] 区间）。
-- 值函数与 Bellman 递归：状态值函数 V^pi(s) = E_pi[G_t | S_t=s] 与动作值函数 Q^pi(s, a) = E_pi[G_t | S_t=s, A_t=a] 满足唯一解递归方程 V^pi(s) = sum_a pi(a | s) sum_{s'} P(s' | s, a)(R(s, a, s') + gamma V^pi(s'))；最优策略 pi* 共享同一最优值函数 V*(s) = max_a sum_{s'} P(s' | s, a)(R(s, a, s') + gamma V*(s'))。
+- 值函数与 Bellman 递归：状态值函数 V^pi(s) = E_pi[G_t | S_t=s] 与动作值函数 Q^pi(s, a) = E_pi[G_t | S_t=s, A_t=a] 满足唯一解递归方程 V^pi(s) = sum_a pi(a | s) sum_{s'} P(s' | s, a)(R(s, a, s') + gamma V^pi(s'))；
+- 续前：最优策略 pi* 共享同一最优值函数 V*(s) = max_a sum_{s'} P(s' | s, a)(R(s, a, s') + gamma V*(s'))。
 
 ## 策略求解路径与超参数耦合
 
@@ -71,7 +72,8 @@ ETH RSL 与 NVIDIA（arXiv:2109.11978）在单张 NVIDIA RTX A6000 GPU 与 i9-11
 - 训练吞吐与显存边界：并行规模在 4000 个机器人以内呈近似线性加速，平坦地形训练耗时低于 4 分钟，复杂地形低于 20 分钟（相较此前 12 至 120 小时方案提升多个数量级）。4096 机器人无图形渲染占用约 6 Gb 显存（开启渲染约 9 Gb，平坦地形对应 5 Gb 与 7 Gb）。
 - 极短步长窗口下界：批大小 B = n_robots * n_steps 固定时，并行数过高会压缩单机步数 n_steps；因 GAE 依赖多步时序奖励，单次更新步数低于 25 步（对应 0.5 s 仿真时间，论文测试配置为 24 步）会损害收敛，而过少机器人则导致采样样本高度相关、偏离独立同分布假设。2048 至 4096 机器人配合约 100k 至 200k 批大小处于收敛与耗时最优区间。
 - 超时截断自举（Time-out Bootstrapping）：20 s 最大回合时长横跨多次 24 步批次采集；真摔倒终止不需自举，而 20 s 超时截断必须用 Critic 预测值自举未来折扣回报，该处理可降低 Critic 损失并使平坦与崎岖地形总回报提升约 10% 至 20%。
-- 游戏化自动课程与跨域泛化：在 8 m x 8 m 拼接网格上生成平地、斜坡（0 deg 升至 25 deg）、随机粗糙（0.1 m 起伏）、离散障碍（+/- 0.2 m）与楼梯（宽 0.3 m、高 5 cm 升至 20 cm）。ANYmal C 仿真爬梯成功率接近 100%，并在 ANYmal B、加装机械臂增重约 20% 的 ANYmal C、重量减为四分之一的 Unitree A1 及双足机器人 Cassie 上验证泛化；真机部署时因激光雷达高程图存在建图误差，将最大线速度指令从仿真 0.75 m/s 下调至 0.6 m/s。
+- 游戏化自动课程与跨域泛化：在 8 m x 8 m 拼接网格上生成平地、斜坡（0 deg 升至 25 deg）、随机粗糙（0.1 m 起伏）、离散障碍（+/- 0.2 m）与楼梯（宽 0.3 m、高 5 cm 升至 20 cm）。
+- 续前：ANYmal C 仿真爬梯成功率接近 100%，并在 ANYmal B、加装机械臂增重约 20% 的 ANYmal C、重量减为四分之一的 Unitree A1 及双足机器人 Cassie 上验证泛化；真机部署时因激光雷达高程图存在建图误差，将最大线速度指令从仿真 0.75 m/s 下调至 0.6 m/s。
 
 ## 交叉核查与口径边界
 

@@ -29,9 +29,16 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "cpo_optica
 
 ## 观点
 
-- ==观点==：单级1024 ASIC CPO Scale-up Pod较32 ASIC配置提升约10倍性能，落地难点集中在机架布线与热管理。
-- ==定义==：Co-Packaged Optics（CPO）将8个光引擎合封入多芯片封装，配合ELSFP外置激光器支撑跨机架光互连。
+- 观点：单级1024 ASIC CPO Scale-up Pod较32 ASIC配置提升约10倍性能，落地难点集中在机架布线与热管理。
+- 定义：Co-Packaged Optics（CPO）将8个光引擎合封入多芯片封装，配合ELSFP外置激光器支撑跨机架光互连。
 - 背景与归属：OCP Global Summit 2026技术发布；利益披露：Wiwynn、Ayar Labs与GUC联合展示生态方案。
+
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC](assets/auto_pdf_c7c238b9_p1.webp)
+![原论文 p.2 · Scale-up Pod](assets/auto_pdf_c7c238b9_p2.webp)
+![原论文 p.3 · 托盘层：光学、供电、散热与控制的集成](assets/auto_pdf_c7c238b9_p3.webp)
+![原论文 p.4 · 把光引擎放在高发热芯片旁边，最直接的质疑是热串扰是否会损坏光路。仿真显示热串扰对光引](assets/auto_pdf_c7c238b9_p4.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 四层系统架构：从集群拓扑到多芯片封装
 
@@ -40,7 +47,7 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "cpo_optica
 ### Level 1：集群拓扑与光口收敛
 
 - 核心指标围绕每集群每秒token输出（tokens/sec/cluster），1024 ASIC的Scale-up Pod相比最小评估配置（32 ASIC）可带来约10倍系统性能提升。
-- 拓扑采用单级Scale-up结构（ASIC-交换机-ASIC）。核心工程约束在于：Scale-up交换机必须在与计算节点完全一致的光I/O规格内提供1024个双向信号，使计算侧与交换侧共用同一光I/O标准，避免接口规格分裂。
+- 拓扑采用单级Scale-up结构（ASIC-交换机-ASIC）。关键工程约束在于：Scale-up交换机必须在与计算节点完全一致的光I/O规格内提供1024个双向信号，使计算侧与交换侧共用同一光I/O标准，避免接口规格分裂。
 
 ### Level 2：机架与光纤路由拓扑
 

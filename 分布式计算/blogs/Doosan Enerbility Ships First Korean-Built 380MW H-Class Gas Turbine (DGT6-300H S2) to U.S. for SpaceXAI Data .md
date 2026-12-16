@@ -26,18 +26,28 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 [本地原件归档](../../../raw/68e1852201f71c12a692eae9b92ee6177a141533c3d769c065b73291a67ee527) · 固定材料版本 `digest-material-68e1852201f71c12a692eae9b92ee6177a141533c3d769c065b73291a67ee527@1` · [一手原站](https://www.doosanenerbility.com/en/about/news/21000829)
 
-- ==结论==：韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同；在欧美重型燃机三巨头（GE Vernova、Siemens Energy、Mitsubishi Power）北美排产排至 2029–2031 年的供应真空期，xAI 宁愿承担 DGT6-300H S2“签约时全球 0 小时商业运行记录”的首台套（FOAK）转子风险连砸 12 台（4.56 GW），本质是用韩国自有万吨锻压机换取 提前 3 年通电 与 不足欧美一半的裸机单价（~\$303–\$347/kW），而同步落地的 90MW 中型燃机与 NuScale SMR 则分别卡位 2028 年分布式微网与 2030 年代零碳基荷。
-- 一手信源：[Doosan Enerbility Official Release: Ships First Korean-Built 380MW Gas Turbine to U.S. (2026-10-06)](https://www.doosanenerbility.com/en/about/news/21000829) · [NuScale Power & Doosan Enerbility Commercial URCS/URPV Manufacturing Agreement (2026-10-29)](https://www.nuscalepower.com/)
-- 关联主体档案：[Doosan Enerbility](../entities/companies/Doosan%20Enerbility.md) · [SpaceX](../entities/companies/SpaceX.md) · [FTAI Aviation](../entities/companies/FTAI%20Aviation.md) · [Caterpillar](../entities/companies/Caterpillar.md)
+## 观点
+- 观点：Doosan Enerbility 是 2026–2030 年北美重型燃机“三巨头产能锁死”的最大结构性赢家，xAI 对 380MW DGT6-300H S2 的 12 台豪赌（4.56 GW）标志着非欧美二线重型装备商首次凭*“自有锻铸产能 + 3 年交期提前量 + 半价裸机成本”*攻破美国超大规模发电核心腹地；
+- 续前：长期看，Doosan 以 380MW 切入大型基荷、以 90MW 卡位 2028 年单栋机房微网、再以 NuScale URPV 握住 2030 年代 SMR 核岛锻造咽喉，构建了极少数具备“跨代能源周期对冲”能力的基础设施底座。但购买其首台套简单循环机组的算力业主，必须在 2028–2030 年直面高燃料热耗与昂贵联合循环改建的二次资本开支拷问。
+- 定义：研究对象为《Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center & Signs NuScale SMR URPV Contract》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
+- 背景与归属：一手来源为 Doosan Enerbility 官方公告 & NuScale SMR；口径、样本与利益相关方披露见正文核查。
+
+- 主要结论：韩国 Doosan Enerbility 于 2026-10-06 从昌原（Changwon）工厂向美国发运首台韩国自主研发的 380MW H-Class Gas Turbine（DGT6-300H S2） 服务 SpaceXAI Data Center，随后于 10-29 与 NuScale Power 签署商用 SMR URPV（URCS）首套设备制造合同；
+- 续前：在欧美重型燃机三巨头（GE Vernova、Siemens Energy、Mitsubishi Power）北美排产排至 2029–2031 年的供应真空期，xAI 宁愿承担 DGT6-300H S2“签约时全球 0 小时商业运行记录”的首台套（FOAK）转子风险连砸 12 台（4.56 GW），本质是用韩国自有万吨锻压机换取 提前 3 年通电 与 不足欧美一半的裸机单价（~\$303–\$347/kW）。
+- 续前：而同步落地的 90MW 中型燃机与 NuScale SMR 则分别卡位 2028 年分布式微网与 2030 年代零碳基荷。
+- 一手信源：[Doosan Enerbility Official Release: Ships First Korean-Built 380MW Gas Turbine to U.S. (2026-10-06)](https://www.doosanenerbility.com/en/about/news/21000829) ·。
+- 续前：[NuScale Power & Doosan Enerbility Commercial URCS/URPV Manufacturing Agreement (2026-10-29)](https://www.nuscalepower.com/)
+- 关联主体档案：[Doosan Enerbility](../entities/companies/Doosan%20Enerbility.md) · [SpaceX](../entities/companies/SpaceX.md) · [FTAI Aviation](../entities/companies/FTAI%20Aviation.md) ·。
+- 续前：[Caterpillar](../entities/companies/Caterpillar.md)
 
 ---
 
-### 一、场景与利益标注及 2026 年 10 月三大里程碑拆解
+### 1. 场景与利益标注（Editorial Attribution & Incentives）
+- 信源属性与商业动机：本材料主源自韩国主机厂 Doosan Enerbility 官方新闻通稿及与美方合作方 NuScale Power 联合披露。
+- 续前：作为全球第 5 家掌握独立大型 H 级燃机技术的后来者，Doosan 具有极强的“借顶级北美 AI 标杆客户（SpaceX / SpaceXAI）背书以撬动美国公用事业与超大规模云厂后续订单”的公关诉求——官方通稿强调“韩国首台自主研发超大型 Korean-Built 380MW 燃机出口美国”。
+- 续前：但并未主动高亮 DGT6-300H S2 与已运行机型 S1 之间的代际差异以及 SpaceXAI 在简单循环工况下的燃料消耗代价。
 
-#### 1. 场景与利益标注（Editorial Attribution & Incentives）
-- 信源属性与商业动机：本材料主源自韩国主机厂 Doosan Enerbility 官方新闻通稿及与美方合作方 NuScale Power 联合披露。作为全球第 5 家掌握独立大型 H 级燃机技术的后来者，Doosan 具有极强的“借顶级北美 AI 标杆客户（SpaceX / SpaceXAI）背书以撬动美国公用事业与超大规模云厂后续订单”的公关诉求——官方通稿强调“韩国首台自主研发超大型 Korean-Built 380MW 燃机出口美国”，但并未主动高亮 DGT6-300H S2 与已运行机型 S1 之间的代际差异以及 SpaceXAI 在简单循环工况下的燃料消耗代价。
-
-#### 2. 燃机双产品线 + SMR 核电制造三大落子核查
+### 2. 燃机双产品线 + SMR 核电制造三大落子核查
 
 | 业务线与型号 | 关键里程碑与官方披露参数 | 一手技术/商业交叉复核（本工作台核查） | 核查结论 |
 | :--- | :--- | :--- | :--- |
@@ -47,21 +57,17 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ---
 
-### 二、交期套利与「简单循环 vs 联合循环」改建成本的物理账本
-
-#### 1. 为什么是 Doosan：与欧美三巨头（GE Vernova / Siemens / Mitsubishi）的交期剪刀差
+### 1. 为什么是 Doosan：与欧美三巨头（GE Vernova / Siemens / Mitsubishi）的交期剪刀差
 - 欧美三巨头产能锁死现状：受 AI 数据中心与电网调峰双重订单冲击，Siemens Energy（SGT6-9000HL）产能已排满至 2028 年并快速填满 2029–2030 年槽位；GE Vernova（7HA.03）新单预约已伸至 2031 年；三大主机厂（含 Mitsubishi Power M501JAC）普遍要求业主预留 4–8 年设备规划周期。
-- Doosan 的垂直一体化套利：Doosan 昌原工厂内部拥有万吨级自由锻压机、特种转子热处理炉与高温超合金精密铸造线，无需像欧美同行那样等待外部铸锻件供应链排期，从而让 xAI 在 2026-10-06 即完成首台 380MW 机组出厂发运，较三巨头硬生生抢出约 3 年交期窗口；按 SpaceX S-1 披露的 7 台 S2 合同（\$805M–\$925M）测算，燃机+发电机裸机单台约 \$115M–\$132M（\$303–\$347/kW），尚不足欧美三巨头当前溢价报价的一半。
+- Doosan 的垂直一体化套利：Doosan 昌原工厂内部拥有万吨级自由锻压机、特种转子热处理炉与高温超合金精密铸造线，无需像欧美同行那样等待外部铸锻件供应链排期，从而让 xAI 在 2026-10-06 即完成首台 380MW 机组出厂发运，较三巨头硬生生抢出约 3 年交期窗口；
+- 续前：按 SpaceX S-1 披露的 7 台 S2 合同（\$805M–\$925M）测算，燃机+发电机裸机单台约 \$115M–\$132M（\$303–\$347/kW），尚不足欧美三巨头当前溢价报价的一半。
 
-#### 2. 先上车后补票的物理代价：简单循环（~40–43%）vs 联合循环（>60–63%）改建账本
+### 2. 先上车后补票的物理代价：简单循环（~40–43%）vs 联合循环（>60–63%）改建账本
 - 本工作台测算：xAI 首期将 380MW 重型燃机以简单循环（Simple Cycle）落地，核心诉求是省去余热锅炉（HRSG）、蒸汽轮机（STG）、大型冷却塔及复杂水处理/并网审批，先实现极速通电。但这一选择的长期经济性代价极高：
   1. 燃料效率折损：即便 DGT6-300H S2 简单循环净效率做到同级顶尖的 40%–43%+（热耗率 ~7,930–8,530 Btu/kWh），相比两拖一联合循环 >60%–63%（热耗率 ~5,415–5,685 Btu/kWh）仍多消耗约 30%–32% 的天然气；按 1 GW 集群 90% 利用率、\$3.5/MMBtu 气价测算，简单循环每年仅多烧掉的燃料成本即高达 \$6,900 万–\$8,500 万/年；
   2. 后期改建（Repowering）的 CapEx 与停机阵痛：将简单循环升级为联合循环需加装多压 HRSG、凝汽式汽轮机（如 Doosan DST 系列）、大型闭式水冷/空冷岛及配套 SCR 脱硝系统——历史棕地改建成本约为 \$1,000–\$1,600/kW（在 2026 年北美紧缺 EPC 市场甚至突破 \$1,600–\$2,000/kW），不仅额外增加 40%–50% 的废热回收出力，还会带来数月级的机组接口停机改造与州水资源/空气排放二期重审。
 
 ---
-
-### 三、观点
-- ==观点==：Doosan Enerbility 是 2026–2030 年北美重型燃机“三巨头产能锁死”的最大结构性赢家，xAI 对 380MW DGT6-300H S2 的 12 台豪赌（4.56 GW）标志着非欧美二线重型装备商首次凭*“自有锻铸产能 + 3 年交期提前量 + 半价裸机成本”*攻破美国超大规模发电核心腹地；长期看，Doosan 以 380MW 切入大型基荷、以 90MW 卡位 2028 年单栋机房微网、再以 NuScale URPV 握住 2030 年代 SMR 核岛锻造咽喉，构建了极少数具备“跨代能源周期对冲”能力的基础设施底座。但购买其首台套简单循环机组的算力业主，必须在 2028–2030 年直面高燃料热耗与昂贵联合循环改建的二次资本开支拷问。
 
 ---
 

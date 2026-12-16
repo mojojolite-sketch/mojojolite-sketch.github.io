@@ -1,5 +1,5 @@
 ---
-title: "源策未来发布Anchor 1：面向全身操作的精准、稳定人形机器人控制"
+title: "源策未来发布 Anchor 1：以 5 部位稀疏参考与误差解耦重构人形全身控制，全局与真机口径差异核查"
 type: blog_digest
 sector: "具身智能"
 source: "Archon Robotics (源策未来 · arXiv:2611.00193)"
@@ -9,6 +9,7 @@ material_version: "digest-material-cb3892fbac439534f34bdd119befb2c85b71ee7a10800
 origin_url: "https://www.archon.tech/research/anchor1"
 trigger_source: "SourceMind"
 trigger_url: ""
+trigger_title: "源策未来发布Anchor 1：面向全身操作的精准、稳定人形机器人控制"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
@@ -20,15 +21,17 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 ---
 
 <a id="digest-cb3892fbac439534"></a>
-# 源策未来发布Anchor 1：面向全身操作的精准、稳定人形机器人控制
+# 源策未来发布 Anchor 1：以 5 部位稀疏参考与误差解耦重构人形全身控制，全局与真机口径差异核查
 
 2026-11-03 · Archon Robotics (源策未来 · arXiv:2611.00193) · 有来源缺口
 
 [本地原件归档](../../../raw/cb3892fbac439534f34bdd119befb2c85b71ee7a1080076591373e7cf1ace27f) · 固定材料版本 `digest-material-cb3892fbac439534f34bdd119befb2c85b71ee7a1080076591373e7cf1ace27f@1` · [一手原站](https://www.archon.tech/research/anchor1)
 
-- ==Anchor 1 是什么（定义）==：源策未来（[Archon Robotics](../entities/companies/Archon%20Robotics.md)）研发的人形机器人全身控制底座模型，采用“T-pose 尺度校准 5 部位稀疏人体参考 + 离线精选机器人轨迹分布 + 解码器显式误差解耦”架构，绕过传统 GMR/UMR 在线关节空间重定向模块。该设计使编码器仅基于稀疏参考生成纯粹意图 token，将实时手腕与脚踝跟踪误差直接注入解码器，从而解决低矮取物、半跪及移动搬运时的姿态奇异与漂移失稳问题。
-- 背景与归属：发布方为 [Archon Robotics](../entities/companies/Archon%20Robotics.md)（核心班底由李弘扬、陈立、李天羽、乔宇等领衔），一手信源为第一方[官网研究页](https://www.archon.tech/research/anchor1)及同期发表的 32 页技术论文 [arXiv:2611.00193](https://arxiv.org/abs/2611.00193)；团队尚未开源模型权重与部署代码，亦未披露公司融资估值。
-- Empirical 结果与实证边界：在 Unitree G1 实机上，Anchor 1 将前瞻需求压缩至 0.06 秒并免除在线重定向，72 段全身操作测试的手腕全局误差降至 75.69 mm（对比 MimicLite 105.74 mm 与 SONIC-G1 234.37 mm），踢纸箱遥操数采效率从 SONIC 的 9 条/小时（成功率 37.50%）提升至 43 条/小时（98.03%）。实证边界在于上层自主 VLA 执行取拖鞋任务成功率仅 0.45，所有硬件实验均局限于单一本体（Unitree G1）且缺乏接触力建模，尚未开源的权重亦限制第三方复现验证。
+## 观点
+
+- 观点：源策未来（Archon Robotics）推出的 Anchor 1 绕过传统在线关节重定向，改以 5 部位稀疏人体参考叠加解码器显式误差解耦，显著压低 Unitree G1 真机漂移并提升遥操数采效率，但上层自主复杂取物成功率仍偏低且权重尚未开源。
+- 定义：本篇核查源策未来第一方官网研究页与 32 页技术论文 arXiv:2611.00193，拆解 Anchor 1 的稀疏指令接口、动作词元解耦机制及仿真与真机评测之间的口径落差。
+- 背景与归属：Archon Robotics 由具备 UniAD 与华为 ADS 4.0 背景的李弘扬、陈立、李天羽与乔宇等领衔（含 VLA 集成成员 Modi Shi），论文于 2026 年 11 月初发布，经本工作台交叉核查。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1. Anchor 1– Precise, responsive, and stable whole-body manipulation. (A) Prec…](assets/auto_pdf_cb3892fb_fig1.webp)
@@ -42,44 +45,35 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 ![原论文 p.15 · Figure 9. Autonomous execution of downstream whole-body manipulation tasks. The robo…](assets/auto_pdf_cb3892fb_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-#### 一、业务切口与机制
+## 绕过在线重定向的 5 部位稀疏控制与误差解耦
 
-1. 团队定位与 WBI 全身智能技术栈
-   [Archon Robotics](../entities/companies/Archon%20Robotics.md)（源策未来）由李弘扬（Hongyang Li）、陈立（Li Chen，论文第一联络人）、李天羽（Tianyu Li）及乔宇（Yu Qiao）等领衔（[arXiv:2611.00193](https://arxiv.org/abs/2611.00193) 另列 VLA 集成团队成员含 [Modi Shi](../entities/people/Modi%20Shi.md)），核心班底具备端到端自动驾驶 UniAD 与华为 ADS 4.0 研发经历。其 Whole-Body Intelligence（WBI）主张用大规模人类全身动作预训练交互先验，再经真机后训练落地，而 Anchor 1 承担底层执行控制器职责——同时支撑前端四类人体设备（光学动捕 Chingmu/Nokov、Xsens 惯性动捕、PN-LINK 与 PICO VR，实测覆盖身高 165–188 cm、体重 50–80 kg 的四名操作员）高良率数采，以及上层 VLA 策略的动作 token 自主控制。
-2. 绕过在线关节空间重定向（GMR / UMR）的 5 部位稀疏接口
-   传统人形跟踪管线在部署时需调用 GMR（基于逆运动学）或 UMR（基于点云匹配）等在线重定向模块解算全身关节角参考 R，一旦求解异常或姿态奇异就会引发关节突变与控制跌倒。Anchor 1 仅保留骨盆、双手腕、双脚踝五个与支撑和操作强相关的刚体位姿作为稀疏指令 H′_5（以 50 Hz / 20 ms 步长输入未来 0、20、40、60 ms 四帧，仅需 0.06 秒前瞻），通过 T-pose 几何标定对齐人机骨架比例，其余全身自由度由 PPO 训练的策略自主协调。为约束多余自由度不出现奇葩构型，训练期把 H′_5 与经过自动筛选及人工复核的离线重定向机器人参考 R 配对，用 406,222 条（116.8M 帧，1,081.37 小时，含 142,342 条镜像序列）混合语料（In-House Track 自采占 77.28% / 835.67 h，Public Track 开源占 22.72% / 245.70 h，含 AMASS、BONES-SEED、CIRCLE、OMOMO、LAFAN）引导全身动力学协调。
-3. 沿袭并改造 SONIC 动作 token：编码与误差反馈显式解耦
-   在 [NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) [SONIC](%E4%B8%93%E8%AE%BF%E7%BD%97%E6%AD%A3%E5%AE%9C%EF%BC%9A%E5%85%B3%E4%BA%8ESONIC%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BF%E8%B0%88.md) 有限标量量化（FSQ）动作 token 的基础上，Anchor 1 发现若将实时执行误差直接喂给运动编码器（即消融版 Anchor 1*），同一参考指令会因当前机器人位姿偏差而生成漂移后的离散 token，彻底破坏上层策略对 token 空间的插值与预测。Anchor 1 的解法是把编码器 E 与解码器 D 隔离：编码器仅吃稀疏参考 H′_5 生成纯粹意图 token z_t，由正向运动学实时算出的手腕（Wrist）与脚踝（Ankle）跟踪误差 e_t 绕过编码器直接注入控制解码器 D(z_t, o_t, e_t)；并新增轨迹重建头（Recon.）从 z_t 反推近期目标位姿，使上层 VLA 既可用 5 部位稀疏参考接口，也可直接下发动作 token 而仍保留物理反馈修正能力。
+- 5 部位稀疏参考替代在线逆解：传统 GMR 与 UMR 在线关节空间重定向在低矮取物或半跪时极易触发姿态奇异与跌倒；Anchor 1 仅提取骨盆、双手腕与双脚踝 5 个刚体位姿作为稀疏指令，经 T-pose 尺度校准对齐不同身高操作员（实测覆盖 165–188 厘米），仅需 0.06 秒前瞻（50 赫兹下 4 帧）即可由 PPO 策略自主协调全身自由度。
+- 逾千小时精选混合数据引导：为避免多余自由度出现异常构型，训练期将稀疏指令与离线筛选的机器人轨迹配对，总语料达 406,222 条（1,081.37 小时，含 142,342 条镜像序列），其中自采占 77.28%（835.67 小时）、开源数据集（AMASS、OMOMO、LAFAN 等）占 22.72%（245.70 小时）。
+- 编码器与误差反馈显式解耦：沿袭并改造 NVIDIA GEAR Lab SONIC 的有限标量量化（FSQ）动作词元，研究发现将实时执行误差喂入编码器会导致同一指令漂移为不同词元（消融版 Anchor 1* 在自主词元接口直接归零）；Anchor 1 让编码器仅接收稀疏参考生成纯粹意图词元，将正向运动学算出的腕踝误差旁路直连解码器，并增设轨迹重建头供上层 VLA 灵活调用。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+## 实机精度、数采效率与同业路线横向对比
 
-场景与利益披露：官网研究页（含 In-House Track、Public Track、Reachability 三赛道基准与 Autonomous Execution、Data Collection Efficiency 表格）与 arXiv:2611.00193 均由 Archon Robotics 第一方发布，目前尚未公开模型权重、部署代码与挑战赛评测环境，亦未披露公司融资估值。本工作台调取论文全文对官网图文未载的硬件本体（Unitree G1）、数据构成、控制消融表（Table 2）及限制条款（Section 3.2）进行了完整还原与口径审计。
+![源策未来发布 Anchor 1：以 5 部位稀疏参考与误差解耦…：G1 实机手腕全局误差对比](assets/auto_cb3892fb_bar.svg)
 
-| 控制器与配置 | 测试环境与赛道口径 | 全局成功率 Global SR (↑) | 局部成功率 Local SR (↑) | 实机手腕全局误差 (mm ↓) | 前瞻时间 / 在线重定向 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Anchor 1G / Anchor 1 (本文) | MuJoCo In-House Track (15,342 段) + G1 实机 (72 段) | 88.7% (Global 模式) / 35.5% (re-locate) | 88.4% (Global) / 85.0% (re-locate) | 75.69 mm (Reachability 子集 44.58 mm) | 0.06 s / 无需 (H′_5) |
-| Anchor 1* (误差注入编码器) | MuJoCo In-House Track (15,342 段) | 62.7% | 86.0% | 未单列实机误差表 | 0.06 s / 无需 |
-| MimicLite v1.1 (ROA) | MuJoCo In-House + G1 实机 (72 段) | 11.3% | 26.3% | 105.74 mm (局部 25.63 mm 略优) | 0.08 s / 需要 (R) |
-| ScaleBFM-14 / ScaleBFM-5 | MuJoCo In-House + G1 实机 (72 段) | 22.8% (G) / 7.0% (L) | 54.9% (G) / 37.7% (L) | 218.62 mm / 209.15 mm | 0.10 s / 需要 (R) |
-| SONIC v1.1 (G1) / SONIC-SMPL | MuJoCo In-House + G1 实机 (72 段) | 10.0% | 32.5% | 234.37 mm (G1) / 314.00 mm (SMPL) | 0.90 s (G1) / 0.18 s (SMPL) |
+- 实机手腕跟踪误差大幅收敛：在 Unitree G1 72 段全身操作测试中，Anchor 1 将手腕全局误差压低至 75.69 毫米（可达性子集 44.58 毫米），显著优于 MimicLite v1.1（105.74 毫米）、ScaleBFM-14（218.62 毫米）及 SONIC-G1（234.37 毫米）。
+- 遥操数采良率与吞吐跃升：依托四类动捕与 VR 设备（Chingmu、Xsens、PN-LINK、PICO）开展实机数采，踢纸箱有效产出从 SONIC 的 9 条每小时（成功率 37.50%）跃升至 43 条每小时（98.03%），取拖鞋从 41 条（68.33%）提至 62 条每小时（97.37%）。
+- 自主 VLA 集成消融表现：接入上层策略后，Anchor 1 在动作词元接口下踢纸箱成功率达 0.90、取拖鞋为 0.45，大幅领先 SONIC v1.1 的 0.10 及未解耦版本 Anchor 1* 的 0.00，验证了解耦设计对高层策略规划的必要性。
+- 同业工程分岔定位：对比开源敏捷运动底座 SONIC（需 0.90 秒全关节或 0.18 秒 SMPL 前瞻、无显式接触建模）以及清华与香港中文大学仅在仿真验证手物接触的 41 自由度策略 Weave，Anchor 1 聚焦抑制全局漂移与提升真机数采良率，在低延迟全身位置跟踪上建立差异化优势。
 
-- ✅ 实机控制精度与 VLA 解耦消融核查（本工作台核查）：穿透对比论文 Table 2 与 Table 4，解耦机制在自主任务上起决定性作用。在踢纸箱与取拖鞋两项 VLA 自主测试中，未解耦的 Anchor 1* 在稀疏目标接口尚可跑出 0.85 与 0.45 成功率，但切换至 Motion Token 接口时两项任务全部崩溃归零（0.00 ± 0.00）；而采用重建反馈的 Anchor 1 在 Motion Token 接口下将踢纸箱提升至 0.90 ± 0.00（得分 0.81）、取拖鞋维持 0.45 ± 0.07（大幅超过 SONIC v1.1 的 0.10 ± 0.00）。遥操数采效率同样显著，踢纸箱从 SONIC v1.1 的 9 条/小时（37.50%）提升至 43 条/小时（98.03%），取拖鞋从 41 条/小时（68.33%）提升至 62 条/小时（97.37%）。
-- ⚠️ 口径裂隙与局部指标反超核查（本工作台核查）：官网渲染高亮的「88.7% 成功率」是仿真 Global 模式下接收全局根部真值的理想上限；而在真机不输入全局状态的 re-locate 模式下（Table 2），Anchor 1 的全局轨迹成功率跌至 35.5%，若叠加 Recon. 重建反馈更降至 24.3%（仅局部姿态成功率保持 85.0% / 72.4%）。此外，在 72 段 In-House 实机测试中，MimicLite 的局部手腕位置误差（25.63 mm）实际上略低于 Anchor 1（29.43 mm），且自主取拖鞋 0.45 的绝对成功率仍远低于工业落地门槛。
-- ⚠️ 论文自述硬边界与生态依赖（本工作台推断）：arXiv:2611.00193 第 3.2 节坦承三大限制——① 全部实验仅在单一硬件本体 Unitree G1 上完成，跨本体零样本迁移未测；② 5 部位稀疏运动学参考不含物体几何、接触力与抓握稳定性信号，低位取物一旦发生手部遮挡或材质滑移，动作跟踪准确也不保证抓稳；③ 重建分支本身会引入跟踪误差（Table 2 中 Global SR 由 88.7% 降至 76.0%），且附录 Fig. S2 显示 MuJoCo 与 Isaac Sim 存在明显跨引擎表现落差。
-
-#### 三、赛道横向对比与定位
-
-对照工作台已收录的 [NVIDIA GEAR Lab SONIC](%E4%B8%93%E8%AE%BF%E7%BD%97%E6%AD%A3%E5%AE%9C%EF%BC%9A%E5%85%B3%E4%BA%8ESONIC%E5%85%A8%E8%BA%AB%E6%8E%A7%E5%88%B6%E6%A1%86%E6%9E%B6%E7%9A%84%E8%AE%BF%E8%B0%88.md) 与清华/CUHK 联合提出的 [Weave](Weave_%20Learning%20Whole-Body%20Dexterous%20Loco-Manipulation%20from%20Human-Object%20Interactions%20%28arXiv_2609.16683%29.md)，人形全身控制正从「会跳舞后空翻」分岔为两条工程路径：
-
-| 项目 / 机构 | 输入接口与前瞻窗口 | 灵巧手与接触建模 | 仿真 vs 真机状态 | 核心长板与短板 |
+| 控制器配置 | MuJoCo 全局 SR | MuJoCo 局部 SR | G1 实机手腕全局误差 | 前瞻时间与在线重定向 |
 | :--- | :--- | :--- | :--- | :--- |
-| Anchor 1（Archon Robotics） | 5 部位稀疏参考或 FSQ 动作 token，0.06 s 前瞻，免在线重定向 | 仅追踪腕踝运动学，无接触力/手部多指建模 | 1,081.37 h 数据训成，已在 Unitree G1 实机测 72+51 段并接通 VLA | 长板在全局漂移收敛与遥操 98.03% 高良率；短板是自主复杂取物 0.45 且尚未开源 |
-| SONIC v1.1（NVIDIA GEAR Lab） | 机器人空间全关节 R (0.90 s) 或 SMPL 人体输入 (0.18 s) | 无显式物体接触建模 | 700 h 动捕训成，已在 Unitree G1 实机部署并开源 | 通用敏捷运动生态成熟；但在精密操作容限下误差大、需长前瞻窗口 |
-| Weave（清华 IIIS / CUHK） | HOI 接触感知全身+双手 41 DoF 统一策略 | 显式追踪 29 DoF 全身 + 12 主动 DoF Inspire 灵巧手与接触 | 仅仿真（D_train 92.5% / D_test 65.0%），依赖真值里程计 | 补齐手—物接触动力学，但尚未完成纯机载传感的真机迁移 |
+| Anchor 1（本文） | 88.7%（Global）/ 35.5%（重定位） | 88.4% / 85.0% | 75.69 mm | 0.06 s / 无需 |
+| MimicLite v1.1 | 11.3% | 26.3% | 105.74 mm（局部 25.63 mm） | 0.08 s / 需要 |
+| ScaleBFM-14 | 22.8% | 54.9% | 218.62 mm | 0.10 s / 需要 |
+| SONIC v1.1 (G1) | 10.0% | 32.5% | 234.37 mm | 0.90 s / 需要 |
 
-### 观点
+- 全身智能技术栈的分层定位：源策未来团队具备端到端自动驾驶 UniAD 与华为 ADS 4.0 工程背景，其 Whole-Body Intelligence（WBI）路线试图将大规模人类动作预训练沉淀为通用的底层执行器（System 0），既作为前端高频遥操的稳态底座以压低废片率，又通过离散动作词元向上对接视觉语言动作大模型。
+- 从运动学跟踪向接触操作演进的鸿沟：尽管稀疏五部位控制与误差直连解码器有效消除了传统在线逆解的奇异跌倒问题，但在低矮弯腰拾取柔性物体或推拉重物等真实场景中，纯位置跟踪仍无法替代关节力矩与指尖触觉反馈，这也是后续工程迭代必须攻克的难关。同时，在多款不同自由度与连杆比例的人形本体之间验证稀疏参考的跨机迁移能力，将决定 Anchor 1 能否从单一机型专用控制器成长为行业级通用全身下盘。
 
-- ==观点==：==Anchor 1 证明了把人形全身控制从「在线 IK 全关节重定向」切回「稀疏关键部位引导 + 误差反馈旁路直连解码器」能大幅抑制全身漂移与遥操废片率==，但它本质上仍是纯运动学位置跟踪器而非力控操作手，其长期价值取决于能否在 2026 年底按期开源权重并成为 VLA 生态的高精度通用下盘（System 0）。
+## 交叉核查与口径边界
+
+- 官网高亮数字的口径裂隙：本工作台核查论文 Table 2 发现，官网突出的 88.7% 成功率系仿真 Global 模式下接收全局根部真值的理想上限；而在真机不输入全局状态的重定位模式下，全局成功率回落至 35.5%，叠加重建反馈进一步降至 24.3%；且实机局部手腕误差 MimicLite（25.63 毫米）反而略优于 Anchor 1（29.43 毫米）。
+- 单一本体、无力控与闭源边界：本工作台推断，论文第 3.2 节自述三大局限——实验限于 Unitree G1 单一本体、缺乏物体几何与接触力建模（自主取拖鞋仅 0.45 远未达工业门槛）及跨引擎落差；其能否成为通用下盘取决于后续开源兑现度与灵巧接触补齐。
 
 ---
 

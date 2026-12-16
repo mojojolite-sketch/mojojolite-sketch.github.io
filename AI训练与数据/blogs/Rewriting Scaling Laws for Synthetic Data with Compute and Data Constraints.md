@@ -26,42 +26,39 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 
 [本地原件归档](../../../raw/8570d4959f933bccde1e1b73c6c430d08f2c77a517b74ff89bc31b66a6ad83fc) · 固定材料版本 `digest-material-8570d4959f933bccde1e1b73c6c430d08f2c77a517b74ff89bc31b66a6ad83fc@1` · [一手原站](https://arxiv.org/abs/2610.31867)
 
-### 一、场景与利益披露及一手信源定位
+## 观点
 
-![原论文 p.2 · Figure 1: (Left; compute-limited) Effective rewriting recipes are predictable via sca…](assets/auto_pdf_8570d495_fig1.png)
+- 观点：Stanford、Princeton 与 Jane Street 联合提出的成本感知 Rewriting Scaling Law 证明，在总算力预算计入生成成本后，合成改写数据既非免费午餐也非必然崩溃毒药，其最优占比随总算力增至 1e22 FLOPs 呈单调上移至 32%，但增益严格局限于既有单模态文本知识的重组。
+- 定义：Rewriting Scaling Law 是将合成数据生成推理 FLOPs 与目标模型训练 FLOPs 纳入同一总计算预算的预训练缩放律，联合建模参数量 N、总 token 数 D、改写占比 R 与自然种子遍历轮次（epochs）。
+- 背景与归属：论文为 `arXiv:2610.31867`（2026-10-22），共同一作 Nicholas Roberts与 Ahmed Ahmed（Stanford），合作者包括 Suhas Kotha、Percy Liang（Stanford）及 Jane Street 团队。
 
-- 论文全称：Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints（arXiv:2610.31867，2026-10-22 发布）。
-- 作者与机构核实：Nicholas Roberts（共同一作，Princeton University / UW-Madison，主要工作完成于 Jane Street 实习期间）、Ahmed Ahmed（共同一作，Stanford University）、Suhas Kotha（Stanford University）、Percy Liang（Stanford University）、Yu Wang、Alex Renda、Nitya Mani（Jane Street）。
-- 场景与利益披露：本研究由高校实验室（Stanford / Princeton）与量化机构（Jane Street）联合发表，无合成数据卖水商业产品绑定，但学术侧天然偏好将复杂工程过程抽象为连续可微缩放律，并以理论 FLOPs 替代真实集群硬件利用率与显存带宽墙；下文按工程实操口径独立复核。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.2 · Figure 1: (Left; compute-limited) Effective rewriting recipes are predictable via sca…](assets/auto_pdf_8570d495_fig1.webp)
+![原论文 p.6 · Figure 3: The surface fit to budgets through 3 × 1020 FLOPs forecasts the 1022 runs t…](assets/auto_pdf_8570d495_fig3.webp)
+![原论文 p.7 · Figure 4: The bR∗selected by the scaling law costs at most 1.14% in loss at held-out…](assets/auto_pdf_8570d495_fig4.webp)
+![原论文 p.8 · Figure 5: Final-checkpoint Paloma macro BPB against the epoch budget W for each targe…](assets/auto_pdf_8570d495_fig5.webp)
+![原论文 p.8 · Figure 6: Rewrites beat natural-only epoching on Math and Code at every budget, but o…](assets/auto_pdf_8570d495_fig6.webp)
+<!-- primary-visual-gallery:end -->
 
-### 二、机制：把「造数据算力」正式计入总预算
+## 成本闭环机制与四项定量边界
 
-过往预训练与数据受限缩放律（如 Chinchilla 与 Muennighoff 等人的重复 epoch 模型）通常把合成改写数据视为「零生成成本的免费语料」，忽略了调用强模型把网页原文改写为教材/结构化风格的推理算力账单。本文提出成本感知的 Rewriting Scaling Law，在同一总计算预算下联合建模四个变量预测交叉熵验证损失：
+- 总预算核算方程：摒弃以往 Chinchilla 及重复 epoch 模型将合成改写视作“零生成成本语料”的假设，明确按“总算力预算 = 目标模型训练 FLOPs + 合成改写生成 FLOPs”联合优化验证集交叉熵损失。
+- 算力受限下的最优配比：在自然语料充裕、调用强第三方改写器场景下，最优改写比例 R 从 3e18 FLOPs 时的不足 10% 单调升至 1e22 FLOPs 时的 32%；小算力阶段直接喂天然网页数据边际收益更高，大算力下生成成本被主训练摊薄。
+- 33 倍外推与域内反超：按该缩放律外推 33 倍算力训练 22B 模型，最终损失预测误差仅 1.1%，且仅耗用原改写器 1/10 训练算力即在多项网页域 Bits-Per-Byte（BPB）指标上反超改写器。
+- 数据受限与自改写边界：在固定自然种子集上使用同规模自训练改写器改写自身语料，在 3B 参数以内全规模击败纯自然数据基线，通过多视角表征重组延长了重复 epoch 收益平台期，但 30B–70B 以上是否存在低熵同质化损耗仍属待证区间。
+- Model Collapse 的分界：不同于 Shumailov 等人无自然锚点的纯递归自吞噬训练，将改写比例 R 锚定在 <10%–32% 且保留多轮自然数据支撑集时，分布尾部并未被抹平，未触发模型崩溃。
 
-  总算力预算 = 目标模型训练 FLOPs + 合成改写生成 FLOPs
-  预测自变量 = 模型参数量 N、总训练 token 数 D、改写 token 占比 R、有限自然种子数据的遍历轮次（epochs）
+## 硬件经济性与跨模态天花板
 
-==本文最关键的范式转折在于用总 FLOPs 闭环证明「合成数据不是越纯越好，也不是小规模就该用，而是随算力规模内生扩张的配比杠杆」==。
+- 跨模态物理硬上限：对照本工作台已入库的 LeCun & Balestriero 柏拉图表征定理（arXiv:2610.39302），在 Recap-DataComp-1B 中以纯文本改写 alt-text 替代 LLaVA 看图重标注时，文本 JEPA 跨模态对齐分从 0.107 跌至 0.060（91% 增益消失），证明纯文本改写无法凭空合成缺失的物理世界状态。
+- 名义 FLOPs 与真实机时偏差：预训练属计算密集（Compute-bound，MFU 约 40%–55%），而自回归逐 token 改写属访存带宽密集（Memory-bandwidth-bound）；长上下文 KV Cache 挤压并发，按美元机时核算的真实最优 R 往往低于纯 FLOPs 口径。
+- 预训练资本配置意义：在 1e22 FLOPs 级基座竞赛与静态人工标注见顶背景下，盲目采用 100% 合成或 0% 合成均会导致数千万美元量级的算力错配。
 
-### 三、定量边界与原位复核
+## 交叉核查与口径边界
 
-| 场景与命题 | 论文披露机制与指标 | 本工作台口径核查与复核结论 |
-| --- | --- | --- |
-| 算力受限（自然数据充裕，强第三方改写器） | 最优合成改写比例 R 从 3e18 FLOPs 下的 <10% 升至 1e22 FLOPs 下的 32% | ✅ 机制与量纲复核成立。小算力阶段用算力直接喂天然网页数据边际收益更高；当总算力放大 3,333 倍至 1e22 FLOPs 时，单位推理生成成本被大基座训练规模摊薄，高密度改写文本的样本效率反超天然噪声文本，因此最优 R 单调上移至约三分之一而非 100% 替代 |
-| 算力外推与「青出于蓝」 | 按缩放律外推 33 倍算力训练 22B 模型，最终损失预测误差仅 1.1%；仅耗用原改写器 1/10 训练算力即在多项网页域（BPB）反超改写器 | ⚠️ 域内成立，跨能力口径需防外推漂移。反超依据是网页域 Bits-Per-Byte（BPB）压缩损失；由于强改写器本身已把分散在长尾网页中的隐性知识蒸馏并格式化，22B 学生结合 68% 高质量自然文本与 32% 改写文本即可在语言建模 BPB 上超越单靠自身老配方训练的改写器，但这不自动等价于长程推理或全新事实知识反超 |
-| 数据受限（固定自然种子集，同规模自改写） | 用等规模自训练改写器改写自身预训练数据，在所有测试规模至 3B 参数均击败纯自然数据基线，且最优 R 同样随算力上升 | ⚠️ 3B 边界外仍属待证区间。同规模自改写相当于把有限语料从单视角改写为多视角表征重组，延长了重复 epoch 的收益平台期；但论文实测上限止步于 3B，跨过 30B–70B 后低熵同质化损耗是否抬头尚未实证 |
-| 与「模型崩溃 / Model Collapse」文献关系 | 区别于 Shumailov 等人无自然锚点的纯递归自吞噬训练，有界改写配比 R 锚定自然数据 epoch 不会触发性能坍塌 | ✅ 边界清晰。模型崩溃的前提是后代分布彻底脱离原自然支撑集且不断重采样自生输出；当合成改写严格作为天然语料的受控增强比例 R（<10%–32%）且保留多轮自然锚点时，分布尾部并未被抹平 |
-
-### 四、本工作台交叉对账：为什么「纯文本改写」也有物理天花板
-
-本工作台核查认为，必须把本文与【AI训练与数据】既有主线论文做双向物理边界拼图：
-
-1. 与 LeCun & Balestriero 柏拉图表征定理（arXiv:2610.39302）对账：本工作台已入库实证显示，在 Recap-DataComp-1B 中把 LLaVA 看图重标注换成「纯文本模型对 alt-text 的改写」时，文本 JEPA 的跨模态对齐得分从 0.107 断崖跌至 0.060（91% 增益消失）。这构成了 arXiv:2610.31867 的硬反面约束：==合成改写只能提纯和重组既有语料中已编码的句法/语义信息，无法凭空合成缺失的跨模态物理世界状态==。
-2. 与真实硬件经济性对账（本工作台推断）：按工程经验，训练阶段属计算密集（Compute-bound，算力利用率 MFU 可达 40%–55%），而自回归逐 token 生成改写数据属访存带宽密集（Memory-bandwidth-bound），若在相同 H100/B200 集群上把推理生成简单按 2ND 名义 FLOPs 计入总预算，其真实耗费的机时与美元账单往往高于按理论 FLOPs 折算的占比（例如大批量离线批处理虽可抬高吞吐，但长上下文 KV Cache 仍挤压并发），实际最优改写比例 R 在按美元成本优化时可能比纯 FLOPs 口径低 5–10 个百分点。
-3. 商业含金量定位：在静态人工题库标注见顶（Handshake / Trajectory 转向模拟环境与专家纠偏流）的背景下，==Stanford 与 Jane Street 给出的「算力预算→最优 R」方程组相当于预训练数据工程的资本配置公式==：在 1e22 FLOPs 级基座竞赛中，盲目 100% 合成或 0% 合成都会造成数千万美元级别的算力错配。
-
-### 观点
-- ==观点==：合成改写数据在预训练中既非免费午餐也非必然崩溃毒药，而是随算力规模升至 1e22 FLOPs 时最优占比接近 32% 的高杠杆算力资产，但其增益严格锁死在「已有单模态文本知识重组」边界内，无法替代真实物理/多模态新观测。
+- 本工作台核查 arXiv:2610.31867 原文：研究由高校与量化机构联合发表，无合成数据商业产品绑定，但以理论 FLOPs 替代真实集群硬件利用率与显存带宽墙。
+- 22B 模型反超口径限于网页域 BPB 压缩损失，不等同于长程推理或全新事实知识反超；自改写实测上限止步 3B。
+- 本工作台推断：在 H100/B200 真实美元预算约束下，实际最优改写比例 R 大概率比论文 FLOPs 口径再低 5–10 个百分点。
 
 ---
 

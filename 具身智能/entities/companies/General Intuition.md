@@ -47,7 +47,7 @@
 
 关联文章：[《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)
 
-> 追查结论摘要：《Where Physical AI Is Heading》是什么（核心定义）：由欧洲具身智能研究者 Alex Zheng 基于旧金山三周一线面对面访谈撰写的产业观察报告，系统拆解物理 AI 在数据合成（仿真与 FLORA 稠密奖励替代人工遥操作）、灵巧手硬件寿命瓶颈、算力规模定律（美系云寡头与中系开源权重分化）及商业化 RaaS 部署护城河四条主线的工程瓶颈与终局判断。
+> 追查结论摘要：观点：针对「账号是谁及为何贴近核心圈」的追问，该账号主理人正是上述 TU Delft 研究者 Alex Zheng，他之所以能直访旧金山头部圈层。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

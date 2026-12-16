@@ -16,7 +16,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [刚刚，Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md)
+### [Import AI #482 拆解：AscendGYM、SciResearch-Eval、Noeri、A2A-UAV 与「机器诠释学」](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md)
 
 2026-11-28 · 来源：Import AI #482 (Jack Clark · Anthropic Co-Founder) · 状态：已整理
 
@@ -36,4 +36,4 @@
 
 ### 📌 归属范围与核验边界
 
-- [《刚刚，Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md)：已穿透至 Anthropic 联合创始人 Jack Clark 官方站点 jack-clark.net 于 2026-11-23 发布的 Import AI 第 482 期完整一手全文；触发微信文章（AI寒武纪 / 心兰）仅编译了该期末尾 Tech Tales 短篇，导读补齐并核查了同期的 AscendGYM、SciResearch-Eval、Noeri 与 A2A-UAV 四项产业实证线索，并写入 Jack Clark 与 Anthropic 的创立关系边。
+- [《Import AI #482 拆解：AscendGYM、SciResearch-Eval、Noeri、A2A-UAV 与「机器诠释学」》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8CAnthropic%E8%81%94%E5%88%9B%E5%8F%91%E6%96%87%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%EF%BC%8C%E6%9C%AA%E6%9D%A5%E4%BA%BA%E7%B1%BB%E6%9C%80%E9%AB%98%E6%88%90%E6%98%AF%E3%80%8C%E6%9C%BA%E5%99%A8%E8%AF%A0%E9%87%8A%E5%AD%A6%E3%80%8D.md)：已穿透至 Anthropic 联合创始人 Jack Clark 官方站点 jack-clark.net 于 2026-11-23 发布的 Import AI 第 482 期完整一手全文；触发微信文章（AI寒武纪 / 心兰）仅编译了该期末尾 Tech Tales 短篇，导读补齐并核查了同期的 AscendGYM、SciResearch-Eval、Noeri 与 A2A-UAV 四项产业实证线索，并写入 Jack Clark 与 Anthropic 的创立关系边。

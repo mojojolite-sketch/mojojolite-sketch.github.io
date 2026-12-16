@@ -28,9 +28,10 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 [本地原件归档](../../../raw/bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088) · 固定材料版本 `digest-material-bde0c64655f5407495829fc48be764e3ada630afce7124b54c1000a7cad10088@1` · [一手原站](https://cognition.com/blog/multi-agents-working)
 
 ## 观点
-- 观点：单线程写入+多线程贡献智能是当前生产级多智能体落地的有效范式，去中心化并行写入集群仍易陷入隐式决策冲突与通信失灵。
-- 定义：以上下文工程控制写入权限，通过洁净上下文审查闭环、能力路由式智能顾问（Smart Friend）及分层委派协同推进复杂软件工程。
-- 背景与归属：Cognition 联合创始人 Walden Yan 于 2026-04-22 发布的工程复盘，利益披露：作者为 Devin 与 Windsurf 开发方，文中产品实测与模型选型包含自家商业产品路线视角。
+
+- 观点：Cognition 联合创始人 Walden Yan 的工程复盘证实，当前生产级多智能体落地的有效范式已收敛为“单线程写入 + 多线程贡献智能”（洁净上下文代码审查、能力路由式智能顾问与分层委派），而缺乏确定性验证器的去中心化并行写入集群仍易陷入隐式决策冲突、Context Rot 与 15 倍 Token 消耗陷阱。
+- 定义：本文拆解 Cognition 围绕 Devin 与 Windsurf 验证的三类生产级多智能体协同模式——Code-Review-Loop、Smart Friend 大小模型顾问及 Higher-Level Delegation 分层委派。
+- 背景与归属：出自 Walden Yan 2026-04-22 官方工程博客，结合 Anthropic Advisor Strategy、Anthropic Research、Cursor 与 Chroma 18 模型长上下文实证交叉核对；作者代表 Devin/Windsurf 商业产品立场。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Multi-Agents: What's Actually Working](assets/auto_web_bde0c646_fig1.webp)
@@ -38,44 +39,28 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ![原站图表 · Introducing SWE 1.6: Improving Model UX](assets/auto_web_bde0c646_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
-## 范式演进：从并行写入禁忌到单线程写入协同
-十个月前 Cognition 曾提出「Don't Build Multi-Agents」，指出并行智能体会在代码风格、边界处理与设计模式上各自做出隐式决策，导致系统碎片化；早期多数生产系统因此局限于网页检索或 Devin 调用 DeepWiki 等只读子智能体。
+## 从并行写入禁忌到单线程写入协同
 
-近半年随着模型原生智能体能力提升，Cognition 大型企业客户群的 Devin 用量在 6 个月内增长约 8 倍，形成双向驱动力：
-- 需求侧推力：智能体数量激增使规划、管理与代码审查成为新瓶颈，催生脚本化管理 Devin 与编码-审查迭代工作流。
-- 成本侧拉力：随 Mythos 级超大前沿模型临近，全链路调用前沿模型在成本与延迟上难以承受，倒逼分层协同架构。
+- 推翻无约束并行集群：十个月前 Cognition 曾提出“Don't Build Multi-Agents”，指出并行写入智能体在代码风格、边界处理与设计模式上各自做隐式决策，必然导致系统碎片化；早期生产落地因此局限于检索或 Devin 调用 DeepWiki 等只读子智能体。
+- 需求与成本双轮驱动：近半年随着原生智能体能力跃升，Cognition 大型企业客户 Devin 用量 6 个月暴涨约 8 倍，使规划、管理与代码审查成为新瓶颈；同时 Mythos 级前沿大模型临近，全链路调用前沿模型在成本与延迟上不可承受，倒逼分层协同。
+- 演示与商业工程的分界：外部虽有 200k LOC 浏览器与 100k LOC Rust 版 C 编译器等大规模并行演示，但均依赖编译器/测试集等单一强确定性验证器；真实商业软件工程需缩放人类工程品味与架构判断。
 
-外部虽出现 20 万行代码（200k LOC）浏览器、10 万行代码（100k LOC）C 编译器及上万次迭代优化训练脚本等演示，但这类任务具备单一可验证成功标准；真实商业软件工程需缩放人类工程品味与架构判断。
+## 三类生产级多智能体架构与量化实证
 
-## 三类生产级多智能体架构与辅助实证
-
-### 1. 洁净上下文代码审查闭环（Code-Review-Loop）
-Devin 与 Devin Review 原生对抗迭代：在 Devin 编写的 PR 上，Devin Review 平均每条 PR 检出 2 个缺陷，其中约 58% 属严重级别（逻辑错误、边界遗漏与安全漏洞）。
-- 隔离上下文机制：审查智能体不继承编码智能体的历史轨迹，仅基于 diff 从零逆向推导并按需回溯代码库。
-- 注意力衰减规避：长程编码累积的指令与试错日志会触发 Context Rot（注意力分散导致推理质量下滑），缩短审查端上下文可直接恢复推理敏锐度；沟通桥接提示词则负责让编码智能体结合用户原始需求过滤误报，防止死循环与越界修改。
-
-### 2. 智能顾问模式（Smart Friend）与大小模型协同边界
-为兼顾响应速度与推理深度，Cognition 在 Windsurf 中测试由高速主模型按需向前沿大模型求助的机制，并在底层模型与路由策略上得出明确边界：
-
-| 架构/模型组合 | 推理速度与配额（一手归档数据） | 协同机制与实测表现 | 失效边界与演进方向 |
-| --- | --- | --- | --- |
-| SWE-1.5 + Sonnet 4.5 | Cerebras 推理达 950 tok/s（较 Haiku 4.5 快 6 倍、较 Sonnet 4.5 快 13 倍），单步工具开销削减最高 2s | 搭配 Sonnet 4.5 规划可小幅补齐能力差，保持低成本与高吞吐 | 弱主模型难以判断自身能力边界与提问时机，整体质量上限仍受制于 SWE-1.5 |
-| SWE-1.6 + 前沿顾问 | Fireworks 免费版 200 tok/s（限时 3 个月），Cerebras 付费版 950 tok/s；SWE-Bench Pro 较 SWE-1.5 提升超 10%，达 Opus-4.5 水平 | 并行工具调用增多、终端循环减少，作为主模型使该模式开始产生正向收益 | 弱主模型向强顾问求助仍属训练层面未完全解决的校准问题 |
-| Claude + GPT 跨前沿协同 | 生产环境长期并行运行 | 从「弱者向强者升级求助」转为「按子任务专长路由」（调试、视觉推理、测试编写各取所长） | 依赖双向上下文协议，需防止顾问在缺文件信息时凭空编造假设 |
-
-本工作台核查：同步归档的 Anthropic「Advisor Strategy」测评显示，以 Sonnet 或 Haiku 为执行器、Opus 4.6 为顾问（单次请求上限 max_uses 设为 3，顾问仅输出 400–700 tokens 规划文本且不直接调用工具），在 SWE-bench Multilingual 上较单用 Sonnet 提升 2.7 个百分点，同时单任务平均成本下降 11.9%，印证了双向通信协议对大小模型协同的决定性作用。
-
-### 3. 分层委派（Higher-Level Delegation）与结构化收敛
-针对跨 10 条 PR、十余个微服务、周期达一周的大型功能或迁移，Devin 已上线「管理者 Devin + 子 Devin」架构，通过内部 MCP 协调进度。
-- 工程改造重点：抑制管理者在缺乏局部代码库细节时的过度微观指令、消除智能体对「父子默认共享状态」的错误假设，以及显式打通子智能体向管理者回传跨分支发现的通道。
-- 收敛形态判断：任意智能体自由协商的无结构集群（unstructured swarms）实用性有限，生产环境收敛于「Map-Reduce + 分层管理」——管理者拆解任务、子智能体并行执行、管理者汇总归并并维持单线程决策一致性。
+- 洁净上下文代码审查闭环（Code-Review-Loop）：Devin 与 Devin Review 对抗迭代，在 Devin 所写 PR 上平均每条 PR 检出 2 个缺陷，其中约 58% 属严重级别（逻辑错误、边界遗漏与安全漏洞）。审查端不继承编码端历史轨迹，仅据 diff 逆向推导以规避长程试错日志引发的 Context Rot，再由沟通桥接提示词结合原始需求过滤误报，防止死循环与越界修改。
+- 智能顾问（Smart Friend）与大小模型边界：在 Windsurf 实测中，SWE-1.5（Cerebras 950 tok/s，较 Haiku 4.5 快 6 倍、较 Sonnet 4.5 快 13 倍，单步工具开销减最高 2s）配 Sonnet 4.5 顾问因弱主模型不善判断提问时机而受限。
+- 升级至 SWE-1.6（Fireworks 免费版 200 tok/s、Cerebras 付费版 950 tok/s，SWE-Bench Pro 较 1.5 提升超 10% 达 Opus-4.5 水平）后始现正向收益；Claude 与 GPT 跨前沿协同则转向按调试、视觉与测试专长路由。
+- 同步核查 Anthropic 的 Advisor Strategy 证实：Sonnet/Haiku 执行配 Opus 4.6 顾问（限 3 次调用、仅出 400–700 tokens 规划且不调工具），在 SWE-bench Multilingual 提分 +2.7pp 且单任务成本降 11.9%。
+- 分层委派（Higher-Level Delegation）：针对跨 10 条 PR、十余微服务、周期达一周的大型迁移，Devin 上线“管理者 Devin + 子 Devin”经内部 MCP 协同，重点抑制管理者微观指令、破除“父子默认共享状态”误解并打通跨分支回传；生产形态收敛于“Map-Reduce + 分层管理”，取代无结构自由集群（unstructured swarms）。
+- 需求与成本双侧拉力：过去半年 Cognition 大型企业客户群的 Devin 用量增长约 8 倍，需求侧使规划、管理与代码审查成为新瓶颈，催生脚本化管理 Devin 与编码—审查迭代流；成本侧随 Mythos 级超大前沿模型临近，全链路调用前沿模型在延迟与费用上不可持续，倒逼分层协同。
+- 洁净上下文与 Context Rot 缓解：Devin Review 在 Devin 提交的 PR 上平均每条检出 2 个缺陷（其中约 58% 属逻辑错误、边界遗漏或安全漏洞等严重级别）；审查端不继承编码历史轨迹而仅基于 diff 从零逆向推导，直接规避长程编码累积日志引发的 Context Rot，并靠桥接提示词过滤误报防止死循环。
+- 演示项目与商业工程边界：外部 20 万行代码浏览器、10 万行代码 C 编译器及上万次迭代优化脚本均具备单一可验证成功标准，而真实商业软件工程需持续缩放人类工程品味与架构判断；此外 SWE-1.5 在 Cerebras 虽达 950 tok/s（较 Haiku 4.5 快 6 倍、较 Sonnet 4.5 快 13 倍），却因弱主模型难以判断提问时机而受限。
 
 ## 交叉核查与口径边界
-| 核查项 | 原文口径 | 一手实证/边界 |
-| --- | --- | --- |
-| 长上下文退化（Context Rot）归因 | 归因于长上下文下注意力头资源受限导致细节遗漏 | Chroma 18 模型实证补充：输入增至 ~113k tokens（对比 ~300 tokens 聚焦输入）时，即使任务复杂度恒定，非字面匹配、干扰项及有序文本结构仍会引发非均匀性能衰减，其中 Claude 家族在歧义下倾向拒答 |
-| 大规模并行编码规模对比 | 提及外部 200k LOC 浏览器与 100k LOC C 编译器演示 | Anthropic 16 个 Opus 实例耗时近 2,000 次会话、API 成本约 \$20,000 产出 100k LOC Rust 版 C 编译器；Cursor 百级并发运行约一周产出超 100 万行代码（1,000 文件），二者均依赖编译器/测试集等强确定性验证器 |
-| 多智能体 Token 消耗乘数 | 强调大型模型高频调用引发成本激增 | Anthropic Research 实证量化：单智能体 Token 消耗约为普通对话的 4 倍，多智能体系统高达 15 倍（Token 用量解释了 BrowseComp 80% 方差），高价值并行检索方能覆盖算力溢价 |
+
+- 本工作台核查 Chroma 18 模型实证：输入增至 ~113k tokens（对比 ~300 tokens）时，即使任务复杂度不变，非字面匹配与干扰项仍会触发非均匀性能衰减（Claude 家族在歧义下倾向拒答），印证 Context Rot 非单一注意力头假设所能穷尽。
+- 核查并行编码与 Token 乘数：Anthropic 16 实例耗近 2,000 会话、约 \$20,000 API 费产出 100k LOC 编译器；Cursor 百级并发一周产超 100 万行代码（1,000 文件）；Anthropic Research 量化单智能体耗 Token 约普通对话 4 倍，多智能体高达 15 倍（解释 BrowseComp 80% 方差）。
+- 本工作台推断：除非具备高价值并行检索或强确定性验证器，否则多智能体架构必须坚持单写者收敛以守住成本与质量底线。
 
 ---
 

@@ -22,7 +22,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
+### [World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
 
 2026-11-24 · 来源：商业分析家（匿名行业专家独家专访） · 状态：有来源缺口
 
@@ -40,18 +40,18 @@
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》
+### 💬 追问与核查：《World Labs Atlas/Frameboy 与蚂蚁 LingBot-…》
 
 - 这个世界模型和worldlab是同一个赛道吗
 
-关联文章：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
+关联文章：[《World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
 
-> 追查结论摘要：交互式世界模型与空间智能赛道界定（核心定义）：世界模型通过联合建模时空演化与视角/动作控制实现可交互环境生成与仿真，当前已归档一手研究分化为两条技术路线——以 World Labs 的 Atlas（A World Model for Spatial Intelligence） 及实时版 Frameboy（Atlas in Real-time） 为代表，采用多模态自回归扩散 Transformer（Model Architecture）将图像与深度图绑定至 3D 相机位姿（Sp…
+> 追查结论摘要：观点：世界模型正分化为「显式 3D 几何空间智能派」（World Labs Atlas/Frameboy）与「长程视频生成派」（蚂蚁灵波 LingBot-World）；AMD 以 \$8.2B 全股票 Acquisition 收购 World Labs 标志着 3D 空间底座进入算力巨头整合期，但坊间流传的字节 12 月实时版与 10T 底座等细节缺乏一手信源证实。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `pending_verification`：原文为《商业分析家》匿名行业专家独家专访，关于字节内部『2026年12月初实时交互实验模型』『300B 物理 AI 大脑研发超两年且 12 月底原动力大会更新可能延后』『年底 2.xT（接近 3T）通用模型与 10T 底座筹备』以及『PICO 新品协同搭载』均无字节跳动或火山引擎官方公开披露证实。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
-- `pending_verification`：专访提及『近期完成对荣耀部分股份的收购，此前买入努比亚部分股份，还在与国资委洽谈』及『博通大芯片待流片、芯原合作三星 6nm/4nm 设计、高通/联发科台积电单卡参数偏弱』属单方匿名陈述；公开可查事实仅见字节豆包与中兴努比亚 M153 手机合作，入股荣耀与芯片流片节点均待工商登记或官方公告核验。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
-- `not_disclosed`：专访未披露『2000多家数据供应商』的筛选留存率与客单价、影视游戏实时仿真业务（米哈游、网易等客户）的真实营收规模与毛利率数值，以及 SpacePro 实时加速芯片的具体算力 TOPS、功耗包络与量产时间表。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
+- `pending_verification`：原文为《商业分析家》匿名行业专家独家专访，关于字节内部『2026年12月初实时交互实验模型』『300B 物理 AI 大脑研发超两年且 12 月底原动力大会更新可能延后』『年底 2.xT（接近 3T）通用模型与 10T 底座筹备』以及『PICO 新品协同搭载』均无字节跳动或火山引擎官方公开披露证实。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
+- `pending_verification`：专访提及『近期完成对荣耀部分股份的收购，此前买入努比亚部分股份，还在与国资委洽谈』及『博通大芯片待流片、芯原合作三星 6nm/4nm 设计、高通/联发科台积电单卡参数偏弱』属单方匿名陈述；公开可查事实仅见字节豆包与中兴努比亚 M153 手机合作，入股荣耀与芯片流片节点均待工商登记或官方公告核验。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
+- `not_disclosed`：专访未披露『2000多家数据供应商』的筛选留存率与客单价、影视游戏实时仿真业务（米哈游、网易等客户）的真实营收规模与毛利率数值，以及 SpacePro 实时加速芯片的具体算力 TOPS、功耗包络与量产时间表。 [线索](https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg)（关联：[《World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)）
 
-- [《独家专访丨字节世界模型节奏：12月交实时交互版，10T底座已在筹备》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)：已定位站内 World Labs（Marble/Atlas、AMD 收购档案）及 PICO/GR00T 2 等既有研究，并穿透检索 World Labs 官网 Atlas/Frameboy 技术博客、AMD 投资者关系完成收购公告、ByteDance Seed 公开模型线（GR-3、Seed3D、Seedance 2.0/2.5）以及原文明确引述对标的蚂蚁集团凌波团队论文（LingBot-World arXiv:2601.20540 与 LingBot-World 2.0 arXiv:2607.07534）。将匿名专访中的未披露内部时间表（12 月实时交互版、300B 物理大脑延后风险、10T 底座）、股权与芯片传闻（荣耀入股、博通与三星 6nm/4nm 流片）显式隔离为 pending\_verification / not\_disclosed 缺口。
+- [《World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)：已定位站内 World Labs（Marble/Atlas、AMD 收购档案）及 PICO/GR00T 2 等既有研究，并穿透检索 World Labs 官网 Atlas/Frameboy 技术博客、AMD 投资者关系完成收购公告、ByteDance Seed 公开模型线（GR-3、Seed3D、Seedance 2.0/2.5）以及原文明确引述对标的蚂蚁集团凌波团队论文（LingBot-World arXiv:2601.20540 与 LingBot-World 2.0 arXiv:2607.07534）。将匿名专访中的未披露内部时间表（12 月实时交互版、300B 物理大脑延后风险、10T 底座）、股权与芯片传闻（荣耀入股、博通与三星 6nm/4nm 流片）显式隔离为 pending\_verification / not\_disclosed 缺口。

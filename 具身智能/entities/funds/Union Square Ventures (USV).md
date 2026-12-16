@@ -14,7 +14,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)
+### [Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)
 
 2026-10-28 · 来源：Creandum · Union Square Ventures (USV) · Machenta · 状态：有来源缺口
 
@@ -34,6 +34,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `pending_verification`：公司未披露本轮 \$40M 种子轮投后估值，保持未公开；Creandum 自带道具（帽子、纸卷、招财猫）现场盲测属于小样本定性验证，不等同于第三方独立定量基准测评；公司仍处纯研发期，尚无商业交付时间表。（关联：[《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)）
+- `pending_verification`：公司未披露本轮 \$40M 种子轮投后估值，保持未公开；Creandum 自带道具（帽子、纸卷、招财猫）现场盲测属于小样本定性验证，不等同于第三方独立定量基准测评；公司仍处纯研发期，尚无商业交付时间表。（关联：[《Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)）
 
-- [《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)：Robot Frontline（Chiris，2026-10-28）转述 Machenta 融资与技术路线；已穿透核验 Creandum（Kathi Wilhelm）、USV（Rebecca Kaden）及 Machenta 官博三份一手原文，补齐投资人现场盲测边界、纯仿真算力杠杆与商业化缺口。
+- [《Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)：Robot Frontline（Chiris，2026-10-28）转述 Machenta 融资与技术路线；已穿透核验 Creandum（Kathi Wilhelm）、USV（Rebecca Kaden）及 Machenta 官博三份一手原文，补齐投资人现场盲测边界、纯仿真算力杠杆与商业化缺口。

@@ -14,18 +14,18 @@
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《OpenAI最新文章：企业的未来（The Future of the Fir…》（1 条）
+### 🖍️ 摘录与批注：《OpenAI《企业的未来》拆解：三大组织嵌入拓扑、范围扶梯与语义监督重写公司…》（1 条）
 
-关联文章：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)
+关联文章：[《OpenAI《企业的未来》拆解：三大组织嵌入拓扑、范围扶梯与语义监督重写公司边界》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)
 
 - 有趣的，重点要看原文，二手信息还是差了点味道
 
-> 导读要点：《The future of the firm》是什么（核心定义）：OpenAI Economic Research 于 2026 年 10 月 28 日发表的组织经济学框架文章，以三大组织嵌入拓扑（Beneath / Beside / Between us）配合不完全契约与「语义监督」机制，解释 AI 如何从个体工具演进为企业组织层并重塑管理半径与公司边界（尚未配套真实企业级组织降本审计样本）。
+> 导读要点：观点：OpenAI 经济研究团队在《The future of the firm》中提出，AI 正沿“脚下晋升、身旁并列、夹层管理”三种拓扑重塑企业组织；与传统软件要求企业学习工具相反，代理集群具备“劳动力学习企业并自我入职”的特性，形成覆盖范围越大、采纳阻力反而越低的“范围扶梯”，并借低成本“语义监督”打破远程与外包契约的观测瓶颈。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [OpenAI最新文章：企业的未来（The Future of the Firm）](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)
+### [OpenAI《企业的未来》拆解：三大组织嵌入拓扑、范围扶梯与语义监督重写公司边界](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)
 
 2026-11-05 · 来源：OpenAI (Intelligence Age) · NBER WP 34834 · 状态：有来源缺口
 
@@ -45,6 +45,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
+- `not_disclosed`：OpenAI Intelligence Age《The Future of the Firm》属经济研究框架文章，文中 Jace、Sheila、Asha 与 Sarah 属代表性组织原型案例，官方未披露配套真实企业客户的组织降本量化审计样本及 GABRIEL 工具在商业内审中的实测误差分布。 [线索](https://openai.com/index/the-future-of-the-firm/)（关联：[《OpenAI《企业的未来》拆解：三大组织嵌入拓扑、范围扶梯与语义监督重写公司边界》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)）
 
-- [《OpenAI最新文章：企业的未来（The Future of the Firm）》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)：完成 OpenAI《The Future of the Firm》（Hemanth Asirvatham & Elliott Mokski, 2026-10-28）英文一手全文逐段还原、同系列第一篇《The Eternal Complement》（2026-10-01）及作者与哈佛大学 Andrei Shleifer 合著 NBER Working Paper No. 34834《GPT as a Measurement Tool》（2026-02）交叉取证，针对用户批注开展一手英文原件 vs 微信二手译评的制度经济学深度复核（一手英文全文与制度经济学复核），纠正二手评析对「上千道交接缝隙（a thousand seams and handoffs）」与「科斯企业边界比较静态分析」的误读，并揭示原文在隐性知识、语义监控古德哈特定律 2.0、学徒制断代与供应商敲竹杠（Vendor Hold-Up）上的五大深层盲区。
+- [《OpenAI《企业的未来》拆解：三大组织嵌入拓扑、范围扶梯与语义监督重写公司边界》](../../blogs/OpenAI%E6%9C%80%E6%96%B0%E6%96%87%E7%AB%A0%EF%BC%9A%E4%BC%81%E4%B8%9A%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88The%20Future%20of%20the%20Firm%EF%BC%89.md)：完成 OpenAI《The Future of the Firm》（Hemanth Asirvatham & Elliott Mokski, 2026-10-28）英文一手全文逐段还原、同系列第一篇《The Eternal Complement》（2026-10-01）及作者与哈佛大学 Andrei Shleifer 合著 NBER Working Paper No. 34834《GPT as a Measurement Tool》（2026-02）交叉取证，针对用户批注开展一手英文原件 vs 微信二手译评的制度经济学深度复核（一手英文全文与制度经济学复核），纠正二手评析对「上千道交接缝隙（a thousand seams and handoffs）」与「科斯企业边界比较静态分析」的误读，并揭示原文在隐性知识、语义监控古德哈特定律 2.0、学徒制断代与供应商敲竹杠（Vendor Hold-Up）上的五大深层盲区。

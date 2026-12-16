@@ -1,5 +1,5 @@
 ---
-title: "Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习"
+title: "Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测"
 type: blog_digest
 sector: "具身智能"
 source: "Creandum · Union Square Ventures (USV) · Machenta"
@@ -9,6 +9,7 @@ material_version: "digest-material-cae76cc4a9e6c8eae5da5733edb1dfce0f0781c3fc567
 origin_url: "https://creandum.com/stories/backing-machenta/"
 trigger_source: "Robot Frontline"
 trigger_url: ""
+trigger_title: "Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
@@ -21,65 +22,43 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ---
 
 <a id="digest-cae76cc4a9e6c8ea"></a>
-# Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习
+# Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测
 
 2026-10-28 · Creandum · Union Square Ventures (USV) · Machenta · 有来源缺口
 
 [本地原件归档](../../../raw/cae76cc4a9e6c8eae5da5733edb1dfce0f0781c3fc56738bf58673d8f65e5a40) · 固定材料版本 `digest-material-cae76cc4a9e6c8eae5da5733edb1dfce0f0781c3fc56738bf58673d8f65e5a40@1` · [一手原站](https://creandum.com/stories/backing-machenta/)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Machenta（Instant Robot Learning / VDA）是什么（核心定义）==：一家衍生自帝国理工学院（Imperial College London）Robot Learning Lab 的具身智能初创公司，其构建的 Vision-Demo-Action（VDA）基础模型完全在仿真环境中进行元学习训练（零真实世界训练像素），使未见过目标物体的机械臂或灵巧手在人类提供单次现场示范后即可即时执行并适应空间变化，旨在消除传统视觉-语言-动作（Vision-Language-Action，VLA / VLAs）模型在每项新任务上耗时数天至数周的数据采集与后训练（post-training）瓶颈。
-- 背景与归属：核心一手信源包含三份原始发布——联合领投方 [Creandum 合伙人 Kathi Wilhelm 投资笔记](https://creandum.com/stories/backing-machenta/)（2026-10-26）、联合领投方 [Union Square Ventures（USV）合伙人 Rebecca Kaden 投资笔记](https://www.usv.com/writing/physical-vibe-coding-our-investment-in-machenta)（2026-10-27）以及 [Machenta 官方发布博客《Introducing Instant Robot Learning》](https://machenta.com/blog/instant-robot-learning)（2026-10-27）。公司由联合创始人兼 CEO Edward Johns（帝国理工学院 Robot Learning Lab 创始人兼 Director，前 Dyson 机器人学习负责人 Head of Robot Learning）与联合创始人兼 CTO Vitalis Vosylius（Johns 最资深博士生 PhD，Instant Policy 一作，来自 Lithuania）在伦敦 King's Cross 创立，原实验室大部分成员整建制加入，已获 Creandum 与 USV 联合领投的 \$40M Seed 轮融资。
-- 实证与边界：前期学术原型曾在 Science Robotics 封面论文实现不到 24 小时从单次示范学习 1,000 项日常任务（Learning a Thousand Tasks in a Day），并在 ICLR 2025 Robot Learning Workshop 获 Best Paper Award（Instant Policy）。在 Machenta 成立数月后的实机演示中，同一预训练 VDA 模型在无任务微调下覆盖 6 款不同机械臂与相机配置、4 种示教方式，并在 2 分钟内完成 3 台异构机器人的装配线协同；周末连续 1 小时自复位压力测试录得 74/74 次积木入碗、78/78 次螺丝刀往复交接、97/99 次竖立瓶子（2 次失败分别发生在视频 0:46 与 0:52，原因为潜在碰撞与运动学约束）。实证边界方面，Creandum 团队携带自有道具（Creandum 帽子、纸卷与 Chinese 招财猫）进行的现场盲测属于小样本定性尽调，公司尚无独立第三方定量基准评测结果；本轮 \$40M 种子轮投后估值未披露，公司处于早期研发阶段（至今仅投入有限规模算力与仿真数据），尚无公开的商业交付时间表，且当前长时压测任务仍属相对简单的基础操作。
+- 观点：衍生自帝国理工学院 Robot Learning Lab 的 Machenta 获 Creandum 与 USV 联合领投 \$40M 种子轮，其 Vision-Demo-Action（VDA）模型绕开真机遥操作数据军备竞赛，完全依靠六维随机化仿真训练“如何从单次示范即时学习”的元学习函数，在刚体抓取与轻工业自复位任务跑通零微调跨本体执行，但高摩擦接触、形变物体与长程遮挡下的泛化上限仍待规模化算力检验。
+- 定义：VDA（Vision-Demo-Action）是 Machenta 提出的端到端即时机器人学习（Instant Robot Learning）基础模型，推理时以人类单次真机示范替代自然语言提示，结合实时连续图像流闭环输出动作，跳过传统 VLA 耗时数天至数周的任务后训练（post-training）。
+- 背景与归属：综合领投方 Creandum、Union Square Ventures投资笔记及 Machenta 官方博客（2026-10-27）；CEO Edward Johns与 CTO Vitalis Vosylius在伦敦 King's Cross 创立。
 
-> 口径与利益披露：本文全部事实与数据取自 Machenta 官方技术博客及联合领投机构 Creandum、Union Square Ventures（USV）的种子轮官宣文章（USV 页面视频署名为 Lukas Koelling）；三份材料均代表公司及投资方立场，用于阐述技术路线与融资叙事，缺乏外部独立审计与第三方标准化跑分。
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器](assets/auto_pdf_cae76cc4_p1.webp)
+![原论文 p.3 · 本轮融资将为 Machenta 提供进一步推进模型研发的资金支持，包括扩充团队、增加算力和扩大仿真训练](assets/auto_pdf_cae76cc4_p3.webp)
+<!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## VDA 元学习机制与零真实像素仿真飞轮
 
-#### 1. 从逐任务 VLA 后训练到 VDA 元学习架构
+- 破解 VLA 稀疏预训练与重训瓶颈：传统 VLA 依赖图像与语言指令，由于现实物体与环境组合近乎无限，新任务落地通常需要大量真机采集与数周后训练。
+- 补充细项：Machenta 沿袭实验室 CoRL 2023（Implicit Graph Alignment）与 ICLR 2025 最佳论文（Instant Policy）脉络，用单次动作示范取代稀疏语言描述任务“如何执行”，将权重优化目标从“记住具体任务”转为“学会从单次示范实时推断约束的元学习函数”。
+- 纯仿真六维随机化消解 Sim-to-Real：训练全程不使用任何真实世界图像像素，完全依靠仿真引擎在物体、任务、构型、环境、示范形态与本体六大维度制造高密度随机化。推理时示范与观测均采自同一真实物理场景，真实环境在模型视角下等价于又一个待即时适配的随机域，从而绕过传统单任务仿真对隐参数过拟合的死穴。
+- 语言指令的次级协同：团队认为语言适合表达“做什么（what）”，物理执行依赖示范表达“怎么做（how）”；未来可借语言检索历史示范（如其 Science Robotics 封面论文 24 小时学 1,000 项任务）或学习语言—示范映射进行衔接。
 
-- 传统 VLA 模型的稀疏预训练瓶颈：Machenta 在[官方博客](https://machenta.com/blog/instant-robot-learning)指出，当前主流机器人基础模型大多是条件化于图像与语言指令的 Vision-Language-Action（VLA）模型。由于现实世界物体、任务、空间构型与环境的组合空间近乎无限，预训练数据只能稀疏覆盖该空间，导致模型在随机新任务上难以直接零样本（zero-shot）可用，部署时通常需要针对单一任务采集大量真实示范并训练数天甚至数周（post-training）。
-- Vision-Demo-Action（VDA）机制与闭环控制：基于帝国理工学院 Robot Learning Lab 过去 6 年单样本学习研究——包括 CoRL 2023 的 [Implicit Graph Alignment](https://www.robot-learning.uk/implicit-graph-alignment) 与 ICLR 2025 的 [Instant Policy](https://www.robot-learning.uk/instant-policy)——Machenta 采用示范（demonstration）取代语言来描述任务，构建端到端 VDA 模型。部署新任务时，操作者向机器人示范 1 次，模型将这段示范与实时连续图像流一同输入网络，闭环直接预测动作序列，跳过传统重训阶段。
-- 元学习目标函数与外部对照：普通 VLA 后训练把模型权重优化为「记住某一项具体任务」，而 Machenta 通过生成涵盖跨任务（inter-task）与任务内（intra-task）变化的仿真数据，对模型施加元学习目标，使权重优化为「学会如何从单次示范中即时习得任意新任务」。文中同时点出外部采用上下文学习（in-context learning）但依赖大规模真实世界数采的同赛道工作，包括 [Rhoda AI（Direct Video Action）](https://www.rhoda.ai/research/direct-video-action)、[Generalist（Gen-1.5）](https://generalistai.com/blog/gen-1.5) 与 [Skild AI（S1）](https://www.skild.ai/blogs/s1)。
+## 跨本体演示、Physical Vibe Coding 与连续压测表现
 
-#### 2. 纯仿真数据飞轮、Sim-to-Real 逻辑与语言定位
+- 跨本体与 2 分钟建线：同一预训练 VDA 模型在无微调、单镜无剪辑演示下横跨 6 款机械臂与相机配置，兼容主从遥操、VR 手柄、动觉拖动与徒手示教（Human Hands）4 种模式，并在 2 分钟内串联 3 台异构机器人建成微型装配线（One-Person, One-Shot Factory）；亦初步验证迁移至人形灵巧手并按两指/三指/全手示范即时切换指法。
+- 交互式物理提示工程（Physical Vibe Coding）：以秒级重示范替代数周重训，展示五类衍生能力——Steerability（同桌面物体换示范即切换 3 种行为）、追加示范消歧、属性组合泛化（由大白/小棕信封泛化至大棕/中蓝信封）、分步示范拼接（Demo Stitching）及双臂二次换手装鞋盒闭环。
+- 1 小时自复位压测与算力路线：周末连续 1 小时压测录得 74/74 次积木入碗、78/78 次螺丝刀往返交接与 97/99 次竖立瓶子（2 次失败源于碰撞与运动学限位）。团队提出“三倍加注 Bitter Lesson”扩张路径，用算力同步放大模型容量、元学习器与仿真世界密度，与 Rhoda AI、Generalist（Gen-1.5）及 Skild AI（S1）等依赖真机上下文数据的路线形成鲜明分叉。
 
-- 零真实像素的仿真空间随机化：VDA 基础模型在训练阶段不使用任何真实世界图像像素，完全依靠仿真合成数据驱动。其生成配方强调在物体、任务、构型、环境、示范形态与本体（embodiment）六个维度制造极高随机多样性，从而逼近稠密覆盖「示范—视觉」空间，而非针对测试集里的某几个具体真机任务做定向仿真复刻。
-- Sim-to-Real 鸿沟的消解机理：传统仿真训练单一任务策略时，网络会过拟合模拟器内部隐参数（如相机内参或物体物理参数），进入真实物理世界后性能骤降。Machenta 的核心设计在于让模型在高度随机化的仿真环境群中学会「从当场示范推断关键物理与任务约束的函数」；推理阶段，示范与实时观测同时采自同一真实世界环境，真实物理条件在模型视角下等价于「又一个待实时适配的环境」。
-- 语言指令的次级位置：Machenta 认为语言属于比动作示范稀疏得多的任务描述，适合传达「做什么（what）」，却难以精确传达「物理上如何执行（how）」。在语言推理能力已快速成熟后，物理行为执行才是核心难点。未来在 VDA 学会物理动作后，可通过两种已验证方式接入语言条件：用语言检索匹配的历史示范作为提示（如 [Learning a Thousand Tasks in a Day](https://www.robot-learning.uk/learning-1000-tasks)），或学习语言与示范之间的映射（如 Instant Policy）。
+- 投资方尽调与算力投入视角：领投方 Creandum 与 Union Square Ventures 均将 Machenta 视为用纯仿真元学习替代重人力真机遥操的范式押注，认为当任务示范在推理侧变成轻量化提示输入后，边际部署周期可从数周微调压低至分钟级现场示教，但仍高度依赖后续算力投入拉高复杂接触、强遮挡长程工序与柔性形变物体的泛化上限，并补齐工业级标准化定量基准验证。
 
-#### 3. 跨本体实证、Physical Vibe Coding 与压测指标
+## 交叉核查与口径边界
 
-- 泛化性、跨本体与跨示教方式（Generalist, Task-Agnostic, Cross-Embodiment Model）：博客所有公开演示均为「单次示范—随机打乱物体位置—自主运行」的连续无剪辑单镜拍摄（single uncut take）。单个预训练模型在不微调条件下同时支持：
-  - 即时空间泛化与实时扰动恢复（Instant Spatial Generalisation）：如示教与执行之间互换灰色容器与黑色扫描仪位置，以及在执行途中被人为干扰或撤销步骤时自动重做并恢复。
-  - 多本体与多机协同：横跨 6 种不同机器人与不同相机机位（涵盖低成本爱好级机械臂与工业机械臂），覆盖 4 种示教模式（leader-follower 主从遥操、VR controller、kinaesthetic teaching 动觉拖动示教、以及直接用 Human Hands 徒手示教）。
-  - 2 分钟一键建线（One-Person, One-Shot Factory）：3 台拥有不同夹爪类型、不同相机配置与不同示教方式的机器人运行同一个 VDA 模型，在 2 分钟内完成整条微型装配线串联。官网同时展示了 Paper roll replacement、Pen in holder、Screwdriver tidying、Toolbox tidying、Stacking cans in rack、Bag sealer machine tending、Workshop tidying、Centrifugal machine tending、Mannequin dressing、Kitchen utensil tidying、Cable sorting 等多场景单样本任务。
-- 交互式物理提示工程（Physical Vibe Coding）：Machenta 与 USV 将这种以秒级反馈替代数周重训的交互方式称为 Physical Vibe Coding。具体衍生出五种用法：
-  - Steerability：面对完全相同的桌面物体，仅凭更换示范即可引导出 3 种截然不同的交互行为，验证模型确实条件化于输入示范而非记忆预训练任务。
-  - Clarifying through Prompt Engineering：当单次示范存在语义歧义时（如将物体放入「小黑盒」，不确定目标是「小」还是「黑」），通过追加示范实时消歧。
-  - Object Generalisation：在示范「big white envelope」与「small brown envelope」后，模型可组合泛化抓取未示范过的「big brown envelope」与「medium blue」信封。
-  - Demo Stitching：针对长程双阶段任务，分步给出子示范并逐段验证后再拼接执行。
-  - Double Handover Case Study：平行夹爪将鞋子紧凑装盒时受限于自由度难以直接塞入，研发团队通过几次快速尝试不同示范提示，收敛出「双臂二次换手翻转鞋子」的提示方案，完整闭环耗时极短。
-- 人手直教与人形灵巧手初步验证（Humans and Humanoids）：早期实验显示同一 VDA 模型支持无外设徒手示教（Learning from Human Hands），并可迁移至人形机器人灵巧手（Instant Humanoid Learning），根据示教时使用两指、三指或全手抓握而即时改变执行指法。
-- 1 小时连续压测与 Bitter Lesson 算力路线：团队在周末对自复位任务进行每项 1 小时的连续可靠性压测，分别取得 74/74 次积木放入碗中、78/78 次螺丝刀往返递送、97/99 次将瓶子竖直扶正的成绩（2 次失败由碰撞风险与运动学限位导致）。团队提出「三倍加注 Bitter Lesson」作为下一步扩张路径：用算力从数据中学习智能（scales the model）、用算力学习如何学习（scales the learner）、用算力生成更高密度的仿真世界（scales the world it learns from）。
-
-#### 4. 团队背景与投资方尽调
-
-- 创始团队与学术传承：CEO Edward Johns 早期在伦敦有艺术家庭背景，博士毕业后曾做过一年伦敦唱作人并与当时尚未成名的 Ed Sheeran 同台演出，随后创立帝国理工学院 Robot Learning Lab 并担任 Dyson 机器人学习负责人；CTO Vitalis Vosylius 为其资深博士生与 Instant Policy 一作，团队创立时几乎整组实验室研究员随同加入。
-- 投资方验证：Creandum 合伙人 Kathi Wilhelm（文章亦提及同行者 Jakob 与 Fred）在尽调时携 Creandum 帽子、纸卷与招财猫赴伦敦实验室进行现场单次示教测试，模型在移动物品位置后一次通过；USV 合伙人 Rebecca Kaden 则从「边缘数据（data at the edge）」与交互范式变革视角协同领投本轮 \$40M 种子轮。
-
-### 横向对比
-
-| 路线代表 | 训练数据来源 | 新任务适应机制 | 算力/人工瓶颈 | 一手材料反映的当前边界 |
-| :--- | :--- | :--- | :--- | :--- |
-| 传统 VLA 后训练（工作区锚点参考如 π0.5 + FAST） | 大规模真实遥操作与多模态预训练数据 | 针对目标任务采集稠密真实示范并微调权重 | 逐任务真机数采人力与数天至数周后训练周期 | 需反复经历「数采—重训」循环，部署边际时间与经济成本高 |
-| 真机数据上下文学习（Machenta 原文引用 Rhoda AI Direct Video Action、Generalist Gen-1.5、Skild AI S1） | 大规模真实世界视频/动作数采扩展 | 上下文示范推理 | 真实世界数据收集规模与管线运维 | 同样追求上下文快速泛化，但依然绑定真机/真实视频采集成本 |
-| 纯仿真元学习上下文（Machenta VDA / Instant Policy 延伸） | 100% 仿真合成六维随机化数据（零真机训练像素） | 运行时单次真机示范 + 闭环图像流即时推理，免重训 | 仿真环境生成与元学习训练算力（Compute-bound） | 目前公开验证为有限算力下的短程与自复位桌面/轻量任务，复杂长程与高节拍工业可靠性尚待规模化算力检验 |
-
-### 观点
-
-- ==观点==：本工作台推断，Machenta 提出了一条绕开「真机遥操作数据军备竞赛」的工程路径——将算力从「记忆千万个具体任务」转向「在纯仿真中训练单一任务学习函数（VDA）」，使测试期真机只承担 1 次示范提示词的角色；6 机种跨本体、2 分钟 3 机协同与 1 小时压测（74/74、78/78、97/99）验证了该范式在刚体抓取、简单交接与实时空间纠偏上的零微调可用性。但当前演示仍局限于短视距桌面与轻工业自复位任务，真正决定该路线能否替代真机数采范式的核心变量，在于继续放大仿真随机度与模型容量时，「纯仿真元学习」对高摩擦接触、形变物体操控与极端遮挡长程任务的泛化上限是否会出现边际收敛甚至瓶颈。
+- 信源立场与尽调样本：本工作台核查确认，全部资料出自公司博客及两位联合领投方官宣，Creandum 团队携帽子、纸卷与招财猫赴伦敦的现场盲测属小样本定性尽调，缺乏独立第三方标准化定量基准。
+- 商业与技术边界：本轮 \$40M 种子轮投后估值与商业交付时间表均未公开；目前 1 小时压测仅覆盖相对简单的刚体自复位基础操作，投入算力规模尚有限。
+- 本工作台推断：纯仿真元学习为具身智能提供了高算力杠杆的轻资产破局思路，但能否真正替代大规模真机数采，关键取决于算力放大后对柔性形变、复杂接触摩擦及强遮挡长程任务的真实上限。
 
 ---
 

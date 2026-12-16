@@ -15,7 +15,7 @@
 
 - 这篇很不错
 
-> 导读要点：观点：斯坦福 CS146S（Fall 2026）将 AI 编程推进至可观察、可约束、可评估的 Harness 工程闭环，以实证轨迹与协议门禁替代主观评价。
+> 导读要点：观点：斯坦福大学 Fall 2026 新课 CS146S 将 AI 编程教学推进至“可观察、可约束、可评估”的 Harness 工程闭环，一年内已从早期 IDE 工具演示全面转向 CLI Coding Agent、FastMCP 协议栈、Agent Skills 与自动化仓库就绪度审计，为复杂工程团队提供了可直接复用的契约化落地蓝图。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -43,6 +43,6 @@
 - `unavailable`：官方作业仓库目前仅公开 Week 1–5 作业说明与 writeup 模板，未公开 Week 6–10 作业、评分细则及完整可运行参考实现。 [线索](https://github.com/mihail911/modern-software-dev-assignments)（关联：[《Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）》](../../blogs/%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md)）
 - `unavailable`：Fall 2026 共 20 讲中仅 8 套（L01–L05、L07、L09、L11，共 127 页）可通过 htmlpresent 公开读取文本；L06 Lee Robinson PDF 讲义无法直接提取全文，L08、L10、L12–L20 讲义与完整课堂录像尚未公开。 [线索](https://themodernsoftware.dev/)（关联：[《Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）》](../../blogs/%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md)）
 - `not_disclosed`：课件中提及的 10x 生产力目标、L04 引述的 90+% token 降幅及 L09 展示的 2x+ 效率趋势未披露独立受控实验与复现基准。 [线索](https://themodernsoftware.dev/)（关联：[《Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）》](../../blogs/%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md)）
-- `unverified_claim`：实体关系入库跳过 (Stanford University --produces--\> Stanford CS146S)：谓词 'produces' 不允许 to 实体类型 'organization'（仅允许 \['product'\]）（关联：[《Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）》](../../blogs/%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md)）
+- `pending_verification`：实体关系入库跳过 (Stanford University --produces--\> Stanford CS146S)：谓词 'produces' 不允许 to 实体类型 'organization'（仅允许 \['product'\]）（关联：[《Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）》](../../blogs/%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md)）
 
 - [《Stanford CS146S: The Modern Software Developer（斯坦福现代软件开发者 Fall 2026）》](../../blogs/%E6%96%AF%E5%9D%A6%E7%A6%8F%20CS146S%EF%BC%9A%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%20_%20The%20Modern%20Software%20Developer.md)：已穿透并核验 Stanford CS146S Fall 2026 官方课程主页、Stanford Bulletin 课程条目（CS 146S，3 units）、教师维护的官方作业仓库（README、pyproject.toml 及 Week 1-5 assignment.md 与 writeup.md 模板），以及 8 套可公开读取的 Google Slides htmlpresent 原始讲义（L01-L05、L07、L09、L11，共 127 页）。未公开的 L06 PDF 全文、L08/L10/L12-L20 讲义与 Week 6-10 作业已如实记入 gaps。

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Xometry 官网主体入口
+- 定位与说明：—
 - 关联账号与官方入口：
-  - Official Website（Xometry）：[机构／作者主页](https://www.xometry.com/) · 登记对象 `digest-publisher-b34fbe06d90435359162fc25` — Xometry 官网主体入口
+  - Corporate Website（Xometry）：[机构／作者主页](https://www.xometry.com/) · 登记对象 `digest-publisher-b34fbe06d90435359162fc25`
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像
@@ -17,22 +17,36 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← Ranjana Clark · 任职 / 隶属 [2021-07-02..至今]（rule_verified/verified）
+- ← Deloitte & Touche LLP · 供应 / 服务 [2025-03-03..至今]（rule_verified/verified）
+- ← Fabio Rosati · 任职 / 隶属 [2026-07-01..至今]（rule_verified/verified）
 - ← U.S. Bank Trust Company, National Association · 供应 / 服务 · Convertible notes trustee（rule_verified/verified）
-- ← [Siemens AG](../companies/Siemens.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-01..至今]（rule_verified/verified）
+- ← George Hornig · 任职 / 隶属（曾任） [已离任/曾任 · 截止 2023-12-01]（rule_verified/verified）
+- ← KPMG LLP · 供应 / 服务（曾任） [已离任/曾任 · 截止 2025-03-04]（rule_verified/verified）
+- ← Deloitte and Touche LLP · 供应 / 服务 [2025-06-18..至今]（rule_verified/verified）
+- ← Roy Azevedo · 任职 / 隶属 [2024-10-15..至今]（rule_verified/verified）
+- ← [Siemens AG](../companies/Siemens.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-06..至今]（rule_verified/verified）
+- ← James Rallo · 任职 / 隶属（曾任） [已离任/曾任 · 截止 2024-03-01]（rule_verified/verified）
 - → MxD · 合作 / 联合研发 · Xometry Foundation CMMC Level 2 cybersecurity compliance grant for SMB aerospace & defense manufacturers [2026-11-03..至今]（rule_verified/verified）
-- ← Sanjeev Singh Sahni · 任职 / 隶属 · CEO & President [2025-01-01..至今]（rule_verified/verified）
+- ← Sanjeev Singh Sahni · 任职 / 隶属 · CEO & President [2026-07-01..至今]（rule_verified/verified）
 - → Thomasnet · 并购 / 接盘 · \$300M [2021-12-09..至今]（rule_verified/verified）
 - → TradeCentric · 合作 / 联合研发 · PO & Invoice Automation integrated with PunchOut across 220+ eProcurement systems (Coupa, SAP Ariba, Microsoft Dynamics) [2026-11-03..至今]（rule_verified/verified）
+- → [Google Cloud](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Google%20Cloud.md) · 合作 / 联合研发（rule_verified/verified）
+- ← Kathy Mayerhofer · 任职 / 隶属（曾任） [已离任/曾任 · 截止 2024-05-15]（rule_verified/verified）
+- ← Peter Goguen · 任职 / 隶属（曾任） [已离任/曾任 · 截止 2025-06-30]（rule_verified/verified）
 - ← [Siemens AG](../companies/Siemens.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
 - ← Laurence Zuriff · 创立 · Co-Founder [2013-01-01..至今]（rule_verified/verified）
+- → Thomas Publishing, Inc. · 并购 / 接盘（rule_verified/verified）
 - ← Randy Altschuler · 创立 · Co-Founder & Executive Chair [2013-01-01..至今]（rule_verified/verified）
-- ← James Miln · 任职 / 隶属 · CFO & Principal Accounting Officer [2024-01-01..至今]（rule_verified/verified）
-- ← Siemens Beteiligungen Inland GmbH · 投资 / 领投 · 1,049,759 Class A shares (~\$50.0M private placement)（decision1_verified/verified）
+- ← James Miln · 任职 / 隶属 · CFO & Principal Accounting Officer（rule_verified/verified）
+- ← Subir Dutt · 任职 / 隶属 [2024-05-15..至今]（rule_verified/verified）
+- ← Siemens Beteiligungen Inland GmbH · 投资 / 领投 · 1,049,759 Class A shares (~\$50.0M private placement) [2026-05-06..至今]（rule_verified/verified）
+- ← Randolph Altschuler · 任职 / 隶属 · CEO [2026-07-01..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [3D打印服务商Xometry第三季度营收2.52亿美元再创新高，首次实现GAAP季度盈利](../../blogs/3D%E6%89%93%E5%8D%B0%E6%9C%8D%E5%8A%A1%E5%95%86Xometry%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B62.52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%8D%E5%88%9B%E6%96%B0%E9%AB%98%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0GAAP%E5%AD%A3%E5%BA%A6%E7%9B%88%E5%88%A9.md)
+### [Xometry 2026 Q3 财报复盘：营收加速至 40% 与首次 GAAP 盈利的成色拆解](../../blogs/3D%E6%89%93%E5%8D%B0%E6%9C%8D%E5%8A%A1%E5%95%86Xometry%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B62.52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%8D%E5%88%9B%E6%96%B0%E9%AB%98%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0GAAP%E5%AD%A3%E5%BA%A6%E7%9B%88%E5%88%A9.md)
 
 2026-11-08 · 来源：Xometry 26Q3 财报 / SEC 10-Q · 状态：有来源缺口
 
@@ -52,6 +66,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unverified_claim`：实体关系入库跳过 (Siemens AG --invested\_in--\> Xometry, Inc. (NASDAQ: XMTR))：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《3D打印服务商Xometry第三季度营收2.52亿美元再创新高，首次实现GAAP季度盈利》](../../blogs/3D%E6%89%93%E5%8D%B0%E6%9C%8D%E5%8A%A1%E5%95%86Xometry%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B62.52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%8D%E5%88%9B%E6%96%B0%E9%AB%98%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0GAAP%E5%AD%A3%E5%BA%A6%E7%9B%88%E5%88%A9.md)）
+- `pending_verification`：实体关系入库跳过 (Siemens AG --invested\_in--\> Xometry, Inc. (NASDAQ: XMTR))：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Xometry 2026 Q3 财报复盘：营收加速至 40% 与首次 GAAP 盈利的成色拆解》](../../blogs/3D%E6%89%93%E5%8D%B0%E6%9C%8D%E5%8A%A1%E5%95%86Xometry%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B62.52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%8D%E5%88%9B%E6%96%B0%E9%AB%98%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0GAAP%E5%AD%A3%E5%BA%A6%E7%9B%88%E5%88%A9.md)）
 
-- [《3D打印服务商Xometry第三季度营收2.52亿美元再创新高，首次实现GAAP季度盈利》](../../blogs/3D%E6%89%93%E5%8D%B0%E6%9C%8D%E5%8A%A1%E5%95%86Xometry%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B62.52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%8D%E5%88%9B%E6%96%B0%E9%AB%98%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0GAAP%E5%AD%A3%E5%BA%A6%E7%9B%88%E5%88%A9.md)：完成 Xometry（NASDAQ: XMTR, CIK 0001657573）一手财报与 SEC Form 10-K/10-Q 取证及 gstack / w 深度公司研究：建立独立研究目录 work/views/AI应用与开发工具/xometry/（含 research.md 与 Leuchtturm1917 风格交互式 Tearsheet refs/index.html），向 work/registry.sqlite3 写入 44 条版本化记录（含 FY2021–2026Q3 完整分部营收、毛利率、利润桥、客户飞轮及跨境中国供应链占比未披露缺口 obs-xmtr-china-sourcing-share-gap@1）。
+- [《Xometry 2026 Q3 财报复盘：营收加速至 40% 与首次 GAAP 盈利的成色拆解》](../../blogs/3D%E6%89%93%E5%8D%B0%E6%9C%8D%E5%8A%A1%E5%95%86Xometry%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B62.52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%8D%E5%88%9B%E6%96%B0%E9%AB%98%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0GAAP%E5%AD%A3%E5%BA%A6%E7%9B%88%E5%88%A9.md)：完成 Xometry（NASDAQ: XMTR, CIK 0001657573）一手财报与 SEC Form 10-K/10-Q 取证及 gstack / w 深度公司研究：建立独立研究目录 work/views/AI应用与开发工具/xometry/（含 research.md 与 Leuchtturm1917 风格交互式 Tearsheet refs/index.html），向 work/registry.sqlite3 写入 44 条版本化记录（含 FY2021–2026Q3 完整分部营收、毛利率、利润桥、客户飞轮及跨境中国供应链占比未披露缺口 obs-xmtr-china-sourcing-share-gap@1）。

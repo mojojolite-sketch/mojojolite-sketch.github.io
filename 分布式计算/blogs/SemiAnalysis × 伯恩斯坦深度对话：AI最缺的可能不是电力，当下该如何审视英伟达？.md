@@ -27,8 +27,8 @@ origin_domain: "other"
 [本地原件归档](../../../raw/88f5d08d5f9af0954aefd03eed328c275d3e32d33ab01b1b9c2588229ce50813) · 固定材料版本 `digest-material-88f5d08d5f9af0954aefd03eed328c275d3e32d33ab01b1b9c2588229ce50813@1` · [一手原站](https://newsletter.chipstrat.com/p/my-conversation-with-dylan-patel)
 
 ## 观点
-- ==观点==：AI算力瓶颈正从电力转向载板、存储与光器件，NVIDIA高毛利则取决于每代能否压缩单位Token成本。
-- ==定义==：CASPA 2026半导体展望圆桌从融资约束、晶圆供给与每美元算力回报重估2027—2029年算力格局。
+- 观点：AI算力瓶颈正从电力转向载板、存储与光器件，NVIDIA高毛利则取决于每代能否压缩单位Token成本。
+- 定义：CASPA 2026半导体展望圆桌从融资约束、晶圆供给与每美元算力回报重估2027—2029年算力格局。
 - 背景与归属：场景与利益归属Austin Lyons主持、SemiAnalysis Dylan Patel与Bernstein Stacy Rasgon圆桌；利益披露各方均为产业研究机构。
 
 ## 融资约束重塑与供应链瓶颈重排序
@@ -51,8 +51,9 @@ origin_domain: "other"
 ## 芯片定价权、自研 XPU 与本工作台核查
 
 ### NVIDIA 经济性门槛与 Broadcom 协同壁垒
-- Rasgon提出评估NVDA定价权的核心标尺在于每代算力增益是否显著高于售价涨幅：从Ampere、Hopper到Blackwell与Rubin性能增速大幅超越ASP涨幅，若未来Feynman等架构相对前代仅改善约20%，客户投资回报率见顶将直接动摇其高毛利；CUDA之外，NVIDIA的护城河还涵盖装机基础、系统集成、逐年迭代节奏与资产负债表融资能力。
-- 面对Google TPU、Amazon Trainium等自研XPU分流HBM与CoWoS产能，Patel以OpenAI第一代推理芯片Jalapeño为例（8月SemiAnalysis InferenceX测试显示其在特定开源负载下优于Blackwell，且AI辅助工具显著缩短软件栈适配时间），指出该芯片实际由OpenAI与AVGO联合开发：客户掌握模型与架构定义后，工程实现、高速互连与量产交付仍高度依赖Broadcom，短期反而增厚AVGO定制ASIC收入。企业需求端，Rasgon举例研究员借助Claude在80分钟内完成原本需数天的十年财务模型，Patel则判断多数企业将直接采购Token对接内部数据。
+- Rasgon提出评估NVDA定价权的关键标尺在于每代算力增益是否显著高于售价涨幅：从Ampere、Hopper到Blackwell与Rubin性能增速大幅超越ASP涨幅，若未来Feynman等架构相对前代仅改善约20%，客户投资回报率见顶将直接动摇其高毛利；CUDA之外，NVIDIA的护城河还涵盖装机基础、系统集成、逐年迭代节奏与资产负债表融资能力。
+- 面对Google TPU、Amazon Trainium等自研XPU分流HBM与CoWoS产能，Patel以OpenAI第一代推理芯片Jalapeño为例（8月SemiAnalysis InferenceX测试显示其在特定开源负载下优于Blackwell，且AI辅助工具显著缩短软件栈适配时间），指出该芯片实际由OpenAI与AVGO联合开发：客户掌握模型与架构定义后。
+- 续前：工程实现、高速互连与量产交付仍高度依赖Broadcom，短期反而增厚AVGO定制ASIC收入。企业需求端，Rasgon举例研究员借助Claude在80分钟内完成原本需数天的十年财务模型，Patel则判断多数企业将直接采购Token对接内部数据。
 
 ### 本工作台核查与追踪指标
 - 本工作台核查：Austin Lyons于10月24日在Chipstrat刊发本场10月23日圆桌纪要；Gartner 54%占比与83%增量测算、LRCX 2027年WFE预期及6月24日OpenAI-Broadcom公告均有一手出处对应，而50 GW新增容量与400亿/600亿美元每GW造价属于机构模型估算。

@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 45 | 31 | 34 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 120 | 111 | 60 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 45 | 30 | 33 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 121 | 120 | 70 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -97,7 +97,7 @@
 | Tony Hwong (Tony老师傅) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Tony%20Hwong%20%28Tony%E8%80%81%E5%B8%88%E5%82%85%29.md) |
 | Vertiv Holdings | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Holdings%2C+Vertiv) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](people/Vertiv%20Holdings.md) |
 | Vince is Bullish | [YouTube](https://www.youtube.com/@vinceisbullish) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 社区型航天投资观察者，与 Dave G、Scott O、Matt 联合制作 Rocket Lab Weekly。 | [查看档案](people/Vince%20is%20Bullish.md) |
-| WNT Energy Research Catalog | [Research Portal](https://research.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +1 | 2 | 2 | 5 | 非商业研究目录门户 | [查看档案](people/WNT%20Energy%20Research%20Catalog.md) |
+| WNT Energy Research Catalog | [Research Portal](https://research.wntenergy.ca/) | [WNT Energy Research: US Data Center Panorama …](https://research.wntenergy.ca/en/a018/) | 1 | 1 | 3 | 非商业研究目录门户 | [查看档案](people/WNT%20Energy%20Research%20Catalog.md) |
 | Xe Iaso | [official\_site](https://xeiaso.net/) | [Presigned URLs are technically a security vul…](https://www.tigrisdata.com/blog/presigned-urls-security-vuln/) | 1 | 1 | 0 | — | [查看档案](people/Xe%20Iaso.md) |
 | 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw) | 1 | 1 | 3 | 现场实物对比观察快照归档 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 
@@ -114,7 +114,7 @@
 | Alberta Electric System Operator (AESO) | [Official Website](https://www.aeso.ca/) | [AESO Newsroom: Albertans Asked to Conserve Po…](https://www.aeso.ca/aeso/newsroom/albertans-asked-to-conserve-power-to-minimize-potential-for-rotating-outages/) | 1 | 1 | 2 | 负责阿省电网实时调度、警报发布与大负荷并网队列管理 | [查看档案](companies/Alberta%20Electric%20System%20Operator%20%28AESO%29.md) |
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [Alberta Electricity System Events on January …](https://www.albertamsa.ca/assets/Documents/January-and-April-2024-Event-Report.pdf) | 1 | 1 | 2 | 阿省电力与天然气市场独立监管机构 | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [AWS announces TorchNeuron: Native PyTorch Sup…](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/) +1 | 1 | 2 | 1 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
-| Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. Form 10-Q for the Quarterly …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | Amazon.com, Inc. 官方定价公告 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
+| Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | Amazon.com, Inc. 官方定价公告 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | — | [查看档案](companies/AMD.md) |
 | AMEC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AMEC.md) |
 | Anthropic | [Web](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | — | [查看档案](companies/Anthropic.md) |
@@ -127,7 +127,7 @@
 | Cadence Design Systems | [web](https://www.cadence.com/)、[Official Site](https://community.cadence.com/) | [Scale-Up Ethernet Ecosystem Ramps Up: Cadence…](https://community.cadence.com/cadence_blogs_8/b/ip/posts/scale-up-ethernet-ecosystem-ramps-up-cadence-esun-controller-ip-available) | 1 | 1 | 3 | 硅 IP 与 EDA 厂商官方域名根目录 | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Cadence SoC and IP Blogs | [web](https://community.cadence.com/cadence_blogs_8/b/ip) | [Scale-Up Ethernet Ecosystem Ramps Up: Cadence…](https://community.cadence.com/cadence_blogs_8/b/ip/posts/scale-up-ethernet-ecosystem-ramps-up-cadence-esun-controller-ip-available) | 1 | 1 | 3 | 接口 IP 与高速互连技术文章官方发布索引页 | [查看档案](companies/Cadence%20SoC%20and%20IP%20Blogs.md) |
 | Cambricon | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Cambricon.md) |
-| Caterpillar | [机构官网](https://www.caterpillar.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | • 全球工程机械与数据中心表后供电燃机/内燃机核心制造商（NYSE: CAT）。 | [查看档案](companies/Caterpillar.md) |
+| Caterpillar | [website](https://www.caterpillar.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | — | [查看档案](companies/Caterpillar.md) |
 | Cerebras Systems Inc. | [website](https://cerebras.ai/)、[website](https://investors.cerebras.ai/) | [Cerebras Systems Q3 2026 Earnings Release (SE…](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm) +1 | 1 | 2 | 2 | 晶圆级 AI 算力公司官网 CIK 0002021728 财报归属主体 | [查看档案](companies/Cerebras%20Systems%20Inc..md) |
 | Cloudflare | [Official Site](https://www.cloudflare.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 全球边缘网络与 Serverless 执行云平台，旗下 Cloudflare R2 主打 \$0.015/GB/月零出口费对象存储。 | [查看档案](companies/Cloudflare.md) |
 | Conductor (Melty Labs) | [Official Site](https://conductor.build/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | AI 编程多 Agent 并行编排客户端开发商（YC S24），2026年3月完成 Spark 与 Matrix 领投的 2,200 万美元… | [查看档案](companies/Conductor%20%28Melty%20Labs%29.md) |
@@ -138,7 +138,7 @@
 | DeepSeek API Docs | [Web](https://api-docs.deepseek.com/) | [Models & Pricing \| DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing) +1 | 1 | 2 | 2 | — | [查看档案](companies/DeepSeek%20API%20Docs.md) |
 | DeepSeek（深度求索） | [GitHub](https://github.com/deepseek-ai)、[Official Website](https://www.deepseek.com/) | [DeepInfer: High-performance, large-scale infe…](https://github.com/deepseek-ai/DeepInfer/blob/main/README.md) +2 | 2 | 3 | 6 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Doosan Enerbility | [机构官网](https://www.doosanenerbility.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | • 韩国重型能源装备与核电/燃机锻造龙头（KRX: 034020），全球第 5 家掌握独立 H 级重型燃气轮机设计与超合金涡轮叶片制造的主机… | [查看档案](companies/Doosan%20Enerbility.md) |
-| Dropbox | [Official Site](https://www.dropbox.com/) | [SigV4 authentication is surprisingly complica…](https://www.tigrisdata.com/blog/sigv4/) +4 | 5 | 5 | 4 | — | [查看档案](companies/Dropbox.md) |
+| Dropbox | [Official Site](https://www.dropbox.com/) | [The Most Expensive ClickHouse Query Is the Re…](https://www.tigrisdata.com/blog/clickhouse-zero-egress/) +14 | 15 | 15 | 6 | — | [查看档案](companies/Dropbox.md) |
 | DuPont | [Official IR / SEC Filings](https://www.investors.dupont.com/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF)… | [查看档案](companies/DuPont.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Ecolab | [Official IR / SEC Filings](https://www.ecolab.com/investors) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electro… | [查看档案](companies/Ecolab.md) |
@@ -181,7 +181,7 @@
 | Nuvia | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Nuvia.md) |
 | nVent Electric | [Investor Relations](https://investors.nvent.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/nVent%20Electric.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA GB200 NVL72 Official Architecture & Sp…](https://www.nvidia.com/en-sg/data-center/gb200-nvl72/) +2 | 3 | 3 | 10 | — | [查看档案](companies/NVIDIA.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) | 1 | 1 | 3 | • 总部位于德克萨斯州圣安东尼奥的交钥匙（Turnkey）分布式微电网与表后主力电源开发商；联合创始人兼首席商务官 Antti Ekqvis… | [查看档案](companies/OnePWR%20Solutions.md) |
+| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) | 1 | 1 | 3 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OPPO | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OPPO.md) |
 | Oracle | [机构官网](https://www.oracle.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天… | [查看档案](companies/Oracle.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。 | [查看档案](companies/Orbit%20Alpha.md) |
@@ -210,7 +210,8 @@
 | Tenaga Nasional Berhad (TNB) | [TNB Official Site](https://www.tnb.com.my/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 马来西亚国家电网运营商与算力供电核心审批方。 | [查看档案](companies/Tenaga%20Nasional%20Berhad%20%28TNB%29.md) |
 | thyssenkrupp nucera AG & Co. KGaA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/thyssenkrupp%20nucera%20AG%20%26%20Co.%20KGaA.md) |
 | thyssenkrupp nucera Official Website | [web](https://www.thyssenkrupp-nucera.com/) | [thyssenkrupp nucera to supply 150 MW of scalu…](https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/thyssenkrupp-nucera-to-supply-150-mw-of-scalumr-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable) +1 | 2 | 2 | 4 | — | [查看档案](companies/thyssenkrupp%20nucera%20Official%20Website.md) |
-| Tigris Data | [official\_site](https://www.tigrisdata.com/)、[GitHub](https://github.com/tigrisdata) | [The Most Expensive ClickHouse Query Is the Re…](https://www.tigrisdata.com/blog/clickhouse-zero-egress/) +3 | 4 | 4 | 4 | — | [查看档案](companies/Tigris%20Data.md) |
+| Tigris Data | [Website](https://www.tigrisdata.com/)、[GitHub](https://github.com/tigrisdata) | [The Most Expensive ClickHouse Query Is the Re…](https://www.tigrisdata.com/blog/clickhouse-zero-egress/) +5 | 6 | 6 | 6 | — | [查看档案](companies/Tigris%20Data.md) |
+| Tigris Object Storage Blog | [official\_blog](https://www.tigrisdata.com/blog/) | [SigV4 authentication is surprisingly complica…](https://www.tigrisdata.com/blog/sigv4/) | 1 | 1 | 1 | — | [查看档案](companies/Tigris%20Object%20Storage%20Blog.md) |
 | Together AI | [Official Site](https://www.together.ai/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 头部开源大模型推理与训练云平台，2024年12月全资收购 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照… | [查看档案](companies/Together%20AI.md) |
 | TSMC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/TSMC.md) |
 | Turbalance | [机构官网](https://www.turbalabs.com/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • AI 基础设施性能仿真与优化软件公司（数字孪生、GPU 吞吐与路由调优），帕洛阿尔托 / 海德堡；非交换芯片厂商。 • 与 LBNL 合… | [查看档案](companies/Turbalance.md) |
@@ -220,7 +221,7 @@
 | Veolia | [Official IR](https://www.veolia.com/en/veolia-group/finance) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Veolia Water Technologies (HPD) 垄断全球高盐浓水强制循环蒸发结晶零液体排放 (ZLD) 系统，2025… | [查看档案](companies/Veolia.md) |
 | Vertiv Holdings | [Investor Relations](https://investors.vertiv.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/Vertiv%20Holdings.md) |
 | Winbond Electronics | [website](https://www.winbond.com/) | [Winbond Announces Q3 2026 Business Results](https://www.winbond.com/hq/about-winbond/news-and-events/news/news00593.html?__locale=en) | 1 | 1 | 2 | 华邦电子股份有限公司官方投资者与新闻发布站 | [查看档案](companies/Winbond%20Electronics.md) |
-| WNT Energy Inc. | [website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +2 | 4 | 3 | 9 | WNT Energy Inc. 官网入口 | [查看档案](companies/WNT%20Energy%20Inc..md) |
+| WNT Energy Inc. | [website](https://www.wntenergy.ca/) | [WNT Energy Inc. Corporate Profile & Dongfang …](https://www.wntenergy.ca/) +1 | 4 | 2 | 9 | WNT Energy Inc. 官网入口 | [查看档案](companies/WNT%20Energy%20Inc..md) |
 | Xylem | [Official IR / SEC Filings](https://www.xylem.com/en-us/investors/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 2023 年 \$7.5B 全股票收购 Evoqua，提供晶圆厂与数据中心前置 UF/RO/EDI 超纯水撬装站及 Bell & Gosse… | [查看档案](companies/Xylem.md) |
 | YMTC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/YMTC.md) |
 | 中科星图 | [机构官网](https://www.geovis.com.cn/) | [中科星图股份有限公司关于拟与关联方共同投资设立参股公司暨关联交易的公告](http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/688568_20261016_SZAU.pdf) | 1 | 1 | 3 | • 数字地球与空天信息软件企业，科创板上市。 • 业务覆盖特种领域、智慧政府、气象生态及云服务。 • 市值约200亿元（2026年口径），未… | [查看档案](companies/%E4%B8%AD%E7%A7%91%E6%98%9F%E5%9B%BE.md) |
@@ -247,7 +248,7 @@
 | Seraphim Space | [机构官网](https://seraphim.vc/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) | 1 | 1 | 3 | • 全球领先的太空科技（SpaceTech）专项风险投资基金与行业研究机构。 • 每季度发布权威《Seraphim SpaceTech In… | [查看档案](funds/Seraphim%20Space.md) |
 | SoftBank Group Corp. | [Official Website](https://group.softbank/) | [SoftBank Group Corp.: SB Energy Announces Pub…](https://group.softbank/en/news/press/20260902) | 1 | 1 | 3 | SB Energy 母公司及 Stargate 生态发起方 | [查看档案](funds/SoftBank%20Group%20Corp..md) |
 | SoftBank Group Corp. Official Website | [website](https://group.softbank/en/) | [SoftBank Group Corp. Financial Report Q2 FY20…](https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf) | 1 | 1 | 2 | 软银集团官网入口 | [查看档案](funds/SoftBank%20Group%20Corp.%20Official%20Website.md) |
-| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | Startup School Taipei 对谈官方视频发布频道 | [查看档案](funds/Y%20Combinator.md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [RATLOG: Reusable heavy-lift rockets powered b…](https://www.ycombinator.com/launches/Vkz-ratlog-reusable-heavy-lift-rockets-powered-by-an-engine-with-90-fewer-parts) | 1 | 1 | 2 | — | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)

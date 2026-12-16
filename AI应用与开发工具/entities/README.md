@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 87 | 65 | 53 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 117 | 219 | 66 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 88 | 66 | 54 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 117 | 223 | 70 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 45 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -76,6 +76,7 @@
 | SaaStr | [website](https://www.saastr.com/) | [查看档案](companies/SaaStr.md) |
 | Safran Tech | [Official Website](https://www.safran-group.com/) | [查看档案](companies/Safran%20Tech.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [查看档案](companies/Shopify.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [查看档案](people/Sources%20Podcast.md) |
 | SpaceX | [SpaceXSI / xAI 官方域](https://x.ai/) | [查看档案](companies/SpaceX.md) |
 | Stably AI | [GitHub](https://github.com/stablyai) | [查看档案](companies/Stably%20AI.md) |
 | Stably AI (Orca) | [Official Site](https://orca.dev/) | [查看档案](companies/Stably%20AI%20%28Orca%29.md) |
@@ -106,7 +107,7 @@
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +2 | 3 | 3 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshelman (X) | [X](https://x.com/joshelman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40joshelman%20%28X%29.md) |
 | @reidhoffman (X) | [X](https://x.com/reidhoffman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40reidhoffman%20%28X%29.md) |
-| Alex Heath | [podcast](https://sources.news/)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex)、[youtube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +6 | 7 | 7 | 11 | 发布完整访谈视频与短视频切片 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex)、[youtube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +7 | 8 | 8 | 11 | 发布完整访谈视频与短视频切片 | [查看档案](people/Alex%20Heath.md) |
 | Ali Ghodsi | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ali%20Ghodsi.md) |
 | Andrew Mager | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Andrew%20Mager.md) |
 | Anish Acharya | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Anish%20Acharya.md) |
@@ -180,6 +181,7 @@
 | Sasha Sheng | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sasha%20Sheng.md) |
 | Shuyue Hu (胡舒悦) | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Shuyue%20Hu%20%28%E8%83%A1%E8%88%92%E6%82%A6%29.md) |
 | SolidBoris | [Official Site](https://solidboris.com/) | [Dassault Systèmes Will Charge for AI by Usage…](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing) | 1 | 1 | 2 | • CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXP… | [查看档案](people/SolidBoris.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [AI CEO says agents can do the work of 10 extr…](https://www.youtube.com/shorts/vHfFV46xFJQ) | 1 | 1 | 0 | — | [查看档案](people/Sources%20Podcast.md) |
 | Steven Sinofsky | — | 待补 | 1 | 0 | 0 | — | [查看档案](people/Steven%20Sinofsky.md) |
 | Sydney Runkle | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sydney%20Runkle.md) |
 | Tuhin Srivastava | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Tuhin%20Srivastava.md) |
@@ -225,7 +227,7 @@
 | Databricks | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Databricks.md) |
 | Daytona | [Official Site](https://www.daytona.io/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 专注亚百毫秒级（\<100ms）AI Agent 专用代码执行沙盒基础设施，2026年10月完成 FirstMark 领投的 6,000 万… | [查看档案](companies/Daytona.md) |
 | DCVC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/DCVC.md) |
-| Dropbox | [Official Site](https://www.dropbox.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 1 | 2 | 8 | — | [查看档案](companies/Dropbox.md) |
+| Dropbox | [Official Site](https://www.dropbox.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +5 | 5 | 6 | 8 | — | [查看档案](companies/Dropbox.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Emmi AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Emmi%20AI.md) |
 | Engineering at Meta | [website](https://engineering.fb.com/) | [How Meta Used AI to Map Tribal Knowledge in L…](https://engineering.fb.com/2026/04/06/developer-tools/how-meta-used-ai-to-map-tribal-knowledge-in-large-scale-data-pipelines/) | 1 | 1 | 3 | — | [查看档案](companies/Engineering%20at%20Meta.md) |
@@ -304,7 +306,7 @@
 | T3 Code | [Official Site](https://t3.codes/) | [pingdotgg/t3code GitHub Repository & README (…](https://github.com/pingdotgg/t3code) +2 | 1 | 3 | 3 | T3 Code 产品主页 | [查看档案](companies/T3%20Code.md) |
 | Team Beef Studios | [Official Site](https://www.teambeefvr.com/) | [Team Beef - VR Game Ports & Mods](https://www.teambeefvr.com/) | 1 | 1 | 2 | 2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引… | [查看档案](companies/Team%20Beef%20Studios.md) |
 | The Pragmatic Engineer | [Substack](https://newsletter.pragmaticengineer.com/) | [How Anthropic builds software in 2026 with Ka…](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) | 1 | 1 | 3 | Gergely Orosz 创办的软件工程深度通讯与播客平台 | [查看档案](companies/The%20Pragmatic%20Engineer.md) |
-| Tigris Data | [official\_site](https://www.tigrisdata.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +4 | 1 | 5 | 8 | — | [查看档案](companies/Tigris%20Data.md) |
+| Tigris Data | [Website](https://www.tigrisdata.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +4 | 1 | 5 | 8 | — | [查看档案](companies/Tigris%20Data.md) |
 | Together AI | [Official Site](https://www.together.ai/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 头部开源大模型推理与训练云平台，2024年12月全资收购 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照… | [查看档案](companies/Together%20AI.md) |
 | TypeSafe AI | [机构官网](https://typesafe.ai/)、[web](https://docs.typesafe.ai/) | [Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) +6 | 2 | 7 | 4 | • System One 决策模型 Jev 开发商，本论文以其模型与公开 JevBench 分数作为对标基线。 TypeSafe Docs | [查看档案](companies/TypeSafe%20AI.md) |
 | Uber | [Official Site](https://www.uber.com/)、[Uber Blog](https://www.uber.com/us/en/blog/) | [How Uber Evals 1 Million Agent Skill Invocati…](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) | 1 | 1 | 3 | Uber 企业官网 Uber 官方博客主页 | [查看档案](companies/Uber.md) |
@@ -312,7 +314,7 @@
 | Vercel | [Official Site](https://vercel.com/) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) +5 | 1 | 6 | 4 | Next.js 与 v0 缔造者，聚焦前端云与自驱动 Agent 基础设施平台。 | [查看档案](companies/Vercel.md) |
 | Volupe | [Official Website](https://volupe.com/) | [AI agents for Simcenter STAR-CCM+ via MCP](https://volupe.com/simcenter-ai-agents/) | 1 | 1 | 2 | 提供 Simcenter 软件许可与欧洲托管开源 LLM Token 包 | [查看档案](companies/Volupe.md) |
 | WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [Scott Wu: Invest Like the Best Ep. 502 Full T…](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the) | 1 | 1 | 2 | 非原始版权方，仅作第 502 期完整逐字稿文本取证入口 | [查看档案](companies/WhipScribe.md) |
-| Xometry | [Official Website](https://www.xometry.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | 1 | 1 | 1 | Xometry 官网主体入口 | [查看档案](companies/Xometry.md) |
+| Xometry | [Corporate Website](https://www.xometry.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | 1 | 1 | 1 | — | [查看档案](companies/Xometry.md) |
 | YC Labs | [GitHub](https://github.com/yc-software) | [yc-software/qm README & Architecture](https://github.com/yc-software/qm) +2 | 1 | 3 | 2 | 官方代码托管组织 | [查看档案](companies/YC%20Labs.md) |
 | 视启未来 (Visincept) | [Official Site](https://visincept.com/) | [EgoTwin: High-Quality Ego 3D Hand Alignment E…](https://visincept.com/en/engine/egotwin) | 1 | 1 | 3 | IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。 | [查看档案](companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) |
 
@@ -330,7 +332,7 @@
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Hercules raises \$41M Series A led by General …](https://hercules.app/blog/series-a) | 1 | 1 | 2 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |
 | NEA | [official\_site](https://www.nea.com/) | [Factory: The Platform for Agent-Native Develo…](https://www.nea.com/blog/factory-the-platform-for-agent-native-development) | 1 | 1 | 3 | New Enterprise Associates（1977 年创立，多阶段科技与医疗 VC；官方洞察与投资备忘主站） | [查看档案](funds/NEA.md) |
 | Spark Capital | [机构官网](https://www.sparkcapital.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 美国一线风险投资机构，横跨早期与成长期科技投资。 • 2025年10月领投Tigris Data 2500万美元A轮融资，一年后迎3.5… | [查看档案](funds/Spark%20Capital.md) |
-| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [The FDE Playbook for AI Startups with Bob McG…](https://www.youtube.com/watch?v=Zyw-YA0k3xo) +2 | 3 | 3 | 5 | Startup School Taipei 对谈官方视频发布频道 | [查看档案](funds/Y%20Combinator.md) |
+| Y Combinator | [YouTube](https://www.youtube.com/@ycombinator) | [The FDE Playbook for AI Startups with Bob McG…](https://www.youtube.com/watch?v=Zyw-YA0k3xo) +2 | 3 | 3 | 5 | — | [查看档案](funds/Y%20Combinator.md) |
 
 <a id="labs"></a>
 ## 🏛️ 实验室、高校与机构平台 (Labs & Institutions)

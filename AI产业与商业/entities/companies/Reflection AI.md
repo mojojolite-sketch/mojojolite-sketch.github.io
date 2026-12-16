@@ -12,7 +12,7 @@ Reflection AI 成立于 2024 年，总部位于美国纽约市，并在旧金山
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [A quiet investor’s \$10 billion bet on AI, chips, and defense（Disruptive 创始人 Alex Davis 专访：百亿美元重仓 AI、芯片与国防及拒绝「AI 文化」）](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)
+### [Disruptive 创始人 Alex Davis 专访：30 人执掌百亿美元基金重仓 AI 与国防，警示高杠杆数据中心与 SPV 乱象](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)
 
 2026-11-03 · 来源：Sources (Alex Heath) · 状态：有来源缺口
 
@@ -25,7 +25,7 @@ Reflection AI 成立于 2024 年，总部位于美国纽约市，并在旧金山
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Disruptive 新一期 100 亿美元基金的 LP 构成、管理费率与附带权益比例，以及历史 94.1% 净 IRR 对应的审计口径与 DPI 明细均未公开披露。 [线索](https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet)（关联：[《A quiet investor’s \$10 billion bet on AI, chips, and defense（Disruptive 创始人 Alex Davis 专访：百亿美元重仓 AI、芯片与国防及拒绝「AI 文化」）》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
-- `not_disclosed`：Alex Davis 提及二级市场 SPV 存在潜在资金未实际投出风险，但访谈中明确说明未提供具体欺诈案例与涉事机构名单。 [线索](https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet)（关联：[《A quiet investor’s \$10 billion bet on AI, chips, and defense（Disruptive 创始人 Alex Davis 专访：百亿美元重仓 AI、芯片与国防及拒绝「AI 文化」）》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
+- `not_disclosed`：Disruptive 新一期 100 亿美元基金的 LP 构成、管理费率与附带权益比例，以及历史 94.1% 净 IRR 对应的审计口径与 DPI 明细均未公开披露。 [线索](https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet)（关联：[《Disruptive 创始人 Alex Davis 专访：30 人执掌百亿美元基金重仓 AI 与国防，警示高杠杆数据中心与 SPV 乱象》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
+- `not_disclosed`：Alex Davis 提及二级市场 SPV 存在潜在资金未实际投出风险，但访谈中明确说明未提供具体欺诈案例与涉事机构名单。 [线索](https://sources.news/p/alex-davis-disruptive-ai-10-billion-bet)（关联：[《Disruptive 创始人 Alex Davis 专访：30 人执掌百亿美元基金重仓 AI 与国防，警示高杠杆数据中心与 SPV 乱象》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)）
 
-- [《A quiet investor’s \$10 billion bet on AI, chips, and defense（Disruptive 创始人 Alex Davis 专访：百亿美元重仓 AI、芯片与国防及拒绝「AI 文化」）》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已定位并核实 2026-11-30 YouTube Shorts 片段（WJc4B5VD88Q）对应的上游一手完整访谈（Sources 2026-11-03 发布），并补充核查未覆盖主体 Reflection AI 的创立背景、250 亿美元 C 轮估值与 Beam 开放权重模型进展，以及 Groq 与 Nvidia 200 亿美元授权交易后的主体定位。
+- [《Disruptive 创始人 Alex Davis 专访：30 人执掌百亿美元基金重仓 AI 与国防，警示高杠杆数据中心与 SPV 乱象》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已定位并核实 2026-11-30 YouTube Shorts 片段（WJc4B5VD88Q）对应的上游一手完整访谈（Sources 2026-11-03 发布），并补充核查未覆盖主体 Reflection AI 的创立背景、250 亿美元 C 轮估值与 Beam 开放权重模型进展，以及 Groq 与 Nvidia 200 亿美元授权交易后的主体定位。

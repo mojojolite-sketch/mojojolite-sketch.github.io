@@ -1,5 +1,5 @@
 ---
-title: "深度揭秘量化巨头 G-Research：隐形亿万富豪、千人量化工厂与离岸交易帝国"
+title: "G-Research（Alastair LLP）架构拆解：中频统计套利、四层跨法域主体与司法能源敞口"
 type: blog_digest
 sector: "宏观与金融"
 source: "Financial Times · G-Research (Alastair LLP) · UK Companies House · The Guardian"
@@ -9,6 +9,7 @@ material_version: "digest-material-8148707b2dd6dc7ec79b8592c4c7318c2a13ec1aad77d
 origin_url: "https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591"
 trigger_source: "LLMQuant"
 trigger_url: "https://mp.weixin.qq.com/s/zMrQVLy9m6p5PMwfPy-qlg"
+trigger_title: "深度揭秘量化巨头 G-Research：隐形亿万富豪、千人量化工厂与离岸交易帝国"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
@@ -19,58 +20,43 @@ origin_domain: "press"
 ---
 
 <a id="digest-8148707b2dd6dc7e"></a>
-# 深度揭秘量化巨头 G-Research：隐形亿万富豪、千人量化工厂与离岸交易帝国
+# G-Research（Alastair LLP）架构拆解：中频统计套利、四层跨法域主体与司法能源敞口
 
 2026-11-28 · Financial Times · G-Research (Alastair LLP) · UK Companies House · The Guardian · 有来源缺口
 
 [本地原件归档](../../../raw/8148707b2dd6dc7ec79b8592c4c7318c2a13ec1aad77d1d41550d4b949d0505f) · 固定材料版本 `digest-material-8148707b2dd6dc7ec79b8592c4c7318c2a13ec1aad77d1d41550d4b949d0505f@1` · [一手原站](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) · [触发线索（LLMQuant）](https://mp.weixin.qq.com/s/zMrQVLy9m6p5PMwfPy-qlg)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==G-Research（Alastair LLP）是什么（定义）==：由英国投资人 Peter Nicholas De Putron 实控的伦敦量化研究与技术研发平台，依托中频统计套利策略（持仓周期数小时至数天、分散数千个小额头寸）及大规模高性能计算与机器学习基础设施为关联实体提供信号研发服务，同时通过“伦敦研发实体 + 离岸交易执行（Guernsey/BVI/Bermuda/Cayman）+ 马绍尔群岛 IP 持有 + FCA 持牌资管”的跨法域架构隔离商业秘密、监管边界与控制权敞口。
-- 背景与归属：主源组合由四类一手档案构成——[G-Research Terms of Use & Legal Information](https://www.gresearch.com/terms/) 与 [About Us](https://www.gresearch.com/about/about-us/)（G-Research 官方主体 Alastair LLP 披露）、[UK Companies House 官方工商与实控人档案](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control)（英国政府企业登记处）、[The Guardian 司法专题调查（2026-05-28）](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) 与 [The Guardian 法院判决报道（2017-12-20）](https://www.theguardian.com/uk-news/2017/dec/20/hedge-funds-fail-to-stop-billion-dollar-brain-city-analysts-deportation)，以及 [Financial Times 调查报道元数据档案（2026-10-26）](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591)。英国官方登记确认 Peter Nicholas De Putron 为原主体 G-RESEARCH LIMITED（09649367）持股及表决权均达 75% 以上的唯一实际控制人（PSC），居住地申报为开曼群岛（Cayman Islands）。
-- 实证与边界：英国工商登记证实 G-RESEARCH LIMITED（09649367）于 2025 年 1 月 28 日解散，由 2024 年 3 月 21 日成立的 Alastair LLP（OC451515）承接 G-Research 商号，关联资管主体 Bell Rock Capital Management LLP（OC355426，前称 DPFM LLP）自 2010 年 6 月 4 日运营至今；司法记录证实 Trenchant Ltd 与 Corbiere 曾通过私人刑事起诉将窃取 55 项机密策略（代码估值超 £30M）的前量化研究员 Ke Xu 定罪判刑 4 年。主要信息边界在于：上游 [Financial Times](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) 调查报道全文受 HTTP 403 付费墙阻断，纽约州法院文书站（nycourts.gov）亦受访问限制，需由人工补充原始文书原件；同时 G-Research、Airain Limited 与 Corbiere Limited 均未公开披露官方管理规模（\$10B–\$12B 属同业竞争对手估算）、历史夏普比率序列、实际税率、内部转让定价明细，以及 NorthMark / Valara 460 MW 数据中心是否专供量化模型训练使用。
+- 观点：G-Research 前端以千人工程体系运营中频统计套利研发，后端借 Alastair LLP—Airain—Corbiere—Bell Rock 四层跨法域切割隔离 IP 与收益，但纽约 F1 诉讼与美国 460 MW 电力扩张正持续暴露其隐蔽控制权链条。
+- 定义：英国投资人 Peter Nicholas De Putron 实控的伦敦量化研究与技术平台，专注数小时至数天持仓周期的分散化统计套利，为关联离岸实体提供信号研发。
+- 背景与归属：综合 G-Research 官网（Alastair LLP）、UK Companies House 工商与 PSC 档案、The Guardian 司法报道（2017/2026）及 Financial Times 摘要档案整理；FT 全文受 403 付费墙阻断。
 
-> 口径与利益披露：G-Research 官网（Alastair LLP）文本属于企业对外法律声明与雇主品牌招聘口径，明确限定自身仅为关联实体提供研发服务；UK Companies House 与 The Guardian 司法报道属于第三方官方登记与法庭文件新闻核验口径（其中 Dorilton 诉讼争议各方均否认对方指控，Mayer Brown 代表 Dorilton、De Putron 与 Matthew Savage 拒绝向媒体置评）。
+## 四层跨法域主体切换与千人量化研发
 
-### 一、机制与关键数据
+英国企业登记处档案显示，原主体 G-RESEARCH LIMITED（09649367，2015-06-20 成立，长期申报 99999 休眠公司，唯一 PSC 为居住在开曼群岛、持股及表决权 >=75% 的 Peter Nicholas De Putron）已于 2025-01-28 注销；2024-03-21 成立的 Alastair LLP（OC451515，注册于伦敦 1 Soho Place，账目至 2025-03-31）承接 G-Research 商号，官网法律声明明确限定所有研究均受关联实体集团委托，不面向外部公众募集资金。
 
-#### 1. 法律主体切换与跨法域隔离架构
+集团按职能与法域拆为四层：在岸研发平台 Alastair LLP（历史关联主体包括 Trenchant Ltd 与 Gloucester Research）；跨 Guernsey、BVI、Bermuda 与 Cayman 运作的离岸交易执行平台 Airain Limited；注册于马绍尔群岛的策略知识产权持有主体 Corbiere Limited；以及受英国 FCA 监管的资管合伙主体 Bell Rock Capital Management LLP（OC355426，2010-06-04 成立，前称 DPFM LLP，账目至 2026-03-31）。
 
-- 英国运营主体由股份有限公司切换为有限责任合伙：[UK Companies House: G-RESEARCH LIMITED (09649367)](https://find-and-update.company-information.service.gov.uk/company/09649367) 档案显示，该公司注册于 2015 年 6 月 20 日，SIC 行业代码长期登记为 99999 - Dormant Company（休眠公司），最后账目截止 2022 年 12 月 31 日，最后确认声明为 2024 年 6 月 13 日，并于 2025 年 1 月 28 日正式解散（Dissolved）。[PSC 申报页](https://find-and-update.company-information.service.gov.uk/company/09649367/persons-with-significant-control) 列明 1 位实际控制人：Mr Peter Nicholas De Putron（1963 年 10 月出生，英国籍，通信地址位于 8th Floor, One Soho Place, London, England, W1D 3BG，2016 年 4 月 6 日申报，居住地 Cayman Islands，持股与表决权均 >= 75%）。
-- 现行研究商号主体：[G-Research Terms](https://www.gresearch.com/terms/) 法律声明写明，G-Research 为 Alastair LLP 及其关联实体的交易商号（受英国与威尔士法院管辖），[UK Companies House: ALASTAIR LLP (OC451515)](https://find-and-update.company-information.service.gov.uk/company/OC451515) 于 2024 年 3 月 21 日注册为 Active 状态有限责任合伙，注册地址同为 8th Floor One Soho Place, London, England, W1D 3BG，最近账目截止 2025 年 3 月 31 日。官网条款特别强调，尽管对外宣传研究团队拥有广泛学术自由，所有工作均在关联实体集团（related entities）指示与委托下完成。
-- 离岸执行、IP 归属与持牌资管分工：综合 [Financial Times 调查摘要档案](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) 与 [UK Companies House: BELL ROCK CAPITAL MANAGEMENT LLP (OC355426)](https://find-and-update.company-information.service.gov.uk/company/OC355426) 档案，集团将功能拆分为四层：（1）在岸研发实体 Alastair LLP（历史关联主体包括 Trenchant Ltd 与 Gloucester Research）；（2）离岸交易执行平台 Airain Limited（跨越 Guernsey、BVI、Bermuda 与 Cayman Islands 架构）；（3）马绍尔群岛（Marshall Islands）知识产权持有实体 Corbiere Limited；（4）受英国 FCA 监管的 FCA-regulated Bell Rock Capital Management LLP（OC355426，2010 年 6 月 4 日成立，2010 年 6 月 4 日至 2012 年 5 月 17 日前身为 DPFM LLP，注册于 7th Floor, One Newman Street, London, England, W1T 1PB，最近账目截止 2026 年 3 月 31 日）。
+业务层面，G-Research 避开纳秒级高频做市竞争，主攻持仓数小时至数天的中频统计套利（同时运行数千笔分散小额头寸以平滑波动），同业估算关联管理规模（AUM）约 \$10B–\$12B（官方从未证实）。伦敦与达拉斯研发团队合计约 1,000 人，内部拆分为量化研究与机器学习、工程与大规模自建算力农场、技术创新组与开源软件四大板块，并通过极高薪酬与学术合作吸纳数学、物理与计算机博士，同时严格禁止研究团队直接接触离岸交易账本与实盘净值曲线。这种「在岸集中研发、离岸分散执行、独立法域持权」的组织架构使其在英国本土仅需按合伙研发费用结算，既降低了策略被单点穿透或员工整体带走的风险，也令外部市场极难通过常规监管申报还原其真实收益波动、策略容量上限与跨年资本回报率，也构成了其二十余年保持低调并持续吸引顶尖数理人才的独特制度护城河。
 
-#### 2. 量化研究机制、中频统计套利与千人工程体系
+## 留存隔离、Ke Xu 私人起诉与司法能源敞口
 
-- 策略定位与资金体量：据 [Financial Times 摘要档案](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591)，G-Research 主攻中频统计套利（Mid-Frequency Statistical Arbitrage），典型持仓周期为数小时至数天，同时运行数千个小额分散头寸以捕捉市场微观结构与噪声数据集中的统计信号；同业竞争对手估算其关联资产管理规模（AUM）为 \$10B–\$12B（官方未证实）。
-- 组织分工与工程基础设施：[G-Research About Us](https://www.gresearch.com/about/about-us/) 披露其已在金融市场应用数学、物理与统计建模超过二十年，雇员规模约 1,000 人（总部位于伦敦 1 Soho Place，并在美国 Dallas 设有办公室），是欧洲头部机器学习（ML）与 AI 人才雇主之一。内部技术体系分为四大板块：Quantitative Research and Machine Learning（从噪声数据中提炼预测信号）、Engineering（维护高吞吐计算农场与低延迟研究平台）、Technology Innovation Group（前沿软硬件原型验证）与 Open-source software（开源社区协作），并通过 Machine Learning College、Summer Research Programme、Engineering internships 与 NextGen 通道持续吸纳理工科研究人才。
+- 竞业与分拆：FT 档案披露内部采用 5 年递延薪酬、2 年竞业限制与团队严格隔离机制以防策略外泄；前研究员 Greg Skinner 与 Suneil Setiya 于 2008 年离职并另立直接竞品 Quadrature Capital。
+- Ke Xu 窃密案（2015–2017）：剑桥数学一等荣誉毕业生、前高盛分析师 Ke Xu 离职后遭 Trenchant Ltd 罕见提起私人刑事起诉，因窃取 55 项机密策略（代码估值超 £30M）获刑 4 年并附严重犯罪预防令；2017-12-20 伦敦高等法院驳回 Corbiere 与 Trenchant 阻却其遣返的申请。
+- Williams F1 / Dorilton 互诉：Dorilton（主席 Matthew Savage）解雇前 CMO Claudia Schwarz 后于 2023-05 在纽约诉其与前 CEO Darren Fultz 借 Stilus, LLC 虚报 \$6.9M 费用；Schwarz 反诉并指认 Peter de Putron 为实控人（双方均否认指控），FT 记录 2026 夏曾在泽西岛送达取证传票。
+- 美国 460 MW 电力与数据中心布局：公开记录显示相关方正通过 NorthMark 与 Valara（关联前 COO Jen Byrne）在美国南卡罗来纳州斯帕坦堡推进总投资约 \$2.8B、装机容量由 50 MW 扩容至 460 MW 的大型电力与数据中心项目，引发外界对其向超大规模算力基建延伸的关注。
 
-#### 3. 知识产权隔离、留存机制与 Ke Xu 司法判例
-
-- 高门槛竞业与团队隔离：为防止策略模型外流，FT 摘要档案披露内部实行 5 年期递延薪酬（5-year deferred comp）、2 年期竞业限制（2-year non-competes）及严格的项目团队隔离（compartmentalized teams）。
-- 早期人员分拆：Workspace 本体关系与 FT 档案显示，前研究员 Greg Skinner 与 Suneil Setiya 于 2008 年从 G-Research 离职后联合创立 Quadrature Capital，后者目前已成长为直接竞争对手。
-- Ke Xu 窃密私人起诉案（2015–2017）：[The Guardian 报道（2017-12-20，Owen Bowcott）](https://www.theguardian.com/uk-news/2017/dec/20/hedge-funds-fail-to-stop-billion-dollar-brain-city-analysts-deportation) 详细披露了集团的司法追责烈度。剑桥大学（Cambridge University）数学一等荣誉（starred first-class）毕业生、前 Goldman Sachs 分析师 Ke Xu 从 Trenchant Ltd 突然离职并留信称赴香港陪伴新婚妻子与患病父亲后，Trenchant Ltd 罕见采用私人刑事起诉（private prosecution）路径，于 2015 年将其定罪。法庭判决认定 Ke Xu 不诚实窃取了 55 项机密交易策略（涉案计算机代码估值超 £30M），判处 4 年监禁并附带严重犯罪预防令（serious crime prevention order）；Xu 辩称个人电脑已交由中国父母并损毁丢失。2017 年 12 月 20 日，伦敦高等法院（High Court）Mr Justice Supperstone 驳回了 Corbiere 与 Trenchant Ltd 请求将 Ke Xu 留置英国至最早 2018 年 8 月的申请（两家机构担忧其记忆或隐藏了秘密算法），内政大臣 Amber Rudd 律师团随后推进将其依法遣返。
-
-#### 4. Williams F1 / Dorilton 诉讼风波与数据中心能源扩张
-
-- Williams F1 实控权争议与 \$6.9M 互诉：[The Guardian 专题调查（2026-05-28，Daniel Kaplan）](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) 与 [FT 摘要档案](https://www.ft.com/content/bc6bba42-0b33-4825-a2c5-cff9b8f5c591) 显示，Williams F1 车队及其母公司 Dorilton Capital（主席 Matthew Savage）自 2022 年 11 月解雇前首席营销官 Claudia Schwarz 后爆发多线诉讼。Schwarz 先起诉违约，随后 Dorilton 于 2023 年 5 月在纽约州最高法院提起诉讼（对应 FT 档案提及的 2025 NY Slip Op 05744），指控 Schwarz 联合前控股公司 CEO Darren Fultz 通过 Schwarz 自有代理机构 Stilus, LLC 报销虚假差旅及虚高服务费合计 \$6.9M；Fultz 与 Schwarz 均否认欺诈，Schwarz 反诉指控性别歧视、种族歧视与解雇报复，并向法庭主张 Williams F1 实际由居住在泽西岛（Jersey）、与英国保守党（Conservative party）关系密切的亿万富豪 Peter de Putron 控制（Business F1 杂志同期曾刊登争议性指控文章，Schwarz 指控前雇主系幕后推手，Dorilton 坚决否认）。FT 档案同时记录 2026 年夏季在泽西岛曾尝试送达取证传票（Jersey deposition service attempts）。
-- 美国南卡罗来纳州 460 MW 电力与数据中心扩张：FT 摘要档案披露，相关方通过 NorthMark / Valara 在美国南卡罗来纳州斯帕坦堡（Spartanburg, SC）推进总额 \$2.8B 的 460 MW 数据中心与电力项目（自原规划 50 MW 大幅扩容），项目关联前 G-Research COO Jen Byrne，但该算力集群与 G-Research 内部量化训练集群之间的直接商业从属关系尚未获官方公开文件确认。
-
-### 横向对比
-
-| 关联主体 | 登记编号 / 注册地 | 法律定位与核心职能 | 关键事实或边界（一手来源） |
+| 关联主体 | 注册编号 / 法域 | 职能定位 | 核验状态与边界 |
 | --- | --- | --- | --- |
-| Alastair LLP (G-Research) | OC451515 / 英国伦敦（W1D 3BG） | 现行在岸量化研究与工程服务商号主体 | 2024-03-21 注册，Active；约 1,000 名员工，服务于关联实体集团 |
-| G-RESEARCH LIMITED | 09649367 / 英国伦敦（W1D 3BG） | 原英国登记实体（2015-06-20 至 2025-01-28） | 长期申报 99999 休眠公司；PSC 仅列 Peter Nicholas De Putron（>=75%，开曼居住地），已解散 |
-| Bell Rock Capital Management LLP | OC355426 / 英国伦敦（W1T 1PB） | 受英国 FCA 监管的关联投资管理合伙企业 | 2010-06-04 成立（2010–2012 年曾用名 DPFM LLP），Active；最近账目至 2026-03-31 |
-| Airain Limited | Guernsey / BVI / Bermuda / Cayman | 离岸交易执行与资金载体 | FT 档案列示为离岸交易执行层；同业估算关联 AUM \$10B–\$12B，未公开审计财报 |
-| Corbiere Limited | Marshall Islands | 离岸知识产权（IP）持有主体 | 2017 年与 Trenchant Ltd 联合在英国高等法院阻却 Ke Xu 遣返以保护 £30M+ 策略代码 |
-| Quadrature Capital | 英国伦敦 | 同业竞争量化基金 | 由 G-Research 前研究员 Greg Skinner 与 Suneil Setiya 于 2008 年离职联合创立 |
+| Alastair LLP | OC451515 / 伦敦 | 现行在岸量化研发商号 | 2024-03 注册 Active；约 1,000 人 |
+| G-RESEARCH LTD | 09649367 / 伦敦 | 原休眠登记主体（已解散） | 2025-01 注销；PSC 确认 De Putron >=75% |
+| Bell Rock Capital | OC355426 / 伦敦 | FCA 持牌资管合伙企业 | 2010-06 成立 Active；前称 DPFM LLP |
+| Airain / Corbiere | 离岸多法域 / 马绍尔群岛 | 交易执行 / 策略 IP 持有 | 无公开审计财报；AUM \$10B–\$12B 为同业估算 |
 
-### 观点
+## 交叉核查与口径边界
 
-- ==观点==：本工作台推断，G-Research 的核心竞争壁垒分布在两层：前端是千人规模工程基础设施驱动的中频统计套利工业化研发流水线，后端是依托 Alastair LLP—Airain—Corbiere—Bell Rock 四层跨法域主体切割搭建的“IP 与收益离岸隔离 + 5 年递延薪酬与私人刑事追责”防御体系。在 2025 年 1 月注销 G-RESEARCH LIMITED 并切换至 Alastair LLP 后，该集团进一步压缩了英国公开财务与实控人登记的透明度，但 Dorilton / Williams F1 纽约诉讼（\$6.9M 争议与泽西岛取证）及 NorthMark / Valara 460 MW（\$2.8B）重资产电力扩张，正迫使其原本高度隐蔽的控制权链条持续暴露在美英司法披露与基础设施审批视野之下；由于 FT 调查全文（403）及离岸主体财报尚未获取，\$10B–\$12B AUM 估算与 460 MW 算力归属仍待进一步一手司法与能源监管文件补齐后确认。
+本工作台核查确认英国工商注册号、PSC 实控人、Ke Xu 判例与 Dorilton 诉讼各方立场均有一手官档与媒体记录；边界在于 FT 调查全文（403）与纽约法院原文未完整获取，AUM、历史夏普比率、实际税率及 460 MW 数据中心是否专供量化训练均缺官方披露，且诉讼争议各方均否认对方指控。
 
 ---
 

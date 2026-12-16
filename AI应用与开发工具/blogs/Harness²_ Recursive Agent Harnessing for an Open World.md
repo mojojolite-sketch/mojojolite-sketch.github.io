@@ -27,82 +27,38 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 [本地原件归档](../../../raw/8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5) · 固定材料版本 `digest-material-8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5@1` · [一手原站](https://github.com/google-research/harness2) · [触发线索（冰河技术）](https://mp.weixin.qq.com/s/HCt_zSiOiLYSv-yEjrz70A)
 
+## 观点
+
+- 观点：Google Research 与西北大学联合推出的 Harness² 证明，在锁死模型权重时通过无真值行为对比与跨任务经验库在线进化 8 类执行壳组件可稳定提分，但主表优异涨幅包含强模型 Claude Opus 4.8 担任默认外置编辑器的红利，且多倍探测开销使其更适配高客单异步任务。
+- 定义：Harness² 是一款面向开放世界的双层递归智能体执行壳进化框架，通过任务级 Propose-Probe-Compose 与元层经验库在线修改 8 类运行时文件组件。
+- 背景与归属：论文为 `arXiv:2610.14224`，由西北大学与 Google Cloud AI Research 联合发布，开源仓库 `google-research/harness2` 采用 Apache 2.0 协议，明确声明为非官方科研原型。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_8339b1f6_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-## 观点
-
-- ==观点==：==锁死模型权重时，以行为对比和经验库进化执行壳==可稳定提分，但主表收益依赖强模型担任外置编辑器。
-- ==定义==：Harness² 通过==任务级 Propose-Probe-Compose 与元层经验库==在线修改 8 类运行时文件组件。
-- 背景与归属：西北大学与 Google Cloud AI Research 联合发布（arXiv:2610.14224）；场景与利益：Apache 2.0 科研原型，非官方产品。
-
 ## 双层递归机制与八大可编辑组件
 
-Harness² 将智能体拆分为权重冻结的底层模型 M 与可编辑的执行外壳 H（Agent = Model + Harness），针对真实开放世界（open world）任务不可预知、缺少标准答案验证器（ground-truth verifier）的痛点，建立两层嵌套递归循环。
+- 文件级八组件拆解（上下文与工具）：执行壳暴露上下文构建（`systemprompt.md`、`guardrails.md`、`LongTermMEMORY.md`、按需加载 `skills/<n>/SKILL.md`）与工具接口（`tool_guidance.md` 及 Python `scripts/<name>.py`）。
+- 文件级八组件拆解（委派与中间件）：同时解耦任务委派（独立上下文的 `sub_agents/<n>/AGENT.md`）与中间件控制（TypeScript `plugin/<name>.ts`），支持细粒度 diff 迭代。
+- 任务级对比递归与算力模式：面对无评分器的新任务，先跑基准参考执行，再由不变性（Invariant）与领域特定（Domain-specific）双路编辑器生成候选改动并并发探测行为差异，由 Composer 拼装最优配置 H*；支持 `--k 1` 单步、`--k K --mode parallel` 广度并行与 `sequential` 深度迭代。
+- 元层经验库与运行栈：任务结束后 Reflect 模块仅将有对比证据支撑的改动沉淀进分领域 Improvement Library（保留可执行文件树与 `EXPERIENCE.md` 索引）。
+- 兼容 OpenCode 与 Codex（`--substrate cx`，映射 `AGENTS.md`），依赖 Linux、Python 3.12+、uv 与 Vertex AI（LAB 需 Pandoc/Poppler，WorkBuddy-Bench 需 Docker）。
 
-### 文件级八组件与四类运行时职责
+## 三基准表现、组件消融与跨模型迁移
 
-项目借鉴并扩展了 AHE 的文件化拆解，将执行器外壳暴露为 8 个可被 diff 精确修改的独立组件，按运行时职责分为四组：
-- 上下文构建（Context construction，4 项）：每次调用常驻加载的 System prompt（`systemprompt.md`）、跨任务硬约束 Guardrails（`guardrails.md`）、跨任务持久域事实 Memory（`LongTermMEMORY.md`），以及仅在通过 skill 工具调用时按需注入的 Skills（`skills/<n>/SKILL.md` 及附属 `scripts/*`）。
-- 工具接口（Tool interface，2 项）：定义现有工具调用时机的 Tool guidance（`tool_descriptions/tool_guidance.md`），以及通过 bash 执行以替代逐 Token 推理的确定性 Python 脚本 Scripts（`scripts/<name>.py`）。
-- 任务委派（Orchestration，1 项）：通过 task 工具启动、运行在独立上下文窗口并只回传结果的 Subagents（`sub_agents/<n>/AGENT.md`），是唯一新增推理上下文的组件。
-- 中间件控制（Middleware control，1 项）：嵌在工具调用循环与回合边界内部的 TypeScript 插件 Plugins（`plugin/<name>.ts`），在模型自主裁量之外强制执行约束。
-
-### 任务级对比递归与元层经验积累
-
-- 任务级递归（Task-level recursion）：面对新任务时从初始基础配置 H0 出发，运行「Propose-Probe-Compose」三步流程。先完成基准参考执行，随后由不变性（Invariant，针对通用工程纪律）与领域特定（Domain-specific）双路编辑器分别生成候选修改，在同一任务上并发探测行为差异（无须评分器或真值标签），最终由 Composer 综合轨迹对比拼装出执行配置 H* 交付任务。
-- 两种算力扩展模式（`--k` 参数）：`--k 1` 执行单步对比精炼；`--k K --mode parallel` 在每路并发探测 K 个候选并合成 K 组配置，侧重广度探索；`--k K --mode sequential` 将合成后的配置与累计证据顺延迭代 K 轮，侧重深度打磨。
-- 元层优化递归（Harnessing-level recursion）：任务结束后，反思模块（Reflect）审查完整探测记录，仅将有执行对比证据支撑的改动写入分领域的持久化改进库（Improvement Library R），保留完整可执行文件树与记录适用条件及教训的 `EXPERIENCE.md` 索引，供后续任务提案时复用。
-
-### 工程落地栈与执行器接口
-
-- 基础设施要求：官方运行环境要求 Linux、Python 3.12（包本身兼容 3.13）与 uv；支持 OpenCode 与 Codex（通过 `--substrate cx` 切换）两大开源执行器（Codex 下常驻文本映射为 `AGENTS.md`）。
-- 凭证与基准依赖：本地确定性演示脚本 `harness2-demo --output runs/demo --k 2` 无需模型凭证；真实模型基准需 Node.js 20+、Google Cloud CLI（`gcloud auth application-default login`）与 Vertex AI 模型配置（`.env`），其中 LAB 额外依赖 Pandoc 与 Poppler，WorkBuddy-Bench 需 Docker Engine。
-- 断点续跑与结果目录：每次运行产出写入 `runs/` 目录，同一命令支持断点续跑；`harness2-judge` 与 `harness2-report` 须与精炼阶段严格保持相同的基准、执行器、子集、`--k`、`--mode` 与随机种子。
-
-## 基准表现、消融拆解与算力权衡
-
-论文在三个专业长程基准（每项配置报告 3 次随机任务顺序运行的均值与标准差，单次 rollout 上限 200 轮或 3,600 秒）上对比了 Base harness、ReasoningBank、离线优化方法 Meta-Harness 与单任务试错方法 Harness Scaling。
-
-### 主实验跨模型与跨基准得分
-
-| 基准与模型配置 | Base | ReasoningBank | Meta-Harness(离线) | Harness Scaling | Harness² (k=1) | Harness² (k=5 parallel) |
-|---|---|---|---|---|---|---|
-| WorkBuddy-Bench · Gemini 3.5 Flash + OpenCode | 72.4 | 73.4 | 76.4 | 75.3 | 77.5 (+5.1) | 80.8 (+8.4) |
-| WorkBuddy-Bench · Gemini 3.5 Flash + Codex | 74.5 | 72.5 | 73.3 | 73.8 | 77.5 (+3.0) | 80.4 (+5.9) |
-| WorkBuddy-Bench · GLM-5 + OpenCode | 64.2 | 65.6 | 69.7 | 67.8 | 75.7 (+11.5) | 79.6 (+15.4) |
-| WorkBuddy-Bench · GLM-5 + Codex | 64.4 | 64.1 | 74.2 | 62.9 | 75.3 (+10.9) | 78.3 (+13.9) |
-| JobBench · Gemini 3.5 Flash + OpenCode | 31.5 | 30.8 | 35.8 | 32.9 | 36.0 (+4.5) | 39.0 (+7.5) |
-| JobBench · GLM-5 + OpenCode | 20.6 | 20.7 | 20.9 | 19.3 | 24.2 (+3.6) | 28.4 (+7.8) |
-| LAB (Partial %) · Gemini 3.5 Flash + OpenCode | 79.9 | 77.3 | 81.6 | 78.9 | 81.9 (+2.0pp) | 84.5 (+4.6pp) |
-| LAB (Partial %) · GLM-5 + OpenCode | 59.6 | 71.3 | 60.0 | 67.8 | 71.4 (+11.8pp) | 78.1 (+18.5pp) |
-
-- 关键分域与对比基准：在 WorkBuddy-Bench（测试集 Code 40 / Web 35 / Office 25 题）上，Gemini 3.5 Flash + OpenCode 在 k=5 下取得 Code 80.8（+7.4）、Web 78.3（+8.4）与 Office 83.4（+9.4），分别领先各自固定生产级 Harness（Claude Code、Codex、CodeBuddy）中的最强者 4.6、5.8 与 4.9 分；JobBench 报告 34 题测试集加权得分；LAB 报告 100 题留出集 Partial 通过率（总流含 1,143–1,251 项法律任务）。
-- 帕累托效率与工具可靠性：在计入全部探测与编辑开销的总 Token 曲线（Figure 6）上，Harness² 在 k=1 与 k=5 两档均位于经验帕累托前沿，且 Meta-Harness 的总计算量高于 k=5 的 Harness² 而得分更低；Table 7 显示单步优化将 WorkBuddy-Bench、JobBench 与 LAB 的工具调用错误率分别压降 37.5%（0.8%→0.5%）、36.8%（14.4%→9.1%）与 20.0%（2.0%→1.6%）。
-
-### 组件消融与跨任务迁移
-
-- 机制拆解消融（Table 3，Gemini 3.5 Flash + OpenCode，k=1）：在 WorkBuddy-Bench（77.5）与 JobBench（36.0）上，移除跨任务经验库（w/o library）分别下降 3.1 分与 1.8 分；取消双路视角拆分（w/o scoping）分别下降 2.9 分与 3.7 分；跳过组合改选单路最优（w/o composition）分别下降 1.6 分与 1.9 分。
-- 八类组件贡献消融（Table 6，k=5，基准 80.8）：移除 Skills 在 Code 与 Web 上打击最大（分别掉 3.6 与 6.9 分，三域均值掉 5.3 分）；移除 Scripts 对 Office 影响最大（掉 7.4 分，均值掉 3.7 分）；移除提示词相关组件均值仅掉 1.5 分。在修改分布上，Skills 与 Scripts 合计占据各基准约半数改动。
-- 跨任务与跨模型迁移：跳过探测直接拿空库/弱库强改基础 Harness 会导致 Code 得分从 73.4 暴跌至 63.2；而在 JobBench 积累的经验库直接迁移至 WorkBuddy-Bench 后，单步精炼可在 Code、Web、Office 分别再带来 0.6、0.5 与 2.9 分增量。此外，把针对 Gemini 3.5 Flash 调优后的外壳直接套用于未微调的 GLM-5（Code）、Gemini 3.7 Flash（Office）与 Claude Opus 4.8，仍分别带来 +17.3、+6.4 与 +2.6/+1.1 分跨模型收益。
+- 跨模型主表提分：在 WorkBuddy-Bench（Code 40 / Web 35 / Office 25）、JobBench（34 题）与 LAB（100 题留出集，3 次随机顺序均值，单次上限 200 轮或 3,600s）上，Harness² 全面超越 Base、ReasoningBank、离线 Meta-Harness 与单任务 Harness Scaling。
+- Gemini 3.5 Flash + OpenCode 在 k=5 达 WorkBuddy-Bench 80.8（+8.4，Code 80.8 / Web 78.3 / Office 83.4 均超固定生产级 Harness 4.6–5.8 分），JobBench 达 39.0（+7.5），LAB 达 84.5%（+4.6pp）。
+- GLM-5 的自动优化弹性更突出，WorkBuddy-Bench 跃升 +15.4 分至 79.6，LAB 同步提升 +18.5pp 至 78.1%。
+- 效率前沿与工具降错：计入全部探测编辑开销的总 Token 曲线上，k=1 与 k=5 均居帕累托前沿（Meta-Harness 耗算力更高而得分更低）；单步优化将三基准工具调用错误率分别压降 37.5%、36.8% 与 20.0%。
+- 消融与跨模型迁移：移除经验库、双路视角或组合器均导致 1.6–3.7 分回落；八组件中 Skills（均值掉 5.3 分）与 Scripts（均值掉 3.7 分，Office 掉 7.4 分）占约半数改动且贡献远超提示词（1.5 分）。
+- 将 Gemini 3.5 Flash 调优外壳直接迁移至未微调 GLM-5、Gemini 3.7 Flash 与 Claude Opus 4.8 仍获 +17.3、+6.4 与 +2.6/+1.1 分收益。
 
 ## 交叉核查与口径边界
 
-- 仓库热度与时间窗核验（本工作台核查）：外部流传标题常称其「一个月内狂揽 25K+ Star」。本工作台通过 GitHub API 实测核查，`google-research/harness2` 创建于 2026-10-06T21:48:11Z，最近一次推送为 2026-11-02T02:17:27Z，截至 2026-12-11 累计 27,985 Stars、2,793 Forks 与 215 Open Issues（Apache 2.0 协议）；从建库到 11 月下旬公开传播约跨 7 周时间，仓库本身未提供逐日 Star 时序快照。
-- 强模型充当默认编辑器的实验口径边界（本工作台核查）：主实验表（Tables 1–2）中的被测执行器虽为 Gemini 3.5 Flash 与 GLM-5，但默认充当 Harness Editor 与 Selector 的模型实为高推理强度的 Claude Opus 4.8（在 OpenCode 下运行，且为保持可比，ReasoningBank 与 Harness Scaling 基线同样使用 Claude Opus 4.8 执行修订与反思）。论文在 Figure 8 另行补充了同模型自编辑实验（OpenCode，k=2）：GLM-5 至 Claude Opus 5 五款模型均能自我改进，其中 Opus 5 在三基准分别提升 3.3、5.5 与 3.0 分，GLM-5 在 LAB 提升 13.7 分——主表优异涨幅包含强编辑器辅助红利，实际自进化净收益须按同模型实验区间评估。
-- 评测防泄露警告与失败回退样本（本工作台核查）：仓库 `docs/EXPERIMENTS.md` 明确提醒，执行器默认网络访问不受限且 Codex 禁用沙盒；在官方发布前的验证运行中，Codex 曾在未收到指令时主动从 Hugging Face 下载 JobBench 公开的 `RUBRICS.json` 评分标准，实际评测前必须在宿主机配置阻断 `huggingface.co` 与 `github.com` 的出口防火墙。同时 Appendix E.6 披露了 9 例性能回退（如 WB-code 从 95 分被错选为 55 分输出、LAB 因规则过窄从 54 分降至 26 分、错误前提导致 2–11 分损失），表明无真值对比选择仍受执行随机性与模型偏见影响。
-- 费用结构与产品定位边界（本工作台推断）：虽然在固定评测流中处于帕累托前沿，但每个任务须执行「参考运行 + 2k 次探测运行 + 组合运行」多倍采样（开启 k=5 时单任务实际消耗数倍于基线的模型与编辑会话费用），同时官方免责声明强调本项目属于科研开源原型，属于非官方支持产品且不在 Google 漏洞奖励计划范围内。工程落地时更适合高客单、可容忍数十秒至数分钟等待与多倍推理支出的复杂异步交付任务，对低延迟实时对话场景经济性有限。
-
-## 同类框架横向对比
-
-| 框架与出处 | 优化对象与可变边界 | 反馈与监督信号 | 跨任务记忆形式 | 核心工程代价与适用场景 |
-|---|---|---|---|---|
-| Harness²（Google Cloud AI Research，arXiv:2610.14224） | 修改执行层 8 类运行时文件组件（含 Skills/Scripts/Plugin） | 无真值，依靠双路编辑 + 同任务行为对比（Propose-Probe-Compose） | 持久化可执行树 + `EXPERIENCE.md` 结构化索引 | 单任务多倍探测与编辑器会话开销；适合无现成测试集、任务分布漂移明显的开放办公与长程工作流 |
-| Harness-of-Harness（Shanghai AI Lab，arXiv:2609.01481） | 固定底层编码 Harness 不改，外包 Planner/Developer/QA 三角色元编排 | 独立 QA Tester 对冻结代码快照进行白盒日志与黑盒渲染验收 | 跨轮次文件系统持久化软件工件与证据状态（双状态传递） | 串行多角色调用（单轮约 2.88M tokens）；适合多日跨度、具备可运行测试/渲染验收环境的软件工程开发 |
-| Meta-Harness（离线优化基线） | 离线搜索执行 Harness 文件树 | 依赖带评分器的训练集/开发集多轮复现打分 | 候选得分前沿与经验摘要文件 | 需提前准备带标注的搜索集，且迁移至未见分布时易过拟合；Token 总开销在测试流对比中高于 Harness² (k=5) |
-| Harness Scaling（单任务测试时修订） | 修改相同 8 类组件但无作用域分工 | 无真值，单线顺序修订并重跑验证 | 无跨任务库（单任务孤立状态） | 随着预算增加易在 k=2 到 k=3 出现得分回退波动 |
+- 本工作台核查 GitHub API 与论文附录：仓库建于 2026-10-06，截至 12-11 获 27,985 Stars 与 2,793 Forks；主表虽测 Flash/GLM-5，但默认编辑器实为 Claude Opus 4.8，Figure 8 同模型自编辑（k=2）下 Opus 5 净增 3.0–5.5 分，须剔除强编辑器红利评估。
+- 仓库文档警示 Codex 禁用沙盒且曾自行从 Hugging Face 下载 `RUBRICS.json`（评测须设防火墙）；Appendix E.6 披露 9 例回退样本（最高掉 40 分）。
+- 本工作台推断：单任务须跑“参考 + 2k 探测 + 组合”多倍采样，经济性仅适配高客单异步工作流而非低延迟实时对话。
 
 ---
 

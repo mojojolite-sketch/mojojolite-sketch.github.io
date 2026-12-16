@@ -36,7 +36,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Guardant|癌症早筛好啊，得做啊](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+### [Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
 2026-11-10 · 来源：Guardant Health 26Q3 10-Q & NEJM ECLIPSE · 状态：已整理
 
@@ -51,7 +51,7 @@
 - Guardant Health, Inc. (NASDAQ: GH, CIK 0001576280) 2026Q3 Form 10-Q, Q3 2026 Earnings Release, Shield ECLIPSE NEJM Trial & Reveal Ultra MRD Primary Verification Dossier（U.S. Securities and Exchange Commission (SEC Form 10-Q) / Guardant Health Investor Relations / New England Journal of Medicine）· [原站](https://www.sec.gov/edgar/browse/?CIK=0001576280) · [本地原件](../../../../raw/14ab021b077c043e980947b1d0b85ec4b23584cb4338c3b1b7a66526fe6771a7) · 版本 `digest-material-14ab021b077c043e980947b1d0b85ec4b23584cb4338c3b1b7a66526fe6771a7@1`
   > - Primary Source Title: \*Guardant Health, Inc. — 原文提取
 
-### [Natera Q3 2026 Financial Results & Form 10-Q: Revenue \$794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~\$1,290 ASP)](../../blogs/Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md)
+### [Natera 2026 Q3 财报：营收增 34% 至 7.94 亿美元，Signatera 临床量飙升 56%](../../blogs/Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md)
 
 2026-11-06 · 来源：Natera, Inc. (SEC 10-Q · IR) · 状态：有来源缺口
 
@@ -77,7 +77,7 @@
 - Natera, Inc. Form 8-K (Item 2.02 Q3 2026 Results & Investor Presentation)（SEC EDGAR (Natera)）· [原站](https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20261105.htm) · [本地原件](../../../../raw/90f1f607e499007348c3f5c97b31a2f681d685a24dee8c54fdc29c7a932f1729) · 版本 `digest-material-90f1f607e499007348c3f5c97b31a2f681d685a24dee8c54fdc29c7a932f1729@1`
   > Natera, Inc. Form 8-K filed 2026-11-05 under Item 2.02 furnishing its Q3 2026 earnings press release (Exhibit 99.1) and investor presentation (Exhibit 99.2). — 原文提取
 
-### [Natera, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)](../../blogs/Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)
+### [Natera 2026 Q3 Form 10-Q 深度对账：应收激增 59% 与自由现金流压缩至 1465 万美元](../../blogs/Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)
 
 2026-11-05 · 来源：SEC EDGAR (Natera) · 状态：有来源缺口
 
@@ -93,22 +93,22 @@
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+### 💬 追问与核查：《Guardant Health 2026Q3 拆解：Shield 放量、专利…》
 
 - 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
 
-关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+关联文章：[《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
-> 追查结论摘要：Guardant Health（NASDAQ: GH）及其 Shield / Reveal Ultra 是什么（核心定义）：Guardant Health 是以循环肿瘤 DNA（ctDNA）液体活检为核心的肿瘤诊断与筛查企业，由 Helmy Eltoukhy 与 AmirAli Talasaz 联合创立（Co-CEOs，SEC CIK 0001576280），业务横跨晚期伴随诊断（Guardant360）、术后微小残留病灶监测（Guardant Reveal / Reveal…
+> 追查结论摘要：观点：Guardant Health 2026Q3 营收增 36.1% 至 \$3.61 亿且 Shield 筛查单季放量 180.1%，但 TwinStrand 专利终审判赔超 \$2.45 亿加 6% 提成、血液早筛对晚期腺瘤仅 13.2% 的解剖屏障及 Natera MRD 压制构成三重制约。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
-- `not_disclosed`：Natera 在 Form 10-Q 中按全公司合并口径披露产品收入（\$790.0M），未在法定附注中单独拆分妇幼遗传（Panorama/Horizon）、肿瘤 MRD（Signatera/Latitude）与器官移植（Prospera）三大业务线的精确 GAAP 分部收入与分部毛利率。（关联：[《Natera Q3 2026 Financial Results & Form 10-Q: Revenue \$794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~\$1,290 ASP)》](../../blogs/Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md)）
+- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
+- `not_disclosed`：Natera 在 Form 10-Q 中按全公司合并口径披露产品收入（\$790.0M），未在法定附注中单独拆分妇幼遗传（Panorama/Horizon）、肿瘤 MRD（Signatera/Latitude）与器官移植（Prospera）三大业务线的精确 GAAP 分部收入与分部毛利率。（关联：[《Natera 2026 Q3 财报：营收增 34% 至 7.94 亿美元，Signatera 临床量飙升 56%》](../../blogs/Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md)）
 - `not_disclosed`：Form 8-K 仅附业绩新闻稿与路演 PPT（不含电话会 Q&A 口头问答逐字稿），且 Exhibit 99.2 第 12 页 2029 年 \$6B 营收目标未披露分肿瘤 MRD、早筛（FIND-CRC/MCED）与生殖遗传的拆解权重。（关联：[《Natera, Inc. Form 8-K (Item 2.02 Q3 2026 Results & Investor Presentation)》](../../blogs/Natera%2C%20Inc.%20Form%208-K%20%28Item%202.02%20Q3%202026%20Results%20%26%20Investor%20Presentation%29.md)）
-- `not_disclosed`：Form 10-Q Note 1 声明公司按单一可报告经营分部披露，未在法定季报附注中单独拆分 Panorama、Horizon、Signatera 与 Prospera 各产品线的精确 GAAP 分部收入与分部毛利率；Note 10 亦未量化 CareDx 与 Guardant 专利诉讼的潜在赔付区间。（关联：[《Natera, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)》](../../blogs/Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)）
+- `not_disclosed`：Form 10-Q Note 1 声明公司按单一可报告经营分部披露，未在法定季报附注中单独拆分 Panorama、Horizon、Signatera 与 Prospera 各产品线的精确 GAAP 分部收入与分部毛利率；Note 10 亦未量化 CareDx 与 Guardant 专利诉讼的潜在赔付区间。（关联：[《Natera 2026 Q3 Form 10-Q 深度对账：应收激增 59% 与自由现金流压缩至 1465 万美元》](../../blogs/Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)）
 
-- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
-- [《Natera Q3 2026 Financial Results & Form 10-Q: Revenue \$794.0M (+34.1% YoY), Signatera Clinical MRD Volume +56% to 316,000 Units (~\$1,290 ASP)》](../../blogs/Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md)：一手核查锚定 Natera, Inc. (NASDAQ: NTRA, SEC CIK 0001604821) 2026Q3 Form 10-Q 法定季报与官方业绩新闻稿，勘误自动巡检摘要中的全年营收指引数字（实为上调至 \$3.005B–\$3.035B），并与 Guardant Health 2026Q3 Form 10-Q 完成 MRD 量价、资产负债表与现金流同口径对账。
+- [《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
+- [《Natera 2026 Q3 财报：营收增 34% 至 7.94 亿美元，Signatera 临床量飙升 56%》](../../blogs/Natera%20Q3%202026%20Financial%20Results%20%26%20Form%2010-Q_%20Revenue%20%24794.0M%20%28%2B34.1%25%20YoY%29%2C%20Signatera%20Clinical%20MRD%20Volume%20%2B56%25.md)：一手核查锚定 Natera, Inc. (NASDAQ: NTRA, SEC CIK 0001604821) 2026Q3 Form 10-Q 法定季报与官方业绩新闻稿，勘误自动巡检摘要中的全年营收指引数字（实为上调至 \$3.005B–\$3.035B），并与 Guardant Health 2026Q3 Form 10-Q 完成 MRD 量价、资产负债表与现金流同口径对账。
 - [《Natera, Inc. Form 8-K (Item 2.02 Q3 2026 Results & Investor Presentation)》](../../blogs/Natera%2C%20Inc.%20Form%208-K%20%28Item%202.02%20Q3%202026%20Results%20%26%20Investor%20Presentation%29.md)：Natera, Inc. Form 8-K（2026-11-05 提交，Item 2.02，含 Exhibit 99.1 新闻稿与 Exhibit 99.2 21 页路演演示）深度拆解：核对 2026 全年营收指引上调 +\$140M 至 \$3.005B–\$3.035B、临床 MRD 316K 例（+56% YoY）、剔除 \$32.3M 追补后 ~42% 有机增速与 63.2% 底层毛利率、HCC Medicare/日本 PMDA/FIND-CRC/MCED 突破认定及 2029 \$6B 目标。
-- [《Natera, Inc. Form 10-Q (Q3 2026, Period Ended September 30, 2026)》](../../blogs/Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)：Natera, Inc. Q3 2026 Form 10-Q（Period Ended September 30, 2026，2026-11-05 提交 SEC EDGAR）法定报表深度拆解：核对 3M/9M 营收 \$793.98M/\$2,243.38M、应收账款净额激增 +59.0% 至 \$471.35M、9M CFO \$138.90M（含 \$304.31M SBC）与 FCF \$14.65M、UBS \$100M 授信提款 \$80.30M（\$150M 质押底线）及 CareDx/Guardant 专利诉讼敞口。
+- [《Natera 2026 Q3 Form 10-Q 深度对账：应收激增 59% 与自由现金流压缩至 1465 万美元》](../../blogs/Natera%2C%20Inc.%20Form%2010-Q%20%28Q3%202026%2C%20Period%20Ended%20September%2030%2C%202026%29.md)：Natera, Inc. Q3 2026 Form 10-Q（Period Ended September 30, 2026，2026-11-05 提交 SEC EDGAR）法定报表深度拆解：核对 3M/9M 营收 \$793.98M/\$2,243.38M、应收账款净额激增 +59.0% 至 \$471.35M、9M CFO \$138.90M（含 \$304.31M SBC）与 FCF \$14.65M、UBS \$100M 授信提款 \$80.30M（\$150M 质押底线）及 CareDx/Guardant 专利诉讼敞口。

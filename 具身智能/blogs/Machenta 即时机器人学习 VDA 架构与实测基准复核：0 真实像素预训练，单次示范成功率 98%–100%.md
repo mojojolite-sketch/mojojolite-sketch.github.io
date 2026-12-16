@@ -27,9 +27,15 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 [本地原件归档](../../../raw/db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d) · 固定材料版本 `digest-material-db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d@1` · [一手原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md)
 
-- ==Machenta VDA 是什么（定义）==：Machenta 提出的 Vision-Demo-Action（VDA）即时机器人学习架构，在预训练期完全依靠仿真器构造跨任务与任务内高随机分布学习「如何从示范推断策略」，部署新任务时仅需 1 次真实示范配合连续图像流端到端输出动作，无需触发权重微调即可跨 6 种本体与 4 类示教接口迁移。
-- 背景与归属：本条目依托无利益绑定的第三方开源工程笔记 `ImChong/Robotics_Notebooks`（2026-11-17 更新），并与 Machenta 官方博客（2026-10-27）及直系学术前作 Instant Policy（[arXiv:2411.12633](https://arxiv.org/abs/2411.12633)）三方交叉审计；底层测试成绩来自 Machenta 官方宣传页，ImChong 与本工作台核查均采用工程可验收视角剥离公关包装。
-- Empirical 结果与实证边界：本工作台核查确认，VDA 在 3 项自复位刚体基础任务 1 小时连续压测中记录到积木入碗 74/74（100%）、螺丝刀往返交接 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，后者的 2 次失败源于碰撞与运动学受限，说明策略仍缺少全身主动避障边界；此外截至 2026-11-17 官方未公布任何代码、模型权重、网络参数量、控制频率（Hz）及动作空间细节（且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声），现阶段仅适合作纯仿真上下文学习演示案例，尚不具备工业精密产线可复现交付依据。
+## 观点
+- 观点：ImChong/Robotics_Notebooks 对 Machenta VDA 的核心价值判断精准成立——VDA 证明了「纯仿真元学习 + 真实单次示范对齐环境」可以在跨本体简单刚体操作上跑出高稳定性（98%–100% 自复位短程压测），大幅压低换线示范门槛；
+- 续前：但在官方开源可复现评估管线或公布控制频率、力反馈接口及第三方长程精密装配测评之前，所有「零微调通用化」宣称均只能划定在「刚体抓取与中低公差整理」实验室原型区，不构成工业产线免适配替代依据。
+- 定义：Machenta 提出的 Vision-Demo-Action（VDA）即时机器人学习架构，在预训练期完全依靠仿真器构造跨任务与任务内高随机分布学习「如何从示范推断策略」，部署新任务时仅需 1 次真实示范配合连续图像流端到端输出动作，无需触发权重微调即可跨 6 种本体与 4 类示教接口迁移。
+- 背景与归属：本条目依托无利益绑定的第三方开源工程笔记 `ImChong/Robotics_Notebooks`（2026-11-17 更新），并与 Machenta 官方博客（2026-10-27）及直系学术前作 Instant Policy（[arXiv:2411.12633](https://arxiv.org/abs/2411.12633)）三方交叉审计；
+- 续前：底层测试成绩来自 Machenta 官方宣传页，ImChong 与本工作台核查均采用工程可验收视角剥离公关包装。
+
+- Empirical 关键结果与实证边界：本工作台核查确认，VDA 在 3 项自复位刚体基础任务 1 小时连续压测中记录到积木入碗 74/74（100%）、螺丝刀往返交接 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，后者的 2 次失败源于碰撞与运动学受限，说明策略仍缺少全身主动避障边界；
+- 续前：此外截至 2026-11-17 官方未公布任何代码、模型权重、网络参数量、控制频率（Hz）及动作空间细节（且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声），现阶段仅适合作纯仿真上下文学习演示案例，尚不具备工业精密产线可复现交付依据。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Instant Policy acquires skills instantly after providing demos at test time…](assets/auto_pdf_db6f49d0_fig1.webp)
@@ -41,14 +47,15 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.9 · Figure 8: Objects used in the generalisation ex- periment (numbers indicate their usa…](assets/auto_pdf_db6f49d0_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-#### 一、业务切口与机制
+### 一、业务切口与关键机制
 
 本条目依托第三方技术社区 `ImChong/Robotics_Notebooks` 对 Machenta 发布的工程向审计笔记（[machenta-instant-robot-learning.md](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md)），并与 Machenta 官方首发博文及前序论文 [Instant Policy](https://arxiv.org/abs/2411.12633) 对账，重点剥离公关叙事、还原「可验收指标与黑盒边界」：
 
-1. VDA 上下文学习机制定义：VDA（Vision-Demo-Action）用 1 次真实任务示范作为条件 Prompt，配合连续实时图像流端到端预测动作，部署新任务时不触发权重更新（所谓「即时」指新任务测试期零重训，并非基础模型无需预训练）。训练期在仿真器中构造跨任务（inter-task）与任务内（intra-task）极大随机分布，迫使模型学出从示范对齐现实观测的元学习函数；测试期由于示范与当前观测同源来自同一真实物理环境，现实退化为众多分布中的单一样本。
-2. 跨本体与交互式提示工程：同一预训练模型运行于 6 种不同硬件本体与多样化相机布置，支持 4 类示教输入（主从遥操、VR 控制器、拖动示教、人手直接示教）。当单次示范存在语义歧义（如放入小黑盒时混淆「小」与「黑色」）或受单臂运动学限制时，操作员可通过追加澄清示范、分段拼接（Demo Stitching）与 Physical Vibe Coding（如鞋盒装箱中的双臂两次交接翻转）快速修正策略行为。
+- VDA 上下文学习机制定义：VDA（Vision-Demo-Action）用 1 次真实任务示范作为条件 Prompt，配合连续实时图像流端到端预测动作，部署新任务时不触发权重更新（所谓「即时」指新任务测试期零重训，并非基础模型无需预训练）。
+- 续前：训练期在仿真器中构造跨任务（inter-task）与任务内（intra-task）极大随机分布，迫使模型学出从示范对齐现实观测的元学习函数；测试期由于示范与当前观测同源来自同一真实物理环境，现实退化为众多分布中的单一样本。
+- 跨本体与交互式提示工程：同一预训练模型运行于 6 种不同硬件本体与多样化相机布置，支持 4 类示教输入（主从遥操、VR 控制器、拖动示教、人手直接示教）。当单次示范存在语义歧义（如放入小黑盒时混淆「小」与「黑色」）或受单臂运动学限制时，操作员可通过追加澄清示范、分段拼接（Demo Stitching）与 Physical Vibe Coding（如鞋盒装箱中的双臂两次交接翻转）快速修正策略行为。
 
-#### 二、核心数据核查、口径纠偏与工程边界
+### 二、关键数据核查、口径纠偏与工程边界
 
 场景与利益披露：本条目主源为独立开源机器人工程笔记仓库 Robotics_Notebooks（维护者 ImChong，更新于 2026-11-17），属无利益绑定的第三方技术复核整理；底层实测数字来自 Machenta 官方宣传页（2026-10-27）。ImChong 明确以工程验收视角指出「未见公开代码权重，不宜外推至所有任务或长期生产」，与本工作台核查口径高度一致。
 
@@ -59,10 +66,12 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | 1 小时连续压测：瓶体直立放置 | 97/99（98.0% / 97.98%） | ⚠️ 失败归因核查：0:46 与 0:52 发生 2 次失败，团队自述系潜在碰撞与运动学约束引发，暴露当前 VDA 仍缺全身主动避障边界 | [Machenta Blog](https://machenta.com/blog/instant-robot-learning) · [Robotics_Notebooks](https://raw.githubusercontent.com/ImChong/Robotics_Notebooks/main/wiki/entities/machenta-instant-robot-learning.md) |
 | 「0 真实像素预训练」架构黑盒 | 宣称 100% 仿真生成、端到端图像直出动作 | ❌ 可复现性缺口：未公开网络结构、参数量、控制频率（Hz）、动作空间与底层控制器；且前作 Instant Policy 实机曾用 5 任务微调 100K 步处理分割噪声 | [Robotics_Notebooks](https://raw.githubusercontent.com/ImChong/Robotics_Notebooks/main/wiki/entities/machenta-instant-robot-learning.md) · [arXiv:2411.12633](https://arxiv.org/abs/2411.12633) |
 
-- ✅ 学术前作量化边界核查：对照 CTO Vitalis Vosylius 与 CEO Edward Johns 在 ICLR 2025 发布的直系前作 [Instant Policy (arXiv:2411.12633)](https://arxiv.org/abs/2411.12633)，团队把示范、点云观测与未来动作建模为异构图扩散问题，仅靠程序化伪示范在 RLBench 24 项任务达到 71% 平均成功率、Sawyer 真机 16 项任务达到 88.75%；但作者在该论文第 5 节明确列出了「短程马尔可夫假设、缺乏全身碰撞避障、无法胜任强接触动力学与低公差精密任务」四大限制——这与本次商业版 VDA 瓶体测试 2/99 碰撞受限的失败机理一脉相承。
-- ⚠️ 产线分级验收框架（本工作台核查建议）：引用 Robotics_Notebooks 提出的四维产线验证标准，评判 Machenta VDA 工程可用性必须绕开「首次剪辑演示」，独立记录：① 每次换线示教耗时与需要几条补充澄清示范（多步任务实操往往超出 1 次）；② 未见物体、相机位姿变动与更换夹具下的分组成功率与重试率；③ 中途强干扰下的碰撞检测、运动学死锁复位与人工接管频率；④ 是否释放权重或推理 SDK 供外部独立复现。
+- ✅ 学术前作量化边界核查：对照 CTO Vitalis Vosylius 与 CEO Edward Johns 在 ICLR 2025 发布的直系前作 [Instant Policy (arXiv:2411.12633)](https://arxiv.org/abs/2411.12633)，团队把示范、点云观测与未来动作建模为异构图扩散问题。
+- 续前：仅靠程序化伪示范在 RLBench 24 项任务达到 71% 平均成功率、Sawyer 真机 16 项任务达到 88.75%；但作者在该论文第 5 节明确列出了「短程马尔可夫假设、缺乏全身碰撞避障、无法胜任强接触动力学与低公差精密任务」四大限制——这与本次商业版 VDA 瓶体测试 2/99 碰撞受限的失败机理一脉相承。
+- ⚠️ 产线分级验收框架（本工作台核查建议）：引用 Robotics_Notebooks 提出的四维产线验证标准，评判 Machenta VDA 工程可用性必须绕开「首次剪辑演示」，独立记录：① 每次换线示教耗时与需要几条补充澄清示范（多步任务实操往往超出 1 次）；② 未见物体、相机位姿变动与更换夹具下的分组成功率与重试率；③ 中途强干扰下的碰撞检测、运动学死锁复位与人工接管频率；
+- 续前：④ 是否释放权重或推理 SDK 供外部独立复现。
 
-#### 三、赛道横向对比与定位
+### 三、赛道横向对比与定位
 
 | 对比模型 | 训练数据构成 | 推理与控制架构透明度 | 自报典型实测性能与已知瓶颈 |
 | :--- | :--- | :--- | :--- |
@@ -70,10 +79,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | Instant Policy（ICLR 2025，同团队前作） | ~700K 仿真程序化伪示范（真机另微调 100K 步） | 全开源（论文+代码）：异构图 + DDIM 2–4 步图扩散 | RLBench 24 任务 71%，Sawyer 16 任务 88.75%；明确受限于短程马尔可夫与缺全身避障 |
 | Generalist AI GEN-1.5 | 真实物理交互大规模预训练为主（可接仿真示范提示） | 商业部分披露；公开对比基准细节有限 | 主打 3–12 秒单次物理提示、高频接触操作与工业换线效率；两者测试集不同不可直比 |
 | MolmoAct2（Ai2，2026-05） | 3.3M 具身推理 + 720h 双臂 YAM + 过滤版 DROID/SO100 | 全开源（权重、代码、数据集与 FAST 分词器全公开） | LIBERO 平均 97.2%（Think 版 98.1%），CUDA Graph 均摊 55.79 Hz；局限为仅 3 类训练本体零样本可用 |
-
-### 观点
-
-- ==观点==：ImChong/Robotics_Notebooks 对 Machenta VDA 的核心价值判断精准成立——VDA 证明了「纯仿真元学习 + 真实单次示范对齐环境」可以在跨本体简单刚体操作上跑出高稳定性（98%–100% 自复位短程压测），大幅压低换线示范门槛；但在官方开源可复现评估管线或公布控制频率、力反馈接口及第三方长程精密装配测评之前，所有「零微调通用化」宣称均只能划定在「刚体抓取与中低公差整理」实验室原型区，不构成工业产线免适配替代依据。
 
 ---
 

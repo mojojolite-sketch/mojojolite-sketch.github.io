@@ -26,7 +26,13 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 [本地原件归档](../../../raw/c0731531fed378322a6a2aed89b0594ec29d6cbf834bb0468b3904ca2e37bd65) · 固定材料版本 `digest-material-c0731531fed378322a6a2aed89b0594ec29d6cbf834bb0468b3904ca2e37bd65@1` · [一手原站](https://arxiv.org/abs/2607.22807)
 
-- 口径与利益：本文为东北大学（Northeastern University：Zixuan Wu、Arjun Guha）与韦尔斯利学院（Wellesley College：Carolyn Jane Anderson）联合发表的实证研究论文《The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages》（arXiv:2607.22807，v1 提交于 2026-07-24、v2 修订于 2026-10-21）。作者无特定语言商业推广利益，但需锁定两项实验边界：第一，采用单一轻量脚手架 `mini-swe-agent` 与 100 道竞赛算法题（MiniLCB，单文件或小目录、可见全量单测），不等同于十万行级多文件工程仓库；第二，成本口径仅计量 Output Tokens（含闭源模型的隐藏推理 Token，不统计启用 Prefix Caching 后的 Input Tokens 账单）。
+## 观点
+- 观点：Coding Agent 在不同编程语言间的 Token 成本差异主要由「非熟悉语言的编译报错拉锯、工具链脚手架困惑（`infra confusion`）与过测后冗余重构」等过程轨迹摩擦驱动（最终代码长度影响有限）；同时评估低资源语言真实工程账单时，必须计入长上下文 Primer 重读与多轮构建导致的 Cache Input 膨胀，否则会低估低资源语言的隐性税负。
+- 定义：研究对象为《The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages (arXiv:2607.22807)》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
+- 背景与归属：本文为东北大学（Northeastern University：Zixuan Wu。
+- 续前：Arjun Guha）与韦尔斯利学院（Wellesley College：Carolyn Jane Anderson）联合发表的实证研究论文《The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming。
+- 续前：Languages》（arXiv:2607.22807，v1 提交于 2026-07-24、v2 修订于 2026-10-21）。
+- 续前：作者无特定语言商业推广利益，但需锁定两项实验边界：第一，采用单一轻量脚手架 `mini-swe-agent` 与 100 道竞赛算法题（MiniLCB，单文件或小目录、可见全量单测），不等同于十万行级多文件工程仓库；第二，成本口径仅计量 Output Tokens（含闭源模型的隐藏推理 Token，不统计启用 Prefix Caching 后的 Input Tokens 账单）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.4 · Figure 1: Accuracy versus median output token usage for each model and programming la…](assets/auto_pdf_c0731531_fig1.webp)
@@ -58,13 +64,23 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 论文通过离线重跑每一个中间代码快照得到测试演化状态机（`breakthrough` / `stay` / `improved` / `regressed` / `churn` / `broke` / `stuck`），并用 GPT-5-Mini 按 12 类语义动作标注快照间增量，揭示了五项高频损耗机制：
 
-1. 编译语法拉锯而非算法卡壳（Table 4/5）：Gemma 在 OCaml 上出现 1,196 次 `stuck` 自循环，其中 92% 的失败快照源于编译报错、仅 8% 源于逻辑错误答案；`stuck` 循环中 31% 为 `revert`（在 2–3 个报错版本间字节级来回重写），而从 `stuck` 跳出至 `breakthrough` 的动作 60% 为 `fix bug`（一旦模型准确说出 OCaml 具体类型报错，原封不动的算法即刻全部通过）。在开源模型里，OCaml 上错误恢复动作合计占主导——Qwen 在 OCaml 中 `fix bug` 占 37%、`debug failure` 占 8%、`infra confusion` 占 12%（Python 分别为 14%、4%、0%）；Gemma 在 OCaml 中 `fix bug` 16%、`debug failure` 15%、`infra confusion` 5%、`revert` 23%；甚至 GPT-5.5 在 OCaml 亦有 11% `infra confusion` 与 7% `fix bug`（Python 仅 1% 与 2%）。
-2. 过测后过度打磨与「性能焦虑」（Table 3/6/8）：Gemma 在 Python 通过首个全过解（1,820 tokens / 1 轮）后，又额外消耗 3,628 tokens（3 轮）做无效修饰，在 Rust 上更是在 2,026 tokens 过测后额外消耗 7,312 tokens（3 轮）；Gemma Python 进入 `stay`（205 次自循环）的动作中，56% 为 `cosmetic refactor`（34%）与 `optimize perf`（22%）。相对地，GPT-5.5 与 Sonnet 在通过测试后仅消耗 42–44 及 95–136 tokens 提交，未出现大规模过测后空转。
-3. 用 Python 当作外部演算草稿纸（Appendix D）：面对不熟悉的静态类型语言，前沿模型主动绕过目标语言先行验证不变量——GPT-5.5 在 OCaml 27%、Rust 19%、Java 18% 的题目中通过 `python3 -c` 或 heredoc 跑暴力脚本验证；Sonnet 在 `arc194_e` 上先用 Python 花 23 轮探索不变量，再一次性写出通过全部 32 个测试的 OCaml 代码；GLM 在 `arc194_e` 的 Rust 任务中也先用 Python 花 11 轮校验数学不变量。
-4. 注释内规划与不信任可见测试：Qwen 在 `arc194_a` 中写出 35 行 Java 代码却附带 3,439 行注释推演；Gemma 与 Qwen 超过 70% 进入 `stay` 的改写未运行 `./test.sh`，而是自行构造样例反复复核。此外，Gemma 与 Qwen 每轮平均出现 7.70 与 7.72 次 `wait`/`actually` 等自我质疑词（GLM 为 4.27 次）。
+- 编译语法拉锯而非算法卡壳（Table 4/5）：Gemma 在 OCaml 上出现 1,196 次 `stuck` 自循环，其中 92% 的失败快照源于编译报错、仅 8% 源于逻辑错误答案；
+- 续前：`stuck` 循环中 31% 为 `revert`（在 2–3 个报错版本间字节级来回重写），而从 `stuck` 跳出至 `breakthrough` 的动作 60% 为 `fix bug`（一旦模型准确说出 OCaml 具体类型报错，原封不动的算法即刻全部通过）。
+- 续前：在开源模型里，OCaml 上错误恢复动作合计占主导——Qwen 在 OCaml 中 `fix bug` 占 37%、`debug failure` 占 8%、`infra confusion` 占 12%（Python 分别为 14%、4%、0%）；
+- 续前：Gemma 在 OCaml 中 `fix bug` 16%、`debug failure` 15%、`infra confusion` 5%、`revert` 23%；甚至 GPT-5.5 在 OCaml 亦有 11% `infra confusion` 与 7% `fix bug`（Python 仅 1% 与 2%）。
+- 过测后过度打磨与「性能焦虑」（Table 3/6/8）：Gemma 在 Python 通过首个全过解（1,820 tokens / 1 轮）后，又额外消耗 3,628 tokens（3 轮）做无效修饰，在 Rust 上更是在 2,026 tokens 过测后额外消耗 7,312 tokens（3 轮）；
+- 续前：Gemma Python 进入 `stay`（205 次自循环）的动作中，56% 为 `cosmetic refactor`（34%）与 `optimize perf`（22%）。相对地，GPT-5.5 与 Sonnet 在通过测试后仅消耗 42–44 及 95–136 tokens 提交，未出现大规模过测后空转。
+- 用 Python 当作外部演算草稿纸（Appendix D）：面对不熟悉的静态类型语言，前沿模型主动绕过目标语言先行验证不变量——GPT-5.5 在 OCaml 27%、Rust 19%、Java 18% 的题目中通过 `python3 -c` 或 heredoc 跑暴力脚本验证；
+- 续前：Sonnet 在 `arc194_e` 上先用 Python 花 23 轮探索不变量，再一次性写出通过全部 32 个测试的 OCaml 代码；GLM 在 `arc194_e` 的 Rust 任务中也先用 Python 花 11 轮校验数学不变量。
+- 注释内规划与不信任可见测试：Qwen 在 `arc194_a` 中写出 35 行 Java 代码却附带 3,439 行注释推演；Gemma 与 Qwen 超过 70% 进入 `stay` 的改写未运行 `./test.sh`，而是自行构造样例反复复核。此外，Gemma 与 Qwen 每轮平均出现 7.70 与 7.72 次 `wait`/`actually` 等自我质疑词（GLM 为 4.27 次）。
 
-- ✅ 本工作台核查（时间线与核心数据复核）：论文引言引用英伟达 CEO 黄仁勋（Jensen Huang）2026 年在 All-In Podcast 的言论（若年薪 \$500,000 工程师一年未消耗至少 \$250,000 Token 将令人警觉，仅消耗 \$5,000 将暴怒）作为「tokenmaxxing」反讽背景；本文真实最早挂网为 2026-07-24（v1），并非 2026-11-27。Table 2/3 与 Table 7/8 完整覆盖 5 个模型、ICC 0.73–0.97 与全部 95% 置信区间。
-- ⚠️ 本工作台核查（对「只计 Output Tokens」与库内 MoonBit 基准的口径纠偏）：对比本工作台已入库的 [沈向洋第六届 IDEA 大会与 MoonBit vs Rust minisql 基准导读](%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md) 可见一处关键方法论差异。arXiv:2607.22807 在 Appendix E 明确只计量 Output Tokens，理由是存在 Prefix Caching 时 Input Tokens 更便宜；但 `minisql` 在多轮长程工程（9 里程碑、489 测例）中实证显示，低资源语言不仅增加 13.0% 编译失败重试，还需外挂 11.7k Token Primer（Rust 仅 2.9k），使单轮重读的 Cached Input Tokens 高出 9%（2,359 万 vs 2,172 万），直接抹平语法简短省下的 12% Output 优势（总 API 成本 MoonBit/Rust 均值 0.94x、中位数 1.12x）。==在长上下文多文件工程下，只看 Output Tokens 倍率会系统性低估低资源语言的真实缓存重读税与构建脚手架摩擦==。
+- ✅ 本工作台核查（时间线与关键数据复核）：论文引言引用英伟达 CEO 黄仁勋（Jensen Huang）2026 年在 All-In Podcast 的言论（若年薪 \$500,000 工程师一年未消耗至少 \$250,000 Token 将令人警觉，仅消耗 \$5,000 将暴怒）作为「tokenmaxxing」反讽背景；本文真实最早挂网为 2026-07-24（v1），并非 2026-11-27。
+- 续前：Table 2/3 与 Table 7/8 完整覆盖 5 个模型、ICC 0.73–0.97 与全部 95% 置信区间。
+- ⚠️ 本工作台核查（对「只计 Output Tokens」与库内 MoonBit 基准的口径纠偏）：对比本工作台已入库的。
+- 续前：[沈向洋第六届 IDEA 大会与 MoonBit vs Rust minisql 基准导读](%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md) 可见一处关键方法论差异。
+- 续前：arXiv:2607.22807 在 Appendix E 明确只计量 Output Tokens，理由是存在 Prefix Caching 时 Input Tokens 更便宜；
+- 续前：但 `minisql` 在多轮长程工程（9 里程碑、489 测例）中实证显示，低资源语言不仅增加 13.0% 编译失败重试，还需外挂 11.7k Token Primer（Rust 仅 2.9k），使单轮重读的 Cached Input Tokens 高出 9%（2,359 万 vs 2,172 万）。
+- 续前：直接抹平语法简短省下的 12% Output 优势（总 API 成本 MoonBit/Rust 均值 0.94x、中位数 1.12x）。在长上下文多文件工程下，只看 Output Tokens 倍率会系统性低估低资源语言的真实缓存重读税与构建脚手架摩擦。
 
 ### 三、赛道横向对照：算法单题评测 vs 仓库级多语言工程
 
@@ -75,10 +91,8 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 | 计量口径与关键结论 | 混合效应 Output Tokens：OCaml 1.28x–1.69x Python；Rust 在 Gemma 不显著、在 GLM/GPT-5.5/Sonnet 显著高 1.16x–1.57x | Output 省 12%（762k vs 868k），但加 Primer 与编译重试后总账单与 Rust 打平（\$41.09 vs \$43.86） | 上万行级工程首要瓶颈从「写代码」转向「阅读与理解既有架构」 |
 | 暴露出的主要浪费源 | 编译报错字节级 `revert` 循环（Gemma OCaml 1,196 次 `stuck`）、过测后装饰性重构、用 Python 先行试算 | 11.7k Primer 重读税、13.0% 构建失败率、标准库缺口手写、过测后主动加码 fuzzing 占输入 47%–82% | 长上下文结构浏览与跨模块契约对齐开销 |
 
-- 本工作台推断：决定生产级 Coding Agent 跨语言成本的核心变量是「预训练语料密度 × 工具链校验确定性 × 止停机制（Early-stop）」，语法表面字节数仅占次要权重。对工业界而言，Rust/OCaml 类强静态类型语言在 Agent 流程中应当采用「Python 先行验证不变量 + 编译器结构化报错引导 + 通过全量单测后强制阻断 `cosmetic refactor` 轮次」的三段式编排，减少目标语言内的盲目试错与冗余抛光。
-
-### 观点
-- ==观点==：Coding Agent 在不同编程语言间的 Token 成本差异主要由「非熟悉语言的编译报错拉锯、工具链脚手架困惑（`infra confusion`）与过测后冗余重构」等过程轨迹摩擦驱动（最终代码长度影响有限）；同时评估低资源语言真实工程账单时，必须计入长上下文 Primer 重读与多轮构建导致的 Cache Input 膨胀，否则会低估低资源语言的隐性税负。
+- 本工作台推断：决定生产级 Coding Agent 跨语言成本的核心变量是「预训练语料密度 × 工具链校验确定性 × 止停机制（Early-stop）」，语法表面字节数仅占次要权重。
+- 续前：对工业界而言，Rust/OCaml 类强静态类型语言在 Agent 流程中应当采用「Python 先行验证不变量 + 编译器结构化报错引导 + 通过全量单测后强制阻断 `cosmetic refactor` 轮次」的三段式编排，减少目标语言内的盲目试错与冗余抛光。
 
 ---
 

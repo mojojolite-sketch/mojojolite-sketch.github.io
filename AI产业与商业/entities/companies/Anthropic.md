@@ -71,13 +71,13 @@
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《Leopold三季度投资者信》（1 条）
+### 🖍️ 摘录与批注：《Situational Awareness LP Q3 2026 投资者信（…》（1 条）
 
-关联文章：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
+关联文章：[《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
 
 - 哇 leopold的信来了
 
-> 导读要点：Situational Awareness LP Letter 5（Q3 2026）是什么（核心定义）：由 Leopold Aschenbrenner 与 Carl Shulman 掌舵的对冲基金 Situational Awareness LP（SALP）于 2026 年 11 月 24 日向有限合伙人发布的 167 页季度致信，核心机制是以 AI 递归自我改进（RSI，Recursive Self-Improvement）和高持久多智能体（HPMA，Highly Pers…
+> 导读要点：观点：SALP 在经历 2026 年 7 月 67% 强平回撤后，已从高杠杆多空对冲转向“零融资杠杆 + 全额预付看涨期权 + 极短现金回本期（存储/现货算力）”的极端久期压缩策略，但信中“Anthropic 高盈利”与“12x 内部提速”叙事明显超前于 S-1/A-3 与 METR 实测。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -114,7 +114,7 @@
 - Joint statement on transition to post-quantum cryptography (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle)（Anthropic (Joint Industry Statement)）· [原站](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · [本地原件](../../../../raw/24a12a7f20117bfe2c2bc6f204ceec06f7bb536ba307701277f456c4940cdb7f) · 版本 `digest-material-24a12a7f20117bfe2c2bc6f204ceec06f7bb536ba307701277f456c4940cdb7f@1`
   > We strongly support the guidance issued by the U.S. — 原文提取
 
-### [Leopold三季度投资者信](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
+### [Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)
 
 2026-11-28 · 来源：Situational Awareness LP · Letter 5 Q3 2026 · 状态：有来源缺口
 
@@ -142,7 +142,7 @@
 - Anthropic, PBC · SEC Form S-1/A Amendment No. 3 (2026-11-17)（Anthropic, PBC）· [原站](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) · [本地原件](../../../../raw/ed307581f99222be232c1566563a0733450ea5e9b18dab67a1538370341ee831) · 版本 `digest-material-ed307581f99222be232c1566563a0733450ea5e9b18dab67a1538370341ee831@1`
   > Approximate date of commencement of proposed sale to the public: As soon as practicable after this registration statement becomes effective. — 原文提取
 
-### [Anthropic 路演纪要全文+PPT](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
+### [Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% 毛利与 9,009 亿美元租约穿透](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
 
 2026-11-11 · 来源：Anthropic, PBC (IPO 路演 · S-1/A) · 状态：有来源缺口
 
@@ -157,7 +157,7 @@
 - Anthropic, PBC IPO Investor Roadshow Presentation (2026-11-10) & SEC Form S-1/A (Amendment No. 2, CIK 0002130357)（Anthropic, PBC (IPO 路演 · S-1/A)）· [原站](https://www.sec.gov/edgar/browse/?CIK=0002130357) · [本地原件](../../../../raw/73dbfd7199bceeb013ab9c168748de9705a9f68d7f1bb34d24ae5d4f46029158) · 版本 `digest-material-73dbfd7199bceeb013ab9c168748de9705a9f68d7f1bb34d24ae5d4f46029158@1`
   > - Issuer & Corporate Form: Anthropic, PBC (a Delaware Public Benefit Corporation). - Proposed Exchange & Ticker: Nasdaq Global Select Market — Symbol: ANT. — 原文提取
 
-### [前沿闭源模型的市场能有多大、渗透能有多快](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)
+### [前沿闭源模型的市场天花板与渗透斜率：Gartner 预算底座与 Anthropic S-1/A 实证](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)
 
 2026-10-29 · 来源：Gartner IT Spending Forecast · Anthropic SEC Form S-1/A · 状态：有来源缺口
 
@@ -177,13 +177,13 @@
 
 ## 4. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《Anthropic 路演纪要全文+PPT》
+### 💬 追问与核查：《Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% …》
 
 - Anthropic要上市了，AI era的阶段性高潮还是周期性顶部？ 基本沿用原文就行了，他们转载得很忠实
 
-关联文章：[《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
+关联文章：[《Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% 毛利与 9,009 亿美元租约穿透》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
 
-> 追查结论摘要：一手信源穿透：Anthropic, PBC 拟议 IPO 投资者路演视频实录与 57 页演示文稿（2026-11-10 正式启动，全长 42 分 43 秒、11 个章节）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2，CIK 0002130357） 与后续 2026-11-17 Amendment No. 3（见 Anthropic CIK 0002130357 档案，拟挂牌代码 NASDAQ: ANT）。转载号 PodsAI 仅作为触发线…
+> 追查结论摘要：观点：Anthropic 以 \$1.25 万亿–\$1.40 万亿估值推进最高 \$643.5 亿 IPO（叠加 \$260 亿上游供应商私募），在需求侧属企业智能体从编程向知识工作扩散的换挡中继，但在资本与信贷侧构成一级市场算力狂热与二线高杠杆机房扩张的阶段性高潮。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
@@ -193,16 +193,16 @@
 - `pending_verification`：实体关系入库跳过 (Max Tegmark --affiliated\_with--\> MIT)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
 - `pending_verification`：实体关系入库跳过 (Max Tegmark --founded--\> Future of Life Institute)：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）（关联：[《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
 - `pending_verification`：实体关系入库跳过 (Google DeepMind --produces--\> AlphaFold)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
-- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
-- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `unavailable`：Letter 5 原信声称前沿模型已解决两项千禧年大奖难题（OpenAI 10,000 智能体求解 Navier-Stokes 与 Claude 协助 Levent Alpöge 求解黎曼猜想），并援引 Anthropic 内部目录价 token 支出月翻倍、90 分位研究者月耗数百万美元、以及 SpaceX 向 Anthropic/Google 出租 GPU 的具体 \$/kWh 与 90 天退出条款估算；除 Anthropic S-1/A-3 已披露 SpaceX 协议框架外，上述数学突破同行评议全文与实验室内部遥测明细尚未在独立公开文献中完整核证。 [线索](https://situational-awareness.ai/)（关联：[《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
+- `not_disclosed`：167 页 LP 原信虽补齐了完整季报业绩表与主要私募/非美标的投资脉络，但仍未披露主经纪商实际 Margin Debt 余额与融资利率、Q3 四项看涨期权的具体行权价/到期日与权利金成本，以及 Anthropic、Fluidstack、Physical Intelligence、SK Hynix 等仓位的精确净值权重。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002045724)（关联：[《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)）
 - `not_disclosed`：Form S-1/A Amendment No. 3 公开正文未逐家点名部分保密电力/基础设施合同对手方（如站内已交叉核验的 Akamai 7 年 \$116 亿 CPU 合约与 OnePWR 1.7 GW 燃机排产协议在合并承诺总额中汇总列示），且最终 IPO 定价结果与绿鞋行使规模待上市定价后最终招股书（424B4）披露。 [线索](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)（关联：[《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》](../../blogs/Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)）
-- `unavailable`：触发转载稿已包含第 1–53 页路演 PPT 高清原图（1285×722，已全部本地化归档并原位嵌入导读），但文末在『幻灯片 53/5』处截断、未包含最后第 54–57 页幻灯片，且官方 57 页原始矢量 PDF 演示文稿尚未作为独立可直链附件公开下载（核心财务报表、利润率调节与算力承诺分期已结合第 45–53 页 PPT 原图与同日提交的 SEC Form S-1/A 完整核实）。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002130357)（关联：[《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)）
-- `unavailable`：触发文章引用Bloomberg Law报道称OpenAI 2026年9月年化收入达700亿美元；公开财经报道后续澄清OpenAI标准净会计年化运行率约500亿美元，700亿美元对应年末预测或总计费标准化口径。因Bloomberg Law付费报道原文未完整抓回，OpenAI精确季度净/总计费拆解待补。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
-- `not_disclosed`：InvestRockRoll原文假设2026年全球A/B/C/D四象限底座成本池合计13.3万亿美元，并自行设定2035年渗透率与20%-30%模型层留存率以推导1.479万亿美元闭源模型收入，原文未披露该13.3万亿分项的底层劳工统计与外包口径校准表。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
+- `unavailable`：触发转载稿已包含第 1–53 页路演 PPT 高清原图（1285×722，已全部本地化归档并原位嵌入导读），但文末在『幻灯片 53/5』处截断、未包含最后第 54–57 页幻灯片，且官方 57 页原始矢量 PDF 演示文稿尚未作为独立可直链附件公开下载（核心财务报表、利润率调节与算力承诺分期已结合第 45–53 页 PPT 原图与同日提交的 SEC Form S-1/A 完整核实）。 [线索](https://www.sec.gov/edgar/browse/?CIK=0002130357)（关联：[《Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% 毛利与 9,009 亿美元租约穿透》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)）
+- `unavailable`：触发文章引用Bloomberg Law报道称OpenAI 2026年9月年化收入达700亿美元；公开财经报道后续澄清OpenAI标准净会计年化运行率约500亿美元，700亿美元对应年末预测或总计费标准化口径。因Bloomberg Law付费报道原文未完整抓回，OpenAI精确季度净/总计费拆解待补。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场天花板与渗透斜率：Gartner 预算底座与 Anthropic S-1/A 实证》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
+- `not_disclosed`：InvestRockRoll原文假设2026年全球A/B/C/D四象限底座成本池合计13.3万亿美元，并自行设定2035年渗透率与20%-30%模型层留存率以推导1.479万亿美元闭源模型收入，原文未披露该13.3万亿分项的底层劳工统计与外包口径校准表。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场天花板与渗透斜率：Gartner 预算底座与 Anthropic S-1/A 实证》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
 
 - [《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》](../../blogs/Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md)：Andreessen Horowitz (a16z) 早期投后财务合伙人 Ivan Makarov 与 David Borecky 于 2026-12-09 在 a16z News 发布《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》，基于与多家头部会计师事务所收入专家及被投公司财务负责人的访谈，给出 AI 原生公司在 ASC 606 与 IFRS 15 框架下界定委托人/代理人（Gross vs Net）、Token 与 Credit 会计处理、确认时点与董事会分拆口径的四步框架，并引用 Anthropic S-1 第 F-21 页云市场收入确认政策作为实证锚点。
 - [《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)：已穿透定位至 2026-12-07 Breaking Points 完整英文官方逐字稿（34,938 字符，Omny Studio 音频转写文本 + Apple Podcasts 单集 + YouTube 视频 ZePfANV39h4），并同步核验五份上游一手披露文件：Anthropic 与 OpenAI 于 2026-12-05 发布的密码学联合声明、九家科技巨头于 2026-12-02 发布的后量子加密联合声明、CISA/ONCD/NSA 于 2026-12-02 发布的联合公告、OpenAI 于 2026-11-30 发布的《People must remain in control of the future》及 Max Tegmark 联署的《The MisAnthropic Statement》。微信公众号「前排InFront」退居 trigger\_source；Axios 两篇 NSA 报道及 NSA 官网原文因 403 反爬拦截已登记 unavailable 缺口并经 CISA 与两家实验室联合声明交叉补全。
-- [《Leopold三季度投资者信》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。
+- [《Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查》](../../blogs/Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md)：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。
 - [《Anthropic, PBC · SEC Form S-1/A (2026-11-17)》](../../blogs/Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md)：Anthropic, PBC (CIK 0002130357, File No. 333-299633) 于 2026-11-17 提交 SEC Form S-1/A Amendment No. 3 (anthropicpbc-sx1ax3.htm)，维持 \$70.00–\$78.00/股定价与 825,000,000 股 Class A 发行规模及 \$260 亿 Class N 同步私募（合并净募资 \$846 亿），披露截至 2026-09-30 账面现金及短投 \$1,318.45 亿、表外采购与租赁承诺总额约 \$9,009 亿、FY2023–9M26 损益表及五重治理权架构，并补齐 Anthropic 官网与 SEC EDGAR 主体归档及本体关系边。
-- [《Anthropic 路演纪要全文+PPT》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)：主信源穿透至 Anthropic, PBC 于 2026-11-10 启动的官方 IPO 投资者路演视频实录（42分43秒，11个章节，57页幻灯片）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2, CIK 0002130357）与 11-17 Amendment No. 3；路演中管理层与站台客户（BMS、埃森哲、AIG）表述具有明确公开发行募资激励，全部经营与财务主张均对照法定报表附注交叉核对并关联 OpenAI/Akamai/云厂商本体关系。
-- [《前沿闭源模型的市场能有多大、渗透能有多快》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)：完成触发博客 InvestRockRoll（《前沿闭源模型的市场能有多大、渗透能有多快》）全文拆解：以Gartner 2026-07-27全球IT支出报告与Anthropic 2026-11-17 Form S-1/A-3为基准，核查13.3万亿美元四象限替代池与2035年1.479万亿美元闭源模型收入模型的宏观分母边界、OpenAI净/总口径差及算力毛利约束。
+- [《Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% 毛利与 9,009 亿美元租约穿透》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)：主信源穿透至 Anthropic, PBC 于 2026-11-10 启动的官方 IPO 投资者路演视频实录（42分43秒，11个章节，57页幻灯片）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2, CIK 0002130357）与 11-17 Amendment No. 3；路演中管理层与站台客户（BMS、埃森哲、AIG）表述具有明确公开发行募资激励，全部经营与财务主张均对照法定报表附注交叉核对并关联 OpenAI/Akamai/云厂商本体关系。
+- [《前沿闭源模型的市场天花板与渗透斜率：Gartner 预算底座与 Anthropic S-1/A 实证》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)：完成触发博客 InvestRockRoll（《前沿闭源模型的市场能有多大、渗透能有多快》）全文拆解：以Gartner 2026-07-27全球IT支出报告与Anthropic 2026-11-17 Form S-1/A-3为基准，核查13.3万亿美元四象限替代池与2035年1.479万亿美元闭源模型收入模型的宏观分母边界、OpenAI净/总口径差及算力毛利约束。

@@ -13,7 +13,7 @@ Karri Saarinen 是来自芬兰的资深产品设计师与连续创业者，现�
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)
+### [Linear 工艺驱动增长复盘：7 年破 1 亿美元 ARR、177% NRR 与时间线口径纠偏](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)
 
 2026-11-07 · 来源：Linear · 状态：有来源缺口
 
@@ -33,8 +33,8 @@ Karri Saarinen 是来自芬兰的资深产品设计师与连续创业者，现�
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Linear 作为非上市私有公司，未公开披露经审计的完整财务报表、各财年具体营业利润率及精准分项营销费用，仅公开披露第 2 年实现盈利、早期营销支出近乎为零、2026 年现金流为正及 177% 净收入留存率。（关联：[《1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)）
-- `not_disclosed`：a16z 旗下 Cosign 平台的「High taste companies」属于持续动态更新的受邀制社区投票榜单，平台未公开历史特定日期的完整投票人名单与计票权重算法。（关联：[《1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)）
-- `unavailable`：一手获取失败：Sharing Linear's growth with the people building it (HTTPError) [线索](https://linear.app/now/sharing-growth-with-the-people-building-it)（关联：[《1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)）
+- `not_disclosed`：Linear 作为非上市私有公司，未公开披露经审计的完整财务报表、各财年具体营业利润率及精准分项营销费用，仅公开披露第 2 年实现盈利、早期营销支出近乎为零、2026 年现金流为正及 177% 净收入留存率。（关联：[《Linear 工艺驱动增长复盘：7 年破 1 亿美元 ARR、177% NRR 与时间线口径纠偏》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)）
+- `not_disclosed`：a16z 旗下 Cosign 平台的「High taste companies」属于持续动态更新的受邀制社区投票榜单，平台未公开历史特定日期的完整投票人名单与计票权重算法。（关联：[《Linear 工艺驱动增长复盘：7 年破 1 亿美元 ARR、177% NRR 与时间线口径纠偏》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)）
+- `unavailable`：一手获取失败：Sharing Linear's growth with the people building it (HTTPError) [线索](https://linear.app/now/sharing-growth-with-the-people-building-it)（关联：[《Linear 工艺驱动增长复盘：7 年破 1 亿美元 ARR、177% NRR 与时间线口径纠偏》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)）
 
-- [《1亿美元ARR，营销支出约为零：Apple之后最有Taste的公司》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)：已定位并核验上游一手全文：Linear 联合创始人兼 CEO Karri Saarinen 于 2025 年 5 月 27 日在 Linear 官方博客发布的《Why is quality so rare?》（改编自其 Config 2025 主题演讲），并交叉核对了 Linear 2025 年 6 月 10 日 C 轮公告、2026 年 8 月 26 日 1 亿美元 ARR 与要约回购公告，以及 a16z 旗下 Cosign 的 High taste companies 社区榜单。核查发现外部报道将「第 4 年实现 10,000+ 家付费客户且近零营销支出」与「2026 年（成立第 7 年）ARR 突破 1 亿美元」混写，已在导读与核查表中纠偏。
+- [《Linear 工艺驱动增长复盘：7 年破 1 亿美元 ARR、177% NRR 与时间线口径纠偏》](../../blogs/1%E4%BA%BF%E7%BE%8E%E5%85%83ARR%EF%BC%8C%E8%90%A5%E9%94%80%E6%94%AF%E5%87%BA%E7%BA%A6%E4%B8%BA%E9%9B%B6%EF%BC%9AApple%E4%B9%8B%E5%90%8E%E6%9C%80%E6%9C%89Taste%E7%9A%84%E5%85%AC%E5%8F%B8.md)：已定位并核验上游一手全文：Linear 联合创始人兼 CEO Karri Saarinen 于 2025 年 5 月 27 日在 Linear 官方博客发布的《Why is quality so rare?》（改编自其 Config 2025 主题演讲），并交叉核对了 Linear 2025 年 6 月 10 日 C 轮公告、2026 年 8 月 26 日 1 亿美元 ARR 与要约回购公告，以及 a16z 旗下 Cosign 的 High taste companies 社区榜单。核查发现外部报道将「第 4 年实现 10,000+ 家付费客户且近零营销支出」与「2026 年（成立第 7 年）ARR 突破 1 亿美元」混写，已在导读与核查表中纠偏。

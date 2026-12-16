@@ -37,7 +37,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [How Google's CEO uses AI](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)
+### [Sundar Pichai 访谈拆解：Google CEO 的内部 Agent 工作流、Gemini 4 Argon、微虚拟机与太空算力](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)
 
 2026-11-27 · 来源：Sources (Alex Heath) · 状态：有来源缺口
 
@@ -55,7 +55,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：YouTube Short（https://www.youtube.com/shorts/iKcqJMBeu2c）及完整版 YouTube 视频（https://www.youtube.com/watch?v=fJBSNEFdm8c）受 YouTube 反爬与 IP 封锁限制无法直接拉取字幕；对应核心问答已在母节目官方 Substack VTT 逐字稿（sources.news/p/sundar-pichai-gemini-4-google-other-bets，00:33:27–00:35:36）完整核验 [线索](https://www.youtube.com/shorts/iKcqJMBeu2c)（关联：[《How Google's CEO uses AI》](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)）
-- `not_disclosed`：Sundar Pichai 未披露其个人内部监控 Agent 的具体底层模型版本、触发幻觉或漏报率统计，亦未公布按产品线划分的 TPU/GPU 算力利用率绝对值及自由现金流转负的量化资本开支明细 [线索](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets)（关联：[《How Google's CEO uses AI》](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)）
+- `unavailable`：YouTube Short（https://www.youtube.com/shorts/iKcqJMBeu2c）及完整版 YouTube 视频（https://www.youtube.com/watch?v=fJBSNEFdm8c）受 YouTube 反爬与 IP 封锁限制无法直接拉取字幕；对应核心问答已在母节目官方 Substack VTT 逐字稿（sources.news/p/sundar-pichai-gemini-4-google-other-bets，00:33:27–00:35:36）完整核验 [线索](https://www.youtube.com/shorts/iKcqJMBeu2c)（关联：[《Sundar Pichai 访谈拆解：Google CEO 的内部 Agent 工作流、Gemini 4 Argon、微虚拟机与太空算力》](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)）
+- `not_disclosed`：Sundar Pichai 未披露其个人内部监控 Agent 的具体底层模型版本、触发幻觉或漏报率统计，亦未公布按产品线划分的 TPU/GPU 算力利用率绝对值及自由现金流转负的量化资本开支明细 [线索](https://sources.news/p/sundar-pichai-gemini-4-google-other-bets)（关联：[《Sundar Pichai 访谈拆解：Google CEO 的内部 Agent 工作流、Gemini 4 Argon、微虚拟机与太空算力》](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)）
 
-- [《How Google's CEO uses AI》](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)：已穿透 YouTube Short (iKcqJMBeu2c) 对应的真实母节目《Sundar Pichai on what's next for Google Gemini, Waymo, and data centers in space》（sources.news，2026-10-21），从官方 Substack VTT 逐字稿核实 Sundar Pichai 内部部署 AI Agent 追踪预训练/中训练/后训练群组与算力遥测的原话细节，并排除外部二手摘要混入其他访谈（如 Google Lens 辅导作业）的口径串线。
+- [《Sundar Pichai 访谈拆解：Google CEO 的内部 Agent 工作流、Gemini 4 Argon、微虚拟机与太空算力》](../../blogs/How%20Google%27s%20CEO%20uses%20AI.md)：已穿透 YouTube Short (iKcqJMBeu2c) 对应的真实母节目《Sundar Pichai on what's next for Google Gemini, Waymo, and data centers in space》（sources.news，2026-10-21），从官方 Substack VTT 逐字稿核实 Sundar Pichai 内部部署 AI Agent 追踪预训练/中训练/后训练群组与算力遥测的原话细节，并排除外部二手摘要混入其他访谈（如 Google Lens 辅导作业）的口径串线。

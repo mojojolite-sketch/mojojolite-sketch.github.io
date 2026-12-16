@@ -21,7 +21,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Discrete Diffusion Models](../../blogs/Discrete%20Diffusion%20Models.md)
+### [离散扩散模型全景拆解：MIT 6.S184 CTMC、Generator Matching 统一框架与 MDLM 掩码工程化](../../blogs/Discrete%20Diffusion%20Models.md)
 
 2026-11-16 · 来源：arXiv:2506.02070 · An Introduction to Flow Matching · 状态：有来源缺口
 
@@ -41,16 +41,16 @@
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《Discrete Diffusion Models》
+### 💬 追问与核查：《离散扩散模型全景拆解：MIT 6.S184 CTMC、Generator M…》
 
 - 这个我看不懂，蛮适合用我们的认知演进框架去解释一遍的
 
-关联文章：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)
+关联文章：[《离散扩散模型全景拆解：MIT 6.S184 CTMC、Generator Matching 统一框架与 MDLM 掩码工程化》](../../blogs/Discrete%20Diffusion%20Models.md)
 
-> 追查结论摘要：Discrete Diffusion Models（离散扩散模型）是什么（核心定义）：在离散序列空间 S = V^d（词表 V、序列长度 d，适用于自然语言文本与 DNA 等符号序列）上直接构建迭代生成式马尔可夫过程的概率生成模型；由于离散空间缺乏欧氏导数与高斯布朗运动，无法直接套用连续 SDE/ODE 扩散或 Flow Matching，模型转而通过连续时间马尔可夫链（Continuous-Time Markov Chain, CTMC）转移率矩阵 Q\_t(y|x) 或基于…
+> 追查结论摘要：观点：离散扩散语言模型近两年将与自回归 Transformer 的困惑度差距由 D3PM 时代的 \<=76.90 压缩至 14%–25% 以内，驱动力在于理论统一与工程收敛的双重解耦——Generator Matching 证明流、扩散、跳跃与离散 CTMC 均为线性 KFE 的特例且可凸叠加，而 MDLM 收缩至吸收态 \[MASK\] + SUBS 硬约束与 DiT/RoPE 工程栈，将复杂目标坍缩为调度无关的加权 MLM 交叉熵。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：arXiv PDF 全文未本地下载归档：arXiv:2506.02070（84 页 MIT 6.S184 讲义）、arXiv:2410.20587 与 arXiv:2406.07524 仅留存基于 search\_web 检索核实的元数据、章节摘要与核心定理公式，待联网后补抓完整 PDF 原件（含公式符号与附录 C 证明细节）。 [线索](https://arxiv.org/abs/2506.02070)（关联：[《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)）
+- `unavailable`：arXiv PDF 全文未本地下载归档：arXiv:2506.02070（84 页 MIT 6.S184 讲义）、arXiv:2410.20587 与 arXiv:2406.07524 仅留存基于 search\_web 检索核实的元数据、章节摘要与核心定理公式，待联网后补抓完整 PDF 原件（含公式符号与附录 C 证明细节）。 [线索](https://arxiv.org/abs/2506.02070)（关联：[《离散扩散模型全景拆解：MIT 6.S184 CTMC、Generator Matching 统一框架与 MDLM 掩码工程化》](../../blogs/Discrete%20Diffusion%20Models.md)）
 
-- [《Discrete Diffusion Models》](../../blogs/Discrete%20Diffusion%20Models.md)：本文（微信公众号 human five 于 2026-11-16 09:53 转载）系 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，Peter Holderrieth & Ezra Erives，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》的逐节中文译文，因微信 HTML 转换丢失行内 LaTeX 公式；已穿透核验 MIT CSAIL 讲义主源及 Generator Matching（arXiv:2410.20587）、MDLM（arXiv:2406.07524）等一手文献，并通过概念历程五步框架重构原理拆解。
+- [《离散扩散模型全景拆解：MIT 6.S184 CTMC、Generator Matching 统一框架与 MDLM 掩码工程化》](../../blogs/Discrete%20Diffusion%20Models.md)：本文（微信公众号 human five 于 2026-11-16 09:53 转载）系 MIT 6.S184 课程讲义《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070，Peter Holderrieth & Ezra Erives，2025-06-02，共 84 页）第 7 章《Discrete Diffusion Models》的逐节中文译文，因微信 HTML 转换丢失行内 LaTeX 公式；已穿透核验 MIT CSAIL 讲义主源及 Generator Matching（arXiv:2410.20587）、MDLM（arXiv:2406.07524）等一手文献，并通过概念历程五步框架重构原理拆解。

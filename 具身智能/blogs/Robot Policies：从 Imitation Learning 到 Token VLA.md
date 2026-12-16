@@ -1,5 +1,5 @@
 ---
-title: "Robot Policies：从 Imitation Learning 到 Token VLA"
+title: "Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct"
 type: blog_digest
 sector: "具身智能"
 source: "human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文）"
@@ -9,6 +9,7 @@ material_version: "digest-material-67f2fa935195a16e5c94011ab4725501f78d42d643837
 origin_url: "https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ"
 trigger_source: "human five"
 trigger_url: "https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ"
+trigger_title: "Robot Policies：从 Imitation Learning 到 Token VLA"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "模型与策略架构"
@@ -20,27 +21,17 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 ---
 
 <a id="digest-67f2fa935195a16e"></a>
-# Robot Policies：从 Imitation Learning 到 Token VLA
+# Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct
 
 2026-11-24 · human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文） · 有来源缺口
 
 [本地原件归档](../../../raw/67f2fa935195a16e5c94011ab4725501f78d42d6438377a308a1e67019492a70) · 固定材料版本 `digest-material-67f2fa935195a16e5c94011ab4725501f78d42d6438377a308a1e67019492a70@1` · [一手原站](https://mp.weixin.qq.com/s/wKuYZE3P4yK-EX_v_69uBQ)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==Robot Policies（从 Imitation Learning 到 Token VLA）是什么（核心定义）==：指机器人控制策略从早期克服协变量偏移的在线模仿学习（DAgger / HG-DAgger）与动作分块序列生成（ACT / AMP），演进至将视觉语言模型（Vision-Language Models, VLMs）联合微调为闭环控制策略的视觉-语言-动作模型（Vision-Language-Action, RT-2 VLA），再通过频域动作分词（FAST）、并行连续回归（OpenVLA-OFT）与空间推理中间态（MolmoAct）解决高频灵巧控制延迟与空间泛化缺口的技术谱系。
-- 背景与归属：本专题综合 8 篇 arXiv 一手原始论文（标注各篇完整英文标题、arXiv 学科分类 `cs.RO` / `cs.LG` / `cs.AI` / `cs.GR` / `cs.CV` / `stat.ML`、提交修订日期与完整作者署名）：
-  - ACT（[arXiv:2304.13705](https://arxiv.org/abs/2304.13705)，Submitted 23 Apr 2023，Stanford University）：Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware，作者 Tony Z. Zhao、Vikash Kumar、Sergey Levine、Chelsea Finn。
-  - DAgger（[arXiv:1011.0686](https://arxiv.org/abs/1011.0686)，Submitted 2 Nov 2010，last revised 16 Mar 2011，Carnegie Mellon University (CMU)，AISTATS 2011 / 14th International Conference on Artificial Intelligence and Statistics）：A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning，作者 Stephane Ross、Geoffrey J. Gordon、J. Andrew Bagnell。
-  - HG-DAgger（[arXiv:1810.02890](https://arxiv.org/abs/1810.02890)，Submitted 5 Oct 2018，last revised 11 Mar 2019，Stanford University）：HG-DAgger: Interactive Imitation Learning with Human Experts，作者 Michael Kelly、Chelsea Sidrane、Katherine Rose Driggs-Campbell、Mykel J. Kochenderfer。
-  - AMP（[arXiv:2104.02180](https://arxiv.org/abs/2104.02180)，Submitted 5 Apr 2021，last revised 12 May 2022，BAIR，DOI `10.1145/3450626.3459670`）：AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control，作者 Xue Bin Peng、Ze Ma、Pieter Abbeel、Sergey Levine、Angjoo Kanazawa。
-  - RT-2（[arXiv:2307.15818](https://arxiv.org/abs/2307.15818)，Submitted 28 Jul 2023 / 2023-8-1，Google DeepMind）：RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control，通信作者 Yevgen Chebotar、Tianhe Yu、Karol Hausman，全员按字母序署名 Anthony Brohan、Noah Brown、Justice Carbajal、Xi Chen、Krzysztof Choromanski、Tianli Ding、Danny Driess、Avinava Dubey、Chelsea Finn、Pete Florence、Chuyuan Fu、Montse Gonzalez Arenas、Keerthana Gopalakrishnan、Kehang Han、Alexander Herzog、Jasmine Hsu、Brian Ichter、Alex Irpan、Nikhil Joshi、Ryan Julian、Dmitry Kalashnikov、Yuheng Kuang、Isabel Leal、Lisa Lee、Tsang-Wei Edward Lee、Sergey Levine、Yao Lu、Henryk Michalewski、Igor Mordatch、Karl Pertsch、Kanishka Rao、Krista Reymann、Michael Ryoo、Grecia Salazar、Pannag Sanketi、Pierre Sermanet、Jaspiar Singh、Anikait Singh、Radu Soricut、Huong Tran、Vincent Vanhoucke、Quan Vuong、Ayzaan Wahid、Stefan Welker、Paul Wohlhart、Jialin Wu、Fei Xia、Ted Xiao、Peng Xu、Sichun Xu、Brianna Zitkovich。
-  - FAST（[arXiv:2501.09747](https://arxiv.org/abs/2501.09747)，Submitted 16 Jan 2025，Physical Intelligence）：FAST: Efficient Action Tokenization for Vision-Language-Action Models，作者 Karl Pertsch、Kyle Stachowicz、Brian Ichter、Danny Driess、Suraj Nair、Quan Vuong、Oier Mees、Chelsea Finn、Sergey Levine。
-  - OpenVLA-OFT（[arXiv:2502.19645](https://arxiv.org/abs/2502.19645)，Submitted 27 Feb 2025，last revised 28 Apr 2025，Stanford University，RSS 2025）：Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success，作者 Moo Jin Kim、Chelsea Finn、Percy Liang。
-  - MolmoAct（[arXiv:2508.07917](https://arxiv.org/abs/2508.07917)，Submitted 11 Aug 2025，last revised 18 Sep 2025，Allen Institute for AI (Ai2)）：MolmoAct: Action Reasoning Models that can Reason in Space，作者 Jason Lee、Jiafei Duan、Haoquan Fang、Yuquan Deng、Shuo Liu、Boyang Li、Bohan Fang、Jieyu Zhang、Yi Ru Wang、Sangho Lee、Winson Han、Wilbert Pumacay、Angelica Wu、Rose Hendrix、Karen Farley、Eli VanderBilt、Ali Farhadi、Dieter Fox、Ranjay Krishna。
-- 实证与边界：仅 RT-2 本地归档了完整 26 页 PDF 全文（82,146 字符），其余 7 篇论文当前仅归档 arXiv 摘要与元数据页（完整 PDF 消融表、训练超参数附录及外部课程幻灯片/多机协作演示日志未归档）。在可核实实证上：ACT 在 6 项真实双手精细操作上仅用 10 分钟示范达到 80%–90% 成功率；RT-2 在约 6,000 次真机评测（Evaluations）中实现 91%–93% 已见任务成功率与 62% 未见场景平均成功率（约 2 倍于 RT-1 与 MOO、约 6 倍于 VC-1 与 R3M），但 55B 参数版本无法在机载桌面 GPUs 上运行，依赖多 TPU 云端服务且控制频率仅 1–3 Hz，同时受限于机器人 Action Data 分布而无法习得新物理动作且依赖闭源 VLM 微调 APIs；FAST+ 基于 100 万条轨迹训练，配合 π0 扩展至 10k 小时数据时将训练时间压缩最高 5 倍；OpenVLA-OFT 将 LIBERO 平均成功率由 76.5% 提升至 97.1%、吞吐提升 26 倍，并在 ALOHA 真机上最高领先默认微调的 π0、RDT-1B 及 Diffusion Policy/ACT 达 15% 绝对成功率；MolmoAct-7B-D 在 SimplerEnv Visual Matching 取得 70.5% 零样本准确率，LIBERO 达 86.6%，并在真机微调任务进度上分别超出 Pi-0-FAST 10%（单臂）与 22.7%（双臂）。
-
-> 口径与利益披露：8 篇一手信源均来自高校实验室与具身基础模型研发机构公开论文；其中 Google DeepMind 保留 RT-2（© 2023 Google DeepMind）全部版权并在内部多 TPU 云架构上部署评测（论文末尾致谢 Fred Alcober、Jodi Lynn Andres、Carolina Parada、Joseph Dabis、Rochelle Dela Cruz、Jessica Gomez、Gavin Gonzalez、John Guilyard、Tomas Jackson、Jie Tan、Scott Lehrer、Dee M、Utsav Malla、Sarah Nguyen、Jane Park、Emily Perez、Elio Prado、Jornell Quiambao、Clayton Tan、Jodexty Therlonge、Eleanor Tomlinson、Wenxuan Zhou 等团队成员），Physical Intelligence 同时研发闭源基础策略 π0 并公开发布 FAST+ 分词器，Stanford University、CMU、BAIR 与 Ai2 则以学术研究与开源权重/数据集（OpenVLA-OFT、MolmoAct）发布为主。
+- 观点：机器人策略十年演进历经四级跃迁：从纠偏分布漂移（DAgger/HG-DAgger）与时序动作分块（ACT），到视觉语言动作统一 Token（RT-2），再演进至频域压缩与连续并行解码（FAST/OpenVLA-OFT/MolmoAct）；RT-2 将未见泛化翻倍至 62%，但推理频率（1–5 Hz）直到 2025 年才获突破。
+- 定义：串联 CMU、Stanford、BAIR、DeepMind、Physical Intelligence（PI）与 Ai2 八篇 arXiv 论文的具身控制策略技术谱系，涵盖模仿学习、对抗运动先验与多代 VLA 架构。
+- 背景与归属：本导读基于 8 篇 arXiv 一手文献核查整理，其中 DeepMind RT-2（arXiv:2307.15818）完整核验 26 页 PDF 全文，其余 7 篇依据 arXiv 摘要与官方元数据页交叉核对。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Fig. 3: Left: Camera viewpoints of the front, top, and two wrist cameras, together wi…](assets/auto_pdf_67f2fa93_fig3.webp)
@@ -50,51 +41,32 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 ![原论文 p.10 · Fig. 8: (a) We augment two baselines with action chunking, with different values of…](assets/auto_pdf_67f2fa93_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、机制与关键数据
+## 模仿学习与动作分块底座：DAgger、HG-DAgger、AMP 与 ACT
 
-1. 序列模仿学习与人类在环纠偏：DAgger 与 HG-DAgger
+- DAgger（arXiv:1011.0686，CMU 2010 / AISTATS 2011，Ross/Gordon/Bagnell）：将序列模仿学习归约为无悔在线学习，通过在策略实际访问状态上迭代采集专家标签，根治行为克隆（BC）误差累积导致的协变量偏移。
+- HG-DAgger（arXiv:1810.02890，Stanford 2018）：引入人类专家安全门控干预接管机制与不确定性安全阈值，只在不安全边界采集示范，兼顾样本效率与物理安全。
+- AMP（arXiv:2104.02180，BAIR 2021）：以对抗运动先验判别器替代繁琐手工奖励工程，使强化学习直接从无标注动捕片段习得自然风格化全身控制。
+- ACT（arXiv:2304.13705，Stanford 2023，Tony Zhao/Sergey Levine/Chelsea Finn）：采用 CVAE + Transformer 预测多步动作块（Action Chunking）并配 Temporal Ensembling，仅凭 10 分钟真机示范即在 6 项双手精细操作任务取得 80%–90% 成功率。
 
-- DAgger（[arXiv:1011.0686](https://arxiv.org/abs/1011.0686)，CMU）：在模仿学习（Imitation Learning）与结构化预测（Structured Prediction）等顺序决策问题中，未来观测依赖历史预测动作，打破了统计学习常见的 i.i.d. 假设。DAgger 将模仿学习归约为在线学习中的无悔（No-Regret Online Learning）算法，通过迭代在策略自身诱导的观测分布上聚合专家标签，训练平稳确定性策略（stationary deterministic policy），在两项复杂模仿学习任务与序列标注基准上超越先前方法。
-- HG-DAgger（[arXiv:1810.02890](https://arxiv.org/abs/1810.02890)，Stanford University）：行为克隆存在数据分布失配与误差累积问题，而标准 DAgger 要求人类专家（Human Experts）在未完全控制系统的情况下提供纠偏动作标签，既降低安全性，又会因人类感知到的执行器滞后（actuator lag）降低标注质量。HG-DAgger 改为由人类专家在真实系统中直接接管控制权（Intervention），并额外学习基于模型不确定性风险指标的安全阈值，以预测训练完成策略在状态空间不同区域的性能；在仿真与真实自动驾驶任务上均超越 DAgger 与行为克隆。
+## RT-2 全文实证与 2025 三代 VLA 效率突破
 
-2. 低成本精细操作与对抗运动先验：ACT 与 AMP
+DeepMind RT-2（arXiv:2307.15818）将 6-DoF 末端增量、夹爪开合与 terminate 标志离散化为 256 bins 编码为文本 token（PaLI-X 55B 复用 0–1000 整数 token，PaLM-E-12B 以 symbol tuning 覆写 256 个冷门 token），将 WebLI（1B 过滤图文）与 13 台机械臂 17 个月采集的 7 项技能数据按 50%/66% 比例联合微调（Co-Fine-Tuning）。在约 6,000 次真机评测中，RT-2 已见任务达 91%–93%（持平 RT-1 的 92%），未见泛化跃升至 62%（为 RT-1 32%/MOO 35% 的 2×、VC-1 10%/R3M 12% 的 6×）；Language-Table 达 90±10（5 Hz）；涌现能力综合 60%（符号理解 82%、推理 46%、人物识别 53%，远超 RT-1 的 17%）。
 
-- ACT（[arXiv:2304.13705](https://arxiv.org/abs/2304.13705)，Stanford University）：面向穿扎带、装电池、打开半透明调料杯等需要高精度、接触力协调与闭环视觉反馈的双手精细操作（Fine-Grained Bimanual Manipulation），ACT（Action Chunking with Transformers）依托低成本硬件（Low-Cost Hardware）与定制遥操作接口采集真实示范，通过 Transformer 与条件变分自编码器（CVAE）学习动作序列块（Action Chunking）生成模型，并结合时间集成（Temporal Ensembling）抑制策略误差累积与人类示范的非平稳性。仅凭 10 分钟示范即可在 6 项真实难题上取得 80%–90% 成功率。
-- AMP（[arXiv:2104.02180](https://arxiv.org/abs/2104.02180)，BAIR）：在物理仿真角色风格化控制（Stylized Physics-Based Character Control）中，传统动作跟踪方法（motion tracking）依赖手工设计模仿目标函数与片段筛选逻辑。AMP（Adversarial Motion Priors）用简单奖励函数定义高层任务目标，同时利用非结构化动作捕捉片段集训练对抗运动先验判别器，为强化学习（RL）输出低层风格奖励，从而无需高层运动规划器或任务注释即可自动完成技能插值与跨技能组合。
+消融实验进一步剥离了规模与联合训练的边际贡献：5B 模型从头训练仅 9%、单微调升至 42%、Co-FT 达 44%，而 55B 模型由单微调 52% 跳升至 Co-FT 63%，证明大模型容量只有在与大规模图文语料共训时才能防止遗忘世界知识。但 RT-2 工程短板同样尖锐：55B 须依托多 TPU 云端服务且控制频率仅 1–3 Hz（5B/3B 为 5 Hz），无法凭视觉先验习得训练集中不存在的新物理运动原语，且高度绑定闭源 VLM APIs。
 
-3. 将互联网知识直接迁移至闭环控制：RT-2（[arXiv:2307.15818](https://arxiv.org/abs/2307.15818)，Google DeepMind）
+2025 年三篇后继工作直击 RT-2 的频宽、离散化冗余与可解释性瓶颈，推动 VLA 从低频云端演示走向高频端侧闭环：
 
-- 从 VLM 到 VLA 的文本动作编码与输出约束（Output Constraint）：与仅用大型语言模型（LLMs）或视觉语言模型（VLMs）做高层规划（如 Ahn 等 SayCan、Driess 等 PaLM-E、Vemprala 等 ChatGPT for Robotics）或依赖结构化二维像素动作空间与标定相机的 CLIPort（Shridhar et al.）、MOO（Stone et al.）及从头训练的 Gato（Reed et al.）不同，RT-2 直接复用在互联网规模（Internet-scale）数据上预训练的 VLM（PaLI-X 与 PaLM-E）作为 VLA 主干，无需新增仅用于动作的网络层参数。模型沿用 RT-1（Brohan et al., 2022）的动作离散化格式，将笛卡尔（Cartesian）6-DoF 末端执行器平移增量、旋转增量、夹爪伸展度与离散回合终止指令（terminate）均匀离散为 256 个桶（bins），拼接为 8 个整数文本字符串，构成标准 VQA 多模态句子输出。PaLI-X（ViT-22B 接 32B 参数、50 层 UL2 编解码器，Tay et al.）直接复用 0 至 1000 整数对应的独立 token；PaLM-E-12B（ViT-4B 接 decoder-only LLM）则通过符号调优（symbol tuning，Wei et al., 2023）覆写词表中最冷门的 256 个 token。推理时对机器人动作提示施加解码词表约束，仅允许输出有效动作 token，同时在普通 VQA 任务上保持自然语言词表完整。
-- 联合微调（Co-Fine-Tuning）配方与实时推理（Real-Time Inference）：网络预训练混合物以 WebLI（109 种语言约 10B 图文对经跨模态相似度前 10% 过滤至 1B 样本）及 VQA/图像描述数据为核心（RT-2-PaLI-X 未使用 Episodic WebLI）；机器人数据沿用 13 台移动机械臂在办公室厨房历时 17 个月采集的 7 类技能轨迹。Co-Fine-Tuning 通过调整采样权重平衡批次：RT-2-PaLI-X 系列机器人数据占比约 50%（55B 模型 lr=1e-3、batch size 2048 训练 80K 步；5B 模型训练 270K 步），RT-2-PaLM-E-12B 占比约 66%（lr=4e-4、batch size 512 训练 1M 步），RT-2-PaLI-3B（ViT-G/14 2B + UL2-3B）采用 lr=1e-3、batch size 128 训练 300K 步。由于 55B 参数超出机载桌面 GPUs 算力，系统部署于多 TPU 云服务并经网络查询：RT-2-PaLI-X-55B 闭环控制频率达 1–3 Hz，RT-2-PaLI-X-5B 与 RT-2-PaLI-3B 约为 5 Hz。
-- 基线对比与约 6,000 次真机定量评测（Evaluations）：实验在同一套机器人数据上对比 35M 参数的 RT-1、基于 CLIP/ImageNet/Ego4D 等预训练视觉表征的 VC-1（Majumdar et al.，ViT-L 接 Universal Sentence Encoder 与 TokenLearner，Ryoo et al.）与 R3M（Nair et al.，ResNet50）、以及将 VLM 作为独立像素标注模块的 MOO（Stone et al.）。
-  - 跨分布泛化（Table 4，Unseen Objects / Unseen Backgrounds / Unseen Environments）：在 200+ 已见任务上，RT-2-PaLI-X-55B（91%）与 RT-2-PaLM-E-12B（93%）与 RT-1（92%）接近，明显领先 MOO（75%）、VC-1（63%）与 R3M（45%）；在 280+ 未见任务均值上，RT-2-PaLI-X-55B 与 RT-2-PaLM-E-12B 均达到 62%（前者在未见物体 Easy/Hard 为 70%/62%，未见背景 Easy/Hard 为 96%/48%，未见环境 Easy/Hard 为 63%/35%；后者分别为 84%/76%、75%/71%、36%/33%），约为 RT-1（32%）与 MOO（35%）的 2 倍、R3M（12%）与 VC-1（10%）的 6 倍。在开源 Language-Table 仿真基准（Source Language Table Benchmark，Table 1）上，将 2D 笛卡尔增量编码为 {-10, ..., +10} 文本的 RT-2-PaLI-3B 以 5 Hz 推理取得 90 ± 10 得分，超越 LAVA（77 ± 4，Lynch et al.）、RT-1（74 ± 13）与 BC-Zero（72 ± 3，Jang et al.）。
-  - 涌现能力与思维链推理（Table 5 & Section 4.4）：采用 A/B 测试框架评测未在机器人数据中出现的符号理解（Symbol 1/2/3）、推理（Math/Logos/Nutrition/Color & Multilingual）与人物识别（Celebrities/CelebA）任务，RT-2-PaLI-X-55B 总均分达 60%（符号理解 82%、推理 46%、人物识别 53%），PaLM-E-based RT-2-PaLM-E-12B 总均分 40%，分别超过 RT-1（17%）3 倍以上及 VC-1（11%）；PaLM-E-12B 在数学推理子项优于 PaLI-X-55B（35% 对 25%）。对 RT-2-PaLM-E 增补数百步「Plan + Action」思维链（Wei et al., 2022）微调后，模型可先生成计划文本再输出动作 token（如选择石头替代锤子、为疲惫者选取能量饮料）。
-  - 规模与策略消融（Ablations，Table 6）及失败案例（Appendix G）：基于 RT-2-PaLI-X 的对比显示，5B 从头训练未见平均仅 9%，纯机器人微调（Fine-tuning）升至 42%，Co-Fine-Tuning 达 44%；放大至 55B 后，Fine-tuning 为 52%，Co-Fine-Tuning 升至 63%。局限与失败模式集中在未见物体推动动力学（如 Language-Table 中马克笔滚落、香蕉质心偏移）、特定部件（如手柄）抓取、数据外新动作（擦拭或叠毛巾、工具使用）以及多层间接推理，同时可微调开源或开放 APIs 的大型 VLM 数量仍有限（文中提及 LLaVA 与 OpenAI GPT-4 / Anil 等 PaLM 2 背景对比）。
+| 论文与机构 | 关键机制创新 | 公开基准与真机实测表现 |
+| --- | --- | --- |
+| FAST / FAST+（arXiv:2501.09747，PI 2025） | 离散余弦变换（DCT）+ 量化 + BPE，1M 轨迹预训练动作分词器 | 配合 π0 扩至 10k 小时机器人数据时，训练耗时最高下降 5× |
+| OpenVLA-OFT（arXiv:2502.19645，Stanford RSS 2025） | 并行解码 + Action Chunking + 连续 L1 回归替代自回归离散 token | LIBERO 成功率由 76.5% 跃升至 97.1%、吞吐提速 26×；ALOHA 真机最高超 π0/RDT-1B/ACT 15% |
+| MolmoAct-7B-D（arXiv:2508.07917，Ai2 2025） | 深度感知 token、可编辑空间轨迹与动作三阶段 ARM，开源 10,000+ 轨迹 | SimplerEnv 70.5%、LIBERO 86.6%；真机任务进度超 Pi-0-FAST 单臂 10%、双臂 22.7%、OOD +23.3% |
 
-4. 破除高频动作分词退化与自回归推理瓶颈：FAST 与 OpenVLA-OFT
+从工程演进脉络看，八篇文献共同勾勒出一条清晰的取舍轴线：早期 DAgger 与 HG-DAgger 聚焦在线纠偏协变量偏移，AMP 与 ACT 转向以判别器与多步动作分块吸收人类示范的多模态分布；RT-2 首次把互联网图文先验直接映射至低层动作 token 空间，而 FAST、OpenVLA-OFT 与 MolmoAct 则分别从频域分词、连续并行回归和显式三维空间轨迹三个切面解决高频端侧部署与泛化成本。
 
-- FAST（[arXiv:2501.09747](https://arxiv.org/abs/2501.09747)，Physical Intelligence）：针对按维度、按时间步简单分箱在高频灵巧数据上失效的问题，FAST（Frequency-space Action Sequence Tokenization）基于离散余弦变换（DCT）、量化与 BPE 对连续动作序列做压缩分词，并基于 100 万条真实机器人动作轨迹发布通用黑盒分词器 FAST+，适配不同动作空间与控制频率。与 π0 VLA 结合并扩展至 10k 小时机器人数据训练时，可在匹配扩散 VLA 性能的同时最高减少 5 倍训练时间。
-- OpenVLA-OFT（[arXiv:2502.19645](https://arxiv.org/abs/2502.19645)，Stanford University，RSS 2025）：Optimized Fine-Tuning（OFT）在 OpenVLA 底座上整合并行解码、Action Chunking、连续动作表示与 L1 回归目标，消除逐 token 自回归瓶颈。在 LIBERO 四个仿真任务套件上将 OpenVLA 平均成功率从 76.5% 推高至 97.1%、动作生成吞吐提升 26 倍；在双臂 ALOHA 真实高频灵巧任务上，超越按默认配方微调的 π0 与 RDT-1B，并较从头训练的 Diffusion Policy 与 ACT 最高提升 15% 绝对成功率。
+## 交叉核查与口径边界
 
-5. 空间推理与可编辑轨迹规划：MolmoAct（[arXiv:2508.07917](https://arxiv.org/abs/2508.07917)，Ai2）
-
-- 三阶段 Action Reasoning Models（ARMs）与开源中训练数据：MolmoAct 将感知、规划与控制拆分为三阶段流水线——先将观测与指令编码为深度感知 token，再生成可编辑的中层空间轨迹（trajectory traces），最后输出低层精确动作，使策略具备可解释性与轨迹可引导性（steerable）。MolmoAct-7B-D 在 SimplerEnv Visual Matching 取得 70.5% 零样本准确率（优于闭源 Pi-0 与 GR00T N1.5），在 LIBERO 达到 86.6% 平均成功率（长程任务较 ThinkAct 高 6.3%）；真机微调任务进度较 Pi-0-FAST 单臂高 10%、双臂高 22.7%，OOD 泛化高出 23.3%。Ai2 同步开源权重、代码、动作推理数据集与包含 10,000+ 条轨迹的 MolmoAct Dataset（中训练带来平均 5.5% 通用性能提升）。
-
-### 横向对比
-
-| 模型 / 方法 | 机构与发表 | 核心机制与动作接口 | 一手关键量化结果 | 主要边界与代价 |
-| :--- | :--- | :--- | :--- | :--- |
-| DAgger / HG-DAgger | CMU (2010) / Stanford (2018) | 在线无悔聚合 / 人类专家干预接管 + 不确定性风险阈值 | 仿真与真车驾驶显著优于行为克隆与标准 DAgger | 依赖专家实时在环接管标注成本（仅摘要归档） |
-| ACT | Stanford (2023) | CVAE + Transformer 动作分块 + Temporal Ensembling | 6 项真机精细双手任务 10 分钟示范达 80%–90% 成功率 | 单任务从头模仿，依赖遥操作示范（仅摘要归档） |
-| AMP | BAIR (2021) | 对抗运动先验判别器风格奖励 + RL 任务奖励 | 无需规划器与任务注释实现多技能自动插值与组合 | 面向物理仿真角色控制，未直接验证真机机械臂 |
-| RT-2 (PaLI-X / PaLM-E) | Google DeepMind (2023) | 256-bin 动作文本化 + Co-Fine-Tuning（50%/66% 权重）+ 词表约束 | 6k 评测：已见 91%–93%，未见 62%（2x RT-1）；涌现 60%；Language-Table 90 ± 10 | 55B 需多 TPU 云端 1–3 Hz 推理；无新物理动作习得 |
-| FAST / FAST+ | Physical Intelligence (2025) | DCT 频域变换 + 量化 + BPE 压缩动作块（1M 轨迹预训练） | 扩展至 10k 小时数据，训练耗时最高降低 5 倍并对齐扩散 VLA | 自回归解码仍受序列推理步数制约（仅摘要归档） |
-| OpenVLA-OFT | Stanford (2025) | 并行解码 + Action Chunking + 连续表示 + L1 回归头 | LIBERO 76.5% → 97.1%，吞吐 26 倍；ALOHA 真机最高超基线 15% | 面向新本体微调优化，非零样本即插即用（仅摘要归档） |
-| MolmoAct-7B-D | Ai2 (2025) | 深度感知 token → 可编辑空间轨迹 → 动作 token（三阶段 ARM） | SimplerEnv 70.5%；LIBERO 86.6%；真机进度超 Pi-0-FAST 10% / 22.7%；OOD +23.3% | 引入中层空间规划阶段的计算编排开销（仅摘要归档） |
-
-### 观点
-
-- ==观点==：本工作台推断，从模仿学习到 Token VLA 的演进主线围绕「动作表示带宽与推理控制频率的工程平衡」展开——RT-2 用 55B 参数与 50%–66% 联合微调配比证明了 Web 语义可无需新增架构参数直接迁移至底层控制（未见泛化翻倍），但其 1–3 Hz 云端延迟与无法突破已有物理动作分布的缺陷决定了单纯自回归离散分箱无法胜任高频灵巧操作；FAST（DCT+BPE 将训练提速 5 倍）与 OpenVLA-OFT（并行解码与连续 L1 回归将吞吐推高 26 倍且在真机反超扩散策略）揭示了下游收敛方向：以紧凑动作表征保留 VLM 语义主干，同时在输出端解除逐 token 自回归瓶颈，而 MolmoAct 引入的深度与空间轨迹中间态则代表了向可编辑、可干预物理规划层演进的另一条开放路径。
+本工作台核查确认上述 8 篇 arXiv 编号、作者机构与主要基准数值均与原文献一致；口径边界在于本库仅归档了 RT-2 的 26 页完整 PDF，其余 7 篇（含 FAST、OpenVLA-OFT、MolmoAct）的细分超参、真机硬件配置与失败案例分布仍待补采全文；本工作台推断，高频连续动作块（OFT/扩散）叠加显式空间轨迹中间层（MolmoAct）正成为下一代端侧 VLA 的主流折中。
 
 ---
 

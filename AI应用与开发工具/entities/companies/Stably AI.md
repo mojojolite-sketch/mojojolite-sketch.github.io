@@ -26,7 +26,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)
+### [Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)
 
 2026-11-24 · 来源：Stably AI (Orca) · GitHub · Y Combinator · 状态：有来源缺口
 
@@ -43,7 +43,7 @@
 - stablyai/orca GitHub Repository, README & v1.4.265–v1.4.272 Releases（Stably AI (Orca)）· [原站](https://github.com/stablyai/orca/releases/tag/v1.4.265) · [本地原件](../../../../raw/8d0421fb510d3039f3d565648a16c3569d58b90200a58b28b1d7a8860c7584b8) · 版本 `digest-material-8d0421fb510d3039f3d565648a16c3569d58b90200a58b28b1d7a8860c7584b8@1`
   > Repository: stablyai/orca (https://github.com/stablyai/orca) Homepage: https://orca.dev Description: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). — 原文提取
 
-### [T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)
+### [T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈 ADE 工作台（附 Pi / Herdr 迁移体感）](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)
 
 2026-11-19 · 来源：T3 Code (GitHub) · Stably AI (Orca) · Herdr · Pi · 状态：有来源缺口
 
@@ -61,20 +61,20 @@
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了…》
+### 💬 追问与核查：《T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈…》
 
 - 两个我都听过但是没用过，好奇他们的使用体感是怎样的呢？我用过herdr和pi
 
-关联文章：[《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)
+关联文章：[《T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈 ADE 工作台（附 Pi / Herdr 迁移体感）》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)
 
-> 追查结论摘要：T3 Code 与 Orca 是什么（核心定义）：两者均定位为运行在本地或受控远程主机上的多编码代理（Coding Agents）管理层，其中 T3 Code 是专注“单服务端 + 多客户端（Desktop / Web / iOS / Android）”的低延迟开源控制面（Open-Source Control Plane），通过 Git worktree 与统一权限模型驱动用户已有代理订阅；Orca 是试图整合结构化 Chat UI、原生 CLI 终端、Monaco 编辑器…
+> 追查结论摘要：观点：同为本地多编程 Agent 管理层，T3 Code 与 Orca 押注相反未来——T3 Code 把自己削薄为确定性的事件溯源控制面（Server + Typed RPC + 隐藏 Git ref 回滚），换取极速跨端审批；Orca 收编 Chat UI、Monaco、浏览器与多代理 DAG 为全栈 ADE，但 Orchestration 仍处 Experimental 命令行阶段。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：X 用户 @Hank\_agli 将 Orca Bot 与 Grok Bot、Muse 及所谓 Claude Due t（疑似 Claude Duet）对比的原始推文，以及梁津晶在播客访谈中提及个人积累超 400 个 worktree（其中超 200 个用于自动化流程）的完整逐字稿未取得可归档一手全文。 [线索](https://x.com/orca_build)（关联：[《刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
-- `not_disclosed`：Stably AI 未公开披露 Orca Enterprise 付费客户数量、ARR、移动端留存指标，以及 Orca Cloud 消息中继服务的运营成本结构。 [线索](https://orca.dev/bots)（关联：[《刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
-- `unavailable`：二手参考资料提及的 DEV Community《Orca: The Agent Development Environment for Running AI Coding Agents in Parallel》及 Flavio Copes 原文链接未在微信原件中附带完整 URL，本工作台直接以 GitHub 官方仓库与官网一手文档替代核查。 [线索](https://github.com/pingdotgg/t3code)（关联：[《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)）
-- `not_disclosed`：T3 Tools（T3 Code）与 Stably AI（Orca）均未公开披露真实月活留存（MAU/DAU）、企业版商业收入或 Orca Cloud / T3 Connect 中继服务的带宽运维成本。 [线索](https://t3.codes)（关联：[《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)）
+- `unavailable`：X 用户 @Hank\_agli 将 Orca Bot 与 Grok Bot、Muse 及所谓 Claude Due t（疑似 Claude Duet）对比的原始推文，以及梁津晶在播客访谈中提及个人积累超 400 个 worktree（其中超 200 个用于自动化流程）的完整逐字稿未取得可归档一手全文。 [线索](https://x.com/orca_build)（关联：[《Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
+- `not_disclosed`：Stably AI 未公开披露 Orca Enterprise 付费客户数量、ARR、移动端留存指标，以及 Orca Cloud 消息中继服务的运营成本结构。 [线索](https://orca.dev/bots)（关联：[《Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)）
+- `unavailable`：二手参考资料提及的 DEV Community《Orca: The Agent Development Environment for Running AI Coding Agents in Parallel》及 Flavio Copes 原文链接未在微信原件中附带完整 URL，本工作台直接以 GitHub 官方仓库与官网一手文档替代核查。 [线索](https://github.com/pingdotgg/t3code)（关联：[《T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈 ADE 工作台（附 Pi / Herdr 迁移体感）》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)）
+- `not_disclosed`：T3 Tools（T3 Code）与 Stably AI（Orca）均未公开披露真实月活留存（MAU/DAU）、企业版商业收入或 Orca Cloud / T3 Connect 中继服务的带宽运维成本。 [线索](https://t3.codes)（关联：[《T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈 ADE 工作台（附 Pi / Herdr 迁移体感）》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)）
 
-- [《刚刚，13.5万星Orca让IDE也能养Bot！前谷歌华人工程师开发》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)：已穿透核验 stablyai/orca GitHub 仓库及 v1.4.265–v1.4.272 发布日志、orca.dev/bots 全套官方产品与安全文档、Stably AI 官网与 Y Combinator W22 创始人档案；补充核查其 142,508 Stars 实时体量、Conductor Cloud 关停迁移窗口定位，以及梁津晶访谈 400 worktree 口径与 X 社区对比帖的一手文本缺失边界。
-- [《T3 Code vs Orca：同样是“管一群编程 Agent”，它们押注了两种完全不同的未来》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)：已穿透核验 pingdotgg/t3code GitHub 仓库（README、01\_architecture.md、permission-modes.md、remote-access.md 及 t3.codes 官网）、stablyai/orca GitHub 仓库与 orca.dev 官方文档（native-chat、cli/orchestration），并对照 herdr.dev（herdrdev/herdr）与 pi.dev 一手文档补充交互体感与生态定位核查。
+- [《Stably AI Orca Bots 全栈拆解：BYOE 宿主机编排、30+ CLI 兼容与提示词软隔离边界》](../../blogs/%E5%88%9A%E5%88%9A%EF%BC%8C13.5%E4%B8%87%E6%98%9FOrca%E8%AE%A9IDE%E4%B9%9F%E8%83%BD%E5%85%BBBot%EF%BC%81%E5%89%8D%E8%B0%B7%E6%AD%8C%E5%8D%8E%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%BC%80%E5%8F%91.md)：已穿透核验 stablyai/orca GitHub 仓库及 v1.4.265–v1.4.272 发布日志、orca.dev/bots 全套官方产品与安全文档、Stably AI 官网与 Y Combinator W22 创始人档案；补充核查其 142,508 Stars 实时体量、Conductor Cloud 关停迁移窗口定位，以及梁津晶访谈 400 worktree 口径与 X 社区对比帖的一手文本缺失边界。
+- [《T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈 ADE 工作台（附 Pi / Herdr 迁移体感）》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)：已穿透核验 pingdotgg/t3code GitHub 仓库（README、01\_architecture.md、permission-modes.md、remote-access.md 及 t3.codes 官网）、stablyai/orca GitHub 仓库与 orca.dev 官方文档（native-chat、cli/orchestration），并对照 herdr.dev（herdrdev/herdr）与 pi.dev 一手文档补充交互体感与生态定位核查。

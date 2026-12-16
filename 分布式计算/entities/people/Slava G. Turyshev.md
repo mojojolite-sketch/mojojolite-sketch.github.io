@@ -21,7 +21,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Orbital Data Centers: Spacecraft Constraints and Economic Viability](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)
+### [Turyshev 轨道数据中心约束拆解（arXiv:2604.27197）：34–59 kg/kW 质量红线与 \$250–\$1,000/kg 成本墙](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)
 
 2026-11-15 · 来源：arXiv:2604.27197 · Orbital Data Centers · 状态：有来源缺口
 
@@ -39,7 +39,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.27197 完整 PDF 全文尚未在本地沙箱归档；当前拆解严格基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据，未核对正文中对通信带宽上限 Γ\_max、辐射板精确发射率与星舰远期发射假设的逐式参数表。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
-- `not_disclosed`：已核验摘要给出了 10–40 k\$/kW 地面基准与 \$250–\$1,000/kg 发射+制造总成本上限，但未在摘要层直接展开通信下行费率、在轨备件更换频次（replacement cadence）的单独美元拆账及不同轨道倾角日蚀电池循环折旧曲线。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
+- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.27197 完整 PDF 全文尚未在本地沙箱归档；当前拆解严格基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据，未核对正文中对通信带宽上限 Γ\_max、辐射板精确发射率与星舰远期发射假设的逐式参数表。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Turyshev 轨道数据中心约束拆解（arXiv:2604.27197）：34–59 kg/kW 质量红线与 \$250–\$1,000/kg 成本墙》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
+- `not_disclosed`：已核验摘要给出了 10–40 k\$/kW 地面基准与 \$250–\$1,000/kg 发射+制造总成本上限，但未在摘要层直接展开通信下行费率、在轨备件更换频次（replacement cadence）的单独美元拆账及不同轨道倾角日蚀电池循环折旧曲线。 [线索](https://arxiv.org/abs/2604.27197)（关联：[《Turyshev 轨道数据中心约束拆解（arXiv:2604.27197）：34–59 kg/kW 质量红线与 \$250–\$1,000/kg 成本墙》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)）
 
-- [《Orbital Data Centers: Spacecraft Constraints and Economic Viability》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.27197（Slava G. Turyshev，JPL/Caltech，2026-04-29 公开/手稿日期 2026-05-01）；系统拆解 1 MW 高日照节点闭合质量预算（光伏 5,640 m² + 辐射板 2,500 m²，核心子系统 29.4 kg/kW，整星 34–59 kg/kW）、40 kg/kW 基准下对标地面 \$10k–\$40k/kW 推导出的 \$250–\$1,000/kg 发射+建造成本红线（较 Falcon 9 基准低 3.4–13.5 倍），以及与 SpaceX 刀锋派、ISCR 低温派的边界对比。
+- [《Turyshev 轨道数据中心约束拆解（arXiv:2604.27197）：34–59 kg/kW 质量红线与 \$250–\$1,000/kg 成本墙》](../../blogs/Orbital%20Data%20Centers_%20Spacecraft%20Constraints%20and%20Economic%20Viability.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.27197（Slava G. Turyshev，JPL/Caltech，2026-04-29 公开/手稿日期 2026-05-01）；系统拆解 1 MW 高日照节点闭合质量预算（光伏 5,640 m² + 辐射板 2,500 m²，核心子系统 29.4 kg/kW，整星 34–59 kg/kW）、40 kg/kW 基准下对标地面 \$10k–\$40k/kW 推导出的 \$250–\$1,000/kg 发射+建造成本红线（较 Falcon 9 基准低 3.4–13.5 倍），以及与 SpaceX 刀锋派、ISCR 低温派的边界对比。

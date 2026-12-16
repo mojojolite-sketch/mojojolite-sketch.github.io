@@ -21,7 +21,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Tobi Lütke on the AI agent revolution and future of Shopify](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)
+### [Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)
 
 2026-10-28 · 来源：Sources (Alex Heath) · 状态：有来源缺口
 
@@ -39,7 +39,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：原卡片记录链接 https://sources.news/p/tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404，经检索 Sources RSS 与归档定位真实规范 URL 为 https://sources.news/p/tobi-lutke-shopify-ai-agents 并已抓取完整网页摘要及 96,737 字符 Substack VTT 逐字稿。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
-- `not_disclosed`：访谈未披露 Shopify 当前由外部 AI Agent（Muse / Instinct / GrokBot）带来的具体 GMV 占比、Shop Pay 与 Stripe Link 的结账分流比例，亦未公布 Tobi Lütke 个人酒窖 Dell GB300 机架的具体卡数配置、购置金额与本地模型参数量。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
+- `unavailable`：原卡片记录链接 https://sources.news/p/tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404，经检索 Sources RSS 与归档定位真实规范 URL 为 https://sources.news/p/tobi-lutke-shopify-ai-agents 并已抓取完整网页摘要及 96,737 字符 Substack VTT 逐字稿。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
+- `not_disclosed`：访谈未披露 Shopify 当前由外部 AI Agent（Muse / Instinct / GrokBot）带来的具体 GMV 占比、Shop Pay 与 Stripe Link 的结账分流比例，亦未公布 Tobi Lütke 个人酒窖 Dell GB300 机架的具体卡数配置、购置金额与本地模型参数量。 [线索](https://sources.news/p/tobi-lutke-shopify-ai-agents)（关联：[《Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)）
 
-- [《Tobi Lütke on the AI agent revolution and future of Shopify》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)：已穿透 Sources 官方网页及 1h24m20s 完整播客逐字稿（Substack VTT 96,737 字符 + 5,858 字符节目摘要，规范 URL 为 sources.news/p/tobi-lutke-shopify-ai-agents；库内原登记 slug tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404）；本轮补全行内 sources.news、OpenAI（Instant Checkout / ACP / ChatGPT Wallet）、Stripe（ACP / Link）与 The Prompting Company / a16z 一手超链，严格区隔本期 2026-10-28 Alex Heath 多伦多总部专访与库内 2026-11-22 David Senra Ep.57 访谈，并建立 Shopify 与 Meta / OpenAI / Stripe / Amazon 的结构化实体关系边。
+- [《Tobi Lütke 专访拆解：Shopify 拥抱开放 Agent 商业、拒绝 2% 交易税与本地 Dell GB300 算力隔离》](../../blogs/Tobi%20L%C3%BCtke%20on%20the%20AI%20agent%20revolution%20and%20future%20of%20Shopify.md)：已穿透 Sources 官方网页及 1h24m20s 完整播客逐字稿（Substack VTT 96,737 字符 + 5,858 字符节目摘要，规范 URL 为 sources.news/p/tobi-lutke-shopify-ai-agents；库内原登记 slug tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404）；本轮补全行内 sources.news、OpenAI（Instant Checkout / ACP / ChatGPT Wallet）、Stripe（ACP / Link）与 The Prompting Company / a16z 一手超链，严格区隔本期 2026-10-28 Alex Heath 多伦多总部专访与库内 2026-11-22 David Senra Ep.57 访谈，并建立 Shopify 与 Meta / OpenAI / Stripe / Amazon 的结构化实体关系边。

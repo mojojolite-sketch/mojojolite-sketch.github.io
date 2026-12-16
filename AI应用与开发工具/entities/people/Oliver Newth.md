@@ -20,7 +20,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [google/elephant-goldfish-model：Google 开源的设计先行技能包](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)
+### [Google Elephant-Goldfish Model（EGM）拆解：大象起草与金鱼隔离 5 阶段规格评审架构及多宿主边界](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)
 
 2026-11-15 · 来源：Google (GitHub: google/elephant-goldfish-model · egm.dev) · 状态：有来源缺口
 
@@ -40,7 +40,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：Dave Rensin 发表于 Medium 的概念原型文章《Elephants, Goldfish, and the New Golden Age of Software Engineering》返回 HTTP 403 Forbidden，未能取回该文完整原文，仅通过仓库 README.md、docs/designs/architecture.md 引用及公开检索摘要间接印证核心理念。 [线索](https://medium.com/@drensin/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874)（关联：[《google/elephant-goldfish-model：Google 开源的设计先行技能包》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)）
-- `not_disclosed`：google/elephant-goldfish-model 全仓与 TESTING.md 仅提供 frontmatter 校验、链接完整性检查与少量 Claude/Codex 隔离探针，未披露对比同上下文自审在返工率、缺陷密度或 Token 成本上的受控消融评测数据。 [线索](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md)（关联：[《google/elephant-goldfish-model：Google 开源的设计先行技能包》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)）
+- `unavailable`：Dave Rensin 发表于 Medium 的概念原型文章《Elephants, Goldfish, and the New Golden Age of Software Engineering》返回 HTTP 403 Forbidden，未能取回该文完整原文，仅通过仓库 README.md、docs/designs/architecture.md 引用及公开检索摘要间接印证核心理念。 [线索](https://medium.com/@drensin/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874)（关联：[《Google Elephant-Goldfish Model（EGM）拆解：大象起草与金鱼隔离 5 阶段规格评审架构及多宿主边界》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)）
+- `not_disclosed`：google/elephant-goldfish-model 全仓与 TESTING.md 仅提供 frontmatter 校验、链接完整性检查与少量 Claude/Codex 隔离探针，未披露对比同上下文自审在返工率、缺陷密度或 Token 成本上的受控消融评测数据。 [线索](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md)（关联：[《Google Elephant-Goldfish Model（EGM）拆解：大象起草与金鱼隔离 5 阶段规格评审架构及多宿主边界》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)）
 
-- [《google/elephant-goldfish-model：Google 开源的设计先行技能包》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)：已穿透二次编译公众号（段燚的学习笔记，2026-11-15），直接拉取并核验 GitHub 仓库 google/elephant-goldfish-model 主分支（2026-11-30 更新，24,225 stars，Apache-2.0）之 README.md、docs/designs/architecture.md、skills/egm-review/SKILL.md、resources/execution\_instructions.md、docs/harnesses.md、TESTING.md 与项目官网 egm.dev 全文快照；补全核心维护者 Oliver Newth 与概念提出者 Dave Rensin 档案及与 Google 的隶属关系，同时显式保留 Dave Rensin Medium 原文 HTTP 403 未取回及仓库缺乏定量消融评测的证据缺口。
+- [《Google Elephant-Goldfish Model（EGM）拆解：大象起草与金鱼隔离 5 阶段规格评审架构及多宿主边界》](../../blogs/google_elephant-goldfish-model%EF%BC%9AGoogle%20%E5%BC%80%E6%BA%90%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E6%8A%80%E8%83%BD%E5%8C%85.md)：已穿透二次编译公众号（段燚的学习笔记，2026-11-15），直接拉取并核验 GitHub 仓库 google/elephant-goldfish-model 主分支（2026-11-30 更新，24,225 stars，Apache-2.0）之 README.md、docs/designs/architecture.md、skills/egm-review/SKILL.md、resources/execution\_instructions.md、docs/harnesses.md、TESTING.md 与项目官网 egm.dev 全文快照；补全核心维护者 Oliver Newth 与概念提出者 Dave Rensin 档案及与 Google 的隶属关系，同时显式保留 Dave Rensin Medium 原文 HTTP 403 未取回及仓库缺乏定量消融评测的证据缺口。

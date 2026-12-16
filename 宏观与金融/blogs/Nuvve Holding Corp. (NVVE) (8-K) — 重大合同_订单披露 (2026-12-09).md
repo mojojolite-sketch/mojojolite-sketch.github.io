@@ -25,41 +25,32 @@ origin_domain: "sec"
 
 [本地原件归档](../../../raw/a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02) · 固定材料版本 `digest-material-a8b03839d088910f42372a6696971e6c0a636f655d231de4a72b6204064a5c02@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm)
 
-### 定义、背景归属与实证边界
+## 观点
+- 观点：Nuvve Holding Corp.（OTCQB: NVVE）本份 SEC Form 8-K 实为高成本商户现金预支（MCA）融资而非商业销售订单，净融得 48 万美元却须偿付 70 万美元且由 CEO 个人兜底，核心校车项目应收款已提前质押给 Tellus，折射出极端流动性承压。
+- 定义：未来营收预售融资协议（Purchase and Sale of Future Receipts / MCA）指企业以折价预售未来特定比例营业收款权益换取即时营运现金的短期过桥融资。
+- 背景与归属：Nuvve Holding（CIK 0001836875）2026-12-09 披露 Form 8-K（https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/exhibit101-purchaseandsale.htm），CEO Gregory Poilasne 个人担保。
 
-- ==定义==：Nuvve Holding Corp.（OTCQB: NVVE）与 E Advance Services LLC 签署的未来营收预售融资协议（Purchase and Sale of Future Receipts Agreement / MCA），实质为企业以折价预售未来特定比例营业收款权益换取即时营运现金的短期融资交易（区别于商业销售订单）。
-- 背景与归属：口径与利益方面，法定披露主体为 Nuvve Holding Corp.（CIK 0001836875，注册于特拉华州、总部加州 San Diego，主营 V2G 双向充放电平台 GIVe）；本公告为公司于 2026-12-09 向 SEC 提交的 Form 8-K（Items 1.01, 2.03, 9.01 及 Exhibit 10.1），由 CEO Gregory Poilasne 代表公司签署并出具个人履约担保（Exhibit A），SEC EDGAR 仅作法定披露管道。
-- 实证与边界：
-  - 实证条款：名义 Purchase Price 为 \$500,000，扣减 4%（\$20,000）Initial Fees 后于 2026-12-04 净到账 \$480,000；对应偿付 Purchased Amount 为 \$700,000（名义提取比例 10%），初始每周从 Wells Fargo 账户 ACH 扣划 \$15,220（约 46 周偿清，45 期 × \$15,220 + 末期 \$15,100）。
-  - 边界条件：协议按 30 天实际非排除营收运行 Reconciliation 调平机制，并将 Tellus Power Green 校车/学区项目应收款及 Tellus Collection Account 列为 Excluded Receivables 隔离；合同声明为无追索权营收买卖（仅保留收款后 3 个工作日内退本取消权且买方留存 \$20,000 初始费），Exhibit 10.1 中 Average Monthly Sales、Outstanding Balance 与 Weekly Maximum 数值留空。
+## 披露性质纠偏、现金流条款与隐含成本
+- 本工作台核查 Form 8-K 与 Exhibit 10.1 确认，原采集标题将其误标为“重大合同/订单披露”，实质系与 E Advance Services LLC（EAS）签署的 MCA 融资，用于补充运营现金，与客户采购订单无关。
+- 融资本金与扣费：名义 Purchase Price 为 \$500,000，扣除 4%（\$20,000）Initial Fees（Underwriting & ACH Program Fee）后，于 2026-12-04 净到账 \$480,000。
+- 对应偿付 Purchased Amount 高达 \$700,000，毛系数（Factor Rate）1.40x，相对净到账口径现金加价率达 45.83%（总资金成本 \$220,000）。
+- 扣款节奏与营收占比：协议设定名义提取比例（Specified Percentage）10%，初始每周从 Wells Fargo 账户 ACH 扣划 \$15,220（前 45 期 × \$15,220 + 第 46 期 \$15,100，约 46 周偿清）；双方可按前 30 天非排除实际营收在 3 个日历日内触发 Reconciliation 调平。
+- 本工作台核查对照 2026-11-13 披露的 Q3 2026 Form 10-Q（单季营收 \$1,088,992，折合每周约 \$83,769），每周 \$15,220 扣款约占总营收 18.2%，显著高于 10% 名义比例；且按 46 周等额周付折算，隐含年化资金成本远超常规银行信贷。
 
-### 一、合同实质、现金流条款与优先级隔离结构
+## 优先权隔离、个人担保与违约惩罚条款
+- Tellus 优先权隔离：2026-10-19 签署的 Tellus Agreement（Tellus Power Green）项下校车、学区、客户及拨款机构应收款、押金与 Tellus Collection Account 全部划为 Excluded Receivables；EAS 承认 Tellus 第一顺位担保权益，印证优质项目现金流早已质押给供应链债权方。
+- 个人担保与重罚机制：CEO Gregory Poilasne 出具个人履约担保（Exhibit A）并配套 UCC-1 登记；违约触发未偿 Purchased Amount 100% 加速到期，Default Fee 取 \$5,000 或未偿余额 10% 孰高，Rejected ACH / Blocked Account Fee 取 \$2,500 或 10% 孰高。
+- 零散附加费密集：协议另列 NSF Fee \$45/次、Monthly Maintenance Fee \$195/月、ACH Fee \$15、Wire Fee \$50 与 UCC Release \$295；个人担保明确覆盖变更账户、停付 ACH、未在 5 个工作日内提供银行对账单及擅自转让重大资产。
+- 收缩信号印证：第 1.6 条无破产程序声明中专门排除了“正在关闭的法国分公司（Seller's French Branch that it is closing）”相关咨询，结合 2026-11-23 Form 8-K 裁员计划，清晰勾勒出公司正通过收缩海外分支与高息过桥维系运转。
+- 本工作台推断，当一家挂牌公司动用 1.40x 毛系数、需 CEO 个人连带担保且避开已质押优质应收款的 48 万美元 MCA 过桥时，其常规股权与银行融资渠道已基本冻结。
+- Wells Fargo ACH 扣款排期：协议约定自放款日起按 45 周每期 \$15,220 加尾期 \$15,100（合计 \$700,000）通过 Wells Fargo 账户自动 ACH 划扣；若买方在 3 个工作日内行使取消权，仍可永久留存 \$20,000 承销/尽调费用。
+- 担保登记与持续监控条款：卖方授权贷方登记 UCC-1 融资声明锁定应收与经营资产，并须在每月末后 5 个工作日内持续提交银行对账单与经营流水，防止资金抽逃。
+- 经营背景与紧缩链条：对照公司 2026 Q3 Form 10-Q 与 2026-11-23 裁员 Form 8-K，该笔高成本 MCA 融资发生在现金消耗承压与组织收缩窗口期，属于典型的应急流动性续命工具。
+- 现金流安全垫观察：后续须紧盯未来数周 ACH 扣款对账面运营现金的挤压节奏与潜在再融资衔接。
 
-原采集标题将本份 8-K 标记为「重大合同/订单披露」，本工作台核查 Form 8-K Item 1.01、Item 2.03 及 Exhibit 10.1 全文后确认，该协议属于典型 Merchant Cash Advance（MCA）商户现金预支融资，用于补充运营现金，区别于客户采购订单或商业营收合同。
-
-| 核心条款维度 | Exhibit 10.1 / Form 8-K 实证条款 | 财务与信用含义 |
-| :--- | :--- | :--- |
-| 融资本金与净到账 | Purchase Price \$500,000；Initial Fees \$20,000（4% Underwriting & ACH Program Fee）；Net Amount to Seller \$480,000（2026-12-04 到账） | 净融资规模仅 \$480,000，前端费用率 4% |
-| 偿付总额与名义乘数 | Purchased Amount \$700,000；总资金成本 \$220,000（相对 \$480,000 净到账） | 毛系数（Factor Rate）1.40x；净到账口径现金加价率 45.83% |
-| 扣款频率与调平条款 | 初始 Weekly Amount \$15,220（Specified Percentage 10%），约 46 周；双方可申请基于前 30 天实际营收（不含 Excluded Receivables）在 3 个日历日内完成 Reconciliation 调整 | 按 Q3 2026 单季营收 \$1,088,992（约 \$83,769/周）测算，\$15,220/周约占总营收 18.2%，高于 10% 名义比例 |
-| 优先权隔离（Tellus） | 2026-10-19 签署的 Tellus Agreement（Tellus Power Green，California corporation）项下学区/客户/拨款机构应收款、客户押金及 Tellus Collection Account 全部列入 Excluded Receivables；EAS 承认 Tellus 第一顺位担保权益且资金归集不构成违约 | 说明核心校车与学区项目现金流已事先质押给设备/供应链债权方 Tellus，EAS 只能向剩余非排除营收及 Wells Fargo 主账户主张权利 |
-| 担保、违约与附加费 | CEO Gregory Poilasne 提供个人履约担保；UCC-1 担保登记；违约时未偿 Purchased Amount 100% 加速到期，Default Fee 取 \$5,000 或未偿余额 10% 孰高，Rejected ACH / Blocked Account Fee 取 \$2,500 或 10% 孰高，另有 NSF Fee \$45/次、Monthly Maintenance Fee \$195/月、ACH Fee \$15、Wire Fee \$50、UCC Release \$295 | 个人担保覆盖账户变更、停付 ACH、未按 5 个工作日提供银行对账单及擅自转让重大资产等违约触发点 |
-| 破产声明除外条款 | 第 1.6 条声明无待决或拟议破产程序，但明确将「正在关闭的法国分公司（Seller's French Branch that it is closing）」相关咨询排除在该陈述之外 | 印证公司正在收缩海外分支以压缩烧钱 |
-
-### 二、本工作台核查与隐含融资成本测算
-
-对照 Nuvve Holding Corp. 于 2026-11-13 披露的 Q3 2026 Form 10-Q 与 2026-11-23 披露的 Form 8-K（裁员计划），本工作台测算与核查结论如下：
-
-1. 本工作台测算隐含资金成本：以 2026-12-04 净到账 \$480,000 为初始现金流入、按前 45 周每期支付 \$15,220、第 46 周支付尾款 \$15,100（合计 \$700,000，合 45.99 周）建立等期现金流模型，周度内部收益率（IRR）为 1.730%，对应简单年化利率（周利率 × 52）约 90.0%，有效年化收益率约 144.0%（若后续因营收下滑触发 Reconciliation 下调周付额，有效年化成本将随久期拉长而下降）。
-2. 本工作台核查流动性危机背景：截至 2026-09-30，Nuvve 账面非受限现金已降至 \$37,202（受限现金 \$320,000，2025 年底现金为 \$5,467,250），流动负债高达 \$16,944,111（其中应付账款 \$7,232,438、应计费用 \$4,235,474、定期贷款 \$1,188,941、关联方本票 \$625,321、可转债 \$280,000），股东权益为负（总资产 \$10,109,708 对总负债 \$21,296,777），累计亏损 \$213.9M 且 Q3 2026 附注明确披露 Going Concern 重大疑虑。在此之前，公司已于 2026-07-22 收到纳斯达克退市裁决并在 2026 年 10 月转板 OTCQB，又于 2026-11-18 裁员约 8 人（占全球员工 22%，且未提供遣散费）。
-3. 本工作台推断交易信号性质：当一家上市公司在退市至 OTCQB、裁员 22% 且账面现金不足 \$4 万后，需由 CEO 提供个人担保、以年化近 90%–144% 的条款通过 MCA 拆借 \$480,000 现金，且交易必须将现有核心学区应收款（Tellus 担保池）完全排除在外时，该 8-K 反映的是传统股权融资与常规银行授信渠道枯竭下的极端流动性承压信号。
-
-### 三、宏观与金融视角横向对比
-
-在「宏观与金融」条线的公司信用图谱中，同日归档的两份 SEC Form 8-K 呈现出企业信用阶梯两端的显著分化：投资级软件龙头 Intuit Inc.（2026-06-11 Form 8-K）可在公开债券市场以仅 +70bps 至 +100bps 美债利差发行 5 年及 10 年期合计 \$1.75B 无担保优先票据（票息 4.950%–5.500%）；而处于微盘清洁能源设备尾部的 Nuvve Holding Corp. 则在失去 Nasdaq 挂牌地位与传统银团通道后，只能动用高息无抵押应收款预售（MCA）工具，在既有一顺位供应链债权人（Tellus Power Green）的夹缝中以个人担保换取不足 \$500,000 的短期过桥现金。
-
-### 观点
-- ==观点==：本工作台核查确认 Nuvve Holding Corp. 2026-12-09 Form 8-K 披露的 \$500,000 协议属于净到账 \$480,000、偿付 \$700,000 未来营收的高息 MCA 融资（周付 \$15,220，测算简单年化成本约 90.0%、有效年化约 144.0%），且核心 Tellus 学区项目应收款已被第一顺位隔离；叠加 Q3 末 \$37,202 现金、退市 OTCQB 与 22% 裁员背景，该披露构成明确的尾部信用恶化与流动性告警信号。
+## 交叉核查与口径边界
+- 本工作台核查确认，Exhibit 10.1 模板中 Average Monthly Sales、Outstanding Balance 与 Weekly Maximum 数值留空；合同形式上声明为无追索权营收买卖（仅保留收款后 3 个工作日内退本取消权且买方留存 \$20,000 初始费）。
+- 实际周扣款是否会在 30 天后通过 Reconciliation 下调取决于非排除营收规模，需结合后续季度 10-Q 现金流与持续经营（Going Concern）附注跟踪。
 
 ---
 

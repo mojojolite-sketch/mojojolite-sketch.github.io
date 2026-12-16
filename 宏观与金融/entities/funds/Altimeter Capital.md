@@ -16,7 +16,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [AI 投研讲了一个鬼故事，后知后觉呀](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)
+### [AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\$900.9B 算力承诺与买方多空撕裂](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)
 
 2026-11-23 · 来源：Saxo Options Brief · Anthropic S-1/A-3 · iConnections TomorrowX Summit · 状态：有来源缺口
 
@@ -36,8 +36,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：ICE BofA US High Yield Index OAS（BAMLH0A0HYM2）FRED CSV 接口超时未返回序列，无法独立核验原文所引 HY OAS 352bp 的精确收盘日与单周变动幅 [线索](https://fred.stlouisfed.org/series/bamlh0a0hym2)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
-- `unavailable`：S&P / Visible Alpha 付费终端原表未获取，无法逐项复核 Hyperscaler 2026–30 年 \$5.3T 资本开支、2027 年资本开支增 50% 至 \$1T、NVIDIA FY28 \$741B 共识预测及 SOX 27.7x/13.7x 远期 PE 与 SOX -42.5%、创业板 -48% 的起止日期口径 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
-- `not_disclosed`：触发微信文章未披露文中 E1/E2 共识坍塌触发线及 Stage 2/Stage 3 流动性阶段矩阵所对应卖方或买方原始研报出处与发布时间 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
+- `unavailable`：ICE BofA US High Yield Index OAS（BAMLH0A0HYM2）FRED CSV 接口超时未返回序列，无法独立核验原文所引 HY OAS 352bp 的精确收盘日与单周变动幅 [线索](https://fred.stlouisfed.org/series/bamlh0a0hym2)（关联：[《AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\$900.9B 算力承诺与买方多空撕裂》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
+- `unavailable`：S&P / Visible Alpha 付费终端原表未获取，无法逐项复核 Hyperscaler 2026–30 年 \$5.3T 资本开支、2027 年资本开支增 50% 至 \$1T、NVIDIA FY28 \$741B 共识预测及 SOX 27.7x/13.7x 远期 PE 与 SOX -42.5%、创业板 -48% 的起止日期口径 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\$900.9B 算力承诺与买方多空撕裂》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
+- `not_disclosed`：触发微信文章未披露文中 E1/E2 共识坍塌触发线及 Stage 2/Stage 3 流动性阶段矩阵所对应卖方或买方原始研报出处与发布时间 [线索](https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g)（关联：[《AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\$900.9B 算力承诺与买方多空撕裂》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)）
 
-- [《AI 投研讲了一个鬼故事，后知后觉呀》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)：已穿透 Saxo 2026-11-23 期权简报、Anthropic SEC Form S-1/A-3、TomorrowX Summit Brad Gerstner 与 Stanley Druckenmiller 一手来源；触发微信公号「多德村民丙的复利笔记」退居 trigger\_source，FRED HY OAS 与 Visible Alpha/S&P 付费终端原表登记为来源缺口。
+- [《AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\$900.9B 算力承诺与买方多空撕裂》](../../blogs/AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md)：已穿透 Saxo 2026-11-23 期权简报、Anthropic SEC Form S-1/A-3、TomorrowX Summit Brad Gerstner 与 Stanley Druckenmiller 一手来源；触发微信公号「多德村民丙的复利笔记」退居 trigger\_source，FRED HY OAS 与 Visible Alpha/S&P 付费终端原表登记为来源缺口。

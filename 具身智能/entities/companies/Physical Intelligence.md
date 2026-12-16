@@ -47,7 +47,7 @@
 - Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning · Stanford University & Physical Intelligence（Chelsea Finn et al.）· [原站](https://arxiv.org/abs/2610.05882) · [本地原件](../../../../raw/a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5) · 版本 `digest-material-a4b95541a3810b2b2bb22127c0d93dcb63fd5ea7f8128b8ca8e15d85b408e2d5@1`
   > Abstract:Learning from human demonstrations is a reliable way to teach robots new tasks, but the gains from each additional demonstration shrink as the policy improves. — 原文提取
 
-### [Robot Policies：从 Imitation Learning 到 Token VLA](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)
+### [Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)
 
 2026-11-24 · 来源：human five（Physical AI 课程实录整理 · 穿透 ACT / DAgger / RT-2 / FAST / OpenVLA-OFT / MolmoAct 八篇原论文） · 状态：有来源缺口
 
@@ -77,7 +77,7 @@
 - Where Physical AI Is Heading (SF Field Report & Thesis)（Alex Zheng (@AIex\_3)）· [原站](https://x.com/i/article/2116833690626248704) · [本地原件](../../../../raw/b2dbb8bae7c1dc50ac5949da3a85d0caa659ce846450c9f7dc77a72367d27c9d) · 版本 `digest-material-b2dbb8bae7c1dc50ac5949da3a85d0caa659ce846450c9f7dc77a72367d27c9d@2`
   > Data: Simulation, not human demonstrations, will become the main source of training data for robot foundation models. — 原文提取
 
-### [VLA简史：从RT1到MolMoAct2](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)
+### [VLA 技术演进全谱系（RT-1 至 MolmoAct2）：从离散词元映射转向流匹配动作专家与增量深度推理](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)
 
 2026-11-02 · 来源：human five（穿透 RT-1 / RT-2 / RT-X / Octo / OpenVLA / π0 / SmolVLA / MolmoAct2 八篇 arXiv 论文） · 状态：有来源缺口
 
@@ -92,20 +92,7 @@
 - π0: A Vision-Language-Action Flow Model for General Robot Control（Kevin Black et al.）· [原站](https://arxiv.org/abs/2410.24164) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1az7mwbOijLIvbLN0L8DCNxkA5rz3AYWE/view?usp=drivesdk) · 版本 `digest-material-fbdfba56258bdbd220207ba63410c6c943e43a73e97a7a5a47ca0bc74204f821@1`
   > Fig. 1: Our generalist robot policy uses a pre-trained vision-language model (VLM) backbone, as well as a diverse cross- embodiment dataset with a variety of dexterous manipulation tasks. — PDF p.1
 
-### [Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)
-
-2026-10-28 · 来源：Physical Intelligence (π) · 状态：有来源缺口
-
-[单篇导读（blogs/）](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md) · [微信原件](../../../../raw/ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8) · 固定版本 `digest-material-ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8@2`
-
-> 【信源巡检核心摘要】 Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。
-
-关联一手材料：
-
-- Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation（Physical Intelligence (π)）· [原站](https://www.pi.website/blog/pi-api-beta) · [本地原件](../../../../raw/ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8) · 版本 `digest-material-ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8@2`
-  > 【信源巡检核心摘要】 Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。 — 原文提取
-
-### [0营收估值200亿美元，具身版OpenAI又融10亿美元](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)
+### [Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)
 
 2026-10-28 · 来源：Physical Intelligence (arXiv:2604.15483) · Bloomberg · Penn PAL Lab · 状态：有来源缺口
 
@@ -119,6 +106,19 @@
 
 - π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities（Physical Intelligence）· [原站](https://arxiv.org/abs/2604.15483) · [本地原件](../../../../raw/aa6935e51373f723f13cf6e819c78fc12d6b8d49fd087ab4f37d212db319ea6e) · 版本 `digest-material-aa6935e51373f723f13cf6e819c78fc12d6b8d49fd087ab4f37d212db319ea6e@1`
   > , that can enable strong out-of-the-box performance in a wide range of scenarios. — 原文提取
+
+### [Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)
+
+2026-10-28 · 来源：Physical Intelligence (π) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md) · [微信原件](../../../../raw/ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8) · 固定版本 `digest-material-ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8@2`
+
+> 【信源巡检核心摘要】 Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。
+
+关联一手材料：
+
+- Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation（Physical Intelligence (π)）· [原站](https://www.pi.website/blog/pi-api-beta) · [本地原件](../../../../raw/ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8) · 版本 `digest-material-ffd12c35fd7f6c24b383392feafe9574542e3e7280d033e9124d0b2519fdd0b8@2`
+  > 【信源巡检核心摘要】 Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。 — 原文提取
 
 ### [【慢科研】VLA如何在内部表示物理世界？](../../blogs/%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md)
 
@@ -157,7 +157,7 @@
 
 关联文章：[《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)
 
-> 追查结论摘要：《Where Physical AI Is Heading》是什么（核心定义）：由欧洲具身智能研究者 Alex Zheng 基于旧金山三周一线面对面访谈撰写的产业观察报告，系统拆解物理 AI 在数据合成（仿真与 FLORA 稠密奖励替代人工遥操作）、灵巧手硬件寿命瓶颈、算力规模定律（美系云寡头与中系开源权重分化）及商业化 RaaS 部署护城河四条主线的工程瓶颈与终局判断。
+> 追查结论摘要：观点：针对「账号是谁及为何贴近核心圈」的追问，该账号主理人正是上述 TU Delft 研究者 Alex Zheng，他之所以能直访旧金山头部圈层。
 
 ### 💬 追问与核查：《【慢科研】VLA如何在内部表示物理世界？》
 
@@ -165,7 +165,7 @@
 
 关联文章：[《【慢科研】VLA如何在内部表示物理世界？》](../../blogs/%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md)
 
-> 追查结论摘要：VLA 内部物理几何与表征介入（Realized Geometry）是什么（核心定义）：由 Goodfire AI 联合高校研究团队在 arXiv:2610.20840 中提出的机械可解释性测绘与因果介入框架，通过在激活空间中刻画视觉-语言-动作（VLA）模型对 7 项核心控制变量所形成的流形形状、曲率与拓扑结构，解决以往线性探针仅证明信息存在、却无法区分「感知状态信念（State Belief）」与「电机动作指令（Action Command）」的机制盲区。
+> 追查结论摘要：观点：Goodfire AI 与 Harvard、Stanford 等机构通过 Realized Geometry 框架证实，主流 VLA（MolmoBot、MolmoAct2、π0.5）已在内部收敛出跨架构一致的低维三维空间流形与双尺度距离标尺，但也同时暴露了“无时序记忆引发运动冻结错觉”与“单维引导导致 200%–350% 跨关节泄漏”两项部署级安全隐患。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
@@ -175,21 +175,21 @@
 - `pending_verification`：实体关系入库跳过 (Mohamad Louai Shehab --affiliated\_with--\> Voxel51)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
 - `pending_verification`：实体关系入库跳过 (Seohong Park --affiliated\_with--\> BAIR (Berkeley AI Research))：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
 - `pending_verification`：实体关系入库跳过 (Ken Goldberg --founded--\> Ambi Robotics)：谓词 'founded' 不允许 from 实体类型 'company'（仅允许 \['person'\]）（关联：[《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
-- `unavailable`：原课程授课讲师、所属高校课程编号及英文原版 PPT / 课堂录音 URL 未在微信转载稿（human five）中披露，公网检索亦未定位到可直采的原始课程页面；文中提到的 GPT-5 / GPT-5.4 多机器人协作演示与 PPT 中 Gemini Robotics 2 作为 Planner 的案例缺完整课程视频与实验配置日志。（关联：[《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
-- `not_disclosed`：微信正文多处以定性示例替代原始论文量化基准（如未披露 ACT 实际动作块长 K=100、OpenVLA-OFT 在 LIBERO 76.5% 至 97.1% 与 26 倍吞吐提升、FAST 5 倍训练加速与 10k 小时扩展曲线），且原稿因 HTML 转写丢失全部行内 LaTeX 公式。（关联：[《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
+- `unavailable`：原课程授课讲师、所属高校课程编号及英文原版 PPT / 课堂录音 URL 未在微信转载稿（human five）中披露，公网检索亦未定位到可直采的原始课程页面；文中提到的 GPT-5 / GPT-5.4 多机器人协作演示与 PPT 中 Gemini Robotics 2 作为 Planner 的案例缺完整课程视频与实验配置日志。（关联：[《Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
+- `not_disclosed`：微信正文多处以定性示例替代原始论文量化基准（如未披露 ACT 实际动作块长 K=100、OpenVLA-OFT 在 LIBERO 76.5% 至 97.1% 与 26 倍吞吐提升、FAST 5 倍训练加速与 10k 小时扩展曲线），且原稿因 HTML 转写丢失全部行内 LaTeX 公式。（关联：[《Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)）
 - `pending_verification`：灵巧手 30 万次抓握寿命瓶颈在真实连续作业环境下的磨损衰减率（如 Wuji Hand 标称 300,000 次抓握，以拣选工约 9,600 次/日计算约 1 个月损耗）、以及纯仿真零样本抓取（如 Ai2 MolmoBot 与 Eka Robotics VFA）在复杂接触装配中的力控边界与真机闭环成功率有待跨本体实测核验。 [线索](https://www.humanoidsdaily.com/news/wuji-tech-reveals-high-dexterity-robotic-hand-for-humanoid-applications)（关联：[《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)）
 - `pending_verification`：Physical Intelligence (π) 联创 Quan Vuong 披露的向“算力与模型基础设施提供商（Compute Provider of the Future）”转型战略及 API Beta 闭环商业表现尚未全面公开，其与美国公有云巨头算力开支竞赛下的长期抗衡能力与毛利结构有待跟踪验证。 [线索](https://www.pi.website/blog/api-beta)（关联：[《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)）
-- `not_disclosed`：human five 个人博文提及的自测 843 条 LIBERO 轨迹离散化脚本、各 Bin 下多步漂移定量曲线及 SmolVLA Checkpoint 语言扰动测试细节尚未随本文公开，留待作者后续博文释放。（关联：[《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)）
+- `not_disclosed`：human five 个人博文提及的自测 843 条 LIBERO 轨迹离散化脚本、各 Bin 下多步漂移定量曲线及 SmolVLA Checkpoint 语言扰动测试细节尚未随本文公开，留待作者后续博文释放。（关联：[《VLA 技术演进全谱系（RT-1 至 MolmoAct2）：从离散词元映射转向流匹配动作专家与增量深度推理》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)）
+- `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `not_disclosed`：Pi API Beta 的商业化按 Token/推理时长计费梯度与云端微调单任务 GPU 小时成本尚未公开披露。（关联：[《Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation》](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)）
-- `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `not_disclosed`：arXiv:2610.20840主要在MolmoSpaces仿真器与离线DROID真实世界轨迹上完成了表征几何测绘与开环/仿真闭环干预，尚未披露在真实物理机械臂硬件（如Franka/UR5）上实时注入拉回引导向量（Pullback Steering）或状态信念编辑时的闭环控制频率开销、端到端抓取成功率变化及碰撞安全边界数据。（关联：[《【慢科研】VLA如何在内部表示物理世界？》](../../blogs/%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md)）
 
 - [《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)：已穿透公众号「human five」转载线索至原发英文博客 Voxel51（Mohamad Louai Shehab，2026-11-04），并逐一拉取核验 EgoScale (arXiv:2602.16710)、ABC (arXiv:2606.27375)、Dream Machines π0.5 微调实证、Seohong Park《Behavioral cloning mystery》、Lin et al. (arXiv:2410.18647)、CUPID (arXiv:2506.19121)、DataMIL (arXiv:2505.09603)、Mulligan (arXiv:2610.05882)、Voxel51 Sim-to-Real Gap 及 Google DeepMind IMO 博客原文；发现 Dream Machines 干预实验与服务推理设置的关键边界条件。
-- [《Robot Policies：从 Imitation Learning 到 Token VLA》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)：触发线索为微信公众号 human five 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（未披露原英文课程编号、讲师及原始 PPT/录音链接，且因微信 HTML 转写丢失行内 LaTeX 数学符号）。本工作台穿透核查并归档讲授脉络中 8 篇一手核心论文（ACT arXiv:2304.13705、DAgger arXiv:1011.0686、HG-DAgger arXiv:1810.02890、AMP arXiv:2104.02180、RT-2 arXiv:2307.15818、FAST arXiv:2501.09747、OpenVLA-OFT arXiv:2502.19645、MolmoAct arXiv:2508.07917），为各发布机构与代码仓补齐主页级 publisher\_accounts，补全缺失数学公式并联动站内 VLA 简史、RT-H、π0.5、MDP 五步闭环与 VLA 内部物理表征等已有导读；未公开的原始课堂录音/PPT 及定性省略的超参实验表保留规范缺口。
+- [《Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)：触发线索为微信公众号 human five 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（未披露原英文课程编号、讲师及原始 PPT/录音链接，且因微信 HTML 转写丢失行内 LaTeX 数学符号）。本工作台穿透核查并归档讲授脉络中 8 篇一手核心论文（ACT arXiv:2304.13705、DAgger arXiv:1011.0686、HG-DAgger arXiv:1810.02890、AMP arXiv:2104.02180、RT-2 arXiv:2307.15818、FAST arXiv:2501.09747、OpenVLA-OFT arXiv:2502.19645、MolmoAct arXiv:2508.07917），为各发布机构与代码仓补齐主页级 publisher\_accounts，补全缺失数学公式并联动站内 VLA 简史、RT-H、π0.5、MDP 五步闭环与 VLA 内部物理表征等已有导读；未公开的原始课堂录音/PPT 及定性省略的超参实验表保留规范缺口。
 - [《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)：完成一手信源追溯与深度分诊：核实作者 Alex Zheng 真实身份（荷兰 TU Delft 具身 AI 研究者，前 DFKI 不来梅研究员，ETH HACK2026 亚军，随 Unicorn Mafia 优胜团驻留旧金山三周）；深度拆解其对话 Physical Intelligence 联创 Quan Vuong、General Intuition CEO Pim de Witte 等核心圈后提炼的四大非共识洞察（Pi 算力与 API 底座定位、合成仿真+FLORA 稠密奖励替代人手数采、灵巧手 30 万次抓握寿命瓶颈与仿真协同进化、云巨头寡头+中系开源权重+RaaS 部署护城河）；在发布主体中登记 Alex Zheng（X 与 GitHub）、Physical Intelligence、General Intuition 4 个入口并完成分组归一；归入具身智能赛道。
-- [《VLA简史：从RT1到MolMoAct2》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)：逐项核验 RT-1 至 MolmoAct2 八篇 arXiv 原始论文 PDF（64K–178K 字符），精准校准参数规模、LIBERO / SO100 / 跨本体指标及 MolmoAct2 55.79 Hz 开环均摊吞吐限制；保留博主 843 条 LIBERO 离散化实验（5.5 倍 RMSE 差异）并补足离线/真机边界。
+- [《VLA 技术演进全谱系（RT-1 至 MolmoAct2）：从离散词元映射转向流匹配动作专家与增量深度推理》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)：逐项核验 RT-1 至 MolmoAct2 八篇 arXiv 原始论文 PDF（64K–178K 字符），精准校准参数规模、LIBERO / SO100 / 跨本体指标及 MolmoAct2 55.79 Hz 开环均摊吞吐限制；保留博主 843 条 LIBERO 离散化实验（5.5 倍 RMSE 差异）并补足离线/真机边界。
+- [《Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)：在无原始交割公告条件下保留 \$1B/\$20B 洽谈期缺口，同步抓取 π0.7 官方 arXiv:2604.15483 论文、Penn PAL Lab 300+ 次独立实测（平均进度 42.3%）与 HumanoidMegaHub 历次估值对照完成交叉复核。
 - [《Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation》](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)：Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。架构层引入 Multi-Scale Embodied Memory (MEM) 突破 10 分钟以上长程操作记忆瓶颈，并结合在线强化学习（Online RL Extraction）快速收敛精细灵巧操作策略，标志着具身基础模型从实验室封闭权重迈向 API 平台化商业交付。
-- [《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)：在无原始交割公告条件下保留 \$1B/\$20B 洽谈期缺口，同步抓取 π0.7 官方 arXiv:2604.15483 论文、Penn PAL Lab 300+ 次独立实测（平均进度 42.3%）与 HumanoidMegaHub 历次估值对照完成交叉复核。
 - [《【慢科研】VLA如何在内部表示物理世界？》](../../blogs/%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md)：触发线索为微信公众号「human five」2026-10-16发布的编译长文《【慢科研】VLA如何在内部表示物理世界？》，直接对应Mozes Jacobs\*（哈佛/Goodfire AI）、Aiden Swann\*（斯坦福/Goodfire AI）、Mathilde Papillon\*（UCSB/Goodfire AI）、Thomas McGrath、Matthew Kowal†、Thomas Fel†等人于2026年10月14日发表的一手论文《A Phenomenology of Neural Geometry in Vision-Language-Action Models》（arXiv:2610.20840v3）及同批发布的姊妹篇arXiv:2610.20767、arXiv:2610.20750。已完整提取论文8张核心实验图表落盘至work/views/具身智能/blogs/assets/vla\_internal\_physics\_representation/fig1.png至fig8.png，并在导读最前端提供零门槛直觉降维翻译与逐图读图指南。
 - [《π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)》](../../blogs/%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md)：Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。模型基于超 10,000 小时跨本体真机灵巧操作数据、互联网多模态数据与高层语义子任务预测进行异构协同训练（Co-training），引入知识绝缘（Knowledge Insulation）机制阻断离散 …

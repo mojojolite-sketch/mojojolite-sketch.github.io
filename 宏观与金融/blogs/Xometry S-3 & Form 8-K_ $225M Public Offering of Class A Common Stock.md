@@ -26,19 +26,36 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/90a7402ba95f90973a592f1098e03c8cfb7025b5d56fa909528a2a7723543ed8) · 固定材料版本 `digest-material-90a7402ba95f90973a592f1098e03c8cfb7025b5d56fa909528a2a7723543ed8@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm) · [触发线索（Xometry Investor Relations & SEC Filings (CIK 0001657573)）](https://investors.xometry.com/news-releases/news-release-details/xometry-announces-proposed-public-offering-class-common-stock)
 
 ## 观点
-- 观点：Xometry（NASDAQ: XMTR，CIK 0001657573）完成约 $225M 公开增发（$85.00/股），折价约 10.8% 补充现金储备，短期摊薄约 5.2%–6.0% 股本。
-- 定义：本次增发依据 Form S-3ASR（333-296394）与 Form 424B5 发行 2,647,059 股 Class A 普通股（另含 397,058 股超额配售权），净募资约 $215.2M。
-- 背景与归属：场景与利益：据 Xometry Investor Relations 与 SEC Form 424B5/8-K/S-3ASR 披露，公司与承销商存在常规承销费安排（$3.40/股）。
 
-## 增发条款与股权结构核查
+- 观点：按需制造平台 Xometry（NASDAQ: XMTR）于 2026 年 6 月经 Form S-3ASR 完成约 \$225M 公开增发（\$85.00/股，折价 10.8%），仅摊薄 5.2%–6.0% 股本即净募资约 \$215.2M 支撑次月收购 GoBRANDgo，但市场仍须消化 45 天解禁与可转债远期稀释。
+- 定义：本次增发依据 SEC Form S-3ASR（333-296394）与 Form 424B5/8-K 公开配售 2,647,059 股 Class A 普通股（另含 397,058 股 30 天超额配售权），用于补充运营资金、偿债、资本开支与潜在并购。
+- 背景与归属：依据 Xometry Investor Relations 与 SEC Form 424B5（2026-06-02）、Form 8-K、Form S-3ASR 及 Q2 2026 Form 10-Q（2026-08-04）一手监管文件核查，公司与联席承销商存在常规 4.0%（\$3.40/股）承销费安排。
 
-| 实体 | 事件/机制 | 量化口径 | 边界 |
-| --- | --- | --- | --- |
-| Xometry, Inc. (NASDAQ: XMTR) | Form S-3ASR 自动货架注册及 Form 424B5/8-K 公开增发 Class A Common Stock | 基础发行 2,647,059 股，发行价 $85.00/股，总募资 $225,000,015；扣减承销费后净募资约 $215.2M（全额行使超额配售权后净募资约 $247.6M） | 较 2026-05-29 纳斯达克收盘价 $95.29 折价 10.8%；资金用途列明运营资金、偿债、资本开支及潜在并购，未绑定单一项目 |
-| J.P. Morgan 与 Goldman Sachs & Co. LLC | 联席账簿管理人（联合 William Blair、Citizens Capital Markets、Cantor 及联席经办人 Craig-Hallum） | 承销折扣与佣金 $3.40/股（合计 $9,000,001，费率 4.0%）；30 天内可按同条件行使最多 397,058 股超额配售选择权 | 股份预计于 2026-06-03 交割；公司及董事高管受 45 天锁定期限制（常规股权激励与既定交易豁免） |
-| Xometry 股本与后续资产配置 | 发行前后股本变动及 Q2 2026 季报期后事项披露 | 发行前流通 Class A 为 50,765,219 股（截至 2026-03-31），发行后增至 53,412,278 股（若全额行使超额配售权则为 53,809,336 股） | 股本数未计入 1,242,975 份期权、3,199,910 份 RSU、582,639 份 PRSU 及 2027/2030 年可转债潜在转股 |
+## 发行定价、承销团结构与募资净额对账
 
-本工作台核查：对比 Form 424B5（2026-06-02）与 Q2 2026 Form 10-Q（2026-08-04），本次增发每股市价所得 $81.60 乘以基础股数 2,647,059 股为 $216,000,014（未扣约 $0.8M 发行费用）；增发交割后不足一个月，公司于 2026-07-01 完成收购 GoBRANDgo, LLC 资产以强化 Thomasnet 工业营销服务，验证了募资用途中的外延扩张路径，但二级市场仍需消化 45 天锁定期届满后的潜在减持压力及可转债转股带来的远期稀释。
+- 发行规模与折价口径：本次基础发行 2,647,059 股 Class A Common Stock，公开发行定价 \$85.00/股，较 2026-05-29 纳斯达克收盘价 \$95.29 折价约 10.8%，对应名义总募资额 \$225,000,015；股份安排于 2026-06-03 完成交割。
+- 承销团与绿鞋条款：联席账簿管理人由 J.P. Morgan 与 Goldman Sachs & Co. LLC 牵头，联合 William Blair、Citizens Capital Markets、Cantor 及联席经办人 Craig-Hallum 共同承销。
+- 承销折扣与佣金定为 \$3.40/股（合计 \$9,000,001，费率 4.0%），同时授予承销商 30 天内按同等条件行使最多 397,058 股（占基础发行 15.0%）的超额配售选择权（绿鞋）。
+- 募资净额与发行费用核对：扣除 \$3.40/股承销折扣后，公司每股实得 \$81.60，乘以基础发行 2,647,059 股为 \$216,000,014；再扣除约 \$0.8M 其他发行费用后，基础净募资约 \$215.2M。若承销商全额行使 397,058 股超额配售权，净募资总额将进一步增至约 \$247.6M。
+- 锁定期与资金用途弹性：发行人及公司董事、高管均须遵守 45 天锁定期（lock-up）限制（仅豁免常规股权激励行权与既定交易计划）；募集说明书将资金用途列明为一般企业运营资金、债务偿还、资本开支及潜在战略并购，未强制绑定单一固定项目。
+
+## 股本摊薄测算、潜在稀释池与期后并购落地
+
+- 基础流通股本变动：截至 2026-03-31，Xometry 发行前流通 Class A 普通股为 50,765,219 股；本次基础发行 2,647,059 股后增至 53,412,278 股（即时增厚股本约 5.21%）；若 397,058 股超额配售权全额行使，流通 Class A 股本将升至 53,809,336 股（累计摊薄约 6.00%）。
+- 表外潜在股权稀释盘：上述发行后股本口径尚未计入截至基准日存续的员工及高管股权激励与债转股储备，具体包括 1,242,975 份股票期权、3,199,910 份限制性股票单位（RSU）、582,639 份绩效股票单位（PRSU，三类激励合计 5,025,524 股潜在增量），以及 2027 年与 2030 年到期可转债对应的远期潜在转股压力。
+- 期后资产配置验证（2026Q2 10-Q）：增发交割不足一个月，Xometry 即于 2026-07-01 完成收购 GoBRANDgo, LLC 相关资产，用以强化旗下工业目录平台 Thomasnet 的工业营销服务能力，直接印证了本次增发资金用途中“外延并购”的落地执行效率。
+- 承销团架构与费率拆解：本次增发依据 Form S-3ASR（333-296394）与 Form 424B5/8-K 推进，由 J.P. Morgan 与 Goldman Sachs & Co. LLC 担任联席账簿管理人，联合 William Blair、Citizens Capital Markets、Cantor 及联席经办人 Craig-Hallum。
+- 承销折扣与佣金为 \$3.40/股（合计 \$9,000,001，费率 4.0%），并附带 30 天内按同条件行使最多 397,058 股的超额配售选择权。
+- 股本变动与未计入稀释项：基础发行 2,647,059 股、发行价 \$85.00/股（较 2026-05-29 收盘价 \$95.29 折价 10.8%），总募资 \$225,000,015，预计 2026-06-03 交割。
+- 流通 Class A 股本由 2026-03-31 的 50,765,219 股增至 53,412,278 股（含绿鞋达 53,809,336 股），尚未计入 1,242,975 份期权、3,199,910 份 RSU、582,639 份 PRSU 及 2027/2030 年可转债潜在转股。
+- 募资兑现与资金用途复核：对照 2026-08-04 披露的 Q2 2026 Form 10-Q，本次每股净得 \$81.60 对应基础募集净额 \$216,000,014（扣减约 \$0.8M 发行费用后约 \$215.2M，全额行使绿鞋约 \$247.6M）。
+- 增发交割不足一个月，公司于 2026-07-01 完成收购 GoBRANDgo, LLC 资产以强化 Thomasnet 工业营销服务，印证了文件列明的外延并购用途。
+
+## 交叉核查与口径边界
+
+- 本工作台核查 Form 424B5（2026-06-02）与 Q2 2026 Form 10-Q（2026-08-04）：每股净得 \$81.60 × 2,647,059 股 = \$216,000,014 减去约 \$0.8M 发行费，与公告披露的 \$215.2M 净募资口径严丝合缝。
+- 本次存档未单列 397,058 股绿鞋最终实际行权股数、GoBRANDgo, LLC 收购具体现金对价及 2027/2030 可转债具体转股价。
+- 本工作台推断：趁股价高位折价 10.8% 补充逾 2.15 亿美元现金显著厚植了资产负债表安全垫，但 45 天锁定期解禁与逾 500 万股激励/可转债稀释仍是后续股价上行的结构性压制。
 
 ---
 
@@ -71,7 +88,7 @@ origin_domain: "sec"
 来源缺口：
 
 - `unavailable`：原触发链接 Xometry Investor Relations 新闻稿页（investors.xometry.com）返回 Akamai 边缘 Access Denied，未能直接提取网页新闻稿文本；底层实质条款已由更具法定约束力的 SEC EDGAR Form S-3ASR / 8-K / 424B5 及 Q2 2026 Form 10-Q 全文完整替代。 [线索](https://investors.xometry.com/news-releases/news-release-details/xometry-announces-proposed-public-offering-class-common-stock)
-- `unverified_claim`：实体关系入库跳过 (J.P. Morgan --other\_relation--\> Xometry, Inc. (NASDAQ: XMTR))：other\_relation 须在 props.proposed\_predicate 提供合法 snake\_case 候选谓词名
-- `unverified_claim`：实体关系入库跳过 (Goldman Sachs --other\_relation--\> Xometry, Inc. (NASDAQ: XMTR))：other\_relation 须在 props.proposed\_predicate 提供合法 snake\_case 候选谓词名
+- `pending_verification`：实体关系入库跳过 (J.P. Morgan --other\_relation--\> Xometry, Inc. (NASDAQ: XMTR))：other\_relation 须在 props.proposed\_predicate 提供合法 snake\_case 候选谓词名
+- `pending_verification`：实体关系入库跳过 (Goldman Sachs --other\_relation--\> Xometry, Inc. (NASDAQ: XMTR))：other\_relation 须在 props.proposed\_predicate 提供合法 snake\_case 候选谓词名
 
 [返回赛道总览](../赛道总览.md#digest-90a7402ba95f9097) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

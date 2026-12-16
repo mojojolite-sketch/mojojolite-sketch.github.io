@@ -28,18 +28,18 @@
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学…》（1 条）
+### 🖍️ 摘录与批注：《Machenta 即时机器人学习 VDA 技术拆解：纯仿真元学习与 1 小时…》（1 条）
 
-关联文章：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)
+关联文章：[《Machenta 即时机器人学习 VDA 技术拆解：纯仿真元学习与 1 小时连续压测实证》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)
 
 - 这篇mechenta的工程文不错哦
 
-> 导读要点：Machenta VDA（Vision-Demo-Action）是什么（核心定义）：英国具身智能初创公司 Machenta 发布的即时机器人学习（Instant Robot Learning）基础模型，完全在物理仿真中训练（零真实世界像素训练数据），将视觉图像流与单次任务示范（替代传统自然语言指令）共同作为条件输入，以元学习目标训练端到端闭环动作预测能力，使机器人在未见过的物体、构型与本体上仅凭一次示范即可零微调执行新任务。
+> 导读要点：观点：英国具身初创 Machenta 发布的 Vision-Demo-Action（VDA）模型将 Sim-to-Real 从传统策略迁移转为元学习任务推断的分布覆盖问题——全程仅用物理仿真（零真实像素）训练“如何从单次示范学习新任务”的函数，使竞争瓶颈从遥操作人力转向仿真随机度与算力密度，但在高公差力控装配与复杂形变物体上的能力边界仍待架构披露与第三方同台评测检验。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)
+### [Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)
 
 2026-10-28 · 来源：Creandum · Union Square Ventures (USV) · Machenta · 状态：有来源缺口
 
@@ -69,7 +69,20 @@
 - Introducing Instant Robot Learning | Machenta（Machenta）· [原站](https://machenta.com/blog/instant-robot-learning) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1b8Q5zc_YQQFAQDmF3FThj4mcv1ZOMWqZ/view?usp=drivesdk) · 版本 `digest-material-80508e12068285913bd81f99bd4cc99d50a141517eaf28cd88795c629747ea45@5`
   > without a single pixel of real-world training data. — 原文提取
 
-### [Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)
+### [Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md)
+
+2026-10-27 · 来源：Machenta · ImChong/Robotics\_Notebooks · arXiv:2411.12633 · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md) · [微信原件](../../../../raw/db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d) · 固定版本 `digest-material-db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d@1`
+
+> 【信源巡检核心摘要】 复核 Machenta Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务时仅需人类提供 1 次真实示范，通过上下文学习直接输出闭环动作而无需微调或权重更新；在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）、螺丝刀递交 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，同时高精密操作与复杂长程多步动作仍存工程局限。
+
+关联一手材料：
+
+- Introducing Instant Robot Learning | Machenta（Machenta）· [原站](https://machenta.com/blog/instant-robot-learning) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1b8Q5zc_YQQFAQDmF3FThj4mcv1ZOMWqZ/view?usp=drivesdk) · 版本 `digest-material-80508e12068285913bd81f99bd4cc99d50a141517eaf28cd88795c629747ea45@5`
+  > without a single pixel of real-world training data. — 原文提取
+
+### [Machenta 即时机器人学习 VDA 技术拆解：纯仿真元学习与 1 小时连续压测实证](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)
 
 2026-10-27 · 来源：Machenta · 状态：有来源缺口
 
@@ -84,33 +97,20 @@
 - Introducing Instant Robot Learning | Machenta（Machenta）· [原站](https://machenta.com/blog/instant-robot-learning) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1b8Q5zc_YQQFAQDmF3FThj4mcv1ZOMWqZ/view?usp=drivesdk) · 版本 `digest-material-80508e12068285913bd81f99bd4cc99d50a141517eaf28cd88795c629747ea45@5`
   > without a single pixel of real-world training data. — 原文提取
 
-### [Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md)
-
-2026-10-27 · 来源：Machenta · ImChong/Robotics\_Notebooks · arXiv:2411.12633 · 状态：有来源缺口
-
-[单篇导读（blogs/）](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md) · [微信原件](../../../../raw/db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d) · 固定版本 `digest-material-db6f49d006b2d317378db6c4a86aaed83803d1899839d13b3e51b5f9f32b135d@1`
-
-> 【信源巡检核心摘要】 复核 Machenta Vision-Demo-Action（VDA）工程细节与跨本体压测指标：模型在预训练阶段 100% 依赖计算机仿真环境生成（0 真实世界图像像素），部署新任务时仅需人类提供 1 次真实示范，通过上下文学习直接输出闭环动作而无需微调或权重更新；在跨 6 种不同机器人的 1 小时连续压测中，通用基础任务达成积木放置 74/74（100%）、螺丝刀递交 78/78（100%）与瓶体直立放置 97/99（98.0%）的成绩，同时高精密操作与复杂长程多步动作仍存工程局限。
-
-关联一手材料：
-
-- Introducing Instant Robot Learning | Machenta（Machenta）· [原站](https://machenta.com/blog/instant-robot-learning) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1b8Q5zc_YQQFAQDmF3FThj4mcv1ZOMWqZ/view?usp=drivesdk) · 版本 `digest-material-80508e12068285913bd81f99bd4cc99d50a141517eaf28cd88795c629747ea45@5`
-  > without a single pixel of real-world training data. — 原文提取
-
 
 ## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `pending_verification`：公司未披露本轮 \$40M 种子轮投后估值，保持未公开；Creandum 自带道具（帽子、纸卷、招财猫）现场盲测属于小样本定性验证，不等同于第三方独立定量基准测评；公司仍处纯研发期，尚无商业交付时间表。（关联：[《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)）
+- `pending_verification`：公司未披露本轮 \$40M 种子轮投后估值，保持未公开；Creandum 自带道具（帽子、纸卷、招财猫）现场盲测属于小样本定性验证，不等同于第三方独立定量基准测评；公司仍处纯研发期，尚无商业交付时间表。（关联：[《Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)）
 - `unavailable`：原巡检卡片登记的旧链接 https://www.imperial.ac.uk/news/263223/imperial-spinout-machenta-raises-40-million-make/ 返回 HTTP 404（newsarchive\_article\_263223），已定位并抓取帝国理工学院 2026 年有效官方新闻页全文；校方新闻稿未公布 11 人研发团队名单全集，团队履历补充自 machenta.com/team。（关联：[《帝国理工学院分拆公司 Machenta 宣布 4,000 万美元种子轮融资，研发即时机器人学习 VDA 基础模型》](../../blogs/%E5%B8%9D%E5%9B%BD%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%88%86%E6%8B%86%E5%85%AC%E5%8F%B8%20Machenta%20%E5%AE%A3%E5%B8%83%204%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E7%A0%94%E5%8F%91%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md)）
 - `not_disclosed`：帝国理工学院在 Machenta 的知识产权（IP）授权股权比例、\$40M 种子轮投后估值及算力采购合同详情均未公开披露。（关联：[《帝国理工学院分拆公司 Machenta 宣布 4,000 万美元种子轮融资，研发即时机器人学习 VDA 基础模型》](../../blogs/%E5%B8%9D%E5%9B%BD%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%88%86%E6%8B%86%E5%85%AC%E5%8F%B8%20Machenta%20%E5%AE%A3%E5%B8%83%204%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E7%A0%94%E5%8F%91%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md)）
-- `not_disclosed`：商业版 VDA 未公开网络主干架构、参数规模、控制频率（Hz）、动作空间定义，以及是否仍像前作 Instant Policy（arXiv:2411.12633）一样存在接触动力学与高精度公差限制。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
-- `pending_verification`：28 段未剪辑演示及 1 小时自复位压力测试均由团队自测发布，尚无第三方独立基准对比（与 Rhoda AI、Generalist GEN-1.5、Skild AI S1 同台评测数据缺失）。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
 - `not_disclosed`：截至 2026-11-17，Machenta 官方未公开 VDA 商业版模型权重、训练数据集、可运行推理代码、网络主干参数规模、控制频率（Hz）、动作空间定义与底层控制器接口。（关联：[《Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%》](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md)）
 - `pending_verification`：1 小时连续自复位测试（积木 74/74、螺丝刀 78/78、瓶体 97/99）及 6 种本体演示均系 Machenta 团队内部自报的简单刚体任务，尚无第三方实验室独立复现与精密接触长程基准数据。（关联：[《Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%》](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md)）
+- `not_disclosed`：商业版 VDA 未公开网络主干架构、参数规模、控制频率（Hz）、动作空间定义，以及是否仍像前作 Instant Policy（arXiv:2411.12633）一样存在接触动力学与高精度公差限制。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta 即时机器人学习 VDA 技术拆解：纯仿真元学习与 1 小时连续压测实证》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
+- `pending_verification`：28 段未剪辑演示及 1 小时自复位压力测试均由团队自测发布，尚无第三方独立基准对比（与 Rhoda AI、Generalist GEN-1.5、Skild AI S1 同台评测数据缺失）。 [线索](https://machenta.com/blog/instant-robot-learning)（关联：[《Machenta 即时机器人学习 VDA 技术拆解：纯仿真元学习与 1 小时连续压测实证》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)）
 
-- [《Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器人即时学习》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)：Robot Frontline（Chiris，2026-10-28）转述 Machenta 融资与技术路线；已穿透核验 Creandum（Kathi Wilhelm）、USV（Rebecca Kaden）及 Machenta 官博三份一手原文，补齐投资人现场盲测边界、纯仿真算力杠杆与商业化缺口。
+- [《Machenta 4,000 万美元种子轮：纯仿真元学习 VDA 与单次示范即时机器人学习实测》](../../blogs/Machenta%20%E5%AE%8C%E6%88%90%204000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%8A%BC%E6%B3%A8%E7%BA%AF%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%B3%E6%97%B6%E5%AD%A6%E4%B9%A0.md)：Robot Frontline（Chiris，2026-10-28）转述 Machenta 融资与技术路线；已穿透核验 Creandum（Kathi Wilhelm）、USV（Rebecca Kaden）及 Machenta 官博三份一手原文，补齐投资人现场盲测边界、纯仿真算力杠杆与商业化缺口。
 - [《帝国理工学院分拆公司 Machenta 宣布 4,000 万美元种子轮融资，研发即时机器人学习 VDA 基础模型》](../../blogs/%E5%B8%9D%E5%9B%BD%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%88%86%E6%8B%86%E5%85%AC%E5%8F%B8%20Machenta%20%E5%AE%A3%E5%B8%83%204%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E7%A0%94%E5%8F%91%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B.md)：已修复原巡检卡 404 旧链接并抓取帝国理工学院 2026-10-27 官方分拆新闻稿、machenta.com/team 与官博全文；系统核查了高校整建制转化、\$40M 英国种子轮纪录与轻资产仿真路线的算力边界。
-- [《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)：SourceMind（https://mp.weixin.qq.com/s/CPkD7U0MBilKkL6lkKIWpg）完整编译自 Machenta 首发博客 Introducing Instant Robot Learning（Machenta Blog）。已穿透核验 Machenta 团队页（machenta.com/team）、USV 投资备忘录、Creandum 投资笔记（creandum.com/stories/backing-machenta/），以及直系学术前作 Instant Policy（arXiv:2411.12633v2, ICLR 2025 Oral）与 Learning a Thousand Tasks in a Day（MT3, Science Robotics）原文，纠正转述稿中的地理错误并补全底层技术机制与工程边界核查。
 - [《Machenta 即时机器人学习 VDA 架构与实测基准复核：0 真实像素预训练，单次示范成功率 98%–100%》](../../blogs/Machenta%20%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%20VDA%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E5%9F%BA%E5%87%86%E5%A4%8D%E6%A0%B8%EF%BC%9A0%20%E7%9C%9F%E5%AE%9E%E5%83%8F%E7%B4%A0%E9%A2%84%E8%AE%AD%E7%BB%83%EF%BC%8C%E5%8D%95%E6%AC%A1%E7%A4%BA%E8%8C%83%E6%88%90%E5%8A%9F%E7%8E%87%2098%25%E2%80%93100%25.md)：已抓取 GitHub ImChong/Robotics\_Notebooks 工程审计全文，并交叉联调 Machenta 官方博客与前作 Instant Policy（arXiv:2411.12633）；明确区分 98%–100% 简单刚体压测与未解决的避障、精密接触及零代码复现缺口。
+- [《Machenta 即时机器人学习 VDA 技术拆解：纯仿真元学习与 1 小时连续压测实证》](../../blogs/Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md)：SourceMind（https://mp.weixin.qq.com/s/CPkD7U0MBilKkL6lkKIWpg）完整编译自 Machenta 首发博客 Introducing Instant Robot Learning（Machenta Blog）。已穿透核验 Machenta 团队页（machenta.com/team）、USV 投资备忘录、Creandum 投资笔记（creandum.com/stories/backing-machenta/），以及直系学术前作 Instant Policy（arXiv:2411.12633v2, ICLR 2025 Oral）与 Learning a Thousand Tasks in a Day（MT3, Science Robotics）原文，纠正转述稿中的地理错误并补全底层技术机制与工程边界核查。

@@ -23,7 +23,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)
+### [ISCR 共集成轨道 AI 推理拆解（arXiv:2604.07760）：\>100 kW/吨轻量化上限与 40°C 热平衡预警](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)
 
 2026-11-15 · 来源：arXiv:2604.07760 · Reduced-Mass Orbital AI · 状态：有来源缺口
 
@@ -41,7 +41,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.07760 完整 PDF 全文尚未在本地沙箱归档；当前结构化拆解基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
-- `not_disclosed`：已检索摘要未公开 40°C 低结温假设下太阳电池光电转换效率、面板背向与向阳面吸热/发射涂层光学参数（α/ε）、均温板工质与铝/铜基板面密度（kg/m²）以及星间光通信（ISL）与地面下行链路功耗占比。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
+- `unavailable`：受本地运行环境对 arxiv.org 的 HTTP 403 访问策略限制，arXiv:2604.07760 完整 PDF 全文尚未在本地沙箱归档；当前结构化拆解基于经 search\_web 交叉核验的 arXiv 官方摘要与作者元数据。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《ISCR 共集成轨道 AI 推理拆解（arXiv:2604.07760）：\>100 kW/吨轻量化上限与 40°C 热平衡预警》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
+- `not_disclosed`：已检索摘要未公开 40°C 低结温假设下太阳电池光电转换效率、面板背向与向阳面吸热/发射涂层光学参数（α/ε）、均温板工质与铝/铜基板面密度（kg/m²）以及星间光通信（ISL）与地面下行链路功耗占比。 [线索](https://arxiv.org/abs/2604.07760)（关联：[《ISCR 共集成轨道 AI 推理拆解（arXiv:2604.07760）：\>100 kW/吨轻量化上限与 40°C 热平衡预警》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)）
 
-- [《Reduced-Mass Orbital AI Inference via Integrated Solar, Compute, and Radiator Panels》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.07760（2026-04-09 提交），并纠正上游巡检摘要将作者误归为 Bargatin/UPenn 的归属错误（实为 Stephen Gaalema、Samuel Indyk 与 Clinton Staley 联合提出；Igor Bargatin 团队作品为系留绳架构 arXiv:2512.09044）；完整拆解 ISCR 面板 500 W/kg 面板比功率、\>100 kW/吨整星比功率、40°C 低结温散热权衡与 16 MW / 150 吨星舰单发规模。
+- [《ISCR 共集成轨道 AI 推理拆解（arXiv:2604.07760）：\>100 kW/吨轻量化上限与 40°C 热平衡预警》](../../blogs/Reduced-Mass%20Orbital%20AI%20Inference%20via%20Integrated%20Solar%2C%20Compute%2C%20and%20Radiator%20Panels.md)：已穿透 vertexaisearch 重定向至真实一手论文 arXiv:2604.07760（2026-04-09 提交），并纠正上游巡检摘要将作者误归为 Bargatin/UPenn 的归属错误（实为 Stephen Gaalema、Samuel Indyk 与 Clinton Staley 联合提出；Igor Bargatin 团队作品为系留绳架构 arXiv:2512.09044）；完整拆解 ISCR 面板 500 W/kg 面板比功率、\>100 kW/吨整星比功率、40°C 低结温散热权衡与 16 MW / 150 吨星舰单发规模。

@@ -1,5 +1,5 @@
 ---
-title: "John Carmack on NeXT and 3DFX linear color spaces and gamma perception"
+title: "John Carmack 复盘 NeXT 与 3DFX 线性色彩陷阱：4–6 bit 低位深量化失配与 AI 推理低比特启示"
 type: blog_digest
 sector: "分布式计算"
 source: "John Carmack (@ID_AA_Carmack)"
@@ -9,6 +9,7 @@ material_version: "digest-material-0b565ddf78acaccdacffec3687aed1f268afaa5b2f0ca
 origin_url: "https://x.com/ID_AA_Carmack/status/2122478083319992513"
 trigger_source: "John Carmack"
 trigger_url: "https://x.com/ID_AA_Carmack/status/2122478083319992513"
+trigger_title: "John Carmack on NeXT and 3DFX linear color spaces and gamma perception"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
@@ -19,34 +20,27 @@ origin_domain: "x"
 ---
 
 <a id="digest-0b565ddf78acaccd"></a>
-# John Carmack on NeXT and 3DFX linear color spaces and gamma perception
+# John Carmack 复盘 NeXT 与 3DFX 线性色彩陷阱：4–6 bit 低位深量化失配与 AI 推理低比特启示
 
 2026-11-16 · John Carmack (@ID\_AA\_Carmack) · 有来源缺口
 
 [本地原件归档](../../../raw/0b565ddf78acaccdacffec3687aed1f268afaa5b2f0ca877d8791acd07d6905f) · 固定材料版本 `digest-material-0b565ddf78acaccdacffec3687aed1f268afaa5b2f0ca877d8791acd07d6905f@1` · [一手原站](https://x.com/ID_AA_Carmack/status/2122478083319992513)
 
-- 口径与利益披露：本条为 John Carmack（@ID_AA_Carmack）于 2026-11-16 在 X 发布的独立历史技术复盘，直接引用图形学者 Fabien Sanglard（@fabynou）关于 1997 年 3DFX 1 输出色彩发灰原因的公开提问；Carmack 以当年 glQuake 主程亲历者身份坦承早期只顾追逐绝对帧率性能而忽略色域校正，无当期商业利益冲突。受 X 抓站限制，主帖正文与被引推文已完整落盘，154 条评论区回复仍标记为来源缺口。
+## 观点
 
-### 一、硬件初衷与 4–6 bit 低位深量化陷阱
+- 观点：1997 年 3DFX 与 NeXTStation Color 呈现的标志性发灰与暗部色阶断层，根因在于硬件团队在每通道仅 4–6 bit 的低位深下强行套用 10+ bit 才成立的线性光强输出假定，且未在软件管线补齐纹理逆 gamma 矫正；在低比特计算硬件上，编码曲线对齐信息敏感分布优先于名义线性或绝对吞吐。
+- 定义：John Carmack 针对 NeXT（Pixar 血统）与 3DFX（SGI 血统）早期图形管线线性显示输出与人眼非线性亮度感知（gamma / sRGB）错配的工程复盘。
+- 背景与归属：John Carmack（@ID_AA_Carmack）于 2026-11-16 在 X 回复图形学者 Fabien Sanglard（@fabynou）的公开技术复盘；以当年 glQuake 主程身份自陈早期只追帧率而忽略色域校正，无商业利益冲突。
 
-从物理辐射度学出发，若像素值 1.0 发射的光子通量是 0.5 的 2 倍，则部分像素覆盖（partial pixel occupancy）、前景/背景 Alpha 混合与纹理插值均应在线性空间完成。NeXT（源于 Pixar 的图形体系交叉）与 3DFX（源于 SGI 工程传承）正是据此有意让显示输出更接近线性：
+## 低位深量化陷阱与内容管线错配
 
-- 专业管线门槛：当单通道达到 10+ bit（1,024 级以上）时，线性显示输出在数学与视觉上均成立。
-- 低位深物理失配：NeXTStation Colors 仅提供每通道 4-bit（16 级），3DFX 的 16-bit 帧缓冲每通道仅 5 或 6 bit（32 或 64 级）。人眼并非线性光强计，而是近似按相对比例感知亮度——人眼可明显分辨 0.01 到 0.02 的倍增，而对 0.99 到 1.00 几乎无感（对应显示系统的 gamma / sRGB 非线性压缩曲线）。在仅有 16–64 个离散编码值时若在 0 到 1 区间均匀线性切分，相当于把大量编码精度浪费在高亮区，必然在暗部留下刺眼的亮度断层（intensity bands）。
+物理辐射度学上，部分像素覆盖、Alpha 混合与纹理插值确实应在线性空间完成（像素值 1.0 光子通量为 0.5 的 2 倍），但该前提需要单通道 10+ bit（1,024 级以上）才成立。NeXTStation Colors 每通道仅 4-bit（16 级），3DFX 16-bit 帧缓冲每通道仅 5 或 6 bit（32 或 64 级）；而人眼近似按相对比例感知亮度（对 0.01→0.02 的倍增高度敏感，对 0.99→1.00 几乎无感）。在 16–64 级内均匀线性切分，把编码精度浪费在高亮区而在暗部留下刺眼的亮度断层（intensity bands）。
 
-### 二、内容管线错配：为何 3DFX 呈现标志性发灰
+现实生产侧进一步放大了失真：1997 年画师均在近似 gamma 2.2 的非线性显示器上绘制纹理，未经数学逆 gamma 矫正便直接送入接近线性的 3DFX 管线渲染，系统性抬升中暗部灰阶形成标志性发灰（washed out color）。Carmack 坦言当年开发者被 3DFX 绝对帧率红利吸引而牺牲色彩保真；即便进入每通道 8-bit（24-bit）时代，仍有游戏因未对齐纹理采样与渲染目标的 sRGB/线性空间而在高频边缘出现闪烁（shimmering）。
 
-即便全部美术资产专为 3DFX 线性空间重新创作，硬件端仍无法消除暗部色阶断层，顶多换来正确的混色与滤波结果。现实雪上加霜的原因在于生产侧错配：1997 年画师全部在常规非线性显示器（近似 gamma 2.2 响应）上绘制纹理，非线性编码值未经数学逆 gamma 矫正便直接送入接近线性的 3DFX 管线渲染，使中暗部灰阶被系统性抬升，最终形成 3DFX 标志性的发灰质感（washed out color）。Carmack 直言当年在 glQuake 时代并未真正理解该机制，开发者普遍被 3DFX 的绝对算力与速度红利吸引，牺牲了色彩保真；即便是今天进入 24-bit（每通道 8-bit）与高分辨率时代，仍有大量游戏未在纹理采样与渲染目标间正确对齐 sRGB/线性空间，在高频高对比纹理与边缘处仍会诱发轻微闪烁（shimmering）。
+## 交叉核查与口径边界
 
-### 三、机制核查与对【分布式计算】的工程边界映射
-
-- 本工作台核查：
-  1. ✅ 位深与感知分布的量化算术自洽：在 5-bit（32 级）线性编码下，第 1 个非零台阶已达 1/31 ≈ 0.032，远大于人眼在 0.01 附近的高敏感阈值，暗部首阶跃迁跨度天然超出非线性 sRGB（在低值端斜率高达 12.92、等效分配更多暗部码字）近 1 个数量级，必然出现 Carmack 所述的暗部断层，与硬件位宽参数完全吻合。
-  2. ⚠️ 赛道边界与覆盖局限：本帖全篇属于 1990 年代单机图形显示与纹理滤波流水线复盘，对【分布式计算】T2（电力审批与项目信贷）、T3（CPO 光互连与液冷流体）与 T4（轨道散热）均无直接实证增量；其与当前赛道的实质交集在于 T1“拒绝唯名义算力论、重数值有效利用（Goodput/Effective Precision）”的底层硬件共性。
-- 本工作台推断：Carmack 对 NeXT/3DFX 的事后归因揭示了一条跨代计算硬件通律——一旦进入低位宽量化区（图形侧 4–6 bit/通道之于 AI 推理侧 INT4/FP4/FP8），均匀线性切分与无校准数据格式混用都会在分布长尾处迅速失真。当前分布式推理集群若只盯着芯片名义低精度 TOPS 峰值，而忽略激活值/KV-Cache 的非均匀尺度对齐（block-scale / log-curve 匹配张量敏感区），其系统级有效精度损失与 1997 年“用 3DFX 高帧率掩盖线性发灰”属同构工程盲区。
-
-### 观点
-- ==观点==：3DFX 与 NeXTStation Color 当年被市场批评的发灰与色阶断层，根因并非硬件“不够先进”，而是硬件团队在 4–6 bit 低位深下强行套用 10+ bit 才成立的线性光强假定，且未在软件管线侧补齐纹理逆 gamma 校验；在低比特计算硬件上，编码曲线对齐信息敏感分布永远优先于名义线性或绝对吞吐量。
+本工作台核查确认算术自洽：5-bit 线性编码第 1 个非零台阶达 1/31 ≈ 0.032，远超人眼 0.01 敏感阈值，暗部首阶跨度较非线性 sRGB（低值端斜率 12.92）宽近 1 个数量级；缺口为原帖 154 条评论区回复未抓取。本工作台推断，该规律直通 AI 推理 INT4/FP4/FP8 与 KV-Cache 低比特量化——无校准的均匀切分与唯名义 TOPS 论属同构工程盲区。
 
 ---
 

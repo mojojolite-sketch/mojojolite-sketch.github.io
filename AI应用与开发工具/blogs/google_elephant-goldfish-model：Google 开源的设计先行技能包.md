@@ -1,5 +1,5 @@
 ---
-title: "google/elephant-goldfish-model：Google 开源的设计先行技能包"
+title: "Google Elephant-Goldfish Model（EGM）拆解：大象起草与金鱼隔离 5 阶段规格评审架构及多宿主边界"
 type: blog_digest
 sector: "AI应用与开发工具"
 source: "Google (GitHub: google/elephant-goldfish-model · egm.dev)"
@@ -9,6 +9,7 @@ material_version: "digest-material-214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee1
 origin_url: "https://github.com/google/elephant-goldfish-model"
 trigger_source: "段燚的学习笔记"
 trigger_url: "https://mp.weixin.qq.com/s/FFmKGp08oPyp4WCleE7lHQ"
+trigger_title: "google/elephant-goldfish-model：Google 开源的设计先行技能包"
 user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "AI编程与多Agent协作"
@@ -20,61 +21,44 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ---
 
 <a id="digest-214ae8fa01e165d9"></a>
-# google/elephant-goldfish-model：Google 开源的设计先行技能包
+# Google Elephant-Goldfish Model（EGM）拆解：大象起草与金鱼隔离 5 阶段规格评审架构及多宿主边界
 
 2026-11-15 · Google (GitHub: google/elephant-goldfish-model · egm.dev) · 有来源缺口
 
 [本地原件归档](../../../raw/214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b) · 固定材料版本 `digest-material-214ae8fa01e165d9d9acf2c1d555f13da13ec9aec6ee19958181b02bf34a482b@1` · [一手原站](https://github.com/google/elephant-goldfish-model) · [触发线索（段燚的学习笔记）](https://mp.weixin.qq.com/s/FFmKGp08oPyp4WCleE7lHQ)
 
-### 定义、背景归属与实证边界
+## 观点
 
-- ==google/elephant-goldfish-model（EGM）是什么（核心定义）==：Google 开源的 Spec-Driven Development（SDD，规格驱动开发）多宿主 AI 编程与文档评审插件（[GitHub 主仓库](https://github.com/google/elephant-goldfish-model)），将负责探索与起草的高上下文“Elephant（大象）”代理和零对话历史隔离评审的“Goldfish（金鱼）”子代理拆分为独立上下文角色，在编码前通过 5 阶段结构化审查暴露隐含假设、上下文污染与过早实现风险。
-- 背景与归属：仓库托管于 Google GitHub 组织下（官网 [egm.dev](https://egm.dev/)，采用 Apache-2.0 协议），架构设计文档 [architecture.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) 署名为 Jim Quinn（`@quinnjim`）、Elise Ewing（`@eewing314`）与 Google 的 Dave Rensin（`@drensin`），主仓库代码贡献以 `n3wth`（132 commits，其余贡献者包括 `dependabot[bot]` 12 commits、`briansuchy` 8 commits、`atrearyan` 6 commits、`YashDayani` 5 commits、`jpettitt` 5 commits、`mohabfekry` 5 commits、`njeunje` 4 commits）为主；方法论源自 Dave Rensin 2026 年提出的概念原型。
-- 实证与边界：截至 2026-11-30 归档快照，主仓库累计 24,225 Stars（创建于 2026-09-13）；[harnesses.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md) 披露 Antigravity CLI、Claude Code 与 Codex 已通过自动化安装与端到端工作流测试，Muse 1.4.14 于 2026-10-30 通过含 15 个零上下文评审员的端到端测试（仅通用子代理回退模式），Devin CLI 3000.12.43 于 2026-11-10 通过路由、人工暂停与只读隔离校验（写入被拒绝故未生成终稿）。已知证据边界包括两项：其一，Dave Rensin 发表于 Medium 的概念原文 [Elephants, Goldfish, and the New Golden Age of Software Engineering](https://medium.com/@drensin/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874) 返回 HTTP 403 Forbidden，未能取回全文；其二，[TESTING.md](https://github.com/google/elephant-goldfish-model/blob/main/TESTING.md) 与全仓仅含 frontmatter 校验、链接完整性检查与少量隔离探针，未提供对比单线程自审在返工率、缺陷密度或 Token 消耗上的受控消融实验数据。
+- 观点：Google 开源的 EGM 将「高上下文起草（Elephant）」与「零历史对抗审查（Goldfish）」固化为跨宿主 Markdown 技能门禁，但多数 CLI 仍会注入工作区指令文件，且全仓缺少对照消融实证。
+- 定义：Spec-Driven Development（SDD，规格驱动开发）多宿主 AI 编程与文档评审插件（github.com/google/elephant-goldfish-model），在编码前通过 5 阶段隔离审查暴露隐含假设、上下文污染与过早实现风险。
+- 背景与归属：Apache-2.0 协议托管于 Google GitHub 组织（官网 egm.dev），架构署名 Jim Quinn、Elise Ewing 与 Dave Rensin，主仓代码以 n3wth（132 commits）为主；明确声明非 Google 官方支持产品。
 
-> 口径与利益披露：上述材料均出自 Google GitHub 开源仓库源码文档与项目官网 [egm.dev](https://egm.dev/)（页脚标注 Copyright 2026 Google LLC 与 Apache-2.0 协议）。仓库首页与官网均明确声明“This is not an officially supported Google product”，属于内部工程实践的开源工具包发布，未附带第三方商业赞助或付费基准评测报告。
+## 四层插件架构与五阶段隔离评审
 
-### 一、机制与关键数据
+针对对话式 AI 编码中常见的幻觉级联与上下文污染、过早实现（Weeds Syndrome）、聊天窗口长文倾倒疲劳（Chat Dump Fatigue）与文档漂移，EGM 在 architecture.md 中拆出四层解耦组件，并由人类工程师在检查点保留决策权：
 
-针对对话式 AI 编码中常见的 4 类失效模式——幻觉级联与上下文污染（Hallucination Cascades & Context Pollution）、过早实现（Premature Implementation，文档称为 Weeds Syndrome）、聊天窗口长文倾倒疲劳（Chat Dump Fatigue）与文档漂移（Documentation Drift），EGM 在 [architecture.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) 中设计了由 4 个解耦子系统构成的框架，并由人类 Software Engineer 在关键检查点保留决策所有权（Human Ownership）：
+1. 技能层与人设标准解耦：Skills Layer（skills/）提供 8 项独立技能，包括 7 视角质疑探索的 egm-brainstorm（产出 concepts_brief.md）、逐节编译的 egm-draft（产出 design_draft.md 与 docs/designs/FEATURE.md）、5 阶段编排的 egm-review、并发调度评审员的 egm-review-loop、归并修订的 egm-resolve、自底向上补文档的 egm-bootstrap、小步迭代快通道 egm-lite 以及比对文档与源码偏差的 egm-drift-report。Personas Layer（agents/）内置 9 类评审人设（comprehension、design、implementation-readiness、codebase-details、structural、style、inventive-catalyst、zoom-out 及聚合器 synthesizer），与三份版本化评分标准解耦，最终将通过 PR 评审的规格签入 docs/designs/ 作为实现基线。
+2. 语义边界切分与 5 步 Goldfish 流水线：进入 egm-review 前，系统扫描 Detailed Implementation Plan 标题，将设计稿拆为高层架构区 FeatureRange 与实施细则区 DetailedRange，支持 interactive、uninterrupted、feature_spec 与 implementation 四种模式。Stage 5 调度 zoom-out 与 inventive-catalyst 审查简洁性、YAGNI 原则与组件复用，产出 zoom_out_report.md；Stage 6 直接派生 comprehension 审读两段内容，强制剥离 GoldfishContext 与评分标准并绕过 synthesizer，专测文档自包含度；Stage 7 基于 FeatureRange 与 GoldfishContext 运行 design、structural、style 评审，产出 critic_report.md；Stage 8 携前置报告复核新增项；Stage 9 针对 DetailedRange 核验文件路径、函数签名与测试用例，生成 implementation_readiness_report.md。uninterrupted 模式按 Blocker、Major、Nit 归并并附 Traceability Matrix，每轮修订后每阶段最多复审 1 次。
+3. 跨技能硬约束与起草红线：execution_instructions.md 禁用主聊天流倾倒长稿，强制 Artifact-First 写入文件（支持通过 EGM artifact directory 自定义路径）；若宿主无独立子代理工具（Antigravity 为 invoke_subagent、Claude Code 为 Agent、Codex 为 spawn_agent、omp 为 task），必须中止评审，禁止同线程自审凑数；宿主不支持嵌套时则跳过 synthesizer 改为直接 Fan-Out 并发派发。文案端执行 Plain-English Standard 与反谄媚红线，禁用 seamless、robust、brilliant、perfect 等空洞修饰词，所有交互门控每次仅提 1 个单选问题且禁加 Recommended 前缀。egm-draft 起草期严禁在源码树新建或修改 .h、.cc、.py、.go 等生产代码，遇到与既有架构冲突须立即停笔澄清（Contradiction Auditing）；外链需经用户确认并落盘本地副本，Phases 1–4 约定仅写规格与报告，Stage 9 通过后 Phase 5 才按范围改源码。
 
-1. 角色分工与 4 层插件架构：
-   - Skills Layer（`skills/`）提供 8 个独立技能：`egm-brainstorm`（以 7 视角“shootdown”质疑探索概念并产出 `concepts_brief.md`）、`egm-draft`（逐节编译设计稿 `design_draft.md` 与 `docs/designs/FEATURE.md`）、`egm-review`（5 阶段评审编排）、`egm-review-loop`（并发调度评审子代理，亦适用于非代码类方案文档）、`egm-resolve`（汇总争议并落盘修订）、`egm-bootstrap`（自底向上生成或更新代码库文档）、`egm-lite`（小步迭代、重构与缺陷修复快通道）以及 `egm-drift-report`（比对已签入 `docs/`、READMEs 与当前源代码的偏差）。
-   - Personas Layer（`agents/`）与 Document Standards（`resources/document_standards/`）将评审人设（`egm-comprehension`、Design Critic `egm-design`、Implementation Readiness `egm-implementation-readiness`、Codebase Auditor `egm-codebase-details`、Structural Validator `egm-structural`、Style Editor `egm-style`、Inventive Catalyst `egm-inventive-catalyst`、Zoom Out `egm-zoom-out` 及聚合器 Synthesizer `egm-synthesizer`）与版本化评分标准（`zoom-out-standard.md`、`feature-spec-standard.md`、`implementation-readiness-standard.md`）解耦。
-   - Living Documentation（`docs/`）将已通过 Pull Request（VCS）评审的规格文件直接签入 `docs/designs/`，作为后续实现代理（Coder / Implementation Agent）的唯一事实基线。
+## 多宿主适配与隔离实测对照
 
-2. 5 阶段生命周期与语义边界切分（[egm-review SKILL.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/skills/egm-review/SKILL.md)）：
-   - 语义切分发现（Semantic Boundary Discovery）：在进入评审前，扫描设计稿中的 `## Detailed Implementation Plan`（或同义标题），将文档拆分为高层架构区 `FeatureRange`（第 1 行至切分前）与详细实施计划区 `DetailedRange`（切分处至文末）；用户也可在 `interactive`、`uninterrupted`、`feature_spec`（跳过 Step 3 并在 Stage 8 后结束）与 `implementation`（直跳 Stage 9）模式间切换。
-   - 5 步 Goldfish 隔离评审流水线（Steps 5–9）：Stage 5（Initial Zoom Out Review）调度 `egm-zoom-out` 与 `egm-inventive-catalyst` 审查简洁性、YAGNI 原则与现有组件复用并输出 `zoom_out_report.md`；Stage 6（Comprehension Test）直接派生 `egm-comprehension` 审读 `FeatureRange` 与 `DetailedRange`，强制剥离 `GoldfishContext` 基准阅读列表与评分标准（明确禁用要求代码细节的 `re-implementation-standard.md`，且绕过会丢弃两段逐字复述标题的 `egm-synthesizer`），专测文档自包含度并写入 `comprehension_report.md`；Stage 7（Critic Review）基于 `FeatureRange` 与 `GoldfishContext` 运行 `egm-review-loop`（涵括 `egm-design`、`egm-structural`、`egm-style`），输出 `critic_report.md`；Stage 8（Intermediate Zoom Out）携 `zoom_out_report.md` 复核前两步新增内容；Stage 9（Implementation Readiness Test）针对 `DetailedRange` 核验文件路径、函数签名与测试用例，生成 `implementation_readiness_report.md`。在 `uninterrupted` 模式下，全部结论按 🔴 Blocker、🟡 Major、🟢 Nit 归并并附带 Traceability Matrix 写入 `consolidated_review_report.md`；每轮手动修改或 `/egm-resolve` 修复（分类为 `PROPOSE FIX`、`CONTEST`、`ESCALATE`、`DECLINE` 并写入 `goldfish_review_report.md`）每阶段最多复审 1 次。
-   - 基线外链处理与阶段写边界：工作区内部相对链接自动加入 `GoldfishContext`，外部 URL 须经用户确认并将原始网页落盘为本地副本以兼容无法联网的子代理；Phases 1–4 约定仅写入规格文档、评审报告与可选 `SITEMAP.md`，直到 Stage 9 通过后 Phase 5 才按 `Target Scope & File Boundary` 修改源码（该写边界属流程约定，无代码层强制拦截）。
+截至 2026-11-30 归档快照，主仓累计 24,225 Stars（2026-09-13 创建）。仓库坚持单份 skills/、agents/、resources/ 真源，禁止按宿主分叉提示词；多宿主验证状态差异明显：
 
-3. 跨技能硬约束（[execution_instructions.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/resources/execution_instructions.md)）：
-   - Artifact-First UX 与 Chat Dump Prohibition：禁止在主聊天流倾倒长篇草案或评审日志，所有长产物必须直接写入工作目录或侧边栏 Artifact（在 Antigravity 中配合 `RequestFeedback: true` 与 Turn-Yielding Checkpoints；可通过 `EGM artifact directory: .dev/docs` 自定义相对路径）。
-   - 零上下文与停机底线：若当前宿主环境无独立子代理工具（Antigravity 为 `invoke_subagent`、Claude Code 为 `Agent`、Codex 为 `spawn_agent`、omp 为 `task`），`egm-brainstorm`、`egm-review` 与 `egm-review-loop` 必须直接中止并提示无法完成 Goldfish 隔离评审，禁止在同线程内自审凑数；若宿主不支持子代理嵌套，则跳过 `egm-synthesizer` 改为直接并发派发（Fan-Out）。
-   - Plain-English Standard 与反谄媚（Adversarial Rigor）：禁用空洞修饰词（如 *seamless*、*robust*、*blazingly fast*）与捧场词（`brilliant`、`great`、`smart`、`correct`、`perfect`、`excellent`、`spot-on`）及礼貌性致歉，要求先列出缺失、风险与最强反方论点；所有交互门控每次仅提 1 个单选问题（`is_multi_select: false`），禁止加 `(Recommended)` 前缀。
-   - `egm-draft` 起草期专属红线：严禁在源码树新建或修改 `.h`、`.cc`、`.py`、`.go` 等生产代码（临时示例仅限源码树外 scratchpad），每步必须达成 Explicit Consensus Gates 且每次只问 1 个问题，发现需求与既有架构矛盾时须立即停止写文件并先请求澄清（Contradiction Auditing）。
+| 宿主环境 | 清单与子代理机制 | 隔离与端到端验证状态 |
+| :--- | :--- | :--- |
+| Claude Code | .claude-plugin 清单；原生 Agent（支持 3 层嵌套） | 通过自动化安装与 E2E；显式配置 omitClaudeMd: true 实现基线脱敏 |
+| Antigravity CLI / IDE | plugin.json；原生 invoke_subagent 支持命名人设 | CLI 通过安装与 E2E，但仍注入 AGENTS.md 与 GEMINI.md；独立 IDE 暂不支持 |
+| Codex CLI 0.166.0 | .codex-plugin；通用子代理读取 agents/*.md | 通过 E2E；fork_turns 隔离父轮次但仍加载项目与用户级 AGENTS.md |
+| Muse 1.4.14 | 兼容 .claude-plugin；回退通用子代理 | 2026-10-30 通过 15 评审员 E2E；只读白名单权限投影不生效 |
+| omp v18.12.6 | 兼容 .claude-plugin；原生 task 支持 9 人设与嵌套 | 社区验证 7 技能与 9 人设发现正常，无自动化 E2E；skill:// 禁用相对父路径 |
+| Devin CLI 3000.12.43 | 实验性工作区路由直连源码；只读子代理 | 2026-11-10 通过路由与只读隔离校验，写入全被拒绝未出终稿 |
+| Claude Cowork / ChatGPT Work | 云端插件入口与内置 spawn/wait 工具 | 具备安装路径，但存在云端调用链路验证缺口（#105、#106） |
 
-4. 多宿主适配与隔离实测边界（[docs/harnesses.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md)）：
-   - 仓库坚持单份 `skills/`、`agents/`、`resources/` 真源，禁止按宿主分叉提示词文本；仅安装 `skills/` 会因运行时缺失 `agents/` 与评分标准而报错。
-   - 关键隔离差异（Issue #237）：父会话轮次隔离与宿主指令文件排除属于两项独立验证。Claude Code 适配器（`.claude-plugin/agents/`）显式设置了 `omitClaudeMd: true`；而 Codex CLI 0.166.0 即使配置 `fork_context: false` 与 `fork_turns: "none"`，实测仍向评审子代理注入项目与用户级 `AGENTS.md`，Antigravity CLI 亦报告将项目 `AGENTS.md` 与 `GEMINI.md` 带入评审上下文（仅验证了父对话轮次未泄漏，未验证宿主指令文件隔离）。
+## 交叉核查与口径边界
 
-### 横向对比
-
-以下基于 [docs/harnesses.md](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/harnesses.md) 整理 EGM 在各宿主环境中的清单配置、子代理映射与隔离验证状态：
-
-| 宿主环境 (Harness) | 插件清单与安装入口 | 子代理机制与回退策略 | 隔离与端到端验证状态 |
-| :--- | :--- | :--- | :--- |
-| Claude Code | `.claude-plugin/plugin.json` / `marketplace.json` | 原生 `Agent` 工具（默认支持最多 3 层嵌套） | 已通过自动化安装与 E2E 测试；适配器设置 `omitClaudeMd: true` |
-| Antigravity CLI / App / IDEs | `plugin.json`（`~/.gemini/config/plugins/egm/`） | 原生 `invoke_subagent`，支持命名人设与嵌套 | Antigravity CLI 通过安装与 E2E 测试；`AGENTS.md`/`GEMINI.md` 会进入子代理；独立版 Antigravity IDE 因无 `invoke_subagent` 暂不支持 |
-| Codex CLI / Desktop | `.codex-plugin/plugin.json` 与 `.agents/plugins/marketplace.json` | 无命名人设注册，通用子代理先读 `agents/<file>.md` | Codex CLI 0.166.0 通过 E2E；`fork_turns: "none"` 隔离父轮次但仍加载 `AGENTS.md`；Desktop 版仅桌面端可用 |
-| Muse (1.4.14) | 兼容 `.claude-plugin/plugin.json`（需本地路径安装） | 1.4.14 拒绝命名 `egm/egm-*` 派生，回退通用子代理 | 2026-10-30 通过含 15 个评审员的 E2E；工具权限投影不受支持（只读白名单不生效） |
-| omp (v18.12.6) | 兼容 `.claude-plugin/`，命令 `/skill:egm-<command>` | 原生 `task` 工具，支持 9 个人设子代理与嵌套 | 社区验证 7 技能与 9 人设发现正常，暂无自动化 E2E；`skill://` 禁止 `..` 访问父目录（#455），需解析物理绝对路径 |
-| Devin CLI / Windsurf (Devin Desktop) | 实验性工作区路由规则直连共享源码 | 宿主只读子代理配置 | Devin CLI 3000.12.43（2026-11-10）通过路由与只读隔离校验，但写文件全被拒绝未出终稿；Devin Desktop IDE 未测试 |
-| Claude Cowork / ChatGPT Work | `claude.ai/plugins` 或 `.agents/plugins`（`@egm`） | 宿主内置或 Work 会话暴露的 spawn/wait 工具 | 具备安装路径，但存在云端调用链路验证缺口（#105、#106） |
-
-### 观点
-
-- ==观点==：本工作台推断，EGM 的核心工程价值在于用纯 Markdown 技能与人设契约替代隐式提示词，将“高上下文起草（Elephant）”与“零对话历史对抗审查（Goldfish）”固化为可跨 Agent 宿主复用的开发门禁；但该隔离范式的实际收益仍受限于两条现实约束：其一，多数 CLI 宿主（如 Codex CLI 0.166.0 与 Antigravity CLI）虽能隔离父对话轮次，却仍会把 `AGENTS.md` 或 `GEMINI.md` 等工作区指令注入评审子代理，仅 Claude Code 通过 `omitClaudeMd: true` 实现了更彻底的基线脱敏；其二，全仓尚未给出对比单线程自审在返工率、缺陷密度或 Token 成本上的受控消融评测，团队引入时应结合自身多代理调用开销评估 `egm-review` 全流程（5 阶段）与 `egm-lite` 的适用边界。
+- 本工作台核查：Issue #237 显示父会话轮次隔离与工作区指令排除属两项独立门禁，仅 Claude Code 实现 omitClaudeMd 脱敏；Dave Rensin 概念原文在 Medium 返回 403 未取回全文，且 TESTING.md 仅含 frontmatter 与链接校验，无对比单线程自审在返工率、缺陷密度或 Token 成本上的消融数据。
+- 本工作台推断：Phases 1–4 写边界仅为流程约定而非代码拦截，团队引入时应结合多代理调用开销，在 5 阶段全流程 egm-review 与轻量快通道 egm-lite 间划清任务门槛。
 
 ---
 

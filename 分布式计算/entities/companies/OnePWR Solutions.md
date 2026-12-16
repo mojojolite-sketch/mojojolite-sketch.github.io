@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：• 总部位于德克萨斯州圣安东尼奥的交钥匙（Turnkey）分布式微电网与表后主力电源开发商；联合创始人兼首席商务官 Antti Ekqvist 曾任卡特彼勒全球海事与离岸业务总监及内部“资产金融解决方案（AFS）”大型机组预定计划核心架构师。 • 凭借核心高层资源于 2024 年锁定卡特彼勒 1.7 GW 机组排产位，并于 2026 年 3 月联合卡特彼勒与 Vero3 宣布 500 MW 低碳数据中心电源项目；2026 年 9 月因开发商融资环境收紧，将 1.7 GW 卡特彼勒设备订单及安装工程能力以 34 亿美元直接转让给原定买电客户 Anthropic。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 机构官网（OnePWR Solutions）：[机构／作者主页](https://www.onepwrsolutions.com/) · 登记对象 `digest-publisher-9ca56c021fb1350fa8a9898f` — • 总部位于德克萨斯州圣安东尼奥的交钥匙（Turnkey）分布式微电网与表后主力电源开发商；联合创始人兼首席商务官 Antti Ekqvist 曾任卡特彼勒全球海事与离岸业务总监及内部“资产金融解决方案（AFS）”大型机组预定计划核心架构师。 • 凭借核心高层资源于 2024 年锁定卡特彼勒 1.7 GW 机组排产位，并于 2026 年 3 月联合卡特彼勒与 Vero3 宣布 500 MW 低碳数据中心电源项目；2026 年 9 月因开发商融资环境收紧，将 1.7 GW 卡特彼勒设备订单及安装工程能力以 34 亿美元直接转让给原定买电客户 Anthropic。
+  - 机构官网（OnePWR Solutions）：[机构／作者主页](https://www.onepwrsolutions.com/) · 登记对象 `digest-publisher-9ca56c021fb1350fa8a9898f`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -23,16 +23,16 @@
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
-### 🖍️ 摘录与批注：《Anthropic 为什么要亲自下场买发电机？》（1 条）
+### 🖍️ 摘录与批注：《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美…》（1 条）
 
-关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
+关联文章：[《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
 > “SpaceX 旗下的 xAI 今年早些时候花 20 亿美元买了移动式燃气轮机，在斗山的H级燃机没有一个商运业绩的情况下，就下了12台380MW燃机订单，在十月更加给FTAI下了1GW的订单；Alphabet 在2025 年底收购了能源开发商 Intersect；Anthropic这次没有买整家公司，也没有只买设备，而是直接承接了一批早已排好产的订单。三种方式，同一个逻辑：把电掌握在自己手里。”
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Anthropic 为什么要亲自下场买发电机？](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
+### [Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
 2026-11-10 · 来源：Anthropic S-1/A · FT & Caterpillar 披露 · 状态：有来源缺口
 
@@ -50,17 +50,17 @@
 
 ## 4. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《Anthropic 为什么要亲自下场买发电机？》
+### 💬 追问与核查：《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美…》
 
 - 这些新闻我都没了解过，去补充细节+梳理一下其他店里相关收购/大额订单
 
-关联文章：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
+关联文章：[《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
-> 追查结论摘要：Anthropic 1.7 GW 燃机排产槽位承接与 AI 算力自建电力架构（核心定义）：Anthropic 通过直接受让开发商 OnePWR Solutions 在卡特彼勒（Caterpillar）预锁定的 1.7 GW 重型燃气发电设备排产槽位与 EPC 安装权，在不并购开发商实体的前提下绕过 2029–2030 年的设备交付排队与中间商融资瓶颈，与 xAI 分级采购移动/H 级/航改燃机、Alphabet 整平台收购 Intersect Power 共同构成 AI 算力…
+> 追查结论摘要：观点：Anthropic 斥资 \$3.4B 承接 OnePWR 的 1.7 GW 卡特彼勒燃机排产槽位，本质是以自身 \$146.6B 强流动性替代非投资级开发商承担尾款信用，把 2029–2030 年供应链排期拉回 2026–2028 年窗口，但最终瓶颈正从设备制造转向天然气管道审批与电网成本分摊监管。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
-- `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
+- `not_disclosed`：Anthropic 以 34 亿美元从 OnePWR Solutions 承接的 1.7 GW 卡特彼勒（Caterpillar）发电设备订单中，具体燃气往复式内燃机（Cat G3520/CG260）与工业燃气轮机（Solar Turbines Titan 130/250/350）的精确台数配比、最终落地的州/郡选址坐标以及配套天然气支线管道供气协议尚未在 Form S-1/A 或 FT 报道中公开披露。（关联：[《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
+- `not_disclosed`：FTAI Aviation 旗下合资公司 J&F Power Systems 签署的 14.65 亿美元 Mod-1（25MW CFM56 航改燃机）主供货协议及超 100 台在手订单中，官方公告以“头部国际云服务商/超大规模算力方”隐去客户实名；xAI 1GW（约 40 台）份额的具体批次交付排期与单台全包租赁/买断价格细则未在 SEC 10-Q 中单列披露。（关联：[《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)）
 
-- [《Anthropic 为什么要亲自下场买发电机？》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。
+- [《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)：完成《Anthropic 为什么要亲自下场买发电机？》的一手溯源（/r）与北美 AI 算力巨头电力收购及大额燃机/电源订单全景梳理（/w）：（1）核实 Anthropic 2026-11-02 Form S-1/A 财务与 8,954 亿美元算力承诺结构，以及 2026 年 9 月下旬以 34 亿美元（\$2,000/kW）承接德州 OnePWR Solutions 两年前锁定的 1.7 GW 卡特彼勒排产槽位与安装工程；（2）完整还原 xAI 三笔燃机动作（SpaceX S-1 披露的 20 亿美元移动燃机直采 + FTC 披露的超 10 亿美元收购 APR Energy 1.1GW TM2500 车队 + Solaris 合资；韩国斗山 2+3+7=12 台 380MW DGT6-300H S2 重型燃机共 4.56 GW 订单并严格区分 270MW S1 金浦 1.5 万小时业绩与 380MW S2 零商运业绩；FTAI Power 联合杰瑞将波音/空客退役 CFM56 航空发动机改制为 25MW Mod-1 航改燃机并获 1GW 大单）；（3）还原 Alphabet 47.5 亿美元现金+承债收购 Intersect Power（2025.12 签约、2026.03 交割）的资产剥离结构，并构建北美九大算力方电力并购与设备订单对比矩阵。

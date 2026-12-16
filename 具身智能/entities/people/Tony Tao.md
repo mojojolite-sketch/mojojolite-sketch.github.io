@@ -22,7 +22,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)
+### [CMU Pixel-UMI 拆解：环境感知全身重定向与离线人类示范的力学边界](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)
 
 2026-11-06 · 来源：arXiv:2611.03647 · Pixel-UMI · 状态：有来源缺口
 
@@ -48,13 +48,27 @@
 - DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies（Jason Jingzhou Liu）· [原站](https://arxiv.org/abs/2505.07813v2) · [本地原件](../../../../raw/2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb) · 版本 `digest-material-2b920dcaf1600a1340464be516bfc8a46f105935f447928236cbf4c9e5b51abb@1`
   > 【信源巡检核心摘要】 Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. — 原文提取
 
+### FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning
+
+2025-02-24 · 来源：arXiv:2502.17432 · FACTR · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2502.17432v2) · [本地原件](../../../../raw/7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c) · 固定版本 `digest-material-7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c@1`
+
+> 【信源巡检核心摘要】 Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution.
+
+关联一手材料：
+
+- FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning（Jason Jingzhou Liu）· [原站](https://arxiv.org/abs/2502.17432v2) · [本地原件](../../../../raw/7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c) · 版本 `digest-material-7650a410fff1213fa7a73733594960cd400b32a13fd852972a22e4d5d9d7bf5c@1`
+  > 【信源巡检核心摘要】 Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：受沙箱无外网直连约束，未能下载 arXiv:2611.03647 PDF 全文；5 类实机任务各自单项进度、w/o EAR 与 w/o REAM 消融百分点降幅、人类示范采集总条数/小时数以及伴随硬件 Pixel（arXiv:2611.03648）逐关节自由度与相机 BOM 未能直接核查。 [线索](https://arxiv.org/abs/2611.03647)（关联：[《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)）
-- `not_disclosed`：当前公开摘要与技术拆解未披露在线 DAgger 阶段人类实时干预步数占比与单任务平均纠偏工时，尚无法量化核算相对于纯真机遥操作的端到端采集降本倍率。 [线索](https://arxiv.org/abs/2611.03647)（关联：[《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)）
+- `unavailable`：受沙箱无外网直连约束，未能下载 arXiv:2611.03647 PDF 全文；5 类实机任务各自单项进度、w/o EAR 与 w/o REAM 消融百分点降幅、人类示范采集总条数/小时数以及伴随硬件 Pixel（arXiv:2611.03648）逐关节自由度与相机 BOM 未能直接核查。 [线索](https://arxiv.org/abs/2611.03647)（关联：[《CMU Pixel-UMI 拆解：环境感知全身重定向与离线人类示范的力学边界》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)）
+- `not_disclosed`：当前公开摘要与技术拆解未披露在线 DAgger 阶段人类实时干预步数占比与单任务平均纠偏工时，尚无法量化核算相对于纯真机遥操作的端到端采集降本倍率。 [线索](https://arxiv.org/abs/2611.03647)（关联：[《CMU Pixel-UMI 拆解：环境感知全身重定向与离线人类示范的力学边界》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)）
 
-- [《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)：已通过 search\_web 核验 arXiv:2611.03647《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》核心机制（EAR、延迟校准动作分配、REAM 与在线 DAgger）、5 类任务 87.0% 平均任务进度及伴随平台 Pixel（arXiv:2611.03648，\<\$15,000 轮式双臂硬件），并与库内 Ropedia Xperience 2（arXiv:2611.17060）、Maxinsights 与 UMI-Live（arXiv:2610.39385）完成四方路线横比。
+- [《CMU Pixel-UMI 拆解：环境感知全身重定向与离线人类示范的力学边界》](../../blogs/Pixel-UMI_%20Learning%20Environment-Aware%20Whole-Body%20Manipulation%20from%20Sensorized%20Human%20Demonstrations.md)：已通过 search\_web 核验 arXiv:2611.03647《Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations》核心机制（EAR、延迟校准动作分配、REAM 与在线 DAgger）、5 类任务 87.0% 平均任务进度及伴随平台 Pixel（arXiv:2611.03648，\<\$15,000 轮式双臂硬件），并与库内 Ropedia Xperience 2（arXiv:2611.17060）、Maxinsights 与 UMI-Live（arXiv:2610.39385）完成四方路线横比。
 - 《DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies》：Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. While teleoperation provides high-fidelity datasets,…
+- 《FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning》：Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. However, this force information, which is readily available in most robot arms, is not commonly used in teleoperation and policy learnin…

@@ -54,7 +54,8 @@ origin_domain: "sec"
 ## 承销团分工与法律受托架构
 
 - 联席主承销商与账簿管理人合计包销 70.01%：BofA Securities, Inc.（23.34%）、Citigroup Global Markets Inc.（23.34%，兼任结算与交付代理）与 MUFG Securities Americas Inc.（23.33%）。
-- 其余 29.99% 由 18 家副承销商分担，单家份额介于 0.53% 至 2.52%（含 BNP Paribas、HSBC、ING、Lloyds、TD Securities、U.S. Bancorp Investments 各 2.52%，Academy Securities 2.39%，Commerz Markets 1.86%，BBVA、Scotia Capital、Standard Chartered、Wells Fargo 各 1.59%，ANZ、ICBC Standard Bank、Mischler、Santander 各 0.80%，Itau BBA 与 Westpac 各 0.53%）。
+- 其余 29.99% 由 18 家副承销商分担，单家份额介于 0.53% 至 2.52%（含 BNP Paribas、HSBC、ING、Lloyds、TD Securities、U.S. Bancorp Investments 各 2.52%，Academy Securities 2.39%，Commerz Markets 1.86%。
+- 续前：BBVA、Scotia Capital、Standard Chartered、Wells Fargo 各 1.59%，ANZ、ICBC Standard Bank、Mischler、Santander 各 0.80%，Itau BBA 与 Westpac 各 0.53%）。
 - 受托与法律保障：依据 2023-03-29 签署的信托契约，U.S. Bank Trust National Association 担任受托人、浮息计算代理及汇率代理；Sidley Austin LLP 出具 Exhibit 5.1 法律意见书，确认票据在纽约州法与特拉华州公司法下构成有效且具约束力的债务义务。
 - 挂牌说明：Form 8-K 封面列示的 New York Stock Exchange 挂牌证券为既有 Series K 4.850% 2029 年到期票据（代码 CAT/29），本次 Series L 两笔票据未申请纽交所上市。
 
@@ -63,9 +64,12 @@ origin_domain: "sec"
 结合辅助信源 Q3 2026 Form 10-Q（截至 2026-09-30），本次 10 亿美元发债对应金融资产端稳步扩张与信用减值抬升背景下的常规负债久期管理：
 
 - 盈利与信用减值：2026 年前三季度总营收 \$2,959M（同比增 10.2%，其中零售融资 \$1,476M、经营租赁 \$718M、批发融资 \$621M），归母净利润 \$434M（上年同期 \$401M）；同期利息支出升至 \$1,127M（上年同期 \$1,025M），信用损失准备金显著走高，Q3 单季为 \$68M（上年同期 \$34M），前三季度达 \$138M（上年同期 \$82M）。
-- 负债结构演变：截至 2026-09-30，公司总资产 \$41,361M（净融资应收款 \$35,971M，减值准备 \$332M），股东权益 \$3,694M；总借款 \$36,077M（较 2025 年末 \$33,641M 增加 \$2.44B），其中中期票据净额 \$28,958M（占比 80.3%）、商业票据 \$4,717M（较 2025 年末 \$5,408M 压降 \$691M）、应付母公司 Caterpillar Inc. 借款 \$1,526M。
-- 到期墙与流动性护城河：2026 年前三季度公司新发中期票据 \$10.02B、赎回 \$7.12B；截至 2026-09-30 的中期票据到期分布为 2026 年余下 \$1,378M、2027 年 \$8,664M、2028 年 \$9,918M、2029 年 \$7,189M、2030 年 \$448M 及以后 \$1,494M（公允价值调整 -\$133M）。本工作台推断，本次发行 2028 年到期 10 亿美元票据后，2028 年到期墙将升至约 \$10.92B，同步替代短期商业票据以锁定两年期融资利差。
-- 评级与母公司兜底：Fitch 与 Moody's 维持 high-A 债务评级，S&P 维持 mid-A 评级；母公司 Caterpillar Inc. 与其签有支持协议，承诺维持唯一股东地位并在特定财务比率触发时提供资金注资。此外，母子公司于 2026 年 8 月续签合计 \$11.50B 全球银团循环授信（364 天期 \$3.50B、3 年期 \$3.00B、5 年期 \$5.00B），其中分配予金融子公司的可用额度达 \$8.63B。
+- 负债结构演变：截至 2026-09-30，公司总资产 \$41,361M（净融资应收款 \$35,971M，减值准备 \$332M），股东权益 \$3,694M；
+- 续前：总借款 \$36,077M（较 2025 年末 \$33,641M 增加 \$2.44B），其中中期票据净额 \$28,958M（占比 80.3%）、商业票据 \$4,717M（较 2025 年末 \$5,408M 压降 \$691M）、应付母公司 Caterpillar Inc. 借款 \$1,526M。
+- 到期墙与流动性护城河：2026 年前三季度公司新发中期票据 \$10.02B、赎回 \$7.12B；截至 2026-09-30 的中期票据到期分布为 2026 年余下 \$1,378M、2027 年 \$8,664M、2028 年 \$9,918M、2029 年 \$7,189M、2030 年 \$448M 及以后 \$1,494M（公允价值调整 -\$133M）。
+- 续前：本工作台推断，本次发行 2028 年到期 10 亿美元票据后，2028 年到期墙将升至约 \$10.92B，同步替代短期商业票据以锁定两年期融资利差。
+- 评级与母公司兜底：Fitch 与 Moody's 维持 high-A 债务评级，S&P 维持 mid-A 评级；母公司 Caterpillar Inc. 与其签有支持协议，承诺维持唯一股东地位并在特定财务比率触发时提供资金注资。
+- 续前：此外，母子公司于 2026 年 8 月续签合计 \$11.50B 全球银团循环授信（364 天期 \$3.50B、3 年期 \$3.00B、5 年期 \$5.00B），其中分配予金融子公司的可用额度达 \$8.63B。
 
 ## 交叉核查与口径边界
 
@@ -100,6 +104,6 @@ origin_domain: "sec"
 
 - `not_disclosed`：Form 8-K 与第 8、9 号定价补充文件未披露本次 10 亿美元净募资额在偿还商业票据、补充营运资金或特定设备融资投放之间的具体分配比例。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm)
 - `not_disclosed`：Q3 2026 Form 10-Q 仅披露 Fitch 与 Moody's 为 high-A 区间、S&P 为 mid-A 区间，未在财报正文列明各评级机构对应的具体子级符号及本次单笔票据的独立评级。 [线索](https://www.sec.gov/Archives/edgar/data/764764/000076476426000030/cfsc-20260930.htm)
-- `unverified_claim`：实体关系入库跳过 (Caterpillar Financial Services Corporation --affiliated\_with--\> Caterpillar Inc.)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
+- `pending_verification`：实体关系入库跳过 (Caterpillar Financial Services Corporation --affiliated\_with--\> Caterpillar Inc.)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）
 
 [返回赛道总览](../赛道总览.md#digest-68325e7ac170e30d) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

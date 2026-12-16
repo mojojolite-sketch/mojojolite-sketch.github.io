@@ -66,6 +66,19 @@
 - Tutor Intelligence and the Next Age of Machines（Tutor Intelligence）· [原站](https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines) · [本地原件](../../../../raw/617262c443c256815dc7ca5202259447fcb331bc518965d3a5fbb3857f1be26a) · 版本 `digest-material-617262c443c256815dc7ca5202259447fcb331bc518965d3a5fbb3857f1be26a@1`
   > Co-Founder and CEO Josh Gruenstein on the origin of Tutor, breaking the robot intelligence bottleneck, and building a more abundant future in the next age of machines. — 原文提取
 
+### Building a 100-Robot Data Factory Toward Factory-Ready AI
+
+2026-04-30 · 来源：Tutor Intelligence · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai) · [本地原件](../../../../raw/bef0e12446391cd2b7abfd0e3c9dfdfac3282c4c024db47269bff44cb01a8a70) · 固定版本 `digest-material-bef0e12446391cd2b7abfd0e3c9dfdfac3282c4c024db47269bff44cb01a8a70@1`
+
+> 【信源巡检核心摘要】 Announcement of Data Factory 1 (DF1) in Watertown, Massachusetts—a 100-robot farm of Sonny bimanual manipulators—alongside early results for TI-0, Tutor's vision-language-action model trained entirely on DF1 data.
+
+关联一手材料：
+
+- Building a 100-Robot Data Factory Toward Factory-Ready AI（Tutor Intelligence）· [原站](https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai) · [本地原件](../../../../raw/bef0e12446391cd2b7abfd0e3c9dfdfac3282c4c024db47269bff44cb01a8a70) · 版本 `digest-material-bef0e12446391cd2b7abfd0e3c9dfdfac3282c4c024db47269bff44cb01a8a70@1`
+  > 【信源巡检核心摘要】 Announcement of Data Factory 1 (DF1) in Watertown, Massachusetts—a 100-robot farm of Sonny bimanual manipulators—alongside early results for TI-0, Tutor's vision-language-action model trained entirely on DF1 data. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -84,3 +97,4 @@
 - [《Robotics Hype vs. Reality | YC Paper Club》](../../blogs/Robotics%20Hype%20vs.%20Reality%20_%20YC%20Paper%20Club.md)：已对齐 YC Paper Club 剑桥首场官方视频元数据及四位讲者对应的上游论文与技术报告（Harvard RAX arXiv:2610.22496、Waddle Labs Waddle-1 公开披露、Tutor Intelligence TI-0.1/TRACE 报告、MIT CSAIL Joga 项目文档）。
 - [《Investing in Tutor Intelligence》](../../blogs/Investing%20in%20Tutor%20Intelligence.md)：已通过 search\_web 穿透核验 a16z 官方发布《Investing in Tutor Intelligence》（Raghu Raghuram、Martin Casado、Jamie Sullivan）及 Business Wire、Forbes、The Robot Report 融资披露（B 轮 \$75M、累计 \$117M、8 小时部署、2027 年底前 1,000+ 台合同目标、Sonny/Cassie 按小时或按件收费），并与库内 Path Robotics、Scale VP 部署层分析及 Eidon AI 停摆复盘完成对照。
 - [《Tutor Intelligence and the Next Age of Machines（Tutor Intelligence 与机器新时代）》](../../blogs/Tutor%20Intelligence%20and%20the%20Next%20Age%20of%20Machines.md)：已从 tutorintelligence.com 拉取《Tutor Intelligence and the Next Age of Machines》完整一手正文（9,536 字符），并与库内 a16z 投资专文（Investing in Tutor Intelligence）、Path Robotics 与 Eidon AI 复盘完成交叉核对。拆解澄清了创始人 Josh Gruenstein 与 Alon Kosowsky-Sachs 将「远程人类导师先于完全自主上线」设计为数据飞轮起点的方法论，并标明算量分母与人机比未披露边界。
+- 《Building a 100-Robot Data Factory Toward Factory-Ready AI》：Announcement of Data Factory 1 (DF1) in Watertown, Massachusetts—a 100-robot farm of Sonny bimanual manipulators—alongside early results for TI-0, Tutor's vision-language-action model trained entirely on DF1 data.

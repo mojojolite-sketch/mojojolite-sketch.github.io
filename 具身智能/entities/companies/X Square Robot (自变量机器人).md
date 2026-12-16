@@ -25,7 +25,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [具身行业，终于等来了自己的通用智能时刻](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)
+### [自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层框架、XInfer 15 ms 推理与旗舰真机缺口](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)
 
 2026-11-24 · 来源：X Square Robot (自变量机器人) · WALL-OSS-1.0 Technical Blog · 状态：有来源缺口
 
@@ -72,20 +72,20 @@
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《具身行业，终于等来了自己的通用智能时刻》
+### 💬 追问与核查：《自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层…》
 
 - 标题党？
 
-关联文章：[《具身行业，终于等来了自己的通用智能时刻》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)
+关联文章：[《自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层框架、XInfer 15 ms 推理与旗舰真机缺口》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)
 
-> 追查结论摘要：WALL-OSS-1.0 与 XR Harness 全栈体系是什么（核心定义）：X Square Robot（自变量机器人）围绕视觉-语言-动作策略 WALL-OSS-1.0、云端 MaaS 接口 WALL-API-1.0、三层具身智能体框架 XR Harness 与高并发推理引擎 XInfer 构建的软硬协同交付栈，工程机制上通过 System 2 任务规划、System 1 VLA 动作块（Action Chunk）协调与 System 0 硬件协议解耦，试图弥合实验室单…
+> 追查结论摘要：观点：X Square Robot（自变量机器人）此次发布的实质工程进展在于可复现的轻量化基础设施链路（XR Harness 三层解耦 + XInfer 将 2B Nano 单卡延迟压至 15.1–20.1 ms 与 2,231 parcels/h），但旗舰权重、训练数据量与商业定价未披露且 4B Lite 仅限仿真，将其定性为「通用智能时刻」缺乏真机一手实证。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：自变量官方博客（x2robot.com/blog/wall-oss-1）未披露 WALL-OSS-1.0 旗舰版参数量（仅公开 Lite 为 4B、Nano 为 2B）、总预训练小时数、接管数据具体小时数及 WALL-API-1.0 商用定价方案。 [线索](https://x2robot.com/blog/wall-oss-1)（关联：[《具身行业，终于等来了自己的通用智能时刻》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)）
-- `not_disclosed`：截至 2026-11-24，x-square-robot 在 Hugging Face 尚未放出 WALL-OSS-1.0 旗舰版、Gen 与 AR 模型权重，亦未登陆 RoboDojo-RealWorld 18 项真机官方榜单进行第三方复现检验。 [线索](https://huggingface.co/x-square-robot)（关联：[《具身行业，终于等来了自己的通用智能时刻》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)）
+- `not_disclosed`：自变量官方博客（x2robot.com/blog/wall-oss-1）未披露 WALL-OSS-1.0 旗舰版参数量（仅公开 Lite 为 4B、Nano 为 2B）、总预训练小时数、接管数据具体小时数及 WALL-API-1.0 商用定价方案。 [线索](https://x2robot.com/blog/wall-oss-1)（关联：[《自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层框架、XInfer 15 ms 推理与旗舰真机缺口》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)）
+- `not_disclosed`：截至 2026-11-24，x-square-robot 在 Hugging Face 尚未放出 WALL-OSS-1.0 旗舰版、Gen 与 AR 模型权重，亦未登陆 RoboDojo-RealWorld 18 项真机官方榜单进行第三方复现检验。 [线索](https://huggingface.co/x-square-robot)（关联：[《自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层框架、XInfer 15 ms 推理与旗舰真机缺口》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)）
 - `unavailable`：原卡片链接 StreetInsider 与规范新闻稿来源 GlobeNewswire（2026-11-23）均触发 Cloudflare 403 反机器人验证未能直抓 HTML 原文；已穿透至自变量官方技术博客 x2robot.com/en/blog/wall-oss-1 与 /blog/wall-oss-1 全量原文、第三方新闻摘要 robotico.market 及全部官方 GitHub/Hugging Face/API 文档完成交叉补齐。 [线索](https://www.globenewswire.com/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html)（关联：[《\[未决问题核验\] 自变量机器人 WALL-OSS-1.0 / WALL-API-1.0 一手发布核查（回应“标题党？”）》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md)）
 - `not_disclosed`：官方博客与新闻通稿均未披露 WALL-OSS-1.0 旗舰模型的具体参数量（仅公开 Lite 为 4B、Nano 为 2B、WM-2.0 为 9B+Wan2.2）、总预训练与接管数据绝对小时数、WALL-API-1.0 商业化定价/配额 SLA，且截至 2026-11-26 旗舰、2B Nano、Gen 与 AR 模型权重尚未在 Hugging Face 或 wall-x 主分支开源释放。 [线索](https://huggingface.co/x-square-robot)（关联：[《\[未决问题核验\] 自变量机器人 WALL-OSS-1.0 / WALL-API-1.0 一手发布核查（回应“标题党？”）》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md)）
 
-- [《具身行业，终于等来了自己的通用智能时刻》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)：已穿透至自变量机器人 WALL-OSS-1.0 官方博客文本与全部嵌入式交互图谱（x2robot.com/blog/wall-oss-1）、WALL-API-1.0 官方开发文档、X-Square-Robot 官方 GitHub 仓库（wall-x、xr\_harness、xinfer）、Hugging Face 全系模型卡（wall-oss-1.0-lite-robodojo 等）、ManipArena（arXiv:2603.28545）、RoboDojo（arXiv:2607.04434 及 robodojo-benchmark.com 2026-11-18 完整榜单源码）、X2Real（arXiv:2609.27449）及 XInfer（arXiv:2611.14969）；同步对照本库 Pi API Beta 与 RoboAPI 完成「标题党？」/r 全量定量审计。量子位（QbitAI）推文退居触发线索；旗舰版参数规模、总训练小时数与接管数据绝对时长因官方未披露登记为 not\_disclosed 缺口。
+- [《自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层框架、XInfer 15 ms 推理与旗舰真机缺口》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)：已穿透至自变量机器人 WALL-OSS-1.0 官方博客文本与全部嵌入式交互图谱（x2robot.com/blog/wall-oss-1）、WALL-API-1.0 官方开发文档、X-Square-Robot 官方 GitHub 仓库（wall-x、xr\_harness、xinfer）、Hugging Face 全系模型卡（wall-oss-1.0-lite-robodojo 等）、ManipArena（arXiv:2603.28545）、RoboDojo（arXiv:2607.04434 及 robodojo-benchmark.com 2026-11-18 完整榜单源码）、X2Real（arXiv:2609.27449）及 XInfer（arXiv:2611.14969）；同步对照本库 Pi API Beta 与 RoboAPI 完成「标题党？」/r 全量定量审计。量子位（QbitAI）推文退居触发线索；旗舰版参数规模、总训练小时数与接管数据绝对时长因官方未披露登记为 not\_disclosed 缺口。
 - [《\[未决问题核验\] 自变量机器人 WALL-OSS-1.0 / WALL-API-1.0 一手发布核查（回应“标题党？”）》](../../blogs/%5B%E6%9C%AA%E5%86%B3%E9%97%AE%E9%A2%98%E6%A0%B8%E9%AA%8C%5D%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20WALL-OSS-1.0%20_%20WALL-API-1.0%20%E4%B8%80%E6%89%8B%E5%8F%91%E5%B8%83%E6%A0%B8%E6%9F%A5%EF%BC%88%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A0%87%E9%A2%98%E5%85%9A%EF%BC%9F%E2%80%9D%EF%BC%89.md)：已穿透 GlobeNewswire 2026-11-23 发布摘要（StreetInsider 与 GlobeNewswire 原链均遇 Cloudflare 403 反爬拦截，经 syndicated 新闻摘要 robotico.market 交叉验证）、自变量官方技术博客中英文全量正文与全部核心贡献者/参考文献（x2robot.com/en/blog/wall-oss-1 与 /blog/wall-oss-1）、WALL-API-1.0 开发者文档（wss://maas-api.x2robot.com/v1/vla/wallx）、GitHub 全部关联仓（wall-x、xr-harness、xinfer、x2real、policy-space）以及 Hugging Face 模型卡与 config.json 权重结构（wall-oss-1.0-lite-robodojo、wall-oss-1.0-lite-robodojo-base、wall-wm-2.0-robodojo），截至 2026-11-26 完成对「标题党？」的实时一手复核。

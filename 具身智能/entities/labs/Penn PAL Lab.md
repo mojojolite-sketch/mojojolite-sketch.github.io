@@ -14,7 +14,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [0营收估值200亿美元，具身版OpenAI又融10亿美元](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)
+### [Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)
 
 2026-10-28 · 来源：Physical Intelligence (arXiv:2604.15483) · Bloomberg · Penn PAL Lab · 状态：有来源缺口
 
@@ -34,7 +34,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
-- `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `unavailable`：Bloomberg 原报道（2026-10-27）及 Physical Intelligence 自身尚未公布正式融资交割公告与经审计财务报表；\$1B 融资额、\$20B 投后估值与零营收目前仅属洽谈期媒体转述与条件估值，不能登记为已交割实际值。（关联：[《Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `not_disclosed`：Pi API Beta 商业化定价梯度、内部合作伙伴所谓 96.4% 单班次自主率的具体工位样本量与硬件成本结构均未公开披露；2026-05 传闻的 \$11.5B 轮次亦未获 PI 官方公开确认。（关联：[《Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 
-- [《0营收估值200亿美元，具身版OpenAI又融10亿美元》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)：在无原始交割公告条件下保留 \$1B/\$20B 洽谈期缺口，同步抓取 π0.7 官方 arXiv:2604.15483 论文、Penn PAL Lab 300+ 次独立实测（平均进度 42.3%）与 HumanoidMegaHub 历次估值对照完成交叉复核。
+- [《Physical Intelligence 拟按 200 亿美元估值融资 10 亿美元：π0.7 技术跃迁与商业闭环博弈》](../../blogs/0%E8%90%A5%E6%94%B6%E4%BC%B0%E5%80%BC200%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%B7%E8%BA%AB%E7%89%88OpenAI%E5%8F%88%E8%9E%8D10%E4%BA%BF%E7%BE%8E%E5%85%83.md)：在无原始交割公告条件下保留 \$1B/\$20B 洽谈期缺口，同步抓取 π0.7 官方 arXiv:2604.15483 论文、Penn PAL Lab 300+ 次独立实测（平均进度 42.3%）与 HumanoidMegaHub 历次估值对照完成交叉复核。

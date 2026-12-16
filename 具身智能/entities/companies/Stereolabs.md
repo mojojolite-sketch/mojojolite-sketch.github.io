@@ -25,7 +25,7 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [Ouster推物理AI新品，股价大涨](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)
+### [Ouster 子公司 Stereolabs 发布 ZED Box 2 系列：Orin NX 与 AGX Thor 双线捆绑物理 AI 感知算力](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)
 
 2026-10-28 · 来源：Ouster · Stereolabs 官方新闻稿 · 状态：有来源缺口
 
@@ -47,7 +47,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：Ouster 与 Stereolabs 均未披露 ZED Box 2 系列在 Jetson 模块采购后的单台硬件毛利率、2026Q4 首批预售出货量，以及 Max T4000/T5000 机型的整机实测重量（官方商城仍标注 Coming soon）。 [线索](https://www.stereolabs.com/store/products/zed-box-2)（关联：[《Ouster推物理AI新品，股价大涨》](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)）
-- `not_disclosed`：官方新闻稿未给出 ZED Box 2 Max 在 1,200/2,070 FP4 TFLOPS 标称算力下运行具身 VLA 模型的真实端侧帧率（Hz）、FP4 量化精度损失评估及 250W 满载热稳态噪音与降频阈值实测报告。 [线索](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision)（关联：[《Ouster推物理AI新品，股价大涨》](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)）
+- `not_disclosed`：Ouster 与 Stereolabs 均未披露 ZED Box 2 系列在 Jetson 模块采购后的单台硬件毛利率、2026Q4 首批预售出货量，以及 Max T4000/T5000 机型的整机实测重量（官方商城仍标注 Coming soon）。 [线索](https://www.stereolabs.com/store/products/zed-box-2)（关联：[《Ouster 子公司 Stereolabs 发布 ZED Box 2 系列：Orin NX 与 AGX Thor 双线捆绑物理 AI 感知算力》](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)）
+- `not_disclosed`：官方新闻稿未给出 ZED Box 2 Max 在 1,200/2,070 FP4 TFLOPS 标称算力下运行具身 VLA 模型的真实端侧帧率（Hz）、FP4 量化精度损失评估及 250W 满载热稳态噪音与降频阈值实测报告。 [线索](https://ouster.gcs-web.com/news-releases/news-release-details/stereolabs-launches-zed-box-2-series-physical-ai-and-vision)（关联：[《Ouster 子公司 Stereolabs 发布 ZED Box 2 系列：Orin NX 与 AGX Thor 双线捆绑物理 AI 感知算力》](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)）
 
-- [《Ouster推物理AI新品，股价大涨》](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)：已核对 Ouster / Stereolabs 于 2026-10-27 07:00 通过 Business Wire 发布的 15,926 字符英文官方新闻稿，并新抓回 Stereolabs 官方商城 ZED Box 2 / Max T4000 / Max T5000 实时规格与美元标价快照（\$1,799 / \$2,149 / \$5,999 / \$7,999，补充触发稿遗漏的 80W vs 250W 功耗与主动散热边界）；独立交叉核实 Ouster (Nasdaq: OUST，同步纠偏前序档案局部 NYSE 误标) 2026-02-04 收购 Stereolabs 对价（约 \$35M 现金 + 180 万股）、2026-10-27 股价收涨 +10.37%（\$32.79）及 2026-11-03 发布的 Q3 2026 业绩（营收 \$59.33M、+50% YoY、47% Non-GAAP 毛利率、\>27,000 台套出货），并揭示 157 TOPS（INT8）与 2,070 FP4 TFLOPS 跨精度算力口径差异；ZED Box 2 系列单线毛利率与首批客户批量订单量保留未披露缺口。
+- [《Ouster 子公司 Stereolabs 发布 ZED Box 2 系列：Orin NX 与 AGX Thor 双线捆绑物理 AI 感知算力》](../../blogs/Ouster%E6%8E%A8%E7%89%A9%E7%90%86AI%E6%96%B0%E5%93%81%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%A4%A7%E6%B6%A8.md)：已核对 Ouster / Stereolabs 于 2026-10-27 07:00 通过 Business Wire 发布的 15,926 字符英文官方新闻稿，并新抓回 Stereolabs 官方商城 ZED Box 2 / Max T4000 / Max T5000 实时规格与美元标价快照（\$1,799 / \$2,149 / \$5,999 / \$7,999，补充触发稿遗漏的 80W vs 250W 功耗与主动散热边界）；独立交叉核实 Ouster (Nasdaq: OUST，同步纠偏前序档案局部 NYSE 误标) 2026-02-04 收购 Stereolabs 对价（约 \$35M 现金 + 180 万股）、2026-10-27 股价收涨 +10.37%（\$32.79）及 2026-11-03 发布的 Q3 2026 业绩（营收 \$59.33M、+50% YoY、47% Non-GAAP 毛利率、\>27,000 台套出货），并揭示 157 TOPS（INT8）与 2,070 FP4 TFLOPS 跨精度算力口径差异；ZED Box 2 系列单线毛利率与首批客户批量订单量保留未披露缺口。

@@ -26,23 +26,33 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 [本地原件归档](../../../raw/dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a) · 固定材料版本 `digest-material-dd686779c6e5d0fb7501c14cf68ee98e12dccb439c138679fd2ed54b54eb3f2a@1` · [一手原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md)
 
-### 定义、背景归属与实证边界
+## 观点
+- 观点：在 66 任务各 10 次固定试验、100 次调用封顶（`medium` 推理）下，GPT-6.2 Astra 录得 Core-50 9.20%（46/500，211 次触上限）、Transfer-16 3.13%（5/160，69 次触上限）、All 66 7.73%（51/660，280 次触上限，660 局与 1,980 段视频通过审计）。
+- 续前：边界在于等 API 时仿真暂停、全量仅跑 `ROKAE AR5-08 + Wuji Hand 1 + PhysX`，且未披露 token 用量与美元开销。
+- 定义：本篇解析清华大学 C3I 实验室与自然意志在 [TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md) 公布的 `gpt-6.2-astra` 零样本灵巧操作全量评测及 `1ba76dd` 榜单更新——在不微调与零示范下。
+- 续前：通过 `move_eef` 直接输出双掌位姿与最多 40 路指关节目标，测量通用多模态推理在 20-DoF 五指物理操作中的上限与调用预算约束。
+- 背景与归属：数据由 HandsOn 基准团队（清华大学 C3I 与 Nature Will）于 2026-11-28 发布并在 11-30（commit `1ba76dd`）升级榜单审计规则，属「HandsOn team」官方实测（团队自研闭源 Natura-1 与 OpenAI API 及开源 VLA/WAM 形成直接路线对照）。
 
-- ==定义==：本篇解析清华大学 C3I 实验室与自然意志在 [TsinghuaC3I/HandsOn](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md) 公布的 `gpt-6.2-astra` 零样本灵巧操作全量评测及 `1ba76dd` 榜单更新——在不微调与零示范下，通过 `move_eef` 直接输出双掌位姿与最多 40 路指关节目标，测量通用多模态推理在 20-DoF 五指物理操作中的上限与调用预算约束。
-- 背景与归属（口径与利益相关方披露）：数据由 HandsOn 基准团队（清华大学 C3I 与 Nature Will）于 2026-11-28 发布并在 11-30（commit `1ba76dd`）升级榜单审计规则，属「HandsOn team」官方实测（团队自研闭源 Natura-1 与 OpenAI API 及开源 VLA/WAM 形成直接路线对照）。
-- 实证与边界：在 66 任务各 10 次固定试验、100 次调用封顶（`medium` 推理）下，GPT-6.2 Astra 录得 Core-50 9.20%（46/500，211 次触上限）、Transfer-16 3.13%（5/160，69 次触上限）、All 66 7.73%（51/660，280 次触上限，660 局与 1,980 段视频通过审计）。边界在于等 API 时仿真暂停、全量仅跑 `ROKAE AR5-08 + Wuji Hand 1 + PhysX`，且未披露 token 用量与美元开销。
+### `gpt-6.2-astra` 零样本控制协议与逐任务成功剖面（核自 `results/gpt62-astra-call100.json`）
+- 观测与动作接口：模型每步接收三路 RGB 图像、实测机器人状态、任务指令、静态操作指导与执行反馈；控制器保留压缩反馈历史及最近 2 轮图像输入。`move_eef` 接口要求直接规划掌心空间位姿及最多 40 个独立手指关节目标，经 30 Hz 原生执行器执行，单局严格封顶 100 次模型调用（计费不确定的中断请求及同一局重放均消耗该局调用额度，触顶即判失败）。
+- 任务级分布高度偏态（本工作台核查 JSON 明细）：66 项任务中仅 18 项取得至少 1 次成功（Core-50 占 15 项、Transfer-16 占 3 项），其余 48 项全员 0/10。
+- 续前：Core-50 最高分集中在单步开合或简单摆放：`Open Drawers`（7/10）、`Open Micropipette Box`（5/10）、`Pour Seasonings`（5/10）、`Lift Carton`（4/10，1 次触上限）、`Orient Cup Upright`（4/10）、`Place Cup on Plate`（4/10）与 `Rotate Propeller`（4/10。
+- 续前：3 次触上限）；而 `Unfold Ruler`（1/10，7 次触上限）与 `Set Dual Knobs`（2/10，4 次触上限）大量耗尽 100 次额度。Transfer-16 成功集中在 `Orient Bottle Upright`（3/10）、`Open Trash Bin`（1/10）与组合任务 `Open Laptop and Click Mouse`（1/10，2 次触上限）。
 
-### 机制与关键数据
+### 榜单口径审计与 `1ba76dd` 提交（2026-11-30）协议变化
+- 同榜三大通用大模型口径拆解（核自 `docs/leaderboard.md` 与 `docs/fable52-results.md`）：GPT-6.2 Astra（7.73%）以清晰优势超越早先测得的 `GPT-6`（5.2% / 1.9% / 4.4%，29/660，保留了早期混合上下文与预算配置）及 `Fable 5.2`（5.2% / 1.9% / 4.4%，29/660）。
+- 续前：值得注意的是，`Fable 5.2` 原实验上限高达 500 次调用，榜单显示的 4.4% 系事后按第 100 次响应截断计算（如 `Lift Carton` trial 009 在第 179 次才成功故被截断计为失败，且快照时 656/660 完成审计、4 条运行超 100 步的轨迹仍在跑），因此三者之间属于各声明协议下的公布结果，虽在同一榜单展示，仍不能当作完全同条件的控制变量对照。
+- 提交 `1ba76dd` 工程治理：统一取消隐藏测试种子、`verify` 命令与 `verifications.json`，公开种子流改为「仅当原生 reset 在记录初始原点前抛出 `RecordingOriginStabilityError` 时跳过该候选并补测下一候选（最多两倍候选数）」。
+- 续前：外部提交通道 `handson-eval-v1` 统一标记为 Self-reported 并强制提交公开报告、代码、权重与产物校验和；同时修正 `T10`（`Lift Carton`）首帧检查对预抓取抬腕保护的误杀（Issue #13）。
 
-1. `gpt-6.2-astra` 零样本控制协议与逐任务成功剖面（核自 `results/gpt62-astra-call100.json`）：
-   - 观测与动作接口：模型每步接收三路 RGB 图像、实测机器人状态、任务指令、静态操作指导与执行反馈；控制器保留压缩反馈历史及最近 2 轮图像输入。`move_eef` 接口要求直接规划掌心空间位姿及最多 40 个独立手指关节目标，经 30 Hz 原生执行器执行，单局严格封顶 100 次模型调用（计费不确定的中断请求及同一局重放均消耗该局调用额度，触顶即判失败）。
-   - 任务级分布高度偏态（本工作台核查 JSON 明细）：66 项任务中仅 18 项取得至少 1 次成功（Core-50 占 15 项、Transfer-16 占 3 项），其余 48 项全员 0/10。Core-50 最高分集中在单步开合或简单摆放：`Open Drawers`（7/10）、`Open Micropipette Box`（5/10）、`Pour Seasonings`（5/10）、`Lift Carton`（4/10，1 次触上限）、`Orient Cup Upright`（4/10）、`Place Cup on Plate`（4/10）与 `Rotate Propeller`（4/10，3 次触上限）；而 `Unfold Ruler`（1/10，7 次触上限）与 `Set Dual Knobs`（2/10，4 次触上限）大量耗尽 100 次额度。Transfer-16 成功集中在 `Orient Bottle Upright`（3/10）、`Open Trash Bin`（1/10）与组合任务 `Open Laptop and Click Mouse`（1/10，2 次触上限）。
-2. 榜单口径审计与 `1ba76dd` 提交（2026-11-30）协议变化：
-   - 同榜三大通用大模型口径拆解（核自 `docs/leaderboard.md` 与 `docs/fable52-results.md`）：GPT-6.2 Astra（7.73%）以清晰优势超越早先测得的 `GPT-6`（5.2% / 1.9% / 4.4%，29/660，保留了早期混合上下文与预算配置）及 `Fable 5.2`（5.2% / 1.9% / 4.4%，29/660）。值得注意的是，`Fable 5.2` 原实验上限高达 500 次调用，榜单显示的 4.4% 系事后按第 100 次响应截断计算（如 `Lift Carton` trial 009 在第 179 次才成功故被截断计为失败，且快照时 656/660 完成审计、4 条运行超 100 步的轨迹仍在跑），因此三者之间属于各声明协议下的公布结果，虽在同一榜单展示，仍不能当作完全同条件的控制变量对照。
-   - 提交 `1ba76dd` 工程治理：统一取消隐藏测试种子、`verify` 命令与 `verifications.json`，公开种子流改为「仅当原生 reset 在记录初始原点前抛出 `RecordingOriginStabilityError` 时跳过该候选并补测下一候选（最多两倍候选数）」，外部提交通道 `handson-eval-v1` 统一标记为 Self-reported 并强制提交公开报告、代码、权重与产物校验和；同时修正 `T10`（`Lift Carton`）首帧检查对预抓取抬腕保护的误杀（Issue #13）。
-3. 跨库联动：与 HandsOn Newton/Wuji2 演进及 SemiAnalysis GDPx 的双重印证（本工作台核查）：
-   - 对照库内 [HandsOn 主基准](HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md) 与 [Newton + Wuji Hand 2 数据集](HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)：即便后续补充了 10,000 条 Newton/Wuji2 轨迹，官方 Newton 评测器目前仍仅接入 2 项任务且沿用 Wuji1 外观，导致本次 GPT-6.2 Astra 与全榜单 12 个条目依然全部锁死在单一 `ROKAE AR5-08 + Wuji Hand 1 + PhysX` 物理环境内，跨手型与跨引擎可迁移性尚待打通。
-   - 联动跨赛道 [SemiAnalysis GDPx](../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/GDPx_%20Measuring%20Frontier%20Model%20Capabilities%20Across%20the%20Most%20Valuable%20Domains.md) 实测：在 GDPx v1.0 涵盖 11 域 206 项长达 8 小时的原生底座任务中，`GPT-6 Astra`（使用 Codex）录得 9.6% pass@1（单任务成本高达 \$53.99）、`Fable 5.1` 录得 8.5%（\$67.16）。两者交叉印证出一个共性规律：当模型脱离短链问答进入多步状态保持（GDPx 9.6% vs HandsOn 4.4%–7.73%）时，缺乏领域执行原语仅靠通用推理循环极易在 10% 以下失速；但耐人寻味的是，在零目标示范的 Transfer-16 上，GPT-6.2 Astra 的 3.13% 反超了全部 8 个在 Core-50 上微调过的 VLA/WAM（OpenWAM 0.4%、DM0.5 0.9%、其余 0.0%），说明通用多模态语义分解能力在未见任务构造上仍有不可替代价值。
+### 跨库联动：与 HandsOn Newton/Wuji2 演进及 SemiAnalysis GDPx 的双重印证（本工作台核查）
+- 对照库内 [HandsOn 主基准](HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md) 与。
+- 续前：[Newton + Wuji Hand 2 数据集](HandsOn_%20Newton%20%2B%20Wuji%20Hand%202%20Trajectories%20Dataset%20Release.md)：即便后续补充了 10,000 条 Newton/Wuji2 轨迹，官方 Newton 评测器目前仍仅接入 2 项任务且沿用 Wuji1 外观。
+- 续前：导致本次 GPT-6.2 Astra 与全榜单 12 个条目依然全部锁死在单一 `ROKAE AR5-08 + Wuji Hand 1 + PhysX` 物理环境内，跨手型与跨引擎可迁移性尚待打通。
+- 联动跨赛道 [SemiAnalysis GDPx](../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/GDPx_%20Measuring%20Frontier%20Model%20Capabilities%20Across%20the%20Most%20Valuable%20Domains.md) 实测：在。
+- 续前：GDPx v1.0 涵盖 11 域 206 项长达 8 小时的原生底座任务中，`GPT-6 Astra`（使用 Codex）录得 9.6% pass@1（单任务成本高达 \$53.99）、`Fable 5.1` 录得 8.5%（\$67.16）。
+- 续前：两者交叉印证出一个共性规律：当模型脱离短链问答进入多步状态保持（GDPx 9.6% vs HandsOn 4.4%–7.73%）时，缺乏领域执行原语仅靠通用推理循环极易在 10% 以下失速；
+- 续前：但耐人寻味的是，在零目标示范的 Transfer-16 上，GPT-6.2 Astra 的 3.13% 反超了全部 8 个在 Core-50 上微调过的 VLA/WAM（OpenWAM 0.4%、DM0.5 0.9%、其余 0.0%），说明通用多模态语义分解能力在未见任务构造上仍有不可替代价值。
 
 ### 横向对比
 
@@ -60,7 +70,8 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 ### 观点
 
-- ==观点==：本工作台核查认为，GPT-6.2 Astra 将零样本直接指关节控制从 GPT-6 的 4.4% 推高至 7.73%（Transfer-16 由 1.9% 升至 3.13%，全榜第一），同时暴露出「高层多模态推理模型直接吐 40 维连续指关节坐标」的结构性低效——42.4%（280/660）的失败直接死于 100 次 API 调用预算耗尽；与 SemiAnalysis GDPx 中 GPT-6 Astra 仅 9.6% pass@1（\$53.99/次）交叉对齐，证明通用推理模型必须下沉为「高阶任务分解与像素/子目标规划器（System 2）」，把高频接触稳定与抓取原语（System 1）让渡给底层物理策略或可验证技能库，才能打通长程灵巧操作。
+- 观点：本工作台核查认为，GPT-6.2 Astra 将零样本直接指关节控制从 GPT-6 的 4.4% 推高至 7.73%（Transfer-16 由 1.9% 升至 3.13%，全榜第一），同时暴露出「高层多模态推理模型直接吐 40 维连续指关节坐标」的结构性低效——42.4%（280/660）的失败直接死于 100 次 API 调用预算耗尽；
+- 续前：与 SemiAnalysis GDPx 中 GPT-6 Astra 仅 9.6% pass@1（\$53.99/次）交叉对齐，证明通用推理模型必须下沉为「高阶任务分解与像素/子目标规划器（System 2）」，把高频接触稳定与抓取原语（System 1）让渡给底层物理策略或可验证技能库，才能打通长程灵巧操作。
 
 ---
 

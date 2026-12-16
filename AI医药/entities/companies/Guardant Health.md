@@ -52,7 +52,7 @@
 - Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health）· [原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html) · [本地原件](../../../../raw/2a3b4ea6a65de2574f21040ca75d20549a389ea3f20bd3a08b425d980d7ba14a) · 版本 `digest-material-2a3b4ea6a65de2574f21040ca75d20549a389ea3f20bd3a08b425d980d7ba14a@1`
   > PALO ALTO, Calif., Dec. 3, 2026 /PRNewswire/ -- Guardant Health (Nasdaq: GH), a leading precision oncology company, and D3 Bio, Inc. — 原文提取
 
-### [Guardant|癌症早筛好啊，得做啊](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+### [Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
 2026-11-10 · 来源：Guardant Health 26Q3 10-Q & NEJM ECLIPSE · 状态：已整理
 
@@ -67,7 +67,7 @@
 - Guardant Health, Inc. (NASDAQ: GH, CIK 0001576280) 2026Q3 Form 10-Q, Q3 2026 Earnings Release, Shield ECLIPSE NEJM Trial & Reveal Ultra MRD Primary Verification Dossier（U.S. Securities and Exchange Commission (SEC Form 10-Q) / Guardant Health Investor Relations / New England Journal of Medicine）· [原站](https://www.sec.gov/edgar/browse/?CIK=0001576280) · [本地原件](../../../../raw/14ab021b077c043e980947b1d0b85ec4b23584cb4338c3b1b7a66526fe6771a7) · 版本 `digest-material-14ab021b077c043e980947b1d0b85ec4b23584cb4338c3b1b7a66526fe6771a7@1`
   > - Primary Source Title: \*Guardant Health, Inc. — 原文提取
 
-### [Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)
+### [Guardant Health 2026 Q3 10-Q：总营收增 36% 至 3.61 亿美元，Shield 肠癌早筛量飙 246%](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)
 
 2026-11-04 · 来源：Guardant Health (SEC 10-Q · IR) · 状态：有来源缺口
 
@@ -83,21 +83,21 @@
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 💬 追问与核查：《Guardant|癌症早筛好啊，得做啊》
+### 💬 追问与核查：《Guardant Health 2026Q3 拆解：Shield 放量、专利…》
 
 - 穿透核查Guardant Health（NASDAQ: GH）最新SEC 10-Q财报、FDA对Shield结直肠癌血液早筛的审批与CMS医保报销定价（\$1,495 vs \$920）、ECLIPSE万人临床试验灵敏度/特异性硬指标（整体CRC 83.1%，但I期早癌仅55%–65%、癌前进展期腺瘤仅13.2%，对比Exact Sciences Cologuard Plus与GRAIL Galleri），算清三大业务（Guardant360、Reveal/Reveal Ultra MRD、Shield早筛）营收增速、毛利率、单检成本（COGS）与自由现金流转正路径。
 
-关联文章：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
+关联文章：[《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
-> 追查结论摘要：Guardant Health（NASDAQ: GH）及其 Shield / Reveal Ultra 是什么（核心定义）：Guardant Health 是以循环肿瘤 DNA（ctDNA）液体活检为核心的肿瘤诊断与筛查企业，由 Helmy Eltoukhy 与 AmirAli Talasaz 联合创立（Co-CEOs，SEC CIK 0001576280），业务横跨晚期伴随诊断（Guardant360）、术后微小残留病灶监测（Guardant Reveal / Reveal…
+> 追查结论摘要：观点：Guardant Health 2026Q3 营收增 36.1% 至 \$3.61 亿且 Shield 筛查单季放量 180.1%，但 TwinStrand 专利终审判赔超 \$2.45 亿加 6% 提成、血液早筛对晚期腺瘤仅 13.2% 的解剖屏障及 Natera MRD 压制构成三重制约。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `not_disclosed`：三年期战略合作的财务条款（预付款、里程碑付款及样本检测单价）未公开披露。 [线索](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html)（关联：[《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）》](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)）
 - `not_disclosed`：公告未具名锁定具体商业化检测产品型号（如 Guardant360 或 GuardantINFINITY），也未公布潜在伴随诊断（CDx）对应的具体临床试验编号与监管申报计划。 [线索](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html)（关联：[《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）》](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)）
-- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
-- `not_disclosed`：联邦巡回上诉法院（Case No. 26-2377）对 TwinStrand 双链测序专利 \$245.2M 赔偿及 6% 持续提成终审判决的二审裁定结果，以及现行改版 Guardant360 / Reveal / Shield 能否在法律执行层面豁免 6% 提成尚未最终落定。（关联：[《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)）
+- `not_disclosed`：美国预防医学工作组（USPSTF）结直肠癌筛查指南更新草案对血液ctDNA检测（Shield）的具体推荐等级（A/B级一线推荐或有条件二线推荐）及Guardant对TwinStrand双链测序专利6%持续提成判决的联邦巡回上诉法院终审结果尚未公布。（关联：[《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)）
+- `not_disclosed`：联邦巡回上诉法院（Case No. 26-2377）对 TwinStrand 双链测序专利 \$245.2M 赔偿及 6% 持续提成终审判决的二审裁定结果，以及现行改版 Guardant360 / Reveal / Shield 能否在法律执行层面豁免 6% 提成尚未最终落定。（关联：[《Guardant Health 2026 Q3 10-Q：总营收增 36% 至 3.61 亿美元，Shield 肠癌早筛量飙 246%》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)）
 
 - [《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development（Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作）》](../../blogs/Guardant%20Health%20Announces%20Strategic%20Partnership%20to%20Support%20D3%20Bio%27s%20Oncology%20Development%EF%BC%88Guardant%20Health%20%E4%B8%8E%20D3%20.md)：已穿透核实 Guardant Health 与 D3 Bio 于 2026 年 12 月 2 日（美通社北美稿）/ 12 月 3 日（美通社亚太稿）联合发布的一手合作新闻稿，并交叉核验 D3 Bio 于 2026 年 AACR 与 ASCO 公布的 elisrasib（D3S-001）及 D3S-003 临床数据与融资背景，以及 Guardant Health 2026 年 Q3 财报口径。
-- [《Guardant|癌症早筛好啊，得做啊》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
-- [《Guardant Health Q3 2026 Form 10-Q: Total Revenue \$361.0M (+36% YoY), Shield Blood CRC Screening Volume +246% to 83,000 Tests (\>\$800 ASP)》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)：一手核查锚定 Guardant Health, Inc. (NASDAQ: GH, SEC CIK 0001576280) 2026Q3 Form 10-Q 法定报表（Note 2 收入分部、Note 7 可转债、Note 8/9 诉讼或有负债）及 2026-11-04/05 官方财报与电话会实录；全量法定财务指标已登记入 work/registry.sqlite3（verification=pending）。
+- [《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
+- [《Guardant Health 2026 Q3 10-Q：总营收增 36% 至 3.61 亿美元，Shield 肠癌早筛量飙 246%》](../../blogs/Guardant%20Health%20Q3%202026%20Form%2010-Q_%20Total%20Revenue%20%24361.0M%20%28%2B36%25%20YoY%29%2C%20Shield%20Blood%20CRC%20Screening%20Volume%20%2B246%25%20t.md)：一手核查锚定 Guardant Health, Inc. (NASDAQ: GH, SEC CIK 0001576280) 2026Q3 Form 10-Q 法定报表（Note 2 收入分部、Note 7 可转债、Note 8/9 诉讼或有负债）及 2026-11-04/05 官方财报与电话会实录；全量法定财务指标已登记入 work/registry.sqlite3（verification=pending）。

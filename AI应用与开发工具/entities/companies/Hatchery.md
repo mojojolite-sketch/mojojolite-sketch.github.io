@@ -32,6 +32,6 @@ Hatchery（法律主体为 Clavia, Inc.，开源 GitHub 组织为 clavia-labs）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unverified_claim`：实体关系入库跳过 (Hatchery --produces--\> Tardigrade)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《The bitter lesson for agent memory》](../../blogs/The%20bitter%20lesson%20for%20agent%20memory.md)）
+- `pending_verification`：实体关系入库跳过 (Hatchery --produces--\> Tardigrade)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《The bitter lesson for agent memory》](../../blogs/The%20bitter%20lesson%20for%20agent%20memory.md)）
 
 - [《The bitter lesson for agent memory》](../../blogs/The%20bitter%20lesson%20for%20agent%20memory.md)：已穿透并抓取一手原文 hatchery.build/blog/the-bitter-lesson-for-agent-memory、基准仓库 clavia-labs/agent-memory-benchmarks 及 Tardigrade log 文档；补齐 Hatchery、Arjun Kumar 与 Tardigrade 主体档案及本体边。

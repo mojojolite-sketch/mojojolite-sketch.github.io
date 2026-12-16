@@ -24,7 +24,7 @@
 
 关联一手材料：
 
-- Vesta: A Generalist Embodied Reasoning Model（一手信源）· [原站](https://arxiv.org/abs/2606.20905v1) · [本地原件](../../../../raw/bb7038e00733b981038ae50c95334e20ee92f6d4db235c85baa4c84aae9b45cc) · 版本 `digest-material-bb7038e00733b981038ae50c95334e20ee92f6d4db235c85baa4c84aae9b45cc@1`
+- Vesta: A Generalist Embodied Reasoning Model（arXiv:2606.20905 · Vesta）· [原站](https://arxiv.org/abs/2606.20905v1) · [本地原件](../../../../raw/bb7038e00733b981038ae50c95334e20ee92f6d4db235c85baa4c84aae9b45cc) · 版本 `digest-material-bb7038e00733b981038ae50c95334e20ee92f6d4db235c85baa4c84aae9b45cc@1`
   > Robots operating in open-world environments must seamlessly integrate localization, spatial reasoning, navigation, and long-horizon planning. While specialist models excel at individual tasks, deploying a multi-model stack is computationally expensive — 原文提取
 
 

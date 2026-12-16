@@ -30,7 +30,7 @@
 
 - review一下，最近druckenmiller好像还投了Hyperliquid
 
-> 导读要点：!ZeroHedge Duquesne Family Office Q3 2026 13F Tearsheet
+> 导读要点：观点：Duquesne Family Office 2026Q3 的实质策略是“美股期权名义杠杆去化（-\$627M）+ AI 算力仓位从代工/设备/NAND 向 HAMR 近线硬盘双寡头（\$442.64M）与黄金矿商（\$129M）转移 + 借公开金库股 PURR（\$36.092M）与 Q4 私募 Trade\[XYZ\] × ICE 双轨布局 Hyperliquid 生态”。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

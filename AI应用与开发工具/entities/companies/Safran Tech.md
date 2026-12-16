@@ -15,7 +15,7 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [AI模型预测仿真结果0误差，隐含的是下一代AI仿真方向](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)
+### [PhysicsX 多 Agent 逆向重构 PLAID Tensile2D 求解器：工业仿真蒸馏风险与路线对照](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)
 
 2026-11-11 · 来源：PhysicsX Official Blog (Douglas Boubert) · 状态：有来源缺口
 
@@ -35,7 +35,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：PhysicsX 未公开驱动逆向实验的完整 Composer 2.5 Fast 多智能体调度提示词模板、自主生成的 Python Z-set 复现源码及 LPM 商业客户付费规模与验收精度数据。 [线索](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark)（关联：[《AI模型预测仿真结果0误差，隐含的是下一代AI仿真方向》](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)）
-- `pending_verification`：逆向重构仅在二维准静态弹塑性工况 Tensile2D（PLAID 单一任务）上达成 0 误差，该机制在三维高雷诺数湍流、非线性接触与耦合热流固场景下的可推广性尚未验证。 [线索](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark)（关联：[《AI模型预测仿真结果0误差，隐含的是下一代AI仿真方向》](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)）
+- `not_disclosed`：PhysicsX 未公开驱动逆向实验的完整 Composer 2.5 Fast 多智能体调度提示词模板、自主生成的 Python Z-set 复现源码及 LPM 商业客户付费规模与验收精度数据。 [线索](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark)（关联：[《PhysicsX 多 Agent 逆向重构 PLAID Tensile2D 求解器：工业仿真蒸馏风险与路线对照》](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)）
+- `pending_verification`：逆向重构仅在二维准静态弹塑性工况 Tensile2D（PLAID 单一任务）上达成 0 误差，该机制在三维高雷诺数湍流、非线性接触与耦合热流固场景下的可推广性尚未验证。 [线索](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark)（关联：[《PhysicsX 多 Agent 逆向重构 PLAID Tensile2D 求解器：工业仿真蒸馏风险与路线对照》](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)）
 
-- [《AI模型预测仿真结果0误差，隐含的是下一代AI仿真方向》](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)：已穿透 PhysicsX 2026-11-08 官方技术博客、Safran Tech PLAID 原论文 arXiv:2505.02974 及 PhysicsX B 轮扩展官方公告，完整核实 Composer 2.5 Fast + Opus 5/Sonnet 5 协作链、0.437s 耗时、10^-8 精度及偶数测试样本评分机制，显式交叉引用同批 CANTO 与 Siemens 导读；微信触发稿退居 trigger\_source。
+- [《PhysicsX 多 Agent 逆向重构 PLAID Tensile2D 求解器：工业仿真蒸馏风险与路线对照》](../../blogs/AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md)：已穿透 PhysicsX 2026-11-08 官方技术博客、Safran Tech PLAID 原论文 arXiv:2505.02974 及 PhysicsX B 轮扩展官方公告，完整核实 Composer 2.5 Fast + Opus 5/Sonnet 5 协作链、0.437s 耗时、10^-8 精度及偶数测试样本评分机制，显式交叉引用同批 CANTO 与 Siemens 导读；微信触发稿退居 trigger\_source。
