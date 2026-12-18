@@ -323,7 +323,7 @@
       "has_blog": true,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2025-06-12。 8-K 事项代码：1.01,2.03,3.02,8.01,9.01",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.66
     },
     {
@@ -881,7 +881,7 @@
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "A presigned URL is a replay attack you did on purpose. Replayable auth tokens are the textbook way to create vulnerable systems, but Tigris ships them as a first-class feature with presigned URLs and so does every other object sto…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.63
     },
     {
@@ -935,7 +935,7 @@
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "One of the hardest problems in distributed systems is conflict resolution, or the same basic problem as merge conflicts in Git. Git merge conflicts happen when your branch differs from upstream in a way that Git can’t easily work …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.63
     },
     {
@@ -1251,7 +1251,7 @@
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "A presigned URL is a replay attack you did on purpose. Replayable auth tokens are the textbook way to create vulnerable systems, but Tigris ships them as a first-class feature with presigned URLs and so does every other object sto…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.63
       },
       {
@@ -1269,7 +1269,7 @@
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "One of the hardest problems in distributed systems is conflict resolution, or the same basic problem as merge conflicts in Git. Git merge conflicts happen when your branch differs from upstream in a way that Git can’t easily work …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.63
       },
       {
@@ -1469,7 +1469,7 @@
         "has_blog": true,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2025-06-12。 8-K 事项代码：1.01,2.03,3.02,8.01,9.01",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.66
       },
       {

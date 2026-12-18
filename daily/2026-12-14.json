@@ -146,7 +146,7 @@
       "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenb…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.75
     },
     {
@@ -182,7 +182,7 @@
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.74
     },
     {
@@ -460,7 +460,7 @@
         "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenb…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.75
       }
     ],
@@ -573,7 +573,7 @@
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.74
       },
       {
