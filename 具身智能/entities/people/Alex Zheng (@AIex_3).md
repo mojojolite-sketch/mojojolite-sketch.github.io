@@ -60,7 +60,7 @@
 
 关联文章：[《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)
 
-> 追查结论摘要：观点：针对「账号是谁及为何贴近核心圈」的追问，该账号主理人正是上述 TU Delft 研究者 Alex Zheng，他之所以能直访旧金山头部圈层。
+> 追查结论摘要：观点：TU Delft 研究者 Alex Zheng（@AIex\_3）基于旧金山三周面对面访谈（Physical Intelligence、General Intuition 等十余家团队）揭示物理 AI 四大瓶颈——类人灵巧手约 30 万次抓握寿命限制、Pi 向算力与 API 底座转型、美中算力分化，以及单工位部署失败成本低于人工薪资的 RaaS 护城河。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

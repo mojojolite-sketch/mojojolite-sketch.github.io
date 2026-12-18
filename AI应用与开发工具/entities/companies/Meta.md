@@ -25,7 +25,7 @@
 - → [UT Austin](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/labs/UT%20Austin.md) · 合作 / 联合研发 · The Art of Scaling Reinforcement Learning Compute for LLMs（rule_verified/verified）
 - ← [Lauren Tan](../people/Lauren%20Tan.md) · 任职 / 隶属 · Software Engineer / React Core Team（曾任） [已离任/曾任]（rule_verified/verified）
 - → Oculus VR · 并购 / 接盘（rule_verified/verified）
-- ← [Qualcomm](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Qualcomm.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
+- ← [Qualcomm](../companies/Qualcomm.md) · 供应 / 服务 · Dragonfly C1000 Oryon 服务器 CPU · Multi-generation Dragonfly C1000 server CPU [2026-06-01..至今]（rule_verified/verified）
 - ← Hubert Banville · 任职 / 隶属（rule_verified/verified）
 - ← David Brandfonbrener · 任职 / 隶属 · researcher（rule_verified/verified）
 

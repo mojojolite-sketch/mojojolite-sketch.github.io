@@ -28,11 +28,9 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggreg
 [本地原件归档](../../../raw/5b03568238b4e74e9f4e345d2b8050a19fbb313a4fba0542fc6c910080c50b09) · 固定材料版本 `digest-material-5b03568238b4e74e9f4e345d2b8050a19fbb313a4fba0542fc6c910080c50b09@1` · [一手原站](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) · [触发线索（智猩猩AI）](https://mp.weixin.qq.com/s/wzVUUF6XSo-aIN25jLL84g)
 
 ## 观点
-
-- 观点：DeepSeek V4.1 Flash 缓存命中输入低至 \$0.003/百万 Token（较未命中低 50 倍），源于模型侧 CED 非对称激活与 1/8 SSD 压缩，叠加系统侧 100 PiB 独立 3FS 缓存池、10+2 纠删码与 GDR 异步预取的耦合；推理壁垒已外溢至超大规模存算分离调度。
-- 定义：DeepSeek V4.1 Flash 推理系统以 DeepInfer 引擎与 100 PiB 级 3FS SSD 缓存池为底座，按视觉编码（VE）、预填充（Prefill）与解码（Decode）三阶段分离部署，经前缀哈希链匹配复用多轮上下文。
-- 背景与归属：依据 DeepSeek-AI GitHub 官方《DeepSeek V4.1 Flash Inference Deployment Q&A》、DeepInfer 文档及 API 定价指南。
-- 利益披露：DeepSeek 于 2026-10-20 开源离线推理框架 DeepInfer（Apache 2.0）与 deepseek-recipe（MIT），闭源保留 kvcache-store、E/P/D 跨节点调度与副本负载均衡，用以展示双硬件产出与低价可持续性。
+- 观点：DeepSeek V4.1 Flash 缓存命中输入低至 \$0.003/百万 Token（较未命中低 50 倍），源于 CED 非对称激活与 1/8 SSD 压缩，叠加 100 PiB 独立 3FS 缓存池、10+2 纠删码与 GDR 预取耦合；推理壁垒已外溢至存算分离调度。
+- 定义：系统以 DeepInfer 与 100 PiB 级 3FS SSD 缓存池为底座，按 VE、Prefill 与 Decode 三阶段分离部署，经前缀哈希链复用上下文。
+- 背景与归属：据 DeepSeek-AI 部署 Q&A、DeepInfer 文档与定价指南；2026-10-20 开源 DeepInfer（Apache 2.0）与 deepseek-recipe（MIT），闭源保留 kvcache-store 与线上调度。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · DeepSeek V4.1 Flash inference system architecture](assets/auto_web_5b035682_fig1.webp)
@@ -41,19 +39,19 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggreg
 ![原站图表 · Decode: output throughput vs. per-user speed](assets/auto_web_5b035682_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-## 百 PiB 级 3FS 缓存池与硬件拓扑
+## 旧范式痛点与工程基线对照
 
-单集群日吞吐达 155 万亿 Token，专用 3FS 缓存池约 100 PiB（十进制折合 11.26 万 TB），每在线 GPU 对应约 14.4 TB 逻辑缓存空间（物理盘阵需求更高）。系统拒绝基于 CXL 的集中式 L2 内存池，因 KV 已高度压缩且读盘与计算重叠，SSD 单位容量成本远低于 DRAM。
+长上下文与多轮 Agent 推理中，传统缓存架构面临三类难以兼顾的工程瓶颈：
 
-- 单机配置：推荐单台缓存服务器配备 20 块 30.73 TB SSD（单机 614.6 TB），持续提供 ≥40 GB/s 读吞吐与 ≥5 GB/s 写吞吐，容量至少留存 24 小时数据。
-- 存算分离与容灾：任意 Prefill 节点均可命中任意历史前缀，消除前缀亲和路由与负载均衡冲突；官方披露计算节点故障率较存储节点高一个数量级以上，物理分离避免单机宕机丢失 KV。
-- 纠删码与并发读：3FS 采用 10+2 纠删码，可容忍同时丢失 2 个节点；读请求并发下发至组内 11 个节点，先期返回任意 10 个即可解码，屏蔽长尾磁盘与网络抖动。
-- 分层 TTL 回收：存储节点由 GC Worker 按水位线执行 LRU 淘汰；Agent 流量 TTL 为 3 天（72 小时，覆盖周末），聊天流量为 7 天（缩至 3 天会使整体命中率降 0.5%–1%）。
-- 异步预取与 GDR 换入：Entrypoint 对本地 kvcache-store 做哈希链前缀匹配后，异步进程从 3FS 拉至共享内存，再由 RDMA 网卡经 GPUDirect RDMA 换入 HBM 与前向计算逐层重叠，避开 CUDA Copy Engine 细粒度性能瓶颈。
+- 算存耦合与亲和路由冲突：当 KV 缓存（键值缓存，保存前文注意力结果以避免重复计算）寄存在计算节点本地时，负载均衡器被迫把相同前缀绑定到固定机器，热点与单机宕机均会导致负载倾斜与缓存失效。官方披露计算节点故障率较存储节点高一个数量级以上，物理分离可消除单机宕机丢 KV 的风险。
+- CXL 集中式内存池成本失衡：依托 CXL（高速内存互联总线）建集中式 L2 DRAM 内存池在百 PiB 级容量下成本高企；在 KV 深度压缩且读盘与计算重叠的前提下，SSD 集群单位容量成本远低于 DRAM。
+- 滑动窗口重算开销：在滑动窗口注意力（SWA，只关注最近固定窗口词元的注意力机制）模型里，若分页缓存命中但本地窗口状态缺失，传统做法需重跑 2,560 Token 窗口。
 
-## 模型压缩、分层缓存与 SWA 有界重放
+DeepSeek 据此搭建了单集群日吞吐 155 万亿 Token 的存算分离基线，专用 3FS（分布式闪存文件系统）缓存池约 100 PiB（十进制折合 11.26 万 TB），每在线 GPU 对应约 14.4 TB 逻辑缓存空间（物理盘阵需求更高）。单台缓存服务器推荐配 20 块 30.73 TB SSD（单机 614.6 TB），持续提供 ≥40 GB/s 读吞吐与 ≥5 GB/s 写吞吐，容量至少留存 24 小时数据。
 
-DeepSeek-V4.1-Flash 为 552B 总参数 MoE 模型，采用因果编码器-解码器（CED）非对称架构，输入激活 8B 参数、输出激活 16B 参数，支持 1M 上下文与最高 384K 输出，单 Token 仅需前代 1/4 HBM 与 1/8 SSD 空间。
+## 模型压缩、分层缓存与 3FS 存算分离机制
+
+DeepSeek-V4.1-Flash 为 552B 总参数混合专家（MoE，每次仅唤醒部分子网络）模型，采用因果编码器-解码器（CED，将输入理解与输出生成拆分为不同通路的非对称架构），输入激活 8B、输出激活 16B，支持 1M 上下文与最高 384K 输出，单 Token 仅需前代 1/4 HBM（高带宽显存）与 1/8 SSD 空间。
 
 | 缓存类型 | 驻留介质 | 数据格式与粒度 | 跨机获取方式 | 生命周期与作用 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,9 +59,11 @@ DeepSeek-V4.1-Flash 为 552B 总参数 MoE 模型，采用因果编码器-解码
 | SWA 状态缓存 | 源机本地主机内存 | 20 层×134 Token×528 B（MXFP8，1,415,040 B） | Entrypoint 寻址 + 400G VLAN | 仅存 128-token 整数倍边界 |
 | 分页块状 KV | 独立 3FS SSD 集群 | 10+2 纠删码 / 128-token 块 | 异步预取 + GDR 换入 HBM | Agent 3 天 / 对话 7 天，消除重复 Prefill |
 
-当分页块状 KV 命中但本地 SWA 状态缺失时，系统采用 SWA 有界重放（Bounded Replay），仅对命中前缀末尾 128 个 Token 局部重放即可重建近似状态，无需重跑 2,560 Token 窗口，使解码器侧预填充计算量几乎减半。
+- 纠删码与并发读：3FS 用 10+2 纠删码（10 份数据块加 2 份校验块，可容忍同时丢失 2 节点）；读请求并发发往 11 节点，先返任意 10 个即可解码，屏蔽长尾磁盘与网络抖动。
+- 分层 TTL 与 GDR 换入：GC Worker 按水位线执行 LRU 淘汰，Agent 流量 TTL 为 3 天（72 小时，覆盖周末），聊天流量为 7 天（缩至 3 天整体命中率降 0.5%–1%）。Entrypoint 对本地 kvcache-store 做哈希链匹配后，异步拉至共享内存，再经 GPUDirect RDMA（GDR，网卡绕过 CPU 直写显存）换入 HBM 与前向计算逐层重叠，避开 CUDA Copy Engine 细粒度瓶颈。
+- SWA 有界重放（Bounded Replay）：分页 KV 命中而本地 SWA 缺失时，仅对末尾 128 个 Token 局部重放即可重建近似状态，免去重跑 2,560 Token 窗口，使解码器侧预填充计算量几乎减半。
 
-## API 峰谷定价、双硬件栈与开源边界
+## API 峰谷定价与双硬件调度实绩
 
 DeepSeek API 默认开启硬盘上下文缓存，在请求边界、公共前缀与固定间隔自动切片。谷时段覆盖非峰时段及中国法定节假日全天，价格为峰时段（工作日 UTC 01:00–04:00 及 06:00–10:00）的 50%。
 
@@ -73,10 +73,12 @@ DeepSeek API 默认开启硬盘上下文缓存，在请求边界、公共前缀�
 | 输入（缓存未命中） | \$0.30 | \$0.15 | 谷价为峰价 50% |
 | 输出 Token | \$1.20 | \$0.60 | 谷价为峰价 50% |
 
-单次输入 100 万 Token 在谷时段全未命中需 \$0.15，90% 命中时降至 \$0.0177（压降约 8.5 倍）。官方披露生产集群输入缓存平均命中率达 96%，谷时单卡小时收入在 Ascend 950DT-PC16 UBL128 为 \$17.6、NVIDIA SM100 为 \$47.5。
+单次输入 100 万 Token 在谷时段全未命中需 \$0.15，90% 命中降至 \$0.0177（压降约 8.5 倍）。生产集群输入缓存平均命中率达 96%，谷时单卡小时收入在 Ascend 950DT-PC16 UBL128 为 \$17.6、NVIDIA SM100 为 \$47.5。
 
-- 双硬件与并行配置：DeepInfer 支持 NVIDIA SM100（CUDA ≥13.2）与华为昇腾 950/950DT（CANN 9.3）；Prefill 用 EP2–8/DP2–8，Decode 用 Wide-EP（EP64–128），最小高效单元为 64P+64D（128 卡），跨数据中心 P/D 需每 8 卡 400 Gbps 带宽。
-- 调度与投机解码：Prefill 按四档上下文分桶拉取，达离线基准 80%；EPLB 将慢卡不平衡度 moe_lb 控在 1.045–1.090；DSpark 动态投机解码在 60 并发下将验证长度从 5.00 压至 3.58，净吞吐 +5.4%（96 并发 +11.0%）。
+## 工程边界与可复现条件
+
+- 硬件栈与最小规模门槛：DeepInfer 兼容 NVIDIA SM100（CUDA ≥13.2）与华为昇腾 950/950DT（CANN 9.3）；Prefill 用 EP2–8/DP2–8，Decode 用 Wide-EP（EP64–128），最小高效单元为 64P+64D（128 卡），跨数据中心 P/D 需每 8 卡 400 Gbps 带宽。
+- 生产调度与投机解码：Prefill 按四档上下文分桶拉取，达离线基准 80%；EPLB 将慢卡不平衡度 moe_lb 控在 1.045–1.090；DSpark 动态投机解码（小模型草拟多步词元再由大模型并行验证）在 60 并发下将验证长度从 5.00 压至 3.58，净吞吐 +5.4%（96 并发 +11.0%）。
 
 ## 交叉核查与口径边界
 

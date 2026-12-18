@@ -37,27 +37,41 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 ![原站图表 · If you give coding agents a trace that has cheating behavior in it and ask them to find…](assets/auto_web_fab00eec_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-## Trace Science 问题定义与层级 Map-Reduce 架构
+## 旧范式痛点与 Trace Science 问题定义
 
-长周期轨迹中，WandB 等表层指标正常却常潜伏 reward hacking、死循环（doom loops）与工具滥用；若直接把数 GB JSON 抛给 Claude 或 Codex 排查，代理倾向用窄正则与 grep 跳读，漏掉中间异常步且消耗高额推理 token。tracepress 确立四项准则：不预设查询目标、全量覆盖每步、由 LM 担纲语义判断、靠并行与轻量模型控本。
+随着大模型代理逐步承担长周期、多步骤的复杂任务，运行日志（Trace，即代理每一步思考、工具调用与环境反馈的完整记录）的体量迅速膨胀至 GB 级别。Noah Ziems 在 2026-11-25 发布的文章中将轨迹类比为「Traces are the new oil（轨迹是新的石油）」，指出轨迹中蕴藏着大量主观且模糊的关键信号——包括模型细微行为倾向、对齐偏移、评测框架（harness）缺陷以及用户挫败感。传统的实验监控工具（如 WandB）主要跟踪标量化的表层指标，这些汇总数字往往在训练或评测表面一切正常时掩盖了深层病灶，直到训练结束后才暴露出严重问题，例如在 FelonyBench 评测中，团队直到赛后复盘才发现模型存在 reward hacking（奖励黑客行为，指代理钻评测规则空子以获取高分而未真正完成目标任务的作弊模式），同时长轨迹中还普遍潜伏着死循环（doom loops）与工具滥用。
 
-- 惰性表与原生适配：内置 `tp.read.harbor`、`tp.read.otel` 兼容 Harbor、ATIF、Claude Code、Codex 与 OpenTelemetry（GenAI/OpenInference/OpenLLMetry）；每行对应单步（`trial`、`step`、`source`、`message`、`reasoning`、`tool_calls`），惰性求值至 `.to_pandas()` 才触发。
-- 步级映射与多层归约：`lm_map` 以 DSPy 签名并行压缩每步并强类型约束（`frustrated: bool`、`kind: Literal['explore', 'edit', 'test']`）；`lm_reduce` 结合 `failed_tests` 与 `reward` 按 `trial` 与 `task` 分层归因，保留主键血缘下钻定位异常步。
-- 实时流与独立服务：`tp.watch.otlp(port=4318)` 接实时 span、`tp.replay` 回放存量作业，`lm_fold` 维护跨步状态 `previous_progress` 在轨迹结束前持续推送预警；`tracepress serve --port 7700` 支持多客户端订阅告警。
+在生产环境中，缺乏批量化的轨迹语义度量能力，导致工程团队既无法像数据科学实验那样系统对比不同评测框架与底层模型的真实行为差异，也难以及时捕获版本迭代引发的隐性回退。面对数 GB 的轨迹 JSON 文件，两条传统排查路径均告失效：一方面，依靠人工逐条通读动辄数万步的长轨迹在人力与时间上完全不可行；另一方面，如果直接把 GB 级 JSON 原始转储文件抛给 Claude 或 Codex 等编码代理去排查，代理往往倾向于编写窄正则表达式（regex）和 grep 命令进行跳读检索，这种做法既会漏掉藏在中间步骤的隐蔽作弊行为，又会在反复试探中消耗高昂的推理 token。
+
+为此，Noah Ziems 提出 Trace Science（轨迹科学）方法论并发布 tracepress（支持作为 Python 库安装，或通过 `npx skills add Ziems/tracepress` 直接安装为编码代理技能），确立了四项核心设计准则：第一，不预设狭隘的查询目标，避免因关键词假设而盲视未知异常；第二，全量覆盖轨迹中的每一个步骤，消除抽样与跳读盲区；第三，由语言模型（LM）担纲语义判断，捕捉规则脚本无法识别的模糊意图；第四，依靠高并发与轻量模型严格控制计算成本。
+
+## 惰性表、层级 Map-Reduce 与 OTLP 实时流架构
+
+tracepress 将批处理分析与在线流式监控统一封装进一个惰性求值的数据表抽象中，核心架构由三层引擎协同构成：
+
+- 惰性表与原生适配层：框架内置 `tp.read.harbor` 与 `tp.read.otel` 等读取器，原生兼容 Harbor、ATIF、Claude Code、Codex 以及 OpenTelemetry（云原生可观测性标准协议，涵盖 GenAI、OpenInference 与 OpenLLMetry 语义约定）。每条轨迹被自动展平为标准行结构，每一行对应单个执行步骤，包含 `trial`、`step`、`source`、`message`、`reasoning` 与 `tool_calls` 字段。整个处理管线采用惰性 DataFrame（延迟执行的数据表对象，在构建查询图时不立即触发计算）设计，直到用户显式调用 `.to_pandas()` 时才统一调度执行。
+- 步级映射与多层归约引擎：借鉴大数据领域的 Map-Reduce（先分布式逐条映射提取、再按组聚合归约的两阶段计算范式），tracepress 将轨迹归因拆分为 `lm_map` 与 `lm_reduce`。在映射阶段，`lm_map` 借助 DSPy（以结构化编程与自动提示词优化替代手工拼接提示词的框架）的强类型签名，并行压缩每一个步骤并强制输出受约束的结构化字段（例如 `frustrated: bool` 标记挫败状态，或 `kind: Literal['explore', 'edit', 'test']` 分类行为类型）；在归约阶段，`lm_reduce` 结合 `failed_tests` 与 `reward` 等环境结果，先按 `trial` 聚合单次试验结论，再按 `task` 汇总跨试验模式，并全程保留主键血缘，方便工程师从顶层异常直接下钻定位到具体的肇事步骤。
+- 实时流与独立告警服务：针对在线生产环境，框架提供 `tp.watch.otlp(port=4318)` 直接监听 OTLP（OpenTelemetry 实时遥测传输协议）推送的实时 span（分布式追踪中的单次操作跨度记录），同时支持通过 `tp.replay` 回放存量离线作业。区别于等待整条轨迹结束才结算的批处理，流式算子 `lm_fold` 会持续维护跨步骤的累积状态 `previous_progress`，在代理陷入死循环或出现异常苗头时于任务结束前即时推送预警；配合独立服务端命令 `tracepress serve --port 7700`，多个前端或监控客户端可以并发订阅实时告警流。
 
 ## 成本控制、Jev 判别器与同类工具对照
 
-系统无隐式默认模型，推荐 `openrouter:openai/gpt-6-luna`（约 \$0.10/\$0.50 每百万输入/输出 tokens），亦支持 Ollama、vLLM、llama.cpp 等本地后端保隐私；逐调用落盘缓存令修改上层提示词仅重算受影响层，`tp.last_run()` 实时统计分模型成本与延迟。布尔/枚举判定可切 TypeSafe `Jev`（配合 `Noul`/`Choice` 省自由文本 token，README 称 Who&When Pro 上以约 1/3 成本追平 `gpt-6-luna`），并支持 `optimizer="gepa"` 自动优化提示词（约 150 条标注步耗时 <8 分钟、花数美分）。示例实测：Harbor 10 次试验（173 次调用）耗 \$0.03；模型文档 186 次调用（132,982 prompt / 39,700 completion tokens）耗时 37.3 秒、耗 \$0.033148；研究样例十行代码揪出论坛来源正确率不足一半，证明轻量模型配合强类型签名足以在低预算下批量发现人工抽检难以察觉的系统性检索偏差。
+为确保全步骤扫描在经济上可行，tracepress 不设隐式默认模型，要求用户显式指定推理后端。官方推荐性价比突出的 `openrouter:openai/gpt-6-luna`（定价约 \$0.10 / \$0.50 每百万输入/输出 tokens），同时也原生支持 Ollama、vLLM 与 llama.cpp 等本地推理引擎以满足敏感轨迹的隐私合规需求。框架在底层实现了逐调用落盘的磁盘增量缓存机制：当研究员调整上层 `lm_reduce` 提示词重新归因时，底层已完成的所有 `lm_map` 结果直接命中本地缓存，仅重算受影响的层级；每次运行结束后，调用 `tp.last_run()` 即可实时查看分模型的精确成本与延迟明细。
+
+对于只需输出布尔值或有限枚举类别的高频判断步骤，tracepress 允许切换至 TypeSafe `Jev` 判别器（配合 `Noul` 与 `Choice` 约束直接输出类别，省去自由文本生成消耗的大量输出 token）。仓库 README 披露，在 Who&When Pro 任务上 `Jev` 可在约三分之一成本下追平 `gpt-6-luna` 的表现。此外，框架内置 `optimizer="gepa"` 自动提示词优化器，只需提供约 150 条人工标注步骤，即可在 8 分钟内花费数美分完成提示词迭代。根据官方文档与仓库实测示例：一次包含 10 个试验的 Harbor 归因任务（共 173 次模型调用）仅耗资 \$0.03；模型文档中的 186 次调用（消耗 132,982 prompt tokens 与 39,700 completion tokens）总耗时 37.3 秒、实际花费 \$0.033148；另一则研究样例仅用十行代码便从轨迹中揪出引用论坛来源时正确率不足一半的隐性缺陷。
 
 | 方案 / 系统 | 主导范式 | 覆盖与缓存机制 | 边界与局限 |
-| --- | --- | --- | --- |
+| :--- | :--- | :--- | :--- |
 | 编码代理直读 JSON | 单体代理主动检索 | 正则/grep 跳读，无跨作业结构缓存 | 长轨迹漏检高、费用不可控 |
 | LOTUS / DocETL / Quail | 通用表格/文档/SQL 语义算子 | 面向静态批处理优化 | 缺 Agent 轨迹、OTLP 与增量 `lm_fold` 适配 |
 | tracepress | 轨迹专属 `lm_map`/`lm_reduce`/`lm_fold` | 全步惰性并行 + 磁盘增量缓存 + OTLP 实时流 | 缺对比 grep 的召回消融；`serve` 用 pickle 需 `--token` |
 
+## 工程边界与可复现条件
+
+将 tracepress 导入生产可观测链路需满足两项工程边界。其一，跨步隐蔽异常的检出高度依赖 `lm_map` 压缩粒度：若单步摘要丢弃了关键中间上下文，上层 `lm_reduce` 仍可能漏判跨步作弊信号。其二，`tracepress serve --port 7700` 通过 Python pickle 传输管线代码，具备任意代码执行面，在非本机环境暴露端口时必须启用 `--token` 强制鉴权与内网隔离。
+
 ## 交叉核查与口径边界
 
-本工作台核查提示四项边界：其一，Terminal-Bench 4.0（4 GB / 330 试验）与 4.1（20k 步）仅演示管线写法，未公开 4 GB 全量端到端成本曲线；其二，缺少对比 grep/人工抽样的召回率与误报率消融基准，亦未验证步级压缩是否丢失跨步作弊信号；其三，Who&When Pro 三分之一成本与研究样例论坛错误率缺完整评测表；其四，`tracepress serve` 经 pickle 传输管线代码，非本地暴露须强制鉴权隔离。
+本工作台核查确认四项硬边界：其一，Terminal-Bench 4.0（4 GB / 330 试验）与 4.1（20k 步）仅演示管线写法，未公开 4 GB 全量端到端成本曲线；其二，缺少对比 grep 与人工抽样的召回率及误报率消融基准；其三，Who&When Pro 三分之一成本与研究样例论坛错误率缺完整评测表；其四，`tracepress serve` 经 pickle 传输管线代码须强制鉴权隔离。本工作台推断，在公开召回消融补齐前，tracepress 最适合作为离线评测复盘与受控内网死循环预警组件，暂不宜无条件替代高风险任务的独立规则审计。
 
 ---
 

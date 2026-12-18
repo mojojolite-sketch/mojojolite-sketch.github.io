@@ -29,12 +29,12 @@ origin_domain: "press"
 ## 观点
 
 - 观点：2026 年末 AI 应用分化源于「容错率与平台接口」结构错配——B2B 研发与企业 API 能在沙盒与人工审核中消化 12%–24% 自主率并跑出高留存，而 C 端交易代理在 Uber 万圣节周 3.2 亿单中仅占 504 单（0.00016%），既难击穿原生 App 1 分钟低摩擦壁垒，又受阻于平台反爬与结账围墙。
-- 定义：Sound Ventures 合伙人兼 Sources 主笔 Alex Heath 基于旧金山（Cerebral Valley 峰会、KPMG Tech M&A）与纽约创投一线走访对消费级 Agent 商业化阶段的祛魅复盘。
-- 背景与归属：Sources 原文（2026-11-14），作者刚由 The Verge 转任 Guy Oseary 执掌的 Sound Ventures 合伙人，属买方早期筛标视角。
+- 定义：Alex Heath 基于旧金山（Cerebral Valley、KPMG Tech M&A）与纽约走访对消费级 Agent 商业化的祛魅复盘。
+- 背景与归属：Sources 原文（2026-11-14），作者转任 Sound Ventures 合伙人，属买方筛标视角。
 
 ## Q3 财报硬数据与 B2B/B2C 结构性剪刀差
 
-2026Q3 财报季一手披露直接刺破了圈层体感：Uber 万圣节周约 3.2 亿次出行与外卖中，第三方 AI Agent 仅发起 500 单 Uber Eats 外卖与 4 单打车（合计 504 单，约 0.000158%）；DoorDash 称第三方代理总计仅「几百单」，Expedia CEO Ariane Gorin 定性代理流量「迄今极小（very small so far）」。尽管 Meta 推出 Muse、OpenAI 推出 Dots，但用户通过原生 App 下单已压至 1 分钟内，外部代理反而引入意图确认、登录与支付授权摩擦。与此同时，KPMG Tech M&A 会议形成共识：伴随市场波动与治理变动，Nvidia 激进初创直投节奏预期放缓，缺乏独立现金流或合规交易接口的消费代理中间层将加速并购出清。
+2026Q3 财报季一手披露直接刺破了圈层体感：Uber 万圣节周约 3.2 亿次出行与外卖中，第三方 AI Agent 仅发起 500 单 Uber Eats 外卖与 4 单打车（合计 504 单，约 0.000158%）；DoorDash 称第三方代理总计仅「几百单」，Expedia CEO Ariane Gorin 定性代理流量「迄今极小（very small so far）」。尽管 Meta 推出 Muse、OpenAI 推出 Dots，但用户通过原生 App 下单已压至 1 分钟内，外部代理反而引入意图确认、登录与支付授权摩擦。与此同时，KPMG Tech M&A 会议形成共识：伴随市场波动与治理变动，Nvidia 激进初创直投节奏预期放缓，缺现金流或合规接口的消费代理将加速出清。
 
 | 核查维度 | Sources 一手披露 | 本工作台跨库交叉核查与机理 |
 | --- | --- | --- |

@@ -32,7 +32,7 @@ origin_domain: "journal"
 ## 观点
 - 观点：OpenAI 经济研究团队在《The future of the firm》中提出，AI 正沿“脚下晋升、身旁并列、夹层管理”三种拓扑重塑企业组织；与传统软件要求企业学习工具相反，代理集群具备“劳动力学习企业并自我入职”的特性，形成覆盖范围越大、采纳阻力反而越低的“范围扶梯”，并借低成本“语义监督”打破远程与外包契约的观测瓶颈。
 - 定义：范围扶梯（The escalator of scope）指代理从单任务、单岗位跃升至整团队与整公司级承接时，虽模型构建更难，但因省去“上千道人机交接接缝”反而显著降低组织采纳摩擦的非对称规律。
-- 背景与归属：基于 OpenAI Economic Research（Hemanth Asirvatham、Elliott Mokski）2026 年 10 月 28 日长文，结合与 Andrei Shleifer 合著的 NBER WP 34834 及开源库 GABRIEL 整理，归属 AI 应用与开发工具赛道。
+- 背景与归属：基于 OpenAI Economic Research 2026-10-28 长文、NBER WP 34834 及开源库 GABRIEL 整理。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Three organization charts show AI beneath human workers, beside human workers, and betwe…](assets/auto_web_98c12360_fig1.webp)
@@ -51,6 +51,8 @@ origin_domain: "journal"
 - 评测空白坦白：文章同时明确指出，现有大模型基准几乎全部聚焦单点问答与编码，针对管理者与高管级长周期编排、跨部门权衡与组织判断的评测体系仍属空白。
 
 - 企业边界与科斯交易成本重写：当内部语义监督与跨团队协调成本大幅坍缩时，企业既不必为防范信息不对称而过度垂直整合，也不必因担心外包失控而排斥弹性协作，传统科斯式企业边界将在小型高杠杆核心团队与动态外部代理网络之间重新划定。
+
+- 组织治理张力：范围扶梯降低了局部工具切换摩擦，但也把授权边界与责任归属一次性抬升至跨部门级，企业仍需以语义监督与分级审批对冲代理越权风险。
 
 ## 交叉核查与口径边界
 - 原型推演与商业立场：本工作台核查确认，文中 Jace、Sheila、Asha 与 Sarah 均为理论原型案例，原文未披露任何真实企业组织降本审计样本或 GABRIEL 商业内审误差分布；尽管文首声明仅代表作者个人观点，但其将“高管直连 AI 顾问”与“端到端代理团队”论证为最优采纳形态，天然契合 OpenAI 企业级产品栈的推广叙事。

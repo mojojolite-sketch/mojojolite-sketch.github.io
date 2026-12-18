@@ -30,7 +30,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ## 观点
 - 观点：Perceptron 推出的自助异步批处理 API（Egocentric 1.0）将第一视角人手与双臂机器人视频转为亚秒级子任务时间线、单手标签与无标定 3D 手部网格，全套标价 \$29/视频小时（基础切分 \$9/小时，约 GPT-6 Astra 同任务的八分之一）；实测局部手部形态误差领先 12%–25%，但保留全局朝向与尺度的手腕对齐指标仍落后于 ACE-Ego-Hand，证明纯软件无标定后处理尚无法替代物理标定。
 - 定义：PA-MPJPE 指消除全局平移、旋转与尺度后的局部手部关节误差；wrist-aligned MPJPE 则保留绝对朝向与空间尺度惩罚，直接决定机器人下游重定向可用性。
-- 背景与归属：本文基于 Perceptron Inc. 2026 年 11 月 4 日官方发布博客及评测表（含自建基准 EgoHome、WGO-Bench、HOT3D 与 ARCTIC）复核整理，归属具身智能数据基建赛道。
+- 背景与归属：据 Perceptron 2026-11-04 官方博客及 EgoHome、WGO-Bench、HOT3D、ARCTIC 评测表核验。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · 每小时29美元，egocentric video转为机器人训练数据](assets/auto_pdf_05032fcf_p1.webp)

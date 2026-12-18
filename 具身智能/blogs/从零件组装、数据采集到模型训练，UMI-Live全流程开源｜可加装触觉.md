@@ -29,10 +29,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 观点
 
-- 观点：UMI-Live 证明通过 \$1,930/对 的开源消费级硬件与异步五阶段服务端流水线，可以在无真机占用前提下高效产出双手具身训练数据，并在少量真机遥操作混合微调时显著拉升策略成功率。
-- 定义：UMI-Live（arXiv:2610.39385，2026-10-29，CoRL 2026 UMI Arena Workshop）是由 Yale、CMU、AfterQuery、UPenn 与 Harvard 联合开源的便携式双手视觉—激光雷达数据采集套件与 39.705 小时基准数据集。
-- 背景与归属：作者包括 Govind Velamoor（Yale）、Adrian Lin（CMU）、Sam Jung 与 Spencer Mateega（AfterQuery）、Brandon Y. Yang（UPenn）及 Amish Sethi（Harvard）。
-- 背景与归属延伸：代码托管于 GitHub AfterQuery-Research/umi-live，数据集位于 Hugging Face brandonyang/umi-live-dataset。
+- 观点：UMI-Live 证明通过 \$1,930/对 的开源消费级硬件与异步五阶段服务端流水线，可在无真机占用前提下高效产出双手具身数据，并在掺入少量真机遥操作混训时显著拉升策略成功率。
+- 定义：UMI-Live（arXiv:2610.39385，2026-10-29，CoRL 2026 UMI Arena Workshop）是 Yale、CMU、AfterQuery、UPenn 与 Harvard 联合开源的双手视觉—激光雷达采集套件与 39.705 小时基准数据集。
+- 背景与归属：作者为 Govind Velamoor、Adrian Lin、Sam Jung、Spencer Mateega、Brandon Y. Yang 与 Amish Sethi，代码与数据集均已开源。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: UMI-Live connects in-the-wild bimanual collection and automated processing…](assets/auto_pdf_9862a1bd_fig1.webp)
@@ -67,9 +66,11 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 - 硬件 BOM 透明与可复现性：项目在 GitHub 完整公开 3D 打印结构件（PLA+ 与 TPU）、树莓派 5 镜像配置、ArUco 标定脚本与 Chrony/gPTP 同步参数，使高校实验室与中小团队能以不到两千美元复刻双手高精度采集能力。
 - 异步解耦降低现场折损：把耗时的 GLIM 激光惯性解算与 LeRobot v3 打包剥离至服务端异步执行，显著降低了现场采集员的操作门槛与设备宕机率，为具身数据走向“分布式外采 + 中心化清洗”提供了轻量级参考范式。
-- 跨本体微调边界：在双臂 i2RT YAM 实测中，仅掺入 5%–10% 真机遥操作数据即能激活 π0.5 与 MolmoAct2 的双手协同，说明便携第一视角数据在当前阶段更适合作为大规模预训练/混训底座，而非完全替代真机微调。
+- 跨本体微调边界：在双臂 i2RT YAM 实测中，仅掺入 5%–10% 真机遥操作数据即能激活 π0.5 与 MolmoAct2 的双手协同，说明便携第一视角数据在当前阶段更适合作为大规模预训练与混训底座，暂不能完全替代真机微调。
 
 - 社区复现门槛：整套方案以消费级部件替代昂贵动捕设备，为学术界与初创团队低成本扩充双手操作语料提供了标准化基线。
+
+- 开源仓库与机构归属补充：核心作者横跨 Yale、CMU、AfterQuery、UPenn 与 Harvard；工程代码托管于 GitHub AfterQuery-Research/umi-live，39.705 小时基准数据集托管于 Hugging Face brandonyang/umi-live-dataset，便于社区复现与二次扩展。
 
 ## 交叉核查与口径边界
 

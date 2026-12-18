@@ -27,14 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/72673dc9ab8f6ef68fd39860ab3eeca19361f4e1e37ef0f9bd51414e66b9a06e) · 固定材料版本 `digest-material-72673dc9ab8f6ef68fd39860ab3eeca19361f4e1e37ef0f9bd51414e66b9a06e@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025014165/xmtr-20250130.htm)
 
 ## 观点
-- 观点：Xometry==CTO平顺交接无争议==，继任生效。
-- 定义：对象为Xometry, Inc. (XMTR) SEC Form 8-K交接，按日期量化。
-- 背景与归属：发行人申报，载SEC EDGAR Archives，属自述立场。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K（5.02），披露原 CTO Matt Leibel 退任并于 2025-02-28 离职，Raghavan 于 2025-02-05 接任 CTO，交接平顺无争议。
+- 定义：2025-01-30 决议通过，属高管常规迭代。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 实证
-|实体|事件/机制|量化口径|边界|
-|---|---|---|---|
-|CIK 0001657573|Item 5.02→Raghavan接Matt Leibel→==无运营争议==|1/30定、2/5生效、2/28离职；Investor Relations Official Releases|补偿依2024-04-29委托书、新酬未披露（本工作台核查）|
+## 交叉核查与口径边界
+- 本工作台核查：离任补偿依 2024-04-29 委托书条款，新 CTO 薪酬未披露，待核原件。
 
 ---
 

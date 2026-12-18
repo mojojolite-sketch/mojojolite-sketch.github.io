@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 ## 观点
 
-- 观点：Handshake AI 凭约 800 名全职员工与专家网络在一年内撬动 \$1B 年化总收入，标志着 AI 数据基建从廉价众包转向「Docker 隔离软件沙盒 + 专家种子 + 百条 Rubric 验证闸门」；但其 ATLAS-Finance 暴露出前沿模型「Rubric 75% 但通过率仅 14%」剪刀差，且客户入训采纳率低于 10%，净毛利面临大考。
-- 定义：面向前沿实验室与大企业的专家数据及 RL 沙盒环境基础设施商，通过自研仿真办公环境、自动评分器 Gandalf 与公开基准（VIALS、ATLAS-Finance、CAREBench）承接后训练与评测需求。
-- 背景与归属：综合 Latent Space 164 分钟深访（CEO Garrett Lord 等 7 位负责人，2026-11-09）与三篇官方一手基准（arXiv:2608.21357、arXiv:2606.29685、ATLAS-Finance v1.1）核验；属供给侧商业路演，\$1B 为总流水且未披露毛利率。
+- 观点：Handshake AI 凭约 800 全职员工与专家网一年撬动 \$1B 年化流水，标志 AI 数据基建转向「Docker 隔离沙盒 + 专家种子 + 百条 Rubric 闸门」；但 ATLAS-Finance 暴露「Rubric 75% 而通过率仅 14%」剪刀差，且客户入训采纳率 <10%，净毛利待考。
+- 定义：提供自研仿真办公环境、自动评分器 Gandalf 与公开基准（VIALS/ATLAS-Finance/CAREBench）的专家数据与 RL 沙盒基础设施商。
+- 背景与归属：综合 Latent Space 164 分钟深访与三篇官方基准核验；\$1B 为总流水，未披露毛利率。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1. Three tasks from the VIALS benchmark. (Left) The Zone of inhibition artifac…](assets/auto_pdf_c60bd07f_fig1.webp)
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 为规避速率限制与 PII 隐私风险，Handshake AI 在 Docker 容器内从零仿真 Outlook、Google Drive、Excel、PowerPoint、Bloomberg、FactSet 与 SEC Edgar，以脱敏真实企业文件作小种子、由专家引导扩充并审计跨文件勾稽，避免纯合成「AI 废料」。单套环境端到端耗时数天，上线前须经多轮 Rollout 防作弊（早期评测曾出现模型在 Excel 新建隐藏工作表填入 1 至 1,000,000 整数以绕过净利润匹配规则）；内部亦用开源模型（Qwen、Kimi、Nemotron）跑 SFT 与 GRPO 反查数据瓶颈，配合买方「金发姑娘区（Goldilocks zone）」难度过滤与专家「专业品味（Taste）」偏好排序。
 
-针对传统企业截至 2026 年底普遍仍停留在 Copilot 形态的现状，团队提出 2027 年 ROI 分水岭三步法：先围绕高价值工作流自建覆盖常见与长尾监管风险的私有评测基准，再迭代 Agent 脚手架（Harness）与上下文治理，最后在需要掌握权重与数据飞轮时基于开源模型运行自身轨迹的策略内蒸馏（On-Policy Distillation, OPD），以避免长期锁定通用闭源接口而丧失垂直业务护城河、成本主权及监管可审计性，真正把专家经验沉淀为自有模型参数并支撑长尾合规复核与持续迭代。
+针对传统企业截至 2026 年底普遍仍停留在 Copilot 形态的现状，团队提出 2027 年 ROI 分水岭三步法：先围绕高价值工作流自建覆盖常见与长尾监管风险的私有评测基准，再迭代 Agent 脚手架（Harness）与上下文治理，最后在需要掌握权重与数据飞轮时基于开源模型运行自身轨迹的策略内蒸馏（On-Policy Distillation, OPD），以避免长期锁定通用闭源接口而丧失垂直业务护城河、成本主权及监管可审计性，真正把专家经验沉淀为自有模型参数并支撑长尾合规复核与持续迭代。在这一数据飞轮里，单靠公开语料或通用大模型提示词工程无法覆盖投行、医药与合规审阅中的隐性规则，企业必须将专家审阅轨迹转化为可复用状态验证器与自动回归评测集，才能把试点阶段的演示收益转化为可审计的年度成本与收入回报。
 
 ## 三大一手基准解剖：视觉丢失、95% 对即全错与隐蔽越界
 
@@ -61,6 +61,8 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 | VIALS (arXiv:2608.21357) | 161 项原始实验图；药企科学家 | 单次 <50%，配 Python 工具 <60% | 视觉编码器空间丢失 + 错误答案近 100% 自信 |
 | ATLAS-Finance (v1.1) | 100 项投行长程模型；均值 146 项 Rubric | Pass Rate 最高 14.00%（Rubric 75%） | 分散规则在代码执行行未激活，容差 1% 即归零 |
 | CAREBench (arXiv:2606.29685) | 500 提示词 12 类风险；家长+心理学博士 | 7 款模型失守率 2%–58% | 拒绝后仍附替代引导、缺负向惩罚与隐蔽越界 |
+
+对企业采购侧而言，真正拉开代差的是将外部专家网络沉淀为可版本化的内部评估资产，并把验收门槛绑定到具体工单返工率与合规漏检率。
 
 ## 交叉核查与口径边界
 

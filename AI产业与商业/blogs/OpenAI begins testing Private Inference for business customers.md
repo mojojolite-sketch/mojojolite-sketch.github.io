@@ -26,38 +26,33 @@ origin_domain: "official_blog"
 [本地原件归档](../../../raw/8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b) · 固定材料版本 `digest-material-8959124820a2b901f7c06c63e8beb75ed7eae0cc04e9e87f936359192bf5e14b@1` · [一手原站](https://openai.com/business/private-intelligence/) · [触发线索（OpenAI）](https://x.com/sama/status/2125638790593274259)
 
 ## 观点
-- 观点：API 文档已给出 ZDR with PSP 的完整可落地工程规范——支持 AWS S3、Azure Blob、Google Cloud Storage 与 OCI Object Storage，采用 OpenAI HPKE 内层加密 + 客户自有 KMS（EKM）外层加密并设定 30 天固定 TTL，所有触发安全抽检的记录仅在禁用人工访问的硬件认证 Safety Review Runtime 中解密；
-- 续前：相比之下，Private Inference 目前仍处小范围 API Preview 阶段，具体机密计算 GPU 芯片代际、吞吐与延迟开销及商业溢价率均未公开披露。
-- 定义：OpenAI Private Intelligence 是 OpenAI 面向高敏感企业工作流推出的硬件级隐私保护框架，核心由「Private Inference（基于机密计算的运行期推理隔离，确保提示词与输出在 GPU 计算阶段对 OpenAI 员工与底层云基础设施均不可见）」与「ZDR with Private Safety Processing（零数据留存下的客户托管自动化安全审查）」两项机制组成。
-- 续前：解决云端大模型「传输与存储加密、但推理内存明文暴露」的数据在用（Data-in-Use）信任缺口。
-- 背景与归属：本导读依据 [Sam Altman 2026-11-25 X 官方测试公告](https://x.com/sama/status/2125638790593274259)。
-- 续前：[OpenAI Private Intelligence 产品主页](https://openai.com/business/private-intelligence/) 与。
-- 续前：[OpenAI API 官方文档《ZDR with Private Safety Processing》](https://platform.openai.com/docs/guides/private-safety-processing) 一手材料撰写，三者均属 OpenAI 第一方官方披露，具备商业推广与企业合规获客诉求；此前条目因自动分类误归「具身智能」，本次已纠正归属至「AI产业与商业」。
 
-### 一、业务切口与关键机制：从「政策承诺」升级为「硬件可验证隔离」
+- 观点：OpenAI 以 Private Inference（API Preview）与 ZDR with PSP（已出完整规范）将企业隐私竞争从「零训练政策承诺」推向「客户控密钥 + 硬件认证运行时」，意在夺回被公有云截流的合规直连 API 预算，但机密 GPU 芯片、延迟损耗与定价仍处黑盒。
+- 定义：OpenAI Private Intelligence 面向高敏感企业推出的硬件级隐私框架，由运行期机密计算隔离（Private Inference）与客户托管加密安全复核（ZDR with PSP）构成。
+- 背景与归属：综合 Sam Altman 2026-11-25 X 公告、OpenAI Private Intelligence 主页与 47,748 字符 API 文档核验；属第一方商业披露，条目已由误分类「具身智能」更正至「AI产业与商业」。
 
-- 破解企业 AI 上云的最后一层明文暴露（Data-in-Use）：OpenAI 在既有企业隐私条款中已承诺默认不拿客户数据训练模型、提供 AES-256 静态加密与 TLS 1.2+ 传输加密及 SOC 2 审计，但在传统 GPU 推理模式下，提示词进入显存计算时必须解密为明文，银行、医疗、国防与律所客户仍面临「云厂商与模型方运维权限」合规障碍。
-- 续前：Private Inference 将推理链路迁入机密计算隔离环境（Confidential Computing）并附带密码学可验证控制（strict verifiable controls），使推理态数据对 OpenAI 内部人员维持不可见。
-- ZDR with Private Safety Processing 的双密钥与 30 天客户自管架构：传统 Zero Data Retention（零数据留存）常面临一个两难——完全不留存日志则难以防范恶意滥用，留存安全抽检日志又让客户失去对敏感文本的控制权。
-- 续前：OpenAI 在 API 文档中披露了一套解耦方案：当分类器或抽样策略触发安全核查时，系统异步将交互记录经双层加密（内层 OpenAI 托管 HPKE 仅限 Safety Review Runtime 解密，外层客户 EKM 密钥由客户自主授权或随时吊销）直接写入客户选定区域的自有云存储桶（TTL 固定 30 天），OpenAI 仅保留不含原始内容的索引元数据；
-- 续前：安全复核全程在硬件认证的隔离运行时中由自动审查提示词完成，仅允许受限安全判定信号与运维元数据以明文输出。
-- Agent 行动权限控制合流：OpenAI Private Intelligence 官网架构图将 Private Inference 与企业 Agent 管控并列——企业可在 Agent 执行前预先锁定可访问数据源、可用工具集、允许动作及强制人工审批节点，为后续企业内部高权限自主 Agent 调用前沿模型铺平合规前提。
+## 从政策承诺到硬件隔离：Private Inference 与 ZDR with PSP 架构
 
-### 二、关键数据核查、口径纠偏与工程边界
+传统云端大模型虽具备默认不训练承诺、AES-256 静态加密、TLS 1.2+ 传输加密与 SOC 2 审计，但提示词进入 GPU 显存执行推理时必须解密为明文，令银行、医疗、国防与律所客户长期受阻于「数据在用（Data-in-Use）」与运维权限合规。OpenAI Private Intelligence 试图通过两项组件补齐这一缺口，并与企业 Agent 行动权限控制合流——企业可在 Agent 执行前预先锁定可访问数据源、工具集、允许动作与强制人工审批节点。
 
-- 本工作台核查：对照 Sam Altman 原帖与两份 OpenAI 官方文档完成 3 项技术与口径校准：
-  1. 两项组件成熟度分层 ✅ 核查：ZDR with PSP 已拥有完整面向组织管理员的 API Console 与 Management API 接入规范（需使用 `OPENAI_ADMIN_KEY` 配置项目级 `psp_decryption_key_id` 与 `external_key_id`，一旦在某 Project 开启即覆盖该 Project 下全部 API 流量，即便调用无需 PSP 的模型亦受同一策略约束）；而 Private Inference 明确标注为 API Preview，Sam Altman 仅引导意向企业联系 `@shekar4x` 接入小范围测试。
-  2. EKM 吊销与异步存储限制 ⚠️ 边界：文档明确提示，关闭客户 EKM 密钥授权仅阻止后续对已留存安全记录的解密，并不会删除客户桶内已有加密文件或撤销已完成的安全处置；此外，若项目需要同时运行普通 ZDR 与 ZDR with PSP，企业必须在 OpenAI 组织下拆分独立 Project 隔离流量。
-  3. 硬件与性能黑盒 ⚠️ 缺口：无论是产品主页还是 47,748 字符的 PSP 文档，均未公布 Private Inference 所用硬件 Enclave 方案的实测首字延迟（TTFT）增幅、KV Cache 显存加密带宽损耗或企业级定价台阶。
+从架构分工看，Private Inference 负责堵住 GPU 推理内存的明文暴露，ZDR with PSP 负责解决零留存条件下的安全抽检审计，两者分别对应「算力运行态隔离」与「异步合规复核」两道企业准入门槛。两项组件的工程成熟度明显分层：Private Inference 仍处于小范围 API Preview 阶段（Sam Altman 引导意向企业联系 `@shekar4x` 接入），宣称依托机密计算（Confidential Computing）与密码学可验证控制（strict verifiable controls），确保推理期提示词与输出对 OpenAI 员工及底层云运维均不可见。相比之下，ZDR with Private Safety Processing（PSP）已公布完整组织管理员 Console 与 Management API 规范，直击零数据留存（ZDR）下「完全不留日志难防滥用 vs 留存日志丧失敏感文本控制权」的两难：
 
-### 三、赛道横向对比与实体映射
+1. 双层加密与客户自有存储桶：当分类器或抽样策略触发安全核查时，系统异步将交互记录经双层加密——内层为 OpenAI 托管 HPKE（仅限硬件认证且禁用人工访问的 Safety Review Runtime 解密），外层为客户自有 KMS（EKM）密钥——直接写入客户自选区域的自有云存储桶，支持 AWS S3、Azure Blob、Google Cloud Storage 与 OCI Object Storage，TTL 固定 30 天，OpenAI 仅保留不含原始内容的索引元数据。
+2. 隔离运行时自动复核：安全复核全程在硬件认证隔离环境中由自动审查提示词执行，仅允许受限安全判定信号与运维元数据以明文输出，隔绝人工查阅原文路径。
+3. 项目级接入与密钥吊销边界：管理员须以 `OPENAI_ADMIN_KEY` 配置项目级 `psp_decryption_key_id` 与 `external_key_id`；一经在某 Project 开启即覆盖该 Project 下全部 API 流量（含无需 PSP 的模型），若需混跑普通 ZDR 与 ZDR with PSP 必须拆分独立 Project。同时文档明示，吊销 EKM 授权仅阻止后续解密，不会删除桶内已有加密文件，也不会撤销已完成的安全处置。
 
-- 跨主体与同业对照：在企业级私有 AI 部署市场中，[OpenAI 档案](../entities/companies/OpenAI.md) 正面对两股竞品的夹击——一侧是 [Anthropic 档案](../entities/companies/Anthropic.md) 借助 AWS Bedrock / Google Vertex AI 私有云 VPC 管道拿下的金融与企业工作流高留存（900% NRR）；
-- 续前：另一侧则是 Apple Private Cloud Compute（自研硬件可验证无状态推理）及专做 TEE 加密代理的第三方方案（如 Tinfoil、Privatemode）。OpenAI 通过推出自建的 Private Intelligence 堆栈，试图在直接面向企业的直连 API 通道（绕开公有云托管抽成）上补齐「可审计机密计算」短板。
-- 本工作台推断：决定 Private Inference 商业放量速度的核心瓶颈在于机密计算硬件的可用产能与推理成本溢价。若 TEE 隔离导致长上下文或推理模型（Reasoning Models）的单位算力吞吐显著折损、或客户无法获得独立第三方密码学远程证明（Remote Attestation）报告，对数据主权要求极高的受监管行业仍可能优先选择公有云本地托管（AWS/Azure VPC）或开源模型私有化部署。
+## 企业私有推理赛道横向对照
 
-### 观点
-- 观点：OpenAI 推出 Private Inference 与 ZDR with PSP 把大模型企业隐私竞争从「法务条款零训练承诺」推进到「客户控密钥 + 硬件认证运行时」的工程验证阶段，核心战略意图是夺回被公有云托管平台（AWS/Azure）截流的高合规企业直连 API 预算，但短期商业化上限受制于机密 GPU 算力供给与推理延迟溢价。
+| 方案与主体 | 核心隔离与托管机制 | 商业渠道与成熟度 | 关键优势与待解短板 |
+| --- | --- | --- | --- |
+| OpenAI Private Intelligence | Private Inference 机密计算 + ZDR with PSP 双密钥客户桶 | 直连 API；PSP 规范已出，Private Inference 处 Preview | 绕开公有云抽成并打通 Agent 管控；硬件代际、TTFT 损耗与定价未公开 |
+| Anthropic（Bedrock / Vertex VPC） | 依托 AWS/GCP 私有云 VPC 管道与云厂商合规边界 | 公有云托管，金融与企业工作流高留存（900% NRR） | 复用既有云采购与合规审计，但模型商直连控制弱于自有 API |
+| Apple Private Cloud Compute | 自研芯片与可验证无状态推理架构 | 面向 Apple 生态闭环部署 | 端云一体密码学可验证性强，不对外开放通用企业 API |
+| 第三方 TEE 代理（Tinfoil / Privatemode） | 独立可信执行环境加密代理层 | 第三方中间件形态 | 中立性高，但受制于上游闭源前沿模型直连供给与生态规模 |
+
+## 交叉核查与口径边界
+
+本工作台核查确认 ZDR with PSP 的四云存储适配、双密钥流转与 Project 级作用域均有 OpenAI 官方 API 文档明文支撑，而 Private Inference 的 GPU 芯片代际、首字延迟（TTFT）增幅、KV Cache 加密带宽损耗、独立第三方远程证明（Remote Attestation）报告及商业溢价率在全部一手材料中均未公开。本工作台推断，若 TEE 隔离导致长上下文或推理模型吞吐显著折损，受监管行业短期仍将优先沿用公有云 VPC 托管或开源私有化部署。
 
 ---
 

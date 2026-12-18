@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 观点
 
-- 观点：Eka Robotics 以“视觉-力觉耦合模型（VFA）+ 简化软硬协同 + 物理仿真大规模强化学习”切入工业灵巧操作，用实验室 1,500 次/小时（2.5 倍人工）分布外分拣证明了短时 sim-to-real 吞吐潜力，但在传感 BOM 拆分与完整生产班次稼动率披露前，距离工业级稳态落地仍有关键验证缺口。
-- 定义：Eka Robotics 是一家聚焦通用灵巧操作（dexterous manipulation）的具身智能公司，核心方案为将视觉感知与机械手接触力反馈一体化的 Vision-Force-Action（VFA）软硬协同系统。
-- 背景与归属：基于 2026-10-20 发布的 a16z 投资备忘录（Raghu Raghuram、Yoko Li）与 Eka Robotics 官方 \$150M A 轮公告；由 MIT CSAIL Improbable AI Lab 创始人 Pulkit Agrawal 与前 DeepMind 研究员、SAC 算法共同提出者 Tuomas Haarnoja 联合创立。
+- 观点：Eka Robotics 以“视觉-力觉耦合模型（VFA）+ 简化软硬协同 + 物理仿真大规模 RL”切入工业灵巧操作，用实验室 1,500 次/小时（2.5 倍人工）分布外分拣证明短时 sim-to-real 吞吐潜力，但在传感 BOM 拆分与完整生产班次稼动率披露前，工业稳态落地仍有验证缺口。
+- 定义：聚焦通用灵巧操作的具身公司，以 Vision-Force-Action（VFA）软硬协同系统融合视觉与接触力反馈。
+- 背景与归属：基于 2026-10-20 a16z 备忘录（Raghu Raghuram、Yoko Li）与 \$150M A 轮公告；由 MIT Pulkit Agrawal 与前 DeepMind Tuomas Haarnoja 联创。
 
 ## 融资阵容与实验室实证表现
 

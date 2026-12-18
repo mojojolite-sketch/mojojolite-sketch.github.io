@@ -34,7 +34,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 ## 观点
 - 观点：Meta 收购本地多 Agent 编排工具 Conductor（Melty Labs）并将团队并入 MSL，同时 16 天内永久关停 Conductor Cloud；这揭示 AI 编程正裂变为“本地目录调度”与“云端 MicroVM 沙盒”两层市场，传统虚机（VMware）因冷启动慢错失周期，红利流向高核数机密 CPU（AMD/ARM）及边缘沙盒云。
 - 定义：Conductor 桌面端通过 `git worktree` 与 APFS 写时复制在单机隔离并发编码目录，但仍共享宿主机内核与凭证；云端多租户并发执行则需独立内核的 MicroVM（KVM/Firecracker）或 WebAssembly 沙盒。
-- 背景与归属：本文综合 2026 年 11 月 4 日 Conductor 并购与停服公告、Meta Muse 三起安全漏洞披露及 Nutanix、Cloudflare、Akamai、AMD、Modal 等公私募基建数据整理，归属 AI 应用与开发工具赛道。
+- 背景与归属：综合 2026-11-04 Conductor 并购停服公告、Meta Muse 三起安全漏洞及云沙盒基建数据核验。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig1.webp)

@@ -27,8 +27,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7) · 固定材料版本 `digest-material-f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7@1` · [一手原站](https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/)
 
 ## 观点
-
-- 观点：2026 年具身智能演进从脆弱的 VLM 规则拼接转向==通用大模型编排与开源小模型后训练闭环==，在保持泛化同时将控制延迟压进亚秒级。
+- 观点：2026 年具身智能演进从脆弱的 VLM 规则拼接转向通用大模型编排与开源小模型后训练闭环，在保持泛化同时将控制延迟压进亚秒级。
 - 定义：Robot-Use Agent（RUA）经终端、3D 工具或动作队列驱动机械臂，以仿真强化学习与轻量 OOD 热交接补齐延迟与长程鲁棒性缺口。
 - 背景与归属：Yusen Xie（ZENO AI 合伙人）一线工程与论文综述；利益披露：作者具分层编排工程实践立场。
 
@@ -44,36 +43,30 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.9 · Figure 9. Reasoning effort and inference speed. (a, b) Thinking tokens per round and…](assets/auto_pdf_f6122b3c_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-## 一、从规则拼接到 Skill Graph 粒度墙（2025.12–2026.05）
-
-- 规则拼接与真机闭环补齐：2025 年底 VLM 具身推理薄弱，硬编码调度易因光照位姿微调脆断；CaP-X（Fu et al., 2026）基于 12 模型实测提出 CaP-Agent0 与 CaP-RL，CoRL 2026 ENPIRE（Xiao et al., 2026）补齐真机自动复位与验证闭环，插针盒、系扎带达 ==99% 成功率==。
-- Opus 4.6 分水岭与乘法衰减：2026-02 Claude Opus 4.6 可自主组合短链条 CoT，但 H 步开环任务存在乘法衰减（单步 p_k = 0.90 串联 10 步跌至 35%） → 需单步闭环恢复（如 r_k = 0.70 稳在 74%）克服 Code-as-Policies（Liang et al., 2022）现场生成慢与碰撞试错成本。
-- Skill Graph 粒度困境：2026 年 4–5 月作者解耦 SubGoal、Contract 与执行器，却撞上通用粒度墙（过简不如现场重写，过繁绑定几何先验）。
-  - 进化式技能库：Playful Agentic Robot Learning（Zhang et al., 2026）靠无指令玩耍（RATs）在 LIBERO-PRO 与 MolmoSpaces 较 CaP-Agent0 提 20.6 与 17.0 个百分点；ASPIRE（Lu et al., 2026）配 Opus 5.5 在 80 项 LIBERO-Pro 均达 ==99%==（未见长程零样本由 4% 升至 31%）。
+## 一、旧范式痛点与工程基线对照（2025.12–2026.05）
+- 术语界定：VLM（视觉语言模型）指同时处理图像观测与文本指令的多模态模型；VLA（视觉-语言-动作模型）指端到端将视觉与语言直接映射为机器人控制动作的策略网络；OOD（Out-of-Distribution）指超出训练数据分布的异常状态或扰动；ICL（上下文学习）指不更新模型参数而将成功轨迹直接放入上下文供运行时复用；乘法衰减指长程开环任务中单步微小失败率连乘导致整体成功率骤降的现象。
+- 旧范式痛点与真机闭环补齐：2025 年底 VLM 具身推理薄弱，硬编码规则拼接易因光照或位姿微调脆断，而 Code-as-Policies（Liang et al., 2022）现场生成代码慢且碰撞试错成本高。CaP-X（Fu et al., 2026）基于 12 模型实测提出 CaP-Agent0 与 CaP-RL；CoRL 2026 ENPIRE（Xiao et al., 2026）补齐真机自动复位与验证闭环，插针盒、系扎带达 99% 成功率。
+- Opus 4.6 分水岭与闭环基线对照：2026-02 Claude Opus 4.6 可自主组合短链条 CoT（思维链），但 H 步开环任务受限于乘法衰减（单步 p_k = 0.90 串联 10 步跌至 35%）；引入单步闭环恢复（如 r_k = 0.70）后，10 步任务成功率可稳在 74%。
+- Skill Graph 粒度困境与进化式技能库：2026 年 4–5 月作者解耦 SubGoal、Contract 与执行器，却撞上通用粒度墙（过简不如现场重写，过繁绑定几何先验）。Playful Agentic Robot Learning（Zhang et al., 2026）靠无指令玩耍（RATs）在 LIBERO-PRO 与 MolmoSpaces 较 CaP-Agent0 提升 20.6 与 17.0 个百分点；ASPIRE（Lu et al., 2026）配 Opus 5.5 在 80 项 LIBERO-Pro 均达 99%（未见长程零样本由 4% 升至 31%）。
 
 ## 二、端侧物理小模型与 GPT-6 Astra 拐点（2026.06–2026 秋）
-
-- 轻量具身基座矩阵：年中多方经后训练将空间直觉注入端侧小模型降低云端依赖。
+- 轻量具身基座矩阵：年中多方经后训练将空间直觉注入端侧小模型以降低云端依赖。
   - Google DeepMind：Gemini Robotics On-Device 基于 Gemma 栈实现本地离线双臂/人形操作，上层由 Gemini Robotics ER 2 负责连续视频理解、异常检测与多机协作。
   - 阿里达摩院 RynnBrain：2 月开源 1.0（2B/8B/30B-A3B MoE），7 月推 1.1（2B/9B/122B-A10B）引入原生 3D 定位与接触点预测，RynnBrain-VLA 已部署于 Unitree G1、Astribot-S1 与天机五指灵巧手。
   - 智源研究院 BAAI：RoboBrain 2.0（7B/32B 异构架构）统一可供性预测、空间指代、轨迹预测与长程场景图闭环。
-- GPT-6 Astra 范式拐点：2026 秋 GPT-6 Astra（同期 Anthropic 推 Claude Fable 5.2 / Mythos 5.2）以 Direct 模式直出末端位姿或关节角，在不限耗时基准反超专用模型 → 但推理极慢（简单 Push-T 耗时 1 小时），富接触连续操作易因观测过期失误。
+- GPT-6 Astra 范式拐点：2026 秋 GPT-6 Astra（同期 Anthropic 推 Claude Fable 5.2 / Mythos 5.2）以 Direct 模式直出末端位姿或关节角，在不限耗时基准反超专用模型，但推理极慢（简单 Push-T 耗时 1 小时），富接触连续操作易因观测过期失误。
 
 ## 三、ICL 轨迹复用与 RUA 后训练破局（2026 秋末–2026.12）
-
-- ICL 替代死脚本：Waddle Labs 将仿真成功 rollout trace 放入上下文，使真机抓蓝笔自动复用「先倾斜再侧夹」策略，延迟抽象至运行时；参照 Recursive Language Models（Zhang et al., 2025），问题转为外部上下文库 C_t 高效检索。
-- RUA 后训练四路破局：统一逻辑为最大化任务奖励 R_task 减去推理长度惩罚 L_tok 与慢模型唤醒惩罚 N_wake（配 KL 正则）。
+- ICL 替代死脚本：Waddle Labs 将仿真成功 rollout trace 放入上下文，使真机抓蓝笔自动复用「先倾斜再侧夹」策略，延迟抽象至运行时；参照 Recursive Language Models（Zhang et al., 2025），问题转为外部上下文库 C_t 的高效检索。
+- RUA 后训练四路破局：统一优化目标为最大化任务奖励 R_task，减去推理长度惩罚 L_tok 与慢模型唤醒惩罚 N_wake（配 KL 正则以约束策略偏离）。
   - OpenRUA（Chu et al., 2026）：零抽象开放 ROS 2 终端，配 Claude Opus 5 在 CaP-Bench 零样本达 99.0%、LIBERO-PRO 达 87.0%，96.80% 回合自写度量脚本、50.13% 自建闭环控制。
-  - PEAR（MIT Han Lab, 2026）：纯仿真 RURL 后训练 27B 开源模型，零人类演示将 LIBERO 从 1.6% 拉升至 ==74.4%==，LIBERO-Pro 达 57.4%（对比 π0.5 仅 0.75%），双臂真机零样本 60%（基座 0%）且 9 项通用基准无退化。
-  - Fast-RUA（Guo et al., 2026）：Qwen 挂载 3D 感知工具经 SFT 与 30 轮仿真 RL（约 10 小时）→ 单次工具调用 <1 秒，LIBERO 达 ==88.76%==（超 GPT-6 Astra 80.6%），未见 RoboLab 从 20.0% 升至 50.8%。
-  - FlashRUA（Yao, 2026）：旁路 1-token Quick Spotter（GO/PASS/ABORT）+ 0 ms 接触反射 + 可抢占 Amortized Action 队列 RL → 免训练实物汉诺塔唤醒从 82 次压至 5 次（提速 ==5.60 倍==），本地 7B 未见布局零违规达 50.0%（采样 66.7%）。
+  - PEAR（MIT Han Lab, 2026）：纯仿真 RURL 后训练 27B 开源模型，零人类演示将 LIBERO 从 1.6% 拉升至 74.4%，LIBERO-Pro 达 57.4%（对比 π0.5 仅 0.75%），双臂真机零样本 60%（基座 0%）且 9 项通用基准无退化。
+  - Fast-RUA（Guo et al., 2026）：Qwen 挂载 3D 感知工具经 SFT 与 30 轮仿真 RL（约 10 小时），单次工具调用 <1 秒，LIBERO 达 88.76%（超 GPT-6 Astra 80.6%），未见 RoboLab 从 20.0% 升至 50.8%。
+  - FlashRUA（Yao, 2026）：旁路 1-token Quick Spotter（GO/PASS/ABORT）加 0 ms 接触反射加可抢占 Amortized Action 队列 RL，免训练实物汉诺塔唤醒从 82 次压至 5 次（提速 5.60 倍），本地 7B 未见布局零违规达 50.0%（采样 66.7%）。
 
-## 四、泛化-速度前沿与四层闭环架构
-
-- 前沿重塑与热交接：高频任务向下靠 ACT（Zhao et al., 2023）或 FastOPD（Oh et al., 2026，流映射压至 2 步保留 π0.5 约 84% 表现、延迟降 ==78.1%==，已部署 MolmoAct2 真机）蒸馏；异常时靠 FIPER / FAIL-Detect / 惊奇度 S_t 触发轻量 OOD 热交接；开源小模型后训练将整条曲线向右上方推移。
-- 四层合流与 2027 关口：顶层 RUA+ICL 长程兜底、中枢后训练小模型+3D 工具亚秒决策 → Contract+Runtime 锁死有界末端位姿（bounded EEF）、ACK 与超时 → 底层双向回流与 OOD 接管；2027 待解上下文召回遗忘、富接触路由边界、OOD 校准与自动复位。
-
-## 代表工作横向对比
+## 四、泛化-速度前沿与代表工作横向对比
+- 前沿重塑与热交接：高频任务向下靠 ACT（Zhao et al., 2023）或 FastOPD（Oh et al., 2026，流映射压至 2 步保留 π0.5 约 84% 表现、延迟降 78.1%，已部署 MolmoAct2 真机）蒸馏；异常时靠 FIPER / FAIL-Detect / 惊奇度 S_t 触发轻量 OOD 热交接；开源小模型后训练将整条泛化-速度曲线向右上方推移。
+- 四层合流架构：顶层 RUA+ICL 承担长程兜底，中枢后训练小模型配 3D 工具实现亚秒决策 → Contract+Runtime 锁死有界末端位姿（bounded EEF）、ACK 与超时 → 底层完成双向回流与 OOD 接管。
 
 | 代表工作 | 机制与层级 | 评测环境 | 一手实测结果与条件 |
 | --- | --- | --- | --- |
@@ -85,8 +78,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | Fast-RUA / FlashRUA (2026) | Qwen+3D 工具 RL / 1-token Spotter 队列 RL | LIBERO / RoboLab / 实物汉诺塔 | Fast-RUA 低于 1 秒、LIBERO 88.76%；FlashRUA 唤醒 82→5 次（快 5.60 倍）、7B 达 66.7% |
 | FastOPD (2026) | 流映射在策略蒸馏 VLA | LIBERO / RoboTwin / 真机 | 2 步保留 π0.5 约 84% 表现，延迟降 78.1%；真机部署 MolmoAct2 学生策略 |
 
-## 交叉核查与口径边界
+## 工程边界与可复现条件
+- 仿真与算力门槛：PEAR（27B 纯仿真 RURL）与 Fast-RUA（30 轮仿真 RL 约 10 小时）高度依赖高保真仿真器与自动奖励判定；真机部署需配套自动复位机制（如 ENPIRE）与 0 ms 接触反射安全层（如 FlashRUA），并由 Contract+Runtime 严格锁死有界末端位姿（bounded EEF）、ACK 确认与超时回退。
+- 延迟与富接触约束：云端慢模型 Direct 模式（简单 Push-T 达 1 小时）仅适合准静态不限耗时任务，富接触高频操作必须下沉至端侧小模型或 FastOPD 2 步蒸馏策略。
+- 2027 关键工程关口：外部上下文库 C_t 召回遗忘、富接触快慢路由边界、OOD 惊奇度阈值校准与全自动真机复位闭环仍待攻克。
 
+## 交叉核查与口径边界
 - 信源归属纠偏（本工作台核查）：原文将 RoboDojo（Hybrid 48% vs Direct 26%）与 RoboLab（Direct 98% vs Hybrid 92%）归于 NVIDIA Astranomy，实出自独立报告《GPT 6 Astra as an Embodied Policy》（Su et al., 2026-09）；NVIDIA Astranomy（Yang et al., 2026-10）基准为 RoboLab-120（Agentic Codex 74.8% / \$36.40 vs Direct EEF 66.3% / \$1.96）。
 - 版本与口径边界（本工作台核查）：FlashRUA v3（2026-12-10）补测 libero_10 与 RoboSuite 1.4.1 均减 2.77 倍唤醒、2.13 倍墙钟时间，libero_spatial 达 60.0%；各基准暂停机制与步数预算不一，公式 J(θ) 与 S_t 系作者教学示意。
 

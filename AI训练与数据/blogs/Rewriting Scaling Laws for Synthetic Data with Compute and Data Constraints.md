@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 
 ## 观点
 
-- 观点：Stanford、Princeton 与 Jane Street 联合提出的成本感知 Rewriting Scaling Law 证明，在总算力预算计入生成成本后，合成改写数据既非免费午餐也非必然崩溃毒药，其最优占比随总算力增至 1e22 FLOPs 呈单调上移至 32%，但增益严格局限于既有单模态文本知识的重组。
-- 定义：Rewriting Scaling Law 是将合成数据生成推理 FLOPs 与目标模型训练 FLOPs 纳入同一总计算预算的预训练缩放律，联合建模参数量 N、总 token 数 D、改写占比 R 与自然种子遍历轮次（epochs）。
-- 背景与归属：论文为 `arXiv:2610.31867`（2026-10-22），共同一作 Nicholas Roberts与 Ahmed Ahmed（Stanford），合作者包括 Suhas Kotha、Percy Liang（Stanford）及 Jane Street 团队。
+- 观点：Stanford、Princeton 与 Jane Street 提出的成本感知 Rewriting Scaling Law 证明，将生成推理算力计入总预算后，合成改写数据既无免费午餐也未必然崩塌，最优占比随总算力增至 1e22 FLOPs 单调升至 32%，但增益严格限于既有单模态文本知识重组。
+- 定义：将合成数据生成 FLOPs 与目标模型训练 FLOPs 纳入同一预算的缩放律，联合建模参数量 N、总 token 数 D、改写占比 R 与自然种子遍历轮次。
+- 背景与归属：arXiv:2610.31867（2026-10-22），共同一作 Nicholas Roberts 与 Ahmed Ahmed（Stanford），合作者含 Percy Liang 与 Jane Street。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1: (Left; compute-limited) Effective rewriting recipes are predictable via sca…](assets/auto_pdf_8570d495_fig1.webp)

@@ -29,10 +29,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 [本地原件归档](../../../raw/59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7) · 固定材料版本 `digest-material-59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7@1` · [一手原站](https://arxiv.org/abs/2611.41502v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/8qyt2kgTsegUDaI6EjZbYw)
 
 ## 观点
-- 观点：UT Austin 与 NVIDIA 提出的 SimScale 用「互联网图像锚定的类别级参数空间生成器（AssetEngine）+ 单示范跨几何分镜迁移（DemoEngine）」，把合成仿真从逐实例随机生成拉回真实物理流形；仅凭每任务 1 条仿真示范，将资产扩至 160 个 / 16,000 条轨迹后，双臂桌面操作三任务零样本真机得分全部突破 96%。
-- 定义：SimScale 是智能体驱动的仿真数据缩放框架，以类别描述与单条遥操作示范自动生成大规模物理合理资产与人类节奏对齐的训练轨迹，驱动纯 RGB 视觉运动策略零样本迁移至未见真实物体。
-- 背景与归属：论文 arXiv:2611.41502v1（2026-11-30）由 Tianyuan Dai、Kevin Lin 共一，Linxi "Jim" Fan（NVIDIA）、Ajay Mandlekar（NVIDIA）与 Yuke Zhu（UT Austin）指导；配套开源 MIT 仿真基建仓库 ARISE-Initiative/simscale 与 115 GB 数据集。
-- 利益披露：技术栈深度绑定 NVIDIA Isaac Lab/Sim、CuRobo、GR00T N1.6 与 RTX 5090 生态，尚未见第三方复现。
+- 观点：UT Austin 与 NVIDIA 提出的 SimScale 借「互联网图像锚定的类别级参数空间生成器（AssetEngine）+ 单示范跨几何分镜迁移（DemoEngine）」，将合成仿真拉回真实物理流形；每任务仅 1 条仿真示范，扩至 160 资产 / 16,000 轨迹后，双臂三任务零样本真机得分全破 96%。
+- 定义：智能体驱动的仿真数据缩放框架，用类别描述与单条示范自动生成物理合理资产与人类节奏轨迹，支撑纯 RGB 策略零样本迁移至未见实物。
+- 背景与归属：论文 arXiv:2611.41502v1（2026-11-30）由 Tianyuan Dai、Kevin Lin 共一，NVIDIA 与 UT Austin 指导；开源 MIT 基建仓库与 115 GB 数据集，绑定 NVIDIA 生态，尚无第三方复现。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1. SimScale Overview. SimScale scales up simulation data from one human demonstr…](assets/auto_pdf_59bb63ca_fig1.webp)
@@ -48,25 +47,31 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ![原论文 p.8 · Fig. 11. Our SimScale DemoEngine generates data from one human demonstration on par w…](assets/auto_pdf_59bb63ca_fig11.webp)
 <!-- primary-visual-gallery:end -->
 
-## 两阶段耦合引擎与物理视觉对齐
-- AssetEngine（三子智能体闭环）：Generator Author 检索互联网商品图像与规格，基于 Articraft SDK 编写含连续绝对、连续相对与离散三类变量的 Python 类别生成器；Coverage Critic 对比真实形态补充缺失自由度（1 轮收敛，构建 20 类生成器）；
-- Geometry Validator 调用 trimesh 探针校验网格质量与任务兼容性（如杯柄闭环、抽屉拉手可达）。GPT-5.6 耗时 20–60 分钟构建整类生成器（Articraft 单资产需 8–16 分钟），并支持 Powell 投影生成可控数字表亲。
-- DemoEngine（恒定 1 条示范）：从唯一人类示范抽取含无接触辅助动作（如腕部相机靠近观察）的分镜 Storyboard；基于 CuRobo 运动规划与语义关键点在 3 个资产上自举脚本；多 GPU 并行特化剩余资产，严控里程碑时间偏差 ≤2 s、总耗时偏差 ≤15% 并按弧长重定时复现人类节奏；最后交由 DexMimicGen 扩增初始位姿。
-- Sim-to-Real 标定与开源数据：平台为双臂 6-DoF YAM 机械臂配平行夹爪（30 Hz 采样，JoyLo / YAM Leader 遥操作）；经重力补偿校准与 0.3–22 Hz 扫频正弦激励 Levenberg-Marquardt 频域拟合 PD 刚度阻尼，叠加每 30 步重采样材质与 Poly Haven 室内 HDRI 随机化。
-- 单张 RTX 5090（256 并行环境、三路 320×240 RGB）吞吐达 1,679 steps/s；Hugging Face 公开 115 GB LeRobot v2.0 数据（1,200 个 USD 物体、56,908 条轨迹、401.07 小时）。
+## 旧范式痛点与工程基线对照
+在具身智能桌面操作领域，把仿真环境里训练好的纯视觉运动策略直接部署到真实机械臂上（即 Sim-to-Real 零样本迁移），长期卡在「数据多样性」与「物理真实性」的双重瓶颈上。所谓程序化仿真缩放（Procedural Simulation Scaling），目标是通过代码自动生成海量三维物体资产与操作轨迹，替代昂贵的真机人工遥操作采集。然而，现有工程基线在扩规模时普遍面临三类结构性痛点：
 
-## 消融实证与仿真管线陷阱
-- 跨后端真机实测（超 5,000 次真机试验）：覆盖 PutPot、HangMug、PutCharger 三任务（每任务 5 组未见实物各 20 次），基于 DINOv3 + FMT 与 GR00T N1.6（14 维本体 + 50 步动作块），SimScale 平均领先 60 条真机示范的 Real-Demos 30.0% / 24.3%，
-- 领先 120 条人类示范的最强仿真基线 SimFoundry cousins + DexMimicGen 31.7% / 32.9%；仅 10 资产（均值 57.6%）即超全部 40 资产基线，扩至 160 资产三任务全破 96%。
-- 畸形资产与代码轨迹陷阱：AssetEngine 零样本真机均值 84.9%，远胜 GPT-6-Astra（43.4%）与 Articraft（36.6%）；后两者 Vendi score 虚高源于大量悬空桌面、无把手冰箱等物理畸形样本。直接由 GPT-6-Astra 编写任务代码滚出的数据虽仿真成功率 >95%，但因非自然停顿与腕部相机盲区抓取，真机策略几乎完全失效。
+1. 真机示范采集（Real-Demos）成本高且易过拟合。即便为每个任务采集 60 条真机遥操作示范（覆盖 3 组实物测试集），真机几何形态难以低成本增广，策略面对未见真实物体时泛化能力明显下滑，平均落后 SimScale 46.0%。
+2. 手工资产库与视频重建数字表亲（RoboCasa / SimFoundry + DexMimicGen）扩量受限。数字表亲（Digital Cousins）指基于真实物体或测试视频重建出几何与外观相近、具备一定变体的仿真模型。这类方案需要为 40 个资产各自录制 3 条示范（合计 120 条人类示范），既受限于原始测试视频场景与单类实例数量，在真机对比中仍显著落后。
+3. 逐实例独立生成（Articraft / GPT-6-Astra）容易漂移出真实物理流形。让大模型逐个资产按文本或图像单独生成模型，虽能刷高衡量多样性的 Vendi score（用于度量生成样本分布丰富度的指标），但批量采样中会混入大量悬空桌面、无把手冰箱等物理畸形样本；同样，直接由 GPT-6-Astra 编写任务代码滚出的轨迹，尽管在仿真里成功率超过 95%，却因存在非自然停顿与腕部相机盲区抓取，迁到真机后策略几乎完全失效。
 
-## 横向对比
+## 机制拆解：AssetEngine、DemoEngine 与 Sim-to-Real 标定
+SimScale 论文（arXiv:2611.41502v1，2026-11-30）由 Tianyuan Dai、Kevin Lin 共同一作，合作者包括 Yunfan Jiang、Minghuan Liu、Junhong Xu、Justin Tran、Benjamin Nguyen、Yingrui Huang，由 NVIDIA 的 Linxi "Jim" Fan、Ajay Mandlekar 与 UT Austin 的 Yuke Zhu 联合指导。整套系统通过两大智能体引擎与精细的物理视觉标定，把仿真生成牢牢约束在真实分布之内：
+
+1. AssetEngine：三子智能体闭环构建类别级参数空间。不同于逐个生成独立网格，AssetEngine 先为整类物体编写带物理约束的参数化代码生成器。其中，Generator Author 检索互联网商品图像与尺寸规格，基于 Articraft SDK 编写包含连续绝对变量、连续相对变量与离散变量的 Python 类别生成器；Coverage Critic 将生成样本与真实商品形态比对，补齐缺失的几何自由度，经 1 轮迭代即收敛并构建出 20 类生成器；Geometry Validator 调用 trimesh 几何探针校验网格质量与任务兼容性（例如杯柄是否闭合、抽屉拉手是否可被夹爪触达）。在效率上，GPT-5.6 耗时 20–60 分钟即可完成整类生成器构建（作为对照，Articraft 生成单个资产就需 8–16 分钟），并支持通过 Powell 优化投影生成可控的数字表亲。
+2. DemoEngine：恒定 1 条示范完成跨几何分镜迁移。为了消除多资产重复录制的负担，DemoEngine 从每个任务唯一的人类仿真遥操作示范中，抽取包含无接触辅助动作（如腕部相机靠近观察目标位置）的分镜脚本（Storyboard）；随后借助 CuRobo 运动规划器与语义关键点，先在 3 个代表性资产上自举生成可执行脚本；再通过多 GPU 并行将轨迹特化到其余全部资产上。为保证生成轨迹贴合真实人类操作节奏，系统严格限制里程碑时间偏差 ≤2 s、总耗时偏差 ≤15%，并按弧长重定时（arc-length retiming）对齐速度曲线；最后交给 DexMimicGen 在不同初始物体位姿下做大规模扩增。
+3. Sim-to-Real 物理与视觉标定。硬件平台采用双臂 6-DoF YAM 机械臂配平行夹爪，以 30 Hz 采样并通过 JoyLo / YAM Leader 完成遥操作。为了让仿真动力学逼近真机，团队执行了重力补偿校准，并用 0.3–22 Hz 扫频正弦激励结合 Levenberg-Marquardt 算法在频域拟合关节 PD 控制器的刚度与阻尼参数；视觉侧则叠加每 30 步重采样材质与 Poly Haven 室内 HDRI 光照随机化。在单张 RTX 5090 上开启 256 个并行环境与三路 320×240 RGB 渲染时，系统吞吐达 1,679 steps/s；配套在 Hugging Face 公开 115 GB LeRobot v2.0 格式数据集，包含 1,200 个 USD 物体、56,908 条轨迹与 401.07 小时数据。
+
+## 消融实证、工程边界与可复现条件
+团队在 PutPot、HangMug、PutCharger 三项双臂桌面任务上累计开展了超 5,000 次真机试验（每任务测试 5 组未见实物、每组 20 次），并跨两类策略后端验证——分别是基于 DINOv3 + FMT 的视觉策略与基于 GR00T N1.6 的模型（输入 14 维本体状态，输出 50 步动作块）。结果显示，SimScale 在两个后端上平均领先 60 条真机示范的 Real-Demos 达 30.0% 与 24.3%，领先 120 条人类示范的最强仿真基线 SimFoundry cousins + DexMimicGen 达 31.7% 与 32.9%。在数据缩放曲线上，SimScale 仅用 10 个生成资产就达到 57.6% 真机均值，超过全部 40 资产基线；当扩增至 160 个资产与 16,000 条轨迹后，三项任务零样本真机得分全部突破 96%。资产质量消融同样印证了参数空间约束的价值：AssetEngine 零样本真机均值达 84.9%，大幅领先 GPT-6-Astra（43.4%）与 Articraft（36.6%）。
+
 | 方法 / 基线 | 资产生成机制 | 人类示范需求 | 失效边界 | 真机代表表现 |
 | --- | --- | --- | --- | --- |
 | Real-Demos | 3 组实物测试集 | 60 条真机遥操作 | 实机几何增广贵，未见物体过拟合 | 未见物体落后 SimScale 46.0% |
 | RoboCasa / SimFoundry + DexMimicGen | 手工库或测试视频重建数字表亲 | 120 条（40 资产×3） | 绑定视频场景或单类实例受限 | 最强外部基线仍落后 31.7%–32.9% |
 | Articraft / GPT-6-Astra 资产 | 逐资产独立文本/图像生成 | 120 条 | 批量采样漂移出物理畸形资产 | 真机均值 36.6% / 43.4%（vs 84.9%） |
 | SimScale（AssetEngine + DemoEngine） | 类别级参数空间 + 双评审 + 分镜迁移 | 仅 1 条仿真遥操作 | Agent 编排源码未开源；限刚体/铰接体 | 160 资产三任务零样本均超 96% |
+
+在工程复现层面，虽然团队以 MIT 协议开源了 ARISE-Initiative/simscale 仿真基建仓库，但整体技术栈深度绑定 NVIDIA Isaac Lab/Sim、CuRobo、GR00T N1.6 与 RTX 5090 硬件生态，且核心智能体编排逻辑与上游模型调用成本尚未完整公开。
 
 ## 交叉核查与口径边界
 - 本工作台核查：GitHub 仓库仅开源 Isaac Lab 3.0.0 + Isaac Sim 6.2 环境与评测脚本，未开源 AssetEngine 与 DemoEngine 智能体编排源码；HF 401 小时数据基于 Isaac Lab 2 生成，仓库提示在 Lab 3 重放存在动作差异，且未披露 GPT-5.6 API 成本。

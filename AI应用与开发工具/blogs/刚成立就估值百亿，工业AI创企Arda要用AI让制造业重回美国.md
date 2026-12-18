@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 ## 观点
 
-- 观点：前 OpenAI CRO Bob McGrew 等创立的 Arda Industries 以 \$232M 融资、\$1.5B 估值出圈，当前在 Anduril 跑通的是“软件定义制造工程”层（把 CAD/PLM 变更自动译为车间 SOP）；而机器人自动编程执行与消费电子回流仍处原型期，面临夹具公差与供应链硬约束。
-- 定义：Arda Industries 是一家工业制造自动化 AI 软件公司，通过 AI 代理整合 CAD、PDF 与 PLM 文件构建统一制造数据模型（Single Source of Truth），在产品改型时自动重排工序、工装与可视化作业指导书。
-- 背景与归属：综合 Arda 官网（arda.ai）、Tectonic Defense（2026-10-23）与 AIPressRoom（2026-10-20）三份公开报道；累计融资 \$232M（Accel 与 Founders Fund 领投 \$72M 种子轮，Altimeter、Accel 与 Khosla Ventures 领投 \$160M A 轮，跟投含 8VC、XYZ、SVAngel、Felicis）。
+- 观点：前 OpenAI CRO Bob McGrew 等创立的 Arda Industries 以 \$232M 融资、\$1.5B 估值出圈，目前在 Anduril 跑通的是“软件定义制造工程”层（将 CAD/PLM 变更自动译为车间 SOP）；机器人自动编程执行与消费电子回流仍处原型期，受制于夹具公差与供应链硬约束。
+- 定义：Arda 用 AI 代理整合 CAD、PDF 与 PLM 构建统一制造数据模型（Single Source of Truth），在产品改型时自动重排工序、工装与作业指导书。
+- 背景与归属：综合 arda.ai、Tectonic Defense（2026-10-23）与 AIPressRoom（10-20）；累计融资 \$232M（\$72M 种子轮 + \$160M A 轮）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · 如果只看Arda的描述，其描述的远期的智能机器人+智能产线调度还有点远，近期的AI构建和](assets/auto_pdf_80aa38da_p3.webp)
@@ -49,6 +49,8 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 - 豪华创始组合：CEO Bob McGrew（前 OpenAI CRO，曾任 Palantir 首个十年工程产品高管并参与构建前线部署工程师模式，提出在西得克萨斯打造自动化“深圳级”硬件响应能力）；首席 AI 官 Augustus Odena（前 Adept 联创兼研究负责人、Google Brain 思维暂存区 scratchpad 共同提出者）
 - 补充细项：CTO Alex Mark（前 Palantir 国防工程负责人、参与 Project Maven 及美国国税局 IRS Direct File）；顾问 Jakob Frick（前 Radiant AI 创始人，后并入 SpaceXAI，曾任职 Palantir 6 年）。
 - 跨赛道外溢障碍：公司计划借 \$232M 资金从防务军工向无人机、智能手机消费电子及数据中心硬件扩张。但 AIPressRoom 亦警示，AI 制造流程在商业制造业规模化仍受制于既有工厂工作流惯性、系统集成 CAPEX、一线技工再培训成本及亚洲成熟消费电子供应链的深厚成本护城河。
+
+- 融资结构与股东明细补充：公司累计 \$232M 融资由 Accel 与 Founders Fund 领投 \$72M 种子轮、Altimeter/Accel/Khosla Ventures 领投 \$160M A 轮构成，跟投方包括 8VC、XYZ、SVAngel 与 Felicis。
 
 ## 交叉核查与口径边界
 

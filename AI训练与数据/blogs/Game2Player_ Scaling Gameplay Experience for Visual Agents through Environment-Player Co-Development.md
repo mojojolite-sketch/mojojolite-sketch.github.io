@@ -29,20 +29,32 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 ## 观点
 
-- 观点：Game2Player 通过「Builder 环境封装 + VLM/代码双玩家协同除错」管线，将可验证游戏轨迹边际采集成本由 VLM 在线推演的 \$54.7/小时压至代码策略重放的 \$0.13/小时，但仍依赖闭源强模型构建且局限于暂停时钟回合制。
-- 定义：UIUC（Tong Zhang、Huan Zhang 课题组）与 UCSB 等机构提出的视觉智能体游戏经验扩展框架（arXiv:2611.24154v1），以双接口 State API 隔离探针与可见观测，实现免人工打分。
-- 背景与归属：2026-11-18 学术论文，开源代码与 4B/9B 模型，聚焦小参数 VLM 蒸馏增益。
+- 观点：Game2Player 以「Builder 环境封装 + VLM/代码双玩家除错」将游戏轨迹边际成本从 \$54.7/h 压至 \$0.13/h，但仍依赖闭源强模型且限于暂停时钟回合制。
+- 定义：UIUC/UCSB 视觉智能体游戏扩展框架（arXiv:2611.24154v1），以双接口 State API 隔离探针与可见观测。
+- 背景与归属：2026-11-18 论文，开源代码与 4B/9B 模型。
+
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1 Game2Player turns 568 in-the-wild web games into verifiable environments wit…](assets/auto_pdf_872cf1b4_fig1.webp)
+![原论文 p.5 · Figure 2 Overview of Game2Player. The Scout selects games from web portals (top). In…](assets/auto_pdf_872cf1b4_fig2.webp)
+![原论文 p.6 · Figure 3 Two players on the same task and one training format. The code policy reads…](assets/auto_pdf_872cf1b4_fig3.webp)
+![原论文 p.7 · Figure 4 The Game2Player collection and its training data. The 568 games cover divers…](assets/auto_pdf_872cf1b4_fig4.webp)
+![原论文 p.8 · Figure 5 Progress-weighted sampling. Actions receive weights from progress and repeti…](assets/auto_pdf_872cf1b4_fig5.webp)
+![原论文 p.9 · Figure 6 Task outcomes of co-development on 20 games and 145 frozen tasks, with a GPT…](assets/auto_pdf_872cf1b4_fig6.webp)
+![原论文 p.9 · Figure 7 Recording gameplay with GPT-6.1 Sol. The cost of recording gameplay for one…](assets/auto_pdf_872cf1b4_fig7.webp)
+![原论文 p.11 · Figure 8 Base and Game2Player models with thinking on and off. Progress (top) and su…](assets/auto_pdf_872cf1b4_fig8.webp)
+![原论文 p.12 · Figure 10 Training data and training steps. Progress and success on PlayerBench and…](assets/auto_pdf_872cf1b4_fig10.webp)
+![原论文 p.13 · Figure 11 Qwen3.5-4B and Game2Player-4B on four held-out PlayerBench tasks, with thi…](assets/auto_pdf_872cf1b4_fig11.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 机制与关键实证
 
-1. 双接口与协同闭环：Builder 依托 Unity WebGL、Flash、Godot、PICO-8 等七大引擎技能库包装离线网页游戏，State API 下分评测状态探针与仅暴露屏幕可见坐标的玩家观测；VLM Player 与 Coding Player 试玩并提交缺陷报告与观测请求，Builder 回放核实并修复至清零。
-2. 规模与成本剪刀差：建成 568 款游戏、3,436 个任务（50 款/287 任务划为 PlayerBench），录制 15.7K 轨迹（306.58 小时）。Coding Player 贡献 12.9K 条（217.69 小时，成功率 96.5%），重采样后占 1,563.6K 样本的 87.7%；VLM Player 贡献 2.9K 条（88.89 小时，成功率 21.8%），占 12.3%。GPT-6.1 Sol 写代码策略一次性成本 \$10.8，后续 \$0.13/小时录 7,775 步，对比 VLM \$54.7/小时录 354 步，超 12 分钟即具经济优势。
-3. 微调与消融表现：经进度加权 SFT（1.56M 样本，8 张 80GB GPU 单轮 9,237 步），Game2Player-4B/9B 在 PlayerBench 进度达 31.1%/31.2%（基座 15.9%/14.3%），GameWorld 达 49.5%/53.1%（基座 26.9%/30.0%）；开启 thinking 为 9B 在 GameWorld 带来 +19.2 个百分点增益。
+1. 闭环封装：Builder 借 Unity WebGL/Flash/Godot/PICO-8 等七类技能包装离线网页游戏，VLM 与 Coding Player 协同报错并修复至清零。
+2. 规模与成本：建成 568 游戏/3,436 任务（PlayerBench 50 款/287 任务），录 15.7K 轨迹（306.58h）；Coding 贡献 12.9K 条（96.5% 成功率，占 1,563.6K 样本 87.7%），VLM 占 12.3%。GPT-6.1 Sol 写代码一次性 \$10.8，后续 \$0.13/h（7,775 步）对比 VLM \$54.7/h（354 步），超 12 分钟即回本。
+3. 微调表现：进度加权 SFT 后，Game2Player-4B/9B 在 PlayerBench 达 31.1%/31.2%（基座 15.9%/14.3%），GameWorld 达 49.5%/53.1%（基座 26.9%/30.0%）；thinking 为 9B 增 +19.2 pp。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查：\$10.8 除以每小时差额 \$54.57 得 11.9 分钟，与论文 12 分钟盈亏平衡点吻合；换用 GPT-6.1 Sol 任 Builder 时有无报告均建成 136/145（93.8%）正确环境，报告仅把代码通关数由 62 抬至 82。
-- 本工作台推断：Game2Player-9B 在 PlayerBench（31.2%）仍远低于 GPT-6.1 Sol（62.7%），全量仅对 287 个测试任务做人工零错审计；若打通实时控制，代码回放范式可外溢至计算机操作代理。
+本工作台核查：\$10.8/\$54.57=11.9 分钟吻合 12 分钟盈亏点；GPT-6.1 Sol 建正确环境均 136/145（93.8%），报告仅将代码通关由 62 抬至 82。本工作台推断：9B 仍远低于 GPT-6.1 Sol（62.7%），仅 287 测试任务经人工零错审计。
 
 ---
 

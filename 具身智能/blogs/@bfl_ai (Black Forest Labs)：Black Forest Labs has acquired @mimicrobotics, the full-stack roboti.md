@@ -27,12 +27,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 [本地原件归档](../../../raw/0e0d7f1d1dceadbaacd0b19b914b71098d664037355e15b944c8612aef13a2c2) · 固定材料版本 `digest-material-0e0d7f1d1dceadbaacd0b19b914b71098d664037355e15b944c8612aef13a2c2@1` · [一手原站](https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html) · [触发线索（X (@bfl\_ai)）](https://x.com/bfl_ai/status/2130936846410518746)
 
 ## 观点
-- 观点：Black Forest Labs 以九位数美元收购苏黎世 mimic robotics，成立 Black Forest Labs Robotics，打通 FLUX 3 世界模型与 M1 灵巧手全栈交付。
-- 定义：本次并购将视频动作模型（VAM）与 21 自由度肌腱灵巧手及工厂系统集成合一。
-- 背景与归属：Black Forest Labs 与 mimic robotics 2026-12-10 官方公告与 GlobeNewswire 新闻稿，具商业与招聘属性。
+- 观点：视觉基模公司 Black Forest Labs（FLUX 系列开发商）宣布收购苏黎世全栈机器人公司 mimic robotics 并更名为 Black Forest Labs Robotics，打通前沿视觉模型与工厂机器人部署。
+- 定义：本次并购将 FLUX 视觉基础模型与 mimic 灵巧手及工厂集成业务合一。
+- 背景与归属：Black Forest Labs 2026-12-10 官方 X 公告，含招聘导向。
 
 ## 交叉核查与口径边界
-- 本工作台核查：并购后团队超 175 人，FLUX 3 Action 与宝马 295.8h 数据集已有试点，但具体交易对价、交割日及产线长期 OEE 均未披露。
+- 本工作台核查：原帖仅确认收购与团队更名，未披露交易对价、交割时间、团队人数及产线商业化指标，待补充正式交易文件。
 
 ---
 

@@ -28,8 +28,8 @@ origin_domain: "podcast"
 ## 观点
 
 - 观点：Robinhood 2021 年 1 月 GameStop 流动性脱险由双重机制促成——既靠 Micky Malka 首通电话动用预演条款清单锁定 Ribbit 锚定注资并触发跟投，更高度依赖 NSCC 对 6 家券商统一豁免 \$2.2B 超额资本溢价（ECP），单一私人融资不足以独立覆盖 \$3.7B 原始保证金通知。
-- 定义：Founders Podcast 对 Robinhood CEO Vlad Tenev 的长访谈复盘，结合 SEC 424B4、FY2025 10-K、Q3 2026 10-Q 与众议院金融服务委员会（HCFS）调查报告，穿透 2021 年清结算危机融资与公司向期权、事件合约及 RIA 托管平台的演进。
-- 背景与归属：David Senra（Founders Podcast）访谈 Vlad Tenev，叠加 SEC EDGAR 法定财报与 SEC/HCFS 2021 年调查报告核验；受访者为公司联创兼 CEO，播客中插播的 Router 降本 92% 属赞助口播。
+- 定义：Founders Podcast 访谈 Vlad Tenev 复盘，叠加 SEC 424B4、FY25 10-K、Q3 26 10-Q 与 HCFS 报告穿透 2021 危机融资与业务演进。
+- 背景与归属：David Senra 访谈联创兼 CEO Vlad Tenev，叠加 SEC/HCFS 报告核验；播客 Router 降本 92% 属赞助口播。
 
 ## 2021 年 GameStop 清结算危机与应急融资穿透
 

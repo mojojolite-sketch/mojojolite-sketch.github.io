@@ -28,10 +28,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 [本地原件归档](../../../raw/68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c) · 固定材料版本 `digest-material-68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c@1` · [一手原站](https://www.anthropic.com/research/claude-plays-robotics) · [触发线索（海外独角兽）](https://mp.weixin.qq.com/s/K7bBLTtdsvVmSkBCYAHfjw)
 
 ## 观点
-- 观点：OpenAI 与 Anthropic 虽均押注通用大模型驱动物理世界，但战略已彻底分道扬镳——OpenAI 走类 Tesla Optimus 的全栈软硬一体重资产路线（自研灵巧手/执行器、百人三班倒数采并将团队并入主研究线），Anthropic 走轻资产通用底座路线（把具身人才编入 Claude 预训练、借 MHS 标准接管存量实验与工业设备，以仿真闭环驱动模型演进）。
-- 定义：本篇通过人事履历、岗位结构、数采工厂与仿真评测一手信号，拆解两大前沿实验室在具身智能上的组织形态、商业切入点与创业生态位。
-- 背景与归属：综合海外独角兽（Haozhen、Siqi）截至 2026-11-27 的官网招聘与 LinkedIn 盘点、Anthropic《Claude Plays Robotics》博客、Humanoids Daily 对 Fable 5.2（RoboDojo Sim）的报道、Fortune 对 OpenAI 11 月重组报道及 Business Insider 数采实验室调查。
-- 利益披露：基于公开滞后招聘与履历信号推演，内部保密进度可能超前；仿真基准得分不等同真机产线零样本可靠性。
+- 观点：OpenAI 与 Anthropic 虽均押注通用大模型驱动物理世界，但战略已彻底分道扬镳：OpenAI 走类 Tesla Optimus 的全栈软硬一体重资产路线（自研灵巧手与执行器、百人三班倒数采并并入主研究线）；Anthropic 走轻资产通用底座路线（具身人才编入 Claude 预训练、借 MHS 标准接管存量设备，以仿真闭环驱动演进）。
+- 定义：基于人事履历、岗位结构、数采工厂与 Embody 仿真评测，拆解两大实验室的组织形态、控制接口与创业生态位。
+- 背景与归属：综合海外独角兽截至 2026-11-27 招聘与 LinkedIn 盘点、Anthropic 博客与 Embody 基准、Humanoids Daily、Fortune 与 Business Insider 调查。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Six bar graphs showing different AI models' classic control performance on various tasks…](assets/auto_web_68f59e60_fig1.webp)
@@ -56,26 +55,38 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原站图表 · Three bar charts showing various models' performance on LIBERO-40 under three context tr…](assets/auto_web_68f59e60_fig20.webp)
 <!-- primary-visual-gallery:end -->
 
-## 终局目标、组织演进与人才流动
-- OpenAI 的三次转向与重资产中后台：Sam Altman（9 月）与首席研究官 Mark Chen（7 月 ICML）先后提出先用机器人建数据中心、终局人人一台个人机器人，目标 2027 年公开演示自研人形本体；并从 Meta、Apple 引入财务与法务中后台。
-- 继 2020 年放弃魔方项目、2024-02 联手 Figure 后于 2025-02 分手、经 Aditya Ramesh 世界仿真线演化为内部硬件组后，2026-11 因 GPT-6 Astra 已可直接完成部分操作任务，团队并入 Mark Chen 主研究线。
-- OpenAI 的人员规模与高层流失：公开在职相关成员 38 名（今年新增/转正 26 人，在招 17 岗含 5 个电机/执行器岗），但今年已有至少 8 人离职，包括 3 位负责人——1 月 Rami Al-Rfou 回 Google、3 月硬件负责人 Caitlin Kalinowski 辞职、8 月供应链负责人 Morgan Teachworth 离开，另有王若宸回国创业。
-- Anthropic 的预训练融入与并购：11 月招股书明确将机器人、先进制造与物流列为潜市；7 月 Jan Leike 转牵头机器人，且年内直接引入 9 名具身研究者（总计至少 25 人，公开去向 4 人进 Claude 预训练，含 Carlos Florensa、Sedrick Keh、Alexander Sax，以及 Andrej Karpathy 加速预训练）。
-- 2 月收购桌面操作团队 Vercept 与 Runhouse，Dario Amodei 押注从 Computer Use 向物理操作泛化；春季曾与 Physical Intelligence 初步洽购未推进。
+## 旧范式痛点与工程基线对照
+具身智能长期困于两套割裂旧范式：通用大模型只管高层对话、底层控制交由孤立规则导致长尾异常脆弱；或者先重金造人形本体再海量雇人遥操作，供应链磨合与人力数采成本高昂，且采集的家务动作与工业商业化场景存在错位。两大实验室围绕「是否自造本体」与「大模型在哪一层抽象接口介入物理控制」分化出两条基线，核心涉及三个基础概念：
+- VLA（视觉-语言-动作模型）：将摄像头画面与语言指令直接映射为机器人关节动作的端到端控制网络。
+- Sim-to-Real（仿真到真机迁移）：先在 MuJoCo 等虚拟物理引擎低成本训练策略，再参数对齐部署到实体机器人的工程链路。
+- MHS（Model Hardware Standard，模型硬件标准）：Anthropic 推进的统一硬件驱动接口，让大模型无需自造机械臂即可直接接管实验室与工业存量设备。
+
+## 组织演进、控制接口与仿真闭环
+- OpenAI 三次转向与重资产中后台：继 2020 年放弃魔方项目、2024-02 联手 Figure 后于 2025-02 分手、经 Aditya Ramesh 世界仿真线演化为内部硬件组后，2026-11 因 GPT-6 Astra 已可直接完成部分操作任务，团队并入首席研究官 Mark Chen 主研究线。Sam Altman（9 月）与 Mark Chen（7 月 ICML）先后提出先用机器人建数据中心、终局人人一台个人机器人，目标 2027 年公开演示自研人形本体，并从 Meta、Apple 引入财务与法务中后台。
+- OpenAI 人员扩张与高层震荡：公开在职相关成员 38 名（今年新增/转正 26 人，在招 17 岗含 5 个电机/执行器岗），从 Tesla Optimus、Meta、Foundation 挖来骨干并在 11-27 遭 Apple 反诉纠纷；但今年已有至少 8 人离职，含 3 位负责人——1 月 Rami Al-Rfou 回 Google、3 月硬件负责人 Caitlin Kalinowski 辞职、8 月供应链负责人 Morgan Teachworth 离开，另有王若宸回国创业。
+- Anthropic 预训练融入与桌面外溢：11 月招股书将机器人、先进制造与物流列为潜市；7 月 Jan Leike 转牵头机器人，年内引入 9 名具身研究者（总计至少 25 人，公开去向 4 人直入 Claude 预训练，含 Carlos Florensa、Sedrick Keh、Alexander Sax，以及 Andrej Karpathy 加速预训练）。2 月收购桌面操作团队 Vercept 与 Runhouse，Dario Amodei 押注从 Computer Use 向物理操作泛化；春季曾与 Physical Intelligence 初步洽购未推进。
+- Anthropic Embody 基准与四类控制接口实证：Anthropic 团队（Shmuel Berman、Michael Ilie、Jia Deng、Daniel Freeman）构建 Embody 基准，测试语言模型跨经典控制（倒立摆、hopper、新增弹球游戏 TwinFlipper 规避预训练记忆）、足式运动导航（含仿真四足/人形及真机 Unitree Go2 Project Fetch）与机械臂操作三大领域的控制能力，并在 MuJoCo 中评估四种抽象层级的控制接口（直接控制每步暂停仿真以消除推理延迟）：
+  1. 直接控制（direct control）：直接输出关节力矩或作用力，多数失败，低层操作完整任务成功率仅 0%–5.5%。
+  2. 程序化控制（programmatic control）：编写 Python 控制器驱动物理系统。
+  3. 策略控制（policy control）：向预训练 VLA 策略发送高层指令并监督，新模型更善于识别动作失败，在 VLA 独立完不成的任务上实现净增益。
+  4. 强化学习监督（RL supervision）：训练小策略后部署，如 MuJoCo 宇树 Go2 场景中 Opus 4.6 写奖励函数训小模型起身。
+- 仿真闭环结论：Embody 证实模型得分与控制接口强相关，人形等高难本体当前仅在高层抽象接口具备牵引力，通用模型尚无法脱离预训练策略直控人形，但已在良好单次运行中自主写工具引导四足走迷宫或抓取餐盘放到炉灶上。外部基准 RoboDojo Sim 上，Fable 5.2 达 64.9%（对比 Fable 5.1 的 27.6%），胜出 Gemini Robotics-ER。
 
 ## 硬件、仿真与数采产线横向对比
 | 维度 | OpenAI Robotics | Anthropic |
 | --- | --- | --- |
-| 仿真定位 | 服务 Sim-to-Real 迁移、Codex 有限元分析与 RL 真机调试 | 通用模型闭环评测场：MuJoCo 宇树 Go2（Opus 4.6 写奖励训小模型起身）；RoboDojo Sim Fable 5.2 达 64.9%（vs Fable 5.1 27.6%，胜 Gemini Robotics-ER） |
-| 本体与器件 | 自研五指灵巧手、电机与执行器（挖来 Tesla Optimus、Meta、Foundation 骨干，11-27 遭 Apple 反诉纠纷） | 不造本体；5 个硬件相关在招岗中 4 个面向算力数据中心，1 个为采购合同 |
-| 训练数据与接口 | 旧金山 ~100 名（跨部门 >200 名）Apex Systems 三班倒操作员（早中 \$24/h、夜班 \$27/h，约工程师薪资 10%–25%）用 GELLO 遥操作 Franka 叠衣放面包，3 月租下 Richmond 20 万平方英尺仓库 | 无专职真机数采岗；依托 Arco Bast 与 Alek Kemeny 推进 Model Hardware Standard（MHS）直连实验室显微镜、移液站与半导体/航空既有设备 |
+| 组织与人才 | 并入 Mark Chen 主研究线；38 人在职、17 岗在招，年内至少 8 人离职（含 3 位负责人） | Jan Leike 牵头，至少 25 人，4 人进 Claude 预训练；收购 Vercept 与 Runhouse |
+| 仿真定位 | 服务 Sim-to-Real 迁移、Codex 有限元分析与 RL 真机调试 | 通用模型闭环评测场：Embody 四接口基准、MuJoCo 宇树 Go2、RoboDojo Sim Fable 5.2 达 64.9% |
+| 本体与器件 | 自研五指灵巧手、电机与执行器，目标 2027 年演示自研人形 | 不造本体；5 个硬件在招岗中 4 个面向算力数据中心，1 个为采购合同 |
+| 训练数据与接口 | 旧金山 ~100 名（跨部门 >200 名）Apex Systems 三班倒操作员（早中 \$24/h、夜班 \$27/h，约工程师薪资 10%–25%）用 GELLO 遥操作 Franka 叠衣放面包，3 月租下 Richmond 20 万平方英尺仓库 | 无专职真机数采岗；依托 Arco Bast 与 Alek Kemeny 推进 MHS 标准，直连实验室显微镜、移液站与半导体/航空既有设备 |
 
-## 创业公司生态位与策略张力
-- 三类剩余切口：若通用 API 趋同，独立创业公司可聚焦通用灵巧手/高精硬件（如 Wuji）、硬件强耦合高频小脑 System 1（如 Sunday）以及精细接触操作数据与 RL 环境；但须规避在通用能力上与巨头正面烧钱，亦防过度定制（FDE）沦为升级包袱。
+## 工程边界与可复现条件
+- 仿真向真机迁移边界：Embody 直接控制人为暂停仿真消除了推理延迟，公开仿真高分不等同于真实产线零样本可靠性，物理摩擦与高频接触力反馈仍待真机闭环验证。
+- 创业公司三类剩余生态位：若通用大模型 API 趋同，独立创业公司应聚焦通用灵巧手与高精硬件（如 Wuji）、硬件强耦合高频小脑 System 1（如 Sunday）以及精细接触操作数据与 RL 环境；规避通用大脑正面烧钱，同时防范过度依赖前线部署工程师（FDE，驻场深度定制）沦为升级包袱。
 
 ## 交叉核查与口径边界
-- 本工作台核查：OpenAI 实验室主采叠衣、烤面包等家务动作与其高管宣称「优先建数据中心」存在表观错位，既为积累通用操作元技能，也反映其在家庭与工业落地间的摇摆；Anthropic 借 MHS 切入高价值存量仪器则成功避开本体制造与重度人力管理。
-- 本工作台推断：两条路线将于 2027 年迎来首次交叉验证——检验 OpenAI 自研人形真机演示与 Anthropic 实验室/产线 MHS 规模部署谁先跑通正向单位经济性。
+- 本工作台核查：拆解基于公开滞后招聘与履历信号，内部保密进度可能超前，且仿真高分不等同真机产线零样本可靠性。OpenAI 实验室主采叠衣、放面包等家务动作，与其高管宣称「优先建数据中心」存在表观错位，既积累通用操作元技能，也反映其在家庭与工业落地间的摇摆；Anthropic 借 MHS 切入高价值存量仪器则规避了本体制造与重度人力管理。
+- 本工作台推断：两条路线将于 2027 年迎来首次交叉验证，核心检验 OpenAI 自研人形真机演示与 Anthropic 实验室/产线 MHS 规模部署谁先跑通正向单位经济性。
 
 ---
 

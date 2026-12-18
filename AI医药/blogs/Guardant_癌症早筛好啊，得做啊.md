@@ -33,7 +33,7 @@ origin_domain: "sec"
 
 - 观点：Guardant Health 2026Q3 营收增 36.1% 至 \$3.61 亿且 Shield 筛查单季放量 180.1%，但 TwinStrand 专利终审判赔超 \$2.45 亿加 6% 提成、血液早筛对晚期腺瘤仅 13.2% 的解剖屏障及 Natera MRD 压制构成三重制约。
 - 定义：液体活检龙头 Guardant Health（NASDAQ: GH）2026Q3 财报业绩、血液肠癌早筛 Shield 临床与单位经济拆解及肿瘤知情全基因组 MRD 产品 Reveal Ultra 战略转向评估。
-- 背景与归属：依据 Guardant Health 2026Q3 Form 10-Q、NEJM ECLIPSE 研究、特拉华州联邦地院 2026-08-21 终审判决及 Natera 同期季报核验；联席 CEO Helmy Eltoukhy 与 AmirAli Talasaz 具维护 ADLT 溢价与增长叙事立场。
+- 背景与归属：据 2026Q3 10-Q、NEJM ECLIPSE、特拉华 2026-08-21 终审判决及 Natera 季报核验；联席 CEO 具维护 ADLT 溢价立场。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_78ffa4c9_fig1.webp)

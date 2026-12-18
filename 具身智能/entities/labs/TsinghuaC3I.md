@@ -75,7 +75,7 @@
 
 关联文章：[《HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation》](../../blogs/HandsOn_%20A%20Large-Scale%20Simulation%20Benchmark%20for%20Generalizable%20Dexterous%20Manipulation.md)
 
-> 追查结论摘要：观点：HandsOn 是目前数据规模（18,000 条人类仿真遥操、56 小时三视角）与基线覆盖面（10 种主流策略含 VLA、WAM、DP 与 GPT-6）最完整的纯仿真灵巧操作基准之一，其 29.1%（Core-50）与 0.4%（Transfer-16）的实测天花板有力证伪了当前开源 VLA/WAM 在高自由度工具操作（2.9%）与精密插装（2.2%）上的泛化成熟度；
+> 追查结论摘要：观点：HandsOn（18,000 条人类遥操、56 小时三视角、10 类主流策略）是目前覆盖最全的纯仿真灵巧操作基准之一，其 29.1%（Core-50）与 0.4%（Transfer-16）实测天花板证伪了开源 VLA/WAM 在高自由度工具操作（2.9%）与精密插装（2.2%）的泛化成熟度；但“5 臂 6 手”尚停留在资产目录，全部公开打分锁死 ROKAE AR5-08 + Wuji Hand 1。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

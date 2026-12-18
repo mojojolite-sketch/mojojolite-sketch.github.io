@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：由浙大 CAD&CG 国家重点实验室章国锋与前商汤研究总监刘浩敏创立的 InSpatio（影溯），在实时帧生成（WorldFM 10–25 FPS）与无位姿前馈 3DGS 重建（QuerySplat 4 视角 0.949 秒）给出扎实学术验证，但从视觉级 3D 资产跨越至可替代真机采数的具身物理仿真仍隔着动力学参数校准与大场景计算瓶颈。
-- 定义：本篇交叉核查 InSpatio 官网文档与两篇 arXiv 预印本（2603.11911 与 2608.01186），拆解 WorldFM、InSpatio-World 1.0/1.5、QuerySplat 与对象级模拟器 Topos 的技术路径与实证边界。
-- 背景与归属：研发团队源自浙江大学 CAD&CG 国家重点实验室与商汤 SenseMARS/StarGen 3D 视觉团队，QuerySplat 联合北航虚拟现实全重实验室与浙大共同署名并以 Apache 2.0 开源，经本工作台交叉核查。
+- 观点：由浙大 CAD&CG 章国锋与前商汤研究总监刘浩敏创立的 InSpatio（影溯），在实时帧生成（WorldFM 10–25 FPS）与无位姿 3DGS 重建（QuerySplat 4 视角 0.949 秒）给出扎实学术验证，但从视觉 3D 资产跨越至可替代真机的具身物理仿真仍隔着动力学标定与大场景算力瓶颈。
+- 定义：交叉核查 InSpatio 官网与两篇 arXiv 论文（2603.11911、2608.01186），拆解 WorldFM、InSpatio-World 1.0/1.5、QuerySplat 与 Topos。
+- 背景与归属：团队源自浙大 CAD&CG 与商汤 SenseMARS/StarGen；QuerySplat 联合北航虚拟现实全重实验室以 Apache 2.0 开源。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Examples of generated worlds across diverse styles, including photorealisti…](assets/auto_pdf_a8da6d72_fig1.webp)
@@ -49,7 +49,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - 逐帧独立推理与三阶段管线：InSpatio-WorldFM 放弃传统双向注意力视频扩散，改用 Frame Model 抑制延迟与长程漂移。
 - 逐帧独立推理与三延伸：Stage I 以 PixArt-Sigma 作图像先验，Stage II 将目标噪声、点云投影显式 3D 锚点与最近参考帧隐式记忆拼接，以 PRoPE 注入相机投影矩阵（收敛与视角稳健性优于 Plücker 射线嵌入），Stage III 用 2 步 DMD 蒸馏（t_mid=200）压缩采样步数。
 - 合成数据微调与实测吞吐：团队基于 DL3DV 与 RealEstate10K 抽样 16 帧片段（MapAnything 估位姿深度），并借 Unreal Engine 生成带碰撞回避真值轨迹的 Synthetic Data 受限步数微调；在 512×512 分辨率下，单张 H 系列 GPU 达约 25 FPS，RTX 4090 达 10 FPS。
-- 论文自述短板与 1.0/1.5 口径区分：WorldFM 第 4.1 节坦承动态场景生成薄弱、依赖离线全景记忆导致在线运动边界，且无时序约束引起帧抖动；商业线 InSpatio-World 1.0（1.3B）在 2026 年 7 月 WorldScore-Dynamic 实时向居首（单 GPU 24 FPS），官网明示该成绩仅属 1.0 而非扩展多图/全景输入的 1.5 版本。
+- 论文自述短板与 1.0/1.5 口径区分：WorldFM 第 4.1 节坦承动态场景生成薄弱、依赖离线全景记忆导致在线运动边界，且无时序约束引起帧抖动；商业线 InSpatio-World 1.0（1.3B）在 2026 年 7 月 WorldScore-Dynamic 实时向居首（单 GPU 24 FPS），官网明示该成绩仅归属 1.0，尚未延伸至支持多图/全景输入的 1.5 版本。
 
 ## QuerySplat 无位姿 3DGS 重建与 Topos 交互模拟器
 
@@ -71,6 +71,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - 学术基准与竞赛背书：QuerySplat 与 WorldFM 的底层 3D 重建与位姿估计路线经受了包括 Cambridge 等经典视觉定位与重建 Challenge 场景检验，强调在无标定输入下保持几何一致性，为 Topos 对象级物理仿真提供上游资产。
 
 - 技术渊源与生态定位：由浙大 Computer Graphics 领域专家担任 Chief Scientist 领衔，团队将 Diffusion Models 与 Generative AI 空间生成结合，目前面向 China 及全球具身开发者开放 Early Access 评测通道。
+
+## QuerySplat 解耦消融与训练实现细节（一手论文补充）
+
+- 论文署名与基准对比幅度：QuerySplat（arXiv:2608.01186v1，2026-08-02 发布）由 Yinglong Li、Donghui Shen、Xiaoyu Zhang、Zhichao Ye、Hongyu Wu、Aimin Hao、Guofeng Zhang 与 Haomin Liu 联合署名（北航虚拟现实技术与系统全重实验室、InSpatio Research 与浙大 CAD&CG）。在 DL3DV 基准上，QuerySplat 除较最优无位姿基线领先 +2.30 dB PSNR 外，相较需已知相机位姿的最优基线亦实现 +1.04 dB 的平均 PSNR 提升，并支持开放场景（In-the-Wild）重建、3D 场景修复及文生视频（T2V）生成视角重建。
+- 双分支特征聚合消融实证：受限于全量训练算力开销，论文在基础训练阶段（150K 次迭代、4 视角插值在大型/中型/小型切分上的均值）进行了三组架构消融对比。完整双分支解耦架构（Ours）录得 22.8963 dB PSNR、0.7381 SSIM 与 0.2682 LPIPS；退化为单分支特征融合（One-branch Query）后，指标降至 20.9161 dB PSNR、0.6593 SSIM 与 0.3440 LPIPS；若进一步移除外观分支仅保留几何预测（w/o Appearance），则跌至 18.6447 dB PSNR、0.5782 SSIM 与 0.4254 LPIPS，量化验证了外观与几何显式解耦对高频纹理恢复的决定性贡献。
+- 分阶段训练与正则化超参：模型以预训练 VGGT-Omega 为编码器，解码端配置 12 层几何层（N_geo=12）与 6 层外观层（N_app=6），仅在 DL3DV 的 512×512 中心裁剪图像上完成基础训练与渐进微调两阶段优化。基础阶段在 4 个随机输入视角上以 1e-4 学习率迭代 300K 步优化 1,024 个查询；Chamfer 距离与不透明度正则在前 20K 步退火归零，LPIPS 感知损失于第 100K 步引入并渐进升至 0.05 权重，以兼顾早期几何收敛与后期高频细节。
 
 ## 交叉核查与口径边界
 

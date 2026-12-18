@@ -30,9 +30,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：衍生自帝国理工学院 Robot Learning Lab 的 Machenta 获 Creandum 与 USV 联合领投 \$40M 种子轮，其 Vision-Demo-Action（VDA）模型绕开真机遥操作数据军备竞赛，完全依靠六维随机化仿真训练“如何从单次示范即时学习”的元学习函数，在刚体抓取与轻工业自复位任务跑通零微调跨本体执行，但高摩擦接触、形变物体与长程遮挡下的泛化上限仍待规模化算力检验。
-- 定义：VDA（Vision-Demo-Action）是 Machenta 提出的端到端即时机器人学习（Instant Robot Learning）基础模型，推理时以人类单次真机示范替代自然语言提示，结合实时连续图像流闭环输出动作，跳过传统 VLA 耗时数天至数周的任务后训练（post-training）。
-- 背景与归属：综合领投方 Creandum、Union Square Ventures投资笔记及 Machenta 官方博客（2026-10-27）；CEO Edward Johns与 CTO Vitalis Vosylius在伦敦 King's Cross 创立。
+- 观点：帝国理工 Robot Learning Lab 衍生的 Machenta 获 Creandum 与 USV 领投 \$40M 种子轮，其 VDA 模型绕开真机遥操作军备竞赛，靠六维随机化仿真训练“单次示范即时学习”元学习函数，在刚体抓取与轻工业复位跑通零微调跨本体执行，但高摩擦接触、形变与长程遮挡泛化仍待验证。
+- 定义：Vision-Demo-Action（VDA）是 Machenta 提出的端到端即时机器人学习模型，以人类单次真机示范替代语言提示并结合连续图像流闭环控臂，跳过传统 VLA 数天至数周后训练。
+- 背景与归属：综合 Creandum、USV 投资笔记与 Machenta 官网（2026-10-27）；CEO Edward Johns 与 CTO Vitalis Vosylius 创立于伦敦 King's Cross。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器](assets/auto_pdf_cae76cc4_p1.webp)
@@ -53,6 +53,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 - 1 小时自复位压测与算力路线：周末连续 1 小时压测录得 74/74 次积木入碗、78/78 次螺丝刀往返交接与 97/99 次竖立瓶子（2 次失败源于碰撞与运动学限位）。团队提出“三倍加注 Bitter Lesson”扩张路径，用算力同步放大模型容量、元学习器与仿真世界密度，与 Rhoda AI、Generalist（Gen-1.5）及 Skild AI（S1）等依赖真机上下文数据的路线形成鲜明分叉。
 
 - 投资方尽调与算力投入视角：领投方 Creandum 与 Union Square Ventures 均将 Machenta 视为用纯仿真元学习替代重人力真机遥操的范式押注，认为当任务示范在推理侧变成轻量化提示输入后，边际部署周期可从数周微调压低至分钟级现场示教，但仍高度依赖后续算力投入拉高复杂接触、强遮挡长程工序与柔性形变物体的泛化上限，并补齐工业级标准化定量基准验证。
+
+- 团队渊源与技术定位补充：Machenta 由帝国理工学院 Robot Learning Lab 核心成员 Edward Johns 与 Vitalis Vosylius 在伦敦 King's Cross 创立，获得 Creandum 与 Union Square Ventures 联合领投，试图以纯仿真元学习重塑传统 VLA 耗时数周的后训练（post-training）交付周期。
 
 ## 交叉核查与口径边界
 

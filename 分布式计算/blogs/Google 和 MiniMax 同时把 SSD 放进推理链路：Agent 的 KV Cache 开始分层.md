@@ -29,35 +29,43 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "inline_pr
 
 ## 观点
 
-- 观点：长上下文 Agent 推理正推动 KV Cache 由单一 HBM 向「HBM 热池 + 共享 NVMe SSD 全量历史」演化；Google Gemini 4 靠零存储费与 95% 折扣直接改善跨轮 API 经济性，而 MiniMax MFlashKV 虽在 25 ms 延迟下将吞吐推至全 HBM 的 1.39 倍，其复用仍高度受制于模型-存储协同训练与裸盘驱动白名单。
-- 定义：将多轮 Agent 推理 KV Cache 延伸至 NVMe SSD 的两条工程路径——请求级前缀持久化（Gemini 4）与层间两步前瞻稀疏预取加 4 KiB 异步直读（MFlashKV）。
-- 背景与归属：2026-12-07 前后由 Google Gemini API 团队（Patrick Loeber 及官方文档）与 MiniMax 联合北大/国科大开源仓库及报告披露；利益披露：Google 服务商业 API 留存，MiniMax 面向自主 M4 模型在 HBM 受限及国产算力下降本增效。
+- 观点：长上下文 Agent 多轮推理正把 KV Cache 从纯 GPU 显存推向「HBM 热池 + 共享 NVMe SSD」分层架构；==Gemini 4 靠免费 SSD 持久化降跨轮账单，MFlashKV 借软硬协同将吞吐推至全 HBM 1.39 倍==，但后者依赖 420B token 续训与裸盘白名单，无法免训练外挂至现成开源模型。
+- 定义：KV Cache 分层指把推理缓存的历史上下文状态按热度拆放到 GPU 显存（HBM）、主机内存（DRAM）与固态硬盘（NVMe SSD），覆盖请求级前缀持久化与层间稀疏预取两条路径。
+- 背景与归属：2026-12-07 前后由 Google Gemini API 团队（Patrick Loeber 及文档）与 MiniMax 联合北大、国科大开源仓库及报告披露；前者服务商业 API 留存，后者面向自研 M4 降本。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · MiniMax-M4 agentic benchmark results and decoding throughput](assets/auto_web_1cd13a9a_fig1.webp)
 ![原论文 p.35 · MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Perfor](assets/auto_pdf_1cd13a9a_p35.webp)
 <!-- primary-visual-gallery:end -->
 
+## 旧范式痛点与工程基线对照
+
+- 物理瓶颈出在哪里（为什么多轮 Agent 会撑爆显存）：Transformer 推理分为两步——先对输入全文做一次预填充（Prefill），为每个 token 计算并缓存一组 Key/Value 向量（即 KV Cache，供后续生成每字时回头查上下文用），再进入逐字解码（Decode）。单轮问答结束后 KV 即可释放，但多轮编码或工具调用 Agent 会不断拼接工具返回与思考过程，会话暂停等待外部工具期间也必须保留完整 KV。按 MiniMax 在 DeepSWE 真实编码轨迹中的实测，单个会话历史 KV 中位数高达 5.48 GB；按利特尔法则（排队论基本定理：队列平均占用等于请求到达率乘以平均驻留时长），双节点同时托管 1,700–4,000 个活跃/挂起会话需 9.4–21.9 TB 空间，达 4 TB 主机 DRAM 的 2.4–5.5 倍，远超 GPU 显存。
+- 三条主流工程基线怎么处理及各自短板：全 HBM 基线最快但成本约 \$220/GB，1152 并发显存耗尽后吞吐骤降至 2.1K tok/s；DRAM 卸载基线（如 SGLang HiCache/HiSparse，约 \$10–\$34/GB）面对 10–20 TB 历史池仍撞容量墙；黑盒 SSD 基线（如 Janus，约 \$1.25/GB、较 HBM 低 99.4%）无法读懂层间状态提前精准预取，跨节点读盘延迟仍拖慢生成。
+- 新方案切在哪个环节与代价转换：Google Gemini 4 切在「请求入口处」，把原来只存在服务器 RAM 里、容易因容量紧张被挤掉的跨轮对话前缀，追加落盘到项目隔离的加密 SSD，用极低的尾部重算成本换取跨轮命中率跃升；MiniMax MFlashKV 切在「模型层与层计算之间」，用模型架构改造与 420B token 续训的前期投入，换取推理时提前两层精准预取 SSD 块，让 PB 级廉价闪存跑出接近纯 HBM 的输出速度。
+
 ## 双路径机制拆解
 
-- Google Gemini 4 请求级双层隐式缓存：全系移除手动 `cachedContents`，统一走隐式最长前缀匹配（门槛 4096 token）；内存逐出前缀转入项目隔离加密 SSD 最长保留 12 小时（RAM 24 小时），零存储费且同享 95% 折扣（按 5% 计费）。
-- 请求严格按「模型配置（`thinking_level` 置顶，中途改即 100% 失效）、 工具声明、`system_instruction`、历史轮次」四段序列化，每次强制以原价重算上一轮末至少 2050 token；11-29 以来全球未命中减半、多数场景命中率升 >10%，但属 best-effort 且排除 ZDR 例外项目。
-- MiniMax MFlashKV 层间稀疏预取与 4 KiB 对齐：面向 MiniMax M4（2.74T 总参/66B 激活、1M 上下文、68 层 MSA2），DeepSWE 单会话历史 KV 中位 5.48 GB，NVMe SSD 单位成本（\$1.25/GB）较 HBM（\$220/GB）低 99.4%（176 倍）。
-- 系统以两层前瞻（第 L-2 层预选第 L 层 Top-128 块与第 L-1 层计算重叠）、Softmax Pool + FP4 索引（体积压 14.2 倍至 288 字节常驻 HBM，经 420B token 续训与 KL 蒸馏将 RULER-32K 检索由 32.8% 恢复至 99.8%）、MQA FP8 16-token 精准 4 KiB 页对齐、跨层 exact-LRU 池（命中率 81.6% 升至 90.5%，SSD 读降 25%）及 `mflashkv_target.ko` 裸盘异步 I/O（支持 CUDA SM90+ 与 Ascend 950 AIV）隐藏读取延迟。
+- Google Gemini 4 请求级双层隐式缓存：Gemini 4 取消了需要开发者手动创建和维护的显式缓存接口（`cachedContents`），统一改为服务端自动执行的「最长前缀匹配」（只要本次请求开头与历史请求连续一致，就跳过这段前缀的 Prefill 重复计算，最低触发门槛 4096 token）。当历史前缀因内存压力被挤出 RAM（RAM 最长 best-effort 保留 24 小时）时，系统将其转入项目隔离的加密 SSD 最长续存 12 小时（自最初创建起计时，不因迁出重置），SSD 层不另收存储费，命中后与 RAM 一样享受 95% 输入折扣（按原价 5% 计费）。
+- Gemini 4 的序列约束与实测收益：请求严格按「模型配置（`thinking_level` 置顶，中途改即 100% 失效）→ 工具声明 ，再到 `system_instruction` → 历史轮次」四段拼接，动态时间戳须置尾，且每轮强制原价重算上轮末至少 2050 token。Patrick Loeber 公布 11-29 以来全球未命中减半、多数场景命中率升 >10%，但属 best-effort，获批零数据保留（ZDR，承诺不落盘留存数据）的项目仍仅走纯 RAM。
+- MiniMax M4 协同背景与分层布局：MFlashKV 诞生于 MiniMax 面向算力受限环境打造的原生多模态开源权重旗舰模型 MiniMax M4（总参 2.74T、单次激活 66B、1M 上下文、68 层 MSA2 稀疏注意力架构——稀疏注意力指每步只挑最相关的少数历史块参与计算，跳过其余无关历史）。为了在有限 HBM 下支撑 M4 百万上下文高并发推理，MFlashKV 将完整历史 KV 存入本地或分离式共享 NVMe SSD 池，HBM 只保留压缩全局索引、固定常驻的开头与局部块（sink/local blocks）、热 KV 与读取缓冲区。
+- 两层前瞻与时间窗隐藏（怎样把读盘延迟藏进算力里）：为藏住读盘延迟，MFlashKV 在第 L-2 层 MoE 计算前即取出残差，经第 L 层归一化校准后提前选出第 L 层所需的 Top-128 历史块：索引扫描藏进第 L-2 层 MoE，SSD 搬运藏进第 L-1 层计算；只要「规划 + 读盘」耗时不超过这两段计算时间窗，目标层开算时数据已就绪且零补读。
+- 压缩索引、4 KiB 页对齐与共享热池：百万上下文下为防索引扫描变瓶颈，系统用 Softmax Pool + FP4（每 4 个原始键加权池化并量化至 4 比特）将 16-token 块索引由 4096 字节压低 14.2 倍至 288 字节常驻 HBM，并经 420B token 续训与 KL 蒸馏（用主分支分布校准提前索引分支）将 RULER-32K 检索准确率由 32.8% 恢复至 99.8%。存储端借 MQA + FP8 让单块刚好对齐 NVMe 最小 4 KiB 读写页（防跨页浪费带宽）；调度端加设跨层 exact-LRU 共享热池（按最近最少使用精确淘汰的多请求、多层共用 HBM 缓存池，并用 Prefill 尾部选择预热），将 HBM 命中率由 81.6% 提至 90.5%、SSD 读降 25%。
+- 开源 IoLink 4 KiB 裸盘异步 I/O 引擎：底层开源引擎以 `IoLink` 为核心通道——每条 `IoLink` 独占一对 NVMe I/O 提交/完成队列，应用按链路分组并在原生流上分两阶段入队（`submit` 发出首批读请求、`finish` 回收整批结果）。Linux 内核模块 `mflashkv_target.ko` 接管控制器并导出队列、数据槽位与门铃寄存器，使 GPU 线程束（CUDA SM90+ 经 RoCEv2/DOCA GPUNetIO）或华为 Ascend 950 AIV（经专用 UDMA/URMA 队列）直接驱动裸盘 4 KiB 异步读写，传输全程两端零逐次 CPU 介入。
 
 ## 横向对比
 
 | 维度 | Google Gemini 4 持久化隐式缓存 | MiniMax MFlashKV（配合 MSA2 / M4） |
-|---|---|---|
-| 优化位置与介质 | 请求入口跨轮前缀复用；RAM 24h + 加密 SSD 12h | 层间活跃会话读取；HBM 热池 + 共享 NVMe SSD 池 |
-| 模型改造要求 | 服务端无感，开发者稳定 Prompt 顺序即可 | 须模型-存储 Co-Design 与约 420B token 恢复训练 |
-| 实测关键指标 | 命中率 +10%+，全球未命中减半，95% 折扣 | 768 并发达全 HBM 99.3%（38.5K tok/s，14.2 ms TPOT）；1152 并发 47.6K（全 HBM 骤降至 2.1K）；25 ms 下 1920 并发达 53.8K（全 HBM/HiCache 1.39 倍、Janus 1.5–1.8 倍） |
-| 开放与可用性 | 商业闭源 API | MIT 开源 4 KiB I/O 引擎；索引器与 M4 权重未释放 |
+| --- | --- | --- |
+| 切入环节与存储介质 | 请求入口跨轮前缀复用；RAM 24h + 加密 SSD 12h | 层间活跃会话读取；HBM 热池 + 共享 NVMe SSD 池 |
+| 对模型与训练的改造要求 | 服务端无感，开发者稳定 Prompt 四段顺序即可 | 须模型-存储联合设计及约 420B token 恢复续训 |
+| 实测关键性能指标 | 命中率 +10%+，全球未命中减半，输入享 95% 折扣 | 768 并发达全 HBM 99.3%（38.5K tok/s，TPOT 每字延迟 14.2 ms）；1152 并发达 47.6K（全 HBM 骤降至 2.1K）；25 ms 中位 TPOT 下 1920 并发达 53.8K（全 HBM 与 HiCache 的 1.39 倍、Janus 的 1.5–1.8 倍且 TPOT 降 48%–52%） |
+| 开放程度与商业可用性 | 商业闭源 API，免运维、零存储费 | MIT 协议开源底层 IoLink 4 KiB I/O 引擎；索引器、缓存规划器与 M4 权重尚未释放 |
 
 ## 交叉核查与口径边界
 
-- 本工作台核查（回放自测与插件边界）：MFlashKV 实测基于 4 节点 32 SSD 回放 429 个 DeepSWE 会话（51,225 请求，均长 114.4K），属内部自测无第三方复现；因未适配模型直开两层前瞻检索率会由 81.8% 跌至 32.8%，无法作免训练插件直接加速现成开源模型。
-- 本工作台核查（裸盘白名单与开源缺口）：`mflashkv_target.ko` 会解绑原生 `nvme` 驱动直写裸盘，源码 PCI 白名单目前仅含 DapuStor、Samsung 与 Huawei 控制器，且开源仓未附索引器、缓存规划器与 M4 权重。
+- 本工作台核查（自测环境与插件复用边界）：MFlashKV 上述吞吐与 TPOT 数据均来自 MiniMax 内部 4 节点 32 块 SSD 回放 429 个 DeepSWE 会话（共 51,225 次请求、平均长度 114.4K token）的自测环境，截至 2026-12 尚无独立第三方复现；更重要的是，若在未经续训适配的现成模型上直接开启两层前瞻，检索准确率会从 81.8% 骤降至 32.8%，证明==MFlashKV 属于重度绑定模型训练的架构级方案，无法作为免训练插件直接加速通用开源大模型==。
+- 本工作台核查（裸盘白名单与开源缺口）：开源仓库中的 `mflashkv_target.ko` 会解绑 Linux 原生 `nvme` 驱动以直写裸盘，其源码 PCI 设备白名单目前仅包含 DapuStor、Samsung 与 Huawei 三类主控，且公开代码只含底层 IoLink 4 KiB I/O 引擎，未附稀疏索引器、缓存规划器与 M4 模型权重；Google 侧官方文档亦未披露 Gemini 4 加密 SSD 缓存的单项目容量上限与读取延迟分位数。
 
 ---
 

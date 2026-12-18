@@ -53,6 +53,19 @@
 - Automating analysis on robotic data with Foxglove Automations（Foxglove）· [原站](https://foxglove.dev/blog/automating-analysis-escalation-and-deep-dives-on-robotic-data-with-foxglove-automations) · [本地原件](../../../../raw/dcf0ad7cfc04c5d382ed2f4fe5dc4f37079707ec3c2aa8574949f990c882ad8a) · 版本 `digest-material-dcf0ad7cfc04c5d382ed2f4fe5dc4f37079707ec3c2aa8574949f990c882ad8a@1`
   > Automating analysis on robotic data with Foxglove Automations Automatically review robot data: label every uploaded recording with searchable Events, and create a Linear ticket for every missed grasp. — 原文提取
 
+### A fireside chat: the year in robotics, and what's next
+
+2026-11-18 · 来源：Foxglove · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/watch?v=AoyxuF1kp-w) · [本地原件](../../../../raw/d5388132544d26bf9a976817169906373bf35f0cf19176e09b5808700212bf94) · 固定版本 `digest-material-d5388132544d26bf9a976817169906373bf35f0cf19176e09b5808700212bf94@1`
+
+> 【信源巡检核心摘要】 People who build and cover robots look back at 2026 in robotics and talk about what comes next in 2027. Recorded live on December 16, 2026, with audience Q&A.
+
+关联一手材料：
+
+- A fireside chat: the year in robotics, and what's next（Foxglove）· [原站](https://www.youtube.com/watch?v=AoyxuF1kp-w) · [本地原件](../../../../raw/d5388132544d26bf9a976817169906373bf35f0cf19176e09b5808700212bf94) · 版本 `digest-material-d5388132544d26bf9a976817169906373bf35f0cf19176e09b5808700212bf94@1`
+  > 【信源巡检核心摘要】 People who build and cover robots look back at 2026 in robotics and talk about what comes next in 2027. Recorded live on December 16, 2026, with audience Q&A. — 原文提取
+
 ### [Compose your robotics data platform](../../blogs/Compose%20your%20robotics%20data%20platform.md)
 
 2026-10-15 · 来源：Foxglove · 状态：有来源缺口
@@ -99,5 +112,6 @@
 
 - 《Voliro and Foxglove Data Visualization》：Voliro builds aerial robots for contact-based inspection and maintenance at height. Its fleet flies 600–700 flights a week across wind, oil and gas, and other industrial sites, and Foxglove is the data layer that turns those flights into a learning loop. This …
 - [《Curate training data from your robot logs》](../../blogs/Curate%20training%20data%20from%20your%20robot%20logs.md)：已基于 Foxglove 官方直播分章提要 (12 章节 1,380 字符) 并完整抓取核验直播直接引用的三篇 Foxglove 2026-11-17 官方工程长文（Datasets 发布文、Trossen 双臂水果抓取实战文与 DROID Automations 评测文）；YouTube 口播逐字稿因反爬受阻保留 unavailable 缺口。
+- 《A fireside chat: the year in robotics, and what's next》：People who build and cover robots look back at 2026 in robotics and talk about what comes next in 2027. Recorded live on December 16, 2026, with audience Q&A. NEXT LIVESTREAM Foxglove in 2027: what we're building next Lev Lazinskiy interviews Bahram Banisadr o…
 - [《Compose your robotics data platform》](../../blogs/Compose%20your%20robotics%20data%20platform.md)：已基于 Foxglove 官方直播完整分章提要 (17 章节 2,442 字符) 并穿透核验 Foxglove 官方 Foxlet 安装部署文档与 Data Platform Events 文档；YouTube 视频逐字稿接口受阻保留 unavailable 缺口，已补充具身智能 stack\_claims。
 - [《力才是物理世界的母语！MIT教授带着VFA(Vision-Force-Action)路线来了》](../../blogs/%E5%8A%9B%E6%89%8D%E6%98%AF%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%9A%84%E6%AF%8D%E8%AF%AD%EF%BC%81MIT%E6%95%99%E6%8E%88%E5%B8%A6%E7%9D%80VFA%28Vision-Force-Action%29%E8%B7%AF%E7%BA%BF%E6%9D%A5%E4%BA%86.md)：已核对 Actuate 26 官方 YouTube 录像自动逐字稿（15,854 字符）与微信整理稿：校准 ASR 误拼（Echar/Ekka/ECA 为 Eka Robotics、Safelyu 为 SafelyYou、VAS 为 VLAs、ax 为 8x、1500 pics 为 1,500 picks、whiles 为 wires），并与站内 2026-10-20 归档的 a16z A 轮投资备忘录《Investing in Eka Robotics》完成跨时间线交叉印证；演讲性能数字保留讲者展示口径。

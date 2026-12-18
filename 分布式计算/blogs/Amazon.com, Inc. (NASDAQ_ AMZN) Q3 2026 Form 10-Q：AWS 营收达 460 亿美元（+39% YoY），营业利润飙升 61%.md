@@ -27,27 +27,27 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 [本地原件归档](../../../raw/796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431) · 固定材料版本 `digest-material-796c3c8096d84db061e50e958ffd0066a28200ff4896460e1e37c9811037a431@1` · [一手原站](https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results) · [触发线索（Amazon.com, Inc. (NASDAQ: AMZN)）](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)
 
 ## 观点
-- 观点：Amazon 2026Q3 财报证实 AWS 凭借企业数据库上云与 Anthropic/OpenAI 算力吞吐重回 39.3% 高速增长轨道（营业利润率 38.65% 尚未被折旧压垮），但其代价是 2026 年创纪录的 ~\$220B 现金 CapEx、转负至 -\$42.36B 的 TTM 自由现金流。
-- 定义：研究对象为《Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form 10-Q：AWS 营收达 460 亿美元（+39% YoY），营业利润飙升 61%》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
-- 背景与归属：本次财报（2026-10-29 8-K 公告）与 Form 10-Q（2026-10-30 提交）处于美股超大规模云厂商 2026 年资本开支暴涨、TTM 自由现金流集中转负的敏感窗口。
 
-- 来源：[Amazon.com, Inc. Q3 2026 Form 10-Q（CIK 0001018724，Accession 0001018724-26-000040，2026-10-30 提交）](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) ·。
-- 主要结论：Amazon 2026Q3 季报呈现出「主业营业利润飙升与自由现金流深坑并存」的极端剪刀差。
-- 关联主体与前序档案：[Amazon.com, Inc.](../entities/companies/Amazon.com%2C%20Inc..md) · [Amazon Web Services (AWS)](../entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) ·。
+- 观点：Amazon 2026Q3 财报证实 AWS 借企业上云与 Anthropic/OpenAI 算力吞吐重回 39.3% 高增速（营业利润率 38.7%），代价是全年约 \$220B 现金 CapEx 与 -\$42.36B 的 TTM 自由现金流。
+- 定义：拆解 Amazon（NASDAQ: AMZN，CIK 0001018724）2026-10-29 业绩公告及 10-30 Form 10-Q（0001018724-26-000040）。
+- 背景与归属：发行人法定季报，处于美股超大规模云厂 CapEx 飙升与 FCF 转负窗口。
 
-[AWS CEO Matt Garman 深度访谈（Sources）与 26Q3 10-Q 互证](AWS%20CEO%20Matt%20Garman%20%E6%B7%B1%E5%BA%A6%E8%AE%BF%E8%B0%88%EF%BC%88Sources%EF%BC%89%EF%BC%9A5%E2%80%9310%20%E5%B9%B4%E5%86%B2%E5%87%BB%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E8%90%A5%E6%94%B6%E3%80%81%E6%AF%8F%2014%20%E7%A7%92%E8%A3%85%E4%B8%80%E5%8D%A1%E3%80%81%E6%8E%A8%E7%90%86%E5%B0%9A%E4%B8%8D%E8%B6%B3%201%25%20%E4%B8%8E%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%20Agent.md)
+## 财报指标与资本开支剪刀差
 
-· [Anthropic Form S-1/A 第二次修订版](Anthropic%2C%20PBC%20%E5%90%91%20SEC%20%E6%8F%90%E4%BA%A4%20Form%20S-1_A%20%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%88IPO%20%E5%AE%9A%E4%BB%B7%20%2470%E2%80%93%2478%EF%BC%8C%E4%BB%A3%E7%A0%81%20ANT%EF%BC%89.md)
+| 口径 | 2026Q3 / TTM 实测 | 同比与基准 |
+| :--- | :--- | :--- |
+| 合并营收 / 营业利润 | \$201.9B（\$201,944M）/ \$28.1B（\$28,076M） | 营收 +12%（ex-FX +13%，Prime Day 移至 Q2 影响 400 bps）；营业利润 +61%（13.9%） |
+| 净利润与 EPS | \$20.7B（\$20,685M，EPS \$1.89） | 去年 \$21,187M（\$1.95，含约 \$9.5B Anthropic 投资收益） |
+| AWS 分部 | 营收 \$46.0B（\$45,984M，年化 \$184B）；营业利润 \$17,773M | 营收 +39.3%；营业利润 +55.4%（利润率 38.7% vs 34.6%） |
+| 零售分部 | 北美 \$112.9B（+6%），利润 \$8,723M；国际 \$43.1B（+5%），利润 \$1,580M | 去年北美 \$4,789M、国际 \$1,199M |
+| CapEx 与现金流 | Q3 总购置 \$77,259M（净 \$75.9B），9M \$175,670M；TTM FCF -\$42,357M | TTM 经营现金流 \$168,300M（+29%）；净购置 \$210,657M（+82%） |
 
----
+- 承诺与芯片：Note 4 截至 2026-09-30 长期承诺 \$883,581M（Q4 \$31,625M、2027 年 \$124,342M）；Q4 指引营收 \$240B–\$247B、营业利润 \$28.5B–\$33.5B。AWS 每 14 秒装 1 颗 GPU/加速器，Trainium2/3 三位数增长，2027 年底拟对外销售。
 
-### 2. 2026Q3 及前九个月法定财务指标核查表（单位：百万美元）
-### 1. Q3/9M CapEx 口径辨析与 TTM 自由现金流恶化
-- 现金流量表原值复核（✅ 本工作台核查）：
-### 2. 10-Q Note 4 合同承诺与 Q4 2026 业绩指引
-- Note 4 表内外长期承诺全量拆解（截至 2026-09-30，总计 \$883,581M，其中 2026Q4 到期 \$31,625M、2027 年到期 \$124,342M）：
-### 三、Anthropic / OpenAI 资本闭环与自研 Trainium 外售策略
-- 两大客户股权与 RPO 双重绑定（10-Q Note 1 & Note 2）：
+## 交叉核查与口径边界
+
+- 口径核查：本工作台核查确认，Q3 净利润微降系去年 \$9.5B Anthropic 收益高基数所致，主业营业利润实增 61%，全年 ~\$220B CapEx 压低 TTM FCF 至 -\$42.4B。
+- 折旧推演：本工作台推断，AWS 38.7% 利润率尚未计满 2026 年巨额 CapEx 折旧，2027 年利润率取决于 Trainium 与推理变现斜率。
 
 ---
 

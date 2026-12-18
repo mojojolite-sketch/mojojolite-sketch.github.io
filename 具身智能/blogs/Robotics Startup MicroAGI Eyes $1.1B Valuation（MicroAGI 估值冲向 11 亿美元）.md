@@ -28,7 +28,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/70b0e860f356fa472f92064a11af3c04bb487da39ec3b211e4f5cdfe80b6ad25) · 固定材料版本 `digest-material-70b0e860f356fa472f92064a11af3c04bb487da39ec3b211e4f5cdfe80b6ad25@1` · [一手原站](https://www.microagi.ai/articles/introducing-atlas) · [触发线索（Robot Frontline）](https://mp.weixin.qq.com/s/rhpWSWi4qY_0IskVV7F71Q)
 
 ## 观点
-
 - 观点：MicroAGI 以「非遥操数采 + 硬件中立部署」冲刺 \$1.1B 投前估值，但 \$1 亿年化收入运行率未经独立审计且首批全自主工业部署排至 2027 年 Q1。
 - 定义：德国具身智能公司，旗下 Shift 采集第一视角人工作业视频变现，Atlas 面向欧洲大厂提供跨本体微调、仿真与按效租赁部署。
 - 背景与归属：核自 MicroAGI、Deutsche Telekom/T-Systems 公告及 Semafor、Dealroom 报道（BI 与 TNW 受阻）；利益披露：官方与投资方正处于新一轮融资洽谈窗口。
@@ -37,21 +36,26 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![触发稿配图](assets/auto_web_70b0e860_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-## 融资节奏与 F1 背景团队的工程定位
+## 提问前提与推演框架
+- 提问前提：在全球真实产线学习模型机器人仅数百台量级、欧洲工业自动化装机显著落后于中国的现实下，成立刚满一年的 MicroAGI 为何能凭借「非遥操数采 + 硬件中立部署」冲刺逾 \$1.1B 投前估值，其工程底座与商业化兑现进度之间存在多大落差。
+- 推导链条：首先结合欧洲制造业装机缺口与德国劳动力退休潮，厘清 F1 工程背景团队切入年营收百亿欧元级大厂的市场逻辑；其次拆解 Shift 非遥操数据网络、microSLAM 空间重建、PB 级两跳数据分发管道与 Atlas 跨本体部署的技术闭环；最后将未经审计的自报年化运行率与 T-Systems 试点排期交叉核查，辨别数据授权收入与工业部署进展的时间错位。
+- 分歧与隐含假设：市场围绕高估值的核心分歧在于，\$1 亿年化收入运行率究竟主要由前沿实验室的数据授权撑起，还是已形成可规模复制的工业按效租赁现金流。这一叙事隐含两项关键假设：一是人类第一视角非遥操数据与第三方机器人本体微调能够稳定跨越不同工厂的泛化门槛，二是工业产线数据归客户专属的承诺不会削弱跨客户模型迭代的规模效应。
 
-- 融资动态：2026-12-09 报道称慕尼黑初创公司 MicroAGI 正洽谈逾 \$1 亿新融资、投前估值超 \$1.1B（尚未交割）；不到五个月前的 2026-07-16 刚完成 Hummingbird Ventures 领投的 \$5,500 万种子轮（Northzone、LocalGlobe 等参投）。
-- 团队与布局：2025 年 9 月成立，总部位于慕尼黑并在苏黎世设研究总部；创始团队含前 Red Bull F1 空气动力学工程师 CEO Bercan Kilic、前梅赛德斯 F1 工程师 COO Yoan Iliev 与 CTO Nico Nussbaum，2026-09-29 聘请 Animesh Garg 任首席研究官并收购 Usable Robots。
-- 市场切入点：欧洲 2024 年仅安装工业机器人 8.5 万台（中国 29.5 万台），德国至 2036 年约 1,290 万劳动力退休；公司调研称全球真实产线学习模型机器人仅数百台量级、单一最大部署约 12 台，遂切入年营收超 100 亿欧元欧洲大厂的数据与现场部署层。
+## 一、融资节奏、F1 工程团队与欧洲市场切入点
+- 融资节奏：2026-12-09 报道称慕尼黑初创公司 MicroAGI 正洽谈逾 \$1 亿新融资、投前估值超 \$1.1B（尚未交割）；不到五个月前的 2026-07-16 刚完成由 Hummingbird Ventures 领投的 \$5,500 万种子轮，Northzone、LocalGlobe 等机构参投。
+- 团队与研发架构：公司于 2025 年 9 月成立，总部设于慕尼黑并在苏黎世布局研究总部；创始团队包含前 Red Bull F1 空气动力学工程师 CEO Bercan Kilic、前梅赛德斯 F1 工程师 COO Yoan Iliev 与 CTO Nico Nussbaum，并于 2026-09-29 聘请 Animesh Garg 出任首席研究官，同时收购 Usable Robots。
+- 欧洲市场切入点：欧洲 2024 年仅安装工业机器人 8.5 万台，显著低于中国的 29.5 万台，且德国至 2036 年预计约有 1,290 万劳动力退休。公司调研指出，全球真实产线运行学习模型的机器人仅数百台量级、单一最大部署约 12 台，因此直接锚定年营收超 100 亿欧元的欧洲头部制造企业，切入数据供给与现场部署层。
 
-## Shift 与 Atlas 双层架构及算力基建
+## 二、Shift 与 Atlas 双层架构及工程术语界定
+- Shift 非遥操数据网络：非遥操数采指不依赖操作员操控外骨骼或手柄远程驾驶机器人录制动作，改由人类在真实生活与工作场景中佩戴第一视角相机及可测力反馈的触觉手套直接作业，以更低边际成本获取大规模操作轨迹。MicroAGI 自 2026 年 5 月起在纽约、旧金山以免费家政与私厨招募采集员，自称数据引擎已超 10 万小时；部分数据独家授权前沿 AI 实验室，同时 11 月公告明确工业客户产线衍生的 harness data 归客户专属、绝不外售。
+- Atlas 硬件中立与跨本体部署：硬件中立意味着算法与交付平台不绑定单一机器人厂商，能够适配 Unitree、UBTECH 等第三方硬件本体。Atlas 采用三阶段工业交付路径：第一阶段进行现场评估（Scoping study）；第二阶段在自有工坊一比一重构客户场景并自担硬件资本开支（CapEx），2026 年 11 月初已实现零分钟遥操训练下的抓箱搬运；第三阶段通过外围力与速度硬上限安全封装，以按效租赁模式投入产线。
 
-- Shift 非遥操数据网络：2026 年 5 月起在纽约、旧金山以免费家政与私厨招募采集员，迭代出头戴相机至可测力反馈的触觉手套；部分数据独家授权前沿实验室，但 11 月公告明确工业客户产线数据归客户专属、绝不外售。
-- Atlas 跨本体三阶段交付：适配 Unitree、UBTECH 等第三方硬件，经现场评估（Scoping study）、工坊一比一重构与自担硬件 CapEx（2026 年 11 月初实现零分钟遥操训练抓箱搬运）、以及外围力/速硬上限监控与按效租赁交付。
-- microSLAM 与 PB 级管道：苏黎世团队联合 ETH Zurich 于 2026-09-10 发布 microSLAM，从单目 RGB 重建 3D 交互 RL 环境；10-23 披露两跳分发管道（Hugging Face Buckets Xet 去重 + Cloudflare Workers 扇出，端到端约 40 TB/小时，传 1 PB 计算费约 \$500）。
-- 欧洲主权算力协同：7 月联合 Google Cloud 与 NVIDIA（GB300 NVL72 A4X Max 与 RTX PRO 6000 G4，荷兰机房）实现单位能耗产出翻倍；11 月签约 Deutsche Telekom / T-Systems，依托慕尼黑近 1 万张 GPU 的 Industrial AI Cloud 本地仿真训练。
+## 三、microSLAM、PB 级两跳分发管道与主权算力协同
+- microSLAM 单目三维重建：单目 RGB 重建 SLAM 是指仅凭单镜头彩色视频流，同步解算相机空间轨迹并重构三维场景几何，进而生成供机器人强化学习（RL）交互的仿真环境。苏黎世团队联合 ETH Zurich 于 2026-09-10 发布 microSLAM，用于打通真实人类视频向可交互训练环境的转换链路。
+- PB 级两跳数据分发管道：机器人学习动辄需要数百万小时、数 PB 级多模态轨迹，且下游客户存储分散在 AWS、GCP、Cloudflare、Hugging Face 及自建 S3 兼容对象存储中。MicroAGI 于 2026-10-23 披露「单日 PB 级跨云交付」方案，确立三条工程设计原则：其一，兼容任意 S3 协议目标存储；其二，支持多客户并发交付并实现流量与带宽隔离，避免单一客户读写拖慢或限流其他客户；其三，杜绝共享凭证，每次交付均签发独立作用域的专属凭证。在两跳架构中，第一跳将源数据一次性暂存至中立的 S3 兼容 Hugging Face Buckets，结合 Xet 内容去重按客户独立前缀私有隔离，并在落盘时执行校验和（checksum）核验；第二跳通过 Cloudflare Workers 并行扇出至目标云端与区域节点。这一设计避免向多客户或多区域分发时反复回源读取原始存储，将端到端吞吐推至约 40 TB/小时，每传输 1 PB 的计算费用控制在约 \$500。
+- 欧洲主权算力协同：7 月联合 Google Cloud 与 NVIDIA（荷兰机房部署 GB300 NVL72 A4X Max 与 RTX PRO 6000 G4）实现单位能耗产出翻倍；11 月签约 Deutsche Telekom / T-Systems，依托慕尼黑近 1 万张 GPU 的 Industrial AI Cloud 开展本地合规仿真与模型训练。
 
 ## 横向对比
-
 | 维度 | Shift（人类操作数据网络） | Atlas（工业部署平台） |
 |---|---|---|
 | 定位 | 非遥操采集第一视角家居与工作视频及传感轨迹 | 现场评估、微调模型、安全封装与按效租赁部署 |
@@ -60,7 +64,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | 进展与约束 | 自称数据引擎超 10 万小时 | 服务百亿欧元级大厂；首批全自主商用排至 2027 Q1 |
 
 ## 交叉核查与口径边界
-
 - 本工作台核查（ARR 与上机进度）：CEO 于 2026-10 宣称上线六个月达 \$1 亿年化运行率，属未经审计自报口径，未拆解 Shift 授权与 Atlas 部署占比；按 T-Systems 11 月公告，工业端仍处试点期，首批全自主部署排至 2027 Q1。
 - 本工作台核查（原件阻断与评测修正）：Business Insider 付费墙与 The Next Web 403 阻断原件；microSLAM 官网 10-02 已撤回超越多传感器 Aria SLAM 宣称，修正后维持纯单目第 1；此 Atlas 与 World Labs 同名平台无关。
 
@@ -76,23 +79,23 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 一手材料：
 
-- Introducing Atlas · microagi · [原站](https://www.microagi.ai/articles/introducing-atlas) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/b4f0793c98044f1acb6a1fa24f9325363c17d5c0657fb1b916f1cfe33c7dd0b8)
+- Introducing Atlas · microagi · [原站](https://www.microagi.ai/articles/introducing-atlas) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/b4f0793c98044f1acb6a1fa24f9325363c17d5c0657fb1b916f1cfe33c7dd0b8)
   材料版本 `digest-material-b4f0793c98044f1acb6a1fa24f9325363c17d5c0657fb1b916f1cfe33c7dd0b8@1`；获取方式 `chromium_full_text`。
   > The number of robots doing real work in production today, the ones run by learned models rather than handwritten scripts, is somewhere in the low hundreds. Worldwide. — 原文提取
   > We know because we went looking. We've spent months on factory floors, including a long stretch in China. The demos are real and getting better every month. The factories are still mostly empty. — 原文提取
-- microagi partners with Google Cloud and NVIDIA to train Europe’s robots · microagi · [原站](https://www.microagi.ai/articles/google-cloud-nvidia) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/21757df9f5f6ca09d9d694e93c4f7534fa7b4dac4a85ecc26bd3b3fb7537cfd6)
+- microagi partners with Google Cloud and NVIDIA to train Europe’s robots · microagi · [原站](https://www.microagi.ai/articles/google-cloud-nvidia) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/21757df9f5f6ca09d9d694e93c4f7534fa7b4dac4a85ecc26bd3b3fb7537cfd6)
   材料版本 `digest-material-21757df9f5f6ca09d9d694e93c4f7534fa7b4dac4a85ecc26bd3b3fb7537cfd6@1`；获取方式 `chromium_full_text`。
   > MUNICH, July 22, 2026. One week after announcing the largest seed round in German history, microagi is formalising a compute partnership with Google Cloud and NVIDIA. — 原文提取
   > Language models had the internet to learn from. There is no internet for robotics. The data robots learn from has to be captured in the physical world, inside live production, and turned into models through training. — 原文提取
-- microSLAM: Turning plain monocular RGB videos into interactive RL environments · microagi · [原站](https://www.microagi.ai/articles/microslam) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/d7b7b6cac02ecb292c41d94d5161ea6df76b2a0e93e6541e36b64a8a22f154c6)
+- microSLAM: Turning plain monocular RGB videos into interactive RL environments · microagi · [原站](https://www.microagi.ai/articles/microslam) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/d7b7b6cac02ecb292c41d94d5161ea6df76b2a0e93e6541e36b64a8a22f154c6)
   材料版本 `digest-material-d7b7b6cac02ecb292c41d94d5161ea6df76b2a0e93e6541e36b64a8a22f154c6@1`；获取方式 `chromium_full_text`。
   > Updated October 2, 2026: a note on the LaMAria benchmark. — 原文提取
   > The goal of microagi is to deploy billions of robots worldwide. — 原文提取
-- A petabyte a day, into anyone’s cloud · microagi · [原站](https://www.microagi.ai/articles/delivery-platform) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/6624623ddf1b2fe0e2a3d5a0c4441b48169dce06261270b05b4f97984162cb03)
+- A petabyte a day, into anyone’s cloud · microagi · [原站](https://www.microagi.ai/articles/delivery-platform) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/6624623ddf1b2fe0e2a3d5a0c4441b48169dce06261270b05b4f97984162cb03)
   材料版本 `digest-material-6624623ddf1b2fe0e2a3d5a0c4441b48169dce06261270b05b4f97984162cb03@1`；获取方式 `chromium_full_text`。
   > A robot learns to fold laundry by watching people fold laundry. Thousands of hours of it, from many angles, with depth and pose for every frame. — 原文提取
   > Our customers are training those models now. As they scale, a data delivery stops being a folder of files. — 原文提取
-- microagi and Deutsche Telekom to train robot skills on the Industrial AI Cloud in Munich · microagi · [原站](https://www.microagi.ai/articles/deutsche-telekom-industrial-ai-cloud) · [主体档案：MicroAGI](../entities/companies/MicroAGI.md) · [本地原件](../../../raw/110c78c4def2ef4b6e1bab95a78e751e29cbb5ba92d4acc60cc429cdfebdd554)
+- microagi and Deutsche Telekom to train robot skills on the Industrial AI Cloud in Munich · microagi · [原站](https://www.microagi.ai/articles/deutsche-telekom-industrial-ai-cloud) · [主体档案：microagi](../entities/companies/microagi.md) · [本地原件](../../../raw/110c78c4def2ef4b6e1bab95a78e751e29cbb5ba92d4acc60cc429cdfebdd554)
   材料版本 `digest-material-110c78c4def2ef4b6e1bab95a78e751e29cbb5ba92d4acc60cc429cdfebdd554@1`；获取方式 `chromium_full_text`。
   > Today we are announcing a partnership with Deutsche Telekom: together with its subsidiary T-Systems, we plan to train robot skills on the Industrial AI Cloud, Telekom’s AI factory in Munich. — 原文提取
   > Our co-founder and COO Yoan Iliev announced the partnership on stage at the Handelsblatt KI Summit in Munich. — 原文提取

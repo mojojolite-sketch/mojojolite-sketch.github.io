@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 观点
 
-- 观点：Genesis AI 完成 \$500M A 轮融资（投后估值 \$3.5B，NVIDIA 与 AMD Ventures 罕见同轮押注），本质上是以 Quadrants 跨芯片仿真编译器与 Genesis World 确立物理验证标准入口，同时用非人形轮式折叠双臂 Eno 配 1:1:1 EMF 触觉映射率先切入工业、物流与实验室工位。
-- 定义：全栈具身智能公司（Physical AGI），将轮式双臂 Eno、20-DoF 柔顺触觉灵巧手、电磁场手套数据引擎、单权重操作基础模型 GENE-26.5 与 Apache 2.0 多物理仿真底座 Genesis World 耦合设计。
-- 背景与归属：周宪（Zhou Xian，CEO，CMU 博士）与 Théophile Gervet（President，前 Mistral AI 研究员）2025-03 创立，横跨加州 San Carlos 与巴黎；综合 PR Newswire（2026-11-17）、Genesis AI 官方博客、GitHub API 元数据及 Maxinsights 工程报告交叉核验。
+- 观点：Genesis AI 完成 \$500M A 轮融资（估值 \$3.5B，NVIDIA 与 AMD Ventures 同轮押注），以 Quadrants 跨芯片编译器与 Genesis World 抢占物理验证入口，并用轮式折叠双臂 Eno 配 1:1:1 EMF 触觉手套切入工业、物流与实验室工位。
+- 定义：全栈具身公司，耦合轮式双臂 Eno、20-DoF 柔顺触觉手、GENE-26.5 模型与多物理底座 Genesis World。
+- 背景与归属：周宪与 Théophile Gervet 创立；综合 PR Newswire、官方博客、GitHub 与 Maxinsights 报告核验。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Genesis World stack](assets/auto_web_53bf5c55_fig1.webp)
@@ -52,6 +52,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 | 本体构型 | Eno 轮式折叠双臂 + 20-DoF 柔顺触觉手 | 弃双足换续航与工位适配；BOM、定价与首批交付台数未公开 |
 | 混合语料 | 第三视角 + 第一视角（含 Maxinsights 20 万小时）+ EMF 手套 | 1:1:1 降重定向损耗；三类语料精确配比与样本效率曲线未公开 |
 | 物理验证 | Genesis World（Quadrants + Nyx + 多物理），200h→<30m | Sim-to-Real r=0.8996；测试任务明细与长时漂移误差未公开 |
+
+从竞争格局看，将多物理仿真编译器开源并把硬件形态收敛到工业友好型轮式双臂，使团队绕开了双足动态平衡的长周期功耗陷阱，但也意味着后续估值扩张必须依靠真实客户产线的持续复购与软件生态粘性兑现。
 
 ## 交叉核查与口径边界
 

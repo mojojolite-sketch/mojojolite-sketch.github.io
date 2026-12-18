@@ -27,15 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/153b24c8ce59f140408d011987299e08ba8fa763f12e3fcef30530f2c963e499) · 固定材料版本 `digest-material-153b24c8ce59f140408d011987299e08ba8fa763f12e3fcef30530f2c963e499@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526210312/xmtr-20260507.htm)
 
 ## 观点
-- 观点：==XMTR Q1营收\$205.1M(+36%)==，西门子入股
-- 定义：SEC Form 8-K Archives财报合作
-- 背景与归属：Xometry, Inc. SEC EDGAR(利益方)
+- 观点：AI 制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2026 Q1 营收 \$205.1M（+36%，平台 \$191.3M/+40%，Adj. EBITDA \$10.5M）与 Siemens AG \$50M 入股及 Xcelerator 合作。
+- 定义：财报与战略入股共振，拓宽大客渠道。
+- 背景与归属：SEC EDGAR Archives 与 Investor Relations。
 
-## 明细
-实体|机制|量化|边界
----|---|---|---
-Xometry|AI定价→==市场\$191.3M(+40%)==|EBITDA\$10.5M;指引27-28%|CIK 0001657573;GAAP亏\$5.3M
-Siemens|\$50M→Xcelerator|105万股|本工作台核查:Investor Relations/Official Releases无INTUIT INC
+## 交叉核查与口径边界
+- 本工作台核查：单季 GAAP 亏 \$5.3M，全年指引 +27–28%；分成待查原件。
 
 ---
 

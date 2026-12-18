@@ -31,6 +31,19 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 - 定义：ScaleRL（arXiv:2510.13786，ICLR 2026）是面向大语言模型可验证推理强化学习（RLVR）的规模化计算预测与训练配方体系。
 - 背景与归属：一作 Devvrit Khatri（UT Austin / Meta），联合 Meta Superintelligence Labs、Google、Harvard 等学者完成，实验基于 Meta 集群与 Llama 系列底座（含 8B 稠密与 17B×16 Llama-4-Scout MoE），出处见 arXiv（https://arxiv.org/abs/2510.13786）。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.3 · Figure 2 ScaleRL is more scalable than prevalent RL methods. We fit sigmoid curves (E…](assets/auto_pdf_dac6bf1d_fig2.webp)
+![原论文 p.5 · Figure 3 Interpreting equation (1). We provide an example fit illustrating the roles…](assets/auto_pdf_dac6bf1d_fig3.webp)
+![原论文 p.6 · Figure 4 (a) Comparing “compute-scaling” of asynchronous off-policy RL setups. We rep…](assets/auto_pdf_dac6bf1d_fig4.webp)
+![原论文 p.7 · Figure 5 (a) Comparing popular loss functions: DAPO (Yu et al., 2025), GSPO (Zheng et…](assets/auto_pdf_dac6bf1d_fig5.webp)
+![原论文 p.8 · Figure 6 (a) “Zero” variance filtering: We filter out “zero” variance (accuracy 0 or…](assets/auto_pdf_dac6bf1d_fig6.webp)
+![原论文 p.9 · Figure 7 Leave-One-Out (LOO) Experiments: Starting from ScaleRL, we revert one design…](assets/auto_pdf_dac6bf1d_fig7.webp)
+![原论文 p.10 · Figure 8 (a) Variance in scaling fits. We train 3 independent runs of ScaleRL to mea…](assets/auto_pdf_dac6bf1d_fig8.webp)
+![原论文 p.11 · Figure 9 Scaling RL Generation Length. While long-context RL is less efficient initi…](assets/auto_pdf_dac6bf1d_fig9.webp)
+![原论文 p.11 · Figure 10 Scaling RL batch size. larger batch size is slower in training but settles…](assets/auto_pdf_dac6bf1d_fig10.webp)
+![原论文 p.12 · Figure 11 ScaleRL scales predictably on math and code. We report both the code and m…](assets/auto_pdf_dac6bf1d_fig11.webp)
+<!-- primary-visual-gallery:end -->
+
 ## Sigmoid 缩放曲线与两类工程杠杆剥离
 - 与预训练无界幂律不同，RL 准确率受限于 0 至 1 区间，论文采用四参数 Sigmoid 拟合算力 C 与奖励关系（渐近上限 A、基线 R_0、半程算力中点 C_mid、爬坡指数 B），用 16,000–50,000 GPU 小时试跑成功预测 10 万 GPU 小时 8B 稠密模型与 5 万 GPU 小时 17B×16 MoE 长训表现。
 - 决定上限 A 的三项关键配方：CISPO 对重要性采样权重截断并加 stop-gradient，避免 PPO/GRPO/DAPO 硬裁剪清零探索梯度；强制 LM 输出头 logits 保持 FP32 而非 BF16，防止长链策略比值指数放大舍入漂移；生成长度由 14k 放宽至 32k tokens 虽抬高 C_mid 但解锁更高上限。

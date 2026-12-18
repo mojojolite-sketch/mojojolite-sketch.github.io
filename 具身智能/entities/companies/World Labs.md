@@ -78,7 +78,7 @@
 
 关联文章：[《World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验》](../../blogs/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md)
 
-> 追查结论摘要：观点：世界模型正分化为「显式 3D 几何空间智能派」（World Labs Atlas/Frameboy）与「长程视频生成派」（蚂蚁灵波 LingBot-World）；AMD 以 \$8.2B 全股票 Acquisition 收购 World Labs 标志着 3D 空间底座进入算力巨头整合期，但坊间流传的字节 12 月实时版与 10T 底座等细节缺乏一手信源证实。
+> 追查结论摘要：观点：世界模型正分化为「显式 3D 几何空间智能派」（World Labs Atlas/Frameboy）与「长程视频生成派」（蚂蚁灵波 LingBot-World）；AMD 以 \$8.2B 全股票收购 World Labs 标志 3D 空间底座进入算力巨头整合期，但字节 12 月实时版与 10T 底座传闻缺乏一手证实。
 
 ### 💬 追问与核查：《CoRL 2026 李飞飞 × 苏姿丰：Atlas 空间世界模型与 AMD …》
 

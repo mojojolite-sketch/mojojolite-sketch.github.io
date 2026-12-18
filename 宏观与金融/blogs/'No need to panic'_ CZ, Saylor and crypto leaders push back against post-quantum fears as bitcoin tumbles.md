@@ -27,12 +27,16 @@ origin_domain: "x"
 [本地原件归档](../../../raw/17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980) · 固定材料版本 `digest-material-17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980@1` · [一手原站](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · [触发线索（Shaun Maguire）](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)
 
 ## 观点
-- 观点：2026 年 12 月初比特币因九巨头后量子密码（PQC）声明与高管模糊发帖急挫逾 15%，本质是一次信息披露失范引爆的情绪与杠杆踩踏，目前并无针对椭圆曲线签名（ECDSA / Schnorr）的实测破译证据；但 Michael Saylor 48 小时内被迫撤回「丢失币退出流通」表态表明，比特币真正的尾部折价在于 30%–35% 已暴露公钥存量币的产权冻结与软分叉治理分歧。
-- 定义：后量子密码危机沟通与链上治理响应，指加密生态如何区分面向 RSA/PKI 的远期标准迁移与针对区块链签名的即时破译威胁，并通过预编译验证或分叉路线协调托管安全与产权共识。
-- 背景与归属：综合 Anthropic 官网九巨头联合声明（Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle）、BNB Chain 官方博客（BEP-713 / BEP-736）、Strategy 执行主席 Michael Saylor X 原帖，
-- 以及 Sequoia Capital 合伙人 Shaun Maguire 与 CZ 公开表态。利益披露：Strategy 持仓 852,500 BTC（均价 \$75,446，一度账面浮亏约 248 亿美元）有强烈维稳诉求，BNB Chain 倾向展示工程执行力，Sequoia 重仓 AI 实验室而担忧谜语式披露损害公众信任。
+- 观点：2026 年 12 月初比特币因九巨头后量子密码（PQC）声明与高管模糊发帖急挫逾 15%，本质是一次信息披露失范引爆的情绪与杠杆踩踏，目前尚无椭圆曲线签名（ECDSA / Schnorr）实测破译证据；Michael Saylor 48 小时内被迫撤回「丢失币退出流通」表态，暴露出 30%–35% 已暴露公钥存量币的治理折价。
+- 定义：后量子密码危机沟通与链上治理响应，指加密生态区分面向 RSA/PKI 的远期标准迁移与区块链签名即时破译威胁，并协调托管安全与产权共识的过程。
+- 背景与归属：综合 Anthropic 官网九巨头联合声明、BNB Chain 博客（BEP-713 / BEP-736）、Strategy 执行主席 Michael Saylor、Sequoia 合伙人 Shaun Maguire 与 CZ 公开表态；利益披露见正文。
 
-## 12 月初 PQC 恐慌时间线与四方表态
+## 提问前提与讨论语境
+这轮后量子密码恐慌发生在加密市场筹码高度脆弱的窗口期。2026 年 11 月，美国现货 BTC ETF 刚录得 62 亿美元创纪录单月净流出，市场流动性与杠杆结构本就承压。12 月 2 日，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 九家科技巨头在 Anthropic 官网发布仅两句话的联合声明，支持美国政府敦促向 NIST 后量子密码（PQC）标准迁移。Cloudflare CEO Matthew Prince 随后发帖称获保密简报且事态重大，又在短时间内删改，模糊措辞迅速点燃 RSA 与椭圆曲线密码被秘密攻破的猜测，比特币随即急挫逾 15% 至 \$51K–\$55K，盘中一度下探 \$42K–\$47K。
+
+在随后的四天里，不同利益相关方沿着各自仓位与生态角色给出回应：Strategy 持仓 852,500 BTC（均价 \$75,446，一度账面浮亏约 248 亿美元）具有强烈维稳诉求；BNB Chain 倾向展示可验证的工程执行力；Sequoia Capital 重仓 AI 实验室，则警惕谜语式披露透支公众对 AI 行业的信任。
+
+## 推导链条与论据
 | 时间节点 | 主体与载体 | 核心表态与技术动作 | 市场反应与底层动机 |
 | --- | --- | --- | --- |
 | 2026-12-02 | 九巨头联合声明 + Cloudflare CEO Matthew Prince | 声明仅两句支持美国政府敦促迁移至 NIST PQC 标准；Prince 发文称获保密简报且事态重大随后删改 | 模糊措辞点燃 RSA/ECC 被秘密攻破猜测，BTC 急挫 >15% 至 \$51K–\$55K 并下探 \$42K–\$47K |
@@ -40,14 +44,16 @@ origin_domain: "x"
 | 2026-12-03 | CZ 与 BNB Chain（BEP-713 / BEP-736） | 呼吁无需恐慌而需大规模行动；Phase 0 借 ERC-4337 与 BEP-736 4–8 周上测试网（2027-01），Phase 1 升 P2P 防先存后解，Phase 2–3 才涉硬分叉 | 给出可验证工程节点并明确用户暂无需转币，稳定生态预期 |
 | 2026-12-04 至 12-06 | Michael Saylor（Strategy 执行主席） | 12-04 称量子跃迁将使丢失币永久退出流通；遭社区强烈抵制后，12-06 紧急澄清现有密码安全、不背书任何 BIP 或冻币方案 | 链上无法区分丢失私钥与冷储数十年，迫使最大机构持仓方退回中立 |
 
-## 技术对象错位与公链治理分化
-- 数学原语错位：对照库内 Bernstein 2026-12-03 研报及 BIP-360 / SHRINCS / NAEST 文献，11-30 触发政策紧迫感的学术进展指向特定低层数结构化格（Structured Lattices）的准多项式理论量子攻击，而比特币签名依赖 ECDSA / Schnorr、挖矿依赖受 Grover 影响有限的 SHA-256，底层数学困难问题相异。
-- 存量暴露敞口与治理裂痕：链上暴露公钥敞口在 Bernstein 2026-05 口径约 600 万枚 BTC（~30%），较新研究因纳入 Taproot（P2TR）等估算 700 万–720 万枚（~35%）。以太坊 PQAI #0 与 BNB Chain BEP-713 均可按阶段推进，而比特币在 BIP-360（P2MR）与 BIP-361（拟长期冻结旧签名 UTXO）间面临宪法级产权争端。
-- 宏观脆弱性放大波动：2026 年 11 月美国现货 BTC ETF 刚录得 62 亿美元创纪录单月净流出，高管谜语式披露在脆弱筹码结构上放大了清算冲击。
+- 数学原语错位：对照库内 Bernstein 2026-12-03 研报及 BIP-360 / SHRINCS / NAEST 文献，11-30 触发政策紧迫感的学术进展指向特定低层数结构化格（Structured Lattices）的准多项式理论量子攻击；而比特币交易签名依赖 ECDSA / Schnorr，挖矿依赖受 Grover 算法影响有限的 SHA-256，两者底层数学困难问题相异。
+- 公链工程路线分化：面对远期密码迁移，以太坊 PQAI #0 与 BNB Chain BEP-713 均具备分阶段落地的治理弹性，BNB Chain 更通过 ERC-4337 与 BEP-736 将早期升级解耦在硬分叉之外，并明确提示用户暂无需转币以平抑恐慌。
+
+## 分歧与隐含假设
+- 存量暴露公钥的宪法级产权争端：链上暴露公钥敞口在 Bernstein 2026-05 口径下约为 600 万枚 BTC（约 30%），较新研究因纳入 Taproot（P2TR）等估算达 700 万–720 万枚（约 35%）。Michael Saylor 48 小时内的立场反转揭示了比特币最深层的治理裂痕：链上状态无法区分「私钥永久丢失」与「冷存储数十年未动」，使社区在 BIP-360（P2MR）与 BIP-361（拟长期冻结旧签名 UTXO）之间陷入根本对立，迫使最大机构持仓方退回中立立场。
+- 危机沟通与非对称披露边界：Shaun Maguire 的批评隐含一条核心前提——当高管在缺乏可验证密码学证据时以「保密简报」制造悬念，外部市场必然按最坏情景定价，在高杠杆与 ETF 净流出的宏观环境下直接放大清算踩踏。
 
 ## 交叉核查与口径边界
-- 本工作台核查：The Block 原报道受 Cloudflare 拦截未获全文，Shaun Maguire 与 CZ 原帖 ID 未直接抓回，NSA 闭门简报密码分析细节亦未公开；一手九巨头声明中无任何 Shor 或 AI 实破证据。
-- 本工作台推断：短期情绪与杠杆清算折价易随澄清回补，中期结构折价取决于 BEP-736 测试网开销及比特币 BIP-360 / BIP-361 路线收敛。
+- 本工作台核查：The Block 原报道受 Cloudflare 拦截未获全文，Shaun Maguire 与 CZ 原帖 ID 未直接抓回，NSA 闭门简报密码分析细节亦未公开；一手九巨头声明仅两句，不含任何 Shor 算法或 AI 实破证据。
+- 本工作台推断：短期情绪与杠杆清算折价易随澄清回补，中期结构性折价取决于 BEP-736 测试网验证开销以及比特币 BIP-360 / BIP-361 治理路线收敛进度。
 
 ---
 

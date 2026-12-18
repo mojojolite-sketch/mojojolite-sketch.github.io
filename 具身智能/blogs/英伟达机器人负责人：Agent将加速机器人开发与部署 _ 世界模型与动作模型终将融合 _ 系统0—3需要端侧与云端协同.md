@@ -33,9 +33,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：NVIDIA 机器人负责人 Deepu Talla 借 OpenAI Astra「100 倍资产与 PLC/ERP 胶水代码提速」把长尾工业数字孪生纳入 Three Computers（DGX/Isaac/Jetson）底座，但从舞台演示 98%–99% 到无人工厂 99.99% 乃至 6–8 个 9 仍有 2 个以上数量级可靠性鸿沟，决定未来 1–3 年仍由结构化 AMRs 与 6-DOF 工业臂主导。
-- 定义：以 Three Computers 为算力底座、代理式仿真工作流加速部署、Cosmos 与 GR00T 融合为世界动作模型（WAM），并按 System 0–3 实现端云分层推理的 NVIDIA 物理 AI 计算栈。
-- 背景与归属：The Information AI Deep Dive 专访（主持人 Rocket Drew，受访者 Deepu Talla，NVIDIA VP of Robotics and Edge AI，2026-11）；属平台商业化卖水人立场，核心目标在于扩大 DGX、Isaac 与 Jetson/RTX 装机。
+- 观点：NVIDIA 机器人负责人 Deepu Talla 借 OpenAI Astra「100 倍仿真与 PLC/ERP 胶水代码提速」把长尾工业孪生纳入 Three Computers 底座，但舞台 98%–99% 到无人工厂 99.99%+ 仍有 2 个数量级鸿沟，未来 1–3 年仍由结构化 AMRs 与 6-DOF 工业臂主导。
+- 定义：以 Three Computers 为底座、Cosmos 与 GR00T 融合为 WAM 并按 System 0–3 分层的 NVIDIA 物理 AI 计算栈。
+- 背景与归属：The Information AI Deep Dive 专访（2026-11）；属平台卖水人立场。
 
 ## 代理式仿真提速、工业 99.99% 门槛与 System 0–3 分层
 

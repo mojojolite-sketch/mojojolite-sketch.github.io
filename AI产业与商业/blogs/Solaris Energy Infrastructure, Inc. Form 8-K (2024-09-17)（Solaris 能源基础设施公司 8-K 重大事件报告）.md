@@ -27,12 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/26043bf81ca833af24e2190655d9fc042a3b92fe4c114bbc32b221bc0608f9aa) · 固定材料版本 `digest-material-26043bf81ca833af24e2190655d9fc042a3b92fe4c114bbc32b221bc0608f9aa@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1697500/000119312524220668/d896105d8k.htm)
 
 ## 观点
-- 观点：Solaris Energy Infrastructure, Inc.（NYSE: SEI）交割 MER 收购并更名，借 \$325M 贷款切入 AI 离网燃机供电。
-- 定义：发行人（CIK 0001697500）于 2024-09-17 提交 SEC Form 8-K 披露 09-11 交割及融资置换。
-- 背景与归属：SEC EDGAR 官方 8-K 法定披露。
+- 观点：Solaris Energy Infrastructure, Inc.（NYSE: SEI，CIK 0001697500）提交 SEC Form 8-K，披露 2024-09-11 交割 MER 收购并更名，借 \$325M 贷款切入 AI 离网燃机供电。
+- 定义：对价含 \$60M 现金、1,646 万股 Class B 及清偿 \$77.1M 债务，在运 153 MW 拟扩至 478 MW。
+- 背景与归属：2024-09-17 SEC EDGAR Archives。
 
 ## 交叉核查与口径边界
-- 本工作台核查：对价含 \$60M 现金、1,646 万股 Class B 及清偿 \$77.1M 债务，在运 153 MW 拟扩至 478 MW；贷款利率待补报，邻近条目 INTUIT INC 与本案无关。
+- 本工作台核查：\$325M 贷款利率、期限及 478 MW 交付排期未列明，待核原件。
 
 ---
 

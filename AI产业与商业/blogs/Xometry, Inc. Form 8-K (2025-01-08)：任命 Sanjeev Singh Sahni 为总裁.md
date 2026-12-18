@@ -28,13 +28,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/3169532db29b14c5dfb3c676342ec2a8283879c01e2ec9a3000f309bc6b46299) · 固定材料版本 `digest-material-3169532db29b14c5dfb3c676342ec2a8283879c01e2ec9a3000f309bc6b46299@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025003292/xmtr-20250108.htm)
 
 ## 观点
-- 观点：Xometry, Inc.引入Wayfair高管，==强化B2B接班==。
-- 定义：SEC Form 8-K披露Sahni任总裁，底薪\$46万+70%奖。
-- 背景与归属：Xometry SEC EDGAR Archives。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K，宣布 2025-01-07 起任命前 Wayfair B2B 高管 Sanjeev Singh Sahni 为总裁，强化商业化与接班梯队。
+- 定义：含 \$46 万底薪、70% 目标奖及 \$500 万股权（\$225 万 RSU 60/30/10% + \$275 万 RSU/PRSU）。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-实体|事件/机制|量化口径|边界
----|---|---|---
-CIK 0001657573/Sahni|Wayfair B2B→总裁→==前重后轻绑定==|\$225万RSU(60/30/10%)+\$275万RSU/PRSU；CiC加速|2025-01-07生效；Investor Relations/Official Releases；本工作台核查：INTUIT INC未见本表
+## 交叉核查与口径边界
+- 本工作台核查：含 CiC 控制权变更加速条款；PRSU 考核门槛未列明，待查原件。
 
 ---
 

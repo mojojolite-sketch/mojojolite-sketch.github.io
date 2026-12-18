@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 观点
 
-- 观点：Rocket Lab Q3 2026 营收同比大增 73% 至 \$267.8M、单季经营现金流首度转正（+\$7.2M）且积压订单增至 \$3.57B，验证了现有发射与航天系统造血能力；但 Iridium 并购将耗资逾 \$3.0B 现金并新增约 \$1.8B 担保债务，使 Neutron 2027 年首飞后的批产爬坡高度依赖 OSC \$150M 低成本信贷以避免低位股权稀释。
-- 定义：Rocket Lab（NASDAQ: RKLB）2026 年 Q3 SEC 8-K/10-Q 业绩及美国国防部战略资本办公室（Department of War OSC）2026-11-09 授予的 \$150M 有条件贷款承诺。
-- 背景与归属：核心定量数据取自 Orbit Alpha 整理的 SEC Form 8-K、Q3 10-Q 及 OSC 公告摘要；Rocket Lab Weekly（2026-11-21）一小时访谈因无字幕逐字稿归档，阿基米德（Archimedes）发动机认证细节待补。
+- 观点：Rocket Lab Q3 2026 营收增 73% 至 \$267.8M、经营现金流首度转正（+\$7.2M）且积压订单达 \$3.57B；但 Iridium 并购耗资逾 \$3.0B 现金并增约 \$1.8B 担保债，使 Neutron 2027 首飞后爬坡依赖 OSC \$150M 信贷防低位稀释。
+- 定义：RKLB Q3 2026 SEC 业绩与国防部 OSC \$150M 有条件贷款承诺拆解。
+- 背景与归属：取自 Orbit Alpha 整理的 SEC EDGAR Form 8-K Financial Results 与 Q3 10-Q；Rocket Lab Weekly 缺逐字稿。
 
 ## Q3 2026 业绩、在手订单与 Neutron/Iridium 节点
 

@@ -6,6 +6,7 @@
 - 定位与说明：发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources 创始人
 - 关联账号与官方入口：
   - X（Alex Heath）：[账号主页](https://x.com/alexeheath) · 登记对象 `digest-publisher-9698cf3a142ba41c3149b3c7` — Silicon Valley 科技记者与 Sources 创始人
+  - arXiv Author Index（Alex Heath）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) · 登记对象 `digest-publisher-f6c2db554a40d4fc64131c58`
   - podcast（Sources (Alex Heath)）：[机构／作者主页](https://sources.news/) · 登记对象 `digest-publisher-0b13c884dcdf6d930bc524cd`
   - youtube（Alex Heath）：[账号主页](https://www.youtube.com/@alexeheath) · 登记对象 `digest-publisher-278390a5e8cb32b6394f6818`
   - youtube（Sources Podcast）：[账号主页](https://www.youtube.com/@sourcespod) · 登记对象 `digest-publisher-1099cbc02891a15aee9bc398` — 发布完整访谈视频与短视频切片
@@ -25,6 +26,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Patrick and John Collison on OpenRouter and the future of Stripe
+
+2026-12-16 · 来源：Sources (Alex Heath) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe) · [本地原件](../../../../raw/9699971754b9137afec6f1af9125a637eeae226ae49174aabdc56f8dfb82aa78) · 固定版本 `digest-material-9699971754b9137afec6f1af9125a637eeae226ae49174aabdc56f8dfb82aa78@1`
+
+> 【信源巡检核心摘要】 The way Stripe CEO Patrick Collison sees it, businesses increasingly have to manage two flows. One is the flow of money. The other is what he calls “the flow of intelligence.” Stripe would like to handle both.
+
+关联一手材料：
+
+- Patrick and John Collison on OpenRouter and the future of Stripe（Sources (Alex Heath)）· [原站](https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe) · [本地原件](../../../../raw/9699971754b9137afec6f1af9125a637eeae226ae49174aabdc56f8dfb82aa78) · 版本 `digest-material-9699971754b9137afec6f1af9125a637eeae226ae49174aabdc56f8dfb82aa78@1`
+  > 【信源巡检核心摘要】 The way Stripe CEO Patrick Collison sees it, businesses increasingly have to manage two flows. One is the flow of money. The other is what he calls “the flow of intelligence.” Stripe would like to handle both. — 原文提取
 
 ### [Instinct’s Noah Shinn on releasing an app and partnering with Google](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)
 
@@ -168,6 +182,21 @@
 - Robinhood’s CEO on letting AI trade your money（Sources (Alex Heath)）· [原站](https://sources.news/p/robinhood-ceo-ai-trading) · [本地原件](../../../../raw/98755e13250cdebfef1b9f02830b7accd64d5a39905e3fa5a22c477c98ad7465) · 版本 `digest-material-98755e13250cdebfef1b9f02830b7accd64d5a39905e3fa5a22c477c98ad7465@1`
   > Robinhood wants to put an AI hedge fund in your pocket. CEO Vlad Tenev tells me how Robinhood Agents brings AI trading into the app, and why he expects agents to generate a growing share of individual investors’ trading activity. — 原文提取
 
+### Is AI just a rat race? #substack #shorts
+
+2026-05-19 · 来源：Sources (Alex Heath) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/shorts/fS2NuudrpI4) · [本地原件](../../../../raw/e3852445be7dbb2b092454732e698db556a49e78c7941f600eb131157f4fb3c4) · 固定版本 `digest-material-e3852445be7dbb2b092454732e698db556a49e78c7941f600eb131157f4fb3c4@1`
+
+> Is AI just a rat race? #substack #shorts 一手发布主体：Sources (Alex Heath) 原始链接：https://www.youtube.com/shorts/fS2NuudrpI4 发布日期：2026-05-19 归属赛道：AI产业与商业 【信源巡检核心摘要】 This is a clip from
+
+> is a clip from https://sources.news/p/subscriber-q-and-a-live-google-io?utm\_source=youtube\_shorts See the full video: https://www.youtube.com/watch?v=RXE73fmryjA shorts substack 【分诊与中枢定位】 【AI产业与商业】一手信源：涉及 Alex Heath,
+
+关联一手材料：
+
+- Is AI just a rat race? #substack #shorts（Sources (Alex Heath)）· [原站](https://www.youtube.com/shorts/fS2NuudrpI4) · [本地原件](../../../../raw/e3852445be7dbb2b092454732e698db556a49e78c7941f600eb131157f4fb3c4) · 版本 `digest-material-e3852445be7dbb2b092454732e698db556a49e78c7941f600eb131157f4fb3c4@1`
+  > Is AI just a rat race? #substack #shorts 一手发布主体：Sources (Alex Heath) 原始链接：https://www.youtube.com/shorts/fS2NuudrpI4 发布日期：2026-05-19 归属赛道：AI产业与商业 【信源巡检核心摘要】 This is a clip from — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -197,6 +226,7 @@
 - `not_disclosed`：Robinhood 尚未公开披露 Robinhood Agents 生成的交易量占平台总零售交易量的实际比例，也未公布面向散户的交易所近端托管（co-location）上线时间表与费率结构。 [线索](https://sources.news/p/robinhood-ceo-ai-trading)（关联：[《Robinhood’s CEO on letting AI trade your money（Robinhood CEO 谈 AI 代理交易与散户私募股权开放）》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
 - `unavailable`：一手获取失败：Robinhood’s CEO on letting AI trade your money (ValueError) [线索](https://www.youtube.com/watch?v=rkTMQ3oHzFE)（关联：[《Robinhood’s CEO on letting AI trade your money（Robinhood CEO 谈 AI 代理交易与散户私募股权开放）》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
 
+- 《Patrick and John Collison on OpenRouter and the future of Stripe》：The way Stripe CEO Patrick Collison sees it, businesses increasingly have to manage two flows. One is the flow of money. The other is what he calls “the flow of intelligence.” Stripe would like to handle both. For my last Sources podcast of the year, I went to…
 - [《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)：已确认 origin\_url 即为 Sources 官网一手访谈发布页（2026年12月10日刊出，含 1小时02分50秒视频播客与导读通讯）。因正文与完整音视频设有免费订阅登录墙，本工作台通过公开导语、Apple Podcasts 节目摘要、同日完整访谈要点复盘及 Bloomberg、TechCrunch、Engadget、Android Authority 同期报道完成交叉核验，并特别核实作者 Alex Heath 所在机构 Sound Ventures 为 Instinct 投资方的利益关联，以及 Meta 自 12月14日起在多数国家限制 WhatsApp 接入的渠道背景。
 - [《Can another AI startup repeat Anthropic’s rise?》](../../blogs/Can%20another%20AI%20startup%20repeat%20Anthropic%E2%80%99s%20rise_.md)：已穿透 YouTube Short (8o2k23FXeVQ) 对应《Sources》母节目官网完整逐字稿（sources.news/p/sequoia-alfred-lin-ai-investing，2026-12-04），完整核实 00:12:13–00:17:44 与 00:54:22–01:00:59 原话并联动库内 Anthropic S-1/A 财务数据进行边界核查；YouTube Short 原页面受反爬认证拦截无法直接拉取切片字幕，保留 unavailable 缺口。
 - [《Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”》](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)：已穿透 YouTube Short (5yCDe6W4dPo) 对应母节目《Tobi Lütke on the AI agent revolution and future of Shopify》（sources.news，2026-10-28），经官方 96,737 字符 Substack VTT 逐字稿核实 Lütke 对 Mark Zuckerberg 创始人治权、Llama 开源规范、Meta 70,000 人规模对比、2% 美国家庭 AI 付费率及 Shopify 内部 Reflexive AI 与 Dell GB300 本地化部署细节，并与库内既有同源拆解完成交叉区隔。
@@ -207,3 +237,4 @@
 - [《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)：原条目为 Sources 播客 YouTube Short 切片（yxndxNh5Rek），因 YouTube 反爬/IP 封锁无法直提字幕，已上溯穿透 Sources 原站对应完整单集主文章（sources.news/p/marc-benioff-ai-boom-saaspocalypse）并结合公开播客结构化索引（48m49s 全集 17 章节，含 00:41:28 TIME 段落）核验 Marc Benioff 关于 TIME 杂志 AI 代理读取量反超人类、代理广告重构、Salesforce 250 亿美元回购、Anthropic 3 亿美元投资及六维定价的完整论断；原站付费墙后逐字稿缺口已在 gaps 显式登记 unavailable。
 - [《Disruptive 创始人 Alex Davis 专访：30 人执掌百亿美元基金重仓 AI 与国防，警示高杠杆数据中心与 SPV 乱象》](../../blogs/AI%20investor_%20%E2%80%9CI%20don%E2%80%99t%20want%20an%20AI%20culture%E2%80%9D.md)：已定位并核实 2026-11-30 YouTube Shorts 片段（WJc4B5VD88Q）对应的上游一手完整访谈（Sources 2026-11-03 发布），并补充核查未覆盖主体 Reflection AI 的创立背景、250 亿美元 C 轮估值与 Beam 开放权重模型进展，以及 Groq 与 Nvidia 200 亿美元授权交易后的主体定位。
 - [《Robinhood’s CEO on letting AI trade your money（Robinhood CEO 谈 AI 代理交易与散户私募股权开放）》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)：已穿透至 Sources (Alex Heath) 于 2026-10-13 刊发的一手访谈原文页及 2026-10-14 完整视频节目，并与 Robinhood 2026 年 Q2 财报及 9 月 29 日 HOOD Summit 披露的智能体账户规模与工具调用数据完成交叉核查；YouTube 短视频切片（2026-11-29）关于 DMV 的具体口述逐字稿未能直接播放提取，已记入 gaps。
+- 《Is AI just a rat race? #substack #shorts》：This is a clip from https://sources.news/p/subscriber-q-and-a-live-google-io?utm\_source=youtube\_shorts See the full video: https://www.youtube.com/watch?v=RXE73fmryjA shorts substack

@@ -19,9 +19,9 @@
 
 - ← [Zuxuan Wu](../people/Zuxuan%20Wu.md) · 产学研联培 (HoloMotion-1)（human_certified/verified）
 - ← [Zhihao Sun](../people/Zhihao%20Sun.md) · 合作 / 联合研发 · Ego4WAM joint research [2026-10-09..至今]（rule_verified/verified）
-- ← Liu Liu · 任职 / 隶属（decision1_verified/verified）
+- ← [Liu Liu](../people/Liu%20Liu.md) · 任职 / 隶属（decision1_verified/verified）
 - → [逻辑起源](../companies/%E9%80%BB%E8%BE%91%E8%B5%B7%E6%BA%90.md) · 投资 / 领投 [2026-12-10..至今]（rule_verified/verified）
-- ← Xinjiang Wang · 任职 / 隶属（decision1_verified/verified）
+- ← [Xinjiang Wang](../people/Xinjiang%20Wang.md) · 任职 / 隶属（decision1_verified/verified）
 - ← 余凯 · 创立（rule_verified/verified）
 
 

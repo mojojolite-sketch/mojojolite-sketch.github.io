@@ -28,7 +28,7 @@
 - ← Razvan-Gabriel Dumitru · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Chaithanya Bandi · 任职 / 隶属（rule_verified/verified）
 - → Vanderbilt University · 合作 / 联合研发 · CliniCARE-Bench（rule_verified/verified）
-- ← [Xingang Guo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
+- ← [Xingang Guo](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Xingang%20Guo.md) · 任职 / 隶属 · Researcher (SEAL Lab)（rule_verified/verified）
 - ← Edgar Arakelyan · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← Isaac Ng · 任职 / 隶属 · Researcher（rule_verified/verified）
 - ← [Elorian](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Elorian.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）

@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 观点
 
-- 观点：HKUST 与 BAAI 提出的 DexRoam 借消费级 Quest 3 + ZED Mini 无追踪器采集与三阶段显式对齐，将人类示范直接映射为 56 维全身连续动作块，使 GR00T N1.7 与 π0.5 在 5 项真机任务上平均成功率翻倍（29%→56%、32%→57%）并省去约一半遥操作预算；但其零样本成功率为 0%，本质是需 10–25 条真机轨迹激活的分布放大器。
-- 定义：发表于 CoRL 2026（arXiv:2609.35761）的移动双臂灵巧操作学习系统，通过无外部动捕的人类第一视角数采与三段对齐，使标准 VLA 无需专用动作头即可人机联训。
-- 背景与归属：一作周睿（Rui Zhou，HKUST/BAAI）等，韩斯睿与张尚杭共同通讯，获国自然、香港 RGC 等资助，代码以 MIT 开源；真机评测全数基于星尘智能 Astribot–XHand 单一平台与室内 5 项任务。
+- 观点：HKUST 与 BAAI 提出的 DexRoam 借消费级 Quest 3 + ZED Mini 无追踪器采集与三阶段显式对齐，将人类示范映射为 56 维全身连续动作块，使 GR00T N1.7 与 π0.5 在 5 项真机任务上平均成功率翻倍（29%→56%、32%→57%）并省去一半遥操作预算；但其零样本成功率为 0%，本质是须 10–25 条真机轨迹激活的分布放大器。
+- 定义：CoRL 2026（arXiv:2609.35761）移动双臂灵巧操作学习系统，经无外部动捕采集与三段对齐使标准 VLA 人机联训。
+- 背景与归属：周睿（Rui Zhou）等一作、韩斯睿与张尚杭共同通讯，HKUST/BAAI/北大/北航/自动化所合作，MIT 开源；真机仅测星尘智能 Astribot–XHand。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Overview of the DexRoam framework. DexRoam unlocks motion-level human data…](assets/auto_pdf_ab649be1_fig1.webp)
@@ -47,33 +47,35 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.10 · Fig. 9. Generalization under distribution shift. Evaluation on Pick Chips Can under…](assets/auto_pdf_ab649be1_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-## 无追踪器采集与三阶段显式对齐机制
+## 无追踪器采集、三阶段显式对齐与连续耦合建模
 
-人类采集端仅用 Meta Quest 3（WebXR/Vuer 推流 6-DoF 头部、33 个人体关节与单手 25 关键点）加头戴 ZED Mini 双目相机（HD1080 30 fps 裁缩至双路 640×480 并以 20 Hz 回传头显对齐视野），以 0.2 秒双指捏合手势控录；真机侧则由单操作员穿戴 Quest 3S、VR 手柄与 MANUS Pro 手套（39 Hz）同步遥操作底盘、躯干、双 7-DoF 臂、2-DoF 头部与双 12-DoF XHand（离线重采样至 30 Hz）。在 3 任务 15 条轨迹真机回放中，无追踪器系统 15/15 零 IK 失败，误差（躯干 12.54 mm/1.84°、左臂 4.01 mm/0.55°、右臂 6.30 mm/0.92°）与 PICO + 5 身体追踪器方案同量级。
+移动双臂灵巧操作要求机器人在同一条轨迹内同步协调底盘移动、躯干俯仰、双臂配合、主动视觉与多指灵巧交互。既有移动操作平台（如 Human Support Robot、Stretch）与穿戴式全身遥操作方案高度依赖昂贵专用硬件接口，难以规模化采集数据；而传统人类第一视角迁移方法往往为了降低对齐难度而简化人体动作，反而丢弃了移动灵巧操作最核心的细粒度全身耦合结构。DexRoam（作者 Rui Zhou、Yibo Yuan、Junkai Zhao、Fangyuan Zhao、Xiaoguang Zhao、Shanghang Zhang、Sirui Han）通过消费级硬件采集与三阶段显式对齐，在不改造标准 VLA 动作头的前提下完整保留了连续全身运动结构。
 
-为保留底盘、躯干与双臂的连续耦合动作结构，DexRoam 执行三阶段显式对齐并统一转为 LeRobot v2.1 格式（53 维本体状态 → 56 维全身动作块）：
+在硬件采集端，人类示范仅使用一台 Meta Quest 3（通过 WebXR/Vuer 推流 6-DoF 头部、33 个人体关节与单手 25 关键点）加头戴 ZED Mini 双目相机（HD1080 30 fps 裁缩为双路 640×480 并以 20 Hz 回传头显对齐视野），以 0.2 秒双指捏合手势启停录制，全程无需外部动捕相机或身体追踪器。真机遥操作端则由单名操作员穿戴 Quest 3S、VR 手柄与 MANUS Pro 手套（39 Hz）同步控制星尘智能 Astribot 底盘、躯干、双 7-DoF 臂、2-DoF 头部与双 12-DoF XHand（离线重采样至 30 Hz）。在 3 任务 15 条轨迹真机回放验证中，无追踪器系统取得 15/15 零 IK 失败，运动学误差（躯干 12.54 mm / 1.84°、左臂 4.01 mm / 0.55°、右臂 6.30 mm / 0.92°）与 PICO + 5 身体追踪器重硬件方案同量级。
 
-- 本体对齐（Embodiment Alignment）：建立骨盆地面投影动态根坐标系 `F_H` 映射底盘平面轨迹，胸部、头部（2-DoF yaw/pitch）与双腕转入 `F_H` 局部系，双手 25 关键点经 dex-retargeting 映至双 12-DoF XHand 关节。
-- 动作语义对齐（Action-Semantic Alignment）：消除个体身高臂长差异，将胸与双腕转为连续相对变换 `ΔT_t^J`（3D 平移 + 6D 旋转），底盘转为相对位移 `(Δx_t, Δy_t, Δψ_t)`，头与灵巧手保留关节目标。
-- 时间对齐（Temporal Alignment）：以归一化进度 `s ∈ [0, 1]` 将人类轨迹等距重采样至机器人平均回合长度（线性插值 + SLERP + 偏航解卷绕）。5 任务上完整对齐使人机 56 维分布 MMD 降 41.7%、SWD 降 31.1%，SPARC 平滑度达 -6.2196（优于遥操作 -7.0522），LDLJ 为 -20.5139。
+为把异构人体运动精确映入机器人动作空间，DexRoam 执行三阶段显式对齐并统一导出为 LeRobot v2.1 格式：
 
-策略接口与训练配置方面，所有示范按统一格式转换为 LeRobot v2.1 数据集：策略每步接收双目 640×480 RGB 图像、单帧 53 维本体状态（左臂 9 维、右臂 9 维、躯干 9 维、双 XHand 各 12 维、主动头部 2 维，不含底盘绝对位姿）与任务文本指令，直接预测 56 维全身连续动作块（叠加底盘 3 维 Δx/Δy/Δθ）。团队在 NVIDIA Isaac-GR00T N1.7-3B（冻结 VLM 主干、4 GPU 训 40,000 步、batch size 24、AdamW lr 1e-4）与 OpenPI π0.5（全参数微调、2 GPU 训 30,000 步、batch size 4、lr 2.5e-5）上系统对比了四种人机监督范式，验证了在最复杂长程任务 Push Chair & Close Laptop 上 Human Pretrain + Cotrain FT 分别较 Robot-only 提升 15 与 20 个百分点。
+1. 本体对齐（Embodiment Alignment）：建立骨盆地面投影动态根坐标系 `F_H` 映射底盘平面轨迹，将胸部、头部（2-DoF yaw/pitch）与双腕转换至 `F_H` 局部系，双手 25 关键点经 dex-retargeting 映射至双 12-DoF XHand 关节。
+2. 动作语义对齐（Action-Semantic Alignment）：消除不同采集者身高与臂长差异，将胸部与双腕转为连续相对变换 `ΔT_t^J`（3D 平移 + 6D 旋转），底盘转为相对位移 `(Δx_t, Δy_t, Δψ_t)`，头部与灵巧手保留绝对关节目标。
+3. 时间对齐（Temporal Alignment）：按归一化任务进度 `s ∈ [0, 1]` 将人类轨迹等距重采样至机器人平均回合长度（平移线性插值 + 旋转 SLERP + 偏航角解卷绕）。在 5 项任务上，完整三阶段对齐将人机 56 维动作分布的 MMD 压低 41.7%、SWD 压低 31.1%，轨迹 SPARC 平滑度达 -6.2196（优于遥操作基线 -7.0522），LDLJ 指标为 -20.5139。
 
-## 双 VLA 实测、消融与失效机制
+统一策略接口方面，每步输入双目 640×480 RGB 图像、单帧 53 维本体状态（左臂 9 维、右臂 9 维、躯干 9 维、双 XHand 各 12 维、主动头部 2 维，不含底盘绝对位姿）与任务文本指令，直接预测 56 维全身连续动作块（叠加底盘 3 维 Δx/Δy/Δθ）。团队在两套异构 VLA 底座上验证了人机联训范式：NVIDIA Isaac-GR00T N1.7-3B（冻结 VLM 主干、4 GPU 训 40,000 步、batch size 24、AdamW lr 1e-4）与 OpenPI π0.5（全参数微调、2 GPU 训 30,000 步、batch size 4、lr 2.5e-5）。
 
-| 训练范式 / 消融设定 | GR00T N1.7（5 任务均值） | π0.5（5 任务均值） | 泛化与关键边界 |
+## 双 VLA 真机实测、消融与失效机制
+
+| 训练范式 / 消融设定 | GR00T N1.7（5 任务均值） | π0.5（5 任务均值） | 泛化表现与关键边界 |
 | --- | --- | --- | --- |
 | Robot-only（50 条真机） | 29% | 32% | Pick Chips Can 换背景由 50% 跌至 20% |
-| Human-Robot Cotrain | 46%（+17 pp） | 49%（+17 pp） | 指令改写相对降幅 24%；0 条真机成功率为 0% |
-| Human Pretrain + Robot FT | 42%（+13 pp） | 49%（+17 pp） | 小样本微调易过拟合，削弱人类动作多样性 |
-| Human Pretrain + Cotrain FT | 56%（+27 pp） | 57%（+25 pp） | 25 真机+50 人类追平 50 真机；换背景维持 55%，改写仅降 6% |
-| 消融：去时间重采样 / 改绝对位姿 | 44.2%（降 24.1 pp）/ 0.00% | 未单独报告 | 绝对位姿自回归偏移归零，验证相对语义对齐必要性 |
+| Human-Robot Cotrain | 46%（+17 pp） | 49%（+17 pp） | 指令改写相对降幅 24%；0 条真机零样本成功率为 0% |
+| Human Pretrain + Robot FT | 42%（+13 pp） | 49%（+17 pp） | 小样本纯真机微调易过拟合，削弱人类动作多样性 |
+| Human Pretrain + Cotrain FT | 56%（+27 pp） | 57%（+25 pp） | 25 真机 + 50 人类追平 50 真机；换背景维持 55%，改写仅降 6% |
+| 消融：去时间重采样 / 改绝对位姿 | 44.2%（降 24.1 pp）/ 0.00% | 未单独报告 | 绝对位姿自回归偏移归零，证实相对语义对齐不可或缺 |
 
-附录 C 揭示两类主要失效：XHand 缺力/触觉反馈导致 Pick Chips Can 轻触即停、Pour Water 抓握偏滑与 Deliver Fruit 果篮倾覆；长程链条早期误差传播致 Throw Trash 越位或 Push Chair & Close Laptop 推椅未到位。
+在最复杂的长程协同任务 Push Chair & Close Laptop 上，Human Pretrain + Cotrain FT 较 Robot-only 在 GR00T N1.7 与 π0.5 上分别拉升 15 与 20 个百分点。同时附录 C 暴露了两类主要失效模式：其一，XHand 缺乏力与触觉反馈，导致 Pick Chips Can 轻触即停、Pour Water 抓握偏滑以及 Deliver Fruit 果篮倾覆；其二，长程多阶段链条存在早期误差传播，引发 Throw Trash 越位或 Push Chair & Close Laptop 推椅未到位。值得注意的是，团队在控制变量对比中还确认，单纯增加人类数据占比而缺失 10–25 条目标本体的真机轨迹锚定时，视觉外观与末端动力学域差仍会阻碍动作执行闭环，因此「人类预训练铺开轨迹多样性 + 少量真机联训锚定末端动力学」才是当前消费级无追踪器方案的最优数据配比，且在跨任务迁移与新背景适应场景下展现出最稳定的边际收益。
 
 ## 交叉核查与口径边界
 
-本工作台核查确认 arXiv:2609.35761 指标与代码仓互证，但当前 Hugging Face 仅开源「推椅子合电脑」单任务 50 条样例（37,422 帧 / 227.3 GiB，20.7 分钟），其余 4 任务与全量人类示范未开放，且双足人形迁移与力控抓取失败占比未定量披露；本工作台推断，在触觉传感与全量开源补齐前，该路线更适于非接触高耦合移动操作的数据降本。
+本工作台核查确认 arXiv:2609.35761 全部实测指标与 MIT 开源代码仓互证，但当前 Hugging Face 仅释放「推椅子合电脑」单任务 50 条样例（37,422 帧 / 227.3 GiB，时长 20.7 分钟），其余 4 项任务与全量人类示范尚未开放，且双足人形迁移与力控抓取失败占比均未定量披露。本工作台推断，在触觉传感与全量数据补齐前，DexRoam 更适用于非接触高耦合移动操作的数据降本。
 
 ---
 

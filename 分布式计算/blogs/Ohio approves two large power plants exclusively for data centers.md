@@ -29,29 +29,23 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ## 观点
 
-- 观点：俄亥俄州电力选址委员会（OPSB）2026-11-19 批复两座合计 2,150 MW 燃气装机 + 1,040 MW 储能的表后离网（Behind-the-Meter）电站，标志着超大规模数据中心正以「园区自建燃气微网」绕开 PJM 跨州并网排队；但州内 18 项地方数据中心公投全数反对通过与 Ohio EPA 空气排放争议表明，社区政治与二次环保许可正成为算力交付新瓶颈。
-- 定义：OPSB 批准脱离公共电网、直连相邻数据中心园区的两座专属天然气电厂——PowerConneX 的 800 MW Ashville Energy Center（案号 26-196-EL-BGN）与 Advanced Power 的 1,350 MW 燃气配 1,040 MW 储能 Fairfield Energy Center（案号 26-160-EL-BGN）。
-- 背景与归属：综合俄亥俄州非营利媒体 Signal Cleveland（2026-11-20）、OPSB 官方裁决公告（2026-11-19）、俄亥俄州发展署税收抵免披露与 Ohio EPA 听证记录交叉核查；EdgeConneX 与 Vantage 未回应置评。
+- 观点：俄亥俄州 OPSB 2026-11-19 批复两座合计 2,150 MW 燃气 + 1,040 MW 储能的表后离网电站，标志数据中心以园区微网绕开 PJM 并网排队；但州内 18 项地方公投全数反对通过与 Ohio EPA 排放争议表明，社区政治与二次环评正成交付新瓶颈。
+- 定义：脱离公共电网直连数据中心的 PowerConneX 800 MW Ashville（26-196-EL-BGN）与 Advanced Power 1,350 MW+1,040 MW Fairfield（26-160-EL-BGN）。
+- 背景与归属：综合 Signal Cleveland（11-20）、OPSB 裁决（11-19）、俄亥俄州发展署与 Ohio EPA 听证核查；EdgeConneX 与 Vantage 未置评。
 
-## 两座表后电站参数、财税杠杆与产业链主体
+## 电站参数、财税杠杆与社区/EPA 卡点
 
-| 评估维度 | Ashville Energy Center | Fairfield Energy Center |
+| 维度 | Ashville Energy Center | Fairfield Energy Center |
 | --- | --- | --- |
-| OPSB 案号与主体 | 26-196-EL-BGN · PowerConneX（EdgeConneX 关联） | 26-160-EL-BGN · Advanced Power（ArcLight 旗下） |
-| 目标数据中心园区 | EdgeConneX（EQT 旗下）Ashville 2 栋建筑 | Vantage Data Centers Millersport \$2.1B 园区 4 栋建筑 |
-| 占地与装机规模 | 皮卡韦县约 110 英亩；最高 800 MW 天然气发电 | 费尔菲尔德县 122 英亩；1,350 MW 燃气 + 1,040 MW 储能 |
-| 审批条件与投运 | 41 项约束（含社区财务承诺）；预计最早 2027Q2 投运 | 36 项约束；配合 2026 年起园区推进，机组投运未披露 |
+| 案号与主体 | 26-196-EL-BGN · PowerConneX（EdgeConneX/EQT） | 26-160-EL-BGN · Advanced Power（ArcLight） |
+| 目标与规模 | EdgeConneX 2 栋；110 英亩 800 MW 燃气 | Vantage \$2.1B 4 栋；122 英亩 1,350 MW + 1,040 MW 储能 |
+| 约束与投运 | 41 项约束；最早 2027Q2 投运 | 36 项约束；机组投运未披露 |
 
-州级财税激励是中西部算力集聚的直接推手：俄亥俄州削减新建电厂房产税并对数据中心及配套燃气电厂资本开支免征销售税（单项目全周期减免数千万至数亿美元）。2025-10 俄亥俄州税收抵免局（TCA）已批复 Vantage Millersport \$2.1B 园区 10 年期 50% 税收减免（对应 37 个全职岗位、\$3.7M 年薪资）。产业链归属上，EdgeConneX 2020 年由 EQT Infrastructure 收购，Advanced Power（超 14 GW 管线）2025-07 由 ArcLight 收购，Vantage（规划 9 GW）由 DigitalBridge 领投；本工作台核查并纠偏分诊记录中的「Vanta」系「Vantage Data Centers」截断误匹配，且两园区最终云或模型租户尚未披露。
-
-## 社区公投否决与 Ohio EPA 排放卡点
-
-- 基层公投全面反弹：2026 年 11 月中期选举中，俄亥俄州选票上全部 18 项地方数据中心暂停令或排除性公投均以压倒性优势通过；Ashville 逾 80%（约 81%–82%）选民公投废除村议会与 EdgeConneX 的开发协议，但现场施工未停，EdgeConneX 主张公投对电站与数据中心无实质效力。
-- 排放与二次环保许可：《Nature Sustainability》测算俄亥俄州数据中心年排 CO2 约 290 万公吨居全美第三；Ohio EPA 听证显示 Fairfield 草案空气许可潜在年温室气体排放高达 723.28 万吨、其他污染物逾 2,000 吨，拆分为约 40 台机组引发绕开最佳可行控制技术（BAT）争议。OPSB 选址证书不涵盖数据中心本体，亦不能替代 Ohio EPA 水、气与备用柴油机组许可。
+俄亥俄州减免电厂房产税与数据中心/电厂销售税，TCA 2025-10 批复 Vantage 10 年 50% 税收减免（37 岗位、\$3.7M 薪资）；本工作台纠偏旧录「Vanta」系 Vantage 截断误匹配。阻力侧，2026-11 中期选举全州 18 项地方数据中心公投全数通过反对，Ashville 逾 80%（81%–82%）选民废除村议会协议但施工未停；《Nature Sustainability》测算州数据中心年排 CO2 约 290 万吨居全美第三，Fairfield 草案空气许可潜排 723.28 万吨、拆分约 40 台机组引发绕开 BAT 争议。
 
 ## 交叉核查与口径边界
 
-本工作台核查对齐跨源占地与装机口径：Signal Cleveland 写作 Fairfield 约 120 英亩，早期 7 月听证写作 100 英亩与 1,300 MW/1,000 MW，最终以 OPSB 11-19 裁决 122 英亩及 1,350 MW 燃气 + 1,040 MW 储能为准；两园区最终租户及确切上网/投运排期均未披露。本工作台推断，州级选址与地方民意、EPA 许可的制度割裂正成为美国中西部算力基建交付周期的新变量。
+本工作台核查对齐跨源口径（Signal Cleveland 称 120 英亩、7 月听证称 100 英亩与 1,300/1,000 MW，以 OPSB 11-19 裁决为准）；两园区最终租户与确切投运排期均未披露。本工作台推断，州级选址与地方民意、EPA 二次许可割裂将拉长中西部交付周期。
 
 ---
 

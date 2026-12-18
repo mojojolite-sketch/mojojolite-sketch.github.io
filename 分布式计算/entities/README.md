@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 45 | 30 | 33 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 51 | 32 | 35 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 121 | 120 | 70 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -29,6 +29,7 @@
 | MiniMax-AI | [github](https://github.com/MiniMax-AI) | [查看档案](companies/MiniMax-AI.md) |
 | Modine Manufacturing | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Manufacturing%2C+Modine) | [查看档案](people/Modine%20Manufacturing.md) |
 | nVent Electric | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Electric%2C+nVent) | [查看档案](people/nVent%20Electric.md) |
+| Ohm Rishabh Venkatachalam | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Venkatachalam%2C+Ohm) | [查看档案](people/Ohm%20Rishabh%20Venkatachalam.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [查看档案](companies/Orbit%20Alpha.md) |
 | PyTorch | [website](https://pytorch.org/) | [查看档案](companies/PyTorch.md) |
 | Raghu Raghuram | [rss](https://substack.com/) | [查看档案](people/Raghu%20Raghuram.md) |
@@ -45,6 +46,9 @@
 | US Data Center Projects | [Official Site](https://usdatacenterprojects.com/) | [查看档案](companies/US%20Data%20Center%20Projects.md) |
 | Vertiv Holdings | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Holdings%2C+Vertiv) | [查看档案](people/Vertiv%20Holdings.md) |
 | Xe Iaso | [official\_site](https://xeiaso.net/) | [查看档案](people/Xe%20Iaso.md) |
+| Yikai Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Yikai) | [查看档案](people/Yikai%20Li.md) |
+| Zheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Zheng) | [查看档案](people/Zheng%20Wang.md) |
+| Zhongkai Yu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Zhongkai) | [查看档案](people/Zhongkai%20Yu.md) |
 | 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
 
@@ -83,6 +87,7 @@
 | Modine Manufacturing | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Manufacturing%2C+Modine) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](people/Modine%20Manufacturing.md) |
 | Myron Xie | [SemiAnalysis Author](https://semianalysis.com/myron-xie/) | [Revising Down Accelerator Demand and Shipment…](https://semianalysis.com/institutional/revising-down-accelerator-demand-and-shipment-outlook-nvidia-bears-the-brunt/) | 1 | 1 | 2 | SemiAnalysis 研究员，《Revising Down Accelerator Demand and Shipment Outloo… | [查看档案](people/Myron%20Xie.md) |
 | nVent Electric | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Electric%2C+nVent) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](people/nVent%20Electric.md) |
+| Ohm Rishabh Venkatachalam | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Venkatachalam%2C+Ohm) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Ohm%20Rishabh%20Venkatachalam.md) |
 | Pat Gelsinger (X) | [X](https://x.com/PGelsinger) | [Former Intel CEO: Why This is the Best Time t…](https://a16z.com/podcast/former-intel-ceo-why-this-is-the-best-time-to-build-hardware/) | 1 | 1 | 2 | 现任 Playground Global 普通合伙人，前 Intel CEO（2021–2024）与前 VMware CEO。 | [查看档案](people/Pat%20Gelsinger%20%28X%29.md) |
 | Paul Kunhart | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Paul%20Kunhart.md) |
 | Peter Beck | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Peter%20Beck.md) |
@@ -99,6 +104,11 @@
 | Vince is Bullish | [YouTube](https://www.youtube.com/@vinceisbullish) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 社区型航天投资观察者，与 Dave G、Scott O、Matt 联合制作 Rocket Lab Weekly。 | [查看档案](people/Vince%20is%20Bullish.md) |
 | WNT Energy Research Catalog | [Research Portal](https://research.wntenergy.ca/) | [WNT Energy Research: US Data Center Panorama …](https://research.wntenergy.ca/en/a018/) | 1 | 1 | 3 | 非商业研究目录门户 | [查看档案](people/WNT%20Energy%20Research%20Catalog.md) |
 | Xe Iaso | [official\_site](https://xeiaso.net/) | [Presigned URLs are technically a security vul…](https://www.tigrisdata.com/blog/presigned-urls-security-vuln/) | 1 | 1 | 0 | — | [查看档案](people/Xe%20Iaso.md) |
+| Xingang Guo | [GitHub](https://github.com/xingang2) | [xingang2/image\_process — GitHub Repository Up…](https://github.com/xingang2/image_process) | 1 | 1 | 0 | — | [查看档案](people/Xingang%20Guo.md) |
+| Yichen Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Yichen) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Yichen%20Lin.md) |
+| Yikai Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Yikai) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Yikai%20Li.md) |
+| Zheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Zheng) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Zheng%20Wang.md) |
+| Zhongkai Yu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Zhongkai) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Zhongkai%20Yu.md) |
 | 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw) | 1 | 1 | 3 | 现场实物对比观察快照归档 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 
 <a id="companies"></a>

@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 53 | 42 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 73 | 109 | 83 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 8 | 19 | 14 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 53 | 44 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 74 | 110 | 84 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 8 | 20 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -23,6 +23,7 @@
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
 | Airship AI | [Official Site](https://airship.ai/) | [查看档案](companies/Airship%20AI.md) |
 | Airship AI | [Official IR](https://ir.airship.ai/) | [查看档案](companies/Airship%20AI.md) |
+| Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [查看档案](companies/Atea.md) |
@@ -80,7 +81,7 @@
 | @brianmcc (X) | [X](https://x.com/brianmcc) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) | 1 | 1 | 1 | Brian McCullough（《How the Internet Happened》作者） | [查看档案](people/%40brianmcc%20%28X%29.md) |
 | @cdixon (X) | [X](https://x.com/cdixon) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) +1 | 1 | 2 | 1 | Chris Dixon（a16z General Partner / Managing Partner） | [查看档案](people/%40cdixon%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +2 | 3 | 3 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| Alex Heath | [podcast](https://sources.news/)、[youtube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath)、[youtube](https://www.youtube.com/@alexeheath) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) +13 | 10 | 14 | 23 | 发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources 创始人 | [查看档案](people/Alex%20Heath.md) |
+| Alex Heath | [podcast](https://sources.news/)、[youtube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex)、[youtube](https://www.youtube.com/@alexeheath) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) +15 | 12 | 16 | 23 | 发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources 创始人 | [查看档案](people/Alex%20Heath.md) |
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
@@ -157,6 +158,7 @@
 | CyberArk | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/CyberArk.md) |
 | DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | eBay | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/eBay.md) |
+| Elorian | [机构官网](https://elorian.ai/) | [Read on the Elorian blog →](https://elorian.ai/blog/introducing-glimpse) | 1 | 1 | 0 | — | [查看档案](companies/Elorian.md) |
 | Eventbrite | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Eventbrite.md) |
 | Facebook | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Facebook.md) |
 | Fal (fal.ai) | [Company Official Site](https://fal.ai/)、[GitHub](https://github.com/fal-ai) | [The work and the people behind the build](https://fal.ai/blog/the-work-and-the-people-behind-the-build) | 1 | 1 | 2 | AI 生成式媒体推理基础设施与 Serverless 云平台 开源 FlashPack 等推理基础设施代码库 | [查看档案](companies/Fal%20%28fal.ai%29.md) |
@@ -183,7 +185,7 @@
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
 | One Stop Systems, Inc. | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/One%20Stop%20Systems%2C%20Inc..md) |
-| OpenAI | [Web](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Web](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | GPT-6.3 Astra 模型发布主体 | [查看档案](companies/OpenAI.md) |
 | OpenRouter | [website](https://openrouter.ai/) | [State of AI 2026](https://openrouter.ai/state-of-ai/2026) | 1 | 1 | 3 | Multi-model LLM gateway and token marketplace; publisher of State of A… | [查看档案](companies/OpenRouter.md) |
 | Palantir | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Palantir.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
@@ -219,7 +221,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [official\_site](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +11 | 9 | 12 | 18 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [official\_site](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +12 | 10 | 13 | 18 | The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | a16z News | [Substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 13 | — | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |

@@ -32,7 +32,7 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 ## 观点
 
-- 观点：单模态模型实现跨模态表征趋同的关键在于配对训练样本是否源自同一世界场景（好视角），而非单纯扩大模型参数量。
+- 观点：单模态模型实现跨模态表征趋同的关键在于配对训练样本是否源自同一世界场景（好视角），，而不是单纯扩大模型参数量。
 - 定义：柏拉图表征定理证明，分别在任意模态上基于同场景独立观测训练的 JEPA（联合嵌入预测架构），其学得表征在一次正交旋转内完全一致。
 - 背景与归属：Brown University、NYU 与 AMI Labs（Randall Balestriero、Yann LeCun）于 2026 年 10 月 29 日发布；场景与利益：作者系 LeJEPA 提出者及 AMI Labs 联合创始人，研究旨在论证世界模型路径相对自回归大模型的表征效率优势。
 

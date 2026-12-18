@@ -27,15 +27,11 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/cdeee025890d6a4df6644cb97d0f86f27ae50efa5511d40eb9d695ce3b9922d3) · 固定材料版本 `digest-material-cdeee025890d6a4df6644cb97d0f86f27ae50efa5511d40eb9d695ce3b9922d3@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017024022637/xmtr-20240226.htm)
 
 ## 观点
-- 观点：==AI报价推毛利率至31.3%，24Q3 EBITDA转正==。
-- 定义：SEC Form 8-K业绩及CFO更替。
-- 背景与归属：Xometry, Inc. SEC EDGAR Archives。
+- 观点：==Xometry 23Q4 毛利率升至 31.3%，维持 24Q3 EBITDA 转正==，James Miln 接任 CFO。
+- 背景与归属：SEC Form 8-K，SEC EDGAR Archives（CIK 0001657573）法定自披。
 
-## 事实表
-|实体|事件/机制|量化口径|边界|
-|---|---|---|---|
-|Xometry(CIK 0001657573)|AI报价→提毛利|Q4\$128M(+31%)，平台\$112M，EBITDA-\$2.9M|Q1\$118-120M，Official Releases|
-|James Miln|Investor Relations→接CFO|\$425K+\$3.5M股|接Rallo；本工作台核查无INTUIT INC/Siemens|
+## 业绩与交接
+Xometry, Inc. 为按需制造平台（Investor Relations Official Releases）。Q4 营收 \$128M（+31%），平台 \$112M，EBITDA -\$2.9M，24Q1 指引 \$118–120M。Miln 接替 Rallo，年薪 \$425K 加 \$3.5M 股。本工作台核查：未披露全年自由现金流细项。
 
 ---
 

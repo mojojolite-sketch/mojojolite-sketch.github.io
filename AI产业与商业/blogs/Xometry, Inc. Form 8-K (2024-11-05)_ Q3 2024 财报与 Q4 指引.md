@@ -27,14 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/5b6609a4f69ee4abe3835b68864d02c42aee3ac2859c3940ce6b0247c31b0d96) · 固定材料版本 `digest-material-5b6609a4f69ee4abe3835b68864d02c42aee3ac2859c3940ce6b0247c31b0d96@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017024121073/xmtr-20241105.htm)
 
 ## 观点
-- 观点：==Q3平台毛利率33.6%，Q4望Adj.EBITDA转盈==
-- 定义：11-05 SEC Form 8-K报Q3\$141.7M(+19%)
-- 背景与归属：Xometry, Inc.自述，SEC EDGAR Archives
+- 观点：AI 制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2024 Q3 营收 \$141.7M（+19%），平台 \$127M（+24%）、毛利率 33.6%，Adj. EBITDA 减亏 85%，指向 Q4 盈亏平衡。
+- 定义：AI 报价扩毛利，活跃买家达 64,851。
+- 背景与归属：2024-11-05 SEC EDGAR Archives / Investor Relations。
 
-## 事实
-|实体|机制|量化口径|边界|
-|---|---|---|---|
-|CIK 0001657573|AI报价→==平台毛利+34%、Adj.EBITDA减亏85%==|平台\$127M(+24%)、买家64,851、净亏\$10.2M|Q4\$145–147M(Investor Relations)；本工作台核查无Siemens Official Releases|
+## 交叉核查与口径边界
+- 本工作台核查：GAAP 净亏 \$10.2M，Q4 指引 \$145–147M，转盈须看费用控制。
 
 ---
 

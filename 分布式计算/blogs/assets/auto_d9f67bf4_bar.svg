@@ -2,7 +2,7 @@
   <rect x="0" y="0" width="960" height="526" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · 分布式计算</text>
   <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">环比增速 (QoQ)（%）</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">一、2026Q3 行业实绩与 2027 年合约价下修拆解 · N=6</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">2026Q3 实绩与 2027 合约价下修 · N=6</text>
   <rect x="34" y="94" width="892" height="382" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <line x1="296.0" y1="108" x2="296.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
   <text x="296.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>

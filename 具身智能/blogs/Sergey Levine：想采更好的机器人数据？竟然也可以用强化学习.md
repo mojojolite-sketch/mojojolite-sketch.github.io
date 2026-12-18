@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ## 观点
 - 观点：UC Berkeley（Sergey Levine 等）提出数据接种（DI），在真机遥操中叠加有界残差 RL 策略诱发临界偏差并促成人手实时纠偏；在 Franka 三项精密任务上将离线 RL 成功率最高拉升 32 个百分点，同时采集成功率达 94.0%–99.2%。
 - 定义：Data Inoculation（DI）指人类指令 a_t 与接种残差 Δ_t 共享控制执行 ã_t = a_t + αΔ_t（‖Δ_a‖_∞ ≤ 0.1，对应 3 mm 或 0.01 rad，夹爪与 10% 步骤不扰动），在单次正常遥操作中同时封装“近失败状态 + 人类恢复动作”。
-- 背景与归属：本文基于 2026 年 10 月 28 日 UC Berkeley（Qiyang Li、Zhiyuan Zhou、Charles Xu、Sergey Levine）发布的 arXiv:2610.39054 与项目主页整理（ONR 资助，无商业绑定），归属具身智能赛道。
+- 背景与归属：基于 2026-10-28 UC Berkeley（Sergey Levine 等）arXiv:2610.39054 与项目主页整理（ONR 资助）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Data inoculation (DI). Left: During data collection, we train a residual in…](assets/auto_pdf_53b44df4_fig1.webp)
@@ -60,6 +60,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - 误差注入与数据效率的深层权衡：常规遥操采集往往在理想轨迹附近高度同质化，导致策略一旦在真实部署中偏离分布即无法自救；数据接种在保证单回合几乎不失败的前提下，把价值网络最不确定的高风险边缘态提前压缩进离线数据集，使有限步数（3k 至 10k 步）承载了更高密度的纠偏信息量。
 
 - 人机协同采集闭环细节：在 Data Collection Loop 中，Human Operator 无需像传统 DAgger-style 方案那样等待机械臂明显偏离后才被动接管，而是在连续操作中实时输出 Corrective Demo；通过严格限制残差 Action 与 Action Magnitude 上界，系统既能精准试探价值函数高估边缘，又能确保人类操作员在百毫秒尺度内平滑拉回稳态，从源头杜绝精密插拔与平衡任务的不可逆损坏。
+
+- 方法对比价值：相较纯被动事后接管，数据接种在保持 94.0%–99.2% 采集成功率的同时将临界恢复样本原生写入遥操作流，大幅提升了离线 RL 对精密接触边缘状态的覆盖效率。
 
 ## 交叉核查与口径边界
 - 实验规模与冷启动边界：本工作台核查确认，本研究目前仅在 Franka 单臂 5D 增量空间、3k–10k 步小样本与 SpaceMouse 遥操作验证，缺乏双臂长程与灵巧手数据；且 π_θ 与 Q_φ 随机初始化在采集前 25% 进度仍近似随机扰动并压低初期成功率。

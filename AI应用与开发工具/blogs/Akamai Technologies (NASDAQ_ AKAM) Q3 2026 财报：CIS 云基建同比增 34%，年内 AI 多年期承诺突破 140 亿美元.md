@@ -27,16 +27,21 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 [本地原件归档](../../../raw/cae9dd310718ae7f266601e0ec229b815a6276fa4c8bd02c9f21c7987d28ad9a) · 固定材料版本 `digest-material-cae9dd310718ae7f266601e0ec229b815a6276fa4c8bd02c9f21c7987d28ad9a@1` · [一手原站](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) · [触发线索（Akamai Technologies, Inc.）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtyi2s_twZuhehlqbv9-OQI4OrgTaC2k-dtOdfm5n2cB2jnNtfZgL3ednWbb95DfLc5cbKxntbtbwvXMMLOntGYZLXhQa0PgiYJFVBESDtPmbTAlCfEvLsQ1qvLYyaRTwvPi8JAlPVisokHu8-WpNPXw7hLxMF3TbgIY9vREIiZNuqJdU_cl48fU8mxUZTBl33SsLJgqw)
 
 ## 观点
-- 观点：Akamai Q3 2026 财报的核心意义在于用 Anthropic 7 年 \$11.6B 纯 CPU 合约与 \$19.9B RPO 证实「AI Agent 并发工作流已把隔离 CPU 沙盒推升为独立百亿美元级算力资产类别」；
-- 定义：研究对象为《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
-- 背景与归属：本拆解直接核验 [Akamai Q3 2026 官方业绩新闻稿（SEC 8-K Exhibit 99.1 全本 42,116 字符）](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000097/exhibit991-q32026.htm)（对应官网新闻稿。
 
-### 一、关键机制与基础设施切口：纯 CPU Agent 运行时与 Spin Wasm 沙盒隔离
+- 观点：Akamai Q3 2026 凭 Anthropic 7 年 \\$11.6B 纯 CPU 合约与 \\$19.9B RPO（年内新签 CIS 承诺超 \\$14B）证实，AI Agent 并发工作流已将隔离 CPU 沙盒推升为百亿美元级独立算力资产类别。
+- 定义：Akamai（NASDAQ: AKAM）Q3 2026 财报、CIS 云基建（+34% YoY）与 Spin Wasm 沙盒隔离拆解。
+- 背景与归属：核验 SEC 8-K Ex 99.1（42,116 字符）与 2026Q3 Form 10-Q。
+
+## 一、关键机制与基础设施切口：纯 CPU Agent 运行时与 Spin Wasm 沙盒隔离
 - 为什么大模型原厂向分布式云签署百亿级「纯 CPU」容量：根据 [SEC Form 10-Q](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm) 披露，Anthropic 于 2026 年 9 月在既有主服务协议下签署了两项额外项目计划（Project Plan 2 & 3）。
-### 二、Q3 2026 关键财报指标复核、RPO 勾稽与 CapEx/信贷边界
+## 二、Q3 2026 关键财报指标复核、RPO 勾稽与 CapEx/信贷边界
 - ✅ RPO 期限与 2027–2028 营收勾稽（本工作台核查）：截至 2026-09-30，Akamai 法定剩余履约义务（RPO）跃升至 \$19.9B（其中约 35% 即 ~\$6.965B 预计在未来 2 年确认，28% 在 3–4 年、21% 在 5–6 年、16% 在 7–8 年确认），2026 年内新签多年期 CIS 承诺超 \$14B。
-### 三、赛道横向对比：Akamai vs Cloudflare vs Fastly vs Arista（AI 基建与沙盒路线分野）
+## 三、赛道横向对比：Akamai vs Cloudflare vs Fastly vs Arista（AI 基建与沙盒路线分野）
 - 本工作台推断：把 Akamai 放进整个「AI 应用与开发工具 × 分布式计算」坐标系可以看到，Arista 站在纯卖水的高毛利以太网交换侧，Cloudflare 靠原生 Workers + Firecracker Sandboxes 吃下中小及 AI 应用开发者的标准化多租户沙盒增量（+39% 增速且持续正 FCF）。
+
+## 交叉核查与口径边界
+
+本工作台核查确认直接核验 SEC 8-K Ex 99.1 与 Form 10-Q，Akamai 截至 2026-09-30 法定 RPO 达 \$19.9B（含 Anthropic 7 年 \$11.6B 纯 CPU 合约与年内超 \$14B CIS 承诺）。本工作台推断，隔离 CPU 沙盒已成独立百亿美元资产类别，但重资产 CapEx 对 FCF 形成短期压制。
 
 ---
 

@@ -27,9 +27,9 @@ origin_domain: "other"
 [本地原件归档](../../../raw/5308c9bc53e7d05bfc4e80447518e7f79c89687a6110e2df82dc7498acf3aec8) · 固定材料版本 `digest-material-5308c9bc53e7d05bfc4e80447518e7f79c89687a6110e2df82dc7498acf3aec8@1` · [一手原站](https://www.tigrisdata.com/blog/soft-delete-deep-dive/)
 
 ## 观点
-- 观点：==对象存储Tigris软删防复活（7-90天）==，防Agent误删。
-- 定义：Tigris软删指迁元数据至独立keyspace作GC根，写须新于删。
-- 背景与归属：Tigris Data（2026-08-11）自述，无三方实测。
+- 观点：全局多活对象存储 Tigris 通过将删除对象的元数据迁入独立 keyspace 作为垃圾回收（GC）根、并辅以跨区纳秒时间戳排序，在保留 S3 语义的前提下实现了对象与整桶级 7–90 天可撤销软删除；这一设计直击勒索软件加密清除与 AI Agent 误删生产数据两大高频事故。
+- 定义：软删除（Soft Delete）指执行 DELETE 时保留底层对象字节，并将元数据移入隐藏回收区待留存期满后再安全擦除。
+- 背景与归属：Tigris Data 官方工程博客（2026-08-11，后于 2026-11 并入 Dropbox），属产品架构自述，未附第三方压测报告。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · FIG 01 DeleteObject writes a delete marker](assets/auto_web_5308c9bc_fig1.webp)
@@ -40,11 +40,18 @@ origin_domain: "other"
 ![原站图表 · FIG 06 the tombstone is what a stale write must beat](assets/auto_web_5308c9bc_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 机制与结果
-| 实体 | 事件/机制 | 量化口径 | 边界 |
-|---|---|---|---|
-| Tigris | 软删移元数据至独立keyspace→保GC根→==支持桶级恢复== | 默认7天，上限90天 | 基于FoundationDB；2026-11并入Dropbox（本工作台核查） |
-| Tigris | 跨区纳秒时间戳→写须严新于删除（t_w>t_d）→==防乱序复活== | Unix纳秒，同戳判败 | 不替代备份；原文未涉Meta/OpenAI/Mark Chen（本工作台核查） |
+## 旧范式痛点与分布式软删除机制
+- 为何桌面回收站在多活对象存储中失效：Windows/macOS 回收站本质是单机单写场景下的元数据移动，无需搬运磁盘数据块；但 Tigris 底层是跨地域多活（geo-replicated active-active）数据库，任意区域可并发读写同一对象。若直接挪走元数据而不留痕迹，当区域 A 写入与区域 B 删除在复制途中并发交错时，极易引发对象「幽灵复活」或命名冲突。
+- 独立 keyspace 迁移与 GC 根机制：Tigris 在 `DeleteObject` 时跳过简单删除标记，直接把对象元数据副本连同删除时间戳迁入独立软删除命名空间（同一键多次删除会生成多条带独立时间戳的记录），同时留存墓碑（tombstone）标定删除位点。由于软删除区元数据仍被视为垃圾回收根（GC root，即阻止底层存储块被回收的活跃引用），普通 `ListObjectsV2` 不会展示它们，但底层字节在留存期内（默认 7 天、最长 90 天）完好无损；执行 `RestoreObject` 只需把元数据移回原位即可瞬间复原。
+- 跨区并发冲突裁决：面对跨地域（如芝加哥 ORD 与阿什本 IAD）并发写入与删除的乱序复制，系统依赖全局单调纳秒级 Unix 时间戳判定因果——只有严格新于删除时间戳的写入（`t_w > t_d`）才能覆盖生效，过期或同戳写操作直接判败，杜绝旧副本跨区同步导致已删对象复活。
+
+## 高层 API 抽象与典型生产场景
+- 对象与整桶级操作接口：开发者可通过 `RetentionDays` 配置留存天数（0 表示默认 7 天），调用 `ListSoftDeletedObjects` 检索回收区版本，通过 `PermanentlyDeleteObject` 提前彻底清除指定版本；对开启软删除的桶调用 `ForceDeleteBucket` 后，仍可通过 `ListSoftDeletedBuckets` 与 `RestoreBucket` 一键复原整桶。
+- 两类防线与能力选型：其一应对勒索软件（攻击者拖库后删源勒索时，运维可直接忽略勒索并一键恢复）；其二兜底 AI Agent 误操作（Agent 执行过宽 `--recursive` 清理生产数据时快速回滚）。若业务侧重事前环境隔离（区别于事后恢复），应选用 Tigris 的桶分叉（Bucket Forking）——但桶分叉须建桶前开启，软删除则可随时在控制台对存量桶启用。
+
+## 工程边界与交叉核查
+- 不可逆操作红线：官方明确警告，若对未开启软删除的桶调用 `ForceDeleteBucket`，数据将永久销毁且官方支持无法挽回；此外，软删除留存期满后后台会自动安全擦除，因此不能替代跨账号独立冷备份。
+- 本工作台核查：原稿为架构原理解析，未披露启用软删除后的元数据存储开销、跨区复制延迟分布与极端时钟偏移容错测试数据；旧入库分诊标签关联的 Meta/OpenAI 实体与本文无实质内容交集。
 
 ---
 

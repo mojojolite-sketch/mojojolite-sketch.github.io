@@ -29,11 +29,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：本工作台推断，同源重定向 + 规范关节局部表征 + 形态条件可微世界模型可在结构相近的双足人形机器人间以低于 0.02 的回报代价共享动力学与策略空间；该结论尚不构成对未见第 4 本体的零样本泛化（128,786 片段全为共训交集且缺独立模块消融），跨硬件迁移瓶颈仍集中在传感器物理安装位姿（如 T2 躯干 IMU）与执行器 PD/力矩标定。
-- 定义：Caltech 与 Georgia Tech 基于可微世界模型系统 [SuperMimic](https://lzyang2000.github.io/morphmimic/) 扩展的跨本体全身运动追踪框架（Morphology-Conditioned World Model and Policy Sharing Across Humanoids）。
-- 续前：令 Unitree G1、AgiBot X2 Ultra 与 Booster T2 三款异构人形机器人共用同一个可微世界模型（Shared World Model）与同一套全动作/五点追踪策略。
-- 背景与归属：California Institute of Technology（Lizhi Yang、Fengze Xie、Yuyang Wang、Yisong Yue、Aaron D. Ames）与 Georgia Institute of Technology（Lu Gan）学术论文及项目主页（利益披露：获 The Dow Chemical Company #227027AW 资助的高校学术产出。
-- 续前：真机验证目前仅覆盖 Unitree G1 单机型）。
+- 观点：本工作台推断，同源重定向 + 规范关节局部表征 + 形态条件可微世界模型可在结构相近的双足人形间以低于 0.02 的回报代价共享动力学与策略空间；但 128,786 片段全为共训交集且缺独立消融，尚不构成未见第 4 本体零样本泛化，跨硬件瓶颈仍在传感器安装位姿（如 T2 躯干 IMU）与执行器标定。
+- 定义：Caltech 与 Georgia Tech 基于 SuperMimic 扩展的跨本体全身追踪框架，使 Unitree G1、AgiBot X2 Ultra 与 Booster T2 共用单一可微世界模型与策略。
+- 背景与归属：Caltech（Lizhi Yang、Yisong Yue、Aaron D. Ames 等）与 Georgia Tech（Lu Gan）学术论文；获 Dow Chemical #227027AW 资助，真机验证仅覆盖 Unitree G1。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. One world model and one policy shared across humanoids. Full- motion latent…](assets/auto_pdf_99cf9ef3_fig1.webp)

@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：TypeSafe AI 推出的离散 JSON 决策模型 Jev 将低延迟策略路由压进百毫秒区间，并在多组开源仿真中展现出远低于通用大模型的延迟与成本，但目前全部机器人验证仍停留在单次仿真与人工特征提取阶段，与双系统 VLA 路线在真机泛化上存在本质分工。
-- 定义：Jev 是 TypeSafe AI 研发的 System One 离散决策模型，不输出自由文本、像素或底层力矩，仅返回结构化 Choice、Score 与 Noul；本文同时横评 FiS-VLA、DualVLN 与 AR-VLA 三条双系统 VLA 学术路线。
-- 背景与归属：围绕 `RomanSlack/jev-drone`、`standardagents/jevpilot`、`jev-robotics-demo`、`jev-robot-control`、`jev-askable-arm` 与 `rokbenko/quackd` 等社区开源实验展开，并对照 NeurIPS 2025、ICLR 2026 与 RSS 2026 收录的具身双系统论文。
+- 观点：TypeSafe AI 离散 JSON 决策模型 Jev 将低延迟策略路由压进百毫秒区间，并在多组开源仿真展现远低于通用大模型的延迟与成本，但全部机器人验证仍停留在单次仿真与人工特征提取阶段，与双系统 VLA 在真机泛化上存在本质分工。
+- 定义：Jev 为 System One 离散决策模型，仅返回结构化 Choice、Score 与 Noul；本文同步横评 FiS-VLA、DualVLN 与 AR-VLA 三条双系统 VLA 路线。
+- 背景与归属：围绕 `RomanSlack/jev-drone`、`standardagents/jevpilot`、`jev-robotics-demo`、`jev-robot-control`、`rokbenko/quackd` 等社区实验及 NeurIPS/ICLR/RSS 论文。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · climbing over a barrier](assets/auto_web_ae417b07_fig1.webp)
@@ -61,6 +61,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 - 无人机避障基线对照细节：在 77.5m 五障碍赛道中，无 Jev 贪婪避障基线在 3 个种子中目标视野保留率仅约 19%，且 65%–71% 时间处于安全反射接管状态，最终均卡死于 17.7m 低横梁；开启 Jev 后在 3.6 m/s 下反射占比压低至 9%。
 - 高速与真机闭环限制：在 620m 高速隧道与 10 适配器开源仓 `quackd` 中，Jev 虽保持 100% 接口无报错响应（2000 次调用 0 错），但真机端仅 SO-101 与 Microduck 接入且默认运行于 shadow 影子模式，尚未放开全自主物理控制。
+
+## 多机协作通信层与“外部大脑”工程演进（Roboglot 开源对照）
+
+- 硬件算力约束与外部大脑架构：在同期社区生态中，开源项目 Roboglot（与 `rokbenko/quackd` 生态同源，旨在搭建人与机器人以及机器人之间的统一通信层）从另一侧面印证了轻量路由与异构调度的刚需。作者 Rok 指出，2026 年千元美元级开源真机硬件已能完成去冰箱取可乐等原子技能，但本体板载算力受限于机身尺寸与功耗（“skull is too small”），无法独立承载长程规划与复杂推理，因此高阶认知大脑必须部署在云端或本地主机，让本体保持轻量化并只按规则逐项执行底层技能。
+- 异构机群统一入口与跨机任务拆分：Roboglot 将多机器人协作拆解为两层能力——第一层提供面向终端、网页或 Claude 的统一自然语言入口，把不同形态、不同厂商的机器人接入同一控制面板，由 LLM 分别充当各机大脑并在人工预设安全边界内逐步下发动作；第二层通过“机器人护照（passports）”身份核验与能力自述机制，让从未交互过的异构设备在承接同一高层目标（如备餐送饮）时自动读取彼此能力边界并自主分工，例如轮式底盘负责巡检冰箱库存、机械臂负责抓取餐具、移动平台负责最终递送。
+- Jev 离散路由的互补定位：对比来看，Jev 解决的是单机在百毫秒节拍内的低成本离散策略择优（避免每帧调用重型大模型），而 Roboglot 瞄准的是多机编排与自然语言交互接口；两者均跳过端到端像素到力矩训练，将安全护栏与底层运动控制留给成熟几何控制器或预置技能库，反映出开源具身社区在 VLA 大一统收敛之前，正优先围绕“外部推理层 + 确定性底层执行”探索可落地的工程中间态；在真实家庭与轻商业多机部署中，如何将高层自然语言任务分解、跨设备权限校验与底层 50–500 Hz 安全闭环稳定解耦，仍是决定此类通信层能否走出极客演示的核心考题。
 
 ## 交叉核查与口径边界
 

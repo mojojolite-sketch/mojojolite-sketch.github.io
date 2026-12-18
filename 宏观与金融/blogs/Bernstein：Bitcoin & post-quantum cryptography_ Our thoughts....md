@@ -27,10 +27,9 @@ origin_domain: "exchange"
 [本地原件归档](../../../raw/5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889) · 固定材料版本 `digest-material-5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889@1` · [一手原站](https://www.bernsteinresearch.com/report/bitcoin-post-quantum-cryptography-2026-12-03)
 
 ## 观点
-- 观点：Bernstein 研报界定了 2026 年末加密市场量子恐慌的真实工程边界——11 月 30 日结构化格理论突破并不构成对 RSA/椭圆曲线的即时破译，比特币短期承压更多受制于四年周期回调、CLARITY 法案延宕与 11 月 \$6.2Bn ETF 创纪录净流出，而中长期核心摩擦在于约 600 万枚已暴露公钥存量币的软分叉治理协调。
-- 定义：在区块链资产体系中，挖矿与地址指纹依赖单向哈希（SHA-256），所有权依赖椭圆曲线签名（ECDSA / Schnorr）；未来容错量子计算机可借 Shor 算法由已暴露公钥反推私钥，倒逼加密协议向抗量子签名（哈希基或格基）迁移。
-- 背景与归属：Bernstein（Societe Generale Group）Global Digital Assets 团队（Gautam Chhugani、Mahika Sapra、Sanskar Chindalia）于 2026-12-03 发布 20 页研报，回应 11-30 格攻击论文、NSA 加速迁移指引及科技巨头联合声明。
-- 利益披露：团队长期看多数字资产，给予 Strategy（MSTR）Outperform 评级与 \$350 目标价，且同时覆盖联署声明的 Amazon、Apple、Cloudflare、Google 与 Microsoft。
+- 观点：Bernstein 研报界定 2026 年末加密量子恐慌的工程边界：11 月 30 日结构化格理论突破未构成对 RSA 或椭圆曲线的即时破译，比特币短期承压主因在于四年周期回调、CLARITY 法案延宕与 11 月 \$6.2Bn ETF 创纪录净流出，中长期难点在约 600 万枚露钥存量币的治理升级。
+- 定义：区块链挖矿与地址指纹依赖 SHA-256 哈希，所有权依赖椭圆曲线签名（ECDSA / Schnorr）；容错量子机借 Shor 算法威胁已暴露公钥，倒逼协议向抗量子签名迁移。
+- 背景与归属：Bernstein Global Digital Assets 团队 2026-12-03 发布 20 页研报；团队长期看多数字资产并予 Strategy（MSTR）Outperform 与 \$350 目标价，同时覆盖多家联署科技巨头。
 
 <!-- primary-visual-gallery:begin -->
 ![Exhibit 1 · 数字签名验证四步骤与四类主流密码学路线概览](assets/bernstein_btc_pqc_exhibit01_signatures.webp)
@@ -44,26 +43,25 @@ origin_domain: "exchange"
 ![Exhibit 9 · 美国现货 Bitcoin ETF 累计净资金流（由 \$65Bn 峰值回落至 \$53Bn）](assets/bernstein_btc_pqc_exhibit09_etf_cum.webp)
 <!-- primary-visual-gallery:end -->
 
-## 四类公钥密码路线与量子威胁边界
-- RSA（大整数分解）：RSA-2048 签名 256 bytes，用于传统 Web/银行；AI 已协助攻破 896-bit（RSA-896），使遗留 1,024-bit 进入大型集群射程，RSA-2048 暂安全；Bitcoin 与 Ethereum 均不使用 RSA。
-- 椭圆曲线（ECDSA / Schnorr）：依赖离散对数难题（ECDLP），256-bit 密钥等价 3,072-bit RSA，Schnorr 签名仅 64 bytes；无公开 AI 破译弱点，长期受 1994 Shor 算法威胁；截至 2026-05 全网约 600 万枚 BTC（~30% 供应）已暴露公钥。
-- 结构化格（Structured Lattices）：2024 NIST 标准（如 ML-DSA-44，2,420 bytes）利用周期结构压缩密钥；2026-11-30 论文在少层数下给出准多项式理论量子攻击，但标准方案增加层数后算力要求剧增，暂不具实务可行性。
-- 哈希函数（SHA-256 / SLH-DSA）：1996 Grover 算法仅将 SHA-256 安全强度从 256-bit 折半至 128-bit，挖矿与哈希地址不受实质威胁；纯哈希签名（SLH-DSA-128s）无代数结构弱点，但签名膨胀至 7,856 bytes（超 Schnorr 120 倍）。
+## 业务锚点与催化事件
+2026 年 11 月末至 12 月初，三起催化叠加引发加密市场量子恐慌：2026-11-30 结构化格攻击论文发布、NSA 释放加速迁移指引，以及 Amazon、Apple、Cloudflare、Google 与 Microsoft 等科技巨头发布联合声明。Bernstein（Societe Generale Group）Global Digital Assets 团队（Gautam Chhugani、Mahika Sapra、Sanskar Chindalia）于 2026-12-03 发布 20 页研报，先从四类公钥密码路线校准真实工程边界：
+- RSA（大整数分解）：传统 Web 与银行使用的 RSA-2048 签名 256 bytes。AI 已协助攻破 896-bit（RSA-896），使遗留 1,024-bit 进入大型集群射程，RSA-2048 暂安全；Bitcoin 与 Ethereum 均不使用 RSA。
+- 椭圆曲线（ECDSA / Schnorr）：依赖离散对数难题（ECDLP），256-bit 密钥等价 3,072-bit RSA，Schnorr 签名仅 64 bytes。无公开 AI 破译弱点，长期受 1994 年 Shor 算法威胁；截至 2026-05，全网约 600 万枚 BTC（约 30% 供应）已暴露公钥。
+- 结构化格（Structured Lattices）：2024 NIST 标准（如 ML-DSA-44，2,420 bytes）利用周期结构压缩密钥；11-30 论文在少层数下给出准多项式理论量子攻击，但标准方案增加层数后算力需求急增，暂不具实务可行性。
+- 哈希函数（SHA-256 / SLH-DSA）：1996 年 Grover 算法仅将 SHA-256 安全强度自 256-bit 折半至 128-bit，挖矿与哈希地址不受实质威胁；纯哈希签名（SLH-DSA-128s）无代数结构弱点，但签名膨胀至 7,856 bytes（超 Schnorr 120 倍）。
 
-## 比特币抗量子升级路线与机构协同
-- BIP-360（P2MR）：2026-02 合并入 BIP 仓库草案（bip-0360 v0.12.1），通过移除 Taproot（P2TR）key path spend、保留 Tapscript 与 MAST，消除地址长期公钥暴露，但不防内存池短暴露，瞄准 2028-12 哈希签名提案与 2029 共识节点。
-- SHRINCS 与 NAEST：Blockstream Research（Mikhail Kudinov、Jonas Nick）提出的 SHRINCS 结合 324B 有状态非平衡 XMSS 主路径与 ~5.7KB 无状态 SPHINCS+ 回退，完全依赖 SHA-256，但存在旧备份密钥重用风险；
-- Localhost Research 2026-11-30 发布的 NAEST 基于 AES+Hash（FAEST），保留仅查看钱包与私有可重用地址（7.2–8.6 KB），仍处早期研究。
-- 三大机构协同：Coinbase 2026-01 设量子顾问委并研发 PQ-CoreKMS；Strategy 2026-02 启动安全计划；
-- 2026-07-23 9 家机构（Anchorage、ARK、BlackRock、Block、Blockstream、Coinbase、Fidelity、Galaxy、Strategy）组建 Bitcoin Security Consortium，三年承诺直拨 \$15Mn 资助抗量子研发。
+## 交易与治理机制拆解
+确认短期无即时破译后，比特币中长期核心摩擦在于约 600 万枚已暴露公钥存量币的软分叉治理协调，目前形成三条并行路径：
 
-## 四年周期、ETF 资金流与 Strategy (MSTR) 估值
-- 周期与 ETF 逆转：2024 现货 BTC ETF 净流入 \$37Bn、2025 续增 \$21Bn，2025-10 见顶 \$126K；2026 年回调约 56%（低于往轮 70%–80%），11 月单月 ETF 创纪录净流出 \$6.2Bn，2026 YTD 转负至 -\$6Bn（累计净流入自 \$65Bn 降至 \$53Bn）；
-- Bernstein 维持 CY27E 年中 ~\$150K、CY29E 峰值 ~\$300K、2033E 轨迹 ~\$1,000K 预测。
-- Strategy（MSTR）SOTP 估值：2026-12-02 收盘 \$83.97（TTM 跑输 SPX 7,401.26 达 62.1%），Bernstein 予 Outperform 与 \$350 目标价（软件业务 2x EV/Sales + 持仓按 2033E \$1,000K 与 70% Base / 30% Bear 折现至 2027-06）；
-- Reported EPS 2025A -\$15.23 / 2026E \$50.96 / 2027E \$69.86，核心风险为熊市遭遇可转债到期被迫抛币或再融资枯竭。
+1. BIP-360（P2MR）地址层先行降险。2026-02 合并入 BIP 仓库草案（bip-0360 v0.12.1），通过移除 Taproot（P2TR）key path spend、保留 Tapscript 与 MAST，消除地址长期公钥暴露，但不防内存池短暂暴露；路线瞄准 2028-12 哈希签名提案与 2029 共识节点。
+2. SHRINCS 与 NAEST 压缩哈希签名体积。Blockstream Research（Mikhail Kudinov、Jonas Nick）提出的 SHRINCS 结合 324B 有状态非平衡 XMSS 主路径与约 5.7KB 无状态 SPHINCS+ 回退，完全依赖 SHA-256，但存在旧备份密钥重用风险；Localhost Research 于 2026-11-30 发布的 NAEST 基于 AES+Hash（FAEST），保留仅查看钱包与私有可重用地址（7.2–8.6 KB），仍处早期研究。
+3. 机构与资金协同提速。Coinbase 于 2026-01 设量子顾问委并研发 PQ-CoreKMS；Strategy 于 2026-02 启动安全计划；2026-07-23，Anchorage、ARK、BlackRock、Block、Blockstream、Coinbase、Fidelity、Galaxy 与 Strategy 9 家机构组建 Bitcoin Security Consortium，承诺三年直拨 \$15Mn 资助抗量子研发。
 
-## 横向对比
+## 财务与格局影响评估
+市场层面，2026 年回调主因在于四年周期、CLARITY 法案延宕与资金逆转。现货 BTC ETF 2024 年净流入 \$37Bn、2025 年续增 \$21Bn，推动币价 2025-10 见顶 \$126K；2026 年回调约 56%（低于往轮 70%–80%），11 月单月 ETF 创纪录净流出 \$6.2Bn，2026 YTD 转负至 -\$6Bn（累计净流入自 \$65Bn 降至 \$53Bn）。Bernstein 仍维持 CY27E 年中约 \$150K、CY29E 峰值约 \$300K 与 2033E 轨迹约 \$1,000K 预测。
+
+标的估值上，Strategy（MSTR）2026-12-02 收盘 \$83.97（TTM 跑输 SPX 7,401.26 达 62.1%），Bernstein 予 Outperform 与 \$350 目标价：软件业务按 2x EV/Sales，持仓按 2033E \$1,000K 与 70% Base / 30% Bear 折现至 2027-06；Reported EPS 2025A 为 -\$15.23、2026E 为 \$50.96、2027E 为 \$69.86，核心风险在于熊市遭遇可转债到期被迫抛币或再融资枯竭。
+
 | 比较维度 | Bitcoin（BIP-360 + SHRINCS / NAEST） | Ethereum（PQAI #0） | 传统互联网（NSA / NIST CNSA 2.0） |
 | --- | --- | --- | --- |
 | 核心脆弱点 | ECDSA / Schnorr（~600 万枚露钥） | 共识 BLS、执行层 ECDSA、Blobs | RSA-896 已破、传统 ECDH 与 PKI |

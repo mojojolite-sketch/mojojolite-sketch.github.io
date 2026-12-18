@@ -32,24 +32,33 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 ## 观点
 
-- 观点：CPU-ARC 将前沿大模型离线推理轨迹编译为自然语言索引的 Python 语义函数网络，在线仅靠本地 CPU 与微调 1B 小模型复用，按云端 API 价折算降本 16.3×–291.1× 且 AIME '25/'26 准确率反超 Opus 4.5，但需 13–90 次重复调用回本且未披露端侧 CPU 实测延迟。
-- 定义：NVIDIA LPR Lab 提出的混合式系统级缓存（SLC）框架（arXiv:2611.09891，2026-11-06），将「求解搜索」与「方案执行」解耦，隶属 Project Moonshot 本地前沿智能（LFI）计划。
-- 背景与归属：作者为 NVIDIA Research 旗下 Peter Belcak、Greg Heinrich、Saurav Muralidharan 等；母项目目标为售价 <\$1,000、功耗约 40 W、吞吐 >=15 tok/s 的端侧系统，与 NVIDIA 端侧算力叙事一致；代码与权重未开源。
+- 观点：CPU-ARC 将前沿模型离线推理轨迹编译为 Python 语义函数网络，在线仅靠本地 CPU 与微调 1B 小模型复用，按云 API 价折算降本 16.3×–291.1× 且 AIME '25/'26 反超 Opus 4.5，但需 13–90 次调用回本且缺端侧延迟实测。
+- 定义：NVIDIA LPR Lab 混合式系统级缓存（SLC）框架（arXiv:2611.09891v1，2026-11-06），解耦求解与执行，属 Project Moonshot LFI 计划。
+- 背景与归属：作者 Peter Belcak、Greg Heinrich、Saurav Muralidharan、Shizhe Diao、Pavlo Molchanov；目标 <\$1,000、40 W、>=15 tok/s 端侧系统；代码权重未开源。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图 · 论文 HTML 页中 Table 2 完整结果表](assets/auto_web_be551686_fig1.webp)
 ![触发稿配图 · Gaurav 关于构建成本与回本次数的推文卡](assets/auto_web_be551686_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-## 语义函数原语、五阶段离线构建与 O(1) 静态编译
+## 旧范式痛点与系统级缓存基线对照
 
-区别于脆弱的 KV 前缀缓存或仍需完整重跑大模型的步骤蒸馏，CPU-ARC 把可复用逻辑封装为签名 `Context -> dict[str, Any]` 的 Python 语义函数，通过自然语言描述与示例检索绑定依赖，运行时仅暴露七类受控原语：`load`、`do`、`narrate`（审计轨迹）、`lm`、`extract`、`convert`/`smart_convert`（`ast.literal_eval` 校验）与 `invoke_tool`。
+大模型推理高成本源于将「任务求解（探索推理路径）」与「方案执行（代入参数算结果）」混为一谈，同类查询每次从零重算。论文 Table 1 以 MATH-500 典型题说明：原题问「How many positive whole-number divisors does 196 have?」（2^2 × 7^2，得 9 个）；句法重述（Rephrased，equiparametric）改问「Find how many positive integers evenly divide 196」，参数重设（Reparameterized，equiphrasal）替换为 144（2^4 × 3^2，得 15 个），底层推理步骤一致。
 
-离线构建由 Builder（开启 4,096 tokens 思考的 Claude Opus 4.5）按五阶段执行：输入输出隔离、逻辑分解、参数识别、自底向上规划（fine/medium/coarse 三档）及迭代实现与双阶段验证（含 `narrate()` 密度校验、子函数单测、端到端原参数核对与 N 轮 Target 抽取往返测试）。在线调用（IS1–IS4）先用 300M 参数 Embedding Gemma（768 维）在 CPU FAISS 索引命中入口模板（低相似度或异常回落云端 Source），再由 SFT 微调的 Llama 3.2 1B（收集 20% 真实日志经 Opus 4.5 扩增 10 倍合成数据，在 `trl` `SFTTrainer` 以 BFloat16/lr=2e-5 微调）抽取结构化参数并执行函数网络；函数图稳定后可静态编译为 O(1) Python 模块，彻底剥离嵌入模型与向量库。
+论文将系统级缓存（SLC，System-Level Caching，推理链路级计算复用架构）归为四大考量：局部鲁棒性（Local robustness，容忍提示词微小改写）、命中正确性（Correctness upon hit）、可解释性与监管审计（Explainability/interpretability）及成本（Cost）。既有两类 SLC 路线均有短板：
 
-## 八项基准实测、回本阈值与三类系统级缓存对照
+- 单体式缓存（Monolithic caching）：含临时前缀缓存（ephemeral prefix caching）、程序化对话缓存（programmatic conversation caching）与语义查询匹配（semantic query matching），存 KV 缓存（注意力历史 token 显存张量）或 Mamba 隐藏状态，显存带宽贵且对微小扰动脆弱。
+- 模块化缓存（Modular caching）：将上下文拆为逻辑步骤再喂给大模型加速，仍需大模型完整重跑推理。
 
-按 2026-03 云 API 零售价核算（Opus 4.5 输入 \$5/M、输出 \$25/M、缓存读 \$0.50/M；Llama 3.2 1B 输入 \$0.023/M、输出 \$0.194/M），CPU-ARC 在 7/8 项基准持平或高于 Source，全基准及句法/参数/联合扰动通过率 90.8%–99.3%：
+## 语义函数原语、五阶段构建与 O(1) 编译
+
+CPU-ARC 将可复用逻辑封装为签名 `Context -> dict[str, Any]` 的 Python 语义函数（结合确定性代码与受控小模型调用的执行单元），以自然语言描述与示例检索绑定依赖，运行时仅暴露七类受控原语：`load`、`do`、`narrate`（审计轨迹）、`lm`、`extract`、`convert`/`smart_convert`（`ast.literal_eval` 校验）与 `invoke_tool`。
+
+离线由 Builder（开启 4,096 tokens 思考的 Claude Opus 4.5）按五阶段合成：输入输出隔离、逻辑分解、参数识别、自底向上规划（fine/medium/coarse）及迭代实现与双阶段验证（含 `narrate()` 密度校验、子函数单测、原参数核对与 N 轮 Target 抽取往返测试）。在线调用（IS1–IS4）在本地 CPU 运行：先用 300M Embedding Gemma（768 维）在 CPU FAISS（近似最近邻向量检索库）命中入口模板（低相似度或异常回落云端 Source），再由 SFT 微调 Llama 3.2 1B（20% 真实日志经 Opus 4.5 扩增 10 倍合成数据，用 `trl` `SFTTrainer` 以 BFloat16、lr=2e-5 微调）抽取结构化参数并执行函数网络；函数图稳定后可静态编译为 O(1) Python 模块，剥离嵌入模型与向量库。
+
+## 八项基准实测与回本阈值
+
+按 2026-03 云 API 零售价核算（Opus 4.5 输入 \$5/M、输出 \$25/M、缓存读 \$0.50/M；Llama 3.2 1B 输入 \$0.023/M、输出 \$0.194/M），扰动测试分句法（Phrasal / equiparametric）、参数（Parametric / equiphrasal）与联合（Combined / equisubstantive）三类。CPU-ARC 在 7/8 项基准持平或高于 Source，全基准扰动通过率 90.8%–99.3%：
 
 | 基准 | S Acc → C Acc | 扰动通过率（句法/参数/联合） | Source / Cache 成本（降本） | Builder 成本（倍数） |
 | --- | --- | --- | --- | --- |
@@ -62,11 +71,17 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 | MMLU-Pro | 88.0% → 89.0% | 95.7% / 96.7% / 91.9% | \$0.0345 / \$0.0015（22.9×） | \$1.4084（40.8×） |
 | SciBench | 85.2% → 88.2% | 97.5% / 98.8% / 96.4% | \$0.0434 / \$0.0005（83.0×） | \$1.2572（29.0×） |
 
-分角色明细显示，Builder 单条耗 16.46 万–59.77 万输入 tokens（需 13–90 次同邻域重复调用回本）；复杂题如 GPQA Diamond 单次调用 Extractor 仍耗 18,175 输入 tokens、Target 输出 4,519 tokens，降本倍数显著低于纯算术竞赛题。本工作台推断，CPU-ARC 本质是面向高频同构流程的 Trace-to-Code 编译器，不适用于工具环境剧变或开放创造任务。
+Builder 单条耗 16.46 万–59.77 万输入 tokens（需同邻域调用 13–90 次回本）；复杂题如 GPQA Diamond 单次 Extractor 耗 18,175 输入 tokens、Target 输出 4,519 tokens，降本倍数低于纯算术题。
+
+## 工程边界与可复现条件
+
+CPU-ARC 红利高度依赖任务同构性与高频复用：在规则稳定、强审计场景（如核算与合规校验），离线编译成本可迅速摊薄且 `narrate()` 满足溯源；在工具频繁变更或开放创造任务中则易失配回落云端。当前评测限于静态单轮基准，未检验多轮企业工具负载；代码、提示词、微调权重与合成集均未开源，外部团队尚难复现其五阶段管线与端侧吞吐。
 
 ## 交叉核查与口径边界
 
-本工作台核查提示四项硬边界：其一，AIME 反超 Opus 4.5 源于离线 Builder 借助黄金标签与裁判迭代修错固化为确定性代码；其二，全部降本倍数均为云端 API 价折算，论文与 LFI 主页均未披露本地 CPU 端到端延迟及 <\$1,000、40 W 实机功耗；其三，扰动测试仅在原题答对子集进行且由 Opus 4.5 单一生成兼裁判；其四，代码、提示词、微调权重与合成集均未开源，且尚未在真实多轮企业工具负载检验。
+本工作台核查确认四项硬边界：其一，AIME 反超 Opus 4.5 源于离线 Builder 借助黄金标签与裁判迭代修错固化为确定性代码；其二，全部降本倍数均为云端 API 价折算，论文与 LFI 主页均未披露本地 CPU 端到端实测延迟及 <\$1,000、40 W 实机功耗；其三，扰动测试仅在原题答对子集进行且由 Opus 4.5 单一生成兼裁判；其四，代码、提示词、微调权重与合成集均未开源。
+
+本工作台推断，CPU-ARC 本质是面向高频同构流程的 Trace-to-Code（推理轨迹转代码）编译器，落地应优先聚焦同邻域调用远超 90 次的垂类场景，避开工具环境剧变与开放创造任务。
 
 ---
 

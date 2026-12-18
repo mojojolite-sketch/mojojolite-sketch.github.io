@@ -27,14 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/6f320daadeea14aa4454042e89b41f6daa12ffe76a492ddb3d9055d2e26fa6ea) · 固定材料版本 `digest-material-6f320daadeea14aa4454042e89b41f6daa12ffe76a492ddb3d9055d2e26fa6ea@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025102395/xmtr-20250805.htm)
 
 ## 观点
-- 观点：==Q2营收\$162.5M(+23%)、Adj.EBITDA \$3.9M==，转盈。
-- 定义：SEC Form 8-K披露Q2业绩。
-- 背景与归属：Xometry, Inc. EDGAR Archives。
+- 观点：AI 制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2025 Q2 营收 \$162.5M（+23%），平台 \$148.2M（+26%）、买家 74,777、毛利率 35.4%，Adj. EBITDA \$3.9M，Non-GAAP 净利 \$4.7M。
+- 定义：Teamspace 拉动大客复购，并完成 \$250M 债务展期。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 事实
-- 平台：Teamspace→买家74,777(+22%)→==\$148.2M(+26%)==，毛利率35.4%。
-- 财务：\$250M展期→GAAP亏\$26.4M→==Non-GAAP净利\$4.7M==，FY25+23-24%。
-- 本工作台核查：CIK 0001657573及Investor Relations Official Releases未提Siemens AG。
+## 交叉核查与口径边界
+- 本工作台核查：展期致 GAAP 亏 \$26.4M；FY25 指引 +23–24%，细项待核。
 
 ---
 

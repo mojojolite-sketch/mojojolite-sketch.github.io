@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 [本地原件归档](../../../raw/c4dca0f58acb4916523dbe5f76acb74ed37d877553626cbbc8591e01377dda35) · 固定材料版本 `digest-material-c4dca0f58acb4916523dbe5f76acb74ed37d877553626cbbc8591e01377dda35@1` · [一手原站](https://arxiv.org/abs/2611.21791v1)
 
 ## 观点
-- 观点：RSC 把「Score Centering 消除基线偏置 + 蒙特卡洛无偏中心 + 行为策略锚定逆向 KL」拼成了一套在理论与多步交互基准上自洽的异步 RL 稳定器，但其 SWE 数据表明该正则在低离策略度场景会压抑上限，实质定位是高并发/高陈旧度 Agent 训练的稳定性保险丝而非全场景最优替换。
+- 观点：RSC 把「Score Centering 消除基线偏置 + 蒙特卡洛无偏中心 + 行为策略锚定逆向 KL」拼成了一套在理论与多步交互基准上自洽的异步 RL 稳定器，但其 SWE 数据表明该正则在低离策略度场景会压抑上限，实质定位是高并发/高陈旧度 Agent 训练的稳定性保险丝，低离策略度场景下未必为最优替换。
 - 定义：研究对象为《Regularized Score Centering》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
 - 背景与归属：一手来源为 UIUC & CMU · arXiv:2611.21791v1；口径、样本与利益相关方披露见正文核查。
 
@@ -52,12 +52,8 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "long_horizon_a
 异步强化学习（Asynchronous RL）与训练-推理数值失配（TIM，如 BF16 训练配 FP8 推理）会导致生成数据的行为策略 μ 与当前学习策略 πθ 分离。传统重要性采样（IS）通过连乘或单 token 比率 ρ = πθ(a|h)/μ(a|h) 修正偏差，但低概率行为 token（μ < 0.01）会触发梯度爆炸（Figure 3 显示 Raw IS 的 logit 梯度范数 p99 高达 25.928，而 SC+TIS 压降至 3.784、RSC (TIS) 降至 3.627、RSC (w/o IS) 降至 2.415）。截断重要性采样（TIS / CISPO 双向裁剪）虽压制极端权重，却破坏了得分期望为零的性质，使与动作无关的奖励基线 Vt^μ 混入梯度漂移。
 
 Score Centering（SC）通过减去行为策略下的条件均值 E_μ[ρ_TIS ψ_θ | h] 消除了基线漂移项，但论文诊断出两重剩余失效机制：
-- Top-k 近似偏差：原始 SC 仅用 Top-128 最高概率 token 加尾部建模估算中心，存在系统性有偏误差。
-- 续前：本文改用行为策略 μ(·|h) 独立抽取 32–128 个辅助 token 做蒙特卡洛（MC32 / MC64 / MC128 / MC512）反向传播估计，无需额外环境 rollout 即可获得无偏条件中心（Figure 4 显示 Qwen3-32B 在 BF16 与 FP8 rollout 的 DAPO-Math-17K 训练及 Qwen3-0.6B Countdown 上。
-- 续前：所有 MC 变体均稳定优于 Top-128）。
-- 行为续写分布失配（Continuation Mismatch）：SC 仅消除基线偏置，其 token 优势 A_t^μ = Q_t^μ - V_t^μ 仍依赖行为策略 μ 后续生成的轨迹续写（continuation）与历史访问分布 d_t^μ。
-- 续前：在单轮数学推理（Qwen3-8B-Base 训 DAPO-Math-17K，R = 64）中，不同动作对后续状态改变有限，加不加 KL 对最终平均准确率影响小于 1%；
-- 续前：但在交互式 Agent 任务（如 Crafter 采集资源打开新分支）或高刷新间隔 R（Countdown R = 65、Qwen3-30B-A3B-Base MoE 训 INTELLECT-2 R = 512）下，A_t^πθ 与 A_t^μ 迅速分离，继续优化旧代理目标会拉崩真实策略奖励。
+- Top-k 近似偏差：原始 SC 仅用 Top-128 最高概率 token 加尾部建模估算中心，存在系统性有偏误差。本文改用行为策略 μ(·|h) 独立抽取 32–128 个辅助 token 做蒙特卡洛（MC32 / MC64 / MC128 / MC512）反向传播估计，无需额外环境 rollout 即可获得无偏条件中心（Figure 4 显示 Qwen3-32B 在 BF16 与 FP8 rollout 的 DAPO-Math-17K 训练及 Qwen3-0.6B Countdown 上。所有 MC 变体均稳定优于 Top-128）。
+- 行为续写分布失配（Continuation Mismatch）：SC 仅消除基线偏置，其 token 优势 A_t^μ = Q_t^μ - V_t^μ 仍依赖行为策略 μ 后续生成的轨迹续写（continuation）与历史访问分布 d_t^μ。在单轮数学推理（Qwen3-8B-Base 训 DAPO-Math-17K，R = 64）中，不同动作对后续状态改变有限，加不加 KL 对最终平均准确率影响小于 1%；但在交互式 Agent 任务（如 Crafter 采集资源打开新分支）或高刷新间隔 R（Countdown R = 65、Qwen3-30B-A3B-Base MoE 训 INTELLECT-2 R = 512）下，A_t^πθ 与 A_t^μ 迅速分离，继续优化旧代理目标会拉崩真实策略奖励。
 
 为此，Regularized Score Centering（RSC）在 SC / SC+TIS 目标中直接加入以当前行为策略 μ 为参考（π_ref = μ，随采样器同步刷新）的 token 级逆向 KL 惩罚项 -β KL(πθ(·|h) ∥ μ(·|h))，形成 RSC (w/o IS) 与 RSC (TIS) 两支。
 
@@ -91,7 +87,11 @@ Score Centering（SC）通过减去行为策略下的条件均值 E_μ[ρ_TIS ψ
 - 相比工程端统一精度方案（如 Thinking Machines Lab 的批不变核与 FP16 一致性推理）：工程对齐能压缩 TIM 但无法消除异步队列带来的策略陈旧度（staleness）；RSC 直接在算法层容忍 FP8/BF16 混合精度与异步滞后。
 - 相比 Sequence MIS / GSPO：序列级裁剪在长轨迹（如 SWE 32K–128K token）下丢弃率急剧放大；RSC 留在 token 级操作，结合 TIS 避免整条轨迹梯度作废。
 - 相比 IS-PPOClip：IS-PPOClip 一旦触发 [0.8, 1.2] 裁剪即把奖励梯度置零，且需额外维护近端快照 π_prox；RSC 直接锚定行为策略 μ 并保留全 token 得分梯度，在局部异步 Agentic 环境显著优于 IS-PPOClip，但在多样本成本上多了 Monte Carlo（MC）条件均值反传开销（每 token 位置需对 MC32–MC128 辅助词表概率聚合求导）。
-- 本工作台推断：RSC 最有价值的生产落点不止于替换温和学习率下的常规数学/代码训练，，更在于用于大并发异步 Agent 系统（吞吐队列滞后不可控、多机推理精度混合 FP8/BF16、且必须使用较高学习率压缩训练墙钟时间的场景）。
+- 本工作台推断：RSC 最有价值的生产落点不止于替换温和学习率下的常规数学/代码训练，更在于用于大并发异步 Agent 系统（吞吐队列滞后不可控、多机推理精度混合 FP8/BF16、且必须使用较高学习率压缩训练墙钟时间的场景）。
+
+## 交叉核查与口径边界
+
+本工作台核查确认论文为 UIUC 与 CMU 学术预印本（arXiv:2611.21791v1），公开了博客与代码仓库，但 SWE 低离策略度场景显示正则项会压抑部分上限且每 token 位置增加 MC32–MC128 条件均值反传开销。本工作台推断，RSC 最佳落点在于大并发异步 Agent 训练与 FP8/BF16 混合精度防崩场景。
 
 ---
 

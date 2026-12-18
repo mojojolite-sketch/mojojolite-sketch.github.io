@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 [本地原件归档](../../../raw/f17a7d8598a711d597a3078df971f99229bc66bcec6bbddb929da1c674c71efb) · 固定材料版本 `digest-material-f17a7d8598a711d597a3078df971f99229bc66bcec6bbddb929da1c674c71efb@1` · [一手原站](https://arxiv.org/abs/2611.03647)
 
 ## 观点
-- 观点：CMU 提出的 Pixel-UMI 将桌面 UMI 末端轨迹映射扩展至具备运动学冗余的轮式双臂全身操作，借助环境感知重定向（EAR）、延迟校准动作分配与误差掩码（REAM），在整机低于 \$15,000 的共设计 Pixel 机器人上取得 87.0% 平均任务进度；但管线仍保留在线 DAgger 人类真机纠偏，表明纯开环穿戴示范尚不足以独立跨越富接触力学边界。
+- 观点：CMU Pixel-UMI 借环境感知重定向（EAR）、延迟校准与误差掩码（REAM），在低于 \$15,000 的 Pixel 轮式双臂整机取得 87.0% 平均任务进度；但仍保留在线 DAgger 人类纠偏，证明纯开环穿戴示范尚难跨越富接触边界。
 - 定义：环境感知重定向（EAR）指利用示范视频离线重建 3D 场景几何，将碰撞约束直接写入求解器以生成无碰撞全身关节与底盘目标；REAM 指在策略训练中屏蔽高残余位姿错配的摄像头视角。
 - 背景与归属：本文基于 CMU（Jason Jingzhou Liu、Tony Tao、Deepak Pathak、Ruslan Salakhutdinov）于 2026 年 11 月发布的 arXiv:2611.03647 及其配套硬件论文 Pixel（arXiv:2611.03648）整理，归属具身智能赛道。
 

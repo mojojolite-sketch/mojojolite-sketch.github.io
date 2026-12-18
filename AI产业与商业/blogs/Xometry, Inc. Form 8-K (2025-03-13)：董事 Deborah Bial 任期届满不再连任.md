@@ -27,14 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/2c3267e4b158cbd8d002ba970729c8323a472fabf10f60721229b55494e30afb) · 固定材料版本 `digest-material-2c3267e4b158cbd8d002ba970729c8323a472fabf10f60721229b55494e30afb@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025038709/xmtr-20250311.htm)
 
 ## 观点
-- 观点：制造平台 Xometry, Inc. 独董离任属==常规更替，无运营冲击==。
-- 定义：研究对象为 SEC Form 8-K（Item 5.02），席位 7→6。
-- 背景与归属：发行人 SEC EDGAR 法定披露，合规立场。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K（5.02），披露独董 Deborah Bial 届满不连任，2025 年 6 月离任后董事会 7 缩 6 席，无经营冲击。
+- 定义：Bial 自 2020-10 任职并卸任 ESG 委员。
+- 背景与归属：2025-03-13 SEC EDGAR Archives / Investor Relations。
 
-## 实证结果
-|实体|事件/机制|量化口径|边界|
-|-|-|-|-|
-|CIK 0001657573|Bial 2025-03-11 不连任→6月离任→==7席减至6席==|2020-10 任；无分歧；卸 ESG|本工作台核查：Archives/Investor Relations/Official Releases；Siemens AG/INTUIT INC/METR 无关|
+## 交叉核查与口径边界
+- 本工作台核查：原件确认离任与运营、政策或会计无任何分歧，属常规更替。
 
 ---
 

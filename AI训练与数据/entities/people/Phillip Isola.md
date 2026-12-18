@@ -45,7 +45,7 @@
 
 关联文章：[《Proving and Improving the Platonic Representation Hypothesis with JEPAs（以JEPA证明并改进柏拉图表征假说）》](../../blogs/Yann%20LeCun%E6%96%B0%E8%AE%BA%E6%96%87%EF%BC%8C1.09%E4%BA%BFJEPA%E5%9C%A8%E5%9B%BE%E6%96%87%E5%AF%B9%E9%BD%90%E4%B8%8A%E8%B5%A2%E4%BA%86720%E4%BA%BFQwen%EF%BC%81.md)
 
-> 追查结论摘要：观点：单模态模型实现跨模态表征趋同的关键在于配对训练样本是否源自同一世界场景（好视角），而非单纯扩大模型参数量。
+> 追查结论摘要：观点：单模态模型实现跨模态表征趋同的关键在于配对训练样本是否源自同一世界场景（好视角），，而不是单纯扩大模型参数量。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

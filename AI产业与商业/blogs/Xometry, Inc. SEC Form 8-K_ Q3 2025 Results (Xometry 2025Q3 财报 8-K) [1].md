@@ -27,13 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/f7cc2a4d9dc9fed6bffbfb8ccc9187673807e38f1622aed53c334de7910224d9) · 固定材料版本 `digest-material-f7cc2a4d9dc9fed6bffbfb8ccc9187673807e38f1622aed53c334de7910224d9@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312525263549/xmtr-20251104.htm)
 
 ## 观点
-- 观点：Xometry==Q3营收\$180.7M(+28%)、Adj.EBITDA \$6.1M==，杠杆兑现。
-- 定义：对象为AI制造平台Xometry, Inc.(CIK 0001657573)，披露SEC Form 8-K。
-- 背景与归属：SEC EDGAR Archives、Investor Relations Official Releases自报(Non-GAAP)。
+- 观点：AI 制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2025 Q3 营收 \$180.7M（+28%），平台 \$166.6M（+31%）、毛利率 35.7%，Adj. EBITDA \$6.1M，经营杠杆兑现。
+- 定义：FY25 指引营收 \$676–678M、Adj. EBITDA \$16–17M。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 实证
-- 经营：AI报价→毛利率35.7%→平台\$166.6M(+31%)；GAAP亏\$11.6M。
-- 指引：FY25营收\$676–678M、Adj.EBITDA \$16–17M；本工作台核查无INTUIT INC。
+## 交叉核查与口径边界
+- 本工作台核查：当季 GAAP 净亏 \$11.6M，盈利质量须核 SBC 与现金流原表。
 
 ---
 

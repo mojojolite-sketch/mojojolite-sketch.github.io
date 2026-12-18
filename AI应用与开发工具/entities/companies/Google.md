@@ -53,7 +53,7 @@
 
 - 哇，好好整理一下gemini ultra附送的权益才行
 
-> 导读要点：观点：Google AI 个人 @gmail.com 订阅把高配额 Gemini 4、Colab GPU/TPU 算力单元、Flow 视频积分与每月最高 US\$100 Cloud 赠金打包进单一阶梯，配合 Antigravity 与四类 CLI/MCP 工具可压低独立开发者算力成本，但赠金预付激活、家庭不可共享、非官方 Flow 反爬与个人号 Chat 写权限限制决定了其更适合作原型与个人批处理而非企业生产底座。
+> 导读要点：观点：Google AI 个人 @gmail.com 订阅打包 Gemini 4、Colab CCUs、Flow 积分与最高 US\$100/月赠金，配合 Antigravity 与四类 CLI/MCP 工具可压低个人原型成本，但预付激活、不可共享与反爬限制使其难作企业底座。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -27,14 +27,13 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/2bceb7052fc5df4e6e9a4dbaa03969c3e5e3ee15eaf5c8b9fb55d188a9327d1e) · 固定材料版本 `digest-material-2bceb7052fc5df4e6e9a4dbaa03969c3e5e3ee15eaf5c8b9fb55d188a9327d1e@1` · [一手原站](https://investors.guardanthealth.com/press-releases/press-releases-details/2026/Guardant-Health-Reports-Third-Quarter-2026-Financial-Results/)
 
 ## 观点
+- 观点：液体活检与肿瘤早筛公司 Guardant Health（NASDAQ: GH）2026 Q3 总营收达 \$361.0M（+36% YoY），核心催化来自血液肠癌早筛产品 Shield 营收同比大增 180% 至 \$67.6M、检测量飙升 246% 至 83,000 例且平均售价（ASP）站稳 \$800 以上。
+- 定义：Shield 为血液结直肠癌（CRC）早筛产品，Guardant360 与 Reveal 覆盖肿瘤伴随诊断与微小残留病灶（MRD）监测。
+- 背景与归属：Guardant Health 2026-11-04 SEC Form 10-Q 与 IR 官方通稿。
 
-- 观点：Guardant Health Q3（Form 10-Q）Total Revenue 达 \$361.0M（+36.1% YoY），Shield CRC 血检大增 180.4% 至 \$67.6M（ASP \$814.6、COGS 降至 \$330），毛利率 65.4%。
-- 定义：核查 Guardant Health（NASDAQ: GH）2026 Q3 肿瘤临床、MRD 与肠癌早筛业绩。
-- 背景与归属：依据 SEC Form 10-Q 与 IR 披露，经本工作台核查。
-
-## 业绩与边界
-
-- 关键数据与亏损：临床肿瘤 \$231.3M（11.7 万例、+58% YoY），Shield 8.3 万例（+246%）；本工作台核查提示，Q3 GAAP 净亏损仍高，商业放量须持续观察 MRD 报销进度。
+## 分部业绩与边界
+- 临床双引擎放量：伴随诊断与 MRD 业务营收 \$231.3M（同比 +25%），交付检测量达 117,000 例（同比 +58%），与 Shield 共同拉动单季增长。
+- 本工作台核查：当前摘要未披露生物制药数据业务明细、分部毛利率、单检成本（COGS）及 GAAP 净亏损，商业化盈利拐点仍须跟踪医保覆盖与 MRD 报销进度。
 
 ---
 

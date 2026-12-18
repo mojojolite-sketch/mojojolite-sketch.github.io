@@ -50,7 +50,7 @@
 
 关联文章：[《沈向洋 IDEA 矩阵与 MoonBit 实证拆解：AI 原生语言 Token 账本、ADE 接管与 SWE-AGI 基准》](../../blogs/%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md)
 
-> 追查结论摘要：观点：MoonBit 借 GC 免借用注解、效应错误 raise 与包级命名空间在 minisql 上将最终源码与输出 tokens 较 Rust 压低 12%，但训练先验不足迫使每次调用重读 11.7k Primer 所增输入税（+\$1.39）几乎抵消输出节约（-\$2.10），净成本优势取决于生态与语料补齐。
+> 追查结论摘要：观点：MoonBit 借 GC、raise 效应错误与包级命名空间在 minisql 上把源码与输出 tokens 较 Rust 压低 12%，但语料先验不足引发的 11.7k Primer 重读税（+\$1.39）几乎抵消输出节约（-\$2.10）。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

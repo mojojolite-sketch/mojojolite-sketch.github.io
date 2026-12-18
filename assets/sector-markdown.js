@@ -582,11 +582,12 @@ function renderInlineMd(str, opts = {}) {
     out += s[i++];
   }
   s = out;
-  s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt, rawSrc) => {
+  s = s.replace(/!\[((?:\\.|[^\]])*)\]\(([^)]+)\)/g, (_, alt, rawSrc) => {
     const src = rawSrc.trim().replace(/^\.\//, '');
+    const cleanAlt = String(alt || '').replace(/\\([\[\]])/g, '$1');
     const finalSrc = (opts.assetPrefix || opts.isBlog) && src.startsWith('assets/') ? ('blogs/' + src) : src;
-    const altHtml = formatPlainTextStyles(alt).replace(tokRegex, (__, tid) => tokStore[Number(tid)] ?? '');
-    return pushTok('<figure class="md-figure"><img src="' + escHtml(finalSrc) + '" alt="' + escHtml(alt) + '" referrerpolicy="no-referrer" loading="lazy">' +
+    const altHtml = formatPlainTextStyles(cleanAlt).replace(tokRegex, (__, tid) => tokStore[Number(tid)] ?? '');
+    return pushTok('<figure class="md-figure"><img src="' + escHtml(finalSrc) + '" alt="' + escHtml(cleanAlt) + '" referrerpolicy="no-referrer" loading="lazy">' +
       (altHtml ? '<figcaption>' + altHtml + '</figcaption>' : '') + '</figure>');
   });
   s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, rawHref) => {
@@ -715,9 +716,9 @@ function renderInlineMd(str, opts = {}) {
 function renderVisualDeckHtml(rawLines, opts = {}) {
   const slides = [];
   for (const ln of rawLines || []) {
-    const m = String(ln || '').trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    const m = String(ln || '').trim().match(/^!\[((?:\\.|[^\]])*)\]\(([^)]+)\)$/);
     if (!m) continue;
-    const alt = m[1] || '';
+    const alt = String(m[1] || '').replace(/\\([\[\]])/g, '$1');
     const src = m[2].trim().replace(/^\.\//, '');
     const finalSrc = (opts.assetPrefix || opts.isBlog) && src.startsWith('assets/') ? ('blogs/' + src) : src;
     slides.push({ alt, src: finalSrc });
@@ -1062,7 +1063,7 @@ function renderMdSnippet(md, opts = {}) {
       closeLists(-1);
       if (/^(?:-{3,}|\*{3,}|_{3,})$/.test(t)) {
         html += '<hr class="md-hr">';
-      } else if (/^!\[([^\]]*)\]\(([^)]+)\)$/.test(t)) {
+      } else if (/^!\[((?:\\.|[^\]])*)\]\(([^)]+)\)$/.test(t)) {
         html += inlineFmt(t);
       } else if (t.startsWith('###### ')) {
         html += '<h6>' + inlineFmtPlain(t.slice(7)) + '</h6>';

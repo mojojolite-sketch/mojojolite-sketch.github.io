@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 - 观点：PhysicsX 用代码 Agent 协同高推理大模型，仅凭 500 组仿真样本在隐藏本构方程的前提下逆向写出 Python 有限元求解器，以 10^-8 精度和 0.437 秒单次耗时拿下 PLAID Tensile2D 零误差第一；这既倒逼物理基准向高耦合三维难题升级，也暴露了商业闭源 CAE 物理库被观测蒸馏的长期风险。
 - 定义：伦敦物理 AI 公司 PhysicsX 在赛峰旗下 Safran Tech 牵头的 PLAID 基准上开展的多 Agent 自主方程反演实验，在未知本构方程条件下复现闭源商业求解器 Z-set 的计算结果。
-- 背景与归属：核自 PhysicsX 2026-11-08 官方博客（Douglas Boubert）、PLAID 原论文（arXiv:2505.02974）及融资披露（2026-06 C 轮 \$300M / \$2.4B 估值，投资方含 Temasek、Atomico、NVIDIA、Siemens）；既展示自研能力，也重锚行业护城河叙事。
+- 背景与归属：核自 PhysicsX 2026-11-08 博客、PLAID 论文（arXiv:2505.02974）及 C 轮 \$300M/\$2.4B 披露；兼具能力展示与护城河重锚立场。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1. PLAID files structure (CGNS backend).](assets/auto_pdf_fca947a7_fig1.webp)
@@ -55,6 +55,8 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 | 商业与资本生态 | 获 Temasek、NVIDIA、Siemens 重注（估值 \$2.4B） | 累计种子轮 \$18.5M，自助平台按 Credits 计费 | 强化 H100/GB200 在 CAE 训推侧算力消耗 | 工业软件龙头，靠 Simcenter X SaaS 变现 |
 
 补充机构背景与基准构型：PhysicsX 于 2019 年由前 F1 科学家 Jacomo Corbo 与理论物理学家 Robin Tuluie 在伦敦创立，累计获 Temasek、Atomico、NVIDIA NVentures、Siemens 与 Applied Materials 投资（Dealroom 报道 2026 年 6 月 C 轮融资 \$300M、估值 \$2.4B）。PLAID（arXiv:2505.02974）由 Safran Tech 牵头，Tensile2D 评估二维半圆缺口正方形在顶部负压 P 拉伸下的平面应变弹塑性响应（500 训练样本 + 200 测试样本），真值由巴黎高科矿业学院（Mines ParisTech）与 ONERA 开发的闭源有限元软件 Z-set 生成，仅开放网格、压力 P 与五个材料参数 p_1 至 p_5，刻意在 Table 3/4 隐去本构方程细节。Agent 通过测试 85 个子集假设识别出公开榜单仅对偶数编号测试样本计分，使 8 项相对均方根误差在 0.437 秒（95% 区间 [0.261, 0.689] 秒）内收敛至 10^-8 级。
+
+4. 工程落地与基准升级启示：对工业 CAE 买方而言，本次反演说明在网格规则、控制方程结构可辨识的二维静力学工况下，结合领域代码 Agent 与高推理模型即可快速生成毫秒级可微替代求解器，大幅压缩参数寻优与多目标迭代周期；对基准设计方而言，单纯隐藏商业求解器源码已不足以阻止观测蒸馏，下一代物理 AI 评测需向强非定常湍流、多相流耦合及大变形接触非线性等三维高维难题迁移，并在测试集引入分布外几何拓扑与未知边界条件以防逆向方程拟合透支基准区分度，确保物理 AI 评测真正检验跨工况泛化与多物理场耦合求解能力。
 
 ## 交叉核查与口径边界
 

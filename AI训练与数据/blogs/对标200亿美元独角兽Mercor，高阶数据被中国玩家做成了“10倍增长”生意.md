@@ -26,10 +26,9 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 [本地原件归档](../../../raw/8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77) · 固定材料版本 `digest-material-8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77@1` · [一手原站](https://muchenai.com/) · [触发线索（量子位）](https://mp.weixin.qq.com/s/l4sLnNRbubd6Amj3lto9_w)
 
 ## 观点
-- 观点：重庆沐晨科技（Muchen AI）代表国内高阶 AI 数据服务商从静态众包转向「Harbor/Docker 受控执行环境 + 过程 Verifier + 金字塔专家交付」的工程跃迁，已跑通 94 组公开数据集与千人团队；但媒体所称「11 月开票额较 1 月 10 倍增长」缺绝对金额与审计，内部平台亦未开放独立复现。
-- 定义：沐晨科技（Long-Horizon AI Data Operations）通过 Muchen Data 任务定义、Muchen Expert Studio（MES）/ Workbench 沙盒执行核验与 Muchen Journey / Work 专家认证体系，将科研计算、跨模块代码修复与企业长链路任务封装为可评分数据集与 RL 环境。
-- 背景与归属：综合沐晨官网（muchenai.com，2024-02-27 成立，注册资本 300 万元，截至 2026-08 员工超 1,000 人）、公开门户 Muchen Data（data.muchenai.com）、企业资产采买门户（cooperation.muchenai.com）及量子位（QbitAI）2026-12-03 报道。
-- 利益披露：内部平台机制与 10 倍增长口径系媒体授权报道，未经独立审计或开源代码核验。
+- 观点：重庆沐晨科技（Muchen AI）代表国内高阶 AI 数据服务商从静态众包转向「Harbor/Docker 受控执行环境 + 过程 Verifier + 金字塔专家交付」的工程跃迁，已跑通 94 组公开数据集与千人团队；但媒体所称「11 月开票额较 1 月 10 倍增长」缺绝对金额与审计，内部平台亦未开放复现。
+- 定义：沐晨科技（Long-Horizon AI Data Operations）依托 Muchen Data、MES/Workbench 沙盒与 Journey/Work 认证体系，将科研计算、跨模块代码与企业长链路封装为可评分数据集与 RL 环境。
+- 背景与归属：综合沐晨官网（2024-02-27 成立，注册资本 300 万元，2026-08 员工超 1,000 人）、公开与采买门户及量子位 2026-12-03 报道。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_8e3c6465_fig1.webp)
@@ -40,23 +39,33 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 ![触发稿配图](assets/auto_web_8e3c6465_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 三层数据工程架构与实测样题
-- 题目定义与防污染：Muchen Data 实测上线 94 组数据集（7 大专题）；
-- 代表样题 `thermal-ecm-transfer`（参照 Terminal-Bench-Science、采用 Harbor 格式与 Docker Python 3.11 / NumPy / SciPy 环境）含 6 组 10°C–46°C 电池循环 `battery_cycles.mat`、隐去约 80% 电压点（硬编码加权 RMS 阈值 0.0036V），专家单题耗时约 10 小时，
-- 试跑显示 GPT-6 Sol 3/3 通过、DeepSeek-v4-pro 0/3 通过；训练与评测从立项双轨隔离。
-- 过程核验与真实工作流：MES 挂载 MATLAB 等软件录制 Agent 全程轨迹，按任务配置四类 Verifier（比对、确定性脚本、模型评判与「脚本 + LLM as Judge」混合 Rubric）并加非出题专家 Peer Review；Muchen Workbench 提供多源异构账单日志及需过行为/项目/类型/Lint 四项检查的代码仓库，封装为五要素证据包（含 Golden Solution）。
-- 金字塔交付、双账本与存量采买：采取「塔尖专家定题 → 任务工程师拆 Rubric → 基座团队制作」三层协作与 FDE 实施模式；Muchen Journey 实行不可通兑的游戏账本与真人签字证据账本，Muchen Work 沉淀 Skill/插件复用；
-- cooperation 门户同时公开向企业采买 11 类真实工作资产（如财务审计 ¥2,000–500,000/有效 GB、研发项目 ¥500–100,000/项目）。
+## 旧范式痛点与工程基线对照
+传统数据标注停留在「静态问答对 + 人工主观打分」，面对跨软件、多步骤的长程智能体（Long-Horizon Agent）暴露三道硬伤：缺真实软件沙盒无法验证中间步骤、训测混用易引发污染、单人兼任出题与审核导致科研与财务口径漂移。沐晨科技借助 Docker 容器与 Harbor 框架将交付升级为环境可复现、过程可录屏、结果可脚本化核验的闭环，直接对标 Mercor 与 Handshake AI。
 
-## 横向对比
+## 三层数据工程架构与实测样题
+- 任务定义与防污染层（Muchen Data，data.muchenai.com）：上线 94 组数据集（7 大专题），训练与评测从立项即双轨隔离。
+- 沙盒执行与过程核验层（MES 与 Workbench）：MES 挂载 MATLAB 等软件录制 Agent 全程轨迹，配置四类 Verifier（比对、确定性脚本、模型评判、「脚本 + LLM as Judge」混合 Rubric）并加非出题专家 Peer Review；Workbench 提供多源异构账单日志及需过行为、项目、类型、Lint 四项检查的代码仓库，封装为含 Golden Solution（标准参考解）的五要素证据包。
+- 金字塔交付、双账本与存量采买：采取「塔尖专家定题 → 任务工程师拆 Rubric → 基座团队制作」三层协作与 FDE 实施；Muchen Journey 实行不可通兑的游戏账本与真人签字证据账本，Muchen Work 沉淀 Skill/插件复用；cooperation.muchenai.com 公开向企业采买 11 类工作资产（如财务审计 ¥2,000–500,000/有效 GB、研发项目 ¥500–100,000/项目）。
+- 五组公开实测样题明细：
+  1. `thermal-ecm-transfer`（Terminal-Bench-Science 风格，Harbor + Docker Python 3.11 / NumPy / SciPy）：含 6 组 10°C–46°C 电池循环 `battery_cycles.mat`，隐去约 80% 电压点（硬编码加权 RMS 阈值 0.0036V）。隔离评分器跑 1 个公开 + 4 个隐藏实例，全过奖励为 1 否则为 0；专家单题约 10 小时，参考解重复 10 次通过、Harbor oracle 复核通过；试跑 GPT-6 Sol 3/3 通过、DeepSeek-v4-pro 0/3 通过，Claude 尚无可评分完整试跑。
+  2. `CritPt` 物理科研推理：基于氧化铁/铝超快光谱公开实验数据，含 11 组任务与 17 项产物要求，来自实际 K3 调用并保留工具交互与独立 MATLAB 核验（原始轨迹含一处 5 汉字 MATLAB 诊断待英文审核）。
+  3. `JobBench` 长程工作环境：面向云成本管理与财务核算，含 18 份输入（AWS/Azure/GCP 当月 793 条明细、13 份 CSV 与 5 份政策文档）、5 份参考交付物（2 Excel、1 Word、1 SQL、1 待确认清单）及 24 项加权评分标准与 Harbor/Docker 环境。
+  4. `SciCode` 科学计算多步代码：原子电子结构 4 步依赖任务、24 个 HDF5 数值测试案例（单案例独立进程 90 秒时限），含 Claude 3 次与 DeepSeek 4 次实测记录。
+  5. `ALE` Computer Use Agent 环境：在 LibreOffice Calc 处理 60 订单、333 条发货修订、337 条贷项修订与 182 份结算优惠，采用 30% 资格估值 + 30% 资金控制 + 10% 可行方案 + 30% 全局最优分层评分并由原生 Calc 重算核验。
+
+## 国内外同行横向对比
 | 维度 | 沐晨科技（Muchen AI） | Mercor | Handshake AI |
 | --- | --- | --- | --- |
 | 团队与规模 | 重庆，员工超 1,000 人；未披露 VC 融资，报道称 11 月开票较 1 月约 10x | 旧金山，>700 员工 + 500 万专家池；2026-11 D 轮 \$750M / \$20B 估值（收购 Deeptune/Sepal AI） | 旧金山，约 800 全职专家；约一年达 \$1B 年化总流水 |
-| 执行环境 | Muchen Data 94 组 + Harbor/Docker；内部 MES/Workbench | 开源 Archipelago（Docker+MCP）及 Harbor（OWE-Bench） | Docker 仿真 Excel/PPT/彭博终端 + 自动评分器 Gandalf |
+| 执行环境 | Muchen Data 94 组 + Harbor/Docker；内部 MES/Workbench | 开源 Archipelago（Docker + MCP）及 Harbor（OWE-Bench） | Docker 仿真 Excel/PPT/彭博终端 + 自动评分器 Gandalf |
 | 公开透明度 | 公开 94 组卡片与少数样题，缺系统论文与开源仓库 | 公开 APEX-Agents、ACE、OWE-Bench 三篇 arXiv 论文 | 公开 VIALS、CAREBench 与 ATLAS-Finance 榜单 |
 
+## 工程边界与可复现条件
+- 商业与平台黑盒边界：10 倍开票增长缺绝对金额、客户分布与独立审计；MES、Workbench、Journey 与 Work 均未开源或发布公开技术文档，外部无法独立复现其质检通过率与防作弊机制。
+- 样题合成与采买合规边界：`thermal-ecm-transfer` 工作与隐藏电压含模型生成成分，Claude 尚缺可评分试跑；企业资产采买涉及财务审计与研发敏感资料，脱敏与授权合规构成扩张硬约束。
+
 ## 交叉核查与口径边界
-- 本工作台核查：`thermal-ecm-transfer` 工作与隐藏电压含模型生成成分，Claude 尚无可评分试跑；10 倍增长缺绝对金额与客户分布，MES/Workbench/Journey/Work 未见公开文档，且 cooperation 页面留有价格参照与备案占位痕迹。
+- 本工作台核查：内部平台机制与 10 倍增长口径系媒体授权报道，未经独立审计或开源核验；`thermal-ecm-transfer` 含模型生成成分且 Claude 缺可评分试跑，`CritPt` 轨迹残留 5 汉字 MATLAB 诊断待英文审核；MES/Workbench/Journey/Work 未见公开文档，cooperation 页面留有价格参照与备案占位痕迹。
 - 本工作台推断：沐晨已同步海外 Harbor 与过程 Verifier 范式，但在开源基准影响力与可审计透明度上仍处早期阶段。
 
 ---

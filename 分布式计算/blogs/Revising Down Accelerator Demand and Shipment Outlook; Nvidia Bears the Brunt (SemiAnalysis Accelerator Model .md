@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 三重下修动因、HBM 通缩传导与「量稳于价」
 
-下修源于三因：Q3 前沿实验室净新增 ARR 放缓、债股收紧压缩缺云厂承购项目、以及美国中期选举「Blue Wave」致 5.8 GW 数据中心电力推迟（前两项为主导）。名义支出大砍很大程度来自 HBM 降价传导与 Nvidia 毛利率下压，而非物理出货坍塌：2026–2030E 逻辑硅片出货面积仅下修 17%（2030E 仍达 139k m²，五年增近 5.8 倍，Nvidia 占削减量 66%）；2030E HBM 位需求仅降 12% 至 9.6 EB。功耗端 2030E 削减 -42,065 MW 中，出货减少仅占 39.4%，主动下调单芯系统功耗上限（Feynman Next 12.2→6.0 kW、MI700 16.0→6.7 kW）占 60.6%。
+下修源于三因：Q3 前沿实验室净新增 ARR 放缓、债股收紧压缩缺云厂承购项目、以及美国中期选举「Blue Wave」致 5.8 GW 数据中心电力推迟（前两项为主导）。名义支出大砍很大程度来自 HBM 降价传导与 Nvidia 毛利率下压，，而不是物理出货坍塌：2026–2030E 逻辑硅片出货面积仅下修 17%（2030E 仍达 139k m²，五年增近 5.8 倍，Nvidia 占削减量 66%）；2030E HBM 位需求仅降 12% 至 9.6 EB。功耗端 2030E 削减 -42,065 MW 中，出货减少仅占 39.4%，主动下调单芯系统功耗上限（Feynman Next 12.2→6.0 kW、MI700 16.0→6.7 kW）占 60.6%。
 
 ![图 1：2022–2030E 全球 AI 加速卡资本开支修订对比（新版 vs 前版，十亿美元）](assets/semianalysis-accelerator-model-20261113/p04_fig01.png)
 ![图 2：SK hynix HBM 各世代 2027–2030 年单 Gb 价格变动（美元/Gb 与降幅百分比）](assets/semianalysis-accelerator-model-20261113/p04_fig02.png)
@@ -69,7 +69,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 交叉核查与口径边界
 
-本工作台核查确认 GW/MW 跨表精确自洽，且与站内 Anthropic S-1/A（\$8,954 亿算力承诺中 \$2,138 亿附融资/并网先决条件、直租重签 Broadcom/GCP/AWS）及 AI CDS 信贷收紧实况高度咬合；但模型单边压低 Nvidia（Feynman Ultra ASP 腰斩 44.2%）并隐含 Broadcom OAI Gen 3 零良率延误的完美执行假设。本工作台推断，其 2029–2030 年 ASIC 替代斜率应作高斜率情景测试而非既定终局。
+本工作台核查确认 GW/MW 跨表精确自洽，且与站内 Anthropic S-1/A（\$8,954 亿算力承诺中 \$2,138 亿附融资/并网先决条件、直租重签 Broadcom/GCP/AWS）及 AI CDS 信贷收紧实况高度咬合；但模型单边压低 Nvidia（Feynman Ultra ASP 腰斩 44.2%）并隐含 Broadcom OAI Gen 3 零良率延误的完美执行假设。本工作台推断，其 2029–2030 年 ASIC 替代斜率应作高斜率情景测试，而不是既定终局。
 
 ---
 

@@ -31,9 +31,9 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 > 用户关注点（TG）：关于你的太空数据中心（StarMind AI1）：热力学与发射质量的终极铁墙 我找到了一些新计算证据
 
 ## 观点
-- 观点：独立工程复算表明，SpaceX 通过轻量化铝氨两相回路（Ammonia Phase-Change Loops）与无框太阳翼（Array），有望把星载算力比功率推高至 75 kW/t 并在 1–5 GW/年规模跑通工程闭环，但受制于 HBM4 结温上限、低轨地球红外反照与 5 年离轨换新周期（5-Year Backload / Deorbit Math），年部署 100 GW 的远期设想仍面临三道难以逾越的物理墙。
+- 观点：复算表明，SpaceX 借轻量化铝氨两相回路（Ammonia Phase-Change Loops）与无框太阳翼（Array）可将比功率推至 75 kW/t 并跑通 1–5 GW/年闭环，但受 HBM4 结温、低轨反照与 5 年离轨周期（5-Year Backload / Deorbit Math）制约，年部署 100 GW 面临三道物理墙。
 - 定义：比功率（kW/t）指每吨入轨质量可承载的持续算力电功率，是衡量太空数据中心发射成本与星舰运力瓶颈的基准指标。
-- 背景与归属：本文复盘技术博主 `@Greg01000111` 结合 SpaceX CEO 马斯克 2026 年回复 Mach33 与 Sequoia Capital（Aaron Burnett，1 月 20 日）、Dwarkesh（2 月 5 日）与红杉（Shaun Maguire，11 月 3 日）公开表述所做的 StarMind AI1 航天热控（Aerospace Thermal）与质量模型，归属分布式计算赛道。
+- 背景与归属：复盘 `@Greg01000111` 结合马斯克回复 Mach33、Sequoia Capital、Dwarkesh 公开表述构建的 StarMind AI1 航天热控（Aerospace Thermal）质量模型。
 
 ## 三档工程基线对比
 - 保守重甲基线：对照 FCC 4 吨单星干重（Dry Mass）上限与 Concept Spec与传统辐射器工艺，比功率仅 43.8–45.5 kW/t（折合 22 t/MW），单位散热功率 1,090 W/m²，每吉瓦需 150–220 次星舰发射。
@@ -46,7 +46,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 - 百吉瓦发射与换新黑洞：即便实现 100 kW/t 极限，年增 100 GW 仍需每日 18–27 次星舰发射；叠加 5 年低轨离轨寿命，第 6 年起全部新增运力将被存量补网吞噬。
 
 ## 交叉核查与口径边界
-- 测算口径说明：本工作台核查确认，三档比功率与发射次数的推算经 Cross-Verification 严格基于黑体辐射定律与公开 FCC 参数，未计入在轨故障冗余与地面星链测控开销。
+- 测算口径说明：本工作台核查确认，三档比功率与发射次数的推算经 Cross-Verification 严格基于黑体辐射定律与公开 FCC 参数，结合 SpaceX CEO Elon Musk 回复 Aaron Burnett 等公开表述与 FCC 参数核算星载 GPU 功耗散热，未计入在轨故障冗余与地面星链测控开销。
 - 产业落地判断：本工作台推断，太空算力在 1–5 GW 级别具备特定场景经济性，但短期内无法作为替代地面 100 GW 级电力扩张的主力方案。
 
 ---

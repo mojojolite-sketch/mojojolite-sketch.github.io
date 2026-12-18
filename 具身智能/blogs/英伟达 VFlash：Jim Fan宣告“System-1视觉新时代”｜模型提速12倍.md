@@ -31,8 +31,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 > 用户关注点（TG）：这个蛮有趣的，实现约 12 倍的视觉规划解码加速，我感觉是不是比VFA和VLM快了，怎么做到进步这么快的
 
 ## 观点
-- 观点：英伟达 LPR 与 GEAR 实验室推出 VFlash（闪速原语解码 FPD），在冻结 4B 视觉语言模型主干的前提下外挂 537M 双向扩散草稿器，针对机器人 3D 轨迹、检测框、点运动与智驾路径等几何原语跳过逐 Token 校验、改为单次前向并行生成加确定性几何校验，在 Jetson Thor 上实现 5.1 倍端到端提速（解码提速 12–41.6 倍）的同时，将 3D 机器人轨迹误差压降 18%–61%。
-- 定义：Flash Primitive Decoding（FPD）指在常规文本段沿用 16-token DFlash 投机解码（均速 5.5 tok/轮），一旦触发 Tool Call 即切换至双向扩散单步并行输出整块几何原语，并仅用一次主干 Prefill 回填上下文的混合解码机制。
+- 观点：英伟达 LPR 与 GEAR 推出 VFlash（FPD），在冻结 4B VLM 主干上外挂 537M 双向扩散草稿器，对机器人 3D 轨迹、检测框与智驾路径跳过逐 Token 校验改为单步并行生成加几何校验，在 Jetson Thor 实现 5.1 倍端到端提速并降 3D 轨迹误差 18%–61%。
+- 定义：Flash Primitive Decoding（FPD）在文本段用 DFlash 投机解码，触发 Tool Call 后切双向扩散单步输出整块几何原语并单次 Prefill 回填。
 - 背景与归属：本文基于英伟达 LPR 与 GEAR Lab（Jim Fan、Zhiding Yu、Yu-Cheng Chou 等）发布的 VFlash 技术论文及 TensorRT-Edge-LLM 实测基准梳理，归属具身智能与边缘端推理优化赛道。
 
 <!-- primary-visual-gallery:begin -->

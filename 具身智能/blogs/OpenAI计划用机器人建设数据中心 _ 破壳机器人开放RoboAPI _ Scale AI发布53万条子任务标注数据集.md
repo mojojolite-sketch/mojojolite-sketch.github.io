@@ -65,6 +65,12 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - 灵巧手与专用验证器补齐短板：AcrossDEX 1.0 探索人手视频经仿真重定向至 Inspire/Allegro 灵巧手，Nua Artificer 用 4B 专用模型接管过程进度判定，两者分别瞄准“末端执行器跨本体迁移”与“降低闭环自检幻觉”两大产业刚需。
 - 商业化披露分层：对比 Scale AI/Hugging Face 与高校联合体完整开源数据与论文指标，部分商业初创团队（如 Bleu Robotics、破壳机器人）仍以自建榜单或单方宣称为主，投资与工程选型须严格区分可复现基准与早期路演叙事。
 
+## PRIME W0 架构设计与四阶段训练管线拆解（一手论文补充）
+
+- 问题定义与作者团队：PRIME W0（Physical pRIors from World Models for Embodied Manipulation，arXiv:2610.39528v1，2026-10-29 发布）由 Lumos SZ Lab、Lumos Robotics 联合清华大学（THU）、香港中文大学（CUHK）与南洋理工大学（NTU）团队提出（作者包括 Huabin Peng、Fagang Jin、Yancong Wei、Tengfei Ma、Chuhang Liu、Chao Yu 与 Liqing Chen）。论文指出当前前馈式 VLA 普遍受限于“动力学—语义断层”（dynamics–semantics gap）：其一是时间近视（temporal myopia），单靠当前帧难以处理遮挡、接触歧义与多阶段长程操作，而对每帧历史重复运行完整 VLM 又计算代价过高；其二是语义压缩（semantic compression），单层压缩特征会丢失 VLM 中间层累积的层级语义与空间几何信息，削弱流匹配去噪早期的高层语义引导与后期的精细运动控制。
+- 三项协同架构机制：针对上述瓶颈，PRIME W0 提出分层条件流匹配框架：（1）逐层 KV 注入（per-layer KV injection），将预训练 VLM 各中间层的键值对直接注入 Adaptive MoE 动作专家，保留从全局任务意图到局部空间锚点的多尺度表征；（2）动力学感知条件化，结合异步世界模型子目标图像预测（async world-model subgoal-image prediction）与 DINOv2 历史帧语义桥接（historical-frame semantic bridge），以低算力开销同时引入向前视觉锚点与长程历史运动趋势；（3）动作动力学流形流匹配（Action Dynamic Manifold，ADM），采用具备协方差结构的噪声建模机器人关节间的运动学耦合约束，使生成轨迹贴合低维物理可行流形。
+- 四阶段联合训练流程：PRIME W0 将训练拆分为四步递进流水线——第一阶段开展通用多模态 VLM 预训练（涵盖图文描述与 VQA）；第二阶段引入几何感知动作分词（DAT action tokens），在遥操作、UMI 与仿真混合语料上进行视觉运动下词预测（NTP）预训练；第三阶段冻结 VLM，装配 DiT 流匹配解码器、世界模型注入与 Adaptive MoE 专家进行连续动作与状态去噪预训练；第四阶段联合解冻 VLM 与动作专家实施端到端 SFT，以复合目标统一优化流匹配、MoE 负载均衡及 VLM/WM 辅助监督，并可选引入动作前缀 token 缩短推理去噪步数。
+
 ## 交叉核查与口径边界
 
 - 信源完备度缺口：本工作台核查确认，本期原始汇总清单中原计划收录的 Sam Altman Cheeky Pint 访谈因 403 访问受限、Logan Olson 的 X 帖文因平台拦截均未能抓取正文，未纳入本次结论。

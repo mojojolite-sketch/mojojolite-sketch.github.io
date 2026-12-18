@@ -113,7 +113,7 @@
 
 关联文章：[《StarMind AI1 轨道热控与质量比复算：1–5 GW 可行但百吉瓦遭遇三道物理墙》](../../blogs/%40Greg01000111%20%28Greg%29%EF%BC%9AHe%20has.%20Multiple%20times%20on%20X%2C%20podcasts%20and%20interviews%E2%80%A6.md)
 
-> 追查结论摘要：观点：独立工程复算表明，SpaceX 通过轻量化铝氨两相回路（Ammonia Phase-Change Loops）与无框太阳翼（Array），有望把星载算力比功率推高至 75 kW/t 并在 1–5 GW/年规模跑通工程闭环，但受制于 HBM4 结温上限、低轨地球红外反照与 5 年离轨换新周期（5-Year Backload / Deorbit Math），年部署 100 GW 的远期设想仍面临三道难以逾越的物理墙。
+> 追查结论摘要：观点：复算表明，SpaceX 借轻量化铝氨两相回路（Ammonia Phase-Change Loops）与无框太阳翼（Array）可将比功率推至 75 kW/t 并跑通 1–5 GW/年闭环，但受 HBM4 结温、低轨反照与 5 年离轨周期（5-Year Backload / Deorbit Math）制约，年部署 100 GW 面临三道物理墙。
 
 ### 💬 追问与核查：《ING 5 亿美元数据中心贷款抛售与 Project Jupiter 不可抗…》
 

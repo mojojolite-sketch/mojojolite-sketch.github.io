@@ -32,6 +32,27 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 - 定义：该方法把连续标量时序差分目标投影到均匀分箱的高斯直方图分类分布上，以概率期望恢复动作价值并消除标量回归梯度退化。
 - 背景与归属：场景与利益：Google DeepMind 与 Mila 联合发布（Jesse Farebrother、Rishabh Agarwal、Sergey Levine、Yevgen Chebotar 等），聚焦大模型 RL 基础设施改进，无商业产品利益绑定。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.2 · Figure 1 | Performance gains from HL-Gauss cross-entropy loss (§3.1) over MSE regress…](assets/auto_pdf_6541a8fc_fig1.webp)
+![原论文 p.3 · Figure 2 | Regression as Classification. Data points 𝒙𝑖are transformed by a neural ne…](assets/auto_pdf_6541a8fc_fig2.webp)
+![原论文 p.5 · Figure 3 | Visualizing target-value categorical distribution in cross-entropy based T…](assets/auto_pdf_6541a8fc_fig3.webp)
+![原论文 p.7 · Figure 4 | Regression vs cross-entropy losses for (Left) Online RL and (Right) Offlin…](assets/auto_pdf_6541a8fc_fig4.webp)
+![原论文 p.8 · Figure 5 | MoE scaling curves for HL-Gauss and MSE on Online RL. HL-Gauss, with a sin…](assets/auto_pdf_6541a8fc_fig5.webp)
+![原论文 p.8 · Figure 6 | Scaling curves on Multi-task Online RL. Results for actor-critic IMPALA wi…](assets/auto_pdf_6541a8fc_fig6.webp)
+![原论文 p.9 · Figure 7 | Scaling curves on Multi-game Atari (Offline RL). IQM human normalized scor…](assets/auto_pdf_6541a8fc_fig7.webp)
+![原论文 p.10 · Figure 8 | Regression vs cross-entropy loss for Wordle (Offline RL). Comparing HL-Ga…](assets/auto_pdf_6541a8fc_fig8.webp)
+![原论文 p.11 · Figure 9 | Grandmaster-level Chess without Search. (Left) Dataset generation for Q-v…](assets/auto_pdf_6541a8fc_fig9.webp)
+![原论文 p.11 · Figure 10 | Generalist robotic manipulation with offline data: (Left) Robot platform…](assets/auto_pdf_6541a8fc_fig10.webp)
+![原论文 p.12 · Figure 11 | Evaluating the learning stability of softmax parameterization (§5.1.1) i…](assets/auto_pdf_6541a8fc_fig11.webp)
+![原论文 p.12 · Figure 12 | Evaluations of the learning stability of MSE+Softmax (§5.1.1) in Offline…](assets/auto_pdf_6541a8fc_fig12.webp)
+![原论文 p.12 · Figure 13 | Sweeping the ratio 𝜎/𝜍for different number of bins in Online RL on Atari…](assets/auto_pdf_6541a8fc_fig13.webp)
+![原论文 p.13 · Figure 14 | HL-Gauss vs. MSE when trained using noisy rewards in an offline RL setti…](assets/auto_pdf_6541a8fc_fig14.webp)
+![原论文 p.13 · Figure 15 | Cross-entropy vs regression losses when varying environment stochasticit…](assets/auto_pdf_6541a8fc_fig15.webp)
+![原论文 p.14 · Figure 16 | Evaluating representations using linear probing (§5.2.2) on Atari. This…](assets/auto_pdf_6541a8fc_fig16.webp)
+![原论文 p.15 · Figure 17 | Synthetic magnitude prediction experiment to simulate non-stationarity o…](assets/auto_pdf_6541a8fc_fig17.webp)
+![原论文 p.15 · Figure 18 | Offline QL vs SARSA to ablate policy non- stationarity on Atari (§5.2.3)…](assets/auto_pdf_6541a8fc_fig18.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 损失函数重构：从标量回归到分类交叉熵
 传统深度强化学习（RL，如 DQN 与 actor-critic）通常最小化预测价值函数（Value Functions）与自举目标间的均方误差回归（Regressing / MSE），在网络规模扩大时易出现表征退化与优化瓶颈。针对可扩展深度强化学习（Scalable Deep RL），研究团队提出用分类（Classification）交叉熵损失替代 MSE，将动作价值 Q(s,a) 建模为 m 个均匀分箱上的分类分布期望（经 Softmax 输出 logits 概率），比较了三类目标分布构建方案：
 - Two-Hot 编码：仅在紧邻标量目标的上下两个分箱位置分配非零线性插值概率，虽无损还原期望但忽略了连续数值的邻域序数结构。

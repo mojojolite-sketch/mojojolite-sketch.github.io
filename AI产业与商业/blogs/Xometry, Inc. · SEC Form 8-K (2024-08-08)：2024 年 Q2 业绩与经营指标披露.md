@@ -27,13 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/e828c7b63032ef03968cb273a8f9ce214cef40a81b3e9b2a44a541f5d1909791) · 固定材料版本 `digest-material-e828c7b63032ef03968cb273a8f9ce214cef40a81b3e9b2a44a541f5d1909791@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017024093328/xmtr-20240808.htm)
 
 ## 观点
-- 观点：AI驱动==Q2毛利率39.9%、EBITDA减亏70%==。
-- 定义：SEC Form 8-K，营收\$132.6M、净亏\$13.7M。
-- 背景与归属：Xometry, Inc.(SEC EDGAR Archives)自述。
+- 观点：AI 制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2024 Q2 营收 \$132.6M，毛利率 39.9%（平台 33.5%、服务 88.9%），Adj. EBITDA 减亏 70% 至 -\$2.63M。
+- 定义：平台 \$117.3M（+25%）、买家 61,530，降本收窄亏损。
+- 背景与归属：2024-08-08 SEC EDGAR Archives / Investor Relations。
 
-## 业绩
-- Xometry(CIK 0001657573)：AI报价+降本→==EBITDA -\$2.63M==；平台\$117.3M(+25%)、毛利33.5%、服务88.9%、买家61,530，Q3指引\$136–138M。
-- 本工作台核查：Investor Relations、Official Releases，无 INTUIT INC/Siemens/METR。
+## 交叉核查与口径边界
+- 本工作台核查：GAAP 净亏 \$13.7M，Q3 指引 \$136–138M，转盈待后续验证。
 
 ---
 

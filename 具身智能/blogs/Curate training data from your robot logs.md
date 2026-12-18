@@ -27,16 +27,10 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 [本地原件归档](../../../raw/9ccc988d828857737b86a2de39c49d16d43b276c4c35eadd368f1c4a369c8503) · 固定材料版本 `digest-material-9ccc988d828857737b86a2de39c49d16d43b276c4c35eadd368f1c4a369c8503@1` · [一手原站](https://www.youtube.com/watch?v=BGw0Kud1kNs)
 
 ## 观点
-- 观点：在转为 MCAP 的 100 条公开 DROID 数据集录音实测中，两段链式 Automation 并行处理总耗时 17 分钟，对齐全部 204 个参考事件（其中 202 个时间误差在 0.1 s 以内，`grasp_attempt` 123/123、`grasp_miss` 38/38、`contact_spike` 27/27）；
-- 续前：视觉复核进一步识别出仅靠夹爪闭合信号标记的 38 次 `grasp_miss` 中有 17 次实为抓住了纸巾或布料等薄物体（属薄物误判），且团队在 Trossen 双臂水果抓取实验中通过版本时间轴定位了训练与测试桌高不一致的问题。
-- 续前：部署与成本边界在于：Automations 仅支持 Foxglove Cloud 与 Cloud BYOS 部署（不支持纯本地离线 On-premises Primary Site），需开启组织 Agent Sidebar 并占用开发者席位；Datasets 免费创建数据集与版本，但新建 Episode 按月计入用量额度，官网与直播均未公布超额阶梯单价。
-- 定义：Foxglove 新推出的 Datasets 与 Automations 是面向具身智能训练准备的两大平台功能：Datasets 以时间区间与属性标签指针原位索引 MCAP 录制文件（无需导出 Parquet 或 TFRecord 副本），通过不可变版本快照锁定模型权重血缘，并借助 Python SDK 直连 PyTorch 与 Ray 完成防泄漏切分与同步采样；
-- 续前：Automations 则把碰撞尖峰和夹爪阈值等确定性数学检测固化至 User Scripts 派生 topic，再触发多视角视觉模型对抓取失败（`grasp_miss`）截图消歧并经 Linear MCP 自动生成工单。
-- 背景与归属：口径与利益方面，本导读基于 [Foxglove](https://foxglove.dev/) 2026-11-19 官方直播 [《Curate training data from your robot logs》](https://www.youtube.com/watch?v=BGw0Kud1kNs)（Lev Lazinskiy、Raphael Levy 演示洗衣机机器人策展流程。
-- 续前：核心工程师 Mike 讲解架构），并穿透核验直播简介关联的三篇 2026-11-17 官方工程首发长文：[《Introducing Foxglove Datasets》](https://foxglove.dev/blog/introducing-foxglove-datasets)（Mike Guida & Alex Issa）。
-- 续前：[《Training a Bimanual Policy on Foxglove Datasets》](https://foxglove.dev/blog/training-a-bimanual-policy-on-foxglove-datasets)（Mostafa Elshenawy）与。
-- 续前：[《Automating analysis on robotic data with Foxglove Automations》](https://foxglove.dev/blog/automating-analysis-escalation-and-deep-dives-on-robotic-data-with-foxglove-automations)（Dante Hebert）。
-- 续前：商业动机上，Foxglove 正从「事后调试回放工具」向「具身智能 ML 训练数据基础设施」扩张，旨在将此前流向 DVC、自研切片脚本与导出流水线的策展准备预算留在平台内部。
+
+- 观点：具身数据基建竞争正转向「低成本从混杂真机日志中筛出高纯度失败样本并锁定模型—数据版本血缘」；Foxglove 借原位 MCAP 指针切片（Datasets）与确定性脚本+视觉 Agent 复核（Automations）打通采集到训练闭环，在 100 条 DROID 实测中 17 分钟对齐 204 事件并纠出 17/38 薄物误报，但仅限云端部署且超额单价未明。
+- 定义：Foxglove 面向具身智能训练准备推出的两大平台组件——原位零拷贝版本化数据集 Datasets 与脚本/视觉混合质检管线 Automations。
+- 背景与归属：综合 Foxglove 2026-11-19 官方直播（Lev Lazinskiy、Raphael Levy、Mike）与三篇 11-17 工程博文核验；属平台方商业发布。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Diagram of two overlapping episodes, Episode A (seconds 10â20) and Episode B (seconds…](assets/auto_web_9ccc988d_fig1.webp)
@@ -55,33 +49,27 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 ![原站图表 · The Sort Fruit dataset page in Foxglove at version 4, with 1,187 episodes, charts of epi…](assets/auto_web_9ccc988d_fig14.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、业务切口与关键机制
+## 原位 MCAP 指针化数据集与脚本+视觉混合质检
 
-  1. 指针化切片而非文件拷贝：团队无需把原始 MCAP 导出转换成 Parquet/TFRecord 副本，每个 Episode 本质上是绑定至原位录制文件的「时间区间 + 属性标签指针」，同一段 2 小时录音可重叠切出多个 Episode 而底层传感器文件只存一份。策展前可借助直方图与视觉嵌入分布图（Embedding map）排查死相机、任务失衡与高度重复样本。
-  2. 草稿与不可变版本锁定：编辑均在共享 Draft 中协作裁剪（Trim），训练前通过 Commit 冻结为不可变 Dataset 版本，且持续指向当时的 Episode 版本快照。即使后续有人修改了同一 Episode 的标签或起止时间，模型权重（如 `policy.pt` 中保存的 `dataset_id` 与 `dataset_version`）仍可无歧义回溯到训练当刻的精确数据分布并支持版本 diff 与回滚。
-  3. Python SDK 直连 PyTorch / Ray：通过 `read_dataset` 返回 `PyTorch IterableDataset` 或 `Ray Dataset`，直接在对象存储拉取指定 topic 并按 `DatasetSplit`（示例 `train=0.8` / `validation=0.2`）按录音维度防泄漏切分。在 Trossen Mobile AI 双主从臂 + 3 相机水果抓取实验中，代码以底座相机为参考时钟，若任一关节/图像 topic 滞后超过 100 ms（`MAX_STALENESS_NS=100_000_000`）则丢弃该帧避免异步错配，单样本 3 路 JPEG 解码为 128×96 张量约占 110 KB，并配合 `ShuffleBuffer(1000)` 打破时序强相关性。首版策略测试失败后，团队通过时间轴排查发现训练桌高与测试桌高不一致，剔除坏样本并补采至 v4 完成重训。
-- 确定性脚本与 Agent 视觉复核串联（Automations）：
-  1. 数学计算下沉 User Scripts：Foxglove 在工程实践中发现让 LLM Agent 自行计算滑动中位数会漏检刚过阈值的碰撞尖峰（contact spike），因此将 `gripper_check`、`motion_check` 与 `torque_check` 逻辑固化为布局内的 User Script 派生 topic，Automation 1 只负责在录音导入后读取完整绝对时间戳范围并将脚本标志转为 6 类强类型 Event（`grasp_attempt`、`grasp_miss`、`object_drop`、`contact_spike`、`hesitation`、`task_phase`）。
-  2. 多视角视觉消歧与 MCP 工单闭环：由 `grasp_miss` 事件触发 Automation 2，调取抓取前 1.5 s、抓取瞬间、抓取后 1.3 s 及重试中段的 3 路相机与夹爪曲线截图，判断究竟是位置偏移、滑脱还是假阳性，再通过 Linear MCP 自动生成含截图证据与时间轴直链的工单。
+Foxglove 正从「事后回放调试工具」向「具身 ML 训练数据基础设施」扩张，目标将原本流向 DVC、自研切片脚本与 Parquet/TFRecord 导出流水线的预算留在平台内部，核心架构拆为两端：
 
-### 二、关键数据核查、口径纠偏与合规/工程边界
+1. Datasets 零拷贝原位切片与不可变血缘：团队无需将原始 MCAP 导出为 Parquet 或 TFRecord 副本，每个 Episode 是绑定至原位录制文件的「时间区间 + 属性标签指针」，同一段 2 小时录音可重叠切出多条 Episode 而底层传感器文件仅存一份；策展前可借直方图与 Embedding map 排查死相机、任务失衡与重复样本。编辑在共享 Draft 中裁剪（Trim），训练前 Commit 冻结为不可变 Dataset 版本，`policy.pt` 记录 `dataset_id` 与 `dataset_version` 后即可无歧义回溯当刻精确分布并支持 diff 与回滚。
+2. Python SDK 直连 PyTorch / Ray 与同步采样：`read_dataset` 返回 `PyTorch IterableDataset` 或 `Ray Dataset`，直接从对象存储按录音维度防泄漏切分（`train=0.8` / `validation=0.2`）。在 Trossen Mobile AI 双主从臂 + 3 相机水果抓取实验中，代码以底座相机为参考时钟，任一关节/图像 topic 滞后超 100 ms（`MAX_STALENESS_NS=100_000_000`）即丢弃该帧避免错配，单样本 3 路 JPEG 解码为 128×96 张量约 110 KB，配 `ShuffleBuffer(1000)` 打破时序强相关；首版策略测试失败后，团队经时间轴定位训练与测试桌高不一致，剔除坏样本并补采至 v4 完成重训。
+3. Automations 确定性脚本下沉与多视角视觉消歧：工程实践中直接让 LLM Agent 计算滑动中位数易漏检刚过阈值的碰撞尖峰（contact spike），因此 Foxglove 将 `gripper_check`、`motion_check` 与 `torque_check` 固化为 User Scripts 派生 topic，Automation 1 读取绝对时间戳并转为 6 类强类型 Event（`grasp_attempt`、`grasp_miss`、`object_drop`、`contact_spike`、`hesitation`、`task_phase`）。随后 `grasp_miss` 触发 Automation 2，调取抓取前 1.5 s、瞬间、后 1.3 s 及重试中段的 3 路相机与夹爪曲线截图，判断位置偏移、滑脱或假阳性，再经 Linear MCP 自动建单并附截图与时间轴直链。
 
-- ✅ 100 条 DROID 实测定量核查：本工作台核查官方 Automations 评测数据，在 100 条转为 MCAP 的公开 DROID 数据集录音上，两段链式 Automation 并行处理总耗时 17 分钟，对齐全部 204 个参考事件（其中 202 个时间戳误差在 0.1 s 以内，2 个 `object_drop` 因 0.5 秒持续握持起点定义差异略有提前；
-- 续前：`grasp_attempt` 123/123、`grasp_miss` 38/38、`contact_spike` 按 8 Nm 阈值 27/27、`hesitation` 15 对 14）。
-- 续前：关键发现在于：仅靠夹爪闭合信号（位置 >= 0.95 视为全闭空抓）标记的 38 次 `grasp_miss` 中，Automation 2 结合腕部与外部相机画面核查出有 17 次不止于漏抓，，更在于夹爪夹住了纸巾（tissue）或布料等薄物体。
-- ⚠️ 部署边界与隐性成本约束：本工作台核查官方文档发现三项明确限制：① Automations 仅支持 Foxglove Cloud 与 Cloud BYOS（自带存储）部署，不支持纯本地离线（On-premises）Primary Site，且需开启组织 Agent Sidebar 并占用开发者席位；
-- 续前：② Datasets 创建数据集与版本免费，但新建 Episode 按月计入用量额度，且官网与直播均未公开具体超出额度的阶梯单价，也未公布 Trossen Mobile AI v4 策略重训后的定量抓取成功率提升；
-- 续前：③ 零拷贝虽省去离线格式转换副本，但将视频逐帧解码（如 JPEG → RGB）与 100 ms 跨话题对齐开销转移至训练集群 CPU/I/O，若云厂商对象存储随机小范围读取带宽受限，仍可能拖慢 DDP 多卡喂数速度。
+## 100 条 DROID 实测核查与部署成本边界
 
-### 三、赛道横向对比
+| 评估维度 | 官方实测与规则口径 | 工程边界与成本约束 |
+| --- | --- | --- |
+| 100 条 DROID 录音并行处理 | 两段链式 Automation 总耗时 17 分钟，对齐全部 204 参考事件（202 个误差 <=0.1 s；2 个 `object_drop` 因 0.5 s 握持起点定义略有提前） | `grasp_attempt` 123/123、`grasp_miss` 38/38、`contact_spike`（8 Nm）27/27、`hesitation` 15 对 14 |
+| 多视角视觉消歧增量 | 仅靠夹爪闭合信号（>=0.95）标出的 38 次 `grasp_miss` 中，视觉复核纠出 17 次实为抓住了纸巾（tissue）或布料等薄物体 | 证实确定性规则过滤须配独立多视角视觉 Verifier 抑制假阳性 |
+| 部署形态与计费边界 | Automations 仅限 Foxglove Cloud 与 Cloud BYOS，需开组织 Agent Sidebar 并占开发者席位；Datasets 建集与版本免费，新建 Episode 按月计额 | 不支持纯本地离线 On-premises Primary Site；未公开超额阶梯单价与 Trossen v4 定量成功率提升 |
 
-- 对应具身智能主线 T2（真机数据密度与 2.18 TB Manifest 瓶颈）与 T3（流程代码护栏 × 独立物理验证器）：与。
-- 续前：[LeRobot 3 / RLDS 对比](../../具身智能/blogs/%E7%90%86%E8%A7%A3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%9A%E6%B7%B1%E5%85%A5%E8%A7%A3%E6%9E%90%20LeRobot%E3%80%81RLDS%20%E4%B8%8E%20MCAP.md)
-- 续前：相比，Foxglove Datasets 试图用「原位 MCAP + 版本化时间切片指针 + PyTorch/Ray 直读适配器」消除真机采集（MCAP）与模型训练（Parquet/WebDataset）之间的全量 ETL 割裂；
-- 续前：而在质检层，其「User Script 算物理阈值 + 多模态 Agent 看图复核（排除 17/38 薄物误报）」的架构，正对应 T3 主线中「确定性规则过滤 × 独立多视角 Verifier」的工程落地样本。
+横向对照 LeRobot 3 / RLDS 方案，Foxglove Datasets 试图用原位 MCAP + 版本指针消除采集与训练间的全量 ETL 割裂，但零拷贝也将视频逐帧解码（JPEG→RGB）与 100 ms 跨话题对齐开销转移至训练集群 CPU/I/O，对象存储随机小读带宽受限时仍可能拖慢 DDP 多卡喂数。
 
-### 观点
-- 观点：具身数据基建的核心竞争正从「谁能存更多视频」转向「谁能低成本从混杂真机日志中筛出高纯度失败样本并锁定模型-数据版本血缘」；Foxglove 用零拷贝 Datasets 接通训练端、用脚本加视觉复核的 Automations 接通清洗端，是当前少数打通采集到微调闭环的工具链。
+## 交叉核查与口径边界
+
+本工作台核查确认 100 条 DROID 17 分钟对齐 204 事件及 17/38 薄物误报均在官方博文与直播中互证，同时核实 Automations 不支持纯本地离线部署且官网未披露 Episode 超额单价及 Trossen v4 策略重训后的定量成功率。本工作台推断，该管线契合具身「规则过滤 × 独立多视角 Verifier」质检方向，但大集群高并发训练前的对象存储 I/O 吞吐仍须实测压测。
 
 ---
 

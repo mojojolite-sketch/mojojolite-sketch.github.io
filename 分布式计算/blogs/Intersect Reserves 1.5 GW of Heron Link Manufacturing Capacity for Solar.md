@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_sola
 
 - 观点：Alphabet 旗下 Intersect 与 Heron Power 签署 1.5 GW 产能预订（2028 年交付 5 MW 固态平台 Heron Link，效率 98.6%、直出 34.5 kV），算力巨头向变电上游锁单以绕开变压器 2–4 年交期，但无解 2026–2027 即时缺电。
 - 定义：以高频碳化硅（SiC）功率半导体将 700–1,500 V 直流直接升压转为 34.5 kV 中压交流的工厂预制固态变电平台，取代低压逆变器加 60 Hz 油浸式升压变多级链路。
-- 背景与归属：Heron Power 与 Intersect（CEO Sheldon Kimber）联合公告；Heron Power 2025-05 融 \$38M A 轮、2026-02 由 Andreessen Horowitz 与 Breakthrough Energy Ventures 领投 \$140M B 轮，具为首座工厂锁定灯塔客户背书动机。
+- 背景与归属：Heron Power（2026-02 融 \$140M B 轮）与 Intersect 联合公告；具为首座工厂锁灯塔客户背书动机。
 
 ## Heron Link 物理架构与算力巨头电力卡位对照
 

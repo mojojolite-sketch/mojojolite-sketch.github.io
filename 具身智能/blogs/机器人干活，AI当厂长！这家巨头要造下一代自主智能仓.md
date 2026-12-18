@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：极智嘉（Geek+，2590.HK）将叙事从单点 AMR 硬件交付升级为“Gravity 4D 具身执行 + Warehouse Brain 软件中枢”双引擎耦合，借施耐德上海仓等棕色地带 48 小时嵌入方案抢占熄灯仓入口，但软件订阅占比与高混合 SKU 无故障时长尚未披露。
-- 定义：本篇交叉梳理 Geek+ 2025 年底至 2026 年 11 月发布的六篇官方通稿，拆解 24/7 Warehouse Autonomy Plan、Robot Arm Picking Station、Gravity 4D 模型与云原生 IOP 平台的架构及实证边界。
-- 背景与归属：素材综合极智嘉官网新闻室与博客（含创始人兼 CEO Yong Zheng 郑勇、EMEA 副总裁 Marie Peterson 及北欧总监 Simon Houghton 发言），涵盖 LogiMAT 2026、RBR50 Innovation Award 与 WAIC 2026 发布，经本工作台交叉核查。
+- 观点：极智嘉（Geek+，2590.HK）正从单点 AMR 硬件商转向“Gravity 4D 具身执行 + Warehouse Brain 软件中枢”双引擎模式，借施耐德上海仓棕色地带 48 小时嵌入抢占熄灯仓入口，但软件订阅占比与高混合 SKU 无故障时长尚未披露。
+- 定义：本篇交叉梳理 Geek+ 2025 年底至 2026 年 11 月六篇官方通稿，拆解 24/7 Warehouse Autonomy Plan、Robot Arm Picking Station、Gravity 4D 与云原生 IOP 平台。
+- 背景与归属：综合极智嘉官网及 CEO Yong Zheng（郑勇）、Marie Peterson、Simon Houghton 在 LogiMAT 2026、RBR50 与 WAIC 2026 发布，经本工作台核查。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · 机器人干活，AI当厂长！这家巨头要造下一代自主智能仓](assets/auto_pdf_ea430487_p1.webp)

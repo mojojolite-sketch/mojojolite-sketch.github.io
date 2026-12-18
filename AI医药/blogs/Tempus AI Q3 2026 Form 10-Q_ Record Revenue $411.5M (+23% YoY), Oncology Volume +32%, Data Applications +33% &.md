@@ -26,9 +26,10 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/91f67bdda04982e44d24e03138a7128d1fc4d002a12a94c916937fdcb0df243a) · 固定材料版本 `digest-material-91f67bdda04982e44d24e03138a7128d1fc4d002a12a94c916937fdcb0df243a@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001717115)
 
 ## 观点
-- 观点：Tempus AI 2026 年 Q3 营收创纪录达 \$411.5M（+23% YoY），肿瘤检测量增长 32% 与 Data and Applications 增长 33% 推动 Non-GAAP 营业利润转正至 \$14.4M，但 GAAP 净亏损大幅收窄主要依赖非经常性权益投资公允价值收益。
-- 定义：Tempus AI（NASDAQ: TEM，SEC CIK 0001717115）于 2026-11-02 递交的 Q3 2026 Form 10-Q 暨 Form 8-K Ex-99.1 季报，披露其「分子诊断 + 多模态医疗数据授权与 AI 应用（Lens / Tempus Agent）」双轮业务财务表现与关联交易细节。
-- 背景与归属：Tempus AI, Inc.（CEO Eric Lefkofsky）向 SEC 递交的法定季报；利益披露：公司 CEO 同时担任主要关联数据客户 Pathos AI 的联合创始人及执行董事会主席。
+
+- 观点：Tempus AI 2026Q3 营收创纪录达 \$411.5M（+23% YoY），肿瘤检测量增 32% 与 Data and Applications 增 33% 推动 Non-GAAP 营业利润转正至 \$14.4M，但 GAAP 净亏损大幅收窄主要依赖非经常性权益投资公允价值收益。
+- 定义：拆解 Tempus AI（NASDAQ: TEM，CIK 0001717115）2026-11-02 递交的 Q3 2026 Form 10-Q 与 8-K Ex-99.1，核查分子诊断、医疗数据授权与 Lens/Tempus Agent 财务及关联交易。
+- 背景与归属：发行人法定季报；利益披露：CEO Eric Lefkofsky 同时任主要关联客户 Pathos AI 联创及执行董事长。
 
 ## 营收拆解与检测放量
 

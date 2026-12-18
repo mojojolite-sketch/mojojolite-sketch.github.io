@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：GPT-6.3 Astra 模型发布主体
 - 关联账号与官方入口：
-  - Web（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9`
+  - Web（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — GPT-6.3 Astra 模型发布主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -34,6 +34,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [具身进入大仿真时代——基模加仿真（李鹏翼）](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)
+
+2026-12-16 · 来源：李鹏翼（天津大学软件学院副教授 · 小红书首发） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md) · [微信原件](../../../../raw/4268245b86c8e35d4ed3674b1ad4b833f491c93ad5309a8b1f2573e21e9c314e) · 固定版本 `digest-material-4268245b86c8e35d4ed3674b1ad4b833f491c93ad5309a8b1f2573e21e9c314e@1`
+
+> 具身进入大仿真时代，大仿真时代绝对不是重建几个场景那么简单，这在之前已经完全可以做到了。只不过现在做的更快了，Astra已经给了各位Real2Sim的视觉逼真度上的通天神力。 大仿真时代需要更多的研究者将更多的精力放到Sim&Real之间剩余Gap怎么解决上
+
+> 大模型基础能力的提升，一边在解决real2sim的问题，一边又在解决sim2real的问题，而所构建的仿真则又在fill基础模型sim2real的gap问题
+
+关联一手材料：
+
+- Introducing GPT-6.3 Astra（OpenAI）· [原站](https://openai.com/index/introducing-gpt-6-3-astra/) · [本地原件](../../../../raw/854ffa8803624a3afd701272b769fe8b31d7a9dd04a243956b08621eaf8302e6) · 版本 `digest-material-854ffa8803624a3afd701272b769fe8b31d7a9dd04a243956b08621eaf8302e6@1`
+  > We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. — 原文提取
 
 ### [There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)
 
@@ -115,6 +130,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：李鹏翼小红书原帖《具身进入大仿真时代–基模加仿真》（2026-12-16）未取得公开直链，当前正文源自智猩猩AI 2026-12-17 整理转载；原帖内真机与仿真对比图像未随纯文本入库。（关联：[《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)）
+- `not_disclosed`：原文未披露 GPT-6.3 Astra 生成仿真场景的定量成功率、Token 成本与真机任务对比指标，仅给出复杂场景耗时半天至一天的经验区间。（关联：[《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)）
 - `unavailable`：Yoni Rechtman 原文附带的 Slide Deck 未在归档正文中展开，其中引用 Science Robotics 对比 GPT-3 约 8000 倍数据规模差距的具体换算口径未能直接核验。（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
 - `not_disclosed`：Astranomy 评测在模型推理期间暂停 RoboLab-120 仿真，且未披露 GPT-6 Astra 服务端内部推理架构或隐藏工具细节，强接触装配与动态产线实时响应表现尚未验证。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
 - `pending_verification`：实体关系入库跳过 (Yoni Rechtman --controls\_account--\> 99% Derisible)：谓词 'controls\_account' 不允许 to 实体类型 'product'（仅允许 \['account'\]）（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
@@ -130,6 +147,7 @@
 - `pending_verification`：实验在等待大模型 API 期间暂停物理仿真时钟、仅覆盖 DROID 拾取放置任务且每任务仅测 5 个固定种子（0–4），缺少动态连续物理环境、接触富集装配与真机闭环部署实测；Astranomy 正式 arXiv 预印本页面当前仍标注 coming soon。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 - `not_disclosed`：闭源托管模型（GPT-6 Astra / Codex）服务端内部是否启用未公开系统工具或推理加速策略未予披露，无法将底层模型原生能力与服务端脚手架完全剥离。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 
+- [《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)：作者李鹏翼（天津大学软件学院长聘副教授）2026-12-16 晚间首发于小红书，触发稿为智猩猩AI 2026-12-17 整理转载全文；已穿透 OpenAI GPT-6.3 Astra（2026-12-11）与 PEAR（arXiv:2611.18562）及作者学术主页核验技术与身份边界，范围限定于具身智能仿真供给与 Sim2Real 路线判断，不涉及工业制造仿真或引擎底层优化。
 - [《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)：已穿透至两份上游一手原件：1) Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在 Substack 专栏 99% Derisible 发布的原文；2) NVIDIA Seattle Robotics Lab 于 2026-10-14 发布的 CoRL 2026 LBR 研究 Astranomy（评测 GPT-6 Astra 在 RoboLab-120 上的表现）。已完成两份一手材料的数据对齐、成本与失效边界核查。
 - [《格秩科技 Envision AI 拆解：权龙团队的物理 AI 路线、Direct3D 开源实证与长程操作边界》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)：微信原文（新质动能，2026-11-26）系对 2026-11-25 多家科技媒体同日首发通稿的二次改写。本工作台穿透抓取了首发专访报道（量子位、投资界）、团队前期已发表的算法谱系原件（HKUST/Altizure MVSNet arXiv:1804.02505；DreamTech Direct3D-S2 arXiv:2505.17412；SIGGRAPH Asia 2026 / ACM TOG Direct3D-V3；蚂蚁灵波 LingBot-Map arXiv:2604.14141 与 LingBot-World 2.0 arXiv:2607.07534）、NVIDIA Seattle Robotics Lab 的 RoboLab-120 实测报告（Astranomy）、NYU AdaJEPA（arXiv:2606.32026）及 2020 年 Niantic 收购 6D.ai 原始报道。逐项核实了团队谱系与 74.8% 基准的隐藏前提（仿真推理期间暂停物理时钟且单集开销 36.40 美元），同时纠正原文将 6D.ai 买方误写为谷歌的事实偏差，并将格秩科技未公开的模型权重、客户合同与单场景 10 美元建模基准显式隔离为 not\_disclosed / pending\_verification 缺口。
 - [《Momenta 港股招股书与 NVIDIA SRL Astranomy：车端数据飞轮的盈利拐点，与纯推理智能体在物理闭环中的时延瓶颈》](../../blogs/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%BD%E4%B8%8D%E8%83%BD%E5%90%83%E6%8E%89%E5%85%B7%E8%BA%AB%EF%BC%8C%E8%A6%81%E5%85%88%E7%9C%8B%E8%83%BD%E4%B8%8D%E8%83%BD%E5%90%83%E6%8E%89Momenta%E3%80%82.md)：保留归档Momenta港交所法定全球发售招股章程PDF原件（6880.HK），逐项核对2023-2025年技术开发服务与许可服务收入、营业成本平缓带来的毛利率跃升（17.5%-\>71.6%）、研发与云/训练开支（6.65亿）及Momenta Adaptor 80%-90%主线复现率；本轮新增抓取NVIDIA Seattle Robotics Lab的Astranomy项目全文，实证核对GPT-6 Astra 18.56秒延迟与36.40美元/episode成本及其“推理期间仿真暂停”实验前提；同时纠偏文章所谓“10月底Momenta发自研芯片”实为兄弟独立芯片企业新芯航途（XHEART）发布X7 Ultra协同Momenta R7 Ultra，招股书外芯片股权边界与具身Adaptor推演仍保留缺口。

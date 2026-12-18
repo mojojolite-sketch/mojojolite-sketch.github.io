@@ -46,7 +46,7 @@
 
 关联文章：[《离散扩散模型全景拆解：MIT 6.S184 CTMC、Generator Matching 统一框架与 MDLM 掩码工程化》](../../blogs/Discrete%20Diffusion%20Models.md)
 
-> 追查结论摘要：观点：离散扩散语言模型近两年将与自回归 Transformer 的困惑度差距由 D3PM 时代的 \<=76.90 压缩至 14%–25% 以内，驱动力在于理论统一与工程收敛的双重解耦——Generator Matching 证明流、扩散、跳跃与离散 CTMC 均为线性 KFE 的特例且可凸叠加，而 MDLM 收缩至吸收态 \[MASK\] + SUBS 硬约束与 DiT/RoPE 工程栈，将复杂目标坍缩为调度无关的加权 MLM 交叉熵。
+> 追查结论摘要：观点：离散扩散语言模型将与自回归 Transformer 的困惑度差距由 D3PM 的 \<=76.90 压至 14%–25% 内，依赖 Generator Matching 统一流/扩散/跳跃/CTMC 框架与 MDLM 吸收态 \[MASK\]+SUBS+DiT/RoPE 收敛为调度无关加权 MLM。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

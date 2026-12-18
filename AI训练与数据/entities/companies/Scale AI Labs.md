@@ -42,6 +42,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)
+
+2026-12-16 · 来源：Scale AI Labs · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/scaleapi/nemotron-post-training-deep-research) · [本地原件](../../../../raw/75b0aade2aa880e178bfa38106c5f2f06b0f2870bae8869e525de2048709048e) · 固定版本 `digest-material-75b0aade2aa880e178bfa38106c5f2f06b0f2870bae8869e525de2048709048e@1`
+
+> scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) 一手发布主体：Scale AI
+
+> AI Labs 原始链接：https://github.com/scaleapi/nemotron-post-training-deep-research 发布日期：2026-12-16 归属赛道：AI训练与数据 【信源巡检核心摘要】 GitHub 仓库更新：Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) (Stars: 0,
+
+关联一手材料：
+
+- scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)（Scale AI Labs）· [原站](https://github.com/scaleapi/nemotron-post-training-deep-research) · [本地原件](../../../../raw/75b0aade2aa880e178bfa38106c5f2f06b0f2870bae8869e525de2048709048e) · 版本 `digest-material-75b0aade2aa880e178bfa38106c5f2f06b0f2870bae8869e525de2048709048e@1`
+  > scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) 一手发布主体：Scale AI — 原文提取
+
 ### [Introducing Cooperation Bench: Measuring How Well AI Agents Work with People](../../blogs/Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md)
 
 2026-12-01 · 来源：Scale AI Labs · 状态：有来源缺口
@@ -84,5 +99,6 @@
 - `not_disclosed`：ScaleAI/HSS 已将全部 522 道公开题目与 723 条原子评分细则全量开源于 Hugging Face，论文未披露单独隔离的私有留存测试集（private held-out split），无法直接观测各厂商后续合成数据微调是否存在题型过拟合。 [线索](https://huggingface.co/datasets/ScaleAI/HSS)（关联：[《Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)》](../../blogs/Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md)）
 - `not_disclosed`：Table 1 中各闭源商业 API 在 234 段长尾视频（中位 76 秒、最长 28 分钟）上实际生效的内部帧采样数与视觉 Token 压缩率未逐模型完全对齐披露，部分模型视频分大幅低于图像分混杂了 API 帧窗口配额限制。 [线索](https://arxiv.org/abs/2610.08966)（关联：[《Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)》](../../blogs/Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md)）
 
+- 《scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)》：GitHub 仓库更新：Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) (Stars: 0, Language: Python)
 - [《Introducing Cooperation Bench: Measuring How Well AI Agents Work with People》](../../blogs/Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md)：Scale AI Labs 发布 Cooperation Bench（75 项动态职场任务：25 项开源 + 50 项私有留存），基于开源 AgentEnv 框架与 Daytona 沙盒构建含 21 名员工、41 名外部联系人与 11 个实时企业工具（Gmail/Google Calendar/Google Drive/Docs/Sheets/Slack/Contacts/Linear/Airtable/HubSpot/QuickBooks）的模拟物业公司 Star Property Management。22 款模型全集 75 题评测（每题 3 次共 4,948 次有效计分）显示：GPT-6.2 Astra（Codex max）pass^3 38.7%（pass@1 57.3%，单题成本 \$7.52）、Claude Fable 5.2（Claude Code max）36.0%（pass@1 51.6%，单题成本 \$27.46），其余 20 款模型 pass^3 均 \<=22.7%（Gemini 4 Neon 22.7%、Claude Opus 5.5 6.7%）；32% 跑次触发负分禁止项，暴露出多方冲突下“不问、不等、不告知”与越权迎合的系统短板。
 - [《Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)》](../../blogs/Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md)：核心结论：Scale AI（SEAL 实验室）联合原生视觉推理实验室 Elorian 与 UC Santa Cruz 发布 Humanity's Sixth Sense (HSS, arXiv:2610.08966)，从 3,466 道原始命题中以 15.1% 录取率严筛出 522 道开放式任务（288 图 + 234 段共 17.6 小时无声视频）及 723 条原子评分细则；实测 25 款前沿多模态模型中位数仅 30.9%、榜首 GPT-6-astra 单通仅 53.6%（远低于人类 93.1%），8,573 次失败中 94% 源于感知与潜空间推断失明而非逻辑不足，证明纯文本 CoT 扩展无法代偿底层视觉世界表征缺失。

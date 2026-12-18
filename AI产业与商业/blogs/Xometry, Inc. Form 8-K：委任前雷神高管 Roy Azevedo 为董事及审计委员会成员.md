@@ -28,14 +28,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/cb1a0ff14dbcaefffdc80d5665099ba39d05c08061e0220060b8c0b0382d5024) · 固定材料版本 `digest-material-cb1a0ff14dbcaefffdc80d5665099ba39d05c08061e0220060b8c0b0382d5024@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017024115163/xmtr-20241015.htm)
 
 ## 观点
-- 观点：前雷神高管入董兼审计，==补强国防供应链治理==，无营收催化。
-- 定义：SEC Form 8-K 载 2024-10-15 任 Class II 董事。
-- 背景与归属：Xometry, Inc. SEC EDGAR Archives 披露。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K，委任前雷神高管 Roy Azevedo 为 Class II 董事（任至 2026 年会）及审计委员，补强国防供应链治理。
+- 定义：含初始 RSU \$30 万、年 RSU \$17.5 万（2024 折算 \$4.375 万）及现薪 \$3.5 万+审计 \$1 万。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 治理
-| 实体 | 事件/机制 | 量化口径 | 边界 |
-|---|---|---|---|
-| Roy Azevedo | 任至 2026 年会 → ==初始 RSU \$300,000 + 年 RSU \$175,000== | 2024 \$43,750；现薪 \$35,000 + 审计 \$10,000 | CIK 0001657573；无 Item 404(a) 交易；Ex.99.1 见 Investor Relations、Official Releases |
+## 交叉核查与口径边界
+- 本工作台核查：无 Item 404(a) 关联交易；属长期治理补强，无短期营收催化。
 
 ---
 

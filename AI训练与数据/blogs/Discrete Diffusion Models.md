@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "discrete_
 
 ## 观点
 
-- 观点：离散扩散语言模型近两年将与自回归 Transformer 的困惑度差距由 D3PM 时代的 <=76.90 压缩至 14%–25% 以内，驱动力在于理论统一与工程收敛的双重解耦——Generator Matching 证明流、扩散、跳跃与离散 CTMC 均为线性 KFE 的特例且可凸叠加，而 MDLM 收缩至吸收态 [MASK] + SUBS 硬约束与 DiT/RoPE 工程栈，将复杂目标坍缩为调度无关的加权 MLM 交叉熵。
-- 定义：在离散符号空间 S = V^d 上以连续时间马尔可夫链（CTMC）转移率矩阵 Q_t(y|x) 或吸收态掩码去噪替代连续 SDE/ODE 的迭代概率生成模型。
-- 背景与归属：综合 MIT CSAIL 6.S184 讲义第 7 章（arXiv:2506.02070）、ICLR 2025《Generator Matching》（arXiv:2410.20587）与 NeurIPS 2024《MDLM》（arXiv:2406.07524）核验，均属公开学术文献。
+- 观点：离散扩散语言模型将与自回归 Transformer 的困惑度差距由 D3PM 的 <=76.90 压至 14%–25% 内，依赖 Generator Matching 统一流/扩散/跳跃/CTMC 框架与 MDLM 吸收态 [MASK]+SUBS+DiT/RoPE 收敛为调度无关加权 MLM。
+- 定义：在离散空间 V^d 上以连续时间马尔可夫链（CTMC）或掩码去噪替代连续 SDE/ODE 的迭代生成模型。
+- 背景与归属：综合 MIT 6.S184（arXiv:2506.02070）、Generator Matching（2410.20587）与 MDLM（2406.07524）核验。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.8 · Figure 1: A flow ψt : Rd →Rd (red square grid) is defined by a velocity field ut : Rd…](assets/auto_pdf_810d5287_fig1.webp)

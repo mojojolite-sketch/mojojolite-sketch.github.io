@@ -28,11 +28,9 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 [本地原件归档](../../../raw/b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca) · 固定材料版本 `digest-material-b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca@1` · [一手原站](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03)
 
 ## 观点
-- 观点：Bernstein 以 DeepSeek-V4.1-Flash 线上 2 小时生产实测宣布中国 AI 推理侧 CUDA 护城河终结——经 DeepInfer + TileLang 与昇腾 Ascend 950DT-PC16 UBL128 软硬协同，单卡产值追至 GB200 NVL72 的 37%（相对 20% 纸面 FP8 算力实现 1.85 倍提效），叠加中国区 GB200 3 倍整机溢价，
-- 华为推理 ROI 达 105%（回本 11.4 个月）反超 GB200 的 66%（18.1 个月）；但无溢价下双方仅 1.0 倍，且国内 5 倍 HBM 溢价导致中国推理硬件成本仍比美国高 2.5 倍。
-- 定义：本篇解析非 CUDA 国产算力栈在长上下文高缓存命中 MoE 推理中的软硬协同机制、单机柜与 GW 级单位经济账、溢价敏感性矩阵及 8,192 卡 UB-Mesh 训练替代前景。
-- 背景与归属：Bernstein（Societe Generale Group）China Semiconductors 团队（Qingyuan Lin、Kai Zhang、Francis Ma）于 2026-12-03 发布快评；本工作台交叉核验 DeepInfer、TileLang、华为 Connect 2025 与 Atlas 950 及 NVIDIA GB200 / Vera Rubin 官方规格。
-- 利益披露：Bernstein 对覆盖的寒武纪、华虹、澜起、中芯、中微、拓荆、北方华创 7 家公司全线予 Outperform 评级，观点明确利好国产半导体链。
+- 观点：Bernstein 借 DeepSeek-V4.1-Flash 2 小时实测判定中国推理侧 CUDA 护城河瓦解：昇腾 950DT 单卡产值达 GB200 的 37%（1.85 倍于 20% FP8 算力），叠加国内 3x 整机溢价使华为 ROI 达 105% 反超 66%，但无溢价下持平且 5x HBM 使国内硬件成本高美国 2.5 倍。
+- 定义：解析非 CUDA 算力栈在长上下文高缓存 MoE 推理的软硬协同、单位经济账、溢价敏感性与 UB-Mesh 训练前景。
+- 背景与归属：Bernstein（Qingyuan Lin 等）2026-12-03 发布；交叉核验 DeepInfer、TileLang、华为与 NVIDIA 官方规格。
 
 <!-- primary-visual-gallery:begin -->
 ![Exhibit 1 · 华为 Ascend 950DT-PC16 UBL128 与 NVIDIA GB200 NVL72 推理 ROI 及 GW 级 CapEx 对照](assets/bernstein_ds_hw_exhibit01_roi.webp)
@@ -42,29 +40,56 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 ![Page 6 Table · Bernstein 中国半导体 8 家（10 行 A/H 股）Outperform 目标价与 2025A–2027E EPS/PE 总览](assets/bernstein_ds_hw_table_china_semis.webp)
 <!-- primary-visual-gallery:end -->
 
+## 旧范式痛点与工程基线对照
+
+在跨厂商 AI 算力迁移的旧范式中，国产芯片长期依赖 CUDA 兼容转译，将围绕 NVIDIA 闭源算子库（如 cuBLAS）编写的代码映射到异构硬件。这一路径存在三重瓶颈：其一，转译层带来调度与内存拷贝损耗，难以突破纸面算力天花板。华为昇腾 Ascend 950DT 的 FP8（8 位浮点，大模型推理常用的低精度格式）理论算力仅为 NVIDIA GB200 NVL72 单卡的 20%，常规兼容移植很难越过这一比例。
+
+其二，旧部署基线常将视觉编码、预填充（Prefill，一次性读取并计算完整输入提示词的阶段）与解码（Decode，逐个生成输出 token 的阶段）混跑在同一高规格节点。Prefill 偏重计算，Decode 偏重显存带宽，混跑导致昂贵算力在轻量环节空转并互相抢占带宽。
+
+其三，传统分布式并行习惯采用 TP（Tensor Parallelism，张量并行，将单层权重切分到多卡同步计算）或 CP（Context Parallelism，上下文并行，将长序列切分到多卡协同）。但在超长上下文与 MoE（Mixture of Experts，混合专家模型，每次推理仅激活部分子网络以降低计算量）场景下，TP 通信开销极高；CP 虽能改善 DP（数据并行）均衡，却会恶化 EP（Expert Parallelism，专家并行，将不同专家分散到多卡）均衡并抬升通信与 CPU 开销。DeepInfer 文档实测显示，开启 CP 会令端到端变慢至多 5%。对照库内 SemiAnalysis（RASA Act 封堵 1.5 GW 远程算力）、Modular Mojo 绕过 cuBLAS 与广发存储预测，高层 DSL（面向特定计算领域的编程语言）正中美双线瓦解闭源算子锁定。
+
 ## 1.85 倍软硬协同机制与 2 小时生产实测
-- 软件栈全栈重写：DeepSeek 脱离 CUDA 移植范式，以基于 TVM 的 TileLang 配合 FlashMLA、DeepGEMM、DeepEP、TileKernels、DeepSelect 统一调度 SM100 与 Ascend 950DT；
-- 为 950DT 新增融合注意力、Mega Gate、Mega-MHC、UDMA EPLB 重排与大页内存，采用 E/P/D 异构分离（Decode Wide-EP 64–128）、DSpark 投机解码及 100 PiB 3FS 集群托管长效 KV Cache（日服务 155T tokens）。
-- 硬件定制与 UB-Mesh 训练：昇腾 950DT（达芬奇 v3）专攻 Decode 与训练，配 144 GB HiZQ 2.0（4.0 TB/s）与 2.0 TB/s UB Link（950PR 配 HiBL 1.0 攻 Prefill）；
-- 训练端华为以 UnifiedBus 2.0（UB-Mesh）将 8,192 颗 950DT 互联为 Atlas 950 SuperPoD（160 机柜、8 EFLOPS FP8、1,152 TB 统一内存、16 PB/s 带宽），追赶已量产的 NVIDIA Vera Rubin NVL72（20.7 TB HBM4、260 TB/s NVLink 6），Bernstein 认为中美代际差由 5 年缩至约 2 年。
-- 线上 2 小时生产实测（2026-12-01 16:00–18:00，闲时定价 0.02/1.00/4.00 RMB/M token，
-- 平均输入 98.44K、缓存命中 97.20%、KV TTL >72h、P:D 1.24:1 vs 1:1）：Ascend 950DT Prefill 吞吐 929.60 ktps（GB200 的 33%）、Decode 7.41 ktps（42%）、TTFT P50 277.0 ms（vs 205.0 ms）、单请求 137.9 tps（vs 238.9 tps），
-- 但综合单卡营收达 ¥117.94/h（\$17.60/h）对比 GB200 ¥318.10/h（\$47.48/h），单卡比 37%、单柜（128 卡 vs 72 卡）比 66%（\$2,253 vs \$3,418/h）。
+
+DeepSeek 放弃 CUDA 移植，通过全栈软件重写、E/P/D 异构分离与长效缓存集群，将 Ascend 950DT 单卡产值从 20% 纸面算力拉升至 37%，实现 1.85 倍提效。
+
+软件栈层面，DeepSeek 以基于 TVM 的 TileLang 统一抽象，协同 FlashMLA、DeepGEMM、DeepEP、TileKernels 与 DeepSelect 同时调度 NVIDIA SM100 与 Ascend 950DT，并为 950DT 专项新增融合注意力、Mega Gate、Mega-MHC、UDMA EPLB（专家负载均衡）重排与大页内存。前端同步开源 deepseek-recipe，按特殊 token 切分实现并行编解码，既防特殊 token 注入，又压低长输入分词延迟。
+
+架构层面，DeepInfer 围绕通用硬件执行 E/P/D（Encoder/Prefill/Decode）异构分离：
+- Vision Encoder：计算较轻，单卡即可承载且可用便宜卡。
+- Prefill：部署在普通 8 卡机，按 HBM（高带宽显存）下限采用 EP2–8/DP2–8；只要显存装得下且满足 SLA 便弃用 TP 与 CP，且 V4.1 即使缓存全失，首字延迟（TTFT，从发出请求到见首个输出字的时间）仍可接受。
+- Decode：部署在 64–128 卡超节点，启用 Wide-EP 64–128/DP 64–128（宽专家并行，借数十至上百卡聚合带宽消除访存瓶颈）。最小部署单元 1P+1D，常规 P:D GPU 配比约 1:1。
+- 缓存与投机解码：结合 DSpark 投机解码，并由 100 PiB 3FS 集群托管长效 KV Cache（键值缓存，保存历史注意力中间结果避免重算），保留时间（TTL）超 72 小时，日服务 155T tokens。
+
+硬件与训练端，昇腾 950DT（达芬奇 v3）配 144 GB HiZQ 2.0（4.0 TB/s）与 2.0 TB/s UB Link，专攻 Decode 与训练；950PR 配 HiBL 1.0 攻 Prefill。训练端华为用 UnifiedBus 2.0（UB-Mesh）互联 8,192 颗 950DT 为 Atlas 950 SuperPoD（160 机柜、8 EFLOPS FP8、1,152 TB 统一内存、16 PB/s 带宽），追赶量产的 NVIDIA Vera Rubin NVL72（20.7 TB HBM4、260 TB/s NVLink 6），Bernstein 判断中美代际差由 5 年缩至约 2 年。
+
+线上 2 小时生产实测（2026-12-01 16:00–18:00，闲时定价 0.02/1.00/4.00 RMB/M token，平均输入 98.44K、缓存命中 97.20%、KV TTL >72h、P:D 1.24:1 vs 1:1）显示：950DT Prefill 吞吐 929.60 ktps（GB200 的 33%），Decode 7.41 ktps（42%），TTFT P50 277.0 ms（vs 205.0 ms），单请求 137.9 tps（vs 238.9 tps）；但综合单卡营收达 ¥117.94/h（\$17.60/h）对比 GB200 ¥318.10/h（\$47.48/h），单卡比 37%、单柜（128 卡 vs 72 卡）比 66%（\$2,253 vs \$3,418/h）。
 
 ## 单位经济账、溢价敏感性与标的映射
+
+按 60% 常态利用率基准折算，单机柜与 GW 级经济账对照如下：
+
 | 指标科目（60% 常态利用率基准） | Huawei Ascend 950DT UBL128 | Nvidia GB200 NVL72（中国 3x 溢价） | HW vs NV |
 | --- | --- | --- | --- |
 | 渠道溢价假设 | HBM 5x（\$69/GB vs 全球 \$14/GB） | 整机柜 3x（~\$11.72M–\$12M vs \$3.91M） | — |
 | 机柜级常态营收 / 成本 / 毛利 | \$1,352 / \$287 / \$1,065 /h | \$2,051 / \$569 / \$1,482 /h | 66% / 50% / 72% |
 | 推理毛利率 / ROI / 回本周期 | 79% / 105% / 11.4 个月 | 72% / 66% / 18.1 个月 | 109% / 158% / 63% |
 | 每 GW CapEx / 芯片数 / 每十亿算力 | \$29.66B / 426.67k / 14,875 PFLOPS | \$115.54B / 425.75k / 18,424 PFLOPS | 26% / 100% / 81% |
-- 7×5 溢价矩阵三结论：中国基准（5x HBM vs 3x GB200）下华为 ROI 达 1.6x；无摩擦情景（1x vs 1x）精确收敛至 1.0x；中国 5x HBM 对比美国 1x GB200 则跌至 0.4x（中国底层推理硬件成本仍高出美国 2.5 倍）。
-- 标的映射与跨库互证：Bernstein 全线予寒武纪（目标价 ¥1,340）、华虹 H/A（HK\$220 / ¥370）、澜起 H/A（HK\$520 / ¥400）、中芯 H/A（HK\$100 / ¥200）、中微（¥660）、拓荆（¥1,200）、北方华创（¥1,380）Outperform 评级；
-- 对照库内 SemiAnalysis（RASA Act 封堵 1.5 GW 远程算力）、Modular Mojo 绕过 cuBLAS 与广发存储预测，高层 DSL 正在中美双线瓦解闭源算子锁定。
+
+每 GW 集群双方芯片数均约 42.6 万颗，但受中国区 GB200 3 倍溢价影响，华为 CapEx 仅为 GB200 的 26%，推动推理毛利率（79% vs 72%）与 ROI（105% vs 66%）反超，回本 11.4 个月快于 18.1 个月。Bernstein 7×5 溢价矩阵给出三项结论：中国基准（5x HBM vs 3x GB200）华为 ROI 达 1.6x；无摩擦情景（1x vs 1x）精确收敛至 1.0x；中国 5x HBM 对比美国 1x GB200 则跌至 0.4x（中国底层推理硬件成本仍高美国 2.5 倍）。
+
+标的映射方面，Bernstein 对覆盖的 7 家国产半导体标的均予 Outperform 评级（存在明确利好立场）：寒武纪（目标价 ¥1,340）、华虹 H/A（HK\$220 / ¥370）、澜起 H/A（HK\$520 / ¥400）、中芯 H/A（HK\$100 / ¥200）、中微（¥660）、拓荆（¥1,200）、北方华创（¥1,380）。
+
+## 工程边界与可复现条件
+
+将上述实测外推至全行业部署，需直面四项硬约束：
+- Engram 词表卸载限制：DeepInfer 中 Engram 采用独立词表分片并行组（ENP，Prefill 为 ENP8，Decode 等于 DP/EP）。GPU 可将词表存于主机内存，经网卡单边 RDMA（远程直接内存访问，无需 CPU 介入跨节点高速读数）后台读入显存；但 NPU 暂不支持 CPU 卸载，全部 Engram 须常驻 NPU HBM，导致离线 Prefill 需 8 颗 NPU，对比 SM100 仅需 4 颗 GPU。
+- 高缓存工况依赖：实测基于 98.44K 长输入、97.20% 缓存命中与 >72h TTL；在低复用或短输入业务中，950DT Prefill（33%）与 TTFT（277.0 ms）短板将更显著。
+- 基建耦合与开源缺口：KV Cache 管理与负载均衡模块与 DeepSeek 内部 3FS 基建强耦合，尚未完全开源，外部团队难以零成本复现。
+- 训练实效待验：8,192 卡 UB-Mesh（Atlas 950 SuperPoD）的大规模预训练稳定性与通信效率尚未经公开大模型实战验证。
 
 ## 交叉核查与口径边界
-- 本工作台核查：DeepInfer Q&A 明确当前 NPU 暂不支持 Engram 词表 CPU RDMA 卸载，全部 Engram 须常驻 HBM（故离线 Prefill 需 8 NPU vs SM100 4 GPU）；5x HBM 与 3x GB200 溢价源自未公开渠道调研，8,192 卡 UB-Mesh 训练实效尚待 1H27 DeepSeek 新模型兑现。
-- 本工作台推断：国产算力在推理端借中国区溢价反超 ROI，但缩小与美国 2.5 倍硬件成本差的关键仍系国产 HBM 产能爬坡。
+- 本工作台核查：核对 DeepInfer 开源 Q&A 与 Bernstein 正文，确认 NPU 暂不支持 Engram 词表 CPU RDMA 卸载，离线 Prefill 需 8 NPU 对比 SM100 4 GPU；5x HBM 与 3x GB200 溢价源自未公开渠道调研，8,192 卡 UB-Mesh 训练实效待 1H27 DeepSeek 新模型兑现，且 Bernstein 对 7 家标的均予 Outperform 评级，观点偏多。
+- 本工作台推断：国产算力在推理侧借 DSL 协同与区域溢价跑通 ROI 反超，但缩窄与美国 2.5 倍底层硬件成本差的关键仍是国产 HBM 良率与产能爬坡。
 
 ---
 

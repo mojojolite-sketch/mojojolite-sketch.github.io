@@ -31,34 +31,21 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 > 用户关注点（TG）：尽量收录完整哈
 
 ## 观点
-- 观点：2026-11-19 OPSB 同日核准 Ashville（800 MW）与 Fairfield（1,350 MW）两座纯表后燃气电站，将俄亥俄州已批数据中心 BTM 燃气净出力推升至 3.49 GW（41% 园区在建转化率仅次于北弗吉尼亚），确立美国第二极地位；
-- 但 2027–2030 年交付上限已由审批切换为施工技工、中部 6%–9% 剩余 PM2.5 空间与 2027 年新州长重组 OPSB 三重硬约束，基准兑现率为 7–9 GW（相对 25–29 GW 规划仅 25%–35%）。
-- 定义：表后燃气供电（BTM）指 AI 数据中心在场内自建燃气轮机、往复式内燃机或固体氧化物燃料电池（SOFC），绕开 PJM 4 年以上并网排队与 AEP Ohio 大负荷担保门槛的能源交付路径。
-- 背景与归属：WNT Energy Research（母体 WNT Energy Inc.）于 2026 年 11 月编制、CTO Tony Hwong 于 2026-12-04 发布，数据截止 2026-11-27，
-- 交叉锚定 AEP Ohio、Ohio Chamber、U.S. EIA、SB Energy Form S-1/A、SoftBank、PJM 2028/2029 BRA、FERC ER27-126-000、OPSB 案卷、Ohio EPA PTI 与 BLS 统计。
-- 利益披露：WNT Energy Inc. 于 2026-09-15 与东方汽轮机签署加拿大 50 Hz Dongfang G50 推广协议，设备偏好带有服务商商业视角。
+- 观点：2026-11-19 OPSB 核准 Ashville（800 MW）与 Fairfield（1,350 MW），将俄州已批数据中心 BTM 燃气净出力推至 3.49 GW，确立美国第二极；但受限于技工、中部 6%–9% 剩余 PM2.5 空间与 2027 年 OPSB 重组，基准兑现 7–9 GW（占 25–29 GW 规划 25%–35%）。
+- 定义：表后燃气供电（BTM）指场内自建燃机、往复机或 SOFC，绕开 PJM 4 年以上并网排队与 AEP 担保的路径。
+- 背景与归属：WNT Energy Research 2026-11 编制、Tony Hwong 12-04 发布（截止 11-27），锚定 AEP、EIA、PJM、FERC、OPSB、Ohio EPA 与 BLS。利益披露：WNT 签有东方 G50 推广协议。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · WATER READINESS](assets/auto_pdf_80a5c795_p1.webp)
 <!-- primary-visual-gallery:end -->
 
-## 全州 AIDC 盘口与供电矛盾
-- 算力管线扩张：全州数据中心管线由 2026-08 的 178 项 / 24.20 GW（在运 3.56 GW）扩至 2026-10 的 265 项 / 29.41 GW（在运 4.14 GW），开发中园区在建转化率 41%（20/49），落后北弗吉尼亚（47%）但领先德州（32%）与佐治亚（24%）。
-- 电网与容量危机：AEP Ohio 截至 2026-02-12 签约数据中心 ESA 达 17,861 MW（历史峰荷仅 8,000–10,500 MW）；PJM 2028/2029 BRA 容量短缺 6,831.3 MW UCAP 并按 \$325.00/MW-日上限出清（总费用 \$164 亿，天然气占出清电源 46%），FERC 批复的 EIT 快速通道仅批电源不批负荷且 3 年 COD 难解近渴。
-- 主要开发商格局：CleanView 2026-10 快照中，SB Energy 17 项 9,999.4 MW（Pike 县，
-- S-1/A IT 口径 8,024 MW）、AWS 106 项 6,587.1 MW（在运 1,991.9 MW）、Meta 35 项 3,258.0 MW、EdgeConneX 1,522.0 MW、Google 1,182.4 MW、Vantage 1,154.4 MW、Cologix 1,045.9 MW；Licking 与 Franklin 两县占全州在运容量 82.8%。
+## 旧范式痛点与俄亥俄供电基线对照
+- 常规并网排队与容量危机：跨州电网运营商 PJM 常规并网排队超 4 年，地方公用事业 AEP Ohio 截至 2026-02-12 签约数据中心用电服务协议（ESA）达 17,861 MW，逼近其历史峰荷（8,000–10,500 MW）两倍。PJM 2028/2029 基础残余拍卖（BRA，备用容量拍卖）短缺 6,831.3 MW 无强迫停运等效容量（UCAP），按 \$325.00/MW-日上限出清，总费用 \$164 亿（天然气占 46%）。联邦能源监管委员会（FERC）批复的加急并网通道（EIT）仅批电源不批负荷且 3 年商业投运日（COD）周期难解近渴，倒逼开发商转向场内表后供电（BTM）。
+- 全州算力管线与开发商格局：俄州数据中心管线由 2026-08 的 178 项 / 24.20 GW（在运 3.56 GW）扩至 2026-10 的 265 项 / 29.41 GW（在运 4.14 GW），开发中园区在建转化率 41%（20/49），仅次于北弗吉尼亚（47%），领先德州（32%）与佐治亚（24%）。CleanView 2026-10 快照中，SB Energy 17 项 9,999.4 MW（Pike 县，S-1/A 招股书 IT 负载口径 8,024 MW）、AWS 106 项 6,587.1 MW（在运 1,991.9 MW）、Meta 35 项 3,258.0 MW、EdgeConneX 1,522.0 MW、Google 1,182.4 MW、Vantage 1,154.4 MW、Cologix 1,045.9 MW；Licking 与 Franklin 两县占全州在运容量 82.8%。
 
-## 四重物理与制度硬约束
-- 气候与水资源优势：哥伦布属 ASHRAE 5A 温带气候，相较西德州 40°C+ 夏季致航改燃机降额 15%–25% 具显著能效优势；
-- Upper Scioto 流域可用水超 10,700 MGD，2030 年 DC 需水仅占 0.25%–0.5%，燃气轮机耗水 ~200 gal/MWh（Fairfield 50,400 gpd、Ashville 1,400 gpd），仅湿冷 CCGT（10–25 MGD）受低流量与 NPDES 约束。
-- 气源充裕但干线支线卡点：2026.1–8 俄州产气 5.88 Bcf/d（发电用气 1.51 Bcf/d），产销盈余 ~2 Bcf/d，但 Rover 利用率 >90%，痛点在于绕开 LDC 直连干线的 OPSB 支线许可（耗时 6–12 月）；
-- 按 85% 负荷率，简单循环耗气 0.205 Bcf/d/GW、往复机 0.169、CCGT 0.134，中部基准新增供气 1.2–1.6 Bcf/d 支撑 6–8 GW 装机。
-- 大气 PM2.5 红线：US EPA 将 PM2.5 年均 NAAQS 收紧至 9.0 µg/m³，联邦终版指定大限 2027-02-06；
-- Fairfield 草案 PTI P0140492 模拟 PM2.5 年均累积达 8.43764 µg/m³（占标 93.8%，仅余 0.56 µg/m³）、24h 达 31.81728 µg/m³（占标 90.9%），中部仅剩 2–4 GW 空气空间，DLN + SCR（NOx <=2.0 ppmvd）与氧化催化成标配。
-- 政局切换与技工天花板：2025-08 生效的 HB 15 确立 150 天硬时限与 BTM 合法性，但 2026-11 地方 18 项暂停令全数通过，民主党州长 Amy Acton 将于 2027-01-11 就职并可重组 OPSB 7 席中的 5 席；
-- BLS 显示哥伦布熟练机械安装工仅 180 人、全州锅炉工 300 人，叠加 Intel Ohio One 爬坡至 ~4,000 人，中部本地技工年投运上限仅 1.0–1.5 GW（引入外州 travelers 达 2–3 GW/年）。
+## 12 个数据中心 BTM 项目台账与 PORTS-Pike 拆解
+俄州能源选址委员会（OPSB，州级发电选址审批）与俄州环保署安装许可（PTI，空气排放前置审批）构成的 12 个表后供电项目台账如下：
 
-## 12 个数据中心 BTM 项目与 PORTS-Pike 拆解
 | 项目名称 (县) | 开发商 / 客户 | 状态 | 铭牌 / 净出力 | 主机选型与关键案号 |
 | --- | --- | --- | --- | --- |
 | PowerConneX I / II / III (Licking) | PowerConneX / EdgeConneX | 运营 / 在建 / 待批 | 142.1/120；283.1/216；566.3/450 MW | Jenbacher+Mainspring；15×/30×Wärtsilä 18V50SG（PCX III PTI P0140005 暂停） |
@@ -67,12 +54,15 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 | Ashville (Pickaway) | PowerConneX / EdgeConneX | 11-19 已批 | 954.3 / 800 MW | 40×Wärtsilä + 26×MTU + 8×LM6000S；PTI A0081870 Pending、81.61% 公投反对 |
 | Fairfield (Fairfield) | Advanced Power / Vantage OH2 | 11-19 已批 | 1,523.1 / 1,350 MW | 16×SGT-800 + 24×Titan130 + 1,040 MW BESS（含 150 MW 临时 Cat）；直连干线 <500ft |
 | AWS Scioto / Cologix SOFC | AEP Ohio / AWS & Cologix | 在建 / 已公告 | 72.9 / 72.9；25.0 / 25.0 MW | Bloom Energy 燃料电池（OPSB 25-0649 / PUCO 25-134） |
-- 软银 / OpenAI PORTS-Pike 双基地收敛：Pike 县存在四口径——17 栋 OpenAI 20 年租约 8,024 MW-IT（前 9 栋 4,248 MW-IT 2031 RFS）、AEP 终期 9,200 MW、FERC ER27-126-000 评估 10,370 MW、以及 77 台 GE Vernova 燃机研究清单（MFO 9,908.77 MW）。
-- 物理制约倒逼项目聚焦首期：因 Pike 供水极限 2.52 MGD 且浅层存在 TCE 与 Tc-99 污染羽流，EC II（26-1070）停滞在预申请并将 6 列 7HA.2 移至 51 英里外俄亥俄河畔 Gavin；
-- 厂内仅保留 48 台航改零水耗 PORTS EC I（26-0746，1,549.01 MW MFO，2028-12 投运），叠加 Baku–Gavin 765 kV 线首期 N-1 上限 3,066 MW（总输电升至 ≥\$51 亿），合计 4.6 GW 精准咬合前 9 栋与 NVIDIA \$1,050 亿残值担保；
-- 软银 SB7 为此核销 \$37.3 亿退出冗余槽位，将 \$56 亿（85%）留存预付款锚定 PORTS-Pike。
 
-## 横向对比
+- 软银 / OpenAI PORTS-Pike 双基地收敛：Pike 县存在四口径——17 栋 OpenAI 20 年租约 8,024 MW-IT（前 9 栋 4,248 MW-IT 2031 RFS）、AEP 终期 9,200 MW、FERC ER27-126-000 评估 10,370 MW、以及 77 台 GE Vernova 燃机研究清单（最大设施出力 MFO 9,908.77 MW）。因 Pike 供水极限 2.52 MGD 且浅层存在三氯乙烯（TCE）与锝-99（Tc-99）污染羽流，EC II（26-1070）停滞在预申请，6 列 7HA.2 重型燃机移至 51 英里外俄亥俄河畔 Gavin；厂内仅留 48 台航改零水耗 PORTS EC I（26-0746，1,549.01 MW MFO，2028-12 投运），叠加 Baku–Gavin 765 kV 线首期 N-1 上限 3,066 MW（总输电投资升至 ≥\$51 亿），合计 4.6 GW 咬合前 9 栋与 NVIDIA \$1,050 亿残值担保；软银 SB7 核销 \$37.3 亿退出冗余槽位，将 \$56 亿（85%）留存预付款锚定 PORTS-Pike。
+
+## 工程边界与可复现条件
+- 气候与水资源：哥伦布属 ASHRAE 5A 温带气候，相较西德州 40°C+ 夏季致航改燃机降额 15%–25% 具能效优势；Upper Scioto 流域可用水超 10,700 MGD，2030 年数据中心需水仅占 0.25%–0.5%，单循环燃机耗水约 200 gal/MWh（Fairfield 50,400 gpd、Ashville 1,400 gpd），仅湿冷联合循环（CCGT，10–25 MGD）受低流量与 NPDES 排污约束。
+- 气源与支线卡点：2026 年 1–8 月俄州产气 5.88 Bcf/d（发电用气 1.51 Bcf/d），产销盈余约 2 Bcf/d，但 Rover 干线利用率超 90%，痛点在于绕开地方配气商（LDC）直连干线的 OPSB 支线许可（耗时 6–12 月）。按 85% 负荷率，简单循环耗气 0.205 Bcf/d/GW、往复机 0.169、CCGT 0.134；中部新增供气 1.2–1.6 Bcf/d 支撑 6–8 GW。
+- 大气 PM2.5 红线：US EPA 将 PM2.5 年均空气质量标准（NAAQS）收紧至 9.0 µg/m³，联邦终版指定大限 2027-02-06。Fairfield 草案 PTI P0140492 模拟 PM2.5 年均累积 8.43764 µg/m³（占标 93.8%，仅余 0.56 µg/m³）、24 小时 31.81728 µg/m³（占标 90.9%），中部仅剩 2–4 GW 空气空间，干式低氮燃烧器（DLN）配选择性催化还原（SCR，NOx <=2.0 ppmvd）与氧化催化成标配。
+- 政局与技工天花板：2025-08 生效的 HB 15 确立 150 天时限与 BTM 合法性，但 2026-11 地方 18 项暂停令全数通过；民主党州长 Amy Acton 将于 2027-01-11 就职并可重组 OPSB 7 席中的 5 席。劳工统计局（BLS）显示哥伦布熟练机械安装工仅 180 人、全州锅炉工 300 人，叠加 Intel Ohio One 用工爬坡至 ~4,000 人，中部本地技工年投运上限 1.0–1.5 GW（引入外州 travelers 可达 2–3 GW/年）。
+
 | 对比维度 | 德克萨斯（ERCOT） | 弗吉尼亚（PJM-Dominion） | 俄亥俄（PJM-AEP Ohio） |
 | --- | --- | --- | --- |
 | 2026-10 总容量 | 86.42 GW（取消 2.00 GW） | 50.24 GW（取消 2.40 GW） | 29.41 GW（较 08 月净增 +5.22 GW） |
@@ -81,8 +71,8 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 | 2030 BTM 定位 | 第一极 | 存量消化为主 | 第二极（保守 4–5 / 基准 7–9 / 进取 12–15 GW，重心南移） |
 
 ## 交叉核查与口径边界
-- 本工作台核查：对比本库 11-06 旧文，PORTS EC I（26-0746）已进入 OPSB 实质审查而非全案三无，但 77 台中其余机组仍未融资签约；PowerConneX III 官方容量 450 MW（CleanView 440 MW 属折算），Ashville 采纳 46 条+6 修改（非 41 条），Fairfield 1,523.1 MW 含 150 MW 临时 Cat。
-- 本工作台推断：WNT 合作的东方 G50 为 50 Hz 机型，直投美国 60 Hz 电网需额外变频承担 1.5%–2.5% 损耗且受 FEOC/关税壁垒制约，短期优先落地加拿大阿尔伯塔。
+- 本工作台核查：对比本库 11-06 旧文，PORTS EC I（26-0746）已进入 OPSB 实质审查（不再全案缺件），但 77 台中其余机组仍未融资签约；PowerConneX III 官方容量 450 MW（CleanView 440 MW 属折算），Ashville 采纳 46 条加 6 修改（非 41 条），Fairfield 1,523.1 MW 含 150 MW 临时 Cat。
+- 本工作台推断：WNT 合作的东方 G50 为 50 Hz 机型，直投美国 60 Hz 电网需变频承担 1.5%–2.5% 损耗且受 FEOC/关税制约，短期优先落地加拿大阿尔伯塔。
 
 ---
 

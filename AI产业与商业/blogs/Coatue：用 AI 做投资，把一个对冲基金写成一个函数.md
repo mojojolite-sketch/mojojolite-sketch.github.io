@@ -31,8 +31,8 @@ origin_domain: "youtube"
 
 ## 观点
 - 观点：Coatue 将千亿级对冲基金投研抽象为 `fund(c_external, c_internal) -> (selection, size, timing)` 函数，反对盲目“全链路 LLM 化”，主张用确定性代码、传统机器学习、大模型与人类四类执行器分层路由，并围绕北极星指标对生产图谱持续爬坡优化。
-- 定义：Screen-to-API Parity 指将分析师屏幕可见的全部内部数据与操作以 APIs 与 API/function 形态暴露给 Agent；`c_internal` 为包含十余年历史持仓、潜在流动性、风控限额及已执行与放弃交易备忘录的专有上下文。
-- 背景与归属：本文基于 Coatue Management AI 负责人兼合伙人 Frank Long（前高盛 VP、Google PM）于 2026 年 11 月 5 日在 AI Engineer NYC 2026（AIE）的 14 分钟主题演讲（含 Architecture Breakdown 与 Abstraction 拆解），结合其合著文章与公开行业实践整理，属于 AI 产业与商业视角下的买方投研工程化拆解。
+- 定义：Screen-to-API Parity 指将屏幕可见内部数据与操作以 API/function 暴露给 Agent；`c_internal` 为十余年持仓、风控与交易备忘录专有上下文。
+- 背景与归属：基于 Coatue 合伙人 Frank Long 在 AI Engineer NYC 2026（AIE，2026-11-05）14 分钟主题演讲（含 Architecture Breakdown 与 Abstraction）整理。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_ee6d4594_fig1.webp)
@@ -46,8 +46,8 @@ origin_domain: "youtube"
 <!-- primary-visual-gallery:end -->
 
 ## 投研操作系统与内部上下文
-- 买方护城河：Coatue 管理规模（AUM）约 \$70B 至 \$90B 以上，外部市场信号高度同质化，真正决定超额收益的是 `c_internal`，即十年以上持仓演变、未成交观察清单、仓位约束与决策复盘记录。
-- 接口对齐原则：Frank Long 提出 Screen-to-API Parity，以“若只给 25% 系统登录权限，人类分析师也无法工作”类比，强调 Agent 必须通过统一 API 读取与屏幕等价的内部研究与组合状态。
+- 买方护城河：Coatue Management 管理规模（AUM）约 \$70B 至 \$90B 以上，外部市场信号高度同质化，真正决定超额收益的是 `c_internal`，即十年以上持仓演变、未成交观察清单、仓位约束与决策复盘记录。
+- 接口对齐原则：Frank Long 提出 Screen-to-API Parity，以“若只给 25% 系统登录权限，人类分析师也无法工作”类比，强调 Agent 必须通过统一 APIs 读取与屏幕等价的内部研究与组合状态。
 - 采集分析决策流：投研主干拆为采集（gather）、分析（analyze）与决策（decide）三段；以韩国半导体与 AI 资讯子模块为例，按 MCP/CLI 抓取、过滤韩国 NBA 等噪声、翻译提炼、对照 `c_internal` 校验、提出更新五步串联。
 
 ## 四色执行器与生产图谱爬坡

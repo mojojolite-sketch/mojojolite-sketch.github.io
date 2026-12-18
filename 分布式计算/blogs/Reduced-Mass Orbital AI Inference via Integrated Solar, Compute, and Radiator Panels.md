@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 观点
 
-- 观点：Stephen Gaalema 等人提出的 ISCR（光伏/计算/均温板三合一）面板通过去桁架承力在纸面上将 16 MW 算力星整星比功率抬升至 >100 kW/吨（150 公吨，9.375 kg/kW）并把芯片结温压在 40°C 以规避 HBM4 高温热墙，但 40°C 低温辐射黑体上限（单面 <491 W/m²）叠加向阳太阳热流面临极紧的净排热缺口，尚不足以推翻航天发射经济硬约束。
-- 定义：面向晨昏太阳同步轨道（SSO）的模块化集成面板架构（Integrated Solar, Compute, and Radiator），以 1–4 m² 均温板自身刚度直接承载光伏电池与计算芯片。
-- 背景与归属：Stephen Gaalema（前 Black Forest Engineering / Luminar）、Samuel Indyk 与 Clinton Staley（University of Austin / UATX 科学学院院长）于 2026-04-09 提交的预印本 arXiv:2604.07760；纠正上游误标为 UPenn Igor Bargatin（其论文为系留绳架构 arXiv:2512.09044）。
+- 观点：Stephen Gaalema 等人提出的 ISCR（光伏/计算/均温板三合一）面板借去桁架承力在纸面上将 16 MW 算力星整星比功率抬至 >100 kW/吨（150 公吨，9.375 kg/kW）并将芯片结温压至 40°C 避开 HBM4 热墙，但 40°C 黑体辐射上限（单面 <491 W/m²）叠加向阳太阳热流面临极紧排热缺口，尚难推翻发射经济约束。
+- 定义：面向晨昏太阳同步轨道（SSO）的集成面板架构（Integrated Solar, Compute, and Radiator，arXiv:2604.07760）。
+- 背景与归属：Stephen Gaalema、Samuel Indyk 与 Clinton Staley（UATX）2026-04-09 预印本，纠正上游误标为 UPenn Igor Bargatin（arXiv:2512.09044）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1: Efficiency vs. Temperature for three low mass solar cell technologies acros…](assets/auto_pdf_5fc4fdcc_fig1.webp)
@@ -45,21 +45,21 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 ![原论文 p.10 · Figure 9: ISCR ODC Communications architecture — inter- satellite links between orbi…](assets/auto_pdf_5fc4fdcc_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
-## ISCR 面板架构、16 MW 推理规模与 40°C 热平衡核查
+## ISCR 面板架构、16 MW 规模与 40°C 热平衡核查
 
-ISCR 针对传统分体式卫星靠重型桁架承载导致比功率 <100 W/kg 的瓶颈，基准取单块 1 kW、约 2.9 m² 面板，面板级比功率标称 500 W/kg；计入展开机构与轨道维持后，整星 16 MW / 150 公吨由 16,000 块面板拼成 20 m × 2,200 m（44,000 m²）阵列，号称可折叠装入单发 SpaceX Starship 整流罩，整星比功率 106.7 kW/吨。低结温 40°C（313.15 K）旨在规避 85°C–105°C 降频与漏电：每 512 块面板子阵列运行 500,000 token 上下文、128 层纯推理 LLM，支持 256 路并发且单路 553 tokens/sec/session，整星 31 个子阵列（15,872 块）并发 >7,900 路（7,936 路）。
+ISCR 以 1–4 m² 均温板刚度直接承载光伏与芯片，基准取单块 1 kW（~2.9 m²，面板级 500 W/kg）；整星 16 MW / 150 公吨由 16,000 块面板拼成 20 m × 2,200 m（44,000 m²）阵列，号称可折叠装入单发 SpaceX Starship，整星比功率 106.7 kW/吨。每 512 块子阵列运行 500,000 token 上下文、128 层纯推理 LLM（256 路并发，553 tokens/sec/session），31 个子阵列（15,872 块）并发 7,936 路。
 
-本工作台核查发现两处关键物理边界：其一，面板级 500 W/kg（2.0 kg/kW）与整星 106.7 kW/吨（9.375 kg/kW）相差 4.7 倍，说明铰链、母线、推进剂与辅材仍占整星干重 79%，不可用面板级指标外推星座吨位；其二，按斯蒂芬-玻尔兹曼定律，40°C（发射率 0.90）单面极限净辐射仅 491 W/m²，而在 2.75 m²/kW 共面面板上，芯片废热已占 364 W/m²，向阳面未转电的太阳吸收热流另注约 776 W/m²，即便双面排热（理论上限约 982 W/m²）并扣减地球红外与反照回流（150–200 W/m²），全共面直照下净排热高度吃紧，强依赖光谱选择性涂层或背面主导倾角设计。
+本工作台核查发现两项物理边界：其一，面板级 500 W/kg（2.0 kg/kW）与整星 106.7 kW/吨（9.375 kg/kW）差 4.7 倍，铰链、母线与推进剂仍占干重 79%；其二，40°C（发射率 0.90）单面极限辐射仅 491 W/m²，而 2.75 m²/kW 共面面板废热占 364 W/m²、未转电太阳热流另注 ~776 W/m²，即便双面排热（~982 W/m²）扣减地球红外/反照回流（150–200 W/m²），全共面直照下净排热高度吃紧，强依赖光谱选择性涂层或背面倾角设计。
 
-| 轨道散热流派 | 面积与结温策略 | 整星比功率 / 质量 | 突出工程风险 |
+| 流派 | 面积与结温策略 | 整星比功率 / 质量 | 突出风险 |
 | --- | --- | --- | --- |
-| Gaalema ISCR（arXiv:2604.07760） | 2,750 m²/MW，芯片 40°C | 106.7 kW/吨（9.375 kg/kW） | 20×2,200 m 柔性刚度、微陨石击穿与 40°C 排热余量紧 |
-| SpaceX StarMind 高温刀锋 | ~914 m²/MW，辐射 335–353 K | 目标 75–100 kW/吨（10–13.3 kg/kW） | 紧贴 HBM4 85°C–95°C 漏电与刷新热墙 |
-| Turyshev JPL（arXiv:2604.27197） | 2,500 m²/MW，辐射 ~300 K | 17–29 kW/吨（34–59 kg/kW） | 传统冗余过重，发射+制造预算难以商业闭合 |
+| Gaalema ISCR（2604.07760） | 2,750 m²/MW，芯片 40°C | 106.7 kW/吨（9.375 kg/kW） | 2.2 km 柔性刚度、微陨石与排热余量紧 |
+| SpaceX StarMind 高温刀锋 | ~914 m²/MW，335–353 K | 75–100 kW/吨（10–13.3 kg/kW） | 紧贴 HBM4 85–95°C 漏电与刷新热墙 |
+| Turyshev JPL（2604.27197） | 2,500 m²/MW，~300 K | 17–29 kW/吨（34–59 kg/kW） | 传统冗余过重难商业闭合 |
 
 ## 交叉核查与口径边界
 
-本工作台核查确认主体署名已更正为 Gaalema、Indyk 与 Staley（UATX），而非 Bargatin 团队；论文假设芯片、光伏与均温板全部全定制开发，未核算定制 NRE 成本、2.2 公里阵列片间光互连延迟及 5 年替换经济性。本工作台推断，ISCR 证明了低温大面积路线在避开 HBM 热墙上的理论潜力，但离全栈工程闭合仍有漫长距离。
+本工作台核查确认作者已更正为 Gaalema、Indyk 与 Staley（UATX），与 Bargatin 系留绳论文无关；未核算全定制 NRE、2.2 km 光互连延迟及 5 年替换成本。本工作台推断，ISCR 展示了避开 HBM 热墙的理论路径，但距全栈工程闭合仍有漫长距离。
 
 ---
 

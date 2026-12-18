@@ -37,6 +37,20 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 - 定义：arXiv:2611.17060 提出的物理 AI 环境与行为联合采集复用框架，结合手持 LiDAR 扫描与头戴全局快门四目录制，支撑 Real-to-Sim、重定向、虚拟遥操与长程轨迹生成。
 - 背景与归属：Ropedia Research Team（Hao Li、Zhaoxi Chen、Fangzhou Hong，顾问 Ziwei Liu）2026-11-12 发布，衔接自研 Xperience-10M、Holi-World 与 SpatialBench，具备确立行业基准品牌的叙事动机。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1 | Ropedia Xperience 2 overview. The pipeline can register egocentric HOMIE r…](assets/auto_pdf_504378c6_fig1.webp)
+![原论文 p.3 · Figure 2 | From composite-scene modalities to robot data. Left: scene assets from the…](assets/auto_pdf_504378c6_fig2.webp)
+![原论文 p.4 · Figure 3 | Overview of data collection. (a) Before capture, each scene (Level 1) is a…](assets/auto_pdf_504378c6_fig3.webp)
+![原论文 p.6 · Figure 4 | Tasks by scene and action in the collection inventory. (a, b) Number of ta…](assets/auto_pdf_504378c6_fig4.webp)
+![原论文 p.7 · Figure 5 | Egocentric recordings registered into 3D Gaussian scene scans. Top: synchr…](assets/auto_pdf_504378c6_fig5.webp)
+![原论文 p.10 · Figure 6 | QC decisions and released-scene composition. Of 1,610 completed, graded s…](assets/auto_pdf_504378c6_fig6.webp)
+![原论文 p.10 · Figure 7 | Released scene grades, Delete decisions, and collection sites. Left: coun…](assets/auto_pdf_504378c6_fig7.webp)
+![原论文 p.14 · Figure 8 | Real-to-sim conversion of a scanned scene. (a) The converted simulator sc…](assets/auto_pdf_504378c6_fig8.webp)
+![原论文 p.15 · Figure 9 | Human-robot retargeting in a 3D scan. Left: one frame of a HOMIE recordin…](assets/auto_pdf_504378c6_fig9.webp)
+![原论文 p.16 · Figure 10 | Virtual teleoperation in a converted scene. (a) The operator setup, with…](assets/auto_pdf_504378c6_fig10.webp)
+![原论文 p.16 · Figure 11 | Long-horizon trajectory generation. Rollouts of one eight-subtask task i…](assets/auto_pdf_504378c6_fig11.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 双设备技术底座、1,589 场景质检与三大基准
 
 1. 问题起点与双设备硬参：前沿模型直出控制仍脆——GPT-6 Astra 在 42 任务 RoboDojo 均成功率 22.48%，RxR 指令跟随 92 %、HM3D 目标搜索 82 %，但跨 3 平台 11 次插头插拔 0 成功、23 次导航仅 9 成功。Ropedia 采用两阶段解耦采集：HESAI KOSMO 手持 LiDAR（2 鱼眼 + 2 广角，卷帘快门，无 IMU/音频）先扫静态环境并生成 COLMAP 位姿、Mesh 与 3DGS；Ropedia HOMIE Gen2 头戴四目全局快门相机（2 前 + 2 后，50 µs 硬件同步，200 Hz IMU，4 声道音频，1920x1088 重投影误差 <0.5 px，前视针孔裁为 1452x824、双目深度 480x272）再录人类操作，输出 30 Hz SLAM 位姿、21 关节 MANO 手姿、EgoAllo 推算 52 关节 SMPL-H 全身动作及 LMM 三层级语义标注。配准链路以 SIFT + RANSAC + PnP 升维再经鲁棒 Umeyama 求解变换矩阵 S，PASS 要求中位误差 <=5 cm、P90 <=12 cm、重力偏差 <=2 度、ICP <=10 cm 且 <=2 度，FAIL 为定位 <8 帧或 P90/ICP >30 cm，且单次全局变换无法修正局部 SLAM 漂移。

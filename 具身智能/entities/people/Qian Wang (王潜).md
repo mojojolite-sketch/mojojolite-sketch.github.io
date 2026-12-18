@@ -45,7 +45,7 @@
 
 关联文章：[《自变量机器人 WALL-OSS-1.0 全栈拆解：XR Harness 三层框架、XInfer 15 ms 推理与旗舰真机缺口》](../../blogs/%E5%85%B7%E8%BA%AB%E8%A1%8C%E4%B8%9A%EF%BC%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E6%9D%A5%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E9%80%9A%E7%94%A8%E6%99%BA%E8%83%BD%E6%97%B6%E5%88%BB.md)
 
-> 追查结论摘要：观点：X Square Robot（自变量机器人）此次发布的实质工程进展在于可复现的轻量化基础设施链路（XR Harness 三层解耦 + XInfer 将 2B Nano 单卡延迟压至 15.1–20.1 ms 与 2,231 parcels/h），但旗舰权重、训练数据量与商业定价未披露且 4B Lite 仅限仿真，将其定性为「通用智能时刻」缺乏真机一手实证。
+> 追查结论摘要：观点：自变量机器人（X Square Robot）此次发布的扎实进展在于可复现的轻量化交付栈（XR Harness 三层解耦 + XInfer 将 2B Nano 单卡延迟压至 15.1–20.1 ms、分拣 2,231 parcels/h），但旗舰权重、训练数据量与商业定价未披露且 4B Lite 仅限仿真，距通用智能尚缺真机实证。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

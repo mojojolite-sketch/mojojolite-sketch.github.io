@@ -32,12 +32,13 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "cow_storage_fork", "
 
 ## 观点
 - 观点：Dropbox 以 \$350M 全现金收购多云对象存储新锐 Tigris Data，借其“存储随计算迁移”零出站费架构与 O(1) 零拷贝分叉能力，切入 DBX Agent Cloud 三层楔子；实测显示 Tigris 小对象读写显著快于 AWS S3 与 Cloudflare R2，但官方 YCSB 宣传页因误贴 R2 写入行将读性能优势从约 25 倍夸大至 86.6 倍。
-- 定义：零拷贝桶分叉（Zero-Copy Bucket Forking）指基于不可变预写日志（WAL）与倒序 64 位纳秒时间戳，在不复制底层数据块的情况下瞬间派生可独立读写的对象存储分支，服务于多 Agent 沙盒并行试错。
-- 背景与归属：本文综合 2026 年 11 月 5 日宣布、11 月 17 日交割的 Dropbox（NASDAQ: DBX）收购 Tigris 交易文件、Dropbox Q3 财报、Tigris 架构文档及 YCSB 基准报告复核，归属 AI 应用与开发工具赛道。
+- 定义：零拷贝桶分叉（Zero-Copy Bucket Forking）指基于不可变 WAL 与倒序 64 位纳秒时间戳，不复制底层块即可瞬间派生独立对象存储分支。
+- 背景与归属：综合 2026-11 交割的 Dropbox（DBX）收购 Tigris 交易文件、Q3 财报、架构文档及 YCSB 基准复核。
 
-![AI 时代对象存储架构对决：Tigris（\$350M 并入 Dropbox）vs AWS S3 vs Cloudflare R2（附 YCSB 小对象实测数据）](assets/tigris_vs_cloud_storage_matrix.svg)
 
 ## 交易账本与 DBX Agent Cloud 三层战略
+
+![AI 时代对象存储架构对决：Tigris（\$350M 并入 Dropbox）vs AWS S3 vs Cloudflare R2（附 YCSB 小对象实测数据）](assets/tigris_vs_cloud_storage_matrix.svg)
 - 交易与团队背景：Tigris 创立于 2021 年，由前 Uber 基础设施工程师 Ovais Tariq、Himank Chaudhary 与 Yevgeniy Firsov 联合创办，此前累计融资 \$25M–\$32M（Spark、a16z、Basis Set 参投），本次以 \$350M 全现金并入 Dropbox，交割历时仅 12 天。
 - 种子客户基础：并购前 Tigris 已在 AI 推理与云原生开发者圈层站稳脚跟，典型客户包括多模态推理平台 Fal、云应用平台 Railway 与边缘算力平台 Fly.io，验证了跨区低延迟对象存储的真实刚需。
 - 母公司现金牛底座：Dropbox 2026 Q3 营收 \$637.3M（同比增 0.5%）、ARR \$2.555B（增 0.8%）、付费用户 1,820 万、ARPU \$138.76，GAAP 毛利率高达 80.6%、Non-GAAP 营业利润率 42.2%、单季自由现金流超 \$300M、在手现金 \$1.142B，主业增速见顶倒逼其向 AI 基础设施转型。
@@ -54,6 +55,8 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "cow_storage_fork", "
 - 千万级小对象加载实测：在 Oracle Cloud 运行 1,000 万条 1 KB 对象 Load 负载，Tigris 耗时 6,710.7 秒（1,490.2 ops/s，P90 延迟 35.9 ms），快于 AWS S3 的 8,826.4 秒（1,133 ops/s），更大幅甩开 R2 的 72,063 秒（138.8 ops/s）。
 - 混合读写实测对比：在 100 万次 80% 读 / 20% 写混合负载中，Tigris 读达 3,309.8 ops/s（P90 7.867 ms）、写达 828.1 ops/s（P90 16.543 ms）；同期 S3 读 891.5 ops/s（P90 42.047 ms）、写 223.6 ops/s，R2 写仅 42.6 ops/s（P90 680.959 ms）。
 - 86.6 倍横幅纠偏：本工作台核查发现，Tigris 官方博客 Table 3 误将 R2 写入行（42.6 ops/s、P90 680.959 ms）复制进读取表，据此打出“比 R2 快 86.6 倍”的标题；但同文正文明确写明 R2 实际读吞吐约 170 ops/s、P90 超 199 ms，真实读延迟优势约为 25 倍。
+
+- 协同兑现路径：Dropbox 依托自建 Magic Pocket 裸金属对象存储体系具备显著的单位存储成本优势，叠加 Tigris 面向多云与 AI 推理开发者的低延迟全局路由及零出站费接口，有望在多 Agent 沙盒状态管理层切出差异化入口，但其商业兑现仍取决于大客户 L3 迁移速度。
 
 ## 交叉核查与口径边界
 - 财务与功能盲区：本工作台核查确认，Tigris 独立 ARR 及并表对 Dropbox 80.6% 毛利率的稀释幅度要待 2027 年 2 月财报方会披露；另 Bucket Forking 目前仅支持 Standard 存储层且仅限新建桶开启。

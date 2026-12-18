@@ -31,9 +31,9 @@ origin_domain: "sec"
 
 ## 观点
 
-- 观点：Situational Awareness LP 在 2026 年 7 月因撤除 Q1 半导体看跌期权对冲并叠加超 10 倍融资杠杆遭遇 -67% 回撤及约 \$16B 仓位折价强平后，Q3 将 13F 总市值收缩 92.2% 至 \$1.58B 并把 66.3% 敞口切换为全额预付看涨期权，切断了主经纪商二次强平链条，但占 27.9% 且持股 21.1% 的 SHAZ 普通股在 Q4 仍录得约 -\$280M 账面浮亏。
-- 定义：Leopold Aschenbrenner 管理的私募对冲基金（SEC CIK 0002045724）在 2026 年 Q1–Q3 公开美股仓位从「对冲多空」→「纯现货高杠杆」→「看涨期权锁风险」的三次结构转型。
-- 背景与归属：综合 Situational Awareness LP Q1–Q3 2026 SEC Form 13F-HR（Q3 2026-11-16 提交）、2026-09-17 SHAZ Schedule 13D/A（共同申报人含 Saf AI GP LP 与 Carl Shulman）及 7 月清算与 Q4 股价核验档案。
+- 观点：Situational Awareness LP 7 月因撤除半导体 Put 对冲叠加超 10 倍杠杆遭 -67% 回撤及约 \$16B 折价强平，Q3 将 13F 收缩 92.2% 至 \$1.58B 并把 66.3% 切为预付看涨期权切断二次强平链条，但 SHAZ 普通股 Q4 仍浮亏约 -\$280M。
+- 定义：Leopold Aschenbrenner 管理的对冲基金（CIK 0002045724）2026 Q1–Q3 美股仓位三次结构转型复盘。
+- 背景与归属：综合 Q1–Q3 2026 Form 13F-HR、SHAZ 13D/A 及 7 月清算与 Q4 股价核验。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_dea83f08_fig1.webp)

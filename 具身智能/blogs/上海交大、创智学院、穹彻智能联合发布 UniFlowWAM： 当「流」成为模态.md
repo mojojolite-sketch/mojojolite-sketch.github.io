@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：上海交通大学 MVIG 实验室、上海创智学院与穹彻智能联合推出 UniFlowWAM，在 MMDiT 中为 3D 场景流增设独立专家分支并配合十目标角色网格训练，部署时无需深度相机或流提取即可零流推理，将 ALOHA 真机四任务均值拉升至 87.0%（超 π0.5 18.5 个百分点），但仍限于单任务独立微调与 1,200 小时流中训规模。
-- 定义：本篇拆解论文 arXiv:2610.30991 的三专家 MMDiT 架构、MotionCrafter 4D VAE 编码选择、十目标训练范式，以及 RoboCasa-GR1、LIBERO-Plus 与真机消融表现。
-- 背景与归属：论文由 Jialin Tian、Zhuofan Li 等主笔、卢策吾与杨立辛指导，于 2026 年 10 月 22 日发布，署名涵盖 MVIG@SJTU、Shanghai Innovation Institute 与 Noematrix（穹彻智能），经本工作台核查整理。
+- 观点：上海交大 MVIG、上海创智学院与穹彻智能联合提出 UniFlowWAM，在 MMDiT 中为 3D 场景流增设独立专家并配合十目标训练，部署时无需深度相机即可零流推理，将 ALOHA 真机四任务均值拉至 87.0%（超 π0.5 18.5 个百分点），但仍限于单任务微调与 1,200 小时中训。
+- 定义：拆解 arXiv:2610.30991 的三专家 MMDiT、MotionCrafter 4D VAE、十目标范式及 RoboCasa-GR1、LIBERO-Plus 实测。
+- 背景与归属：论文由 Jialin Tian、Zhuofan Li 等主笔、卢策吾与杨立辛指导，2026-10-22 发布，署名 MVIG@SJTU、SII 与 Noematrix（穹彻智能）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1. UniFlowWAM overview: UniFlowWAM couples visual features, scene-level 3D flo…](assets/auto_pdf_40c92157_fig1.webp)

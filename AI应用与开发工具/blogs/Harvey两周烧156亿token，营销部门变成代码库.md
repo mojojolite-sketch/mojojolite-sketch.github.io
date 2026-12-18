@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 ## 规范前置与设计管线重构
 
-- 分层品牌约束：团队用分层 `AGENTS.md` 固化品牌视觉与文案规则（Ink/Ivory 配色与 Harvey Serif/Sans 字体体系），让 Agent 在生成前即受硬性规范约束，而非事后人工返工。
+- 分层品牌约束：团队用分层 `AGENTS.md` 固化品牌视觉与文案规则（Ink/Ivory 配色与 Harvey Serif/Sans 字体体系），让 Agent 在生成前即受硬性规范约束，避免事后人工返工。
 - 放弃 HTML 转向 Figma：团队曾尝试用 HTML/Pretext 生成宣传资产，但因浏览器字体上升/下降部留白（ascent/descent padding）难以精确控制，最终转向支持字高/基线裁切（cap height/baseline trim）与悬挂标点的 Figma。
 - 全局资产组件化：建立 `Product Map` 与 `Motion Primitives` 两个全局 Figma 库，将产品界面节点与标准动效原语抽象为 Agent 可调用的积木块。
 - 故事板即 PRD：直接在 Figma Motion 中以故事板充当产品需求文档，支持批量消化 50 条评审评论，并结合鼓点均衡（drumbeat EQ）对齐音画节奏。

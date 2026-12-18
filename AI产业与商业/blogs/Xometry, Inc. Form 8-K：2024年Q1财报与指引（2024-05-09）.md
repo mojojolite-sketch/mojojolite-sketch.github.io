@@ -27,13 +27,11 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/2b8c639021e8c88dcf47124b6f0aeee944cb7d41f6cc13df39966e587589f023) · 固定材料版本 `digest-material-2b8c639021e8c88dcf47124b6f0aeee944cb7d41f6cc13df39966e587589f023@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017024056270/xmtr-20240509.htm)
 
 ## 观点
-- 观点：Q1毛利率==32.0%==，亏缩37%，==大客兑现杠杆==。
-- 定义：SEC Form 8-K报营收\$122.7M(+16%)，Q2\$127–129M。
-- 背景与归属：Xometry, Inc. SEC EDGAR法定自披。
+- 观点：==Xometry 24Q1 毛利率 32.0%、亏缩 37%==，大客兑现杠杆。
+- 背景与归属：24-05-09 SEC Form 8-K，SEC EDGAR（CIK 0001657573）自披。
 
-## 核查
-- 买家58,504(+32%)→大客1,381(+25%)→==平台\$107.2M(+24%)==；EBITDA-\$7.5M，净亏\$16.6M，服务-17%。
-- 本工作台核查CIK 0001657573 Archives、Investor Relations Official Releases：无Siemens/METR/INTUIT INC。
+## 财务与核查
+Xometry, Inc. 按需制造平台（Archives，Investor Relations Official Releases）。营收 \$122.7M(+16%)，买家 58,504(+32%)，大客 1,381(+25%)，平台 \$107.2M(+24%)，服务 -17%；EBITDA -\$7.5M，净亏 \$16.6M，Q2 \$127–129M。本工作台核查：仅摘要。
 
 ---
 

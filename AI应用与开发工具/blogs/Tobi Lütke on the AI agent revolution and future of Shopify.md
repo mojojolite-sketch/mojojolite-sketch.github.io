@@ -28,10 +28,9 @@ origin_domain: "press"
 
 ## 观点
 
-- 观点：Shopify CEO 兼 Meta 董事 Tobi Lütke 在多伦多专访中揭示了 Agentic Commerce 与企业 AI 落地的两项硬约束——前端个人购物智能体无法凭空征收 2% 交易抽成，商业价值仍归集于干净商户目录与免密支付令牌底座（Shopify Catalog + Shop Pay / Stripe Link）。
-- 观点延伸：同时上市公司高管与企业高敏工作流正因云端隐私边界被迫转向私有机架（如本地 Dell GB300）或硬件级隔离沙盒。
-- 定义：本文拆解 Alex Heath（Sources，2026-10-28）对 Tobi Lütke 长达 1 小时 24 分钟的一对一专访，交叉核查开放商户路由与 Amazon 封闭聚合商分叉、OpenAI/Stripe 协议栈博弈及 Shopify Reflexive AI 组织治理。
-- 背景与归属：原访谈录制于 Shopify 多伦多总部（含 96,737 字符逐字稿，由 Hyperagent、Atlassian、Granola、Mercury Books 与 Framer Pro 赞助；Alex Heath 披露近期兼任 VC）；Lütke 同时身兼强控制权创始人与 Meta 董事双重身份。
+- 观点：Shopify CEO 兼 Meta 董事 Tobi Lütke 专访揭示两项硬约束：前端购物智能体无法凭空征收 2% 交易抽成，价值仍归集于干净商户目录与免密支付令牌（Shopify Catalog + Shop Pay / Stripe Link）；同时企业高敏工作流正因云端隐私边界转向私有机架（如本地 Dell GB300）或硬件隔离沙盒。
+- 定义：拆解 Alex Heath（Sources，2026-10-28）对 Tobi Lütke 84 分钟专访，核查开放路由与 Amazon 聚合商分叉、OpenAI/Stripe 协议博弈及 Reflexive AI 治理。
+- 背景与归属：录于 Shopify 多伦多总部（96,737 字符逐字稿，Hyperagent/Atlassian/Granola 等赞助；Alex Heath 兼任 VC）；Lütke 兼具创始人与 Meta 董事身份。
 
 ## Agentic Commerce：开放商户目录对抗聚合商防线
 

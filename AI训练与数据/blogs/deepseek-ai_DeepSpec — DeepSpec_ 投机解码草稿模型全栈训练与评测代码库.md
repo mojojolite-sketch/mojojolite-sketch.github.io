@@ -33,6 +33,15 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "autoregre
 - 定义：DeepSpec 是面向投机解码的 MIT 开源训练评测代码库，通过半自回归草稿架构与置信度前缀调度缓解并行草稿后缀衰减并提升线上吞吐。
 - 背景与归属：DeepSeek-AI 团队于 GitHub 与 arXiv 同步发布；利益披露为其自研推理加速方案的开源生态建设。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.5 · Figure 1 | The DSpark architecture and decoding cycle. Given prompt tokens ABC , the…](assets/auto_pdf_da5c0cbc_fig1.webp)
+![原论文 p.12 · Figure 2 | Position-wise conditional acceptance. We report the empirical conditional…](assets/auto_pdf_da5c0cbc_fig2.webp)
+![原论文 p.13 · Figure 3 | Effect of drafter depth. With proposal length fixed, DSpark’s performance…](assets/auto_pdf_da5c0cbc_fig3.webp)
+![原论文 p.13 · Figure 4 | Effect of proposal length and latency overhead. DSpark consistently outpe…](assets/auto_pdf_da5c0cbc_fig4.webp)
+![原论文 p.15 · Figure 5 | Confidence threshold sweep. A threshold of 0 corresponds to standard fixe…](assets/auto_pdf_da5c0cbc_fig5.webp)
+![原论文 p.15 · Figure 6 | The Reliability Diagram on Alpaca Dataset. While the raw confidence estim…](assets/auto_pdf_da5c0cbc_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 全栈训练管线与存储开销
 
 DeepSpec（GitHub 已获约 7.4k Stars、709 Forks，采用 MIT 协议）按顺序串联数据制备、草稿训练与离线评测三个阶段，支持团队针对自定义提示分布与目标模型端到端复现投机解码训练。

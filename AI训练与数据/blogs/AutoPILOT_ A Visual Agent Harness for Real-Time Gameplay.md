@@ -31,11 +31,18 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 - 观点：AutoPILOT 将视觉智能体从单步按键重构为「运行时编写闭环 Python 控制器 + 事件唤醒接管」，在 AFK-Bench 120 款游戏上将实时胜率翻倍且成本压至五分之一，开源 DeepSeek-V4.1-Flash（39.2%）正面击败单步脚手架下的 GPT-6.1 Sol（38.3%）。
 - 定义：UIUC 与 Georgia Tech 提出的无训练三模时序委派视觉脚手架（arXiv:2611.28202v2），支持单步原语、开环宏与 120 秒沙箱闭环控制器动态切换。
-- 背景与归属：UIUC（Mark Zhao、Tong Zhang、Huan Zhang 等）联合 Georgia Tech 与 Northwestern 完成，属无训练推理调度评测。
+- 背景与归属：UIUC（Mark Zhao、Tong Zhang、Huan Zhang 等）与 Georgia Tech、Northwestern 完成。
+
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1 Existing harnesses vs. AutoPILOT on Praxis Fighter X in real time. (a) Exist…](assets/auto_pdf_001ae372_fig1.webp)
+![原论文 p.6 · Figure 3 The three environment types of AFK-Bench. Each row shows three of the 40 gam…](assets/auto_pdf_001ae372_fig3.webp)
+![原论文 p.9 · Figure 4 Recovery, model-call budget, generation speed and cost. (a) Success within k…](assets/auto_pdf_001ae372_fig4.webp)
+![原论文 p.11 · Figure 5 Low vs. high reasoning effort (AutoPILOT and VISTA, real time). Overall suc…](assets/auto_pdf_001ae372_fig5.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 三模委派与 AFK-Bench 双时钟实测
 
-单步脚手架 VISTA 中位调用延迟达 6.1 秒（GPT-6.1 Sol 低推理），画面即陈旧且耗尽 100 次上限。AutoPILOT 结合 `act`、`run_macro` 与 120 秒闭环 `python` 控制器（0.4s 步频，六类 Wake Events），在 AFK-Bench（敌对/良性/回合制各 40 款）领先：
+VISTA 中位延迟 6.1s（GPT-6.1 Sol），画面陈旧且触 100 次上限。AutoPILOT 结合 `act`、`run_macro` 与 120s `python` 控制器（0.4s 步频，6类Wake Events）在 AFK-Bench 领先：
 
 | 模型（低推理） | 脚手架（实时） | 敌对实时 | 良性实时 | 回合制 | 综合胜率 |
 | --- | --- | --- | --- | --- | --- |
@@ -47,7 +54,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 ## 交叉核查与口径边界
 
-本工作台核查确认敌对实时首局胜率仅 11.7%，2D 色彩阈值难迁 3D 遮挡，5 款模型仅跑 1 种子。本工作台推断，慢思考编译器配闭环代码正重塑实时智能体。
+本工作台核查：敌对首局胜率仅 11.7%，2D 阈值难迁 3D，5 模型仅 1 种子。本工作台推断：慢思考配闭环代码正重塑实时智能体。
 
 ---
 

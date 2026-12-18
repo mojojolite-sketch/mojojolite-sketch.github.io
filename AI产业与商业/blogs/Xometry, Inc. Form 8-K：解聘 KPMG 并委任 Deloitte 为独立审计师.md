@@ -27,15 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/c8dab3a4805c4ce2aef9e7a5a7a0c17c7bd7f15bad935250709b4428b354ab05) · 固定材料版本 `digest-material-c8dab3a4805c4ce2aef9e7a5a7a0c17c7bd7f15bad935250709b4428b354ab05@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025035147/xmtr-20250303.htm)
 
 ## 观点
-- 观点：Xometry, Inc. 改聘 Deloitte，==无分歧或保留意见==。
-- 定义：SEC Form 8-K 载3日解聘 KPMG、委任 Deloitte。
-- 背景与归属：SEC EDGAR，CIK 0001657573 自报。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K（4.01/9.01），宣布 2025-03-03 解聘 KPMG 并委任 Deloitte 为独立审计师，无会计分歧或保留意见。
+- 定义：4.01 为审计师变更披露，Deloitte 待完成接任程序。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 事实核对
-|实体|事件/机制|量化口径|边界|
-|---|---|---|---|
-|KPMG|3月3日解聘→4日退任|FY23–24无保留无分歧|3月7日4.01/9.01；Thomas 缺陷2023底整改；Ex 16.1 同意|
-|Deloitte|3日委任→接任|待客户接受|无预先咨询；Archives/Official Releases/Investor Relations，本工作台核查不含 INTUIT INC|
+## 交叉核查与口径边界
+- 本工作台核查：KPMG 对 FY23–24 出具无保留意见并签 Ex 16.1；Thomas 内控缺陷 2023 底整改。
 
 ---
 

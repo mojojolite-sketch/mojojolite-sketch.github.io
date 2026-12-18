@@ -28,16 +28,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/454605a592ce565a88df5d18d0e3eaff6d8339278cec38ea725ef363c14c894f) · 固定材料版本 `digest-material-454605a592ce565a88df5d18d0e3eaff6d8339278cec38ea725ef363c14c894f@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526065196/xmtr-20260220.htm)
 
 ## 观点
-- 观点：总裁升 CEO、创始人转执行董事长，==聚焦产品增长==。
-- 定义：SEC Form 8-K 披露交接，2026-07-01 生效，扩至7席。
-- 背景与归属：Xometry, Inc. SEC EDGAR Archives 披露。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K 宣布 2026-07-01 起总裁 Sanjeev Singh Sahni 升任 CEO 兼董事，创始人 Randolph Altschuler 转执行董事长，董事会 6 扩 7 席。
+- 定义：平滑接班，创始人抓合作、新 CEO 抓增长。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 变更
-|实体|机制|口径|边界|
-|---|---|---|---|
-|Sanjeev Singh Sahni|CEO 兼董事→增长|07-01|薪酬待补|
-|Randolph Altschuler|转执行董事长→合作|留任|CIK 0001657573|
-|Fabio Rosati|首席独立董事|6扩7席|本工作台核查:无 INTUIT INC/Siemens AG|
+## 交叉核查与口径边界
+- 本工作台核查：Fabio Rosati 任首席独立董事；新 CEO 薪酬待查原件。
 
 ---
 

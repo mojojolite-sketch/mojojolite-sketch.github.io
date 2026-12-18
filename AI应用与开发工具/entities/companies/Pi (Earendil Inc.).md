@@ -40,7 +40,7 @@
 
 关联文章：[《T3 Code vs Orca 架构路线对照：极薄事件溯源控制面 vs 全栈 ADE 工作台（附 Pi / Herdr 迁移体感）》](../../blogs/T3%20Code%20vs%20Orca%EF%BC%9A%E5%90%8C%E6%A0%B7%E6%98%AF%E2%80%9C%E7%AE%A1%E4%B8%80%E7%BE%A4%E7%BC%96%E7%A8%8B%20Agent%E2%80%9D%EF%BC%8C%E5%AE%83%E4%BB%AC%E6%8A%BC%E6%B3%A8%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%9C%AA%E6%9D%A5.md)
 
-> 追查结论摘要：观点：同为本地多编程 Agent 管理层，T3 Code 与 Orca 押注相反未来——T3 Code 把自己削薄为确定性的事件溯源控制面（Server + Typed RPC + 隐藏 Git ref 回滚），换取极速跨端审批；Orca 收编 Chat UI、Monaco、浏览器与多代理 DAG 为全栈 ADE，但 Orchestration 仍处 Experimental 命令行阶段。
+> 追查结论摘要：观点：同为本地多编程 Agent 管理层，T3 Code 削薄为事件溯源控制面（Server + Typed RPC + 隐藏 Git ref 回滚）换取极速跨端审批；Orca 收编 Chat UI、Monaco 与多代理 DAG 为全栈 ADE，但 Orchestration 仍处 Experimental 阶段。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

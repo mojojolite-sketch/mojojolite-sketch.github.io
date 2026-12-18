@@ -72,7 +72,7 @@
 
 关联文章：[《Dassault Systèmes SOLIDWORKS Blue Tokens 定价与 Q3 2026 业绩拆解：工业软件按量计费边界与隐私权衡》](../../blogs/Solidworks%20AI%E5%8A%A9%E6%89%8BToken%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%EF%BC%8C%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E9%9A%BE%E9%81%93%E4%BB%A5%E5%90%8E%E6%8C%89%E7%94%A8%E9%87%8F%E6%94%B6%E8%B4%B9%EF%BC%9F.md)
 
-> 追查结论摘要：观点：Dassault Systèmes 借 Blue Tokens（25,000 枚年度包 \$1,250，单枚 \$0.05）将三大 Virtual Companions 引入 800 万+ SOLIDWORKS 用户，开启「席位订阅 + AI 结果扣费」双轨试验，但单次技能价目未明、仍处 Early Access 且严禁抓客户数据训练，短期对 €6.4B 体量的营收拉动有限。
+> 追查结论摘要：观点：Dassault Systèmes 借 Blue Tokens（25,000 枚年度包 \$1,250，单枚 \$0.05）把三大 Virtual Companions 引入 800 万+ SOLIDWORKS 工程师，开启「席位订阅 + AI 结果扣费」双轨试验，但单次技能价目未明、仍处 Early Access 且严禁抓客户数据训练，短期对 €6.4B 体量拉动有限。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

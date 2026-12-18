@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 ## 交叉核查与口径边界
 
 - 本工作台核查：Issue #237 显示父会话轮次隔离与工作区指令排除属两项独立门禁，仅 Claude Code 实现 omitClaudeMd 脱敏；Dave Rensin 概念原文在 Medium 返回 403 未取回全文，且 TESTING.md 仅含 frontmatter 与链接校验，无对比单线程自审在返工率、缺陷密度或 Token 成本上的消融数据。
-- 本工作台推断：Phases 1–4 写边界仅为流程约定而非代码拦截，团队引入时应结合多代理调用开销，在 5 阶段全流程 egm-review 与轻量快通道 egm-lite 间划清任务门槛。
+- 本工作台推断：Phases 1–4 写边界仅为流程约定，尚未构成代码层硬拦截，团队引入时应结合多代理调用开销，在 5 阶段全流程 egm-review 与轻量快通道 egm-lite 间划清任务门槛。
 
 ---
 

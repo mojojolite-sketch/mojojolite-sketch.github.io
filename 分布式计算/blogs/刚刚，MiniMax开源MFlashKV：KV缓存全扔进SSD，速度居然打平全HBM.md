@@ -28,27 +28,37 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 [本地原件归档](../../../raw/e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba) · 固定材料版本 `digest-material-e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba@1` · [一手原站](https://github.com/MiniMax-AI/MFlashKV) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/iRcUqM8pmK4M2zQzw1HCJg)
 
 ## 观点
-
-- 观点：MFlashKV 将稀疏注意力的「何时选块」与「选块粒度」转化为联合训练变量，以约 420B token 续训与 14.2 倍 Softmax Pool FP4 压缩换取 1.5 层确定性异步读盘窗口，首次令分布式 NVMe SSD 脱离主机 DRAM 并在 1,920 并发跑出全 HBM 峰值 1.39 倍吞吐；但开源仅覆盖底层 4 KiB I/O 引擎与三家 SSD 白名单，短期仍属大厂垂直协同范式。
-- 定义：MFlashKV 是 MiniMax 联合北大与国科大提出的模型-存储协同稀疏注意力推理引擎，取消主机 DRAM KV 缓存层，将完整历史 KV 卸载至分布式 NVMe SSD 池，仅在 HBM 保留 FP4 索引、首尾块与全局 exact-LRU 热池。
-- 背景与归属：2026-12-07 开源 `MiniMax-AI/MFlashKV`（MIT）并发布 35 页技术报告，依托 68 层 3 万亿参数 MiniMax-M4 验证。利益披露：属旗舰模型基础设施披露，旨在突破 HBM（\$220/GB）与 DRAM（\$10–34/GB）瓶颈转向 NVMe SSD（\$1.25/GB），并展示对 NVIDIA SM90+ 与华为 Ascend 950 的适配。
+- 观点：MFlashKV 将稀疏注意力的「何时选块」与「选块粒度」转为联合训练变量，以 420B token 续训与 14.2 倍 FP4 压缩换取 1.5 层确定性异步读盘窗口，在 1,920 并发跑出全 HBM 峰值 1.39 倍吞吐；但开源仅含底层 I/O 引擎与三家 SSD 白名单。
+- 定义：MFlashKV 是 MiniMax 联合北大与国科大提出的模型-存储协同稀疏注意力引擎，取消主机 DRAM KV 层，将历史 KV 卸载至分布式 NVMe SSD，HBM 仅留 FP4 索引、首尾块与 exact-LRU 热池。
+- 背景与归属：2026-12-07 开源 `MiniMax-AI/MFlashKV`（MIT）与 35 页报告，依托 3 万亿参数 MiniMax-M4 验证，绕开 HBM（\$220/GB）转向 SSD（\$1.25/GB）。
 
 <!-- primary-visual-gallery:begin -->
-![原论文 p.35 · MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Perfor](assets/auto_pdf_e593a16c_p35.webp)
+![原论文 p.1 · Figure 1 | Comparison of different sparse attention serving designs in terms of per-t…](assets/auto_pdf_e593a16c_fig1.webp)
+![原论文 p.5 · Figure 2 | SSD offloading for sparse attention with a fixed model, as in Janus (He et…](assets/auto_pdf_e593a16c_fig2.webp)
+![原论文 p.7 · Figure 3 | Local reads at queue depth 128 per job. (a) 1–8 SSDs at four jobs per SSD.…](assets/auto_pdf_e593a16c_fig3.webp)
+![原论文 p.8 · Figure 4 | Indexer compute and memory bottlenecks on MiniMax-M4. (a) Indexer share of…](assets/auto_pdf_e593a16c_fig4.webp)
+![原论文 p.9 · Figure 5 | Training-free lookahead. (a) CDF of selection omission rates across layers…](assets/auto_pdf_e593a16c_fig5.webp)
+![原论文 p.10 · Figure 6 | MFlashKV architecture and per-layer KV read path.](assets/auto_pdf_e593a16c_fig6.webp)
+![原论文 p.12 · Figure 7 | 2-layer lookahead. Layer ℓ’s indexer re-normalizes layer ℓ−2’s detached p…](assets/auto_pdf_e593a16c_fig7.webp)
+![原论文 p.13 · Figure 8 | Offloaded-layer schedule. Layer ℓ’s indexer overlaps layer ℓ−2’s MoE bloc…](assets/auto_pdf_e593a16c_fig8.webp)
+![原论文 p.15 · Figure 9 | One 16-token block on the read path. The pooled index selects blocks from…](assets/auto_pdf_e593a16c_fig9.webp)
+![原论文 p.16 · Figure 10 | Per-layer hit rate under four exact-LRU pooling scopes and an infinite c…](assets/auto_pdf_e593a16c_fig10.webp)
 <!-- primary-visual-gallery:end -->
 
-## 问题建模与模型-存储协同机制
+## 旧范式痛点与工程基线对照
+在长上下文智能体（Agent）推理场景中，系统需在工具调用等待期间长时间挂起大量会话的历史 KV（Key-Value，注意力机制中缓存历史 token 特征的键值张量）。以 DeepSWE 真实轨迹为例，单会话历史 KV 中位数达 5.48 GB，双节点推理单元在工具等待期需同时驻留 1,700–4,000 个暂停会话，总容量高达 9.4–21.9 TB，达到单机 4 TB 主机 DRAM 上限的 2.4–5.5 倍。面对高昂的存储阶梯成本（HBM 约 \$220/GB、DRAM 约 \$10–34/GB、NVMe SSD 约 \$1.25/GB），现有「黑盒卸载」方案在绕过 DRAM 直接访问 SSD 时撞上三重硬瓶颈：
+- 随机读延迟与 CPU 算力耗尽：跨节点 4 KiB 随机读 P50 延迟升至 65.6 us，串行读取 16 块达 802.1 us，已逼近单层解码 812 us 的时间预算；同时由 CPU 驱动 8 块 NVMe SSD 会耗尽 27.8–42.4 个 CPU 核心。
+- 索引计算与显存双重反噬：在 1M 上下文长度下，稀疏注意力索引扫描吞噬 56%–66% 的单层计算量，未池化的 FP4 索引本身就会占据单请求 HBM 显存的 53%–95%。
+- 免训练投机预取失准：不修改模型结构的免训练投机预取方案漏选率高达 12.4%–18.0%（最差层达 47%–54%），导致解码关键路径频繁触发二次补读（如基线 Janus 补读占解码耗时 20%–23.4%）。
 
-DeepSWE 真实轨迹显示单会话历史 KV 中位数达 5.48 GB，双节点推理单元在工具等待期需驻留 1,700–4,000 个暂停会话（9.4–21.9 TB），达单机 4 TB DRAM 上限的 2.4–5.5 倍。黑盒卸载撞上三重瓶颈：跨节点 4 KiB 随机读 P50 延迟升至 65.6 us（串行 16 块达 802.1 us，逼近单层解码 812 us），CPU 驱动 8 盘耗尽 27.8–42.4 核；1M 长度下索引扫描吞噬 56%–66% 单层计算，未池化 FP4 索引占单请求 HBM 53%–95%；免训练投机预取漏选率 12.4%–18.0%（最差层 47%–54%）。
+## 模型-存储协同机制与实测对比
+MFlashKV 放弃把模型当黑盒的思路，将存储页对齐与异步 I/O 窗口前移至模型架构与续训阶段，形成四项协同设计：
+- 两层前瞻与 1.5 层隐藏窗口：第 L 层索引模块截断反向梯度，直接读取第 L-2 层 MoE（混合专家）之前的残差状态并共享 RMSNorm（均方根层归一化），一次性输出 Top-128 块 ID。由此，选块计算重叠第 L-2 层的 MoE 通信空窗，SSD 异步拉取重叠完整的第 L-1 层计算，彻底消除关键路径二次补读（第 0–1 层 KV 常驻 HBM）。
+- Softmax Pool + FP4 索引与 4 KiB Shared-KV：每 4 个连续索引键经可学习探针加权聚合并量化为 FP4，单 token 单层仅占 18 B，整体实现 14.2 倍压缩。主注意力分支采用 MQA（多查询注意力）128 头共享 256 维 FP8 向量（Key 使用全部 256 维且前 64 维施加 RoPE 旋转位置编码，Value 复用后 192 维），每 16 个 token 恰好占 4,096 B，与 NVMe SSD 4 KiB 最小物理页 1:1 严格对齐。
+- 两阶段续训与全局 exact-LRU 缓存：经约 420B token 两阶段续训后，模型长文能力在 RULER-256K 与 512K 上分别恢复至 79.9% 与 78.2%，SFT 后 DeepSWE 达 43.48%（高于基线 40.22%）、AIME 达 88.52%、MMMU-Pro 达 73.37%。显存管理上，每卡维护单一全局 exact-LRU（精确最近最少使用淘汰策略）热池，将全局命中率推至 93.8%（最忙层读盘量下降 30%）；Prefill 尾段 512 token 经 RDMA（远程直接内存访问）预热 decode 池，单轮命中率由 81.6% 升至 90.5% 并削减 25% 读盘量。
+- 开源双后端 I/O 内核：开源仓库提供 `IoLink` 与 `IoBatch` 两阶段接口（`submit_batches` + `finish_batches`），分别经 NVIDIA DOCA 3.4 GPUNetIO（RoCEv2）与华为 Ascend 950 UDMA/URMA 直驱远端 NVMe，可无感录制进 CUDA Graph 或 ACL Graph。
 
-- 两层前瞻与 1.5 层隐藏窗口：第 L 层索引截断梯度读取第 L-2 层 MoE 前残差状态并共享 RMSNorm，一次性输出 Top-128 块 ID；选块重叠第 L-2 层 MoE 通信空窗，SSD 异步拉取重叠完整第 L-1 层计算，消除二次补读（第 0–1 层 KV 常驻 HBM）。
-- Softmax Pool + FP4 与 4 KiB Shared-KV：每 4 个连续索引键经可学习探针加权聚合并量化为 FP4（18 B/token/层，整体压缩 14.2 倍）；主分支 MQA 128 头共享 256 维 FP8 向量（Key 用全部 256 维且前 64 维加 RoPE，Value 复用后 192 维），16 token 恰好 4,096 B 与 SSD 最小页 1:1 对齐。
-- 两阶段续训与全局 exact-LRU：经 420B token 两阶段续训，RULER-256K/512K 分别恢复至 79.9%/78.2%，SFT 后 DeepSWE 达 43.48%（高于基线 40.22%）、AIME 88.52%、MMMU-Pro 73.37%。每卡单一全局 exact-LRU 池将全局命中率提至 93.8%（最忙层读盘降 30%）。
-- Prefill 尾段 512 token 经 RDMA 预热 decode 池，单轮命中率由 81.6% 升至 90.5% 并削减 25% 读盘量。
-
-## 开源内核实现与端到端性能对比
-
-开源仓库提供双后端 `IoLink`/`IoBatch` 两阶段接口（`submit_batches` + `finish_batches`），分别经 NVIDIA DOCA 3.4 GPUNetIO（RoCEv2）与华为 Ascend 950 UDMA/URMA 直驱远端 NVMe，可无感录制进 CUDA Graph 或 ACL Graph。在 4 节点 32 盘回放 429 个 DeepSWE 会话（51,225 请求，平均 114.4K）实测如下：
+在 4 节点 32 盘回放 429 个 DeepSWE 会话（51,225 请求，平均长度 114.4K）的端到端实测中，各系统吞吐与瓶颈对比如下：
 
 | 对比系统 | KV 存储层级 | <=20 ms TPOT 峰值 | <=25 ms TPOT 峰值 | 核心瓶颈 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -58,12 +68,16 @@ DeepSWE 真实轨迹显示单会话历史 KV 中位数达 5.48 GB，双节点推
 | Janus | HBM + 共享 SSD | 未达标 | 未达标 | 关键路径补读占解码 20%–23.4% |
 | MFlashKV (SSD) | HBM 热池 + 32 盘共享 SSD | 47.6K（1,152 并发） | 53.8K（1,920 并发） | 仅受限于测试最大负载 |
 
-在 768 并发下 MFlashKV 达全 HBM 吞吐 99.3%（38.5K 对 38.8K tok/s，中位 TPOT 同为 14.2 ms）；每卡 64 请求消融显示配额压至 12K token 时步时增幅 ≤1.7%，1–8 盘带宽线性度 99.0%，32 组跨节点 522 万次随机读零错误。
+细项消融显示，768 并发下 MFlashKV 达全 HBM 吞吐的 99.3%（38.5K 对 38.8K tok/s，中位 TPOT 同为 14.2 ms）；每卡 64 请求配额压至 12K token 时步时增幅 <=1.7%；1–8 盘带宽线性度 99.0%，32 组跨节点 522 万次随机读零错误。
+
+## 工程边界与可复现条件
+- 重度垂直协同门槛：MFlashKV 依赖两层前瞻索引器与 4 KiB Shared-KV 改造，必须经过约 420B token 续训才能恢复长文与推理精度，无法免训练直接挂载到既有黑盒开源模型上。
+- 硬件与驱动强绑定：底层 I/O 依赖 NVIDIA SM90+（配 DOCA 3.4 GPUNetIO）或华为 Ascend 950（配 UDMA/URMA）直驱远端 NVMe，且内核模块对 SSD 控制器存在严格白名单限制。
+- 开源拼图不完整：MIT 仓库提供了可复用的底层 4 KiB I/O 引擎与内核模块，但决定端到端收益的上层前瞻索引器、全局 LRU 规划器与 MiniMax-M4 权重均未开源，短期仍属大厂垂直协同范式。
 
 ## 交叉核查与口径边界
-
 - 本工作台核查：MIT 仓库仅开源底层 4 KiB I/O 引擎与 `mflashkv_target.ko`，源码第 238 行仅放行 DapuStor（0x1e3b）、Samsung（0x144d）与 Huawei（0x19e5）三家 SSD 控制器；两层前瞻索引器、全局 LRU 规划器与 MiniMax-M4 权重均未开源。
-- 本工作台核查：全部基准为 MiniMax 内部回放自测，尚无第三方独立复现；第 9 节 NIC 直连 SSD PCIe 拓扑属未实测提案，且改造须 420B token 续训，无法免训练挂载既有黑盒模型。
+- 本工作台核查：全部基准为 MiniMax 内部回放自测，尚无第三方独立复现；第 9 节 NIC 直连 SSD PCIe 拓扑属未实测提案，且改造须 420B token 续训，无法免训练挂载既有模型。
 
 ---
 

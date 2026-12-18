@@ -27,13 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/8bcc65e604fb55ab7d811035f49355b6e97c8e7f2e7a68a8a924cd70d89d8bcc) · 固定材料版本 `digest-material-8bcc65e604fb55ab7d811035f49355b6e97c8e7f2e7a68a8a924cd70d89d8bcc@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025026067/xmtr-20250225.htm)
 
 ## 观点
-- 观点：==Q4平台毛利率34.5%促Adj. EBITDA转正\$1.0M==。
-- 定义：研究对象为AI制造平台 Xometry, Inc.(CIK 0001657573)的 SEC Form 8-K 业绩。
-- 背景与归属：发行人自述(SEC EDGAR Archives，含Non-GAAP)。
+- 观点：AI 制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2024 Q4 营收 \$148.5M（+16%），平台 +20%、毛利率 34.5%、买家 68,267，Adj. EBITDA 转正至 \$1.0M。
+- 定义：FY25 指引平台增速 >=20% 且全年 Adj. EBITDA 转正。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 实证结果
-- 增长：AI报价→平台+20%→营收\$148.5M(+16%)，买家68,267(+23%)，FY25平台>=20%转正。
-- 边界：GAAP亏\$9.9M(SBC\$8.2M)，国际亏\$3.0M，服务-13%；Investor Relations Official Releases 缺调节表。
+## 交叉核查与口径边界
+- 本工作台核查：GAAP 亏 \$9.9M（SBC \$8.2M），国际亏 \$3.0M、服务 -13%，调节表待核。
 
 ---
 

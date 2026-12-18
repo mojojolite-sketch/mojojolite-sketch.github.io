@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：英国具身初创 Machenta 发布的 Vision-Demo-Action（VDA）模型将 Sim-to-Real 从传统策略迁移转为元学习任务推断的分布覆盖问题——全程仅用物理仿真（零真实像素）训练“如何从单次示范学习新任务”的函数，使竞争瓶颈从遥操作人力转向仿真随机度与算力密度，但在高公差力控装配与复杂形变物体上的能力边界仍待架构披露与第三方同台评测检验。
-- 定义：VDA 是衍生自帝国理工学院 Robot Learning Lab 的即时机器人学习（Instant Robot Learning）基础模型，以单次现场动作示范替代稀疏自然语言指令，与实时图像流共同闭环预测动作，跳过传统 VLA 数天至数周的后训练。
-- 背景与归属：综合 Machenta 官方技术博客（2026-10-27）与共同领投方 Creandum 合伙人 Kathi Wilhelm 投资手记（2026-10-26）；CEO Edward Johns（前 Dyson 机器人学习负责人）与 CTO Vitalis Vosylius（Instant Policy 一作）创立于伦敦 King's Cross，获 Creandum 与 USV 领投 \$40M 种子轮。
+- 观点：英国具身初创 Machenta 发布 Vision-Demo-Action（VDA），全程仅用物理仿真训练“从单次示范学习新任务”的元学习函数，把竞争瓶颈从遥操作人力转向仿真随机度与算力密度，但高公差力控装配与复杂形变物体边界仍待第三方实测检验。
+- 定义：VDA 衍生自帝国理工 Robot Learning Lab，以单次现场示范替代语言指令并结合实时图像流闭环输出动作，跳过传统 VLA 后训练。
+- 背景与归属：综合 Machenta 博客（2026-10-27）与 Creandum 笔记（10-26）；CEO Edward Johns、CTO Vitalis Vosylius 获 \$40M 种子轮。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · 欢迎来到即时机器人学习时代](assets/auto_pdf_92862c9a_p2.webp)
@@ -61,6 +61,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 - 工业与日常覆盖：演示涵盖换纸卷、笔插笔筒、工具箱整理、罐头码垛、封袋机与离心机上下料、人台穿衣及线缆分拣，具备互换容器位置即时空间泛化与人为撤销步骤后自动重做的扰动恢复能力。
 - Physical Vibe Coding 五大特性：支持同一桌面换示范切换 3 种行为（Steerability）、追加示范实时消歧、颜色与尺寸组合外推（大白/小棕信封泛化至大棕/中蓝信封）、多段示范拼接（Demo Stitching）以及通过即时试错收敛出平行夹爪双臂二次换手装鞋盒策略（Double Handover）；早期实验亦验证纯人手直教与人形灵巧手多指法复现。
 - 连续压测与三重 Bitter Lesson：周末三项自复位 1 小时连续压测取得木块入碗 74/74、螺丝刀交接 78/78、立瓶子 97/99（2 次失败源于碰撞与运动学受限）。团队押注“三重 Bitter Lesson”——用算力学习智能、用算力学习如何学习、用算力生成仿真经验，与 Rhoda AI、Generalist（GEN-1.5）及 Skild AI（S1）等真实数据路线形成对照。
+
+- 团队与资本背景补充：Machenta 创立于伦敦 King\'s Cross，CEO Edward Johns 曾任 Dyson 机器人学习负责人，CTO Vitalis Vosylius 为 Instant Policy 一作，本轮 \$40M 种子轮由 Creandum（合伙人 Kathi Wilhelm）与 USV 联合领投。
 
 ## 交叉核查与口径边界
 

@@ -27,15 +27,11 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/40919d7f3f2338b8211b0ebe95c650383961bf2c27eff1e41253a1b736cb0525) · 固定材料版本 `digest-material-40919d7f3f2338b8211b0ebe95c650383961bf2c27eff1e41253a1b736cb0525@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017024060546/xmtr-20240513.htm)
 
 ## 观点
-- 观点：==Xometry 换帅 CSO，加码企业销售==。
-- 定义：Xometry, Inc. SEC Form 8-K（5.02/7.01）2024-05-15 生效。
-- 背景与归属：SEC EDGAR（CIK 0001657573）法定自披。
+- 观点：==Xometry 任命原 Google Cloud 高管 Subir Dutt 为 CSO==，接替 Kathy Mayerhofer 强化企业销售。
+- 背景与归属：2024-05-15 SEC Form 8-K（5.02/7.01），SEC EDGAR（CIK 0001657573）法定自披。
 
-## 事实表
-| 实体 | 事件与机制 | 量化口径 | 边界 |
-| --- | --- | --- | --- |
-| Kathy Mayerhofer | 辞任 CSO → 交接 | 营收 \$17M 增至 \$463M（17–23年）；过渡<=60天 | 非分歧；未披补偿 |
-| Subir Dutt | 接任 CSO → 导入企业云销售 | Google Cloud 主管，营收三位数增长 | 未披 KPI；见 Investor Relations Official Releases 与 Archives |
+## 治理事件链
+Xometry, Inc. 为按需制造平台（Investor Relations Official Releases，Archives）。Mayerhofer 任内营收由 \$17M 增至 \$463M（17–23 年），无分歧过渡<=60 天；Dutt 曾带队三位数增长。本工作台核查：未披薪酬与 KPI。
 
 ---
 

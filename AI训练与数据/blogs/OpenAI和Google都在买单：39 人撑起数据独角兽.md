@@ -28,9 +28,9 @@ origin_domain: "official_blog"
 
 ## 观点
 
-- 观点：Databento 凭 39 人团队在 4 个月内连续完成 \$97M B 轮与 \$100M C 轮（估值 \$1.1B）且维持盈利、签约前六大前沿 AI 实验室中的 5 家，本质在于把高频交易机房的 100G FPGA 旁路、C++23/Rust 隔离管线与零拷贝 DBN 格式产品化为 \$0.50/GB 起步的自助基础设施。
-- 定义：面向机构交易与前沿 AI 实验室的市场数据基础设施商，通过裸金属硬件旁路与自描述二进制编码 DBN 解决微突发丢包及历史/实时格式割裂问题。
-- 背景与归属：MIT 校友 Christina Qi（CEO）与 Luca Lin（CTO，前高频基金 Domeyard LP 联创）创立；2026-07-09 完成 NEA 领投 \$97M B 轮，2026-11-12 完成 Fifth Down Capital 领投、Fitch Ventures 战略参投的 \$100M C 轮；综合官方博客、DBN 文档与 GitHub 仓库核验。
+- 观点：Databento 凭 39 人团队 4 个月连完 \$97M B 轮与 \$100M C 轮（估值 \$1.1B）且维持盈利、签约前六大前沿 AI 实验室中的 5 家，核心在于将 100G FPGA 旁路、C++23/Rust 隔离管线与零拷贝 DBN 产品化为 \$0.50/GB 起步的自助基建。
+- 定义：面向机构交易与 AI 实验室的市场数据基建商，以裸金属硬件旁路与 DBN 编码解决丢包与格式割裂。
+- 背景与归属：Christina Qi 与 Luca Lin 创立；综合官方博客、DBN 文档与 GitHub 核验。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · The situation 3585f30b55 png](assets/auto_web_f5b0941c_fig1.webp)

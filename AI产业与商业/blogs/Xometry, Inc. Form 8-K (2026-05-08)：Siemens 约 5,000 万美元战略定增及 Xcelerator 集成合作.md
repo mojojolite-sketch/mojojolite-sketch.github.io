@@ -28,15 +28,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/f5aa3b18e939574e15238b8ecec7238b04a2b9f4e79159893c80e9f40c8ad2be) · 固定材料版本 `digest-material-f5aa3b18e939574e15238b8ecec7238b04a2b9f4e79159893c80e9f40c8ad2be@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526214604/xmtr-20260506.htm)
 
 ## 观点
-- 观点：Siemens AG入股嵌入报价，==打通CAD到交付==
-- 定义：Xometry, Inc. SEC Form 8-K披露\$50M定增
-- 背景与归属：SEC EDGAR Archives/Official Releases
+- 观点：按需制造平台 Xometry（NASDAQ: XMTR，CIK 0001657573）于 2026-05-08 提交 Form 8-K（事项 3.02/7.01/9.01），披露 Siemens AG 约 \$5,000 万战略定增及 Xcelerator 集成合作，推动工业设计到按需交付闭环。
+- 定义：8-K 3.02 为非注册股权私募发行，7.01 为 FD 公平披露。
+- 背景与归属：SEC EDGAR 法定申报。
 
-## 事实
-|实体|机制|量化|边界|
-|---|---|---|---|
-|XMTR(CIK 0001657573)/SBI|20日VWAP→==\$50M定增==|1,049,759股|2026-05-08；缺锁定期|
-|双方|嵌入Xcelerator/Designcenter→Thomas×Supplyframe|机电BOM|Investor Relations缺分成/排期|
+## 交叉核查与口径边界
+- 本工作台核查：当前入库为 8-K 索引摘要，锁定期、发行价折溢价及 Xcelerator 分成排期须回查 SEC EDGAR 原件附件核实。
 
 ---
 

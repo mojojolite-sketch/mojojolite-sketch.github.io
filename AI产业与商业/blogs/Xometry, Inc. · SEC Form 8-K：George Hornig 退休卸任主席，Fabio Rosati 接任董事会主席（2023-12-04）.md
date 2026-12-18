@@ -27,17 +27,11 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/35d8e64ddf61a75f8d32950766d7469347f7c6ca6f2892a84ba008467e8fff79) · 固定材料版本 `digest-material-35d8e64ddf61a75f8d32950766d7469347f7c6ca6f2892a84ba008467e8fff79@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017023067769/xmtr-20231204.htm)
 
 ## 观点
-- 观点：==Xometry, Inc.由Fabio Rosati任主席，治理连续==。
-- 定义：12-04 SEC Form 8-K(5.02/7.01)披露1退2任。
-- 背景与归属：CIK 0001657573于SEC EDGAR Archives披露。
+- 观点：==Xometry, Inc. 主席交接，7 年董事 Fabio Rosati 接任==，治理平稳延续。
+- 背景与归属：2023-12-04 SEC Form 8-K（5.02/7.01），SEC EDGAR Archives（CIK 0001657573）法定自披。
 
-## 治理变更
-| 实体 | 事件/机制 | 量化口径 | 边界 |
-|---|---|---|---|
-| George Hornig | 辞主席三委→无分歧退休 | 10年；12-01 | 缺继任 |
-| Fabio Rosati | 任主席→==Upwork经验== | 7年；12-04 | 无经营变更 |
-| Ranjana Clark | 入审计委→补席 | 1席；12-04 | 缺ESG/薪酬 |
-| Ex.99.1 | Investor Relations | Official Releases | CEO签 |
+## 治理事件链
+Xometry, Inc. 为按需制造平台（Investor Relations Official Releases）。George Hornig 任职 10 年于 12-01 无分歧退休卸三委；Rosati 具 Upwork 经验，12-04 接主席；Ranjana Clark 入审计委。本工作台核查：Ex.99.1 无经营调整。
 
 ---
 

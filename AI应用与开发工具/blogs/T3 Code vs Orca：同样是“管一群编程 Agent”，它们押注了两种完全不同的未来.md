@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 
 ## 观点
 
-- 观点：同为本地多编程 Agent 管理层，T3 Code 与 Orca 押注相反未来——T3 Code 把自己削薄为确定性的事件溯源控制面（Server + Typed RPC + 隐藏 Git ref 回滚），换取极速跨端审批；Orca 收编 Chat UI、Monaco、浏览器与多代理 DAG 为全栈 ADE，但 Orchestration 仍处 Experimental 命令行阶段。
-- 定义：Ping Labs 开源的多端低延迟编码代理控制面 T3 Code（MIT 源码、保留商标）与 Stably AI 推出的全栈代理开发环境 Orca，横向对照极简单代理内核 Pi 与终端守护运行时 Herdr。
-- 背景与归属：全部结论直接核验自 T3 Code、Orca、Herdr（Apache 2.0）与 Pi（MIT）四方官方仓库与文档；T3 Tools 声明不转售模型 token，Stably AI 同步运营商业 Enterprise 版，两者均未披露 MAU 与中继成本。
+- 观点：同为本地多编程 Agent 管理层，T3 Code 削薄为事件溯源控制面（Server + Typed RPC + 隐藏 Git ref 回滚）换取极速跨端审批；Orca 收编 Chat UI、Monaco 与多代理 DAG 为全栈 ADE，但 Orchestration 仍处 Experimental 阶段。
+- 定义：Ping Labs 开源控制面 T3 Code 与 Stably AI 全栈工作台 Orca 的架构对照（附 Pi 与 Herdr）。
+- 背景与归属：核验自四方官方仓库与文档；双方均未披露 MAU 与中继成本。
 
 ## T3 Code 极薄控制面 vs Orca 全栈 ADE 机制拆解
 
@@ -53,6 +53,8 @@ Orca 则主打可逆的「结构化 Chat UI / 原生 Terminal」双向热切换�
 对已习惯 Pi（Primitives + MCP + Codemode、15+ 提供商、单文件 `/tree`）与 Herdr（`herdr-core` 保活终端、`OSC 7501` 状态上报、576 个社区 mod）的用户，切向 T3 Code 失去的是对话式魔改 UI 与原生终端自由度，换来跨端统一 RPC、四档权限护栏与可回滚检查点，迁移摩擦最小；切向 Orca 则换来结构化插话、旁路提问与 worktree 隔离浏览器调前端，但需承担显著更高的界面层级与配置复杂度。
 
 在工程选型与长期演进层面，两者分歧本质上映射了「极薄可控基础设施」与「重集成工作台」的经典软件周期取舍：当底层编程模型迭代周期缩短至数周时，T3 Code 借由单机事件溯源与最小化客户端假设降低了协议碎片化带来的维护税；而 Orca 则押注开发者在多代理并行期更需要统一的可视化上下文容器，只是其高耦合界面也意味着随上游 CLI 与 IDE 协议演进需承担更重的适配债务。
+
+选型上，重度终端开发者若已建立稳定的编辑器与 Git 习惯，更偏好 T3 Code 极薄控制面与 Pi/Herdr 组合以最小化界面摩擦；而需要跨产品、测试与多仓库协作的团队则更依赖 Orca 的统一面板与内置浏览器预览。
 
 ## 交叉核查与口径边界
 

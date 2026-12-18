@@ -28,45 +28,48 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5) · 固定材料版本 `digest-material-10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5@1` · [一手原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [触发线索（量子位）](https://mp.weixin.qq.com/s/9IRi4DBDjbGExeH_OBVJZw)
 
 ## 观点
-- 观点：腾讯联合开源的 Hy-Embodied-Apexio-1.0 将快慢认知层移出 15 Hz 控制环外，以隐空间 1 步目标隔离后果预测充当异常中断总线，在茶水间长程真机评测中实现 95% 任务成功率并将高层认知 token 成本削减 74%，但在触力觉预训练、原生 100 Hz 反射层与长距独立导航上仍留明显短板。
-- 定义：Hy-Embodied-Apexio-1.0（Always-on Perceptual Embodied X-agent for Interactive Operations）是分层具身智能体架构与开源模型族，通过按需唤醒（On-Demand）解耦语义推理与低延迟运动控制。
-- 背景与归属：Tencent Robotics X、福田实验室（Futian Laboratory）与腾讯混元团队（Tencent Hy Team）于 2026-12-03 联合开源，总监督张正友，负责人 Weijie Zhou 与 He Zhang；
-- 真机基于智元 AgiBot G2，代码与 PerAction 权重采用 Apache-2.0，Sys1 派生自 HY-Embodied-0.5 受 Tencent HY Community License 约束。利益披露：全部数据核自官方 34 页技术报告与仓库，尚无第三方独立复现。
+- 观点：腾讯联合开源的 Hy-Embodied-Apexio-1.0 将快慢认知层移出 15 Hz 控制环外，以隐空间 1 步目标隔离后果预测充当异常中断总线，在茶水间长程真机评测中达 95% 成功率并将高层认知 token 成本削减 74%，但在触力觉预训练、原生 100 Hz 反射层与长距独立导航上仍留短板。
+- 定义：Hy-Embodied-Apexio-1.0（Always-on Perceptual Embodied X-agent for Interactive Operations）是分层具身智能体架构与开源模型族，通过按需唤醒解耦语义推理与低延迟运动控制。
+- 背景与归属：Tencent Robotics X、福田实验室与腾讯混元团队于 2026-12-03 联合开源，总监督张正友，负责人 Weijie Zhou 与 He Zhang；真机基于智元 AgiBot G2，暂无第三方复现。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Hy-Embodied-Apexio-1.0 architecture: On-Demand Cognition (Sys2 & Sys1) above the Always…](assets/auto_web_10a84df1_fig1.webp)
 ![原站图表 · Task success rates on the RoboTwin 2.0 Co-train benchmark: Hy-Embodied-Apexio-1.0 agains…](assets/auto_web_10a84df1_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-## 分层三时标解耦与 PerAction MoT 架构
-- 按需认知三组件：Trigger Router（1.0 版为轻量状态机）将常规单步指令直达 Cognition-Sys1，将长程任务与 Event Trigger 异常连同多视角关键帧路由至 Cognition-Sys2（真机用 GPT-6 Astra 低推理档，兼容 DeepSeek Harness 等 OpenAI 接口）。
-- 环外缓存目标表征：Cognition-Sys1 默认用 4B（激活 2.2B）具身 VLM HY-Embodied-0.5，经 32 个 register tokens 融合 6 层隐藏状态生成 Gt，仅在子目标切换时在环外计算一次并全程缓存，使语义模型扩容对控制环延迟零影响（较 UMT5 35M 推升 RoboTwin C2R +20.4 pp 至 46.2%，
-- Qwen3.5-0.8B 32 Register 为 42.0%）。
-- PerAction 单主干三专家 MoT：6 段序列块共享自注意力，各保留独立 rank-128 adaLN、投影与 SwiGLU FFN（倍率 4/6/2）。Perception Expert 用冻结 DINOv3（ViT-B/16 或 ViT-L/16）编码 192×256 三路 RGB（288 视觉 token）输出目标盲 KV cache。
-- 意图查询消除曝光偏差：Action Expert 经 64 个确定性 intent queries 与 4 步流匹配生成 H=15 步（1.0 s）动作块及 21-bin 进度估计；仅训练期用 Query Decoder 监督视觉残差、推理期丢弃，避免双向图像流去噪的曝光偏差（C2R 由 33.5% 升至 45.5%）。
-- 目标隔离后果预测：Prediction Expert 掩码阻断回看目标与动作，533 窗反事实检测输出差异严格为 0.0（真实动作在 94.6% 视觉与 99.6% 运动学 MSE 优于 SE(3) 反转动作）；
-- 推理分两阶段，RTX 5090 D v2（bf16）下 nano（0.47B）/ s（1.46B）/ m（3.26B）纯动作延迟 7.8 / 17.5 / 28.1 ms，含 1 步预测闭环为 9.7 / 20.6 / 34.9 ms。
+## 旧范式痛点与工程基线对照
+具身智能体在长程真机任务中长期受制于高层语义推理与底层高频控制之间的时标冲突。以 5 s 固定轮询分层为代表的旧范式按固定周期无条件调用多模态大模型，缺乏对执行状态是否偏离预期的底层判别机制，导致大量算力消耗在正常执行阶段的重复询问上：茶水间评测中 5 s 轮询的 Sys2 输入 token 高达 71,585 /min、调用频率达 11.32 次/分，开销达到按需唤醒架构的 3.9 倍，且在 30 分钟 12 轮不清空记忆连续运行中仅通过 2/3。另一类外挂式编排基线 Harness VLA 依赖记忆引导冻结 VLA 进行任务级调度，同样缺少底层目标隔离预测能力，在 30 分钟长程测试中仅通过 1/3。
 
-## 30.6k 有效小时预训练与实验实证
-- 跨本体统一槽位：17 个数据源、2,934,783 条轨迹重采样至 15 Hz 并映射至 100 维全身槽位（pose100），经 29 条 Data Doctor 规则去静止后保留 30,585 有效小时（人类 UMI 21,132 h 含 DAS Ego-Finger / RealOmni-Open 占 69.1%，
-- 真机 6,486 h 含 ABC-130K / AgiBot World Beta / MolmoAct2-BimanualYAM 占 21.2%，仿真 2,968 h 含 InternData-A1 占 9.7%），按 √小时采样比例 44.0% / 35.7% / 20.3%。
-- 茶水间长程连续运行（Tea-room-Dynamic）：标准 4 轮（n=20）成功率 95%（19/20），Sys2 输入 token 较 5 s 轮询降 74%（18,294 vs 71,585 /min）、调用频率降 74%（2.96 vs 11.32 次/分），待机唤醒准确率 95%、人员进出 100% 召回（中位延迟 0.1 s）；
-- 30 分钟 12 轮不清空记忆 100%（3/3）全通过（固定轮询 2/3、Harness VLA 1/3）。
-- 仿真与真机单技能：RoboTwin 2.0 50 项双臂任务（clean-only），m 档无 Sys2 达 87.4% C2C / 57.8% C2R（均值 72.6%，超 OpenWAM-α 69.0%、UniWAM 71.4%、GigaBrain-0.7 67.4%、π0.5 58.4%、ABot-M0 43.9%、Xiaomi-Robotics-0 40.6%、GR00T N1.7 32.2%）；
-- 叠加开局生图去干扰 Sys2（gemini-nano-banana-2.1）后 C2R 跳升至 71.3%、均值 79.4%。
-- AgiBot G2 真机单技能：双臂操作均值 83.3%（领先 π0.5 66.7%、LingBot-VLA 2.0 65.8%、LaWAM 54.2%），但严格公差下独立移动导航仅 42.5%（Move to home 仅 5.0%，落后 π0.5 60.0% 与 LaWAM 46.7%）。
+在视觉与语义表征接口上，传统做法还面临两重工程瓶颈：一是将语义编码器置于控制环内或采用小容量文本编码器（如 UMT5 35M），扩容语义模型会直接拖累控制周期，不扩容又会限制跨分布任务泛化；二是在联合视觉预测与动作生成中采用双向图像流去噪，推理阶段缺乏真实未来帧输入，容易引发曝光偏差（exposure bias，即训练期依赖真实输入而推理期只能依赖自身预测导致误差逐级放大），在 RoboTwin C2R 上基线仅 33.5%。
 
-## 横向对比
 | 范式代表 | 高层-低层接口 | 唤醒机制 | 动作延迟 | 目标隔离预测 | 主要优劣势 |
 | --- | --- | --- | --- | --- | --- |
-| Hy-Embodied-Apexio-1.0 | Sys1 环外缓存 32 token Gt | Event Trigger 偏差自适应唤醒 | 7.8–28.1 ms | 是（支持待机 a=0） | 认知降本 74% 且延迟极低；缺触力觉、反射层与强长距导航 |
-| π0.5 / GR00T N1.7 | VLM 常驻控制环内联推理 | 固定周期或技能边界轮询 | 44.0 / 67.2 ms | 无 | 语义强但延迟绑定规模，待机持续空转推理 |
-| OpenWAM-α / UniWAM | 共享前缀/双向视频潜变量 | 依赖外部评估器 | 依赖 >6B 骨干 | 否（易向成功偏置） | 干净操纵精度高，但推理重且无待机预测定义 |
-| Fast-WAM / System-2-as-Policy | 视频去噪或 API 直控 | 轮询或同步阻塞 | 398.6 / 3,268+ ms | 无 | 高频闭环受限，难以兼顾实时性与连续待机 |
+| Hy-Embodied-Apexio-1.0 | Sys1 环外缓存 32 token Gt | Event Trigger 偏差自适应唤醒 | 7.8–28.1 ms | 是（支持待机 a=0） | 认知降本 74%，但独立导航仅 42.5% |
+| 固定轮询分层（如 5 s 轮询） | 定时调用多模态大模型 | 固定周期无条件触发 | 依赖高频轮询开销 | 否 | 30 分钟长程 2/3，token 消耗高 3.9 倍 |
+| Harness VLA | 记忆引导冻结 VLA | 任务级外挂编排 | 依赖外层调度 | 否 | 30 分钟长程仅 1/3 |
+
+## 分层三时标解耦与 PerAction MoT 架构
+Hy-Embodied-Apexio-1.0 将具身控制拆分为按需认知层与常驻感知行动层（PerAction），通过环外缓存目标表征与隐空间后果预测实现三时标解耦：
+- 按需认知三组件：Trigger Router（触发路由器，1.0 版实现为轻量状态机）负责分流任务流，将常规单步指令直接送达 Cognition-Sys1（快认知层），仅在面对长程规划任务或 Event Trigger（事件触发器）捕获到执行异常时，才将异常信号连同多视角关键帧一并路由至 Cognition-Sys2（慢认知层）。真机系统中 Cognition-Sys2 采用 GPT-6 Astra 低推理档，并兼容 DeepSeek Harness 等 OpenAI 接口。
+- 环外缓存目标表征（Gt）：Cognition-Sys1 默认采用 4B 参数（激活 2.2B）的具身视觉语言模型 HY-Embodied-0.5，借助 32 个 register tokens（寄存器词元，用于汇聚跨层语义信息的专用占位向量）融合 6 层隐藏状态生成紧凑目标表征 Gt。Gt 仅在子目标切换时在 15 Hz 控制环外计算一次并在执行期间全程缓存复用，使语义模型扩容对高频控制环延迟零影响。在 RoboTwin C2R 上，这套表征方案相比 UMT5 35M 推升 +20.4 pp 至 46.2%，高于同为 32 Register 配置的 Qwen3.5-0.8B（42.0%）。
+- PerAction 单主干三专家 MoT（Mixture-of-Transformers，混合变换器架构）：主干由 6 段序列块构成，三类专家共享自注意力以交换跨模态信息，同时各自保留独立的 rank-128 adaLN（自适应层归一化）、投影层与 SwiGLU FFN（前馈网络，扩展倍率分别为 4 / 6 / 2）。其中 Perception Expert（感知专家）以冻结参数的 DINOv3（ViT-B/16 或 ViT-L/16）编码 192×256 三路 RGB 图像，产出 288 个视觉 token，并输出目标盲（goal-blind，即不混入当前任务目标条件）的 KV cache 供下游复用。
+- 意图查询消除曝光偏差：Action Expert（动作专家）利用 64 个确定性 intent queries（意图查询向量）配合 4 步流匹配（flow matching，沿连续向量场迭代生成轨迹的生成方法），输出 H=15 步（对应 1.0 s）的动作块及 21-bin 任务进度估计。训练期通过 Query Decoder 监督视觉残差，推理期直接丢弃该解码器，避开双向图像流去噪的曝光偏差，使 RoboTwin C2R 由 33.5% 升至 45.5%。
+- 目标隔离后果预测与两阶段推理：Prediction Expert（预测专家）通过注意力掩码阻断回看目标表征与动作条件，在隐空间完成 1 步目标隔离后果预测并充当异常中断总线（兼容待机状态 a=0）。在 533 个窗口的反事实检测中，输出差异严格为 0.0；真实动作在 94.6% 视觉 MSE 与 99.6% 运动学 MSE 上优于 SE(3) 反转动作。在 RTX 5090 D v2（bf16）上，nano（0.47B）、s（1.46B）与 m（3.26B）三档纯动作延迟分别为 7.8 ms、17.5 ms 与 28.1 ms，含 1 步预测闭环的延迟分别为 9.7 ms、20.6 ms 与 34.9 ms。
+
+## 30.6k 有效小时预训练与实验实证
+- 跨本体统一槽位与数据清洗：预训练汇集 17 个数据源、共 2,934,783 条轨迹，全部重采样至 15 Hz 并映射至 100 维全身槽位（pose100）。经 29 条 Data Doctor 规则去除静止片段后保留 30,585 有效小时：人类 UMI 数据 21,132 h（含 DAS Ego-Finger / RealOmni-Open，占 69.1%）、真机数据 6,486 h（含 ABC-130K / AgiBot World Beta / MolmoAct2-BimanualYAM，占 21.2%）、仿真数据 2,968 h（含 InternData-A1，占 9.7%）。采样时按 √小时加权，三类占比平衡为 44.0% / 35.7% / 20.3%。
+- 茶水间长程连续运行（Tea-room-Dynamic）：标准 4 轮（n=20）任务成功率达 95%（19/20）；Sys2 输入 token 较 5 s 轮询降 74%（18,294 vs 71,585 /min），调用频率降 74%（2.96 vs 11.32 次/分）；待机唤醒准确率 95%，人员进出 100% 召回（中位延迟 0.1 s）；30 分钟 12 轮不清空记忆测试取得 100%（3/3）全通过，高于固定轮询（2/3）与 Harness VLA（1/3）。
+- RoboTwin 2.0 仿真单技能：在 50 项双臂任务（clean-only）上，m 档无 Sys2 取得 87.4% C2C / 57.8% C2R（均值 72.6%），领先 UniWAM（71.4%）、OpenWAM-α（69.0%）、GigaBrain-0.7（67.4%）、π0.5（58.4%）、ABot-M0（43.9%）、Xiaomi-Robotics-0（40.6%）与 GR00T N1.7（32.2%）。叠加开局生图去干扰的 Sys2（gemini-nano-banana-2.1）后，C2R 跃升至 71.3%，均值升至 79.4%。
+- AgiBot G2 真机单技能：双臂操作均值达 83.3%，领先 π0.5（66.7%）、LingBot-VLA 2.0（65.8%）与 LaWAM（54.2%）；但在严格公差下的独立移动导航仅 42.5%，其中 Move to home 仅 5.0%，落后于 π0.5（60.0%）与 LaWAM（46.7%）。
+
+## 工程边界与可复现条件
+- 算力与部署前提：延迟基准测自 RTX 5090 D v2 的 bf16 推理环境，真机实验依托智元 AgiBot G2 平台；完整长程闭环还依赖外部 Sys2 接口（如 GPT-6 Astra 低推理档或 DeepSeek Harness）及特定视觉去干扰模块（RoboTwin 79.4% 成绩叠加了 gemini-nano-banana-2.1）。
+- 开源双协议约束：代码仓库与 PerAction 权重采用 Apache-2.0 许可，但 Cognition-Sys1 派生自 HY-Embodied-0.5，受 Tencent HY Community License 约束，二次商用需分别评估两套协议边界。
+- 能力短板边界：当前 15 Hz 控制环未纳入触力觉预训练，也缺少原生 100 Hz 反射层，叠加长距独立导航（42.5%）薄弱，现阶段更适用于固定或近距双臂操作场景。
 
 ## 交叉核查与口径边界
-- 本工作台核查：Tea-room-Dynamic 基线底层用微调 π0.5 而 Apexio 用自研 PerAction，成功率混杂了执行器差异，且长程导航进入 0.3–0.5 m 容差后由脚本对齐接管；1.0 版尚未实现 100 Hz 反射执行层、学习型路由及触力觉预训练。
-- 本工作台推断：触力觉缺失导致擦拭接触贡献了 63/91 次执行期误唤醒，叠加 Move to home 仅 5.0%，后续能否补齐触力觉与原生反射层决定其替代重型在环 VLA 的上限。
+- 本工作台核查：官方 34 页技术报告自承三大短板——未纳入触力觉预训练、缺少原生 100 Hz 反射层（当前 15 Hz 控制环）及 AgiBot G2 独立移动导航仅 42.5%（Move to home 5.0%）；代码与 PerAction 为 Apache-2.0 而 Sys1 受 Tencent HY Community License 约束，且全部数据均来自官方报告与仓库，尚无第三方独立复现。
+- 本工作台推断：茶水间长程评测（n=20 与 30 分钟 n=3）样本量偏小，按需唤醒在更开放多扰动工业产线中的误唤醒率与恢复上限仍待检验。
 
 ---
 

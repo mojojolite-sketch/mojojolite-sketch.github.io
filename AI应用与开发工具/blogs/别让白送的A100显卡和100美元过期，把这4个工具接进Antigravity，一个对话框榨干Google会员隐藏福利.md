@@ -32,9 +32,9 @@ origin_domain: "other"
 
 ## 观点
 
-- 观点：Google AI 个人 `@gmail.com` 订阅把高配额 Gemini 4、Colab GPU/TPU 算力单元、Flow 视频积分与每月最高 US\$100 Cloud 赠金打包进单一阶梯，配合 Antigravity 与四类 CLI/MCP 工具可压低独立开发者算力成本，但赠金预付激活、家庭不可共享、非官方 Flow 反爬与个人号 Chat 写权限限制决定了其更适合作原型与个人批处理而非企业生产底座。
-- 定义：针对 Google AI Plus/Pro/Ultra 个人订阅权益清单及四套周边代理工具链（Antigravity、`google-colab-cli`、`gflow-cli`、`gwscli`/`gws`）的实操拆解与条款核验。
-- 背景与归属：综合 Google One 与 Google Developer Program（GDP）官方条款、GitHub 仓库文档及开发者实测整理；微信原标题强调「白送 A100 显卡和 100 美元」，实为绑定付费档位与预付现金门槛的阶梯权益。
+- 观点：Google AI 个人 `@gmail.com` 订阅打包 Gemini 4、Colab CCUs、Flow 积分与最高 US\$100/月赠金，配合 Antigravity 与四类 CLI/MCP 工具可压低个人原型成本，但预付激活、不可共享与反爬限制使其难作企业底座。
+- 定义：Google AI Plus/Pro/Ultra 个人配额、GDP 赠金与四套代理工具链实操拆解。
+- 背景与归属：综合 Google One、GDP、Workspace CLI 文档与 GitHub 核验；微信标题「白送 A100 和 100 美元」属夸大。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · AI interface with a prompt bar, agent manager, flight tracker widget, and a hotel websit…](assets/auto_web_c94c7bfe_fig1.webp)
@@ -42,31 +42,38 @@ origin_domain: "other"
 
 ## 四档个人订阅配额与 GDP 赠金条款
 
-个人 `@gmail.com` 订阅与 Google Workspace 企业账号互斥。原独立销售的 GDP Premium（\$299/年）已于 2026-09-18 停止续费并全面并入 Google One 订阅体系，使云赠金、远程算力与多模态创作积分统一归口至个人会员梯度。四档核心权益差异如下：
+个人 `@gmail.com` 订阅与 Google Workspace 企业账号互斥。原独立销售的 GDP Premium（\$299/年）已于 2026-09-18 停止续费并全面并入 Google One 体系，使云赠金、远程算力与多模态创作积分统一归口至四档个人会员梯度：
 
-| 订阅档位 | 月费与存储 | 模型与 Colab 算力（CCUs） | Flow / Music 月配额与专属权益 | GDP Cloud 月赠金 |
+| 订阅档位 | 月费与存储 | 模型与 Colab 算力（CCUs） | Flow / Music 月配额与捆绑权益 | GDP Cloud 月赠金 |
 | --- | --- | --- | --- | --- |
 | Plus | 400 GB / 2 TB | Gemini 4 Hydrogen；50 CCUs | Flow 200 / Music 3,000 | 无 |
 | Pro | US\$19.99/月；5 TB | Gemini 4 Neon 1M；200 CCUs | Flow 1,000 / Music 10,000；含 YT Premium Lite / Home Standard | US\$10/月 |
 | Ultra 5x | \$100 档；20 TB | Pro 5× 配额，Gemini 4 Carbon；1,000 CCUs + 后台/Premium GPU | Flow 10,000 / Music 30,000；含 YT Premium Family / Home Advanced | US\$40/月 |
 | Ultra 20x | \$200 档；30 TB | Pro 20× 配额；2,000 CCUs + 后台/Premium GPU | Flow 25,000 + Veo 3.1 Lite 零积分低优；独占 Project Genie | US\$100/月 |
 
-- 赠金发放与激活限制：GDP 月度 Cloud credits 按首次领取周年日按月发放，自发放起 12 个月过期，且仅限订阅主账号领取、不可通过家庭组共享；Prepay 预付账单账户必须先充值 >=\$5 现金激活，一旦现金余额归零，剩余促销赠金将暂停抵扣。
-- 计费隔离与模型退场：AI Studio 通过 API Key 调用预览模型或代理流程不消耗 Google One 订阅配额，而是直接走付费 API 账单扣减赠金；Flow 旧版模型 Veo 3.1 Fast/Quality 与 Omni Flash 1.1 定于 2026-12-05 退役，旧工作流须提前迁移至新版管线。
+在赠金兑现与计费隔离上，三条硬条款直接决定个人开发者的真实到手成本：
+
+- 赠金发放与激活门槛：GDP 月度 Cloud credits 按首次领取周年日按月发放，自发放起 12 个月过期，且仅限订阅主账号领取、不可通过家庭组共享；Prepay 预付账单账户必须先充值 >=\$5 现金激活，一旦现金余额归零，剩余促销赠金将暂停抵扣。
+- 计费池严格隔离：在 AI Studio 通过 API Key 调用预览模型或编排代理流程时，流量直接计入付费 API 账单并优先抵扣赠金，不消耗 Google One 网页端订阅配额；个人需区分交互式对话与自动化 API 的两套预算池。
+- 旧版视频管线退场：Flow 旧版模型 Veo 3.1 Fast/Quality 与 Omni Flash 1.1 定于 2026-12-05 退役，依赖旧版积分消耗路径的自动化脚本须提前迁移至新版管线。
 
 ## Antigravity 与四类 CLI/MCP 工具链实测边界
 
-通过本地终端与 MCP 协议把分散在网页端的会员权益接入同一代理对话窗，是开发者榨干配额的主要打法，但四套工具在官方支持度与风控边界上差异显著：
+开发者借助本地终端与 MCP 协议，把分散于网页端的模型配额、Colab 算力与 Workspace 服务汇聚到同一代理对话窗，但四套工具在官方维护力度、鉴权机制与风控边界上差异显著：
 
-- Google Antigravity：提供 App、CLI、IDE 与 SDK 四种形态，面向 18+ 英语区用户；Pro/Ultra 档每 5 小时刷新配额，支持 `/boost` 临时提速与 Orchestrator 多任务编排，企业版起价 \$30/席位。
-- `google-colab-cli`（官方开源）：仅支持 macOS 与 Linux，可直接调度 T4、L4、G4、A100、H100 GPU 及 TPU v5e1/v6e1，内置 `run`、`exec`、`ssh`、`drivemount`、`usage` 子命令及 Colab MCP 接口，将远程算力无缝接入本地编码代理。
-- `gflow-cli`（Flavio Oliva，MIT 协议非官方）：封装 70+ CLI 命令与 29 个 MCP 工具，内置 `--no-spend` 与 `--max-credits` 防超支护栏；但纯 HTTP 请求受 401 鉴权与 reCAPTCHA 拦截，必须依赖持久化 Playwright Chrome 与 Xvfb 虚拟显示维持会话。
-- 官方 `gwscli`：动态发现 9 大 Google Workspace 服务，支持 `is_agentic` OAuth 标记与 HITL 人工审批，但默认开启元数据遥测且个人 `@gmail.com` 账号不支持 Google Chat 写入。
-- 社区 Rust `gws`：额外支持 Model Armor `--sanitize` 脱敏与 Service Account，惟未验证测试应用受约 25 个 scope 上限约束，目前开发与维护重心已移交官方 `gwscli`。
+| 工具链 | 维护归属与运行形态 | 核心能力与协议支持 | 关键工程限制与风控边界 |
+| --- | --- | --- | --- |
+| Google Antigravity | 官方；App / CLI / IDE / SDK | Pro/Ultra 每 5 小时刷新配额，支持 `/boost` 提速与 Orchestrator 编排 | 仅限 18+ 英语区；企业版起价 \$30/席位 |
+| `google-colab-cli` | 官方开源；macOS / Linux CLI | 调度 T4/L4/G4/A100/H100 GPU 与 TPU v5e1/v6e1，`run`/`exec`/`ssh`/`drivemount`/`usage` + Colab MCP | 不支持 Windows；A100/H100 受 Colab 动态库存与 CCUs 速率制约 |
+| `gflow-cli` | 社区非官方（Flavio Oliva，MIT） | 70+ CLI 命令、29 个 MCP 工具，内置 `--no-spend` 与 `--max-credits` 防超支护栏 | 纯 HTTP 遭 401 与 reCAPTCHA 拦截，须持久化 Playwright Chrome + Xvfb |
+| 官方 `gwscli` | Google 官方统一终端客户端 | 连接 Claude Code/Codex/Antigravity，动态发现 9 大 Workspace 服务与 Universal Search MCP | 默认开启元数据遥测；个人 `@gmail.com` 账号不支持 Google Chat 写入 |
+| 社区 Rust `gws` | 社区维护（开发重心已移交官方） | 支持 Model Armor `--sanitize` 脱敏与 Service Account | 未验证测试应用受约 25 个 OAuth scope 上限约束 |
+
+从 Google Workspace 官方文档可见，`gwscli` 的核心定位是把 Claude Code、Codex 与 Antigravity 等编码代理统一接入 Gmail、Calendar、Drive、Docs、Sheets、Slides、Tasks、Keep、Meet 等服务，配套提供 OAuth 同意页与凭据配置、MCP Server 安全策略、基于 form elicitation 的人工审批（HITL）、`is_agentic` OAuth 标记、跨库检索工具 Universal Search MCP（`search_corpus`）以及面向 Gmail/Drive/Chat/Meet 的 Workspace Events 订阅框架。对独立开发者而言，这套官方 CLI 与 `google-colab-cli` 共同构成合规自动化主干，而 `gflow-cli` 仍停留在依赖浏览器会话模拟的脆弱边缘层。
 
 ## 交叉核查与口径边界
 
-本工作台核查确认三项边界：其一，A100/H100 实际分配受 Colab 动态库存与 CCUs 消耗速率制约，Ultra 档虽含后台运行与 Premium GPU 入口，并不等同于独占物理卡；其二，`gflow-cli` 属社区逆向封装，面临 Google 前端风控随时失效风险；其三，各档位定价与 YouTube/Home 捆绑权益存在地区差异，非美区账号以本地结算页为准。
+本工作台核查确认三项硬边界：其一，A100/H100 实际分配受 Colab 动态库存与 CCUs 消耗速率制约，Ultra 档虽开放后台运行与 Premium GPU 入口，仍不等同于独占物理卡；其二，`gflow-cli` 属社区逆向封装，随时可能因前端风控更新失效；其三，各档位定价与 YouTube/Home 捆绑权益存在地区差异，非美区以本地结算页为准。本工作台推断，该梯度套利适合个人原型与批处理，企业生产仍须切换标准计费与企业级鉴权。
 
 ---
 

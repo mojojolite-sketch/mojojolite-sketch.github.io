@@ -25,6 +25,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### CoRL 2026 Recap
+
+2026-11-17 · 来源：PrismaX · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://prismax.ai/blog/corl-2026-recap) · [本地原件](../../../../raw/0000d839ca92801f70c2bb72801c8c6c183eec1de20ac49cf22afce0660e09ee) · 固定版本 `digest-material-0000d839ca92801f70c2bb72801c8c6c183eec1de20ac49cf22afce0660e09ee@1`
+
+> 【信源巡检核心摘要】 PrismaX's field report from CoRL 2026 in Austin (nearly 5,000 attendees and 2,094 paper submissions) covering live robot demonstrations, Boston Dynamics Atlas hardware architecture, and exhibit-floor evaluations of humanoid autonomy.
+
+关联一手材料：
+
+- CoRL 2026 Recap（PrismaX）· [原站](https://prismax.ai/blog/corl-2026-recap) · [本地原件](../../../../raw/0000d839ca92801f70c2bb72801c8c6c183eec1de20ac49cf22afce0660e09ee) · 版本 `digest-material-0000d839ca92801f70c2bb72801c8c6c183eec1de20ac49cf22afce0660e09ee@1`
+  > 【信源巡检核心摘要】 PrismaX's field report from CoRL 2026 in Austin (nearly 5,000 attendees and 2,094 paper submissions) covering live robot demonstrations, Boston Dynamics Atlas hardware architecture, and exhibit-floor evaluations of humanoid autonomy. — 原文提取
+
 ### [Quick Note: π0.5 Inference in 16 GB（16 GB 显存运行 π0.5 推理实录）](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)
 
 2026-10-29 · 来源：PrismaX (Bayley Wang · prism-pi) · 状态：有来源缺口
@@ -42,6 +55,19 @@
 - PrismaX prism-pi official repository（PrismaX）· [原站](https://github.com/PrismaXAI/prism-pi) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1db_mIdxDrkH0U-D-IESToGFUiXeKhDhS/view?usp=drivesdk) · 版本 `digest-material-5f11a439a65ab8dd0fbff79a2193e3bb07824088c5cd327825f2a0baf0cd4113@3`
   > This is the rollout code for our IROS pi-0.5 demo. Its claim to fame is achieving real-time (80 ms for 3x 224x224 images with 10 denoising steps) performance on a mobile RTX 5090. — 原文提取
 
+### Introducing PrismaX Robotics Data
+
+2026-09-22 · 来源：PrismaX · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://prismax.ai/blog/introducing-prismax-robotics-data) · [本地原件](../../../../raw/bf8400ce8fa2a8d204379cb889f45973c5731b0ee39adcf0eb6648a19a28921f) · 固定版本 `digest-material-bf8400ce8fa2a8d204379cb889f45973c5731b0ee39adcf0eb6648a19a28921f@1`
+
+> 【信源巡检核心摘要】 PrismaX announcement launching limited release of its robotics data offering—supplying teleoperation, egocentric, and UMI demonstration datasets for physical AI and VLA model training.
+
+关联一手材料：
+
+- Introducing PrismaX Robotics Data（PrismaX）· [原站](https://prismax.ai/blog/introducing-prismax-robotics-data) · [本地原件](../../../../raw/bf8400ce8fa2a8d204379cb889f45973c5731b0ee39adcf0eb6648a19a28921f) · 版本 `digest-material-bf8400ce8fa2a8d204379cb889f45973c5731b0ee39adcf0eb6648a19a28921f@1`
+  > 【信源巡检核心摘要】 PrismaX announcement launching limited release of its robotics data offering—supplying teleoperation, egocentric, and UMI demonstration datasets for physical AI and VLA model training. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -50,4 +76,6 @@
 - `pending_verification`：PrismaX 官方博客对 RTX 5080 Mobile（约 100 ms/步、端到端总延迟约 10% 变化）、桌面版 RTX 5080 速度快于 RTX 5090 Mobile 以及适配 RTX 5070 的说法均为作者在尚未运行目标硬件实测基准前的工程估算（博客原文明确标注 we haven't benchmarked this configuration yet）。（关联：[《Quick Note: π0.5 Inference in 16 GB（16 GB 显存运行 π0.5 推理实录）》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)）
 - `not_disclosed`：prism-pi 仅面向 π0.5 部署端推理（rollout）显存与延迟压缩，未披露在真实客户或跨任务长程序列上相较原版 LeRobot 250+ ms 代码的定量任务成功率对比基准表。（关联：[《Quick Note: π0.5 Inference in 16 GB（16 GB 显存运行 π0.5 推理实录）》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)）
 
+- 《CoRL 2026 Recap》：PrismaX's field report from CoRL 2026 in Austin (nearly 5,000 attendees and 2,094 paper submissions) covering live robot demonstrations, Boston Dynamics Atlas hardware architecture, and exhibit-floor evaluations of humanoid autonomy.
 - [《Quick Note: π0.5 Inference in 16 GB（16 GB 显存运行 π0.5 推理实录）》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)：已定位并抓取微信稿对应的 PrismaX 官方博客原文（https://www.prismax.ai/blog/pi05-inference-in-16gb，2026-10-28 发布）及前序延迟优化原文（https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance，2026-10-21），并核查 GitHub 仓库 PrismaXAI/prism-pi 提交记录 b26e70b（作者 bayleyw，确认 15.5 GiB 受限显存实测 21.3 -\> 11.2 GiB 峰值、稳态 14.2 -\> 6.8 GiB 与 82 ms 延迟等价性）；RTX 5080 推理时长（~100 ms）明确保留为作者未跑基准的估算口径。
+- 《Introducing PrismaX Robotics Data》：PrismaX announcement launching limited release of its robotics data offering—supplying teleoperation, egocentric, and UMI demonstration datasets for physical AI and VLA model training.

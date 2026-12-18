@@ -28,14 +28,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/06730999710ab8383a95f506b14a1fe619b79fef4713fb588c12629254828afb) · 固定材料版本 `digest-material-06730999710ab8383a95f506b14a1fe619b79fef4713fb588c12629254828afb@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000095017025063963/xmtr-20250506.htm)
 
 ## 观点
-- 观点：按需制造平台Xometry, Inc. Q1==Adj. EBITDA转正\$78K==。
-- 定义：界定2025-05-06 SEC Form 8-K财报与盈亏。
-- 背景与归属：发行人SEC EDGAR自披，自报Non-GAAP。
+- 观点：制造平台 Xometry, Inc.（CIK 0001657573）在 SEC Form 8-K 披露 2025 Q1 营收 \$151M（+23%），平台 \$136.4M（+27%）、买家 71,454，Adj. EBITDA 首转正至 \$78K，Q2 指引 \$155–157M。
+- 定义：PSS 3.0 推美国区盈利，对冲国际亏损。
+- 背景与归属：SEC EDGAR Archives / Investor Relations。
 
-## 实证结果
-- 业务：PSS 3.0→大客→营收\$151M(+23%)，平台\$136.4M(+27%)/买家71,454；指引>=22%，供应商-6%。
-- 财务：美国盈利→抵国际亏，GAAP亏\$15.1M/重组\$1.46M/现金\$231M，Q2 \$155–157M。
-- 本工作台核查：CIK 0001657573 Archives无Siemens AG。
+## 交叉核查与口径边界
+- 本工作台核查：GAAP 亏 \$15.1M（重组 \$1.46M）、现金 \$231M，供应商降 6%。
 
 ---
 
