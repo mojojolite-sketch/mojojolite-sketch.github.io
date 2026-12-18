@@ -30,9 +30,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：近期六项具身智能开源与商业进展共同指向一条清晰的工程演进脉络——行业正从“单纯堆叠遥操作轨迹时长”转向“细粒度子任务标注、异构数据混合世界模型、仿真辅助跨本体灵巧手迁移及专用进度验证器”的全链路提效。
-- 定义：本篇汇总 Scale AI 与 Hugging Face 联合推出的 FineART/FineART-VLA、Lumos 与多校合作的 PRIME W0、AcrossDEX 1.0、破壳机器人 RoboAPI/Poke-Aurora、Nua Artificer 及法国初创 Bleu Robotics 六项近期具身基础设施进展。
-- 背景与归属：资料覆盖 arXiv 预印本（2609.36416v1、2610.39528、2610.40210）及开源社区/初创公司公开披露，聚焦长程任务拆解、世界模型表征与灵巧手迁移效率。
+- 观点：六项近期具身开源与商业进展共同印证，行业瓶颈已从「堆叠单一遥操作时长」转向==细粒度子任务标注密度、异构多源世界模型、仿真辅助灵巧手重定向与专用进度验证器的全链路提效==，但脱离人工子任务提示的纯自主长程规划仍接近归零。
+- 定义：横评 FineART/FineART-VLA、PRIME W0、AcrossDEX 1.0、破壳机器人 RoboAPI/Poke-Aurora、Nua Artificer 及 Bleu Robotics 六项具身基础设施进展。
+- 背景与归属：综合 arXiv 预印本（2609.36416v1、2610.39528、2610.40210）、Scale AI 博客与欧洲融资披露（EU-Startups），覆盖学术开源与商业初创两类证据口径。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1. Representative demonstrations from FineART dataset. FineART is the largest…](assets/auto_pdf_2b182ce9_fig1.webp)
@@ -43,39 +43,41 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.11 · Figure 6. FineART-VLA cross-embodiment YAM evaluation. Policies are mid-trained for…](assets/auto_pdf_2b182ce9_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 细粒度子任务数据与世界模型策略（FineART 与 PRIME W0）
+## 领域运行图景与关键约束锚点
 
-- FineART 数据集体量：由 Scale AI 与 Hugging Face 联合发布（arXiv:2609.36416v1），基于 Trossen ALOHA2 平台采集 40,543 条轨迹、1,718 小时、1.855 亿帧图像与 151 项任务，标注 533,913 条细粒度子任务标签（达 ABC-130K 的 2.5 倍），且 22.8% 为接触密集型长尾操作。
-- FineART-VLA 架构与实测：在 π0.5 基础上结合 2B Gemma 骨干与 300M 动作专家，并采用 Knowledge Insulation 机制实现 7.5 倍训练加速；在 3,400 次真机测试（rollouts）中，空间消歧任务成功率由 32% 跃升至 100%，在 Mobile YAM 平台展现 10 倍数据效率（125 条数据达 26.4%，优于基线 1,250 条的 18.4%）。
-- 长程自主规划断点：FineART 论文同样坦承，在完全脱离人工子任务提示（human subtask hints）的纯自主长程任务中，策略端到端成功率仍为 0.0%，凸显高层规划与底层执行解耦仍是未解难题。
-- PRIME W0 异构混合训练：由 Lumos 联合清华大学、CUHK 与 NUS 提出（arXiv:2610.39528），整合 10,000 小时异构数据（60% 遥操作、30% UMI 便携采集、10% 仿真）。
-- PRIME W0补充：采用逐层 KV 融合、异步子目标世界模型（async subgoal WM）、Cholesky ADM 与 Top-2 MoE 架构，在 LIBERO 达 99.1%（Long 98.6%），真机实测 78.1% 领先 π0.5 的 69.1%。
+2026 年底工业与开源具身栈面临四道现实工程约束，Interact Analysis 统计显示去年全球生产的 2 万余台人形机器人仅约 10% 进入真实场景应用，症结集中在数据效率与长程可靠性：
+- 单一任务标签粒度过粗：传统开源数据常把整段操作只标为一句「拆箱」，导致底层策略在多步依赖任务中漏步即崩；提高「子任务级时间戳标注密度」成为撬动 10 倍数据效率的新杠杆。
+- 前馈 VLA 的「动力学—语义断层」：传统视觉-语言-动作模型每步只看当前帧，存在时间近视（难处理遮挡与多阶段接触歧义，而逐帧重跑 VLM 算力过高）与语义压缩（单层瓶颈丢弃 VLM 中间层空间几何特征）两大短板。
+- 跨本体灵巧手数据稀缺与闭环验错缺口：高自由度灵巧手遥操极慢，需借人手视频仿真重定向跨本体复用；同时通用大模型做执行进度裁判易发幻觉，催生专用小参数进度验证器（progress verifier）。
+- 工厂端黑箱不可解释与小样本诉求：制造业难以提供数百小时示教且要求 99%+ 良率与安全可解释，推动部分欧洲初创绕开端到端黑箱，尝试溯因学习（abductive learning，结合符号规则推理与小样本归纳的混合学习范式）。
 
-## 跨本体灵巧操作与生态工具（AcrossDEX、破壳、Nua 与 Bleu）
+## 细粒度子任务与异构世界模型主线（FineART 与 PRIME W0）
 
-- AcrossDEX 1.0 跨手型迁移：论文（arXiv:2610.40210）将 HOT3D 数据集中的 99 段人手视频片段重定向至 Genesis 仿真环境中的 Inspire 与 Allegro 灵巧手。
-- AcrossDE延伸：结果显示基础行为克隆（BC）在开盒任务达 40.6%，显著高于 Flow Matching（18.8%）与 Diffusion（9.4%），在物体旋转任务达 100% 与 93.3%，但目前仍局限为纯仿真验证（sim-only）。
-- 破壳机器人 RoboAPI / Poke-Aurora：由许华哲团队推进，结合主从控制（MRC）与 UMI 鱼眼视觉采集方案，在团队自建基准上录得 86.0%、54.1% 与 87.7% 的任务成功率，优于其内部对比的 Astra 与 π0.5 基线。
-- Nua Artificer 进度验证器：定位为 4B 参数量的专用操作进度验证模型（progress verifier），用于替代通用大模型进行过程打分与失败截断，目前公开信息仅以图表形式披露，尚未发布完整技术报告与权重。
-- Bleu Robotics 溯因学习路线：总部位于巴黎，近期完成 500 万欧元（€5M）Pre-Seed 融资，主打溯因学习（abductive learning）小样本范式；创始人宣称仅需 10 次演示、1 小时即可在产线任务实现 99%+ 成功率，但缺乏第三方独立评测。
+- FineART 与 FineART-VLA（Scale AI & Hugging Face，arXiv:2609.36416v1）：基于 Trossen ALOHA2 采得 40,543 条轨迹、1,718 小时、1.855 亿帧与 151 项任务，标注 533,913 条细粒度子任务（为 ABC-130K 的 2.5 倍），其中 22.8% 属接触密集长尾操作。模型在 π0.5 基础上耦合 2B Gemma 骨干与 300M 动作专家，借助 Knowledge Insulation（知识隔离，冻结或隔离预训练 VLM 语义梯度免受动作头破坏）实现 7.5 倍训练加速 → ==在 3,400 次真机 rollout 中将空间消歧由 32% 拉升至 100%，并在 Mobile YAM 上跑出 10 倍数据效率（125 条达 26.4%，超越基线 1,250 条的 18.4%）==；但论文坦承完全脱离人工子任务提示的纯自主长程成功率仍为 0.0%。
+- PRIME W0（Lumos 联合清华、CUHK、NTU，arXiv:2610.39528v1）：整合 10,000 小时异构数据（60% 遥操作、30% UMI 便携采集、10% 仿真），以三项机制打通动力学—语义断层：
+  - 逐层 KV 注入（per-layer KV injection）：将预训练 VLM 各中间层键值对直接送入 Adaptive Top-2 MoE 动作专家，保留全局意图到局部几何的多尺度表征。
+  - 动力学感知条件化：结合异步世界模型子目标图像预测（async subgoal WM）与 DINOv2 历史帧语义桥接，以低算力同时补齐向前视觉锚点与长程历史趋势。
+  - 动作动力学流形流匹配（Cholesky ADM）：用带协方差结构的噪声建模关节运动学耦合约束，使生成轨迹贴合低维物理可行流形。
+- PRIME W0 四阶段训练与实测：先完成通用 VLM 预训练与几何感知动作分词（DAT）下词预测，再冻结 VLM 训练 DiT 流匹配解码器与 Adaptive MoE，最后解冻联合端到端 SFT（可选动作前缀压缩去噪步数） → ==在 LIBERO 达 99.1%（Long 98.6%），真机实测 78.1% 领先 π0.5 的 69.1%==。
 
-## 基础设施演进共性与工程落地启示
+## 六项进展横向对标与证据分层
 
-- 数据维度从“时长”转向“结构密度”：FineART 用 53 万余条细粒度子任务标签撬动 Mobile YAM 10 倍数据效率，PRIME W0 则以 60% 遥操作、30% UMI 与 10% 仿真的异构混合架构突破单一采集上限，说明高质量标注密度与多源配比正取代单纯堆小时数。
-- 灵巧手与专用验证器补齐短板：AcrossDEX 1.0 探索人手视频经仿真重定向至 Inspire/Allegro 灵巧手，Nua Artificer 用 4B 专用模型接管过程进度判定，两者分别瞄准“末端执行器跨本体迁移”与“降低闭环自检幻觉”两大产业刚需。
-- 商业化披露分层：对比 Scale AI/Hugging Face 与高校联合体完整开源数据与论文指标，部分商业初创团队（如 Bleu Robotics、破壳机器人）仍以自建榜单或单方宣称为主，投资与工程选型须严格区分可复现基准与早期路演叙事。
+| 项目 / 机构 | 切入层与核心机制 | 已公开量化实测 | 证据等级与核心短板 |
+| --- | --- | --- | --- |
+| FineART-VLA（Scale AI / HF） | 53.4 万细粒度子任务 + 知识隔离 | 空间消歧 32%→100%；Mobile YAM 10 倍样本效率 | arXiv 论文 + 开源数据；无人工提示自主长程 0.0% |
+| PRIME W0（Lumos / 清华等） | 1 万小时异构混合 + 逐层 KV + ADM | LIBERO 99.1%；真机 78.1%（π0.5 69.1%） | arXiv 论文 + 消融完备；强依赖四阶段多源管线 |
+| AcrossDEX 1.0（arXiv:2610.40210） | HOT3D 99 段人手视频重定向至 Inspire/Allegro | 开盒 BC 40.6% 胜 Flow 18.8%/Diff 9.4%；旋转 100%/93.3% | 纯 Genesis 仿真（sim-only），尚未过真机迁移关 |
+| 破壳机器人（许华哲团队） | RoboAPI / Poke-Aurora（主从控制 MRC + UMI 鱼眼） | 自建基准 86.0% / 54.1% / 87.7%，胜内部 Astra/π0.5 | 仅自建内部基准，缺少第三方开源复现 |
+| Nua Artificer | 4B 专用操作进度验证器（替代通用大模型） | 仅以展示图表披露进度打分与失败截断 | 无技术报告、无公开权重与独立评测 |
+| Bleu Robotics（巴黎，€5M Pre-Seed） | 溯因学习小样本可解释产线控制 | 宣称 10 次演示、1 小时即达 99%+ 产线准确率 | 创始人单方路演口径，缺第三方工业审计 |
+- System 1–System 2 生态切入与欧洲工业对照：FineART-VLA 作为 Hugging Face LeRobot 生态首个开源双系统（System 1 执行动作专家 + System 2 子任务推理骨干）实现，把「开箱—掀盖—取出物品」拆成带起止时间戳的细粒度动作切片，直接瞄准多步操作缺步即崩的痛点；商业侧则呈现明显分化——据 Interact Analysis 统计，去年量产的 20,000 余台人形机器人中仅 10% 落地真实作业，端到端黑盒动辄需要数百小时训练数据且难保产线安全，这正是 Bleu Robotics（€5M Pre-Seed）押注 10 次示教可解释溯因学习的现实背景，同期欧洲工业具身融资亦向垂直软件与技能栈集中（法国 Inbolt 融资 €11M、挪威/美国 Trener Robotics 融资 €26M、比利时 Motion 融资 €1.7M）。
+- 动力学—语义断层拆解：PRIME W0 论文（arXiv:2610.39528v1，Lumos SZ Lab 联合清华、CUHK、NTU）将传统前馈 VLA 瓶颈归为两项耦合缺陷——一是时间近视（temporal myopia），只看当前帧难解遮挡与接触歧义，逐帧重跑完整 VLM 又算力过载；二是语义压缩（semantic compression），单层特征丢失 VLM 中间层累积的层级语义与空间几何，削弱流匹配去噪早期的高层引导与后期精细控制，这解释了其同时引入逐层 KV 注入、异步子目标世界模型、DINOv2 历史语义桥接与 Cholesky ADM 协方差噪声的必要性。
 
-## PRIME W0 架构设计与四阶段训练管线拆解（一手论文补充）
+## 工程边界与可复现条件
 
-- 问题定义与作者团队：PRIME W0（Physical pRIors from World Models for Embodied Manipulation，arXiv:2610.39528v1，2026-10-29 发布）由 Lumos SZ Lab、Lumos Robotics 联合清华大学（THU）、香港中文大学（CUHK）与南洋理工大学（NTU）团队提出（作者包括 Huabin Peng、Fagang Jin、Yancong Wei、Tengfei Ma、Chuhang Liu、Chao Yu 与 Liqing Chen）。论文指出当前前馈式 VLA 普遍受限于“动力学—语义断层”（dynamics–semantics gap）：其一是时间近视（temporal myopia），单靠当前帧难以处理遮挡、接触歧义与多阶段长程操作，而对每帧历史重复运行完整 VLM 又计算代价过高；其二是语义压缩（semantic compression），单层压缩特征会丢失 VLM 中间层累积的层级语义与空间几何信息，削弱流匹配去噪早期的高层语义引导与后期的精细运动控制。
-- 三项协同架构机制：针对上述瓶颈，PRIME W0 提出分层条件流匹配框架：（1）逐层 KV 注入（per-layer KV injection），将预训练 VLM 各中间层的键值对直接注入 Adaptive MoE 动作专家，保留从全局任务意图到局部空间锚点的多尺度表征；（2）动力学感知条件化，结合异步世界模型子目标图像预测（async world-model subgoal-image prediction）与 DINOv2 历史帧语义桥接（historical-frame semantic bridge），以低算力开销同时引入向前视觉锚点与长程历史运动趋势；（3）动作动力学流形流匹配（Action Dynamic Manifold，ADM），采用具备协方差结构的噪声建模机器人关节间的运动学耦合约束，使生成轨迹贴合低维物理可行流形。
-- 四阶段联合训练流程：PRIME W0 将训练拆分为四步递进流水线——第一阶段开展通用多模态 VLM 预训练（涵盖图文描述与 VQA）；第二阶段引入几何感知动作分词（DAT action tokens），在遥操作、UMI 与仿真混合语料上进行视觉运动下词预测（NTP）预训练；第三阶段冻结 VLM，装配 DiT 流匹配解码器、世界模型注入与 Adaptive MoE 专家进行连续动作与状态去噪预训练；第四阶段联合解冻 VLM 与动作专家实施端到端 SFT，以复合目标统一优化流匹配、MoE 负载均衡及 VLM/WM 辅助监督，并可选引入动作前缀 token 缩短推理去噪步数。
-
-## 交叉核查与口径边界
-
-- 信源完备度缺口：本工作台核查确认，本期原始汇总清单中原计划收录的 Sam Altman Cheeky Pint 访谈因 403 访问受限、Logan Olson 的 X 帖文因平台拦截均未能抓取正文，未纳入本次结论。
-- 基准可比性边界：FineART 与 PRIME W0 具备完整 arXiv 论文及可复现指标，而 AcrossDEX 1.0 尚未过真机迁移关，破壳机器人为自建基准、Nua Artificer 仅有图表、Bleu Robotics 属创始人单方宣称，跨项目成功率不可直接横向比较。
-- 本工作台推断：2026 年底具身基座模型的竞争焦点已从“单一真机数据量”转向“细粒度子任务切分 + UMI/仿真异构混合 + 专用验证器闭环”，其中脱离人工提示的自主长程规划仍是全行业共同瓶颈。
+- 跨项目不可直接横向比拼：本工作台核查确认，六项进展在评测环境与披露透明度上分层显著——FineART 与 PRIME W0 具备完整预印本与真机消融，AcrossDEX 1.0 停留在纯仿真，破壳为内部自测，Nua 仅有图表而 Bleu 属融资通稿单方宣称，选型须严防将路演数字与公开基准混比。
+- 原始汇总抓取缺口：本期原清单中的 Sam Altman Cheeky Pint 访谈因 403 访问受限、Logan Olson 的 X 帖文因平台拦截均未获正文，未纳入本篇结论。
+- 产业演进判断：本工作台推断，2026 年底具身竞争焦点已转向「细粒度子任务切分 + UMI/仿真异构混合 + 专用进度验证器」组合拳，但完全脱离人工拆解的自主长程规划仍是全行业共同未解瓶颈。
 
 ---
 

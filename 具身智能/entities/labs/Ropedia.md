@@ -29,7 +29,7 @@
 
 - 这篇感觉很吊，可以和Maxinsight的工程文做个对比，看看双方的路线定义和取舍
 
-> 导读要点：观点：Ropedia Xperience 2 将静态米制 3D 场景与配准第一视角行为打通为闭环仿真评测底座，但双设备静态清场协议与 5 cm 配准门槛属高摩擦学术范式，短期难替代 Maxinsights 百万小时单趟交付产线。
+> 导读要点：观点：对照 Ropedia Xperience 2 与 Maxinsights 两条具身数据基建路线可见，手持 LiDAR 事后配准路线以 5 cm 阈值换取高保真静态 3DGS 场景资产，而 Maxinsights 凭借单趟硬同步穿戴、MaxSLAM（4.24 mm 误差）与 4 阶段自动质检把产能推向 45 万小时/月。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

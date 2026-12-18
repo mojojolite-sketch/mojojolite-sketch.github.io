@@ -270,6 +270,7 @@
 | Microsoft | [机构官网](https://www.microsoft.com/en-us/research/) | [LLM-as-Jev: LLMs Are Already Jev-Style Decisi…](https://arxiv.org/abs/2610.02076) | 1 | 1 | 1 | • Microsoft Research 研究团队发布 LLM-as-Jev（arXiv:2610.02076v3）。 | [查看档案](companies/Microsoft.md) |
 | Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
 | Model Hardware Standard (MHS) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Model%20Hardware%20Standard%20%28MHS%29.md) |
+| Modular | [official](https://www.modular.com/)、[github](https://github.com/modular) | [MAX 26.8: 20 new models across 13 architectur…](https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types) | 1 | 1 | 2 | MAX 推理平台与 Mojo 系统编程语言官方发布主体 MAX 与 Mojo 开源代码与内核仓库入口 | [查看档案](companies/Modular.md) |
 | Montaj | [Web](https://montaj.ag/) | [theSamPadilla/montaj: README & 2026-11-27 Ren…](https://github.com/theSamPadilla/montaj) | 1 | 1 | 3 | — | [查看档案](companies/Montaj.md) |
 | MoonBit | [Official Site](https://www.moonbitlang.com/) | [MoonBit vs Rust: AI Agent Token Efficiency on…](https://github.com/bobzhang/minisql-moonbit-vs-rust) +5 | 1 | 6 | 3 | 由 IDEA 研究院基础软件中心打造并孵化的 AI 原生编程语言与工具链。 | [查看档案](companies/MoonBit.md) |
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
@@ -285,7 +286,6 @@
 | Pi (Earendil Inc.) | [Official Site](https://pi.dev/) | [Pi Official Site: Minimal Coding Agent Harnes…](https://pi.dev/) | 1 | 1 | 3 | Mario Zechner (badlogic) 主导的极简编码 Agent 工具链 | [查看档案](companies/Pi%20%28Earendil%20Inc.%29.md) |
 | Ping Labs (T3 Tools) | [GitHub](https://github.com/pingdotgg) | [pingdotgg/t3code GitHub Repository & README (…](https://github.com/pingdotgg/t3code) +1 | 1 | 2 | 3 | pingdotgg GitHub 组织 | [查看档案](companies/Ping%20Labs%20%28T3%20Tools%29.md) |
 | Plato | [机构官网](https://plato.so/) | [Plato Raises \$16 Million to Build the Trainin…](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html) +2 | 1 | 3 | 2 | • 浏览器/计算机工作agent仿真环境公司。 • Computer Work Val含300个真实工作任务环境。 • 2026-10 A轮… | [查看档案](companies/Plato.md) |
-| Qualcomm | [机构官网](https://www.qualcomm.com/) | [Modular: MAX 26.8: 20 new models across 13 ar…](https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types) | 1 | 1 | 0 | — | [查看档案](companies/Qualcomm.md) |
 | Railway | [机构官网](https://railway.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 新一代开发者优先的云应用即时部署与基础设施平台。 • Tigris Data核心平台客户，代表AI与现代应用开发者的分发网络。 | [查看档案](companies/Railway.md) |
 | Replit | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Replit.md) |
 | Rivian | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Rivian.md) |

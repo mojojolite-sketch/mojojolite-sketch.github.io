@@ -29,30 +29,42 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 观点
 
-- 观点：Amazon 以「TorchNeuron 消除 PyTorch 迁移门槛 + Trainium3SR 补齐片上 SRAM 解码短板 + 2027 年末破壁外售」推动自研芯片破 250 亿美元年化规模，但外售形态定价未定且首版缺动态形状与 2.2 万项算子下沉。
-- 定义：Amazon（NASDAQ: AMZN）自研 AI 芯片 Trainium 从 AWS 云内独占转向 2027 年末外部数据中心商用的战略跃迁，及其配套开源后端 TorchNeuron 与 Trainium3SR/4 硬件路线。
-- 背景与归属：锚定 Amazon 2026-10-30 Q3 财报实录（CEO Andy Jassy）、AWS What's New、PyTorch 与 Annapurna Labs 联合博客及 2026-12-01 re:Invent 发布，属官方披露口径，旨在证明巨额 CapEx 回报并弱化云锁定顾虑。
+- 观点：亚马逊确认 2027 年末打破云内独占并对外出售 Trainium，==以 Trainium3SR 片上 SRAM 补齐 Decode 延迟短板、以开源 TorchNeuron 在 PyTorch 原生层拆除迁移门槛，但 39,000 项专属测试跳过与 22,000 项缺失算子表明软件栈离通用即插即用仍有距离==。
+- 定义：AWS 自研 AI 芯片 Trainium2/3/3SR/4 硬件代际演进、Q3 2026 财报与 10-Q RPO 订单、以及 Apache-2.0 开源栈 TorchNeuron 的技术与商业全景。
+- 背景与归属：基于亚马逊 Q3 2026 财报、10-Q、2026-12-01 re:Invent 发布及 2026-10-20 TorchNeuron 开源仓披露；外售硬件形态与定价梯度尚未公开。
 
-## 芯片商业体量、大客户绑定与硬件路线
+## 战略转折：自研芯片从云内独占走向外售
 
-1. 商业增长与外部化触发：2026Q3 AWS 营收同比增 39.3% 至 460 亿美元（10-Q 精确值 45,984 百万美元），推理已占 AWS AI 营收半数以上。Amazon 自研硅组合（Trainium、Graviton、Nitro）于 2026Q2 突破 250 亿美元年化运行率并在 Q3 维持三位数同比增速；Trainium 与 Graviton 收入承诺均同比增超 20 倍，Q3 单季为客户省逾 20 亿美元，Graviton 累计节流约 118 亿美元（性价比优势 30%–40%，98% 的 Top 1000 EC2 客户采用）。CEO Andy Jassy 确认应客户需求，计划于 2027 年末将 Trainium 开放至 AWS 外部部署。
-2. 超大实验室长单与 10-Q 核验：Trainium 承载 Bedrock 绝大多数流量（近 80% 财富 100 强调用），Anthropic 的 Claude 运行在逾 100 万颗 Trainium2 上，OpenAI 承诺自 2027 年起启用 2 GW Trainium 算力。结合库内 Q3 Form 10-Q 拆解，AWS 手握 5,780 亿美元 RPO（加权期限 6.1 年），其中 OpenAI（1,380 亿美元）与 Anthropic（至少 1,100 亿美元）长单均附带自研芯片性能履约条款；Amazon 全年现金 CapEx 预计达 2,200 亿美元，每周制造超 5 万台服务器机架、约每 14 秒装入 1 颗 AI 芯片。
-3. re:Invent 2026 硬件跃迁：TSMC 3nm 工艺的 Trainium3 已接近满额认购。12 月 1 日预览的异构推理系统 Trainium3SR 由 Trainium3 负责 Prefill、专用片上 SRAM 芯片接管带宽受限 Decode 并共用高速网与 SDK，配合 Amazon Ergo 编程模型输出由单芯片逾 400 tokens/s 飙至最高 2,200 tokens/s（近 5 倍提速）。Trainium4 定档 2027 下半年，目标上调至 Trainium3 的 10 倍算力、5 倍内存带宽、2 倍内存容量，引入 CPTC 量化将 KV cache 压缩 3.5 倍（AI 辅助设计提效近 30%）。应用端 RunwayML Praxis-1 机器人延迟压至 104 毫秒，Odyssey-3 世界模型实现逾 85% MFU 与 3.5 倍性价比提升；Amazon 亦于 11 月 23 日收购 Decart 优化技术（此前 Decart 称在 Trainium3 视频推理提速 4 倍、降本一半，官方未确认 WSJ 约 70 亿美元传闻）。
+亚马逊在 [Q3 2026 定制芯片需求与财报披露](https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings) 与 2026-12-01 re:Invent 期间释放了战略转折信号：CEO Andy Jassy 确认将于 2027 年末打破「自研芯片仅限 AWS 云内租用」的边界，首次面向外部客户出售 Trainium。支撑这一决策的底层基础，是 AWS 自研芯片（Trainium、Graviton、Nitro）在规模化出货后的商业闭环，以及 2026 年 10 月开源 TorchNeuron 带来的软件生态解绑。
 
-## TorchNeuron 软件栈与测试覆盖率核查
+## 硬件代际规格跃迁：Trainium3 至 Trainium4
 
-2026-10-20 Apache-2.0 开源公测的 TorchNeuron（github.com/aws-neuron/torch-neuronx）依托 PyTorch 原生 PrivateUse1 与 torch.accelerator 注册 neuron 设备，开发者改一行代码即可在 Trainium2/3 运行 Eager、Adaptive Eager 与 torch.compile（经 TorchDynamo、AOTAutograd、Torch-MLIR、StableHLO 编译至 NEFF，支持 BF16/FP32/FP16 及私有测试 FP8），配合节点内集合通信核与节点间 EFA（Nitro v7 单卡 1.6 Tbps）直映 DDP、FSDP2 与张量/流水线并行，兼容 vLLM Neuron 与 Transformers v5。Amazon 已向上游提交 26 个 PR，Deepgram 语音每美元有效秒数较 GPU 提约 60%，Cartesia 结合 NKI-lib 实现低延迟推理，逾 30 家内测客户覆盖机器人、世界模型与语音领域。
+从 Trainium2 到 2027 下半年交付的 Trainium4，亚马逊的架构演进聚焦推理低延迟、内存带宽与超大规模集群互联，同时引入分离式推理架构 Trainium3SR 与模型压缩技术。
 
-| 硬件/软件组件 | 核心规格与交付节奏 | 实测收益与生态进展 | 关键短板与约束 |
-| :--- | :--- | :--- | :--- |
-| Trainium3 / 3SR | TSMC 3nm；3SR 采用 Prefill + 片上 SRAM Decode 异构 | Ergo 输出提至 2,200 tokens/s；Praxis-1 延迟 104 ms | Trainium3 接近满额认购；3SR 尚处预览，动态 MoE 稳定性待验 |
-| Trainium4 | 2027 下半年交付；10x 算力 / 5x 带宽 / 2x 容量 | CPTC 量化压缩 KV cache 3.5 倍；AI 设计能效提近 30% | 2027 年末外售形态（芯片/服务器/机柜）与定价毛利未公布 |
-| TorchNeuron | 2026-10 开源 Public Beta，无 GA 日期 | 一行迁移；Deepgram 性价比 +60%；HF 扫描 10 万模型 | 约 3.9 万项 Neuron 跳过（含 2.2 万算子未下沉），缺动态形状 |
+| 芯片/平台代际 | 制程与交付节奏 | 关键算力与内存规格 Delta | 典型工作负载与实测表现 |
+| --- | --- | --- | --- |
+| Trainium2 | 规模量产部署中 | 支撑超大规模训练与推理集群 | Anthropic 部署超 100 万颗；Bedrock 多数负载已迁至 Trainium（覆盖约 80% Fortune 100） |
+| Trainium3 | 台积电（TSMC）3nm，2026 re:Invent 披露接近售罄 | 承接主力训练与 Prefill 阶段计算 | RunwayML Praxis-1 延迟 104 ms；Odyssey-3 实现 >85% MFU 与 3.5 倍性价比 |
+| Trainium3SR | 2026-12-01 re:Invent 发布 | Prefill 跑在 Trn3、Decode 迁至片上 SRAM，配合 Amazon Ergo 调度 | 单流生成速度由 >400 tok/s 跃升至 2,200 tok/s（约 5 倍提速） |
+| Trainium4 | 2027 年下半年（H2 2027）交付 | 相对前代 10 倍算力、5 倍内存带宽、2 倍内存容量；支持 CPTC KV Cache 3.5 倍压缩；约 30% 模块采用 AI 辅助设计 | 面向 2027 年末破壁外售及超大规模推理/训练集群，配合 OpenAI 2027 年起 2 GW Trainium 协议 |
 
-## 交叉核查与口径边界
+在模型优化侧，亚马逊于 2026 年 11 月 23 日收购 Decart 优化技术（视频生成提速 4 倍、成本降 50%；WSJ 传闻估值约 \$7B，官方未证实），将其直接整合进自研芯片的生成式视频与实时推理管线。
 
-- 本工作台核查：PyTorch 博客披露 2026 年 8 月 15.4 万项测试中约 6.9 万项跳过，含 3.0 万项上游过滤及 3.9 万项 Neuron 主动跳过——其中约 2.2 万项缺原生算子下沉（退回 CPU 或编译报错），另含 CUDA 专属路径及首版刻意不支持的动态与符号形状、稀疏张量、JVP 与任意注意力掩码；同期 Google 联手 Meta 开源 TorchTPU，软件兼容层竞争白热化。
-- 本工作台推断：外部化首要化解主权合规与云锁定顾虑并分摊 1,596.4 亿美元设备承诺，但在 2027 年末交付与动态形状补齐前，外部企业更可能将其作为对 NVIDIA CUDA 栈的议价筹码。
+## 商业化规模、RPO 承诺与资本开支强度
+
+财报与 10-Q 披露的数据印证了定制芯片已从成本中心转为 AWS 增速引擎。Q3 2026 AWS 营收同比增长 39.3% 至 \$46B（精确值 \$45,984M），其中推理已占 AWS AI 营收的 50% 以上。自研芯片（Trainium/Graviton/Nitro）在 Q2 2026 已突破 \$25B 年化运行率，Q3 继续录得三位数同比增长；Trainium 与 Graviton 的客户承诺额同比暴增超 20 倍，Q3 单季为客户节省成本超 \$2B。作为先行的自研 CPU，Graviton 累计为客户节省约 \$11.8B，提供 30%–40% 性价比优势并渗透至 98% 的 Top 1000 EC2 客户。
+
+积压订单层面，10-Q 披露的 RPO 总额高达 \$578B（加权平均期限 6.1 年），其中包含 OpenAI \$138B 与 Anthropic >=\$110B 的大额协议，且两份大单均附带严格的性能达标条款。为兑现交付，亚马逊全年现金 CapEx 拉升至 \$220B，并背负 \$159.64B 的设备采购承诺，对应产线节奏超过每周 50,000 个机架，平均每 14 秒落地一颗 AI 芯片。
+
+## 软件栈重构：TorchNeuron 开源与 69k 测试跳过缺口
+
+为了打破硬件外售的软件壁垒，亚马逊于 2026-10-20 以 Apache-2.0 协议开源 TorchNeuron，直接对接 PyTorch 原生 `PrivateUse1` 后端与 `torch.accelerator` 接口，开发者只需调用 `.to('neuron')` 即可触发 `TorchDynamo` -> `AOTAutograd` -> `Torch-MLIR` 的前端捕获，再经 `StableHLO` 编译为 `NEFF` 可执行文件。该栈支持 BF16、FP32、FP16 及私有 FP8 精度，底层打通 1.6 Tbps 的 EFA Nitro v7 互联，并原生兼容 DDP、FSDP2、vLLM、Transformers v5 与 NKI 内核接口。亚马逊已向上游提交 26 个 PR，吸引超 30 家 Beta 客户（包括 Deepgram 实现单位美元音频处理时长 +60% 及 Cartesia 语音推理迁移）。
+
+但软件成熟度仍存在显著工程缺口。2026 年 8 月针对 PyTorch 154,000 项测试套件的基线评估显示，约 69,000 项被跳过（含 30,000 项上游公共跳过与 39,000 项 Neuron 专属跳过），后者涵盖约 22,000 项缺失算子，且当前尚未完备支持动态/符号形状（Dynamic/Symbolic Shapes）、稀疏张量、前向自动微分（JVP）及任意掩码。这意味着外部客户在非标准模型结构上仍需承担较高的适配与算子补齐成本。
+
+## 竞争与外售落地边界
+
+破壁外售的具体形态（整机柜、板卡或裸片）、定价梯度、质保与渠道模式均尚未公开。同时，Google 正在同步推进 TorchTPU 路线，与 TorchNeuron 在 PyTorch 原生编译层正面交锋。面对 \$159.64B 设备承诺与大客户性能对赌条款，Trainium4 能否如期在 H2 2027 放量并压低动态图编译开销，将直接决定外售业务的毛利与复购率。
 
 ---
 

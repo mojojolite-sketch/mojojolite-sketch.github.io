@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 12 | 7 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 40 | 42 | 20 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 42 | 44 | 21 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 7 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 10 | 12 | 5 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -21,6 +21,7 @@
 | @JorgeCondeBio (X) | [X](https://x.com/JorgeCondeBio) | [查看档案](companies/%40JorgeCondeBio%20%28X%29.md) |
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [查看档案](companies/%40OpenAI%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
+| Anew Labs | [Official Website](https://anewbt.com/) | [查看档案](companies/Anew%20Labs.md) |
 | D3 Bio | [Web](https://www.d3bio.com/) | [查看档案](companies/D3%20Bio.md) |
 | Daphne Koller | [Official Profile](https://www.insitro.com/people/) | [查看档案](people/Daphne%20Koller.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/) | [查看档案](companies/insitro.md) |
@@ -72,6 +73,7 @@
 | @JorgeCondeBio (X) | [X](https://x.com/JorgeCondeBio) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) | 1 | 1 | 3 | — | [查看档案](companies/%40JorgeCondeBio%20%28X%29.md) |
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) | 1 | 1 | 3 | OpenAI 官方 X 账号 | [查看档案](companies/%40OpenAI%20%28X%29.md) |
 | AlphaFold | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AlphaFold.md) |
+| Anew Labs | [Official Website](https://anewbt.com/) | [Training AnewMind on Real Wet-Lab Data: A Clo…](https://anewbt.com/blog/anewmind-wetlab-rl) +1 | 1 | 2 | 1 | AI drug discovery company spun off from ByteDance, author of AnewDDE p… | [查看档案](companies/Anew%20Labs.md) |
 | AstraZeneca | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/AstraZeneca.md) |
 | Chai Discovery | [公司官网](https://www.chaidiscovery.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融… | [查看档案](companies/Chai%20Discovery.md) |
 | Chemify | [公司官网](https://www.chemify.io/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 英国格拉斯哥自动化化学合成公司，通过χDL化学编程语言驱动工业级Chemifarm无人反应堆，2025-2026年完成超5,000万美元B轮… | [查看档案](companies/Chemify.md) |
@@ -104,6 +106,7 @@
 | Valkai | [web](https://www.valkai.com/) | [Introducing Valkai & How It Works - Agent Sys…](https://www.valkai.com/how-it-works) | 1 | 1 | 0 | 官方产品说明、新闻稿与安全合规中心唯一一手站点 | [查看档案](companies/Valkai.md) |
 | Verily | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Verily.md) |
 | Xaira Therapeutics | [公司官网](https://www.xaira.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由David Baker与前基因泰克CSO Marc Tessier-Lavigne于2024年4月联合创立的AI制药旗舰公司，首轮融资超1… | [查看档案](companies/Xaira%20Therapeutics.md) |
+| 字节跳动（ByteDance） | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%EF%BC%88ByteDance%EF%BC%89.md) |
 | 晶泰科技 (XtalPi) | [公司官网](https://www.xtalpi.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 晶泰控股（2228.HK），由MIT博士后团队创立的量子物理+AI+机器人自动化湿实验平台公司；2025全年营收8.026亿元人民币（+20… | [查看档案](companies/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%20%28XtalPi%29.md) |
 | 肽为生物 (Peptway) | [公司官网](https://www.peptway.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 杭州肽为生物科技有限公司（Hangzhou Peptway Biotechnology Co., Ltd.），2024年11月25日成立于杭… | [查看档案](companies/%E8%82%BD%E4%B8%BA%E7%94%9F%E7%89%A9%20%28Peptway%29.md) |
 | 腾讯 | [web](https://www.tencent.com/) | [De novo design of high-potency dual-target th…](https://doi.org/10.1038/s41586-026-11338-1) | 1 | 1 | 2 | 腾讯公司官方网站入口 | [查看档案](companies/%E8%85%BE%E8%AE%AF.md) |

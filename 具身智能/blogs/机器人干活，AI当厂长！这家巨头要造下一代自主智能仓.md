@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：极智嘉（Geek+，2590.HK）正从单点 AMR 硬件商转向“Gravity 4D 具身执行 + Warehouse Brain 软件中枢”双引擎模式，借施耐德上海仓棕色地带 48 小时嵌入抢占熄灯仓入口，但软件订阅占比与高混合 SKU 无故障时长尚未披露。
-- 定义：本篇交叉梳理 Geek+ 2025 年底至 2026 年 11 月六篇官方通稿，拆解 24/7 Warehouse Autonomy Plan、Robot Arm Picking Station、Gravity 4D 与云原生 IOP 平台。
-- 背景与归属：综合极智嘉官网及 CEO Yong Zheng（郑勇）、Marie Peterson、Simon Houghton 在 LogiMAT 2026、RBR50 与 WAIC 2026 发布，经本工作台核查。
+- 观点：极智嘉（Geek+，2590.HK）正由单点 AMR 转向「Gravity 4D 具身执行 + Warehouse Brain 软件中枢」双引擎，借施耐德上海仓 48 小时嵌入抢占熄灯仓入口，==但高混合 SKU 夜间 MTBF、软件订阅占比及 8.1 万与 6.6 万+ 台出货口径差尚未获财报印证==。
+- 定义：交叉梳理极智嘉 2025 年底至 2026-11 六份官方发布，拆解 24/7 自主仓、Picking Station、Gravity 4D 与云原生 IOP。
+- 背景与归属：核自极智嘉官网（2026-11-06 等）及 LogiMAT、RBR50、WAIC 2026 披露，含 CEO 郑勇等管理层发言。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · 机器人干活，AI当厂长！这家巨头要造下一代自主智能仓](assets/auto_pdf_ea430487_p1.webp)
@@ -44,37 +44,29 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.9 · 把资深仓管人员积累多年的隐性经验，逐步变成仓库里「常驻」的智能。](assets/auto_pdf_ea430487_p9.webp)
 <!-- primary-visual-gallery:end -->
 
-## 全天候自主仓路线与施耐德上海仓实测
+## 三支柱熄灯仓战略与施耐德棕色地带实测
 
-- 三大支柱与三步走策略：2026 年 11 月 6 日发布的 24/7 Warehouse Autonomy Plan 将熄灯仓拆为 End-to-End Robotics（AMR 车队、Robot Arm Picking Station 与 Gino 1 人形机器人）、Geek+ Warehouse Brain（RMS、WES、IOP）与本地化服务网络三支柱。
-- 三大支柱与三步走补充：沿 Complete the Flow、Strengthen the Intelligence Loop 与 Scale Autonomy 推进，依托超 40 国、1,700+ 项目与日均数千万订单向订阅制延伸。
-- 无人拣选站与施耐德上海仓画像：2025 年 12 月发布的 Robot Arm Picking Station（获 2026 RBR50 创新奖）搭载 Geek+ Brain，支持数万 SKU 零样本抓取、Double Pick 双抓检测、48 小时上线及全量 On-premise 本地推理。
-- 无人拣选站与施耐延伸：在施耐德电气 22,000 平方米上海旗舰智能分拨中心（服务超千家工业客户），拣选效率达人工基线（150–300 pieces/hour）的 2 倍，准确率不低于 99.99%（测试期 100%）。
-- 欧洲与区域客户落地：2026 年 3 月 LogiMAT 2026 披露极智嘉累计部署超 66,000 台机器人、服务 950+ 客户（含 80+ 全球 500 强、复购率超 80%，5 月后客户口径更新为 1,000+）。
-- 欧洲与区域客户落补充：并在北欧与德国联合 STL 落地 Textile Logistics（PopPick 料箱托盘同区拣选）及 Med24 Phase 2（PopPick Lite 使医药履约产能翻倍），同步演示 RoboShuttle V4.0 + RS Air 与 SkyCube。
+2026-11-06 发布的 24/7 Warehouse Autonomy Plan 将全天候无人仓拆为三大支柱——End-to-End Robotics（AMR 车队、Robot Arm Picking Station 与仓储人形机器人 Gino 1）、Geek+ Warehouse Brain（RMS、WES、IOP）与本地化服务网络，沿「Complete the Flow — Strengthen the Intelligence Loop — Scale Autonomy」三步推进，依托全球超 40 国、1,700+ 项目与日均数千万订单向持续订阅制延伸。
 
-## Gravity 4D 世界动作模型与 GINO ECO 生态
+硬件切入点锁定高人力密度的拣选工位：2025 年 12 月发布、获 2026 RBR50 创新奖的 Robot Arm Picking Station 搭载 Geek+ Brain，支持数万 SKU 零样本抓取、Double Pick 双抓检测、48 小时上线及全量 On-premise 本地推理。在施耐德电气 22,000 平方米上海旗舰智能分拨中心（服务超千家工业客户），该站拣选效率达到人工基线（150–300 pieces/hour）的 2 倍，准确率 >=99.99%（测试期 100%）。欧洲区域同步拓展：2026 年 3 月 LogiMAT 披露累计部署超 66,000 台机器人、服务 950+ 客户（80+ 全球 500 强、复购率 >80%，5 月后客户口径更新为 1,000+），并在北欧与德国联合 STL 落地 Textile Logistics（PopPick 料箱托盘同区拣选）与 Med24 Phase 2（PopPick Lite 使医药履约产能翻倍），同期演示 RoboShuttle V4.0 + RS Air 与 SkyCube。
 
-- 双脑混合架构与 4D 蒸馏：2026 年 7 月 WAIC 2026 发布的 Gravity 采用 Mixture-of-Transformers 双脑设计，以 AR Transformer 任认知参谋拆解长程指令、Diffusion Transformer 任前线执行器生成连续动作。
-- 双脑混合架构与 延伸：借 Gravity 4D-VAE 蒸馏未来 RGB、Pointmaps 与 Scene flow 至世界动作模型（WAM），训练期融合视觉触觉力觉、推理期自动剪枝加速。
-- LIBERO-Plus 基准与消融结果：零样本测试中引入 4D 表征将主版本成功率由 73.73% 提至 78.62%（最优变体 79.25%），增益集中于视角变化、传感器噪声与光照扰动场景；消融证实 Pointmap-only 表现突出，而单纯叠加深度预测反而掉点。
-- 数据飞轮与 GINO ECO 开放生态：公司依托单仓超 5,000 台 Multi-Robot Orchestration 经验与双轨安全边界隔离模型迭代与产线稳定，推出 GINO ECO 向 AI 公司与高校开放硬件平台，并推进仓储通用人形机器人 Gino 1。
+## Gravity 4D 世界动作模型与 Warehouse Brain 软件栈
 
-## Warehouse Brain 软件中枢与云原生 IOP
+为打通异构机器人执行与全仓集群调度，极智嘉同步推出底层具身模型与上层云原生软件中枢，并依托单仓超 5,000 台 Multi-Robot Orchestration 经验推出开放硬件生态 GINO ECO，以双轨安全边界隔离模型迭代与产线稳定：
 
-- 双智能调度与合规底座：Warehouse Brain 整合 RMS、WES 与多租户云原生 IOP，兼顾 Orchestration Intelligence（动态路径与车队管控）及 Operational Intelligence（AI-powered 运维诊断），支持公有云、私有云与本地一键开仓，适配不足 100 台至超 1,000 台集群，通过 MLPS 2.0、ISO 27001 与 SOC 2 审计。
-- 四大运维模块与标杆案例：IOP 提供 Operations Analytics（BI/DW 与 KPI 剖析）、Device Analytics、24/7 Monitoring and Alerting 及无代码 Customizable Data Dashboards，已落地欧洲餐饮供应链 Nisbets 及跨境快时尚客户，后续计划深度集成 AI Agent 以拓展订阅式运维营收。
+| 核心子系统 | 架构与工程机制 | 公开实测与合规指标 | 披露与商业化缺口 |
+| --- | --- | --- | --- |
+| Picking Station | Geek+ Brain 端到端无人拣选站，本地推理防云端断链 | 施耐德上海仓效率 2× 人工、准确率 >=99.99%、48 小时上线 | 未披露试点具体 SKU 覆盖数、软包破损率、连续运行时长与人工清障频次 |
+| Gravity 4D（WAIC 2026） | Mixture-of-Transformers 双脑（AR Transformer 拆解长程指令 + Diffusion Transformer 生成连续动作）；4D-VAE 蒸馏未来 RGB、Pointmaps 与 Scene flow，训练融合视触力觉、推理剪枝加速 | LIBERO-Plus 零样本成功率由 73.73% 升至 78.62%（最优变体 79.25%）；消融证实 Pointmap-only 贡献突出、单纯叠深度预测掉点 | 自测未开源权重与评估脚本，未公开参数量与端侧毫秒级时延 |
+| Warehouse Brain & IOP | 整合 RMS、WES 与多租户云原生 IOP，兼顾 Orchestration 与 Operational Intelligence；含 Operations/Device Analytics、24/7 告警与无代码看板 | 支持公有/私有/本地一键开仓，适配 <100 至 >1,000 台集群，通过 MLPS 2.0、ISO 27001 与 SOC 2 审计；落地欧洲 Nisbets 与跨境快时尚 | 未披露 IOP 订阅定价、ARPU 与软件独立毛利率 |
 
-| 模块系统 | 架构定位 | 关键实测与规格 | 披露与商业边界 |
-| :--- | :--- | :--- | :--- |
-| Picking Station | Geek+ Brain 端到端无人拣选站 | 效率 2x 人工、准确率 >=99.99%、48 小时上线、On-premise | 未披露施耐德仓 SKU 总数、软包破损率与清障频次 |
-| Gravity 4D | MoT 双脑 + 4D-VAE 蒸馏 WAM | LIBERO-Plus 73.73% 升至 78.62%（最优 79.25%） | 自测未开源权重与脚本，未公布参数量与端侧毫秒时延 |
-| Warehouse Brain | RMS / WES / 多租户云原生 IOP | 适配 <100 至 >1,000 台、1,000+ 企业采用、三项安全合规 | 未披露 IOP 订阅定价、ARPU 与软件独立毛利率 |
+## 口径偏差与 SaaS 估值的检验门槛
 
-## 交叉核查与口径边界
+六份材料均出自极智嘉第一方新闻稿与博客，缺少 2590.HK 定期财报的软件收入分部交叉印证。各通稿间亦存在统计口径并存：客户数先后出现 850+、950+ 与 1,000+ 版本，出货量存在中文稿 8.1 万台与 2026 年 3–4 月英文 PR 6.6 万+ 台之间的增量口径差，且 11 月新通稿未更新总出货数。1,700+ 现场工作流与超 80% 复购率证明棕色地带渐进改造具备强落地性，但熄灯仓能否撑起 SaaS 估值倍数，仍待高混合 SKU 长期 MTBF、夜间人工介入率与软件订阅占比的独立披露。
 
-- 信源属性与统计口径偏差：本工作台核查确认，全部参数均出自极智嘉第一方新闻稿与博客，缺少 2590.HK 定期财报软件收入分部印证；各通稿间客户数存在 850+、950+ 与 1,000+ 版本并存，且 11 月公告未更新总出货台数。
-- 商业变现检验门槛：本工作台推断，1,700+ 现场工作流与超 80% 复购率使棕色地带渐进改造具强可行性，但熄灯仓能否兑现 SaaS 估值，仍待高混合 SKU 长期无故障时长（MTBF）及软件订阅占比的独立披露。
+## 棕色地带改造优势与商业兑现路径
+
+极智嘉在 24/7 自主智能仓战略上的差异化在于拒绝「推倒重来」式的全自动化重建，转而通过 48 小时即可嵌入现有仓储动线的 Robot Arm Picking Station 与兼容多品牌车队的 Warehouse Brain，让已有 1,700+ 现场工作流的客户按工位渐进升级。随着 RoboShuttle V4.0 + RS Air、SkyCube 与 PopPick 系列在欧洲医药与服饰物流持续放量，公司正试图以 GINO ECO 开放硬件底座与 Gino 1 仓储人形机器人延伸至非标异形件拣选，再借多租户云原生 IOP 的 AI Agent 运维诊断把一次性硬件项目转化为高毛利订阅现金流。但这一估值切换能否成立，最终取决于单仓高混合 SKU 下的长期无故障运行时长、夜间人工介入率以及定期财报中软件订阅收入占比的实质抬升。
 
 ---
 

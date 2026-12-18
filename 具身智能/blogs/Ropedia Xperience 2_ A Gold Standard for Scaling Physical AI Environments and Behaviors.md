@@ -33,9 +33,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 观点
 
-- 观点：Ropedia Xperience 2 将静态米制 3D 场景与配准第一视角行为打通为闭环仿真评测底座，但双设备静态清场协议与 5 cm 配准门槛属高摩擦学术范式，短期难替代 Maxinsights 百万小时单趟交付产线。
-- 定义：arXiv:2611.17060 提出的物理 AI 环境与行为联合采集复用框架，结合手持 LiDAR 扫描与头戴全局快门四目录制，支撑 Real-to-Sim、重定向、虚拟遥操与长程轨迹生成。
-- 背景与归属：Ropedia Research Team（Hao Li、Zhaoxi Chen、Fangzhou Hong，顾问 Ziwei Liu）2026-11-12 发布，衔接自研 Xperience-10M、Holi-World 与 SpatialBench，具备确立行业基准品牌的叙事动机。
+- 观点：对照 Ropedia Xperience 2 与 Maxinsights 两条具身数据基建路线可见，==手持 LiDAR 事后配准路线以 5 cm 阈值换取高保真静态 3DGS 场景资产，而 Maxinsights 凭借单趟硬同步穿戴、MaxSLAM（4.24 mm 误差）与 4 阶段自动质检把产能推向 45 万小时/月==。
+- 定义：两条真实世界具身数据工程路线的横向工艺对照——学术开放型双级配准（Ropedia Xperience 2，arXiv:2611.17060）对工业规模化单趟采集（Maxinsights Beyond 1M Hours & MaxSLAM）。
+- 背景与归属：综合 Ropedia 论文/官网（2026-11）与 Maxinsights 技术披露整理，聚焦真机操作数据供应链的精度、良率与边际成本。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1 | Ropedia Xperience 2 overview. The pipeline can register egocentric HOMIE r…](assets/auto_pdf_504378c6_fig1.webp)
@@ -51,24 +51,37 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原论文 p.16 · Figure 11 | Long-horizon trajectory generation. Rollouts of one eight-subtask task i…](assets/auto_pdf_504378c6_fig11.webp)
 <!-- primary-visual-gallery:end -->
 
-## 双设备技术底座、1,589 场景质检与三大基准
+## 领域运行图景与关键约束锚点
 
-1. 问题起点与双设备硬参：前沿模型直出控制仍脆——GPT-6 Astra 在 42 任务 RoboDojo 均成功率 22.48%，RxR 指令跟随 92 %、HM3D 目标搜索 82 %，但跨 3 平台 11 次插头插拔 0 成功、23 次导航仅 9 成功。Ropedia 采用两阶段解耦采集：HESAI KOSMO 手持 LiDAR（2 鱼眼 + 2 广角，卷帘快门，无 IMU/音频）先扫静态环境并生成 COLMAP 位姿、Mesh 与 3DGS；Ropedia HOMIE Gen2 头戴四目全局快门相机（2 前 + 2 后，50 µs 硬件同步，200 Hz IMU，4 声道音频，1920x1088 重投影误差 <0.5 px，前视针孔裁为 1452x824、双目深度 480x272）再录人类操作，输出 30 Hz SLAM 位姿、21 关节 MANO 手姿、EgoAllo 推算 52 关节 SMPL-H 全身动作及 LMM 三层级语义标注。配准链路以 SIFT + RANSAC + PnP 升维再经鲁棒 Umeyama 求解变换矩阵 S，PASS 要求中位误差 <=5 cm、P90 <=12 cm、重力偏差 <=2 度、ICP <=10 cm 且 <=2 度，FAIL 为定位 <8 帧或 P90/ICP >30 cm，且单次全局变换无法修正局部 SLAM 漂移。
-2. 质检漏斗与分布偏斜：1,780 份工单剔除 168 份未定级与 2 份未完成上传后，1,610 份进入决策分母，保留 1,589 份（98.7%）、Delete 21 份（1.3 %，含 12 例门动、8 例重建失败、1 例人车穿行）。释放集由 Perfect 148 份（9.3 %）、Usable 934 份（58.8 %）与 Reuse 507 份（31.9 %）构成；家庭室内占 87.4%（1,389 份），仅卧室与客厅即占 61.4 %，高密度操作区厨房（81.6%）与卫生间（58.0%）Reuse 残缺率远高于均值，152 份户外扫描则有 86.2% 达 Usable 或 Perfect。行为库覆盖 596 站点（443 户家庭）、74 任务、4,230 条共 131 小时。
-3. 三大基准与四条复用链路：20 场景固定子集（15 室内 + 5 室外）上，深度几何端 π^3 保持最低 ATE（0.3916–0.4569 m）与最高 5 cm F-score（0.2517–0.3901），DA3-Giant 在 Medium/Dense 位姿 AUC@30 度居首（0.8486/0.8074），DUSt3R/MASt3R/MASt3R-SLAM 在 Dense 阶段 OOM，CUT3R AUC 由 0.4103 跌至 0.0625；3D 检测端仅 Boxer 达 24.69 AP25、6.09 AP50，其余 6 法均低于 7 AP25；空间智能 500 题端 Gemini-2.5-Pro 74.2%、GPT-6 Astra High 71.8%、HoliWorld-VL-4B 67.8%、Qwen2.5-VL-72B 60.4%，全员距离题 <=34%、平移 <=55%。下游验证 Real-to-Sim 217 物体数字孪生、10.3 分钟重定向（底盘 96 m、指尖中位误差 0.40–0.55 cm、P95 <2 cm、ZMP >=0.46 cm）、VR 虚拟遥操与家庭 8 子任务长程生成 30/30（100 %）通关（单轨 3,869–4,255 步、均值 2.2 分钟、算力生成 10–16 分钟）。
+随着仿真数据在真实杂乱家居中的迁移瓶颈日益凸显，具身智能的瓶颈正从模型参数量转向「真实物理世界数据的精度-吞吐三角」。行业内分化出两条截然不同的数据采集与时空对齐工艺：
+- 两级事后配准路线（Ropedia Xperience 2）：先用禾赛 KOSMO 手持 LiDAR 扫描房间生成静态网格与 0 阶 3DGS，再戴 HOMIE Gen 2（4 路全局快门鱼眼 30 fps、<50 µs 同步、200 Hz IMU）采集第一视角交互视频，事后运行开源管线 `xperience-register`（SIFT+RANSAC+PnP+Umeyama）对齐两级坐标。
+- 单趟硬同步穿戴路线（Maxinsights）：跳过独立静态建图，直接以单趟穿戴式硬件同步双目视觉 + IMU 运行自研视觉惯性里程计 MaxSLAM，并规划叠加力觉手套 MaxGlove 直接在单次作业中同步落盘时空轨迹与接触力。
 
-## 第一性原理对账：Ropedia vs Maxinsights
+拆解两条路线的工程取舍，必须锚定三个物理与运营指标：
+- 绝对轨迹误差（ATE，Absolute Trajectory Error）：衡量相机或头显还原轨迹与真实空间轨迹的均方根偏差；头显误差会通过人体手臂长度形成「杠杆臂放大效应（lever arm amplification）」，即使头显旋转偏 0.57°，经 0.50 m 手臂杠杆传导至指尖也会叠加为毫米级位置漂移。
+- 质检良率与人效：纯人工目检难以支撑十万小时级月产，自动化多阶段质检闭环决定了每有效小时的数据综合成本。
+- 场景几何复用与操控精度分流：Real-to-Sim 仿真重建需要完整 3D 静态网格，而灵巧手插拔策略训练对指尖厘米级乃至毫米级相对误差极其敏感。
 
-| 对比维度 | Ropedia Xperience 2（arXiv:2611.17060） | Maxinsights（Beyond 1M Hours & MaxSLAM） | 底层工程取舍 |
-| :--- | :--- | :--- | :--- |
-| 硬件与现场协议 | 双设备两趟采集：KOSMO 先清场扫静态场景，HOMIE Gen2 再录人手，无力触觉 | 单趟穿戴硬同步双目 + IMU + 轻标定触觉手套 MaxGlove（2027 目标 100 万 h 力数据） | 静态米制 Mesh/3DGS 换取仿真闭环 vs 单趟现场工效与接触力模态 |
-| 标定精度与规模 | PASS 中位 <=5 cm、P90 <=12 cm，不修局部漂移；1,589 场景、131 h 行为 | MaxSLAM 动捕 ATE 4.24 mm / 0.57 度（较 Basalt 降错 94.7%），99.90% 完整率；200 万+ h、45 万 h/月、\$250M 预计 ARR | 规模差 3–4 个数量级；MaxLoop 将四道质检连乘良率由 81% 提至 96%（QC 降本 80%） |
-| 解锁能力与盲区 | 零真机闭环评测与纯算力 Rollout；盲区在静态清场假设、无真实力传感与厨房高残缺 | 百万小时高动态接触燃料与少样本微调；盲区在离线开环片段缺可复位评测场 | 闭环环境评测层与开环动态接触燃料层在 Eval & Deploy 交汇 |
+## 双路线硬件工艺、精度量级与产能经济对照
 
-## 交叉核查与口径边界
+| 维度 | Ropedia Xperience 2（双级配准） | Maxinsights（单趟硬同步 + MaxSLAM） |
+| --- | --- | --- |
+| 采集工艺 | Level 1 手持 KOSMO LiDAR + Level 2 HOMIE Gen 2 分步采、事后配准 | 单趟穿戴硬同步双目 + IMU，一步输出连续轨迹，规划叠加 MaxGlove 力觉 |
+| 定位/配准精度 | PASS 阈值中位 <=5 cm、P90 <=12 cm、重力 <=2°；单一全局变换难消局部漂移 | MaxSLAM ATE 4.24 mm / 0.57°（较 Basalt 降 94.7%），轨迹完整率 99.90% |
+| 指尖误差传导 | 5 cm 级全局配准底噪叠加上游手部估计算法误差，难支撑紧公差插拔 | 按 0.50 m 手臂杠杆臂换算，头显位姿引起的指尖漂移压至 6.53 mm 级 |
+| 数据规模与月产能 | 1,780 采 → 1,589 留存，596 地点、4,230 切片、总计 131 小时 | 累计超 200 万小时，月产达 45 万小时，2027 年规划 100 万小时力觉数据 |
+| 质检闭环与良率 | 人工裁定 1,610 场景留存 98.7%（Perfect 9.3% / Usable 58.8% / Reuse 31.9%） | MaxLoop 4 阶段自动质检将有效良率从 81% 提至 96%，质检成本降 80% |
+| 商业定位与开放度 | 学术公开基准；代码 Apache-2.0，数据 CC BY-NC 4.0（禁商用） | 商业数据供应链龙头；外部估算 ARR 约 \$250M |
 
-- 本工作台核查：Appendix B.4 披露 91 份缺省 QC 扫描被政策豁免归入 Usable，33 份冲突取最优，实际完好比例低于 68.1%；按 0.50 m 杠杆臂倒算，MaxSLAM 纯轨迹指尖偏移仅 6.53 mm，而 Ropedia 5 cm 配准门槛宽松逾一个数量级，重定向 0.40–0.55 cm 仅衡量相对估计人手的跟随度。
-- 本工作台推断：百万小时级闭环评测的可行解在于单趟高通量穿戴采集叠加前馈三维重建模型按需升维，无需一线员在商用后厨清场慢扫。
+- 精度与场景资产的剪刀差：Ropedia 用多一道手持 LiDAR 扫描换来 217 件可交互 Real-to-Sim 资产与完整家居 3DGS，在空间问答、3D 检测基准与室内导航预训练上具备稀缺价值 → 但在灵巧手精细操作层面，5 cm 配准阈值与 Maxinsights 6.53 mm 指尖漂移之间拉开近一个数量级的精度差距。
+- 规模化吞吐的分水岭：双级采集在真实家庭环境面临单户进场耗时与门体移动/反光重建失效（厨房 81.6%、浴室 58.0% 仅达 Reuse 档） → Maxinsights 以单趟穿戴叠加 MaxLoop 自动质检将质检成本砍掉 80%、良率拉到 96% → ==当客户需求从百小时科研基准迈向十万小时级商业预训练，单趟采集加自动化质检成为唯一可线性扩容的工厂形态==。
+- Ropedia 基准底数与空间评测回溯：Xperience 2 的建库动机直接来自 RoboDojo 42 任务实测（GPT-6 Astra 整体仅 22.48%，RxR 92%、HM3D 82%，11 项插拔全 0），留存 1,589 场景（删除率 1.3%）中室内家居占 87.4%（卧室与客厅合计 61.4%），辅以 LMM Annotation 语义标注管线与开源配准 API；在 20 场景 6-DoF 位姿、AbsRel 与 AUC@30° 深度重建及 500 题 Spatial QA 中，DA3-Giant Dense 录得 AUC@30° 0.8074，Gemini-2.5-Pro 达 74.20%（GPT-6 Astra High 71.80%、Qwen2.5-VL-72B 60.40%），进一步印证该路线强于空间智能 AI 评测与静态 3D 资产沉淀，在高频灵巧手策略预训练上则让位于 Maxinsights 的单趟毫米级管线。
+
+## 工程边界与可复现条件
+
+- 未经审计与规划口径：本工作台核查确认，Maxinsights 约 \$250M ARR 属外部行业估算口径，非经审计财报；其 100 万小时 MaxGlove 力觉数据属 2027 年规划目标，目前公开材料未披露 MaxGlove 长期磨损标定与多手套一致性实测。
+- 开源交付与许可落差：Ropedia 论文虽统计 1,589 场景 / 131 小时，但 Hugging Face 首批仅释出 126 个场景（约 1.07 TB）且受 CC BY-NC 4.0 非商用限制，另存在 91 条缺质检覆写 Usable 与 33 条冲突择优记录。
+- 路线互补判断：本工作台推断，两条路线在具身栈中承担不同生态位——Ropedia 类双级资产适合构建高保真仿真评测场与空间智能基准，而真机策略规模化预训练仍需向 Maxinsights 式的硬同步毫米级 SLAM 与原生力觉穿戴收敛。
 
 ---
 

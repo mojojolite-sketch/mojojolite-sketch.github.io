@@ -29,34 +29,36 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 ## 观点
 
-- 观点：前 OpenAI CRO Bob McGrew 等创立的 Arda Industries 以 \$232M 融资、\$1.5B 估值出圈，目前在 Anduril 跑通的是“软件定义制造工程”层（将 CAD/PLM 变更自动译为车间 SOP）；机器人自动编程执行与消费电子回流仍处原型期，受制于夹具公差与供应链硬约束。
-- 定义：Arda 用 AI 代理整合 CAD、PDF 与 PLM 构建统一制造数据模型（Single Source of Truth），在产品改型时自动重排工序、工装与作业指导书。
-- 背景与归属：综合 arda.ai、Tectonic Defense（2026-10-23）与 AIPressRoom（10-20）；累计融资 \$232M（\$72M 种子轮 + \$160M A 轮）。
+- 观点：前 OpenAI CRO Bob McGrew 创立的 Arda Industries 以 \$232M 融资、\$1.5B 估值出圈，已在 Anduril ArsenalOS 跑通「软件定义制造工程」层（SOP 编制提速 5–10 倍），==但工业机器人自动编程仍处原型期，向消费电子扩张亦受制于夹具公差与供应链成本墙==。
+- 定义：以 AI 代理整合 CAD、PDF 与 PLM 构建统一制造数据模型，在产品改型时自动重排工序、工装与作业指导书。
+- 背景与归属：核自 arda.ai、Tectonic Defense（10-23）与 AIPressRoom（10-20）；累计融资 \$232M（\$72M 种子 + \$160M A 轮）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · 如果只看Arda的描述，其描述的远期的智能机器人+智能产线调度还有点远，近期的AI构建和](assets/auto_pdf_80aa38da_p3.webp)
 <!-- primary-visual-gallery:end -->
 
-## 四段式工艺翻译链与 Anduril ArsenalOS 一线实证
+## 四段式工艺翻译链与 Anduril 一线实证
 
-- 解决设计与制造响应剪刀差：传统制造依赖由 CAD 经制造工程师（ME）编 BOP、工业工程师（IE）排产线再到人工编写 SOP 的线性人工传递，难以匹配防务与硬件周级迭代节奏。
-- Arda 将平台拆为四步：01 Translate（导入 CAD/PDF/PLM 映射标准工艺）、02 Plan（生成工序、工装夹具、质检与可视化作业指导书，保留 ME 审核权限）、03 Optimize（车间反馈回流修正排程）与 04 Adapt（设计修订时自动识别受影响工位并重配产线）。
-- 现役软件层提速 5–10 倍：首发客户 Anduril 在 Arda 正式注册前即将其智能装配 AI 代理接入制造技术栈 ArsenalOS 多条产线，应对 Arsenal One 拦截器周级改型需求。据公司与 Anduril COO Matt Grimm 披露，基础作业指导编制由 10 小时压至 15 分钟，复杂工程工作流由最多 30 小时压至约 2.5 小时，整体提速 5–10 倍并提前拦截装配错误。
-- 机器人执行原型远景：传统单工位工业机器人编程耗时 3–6 个月、成本近 \$1M，常在调试完成前产品已改型；Arda 正基于同一工艺推理底层开发现有工业机器人控制代理，目标将机器人产线变更周期从数月压缩至数天，但该模块目前仍处原型阶段。
+传统制造依赖 CAD 经制造工程师（ME）编 BOP、工业工程师（IE）排线再到人工写 SOP 的串行传递，难以承受防务与先进硬件的周级改型节拍。Arda 在正式注册前即作为设计伙伴嵌入 Anduril 制造栈 ArsenalOS，将工艺翻译拆为四步闭环：
 
-## 创始班底、Palantir 基因与跨行业扩张阻力
+| 工作流阶段 | 工程输入与自动化动作 | Anduril ArsenalOS 实证与落地状态 |
+| --- | --- | --- |
+| 01 Translate | 导入 CAD、PDF 与 PLM，映射为统一标准工艺数据模型 | 已上线多条 Arsenal One 拦截器产线，应对周级设计迭代 |
+| 02 Plan | 自动生成工序、工装夹具、质检点与可视化作业指导书，保留 ME 审核权 | 基础作业指导耗时由 10 小时压至 15 分钟；复杂工艺流由最多 30 小时压至约 2.5 小时（整体提速 5–10 倍，提前拦截装配错误） |
+| 03 Optimize | 回流车间一线执行反馈，动态修正排程与工位节拍 | 由 Anduril COO Matt Grimm 公开背书，细节良率指标未披露 |
+| 04 Adapt + 机器人原型 | 设计修订时自动锁定受影响工位重配产线；底层延伸至工业机器人控制代理 | 目标将传统 3–6 个月、近 \$1M 的单工位机器人编程压至数天，但机器人执行模块目前仍处原型阶段 |
 
-- 豪华创始组合：CEO Bob McGrew（前 OpenAI CRO，曾任 Palantir 首个十年工程产品高管并参与构建前线部署工程师模式，提出在西得克萨斯打造自动化“深圳级”硬件响应能力）；首席 AI 官 Augustus Odena（前 Adept 联创兼研究负责人、Google Brain 思维暂存区 scratchpad 共同提出者）
-- 补充细项：CTO Alex Mark（前 Palantir 国防工程负责人、参与 Project Maven 及美国国税局 IRS Direct File）；顾问 Jakob Frick（前 Radiant AI 创始人，后并入 SpaceXAI，曾任职 Palantir 6 年）。
-- 跨赛道外溢障碍：公司计划借 \$232M 资金从防务军工向无人机、智能手机消费电子及数据中心硬件扩张。但 AIPressRoom 亦警示，AI 制造流程在商业制造业规模化仍受制于既有工厂工作流惯性、系统集成 CAPEX、一线技工再培训成本及亚洲成熟消费电子供应链的深厚成本护城河。
+## 创始班底、Palantir 基因与跨行业外溢阻力
 
-- 融资结构与股东明细补充：公司累计 \$232M 融资由 Accel 与 Founders Fund 领投 \$72M 种子轮、Altimeter/Accel/Khosla Ventures 领投 \$160M A 轮构成，跟投方包括 8VC、XYZ、SVAngel 与 Felicis。
+Arda 团队集结了前线部署工程与大模型研究双基因：CEO Bob McGrew（前 OpenAI 首席研究官，曾任 Palantir 首个十年工程产品高管并参与搭建前线部署工程师模式，喊出在西得克萨斯构建自动化「深圳级」硬件响应能力）；首席 AI 官 Augustus Odena（前 Adept 联创兼研究负责人、Google Brain scratchpad 共同提出者）；CTO Alex Mark（前 Palantir 国防工程负责人，参与 Project Maven 与 IRS Direct File）；顾问 Jakob Frick（前 Radiant AI 创始人，后并入 SpaceXAI，曾任 Palantir 6 年）。
 
-## 交叉核查与口径边界
+手握 \$232M 弹药后，公司计划从防务军工向无人机、智能手机消费电子及数据中心硬件外溢。但 AIPressRoom 亦指出，商业制造业规模化远不同于高毛利、强定制的防务产线，AI 工艺平台必须直面存量工厂流程惯性、系统集成 CAPEX、一线技工再培训成本及亚洲消费电子供应链的深厚成本护城河。
 
-- 标杆自述与财务缺口：本工作台核查确认，5–10 倍提速均出自 Arda 与首发客户 Anduril 解除隐身期的商业发布口径，缺乏产线良率、节拍、返工率及对照实验方法披露；独立 ARR、除 Anduril 外的付费客户名单与合同额均未公开。
-- 文件与原型边界：Bob McGrew 专访逐字稿与 SEC Form D 优先股条款未在归档中直接取回；机器人自动编程执行模块尚无量产实测数据。
-- 本工作台推断：Arda 率先抓住了防务敏捷制造中“工艺文档与 BOP 翻译”的高痛点切口，但能否消化 \$1.5B 高估值，取决于第二家非防务工业标杆客户落地及机器人执行原型的真实良率验证。
+## 核查边界与估值消化检验点
+
+- 标杆自述与财务缺口：5–10 倍提速均出自解除隐身期与首发客户 Anduril 的联合商业发布，未披露对照实验方法、产线良率、节拍与返工率；公司独立 ARR、除 Anduril 外的付费客户名单与合同金额均未公开。
+- 底层文件与原型边界：CNBC 视频专访逐字稿与 SEC Form D 优先股条款未在归档中直接取回，机器人自动编程原型亦无量产实测数据。消化 \$1.5B 高估值的关键，在于能否跑出第二家非防务工业标杆客户并交出机器人执行层的真实良率曲线。
+- 商业扩张的关键验证路径：在防务领域，客户对周级改型响应速度的付费意愿远高于单件制造成本敏感度，这让 Arda 得以迅速切入 ArsenalOS；但在无人机、数据中心机柜与消费电子等商业制造场景，客户更关注单位良率提升与产线停机时间压缩，后续需观察 Arda 如何在非标 PLM 环境下保持 01 Translate 到 04 Adapt 的自动化准确率与低人工复核比。
 
 ---
 

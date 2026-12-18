@@ -29,33 +29,37 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 ## 观点
 
-- 观点：法律 AI 独角兽 Harvey 将设计规范封装为分层 AGENTS.md 并借 MCP 串联客户洞察、语音合成与 Figma 动效管线，验证了“人类定调 + Agent 并行量产”的营销工业化范式，但当前公开案例仍偏重工具生态展示，缺乏单位获客成本与转化 ROI 披露。
-- 定义：本文复盘 Harvey 内部“Frontier Marketing Org”实践，核心围绕多工具 MCP 编排、Figma 动效编译器及 Slack 集成协作 Agent `Spectre` 展开。
-- 背景与归属：源自 Harvey 官方博客《How Harvey is Building a Frontier Marketing Org》（2026-10-21），由 Shawn Farsai 与 Gabe Pereyra 撰写，涉及成员 Joey（Spectre）与 Ashleigh Whittaker（10 分钟语音克隆）。
+- 观点：Harvey 将设计规范固化为分层 `AGENTS.md` 并借 MCP 串联客户原声、语音合成与 Figma 动效管线，==跑通 69 分钟 36 条定制视频的「人类定调 + Agent 并行量产」流水线，但案例偏重 Figma 生态展示，缺乏分工具账单与真实获客转化 ROI==。
+- 定义：复盘 Harvey 内部「Frontier Marketing Org」工程实践，围绕分层品牌约束、MCP 编排、JS 动效编译器与 Slack 代理 `Spectre`。
+- 背景与归属：核自 Harvey 官方博客（2026-10-21），Shawn Farsai 与 Gabe Pereyra 署名，涉及 Joey 与 Ashleigh Whittaker。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.6 · 谁懂啊！梦幻消除战玩了就戒不掉！](assets/auto_pdf_2d58c86b_p6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 规范前置与设计管线重构
+## 弃用 HTML 与规范前置的设计工程重构
 
-- 分层品牌约束：团队用分层 `AGENTS.md` 固化品牌视觉与文案规则（Ink/Ivory 配色与 Harvey Serif/Sans 字体体系），让 Agent 在生成前即受硬性规范约束，避免事后人工返工。
-- 放弃 HTML 转向 Figma：团队曾尝试用 HTML/Pretext 生成宣传资产，但因浏览器字体上升/下降部留白（ascent/descent padding）难以精确控制，最终转向支持字高/基线裁切（cap height/baseline trim）与悬挂标点的 Figma。
-- 全局资产组件化：建立 `Product Map` 与 `Motion Primitives` 两个全局 Figma 库，将产品界面节点与标准动效原语抽象为 Agent 可调用的积木块。
-- 故事板即 PRD：直接在 Figma Motion 中以故事板充当产品需求文档，支持批量消化 50 条评审评论，并结合鼓点均衡（drumbeat EQ）对齐音画节奏。
+多数营销团队引入 AI 后仍陷入「生成快、返工慢」泥潭，根因在于缺乏机器可读的硬性视觉边界与精确排版载体。Harvey 团队先试水 HTML/Pretext 自动生成宣传资产，但浏览器对字体上升/下降部留白（ascent/descent padding）难以像素级控制，最终改道支持字高/基线裁切（cap height/baseline trim）与悬挂标点的 Figma，并搭起三层前置规范：
 
-## 三通道并行量产与组织嵌入
+1. 分层 `AGENTS.md` 硬约束：把 Ink/Ivory 配色方案与 Harvey Serif/Sans 字体体系写入分层规则文件，Agent 在动笔与出图前即受规范锁死，将合规校验左移。
+2. 全局组件库抽象：在 Figma 中沉淀 `Product Map`（产品界面节点）与 `Motion Primitives`（标准动效原语）两套全局库，把品牌资产转化为 Agent 可直接拼装的确定性积木。
+3. 故事板即 PRD：直接在 Figma Motion 中以故事板充当需求文档，支持一次性批量消化 50 条评审意见，并用鼓点均衡（drumbeat EQ）对齐音频与画面节奏。
 
-- 跨系统 MCP 编排：两周内累计消耗 15.6B tokens 串联 Figma、ElevenLabs 与 Figma Weave；通过 Enterpret MCP 自动拉取 Gong、Salesforce 与 Slack 客户原声，沉淀出覆盖 13 大类的 44 套通用工作流。
-- 动效编译与质检：用 ElevenLabs MCP 生成配音后，经由一段 750 行 JavaScript 引擎编译生成 Figma 动画，并自动输出 contact sheets 供人工快速抽检。
-- 三线并发总线：采用 3 个 builder 文件加 1 个 coordinator 文件的并行架构，配合带 20-flow QA Batch 的 Claude artifact 进度看板，在 69 分钟内产出 36 条定制客户视频。
-- 限额应对与日常化：触及 Figma 日调用上限后，过夜 Agent 自动继续生成了 97 份脚本与配音；此外将 `Spectre` 接入 Slack，使跨部门成员可直接发指令完成常规素材修改。
+## MCP 编排、动效编译与三通道并发量产
 
-## 交叉核查与口径边界
+在两周集中运转中，团队累计消耗 15.6B tokens 打通客户洞察、配音、编译与质检闭环（修正二手触发稿将 `Enterpret` 误拼为 `Enterprit` 的细节）：
 
-- 本工作台核查 Harvey 官方博客原文，该文系响应 Figma 生态展示语境发布，演示截图中的客户名称多为占位账户。
-- 官方仅披露 14 天 15.6B tokens 总量与 69 分钟 36 条视频产出，未公开分工具 token 占比、API 美元账单、Figma 日限额具体阈值及定制视频对真实销售转化的 ROI。
-- 本工作台推断：该范式对高频定制 B2B 物料具备显著提效价值，但 750 行编译脚本与分层品牌库的维护门槛决定了其更适合设计工程力量完备的团队。
+| 流水线环节 | 工具栈与实现机制 | 实测吞吐与工程产出 |
+| --- | --- | --- |
+| 客户原声采集 | Enterpret MCP 自动聚合 Gong、Salesforce 与 Slack 客户反馈 | 沉淀覆盖 13 大类的 44 套通用营销工作流 |
+| 语音与动效编译 | ElevenLabs MCP 生成克隆配音（Ashleigh Whittaker 10 分钟采声）+ 750 行 JS 引擎编译 Figma 动画 | 自动输出 contact sheets 供设计团队批量快速抽检 |
+| 三通道并发总线 | 3 个 builder 文件 + 1 个 coordinator 文件并行架构，配 20-flow QA Batch 的 Claude artifact 看板 | 69 分钟内产出 36 条账户定制客户视频 |
+| 限额兜底与日常协作 | 触发 Figma 日调用上限后由过夜 Agent 续跑；Slack 嵌入协作代理 `Spectre` | 过夜产出 97 份脚本与配音；跨部门成员可在 Slack 直接下发常规素材修改指令 |
+
+## 口径边界与团队复用门槛
+
+- 生态展示与账单缺口：官方博客发于 Figma 生态合作展示语境，演示截图多为占位客户名；全文仅报 14 天 15.6B tokens 总消耗与 36 条视频产出，未披露分工具 token 拆分、API 美元账单、Figma 日限额阈值及定制视频对成单的真实转化 ROI。
+- 维护门槛约束：这套工作流高度依赖 750 行自研动效编译脚本与持续维护的 Figma 品牌组件库，在设计工程能力完备的高客单价 B2B 团队提效明显，但中小团队直接照搬易陷入脚本与规则维护反噬。
 
 ---
 

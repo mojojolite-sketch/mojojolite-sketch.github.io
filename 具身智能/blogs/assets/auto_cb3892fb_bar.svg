@@ -2,7 +2,7 @@
   <rect x="0" y="0" width="960" height="418" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · 具身智能</text>
   <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">G1 实机手腕全局误差（mm）</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">实机精度、数采效率与同业路线横向对比 · N=4</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">仿真、G1 实机误差与遥操/自主集成横向对照 · N=4</text>
   <rect x="34" y="94" width="892" height="274" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <line x1="296.0" y1="108" x2="296.0" y2="334" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
   <text x="296.0" y="352.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0 mm</text>
@@ -17,8 +17,8 @@
   <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">Anchor 1（本文）</text>
   <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
   <rect x="296" y="123" width="83.1" height="16" rx="3" fill="#2B4C6F"/>
-  <text x="610.0" y="129.0" fill="#2E322F" font-size="11.8" font-weight="400">75.69 mm · 88.7%（Global）/ 35.5%（重定</text>
-  <text x="610.0" y="144.0" fill="#2E322F" font-size="11.8" font-weight="400">位）</text>
+  <text x="610.0" y="129.0" fill="#2E322F" font-size="11.8" font-weight="400">75.69 mm（可达子集 44.58 mm；局部 29.43</text>
+  <text x="610.0" y="144.0" fill="#2E322F" font-size="11.8" font-weight="400">mm） · 88.7%（Global）/ 35.5%（重定位）</text>
   <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
   <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">MimicLite v1.1</text>
   <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>

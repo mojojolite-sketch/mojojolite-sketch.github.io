@@ -28,30 +28,30 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 观点
 
-- 观点：Eka Robotics 以“视觉-力觉耦合模型（VFA）+ 简化软硬协同 + 物理仿真大规模 RL”切入工业灵巧操作，用实验室 1,500 次/小时（2.5 倍人工）分布外分拣证明短时 sim-to-real 吞吐潜力，但在传感 BOM 拆分与完整生产班次稼动率披露前，工业稳态落地仍有验证缺口。
-- 定义：聚焦通用灵巧操作的具身公司，以 Vision-Force-Action（VFA）软硬协同系统融合视觉与接触力反馈。
-- 背景与归属：基于 2026-10-20 a16z 备忘录（Raghu Raghuram、Yoko Li）与 \$150M A 轮公告；由 MIT Pulkit Agrawal 与前 DeepMind Tuomas Haarnoja 联创。
+- 观点：Eka Robotics 以「视觉-力觉耦合模型（VFA）+ 简化软硬协同 + 物理仿真大规模 RL」切入工业灵巧操作，==获 a16z 与 F-Prime 联合领投 \$150M A 轮并跑出实验室 1,500 次/小时（2.5 倍人工）分布外分拣，但传感 BOM 与完整生产班次稼动率尚未披露==。
+- 定义：专注通用灵巧操作的具身初创公司，将接触力作为与视觉并列的原生输入驱动操作。
+- 背景与归属：核自 2026-10-20 Eka 官宣与 a16z 备忘录（Raghu Raghuram、Yoko Li）；由 MIT Pulkit Agrawal 与前 DeepMind Tuomas Haarnoja 联创。
 
-## 融资阵容与实验室实证表现
+## 资本阵营、实验室实证与口径分层
 
-- A 轮融资结构：本轮 \$150M 由 Andreessen Horowitz（a16z）与 F-Prime（Fidelity 母公司 FMR LLC 旗下基金）联合领投，种子领投方 Obvious Ventures（Kahini Shah）与 E14 Fund（Habib Haddad）跟投。
-- 补充细项：参投方含 MFV Partners、Bison Ventures、Glasswing Ventures、Fine Structure Ventures、Samsung Next 及多家 Fortune-500 产业方。
-- 实验室吞吐成绩：在料箱分拣与导入（induction and bin-picking）分布外（out-of-distribution）多物体测试中，最高达 1,500 次/小时，约为人类基线（约 600 次/小时）的 2.5 倍。
-- 跨任务操作演示：同一系统展示了拧灯泡、电线与连接器插接，以及抓取草莓/树莓等易碎品与光滑工业零件的能力；Eka 公告并引述 WIRED（2026-04-29）对其早期机械爪的正面评价。
-- 工业记分牌标准：投资方明确将工厂验收归结为四项硬指标——每小时产出件数（units per hour）、报错率（error rates）、稼动率（uptime）与单件成本（cost per unit），直指传统固定夹具机器人“有节拍无通用”与学术模型“有泛化无节拍”的剪刀差（Generality-Performance Gap）。
+A 轮 \$150M 由 Andreessen Horowitz（a16z）与 F-Prime（Fidelity 母公司 FMR LLC 旗下）联合领投，种子领投方 Obvious Ventures（Kahini Shah）、E14 Fund（Habib Haddad）及 MFV Partners、Bison Ventures、Glasswing Ventures、Fine Structure Ventures、Samsung Next 与多家 Fortune-500 产业方跟投。复核一手书面公告与外媒报道时需严格分层：
 
-## VFA 软硬协同与物理仿真 RL 路径
+| 信息维度 | 一手官方公告与 a16z 备忘录实证 | 二级报道口径（TechCrunch 等，待一手核验） |
+| --- | --- | --- |
+| 融资与估值 | 确认 \$150M A 轮及全量投资阵容；未披露投后估值与种子轮金额 | TechCrunch 报道投后估值 \$1.45B、2025 年 5 月种子轮约 \$11M |
+| 吞吐与跨任务表现 | 料箱分拣导入（induction & bin-picking）分布外测试最高 1,500 次/小时（约人工 600 次/小时的 2.5 倍）；演示拧灯泡、电线/连接器插接、抓草莓/树莓及光滑零件 | 提及 >95% 成功率、<=1 公斤测试负载，一手书面公告未列明 SKU 分母与失败恢复耗时 |
+| 硬件成本与寿命 | 强调简化软硬协同以控成本并引述 WIRED（2026-04-29）对早期机械爪正面评价 | 报道夹爪成本 <\$1,000、额定寿命 500 万次（目标 2,000 万次），缺 BOM 明细 |
 
-- 接触力直驱控制：面对插接卡滞、物体打滑与形变，纯视觉与世界模型难以实时纠偏；人类手部虽具约 24 个自由度与数千生物感受器，逐一仿生复刻成本与故障率极高，Eka 转而通过算法、传感、控制器与执行器一体化协同设计（co-design），将接触力作为与视觉并列的原生输入动态修正轨迹。
-- 仿真强化学习扩经验：摒弃高度依赖人类遥操示范（工时昂贵且缺乏失败恢复样本）的模仿学习主流路线，参照 AlphaZero 与 RL 编程智能体范式，在物理仿真中分钟级生成数千小时交互经验，遍历摩擦、位姿与失败恢复场景，使经验随算力扩展。
-- 创始团队互补底座：Pulkit Agrawal 长期深耕力感知控制（force-aware control）与仿真到真机迁移；Tuomas Haarnoja 兼具 SAC 算法原创与 DeepMind 人形机器人真机部署履历，直接瞄准接触动力学（contact dynamics）sim-to-real 误差难题。
-- a16z 具身版图卡位：对照 a16z 已布局的工业装箱 RaaS（Tutor Intelligence）、具身世界模型（Embo）及数据工具链（Foxglove、PrismaX），Eka 补齐了“触力控操作基础模型 + 仿真 RL”环节，目标是让中小批量与多品种长尾工序无需重做治具集成即可自动化。
+## VFA 软硬协同、仿真 RL 与 a16z 生态卡位
 
-## 交叉核查与口径边界
+投资方将工厂验收压缩为四项工业记分牌：每小时产出件数（UPH）、报错率、稼动率（uptime）与单件成本，直指传统固定夹具「有节拍无通用」与学术模型「有泛化无节拍」的剪刀差（Generality-Performance Gap）。Eka 的破局路径避开了两条高成本老路：
+- 放弃高自由度仿生复刻，转向 VFA 原生力控：人手约 24 自由度与数千感受器难以低成本高可靠复现，而纯视觉在插接卡滞、打滑与形变下无法实时纠偏；Eka 通过软硬一体化 co-design，将接触力反馈直接并入模型原生输入动态修偏。
+- 放弃高人力遥操模仿，转向物理仿真 RL：参照 AlphaZero 与编程 RL 代理范式，在物理仿真中分钟级生成数千小时交互与失败恢复经验，使能力随算力扩展。两位创始人履历高度互补——Pulkit Agrawal 深耕力感知控制与 sim-to-real，Tuomas Haarnoja 兼具 SAC 算法原创与 DeepMind 人形真机部署经验。
+- 补齐 a16z 具身拼图：在 a16z 已投的工业装箱 RaaS（Tutor Intelligence）、具身世界模型（Embo）及数据工具链（Foxglove、PrismaX）之外，Eka 精准卡位「触力控操作基础模型 + 仿真 RL」，瞄准中小批量多品种长尾工序的免治具自动化。
 
-- 本工作台核查 a16z 备忘录与 Eka 官方公告：两份一手材料均服务于融资官宣与客户拓展，未披露投后估值与种子轮金额（\$1.45B 估值仅见于博客底部延伸阅读栏 TechCrunch 链接标题，未获一手全文核验）。
-- 1,500 次/小时为实验室受控自述口径，缺失 SKU 数量分母、单次成功率、负载上限、失败恢复耗时、传感模态与量产 BOM 拆分。
-- 本工作台推断：a16z 与 Eka 均坦承“实验室速度转化为完整生产班次持续可靠表现”是下阶段试金石，真实产线稼动率与换型成本才是决胜门槛。
+## 口径边界与工业稳态试金石
+
+官方公告与 a16z 备忘录均属融资官宣语境，1,500 次/小时实验室自述缺少 SKU 种类数、负载上限、传感模态与量产 BOM 拆分。正如双方共同承认的，把实验室峰值速度转化为工厂连续 24 小时完整生产班次的低报错率与低换型成本，才是决定 Eka 能否兑现高估值的真正试金石。
 
 ---
 

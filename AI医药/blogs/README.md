@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | Anew Labs 湿实验 RL 闭环：近 1T 参数 AnewMind 从头设计环肽与 HTRF … | Anew Labs 官方技术博客 | 2 | 有来源缺口 | [查看导读](Anew%20Labs%20%E6%B9%BF%E5%AE%9E%E9%AA%8C%20RL%20%E9%97%AD%E7%8E%AF%EF%BC%9A%E8%BF%91%201T%20%E5%8F%82%E6%95%B0%20AnewMind%20%E4%BB%8E%E5%A4%B4%E8%AE%BE%E8%AE%A1%E7%8E%AF%E8%82%BD%E4%B8%8E%20HTRF%20%E5%AE%9E%E6%B5%8B%E9%AA%8C%E8%AF%81.md) |
 | 2026-12-10 | Why AI Labs Could Become Drug Companies（a16z 专访 Ta… | Andreessen Horowitz (a16z) — The a16z Show | 7 | 有来源缺口 | [查看导读](Why%20AI%20Labs%20Could%20Become%20Drug%20Companies%EF%BC%88a16z%20%E4%B8%93%E8%AE%BF%20Tacit%20Labs%EF%BC%89.md) |
 | 2026-12-10 | Valkai 15 亿美元估值与生命科学 Agent 编排系统：临床开发与合规申报底座 | Valkai | 2 | 已整理 | [查看导读](%E7%BA%A2%E6%9D%89%E8%B5%84%E6%9C%AC%E3%80%81a16z%E3%80%81Index%20%E6%8A%A2%E7%9D%80%E6%8A%95%EF%BC%8CValkai%20%E4%BC%B0%E5%80%BC%2015%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%9AAI%20%E6%89%BE%E5%88%B0%E6%96%B0%E8%8D%AF%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E6%9D%A5%E8%AE%A9%E5%AE%83%E6%9B%B4%E5%BF%AB%E4%B8%8A%E5%B8%82%EF%BC%9F.md) |
 | 2026-12-09 | Kaon：Eddie Chang 与 Peng Cong 无线脑机接口亮相及 UCSF 语音解码临床… | Kaon · a16z · UCSF Chang Lab · NEJM / Nature / Science | 12 | 有来源缺口 | [查看导读](Kaon%EF%BC%9AEddie%20Chang%20%E4%B8%8E%20Peng%20Cong%20%E6%97%A0%E7%BA%BF%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3%E4%BA%AE%E7%9B%B8%E5%8F%8A%20UCSF%20%E8%AF%AD%E9%9F%B3%E8%A7%A3%E7%A0%81%E4%B8%B4%E5%BA%8A%E6%BC%94%E8%BF%9B.md) |

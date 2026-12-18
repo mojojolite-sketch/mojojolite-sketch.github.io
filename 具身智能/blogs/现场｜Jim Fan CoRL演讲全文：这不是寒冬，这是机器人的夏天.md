@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：Jim Fan 在 CoRL 2026 将具身智能拆解为 GR00T 2 世界动作模型（System 1）与 Astra 规划器（System 2）的 API 级解耦架构，并以全栈开源与硬件图纸下放锚定 NVIDIA 机器人事实标准。
-- 定义：NVIDIA GEAR 实验室负责人 Jim Fan 的大会主题演讲，系统阐述 System 1/2 交互接口、Cross-Adapt 跨形态迁移、双芯片端侧部署及 2026 年底至 2027 年初的开源交付排期。
-- 背景与归属：2026-11-10 CoRL 2026 主题演讲；Jim Fan 代表 NVIDIA 机器人生态布道，公开免费模型、仿真器与采集图纸旨在扩大开发者装机并拉动 Jetson 与数据中心算力消耗。
+- 观点：Jim Fan 在 CoRL 2026 主题演讲中将具身智能定型为「2B 参数 GR00T 2 本地 System 1 + Astra 云端 System 2」的 API 解耦架构，==并以模型权重、仿真器、标注引擎 Flora（成本约 Astra 的 1/125）与硬件图纸全栈开源锚定 NVIDIA 机器人生态标准==。
+- 定义：NVIDIA GEAR 实验室负责人 Jim Fan 阐述 System 1/2 协同协议、Cross-Adapt 跨域适配与 2026–2027 开源排期的大会主旨演讲。
+- 背景与归属：2026-11-10 CoRL 2026 现场演讲；代表 NVIDIA 机器人生态布道，免费开放工具链与图纸旨在扩大开发者装机并拉动 Jetson 与训练算力消耗。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图 · GR00T 2 联合视频—动作架构（NVIDIA 官方项目页静态图；官方资料补充）](assets/auto_web_dcf1a61c_fig1.webp)
@@ -42,24 +42,30 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![触发稿配图 · Turbo 与 SONIC 的三级控制结构（NVIDIA 白皮书图 9；裁取原图）](assets/auto_web_dcf1a61c_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-## System 1/2 解耦接口与端侧双芯片协同
+## 旧范式痛点与工程基线对照
 
-1. 三类解耦控制协议：System 1 由 2B 参数 GR00T 2 WAM 及空间 token 压缩至 1/4 的 Turbo 承担；System 2（Astra）经三套标准化接口介入——WAM API 负责视觉目标引导（visual steering），WAM Edit 支持本体感知级增量覆写与计数纠偏，ASPIRE 则通过无梯度 Code-as-Policy 恢复机制实现过夜装配接近 100% 的连续稳定性。
-2. Cross-Adapt 与端侧真机演示：Cross-Adapt 涵盖四条低成本迁移路径（UMI 迁至 YAM、动捕手套用于盐水过滤与抛掷、1:1 DexUMI 外骨骼及单段人类视频经 RL 迁至真机）。现场演示覆盖数据中心内存条插拔（早期物理自我改进雏形）、1 小时示范学习的 UPS 面单粘贴及 3–5 分钟 20 余步盐水过滤；Unitree G1 采用双芯片端侧架构，由 Jetson Thor 运行 Turbo 输出 80 个动作 token，联动 Jetson Orin 以 50 Hz 运行 42M 参数 SONIC 全身控制。
+2026 年 9 月前沿推理模型 Astra 发布后，机器人社区一度弥漫「博士研究沦为系统提示词」的悲观论调。Jim Fan 在演讲中用「悲伤五阶段到庆祝」正面回应这一路线分歧：大模型确实大幅抬高了高层任务理解、写代码与异常诊断上限，但物理世界不会停下来等待云端慢思考。因此机器人的 System 1（底层物理技能层）必须同时满足四条硬指标：本地低延迟运行、反应敏捷、易于通过示范教会、易于接受上层推理引导。
 
-## 2026–2027 全栈开源与商业边界
+围绕这一分工，NVIDIA GEAR 提出三套标准化 System 1/2 解耦控制接口：
+- WAM API（视觉目标引导）：由 2B 参数世界动作模型（World-Action Model，同一扩散 Transformer 联合预测未来视频帧与动作块）或其空间 token 压缩至 1/4 的加速版 Turbo 充当 System 1；上层 Astra 通过在相机画面上标点即可引导抓取与释放。
+- WAM Edit（本体感知级增量纠偏）：允许 System 2 在不重训底层权重的前提下，按本体感知状态实时覆写局部动作或纠正多步计数偏差。
+- ASPIRE（无梯度代码即策略恢复）：先在仿真中让 Astra 探索并积累可复用的代码技能库（Code-as-Policy，类似在代码空间做无梯度持续学习），真机执行若发生机翼装反或零件掉落，ASPIRE 立即接管执行恢复例程再交回 GR00T 2，借此把过夜连续装配稳健性推近 100%。
 
-| 开源组件 | 角色与关键规格 | 交付时间窗口 |
-| :--- | :--- | :--- |
-| GR00T 2 / Turbo | 2B WAM 权重与 1/4 空间 token 加速版 | 2026 年 12 月 |
-| SimFoundry 1.0 / 2.0 | 仿真数据生成与粒子/流体物理升级版 | 1.0 现已上线 / 2.0 2027 年初 |
-| ASPIRE & Flora | 无梯度恢复框架；本地标注评测（成本约 Astra 1/125） | 随全栈同步开放 |
-| Human-1M & 硬件图纸 | 首批 100,000 小时人类视频 + UMI / DexUMI 图纸 | 首批已上线 / 图纸随生态开放 |
+## Cross-Adapt 跨域路径、端侧双芯片与全栈开源排期
 
-## 交叉核查与口径边界
+为绕开目标机器人 1:1 遥操作采集瓶颈，演讲展示了 Cross-Adapt（论文称 X-Adapt）四条低成本数据迁移路径：手持 UMI 夹爪零样本迁至 YAM 完成长程装配、人类动捕手套迁至灵巧手完成 3–5 分钟 20 余步粗盐过滤及动态抛掷、1:1 机械映射外骨骼 DexUMI 迁至星动纪元/Sharpa 灵巧手配天机臂切香蕉做早餐、以及仿真强化学习叠加域随机化零样本迁至真机（注：动捕与 UMI 仍需目标机其他任务数据建立身体对应）。真机端侧部署采用双芯片分工：Unitree G1 由 Jetson Thor 跑 GR00T 2 Turbo（每次输出 80 个动作 token），联动 Jetson Orin 以 50 Hz 跑 42M 参数 SONIC 全身控制，现场以 1 倍速无剪辑完成数据中心内存条更换、1 小时示范学习的 UPS 面单剥贴、咖啡馆清理及划火柴点火演示。
 
-- 本工作台核查：演讲中提及的派对爆米花机每晚 \$20 ARR 系舞台调侃，不可作为商业化单价引用；Cross-Adapt 各子任务完整量化成功率及 SimFoundry 2.0 粒子求解器参数尚未披露，须待 2026 年 12 月权重与完整报告上线核验。
-- 本工作台推断：借 Flora 将本地标注评测成本压低两个数量级并开放采集硬件图纸，意在把开发者数据飞轮锁定在 NVIDIA 仿真与端侧芯片栈内。
+| 开源组件 | 技术角色与关键规格 | 交付时间窗口 |
+| --- | --- | --- |
+| GR00T 2 / Turbo | 2B 参数 WAM 权重（空间 token 压缩 1/4 版）与 Cross-Adapt 方法 | 2026 年 12 月 |
+| SimFoundry 1.0 / 2.0 | 带物理验证的 Real-to-Sim 仿真引擎，支持关节体与粒子/流体物理 | 1.0 已开放 / 2.0 2027 年初 |
+| ASPIRE 与 Flora | 无梯度代码恢复框架；本地数据整理/标注/自动评测套件（同等性能成本约 Astra 1/125） | 随全栈同步开源 |
+| Human-1M 与硬件图纸 | 首批 100,000 小时高质量人类视频 + UMI / DexUMI 采集设备完整图纸 | 首批数据已上线 / 图纸同步开放 |
+
+## 工程边界与可复现条件
+
+- 舞台修辞与实测缺口：本工作台核查确认，演讲中提及的爆米花摊每晚 \$20 ARR 属现场调侃，不可作为商业单价引用；全场演示虽强调 1 倍速无剪辑，但 Cross-Adapt 四条路径的完整多工况量化成功率及 SimFoundry 2.0 粒子求解器参数尚未披露，须待 2026 年 12 月权重与报告上线后独立核验。
+- 生态锁定逻辑：本工作台推断，NVIDIA 借 Flora 把标注评测成本压低两个数量级并开放 UMI/DexUMI 硬件图纸，意在把全球开发者的数据采集与仿真飞轮深度锚定在 Omniverse、Jetson Thor/Orin 与数据中心 GPU 栈内。
 
 ---
 

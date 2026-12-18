@@ -28,38 +28,31 @@ origin_domain: "arxiv"
 
 ## 观点
 
-- 观点：加州大学伯克利分校 BAIR 在 CoRL 2026 集中亮相 33 篇主会论文与 10 项 Oral/Spotlight，研究重心覆盖人形全身控制、触觉灵巧操作、多尺度具身记忆及多智能体自进化工作流。
-- 定义：本次参会阵容为伯克利人工智能研究院（BAIR）师生与联合机构在 2026 年机器人学习大会（CoRL，奥斯汀，11 月 9–12 日）发布的全量学术议程，不含主会演示赛道（Demo Track）。
-- 背景与归属：BAIR（UC Berkeley）于 2026 年 11 月 9 日发布官方会议日程汇总，场景与利益：展示实验室在具身基础模型、人形运动控制与智能体自动化领域的学术成果与研讨会组织布局。
+- 观点：UC Berkeley BAIR 在 CoRL 2026 集中发布 33 篇主会论文、10 项 Oral/Spotlight 与 4 篇 LBR 海报，==主轴全面收敛向可微世界模型全身控制、第一视角人类数据缩放、多尺度具身记忆与跨传感器触觉策略，并与 NVIDIA GEAR、Physical Intelligence 高比例联合署名==。
+- 定义：BAIR 及合作方在 2026-11-09 至 11-12 奥斯汀 CoRL 2026 的参会全量议程（3 Oral、7 Spotlight、4 LBR、4 场研讨会，不含 Demo Track）。
+- 背景与归属：整理自 BAIR 官方博客（2026-11-09）与 CoRL 2026 议程页，映射高校与头部具身公司的联合研发版图。
 
-## 主会 Oral 报告与人形全身控制突破
+## 旧范式痛点与工程基线对照
 
-- 3 项 Oral 报告全部聚焦高维物理动作生成与数据扩展：
-- 人形全身控制（Oral O7）：由 Qiayuan Liao、Pieter Abbeel、Koushil Sreenath 等人发表的《SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model》，利用单一可微世界模型扩展人形机器人全身控制能力。
-- 灵巧操作数据扩展（Oral O5）：由 Ruijie Zheng、Trevor Darrell、Linxi Fan 等人合作的《EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data》，利用大规模第一视角人类操作视频扩展灵巧手操作策略。
-- 策略优化方法（Oral O4）：由 Brent Yi、Pieter Abbeel、Angjoo Kanazawa 等人提出的《Flow Policy Gradients for Robot Control》，将流模型策略梯度引入机器人控制。
-- 围绕人形全身运动与安全边界，BAIR 在 Spotlight S7 及海报环节推出多项配套工作，包括阶梯感知攀爬（LadderMan）、基于残差强化学习的安全过滤（ResSafe）、杂乱环境导航全身 VLA 模型（TANGO）、复杂地形感知运动（RPL），以及反事实视频生成（Counterfactual Video Generation）与重建场景合成交互（VLK）。
+从 BAIR 本届 33 篇主会论文（周一 10 篇、周二 11 篇、周三 12 篇）的选题分布来看，具身智能学界已告别单任务桌面模仿学习，集中攻坚四道制约真机泛化的底层工程瓶颈：
+- 高维全身控制算力墙：传统无模型集群 PPO 训练人形动作跟踪动辄消耗万卡时，BAIR 推出单一可微世界模型 SuperMimic（Oral O7）与流模型策略梯度 FPO++（Oral O4，将连续流匹配生成分布直接接入策略梯度优化），以一阶梯度与连续流分布压低样本与算力开销。
+- 灵巧操作与触觉跨传感割裂：单本体遥操数据昂贵、不同触觉传感器难以通用，BAIR 分别以大规模人类第一视角视频缩放 EgoScale（Oral O5）与跨触觉传感器通用基础策略 FTP-1、特权触觉潜变量蒸馏 PTLD、触觉反应灵巧操作 T-Rex 及 500 小时视触觉集 TouchScale 破题。
+- 长程记忆缺失与动作分块瓶颈：前馈 VLA 缺少长视界状态记忆且受限于动作分块（Action Chunking，一次预测多步动作块以平滑轨迹但削弱即时反应），BAIR 联合 Physical Intelligence 等提出多尺度具身记忆 MEM（Spotlight S1），同期探索异步边缘导航 AsyncVLA 与链式目标记忆分解 GLST。
+- 多智能体编排与跨时间尺度协同：针对高层推理慢（秒级）而底层接触快（毫秒级）的矛盾，清华大学赵行在同场 Early Career Keynote 提出按时间尺度切分 S2（秒级推理）—S1（数十 Hz 策略）—S0（数百 Hz 底层控制），以训练期世界模型/思维链监督叠加流式动作分词实现端到端加速；BAIR 则在 Spotlight S6 推出图即策略自学习框架 GaP 与 Playful Agentic Robot Learning。
 
-## 多尺度具身记忆、触觉感知与智能体机器人
+## 论文矩阵、主旨演讲与研讨会布局
 
-- 记忆机制与泛化策略（Spotlight S1）：Sergey Levine、Chelsea Finn、Kyle Vedder、Brian Ichter、Quan Vuong 等人合作发表《MEM: Multi-Scale Embodied Memory for Vision Language Action Models》，为视觉-语言-动作模型引入多尺度具身记忆；
-- 续前：同期还展出异步边缘导航模型 AsyncVLA、在线链式目标导航记忆分解框架 GLST，以及探讨动作分块（Action Chunking）机理与流反转引导的通用策略研究。
-- 多智能体自动化与真机自进化（Spotlight S6 及海报）：Ken Goldberg、Trevor Darrell 团队展出可玩式智能体机器人学习（Playful Agentic Robot Learning）与面向变体自动化任务的图即策略多智能体自学习框架 GaP；
-- 续前：真机自进化方向则推出 ENPIRE 及多项 Late-Breaking Results（LBR #15 在线探索扩展、LBR #19 引导式自我改进、LBR #54 自主翻转及 LBR #26 快速 Real2Sim 工具包 RoboSimStudio）。
-- 跨传感器触觉操作：BAIR 联合多所高校展出跨触觉传感器通用基础策略 FTP-1、仿真到现实特权触觉潜变量蒸馏 PTLD、触觉反应灵巧操作 T-Rex 及触觉好奇心驱动交互工作，并在 11 月 12 日研讨会发布涵盖 500 小时人类视觉与触觉数据的 TouchScale。
+| 议程板块 | 代表工作与领衔学者 / 联合生态 | 技术机制与工程定位 |
+| --- | --- | --- |
+| 3 项 Oral 报告 | SuperMimic（O7，Qiayuan Liao / Pieter Abbeel / Koushil Sreenath）；EgoScale（O5，Ruijie Zheng / Trevor Darrell / Linxi Fan）；FPO++（O4，Brent Yi / Pieter Abbeel / Angjoo Kanazawa） | 单一可微世界模型全身控制；第一视角人类数据灵巧操作缩放；流策略梯度控制 |
+| 7 项 Spotlight | MEM（S1，Sergey Levine / Chelsea Finn / Brian Ichter / Quan Vuong）；Diagnosing Compositional Generalization；Playful Agentic Robot Learning；GaP（S6，Ken Goldberg）；LadderMan / ResSafe / TANGO（S7） | 多尺度具身记忆；组合泛化诊断；智能体编排与变体自动化；阶梯攀爬、残差安全过滤与杂乱环境全身导航 VLA |
+| 触觉与真机自进化 | FTP-1、PTLD、T-Rex、Tactile Curiosity、TouchScale（500 h）；ENPIRE 与 4 篇 LBR（#15 在线探索、#19 引导自改进、#26 RoboSimStudio、#54 自主翻转）；RPL、TEXEDO、CLIFT、VLK | 跨传感器触觉基础策略与真机闭环迭代微调（含将 Gemini Robotics On-Device 转为人形专家） |
+| Keynote 与 11-12 研讨会 | Early Career Keynote：UC Berkeley Negar Mehr（多智能体交互与共识持续学习，Ken Goldberg 主持）、UT Austin Roberto Martín-Martín、清华 Hang Zhao；4 场 Workshop：《Do Robots Need World Models?》《Sim-to-Real-to-Field》《“Oops, I Erred”》《Dexterous Manipulation》 | S. Shankar Sastry、Claire Tomlin、Sergey Levine、Jitendra Malik 等领衔，直面世界模型必要性、失败恢复与灵巧操作落地 |
 
-## 主题演讲与 11 月 12 日研讨会学术布局
+## 工程边界与可复现条件
 
-- Early Career Keynote（11 月 9 日 14:00–14:30 CST）：UC Berkeley 机械工程系助理教授、ICON 实验室主任 Negar Mehr 发表题为《How Can Robots Learn to Interact and Coordinate with Others?》的演讲（Ken Goldberg 主持），探讨多智能体强化学习信用分配、交互演示模仿学习。
-- 续前：以及将多智能体共识优化形式化引入单机持续学习以平衡新技能获取与旧记忆保留；同场早期职业主旨演讲还包括 UT Austin 助理教授 Roberto Martín-Martín 与清华大学助理教授 Hang Zhao。
-- 研讨会组织与特邀演讲（11 月 12 日）：BAIR 成员主导或联合组织四场专题研讨会，包括《Do Robots Need World Models?》（Lasse Peters）、《Sim-to-Real-to-Field》（S. Shankar Sastry、Claire Tomlin 主旨演讲）、《“Oops, I Erred”》（Sergey Levine 任顾问。
-- 续前：Zhiyuan “Paul” Zhou 组织）及《Dexterous Manipulation》（Jitendra Malik 组织并作特邀报告），此外 Jitendra Malik、Ken Goldberg 与 Zhiyuan “Paul” Zhou 亦在多个专场发表特邀演讲。
-
-## 交叉核查与口径边界
-
-- 本工作台核查：摘要提及《SuperMimic》斩获「大会最佳论文奖（Best Conference Paper Award）」，但核查 BAIR 官方博文全文（2026 年 11 月 9 日发布，作者归属更新至 11 月 6 日、LBR 更新至 11 月 8 日）与 CoRL 2026 公开议程后，原文仅将其列为 Tuesday Oral O7 报告及 Poster 217，未见任何最佳论文奖授奖记载。
-- 续前：该奖项表述缺乏一手文献支撑。
-- 本工作台核查：BAIR 博文统计的 33 篇主会论文、10 项 Oral/Spotlight（3 Oral + 7 Spotlight）与 4 篇 Late-Breaking Results 海报，收录口径为「至少一位作者隶属 UC Berkeley（含联合署名）」，且明确声明未计入主会演示赛道（Demo Track），不能等同于 UC Berkeley 独立第一单位产出总量。
+- 获奖传闻辟谣：本工作台核查 BAIR 官方博文全文（作者归属更新至 11 月 6 日、LBR 更新至 11 月 8 日）与 CoRL 2026 公开议程确认，《SuperMimic》仅登记为周二 Oral O7 报告及 Poster 217，未见任何「大会最佳论文奖（Best Conference Paper Award）」授奖记载，二手摘要中的奖项表述缺乏一手证据支撑。
+- 联合署名统计口径：BAIR 33 篇主会论文、10 项 Oral/Spotlight 与 4 篇 LBR 海报的收录标准为「至少一位作者隶属 UC Berkeley（含联合署名）」，其中大量重量级工作（如 MEM、EgoScale、T-Rex、GaP）系与 Physical Intelligence、NVIDIA GEAR、Amazon FAR 及 Stanford 等联合产出，且官方明确未计入主会演示赛道（Demo Track），不宜等同于单一高校独立第一单位产能。
 
 ---
 

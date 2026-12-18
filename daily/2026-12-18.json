@@ -15,7 +15,8 @@
     "recommended_sources": 6,
     "open_questions": 249,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "radar_updates": 14
   },
   "direct_signals": [
     {
@@ -152,17 +153,17 @@
       "item_id": "4b4d8e21944d8146a3e5ead2a6764089aca9fa6ea35246433b49acfc63a7252f",
       "card_id": "d0431",
       "entity_ref": "digest-publisher-79b2997f5c0472c8d3a9690d",
-      "blog_file": "",
+      "blog_file": "MAX 26.8 与 Mojo 1.3 发布：20+ 新模型、单文件导出与和类型落地.md",
       "origin_group": "radar",
       "sector": "AI应用与开发工具",
       "title": "Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
-      "source": "Qualcomm HBC 实硅公告 · FY26 10-K",
+      "source": "Modular",
       "origin_url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
-      "blog_rel_url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
-      "has_blog": false,
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=MAX%2026.8%20%E4%B8%8E%20Mojo%201.3%20%E5%8F%91%E5%B8%83%EF%BC%9A20%2B%20%E6%96%B0%E6%A8%A1%E5%9E%8B%E3%80%81%E5%8D%95%E6%96%87%E4%BB%B6%E5%AF%BC%E5%87%BA%E4%B8%8E%E5%92%8C%E7%B1%BB%E5%9E%8B%E8%90%BD%E5%9C%B0.md",
+      "has_blog": true,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.74
     },
     {
@@ -224,17 +225,17 @@
       "item_id": "bf8400ce8fa2a8d204379cb889f45973c5731b0ee39adcf0eb6648a19a28921f",
       "card_id": "d0422",
       "entity_ref": "digest-publisher-8cbf3ff6c44a43fb681b3f3c",
-      "blog_file": "",
+      "blog_file": "Introducing PrismaX Robotics Data.md",
       "origin_group": "radar",
       "sector": "具身智能",
       "title": "Introducing PrismaX Robotics Data",
       "source": "PrismaX",
       "origin_url": "https://prismax.ai/blog/introducing-prismax-robotics-data",
-      "blog_rel_url": "https://prismax.ai/blog/introducing-prismax-robotics-data",
-      "has_blog": false,
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Introducing%20PrismaX%20Robotics%20Data.md",
+      "has_blog": true,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "PrismaX announcement launching limited release of its robotics data offering—supplying teleoperation, egocentric, and UMI demonstration datasets for physical AI and VLA model training.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.7
     },
     {
@@ -296,7 +297,7 @@
   "quant_observations": [
     {
       "sector": "AI产业与商业",
-      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
       "metric_text": "SEC 6-K (Items: N/A, SIC: 3728) | EX-99 2 exhibit_1.htm EXHIBIT 1 Exhibit 1 Elbit Systems Awarded Contracts Totaling…",
       "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm"
     }
@@ -399,17 +400,17 @@
         "item_id": "bf8400ce8fa2a8d204379cb889f45973c5731b0ee39adcf0eb6648a19a28921f",
         "card_id": "d0422",
         "entity_ref": "digest-publisher-8cbf3ff6c44a43fb681b3f3c",
-        "blog_file": "",
+        "blog_file": "Introducing PrismaX Robotics Data.md",
         "origin_group": "radar",
         "sector": "具身智能",
         "title": "Introducing PrismaX Robotics Data",
         "source": "PrismaX",
         "origin_url": "https://prismax.ai/blog/introducing-prismax-robotics-data",
-        "blog_rel_url": "https://prismax.ai/blog/introducing-prismax-robotics-data",
-        "has_blog": false,
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Introducing%20PrismaX%20Robotics%20Data.md",
+        "has_blog": true,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "PrismaX announcement launching limited release of its robotics data offering—supplying teleoperation, egocentric, and UMI demonstration datasets for physical AI and VLA model training.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.7
       },
       {
@@ -437,17 +438,17 @@
         "item_id": "4b4d8e21944d8146a3e5ead2a6764089aca9fa6ea35246433b49acfc63a7252f",
         "card_id": "d0431",
         "entity_ref": "digest-publisher-79b2997f5c0472c8d3a9690d",
-        "blog_file": "",
+        "blog_file": "MAX 26.8 与 Mojo 1.3 发布：20+ 新模型、单文件导出与和类型落地.md",
         "origin_group": "radar",
         "sector": "AI应用与开发工具",
         "title": "Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
-        "source": "Qualcomm HBC 实硅公告 · FY26 10-K",
+        "source": "Modular",
         "origin_url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
-        "blog_rel_url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
-        "has_blog": false,
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=MAX%2026.8%20%E4%B8%8E%20Mojo%201.3%20%E5%8F%91%E5%B8%83%EF%BC%9A20%2B%20%E6%96%B0%E6%A8%A1%E5%9E%8B%E3%80%81%E5%8D%95%E6%96%87%E4%BB%B6%E5%AF%BC%E5%87%BA%E4%B8%8E%E5%92%8C%E7%B1%BB%E5%9E%8B%E8%90%BD%E5%9C%B0.md",
+        "has_blog": true,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.74
       }
     ],

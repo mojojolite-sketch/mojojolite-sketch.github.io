@@ -29,34 +29,27 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 ## 观点
 
-- 观点：Horizon Robotics 开源的 RoboOrchardSim 以 多候选干扰与分阶段指标暴露 VLA 视觉捷径，将语言理解与底层抓取控制解耦评测。
-- 定义：基于 Isaac Sim 5.1.0 与 Isaac Lab 的具身操作仿真底座，承载 InstructMove 评测基准与 MCAP 轨迹合成管线。
-- 背景与归属：地平线机器人实验室开源发布，场景与利益指向其 RoboOrchard 与 HoloBrain 生态推广。
+- 观点：地平线开源 RoboOrchardSim 与 InstructMove（arXiv:2608.22990），以强干扰场景迫使语言成为唯一消歧依据，==暴露主流 VLA 定位与抓取执行存在严重剪刀差（GR00T N1.7 接近 0.76 但提起仅 0.17），且空指令下仍以 0.99–1.00 比例盲目抓取==。
+- 定义：基于 Isaac Sim 5.1.0、Isaac Lab 与 cuRobo v0.7.6 的 Apache-2.0 具身仿真套件，内置 InstructMove 基准与 MCAP 轨迹管线。
+- 背景与归属：地平线机器人实验室联合无问智科推出（2026-08 论文、2026-10 开源），服务于 RoboOrchard 与 HoloBrain 生态。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.4 · Figure 2: Overview of the InstructMove benchmark instantiation pipeline. The benchmar…](assets/auto_pdf_d9486a9f_fig2.webp)
 ![原论文 p.8 · Figure 3: Qualitative examples in simulated and real evaluation cases.](assets/auto_pdf_d9486a9f_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
-## 技术栈与仓库工程架构
+## 旧范式痛点与工程基线对照
 
-HorizonRobotics/RoboOrchardSim（GitHub Repository，Apache-2.0 协议，主要 Language 为 Python）是 Horizon Robotics 旗下 RoboOrchard 全栈具身基础设施的仿真侧模块。截至 2026-10-22 的本次 Update，仓库处于早期开源推进期（21 Stars），同时支撑地平线开发者社区的指令跟随操作竞赛与 robo_orchard_server 评测服务。
+传统桌面操作基准往往在画面中只放一个视觉显著或唯一可抓的目标物，导致 VLA 策略根本不需要真正理解语言指令，仅靠视觉捷径即可刷出高分。RoboOrchardSim 落地的 InstructMove 基准提出「Text-Indispensable（文本不可缺失）」准则：每个场景强制摆放多个视觉合理且物理可抓的候选物体，令自然语言指令成为区分目标的唯一依据。
 
-- 运行时依赖：本地环境要求 Python 3.11、适配 Isaac Sim 5.1.0 的 NVIDIA 驱动、Isaac Lab、robo_orchard_core 与单独编译的 cuRobo v0.7.6（需 CUDA 工具链、C++ 编译器与 Git LFS）；官方推荐直接使用预装 PyTorch、CUDA、Isaac Sim 与 cuRobo 的 Docker 镜像以降低部署摩擦。
-- 资产管理与数据流：仿真资产托管于 Hugging Face 数据集 HorizonRobotics/robo_orchard_sim_assets（instructmove_v2 分支），运行时通过 ASSETS_DIR 与 NV_ASSET_ROOT_DIR（适配 NVIDIA Isaac 4.1 资产目录结构）挂载。
-- 脚本化工作流：提供面向无头运行与脚本化评测的启动器，支持通过 --task（如 place_a2b）与自定义 YAML 覆写场景配置；data_synthesis_example.py 可按指定种子与数据划分（--splits）自动执行原子动作规划，并将配置与轨迹直接输出为 MCAP 格式录包。
+这套仿真与评测基座由三层工程组件拼合：
+- 运行时与录包栈：基于 Python 3.11、Isaac Sim 5.1.0、Isaac Lab、`robo_orchard_core` 与 CUDA 编译的 GPU 运动规划库 `cuRobo v0.7.6`（推荐 Docker 预装镜像以规避驱动/编译摩擦）；支持无头脚本与 YAML 覆写（如 `--task place_a2b`），经 `data_synthesis_example.py` 自动规划原子动作并导出为机器人行业标准多模态容器格式 MCAP。
+- EmbodiedGen 资产漏斗：联合无问智科用自研 3D 生成引擎 EmbodiedGen 造出 3,253 个候选资产（7 大生活域、18 大类、106 候选类），经大模型语义交叉验证、物理尺度与碰撞体稳定性检测及人工复核后沉淀 1,757 件精选资产（103 细粒度类），托管于 Hugging Face `HorizonRobotics/robo_orchard_sim_assets`（`instructmove_v2` 分支，挂接 `ASSETS_DIR` 与 `NV_ASSET_ROOT_DIR`）。
+- 四维任务与分阶段诊断：拆分为类别辨认（Pick Category，1 目标配 5 跨类干扰物，分 seen / unseen-category / unseen-instance）、属性区分（Pick Attribute，1 目标配 2 同类异属性干扰物）、空间关系（Pick Spatial，左右/前后/远近参照）与组合抓放（Place A2B）；抓取按 Reach 与 Lift 拆解、抓放按 ReachPick / LiftPick / ReachPlace / Place 四段拆解，直接把「听错指令（接近干扰物）」与「手笨没抓起（接近目标但 Lift 失败）」解耦。
 
-## InstructMove 评测基准与资产管线
+## 四款 VLA 分阶段评测与 Sim-to-Real 缩放实证
 
-RoboOrchardSim 落地了地平线团队于 2026-08-24 在 arXiv（2608.22990）发布的 InstructMove 基准。该基准围绕 Text-Indispensable（文本不可缺失） 原则设计：每个场景中均布置多个视觉合理且物理可抓的候选物体或放置目标，使语言指令成为唯一消歧依据。
-
-- 资产筛选闭环：地平线联合无问智科，基于自研 3D 世界生成引擎 EmbodiedGen 构建了 3,253 个候选 3D 资产（覆盖 7 个生活领域、18 个大类、106 个候选类别），经大模型语义交叉验证、物理尺度与碰撞体稳定性检测及人工复核后，最终保留 1,757 个精选资产（103 个细粒度类别）。
-- 四类互补任务：类别辨认（Pick Category，1 目标配 5 个跨类干扰物，区分 seen、unseen-category 与 unseen-instance 划分）、属性区分（Pick Attribute，1 目标配 2 个同类异属性干扰物，覆盖颜色、尺寸、形状与材质）、空间关系理解（Pick Spatial，左右、前后与远近参照物定位）以及组合式抓取放置（place_a2b）。
-- 分阶段诊断指标：抓取任务按 Reach 与 Lift 等权重计分，抓放任务拆分 ReachPick、LiftPick、ReachPlace 与 Place 四个阶段；接近干扰物指向语言落地失败，精准接近目标却未能提起或放置则指向底层控制缺陷。
-
-## 主流策略评测与真机迁移实证
-
-论文在 RoboOrchardSim 中对四款代表性 VLA 策略进行了统一训练评测（类别与属性任务在双臂 PiperX 上运行，空间与组合任务在单臂 Franka 上运行，各任务 100 条训练轨迹与 100 条留出测试轨迹）：
+统一训练评测（类别与属性在双臂 PiperX，空间与组合在单臂 Franka，每任务 100 条训练 + 100 条留出测试，括号内为综合得分）：
 
 | 策略模型 | Pick Category Seen (PiperX) | Pick Attribute (PiperX) | Pick Spatial (Franka) | Place A2B (Franka) |
 | --- | --- | --- | --- | --- |
@@ -65,14 +58,14 @@ RoboOrchardSim 落地了地平线团队于 2026-08-24 在 arXiv（2608.22990）�
 | GR00T N1.7 | 0.76 / 0.17 (0.47) | 0.76 / 0.07 (0.41) | 0.50 / 0.01 (0.25) | 0.60 / 0.06 / 0.05 / 0.05 (0.19) |
 | Motus | 0.41 / 0.10 (0.26) | 0.69 / 0.17 (0.43) | 0.51 / 0.02 (0.26) | 0.57 / 0.02 / 0.02 / 0.01 (0.16) |
 
-- 定位与执行的剪刀差：GR00T N1.7 在类别任务中 Reach 达 0.76，但 Lift 仅为 0.17，说明高层语义定位与稳定抓取控制之间存在显著断层；所有模型在空间关系任务上均偏低，最高的 pi0.5 综合得分仅为 0.30。
-- 反事实指令暴露抓取惯性：在空指令或目标不存在的反事实条件下，现有策略仍高频发起抓取动作，反映出模型已具备一定程度「抓什么」的语言调制能力，但尚未掌握「何时不该抓」的语言门控约束。
-- Sim-to-Real 增量验证：在双臂 PiperX 与 pi0.5 的真机实验中，在 200 条真实轨迹基础上叠加 2,000 条 RoboOrchardSim 合成轨迹，真实环境目标 Reach 从 19/50 提升至 34/50，Lift 从 11/50 提升至 18/50。
+- 定位与执行断层及空间盲区：GR00T N1.7 在类别任务 Reach 达 0.76 但 Lift 骤降至 0.17，证实「看懂目标」远不等于「抓稳目标」；全部模型在空间关系任务普遍失灵，榜首 pi0.5 综合分亦仅 0.30。
+- 反事实指令暴露抓取惯性：保持场景不变，将指令改为空白、模糊或不存在物体时，pi0.5 接近任意物体的比例仍高达 0.99–1.00，强行抓起任意物体达 0.64–0.66 → ==现有策略虽能受语言调制「抓哪一个」，却缺乏「何时不该出手」的语言门控约束==。
+- Sim-to-Real 互补增益：双臂 PiperX + pi0.5 在 50 次含 >=5 个相似干扰物的真机测试中，同为 200 条轨迹时纯仿真组 Reach（26/50）优于纯真机组（19/50），Lift 持平（11/50）；仿真扩至 2,000 条后 Reach/Lift 升至 28/50 与 15/50；将 2,000 条仿真与 200 条真机联合训练达最佳表现（Reach 34/50、Lift 18/50）。
 
-## 生态位与工程边界
+## 工程边界与可复现条件
 
-- 本工作台核查：RoboOrchardSim 与地平线此前开源的 RoboOrchardCore、RoboOrchardLab、EmbodiedGen 及 HoloBrain-0 / HoloBrain-0.5 形成闭环，补齐了 RoboOrchard 体系中从 3D 资产生成、物理仿真数据合成到策略评测的中间层。
-- 本工作台推断：当前仓库（21 Stars）尚处社区冷启动阶段，且本地部署对 Isaac Sim 5.1.0 与 cuRobo v0.7.6 版本绑定较紧，限制了轻量级研究团队的即插即用体验；同时，现阶段 InstructMove 任务仍集中于桌面刚体抓取与放置，铰接物体操作、柔性体形变与长程多步任务尚未覆盖，后续扩展进度值得持续跟踪。
+- 统计口径与社区成熟度：本工作台核查确认，反事实无有效目标实验会跑满整段评测时长，而常规任务在抓取成功后即提前终止，因此两类 Lift 比例不可直接比高低；仓库截至 2026-10-22 仅 21 Stars，属早期冷启动期，且紧耦合 Isaac Sim 5.1.0 与 cuRobo v0.7.6。
+- 生态定位与任务边界：本工作台推断，RoboOrchardSim 补齐了地平线 RoboOrchardCore/Lab、EmbodiedGen 与 HoloBrain-0/0.5 之间的仿真中台，但当前仅覆盖受控桌面刚体抓放，铰接件操作、柔性体形变与长程多步任务尚未纳入。
 
 ---
 

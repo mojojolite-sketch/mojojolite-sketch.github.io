@@ -28,9 +28,10 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 [本地原件归档](../../../raw/00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5) · 固定材料版本 `digest-material-00e65d014334737c93bf9c3e2b52fcda93f4e401273dccd91ba418993fabf9f5@1` · [一手原站](https://arxiv.org/abs/2611.06881)
 
 ## 观点
-- 观点：UC Berkeley、Siemens 与 NVIDIA 联合发布的 VABAR（arXiv:2611.06881）证实，无领域支架的 Claude Code（Opus 5）在 12 项工业变体条件中 10 项归零，即便接入 33 项 MORSL 技能，自主建图仍全面落后人工图且 63%–96% 失败卡在接触执行段。
-- 定义：变体自动化（VA）形式化为六元组 T = (E, R, A, O, p_O, S)，要求机器人在固定工位与传感器前提下，通过编码智能体调用可复用技能库与物理接触诊断，完成 SE(3) 有界结构化变体操作。
-- 背景与归属：本文基于 2026 年 11 月 4 日 UC Berkeley（Ken Goldberg 等）、Siemens 与 NVIDIA（Linxi Fan、Yuke Zhu 等 19 位作者）发布的 arXiv:2611.06881 整理，归属具身智能赛道。
+
+- 观点：UC Berkeley、Siemens 与 NVIDIA 联合发布的工业变体自动化基准 VABAR（arXiv:2611.06881）证实，==无领域支架的通用编码代理（Claude Code Opus 5）在 12 项条件中 10 项归零，即便接入 33 项技能库，自主建图仍全面落后人工图且 63%–96% 失败卡在物理接触执行段==。
+- 定义：将变体自动化（VA）形式化为六元组 T = (E, R, A, O, p_O, S)，评测编码智能体在固定工位调用可复用技能库完成 SE(3) 有界工业变体操作的能力。
+- 背景与归属：UC Berkeley AUTOLab、Siemens 与 NVIDIA（19 位作者）2026-11-04 发布，绑定 Newton 与 Isaac Lab-Arena 生态。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1: Overview. Inspired by industrial applications, VABAR includes six manipulatio…](assets/auto_pdf_00e65d01_fig1.webp)
@@ -39,26 +40,37 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 ![原论文 p.7 · Fig. 5: Example: Agent inspects Newton physics model to diagnose and fix failure due…](assets/auto_pdf_00e65d01_fig5.webp)
 <!-- primary-visual-gallery:end -->
 
-## 基准设计、双引擎与 33 项 MORSL 技能库
-- 5 项变体原则与 7 项准则：全库超 55 件工业与医疗资产，区别于无约束域随机化，严格执行任务不变性、物理可行性、单臂 Franka/双臂 YAM 可达性、受控难度分级与技能可保留性；针对 LIBERO、ManiSkill、SimplerEnv 逐步饱和问题提出架构中立与版本化防饱和等 7 项准则。
-- 四段诊断与特权接触记录：将失败拆为观测估计、代码规划、物理交互（记录仿真特权状态与接触历史 C_t）与恢复触发四段；如 Syringe Packing 失败回合单看位姿难辨原因，而 Newton 接触历史直接暴露注射器横跨盒盖开孔的卡阻构型。
-- 双后端与技能复用：同步提供 NVIDIA Newton（借 RoboSimStudio 扩展 BDDL 支持刚体与柔性体）与 Isaac Lab-Arena（ILA，L40 集群并行）双实现；在既有 MORSL 8 项基础技能上新增 25 项特征操作与线缆 3D 中心线追踪，合计 33 项技能叠加 SAM3 分割覆盖全部 6 类任务。
+## 旧范式痛点与工程基线对照
 
-## 六类任务定量基线与三道工业断层
-- 通用代理全面归零：每组 N=30 独立随机种子实测显示，无机器人支架的 Claude Code（Opus 5）仅在 Tool Hanging（L1 16.7%/L2 10.0%）与 Cable Routing（L1 3.3%）拿零星分值，其余 10 项条件全为 0.0%。
-- 自主建图显著领先通用代理：接入 MORSL 的自主 GaP-Newton 在 11/12 项条件胜过 Claude Code，例如 Gear Meshing 在 L1 与 L2 分别录得 70.0% 与 60.0% 成功率，而无支架通用代理均为 0.0%。
-- 难度升级触发断崖式衰减：对比人工参考计算图（Human w/ Newton），自主 GaP 全面落后且从 L1 跨入 L2 剧烈掉点，其中 Syringe Packing L2 为 12.1% 对 63.0%、Cable Insertion L1 为 36.7% 对 86.7%、Tool Hanging L2 为 10.0% 对 81.7%、Cable Routing L2 为 13.3% 对 46.7%。
-- 跨仿真后端剧烈掉点：本工作台核查发现，同一份人工计算图从 Newton 迁至 ILA 后，仅因贴图与资产接口差异，Cable Insertion L2 由 30.0% 跌至 17.5%、Cable Routing L2 由 46.7% 暴跌至 5.0%。
-- 接触运动成程序化硬墙：Table III 归因显示，紧公差与柔性体任务失败高度集中于运动执行段（Gear Meshing L2 占 71.4%、Cable Insertion L2 占 96.0%、Cable Routing L2 占 63.2%），即便是人工计算图在 USB-C L2 与柔性布线也止步于 30.0% 与 46.7%。
+现有具身操作基准（LIBERO、ManiSkill、SimplerEnv）已逐步刷榜饱和，且普遍依赖无约束域随机化，经常采样出物理不可达或偏离产线约束的无效场景。工业产线真正需要的是「变体自动化（Variational Automation, VA）」：在工位、传感器与单臂 Franka / 双臂 YAM 本体固定的前提下，应对工具型号、夹具位置、线缆走向等 SE(3) 刚体位姿有界变化。对照三条主流基线短板，VABAR 明确切入点：
+- 无领域支架的通用编码代理（Claude Code w/ Newton）：仅靠大模型直接写控制脚本 → 缺乏度量级特征定位与接触原语 → ==在 12 项任务条件中 10 项成功率为 0.0%==，暴露通用代码能力无法直接跨越物理接触鸿沟。
+- 人工编写计算图（GaP, Graph-as-Policy）：即由工程师手动编排感知、规划与技能节点的有向执行图 → 虽显著强于自主代理，但在紧公差插入（USB-C L2 仅 30.0%）与柔性布线（Cable Routing L2 仅 46.7%）仍遇硬墙，且跨仿真后端迁移即大幅掉点。
+- 单看位姿的传统日志诊断：难以区分失败是源于感知漂移还是物理卡阻 → VABAR 将故障拆为观测估计、代码规划、物理交互（记录仿真特权状态与接触历史 C_t，即逐帧碰撞受力轨迹）与恢复触发四段；例如 Syringe Packing 失败回合单看位姿难辨原因，而接触历史 C_t 直接暴露注射器横跨盒盖开孔的卡阻构型。
 
-- 感知噪声与技能泛化边界：即使借助 SAM3 分割提取关键点与 3D 线缆中心线，透明医疗器械反光、柔性线束自遮挡及微米级齿轮倒角仍会放大上游位姿估计误差，使纯脚本化状态机在缺乏连续力觉闭环时难以完成自主微调。
-- 基准防饱和与工业对标意义：VABAR 将资产版本化与跨引擎可复现纳入设计契约，客观上暴露了当前工业自动化从固定工装迈向柔性变体生产时，高层代码规划与底层物理接触控制之间的能力断层。
+VABAR 全库含超 55 件工业与医疗资产，执行 5 项变体原则（任务不变性、物理可行性、可达性、受控难度分级 L1/L2、技能可保留性）与 7 项防饱和版本化准则；同步提供 NVIDIA Newton（借 RoboSimStudio 扩展 BDDL 任务定义语言以支持刚体与柔性体）与 Isaac Lab-Arena（ILA，L40 集群并行跑 N=30 独立种子）双后端，并在模块化开放机器人技能库 MORSL 原有 8 项基础技能上新增 25 项特征对准与 3D 线缆中心线追踪技能，合计 33 项技能叠加 SAM3 视觉分割覆盖全部 6 类任务。
 
-- 跨平台并行与评测标准化价值：通过在 Isaac Lab-Arena 上依托 L40 集群并行运行 30 组随机种子，VABAR 得以在统计意义上稳定区分不同编码代理与技能组合的真实泛化上限，避免了早期具身基准因种子过少或场景过拟合导致的虚假刷榜。
+## 六类任务双后端定量基线与三道工业断层
 
-## 交叉核查与口径边界
-- 仿真与生态利益边界：本工作台核查确认，NVIDIA 与 Siemens 深度参与构建并绑定 Newton/ILA/L40 生态，全部结果为纯 GPU 仿真，缺 Franka/YAM 真机迁移成功率、力触节拍及端到端 VLA/WAM（如 DexBench）同台对照。
-- 架构收敛判断：本工作台推断，工业变体自动化无法靠上层编码代理单打通关，必须沿“计算图管流程编排 + 端侧力触神经原语接管连续接触 + 独立物理 Verifier 替代仿真特权 C_t”收敛。
+基于论文 Table II（每组 N=30 独立随机种子，括号外为成功率 %，括号内为成功回合中位节拍秒数）：
+
+| 任务与难度 | Human w/ Newton | Human w/ ILA | Claude w/ Newton | 自主 GaP w/ Newton |
+| --- | --- | --- | --- | --- |
+| Tool Sorting L1 / L2 | 47.1% (421.6s) / 33.7% (913.8s) | 20.0% (555.0s) / — | 0.0% / 0.0% | 26.7% (134.2s) / 13.3% (232.3s) |
+| Tool Hanging L1 / L2 | 86.7% (86.1s) / 81.7% (158.4s) | 67.5% (98.3s) / 50.0% (138.3s) | 16.7% (96.2s) / 10.0% (190.8s) | 33.3% (81.5s) / 10.0% (270.9s) |
+| Gear Meshing L1 / L2 | 100.0% (165.9s) / 90.0% (235.5s) | 87.5% (198.9s) / 80.0% (381.3s) | 0.0% / 0.0% | 70.0% (156.6s) / 60.0% (284.1s) |
+| Syringe Packing L1 / L2 | 87.0% (228.8s) / 63.0% (472.3s) | 52.5% (939.0s) / 40.0% (1810.0s) | 0.0% / 0.0% | 33.3% (371.1s) / 12.1% (652.2s) |
+| Cable Insertion L1 / L2 | 86.7% (78.8s) / 30.0% (74.2s) | 97.5% (104.9s) / 17.5% (118.8s) | 0.0% / 0.0% | 36.7% (79.0s) / 23.3% (80.5s) |
+| Cable Routing L1 / L2 | 46.7% (116.0s) / 46.7% (189.8s) | 50.0% (145.9s) / 5.0% (151.5s) | 3.3% (120.7s) / 0.0% | 36.7% (50.8s) / 13.3% (120.3s) |
+
+- 自主建图与难度断层：接入 33 项 MORSL 技能后，自主 GaP-Newton 在 11/12 项条件胜过无支架 Claude Code（如 Gear Meshing 达 70.0%/60.0% 对 0.0%），但跨入 L2 容差加宽后剧烈掉点（Syringe Packing 跌至 12.1% 对人工 63.0%、Tool Hanging 跌至 10.0% 对人工 81.7%）。
+- 跨仿真后端掉点断层：同一份人工计算图从 Newton 迁至 ILA，仅因贴图渲染与资产接口微差 → Cable Insertion L2 从 30.0% 跌至 17.5%，Cable Routing L2 从 46.7% 暴跌至 5.0% → ==程序化技能图对底层视觉/物理接口的微小漂移高度脆弱==。
+- 接触运动执行硬墙：Table III 归因显示，紧公差与柔性体任务失败高度集中于运动执行段（Cable Insertion L2 占 96.0%、Gear Meshing L2 占 71.4%、Cable Routing L2 占 63.2%）；透明医疗器械反光、柔性线束自遮挡与微米级齿轮倒角放大上游位姿误差，纯脚本状态机缺少连续力觉闭环便无法微调。
+
+## 工程边界与可复现条件
+
+- 仿真与真机脱节：本工作台核查确认，全文评测均为 L40 集群纯 GPU 仿真，缺少 Franka/YAM 真机迁移成功率、实测力触节拍及端到端 VLA/WAM 模型同台对照。
+- 生态利益绑定与验证器缺口：NVIDIA 与 Siemens 深度参与构建并绑定 Newton/ILA 生态；四段诊断依赖仿真特权接触历史 C_t，真机部署无法直接获取无噪声全局碰撞轨迹。
+- 架构收敛方向：本工作台推断，工业变体自动化无法靠上层编码代理单打通关，须沿「计算图管高层流程编排 + 端侧力触神经原语接管连续接触 + 独立物理验证器替代仿真特权 C_t」路径收敛。
 
 ---
 

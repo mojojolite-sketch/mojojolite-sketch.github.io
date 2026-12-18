@@ -9,6 +9,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
+- ← [Lucid (@staylucid9)](../people/Lucid%20%28%40staylucid9%29.md) · 任职 / 隶属 · Researcher（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Yilun Du](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Yilun%20Du.md) · 任职 / 隶属 · Faculty（rule_verified/verified）
 - ← [Thomas Fel](../people/Thomas%20Fel.md) · 任职 / 隶属 · Research Fellow（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Mozes Jacobs](../people/Mozes%20Jacobs.md) · 任职 / 隶属 · Ph.D. candidate & Graduate Fellow（rule_verified/verified）

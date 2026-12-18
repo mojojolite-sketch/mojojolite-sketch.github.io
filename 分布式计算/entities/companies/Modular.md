@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：MAX 推理平台与 Mojo 系统编程语言官方发布主体 MAX 与 Mojo 开源代码与内核仓库入口
 - 关联账号与官方入口：
-  - GitHub（modular (GitHub)）：[账号主页](https://github.com/modular) · 登记对象 `digest-publisher-12e68b9578e34a1501aed958`
-  - 机构官网（Modular）：[机构／作者主页](https://www.modular.com/) · 登记对象 `digest-publisher-3ebb2f29af869bcb006daec0`
+  - github（modular (GitHub)）：[账号主页](https://github.com/modular) · 登记对象 `digest-publisher-12e68b9578e34a1501aed958` — MAX 与 Mojo 开源代码与内核仓库入口
+  - official（Modular）：[机构／作者主页](https://www.modular.com/) · 登记对象 `digest-publisher-3ebb2f29af869bcb006daec0` — MAX 推理平台与 Mojo 系统编程语言官方发布主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

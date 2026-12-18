@@ -31,9 +31,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 > 用户关注点（TG）：这个蛮有趣的，实现约 12 倍的视觉规划解码加速，我感觉是不是比VFA和VLM快了，怎么做到进步这么快的
 
 ## 观点
-- 观点：英伟达 LPR 与 GEAR 推出 VFlash（FPD），在冻结 4B VLM 主干上外挂 537M 双向扩散草稿器，对机器人 3D 轨迹、检测框与智驾路径跳过逐 Token 校验改为单步并行生成加几何校验，在 Jetson Thor 实现 5.1 倍端到端提速并降 3D 轨迹误差 18%–61%。
-- 定义：Flash Primitive Decoding（FPD）在文本段用 DFlash 投机解码，触发 Tool Call 后切双向扩散单步输出整块几何原语并单次 Prefill 回填。
-- 背景与归属：本文基于英伟达 LPR 与 GEAR Lab（Jim Fan、Zhiding Yu、Yu-Cheng Chou 等）发布的 VFlash 技术论文及 TensorRT-Edge-LLM 实测基准梳理，归属具身智能与边缘端推理优化赛道。
+
+- 观点：英伟达 LPR 与 GEAR 实验室推出 VFlash（FPD），在冻结 4B VLM 主干上外挂 537M 双向扩散草稿器，将机器人 3D 轨迹、检测框与智驾路径从逐 Token 投机校验改为单步并行生成加确定性几何校验，在 Jetson Thor 达成 5.1 倍端到端提速并将 3D 轨迹误差压低 18%–61%，但离散紧致框高精度定位与长程点追踪仍存退化。
+- 定义：Flash Primitive Decoding（FPD）在自然语言段沿用 DFlash 投机解码，触发 Tool Call 后切换为双向扩散单步并行产出整块几何原语并执行单次 Prefill 同步 KV Cache。
+- 背景与归属：基于英伟达 LPR 与 GEAR Lab（Jim Fan、Zhiding Yu、Yu-Cheng Chou 等）发布的 VFlash 技术论文及 TensorRT-Edge-LLM 边缘端实测基准梳理。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: VFlash is a generalist decoding framework for fast, accurate visual plannin…](assets/auto_pdf_eb02a247_fig1.webp)
@@ -42,29 +43,42 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 ![原论文 p.10 · Figure 4: VFlash latency across different downstream tasks on Jetson Thor, DGX Spark…](assets/auto_pdf_eb02a247_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-## 架构拆解与原语并行机制
-- 轻量化外挂草稿器：主干采用冻结的 4B VLM（MoonViT-SO-400M 视觉编码器加 Qwen3-4B），外挂仅 537M 参数的 5 层双向扩散草稿模型，提取主干第 1、9、17、25、33 层隐藏特征完成条件生成，无需重新微调主干权重，显著降低训练与部署成本。
-- 投机解码瓶颈诊断：常规 DFlash 在自然语言段落每轮可稳定接受 5.5 个 Token，但面对连续数值化的空间轨迹与坐标序列时，因数值 Token 分布高度发散且前后强耦合，每轮仅能接受 2.2 个轨迹 Token，导致加速比崩塌。
-- 单步并行原语输出：VFlash 在检测到 Tool Call 后按预设长度单次前向并行产出整块几何原语，覆盖目标检测框（6 tok）、单臂 3D 轨迹（3P+2）、2D+3D 联合轨迹（5P+4）、双臂协同轨迹（10P+8）、自动驾驶路径（36 或 84 tok）及点运动追踪（19P+3）。
-- 确定性几何校验回填：生成整块原语后，系统跳过逐 Token 目标模型概率比对，直接执行确定性几何合法性与格式校验，随后仅调用主干网络执行一次 Prefill 即可同步 KV Cache 并继续后续语言或动作推理，避免逐词自回归的串行阻塞。
+## 投机解码崩塌根因与 537M 双向扩散草稿架构
 
-## 多任务精度与边界短板
-- 机器人 3D 轨迹大幅减错：在 InternA1、AgiBot 与 MolmoBot 三大机器人操作基准上，VFlash 较自回归基线将平均位移误差（ADE）降低 18%–61%，而同期 2D+3D 自回归方案误差反升 15%–51%；其中 AgiBot 单视角达 0.041 m、SR@5 达 74%，多视角输入下进一步优化至 0.036 m 与 79.4%。
-- 2D 轨迹与检测框权衡：2D 轨迹基准 VABench-V 上，VFlash 误差较 LoHo-Manip 下降 40%；目标检测任务结合 LocateAnything 置信度门控后提速 2.6–2.8 倍，Dense200 F1 达 61.78%（略高于基线 60.10%）。
-- 精细定位退化风险：目标检测在高门槛 IoU 0.95 指标上仍落后基线（12.11% 对 16.95%）；若彻底取消置信度门控改为全盘直接接受草稿输出，Dense200 F1 将暴跌 20 个百分点至 39.09%，说明离散紧致框仍需门控兜底。
-- 点运动加速与误差分化：PointMotionBench 实现约 25 倍加速（单次耗时从 79.8–99.6 秒压至 3.21–3.86 秒），DAVIS 数据集 ADE 下降 27%，但在长程追踪的 WorldTrack 基准上终点误差（FDE）反升 15%。
-- 闭环仿真与自动驾驶：在 MolmoSpaces WAM（3,915 回合）仿真评测中，任务成功率达 70.2%（对比原生模型 62.6%、AR 基线 61.0%、PrimeR0 60.3%），LIBERO-PRO 达 47.0%（较 40.2% 提升 6.8 个百分点）；自动驾驶基准 NAVSIM 录得 90.7 PDMS、Waymo 录得 7.86 RFS。
+在具身与自动驾驶视觉语言模型里，标准投机解码（DFlash）在自然语言段落每轮可稳定接受 5.5 个 Token，一旦切入连续数值化的空间轨迹与坐标序列，因为数值 Token 分布高度发散且前后强耦合，每轮平均接受率骤降至 2.2 个 Token，加速比直接崩塌。
 
-- 评测指标综合权衡：对比传统自回归方案，VFlash 在连续空间坐标与长程轨迹原语上的精度增益远高于离散紧致目标框，印证双向扩散草稿器更契合具备强几何连续性与结构约束的具身动作输出。
+VFlash 绕开对主干权重的昂贵微调，在冻结的 4B VLM 主干（MoonViT-SO-400M 视觉编码器加 Qwen3-4B）旁外挂一个仅 537M 参数的 5 层双向扩散草稿模型，抽取主干第 1、9、17、25、33 层隐藏特征做条件生成。执行流程分为三步：
+1. 语言段沿用常规 DFlash 投机解码，维持文本推理吞吐。
+2. 检测到 Tool Call 起始标记后，按预定义块长单次前向并行生成整块几何原语，覆盖目标检测框（6 tok）、单臂 3D 轨迹（3P+2）、2D+3D 联合轨迹（5P+4）、双臂协同轨迹（10P+8）、自动驾驶路径（36 或 84 tok）以及点运动追踪（19P+3）。
+3. 跳过逐 Token 目标模型概率比对，直接运行确定性几何合法性与格式校验，随后仅调用冻结主干做一次 Prefill 同步 KV Cache，即可无缝衔接后续语言或动作生成。
 
-## TensorRT-Edge-LLM 边缘硬件实测
-- 具身仿真边缘端延迟（batch=1）：在 MolmoSpaces 场景下，Jetson Thor 端到端耗时由 3,552.7 ms 降至 703.3 ms（提速 5.1 倍），纯解码阶段由 3,107.6 ms 压至 258.2 ms（提速 12.0 倍），使大模型首次逼近实时高频控制门槛。
-- 桌面工作站与数据中心对比：同一 MolmoSpaces 负载下，DGX Spark 端到端由 3,356.5 ms 降至 649.9 ms（提速 5.2 倍、解码提速 12.1 倍）；H100 端到端由 516.1 ms 降至 142.3 ms（提速 3.6 倍、解码提速 10.8 倍）。
-- 自动驾驶长原语加速：在 Waymo 84-token 长路径输出场景下，Jetson Thor 端到端耗时由 3,949.7 ms 降至 774.0 ms（提速 5.1 倍、纯解码暴提 41.6 倍）；DGX Spark 由 4,020.8 ms 降至 700.3 ms（提速 5.7 倍、解码提速 48.8 倍），原语越长则并行红利越显著。
+## 跨任务精度收益与离散/长程退化边界
+
+| 评测维度与基准 | VFlash 实测表现 | 对比基线与工程失效边界 |
+| :--- | :--- | :--- |
+| 机器人 3D 轨迹（InternA1 / AgiBot / MolmoBot） | ADE 较自回归基线降低 18%–61%；AgiBot 单视角 0.041 m / SR@5 74%，多视角 0.036 m / 79.4% | 同期 2D+3D 自回归方案误差反升 15%–51%；连续几何约束显著受益于双向扩散 |
+| 2D 轨迹与目标检测（VABench-V / Dense200） | VABench-V 误差较 LoHo-Manip 降 40%；接 LocateAnything 置信度门控提速 2.6–2.8×，Dense200 F1 达 61.78%（基线 60.10%） | 高门槛 IoU 0.95 落至 12.11%（基线 16.95%）；撤掉门控直收草稿时 F1 暴跌 20 pp 至 39.09% |
+| 点运动追踪（PointMotionBench / DAVIS / WorldTrack） | PointMotionBench 提速约 25×（79.8–99.6 s 压至 3.21–3.86 s），DAVIS ADE 降 27% | 长程追踪基准 WorldTrack 终点误差（FDE）反升 15% |
+| 闭环仿真与智驾（MolmoSpaces WAM / LIBERO-PRO / NAVSIM / Waymo） | MolmoSpaces（3,915 回合）70.2%、LIBERO-PRO 47.0%；NAVSIM 90.7 PDMS、Waymo 7.86 RFS | 领先原生模型 62.6%、AR 基线 61.0%、PrimeR0 60.3% 与 LIBERO-PRO 40.2%（+6.8 pp） |
+
+这组消融说明双向扩散草稿器高度契合强几何连续性的轨迹与路径原语，但在离散紧致检测框的高精度像素贴合上仍离不开置信度门控兜底，且超长时序点追踪的终点漂移尚未根治。
+
+## TensorRT-Edge-LLM 跨硬件实测（batch=1）
+
+| 硬件平台 | 负载场景 | 端到端耗时（基线 → VFlash） | 端到端 / 纯解码加速比 |
+| :--- | :--- | :--- | :--- |
+| Jetson Thor | MolmoSpaces 具身仿真 | 3,552.7 ms → 703.3 ms（解码 3,107.6 → 258.2 ms） | 5.1× / 12.0× |
+| DGX Spark | MolmoSpaces 具身仿真 | 3,356.5 ms → 649.9 ms | 5.2× / 12.1× |
+| NVIDIA H100 | MolmoSpaces 具身仿真 | 516.1 ms → 142.3 ms | 3.6× / 10.8× |
+| Jetson Thor | Waymo 84-token 长路径 | 3,949.7 ms → 774.0 ms | 5.1× / 41.6× |
+| DGX Spark | Waymo 84-token 长路径 | 4,020.8 ms → 700.3 ms | 5.7× / 48.8× |
+
+对比可见，原语块越长（如 Waymo 84-token 路径），单步并行红利释放越剧烈，边缘端首次把 4B VLM 视觉规划拉进亚秒级控制窗口。
 
 ## 交叉核查与口径边界
-- 评测前提与开源现状：本工作台核查确认，VFlash 实验依赖预先给定的 Tool-Call 长度 JSON 模板，延迟统计不含 CPU 图像前处理与 I/O，且全部结论止步于仿真与离线回放，尚未在真机或实车闭环验证；目前 Eagle 仓库仅放出 LocateAnything-3B，VFlash 权重与 TRT-Edge-LLM 插件均未开源。
-- 落地瓶颈判断：本工作台推断，双向扩散一次出块缓解了具身大模型控制频率痛点，但像素级定位退化与真机延迟抖动仍是量产前短板。
+
+- 评测前提与开源现状：本工作台核查确认，VFlash 实验高度依赖预置的 Tool-Call 长度 JSON 模板，延迟实测不含 CPU 图像前处理与 I/O，全部数据止步于仿真与离线回放，尚未经真机或实车闭环验证；目前 Eagle 仓库仅公开 LocateAnything-3B，VFlash 权重与 TensorRT-Edge-LLM 插件均未开源。
+- 量产边界推断：本工作台推断，双向扩散一次出块有效击穿了具身 VLM 控制频率瓶颈，但离散紧致框 IoU 0.95 退化与真机端到端延迟抖动仍是量产前必须补齐的短板。
 
 ---
 
