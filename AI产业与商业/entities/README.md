@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 53 | 44 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 74 | 109 | 83 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 74 | 110 | 84 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 20 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -207,7 +207,7 @@
 | Tesla | [公司官网](https://www.tesla.com/) | [Tesla, Inc. Form 10-Q (Q3 2026, Period Ended …](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | 2 | 1 | 10 | 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1… | [查看档案](companies/Tesla.md) |
 | The Prompting Company | [Official Website](https://promptingcompany.com/) | [How personal agents choose](https://promptingcompany.com/research/how-personal-agents-choose) | 1 | 1 | 2 | 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。 | [查看档案](companies/The%20Prompting%20Company.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [Aries Global Acquires Work 365](https://www.aries.global/newsroom/aries-global-acquires-work-365) | 1 | 1 | 3 | 面向微软 CSP 经销商与 MSP 的计费及订阅营收平台 | [查看档案](companies/Work%20365.md) |
-| Xometry | [Investor Relations](https://investors.xometry.com/)、[website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html)、[Corporate Website](https://www.xometry.com/) | [Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2…](https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm) +26 | 27 | 27 | 45 | 发行人官方公告与 SEC 备案入口 | [查看档案](companies/Xometry.md) |
+| Xometry | [Investor Relations](https://investors.xometry.com/)、[website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html)、[Official Website](https://www.xometry.com/) | [Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2…](https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm) +27 | 28 | 28 | 44 | 发行人官方公告与 SEC 备案入口 | [查看档案](companies/Xometry.md) |
 | XVC 官方网站 | [website](https://www.xvc.com/) | [LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会](https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg) | 1 | 1 | 2 | 含机构介绍、团队成员及 XVC 观点和思考专栏 | [查看档案](companies/XVC%20%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99.md) |
 | XVC 知乎专栏 | [zhihu](https://zhuanlan.zhihu.com/xvcfund) | [LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会](https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg) | 1 | 1 | 2 | 公众号同源品牌账号 xvcfund | [查看档案](companies/XVC%20%E7%9F%A5%E4%B9%8E%E4%B8%93%E6%A0%8F.md) |
 | Zhihu | [Official Site](https://www.zhihu.com/)、[Investor Relations](https://ir.zhihu.com/) | [Zhihu Inc. (NYSE: ZH / HKEX: 02390) 2026 年 9–…](https://www.sec.gov/edgar/browse/?CIK=0001835724) | 1 | 1 | 3 | — | [查看档案](companies/Zhihu.md) |

@@ -5,8 +5,8 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：发行人官方公告与 SEC 备案入口
 - 关联账号与官方入口：
-  - Corporate Website（Xometry）：[机构／作者主页](https://www.xometry.com/) · 登记对象 `digest-publisher-b34fbe06d90435359162fc25`
   - Investor Relations（Xometry）：[机构／作者主页](https://investors.xometry.com/) · 登记对象 `digest-publisher-162f20845c74d315eca063c9` — 发行人官方公告与 SEC 备案入口
+  - Official Website（Xometry）：[机构／作者主页](https://www.xometry.com/) · 登记对象 `digest-publisher-b34fbe06d90435359162fc25`
 
 <!-- curated-profile:begin -->
 ## 0. 公司核心画像
