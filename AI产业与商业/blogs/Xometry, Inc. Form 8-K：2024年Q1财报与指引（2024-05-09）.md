@@ -53,6 +53,6 @@ origin_domain: "sec"
 
 - `not_disclosed`：Q2 2024 经调 EBITDA 指引（-\$6.0M 至 -\$8.0M）未提供前瞻性 GAAP 净亏损调节表，公司公告因股价波动致股权激励费用不可预测而豁免定量对账。 [线索](https://www.sec.gov/Archives/edgar/data/1657573/000095017024056270/xmtr-ex99_1.htm)
 - `unavailable`：一手获取失败：Xometry, Inc. · SEC Form 8-K (2024-05-09) (ValueError) [线索](https://www.sec.gov/Archives/edgar/data/1657573/000095017024056270/xmtr-20240509.htm)
-- `unavailable`：一手获取失败：Exhibit 99.1: Xometry Reports First Quarter 2024 Results (HTTPError) [线索](https://www.sec.gov/Archives/edgar/data/1657573/000095017024056270/xmtr-ex99_1.htm)
+- `unavailable`：一手获取失败：Exhibit 99.1: Xometry Reports First Quarter 2024 Results (ValueError) [线索](https://www.sec.gov/Archives/edgar/data/1657573/000095017024056270/xmtr-ex99_1.htm)
 
 [返回赛道总览](../赛道总览.md#digest-2b8c639021e8c88d) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)
