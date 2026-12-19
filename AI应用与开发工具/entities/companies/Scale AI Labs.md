@@ -43,6 +43,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a
+
+2026-12-17 · 来源：Scale AI Labs · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories) · [本地原件](../../../../raw/45810e562eeb5a8419c37fe38282e325ca67b68ae72bfdf01dad56950388dcc0) · 固定版本 `digest-material-45810e562eeb5a8419c37fe38282e325ca67b68ae72bfdf01dad56950388dcc0@1`
+
+> Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a 一手发布主体：Scale AI
+
+> skilled, a 一手发布主体：Scale AI Labs 原始链接：https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories 发布日期：2026-12-17 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 站点增量发现链接（来源入口：https://labs.scale.com/） 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Scale
+
+关联一手材料：
+
+- Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a（Scale AI Labs）· [原站](https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories) · [本地原件](../../../../raw/45810e562eeb5a8419c37fe38282e325ca67b68ae72bfdf01dad56950388dcc0) · 版本 `digest-material-45810e562eeb5a8419c37fe38282e325ca67b68ae72bfdf01dad56950388dcc0@1`
+  > Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a 一手发布主体：Scale AI — 原文提取
+
 ### [scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)
 
 2026-12-09 · 来源：Scale AI Labs · 状态：有来源缺口
@@ -62,6 +77,21 @@
 - ScaleAI/MCP-Atlas Dataset（Scale AI）· [原站](https://huggingface.co/datasets/ScaleAI/MCP-Atlas) · [本地原件](../../../../raw/0234f4ed9d4659f44acee5bebd86bdb97da383b70b386754c210e8022870cf4f) · 版本 `digest-material-0234f4ed9d4659f44acee5bebd86bdb97da383b70b386754c210e8022870cf4f@1`
   > \["fetch\_fetch","whois\_whois\_domain","github\_search\_repositories","github\_search\_code","github\_search\_users","github\_get\_issue","github\_list\_issues","github\_search\_issues","github\_get\_issue\_comments","github\_get\_repository","github\_get\_commit","github\_list\_commits","github\_get\_file\_contents","github\_list\_branches","mcp-... — 原文提取
 
+### scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.
+
+2026-11-25 · 来源：Scale AI Labs · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/scaleapi/vero) · [本地原件](../../../../raw/fa8bb7f64c2e60f5d96ba1a6c621e2fd2f008d873d6de7529b647c38b44908a3) · 固定版本 `digest-material-fa8bb7f64c2e60f5d96ba1a6c621e2fd2f008d873d6de7529b647c38b44908a3@1`
+
+> scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows.
+
+> 【信源巡检核心摘要】 GitHub 仓库更新：VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows.
+
+关联一手材料：
+
+- scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.（Scale AI Labs）· [原站](https://github.com/scaleapi/vero) · [本地原件](../../../../raw/fa8bb7f64c2e60f5d96ba1a6c621e2fd2f008d873d6de7529b647c38b44908a3) · 版本 `digest-material-fa8bb7f64c2e60f5d96ba1a6c621e2fd2f008d873d6de7529b647c38b44908a3@1`
+  > scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -70,4 +100,6 @@
 - `not_disclosed`：基准全集 1,000 项任务中保留 500 项私有集用于防泄露与榜单完整性校验，未对外公开任务内容。 [线索](https://arxiv.org/abs/2602.00933)（关联：[《scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）》](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)）
 - `unavailable`：36 个 MCP 服务器中有 11 个需自备第三方 API 密钥、5 个需额外业务数据导入，无密钥环境仅默认启用 20 个服务器。 [线索](https://github.com/scaleapi/mcp-atlas)（关联：[《scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）》](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)）
 
+- 《Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a》：站点增量发现链接（来源入口：https://labs.scale.com/）
 - [《scaleapi/mcp-atlas — MCP Atlas（真实 MCP 服务器大规模工具调用评测基准与容器化 Harness）》](../../blogs/scaleapi_mcp-atlas%20%E2%80%94%20MCP%20Atlas%EF%BC%88%E7%9C%9F%E5%AE%9E%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E5%AE%B9%E5%99%A8%E5%8C%96%20Harness%EF%BC%89.md)：已穿透核验 scaleapi/mcp-atlas GitHub 仓库（MIT 协议、v2.0.0 TypeScript Harness、Docker 镜像 1.2.8）、arXiv 论文 2602.00933v3（2026-05-19 修订，Chaithanya Bandi 与 Razvan-Gabriel Dumitru 等 23 位作者）、Scale Labs 官方榜单（2026 年底更新至 April 2026 重评协议）及 Hugging Face 公开数据集（ScaleAI/MCP-Atlas，CC-BY-4.0）。
+- 《scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.》：GitHub 仓库更新：VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version contr…

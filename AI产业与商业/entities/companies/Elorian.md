@@ -18,12 +18,12 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← Dustin Tran · 任职 / 隶属 · Executive [2026-04-15..至今]（human_certified/verified）
-- ← [Scale AI Labs](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · HSS · research\_collaboration [2026-10-14..至今]（human_certified/verified）
+- ← [Scale AI Labs](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · HSS · research\_collaboration [2026-10-14..至今]（human_certified/verified）
 - ← [Jeff Dean](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Jeff%20Dean.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
 - ← Menlo Ventures · 投资 / 领投 · Seed Lead（rule_verified/verified）
 - ← Dustin Tran · 创立 · Co-founder & Chief Reasoning Architect（rule_verified/verified）
 - ← Striker Venture Partners · 投资 / 领投 · Seed Lead（rule_verified/verified）
-- → [Scale AI Labs](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
+- → [Scale AI Labs](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Scale%20AI%20Labs.md) · 合作 / 联合研发 · Humanity's Sixth Sense (HSS)（rule_verified/verified）
 - ← [NVIDIA](../companies/NVIDIA.md) · 投资 / 领投 · Seed Investor（rule_verified/verified）
 - ← Yinfei Yang · 创立 · co-founder & executive [2026-04-15..至今]（human_certified/verified）
 

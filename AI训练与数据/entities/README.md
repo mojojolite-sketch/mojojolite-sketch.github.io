@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 76 | 35 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 60 | 30 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 45 | 61 | 31 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -182,6 +182,7 @@
 | micro1 | [web](https://www.micro1.ai/) | [Protecting the American data moat](https://www.micro1.ai/blog/protecting-the-american-data-moat) +1 | 1 | 2 | 4 | — | [查看档案](companies/micro1.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) | 1 | 1 | 4 | — | [查看档案](companies/NVIDIA.md) |
+| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [How to evaluate new models: four best practic…](https://claude.com/resources/articles/how-teams-evaluate-new-models) | 1 | 1 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [Web](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 2 | GPT-6.3 Astra 模型发布主体 | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 3 | — | [查看档案](companies/ORC%20%28Orchestrator%29.md) |

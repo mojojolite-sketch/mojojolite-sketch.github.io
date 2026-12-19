@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-19 | AI应用与开发工具 · AI医药 · 宏观与金融 · 具身智能 · 视频与传感器分析 · AI训练与数据 · 分布式计算（18 篇一手研究更新：The a16z Show (a16z Podcast)、GRAIL、arXiv:2609.38163 · Rethinking Representations、arXiv:2612.29411 · What Your Policy Cannot See） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-19.html) · [Markdown](2026-12-19.md) |
 | 2026-12-18 | 具身智能 · 宏观与金融 · 分布式计算 · AI产业与商业 · AI应用与开发工具 · AI训练与数据（1 篇主动收录 · 14 篇信源推荐：李鹏翼（天津大学软件学院副教授 · 小红书首发）、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、arXiv:2612.24933 · HWM-0 Technical Report） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-18.html) · [Markdown](2026-12-18.md) |
 | 2026-12-17 | AI应用与开发工具 · 分布式计算 · 具身智能 · 宏观与金融 · AI产业与商业（15 篇一手研究更新：The a16z Show (a16z Podcast)、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、arXiv:2612.01109 · TouchMem、arXiv:2608.05483 · PLoRA） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-17.html) · [Markdown](2026-12-17.md) |
 | 2026-12-16 | 分布式计算 · 具身智能 · 宏观与金融 · 视频与传感器分析 · AI医药 · AI产业与商业 · AI训练与数据 · AI应用与开发工具（35 篇一手研究更新：SEC EDGAR / Electrovaya Inc. (Form 6-K Ex. 99.1)、Dealroom News / Maxinsights、CoRL 2026 Oral (OpenReview / arXiv:2609.18117)、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、財務省 (Ministry of Finance Japan)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-16.html) · [Markdown](2026-12-16.md) |

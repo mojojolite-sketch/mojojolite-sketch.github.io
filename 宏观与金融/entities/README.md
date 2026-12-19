@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 16 | 7 | 11 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 48 | 55 | 32 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 9 | 18 | 9 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 17 | 8 | 12 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 50 | 56 | 33 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 10 | 19 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 29 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -17,6 +17,8 @@
 
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
+| @dhaber (X) | [X](https://x.com/dhaber) | [查看档案](companies/%40dhaber%20%28X%29.md) |
+| @MarcLipschultz (X) | [X](https://x.com/MarcLipschultz) | [查看档案](companies/%40MarcLipschultz%20%28X%29.md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [查看档案](labs/Bernstein.md) |
 | BIP-360 Working Group | [website](https://bip360.org/) | [查看档案](labs/BIP-360%20Working%20Group.md) |
@@ -54,6 +56,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [How Blue Owl Went From Lending Money to Build…](https://www.youtube.com/watch?v=TBuAG_EuwH4) | 1 | 1 | 0 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Aaron S. Ahola | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Aaron%20S.%20Ahola.md) |
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
@@ -78,6 +81,8 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| @dhaber (X) | [X](https://x.com/dhaber) | [How Blue Owl Went From Lending Money to Build…](https://www.youtube.com/watch?v=TBuAG_EuwH4) | 1 | 1 | 0 | — | [查看档案](companies/%40dhaber%20%28X%29.md) |
+| @MarcLipschultz (X) | [X](https://x.com/MarcLipschultz) | [How Blue Owl Went From Lending Money to Build…](https://www.youtube.com/watch?v=TBuAG_EuwH4) | 1 | 1 | 0 | — | [查看档案](companies/%40MarcLipschultz%20%28X%29.md) |
 | Acquiom Agency Services LLC | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Acquiom%20Agency%20Services%20LLC.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
 | Amazon Press Center | [web](https://press.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K Exhibit 99.2: Prici…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm) | 1 | 1 | 2 | — | [查看档案](companies/Amazon%20Press%20Center.md) |
@@ -134,6 +139,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V) | [How Blue Owl Went From Lending Money to Build…](https://www.youtube.com/watch?v=TBuAG_EuwH4) | 1 | 1 | 0 | — | [查看档案](funds/a16z.md) |
 | Altimeter Capital | [website](https://www.altimeter.com/) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Altimeter Capital 官方网站 | [查看档案](funds/Altimeter%20Capital.md) |
 | Berkshire Hathaway | [web](https://www.berkshirehathaway.com/) | [Berkshire Hathaway 2025 Annual Shareholder Le…](https://www.berkshirehathaway.com/letters/2025ltr.pdf) +4 | 1 | 5 | 2 | Berkshire Hathaway Inc. 官方网站 | [查看档案](funds/Berkshire%20Hathaway.md) |
 | Blue Owl Capital | [Official Site](https://www.blueowl.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | Blue Owl Capital (NYSE: OWL) | [查看档案](funds/Blue%20Owl%20Capital.md) |

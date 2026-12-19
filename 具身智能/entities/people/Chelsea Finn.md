@@ -22,6 +22,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+
+2026-12-17 · 来源：arXiv:2612.29411 · What Your Policy Cannot See · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2612.29411v1) · [本地原件](../../../../raw/ef5d1d9bc87b0fce00eba8755e16f4c75ff81cc462c5ae6aebc1e38ea26e0678) · 固定版本 `digest-material-ef5d1d9bc87b0fce00eba8755e16f4c75ff81cc462c5ae6aebc1e38ea26e0678@1`
+
+> 【信源巡检核心摘要】 Robot imitation learning performance depends critically on the quality of demonstration data.
+
+关联一手材料：
+
+- What Your Policy Cannot See: Robot Data Curation via Observability Estimation（Chelsea Finn）· [原站](https://arxiv.org/abs/2612.29411v1) · [本地原件](../../../../raw/ef5d1d9bc87b0fce00eba8755e16f4c75ff81cc462c5ae6aebc1e38ea26e0678) · 版本 `digest-material-ef5d1d9bc87b0fce00eba8755e16f4c75ff81cc462c5ae6aebc1e38ea26e0678@1`
+  > 【信源巡检核心摘要】 Robot imitation learning performance depends critically on the quality of demonstration data. — 原文提取
+
 ### [π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)](../../blogs/%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md)
 
 2026-04-22 · 来源：arXiv:2504.16054 · π0.5 (pi0.5) · 状态：已整理
@@ -40,4 +53,5 @@
 
 ### 📌 归属范围与核验边界
 
+- 《What Your Policy Cannot See: Robot Data Curation via Observability Estimation》：Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, …
 - [《π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)》](../../blogs/%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md)：Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。模型基于超 10,000 小时跨本体真机灵巧操作数据、互联网多模态数据与高层语义子任务预测进行异构协同训练（Co-training），引入知识绝缘（Knowledge Insulation）机制阻断离散 …

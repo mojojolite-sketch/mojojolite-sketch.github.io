@@ -27,9 +27,23 @@
 - WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning（Zhihao Sun）· [原站](https://arxiv.org/abs/2612.06185v1) · [本地原件](../../../../raw/20785e72d395a38b64f84e3cd45f8e724d280eb3d14330d4f6c9dd6e899ecfe6) · 版本 `digest-material-20785e72d395a38b64f84e3cd45f8e724d280eb3d14330d4f6c9dd6e899ecfe6@1`
   > 【信源巡检核心摘要】 Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. — 原文提取
 
+### Rethinking Representations for World-Action Modeling
+
+2026-09-29 · 来源：arXiv:2609.38163 · Rethinking Representations · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2609.38163v1) · [本地原件](../../../../raw/00ab8636e8bb9176abe04c5f6f259f31bda0a41fddb2211c68796117945a1be0) · 固定版本 `digest-material-00ab8636e8bb9176abe04c5f6f259f31bda0a41fddb2211c68796117945a1be0@1`
+
+> 【信源巡检核心摘要】 World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction.
+
+关联一手材料：
+
+- Rethinking Representations for World-Action Modeling（Zhihao Sun）· [原站](https://arxiv.org/abs/2609.38163v1) · [本地原件](../../../../raw/00ab8636e8bb9176abe04c5f6f259f31bda0a41fddb2211c68796117945a1be0) · 版本 `digest-material-00ab8636e8bb9176abe04c5f6f259f31bda0a41fddb2211c68796117945a1be0@1`
+  > 【信源巡检核心摘要】 World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction. — 原文提取
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 📌 归属范围与核验边界
 
 - 《WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning》：Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embod…
+- 《Rethinking Representations for World-Action Modeling》：World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction. We study the design of this space through controlled comparisons, finding that neither reconstruction…

@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：PrismaX 开源推理与具身数据工具仓库入口 具身数据平台 Robotics Data 与 VLA Foundry 发布主体 PrismaX 官方技术动态发布账号。
+- 定位与说明：具身数据平台 Robotics Data 与 VLA Foundry 发布主体 PrismaX 官方技术动态发布账号。
 - 关联账号与官方入口：
   - X（PrismaX）：[账号主页](https://x.com/PrismaXai) · 登记对象 `digest-publisher-8c6d62ea945ceb8a773befcb` — PrismaX 官方技术动态发布账号。
-  - github（PrismaX）：[账号主页](https://github.com/PrismaXAI) · 登记对象 `digest-publisher-8cbf3ff6c44a43fb681b3f3c` — PrismaX 开源推理与具身数据工具仓库入口
+  - github（PrismaX）：[账号主页](https://github.com/PrismaXAI) · 登记对象 `digest-publisher-8cbf3ff6c44a43fb681b3f3c`
   - official（PrismaX）：[机构／作者主页](https://www.prismax.ai/) · 登记对象 `digest-publisher-0be3dc07c09102a7770fe299` — 具身数据平台 Robotics Data 与 VLA Foundry 发布主体
 
 <!-- curated-profile:begin -->
@@ -24,6 +24,52 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### previously mentioned
+
+2026-12-18 · 来源：PrismaX · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance) · [本地原件](../../../../raw/f20dc4b21a33522f7c1fc569f869ea104b0c5a43a3262794055064556b80a961) · 固定版本 `digest-material-f20dc4b21a33522f7c1fc569f869ea104b0c5a43a3262794055064556b80a961@1`
+
+关联一手材料：
+
+- previously mentioned（PrismaX）· [原站](https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance) · [本地原件](../../../../raw/f20dc4b21a33522f7c1fc569f869ea104b0c5a43a3262794055064556b80a961) · 版本 `digest-material-f20dc4b21a33522f7c1fc569f869ea104b0c5a43a3262794055064556b80a961@1`
+
+### openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca
+
+2026-12-18 · 来源：PrismaX · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.prismax.ai/blog/openpi-pi05-fine-tuning) · [本地原件](../../../../raw/5e451e52aaff4e7c03c82cc665578224dc763119b7b9d490cfde92467a7ee06a) · 固定版本 `digest-material-5e451e52aaff4e7c03c82cc665578224dc763119b7b9d490cfde92467a7ee06a@1`
+
+> openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we
+
+关联一手材料：
+
+- openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca（PrismaX）· [原站](https://www.prismax.ai/blog/openpi-pi05-fine-tuning) · [本地原件](../../../../raw/5e451e52aaff4e7c03c82cc665578224dc763119b7b9d490cfde92467a7ee06a) · 版本 `digest-material-5e451e52aaff4e7c03c82cc665578224dc763119b7b9d490cfde92467a7ee06a@1`
+  > openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we — 原文提取
+
+### Robot Learning
+
+2026-12-18 · 来源：PrismaX · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.prismax.ai/blog/category/robot-learning) · [本地原件](../../../../raw/258599fd462a5f2c4131103da6353130848a53903982227bbd65c5f4768105c8) · 固定版本 `digest-material-258599fd462a5f2c4131103da6353130848a53903982227bbd65c5f4768105c8@1`
+
+关联一手材料：
+
+- Robot Learning（PrismaX）· [原站](https://www.prismax.ai/blog/category/robot-learning) · [本地原件](../../../../raw/258599fd462a5f2c4131103da6353130848a53903982227bbd65c5f4768105c8) · 版本 `digest-material-258599fd462a5f2c4131103da6353130848a53903982227bbd65c5f4768105c8@1`
+
+### Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.
+
+2026-12-18 · 来源：PrismaX · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.prismax.ai/blog/intro-to-ai-for-robotics) · [本地原件](../../../../raw/35baf1cdd5aa7a4594e00fa68edd8909f90983ef3e53a0743cbe35cd5a10ca66) · 固定版本 `digest-material-35baf1cdd5aa7a4594e00fa68edd8909f90983ef3e53a0743cbe35cd5a10ca66@1`
+
+> Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.
+
+关联一手材料：
+
+- Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.（PrismaX）· [原站](https://www.prismax.ai/blog/intro-to-ai-for-robotics) · [本地原件](../../../../raw/35baf1cdd5aa7a4594e00fa68edd8909f90983ef3e53a0743cbe35cd5a10ca66) · 版本 `digest-material-35baf1cdd5aa7a4594e00fa68edd8909f90983ef3e53a0743cbe35cd5a10ca66@1`
+  > Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work. — 原文提取
 
 ### CoRL 2026 Recap
 
@@ -80,6 +126,10 @@
 - `unverified_claim`：实体关系入库跳过 (PrismaX --produces--\> PrismaX Robotics Data)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《Introducing PrismaX Robotics Data》](../../blogs/Introducing%20PrismaX%20Robotics%20Data.md)）
 - `unverified_claim`：实体关系入库跳过 (PrismaX --produces--\> VLA Foundry)：谓词 'produces' 不允许 to 实体类型 'company'（仅允许 \['product'\]）（关联：[《Introducing PrismaX Robotics Data》](../../blogs/Introducing%20PrismaX%20Robotics%20Data.md)）
 
+- 《previously mentioned》：站点增量发现链接（来源入口：https://www.prismax.ai/blog/pi05-inference-in-16gb）
+- 《openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca》：站点增量发现链接（来源入口：https://www.prismax.ai/blog/pi05-inference-in-16gb）
+- 《Robot Learning》：站点增量发现链接（来源入口：https://www.prismax.ai/blog/pi05-inference-in-16gb）
+- 《Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.》：站点增量发现链接（来源入口：https://www.prismax.ai/blog/pi05-inference-in-16gb）
 - 《CoRL 2026 Recap》：PrismaX's field report from CoRL 2026 in Austin (nearly 5,000 attendees and 2,094 paper submissions) covering live robot demonstrations, Boston Dynamics Atlas hardware architecture, and exhibit-floor evaluations of humanoid autonomy.
 - [《Quick Note: π0.5 Inference in 16 GB（16 GB 显存运行 π0.5 推理实录）》](../../blogs/a16z%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%EF%BC%8C%E8%AE%A9%E4%B8%80%E5%BC%A016GB%E6%98%BE%E5%8D%A1%E4%B9%9F%E8%83%BD%E8%B7%91%CF%800.5%EF%BD%9C%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%85%AC%E5%BC%80.md)：已定位并抓取微信稿对应的 PrismaX 官方博客原文（https://www.prismax.ai/blog/pi05-inference-in-16gb，2026-10-28 发布）及前序延迟优化原文（https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance，2026-10-21），并核查 GitHub 仓库 PrismaXAI/prism-pi 提交记录 b26e70b（作者 bayleyw，确认 15.5 GiB 受限显存实测 21.3 -\> 11.2 GiB 峰值、稳态 14.2 -\> 6.8 GiB 与 82 ms 延迟等价性）；RTX 5080 推理时长（~100 ms）明确保留为作者未跑基准的估算口径。
 - [《Introducing PrismaX Robotics Data》](../../blogs/Introducing%20PrismaX%20Robotics%20Data.md)：PrismaX 2026-09-22 官方博客一手全文已完整抓取归档。公司限量开放 PrismaX Robotics Data 具身数据平台，整合遥操作、第一视角视频与 UMI 手持夹爪示范数据，提供 Discover 与 Researcher 订阅数据银行及 Enterprise 定制采集，并依托 VLA Foundry 连接操作员、审核员与内部模型微调反馈，将采集与训练合为一体化的物理 AI 数据服务层。原文未披露订阅定价、累计数据小时数与机位消融定量基准。
