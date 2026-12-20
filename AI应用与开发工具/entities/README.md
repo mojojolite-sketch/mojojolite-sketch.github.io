@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 90 | 68 | 56 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 230 | 77 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 233 | 80 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 45 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -278,11 +278,11 @@
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
 | Notion | [website](https://www.notion.com/) | [The Next Era of Notion](https://www.notion.com/blog/the-next-era-of-notion) +4 | 1 | 5 | 3 | — | [查看档案](companies/Notion.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +4 | 3 | 5 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +5 | 4 | 6 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Ollama | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ollama.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [The path to an AI-native SDLC: where and how …](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) +2 | 3 | 3 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
-| OpenAI | [Web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +1 | 2 | 2 | 3 | GPT-6.3 Astra 模型发布主体 | [查看档案](companies/OpenAI.md) |
+| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [The path to an AI-native SDLC: where and how …](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) +4 | 5 | 5 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
+| OpenAI | [Web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +1 | 2 | 2 | 3 | — | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
 | OSIsoft | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OSIsoft.md) |
 | PhysicsX | [Official Website](https://www.physicsx.ai/) | [How an AI Agent Cracked an Industry Benchmark](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark) +1 | 1 | 2 | 2 | PhysicsX 公司主页 | [查看档案](companies/PhysicsX.md) |

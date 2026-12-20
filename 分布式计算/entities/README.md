@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 51 | 32 | 35 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 121 | 120 | 70 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 123 | 73 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -146,7 +146,7 @@
 | CXMT | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/CXMT.md) |
 | Daytona | [Official Site](https://www.daytona.io/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 专注亚百毫秒级（\<100ms）AI Agent 专用代码执行沙盒基础设施，2026年10月完成 FirstMark 领投的 6,000 万… | [查看档案](companies/Daytona.md) |
 | DeepSeek API Docs | [Web](https://api-docs.deepseek.com/) | [Models & Pricing \| DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing) +1 | 1 | 2 | 2 | — | [查看档案](companies/DeepSeek%20API%20Docs.md) |
-| DeepSeek（深度求索） | [GitHub](https://github.com/deepseek-ai)、[Official Website](https://www.deepseek.com/) | [DeepInfer: High-performance, large-scale infe…](https://github.com/deepseek-ai/DeepInfer/blob/main/README.md) +2 | 2 | 3 | 6 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| DeepSeek（深度求索） | [GitHub](https://github.com/deepseek-ai)、[Official Website](https://www.deepseek.com/) | [DeepInfer: High-performance, large-scale infe…](https://github.com/deepseek-ai/DeepInfer/blob/main/README.md) +3 | 3 | 4 | 6 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Doosan Enerbility | [机构官网](https://www.doosanenerbility.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | • 韩国重型能源装备与核电/燃机锻造龙头（KRX: 034020），全球第 5 家掌握独立 H 级重型燃气轮机设计与超合金涡轮叶片制造的主机… | [查看档案](companies/Doosan%20Enerbility.md) |
 | Dropbox | [Official Site](https://www.dropbox.com/) | [The Most Expensive ClickHouse Query Is the Re…](https://www.tigrisdata.com/blog/clickhouse-zero-egress/) +14 | 15 | 15 | 6 | — | [查看档案](companies/Dropbox.md) |
 | DuPont | [Official IR / SEC Filings](https://www.investors.dupont.com/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF)… | [查看档案](companies/DuPont.md) |
@@ -190,8 +190,9 @@
 | NuvaCore | [Official Site](https://nuvacore.ai/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) +1 | 1 | 2 | 3 | 管理层履历与工程分工一手档案 | [查看档案](companies/NuvaCore.md) |
 | Nuvia | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Nuvia.md) |
 | nVent Electric | [Investor Relations](https://investors.nvent.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/nVent%20Electric.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA GB200 NVL72 Official Architecture & Sp…](https://www.nvidia.com/en-sg/data-center/gb200-nvl72/) +2 | 3 | 3 | 10 | — | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA GB200 NVL72 Official Architecture & Sp…](https://www.nvidia.com/en-sg/data-center/gb200-nvl72/) +3 | 4 | 4 | 10 | — | [查看档案](companies/NVIDIA.md) |
 | OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) | 1 | 1 | 3 | — | [查看档案](companies/OnePWR%20Solutions.md) |
+| OpenAI | [Web](https://openai.com/) | [From better models to faster inference with E…](https://openai.com/index/faster-inference-with-etched) | 1 | 1 | 0 | — | [查看档案](companies/OpenAI.md) |
 | OPPO | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OPPO.md) |
 | Oracle | [机构官网](https://www.oracle.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天… | [查看档案](companies/Oracle.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。 | [查看档案](companies/Orbit%20Alpha.md) |

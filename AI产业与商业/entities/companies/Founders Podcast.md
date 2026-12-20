@@ -3,12 +3,12 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Founders Podcast official website Apple Podcasts 频道 ID 1141877104。 Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。 Founders Podcast Megaphone RSS feed
+- 定位与说明：Apple Podcasts 频道 ID 1141877104。 Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。 Founders Podcast Megaphone RSS feed
 - 关联账号与官方入口：
   - Apple Podcasts（Founders Podcast）：[账号主页](https://podcasts.apple.com/us/podcast/founders/id1141877104) · 登记对象 `digest-publisher-25139973fa5e7b2d7c12502f` — Apple Podcasts 频道 ID 1141877104。
   - Spotify（Founders Podcast）：[账号主页](https://open.spotify.com/show/7txiovdzPARhjm18NwMUYj) · 登记对象 `digest-publisher-654e9d5d43764f0d9a32f642` — Spotify 频道 ID 7txiovdzPARhjm18NwMUYj。
   - rss（Founders Podcast）：[账号主页](https://feeds.megaphone.fm/DSLLC6297708582) · 登记对象 `digest-publisher-208664517444e126c745b17e` — Founders Podcast Megaphone RSS feed
-  - website（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — Founders Podcast official website
+  - web\_search\_only（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

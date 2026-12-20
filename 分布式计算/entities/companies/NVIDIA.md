@@ -144,6 +144,16 @@
 
 > 11 月，Gerard Williams III 在 Bloomberg 的访谈里回忆，离开苹果后第一次做芯片公司，他发现工程图纸之外还有一长串事要做：融资、签芯片设计软件协议、招人，再让不同专业的工程师围绕同一款产品工作。2019 年，他离开苹果创办 Nuvia；不到两年后，高通宣布以约 14 亿美元收购这家公司。如今，Williams 又在搭一支芯片团队，这次的目标是为 AI 数据中心做通用 CPU。
 
+### NVIDIA/FasterTransformer — Transformer related optimization, including BERT, GPT
+
+2024-03-27 · 来源：NVIDIA · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/NVIDIA/FasterTransformer) · [本地原件](../../../../raw/12c3cc0b3e51c286eaa4520af44b8bf9ab6e7cb6ae0ac56f92f7b906531d529a) · 固定版本 `digest-material-12c3cc0b3e51c286eaa4520af44b8bf9ab6e7cb6ae0ac56f92f7b906531d529a@1`
+
+关联一手材料：
+
+- NVIDIA/FasterTransformer — Transformer related optimization, including BERT, GPT（NVIDIA）· [原站](https://github.com/NVIDIA/FasterTransformer) · [本地原件](../../../../raw/12c3cc0b3e51c286eaa4520af44b8bf9ab6e7cb6ae0ac56f92f7b906531d529a) · 版本 `digest-material-12c3cc0b3e51c286eaa4520af44b8bf9ab6e7cb6ae0ac56f92f7b906531d529a@1`
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -163,3 +173,4 @@
 - [《两岸半导体产业格局拆解：存储、设计与腰部代工追赶实证》](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)：已穿透核验 TrendForce 2026Q2 晶圆代工与 2025 Fabless IC 设计官方新闻稿、NVIDIA 2025 财年可持续发展报告中文版 PDF，并交叉核对 TSMC 2025Q4–2026Q3 财报毛利率、A/H 股与台股存储及 AI 芯片公司 2026 年季报、晶合集成股权变动及本库 Bernstein 2026-12-03 导读；IDC 报告 prAP53970525 原链接返回 403 及 TSMC 官网受反爬阻断已显式登记 gaps，原文全文按用户批注完整保留于导读末尾。
 - [《Bernstein 中国算力快评：DeepSeek 协同昇腾 950DT 与非 CUDA 经济账》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)：已完成 Bernstein 2026-12-03 研报全文 6 页完整转录核验（保留 Exhibit 1–4 全部指标与 Page 6 中国半导体 8 家/10 行标的估值表），并穿透抓取 DeepSeek DeepInfer 官方开源仓库（README 与部署 Q&A 文档）、TileLang 官方仓库、华为 Connect 2025 徐直军演讲与 Atlas 950 SuperPoD 官方规格页、以及 NVIDIA GB200 NVL72 / Vera Rubin NVL72 官方产品页进行交叉核验；针对未公开的 5x HBM / 3x GB200 渠道底稿、付费估值模型与待兑现的 1H27 8,192 卡训练里程碑显式登记缺口，并锚定 12 个核心实体及工程 stack\_claims。
 - [《NuvaCore 拟完成逾 2 亿美元 A 轮（估值超 22 亿美元）：前苹果 CPU 架构师押注 AI Agent 顺序计算》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)：已穿透 NuvaCore 官方系列公告与管理层页面、Sequoia Capital 合伙人 Konstantine Buhler 投资专栏、TechCrunch 专访及 Apple Podcasts 平台上的 Bloomberg Tech / Power On 节目元数据（Mark Gurman 专访 Gerard Williams III），并交叉比对本工作台既有 Qualcomm / Nuvia（\$1.4B 收购及 Oryon CPU）实体档案。Bloomberg 音频完整逐字稿与付费全文暂无法直读，NuvaCore 芯片制程、代工方、指令集细节、跑分实测及流片时间表等未披露字段已按 unavailable / not\_disclosed 诚实记录。
+- 《NVIDIA/FasterTransformer — Transformer related optimization, including BERT, GPT》：GitHub 仓库更新：Transformer related optimization, including BERT, GPT (Stars: 6460, Language: C++)

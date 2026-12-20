@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Founders Podcast official website Founders Podcast Megaphone RSS feed
+- 定位与说明：Founders Podcast Megaphone RSS feed
 - 关联账号与官方入口：
   - rss（Founders Podcast）：[账号主页](https://feeds.megaphone.fm/DSLLC6297708582) · 登记对象 `digest-publisher-208664517444e126c745b17e` — Founders Podcast Megaphone RSS feed
-  - website（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — Founders Podcast official website
+  - web\_search\_only（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -16,6 +16,21 @@
 <!-- curated-profile:end -->
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### #442 How Mike Tyson Was Brainwashed Into Greatness
+
+2026-12-18 · 来源：Founders Podcast · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://traffic.megaphone.fm/DSLLC1165527130.mp3) · [本地原件](../../../../raw/db05dd18f3a815c4fdd12b2a9307c56359a877852c5644b4547454b16ad00bf2) · 固定版本 `digest-material-db05dd18f3a815c4fdd12b2a9307c56359a877852c5644b4547454b16ad00bf2@1`
+
+> #442 How Mike Tyson Was Brainwashed Into Greatness 一手发布主体：Founders Podcast 原始链接：https://traffic.megaphone.fm/DSLLC1165527130.mp3 发布日期：2026-12-18 归属赛道：BookList 【信源巡检核心摘要】 What I learned from reading Iron Ambition: My Life with
+
+> I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson Made possible by: Ramp: ⁠⁠ https://ramp.com⁠⁠ OpenAI https://chatgpt.com/dot AppLovin: ⁠⁠ https://www.applovin.com Some of my favorite quotes: 0:00 —
+
+关联一手材料：
+
+- #442 How Mike Tyson Was Brainwashed Into Greatness（Founders Podcast）· [原站](https://traffic.megaphone.fm/DSLLC1165527130.mp3) · [本地原件](../../../../raw/db05dd18f3a815c4fdd12b2a9307c56359a877852c5644b4547454b16ad00bf2) · 版本 `digest-material-db05dd18f3a815c4fdd12b2a9307c56359a877852c5644b4547454b16ad00bf2@1`
+  > #442 How Mike Tyson Was Brainwashed Into Greatness 一手发布主体：Founders Podcast 原始链接：https://traffic.megaphone.fm/DSLLC1165527130.mp3 发布日期：2026-12-18 归属赛道：BookList 【信源巡检核心摘要】 What I learned from reading Iron Ambition: My Life with — 原文提取
 
 ### [#441 The Mind of Warren Buffett](../../blogs/%23441%20The%20Mind%20of%20Warren%20Buffett.md)
 
@@ -56,5 +71,6 @@
 - `unavailable`：YouTube Shorts 原切片（https://www.youtube.com/shorts/bgxdzSGe4\_I）因 YouTube 机器人验证与 IP 频控拦截，未能独立下载其单条短视频剪辑后的字幕轨与精确起止秒数；但其核心内容已由母体正片官方完整逐字稿（https://www.davidsenra.com/episode/jacob-hirshman，29:20 章节）一手覆盖核实。 [线索](https://www.youtube.com/shorts/bgxdzSGe4_I)（关联：[《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)）
 - `not_disclosed`：Erebor 团队约 40% 为前创始人的数据来自联合创始人 Jacob Hirshman 的访谈口述，访谈及 OCC 批文均未披露全行员工总人数分母、「前创始人」统计口径（是否包含未正式注册或未融资的早期项目）、不同部门分布（仅点名工程师团队重点倾斜）及入职后实际离职创业率统计；所援引的 Standard Oil、Ramp 与 PayPal 案例均为历史叙事对照，缺少横向控制变量实证。 [线索](https://www.davidsenra.com/episode/jacob-hirshman)（关联：[《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)）
 
+- 《#442 How Mike Tyson Was Brainwashed Into Greatness》：What I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson Made possible by: Ramp: ⁠⁠ https://ramp.com⁠⁠ OpenAI https://chatgpt.com/dot AppLovin: ⁠⁠ https://www.applovin.com Some of my favorite quotes: 0:00 — “Find the first guy who real…
 - [《#441 The Mind of Warren Buffett》](../../blogs/%23441%20The%20Mind%20of%20Warren%20Buffett.md)：Founders Podcast 主理人 David Senra 于 2026-12-10 发布第 441 期《#441 The Mind of Warren Buffett》（音频时长 45m30s / 2,730 秒），以「Warren Buffett's ideas in his own words」为主题汇编 17 条带时间戳核心引文。经检索官网单集页与第三方文字通道，该期完整音频逐字稿及 Founders Notes / Ask Sage 笔记均受付费会员门禁限制而未公开发布。本工作台在严格不臆测未公开口述内容的前提下，将节目单披露的 17 条时间戳引文逐一溯源穿透至 Berkshire Hathaway 官方存档历年致股东信（1985、1989、1991、2000、2005、2009、2010、2013、2014）、Owner's Manual 与 Charlie Munger 公开年会原话，并在正文显式标出 4:35 引文实为 Charlie Munger 发言的归属纠偏及完整逐字稿不可得缺口。
 - [《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)：本条目 YouTube Shorts 原链接（bgxdzSGe4\_I）受 YouTube 机器人验证/IP 频控拦截未能独立抓取单条切片字幕，但已通过本库已归档的完整母体节目 Founders Podcast《Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor》（davidsenra.com/episode/jacob-hirshman，82,508 字符官方逐字稿，29:20 章节）完整核实全段对话语境、40% 前创始人比例出处、Ramp 与 Standard Oil 历史对照以及所引书目 Jimmy Soni《The Founders》中 Max Levchin 原话出处。YouTube Shorts 单片字幕与 Erebor 未公开的员工总分母/留存统计已分别登记 unavailable 与 not\_disclosed 缺口。

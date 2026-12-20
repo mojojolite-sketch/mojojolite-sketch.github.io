@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：CMU 周宪（Zhou Xian）与前 Mistral AI 研究员 Théophile Gervet 于 2025 年 3 月创立的全栈物理 AI 公司（巴黎 + San Carlos）。2025-07 获 Eclipse 与 Khosla Ventures 领投 \$105M 种子轮；2026-05 发布 GENE-26.5（采用 Maxinsights 20 万小时第一视角视频并联合测试 MaxGlove）；2026-11-17 获 Premji Invest、Khosla Ventures、Eclipse 联合领投 \$500M A 轮（投后估值 \$3.5B，累计融资 \$605M），NVIDIA 与 AMD Ventures 同台参投。 承载 genesis-world（多物理仿真平台）、quadrants（源于 Taichi 的跨平台 Python-to-GPU 编译器）与 genesis-nyx（实时路径追踪渲染器）。
+- 定位与说明：承载 genesis-world（多物理仿真平台）、quadrants（源于 Taichi 的跨平台 Python-to-GPU 编译器）与 genesis-nyx（实时路径追踪渲染器）。
 - 关联账号与官方入口：
   - github（Genesis AI）：[账号主页](https://github.com/Genesis-Embodied-AI) · 登记对象 `digest-publisher-c82d425c9c06fb472fd13500` — 承载 genesis-world（多物理仿真平台）、quadrants（源于 Taichi 的跨平台 Python-to-GPU 编译器）与 genesis-nyx（实时路径追踪渲染器）。
-  - website（Genesis AI）：[机构／作者主页](https://www.genesis.ai/) · 登记对象 `digest-publisher-22c0db15c974c926a4cfb5db` — CMU 周宪（Zhou Xian）与前 Mistral AI 研究员 Théophile Gervet 于 2025 年 3 月创立的全栈物理 AI 公司（巴黎 + San Carlos）。2025-07 获 Eclipse 与 Khosla Ventures 领投 \$105M 种子轮；2026-05 发布 GENE-26.5（采用 Maxinsights 20 万小时第一视角视频并联合测试 MaxGlove）；2026-11-17 获 Premji Invest、Khosla Ventures、Eclipse 联合领投 \$500M A 轮（投后估值 \$3.5B，累计融资 \$605M），NVIDIA 与 AMD Ventures 同台参投。
+  - website（Genesis AI）：[机构／作者主页](https://www.genesis.ai/) · 登记对象 `digest-publisher-22c0db15c974c926a4cfb5db`
 
 <!-- curated-profile:begin -->
 ## 0. 核心定位、融资台账与全栈技术架构（Curated Dossier）
@@ -69,6 +69,21 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code
+
+2026-12-18 · 来源：Genesis AI · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/Genesis-Embodied-AI/real-time-monitor) · [本地原件](../../../../raw/483b7c2f0f7403494dcb56c0d9372ae8dad07ca06c9a0ae01f8485199299909f) · 固定版本 `digest-material-483b7c2f0f7403494dcb56c0d9372ae8dad07ca06c9a0ae01f8485199299909f@1`
+
+> Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code 一手发布主体：Genesis
+
+> 仓库更新：A monitor (GUI + probe) to inspect the real-time behavior of your code (Stars: 8, Language: C++) 【分诊与中枢定位】 【具身智能】一手信源：涉及 Embo, TIME；关联未决问题「The Best Programming
+
+关联一手材料：
+
+- Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code（Genesis AI）· [原站](https://github.com/Genesis-Embodied-AI/real-time-monitor) · [本地原件](../../../../raw/483b7c2f0f7403494dcb56c0d9372ae8dad07ca06c9a0ae01f8485199299909f) · 版本 `digest-material-483b7c2f0f7403494dcb56c0d9372ae8dad07ca06c9a0ae01f8485199299909f@1`
+  > Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code 一手发布主体：Genesis — 原文提取
 
 ### [Genesis AI \$500M A 轮与 \$3.5B 估值拆解：Eno 轮式本体、GENE-26.5 与 Quadrants 跨芯仿真底座](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md)
 
@@ -168,6 +183,7 @@
 - `pending_verification`：主体消歧与一线交叉线索边界：公开一手材料已 100% 证实美国/法国 Genesis AI（GENE-26.5）采购 Maxinsights 20 万小时数据并共测 MaxGlove；而同名谐音的国内智元机器人 AgiBot（Genie-1 / AgiBot World）公开主打上海自建百台真机遥操作数采厂，其是否另行外采第三方第一视角人手视频仍属待独立核实的行业非公开线索。（关联：[《Beyond 1M Hours: The Data Scaling Laws of Physical AI》](../../blogs/Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md)）
 - `not_disclosed`：文中称其数据已支撑硅谷湾区大多数基模开发团队（majority of foundation model developers in the Bay Area），除已公开具名的 Dyna Robotics 与 Genesis AI 外，其余北美头部客户名单受保密协议约束未予公开。（关联：[《Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models》](../../blogs/Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md)）
 
+- 《Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code》：GitHub 仓库更新：A monitor (GUI + probe) to inspect the real-time behavior of your code (Stars: 8, Language: C++)
 - [《Genesis AI \$500M A 轮与 \$3.5B 估值拆解：Eno 轮式本体、GENE-26.5 与 Quadrants 跨芯仿真底座》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BEAMD%E9%A6%96%E6%AC%A1%E8%81%94%E6%89%8B%E6%8A%BC%E6%B3%A8%EF%BC%81Genesis%E5%AE%8C%E6%88%90A%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E4%BC%B0%E5%80%BC%E8%B6%85230%E4%BA%BF.md)：主信源穿透至 Genesis AI 官方 Series A 博客与 PR Newswire 正式通稿（2026-11-17），并关联 GENE-26.5 官方技术博客与 Genesis-Embodied-AI 开源仓库；量子位（QbitAI）编译稿退居 trigger\_source。同时与本工作台既有 Maxinsights 供应链实证档案交叉核查，勘误创始人大名、合投历史口径及 20 万小时数据来源边界。
 - [《Maxinsights 3,000 万美元种子轮：第一视角多模态数采规模化与 2.5 亿美元 ARR 预期核查》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)：穿透整合 Business Wire 官方更正版 \$30M 融资暨 MaxLoop/MaxGlove 发布通稿、2026-11-09 PitchBook 专访（\$250M 预计 ARR、1.5 周交付 30 万+ 小时、前三大客户占 30%）及 Ashby 17 个在招研发岗位；勘误二手微信稿『头/腕/胸三路相机、6国』失真，完成单位经济学与 Eidon AI 停摆判词的正反对账。
 - [《物理AI涌现与具身数据采集产业链：四条数采路线、千亿规模测算与部署回流壁垒》](../../blogs/%E7%89%A9%E7%90%86AI%E6%B6%8C%E7%8E%B0%E4%B8%8E%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E4%BA%A7%E4%B8%9A%E9%93%BE%EF%BC%9A%E5%9B%9B%E6%9D%A1%E6%95%B0%E9%87%87%E8%B7%AF%E7%BA%BF%E3%80%81%E5%8D%83%E4%BA%BF%E8%A7%84%E6%A8%A1%E6%B5%8B%E7%AE%97%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%9B%9E%E6%B5%81%E5%A3%81%E5%9E%92.md)：以浙商证券研究所文姬（2026-10-28）行业专题研报《具身智能的核心“燃料”：数据采集产业链梳理》公开备案摘要为起点，关联 NVIDIA SRL Astranomy、NTU MARS Lab（arXiv:2611.29377 Contact Harness）与 Maxinsights（Beyond 1M Hours）三份一手文献及 A 股三季报交叉核验；中金公司《人机系列07》（2026-12-02）与浙商完整机构版 PDF 需持牌终端权限（由『激光雷达老炮儿』线索引入），缺口已如实登记。

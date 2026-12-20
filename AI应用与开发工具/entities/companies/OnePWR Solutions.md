@@ -23,6 +23,26 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+2026-12-18 · 来源：OnePWR Solutions · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) · [本地原件](../../../../raw/f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514) · 固定版本 `digest-material-f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514@1`
+
+关联一手材料：
+
+- Salesforce’s Meir Amiel on why safeguards belong in architecture（OnePWR Solutions）· [原站](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) · [本地原件](../../../../raw/f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514) · 版本 `digest-material-f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514@1`
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+2026-12-18 · 来源：OnePWR Solutions · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/morgan-stanley-works-with-claude) · [本地原件](../../../../raw/a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe) · 固定版本 `digest-material-a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe@1`
+
+关联一手材料：
+
+- Morgan Stanley works with Claude to investigate financial differences and help fund administration（OnePWR Solutions）· [原站](https://claude.com/resources/articles/morgan-stanley-works-with-claude) · [本地原件](../../../../raw/a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe) · 版本 `digest-material-a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe@1`
+
 ### The path to an AI-native SDLC: where and how to start
 
 2026-12-17 · 来源：OnePWR Solutions · 状态：已整理

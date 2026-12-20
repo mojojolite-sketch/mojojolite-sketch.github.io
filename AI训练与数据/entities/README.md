@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 76 | 35 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 77 | 36 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 45 | 61 | 31 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -59,6 +59,7 @@
 | TTS-Eval-VisGen | [official\_site](https://tts-eval-visgen.github.io/) | [查看档案](labs/TTS-Eval-VisGen.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |
 | UniPat AI | [GitHub](https://github.com/UniPat-AI) | [查看档案](companies/UniPat%20AI.md) |
+| Yitao Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Yitao) | [查看档案](people/Yitao%20Xu.md) |
 | Zhiqiu Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Zhiqiu) | [查看档案](people/Zhiqiu%20Lin.md) |
 
 <a id="people"></a>
@@ -129,7 +130,7 @@
 | Shuang Wu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Shuang%20Wu.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [Simple and Effective Masked Diffusion Languag…](https://arxiv.org/abs/2406.07524) | 1 | 1 | 2 | Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。 | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Tim Roughgarden | [website](https://timroughgarden.org/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/Tim%20Roughgarden.md) |
-| Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +2 | 3 | 3 | 5 | — | [查看档案](people/Tong%20Zhang.md) |
+| Tong Zhang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +3 | 4 | 4 | 5 | — | [查看档案](people/Tong%20Zhang.md) |
 | Tong Zhang (BUPT) | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Tong) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | 同单位合著者：Ru Zhang（通讯作者）、Jianyi Liu | [查看档案](people/Tong%20Zhang%20%28BUPT%29.md) |
 | Victor Barres | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Barres%2C+Victor) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Victor%20Barres.md) |
 | Vivien Cheng (@viviencheng\_\_) | [X](https://x.com/viviencheng__) | [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 1 | 1 | 2 | 第一作者公开社交账号 | [查看档案](people/Vivien%20Cheng%20%28%40viviencheng__%29.md) |
@@ -139,6 +140,7 @@
 | Xuanchang Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Xuanchang) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Xuanchang%20Zhang.md) |
 | Yann LeCun (@ylecun) | [X](https://x.com/ylecun) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资1… | [查看档案](people/Yann%20LeCun%20%28%40ylecun%29.md) |
 | Yilun Du | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Yilun%20Du.md) |
+| Yitao Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Yitao) | [Where Do Spatial Answers Come From? Tracing U…](https://arxiv.org/abs/2612.28669v1) | 1 | 1 | 0 | — | [查看档案](people/Yitao%20Xu.md) |
 | Yuke Zhu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuke) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) | 1 | 1 | 1 | NVIDIA / UT Austin | [查看档案](people/Yuke%20Zhu.md) |
 | Yuxi Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Yuxi) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Yuxi%20Chen.md) |
 | Zhiqiu Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Zhiqiu) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/Zhiqiu%20Lin.md) |
@@ -183,7 +185,7 @@
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) | 1 | 1 | 4 | — | [查看档案](companies/NVIDIA.md) |
 | OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [How to evaluate new models: four best practic…](https://claude.com/resources/articles/how-teams-evaluate-new-models) | 1 | 1 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
-| OpenAI | [Web](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 2 | GPT-6.3 Astra 模型发布主体 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Web](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 2 | — | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 3 | — | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Safe Superintelligence | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Safe%20Superintelligence.md) |

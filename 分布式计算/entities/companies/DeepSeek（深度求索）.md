@@ -59,6 +59,16 @@
 - DeepSeek V4.1 Flash Inference Deployment Q&A（DeepSeek（深度求索））· [原站](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) · [本地原件](../../../../raw/eb2e030bc6995ef66bcce9597aa2475d465bb77485cc05b38eeeae2bcceba4bd) · 版本 `digest-material-eb2e030bc6995ef66bcce9597aa2475d465bb77485cc05b38eeeae2bcceba4bd@1`
   > A model defines the boundary of what is possible; serving those capabilities to a massive user base at a reasonable cost is the core problem an inference framework has to solve. — 原文提取
 
+### deepseek-ai/TileKernels — A kernel library written in tilelang
+
+2026-11-27 · 来源：DeepSeek（深度求索） · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/deepseek-ai/TileKernels) · [本地原件](../../../../raw/98aec8c0df2d9b8899fc0b2436b9836c543862ef23de639dfbc6b35ae19a9db4) · 固定版本 `digest-material-98aec8c0df2d9b8899fc0b2436b9836c543862ef23de639dfbc6b35ae19a9db4@1`
+
+关联一手材料：
+
+- deepseek-ai/TileKernels — A kernel library written in tilelang（DeepSeek（深度求索））· [原站](https://github.com/deepseek-ai/TileKernels) · [本地原件](../../../../raw/98aec8c0df2d9b8899fc0b2436b9836c543862ef23de639dfbc6b35ae19a9db4) · 版本 `digest-material-98aec8c0df2d9b8899fc0b2436b9836c543862ef23de639dfbc6b35ae19a9db4@1`
+
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -73,3 +83,4 @@
 
 - [《DeepSeek V4.1 Flash 推理架构与百 PiB 级 3FS 缓存池工程拆解》](../../blogs/DeepSeek%E7%9A%84%E4%BD%8E%E4%BB%B7%E5%BA%95%E6%B0%94%EF%BC%9A%E8%B6%8511%E4%B8%87TB%E7%BC%93%E5%AD%98%E6%B1%A0%E6%9B%9D%E5%85%89%EF%BC%81.md)：已穿透定位并读取上游一手信源：GitHub 官方仓库 deepseek-ai/DeepInfer 中的《DeepSeek V4.1 Flash Inference Deployment Q&A》全文（含 2026 年 11 月末昇腾 950DT 与 SM100 指标更新）、DeepInfer README，以及 DeepSeek 官方 API 文档中的 Models & Pricing 与 Context Caching 规范。经核查，外部报道中的 11 万 TB 对应官方披露的约 100 PiB（按十进制 TB 折算约 11.26 万 TB）3FS SSD 缓存池，50 倍缓存命中价差与 8.5 倍示例账单降幅均可在官方公开定价与部署问答中复核，同时已识别闭源组件与未披露物理冗余成本边界。
 - [《Bernstein 中国算力快评：DeepSeek 协同昇腾 950DT 与非 CUDA 经济账》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)：已完成 Bernstein 2026-12-03 研报全文 6 页完整转录核验（保留 Exhibit 1–4 全部指标与 Page 6 中国半导体 8 家/10 行标的估值表），并穿透抓取 DeepSeek DeepInfer 官方开源仓库（README 与部署 Q&A 文档）、TileLang 官方仓库、华为 Connect 2025 徐直军演讲与 Atlas 950 SuperPoD 官方规格页、以及 NVIDIA GB200 NVL72 / Vera Rubin NVL72 官方产品页进行交叉核验；针对未公开的 5x HBM / 3x GB200 渠道底稿、付费估值模型与待兑现的 1H27 8,192 卡训练里程碑显式登记缺口，并锚定 12 个核心实体及工程 stack\_claims。
+- 《deepseek-ai/TileKernels — A kernel library written in tilelang》：GitHub 仓库更新：A kernel library written in tilelang (Stars: 2128, Language: Python)

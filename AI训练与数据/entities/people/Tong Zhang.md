@@ -24,6 +24,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene
+
+2026-12-17 · 来源：arXiv:2612.28669 · Where Do Spatial Answers Come · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2612.28669v1) · [本地原件](../../../../raw/5d61afea4f19295b650c0ba532f2fa4fdb16751eb2a1fc6bdeb119803808154c) · 固定版本 `digest-material-5d61afea4f19295b650c0ba532f2fa4fdb16751eb2a1fc6bdeb119803808154c@1`
+
+> 【信源巡检核心摘要】 Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning. However, it remains unclear which visual features these models rely on to generate their answers.
+
+关联一手材料：
+
+- Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene（Tong Zhang）· [原站](https://arxiv.org/abs/2612.28669v1) · [本地原件](../../../../raw/5d61afea4f19295b650c0ba532f2fa4fdb16751eb2a1fc6bdeb119803808154c) · 版本 `digest-material-5d61afea4f19295b650c0ba532f2fa4fdb16751eb2a1fc6bdeb119803808154c@1`
+  > 【信源巡检核心摘要】 Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning. However, it remains unclear which visual features these models rely on to generate their answers. — 原文提取
+
 ### [AutoPILOT: A Visual Agent Harness for Real-Time Gameplay](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)
 
 2026-11-20 · 来源：UIUC & Georgia Tech (Huan Zhang / Tong Zhang Lab) · arXiv:2611.28202v2 · 状态：有来源缺口
@@ -76,6 +89,7 @@
 - `pending_verification`：VLM Player 采集与 PlayerBench / GameWorld 评测均在「每次决策暂停游戏时钟」设定下进行（100 步预算），未衡量实时无暂停下的时延退化；且微调仅在冻结视觉编码器的 Qwen3.5-4B/9B 上验证 Progress-weighted SFT，未包含基于自建 568 个环境的在线 RL 对照。 [线索](https://arxiv.org/abs/2611.24154v1)（关联：[《Game2Player 拆解：Builder + 双玩家协同除错管线与 \$0.13/小时代码轨迹扩增飞轮》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)）
 - `not_disclosed`：全异步 SWE 实验（Figure 8 与 Table 2）因算力成本仅运行单随机种子（single seed），且低学习率 Configuration A（LR 1e-6）下 RSC (TIS) 54.77% 低于 SC+TIS 59.06% 与 SC 58.48%，仅在高学习率 Configuration B（LR 2e-6）保持稳定性优势（54.47% vs SC+TIS 36.04%）。 [线索](https://arxiv.org/pdf/2611.21791v1)（关联：[《Regularized Score Centering》](../../blogs/Regularized%20Score%20Centering.md)）
 
+- 《Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene》：Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning. However, it remains unclear which visual features these models rely on to generate their answers. Attention maps and representation probes reveal where a model attends and…
 - [《AutoPILOT: A Visual Agent Harness for Real-Time Gameplay》](../../blogs/AutoPILOT_%20A%20Visual%20Agent%20Harness%20for%20Real-Time%20Gameplay.md)：UIUC 与 Georgia Tech 团队在 arXiv:2611.28202v2 指出多模态大模型在「等待模型思考的暂停环境」与「时钟持续推进的实时环境」之间存在巨大落差，症结在于现有视觉脚手架（如 VISTA）每次模型调用至多输出一个动作，既造成动作按模型延迟（GPT-6.1 Sol 中位 6.1 秒）陈旧失效，又耗尽调用预算。团队提出无训练脚手架 AutoPILOT，在保留 VISTA 视觉检查与记忆工具之上新增两类时序委派工具——开环宏（run\_macro）与沙箱闭环 Python 屏幕控制器（python run(api)，约 0.4 秒/步直接读屏决策），并配合 6 类唤醒事件安全交还控制权；同时构建含 120 款网页游戏、按 60 秒无操作探针三分为「敌对实时 / 良性实时 / 回合制」且支持实时与暂停双时钟对照的 AFK-Bench。实验表明，在相同预算（100 次调用 / 2,000 秒 / 2,000 步）下，GPT-6.1 Sol 配合 AutoPILOT 在 AFK-Bench 实时成功率达 68.6%（VISTA 仅 38.3%），在 GameWorld 实时保持 80.0%（VISTA 从暂停 84.1% 骤降至 42.9%），增益跨闭源与开源模型（DeepSeek-V4.1-Flash、GLM-5.3-Flash、Hy4-flash）成立，并以 VISTA 五分之一的 API 成本达成相同最终胜率。
 - [《Game2Player 拆解：Builder + 双玩家协同除错管线与 \$0.13/小时代码轨迹扩增飞轮》](../../blogs/Game2Player_%20Scaling%20Gameplay%20Experience%20for%20Visual%20Agents%20through%20Environment-Player%20Co-Development.md)：UIUC 与 UCSB 等机构在 arXiv:2611.24154v1 提出 Game2Player 框架：由 Builder 封装网页游戏并暴露状态探针（state probe）与玩家观测（player observation），联合 VLM Player 与实时运行 Python 策略的 Coding Player 进行「环境—玩家协同开发（Environment-Player Co-Development）」，把玩的过程同时转化为环境除错与轨迹采集。流水线共构建 568 个经验证网页游戏环境、3,436 个任务，录制 15.7K 条轨迹（306.58 小时、经分段过滤重采样得 1.56M 训练样本，其中 Coding Player 占 87.7%、VLM Player 占 12.3%），并留出 50 款游戏（287 任务）组成 PlayerBench。通过 Progress-weighted SFT（进度加权监督微调）训练 Qwen3.5-9B，Game2Player-9B 在 PlayerBench 的进度由 14.3% 提升至 31.2%（成功率 5.2% 升至 15.0%），在外部独立基准 GameWorld 上由 30.0% 提升至 53.1%（成功率 13.5% 升至 29.4%）。
 - [《Regularized Score Centering》](../../blogs/Regularized%20Score%20Centering.md)：UIUC 与 CMU 团队提出 Regularized Score Centering（RSC），在 Score Centering（SC / SC+TIS）基础上加入以行为策略 μ 为参考的 token 级逆向 KL 惩罚（β KL(πθ ∥ μ)），并用无偏蒙特卡洛辅助采样替代 Top-128 截断估计条件均值。理论证明 KL 曲率使 token 对数比率半径维持 O(1) 而不随序列长度 H 收缩，外循环收敛轮数由 O(H log(N/ε)) 降至 O(log(N/ε))。实验显示 RSC (TIS) 在 6 个交互式 Agent 基准全部登顶（AppWorld +14.3%、BabyAI 达最强基线 IS-PPOClip 的 9.9 倍），并在高学习率异步 SWE-bench Verified（LR 2e-6）中取得 54.47%（SC+TIS 为 36.04%、SC 为 21.13%、IS 崩溃至 0.40%）。

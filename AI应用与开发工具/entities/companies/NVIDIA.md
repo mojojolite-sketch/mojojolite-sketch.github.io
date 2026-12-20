@@ -104,6 +104,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+2026-12-18 · 来源：NVIDIA · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/NVIDIA/NOCA) · [本地原件](../../../../raw/e1004c03e52ad4e863ed875d5900196b5ce4013c8a247955c9bdae65ee04b16f) · 固定版本 `digest-material-e1004c03e52ad4e863ed875d5900196b5ce4013c8a247955c9bdae65ee04b16f@1`
+
+> NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+关联一手材料：
+
+- NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.（NVIDIA）· [原站](https://github.com/NVIDIA/NOCA) · [本地原件](../../../../raw/e1004c03e52ad4e863ed875d5900196b5ce4013c8a247955c9bdae65ee04b16f) · 版本 `digest-material-e1004c03e52ad4e863ed875d5900196b5ce4013c8a247955c9bdae65ee04b16f@1`
+  > NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. — 原文提取
+
 ### [NVIDIA CANTO：原生 NURBS 几何 Transformer 神经算子与可微 CAD 逆向气动优化](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)
 
 2026-12-09 · 来源：NVIDIA Research AI-Aided Engineering (arXiv:2609.36806) · 状态：有来源缺口
@@ -178,6 +191,7 @@
 - `pending_verification`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Snowflake)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
 - `pending_verification`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Databricks)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
 
+- 《NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.》：GitHub 仓库更新：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (Stars: 90, Language: Python)
 - [《NVIDIA CANTO：原生 NURBS 几何 Transformer 神经算子与可微 CAD 逆向气动优化》](../../blogs/NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md)：已穿透 NVIDIA Research CANTO 官方项目页与 arXiv:2609.36806 全文（HTML 25 页 15 表），核对四数据集相对 L2 误差表、推理显存分块与 NURBS 去裁剪端到端管线耗时权衡，显式标注与同批 PhysicsX/Siemens 导读及库内 BeyondMath/OpenAI 导读的交叉引用；微信触发稿退居 trigger\_source。
 - [《NVIDIA CPU-ARC 论文拆解：语义函数编译缓存实现至高 291× 云端折算降本与端侧边界》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%83%8A%E4%BA%BA%E8%AE%BA%E6%96%87%E5%BC%95%E7%88%86%E7%A1%85%E8%B0%B7%EF%BC%9AAI%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E6%9A%B4%E9%99%8D291%E5%80%8D%EF%BC%81%E5%8F%AA%E9%9D%A0CPU%E7%AB%9F%E5%8F%8D%E8%B6%85Opus.md)：已穿透核查上游一手论文 arXiv:2611.09891v1（HTML 全文）及 NVIDIA LPR Lab Project Moonshot: Local Frontier Intelligence 官方项目页，逐表对照 Table 2、Appendix C 逐角色 Token 账单与 Appendix D 1B 模型微调配方，微信公号稿降格为 trigger\_source；未开源代码、未披露端到端延迟与端侧功耗实测登记为规范缺口。
 - [《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)：已完成一手信源穿透：将触发线索 warmwater.dev（2026-11-13 技术博客拆解）降级为 trigger\_source，穿透定位至上游官方仓库 NVIDIA/auto-ontology（Apache-2.0，v1.3.0）及配套评测库 NVIDIA/auto-ontology-eval（NeMo Gym 对照基准）。实体统一归口至母体 NVIDIA（GitHub 与官网入口），不拆分子项目壳。核查发现上游主干已由早期 LangGraph 状态机演进为 ReAct 工具循环（retrieve / run\_sql / submit / predict），并与本工作台 Entity–Edge–Entity 本体设计完成可迁移边界对照；BEAVER/BIRD-Interact 具体得分差值及历史分支常量保留来源缺口。

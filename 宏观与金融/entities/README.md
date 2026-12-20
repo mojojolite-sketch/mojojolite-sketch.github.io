@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 17 | 8 | 12 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 19 | 9 | 13 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 50 | 56 | 33 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 10 | 19 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 29 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -40,6 +40,7 @@
 | PostQuantum | [website](https://postquantum.com/) | [查看档案](labs/PostQuantum.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [查看档案](people/Sources%20Podcast.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
@@ -58,6 +59,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [How Blue Owl Went From Lending Money to Build…](https://www.youtube.com/watch?v=TBuAG_EuwH4) | 1 | 1 | 0 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | Aaron S. Ahola | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Aaron%20S.%20Ahola.md) |
+| Alex Heath | [podcast](https://sources.news/) | [Kalshi investor responds to sports betting cr…](https://www.youtube.com/shorts/v990kdjcW3M) | 1 | 1 | 0 | — | [查看档案](people/Alex%20Heath.md) |
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
 | David Senra | [website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra official website 发布 Why Great Founders Obsess Over Every D… | [查看档案](people/David%20Senra.md) |
@@ -71,6 +73,7 @@
 | Noah (@antibearthesis) | [x](https://x.com/antibearthesis) | [How to master the game of money](https://x.com/antibearthesis/status/2130369758831034744) | 1 | 1 | 2 | 个人股票研究与投资作者 Noah (@antibearthesis) | [查看档案](people/Noah%20%28%40antibearthesis%29.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
 | Sandeep S. Aujla | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sandeep%20S.%20Aujla.md) |
+| Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [Kalshi investor responds to sports betting cr…](https://www.youtube.com/shorts/v990kdjcW3M) | 1 | 1 | 0 | — | [查看档案](people/Sources%20Podcast.md) |
 | Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
 | Vlad Tenev | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Vlad%20Tenev.md) |
 
@@ -103,7 +106,7 @@
 | CyrusOne | [Official Site](https://www.cyrusone.com/) | [\$500M Data Center Debt Auction Fizzles, Leavi…](https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers) | 1 | 1 | 2 | CyrusOne | [查看档案](companies/CyrusOne.md) |
 | Erebor | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Erebor.md) |
 | Fanatics | [Official Site](https://www.fanatics.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) | 1 | 1 | 1 | Fanatics Commerce、Collectibles 与 Betting 主入口 | [查看档案](companies/Fanatics.md) |
-| Founders Podcast | [website](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | Founders Podcast official website | [查看档案](companies/Founders%20Podcast.md) |
+| Founders Podcast | [web\_search\_only](https://www.founderspodcast.com/) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | — | [查看档案](companies/Founders%20Podcast.md) |
 | FTC Solar, Inc. | [Official Website](https://www.ftcsolar.com/) | [FTC Solar, Inc. Exhibit 10.1: Fourth Amendmen…](https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10_1.htm) +3 | 1 | 4 | 1 | 上市公司官网 | [查看档案](companies/FTC%20Solar%2C%20Inc..md) |
 | G-Research | [Official Site](https://www.gresearch.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/G-Research.md) |
 | GameStop | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GameStop.md) |
@@ -180,4 +183,6 @@
 | 日本銀行 (Bank of Japan) | [official\_website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +5 | 3 | 6 | 4 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 
-待补账号入口：SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.。
+待补账号入口：NBER (National Bureau of Economic Research)、SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.。
+
+arXiv作者索引仅用于按署名检索论文，不能证明同名作者的账号身份。
