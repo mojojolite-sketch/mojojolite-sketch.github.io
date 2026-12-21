@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 91 | 69 | 57 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 240 | 87 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 123 | 241 | 88 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -102,6 +102,7 @@
 | Yoko Li | [X](https://x.com/stuffyokodraws) | [查看档案](people/Yoko%20Li.md) |
 | Yuede Ji | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ji%2C+Yuede) | [查看档案](people/Yuede%20Ji.md) |
 | Zixuan Wu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) | [查看档案](people/Zixuan%20Wu.md) |
+| 智猩猩AI | [wechat](https://mp.weixin.qq.com/) | [查看档案](companies/%E6%99%BA%E7%8C%A9%E7%8C%A9AI.md) |
 | 视启未来 (Visincept) | [Official Site](https://visincept.com/) | [查看档案](companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) |
 
 <a id="people"></a>
@@ -331,6 +332,7 @@
 | WhipScribe | [Transcript Archive](https://podcasts.whipscribe.com/) | [Scott Wu: Invest Like the Best Ep. 502 Full T…](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the) | 1 | 1 | 2 | 非原始版权方，仅作第 502 期完整逐字稿文本取证入口 | [查看档案](companies/WhipScribe.md) |
 | Xometry | [Official Website](https://www.xometry.com/) | [Xometry Reports Record Third Quarter 2026 Res…](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | 1 | 1 | 1 | — | [查看档案](companies/Xometry.md) |
 | YC Labs | [GitHub](https://github.com/yc-software) | [yc-software/qm README & Architecture](https://github.com/yc-software/qm) +2 | 1 | 3 | 2 | 官方代码托管组织 | [查看档案](companies/YC%20Labs.md) |
+| 智猩猩AI | [wechat](https://mp.weixin.qq.com/) | [Google DeepMind研究员：我删掉了90%的Harness，Coding Age…](https://mp.weixin.qq.com/s/nDLZWDONG3n6NU9iO4jHIA) | 1 | 1 | 2 | 演讲中文整理发布渠道 | [查看档案](companies/%E6%99%BA%E7%8C%A9%E7%8C%A9AI.md) |
 | 视启未来 (Visincept) | [Official Site](https://visincept.com/) | [EgoTwin: High-Quality Ego 3D Hand Alignment E…](https://visincept.com/en/engine/egotwin) | 1 | 1 | 3 | IDEA 研究院讲席科学家张磊创立的视觉原生世界模型与空间智能企业。 | [查看档案](companies/%E8%A7%86%E5%90%AF%E6%9C%AA%E6%9D%A5%20%28Visincept%29.md) |
 
 <a id="funds"></a>

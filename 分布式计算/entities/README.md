@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 51 | 32 | 35 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 123 | 73 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 123 | 124 | 74 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -28,6 +28,7 @@
 | MiniMax | [web](https://www.minimax.io/) | [查看档案](companies/MiniMax.md) |
 | MiniMax-AI | [github](https://github.com/MiniMax-AI) | [查看档案](companies/MiniMax-AI.md) |
 | Modine Manufacturing | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Manufacturing%2C+Modine) | [查看档案](people/Modine%20Manufacturing.md) |
+| NeuralTalk | [wechat](https://mp.weixin.qq.com/) | [查看档案](companies/NeuralTalk.md) |
 | nVent Electric | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Electric%2C+nVent) | [查看档案](people/nVent%20Electric.md) |
 | Ohm Rishabh Venkatachalam | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Venkatachalam%2C+Ohm) | [查看档案](people/Ohm%20Rishabh%20Venkatachalam.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [查看档案](companies/Orbit%20Alpha.md) |
@@ -186,6 +187,7 @@
 | Mynaric | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mynaric.md) |
 | Nanya Technology | [website](https://www.nanya.com/) | [Nanya Technology Reports Results for the Thir…](https://www.nanya.com/Content/InvestorCalendar/6729_20261012_Press%20Release_NTC%203Q26%20Financial%20Report.pdf) | 1 | 1 | 2 | 南亚科技股份有限公司（TWSE: 2408）官方投资者页面 | [查看档案](companies/Nanya%20Technology.md) |
 | NAURA | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/NAURA.md) |
+| NeuralTalk | [wechat](https://mp.weixin.qq.com/) | [The AI Compute Crisis: Why We Need Thousands …](https://www.youtube.com/watch?v=UZ8eYaAf08M) | 1 | 1 | 3 | 20VC 访谈中文深度整理渠道 | [查看档案](companies/NeuralTalk.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
 | NuvaCore | [Official Site](https://nuvacore.ai/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) +1 | 1 | 2 | 3 | 管理层履历与工程分工一手档案 | [查看档案](companies/NuvaCore.md) |
 | Nuvia | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Nuvia.md) |
