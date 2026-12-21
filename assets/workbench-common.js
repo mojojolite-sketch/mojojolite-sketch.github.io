@@ -408,7 +408,7 @@
 
     const scriptEl = document.querySelector('script[src*="workbench-common.js"]');
     const scriptSrc = scriptEl ? (scriptEl.getAttribute('src') || '') : '';
-    const rootPrefix = scriptSrc.startsWith('../') ? '../' : '';
+    const rootPrefix = (scriptSrc.match(/^(?:\.\.\/)+/) || [''])[0];
 
     let curSector = '';
     const secDataEl = document.getElementById('sector-data');
@@ -770,6 +770,10 @@
       inst.resultsEl?.addEventListener('click', function (ev) {
         const row = ev.target.closest('[data-rw-idx]');
         if (!row) return;
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button !== 0) {
+          closeDrop(false);
+          return;
+        }
         ev.preventDefault();
         const item = inst.lastMatches[Number(row.getAttribute('data-rw-idx'))];
         if (item) navigateTo(item);

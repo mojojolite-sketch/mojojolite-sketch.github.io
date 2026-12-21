@@ -187,7 +187,7 @@
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | — | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
 | One Stop Systems, Inc. | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/One%20Stop%20Systems%2C%20Inc..md) |
-| OpenAI | [Web](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [web](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +5 | 3 | 6 | 8 | 官方发布主体 | [查看档案](companies/OpenAI.md) |
 | OpenRouter | [website](https://openrouter.ai/) | [State of AI 2026](https://openrouter.ai/state-of-ai/2026) | 1 | 1 | 3 | Multi-model LLM gateway and token marketplace; publisher of State of A… | [查看档案](companies/OpenRouter.md) |
 | Palantir | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Palantir.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |

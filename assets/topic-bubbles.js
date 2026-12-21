@@ -139,7 +139,7 @@
           + '</div>';
       }).join('') || '<p class="pnp-det-body">暂无匹配该体裁的文章</p>';
 
-      var jumpHref = sectorUrl ? (sectorUrl + '#sec-landscape') : '#sec-landscape';
+      var jumpHref = sectorUrl ? (sectorUrl + '#topic=' + encodeURIComponent(bk.id)) : ('#topic=' + encodeURIComponent(bk.id));
       topicDrawer.innerHTML =
         '<div class="pnp-head">'
         + '<div class="pnp-meta"><span class="pnp-id">主题归属</span><span>' + bk.count + ' 篇 · ' + bk.pct + '%</span></div>'
@@ -178,7 +178,7 @@
           + '</div>';
       }).filter(Boolean).join('');
 
-      var jumpHref = sectorUrl ? (sectorUrl + '#sec-landscape') : '#sec-landscape';
+      var jumpHref = sectorUrl ? (sectorUrl + '#edge=' + encodeURIComponent(edge.id)) : ('#edge=' + encodeURIComponent(edge.id));
       topicDrawer.innerHTML =
         '<div class="pnp-head">'
         + '<div class="pnp-meta"><span class="pnp-id">跨界关联</span><span>' + edge.totalLinks + ' 条联系 · ' + edge.articleCount + ' 篇涉及</span></div>'
@@ -220,7 +220,10 @@
           var nextKind = btn.getAttribute('data-ep-kind') || '';
           selectedBucketKindFilter = (nextKind && selectedBucketKindFilter === nextKind) ? '' : nextKind;
           var curBk = selectedTopicId ? bucketById.get(selectedTopicId) : null;
-          if (curBk) renderTopicDrawer(curBk);
+          if (curBk) {
+            renderTopicDrawer(curBk);
+            notifyTopicSelection(curBk);
+          }
         });
       });
       topicDrawer.querySelectorAll('[data-jump-archive-topic]').forEach(function (a) {
@@ -590,19 +593,56 @@
       });
     }
 
-    function selectTopicBucket(bucketId) {
+    function notifyTopicSelection(bk) {
+      if (!onSelectTopic) return;
+      if (!bk) {
+        onSelectTopic(null);
+        return;
+      }
+      var shown = filterBucketBlogs(bk.blogs || []);
+      var dkLabel = '';
+      if (selectedBucketKindFilter) {
+        var g = typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : {});
+        var dkList = (g.RWCommon && g.RWCommon.DOC_KINDS) || [];
+        for (var i = 0; i < dkList.length; i++) {
+          if (dkList[i].id === selectedBucketKindFilter) {
+            dkLabel = dkList[i].label || '';
+            break;
+          }
+        }
+        if (!dkLabel) {
+          for (var j = 0; j < shown.length; j++) {
+            if (shown[j] && shown[j].docKindLabel) {
+              dkLabel = shown[j].docKindLabel;
+              break;
+            }
+          }
+        }
+      }
+      onSelectTopic({
+        id: bk.id,
+        label: bk.label,
+        count: bk.count,
+        shownCount: shown.length,
+        docKind: selectedBucketKindFilter || '',
+        docKindLabel: dkLabel || '',
+      });
+    }
+
+    function selectTopicBucket(bucketId, forceOpen) {
       selectedTopicEdgeId = null;
       selectedBucketKindFilter = '';
-      selectedTopicId = (selectedTopicId === bucketId) ? null : bucketId;
+      selectedTopicId = (!forceOpen && selectedTopicId === bucketId) ? null : bucketId;
       applyLandscapeHighlight();
       var bk = buckets.find(function (x) { return x.id === selectedTopicId; }) || null;
       renderTopicDrawer(bk);
-      if (onSelectTopic) onSelectTopic(bk ? { id: bk.id, label: bk.label, count: bk.count } : null);
+      notifyTopicSelection(bk);
     }
 
-    function selectTopicEdge(edgeId) {
+    function selectTopicEdge(edgeId, forceOpen) {
       selectedTopicId = null;
-      selectedTopicEdgeId = (selectedTopicEdgeId === edgeId) ? null : edgeId;
+      selectedBucketKindFilter = '';
+      selectedTopicEdgeId = (!forceOpen && selectedTopicEdgeId === edgeId) ? null : edgeId;
       applyLandscapeHighlight();
       var edgeObj = selectedTopicEdgeId ? (topicEdgeById.get(selectedTopicEdgeId) || null) : null;
       renderTopicEdgeDrawer(edgeObj);

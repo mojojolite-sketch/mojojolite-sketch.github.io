@@ -11,7 +11,7 @@ trigger_source: "OpenAI"
 trigger_url: "https://openai.com/index/faster-inference-with-etched"
 trigger_title: "From better models to faster inference with Etched"
 user_comments: ""
-status: "needs_research"
+status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9839
 doc_kind: "engineering"
@@ -22,7 +22,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 <a id="digest-7650aac682a9f036"></a>
 # OpenAI × Etched：AI 自动编写并优化异构推理算子，28 小时逼近 97% Roofline
 
-2026-12-18 · OpenAI · 待补一手材料
+2026-12-18 · OpenAI · 有来源缺口
 
 [本地原件归档](../../../raw/7650aac682a9f03605ee7ef1ce3ccc61b9cddbe1a8d724278f5fd28d86245328) · 固定材料版本 `digest-material-7650aac682a9f03605ee7ef1ce3ccc61b9cddbe1a8d724278f5fd28d86245328@1` · [一手原站](https://openai.com/index/faster-inference-with-etched)
 
@@ -58,11 +58,17 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 > 【信源巡检核心摘要】 OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
 > — 原文摘录，文字段落 1；证据 `digest-material-7650aac682a9f03605ee7ef1ce3ccc61b9cddbe1a8d724278f5fd28d86245328-excerpt-1@1`
 
+一手材料：
+
+- From better models to faster inference with Etched · OpenAI · [原站](https://openai.com/index/faster-inference-with-etched) · [主体档案：OpenAI](../entities/companies/OpenAI.md) · [本地原件](../../../raw/3706133f2d61ff5995f241abb5950810f1d6f23af0c561bb3811b1aa5dcb7af8)
+  材料版本 `digest-material-3706133f2d61ff5995f241abb5950810f1d6f23af0c561bb3811b1aa5dcb7af8@2`；获取方式 `http_full_text`。
+  > Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering. — 原文提取
+  > OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours. — 原文提取
+
 归属与范围：已完整读取 OpenAI 官网博客快照全文（6,071 字符，245 行），核对从零构建 Gated MLA（97% Roofline / 28 小时）、Kimi-K3 2.8T Prefill（+14.2% / 14.21%）、DeepSeek-V3.1 671B Decode（C=1/16/256 提速 +27%/+49%/+116%）及 Kimi KDA Decode（C=8 +21.25%）全部量化指标与精度约束。
 
 来源缺口：
 
 - `not_disclosed`：原文未披露参与此次算子搜索与验证的 OpenAI 具体模型版本、迭代算力预算、Etched 芯片绝对 tokens/s 吞吐基线以及量产时间表。
-- `unavailable`：一手获取失败：From better models to faster inference with Etched (ValueError) [线索](https://openai.com/index/faster-inference-with-etched)
 
 [返回赛道总览](../赛道总览.md#digest-7650aac682a9f036) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)
