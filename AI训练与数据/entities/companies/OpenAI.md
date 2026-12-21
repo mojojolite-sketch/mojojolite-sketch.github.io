@@ -35,6 +35,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Staying in the loop: Measuring human oversight of agent-mediated AI research
+
+2026-12-18 · 来源：OpenAI · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://openai.com/index/human-oversight-of-ai-research) · [本地原件](../../../../raw/e1a3211f7f00ca8e97ca219e9f9e009930ff911ccf09bda6144e0daa71c2110f) · 固定版本 `digest-material-e1a3211f7f00ca8e97ca219e9f9e009930ff911ccf09bda6144e0daa71c2110f@1`
+
+> 【信源巡检核心摘要】 OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+
+关联一手材料：
+
+- Staying in the loop: Measuring human oversight of agent-mediated AI research（OpenAI）· [原站](https://openai.com/index/human-oversight-of-ai-research) · [本地原件](../../../../raw/e1a3211f7f00ca8e97ca219e9f9e009930ff911ccf09bda6144e0daa71c2110f) · 版本 `digest-material-e1a3211f7f00ca8e97ca219e9f9e009930ff911ccf09bda6144e0daa71c2110f@1`
+  > 【信源巡检核心摘要】 OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. — 原文提取
+
 ### [OpenAI’s Mark Chen: The Future Is Models Aligning Models（OpenAI 首席研究官 Mark Chen：未来是模型对齐模型）](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)
 
 2026-11-18 · 来源：a16z · 状态：有来源缺口
@@ -56,4 +69,5 @@
 - `extraction_failed`：68 秒 YouTube Short（5OszlMNUZD0）的 YouTube timedtext 字幕接口返回 HTTP 404（yt\_captions.txt 为 0 字节），未能获取该切片逐字字幕，正文结合同源完整播客与引用的 arXiv 全文补齐语境。 [线索](https://www.youtube.com/shorts/5OszlMNUZD0)（关联：[《OpenAI’s Mark Chen: The Future Is Models Aligning Models（OpenAI 首席研究官 Mark Chen：未来是模型对齐模型）》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)）
 - `unavailable`：a16z 官网与 Simplecast 托管页未公开发布 Working Theory Ep 1（17 分 43 秒）完整纯文本逐字稿，播客细节基于官方 ShowNotes 与公开章节摘要核验。 [线索](https://a16z.simplecast.com/episodes/can-ai-learn-to-improve-itself-recursive-self-improvement-MhAlOhBQ)（关联：[《OpenAI’s Mark Chen: The Future Is Models Aligning Models（OpenAI 首席研究官 Mark Chen：未来是模型对齐模型）》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)）
 
+- 《Staying in the loop: Measuring human oversight of agent-mediated AI research》：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 - [《OpenAI’s Mark Chen: The Future Is Models Aligning Models（OpenAI 首席研究官 Mark Chen：未来是模型对齐模型）》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)：已核实一手发布链路：68 秒 YouTube Short 由 a16z 官方频道于 2026-11-18 发布（timedtext 字幕接口返回 HTTP 404），系 a16z 新栏目 Working Theory 首期完整播客（The a16z Show EP1262，2026-11-17 发布，时长 17 分 43 秒，由 Simplecast 托管分发）的切片；同步整合视频简介显式引用的跨机构立场论文 Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety（arXiv:2507.11473v2，2025-12-07 更新），并补齐未覆盖主体 Simplecast 的背景档案。

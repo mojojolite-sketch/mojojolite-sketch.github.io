@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-21 | BookList · AI应用与开发工具 · AI训练与数据（10 篇一手研究更新：Founders Podcast、NVIDIA、OpenAI） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-21.html) · [Markdown](2026-12-21.md) |
 | 2026-12-20 | 分布式计算 · BookList · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · 宏观与金融 · 具身智能（12 篇一手研究更新：DeepSeek（深度求索）、OpenAI、Founders Podcast、NVIDIA、arXiv:2612.28669 · Where Do Spatial Answers Come） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-20.html) · [Markdown](2026-12-20.md) |
 | 2026-12-19 | AI应用与开发工具 · AI医药 · 宏观与金融 · 具身智能 · 视频与传感器分析 · AI训练与数据 · 分布式计算（18 篇一手研究更新：The a16z Show (a16z Podcast)、GRAIL、arXiv:2609.38163 · Rethinking Representations、arXiv:2612.29411 · What Your Policy Cannot See） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-19.html) · [Markdown](2026-12-19.md) |
 | 2026-12-18 | 具身智能 · 宏观与金融 · 分布式计算 · AI产业与商业 · AI应用与开发工具 · AI训练与数据（1 篇主动收录 · 14 篇信源推荐：李鹏翼（天津大学软件学院副教授 · 小红书首发）、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、arXiv:2612.24933 · HWM-0 Technical Report） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-18.html) · [Markdown](2026-12-18.md) |

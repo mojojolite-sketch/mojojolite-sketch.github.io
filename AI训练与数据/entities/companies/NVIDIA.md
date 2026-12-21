@@ -103,6 +103,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Complex Momentum for Optimization in Games
+
+2026-12-18 · 来源：NVIDIA · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://research.nvidia.com/publication/2021-02_complex-momentum-optimization-games) · [本地原件](../../../../raw/112688c7f3aa4c88d52fe6a7a07616a6cbd0370df853450bae64ad64fc75024d) · 固定版本 `digest-material-112688c7f3aa4c88d52fe6a7a07616a6cbd0370df853450bae64ad64fc75024d@1`
+
+> 【信源巡检核心摘要】 Complex Momentum for Optimization in Games We generalize gradient descent with momentum for optimization in differentiable games to have complex-valued momentum.
+
+关联一手材料：
+
+- Complex Momentum for Optimization in Games（NVIDIA）· [原站](https://research.nvidia.com/publication/2021-02_complex-momentum-optimization-games) · [本地原件](../../../../raw/112688c7f3aa4c88d52fe6a7a07616a6cbd0370df853450bae64ad64fc75024d) · 版本 `digest-material-112688c7f3aa4c88d52fe6a7a07616a6cbd0370df853450bae64ad64fc75024d@1`
+  > 【信源巡检核心摘要】 Complex Momentum for Optimization in Games We generalize gradient descent with momentum for optimization in differentiable games to have complex-valued momentum. — 原文提取
+
 ### [@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)
 
 2026-04-27 · 来源：Ineffable Intelligence · Sequoia Capital · UK Sovereign AI · 状态：有来源缺口
@@ -126,4 +139,5 @@
 - `not_disclosed`：Ineffable Intelligence 官网、Sequoia Capital 投资公告（2026-04-27）与英国 DSIT Sovereign AI 公告（2026-04-27）均未披露 \$1.1B 融资金额与 \$5.1B 投后估值数字；GOV.UK 注明 Sovereign AI 典型股权投资约 £1M–£10M 且具体出资额属商业机密；\$1.1B / \$5.1B 口径来自 Wired 与 TechCrunch 等二级科技媒体报道。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `not_disclosed`：Ineffable Intelligence 截至目前未公开任何模型权重、技术论文基准分数、Simulated Universes 仿真器架构规范，以及 Grace Blackwell / Vera Rubin 算力采购卡数与交付时间表。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 
+- 《Complex Momentum for Optimization in Games》：Complex Momentum for Optimization in Games We generalize gradient descent with momentum for optimization in differentiable games to have complex-valued momentum. We give theoretical motivation for our method by proving convergence on bilinear zero-sum games fo…
 - [《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)：已从二次触发线索 @wallstengine (Wall St Engine) 推文穿透至六项上游一手/权威信源：Ineffable Intelligence 官网宣言与 David Silver 2026-01-15 创始人备忘录、Sequoia Capital 领投官宣（2026-04-27）、英国科学创新与技术部（DSIT）Sovereign AI 与 British Business Bank 联合投资公告（2026-04-27）、Ineffable 与 NVIDIA 联合工程合作公告（2026-05-13）、David Silver 与 Richard S. Sutton《Welcome to the Era of Experience》PDF 全文，以及 TechCrunch 转引 Wired 的交易金额报道。Goodwin 律所稿（403）与英国 Companies House（502）不可直读，已在 gaps 如实记录。
