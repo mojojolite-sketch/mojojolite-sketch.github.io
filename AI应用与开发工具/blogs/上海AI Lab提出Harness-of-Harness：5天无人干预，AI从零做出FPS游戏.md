@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 
 ## 观点
 
-- 观点：当基础编码模型跨过可用阈值后，长程自主软件开发的决定性杠杆位于外部元编排协议；上海 AI Lab 的 Harness-of-Harness（HoH）不改动底层 Harness 与权重，凭“单写者开发—冻结快照 QA—双状态增量规划”在三项基准取得 52.25% 平均相对提升，但其商业象限严格限定于静态冻结 PRD 与可自动化验收的异步绿地项目。
-- 定义：Harness-of-Harness（HoH）是面向多日无干预开发的元层多 Agent 编排框架，在 Codex CLI、OpenCode 或 Pi Coding Agent 之上循环调度 Planner、Developer 与 QA Tester，显式传递软件工件与执行证据双状态。
-- 背景与归属：由上海人工智能实验室发布（`arXiv:2609.01481`，2026-09-01，共同一作闫浩扬、Min-Le Su、Hangfan Zhang、Zhanhao Li，资深作者胡舒悦），代码开源于 `github.com/Flesymeb/HarnessOfHarness`，与同团队 Self-Harness 路线互补。
+- 观点：==上海 AI Lab 的 Harness-of-Harness（HoH）不改模型与外壳，凭三角色权限隔离在三项基准取得 52.25% 平均相对提升==；适用象限限于静态 PRD 绿地项目。
+- 定义：Harness-of-Harness（HoH，元外壳编排框架）面向自主软件开发（Autonomous Software Development，大模型无干预产出可用软件），以循环规划—开发—测试驱动持续迭代改进（Continual Improvement，同步修补缺陷与扩展功能）。
+- 背景与归属：上海人工智能实验室 2026-09-01 发布 arXiv:2609.01481（共一闫浩扬等，胡舒悦指导），论文演示 MIT、HoH-lite 采用 Apache-2.0 开源。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1 | Across successive iterations by Harness-of-Harness, the resulting First-Pe…](assets/auto_pdf_4b5ed331_fig1.webp)
@@ -41,26 +41,39 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 ![原论文 p.13 · Figure 6 | Qualitative comparison of final game artifacts produced by Vanilla and Ho…](assets/auto_pdf_4b5ed331_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 元编排协议与权限隔离机制
+## 旧范式痛点与工程基线对照
 
-- 三角色严苛权限边界：确定性 Runtime 顺序调度三角色——Project Planner（只读）读取固定 PRD 与上轮证据规划小增量目标；Developer（唯一写权限，Single-Writer Boundary）从上轮工件热启动（Warm-Start）并借测试左移（Shift-Left Testing）即时复测。
-- 补充细项：QA Tester（只读）仅审查冻结快照与构建产物，结合黑盒交互渲染与白盒源码日志生成版本绑定证据包，杜绝边测边改。
-- 双状态传递与防膨胀：跨轮仅传递软件工件状态与执行证据状态，通过文件系统持久化与分类索引做渐进披露（Progressive Disclosure），并依托 Git 版本历史在严重回归时回退检查点，据此沉淀五条原则（修补与增量平衡、局部完整小步推进、自测与独立验收分离、仅约束格式保留推理自主权、可回退历史）。
+底层编码模型跨过单文件门槛后，多日开发暴露两项短板：单轮裸 Harness（Vanilla，如 Codex CLI、OpenCode、Pi）长轮次易上下文腐化且续跑收益钝化；传统多 Agent 允许自测或并发写代码，易掩盖回归并重复造轮子。
 
-## 三基准评测、消融与 Fusepoint 五日实战
+团队提出元层协议 Harness-of-Harness（HoH，不改底层权重与外壳）与轻量开源实现 HoH-lite（Apache-2.0 可插拔内核；论文页经 Toggle 开关组件联动 CORE 学术推荐引擎与代码仓）：
 
-- 跨配置普遍增益与越级反超：在 GameCraft-Bench（45 任务）、FrontierSWE（15 任务）与 ProgramBench 上，HoH@3 相对裸 Harness（Vanilla）平均相对提升 52.25%，峰值达 82.86%（Pi + MiniMax-M3 在 FrontierSWE Dominance 由 35% 升至 64%）。
-- 补充细项：Codex + GPT-5.5（high）在 GameCraft-Bench 由 49.58 升至 71.52，FrontierSWE 10 轮扩展中 Dominance 由第 3 轮 39.33% 升至第 10 轮 72.67%（第 9 轮峰值 76.00%，Vanilla 仅 27.33%）
-- 补充细项：较弱的 OpenCode + DeepSeek-V4-Pro 经 HoH@3 后在部分子类反超 Codex 裸基线。
-- 预算效率与组件消融：受控预算下，HoH@2（5.67M tokens，64.84 分）击败 3 轮 Vanilla Continuation（6.33M tokens，58.24 分）。
-- 补充细项：GameCraft-Bench 消融显示，相对 Full HoH@3（71.52 分，8.41M tokens），移除计划更新跌至 63.39 分、移除证据反馈跌至 65.23 分、移除热启动跌至 63.67 分且耗用飙升至 11.12M tokens。
-- 5 天 70 轮 FPS 实战（Fusepoint）：以静态 PRD 驱动 Codex CLI + GPT-5.6-Sol 与 Godot 4.7（挂 Godot MCP 与美术/UI 技能）连续跑 70 轮，累计记录 81 个 issue，关闭 65 个、遗留 16 个，其中 17 个已关闭项因回归重开（复发率 20.99%）；团队随后并产出 Mournlight、Focusboard 与轻量实现 HoH-lite。
+- 三角色权限边界：确定性 Runtime 顺序调度 Project Planner（只读，依固定 PRD 与上轮证据规划小增量）、Developer（唯一写权限，热启动上轮工件并测试左移）与 QA Tester（只读，仅验冻结快照与日志生成版本绑定证据包，杜绝边测边改）。
+- 双状态与渐进披露：跨轮仅传软件工件与执行证据双状态，借文件系统索引渐进披露，并用 Git 历史在严重回归时回退检查点。
+
+单轮裸 Harness 上下文腐化、自测掩盖回归 → 单写者热启动叠加只读 QA 冻结快照证据闭环 → ==受控预算下 HoH@2（5.67M tokens，64.84 分）击败 3 轮裸续跑（58.24 分）==（失效边界：需求高频变更或缺乏自动化黑盒验证接口时证据闭环失效）。
+
+## 三基准实测、消融与 Fusepoint 五日实战
+
+在 GameCraft-Bench（45 任务）、FrontierSWE（面向前沿软件工程的评测基准，以 Dominance 跨配置胜率计分，15 任务）与 ProgramBench（综合程序构建基准，以平均测试 Pass Rate 计分）上测试三组配置：
+
+| 外壳 + 模型配置 | GameCraft-Bench（裸 / HoH@3） | FrontierSWE（裸 / HoH@3） | ProgramBench（裸 / HoH@3） |
+| --- | --- | --- | --- |
+| Codex + GPT-5.5 (high) | 49.58 / 71.52（+21.93） | 44% / 71%（+27 pp） | 60.41 / 66.50（+6.09） |
+| OpenCode + DeepSeek-V4-Pro | 26.90 / 48.98（+22.08） | 25% / 44%（+19 pp） | 45.27 / 57.56（+12.29） |
+| Pi + MiniMax-M3 | 42.16 / 58.78（+16.62） | 35% / 64%（+29 pp，相对 +82.86%） | 35.83 / 52.68（+16.85） |
+
+九组主测平均相对提升 52.25%、峰值 82.86%；FrontierSWE 10 轮扩展中 Codex 组合由第 3 轮 39.33% 升至第 10 轮 72.67%（第 9 轮峰值 76.00%，裸基线 27.33%）。GameCraft-Bench 消融显示，相对 Full HoH@3（71.52 分，8.41M tokens），去计划更新跌至 63.39、去证据反馈跌至 65.23、去热启动跌至 63.67 且耗用飙升至 11.12M tokens。
+
+实战中，HoH 以静态 PRD 驱动 Codex + GPT-5.6-Sol 联动 Godot 4.7，5 天跑 70+ 轮从零构建单人 FPS 游戏 Fusepoint（含完整剧情、机制、美术与音频），记 81 个 issue、闭 65 个、留 16 个，17 项回归重开（20.99%）；并产出 Aelor's Adventure、Mournlight、Focusboard 与 Beaker。
+
+多日迭代易引发历史模块回退 → 引入只读 QA 证据包与热启动状态继承 → ==Fusepoint 70 轮闭 65/81 issue，仍有 20.99% 回归重开率==（边界：8.41M tokens 成本与两成复发率难接管高变动存量系统）。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查论文 Table 1 与 Figure 5：9 组主测相对增益均值确为 52.25%，但 FrontierSWE 主表采用跨配置 12 组合池（Codex HoH@3 为 71%），10 轮曲线采用自身 11 检查点池（39.33%），分母不同不可混比。
-- 论文未对渐进披露与专用记忆模块做定量消融；Fusepoint 5 日运行仍需人工恢复网络与 API 额度中断，且 70 轮截断时遗留 16 个未闭环 issue。
-- 本工作台推断：HoH-lite 适合即刻落地于需求冻结的异步原型与独立模块生产，但 3 轮 8.41M tokens 成本与 21% 回归重开率使其短期难直接接管需求高频变动的企业存量系统。
+| 核查项 | 论文口径 | 一手核查与边界（本工作台核查） |
+| --- | --- | --- |
+| FrontierSWE 分母 | 主表 Codex 71%，10 轮第 3 轮 39.33% | 本工作台核查 Table 1 与 Fig. 5：前者跨 12 配置池、后者仅比自身 11 检查点池，分母不可混比。 |
+| 无人干预与消融 | 宣称 5 天无人干预并含渐进披露 | 本工作台核查：运行中仍需人工恢复网络与 API 中断，遗留 16 个 issue，渐进披露未作定量消融。 |
 
 ---
 

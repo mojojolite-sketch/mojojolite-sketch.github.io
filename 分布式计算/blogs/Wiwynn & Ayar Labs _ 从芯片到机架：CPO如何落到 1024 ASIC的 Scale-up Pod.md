@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "cpo_optica
 
 ## 观点
 
-- 观点：单级1024 ASIC CPO Scale-up Pod较32 ASIC配置提升约10倍性能，落地难点集中在机架布线与热管理。
-- 定义：Co-Packaged Optics（CPO）将8个光引擎合封入多芯片封装，配合ELSFP外置激光器支撑跨机架光互连。
-- 背景与归属：OCP Global Summit 2026技术发布；利益披露：Wiwynn、Ayar Labs与GUC联合展示生态方案。
+- 观点：==Wiwynn、Ayar Labs 与 GUC 将 1024-ASIC CPO 推进至实机遥测验证，较 32-ASIC 提速约 10 倍==；量产瓶颈转向盲插光纤维护与封装良率归责。
+- 定义：共封装光学（CPO）在多芯片封装内合封 8 颗光引擎配 ELSFP 外置激光源，支撑跨机架 AI Scale-up 光互连。
+- 背景与归属：2026-10-13 于 OCP Global Summit 发布，Wiwynn、Ayar Labs 与 GUC 三方商业生态联合披露。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Wiwynn & Ayar Labs | 从芯片到机架：CPO如何落到 1024 ASIC](assets/auto_pdf_c7c238b9_p1.webp)
@@ -40,36 +40,30 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "cpo_optica
 ![原论文 p.4 · 把光引擎放在高发热芯片旁边，最直接的质疑是热串扰是否会损坏光路。仿真显示热串扰对光引](assets/auto_pdf_c7c238b9_p4.webp)
 <!-- primary-visual-gallery:end -->
 
-## 四层系统架构：从集群拓扑到多芯片封装
+## 旧范式痛点与工程基线对照
 
-在OCP Global Summit 2026上，Wiwynn（Kinny Chen）与Ayar Labs（Vishal Chandrasekar）发表Open Rack-Scale Optical Infrastructure for AI Scale-Up with Co-Packaged Optics方案，并与GUC共同完成实时遥测演示。架构按四个物理层级拆解1024 ASIC Scale-up Pod的工程落地：
+AI Scale-up 向千卡扩张撞上两重瓶颈：电铜跨柜高频衰减且功耗失控；可插拔光模块密度见顶，阿里云、华为、纳真科技推进的 NPO（近封装光学）仍属过渡。OCP Global Summit（开放计算全球峰会，数据中心开放硬件大会）2026 上，Wiwynn、Ayar Labs 与创意电子 GUC（GLOBAL UNICHIP CORP.，CORP 指法人简称，先进 ASIC 代工，与 Wiwynn 同以 Taiwan——台湾地区——为枢纽）发布 GUC Advance Co-Packaged Optics（三方共封光学里程碑），经 Live Demonstration（实机动态演示）展示 Integrated Optical Compute System（集成光学计算系统，落地 ORV3 托盘）。
 
-### Level 1：集群拓扑与光口收敛
+架构在多芯片封装 MCP（Multi-Chip Package，同基板集成算力芯片与光模块）内合封 8 颗 TeraPHY 光引擎 OEs（Optical Engines，负责封装内高速光电转换），由外置 ELSFP 光源 SuperNova（Ayar Labs 高功率多波长外置激光模块，隔离热源便于更换）供光：
 
-- 核心指标围绕每集群每秒token输出（tokens/sec/cluster），1024 ASIC的Scale-up Pod相比最小评估配置（32 ASIC）可带来约10倍系统性能提升。
-- 拓扑采用单级Scale-up结构（ASIC-交换机-ASIC）。关键工程约束在于：Scale-up交换机必须在与计算节点完全一致的光I/O规格内提供1024个双向信号，使计算侧与交换侧共用同一光I/O标准，避免接口规格分裂。
+铜互连跨柜衰减且单级千卡全互连布线爆炸 → 机架内托盘光纤先汇聚至 shuffle box 再跨柜直连，交换与计算共用 1024 双向光 I/O → ==1024-ASIC Pod 较 32-ASIC 基线实现约 10 倍集群吞吐跃升==（失效边界：限定于通信受限场景，对盲插光纤洁净度与机柜公差极敏感）。
 
-### Level 2：机架与光纤路由拓扑
+## 四层配置参数与口径边界
 
-- 交换侧机架配置32个1OU Scale-up交换机托盘及1个shuffle box；计算侧机架同样配置32个1OU计算托盘及对应shuffle box。
-- 全互连路由通过机架内收敛：各托盘内ASIC与交换机的光纤先汇聚至本机架shuffle box，再通过双方shuffle box输出端实现跨机架直连，将全互连复杂度隔离在机架内部。
+| 架构层 / 验证项 | 工程配置与实测指标 | 边界与风险 |
+| --- | --- | --- |
+| Level 1–2 拓扑与路由 | 32×1OU 交换托盘 + 32×1OU 计算托盘 + 双侧 shuffle box 单级直连 | 复杂度隔离于柜内，但盲插维护与 L10/L11 公差压力大 |
+| Level 3–4 托盘与热仿真 | 含冷板、ELSFP、12V/3.3V 配电、OCP 3.0 NIC、DC-SCM 与 2 块 CPO 板；25 °C / 5.2 W/mK TIM / 4.5 LPM 对流冷板下热串扰可忽略 | OEs 合封于 MCP 不可独立更换，跨封装良率归责复杂 |
+| 实机遥测与维护 | 轮询 TX 加热器调谐、眼高/OMA/ER 与 OE/ELSFP 温度，展示可拆卸 FAU | 单托盘展台难覆盖千卡长期流道可靠性 |
 
-### Level 3：托盘级机电热与光路集成
-
-- 单托盘集成部件涵盖冷板与内部歧管、ELSFP外置激光器板、12V转3.3V配电板、OCP 3.0 NIC SFF网卡、CPU板、DC-SCM中介层与DC-SCM安全控制模块、2块CPO ASIC板，以及机箱内光纤线缆与导向部件。
-
-### Level 4：多芯片封装与热串扰边界
-
-- 在加速器多芯片封装内部集成8个光引擎，用于承接跨机架高基数、低时延与低能耗Scale-up通信；同时带来近芯片散热及模块不可独立更换的可维修性负担。
-- 针对高功耗ASIC邻近光引擎的发热质疑，团队在环境温度25 °C、界面导热材料5.2 W/mK、流量4.5 LPM与对流式（impingement）冷板条件下完成热仿真，结论显示热串扰对光引擎工作的影响可忽略。
-
-## 同业技术路线与产业分工对照
-
-同期OCP平台呈现多条光互连路径分化：Ayar Labs与Wiwynn、GUC主推CPO与ELSFP分离式外置光源路线（配合Lumentum外置激光器及Genuine Optics全栈互连进展），而阿里云、华为与纳真科技等方案亦在推进NPO（Near-Packaged Optics）作为可插拔光模块向全共封演进的过渡方案。
+高功耗 ASIC 紧邻光引擎易致热漂移 → 闭环调谐追踪 TX 加热器配对流冷板与可拆 FAU → ==实机眼高、OMA 与 ER 稳定，仿真热串扰可忽略==（边界：依赖 4.5 LPM 与 5.2 W/mK TIM）。
 
 ## 交叉核查与口径边界
 
-本工作台核查指出，10倍系统性能增益基于32 ASIC基线的通信受限场景评估得出，而热串扰可忽略属于特定冷板流量（4.5 LPM）与TIM（5.2 W/mK）下的仿真结论。本工作台推断，Wiwynn与Ayar Labs将该方案工程化至量产的关键障碍，已从光学链路稳定性转向shuffle box盲插光纤可维护性、跨封装良率责任划分及L10托盘在标准机柜公差内的长期流道可靠性。
+| 核查项 | 发布口径 | 一手核查与边界（本工作台核查） |
+| --- | --- | --- |
+| 性能与热仿真 | 提速 10 倍、热串扰可忽略 | 本工作台核查：10 倍基于 32-ASIC 通信受限基线；热串扰限定于特定仿真条件。 |
+| 利益与量产门槛 | 强调超大规模就绪度 | 本工作台推断：Wiwynn 等系 Ayar Labs 战略投资方；量产卡在封装良率分责与盲插运维。 |
 
 ---
 
