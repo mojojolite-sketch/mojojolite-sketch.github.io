@@ -39,7 +39,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ## 推导链条与论据
 数据策略上，三方分化明显。Jiachen Zhu 主张长期多样性胜过单一高质量采样，YouTube 人类日常互动与第一视角视频覆盖极广的物体与长尾动作，构成理解物理交互的底座。
 
-Bayley Wang 从端侧物理约束反推数据路线：机器人端侧散热与功耗存在刚性上限，且真实环境网络不可靠（常规 Zoom 都会掉线），实时推理必须驻留端侧。他引用 Tim Dettmers 等人在 NeurIPS 2022 提出的 LLM.int8()（arXiv:2208.07339），指出模型在 C4/Common Crawl 语料上训至约 6.7B 参数才涌现离群特征相变；而现代 3B 模型凭借三层数据提纯（去重过滤→质量打分→教材、代码与合成数据，代表工作包括 FineWeb-Edu、DCLM、Textbooks Are All You Need）叠加数万亿 token 充分训练，已超越仅训 300B tokens 的 175B 早期 GPT-3。他类比前沿实验室按吨采购扫描书、并斥资数十亿美元向 Mercor 等采购后训练与 RL 数据，主张端侧机器人采用高纯度针对性数据，与 Skild AI 按 1:3 质控筛选 10 万小时及学界 CUPID、DataMIL 方向形成呼应。Haozhi Qi 则主张两段式金字塔：底层通用多源预训练打底，上层用少量真实交互与触觉数据精调。
+Bayley Wang 从端侧物理约束反推数据路线：机器人端侧散热与功耗存在刚性上限，且真实环境网络不可靠（常规 Zoom 都会掉线），实时推理必须驻留端侧。他引用 Tim Dettmers 等人在 NeurIPS 2022 提出的 LLM.int8()（arXiv:2208.07339），指出模型在 C4/Common Crawl 语料上训至约 6.7B 参数才涌现离群特征相变；而现代 3B 模型凭借三层数据提纯（去重过滤→质量打分→教材、代码与合成数据，代表工作包括 FineWeb-Edu、DCLM、Textbooks Are All You Need）叠加数万亿 token 充分训练，已超越仅训 300B tokens 的 175B 早期 GPT-3。他类比前沿实验室按吨采购扫描书、并斥资数十亿美元向 Mercor 等采购后训练与 RL 数据，主张端侧机器人采用高纯度针对性数据，与 [Skild AI 按 1:3 质控筛选 10 万小时](Skild%20AI营收破1亿美元、收购自动化解决方案提供商｜CEO最新拆解数据飞轮与真实部署账.md) 及学界 CUPID、DataMIL 方向形成呼应。Haozhi Qi 则主张两段式金字塔：底层通用多源预训练打底，上层用少量真实交互与触觉数据精调。
 
 模型范式上，Jiachen Zhu 界定了三条路线：VLA 由简单文本加当前观测直出动作；ICL 在上下文提供示范或 1–2 分钟历史重试轨迹；WAM（如 DreamZero）在测试时先生成未来视频或图像 token 再预测动作。Zhu 指出「拿起水杯」对应 10–20 种合法轨迹，WAM 凭简短文本生成未来像素同样面临欠指定（Underspecification），因此否定的是推理期生成像素的 WAM，同时认可世界模型作为物理先验的价值。
 

@@ -5,7 +5,7 @@
 - 主体类别：💰 基金与投资机构 (Funds)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Substack（a16z News）：[机构／作者主页](https://www.a16z.news/) · 登记对象 `digest-publisher-177a7194f3c0c1dd86913eff`
+  - substack（a16z News）：[机构／作者主页](https://www.a16z.news/) · 登记对象 `digest-publisher-177a7194f3c0c1dd86913eff`
 
 ## 1. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
 
@@ -17,6 +17,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)
+
+2026-12-17 · 来源：The a16z Show (a16z Podcast) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md) · [微信原件](../../../../raw/3d084acf1719965b3b31460c7d05fced737e8c01301ab5cdf1e46f4b89f8b623) · 固定版本 `digest-material-3d084acf1719965b3b31460c7d05fced737e8c01301ab5cdf1e46f4b89f8b623@1`
+
+> 【信源巡检核心摘要】 “The secret to being a Silicon Valley founder,” John Collison joked last spring, “is you have to get lucky many years in a row and then you go back and pretend that was your plan all along.” John is being modest.
+
+关联一手材料：
+
+- Stripe & the APIs of the Future（The a16z Show (a16z Podcast)）· [原站](https://www.a16z.news/p/stripe-and-the-apis-of-the-future) · [本地原件](../../../../raw/23d96e3d96a7c160e732f0dfe8c66d0980d38d93f0100953f57143a57540e3d2) · 版本 `digest-material-23d96e3d96a7c160e732f0dfe8c66d0980d38d93f0100953f57143a57540e3d2@2`
+  > “The secret to being a Silicon Valley founder,” John Collison joked last spring, “is you have to get lucky many years in a row and then you go back and pretend that was your plan all along.” — 原文提取
 
 ### [Uncovering Hidden Giants in the Industrial Stack](../../blogs/Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md)
 
@@ -63,6 +76,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `pending_verification`：文中 OpenRouter（75 亿美元）、Metronome（10 亿美元）与 Bridge（11 亿美元）收购对价均为 reported 据报口径，未披露交割结构与审计营收明细。（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
+- `not_disclosed`：文章披露 Link Agent 钱包 Cyber Monday 日交易额达 9 月 1 日的 115 倍，但未公布 9 月 1 日的绝对美元基数与退单/欺诈率。（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
 - `not_disclosed`：原文提出了连续流程制造 AI Agentic Operator 的四步推理架构与四项设计准则，但未披露任何已落地的 AI-native 创业公司具体产品名录、真实工厂试点 ROI 量化指标、报警误报率或推理延迟实测数据。 [线索](https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/)（关联：[《Uncovering Hidden Giants in the Industrial Stack》](../../blogs/Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md)）
 - `not_disclosed`：原文引用的传统工业软件市场渗透率与流失率基准多为历史年份数据（AspenTech 2021 年服务前 20 大企业中的 80% 以上；OSIsoft 2020 年服务前 40 大油气公司中的 38 家；PI System 历史年均流失率 1.3%），未披露 2025 至 2026 年相关巨头完成全资整合后的最新客户留存率。 [线索](https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/)（关联：[《Uncovering Hidden Giants in the Industrial Stack》](../../blogs/Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md)）
 - `not_disclosed`：Dropbox 管理层截至交割完成尚未公开披露 Tigris Data 的具体独立年化经常性收入（ARR）、净留存率及 DBX Agent Cloud 初期对公司整体 GAAP 毛利率（当前 80.6%）的稀释幅度，预计将在 2027 年 2 月财报窗口首次披露。 [线索](https://blog.dropbox.com/topics/company/dropbox-completes-acquisition-of-tigris-data)（关联：[《Dropbox 3.5 亿美元收购 Tigris 复盘：Agent 云三层楔子、零拷贝分叉与 YCSB 基准核查》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
@@ -71,5 +86,6 @@
 - `pending_verification`：实体关系入库跳过 (Ovais Tariq (@ovaistariq) --founded--\> Tigris Data)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Dropbox 3.5 亿美元收购 Tigris 复盘：Agent 云三层楔子、零拷贝分叉与 YCSB 基准核查》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
 - `pending_verification`：实体关系入库跳过 (a16z --invested\_in--\> Tigris Data)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Dropbox 3.5 亿美元收购 Tigris 复盘：Agent 云三层楔子、零拷贝分叉与 YCSB 基准核查》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)）
 
+- [《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)：已读取本地 a16z Substack 全文快照（38,550 bytes），覆盖 Stripe 历史基线、三大并购与 Privy、Stripe Projects、Link Agent 钱包、Google Workspace MCP 收紧对照与 2026 年初创企业队列收入数据；三笔并购金额均为 reported 据报口径。
 - [《Uncovering Hidden Giants in the Industrial Stack》](../../blogs/Uncovering%20Hidden%20Giants%20in%20the%20Industrial%20Stack.md)：已定位并完整抓取 Andreessen Horowitz (a16z) 官网一手长文（https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/，2026-12-10，署名 David Haber、Fabrizio Serafini 与 Julian Marx）及同源 a16z.news 通讯版本；交叉核验 Emerson 分两步累计超 130 亿美元收购 AspenTech（2022 年控股 55% 与 2025 年 3 月 72 亿美元现金全资私有化，对应估值约 170 亿美元）、Schneider Electric 2026 年 6 月 30 日宣布 31 亿美元全现金收购 Cognite（2025 年营收超 1.7 亿美元、ARR 预订额增长 36%、Atlas AI 平台）并并入 AVEVA 生态、AspenTech AVA 2026 年 5 月发布及 Honeywell Experion Cognition 等公开事实；未披露实际工业 AI 创业公司部署案例与试点 ROI 基准已在 gaps 标注。
 - [《Dropbox 3.5 亿美元收购 Tigris 复盘：Agent 云三层楔子、零拷贝分叉与 YCSB 基准核查》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)：完成 gstack v2 升级、多源官方链接实证穿透与全部已有存储背景 Storage 101 科普、四大云巨头（AWS/GCP/Azure/Cloudflare）竞品对比、单位经济模型（Unit Economics）、认知复盘及跨云流量费（Egress Fee）扣费环节与账单归属拆解：核实 Dropbox（NASDAQ: DBX）于 2026-11-05 宣布并以约 3.5 亿美元全现金在 2026-11-17 正式完成对 Tigris Data 的收购并推出 DBX Agent Cloud；对照核验 Tigris 公开定价页（\$0.02/GB/月标准存储、免费额度后收 Class A \$0.005/千次与 Class B \$0.0005/千次，纠偏早先“完全免除请求费”口语表述）、YCSB 10M 1KB 小文件自测基准（P90 读延迟 7.867 ms vs S3 42.047 ms vs R2 680.959 ms）、Fal.ai 节省 85% 官方案例、Shadow Bucket 迁移机制（含 --write-through 模式与 Azure Blob 需 s3proxy 垫片）及 Cloudflare R2 定价（\$0.015/GB/月）；补充 Spark Capital、Basis Set Ventures、Himank Chaudhary、Cloudflare 与 AWS 本体关系边，并在 gaps 中显式记录 Tigris 独立 ARR 与毛利稀释指标待 2027 年 2 月披露缺口。

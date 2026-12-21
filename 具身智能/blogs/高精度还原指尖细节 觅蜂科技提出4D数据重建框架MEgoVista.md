@@ -27,10 +27,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/9266aa5607776fc89cfb230a55e2e5d790efda66396e5f8dae704056fa35702e) · 固定材料版本 `digest-material-9266aa5607776fc89cfb230a55e2e5d790efda66396e5f8dae704056fa35702e@1` · [一手原站](https://arxiv.org/abs/2609.16684)
 
 ## 观点
-
-- 观点：觅蜂科技（Maniformer）发布的 MEgoVista 与 MEgoDeploy 以标定双目基线锁死物理米制尺度、以广义相机冻结内参抑制第一视角旋转漂移，并借 TensorRT 交错调度将离线 4D 手部重建推至 0.79 倍视频时长的准实时批处理吞吐，但在双腕广角联合精度、室外长距离无回环漂移及下游策略迁移增益公开前，其规模化数据供给经济性仍有待验证。
-- 定义：MEgoVista 是配套头戴设备 MEgo View 的离线多视角第一视角 4D 运动重建框架，在无动捕棚的野外作业中将双臂 MANO 轨迹与 6-DoF 头部轨迹联合重建至同一重力对齐米制世界坐标系；MEgoDeploy 为其 GPU 工业化批处理推理栈。
-- 背景与归属：论文为 `arXiv:2609.16684`（v3 日期 2026-10-22），由上海觅蜂科技（CEO 姚卯青，获中国电信、红杉中国、国方创投投资）发布，Project Leads 为 Li Liu 与 Maoqing Yao，服务于公司数采硬件与 Data Marketplace 闭环。
+- 观点：觅蜂科技（Maniformer）发布的 MEgoVista 与 MEgoDeploy 用标定双目基线锁死物理米制尺度、用广义相机冻结内参抑制旋转漂移，并借 TensorRT 交错调度将离线 4D 手部重建压至 0.79 倍视频时长的准实时批处理吞吐；但在双腕广角联合精度、室外无回环漂移及下游策略迁移增益公开前，规模化数据经济性仍待验证。
+- 定义：MEgoVista 是配套头戴设备 MEgo View 的离线多视角第一视角 4D 运动重建框架，在无动捕棚野外作业中联合重建双臂 MANO 与 6-DoF 头部轨迹；MEgoDeploy 为其 GPU 批处理推理栈。
+- 背景与归属：上海觅蜂科技预印本 `arXiv:2609.16684`（v3 日期 2026-10-22），CEO 姚卯青，获中国电信、红杉中国与国方创投投资，服务其数采硬件与 Data Marketplace 闭环。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.4 · Figure 1: The MEgoVista pipeline. A raw recording enters at the left. MEgoVista— gene…](assets/auto_pdf_9266aa56_fig1.webp)
@@ -39,29 +38,31 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 ![原论文 p.12 · Figure 4: The MEgoVista pipeline with MEgoDeploy production branch. Base MEgoVista (…](assets/auto_pdf_9266aa56_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-## 硬件规格与头部位姿米制重建
+## 硬件口径与头部位姿米制重建
 
-- 采集硬件口径：论文实验启用头戴 MEgo View 三颗 60 fps 全局快门鱼眼相机（MID/LEFT/RIGHT）与 500 Hz IMU；官网商用规格扩展为 300°+ 7 路 2M@60fps（含双腕广角）与 1000 Hz 车规级 9 轴 IMU，并配两指夹爪 MEgo Gripper（540/587 g，可选 1.6 mm / 0.05 N 视触觉阵列）。
-- 三步刚性几何定尺：将同帧三鱼眼封装为广义相机（Rig Frame，共享并冻结 Kannala–Brandt 内外参），由陀螺仪/加速度计提名关键帧、Lucas–Kanade 光流滤除静止帧并分离 COLMAP 建图与 PnP 定位；借助出厂标定双目外参做 DLT 三角化与 LM 精修冷启动物理尺度；最后用 500 Hz 惯性流经 RTS 平滑做后置重力对齐，避免 IMU 漂移污染视觉 BA。
-- 头部动捕精度与速度：在 26 相机 120 Hz Chingmu 光学动捕场双日 42 段数据上，MEgoVista 头部稳态 ATE RMSE 为 2.83 mm（Session 1，全段 2.87 mm）与 0.65 mm（Session 2，全段 0.75 mm），旋转误差 0.160°/0.262° 且零丢帧，消除 ORB-SLAM3 前 5 秒初始化暂态。
-- 补充细项：40 秒片段均耗 206.0 s，较 DROID-W（627.5 s，4/22 尺度崩溃）与 MASt3R-SLAM（715.4 s，尺度低估 0.23–0.66×）快 3.0×–3.5×。
+论文实验使用头戴 MEgo View 三颗 60 fps 全局快门鱼眼相机（MID/LEFT/RIGHT）与 500 Hz IMU；官网商用规格则扩展为 300°+ 7 路 2M@60fps（含双腕广角）与 1,000 Hz 车规级 9 轴 IMU，另配两指夹爪 MEgo Gripper（540/587 g，可选 1.6 mm / 0.05 N 视触觉阵列）。
+
+刚性几何定尺分三步完成：首先将同帧三鱼眼封装为广义相机（Rig Frame，共享并冻结 Kannala–Brandt 内外参），以陀螺仪与加速度计提名关键帧、Lucas–Kanade 光流滤除静止帧，并分离 COLMAP 建图与 PnP 定位；其次借出厂标定双目外参执行 DLT 三角化与 LM 精修冷启动物理尺度；最后用 500 Hz 惯性流经 RTS 平滑做后置重力对齐，避免 IMU 漂移污染视觉 BA。
+
+在 26 相机 120 Hz Chingmu 光学动捕场双日 42 段数据中，MEgoVista 头部稳态 ATE RMSE 达 2.83 mm（Session 1，全段 2.87 mm）与 0.65 mm（Session 2，全段 0.75 mm），旋转误差 0.160° / 0.262° 且零丢帧，消除 ORB-SLAM3 前 5 秒初始化暂态；40 秒片段均耗 206.0 s，较 DROID-W（627.5 s，4/22 尺度崩溃）与 MASt3R-SLAM（715.4 s，尺度低估 0.23–0.66×）快 3.0×–3.5×。
 
 ## 双手 4D 重建与 MEgoDeploy 工程加速
 
-- 归属判别与三鱼眼虚拟平面专项（TriVP）：端到端检测器联合输出左右手与佩戴者归属，在多人交叠场景过滤旁观者手部（F1 达 1.00，对照 Dyn-HaMR Precision 0.73、HaPTIC 失效）；MID 分别与 LEFT/RIGHT 构造旋转虚拟矫正平面输入 FoundationStereo 融合置信度深度，反投影提供物理米制腕部锚点。
-- 全序列 MANO 与生物力学优化：在世界系下联合优化包围盒归一化重投影、TriVP 深度、Huber 根速度平滑及可微 C¹ 软势垒关节解剖限位。
-- 补充细项：实测指节形态误差 PA-MPJPE-p 压至 4.29 mm（较 HaWoR 16.30 mm 降 73.7%），腕部绝对误差 CT-p 降至 14.30 mm（降 69%），EPE-P 降至 9.90 px，Jitter 降至 1.11 mm/frame²（仅为 HaWoR 的 1/15）。
-- MEgoDeploy 四柱加速：将检测、立体深度与 MANO 回归编译为 FP16 TensorRT 引擎（几何求解留 FP32），C++ 重写热路径并预分配显存池，叠加常驻模型池交错多任务调度与 NVML 回归审计。
-- 补充细项：在 10 槽位 RTX 5090 集群评测 278.81 s 视频，总耗时由 3094.1 s 压至 220.2 s（提速 14.05×，视频与处理耗时比 1:0.790），GPU 利用率由 34.1% 升至 80.3%。
+| 技术模块与指标 | MEgoVista / MEgoDeploy 实测 | 对比基线与增益说明 |
+| --- | --- | --- |
+| 多人交叠佩戴者归属判别 | F1 达 1.00 | Dyn-HaMR Precision 0.73，HaPTIC 失效 |
+| TriVP 虚拟平面立体深度 + MANO | 指节形态 PA-MPJPE-p 4.29 mm | 较 HaWoR（16.30 mm）下降 73.7% |
+| 腕部绝对定位与时间平滑 | CT-p 14.30 mm；EPE-P 9.90 px；Jitter 1.11 mm/frame² | CT-p 降 69%，Jitter 仅为 HaWoR 的 1/15 |
+| MEgoDeploy 四柱加速（10 槽位 RTX 5090） | 278.81 s 视频总耗时 220.2 s（1:0.790） | 较 3,094.1 s 提速 14.05×，GPU 利用率由 34.1% 升至 80.3% |
 
-- 现有第一视角数据集横向对比：ARCTIC 与 Assembly101 受限于固定动捕棚空间体积，EgoDex（使用 Apple Vision Pro 采集 820 小时双手操作）受限于预设桌面且缺乏独立外部动捕验证，Ego4D 缺少米制 3D 手部标注；MEgoVista 填补了非受控野外场景下带 26 相机独立动捕审计的米制 4D 标注路径。
-- 工程吞吐与精度权衡：论文明确指出，MEgoDeploy 14.05× 加速比与 80.3% GPU 利用率高度依赖饱和并发作业队列，轻负载下利用率会回落，且定制 TensorRT 与 C++ 算子增加了架构迭代的回归审计成本。
+- 全序列生物力学优化：端到端检测器过滤旁观者手部后，MID 分别与 LEFT/RIGHT 构建旋转虚拟矫正平面并输入 FoundationStereo 融合置信度深度作为物理腕部锚点，再在世界系联合优化包围盒归一化重投影、TriVP 深度、Huber 根速度平滑及可微 C¹ 软势垒关节解剖限位。
+- 四柱推理加速：把检测、立体深度与 MANO 回归编译为 FP16 TensorRT 引擎（几何求解保留 FP32），C++ 重写热路径并预分配显存池，叠加常驻模型池交错多任务调度与 NVML 回归审计。
 
-## 交叉核查与口径边界
+## 横向对比与口径边界
 
-- 本工作台核查论文与官网规格页：动捕基准、基线复跑与 RTX 5090 评测均由 Maniformer 内部完成，缺第三方复现；论文 500 Hz IMU 与官网 1000 Hz 车规级 IMU 口径差异未说明，硬件售价、云端算力折旧及开源计划均未披露。
-- 动捕验证仅覆室内 30–104.3 s 头戴三鱼眼片段，未验双腕广角联合误差、室外长程漂移与真机策略增益。
-- 本工作台推断：MEgoDeploy 高加速比依赖饱和并发队列且属离线批处理，其商业胜负手在于下游策略迁移 ROI 与单位采集折旧成本。
+- 第一视角数据集定位：ARCTIC 与 Assembly101 受限于固定动捕棚空间，EgoDex（Apple Vision Pro 采集 820 小时双手操作）受限于预设桌面且缺外部独立动捕校验，Ego4D 缺乏米制 3D 手部标注；MEgoVista 切入非受控野外场景下带 26 相机独立动捕审计的米制 4D 标注路径。
+- 核查缺口：动捕基准、基线复跑与 RTX 5090 评测均由 Maniformer 内部完成，缺乏第三方复现；论文 500 Hz IMU 与官网 1,000 Hz 车规级 IMU 口径差异未作说明，硬件售价、云端算力折旧与开源计划亦未披露。
+- 实测边界：动捕验证仅覆盖室内 30–104.3 s 头戴三鱼眼片段，未验证双腕广角联合误差、室外长程无回环漂移及真机策略迁移增益。14.05× 加速比与 80.3% GPU 利用率高度依赖饱和并发队列，且定制 TensorRT 与 C++ 算子抬高了后续架构迭代的回归审计成本。
 
 ---
 

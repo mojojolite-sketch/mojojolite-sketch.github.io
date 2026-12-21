@@ -28,37 +28,44 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 [本地原件归档](../../../raw/8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5) · 固定材料版本 `digest-material-8339b1f6e7b553b5d09ee55bc7bef242fc9cda38f7e046af21417ab97f9da4b5@1` · [一手原站](https://github.com/google-research/harness2) · [触发线索（冰河技术）](https://mp.weixin.qq.com/s/HCt_zSiOiLYSv-yEjrz70A)
 
 ## 观点
-
-- 观点：Google Research 与西北大学联合推出的 Harness² 证明，在锁死模型权重时通过无真值行为对比与跨任务经验库在线进化 8 类执行壳组件可稳定提分，但主表优异涨幅包含强模型 Claude Opus 4.8 担任默认外置编辑器的红利，且多倍探测开销使其更适配高客单异步任务。
-- 定义：Harness² 是一款面向开放世界的双层递归智能体执行壳进化框架，通过任务级 Propose-Probe-Compose 与元层经验库在线修改 8 类运行时文件组件。
-- 背景与归属：论文为 `arXiv:2610.14224`，由西北大学与 Google Cloud AI Research 联合发布，开源仓库 `google-research/harness2` 采用 Apache 2.0 协议，明确声明为非官方科研原型。
+- 观点：Google Research 与西北大学联合推出的 Harness² 证明，锁死模型权重时借无真值行为对比与跨任务经验库在线进化 8 类执行壳组件可稳定提分；但主表高涨幅包含强模型 Claude Opus 4.8 担任默认外置编辑器的红利，且多倍探测成本使其更适合高客单异步工作流。
+- 定义：面向开放世界的双层递归智能体执行壳进化框架，以任务级 Propose-Probe-Compose 与元层经验库在线修改 8 类运行时文件组件。
+- 背景与归属：论文 `arXiv:2610.14224`，开源仓库 `google-research/harness2`（Apache 2.0，声明为非官方科研原型）。
 
 <!-- primary-visual-gallery:begin -->
-![触发稿配图](assets/auto_web_8339b1f6_fig1.webp)
+![原论文 p.1 · Figure 1 | Overall performance. Left: WorkBuddy-Bench by domain for Gemini 3.5 Flash…](assets/auto_pdf_8339b1f6_fig1.webp)
+![原论文 p.3 · Figure 2 | The eight harness components in Harness2, grouped by their role in the run…](assets/auto_pdf_8339b1f6_fig2.webp)
+![原论文 p.5 · Figure 3 | The Harness2 pipeline. Task-level recursion proposes invariant and domain…](assets/auto_pdf_8339b1f6_fig3.webp)
+![原论文 p.6 · Figure 4 | Two forms of task-level recursion. (a) Parallel recursion probes multiple…](assets/auto_pdf_8339b1f6_fig4.webp)
+![原论文 p.9 · Figure 5 | Effect of task-level recursion. Performance comparison on WB-code and WB-o…](assets/auto_pdf_8339b1f6_fig5.webp)
+![原论文 p.10 · Figure 6 | Compute–performance trade-off on JobBench and WorkBuddy-Bench.](assets/auto_pdf_8339b1f6_fig6.webp)
+![原论文 p.11 · Figure 7 | Harnessing-level recursion. Left: direct refinement with the improvement…](assets/auto_pdf_8339b1f6_fig7.webp)
+![原论文 p.11 · Figure 8 | Same model as executor and editor. Base harness versus Harness2 with Open…](assets/auto_pdf_8339b1f6_fig8.webp)
+![原论文 p.12 · Figure 9 | Case study on JobBench. Left: the task and the two failure modes from the…](assets/auto_pdf_8339b1f6_fig9.webp)
 <!-- primary-visual-gallery:end -->
 
 ## 双层递归机制与八大可编辑组件
 
-- 文件级八组件拆解（上下文与工具）：执行壳暴露上下文构建（`systemprompt.md`、`guardrails.md`、`LongTermMEMORY.md`、按需加载 `skills/<n>/SKILL.md`）与工具接口（`tool_guidance.md` 及 Python `scripts/<name>.py`）。
-- 文件级八组件拆解（委派与中间件）：同时解耦任务委派（独立上下文的 `sub_agents/<n>/AGENT.md`）与中间件控制（TypeScript `plugin/<name>.ts`），支持细粒度 diff 迭代。
-- 任务级对比递归与算力模式：面对无评分器的新任务，先跑基准参考执行，再由不变性（Invariant）与领域特定（Domain-specific）双路编辑器生成候选改动并并发探测行为差异，由 Composer 拼装最优配置 H*；支持 `--k 1` 单步、`--k K --mode parallel` 广度并行与 `sequential` 深度迭代。
-- 元层经验库与运行栈：任务结束后 Reflect 模块仅将有对比证据支撑的改动沉淀进分领域 Improvement Library（保留可执行文件树与 `EXPERIENCE.md` 索引）。
-- 兼容 OpenCode 与 Codex（`--substrate cx`，映射 `AGENTS.md`），依赖 Linux、Python 3.12+、uv 与 Vertex AI（LAB 需 Pandoc/Poppler，WorkBuddy-Bench 需 Docker）。
+| 组件类别 | 可编辑文件组件 | 进化作用范围 |
+| --- | --- | --- |
+| 上下文构建 | `systemprompt.md`、`guardrails.md`、`LongTermMEMORY.md`、`skills/<n>/SKILL.md` | 控制指令约束、长期记忆与按需技能加载 |
+| 工具接口 | `tool_guidance.md`、`scripts/<name>.py` | 规范工具调用参数与沉淀确定性辅助脚本 |
+| 任务委派 | `sub_agents/<n>/AGENT.md` | 拆分独立上下文子智能体以防主上下文污染 |
+| 中间件控制 | TypeScript `plugin/<name>.ts` | 介入执行链路做精细 diff 与控制流拦截 |
 
-## 三基准表现、组件消融与跨模型迁移
+面对无评分器的新任务，框架先跑基准参考执行，再由不变性（Invariant）与领域特定（Domain-specific）双路编辑器生成候选改动并并发探测行为差异，由 Composer 拼装最优配置 H*（支持 `--k 1` 单步、`--k K --mode parallel` 广度并行及 `sequential` 深度迭代）。任务结束后 Reflect 仅将有对比证据支撑的改动写入分领域 Improvement Library（保留可执行文件树与 `EXPERIENCE.md`）。运行时兼容 OpenCode 与 Codex（`--substrate cx`），依赖 Linux、Python 3.12+、uv 与 Vertex AI（LAB 需 Pandoc/Poppler，WorkBuddy-Bench 需 Docker）。
 
-- 跨模型主表提分：在 WorkBuddy-Bench（Code 40 / Web 35 / Office 25）、JobBench（34 题）与 LAB（100 题留出集，3 次随机顺序均值，单次上限 200 轮或 3,600s）上，Harness² 全面超越 Base、ReasoningBank、离线 Meta-Harness 与单任务 Harness Scaling。
-- Gemini 3.5 Flash + OpenCode 在 k=5 达 WorkBuddy-Bench 80.8（+8.4，Code 80.8 / Web 78.3 / Office 83.4 均超固定生产级 Harness 4.6–5.8 分），JobBench 达 39.0（+7.5），LAB 达 84.5%（+4.6pp）。
-- GLM-5 的自动优化弹性更突出，WorkBuddy-Bench 跃升 +15.4 分至 79.6，LAB 同步提升 +18.5pp 至 78.1%。
-- 效率前沿与工具降错：计入全部探测编辑开销的总 Token 曲线上，k=1 与 k=5 均居帕累托前沿（Meta-Harness 耗算力更高而得分更低）；单步优化将三基准工具调用错误率分别压降 37.5%、36.8% 与 20.0%。
-- 消融与跨模型迁移：移除经验库、双路视角或组合器均导致 1.6–3.7 分回落；八组件中 Skills（均值掉 5.3 分）与 Scripts（均值掉 3.7 分，Office 掉 7.4 分）占约半数改动且贡献远超提示词（1.5 分）。
-- 将 Gemini 3.5 Flash 调优外壳直接迁移至未微调 GLM-5、Gemini 3.7 Flash 与 Claude Opus 4.8 仍获 +17.3、+6.4 与 +2.6/+1.1 分收益。
+## 三基准评测、消融与跨模型迁移
+
+- 主表表现：在 WorkBuddy-Bench（Code 40 / Web 35 / Office 25）、JobBench（34 题）与 LAB（100 题留出集，3 次随机顺序均值，上限 200 轮或 3,600 s）上，Harness² 全面超越 Base、ReasoningBank、离线 Meta-Harness 与单任务 Harness Scaling。Gemini 3.5 Flash + OpenCode 在 k=5 达 WorkBuddy-Bench 80.8（+8.4，Code 80.8 / Web 78.3 / Office 83.4 均超固定生产壳 4.6–5.8 分）、JobBench 39.0（+7.5）、LAB 84.5%（+4.6 pp）。GLM-5 弹性更强，WorkBuddy-Bench 跃升 +15.4 至 79.6，LAB 提 +18.5 pp 至 78.1%。
+- 效率前沿与降错：计入全部探测编辑总 Token 的曲线上，k=1 与 k=5 均居帕累托前沿；单步优化将三基准工具调用错误率分别压降 37.5%、36.8% 与 20.0%。
+- 消融与迁移：移除经验库、双路视角或组合器均令分数回落 1.6–3.7 分。八组件中 Skills（均值掉 5.3 分）与 Scripts（均值掉 3.7 分，Office 掉 7.4 分）占约半数改动，贡献远高于纯提示词（1.5 分）。把 Gemini 3.5 Flash 调优外壳迁移至未微调 GLM-5、Gemini 3.7 Flash 与 Claude Opus 4.8，仍分别获 +17.3、+6.4 与 +2.6/+1.1 分收益。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查 GitHub API 与论文附录：仓库建于 2026-10-06，截至 12-11 获 27,985 Stars 与 2,793 Forks；主表虽测 Flash/GLM-5，但默认编辑器实为 Claude Opus 4.8，Figure 8 同模型自编辑（k=2）下 Opus 5 净增 3.0–5.5 分，须剔除强编辑器红利评估。
-- 仓库文档警示 Codex 禁用沙盒且曾自行从 Hugging Face 下载 `RUBRICS.json`（评测须设防火墙）；Appendix E.6 披露 9 例回退样本（最高掉 40 分）。
-- 本工作台推断：单任务须跑“参考 + 2k 探测 + 组合”多倍采样，经济性仅适配高客单异步工作流而非低延迟实时对话。
+- 强编辑器红利审计：核查 GitHub API 与论文附录，仓库建于 2026-10-06（截至 12-11 获 27,985 Stars、2,793 Forks）。主表虽测试 Flash 与 GLM-5，但默认外置编辑器实为 Claude Opus 4.8；Figure 8 同模型自编辑（k=2）下 Opus 5 净增为 3.0–5.5 分，评估独立进化能力须剔除强模型代写红利。
+- 安全与回退边界：文档警示 Codex 禁用沙盒且曾自行从 Hugging Face 拉取 `RUBRICS.json`（评测需设网络防火墙）；Appendix E.6 披露 9 例回退样本，最高单题掉 40 分。
+- 本工作台推断：单任务需执行「参考 + 2k 探测 + 组合」多倍采样，成本结构仅适配高客单异步工作流，不宜用于低延迟实时对话。
 
 ---
 

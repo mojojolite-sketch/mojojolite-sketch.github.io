@@ -26,34 +26,27 @@ origin_domain: "press"
 [本地原件归档](../../../raw/c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98) · 固定材料版本 `digest-material-c316db982f676ea892eeae63147a15517859f7e01fc697d922632b9e939cac98@1` · [一手原站](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik)
 
 ## 观点
-
-- 观点：Jeff Bezos 与 Vik Bajaj 创立的 Project Prometheus 以累计 \$18.2B 融资与约 \$41B 估值切入物理 AI 通用工程智能体（AGE），试图自建公网缺失的物理实验数据与多物理场底座；但纯软件订阅难消化巨额投入，配套探索 \$100B 实业并购基金折射出重资产改造诉求。
-- 定义：Project Prometheus 研发端到端多物理场仿真与制造工艺协同工具（Artificial General Engineer, AGE），将复杂实体装备从三维几何设计、时变物理场验证到可制造性规划压缩进统一 AI 闭环。
-- 背景与归属：综合 CNBC 2026-06-11 独家专访文字稿、TechCrunch、SiliconANGLE 与 WSJ 摘要报道；联席 CEO 为 Jeff Bezos（Amazon 董事长、Blue Origin 创始人）与 Vik Bajaj（前 Verily 联合创始人），团队分布于旧金山、伦敦与苏黎世。
+- 观点：Jeff Bezos 与 Vik Bajaj 创立的 Project Prometheus 累计融资 \$18.2B、估值约 \$41B，押注物理 AI 通用工程智能体（AGE）并自建物理实验数据底座；但纯软件订阅难消化重资本开支，其配套探索 \$100B 实业并购基金折射出直接改造实体资产的变现压力。
+- 定义：Project Prometheus 研发端到端多物理场仿真与工艺协同工具（Artificial General Engineer, AGE）。
+- 背景与归属：综合 CNBC 2026-06-11《Squawk on the Street》专访稿、TechCrunch、SiliconANGLE 与 WSJ 摘要；团队约 150 人，分布旧金山、伦敦与苏黎世。
 
 ![物理 AI 与工业智能体三条商业路径对比：Prometheus（\$18.2B）vs Arda Industries vs Xometry（\$252.4M Q3 营收）](assets/prometheus_vs_industrial_ai_peers.svg)
 
-## 巨额融资、Dream-Build Loop 与技术路线
+## 巨额融资、Dream-Build Loop 与自建数据
 
-- 资本规模与组织架构：2024 年末隐身启动、2025 年 11 月亮相，首轮融资 \$6.2B（Bezos 主出资），2026 年 6 月完成 \$12B Series B（投后约 \$41B，参投方含 JPMorgan Chase、Goldman Sachs、BlackRock）。
-- 两位联席 CEO 共同决策，靠 AI 工具将团队保持在约 150 人高密度配置（AI 研究员与一线制造工程师混编），与 Amazon/AWS 算力往来遵循公平交易原则（arm's length）。
-- 面向 \$70T 物理经济的 Dream-Build Loop：针对占全球 GDP 约 60% 的实体经济，解决喷气发动机、ASML 光刻机与高密度电池逾 10 年的物理试错瓶颈（连 iPhone 都汇聚数千种铸造、焊接、CNC 与光刻工艺）；在计算机内模拟三维装配与时变力/物理场并前置可制造性约束，定位 AutoCAD 等传统 CAD 继续充当记录系统，重写从设计到制造的交互闭环。
-- 自建实验数据与收购 General Agents：Bezos 以“读千本体操书成不了体操运动员”点出通用 LLM（Codex、Claude Code）缺乏真实三维物理与失效工艺数据的短板，故将重金投向自建专有物理实验数据集与大规模 GPU 集群，并规划类似 Periodic Labs（融资 \$300M）的自动化实验采样。
-- 同时于 2025 年 6 月左右收购由前 DeepMind 与 OpenAI 研究员创立的 General Agents（开发桌面操作模型 Ace，采用机器人 VLA 架构，自称部分任务优于 OpenAI Operator），以操控现有 CAD/CAE 工业软件并复用于执行端。
+- 资本与组织：2024 年末启动、2025 年 11 月亮相；首轮 \$6.2B（Bezos 主出资），2026 年 6 月完成 \$12B Series B（投后约 \$41B，JPMorgan Chase、Goldman Sachs、BlackRock 参投），与 Amazon/AWS 保持公平交易原则。
+- Dream-Build Loop：面向占全球 GDP 约 60% 的 \$70T 物理经济，针对发动机、光刻机与高密电池逾 10 年的试错周期，在计算机内前置三维装配、时变物理场与可制造性规划，保留 AutoCAD 等作记录系统。
+- 实验数据与 General Agents 并购：Bezos 指出通用 LLM（Codex、Claude Code）缺乏真实物理失效数据，遂重金建专有实验数据集与集群（对标 Periodic Labs 自动化采样），并于 2025 年 6 月收购 General Agents（桌面操作模型 Ace，VLA 架构），操控现有 CAD/CAE 软件。
 
-## \$100B 实业并购构想与工业 AI 三路径对照
+## \$100B 基金构想与三条工业 AI 路径
 
-- 实业改造资本联动：Bezos 承认可能参股或收购制造企业部署自研技术，WSJ 披露其正探索设立独立于 Prometheus 的约 \$100B 制造业转型基金（接洽中东与新加坡主权基金及 JPMorgan \$10B 韧性基金），瞄准芯片、航宇与国防制造资产。
-- 三条工业 AI 路径横评：Prometheus 押注重资产端到端 AGE（\$18.2B 融资，尚无公开客户或营收，瞄准 10 年周期）；Arda Industries（融资 \$230M，估值 \$1.5B）跳过重物理仿真直切“设计图到产线工艺规划”，已在 Anduril 跑出 5–10 倍规划提效。
-- 上市公司 Xometry（NASDAQ: XMTR，26Q3 营收 \$252.4M +40%，首次 GAAP 盈利 \$1.9M，获西门子 \$50M 入股）则靠图神经网络报价与真实订单流跑通现金流飞轮。
-- 创立脉络与技术缺口定位：二人于 2024 年末启动合作并于 2025 年 11 月公开亮相，在 2026-06-11 CNBC《Squawk on the Street》接受 David Faber 专访时明确指出，通用大语言模型（LLMs）缺乏真实物理实验数据与三维时空物理约束，难以胜任硬核工业研发。
-- 并购与资本布局对照：据 TechCrunch（2026-06-11）、SiliconANGLE（2025-11-26）与 WSJ 摘要报道，公司一方面在完成 \$12B 新一轮融资的同时据报收购 AI 初创 General Agents，另一方面配套探索千亿美元级 AI 驱动制造收购基金以撬动实业变现闭环。
+- 实业改造资本：WSJ 称 Bezos 正独立探索约 \$100B 制造业转型基金，接洽中东、新加坡主权基金及 JPMorgan \$10B 韧性基金，瞄准芯片、航宇与国防资产。
+- 三路径对照：Prometheus 押注重资产端到端 AGE（\$18.2B 融资，尚无公开客户或营收，瞄准 10 年周期）；Arda Industries（融资 \$230M，估值 \$1.5B）直切设计图至产线工艺规划，已在 Anduril 跑出 5–10 倍提效；上市公司 Xometry（NASDAQ: XMTR，26Q3 营收 \$252.4M +40%，首次 GAAP 盈利 \$1.9M，获西门子 \$50M 入股）凭真实订单流跑通现金流飞轮。
 
-## 交叉核查与口径边界
+## 核查边界
 
-- 本工作台核查四份公开报道：\$6.2B 首轮、\$12B B 轮与 \$41B 估值均未见 SEC Form D 备案，CNBC 稿标注为 unofficial transcript，General Agents 收购价与法定注册日期均未披露。
-- 截至 2026 年 6 月无任何公开付费客户、商用营收、外部可复核仿真基准或产品上线时间表，\$100B 制造基金亦未关账。
-- 本工作台推断：天量融资换来了自建物理实验数据的入场券，但在外部基准与标杆工厂落地前，估值高度透支远期实业改造预期。
+- 本工作台核查四份报道：\$6.2B、\$12B 与 \$41B 估值均未见 SEC Form D 备案，CNBC 稿标为 unofficial transcript，General Agents 收购价与注册日未披露。
+- 本工作台推断：截至 2026 年 6 月无公开付费客户、商用营收或外部仿真基准，\$100B 基金亦未关账，当前估值高度透支远期实业改造预期。
 
 ---
 

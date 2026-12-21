@@ -107,11 +107,22 @@ const stage = document.getElementById('svg-stage');
 let scale = 0.90, panX = 16, panY = 12, isDragging = false, startX = 0, startY = 0;
 let activePointerId = null, pointerMoved = false;
 
+function syncLegacyZoomReset() {
+  const btn = document.getElementById('zoom-reset');
+  if (!btn) return;
+  const spotOn = document.getElementById('toggle-spotlight')?.textContent === '显示全部节点';
+  const isDirty = Math.abs(scale - 0.90) > 0.001 || panX !== 16 || panY !== 12 || spotOn;
+  btn.style.display = isDirty ? '' : 'none';
+}
+
 function applyTransform() {
   if (stage) stage.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+  syncLegacyZoomReset();
 }
 if (viewport && stage) {
   applyTransform();
+  document.getElementById('toggle-spotlight')?.addEventListener('click', () => setTimeout(syncLegacyZoomReset, 0));
+  stage.addEventListener('dblclick', () => setTimeout(syncLegacyZoomReset, 0));
 
   viewport.addEventListener('wheel', e => {
     if (!(e.ctrlKey || e.metaKey)) return; // Do not hijack normal two-finger page scroll
@@ -658,12 +669,25 @@ function populateReaderSidebar(contentEl, linkedNodes, relatedEntities, lineageP
   }
 }
 
+let _closingFromHistory = false;
+
+function closeReaderFromRouter() {
+  if (!readerDialog || !readerDialog.open) return;
+  _closingFromHistory = true;
+  readerDialog.close();
+  _closingFromHistory = false;
+}
+
 function openFullPageReader(targetHash, updateHash) {
   document.body.style.overflow = 'hidden';
   if (!readerDialog.open) readerDialog.showModal();
   readerDialog.scrollTop = 0;
   if (updateHash && window.location.hash !== targetHash) {
-    history.pushState({ readerOpen: true }, '', targetHash);
+    if (window.history.state && window.history.state.readerOpen && (window.location.hash.startsWith('#blog=') || window.location.hash.startsWith('#entity='))) {
+      history.replaceState({ readerOpen: true }, '', targetHash);
+    } else {
+      history.pushState({ readerOpen: true }, '', targetHash);
+    }
   }
 }
 
@@ -776,16 +800,19 @@ function openEntityModal(entityRef, updateHash = true) {
     }
   }
 
-  const accHtml = (ent.accounts || []).map(a => `<a href="${escHtml(a.url)}" target="_blank" rel="noopener" class="reader-action-pill" style="margin-right:10px;margin-bottom:4px;display:inline-block;border-bottom:1px dotted var(--rule-strong);">${escHtml(a.platform)}（${escHtml(a.display)}）↗</a>`).join('');
-  const cleanPos = String(ent.positioning || '').trim();
-  const hasPos = Boolean(cleanPos && !/^[-—–]+$/.test(cleanPos));
-  const metaStripEl = document.getElementById('rd-meta-strip');
-  if (metaStripEl) {
-    metaStripEl.innerHTML = `
-      ${hasPos ? `<p class="muted" style="margin:4px 0 10px;font-size:14.5px;line-height:1.6;">${escHtml(cleanPos)}</p>` : ''}
-      ${accHtml ? `<div style="margin-top:4px;">${accHtml}</div>` : ''}
-    `;
-  }
+  const renderEntityMetaStrip = () => {
+    const accHtml = (ent.accounts || []).map(a => `<a href="${escHtml(a.url)}" target="_blank" rel="noopener" class="reader-action-pill" style="margin-right:10px;margin-bottom:4px;display:inline-block;border-bottom:1px dotted var(--rule-strong);">${escHtml(a.platform)}（${escHtml(a.display)}）↗</a>`).join('');
+    const cleanPos = String(ent.positioning || '').trim();
+    const hasPos = Boolean(cleanPos && !/^[-—–]+$/.test(cleanPos));
+    const metaStripEl = document.getElementById('rd-meta-strip');
+    if (metaStripEl) {
+      metaStripEl.innerHTML = `
+        ${hasPos ? `<p class="muted" style="margin:4px 0 10px;font-size:14.5px;line-height:1.6;">${escHtml(cleanPos)}</p>` : ''}
+        ${accHtml ? `<div style="margin-top:4px;">${accHtml}</div>` : ''}
+      `;
+    }
+  };
+  renderEntityMetaStrip();
 
   const renderEntityOntologyVizHtml = (rawMd) => {
     const cleanedMd = String(rawMd || '').replace(/\s*[（(](?:decision1_verified|rule_verified|human_certified|unverified)(?:\/verified|\/pending)?[)）]/g, '');
@@ -1107,6 +1134,7 @@ function openEntityModal(entityRef, updateHash = true) {
   const contentEl = document.getElementById('rd-content');
 
   const renderLoadedEntity = () => {
+    renderEntityMetaStrip();
     const hasOntoSec = Boolean(ent.secOntology && ent.secOntology.trim());
     const hasHlSec = Boolean(ent.secHighlights && ent.secHighlights.trim());
     const hasSec2 = Boolean(ent.sec2 && ent.sec2.trim());
@@ -1879,8 +1907,16 @@ document.addEventListener('keydown', ev => {
 });
 readerDialog.addEventListener('close', () => {
   document.body.style.overflow = '';
+  if (_closingFromHistory) {
+    _closingFromHistory = false;
+    return;
+  }
   if (location.hash.startsWith('#blog=') || location.hash.startsWith('#entity=')) {
-    history.pushState(null, '', window.location.pathname + window.location.search);
+    if (window.history.state && window.history.state.readerOpen) {
+      history.back();
+    } else {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
   }
 });
 
@@ -2215,6 +2251,8 @@ let activeArchiveCat = defaultArchiveCat;
 let archiveChartsOnly = false;
 let activeTopicFilter = '';
 let activePriorityTopic = '';
+let activeTopicDocKind = '';
+let activeTopicDocKindLabel = '';
 let topicBubblesCtrl = null;
 let archiveShowAll = false;
 let activeEntityRole = 'all';
@@ -2316,18 +2354,42 @@ function secEntityIdxItemHtml(e) {
   });
 }
 
+let _sectorChartsStoreCache = null;
 let _chartKeyByFileCache = null;
-function getChartKeyByFile() {
-  if (_chartKeyByFileCache) return _chartKeyByFileCache;
-  _chartKeyByFileCache = {};
+function getSectorChartsStore() {
+  if (_sectorChartsStoreCache) return _sectorChartsStoreCache;
+  _sectorChartsStoreCache = {};
   const rawEl = document.getElementById('sector-charts-data');
   if (rawEl) {
     try {
-      const parsed = JSON.parse(rawEl.textContent || '{}');
-      for (const [k, v] of Object.entries(parsed)) {
-        if (v && v.rawFile) _chartKeyByFileCache[v.rawFile] = k;
-      }
-    } catch (_e) {}
+      _sectorChartsStoreCache = JSON.parse(rawEl.textContent || '{}') || {};
+    } catch (_e) {
+      _sectorChartsStoreCache = {};
+    }
+  } else {
+    let idx = 0;
+    for (const b of (DATA.allBlogs || [])) {
+      if (!Array.isArray(b.charts) || b.charts.length === 0) continue;
+      const k = `s:${idx++}`;
+      _sectorChartsStoreCache[k] = {
+        title: b.displayTitle || b.title || '',
+        fullTitle: b.title || '',
+        sector: DATA.sector || '',
+        source: b.source || '',
+        date: b.validDate ? b.rawDate : (b.addedDate || b.date || ''),
+        rawFile: b.rawFile,
+        blogUrl: b.deepHash,
+        frames: b.charts,
+      };
+    }
+  }
+  return _sectorChartsStoreCache;
+}
+function getChartKeyByFile() {
+  if (_chartKeyByFileCache) return _chartKeyByFileCache;
+  _chartKeyByFileCache = {};
+  for (const [k, v] of Object.entries(getSectorChartsStore())) {
+    if (v && v.rawFile) _chartKeyByFileCache[v.rawFile] = k;
   }
   return _chartKeyByFileCache;
 }
@@ -2502,12 +2564,17 @@ function renderArchive() {
 
   const bannerEl = document.getElementById('archive-topic-banner');
   if (bannerEl) {
-    if (activePriorityTopic && !isEntitiesView) {
-      const hitCnt = sortedBlogs.filter(b => priRank(b) > 0).length;
-      bannerEl.innerHTML = `<span class="archive-topic-chip">气泡置顶：${escHtml(activePriorityTopic)}（${hitCnt} 篇已排在最前）<button type="button" class="archive-topic-clear" id="archive-priority-clear" aria-label="取消气泡置顶">×</button></span>`;
+    if ((activePriorityTopic || activeTopicDocKind) && !isEntitiesView) {
+      const hitCnt = sortedBlogs.filter(b => (!activePriorityTopic || priRank(b) > 0) && (!activeTopicDocKind || b.docKind === activeTopicDocKind)).length;
+      const chipText = activeTopicDocKind
+        ? `气泡筛选：${escHtml(activePriorityTopic || '当前主题')} · 仅体裁「${escHtml(activeTopicDocKindLabel || activeTopicDocKind)}」（${hitCnt} 篇）`
+        : `气泡置顶：${escHtml(activePriorityTopic)}（${hitCnt} 篇已排在最前）`;
+      bannerEl.innerHTML = `<span class="archive-topic-chip">${chipText}<button type="button" class="archive-topic-clear" id="archive-priority-clear" aria-label="取消气泡置顶">×</button></span>`;
       bannerEl.hidden = false;
       document.getElementById('archive-priority-clear')?.addEventListener('click', () => {
         activePriorityTopic = '';
+        activeTopicDocKind = '';
+        activeTopicDocKindLabel = '';
         if (topicBubblesCtrl && typeof topicBubblesCtrl.clear === 'function') topicBubblesCtrl.clear();
         else renderArchive();
       });
@@ -2522,6 +2589,7 @@ function renderArchive() {
     const matched = [];
     if (q && !activeTopicFilter && !archiveChartsOnly) {
       for (const ts of (DATA.sectorTearsheets || [])) {
+        if (activeTopicDocKind) break;
         if (!inWeekRange(ts.addedDate || ts.date)) continue;
         const hay = `${ts.title || ''} ${ts.summary || ''} ${ts.badge || ''} ${ts.date || ''}`.toLowerCase();
         if (hay.includes(q)) {
@@ -2532,16 +2600,17 @@ function renderArchive() {
     for (const b of sortedBlogs) {
       if (!inWeekRange(b.addedDate || (b.validDate ? b.rawDate : ''))) continue;
       if (activeTopicFilter && b.primaryTopic !== activeTopicFilter) continue;
+      if (activeTopicDocKind && (b.docKind !== activeTopicDocKind || (activePriorityTopic && priRank(b) === 0))) continue;
       const hasCharts = Array.isArray(b.charts) && b.charts.length > 0;
       if (archiveChartsOnly && !hasCharts) continue;
-      const hay = `${b.title || ''} ${b.displayTitle || ''} ${b.source || ''} ${b.date || ''} ${b.primaryTopic || ''} ${b.summary || ''} ${b.cleanExcerpt || ''} ${b.body || ''}`.toLowerCase();
+      const hay = `${b.title || ''} ${b.displayTitle || ''} ${b.source || ''} ${b.date || ''} ${b.primaryTopic || ''} ${(b.secondaryTopics || []).join(' ')} ${b.docKindLabel || ''} ${b.summary || ''} ${b.cleanExcerpt || ''} ${b.searchKw || ''} ${b.body || ''}`.toLowerCase();
       if (!q || hay.includes(q)) {
         matched.push({ kind: 'blog', data: b });
       }
     }
 
     const pageSize = 12;
-    const isDefaultFeed = !q && !activeTopicFilter && activeWeekIdx < 0;
+    const isDefaultFeed = !q && !activeTopicFilter && !activeTopicDocKind && activeWeekIdx < 0;
     const chartKeys = getChartKeyByFile();
     let visible = matched;
     if (isDefaultFeed && matched.length > pageSize && !archiveShowAll) {
@@ -2578,14 +2647,14 @@ function renderArchive() {
       archiveStatus.textContent = `${matched.length} 篇${archiveChartsOnly ? '附图表导读' : '记录'}${matched.length > 200 ? '（仅展示前 200 篇）' : ''}`;
     }
     archiveResults.classList.add('open');
-    if (archiveCollapse) archiveCollapse.style.display = (q || activeArchiveCat !== defaultArchiveCat || archiveChartsOnly || activeTopicFilter || activeWeekIdx >= 0) ? 'inline' : 'none';
+    if (archiveCollapse) archiveCollapse.style.display = (q || activeArchiveCat !== defaultArchiveCat || archiveChartsOnly || activeTopicFilter || activePriorityTopic || activeTopicDocKind || activeWeekIdx >= 0) ? 'inline' : 'none';
     updateWeekBarUi();
     return;
   }
   if (archiveTable) archiveTable.style.display = '';
 
   const rows = [];
-  const showTearsheets = Boolean(q) && !activeTopicFilter && activeArchiveCat === 'blogs';
+  const showTearsheets = Boolean(q) && !activeTopicFilter && !activeTopicDocKind && activeArchiveCat === 'blogs';
   const showEntities = false;
   const showBlogs = !activeArchiveCat || activeArchiveCat === 'blogs';
 
@@ -2642,10 +2711,11 @@ function renderArchive() {
   }
 
   if (showBlogs) {
-    for (const b of DATA.allBlogs) {
+    for (const b of sortedBlogs) {
       if (!inWeekRange(b.addedDate || (b.validDate ? b.rawDate : ''))) continue;
       if (activeTopicFilter && b.primaryTopic !== activeTopicFilter) continue;
-      const hay = (b.title + ' ' + b.source + ' ' + b.date + ' ' + (b.primaryTopic || '') + ' ' + b.summary + ' ' + (b.cleanExcerpt || '') + ' ' + (b.body || '')).toLowerCase();
+      if (activeTopicDocKind && (b.docKind !== activeTopicDocKind || (activePriorityTopic && priRank(b) === 0))) continue;
+      const hay = (b.title + ' ' + b.source + ' ' + b.date + ' ' + (b.primaryTopic || '') + ' ' + (b.secondaryTopics || []).join(' ') + ' ' + (b.docKindLabel || '') + ' ' + b.summary + ' ' + (b.cleanExcerpt || '') + ' ' + (b.searchKw || '') + ' ' + (b.body || '')).toLowerCase();
       if (!q || hay.includes(q)) {
         const topicBadge = b.primaryTopic
           ? `<span class="topic-sec-chip">${escHtml(b.primaryTopic)}</span>`
@@ -2675,9 +2745,9 @@ function renderArchive() {
   }
 
   archiveResults.classList.add('open');
-  if (archiveCollapse) archiveCollapse.style.display = (q || activeArchiveCat !== defaultArchiveCat || activeTopicFilter || activeWeekIdx >= 0) ? 'inline' : 'none';
+  if (archiveCollapse) archiveCollapse.style.display = (q || activeArchiveCat !== defaultArchiveCat || activeTopicFilter || activePriorityTopic || activeTopicDocKind || activeWeekIdx >= 0) ? 'inline' : 'none';
 
-  const isDefaultBlogsView = !q && activeArchiveCat === 'blogs' && !activeTopicFilter && activeWeekIdx < 0;
+  const isDefaultBlogsView = !q && activeArchiveCat === 'blogs' && !activeTopicFilter && !activeTopicDocKind && activeWeekIdx < 0;
   if (isDefaultBlogsView && rows.length > 10) {
     if (!archiveShowAll) {
       archiveStatus.textContent = `最新 10 篇导读（共 ${rows.length} 篇）`;
@@ -2783,6 +2853,8 @@ archiveCollapse?.addEventListener('click', () => {
   archiveChartsOnly = false;
   activeTopicFilter = '';
   activePriorityTopic = '';
+  activeTopicDocKind = '';
+  activeTopicDocKindLabel = '';
   if (topicBubblesCtrl && typeof topicBubblesCtrl.clear === 'function') topicBubblesCtrl.clear();
   activeWeekIdx = -1;
   archiveShowAll = false;
@@ -3113,7 +3185,7 @@ renderArchive();
       const hasStackSel = Boolean(
         stackState.lockedEntityKey || stackState.lockedLayerId || stackState.lockedClusterKey ||
         stackState.lockedClaimId || stackState.lockedPair || stackState.lockedArchetypeId ||
-        stackState.couplingSort !== 'cluster'
+        stackState.couplingSort !== 'cluster' || stackState.couplingBasis !== 'auto'
       );
       stackResetBtn.style.display = hasStackSel ? 'inline-block' : 'none';
     }
@@ -3766,6 +3838,8 @@ renderArchive();
 
   document.getElementById('stack-reset-btn')?.addEventListener('click', () => {
     clearStackLocks();
+    stackState.couplingSort = 'cluster';
+    stackState.couplingBasis = 'auto';
     renderStackView();
   });
 
@@ -3833,7 +3907,9 @@ renderArchive();
       onOpenBlog: rawFile => openBlogModal(rawFile, true),
       onSelectTopic: sel => {
         activePriorityTopic = sel && sel.label ? sel.label : '';
-        if (activePriorityTopic && activeArchiveCat !== 'blogs') {
+        activeTopicDocKind = sel && sel.docKind ? sel.docKind : '';
+        activeTopicDocKindLabel = sel && sel.docKindLabel ? sel.docKindLabel : '';
+        if ((activePriorityTopic || activeTopicDocKind) && activeArchiveCat !== 'blogs') {
           activeArchiveCat = 'blogs';
         }
         archiveShowAll = false;
@@ -4524,10 +4600,8 @@ renderArchive();
 
 // Living Interactive Broadsheet Chart Plates & Lightbox
 (function initSectorLivingCharts() {
-  const rawEl = document.getElementById('sector-charts-data');
-  if (!rawEl) return;
-  let CHARTS = {};
-  try { CHARTS = JSON.parse(rawEl.textContent || '{}'); } catch (_e) { return; }
+  const CHARTS = getSectorChartsStore();
+  if (!CHARTS || Object.keys(CHARTS).length === 0) return;
   RWCommon.initLivingCharts({
     chartMap: CHARTS,
     onReadBlog: function (st) {
@@ -4568,9 +4642,7 @@ function tryReloadStaleHash(hash) {
 function handleHashDeepLink() {
   const h = window.location.hash || '';
   if (!h || h === '#') {
-    if (readerDialog && readerDialog.open) {
-      readerDialog.close();
-    }
+    closeReaderFromRouter();
     document.body.style.overflow = '';
     return;
   }
@@ -4585,14 +4657,33 @@ function handleHashDeepLink() {
     clearReloadQueryParam();
     openEntityModal(target, false);
   } else if (h.startsWith('#node=')) {
-    if (readerDialog && readerDialog.open) readerDialog.close();
+    closeReaderFromRouter();
     const target = decodeURIComponent(h.slice(6));
     if (DATA.nodes[target]) {
       selectNode(target, true);
       document.getElementById('sec-map')?.scrollIntoView({ behavior: 'smooth' });
     }
+  } else if (h.startsWith('#topic=')) {
+    closeReaderFromRouter();
+    const bucketId = decodeURIComponent(h.slice(7));
+    if (typeof window.__activateLandscapeTab === 'function') window.__activateLandscapeTab('topics');
+    if (topicBubblesCtrl && typeof topicBubblesCtrl.selectBucket === 'function') {
+      topicBubblesCtrl.selectBucket(bucketId, true);
+    }
+    document.getElementById('sec-landscape')?.scrollIntoView({ behavior: 'smooth' });
+  } else if (h.startsWith('#edge=')) {
+    closeReaderFromRouter();
+    const edgeId = decodeURIComponent(h.slice(6));
+    if (typeof window.__activateLandscapeTab === 'function') window.__activateLandscapeTab('topics');
+    if (topicBubblesCtrl && typeof topicBubblesCtrl.selectEdge === 'function') {
+      topicBubblesCtrl.selectEdge(edgeId, true);
+    }
+    document.getElementById('sec-landscape')?.scrollIntoView({ behavior: 'smooth' });
+  } else if (h === '#sec-landscape' || h === '#sec-map') {
+    closeReaderFromRouter();
+    document.getElementById(h.slice(1))?.scrollIntoView({ behavior: 'smooth' });
   } else if (h === '#ontology' || h === '#sec-focus') {
-    if (readerDialog && readerDialog.open) readerDialog.close();
+    closeReaderFromRouter();
     const focusEl = document.getElementById('sec-focus');
     if (focusEl) {
       if (typeof window.__activateLandscapeTab === 'function') window.__activateLandscapeTab('focus');
@@ -4601,7 +4692,7 @@ function handleHashDeepLink() {
       document.getElementById('sec-landscape')?.scrollIntoView({ behavior: 'smooth' });
     }
   } else if (h === '#entities' || h === '#blogs' || h === '#blogs-anchor' || h === '#charts' || h === '#sec-charts') {
-    if (readerDialog && readerDialog.open) readerDialog.close();
+    closeReaderFromRouter();
     const wantCharts = (h === '#charts' || h === '#sec-charts');
     activeArchiveCat = (h === '#entities') ? 'entities' : 'blogs';
     archiveChartsOnly = wantCharts;

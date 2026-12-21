@@ -19,7 +19,7 @@ FuelCell Energy（NASDAQ: FCEL）是总部位于美国康涅狄格州的熔融�
 
 ### [FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)
 
-2026-12-17 · 来源：FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2) · 状态：待补一手材料
+2026-12-17 · 来源：FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md) · [微信原件](../../../../raw/6b0549ba11682c8418893d1229a781d2a1a5370a2a1b8eff09f6c8eb96b24fcf) · 固定版本 `digest-material-6b0549ba11682c8418893d1229a781d2a1a5370a2a1b8eff09f6c8eb96b24fcf@1`
 
@@ -30,8 +30,7 @@ FuelCell Energy（NASDAQ: FCEL）是总部位于美国康涅狄格州的熔融�
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `pending_verification`：总积压 \$4.03B 中有 \$2.85B（约 70.7%）为 Awarded Capacity Backlog（非正式签约预留），最终转化为签约订单与收入的节奏仍受客户电力审批与融资落地影响。（关联：[《FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心》](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)）
+- `pending_verification`：总积压 4.03B 美元中有 2.85B 美元（约 70.7%）为 Awarded Capacity Backlog（非正式签约预留），最终转化为签约订单与收入的节奏仍受客户电力审批与融资落地影响。（关联：[《FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心》](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)）
 - `pending_verification`：公司宣布重新评估此前 Q4 FY2027 实现正向 Adjusted EBITDA 的目标，尚未给出新的盈亏平衡时间表。（关联：[《FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心》](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)）
-- `unavailable`：一手获取失败：FUELCELL ENERGY INC (FCEL, FCELB) (8-K Exhibit 99.2) — Q4 FY2026 Presentation (ValueError) [线索](https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm)（关联：[《FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心》](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)）
 
-- [《FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心》](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：已通读 SEC 8-K Exhibit 99.2 全部 27 页幻灯片提取文本（34,574 字符），核对 FY26 Q4 财务指标、现金 \$719.1M、\$4.03B 积压拆分（\$1.18B 签约 + \$2.85B 预留产能）、100 MW 年化产能与 500 MW 扩产目标及 Q1 FY27 指引。
+- [《FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心》](../../blogs/FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md)：已读取本地 SEC 8-K Ex 99.2 全部 27 页幻灯片文本（35,595 bytes），核对 FY26 Q4 财务指标、现金 \$719.1M、\$4.03B 积压拆分、100 MW 年化产能与 500 MW 扩产目标及 Q1 FY27 指引；原预计 Q4 FY27 实现正向 Adjusted EBITDA 的目标正在重新评估。

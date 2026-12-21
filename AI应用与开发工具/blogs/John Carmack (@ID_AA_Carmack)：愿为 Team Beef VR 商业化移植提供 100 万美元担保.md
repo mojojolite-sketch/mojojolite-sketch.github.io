@@ -26,42 +26,26 @@ origin_domain: "x"
 [本地原件归档](../../../raw/c77934ea44755921b69317b31f1f3d10932850b50ddeb645f40fd1c60b042584) · 固定材料版本 `digest-material-c77934ea44755921b69317b31f1f3d10932850b50ddeb645f40fd1c60b042584@1` · [一手原站](https://x.com/ID_AA_Carmack/status/2075319665564234012)
 
 ## 观点
-- 观点：John Carmack 两度为 Team Beef 提出 100 万美元担保却难叩开微软 Xbox 大门，证明开源技术底座并不自动带来商业化分发红利——在「引擎开源、内容资产闭源」的双轨产权结构下，如果母公司体量巨大到令百万美元级正现金流收益低于内部法务与审批摩擦成本，最优秀的外部开发者也只能转向小体量独立 IP 方寻求可持续商业化路径，而大厂陈年 IP 的长尾 VR 生态价值将持续闲置。
-- 定义：研究对象为《John Carmack (@ID_AA_Carmack)：愿为 Team Beef VR 商业化移植提供 100 万美元担保》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
-- 背景与归属：本篇源自 [John Carmack (@ID_AA_Carmack) 2026-07-09 X 帖子](https://x.com/ID_AA_Carmack/status/2075319665564234012)。
-- 续前：结合 [UploadVR（2026-07-10）](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/)。
-- 续前：[Road to VR（2026-07-10）](https://roadtovr.com/john-carmack-1m-guarantee-id-software-vr-games/) 与 [Team Beef 官方站](https://www.teambeefvr.com/) 核实完整语境。
-- 续前：John Carmack 既是 id Software 联合创始人与前 Oculus / Meta CTO，亦是推动 XR 开源生态与经典游戏 VR 化的长期倡导者（自称已无 id Software 股权与财务账簿访问权），其发帖兼具哀悼老东家裁员与向微软 Xbox 部门公开施加舆论及商业提案的明确意图。
+- 观点：John Carmack 两度愿为 Team Beef 提供 \$1M 个人销售担保却难叩开微软 Xbox 大门，说明在「引擎开源、内容闭源」的双轨产权下，当 \$1M–\$3M 增量流水远低于大厂法务与品牌审批摩擦时，组织激励会锁死长尾合作，迫使开发者转向中小独立 IP 方。
+- 定义：2026-07-09 X 提案复盘，聚焦经典 id Software 游戏（DOOM、Quake、Doom 3、RTCW）在 Meta Quest 平台的 VR 商业化移植授权困局。
+- 背景与归属：综合 Carmack 原推、UploadVR、Road to VR 与 Team Beef 官网；发帖人已无 id Software 股权，兼具哀悼裁员与公开施压意图。
 
-### 一、100 万美元担保架构与「开源引擎 + 私有资产」产权割裂机制
+## \$1M 担保架构与产权割裂
 
-- 触发背景：2026 年 7 月，微软 Xbox 部门在整体裁撤约 3,200 个岗位的大规模重组中大幅裁减 id Software（UploadVR 报道裁员 136 人、占团队约 73.5%，GamesBeat 提及原近 200 人团队裁撤约 158 人）。
-- 续前：[John Carmack](../entities/people/John%20Carmack.md) 在 2026-07-09 X 线程中先反思自己此前「微软或许会是该品牌的良好管家」的判断落空（并提及下月 QuakeCon 创始人重聚氛围受挫），随后指出 id Software 在微软内部很可能处于边际业务地位（「Minecraft 收入支撑多家工作室」），紧接着抛出核心商业提案：「顺便说一句。
-- 续前：如果 Xbox 部门正在沙发垫底下翻找零钱，我仍然愿意提供 \$1M（100 万美元）担保，允许 @TeamBeefVR 将那些遗留开源游戏在 VR 平台商业化。」
-- 为什么必须要有官方授权与销售担保（技术与产权解耦困境）：
-  1. 代码开源但资产私有：Carmack 当年主导将 DOOM（1993）、Quake（1996）、Quake II、Quake III、Doom 3 与 Return to Castle Wolfenstein（2001）的底层游戏引擎源码开源，因此由 Grant Bagwell、Simon Brown（DrBeef）与 Mark Diekneite 联合创立的独立团队 Team Beef（@TeamBeefVR，2019 年成立社区模组组，2025 年注册商业公司 Team Beef Studios）可以合法重写 6DoF 体感交互、房型空间追踪与独立头显优化代码（即 QuestZDoom、Doom3Quest、QuakeQuest、Quake2Quest、Quake3Quest、RTCWQuest）。
-  2. 版权锁死在 SideQuest 侧载层：上述游戏的关卡地图、贴图材质、音频与剧情资产版权随 id Software 于 2009 年卖给 ZeniMax，并在 2021 年随 ZeniMax 一并归入微软旗下。没有版权方（Microsoft / id Software）的商业发行许可，Team Beef 不能在 Meta Quest 官方商店直接打包售卖完整游戏，只能采用「引擎替换包（engine replacement）」分发：普通玩家必须先开启头显开发者模式、在电脑端安装 SideQuest 侧载 APK，再从 Steam 或 GOG 单独购买原版 PC 游戏并手动拷贝资产文件到 Quest 机身。极高的技术门槛把大量非极客大众 VR 用户挡在门外。
-- \$1M 担保的真实经济学含义：按照 Quest 商店常见经典复刻游戏 15–20 美元客单价、扣除 [Meta](../entities/companies/Meta.md) 约 30% 平台抽成计算，\$1M 销售担保等价于替微软兜底前约 7–10 万套销量对应的净分成流水，实质上是 Carmack 以个人信用替微软消除「授权小团队移植老游戏可能不赚钱或耗费法务资源」的下行财务风险。
+- 触发背景：2026 年 7 月微软 Xbox 重组裁员约 3,200 人，id Software 亦遭大幅裁撤（UploadVR 报 136 人 / 73.5%，GamesBeat 报近 200 人裁约 158 人）。Carmack 发帖反思「微软是好管家」判断落空，重申愿提供 \$1M 销售担保助 Team Beef（@TeamBeefVR）合法上架 VR 商店。
+- 开源引擎 vs 私有资产：引擎源码当年已开源，故 Team Beef（2019 建组、2025 设商业公司 Team Beef Studios）可合法重写 6DoF 追踪与独立头显优化（QuestZDoom、Doom3Quest 等）；但关卡、贴图与音频随 ZeniMax 归入微软，无官方授权只能走 SideQuest 侧载「引擎替换包」，用户须开开发者模式并从 Steam/GOG 拷贝原版资产。
+- 担保经济学：按 Quest 经典移植定价 \$15–\$20、扣 Meta 约 30% 抽成，\$1M 等价兜底约 7–10 万套净分成流水，消除版权方下行财务风险。
 
-### 二、关键事实核查与大厂激励失灵机制（含一手信源直链）
+## 事实核查与三种分发路径
 
-| 核查维度 | 事实出处与具体数据 | 本工作台核查（✅ / ⚠️ / ❌） |
-| :--- | :--- | :--- |
-| 2025-02 初次担保与拒批理由 | [UploadVR（2026-07-10）](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/) 引述 Carmack 2025-02-10 推文：「我甚至提出个人担保 100 万美元销售额，但对于微软体量的公司来说仍然只是小钱（too small potatoes）」 | ✅ 一手推文引文证实：Carmack 早在 2024–2025 年就曾游说 id Software 内部管理层（甚至让内部员工试玩移植版），但 \$1M 规模在万亿美元市值的微软内部根本无法跨过跨部门法务合规、品牌审核与商务优先级门槛。 |
-| id Software 裁员规模口径差异 | UploadVR 称裁员 136 人（73.5%）；GamesBeat 称近 200 人裁撤约 158 人 | ⚠️ 本工作台核查：两家权威游戏/XR 媒体均确认 id Software 经历约七成以上员工裁撤（留存规模近「支持型工作室」），但微软与 id Software 未发布具名精确裁员人数的官方公告，136 人（73.5%）与 ~158 人口径差异保留为媒体信源未完全统一部分。 |
-| Team Beef 自身商业化转型 | [Team Beef 官网](https://www.teambeefvr.com/) 显示 2025 年设立 Team Beef Studios，2026-04-09 已正式在 Steam / PSVR2 / Meta Quest 商业发售 WRATH: Aeon of Ruin VR，并在开发 Postal 2 VR 与 Postal 2 Redux | ✅ 核实一致：当大型控股集团（Microsoft）对百万美元级长尾复刻项目零响应时，Team Beef 转而与独立发行商/小体量 IP 方（如 Running With Scissors、Flat2VR Studios）签下商业移植合同并顺利登上 Meta Quest 官方商店。 |
-| 2026-07 提案当前落地状态 | [X 原推（2026-07-09）](https://x.com/ID_AA_Carmack/status/2075319665564234012) 发布后截至目前未见微软批复 | ⚠️ 本工作台核查：微软 Xbox 与 id Software 尚未回应是否重启谈判，且 \$1M 担保未披露具体合约形式（最低保底版税 vs 销售额差额补足）。 |
+| 核查项 / 模式 | 一手出处与现状 | 本工作台判断 |
+| --- | --- | --- |
+| 2025-02 初次拒批 | UploadVR 引述 Carmack 原话：对微软体量仍属「small potatoes」 | 大厂增量收益不敌跨部门合规成本 |
+| 裁员人数差异 | UploadVR 136 人 vs GamesBeat ~158 人 | 均印证裁撤逾七成，官方未具名公告 |
+| 2026-07 提案状态 | 微软 Xbox 与 id Software 尚未回应 | 担保形式（保底版税/差额补足）未披露 |
+| 独立 IP 商业委托 | 2026-04-09 发售 WRATH VR，推进 Postal 2 VR | 中小发行商对增量敏感，官方商城顺畅闭环 |
 
-- ⚠️ 本工作台推断（大厂并购后的「长尾创新窒息」与分发效率剪刀差）：即便像 John Carmack 这样的创始人兼技术权威亲自出面承担下行财务亏损（\$1M 销售兜底），微软 Xbox 仍倾向于冷处理，根源在于组织内部的「不对称责任结构」：如果项目大卖，\$1M–\$3M 级别收入在微软游戏业务财报中几乎不可见（2026-07 Xbox 正裁员 3,200 人求生存）；
-- 续前：一旦出现任何版权争议、平台分级合规问题或品牌口碑波动，法务与高管却要承担显性职业风险。相比之下，中小 IP 方对几十万至百万美元纯增量分成极度敏感，这正是 Team Beef 转向独立商业发行（WRATH VR / Postal 2 VR）得以跑通、而 id Tech 经典 VR 仍困在 SideQuest 的结构性原因。
-
-### 三、商业授权模式与生态分发路径对照
-
-| 分发与授权模式 | 代表案例 | 用户获取摩擦与转化边界 | 版权方与开发者激励对齐状态 |
-| :--- | :--- | :--- | :--- |
-| 开源引擎 + 玩家自备原版资产侧载 | Doom3Quest、QuakeQuest、RTCWQuest（SideQuest 分发） | 需开启开发者模式、电脑端 ADB/SideQuest 部署与跨平台拷贝文件，过滤绝大多数普通 Meta Quest 消费者 | 模组团队零商业分成（仅靠 Patreon 社区捐赠），版权方仅间接收获极少数老游戏补票销量 |
-| 创始人个人担保 + 大厂 IP 官方商城授权（未落地） | Carmack 提议 \$1M 担保支持 Team Beef 官方上架 Quest Store | 一键购买安装，直接触达 Quest 主流存量与新购硬件用户，消除侧载流失率 | 大厂内部 \$1M 级增量收益低于法务/审批交易成本，陷入「有正期望收益但零执行动力」的组织死锁 |
-| 独立工作室商业委托移植与收益分成 | Team Beef Studios 商业项目（WRATH: Aeon of Ruin VR、Postal 2 VR） | 直接上架 Meta Quest / Steam / PSVR2 官方商店，支持标准购买与自动更新 | 版权方（中小发行商）低风险盘活既有 IP 存量价值，移植工作室获取确定性工程报酬与官方销售分成 |
+- 本工作台推断：大厂并购后的不对称责任结构（成功收益微不可见、出错法务担责）是长尾创新窒息根源，反衬独立商业授权模式的可持续性。
 
 ---
 

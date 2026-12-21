@@ -53,6 +53,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：原文未披露参与此次算子搜索与验证的 OpenAI 具体模型版本、迭代算力预算、Etched 芯片绝对 tokens/s 吞吐基线以及量产时间表。（关联：[《OpenAI × Etched：AI 自动编写并优化异构推理算子，28 小时逼近 97% Roofline》](../../blogs/OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md)）
+- `not_disclosed`：原文未披露参与算子搜索与验证的 OpenAI 具体模型版本、迭代算力预算、Etched 芯片绝对 tokens/s 基线以及量产交付时间表。（关联：[《OpenAI × Etched：AI 自动编写并优化异构推理算子，28 小时逼近 97% Roofline》](../../blogs/OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md)）
 
-- [《OpenAI × Etched：AI 自动编写并优化异构推理算子，28 小时逼近 97% Roofline》](../../blogs/OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md)：已完整读取 OpenAI 官网博客快照全文（6,071 字符，245 行），核对从零构建 Gated MLA（97% Roofline / 28 小时）、Kimi-K3 2.8T Prefill（+14.2% / 14.21%）、DeepSeek-V3.1 671B Decode（C=1/16/256 提速 +27%/+49%/+116%）及 Kimi KDA Decode（C=8 +21.25%）全部量化指标与精度约束。
+- [《OpenAI × Etched：AI 自动编写并优化异构推理算子，28 小时逼近 97% Roofline》](../../blogs/OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md)：已读取本地 OpenAI 官方工程博客全文快照（3,672 bytes），核对全部四组量化结果与余弦相似度/KL 散度精度阈值；未披露所动用的具体 OpenAI 模型名称、算力成本与绝对 tokens/s 基线。

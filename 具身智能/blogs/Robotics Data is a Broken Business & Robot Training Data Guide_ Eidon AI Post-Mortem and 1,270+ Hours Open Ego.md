@@ -27,35 +27,27 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083) · 固定材料版本 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083@1` · [一手原站](https://bycrux.com/insights/robotics-data-is-a-broken-business)
 
 ## 观点
-- 观点：Eidon AI 于 2024 年起步多模态数据、2025 年初转向机器人领域（构建全身臂追踪 + 第一视角视频平台及初代 Eidon hand），关停时将全量采集的 1,270+ 小时配对家庭第一视角视频与 7 点上肢 IMU 追踪数据集（`eidon-ai/tracker-pov` 与 `eidon-ai/tracker-pov-imu`）以 CC-BY-4.0 协议开源至 Hugging Face。
-- 续前：证据边界在于：该案例直接证伪的是「低精度众包穿戴原始数据掮客」商业路径，仍需与「高精力控工业遥操作硬件/高良率传感同步工具链/中立物理仿真评测体系」的技术壁垒区分开来。
-- 定义：去中心化具身数采公司 Eidon AI 在运营两年多后于 2026-09-22 宣布停摆并开源全部资产，其联合创始人 Sam Padilla 的复盘指出纯第三方独立售卖原始具身采集数据难以跑通商业模式。该模式面临三重结构性约束：全球付得起百万美元级数据合同的前沿实验室大客户仅约 20 家、穿戴硬件制造与跨国运维及非标重定向格式定制持续吞噬毛利、客户真机车队商业部署后自动回流高价值同分布长尾数据将替代第三方外包数采。
-- 背景与归属：场景与利益相关标注：本文作者 Sam Padilla（`@theSamPadilla`，前 Google Cloud Web3 创始团队成员）与前 DeepMind 研究员 Peter Toth（CEO）联合创立 Eidon AI（曾获 Framework Ventures 领投、cyber·Fund 参投 350 万美元种子轮）。
-- 续前：在 2026-09-22 官号 `@eidon_ai` 关停公司并开源全部数据后撰写本复盘，46 天后发布续篇《[The State of Robotics Data In 2027](The%20State%20of%20Robotics%20Data%20In%202027.md)》，此后转型创立应用级 AI 与数据撮合公司 By Crux（`bycrux.com`）。
-- 续前：相比仍在融资路演的在业数采创始人（如 PrismaX 等 DePIN 数采项目），其停摆后复盘脱离了募资吹捧激励，属于可信度极高的「负面证伪一手史料」。
+- 观点：Eidon AI 停摆并开源 1,270+ 小时家庭第一视角+IMU 数据，直接证伪了「低精度众包穿戴原始数据掮客」商业路径。该模式同时受限于 ~20 家前沿买家池、重硬件运维与定制重定向损耗，以及客户真机车队回流后的内置消亡期；但需与高良率同步传感硬件及中立仿真评测区分。
+- 定义：Sam Padilla（前 Google Cloud）与 Peter Toth（前 DeepMind）创立的去中心化具身数采项目，获 Framework Ventures 与 cyber·Fund \$3.5M 种子轮。
+- 背景与归属：2026-09-22 关停并开源 `eidon-ai/tracker-pov` 与 `tracker-pov-imu`（CC-BY-4.0），作者脱离募资立场撰写复盘，后转型 By Crux。
 
-### 硬件与众包采集管线还原（Crowdsourced Capture Pipeline：头戴第一视角 + 7 点上肢 IMU 穿戴套件与初代 Eidon hand）
-- Eidon AI（法人 Solidic Labs Inc.，Co-founder & Head of Product 为 Sam Padilla，CEO 为前 DeepMind 研究员 Peter Toth，Seed Backing 获 Framework Ventures 领投、cyber·Fund 参投 \$3.5M）2025 年初由早期多模态数据转型切入机器人赛道。
-- 续前：构建全臂追踪、第一视角视频平台及初代 Eidon hand，试图用去中心化众包激励网络解决具身智能的物理交互数据匮乏：向全球家庭贡献者寄送自研头戴式第一视角相机、追踪手套与 7 点上肢惯性测量单元（7-Point IMU Harness），采集做饭、清洁、叠衣等非结构化家务操作；
-- ✅ 物理与工程瓶颈复核（Extreme Upfront Physical Friction & Shifting Customer Specs，本工作台核查）：本工作台核查确认，与本工作台追踪的 复旦/地平线 Ego4WAM、通研院/Sharpa UVTA 视触觉外骨骼 及 UMI-Live 相比。
-- 续前：众包寄送轻量化 IMU + 头戴相机面临两个致命物理折损：一是缺乏毫米级末端 6-DoF 绝对位姿（SLAM 在家庭纹理缺失墙面易漂移，7 点 IMU 积分存在累积漂移）与指尖接触力反馈，且不同下游实验室要求截然不同的 URDF 关节角重定向格式（Shifting Customer Specs）。
-- 续前：导致「录制时长（Recorded Hours）$\neq$ 可训练有效时长（Usable Training Hours）」；二是前置硬件制造资本开支（Upfront CapEx）、硬件损坏率、跨国海关延误与逐条人工清洗把本应轻资产的众包网络变成了重运营苦力活。
+## 物理折损与重运营摩擦
 
-### ⚠️ 商业模式对比复核：狭窄买家池（Tiny Enterprise Buyer Pool）与内置消亡期（Temporary Safety Drivers，本工作台推断）
-- 本工作台推断，对比本工作台「AI训练与数据」赛道中的 Scale AI、Mercor 与 Trajectory，纯第三方具身原始数采在供需两端同时遭遇挤压（Tiny Enterprise Buyer Pool 仅约 20 家前沿实验室如 Physical Intelligence、Figure、Skild AI、Generalist AI、Tesla、1X）：
+- 管线还原：向家庭寄送头戴第一视角相机、追踪手套、7 点上肢 IMU 与初代 Eidon hand，采集非结构化家务视频。
+- 有效时长流失（本工作台核查）：相较 Ego4WAM、UVTA 视触觉外骨骼与 UMI-Live，轻量化头戴+IMU 在白墙易 SLAM 漂移、积分漂移且缺末端 6-DoF 绝对位姿与接触力；各实验室 URDF 重定向格式迥异（Shifting Customer Specs），令录制时长远大于可训练有效时长。叠加硬件 CapEx、损坏率、跨国清关与人工清洗，轻资产众包演变为重运营业务。
 
-| 维度 | LLM 后训练/专家数据商（Scale / Mercor / Trajectory） | 第三方独立具身数采商（Eidon AI / 众包 DePIN 数采） | 全栈具身基模自建数据管线（Generalist / $\pi$ / Skild） |
-| :--- | :--- | :--- | :--- |
-| 有效大买家数量 | 数百家（基座大厂 + 金融/医疗/法律海量垂直企业） | 仅 ~20 家融资过亿的前沿机器人实验室 | 内部自用，无需外部商务定制拉锯 |
-| 交付格式标准化 | 极高（纯文本/代码 JSONL、Docker 评测镜像） | 极低（相机内参、IMU 频率、灵巧手自由度各异） | 与自家模型架构（如 GEN-1.5 / $\pi_{0.7}$）原生紧耦合 |
-| 边际交付成本 | 纯软件分发，一次构建多客复用 | 重物理摩擦（硬件制造、寄送损耗、标定漂移清洗） | 前期重资产自采，后期靠部署车队（Fleet Flywheel）零边际回流 |
-| 终局生命周期 | 随企业持续后训练（Continual Post-Training）长期存在 | 临时拐杖（Safety Drivers），车队起量后即被抛弃 | 数据飞轮随商业工位扩张呈复利正反馈 |
+## 三类数据商业模式横评
 
-### 观点
-- 观点：Sam Padilla 与 `@eidon_ai` 对 Eidon AI 关停的复盘精准印证了本工作台「概念历程五步」对早期错误路径的否定——脱离特定执行器闭环与下游部署场景、单纯靠众包卖「非标穿戴原始视频/IMU 小时数」的独立具身数据掮客模式在单位经济模型上不成立；
-- 续前：具身数据层的真正生存空间仅存在于两处：一是具备高良率硬件同步壁垒的新一代传感硬件与中立物理评测工具链（参见 [Maxinsights《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 与。
+| 维度 | LLM 后训练数据商（Scale/Mercor） | 第三方独立具身数采（Eidon AI） | 全栈基模自建（Generalist/π/Skild） |
+| --- | --- | --- | --- |
+| 有效大买家池 | 数百家（大厂+垂直企业） | 约 20 家融资过亿机器人实验室 | 内部自用，无定制拉锯 |
+| 交付标准化 | 极高（JSONL、Docker） | 极低（内参/IMU/自由度各异） | 与自家模型原生紧耦合 |
+| 边际交付成本 | 纯软件多客复用 | 硬件制造、寄送损耗与标定清洗 | 前重后轻，靠车队零边际回流 |
+| 终局生命周期 | 随持续后训练长期存在 | 临时拐杖（Safety Drivers） | 随商业工位扩张呈复利 |
 
-[micro1 评测](micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)），二是稀缺商业现场准入网络与绑定高复用末端硬件的闭环部署数据回流。
+- 本工作台推断：独立具身数据层可持续的生态位在于两类——具备硬件同步壁垒的新一代传感与中立物理评测工具链（如 Maxinsights 与 micro1 评测），以及稀缺现场准入网络下的部署数据回流。
+
+- 原文归属与语料备注（本工作台核查）：该篇《Robotics Data is a Broken Business》由 Co-founder Sam Padilla 在 Seed Backing（\$3.5M）终结与 Discord 社区告别后发布，复盘 Crowdsourced Capture Pipeline 在狭窄 Enterprise Buyer Pool 下的结构性困境，并将全量 Corpus 以开源协议释出至 Embodied AI 社区。
 
 ---
 

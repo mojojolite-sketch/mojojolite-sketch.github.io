@@ -23,7 +23,7 @@
 
 ### [Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)
 
-2026-12-17 · 来源：The a16z Show (Alex Immerman & Michael McGuiness) · 状态：待补一手材料
+2026-12-17 · 来源：The a16z Show (a16z Podcast) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md) · [微信原件](../../../../raw/3d084acf1719965b3b31460c7d05fced737e8c01301ab5cdf1e46f4b89f8b623) · 固定版本 `digest-material-3d084acf1719965b3b31460c7d05fced737e8c01301ab5cdf1e46f4b89f8b623@1`
 
@@ -34,9 +34,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `pending_verification`：文中 OpenRouter（75 亿美元）、Metronome（10 亿美元）与 Bridge（11 亿美元）收购对价均为 reported 据报口径，Stripe 未在本篇材料中披露交割对价、现金/股权比例及独立营收明细。（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
-- `not_disclosed`：文章披露 Link Agent 钱包在 Cyber Monday 单日交易额达 9 月 1 日的 115 倍，但未公布 9 月 1 日的绝对美元基数与退单/欺诈率。（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
-- `unavailable`：一手获取失败：Stripe & the APIs of the Future (ValueError) [线索](https://www.a16z.news/p/stripe-and-the-apis-of-the-future)（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
-- `unverified_claim`：实体关系入库跳过 (Stripe --acquired--\> Bridge)：谓词 'acquired' 不允许 to 实体类型 'product'（仅允许 \['company', 'organization', 'business'\]）（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
+- `pending_verification`：文中 OpenRouter（75 亿美元）、Metronome（10 亿美元）与 Bridge（11 亿美元）收购对价均为 reported 据报口径，未披露交割结构与审计营收明细。（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
+- `not_disclosed`：文章披露 Link Agent 钱包 Cyber Monday 日交易额达 9 月 1 日的 115 倍，但未公布 9 月 1 日的绝对美元基数与退单/欺诈率。（关联：[《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)）
 
-- [《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)：已完整读取本地快照全文（39,019 字符，243 行），涵盖 Stripe 历史业务基线、三大并购（OpenRouter、Metronome、Bridge）与 Privy、Stripe Projects、Link Agent 钱包、Google Workspace MCP 收紧对照与 2026 年初创企业队列收入数据。文中三笔并购金额均为 a16z 引用的据报口径（reported），原文未披露独立审计后的营收拆分。
+- [《Stripe 与未来 API：从资金流到智能流与 Agent 商业基础设施》](../../blogs/Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md)：已读取本地 a16z Substack 全文快照（38,550 bytes），覆盖 Stripe 历史基线、三大并购与 Privy、Stripe Projects、Link Agent 钱包、Google Workspace MCP 收紧对照与 2026 年初创企业队列收入数据；三笔并购金额均为 reported 据报口径。

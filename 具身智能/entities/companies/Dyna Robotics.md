@@ -46,7 +46,7 @@
 > “Three numbers make that measurable: end-to-end pipeline yield, marginal information gain per delivered hour, and coverage against a declared state taxonomy. Only the first is well-defined today. The second and third are open problems, and whoever defines them first will set the standard the market prices against.”
 > — 摘录（TG#250）
 
-> 导读要点：观点：针对供应链线索核验，原文一手实锤了 Maxinsights 同时担任 Dyna Robotics 百万小时世界—动作模型 Dyna-2 的最大第一视角人类数据供应商，以及 Genesis AI 灵巧操作基模 GENE-26.5（Genie）200,000 小时第一视角数据供应商与 MaxGlove 触觉手套共研伙伴；
+> 导读要点：观点：Maxinsights 一手实锤为 Dyna-2 最大第一视角数据供应商及 Genesis AI（GENE-26.5）200,000 h 数据与 MaxGlove 伙伴。行业转向以「Scale × Density」与单位新信息成本定价，但 20–30 家买家集中与车队回流迫使其向评测与部署延伸。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

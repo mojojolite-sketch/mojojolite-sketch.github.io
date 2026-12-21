@@ -16,7 +16,7 @@ primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9839
 doc_kind: "engineering"
 research_lens: "tech_arch"
-stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tpu", "system": "OpenAI Kernel Opt on Etched", "entity": "OpenAI", "mechanism": "仅输入训练集中未出现过的 Etched 编程模型与架构文档，利用实测反馈闭环让模型从零合成并自动调优异构推理算子（Gated MLA、Prefill/Decode 及 KDA Decode），突破新硬件早期软件生态冷启动瓶颈", "metric_or_tradeoff": "28 小时将 Gated MLA 推至 97% Roofline；Prefill 吞吐 +14.21%（30 小时）；Decode C=1/16/256 提速 27%/49%/116%", "source_url": "https://openai.com/index/faster-inference-with-etched"}]
+stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tpu", "system": "OpenAI Kernel Opt on Etched", "entity": "OpenAI", "mechanism": "仅输入未出现在训练数据中的 Etched 编程模型与架构文档，结合实测反馈闭环从零生成并自动调优 Gated MLA、Prefill/Decode 与 KDA 算子", "metric_or_tradeoff": "28 小时达 97% Roofline；Prefill +14.21%（30 小时）；Decode C=1/16/256 提速 27%/49%/116%", "source_url": "https://openai.com/index/faster-inference-with-etched"}]
 ---
 
 <a id="digest-7650aac682a9f036"></a>
@@ -28,28 +28,29 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 观点
 
-- ==观点==：AI 模型已能对训练数据中从未出现过的异构芯片架构（Etched）开展零样本算子开发与实测闭环调优，把过去需要数周至数月的新硬件软件适配周期压缩至约 28–30 小时。
-- ==定义==：OpenAI 与推理芯片公司 Etched 联合发布的工程实证（2026-12-18），涵盖 Kimi-K3 Gated MLA、Kimi-K3 2.8T Prefill、DeepSeek-V3.1 671B Decode 与 Kimi KDA Decode 四组任务。
-- 背景与归属：OpenAI 官方博客（2026-12-18），属双方第一代量产系统前的联合工程验证。
+- 观点：==AI 可在零训练先验下为异构芯片 Etched 自动编写并调优推理算子，28 小时逼近 97% Roofline==。
+- 定义：OpenAI 与推理芯片公司 Etched 的联合工程验证，覆盖 MLA 与解码算子优化，缺口为未披露绝对吞吐基线。
+- 背景与归属：OpenAI 官方博客（2026-12-18，Etched 第一代系统量产前合作）。
 
-## 实证结果：从零逼近 Roofline 与超越人工基线
+## 旧范式痛点与工程基线对照
 
-传统上为全新 ASIC 编写并调优推理算子依赖资深工程师的底层微架构经验。OpenAI 披露，Etched 的芯片架构与编程环境完全不在其模型训练数据中；模型仅靠阅读架构文档与执行实测反馈，即在多个关键推理阶段取得显著增益：
+为新推出的专用推理芯片（如 Etched，面向 Transformer 推理的定制 ASIC 架构公司）开发并调优底层算子，长期受制于两项瓶颈：
 
-| 任务与模型 | 起点基线 | 优化耗时 | 性能结果 | 数值精度约束 |
+- 纯人工专家工程基线：深度依赖资深工程师对新微架构与访存层次的手工摸索，针对新模型结构往往耗时数周至数月。
+- 现有 AI 编程助手基线：多在 CUDA 等常见生态训练语料上有效，面对训练集里完全缺失的新硬件编程模型时难以直接泛化。
+
+OpenAI 模型的切入点在于仅输入 Etched 编程模型与架构文档，再结合真实硬件实测反馈闭环迭代：
+
+- 新芯片冷启动缺乏训练语料 → 依赖文档理解与实测反馈搜索最优实现 → ==28 小时从零写出 Kimi-K3（2.8T 参数大模型）的 Gated MLA（门控多头潜在注意力）算子并达 97% Roofline==（失效边界：需配合严格数值校验，余弦相似度 > 0.999）。
+
+| 优化任务 | 起点基线 | 耗时 | 实测提升结果 | 精度约束 |
 | --- | --- | --- | --- | --- |
-| Kimi-K3 Gated MLA 算子 | 仅提供架构与编程文档（从零编写） | 28 小时 | 达到 97% Roofline | 余弦相似度 > 0.999 |
-| Kimi-K3 2.8T Prefill | 工程师与 AI Agent 已优化版本 | 30 小时 | 单芯片吞吐提升 14.2%（图注 14.21%） | 余弦相似度 > 0.999 |
-| DeepSeek-V3.1 671B Decode | 已优化基线（C=1 / C=16 / C=256） | 未单列 | 分别提速 27% / 49% / 116% | 各档 KL 散度 <= 0.015 |
-| Kimi KDA Decode 算子 | 工程师优化基线（C=8） | 未单列 | 性能提升 21.25% | 原文未单列数值 |
+| Kimi-K3 Gated MLA | 仅文档（从零编写） | 28 小时 | 达 97% Roofline | 余弦相似度 > 0.999 |
+| Kimi-K3 2.8T Prefill | 专家与 Agent 已优化版 | 30 小时 | 单芯片吞吐 +14.2%（图注 14.21%） | 余弦相似度 > 0.999 |
+| DeepSeek-V3.1 671B Decode | 已优化基线（DeepSeek-V3 系列） | 未单列 | C=1/16/256 提速 +27% / +49% / +116% | KL 散度 <= 0.015 |
+| Kimi KDA Decode | 专家基线（Kimi KDA 解码算子，C=8） | 未单列 | 性能提升 +21.25% | 原文未单列 |
 
-## 工程与产业含义
-
-- 改写非 CUDA 芯片的软件冷启动经济账：新硬件厂商过去最大的商业化壁垒在于针对持续迭代的大模型结构（MLA、KDA、MoE 等）重写算子的工程周期（峰值算力参数之外的瓶颈）；28–30 小时达成近 Roofline 吞吐意味着模型本身正在变成通用的异构编译器助手。
-- 高并发 Decode 增益尤为突出：在 DeepSeek-V3.1 671B 上，提速幅度随并发度从 C=1（27%）、C=16（49%）一路放大到 C=256（116%），直接命中真实线上推理服务的单位成本敏感区。
-- 仍需保持口径审慎：原文未披露所动用的具体 OpenAI 模型名称、自动搜索消耗的算力成本、绝对 tokens/s 基线数值以及 Etched 第一代系统的功耗与量产交付时间表。
-
-本工作台核查：以上全部优化耗时、Roofline 比例、Prefill/Decode 增益与余弦相似度/KL 散度阈值均直接核对自本地归档的 OpenAI 官方博客快照（6,071 字符）。
+高并发 Decode 增益从 C=1（+27%）放大至 C=256（+116%） → 直接压缩线上推理单位成本 → ==非 CUDA 芯片的软件冷启动周期正从月级压缩至小时级==（失效边界：原文未披露所动用 OpenAI 模型版本、搜索算力成本及绝对 tokens/s）。
 
 ---
 
@@ -65,10 +66,10 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
   > Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering. — 原文提取
   > OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours. — 原文提取
 
-归属与范围：已完整读取 OpenAI 官网博客快照全文（6,071 字符，245 行），核对从零构建 Gated MLA（97% Roofline / 28 小时）、Kimi-K3 2.8T Prefill（+14.2% / 14.21%）、DeepSeek-V3.1 671B Decode（C=1/16/256 提速 +27%/+49%/+116%）及 Kimi KDA Decode（C=8 +21.25%）全部量化指标与精度约束。
+归属与范围：已读取本地 OpenAI 官方工程博客全文快照（3,672 bytes），核对全部四组量化结果与余弦相似度/KL 散度精度阈值；未披露所动用的具体 OpenAI 模型名称、算力成本与绝对 tokens/s 基线。
 
 来源缺口：
 
-- `not_disclosed`：原文未披露参与此次算子搜索与验证的 OpenAI 具体模型版本、迭代算力预算、Etched 芯片绝对 tokens/s 吞吐基线以及量产时间表。
+- `not_disclosed`：原文未披露参与算子搜索与验证的 OpenAI 具体模型版本、迭代算力预算、Etched 芯片绝对 tokens/s 基线以及量产交付时间表。
 
 [返回赛道总览](../赛道总览.md#digest-7650aac682a9f036) · [返回导读索引](README.md) · [主体档案库](../entities/README.md)

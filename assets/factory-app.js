@@ -1057,9 +1057,15 @@
     calTooltipEl.style.top = `${topPx.toFixed(0)}px`;
   }
 
+  let onCalForceUnlock = null;
+
   function hideCalPopover(forceUnlock) {
+    const wasLocked = Boolean(state.calLockedDate);
     if (forceUnlock) state.calLockedDate = null;
     if (state.calLockedDate) return;
+    if (forceUnlock && wasLocked && typeof onCalForceUnlock === 'function') {
+      onCalForceUnlock();
+    }
     if (!calTooltipEl) return;
     calTooltipEl.classList.remove('is-locked');
     calTooltipEl.style.display = 'none';
@@ -1440,25 +1446,39 @@
       });
       rect.addEventListener('click', ev => {
         ev.stopPropagation();
-        const sameLocked = state.calLockedDate === dstr;
+        if (state.calLockedDate === dstr) {
+          hideCalPopover(true);
+          return;
+        }
         state.calDate = dstr;
-        state.calLockedDate = sameLocked ? null : dstr;
+        state.calLockedDate = dstr;
         cellsG.querySelectorAll('.wb-cal-cell').forEach(c => {
           c.classList.toggle('is-selected', c.getAttribute('data-cal-date') === dstr);
         });
-        if (state.calLockedDate) {
-          showCalPopover(dstr, rect, true);
-          if (lvl >= 3) triggerOneShotToss('wok_hei');
-          else if (lvl <= 0) setRestScene('deadpan');
-          else setRestScene('simmer');
-        } else {
-          hideCalPopover(true);
-          setRestScene('simmer');
-        }
+        showCalPopover(dstr, rect, true);
+        if (lvl >= 3) triggerOneShotToss('wok_hei');
+        else if (lvl <= 0) setRestScene('deadpan');
+        else setRestScene('simmer');
       });
       cellsG.appendChild(rect);
     });
     calSvgEl.appendChild(cellsG);
+    onCalForceUnlock = () => {
+      const defDate = calMeta.default_date || calMeta.end_date || null;
+      state.calDate = defDate;
+      cellsG.querySelectorAll('.wb-cal-cell').forEach(c => {
+        c.classList.toggle('is-selected', Boolean(defDate) && c.getAttribute('data-cal-date') === defDate);
+      });
+      setRestScene('simmer');
+    };
+    onCalForceUnlock = () => {
+      const defDate = calMeta.default_date || calMeta.end_date || null;
+      state.calDate = defDate;
+      cellsG.querySelectorAll('.wb-cal-cell').forEach(c => {
+        c.classList.toggle('is-selected', Boolean(defDate && c.getAttribute('data-cal-date') === defDate));
+      });
+      setRestScene(getRestMode());
+    };
 
     // Layer 3: Mojo Jojo comic speech bubble ("Mojojojo!") + transparent click hitbox (NO persistent badge)
     const bubbleW = 84;

@@ -883,9 +883,16 @@
 
       if (state.activeTab === 'sandbox') {
         var pr = state.params;
+        function isSandboxDirty() {
+          return Math.abs(state.params.secondPeakBonus - defaultParams.secondPeakBonus) > 1e-6
+            || Math.abs(state.params.sPeak - defaultParams.sPeak) > 1e-6
+            || Math.abs(state.params.sfPeak - defaultParams.sfPeak) > 1e-6
+            || Math.abs(state.params.snrSplit - defaultParams.snrSplit) > 1e-6
+            || Math.abs(state.params.aPeak - defaultParams.aPeak) > 1e-6;
+        }
         body.innerHTML =
           '<div class="sc-cal-box">' +
-          '<div class="sc-cal-head"><span>Narrative 峰值聚合与四象限阈值（Catalyst 触发源不受限）</span><button type="button" class="sc-mini-btn" id="sc-sb-reset">恢复默认参数</button></div>' +
+          '<div class="sc-cal-head"><span>Narrative 峰值聚合与四象限阈值（Catalyst 触发源不受限）</span><button type="button" class="sc-mini-btn" id="sc-sb-reset"' + (isSandboxDirty() ? '' : ' hidden') + '>恢复默认参数</button></div>' +
           '<label class="sc-slider-row"><span>次峰加分 β</span><input type="range" id="sc-sb-bonus" min="0.00" max="0.30" step="0.02" value="' + pr.secondPeakBonus.toFixed(2) + '"><span>' + pr.secondPeakBonus.toFixed(2) + '</span></label>' +
           '<label class="sc-slider-row"><span>S 峰值门槛 I</span><input type="range" id="sc-sb-sp" min="0.55" max="0.90" step="0.02" value="' + pr.sPeak.toFixed(2) + '"><span>' + pr.sPeak.toFixed(2) + '</span></label>' +
           '<label class="sc-slider-row"><span>S-Filter 门槛</span><input type="range" id="sc-sb-sfp" min="0.50" max="0.88" step="0.02" value="' + pr.sfPeak.toFixed(2) + '"><span>' + pr.sfPeak.toFixed(2) + '</span></label>' +
@@ -893,13 +900,17 @@
           '<label class="sc-slider-row"><span>A 峰值门槛 I</span><input type="range" id="sc-sb-ap" min="0.40" max="0.75" step="0.02" value="' + pr.aPeak.toFixed(2) + '"><span>' + pr.aPeak.toFixed(2) + '</span></label>' +
           '</div>';
 
+        var rst = document.getElementById('sc-sb-reset');
         function bindSlider(id, key) {
           var el = document.getElementById(id);
           if (!el) return;
           el.addEventListener('input', function () {
-            state.params[key] = Number(el.value);
+            var v = Number(el.value);
+            state.params[key] = v;
+            if (el.nextElementSibling) el.nextElementSibling.textContent = v.toFixed(2);
+            if (rst) rst.hidden = !isSandboxDirty();
             recomputeAll();
-            renderAll();
+            renderAll(true);
           });
         }
         bindSlider('sc-sb-bonus', 'secondPeakBonus');
@@ -907,7 +918,6 @@
         bindSlider('sc-sb-sfp', 'sfPeak');
         bindSlider('sc-sb-snr', 'snrSplit');
         bindSlider('sc-sb-ap', 'aPeak');
-        var rst = document.getElementById('sc-sb-reset');
         if (rst) {
           rst.addEventListener('click', function () {
             state.params = Object.assign({}, defaultParams);
@@ -1060,12 +1070,18 @@
       });
       var tasteSlider = document.getElementById('sc-taste-slider');
       if (tasteSlider) {
+        tasteSlider.addEventListener('input', function () {
+          if (tasteSlider.nextElementSibling) tasteSlider.nextElementSibling.textContent = Number(tasteSlider.value).toFixed(2);
+        });
         tasteSlider.addEventListener('change', function () {
           setCalibration(key, { taste: Number(tasteSlider.value) });
         });
       }
       var snrSlider = document.getElementById('sc-snr-slider');
       if (snrSlider) {
+        snrSlider.addEventListener('input', function () {
+          if (snrSlider.nextElementSibling) snrSlider.nextElementSibling.textContent = Number(snrSlider.value).toFixed(2);
+        });
         snrSlider.addEventListener('change', function () {
           setCalibration(key, { snr: Number(snrSlider.value) });
         });
@@ -1243,7 +1259,7 @@
       pre.textContent = JSON.stringify(out, null, 2);
     }
 
-    function renderAll() {
+    function renderAll(skipInspector) {
       updateChromeCounts();
       var narStage = document.getElementById('sc-narrative-stage');
       var catStage = document.getElementById('sc-catalyst-stage');
@@ -1264,7 +1280,7 @@
       } else {
         renderCatalystStage(scopedBase);
       }
-      renderInspector();
+      if (!skipInspector) renderInspector();
       renderTable(filtered);
       renderExportBox();
     }

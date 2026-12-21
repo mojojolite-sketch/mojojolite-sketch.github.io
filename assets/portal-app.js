@@ -13,6 +13,7 @@ let activeEntityRole = 'all';
 let activeEntitySort = 'weight';
 let activeChartSector = 'all';
 let chartsPageSize = 12;
+let blogPageSize = 120;
 
 const escHtml = RWCommon.escHtml;
 
@@ -62,8 +63,15 @@ const escHtml = RWCommon.escHtml;
     const catMeta = graph.categoryMeta || {};
     let scale = 1, panX = 0, panY = 0, dragging = false, startX = 0, startY = 0, moved = false, curNodeId = null;
 
+    const resetZoomBtn = stageEl.querySelector('[data-map-zoom="reset"]');
+    function syncZoomReset() {
+      if (!resetZoomBtn) return;
+      const dirty = Math.abs(scale - 1) > 0.001 || panX !== 0 || panY !== 0 || Boolean(curNodeId);
+      resetZoomBtn.style.display = dirty ? '' : 'none';
+    }
     function applyTransform() {
       svgStage.style.transform = 'translate(' + panX + 'px,' + panY + 'px) scale(' + scale + ')';
+      syncZoomReset();
     }
     function applyHighlight(nodeId) {
       const nd = nodeId ? nodesMap[nodeId] : null;
@@ -88,10 +96,12 @@ const escHtml = RWCommon.escHtml;
         curNodeId = null;
         applyHighlight(null);
         setPortalRailInspect(false);
+        syncZoomReset();
         return;
       }
       curNodeId = nodeId;
       applyHighlight(nodeId);
+      syncZoomReset();
       const cat = catMeta[nd.category] || { label: '核心节点' };
       const detHtml = (nd.details || []).map(d =>
         '<div class="pnp-det-item"><div class="pnp-det-head">' + escHtml(d.heading) + '</div><p class="pnp-det-body">' + escHtml(d.text) + '</p></div>'
@@ -199,6 +209,7 @@ const escHtml = RWCommon.escHtml;
         applyTransform();
       });
     });
+    syncZoomReset();
   }
 
   function renderStage(idx) {
@@ -224,7 +235,7 @@ const escHtml = RWCommon.escHtml;
         + '<div class="stage-ctrl-group">'
         + '<button type="button" class="stage-ctrl-btn" data-map-zoom="-" aria-label="缩小图谱">−</button>'
         + '<button type="button" class="stage-ctrl-btn" data-map-zoom="+" aria-label="放大图谱">+</button>'
-        + '<button type="button" class="stage-ctrl-btn" data-map-zoom="reset">重置</button>'
+        + '<button type="button" class="stage-ctrl-btn" data-map-zoom="reset" style="display:none;">重置</button>'
         + '<a href="' + escHtml(s.mapUrl) + '">完整图谱 ↗</a>'
         + '</div></div>'
         + '</div>'
@@ -355,12 +366,15 @@ function renderPortalLivingPlate(c) {
 
 function renderArchive() {
   const q = qInput ? qInput.value.trim().toLowerCase() : '';
+  const hasActiveArchiveFilter = Boolean(q)
+    || (activeKind === 'charts' && activeChartSector !== 'all')
+    || (activeKind === 'entity' && (activeEntityRole !== 'all' || activeEntitySort !== 'weight'));
   if (!q && activeKind === 'recommended') {
     clearBtn.style.display = 'none';
     resultsEl.innerHTML = '<table class="res-table"><tbody>' + RECS.map(item => rowHtml(item, item.summary, false)).join('') + '</tbody></table>';
     return;
   }
-  clearBtn.style.display = 'inline-block';
+  clearBtn.style.display = hasActiveArchiveFilter ? 'inline-block' : 'none';
 
   if (activeKind === 'charts') {
     const qMatched = PORTAL_CHARTS.filter(c =>
@@ -487,12 +501,23 @@ function renderArchive() {
     resultsEl.innerHTML = '<p class="archive-empty-note">没有匹配条目。换一个公司、人物或技术关键词再试。</p>';
     return;
   }
-  const cap = activeKind === 'blog' ? 120 : 80;
+  const cap = activeKind === 'blog' ? blogPageSize : 80;
+  const moreBlogsHtml = (activeKind === 'blog' && filtered.length > cap)
+    ? `<div class="charts-more-bar"><button type="button" class="ent-role-btn" id="blogs-load-more">展开更多导读（已显示 ${cap} / 共 ${filtered.length} 条） ↓</button></div>`
+    : (filtered.length > cap ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>` : '');
   resultsEl.innerHTML = '<table class="res-table"><tbody>' + filtered.slice(0, cap).map(item => rowHtml(item, fmtSummary(item.summary, 96))).join('') + '</tbody></table>'
-    + (filtered.length > cap ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>` : '');
+    + moreBlogsHtml;
+  resultsEl.querySelector('#blogs-load-more')?.addEventListener('click', () => {
+    blogPageSize += 120;
+    renderArchive();
+  });
 }
 
-qInput?.addEventListener('input', renderArchive);
+qInput?.addEventListener('input', () => {
+  blogPageSize = 120;
+  chartsPageSize = 12;
+  renderArchive();
+});
 for (const btn of document.querySelectorAll('#archive-pills button[data-kind]')) {
   btn.addEventListener('click', () => {
     const k = btn.getAttribute('data-kind');
@@ -502,6 +527,7 @@ for (const btn of document.querySelectorAll('#archive-pills button[data-kind]'))
       activeEntitySort = 'weight';
       activeChartSector = 'all';
       chartsPageSize = 12;
+      blogPageSize = 120;
       if (qInput) qInput.value = '';
       document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'recommended'));
       renderArchive();

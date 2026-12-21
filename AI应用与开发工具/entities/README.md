@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 90 | 68 | 56 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 124 | 241 | 89 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 8 | 24 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -314,7 +314,7 @@
 | Stably AI | [Official Site](https://stably.ai/)、[GitHub](https://github.com/stablyai) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) +2 | 2 | 3 | 5 | Stably AI 母公司官网（YC W22） Stably AI GitHub 官方组织 | [查看档案](companies/Stably%20AI.md) |
 | Stably AI (Orca) | [Official Site](https://orca.dev/) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) +3 | 2 | 4 | 5 | Stably AI 旗下 Orca 官网 | [查看档案](companies/Stably%20AI%20%28Orca%29.md) |
 | Stoke Space | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Stoke%20Space.md) |
-| Stripe | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Stripe.md) |
+| Stripe | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Stripe.md) |
 | Stripe Developers | [website](https://stripe.dev/) | [Meet Stripe's Knowledge AI Platform](https://stripe.dev/blog/meet-stripes-knowledge-ai-platform) | 1 | 1 | 3 | — | [查看档案](companies/Stripe%20Developers.md) |
 | Super Rad Company | [Official Site](https://superrad.company/) | [Microsandbox — Open-Source MicroVM Sandboxes …](https://microsandbox.dev/) | 1 | 1 | 3 | Y Combinator 孵化公司，开发开源项目 Microsandbox | [查看档案](companies/Super%20Rad%20Company.md) |
 | Surrogate Models | [Official Website](https://surrogatemodels.com/) | [BeyondMath opens Physics Factory to everyone](https://surrogatemodels.com/news/beyondmath-physics-factory) | 1 | 1 | 3 | 非商业化行业跟踪网站，系统编目物理代理模型动态、论文与公开数据集。 | [查看档案](companies/Surrogate%20Models.md) |
@@ -342,7 +342,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +16 | 12 | 17 | 19 | — | [查看档案](funds/a16z.md) |
-| a16z News | [Substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +1 | 2 | 2 | 10 | — | [查看档案](funds/a16z%20News.md) |
+| a16z News | [substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +2 | 3 | 3 | 12 | — | [查看档案](funds/a16z%20News.md) |
 | Basis Set Ventures | [机构官网](https://www.basisset.ventures/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 专注于AI、自动化与开发者基础设施的早期风投基金。 • 早期投资Tigris Data并参与其2500万美元Series A轮融资。 | [查看档案](funds/Basis%20Set%20Ventures.md) |
 | David George | [Official Site](https://a16z.com/author/david-george/) | [There are only two paths left for software](https://a16z.com/there-are-only-two-paths-left-for-software/) | 1 | 1 | 2 | State of Markets 系列及 Software Two Paths 原文作者。 | [查看档案](funds/David%20George.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Hercules raises \$41M Series A led by General …](https://hercules.app/blog/series-a) | 1 | 1 | 2 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |

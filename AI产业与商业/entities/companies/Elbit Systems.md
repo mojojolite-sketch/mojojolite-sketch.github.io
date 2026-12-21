@@ -19,7 +19,7 @@ Elbit Systems Ltd.（NASDAQ/TASE: ESLT）是以色列大型防务电子与精确
 
 ### [Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包](../../blogs/Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md)
 
-2026-12-17 · 来源：Elbit Systems Ltd. (SEC 6-K Exhibit 1) · 状态：待补一手材料
+2026-12-17 · 来源：Elbit Systems Ltd. (SEC 6-K Exhibit 1) · 状态：有来源缺口
 
 [单篇导读（blogs/）](../../blogs/Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md) · [微信原件](../../../../raw/97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c) · 固定版本 `digest-material-97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c@1`
 
@@ -33,6 +33,5 @@ Elbit Systems Ltd.（NASDAQ/TASE: ESLT）是以色列大型防务电子与精确
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
 - `not_disclosed`：公告未披露德国本地导弹生产线的资本开支规模、投产爬坡时间表以及两份合同的年度交付与收入确认曲线。（关联：[《Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包》](../../blogs/Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md)）
-- `unavailable`：一手获取失败：ELBIT SYSTEMS LTD (ESLT) (6-K Exhibit 1) — German Armed Forces Missile Contracts (ValueError) [线索](https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm)（关联：[《Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包》](../../blogs/Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md)）
 
-- [《Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包》](../../blogs/Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md)：已完整读取 SEC 6-K Exhibit 1 新闻稿全文（10,888 字符），核对约 \$4.915B（€4.490B）双合同结构、4 年期政府间 \$955M 与 10 年期 Diehl Defence \$3.96B 订单、EuroPULS 与 EXTRA 射程（150 km）参数及 Q3 2026 在手订单 \$33.0B 基线。
+- [《Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包》](../../blogs/Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md)：已读取本地 SEC 6-K Ex 1 文本（11,085 bytes），核对 \$955M 政府间 4 年期合同与 \$3.96B Diehl Defence 10 年期首单、150 km 射程及 Q3 2026 在手订单 \$33.0B 基线；未披露德国生产线资本开支。

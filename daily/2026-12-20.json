@@ -34,7 +34,7 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DeepSeek%20%E5%BC%80%E6%BA%90%20TileKernels%EF%BC%9A%E5%9F%BA%E4%BA%8E%20TileLang%20%E7%BB%9F%E4%B8%80%E9%80%82%E9%85%8D%20NVIDIA%20%E4%B8%8E%E6%98%87%E8%85%BE%E7%9A%84%E9%AB%98%E6%80%A7%E8%83%BD%E7%AE%97%E5%AD%90%E5%BA%93.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "DeepSeek 将内部训练与推理使用的高性能算子统一迁移到 TileLang（deepseek-ai/TileKernels），并在同一套 Python API 下实现 NVIDIA SM90/SM100 与华为 Ascend 950 双后端运行时自动路由",
+      "takeaway": "GitHub 仓库更新：A kernel library written in tilelang (Stars: 2128, Language: Python)",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.82
     },
@@ -52,7 +52,7 @@
       "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md",
       "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "AI 模型已能对训练数据中从未出现过的异构芯片架构（Etched）开展零样本算子开发与实测闭环调优，把过去需要数周至数月的新硬件软件适配周期压缩至约 28–30 小时",
+      "takeaway": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "action_label": "Site 导读 + W 档案",
       "triage_score": 0.82
     },
@@ -242,7 +242,7 @@
     {
       "sector": "分布式计算",
       "source": "OpenAI",
-      "metric_text": "AI 模型已能对训练数据中从未出现过的异构芯片架构（Etched）开展零样本算子开发与实测闭环调优，把过去需要数周至数月的新硬件软件适配周期压缩至约 28–30 小时",
+      "metric_text": "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "url": "https://openai.com/index/faster-inference-with-etched"
     }
   ],
@@ -338,7 +338,7 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=DeepSeek%20%E5%BC%80%E6%BA%90%20TileKernels%EF%BC%9A%E5%9F%BA%E4%BA%8E%20TileLang%20%E7%BB%9F%E4%B8%80%E9%80%82%E9%85%8D%20NVIDIA%20%E4%B8%8E%E6%98%87%E8%85%BE%E7%9A%84%E9%AB%98%E6%80%A7%E8%83%BD%E7%AE%97%E5%AD%90%E5%BA%93.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "DeepSeek 将内部训练与推理使用的高性能算子统一迁移到 TileLang（deepseek-ai/TileKernels），并在同一套 Python API 下实现 NVIDIA SM90/SM100 与华为 Ascend 950 双后端运行时自动路由",
+        "takeaway": "GitHub 仓库更新：A kernel library written in tilelang (Stars: 2128, Language: Python)",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.82
       },
@@ -356,7 +356,7 @@
         "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md",
         "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "AI 模型已能对训练数据中从未出现过的异构芯片架构（Etched）开展零样本算子开发与实测闭环调优，把过去需要数周至数月的新硬件软件适配周期压缩至约 28–30 小时",
+        "takeaway": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
         "action_label": "Site 导读 + W 档案",
         "triage_score": 0.82
       },

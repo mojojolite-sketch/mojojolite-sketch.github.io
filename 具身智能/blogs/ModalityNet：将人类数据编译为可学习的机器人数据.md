@@ -27,10 +27,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 [本地原件归档](../../../raw/ab453c5ec40e394f5be028fe1e40e7ddf2103b7f15da8778e9a5186618cfbe40) · 固定材料版本 `digest-material-ab453c5ec40e394f5be028fe1e40e7ddf2103b7f15da8778e9a5186618cfbe40@1` · [一手原站](https://modalitynet.com/)
 
 ## 观点
-
-- 观点：诺亦腾机器人（Noitom Robotics）的 ModalityNet 与 World Compiler 切中了 2026 年具身数据采购的真矛盾——瓶颈已从“采不到视频”转向“无法低成本验证哪些小时数能真正降低 VLA/WAM 损失并跨本体映射”；先用万平米动捕基地筑造 HiPHI 真值底座再向便携头显编译的逻辑自洽，但商业溢价仍待 World Compiler 荒野独立评测与客户真实算力预算兑现。
-- 定义：ModalityNet 与 World Compiler 是诺亦腾推进的具身多模态数据基础设施，先以高精度动捕基地验证数据可学习性（Learnability），再借助人体先验将便携设备稀疏信号编译为全模态物理真值。
-- 背景与归属：整理自 2026-07-20 对诺亦腾创始人戴若犁的专访，并结合 2026-08-18 官方 Episode 3（`arXiv:2608.16222`）开源进展对账；受访人为商业数据供应商创始人，须区隔开源实证与产能宣讲。
+- 观点：诺亦腾机器人 ModalityNet 与 World Compiler 切中具身数据采购真矛盾——瓶颈已转向低成本验证哪些小时数真能降低 VLA/WAM 损失并跨本体映射。万平米动捕基地筑造 HiPHI 真值底座再向便携头显编译逻辑自洽，但商业溢价仍待荒野独立评测兑现。
+- 定义：先以高精度动捕验证可学习性（Learnability），再借人体先验将便携稀疏输入编译为全模态真值的具身数据基础设施。
+- 背景与归属：综合 2026-07-20 创始人戴若犁专访与 2026-08-18 Episode 3（`arXiv:2608.16222`）开源进展；受访方系商业供应商，须区分开源实证与产能宣讲。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.4 · 比如，NVIDIA最近发布的两个模型，SONIC](assets/auto_pdf_ab453c5e_p4.webp)
@@ -38,29 +37,24 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 ![原论文 p.17 · “具身数据公司本质上是在蒸馏物理世界和人类的能力，它的价值在于通过将各类传感器采集到的物理世](assets/auto_pdf_ab453c5e_p17.webp)
 <!-- primary-visual-gallery:end -->
 
-## 验证前置机制、三层硬件轴线与 World Compiler
+## 验证前置与三层采集体系
 
-- “1/20 开源验证、19/20 商业变现”：针对纯原始人类视频外包（约 200 元/小时毛利见底且模型成功率常卡在 40%）引发的 4–6 个月交付扯皮，诺亦腾保留约百人团队（含 20+ 算法研究员），切出 1/100 至 1/10 资产先行微调 VLA、VPP 与 WAM，以可量化 Learnability 取代小时数作验收锚点。
-- 模态权重排序为 Vision > Tactile > Whole-body Pose > Hand Pose（接触阶段可依柔性顺应微调，不必盲目堆手部毫米精度）。
-- 三层采集硬件体系：全身动捕矩阵 HiPHI-MOV 落于深圳龙华约 10,000 平米基地（多套 20 m × 20 m 场地），借 FrameNet 语义动词与 LLM 生成脚本，以光惯磁混合动捕输出 BVH、21 处末端 6-DoF SMPL-X 及标定 Object Mesh/Trajectory。
-- 近身交互舱 HiPHI-OM 为 3 m × 3 m 高密度舱（造价近大场馆级），集成亚毫米光惯磁、重耐用量程的柔性触觉、RGB-D、空间音频与温度；荒野便携设备 ITW/ITW+ 与 Ego Vision Plus 配双 210° 鱼眼相机与 4 颗全局快门黑白 VSLAM 传感器实现全天续航。
-- World Compiler 退化回溯验证：先以全模态 HiPHI 真值训练基于 Human Prior 与三维前馈几何模型（对标 VGGT）的时空补全编译器；验证时故意遮蔽 HiPHI 深度或关节通道以模拟 ITW+ 稀疏输入，校验还原误差并同步完成多构型 Retargeting（区隔仅输出单模态身体位姿、服务 SONIC 的 Bones Studio）。
+- 验收锚点切换：针对纯原始视频外包（~200 元/小时毛利见底、下游成功率常卡 40%）带来的 4–6 个月扯皮，团队（约百人，含 20+ 算法研究员）切出 1/100 至 1/10 资产先行微调 VLA、VPP 与 WAM，提出「1/20 开源验证、19/20 商业变现」。模态权重排位为 Vision > Tactile > Whole-body Pose > Hand Pose。
+- 三层硬件：全身基地 HiPHI-MOV 落于深圳龙华约 10,000 m²（多套 20 m × 20 m 场地），光惯磁混合输出 BVH、21 处 6-DoF SMPL-X 与物体网格；近身舱 HiPHI-OM 为 3 m × 3 m，集成触觉、RGB-D、空间音频与温度；荒野设备 ITW/ITW+ 与 Ego Vision Plus 配双 210° 鱼眼与 4 颗 VSLAM 相机。
+- World Compiler 退化校验：以 HiPHI 真值训练人体先验与三维前馈几何模型（对标 VGGT），测试时故意遮蔽深度或关节模拟稀疏输入，校验还原误差并完成多构型 Retargeting。
 
-## Episode 3 实证核查与商业数采路线横评
+## Episode 3 实证与四条商业路线
 
-- HiPHI 开源兑现与物理清洁度：2026-08-18 Episode 3（`arXiv:2608.16222`）在 Hugging Face 开源 617.5 小时（200.1M 帧 @ 90 Hz、132 名演员、215 GB；含 308.7h 原始镜像扩增、371.8h 纯全身与 245.7h/39.8% 覆盖 40 件 0.45–6.25 kg 物体的 HOI 交互、46.3% 长尾复杂动作）。
-- 实测网格占用率 1,443/1,620 胜出 BONES-SEED（1,114/1,438），P95 地面穿透 8 mm、悬空率 0.015%、漂移 64 mm/s；HOI 非穿模率 98.1% 与近地贴合率 95.7% 远超 HIMO（79.0%）与 OMOMO（50.4%）。
-- 在 3h 至 300h 数据扩增实验中，引入该语料使 Unitree G1 控制策略在 AMASS、BONES-SEED、Motion-X++ 与 LAFAN1 四个基准上的 MPJPE 均呈单调下降。
-- 四条商业数采路线定位：诺亦腾押注重资产动捕底座向荒野编译溢出；Maxinsights（MaxSLAM 4.24 mm、融资 \$30M、宣称交付 150 万h）强在海外直营交付但承压于客户自建；By Crux / Eidon AI 复盘揭示单目 \$5/h 已难变现、高保真触觉定价 \$100–\$120/h；Pico 4 Ultra / EgoScale 等现成头显起量快，但缺高精先验时常卡在 40% 上限。
-- 行业痛点与可学习性前置验证：针对传统纯原始视频外包约 200 元/小时毛利见底、且交付 4–6 个月后因瑕疵导致下游模型 Loss 停滞与成功率卡在 40% 的后验扯皮，诺亦腾保留约百人团队（含 20 余名算法研究员），切出 1/100 至 1/10 资产先行微调 VLA、VPP 与 World Action Models（WAM），以可学习性（Learnability）替代单纯小时数作为验收锚点。
-- 模态工程排位与开源兑现：创始人戴若犁提出 Vision > Tactile > Whole-body Pose > Hand Pose 的权重排序，认为接触阶段依赖柔性触觉与物理顺应，不必盲目堆砌手部毫米级绝对位姿。
-- 2026 年 8 月 Episode 3（arXiv:2608.16222）在 Hugging Face 开源 617.5 小时 HiPHI-MOV（200.1M 帧 @ 90 Hz、132 名演员、215 GB）及 245.7 小时 HOI 数据，兑现了 7 月开源承诺。
+- 开源质量兑现（`arXiv:2608.16222`）：Hugging Face 释放 617.5 小时（200.1M 帧 @ 90 Hz、132 演员、215 GB；含 371.8h 纯全身与 245.7h 覆盖 40 件 0.45–6.25 kg 物体的 HOI）。网格占用 1,443/1,620 优于 BONES-SEED（1,114/1,438）；P95 地面穿透 8 mm、悬空率 0.015%、漂移 64 mm/s；HOI 非穿模率 98.1%、贴合率 95.7%（远高于 HIMO 79.0% 与 OMOMO 50.4%）。3h 至 300h 扩增令 Unitree G1 在四个基准上 MPJPE 单调下降。
+- 四条商业路线：诺亦腾重资产动捕向荒野编译溢出；Maxinsights（MaxSLAM 4.24 mm、融资 \$30M、交付 150 万h）强在海外直营但面临客户自建；By Crux / Eidon AI 揭示单目 \$5/h 难变现、触觉定价 \$100–\$120/h；Pico 4 Ultra / EgoScale 起量快但缺先验易卡 40%。
 
-## 交叉核查与口径边界
+## 核查边界
 
-- 本工作台核查确认：617.5h HiPHI 开源质量指标过硬，但“仿真跟踪 MPJPE 降低”不等同于复杂真机灵巧操作成功率；且访谈所称 8,000+h 内部库与“百万/千万小时海外问询”缺第三方审计，戴若犁亦坦承市场缺乏消化千万小时数据的 GPU 算力。
-- 截至 Episode 3，官方尚未释出 HiPHI-OM 开源包及 ITW+ 荒野数据经 World Compiler 补全后的开源评测集与真机消融表。
-- 本工作台推断：万平米基地 Capex 沉重，编译器能否在独立荒野设备上守住误差并赢得客户真金白银买单，仍是 2026–2027 年关键试金石。
+- 本工作台核查确认：仿真 MPJPE 降低不等同复杂真机灵巧成功率；访谈所称 8,000+h 内部库与千万小时问询缺第三方审计，戴若犁亦坦承行业缺乏消化千万小时数据的算力。
+- 截至 Episode 3 尚未释出 HiPHI-OM 开源包及 ITW+ 经编译器补全的开源评测集与真机消融。
+- 本工作台推断：基地 Capex 沉重，编译器能否在独立荒野设备上守住误差并赢得付费仍是 2026–2027 年试金石。
+
+- 数据集基准与合规管线（本工作台核查）：Episode 3 报告（arXiv:2608.16222）在 AMASS、BONES-SEED、Motion-X++ 与 LAFAN1 四个 DATASETS 基准上完成 Alignment、Annotation 与 Compatibility Assessment，并配套 Compliance Pipeline 以保障大规模人体动作数据的授权与物理一致性。
 
 ---
 

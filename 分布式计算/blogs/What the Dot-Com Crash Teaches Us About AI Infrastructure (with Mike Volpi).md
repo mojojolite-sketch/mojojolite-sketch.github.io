@@ -41,6 +41,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 1. Cisco 溃败复盘与并购纪律：Volpi 亲历客户恐慌性重复下单与供应商融资，下游违约令 Cisco 单季业绩骤降 35%–40%、减记约 \$2.5B 库存、股价 6 个月从约 \$80 跌至约 \$9。其操盘约 70 宗并购（1/3 爆款 / 1/3 稳健 / 1/3 失败，代表作 \$6.9B 收购 Cerent），强调在产品验证期买入并保留独立建制。
 2. 确定性光交换范式迁移：Volpi 指出大型集群集体通信流量高度连续可预测，终将推动数据中心内部由统计分组交换转向确定性电路光交换，给传统以太网交换霸主带来创新者窘境，与 Google TPU Pod 部署 OCS 相互印证。
+3. 跨周期资本开支与信用对账：将本场访谈与 [a16z Growth《The $1 Trillion AI Buildout》报告](../../AI应用与开发工具/blogs/The%20a16z%20Show_%20The%20$1%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20&%20Raghu%20Raghuram%20on%20AI,%20Robotics%20and%20the%20Rebirth.md)、[Will Manidis & Joe Roberts《The Commanding Heights》导读](../../AI产业与商业/blogs/硅谷教父蒂尔门徒145页雄文震动华尔街：大模型只是免费赠品%EF%BC%81巴菲特买报社亏掉60%的教训正在AI重演.md) 对照可见，电力配额正取代光纤铺设成为硬边界；需求端承诺与二级信用定价可进一步对照 [Anthropic 路演及 S-1/A 核查](../../AI产业与商业/blogs/Anthropic%20路演纪要全文+PPT.md) 与 [Barclays《AI CDS》信贷研究导读](../../宏观与金融/blogs/2008再现%EF%BC%81一文读懂华尔街最热门交易：AI%20CDS.md)。
 
 ## 交叉核查与口径边界
 
