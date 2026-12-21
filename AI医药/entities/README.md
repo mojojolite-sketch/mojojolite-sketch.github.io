@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 12 | 7 | 7 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 42 | 45 | 22 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 42 | 44 | 21 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 7 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 10 | 12 | 5 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -82,7 +82,7 @@
 | Emerald Cloud Lab | [公司官网](https://www.emeraldcloudlab.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 远程云实验室先驱，开发SLL符号实验室语言接入200+台仪器；因重资产自建实验室高折旧与低满载率于2024年关闭南旧金山实验室，转向为药企输… | [查看档案](companies/Emerald%20Cloud%20Lab.md) |
 | Exact Sciences | [公司官网](https://www.exactsciences.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) | 1 | 1 | 2 | 全球结直肠癌无创早筛龙头（核心产品Cologuard及二代Cologuard Plus，2026年3月被雅培Abbott并购）；BLUE-C… | [查看档案](companies/Exact%20Sciences.md) |
 | Generate Biomedicines | [公司官网](https://generatebiomedicines.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | Generate:Biomedicines（NASDAQ: GENB），Flagship Pioneering孵化的生成式AI大分子药物公司… | [查看档案](companies/Generate%20Biomedicines.md) |
-| GRAIL | [公司官网](https://grail.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +3 | 4 | 4 | 2 | — | [查看档案](companies/GRAIL.md) |
+| GRAIL | [公司官网](https://grail.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +2 | 3 | 3 | 2 | — | [查看档案](companies/GRAIL.md) |
 | Guardant Health | [Web](https://guardanthealth.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +2 | 3 | 3 | 5 | — | [查看档案](companies/Guardant%20Health.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/)、[Official Website](https://www.insitro.com/)、[Official Website](https://www.insitro.com/publications-press/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) +5 | 1 | 6 | 3 | insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单 | [查看档案](companies/insitro.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [A pooled Cell Painting CRISPR screening platf…](https://www.nature.com/articles/s41467-025-66778-6) +1 | 1 | 2 | 3 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |

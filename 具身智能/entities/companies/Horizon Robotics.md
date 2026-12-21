@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：官方代码与项目入口
 - 关联账号与官方入口：
-  - github（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1`
+  - github（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1` — 官方代码与项目入口
   - web（Horizon Robotics）：[机构／作者主页](https://www.horizon.auto/) · 登记对象 `digest-publisher-e83ce7bc5a68294c63f220d5`
 
 <!-- curated-profile:begin -->
@@ -43,6 +43,19 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [HWM-0 技术报告：以统一世界动作建模扩展机器人通用学习](../../blogs/HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md)
+
+2026-12-15 · 来源：Horizon Robotics World Model Team (arXiv) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md) · [微信原件](../../../../raw/15d8601ca23f7f6cbb7d3b019f1f89a4821071dd7099ad97201dc00210a30c83) · 固定版本 `digest-material-15d8601ca23f7f6cbb7d3b019f1f89a4821071dd7099ad97201dc00210a30c83@1`
+
+> 【信源巡检核心摘要】 Building generalist robots requires learning from diverse world experience beyond robot demonstrations.
+
+关联一手材料：
+
+- HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling（Horizon Robotics World Model Team）· [原站](https://arxiv.org/abs/2612.24933v1) · [本地原件](../../../../raw/25c5e3c391ccec4a5079c3539ec9f91b661c63feadf9d2a3e4ab4f17216d004b) · 版本 `digest-material-25c5e3c391ccec4a5079c3539ec9f91b661c63feadf9d2a3e4ab4f17216d004b@1`
+  > HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling Horizon Robotics World Model Team Building generalist robots requires learning from diverse world experience beyond robot demonstra- tions. — PDF p.1
 
 ### [逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)
 
@@ -115,12 +128,15 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `pending_verification`：HWM-0 在 Mind2Act World 的组合推理执行子项（Mind2Act）成功率仅 9.73%，在 RoboDojo 的 Generalization 与 Precision 子类仍落后领先策略，报告未给出针对灵巧手与人形全身控制的实机验证数据。（关联：[《HWM-0 技术报告：以统一世界动作建模扩展机器人通用学习》](../../blogs/HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md)）
+- `not_disclosed`：报告未披露预训练与中训练总算力卡时、训练成本以及 7.248B 模型在端侧或边缘机器人硬件上的闭环推理延迟与帧率预算。（关联：[《HWM-0 技术报告：以统一世界动作建模扩展机器人通用学习》](../../blogs/HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md)）
 - `not_disclosed`：逻辑起源本轮天使轮的具体融资金额、投后估值、四家产业方各自出资份额，以及切换工业工位后工程师人数与调试天数的量化缩减对比数据均未公开披露。（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
 - `not_disclosed`：逻辑起源于RoboDojo榜单提交的Logic-S0.5目前仅有42项仿真任务成绩（48.40分 / 42.35%成功率），对应的18项真机评测任务（RoboDojo-RealEval）实测成绩尚未公布。 [线索](https://robodojo-benchmark.com/)（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
 - `unavailable`：一手获取失败：LogicOrigin 逻辑起源官方网站（产品路线与公司主页） (ValueError) [线索](https://logicorigin.com/)（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
 - `unavailable`：一手获取失败：RoboDojo: A Unified Sim-and-Real Benchmark (Logic-S0.5 Leaderboard Submission) (ValueError) [线索](https://robodojo-benchmark.com/)（关联：[《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)）
 - `not_disclosed`：GitHub 仓库未公开 2026-10-22 当次更新的结构化 Release Notes，亦未披露更长程铰接/柔性体任务路线图及大规模合成数据的算力成本。（关联：[《HorizonRobotics/RoboOrchardSim（地平线 RoboOrchard 具身仿真套件与 InstructMove 基准开源库）》](../../blogs/HorizonRobotics_RoboOrchardSim%EF%BC%88%E5%9C%B0%E5%B9%B3%E7%BA%BF%20RoboOrchard%20%E5%85%B7%E8%BA%AB%E4%BB%BF%E7%9C%9F%E5%A5%97%E4%BB%B6%E4%B8%8E%20InstructMove%20%E5%9F%BA%E5%87%86%E5%BC%80%E6%BA%90%E5%BA%93%EF%BC%89.md)）
 
+- [《HWM-0 技术报告：以统一世界动作建模扩展机器人通用学习》](../../blogs/HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md)：已读取本地 51 页 arXiv PDF 快照全文（13,370,555 bytes，164,917 字符），覆盖模型架构（Table 18）、108,155.40 小时多源语料（Table 1）、八项仿真基准汇总（Figure 5 / Tables 2–11）与第 5 节局限性讨论。部分子任务明细与真实世界长程失败分布仍在报告附录与后续评估中持续披露。
 - [《逻辑起源超亿元天使轮融资与具身端侧代码生成架构（含 Epona 世界模型与 Kosmo 空间引擎参考）》](../../blogs/%E5%9B%9B%E5%AE%B6%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E8%B6%85%E4%BA%BF%E5%85%83%E6%8A%BC%E6%B3%A8%EF%BC%8C%E6%89%93%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%89%A9%E7%90%86%20Claude%20Code%E2%80%9D.md)：已交叉核查逻辑起源（上海灵知机器人有限公司）2026年12月10日超亿元天使轮融资及System 1.5+System 0.5架构公开披露、RoboDojo基准榜单Logic-S0.5成绩、禾赛科技2026年Q3财报与Kosmo发布会官网信息、地平线Epona（arXiv:2506.24113）论文及余凯Wintel战略表态、阳光电源2024年12月深交所GDR问询回复与华测导航光伏放样方案，补充合并14位地平线系核心人才创业、InfiniSplat v2/v3对标Atlas、OLATverse入围CVPR 2026最佳论文候选与System 0.5状态回传机制，并完成LogicOrigin System 1.5与库内TypeSafe Jev的跨文档对照。
 - [《HorizonRobotics/RoboOrchardSim（地平线 RoboOrchard 具身仿真套件与 InstructMove 基准开源库）》](../../blogs/HorizonRobotics_RoboOrchardSim%EF%BC%88%E5%9C%B0%E5%B9%B3%E7%BA%BF%20RoboOrchard%20%E5%85%B7%E8%BA%AB%E4%BB%BF%E7%9C%9F%E5%A5%97%E4%BB%B6%E4%B8%8E%20InstructMove%20%E5%9F%BA%E5%87%86%E5%BC%80%E6%BA%90%E5%BA%93%EF%BC%89.md)：已穿透核查 GitHub 上游仓库 HorizonRobotics/RoboOrchardSim、Hugging Face 资产数据集 HorizonRobotics/robo\_orchard\_sim\_assets、上游 arXiv 论文（2608.22990，2026-08-24 提交）及地平线官方技术解读（2026-09-23），确认该仓库以 Apache-2.0 协议开源，采用 Python 3.11 + Isaac Sim 5.1.0 + Isaac Lab + cuRobo v0.7.6 技术栈，承载 InstructMove 指令跟随评测基准与 MCAP 专家轨迹合成管线。
 - [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。

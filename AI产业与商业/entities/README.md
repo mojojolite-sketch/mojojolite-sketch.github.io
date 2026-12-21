@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 53 | 44 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 75 | 111 | 85 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 76 | 111 | 86 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 21 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -159,6 +159,7 @@
 | CyberArk | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/CyberArk.md) |
 | DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | eBay | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/eBay.md) |
+| Elbit Systems | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Elbit%20Systems.md) |
 | Elorian | [机构官网](https://elorian.ai/) | [Read on the Elorian blog →](https://elorian.ai/blog/introducing-glimpse) | 1 | 1 | 0 | — | [查看档案](companies/Elorian.md) |
 | Eventbrite | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Eventbrite.md) |
 | Facebook | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Facebook.md) |

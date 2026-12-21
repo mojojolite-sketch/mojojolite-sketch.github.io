@@ -15,7 +15,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Anthropic](../companies/Anthropic.md) · 任职 / 隶属 · Head of Engineering, Claude Platform（rule_verified/verified）
-- → [Stripe](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Stripe.md) · 任职 / 隶属 · Engineering Manager (Stripe Capital / Accounts API)（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Stripe](../companies/Stripe.md) · 任职 / 隶属 · Engineering Manager (Stripe Capital / Accounts API)（曾任） [已离任/曾任]（rule_verified/verified）
 - → [Betterment](../companies/Betterment.md) · 任职 / 隶属 · Software Engineer & Engineering Manager (401k)（曾任） [已离任/曾任]（rule_verified/verified）
 
 
