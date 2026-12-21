@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Dassault Systèmes](../companies/Dassault%20Syst%C3%A8mes.md) · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
-- ← UC Berkeley · 合作 / 联合研发 · VABAR · joint\_research（rule_verified/verified）
+- ← [UC Berkeley](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/UC%20Berkeley.md) · 合作 / 联合研发 · VABAR · joint\_research（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-06..至今]（rule_verified/verified）
 - → [PhysicsX](../companies/PhysicsX.md) · 投资 / 领投 [2025-06-01..至今]（rule_verified/verified）
 - → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）

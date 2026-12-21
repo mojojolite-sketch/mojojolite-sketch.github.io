@@ -21,7 +21,7 @@
 - → Mila · 合作 / 联合研发 · Stop Regressing (arXiv:2403.03950)（rule_verified/verified）
 - ← Jesse Farebrother · 任职 / 隶属 · Researcher / Co-first author（rule_verified/verified）
 - ← [Joel Z. Leibo](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Joel%20Z.%20Leibo.md) · 任职 / 隶属 · Research Scientist（rule_verified/verified）
-- → UC Berkeley · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 合作 / 联合研发 · 联合发布主动式AI综述 [2025-05-21..至今]（rule_verified/verified）
 - ← [Oriol Vinyals](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Oriol%20Vinyals.md) · 任职 / 隶属 · VP of Research / AlphaStar Lead / Gemini Technical Lead（曾任） [已离任/曾任 · 截止 2026-08-05]（rule_verified/verified）
 - → [Northwestern University](../labs/Northwestern%20University.md) · 合作 / 联合研发 [2026-10-09..至今]（rule_verified/verified）
 - ← [Davide Paglieri](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Davide%20Paglieri.md) · 任职 / 隶属 · Research Scientist / First & Corresponding Author（rule_verified/verified）

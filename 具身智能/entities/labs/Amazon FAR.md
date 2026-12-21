@@ -19,7 +19,7 @@
 - ← [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 合作 / 联合研发 · FPO++（rule_verified/verified）
 - ← [Hongsuk Choi](../people/Hongsuk%20Choi.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Brent Yi](../people/Brent%20Yi.md) · 任职 / 隶属（rule_verified/verified）
-- ← UC Berkeley · 合作 / 联合研发 · FPO++（rule_verified/verified）
+- ← [UC Berkeley](../companies/UC%20Berkeley.md) · 合作 / 联合研发 · FPO++（rule_verified/verified）
 - ← [Pieter Abbeel](../people/Pieter%20Abbeel.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Guanya Shi](../people/Guanya%20Shi.md) · 任职 / 隶属 · Amazon Scholar（rule_verified/verified）
 

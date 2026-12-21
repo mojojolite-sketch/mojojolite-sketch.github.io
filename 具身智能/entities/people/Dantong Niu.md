@@ -19,7 +19,7 @@
 
 - → University of California, Berkeley · 任职 / 隶属 · Researcher (Paper Affiliation)（rule_verified/verified）
 - → [BAIR](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 任职 / 隶属（rule_verified/verified）
-- → UC Berkeley · 任职 / 隶属（rule_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 任职 / 隶属（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

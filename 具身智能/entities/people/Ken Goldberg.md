@@ -12,7 +12,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → UC Berkeley · 任职 / 隶属 · Professor / AUTOLab Director（rule_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 任职 / 隶属 · Professor / AUTOLab Director（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

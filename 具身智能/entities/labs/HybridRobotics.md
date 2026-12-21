@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → UC Berkeley · 任职 / 隶属 · Research Lab（rule_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 任职 / 隶属 · Research Lab（rule_verified/verified）
 - → [BAIR (Berkeley AI Research)](../labs/BAIR%20%28Berkeley%20AI%20Research%29.md) · 合作 / 联合研发 · SuperMimic · joint\_research（rule_verified/verified）
 - ← [Qiayuan Liao](../people/Qiayuan%20Liao.md) · 任职 / 隶属 · PhD Researcher（rule_verified/verified）
 - ← Koushil Sreenath · 任职 / 隶属 · Principal Investigator（rule_verified/verified）

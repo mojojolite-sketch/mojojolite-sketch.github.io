@@ -15,7 +15,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → UC Berkeley · 任职 / 隶属 · PhD Researcher (RAIL Lab / BAIR) · Data Inoculation（rule_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 任职 / 隶属 · PhD Researcher (RAIL Lab / BAIR) · Data Inoculation（rule_verified/verified）
 - → [Sergey Levine](../people/Sergey%20Levine.md) · 师承 · Advisor (UC Berkeley RAIL Lab)（rule_verified/verified）
 
 

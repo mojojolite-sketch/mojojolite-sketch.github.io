@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：通用机器人基础模型公司 openpi 代码与权重发布仓 通用机器人基础模型机构
+- 定位与说明：π 系列通用机器人基础模型发布主体 openpi 代码与权重发布仓 通用机器人基础模型机构
 - 关联账号与官方入口：
   - GitHub（Physical-Intelligence）：[账号主页](https://github.com/Physical-Intelligence) · 登记对象 `digest-publisher-90eb8187d515116249768155` — openpi 代码与权重发布仓
   - Official（Physical Intelligence）：[机构／作者主页](https://www.physicalintelligence.company/) · 登记对象 `digest-publisher-8a07d7056b42fd8a7627f831` — 通用机器人基础模型机构
-  - Official Website（Physical Intelligence）：[机构／作者主页](https://www.pi.website/) · 登记对象 `digest-publisher-0b2ebfbead8a2a87098acbea` — 通用机器人基础模型公司
+  - official（Physical Intelligence）：[机构／作者主页](https://www.pi.website/) · 登记对象 `digest-publisher-0b2ebfbead8a2a87098acbea` — π 系列通用机器人基础模型发布主体
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况
@@ -31,6 +31,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [我想，VLA 这个概念大抵是死了（π1 范式转向与具身竞争推演）](../../blogs/%E6%88%91%E6%83%B3%EF%BC%8CVLA%20%E8%BF%99%E4%B8%AA%E6%A6%82%E5%BF%B5%E5%A4%A7%E6%8A%B5%E6%98%AF%E6%AD%BB%E4%BA%86%EF%BC%88%CF%801%20%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91%E4%B8%8E%E5%85%B7%E8%BA%AB%E7%AB%9E%E4%BA%89%E6%8E%A8%E6%BC%94%EF%BC%89.md)
+
+2026-12-20 · 来源：天南具身公园（交叉核查 Physical Intelligence π1 博客） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%E6%88%91%E6%83%B3%EF%BC%8CVLA%20%E8%BF%99%E4%B8%AA%E6%A6%82%E5%BF%B5%E5%A4%A7%E6%8A%B5%E6%98%AF%E6%AD%BB%E4%BA%86%EF%BC%88%CF%801%20%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91%E4%B8%8E%E5%85%B7%E8%BA%AB%E7%AB%9E%E4%BA%89%E6%8E%A8%E6%BC%94%EF%BC%89.md) · [微信原件](../../../../raw/91b45cdfb76ee995d17a382a09419cd87074d8010569ef2623f5a545ec6c8f8a) · 固定版本 `digest-material-91b45cdfb76ee995d17a382a09419cd87074d8010569ef2623f5a545ec6c8f8a@1`
+
+> 「缝合怪」、「没什么新东西」、「VLA 生死不明，那就是死了」、「没有震惊瘫坐，反而有些心酸」。。。
+
+> 以及他们自己研究员也说"no more vlas, time for everything lol"（不提VLA了，以后可以啥都用）。
+
+关联一手材料：
+
+- π1: Expanding the Horizon of Physical Autonomy（Physical Intelligence）· [原站](https://www.pi.website/blog/pi1) · [本地原件](../../../../raw/f121fba4a5f65999db78bde2e53c140f2645bc1a0bd6879bc381478e53012dd8) · 版本 `digest-material-f121fba4a5f65999db78bde2e53c140f2645bc1a0bd6879bc381478e53012dd8@2`
+  > Current robot models are getting proficient at individual skills: folding a shirt, peeling a vegetable, striking a match. But a general-purpose foundation model needs to be capable of more than just individual skills. — 原文提取
 
 ### [机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)
 
@@ -169,6 +184,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `pending_verification`：原文提及路透社报道 Physical Intelligence 再融资超 15 亿美元、估值 206 亿美元，该数字尚未直接检索到路透社原始报道或监管披露核验。（关联：[《我想，VLA 这个概念大抵是死了（π1 范式转向与具身竞争推演）》](../../blogs/%E6%88%91%E6%83%B3%EF%BC%8CVLA%20%E8%BF%99%E4%B8%AA%E6%A6%82%E5%BF%B5%E5%A4%A7%E6%8A%B5%E6%98%AF%E6%AD%BB%E4%BA%86%EF%BC%88%CF%801%20%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91%E4%B8%8E%E5%85%B7%E8%BA%AB%E7%AB%9E%E4%BA%89%E6%8E%A8%E6%BC%94%EF%BC%89.md)）
+- `pending_verification`：原文提及 38 个公开评测中 π1 排第五、task planning 排第二（77.6 对比 Gemini 4 Carbon 78.3），具体榜单明细未在官方博客首页摘要中逐项列出，需回看 pi1.pdf 附录。（关联：[《我想，VLA 这个概念大抵是死了（π1 范式转向与具身竞争推演）》](../../blogs/%E6%88%91%E6%83%B3%EF%BC%8CVLA%20%E8%BF%99%E4%B8%AA%E6%A6%82%E5%BF%B5%E5%A4%A7%E6%8A%B5%E6%98%AF%E6%AD%BB%E4%BA%86%EF%BC%88%CF%801%20%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91%E4%B8%8E%E5%85%B7%E8%BA%AB%E7%AB%9E%E4%BA%89%E6%8E%A8%E6%BC%94%EF%BC%89.md)）
 - `unavailable`：Deepak Pathak（Skild AI）2026 年 AI Engineer 演讲视频页面返回脚本壳，未能自动提取完整逐字稿，仅核验视频标题与引用归属。 [线索](https://www.youtube.com/watch?v=jFHteJjRl8A)（关联：[《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
 - `pending_verification`：原文参考资料中仅列书目未附直链的文献（Ken Goldberg Science Robotics 2025 与 ICRA 2026 主旨演讲、Jim Fan MACHINA 2026 主旨演讲、Physical Intelligence π\*0.6、SCIZOR、DemInf、Geometric Entropy、Is Diversity All You Need）本次仅核验摘要或 Voxel51 转述口径，未逐页审计 PDF 全文实验表。 [线索](https://voxel51.com/blog/robot-policy-training-data)（关联：[《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
 - `not_disclosed`：Dream Machines 与 Voxel51 均未披露工业现场连续无监督运行千小时级平均无故障时间（MTBF）及跨多厂区产线泛化数据。 [线索](https://dream-machines.eu/blog/pi05-fine-tuning)（关联：[《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)）
@@ -185,6 +202,7 @@
 - `source_404`：原触发 URL https://www.pi.website/blog/pi-api-beta 实测 404/限流（缓存仅剩 546 字巡检摘要），Pi API Beta 托管定价与往返延迟缺一手文档；技术架构正文改以官方 arXiv:2603.03596（MEM）一手全文锚定。 [线索](https://www.pi.website/blog/pi-api-beta)（关联：[《Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation》](../../blogs/Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)）
 - `not_disclosed`：arXiv:2610.20840主要在MolmoSpaces仿真器与离线DROID真实世界轨迹上完成了表征几何测绘与开环/仿真闭环干预，尚未披露在真实物理机械臂硬件（如Franka/UR5）上实时注入拉回引导向量（Pullback Steering）或状态信念编辑时的闭环控制频率开销、端到端抓取成功率变化及碰撞安全边界数据。（关联：[《【慢科研】VLA如何在内部表示物理世界？》](../../blogs/%E3%80%90%E6%85%A2%E7%A7%91%E7%A0%94%E3%80%91VLA%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%EF%BC%9F.md)）
 
+- [《我想，VLA 这个概念大抵是死了（π1 范式转向与具身竞争推演）》](../../blogs/%E6%88%91%E6%83%B3%EF%BC%8CVLA%20%E8%BF%99%E4%B8%AA%E6%A6%82%E5%BF%B5%E5%A4%A7%E6%8A%B5%E6%98%AF%E6%AD%BB%E4%BA%86%EF%BC%88%CF%801%20%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91%E4%B8%8E%E5%85%B7%E8%BA%AB%E7%AB%9E%E4%BA%89%E6%8E%A8%E6%BC%94%EF%BC%89.md)：《天南具身公园》2026-12-20 原创中文评论文章，完整保留作者关于 π1 向 LLM 范式收束、具身大脑与垂类应用分叉的推演主线，并结合已抓取的 Physical Intelligence 官方 π1 博客（2026-12-16，https://www.pi.website/blog/pi1）交叉核查关键性能指标与发布日期。融资传闻（超过 15 亿美元 / 估值 206 亿美元）保留为未独立核验口径。
 - [《机器人策略训练数据综述：缩放律错配、六大提效杠杆与产线微调实证》](../../blogs/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%EF%BC%9F%E5%A6%82%E4%BD%95%E7%9C%9F%E6%AD%A3%E6%8F%90%E5%8D%87%E7%AD%96%E7%95%A5%E6%88%90%E5%8A%9F%E7%8E%87%EF%BC%9F.md)：已穿透公众号「human five」转载线索至原发英文博客 Voxel51（Mohamad Louai Shehab，2026-11-04），并逐一拉取核验 EgoScale (arXiv:2602.16710)、ABC (arXiv:2606.27375)、Dream Machines π0.5 微调实证、Seohong Park《Behavioral cloning mystery》、Lin et al. (arXiv:2410.18647)、CUPID (arXiv:2506.19121)、DataMIL (arXiv:2505.09603)、Mulligan (arXiv:2610.05882)、Voxel51 Sim-to-Real Gap 及 Google DeepMind IMO 博客原文；发现 Dream Machines 干预实验与服务推理设置的关键边界条件。
 - [《Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)：触发线索为微信公众号 human five 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（未披露原英文课程编号、讲师及原始 PPT/录音链接，且因微信 HTML 转写丢失行内 LaTeX 数学符号）。本工作台穿透核查并归档讲授脉络中 8 篇一手核心论文（ACT arXiv:2304.13705、DAgger arXiv:1011.0686、HG-DAgger arXiv:1810.02890、AMP arXiv:2104.02180、RT-2 arXiv:2307.15818、FAST arXiv:2501.09747、OpenVLA-OFT arXiv:2502.19645、MolmoAct arXiv:2508.07917），为各发布机构与代码仓补齐主页级 publisher\_accounts，补全缺失数学公式并联动站内 VLA 简史、RT-H、π0.5、MDP 五步闭环与 VLA 内部物理表征等已有导读；未公开的原始课堂录音/PPT 及定性省略的超参实验表保留规范缺口。
 - [《Where Physical AI Is Heading》](../../blogs/Where%20Physical%20AI%20Is%20Heading.md)：完成一手信源追溯与深度分诊：核实作者 Alex Zheng 真实身份（荷兰 TU Delft 具身 AI 研究者，前 DFKI 不来梅研究员，ETH HACK2026 亚军，随 Unicorn Mafia 优胜团驻留旧金山三周）；深度拆解其对话 Physical Intelligence 联创 Quan Vuong、General Intuition CEO Pim de Witte 等核心圈后提炼的四大非共识洞察（Pi 算力与 API 底座定位、合成仿真+FLORA 稠密奖励替代人手数采、灵巧手 30 万次抓握寿命瓶颈与仿真协同进化、云巨头寡头+中系开源权重+RaaS 部署护城河）；在发布主体中登记 Alex Zheng（X 与 GitHub）、Physical Intelligence、General Intuition 4 个入口并完成分组归一；归入具身智能赛道。

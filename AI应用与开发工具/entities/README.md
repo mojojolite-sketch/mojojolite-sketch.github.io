@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 91 | 69 | 57 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 239 | 86 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 122 | 240 | 87 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 45 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -27,6 +27,7 @@
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | Alex Immerman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Immerman%2C+Alex) | [查看档案](people/Alex%20Immerman.md) |
 | Anthropic | [Official Site](https://claude.com/) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | Arjun Shukla | [GitHub](https://github.com/arjun988) | [查看档案](people/Arjun%20Shukla.md) |
 | BeyondMath | [LinkedIn](https://www.linkedin.com/company/beyondmath/) | [查看档案](companies/BeyondMath.md) |
 | BeyondMath | [X (Twitter)](https://x.com/BeyondMathLtd) | [查看档案](companies/BeyondMath.md) |
@@ -56,6 +57,7 @@
 | Hatchery (Clavia, Inc.) | [github](https://github.com/clavia-labs) | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
 | Hatchery (Clavia, Inc.) | [website](https://hatchery.build/) | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
 | Hatchery (Clavia, Inc.) | [website](https://tardigrade.sh/) | [查看档案](companies/Hatchery%20%28Clavia%2C%20Inc.%29.md) |
+| Hello工控 | [wechat](https://mp.weixin.qq.com/) | [查看档案](labs/Hello%E5%B7%A5%E6%8E%A7.md) |
 | Herdr | [GitHub](https://github.com/herdrdev) | [查看档案](companies/Herdr.md) |
 | Herdr | [Official Site](https://herdr.dev/) | [查看档案](companies/Herdr.md) |
 | Horizon Team | [github](https://github.com/horizon-rust) | [查看档案](companies/Horizon%20Team.md) |
@@ -216,7 +218,7 @@
 | Akamai | [Official Website](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 8 | — | [查看档案](companies/Akamai.md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/AMD.md) |
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
-| Anthropic | [Web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +7 | 4 | 8 | 9 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics)、[Web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +8 | 5 | 9 | 12 | Anthropic 开源项目 Rattle 发布主体入口 Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | AspenTech | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AspenTech.md) |
 | AVEVA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AVEVA.md) |
@@ -367,6 +369,7 @@
 | Fortune | [web](https://fortune.com/) | [Exclusive: Cognition launches Devin Bots to c…](https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/) | 1 | 1 | 3 | — | [查看档案](labs/Fortune.md) |
 | Google DeepMind | [Web](https://deepmind.google/) | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | 1 | 1 | 3 | — | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [GitHub](https://github.com/google-research)、[Official Website](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) +3 | 2 | 4 | 4 | Google Research 官方 GitHub 组织入口 Google Research 机构官方网站 | [查看档案](labs/Google%20Research.md) |
+| Hello工控 | [wechat](https://mp.weixin.qq.com/) | [从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？](https://mp.weixin.qq.com/s/qCv7NSjJBxT0xR2vwudzsw) | 1 | 1 | 2 | 工业自动化与工业 AI Agent 原创专栏 | [查看档案](labs/Hello%E5%B7%A5%E6%8E%A7.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
 | MIT LAMM | [official\_site](https://lamm.mit.edu/)、[github](https://github.com/lamm-mit) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) +1 | 1 | 2 | 2 | MIT Laboratory for Atomistic and Molecular Mechanics (PI: Markus J. Bu… | [查看档案](labs/MIT%20LAMM.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |

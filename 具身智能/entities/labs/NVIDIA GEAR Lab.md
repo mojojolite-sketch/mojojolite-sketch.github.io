@@ -23,7 +23,7 @@
 - → Bones Studio · 合作 / 联合研发 · BONES-SEED（decision1_verified/verified）
 - ← [Yuvan Sharma](../people/Yuvan%20Sharma.md) · 任职 / 隶属 · Research Intern（曾任） [已离任/曾任]（rule_verified/verified）
 - → [UT Austin](../labs/UT%20Austin.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
-- → UC Berkeley · 合作 / 联合研发 · VABAR（decision1_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 合作 / 联合研发 · VABAR（decision1_verified/verified）
 - ← [Yunhao Ge](../people/Yunhao%20Ge.md) · 任职 / 隶属 · Research Scientist（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Ruijie Zheng](../people/Ruijie%20Zheng.md) · 任职 / 隶属 · researcher / intern collaborator（rule_verified/verified）
 - ← [罗正宜](../people/%E7%BD%97%E6%AD%A3%E5%AE%9C.md) · SONIC 42M 全身运控一作（human_certified/verified）

@@ -49,7 +49,7 @@
 | Yikai Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Yikai) | [查看档案](people/Yikai%20Li.md) |
 | Zheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Zheng) | [查看档案](people/Zheng%20Wang.md) |
 | Zhongkai Yu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Zhongkai) | [查看档案](people/Zhongkai%20Yu.md) |
-| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [wechat](https://mp.weixin.qq.com/) | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 | 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
 
 <a id="people"></a>
@@ -109,7 +109,7 @@
 | Yikai Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Yikai) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Yikai%20Li.md) |
 | Zheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Zheng) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Zheng%20Wang.md) |
 | Zhongkai Yu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Zhongkai) | [PLoRA: An NDP-Enhanced Pooled-Memory System f…](https://arxiv.org/abs/2608.05483v1) | 1 | 1 | 0 | — | [查看档案](people/Zhongkai%20Yu.md) |
-| 宁南山 | [WeChat](https://mp.weixin.qq.com/) | [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw) | 1 | 1 | 3 | 现场实物对比观察快照归档 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
+| 宁南山 | [wechat](https://mp.weixin.qq.com/) | [静悄悄的超越---为什么我对大陆半导体产业最终超过台湾感到乐观](https://mp.weixin.qq.com/s/DiUDhjB8Kv3M5e56I61Qyw) | 1 | 1 | 3 | 具身智能行业评论原创专栏 | [查看档案](people/%E5%AE%81%E5%8D%97%E5%B1%B1.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)

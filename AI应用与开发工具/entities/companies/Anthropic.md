@@ -3,10 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Claude 官方入口
+- 定位与说明：Anthropic 开源项目 Rattle 发布主体入口 Claude 官方入口
 - 关联账号与官方入口：
   - Official Site（Anthropic）：[机构／作者主页](https://claude.com/) · 登记对象 `digest-publisher-8b508401560d90364161320c` — Claude 官方入口
   - Web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - github（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1` — Anthropic 开源项目 Rattle 发布主体入口
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -71,6 +72,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)
+
+2026-12-19 · 来源：Anthropic (GitHub · anthropics/rattle) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md) · [微信原件](../../../../raw/913f378a6c4bf17bc7224475501e1e97614f1d0a0068fd040ada54b9557d47cc) · 固定版本 `digest-material-913f378a6c4bf17bc7224475501e1e97614f1d0a0068fd040ada54b9557d47cc@1`
+
+> 这个项目目前还没有任何官方公开发布会，但核心代码和设计文档已经公开。它的核心逻辑非常明确：既然未来的代码主要由AI生成，那么人类审查代码的方式就必须变成数学证明。Rattle允许AI在生成代码的同时附带数学形式化证明，一路证明到最终落盘的二进制机器码字节。
+
+> 在性能指标上，Rattle提出Debug构建速度要比Rust快10倍，增量编译耗时必须压到100毫秒以内。其自带一个全验证且自托管的O3优化后端，生成的二进制执行效率可以正面叫板LLVM O3。
+
+关联一手材料：
+
+- anthropics/rattle: End-to-end verified Rust-like dependently-typed language（Anthropic）· [原站](https://github.com/anthropics/rattle) · [本地原件](../../../../raw/61596a24d46996fc17ba10efa5f6b038f067bca02e87d85172e8d25eb0a310a3) · 版本 `digest-material-61596a24d46996fc17ba10efa5f6b038f067bca02e87d85172e8d25eb0a310a3@1`
+  > Research preview. Not maintained and not accepting contributions. — 原文提取
 
 ### [Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)
 
@@ -143,6 +159,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `pending_verification`：仓库中提及的 zlib 解压 1.5 倍于 libdeflate、ray tracer 媲美工业级引擎及 Debug 构建快于 Rust 10 倍均为官方声明的初步基准，未附第三方独立复现。（关联：[《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)）
+- `pending_verification`：广义黎曼猜想 Lean 证明（转译为 1.4 GB AnTT 证明项）官方明确标注尚未通过学术同行评审。（关联：[《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)）
+- `not_disclosed`：AnTT 与 Rattle 编译器存在已知漏洞且尚未经过安全审计，自举链路仍依赖未验证的 AnTT 与静态链接的 musl 库。（关联：[《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)）
 - `not_disclosed`：Anthropic 未在播客与工程博客中披露 Messages API 与 Managed Agents 迁移前后的绝对 CPU 核数、机群规模与单请求美元算力成本，仅公开归一化相对降幅（单请求 CPU 降约 70%、Claude Code 中位 TTFT 降约 20%、Managed Agents 平均 CPU 降至原方案约三分之一及 p50/p95 TTFT 降 60%/\>90%）。（关联：[《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
 - `not_disclosed`：Anthropic 未披露 Claude PR 风险分类器自动合并放行占比、误放行回滚率以及实验性 Agent 协作面试的候选人通过率与评分信度分布。（关联：[《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
 - `unavailable`：节目笔记 References 列表中『Thariq’s post on how engineers and non-engineers feel about their skills』条目原文未附带超链接，无法定位对应原帖 URL。 [线索](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in)（关联：[《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
@@ -153,6 +172,7 @@
 - `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 - `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
 
+- [《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)：已完整抓取 anthropics/rattle 官方仓库 README.md 一手全文。项目包含 rattle/（类 Rust 依赖类型语言、编译器与自托管后端）、antt/（笛卡尔立方类型论证明助手）与 x86-model/（Lean 与 AnTT 下的 x86/Linux 形式化模型），采用 Apache-2.0 协议作为研究预览开源。仓库明确披露多项信任边界与已知漏洞，禁止用于生产部署或不可信代码验证；文中提及的广义黎曼猜想 Lean 证明（1.4 GB AnTT 证明项）尚未经过学术同行评审。
 - [《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)：基于 The Pragmatic Engineer 官方播客与通讯原站（2026-11-25，Gergely Orosz 专访 Anthropic Claude Platform 工程负责人 Katelyn Lesse，取回 Substack 官方 109 分钟完整英文逐字稿 2,114 段与节目笔记），并交叉检索核对 Anthropic 工程博客《Migrating our Messages API to Rust》（2026-11-25）、《Scaling Managed Agents with stable interfaces》（2026-04-08）、《Redesigning source control at Anthropic》（2026-10-13）及 Katelyn Lesse 个人技术博客（2026-09/10）一手原文。
 - [《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)：已从 SEC EDGAR（CIK 0001086222）完整抓回 Akamai 2026-11-05 Q3 2026 业绩新闻稿原件（Form 8-K Exhibit 99.1，42,116 字符）并同步核验 2026-11-06 Form 10-Q（0001086222-26-000100）、2026-10-27 Akamai Inference & Agent Sandbox 发布公告与 2026-11-09 循环信贷修订及 \$2.2B（含绿鞋 \$2.5B）可转债 8-K；同时按 SEC Q3 2026 一手财报横向对账 Cloudflare (NET)、Fastly (FSLY) 与 Arista Networks (ANET)。立足 AI 应用与开发工具赛道，以纯 CPU Agent 运行时与 Spin Wasm 沙盒机制前置，再行复核分部财报、\$19.9B RPO、Anthropic \$11.6B 合约与重资产融资压力。
 - [《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。

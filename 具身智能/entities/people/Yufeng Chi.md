@@ -16,7 +16,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Qiayuan Liao](../people/Qiayuan%20Liao.md) · 合作 / 联合研发 · Specialist · joint\_research [2026-11-06..至今]（rule_verified/verified）
-- → UC Berkeley · 任职 / 隶属 · Co-first author (Specialist)（rule_verified/verified）
+- → [UC Berkeley](../companies/UC%20Berkeley.md) · 任职 / 隶属 · Co-first author (Specialist)（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

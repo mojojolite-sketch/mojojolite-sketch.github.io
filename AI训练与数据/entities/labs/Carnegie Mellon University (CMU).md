@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：论文归属高校
+- 定位与说明：Cléo 联合发布高校之一
 - 关联账号与官方入口：
-  - Official Website（Carnegie Mellon University (CMU)）：[机构／作者主页](https://www.cmu.edu/) · 登记对象 `digest-publisher-3c0141232566b990a23b9c86` — 论文归属高校
+  - official（Carnegie Mellon University (CMU)）：[机构／作者主页](https://www.cmu.edu/) · 登记对象 `digest-publisher-3c0141232566b990a23b9c86` — Cléo 联合发布高校之一
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 

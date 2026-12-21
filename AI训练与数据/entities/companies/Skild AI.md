@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：官方公司与模型发布入口
+- 定位与说明：通用机器人模型与全栈部署公司
 - 关联账号与官方入口：
-  - Official Website（Skild AI）：[机构／作者主页](https://www.skild.ai/) · 登记对象 `digest-publisher-9a718759ea04e911036385b8` — 官方公司与模型发布入口
+  - official（Skild AI）：[机构／作者主页](https://www.skild.ai/) · 登记对象 `digest-publisher-9a718759ea04e911036385b8` — 通用机器人模型与全栈部署公司
 
 <!-- curated-profile:begin -->
 ## 公司概况与核心档案
